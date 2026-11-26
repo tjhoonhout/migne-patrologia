@@ -1,17 +1,17 @@
 ---
-id: pl.204.755
-sigla: pl.204.annals
+id: pl.204.755.la
+work: pl.204.755
 title: "Annals"
-work: "Annals"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/755.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Annals
@@ -19,14 +19,13 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Uncertain author  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Annales
 ANNALES SANCTI VITONI VIRDUNENSIS.
 96. Passio sancti Dyonisii. Sanctus Sanctinus cum Antonino ex precepto beati Dyonisii post martyrium ipsius Romam tendens angelica visitatione edoctus, ad urbem Clavorum, que Virdunum dicitur, divertit; verbum Dei civibus predicans, multos convertit et ecclesiam in honore beati Petri construens et consecrans, ab ipsis christianis quos converterat episcopus eligitur primus.
 
 
-[0987C] {#pl.204.0987c}
+[987C] {#pl.204.987c}
 360. His temporibus post vastationem Hunorum ecclesie refloruerunt, et Pulchronius, discipulus Lupi Trecassini episcopi, ecclesie Virdunensi 5. episcopus preficitur.
 503. Transitus sancti Firmini episcopi Virdunensis. Cui a Clodoveo rege beatus Vitonus substituitur, et intronizatur in sede pontificali.
 518. Annunciatio sancti Agerici.
@@ -36,17 +35,17 @@ ANNALES SANCTI VITONI VIRDUNENSIS.
 688. Pipinus, Ansegisi filius, cepit regnare. A cujus temporibus beatus Madelveus duravit usque ad tempora Karoli Magni.
 
 
-[0987D] {#pl.204.0987d}
+[987D] {#pl.204.987d}
 Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona Plectrude dederunt ecclesie Sancti Vitoni villam Paridam cum pertinenciis suis cum silva spaciosa que Nauca sancti Vitoni dicitur, anno septimo Childeberti regis.
 758. Obiit sanctus Madelveus episcopus Virdunensis.
 
 
-[0988B] {#pl.204.0988b}
+[988B] {#pl.204.988b}
 771. Petrus Virdunensis episcopus instituitur.
 795. Obiit Petrus episcopus Virdunensis; succedit Austrannus.
 
 
-[0988C] {#pl.204.0988c}
+[988C] {#pl.204.988c}
 800. Obiit Austrannus episcopus Virdunensis; succedit Herilandus 2 .
 847. Obiit Hildinus Virdunensis episcopus; succedit Hatto.
 915. Combusta est ecclesia Sancti Vitoni Virdunensis liba: 3 memorie sanctorum.
@@ -56,13 +55,13 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 958. Obiit Berengarius episcopus Virdunensis; succedit Wicfridus, qui fundavit ecclesiam Sancti Pauli Virdun.
 
 
-[0988D] {#pl.204.0988d}
+[988D] {#pl.204.988d}
 986. Obiit Wicfridus episcopus Virdunensis; succedit Adelbero.
 990. Obiit Adelbero episcopus Virdunensis; succedit Heymo, qui fundavit monasterium monialium Sancti Mauri.
 1005. Obiit Fingenius abbas Sancti Vitoni: succedit Richardus.
 
 
-[0989A] {#pl.204.0989a}
+[989A] {#pl.204.989a}
 1025. Obiit Heymo episcopus Virdunensis; succedit Raymbertus, qui fundavit monasterium Sancti Agerici.
 1039. Obiit Raymbertus episcopus Virdunensis; succedit Richardus.
 1046. Obiit Richardus abbas Sancti Vitoni; succedit Walerannus. Obiit Richardus episcopus Virdunensis; succedit Theodericus.
@@ -70,7 +69,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1049. Obiit beatus Odilo abbas Cluniacensis. Dedicata est ecclesia beate Marie Magdalene a Leone papa IX.
 
 
-[0989B] {#pl.204.0989b}
+[989B] {#pl.204.989b}
 1056. Obiit Heinricus imperator; succedit Heinricus puer.
 1060. Obiit Walerannus abbas; succedit Grimoldus.
 1064. Sancti Bartholomei capella cum atrio dedicatur. Et stella que dicitur cometa apparuit; quo etiam anno Haroaldus Anglorum rex interimitur, succedente Willermo.
@@ -80,7 +79,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1076. Obiit Godefridus minor dux; succedit Godefridus qui dicitur Bulloniensis.
 
 
-[0989C] {#pl.204.0989c}
+[989C] {#pl.204.989c}
 1077. Rodulfus abbati Grimoldo succedit. Gelu validum 4 mensibus continuum.
 1078. Obiit Grimoldus abbas.
 1079. Bellum in Saxonia, ubi Rodulfus dux interimitur a Heinrico minore.
@@ -90,7 +89,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1087. Obiit Willermus dux Normannorum et rex Anglorum. Victor papa. Translatio sancti Nicholai in Bar.
 
 
-[0989D] {#pl.204.0989d}
+[989D] {#pl.204.989d}
 1088. Obiit Theodericus episcopus Virdunensis; succedit Richerus, et Urbanus papa.
 1091. Obiit Herimannus Mettensium episcopus.
 1095. Consecratio Richeri episcopi. Concilium episcoporum pene totius orbis, exceptis Lothoringis Alemannis Baugariis, apud Clarummontem Avernie est congregatum.
@@ -99,14 +98,14 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1099. Obiit Rodulfus abbas; succedit Laurentius Jherusalem a duce Godefrido Bulloniensi et a christianis capitur.
 
 
-[0990A] {#pl.204.0990a}
+[990A] {#pl.204.990a}
 1106. Imperatori Heinrico patri mortuo Heinricus succedit.
 1107. Richerus episcopus obiit; cui succedit Richardus electus.
 1111. Monasterium Sancti Vitoni expulsis monachis a Richardo episcopo desertum. Heinricus, filius Heinrici dicti regis, Romam quasi pape Pascali satisfacturus veniens, ipsum cum cardinalibus infra beati Petri ecclesiam tradicione cepit et in cenoso loco trusit.
 1114. Monachi Sancti Vitoni ad monasterium redeunt post mortem Richardi episcopi. Vacavit episcopatus tribus annis semis.
 
 
-[0990B] {#pl.204.0990b}
+[990B] {#pl.204.990b}
 1116. Succedit episcopus Heinricus Virdunensis.
 1117. Bellum ante Virdunum comitum Raynaldi et Willermi. Obiit Pascalis papa; successit Gelasius.
 1118. Obiit Balduinus rex Jerosolimitanus.
@@ -115,7 +114,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1122. Cives Virdunenses comiti Heinrico de Grandi-Prato hanc urbem per tradicionem reddiderunt; a quo aliquanto tempore possessa, multa mala ibi commisit.
 
 
-[0990C] {#pl.204.0990c}
+[990C] {#pl.204.990c}
 1124. Concordia facta est inter regnum et sacerdocium.
 1125. Obiit Kalixtus papa; succedit Honorius. Heinricus quintus imperator obiit; succedit Lotharius dux Saxonie.
 1129. Heinricus episcopatum reddidit. Orsio abbas Sancti Dionisii Remensis eligitur.
@@ -125,7 +124,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1138. Obiit Lotharius imperator; cui succedit Conrardus.
 
 
-[0990D] {#pl.204.0990d}
+[990D] {#pl.204.990d}
 1139. Obiit Laurencius abbas Sancti Vitoni; Segardus successit.
 1142. Obiit Segardus abbas; cui Cono successit.
 1143. Innocencius papa obiit; succedit Celestinus.
@@ -134,7 +133,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1147. Eugenius papa corpus beatissimi Patris Vitoni in ipsius die festivitatis in novo feretro transposuit, et in die festivitatis Sancti Martini ecclesiam Beate Marie dedicavit.
 
 
-[0991A] {#pl.204.0991a}
+[991A] {#pl.204.991a}
 1150. Obiit Eugenius papa; succedit Anastasius, et postea Adrianus. Combustum est monasterium Sancte Marie Magdalene et maxima pars urbis.
 1152. Obiit Corardus rex Romanorum; succedit Fredericus dux Elisatii.
 1153. Bellum ante Mozon, ubi Mettenses interierunt. Ascalona capta a christianis. Rex Lotharingiorum Fredericus perrexit Romam ad imperium dilatandum.
@@ -143,7 +142,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1161. Obiit Adrianus papa; succedit Alexander III.
 
 
-[0991B] {#pl.204.0991b}
+[991B] {#pl.204.991b}
 1163. Obiit Albertus episcopus Virdunensis et monachus Sancti Vitoni; succedit Richardus dictus Infans.
 1171. Obiit Richardus electus Virdunensis; Arnoldus succedit. Passus est sanctus Thomas Cantuariensis episcopus.
 1178. Obiit Cono abbas Sancti Vitoni, qui turres lapideas et locum Thezauri dictum fieri jussit et feretrum sancti Vitoni compleri. Cui succedit Richerus.
@@ -151,7 +150,7 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1181. Obiit Arnoldus episcopus Virdunensis is sagitta in capite percussus ante castrum de Sancta Manehulde; Heinricus succedit.
 
 
-[0991C] {#pl.204.0991c}
+[991C] {#pl.204.991c}
 1182. Obiit Alexander papa; succedit Lucius papa.
 1183. Allestannus senior abbatie renunciavit; Thomas abbas Maurimontis subrogatur.
 1186. Obiit Lucius papa; succedit Urbanus. Heinricus episcopatui renunciavit, et Albertus eligitur.
@@ -159,50 +158,50 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1189. Obiit Fredericus imperator; succedit filius ejus Heinricus.
 
 
-[0991D] {#pl.204.0991d}
+[991D] {#pl.204.991d}
 1190. Obiit Clemens papa; succedit Celestinus.
 1194. Fames valida adeo ut frumentum precio 4 librarum venumdaretur.
 1197. Obiit 6 Celestinus papa; succedit Inno centius tertius. Hugo abbas prelature cessit; cui Stephanus succedit; qui paralisi percussus abbacie renunciavit eodem anno. Lodoicus in abbatem eligitur, frater Alberti episcopi Virdunensis.-- Obiit Heinricus imperator; cui succedit Philippus.
 
 
-[0992A] {#pl.204.0992a}
+[992A] {#pl.204.992a}
 1200. Capta est Constantinopolis a Francis et a Venetis, et Balduinum comitem Flandrie imperatorem constituunt.
 1208. Philippus rex nondum imperator est int erfectus a palatino . . . . . . . ; succedit Otto co mes . . . . . i; quid postquam conse cratus est man datis Innocencii pape im perans excommunicatus . . . . . . dis depositus est reg ia dignitate, et sublimatus est imperio Frede ricus dux Ap ulie. Sedicio magna orta Virduno, cives consurgentes in clericos, clerici in cives, et multa mala perpetrantes; ad ultimum obiit Albertus episcopus lancea interemptus; cui succedit Robertus primicerius.
 1216. Convocatu m est Rome generale concilium, et ibi cruce si gnatus est imperator Fredericus. Obiit Innocencius papa; succedit Honorius.
 
 
-[0992B] {#pl.204.0992b}
+[992B] {#pl.204.992b}
 1217. Obiit Robertus episcopus Virdunensis; succedit Johannes de Aspero-monte; qui fundavit monasterium Sancti Nicolai in Prato. Factum est incendium hujus civitatis Virdunensis a gradibus Sancte Marie et ab Ancelini vici porta usque ad pontem Brachioli, generaliter a muro usque ad murum.
 1222. Obiit sanctus Dominicus inventor ordinis Predicatorum.
 1224. Johannes Virdunensis episcopus episcopatui renunciavit, transiens ad episcopatum Mettensem; cui Radulfus de Torta succedit, cantor de Lyons 7 . Lodoicus abbas Sancti Vitoni tabulam argenteam ante majus altare fieri jussit. Gregorius papa Fredericum imperatorem monuit, ut cum exercitu suo, qui jam pridem cruce signatus erat, ad exterminandos fidei christiane inimicos Jerosolimis proficisceretur.
 
 
-[0992C] {#pl.204.0992c}
+[992C] {#pl.204.992c}
 1226. Obiit Honorius IX, papa; succe dit Gregorius.
 1227 . . . . . pugna inter Radulfum episcopum Virdunensem et inter ci ves . . . . . ii.
 1232. Canonizatus sanctus Dominicus inventor fratrum Predicatorum.
 1237. VIII Idus Marcii Lodoicus abbas senio fessus abbacie resignavit, qui opus sumptuosum monasterii inchoaverat, et anno sequenti obiit. Cui Guillermus abbas Sancti Mansueti electione succedit, olim monacus Sancti Vitoni; qui in eodem opere sumptuoso, in edificiis domorum et capelle, in capsis sanctorum, in campanis optimis et maximis, et in acquisicione fundorum fidelissimus inventus est, sicut 8 et predecessor ipsius.
 
 
-[0992D] {#pl.204.0992d}
+[992D] {#pl.204.992d}
 1241. Obiit Gregorius papa; succedit Celestinus sedit diebus 18; vacat per triennium sedes.
 1243. Succedit Innocencius in papatu.
 
 
-[0993A] {#pl.204.0993a}
+[993A] {#pl.204.993a}
 1245. Obiit Radulfus episcopus Virdunensis; successit Guido de Triagnel; qui eodem anno obiit; cui Guido de Melloto succedit. Sedicio magna inter ipsum et cives Virdunenses extitit; pace facta, eodem anno transivit ad Altissiodorensem episcopatum; cui succedit Johannes de Aix.
 1253. Obiit Innocencius papa; Allexander succedit. Obiit Johannes d' Aix electus Virdunensis diaconus; cui ex provisione domni pape Jacobus archidiaconus Laudunensis succedit, natione Gallicus ex civitate Trecensi.
 1256. Jacobus Virdunensis episcopus ex pape precepto translatus est ad patriarchatum Jerosolimis; cui succedit Robertus Mediolanensis.
 1259. Obiit Guillermus abbas. Vacavit sedes per octo annos, durante lite inter duos electos, videlicet Dominicum prepositum et Radulfum priorem Montis Sancti Martini, qui tamen obtinuit; et propter hoc sumptuosum opus monasterii cessavit, multis impetitionibus 9 et dampnis per eum huic ecclesie factis. Obiit Allexander papa; successit Jacobus prefatus Virdunensis episcopus patriarcha Jerosolimis, dictus Urbanus papa IV, qui sollempnitatem sanctissimi sacramenti instituit.
 
 
-[0993B] {#pl.204.0993b}
+[993B] {#pl.204.993b}
 1264. Obiit Urbanus papa; succedit Clemens.
 1265. Karolus comes Andegavensis, frater Ludovici regis Francie, dux exercitus christianorum, devicit Manfridum tocius christianitatis inimicum.
 1267. Obiit Clemens; succedit Gregorius.
 
 
-[0993C] {#pl.204.0993c}
+[993C] {#pl.204.993c}
 1270. Obiit sanctus Ludovicus Francorum rex.
 1271. Obiit Robertus II, episcopus Virdunensis; successit Ulricus de Satanacho 10 , prepositus beate Marie Magdalene.
 1272. [Obiit 11 ] Gregorius papa; succedit Innocencius.
@@ -212,14 +211,14 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1278. Obiit Gerardus de Grandissono episcopus Virdunensis; succedit frater ejus Henricus de Grandissono.
 
 
-[0993D] {#pl.204.0993d}
+[993D] {#pl.204.993d}
 1281. Obiit Radulfus abbas; succedit Johannes.
 1286. Obiit Johannes abbas; succedit Tiericus. Obiit Heinricus de Grandissono episcopus Virdunensis; vacavit per 4 annos.
 1290. Succedit in episcopatu Virdunensi Jacobus de Revigneyo clericorum generalissimus.
 1292. Obiit Tiericus abbas; Gobertus elimosinarius eligitur; sed Philippus Dorne prior de Corbigney 14 .
 
 
-[0994A] {#pl.204.0994a}
+[994A] {#pl.204.994a}
 1296. Obiit Jacobus II, episcopus in curia Romana, qui ibi iverat propter discordiam quam habebat contra cives Virdunenses. Succedit Johannes de Richeri-curte dictus de Aspero-monte Illus.
 1297. Obiit Philippus abbas; succedit Hugo de Remis.
 1302. Obiit Johannes de Richeri-curte episcopus Virdunensis; succedit Thomas de Albo-monte.
@@ -227,55 +226,55 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1305. Obiit Baudocus abbas; succedit Nicolaus Maisel celerarius. Obiit Thomas episcopus Virdunensis; successit Nicolaus de Nova-villa super Horne 15 .
 
 
-[0994B] {#pl.204.0994b}
+[994B] {#pl.204.994b}
 1312. Nicolaus episcopus Virdunensis resignavit oneri sui episcopatus; cui succedit Heinricus de Aspero-monte.
 1314. Obiit Heinricus de Lucembourge imperarator, qui in perceptione eucaristie et in amministratione 16 sanguinis Christi veneno apposito in calice intoxicatus est in Ytalia.
 1316. Obiit Nicolaus abbas Sancti Vitoni; cui succedit Symon de Nanceyo, prior Flaviniaci. Magna fames et maximo mortalitas hominum.
 1318. Obiit Symon de Nanceyo abbas Sancti Vitoni; cui succedit Theobaldus de Bazelle, prior de Munau.
 
 
-[0994C] {#pl.204.0994c}
+[994C] {#pl.204.994c}
 1319. Obiit Theobaldus abbas Sancti Vitoni; succedit consaguineus ejus Erardus de Bazelle; qui debita et impinoraciones 17 suorum predecessorum delevit.
 1325. Archidiaconus Treverensis, rex Boemie, comes Barensis et dux Lothoringie cum eorum comitatu ter in anno fuerunt ante Meten. Propter hoc Patries 18 tota fuit combusta
 1332. Facta sunt tonitrua et corruscaciones in crastino nativitatis Domini. Majores civitatis Virdunensis a communitate civitatis religati fuerunt.
 1336. Conbusserunt cives Virdunenses villam de Buxey 19 , et ipsis redeuntibus, ad pontem de Way 20 multi fuerunt occisi et vulnerati a Barensibus, et Virdunensis episcopatus per tradicionem 21 .
 
 
-[0994D] {#pl.204.0994d}
+[994D] {#pl.204.994d}
 1340. Erardus abbas Sancti vitoni fieri jussit duas majores medias campanas 22 .
 1346. Rex Anglorum prope Cuxei 23 debellavit, regem Francorum, et ibi occubuerunt rex Boemie, dux Lothoringie et alii multi principes.
 1349. Obiit Heinricus episcopus Virdunensis; Heinricus de Germiney eligitur. Hic non fuit confirmatus. Obiit Erardus abbas Sancti Vitoni; Bastiavus prior Calidi-fontis eligitur; sed Raymundus Dachic gratia sedis apostolice obtinuit.
 
 
-[0995A] {#pl.204.0995a}
+[995A] {#pl.204.995a}
 1353. Raymundo abbati succedit Gerardus de Voudenayo gratia sedis apostolice. Qui bona monasterii Marie 24 dissipavit, census et redditus obligavit, litteras et cartas summe necessarias impignoravit, homines et subditos depauperavit et suis bonis spoliavit, redditus ipsius in tercia parte minoravit ac in aliis 26 milibus Francis et ultra dampnificavit, ac ipsum monasterium in tantam redegit paupertatem, quod vix in anno duodecies matutine cantabantur in eo. Qui omnia 25 parcat sibi Deus et indulgeat.
 1381. Obiit Gerardus de Vodenay abbas Sancti Vitoni; cui succedit Johannes de Tric, prior Flaviniaci.
 
 
-[0995B] {#pl.204.0995b}
+[995B] {#pl.204.995b}
 1382. Obiit Johannes de Tric abbas Sancti Vitoni; succedit Heinricus de Passavant dictus le Champenoy, prior Calidi-fontis, qui impinoraciones et debita sui predecessoris valde minoravit.
 1391. Obiit Heinricus abbas bonus gubernator; Reginaldus Pallardelli gratia sedis apostolice succedit, monachus Sancti Michaelis.
 1403. Obiit Leobaldus de Cusancia episcopus Virdunensis; Johannes de Sarraponte, filius domini Johannis de Commarceyo militis, succedit; qui multa passus fuit incommoda per predones et aliquos vassallorum episcopatus Virdunensis, sibi inique et sine causa illata.
 
 
-[0995C] {#pl.204.0995c}
+[995C] {#pl.204.995c}
 1413. Ignis in vigilia festivitatis sancti Vitoni in meredionali campanili neglectus liquefecit duas grossiores campanas; quas abbas Reginaldus anno sequenti restauravit.
 1417. Obiit Reginaldus abbas; succedit nepos ejus. [Obiit 26 ] Stephanus Burgensis, elemosinarius Sancti Vitoni, rector fidelissimus.
 1420. Translatus est Johannes de Sarraponte ad episcopatum Cathalaunensem per permutationem factam inter ipsum et Ludovicum de Bar cardinalem episcopum Portunensem, ducem Barrensem, marchionem de Ponte, dominum de Cassel et administratorem episcopatus Virdunensis.
 1430. Stephanus abbas de minori campana Reginaldi abbatis dirupta fecit majorem. Obiit Ludovicus de Bar cardinalis et episcopus Virdunensis; succedit Ludovicus de Harracourt, cantor Virdunensis.
 
 
-[0995D] {#pl.204.0995d}
+[995D] {#pl.204.995d}
 1431. Stephanus abbas Sancti Vitoni ex illo magnifico et sumptuoso antiquo opere ecclesie Sancti Vitoni, per Lodoicum et Guillermum abbates incepto et ad maximam ruinam deducto, tegimine carente, meliores capiendo lapides, aliud novum incepit et usque ad meredianum portale introitus communis hinc inde compleri fecit, cum suis verevis volturis et coopertura decenti.
 
 
-[0996A] {#pl.204.0996a}
+[996A] {#pl.204.996a}
 1436. Translatum est corpus Lodoici abbatis ab antiquo opere in novum sub altari Sancte Marie ad caput.
 1437. Dedicata sunt 4 altaria priora novi operis VI Kal. Junii. Ludovico Virdunensi episcopo obtinendo episcopatum Tullensem, Guillermus abbas Sancti Theoderici 27 prope Remis auctoritate apostolica succedit in episcopatu Virdunensi
 1438. Fames valida.
 
 
-[0996B] {#pl.204.0996b}
+[996B] {#pl.204.996b}
 1448. Stephanus abbas 4 columpnas cupreas emit.
 1449. Permutando Guillermus episcopus Virdunensis transivit ad episcopatum Tullensem. Et Ludovicus episcopus Tullensis rediit Virdunum; quem bene rexit.
 1451. Mortalitas ypidimie in Virduno 2500 hominum.
@@ -283,18 +282,18 @@ Iste Pipinus dux et illuster princeps Francorum cum uxore sua illustra matrona P
 1454. Cessavit opus nove ecclesie Sancti Vitoni.
 
 
-[0996C] {#pl.204.0996c}
+[996C] {#pl.204.996c}
 1455. Obiit idem domnus Guillermus cardinalis et pancio ejus.
 1456. Obiit Ludovicus episcopus Virdunensis; Guillermus de Haracourt, consanguineus ejus, prepositus Montis-falconis, succedit.
 1461. Obiit Karolus Francorum rex; succedit filius ejus Ludovicus. Anthonius abbas, majori campana abbatis Stephani dirupta, restauravit. Et duas cappas sericas auro et argento contextas emit. Obiit Johannes de Arenceyo, olim electus 29 Sancti Vitoni, camerarius et prior Calidi-fontis.
 1463. Renovatum fuit analogium et tota sepultura octo Virdunensium pontificum in cymiterio hujus monasterii Sancti Vitoni quiescentium olim et antiquitus ante majus altare.
 
 
-[0996D] {#pl.204.0996d}
+[996D] {#pl.204.996d}
 1475. 30 Obiit Antonius abbas hujus loci.
 1476. Mors Caroli Burgund. apud Nanceium.
 1481. Obiit Matheus abbas; succedit Gerardus 31 .
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 ornatio cod. Haec iis supplenda sunt quae ex antiquiore ejusdem codicis parte jam supra IV, p. 7 edita sunt. ita cod., fortasse: vigilia. V. Chartam Berengarii episcopi apud Roussel, Probb. p. 2. ita c. saepius. haec in codice abscisa supplevi. Laon. sic c. impitionibus c. saranacho in cod. legi; Savinaco Labb. deest c. deest c. deest c. sc. obtinuit. Neuvill-sur-Orne in Barrensi territorio. amnistratione c. ita c. 1-2 patres c. patria ed. Buzy. Warc. [ROUSS.] ita c. 1-2 capanas c. Praelium apud Cressy intelligitur. maie c. regit deesse videtur. deest ed. ita ut Stephanus Reginaldi nepos dicatur. theoderi c. Senecey ed. ita legi videtur. sequentia aliis manibus addita sunt quae post hunc annum variis saec. XVI, XVII et XVIII manibus usque ad a. 1742 scripta sunt omisi.

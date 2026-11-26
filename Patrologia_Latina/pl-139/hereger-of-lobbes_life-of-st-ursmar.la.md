@@ -1,17 +1,17 @@
 ---
-id: pl.139.5540
-sigla: pl.139.life-of-st-ursmar
+id: pl.139.5540.la
+work: pl.139.5540
 title: "Life of St. Ursmar"
-work: "Life of St. Ursmar"
 creator: "Hereger of Lobbes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5540.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Life of St. Ursmar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Hereger of Lobbes  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Vita S. Ursmari
 VITA SANCTI URSMARI ABBATIS (Fragm. ex libro I.)(Apud MABILL. Acta SS. ora. S. Bened. Saec. III, part. I, pag. 608.)

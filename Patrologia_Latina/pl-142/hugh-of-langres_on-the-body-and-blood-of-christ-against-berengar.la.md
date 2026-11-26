@@ -1,17 +1,17 @@
 ---
-id: pl.142.5912
-sigla: pl.142.on-the-body-and-blood-of-christ-against-berengar
+id: pl.142.5912.la
+work: pl.142.5912
 title: "On the Body and Blood of Christ against Berengar"
-work: "On the Body and Blood of Christ against Berengar"
 creator: "Hugh of Langres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1331A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5912.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # On the Body and Blood of Christ against Berengar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Hugh of Langres  
 **Series**: PL 142  
 **Columns**: 142–1331A  
-
 [142] {#pl.142.142}
 De corpore et sanguine Christi contra Berengarium
 HUGONIS TRACTATUS DE CORPORE ET SANGUINE CHRISTI CONTRA BERENGARIUM.(Opp. B. Lanfranci, edit. domni Lucae d' Archery, Append. pag. 68, ex Corbeiensi duplici ms.)

@@ -1,17 +1,17 @@
 ---
-id: pl.059.3524
-sigla: pl.59.notice-on-julianus-pomerius
+id: pl.059.3524.la
+work: pl.059.3524
 title: "Notice on Julianus Pomerius"
-work: "Notice on Julianus Pomerius"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 59"
+authority-type: father
+edition: "PL 59"
 columns: "59"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3524.xml)"
 status: current
-anchors: "sigla.reference — {#pl.59.colN}"
+anchors: "migne-column — {#pl.59.colN}"
 ---
 
 # Notice on Julianus Pomerius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.59.colN}"
 **Author**: William Cave  
 **Series**: PL 59  
 **Columns**: 59  
-
 [59] {#pl.59.59}
 Notitia
 NOTITIA EX CAVE.

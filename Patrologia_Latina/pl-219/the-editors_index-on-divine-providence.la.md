@@ -1,25 +1,24 @@
 ---
-id: pl.219.4057
-sigla: pl.219.index-on-divine-providence
+id: pl.219.4057.la
+work: pl.219.4057
 title: "Index on Divine providence"
-work: "Index on Divine providence"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0029"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–29"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4057.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on Divine providence
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0029  
-
+**Columns**: 219–29  
 [219] {#pl.219.219}
 Index de providentia Divina
 XXXI. INDEX DE PROVIDENTIA DIVINA ET DE ILLIUS ERGA HOMINES BENEFICIIS, ORDINE REFERENS LOGICO VARIAS DE ILLA SS. PATRUM SENTENTIAS.
@@ -31,7 +30,7 @@ Providentia Dei a Platone et Platonicis recognita, et ab Epicuro ejusque assecli
 ### II.-- De Providentiae divinae objecto, seu de Providentia in ordine temporali et spirituali.
 
 
-[0028] {#pl.219.0028}
+[28] {#pl.219.28}
 II.-- De Providentiae divinae objecto, seu de Providentia in ordine temporali et spirituali.
 Dei imperio omnia commoventur, fontes scaturiunt, amnes labuntur, fluctus assurgunt, foetus suos cuncta parturiunt, venti spirare coguntur, etc.; Novatianus, III, 898 , seq. Dei providentia non solum sigillatim per homines concurrit, sed etiam per urbes ipsas et civitates, imo etiam per totum orbem; ibid. --Providentia Dei mundus regitur; Minucius, III, 284 .--Mundum omnesque partes ejus, ut videmus, mirabilis ratio gubernat; Lactantius, VI, 745 .--Deus humana curat et respicit; S. Ambrosius, XIV, 847 . Providentiae divinae ascribitur, quod in animantibus rationalibus, vel etiam irrationabilibus animadvertitur; id., XV, 1472 , seq. Volatilia coeli omnia non serunt, neque metunt, et Deus pascit illa; ibid. Qui alit aves, non aleret homines, quod ad imaginem et similitudinem sui fecit; ibid. --Providentia Dei hunc mundum gubernat; S. Gaudentius, XX, 840.--Deus omnia gubernat; S. Hieronymus, XXIII, 499 . Curam habet Deus universarum gentium; id., 1005. Ordo Providentiae Dei omne genus ineffabili judicio dispensantis; id. XXIV, 189 . In hominibus etiam per singulos Dei currit providentia; id., XXV, 1286.--Divina providentia quosque pertendat; S August., XL, 37 . Providentia Dei ad hominem et ad inferiora et ad minima quoque se extendit; id., XXXII, 978, XXXVII, 1446, 1892, 1943. Justitia nulla esset in hominibus, si res humanas non curaret Deus; id., XL, 38 . Curam habet omnium Deus, maxime justorum; id., XXXVII, 450, 456. Occulta Dei administratio, qua etiam lignis et herbis dat incrementum; id, XXXIV, 379 . Dei providentia in rerum gubernatione et ordinatione malorum; id., XXXVIII, 318 , 692 .--Divina Providentia cuncta certissimo ordine administrat; Beda, XCI, 84 . Cura Dei de omnibus; id., XCII, 35 .--Deus omnia creans, omnia vivificans, et gubernans; Alcuinus, C, 565 ;--Sollicitudo Dei erga homines et erga cunctas creaturas; Haymo Halberst, CXVIII, 687 , 688 . Dei providentia quid statuerit circa hominem; id., 736.--Mundum totum Dei providentia regi probatur; Ratramnus, CXXI, ibid. --Omnia a Deo reguntur et gubernantur; Atto, CXXXIV, 248 .--Deus coelestia et terrestria gubernat; S. Bruno Sign., CLIII, 235 .--Dei providentia erga cuncta creata; S. Anselmus Laud, CLXII, 1312 .--Magna Dei cura erga omnes creaturas; Rupertus, CLXVIII, 1499 .--Omnia divina providentia regit; S. Bernardus, CLXXXIII, 28, 29 . Mores hominum divinae providentiae subjiciuntur; S. August., XXXIV, 337 . Alios coronat Deus, alios damnat, nunquam errat: alios probat, de aliis probat: omnes ordinat; id., XXXVIII, 118 . Omnes naturas bonus creat, omnes voluntates justus ordinat; id., XXXIV, 380 .--Dei providentia, regens atque administrans universam creaturam et naturas et voluntates, etc.; Eugyppius, LXII, 649.
 
@@ -42,6 +41,6 @@ Quinam negaverint divinam providentiam; Lactantius, VI, 740 .--Plures homines re
 ### IV.-- Libri de Providentia tractantes.
 
 
-[0029] {#pl.219.0029}
+[29] {#pl.219.29}
 IV.-- Libri de Providentia tractantes.
 Unius Dei nutu omnia gubernari: Minutius Felix, III, 284 , 297 ; Novatianus, III, 898 .--De divina Providentia: Lactantius, VI, 120 , 1019 , 1036 ; VII, 100 .--Oratio metrica de providentia Dei: Decius Ausonius, XIX, 839 .--De providentia Dei: S. Hieronymus, XXII, 802 .--Omnia divina Providentia regi: S. Augustinus, XXXII, 977 ; XXXIV, 336 , 379 . De Providentia Dei, id., XL, 18 , 295 . Quod nihil in hoc mundo sine Deo geratur: Cassianus, XLIX, 582 . De principali proposito Dei, et providentia quotidiana, ibid., 908 .--Carmen de Providentia divina: S. Prosper Aquit., LI, 618.--De gubernatione Dei libri octo: S. Salvianus Mass., LIII, 30 .--De Providentia Dei: Eugyppius, LXII, 765 , 1057 .--De divina Providentia: Boetius, LXIII, 813 .--De divina dispositione. Ratramnus Corb., CXXI, 13 .--De aeterna providentia Dei: S. Remigius Lugd., CXXI, 1097 .--De Dei praevidentia et simul providentia: Burchardus Worm., CXL, 1024 --De Dei providentia: S. Petrus Damianus, CXLV, 605 seq. --De Dei praevidentia et simul providentia: Ivo Carnot. CLXI, 979 .--Quid sit providentia Dei: Honorius August., CLXXII, 1139 .--De providentia Dei, et quod duplex est providentia, in suis et alienis; Hugo de S. Victore, CLXXVI, 213 .--Quod providentia Dei causa sit eventuum rerum et non: P. Abaelardus, CLXXVIII, 1386 .--De Dei providentia: Robertus Pullus, CLXXXVI, 714 .--De providentia Dei: Joannes Saresb., CXCIX, 443 .

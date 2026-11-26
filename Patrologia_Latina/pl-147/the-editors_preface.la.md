@@ -1,17 +1,17 @@
 ---
-id: pl.147.4430
-sigla: pl.147.preface
+id: pl.147.4430.la
+work: pl.147.4430
 title: "Preface"
-work: "Preface"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4430.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: The Editors  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Praefatio
 PRAEFATIO.
@@ -27,69 +26,69 @@ PRAEFATIO.
 Solemne habent omnes qui de re aliqua scribendum susceperint, quaedam praemittere sive ut laborem legentibus commendent suum, sive ut instituti a se operis rationem exponant. Quem morem neque penitus convellere, neque omnino custodire propositum est. Quid enim necesse est librum extollere, quem et dignitas auctoris, et ipsa per se doctrinae commendat utilitas? Divina in eo tractantur officia, ritusque quibus illa celebrantur: in quibus inest, Augustino teste (epist. 119, ad Januar., c. 7; lib. IX Conf., c. 7; serm. 16; inter Paris.) , quaedam eloquentia salutaris admonendo discentium affectui accommodata, qua frigidus a calore Spiritus Dei excitatur animus, dum fides quae oculum habet in corde, ad id quod accipit visibili lumine, gaudet invisibili veritate. Horum vero expositionem tanti fecit idem eximius, neque satis unquam laudandus Ecclesiae doctor, ut eam universi mundi hujus imperiis, etiam inusitata felicitate pacatis, praeferendam esse censuerit (epist. 119, ad Januar., c. 16) . Haec cogitanti dudum in votis fuerat, ut distractum jam, neque facile obvium Joannis Abrincensis primum episcopi, dein archiepiscopi Rotomagensis, opus iterum prodiret in lucem: ne nativo decore nudari patriam, et scriptione perutili plerosque carere contingeret. Verum cum non satis ex animi sententia procederet eventus, tacitus felicioris exspectabam opem, qui imperfecto operi ultimam imponeret manum, et multis truncato partibus faceret medicinam. Cum inter haec audio typographum ad novam hujus editionem se accingere, pupugit ea res animum, reluctantemque impulit eo vehementius, quod typographus consilium suum clam me esse noluit, sed hortatus est ut operam adjungerem meam. Illiberalis visum esset animi eam opportunitatem, quam ad optatum negotium administrandum dabat Deus, corruptam sinere, neque in illud pro virili parte incumbere. Unum me morabatur coeptisque obstabat, quod etsi non indiligenter amicorum lustraram bibliothecas et scrinia excusseram, nullum tamen numeris omnibus absolutum, imo ne melierem quidem Salicosano codicem nancisci licuerat. Quare diversus animi, quid consilii caperem fluctuabam, ut enim sapienter monet Theodoricus rex apud Cassiodorum (lib. IV Var., epist. 31) , ad finem debet perducere quae prudentum intentio visa est suscepisse; defectus namque rerum aut consilium titubare, aut vires arguit defecisse, quia sicut perfectam laudem ad finem perducta pariunt, ita vituperationem generant quae in mediis conatibus aegra deseruntur. Sed quamvis exitus labor ille non habuerit expetitos, non despondit tamen animum, et quod priore via parum prospere cesserat, altera aggredi statui. Itaque exquisitis undequaque veteribus ad Rotomagensis Ecclesiae usum codicibus manuscriptis, qui plerumque verbis Joannis Abrincensis ita consonant, ut non ovum ovo similius esse videatur: eorum subsidio varios ejus locos illustrari, et quaedam quae in edito deerant libro, in margine suppleri posse, verba cogitavi. Neque fefellit opinio. Sacrarum enim vestium expositionem quae in fine editi libri exstabat mutila, integram reperimus in expositionis divinorum officiorum codice ms. annorum 500, quem benigne pro suo more concessit V. cl. Emericus Bigotius. Neque hic stetit viri non minus humanitatis dote quam eruditionis et natalium splendore conspicui in me benevolentia: nam instructissimae bibliothecae suae copiam fecit, neque aliquid habuit reconditum ad eam rem pertinens, quo me non uti tanquam re mea voluerit. Praestitit praeterea ritualem Ecclesiae Rotomagensis librum ms. annorum circiter ducentorum, ex quo sacrarum octo processionum ritus exscripsi, earum scilicet quae fiunt die Dominica Palmarum ad Sanctum Gildardum, in qua defertur corpus Christi in feretro reconditum, die sancto Marco sacra, tribus Rogationum, et ascendentis in coelum Christi, ut captivam duceret captivitatem, cui recens absolutus interest reus; die solemni corporis Christi, et in festivitate S. Audoeni, qua cathedralis ecclesiae clerus ad ejusdem sancti basilicam progreditur. Si quae autem occurrant variae discrepantesque lectiones, eas in margine, ex cathedralis ecclesiae ordinario ms. in ejus sacrario servato, notatas lector inveniet.
 
 
-[0017C] {#pl.147.0017c}
+[17C] {#pl.147.17c}
 Ex eodem pariter varios excerpsi ritus, qui jam in metropolitana ecclesia nonnullisque paroecialibus servantur ecclesiis, quorum tamen non meminit auctor noster. Ad hos confugere licebit iis qui matrem ecclesiam sacrorum rituum ducem sequi voluerint, omnemque ex ejus exemplo, ut par est, exsorbere, si quae inciderit, difficultatem, servatis tamen primum caeremoniis in rituali praescriptis.
 
 
-[0017D] {#pl.147.0017d}
+[17D] {#pl.147.17d}
 Ex eodem et ordinario ms. Bigotiano sancti chrismatis et sancti olei desumptas benedictiones exhibemus.
 Necnon ex eodem Bigotiano codice ordinem in lotione pedum tum pauperum, tum clericorum; officium missae siccae, ut vocant, in die Parasceves celebrari solitum; et ejectionis et reconciliationis poenitentium ritum, quem utrumque, quia ad eamdem rem pertinet, simul repraesentamus.
 
 
-[0018A] {#pl.147.0018a}
+[18A] {#pl.147.18a}
 Ex antiquo pontificali ms. bibliothecae cathedralis annorum ut minimum 700 adjunximus allocutionem archidiaconi ad D. archiepiscopum pro absolutione poenitentium, quae incipit: Adest tempus, et legitur in cathedrali ecclesia Rotomagensi; iis concepta est verbis quae paternam omnino benignitatem pietatemque spirant. Differt ab ea quae habetur in Ordine Romano, neque hactenus, quod sciam, in lucem emissa est.
 Excipit hanc tabula paschalis quae cereo paschali affixa fuit anno Domini 1678. Eam scribere scribendamve curare ad ecclesiae cathedralis cancellarium pertinet. Idem est quotannis in ea tenor verborum, mutanturque tantummodo notae arithmeticae sive numerales.
 
 
-[0018B] {#pl.147.0018b}
+[18B] {#pl.147.18b}
 Varios insuper deprompsimus ritus ex rituali ms. ecclesiae cathedralis ducentorum, plus minus, annorum, qui quia jam obsoleti sunt et inusitati, ideo eos a superioribus, de quibus locuti sumus, sejunximus.
 Hos inter eminent officium infantum, officium stellae, et officium sepulcri, quorum meminit Joannes, et quorum damus ritus, verba cantumque, quae omnia sumpsimus ex duobus mss. codicibus bibliocae Bigotianae annorum circiter 200, ad usum ecclesiae Rotomagensis. Haec officia pluribus in provinciis usu recepta erant, de his enim scribunt Joannes Belethus, Guillelmus Durandus et alii rerum sacrarum tractatores.
 
 
-[0018C] {#pl.147.0018c}
+[18C] {#pl.147.18c}
 Suppeditavit nobis vetus Pontificale bibliothecae cathedralis 700 annorum ordinationem episcopi in provincia Neustriaca, una cum caeremoniis precibusque super eum in ejus consecratione recitandis, meminitque Ecclesiae Rotomagensis dum a consecrando hanc professionem exigit: Vis sanctae Ecclesiae Rotomagensi, etc.
 In hujus Pontificalis fine eorum nomina continentur, quos aut citari, aut etiam excommunicari oportebat, quos inter recensentur monachi proprietarii; quae referre extra rem esse non credidimus.
 Episcopalem admonitionem ad ordinandos habuimus ex Pontificali ms. bibliothecae cathedralis annorum 300, in quo multa observatione digna reperiuntur. Prae caeteris quod ad subdiaconatus 18 annos, ad diaconatus 20, ad sacerdotii ordinem 24 et 25 requirat.
 
 
-[0018D] {#pl.147.0018d}
+[18D] {#pl.147.18d}
 Insuper ex eodem damus benedictionem abbatis cum omnibus precibus super abbatem ordinandum fundendis, in qua mentio fit obedientiae episcopis exhibendae, quamque in conspectu ecclesiae pollicebantur abbates. Sub ejus finem habetur hujus professionis obedientiae formula, quae forte eadem est quam Hugo Ambianensis, archiepiscopus Rotomagensis, exigere solebat, sicut ab Innocentio II in concilio Remensi mandatum fuerat.
 Necnon ex eodem ordinationem abbatis canonicorum et abbatissae sanctimonialium desumpsimus.
 Excipiendae pariter visae sunt tres antiquae benedictiones pontificales ex vetustissimo pontificali ms. 700 saltem annorum bibliothecae cathedralis. Prima est in dissolutione synodi, cujus tres priores versus exstant in Ordine Romano. Duarum posteriorum primam continet codex infra missam quae in Nativitate Domini celebratur media nocte, alteram infra missam Sabbati sancti. Ejusmodi benedictiones impertiri solebat episcopus infra missarum solemnia, antequam haec verba proferret: Pax Domini sit semper vobiscum (vide BONA, lib. II Rer. liturg., c. 16) . Supradictae non habentur in sancti Gregorii Sacramentorum libro.
 
 
-[0019A] {#pl.147.0019a}
+[19A] {#pl.147.19a}
 Quibus subnectendam credidimus institutionem canonici regularis prioratus S. Laudi Rotomagensis, ex processionali ms. et collectario hujus domus transsumptam. Uterque codex aetatem praesefert annorum 160. Ex ea institutione patet annuam probationem non fuisse requisitam, sed postquam susceptus fuerat candidatus, cum positis vestibus saecularibus, regulares induisse. Eae erant talaris tunica, lineum indumentum et caputium: de birreto, et almutia quae nunc sinistro brachio imponitur nulla fit mentio. Deinde fusis nonnullis precibus, professionem emittebat hac verborum forma praeconceptam: Ego frater N. offerens trado me ipsum divinae pietati in ecclesia B. Laudi serviturum secundum regulam S. Augustini, et promitto obedientiam domno N. priori praefatae ecclesiae, et successoribus ejus canonice intrantibus. Exinde admissus ad osculum prioris et sociorum, jurejurando firmabat se ordinis statuta servaturum, et arcana capituli secum habiturum, neque cuiquam extraneo patefacturum. Ubi observare licet eos tum assiduitatem, seu ut vocant, stabilitatem in eadem domo fuisse professos.
 
 
-[0019C] {#pl.147.0019c}
+[19C] {#pl.147.19c}
 Viam parat haec institutio ad ordinarium, sive vetus rituale totius anni ad usum canonicorum regularium ejusdem ecclesiae, quod in multis scriptori nostro consentiens est. Canonici enim regulares, ne parum eis nomen congrueret suum, viderenturque minus canonibus obsequentes (concil. Venet. a. 465, c. 15; Epaon. a. 517, c. 27; Gerund. a. 517, c. 1; Bracar. II, a. 563, c. 1; Tolet. IV, a. 633, c. 2; Tolet. XI, c. 3; Rotomag. a. 1189, c. 1) , quibus cautum erat ut ordinem quem ad celebranda divina officia observant metropolitani comprovinciales custodiant, ad dioecesanos ritus se conformabant, idem recitabant officium, eosdem psalmos hymnosque concinebant, additis etiam ad finem antiphonarum canoris repetitionibus quas pneumata vulgo vocant. Summa denique erat eorum cum cathedralis ecclesiae Rotomagensis canonicis societas atque consensio, ut ex variis ordinarii hujus locis perspicuum fiet. Quadringentorum est annorum codex quod indicant tum character quo exaratus est, tum quod cum omnes sigillatim ferias recenseat, praetermittit tamen festivitates SS. Brunonis, Dominici, Francisci, Ludovici Francorum regis, imo et corporis Christi diem festum, cujus loco feria quinta post diem Dominicam sanctissimae Trinitati sacram (cui dedicata fuit haec ecclesia) officium de feria fieri indicat. Majorem praeterea huic codici auctoritatem conciliat quod qui eum exscripsit, ex antiquioribus libris illum se transtulisse in praefatione significat. Illud in eo prae caeteris observatione dignum, quod apud canonicos regulares usu receptum erat, ut diebus hebdomadae sanctae aliorumque per annum solemnium pervigilio ad celebranda religiosius quae recolebant mysteria brevibus mutuisque se cohortationibus accenderent, et per adventum a carnibus et sagimine abstinerent.
 
 
-[0020A] {#pl.147.0020a}
+[20A] {#pl.147.20a}
 Expositionem Canonis missae et divinorum officiorum incerti auctoris nunquam antea editam, et quae in multis Joanni nostro congruit, tradidit nobis ex bibliotheca Bigotiana codex ms. annorum 500; ejus auctor et antiquus et in Amalarii lectione adeo versatus est, ut ejus breviator merito dici possit. Breves notas adjecimus quae ejus intelligentiam juvarent. Ex hoc codice eam partem expositionis sacrarum vestium hausimus, quam desiderari in edito libro supra monuimus; quam tamen hic exstare passi sumus, neque suo loco avulsam contextui Joannis inseruimus, ne dicti codicis series interturbaretur, quam, ut exstat, bona fide repraesentare potius habuimus.
 
 
-[0020B] {#pl.147.0020b}
+[20B] {#pl.147.20b}
 Post haec instrumenta duarum celeberrimarum fundationum capellanorum scilicet collegii Albanensis ex tabulario archiepiscopatus, et collegii Clementinorum ut vocant, ex ejus chartophylacio, excerpta ideo addidimus, quia divinum officium cantatio eorum semper (Psal. LXX) , horumque portio est septies in die confiteri Domino (Psal. CXVIII) et psallere nomini Altissimi (Psal. IX) . Primum horum collegium Petrum de Colle-Medio Rotomagensem primo archiepiscopum eximiis suis statutis notissimum, dein cardinalem et episcopum Albanensem agnovit auctorem anno Domini 1245; alterum anno 1350 erectum Petro Rogerio, qui ex Rotomagensi archiepiscopo summus demum pontifex electus est, dictusque Clemens VI, gaudet conditore. Capellani vero sic ab utroque instituti sunt ut in divinis exsequendis officiis accedant canonicis adjutores, non ut canonici, quod forte arbitrantur, ab illis celebrandis se liberos factos putent; cantabiles enim sunt iis justificationes Dei in domo sanctificationis ejus (Psal. CXVIII; Isai. LXIV) , quibus insistere eo magis tenentur, quo jussit eos divina officia per se, non per substitutos, obire concilium Tridentinum sess. 24, De ref., c. 12. Cum insuper Christus eos increpaverit, qui alligant onera gravia et importabilia, imponuntque ea in humeros hominum, quae nolunt digito movere (Matth. XXIII, 4) . Inter ea quae in his monimentis observanda veniunt non infimum locum tenet, quod eo etiam tempore communem in cibo, potu, somno cultuque vitam clerici vixerint, quae aliquandiu interrupta feliciter restituta fuerat die 1 Aprilis, anno 1666, et tam sapienter omnia disposi mensae frugali sacra lectio non deesset; eam tandem mense Decembri anno 1668 diremptam et destructam dolemus.
 
 
-[0021A] {#pl.147.0021a}
+[21A] {#pl.147.21a}
 Sex praeterea sermones, primum de observantia qua populi pastores colere debent, et de officio pastorum clericorumque caeterorum; reliquos demum quinque, qui de munere agunt, quod incumbit pastoribus, docendi populi, perditosque hominum mores et scelera arguendi; de sanctitate qua eminere sacerdotes, quamque integram et intactam custodire debent etiam a tempore suscepti baptismatis; quibus dotibus virtutibusque ornari, quae vitia tum ipsi tum inferioris ordinis clerici vitare teneantur, quibus a sacerdotio defectibus arceantur, quod sacerdotes non verbo solum, sed opere simul et exemplo oporteat praedicare, scientia praeditos esse qua alios doceant, peccata peccantesque gravibus verbis sine timore sed cum fiducia increpare, paratos denique esse conveniat ad vitam pro commissarum sibi ovium salute profundendam, adeo persecutionem mortemve formidare ab eorum sorte alienum est. Demum postquam quibus teneantur astricti officii sui vinculis edocuit, ad perpendendam impositi sibi oneris gravitatem his verbis, Considerate ergo onus vestrum, auctor hortatur. Quis ille fuerit quaeri potest, cum nomen auctoris prae se non ferant: Si quid in re dubia conjicere licet, forte fuerit Ivo Carnotensis episcopus. Nam inter eos de quibus loquimur tres alii exstant in nostro codice ms. bibliothecae Bigotianae 500 annorum, qui jam sub ejus nomine non semel prodierunt; loquendi praeterea genus idem, dictioque consimilis iis sermonibus quos de rebus ecclesiasticis edidit Ivo, praesertim sermones de pastoribus cum eo quem habuit ille in die festo cathedrae S. Petri congruunt. Alia quae consonant referre supervacaneum duximus, tum ne lectori fastidium pareremus, tum quia id facile studiosus experietur. Certe diffiteri nemo potest quin ii sint alicujus episcopi, loquitur enim ad sacerdotes tanquam potestatem habens, et quasi rationem de eorum regimine redditurus, quo fit ut synodici sermones esse videantur; suum tamen ea in re judicium cuique sit liberum per me licet, quibus ducti argumentis ea opinione teneamur, exposuisse satis habemus. Neminem, opinor, pigebit operae in iis legendis positae, cum nondum editi fuerint, monitisque abundent minime contemnendis.
 
 
-[0021D] {#pl.147.0021d}
+[21D] {#pl.147.21d}
 Expositionem baptismatis et Eucharistiae ex eodem codice ms. subjunximus.
 His qui de disciplina agunt sermonibus, appendicis instar induximus in animum annecti posse statutum synodale Bajocense anno 1518 sub reverendo in Christo Patre D. Ludovico de Canossa editum, et tunc typis Gothicis excusum; simulque Ebroicense anno 1576 promulgatum a Claudio de Sainctes, qui concilio Tridentino interfuerat, necnon et provinciali Rotomagensi anno 1581, cujus canones in ordinem redegerat, patriaeque linguae in rudiorum gratiam reddiderat. Virum hunc eximium Spiritu Dei ductum fuisse, domusque ejus zelo exaestuasse decreta probant, in quibus ubique emicat eloquium Dei ignitum vehementer, et depravatos cleri populique mores castigandi, ac devios a fide fratres in unum summi pastoris ovile adducendi desiderium ingens. Praedictis statutis pretium etiam fecit raritas, quae gratiam semper inveniens (ut Tertulliani verbis loquar) concupiscentiam concitat habendi (lib. I De cultu fem., c. 9) ; concitavit enim vero in viris illius dioecesis pietate doctrinaque insignibus, quorum adducti precibus ea hic exhibemus.
 
 
-[0022A] {#pl.147.0022a}
+[22A] {#pl.147.22a}
 Ultimum ideo occupant locum ii ritus qui in cathedrali ecclesia coram D. archiepiscopo celebrantur, quia et tempore posteriores, et vernacule editi sunt: constituti fuerant anno Domini 1632, die Martis sexta Aprilis, capitulo congregato per juramentum et domos. Hos ex ejusdem capituli monimentis excerptos hic tradimus.
 
 
-[0022B] {#pl.147.0022b}
+[22B] {#pl.147.22b}
 Ex his omnibus, aliisque veteribus, sed editis, tum Rotomagensis, tum comprovincialium ecclesiarum libris notas confecimus, quas ii viri quorum consiliis non parere religio fuisset, necessarias judicaverunt ad majorem auctoris nostri elucidationem (cujus utinam libros de stola et dedicatione ecclesiae, necnon manipulo reperire et edere potuissemus, de quibus loquitur scripta ad eum epistola Lanfrancus) eas Joannis libro subjecimus iis intertextas, quas Joannes Prevotius, nunquam sine honore nominandus, in idem opus e ms. Salicosano codice erutum ediderat (in Collect. concil. Rotomag., p. 78) ; ut autem erudito viro sua laus integra constet, Prevotianas distinximus his characteribus Pr. dignoscendas, quibus epistolam ejusdem ad D. Franciscum II Rotomagensem archiepiscopum adjunximus. De nostris nihil dicimus, auris enim viri dicta adjudicat et probat ut habetur apud Job (Job XII et XXXIV) . Stylus simplex nihil habet affectati nitoris, sed non ideo forte minus rebus sacris exponendis idoneus: Quid enim prodest clavis aurea, si aperire quod volumus non potest? aut quid obest lignea si hoc potest? quando nil quaerimus nisi patere quod clausum est (S. AUGUST. lib. IV De doct. Christ., c. 11) . Dictio certe placuit amicis sive illi examine non fallunt, sive charitate falluntur, cupimus autem ut caeteri sic censeant. Erunt forte qui minuta nimis et ipso usu trita observari querantur; verum omnia haec illi sibi dicta non putent suique similibus, sed iis qui ritus nostros omnino non norunt, suntque tam in nostris moribus peregrini, quam a nostro jure sunt liberi; cogitent mendicum esse fluviorum cursum qui illustrium tantum satiare valet ardorem, meminerintque apostolum non solum infirmis infirmum, sed et omnibus omnia factum. Alii forsan antiquis nos nimis inhaerere moribus criminabuntur, sed Moribus antiquis res stat Romana virisque. et ipsa antiquitas, ut habet commentarius Ambrosiastes (in cap. III Epist. II ad Timoth.) , robur est novitatis. Veteres porro sic veneramur referimusque ritus, ut usitatos quos praescripsere praesules nostri nunc servemus colamusque ex animo, divini memores oraculi: Non contemnas cum senuerit mater tua (Prov. XXIII) . Si tamen alicubi labi contigerit (homines enim sumus, humani nihil a nobis alienum putamus) lubet sic cum Hieronymo denuntiare (S. HIER., l. I in Mich., c. 2) : A quolibet cupio discere quod ignoro, libenter me discipulum ejus profitebor, dummodo doceat et non detrahat; nihil enim tam facile quam otiosum de aliorum labore disputare. Unumque votum nostrum erit quod fuit quondam S. Augustini: Doleat in me fraternus animus (ait ille Deum alloquens [lib. X Conf., c. 4] ) quod dolendum doces, animus ille hoc faciat fraternus, non extraneus cujus os loquitur vanitatem; fraternus ille qui cum approbat me gaudet de me, cum autem improbat me contristatur pro me, quia sive approbet me, sive improbet me, diligit me. Prolixam jam satis praefationem non aliis quam Salviani verbis juvat concludere (SALVIAN. in epist. ad Salonium ): Requiret forsitan aliquis quis ille auctor sit: potest hoc quidem quaeri, et recte quaeritur si inquisitio valet ad fructum aliquem pervenire. Caeterum si infructuosa est, quid necesse est ut laboret curiositas cum profectum curiositatis non sit habitura cognitio? In omni enim volumine profectus magis quaeritur lectionis quam nomen auctoris; et ideo si profectus est in lectione, et habet quisquis ille est quod potest instruere lecturos, quid ei cum vocabulo quod juvare non potest curiosos? Dein studiosi silentii reddens rationes: Prima, inquit, veniens a mandato Dei quo praecipimur vitare omnibus modis terrestris gloriae vanitatem, ne dum humanae laudis aurulam quaerimus, praemium coeleste perdamus. Secunda causa: Scilicet ne auctoritatem salubribus scriptis personae suae parvitas derogaret, omnia enim amodo dicta tanti existimantur, quantus est ipse qui dixit. Siquidem tam imbecillia sunt judicia hujus temporis, ac pene tam nulla, ut qui legunt non tam considerent quid legant quam cujus legant, nec tam dictionis vim atque virtutem quam dictatoris cogitent dignitatem. Idcirco igitur scriptor ille abscondi et latitare omnibus modis voluit, ne scripta quae in se habent plurimum salubritatis, minora forsitan fierent per nomen auctoris. Demum his verbis cum eo concludimus, et lectorem precamur ut oret Dominum Deum nostrum, et orando impetret ut libellus pro ecclesia Christi conscriptus tantum apud Deum scriptori suo prosit, quantum eum prodesse ipse omnibus cupit. Vale.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 ( ROTOMAGI. Impensis et typis Bonaventurae Lebrun, typographi et bibliopolae, in area Palatii, sub signo S. Bonaventurae, cum approbatione doctorum et privilegio regis. M. DC. LXXIX.)

@@ -1,17 +1,17 @@
 ---
-id: pl.207.7493
-sigla: pl.207.booklet-on-the-art-of-letter-writing
+id: pl.207.7493.la
+work: pl.207.7493
 title: "Booklet on the Art of Letter-Writing"
-work: "Booklet on the Art of Letter-Writing"
 creator: "Peter of Blois"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207–1128B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7493.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Booklet on the Art of Letter-Writing
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Peter of Blois  
 **Series**: PL 207  
 **Columns**: 207–1128B  
-
 [207] {#pl.207.207}
 Libellus de arte dictandi
 LIBELLUS DE ARTE DICTANDI.

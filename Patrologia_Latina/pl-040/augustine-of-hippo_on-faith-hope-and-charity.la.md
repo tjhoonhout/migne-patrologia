@@ -1,17 +1,17 @@
 ---
-id: pl.040.2772
-sigla: pl.40.on-faith-hope-and-charity
+id: pl.040.2772.la
+work: pl.040.2772
 title: "On Faith, Hope, and Charity"
-work: "On Faith, Hope, and Charity"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2772.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Faith, Hope, and Charity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De fide, spe et charitate
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI ENCHIRIDION AD LAURENTIUM SIVE DE FIDE, SPE ET CHARITATE LIBER UNUS .
@@ -28,7 +27,7 @@ S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI ENCHIRIDION AD LAURENTIUM SIVE DE FIDE
 CAPUT PRIMUM.
 
 
-[0231] {#pl.40.0231}
+[231] {#pl.40.231}
 1. Sapientiae verae donum exoptat Laurentio. Dici non potest, dilectissime fili Laurenti, quantum tua eruditione delecter, quamque te cupiam esse sapientem: non ex eorum numero de quibus dicitur, Ubi sapiens? ubi scriba? ubi conquisitor hujus saeculi? Nonne stultam fecit Deus sapientiam hujus mundi (I Cor. 1, 20) ! sed ex eorum de quibus scriptum est, Multitudo sapientium sanitas est orbis terrarum (Sap. VI, 26) ; et quales vult Apostolus fieri, quibus dicit, Volo autem vos sapientes quidem esse in bono, simplices autem in malo (Rom. XVI, 19) . [Sicut autem nemo a se ipso esse potest; ita etiam nemo a se ipso sapiens esse potest, sed ab illo illustrante, de quo scriptum est, Omnis sapientia a Deo est 5 (Eccli. I, 1) .]
 
 ### CAPUT II.
@@ -38,7 +37,7 @@ Sapientia hominis, pietas. Hominis autem sapientia pietas est. Habes hoc in libr
 ### CAPUT III.
 
 
-[0232] {#pl.40.0232}
+[232] {#pl.40.232}
 CAPUT III.
 Deum coli fide, spe et charitate. Hic si respondero, fide, spe, charitate colendum Deum; profecto dicturus es, brevius hoc dictum esse quam velles: ac deinde petiturus ea tibi breviter explicari, quae ad singula tria ista pertineant; quid credendum scilicet, quid sperandum, quid amandum sit. Quod cum fecero, ibi erunt omnia illa quae in epistola tua quaerendo 6 posuisti: cujus exemplum si est penes te, facile est ut ea revolvas et relegas 7 ; si autem non est, commemorante me recolas.
 
@@ -49,7 +48,7 @@ Quaestiones Laurentii. Responsiones Angustini. Vis enim tibi, ut scribis, librum
 ### CAPUT V.
 
 
-[0233] {#pl.40.0233}
+[233] {#pl.40.233}
 CAPUT V.
 Responsio ad q. 3 et ad q. 4. Cum autem initio fidei quae per dilectionem operatur, imbuta mens fuerit, tendit bene vivendo etiam ad speciem pervenire, ubi est sanctis et perfectis cordibus nota ineffabilis pulchritudo, cujus plena visio est summa felicitas. Hoc est nimirum quod requiris, quid primum, quid ultimum teneatur: inchoari fide, perfici specie. Haec etiam totius definitionis est summa. Certum vero propriumque fidei catholicae fundamentum Christus est: Fundamentum enim aliud, ait Apostolus, nemo potest ponere, praeter id quod positum est, quod est Christus Jesus (I Cor. III, 11) . Neque hoc ideo negandum est proprium fundamentum esse fidei catholicae, quia putari potest aliquibus haereticis hoc nobiscum esse commune. Si enim diligenter quae ad Christum pertinent cogitentur, nomine tenus invenitur Christus apud quoslibet haereticos, qui se christianos vocari volunt; re ipsa vero non est apud eos. Quod ostendere nimis longum est; quoniam commemorandae sunt omnes haereses, sive quae fuerunt, sive quae sunt, sive quae potuerunt 11 esse sub vocabulo christiano, et quam sit hoc verum per singulas quasque monstrandum. Quae disputatio tam multorum est voluminum, ut etiam infinita videatur.
 
@@ -60,7 +59,7 @@ Quod mole exiguum possit manu contineri. Tu autem Enchiridion a nobis postulas, 
 ### CAPUT VII.
 
 
-[0234] {#pl.40.0234}
+[234] {#pl.40.234}
 CAPUT VII.
 2. Symbolum et oratio dominica complectuntur fidem, spem et charitatem. Nam ecce tibi 13 est Symbolum et dominica oratio; quid brevius auditur aut legitur? quid facilius memoriae commendatur? Quia enim de peccato, gravi miseria premebatur genus humanum, et divina indigebat misericordia, gratiae Dei tempus propheta praedicens ait, Et erit; omnis qui invocaverit nomen Domini, salvus erit (Joel II, 32) : propter hoc oratio 14 . Sed Apostolus cum ad ipsam gratiam commendandam hoc propheticum commemorasset testimonium, continuo subjecit, Quomodo autem invocabunt, in quem non crediderunt (Rom. X, 14) ? propter hoc Symbolum. In his duobus tria illa intuere: fides credit, spes et charitas orant. Sed sine fide esse non possunt; ac per hoc et fides orat. Propterea quippe dictum est, Quomodo invocabunt, in quem non crediderunt?
 
@@ -71,14 +70,14 @@ Generalis explicatio fidei, spei et charitatis, et earum nexus. Quid autem spera
 ### CAPUT IX.
 
 
-[0235] {#pl.40.0235}
+[235] {#pl.40.235}
 CAPUT IX.
 3. Quid credendum, servato Symboli ordine, deinceps explicatur. Non opus esse curiosa inquisitione rerum naturalium. Christiano sufficere si credat a summe bona Trinitate omnia creata esse, eaque bona. Cum ergo quaeritur quid credendum sit quod ad religionem pertineat, non rerum natura ita rimanda est, quemadmodum ab eis quos physicos Graeci vocant: nec metuendum est 22 , ne aliquid de vi et numero elementorum, de motu atque ordine et defectibus siderum, de figura coeli, de generibus et naturis animalium, fruticum, lapidum, fontium, fluminum, montium, de spatiis locorum et temporum, de signis imminentium tempestatum, et alia sexcenta de iis rebus quas illi vel invenerunt vel invenisse se existimant, christianus ignoret; quia nec ipsi omnia repererunt tanto excellentes ingenio, flagrantes studio, abundantes otio, et quaedam humana conjectura investigantes, quaedam vero historica experientia perscrutantes, et in eis quae se invenisse gloriantur, plura opinantes potius quam scientes. Satis est christiano rerum creatarum causam, sive coelestium sive terrestrium, sive visibilium sive invisibilium, non nisi bonitatem credere Creatoris, qui est Deus unus et verus; nullamque esse naturam quae non aut ipse sit, aut ab ipso: eumque esse Trinitatem, Patrem scilicet, et Filium a Patre genitum, et Spiritum sanctum ab eodem Patre procedentem 23 , sed unum eumdemque Spiritum Patris et Filii.
 
 ### CAPUT X.
 
 
-[0236] {#pl.40.0236}
+[236] {#pl.40.236}
 CAPUT X.
 Contra Manichaeorum haeresim de origine mali. Ab hac summe 24 et aequaliter et immutabiliter bona Trinitate creata sunt omnia, et nec summe, nec aequaliter, nec immutabiliter bona, sed tamen bona etiam singula: simul vero universa valde bona (Gen. I, 31) ; quia ex omnibus consistit universitatis admirabilis pulchritudo.
 
@@ -93,14 +92,14 @@ CAPUT XII.
 ### CAPUT XIII.
 
 
-[0237] {#pl.40.0237}
+[237] {#pl.40.237}
 CAPUT XIII.
 Nullum malum, nisi quod et bonum sit. Ac per hoc nullum est quod dicitur malum, si nullum sit bonum. Sed bonum omni malo carens, integrum bonum est; cui verum inest malum, vitiatum vel vitiosum bonum est: nec malum unquam potest esse ullum, ubi bonum est nullum. Unde res mira conficitur, ut quia omnis natura, in quantum natura est, bonum est, nihil aliud dici videatur, cum vitiosa natura mala esse natura dicitur, nisi malum esse quod bonum est: nec malum esse, nisi quod bonum est; quoniam omnis natura bonum est, nec res aliqua mala esset, si res ipsa quae mala est, natura non esset. Non igitur potest esse malum, nisi aliquod bonum. Quod cum dici videatur absurde, connexio tamen ratiocinationis hujus velut inevitabiliter nos compellit hoc dicere. Et cavendum est, ne incidamus in illam propheticam sententiam, ubi legitur: Vae iis qui dicunt quod bonum est malum, et quod malum est bonum; qui dicunt tenebras lucem, et lucem tenebras; qui dicunt dulce amarum, et amarum dulce (Isai. V, 20) . Et tamen Dominus ait: Malus homo de malo thesauro cordis sui profert mala (Matth. XII, 35) . Quid est autem malus homo, nisi mala natura; quia homo natura est? Porro si homo aliquod bonum est, quia natura est, quid est malus homo, nisi malum bonum? Tamen cum duo ista discernimus, invenimus nec ideo malum quia homo est, nec ideo bonum quia iniquus est; sed bonum quia homo, malum quia iniquus. Quisquis ergo dicit, Malum est hominem esse; aut, Bonum est iniquum esse: ipse incidit in propheticam illam sententiam, Vae iis qui dicunt quod bonum est malum, et quod malum est bonum. Opus enim Dei culpat, quod est homo: et vitium hominis laudat, quod est iniquitas. Omnis itaque natura, etiamsi vitiosa est, in quantum natura est, bona est; in quantum vitiosa est, mala est.
 
 ### CAPUT XIV.
 
 
-[0238] {#pl.40.0238}
+[238] {#pl.40.238}
 CAPUT XIV.
 Bonum et malum, licet contraria, simul in eadem re esse posse. Ex bonis mala, et in bonis. Quapropter in iis contrariis quae mala et bona vocantur, illa dialecticorum regula deficit, qua dicunt nulli rei duo simul inesse contraria. Nullus enim aer simul est et tenebrosus et lucidus: nullus cibus aut potus simul dulcis et amarus: nullum corpus simul ubi album, ibi et nigrum; nullum simul ubi deforme, ibi et formosum. Et hoc in multis ac pene in omnibus contrariis reperitur, ut in una re simul esse non possint. Cum autem bona et mala nullus ambigat esse contraria, non solum simul esse possunt, sed mala 32 omnino sine bonis et nisi in bonis esse non possunt: quamvis bona sine malis possint. Potest enim homo vel angelus non esse injustus; injustus autem non potest esse nisi homo vel angelus: et bonum quod homo, bonum quod angelus; malum quod injustus. Et haec duo contraria ita simul sunt, ut si bonum non esset in quo malum esset 33 , prorsus nec malum esse potuisset: quia non modo ubi consisteret, sed unde oriretur corruptio non haberet, nisi esset quod corrumperetur; quod nisi bonum esset, nec corrumperetur; quoniam nihil est aliud corruptio, quam boni exterminatio. Ex bonis igitur mala orta sunt, et nisi in aliquibus bonis non sunt: nec erat alias unde oriretur ulla mali natura. Nam si esset, in quantum natura esset, profecto bona esset: et aut incorruptibilis natura magnum esset bonum, aut etiam natura corruptibilis nullo modo esset nisi aliquod bonum, quod bonum corrumpendo posset ei nocere corruptio.
 
@@ -115,35 +114,35 @@ CAPUT XVI.
 ### CAPUT XVII.
 
 
-[0239] {#pl.40.0239}
+[239] {#pl.40.239}
 CAPUT XVII.
 Error quid sit. Non omnis error noxius. Augustini error felix in bivio. Quamvis enim error quanta possumus cura cavendus sit, non solum in majoribus, verum etiam in minoribus rebus, nec nisi rerum ignorantia possit errari; non est tamen consequens ut continuo erret quisquis aliquid nescit, sed quisquis se existimat scire quod nescit: pro vero quippe approbat falsum, quod est erroris proprium. Verumtamen in qua re quisque erret, interest plurimum. Nam in una eademque re et nescienti sciens, et erranti non errans, recta ratione praeponitur. In diversis autem rebus, id est, cum iste sciat alia, ille alia; et iste utiliora, ille minus utilia, vel etiam noxia: quis non in eis quae ille scit, ei praeferat nescientem? Sunt enim quaedam quae nescire quam scire sit melius. Itemque nonnullis errare profuit aliquando, sed in via pedum, non in via morum. Nam nobis ipsis accidit ut in quodam bivio falleremur, et non iremus per eum locum ubi opperiens transitum nostrum Donatistarum manus armata subsederat 34 : atque ita factum est ut eo quo tendebamus, per devium circuitum veniremus; cognitisque insidiis illorum, nos gratularemur errasse, atque inde gratias ageremus Deo. Quis ergo viatorem sic errantem sic non erranti latroni praeponere dubitaverit? Et fortasse ideo apud illum summum poetam loquens quidam miser amator, Ut vidi (inquit), ut perii, ut me malus abstulit error! (Virgil. Eclog. 8, v. 41.) quoniam est et error bonus, qui non solum nihil obsit, verum etiam prosit aliquid. Sed diligentius considerata veritate, cum aliud nihil sit errare, quam verum putare quod falsum est, falsumque quod verum est; vel certum habere pro incerto, incertumve pro certo, sive falsum, sive sit verum; idque tam sit in animo deforme atque indecens, quam pulchrum et decorum esse sentimus, vel in loquendo, vel in assentiendo, Est, est, Non, non (Matth. V, 37) : profecto et ob hoc ipsum est vita misera ista qua vivimus, quod ei nonnunquam, ut non amittatur, error est necessarius. Absit ut talis sit illa vita, ubi est animae nostrae ipsa veritas vita: ubi nemo fallit, fallitur nemo. Hic autem homines fallunt atque falluntur; miserioresque sunt cum mentiendo fallunt, quam cum mentientibus credendo falluntur. Usque adeo tamen rationalis natura refugit falsitatem, et quantum potest devitat errorem, ut falli nolint etiam quicumque amant fallere. Non enim sibi qui mentitur videtur errare, sed alium in errorem mittere credentem sibi. Et in ea quidem re non errat quam mendacio contegit, si novit ipse quid verum sit: sed in hoc fallitur, quod putat sibi suum non obesse mendacium; cum magis facienti quam patienti obsit omne peccatum.
 
 ### CAPUT XVIII.
 
 
-[0240] {#pl.40.0240}
+[240] {#pl.40.240}
 CAPUT XVIII.
 6. Mendacium omne est peccatum, sed aliud alio gravius. Non mentiri qui nesciens falsum dicit, sed potius qui verum dicit quod putat falsum. Verum hic difficillima et latebrosissima gignitur quaestio, de qua jam grandem librum, cum respondendi necessitas nos urgeret, absolvimus: utrum ad officium hominis justi pertineat aliquando mentiri. Nonnulli enim eo usque progrediuntur, ut et pejerare, et de rebus ad Dei cultum pertinentibus ac de ipsa Dei natura falsum aliquid dicere, nonnunquam bonum piumque opus esse contendant 35 . Mihi autem videtur peccatum quidem esse omne mendacium, sed multum interesse quo animo et quibus de rebus quisque mentiatur. Non enim sic peccat ille qui consulendi, quomodo ille qui nocendi voluntate mentitur: aut vero 36 tantum nocet qui viatorem mentiendo in diversum iter mittit, quantum is qui viam vitae mendacio fallente depravat. Nemo sane mentiens judicandus est, qui dicit falsum quod putat verum: quoniam quantum in ipso est, non fallit ipse, sed fallitur. Non itaque mendacii, sed aliquando temeritatis arguendus est, qui falsa incautius credita pro veris habet. Potiusque e contrario, quantum in ipso est, ille mentitur, qui dicit verum quod putat falsum. Quantum enim ad animum ejus attinet, quia non quod sentit hoc dicit, non verum dicit, quamvis verum inveniatur esse quod dicit: nec ullo modo liber est a mendacio, qui ore nesciens verum loquitur, sciens autem voluntate mentitur. Non consideratis itaque rebus ipsis de quibus aliquid dicitur, sed sola intentione dicentis, melior est qui nesciens falsum dicit, quoniam id verum putat, quam qui mentiendi animum sciens gerit, nesciens verum esse quod dicit. Ille namque non aliud habet in animo, aliud in verbo: huic vero qualecumque per se ipsum sit quod ab eo dicitur, aliud tamen clausum in pectore, aliud in lingua promptum est; quod malum est proprium mentientis. In ipsarum autem quae dicuntur consideratione rerum tantum interest, qua in re quisque fallatur sive mentiatur, ut cum falli quam mentiri minus sit malum, quantum pertinet ad hominis voluntatem; tamen longe tolerabilius sit in his quae a religione sunt sejuncta, mentiri, quam in iis sine quorum fide vel notitia Deus coli non potest, falli 37 . Quod ut illustretur exemplis, intueamur quale sit, si quispiam dum mentitur, vivere nuntiet aliquem mortuum; et alius dum fallitur, credat iterum Christum post quamlibet longa tempora moriturum: nonne illo modo mentiri quam isto modo falli imcomparabiliter praestat, multoque minoris mali est in illum errorem aliquem inducere, quam in istum ab aliquo induci?
 
 ### CAPUT XIX.
 
 
-[0241] {#pl.40.0241}
+[241] {#pl.40.241}
 CAPUT XIX.
 Error alius quidem alio perniciosior, sed semper est malus. In quibusdam ergo rebus magno, in quibusdam parvo, in quibusdam nullo malo, in quibusdam nonnullo etiam bono fallimur. Nam magno malo fallitur homo, cum hoc non credit quod ad vitam ducit aeternam, vel hoc credit quod ad mortem ducit aeternam. Parvo autem malo fallitur, qui falsum pro vero approbando incidit in aliquas molestias temporales, quibus tamen adhibita fidelis 38 patientia convertit eas in usum bonum. Velut si quisquam bonum hominem putando qui malus est, aliquid ab eo patiatur mali. Qui vero malum hominem ita bonum credit, ut nihil ab eo patiatur mali, nullo malo 39 fallitur: nec in eum cadit illa prophetica detestatio, Vae iis qui dicunt quod malum est bonum. De ipsis enim rebus quibus homines mali sunt, non de hominibus dictum intelligendum est. Unde qui adulterium dicit bonum, recte arguitur illa voce prophetica. Qui vero ipsum hominem dicit bonum, quem putat castum, nescit adulterum, non in doctrina rerum bonarum et malarum, sed in occultis humanorum fallitur morum; vocans hominem bonum, in quo putat esse quod esse non dubitat bonum 40 , et dicens malum adulterum et bonum castum: sed hunc bonum dicens, nesciendo adulterum esse, non castum 41 . Porro si per errorem evadit quisque perniciem, sicut superius dixi nobis in itinere contigisse, etiam boni aliquid homini errore confertur. Sed cum dico in quibusdam rebus nullo malo aliquem, vel nonnullo etiam bono falli; non ipsum errorem dico nullum malum vel nonnullum bonum; sed malum quo non venitur, vel bonum quo venitur errando, id est, ex ipso errore quid non eveniat vel quid proveniat. Nam ipse per se ipsum error aut magnum in re magna, aut parvum in re parva, tamen semper est malum. Quis enim nisi errans malum neget, approbare falsa pro veris aut improbare vera pro falsis, aut habere incerta pro certis, vel certa pro incertis? Sed aliud est bonum hominem putare qui malus est, quod est erroris; et aliud est ex hoc malo aliud malum non pati, si nihil noceat homo malus, qui est putatus bonus. Itemque aliud est ipsam viam putare, quae non est ipsa; et aliud est ex hoc erroris malo aliquid boni consequi, velut est ab insidiis malorum hominum liberari.
 
 ### CAPUT XX.
 
 
-[0242] {#pl.40.0242}
+[242] {#pl.40.242}
 CAPUT XX.
 7. Non omne genus erroris esse peccatum. Academicos refellit, qui ut error vitetur, omnem assensionem suspendi volunt. Nescio sane utrum etiam hujusmodi errores 42 : cum homo de malo homine bene sentit, qualis sit nesciens; aut pro eis quae per sensus corporis capimus, occurrunt similia, quae spiritu tanquam corpore, aut corpore tanquam spiritu sentiuntur; quale putabat esse apostolus Petrus, quando existimabat se visum videre, repente de claustris et vinculis per angelum liberatus (Act. XII, 9) : aut in ipsis rebus corporeis lene putatur esse quod asperum est, aut dulce quod amarum est, aut bene olere quod putidum est, aut tonare cum rheda transit, aut illum esse hominem cum alius sit, quando duo simillimi sibi sunt, quod in geminis saepe contingit; unde ait ille, Gratusque parentibus error: (Virgil., Aeneid. lib. 10, v. 392.) et caetera talia etiam peccata dicenda sint. Nec quaestio nodosissima, quae homines acutissimos, Academicos torsit, nunc mihi enodanda suscepta est; utrum aliquid debeat sapiens approbare, ne incidat in errorem, si pro veris approbaverit falsa, cum omnia, sicut affirmant, vel occulta sint, vel incerta. Unde tria confeci volumina in initio conversionis meae, ne impedimento nobis essent, quae tanquam in ostio contradicebant 43 . Et utique fuerat removenda inveniendae desperatio veritatis, quae illorum videtur argumentationibus roborari. Apud illos ergo error omnis putatur esse peccatum, quod vitari non posse contendunt, nisi omnis suspendatur assensio. Errare quippe dicunt eum quisquis assentitur incertis: nihilque certum esse in hominum visis 44 , propter indiscretam similitudinem falsi, etiamsi quod videtur, forte sit verum, acutissimis quidem, sed impudentissimis conflictationibus disputant. Apud nos autem, Justus ex fide vivit (Rom. I, 17) . At si tollatur assensio, fides tollitur; quia sine assensione nihil creditur. Et sunt vera quamvis non videantur, quae nisi credantur, ad vitam beatam, quae non nisi aeterna est, non potest perveniri. Cum istis vero utrum loqui debeamus ignoro, qui, non victuros in aeternum, sed in praesentia se vivere nesciunt: imo nescire se dicunt, quod nescire non possunt. Neque enim quisquam sinitur nescire se vivere: quandoquidem si non vivit, non potest aliquid vel nescire 45 ; quoniam non solum scire, verum etiam nescire viventis est. Sed videlicet non assentiendo quod vivant, cavere sibi videntur errorem: cum etiam errando convincantur vivere; quoniam non potest qui non vivit errare. Sicut ergo nos vivere non solum verum, sed etiam certum est; ita vera et certa sunt multa, quibus non assentiri, absit ut sapientia potius quam dementia nominanda sit.
 
 ### CAPUT XXI.
 
 
-[0243] {#pl.40.0243}
+[243] {#pl.40.243}
 CAPUT XXI.
 Error non semper peccatum, sed semper malum. In quibus 46 autem rebus nihil interest ad capessendum Dei regnum, utrum credantur, an non; vel utrum vera sive sint sive putentur, an falsa: in his errare, id est, aliud pro alio putare, non arbitrandum est esse peccatum; aut si est, minimum esse atque levissimum. Postremo, qualecumque illud et quantumcumque sit, ad illam viam non pertinet, qua imus ad Deum: quae via fides est Christi, quae per dilectionem operatur (Galat. V, 6) . Neque enim ab hac via deviabat in geminis filiis gratus ille parentibus error: aut ab hac via deviabat apostolus Petrus, quando se existimans visum videre, aliud pro alio sic putabat, ut a corporum imaginibus, in quibus se esse arbitrabatur, vera in quibus erat corpora non dignosceret, nisi cum ab illo angelus, per quem fuerat liberatus, abscessit: aut ab hac via deviabat Jacob patriarcha, quando viventem filium a bestia credebat occisum (Gen. XXXVII, 33) . In his atque hujusmodi falsitatibus, salva fide, quae in Deum nobis est, fallimur, et via non relicta quae ad illum ducit, erramus: qui errores etiamsi peccata non sunt, tamen in malis hujus vitae deputandi sunt, quae ita subjecta est vanitati, ut approbentur hic falsa pro veris, respuantur vera pro falsis, teneantur incerta pro certis. Quamvis enim haec ab ea fide absint, per quam veram certamque ad aeternam beatitudinem tendimus 47 ; ab ea tamen miseria non absunt, in qua adhuc sumus. Nullo modo quippe falleremur in aliquo vel animi vel corporis sensu, si jam vera illa atque perfecta felicitate frueremur.
 
@@ -154,7 +153,7 @@ Omne mendacium esse peccatum. Porro autem omne mendacium ideo dicendum est esse 
 ### CAPUT XXIII.
 
 
-[0244] {#pl.40.0244}
+[244] {#pl.40.244}
 CAPUT XXIII.
 8. Causa rerum bonarum, bonitas Dei; malarum, voluntas deficiens boni mutabilis. His itaque pro hujus brevitatis necessitate tractatis, quoniam causae cognoscendae sunt rerum bonarum et malarum, quantum viae satis est quae nos perducat ad regnum, ubi erit vita sine morte, sine errore veritas, sine perturbatione felicitas: nequaquam dubitare debemus, rerum quae ad nos pertinent bonarum causam non esse nisi bonitatem Dei; malarum vero ab immutabili bono deficientem boni mutabilis voluntatem, prius angeli, hominis postea.
 
@@ -169,7 +168,7 @@ Poenae peccatis irrogatae. Quae tamen natura in malis suis non potuit amittere b
 ### CAPUT XXVI.
 
 
-[0245] {#pl.40.0245}
+[245] {#pl.40.245}
 CAPUT XXVI.
 Peccati Adae poena in tota ipsius stirpe. Contra Pelagianos. Hinc post peccatum exsul effectus, stirpem quoque suam, quam peccando in se tanquam in radice vitiaverat, poena mortis et damnationis 52 obstrinxit: ut quidquid prolis ex illo et simul damnata per quam peccaverat conjuge, per carnalem concupiscentiam, in qua inobedientiae poena similis retributa est, nasceretur, traheret originale peccatum, quo traheretur per errores doloresque diversos ad illud extremum cum desertoribus angelis vitiatoribus et possessoribus et consortibus suis sine fine supplicium. Sic per unum hominem peccatum intravit in mundum, et per peccatum mors; et ita in omnes homines pertransiit, in quo omnes peccaverunt (Rom. V, 12) . Mudum quippe appellavit eo loco Apostolus universum genus humanum.
 
@@ -181,7 +180,7 @@ Hominis conditio post Adae peccatum. Hominis reformatio ex sola Dei misericordia
 CAPUT XXVIII.
 
 
-[0246] {#pl.40.0246}
+[246] {#pl.40.246}
 9. Dejectis desertoribus angelis, caeteri in beatitudine formati. Angelis igitur aliquibus impia superbia deserentibus Deum, et in hujus aeris imam caliginem de superna coelesti habitatione dejectis, residuus numerus angelorum in aeterna cum Deo beatitudine et sanctitate permansit. Neque enim ex uno angelo lapso atque damnato caeteri propagati sunt, ut eos sicut homines originale malum obnoxiae successionis vinculis obligaret, atque universos traheret ad debitas poenas: sed eo qui diabolus factus est, cum sociis impietatis elato, et ipsa 57 cum eis elatione prostrato, caeteri pia obedientia Domino cohaeserunt, accipientes etiam, quod illi non habuerunt, certam scientiam, qua essent de sua sempiterna et nunquam casura stabilitate securi.
 
 ### CAPUT XXIX.
@@ -195,7 +194,7 @@ Non meritis, nec libero arbitrio reparari homines, sed gratia. Verum haec pars g
 ### CAPUT XXXI.
 
 
-[0247] {#pl.40.0247}
+[247] {#pl.40.247}
 CAPUT XXXI.
 Fides et opera bona ex Dei dono. Et ne ipsam sibi saltem fidem sic arrogarent, ut non intelligerent divinitus esse donatam, sicut idem apostolus alio loco dicit, se ut fidelis esset misericordiam consecutum (I Cor. VII, 25) ; hic quoque adjunxit, atque ait, Et hoc non ex vobis, sed Dei donum est; non ex operibus, ne forte quis extollatur. Et ne putarentur fidelibus bona opera defutura, rursus adjecit: Ipsius enim sumus figmentum creati in Christo Jesu in operibus bonis, quae praeparavit Deus, ut in illis ambulemus (Ephes. II, 8-10) . Tunc ergo efficimur vere liberi, cum Deus nos fingit, id est, format et creat, non ut homines, quod jam fecit; sed ut boni homines 66 simus, quod nunc gratia sua facit: ut simus in Christo Jesu nova creatura (Galat. VI, 15) , secundum quod dictum est, Cor mundum crea in me, Deus (Psal. L, 12) . Neque enim cor ejus, quantum pertinet ad naturam cordis humani, non jam creaverat Deus 67 .
 
@@ -206,14 +205,14 @@ Bona voluntas a Deo. Item ne quisquam, etsi non de operibus, de ipso glorietur l
 ### CAPUT XXXIII.
 
 
-[0248] {#pl.40.0248}
+[248] {#pl.40.248}
 CAPUT XXXIII.
 10. Homines natos omnes irae filios eguisse reconciliatore Christo. Ira Dei quid. Tenebatur itaque justa damnatione genus humanum, et omnes erant irae filii. De qua ira scriptum est: Quoniam omnes dies nostri defecerunt, et in ira tua defecimus; anni nostri sicut aranea meditabuntur (Psal. LXXXIX, 9) . De qua ira dicit etiam Job: Homo enim natus ex muliere, brevis vitae et plenus irae (Job XIV, 1) . De qua ira dicit et Dominus Jesus: Qui credit in Filium, habet vitam aeternam; qui autem non credit in Filium, non habet vitam 69 , sed ira Dei manet super eum (Joan. III, 36) : non ait, veniet; sed, manet. Cum hac quippe omnis homo nascitur. Propter quod dicit Apostolus: Fuimus enim et nos natura filii irae, sicut et caeteri (Ephes. II, 3) . In hac ira cum essent homines per originale peccatum, tanto gravius et perniciosius, quanto majora vel plura insuper addiderant, necessarius erat mediator, hoc est reconciliator, qui hanc iram sacrificii singularis, cujus umbrae omnia sacrificia Legis et Prophetarum, oblatione placaret. Unde dicit Apostolus: Si enim cum inimici essemus, reconciliati sumus Deo per mortem Filii ejus, multo magis reconciliati nunc in sanguine ejus salvi erimus ab ira per ipsum (Rom. V, 10, 9) . Cum autem Deus irasci dicitur, non ejus significatur perturbatio, qualis est in animo irascentis hominis; sed ex humanis motibus translato vocabulo, vindicta ejus, quae non nisi justa est, irae nomen accepit. Quod ergo per mediatorem reconciliamur Deo, et accipimus Spiritum sanctum, ut ex inimicis efficiamur filii: Quotquot enim Spiritu Dei aguntur, hi filii sunt Dei (Id. VIII, 14) : haec est gratia Dei per Jesum Christum Dominum nostrum.
 
 ### CAPUT XXXIV.
 
 
-[0249] {#pl.40.0249}
+[249] {#pl.40.249}
 CAPUT XXXIV.
 Christus mediator ineffabili Verbi incarnatione natus ex Maria. Contra Apollinaristas. De quo mediatore longum est, ut quanta dignum est, tanta dicantur, quamvis ab homine dici digne 70 non possint. Quis enim hoc solum congruentibus explicet verbis, quod Verbum caro factum est, et habitavit in nobis (Joan. I, 14) , ut crederemus in Dei Patris omnipotentis unicum Filium natum de Spiritu sancto et Maria virgine? Ita quippe Verbum caro factum est, a divinitate carne suscepta, non in carnem divinitate mutata. Carnem porro hic hominem debemus accipere, a parte totum significante locutione: sicut dictum est, Quoniam ex operibus Legis non justificabitur omnis caro (Rom. III, 20) , id est omnis homo. Nam nihil naturae humanae in illa susceptione fas est dicere defuisse; sed naturae ab omni peccati nexu omni modo liberae: non qualis de utroque sexu nascitur per concupiscentiam carnis cum obligatione delicti, cujus reatus regeneratione diluitur; sed qualem de virgine nasci oportebat, quem 71 fides matris, non libido conceperat: quo si vel nascente corrumperetur ejus integritas, non jam ille de virgine nasceretur; eumque falso, quod absit, natum de virgine Maria tota confiteretur Ecclesia; quae imitans ejus matrem quotidie parit membra ejus, et virgo est. Lege, si placet, de virginitate sanctae Mariae meas litteras 72 ad illustrem virum, quem cum honore ac dilectione nomino Volusianum (Epist. 137) .
 
@@ -224,14 +223,14 @@ Christus Deus simul et homo. Contra errorem qui Leporii, et postea Nestorianorum
 ### CAPUT XXXVI.
 
 
-[0250] {#pl.40.0250}
+[250] {#pl.40.250}
 CAPUT XXXVI.
 11. Gratia commendata in homine Christo ad dignitatem Filii Dei nullis meritis evecto. Hic omnino granditer et evidenter Dei gratia commendatur. Quid enim natura humana in homine Christo meruit, ut in unitatem personae unici Filii Dei singulariter esset assumpta? Quae bona voluntas, cujus boni propositi studium, quae bona opera praecesserunt, quibus mereretur iste homo una fieri persona cum Deo? Numquid antea fuit homo, et hoc ei singulare beneficium praestitum est, cum singulariter promereretur Deum 75 ? Nempe ex quo esse homo coepit, non aliud coepit esse homo 76 quam Dei Filius; et hoc unicus, et propter Deum Verbum, quod illo suscepto caro factum est, utique Deus: ut quemadmodum est una persona quilibet homo, anima scilicet rationalis et caro, ita sit Christus una persona, Verbum et homo. Unde naturae humanae tanta gloria 77 , nullis praecedentibus meritis sine dubitatione gratuita, nisi quia magna hic et sola Dei gratia fideliter et sobrie considerantibus evidenter ostenditur, ut intelligant homines per eamdem gratiam se justificari a peccatis, per quam factum est ut homo Christus nullum habere posset peccatum? Sic et ejus matrem angelus salutavit, quando ei futurum annuntiavit hunc partum: Ave, inquit, gratia plena. Et paulo post: Invenisti, ait, gratiam apud Deum (Luc. I, 28 et 30) . Et haec quidem gratia plena, et invenisse apud Deum gratiam dicitur, ut Domini sui, imo omnium Domini mater esset. De ipso autem Christo Joannes evangelista cum dixisset, Et Verbum caro factum est, et habitavit in nobis; Et vidimus, inquit, gloriam ejus quasi unigeniti a Patre, plenum gratiae et veritatis. Quod ait, Verbum caro factum est; hoc est, plenum gratiae: quod ait, gloriam unigeniti a Patre; hoc est, plenum veritatis. Veritas quippe ipsa, unigenitus Dei Filius, non gratia, sed natura, gratia suscepit hominem tanta unitate personae, ut idem ipse esset etiam hominis filius.
 
 ### CAPUT XXXVII.
 
 
-[0251] {#pl.40.0251}
+[251] {#pl.40.251}
 CAPUT XXXVII.
 Nativitas Christi eo quod est de Spiritu sancto, gratiam demonstrat. Idem namque Jesus Christus Filius Dei unigenitus, id 78 est unicus, Dominus noster, natus est de Spiritu sancto et virgine Maria. Et utique Spiritus sanctus Dei donum est, quod quidem et ipsum est aequale donanti: et ideo Deus est etiam Spiritus sanctus, Patre Filioque non minor. Ex hoc ergo quod de Spiritu sancto est secundum hominem nativitas Christi, quid aliud quam ipsa gratia demonstratur? Cum enim virgo quaesivisset ab angelo, quomodo id fieret quod ei nuntiabat, quandoquidem illa virum non cognosceret; respondit Angelus: Spiritus sanctus superveniet in te, et virtus Altissimi obumbrabit tibi; ideoque et quod nascetur ex te sanctum, vocabitur Filius Dei (Luc. I, 35) . Et Joseph cum vellet eam dimittere, suspicatus adulteram, quam sciebat non de se gravidam, tale responsum ab angelo accepit: Noli timere accipere Mariam conjugem tuam; quod enim in ea natum est, de Spiritu sancto est (Matth. I, 20) : id est, quod tu esse de alio viro suspicaris, de Spiritu sancto est.
 
@@ -242,7 +241,7 @@ CAPUT XXXVIII.
 ### CAPUT XXXIX.
 
 
-[0252] {#pl.40.0252}
+[252] {#pl.40.252}
 CAPUT XXXIX.
 Non quidquid ex aliquo nascitur, ejus filius dicendus. Non igitur concedendum est quidquid de aliqua re nascitur, continuo ejusdem rei filium nuncupandum. Ut enim omittam aliter de homine nasci filium, aliter capillum, pediculum 80 , lumbricum, quorum nihil est filius: ut ergo haec omittam, quoniam tantae rei deformiter comparantur; certe qui nascuntur ex aqua et Spiritu sancto, non aquae filios eos rite dixerit quispiam: sed plane dicuntur filii Dei Patris et matris Ecclesiae. Sic ergo de Spiritu sancto natus est filius Dei Patris, non Spiritus sancti. Nam et illud quod de capillo et de caeteris diximus, ad hoc tantum valet, ut admoneamur non omne quod de aliquo nascitur, etiam filium ejus de quo nascitur posse dici. Sicut non omnes qui dicuntur alicujus filii, consequens est ut de illo etiam nati esse dicantur; sicut sunt qui adoptantur. Dicuntur etiam filii gehennae, non ex illa nati, sed in illam praeparati, sicut filii regni qui 81 praeparantur in regnum.
 
@@ -257,7 +256,7 @@ CAPUT XLI.
 ### CAPUT XLII.
 
 
-[0253] {#pl.40.0253}
+[253] {#pl.40.253}
 CAPUT XLII.
 Baptismus datur, ut moriamur, et reviviscamus. Ipsum est quod in nobis celebratur, magnum Baptismatis sacramentum, ut quicumque ad istam pertinent gratiam, moriantur peccato, sicut ipse peccato mortuus dicitur, quia mortuus est carni, hoc est, peccati similitudini: et vivant a lavacro renascendo, sicut ipse a sepulcro resurgendo, quamlibet corporis aetatem gerant.
 
@@ -272,7 +271,7 @@ Figura, ἑτέρωσις, qua numerus accipitur pro numero. Sed ideo etiam ipsi
 ### CAPUT XLV.
 
 
-[0254] {#pl.40.0254}
+[254] {#pl.40.254}
 CAPUT XLV.
 In primo hominis peccato plures peccati species. Quamvis et in illo peccato uno, quod per unum hominem intravit in mundum, et in omnes homines pertransiit (Rom. V, 12) , propter quod etiam parvuli baptizantur, possint intelligi plura peccata, si unum ipsum in sua quasi membra singula dividatur. Nam et superbia estillic, quia homo in sua potius esse, quam in Dei potestate dilexit; et sacrilegium, quia Deo non credidit; et homicidium, quia se praecipitavit in mortem; et fornicatio spiritualis, quia integritas mentis humanae serpentina suasione corrupta est; et furtum, quia cibus prohibitus usurpatus est; et avaritia, quia plus quam illi sufficere debuit appetivit: et si quid aliud in hoc uno admisso diligenti consideratione inveniri potest.
 
@@ -283,7 +282,7 @@ Peccatis parentum non tantum primorum obligari filios, probabile est. Parentum q
 ### CAPUT XLVII.
 
 
-[0255] {#pl.40.0255}
+[255] {#pl.40.255}
 CAPUT XLVII.
 Quousque parentum peccata propagentur in filios, non temere definiendum. Sed de peccatis aliorum parentum, quibus ab ipso Adam usque ad patrem suum progeneratoribus suis quisque succedit, non immerito disceptari potest: utrum omnium malis actibus et multiplicatis delictis originalibus qui nascitur implicetur, ut tanto pejus quanto posterius quisque nascatur; an propterea Deus in tertiam et quartam generationem de peccatis parentum eorum posteris comminetur, quia iram suam quantum ad progeneratorum culpas non extendit ulterius moderatione miserationis suae; ne illi quibus regenerationis gratia non confertur, nimia sarcina in ipsa sua aeterna damnatione premerentur, si cogerentur ab initio generis humani omnium praecedentium parentum suorum originaliter peccata contrahere, et poenas pro eis debitas pendere: an aliud aliquid de re tanta, Scripturis sanctis diligentius perscrutatis atque tractatis, valeat vel non valeat reperiri, temere affirmare non audeo.
 
@@ -298,7 +297,7 @@ Baptismo Joannis non fiebat regeneratio. Christus cur baptizari a Joanne voluit.
 ### CAPUT L.
 
 
-[0256] {#pl.40.0256}
+[256] {#pl.40.256}
 CAPUT L.
 Per Christum tolli non tantum originale peccatum, sed et caetera superaddita. Nisi quod ille unus unum peccatum misit in mundum, iste vero unus non solum illud unum, sed cuncta simul abstulit quae addita invenit. Unde dicit Apostolus: Non sicut per unum peccantem 94 , ita est et donum: nam judicium quidem ex uno in condemnationem, gratia autem ex multis delictis in justificationem. Quia utique illud unum quod originaliter trahitur, etiam si solum sit, obnoxios damnationi facit: gratia vero ex multis delictis justificat hominem, qui praeter illud unum quod communiter cum omnibus originaliter traxit, sua quoque propria multa commisit.
 
@@ -313,14 +312,14 @@ Baptismus mortis ac resurrectionis Christi similitudo in parvulis perinde ac in 
 ### CAPUT LIII.
 
 
-[0257] {#pl.40.0257}
+[257] {#pl.40.257}
 CAPUT LIII.
 Crux Christi, sepultura, resurrectio, etc., figura vitae christianae. Quidquid igitur gestum est in cruce Christi, in sepultura, in resurrectione tertio die, in ascensione in coelum, in sede ad dexteram Patris; ita gestum est, ut his rebus non mystice tantum dictis, sed etiam gestis configuraretur vita christiana quae hic geritur. Nam propter ejus crucem dictum est: Qui autem Jesu Christi sunt, carnem suam crucifixerunt cum passionibus 99 et concupiscentiis (Galat. V, 24) . Propter sepulturam: Consepulti sumus Christo per Baptismum in mortem. Propter resurrectionem: Ut quemadmodum Christus resurrexit a mortuis per gloriam Patris, ita et nos in novitate vitae ambulemus. Propter ascensionem in coelum sedemque ad dexteram Patris: Si autem resurrexistis cum Christo, quae sursum sunt quaerite, ubi Christus est ad dexteram Dei sedens; quae sursum sunt sapite, non quae super terram: mortui enim estis, et vita vestra abscondita est cum Christo in Deo.
 
 ### CAPUT LIV.
 
 
-[0258] {#pl.40.0258}
+[258] {#pl.40.258}
 CAPUT LIV.
 Judicium ultimum pertinens ad res in fine saeculi gerendas. Jam vero quod de Christo confitemur futurum, quoniam de coelo venturus est, vivos judicaturus ac mortuos, non pertinet ad vitam nostram quae hic geritur; quia nec in rebus gestis ejus est, sed in fine saeculi gerendis. Ad hoc pertinet quod Apostolus secutus adjunxit: Cum Christus apparuerit vita vestra, tunc et vos apparebitis cum illo in gloria (Coloss. III, 1-4) .
 
@@ -335,7 +334,7 @@ CAPUT LVI.
 ### CAPUT LVII.
 
 
-[0259] {#pl.40.0259}
+[259] {#pl.40.259}
 CAPUT LVII.
 Stabilitas Ecclesiae coelestis. Sed de illa quae in coelo est, affirmare quid possumus, nisi quod nullus in ea malus est, nec quisquam deinceps inde cecidit aut casurus est, ex quo Deus angelis peccantibus non pepercit, sicut scribit apostolus Petrus; sed carceribus caliginis inferi retrudens tradidit in judicio puniendos reservari (II Petr. II, 4) ?
 
@@ -346,7 +345,7 @@ Angelorum quae sint differentiae, et an Angeli sint sidera, incertum. Quomodo au
 ### CAPUT LIX.
 
 
-[0260] {#pl.40.0260}
+[260] {#pl.40.260}
 CAPUT LIX.
 Angelorum qualia sint in quibus apparuerunt corpora, difficile explicatur. Itemque angeli quis explicet cum qualibus corporibus apparuerint hominibus, ut non solum cernerentur, verum etiam tangerentur; et rursus non solida corpulentia, sed spirituali potentia quasdam visiones, non oculis corporeis, sed spiritualibus, vel mentibus ingerant, vel dicant aliquid non ad aurem forinsecus, sed intus in animo hominis 105 , etiam ipsi ibidem constituti: sicut scriptum est in Prophetarum libro, Et dixit mihi angelus qui loquebatur in me (Zach. I, 9) : non enim ait, qui loquebatur ad me; sed, in me. Vel appareant et in somnis, et colloquantur more somniorum: habemus quippe in Evangelio, Ecce Angelus Domini apparuit illi in somnis, dicens (Matth. I, 20) . His enim modis velut indicant se angeli contrectabilia corpora non habere: faciuntque difficillimam quaestionem, quomodo patres eis pedes laverint (Gen. XVIII, 4, et XIX, 2) , quomodo Jacob cum angelo tam solida contrectatione luctatus sit (Id. XXXII, 24) . Cum ista quaeruntur, et ea sicut potest, quisque conjectat, non inutiliter exercentur ingenia, si adhibeatur disceptatio moderata, et absit error opinantium se scire quod nesciunt. Quid enim opus est ut haec atque hujusmodi affirmentur, vel negentur, vel definiantur cum discrimine, quando sine crimine nesciuntur?
 
@@ -361,7 +360,7 @@ Ecclesia in Angelis et in hominibus. Christus pro angelis non est mortuus. Angel
 ### CAPUT LXII.
 
 
-[0261] {#pl.40.0261}
+[261] {#pl.40.261}
 CAPUT LXII.
 Quomodo in Christo instaurantur omnia, et pacificantur. Et utique noverunt Angeli sancti docti de Deo, cujus veritatis aeterna contemplatione beati sunt, quanti numeri supplementum de genere humano integritas illius civitatis exspectet. Propter hoc ait Apostolus instaurari omnia in Christo, quae in coelis sunt, et quae in terris, in ipso (Ephes. I, 10) . Instaurantur quippe quae in coelis sunt, cum id quod inde in angelis lapsum est, ex hominibus redditur: instaurantur autem quae in terris sunt, cum ipsi homines qui praedestinati sunt ad aeternam vitam, a corruptionis vetustate renovantur. Ac sic per illud singulare sacrificium in quo Mediator est immolatus, quod unum multae in Lege victimae figurabant, pacificantur coelestia cum terrestribus, et terrestria cum coelestibus. Quoniam sicut idem apostolus dicit, In ipso complacuit omnem plenitudinem 106 inhabitare, et per eum reconciliari omnia in ipsum, pacificans per sanguinem crucis ejus, sive quae in terris sunt, sive quae in coelis (Coloss. I, 19 et 20) .
 
@@ -372,7 +371,7 @@ Pax regni coelestis, quomodo praecellit omnem intellectum. -- Pax ista praecelli
 ### CAPUT LXIV.
 
 
-[0262] {#pl.40.0262}
+[262] {#pl.40.262}
 CAPUT LXIV.
 17. Remissio peccatorum expressa in Symbolo. Sanctorum vita sine crimine, non sine peccato. Concordant autem nobiscum Angeli etiam nunc, cum remittuntur nostra peccata. Ideo post commemorationem sanctae Ecclesiae in ordine Confessionis ponitur remissio peccatorum. Per hanc enim stat Ecclesia quae in terris est: per hanc non perit quod perierat et inventum est (Luc. XV, 24) . Excepto quippe Baptismatis munere, quod contra originale peccatum donatum est, ut quod generatione attractum est, regeneratione detrahatur; et tamen activa quoque peccata, quaecumque corde, ore, opere commissa invenerit, tollit: hac ergo excepta magna indulgentia, unde incipit hominis renovatio, in qua solvitur omnis reatus et ingeneratus et additus; ipsa etiam vita caetera jam ratione utentis aetatis, quantalibet praepolleat fecunditate justitiae, sine peccatorum remissione non agitur. Quoniam filii Dei quamdiu mortaliter vivunt, cum morte confligunt. Et quamvis de illis sit veraciter dictum, Quotquot Spiritu Dei aguntur, hi filii sunt Dei (Rom. VIII, 14) ; sic tamen Spiritu Dei excitantur, et tanquam filii Dei proficiunt ad Deum, ut etiam spiritu suo, maxime aggravante corruptibili corpore (Sap. IX, 15) , tanquam filii hominum quibusdam 109 humanis motibus deficiant ad se ipsos, et ideo peccent. Interest quidem quantum: neque enim quia peccatum est omne crimen, ideo crimen est etiam omne peccatum. Itaque sanctorum hominum vitam quamdiu in hac mortali 110 vivitur, inveniri posse dicimus sine crimine: Peccatum autem si dixerimus quia non habemus, ut ait tantus apostolus 111 , nosmetipsos seducimus, et veritas in nobis non est (I Joan. I, 8) .
 
@@ -383,7 +382,7 @@ Crimina quaelibet in Ecclesia remitti per poenitentiam. Extra Ecclesiam non remi
 ### CAPUT LXVI.
 
 
-[0263] {#pl.40.0263}
+[263] {#pl.40.263}
 CAPUT LXVI.
 Remissio peccatorum fit propter futurum judicium. Magis enim propter futurum judicium fit remissio peccatorum. In hac autem vita usque adeo valet quod scriptum est, Grave jugum super filios Adam, a die exitus de ventre matris eorum usque in diem sepulturae in matrem omnium (Eccli. XL, 1) ; ut etiam parvulos videamus post lavacrum regenerationis diversorum malorum afflictione cruciari: ut intelligamus, totum quod salutaribus agitur Sacramentis, magis ad spem venturorum bonorum, quam ad retentionem vel adeptionem praesentium pertinere. Multa etiam hic videntur ignosci et nullis suppliciis vindicari; sed eorum poenae reservantur in posterum. Neque enim frustra ille proprie dicitur dies judicii, quando venturus est judex vivorum atque mortuorum. Sicut e contrario vindicantur hic aliqua, et tamen si remittuntur, profecto in futuro saeculo non nocebunt. Propterea de quibusdam temporalibus poenis, quae in hac vita peccantibus irrogantur, eis quorum peccata delentur, ne reserventur in finem, ait Apostolus: Si enim nos ipsos judicaremus, a Domino non judicaremur: cum judicamur autem a Domino corripimur, ne cum hoc mundo damnemur (I Cor. XI, 31 et 32) .
 
@@ -394,14 +393,14 @@ CAPUT LXVII.
 ### CAPUT LXVIII.
 
 
-[0264] {#pl.40.0264}
+[264] {#pl.40.264}
 CAPUT LXVIII.
 Locus Apostoli de salvandis per ignem ut intelligendus. Ignis quidam in hac vita, per quem salvantur aedificantes ligna. Sed quia haec apostolica manifestissima et apertissima testimonia falsa esse non possunt; illud quod obscure dictum est de iis qui superaedificant super fundamentum, quod est Christus, non aurum, argentum, lapides pretiosos, sed ligna, fenum, stipulam (de his enim dictum est quod per ignem salvi erunt, quoniam fundamenti merito non peribunt), sic intelligendum est, ut his manifestis non inveniatur esse contrarium. Ligna quippe et fenum et stipula non absurde accipi possunt rerum saecularium, quamvis licite concessarum, tales cupiditates, ut amitti sine animi dolore non possint. Cum autem iste dolor urit, si Christus in corde fundamenti habet locum, id est, ut ei nihil anteponatur, et malit homo qui tali dolore uritur, rebus quas ita diligit magis carere quam Christo; per ignem fit salvus. Si autem res hujusmodi temporales ac saeculares tempore tentationis maluerit tenere quam Christum, eum in fundamento non habuit; quia haec priore loco habuit, cum in aedificio prius non sit aliquid fundamento. Ignis enim, de quo eo loco est locutus Apostolus, talis debet intelligi, ut ambo per eum transeant; id est, et qui aedificat super hoc fundamentum, aurum, argentum, lapides pretiosos, et qui aedificat ligna, fenum et stipulam. Cum enim hoc dixisset, adjunxit: Uniuscujusque opus quale sit, ignis probabit. Si cujus opus permanserit, quod superaedificavit, mercedem accipiet. Si cujus opus autem exustum fuerit, damnum patietur: ipse autem salvus erit, sic tamen quasi per ignem (Id. III, 11-15) . Non ergo unius eorum, sed utriusque opus ignis probabit. Est quidam 117 ignis tentatio tribulationis, de quo aperte alio loco scriptum est: Vasa figuli probat fornax, et homines justos tentatio tribulationis (Eccli. XXVII, 6) . Iste ignis in hac interim vita facit quod Apostolus dixit, si accidat 118 duobus fidelibus, uni scilicet cogitanti quae Dei sunt, quomodo placeat Deo, hoc est, aedificanti super Christum fundamentum 119 , aurum argentum, lapides pretiosos; alteri autem cogitanti ea quae sunt mundi, quomodo placeat uxori (I Cor. VII, 32, 33) , id est, aedificanti super idem fundamentum ligna, fenum, stipulam: illius enim opus non exuritur, quia non ea dilexit quorum amissione crucietur; exuritur autem hujus, quoniam sine dolore non pereunt, quae cum amore possessa sunt. Sed quoniam alterutra conditione proposita, eis potius carere mallet quam Christo, nec timore amittendi talia deserit Christum, quamvis doleat cum amittit, salvus est quidem, sic tamen quasi per ignem: quia urit eum rerum dolor, quas dilexerat, amissarum; sed non subvertit neque consumit fundamenti stabilitate atque incorruptione munitum.
 
 ### CAPUT LXIX.
 
 
-[0265] {#pl.40.0265}
+[265] {#pl.40.265}
 CAPUT LXIX.
 Ignis etiam purgatorius quidam post hanc vitam. Tale aliquid etiam post hanc vitam fieri, incredibile non est, et utrum ita sit, quaeri potest: et aut inveniri, aut latere, nonnullos fideles per ignem quemdam purgatorium, quanto magis minusve bona pereuntia dilexerunt, tanto tardius citiusque salvari; non tamen tales de quibus dictum est, quod regnum Dei non possidebunt, nisi convenienter poenitentibus eadem crimina remittantur. Convenienter autem dixi, ut steriles in eleemosynis non sint, quibus tantum tribuit Scriptura divina, ut earum tantummodo fructum se imputaturum praenuntiet Dominus dextris, et earum tantummodo sterilitatem sinistris; quando his dicturus est, Venite, benedicti Patris mei, percipite regnum: illis autem, Ite in ignem aeternum 120 (Matth. XXV, 34, 41) .
 
@@ -416,7 +415,7 @@ Oratione Dominica expiari leviora peccata. De quotidianis autem brevibus levibus
 ### CAPUT LXXII.
 
 
-[0266] {#pl.40.0266}
+[266] {#pl.40.266}
 CAPUT LXXII.
 Eleemosynarum genera multa. Ac per hoc ad omnia quae utili misericordia fiunt, valet quod Dominus ait, Date eleemosynam, et ecce omnia munda sunt vobis (Luc. XI, 41) . Non solum ergo 123 qui dat esurienti cibum, sitienti potum, nudo vestimentum, peregrinanti hospitium, fugienti latibulum, aegroto vel incluso visitationem, captivo redemptionem, debili subvectionem, caeco deductionem, tristi consolationem, non sano medelam, erranti viam, deliberanti consilium, et quod cuique 124 necessarium est indigenti; verum etiam qui dat veniam peccanti, eleemosynam dat; et qui emendat verbere in quem potestas datur, vel coercet aliqua disciplina, et tamen peccatum ejus, quo ab illo laesus aut offensus est, dimittit ex corde, vel orat ut ei dimittatur, non solum in eo quod dimittit atque orat, verum etiam in eo quod corripit, et aliqua emendatoria poena plectit, eleemosynam dat; quia misericordiam praestat. Multa enim bona praestantur invitis, quando eorum consulitur utilitati, non voluntati: quia ipsi sibi inveniuntur esse inimici, amici vero eorum potius illi quos inimicos putant; et reddunt errando mala pro bonis, cum reddere mala christianus non debeat nec pro malis. Multa itaque genera sunt eleemosynarum, quae cum facimus, adjuvamur ut dimittantur nostra peccata.
 
@@ -427,7 +426,7 @@ Eleemosynae genus maximum, parcere inimicis. Sed ea nihil est majus, qua ex cord
 ### CAPUT LXXIV.
 
 
-[0267] {#pl.40.0267}
+[267] {#pl.40.267}
 CAPUT LXXIV.
 Peccata non dimittenti non dimittuntur a Deo. Jam vero qui eum, in quem peccavit, hominem rogat, si peccato suo movetur ut roget, non est adhuc deputandus inimicus, ut eum diligere sit difficile, sicut difficile erat quando inimicitias exercebat. Quisquis autem roganti et peccati sui poenitenti non ex corde dimittit, nullo modo existimet a Domino sua peccata dimitti; quoniam mentiri veritas non potest. Quem vero lateat Evangelii auditorem sive lectorem, quis dixerit, Ego sum veritas (Joan. XIV, 6) ? Qui cum docuisset orationem, hanc in ea positam sententiam vehementer commendavit, dicens: Si enim dimiseritis hominibus peccata eorum, dimittet et vobis Pater vester coelestis peccata vestra. Si autem non dimiseritis hominibus, nec Pater vester dimittet peccata vestra (Matth. VI, 14, 15) . Ad tam magnum tonitruum qui non expergiscitur, non dormit, sed mortuus est: et tamen potens est ille etiam mortuos suscitare.
 
@@ -439,7 +438,7 @@ CAPUT LXXV.
 CAPUT LXXVI.
 
 
-[0268] {#pl.40.0268}
+[268] {#pl.40.268}
 Prima eleemosyna, animae suae misereri et recte vivere. Qui enim 128 vult ordinate dare eleemosynam, a se ipso debet incipere, et eam sibi primum dare. Est enim eleemosyna opus misericordiae; verissimeque dictum est, Miserere animae tuae placens Deo (Eccli. XXX, 24) . Propter hoc renascimur, ut Deo placeamus, cui merito displicet quod nascendo contraximus. Haec est prima eleemosyna, quam nobis dedimus, quoniam nos ipsos miseros 129 per miserantis Dei misericordiam requisivimus, justum judicium ejus confitentes, quo miseri effecti sumus, de quo dicit Apostolus, Judicium quidem ex uno in condemnationem: et magnae charitati ejus gratias agentes, de qua idem ipse dicit gratiae praedicator, Commendat autem suam dilectionem Deus in nobis, quoniam cum adhuc peccatores essemus, Christus pro nobis mortuus est (Rom. V, 16, 8, 9) ; ut et nos veraciter de nostra miseria judicantes, et Deum charitate 130 quam donavit ipse diligentes, pie recteque vivamus. Quod judicium et charitatem Dei cum Pharisaei praeterirent, decimabant tamen propter eleemosynas quas faciebant etiam quaeque minutissima fructuum suorum: et ideo non dabant eleemosynas a se incipientes, secumque prius misericordiam facientes 131 . Propter quem dilectionis ordinem dictum est, Diliges proximum tuum tanquam te ipsum (Luc. X, 27) . Cum ergo increpasset eos quod forinsecus se lavabant, intus autem rapina et iniquitate pleni erant, admonens quadam eleemosyna 132 , quam sibi homo debet primitus dare, interiora mundari: Verumtamen, inquit, quod superest, date eleemosynam, et ecce omnia munda sunt vobis. Deinde ut ostenderet quid admonuisset, et quid ipsi facere non curarent, ne illum putarent eorum eleemosynas ignorare: Sed vae vobis, inquit Pharisaeis: tanquam diceret, Ego quidem commonui vos eleemosynam dandam, per quam vobis munda sint omnia; Sed vae vobis qui decimatis mentam et rutam et omne olus; has enim novi eleemosynas vestras, ne de illis me nunc vos admonuisse arbitremini: et praeteritis judicium et charitatem Dei; qua eleemosyna possetis ab omni inquinamento interiori mundari, ut vobis munda essent et corpora quae lavatis: hoc est enim omnia, et interiora scilicet et exteriora; sicut alibi legitur, Mundate quae intus sunt, et quae foris sunt munda erunt (Matth. XXIII, 26) . Sed ne istas eleemosynas, quae fiunt de fructibus terrae, respuisse videretur: Haec, inquit, oportuit facere, id est, judicium et charitatem Dei; et illa non omittere (Luc. XI, 42) , id est, eleemosynas fructuum terrenorum.
 
 ### CAPUT LXXVII.
@@ -449,14 +448,14 @@ Iniquitas deserenda, ut prosint eleemosynae. Non ergo se fallant, qui per eleemo
 ### CAPUT LXXVIII.
 
 
-[0269] {#pl.40.0269}
+[269] {#pl.40.269}
 CAPUT LXXVIII.
 21. Peccata quaedam sunt, quae humano judicio non esse putarentur. Quae sint autem levia, quae gravia peccata, non humano, sed divino sunt pensanda judicio. Videmus enim quaedam ab ipsis quoque Apostolis ignoscendo fuisse concessa: quale illud est quod venerabilis 133 Paulus conjugibus ait, Nolite fraudare invicem, nisi ex consensu ad tempus, ut vacetis orationi; et iterum ad idipsum estote 134 , ne vos tentet satanas propter incontinentiam vestram: quod putari posset non esse peccatum, misceri scilicet conjugi non filiorum procreandorum causa, quod bonum est nuptiale, sed carnalis etiam voluptatis; ut fornicationis, sive adulterii, sive cujusquam alterius immunditiae mortiferum malum, quod turpe est etiam dicere, quo potest tentante satana libido pertrahere, incontinentium devitet infirmitas. Posset ergo, ut dixi, hoc putari non esse peccatum, nisi addidisset: Hoc autem dico secundum veniam, non secundum imperium (I Cor. VII, 5, 6) . Quis autem jam esse peccatum neget, cum dari veniam facientibus apostolica auctoritate, fateatur 135 ? Tale quiddam est, ubi dicit: Audet quisquam vestrum adversus alterum negotium habens judicari apud iniquos, et non apud sanctos? Et paulo post: Saecularia igitur judicia si habueritis, inquit, eos qui contemptibiles sunt in Ecclesia, hos collocate 136 . Ad reverentiam vobis dico: sic non est inter vos quisquam sapiens qui possit inter fratrem suum judicare? sed frater cum fratre judicatur, et hoc apud infideles! Nam et hic posset putari judicium habere adversus alterum, non esse peccatum, sed tantummodo id extra Ecclesiam velle judicari, nisi secutus adjungeret: Jam quidem omnino delictum est, quia judicia habetis vobiscum (I Cor. VI, 1-7) . Et ne quisquam hoc ita excusaret, ut diceret justum se habere negotium, sed iniquitatem se pati, quam vellet a se judicum sententia removeri; continuo talibus cogitationibus vel excusationibus occurrit, atque ait: Quare non magis iniquitatem patimini? quare non potius fraudamini? Ut ad illud redeatur, quod Dominus ait, Si quis voluerit tunicam tuam tollere, et judicio tecum contendere, dimitte illi et pallium (Matth. V, 40) ; et alio loco, Qui abstulerit, inquit, tua, noli repetere (Luc. VI, 30) . Prohibuit itaque suos de saecularibus rebus cum aliis hominibus habere judicium: ex qua doctrina Apostolus dicit esse delictum. Tamen cum sinit in Ecclesia talia judicia finiri inter fratres fratribus judicantibus, extra Ecclesiam vero terribiliter vetat; manifestum est etiam hic quid secundum veniam concedatur infirmis. Propter haec atque hujusmodi peccata, et alia, licet iis minora, quae fiunt verborum et cogitationum offensionibus, apostolo Jacobo confitente ac dicente, In multis enim offendimus omnes (Jacobi III, 2) ; oportet ut quotidie crebroque oremus Dominum, atque dicamus, Dimitte nobis debita nostra; nec in eo quod sequitur mentiamur, sicut et nos dimittimus debitoribus nostris (Matth. VI, 12) .
 
 ### CAPUT LXXIX.
 
 
-[0270] {#pl.40.0270}
+[270] {#pl.40.270}
 CAPUT LXXIX.
 Quae levia videntur, esse interdum gravissima. Sunt autem quaedam quae levissima putarentur, nisi in Scripturis demonstrarentur opinione graviora. Quis enim dicentem fratri suo, Fatue, reum gehennae putaret, nisi Veritas diceret? Cui tamen vulneri subjecit continuo medicinam, praeceptum fraternae reconciliationis adjungens: mox quippe ait, Si ergo offers 137 munus tuum ad altare, et ibi recordatus fueris, quia frater tuus habet aliquid adversum te, etc. (Matth. V, 22, 23) . Aut quis aestimaret quam magnum peccatum sit, dies observare et menses et annos et tempora, sicut observant qui certis diebus sive mensibus sive annis volunt vel nolunt aliquid inchoare, eo quod secundum vanas doctrinas hominum fausta vel infausta existiment tempora; nisi hujus mali magnitudinem ex timore Apostoli pensaremus, qui talibus ait, Timeo vos, ne forte sine causa laboraverim in vobis (Galat. IV, 11) ?
 
@@ -467,7 +466,7 @@ Peccata horrenda, usu videntur levia. Huc accedit 138 quod peccata, quamvis magn
 ### CAPUT LXXXI.
 
 
-[0271] {#pl.40.0271}
+[271] {#pl.40.271}
 CAPUT LXXXI.
 22. Peccati causae duae, ignorantia et infirmitas, quas nemo vincit nisi divinitus adjutus. Hoc nunc dicam, quod quidem et in aliis opusculorum meorum locis saepe jam dixi. Duabus ex causis peccamus; aut nondum videndo quid facere debeamus, aut non faciendo quod debere fieri jam videmus: quorum duorum illud ignorantiae malum est, hoc infirmitatis. Contra quae quidem pugnare nos convenit: sed profecto vincimur, nisi divinitus adjuvemur, ut non solum videamus quid faciendum sit, sed etiam accedente sanitate 142 delectatio justitiae vincat in nobis earum rerum delectationes, quas vel habere cupiendo, vel amittere metuendo, scientes videntesque peccamus; jam non solum peccatores, quod eramus etiam cum per ignorantiam peccabamus, verum etiam legis praevaricatores, cum id non facimus quod faciendum, vel facimus quod non faciendum esse jam scimus. Quapropter non solum si peccavimus ut ignoscat, propter quod dicimus, Dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris; verum etiam ne peccemus ut regat, propter quod dicimus, Ne nos inferas in tentationem (Matth. VI, 12, 13) ; ille rogandus est, cui dicitur in Psalmo, Dominus illuminatio mea et salus mea (Psal. XXVI, 1) ; ut illuminatio detrahat ignorantiam, salus infirmitatem.
 
@@ -478,7 +477,7 @@ Poenitentia Dei donum. Nam et ipsa poenitentia, quando digna causa est secundum 
 ### CAPUT LXXXIII.
 
 
-[0272] {#pl.40.0272}
+[272] {#pl.40.272}
 CAPUT LXXXIII.
 Peccatum in Spiritum sanctum. Qui vero in Ecclesia remitti peccata non credens, contemnit tantam divini muneris largitatem, et in hac obstinatione mentis diem claudit extremum, reus est illo irremissibili peccato in Spiritum sanctum, in quo Christus peccata dimittit. De qua quaestione difficili in quodam propter hoc solum conscripto libello enucleatissime, quantum potui, disputavi 143 .
 
@@ -501,7 +500,7 @@ Monstrosi fetus quomodo resurrecturi. Neque enim et monstra quae nascuntur et vi
 ### CAPUT LXXXVIII.
 
 
-[0273] {#pl.40.0273}
+[273] {#pl.40.273}
 CAPUT LXXXVIII.
 Instauratio carnis quocumque modo perierit. Non autem perit Deo terrena materies de qua mortalium creatur caro: sed in quemlibet pulverem cineremve solvatur, in quoslibet halitus aurasque diffugiat, in quamcumque aliorum corporum substantiam vel in ipsa elementa vertatur, in quorumcumque animalium etiam hominum cibum cedat carnemque mutetur, illi animae humanae puncto temporis redit 149 , quae illam primitus, ut homo fieret, viveret, cresceret, animavit.
 
@@ -516,7 +515,7 @@ In statura et effigie corporis nihil erit indecorum. Nec illud est consequens, u
 ### CAPUT XCI.
 
 
-[0274] {#pl.40.0274}
+[274] {#pl.40.274}
 CAPUT XCI.
 Resurgent piorum corpora quo ad substantiam carnis, sed sine omni vitio. Resurgent igitur sanctorum corpora sine ullo vitio, sine ulla deformitate, sicut sine ulla corruptione, onere, difficultate: in quibus tanta facilitas 153 , quanta felicitas erit. Propter quod et spiritualia dicta sunt, cum procul dubio corpora sint futura, non spiritus. Sed sicut nunc corpus animale dicitur, quod tamen corpus, non anima est; ita tunc spirituale corpus erit, corpus tamen, non spiritus erit. Proinde quantum attinet ad corruptionem, quae nunc aggravat animam (Sap. IX, 15) , et ad vitia, quibus caro adversus spiritum concupiscit (Galat. V, 17) , tunc non erit caro, sed corpus; quia et coelestia corpora perhibentur. Propter quod dictum est, Caro et sanguis regnum Dei non possidebunt: et tanquam exponens quid dixerit, neque corruptio, inquit, incorruptionem possidebit (I Cor. XV, 50) . Quod prius dixit, caro et sanguis; hoc posterius dixit, corruptio: et quod prius, regnum Dei: hoc posterius, incorruptionem. Quantum autem attinet ad substantiam, etiam tunc caro erit. Propter quod et post resurrectionem corpus Christi, caro appellata est (Luc. XXIV, 39) . Sed ideo ait Apostolus, Seminatur corpus animale, resurget corpus spirituale (I Cor. XV, 44) : quoniam tanta erit tunc concordia carnis et spiritus, vivificante spiritu sine sustentaculi alicujus indigentia subditam carnem, ut nihil nobis repugnet ex nobis; sed sicut foris neminem, ita nec intus nos ipsos patiamur inimicos.
 
@@ -527,7 +526,7 @@ Corpora damnatorum qualia resurgent. Quicumque vero ab illa perditionis massa, q
 ### CAPUT XCIII.
 
 
-[0275] {#pl.40.0275}
+[275] {#pl.40.275}
 CAPUT XCIII.
 Quorum damnatorum futura sit mitissima poena. Nec prima tamen qua suum corpus anima relinquere cogitur, nec secunda qua poenale corpus anima 154 relinquere non permittitur, homini accidisset, si nemo peccasset. Mitissima sane omnium poena erit eorum qui praeter peccatum quod originale traxerunt, nullum insuper addiderunt: et in caeteris qui addiderunt, tanto quisque tolerabiliorem ibi habebit damnationem, quanto hic minorem habuit iniquitatem.
 
@@ -542,7 +541,7 @@ Tunc revelabuntur occulta judicia Dei in hominum praedestinatione. Voluntas Dei 
 ### CAPUT XCVI.
 
 
-[0276] {#pl.40.0276}
+[276] {#pl.40.276}
 CAPUT XCVI.
 Deus facit bene, etiam sinendo fieri male. Nec dubitandum est Deum facere bene, etiam sinendo fieri quaecumque fiunt male. Non enim hoc nisi justo judicio sinit; et profecto bonum est omne quod justum est. Quamvis ergo ea quae mala sunt, in quantum mala sunt, non sint bona; tamen ut non solum bona, sed etiam sint et mala, bonum est. Nam nisi esset hoc bonum, ut essent et mala, nullo modo esse sinerentur ab omnipotente bono: cui procul dubio quam facile est quod vult facere, tam facile est quod non vult esse non sinere. Hoc nisi credamus, periclitatur ipsum nostrae Confessionis 158 initium, qua nos in Deum Patrem omnipotentem credere confitemur. Neque enim ob aliud veraciter vocatur omnipotens, nisi quoniam quidquid vult potest, nec voluntate cujuspiam creaturae voluntatis omnipotentis impeditur effectus.
 
@@ -553,14 +552,14 @@ Voluntas Dei salvare volentis an impediatur humana voluntate. Quamobrem videndum
 ### CAPUT XCVIII.
 
 
-[0277] {#pl.40.0277}
+[277] {#pl.40.277}
 CAPUT XCVIII.
 25. Deus etsi potest convertere quos voluerit, non tamen inique facit, cum alios convertit, alios non convertit. Originale vinculum damnationis. Quis porro tam impie desipiat, ut dicat Deum malas hominum voluntates quas voluerit, quando voluerit, ubi voluerit, in bonum non posse convertere? Sed cum facit, per misericordiam facit: cum autem non facit, per judicium non facit. Quoniam cujus vult miseretur, et quem vult obdurat. Quod ut diceret 160 Apostolus, gratiam commendabat: ad cujus commendationem de illis in Rebeccae utero geminis fuerat jam locutus, quibus nondum natis, nec aliquid agentibus boni seu mali, ut secundum electionem propositum Dei maneret, non ex operibus, sed ex vocante dictum est ei, Quia major serviet minori. Propter quod adhibuit alterum propheticum testimonium, ubi scriptum est, Jacob dilexi, Esau autem odio habui. Sentiens autem quemadmodum posset hoc quod dictum est permovere eos qui penetrare intelligendo non possunt hanc altitudinem gratiae, Quid ergo dicemus? ait; numquid iniquitas apud Deum? Absit. Iniquum enim videtur, ut sine ullis bonorum malorumve operum meritis, unum Deus diligat, oderit alterum. Qua in re si futura opera vel bona hujus vel mala illius, quae Deus utique praesciebat, vellet intelligi, nequaquam diceret, non ex operibus: sed diceret, ex futuris operibus; eoque modo istam solveret quaestionem; imo nullam, quam solvi opus esset, faceret quaestionem. Nunc vero cum respondisset, Absit, id est, absit ut sit iniquitas apud Deum; mox ut probaret nulla hoc iniquitate Dei fieri, inquit: Moysi enim dicit, miserebor cujus misertus ero, et misericordiam praestabo cui misericors fuero. Quis enim nisi insipiens Deum iniquum putet, sive judicium poenale ingerat digno, sive misericordiam praestet indigno? Denique infert, et dicit, Igitur non volentis, neque currentis, sed miserentis est Dei. Ambo itaque gemini natura filii irae nascebantur (Ephes. II, 3) , nullis quidem operibus propriis, sed originaliter ex Adam vinculo damnationis obstricti. Sed qui dixit, Miserebor cujus misertus ero 161 , Jacob dilexit per misericordiam gratuitam, Esau autem odio habuit per judicium debitum. Quod cum deberetur ambobus, in altero alter agnovit non de suis distantibus meritis sibi esse gloriandum, quod in eadem causa idem supplicium non incurrit; sed de divinae gratiae largitate: quia non volentis neque currentis, sed miserentis est Dei. Altissimo quippe ac suluberrimo sacramento universa facies, atque, ut ita dixerim, vultus sanctarum Scripturarum, bene intuentes id admonere invenitur, ut qui gloriatur, in Domino glorietur (I Cor. I, 31) .
 
 ### CAPUT XCIX.
 
 
-[0278] {#pl.40.0278}
+[278] {#pl.40.278}
 CAPUT XCIX.
 Ut magna bonitate miseretur Deus, ita nulla iniquitate obdurat. Apostatica radix. Cum autem Dei misericordiam commendasset in eo quod ait, Igitur non volentis, neque currentis, sed miserentis est Dei; deinde ut etiam judicium commendaret (quoniam in quo non fit misericordia, non iniquitas fit, sed judicium; non est quippe iniquitas apud Deum), continuo subjunxit, atque ait: Dicit enim Scriptura Pharaoni, Quia ad hoc te excitavi, ut ostendam in te potentiam 162 meam, et ut annuntietur nomen meum in universa terra. Quibus dictis ad utrumque concludens, id est, et ad misericordiam et ad judicium: Ergo, inquit, cujus vult miseretur, et quem vult obdurat. Miseretur scilicet magna bonitate, obdurat nulla iniquitate; ut nec liberatus de suis meritis glorietur, nec damnatus nisi de suis meritis conqueratur. Sola enim gratia redemptos discernit a perditis, quos in unam perditionis concreverat massam ab origine ducta causa communis. Hoc autem qui eo modo audit, ut dicat, Quid adhuc conqueritur? nam voluntati ejus quis resistit? tanquam propterea malus non videatur esse culpandus, quia Deus cujus vult miseretur, et quem vult obdurat: absit ut pudeat nos hoc respondere, quod respondisse videmus Apostolum: O homo, tu quis es, qui respondeas Deo? Numquid dicit figmentum ei qui se finxit, Quare me fecisti sic? Annon habet potestatem figulus luti ex eadem massa facere, aliud quidem vas in honorem, aliud vero in contumeliam (Rom. IX, 11-21) ? Hoc loco enim quidam stulti putant Apostolum in responsione defecisse, et inopia reddendae rationis repressisse contradictoris audaciam. Sed magnum habet pondus quod dictum est, O homo, tu quis es? Et in talibus quaestionibus ad suae capacitatis considerationem revocat hominem verbo quidem brevi 163 , sed re ipsa magna est redditio rationis. Si enim haec non capit, quis est qui respondeat Deo? Si autem capit, magis non invenit quid respondeat. Videt enim, si capit, universum genus humanum tam justo judicio divino in apostatica radice damnatum, ut etiamsi nullus inde liberaretur, nemo recte posset Dei vituperare justitiam; et qui liberantur, sic oportuisse liberari, ut ex pluribus non liberatis, atque in damnatione justissima derelictis, ostenderetur quid meruisset universa conspersio, et quo etiam istos debitum judicium Dei duceret, nisi eis indebita misericordia subveniret: ut volentium de suis meritis gloriari, omne os obstruatur (Id. III, 19) ; et qui gloriatur, in Domino glorietur.
 
@@ -568,7 +567,7 @@ Ut magna bonitate miseretur Deus, ita nulla iniquitate obdurat. Apostatica radix
 CAPUT C.
 
 
-[0279] {#pl.40.0279}
+[279] {#pl.40.279}
 26. Nihil fieri praeter voluntatem Dei, etiam dum fit contra ejus voluntatem. Haec sunt magna opera Domini, exquisita in omnes voluntates ejus (Psal. CX, 2) : et tam sapienter exquisita, ut cum angelica et humana creatura peccasset, id est, non quod ille, sed quod voluit ipsa fecisset, etiam per eamdem creaturae voluntatem, qua factum est quod Creator noluit, impleret ipse quod voluit; bene utens et malis, tanquam summe bonus, ad eorum damnationem quos juste praedestinavit ad poenam, et ad eorum salutem quos benigne praedestinavit ad gratiam. Quantum enim ad ipsos attinet, quod Deus noluit fecerunt: quantum vero ad omnipotentiam Dei, nullo modo id efficere valuerunt. Hoc quippe ipso quod contra voluntatem fecerunt ejus, de ipsis facta est voluntas ejus. Propterea namque magna opera Domini, exquisita in omnes voluntates ejus; ut miro et ineffabili modo non fiat praeter ejus voluntatem, quod etiam contra ejus fit voluntatem. Quia non fieret, si non sineret: nec utique nolens sinit, sed volens; nec sineret bonus fieri male, nisi omnipotens et de malo facere posset bene.
 
 ### CAPUT CI.
@@ -582,14 +581,14 @@ Voluntas Dei invicta semper, et nunquam mala, sive misereatur, sive obduret. Sed
 ### CAPUT CIII.
 
 
-[0280] {#pl.40.0280}
+[280] {#pl.40.280}
 CAPUT CIII.
 27. Excutitur dictum Apostoli ad Timotheum, « Qui vult omnes homines salvos fieri. » Ac per hoc cum audimus et in sacris Litteris legimus, quod velit omnes homines salvos fieri, quamvis certum sit nobis non omnes homines salvos fieri, non tamen ideo debemus omnipotentissimae Dei voluntati aliquid derogare; sed ita intelligere quod scriptum est, Qui omnes homines vult salvos fieri, tanquam diceretur nullum hominem fieri salvum, nisi quem fieri ipse voluerit: non quod nullus sit hominum, nisi quem salvum fieri velit; sed quod nullus fiat, nisi quem velit; et ideo sit rogandus ut velit, quia necesse est fieri si voluerit. De orando quippe Deo agebat Apostolus, ut hoc diceret. Sic enim intelligimus, et quod in Evangelio scriptum est, Qui illuminat omnem hominem (Joan. I, 9) : non quia nullus est hominum qui non illuminetur, sed quia nisi ab ipso nullus illuminatur. Aut certe sic dictum est, Qui omnes homines vult salvos fieri; non quod nullus hominum esset quem salvum fieri nollet, qui virtutes miraculorum facere noluit apud eos quos dicit acturos fuisse poenitentiam si fecisset: sed ut omnes homines omne genus humanum 167 intelligamus per quascumque differentias distributum, reges, privatos, nobiles, ignobiles, sublimes, humiles, doctos, indoctos, integri corporis, debiles, ingeniosos, tardicordes, fatuos, divites, pauperes, mediocres, mares, feminas, infantes, pueros, adolescentes, juvenes, seniores, senes; in linguis omnibus, in moribus omnibus, in artibus omnibus, in professionibus omnibus, in voluntatum et conscientiarum varietate innumerabili constitutos, et si quid aliud differentiarum est in hominibus. Quid est enim eorum unde non Deus per Unigenitum suum Dominum nostrum per omnes gentes salvos fieri homines velit, et ideo faciat 168 , quia omnipotens velle inaniter non potest quodcumque voluerit? Praeceperat enim Apostolus ut oraretur pro omnibus 169 hominibus, et specialiter addiderat pro regibus et iis qui in sublimitate sunt, qui putari poterant, fastu et superbia saeculari a fidei christianae humilitate abhorrere. Proinde dicens, Hoc enim bonum est coram salvatore nostro Deo, id est, ut etiam pro talibus oretur; statim ut desperationem tolleret, addidit, Qui omnes homines vult salvos fieri, et in agnitionem veritatis venire (I Tim. II, 1-4) . Hoc quippe Deus bonum judicavit, ut orationibus humilium dignaretur salutem praestare sublimium: quod utique jam videmus impletum. Isto locutionis modo et Dominus est usus in Evangelio, ubi ait Pharisaeis, Decimatis mentam, et rutam, et omne olus (Luc. XI, 42) . Neque enim Pharisaei et quaecumque aliena et omnium per omnes terras alienigenarum omnia olera decimabant. Sicut ergo hic omne olus, omne olerum genus; ita et illic omnes homines, omne hominum genus intelligere possumus: et quocumque alio modo intelligi potest, dum tamen credere non cogamur aliquid omnipotentem Deum voluisse fieri, factumque non esse; qui sine ullis ambiguitatibus, si in coelo et in terra, sicut eum veritas 170 cantat, omnia quaecumque voluit, fecit, (Psal. CXIII, 11) , profecto facere noluit quodcumque non fecit.
 
 ### CAPUT CIV.
 
 
-[0281] {#pl.40.0281}
+[281] {#pl.40.281}
 CAPUT CIV.
 28. Quae fuerit voluntas Dei erga Adamum, quem peccaturum praesciebat. Quapropter etiam primum hominem Deus in ea salute in qua conditus erat, custodire voluisset, eumque opportuno tempore post genitos filios sine interpositione mortis ad meliora perducere, ubi jam non solum peccatum non 171 committere, sed nec voluntatem posset habere peccandi, si ad permanendum sine peccato, sicut factus erat, perpetuam voluntatem habiturum esse praescisset. Quia vero eum male usurum libero arbitrio, hoc est peccaturum esse praesciebat, ad hoc potius praeparavit voluntatem suam, ut bene ipse faceret etiam de male faciente, ac sic hominis voluntate mala non evacuaretur, sed nihilominus impleretur omnipotentis bona.
 
@@ -604,7 +603,7 @@ Libero arbitrio gratia necessaria in primo et secundo statu. Illam 173 natura hu
 ### CAPUT CVII.
 
 
-[0282] {#pl.40.0282}
+[282] {#pl.40.282}
 CAPUT CVII.
 Vita aeterna merces et tamen gratia. Voluntas Dei de homine peccante impleta. Unde et ipsam vitam aeternam, quae certe 175 merces est operum bonorum, gratiam Dei appellat Apostolus: Stipendium enim, inquit, peccati mors; gratia autem Dei vita aeterna in Christo Jesu Domino nostro (Rom. VI, 23) . Stipendium pro opere militiae debitum redditur, non donatur: ideo dixit, Stipendium peccati mors; ut mortem peccato non immerito illatam, sed debitam demonstraret. Gratia vero nisi gratis est, gratia non est. Intelligendum est igitur etiam ipsa hominis bona merita esse Dei munera; quibus cum vita aeterna redditur, quid nisi gratia pro gratia redditur (Joan. I, 16) ? Sic ergo factus est homo rectus, ut et manere in ea rectitudine posset non sine adjutorio divino, et suo fieri perversus arbitrio. Utrumlibet horum elegisset, Dei voluntas fieret, aut etiam ab illo, aut certe de illo. Proinde quia suam maluit facere quam Dei, de illo facta est voluntas Dei, qui ex eadem massa perditionis, quae de illius stirpe profluxit, facit aliud vas in honorem, aliud in contumeliam (Rom. IX, 21) : in honorem, per misericordiam; in contumeliam, per judicium: ut nemo glorietur in homine; ac per hoc, nec in se.
 
@@ -615,7 +614,7 @@ Ex Deo salus nostra, ita ut nec per Christum liberaremur, si non esset Deus. Nam
 ### CAPUT CIX.
 
 
-[0283] {#pl.40.0283}
+[283] {#pl.40.283}
 CAPUT CIX.
 29. Animarum receptacula ante resurrectionem. Tempus autem quod inter hominis mortem et ultimam resurrectionem interpositum est, animas abditis receptaculis continet, sicut unaquaeque digna est vel requie vel aerumna, pro eo quod sortita est in carne cum viveret.
 
@@ -626,7 +625,7 @@ Sacrificium altaris et eleemosynae pro defunctis, quatenus et quibusnam prosint.
 ### CAPUT CXI.
 
 
-[0284] {#pl.40.0284}
+[284] {#pl.40.284}
 CAPUT CXI.
 Duae civitates post judicium in aeterna vel beatitudine vel miseria. Post resurrectionem vero facto universo completoque judicio, suos fines habebunt civitates duae, una scilicet Christi, altera diaboli; una bonorum, altera malorum; utraque tamen et angelorum et hominum. Istis voluntas, illis facultas non poterit ulla esse peccandi, vel ulla conditio moriendi; istis in aeterna vita vere feliciterque viventibus, illis infeliciter in aeterna morte sine moriendi potestate 181 durantibus, quoniam utrique sine fine. Sed in beatitudine isti alius alio praestabilius, in miseria vero illi alius alio tolerabilius permanebunt.
 
@@ -637,7 +636,7 @@ Poenam damnatorum aeternam fore. Frustra itaque nonnulli, imo quam plurimi, aete
 ### CAPUT CXIII.
 
 
-[0285] {#pl.40.0285}
+[285] {#pl.40.285}
 CAPUT CXIII.
 Mors impiorum, ut vita piorum, perpetua. Manebit ergo sine fine mors illa perpetua damnatorum, id est alienatio a vita Dei, et omnibus erit ipsa communis, quaelibet 187 homines de varietate poenarum, de dolorum relevatione vel intermissione pro suis humanis motibus suspicentur: sicut manebit communiter omnium vita aeterna sanctorum, qualibet honorum distantia concorditer fulgeant.
 
@@ -652,7 +651,7 @@ Orationis dominicae apud Matthaeum petitiones septem. Proinde apud evangelistam 
 ### CAPUT CXVI.
 
 
-[0286] {#pl.40.0286}
+[286] {#pl.40.286}
 CAPUT CXVI.
 Petitiones tantum quinque apud Lucam, qui cum Matthaeo conciliatur. Evangelista vero Lucas in oratione dominica petitiones non septem, sed quinque complexus est: nec ab isto utique discrepavit, sed quomodo istae septem sint intelligendae 190 , ipsa sua brevitate commonuit. Nomen quippe Dei sanctificatur in spiritu, Dei autem regnum in carnis resurrectione venturum est. Ostendens ergo Lucas tertiam petitionem duarum superiorum esse quodam modo repetitionem, magis eam praetermittendo facit intelligi. Deinde tres alias adjungit, de pane quotidiano, de remissione peccatorum, de tentatione vitanda (Luc. XI, 2-4) . At vero quod ille in ultimo posuit, Sed libera nos a malo; iste non posuit, ut intelligeremus ad illud superius quod de tentatione dictum est, pertinere. Ideo quippe ait, Sed libera; non ait, Et libera, tanquam unam petitionem esse demonstrans (noli hoc 191 , sed hoc): ut sciat unusquisque in eo se liberari a malo, quod non infertur in tentationem.
 
@@ -663,7 +662,7 @@ CAPUT CXVII.
 ### CAPUT CXVIII.
 
 
-[0287] {#pl.40.0287}
+[287] {#pl.40.287}
 CAPUT CXVIII.
 Status vel aetates hominis quatuor, ante Legem, sub Lege, sub gratia, et in pace. Sed cum in altissimis ignorantiae tenebris nulla resistente ratione secundum carnem vivitur, haec sunt prima hominis. Deinde cum per legem cognitio fuerit facta peccati, si nondum divinus adjuvat Spiritus, secundum legem volens vivere vincitur, et sciens peccat, peccatoque subditus servit: A quo enim quis devictus est, huic et servus addictus est (II Petr. II, 19) ; id agente scientia mandati, ut peccatum operetur in homine omnem concupiscentiam, cumulo praevaricationis adjecto, atque ita quod scriptum est impleatur, Lex subintravit, ut abundaret delictum (Rom. V, 20) . Haec sunt secunda hominis. Si autem respexerit Deus, ut ad implenda quae mandat ipse adjuvare credatur, et agi homo coeperit Dei Spiritu, concupiscitur adversus carnem fortiore robore charitatis (Galat. V, 17) ; ut quamvis adhuc sit quod homini repugnet ex homine, nondum tota infirmitate sanata, ex fide tamen justus vivat (Rom. I, 17) , justeque vivat, in quantum non cedit malae concupiscentiae, vincente delectatione 193 justitiae. Haec sunt tertia bonae spei hominis; in quibus si pia perseverantia quisque proficiat, postrema pax restat, quae post hanc vitam in requie spiritus, deinde in resurrectione etiam carnis implebitur. Harum quatuor differentiarum prima est ante Legem, secunda sub Lege, tertia sub gratia, quarta in pace plena atque perfecta. Sic est et Dei populus ordinatus per temporum intervalla, sicut Deo placuit, qui in mensura et numero et pondere cuncta disponit (Sap. XI, 21) . Nam fuit primitus ante Legem; secundo sub Lege, quae data est per Moysen; deinde sub gratia, quae revelata est per primum Mediatoris adventum (Joan. I, 17) . Quae quidem gratia nec antea defuit, quibus eam oportuit impertiri, quamvis pro temporis dispensatione velata et occulta. Neque enim antiquorum quicumque justorum praeter Christi fidem salutem potuit invenire, aut vero nisi et illis cognitus fuisset 194 , potuisset nobis per eorum ministerium alias apertius, alias occultius prophetari.
 
@@ -674,7 +673,7 @@ Regeneratio peccata abolet universa in quavis aetate. Servitus sub Lege nonnulli
 ### CAPUT CXX.
 
 
-[0288] {#pl.40.0288}
+[288] {#pl.40.288}
 CAPUT CXX.
 Regenerati morientes ante usum rationis non pereunt. Antequam possit autem homo capax esse mandati, secundum carnem vivat necesse est: sed si jam Sacramento regenerationis imbutus est, nihil ei oberit si tunc ex hac vita migraverit. Quia ideo Christus mortuus est et resurrexit, ut et vivorum et mortuorum dominetur (Rom. XIV, 9) ; nec tenebit regnum mortis eum, pro quo mortuus est ille liber in mortuis (Psal. LXXXVII, 6) .
 
@@ -685,10 +684,10 @@ CAPUT CXXI.
 ### CAPUT CXXII.
 
 
-[0289] {#pl.40.0289}
+[289] {#pl.40.289}
 CAPUT CXXII.
 33. Libri conclusio. Sed sit aliquando hujus voluminis finis, quod ipse videris utrum Enchiridion vel appellare debeas, vel habere. Ego tamen cum spernenda tua in Christo studia non putarem, bona de te credens in adjutorio nostri Redemptoris ac sperans 200 , teque in ejus membris plurimum diligens, librum ad te, sicut valui, utinam tam commodum quam prolixum, de Fide, Spe et Charitate conscripsi.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 In Enchiridion vide lib. 2, cap. 63, Retractationum, tom. 1, col. 655, a verbis, Scripsi etiam librum, usque ad verba, Tua eruditione delecter. M. Scriptus anno 421, aut paulo post. Enchiridion, seu librum de Fide, Spe et Charitate recognovimus ad veteres codices triginta sex; nimirum ad Romanos Vaticanae bibliothecae quatuor, ad Parisienses viginti duos, ad Ms. V. C. Antonii Faure, doctoris Theologi Facultatis Parisiensis, et ad alios infra recensitos col. 275, nota 3. Item ad lectiones variantes duorum Belgicorum a Lovaniensibus vulgatas: et demum ad editiones Am. Er. Lov. Dan. et Arn., id est Joannis Amerbachii, Desiderii Erasmi, Theologorum Lovaniensium, Lamberti Danaei et Antonii Arnaldi. Comparavimus praeterea eas omnes editiones initio Retr. et Confess. t. 1, memoratas. M. Hac sententia, quae uncis continetur, carent veteres codices Mss. Ita Lov. et Arn. At Am. Er. et Dan. ac plures Mss., quaerenda. Am. Er. Dan. et tres Mss., ut eam revolvas et relegas. Vetus codex Germanensis, in religione cum fides sit sola, non veniat. Melius Colbertinus, in rationem, cum fides sit sola, non veniat. Cui lectioni favent Regius, Carnutensis, Gemmeticensis et alii duo Mss. habentes, in ratione, cum fides sit sola, non veniat. Compendiensis vero pro, non veniat; habet, inveniat. Alter Colbertinus et unus e Vaticanis ferunt, in ratione, cum fides sit sola, conveniat. Antonius Arnaldus restituendum censuit, in ratione, cum fides, si sit sola, non conveniat. Audacior Lamb. Danaeus absque auctoritate restituit, in ratione cum fide non conveniat; rejectis verbis, sit sola. Am. Er. et Dan., sola religione; omisso, in. Am. Er. Dan. et quatuor Mss., quae vel. Sic Dan. et plerique Mss. At Am. Er. Lov. et Arn., poterunt. Editi, quod manibus possit astringi. At Mss., quod manu possit astringi. Et ex his plures loco, astringi, habent, teneri; et quidam, portari. Aliquot Mss., Nam ecce ibi. Quidam, Nam ecce et ibi. Editi, dominica oratio. Abest, dominica, a plerisque Mss. In excusis, Lucanus distinguens. Non nominatur Lucanus in Mss., sed ejus nominis loco habetur, quidam. Editi, post, venturum ad judicandum, addunt, vivos et mortuos. Editi, et alia atque alia. At Mss., et alios (supple, homines), atque alia (scilicet rerum genera esse coepisse, nec fuisse sempiterna). Istud, quae ad religionem pertinent, reperitur in omnibus libris scriptis et excusis. Glossema esse volebat Lamb. Danaeus, qui hunc et alios quamplures locos animo vexavit minime aequo et liberali. Plures Mss., distinguenda erat fides ab spe. Quatuor Mss., catholicae fidei ac regulae. Apud Augustinum Regula fidei solet dici Symbolum, ut infra in cap. 56. Sic meliores Mss. Editi vero, absurdum. Hic apud Am. Er. Lov. et Arn. additur, quemadmodum ab eisdem: quod glossema non habent veteres libri. Duo ex Vaticanis Mss., et Filio procedentem. Lov. et Arn., summa. Aptius editi alii et Mss., summe. Et sic in 1 Sent. d. 46, c. Est enim. Apud Am. Er. et Lamb. Dan. additur hoc loco: De bono naturae vitiato ipse Deus bene facit, reformando aut puniendo vitiatum; ac per hoc ergo malum nec vitium erit, quia nihil est cum evacuatur. Ineptum glossema. Editi, bonum est. Verbum, est, expunximus auctoritate manuscriptorum plurium et meliorum. Vetustissimus liber Colbertinus, bono. Ita unus ex Vaticanis. At Mss. alii et editi, quod. Editi, nocet autem adimendo bonum. Castigantur ex veteribus libris. Am. Er. et Lov., corruptio non perveniet. Aliquot Mss., incorruptione perveniet. Verius Arn., corruptione perveniet. Locus ex Mss. castigatus. Nam alias Am. Er. et Lov., ubi nulla esse possit, subsistente natura; male. Nec melius Danaeus correxerat, addita negante particula sic, ubi nulla esse possit, non subsistente natura. Editi, sed etiam mala. Abest, etiam, a plerisque Mss. PP. BB. non ferunt, malum, in textu; sed in margine vocem hanc supplendam adnotant. Apud Er. Lugd. Ven. Lov. in textu ipso legitur, nosque eorum lectionem secuti sumus. [M.] Circumcelliones armati contra Augustinum vias aliquoties obsederunt, teste Possidio in ejus Vita, cap. 12; ubi hujus etiam recordatur periculi, quod hominis ductoris errore evasit Augustinus. Priscillianistae redarguuntur. Am. Er. Lov. et Dan., Haud vero. At Mss. et Arn., aut vero: concinnius quidem, sed eodem sensu; nam a sententia praecedente vis huc usque porrigitur particulae negantis. Hic in editis Am. Er. et Dan. additur, ut in pluribus a perquirente lucidius investigabitur. Am. Er. Dan. et plures potioresque Mss., fideli. Sic Dan. Arn. et aliquot Mss. At Am. Er. et Lov., nullo modo: mendose. Plures Mss., quod novit bonum. Locus veterum librorum ope liberatus a glossemate. Sic in ante editis habebat: sed hunc bonum dicens, nesciendo adulterum esse; illum malum, nesciendo castum. Am. Er. Dan., hujusmodi error est. Mss. duo, hujus sit modus erroris. Melius Lov., ejusmodi errores. Refer ad illud infra, peccata dicenda sint. Plures Mss., esset, quae tanquam in ostio contradicebat: subintellige, quaestio. Sic aliquot Mss. Editi autem, visu. Editi, scire, vel nescire. Et paulo post, nonnisi viventis est. Abest, scire, et, nonnisi, a Mss. Am. Er. Lov. et Dan. In quibusdam. Castigantur ex Mss. quibus consentit textus 3 Sent., dist. 38, cap. Illud. Sic Mss. At editi, per quam ad veram certamque atque aeternam beatitudinem tendimus: minus bene. Plerique Mss., proferat. Editi, post, possumus enim et furando, addunt, aliquando alicui prodesse; sed superfluo. Hoc loco in editis inserta haec erant: Non ideo mendacium poterit aliquando laudari, quia nonnunquam pro salute quorumdam mentimur. Peccatum ergo est, sed veniale, quod benevolentia excusat, et ideo fallacia damnat: quae verba ab omnibus prope Mss. absunt. Hic Am. Er. Dan. Arn. et aliquot Mss. omittunt, vel. Sic Am. Er. Dan. et plures Mss. At Lov. et Arn., damnatione. Am. Er. Dan. et fere omnes Mss., apertisque. Plures Mss, intercidit; vel, intercidet: et quidam, intercidunt. Editi, et ordinare membra. Abest, et, a plerisque Mss.; atque ex iis plures post, ordinare membra; prosequuntur sic: per locorum aetates, per temporum spatia. Cisterciensis et Fuliensis, per locorum varietates. Danaeus auctoritate veteris cujusdam exemplaris emendari vult, non monstraret. Sufficit tamen particula negans quae membro proxime antecedenti praefigitur, neque hic repetitur in nostris Mss. Lov. et Arn., et in ipsa. Abest, in, ab omnibus prope Mss. et ab editis Am. Er. Dan. Hic editi addunt, secura; quae vox in melioribus Mss. non habetur. Ita Am. Er. Dan. et plerique Mss. At Lov. et Arn., suppleret. Mss. nulla civium numerositate, omisso, suorum. Sic Am. Er. Dan. et Mss. At Lov. et Arn., sed uberiore. Vid. lib. 22 de Civit. Dei, cap. 1. Editi, sanctae matris Ecclesiae. Abest, Ecclesiae, a Mss. Editi, operari potest perditus. At Mss., operatur perditus. Atque ex iis codices decem prosequuntur, nisi quando fuerit. Unus e Vaticanis, nisi quando vel quantum fuerit. Pluresque loco, liberatus; habent, reparatus. Sic Am. Er. Dan. Arn. et aliquot Mss. Alii plerique cum Lov., propter recte facti licentiam. Nonnulli, propter recte faciendi licentiam. Legendum videtur, propter recte facti libentiam. Vox, homines, hinc abest in aliquot manuscriptis. Apud Lov. additur, sed renovationem animae demorantis in corde Propheta postulat. Manifestum glossema, quod expunximus veterum codicum auctoritate, et editionum Am. Er. Dan. Arn. Sic Am. Er. Dan. et Mss. At Lov. et Arn., nisi Deus in illis operetur ut velint. Editi, non habet vitam aeternam. At Mss. Evangelio consentiunt, nec repetunt hoc loco, aeternam: ex his etiam nonnulli futuro tempore ferunt, non habebit vitam. In plerisque Mss., digna. Lov. et Arn., quam. At Mss., quem. His accedunt eo loci Am. Er. et Dan.; sed mox recedunt a Mss. habentque cum Lov. et Arn., Quod si vel per nascentem. Editi, meas litteras missas. Abest, missas, a Mss. Am. Er. Lov. Arn. Dei Filius est, et Deus, et homo est. Mutamus interpunctionem vocum deleto altero, est, auctoritate quorumdam manuscriptorum. Aliquot Mss. hic et infra, in unitate. Sed concinnior vulgata lectio, in unitatem. Sic optimae notae Remigianus codex et Colbertini duo cum uno e Vaticanis. Alii vero Mss. cum ante editis habent, ut singulariter promereretur Deum. Hic vox, homo, non est in Am. Er. Dan. et pluribus Mss. Fuliensis Ms., tanta gratia. Sic plures Mss. cum Am. Er. et Dan. At Lov. et Arn., idem. Editi, quod quasi eum Spiritus sanctus. Vox, quasi, non est in Mss. Antiquiores codices, peduculum. Pronomen, qui, abest a quatuor Vaticanis et ab antiquioribus Gallicanis. Sic meliores Mss. At editi, Verbo Dei. Germanensis codex, qui. Alii duo Mss., qua. Hic Am. Er. Lov. et Arn. addunt, perlongum esset: quod abest a Mss. Nonnulli Mss., in unitatem personae. Sic Am. Er. Dan. et plerique Mss. At Lov. et Arn., carne. Editi, nova. Melius Mss., novam: jungendo, ad vitam; quo stet antithesis ad praecedentia verba, ex morte veteri. Am. Er. Lov. et Arn. hoc loco addunt, locutionem: superfluo; nam in Mss. melius subauditur, numerum. Antiquiores Mss., obstipuerunt: ductum verbum a stipite. Editi, Ac per hoc non ob aliud. Mss. omittunt, ob aliud. Editi, ut in eo. Abest, in, a Mss. Lov., regeneratus. Verius Am. Er. Dan. et potiores Mss., generatus. Non sic in Evangelio; unde hic audacter Danaeus absque codicum auctoritate addit, Tu es Filius meus. Arn. et sex Mss., per unum peccatum. Retinuimus antiquam lectionem respondentem graecae, di' enòs amarthêsantos, quam sequi solet Augustinus. Sic antiquiores Mss. juxta graecum. At editi, Consepulti enim sumus. Aliquot Mss., viventes. Ita Mss. Editi vero, subjecit. Editi, carnis. At Mss. plures, carni. Nonnulli vero eam vocem praetereunt. Editi, cum vitiis. Praecipui Mss., cum passionibus; juxta graecum, sùn toîs pathêmasi, Plures Mss., adjungimus his credere nos. Nonnulli vero, adjungimus, ut convenit, sic credere nos. Quidam denique, adjungimus, ut scis, credere nos: non minus bene. Am. Er. Dan. et plures Mss., quae. Sic Mss. At editi, Ipse enim esset summa creatura. Editi, personarum. At Mss. plerique, praepositurarum: et nonnulli, praepositorum. Vid. lib. ad Orosium contra Priscillianistas, cap. 11. Mss. sed intus animae hominis. Hic editi addunt, divinitatis; quod plerique ac potiores Mss non habent. Editi, nisi in nobis. Abest, in, a Mss. Editi, exemptus. Melius Mss., exceptus. Mss., tanquam filii hominis in quibusdam, etc. Editi, in hac morte. At Mss., in hac mortali: supple, vita. Editi, sanctus apostolus. Sed Mss. aptius ad rem cum emphasi confirmandam, tantus apostolus. In editis, ubi tale crimen commissum est. Abest, crimen a Mss. Sic Mss. Editi vero, Ecclesiae. Mss., creduntur a quibusdam, omisso, autem. Istorum nomini, quos aliquoties reprehendit Augustinus, nod tantum libro de Fide et Operibus, sed etiam lib. 21 de Civitate Dei, cap. 17, et sequentibus, pepercit semper. Haec vero cum scriberet, intendisse in Hieronymum creditur a Joanne Garnerio in Appendice prima, ad priorem partem Mercatoris, pag. 117. Vide supra Admonitionem in librum de Fide et Operibus. Nonnulli codices, punituri. Forte reponendum, puniti; vel, puniendi. Sic Mss. Editi vero, quidem. Lov. et Arn., accedat. Alii codices, accidat. Quidam Mss., super Christi fundamentum. Lov., percipite regnum Dei; illis autem, Ite, maledicti, in ignem aeternum. Voces, Dei, et, maledicti, absunt a Mss. Editi hic et simili loco infra, cap. 75, addunt, sancto: quae vox a Mss. abest et a graeco textu Evangelii Joannis, cap. 3, V\. 5, in quem respiciebat Augustinus. Abest, si, a Mss. et ab Am. Er. Dan. Ita Mss. At editi, non solum autem. Plures Mss., quodcumque. Plerique Mss., quod possis. Moxque prosequuntur, audiens dicentem Deum; vel, audiens dicentem Jesum, quae etiam lectio est Am. Er. Dan. necnon 3 Sent., dist. 30, cap. Hic solet. At Lov. et Arn. post verba, cum possis, haec subjiciunt: Illius memor exempli, qui in cruce pendens pro suis exorat persecutoribus, suosque admonuit dicens: Diligite. etc. Duo e Vaticanis Mss., ut etiam. Hic apud Lov. additum: Videte ut etiam id quod intus est mundum fiat: quod ab editis Am. Er. Dan. et plerisque ac potioribus Mss. abest, necnon ab Evangelio Lucae citato. Sic Mss. Editi vero, qui autem. Tres Mss., nos ipsos merito miseros. Editi, et Dei charitatem. Castigantur ex Mss. Am. Er. Lov. post, facientes, addunt, sicut isti eas dandas putant. Verba sunt ex superiore capite male huc translata. Am. Er. Lov. et Arn., admonens quamdam eleemosynam: et infra post, dare, habebant, et interiora mundare. Emendantur hic ex Mss. Vox, venerabilis, deest in uno tantum e Vaticanis Mss. Editi, ad ipsum revertimini. At plerique ac meliores Mss., ad idipsum (vel, ad ipsum) estote. Hanc lectionem sequi solet Augustinus in Epistola 262, in Sermone 351, n. 5, in lib. 5 contra Faustum, cap. 9; eademque lectio apud Origenem adhibita fuit in homilia in Numeros vigesima tertia: quasi pro sunerchesthe, legerent olim, ginesthe. In fine ejusdem sententiae, loco, incontinentiam; nonnulli codices ferunt, intemperantiam. In editis, apostolica auctoritas fateatur. At in melioris notae Mss., apostolica auctoritate fateatur: id est, ab Apostolo dari veniam, secundum illud paulo ante dictum, ab ipsis quoque Apostolis ignoscendo fuisse concessa. Editi addunt, ad judicandum. Sed hoc nec Mss. habent, nec textus graecus Apostoli. Rursum infra consentientes graeco veteres codices sequimur, relictis editis, qui ferebant, inter fratrem et fratrem judicare, sed frater cum fratre judicio contendit. In Mss., offeres. Graece est, prospherês. Lov. et Arn. hinc accidit: minus bene. Veteres Mss. duo, fecit autem facinus. Paulo alia lectio est Expositionis Epistolae ad Galatas, ubi habetur, n. 35: usitata vero pro quibus abluendis Filii Dei sanguis effusus est, quamlibet magna sint, et omnino claudi contra se faciant regnum Dei. [M.] Editi, poterimus. Melius Mss., potuerimus. Nam sic Expositio citata Epistolae ad Galatas. Unus e Colbertinis vetustissimus codex, accedente suavitate: non inepte. Aptius tamen Mss. caeteri et editi, accedente sanitate: qua scilicet pellatur malum infirmitatis. Non alio, credimus, libello, nisi Sermone nunc 71, qui olim de Verbis Domini fuit 11. Decem Mss., abortivos. Vid. lib. 22 de Civitate Dei, capp. 12, 13. Am. Er. Dan. Arn. et pauci Mss. omitunt, et. Hic Am. Er. et Dan. addunt, vitiata, quae vox abest a Mss. Hieronymus, in Epistola ad Vitalem: « Num quia nostra, inquit, aetate duplex Lyddae natus est homo, duorum capitum, quatuor manuum, uno ventre et duobus pedibus, omnes homines ita nasci necesse est? » Confer. lib. 16 de Civitate Dei, cap. 8. Lov., reddit. Vid. lib. 22 de Civitate Dei, cap. 19. Ex Vaticanis Mss. unus habet, corporeis membris. Apud Am. Er. Dan et Lov., reddat aequalem. Abest, aequalem, a Mss. et ab editione Arnaldi. Am. Er. et tres Mss., facilitas resurgendi. Minus recte: nam de facilitate agendi potius haec interpretanda sententia est. Lov. et Arn., animam. Editi alii et Mss., anima. Septem Mss., egissent utique illi homines poenitentiam. Veteres codices viginti quinque, scilicet Romani bibliothecae Vaticanae duo, et Parisienses isti sexdecim, Regiae bibliothecae unus, Navarrici collegii duo, Sorbonici quatuor, abbatiae sancti Victoris tres, sanctae Genovefae unus, coenobii sancti Bernardi PP. Fuliensium unus, PP. Dominicanorum via Jacobea unus, PP. Franciscanorum majoris conventus unus, coenobii nostri Germanensis duo, praetereaque Lemovicensis Ecclesiae sancti Martialis unus, abbatiae Regalis-montis unus, Longi-pontis unus, Beccensis unus, sancti Petri de Cultura apud Cenomanos unus, sancti Remigii apud Remos unus, et antiquissimus Corbeiensis habent, si vellet. Contra editi, uno excepto Arnaldino, ferunt, si vellent: cumque illis conveniunt hi subsequentes undecim manuscripti, unus et alter Vaticanus, Colbertini tres, Regius unus, Antonii Faure Doctoris Theologi Facultatis Parisiensis unus, item Sorbonicus, Victorinus, Carcassonensis et Lemovicensis unus: quanquam in isto Lemovicensi, in alio ex recensitis Colbertinis, inque uno ex Vaticanis jugulata fuerat littera penultima, ut legeretur vellet. Lovanienses Theologi in sua Operum Augustini editione scripserunt ad marginem. « Forte, vellet. » Sic legendum incunctanter affirmat Guillelmus Estius in Sent. 1, dist. 46, parag. 2; ac sic reipsa legit Petrus Lombardus in Sent. 1, dist. 43, cap. His autem. Er. Lov. et Arn. omittunt, in coelo sursum. Habent editi alii et Mss. hic et in Enarr. in Psal. 113. Editi, nostrae fidei Confessionis. Abest, fidei, a Mss. Et sic passim posita sine addito est vox, Confessionis, loco Symboli. Sic Am. Er. Dan. et aliquot Mss. At Lov. et Arn., infantuli. Editi, quod cum diceret. At Mss., quod ut diceret. Eodem sensu infra, in capite 103, legitur, ut hoc diceret. Editi post, misertus ero, addunt, et misericordiam praestabo cui misericors fuero, quod hoc loco non reperitur in Mss. Aliquot Mss., fortitudinem. Nonnulli Mss.: Et ut in talibus . . . . revocaret hominem, verbo quidem brevis, sed re, etc. Sic Mss. At Lov. et Arn., neque enim iste. Quidam libri, quae etiam. Lov., quia justa est. Alii codices, quae justa est. Nonnulli Mss. omittunt, humanum; et quidam cum editione Danaei, ejus loco habent, hominum. Unus e Vaticanis Mss., fiat. Am. Er. Dan. et Lov., pro singulis. Verius Mss. magno consensu, pro omnibus. Sic enim Apostolus, loco citato. Sic Mss. Editi vero, sicut et veritas. Abest, non, ab omnibus prope Mss. Am. Er. Dan. et Lov., quod etiam peccare possit; et infra, in qua posset etiam mori: omissa negante particula; quam utroque loco in plerisque Mss. reperimus, necnon in editione Arnaldi. Frustra monet Lambertus Danaeus ut Illam referamus ad voluntatem hominis, de qua superiori capite. Verior Petri Lombardi interpretatio sic locum citantis in 2 Sent., dist. 29, cap. 1: « Illam, inquit, immortalitatem in qua poterat non mori natura humana, perdidit per liberum arbitrium: hanc vero in qua non poterit mori, acceptura est per gratiam. » In excusis, liberum arbitrium. Abest, liberum, a Mss. Am. Er. Dan. et aliquot Mss., certa. Aliquot Mss.: Mediator ei non opus erat. Am. Er. et quidam Mss., cum haec vita transierit. Plures probae notae Mss.: Nemo se autem praeparet, quod hic neglexit. Iidemque cum aliis plerisque prosequuntur sic, cum obierit Dominum promereri; omisso, apud. Mss. plures omittunt, fiat; cujus loco nonnulli habent, sit. Damnationem hic pro punitione eorum qui post purgatorii poenas salvandi sunt, accipiendam docuit Albertus Magnus, in 4 Sent., dist. 45, art. 3, ad 1; eamque interpretationem probarunt Magistri deinceps in eumdem Sententiarum locum. Attamen Petrus Lombardus eo loci dist. 45, cap. Neque negandum est, pro damnatorum quorumdam, qui nunquam liberandi sint, punitione accepit, quando subinde concludens dixit: « Mediocriter malis suffragantur ad poenae mitigationem. » Nam ab istis mediocriter malis prorsus secernit eos qui a poenis purgatoriis sive celerius sive tardius absolvuntur per Ecclesiae preces, appellatque omnes hujus generis mediocriter bonos. Res patet perlectis ibidem capitulis, Solet moveri; et, Sed iterum. Hinc Glossa in 2, quaest. 13, cap. Tempus, haec apposita est: « Mediocriter malis prosunt ad hoc ut minus puniantur, nunquam tamen liberabuntur. » Pro hac ipsa opinione ab Alberto Magno citatur Praepositivus. In Gellonensi codice pervetusto exstat inscripta « Missa pro cujus anima dubitatur, » in qua isthaec legitur oratio: « Omnipotens et misericors Deus, qui habes potestatem mortificare, et iterum vivificare; deducere ad inferos, et iterum reducere; et vocas ea quae non sunt, tanquam ea quae sunt; cujus potestas e t in coelo et in terra, et in mari et in inferis plena assistit: te humiles trementesque deprecamur pro anima famuli tui, quam traxisti de praesenti saeculo absque poenitentiae spatio; ut si forsitan ob gravitatem criminum non meretur surgere ad gloriam, per haec sacra oblationis libamina, vel tolerabilia fiant ipsa tormenta. » Adrevaldus, lib. de Miraculis sancti Benedicti, cap. 21, scribit Floriacenses pro animabus praedonum in acie caesorum preces ad Dominum fudisse; « quatenus etsi perpetuis non mererentur absolvi cruciatibus, saltem minoribus multarentur a stricto Judice poenis. » Unus e Vaticanis et alius e Colbertinis, sine moriendi necessitate. Aliquot Mss., atque ita futuros esse non credunt. Plures Mss., putant magis terribilius. Vid. de Civitate Dei lib. 21, capp. 18, 24. Quidam Mss., aliquantum. Lambertus Danaeus loco timentibus, substituit temnentibus, non veterum librorum auctoritate, sed postulante, uti se dicit conjectare, antithesi ad aliud membrum, sperantibus in se: sed mala conjectura, ut patet ex Enarratione in Psal. 30, et ex lib. 21 de Civitate Dei, capp. 18, 24. Sic Mss. At editi, quamlibet: qui et infra, bonorum, pro, honorum. Particula, pro, abest a pluribus Mss. Plerique Mss., et hic inchoantur quantumqueproficimus. Am. Er. et Mss., sed quomodo ista septem sunt intelligenda. Sic Mss. Editi autem, non hoc. Editi Am. Er. Dan. et aliquot Mss., quamvis non habeat, et non amet justitiam. Lov. et Arn., quamvis non amet justitiam; omisso, non habeat et. Emendantur auxilio veterum librorum. Lov. et Arn., dilectione; dissentientibus editis aliis et omnibus fere Mss. Sic Mss. Editi autem: At vero nisi et illis cognitus fuisset, non potuisset nobis, etc. Editi, secundum illam servitutem sub lege esse non noverint. Verius Mss., secundam; absque verbo, esse. Nempe secundam hanc appellat servitutem sub lege, quam praecessit servitus sub peccato. In Mss., voventur. Lov. dissentientibus editis aliis et Mss., minuetur. Unus Germanensis Ms. omittit, hic; quam particulam loco movit Arnaldus, et illuc transtulit: Majorem hic enim charitatem, etc. Sic plerique Mss. Alii quidam cum Dan., quam summa. Lov. et Arn., quando summa. Editi, bona de te credens, in adjutorio nostri Redemptoris confidens ac sperans. Verbum, confidens, abest a Mss. plerisque, et alia in eis est vocum interpunctio, ut sensus sit, bona credens ac sperans de te.

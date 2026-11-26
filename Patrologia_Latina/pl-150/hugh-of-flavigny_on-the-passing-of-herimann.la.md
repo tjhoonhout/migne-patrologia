@@ -1,17 +1,17 @@
 ---
-id: pl.150.5905
-sigla: pl.150.on-the-passing-of-herimann
+id: pl.150.5905.la
+work: pl.150.5905
 title: "On the Passing of Herimann"
-work: "On the Passing of Herimann"
 creator: "Hugh of Flavigny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5905.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # On the Passing of Herimann
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Hugh of Flavigny  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 De transitu Herimanni
 DE TRANSITU HERIMANNI.(HUGO Flaviniac., Chronic. ad an. 1090)

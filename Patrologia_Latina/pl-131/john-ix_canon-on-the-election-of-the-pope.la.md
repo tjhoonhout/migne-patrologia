@@ -1,17 +1,17 @@
 ---
-id: pl.131.6130
-sigla: pl.131.canon-on-the-election-of-the-pope
+id: pl.131.6130.la
+work: pl.131.6130
 title: "Canon on the election of the Pope"
-work: "Canon on the election of the Pope"
 creator: "John IX"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6130.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Canon on the election of the Pope
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: John IX  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Canon de electione papae
 JOANNIS PAPAE IX CANON DE ELECTIONE PAPAE.(Apud Pertz., Monum. Germ. hist.)

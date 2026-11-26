@@ -1,25 +1,24 @@
 ---
-id: pl.007.846
-sigla: pl.7.poem-on-the-passion-of-the-lord
+id: pl.007.846.la
+work: pl.007.846
 title: "Poem on the Passion of the Lord"
-work: "Poem on the Passion of the Lord"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
-columns: "7–0286C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 7"
+columns: "7–286C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/846.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Poem on the Passion of the Lord
 
 **Author**: Uncertain author  
 **Series**: PL 7  
-**Columns**: 7–0286C  
-
+**Columns**: 7–286C  
 [7] {#pl.7.7}
 Carmen de passione Domini
 INCERTI AUCTORIS CARMEN DE PASSIONE DOMINI.
@@ -27,14 +26,14 @@ Quisquis ades, mediique subis in limina templi, Siste parum, insontemque tuo pro
 [Lectiones Variantes to colums 285-286]
 
 
-[0285C] {#pl.7.0285c}
+[285C] {#pl.7.285c}
 V. 22. Semper agens, etc. Al. Egens.
 V. 35. Fige. Al. Finge.
 V. 52. Suffunde. Al. Perfunde.
 V. 53. Et me nonnunquam. Al. Et me nunquam non.
 
 
-[0286C] {#pl.7.0286c}
+[286C] {#pl.7.286c}
 V. 58 et 64. Haec monimenta. Al. Haec monumenta.
 V. 72. Moribus extollent sacris. Al. Moribus expolient sacris.
 V. 77. Gratia magna tibi. Al. Gratia magna Dei.

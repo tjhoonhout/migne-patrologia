@@ -1,17 +1,17 @@
 ---
-id: pl.095.2338
-sigla: pl.95.short-notes
+id: pl.095.2338.la
+work: pl.095.2338
 title: "Short notes"
-work: "Short notes"
 creator: "Uncertain author (Angelo Mai?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2338.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Short notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author (Angelo Mai?)  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Notulae
 NOTULAE AD SCRIPTURAM FARNESIANI CODICIS PERTINENTES.
@@ -188,5 +187,5 @@ P. 196, s. v. Unciaria. Quae sequuntur, quo pertineant, quaerendum. Incerta item
 P. 196, s. v. Vindiciae. In exemplo XII tabularum quod in fine adducit Festus, Schedae ante arbitros habent amplius dimidiatum verbum tor, ut integrum fortasse fuerit: Praetor arbitros tres dato.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Quae nullo nomine signata sunt Fulvio Ursino ascribas.

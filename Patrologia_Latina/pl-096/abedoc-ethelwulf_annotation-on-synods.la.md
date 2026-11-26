@@ -1,17 +1,17 @@
 ---
-id: pl.096.14
-sigla: pl.96.annotation-on-synods
+id: pl.096.14.la
+work: pl.096.14
 title: "Annotation on Synods"
-work: "Annotation on Synods"
 creator: "Abedoc; Ethelwulf"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/14.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Annotation on Synods
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Abedoc; Ethelwulf  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Adnotatio de synodis
 ADNOTATIO DE SYNODIS Ex antiqua collectione ante annos 800 exarata in ms. cod. Remigiano.
@@ -71,5 +70,5 @@ Vigesima tertia Ludgunensis, in qua Patres XIV statuerunt canones, quorum auctor
 Vigesima quarta item Lugdunensis, in qua Patres XX statuerunt canones, quorum auctor maxime item Priscus Lugdunensis episcopus exstitit.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Opusculum hoc Stephanus Baluzius contulit cum ms. codice ecclesiae Pictaviensis, qui in bibliotheca regia nunc asservatur, et cum altero codice bibliothecae Thuaneae. In codice Thuaneo dicitur Salaminus episcopus, ut sit idem qui Neocaesariensis synodi proxime sequentis maxima pars fuit. In codice regio non XXIV sed XXIII canones dicuntur statuti esse Ancyrae. Codex Thuaneus, Patres XVI. Quod sequitur de tempore quo habita est synodus Aurelianensis, ascriptum est e codd. Reg. et Thuan. Acherius monet legi oportere Bituricensis; sed in laudatis codd. legitur Brevidensis. Deerat in priori editione, et adjecta est e codd. Regio et Thuaneo. Monet Baluzius Adnotationem hanc fragmentum esse majoris cujusdam operis, quod a se descriptum est e laudatis codicibus

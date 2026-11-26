@@ -1,17 +1,17 @@
 ---
-id: pl.185.891
-sigla: pl.185.chronicle-of-clairvaux
+id: pl.185.891.la
+work: pl.185.891
 title: "Chronicle of Clairvaux"
-work: "Chronicle of Clairvaux"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185–1252B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/891.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Chronicle of Clairvaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185–1252B  
-
 [185] {#pl.185.185}
 Chronicon Claraevallense
 CHRONICON CLAREVALLENSE Ab anno Christi 1147 usque ad annum 1192 perductum. Auctore anonymo Clarevallensi monacho. (Ex veteri codice ejusdem monasterii.)

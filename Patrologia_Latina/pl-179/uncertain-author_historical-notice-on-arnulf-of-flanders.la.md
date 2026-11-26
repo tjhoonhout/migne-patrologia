@@ -1,17 +1,17 @@
 ---
-id: pl.179.1643
-sigla: pl.179.historical-notice-on-arnulf-of-flanders
+id: pl.179.1643.la
+work: pl.179.1643
 title: "Historical notice on Arnulf of Flanders"
-work: "Historical notice on Arnulf of Flanders"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1643.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Historical notice on Arnulf of Flanders
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Uncertain author  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Notitia historica
 NOTITIA HISTORICA( Hist. litt. de la France, XII, 292)

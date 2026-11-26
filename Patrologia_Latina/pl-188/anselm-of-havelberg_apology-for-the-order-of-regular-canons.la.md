@@ -1,17 +1,17 @@
 ---
-id: pl.188.466
-sigla: pl.188.apology-for-the-order-of-regular-canons
+id: pl.188.466.la
+work: pl.188.466
 title: "Apology for the order of regular canons"
-work: "Apology for the order of regular canons"
 creator: "Anselm of Havelberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1138B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/466.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Apology for the order of regular canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Anselm of Havelberg  
 **Series**: PL 188  
 **Columns**: 188–1138B  
-
 [188] {#pl.188.188}
 Apologeticum pro ordine canonicorum regularium
 ANSELMI HAVELBERGENSIS EPISCOPI EPISTOLA APOLOGETICA PRO ORDINE CANONICORUM REGULARIUM.(Eusebius AMORT, Vetus disciplina canonicorum regularium et saecularium, etc. Venetiis 1747, in-4o; t. II, p. 1048.)

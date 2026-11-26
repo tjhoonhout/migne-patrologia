@@ -1,126 +1,31 @@
 ---
-id: pg.117.2247
-sigla: pg.117.drama-on-the-fall-of-our-first-parent-on-his-disciple-paul-a
+id: pg.117.2247.grc
+work: pg.117.2247
 title: "Drama on the Fall of Our First Parent, On His Disciple Paul, and Alphabetical Iambics"
-work: "Drama on the Fall of Our First Parent, On His Disciple Paul, and Alphabetical Iambics"
 creator: "Ignatius the Deacon"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 117"
-columns: "1163–1174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PG 117"
+columns: "1163–1180"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2247.xml)"
 status: current
-anchors: "sigla.reference — {#pg.117.colN}"
+anchors: "migne-column — {#pg.117.colN}"
 ---
 
 # Drama on the Fall of Our First Parent, On His Disciple Paul, and Alphabetical Iambics
 
 **Author**: Ignatius the Deacon  
 **Series**: PG 117  
-**Columns**: 1163–1174  
-
+**Columns**: 1163–1180  
 ### Drama de primi parentis lapsu
 
 
 [1163] {#pg.117.1163}
-Lu
-HE ST
-This to
-TAX
-“HIDE BINTI JEGTE
-☑
-KATI
-Zvinc
-* in
-DİREK i
-! Lawi'n
-Ly
-la mi suņus vall ja, mem
-i mjac in
-MÓLK VM¨
-DIXEY ME
-Noua 14:
-In
-ta di rum WUDE WEITUSED.
-ulaz i pats (mas ai knņiback =
-ஜீ அவர்
-*
-ރ
-MI DEC
-Di niya a
-< R 1ɔm.
-imp in ji
-is nį “balis non a
-was a un cu
-ta Bursa viale quam at won
-PRUIMNI TESTIMONY, JE #70
-Ir
-mes vill
-Lain
-que aumur zgrabil M
-+ In
-- = '
-JJK's
-W
-TOX
-CIPI
-TE
-in Mules LIE I
-"
-☑
-♥ TVÍ SUM
-StarI I MELIS÷
-Kur: ", G
-±m
-nic
-I it
-DÉJE 5,1 5:cia
-SDED L
-reper Ext
-at 1 måde 1165, p. M: 25 =
-Tice H རལ =*.
-TSLIE TEM liken pato, ma
-SEST PAŽEM erat = 15², ut est na in
-Taş Demekulum p. 645;49
-17. 32 rict Socrate Præmak r.
-7.5 log an e mai d'amiË JU UMONT Vir
-23 Stack II.::
-1 ru 1:1
-VAG 15I, IA +
-• TLA I
-1"
-6: hrc. enza ta stomme: MCKELL
-* FAT DI Ein
-Sogy a V. I. Ē. 1; 10 Israiez qutem, at №
-**
-RIGIT SA I,
-1 Serm 111. pag 158, 923 (socratis noquiɛ coin wasVIERI TJERAI EK NIJE
-199, p. 13. à
-Sobre
-habent. Cor,
-in Eazian talajogē caret præpos
-~3 Lås:> selzinas Loomu in coca!
-zat
-3ª Proza, quæ amɑ ma cư………',
-eftat nominis scriptoris littera
-rest and ism
-34 Pariter Porphyrius Epist. ■ t
-19: Tapiz à vierje zmiz, Alqu 20
-Radni verone p. 650: «malitia es 17.
-ma.» Georgius Lapitha ineditus, 37
-5. 130: Nó có sức ăn ban
-ASNO DICENTO
-IGNATII DIACONI
-DRAMA
-DE PRIMI PARENTIS LAPSU
-(BOISSONADE. Anecdoct., L. 436.)
-IGNATII VERSUS IN ADAM.
-Pugnas, certamina et luctas cernens, quæ pricodice regio 1630. pag. 2 3, 2. Præter titufu n supra descriptum hæc initio opusculi legun
+Lu HE ST This to TAX “HIDE BINTI JEGTE ☑ KATI Zvinc * in DİREK i ! Lawi'n Ly la mi suņus vall ja, mem i mjac in MÓLK VM¨ DIXEY ME Noua 14: In ta di rum WUDE WEITUSED. ulaz i pats (mas ai knņiback = ஜீ அவர் * ރ MI DEC Di niya a < R 1ɔm. imp in ji is nį “balis non a was a un cu ta Bursa viale quam at won PRUIMNI TESTIMONY, JE #70 Ir mes vill Lain que aumur zgrabil M + In - = ' JJK's W TOX CIPI TE in Mules LIE I " ☑ ♥ TVÍ SUM StarI I MELIS÷ Kur: ", G ±m nic I it DÉJE 5,1 5:cia SDED L reper Ext at 1 måde 1165, p. M: 25 = Tice H རལ =*. TSLIE TEM liken pato, ma SEST PAŽEM erat = 15², ut est na in Taş Demekulum p. 645;49 17. 32 rict Socrate Præmak r. 7.5 log an e mai d'amiË JU UMONT Vir 23 Stack II.:: 1 ru 1:1 VAG 15I, IA + • TLA I 1" 6: hrc. enza ta stomme: MCKELL * FAT DI Ein Sogy a V. I. Ē. 1; 10 Israiez qutem, at № ** RIGIT SA I, 1 Serm 111. pag 158, 923 (socratis noquiɛ coin wasVIERI TJERAI EK NIJE 199, p. 13. à Sobre habent. Cor, in Eazian talajogē caret præpos ~3 Lås:> selzinas Loomu in coca! zat 3ª Proza, quæ amɑ ma cư………', eftat nominis scriptoris littera rest and ism 34 Pariter Porphyrius Epist. ■ t 19: Tapiz à vierje zmiz, Alqu 20 Radni verone p. 650: «malitia es 17. ma.» Georgius Lapitha ineditus, 37 5. 130: Nó có sức ăn ban ASNO DICENTO IGNATII DIACONI DRAMA DE PRIMI PARENTIS LAPSU (BOISSONADE. Anecdoct., L. 436.) IGNATII VERSUS IN ADAM. Pugnas, certamina et luctas cernens, quæ pricodice regio 1630. pag. 2 3, 2. Præter titufu n supra descriptum hæc initio opusculi legun
 ΙΓΝΑΤΙΟΥ ΣΤΙΧΟΙ ΕΙΣ ΤΟΝ ΑΑΛΜ
-Αγώνας, ἆθλα καὶ παλαίσματα βλέπων,
-tur: Πρὸς γὰρ φίλον συμφοραῖς περιπεσόντα από
-το κίνημα.
+Αγώνας, ἆθλα καὶ παλαίσματα βλέπων, tur: Πρὸς γὰρ φίλον συμφοραῖς περιπεσόντα από το κίνημα.
 
 
 [1165] {#pg.117.1165}
@@ -202,127 +107,53 @@ IGNATII DIACONI GRAMMATICI IN PAULUM SUUM DISCIPULUM.
 præscriptione recessisti, eris culturæ vacans spinarum vitæ, augens et multiplicans inter gemitus tuas ærumnas : paries autem filios in doloribus, mortalis natura ; sudoribus vultum rigans, comedes panem in laboribus et curis, donec ad terra oriundus ad terram revertaris.
 πλάσμα τῶν ἐνυπνίων ὡς πρᾶγμα δεικνύς, καὶ φρενοφθόρῳ βίῳ Αἰσθητικὴν δρῶν τὴν ἀναίσθητον πλάνην. Morellus emendat, βίῳ, scilicet « nocente mentibus telo. » Sed ea correctione sententia vix juvatur, et metrum pessum datur. Legi velim, βίᾳ. Cui loco amplius etiam prodesse quid vetat? Pergit Pisides : Πλὴν μικρὸν οὔπω καὶ παρῆλθεν ἡ χάρις. Εὐθὺς γὰρ αὐτὸν ζημιοῖ τῆς οὐσίας. Non dicitur quis ζημιοῖ : videlicet, Εὔφωνος ὄρνις ἄγγελος τῆς ἡμέρας : quem pulchrum versum commode reperi in cod. 1630.
 Incertus vitæ terminus, ideo ne curras incaute : virtutem sectare ibi, ut illic felicitatem invenias. Vita non ad morandum nata est, gramen est cito marcens, caduca felicitas, vestigium vix impressum. Ecce omnia pulvis, omnia cinis sunt ; quanta enim mundus habet, sepulcrum hauriet. Lamentabilem exhausit fletum quæ me in meum sepulcrum peperit ; quod si solum observas, corde dolorem senties. Lacrymis implentur tumuli, inexpletis implentur lamentis ; qui enim ad tumulum se convertit, inde mærorem suscepit. Meum in sepulcrum tuum oculum aperiens, terram contemplare ; me enim ut recens arbustum exsecuit Tartarus. Tenebrosam domum pandens insatiabilis rapuit Pluto me Paulum, tanquam mollem florem ante tempus secans. Mors juvenum formam omnem ut herbam metit ; falx enim est illa vere inevitabilis. Vide quo curras, in equere ; vide ut ad ruinam deveneris ; quantumvis enim ibi festinaveris sepulcrum minime evitabis. Ut pulvis est mundus, vapor, nimbus, cinis : ventorum instar omnia aeris congeriem imitantur. Sinu me terra condidit ratione nondum præditum : nam linguam ligavit fatum,membraque omnia solvit.
-As the bread is pleasant to the hungry, so is departure from this life to the righteous man. Those things which are seldom possessed are sought after diligently. The possession of things which are easy to acquire is despised by the mob. Chrysostom. — As a plant is nourished by water, so is a man cleansed of filth by tears. Sirach. — As a house is ruined, 29 so is a fool by wisdom. Sextus. — Whose life is above visible things, their actions are praised. 108 Those whose life you admire for its beauty, imitate their pure actions. As hay is to the fire, so is wealth to the empty-headed. As those sailing in calm weather have everything prepared for a storm, so the prudent in prosperity prepare aids against adversity. As it seems, we incline toward common opinion, even if it be offensive, rather than toward the truth, even if it be austere and grave. Eusebius. — All acknowledge that wickedness, which is a disease of the soul, is hateful. IGNATII DIACONI DRAMA ON THE FALL OF THE FIRST PARENT (BOISSONADE. Anecdoct., I. 436.) IGNATII VERSUS IN ADAM.
-VERSES OF IGNATIUS ON ADAM.
-Seeing the struggles, contests, and wrestlings, which first...: For he makes the labor for a friend who has fallen into misfortunes.
-DRAMA ON THE FALL OF THE FIRST PARENT
-The serpent, having crept to our ancestors 
-And seduced them by blandishments long ago,
-Stupified by that famous disaster,
-And calling to memory the ancient curse
-Which the nature of mortals received from them,
-Since the enemy appeared superior in battle,
-Conjecture your misfortune in them,
-Having suffered a similar lot.
-For when the dragon, who had fallen in a wretched ruin,
-Saw the nature of spiritual beings,
-And the lower creation brought into existence 
-With unspeakable speed, by word alone and by will,
-The august, heavenly seat, namely,
-Cherubim, Principalities, Seraphim, and Thrones,
-Archangels, and the ranks of the formidable Angels,
-The earth, heaven, and the entire arrangement of the stars,
-Water and fire, air together with the aether,
-A luminary passing through the sky, illuminating the day,
-And another gracefully brightening the night,
-And all the swimming and winged creatures,
-And the whole world appearing through the Word;
-And seeing man, who by the hand and will alone
-Received a more divine existence,
-And was shown as the master of all things subject to him,
-Differing from all else by his reason,
-And held in honor here before all others,
-Because he was shown to have been made in the image of God,
-He moves war against him out of envy,
-Until he drove him out from the seat of Eden, 
-In which he had been placed to work and to guard,
-And to rejoice in the fruits yielded from thence.
-Eden was the miracle of all the places of the East,
-Which, as if by a four-fold river, the water irrigated,
-Displaying the fertility of all fruits,
-Spreading their lovely beauty everywhere,
-And most delightful to the eyes of those eating them.
-When the deceiver, trembling, had approached it,
-Having seen her such as she had come forth from the hand of God,
-And from there delighting the eyes with her beauty,
-He approaches Eve, the nature more sluggish
-And more clever for enticing the man,
-Whom God, having pulled a small fragment 
-From his side, had formed as a helper and companion of life,
-And had given her to him most wisely,
-A reward for his sleep and a solace for his labors.
-To whom, also setting forth the meaning of the commandments,
-He granted the use of all the trees, while only one...
-he commanded them not to touch at all; lest, if they should eat, they would pay a terrible penalty of death, but if they should not violate the law concerning it, they might live without sorrow in a blessed series of ages. Approaching her, as if girded for battle, he rushes into the fray itself and says:
-SERPENT.
-Why, O woman, did the Creator say to you, "Do not touch this tree alone?" He spoke, begrudging you, so that you would not become gods.
-EVE.
-He said that we might eat of every tree; but of this tree alone we should abstain, lest by eating we incur death.
-SERPENT.
-Do not conceive such things in your mind, woman: for he knows that if you eat of this tree alone, you will surely be as gods, seeing clearly.
-EVE.
-Did you approach Adam, my husband and lord? Did you come to him with all boldness as you did to me, stranger? For you know that I was created after him.
-SERPENT.
-If you desire it, woman, Adam will not resist; for he will obey if you urge him with your words; he will yield quickly, and eat with you.
-EVE. C 
-In truth, you have approached me as one more fearful, and you say that I will prevail over him by such arts; I will therefore approach him, to see if he will accept these things.
-SERPENT.
-Do not approach your husband until you have eaten. First put it to the test, and eat first; for you will persuade him more easily thus; for you are a woman.
-EVE.
-You have persuaded me to eat, and to urge my husband to eat, O advising stranger, if indeed we might obtain the hopes of which you have spoken.
-DRAMA ON THE FALL OF THE FIRST PARENT.
-SERPENT.
-Do not delay your promises, but fulfill them; for you will receive my promises most swiftly, woman; for that which delays knows not how to win favor.
-EVE.
-Husband, discerning the grace of this tree, and its taste as equal to the delight of its sight, partake of it, and you shall become divine if you eat.
-ADAM.
-Has some stranger bestowed a divine gift? And how will food make me a god, if I eat? For God is not one who consumes food.
-EVE.
-Can you seek anything better, beloved, than the knowledge of the nature of good and evil in life? By eating this fruit, take the experience of both.
-ADAM.
-And how shall one transgress the boundaries set, which the Creator has fixed with such precision? How you have erred, unhappy one, in your heedlessness!
-EVE.
-These boundaries are but vacillating obstacles; cast upon me the cause you fear, and I will utterly free you from the debt.
-ADAM.
-Behold, I have tasted; and I feel corruption within, woman, flowing into my entrails, from which, I suspect, cruel death will arise.
-EVE.
-And deep pains rend my belly within, which I took from the fruit of the wood, from the time when the hostile serpent deceived me.
-ADAM.
-We appear naked, alas, woman, tell me now: how shall we clothe our shame? Tell me, for I see there is no covering for shame.
-EVE.
-These fig leaves are rough, as you see; let us cover the sight of our shame with them. For a rough life will now befall us.
-ADAM.
-You recognize now, all too late, the gravity of the fault, and you feel the penalty we have incurred; therefore, accept the reward of your deeds.
-DRAMA ON THE FALL OF THE FIRST PARENT
-EVA.
-I know that I have erred in my mind imprudently, and that I have destroyed your mind, O husband. Therefore I am shown to be the cause of destruction.
-ADAM.
-Do you not perceive with your ears, woman, the crashing from on high, sounding as if from God? How shall I flee the penalty for my crime?
-EVA.
-The sound of the feet of God reaches my ears, and fearing to endure the frankness of his presence, I wish rather to be hidden with you, beloved.
-ADAM.
-What place will hide me? And where shall I be hidden? For there is no place outside of God into which I might flee and be lost. Nevertheless, follow me, woman.
-DEUS.
-Adam, you who were more excellent than all creatures, the work of my hands and my possession, where have you gone now? And how is it that you have become such as you are?
-ADAM.
-Your words do not allow me, being naked, to come into your presence, nor my feet; but a wretched flight and fear bind me.
-DEUS.
-Who, O unhappy one, has led your mind astray now, and shows your nakedness to your eyes, unless you have transgressed those things which it was not lawful to transgress?
-ADAM.
-Trusting in the woman whom you gave me, Creator, for she bore great persuasion in her speech, I approached the tree, from which it was not lawful to eat.
-DEUS.
-Since you have been found to have yielded to the woman, and have been estranged from my commandment... C
-you have departed from the commandment, you will be a cultivator of the thorns of life, increasing and multiplying your sorrows amidst groans; and you will bear children in pains, O mortal nature; watering your face with sweat, you will eat bread in labors and cares, until, springing from the earth, you return to the earth. A ...
-OF IGNATIUS THE DEACON AND GRAMMARIAN ON HIS DISCIPLE PAUL
-(In Matranga, *Anecdota*, vol. II, 664.)
-The end of life is uncertain, therefore do not run carelessly; seek virtue there, that you may find happiness in that place.
-Life is not meant for tarrying; it is grass that soon withers, a fleeting happiness, a footprint scarcely impressed.
-See how all things are dust, all things are ash; for whatever the world contains, the tomb shall swallow.
-She who bore me to my tomb has poured out a lamentable weeping; if you but observe this, you will feel sorrow in your heart.
-The tombs are filled with tears, they are filled with endless lamentations; for he who turns his gaze upon the tomb, from there he receives grief.
-Opening your eye upon my tomb, contemplate the earth; for Tartarus has cut me down like a young sapling.
-Opening a dark dwelling, the insatiable Pluto snatched me, Paul, cutting me down like a tender flower before time.
-Death mows down the beauty of the young like grass; for it is truly an unavoidable scythe.
-See where you run, and stop; see how you are bound to corruption; for however much you may run, you will in no way escape the tomb.
-As the universe is dust, vapor, storm, ash: like the winds, all things imitate the gathering of the air.
-The earth has hidden me in her bosom, not yet endowed with reason; for fate has bound my tongue and loosened all my limbs.
+
+### Iambi ejusdem secundum alphabetum
+
+
+[1175] {#pg.117.1175}
+Τίς ἔτευξεν ἄμμι τύμβον ; Τίς ἔπλεξεν ἄμμι θρῆνον ; Ἀδὰμ ἐχθρός, Εὔα κάλλος. Ὁ πέλων αὐτομολίτς ἄφθιτος [α]ὔλη, Δνοφερῶν ἐκ νεκάδων, Χριστὲ, μὲ- [ρ]ῦσαι.
+Νέκυν ἀπνοόν με ῥίψε, Κέαρ εἰς πόλον δ᾿ ἀπῆρε, Λόγον ὧν ἔπρηξεν ἔνθεν. Ἀκριβῆ Θεῷ παρέξειν.
+Ξύνες ὡς ξένον τὸ θαῦμα· Νέον ὡς στάχυν αὖθις Κόνιν, ἣν βλέπεις, μὲ νέρθεν Ἀπὸ γῆς Θεὸς συνάξει. Ὁ χρόνος τρέχει, τί μέλλεις ; Ὁ κριτής, σκόπει, πάρεστιν Διδόναι δίκην δικαίαν Ὁπόσων ἔπρηξας ἔργων. Πάτερ, ὦ Πάτερ Θεέ μου,
+IGNATII DIACONI VERSUS.
+Ὃς ἔχεις πνοὴν ἑκάστου, Παλάμαις ἔτευξας ὅνπερ, Καθάρας, δίκης με ῥῦσαι. Ῥοθίου φλέγοντος οἴμοι Τότε πῶς ἄκουστον ἔξω, Ὃν ἐγὼ ῥύπον συνῆξα ; Καλάμης γὰρ ἔσχον ἔργα.
+Στέφανος κλυτός μ᾿ ἔδεκτο Ὃς ἔπαθλον ἦρε πρῶτος, Ὃς ἴδεν πόλου ῥαγέντος Πατρὶ συγκάθετρον Ὑία.
+Μάκαρ, εὐδαιμονίης οἶμον ὁδεύ- [σας, Ἐμὲ Χριστοῦ λιμέσιν Παῦλον [ἐνόρμα·
+Τὸν εἰς δόμον με κεύθων, Στέφανε, τρόμῳ λιγαίνω Θεὸν ἵλαον γενέσθαι, Ὅτε μοι κρίσιν προστάξει. Ὑπένερθε μὲν καλύψει
+Quis duros invenit labores ? Quis nobis sepulcrum paravit ? Quis nobis luctum invexit ? Adami inimicus, Evæ forma. O tu, qui splendor es fugæ nescius, tenebrosis e cadaveribus, Christe, libera me.
+Corpus letho inanimum projecit, animum autem in cœlum tulit, rationem de his quæ egit ibi strictam Deo redditurum.
+Audi ut mirum sit prodigium ! recentem seu spicam, rursum pulverem quem cernis factum me e terræ sinu Deus educet. Tempus currit, quid moraris ? Ecce Judex adest justam dicturus sententiam de his quæcunque gesseris operibus. Pater, o Pater Dei mei, qui cujusque animam tenes, quem manibus formasti maledictionis a sententiam me libera.
+Fluctus ardentis, heu mihi ! quomodo tunc a flammis servabo incolumem quam ego maculam contraxi ? Paleæ enim opera admisi. Stephanus illustris me excepit, qui primus præ-
+
+
+[1176] {#pg.117.1176}
+Μερόπων ἅπαντας Ἅδης, Ἀγλαοστόλος δὲ κῆρυξ Φάος εἰς ἅπαντας ἄξει. Νεκύων τ᾿ ἀθανάτων ὄρχαμε [πάντων, Σὺν τεοῖς ἐν μεγάροις Παῦλον ἐσά- [ξοις.
+Φίλον ὡς τέκος σε μήτηρ Καλέω, πατὴρ δὲ πρέσβυς Δάκρυσιν λιπών, παρ᾿ ἄμμι Χαρὰν εἰς ἄληκτον ἔλθοις. Χαριεστάτην προσήθην Ἐλάσας, τέκος δ᾿ ἀπήχθης· Πατέρα ξένον γὰρ εὗρες Θεόν, ὅς τέτευχε παντα. Ψέκασι ῥαναντες ὕμνον Δάκρυσι βρέχοιτε μήπω· Νέκυσιν γέρας γὰρ ὕμνος, Θεὸς ἥδεται δὲ τούτοις.
+mium tulit, qui cœlis apertis vidit Patri assidentem Filium. Beate, qui beatitudinis semitam percurristi, me Paulum ad Christi portum fac appellere ;
+Tuam in domum me condens, Stephane, cum tremore supplico Deum propitium fieri, quando mihi judicium statuet.
+Inferius quidem occultabit mortales omnes Tartarus, præco autem splendide vestitus in lucem omnes reducet. Mortuorum omnium immortalium dux, tecum in tuas ædes Paulum inducas. Dilectum ut natum te mater voco, pater quoque senex a lacrymis temperans, nobiscum indicibilem in lætitiam intres. Jucundissimam juventutem insequebaris, nate, sed abductus es : patrem enim novum invenisti Deum, qui omnia creavit. Guttis hymnum irrorantes, ne lacrymis madefacite ; mortuis enim præmium est hymnus, Deus autem his delectatur.
+ΤΟΥ ΑΥΤΟΥ ΙΓΝΑΤΙΟΥ ΙΑΜΒΟΙ ΚΑΤΑ ΣΤΟΙΧΕΙΟΝ.
+EJUSDEM IGNATII IAMBI SECUNDUM ALPHABETUM. (Boisson. Anecd. t. IV, p. 436.)
+Superne attolle ad Deum tuam mentem. Vitam secundum Deum dilige purificatam.
+* E codice 3058, p. 32, 1. Aliud Ignatii poema alphabeticum indicavi t. I, p. 161, ubi de illis alphabetis poeticis monui, et tria edidi. Simile poema
+Ἄνω πτέρωσον πρὸς Θεόν σου τὰς φρένας. Βίον πόθησον ἔνθεον ἡγνισμένον.
+exstat in codice Bodleianæ : vide Gaisfordii Clarkianorum manuscriptorum Catalogum pag. 22, xxviii.
+
+
+[1177] {#pg.117.1177}
+Γαῖαν βάδιζε· μὴ τὰ τῆς γαίας φρόνει. Δίδου πένητι χεῖρα κειμένῃ κάτω. Ἔργων φερίστων ἠγλαϊσμένων πόθει. Ζήτει τὰ τερπνὰ τῶν ἐκεῖθεν ἐλπίδων. Ἡ γλῶττα ἀεὶ ἀγαθὰ προσφθεγγέτω. Θήρα βλέποιο, μὴ γένῃ, τῶν δαιμόνων. Ἴχνη βεβήλων μηδαμῶς ὁδοιπόρει. Κλαῦσόν τε καὶ στέναξον, πλῦνον σοὺς ῥύπους. Λόγους σοφῶν μίμησον (1), καὶ σοφὸς ἔσῃ. Μὴ τοὺς ἐπαίνους, ἀλλὰ τοὺς ψόγους, φεῦγε. Ναὸν σεαυτὸν ποίει ἠγλαϊσμένον. Ξένους ξένιζε, καὶ Χριστὸς σε ξενίσει (2-3). Ὄρκους βδελύσσου ψυχικοὺς ὀδωδότας. Πλοῦτον ἄχρηστον νέμων (4) εὐχρήστῳ τρόπῳ. Ῥευστὸν τὸν κόσμον ὡς ἀραχνώδη νόει. Σαρκός τε τὸ φρόνημα τῆξον ἐνθέως.
+Τὰ δ᾿ ὅπλα φωτὸς ἀντὶ πορφύρας φόρει. Ὑψῶν σεαυτὸν μὴ ἐν μεγάλοις βλέπε. Φόβῳ Θεοῦ σύγκομψον (5) τὸν σὸν αὐχένα. Χαίρων βάδιζε τὸν ἐπίμοχθον βίον. Ψέγου παρ᾿ ἄλλου μᾶλλον ἢ θέλεις (6) ψέγειν. Ὦ τᾶν, φύλαξον ταῦτα (7), καὶ μέγας ἔσῃ.
+
+
+[1178] {#pg.117.1178}
+In terra gradere, sed ne ea, quæ terræ sunt, sape Porrige pauperi manum inferius jacenti. Opera optima decus præstantia dilige. Exquire delicias cœlestis spei. Lingua semper bona eloquatur. Præda cave ne fias dæmoniorum. Vestigia profanorum nunquam sequaris. Defle et lacrymare, maculas ablue tuas. Sermones sapientum imitare, et sapiens eris. Non laudes, sed detractiones fuge. Templum teipsum effice bene ornatum. Hospites excipe, et Christus te excipiet. Juramenta detestare mundana male olentia. Inutiles divitias utili modo administra. Fragilem mundum ut aranææ telam reputa. Carnis quoque prudentiam secundum Deum dis- [solve. Arma autem lucis pro purpura gere. Teipsum elevans ne in magna conspicias. Timore Dei flecte tuum collum. Gaudens ambula per operosam vitam. Vitupereris ab alio potius quam vituperare velis. Amabo, hæc serva, et magnus eris.
+
+
+[1179] {#pg.117.1179}
+Jucundius tacere quam loqui ea quæ non decet. A Tanquam a Deo quæ a Deo veniunt excipere opor- [tet. Insequere omnium sapientum actiones, Melius non vivere quam vivere ignominiose. Mæror hominibus mortem affert. Imitare eximia ; ne imiteris malum exemplum. Puta tuos parentes deos esse. Hospitibus largiens æqualia tunc accipies. Juramentum fuge, quamvis juste juraveris. Spectaculum esse reputa hanc vitam. Optime vive ; hæreditatem cœlestem accipies. A viro sapiente sapiens aliquid discere oportet. Artem expleveris, si Deum aspexeris. Tolle perpetuo ad Deum manus. Stude exquirere laborum gloriam. Sede cœlesti stude potiri, si potes. Balbutire sapienter melius quam discurrere sine [ratione. Ita enim hæc quæ bona præstant agenda sunt.
+
+
+[1180] {#pg.117.1180}
+Ἡδὺ σιωπᾷν ἢ λαλεῖν ἃ μὴ πρέπει (1). θεοπροβλήτως (2) γ’ ἐκ θεοῦ δέχεσθαι χρή.
+Ἴχνευε πάντων τῶν σοφῶν τὰ δράματα (3). Καλὸν τὸ μὴ ζῆν ἐστιν ἢ ζῆν ἀτίμως. Λύπη τοῖς ἀνθρώποις δὲ θάνατον φέρει. Μιμοῦ τὰ σεμνά· μὴ μιμοῦ κακὸν τρόπον. Νόμιζε σαυτῷ τοὺς γονεῖς θεοὺς εἶναι. Ξένοις ἐπαρκῶν, τοῖς ἴσοις λάβῃς (4) τότε. Ὅρκον ἔκφευγε, κἂν δικαίως ὀμνύῃς (5). Πανήγυριν νόμιζε τόνδε τὸν βίον. Ῥᾷστα βίωσον· κλῆρον τὸν ἄνω λάβῃς. Σοφοῦ παρ’ ἀνδρὸς δεῖ σοφόν τι μανθάνειν (6). Τέχνην ἐκπληροῖς, εἰ τὸν θεὸν προβλέπεις. Ὕψου τὰς χεῖρας πρὸς θεὸν ἀεννάως. Β Φιλεῖν σπούδαζε τὴν πονημάτων δόξαν. Χῶρον τὸν ἄνω σπεῦδε λαβεῖν, εἰ θέμις. Ψέλλιζε (7) σοφῶς ἢ σοφίζειν ἀλόγως.
+Ὡς γὰρ καλῶν πρόξενα ταῦτα πρακτέον

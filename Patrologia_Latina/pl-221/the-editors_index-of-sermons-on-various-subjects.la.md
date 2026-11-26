@@ -1,25 +1,24 @@
 ---
-id: pl.221.4198
-sigla: pl.221.index-of-sermons-on-various-subjects
+id: pl.221.4198.la
+work: pl.221.4198
 title: "Index of sermons on various subjects"
-work: "Index of sermons on various subjects"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0039"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–39"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4198.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of sermons on various subjects
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0039  
-
+**Columns**: 221–39  
 [221] {#pl.221.221}
 Index sermonum de diversis
 CLXXXIX. INDEX SERMONUM OMNIUM DE DIVERSIS, ANALOGICE DISPOSITUS, JUXTA ORDINEM ARGUMENTORUM, ET SIC FACILE PRAEBENS LECTORI DESIDERATA.
@@ -31,13 +30,13 @@ De Deo uno et trino, S. Columban., LXXX, 229 .--De deitate et omnipotentia Patri
 ### SERIES II.-- De virtutibus et vitiis.
 
 
-[0037] {#pl.221.0037}
+[37] {#pl.221.37}
 SERIES II.-- De virtutibus et vitiis.
 De perfecto, S. Ambros, XVIII, 109 .--De quaerenda sapientia, S. Bernard., CLXXXIII, 577 , 579 .--De disciplina, S. Martin. Leg., CCIX, 107 .--De bono disciplinae, S. August., XL, 1217 .--De disciplina, Christiana, S. Aug., XL, 669.--De vigilantia Christiana Hildebertus, CLXXI, 871 .--De lege naturali, etc. Petrus Cell., CCII, 924 .--De militia Christiana, Hildebert., CLXXI, 867 .--Quod doctrina Christiana non sit occultanda, Eckbertus, CXCV, 18 .--De duabus civitatibus, Hildebertus, CLXXI, 864 .--De duobus dominis et duabus civitat., Werner., CLVII, 1144 , 1146 , 1151 --De contemptu mundi, S. August., XXXIX, 1517 .--De contemptu divitiarum, S. Bruno, CLIII, 570.--De contemptu temporalium rerum, S. August., XLVI, 971 .--De vanitate saeculi, S. August., XL, 1213 , 1215.--De fallacia vitae praesentis, S. Bernard., CLXXXIII, 537 .--De verbo Dei, S. August., XXXIX, 2317 , 2319 , 2320 .--De verbo Dei sedule audiendo, Hildebert., CLXXI, 821 .--De fide, S. Zeno, XI, 253 , 269 ; S. August., XXXIX, 2233 ; S. Bonifacius, LXXXIX, 843 , 852 , 856 .--De fide catholica, S. August., XXXIX, 2175 , 2176 , 2180 , 2181 .--De veritate fidei et totius boni institutione, S. Agobardus, CIV, 267 .--De incremento fidei, Eckbert., CXVI, 21 .--Quod fides sine operibus mortua est, Eckbertus, CXCV, 25 .--De octo beatitudinibus, S. August., XXXIX, 1524 , 1526 ; S. Chromatius, XX, 323 .--De fervore Deo serviendi, S. Columbanus, LXXX, 257 .--De noscendo seipsum, S. Bernardus, CLXXXIII, 542 .--De moribus reformandis S. Bonifacius, LXXXIX, 858 , 860 .--De mortificatione vitiorum, S. Columb., LXXX, 235 .
 De septem donis Spiritus sancti, S. Bernard., CLXXXIII, 574 .--De operibus misericordiae, Hildebert., CLXXI, 835 , 839 .--De misericordia et indulgentia, S. August., XXXIX, 2328 , 2330 .--De timore Dei, S Zeno, XI, 322 ; S. August., XXXIX, 1524 , 1526 ; Hugo de S. Victore, CLXXVII, 920 .--De eleemosyna, S. August., XXXIX, 2331 , 2336 , 2338 , 2340 , 2342 , 2343 ; Abae ard, CLXXVIII, 564 .--De faciendis eleemosynis, S. August., XXXIX, 1700 , 1701 , 1705 .--De hospitalitate, S. Maxim., LVII, 725 .--De jejuniis et eleemosynis, S. Ambros., XVII, 682 .--De geminae justitiae operatione, S. Bonifacius, LXXXIX, 847 .--De mandato dilectionis, Hugo de S. Vict., CLXXVII, 1177 .--De concordia, Norbertus, CLXX, 1357 , 1358 .--De amore Dei et saeculi, S. August., XXXIX, 1512 --De dilectione Dei et proximi, S. Columbanus, LXXX, 250 .--De pace et charitate, S. August, XXXIX, 1529 , 1533 , 1586 .--De communi consensu, Hildebert., CLXXI, 959 .--De dilectione inimicorum, S. August., XXXIX, 1695 .--De dilectione proximi, Hildebertus, CLXXII, 833 .--De dilectione parentum, S. Augustinus, XXXIX, 2264 .--De correptione proximi, ibid., 1697 .--De correctione fraterna, S. Maxim., LVII, 747 .--De obedientia, S. Martinus, CCIX, 101 .--De obedientia et humilitate, S. August., XL, 1221 .--De gratitudine erga Deum, Hildebert., CLXXI, 828 .--De humilitate, S. Zeno, XI, 318 ; S. August., XXXIX, 2313 .--De patientia, S. Zeno, XI, 311 .--De sapientia multiplici, Petrus Blesens., CCVII, 715 .--De vera libertate, Hildebert., CLXXI, 942 .--De castitate, S. August., XXXIX, 2291 , 2296 .--De pudicitia, S. Zeno, XI, 288 .--De continentia, S. Zeno, XI, 301 ; S. Augustin., XXXIX, 2294 , 2296 .--De castitatis studio, S. Maximus, LVII, 749 .--De castitate conjugali, S. August., XXXIX, 2297 .--De octo vitiis principalibus, S. Columban., CLXXX, 259 .--De quinque sensuum mortificatione, Hildebertus, CLXXI, 841 .--De peccatis capitalibus et praecipuis virtutibus, S. Bonifacius, LXXXIX, 855 .--De concupiscentiis carnis, etc., Adamus Scotus, CXCVIII, 452 .--De avaritia, S. Zeno, XI, 325 , 332 , 337 .--Qualiter senes et juvenes Deo servire debeant, S. Martinus, CCIX, 119 .--Qualiter juvenes otium fugiant, S. Martinus, CCIX, 113 .--Quod in ista vita sit laborandum, S. Columb., LXXX, 238 .--De perfecta animae conversione, Hildebert., CLXXI, 940 .--De poenitentia, S. August., XXXIX, 2216 , 2217 , 2219 , 2221 , 2223 , 2226 , 2229 ; Faustus, LVIII, 875 ; auctor incert., CCXVII, 687 --De poenitentibus, S. Augustin., XXXIX, 1713 .--De utilitate agendae poenitentiae, S. August., XXXIX, 1535 , 1549 .--De compunctione, Wernerus, CLVII, 1107 .--Exhortatio ad poenitentiam, S. Pacianus, XIII, 1081.--De compunctione antequam veniat judex, S. Columban., LXXX, 252 .
 
 
-[0038] {#pl.221.0038}
+[38] {#pl.221.38}
 De adversitate temporali, S. August., XXXIX, 2315 .--De utilitate jejunii, S. August., XL, 707; XLVII, 1142 .--De tempore jejunii, S. Leo Magn., LVI, 1131 .--De jejunio generali, S. Maximus, LVII, 558 .--De jactantia, Wernerus, CLVII, 1106 .--De idolis auferendis de propriis possessionibus, S. Maximus, LVII, 733 .
 De auguriis, S. August., XXXIX, 2268 .--Quod ad coelestem patriam festinandum sit, S. Columban., LXXX, 244 .--De ebrietate, S. August., XXXIX, 2304 , 2307 .--De usu carnium vitando, Eckbertus, CXCV, 14 , 36 .--De vitio linguae, S. Petrus Damian., CXLIV, 912 .--Contra loquendi pravitatem, S. Maximus, LVII, 751 .--De possessionibus distrahendis, S. Ambros., XVIII, 119 .--De haeresibus, Eckbertus, CXCV, 13 .--De paupere et divite, S. August., XXXIX, 2334 .--Quod ista vita non possit dici vita, S. Columban., LXXX, 240 .--De ira judicis venturi declinanda, ibid., 247 .--De consolatione mortuorum, S. August., XL, 1159 , 1161 .--In ordinatione clericorum, Hildebert., CLXXI, 926 .--In die suae ordinationis, S. August., XXXVIII, 1480 , 1482 .
 
@@ -49,7 +48,7 @@ De Gedeon, S. August., XXXIX, 1816 ; Hugo de S. Vict., CLXXVII, 1092 .--De Balaa
 ### SECTIO IV.-- De rebus ecclesiasticis.
 
 
-[0039] {#pl.221.0039}
+[39] {#pl.221.39}
 SECTIO IV.-- De rebus ecclesiasticis.
 De synodis, Adventius, CXXI, 1149 ; Arnulfus, CCI, 151 , 157 , 161 ; Petrus Cellens., CCII, 889 , 892 , 894 , 897 , 901 , 904 , 908 , 910 , 914 , 917 , 918 ; Petrus Comest., CXCVIII, 1809 , 1813 , 1817 , 1821 , 1824 , 1825 ; S. Petrus Damianus, CXLIV, 924 ; Udalricus, CXXXV, 1067 .
 In synodis, Petrus Comest. CXCVIII, 1809 , 1811 , 1813 , 1817 , 1821 , 1824 , 1825 ; Helinandus, CCXII, 692 ; Hildebertus, CLXXI, 954 ; Hugo de S. Victore, CLXXVII, 927 ; Innocentius, CCXVII, 673 , 679 ; Petrus Damianus, CXLIV, 924 .--Ad concilium Claromontan., Urbanus II, papa, CLI, 565 .--In concilio Francofordiensi, S. Henricus imperat., CXL, 388 .--In generali capitulo, Absalon, CCXI, 157 , 163 , 168 , 177 .--In concilio generali, Garnerius, CCV, 779 , 783 , 793 .--In conventu fratrum, Honorius, CLXXII, 1093 .--In anno novo, Hugo de S. Victore, CLXXVII, 926 , 1126 .--De informatione episcoporum, Silvester II, papa, CXXXIX, 169.--De ordine canonicorum, Adamus Scotus, CXCVIII, 461 .--De debito canonicorum, ibid., 445 .--De stabilitate professionis, ibid., 496 .--Ad sacerdotes, Petrus Blesens., CCVII, 721 , 724 , 728 , 730 , 733 , 735 , 739 ; Petrus Comestor., CXCVIII, 1829 , 1832 , 1836 ; Hildebertus, CLXXI, 758 , 761 , 765 , 768 , 772 , 776 , 779 , 818 .--Ad presbyteros, Eutychianus, V, 164.--De praelatis Ecclesiae, S. Martinus, CCIX, 97 .--De quolibet praelato, Hugo de S. Victore, CLXXVII, 1069 .--De officio pastorali, auct. incert., CXLVII, 223 , 225 , 227 , 230 , 233 .--Ad monachos S. Augustinus, XL, 1235 , 1358 . Hoc. est LXXVI sermones; Hildebertus, Petrus Comest., CXCVIII, 1839 , 1841 ; Petrus Cellens., CCII, 920 ; Hildebertus, CLXXI, 873 , 877 , 880 , 883 , 888 , 893 , 895 , 897 ; S. Martinus, CCIX, 93 ; S. Faustus, LVIII, 869 , 872 , 875 , 876 , 883 , 887 ; auctor incert., XVIII, 71.--Ad claustrales, Petrus Blesens., CCVII, 741 ; Innocentius III, CCXVII, 671 .--Ad sanctimoniales, Hildebert., CLXXI, 901 , 905 , 908 ; S. Hugo. CLIX 947 .--Ad moniales, Petrus Blesens., CCVII, 744 , 748 ; Petrus Comest., CXCVIII, 1844 .--Ad clericos, S. Bernard., CLXXXIII, 833 .--De vita et moribus clericorum, S. August., XXXIX, 1567 , 1574 .--Ad populum, S. Ambros., XVII, 689 , 690 ; Petrus Blesens., CCVII, 750 ; S. Fulbertus, CXLI, 317 , 318 .--Ut populus lectiones divinas audiat, S. August., XXXIX, 2324 ;--Ad juvenes, ibid., 1705 .--Ad continentes, ibid., 1563 .--Ad conjugatos, ibid., XXXIX, 1709 ; Honorius, CLXXII, 867 .--Ad agricolas, Honorius, CLXXII, 866 .--Ad mercatores, ibid., 866 .--Ad episcopum recens consecratum, Urbanus, II, CLI, 563 .--Ad Willelmum, Anglor. reg., CXLIX, 1509.--De psallendi quadam consuetudine, S. August., XXXIX, 2282 , 2284 .--Ut genua flectantur in oratione, ibid., 2285 .--De pace in Ecclesia servanda sub summo pontifice, Hildebertus, CLXXI, 792 .--In episcopi assumptione, S. August., XXXIX, 1717 .--De origine humanae conditionis, S. Bonifacius, LXXXIX, 845 .--De membris humanis, Hugo de S. Victore, CLXXVII, 937 . De collectis, S. Leo Magnus, LIV, 157 , 159 , 160 , 163 , 166 .--In regulam S. August., Adamus Scotus, CXCVIII, 507 , 519 , 547 , 564 , 580 , 594 .--De verbis professionis Praemonstrat., ibid., 499 ,--Ne monachi regiam curiam frequentent, S. Martinus, CCIX, 131 .--De obitu abbatis, S. Stephanus, CLXVI, 1375.--De fame Samariae, S. August., XXXIX, 1836 .--De necessariis vitae, Hugo de S. Victore, CLXXVII, 1073 .--Quod ista vita similis sit umbrae, S. Columbanus, LXXX, 241 .--De tempore barbarico, S. August., XL, 699 .--De proprio natali, S. August., XLVI, 961 .--Ad primitivam suam Ecclesiam, S. Otto, CLXXIII, 1355.--In receptione litterarum Coelestini papae, Nestorius haeret., XLVIII, 748 , 862 .--De honorandis presbyteris, auct. inc., CXLVII, 220 .--De Rusticiano diacono, S. August., XLIII, 753 .--De honore erga parentes, S. Maximus, LVII, 903 .--Ad catechizandos, S. Zeno, XI, 476 , 477 , 479 , 480 , 481 , 482 .--De Urbis excidio, S. August., XL, 715 .

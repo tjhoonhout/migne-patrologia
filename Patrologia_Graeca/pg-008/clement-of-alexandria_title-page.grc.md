@@ -1,17 +1,17 @@
 ---
-id: pg.008.114
-sigla: pg.8.title-page
+id: pg.008.114.grc
+work: pg.008.114
 title: "Title Page"
-work: "Title Page"
 creator: "Clement of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 8"
+authority-type: father
+edition: "PG 8"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/114.xml)"
 status: current
-anchors: "sigla.reference — {#pg.8.colN}"
+anchors: "migne-column — {#pg.8.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.8.colN}"
 **Author**: Clement of Alexandria  
 **Series**: PG 8  
 **Columns**: 5  
-
 [5] {#pg.8.5}
 
 ### ΚΛΗΜΕΝΤΟΣ ΤΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

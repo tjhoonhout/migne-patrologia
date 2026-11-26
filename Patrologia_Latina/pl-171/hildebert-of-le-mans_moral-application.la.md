@@ -1,17 +1,17 @@
 ---
-id: pl.171.5722
-sigla: pl.171.moral-application
+id: pl.171.5722.la
+work: pl.171.5722
 title: "Moral application"
-work: "Moral application"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5722.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Moral application
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Applicatio moralis
 VEN. HILDEBERTI CENOMANENSIS EPISCOPI DIVERSORUM SACRAE SCRIPTURAE LOCORUM APPLICATIO MORALIS
@@ -545,94 +544,68 @@ Fundamenta, fides; paries, dilectio duplex, Tectum, spes: templum pectoris effic
 ALIA VERSUUM ARGUMENTA.(Ex eodem S. Mariani ms.)
 
 ### § I. Ecclesia Dei mysticus est paradisus.
-
-### § I. The Church of God is a mystical paradise.
 Spirat odor florum, tactus spiramine quorum, Etsi non fessus, tamen hic volo sistere gressus, Ut recreem visum spatiando per hunc paradisum. Denotat Ecclesiam paradisus, et in paradiso Est lignum vitae, Christus in Ecclesia. Caetera ligna, viri justi; fructus, bonus actus. Quatuor ex uno flumina fonte cadunt. Sic Evangelii sunt libri quatuor; horum Nos doctrina regit, fructiferosque facit. Lignum per quod Adam quae sunt bona, quae mala novit, Libertas nostri dicitur arbitrii.
 
 
 [1279D] {#pl.171.1279d}
 
 ### § II. De justa justitiae administratione.
-
-### § II. Concerning the just administration of justice.
 Quando facit mihi justitiam pro munere judex, Exsequitur justum non juste. Cum facit idem Justitiam pro justitia sine munere, justum Exsequitur juste. Duo commendantur in illo, Mens et opus: mentem Deus, et plebs approbat actum.
 
 ### § III. De judicio interiori. (E duobus Gemmeticensibus.)
-
-### § III. Concerning interior judgment. (From two Jumièges manuscripts.)
 Sunt in judicio personae quatuor: una Est accusator; reus altera; tertia testis; Judex quarta: manus tortoris crimina punit. Has in me video personas, sum reus ipse; Accusatrix est meditatio, conscia [conscientia] testis: Mens, ratio, judex, torquet me terror averni.
 
 
 [1280A] {#pl.171.1280a}
 
 ### § IV. Quid divisio corporis Christi in tres partes significet.
-
-### § IV. What the division of the body of Christ into three parts signifies.
 Signant tres partes Christi de corpore; prima Ipsius carnem, sanctosque secunda sepultos: Aut defunctorum purgatos, prima; secunda Qui purgantur adhuc; viventes tertia, sanguis Martyrii pars est; in sanguine tertia tincta. Martyrii calicem gustant in carne fideles. Exstat et in Colb. 1367, sed brevius, hoc modo: Tres partes factae de Christi corpore signant. Prima suam carnem, sanctosque secunda sepultos: Tertia viventes; haec est in sanguine tincta. Martyrium [ f. martyrii] calicem gustant in carne fideles.
 
 
 [1280B] {#pl.171.1280b}
 
 ### § V. Quid variae stationes ad altare.
-
-### § V. What the various stations at the altar mean.
 Quid statio dextra signet, vel parte sinistra, Vel quid per medium signetur, quae sit ad aram Noscat qui poterit, sed notum postea prosit. Nos in principio Dominum fecisse beatos Dextera designat, breviterque manemus in illa: 1230 Cedimus ad partem, culpa ducente, sinistram. Hic evangelicus credentibus ordo refertur. Rursus per mediam mediator noster ad urbem Olim semirutam, proprium fundendo cruorem, Ducit conservos in dextra parte locandos.
 
 
 [1280C] {#pl.171.1280c}
 
 ### § VI. Vetus Adam a tribus victus.
-
-### § VI. The old Adam conquered by three things.
 Vicit Adam veterem gula, gloria, vana cupido. Dum comedit vetitum, gula vincit; gloria, dum vult Ut Deus esse; cupido, dum vult omnia scire.
 
 ### § VII. Quid nos faciat peccare. (Gemmet.)
-
-### § VII. What makes us sin. (Jumièges.)
 Quatuor esse reum faciunt; suggestio primum, Delectatio, consensus, defensio: daemon Suggerit, et caro delectatur; spiritus illi Consentit; culpam defendit lingua proterva. Sic suasit serpens, est delectata virago; Adam consensit, nisus defendere culpam 11 .
 
 
 [1280D] {#pl.171.1280d}
 
 ### § VIII. Quid significet tonsura clericalis. (Exstat in Colb. n. 1367.)
-
-### § VIII. What clerical tonsure signifies. (It exists in Colbert no. 1367.)
 Ut capitis rasura refert [ Colb. docet], rex atque sacerdos Clericus est: praesul fert mitram, rexque coronam. Accipitur quasi mitra quod est in vertice rasum; Qui subtus remanent, sunt ipsa corona, capilli.
 
 ### § IX. Cur tempus paschale per dies quadraginta celebretur.
-
-### § IX. Why the Paschal season is celebrated for forty days.
 Ad plus octo solent celebrari festa diebus; Pascha quater denis. Cur hoc sit quaeritur; audi. Per quadraginta morti se tradidit horas, Tam cruce quam tumulo Christus; totidemque diebus Festa resurgentis celebramus ad ejus honorem.
 
 
 [1281A] {#pl.171.1281a}
 
 ### § X. Quid significat quod solemnitas Paschae per quadraginta dies celebratur.
-
-### § X. What it signifies that the solemnity of Easter is celebrated for forty days.
 Cum soleant actis compleri festa diebus, Cur complent quadraginta dies solemnia Paschae? Christus mortuus est horis quadraginta; quot horis Discipuli fuerant tristes de morte, resurgens Laetificat totidem famulorum corda diebus.
 
 ### § XI. Noe, Job et Daniel significant tres in Ecclesia ordines. (Habetur et in ms. Colb. 1367.)
-
-### § XI. Noah, Job, and Daniel signify three orders in the Church. (It is also found in the Colb. ms. 1367.)
 Job, Daniel, Noe sunt salvandi, teste propheta, Trinus in Ecclesia viget ordo vocatus in istis. Uxoratos Job, Daniel se mortificantes, Rectores Noe significat. Fuit ille maritus, Carnem mortificans Daniel, Noe rector in arca Pristinum [ f. Pistrinum]: lectus, ager assignantur eisdem Ordinibus; mola signat mundana; quietem Lectus; ager populum, mola sponsus [ Colb. sponsis est data lectus Contemplativis, agricultura magistris. Ordo quisque duos reprobum gerit atque fidelem. 1231 Hic manet ad poenam raptum; capit ille coronam.
 
 
 [1282A] {#pl.171.1282a}
 
 ### § XII. Judaei Barabbam Christo praeferentes, culicem liquant.
-
-### § XII. The Jews, preferring Barabbas to Christ, strain out a gnat.
 Cum poscunt solvi Barabbam, Christumque necari Judaei, culicemque liquant, sorbentque camelum. Accipe per culicem Barabbam, quia laeditur, utque Ore culex, Barabbas gladio, Christumque camelus 1232 Signat; fert onus hic, et mundi crimina Christus
 
 
 [1282B] {#pl.171.1282b}
 
 ### § XIII. De Nativitate et passione Domini
-
-### § XIII. Concerning the Nativity and Passion of the Lord.
 Preco Puella Deus Grex Pastor Stella Sabaeus Fert, parit, irrotat, stupet, audit, ducit, adorat; Hic Genitrix Joseph Christus Nicodemus amicus Cernit deponit deportat abstrahit hic flet Natum, doctorem, crucem, clavos, tristis amicum.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Sic in ipso ms. Forte zinzavos, et, ut suspicor, hac ab ipso inventa dictione orbicularis solis recursus voluit intelligi. Forte patriciorum, seu illustrium avorum suorum. Claxendice. Claxendix a D. Ducange in Glossario Latino dicitur classicum, seu tuba militaris unde in Vita S. Wilfridi, cap. 25, Claxendix tonuit, comites rex promptulus auxit. Potest etiam dici classici ipsius tegumentum. Unde Priscil. lib. V. Claxendix est concha, qua signum regitur. Ibid. Ducangius citat Glossam ms. S. Germani a Pratis, ubi sic habetur: κλασσένδιξ quasiκαλασσένδιξ a καλέω voco; vel custodia tubae, id est concha qua tegitur tuba, seu vexillum parvum quod illi adhaeret. Sic igitur, ut putamus, possent intelligi hi versus: Sunt tituli stulti stulta tum carne sepulti. Id est stulti memoria eum ipsomet sepelitur, nec hujus oblivionis sunt expertes ipsi etiam tetrarchae, reges, etc. qui aliam oblivioni, ut majores sui, quo in altum silentium quasi sub claxendrice, id est ultima oblivione ita sepeliuntur, ut tandem processu temporum nulla de ipsis fiat memoria. Forte id est, eximia supra capacitatem humanam sapientia ditaverat. Id est forte maculosae, dictione composita a dictione Vari rorum quae maculas faciem deturpantes significat. Forte homullus, sive homuncio. Id est Joannes. Gemmet., humanas, et mox hostes evadit pro eff. h. hostes. Id est lucernae fictilis. Hi duo versiculi, nondum editi, reperiuntur in ms. codice Turon. n. 115.

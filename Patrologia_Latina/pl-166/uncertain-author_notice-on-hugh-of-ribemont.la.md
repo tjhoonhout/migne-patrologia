@@ -1,17 +1,17 @@
 ---
-id: pl.166.1569
-sigla: pl.166.notice-on-hugh-of-ribemont
+id: pl.166.1569.la
+work: pl.166.1569
 title: "Notice on Hugh of Ribemont"
-work: "Notice on Hugh of Ribemont"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1569.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Notice on Hugh of Ribemont
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA( Hist. litt. de la France, XI, 113)

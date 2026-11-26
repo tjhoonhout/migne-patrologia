@@ -1,17 +1,17 @@
 ---
-id: pl.148.842
-sigla: pl.148.poem
+id: pl.148.842.la
+work: pl.148.842
 title: "Poem"
-work: "Poem"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/842.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Carmen
 AD NOBILEM ET CLARISSIMUM VIRUM AC DOMINUM, D. SEBASTIANUM TENGNAGEL.

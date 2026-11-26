@@ -1,17 +1,17 @@
 ---
-id: pl.134.975
-sigla: pl.134.on-the-church-of-strasbourg
+id: pl.134.975.la
+work: pl.134.975
 title: "On the Church of Strasbourg"
-work: "On the Church of Strasbourg"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134–1004"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/975.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # On the Church of Strasbourg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Uncertain author  
 **Series**: PL 134  
 **Columns**: 134–1004  
-
 [134] {#pl.134.134}
 De ecclesia Argentinensi
 DE ECCLESIA ARGENTINENSI.

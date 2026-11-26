@@ -1,17 +1,17 @@
 ---
-id: pl.138.1708
-sigla: pl.138.order-for-visiting-the-sick
+id: pl.138.1708.la
+work: pl.138.1708
 title: "Order for Visiting the Sick"
-work: "Order for Visiting the Sick"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1002D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1708.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Order for Visiting the Sick
@@ -19,14 +19,13 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1002D  
-
 [138] {#pl.138.138}
 Ordo ad visitandum infirmum
 ORDO AD VISITANDUM INFIRMUM.(Ex cod. Rhenang. saec. XI cir.)
 Cum ungendus est infirmus, tunc sacerdos indutus alba et stola, praecedit cum oleo infirmorum, aqua benedicta, cruce, et duobus candelabris, et conventus sequitur, psalmo Miserere imposito, dicendaque primo haec collecta a sacerdote. Omnipotens sempiterne Deus, qui per beatum apostolum tuum dixisti. Infirmatur quis in vobis, inducat presbyteros ecclesiae, et orent super eum, ungentes eum oleo in nomine Domini: et oratio fidei salvabit infirmum, et alleviabit eum Dominus, et si in peccatis sit, dimittuntur ei. Te suppliciter exoramus, ut hic famulus tuus per ministerium nostrae unctionis, et donum tuae sanctae pietatis, peccatorum suorum veniam consequi, et ad vitam aeternam pervenire mereatur. Per.
 
 
-[0999C] {#pl.138.0999c}
+[999C] {#pl.138.999c}
 Imponuntur VII. psalmi cum antiphonis istis:
 Ant. Sana me Domine, quoniam conturbata sunt ossa mea, et anima mea turbata est valde: sed tu Domine convertere, et eripe animam meam. Psal. Domine ne in furore.
 Ant. Erat quidam regulus, cujus filius infirmabatur Capharnaum: hic cum audisset, quia Iesus veniret in Galileam, rogabat eum, ut sanaret filius ejus. Ps. Beati, quorum.
@@ -34,7 +33,7 @@ Ant. Domine puer meus jacet paraliticus in domo, et male torquetur. Amen dico ti
 Ant. Cor contritum, et humiliatum Deus ne despicias; sed propter magnam misericordiam tuam miserere mei Deus. Ps. Miserere.
 
 
-[0999D] {#pl.138.0999d}
+[999D] {#pl.138.999d}
 Ant. Domine descende, ut sanes filium meum, priusquam moriatur: Dicit ei Jesus: vade filius tuus vivit. Ps. Domine exaudi.
 Ant. Domine non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanabitur puer meus. Ps. De profundis.
 Ant. Cum sol autem occidisset, omnes qui habebant infirmos variis languoribus ducebant illos ad Jesum et curabantur. Ps. Domine exaudi.

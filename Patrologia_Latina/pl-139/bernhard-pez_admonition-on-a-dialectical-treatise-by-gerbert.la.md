@@ -1,17 +1,17 @@
 ---
-id: pl.139.7641
-sigla: pl.139.admonition-on-a-dialectical-treatise-by-gerbert
+id: pl.139.7641.la
+work: pl.139.7641
 title: "Admonition on a Dialectical Treatise by Gerbert"
-work: "Admonition on a Dialectical Treatise by Gerbert"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7641.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Admonition on a Dialectical Treatise by Gerbert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Monitum
 PEZII MONITUM.( Dissertatio isagogica in tom. I Thesauri Anecd. )

@@ -1,17 +1,17 @@
 ---
-id: pl.072.8547
-sigla: pl.72.fourth-precept
+id: pl.072.8547.la
+work: pl.072.8547
 title: "Fourth Precept"
-work: "Fourth Precept"
 creator: "Theodoricus imperator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72–1117B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8547.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Fourth Precept
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Theodoricus imperator  
 **Series**: PL 72  
 **Columns**: 72–1117B  
-
 [72] {#pl.72.72}
 Praeceptio quarta
 THEODORICI, GOTHORUM REGIS, PRAECEPTIO QUARTA, Sive lex data a gloriosissimo rege Theodorico Thiederico contra illos sacerdotes, qui substantiam Ecclesiae jure directo aut vendere, aut donare praesumunt.

@@ -1,17 +1,17 @@
 ---
-id: pg.019.292
-sigla: pg.19.double-appendix
+id: pg.019.292.grc
+work: pg.019.292
 title: "Double Appendix"
-work: "Double Appendix"
 creator: "Eusebius of Caesarea"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 19"
+authority-type: father
+edition: "PG 19"
 columns: "599–745"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/292.xml)"
 status: current
-anchors: "sigla.reference — {#pg.19.colN}"
+anchors: "migne-column — {#pg.19.colN}"
 ---
 
 # Double Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.19.colN}"
 **Author**: Eusebius of Caesarea  
 **Series**: PG 19  
 **Columns**: 599–745  
-
 [599] {#pg.19.599}
 
 
@@ -241,12 +240,10 @@ anchors: "sigla.reference — {#pg.19.colN}"
 
 [745] {#pg.19.745}
 
-### ΠΕΡΙ ΙΠΠΑΡΧΟΥ
-ἐκ τῶν Σουΐδα.
+### ΠΕΡΙ ΙΠΠΑΡΧΟΥ ἐκ τῶν Σουΐδα.
 Ἵππαρχος Νικαεὺς φιλόσοφος, γεγονὼς ἐπὶ τῶν ὑπάτων, ἔγραψε Περὶ τῶν Ἀράτου φαινομένων, περὶ τῆς τῶν ἀπλανῶν συντάξεως, καὶ τοῦ καταστηριγμοῦ· περὶ τῆς κατὰ πλάτος μηνιαίας τῆς σελήνης κινήσεως, καὶ εἰς τοὺς ἀστερισμούς.
 
-### ΠΕΡΙ ΑΧΙΛΛΕΩΣ ΣΤΑΤΙΟΥ
-ἐκ τοῦ αὐτοῦ.
+### ΠΕΡΙ ΑΧΙΛΛΕΩΣ ΣΤΑΤΙΟΥ ἐκ τοῦ αὐτοῦ.
 Ἀχιλλεὺς Στάτιος, Ἀλεξανδρεὺς, ὁ γράψας τὰ κατὰ Λευκίππην καὶ Κλειτοφῶντα, καὶ ἄλλα ἐρωτικὰ ἐν βιβλίοις η', γέγονεν ἔσχατον Χριστιανὸς καὶ ἐπίσκοπος. Ἔγραψε δὲ Περὶ σφαίρας, καὶ ἐτυμολογίας, καὶ Ἱστορίαν σύμμικτον, πολλῶν καὶ μεγάλων καὶ θαυμασίων ἀνδρῶν μνημονεύουσαν. Ὁ δὲ λόγος αὐτοῦ κατὰ πάντα ὅμοιος τοῖς ἐρωτικοῖς.
 
 ### HIPPARCHI ELOGIUM E SUIDA.

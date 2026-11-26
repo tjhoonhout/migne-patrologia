@@ -1,17 +1,17 @@
 ---
-id: pl.184.1886
-sigla: pl.184.rhythmic-prayer
+id: pl.184.1886.la
+work: pl.184.1886
 title: "Rhythmic prayer"
-work: "Rhythmic prayer"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1886.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Rhythmic prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 Rhythmica oratio
 RHYTHMICA ORATIO AD UNUM QUODLIBET MEMBRORUM CHRISTI PATIENTIS ET A CRUCE PENDENTIS.
@@ -124,5 +123,5 @@ Dum me mori est necesse, Noli mihi tunc deesse; In tremenda mortis hora Veni, Je
 Cum me jubes emigrare, Jesu chare, tunc appare: O amator amplectende, Temetipsum tunc ostende In cruce salutifera.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Adde cupit, vel quid simile.

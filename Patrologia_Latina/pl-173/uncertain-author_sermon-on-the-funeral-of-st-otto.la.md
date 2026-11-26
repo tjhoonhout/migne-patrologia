@@ -1,17 +1,17 @@
 ---
-id: pl.173.1918
-sigla: pl.173.sermon-on-the-funeral-of-st-otto
+id: pl.173.1918.la
+work: pl.173.1918
 title: "Sermon on the funeral of St. Otto"
-work: "Sermon on the funeral of St. Otto"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173–1364A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1918.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Sermon on the funeral of St. Otto
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Uncertain author  
 **Series**: PL 173  
 **Columns**: 173–1364A  
-
 [173] {#pl.173.173}
 Sermo in exsequiis S. Ottonis
 SERMO IN EXSEQUIIS SANCTI OTTONIS Habitus ab Embricone episcopo Wirceburgensi.( Episcopatus Bambergensis, cod. prob. p. 89, ex tom. I Jul. Bolland., p. 423.)

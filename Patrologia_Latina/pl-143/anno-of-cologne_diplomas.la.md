@@ -1,17 +1,17 @@
 ---
-id: pl.143.425
-sigla: pl.143.diplomas
+id: pl.143.425.la
+work: pl.143.425
 title: "Diplomas"
-work: "Diplomas"
 creator: "Anno of Cologne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/425.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Anno of Cologne  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Diplomata
 SANCTI ANNONIS COLONIENSIS ARCHIEPISCOPI DIPLOMATA DUO.
@@ -67,5 +66,5 @@ Haec sunt nomina ecclesiarum et locorum quae ad victum et vestitum monachorum De
 Locus sigilli.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Sigebergense, Sibourg, monasterium duabus horis a Bunna distans ab eodem Annone archiepiscopo fundatum hactenus perstat, in quo idem Anno humari voluit

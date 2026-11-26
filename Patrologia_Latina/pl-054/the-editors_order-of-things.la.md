@@ -1,17 +1,17 @@
 ---
-id: pl.054.4268
-sigla: pl.54.order-of-things
+id: pl.054.4268.la
+work: pl.054.4268
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54–1572"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4268.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: The Editors  
 **Series**: PL 54  
 **Columns**: 54–1572  
-
 [54] {#pl.54.54}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

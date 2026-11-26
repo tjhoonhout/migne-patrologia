@@ -1,17 +1,17 @@
 ---
-id: pl.074.8298
-sigla: pl.74.doctrine
+id: pl.074.8298.la
+work: pl.074.8298
 title: "Doctrine"
-work: "Doctrine"
 creator: "Severinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8298.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Doctrine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Severinus  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Doctrina
 S. SEVERINI EPISCOPI DOCTRINA.

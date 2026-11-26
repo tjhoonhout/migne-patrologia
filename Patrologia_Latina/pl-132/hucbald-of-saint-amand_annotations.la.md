@@ -1,17 +1,17 @@
 ---
-id: pl.132.5874
-sigla: pl.132.annotations
+id: pl.132.5874.la
+work: pl.132.5874
 title: "Annotations"
-work: "Annotations"
 creator: "Hucbald of Saint-Amand"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132–1047"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5874.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Annotations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Hucbald of Saint-Amand  
 **Series**: PL 132  
 **Columns**: 132–1047  
-
 [132] {#pl.132.132}
 Adnotationes
 ADNOTATIONES.

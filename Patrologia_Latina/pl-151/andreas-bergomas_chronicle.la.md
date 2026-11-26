@@ -1,17 +1,17 @@
 ---
-id: pl.151.404
-sigla: pl.151.chronicle
+id: pl.151.404.la
+work: pl.151.404
 title: "Chronicle"
-work: "Chronicle"
 creator: "Andreas Bergomas"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1267D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/404.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Andreas Bergomas  
 **Series**: PL 151  
 **Columns**: 151–1267D  
-
 [151] {#pl.151.151}
 Chronicon
 ANDREAE CHRONICON(Edidit PERTZ, Monumenta Germaniae historica, Script. t. III, p. 231.)

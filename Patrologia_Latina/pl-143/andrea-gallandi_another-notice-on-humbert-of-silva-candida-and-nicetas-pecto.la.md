@@ -1,17 +1,17 @@
 ---
-id: pl.143.4997
-sigla: pl.143.another-notice-on-humbert-of-silva-candida-and-nicetas-pecto
+id: pl.143.4997.la
+work: pl.143.4997
 title: "Another notice on Humbert of Silva Candida and Nicetas Pectoratus"
-work: "Another notice on Humbert of Silva Candida and Nicetas Pectoratus"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4997.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Another notice on Humbert of Silva Candida and Nicetas Pectoratus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia alia
 NOTITIA ALIA EX GALLANDO.( Biblioth. vet. Patr., Proleg. ad tom. XIV.)

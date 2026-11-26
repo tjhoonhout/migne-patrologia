@@ -1,17 +1,17 @@
 ---
-id: pl.209.8585
-sigla: pl.209.life-of-peter-of-clairvaux
+id: pl.209.8585.la
+work: pl.209.8585
 title: "Life of Peter of Clairvaux"
-work: "Life of Peter of Clairvaux"
 creator: "Thomas de Radolio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 209"
+authority-type: father
+edition: "PL 209"
 columns: "209"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8585.xml)"
 status: current
-anchors: "sigla.reference — {#pl.209.colN}"
+anchors: "migne-column — {#pl.209.colN}"
 ---
 
 # Life of Peter of Clairvaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.209.colN}"
 **Author**: Thomas de Radolio  
 **Series**: PL 209  
 **Columns**: 209  
-
 [209] {#pl.209.209}
 Vita Petri Claraevallensis
 EPISTOLA DOMNI THOMAE MONACHI IN VITA DOMNI PETRI ABBATIS CLAREVALLIS.
@@ -342,5 +341,5 @@ Si quis amore sancti duntaxat libellulum transcribere voluerit, utinam hanc scri
 Explicit tractatus Domni Thome monachi de Radolio de vita venerabilis Patris Domni Petri abbatis Clarevallis.
 
 
-[209] {#pl.209.209}
+[209] {#pl.209.209.2}
 Vide Patrologiae tom. CLXXXV, col. 1044.

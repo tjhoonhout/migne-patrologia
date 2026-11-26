@@ -1,17 +1,17 @@
 ---
-id: pl.073.1653
-sigla: pl.73.new-address
+id: pl.073.1653.la
+work: pl.073.1653
 title: "New address"
-work: "New address"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1653.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # New address
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Uncertain author  
 **Series**: PL 73  
 **Columns**: 73  
-
 [73] {#pl.73.73}
 Nova allocutio
 Nova Allocutio.

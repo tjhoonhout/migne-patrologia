@@ -1,25 +1,24 @@
 ---
-id: pl.186.6832
-sigla: pl.186.dedication-letter
+id: pl.186.6832.la
+work: pl.186.6832
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Hugo Mathoud"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
-columns: "186–0627"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 186"
+columns: "186–627"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6832.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Dedication Letter
 
 **Author**: Hugo Mathoud  
 **Series**: PL 186  
-**Columns**: 186–0627  
-
+**Columns**: 186–627  
 [186] {#pl.186.186}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA.
@@ -27,7 +26,7 @@ ILLUSTRISSIMO ECCLESIAE PRINCIPI LUDOVICO HENRICO DE GONDRIN ARCHIEPISCOPO SENON
 En Phoenicem quondam incidioso funere functum, archipraesul illustrissime, sed non impari gloria tuis nunc primum radiis redivivum. Quod felicitati publicae tandem reddendus a te vitam amaverit auspicari, virtutis tuae privilegium est, cui vel semel arrisisse, certa est ad securitatem via; nec timebit interituram apud secuturas aetates sui memoriam, quam ipse commendabis tui nominis fama; quae quantum apud posteros vulitura sit, ex eo conjicere liceat, quod jam apud omnes obtinuit, quibus ex animo sedet virtutem colere, vel mirari. Quem enim renascentem et novis implicitum cunis fortuna melior excepisset, quam ut illius foveretur sinu, in quo cum Musis omnibus pietas adolevit; cui a puero sapientia comes, nec animi praestantia minor indoles virtutis?
 
 
-[0627] {#pl.186.0627}
+[627] {#pl.186.627}
 Ita est, archipraesul illustrissime, erga nullum liberalior natura fuit, nullus fuit fortunae charior; sed infra te fuit quidquid infra sapientiam esset. Sciebas nasci principem, fortunae plerumque ludibrium esse; magnum fieri et illustrem, partum esse sapientiae, et gloriae fructum. Hinc licet splendore natalium sis eminentior, ita tamen quaesisti ex moribus claritatem, ac si nullam ex genere contraxisses. Eminere te splendore natalium dico, cui vetus Hispania sanguinis propinquitate cohaeret, ex inclyto nuptiarum foedere Cardonensium ducum in Catalaunia (a quibus originem ducis) cum regiis stirpibus Arragonensium principum comitumque Fuxensium et Armeniacorum. Cui non imparem generis splendorem adfundit, duplici tuorum aucta connubio Castillonensium domus apud Medulos, Cypriorum regum ex serie Lusignianorum, generosa propago. Cui etiam novis foederibus addicti cum Terminensibus Bellogardii duces, summi Galliae hippocomi, marescalli, ipsoque patriciatu insignes. Sed is titulus quo magis eminet ingenita tibi nobilitatis apex, regum est in tuos antiquissimus amor, favor assiduus; quos ut sibi nusquam degeneres, pene haereditariis honoribus auctos, ad ipsius etiam secundae in Gallia dignitatis gradum evexere; eo tamen fortunae genio ut virtuti non secius quam amori indulserint. Quod enim parens, avus et atavus tui Bearnensium ac Navarrae proreges fuerint, prudentiae illud singularis. Quod regi a corporis tutela praecipuus, ejusque Machaerophoris praefectus, pater, fidelitatis notissimae; quod denique omnes, utriusque ordinis Conchyliati et S. Spiritus, Milites Torquati, eximiae fortudinis insigne fuit. Cujus, ut avitae, specimen produnt satis in gentilitio stemmate succisa illa Maurorum capita, quae pro symbolo scutoque Ludovicus IX testis oculatus concessit praestantissimo illi equiti De Gondrin, qui singulari apud Syros certamine totidem exstinxerat, circumstantibus utrinque copiis, ipsoque sanctissimo rege. Haec, inquam, archipraesul illustrissime, quaedam tuae nobilitatis decora, quae cum aliis ad gloriae cumulum suffecerint, vix tuae rudimentum fuere.
 Tot majorum ceras, quibus recensendis alii pene toti incumbunt, illustrare maluisti quam lustrare; eo solo lumine delectatus quod emitteres, non quod admitteres. Unde major tibi ad pietatem impetus, jugisque cura divinis dotibus mentem informandi. Testis ille litigantium inter se virtutum felicissimus ardor, quae prior tuum pectus impleret, ornaret animum. Tantis virtutibus tuis, clerus amplissimus; curae, populus; doctrinae, cathedra; prudentiae, virga pastoralis; fidei, annulus; auctoritati, infulae; crux ad exemplum; sapientiae tandem tuae, sedes illa debebatur, ut regendo Ecclesiae clavo tua manus.
 Et haec quidem, archipraesul illustrissime, eximia animi tui decora celeberrimo cardinali tui nominis invidiam fecerunt, ut hic supplicem haberes illius purpuram. Sed quem posteritati sacrabis tuis auspiciis, etiam tibi habebis immortalem gratitudinis jure et obsequii voto. Ibit liber per omnes orbis provincias suo nomine securus, sed auctoritate tui prope inflatus, suaeque famae, quam habet sincerissimam, tuam addet, in cujus aeternitatem pene omnia consentiunt.

@@ -1,17 +1,17 @@
 ---
-id: pl.202.5166
-sigla: pl.202.letters
+id: pl.202.5166.la
+work: pl.202.5166
 title: "Letters"
-work: "Letters"
 creator: "Gilbert Foliot; Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5166.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Gilbert Foliot; Various authors  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Epistolae
 GILBERTI FOLIOT EPISTOLAE ET VARIORUM AD IPSUM.

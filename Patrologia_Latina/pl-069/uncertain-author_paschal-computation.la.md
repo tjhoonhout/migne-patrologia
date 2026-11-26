@@ -1,17 +1,17 @@
 ---
-id: pl.069.917
-sigla: pl.69.paschal-computation
+id: pl.069.917.la
+work: pl.069.917
 title: "Paschal Computation"
-work: "Paschal Computation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 69"
+authority-type: father
+edition: "PL 69"
 columns: "69–1250C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/917.xml)"
 status: current
-anchors: "sigla.reference — {#pl.69.colN}"
+anchors: "migne-column — {#pl.69.colN}"
 ---
 
 # Paschal Computation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.69.colN}"
 **Author**: Uncertain author  
 **Series**: PL 69  
 **Columns**: 69–1250C  
-
 [69] {#pl.69.69}
 Computus Paschalis
 COMPUTUS PASCHALIS.

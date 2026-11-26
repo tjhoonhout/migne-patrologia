@@ -1,17 +1,17 @@
 ---
-id: pl.161.1297
-sigla: pl.161.index-to-the-decretum
+id: pl.161.1297.la
+work: pl.161.1297
 title: "Index to the Decretum"
-work: "Index to the Decretum"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 161"
+authority-type: father
+edition: "PL 161"
 columns: "161"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1297.xml)"
 status: current
-anchors: "sigla.reference — {#pl.161.colN}"
+anchors: "migne-column — {#pl.161.colN}"
 ---
 
 # Index to the Decretum
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.161.colN}"
 **Author**: Uncertain author  
 **Series**: PL 161  
 **Columns**: 161  
-
 [161] {#pl.161.161}
 Index in Decretum
 INDEX UNIVERSALIS EORUM OMNIUM QUAE CONTINENTUR IN DECRETO IVONIS. Prior numerus partem, posterior caput demonstrat.
@@ -858,5 +857,5 @@ De administratione xenodochii pauperum, 15, 149
 Vide insuper Peregrinus.
 
 
-[161] {#pl.161.161}
+[161] {#pl.161.161.2}
 This index refers only to the Decretum of Ivo Carnotensis on columns 47 to 1022. For each entry, the first number refers to the part; the second number refers to the caput .

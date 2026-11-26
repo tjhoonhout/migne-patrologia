@@ -1,17 +1,17 @@
 ---
-id: pl.166.2135
-sigla: pl.166.diploma
+id: pl.166.2135.la
+work: pl.166.2135
 title: "Diploma"
-work: "Diploma"
 creator: "Uncertain author (Baldric of Dol?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1214A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2135.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Diploma
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author (Baldric of Dol?)  
 **Series**: PL 166  
 **Columns**: 166–1214A  
-
 [166] {#pl.166.166}
 Diploma
 BALDRICI DOLENSIS DIPLOMA Quo omnia bona monasterii S. Florentii confirmat. (Anno 1109.) Spicil. edit de la Barre, t. III, p. 459.

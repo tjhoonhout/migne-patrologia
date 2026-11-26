@@ -1,17 +1,17 @@
 ---
-id: pl.151.6169
-sigla: pl.151.letter-to-vladimir-king-of-the-rus
+id: pl.151.6169.la
+work: pl.151.6169
 title: "Letter to Vladimir, King of the Rus"
-work: "Letter to Vladimir, King of the Rus"
 creator: "Joannes Smera Polovecius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6169.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Letter to Vladimir, King of the Rus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Joannes Smera Polovecius  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Epistola ad Wladimirum regem Russorum
 SMERAE POLOVECII EPISTOLA AD WLADIMIRUM RUSSORUM REGEM(SANDIUS, Append. ad Historiam ecclesiasticam, p. 61.)
@@ -38,5 +37,5 @@ Hodie scias a me, rex, fletus mihi semper oboritur cum suspirio, quod me ablegav
 IWANIEC SMERA POLOWLANIN 1 .
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Alii habent, Joannes Smera [POLOWIEC,] quod idem est.

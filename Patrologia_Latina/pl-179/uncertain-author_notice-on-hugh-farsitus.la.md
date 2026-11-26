@@ -1,17 +1,17 @@
 ---
-id: pl.179.1584
-sigla: pl.179.notice-on-hugh-farsitus
+id: pl.179.1584.la
+work: pl.179.1584
 title: "Notice on Hugh Farsitus"
-work: "Notice on Hugh Farsitus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1584.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Notice on Hugh Farsitus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Uncertain author  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Notitia
 NOTITIA( Histoire littéraire de la France par des Religieux bénédictins, XII, 294)
@@ -37,5 +36,5 @@ Dormai 5 lui donne encore un traité Sur les sacrements, ouvrage, dit-il, qui fa
 L' année de sa mort est incertaine. Le jour en est marqué au 4 août dans les Nécrologes de Saint-Jean des Vignes et de la cathédrale de Soissons. On l' annonce dans le dernier en ces termes: Obiit Hugo Farsitus qui dedit nobis libros tam divinae paginae quam saecularis. Cette époque, tout imparfaite qu' elle est, suffirait, au défaut de tout autre, pour le distinguer de l' abbé Hugues qui gouverna Saint-Jean des Vignes depuis l' an 1177 jusqu' en 1186 6 . Car c' est au 28 octobre que la mort de ce dernier est rapportée dans l' obituaire de la maison.
 
 
-[179] {#pl.179.179}
+[179] {#pl.179.179.2}
 D. Michel Germain, Hist. de l' abbaye de Notre-Dame de Soissons, Pr., p. 481. Mém. de l' Acad. des B. L., t. XVIII, p. 357-365. Mar. Aug. l. IV, c. 76, p. 438. Sander. Bibl, Mss. Belg. part. I, p. 137. Hist. de Soiss. l. V, p. 47. Gall. Chr. nov. t. IX, p. 337.

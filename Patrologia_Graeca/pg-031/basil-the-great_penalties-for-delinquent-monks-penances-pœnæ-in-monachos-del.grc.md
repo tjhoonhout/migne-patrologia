@@ -1,17 +1,17 @@
 ---
-id: pg.031.400
-sigla: pg.31.penalties-for-delinquent-monks-penances-pœnæ-in-monachos-del
+id: pg.031.400.grc
+work: pg.031.400
 title: "Penalties for Delinquent Monks (Penances) — Pœnæ in monachos delinquentes, Epitimia"
-work: "Penalties for Delinquent Monks (Penances) — Pœnæ in monachos delinquentes, Epitimia"
 creator: "Basil the Great"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 31"
+authority-type: father
+edition: "PG 31"
 columns: "1313–1321"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/400.xml)"
 status: current
-anchors: "sigla.reference — {#pg.31.colN}"
+anchors: "migne-column — {#pg.31.colN}"
 ---
 
 # Penalties for Delinquent Monks (Penances) — Pœnæ in monachos delinquentes, Epitimia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.31.colN}"
 **Author**: Basil the Great  
 **Series**: PG 31  
 **Columns**: 1313–1321  
-
 [1313] {#pg.31.1313}
 
 ### ΕΠΙΤΙΜΙΑ ΕΙΣ ΤΑΣ ΚΑΝΟΝΙΚΑΣ.
@@ -64,13 +63,13 @@ anchors: "sigla.reference — {#pg.31.colN}"
 [1317] {#pg.31.1317}
 
 ### CAPITA CONSTITUTIONUM.
-δ΄ Ὅτι δεῖ τῇ δυνάμει τοῦ σώματος μετρεῖν τὴν ἐγκράτειαν·  καὶ ὅτι καλὸν καὶ ἔννομον ἡ τοῦ σώματος ἐργασία.
+δ΄ Ὅτι δεῖ τῇ δυνάμει τοῦ σώματος μετρεῖν τὴν ἐγκράτειαν· καὶ ὅτι καλὸν καὶ ἔννομον ἡ τοῦ σώματος ἐργασία.
 ε΄ Ὅτι προσήκει τὸν ἀσκητὴν ἔργα ἐπιτηδεύειν τὰ πρέποντα.
 ϛ΄ Ὅτι οὐ χρὴ πᾶσιν ἀνθρώποις ἀφυλάκτως συνδιατρίβειν τὸν ἀσκητήν.
 ζ΄ Ὅτι οὐ χρὴ συχνὰς καὶ ἀβασανίστους ποιεῖσθαι τὰς προόδους.
 η΄ Ὅτι οὐ χρὴ τοῖς ἀστατοῦσι τῶν ἀσκητῶν μεταδιδόναι θάρσους καὶ παῤῥησίας, ἀλλὰ καὶ τούτους φυλάττεσθαι.
 θ΄ Ὅτι κλήρου ἢ προστασίας ἀδελφῶν οὐδαμῶς ἐφίεσθαι προσήκει τὸν ἀσκητήν.
-ι΄ Ὅτι οὐ χρὴ πρὸς κενοδοξίαν βλέποντα ζηλοῦν τὰ  καλά.
+ι΄ Ὅτι οὐ χρὴ πρὸς κενοδοξίαν βλέποντα ζηλοῦν τὰ καλά.
 ια΄ Περὶ εὐκαιρίας λόγων.
 ιβ΄ Ὅτι οὐ χρὴ πρὸς εὐτραπελίας βλέπειν τὸν ἀσκητήν.
 ιγ΄ Περὶ πραότητος, καὶ τίνα τρόπον ἀγάπη συνίσταται.
@@ -89,7 +88,7 @@ anchors: "sigla.reference — {#pg.31.colN}"
 κϛ΄ Ὅτι τὸν πρὸς τὸ τέλειον βλέποντα οὐδὲν ἡ πρόοδος παραβλάψαι δυνήσεται·
 κζ΄ Ὅτι οὐ χρὴ ἀσχολίας ἔχειν τὸν ἀσκητήν.
 κη΄ Ὅτι χρὴ τὸν προεστῶτα πατρικῇ εὐνοίᾳ τὰ κατὰ τοὺς ὑπηκόους οἰκονομεῖν.
-κθ΄ Ὅτι οὐ χρὴ ἑταιρίας δύο ἢ τριῶν ἀδελφῶν ἐν συστήματι  ἀσκητικῷ γενέσθαι·
+κθ΄ Ὅτι οὐ χρὴ ἑταιρίας δύο ἢ τριῶν ἀδελφῶν ἐν συστήματι ἀσκητικῷ γενέσθαι·
 λ΄ Ὅτι οὐ χρὴ ἐνδυμάτων ἐκλογὴν ἐπιζητεῖν τὸν ἀσκητήν.
 λα΄ Ὅτι δεῖ τὸν προεστῶτα ἀνάλογα τῆς τοῦ σώματος δυνάμεως ὁρίζειν τὰ ἐπιτεταγμένα· καὶ περὶ τῶν ἀποκρυβόντων τὴν ἑαυτῶν δύναμιν.
 λβ΄ Ὅτι οὐ δεῖ τοὺς ἀδελφοὺς λυπεῖσθαι, τῶν ἀσθενεστέρων φειδοῦς ἀξιουμένων.

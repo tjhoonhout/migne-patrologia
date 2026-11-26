@@ -1,17 +1,17 @@
 ---
-id: pl.114.8769
-sigla: pl.114.on-the-visions-of-wetti
+id: pl.114.8769.la
+work: pl.114.8769
 title: "On the Visions of Wetti"
-work: "On the Visions of Wetti"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8769.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # On the Visions of Wetti
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 De visionibus Wettini
 DE VISIONIBUS WETTINI
@@ -128,5 +127,5 @@ DE MORTE WETTINI. AD GRIMALDUM CAPELLANUM.
 Scribere nulla juvat, scriptor quia noster obivit, Qui nova pectoribus monstravit dogmata nostris. Aedificare volens longum stabilita per aevum Tecta, sed indomita praeventus morte, nequivit Culmen in aerios templi sustollere cursus. Forsitan indigni fuimus sapiente magistro, Sed licet hunc coelestia non dubitemus adisse, Abscessisse tamen nosmet deflere necesse est. Primus hic incultis mandavit semina sulcis 22 , Ut collecta seges gereretur ad horrea Christi, Mercedem et propriam praeclarus haberet arator. Hoc studium fuit, hoc votum, hoc etiam ipsa voluntas. Plangimus interno compuncti corda dolore: Flemus agrum subito tanto cultore carere. Et specialis ego ingeminans connecto lacertos More orbatorum, placidum deflendo patronum. Saepe quod adjungo alterius ploratibus, unum est, Quod nullus magni profertur dogmatis haeres. Praedia tanta vacant nullo vineta colente, Deperit absconsae sapientia mentis ab usu. Dicitur, heu misero, qui dum cadit, ipse levantem Non habet, ille jacet cuncto miserabilis orbi, Tu fratris deserta tui jam semina profer. Non torpore vacat, sancta quod lege jubetur; Est sed fructiferum, si quis sub lege potitur, Decidit ille mihi, vicibus nemo illius astat. Fercula pulchra dedit, victum quis porrigit arctum? Vestibus ornavit, praebet quis tegmina grossa? Innumerisque bonis meritum superaverat omne; Quis mihi nunc misero verbum demonstrat adhortans? Annales memorare dies mortemque notare Quis cogit? nisi sollicita sub mente retractet, Proximus esse sibi jussum de nomine Christi, Ne fraterna suo tollatur ab ordine proles. Haec jam dicta legas, Pater optime, corde receptans, Exhinc esse mihi dignare affabilis, atque Rebus in occultis nostrum solare dolorem. Scintillam portamus enim, quam si quis adauget, Multiplicabit opem veniarum fine futuro. Adveniens sua dona Deus cum pace requirat, Multorum quod sancta ferant tutamina nobis. Inter convivas residens dulcesque catervas Audivi cupidus prisci convivia coetus, Qui pascente Deo meruit saturier ipso Panibus ex quinis, tum piscibus ordine binis. Quae cum re facta pandunt mysteria certa, Adsunt et nobis per suavia dona Creantis Panes, pisciculi, blandi quoque copia musti, Semper ubique suis quia dat solatia servis, Omnia qui condens renovat pereuntia clemens. Interea dulcis fertur mihi normula piscis, Asconis calidi, sequitur vas denique musti, Optatum et calidum, large de principe missum, Abbas quod . . . . . 23 transmisit laude colendus. Quemquam laudarem, si tantum tempus haberem! Quod mox ut coepi, subierunt organa signi, Quod Christi solitum monuit persolvere votum. Quem dum tempus erit, gaudens mea Musa sonabit, Centuplicatque modos, spatii quos deserit exsors. Interea valeat, felixque per omnia surgat, Laetus et in terris, superis laetetur in oris.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Vide visionum ejusdem narrationem prosaicam inter Opera Hettonis Basileensis episcopi, Patrologiae tomo CV, col. 767. [EDIT.] Frater scilicet Grimaldi. [BASN.] Abbas Augiensis anno 801, Basileensis episcopus, Caroli Magni legatus ad Orientales. [BASN.] Forte ramusculos, ut paulo infra. [CAN.] Illa legatio ad Graecos ab imperatore Carolo incidit in annum 811. [MAB.] An Clementem Scottum, quem monachus Sangallensis in Vita Caroli Magni ait litteras docuisse in Gallia? [MAB.] anno. 823. Id est existens. Hic abbas erat Waldo, ut patet ex litteris acrostichis versuum sequentium. Waldo autem fuit primum abbas Augiensis, deinde sancti Dionysii prope Lutetiam Parisiorum. Obiit an. 814. [BASN.] In Migne, the initial letters of the following lines have been printed sideways to emphasise the word "VVALDOADALHELMUS". Versus corruptus. Hic episcopus fuit Adalhelmus, ut patet ex acrostichis ab eo versu: Angelus haec addit. Sedes ejus ignoratur. [MAB.] In Migne, the initial letters of the following lines have been printed sideways to emphasise the words "CAROLUS IMPERATOR". Agitur hic de Carolo Magno, qui patiebatur ob libidinem impuram. Acrostichi versus id probant ab eo versu Contemplatur item. [BASN.] Versus mutilus. Incendis Hanck., not. ms. In transmarinis regionibus, scribit Hetto. In Britannia insula an in Graecia? Quanquam etiam in Gallia reflorescebat cultus regularis disciplinae per Benedictum Anianae abbatem. [MAB.] Anno 823 ingens pestilentia per totam Franciam hominum utriusque sexus innumeram multitudinem consumpsit, teste Eginhardo. [MAB.] Versus mutilus. An sit nomen proprium, an metaphoricum, allusione facta a Walafrido ipsi inditum, non liquet.[MAB.] In unoquoque monasterio unus frater designatus erat ad recipiendas confessiones fratrum. [ID.] His versibus docet Walafridus Wettinum Augiae litteras docuisse. [MAB.] Forte Grimald. [ID.]

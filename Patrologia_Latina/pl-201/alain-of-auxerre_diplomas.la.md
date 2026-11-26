@@ -1,17 +1,17 @@
 ---
-id: pl.201.191
-sigla: pl.201.diplomas
+id: pl.201.191.la
+work: pl.201.191
 title: "Diplomas"
-work: "Diplomas"
 creator: "Alain of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201–1390C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/191.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Alain of Auxerre  
 **Series**: PL 201  
 **Columns**: 201–1390C  
-
 [201] {#pl.201.201}
 Diplomata
 DIPLOMATA ALANI.( Gallia Christiana nova, XII, Instrum., col. 126 et seqq.)

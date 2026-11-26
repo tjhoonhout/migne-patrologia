@@ -1,17 +1,17 @@
 ---
-id: pl.095.1813
-sigla: pl.95.problems
+id: pl.095.1813.la
+work: pl.095.1813
 title: "Problems"
-work: "Problems"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1813.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Problems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Problemata
 INCIPIUNT PROBLEMATA.
@@ -48,5 +47,5 @@ SULPICIUS vero dicit quia non de Cain hoc dicit, in vulnus meum, id est, vindict
 F. 94, ubi de Isaaci sacrificio. FAUSTUS. Venerunt ad locum. Cur Abraham dixit, revertimur ad vos? Si voluit offerre filium, quomodo potuit reverti? Id est in spem contra spem credidit, quia credidit offerre filium quia Dominus praedixit ei. Item credidit illum filium reverti, quod Dominus dixit ei, erit semen tuum sicut stellae coeli. Item credidit quod qui illum de sterili et senibus dedit, potuit de morte suscitare, etc.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Videtur Paulus noster sumere sequentia ex aliquo apocrypho.

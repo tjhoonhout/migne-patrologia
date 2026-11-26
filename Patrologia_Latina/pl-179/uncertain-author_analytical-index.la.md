@@ -1,17 +1,17 @@
 ---
-id: pl.179.1262
-sigla: pl.179.analytical-index
+id: pl.179.1262.la
+work: pl.179.1262
 title: "Analytical index"
-work: "Analytical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1262.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Analytical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Uncertain author  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Index analyticus
 INDEX ANALYTICUS IN WILLELMI MALMESBURIENSIS GESTA REGUM ANGLORUM ET HISTORIAM NOVELLAM. ( Revocatur lector ad numerales notas crassiori charactere in textu expressas. )
@@ -100,5 +99,5 @@ W Willelmus, Normanniae dux, Angliae postea rex, cognomento Conquestor; ejus ani
 Y oratio in hac rerum circumstantia, 745. A concilio requirit ut Londinensium adventus exspectetur, 747. Ejus Londinensibus regis liberationem requirentibus responsum, 747. Scriptum a Stephani conjuge missum publice legi negat, 748. Ejus responsum ubi scriptum hoc pertinaciter reginae nuntio lectum est, 748. Multorum regis fautorum, praesertim Willelmi Marteli, qui legatum vehementer exasperaverat, excommunicatio, 748. Legatus amicitias cum imperatrice dissolvit, eo quod Mortanum et Bononiam Eustachio, dum rex pater ejus captivus detinebatur, concedere renueret, 750. Guilfordiae Stephani conjugem invisit, excommunicatosque regis fautores absolvit, 750. Numeroso comitatu stipatus ad colloquium cum imperatrice Wintoniae habendum procedit, 751. Andovera, Hidense monasterium et Warewellensis abbatia ab ejus parti addictis combusta, 752. Voluntarium se facturum imperatricis captivum jurat, si Glocestriae comitem libertate rex donare recusaret, 761. Liberato rege, concilium Westmonasterii congregat, in quo priorem suam in regem agendi rationem excusat, omnesque illi obedire praecipit, 755. Magnum ejus fastidium ubi a quodam imperatricis fautore contumeliis afficitur, 756. Wintoniae prior Godefridus, ejus eruditio et pietas, 678. Multorum librorum familiariumque epistolarum auctor est, 678. Divinum officium meliori ordine perficiendum curat, hospitalitatisque et humilitatis exemplum praebet, 678. Plures annos in lecto decumbit antequam moriatur, 679. Wintoniae concilium de saeculari clero habitum, 257. Aliud ad dirimendam controversiam regem Stephanum inter et Salisberiae Lindecolniaeque episcopos obortam, 719. Tertium ad confirmandam imperatricis ut Angliae Reginae receptionem, 744. Wintoniae ecclesia, 31. Cnutonis in eam liberalitas, 307. Wintoniae civitas a Danis depraedata, 174. Wistanus sanctus, Wimundi filius cui pater erat Wiglafus, Merciorum rex, 364. Withlafus, vide Wiglafus. Wlfheardus, Herefordiensis episcopus, 119. Wodeni mentio, 11. Ejus filii, 62. Woodstock, Henrici regis ibi pecorosum palatium, 638. Worgrezus, Glastioniensis abbas, 40. Wortemerus; ejus cum Saxonibus colluctationes, 13. Ejus obitus, 14. Wulnothus Aethelredi classem destruit, 266. Wulnothus, Godwini filius, ejus captivitas in Normannia, 342. In Angliam remissus Salisberiae incarceratur, 342. Wulpheri, Merciorum rex; ejus labores in Christianismi causa, 109. Wectem insulam West-Sexae ereptam, Aethilwealho, Sutsexae regi, concedit, 109. Londinensem episcopalem sedem Wini vendit, 109. Ejus familia, 110. Wulpherus, vide Wulpheri. Wulstanus, archiepiscopus Eboracensis, ab Eadredo in carcerem dejectus, 232. Wulstanus, Wintoniae praecentor, vitam Aethilwoldi episcopi, 239, et librum in sonorum harmoniam scripsit, 239. Wulstanus, episcopus Wigorniensis, concilio de primatu habito adfuit, 477. Concilium a postponenda religiosi officii adimpletione avertit, 480. Ejus oratio per interpretem benigne attenteque audita, 481. Ejus apud Conquestorem auctoritas, 450. Rogerum a Monte Gomerio e Wigorniae vicinio propellit, 488. Wyrtgeorne; ejus animi corporisque dotes, 8. Hengesti filiam in conjugem accipit, 12; perfidiose inter epulas comprehensus, 10, tres provincias in sui redemptionem concedit, 15. Yorickus, vide Eohricus.
 
 
-[179] {#pl.179.179}
+[179] {#pl.179.179.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type in the Gesta Regum Anglorum and Historiae Novellae of Willelmus Malmesburiensis between columns 733 and 1772 of this volume.

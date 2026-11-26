@@ -1,17 +1,17 @@
 ---
-id: pl.010.8609
-sigla: pl.10.preface-to-the-following-sermon
+id: pl.010.8609.la
+work: pl.010.8609
 title: "Preface to the following sermon"
-work: "Preface to the following sermon"
 creator: "Giovanni Crisostomo Trombelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8609.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Preface to the following sermon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Giovanni Crisostomo Trombelli  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Praefatio in sequentem sermonem
 JOANNIS CHRYSOSTOMI TROMBELLI IN SEQUENTEM SERMONEM PRAEFATIO.

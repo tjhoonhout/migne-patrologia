@@ -1,25 +1,24 @@
 ---
-id: pl.136.2938
-sigla: pl.136.admonition-on-the-judicatum-of-ratherius-of-verona
+id: pl.136.2938.la
+work: pl.136.2938
 title: "Admonition on the Judicatum of Ratherius of Verona"
-work: "Admonition on the Judicatum of Ratherius of Verona"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
-columns: "136–0605"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 136"
+columns: "136–605"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2938.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Admonition on the Judicatum of Ratherius of Verona
 
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
-**Columns**: 136–0605  
-
+**Columns**: 136–605  
 [136] {#pl.136.136}
 Admonitio
 463-464 ADMONITIO IN SEQUENS JUDICATUM.
@@ -31,6 +30,6 @@ IV. Hic sub finem haud omittendus est nuperrimi scriptoris nisus, quo hoc Judica
 V. Rationes vero dubitandi a viro caeteroquin eruditissimo et acutissimo allatas si quis attente expenderit, tam exiles et imbecilles inveniet, ut contra tam evidentia αὐτενθείας argumenta nihil conficiant. Tres aut quatuor praecipuas hic proferre sufficiet. Stylum symbolicum et dialogi speciem opponit, qui actui fundationis non conveniunt. Haec vero erat peculiaris Ratherii indoles, qui cum Judicatum scripsit, noluit notariorum consuetudinem sequi, sed suo stylo et more usus est, uti etiam in Decreto de abbatiola Magonziani, quod aliam fundationem continet, et in Testamento: in quibus scribendi ratio plane similis ac in Judicato deprehenditur. Urget defectum notarum chronicarum, subscriptionum, et aliarum formularum, quae in ejusmodi actis esse solent, nec non subscriptionum patriarchae Aquileiensis et caeterorum coepiscoporum, quas ipse Ratherius huic fundationi accessisse tradidit. Verum nonne similiter desunt notationes chronicae, subscriptiones, et aliae formulae in Testamento et Decreto de abbatiola Magonziani, quae tamen nemo idcirco in dubitationem vocabit? Nihil horum desideraremus, si originalis actus, aut apographum authenticum ad nos pervenisset. At in antiquo Frisingensi codice hoc documentum, sicut et caetera opera, ex Ratherii schedis transcriptum fuit non tanquam charta publica, quae notas chronicas, subscriptiones, et certas formulas requirit, sed tanquam opusculum Ratherii, cui ea necessaria non sunt.
 
 
-[0605] {#pl.136.0605}
+[605] {#pl.136.605}
 VI. Gravius illud esset, quod censor in Judicato videre sibi visus est, nimirum Ratherium contra ea principia, pro quibus tam acriter dimicavit, inferiores clericos a se, et a suis successoribus exemptos quodammodo esse voluisse. Ubi vero in Judicato id statuit? Num quia ibidem praecipit: Si quidlibet de servitio Dei aliquis eorum neglexerit, aut dediscendo suo ministerio studium non habuerit, non propter hoc aut episcopus, aut clerici licentiam habeant de istis quidlibet auferendi? Verum haec id tantum innuunt, Ratherium interdixisse, ne quispiam episcoporum occasione criminis aut negligentiae cujuspiam clerici aliquid de hac fundatione detraheret, quam perpetuam esse volebat. Non vero episcopis item adimit aliam quamlibet in eosdem clericos jurisdictionem: alias cum idipsum, quod prohibet episcopis, interdicat etiam clericis ejusdem collegii, aut episcopus, aut clerici; ejus generis reos subduxisset a jurisdictione et correctione illius quoque praepositi et caeterorum 467-468 clericorum, quibus corrigendi facultatem diserte tradidit: Jam dictus, inquit, quem super se miserint, praepositus cum aliis omnibus eum conveniat; et si se emendare noluerit, quod ab eo abstulerit, aliis dividat: aut certe ipsi inter se poenam inveniant, qua corrigi ejusmodi negligentes, et litteras discere nolentes oporteat. Hic episcopum non nominat, non ut eosdem ab episcopo eximat, sed quia corrigendi modum faciliorem et domesticum constituit. Quod si quo casu haec correctio negligeretur, aut inanis caderet; ubinam in toto documento invenietur interdictum episcopis remedium afferre, dummodo nihil ex fundatione subducatur? Neque tandem moveant illa, quibus Ratherius suam fundationem extendens non tam ad clericos, quanti nunc sunt, verum etiam ad eorum successores, subdit, quanquam et illis ingratis; quae doctus censor ita interpretatur, ac si omnes et praesentes et successores sibi ingratos et rebelles appellet. At verba quanquam et illis ingratis palam ad eos referuntur, de quibus antea dixerat, quanti nunc sunt: hi enim tantum sunt illi ingrati, qui, ut ait, majorum suorum vel seductione decepti, vel minis territi, vel conspirationis illorum veneno infecti episcopo adversabantur: quae successoribus non conveniunt, nec aptari queunt. Caetera leviora objecta praetermittimus.
 VII. Erit fortassis, qui hoc opusculum licet manifeste Ratherianum, non tamen fundationem ipsam putet, propterea quod hanc alio documento antea constitutam indicare videntur illa: Delegavi quaedam, dedi quoque, etc. Sed non absimiliter scriptum fuit Decretum de abbatiola Magonziani, quod tamen in ipso corpore hoc decretale scriptum vocatur, quo scilicet res et fundatio ipsa instituta fuit. Apographum e Frisingensi codice accuratius exscriptum accepimus, ex quo nonnulla emendaturi sumus.

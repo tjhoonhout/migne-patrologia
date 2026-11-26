@@ -1,17 +1,17 @@
 ---
-id: pl.087.1809
-sigla: pl.87.forewarning
+id: pl.087.1809.la
+work: pl.087.1809
 title: "Forewarning"
-work: "Forewarning"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1809.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Forewarning
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Praemonitio
 PRAEMONITIO IN SEQUENTES SUBSCRIPTIONES.
@@ -73,5 +72,5 @@ PRAEMONITIO IN SEQUENTES SUBSCRIPTIONES.
 Τύχων ἐλέει Θεοῦ ἐπίσκ. πόλεως τον . . . . .
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 [Subscriptiones istae episcoporum in charta Niliaca a Joanne Sambuco olim repertae sunt, quas cum Lucio Scharedo communicavit, et ab illo Seldeno vulgandae commissae sunt, quas et idem Seldenus dedit in notis ad fragmentum Historiae Eutychii patriarchae Alexandrini, tribuitque concilio Nicaeno primo; dein a P. Harduino recognitae sunt ad concilium Constantinopolitanum III pertinere. Labbeus tamen tanquam Nicaenas dedit, et inter Nicaenas editae sunt in postrema Veneto-Labeana editione. Ego vero inde subductas tanquam alio referendas huc suum in locum transtuli. [MANSI.]]

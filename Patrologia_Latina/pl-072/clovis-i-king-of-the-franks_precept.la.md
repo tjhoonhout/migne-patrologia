@@ -1,17 +1,17 @@
 ---
-id: pl.072.3624
-sigla: pl.72.precept
+id: pl.072.3624.la
+work: pl.072.3624
 title: "Precept"
-work: "Precept"
 creator: "Clovis I, King of the Franks"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72–1117C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3624.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Precept
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Clovis I, King of the Franks  
 **Series**: PL 72  
 **Columns**: 72–1117C  
-
 [72] {#pl.72.72}
 Praeceptum
 CLODOVEI REGIS PRAECEPTUM AD EPISCOPOS POST BELLUM GOTHICUM. De captivis tum clericis, tum laicis, episcoporum arbitrio et testimonio relaxandis.

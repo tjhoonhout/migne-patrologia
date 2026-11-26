@@ -1,17 +1,17 @@
 ---
-id: pl.102.8388
-sigla: pl.102.verses-of-smaragdus
+id: pl.102.8388.la
+work: pl.102.8388
 title: "Verses of Smaragdus"
-work: "Verses of Smaragdus"
 creator: "Smaragdus of Saint-Mihiel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8388.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Verses of Smaragdus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Smaragdus of Saint-Mihiel  
 **Series**: PL 102  
 **Columns**: 102  
-
 [102] {#pl.102.102}
 Versus Smaragdi
 VERSUS SMARAGDI ABBATIS MONASTERII S. MICHAELIS ARCHANGELI.

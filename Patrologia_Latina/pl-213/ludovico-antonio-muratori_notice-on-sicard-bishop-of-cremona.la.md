@@ -1,17 +1,17 @@
 ---
-id: pl.213.7077
-sigla: pl.213.notice-on-sicard-bishop-of-cremona
+id: pl.213.7077.la
+work: pl.213.7077
 title: "Notice on Sicard, Bishop of Cremona"
-work: "Notice on Sicard, Bishop of Cremona"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 213"
+authority-type: father
+edition: "PL 213"
 columns: "213"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7077.xml)"
 status: current
-anchors: "sigla.reference — {#pl.213.colN}"
+anchors: "migne-column — {#pl.213.colN}"
 ---
 
 # Notice on Sicard, Bishop of Cremona
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.213.colN}"
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 213  
 **Columns**: 213  
-
 [213] {#pl.213.213}
 Notitia
 NOTITIA IN SICARDUM CREMONENSEM EPISCOPUM(MURATORI, Rer. Ital. Script., tom. VII, p. 523, in Praef. ad Chronicon Sicardi)

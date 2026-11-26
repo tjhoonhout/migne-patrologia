@@ -1,17 +1,17 @@
 ---
-id: pl.139.6686
-sigla: pl.139.historical-notice-on-pope-benedict-viii
+id: pl.139.6686.la
+work: pl.139.6686
 title: "Historical notice on Pope Benedict VIII"
-work: "Historical notice on Pope Benedict VIII"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1578B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6686.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Historical notice on Pope Benedict VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 139  
 **Columns**: 139–1578B  
-
 [139] {#pl.139.139}
 Notitia historica
 NOTITIA HISTORICA.(Apud MANSI, Conciliorum ampliss. Collectio, XIX, 323.)

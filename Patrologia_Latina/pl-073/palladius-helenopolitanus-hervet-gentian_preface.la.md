@@ -1,17 +1,17 @@
 ---
-id: pl.073.7319
-sigla: pl.73.preface
+id: pl.073.7319.la
+work: pl.073.7319
 title: "Preface"
-work: "Preface"
 creator: "Palladius Helenopolitanus; Hervet, Gentian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73–1085"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7319.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Palladius Helenopolitanus; Hervet, Gentian  
 **Series**: PL 73  
 **Columns**: 73–1085  
-
 [73] {#pl.73.73}
 Prooemium
 Prooemium auctoris.

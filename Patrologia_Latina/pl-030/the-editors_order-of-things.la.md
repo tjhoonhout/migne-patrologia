@@ -1,17 +1,17 @@
 ---
-id: pl.030.4260
-sigla: pl.30.order-of-things
+id: pl.030.4260.la
+work: pl.030.4260
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 30"
+authority-type: father
+edition: "PL 30"
 columns: "30–1096"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4260.xml)"
 status: current
-anchors: "sigla.reference — {#pl.30.colN}"
+anchors: "migne-column — {#pl.30.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.30.colN}"
 **Author**: The Editors  
 **Series**: PL 30  
 **Columns**: 30–1096  
-
 [30] {#pl.30.30}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

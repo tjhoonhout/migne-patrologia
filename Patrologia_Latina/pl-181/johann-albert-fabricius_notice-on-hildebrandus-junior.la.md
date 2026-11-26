@@ -1,17 +1,17 @@
 ---
-id: pl.181.4656
-sigla: pl.181.notice-on-hildebrandus-junior
+id: pl.181.4656.la
+work: pl.181.4656
 title: "Notice on Hildebrandus Junior"
-work: "Notice on Hildebrandus Junior"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4656.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Notice on Hildebrandus Junior
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Notitia
 NOTITIA(FABRIC., Biblioth. med. et inf. Lat. t. III, p. 259)

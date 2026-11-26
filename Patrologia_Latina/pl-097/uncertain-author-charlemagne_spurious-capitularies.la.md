@@ -1,17 +1,17 @@
 ---
-id: pl.097.2222
-sigla: pl.97.spurious-capitularies
+id: pl.097.2222.la
+work: pl.097.2222
 title: "Spurious capitularies"
-work: "Spurious capitularies"
 creator: "Uncertain author (Charlemagne?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 97"
+authority-type: father
+edition: "PL 97"
 columns: "97"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2222.xml)"
 status: current
-anchors: "sigla.reference — {#pl.97.colN}"
+anchors: "migne-column — {#pl.97.colN}"
 ---
 
 # Spurious capitularies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.97.colN}"
 **Author**: Uncertain author (Charlemagne?)  
 **Series**: PL 97  
 **Columns**: 97  
-
 [97] {#pl.97.97}
 Capitularia spuria
 CAPITULARIA SPURIA.
@@ -29,63 +28,63 @@ CAROLI MAGNI CONSTITUTIO SCAHININGENSIS (An. 784).
 Memorant annales Laurissenses, Carolum an. 784 per Thuringiam Scahiningum usque progressum, cum Saxonibus fecisse conventionem; quam ipsam in chronico quodam Gandersheimensi repertam, Joan. Christophorus Harenberg an. 1758 in primo fasciculo Monumentorum historicorum adhuc ineditorum pag. 90, evulgasse professus est. Sed cum de fide editoris haud ita constet, ut ab eo prolata indubiam sibi auctoritatem vindicare possint, et saltem de vocabulorum vel etiam sententiarum aut per chronistam aut per editorem immutationibus suspicio, in locis, ex. gr., « et de punctibus multifariis conventum » « in loco Seligenstat, vulgo Sliestat » « decimas et nonas ex omni proventu » « dona component, » haud omnino vana esse videatur, dubiae fidei documentum inter genuina Caroli capitularia non recipiendum censui.
 
 
-[0671] {#pl.97.0671}
+[671] {#pl.97.671}
 Cum in Saxonia orientali una cum primoribus Francorum et Ostsaxonum placitum infra villam Scanigge in Nortthuringia, adstantibus episcopis et abbatibus non paucis, habitum sit et de punctibus multifariis conventum, constituimus. ut in loco Seligenstat, vulgo Sliestat, inter Oreheim et Scanigge fiat opidum ex villa, et ibi episcopus Saxonie orientalis sedere possit. Id vero si effici non possit, locus maior et munitus in sedem episcopi per missos et comites nostros deligendus est, ubi ab invasionibus orientalium inimicorum episcopus nil habeat timendum. Episcopo et presbiteris, qui illi debent esse obedientes, Saxones pro sacramentis, pro sepultura, pro officio vario, dabunt nihil. Dabunt vero ecclesiis singulis singulos mansos, episcopo et presbiteris decimas et nonas ex omni proventu, ut antistites ecclesiarum inde vivere, pauperes sublevari, et utensilia ecclesiae cuiusque comparari possint.
 
 
-[0673A] {#pl.97.0673a}
+[673A] {#pl.97.673a}
 Promiserunt Saxones sacramento, quod intra annum cum suis, quotquot nondum sunt baptizati, baptismum suscipient, quod cum comitibus nostris secundum leges ipsorum iudicium facturis volunt scabinos suos adiungere, quod paganias suas volunt dimittere, quod sacrificia hominum et bestiarum, cremationes hominum mortuorum, incerta auguria et divinationes infidas derelinquent, et regibus Francorum per omnia manebunt fideles, et ante Kalendas Maii dona component et postea nobis ad curtem nostram Eresburg mittent, quod cum iurarunt digitis in coelum sublatis, nos misericorditer et propitiata mente ipsos in mundiburdium ac in tuitionem nostram nostrorumque successorum recepimus. Id. Augusti.
 
 ### CAROLI MAGNI DECRETUM DE EXPEDITIONE ROMANA (An. 790).
 
 
-[0674A] {#pl.97.0674a}
+[674A] {#pl.97.674a}
 CAROLI MAGNI DECRETUM DE EXPEDITIONE ROMANA (An. 790).
 
 
-[0673] {#pl.97.0673}
+[673] {#pl.97.673}
 Fictitia haec charta, ultimis duodecimi saeculi annis confecta, eo celebritatem quamdam nacta est, quod viri docti complures maximam rerum in Germania nostra, quam saeculis X vel XI contigisse sibi persuaserant, commutationem inde explicari posse opinati sunt. Sed nec commutatio illa, qua liberorum hominum ordinem in servos redactum fuisse apud se constituerant, medio aevo accidit, nec constitutione nostra in rem vocata explicari posset, cum in ea de bellis tantum transalpinis, non vero de totius rei bellicae commutatione sermo sit. Chartae mendacium et forma ejus et materia arguunt. Confictam esse patet, ut pro constitutione Caroli Magni veniret; Caroli nomen, annus 790, regni numerus 22, Wormatia locus, et mora ibi tracta, scriptorem arguunt historiae et annalium (Ex. gr. Mettensium ad an. 790) haud ignarum, cuique animus esset chartam ad annum istum referendam conscribere. Quare et eorum opinio qui Carolo Magno Crassum aut Chuonradum II substituere conati sunt, nulla ratione fulta facillime concidit. Jam vero chartam a Carolo Magno minime profectam, cum formulae invocationis, dignitatis, cancellarii, annus « ab incarnatione Domini, » tum oratio chartas saeculi XII redolens, et narratio « qualiter dum pro nostra consecratione coronaeque perceptione proficiscendi tempus ad apostolicam sedem instaret . . . contigit principes cum militibus de Romana expeditione quae tunc instabat acerbe contendere » veritati aperte repugnans, evidentissime demonstrant. Unde chartae, non casu aliquo depravatae immutataeve, sed ab auctore fallere volente effictae, nullam plane fidem tribuendam esse efficitur. Confecta autem esse videtur, cum frequentes Friderici I expeditiones Italicae ( « pro corona nostra vel aliqua regni utilitate aut honore Romana expeditio » ) magnam jam Germanis molestiam ingererent, et fortasse litis cujusdam in favorem abbatis Chiemensis in Bavaria dirimendae causa. Nam in bibliotheca monasterii Chiemensis antiquissimum ejus exemplar circa annum 1190 exaratum, unde reliqua omnia derivata sunt, reperitur. 1. Asservatur illud in bibliotheca regia Monacensi inter cimelia IV, 3, signatum, atque Codici saeculi XII a nobis jam laudato, eadem manu chartarum ductus imitante adjectum est, cui Codicem traditionum Chiemensium in annum 1190 excurrentem deberi Monumenta Boica, t. II, p. 375, testantur. Codicis ejus duo apographa exstiterunt. 2. Cod. bibliothecae regiae Monacensis cimel. IV, 3-6, olim civitatis Augustanae mbr. saec. XII, in-8o, Marco Welsero primum notus, unde editiones A) Rittershusiana an. 1598, in-4o, Freheriana an. 1599, Joan. Wilh. Hoffmanni delineatio haud satis fida, tum Gebaueri editio desumptae sunt. 3. Codex alter e Chiemensi anno 1476 a Petro Sayn de Frisinga transcriptus, chartaceus, a Senkenbergio in editionibus suis SI.) in Corpore juris feudalis Germanici an. 1740 et 1772, atque SII.) in Neuer Sammlung der Reichsabschiede an. 1747 adhibitus est, cum Chiemensis ipse nonnisi in Monumentis Boicis, t. II, p. 372, indeque in Fischers Litteratur des Germanischen Rechts, satis negligenter expressus sit. Hanc textus historiam operis nostri ferventissimus adjutor vir cl. Foeringer Codicibus librisque typis expressis inter se collatis enucleavit, nobisque flagitantibus non solum Codicem utrumque Monacensem manibus terendum commisit, sed et lectiones eorum diligentissime enotatas transmisit, quarum beneficio editionem ad fidem Codicis Chiemensis institutam jam proponimus.
 In 1 nomine sanctae et individuae Trinitatis Karolus divina favente gratia rex Francorum et Romanorum. Si praedecessorum nostrorum morem sequimur, non solum praesentibus sed et succedentibus subvenire nitimur. Hac de causa universorum cognoscat experientia, qualiter dum pro nostra consecratione coronaeque perceptione proficiscendi tempus ad apostolicam sedem instaret, cum quam multis principibus annum Wormatiae 2 transegimus, ibique omnem reipublicae statum utilem et honestum confirmare, nocivum atque contrarium radicitus exstirpare decrevimus. Interim dum haec agerentur, casu contigit principes cum militibus de Romana expeditione quae tunc instabat acerbe contendere, constringentes eos multo plures halspergas de beneficiis suis sibi ducere, quam illi faterentur se posse vel iure debere. Sed quoniam 3 hoc non ab aliquo antecessorum nostrorum terminatum fuerit 4 , dignum duximus 5 , ut eorum altercationi finem et modum 6 inponeremus, atque decretum et certam aliquam legem super omni Romana expeditione concederemus. Statuimus ergo et decrevimus cum consensu tam spiritualium quam secularium principum ibidem nobiscum assidentium, quando pro corona nostra vel aliqua regni utilitate aut honore Romana expeditio a nobis vel a successoribus nostris praeparetur, ad omnium nobiscum euntium praeparationem annus cum sex ebdomadibus pro induciis detur, et taliter per totum 7 regnum fidelibus nostris indicetur. Cuicumque autem secundum hanc legem eadem expeditio imperetur, si ad curiam Gallorum, hoc est in campum qui vulgo Rungalle dicitur, dominum suum non comitetur, et ibi cum militari apparatu non repraesentetur, feodo preter hos qui cum gratia dominorum suorum remanserint, in conspectu nostro absque spe recuperationis privetur. Qui autem per hominium 8 , sive liberi sive famuli, dominis suis adhaeserint, quot decem mansos in beneficio possideant, tot brunias cum duobus scutariis 9 ducant; ita tamen ut pro halsperga tres marcas et pro singulis scutariis singulas marcas accipiant; et sic eundo ac redeundo cum hoc stipendio 10 sine omni dominorum dampno vel expensa nisi 11 quantum ipsis 12 dominis placuerit fideliter serviant. Si autem forte, quod absit, accidat, ut idem milites diversos dominos propter diversa beneficia acquirant, ne aliquod beneficium indebitum vel sine servitio remaneat, singuli singula debita singulis dominis persolvant, videlicet quantum ab ipsis si irent accepturi erant, tantum se daturos cognoscant, vel in praefato loco, ut dictum est, feodum amittant 13 ; nisi aliqui a nobis 14 vel a regno sint inbeneficiati, hi si nobiscum vadant, nolumus ut feodum amittant, set stipendia nisi voluntate dominorum non praetermittant. Similiter de ecclesiarum filiis vel domesticis, id est ministerialibus, vel quorumcunque principum clientela qui cottidie ad serviendum parati esse debent, statuimus, ut quicunque 5 mansos in beneficio possideant, domino suo ad quem pertinent bruniam cum uno scutario ducant. Et hoc in arbitrio dominorum pendeat, quos ducant, a quibus stipendia accipiant, quibus etiam halspergas concedant. Ipsis etiam ad itineris praeparationem 5 15 librae suae monetae in stipendium tribuantur, et duo equi, unus currens alter ambulans, addantur, ac duobus sociis soumarius victilibus bene oneratus committatur, qui ad ipsis ad opus dominorum diligenter custodiatur. Ipsi quoque in dominorum tamdiu vivant procuratione, quamdiu in incepta 16 vadant expeditione; et quicquid a rebellibus regnis 17 pugnando acquisierint, partes duas ad dominos deferant, tertiam sibi pro consolatione retineant. Quos autem non pascunt domini, ad ipsos reportent tertiam partem sui acquisiti. Singuli vero principes suos habeant officinarios speciales, marscalcum, dapiferum, pincernam et kamerarium; qui 4 quanto plus sunt laboraturi, tanto plus in stipendio, in vestitu, in equitura prae ceteris sunt honorandi; scilicet unicuique 18 istorum 10 librae cum tribus equis tribuantur; quartus marscalco addatur, quorum unum ad praecurrendum, alterum ad pugnandum, tertium ad spatiandum, quartum ad loricam portandum. Isti vero tales remanere cupientes, si apud 19 dominos impetrare 20 valeant, quot mansos possideant tot 21 libras suae monetae vel totum fructum feodi in illo anno pro stipendio persolvant. Ut autem nostrum imperium ab omnibus habeat supplementum, hoc constituimus et firmiter praecipimus, ut singuli buringi decem cum 12 funibus de canapo solidos dominis suis impendant, et insuper soumarium cum capistro concedant; quem, si domini voluerint, ipsi ad primam navalem aquam usque 22 perducant. Mansionarius 5 solidos, absarius 30 denarios, bunuarius 23 15, quorumlibet larum 24 possessores 6 suppleant. Et ut haec nostri decreti auctoritas inviolabilem et incorruptam in Dei nomine apud omnes successores nostros obtineat emunitatem 25 , cunctis principibus 26 qui aderant astipulantibus, manu propria subter eam roborare decrevimus et annuli nostri signo 27 assignari iussimus.
 
 
-[0676C] {#pl.97.0676c}
+[676C] {#pl.97.676c}
 Signum Karoli gloriosissimi 28 regis. Hernustus notarius ad vicem Lutwardi cancellarii recognovi. Data 8. Idus Iunii anno ab incarnatione Domini nostri Iesu Christi 790, regni autem eius 29 22, ante consecrationem 30 . Actum Wormatiae feliciter. Amen.
 
 ### CAROLI MAGNI ET LUDOVICI I CAPITULARE APUD THEODONIS VILLAM.
 CAROLI MAGNI ET LUDOVICI I CAPITULARE APUD THEODONIS VILLAM.
 
 
-[0675] {#pl.97.0675}
+[675] {#pl.97.675}
 Capitula haec spuria primum sub nomine Caroli Magni in Collectionibus conciliorum Crabbii, Coloniensi an. 1567, T. III, p. 269, et aliis edita, deinde a Goldasto in Constitutionibus, et a Sirmondo inter Concilia Galliae, t. II, ex Burchardo et Ivone assumpta annisque 820 et 821 assignata, tum a Baluzio cum Codice Vaticano collata annoque 822 ascripta, hic ex Codice Gothano saeculi XI iterum prodeunt. Cum igitur Caroli nomen in Codicibus praeferant, ad ejus tamen regnum nullo modo referri possunt, quod Haistulfus et Hetti anno 813, Hadabaldus et Ebo nonnisi annis 819 et 822 archiepiscopatum adepti sunt. Nec meliori successu Ludovico imperatori assignata sunt, cum Ebone post diem 5 Junii an. 822 in archiepiscopum electo, et Haistulfo secundum annales Xantenses anno 825 vel secundum alios anno 826 defuncto, conventum intra hos terminos habitum fuisse oporteat, eo tamen spatio temporis re vera nec Triburiae nec apud Theodonis villam conventus celebratus sit. Textum collata B. Baluzii editione, ex Codicibus 1 Gothano saec. XI, et 2. Vaticano, cujus lectiones Baluzius affert, eumdem fere qualem Conciliorum editores primo proposuerant, iterum evulgamus.
 
 ### EX CONCILIO APUD THEODONIS VILLAM HABITO TEMPORE KAROLI MAGNI.
 
 
-[0677] {#pl.97.0677}
+[677] {#pl.97.677}
 EX CONCILIO APUD THEODONIS VILLAM HABITO TEMPORE KAROLI MAGNI.
 
 
-[0677A] {#pl.97.0677a}
+[677A] {#pl.97.677a}
 In concilio apud Theodonis villam, ubi interfuerunt 32. episcopi, Aistulfus Mogontiensis archiepiscopus cum suis suffraganeis; Hadabaldus, Coloniensis archiepiscopus cum suis suffraganeis; Hetti, Treverensis archiepiscopus, cum suis suffraganeis; Ebbo, Remensis archiepiscopus cum suis suffraganeis, cum nuntiis reliquorum episcoporum Galliae et Germaniae, ob nimiam praesumptionem quorumdam tyrannorum in sacerdotes Domini bachantium 31 , et propter factum quod in Wasconia noviter accidit de episcopo Iohanne inhoneste et inaudite mordridato, decretum est ut communi consensu et humili devotione supplicarent 32 auribus principis, si suae pietati complaceret, ut calumnia in Christi sacerdotes peracta iuxta synodalia 33 determinaretur pleniter statuta, hoc idem episcoporum iudicio placeret, si ex toto secundum potestatem ipsorum posset definiri, id est, ut canonica feriantur sententia, hi videlicet qui timorem Domini postponentes, in ministros suos crassare praesumunt. Quod si vero pietati illius complaceret 34 , iuxta capitula regum praecedentium, ubi eorum provisio misericorditer in offensis pecuniae quantitatem interposuit, pro levigatione scilicet paenitentiae placuit, ut 35 praefatae res per pecuniam ab imperatoribus et a sibi 36 sacerdotibus ad defensionem concessam, et per poenitentiam determinentur 37 episcoporum iuditio, si pietas illius conlaudare voluerit, sic definiri eis complacuit.
 
 
-[0677B] {#pl.97.0677b}
+[677B] {#pl.97.677b}
 1. Si quis subdiaconum calumniatus fuerit, vulneraverit, vel debilitaverit, et convaluerit, quinque quadragesimas sine subditis annis poeniteat, et trecentos solidos cum sua compositione et episcopalibus bannis episcopo 38 componat. Si autem mortuus fuerit, singulas supradictas quadragesimas cum sequentibus annis poeniteat, et quadringentos solidos cum tripla sua compositione et episcopalibus bannis triplicibus 39 episcopo componat.
 
 
-[0677C] {#pl.97.0677c}
+[677C] {#pl.97.677c}
 2. Si quis diaconum calumniatus fuerit, et convaluerit, sex quadragesimas sine subditis annis poeniteat, et quadringentos solidos cum compositione sua et episcopalibus bannis episcopo 40 componat. Si autem mortuus fuerit, singulas supradictas sex quadragesimas cum sequentibus annis poeniteat, et sexcentos solidos cum tripla sua compositione et episcopalibus bannis triplicibus 41 episcopo componat.
 
 
-[0677D] {#pl.97.0677d}
+[677D] {#pl.97.677d}
 3. Si quis presbiterum calumniatus fuerit et spassaverit, septem 42 quadragesimas sine subditis annis poeniteat, et sexcentos solidos cum triplici sua compositione et episcopalibus bannis triplicibus episcopo componat. Si autem mortuus fuerit, duodecim annorum poenitentia secundum canones ei inponatur, et nongentos solidos cum triplici compositione sua et episcopalibus bannis triplicibus episcopo componat
 
 
-[0678A] {#pl.97.0678a}
+[678A] {#pl.97.678a}
 4. Si quis episcopo insidias posuerit, comprehenderit, vel in aliquo deshonestaverit, decem quadragesimas sine 43 subditis annis poeniteat, et presbyteri non 44 occisi triplicem compositionem componat. Si autem casu et non sponte occiditur, cum comprovincialium episcoporum consilio homicida poeniteat. Si quis autem sponte eum occiderit, carnem non comedat, vinum non bibat cunctis 45 diebus vitae suae, cingulum militare deponat, absque spe coniugii in perpetuo maneat.
 
 
-[0678B] {#pl.97.0678b}
+[678B] {#pl.97.678b}
 Aistulfus Mogontiensis archiepiscopus dixit: « Si principibus placuerit aliisque fidelibus suis, rogemus ut conlaudetur et subscribatur. » Et conlaudatum est et subscriptum est tam a principe quam a caeteris omnibus.
 
 ### CAPITULUM AECCLESIASTICUM
@@ -94,62 +93,62 @@ Apud Theodonis villam 46 a Karolo 47 magno et Luthowico et primis Galliae conlau
 Placuit nobis et fidelibus nostris, ut sicut ab episcopis et reliquis sacerdotibus, ac Dei servis, alio anno Triburiae 48 ammoniti fuimus et rogati, ut episcopi et eorum ministri, quos Deus suo, non humano, iudicio reservavit, iuxta sanctorum canonum sanctorumque patrum ac capitularium praecedentium regum coram positorum statuta, ut Dei sacerdotes eorumque cooperatores, quorum intercessionibus, supplicationibus sancta Dei aecclesia constare videtur, intacti permaneant, constituimus:
 
 
-[0678C] {#pl.97.0678c}
+[678C] {#pl.97.678c}
 1. Ut si quis subdiaconum calumniatus fuerit, et convaluerit, poenitentia canonica poeniteat, et trecentos solidos episcopo componat. Et si mortuus fuerit, iuxta id quod canones praecipiunt poeniteat, et quadringentos solidos episcopo componat.
 2. Si diaconum 49 calumniatus fuerit, et convaluerit, poeniteat secundum canones, et quadringentos solidos episcopo 50 componat. Si non convaluerit, iuxta praecepta synodalica poeniteat, et sexcentos solidos episcopo componat.
 
 
-[0678D] {#pl.97.0678d}
+[678D] {#pl.97.678d}
 3. Si presbyter male tractatus fuerit 51 et spassaverit, secundum eius episcopi sententiam poeniteat in cuius territorii potestate esse dinoscitur 52 . Si autem mortuus fuerit, ut synodus diiudicaverit poeniteat, et 900 53 episcopo componat.
 
 
-[0679A] {#pl.97.0679a}
+[679A] {#pl.97.679a}
 4. Et si quis episcopo insidias posuerit, comprehenderit, vel in aliquo dehonestaverit, poeniteat secundum canonum statuta, et presbyteri non 54 occisi triplicem compositionem cum iustitiis quae in superiori capitulo scripta et confirmata esse videntur, componat.
 5. Si quis per industriam episcopum occiderit, iuxta id quod apud Triburiam 55 a 20 episcopis decretum est, et quod ibi a nobis et a primatibus tocius [Galliae 56 et] Germaniae benigna conlaudatione conlaudatum et subscriptum est, poeniteat, [et pecuniam a nobis concessam ecclesiae viduatae persolvat 57 ].
 6. Et hoc de nostro adiecimus, ut si quis in his supradictis sanctorum canonum nostrique decreti sanctionibus episcopis inoboediens et contumax extiterit, primum canonica sententia feriatur, deinde in nostro regno beneficium non habeat, et alodis eius in bannum mittatur; et si annum et diem in nostro banno permanserit, ad fiscum nostrum redigatur, et captus in exilium religetur, et ibi tamdiu custodiatur et constringatur, donec coactus Deo et sanctae aecclesiae satisfaciat, quod prius gratis facere noluerat.
 
 
-[0680A] {#pl.97.0680a}
+[680A] {#pl.97.680a}
 Et si omnibus vobis ista complacuerint, dicite. Et tercio ab omnibus conclamatum est: Placet. Et imperatores et pene omnes Galliae [et 58 Germaniae] principes subscripserunt, singuli singulas facientes cruces. Et aecclesiasticus ordo Deo et principibus laudes referentes ymnum Te Deum laudamus decantaverunt. Et sic soluta est synodus.
 
 ### LUDOVICI I IMPERATORIS PACTUM CUM PASCHALI PAPA (An. 817).
 
 
-[0680B] {#pl.97.0680b}
+[680B] {#pl.97.680b}
 LUDOVICI I IMPERATORIS PACTUM CUM PASCHALI PAPA (An. 817).
 
 
-[0679] {#pl.97.0679}
+[679] {#pl.97.679}
 Charta inde a saeculo duodecimo celeberrima atque saeculis subsequentibus pro sincera habita, in authentico exemplari aut quod pro authentico habeatur haud amplius exstat. Siquidem qui nostro aevo auctoritatem ejus iterum vindicare conatus est, ill. Marinus Marinius Tabularii Vaticani praefectus, in libro Nuovo Esame dell' autenticità de' diplomi di Ludovico Pio, Ottone I, e Arrigo II, sul dominio temporale dei Romani pontefici. Roma 1822, in 8o, pagina 103 textum qualem in Codice Cencii Camerarii Colonnensi saec. XIII invenerat excudit. Cum igitur quaestio de fide diplomati habenda, ex conditione territorii pontificii tempore Ludovici imperatoris lucem certissimam accipiat, paucis de historia ejus monendum est.
 Anno 753, mense Octobri, Stephanus II papa, imperatore Constantinopolitano jubente, ad Aistulphum Langobardorum regem profectus est, exarchatum Ravennatem et reliqua loca ab eo invasa repetiturus. Quod cum frustra attentasset, Pippinum regem adiit, atque primum die 6 Januarii an. 754 Pontigone promissione de auxilio ferendo accepta, in conventu publico Carisiacensi pactum de defensione Ecclesiae Romanae atque de coronatione Pippini filiorumque ejus iniit, quo Pippinus ea quae Aistulphus Graecis abstulerat se Romanae Ecclesiae collaturum promisit. Conditio ista his verbis expressa erat 59 : A Lunis cum insula Corsica, deinde in Suriano, deinde in monte Burdone, inde in Berceto, deinde in Parma, deinde in Regio, et exinde in Mantua atque in Montesilicis, simulque universum exarchatum Ravennantium sicut antiquitus erat, atque provincias Venetiarum et Istriam, necnon cunctum ducatum Spoletinum sive Beneventanum. Bellum tamen magna cum difficultate susceptum 60 , eam tantum ad finem gestum 61 et anno 755 finitum est, ut Langobardi Pentapolim, 62 Narnias et 63 Cecanum, Tusciae atque Campaniae Romanae urbes ab ipsis invasas, et reliqua unde populus Romanus conquereretur redderent; quibus, bello reparato, anno 756 Comiaclum accessit. Unde confecta Pippini donatio, has civitates complectebatur 64 : Ravennam, Ariminum, Pensaurum, Concam, Fanum, Cesinas, Sinogallias, Aesim, Forum populi, 65 Forum Livii cum Sassubio, Montem Feltri, Acerrem, Agiomontem, Montem Lucati, Serram castellum sancti Marini, Bobium, Urbinum, Calles, Luciolis, Eugubium et Comiaclum; sed et Faventiam, ducatum Ferrariae 66 , necnon, Imolam Bononiam et Gabellum 67 simul traditas fuisse, ex subsequentibus patet; nec unquam pontificem ulterius quid apud Pippinum impetrasse reperimus. Annis duodeviginti post, Desiderio primum fuso, Spoletini, Reatini, incolae ducatus Firmani, Auximani, Anconitani et habitatores castelli Felicitatis ad Hadrianum papam se contulerunt 68 , et Carolus rex, Romae Hadriano restitutionem exarchatus a Desiderio invasi pollicitus, praeterea donationem Pippini Carisiacensem confirmavit 69 . Quibus promissis, Hadrianus anno 774 vel 775 partem exarchatus recepit 70 , reliquam vero, scilicet Imolam, Bononiam, Gabellis, Faventiam, ducatum Ferrariae, Comiaclum, Forum Livii, Forum populi, Cesenam, Bobium, Tribunatum decimum, archiepiscopo Ravennate renitente, et castellum Felicitatis a duce Clusino invasum 71 , nonnisi anno 775 vel 776 recuperare potuit 72 . At vero Hadrianus ad ulteriora progressus, inde ab anno 777 terras flagitare coepit, nec ab ipso nec a Stephano Paulove unquam possessas, sed quas pontificibus a regibus Langobardorum aliisve olim ereptas atque ex donatione Carisiacensi sibi restituendas contendebat. Primo 73 inde ab anno 777 civitates aliquot in Tuscia Langobardorum sitas, ducatus Spoletinum et Beneventanum, Corsicam et patrimonium Sabinense, tum 74 Terracinam occupatam rursusque amissam, Cajetam, Neapolim et patrimonia partium earum affectabat, obtinuitque a Carolo anno 781 Romae praesente filiis ejus Pippino et Ludovico in reges Langobardorum et Aquitaniae consecratis, concessionem patrimonii Savinensis « pro luminariorum concinnationibus atque alimoniis pauperum, » quod tamen nonnisi an. 783 a missis Caroli B. Petro traditum est. Eodem tempore vel certe anno 787 civitates in Tuscia Langobardorum, Suana, Tuscana, Bitervum, Balneum Regis et ceterae, scilicet Castellum Felicitatis, Urbs vetus, Ferentum, Orta, Marca, restitutae sunt 75 . Quibus Populonium et Rosellas necnon civitates in partibus Beneventi 76 tum Capuam 77 addi, annis 787 et 787 ( sic ) flagitabat; obtinuitque in tertio Caroli itinere Romano promissionem de tradendo Benevento, irritam tamen, quod rex, Grimoaldi ducis favore ductus, episcopia quidem monasteria curtes publicas et civitates absque incolis papae contradi, earum habitatores tamen in Grimoaldi fide persistere concessit. Is Hadriani expostulationibus Carolique favoribus finis exstitit, nam nec ultra Hadrianum aliquid obtinuisse, nec successorem ejus Leonem III anno 808 ex pacto Carisiacensi Corsicam 78 insulam efflagitantem meliori fortuna usum fuisse, reperimus. Constat igitur, Carolum ea quae, Desiderio Ticinum adhuc tenente et eventu belli ambiguo, in pacto Carisiacensi renovato pontifici promiserat, integra servare nec voluisse nec potuisse, ea fortasse ratione ductum, quod pontifices jura sua in territoria singula ad meridiem lineae descriptae posita, prout tenebantur et polliciti esse videntur, probare nequivissent 79 .
 
 
-[0681] {#pl.97.0681}
+[681] {#pl.97.681}
 Carolo igitur obeunte res ita comparata erat, ut pontifices sub imperio Francorum, 1o ex antiquo jure urbem Romam cum ducatu suo, id est Campaniam cum Maritima usque ad 80 Ceperanum et Terracinam, et Tusciam Romanorum, scilicet civitates Portum, Centumcellas, Cerem, Bledam, Marturianum, Sutriam, Nepem, Castellum, Gallisum, Ortum, Polimartium, Ameriam, Tudam, Perusiam cum insulis tribus, Narniam et Utriculum; 2o ex donatione Pippini et Caroli exarchatum Ravennantum, Pentapolim et Aemiliam, cum civitatibus supra memoratis; tum 3o ex pacto Carisiacensi et jure Carolo regi probato territorium Savinense, civitates in Tuscia Langobardorum supra memoratas (fortasse additis Populonio atque Rosellis), et jura in ducatu Beneventano sibi tradita possiderent; affectarent vero, nec tamen evincere potuissent: 4o plurima a meridie lineae a Lunis cum insula Corsica per Surianum, montem Bardonis, Bercetum, Parmam, Regiam, Mantuam, Montem Silicis porrectae, praecipue Corsicam, Populonium et Rosellas, ducatos Spoletinum et Beneventanum, Capuam, Cajetam, Neapolim cum patrimoniis ibidem sitis, partim a Francis, partim a ducibus Beneventaneis, partim a Graecis possessa. Quibus a Ludovico imperatore nihil praeter curtem regalem in Germania additum 81 est. Unde confirmationem quae sub nomine ejus circumfertur commentitiam esse, haud dubie apparet, non solum propter vitia formae, sed qua insulae Sardinia et Sicilia atque Campaniae Beneventanae pars cum civitatibus Sora, Arce, Aquino, Arpino, Teano, Capua, et patrimonia Beneventanum, Salernitanum, Neapolitanum, et Calabriae superioris et inferioris, quae nec in potestate Francorum essent, papae concedi dicantur. Chartae exemplar omnium quae exstant vetustissimum, scilicet in Codice Vaticano n. 1984, saec. XII ineunte exaratum, nacti, textum inde desumptum jam proponimus.
 In nomine domini Dei omnipotentis Patris, et Filii, et Spiritus sancti. Ego Ludovicus imperator Augustus, statuo et condo per hoc pactum confirmationis nostre, tibi beato Petro principi apostolorum, et per te vicario tuo dompno Paschali 82 summo pontifici et universali pape et successoribus eius in perpetuum, sicut a predecessoribus vestris usque nunc in vestra potestate et ditione tenuistis et disposuistis, civitatem Romanam cum ducatu suo, et suburbanis, atque viculis omnibus, et territoriis eius, montanis ac marittimis, litoribus, ac portubus seu cunctis civitatibus, castellis, opidis, ac viculis in Tuscie partibus, id est 83 Portum, Centumcellas, Chere, Bledam, Manturanum, Sutrium, Nepe, Castellum, Gallisem, Hortem, Polimartium, Ameriam, Todem, Perusiam 84 cum tribus insulis suis 85 , id est maiorem et minorem, Pulvensim 86 , Narniam, Utriculum, cum omnibus finibus ac territoriis ad suprascriptas civitates pertinentibus. Simili modo in partibus Campanie Segniam, Anagniam, Ferentinum, Alatrum, Patricum, Frisilunam, cum finibus Campanie necnon et 87 Tiburim, cum omnibus finibus ac territoriis ad easdem civitates pertinentibus, nec non et 88 exarchatum Ravennatem cum integritate, cum urbibus, civitatibus, opidis, et castellis, que pie recordationis domnus Pipinus rex ac bone memorie genitor noster Karolus imperator beato Petro apostolo et predecessoribus vestris iamdudum per donationis paginam restituerunt, hoc est civitatem Ravennam, et Emiliam 89 , Bobium, Cesenam, Forumpopuli, Forumlivii, Faventiam, Imolam, Bononiam, Ferrariam, Comiaclum, Adrianisque 90 et Gabelum cum omnibus finibus, territoriis, atque insulis terra 91 marique ad supradictas civitates pertinentibus. Simulque 92 et Pentapolim, videlicet Ariminum, Pensaurum 93 , Fanum, Senegalliam 94 , Anconam, Ausimum, Humanam, Hesim, Forumsimpronii, Montemferetri, Urbinum 95 , et territorium Valvense 96 , Callem, Luciolis, Eugubium 97 cum omnibus finibus ac terris ad easdem civitates pertinentibus. Eodem modo territorium Sabinensem 98 sicut a genitore nostro Karolo imperatore beato Petro apostolo per donacionis scriptum concessum est sub integritate, quemadmodum ab Itherio et Magenario abbatibus, missis illius, inter idem territorium Sabinense atque Reatinum diffinitum est. Item in partibus Tuscie Longobardorum Castellum Felicitatis, Urbivetum, Balneum regis, Ferenti, Castrum Bitervium 99 , Orthas, Marcam 100 , Tuscanam, Suanam, Populonium, Rosellas, et insulas, Corsicam, Sardiniam, et Siciliam sub integritate cum omnibus adiacentibus, ac territoriis, maritimis, litoribus, portubus ad suprascriptas civitates et insulas pertinentibus. Item in partibus Campanie Soram, Arces, Aquinum, Arpinum, Theanum, et Capuam, et patrimonia ad potestatem vestram et dicionem pertinentibus 101 , sicut est patrimonium Beneventanum, et Salernitanum, et patrimonium Calabrie inferioris, et superioris, et patrimonium Neapolitanum, et ubicumque in partibus regni atque imperii a Deo nobis commissi patrimonia vestra esse noscuntur. Has omnes suprascriptas provincias, urbes, et civitates, opida, atque castella 102 , viculos, ac territoria, simulque 103 patrimonia iam dicte ecclesie tue, beate Petre apostole, et per te vicario tuo spirituali patri nostro donno Pascali, summo pontifici et universali pape, eiusque successoribus usque in finem seculi eodem 104 modo confirmamus, ut in suo detineant iure, principatu, atque dicione.
 
 
-[0683B] {#pl.97.0683b}
+[683B] {#pl.97.683b}
 Simili modo per hoc nostre confirmacionis decretum firmamus donaciones, quas pie recordationis donnus Pipinus rex avus noster, et postea donnus et genitor noster. Karolus imperator beato apostolo Petro spontanea voluntate contulerunt. Nec non et censum, et pensionem, seu ceteras daciones 105 , que annuatim in palacium regis Longobardorum inferri solebant, sive de Tuscia Longobardorum, sive de ducatu Spoletino 106 , sicut in suprascriptis donacionibus continentur 107 , et inter sancte memorie Adrianum papam, et dompnum ac genitorem nostrum Karolum imperatorem convenit, quoniam 108 idem pontifex eidem de suprascriptis ducatibus, id est 109 Tuscano et Spoletino 110 , sue 111 auctoritatis preceptum confirmavit, eo scilicet 112 modo, ut annis singulis predictus census ecclesie beati Petri apostoli persolvatur salva super eosdem ducatus nostra in omnibus dicione, et illorum ad nostram partem subieccione. Ceterum sicut diximus omnia superius nominata ita ad vestram 113 partem per hoc nostre confirmacionis decretum roboramus, ut in vestro vestrorumque successorum permaneat iure, principatu, atque dicione, ut nec a nobis, nec a filiis vel successoribus nostris, per quodlibet argumentum sive machinacionem quacumque parte minuatur vestra potestas, aut vobis de suprascriptis omnibus, vel successoribus vestris inde aliquid subtrahatur, de suprascriptis videlicet provinciis, urbibus, civitatibus, oppidis, castris, viculis 114 , territoriis, atque patrimoniis, necnon et pensionibus, atque censibus; ita ut neque nos ea subtrahamus, neque quibuslibet subtrahere volentibus consenciamus, sed pocius omnia que superius leguntur, id est provincias, civitates, urbes, oppida, castella, territoria, patrimonia, atque insulas, census, et pensiones ecclesie beati Petri apostoli, et pontificibus in sacratissima illius sede in perpetuum residentibus in quantum possumus nos deffendere promictimus. Ad hoc, ut omnia ea in illius ditione ad utendum, et fruendum, atque disponendum firmiter valeat obtineri. Nullamque in eis nobis partem, aut potestatem disponendi, vel iudicandi, subtrahendive, aut minorandi vendicamus, nisi quatenus ab illo, qui eo tempore huius sancte ecclesie regimen tenuerit, rogati fuerimus. Et si quilibet homo de supradictis civitatibus ad vestram ecclesiam pertinentibus ad nos venerit, subtrahere se volens de vestra dicione et potestate, vel aliquam quamlibet iniquam machinacionem metuens aut culpam commissam fugiens, nullo modo eum 115 recipiemus, nisi ad iustam pro eo faciendam intercessionem, ita dumtaxat si culpa, quam commisit, venialis fuerit inventa, sin aliter conprehensum vestre potestati eum remictamus. Exceptis his, qui violenciam, vel oppressionem potenciorum passi ideo ad nos venerint, ut per nostram intercessionem iusticiam accipere mereantur, quorum altera condicio est, et a superioribus est valde disiuncta. Et quando divina vocacione huius sacratissime sedis pontifex de hoc mundo migraverit, nullus ex regno nostro aut Francus, aut Langobardus, aut de qualibet gente homo sub nostra potestate constitutus, licentiam habeat contra Romanos 116 aut publice, aut private veniendi vel 117 electionem faciendi, nullusque in civitatibus, vel territoriis 118 ecclesie beati Petri apostoli potestatem pertinentibus aliquod malum propter hominem 119 facere presumat. Sed liceat Romanis cum omni veneracione, et sine qualibet 120 perturbacione honorificam suo pontifici exhibere sepulturam. Et eum quem divina inspiracione 121 et beati Petri intercessione omnes Romani uno consilio atque concordia sine aliqua promissione ad pontificatus ordinem elegerint 122 sine qualibet ambiguitate vel contradictione more canonico consecrary 123 , et dum consecratus fuerit, legati ad nos vel ad successores nostros reges Francorum dirigantur, qui inter nos et illum amicitiam, et caritatem, et pacem socient, sicut temporibus pie recordacionis donni Karoli attavi nostri, seu donni Pipini avi nostri, vel eciam Karoli imperatoris genitoris nostri consuetudo erat faciendi.
 
 
-[0685A] {#pl.97.0685a}
+[685A] {#pl.97.685a}
 Hoc autem ut ab omnibus fidelibus sanctae Dei ecclesie et nostri firmum esse credatur, firmiusque per futuras generaciones et secula ventura custodiatur, proprie manus signaculo, et venerabilium episcoporum, atque abbatum, vel eciam optimatum nostrorum sub iureiurando, promissionibus, et subscriptionibus pactum istud nostre confirmacionis roboravimus et per legatum sancte Romane ecclesie Theodorum nomenculatorem domino Paschali 124 papae direximus.
 
 
-[0686A] {#pl.97.0686a}
+[686A] {#pl.97.686a}
 Ego Ludovicus misericordia Dei imperator subscripsi. Et subscripserunt tres filii eius, et episcopi 10, et abbates 8, et comites 15, et bibliothecarius unus, et mansionarius unus 125 .
 
 ### EUGENII II CONCILIUM ROMANUM (An. 826, Nov.).
 EUGENII II CONCILIUM ROMANUM (An. 826, Nov.).
 
 
-[0685] {#pl.97.0685}
+[685] {#pl.97.685}
 Canones ejus 36, 37, 19, 38 et 33, inter Lotharii imperatoris leges receptos esse jam adnotavimus; cum igitur textus concilii, cujus nonnisi pars hucusque in collectionibus exstabat, integer in Codice bibl. ducalis Guelferbytanae Blankenburgico sese obtulisset, eum exscribendum et hoc potissimum loco sistendum dum duximus. Capitula ita inscripta: Haec kapitula domni Hlotharii imperatoris sunt CIIII. quae non legitur in aere, fol. Codicis 113-115, textus fol. 120-12. legitur.
 1. Ut episcopus bono approbatus opere ordinetur. In hoc capitulo monet ut apostolica in ordinandis servetur auctoritas, deinde subiungit verba pastoralis libri.
 
 
-[0685B] {#pl.97.0685b}
+[685B] {#pl.97.685b}
 2. Ut nullus episcopus aliusque sacerdos muneribus ordinetur. In hoc capitulo monet, ut simoniaca heresis caveatur, quia tam dans quam accipiens proprio privari debet officio.
 3. Qualiter episcopum docere et consistere oportet. In hoc capitulo hortatur, ut verbis et factis praelati iter bene vivendi subditis demonstrent.
 4. De indoctis sacerdotibus. Hic fit admonitio, ut indocti ministri ab officio suspendantur, quo usque ipsis edoctis licentia ministrandi detur. Sin autem doceri non potuerint, in episcopi arbitrio erit qualiter tractandi sint.
@@ -157,20 +156,20 @@ Canones ejus 36, 37, 19, 38 et 33, inter Lotharii imperatoris leges receptos ess
 6. Ut episcopi extra propriam parroechiam non morentur. Hic facit mentionem Sardicensis concilii, in quo praecipitur, ut ultra trium ebdomadarum spatium episcopi extra suum episcopatum non maneant, nisi forte licentia metropolitani.
 
 
-[0685C] {#pl.97.0685c}
+[685C] {#pl.97.685c}
 7. Ubi clerici consistere debeant. In hoc capitulo precipitur, ut iuxta ecclesiam claustra constituatur, ubi sit refectorium et dormitorium et reliquae officinae clericorum usibus aptae.
 8. De sacerdotibus in subiectis plebibus constituendis. In hoc capitulo optatur, ut presbyteri plebium cum consensu fidelium reverentius ordinetur.
 9. Ut clerici non plusquam sufficiat ordinentur. Monet enim, ut in congregandis clericis modus teneatur, videlicet ne plus admittantur quam facultas rerum eis canonice adtributa sufficere possit.
 10. De sacerdotibus qui in ecclesiis vel in monasteriis non habitant. Hic praecipit, ut presbyteri in secularibus domibus non habitent, sed in ecclesia aut in monasteriis ubi feminarum non est habitatio.
 
 
-[0685D] {#pl.97.0685d}
+[685D] {#pl.97.685d}
 11. Ut sacerdos non aliquo ludo delectetur, quatinus beatus existere possit die ac nocte in lege Domini meditando.
 12. Ut sacerdotes foenoris aliquid aut rustica ministeria non exerceant. Hic monet a venatione et rusticis operibus sacerdotes abstinere, monetque ut absque ornatu sacerdotali de domibus suis non exeant.
 13. Si sacerdotes testimonium dicant. Hic praecipitur, ut sacerdotes non cogantur fieri testes, sed si oportunitas exigerit, a proprio episcopo interrogentur, ne veritas occultetur.
 
 
-[0686B] {#pl.97.0686b}
+[686B] {#pl.97.686b}
 14. Ubi sacerdotem post condemnationem esse oportet. Hic praecipitur ut sacerdos depositus in tali loco ab episcopo collocetur, in quo peccata sua deflendo iterum non peccet.
 15. De suspectis sacerdotibus. Hic itaque monet, ut sacerdos bis sive tertio de qualibet femina famam habens ab episcopo correctus, si loqui cum ea comprobatus fuerit, canonice iudicetur.
 16. Ut episcopis de subiectis plebibus aliisque piis locis non liceat res auferre. In hoc capitulo precipitur, ut nec de plebibus nec de aliis piis locis aliquo modo res proprie auferantur.
@@ -178,45 +177,45 @@ Canones ejus 36, 37, 19, 38 et 33, inter Lotharii imperatoris leges receptos ess
 18. Qua auctoritate dimissoriae fiant aut credantur. Hic praecipitur, ut nonnisi postulatus episcopus clerico licentiam ad alteram ecclesiam transeundi concedat.
 
 
-[0686C] {#pl.97.0686c}
+[686C] {#pl.97.686c}
 19 Ut episcopi universique sacerdotes habeant advocatos, pro reverentia videlicet sacerdotali, excepto publico reatu.
 20. De his qui advocatum invenire nequeunt. De his precipit, ut coram plebe ab episcopo discutiantur, et si male fame fuerint, canonice iudicentur.
 21. De monasterio vel oratorio quod a proprio domino soli aedificatum est. In hoc capitulo precipitur, ut nec oratorium vel monasterium a proprio domino aedificatum violenter auferatur, sed liceat ei per consensum episcopi bonae famae habere presbyterum.
 22. De invasione quasi pro parte ecclesie facta. Si quispiam invasor comprobatus, dicat pro parte ecclesiae se egisse, de privata sibi re pertinente, ab ipso suoque herede solvatur invasio; sacerdos denique in tali culpa pauper inventus, a proprio canonice iudicetur episcopo, ut non ecclesia sibi commissa damnum sustineat.
 
 
-[0686D] {#pl.97.0686d}
+[686D] {#pl.97.686d}
 23. De senedochiis et 126 ptochiotrofiis nosocomiis 127 et orfanotrofiis et gerontocomiis brefotrofiis 128 et monasteriis tam monachorum quam sanctimonialium definitum est, ut haec omnia pia loca per sollicitudinem episcopi intentio construentium conservetur.
 24. De piis locis qui sine presbyteris existunt. Definitum est 129 ut si ad ius ecclesiae pertinent, ab episcopo ordinentur; si vero ad seculares homines respiciunt, ab episcopo ipsi admoneantur, ut infra trium ebdomadarum spatium ordinentur.
 
 
-[0687A] {#pl.97.0687a}
+[687A] {#pl.97.687a}
 25. De destructis ecclesiis. Hic constitutum est, ut ecclesia destructa de propria facultate restauretur, aut si minor est facultas, populi auxilio reparetur.
 26. Si episcopus a subiectis sacerdotibus et clericis dationes exigat. De hoc capitulo definitum est, ut nullus episcoporum a presbyteris vel clericis amplius exigat quam statutum est.
 27. Quales abbates sint constituendum. In hoc capitulo precipitur, ut edocti sint et presbiterii 130 honore fulti.
 28. Docet qualiter monachi vel abbates conversari debeant. Quamquam plura genero monachorum observanda, et alia omnimodo sint refutanda, tamen de his qui in solo habitu existunt, diligenti cura debet unusquisque episcoporum in sua diocesi decertare, ut qui religiositate conantur illudere, boni pastoris studio quoartentur, ut aut proprium quod fuerit revertantur monasterium, aut perspectum congruum in alium mittantur. Ut qui semel se Deo voverunt et habitum monachorum ostenderunt, vel comas totonderunt, regularem 131 teneant vitam, ut in uno scilicet ut convenit dormitorio vel refectorio dormientes atque existentes, et ad similitudinem apostolorum omnia peragentes, quia nequisquam quod habebat aliquid suum esse dicebat, sed erant illis omnia communia.
 
 
-[0687B] {#pl.97.0687b}
+[687B] {#pl.97.687b}
 29. De feminis quae habitum religionis susceperunt. Definitum est, ut femine quae habitum religionis sub obtentu religiositatis susceperunt, in ipso permanere 132 cogantur, et in monasteriis ad exemplum virorum vivere compellantur.
 30. De negotiis et laborationibus die dominica non faciendis. Definitum est, ut qui contra hanc sanctionem fecerit, per poenitentiam purgari debeat.
 31. De criminalibus causis et furtis ceterisque similibus die dominico inventis. In hoc capitulo definitur, ut qui in aliis diebus haec scelera patrasse invenitur, licentia sit eos capiendi ac iudicandi. Deindeque praecipitur, ut die dominica nemo puniatur.
 
 
-[0687C] {#pl.97.0687c}
+[687C] {#pl.97.687c}
 32. De his qui sine ostenso crimine inviti in monasteriis detinentur. Definitum est, ut sicut ille qui sponte monasterium ingreditur, non habeat licentiam exeundi, ita ille qui invitus intro mittitur, nisi voluerit non detineatur.
 33. Ut laici ad missas in presbiterio non consistant. Hic hortatur, ut sicut loca clericorum et laicorum, ita virorum ac feminarum sint discreta.
 34. De scolis reparandis pro studio litterarum. Hic fit admonitio, ut in episcopiis atque plebibus magistri liberalium artium super scolas constituantur. Quod si magistri liberalium artium defuerint, tamen divinarum scripturarum omnimodo perquirantur.
 35. De conviviis festis diebus non faciendis. In hoc capitulo saltationes et turpia verba et ritus gentilium interdicuntur. De his vero admoniti qui emendare noluerint, communione privandos decernit.
 
 
-[0687D] {#pl.97.0687d}
+[687D] {#pl.97.687d}
 36. De his qui adhibitam sibi uxorem reliquerunt, et aliam sociarunt. Hic ad memoriam revocantur dominica sententia, ut nulli liceat uxorem suam dimittere, excepta causa fornicationis. Quod si reliquerit et aliam duxerit, ad priorem redire postea monetur. Quod si utrisque pro religione separatio placuerit, monet ut sine episcopi consilio non fiat.
 37. Ut non liceat uno tempore duas habere uxores, uxoremve et concubinam. De illo vero qui cum uxore concubinam habet, praecipit, ut si admonitus eam a se abicere noluerit, communione privetur.
 38. De incestis coniunctionibus. Hic precipitur, ut nullus propinquam nec quam propinquus habuit uxorem ducat.
 
 
-[0688A] {#pl.97.0688a}
+[688A] {#pl.97.688a}
 39. De forensibus presbyteris qui per vitiosos episcopos ordinantur. Hic praecipit, ut absque ullius licentia nullus deinceps presbyter ordinetur.
 40. Ut presbyteri qui in diversis baptisteriis vel quibuscumque sacris oratoribus inexcusabiliter ad concilium diocesis episcopi occurrant.
 41. Ut laicus qui alterius presbyterum ecclesiae cuiuscumque sua potestate instituerit non praebente consensu episcopo cuius parroechia videtur existere, ad fidelium communione separetur; presbyter vero, si ab episcopo suo vocatus redire noluerit, proprium gradum amittat.
@@ -226,158 +225,158 @@ INCIPIT CAPITULA ADMONITIONIS EUGENII PAPAE CONSILIO ET SUBSCRIPTIONE EPISCOPORU
 Fratres et coepiscopi sacerdotes et cuncti cleri. Quoniam religiosus sancto Spiritu congregante conventus hortatur, ut quaecumque pro disciplina ecclesiastica sunt, cura diligentiore tractemus, si placet fratres ea quae ad hortationum tenorem pertinent iuxta divine legis praecepta et Nicenorum canonum constituta ita iuvante Domino in omne aevum mansura solidemus, ut nulli fas sit sine status sui periculo vel divinas constitutiones vel apostolicae sedis decreta temerare, quia nos qui potissimi sacerdotes administramus officia talium transgressionum culpa respiciet, si in causis Dei desides fuerimus inventi. Quia meminimus qualiter comminetur Dominus negligentiae sacerdotum. Siquidem reatum maiorem delinquit, qui potiore honore perfruitur, et graviora facit vitia peccatorum sublimitas dignitatum. Cavendum ergo inprimis est, ne a sacros gradus quod gestis prioribus ante perscriptum est, ut quicquid contra legem aut sanctorum canonum instituta aut decreta patrum inventum fuerit, de singulis capitulis, seu de his qui inscii sunt litterarum et doctrinarum, in honorem inventi nec non qui contra statuta inventi fuerint, quae vestrae existunt sanctitati dicenda, vel aliqua parte membrorum perpessi, et qui ex poenitentibus ad sacros ordines adepti. Quisquis talium consecrator extiterit provideat. Nos enim in nullo volumus severitatem exercere, sed qui in causis Dei contumacia vel delicto deliquerit, aut ipse quod perperam fecit abolere noluerit, in se quicquid in alio non resecari inveniet. Quod ut deinceps possit tenacius custodire, si placet omnes causas et subscriptiones proprias commodate ut synodali iudicio auditus claudatur inlicitis.
 
 
-[0688C] {#pl.97.0688c}
+[688C] {#pl.97.688c}
 Responsio episcoporum. 1. Vere cognoscimus gratia sancti Spiritus cor apostolatus vestri succensum, ut tantae miseriae squalores fidelium mentibus detergantur; et quasi vulnus corpori infixum addito talium miseriae obserato salutari antidoto curetur, sicut bene provisum est interdictione quae contraria sunt, ne duo quispiam cuiuscumque regentes sacrique baptismatis unda lotus attemptet, ut non tanti piaculi sicut audita sunt mole oppressi precipitii incidant ut ne voragine mereantur iniquitatis vitari debeant, atque radicitus evellantur.
 
 
-[0688D] {#pl.97.0688d}
+[688D] {#pl.97.688d}
 Secunda admonitio pontificis. 2. Necessaria rerum dispositione constringimur, in apostolicae sedis moderamine convenimus, si canonum paternorum decreta librare, et retro presulum decessorumque nostrorum precepta metiri, ut quae presentium necessitas temporum restaurandis ecclesiis relaxanda deposcit, et adhibita consideratione diligenti, quantum possumus fieri temperemus, quod nec in totum formam veterum videamur excedere regularum, et reparandis militiae clericalis officiis, quae per diversas provincias neglecta videantur recuperentur in melius, ut quae per loca destitutae eclesiae competentis ex auxilii salutare subsidium restaurandae non neglegamus, animarum nostrarum salutem, ne nobis ad magnum eveniat reatum, si tanto coortante periculo in quantum valuerimus si neglegimus subveniri.
 
 
-[0689A] {#pl.97.0689a}
+[689A] {#pl.97.689a}
 Secunda responsio episcoporum. 3. Etiam si nulla staret necessitas ecclesiasticae disciplinae expetenda, revera nobis fuerat illud privilegium sedis vestrae, quod susceptis regni clavibus post resurrectionem salvatoris per totum orbem beatissimi Petri singularis praedicatio universorum in luminationem prospexit; cuius vicarii principatus sicut eminet, ita metuendus est ab omnibus et amandus. Proinde nos Deum in vobis primitus adorantes, cui sine querela servitus ad fidem recurrisemus apostolico ore laudatam, id est responsa querentes, unde nihil errore nihil praesumptione sed pontificali totum deliberatione praecipitur, ut quod observare velitis, apostolicis affatibus instruamur. Quatenus et fraternitate collecta prolatis in medium venerandi synodi constitutis, adversus ea quae contraria sunt legi vestra auctoritate subnixi quid oporteat in hominibus ordinationem fieri intellegere Deo iuvante possimus. Erit profecto vester triumphus, si apostolatus vestri temporibus quod sancti Petri cathedra obtinere catholica audeat ecclesia, si novella zizaniorum semina fuerint omnino stirpata, orante pro nobis sancto apostolatu vestro, iugi aevo divina conservet aeternitas.
 
 
-[0689B] {#pl.97.0689b}
+[689B] {#pl.97.689b}
 Exaudi Christe Eugenio papae vita.
 4. Oramus sanctitatem vestram, ut aures vestras intima cordis affectione per singula attentius accommodare procuretis, ut noster labor in omnibus nostrarum animarum proficiat ad salutem; et si vobis placet ut audiatis, legantur coram omnibus. Universi respondentes dixerunt: legantur.
 Theodorus diaconus legit.
 In nomine Patris et Filii et Spiritus sancti quod est trinitas individua, primis omnium de ecclesiis Dei quae per singula loca in parroechiis vicos vel civitates in ruinis neglecto reiacent, in quibus nec officia aut luminaria fiunt, nec etiam ibidem pro aliquo servitio inveniuntur, et dotes quae ex tempore consecrationis ibidem datae fuerunt, ablatae sunt, nec recordantur quas prius possidebant; praevidete itaque fratres, qualiter domus Dei, ut honorem habeant a fidelibus christianis, restauratae existant, et primitiae et redditus quos Deus fidelibus iussit ibidem offerre, non minuantur. Ut sacerdotes ministrique Dei secundum Deum ibidem servientes et conversantes suum possint observare propositum. Quia scriptum est, sacerdotes non aliis vacent nisi sola oratione lectione et praedicatione. Nam quis securus iudicem nuntiet si praeco tacet? et ut per prophetam Dominus comminans ait: Si non annuntiaveris iniquo iniquitatem suam, sanguinem eius de manu tua requiram. Quia si sacerdotes inopes aut inprudentes existunt, qualiter possunt aliis subvenire? Quia qui sibi nequam est, cui alii bonus erit? Quam ob rem si Dei domus in paupertate aut destructione inveniantur, quomodo populus Dei docere possit? Pensate fratres qualem rationem ante tribunal Christi reddituri erimus, videat plebs christiana si domus Dei haec patiuntur, quid de se 133 suaque domo suisque posteris aestimetur? Quoniam de omnibus actionibus et neglegentiis sumus in tremendo examine rationem Deo reddituri.
 
 
-[0689D] {#pl.97.0689d}
+[689D] {#pl.97.689d}
 5. Itaque sacerdotes et ministri Christi qui inter gradus clericorum ordinati existunt, debito officio secundum Deum et doctrinam patrum in omnibus conserventur, eruditi existentes in divinis libris, valeantque se conspicere et alios emendando docere. Ut quibus commissa sunt divina tractare misteria, prudenter atque decenter 134 cum Dei timore sua valeant ministeria adimplere, ut Deo cui assistunt profecto placere possint.
 
 
-[0690A] {#pl.97.0690a}
+[690A] {#pl.97.690a}
 6. Cavendum quippe est, ut non ineruditi ad ministerium Christi vel inlitterati ut decet accedant, ne, quod absit, eveniat sicut Dominus ait: Si caecus caeco ducatum prestitit, ambo in foveam cadunt. Quia non eos convenit secularia cura peragere, vel etiam per domos alienas inconvenienter conversare, sed potius in aecclesiis habitantes, debita studeant officia exercere.
 7. Igitur monachi et sanctimoniales feminae quaeque se sponte Deo voventes tradiderunt, et ante humanos oculos in habitu religiositatis ostendere decreverunt, in ea vita ac religione et opere studeant permanere, quia cum se in oculis nominum ostendunt, maxime in conspectu Dei profiteri considerantur aeterni. Idcirco pensare studeant, ne falso nomine et habitu existentes, hypocrite 135 inveniantur. Impium enim est homini Deo mentiri. Itaque unusquisque observare studeat, et verba sapientissimi optimique praedicatoris attendat, cum ait: Unusquisque in qua vocatione vocatus est, in ea permaneat. Nam qui votum mutaverit, de reatu suae conscientiae promissionisque constringitur, et reus in Dei apparebit iudicio, si se emendare omnino noluerit. Providendum denique est et omnimodis curandum atque studiosius vigilandum, cui cura regiminis commissa est, ut haec omnia oportuna cum Dei timore ordinentur, ne per neglectum pretermissa sint, et periculum adcrescat, quam per neglegentiam et peccata adstant et pericula adcrescunt. Si vero sanctitati vestrae placet, abbates vel abbatissae per monasteria quae ordinanda sunt non per munera ordinentur, sed studiosius inquirantur, qui sciant Dei habere timorem et hominis reverentiam, bonisque operibus perfulgentes, ut optime eruditi in his que sibi pertinent maneant; et subiectos sibi recto moderamine secundum Deum et sanctam regulam pleniter et purae queant cunctos edocere, ut de susceptis animabus in Dei iudicio 136 non reprobi sed potius immaculati appareant, quatenus illam desiderabilem vocem possint audire: Euge serve bone et fidelis, quia in pauca fuisti fidelis, supra multa te constituam, intra in gaudium domini tui.
 
 
-[0690C] {#pl.97.0690c}
+[690C] {#pl.97.690c}
 8. Considerandum vero nobis est et a populo nimis cavendum, ut nullus ex 137 propria cognatione aut velatam diaconam vel raptam uxorem accipiat, ne talibus rebus animam perdat, et principum institutis damnatus fiat. Haec autem fratres commissis ovibus a nobis sedule ammonenda sunt, ne forte populus christianus tali praesumptione temerator existat, et tam nos quam ipse peccatum incurrat.
 9. De quibusdam regionibus ad nos refertur, quod die sancto dominico sicut in aliis diversa opera exercentur, quae in illo fieri non conveniunt. Quapropter admonenda nobis necessaria res existit, et grandi comminatione populum cohercere, ne hoc die divinam vocem obaudiens servile opus audeat exercere; quia sex diebus fecit Deus coelum et terram et omnia quae sunt in eis; dieque septimo requievit, quem benedixit et sanctificavit et Moysi verba legis praecipiens ait: Mementote diei sabbati, ut sanctifices; requiescas tu et quae tua sunt; et ut psalmista admonet dicens: Vacate et videte quoniam ego sum dominus. Et si populus Hebreorum cum tanta devotione hodie celebrat quod ei in figura novi testamenti commissum est, quanto magis populus christianus diem sanctam resurrectionis domini nostri Iesu Christi et nostrae redemptionis cum magno honore atque timore debet observare, et non in aliis vacare nisi oratione, et ad ecclesiam Dei concurrens praeceptaque divina cum reverentia audire, totoque corde percipere, credere et operari, et corpus Christi quod consecratur digne studeant assumere.
 
 
-[0690D] {#pl.97.0690d}
+[690D] {#pl.97.690d}
 10. Itaque fratres mei omnes admonendi et docendi a vestra sanctitate sunt, ut fidem quam in baptismate promiserunt tenentes, timorem Dei tam viri quam femine prae oculis habeant, et orationem dominicam ac symbolum parare et memoriter retinere non neglegant, ut quod corde credit, ore proferat, ut cognoscat se qua conditione seu religione adepti sanctum baptisma sunt professi ut Christi mandata in omnibus conservare studeant, et divino mandato Deum et proximum diligant, ut scriptum est: Diliges Dominum Deum tuum ex toto corde tuo, et ex tota virtute tua, et proximum tuum sicut te ipsum, quoniam dilectio proximi malum non operatur. Unde et Dominus: Qui diligit me sermonem meum servabit, et ego diligam eum et ostendam ei me ipsum. Et iterum: Qui non diligit me, sermones meos non servat, habet qui iudicet eum. Hinc Iacobus ait: Si quis totam legem observaverit, offendat autem in uno, factus est omnium reus. Quid enim est hoc unum nisi vera et perfecta caritas, quam unicuique non subdole convenit observare.
 
 
-[0691B] {#pl.97.0691b}
+[691B] {#pl.97.691b}
 11. Et hoc fratres admonere oportet, ut condecet, ita castum possit observare coniugium, quia scriptum est: A Deo preparabitur mulier viro, et quam Deo coniunxit homo non separet. Videat quicumque est ille et intellegat qui Dei precepta contemnit, qualiter erit iudicandus nisi emendare studuerit, qui contra divina praecepta propriam dissociaverit carnem merito fit condemnandus. Itaque et qui se iunxerit meretrici, corpus Christi et templum Dei maculare attendit. Videte fratres, videte, et diligenti cura attendite, ne quis faciat membra meretricis, sicut scriptum est: Qui adheret meretrici, unum corpus efficitur. Melius namque est ut si qui sine uxore est, si potest sic maneat, si autem non se continet, nubat. Ne, quod absit, diabolica instigatione a Deo separatus videatur; et pereat ut scriptum est: Qui elongat se a Deo peribit. Cavendum est ne pro tali culpa parvaque et caduca istam vitam perdat, quispiam carnis subsequens voluntatem aeternam et angelorum societatem. Haec fratres dilectissimi diligentius pro Dei amore nostraque apostolica interveniente admonitione, quae hodie vobis relecta sunt attendentes observare atque admonere procurate, ut sermo Dei a vobis in omnibus indifferenter percurrat, ne inimicus, qui ut leo rugiens quaerit quem devoret, locum vastationis inveniat, ut tam relecta quam etiam (quae) adhuc pio moderamine et vestro synodali concilio confirmanda existunt, omnibus proficiant ad salutem. Quia qui aures clausas admoniti habere noscutur, sine dubio desperati existunt. Itaque omnibus praedicando curiosius subvenite, ne aliqua desperatione, quod Deus non permittit, promissis premiis alieni existant. Sed omnia observantes, aeterni regni participes divinis dapibus mereantur inveniri. Haec enim quamvis pauca dictis sufficiat, crastino vero Deo largiente pro affectu universae plebis Christi et alia sunt dicenda.
 
 
-[0691C] {#pl.97.0691c}
+[691C] {#pl.97.691c}
 In nomine Domini et salvatoris nostri Iesu Christi imperantibus dominis nostris piissimis augustis Hludowico a Deo coronato magno imperatore anno XIII; sed et Lothario novo imperatore eius filio anno X, indic. IIII mense Novembrio die XII. Eugenius sanctissimus atque beatissimus et universalis papa cum universis coepiscopis, videlicet Petronaci archiepiscopo civitatis Ravennatae 138 , Leopardo episcopo Forosinfronate, Passivo episcopo Herane, Runualdo episcopo Agnaniae, Lamperto episcopo Aretinae, Iohanne episcopo Silvae candidae, Stephano episcopo Portuense, Benedicto episcopo Aloanense, Cesario episcopo Hostiense, Georgio episcopo Vellatriense, Constantino episcopo Petreniense, Romano episcopo Cerense, Grasulfo episcopo Fesulense Paulino episcopo Sunogauliense, Peredeo episcopo Renense, Ausperto episcopo Popoliense, Valerino episcopo Sutriense, Stefano episcopo Ariminense, Germano episcopo Ausimano, Pasivo episcopo Galiense, Stefano episcopo Ortenense, Andrea episcopo Clusense, Stabili episcopo Castello felicitatis, Waliperto episcopo Urbivetense, Vestiano episcopo Suanense, Alifredo episcopo Balneo regense, Paulino episcopo Triviense, Petro episcopo Centumcelense, Agatho episcopo Montefeletrano, Item Agatho episcopo Polimartiense, Magno episcopo Asiense, Liutardo episcopo Nucesense, Petro episcopo Lucano 139 , Bertoaldo episcopo Lunense, Agiprando episcopo Florentino, Lomprando episcopo Pisturiae, Theoderico episcopo Perusinae, Donato episcopo Galense, Codemundo episcopo Tuscanense, Ragiperto episcopo Suelense, Tigrino episcopo Anconitano, Agiperto episcopo Fanestre, Iohanne episcopo Pissane, Benenato episcopo Eugubiense, Lupo episcopo Furcunense, Petro episcopo Voluterrense, Sebastiano episcopo Ticinense, Dominico episcopo Pensaurense, Iohanne episcopo Hesinate, Leonino episcopo Tribustabernae, Gratioso episcopo Nepessine, Iohanne episcopo Tuterninae, Eleutherio episcopo Privinatae, Benedicto episcopo Amerinae, Theodosio episcopo Mantutriense, Adriano episcopo Salatritano, Samuhele episcopo Savinense, Adriano episcopo Signinae, Cosma episcopo Humanatae, Maurino episcopo Urbinatae, Walano episcopo Teatinae, atque cunctis venerandis presbyteris, scilicet Iohanne archipresbytero, Dominico presbytero, Georgio presbytero, Iohanne presbytero, Simeon presbytero, Sergio presbytero, Gregorio presbytero, Benedicto presbytero, Urso presbytero, Crisentio presbytero, Simeon presbytero, Lubiano presbytero, Anastasio presbytero, Benedicto presbytero, Maurino presbytero, Urso presbytero, coram sacratissimo corpore beatissimi Petri principis apostolorum residentibus; astantibus quoque diaconibus quorum sunt nomina: Valentinus archidiaconus, Theodorus diaconus, Leo diaconus, Faustinus diaconus, item Leo diaconus, Leontius diaconus, diversoque clero, legente Theodoro diacono, pontifex dixit: Cum simus dominicae plebis superna miseratione rectores, studiosius nos convenit Dei praesidio pro eorum sepe cogitare salutem, ne de creditis frustrati, quod absit, animabus, insidiis antiqui hostis ante omnium pastorem nisi succedat praeveniendo de offensis correctio districtam cogamur solvere rationem. Dumque perpendo vel animo reduco, quanta circumspectione nos oportet invigilando contra sui cuiusque sceleris nequitiam obviare, et si quando insilierit ad perturbandas fidelium mentes, adiutorio superne ictu peius resistere ei 140 , valde concutior, atque nimis tabesco, ne serpentina calliditate, quod absit, leviores quosque decipiat. Deo vero favente sollicitudinem animae, pio ore, mente, divino iuvamine freti pro salute hominum omnium ostendere debemus, ut in confusum vultum non fraudet, de cuiusquam perculsi asistere aeterni iudicis mereamur, sed potius, vocem audire inquientem: Euge serve bone et fidelis, quia in pauca fuisti fidelis, super multa te constituam, intra in gaudium Domini tui. Hinc namque est quod ingemescens dico, quia populi christiani per provincias et loca commorantes audio temere contra catholicae fidei documenta et patrum statuta agere, quod oportunum est spiritali amputari mucrone, ne seges boni agricolae zizaniorum mixta horrentibus fructibus sordescat.
 
 ### ITEM CAPITULA PREDICTI PONTIFICIS DE MINISTRIS ET ORDINIBUS ECCLESIASTICIS.
 
 
-[0692D] {#pl.97.0692d}
+[692D] {#pl.97.692d}
 ITEM CAPITULA PREDICTI PONTIFICIS DE MINISTRIS ET ORDINIBUS ECCLESIASTICIS.
 1. Ut episcopus approbatus opere ordinetur. Beatissimi Pauli discretionem atque admonitionem episcopum consecrari omnino oportet, desiderabilem boni operis, inreprehensibilem, et reliquis omnibus apparitionibus quae secuntur, ut doctrinam Dei nostri ornet in omnibus, ne ut in pastorali libro continetur, contradicendus inveniatur. Ab imperitis enim, inquit pastorale, magisterium qua temeritate suscipitur, quando ars est artium regimen animarum? et iterum: Ille igitur, ille modis omnibus ad exemplum vendidi pertrahi, qui cunctis carnis passionibus moriensiam spiritaliter vivit, qui prospera mundi postposuit, qui nulla adversa pertimescit, qui sola interna desiderat, cuius intentioni bene congruens nec omnino per inbecillitatem corpus, nec valde per contumeliam repugnet. Qui ad aliena cupiendo non ducitur, sed propria largitur, qui per pietatis viscera citius ad ignoscendum flectitur, sed numquam plus quam deceat 141 ignoscens ab arce rectitudinis inclinatur. Qui nulla inlicita perpetrat, sed perpetrata ab aliis ut propria deplorat. Qui ex affectu cordis alienae infirmitati compatitur, sicque in bonis proximi sicut in suis provectibus laetatur; qui ita se imitabilem ceteris in cunctis quae agit insinuat, ne inter eos habeat quod saltim de transactis erubescat. Qui sic studet vivere, et proximorum quoque arentia doctrinae fluentis valeat inrigare, qui orationis usu experimento iam didicit, quod obtinere a domino quae poposcerit possit, cui effectus vocem iam quasi specialiter dicitur. Adhuc loquente te dicam: ecce adsum. Ideoque talium rerum tales esse oportet, non indocti ne aliqua oportunitate turpes inveniantur, sicut in eodem libro habetur. Quia cum spiritale aliquid a subditis pastor inquiritur, ignominiosum valde est, si tunc incipiat querere vel discere, cum questionem debet enodare.
 
 
-[0693B] {#pl.97.0693b}
+[693B] {#pl.97.693b}
 2. Ut nullus episcopus aliusque sacerdos muneribus ordinetur. Cavere itaque oportet unumquemque sacerdotem, ne premiis videatur consecrari, ut non exemplo Simonis magi in condemnationem et laqueum incidat diaboli; quia tam factus quam etiam faciens honore adepti debent esse condemnandi, sicut in Calcidonense aliorumque patrum habetur concilio, quia qui muneribus ordinatur, non animae decertare cupit remedium, sed vanae gloriae venerare lucrum.
 
 
-[0693C] {#pl.97.0693c}
+[693C] {#pl.97.693c}
 3. Qualiter episcopum docere et consistere oportet. Episcopum vero bono opere consistere oportet, ut non solum factis congruentibus luceat, sed optimus speculator existat, qualiter populus verbum predicationis ostenso opere sine dubio observando attendat, beatissimo Gregorio papa docente. Pro qualitate igitur audientium formari debet sermo doctorum, ut et sua singulis congruat, et tamen a communis aedificationis arte numquam recedat.
 4. De indoctis sacerdotibus. Quamquam ad monita doctorum et statuta patrum sacerdotes indoctos prohibet consecrari, oportuni temporis moderatione, si episcopus inveniatur indoctus, a metropolitano proprio, et deinceps sacerdotes, id est presbyteri, diaconi, vel etiam subdiaconi, a suo proprio episcopo ut doceri possint admoneantur, et interim subiecti sacerdotes et tales clerici ad tempus celebrationem divinis misteriis et officiis suspendantur, ut docti valeant ad debitum ministerium advenire. Si autem potuerint edoceri, in potestate episcopi sit.
 
 
-[0693D] {#pl.97.0693d}
+[693D] {#pl.97.693d}
 5. Ut neglegendi episcopi canonicam regulam observentur. Episcopum enim consecrari non convenit, nisi a clericis et populo fuerit postulatus. Unde Celestinus 142 papa dicit: Nullus invictus ordinetur episcopus. Plebis enim, clericorum et ordinis, consensus et desiderium constat esse requirendum. Et Leo sanctissimus papa ait: Nulla enim ratio sinit ut inter episcopos habeantur, qui nec a clericis sunt electi, nec a plebibus expetiti. Quod si in eadem ecclesia dignus non inveniatur, tunc alter de altera eligatur ecclesia. Tamquam vis necessitas eveniat invidiose nullo modo consecretur invitus.
 
 
-[0694A] {#pl.97.0694a}
+[694A] {#pl.97.694a}
 6. Ut episcopi extra propriam parroechiam non morentur. Episcopi enim ad culturam propriis ecclesiis sepius debent adesse, quia absentia episcopi plerumque fit calamitas plebis. Ideoque Sardicense admonente concilio, ultra trium ebdomatarum spatium propriis ecclesiis non morentur, nisi forte per iussionem metropolitani vel principis, si ex necessitate contingat; quoniam longius nisi per auctoritatem canonicam proficisci neque subiecti sacerdotes debent.
 7. Ut clerici consistere debeant. Necessaria etenim res existit, ut iuxta ecclesiam claustra constituantur, in quibus clerici disciplinis eclesiasticis vacent. Itaque omnibus unum sit refectorium ac dormitorium, seu ceterae officinae ad usus clericorum necessariae. Ministri vero post episcopum super ea tales eligantur, quorum vita atque doctrina illos potius exhornent quam dehonestent.
 
 
-[0694B] {#pl.97.0694b}
+[694B] {#pl.97.694b}
 8. De sacerdotibus in subiectus baptismalibus plebibus constituendis. Episcopi in baptismalibus plebibus ut testes propriis diligenter curam habere debent, et cum eis presbyteros necessitas occurrerit ordinandi, ut reverentius observentur, convenit enim in eis ibidem habitantium sibi adhibere consensum.
 9. Ut clerici non plusquam sufficere ordinentur. Itaque congregandis clericis modus discretionis teneatur. Videlicet ne plus admittantur quam facultas rerum eis canonice attributa sufficere possit.
 10. De sacerdotibus qui in ecclesiis vel monasteriis non habitant. Sacerdotes namque constitui non oportet nisi in ecclesia aut speciali monasterio deputentur, ne necessitas in saecularibus domibus illis habitando occurrat; alioquin a propriis episcopis aut in episcopia aut in monasteria habitandi et conversandi pro exercendo officio constituantur. In quibus enim mulieres nulla conversari ratione permittit.
 11. Ut sacerdos non aliquo ludo delectetur. Sacerdos enim sedule divina debet perscrutari et admonere eloquia, ut inveniatur beatus de quo psalmista ait: et in lege eius meditabitur die ac nocte. Quamobrem ludo aliquo coram se fieri non delectetur. Transgressor quippe inventus, ad admonitionem episcopi ulterius agere desinat aut 143 canonice iudicetur.
 
 
-[0694C] {#pl.97.0694c}
+[694C] {#pl.97.694c}
 12. Ut sacerdotes feneralia aut rustica ministeria non exerceant. Sacerdotes itaque qui ad debita et oportuna officia ecclesiis indifferenter adesse debent, fenore aliquo aut venatione vel aliqua occupatione rusticoque ministerio omnino non occupentur, quia sine ornatu sacerdotali extra domos eos apparere non convenit. Ne ut aliqui saecularium iniuriis paciantur, sed ea solummodo quae per patrum instituta videntur observent. Contrarius denique inventus aut deinceps desinat, aut canonice subiaceat disciplinae.
 13. Si sacerdos testimonium dicat. Quamquam sacerdotum testimonium credibilius habeatur, tamen ipsi in secularibus negotiis pro testimonio aut confugiendis instrumentis non rogentur; quia eos in talibus rebus esse non convenit; si enim eunte causae aliquid viderint aut audierint, ubi nullae idoneae seculariae inveniantur personae, ne veritas occultetur et malus et bonus estimetur, in providentia propria sit episcopi, ut aut coram se et competentibus iudicibus aut aliter veritatem honorifice attollat.
 
 
-[0694D] {#pl.97.0694d}
+[694D] {#pl.97.694d}
 14. Ubi sacerdotes post condempnem esse oportet. Sacerdotes etenim aut quamvis alius in ordine eclesiastico provectus si in eo 144 scelere inveniatur, quo abiciendus existat, depositus providentia episcopi bene proviso loco constituantur, ubi peccata lugeant et ulterius non committant.
 15. De suspectis sacerdotibus. Si quispiam sacerdotum, id est presbyter diaconus etiam subdiaconus, de quacumque femina crimine fornicationis suspicatus, post primam secundamque etiam admonitionem metropolitani vel alterius episcopi aut eius cui subiacere videtur, inveniuntur fabulari cum ea, vel aliquo modo cum ea conversari, canonice iudicentur. Quapropter unusquisque episcoporum in tali se studium ac diligentem curam habere debet, ne eclesia Christi a propriis possit sordidare ministris. Quia cum propriam uxorem habere non permittitur, maxime ab omni femina sit abstinendus.
 
 
-[0695A] {#pl.97.0695a}
+[695A] {#pl.97.695a}
 16. Ut episcopo de subiectis plebibus aliisque piis locis non liceat res auferre. Nulli episcoporum liceat res immobiles de subiectis plebibus aliisque piis locis in proprio usu habere, ne maiores enormiter 145 locupletentur et minores tali facto pauperes inveniantur. Contra agens canonicam auctoritatem coartandus existat.
 17. De presbyteris qui pro unius oblatione alterius recipere nolunt. Presbiteris nullis blandiantur aut suadeantur sermonibus, ut non omnium ad se concurrentium in quibuslibet sacris locis oblationibus ad missarum sollemnitatem recipiant. Quia cum mediatores Dei hominumque existunt, in exercendis votis relaxandisque peccatis largissimam debent orationem peragere. Si quis autem contra hunc temerator extiterit, aut desinat aut doctoris proprii constringatur sententia. Redemptor etenim noster cum sit omnipotens inmenseque misericordiae plenus, quantorum populorum vota non recipit et vincula peccatorum unatenus non resolvit!
 
 
-[0695B] {#pl.97.0695b}
+[695B] {#pl.97.695b}
 18. Quare aut auctoritatis dimissoriae fiant aut credantur. Episcopus subiecto sibi sacerdoti vel alio clerico nisi ab alio postulatus dimissoriam non faciat, ne ovis quasi perdita aut errans inveniatur; sed consensum unius in alterius inveniatur ovili. Et ne vere ut falsae credantur, et falsae ut verae suspicentur, universalis pontificis aut imperialis vel metropolitani bulla roborari.
 
 
-[0695C] {#pl.97.0695c}
+[695C] {#pl.97.695c}
 19 146 . Ut episcopi universique sacerdotes advocatos habeant. Quia episcopi universique sacerdotes ad solam laudem Dei bonorumque operum actionem constituantur, debet ergo unusquisque eorum tam pro eclesiasticis quam propriis suis actionibus excepto publico videlicet crimine advocatum habere, non malae famae suspectos, sed bone opinionis et laudabilis artis inventus. Ne, dum humana lucra attendunt, aeterna praemia perdant.
 20. De his qui advocatos invenire nequeunt. Si enim fuerit quispiam sacerdotum inventus qui advocatum in iudicium proferre non valeat, coram plebe propria suum episcopum tandem oportet discutere sacerdotem, si bonae an malae conversationis existat, aut cuius rei a cura 147 debitae advocatum habere non possit; malus vero inventus, pro qualitate culpae secundum canonicum norma emendari curetur.
 21. De monasterio vel oratorio quod a proprio dominio soli aedificatum est. Monasterium vel oratorium canonice constructum, a dominio constructoris invito non auferatur, liceatque illi id presbitero cui voluerit pro sacro officio illius dioceseos et bonae auctoritatis dimissoriae cum consensu episcopi ne malus existat commendare, ita ut ad placita et iuxta reverentiam ipsius episcopi oboedienter sacerdos recurrat.
 
 
-[0695D] {#pl.97.0695d}
+[695D] {#pl.97.695d}
 22. De invasione quasi pro parte ecclesiae facta. Si quispiam invasor comprobatur dicat pro parte ecclesiae se egisse de privata sibi re pertinente, ab ipso suoque herede solvatur invasio. Sacerdos denique in tali culpa pauper inventus, a proprio canonice iudicetur episcopo, ut non aeclesia sibi commissa damnum sustineat.
 23. De senodochiis et aliis similibus locis. Per sollicitudinem episcoporum quorum dioceseos existunt, ad easdem utilitates quibus constituta sunt ordinentur, ut debiti panes atque cure pertinentibus vertant.
 
 
-[0696A] {#pl.97.0696a}
+[696A] {#pl.97.696a}
 24. De piis locis quae sine presbyteris existunt. Sunt quaedam pia loca ut fertur in diversis regionibus inventa, quae ita impia sollicitudine et sacerdotibus destituta, nulloque debito ibidem resonant nec existunt officia, ut cum sint pro sola Dei laude constituta, divino attestante oraculo: domus mea domus orationis est, nunc autem ut aliae domus utilitate secularium hominum sordidae inveniuntur. Itaque si proprio iure eclesiae subiecta episcopus ibidem sine intermissione presbiterum cum sufficientiae suae utilitatis opes constituat, et si secularium hominum sunt iure constituta, ab episcopo illius dioceseos admoneantur, et si admoniti presbiterum infra trium mensium spatium ibidem neglexerit constituere, curam exinde habens episcopus absque neglecta principi suggerat, quatenus eius emendetur sententia.
 
 
-[0696B] {#pl.97.0696b}
+[696B] {#pl.97.696b}
 25. De ecclesiis destructis. Eclesiae et quaelibet pia loca destructa reiacentia promissae atque susceptae formatae constitutionem proprio dispendio restaurentur, non sufficiente vero necessario a populo plebis auxilientur, qualiter Dei domus honorifice videantur existere.
 26. Si episcopus a subiectis sacerdotibus eclesiarum donationes exigat. Nulli liceat episcoporum a subiecto sacerdote vel aliquolibet alio clerico et piis locis dationes ultra statuta patrum exigere, aut perpositas in angariis inferre. Sed cum sit optimus perspector, ita perspiciat, et universe sibi oves commisse a se maxime alantur, atque in necessitatibus adiuventur, quam inlicitis exactis dationibus opprimantur.
 27. Quales abbates sunt constituendi. Abbates etenim per coenobia, velut instanti tempore nuncupantur monasterium, tales constituantur, qui cui vocabuli ministerium digne possint indubitanter supplere. Ita docti, ut quandoque fratrum neglegentia acciderit, omnino cognoscere possint et emendare, sacerdotali quoque sint honore adempti, ut peccantium sibi subiectorum fratrum valeant omnimodis neglecta refrenare et amputare commissa. Et ita observent, ut statuta regularum per omnia non inveniantur delinqui.
 
 
-[0696C] {#pl.97.0696c}
+[696C] {#pl.97.696c}
 28. De monachis qui in solo habitu existunt, et non in ea vita vivunt. Quamquam plura sint genera monachorum observanda, et alia omnimodis refutanda, tamen de his qui in solo habitu existunt, diligenti cura debet unusquisque episcoporum in sua diocese decertare, ut qui religiositate conantur illudere, boni pastoris studio coartentur, ut aut ad proprium quo defuerunt revertantur monasterium, aut perspectum congruum in aliud mittantur. Ut qui semel se Deo voverunt et habitum monachorum ostenderunt, regularem teneant vitam, ut in uno scilicet ut convenit dormitorio ac refectorio dormientes atque existentes, et ad similitudinem apostolorum omnia peragentes, quia nequisquam quod habebat aliquid suum esse dicebat, sed erant illis omnia communia.
 
 
-[0696D] {#pl.97.0696d}
+[696D] {#pl.97.696d}
 29. De feminis sub religioso habitu existentibus. Feminae vero quae habitum religiosum aut velamen sub obtemptum religiositatis suscipiunt, cum essent vero potentes, deinceps viros sociari non permittantur, sed eligentes monasterium regulariter vivant, aut in domibus susceptum habitum caste observent. Contra autem turpes inventae, providentia episcopi emendentur.
 30. De negotiis et laborationibus die dominico non faciendis. Constat enim omnes omnino observare, ut die dominico nullus audeat operationes mercationesque peragere, preter in cibariis rebus pro iterantibus, ita ut libere possint ac debitae in eo die secundum possibilitatem omnes ad aecclesiam currere, et in sola omnipotentis. Dei oratione vacare. Ut qui christiano vocabulo nuncupantur, convenienter opera peragere videantur.
 
 
-[0697A] {#pl.97.0697a}
+[697A] {#pl.97.697a}
 31. De criminalibus causis et furtis ceterisque similibus die dominico inventis. Sunt quippe qui dominico die in quo commissa facinora debent oratione abstergere, alia delectantur committere. Itaque quae aliis diebus committuntur iudicis auctoritate terminentur. Eo die persona suspecta et reatu infamata aut optimae satisfactione aut custodiis constituere ut licitis diebus iudicetur.
 32. De his qui sine ostenso crimine inviti monasterium sunt introducti. Sicut enim qui monasterium elegerunt, a monasteriis egredi non permittuntur, ita hi qui inviti sine iuste ostensionis crimine monasterio sunt intromissi, nisi volentes non teneantur; quia quod non petunt non observant. Ideoque tales considerandi sunt maxime peccata committere quam plangere, sicut decreto sanctissimi Leonis papae manifestissime continetur.
 
 
-[0697B] {#pl.97.0697b}
+[697B] {#pl.97.697b}
 33. Ut laici ad missas in presbiterio non consistant. Sacerdotum aliorumque clericorum ecclesiis servientium honore a laicorum discrete apparere conveniunt. Quam ob rem nulli laicorum liceat in eo loco ubi sacerdotes vel reliqui clerici consistunt, quod presbiterium nuncupatur, quando missa celebratur consistere, ut libere ac honorifice possint sacra officia exercere.
 34. De scolis reparandis pro studio litterarum. De quibusdam locis ad nos refertur non magistros neque curam inveniri pro studio litterarum. Idcirco in universis episcopiis subiectisque plebibus et aliis locis in quibus necessitas occurrerit, omnino cura et diligentia adhibeatur, ut magistri et doctores constituantur, qui studia litterarum liberaliumque artium habentes, dogmata assidue doceantur, quia in his maxime divina manifestantur atque declarantur mandata.
 
 
-[0697C] {#pl.97.0697c}
+[697C] {#pl.97.697c}
 35. De conviviis festis diebus non faciendis. Sunt quidam et maxime mulieres, qui festis ac sacris diebus atque sanctorum nataliciis non pro eorum quibus debent delectantur desideriis advenire, sed blando et verba turpia decantando choros tenendo ac docendo, similitudinem paganorum peragendo advenire 148 procurant. Tales enim sicut minoribus veniunt ad eclesiam, cum peccatis maioribus revertuntur. In tali enim facta debet unusquisque sacerdos diligentissime populum admonere, ut pro sola oratione his diebus ad eclesiam recurrant, quia ipsi qui talia agunt, non solum se perdunt, sed etiam alios deperire attendunt.
 
 
-[0698A] {#pl.97.0698a}
+[698A] {#pl.97.698a}
 36. 149 De his qui adhibitam sibi uxorem relinquunt et aliam sortiunt. Nulli liceat excepta causa fornicationis adhibitam uxorem relinquere et deinde aliam copulare; alioquin transgressorem priori convenit sociari coniugio. Sin 150 autem vir et uxor divertere 151 pro sola 152 religione inter se consenserit 153 vita 154 , nullatenus sine conscientia episcopi fiat, ut ab eo singulariter proviso constituatur 155 loco. Nam uxore nolente, aut altero eorum, etiam pro tali re matrimonio 156 non solvantur.
 
 
-[0698B] {#pl.97.0698b}
+[698B] {#pl.97.698b}
 37. 157 Ut non liceat uno tempore duas habere uxores, uxoremve et concubinam. Nulli liceat uno tempore duas habere uxores, uxoremve et concubinam, quia cum domui non fit lucrum, animae fit detrimentum. Nam sicut Christus castam observat eclesiam, ita vir castum debet custodire coniugium.
 38. De incestis et inutilitatibus coniunctionibus. Consobrinam, nepotem, novercam, fratris uxorem, vel etiam de propria cognatione aut quam cognatus habuit, nullus audeat in coniugio copulari. Si quis vero huic nefario coniugio convenerit, et in eo permanserit, sciat se apostolicae auctoritatis anathematicis vinculo esse innodatus; et nullus sacerdos illi tribuat communionem. Si vero conversus diversusque ab inlicita fuerit copulatione, dignae penitentiae submittantur, ut sacerdos loci consideraverit.
 
 
-[0698C] {#pl.97.0698c}
+[698C] {#pl.97.698c}
 Eugenius gratia Dei episcopus sanctae catholicae atque apostolicae Romanae ecclesiae huic decreto a nobis promulgato subscripsi.
 
 
-[97] {#pl.97.97}
+[97] {#pl.97.97.2}
 Codici 2. manu sec. XVI, nec tamen Welseri, titulus inscriptus est: De expeditione Romana. Foeringer. wormaciae 2. quo 2. quando editi inde proflui. ita 1. 2. fuerat A. duximus dignum 2. A. S. I. II. finem commodum A. per totum taliter 2. A. hominum 2. A. scutariis usque scutariis desunt 2. A. stupendio 1. stupendio corr. stipendio 2. in Mon. B. ipsius 2. amittant usque amittant desunt A. a nobis aliqui 2. V. 1. 2. sex S. I. II. incepta M. B. regni A. S. I. II. s. et u. 2. A. S. II. aput 2. inpetrare 2. voces tot libras suae in cod. 2. abscissae, in editionibus inde derivatis desunt. deest M. B. bunaiarius 2. larium A. S. I. II. firmitatem scribendum fuerat! presentibus M. B. sigillo M. B. monogramma hoc a genuino Karoli satis distans, codex 2. post notarius, et editiones A. post gloriosissimi, S. I. post nota scribunt, Cluten. et S. II. omittunt. nostri S. I. II. anno consecrationis XXII. S. I. anno consecrationis XXI. lectio codicis Senkenbergiani. baccantium B. supplicarentur corr. supplicarent 1. supplicaretur B. synodalica 2. deest 1. pro consolatione sanctae ecclesiae, ut B. et a sibi desunt B. determinari B. deest 1. deest 1. deest 1. deest. 1. sex B. cum B. deest B. omnibus B. triburiam a Karolo et primis Galliae et Germaniae conlaudatum et subscriptum Burchardus et Ivo. hludowico pio et hlothario imperatoribus constituta et a primis Galliae Germaniae G. anno apud Theodonis villam B. d. quis c. B. deest 1. presbyterum quis male tractaverit B. poeniteat nongentos solidos episcopo componat. Si B. et 1200 solidos episcopo B. deest B. Theodonis villam a XXXIII B. Galliae et desunt 1. haec desunt 1. 2. et Germaniae desunt. 1. Vita Hadriani I, cap. 52. Einhardi Vita Caroli, c. 6. Fredegarii Contin. Narni. Cecano, ad meridiem Frosinonae. Vita Stephani II, c. 46, 47. Ita Codex Vindob., Hist. eccl. n. 90. Vita Hadriani I, c. 6. Codex Carolinus, epist. 54. Vita Hadriani I, c. 32, 33. Ibid., c. 42. Cod. Carolinus, ep. 54. Ep. 55. Anno 783 totum exarchatum tenebat. Ep 83. Ep. 59. Ep. 65. Ep. 89. Ep. 88, 89. Ep. 90. Leonis III epistola 4. Cod. Carol., ep. 59, qua Hadrianus civitates in partibus Tusciae, Spoleto, Benevento et Corsica, simul et Savinense territorium appetens, chartas jura B. Petri probaturas ex archivo Lateranensi regi proponit. Ep. 73 Maginarium Caroli missum jura Ecclesiae in patrimonium Savinense ex documentis agnovisse, atque patrimonium tradidisse, refert. Cecanum, haud longe a Ceperano, Aistulfus an. 755 restituit. Vita Stephani IV, c. 2. donno Pascali Marinius item M. perusium M. deest M. L. et lacu, Narmam M. deest M. deest M. Entiliam 1. et Adrianis quod et Gabellum M. in terra M. similiter M. Pisaurum M. Senogalliam M. Ulbinum 1. Balnense M. L. et Eugubium M. Sabinense M. Viterbii M. Martam 1 pertinencia M. castra M. s. et p. M. eo M. donaciones M. spoletano M. continetur M. cum M. d. in M. Spoletano M. siue 1. eodem simili M. nostram M. villis M. e. aliter r. M. c. R. desunt M. aut M. t. ad e. M. hoc M. aliqua M. spiracione M. eligerint s. aliqua M. consecrare M. pascali M. unus et hostiarius unus M. e 1. onoscomiis 1. brefotoflis 1 deest 1. pbesbiterii 1. regularum 1. permaneant 1. re c. docenter c. hyporite c. udicio c. et c. rarauennate c. lucana c. resisterei c. doceat c. et lestinus c. desint au. eos c. enormititur c. XX. c. causa? ac venire c. Inter Lotharii Capitularia, supra. si V. Vn. dimittere V. Vn. s. vitae r. V. Vn. E. consenserint V. Vn. E. deest V. Vn. E. constituantur V. Vn. E. matrimonium non soluatur V. Vn. E. Inter Lotharii Capitularia, supra.

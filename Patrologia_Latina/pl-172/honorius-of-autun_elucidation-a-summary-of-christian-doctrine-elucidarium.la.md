@@ -1,17 +1,17 @@
 ---
-id: pl.172.5829
-sigla: pl.172.elucidation-a-summary-of-christian-doctrine-elucidarium
+id: pl.172.5829.la
+work: pl.172.5829
 title: "Elucidation: A Summary of Christian Doctrine (Elucidarium)"
-work: "Elucidation: A Summary of Christian Doctrine (Elucidarium)"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5829.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Elucidation: A Summary of Christian Doctrine (Elucidarium)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Elucidarium
 ELUCIDARIUM SIVE DIALOGUS DE SUMMA TOTIUS CHRISTIANAE THEOLOGIAE.(Opp. B. Lanfranci, edit. J. A. GILES, LL. D., Ecclesiae Anglicanae presbyteri, Oxonii 1844, 8o, t. II, p. 280.--Exstat quoque in appendice ad Opera S. Anselmi Cantuar., edit. Paris. 1721, curante D. Gerberonio.)
@@ -1476,5 +1475,5 @@ D. Hoc non intelligo?--M. Cum Deus palatium sibi constitueret paries lapsus est,
 D. Jucunditate et exsultatione repleat te Dominus Deus omnipotens, optime magister, glorificatione sanctorum, et videas Regem gloriae in suo decore; et videas bona Hierusalem omnibus diebus vitae tuae.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Elucidarii sive Dialogi, etc., textum, qui est inter opera Anselmi, cum codice ms. bibl. Reg. Paris. 5134 accurate contuli. Hic codex saeculi XIII, male scriptus et indicia nimis festinantis scribae ostendens, plura tamen habet quae ad corrigendum textum mihi utilia fuerunt. A. edit. Anselmi Paris., P. cod. ms. Paris. designat. GILES. A. Om. eadem est quae. A., enim non stetit. A., surgere. A., quia. A., om. mox. A., non; sed etiam vel equidem in margine. A., coeli. A., qualitate exprimitur, vel. A., dedecus diaboli et excusationem Dei; ut si forte tentatus caderet, diabolus per hoc Dei non insultaret; si autem non superaretur, diabolus plus. A., minimis A. om. quomodo. A. om. non, sed. A. om. a loc. vol. inhib., truncata sententia. A. om. ut dicit Hieron. A. om. omnino. A., me respicias. A., noxius. A., sumpsit. A., fuit, pro injuria majus mundo solvit. P., fuit natus, pro injuria mundum solvit. A. om. protulit. Post convertebatur inserit A.: DISCIP. Omnia quae desiderat cor meum audire, audio. A., fuit. A., baptismi. A., baptizatur in aqua. A., vel immortalis. A., quo. A., videtur. A., videret. A. om. legis. A. om. Christianus. A. om. paradisi. A., D. Qua causa, etc.. D. Proba. M. Qua causa, etc. D. Dei solius, etc. M. Sed ipsi, etc. A., accepto sacramento cum Domino communicavit, A. om. enim. A. om. agere. A., bona A., si. P. om. animae. A. om. abbates seu. A. om. si autem. A., utuntur. A., quin. A. om. ejus. A., vim necessitati. A., eaedem. A., aeternas. A. om. ei. A., per. A. om. plagis. A. om. et ego operor. A., Corpusculi. A. om. in his. A. om. vel caet. inc. comm. A. om. et an. eorum cum fest. A., si. A., extendere. A. om. autem. A. om. rel. et. A. om. corporalibus. P., differuntur. A., est. A., concepto. A. om. nomina. A. om. cognovit. A. om coelorum.

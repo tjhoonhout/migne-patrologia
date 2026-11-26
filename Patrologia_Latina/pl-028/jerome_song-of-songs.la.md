@@ -1,17 +1,17 @@
 ---
-id: pl.028.5582
-sigla: pl.28.song-of-songs
+id: pl.028.5582.la
+work: pl.028.5582
 title: "Song of Songs"
-work: "Song of Songs"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
+authority-type: father
+edition: "PL 28"
 columns: "28"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5582.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.28.colN}"
 **Author**: Jerome  
 **Series**: PL 28  
 **Columns**: 28  
-
 [28] {#pl.28.28}
 Canticum Canticorum
 INCIPIT CANTICUM CANTICORUM, Quod Hebraice dicitur SIR ASSIRIM.
@@ -30,5 +29,5 @@ INCIPIT CANTICUM CANTICORUM, Quod Hebraice dicitur SIR ASSIRIM.
 Explicit Canticum Canticorum.
 
 
-[28] {#pl.28.28}
+[28] {#pl.28.28.2}
 Quae subjungit Vulgata, in odorem unguentorum tuorum, ex LXX Interpretibus derivantur, neque Hebraeus habet; sed et ipsa Complutensis Latina editio expungit. Mss. codices legunt malum, quod non videtur satis convenire sensui hujus loci. [MART.] Non Sulamitem, sed Sunamitem legimus in codicibus mss. Latinis: in Graecis autem exemplaribus et Sulamitis et Sunamitis legitur; sed hoc, ni fallor, librariorum errore. [MART.] --Tametsi haec praeferenda ex Hebraeo lectio est; plures tamen mss. codices atque editi etiam e Graecis, ipsaque in divinis Officiis Ecclesia vocat Sunamitin. Ita exemplaria Canonis cum aliis mss. codicibus, ubi constanter retinetur quod edidimus. In Hebr. quoque verbum pluralis est numeri, ac pronomen masculinum bos jabuz lo, id est, contemnendo contemnent eum. Augustinus insuper eodem modo legisse videtur: quia exemplaria mss. Speculi scriptum habent verbum in plurali, despicient non despiciet. [MART.]

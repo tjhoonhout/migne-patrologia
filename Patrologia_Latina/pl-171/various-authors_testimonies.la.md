@@ -1,17 +1,17 @@
 ---
-id: pl.171.2661
-sigla: pl.171.testimonies
+id: pl.171.2661.la
+work: pl.171.2661
 title: "Testimonies"
-work: "Testimonies"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2661.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Testimonies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Various authors  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Testimonia
 PRAECLARA VIRORUM ILLUSTRIUM DE VENERABILI HILDEBERTO TESTIMONIA.
@@ -28,14 +27,14 @@ PRAECLARA VIRORUM ILLUSTRIUM DE VENERABILI HILDEBERTO TESTIMONIA.
 Sanctus Bernardus.
 
 
-[0131B] {#pl.171.0131b}
+[131B] {#pl.171.131b}
 Praeter quam quod venerabilem Hildebertum in epistola 44, lib. II, vocat « magnum sacerdotem et excelsum in verbo gloriae, et magnam Ecclesiae columnam; » et in epistola 19, lib. III (in edit. Mabill. 123): « Totius reverentiae virum, » sic illum in eadem compellat, « Quae ad me de me tibi scribere placuit, videris tu unde probaveris. Ego laudum tuarum argumentum teneo minime dubium ipsas mei laudatrices litteras tuas, in quibus alium fortasse delectat eruditionis insigne, sermo suavis et purus, oratio luculenta, gratum laudabileque compendium. Mihi vero prae his illa ducitur humilitas, qua tantilium tantus praevenire curasti, et obsequio salutandi, et praeconio praedicandi, et precandi reverentia. . . . . . Verumtamen quod sum tuum est, et si quid melius Dei unquam munere fuero, tuum fore confidito, reverendissime atque amantissime Pater. »
 
 ### S. Anselmus, epist. 11 lib. IV editionis Gerberonianae, ad Hildebertum.
 S. Anselmus, epist. 11 lib. IV editionis Gerberonianae, ad Hildebertum.
 
 
-[0131C] {#pl.171.0131c}
+[131C] {#pl.171.131c}
 Sicut volo vitare injustitiam, sic vestram desidero amplecti amicitiam. Fateor etiam quia si mihi esset possibile, vos ad duplum quam me diligatis. deberem diligere, quia vos me praevenistis amore, quod probastis munere. Nam quoniam immeritum dilexistis, non minus debeo rependere. Quoniam si significastis vobis placere hoc quod de opusculis nostris vidistis, praesumimus vobis mittere quaedam, quae, ut puto, nondum vidistis.
 
 ### Petrus Blesensis, epist. 101, ad R. archidiaconum Nannetensem, de puerorum institutione.
@@ -45,7 +44,7 @@ Scio mihi plurimum profuisse, quod cum. . . . . parvulus erudirer, materiam mihi
 ### Ivo Carnotensis, epistola 167, ad Hildebertum.
 
 
-[0132B] {#pl.171.0132b}
+[132B] {#pl.171.132b}
 Ivo Carnotensis, epistola 167, ad Hildebertum.
 Bene sentimus de religione vestra, quia ubi eluxerit vobis vera et justa sententia, non declinabitis a via regia.
 
@@ -58,13 +57,13 @@ Idem Goffridus in epistola ad praefatum Raynaldum, 11 lib. III.
 [Hinc Hildebertus vir religiosus, qui post metropolitanum, in provincia primus erat episcopus, non tacuit: qui a vestra consecratione, licet a suo metropolitano vocatus, seipsum absentavit, et exsecrationem esse potius quam consecrationem, apostolica et evangelica veritate praedicavit.]
 
 
-[0132C] {#pl.171.0132c}
+[132C] {#pl.171.132c}
 Licet porro quoddam inter Hildebertum et Goffridum dissidium emerserit, ratione cujusdam Joannis Caementarii, monachi Vindocinensis, quem sibi a Goffrido commodatum Hildebertus, ut suis aedificiis utilem, diutius retinuerat quam speraverat et optaverat Goffridus, illum tamen semper variis epistolis (epist. 15 et seqq.) bonae, beatae ac laudabilis vitae episcopum nuncupat, dum saepius venerabilem, charissimum, dominum suum, et visceralem, et praecordialem amicum nominat, et (epist. 14 libri III) prudentem simul et simplicem episcopum, et optimum praesulem, a cujus consilio se nunquam deviaturum spondet, et de cujus dilectione dubitare se non posse, nec debere asserit.
 
 ### Ordericus Vitalis.
 
 
-[0133A] {#pl.171.0133a}
+[133A] {#pl.171.133a}
 Ordericus Vitalis.
 Supervacaneum esset hic iterum praeclara repetere honoris elogia, quibus Ordericus, venerabilis Hildeberti suppar, nomen ejus posteritati commendavit, cum ea ipsa retulerimus, sive in epistola dedicatoria, sive in praefatione nostra ad Hildeberti opera.
 
@@ -75,7 +74,7 @@ Duodecimus (liber) qui et ultimus illi, tractatus fuit de processione Spiritus s
 ### Willelmus Malmesburiensis, lib. I De gestis pontificum Anglorum.
 
 
-[0133B] {#pl.171.0133b}
+[133B] {#pl.171.133b}
 Willelmus Malmesburiensis, lib. I De gestis pontificum Anglorum.
 Si scientiam litterarum rimeris, totas Hildebertus exhausit Athenas: si eloquentiam exigas, melleo quodam lapsu ex ejus ore fluit oratio, cui accedit genialis soli, id est Cenomanici, accuratus et quasi despexus sermo.
 
@@ -86,7 +85,7 @@ Dum tua scripta legens oculos ad nostra reduco E coelo terra videor spectare jac
 ### Anonymus antiquus de Hildeberto.
 
 
-[0133C] {#pl.171.0133c}
+[133C] {#pl.171.133c}
 Anonymus antiquus de Hildeberto.
 Inclytus et prosa, versuque per omnia primus, Hildebertus olet, prorsus ubique rosa.
 
@@ -97,11 +96,11 @@ Hildebertus archiepiscopus Turonensis vixit tempore Honorii II pontificis, ad qu
 ### Illustrissimus Henricus Spondanus, ad ann. 1088, n. 4.
 
 
-[0133D] {#pl.171.0133d}
+[133D] {#pl.171.133d}
 Illustrissimus Henricus Spondanus, ad ann. 1088, n. 4.
 
 
-[0134A] {#pl.171.0134a}
+[134A] {#pl.171.134a}
 Hildebertum vocat post Baronium, ejus verbis usus, magnae doctrinae simul et sanctitatis virum, et libertatis Ecclesiae acerrimum defensorem.
 
 ### Ex tomo I dissertationis historicae P. Labbe, societatis Jesu in Bellarminum.
@@ -111,21 +110,21 @@ Hildebertus de Lavardino . . . cujus meminit Guillelmus Malmesburiensis, lib. II
 ### E Martyrologio Gallicano illustrissimi D. D. Andreae du Saussay, Tullensis episcopi, tertio Kal. Maii.
 
 
-[0134B] {#pl.171.0134b}
+[134B] {#pl.171.134b}
 E Martyrologio Gallicano illustrissimi D. D. Andreae du Saussay, Tullensis episcopi, tertio Kal. Maii.
 In Cluniacensi coenobio depositio sancti Hugonis abbatis . . . Hic ob eximiam morum puritatem et animi praestantiam suffectus, arduum tanti regiminis munus ea prudentiae et sanctimoniae laude peregit, ut monachorum archangelus esse dicique promeruerit. Nam revera magni viri sub illius ductu et institutione florentes, eam in altitudinem, quae coeli cedris proxima est, excreverunt. Nempe Gregorius VII et Urbanus II, pontifices summi, Albericus episcopus, cardinalis Hostiensis, Hildebertus archiepiscopus Turonensis, qui omnes ex ejus disciplina et imitationis fonte spiritum haurientes religionis, et salutaris scientiae, Ecclesiae magnum decus et fructum uberem felicis opitulationis contulerunt.
 
 ### Ex eodem Martyrologio, decimo quarto Kal. Januarii.
 
 
-[0134C] {#pl.171.0134c}
+[134C] {#pl.171.134c}
 Ex eodem Martyrologio, decimo quarto Kal. Januarii.
 Beatus Hildebertus archiepiscopus Turonensis, magna Ecclesiae columna, et sonora Christi tuba, cujus testamentum aeternum indelebilibus paginis propugnavit, felici somno beatae mortis consopitus, ad coelestis regni migravit honores. De hoc quidem usurpari potest insigne id quod dudum sanctus Hieronymus de beato Cypriano elogium publicavit: Tanti ingenii superfluum est indicem texere, cum sole clariora sint ejus scripta. Sed non minus fuit pastorali zelo, sacerdotali vigore, puritate vitae, religionis cultu, justitiae studio, patientiae merito, atque omnis sanctimoniae gratia conspicuus et nobilis.
 
 
-[0134D] {#pl.171.0134d}
+[134D] {#pl.171.134d}
 Non igitur mirum si Petrus de Natalibus in suo sanctorum Catalogo, inter ipsos Hildebertum ut sanctum annumeraverit; si in sua Bibliothecae Patrum editione anni 1589 Margarinus de la Bigne sancti titulo decoraverit, ut et ad imitationem ejus, nullo reclamante, fecit R. P. Homeyus in suo Patrum Supplemento an. 1684. Quem etiam Joannes Maan, auctor Turonicae Metropoleos, asserit post mortem miraculis claruisse.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Inde intulit eruditissimus D. Loyauté in supra laudatis notis, quod Hildeberto vivente et vidente, in scholis ejus epistolae ad imitandum proponebantur. Non enim, inquit, Hildeberti aetas virum ferebat, cui aut ingenium praestaurius, aut oratio concinnior famam conciliaverit. Imo plures epistolas.

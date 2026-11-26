@@ -1,17 +1,17 @@
 ---
-id: pl.114.1920
-sigla: pl.114.sermon-on-the-feast-of-all-saints
+id: pl.114.1920.la
+work: pl.114.1920
 title: "Sermon on the feast of All Saints"
-work: "Sermon on the feast of All Saints"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1920.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Sermon on the feast of All Saints
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Uncertain author  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Sermo in festo sanctorum omnium
 SERMO IN FESTO SANCTORUM OMNIUM.

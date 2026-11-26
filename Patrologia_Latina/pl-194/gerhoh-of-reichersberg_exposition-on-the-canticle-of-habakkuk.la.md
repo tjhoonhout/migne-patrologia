@@ -1,17 +1,17 @@
 ---
-id: pl.194.5141
-sigla: pl.194.exposition-on-the-canticle-of-habakkuk
+id: pl.194.5141.la
+work: pl.194.5141
 title: "Exposition on the Canticle of Habakkuk"
-work: "Exposition on the Canticle of Habakkuk"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1046B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5141.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Exposition on the Canticle of Habakkuk
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194–1046B  
-
 [194] {#pl.194.194}
 Expositio in canticum Habacuc
 EXPOSITIO IN CANTICUM HABACUC, CAP. III.

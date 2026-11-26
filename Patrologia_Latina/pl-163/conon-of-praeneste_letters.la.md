@@ -1,17 +1,17 @@
 ---
-id: pl.163.3705
-sigla: pl.163.letters
+id: pl.163.3705.la
+work: pl.163.3705
 title: "Letters"
-work: "Letters"
 creator: "Conon of Praeneste"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3705.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Conon of Praeneste  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Epistolae
 CONONIS EPISTOLAE.
@@ -117,5 +116,5 @@ Quae postquam a nobis discessistis, apud nos gesta sunt, dilectioni vestrae inno
 Quod si comes ipse privilegia Ecclesiae Vizel. contemnit, audiat Anacletum papam a B. Petro tertium: « Privilegia ecclesiarum et sacerdotum S. apostoli jussu Salvatoris ejus decreverunt manere temporibus. » Et in legibus saeculi cautum habetur: « Si Ecclesiae venerabilis privilegia cujusquam fuerint temeritate violata, vel assimulatione neglecta, commissum hoc in triplo, juxta legum sanctionem, Ecclesiae cui factum est componatur, nobisque bannus noster in triplo persolvatur. » Item in alio loco: « Nullius autem sacrae res et religiosae et sanctae: quod enim divini juris est, nullius in bonis est. » Item adversus eos qui portas fregerunt, ait Justinianus: « Sanctae quoque res, veluti muri et portae, quodammodo divini juris sunt, et ideo nullius in bonis sunt. Ideo autem muros sanctos dicimus, quia poena capitis constituta sit in eos, qui aliquid in muros deliquerint. » Nolumus autem, frater charissime, exaggerare quod gestum est, ne cogamur judicare quod dignum est, sed volumus ut annunties eidem comiti, ut de perpetratis sacrilegiis nobis in manu nostra satisfactionem ab hominibus suis, quorum nomina subscribentur, fieri faciat usque ad mediantem Quadragesimam, et in futuro ab inquietatione Ecclesiae desistat: quia nisi obedierit, nos sequentes sanctorum suprascriptorum sententias, anathematis gladio tam ipsum, quam terram ejus, licet inviti, post transactum quem praefiximus terminum, feriemus. Haec sunt nomina illorum qui in sacrilegio illo manus commisisse visi sunt: Rainaldus Praepositus de Moncellis, et frater ejus Nicolaus, Guillelmus mariscalcus, Paganus buticularius, Petrus panetarius, Odo Camarlancus, Petiz de Moncellis; Theobaudus cocus, Guillel. praepositus de Cerciaco, Groslebos, Renaldus nepos Mainfredi de Porta, Beraldus de Moncellis, duo filii Aimberti de Moncellis, Joannes Deli, Tardet de Moncellis, Seguinus de Moncellis, Guichardus frater Galterii Baticularii, Burgensis de Moncellis, qui cognomine ita vocatur, Gaudricus de Climiciaco cum septem sociis, et multi alii quos donec nominatim nominemus suis conscientiis puniendos relinquimus, si non digne satisfactionem fecerint.
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Adelbertum, quem anno 1115, die natali sancti Stephani (26 Decembris), ordinatum fuisse tradit ad an. 1116 annalista Saxo apud Eccardum, t. I, Corporis historici, col. 634.

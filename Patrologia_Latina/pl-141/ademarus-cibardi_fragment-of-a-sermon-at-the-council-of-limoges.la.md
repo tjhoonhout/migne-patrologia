@@ -1,17 +1,17 @@
 ---
-id: pl.141.76
-sigla: pl.141.fragment-of-a-sermon-at-the-council-of-limoges
+id: pl.141.76.la
+work: pl.141.76
 title: "Fragment of a sermon at the Council of Limoges"
-work: "Fragment of a sermon at the Council of Limoges"
 creator: "Ademarus Cibardi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/76.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Fragment of a sermon at the Council of Limoges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Ademarus Cibardi  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Fragmentum Sermonis in Concilio Lemovicensi
 FRAGMENTUM SERMONIS ADEMARI In concilio Lemovicensi habiti. (Apud Mabill., Acta SS. ord. S. Bened. tom. VIII. p. 34, n. 3.)

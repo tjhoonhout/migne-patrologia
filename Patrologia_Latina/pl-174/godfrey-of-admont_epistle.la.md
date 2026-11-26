@@ -1,17 +1,17 @@
 ---
-id: pl.174.5220
-sigla: pl.174.epistle
+id: pl.174.5220.la
+work: pl.174.5220
 title: "Epistle"
-work: "Epistle"
 creator: "Godfrey of Admont"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174–1209D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5220.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Godfrey of Admont  
 **Series**: PL 174  
 **Columns**: 174–1209D  
-
 [174] {#pl.174.174}
 Epistola
 VEN. GODEFRIDI ABBATIS ADMONTENSIS EPISTOLA AD O. QUONDAM MONACHUM SUUM Ut sibi Josephi aliorumque auctorum libros exscribendos mittat. (Anno 1153.)(R. P. Bernardus PEZ, Thes. Anectd., tom. V, parte III, col. 364, in codice diplom.-historic.-epistol., ex ms. Tegerns.)

@@ -1,17 +1,17 @@
 ---
-id: pl.175.2662
-sigla: pl.175.testimonies
+id: pl.175.2662.la
+work: pl.175.2662
 title: "Testimonies"
-work: "Testimonies"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 175"
+authority-type: father
+edition: "PL 175"
 columns: "175–CLXVIIIC"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2662.xml)"
 status: current
-anchors: "sigla.reference — {#pl.175.colN}"
+anchors: "migne-column — {#pl.175.colN}"
 ---
 
 # Testimonies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.175.colN}"
 **Author**: Various authors  
 **Series**: PL 175  
 **Columns**: 175–CLXVIIIC  
-
 [175] {#pl.175.175}
 Testimonia
 VETERUM ALIQUOT SCRIPTORUM DE HUGONE VICTORINO TESTIMONIA.

@@ -1,25 +1,24 @@
 ---
-id: pl.051.8342
-sigla: pl.51.admonition-on-prospers-responses-to-the-vincentian-objection
+id: pl.051.8342.la
+work: pl.051.8342
 title: "Admonition on Prosper's Responses to the Vincentian Objections"
-work: "Admonition on Prosper's Responses to the Vincentian Objections"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0175"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–175"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8342.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on Prosper's Responses to the Vincentian Objections
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0175  
-
+**Columns**: 51–175  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN PROSPERI PRO AUGUSTINI DOCTRINA RESPONSIONES AD CAPITULA OBJECTIONUM VINCENTIANARUM.
@@ -27,7 +26,7 @@ Saepe saepius impletur in servis Christi quod ipse in Evangelio pronuntiavit: No
 Tam insanas criminationes, et tam prodigiosa blasphemiarum mendacia, quae fidem omnem apud prudentes quosque judices satis abrogarent, facile et sufficienter, sola unius subscriptione anathematis, falso, et ad excitandam dumtaxat in se invidiam jactata probasset, nisi veritus esset, ne professionis sincerissimae brevitatem malignitas eorum suspectam esset habitura, et simpliciores plerosque, diabolici (ut ait) indiculi confictione turbatos, instrui, malignantiumque adversariorum animos diffusiori responsione satius fuisset mitigari. Quod quidem sanctus Doctor noster, non ex proprio ingenio privataque auctoritate suscipere se protestatur (Resp. ad object. 5) ; sed ea confidentia scribit, ut sensum suum fidemque, quam contra Pelagianos defenderat hactenus, defendebatque quotiescumque se daret occasio, ex apostolicae sedis auctoritate se praemoneat esse defensurum. Ex quibus verbis, nonnullis visum est, responsiones istas Coelestini papae epistola pro Prospero et Hilario, et maxime pro asserenda S. Augustini doctrina, ad Galliarum episcopos directa, esse posteriores. Quae tamen consecutio ab aliis viris eruditis infirma omnino judicatur. Quando quidem dum adhuc in vivis superstes esset Augustinus, et antequam scripsisset ad Gallos Coelestinus, sedis apostolicae Romanaeque Ecclesiae sententiam in medium adduxit Prosper, tum in epistola sua ad Rufinum (Cap. 3) , tum in carmine de Ingratis (Cap. 2) . Unde verisimile est quod si tanti ponderis testimonium, adeoque causae suae favens, quod ex illa epistola Coelestini ducit potest, afferre voluisset, id certe apertius et validius praestitisset. Hinc, quod quidam opinentur (Maug. t. II, p. 488, Nor. Hist. Pelag. l. II, c. 11) ex his quae Prosper dicit hoc in opere de auctoritate sedis apostolicae erui, Prospero a summo pontifice in mandatis datum ut gratiae Christi doctrinam adversus Pelagianos defendendam susciperet: hoc certe tam invictis rationibus quam eruditorum virorum quibus haec placuit opinio auctoritati inniti optaremus. Cum ergo quo tempore objectiones istas posteriores Augustini simul et Prosperi adversarii in vulgus sparserint, non omnino constet apud eruditos, nec proinde quando his a Prospero nostro iterum fuerit responsum; probabile tantum judicamus, illos homines paulo post lectam superiorum objectionum confutationem tumultuario stylo scriptas objectiones in vulgus quanto citius potuerunt sparsisse, quibus statim S. Prosper responsionibus quae subjiciuntur satisfacere non distulit. Etsi non ignoremus has objectiones quibusdam eruditis videri prius a nobis editas tempore praecessisse, de quo judicet lector. Nec mirum vero quod in subjecto opere paulo durius respondere agnoscitur adversariis sanctus noster quam in priori responderat. Cum enim illi presbyteri, ut postea Coelestinus agnovit in epistola (Ad episc. Galliar. cap. 1) , conniventibus etiam episcopis suis, dissensioni Ecclesiarum studentes, indisciplinatas quaestiones in medium vocarent, pertinaciterque dicerent Augustini discipulos praedicare adversantia veritati, prioribus sancti Prosperi responsis surdi, longe pejora et rationi charitatique magis contraria fuerunt commenti.
 
 
-[0175] {#pl.51.0175}
+[175] {#pl.51.175}
 Quis vero sit ille Vincentius qui pessimae causae patronum se praestitit prae caeteris, apud eruditos non omnino constat. Erat tunc temporis in monasterio Lirinensi Vincentius, qui quodam libro contra omnes haereses, cui Commonitorio titulum fecit, circa annum 434 scripto, deinceps celeber in Ecclesia affectus est. Hunc quidam scriptor (Vossius Hist. Pelag. lib. I, c. 9) sparsarum in Prosperum calumniarum auctorem voluit, quia eumdem sancti Augustini doctrinae adversum fuisse contendit: in hanc opinionem ea ratione motus descendens qua Vincentius epistola Coelestini papae manifeste et voluntarie abusus judicaretur. Huic opinioni accedunt etiam alii, qui Vincentium istum Semipelagiani dogmatis sectatoribus accensent (Nor. Hist. Pelag. t. II, c. 11; Antel. Op. Leon. p. 419) . De hoc Gennadius in suo Illustrium virorum Catalogo sic loquitur (Cap. 64) : Vincentius natione Gallus. apud monasterium in Lirinensi insola presbyter, vir in Scripturis sanctis doctus, et notitia ecclesiasticorum dogmatum sufficienter instructus, composuit ad evertenda haereticorum collegia, nitido, et aperto sermone validissimam disputationem (Commonitorium adversus haereses nuncupatur), quam absconso nomine suo attitulavit, Peregrini adversum haereticos: cujus operis quia secundi libri maximam in schedulis partem, a quibusdam furatam, perdidit, recapitulato ejus paucis sermonibus sensu primo, compegit, et in unum librum edidit. Moritur Theodosio et Valentiniano regnantibus, id est anno 448, aut sequenti. Hunc multi sancti Prosperi responsionibus acquievisse, et Augustini doctrinam, quae erat Ecclesiae doctrina, amplexum fuisse hinc colligunt, quia sanctitatis fama ex tunc non exciderit.
 Observat quoque auctor Dissertationis Criticae de veris operibus SS. PP. Leonis Magni et Prosperi Aquitani, opus istud (Commonitorium scilicet), aureum licet, et numquam satis pro dignitate commendandum, eo tamen fine susceptum, ut Augustini doctrinam in suspicionem traheret, jam maxime penes eruditos invaluisse sibi persuasum (Vossius Hist. Pelag., Hen. Noris. Hist. Pelag. l. II c. 11. Nat. Alexand. Hist. Eccl. t. X c. 3 art. 7 § 7) . Quam sententiam ipse fusius nova inductione firmat pag. 411 et 412. Quibus subjungit, quod licet ille Vincentius Commonitorii sui sententias ingeniosius quandoque in ipsam Augustini doctrinam, quam in haereticorum artes atque versutias vibrasse videatur; quando minus tamen in ipsam praevaluerunt, tanto efficaciora in alias sive exortas, sive exorituras in futurum haereses aut sectas quaslibet. Altissimi praedicanda conversione, arma facta sunt; ut inter praecipua quae adversus errores ac schismata penes Ecclesiam deposuerunt antiqui Patres documenta, nullum illa prae Commonitorio frequentius adhibuerit, quod semper experta sit eo validius impugnari rebelles, ac felicius vinci.
 Qui vero de Vincentii Lirinensis monachi, viri sanctitatis et eruditionis fama notissimi, doctrina meliora sentiunt, in hoc conveniunt, ut alium ejusdem nominis quaerant cui ejusmodi objectiones assignent Baronius cum aliis ejus sequacibus Vincentii alterius opus dici posse opinatur, de quo Gennadius in Catalogo, cap. 89: « Vincentius presbyter, et ipse natione Gallus, in divinis Scripturis exercitatus, linguam habens usu loquendi et majorum lectione politam, commentarus est in psalmos; cujus operis legit aliqua sancto homini Dei Connati me audiente; promittens simul, si Dominus vitam et vires daret, se in toto Psalterio, eodem studio laboraturum. » Nec aliquid obstat quin idem agnoscatur esse Vincentius qui anno 439 interfuit concilio Rhegiensi, Constantini seu Constantiani episcopi forte Diensis nomine (Conc. tom. III, p. 1289: Gal. Christ. tom. II, p. 554) . Etsi enim Gelasio (anno 496 demortuo) superstes fuerit Gennadius: nihilominus tamen coaetaneus esse potuit homini anno 430 libros in lucem emittenti. Quae opinio inde etiam vires accipit, quod illos maxime laudare assueverit Gennadius (Cap. 94 et c. 80) , quos Augustino minime faventes noverat; Vincentium vero hunc impense laudaverit in supra citatis.

@@ -1,17 +1,17 @@
 ---
-id: pl.204.5399
-sigla: pl.204.life-of-hugh-of-lacerta-of-saint-stephen
+id: pl.204.5399.la
+work: pl.204.5399
 title: "Life of Hugh of Lacerta of Saint Stephen"
-work: "Life of Hugh of Lacerta of Saint Stephen"
 creator: "Guillelmus Dandina"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5399.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Life of Hugh of Lacerta of Saint Stephen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Guillelmus Dandina  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Vita Hugonis de Lacerta S. Stephani
 VITA B. HUGONIS DE LACERTA S. STEPHANI, ORDINIS GRANDIMONTENSIS INSTITUTORIS, DISCIPULI Auctore Guillelmo DANDINA, Grandimontensi, cognomento de S. Savino, suppari. (Post annum 1157.)(MARTEN., Ampl. Coll. VI, 1143, ex codice Grandimontensi aetate ipsius auctoris exarato.)
@@ -247,5 +246,5 @@ Ego Guillelmus Dandina, qui de sancto Savino improprie cognominor, frater peccat
 Quis unquam tanti viri mirabilia sic ex ordine inquirere aut referre poterit, ut laudare sufficiat? Praefatus namque pastor venerabilis, qui providente Domino in discipulatu illius conversatus atque eruditus est, eique valde familiarissimus fuit, unum nobis de ullo miraculum dicere consuevit; quod tamen nullo modo est praetermittendum, quam mira humilitate intelligitur plenum. Nam et beatae memoriae Hugo tiro, qui, Deo auctore, Engolismensi in episcopatu deservivit Ecclesiae, certus de miraculis et de bonitate illius, quae per eum Dominus dignabatur operari, ea saepe devotione ad eum venire consueverat, ejus praesentia recreari verboque instrui multum desiderans, tanquam ad audiendam Salomonis sapientiam. Quadam namque die contigit ut veniret ad eum episcopus, et, dum ex more consedisset, qui quidem compulsus taedio, ait: « Tantum enim dolorem a dextris in armo miser ego patior, quod sursum eumdem levare vel seorsum flectere, vel in partem aliam declinare nullo modo valeo, qui videlicet ex gutta procedit, ut credo. Collum etiam, guttur et facies, ut videre potestis, ex saeviente praedicto dolore tumida lividaque effecta sunt; unde et mei locum doloris pro amore Dei vestris sanctis manibus tangite, domine, atque palpate. » Quo audito, vir Dei admirans ait: « Miror ego valde cur sic loquimini, domine, manus quidem meae sanguine plenae sunt, vestrae vero sacratae et ad Dei vivi mysterium praeparatae, dono etiam Dei et gratia Dei repletae. Quod vero a me peccatore quaeritis, mihi quidem et aliis, cum necesse fuerit, per vos, operante Domino, et debet et potest praestari; de vobis enim et hujusmodi Dominus dicit: Super aegros manus imponent, et bene habebunt (Marc. XVI) . » Cui respondit episcopus: « Certe, si pro divini mysterii privilegio et honore vos retardare dicitis, scitote quia in statu vestro non partem imparem de divinis tenetis sacramentis atque habetis. Si ego enim indignus peccator indignusque sacerdos per mysterium meis immundis manibus suscipio Dominum, vos quoque in susceptione pauperum et refectione eumdem ipsum recipistis nec alium. Ipse enim dixit: Quod uni ex minimis meis fecistis, et mihi (Matth. XXV) . Et alibi: Qui recipit vos, me recipit (Matth. X) . Et etiam alia multa, de quibus non est modo dicendum per singula. » Vir autem Domini videns episcopum in sua perseverare petitione, noluit cum amplius contristatum manere, sed commune duarum partium bonum eligens, manum continuo episcopi cum sua accepit, eamdemque quo patiebatur cum signo crucis palpando tractandoque deduxit. In hoc praecipue sibi humilitatem custodiens, et sancto debitam episcopo reverentiam exhibens. His vero expletis, absque ulla procrastinatione sanatus est episcopus qui venerat aegrotus. Considerare enim libet quoniam in hoc tam amabili bono cum praedicti viri merito sancti episcopi multum convenit devotio. Ideoque existimandum hoc illum potuisse, quia plus confidit de episcopi quam de sua virtute: cujus enim manum cum sua loco doloris posuit, per eam tamen obtinere quod petebat existimavit. Amen.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Confer. cap. 1 Sententiarum sancti Stephani, supra. Confer cap. 104 Sententiarum sancti Stephani, supra. Id., ibid., cap. 105. Id., ibid., cap. 107. Id., ibid. cap. 101. Id. ibid. Exstant ad eum S. Bernardi et Petri Venerabilis abbatis Cluniacensis epistolae. Praeesse coepit Ecclesiae Burdigalensi anno 1136.

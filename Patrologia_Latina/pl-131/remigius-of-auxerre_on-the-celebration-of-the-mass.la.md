@@ -1,17 +1,17 @@
 ---
-id: pl.131.7941
-sigla: pl.131.on-the-celebration-of-the-mass
+id: pl.131.7941.la
+work: pl.131.7941
 title: "On the Celebration of the Mass"
-work: "On the Celebration of the Mass"
 creator: "Remigius of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7941.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # On the Celebration of the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Remigius of Auxerre  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 De celebratione missae
 EXPOSITIO DE CELEBRATIONE MISSAE.

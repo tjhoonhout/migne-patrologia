@@ -1,17 +1,17 @@
 ---
-id: pl.078.305
-sigla: pl.78.eclogues
+id: pl.078.305.la
+work: pl.078.305
 title: "Eclogues"
-work: "Eclogues"
 creator: "Amalarius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/305.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Eclogues
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Amalarius of Metz  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Eglogae
 I. EGLOGAE AMALARII ABBATIS IN ORDINEM ROMANUM.
@@ -129,5 +128,5 @@ Qualiter quaedam Orationes et cruces in Te igitur agendae sunt
 Te igitur, clementissime Pater, per Jesum Christum Filium tuum dominum nostrum supplices rogamus ac petimus, uti accepta habeas et benedicas. Hic signat oblationem et calicem tribus vicibus; non tamen sub una cruce, sed separatim singulis singulas faciens cruces. Haec + dona, haec + munera, haec + sancta sacrificia, illibata. In primis quae tibi offerimus pro Ecclesia tua sancta catholica, quam pacificare, custodire, adunare, et regere digneris toto orbe terrarum, una cum famulo tuo papa nostro ill. Memento, Domine, famulorum famularumque tuarum. 560 Hic nomina vivorum nominentur si volueris, sed non Dominica die, nisi certis diebus. Et omnium circum astantium, quorum tibi fides cognita est et nota devotio, qui tibi offerunt hoc sacrificium laudis pro se suisque omnibus, pro redemptione animarum suarum, pro spe salutis atque incolumitatis suae, tibique reddunt vota sua aeterno Deo, vivo et vero. Communicantes et diem venerantes . . . . . . Cosmae et Damiani. Si fuerit natale sanctorum, hic dicat: Sed et diem natalitii beati ill., vel beatorum ill., celebrantes, et omnium sanctorum, quorum meritis precibusque concedas, ut in omnibus protectionis tuae muniamur auxilio per Christum Dominum nostrum. Hic inclinat se usque ad altare, dicens: Hanc igitur oblationem servitutis nostrae . . . et in electorum tuorum jubeas grege numerari per Christum Dominum nostrum. Caetera habes superius, pag. 61.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Fanonis varia significatio. Aliquando pro sudario, quod ministri sacri gerebant, alii vocabant mappulas, quibus manipulus successit. Aliquando pro velo, quod super pontificis caput ferebatur instar umbellae, supra pag. 270, et pag. 281, ubi mappa super caput vocatur. Denique aliquando pro panno oblongo ad offerendas recipiendasve oblationes, ut hoc loco. Imo patenas, quas deferunt subdiaconi ad confractionem Hostiarum.

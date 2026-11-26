@@ -1,17 +1,17 @@
 ---
-id: pl.023.6795
-sigla: pl.23.extended-notes-on-the-commentaries-on-ecclesiastes
+id: pl.023.6795.la
+work: pl.023.6795
 title: "Extended notes on the Commentaries on Ecclesiastes"
-work: "Extended notes on the Commentaries on Ecclesiastes"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1576C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6795.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Extended notes on the Commentaries on Ecclesiastes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23–1576C  
-
 [23] {#pl.23.23}
 Notae prolixiores in Commentaria in Ecclesiasticen
 NOTAE PROLIXIORES IN COMMENT. IN ECCLESIASTEN.

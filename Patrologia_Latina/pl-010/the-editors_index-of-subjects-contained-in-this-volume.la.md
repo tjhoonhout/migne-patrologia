@@ -1,17 +1,17 @@
 ---
-id: pl.010.4189
-sigla: pl.10.index-of-subjects-contained-in-this-volume
+id: pl.010.4189.la
+work: pl.010.4189
 title: "Index of subjects contained in this volume"
-work: "Index of subjects contained in this volume"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10–1032"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4189.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Index of subjects contained in this volume
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: The Editors  
 **Series**: PL 10  
 **Columns**: 10–1032  
-
 [10] {#pl.10.10}
 Index rerum quae in hoc tomo continentur
 INDEX RERUM QUAE IN HOC TOMO CONTINENTUR.

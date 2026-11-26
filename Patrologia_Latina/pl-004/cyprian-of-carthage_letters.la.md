@@ -1,25 +1,24 @@
 ---
-id: pl.004.3762
-sigla: pl.4.letters
+id: pl.004.3762.la
+work: pl.004.3762
 title: "Letters"
-work: "Letters"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0432D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–432D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3762.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Letters
 
 **Author**: Cyprian of Carthage  
 **Series**: PL 4  
-**Columns**: 4–0432D  
-
+**Columns**: 4–432D  
 [4] {#pl.4.4}
 Epistolae
 EPISTOLAE.
@@ -29,213 +28,213 @@ EPISTOLAE.
 1 EPISTOLA PRIMA. AD DONATUM 2 .(Erasm., Pamel., ep. II. Rigal., ep. I. Oxon., Lips., liber de Gratia Dei.)
 
 
-[0191A] {#pl.4.0191a}
+[191A] {#pl.4.191a}
 ARGUMENTUM.-- Promiserat Donato Cyprianus sermonem se cum illo habiturum de rebus divinis; jam promissis admonitus satisfacit, ac multis gratiam Dei per Baptismum collatam commendans, quantum sit mutatus ab illo significat, et ad oculum demonstratis mundi erroribus, ad contemptum ejus, ad assiduam denique lectionem et orationem adhortatur.
 
 
-[0192A] {#pl.4.0192a}
+[192A] {#pl.4.192a}
 3 I. CAECILIUS Cyprianus Donato salutem. Bene admones, Donate charissime. Nam et promisisse me memini, et reddendi tempestivum prorsus hoc tempus est, cum 4 , indulgente vindemia, solutus animus in quietem solemnes ac statas anni 5 fatiscentis inducias sortitur 6 . Locus etiam cum die convenit et mulcendis sensibus ac fovendis ad lenes auras blandientis autumni hortorum facies amoena consentit. Hic jucundum sermonibus diem ducere et studentibus 7 fabulis in divina praecepta conscientiam pectoris erudire. Ac ne colloquium 8 nostrum arbiter profanus impediat, aut clamor intemperans familiae strepentis obtundat, petamus hanc sedem. Dant secessum vicina secreta; ubi dum erratici palmitum lapsus nexibus pendulis per arundines bajulas repunt, viteam porticum frondea tecta fecerunt. Bene hic studia in aures damus; et dum in arbores et in vites 9 oblectante prospectu oculos amoenamus, animum simul et auditus instruit et pascit 10 obtutus: quamquam tibi sola nunc gratia, sola cura 11 sermonis est. Contemptis voluptariae visionis illecebris, in me oculus tuus 12 fixus est. Tam aure quam 13 mente totus auditor es, et hoc, amore quo diligis.
 
 
-[0197A] {#pl.4.0197a}
+[197A] {#pl.4.197a}
 14 II. Caeterum, quale vel quantum est quod in pectus tuum veniat ex nobis? Exilis ingenii angusta mediocritas tenues admodum fruges parit, nullis ad copiam foecundi cespitis culminibus 15 ingravescit. Aggrediar tamen facultate 16 qua valeo; nam et materia dicendi facit mecum 17 . In judiciis, in concione 18 pro rostris, opulenta facundia volubili 19 ambitione jactetur. Cum vero de Domino Deo 20 vox est, vocis pura 21 sinceritas non eloquentiae 2 viribus nititur ad fidei argumenta, sed rebus. Denique accipe non diserta sed fortia, nec ad audientiae popularis illecebram 22 culto sermone fucata 23 , sed ad divinam indulgentiam praedicandam rudi veritate simplicia. Accipe quod sentitur antequam discitur, nec per moras temporum longa agnitione colligitur, sed compendio gratiae maturantis hauritur.
 
 
-[0198A] {#pl.4.0198a}
+[198A] {#pl.4.198a}
 24 III. Ego 25 cum in tenebris atque in nocte coeca jacerem, cumque in salo jactantis 26 saeculi nutabundus ac dubius vestigiis oberrantibus fluctuarem, vitae 27 meae nescius, veritatis ac lucis alienus, difficile prorsus ac durum pro illis tunc moribus opinabar quod in salutem mihi divina indulgentia pollicebatur, ut quis renasci denuo posset, utque, in novam vitam lavacro aquae salutaris animatus 28 , quod prius fuerat exponeret, et, corporis licet 29 manente compage 30 , hominem animo ac mente 31 mutaret. Qui possibilis 32 , aiebam, est tanta conversio, ut repente ac perniciter exuatur quod vel genuinum situ 33 materiae naturalis obduruit, vel usurpatum diu senio vetustatis inolevit? Alta haec et profunda penitus radice sederunt. Quando parcimoniam discit qui epularibus coenis et largis dapibus assuevit? et qui pretiosa veste conspicuus in auro atque in purpura fulsit, ad plebeium se ac simplicem cultum quando deponit? Fascibus ille oblectatus et honoribus, esse privatus et inglorius non potest. Hic stipatus clientium cuneis, frequentiore comitatu officiosi agminis honestatus, poenam putat esse cum solus est. Tenacibus semper illecebris necesse est, ut solebat, vinolentia invitet, inflet superbia, iracundia inflammet, rapacitas inquietet, crudelitas stimulet, ambitio delectet, libido praecipitet 34 .
 
 
-[0200B] {#pl.4.0200b}
+[200B] {#pl.4.200b}
 35 IV. Haec egomet 36 saepe mecum. Nam, ut ipse 37 quamplurimis vitae prioris erroribus implicitus 38 tenebar, quibus exui me posse non crederem, sic vitiis 39 adhaerentibus obsecundans eram, et desperatione 40 meliorum, malis meis veluti jam propriis ac vernaculis offavebam. Sed, postquam, undae genitalis auxilio superioris aevi labe detersa, in expiatum pectus serenum ac purum desuper se lumen 41 infudit, postquam, caelitus spiritu hausto, in novum me hominem nativitas secunda reparavit, mirum in modum protinus confirmare se dubia, patere clausa, lucere tenebrosa 42 , facultatem dare quod prius difficile videbatur, geri posse quod impossibile putabatur 43 , ut esset agnoscere terrenum fuisse quod prius carnaliter natum delictis obnoxium viveret, Dei esse coepisse quod jam Spiritus sanctus animaret. Scis ipse profecto et mecum pariter recognoscis quid detraxerit nobis quidve contulerit mors ista criminum, vita virtutum. Scis ipse, nec praedico. In proprias laudes 44 odiosa 45 jactatio est; quamvis non jactatum possit esse, sed gratum, quicquid non virtuti hominis adscribitur, sed de Dei munere praedicatur; ut jam non peccare esse coeperit fidei, quod ante peccatum est, fuerit, 46 erroris humani. Dei est, inquam, Dei est omne 47 quod possumus. Inde vivimus, inde pollemus, inde sumpto et concepto vigore 48 , hic adhuc positi futurorum indicia praenoscimus. Sit tantum timor innocentiae custos, ut, qui in mentes nostras indulgentiae coelestis allapsu clementer Dominus influxit 49 , in animi oblectantis hospitio justa 50 obtemperatione teneatur, ne accepta 51 securitas indiligentiam pariat, et vetus denuo hostis obrepat.
 
 
-[0202A] {#pl.4.0202a}
+[202A] {#pl.4.202a}
 52 V. Caeterum, si tu innocentiae, si justitiae viam 53 teneas, si illapsa 54 firmitate vestigii tui 55 incedas, si in Deum viribus totis ac toto corde suspensus hoc sis tantum quod esse coepisti, tantum tibi ad licentiam datur quantum gratiae spiritalis augetur. Non enim, qui 56 beneficiorum 3 terrestrium mos est, in capessendo munere 57 caelesti mensura 58 ulla vel modus est. Profluens largiter Spiritus nullis finibus premitur, nec coercentibus claustris intra certa metarum spatia fraenatur 59 : manat jugiter, exuberat affluenter. Nostrum tantum sitiat pectus et pateat: quantum illuc fidei 60 capacis afferimus, tantum gratiae inundantis haurimus. Inde jam facultas datur, castitate sobria, mente integra, voce pura, virtute sincera 61 , in medelam dolentium posse venenorum virus extinguere 62 ; animorum desipientium labes, reddita sanitate, purgare; infestis jubere pacem, violentis quietem, ferocientibus lenitatem; immundos et erraticos spiritus, qui se expugnandis hominibus 63 immerserint 64 , ad confessionem minis increpantibus cogere ut recedant, duris verberibus urgere; conflictantes, ejulantes, gementes incremento poenae propagantis extendere, flagris caedere, igne torrere. Res illic geritur, nec videtur; occulta plaga, et poena 65 manifesta. Ita quod esse jam coepimus acceptus spiritus licentia sua potitur; quod necdum corpus ac membra mutavimus, adhuc carnalis aspectus saeculi nube caecatur. Quantus hic animi potentatus, quanta vis est, non tantum ipsum esse subtractum perniciosis contactibus mundi, ut quis 66 expiatus et purus nulla incursantis inimici labe capiatur, sed adhuc majorem et fortiorem viribus fieri, ut in omnem adversarii grassantis exercitum imperioso jure dominetur!
 
 
-[0204A] {#pl.4.0204a}
+[204A] {#pl.4.204a}
 67 VI. Atque, ut illustrius, veritate patefacta, divini muneris indicia clarescant, lucem tibi ad cognitionem dabo; malorum caligine abstersa 68 , operti saeculi tenebras revelabo. Paulisper te crede subduci in montis ardui verticem celsiorem, speculare inde rerum infra te jacentium facies; et, oculis in diversa porrectis, ipse a terrenis contactibus liber fluctuantis mundi turbines intuere: jam saeculi et ipse misereberis tuique admonitus et plus in Deum gratus, majore laetitia quod evaseris gratulaberis. Cerne tu 69 itinera latronibus clausa, maria obsessa praedonibus, cruento horrore castrorum bella ubique divisa 70 . Madet orbis mutuo sanguine; et homicidium, cum admittunt singuli, crimen est, virtus vocatur cum publice geritur. Impunitatem sceleribus acquirit, non innocentiae ratio, sed saevitiae 71 magnitudo.
 
 
-[0205A] {#pl.4.0205a}
+[205A] {#pl.4.205a}
 72 VII. Jam, si ad urbes ipsas oculos 73 tuos atque ora convertas, celebritatem offendes omni solitudine tristiorem. Paratur gladiatorius ludus, ut libidinem crudelium luminum sanguis oblectet. Impletur in succum 74 cibis fortioribus corpus, et arvinae toris membrorum 75 moles robusta pinguescit, ut saginatus in poenam charius pereat. Homo occiditur in hominis voluptatem; et ut quis possit occidere peritia est, usus est, ars est. Scelus non tantum geritur, sed et docetur. Quid potest inhumanius, quid acerbius dici? Disciplina est ut perimere quis possit, et gloria est quod perimit 76 . Quid illud, oro te, quale est ubi se feris objiciunt quos nemo damnavit, aetate integra, honesta satis forma, veste pretiosa? Viventes in ultroneum funus ornantur, malis suis miseri gloriantur. Pugnant ad bestias, non crimine, sed furore. Spectant filios suos patres: frater in cavea est, et soror praesto est. Et spectaculi licet pretium largior muneris apparatus amplificet, ut moeroribus suis mater intersit, hoc, proh dolor 77 ! mater et redimit; et in tam impiis spectaculis tamque diris et funestis 78 esse se non putant oculis 79 parricidas.
 
 
-[0207A] {#pl.4.0207a}
+[207A] {#pl.4.207a}
 80 VIII. Converte hinc vultus ad diversi 81 spectaculi non minus poenitenda contagia: in theatris quoque conspicies quod tibi et dolori sit et pudori. Cothurnus est tragicus prisca facinora carmine 82 recensere. De parricidiis 4 et incestis horror antiquus, expressa ad imaginem veritatis actione, replicatur, ne, saeculis transeuntibus, exolescat quod aliquando commissum est. Admonetur aetas omnis auditu fieri posse quod factum est. Numquam aevi senio delicta moriuntur, numquam temporibus crimen obruitur, numquam scelus oblivione sepelitur. Exempla fiunt quae esse jam facinora destiterunt. Tum delectat in mimis turpitudinum magisterio vel quid domi gesserit recognoscere, vel quid gerere possit audire. Adulterium discitur dum videtur; et, lenocinante ad vitia publicae auctoritatis malo, quae pudica fortasse ad spectaculum matrona processerat, de spectaculo revertitur impudica. Adhuc deinde, morum quantalabes, quae probrorum fomenta, quae alimenta 83 vitiorum, histrionicis gestibus inquinari, videre contra foedus jusque nascendi 84 patientiam incestae turpitudinis elaboratam! Evirantur mares, honor omnis et vigor sexus enervati corporis dedecore mollitur, plusque illic placet quisquis virum in feminam magis fregerit. In laudem crescit 85 ex crimine, et peritior 86 quo turpior judicatur. Spectatur hic, proh nefas! et libenter 87 . Quid non possit suadere qui talis est? Movet sensus, mulcet affectus, expugnat boni pectoris conscientiam fortiorem; nec deest probri blandientis auctoritas, ut auditu molliore pernicies hominibus obrepat. Exprimunt impudicam Venerem, adulterum Martem, Jovem illum suum, non magis regno quam vitiis principem, in terrenos amores cum ipsis suis fulminibus ardentem, nunc in plumas oloris albescere 88 , nunc aureo imbre defluere, nunc in puerorum pubescentium raptus ministris avibus prosilire. Quaere jam nunc an possit esse qui spectat integer vel pudicus. Deos suos 89 quos venerantur imitantur, fiunt miseris et religiosa 90 delicta.
 
 
-[0212A] {#pl.4.0212a}
+[212A] {#pl.4.212a}
 91 IX. O si possis, in illa sublimi specula constitutus, oculos tuos inserere secretis, recludere cubiculorum obductas fores, et ad conscientiam luminum penetralia occulta reserare! aspicias ab impudicis geri quod nec possit aspicere frons 92 pudica, videas quod crimen sit et videre, videas quod vitiorum furore dementes 93 gessisse se negant et gerere festinant: libidinibns insanis in viros viri proruunt; fiunt quae nec illis 94 possunt placere qui faciunt. Mentior nisi alios qui talis est increpat. Turpes turpis infamat, et evasisse se conscium credit, quasi conscientia satis non sit. Iidem in publico accusatores, in occulto rei, in semetipsos censores pariter et nocentes: damnant foris quod intus operantur; admittunt libenter quod cum admiserint 95 criminantur: audacia prorsus cum vitiis faciens 96 , et impudentia congruens impudicis. Nolo mireris quae loquuntur hujusmodi; ore illo quidquid jam voce delinquitur minus est.
 
 
-[0212B] {#pl.4.0212b}
+[212B] {#pl.4.212b}
 97 X. Sed tibi, post insidiosas vias, post diversas orbe toto multiplices pugnas, post spectacula vel cruenta vel turpia, post libidinum probra vel lupanaribus prostituta vel domesticis parietibus obsepta, quorum quo secretior culpa, major audacia est, forum fortasse videatur immune, quod ab injuriis lacessentibus liberum, nullis malorum contactibus polluatur. Illuc aciem tuam flecte. Plura illic quae detesteris invenies, magis oculos tuos inde divertes. Incisae sunt licet leges duodecim tabulis, et publice aere praefixo 98 jura praescripta 99 sint, inter leges ipsas delinquitur, inter jura peccatur. Innocentia nec illic ubi defenditur reservatur. Saevit invicem discordantium rabies, et inter togas pace rupta, forum litibus mugit insanum, hasta illic et gladius et carnifex praesto est, ungula effodiens, equuleus extendens, ignis exurens, ad hominis corpus unum 5 supplicia plura quam membra. Quis inter haec vero subveniat? Patronus 100 ? praevaricatur et decipit. Judex? sed sententiam 101 vendit. Qui sedet crimina vindicaturus admittit, et ut reus innocens pereat, fit nocens judex. Flagrant ubique delicta, et passim multiformi genere peccandi per improbas mentes nocens virus operatur. Hic testamentum subjicit, ille falsum capitali fraude conscribit; hic arcentur haereditatibus liberi, illic bonis donantur alieni; inimicus insimulat, calumniator impugnat, testis infamat. Utrobique grassatur 102 in mendacium criminum 103 prostitutae vocis venalis audacia, cum interim nocentes nec cum innocentibus pereunt 104 . Nullus de legibus metus est; de quaesitore, de judice pavor nullus. Quod potest redimi non timetur. Esse jam inter nocentes innoxium crimen est 105 . Malos quisquis non imitatur 106 offendit. Consensere jura peccatis, et coepit licitum esse quod publicum est. Quis illic rerum pudor, quae esse possit integritas, ubi qui damnent improbos desunt, soli ibi 107 qui damnentur occurrunt?
 
 
-[0215A] {#pl.4.0215a}
+[215A] {#pl.4.215a}
 108 XI. Sed, ne nos videamur 109 eligere fortasse pejora, et studio destruendi per ea oculos tuos ducere quorum tristis atque aversandus aspectus ora et vultus conscientiae melioris offendat, jam tibi illa quae ignorantia saecularis bona opinatur ostendam. Illic etiam fugienda conspicies. Quos honores putas esse, quos fasces, quam affluentiam in divitiis, quam potentiam in castris 110 , in magistratu purpurae speciem, in principatu 111 licentiae potestatem, malorum blandientium virus occultum est et 112 arridentis nequitiae facies quidem laeta, sed calamitatis abstrusae 113 illecebrosa fallacia; instar quoddam 114 veneni, ubi, in lethales succos dulcedine aspersa calliditate fallendi sapore medicato, poculum videtur esse quod sumitur; ubi epota res est, pernicies hausta grassatur. Quippe illum vides qui, amictu clariore conspicuus, fulgere sibi videtur in purpura. Quibus hoc 115 sordibus emit ut fulgeat, quos arrogantium fastus prius 116 pertulit, quas superbas fores matutinus salutator obsedit, quot tumentium 117 contumeliosa vestigia 118 stipatus in clientium cuneos 119 ante praecessit, ut ipsum etiam salutatum 120 comes postmodum pompa praecederet, obnoxia non homini, sed potestati! neque enim coli moribus meruit ille, sed fascibus. Horum denique videas exitus turpes, cum auceps temporum palpator abscessit, cum privati latus nudum desertor assecla foedavit. Tunc laceratae domus plagae conscientiam feriunt, tunc rei familiaris exhaustae 121 damna noscuntur, quibus redemptus favor vulgi, et caducis atque inanibus votis popularis aura quaesita est. Stulta prorsus et vana jactura 122 , frustrantis spectaculi voluptate id parare voluisse quod nec populus acciperet et perderet magistratus!
 
 
-[0217A] {#pl.4.0217a}
+[217A] {#pl.4.217a}
 123 XII. Sed et quos 124 divites opinaris continuantes saltibus saltus et, de confinio pauperibus exclusis, infinita ac sine terminis rura latius porrigentes, quibus argenti et auri maximum pondus et pecuniarum ingentium vel extructi aggeres vel defossae strues, nos etiam inter divitias suas trepidos cogitationis incertae sollicitudo discruciat, ne praedo vastet, ne percussor infestet, ne inimica cujusque locupletioris invidia calumniosis litibus inquietet. Non cibus securo 125 somnusve contingit. Suspirat ille in convivio, bibat licet gemma; et cum epulis marcidum corpus torus mollior alto sinu condiderit 126 , vigilat in pluma; nec intelligit miser speciosa sibi esse supplicia, auro se alligatum teneri, et possideri magis quam possidere divitias atque opes. Atque, o detestabilis 127 caecitas mentium et cupiditatis insanae profunda caligo! cum exonerare se 6 possit et levare ponderibus, pergit magis fortunis angentibus incubare, pergit poenalibus cumulis pertinaciter adhaerere. Nulla in clientes inde largitio est, cum indigentibus nulla partitio 128 ; et pecuniam suam dicunt quam, velut alienam domi clausam, sollicito labore custodiunt, ex qua non amicis, non liberis quicquam, non sibi denique impertiunt. Possident ad hoc tantum ne possidere alteri liceat. Et, o nominum quanta diversitas! bona appellant ex quibus nullus illis nisi ad res malas usus est.
 
 
-[0219A] {#pl.4.0219a}
+[219A] {#pl.4.219a}
 129 XIII. An tu vel illos putas tutos, illos saltem inter honorum infulas et opes largas stabili firmitate securos, quos regalis aulae splendore fulgentes armorum excubantium tutela circumstat? Major illis quam caeteris metus est. Tam ille timere cogitur quam timetur. Exigit poenas pariter de potentiore sublimitas, sit licet satellitum manu septus 130 , et clausum ac protectum latus numeroso stipatore tueatur. Quam securos non sinit esse subjectos, tam necesse est non sit et ipse securus. Ante ipsos terret potestas sua quos facit 131 esse terribiles. Arridet ut saeviat, blanditur ut fallat, illicit ut occidat, extollit 132 ut deprimat. Foenore quodam nocendi, quam fuerit amplior summa dignitatis et honorum, tam major exigitur usura poenarum.
 
 
-[0220A] {#pl.4.0220a}
+[220A] {#pl.4.220a}
 133 XIV. Una igitur placida et fida tranquillitas, una solida et firma et perpetua securitas, si quis, ab his inquietantis saeculi turbinibus extractus, salutaris portus statione fundatus, ad coelum oculos tollat 134 a terris, et ad Domini munus admissus, ac Deo suo mente jam proximus, quicquid apud caeteros in rebus humanis sublime ac magnum videtur, infra suam jacere conscientiam glorietur. Nihil appetere jam, nihil desiderare de saeculo potest qui saeculo major est. Quam stabilis, quam inconcussa tutela est, quam perennibus bonis 135 caeleste praesidium, implicantis mundi laqueis solvi, in lucem immortalitatis aeternae de terrena faece purgari! Viderit 136 quae in nos prius infestantis inimici pernicies insidiosa grassata sit. Plus amare compellimur quod futuri sumus, dum et scire conceditur et damnare quod eramus. Nec ad hoc pretiis aut ambitu aut manu opus est, ut hominis summa vel dignitas vel potestas elaborata mole 137 pariatur; sed gratuitum 138 de Deo munus et facile est 139 . Ut sponte sol radiat, dies luminat, fons rigat, imber irrorat, ita se Spiritus coelestis infundit. Postquam auctorem suum, coelum intuens, anima cognovit, sole altior 140 et hac omni terrena potestate sublimior, id esse incipit quod esse se credit.
 
 
-[0221A] {#pl.4.0221a}
+[221A] {#pl.4.221a}
 XV. Tu tantum, quem jam spiritalibus castris coelestis militia signavit, tene incorruptam, tene sobriam religiosis virtutibus disciplinam. Sit tibi vel oratio assidua vel lectio: nunc cum 141 Deo loquere, nunc Deus tecum: ille te praeceptis suis instruat, ille disponat. Quem ille divitem fecerit 142 , nemo pauperem faciet: penuria esse nulla jam poterit cui semel pectus 143 coelestis sagina saturavit. Jam tibi auro distincta laquearia et pretiosi marmoris crustis vestita domicilia sordebunt, cum scieris te excolendum 144 magis, te potius ornandum, domum tibi hanc esse potiorem quam Dominus insedit templi vice, in qua Spiritus sanctus coepit habitare. Pingamus hanc domum pigmentis innocentiae, luminemus 145 luce justitiae: haec umquam procumbet in lapsum senio vetustatis, nec, pigmento parietis aut auro 146 exolescente foedabitur. Caduca sunt quaecumque fucata sunt, nec fiduciam praebent possidentibus stabilem quae possessionis 147 non habent veritatem. Haec manet 148 cultu jugiter vivido, honore integro, splendore diuturno. Aboleri non potest nec extingui, potest tantum in melius corpore redeunte 7 formari.
 
 
-[0222A] {#pl.4.0222a}
+[222A] {#pl.4.222a}
 149 XVI. Haec interim brevibus, Donate charissime: nam, etsi facilem de bonitate patientiam 150 , mentem solidam 151 , fidem tutam salutaris auditus oblectat, nihilque tam tuis auribus gratum est quam quod in Deo 152 gratum est, moderari tamen dicenda 153 debemus simul juncti et saepius collocuturi 154 . Et, quoniam feriata nunc quies ac tempus est otiosum, quicquid inclinato 155 jam sole in vesperam diei superest, ducamus hanc diem laeti, nec sit vel hora convivii gratiae coelestis immunis. Sonet psalmos 156 convivium sobrium; et ut tibi tenax memoria est, vox canora, aggredere hoc munus ex more 157 . Magis charissimos pasces, si sit 158 nobis spiritalis auditio, prolectet aures religiosa mulcedo.
 
 ### EPISTOLA II.(Pamel., III; Rigalt., Baluz., Paris., II; Oxon. Lips., VIII.) CLERI ROMANI AD CLERUM CARTHAGINENSEM, DE SECESSU DIVI CYPRIANI.
 
 
-[0223A] {#pl.4.0223a}
+[223A] {#pl.4.223a}
 159 EPISTOLA II.(Pamel., III; Rigalt., Baluz., Paris., II; Oxon. Lips., VIII.) CLERI ROMANI AD CLERUM CARTHAGINENSEM, DE SECESSU DIVI CYPRIANI.
 ARGUMENTUM.-- Intellexerat Clerus Romanus a Crementio hypodiacono secessisse Cyprianum in persecutione; pro suo itaque zelo fidei, clerum carthaginensem officii sui admonet ac instruit, quid circa lapsos, interea dum abest illorum episcopus, fieri oporteat.
 
 
-[0224A] {#pl.4.0224a}
+[224A] {#pl.4.224a}
 160 I. Didicimus secessisse benedictum papam Cyprianum a Crementio subdiacono, qui a vobis ad nos venit, certa ex causa: quod utique recte fecerit, propterea quod sit persona insignis. Et imminente agone quem permisit Deus in saeculo colluctandi causa 161 cum adversario simul cum servis suis, volens etiam Angelis et hominibus certamen hoc manifestare, ut qui vicerit coronetur, victus vero reportaverit 162 in se sententiam, quae nobis manifestata est. Et cum incumbat nobis, qui videmur praepositi esse et vice pastoris custodire gregem, si ngligentes inveniamur, dicetur nobis quod et antecessoribus nostris dictum est, qui tam negligentes praepositi erant, quoniam perditum non requisivimus, et errantem non correximus, et claudum non colligavimus 163 , et lac eorum edebamus, et lanis eorum operiebamur (Ezech. XXXIV, 3, 4) . Denique et ipse Dominus implens quae erant scripta in Lege et Prophetis docet dicens 164 : Ego sum pastor bonus, qui pono animam meam pro ovibus meis. Mercenarius autem et cujus non sunt propriae oves, cum viderit lupum venientem, relinquit et fugit 165 , et lupus dispergit eas (Joa. X, 11, 12) . Sed et Simoni sic dicit 166 : Diligis me? Respondit, Diligo. Ait ei: Pasce oves meas (Joa. XXI, 17) . Hoc verbum factum ex actu ipso quo cessit cognoscimus, et caeteri discipuli similiter fecerunt.
 
 
-[0225B] {#pl.4.0225b}
+[225B] {#pl.4.225b}
 167 II. Nolumus ergo, fratres dilectissimi, vos mercenarios inveniri 168 , sed bonos pastores, cum sciatis tum non minimum periculum incumbere si non hortati fueritis fratres nostros stare 169 in fide immobiles, ne in praeceps euntium 170 ad idololatriam funditus eradicetur fraternitas. Nec enim hoc solum 171 verbis vos hortamur, sed discere poteritis a pluribus a nobis ad vos venientibus quoniam ea omnia nos Deo adjuvante et fecimus et facimus cum omni sollicitudine et periculo saeculari, ante oculos plus habentes timorem Dei et poenas perpetuas quam 172 timorem hominum et brevem injuriam, non deserentes fraternitatem, et hortantes eos stare in fide et paratos esse ire 173 cum Domino. Sed et ascendentes ad hoc 174 quod compellebantur revocavimus. Ecclesia stat 175 in fide, licet quidam terrore ipso compulsi, sive quod essent insignes personae, sive apprehensi, timore hominum vererentur 176 : quos quidem separatos a nobis non dereliquimus, sed ipsos cohortati sumus et hortamur agere poenitentiam, si quo modo indulgentiam poterunt recipere ab eo qui potest praestare, ne, si relicti 8 fuerint a nobis, pejores efficiantur.
 
 
-[0227A] {#pl.4.0227a}
+[227A] {#pl.4.227a}
 177 III. Videtis ergo, fratres, quoniam et vos hoc facere debetis, ut etiam illi qui ceciderunt hortatu vestro corrigentes animos eorum, si apprehensi fuerint iterato, confiteantur, ut possint priorem errorem corrigere, et alia quae incumbunt vobis; quae etiam et ipsa subdidimus, ut si qui in hanc tentationem inciderunt, coeperint apprehendi infirmitate, et agant poenitentiam facti sui et desiderent communionem, utique que subveniri eis debet, sive viduae, sive clinomeni, qui se exhibere non possunt, sive hi qui in carceribus sunt, sive exclusi de sedibus suis 178 , utique habere debent qui eis ministrent. Sed et catechumini apprehensi infirmitate decepti esse non debebunt, ut eis subveniatur; et, quod maximum est, corpora martyrum aut caeterorum si non sepeliantur, grande periculum imminet eis quibus incumbit hoc opus. Cujuscumque ergo vestrum, quacumque occasione fuerit effectum hoc opus, certi sumus eum bonum servum aestimari, ut qui in minimo fidelis fuit constituatur super decem civitates. Faciat autem Deus, qui omnia praestat sperantibus in se, ut omnes nos in his operibus inveniamur. Salutant vos fratres qui sunt in vinculis, et presbyteri et tota Ecclesia, quae et ipsa cum summa sollicitudine excubat pro omnibus qui invocant nomen Domini. Sed et vos 179 petimus mutua vice memores sitis nostri. Sciatis autem Bassianum pervenisse ad nos; et petimus vos, qui habetis zelum Dei, harum litterarum exemplum ad quoscumque poteritis transmittere per idoneas occasiones, vel vestras faciatis, sive nuntium mittatis, ut stent fortes et immobiles in fide. Optamus vos, fratres charissimi, semper bene valere.
 
 ### EPISTOLA III.(Erasm., III, 21; Pamel., IV; Rig., Baluz., Paris., III; Oxon., Lips., IX.) AD PRESBYTEROS ET DIACONOS ROMAE CONSISTENTES.
 
 
-[0228A] {#pl.4.0228a}
+[228A] {#pl.4.228a}
 180 EPISTOLA III.(Erasm., III, 21; Pamel., IV; Rig., Baluz., Paris., III; Oxon., Lips., IX.) AD PRESBYTEROS ET DIACONOS ROMAE CONSISTENTES.
 
 
-[0228B] {#pl.4.0228b}
+[228B] {#pl.4.228b}
 ARGUMENTUM.-- Epistola haec familiaris est; quare argumento non indiget, potissimum cum ex titulo ipso id satis colligi queat. Desideratur autem epistola Cleri Romani ad quam respondet Cyprianus.
 I. Cyprianus presbyteris et diaconibus Romae consistentibus fratribus salutem. Cum de excessu boni viri collegae mei rumor apud nos incertus esset, fratres charissimi, et opinio dubia nutaret, accepi a vobis litteras ad me missas per Crementium 181 hypodiaconum, quibus plenissime de glorioso ejus exitu instruerer; et exultavi satis quod, pro integritate administrationis ejus, consummatio quoque honesta processerit. In quo vobis quoque plurimum gratulor quod ejus memoriam tam celebri et illustri testimonio prosequamini, ut per vos innotesceret nobis quod et vobis esset circa praepositi memoriam gloriosum, et nobis quoque fidei ac virtutis praeberet exemplum. Nam quantum 182 perniciosa res est ad sequentium lapsum ruina praepositi, in tantum contra utile est et salutare cum se episcopus per firmamentum fidei fratribus praebet imitandum.
 
 
-[0229A] {#pl.4.0229a}
+[229A] {#pl.4.229a}
 183 II. Legi etiam alias litteras 184 in quibus nec quis scripserit, nec ad quos scriptum sit, significanter expressum est. Et quoniam me in iisdem litteris et scriptura et sensus et chartae ipsae quoque moverunt ne quid ex vero vel subtractum sit vel immutatum, eamdem ad vos epistolam authenticam remisi, ut recognoscatis an ipsa sit quam Crementio hypodiacono perferendam dedistis. Perquam etenim grave est si epistolae clericae veritas mendacio aliquo et fraude corrupta est. Hoc igitur ut scire 9 possimus, et scripturam et subscriptionem an vestra sit recognoscite, et nobis quid sit in vero rescribite. Opto vos, fratres charissimi, semper bene valere.
 
 ### EPISTOLA IV.(Pamel., V; Rig., Baluz., Pariss., IV; Oxon. Lips., V.) AD PRESBYTEROS ET DIACONOS.
 
 
-[0229B] {#pl.4.0229b}
+[229B] {#pl.4.229b}
 185 EPISTOLA IV.(Pamel., V; Rig., Baluz., Pariss., IV; Oxon. Lips., V.) AD PRESBYTEROS ET DIACONOS.
 
 
-[0230A] {#pl.4.0230a}
+[230A] {#pl.4.230a}
 ARGUMENTUM.-- Hortatur clerum suum D. Cyprianus, jam in secessu constitutus, ut vice sua rite fungantur, neve quid aut constitutis in carcere aut caeteris pauperibus desit: deinde ut plebem in quiete contineant, ne, si glomeratim ad martyres in carcere visitandos concurrant, tandem id illis interdicatur.
 186 I. Cyprianus presbyteris et diaconibus fratribus charissimis salutem. Saluto vos incolumis per Dei gratiam, fratres charissimi, laetus quod circa incolumitatem quoque vestram omnia integra esse cognoverim. Et quoniam mihi interesse nunc non permittit loci conditio, peto vos pro fide et religione vestra fungamini illic et vestris partibus et meis, ut nihil vel ad disciplinam vel ad diligentiam desit. Quantum autem ad sumptus suggerendos, sive illis qui, gloriosa voce Dominum confessi, in carcere sunt constituti, sive iis qui pauperes et indigentes laborant et tamen in Domino perseverant, peto, nihil desit, cum summula omnis quae redacta est illic sit apud clericos distributa propter ejusmodi casus, ut haberent plures unde ad necessitates et pressuras singulorum operari possint.
 
 
-[0230B] {#pl.4.0230b}
+[230B] {#pl.4.230b}
 II. Peto quoque ut ad procurandam quietem solertia et sollicitudo vestra non desit 187 . Nam etsi fratres pro dilectione sua cupidi sunt ad conveniendum et visitandum confessores bonos quos illustravit jam gloriosis initiis divina dignatio, tamen caute hoc, et non glomeratim, nec per multitudinem simul junctam puto esse faciendum, ne ex hoc ipso invidia concitetur, et introeundi aditus denegetur, et dum insatiabiles totum volumus, totum perdamus. Consulite ergo et providete ut cum temperamento hoc agi tutius possit 188 , ita ut presbyteri quoque qui illic apud confessores offerunt, singuli cum singulis diaconis per vices alternent, quia et mutatio personarum et vicissitudo convenientium minuit invidiam. Circa omnia enim mites et humiles, ut servis Dei congruit, temporibus servire et quieti prospicere et plebi providere debemus. Opto vos, fratres carissimi ac desiderantissimi 189 , semper bene valere et nostri meminisse. Fraternitatem universam salutate. Salutant vos Victor diaconus et qui mecum sunt. Valete.
 
 ### EPISTOLA V.(Erasm., III, 20. Pamel., IV; Rig, Baluz, Paris, V; Oxon. Lips., XIV). AD PRESBYTEROS ET DIACONOS.
 
 
-[0231B] {#pl.4.0231b}
+[231B] {#pl.4.231b}
 190 EPISTOLA V.(Erasm., III, 20. Pamel., IV; Rig, Baluz, Paris, V; Oxon. Lips., XIV). AD PRESBYTEROS ET DIACONOS.
 ARGUMENTUM.-- Ejusdem pene arguwenti est cum praecedenti, praeterquam quod Confessores quoque sui officii vult admoneri a Clero, ut humilitati dent operam, ac Presbyteris ac Diaconis morem gerant; obiter etiam secessus sui causam reddit. Est autem etiam haec e numero Epistolarum XIII, de quibus infra Epistola XV.
 191 I. Cyprianus presbyteris et diaconis fratribus salutem. Optaveram quidem, fratres carissimi, ut universum clerum nostrum integrum et incolumen meis litteris salutarem. Sed quoniam infesta tempestas, quae plebem nostram ex maxima parte prostravit, hunc quoque 192 addidit nostris doloribus cumulum ut etiam cleri portionem sua strage perstringeret, oramus Dominum ut vos saltem, quos et in fide et in virtute stare cognovimus, tutos quoque in posterum per divinam misericordiam salutemus. Et quamquam causa compelleret ut ipse ad vos properare et venire deberem, primo cupiditate et desiderio vestri, quae res in votis meis summa est, tum deinde ut ea quae circa ecclesiae gubernacula 193 utilitas communis exposcit tractare simul et plurimorum 10 consilio examinata delimare possemus, tamen potius visum est adhuc interim latebram et quietem tenere respectu utilitatum aliarum quae ad pacem omnium nostrum pertinent et salutem, quarum vobis a Tertullo fratre nostro carissimo ratio reddetur: qui pro caetera 194 sua cura quam impense 195 divinis operibus impertit, etiam hujus consilii auctor fuit ut cautus et moderatus existerem, nec me in conspectum publicum, et maxime ejus loci ubi toties 196 flagitatus et quaesitus fuissem, temere committerem.
 
 
-[0232B] {#pl.4.0232b}
+[232B] {#pl.4.232b}
 197 II. Fretus ergo et dilectione et religione vestra, quam satis novi, his litteris et hortor et mando ut vos, quorum minime illic invidiosa et non adeo periculosa praesentia est, vice mea fungamini circa gerenda ea quae administratio religiosa deposcit. Habeatur interim quantum potest et quomodo potest et pauperum cura, sed qui tamen inconcussa fide stantes gregem Christi non reliquerunt, ut his ad tolerandam penuriam sumptus per vestram diligentiam suggeratur, ne quod circa fidentes tempestas non fecit, circa laborantes necessitas faciat. Confessoribus etiam gloriosis impertiatur cura propensior. Et quamquam sciam plurimos ex his fratrum voto et dilectione susceptos, tamen si qui sunt qui vel vestitu vel sumptu indigeant, sicut etiam pridem vobis scripseram cum adhuc essent in carcere constituti, subministrentur eis quaecumque sunt necessaria, modo ut sciant ex vobis et instruantur et discant quid, secundum Scripturarum magisterium, ecclesiastica disciplina deposcat, humiles et modestos et quietos esse debere, ut honorem sui nominis servent, et qui gloriosi voce fuerunt 198 , sint et moribus gloriosi, faciant se dignos ut, in omnibus Dominum promerentes, ad coelestem coronam laudis suae consummatione perveniant. Plus enim superest quam quod transactum videtur, cum scriptum sit: Ante mortem ne laudes hominem quemquam (Eccli. XI, 30) . Et iterum: Esto fidelis usque ad mortem, et dabo tibi coronam vitae (Apocal. II, 10) . Et Dominus quoque dicat: Qui toleraverit usque ad finem, hic salvabitur (Matth. X, 22) . Imitentur Dominum, qui sub ipso tempore passionis non superbior sed humilior fuit. Tunc enim discipulorum suorum pedes lavit dicens: Si ego lavi pedes vestros, magister et dominus, et vos debetis aliorum pedes lavare. Exemplum enim dedi vobis ut sicut ego feci et vos faciatis 199 (Joan. XIII, 14, 15) . Item Pauli apostoli documenta sectentur 200 , qui, post carcerem saepe repetitum, post flagella, post bestias, circa omnia mitis et humilis perseveravit, nec post tertium coelum et paradisum quicquam sibi insolenter assumpsit dicens: Neque gratis panem manducavimus ab aliquo vestrum, sed 201 in labore et fatigatione nocte et die operantes, ne quem vestrum gravaremus (II Thess. II, 8) .
 
 
-[0234A] {#pl.4.0234a}
+[234A] {#pl.4.234a}
 202 III. Haec singula, oro vos, insinuate fratribus nostris. Et quia is exaltabitur qui se humiliaverit 203 (Luc. XIV, 11) , nunc est ut magis insidiantem adversarium metuant, qui fortiorem quemque magis aggreditur, et, acrior factus hoc ipso quo victus est, superantem superare conatur. Dominus faciat ut et ego iterum illos mature 204 videre et salutari exhortatione 205 componere mentes eorum ad servandam gloriam suam possim. Doleo enim quando audio quosdam improbe et insolenter discurrere et ad ineptias vel ad discordias vacare; Christi membra, et jam Christum confessa, per concubitus illicitos inquinari, nec a diaconis aut presbyteris regi posse, sed id agere ut per paucorum pravos et malos mores multorum et bonorum confessorum gloria honesta maculetur: quos vereri debent, ne ipsorum testimonio et judicio condemnati, ab eorum societate priventur. Is enim demum confessor 11 illustris et verus est de quo postmodum non erubescit Ecclesia, sed gloriatur.
 
 
-[0234B] {#pl.4.0234b}
+[234B] {#pl.4.234b}
 206 IV. Ad id vero quod scripserunt mihi compresbyteri nostri Donatus et Fortunatus, Novatus et Gordius, solus rescribere nihil potui, quando a primordio episcopatus mei statuerim nihil sine consilio vestro et sine consensu plebis mea privatim sententia gerere. Sed, cum ad vos per Dei gratiam venero, tunc de iis quae vel gesta sunt vel gerenda, sicut honor mutuus poscit, in commune tractabimus. Opto vos, fratres charissimi ac desiderantissimi, semper bene valere et mei meminisse. Fraternitatem quae vobiscum est multum a me salutate, et ut nostri meminerit admonete. Valete.
 
 ### EPISTOLA VI.(Erasm., I, 5; Pamel., VII; Rig., Baluz., Paris., VI; Oxon., Lips., XIII.) AD ROGATIANUM PRESBYTERUM ET CAETEROS CONFESSORES.
 
 
-[0235A] {#pl.4.0235a}
+[235A] {#pl.4.235a}
 EPISTOLA VI.(Erasm., I, 5; Pamel., VII; Rig., Baluz., Paris., VI; Oxon., Lips., XIII.) AD ROGATIANUM PRESBYTERUM ET CAETEROS CONFESSORES.
 ARGUMENTUM.-- Rogatianum et caeteros confessores exhortatur ad disciplinam observandam, ne qui Christum voce confessi fuerant, operibus abnegare viderentur: obiter increpans quosdam eorum qui, extorres facti ob fidem, in patriam tamen injussi reverti non verebantur, atque hoc est quod Cyprianus infra dicit, Epistola XV, extorribus quando oportuit objurgationem non defuisse: nam in secessu scriptam hanc Epistolam patet.
 
 
-[0235B] {#pl.4.0235b}
+[235B] {#pl.4.235b}
 207 I. Cyprianus Rogatiano presbytero et caeteris confessoribus fratribus salutem. Et jampridem vobis, fratres charissimi ac fortissimi, litteras miseram, quibus fidei et virtuti vestrae verbis exultantibus gratularer, et nunc non aliud in primis vox nostra complectitur quam ut laeto animo frequenter ac semper gloriam vestri nominis praedicemus. Quid enim vel majus in votis meis potest esse vel melius quam cum video confessionis vestrae honore luminatum gregem Christi? Nam, cum gaudere in hoc omnes fratres oporteat, tum in gaudio communi major est episcopi portio: Ecclesiae enim gloria praepositi gloria est. Quantum dolemus ex illis quos tempestas inimica prostravit, tantum laetamur ex vobis, quos diabolus superare non potuit.
 
 
-[0236A] {#pl.4.0236a}
+[236A] {#pl.4.236a}
 208 II. Hortamur tamen per communem fidem, per pectoris nostri veram circa vos et simplicem charitatem, ut, qui adversarium prima hac congressione vicistis, gloriam vestram forti et perseveranti 209 virtute teneatis. Adhuc in saeculo sumus, adhuc in acie constituti, de vita nostra quotidie dimicamus. Danda opera est ut post haec initia ad incrementa quoque veniatur, et consummetur in vobis quod jam rudimentis felicibus esse coepistis. Parum est adipisci aliquid potuisse; plus est quod adeptus es posse servare; sicut et fides ipsa et nativitas salutaris, non accepta, sed custodita, vivificat. Nec statim consecutio, sed consummatio hominem Deo servat. Dominus hoc magisterio suo docuit dicens: Ecce sanus factus es, jam noli peccare, ne quid tibi deterius fiat 210 (Joan. V, 14) . Puta hoc illum et confessori suo dicere: « Ecce confessor factus es, jam noli peccare, ne quid tibi deterius fiat. » Salomon denique et Saul et caeteri multi, quamdiu in viis Domini ambulaverunt, datam sibi gratiam tenere potuerunt 211 . Recedente ab iis disciplina Dominica, recessit et gratia.
 
 
-[0236B] {#pl.4.0236b}
+[236B] {#pl.4.236b}
 212 III. Perseverandum nobis est in arcto et in angusto itinere laudis et gloriae; et cum quies et humilitas et bonorum morum tranquillitas Christianis omnibus congruat, secundum Domini vocem, qui neminem alium respicit 213 nisi humilem et quietum et trementem sermones suos (Isa. LXVI, 2) , tum magis hoc observare et implere confessores 214 oportet, qui exemplum facti estis caeteris fratribus, ad quorum mores omnium vita et actus debeat provocari. Nam, sicut Judaei a Deo alienati sunt, propter quos nomen Dei blasphematur in Gentibus, ita contra Deo chari sunt per quorum disciplinam nomen Domini laudabili testimonio praedicatur,12 sicut scriptum est, Domino praemonente et dicente: Luceat lumen vestrum coram hominibus, ut videant opera vestra bona, et clarificent Patrem vestrum qui in coelis est (Matth. V, 16) . Et Paulus apostolus dicit: Lucete sicut luminaria in mundo (Philip. II, 15) . Et Petrus similiter hortatur: Sicut hospites, inquit, et peregrini, abstinete vos a carnalibus desideriis, quae militant adversus animam, conversationem 215 habentes inter gentiles 216 bonam, ut, dum detractant de vobis quasi de malignis, bona opera vestra aspicientes de magnificent Dominum (I Pet. II, 11, 12) . Quod quidem maxima pars vestrum cum meo gaudio curat, et confessionis ipsius honore 217 melior facta, tranquillis et bonis moribus gloriam suam custodit et servat.
 
 
-[0237B] {#pl.4.0237b}
+[237B] {#pl.4.237b}
 218 IV. Sed quosdam audio inficere numerum vestrum et laudem praecipui nominis prava sua conservatione destruere: quos etiam vos ipsi, utpote amatores et conservatores laudis 219 vestrae, objurgare et comprimere et emendare debetis. Cum quanto enim nominis vestri pudore delinquitur, quando aliquis temulentus et lasciviens demoratur, alius in eam patriam unde extorris factus est regreditur, ut apprehensus, non jam quasi Christianus, sed quasi nocens pereat? Inflari aliquos et tumere audio, cum scriptum sit: Noli altum sapere, sed time. Si enim Dominus naturalibus ramis non pepercit, ne forte nec tibi parcat (Rom. XI, 20, 21) . Dominus noster sicut ovis ad victimam ductus est, et sicut agnus coram tondente se sine voce sic non aperuit os suum (Isa. LIII, 7) . Non sum, inquit, contumax, neque contradico 220 . Dorsum meum posui ad flagella et maxillas meas ad palmas. Faciem autem meam non averti a foeditate sputorum (Isa. L, 5, 6) . Et quisquam per ipsum nunc atque in ipso vivens extollere se audet et superbire, immemor et factorum quae ille gessit 221 , et mandatorum quae nobis vel per se vel per Apostolos suos tradidit? Quod si non est major domino suo servus (Joan. XIII, 15, 16) , qui Dominum sequuntur, humiles et quieti et taciturni vestigia ejus imitentur, quando quisque 222 inferior fuerit sublimior fiat, dicente Domino: Qui minimus fuerit in vobis, hic erit magnus (Luc. IX, 48) .
 
 
-[0238B] {#pl.4.0238b}
+[238B] {#pl.4.238b}
 223 V. Quid deinde illud, quam vobis execrandum debet videri, quod cum summo animi nostri gemitu et dolore cognovimus non deesse qui Dei templa et post confessionem sanctificata et illustrata membra turpi et concubitu suo plus maculent, cubilia sua cum feminis promiscua 224 jungentes, quando, etsi stuprum conscientiae eorum desit, hoc ipso grande crimen est quod illorum scandalo in aliorum ruinas exempla nascuntur 225 . Contentiones quoque et aemulationes inter vos nullas esse oportet, cum pacem suam nobis dimiserit Dominus, et scriptum sit: Diliges proximum tuum tamquam te. Si autem mordetis et incusatis invicem, videte ne consumamini ab invicem (Gal. V, 14, 15) . A conviciis etiam et maledictis 226 , quaeso vos, abstinete, quia neque maledici regnum Dei consequuntur (I Cor. VI, 10) , et lingua quae Christum confessa est, incolumis et pura cum suo honore servanda est: nam qui pacifica et bona et justa, secundum praeceptum Christi, loquitur, Christum quotidie confitetur. Saeculo renuntiaveramus 227 cum baptisati sumus. Sed nunc vere renuntiavimus saeculo quando tentati et probati a Deo, nostra omnia relinquentes, Dominum secuti sumus, et fide ac timore ejus stamus et vivimus.
 
 
-[0239B] {#pl.4.0239b}
+[239B] {#pl.4.239b}
 228 VI. Corroboremus nos exhortationibus 229 mutuis, et magis ac magis proficiamus in Domino, ut, cum, pro sua misericordia, pacem fecerit, quam se facturum repromittit, novi et pene mutati ad Ecclesiam revertamur, et excipiant nos, sive fratres nostri, sive gentiles, circa omnia correctos 230 atque in melius reformatos, et qui admirati fuerant prius in virtutibus gloriam, nunc13 admirentur in moribus disciplinam. Et quamquam clero nostro, et nuper cum adhuc essetis in carcere constituti, sed nunc quoque denuo, plenissime scripserim ut, si quid vel ad vestitum vestrum vel ad victum necessarium fuerit, suggeratur, tamen etiam ipse de sumpticulis propriis quos mecum ferebam misi vobis CCL, sed et alia CCL proxime miseram. Victor quoque ex lectore diaconus, qui mecum est, misit vobis CLXXV. Gaudeo autem quando cognosco plurimos fratres nostros pro sua dilectione certatim concurrere et necessitates vestras suis collationibus adjuvare. Opto vos, fratres charissimi, semper bene valere et nostri meminisse.
 
 ### EPISTOLA VII.(Erasm., IV, 4; Pamel., VIII; Oxon., Lips. XI; Rigalt., Baluz., Paris., VII.) AD CLERUM, DE PRECANDO DEO.
 
 
-[0240A] {#pl.4.0240a}
+[240A] {#pl.4.240a}
 231 EPISTOLA VII.(Erasm., IV, 4; Pamel., VIII; Oxon., Lips. XI; Rigalt., Baluz., Paris., VII.) AD CLERUM, DE PRECANDO DEO.
 
 
-[0240B] {#pl.4.0240b}
+[240B] {#pl.4.240b}
 ARGUMENTUM.-- Ejusdem fere est argumenti cum duabus praecedentibus, praeterquam quod hic ad preces exhortetur assiduas.
 232 I. Cyprianus presbyteris et diaconibus fratribus salutem. Quamquam sciam, fratres charissimi, pro timore quem singuli debemus Deo, vos quoque illic assiduis orationibus et enixis precibus instanter incumbere, admoneo tamen et ipse religiosam sollicitudinem vestram ut 233 ad placandum atque exorandum Dominum, non voce sola, sed et jejuniis et lacrymis et omni genere deprecationis ingemiscamus. Intelligendum est enim et confitendum pressurae istius tam turbidam vastitatem, quae gregem nostrum maxima ex parte populata est et adhuc usque populatur, secundum peccata nostra venisse, dum viam Domini non tenemus, nec data nobis ad salutem coelestia mandata servamus. Fecit Dominus noster voluntatem Patris, et nos non facimus Domini voluntatem, patrimonio et lucro studentes, superbiam sectantes, aemulationi et dissensioni vacantes, simplicitatis et fidei negligentes, saeculo verbis solis et non factis renuntiantes, unusquisque sibi placentes et omnibus displicentes. Vapulamus itaque ut meremur, cum scriptum sit: Servus autem ille qui cognoscit voluntatem domini sui, et non paruerit 234 voluntati ejus, vapulabit multis (Luc. XII, 47) . Quas autem plagas, quae verbera non meremur, quando nec confessores, qui exemplo caeteris ad bonos mores esse debuerant, teneant disciplinam? Itaque, dum quosdam insolenter extollit confessionis suae tumida 235 et inverecunda jactatio, tormenta venerunt, et tormenta 236 sine fine tortoris, sine exitu damnationis, sine solatio mortis, tormenta quae ad coronam non facile dimittant, sed tamdiu torqueant quamdiu dejiciant; nisi si aliquis, divina dignatione subtractus, inter ipsa cruciamenta profecerit 237 , adeptus gloriam non termino supplicii, sed velocitate moriendi.
 
 
-[0241C] {#pl.4.0241c}
+[241C] {#pl.4.241c}
 II. Haec patimur delicto et merito nostro, sicut praemonuit divina censura dicens: Si dereliquerint legem meam et in judiciis meis 238 non ambulaverint, si justificationes meas profanaverint et praecepta mea non observaverint, visitabo in virga facinora eorum et in flagellis delicta eorum (Psal. LXXXVIII, 31-33) . Virgas igitur et flagella sentimus, qui Deo nec bonis factis placemus, nec pro peccatis satisfacimus. Rogemus de intimo corde et de tota mente misericordiam Dei, quia et ipse addidit dicens: Misericordiam autem meam non dispergam ab eis (Ibid.) . Petamus, et accipiemus; et si accipiendi mora et tarditas fuerit, quoniam graviter offendimus, pulsemus, quia et pulsanti aperietur (Matth. VII, 7, 8, XVIII, 19; Luc. XI, 9, 10) , si modo pulsent ostium preces, gemitus et lacrymae nostrae, 14 quibus insistere et immorari oportet, etsi sit unanimis oratio.
 
 
-[0242A] {#pl.4.0242a}
+[242A] {#pl.4.242a}
 III. Nam quod magis suasit et compulit ut has ad vos litteras scriberem, scire debetis, sicut Dominus ostendere et revelare dignatus est 239 ; dictum esse in visione: Petite, et impetratis 240 ; tunc deinde praeceptum plebi assistenti ut pro quibusdam personis designatis sibi peterent, in petendo autem fuisse dissonas voces et dispares 241 voluntates, et vehementer hoc displicuisse illi qui dixerat, Petite, et impetratis, quod plebis inaequalitas discreparet, nec esset fratrum consensio una et simplex et juncta concordia, cum scriptum sit, Deus qui inhabitare facit unanimes in domo (Psal. LXVII, 7) , et in Actis Apostolorum legamus, Turba autem eorum qui crediderant anima ac mente una agebant (Act. IV, 32) ; et Dominus sua voce mandaverit dicens: Hoc est mandatum meum, ut diligatis invicem (Joa. XV, 17) . Et iterum: Dico autem vobis quoniam, si duobus ex vobis convenerit 242 in terra, de omni re quamcumque petieritis continget vobis a Patre meo qui in coelis est (Matth. XVIII, 19) . Quod si duo unanimes tantum possunt, quid si unanimitas apud omnes esset? Quod si secundum pacem quam nobis Dominus dedit universis fratribus conveniret, jampridem de divina misericordia impetrassemus quod petimus, nec tamdiu in hoc salutis et fidei nostrae periculo fluctuaremus. Immo vero, nec venissent fratribus haec mala, si in unum fraternitas fuisset animata.
 
 
-[0242B] {#pl.4.0242b}
+[242B] {#pl.4.242b}
 243 IV. Nam et illud ostensum est, quod sederet paterfamilias, sedente sibi ad dexteram juvene; qui juvenis, anxius et cum quadam indignatione subtristis, maxillam manu tenens, moesto vultu sedebat. Alius vero in sinistra parte consistens rete portabat, quod se mittere, ut circumstantem populum caperet, minabatur. Et cum miraretur quid hoc esset ille qui vidit, dictum est ei juvenem qui ad dexteram sic sederet, contristari et dolere quod praecepta sua non observarentur; illum vero in sinistra exultare quod sib daretur occasio ut a patrefamilias potestatem sumeret saeviendi. Hoc prius longe ostensum est, quam tempestas vastitatis hujus oriretur 244 . Et vidimus impletum quod fuerat ostensum, ut, dum Domini praecepta contemnimus, dum datae legis mandata salutaria non tenemus, facultatem nocendi inimicus acciperet, minus armatos et ad repugnandum minus cautos jactu retis operiret.
 
 
-[0243A] {#pl.4.0243a}
+[243A] {#pl.4.243a}
 245 V. Oremus instanter et assiduis precibus ingemiscamus. Nam et hoc nobis non olim 246 per visionem, fratres charissimi, exprobratum sciatis, quod dormitemus in precibus, nec vigilanter oremus. Et Deusutique, qui quem corripit diligit (Prov. III, 12) , quando corripit ad hoc corripit ut emendet, ad hoc emendat ut servet. Excutiamus itaque et abrumpamus somni vincula, et instanter ac vigilanter oremus, sicut Paulus apostolus praecipit dicens: Instate orationi vigilantes in ea (Coloss. IV, 2) . Nam et Apostoli orare diebus ac noctibus non destiterunt, et Dominus quoque ipse disciplinae magister et exempli nostri via frequenter et vigilanter oravit, sicut in Evangelio legimus: Exiit in montem orare, et fuit pernoctans in oratione Dei (Luc. VI, 12) . Et utique quod orabat orabat ille pro nobis, cum peccator ipse non esset, sed aliena peccata 247 portaret. Adeo autem pro nobis ille deprecabatur ut legamus alio loco: Dixit autem Dominus ad Petrum: Ecce Satanas postulavit ut vos vexaret quomodo triticum. Ego autem rogavi pro te ne deficiat fides tua (Luc. XXII, 31) . Quod si pro nobis ac pro delictis nostris ille et laborabat et vigilabat et precabatur, quanto nos magis insistere precibus et orare, et primo ipsum Dominum rogare, tum deinde per ipsum Deo Patri satisfacere15 debemus? Habemus advocatum et deprecatorem pro peccatis nostris Jesum Christum Dominum et Deum nostrum, si modo nos in praeteritum peccasse poeniteat, et confitentes atque intelligentes delicta nostra, quibus nunc Dominum offendimus, vel de caetero nos ambulare in viis ejus et praecepta ejus metuere spondeamus. Pater nos corrigit et tuetur, stantes tamen in fide et pressuris atque angustiis, scilicet Christo ejus firmiter adhaerentes, sicut scriptum est: Quis nos separabit a dilectione Christi? pressura, an angustia, an persecutio, an fames, an nuditas, an periculum, an gladius (Rom. VIII, 35) ? Nihil horum potest separare credentes, nihil potest avellere corpori ejus et sanguini cohaerentes. Persecutio ista examinatio est atque exploratio pectoris nostri. Excuti nos Deus voluit et probari, sicut suos semper probavit; nec tamen in probationibus ejus aliquando auxilium credentibus defuit.
 
 
-[0244A] {#pl.4.0244a}
+[244A] {#pl.4.244a}
 VI. Denique ad minimum famulum suum et in delictis licet plurimis constitutum et dignatione ejus indignum, tamen ille pro sua circa nos bonitate mandare dignatus est. « Dic illi, inquit, securus sit, quia pax ventura est; sed quod interim morula est, supersunt adhuc aliqui qui probentur. » Sed et de victu parco et sobrio potu divinis dignationibus admonemur; scilicet ne vigore coelesti sublime jam pectus illecebra saecularis enervet, vel ne largioribus epulis mens gravata minus ad preces orationis evigilet.
 248 VII. Dissimulare haec singula et apud conscientiam meam solus occultare non debui, quibus unusquisque nostrum et instrui et regi possit. Nec ipsi denique 249 apud vos hanc epistolam teneatis occultam, sed legendam fratribus suggeratis. Intercipere enim quibus nos Dominus admonere et instruere dignatur, ejus est qui admoneri et instrui fratrem suum nolit. Probari nos a Domino nostro sciant, nec umquam a fide qua in eum semel credidimus, praesentis pressurae conflictatione deficiant. Delicta sua singuli recognoscentes, vel modo conversationem veteris hominis exponant. Nemo enim retro attendens et superponens manum suam super aratrum aptus est regno Dei. Denique et uxor Lot, quae liberata, contra praeceptum, retro respexit, quod evaserat perdidit. Attendamus non posteriora, quo diabolus revocat, sed priora, quo Christus vocat. Oculos erigamus ad coelum, ne oblectamentis et illecebris nos suis terra decipiat. Unusquisque oret Deum, non pro se tantum, sed pro omnibus fratribus, sicut Dominus orare nos docuit; ubi non singulis privatam precem mandat, sed oratione communi et concordi prece orantes pro omnibus jussit orare. Si nos Dominus humiles et quietos, si nobis invicem copulatos, si circa iram suam timidos, si praesenti tribulatione correctos emendatosque conspexerit, tutos ab inimici infestationibus exhibebit. Praecessit disciplina, sequetur et venia.
 
 
-[0245A] {#pl.4.0245a}
+[245A] {#pl.4.245a}
 VIII. Nos tantum, sine cessatione poscendi et cum fide accipiendi, simplices et unanimes Dominum deprecemur, cum gemitu pariter et fletu deprecantes, sicut deprecari oportet eos qui sint positi inter plangentium ruinas et timentium reliquias, inter numerosam languentium 250 stragem et exiguam stantium firmitatem. Rogemus pacem 251 maturius reddi, cito latebris nostris et periculis subveniri, impleri quae 252 famulis suis Dominus dignatur ostendere, redintegrationem Ecclesiae, securitatem salutis nostrae, post pluvias serenitatem, post tenebras lucem, post procellas et turbines placidam lenitatem, pia paternae dilectionis auxilia, divinae majestatis solita magnalia, quibus et persequentium 16 blasphemia retundatur, et lapsorum poenitentia reformetur, et fortis et stabilis perseverantium fiducia glorietur. Opto vos, fratres charissimi, semper bene valere et nostri meminisse. Fraternitatem meo nomine salutate, et ut nostri meminerint admonete. Valete.
 
 ### EPISTOLA VIII.(Eras., II, 6; Pamel., IX; Rig., Baluz., Paris., VIII; Oxon. Lips., X.) AD MARTYRES ET CONFESSORES.
 
 
-[0245B] {#pl.4.0245b}
+[245B] {#pl.4.245b}
 253 EPISTOLA VIII.(Eras., II, 6; Pamel., IX; Rig., Baluz., Paris., VIII; Oxon. Lips., X.) AD MARTYRES ET CONFESSORES.
 254 255 ARGUMENTUM.-- Martyres Africae Cyprianus miris modis a constantia commendans, invitat ad perseverantiam, exemplo Mappalici eorum collegae.
 Cyprianus martyribus et confessoribus in Christo Domino nostro et in Deo Patre perpetuam salutem. Exulto laetus et gratulor, fortissimi ac beatissimi fratres, cognita fide ac virtute vestra, in quibus mater Ecclesia gloriatur. Gloriata est et nuper quidem cum confessione perstante suscepta poena est quae confessores Christi fecit, extorres. Confessio tamen praesens quanto in passione fortior, tanto clarior et major in honore est. Crevit pugna, crevit et pugnantium gloria. Nec retardati estis ab acie tormentorum metu, sed ipsis tormentis magis ac magis estis ad aciem provocati, fortes et stabiles ad maximi certaminis praelium 256 prompta devotione redistis. Ex quibus quosdam jam comperi coronatos, quosdam vero ad coronam victoriae jam jamque proximos 257 , universos autem quos agmine glorioso carcer inclusit, pari ac simili calore virtutis ad gerendum certamen animatos, sicut esse oportet in divinis castris milites Christi, ut incorruptam fidei firmitatem non blanditiae decipiant, non minae terreant, non cruciatus ac tormenta devincant, quia major est qui in nobis est quam qui est in hoc mundo (I Joan. IV, 4) , nec plus ad dejiciendum potest terrena poena quam ad erigendum tutela divina. Probata res est certamine fratrum glorioso, qui, ad tormenta vincenda caeteris duces facti, exemplum virtutis ac fidei praebuerunt, congressi in acie donec acies succumberet victa. Quibus ego vos laudibus praedicem, fortissimi fratres? Robur pectoris vestri et perseverantiam fidei, quo praeconio vocis exornem? Tolerastis 258 usque ad consummationem gloriae durissimam quaestionem, nec cessistis suppliciis, sed vobis potius supplicia cesserunt. Finem doloribus 259 , quem tormenta non dabant, coronae dederunt. Quaestio gravior 260 ad hoc diu perseveravit, non ut stantem fidem dejiceret, sed ut homines Dei ad Dominum velocius mitteret. Vidit admirans praesentium multitudo coeleste certamen, certamen Dei, certamen spiritale, praelium Christi 261 , stetisse servos ejus voce libera, mente incorrupta, virtute divina, telis quidem saecularibus nudos, sed armis fidei credentes armatos 262 . Steterunt torti torquentibus fortiores, et pulsantes ac laniantes ungulas pulsata ac laniata membra vicerunt. Inexpugnabilem fidem superare non potuit saeviens diu plaga repetita, quamvis, rupta compage viscerum, torquerentur in servis Dei jam non membra, sed vulnera. Fluebat sanguis qui incendium persecutionis extingueret, qui flammas et ignes gehennae glorioso cruore sopiret. O quale illud fuit spectaculum Domino, quam sublime, quam magnum, quam Dei oculis sacramento ac devotione militis ejus acceptum, sicut scriptum est in Psalmis, Spiritu sancto loquente ad nos pariter et monente: Pretiosa est in conspectu Domini mors justorum ejus (Psal. CXV, 15) . Pretiosa mors haec est quae emit immortalitatem 17 pretio sui sanguinis 263 quae accepit coronam de 264 consummatione virtutis. Quam Iaetus illic Christus fuit! quam libens in talibus servis suis et pugnavit et vicit protector fidei, et dans credentibus tantum quantum se credit capere qui sumit! Certamini suo adfuit, praeliatores atque assertores sui nominis erexit, corroboravit, animavit. Et qui pro nobis mortem semel vicit, semper vincit in nobis. Cum vos, inquit, tradiderint, nolite cogitare quid loquamini: dabitur enim vobis in illa hora quid loquamini. Non enim vos estis qui loquimini, sed Spiritus Patris vestri qui loquitur in vobis (Matth. X, 19, 20) . Documentum rei praesens praelium praebuit. Vox plena Spiritu sancto de martyris ore prorupit, cum Mappalicus beatissimus inter cruciatus suos proconsuli diceret: « Videbis cras agonem. » Et quod ille cum virtutis ac fidei testimonio dixit, Dominus implevit. Agon coelestis exhibitus 265 , et Dei servus in agonis promissi certamine coronatus est. Hic est agon quem propheta Esaias ante praedixit dicens: Non pusillum vobis certamen cum hominibus, quoniam Deus praestat agonem (Isa. VII, 13) ? Et, ut ostenderet quis hic agon futurus esset, addidit dicens: Ecce virgo in uterum 266 accipiet et pariet filium, et vocabitis nomen ejus Emmanuel (Ibid. 14) . Hic est agon fidei nostrae qua congredimur, qua vincimus, qua coronamur. Hic est agon quem nobis ostendit beatus Paulus apostolus, in quo oportet nos currere et ad coronam gloriae pervenire: Nescitis, inquit, quia qui in stadio currunt, omnes quidem currunt, unus tamen accipit palmam? Sic currite ut occupetis. Et illi quidem ut corruptibilem coronam accipiant, nos autem incorruptam 267 (I Cor. IX, 24, 25) . Item suum certamen ostendens, et hostiam se Domini cito futurum esse promittens, ait: Ego jam libor, et tempus instat assumptionis meae. Bonum agonem certavi, cursum perfeci, fidem servavi. Jam superest mihi corona justitiae, quam mihi reddet Dominus in illa die, ille justus judex, non solum autem mihi, sed et omnibus qui diligunt adventum ejus (II Tim. IV, 6-8) . Hunc igitur agonem per Prophetas ante praedictum, per Dominum commissum, per Apostolos gestum, Mappalicus suo et collegarum suorum nomine proconsuli repromisit. Nec fefellit in promisso suo vox fidelis: pugnam quam spopondit exhibuit, et palmam quam meruit accepit. Istum nunc beatissimum martyrem, et alios participes ejusdem congressionis, milites et comites in fide stabiles, in dolore patientes, in quaestione victores ut caeteri quoque sectemini et opto pariter et exhortor; ut quos vinculum confessionis et hospitium carceris simul junxit jungat etiam consummatio virtutis et corona coelestis, ut lacrymas matris Ecclesiae, quae plangit ruinas et funera plurimorum, vos vestra laetitia tergeatis, et caeterorum quoque stantium firmitatem vestri exempli provocatione solidetis. Si vos acies vocaverit 268 , si certaminis vestri dies venerit, militate fortiter, dimicate constanter, scientes vos sub oculis praesentis Domini dimicare, confessione nominis ejus ad ipsius gloriam pervenire; qui non sic est ut servos suos tantum spectet, sed et ipse luctatur in nobis, ipse congreditur, ipse in certamine agonis nostri et coronat pariter et coronatur. Quod si ante diem certaminis vestri, de indulgentia Domini, pax supervenerit, vobis tamen maneat voluntas integra et conscientia gloriosa. Nec contristetur aliquis ex vobis quasi illis minor sit qui ante vos tormenta perpessi, victo et calcato saeculo, ad Dominum glorioso itinere venerunt. Dominus scrutator est renis et cordis, arcana perspicit et intuetur occulta. Ad coronam de eo 269 promerendam sufficit ipsius testimonium solum 18 qui judicaturus est. Ergo utraque res, fratres charissimi, sublimis pariter et illustris: illa securior, ad Dominum victoriae consummatione properare; haec laetior, accepto post gloriam commeatu in Ecclesiae laude florere. O beatam Ecclesiam nostram, quam sic honor divinae dignationis illuminat, quam temporibus nostris gloriosus martyrum sanguis illustrat! Erat ante in operibus fratrum candida, nunc facta est in martyrum cruore purpurea: floribus ejus nec lilia nec rosae desunt. Certent nunc singuli ad utriusque honoris amplissimam dignitatem. Accipiant coronas vel de opere candidas, vel de passione purpureas. In coelestibus castris et pax et acies habent flores suos, quibus miles Christi ob gloriam coronetur. Opto vos, fortissimi ac beatissimi fratres, semper in Domino bene valere et nostri meminisse. Valete.
@@ -243,150 +242,150 @@ Cyprianus martyribus et confessoribus in Christo Domino nostro et in Deo Patre p
 ### EPISTOLA IX.(Erasm., III, 14; Pamel., X; Rig., Baluz., Paris., IX; Oxon., Lips., XXI.) AD CLERUM, DE QUIBUSDAM PRESBYTERIS QUI TEMERE PACEM LAPSIS DEDERUNT, NECDUM SEDATA PERSECUTIONE ET CITRA CONSCIENTIAM EPISCOPORUM.
 
 
-[0250A] {#pl.4.0250a}
+[250A] {#pl.4.250a}
 270 EPISTOLA IX.(Erasm., III, 14; Pamel., X; Rig., Baluz., Paris., IX; Oxon., Lips., XXI.) AD CLERUM, DE QUIBUSDAM PRESBYTERIS QUI TEMERE PACEM LAPSIS DEDERUNT, NECDUM SEDATA PERSECUTIONE ET CITRA CONSCIENTIAM EPISCOPORUM.
 ARGUMENTUM-- hujus Epistolae habes infra in haec verba, Epistola XIV: « Presbyteris, inquit, et diaconibus non defuit sacerdotii vigor, ut quidam, minus disciplinae memores et temeraria festinatione praecipites, qui cum lapsis communicare jam coeperant, comprimerentur. »
 
 
-[0250B] {#pl.4.0250b}
+[250B] {#pl.4.250b}
 271 I. Cyprianus presbyteris et diaconibus fratribus salutem. Diu patientiam meam tenui, fratres charissimi, quasi verecundum silentium nostrum proficeret ad quietem: sed, cum quorumdam immoderata et abrupta praesumptio temeritate sua et honorem martyrum et confessorum pudorem et plebis universae tranquillitatem turbare conetur, tacere ultra non oportet, ne ad periculum et plebis pariter et nostrum taciturnitas nimia procedat. Quod enim non periculum metuere debemus de offensa Domini quando aliqui de presbyteris, nec Evangelii nec loci sui memores, sed neque futurum Domini judicium neque nunc sibi praepositum episcopum cogitantes, quod numquam omnino sub antecessoribus factum est, cum contumelia et contemptu praepositi totum sibi vindicent?
 
 
-[0250C] {#pl.4.0250c}
+[250C] {#pl.4.250c}
 272 II. Atque utinam non prostrata fratrum nostrorum salute sibi omnia vindicarent! Contumeliam episcopatus nostri dissimulare et ferre possem 273 , sicut dissimulavi semper et pertuli. Sed dissimulandi nunc locus non est quando decipitur fraternitas nostra a quibusdam vestrum, qui, dum sine ratione restituendae salutis plausibiles esse cupiunt, magis lapsis obsunt. Summum enim delictum esse quod persecutio committi coegit, sciunt ipsi etiam qui commiserunt, cum dixerit Dominus et judex noster: Qui me confessus fuerit coram hominibus, et ego illum confitebor coram Patre meo qui in coelis est. Qui autem me negaverit, et ego illum negabo (Matth. X, 32, 33) ; et iterum dixerit: Omnia peccata remittentur filiis hominum et blasphemiae 274 . Qui autem blasphemaverit in Spiritum 275 sanctum, non habebit 276 remissam, sed reus est aeterni peccati (Marc. III, 28, 29) ; item beatus Apostolus dixerit: Non potestis calicem Domini bibere et calicem daemoniorum. Non potestis mensae Domini communicare et mensae daemoniorum (I Cor. X, 20, 21) . Haec qui subtrahit fratribus nostris, decipit miseros; ut qui possunt, agentes poenitentiam veram, Deoque patri 277 et misericordi precibus et operibus suis satisfacere, seducantur ut magis pereant, et qui erigere se possent, plus cadant. Nam, cum in minoribus peccatis agant peccatores poenitentiam justo tempore, et, secundum disciplinae 19 ordinem, ad exomologesim veniant, et per manus impositionem episcopi et cleri jus communicationis accipiant, nunc crudo tempore, persecutione adhuc perseverante, nondum restituta Ecclesiae ipsius pace, ad communicationem admittuntur et offertur nomen eorum, et, nondum poenitentia acta, nondum exomologesi facta, nondum manu eis ab episcopo et clero imposita, Eucharistia illis datur, cum scriptum sit: Qui ederit panem aut biberit calicem Domini indigne, reus erit corporis et sanguinis Domini (I Cor. XI, 27) .
 
 
-[0252A] {#pl.4.0252a}
+[252A] {#pl.4.252a}
 278 III. Sed nunc illi rei non sunt qui minus Scripturae legem tenent. Erunt autem rei qui praesunt 279 et haec fratribus non suggerunt, ut, instructi a praepositis, faciant omnia cum Dei timore et cum data ab eo et praescripta observatione. Exponunt deinde invidiae 280 beatos martyres, et gloriosos servos Dei cum Dei sacerdote committunt, ut, cum illi memores loci notri 281 ad me litteras direxerint, et petierint tunc desideria sua examinari et pacem quando ipsa ante mater nostra Ecclesia pacem de misericordia Domini prior sumpserit, et nos divina protectio reduces ad ecclesiam suam fecerit, hi, sublato honore quem nobis beati martyres cum confessoribus servant, contempta Domini lege et observatione quam iidem martyres et confessores tenendam mandant, ante extinctum persecutionis metum, ante reditum nostrum, ante ipsum pene martyrum excessum, communicent cum lapsis et offerant et Eucharistiam tradant, quando, etiamsi martyres per calorem gloriae Scripturam minus contemplantes 282 , plus aliquid cuperent, a presbyteris et diaconis suggerentibus admoneri deberent, sicut semper in praeteritum factum est.
 
 
-[0253A] {#pl.4.0253a}
+[253A] {#pl.4.253a}
 283 IV. Castigare nos itaque divina censura nec noctibus desinit nec diebus. Praeter nocturnas enim visiones, per dies quoque impletur apud nos Spiritu sancto puerorum innocens aetas, quae in ecstasi videt oculis et audit et loquitur ea quibus nos Dominus monere et instruere dignatur. Et audietis omnia quando ad vos reducem me Dominus fecerit, qui ut secederem jussit. Interim temerarii 284 et incauti et tumidi quidam inter vos, qui hominem non cogitant, vel Deum timeant, scientes, quoniam si ultra in iisdem perseveraverint, utar ea admonitione 285 qua me uti Dominus jubet, ut interim prohibeantur offerre, acturi et apud nos et apud confessores ipsos et apud plebem universam causam suam; cum, Domino permittente, in sinum matris Ecclesiae recolligi coeperimus. De hoc ad martyres et confessores et ad plebem litteras feci, quas utraque vobis legi mandavi. Opto vos, fratres charissimi ac desiderantissimi, in Domino semper bene valere et nostri meminisse. Valete.
 
 ### EPISTOLA X.(Erasm., III, 15; Pamel., XI; Rig., Baluz., Paris., X; Oxon., Lips., XV.) AD MARTYRES ET CONFESSORES QUI LAPSIS PETIERUNT PACEM DARI.
 
 
-[0253B] {#pl.4.0253b}
+[253B] {#pl.4.253b}
 286 EPISTOLA X.(Erasm., III, 15; Pamel., XI; Rig., Baluz., Paris., X; Oxon., Lips., XV.) AD MARTYRES ET CONFESSORES QUI LAPSIS PETIERUNT PACEM DARI.
 ARGUMENTUM-- hujus Epistolae habes infra in haec verba, Epistola XVI: « Cum comperissem eos qui sacrilegis contactibus manus suas atque ora maculassent, vel nefandis libellis nihilominus conscientiam polluissent, exambire ad martyres passim, confessores quoque importuna et gratiosa deprecatione corrumpere, ut sine discrimine et examine singulorum darentur libellorum millia, contra Evangelii legem, litteras feci quibus martyres et confessores consilio meo quantum possem ad Dominica praecepta revocarem. »
 
 
-[0253C] {#pl.4.0253c}
+[253C] {#pl.4.253c}
 287 I. Cyprianus martyribus et confessoribus charissimis fratribus salutem. Sollicitudo loci nostri et timor Domini compellit, fortissimi ac beatissimi fratres, admonere vos litteris nostris ut a quibus tam devote et fortiter servatur fides Domini 288 , ab iisdem lex quoque et disciplina Domini reservetur. Nam, cum omnes milites 289 Christi custodire oporteat praecepta imperatoris20 sui, tum vos magis praeceptis ejus obtemperare plus convenit, qui exemplum caeteris facti estis et virtutis et timoris Dei. Et credideram quidem presbyteros et diaconos qui illic praesentes sunt monere vos et instruere plenissime circa Evangelii legem, sicut in praeteritum semper sub antecessoribus nostris factum est, ut diaconi, ad carcerem commeantes, martyrum 290 desideria consiliis suis et Scripturarum praeceptis gubernarent. Sed nunc cum maximo animi dolore cognosco non tantum illic vobis non suggeri divina praecepta, sed adhuc potius impediri 291 , ut ea quae a vobis ipsis et circa Deum caute et circa sacerdotem Dei honorifice fiunt, a quibusdam presbyteris resolvantur, qui nec timorem Dei nec episcopi honorem cogitantes (cum vos ad me litteras direxeritis, quibus examinari desideria vestra et quibusdam lapsis pacem dari postulatis cum, persecutione finita, convenire in unum cum clero et recolligi coeperimus), illi, contra Evangelii legem, contra vestram quoque honorificam petitionem, ante actam poenitentiam, ante exomologesim, gravissimi atque extremi delicti factam, ante manum ab episcopo et clero in poenitentiam impositam, offerre pro illis et Eucharistiam dari, id est, sanctum Domini corpus profanare audeant, cum scriptum sit: Qui ederit panem aut biberit calicem Domini indigne, reus erit corporis et sanguinis Domini (I Cor. XI, 27) .
 
 
-[0254C] {#pl.4.0254c}
+[254C] {#pl.4.254c}
 292 II. Et lapsis quidem potest in hoc venia concedi. Quis enim non mortuus vivificari properet 293 ? quis non ad salutem suam venire festinet? Sed praepositorum est praeceptum tenere, et vel properantes vel ignorantes instruere, ne qui ovium pastores esse debent lanii fiant. Ea enim concedere quae in perniciem vertant, decipere est; nec erigitur sic lapsus, sed per Dei offensam magis impellitur ad ruinam. Vel ex vobis itaque discant quod docere debuerant. Petitiones et desideria vestra episcopo servent, et ad pacem vobis petentibus dandam maturum et pacatum tempus exspectent 294 . Ante est ut a Domino pacem 295 mater prior sumat, tunc secundum vestra desideria de filiorum pace tractetur 296 .
 
 
-[0255A] {#pl.4.0255a}
+[255A] {#pl.4.255a}
 297 III. Et quoniam audio, fortissimi et charissimi fratres, impudentia vos quorumdam premi et verecundiam vestram vim pati, oro vos quibus possum precibus ut, Evangelii memores et considerantes quae et qualia in praeteritum antecessores vestri martyres concesserint 298 , quam solliciti in omnibus fuerint, vos quoque sollicite et caute petentium desideria 299 ponderetis, utpote amici Domini et cum illo postmodum judicaturi, inspiciatis et actum et opera et merita singulorum, ipsorum quoque delictorum genera et qualitates cogitetis, ne, si quid abrupte et indigne vel a nobis promissum vel a nobis factum fuerit, apud gentiles quoque ipsos ecclesia nostra erubescere incipiat. Visitamur enim et castigamur frequenter, et ut Domini mandata incorrupta et inviolata permaneant admonemur. Quod quidem nec illic apud vos cessare cognosco quominus plurimos quoque ex vobis instruat ad Ecclesiae diciplinam divina censura. Hoc autem totum potest fieri, si ea quae a vobis petuntur religiosa contemplatione moderemini, intelligentes et comprimentes eos qui, personas accipientes, in beneficiis vestris aut gratificantur 300 , aut illicitae negotiationis nundinas aucupantur.
 
 
-[0255B] {#pl.4.0255b}
+[255B] {#pl.4.255b}
 301 IV. De hoc et ad clerum et ad plebem litteras feci, quas utrasque vobis legi mandavi. Sed et illud ad diligentiam vestram redigere et emendare debetis, ut nominatim designetis eos quibus pacem dari desideratis. Audio enim quibusdam sic libellos fieri ut 21 dicatur: « Communicet ille . . . cum suis, » quod numquam omnino a martyribus factum est, ut incerta et caeca petitio invidiam nobis postmodum cumulet. Late enim patet quando dicitur, « ille cum suis, » et possunt nobis viceni et triceni et amplius offerri qui propinqui et affines et liberti ac domestici esse asseverentur ejus qui accipit 302 libellum. Et ideo peto ut eos quos ipsi videtis, quos nostis, quorum poenitentiam satisfactioni proximam conspicitis, designetis nominatim libello, et sic ad nos fidei ac disciplinae congruentes litteras dirigatis. Opto vos, fortissimi ac dilectissimi 303 fratres, in Domino semper bene valere et nostri meminisse. Valete.
 
 ### EPISTOLA XI.(Erasm., III, 16; Pamel., XII; Rigalt., Baluz., Paris., XI; Oxon., Lips., XVII.) AD PLEBEM.
 
 
-[0256A] {#pl.4.0256a}
+[256A] {#pl.4.256a}
 304 EPISTOLA XI.(Erasm., III, 16; Pamel., XII; Rigalt., Baluz., Paris., XI; Oxon., Lips., XVII.) AD PLEBEM.
 ARGUMENTUM-- hujus quoque Epistolae habet saepe dicta Epist. XIV: « Plebi quoque, inquit, ipsi, quantum potuimus, animum composuimus et ut in ecclesiastica disciplina servarentur instruximus. »
 
 
-[0256B] {#pl.4.0256b}
+[256B] {#pl.4.256b}
 305 I. Cyprianus fratribus in plebe consistentibus salutem. Ingemiscere vos et dolere ruinas fratrum nostrorum ex me scio, fratres charissimi, qui et ipse vobiscum pro singulis ingemisco pariter et doleo, et patior ac sentio quod beatus Apostolus dixit: Quis infirmatur, inquit, et ego non infirmor? quis scandalizatur, et ego non uror? (II Cor. XI, 29) . Et iterum posuit in Epistola sua dicens: Si patitur membrum unum, compatiuntur et caetera membra; et si laetatur membrum unum, collaetantur et caetera membra (I Cor. XII, 26) . Compatior ergo et condoleo de fratribus nostris qui, lapsi et persecutionis infestatione prostrati, partem nostrorum viscerum secum trahentes, parem dolorem nobis suis vulneribus intulerunt; quibus potens est divina misericordia medelam dare. Properandum tamen non puto 306 , nec incaute aliquid et festinanter gerendum, ne, dum temere pax usurpatur 307 , divinae indignationis offensa gravius provocetur. Fecerunt ad nos quibusdam beati martyres litteras, petentes examinari desideria sua. Cum, pace nobis omnibus a Domino prius data, ad Ecclesiam regredi coeperimus, tunc 308 examinabuntur singula praesentibus et judicantibus vobis.
 
 
-[0257A] {#pl.4.0257a}
+[257A] {#pl.4.257a}
 II. Audio tamen quosdam de presbyteris nec, Evangelii memores, nec quid ad nos martyres scripserint cogitantes, nec episcopo honorem sacerdotii sui et cathedrae reservantes, jam cum lapsis communicare coepisse et offerre pro illis et Eucharistiam dare, quando oporteat ad haec per ordinem perveniri. Nam, cum in minoribus delictis quae non in Deum committuntur poenitentia, agatur justo tempore, et exomologesis fiat inspecta vita ejus qui agit poenitentiam, nec ad communicationem venire quis possit nisi prius illi ab episcopo et clero manus fuerit imposita, quanto magis in his 309 gravissimis et extremis delictis caute omnia et moderate, secundum disciplinam Domini, observari oportet? Quod quidem nostri 310 presbyteri et diaconi monere debuerant, ut commendatas sibi oves foverent et divino magisterio ad viam deprecandae salutis instruerent. Ego plebis nostrae et quietem novi pariter et timorem, qui satisfactione 311 Dei et deprecatione vigilarent, nisi illos quidam de presbyteris gratificantes decepissent.
 
 
-[0257B] {#pl.4.0257b}
+[257B] {#pl.4.257b}
 312 III. Vel vos itaque singulos regite, et consilio ac moderatione vestra, secundum divina praecepta, lapsorum animos temperate. Nemo adhuc importuno tempore acerba poma decerpat. Nemo navem suam quassatam et perforatam fluctibus, priusquam diligenter refecerit, in 22 altum denuo committat. Nemo tunicam scissam accipere et induere properet, nisi eam ab artifice perito sartam viderit et a fullone curatam receperit. Audiant, quaeso, patienter consilium nostrum 313 ; expectent regressionem nostram, ut, cum ad vos per Dei misericordiam venerimus, convocati coepiscopi plures, secundum Domini disciplinam et confessorum praesentiam et vestram quoque sententiam 314 , beatorum martyrum litteras et desideria examinare possimus. De hoc et ad clerum et ad martyres et confessores litteras feci, quas utrasque legi vobis mandavi. Opto vos, fratres charissimi ac desiderantissimi, in Domino semper bene valere et nostri meminisse. Valete.
 
 ### EPISTOLA XII.(Erasm., III, 17; Pamel., XIII; Rigalt., Baluz., Paris. XII; Oxon., Lips., XXIII.) AD CLERUM, DE LAPSIS ET CATECHUMENIS, NE VACUI EXEANT.
 
 
-[0258A] {#pl.4.0258a}
+[258A] {#pl.4.258a}
 315 EPISTOLA XII.(Erasm., III, 17; Pamel., XIII; Rigalt., Baluz., Paris. XII; Oxon., Lips., XXIII.) AD CLERUM, DE LAPSIS ET CATECHUMENIS, NE VACUI EXEANT.
 
 
-[0258B] {#pl.4.0258b}
+[258B] {#pl.4.258b}
 ARGUMENTUM.-- Hujus etiam et sequentis Epistolae argumentum habes infra, Epist. XIV: « Postmodum vero, inquit, cum quidam de lapsis, sive sua sponte, sive aliquo incitatore, audaci flagitatione proruerent ut pacem sibi a martyribus et confessoribus promissam, extorquere violento impetu niterentur; de hoc etiam bis ad clerum litteras feci et legi eis mandavi, ut, ad illorum violentiam interim quoquo genere mitigandam, si qui libello a martyribus accepto de saeculo excederent, exomologesi facta et manu eis in poenitentiam imposita, cum pace sibi a martyribus promissa ad Dominum remitterentur, » etc.
 
 
-[0258C] {#pl.4.0258c}
+[258C] {#pl.4.258c}
 316 I. Cyprianus presbyteris et diaconibus fratribus salutem. Miror vos, fratres charissimi, ad multas epistolas meas quas ad vos frequenter misi, nihil mihi rescripsisse, cum fraternitatis nostrae vel utilitas vel necessitas sic utique gubernetur, si a vobis instructi rerum gerendarum consilium limare possimus. Quoniam tamen video facultatem veniendi ad vos nondum esse et jam aestatem coepisse, quod tempus infirmitatibus assiduis et gravibus infestatur 317 , occurrendum puto fratribus nostris, ut qui libellos a martyribus acceperunt, et praerogativa eorum apud Deum adjuvari possunt, si incommodo aliquo et infirmitatis periculo occupati fuerint, non expectata praesentia nostra, apud presbyterum quemcumque praesentem, vel, si presbyter repertus non fuerit, et urgere exitus coeperit, apud diaconum quoque exomologesin facere delicti sui possint, ut manu eis in poenitentiam imposita veniant ad Dominum cum pace quam dari martyres litteris ad nos factis desideraverunt.
 
 
-[0259B] {#pl.4.0259b}
+[259B] {#pl.4.259b}
 II. Caeteram quoque partem 318 plebis quae lapsa est praesentia vestra fovete, et, ut a fide et misericordia Domini non deficiant vestro solatio focillate. Neque enim deserentur ab ope et auxilio Domini hi qui mites et humiles et poenitentiam vere agentes in bonis operibus perseveraverint 319 , quominus illis quoque divino remedio consulatur. Audientibus etiam, si qui fuerint periculo praeventi et in exitu constituti, vigilantia vestra non desit, implorantibus divinam gratiam misericordia Domini non denegetur. Opto vos, fratres charissimi, semper bene valere et nostri meminisse. Fraternitatem universam meo nomine salutate, et ut nostri meminerit admonete 320 et rogate. Valete.
 
 ### EPISTOLA XIII.(Erasm., III, 18; Pamel., XIV; Rigalt., Baluz., Paris., XIII; Oxon., Lips., XIX.) AD CLERUM, DE HIS QUI AD PACEM FESTINANT.
 
 
-[0259C] {#pl.4.0259c}
+[259C] {#pl.4.259c}
 321 EPISTOLA XIII.(Erasm., III, 18; Pamel., XIV; Rigalt., Baluz., Paris., XIII; Oxon., Lips., XIX.) AD CLERUM, DE HIS QUI AD PACEM FESTINANT.
 
 
-[0260A] {#pl.4.0260a}
+[260A] {#pl.4.260a}
 ARGUMENTUM.-- Ad pacem per poenitentiam veniendum: illa autem agitur servando mandata. Infirmitate pressi, si martyrum suffragiis subleventur, ad pacem admitti possunt: caeteri usque ad pacem Ecclesiae factam detinendi.
 322 I. Cyprianus presbyteris et diaconibus fratribus salutem. Legi litteras vestras, fratres charissimi, quibus scripsistis salubre consilium vestrum non deesse fratribus nostris, ut, temeraria festinatione deposita, religiosam patientiam Deo praebeant, ut, cum in unum per ejus misericordiam venerimus, 23 de omnibus speciebus secundum ecclesiasticam disciplinam tractare possimus, maxime cum scriptum sit: Memento unde cecideris, et age poenitentiam (Apocal. II, 5) . Poenitentiam autem ille agit qui, divini praecepti memor, mitis 323 et patiens et sacerdotibus Dei obtemperans, obsequiis suis et operibus justis Dominum promeretur.
 
 
-[0260B] {#pl.4.0260b}
+[260B] {#pl.4.260b}
 324 II. Quoniam tamen significatis quosdam immoderatos esse et communicationem accipiendam festinanter urgere, et desiderastis in hac re formam a me vobis dari, satis plene scripsisse me ad hanc rem proximis litteris ad vos factis credo, ut qui libellum a martyribus acceperunt, et auxilio eorum adjuvari apud Dominum in delictis suis possunt, si premi infirmitate aliqua et periculo coeperint, exomologesi facta et manu eis a vobis in poenitentiam imposita, cum pace a martyribus sibi promissa ad Dominum remittantur. Caeteri vero qui, nullo libello a martyribus accepto, invidiam faciunt, quoniam non paucorum, nec ecclesiae unius aut unius provinciae, sed totius orbis haec causa est, expectent de Domini protectione Ecclesiae ipsius publicam pacem. Hoc enim et verecundiae et disciplinae et vitae ipsi omnium nostrum convenit, ut praepositi cum clero convenientes, praesente etiam stantium plebe 325 , quibus et ipsis pro fide et timore suo honor habendus est, disponere omnia consilii communis religione possimus. Caeterum, quam irreligiosum est et ipsis quoque festinantibus perniciosum, ut, cum extorres et patria pulsi ac bonis suis omnibus spoliati, nondum ad Ecclesiam redierint, quidam de lapsis confessores ipsos praevenire et ante eos ad Ecclesiam 326 introire festinent! Qui si nimium properant, habent in sua potestate quod postulant, tempore ipso sibi plus quam postulant largiente. Acies adhuc geritur, et agon quotidie celebratur. Si commissi vere et firmiter poenitet et fidei calor praevalet 327 , qui differri non potest, potest coronari. Opto vos, fratres charissimi, semper bene valere et nostri meminisse. Fraternitatem universam meo nomine salutate, et ut nostri memores sint admonete. Valete.
 
 ### EPISTOLA XIV.(Erasm., III, 5. Pamel., XV; Rigalt., Baluz., Pariss., XIV; Oxon., Lips., XX.) AD PRESBYTEROS ET DIACONOS ROMAE CONSISTENTES.
 
 
-[0261B] {#pl.4.0261b}
+[261B] {#pl.4.261b}
 328 EPISTOLA XIV.(Erasm., III, 5. Pamel., XV; Rigalt., Baluz., Pariss., XIV; Oxon., Lips., XX.) AD PRESBYTEROS ET DIACONOS ROMAE CONSISTENTES.
 
 
-[0261C] {#pl.4.0261c}
+[261C] {#pl.4.261c}
 ARGUMENTUM.-- Secessus sui et eorum quae in illo gessit, rationem reddit, missis Romam in sui purgationem, quas ad suos scripserat, epistolarum exemplis, imo iisdem quibus illic verbis utitur. Cf. Ep. XXII, ad Cler. Rom.
 
 
-[0262A] {#pl.4.0262a}
+[262A] {#pl.4.262a}
 329 I. Cyprianus presbyteris et diaconibus Romae consistentibus fratribus salutem. Quoniam comperi, fratres charissimi, minus simpliciter et minus fideliter vobis renuntiari quae hic a nobis et gesta sunt et geruntur, necessarium duxi has ad vos litteras facere, quibus vobis actus nostri et disciplinae et diligentiae ratio redderetur. Nam, sicut Domini mandata instruunt, orto statim turbationis impetu primo, cum me clamore violento frequenter populus flagitasset, non tam meam salutem quam quietem fratrum publicam cogitans, interim secessi, ne per inverecundam 330 praesentiam nostram, seditio quae coeperat, plus provocaretur. Absens tamen corpore, nec spiritu 331 nec actu nec monitis meis defui quominus secundum Domini praecepta, fratribus nostris in quibus possem mea mediocritate 332 consulerem.
 
 
-[0262B] {#pl.4.0262b}
+[262B] {#pl.4.262b}
 333 II. Et quid egerim loquuntur vobis epistolae pro temporibus emissae numero tredecim, 24 quas ad vos transmisi; in quibus nec clero consilium, nec confessoribus exhortatio, nec extorribus, quando oportuit, objurgatio, nec universae fraternitati ad deprecandam Dei misericordiam allocutio et persuasio nostra defuit, quantum, secundum legem fidei et timorem Dei, Domino suggerente, nostra mediocritas potuit eniti. Posteaquam vero et tormenta venerunt, sive jam tortis fratribus nostris, sive adhuc ut torquerentur inclusis, ad corroborandos et confortandos 334 eos noster sermo penetravit. Item, cum comperissem eos qui sacrilegis contactibus manus suas atque ora maculassent, vel nefandis libellis nihilominus conscientiam polluissent, exambire ad martyres passim, confessores quoque importuna et gratiosa deprecatione corrumpere, ut sine ullo discrimine atque examine singulorum darentur quotidie libellorum millia contra Evangelii legem, litteras feci quibus martyres et confessores consilio meo quantum possem ad Dominica praecepta revocarem. Item presbyteris et diaconibus non defuit sacerdotii vigor, ut quidam, minus disciplinae memores et temeraria festinatione praecipites, qui cum lapsis communicare jam coeperant, comprimerentur, intercedentibus nobis. Plebi quoque ipsi quantum potuimus animum composuimus, et ut ecclesiastica disciplina servaretur 335 instruximus.
 
 
-[0263B] {#pl.4.0263b}
+[263B] {#pl.4.263b}
 336 III. Postmodum vero, cum quidam de lapsis, sive sua sponte, sive aliquo incitatore, audaci flagitatione proruerent 337 ut pacem sibi a martyribus et confessoribus promissam extorquere violento impetu niterentur, de hoc etiam bis ad clerum litteras feci et legi eis mandavi, ut ad illorum violentiam interim quoquo genere mitigandam, si qui libello a martyribus accepto de saeculo excederent, exomologesi facta et manu eis in poenitentiam imposita, cum pace sibi a martyribus promissa ad Dominum remitterentur. Nec in hoc legem dedi, aut me auctorem temere constitui. Sed, cum videretur et honor martyribus habendus et eorum qui omnia turbare cupiebant impetus comprimendus, et praeterea vestra scripta legissem quae huc ad clerum nostrum per Crementium 338 hypodiaconum nuper feceratis, ut iis qui post lapsum infirmitate apprehensi essent, et poenitentes communicationem desiderarent, subveniretur, standum putavi et cum vestra sententia, ne actus noster, qui adunatus esse et consentire circa omnia debet, in aliquo discreparet. Plane caeterorum causas, quamvis libello a martyribus accepto, differri mandavi et in nostram praesentiam reservari, ut, cum, pace a Domino nobis data, plures praepositi convenire in unum coeperimus, communicato etiam vobiscum consilio, disponere singula et reformare possimus. Opto vos, fratres charissimi, semper bene valere.
 
 ### EPISTOLA XV.(Erasm., II. 4. Pamel., XVI. Rig., Baluz., Paris., XV. Oxon., Lips. XXXVII.) AD MOYSEN ET MAXIMUM ET CAETEROS CONFESSORES.
 
 
-[0264A] {#pl.4.0264a}
+[264A] {#pl.4.264a}
 EPISTOLA XV.(Erasm., II. 4. Pamel., XVI. Rig., Baluz., Paris., XV. Oxon., Lips. XXXVII.) AD MOYSEN ET MAXIMUM ET CAETEROS CONFESSORES.
 ARGUMENTUM hujus Epistolae habes infra, Epistola XXXI, ubi Clerus Romanus: « In quo loco, inquiunt, maximas tibi atque uberes gratias referre debemus et reddimus, quod illorum carceris tenebras litteris illuminasti; quod ad illos venisti, quomodo introire potuisti; quod illorum animos sua fide et confessione robustos tuis allocutionibus litterisque recreasti; quod, felicitates eorum condignis laudibus prosecutus, accendisti ad multo ardentiorem coelestis gloriae cupiditatem; quod pronos impulisti; quod, ut credimus et optamus, victores futuros viribus tui sermonis animasti; ut, quamquam hoc totum de fide confitentium et divina indulgentia venire videatur, tamen in martyrio suo tibi ex aliquo debitores facti esse videantur. »
 
 
-[0264B] {#pl.4.0264b}
+[264B] {#pl.4.264b}
 339 I. Cyprianus Moysi et Maximo presbyteris et caeteris confessoribus fratribus salutem. Et cunctos vos pariter et singulos repraesentavit affectibus nostris, fratres charissimi, Celerinus adveniens, et fidei ac virtutis vestrae comes, et gloriosis congressionibus 340 Dei miles. Universos vos illo veniente 25 conspeximus; et cum charitatem 341 circa me vestram dulciter ac saepe loqueretur, in ejus sermonibus vos audiebamus. Satis ac plurimum gaudeo quando a vobis per tales talia perferuntur. Vobiscum illic in carcere quodam modo et nos sumus, divinae dignationis ornamenta vobiscum sentire nos credimus, qui sic vestris cordibus adhaeremus 342 . Honori nos vestro charitas vestra 343 individua connectit, separari 344 dilectionem spiritus non sinit. Vos illic confessio, me 345 affectio includit. Et nos quidem vestri diebus ac noctibus memores, et quando in sacrificiis precem cum pluribus facimus, et cum in secessu privatis precibus oramus, coronis ac laudibus vestris plenam a Domino faventiam 346 postulamus. Sed ad reddendam vobis vicem minor est nostra mediocritas. Plus vos datis quando nostri in oratione meministis, qui spirantes 347 jam sola coelestia et tantum divina meditantes, ad fastigia celsiora mora ipsa passionis ascenditis, longoque temporum ductu glorias vestras non trahitis 348 , sed augetis. Beatum facit prima et una confessio. Vos toties confitemini quoties, rogati ut de carcere recedatis, carcerem fide et virtute praeelegitis. Tot vestrae laudes quot dies; quot mensium curricula, tot incrementa meritorum. Semel vincit qui statim paritur: at qui manens 349 semper in poenis congreditur cum dolore nec vincitur, quotidie coronatur.
 
 
-[0266A] {#pl.4.0266a}
+[266A] {#pl.4.266a}
 350 II. Eant nunc magistratus et consules sive proconsules, annuae dignitatis insignibus et duodecim fascibus glorientur. Ecce dignitas coelestis in vobis honoris annui claritate signata est, et jam revertentis anni volubilem circulum victricis gloriae diuturnitate transgressa est. illuminabat mundum sol oriens et luna decurrens: sed vobis idem qui solem fecit et lunam, majus in carcere lumen fuit; et in corde ac mentibus vestris Christi claritudo resplendens, horribiles caeteris atque funestas poenalis loci tenebras aeterna illa et candida luce radiavit. Per vicissitudines mensium transmeavit hibernum: sed et vos inclusi tempora hiemis persecutionis hieme pensabatis 351 . Successit hiemi verna temperies rosis faeta et floribus coronata: sed vobis rosae et flores de paradisi deliciis aderant, et caput vestrum serta coelestia coronabant. Aestas ecce messium fertilitate foecunda est, et area frugibus plena est: sed vos, qui gloriam seminastis, frugem gloriae metistis, atque, in Domini area constituti, exuri paleas inextinguibili igne conspicitis 352 ; ipsi, ut tritici grana purgata et frumenta pretiosa, jam purgati et conditi, hospitium carceris horreum computatis. Nec deest autumno ad munera fungenda temporis 353 gratia spiritalis. Vindemia foris premitur, et profutura poculis in torcularibus uva calcatur. Vos de Domini vinea pingues racemi, et jam maturis fructibus botri, pressurae saecularis infestatione calcati, torcular vestrum carcere torquente sentitis, et vini vice sanguinem funditis; ad passionis tolerantiam fortes, martyrii poculum libenter hauritis. Sic apud servos Dei annus evolvitur; sic spiritalibus meritis et coelestibus praemiis temporum vicissitudo celebratur.
 
 
-[0267A] {#pl.4.0267a}
+[267A] {#pl.4.267a}
 354 III. Beati satis qui, ex vobis per haec gloriarum vestigia commeantes, jam de saeculo recesserunt, confectoque itinere virtutis ac fidei, ad complexum et osculum Domini, Domino ipso gaudente, venerunt. Sed et vestra non minor gloria, qui adhuc in certamine constituti et comitum glorias 355 secuturi, pugnam diu geritis, immotaque et inconcussa fide stabiles quotidie spectaculum Deo vestris virtutibus exhibetis. Quo longior vestra pugna 356 , hoc corona26 sublimior. Agon unus, sed multiplici praeliorum numerositate congestus. Famem vincitis et sitim spernitis, et squalorem carceris ac receptaculi poenalis horrorem roboris vigore calcatis. Poena illic subigitur, cruciatus obteritur, nec mors metuitur, sed optatur; quae scilicet immortalitatis praemio vincitur, ut vitae aeternitate qui vicerit coronetur 357 . Qui nunc in vobis animus, quam sublime, quam capax pectus, ubi talia et tanta volvuntur, ubi non nisi Dei praecepta et Christi praemia cogitantur! Voluntas est illic tantum Dei; et in carne adhuc licet vobis positis, vita jam vivitur non praesentis saeculi, sed futuri.
 
 
-[0268A] {#pl.4.0268a}
+[268A] {#pl.4.268a}
 358 IV. Nunc est, fratres charissimi, ut memores mei sitis, ut inter magnas atque divinas cogitationes vestras nos quoque animo ac mente volvatis, simque in precibus et orationibus vestris cum vox illa, purificatione confessionis illustris et jugi honoris sui tenore laudabilis, ad Dei aures penetrat, et aperto sibi coelo, de his subacti mundi partibus ad superna transmissa, impetrat de Domini bonitate quod postulat. Quid enim petitis de indulgentia Domini quod non impetrare mereamini, qui sic Domini mandata servastis qui evangelicam disciplinam sincero fidei vigore tenuistis, qui incorrupto honore virtutis cum praeceptis Domini et cum Apostolis ejus fortiter stantes, nutantem multorum fidem martyrii vestri veritate solidastis? Vere Evangelii testes et vere martyres Christi, radicibus ejus innixi, super petram robusta mole 359 fundati, disciplinam cum virtute junxistis, ad timorem Dei caeteros provocastis, martyria vestra exempla fecistis. Opto vos, fortissimi ac beatissimi fratres, semper bene valere et nostri meminisse.
 
 ### EPISTOLA XVI.(Pamel., XVII. Rigalt., Baluz., Paris., XVI. Oxon., Lips. XXIII.) CONFESSORUM AD CYPRIANUM.
 
 
-[0268B] {#pl.4.0268b}
+[268B] {#pl.4.268b}
 360 EPISTOLA XVI.(Pamel., XVII. Rigalt., Baluz., Paris., XVI. Oxon., Lips. XXIII.) CONFESSORUM AD CYPRIANUM.
 ARGUMENTUM.-- Libellus martyrum nomine a Luciano scriptus.
 Universi confessores Cypriano Papae salutem. Scias nos universis de quibus apud te 361 ratio constiterit quid post commissum egerint, dedisse pacem, et hanc formam per te et aliis episcopis innotescere voluimus. Optamus te cum sanctis martyribus pacem habere. Praesente de clero et exorcista et lectore, Lucianus scripsit.
@@ -394,7 +393,7 @@ Universi confessores Cypriano Papae salutem. Scias nos universis de quibus apud 
 ### EPISTOLA XVII.(Erasm., III, 19. Pamel., XXIII. Rigalt., Baluz., Paris., XVII. Oxon., Lips., XXVI.) AD PRESBYTEROS ET DIACONOS, DE PRAECEDENTI ET DUABUS SEQUENTIBUS EPISTOLIS.
 
 
-[0269A] {#pl.4.0269a}
+[269A] {#pl.4.269a}
 362 EPISTOLA XVII.(Erasm., III, 19. Pamel., XXIII. Rigalt., Baluz., Paris., XVII. Oxon., Lips., XXVI.) AD PRESBYTEROS ET DIACONOS, DE PRAECEDENTI ET DUABUS SEQUENTIBUS EPISTOLIS.
 ARGUMENTUM.-- Nulla ratio habenda libellorum martyrum, ante pacem Ecclesiae redditam.
 Cyprianus presbyteris et diaconibus fratribus salutem. Dominus loquitur et dicit: Super quem respiciam, nisi super humilem et quietum, et trementem sermones meos (Isa. LXVI, 2) ? Hoc cum debeamus omnes esse 363 , tum modo 364 hujusmodi illi esse debent quibus laborandum est ut, post gravem lapsum, vera poenitentia et humilitate tota promereri Dominum possint. Legi autem et universorum confessorum litteras, quas voluerunt per me collegis omnibus 27 innotescere et ad eos pacem a se datam pervenire de quibus apud nos ratio constiterit quid post commissum egerint. Quae res cum omnium nostrum consilium et sententiam exspectet 365 , praejudicare ego et soli mihi rem communem vindicare non audeo. Et ideo instetur interim epistolis quas ad vos proxime feceram, quarum exemplum collegis quoque multis jam misi; qui rescripserunt 366 placere sibi quod statuimus, nec ab eo recedendum esse donec, pace nobis a Domino reddita, in unum convenire et singulorum causas examinare possimus. Sed et quid mihi Caldonius collega meus scripserit quidque ego ei rescripserim ut sciretis, utriusque epistolae exemplum litteris meis junxi. Quod totum peto fratribus nostris legatis, ut magis ac magis ad patientiam componantur, nec delicto proprio adjiciant adhuc aliud delictum, dum nec nobis nec Evangelio volunt servire, nec secundum universorum confessorum litteras causas suas examinari permittunt. Opto vos, fratres charissimi, semper bene valere et nostri meminisse. Fraternitatem universam salutate. Valete. 367
@@ -402,319 +401,319 @@ Cyprianus presbyteris et diaconibus fratribus salutem. Dominus loquitur et dicit
 ### EPISTOLA XVIII.(Pamel., XIX. Rigalt., Baluz., Paris., XVIII. Oxon., Lips. XXIV.) CALDONII AD CYPRIANUM.
 
 
-[0271A] {#pl.4.0271a}
+[271A] {#pl.4.271a}
 EPISTOLA XVIII.(Pamel., XIX. Rigalt., Baluz., Paris., XVIII. Oxon., Lips. XXIV.) CALDONII AD CYPRIANUM.
 ARGUMENTUM.-- Cum lapsorum quidam, nova urgente persecutione, Christum confessi essent atque adeo antequam in exsilium proficiscerentur, pacem peterent, consulit Cyprianum Caldonius an pax illis danda foret.
 
 
-[0272A] {#pl.4.0272a}
+[272A] {#pl.4.272a}
 Cypriano et compresbyteris Carthagini consistentibus Caldonius salutem. Necessitas temporum facit ut non temere pacem demus. Sed oportebat vobis scribere, quoniam ii qui, posteaquam sacrificaverunt, iterato tenti, extorres sunt facti. Videntur ergo mihi abluisse prius delictum dum possessiones et domos dimittunt, et poenitentiam agentes Christum sequuntur. Ergo Felix, qui presbyterium subministrabat sub Decimo, proximus mihi vinculis (plenius cognovi eumdem Felicem), Victoria 368 conjunx ejus 369 et Lucius fideles extorres facti reliquerunt possessiones, quas nunc fiscus tenet. Sed et mulier nomine Bona, quae tracta est a marito ad sacrificandum, quae conscientia non commissi, sed quia tenentes 370 manus ejus ipsi sacrificaverunt, coepit 371 dicere contra, Non feci, vos fecistis; sic et ipsa extorris facta est. Cum ergo 372 universi pacem peterent dicentes: Recuperavimus fidem quam amiseramus, poenitentiam agentes, et Christum publice sumus confessi; quamvis mihi videantur debere pacem accipere, tamen ad consilium vestrum eos dimisi, ne videar aliquid temere praesumere. Si quid ergo ex communi consilio placuerit, scribite mihi. Salutate nostros. Vos nostri. Opto vos, fratres charissimi, semper bene valere.
 
 ### 28 EPISTOLA XIX.(Erasm., III, 20. Pamel., XX. Rigalt., Baluz., Paris., XIX. Oxon., Lips., XXV.) RESPONDET CALDONIO.
 
 
-[0273A] {#pl.4.0273a}
+[273A] {#pl.4.273a}
 373 28 EPISTOLA XIX.(Erasm., III, 20. Pamel., XX. Rigalt., Baluz., Paris., XIX. Oxon., Lips., XXV.) RESPONDET CALDONIO.
 
 
-[0273B] {#pl.4.0273b}
+[273B] {#pl.4.273b}
 ARGUMENTUM.-- Nihil peculiare agit hac epistola Cyprianus, quam quod Caldonii sententiae accedit, iis nempe lapsis pacem negandam non esse, qui vera poenitentia et Christi nominis confessione illam meruerint, atque adeo sibi reddiderint.
 Cyprianus Caldonio fratri salutem. Accepimus litteras tuas, frater charissime, satis sobrias et integritatis ac fidei plenas. Nec miramur si, exercitatus et in Scripturis Dominicis peritus, caute omnia et consulte geras. Recte autem sensisti circa impertiendam fratribus nostris pacem, quam sibi ipsi vera poenitentia et Dominicae confessionis gloria reddiderunt, sermonibus suis justificati, quibus se ante damnaverant. Cum ergo abluerint omne delictum, et maculam pristinam assistente sibi Domino potiore virtute deleverint, jacere ultra sub diabolo quasi prostrati non debent qui extorres facti et bonis suis omnibus spoliati, erexerunt se et cum Christo stare coeperunt. Atque utinam sic et caeteri post lapsum poenitentes in statum pristinum reformentur! quos nunc urgentes et pacem temere atque importune extorquentes quomodo disposuerimus ut scires, librum tibi cum epistolis numero quinque misi, quas ad clerum et ad plebem et ad martyres quoque et confessores feci; quae epistolae jam plurimis collegis nostris missae placuerunt, et rescripserunt se quoque nobiscum in eodem consilio secundum catholicam fidem stare. Quod ipsum etiam tu ad collegas nostros quos potueris transmitte 374 , ut apud omnes unus actus et una consensio, secundum Domini praecepta, teneatur. Opto te, frater charissime, semper bene valere.
 
 ### EPISTOLA XX.(Pamel., XXI. Rigalt, Baluz., Paris., XX. Oxon., Lips., XXI.) CELERINI AD LUCIANUM.
 
 
-[0274B] {#pl.4.0274b}
+[274B] {#pl.4.274b}
 375 EPISTOLA XX.(Pamel., XXI. Rigalt, Baluz., Paris., XX. Oxon., Lips., XXI.) CELERINI AD LUCIANUM.
 ARGUMENTUM.-- Celerinus pro sororibus suis Romae lapsis, pacem a confessoribus Carthaginiensibus petit.
 376 I. Celerinus Luciano salutem. Haec cum tibi scriberem, domine frater, gaudens et tristis eram: gaudens eo quod audierim te pro nomine Domini nostri Jesu Christi salvatoris nostri tantum et illius nomen penes magistratus hujus mundi confessum, tristis autem in eo quod ab eo ex quo te deduxi, numquam litteras tuas accipere potui. Et nunc modo duplex mihi tristitia incubuit, quod, cum Montanum fratrem nostrum communem abs te de carcere ad me esse venturum sciebas, de salute tua vel quid penes te agatur mihi non significaveris. Sed hoc solet 377 contingere servis Dei, maxime eis qui in confessione Christi sunt constituti. Scio enim quoniam unusquisque jam quae sunt saeculi non attendit, quoniam coronam coelestem sperat. Ego enim dixi fortasse oblitum te esse mihi scribere. Nam, ut tibi quoque de infimo tuus vel frater dicar, si fuero 378 dignus Celerinus audire, tamen cum essem et ego in tam florida confessione, fratres meos vetustissimos memorabam, et eos litteris meis memoravi charitatem pristinam eorum penes me meosque nunc esse. Peto tamen, charissime, a Domino ut, si ante cruore illo sancto laveris, si prius passus fueris pro nomine Domini nostri Jesu Christi quam litterae meae te in hoc mundo apprehendant, 29 vel nunc si apprehenderint, mihi ad haec rescribas. Sic coronet te 379 cujus nomen confessus es. Credo enim quoniam, etsi in hoc mundo nos non viderimus, in futuro tamen nos coram Christo 380 complectemur. Pete ut sim 381 dignus et ego coronari cum numero vestro.
 
 
-[0275B] {#pl.4.0275b}
+[275B] {#pl.4.275b}
 382 II. In magna tamen tribulatione me constitutum scias 383 , et, ac si sis mecum praesens, sic charitatis pristinae reminiscor die ac nocte. Deus solus scit. Et ideo peto ut annuas desiderio meo et mecum doleas in morte sororis meae, quae cecidit in hac vastatione a Christo. Sacrificavit enim et exacerbavit Dominum nostrum. Quod nobis manifestum videtur. Pro cujus factis ego in hac die laetitiae Paschae flens die ac nocte, in cilicio et cinere lacrymabundus dies 384 exegi et exigo usque in hodiernum, donec auxilium Domini nostri Jesu Christi [subveniat] et pietas per te vel per eos dominos meos qui coronati fuerint, a quibus postulaturus es ut veniam habeant nefanda naufragia 385 . Memoratus sum enim 386 charitatis tuae pristinae, quod cum omnibus doleas pro sororibus nostris, quas et tu bene nosti, id est Numeria et Candida; pro quarum peccato, quia nos fratres habent, debemus excubare. Credo enim Christum secundum earum poenitentiam et opera, quae penes collegas nostros fecerunt extorres, qui a vobis venerunt, a quibus ipsis de operibus eorum audies, jam Christum eis, vobis martyribus suis petentibus, indulturum.
 
 
-[0277A] {#pl.4.0277a}
+[277A] {#pl.4.277a}
 387 III. Audivi enim te floridiorum ministerium 388 percepisse. O te felicem, suscipere 389 vota tua quae semper desiderasti vel in terra dormiens! Optasti pro nomine illius in carcerem mitti; quod nunc tibi contigit, sicut scriptum est: Det tibi Dominus secundum cor tuum (Psal. XIX, 5) . Et nunc super ipsos factus antistes Dei recognovit idem minister 390 . Rogo itaque, domine, et peto per Dominum nostrum Jesum Christum ut caeteris collegis tuis, fratribus tuis, meis dominis referas, et ab eis petas ut quicumque prior vestrum coronatus fuerit, istis sororibus nostris Numeriae et Candidae tale peccatum remittant. Nam hanc ipsam Etecusam semper appellavi, testis est nobis Deus, quia pro se dona numeravit ne sacrificaret; sed tantum ascendisse videtur usque ad Tria Fata 391 , et inde descendisse. Hanc 392 ergo non sacrificasse ego scio. Quarum jam causa audita, praeceperunt eas praepositi tantisper sic esse donec episcopus constituatur. Sed quatenus per vestras sanctas orationes 393 et petitiones, in quas nos 394 fidimus, quoniam estis amici sed et testes Christi, quod 395 omnia indulgeatis.
 
 
-[0278A] {#pl.4.0278a}
+[278A] {#pl.4.278a}
 396 IV. Peto ergo, domine charissime Luciane, memor sis mei, et petitioni meae annuas. Sic Christus coronam illam sanctam, quam tibi non tantum in confessione sed et in sanctimonio tradidit in qua semper cucurristi, exemplum sanctorum semper et testis fuisti, ut omnibus dominis meis, fratribus tuis confessoribus, referas de hoc facto, ut a vobis auxilium recipiant. Nam hoc, domine frater, scire debes, me non solum hoc pro eis petere, sed et Statium et Severianum et omnes confessores qui inde huc a vobis venerunt, ad quos ipsae in portum descenderunt, et in urbem levaverunt, quod sexaginta quinque ministraverunt et usque in hodiernum in omnibus foverunt. Sunt enim penes illas omnes. Plus autem gravare cor illud sanctum tuum non debui, cum sciam te prona voluntate operari. Salutant te Macharius cum sororibus suis Cornelia et Emerita, quae laetantur de confessione tua florida, sed et omnium fratrum, et Saturninus, qui et ipse luctatus est cum diabolo, qui et Christi nomen est fortiter confessus 397 , qui et ibi in poena ungularum 30 fortiter est confessus, qui et hoc nimis rogat et petit. Salutant te fratres tui Calphurnius et Maria et omnes sancti fratres. Nam et hoc scire debes, me et dominis meis fratribus tuis [litteras] scripsisse, quas peto illis eas legere digneris.
 
 ### EPISTOLA XXI.(Pamel., XXII. Rig., Baluz., Paris., XXI. Oxon., Lips., XXII.) LUCIANUS RESPONDET CELERINO.
 
 
-[0279B] {#pl.4.0279b}
+[279B] {#pl.4.279b}
 398 EPISTOLA XXI.(Pamel., XXII. Rig., Baluz., Paris., XXI. Oxon., Lips., XXII.) LUCIANUS RESPONDET CELERINO.
 ARGUMENTUM.-- Lucianus Celerini petitioni annuit.
 399 I. Lucianus Celerino domino, si dignus fuero vocari, collega in Christo salutem. Accepi litteras tuas, domine frater dilectissime in quibus me tantum gravasti, ut propter tuam gravationem 400 tanto gaudio pene exciderim, ut litteras quas 401 et ego optabam post tantum temporis legere, in quibus mei dignatus es memorare 402 , beneficio tantae tuae humilitatis legere exultaverim, qui scribens mihi diceres 403 . Si dignus fuero frater nominarii tuus, hominis qui apud pusilliores nomen Dei cum timore confessus sum. Nam tu, Deo volente, ipsum anguem majorem metatorem 404 antichristi, non tantum confessus deterruisti vocibus illis et verbis deificis quibus scio quasi amatores fidei et zelotypi disciplinae Christi in qua te novi vivacitate versari te gaudeo, vicisti. Nunc, charissime, jam inter martyres deputande 405 , voluisti nos litteris tuis gravare, in quibus significasti de sororibus nostris; pro quibus utinam fieri posset ut sine tanto scelere commisso memoriam faceremus! Non profecto tantis lacrymis incumberemus ut nunc.
 
 
-[0280B] {#pl.4.0280b}
+[280B] {#pl.4.280b}
 406 II. Scire debuisti quid circa nos actum sit. Cum benedictus martyr Paulus adhuc in corpore esset, vocavit me, et dixit mihi: Luciane, coram Christo tibi dico ut, si quis post arcessitionem meam abs te pacem petierit, da 407 in nomine meo; sed et omnes quos Dominus in tanta tribulatione arcessire dignatus est, universi litteras ex compacto universis pacem dimisimus. Vides ergo, frater, quoniam partim ejus quod mihi Paulus praecepit quam universis quod censuimus, ex quibus eramus in hac tribulatione, cum jussi sumus 408 secundum praeceptum imperatoris fame et siti necari, et reclusi sumus in duabus cellis, ita ut nos afficerent fame et siti. Sed et ignis ab opere pressurae nostrae tam intolerabilis erat 409 quam nemo portare posset. Sed nunc ipsam claritatem sumus consecuti. Et ideo, frater charissime, saluta Numeriam et Candidam, quae secundum Pauli praeceptum et caeterorum martyrum, quorum nomina subjicio, Bassi in pejerario, Mappalici in quaestione, Fortunionis in carcere, Pauli a quaestione, Fortunatae, Victorini, Victoris, Herennii, Credulae, Herenae, Donati, Firmi, Venusti, Fructi, Juliae, Martialis et Aristonis, qui Deo volente in carcere fame necati sunt, quorum et nos socios futuros intra dies audietis. Jam enim ex quo 410 iterato reclusi sumus sunt dies octo in die quo tibi litteras scripsi. Nam et ante dies octo per dies quinque medios modicum panis accepimus et aquam ad mensuram. Et ideo, frater, peto ut, sicut hic cum Dominus coeperit ipsi Ecclesiae pacem dare, secundum praeceptum Pauli et nostrum tractatum, exposita causa apud episcopum et facta exomologesi, habeant pacem, non tantum hae, sed et quas scis ad animum nostrum pertinere.
 
 
-[0281B] {#pl.4.0281b}
+[281B] {#pl.4.281b}
 411 III. Salutant vos collegae mei universi, 31 Vos, salutate confessores Domini qui ibi vobiscum sunt, quorum nomina significasti; inter quos et Saturninus cum comitibus suis, sed et collega meus, et Maris, Collecta et Emerita, Calphurnius et Maria, Sabina, Spesina, et sorores, Januaria, Dativa, Donata. Salutamus cum suis Saturum, Bassianum, et universum clerum, Uranium, Alexium, Quintianum, Colonicam, et universos quorum nomina non scripsi, quia jam lassus eram. Ideo ignoscere debent. Opto vos bene valere, Alexium et Getulicum et argentarios et sorores. Salutant vos sorores meae Januaria et Sophia, quas vobis commendo.
 
 ### EPISTOLA XXII.(Pamel., XXIII. Rigalt., Baluz., Paris., XXII. Oxon., Lips., XXVII.) AD CLERUM ROMAE CONSISTENTEM, DE MULTIS CONFESSORIBUS ET DE LUCIANI INVERECUNDIA ET CELERINI CONFESSORIS MODESTIA.
 
 
-[0282A] {#pl.4.0282a}
+[282A] {#pl.4.282a}
 412 EPISTOLA XXII.(Pamel., XXIII. Rigalt., Baluz., Paris., XXII. Oxon., Lips., XXVII.) AD CLERUM ROMAE CONSISTENTEM, DE MULTIS CONFESSORIBUS ET DE LUCIANI INVERECUNDIA ET CELERINI CONFESSORIS MODESTIA.
 ARGUMENTUM.-- His litteris Cyprianus Clerum Romanum certiorem reddit de seditiosa lapsorum postulatione, ut ad pacem restituerentur et de inverecundia Luciani. Quae quo melius intelligantur, litteras tum suas, tum Celerini et Luciani transmittendas curat Cyprianus.
 
 
-[0282B] {#pl.4.0282b}
+[282B] {#pl.4.282b}
 413 I. Cyprianus presbyteris et diaconibus Romae consistentibus fratribus salutem. Post factas ad vos litteras, fratres charissimi, quibus actus noster expositus et disciplinae ac diligentiae quantulacumque ratio declarata est, aliud accessit quod nec ipsum latere vos debuit. Nam frater noster Lucianus, et ipse unus de confessoribus, fide quidem calidus et virtute robustus, sed minus 414 Dominica lectione fundatus, quaedam conatus est, imperiti jampridem se vulgi auctorem 415 constituens, ut manu ejus scripti libelli gregatim multis nomine Pauli darentur, cum Mappalicus martyr cautus et verecundus, legis ac disciplinae memor, nullas contra Evangelium litteras fecerit, sed tantum domestica pietate commotus matri suae, quae lapsa fuerat 416 , mandaverit pacem dari; Saturninus quoque post tormenta adhuc in carcere constitutus nullas ejusmodi litteras emiserit. Lucianus vero, non tantum Paulo adhuc in carcere posito nomine illius libellos manu sua scriptos passim dedit, sed et post ejus excessum eadem facere sub ejus nomine perseveravit dicens hoc sibi ab illo mandatum 417 , ne sciens domino magis quam conservo obtemperandum. Aurelii quoque adolescentis tormenta perpessi nomine libelli multi dati sunt ejusdem Luciani manu scripti, quod litteras ille non nosset.
 
 
-[0284A] {#pl.4.0284a}
+[284A] {#pl.4.284a}
 418 II. Cui rei ut aliquatenus posset obsisti, litteras ad eos feci, quas ad vos sub epistola priore transmisi, quibus petere et suadere non destiti ut dominicae legis et Evangelii ratio teneretur. Postquam vero ad eos litteras misi, ut quasi moderatius aliquid et temperantius fieret, universorum confessorum nomine 419 , idem Lucianus epistolam scripsit, qua pene omne vinculum fidei et timor Dei et mandatum Domini et Evangelii sanctitas et firmitas solveretur. Scripsit enim omnium nomine universis eos pacem dedisse et hanc formam per me aliis episcopis innotescere velle, cujus epistolae exemplum ad vos transmisi. Additum est plane, de quibus ratio constiterit quid post commissum egerint. Quae res majorem nobis conflat invidiam, ut nos cum singulorum causas audire et excutere coeperimus, videamur multis negare quod se nunc omnes jactant a martyribus et confessoribus accepisse.
 
 
-[0285A] {#pl.4.0285a}
+[285A] {#pl.4.285a}
 420 III. Denique hujus seditionis origo jam coepit. Namque 421 in provincia nostra per aliquot civitates in praepositos impetus per multitudinem 422 32 factus est, et pacem, quam semel 423 cuncti a martyribus et confessoribus datam clamitabant, confestim sibi repraesentari coegerunt, territis et subactis praepositis suis, qui ad resistendum minus virtute animi et robore fidei praevalebant. Apud nos etiam quidam turbulenti, qui vix a nobis in praeteritum regebantur et in nostram praesentiam 424 differebantur, per hanc epistolam velut quibusdam facibus accensi, plus exardescere et pacem sibi datam extorquere coeperunt. De quibus quales ad clerum nostrum litteras fecerim, exemplum vobis misi. Sed et quid mihi Caldonius collega pro integritate et fide sua scripserit, quidque ego ei rescripserim, utrumque ad vos legendum transmisi. Exempla quoque epistolae Celerini boni et robusti confessoris, quam ad Lucianum eumdem confessorem scripserit, item quid Lucianus ei rescripserit, misi vobis, ut sciretis et laborem circa 425 omnia et diligentiam nostram, et veritatem ipsam 426 disceretis, Celerinus confessor quam sit moderatus et cautus, et humilitate ac timore sectae nostrae verecundus, Lucianus vero circa intelligentiam Dominicae lectionis, ut dixi, minus peritus 427 , et circa invidiam verecundiae nostrae relinquendam facilitate sua molestus. Nam, cum Dominus dixerit in nomine Patris et Filii et Spiritus sancti gentes tingui (Matth. XXVIII, 19) et in Baptismo praeterita peccata dimitti (Joan. III, 5) , hic, praecepti et legis ignarus, mandat pacem dari et peccata dimitti in Pauli nomine, et hoc sibi dicit ab illo esse mandatum, sicut in litteris ejusdem Luciani ad Celerinum factis animadvertetis: quibus minime 428 consideravit quod non martyres Evangelium faciant, sed per Evangelium martyres fiant; quando et Paulus apostolus, quem Dominus vas electionis suae dixit (Act. IX, 15) , posuerit in Epistola sua dicens: Miror quod sic tam cito demutamini ab eo qui vos vocavit in gratiam, ad aliud evangelium; quod non est aliud: nisi si sunt aliqui qui vos turbant et volunt convertere Evangelium Christi. Sed, licet nos aut Angelus de coelo aliter adnuntiet praeterquam quod 429 adnuntiavimus vobis, anathema sit: sicut praediximus, et nunc iterum dico, si quis vobis adnuntiaverit praeterquam quod accepistis, anathema sit (Gal. I, 6, 8) .
 
 
-[0286A] {#pl.4.0286a}
+[286A] {#pl.4.286a}
 430 IV. Opportune vero supervenerunt litterae vestrae, quas accepi, ad clerum factas, item quas beati confessores Moyses et Maximus, Nicostratus et caeteri Saturnino et Aurelio et caeteris miserunt, in quibus Evangelii plenus vigor et disciplina robusta legis Dominicae continentur. Laborantes hic nos et contra invidiae impetum totis fidei viribus resistentes multum sermo vester adjuvit ut divinitus compendium fieret, et priusquam venirent ad vos litterae quas vobis proxime misi, ut declararetis nobis quod secundum Evangelii legem nobiscum fortiter atque unanimiter etiam vestra sententia 431 concurrat. Opto vos, fratres charissimi ac desiderantissimi 432 , semper bene valere.
 
 ### NOTA.
 
 
-[0286B] {#pl.4.0286b}
+[286B] {#pl.4.286b}
 NOTA.
 Quoniam opera sancti Cypriani vulgo citari solent secundum ordinem quem obtinent in editione Pamelii et in Rigaltiana, nosque hunc ordinem sequi decrevimus, typographus autem, ex cujus officina prodiit editio Rigaltiana, numerum XXIII omisit per saltum in edendis Epistolis, admonere visum est nos quoque eundem errorem retinuisse, propter rationem quam in initio istius admonitionis adduximus.
 
 
-[0286C] {#pl.4.0286c}
+[286C] {#pl.4.286c}
 D. PR. MARAN.
 
 ### 33 EPISTOLA XXIV.(Erasm., IV, 22. Pamel., Rigalt., Baluz., XXIV. Paris., XXIII. Oxon., Lips., XXVIII.) AD CLERUM, DE LITTERIS ROMAM MISSIS ET DE SATURO LECTORE ET OPTATO HYPODIACONO FACTIS.
 433 33 EPISTOLA XXIV.(Erasm., IV, 22. Pamel., Rigalt., Baluz., XXIV. Paris., XXIII. Oxon., Lips., XXVIII.) AD CLERUM, DE LITTERIS ROMAM MISSIS ET DE SATURO LECTORE ET OPTATO HYPODIACONO FACTIS.
 
 
-[0287A] {#pl.4.0287a}
+[287A] {#pl.4.287a}
 ARGUMENTUM.-- Clerus hac epistola certior fit ordinationis Saturi et Optati, et de iis quae Romam Scripsit Cyprianus.
 Cyprianus presbyteris et diaconibus fratribus salutem. Ne quid conscientiam vestram lateret, fratres charissimi, quid mihi scriptum sit, quidque ego rescripserim, utriusque epistolae vobis exemplum misi; et credo vobis id quod rescripsi non displicere. Sed et illud ad vos perferre litteris meis debui, urgente causa clero in Urbe consistenti litteras me misisse. Et quoniam oportuit me per clericos scribere, scio autem 434 nostros plurimos absentes esse, paucos vero qui illic sunt vix ad ministerium quotidiani operis sufficere, necesse fuit novos aliquos constituere qui mitterentur: 435 . Fecisse me autem sciatis lectorem Saturum et hypodiaconum Optatum confessorem, quos jam pridem communi consilio clero proximos feceramus, quando aut Saturo die Paschae semel atque iterum lectionem dedimus, aut quando cum presbyteris doctoribus lectores diligenter probaremus, Optatum inter lectores doctorem audientium constituimus, examinantes an congruerent illis omnia quae esse debent in iis qui ad clerum parabantur. Nihil ergo a me absentibus vobis novum factum est, sed quod jampridem communi consilio omnium nostrum coeperat, necessitate urgente promotum est. Opto vos, fratres charissimi, semper bene valere et nostri meminisse. Fraternitatem salutate. Valete.
 
 ### EPISTOLA XXV.(Erasm., IV, 3. Pamel., Rigalt., Baluz., XXV. Paris., XXIV. Oxon., Lips., XXVIII.) AD MOYSEN ET MAXIMUM ET CAETEROS CONFESSORES.
 
 
-[0287C] {#pl.4.0287c}
+[287C] {#pl.4.287c}
 436 EPISTOLA XXV.(Erasm., IV, 3. Pamel., Rigalt., Baluz., XXV. Paris., XXIV. Oxon., Lips., XXVIII.) AD MOYSEN ET MAXIMUM ET CAETEROS CONFESSORES.
 
 
-[0288A] {#pl.4.0288a}
+[288A] {#pl.4.288a}
 ARGUMENTUM.-- Epistola haec est gratulatoria ad confessores Romanos.
 I. Cyprianus Moysi et Maximo presbyteris et caeteris confessoribus, dilectissimis fratribus, salutem. Gloriam fidei et virtutis vestrae, fortissimi 437 ac beatissimi fratres, jampridem de opinione cognoveram, laetatus satis et plurimum gratulatus quod vos confessione sui nominis paraverit 438 ad coronam Domini nostri Jesu Christi praecipua dignatio. Vos enim primores et duces ad nostri temporis praelium facti, coelestis militiae signa movistis. Vos spiritale certamen quod nunc geri Deus voluit vestris virtutibus imbuistis. Vos surgentis belli impetus primos immobili robore atque inconcussa stabilitate 439 fregistis. Inde initia felicia pugnandi orta sunt; inde vincendi auspicia coeperunt. Contigit 440 hic per tormenta consummari 441 martyria. Sed qui in congressione 442 praecedens exemplum virtutis fratribus factus est, cum martyribus in honore communis est. Coronas vestra 443 manu sertas inde huc tradidistis, et de poculo salutari fratribus propinastis.
 
 
-[0288B] {#pl.4.0288b}
+[288B] {#pl.4.288b}
 444 II. Accessit ad confessionis exordia gloriosa et militiae 445 victricis auspicia disciplinae tenor quem de epistolae vestrae vigore perspeximus, quam modo ad collegas vestros in confessione vobiscum Domino 446 34 copulatos sollicita admonitione misistis 447 ut Evangelii sancta praecepta et tradita nobis semel mandata vitalia forti et stabili observatione teneantur. Ecce alius gloriae vestrae sublimis gradus, ecce iterum cum confessione geminatus promerendi Dei titulus, stare firmo 448 gradu, et in hac acie qui Evangelium conantur irrumpere et, praeceptis Domini subruendis manus impias inferentes 449 , fidei robore submovere, praebuisse ante initia virtutum, nunc et morum magisteria praebere. Dominus post resurrectionem mittens apostolos mandat et dicit: Data est mihi omnis potestas in coelo et in terra. Ite ergo et docete gentes omnes, tingentes 450 eos in nomine Patris et Filii et Spiritus sancti, docentes eos observare omnia quaecumque praecepi vobis. (Matth. XXVIII, 19) . Et Joannes apostolus mandati memor in Epistola sua postmodum ponit 451 : In hoc, inquit, intelligimus quia cognovimus eum, si praecepta ejus custodiamus. Qui dicit quoniam cognovit eum, et mandata ejus non servat, mendax est et veritas in illo non est. (I Joa., II, 3, 4) . Haec praecepta custodienda 452 suggeritis, divina et coelestia mandata servatis. Hoc est confessorem Domini, hoc est esse martyrem Christi, servare vocis suae inviolatam circa omnia, et solidam firmitatem. Nam velle praeter Dominum 453 martyrem fieri et praecepta Domini destruere conari, uti adversus illum dignatione quam tibi dederit, armis ab illo acceptis rebellem quodammodo fieri, hoc est Christum confiteri velle 454 et Evangelium Christi negare. Laetor igitur ex vobis, fortissimi 455 ac fidelissimi fratres; et quantum gratulor martyribus istic 456 honoratis ob virium gloriam, tantum gratulor pariter et vobis ob Dominicae etiam disciplinae coronam. Dignationem suam Dominus multiplici genere largitatis infudit, bonorum militum laudes et glorias spiritales copiosa varietate distribuit. Honoris vestri participes et nos sumus, gloriam vestram nostram gloriam computamus, quorum tempora illustravit tanta felicitas, ut aetatem nostram videre contingeret probatos servos Dei et Christi milites coronatos. Opto vos 457 , fortissimi ac beatissimi fratres, semper bene valere et nostri meminisse.
 
 ### EPISTOLA XXVI.(Pamel., Rigalt., Baluz., XXVI. Paris., XXV. Oxon., Lips., XXXI.) MOYSES, MAXIMUS, NICOSTRATUS, ET ALII CONFESSORES RESPONDENT PRAECEDENTI EPISTOLAE.
 
 
-[0289C] {#pl.4.0289c}
+[289C] {#pl.4.289c}
 458 EPISTOLA XXVI.(Pamel., Rigalt., Baluz., XXVI. Paris., XXV. Oxon., Lips., XXXI.) MOYSES, MAXIMUS, NICOSTRATUS, ET ALII CONFESSORES RESPONDENT PRAECEDENTI EPISTOLAE.
 
 
-[0290A] {#pl.4.0290a}
+[290A] {#pl.4.290a}
 ARGUMENTUM.-- Solatia quae ex Cyprianis litteris perceperant Romani confessores, grati agnoscunt.--Martyrium non poena sed felicitas.--Voces evangelicae faces ad inflammandam fidem.--In lapsorum causa Cypriani sententiae acceditur.
 459 I. Caecilio Cypriano, episcopo ecclesiae Carthaginensium, Moyses et Maximus presbyteri et Nicostratus et Rufinus diaconi et caeteri confessores in fide veritatis perseverantes in Deo Patre et in Filio ejus Jesu Christo Domino nostro et in Spiritu sancto salutem. Inter varios et multiplices, frater, dolores nobis constitutis propter praesentes multorum fratrum 460 per totum pene orbem ruinas, hoc praecipuum nobis solatium supervenit, quod acceptis litteris tuis erecti sumus 461 , et dolentis animi moeroribus fomenta 462 suscepimus. Unde intelligere jam possumus gratiam divinae providentiae forsitan non ob aliam causam nos tam diu clausos vinculis carceris reservare voluisse, nisi ut, instructi 463 et robustius animati litteris tuis, voto proniore ad coronam destinatam possemus pervenire. Illuxerunt enim nobis litterae tuae ut in tempestate 35 quadam serenitas, et in turbido mari exoptata 464 tranquillitas, et in laboribus requies, ut in periculis et doloribus sanitas, ut in densissimis tenebris candida lux et refulgens 465 . Ita illas animo sitiente perbibimus et voto esuriente suscepimus, ut ad certamen inimici 466 ex illis nos satis pastos et saginatos gaudeamus. Reddet tibi Dominus pro ista tua charitate mercedem, et hujus tam boni operis repraesentabit debitam frugem. Non minus enim coronae mercede condignus est qui hortatus est quam qui et passus est, non minus laude condignus qui docuit quam qui et fecit. Non minus honorandus est qui monuit quam qui dimicavit, nisi quoniam nonnumquam magis gloriae cumulus redundat ad eum qui instituit quam ad eum quisse docibilem discipulum subministravit. Hic enim fortassis hoc quod exercuit non habuisset, nisi ille docuisset.
 
 
-[0291A] {#pl.4.0291a}
+[291A] {#pl.4.291a}
 467 II. Percepimus igitur, iterum dicimus, frater Cypriane, magna gaudia, magna solatia, magna fomenta, maxime quod et gloriosas martyrum, non dicam mortes, sed immortalitates gloriosis et condignis laudibus prosecutus es. Tales enim excessus talibus vocibus prosequendi fuerunt, ut quae referebantur sic dicerentur qualiter facta sunt. Ex tuis ergo litteris vidimus gloriosos illos martyrum triumphos, et oculis nostris quodam modo coelum illos petentes prosecuti sumus, et inter Angelos ac Potestates Dominationesque coelestes constitutos contemplati 468 sumus. Sed et Dominum apud Patrem testimonium suum illis promissum perhibentem 469 auribus nostris quodam modo sensimus 470 . Hoc est ergo quod et nobis animum in dies erigit, et ad consequendos gradus tantae dignationis incendit 471 .
 
 
-[0291B] {#pl.4.0291b}
+[291B] {#pl.4.291b}
 472 III. Quid enim gloriosius, quidve felicius ulli hominum poterit ex divina dignatione contingere, quam inter ipsos carnifices in ipso interitu confiteri Dominum Deum, quam inter saevientia 473 saecularis potestatis varia et exquisita tormenta, etiam extorto et excruciato 474 et excarnificato corpore, Christum Dei Filium, etsi recedente sed tamen libero spiritu, confiteri, quam relicto mundo coelum petisse, quam desertis hominibus inter Angelos stare, quam impedimentis omnibus saecularibus ruptis in conspectu Dei jam se liberum sistere, quam coeleste regnum sine ulla cunctatione tenere, quam collegam passionis cum Christo in Christi nomine factum fuisse, quam judicis sui divina dignatione judicem factum fuisse, quam immaculatam conscientiam de confessione nominis reportasse, quam humanis et sacrilegis legibus contra fidem non obedisse, quam veritatem voce publica contestatum fuisse, quam ipsam quae ab omnibus metuatur moriendo mortem subegisse, quam per ipsam mortem immortalitatem consecutum fuisse, quam omnibus saevitiae instrumentis excarnificatum et extortum 475 ipsis tormentis tormenta superasse, quam omnibus dilaniati corporis doloribus robore animi reluctatum fuisse, quam sanguinem suum profluentem non horruisse, quam supplicia sua post fidem amare coepisse, quam detrimentum vitae suae putare non exisse 476 ?
 
 
-[0292B] {#pl.4.0292b}
+[292B] {#pl.4.292b}
 477 IV. Ad hoc enim praelium quasi quadam tuba Evangelii sui nos excitat Dominus dicens: Qui plus diligit patrem aut matrem quam me, non est me dignus; et qui plus diligit animam 478 suam quam me, non est me dignus; qui non tollit crucem suam et sequitur me, non est me dignus (Matth. X, 37) . Et iterum: Beati qui persecutionem passi fuerint 479 propter justitiam; ipsorum enim est regnum coelorum. Beati eritis 480 cum vos persecuti fuerint et odio habuerint 481 . Gaudete et exultate. Sic enim et prophetas persecuti sunt, qui ante vos fuerunt, patres eorum (Matth. V, 10, 12) . Et iterum: Quoniam 36 ante reges et potestates 482 stabitis, et tradet frater fratrem ad mortem, et pater filium; et qui perseveraverit usque ad finem, hic salvus erit (Matth. X, 18, 21, 22) . Et: Vincenti dabo sedere super thronum meum, sicut et ego vici et sedi super thronum patris mei (Apocal., III, 21) . Sed et Apostolus 483 : Quis nos separabit a charitate Christi? Pressura, an angustia, an persecutio, an fames, an nuditas, an periculum, an gladius? sicut scriptum est: qui propter te interficimur tota die, aestimati sumus velut oves victimae, sed in iis omnibus supervincimus pro eo qui nos dilexit (Rom. VIII, 35, 37) .
 
 
-[0293B] {#pl.4.0293b}
+[293B] {#pl.4.293b}
 484 V. Haec et hujusmodi cum in Evangelio collata perlegamus 485 , et quasi faces quasdam ad inflammandam fidem Dominicis vocibus suppositas nobis sentiamus, hostes veritatis jam non tantum non perhorrescimus, sed et provocamus, et inimicos Dei jam hoc ipso quod non cessimus vicimus 486 , et nefarias contra veritatem leges 487 subegimus. Et si nondum nostrum sanguinem fudimus, sed fundere 488 parati sumus, nemo hanc dilationis nostrae moram clementiam judicet, quae nobis officit, quae impedimentum gloriae facit, quae coelum differt, quae gloriosum Dei conspectum inhibet. In hujusmodi enim certamine, et in hujusmodi, ubi decertat fides 489 , praelio, mora martyres 490 non distulisse, vera clementia est. Pete ergo, Cypriane charissime, ut nos gratia sua Dominus magis ac magis in dies singulos quosque uberius 491 atque propensius et armet et illustret et viribus potentiae suae firmet ac roboret 492 , et quasi 493 optimus imperator, milites suos, quos usque adhuc in castris carceris exercuti et probavit, producat jam ad propositi certaminis campum. Porrigat nobis arma divina, illa tela quae nesciunt vinci, loricam justitiae quae nunquam solet rumpi, clypeum fidei qui non potest perforari, galeam salutis quae non potest frangi 494 , et gladium spiritus, qui non consuevit vulnerari. Cui enim magis haec ut pro nobis petat mandare debemus, quam tam glorioso episcopo, ut hostiae destinati 495 petant auxilium de sacerdote?
 
 
-[0294B] {#pl.4.0294b}
+[294B] {#pl.4.294b}
 496 VI. Ecce aliud gaudium nostrum, quod in officio episcopatus tui, licet interim a fratribus pro temporis conditione distractus es, tamen non defuisti, quod litteris confessores frequenter corroborasti, quod etiam sumptus necessarios de tuis laboribus justis praebuisti, quod in omnibus te praesentem quodammodo semper exhibuisti, quod in nulla officii tui parte quasi aliquis desertor claudicasti. Sed quod nos ad majorem laetitiam robustius provocavit 497 tacere non possumus, quin omni vocis nostrae testimonio prosequamur. Animadvertimus enim te congruente censura et eos digne objurgasse qui, immemores delictorum suorum, pacem a presbyteris per absentiam tuam festinata et praecipiti cupiditate extorsissent 498 , et illos qui sine respectu Evangelii sanctum Domini canibus et margaritas porcis profana 499 facilitate donassent, cum grande delictum, et per totum pene orbem incredibili vastatione grassatum, non oporteat nisi, ut ipse scribis, caute moderateque tractari, consultis omnibus episcopis, presbyteris, diaconibus, confessoribus, et ipsis stantibus laicis, ut in tuis litteris et ipse testaris; ne, dum volumus importune ruinis subvenire, alias majores ruinas videamur parare: ubi enim divinus 500 sermo relinquitur, si tam facile peccantibus venia praestetur? Fovendi sunt sane ipsorum 501 animi et ad maturitatis suae tempus nutriendi, et de Scripturis sanctis quam ingens et supra omnia peccatum commiserint instruendi. Nec hoc animentur quia multi sunt; sed hoc ipso magis reprimantur quia non pauci sunt, Nihil ad extenuationem delicti numerus impudens valere consuevit 502 , sed pudor, sed modestia, sed patientia, 37 sed disciplina, sed humilitas atque subjectio 503 , sed alienum de se expectasse judicium, sed alienam de suo 504 sustinuisse sententiam. Hoc est quod poenitentiam probat; hoc est quod impresso 505 vulneri inducit cicatricem; hoc est quod dejectae mentis ruinas erigit et attollit, quod ardentem delictorum aestuantium vaporem restinguit et finit. Non enim quae sanorum sunt corporum medicus aegris dabit 506 , ne importunus cibus tempestatem valetudinis saevientis 507 non reprimat, sed accendat; scilicet ne quod potuisset maturius jejunio extenuari 508 , per impatientiam longius pasta cruditate producat 509 .
 
 
-[0296B] {#pl.4.0296b}
+[296B] {#pl.4.296b}
 510 VII. Eluendae sunt igitur impio sacrificio manus inquinatae operibus bonis 511 , et nefario cibo ora misera 512 polluta poenitentiae sunt 513 verae sermonibus expianda, et in secretis cordis fidelis novellandus et consecrandus est animus 514 . Crebri poenitentium gemitus audiantur: non semel tantum, sed iterum fideles ex oculis lacrymae profundantur, ut illi ipsi oculi qui male simulachra conspexerunt, quae illicita commiserant, satisfacientibus 515 Deo fletibus deleant. Non est nisi patientia morbis necessaria. Luctantur cum suo dolore qui languent, et ita demum sperant sanitatem, si tolerantia superarint dolorem; infidelis enim cicatrix quam cito festinans medicus induxit, et ad quemlibet casum medela rescinditur 516 , si non 517 fideliter de ipsa tarditate remedia praestentur: cito rursus in incendium flamma 518 revocatur, nisi totius ignis, etiam usque ad extremam scintillam, materia restinguatur; ut merito hujusmodi homines sciant sibi etiam de ipsa mora magis consuli et fideliora necessariis dilationibus remedia praestari. Caeterum, ubi erit quod custodia squalidi carceris includuntur 519 qui Christum confitentur, si sine periculo fidei sunt qui negaverunt? ubi quod in nomine Dei catenarum ambitu vinciuntur, si sine communicatione non sunt qui confessionem Dei non retinuerunt 520 ? ubi quod detenti martyres gloriosas 521 animas ponunt, si qui dereliquerunt fidem periculorum et delictorum suorum non sentiunt magnitudinem? Quod si nimiam impatientiam praeferunt 522 et intolerabili festinatione communicationem exposcunt, frustra querula ista et invidiosa ac nihil adversus veritatem valentia jactant petulanti et infreno ore convicia, quandoquidem licuerit illis suo jure retinere quod nunc sua sponte quaesita necessitate 523 coguntur postulare. Fides enim quae potuit Christum confiteri, potuit et a Christo in communicatione retineri. Optamus te, beatissime ac gloriosissime papa 524 , in Domino semper bene valere et nostri meminisse.
 
 ### EPISTOLA XXVII.(Pamel., Rigalt., Baluz., XXVII. Paris., XXVI, Oxon., Lips., XXXIII.) CYPRIANUS LAPSIS.
 
 
-[0298A] {#pl.4.0298a}
+[298A] {#pl.4.298a}
 525 EPISTOLA XXVII.(Pamel., Rigalt., Baluz., XXVII. Paris., XXVI, Oxon., Lips., XXXIII.) CYPRIANUS LAPSIS.
 ARGUMENTUM.-- Argumentum hujus epistolae infra habes Epistola XXIX. « Litteras, inquit, ad me fecerunt, pacem non dandam sibi postulantes, sed quasi jam datam sibi vindicantes, quod dicant Paulum omnibus pacem dedisse, sicut in litteris eorum quarum exemplum ad vos transmisi, legetis, simul quid et ego eis breviter rescripserim. » Desideratur autem lapsorum epistola ad quos rescribit.
 526 I. Dominus noster, cujus praecepta et monita observare debemus, episcopi honorem et Ecclesiae suae rationem disponens, in Evangelio loquitur 527 et dicit Petro: Ego tibi dico quia tu es Petrus, et super istam petram aedificabo Ecclesiam meam, et portae inferorum non vincent eam: et tibi dabo claves regni coelorum; et quae ligaveris super terram erunt ligata et in coelis, et quaecumque solveris super terram erunt soluta et in coelis (Matth. XVI, 18, 19) . Inde per temporum et successionum vices episcoporum ordinatio et Ecclesiae ratio decurrit, ut Ecclesia super episcopos 38 constituatur et omnis actus Ecclesiae per eosdem praepositos gubernetur. Cum hoc itaque divina lege 528 fundatum sit, miror quosdam audaci temeritate sic mihi scribere voluisse, ut Ecclesiae nomine litteras facerent, « quando 529 ecclesia in episcopo et clero et in omnibus stantibus sit constituta. » Absit enim nec Domini 530 misericordia et potestas ejus invicta patiatur ut Ecclesia esse dicatur lapsorum numerus, cums criptum sit: Deus non est mortuorum, sed vivorum (Matth. XXII, 32) . Omnes quidem vivificari optamus, et ut in statum pristinum restituantur precibus nostris et gemitibus oramus. Si autem quidam lapsi Ecclesiam se volunt esse, et si apud illos atque in illis est Ecclesia, quid superest quam ut ipsi rogentur a nobis ut nos ad Ecclesiam dignentur admittere? Summissos ergo et quietos et verecundos esse oportet eos qui delicti sui memores satisfacere Deo debent, nec Ecclesiae nomine litteras facere, cum se magis sciant Ecclesiae scribere.
 
 
-[0299B] {#pl.4.0299b}
+[299B] {#pl.4.299b}
 531 II. Scripserunt autem mihi nuper quidam de lapsis humiles et mites et trementes et metuentes Deum, et qui in Ecclesia semper gloriose et granditer operati sunt, et opus suum numquam Domino imputaverunt, scientes illum dixisse: Et cum haec omnia feceritis, dicite: Servi supervacui sumus, quod debuimus facere fecimus (Luc. XIII, 10) . Quae illi cogitantes, et quamvis libello a martyribus accepto, ut tamen a Domino satisfactio sua admitti possit, orantes scripserunt mihi se delictum suum cognoscere et poenitentiam veram agere, nec ad pacem temere aut importune properare, sed expectare praesentiam nostram, dicentes pacem quoque ipsam, si eam nobis praesentibus acceperint, dulciorem sibi futuram. Quibus quantum gratulatus sim Dominus testis est, qui dignatus est ostendere quid ejusmodi et tales servi de ejus benignitate mereantur. Quas litteras cum nuper acceperim, et nunc aliud scripsisse vos legerim, peto discernatis desideria vestra, et quicumque estis qui has litteras nunc misistis, nomina vestra libello subjiciatis et libellum cum singulorum nominibus ad me transmittatis. Ante est enim scire quibus rescribere habeam. Tunc ad singula quae scripsistis pro loci et actus nostri mediocritate rescribam. Opto vos, fratres charissimi, semper bene valere et secundum Domini disciplinam quiete et tranquille agere. Valete.
 
 ### EPISTOLA XXVIII.(Pamel., Rig., Baluz., XXVIII. Paris., XXVI. Oxon., Lips., XXXIV.) AD PRESBYTEROS ET DIACONOS.
 
 
-[0300A] {#pl.4.0300a}
+[300A] {#pl.4.300a}
 532 EPISTOLA XXVIII.(Pamel., Rig., Baluz., XXVIII. Paris., XXVI. Oxon., Lips., XXXIV.) AD PRESBYTEROS ET DIACONOS.
 ARGUMENTUM.-- Argumentum hujus epistolae satis convenit cum praecedenti, ac puto eam esse de qua in sequenti epistola loquitur; laudat enim clerum suum, quod Gaium Diddensem presbyterum, et diaconum ejus, qui lapsis temere communicabant, communione movissent, et ut de aliis quibusdam idipsum fiat hortatur.
 533 I. Cyprianus presbyteris et diaconibus fratribus salutem. Integre et cum disciplina fecistis, fratres charissimi, quod, consilio collegarum meorum qui praesentes erant, Gaio Diddensi presbytero et diacono ejus censuistis non communicandum, qui, communicando cum lapsis et offerendo oblationes eorum, in pravis erroribus suis frequenter deprehensi, et semel atque iterum, secundum quod mihi scripsistis, a collegis meis moniti ne hoc facerent, in praesumptione et audacia sua pertinaciter perstiterunt, decipientes quosdam fratres ex plebe nostra; quibus nos omni humilitate 534 consultum cupimus, et quorum saluti non adulatione composita, sed sincera fide prospicimus ut vera poenitentia et gemitu et dolore pleno Dominum 535 deprecentur, 39 quia scriptum est: Memento unde cecideris, et age poenitentiam (Apoc. II, 5) ; et iterum loquitur Scriptura divina: Sic dicit Dominus: Cum conversus gemueris, tunc salvaberis, et scies ubi fueris (Isa. XXX, 15) .
 
 
-[0300C] {#pl.4.0300c}
+[300C] {#pl.4.300c}
 536 II. Ingemiscere autem et agere poenitentiam quomodo possunt quorum gemitibus et lacrymis intercedunt quidam de presbyteris, ut communicandum cum illis temere existiment? nescientes quia scriptum est: Qui vos felices 537 dicunt, in errorem vos mittunt, et semitam pedum vestrorum turbant (Isa. III, 12) . Merito salubria nostra et vera consilia nihil promovent, dum blanditiis 538 et palpationibus perniciosis salutaris veritas impeditur, et patitur lapsorum saucia et aegra mens quod corporaliter quoque aegri et infirmi saepe patiuntur, ut, dum salubres cibos et utiles potus quasi amaros et abhorrentes respuunt, et illa quae oblectare et ad praesens suavia videntur esse appetunt, perniciem sibi et mortem per inaudientiam et intemperantiam provocent, nec proficiat ad salutem artificis medela vera, dum blandimentis decipit dulcis illecebra.
 
 
-[0301A] {#pl.4.0301a}
+[301A] {#pl.4.301a}
 539 III. Vos itaque, secundum litteras meas fideliter et salubriter consulentes, a consiliis melioribus ne recedatis. Legite vero has easdem litteras et collegis meis, si qui aut praesentes fuerint aut supervenerint, ut unanimes et concordes ad fovenda et sananda lapsorum vulnera consilium salubre teneamus, tractaturi plenissime de omnibus cum convenire in unum per Domini misericordiam coeperimus. Interea, si quis immoderatus et praeceps, sive de nostris presbyteris vel diaconibus, sive de peregrinis, ausus fuerit ante sententiam nostram communicare cum lapsis, a communicatione nostra arceatur, apud omnes nos causam dicturus temeritatis suae quando in unum, permittente Domino, convenerimus. Desiderastis quoque ut de Philumeno et Fortunato hypodiaconis et Favorino acolytho, qui medio tempore recesserunt et nunc venerunt, quid mihi videatur rescribam. Cui rei non potui me solum judicem dare, cum multi adhuc de clero absentes sint, nec locum suum vel sero repetendum putaverunt, et haec singulorum tractanda sit et limanda plenius ratio, non tantum cum collegis meis, sed et cum plebe ipsa universa. Expensa enim moderatione libranda et pronuntianda res est, quae in posterum circa ministros Ecclesiae constituat exemplum. Interim se a divisione mensurna tantum contineant, non quasi a ministerio ecclesiastico privati esse videantur, sed ut integris omnibus ad nostram praesentiam differantur 540 . Opto vos, fratres charissimi, semper bene valere. Fraternitatem universam salutate, et valete.
 
 ### EPISTOLA XXIX.(Pamel., Rigalt., Baluz., XXIX. Paris., XXXIII. Oxon., Lips., XXXV.) AD PRESBYTEROS ET DIACONOS ROMAE CONSIS TENTES
 
 
-[0302A] {#pl.4.0302a}
+[302A] {#pl.4.302a}
 541 EPISTOLA XXIX.(Pamel., Rigalt., Baluz., XXIX. Paris., XXXIII. Oxon., Lips., XXXV.) AD PRESBYTEROS ET DIACONOS ROMAE CONSIS TENTES
 ARGUMENTUM.-- Clerus Romanus certior redditur de temeritate lapsorum qui pacem deposcebant.
 
 
-[0302B] {#pl.4.0302b}
+[302B] {#pl.4.302b}
 Cyprianus presbyteris et diaconibus Romae consistentibus fratribus salutem. Et dilectio communis et ratio exposcit, fratres charissimi, nihil conscientiae vestrae subtrahere de his quae apud nos geruntur, ut sit nobis circa utilitatem ecclesiasticae administrationis commune consilium. Nam, posteaquam ad vos litteras feci, quas misi per Saturum lectorem et Optatum hypodiaconum, quorumdam lapsorum conspirata temeritas 542 , qui poenitentiam 40 agere et Deo satisfacere detrectant, litteras ad me fecerunt, pacem non dandam sibi postulantes, sed quasi jam datam sibi vindicantes, quod dicant Paulum omnibus pacem dedisse, sicut in litteris eorum, quarum exemplum ad vos transmisi, legetis, simulque quid ego eis breviter interim rescripserim; sed et quales postea ad clerum litteras fecerim ut scire possetis, hujus quoque rei exemplum vobis misi. Quod si ultra temeritas eorum nec meis nec vestris litteris compressa fuerit, nec consiliis salubribus obtemperaverit, agemus ea quae secundum Evangelium Dominus agere praecepit. Opto vos, fratres charissimi, semper bene valere. Valete.
 
 ### EPISTOLA XXX.(Pamel., Rigalt., Baluz., XXX. Paris., XXIX. Oxon., Lips., XXXVI. Novat. opp. ed. Jackson. p. 309.) PRESBYTERI ET DIACONI ROMAE CONSISTENTES AD CYPRIANUM
 
 
-[0303A] {#pl.4.0303a}
+[303A] {#pl.4.303a}
 EPISTOLA XXX.(Pamel., Rigalt., Baluz., XXX. Paris., XXIX. Oxon., Lips., XXXVI. Novat. opp. ed. Jackson. p. 309.) PRESBYTERI ET DIACONI ROMAE CONSISTENTES AD CYPRIANUM
 
 
-[0303B] {#pl.4.0303b}
+[303B] {#pl.4.303b}
 ARGUMENTUM.-- Ecclesia Romana sententiam suam de lapsis cum Carthaginensis decretis consentientem proponit.--Lapsis adhibita indulgentia ad Evangelii normam exigitur.--Pacem confessoribus concessam gratia tantum et favoribus inniti inde constat quod lapsi ad Episcopos remittantur.--Seditiosa pacis postulatio Felicissimi factioni imputanda.
 543 I. Cypriano papae presbyteri et diacones Romae consistentes salutem. Cum perlegissemus, frater charissime, litteras tuas, quas per Fortunatum hypodiaconum miseras, gemino sumus dolore perculsi et duplici moerore confusi, quod neque tibi requies ulla in tantis persecutionis necessitatibus traderetur, et lapsorum fratrum immoderata petulantia usque ad periculosam verborum temeritatem producta denotaretur. Sed, quamquam nos atque animum nostrum ista quae diximus graviter affligerent, tamen moeroris nostri tam gravem sarcinam vigor tuus et secundum evangelicam disciplinam adhibita severitas temperat 544 , dum et quorumdam improbitatem juste coerces, et cohortando 545 ad poenitentiam, viam legitimam salutis ostendis 546 . Quos quidem satis mirati sumus ad hoc usque prosilire voluisse, ut tam urgenter et tam immaturo atque acerbo tempore, in tam ingenti et immenso crimine atque delicto, pacem sibi non tam peterent quam vindicarent, immo jam et in coelis habere se dicerent. Qui si habent, quid petunt quod tenent? Si autem non habere illos probatur hoc ipso quod petunt, cur non judicium eorum sustinent a quibus petendam pacem, quam utique non habent, putaverunt? Quod si aliunde praerogativam communicationis habere se credunt, cum Evangelio illam conferre conentur; ut ita demum firmiter valeat, si ab evangelica lege non dissonat. Caeterum, quo pacto evangelicam poterit praestare communicationem quod contra evangelicam decretum videtur veritatem? nam, cum omnis praerogativa ita demum ad indulgentiae privilegium spectet, si ab eo cui sociari quaerit non discrepet, quia ab eo cui sociari quaerit discrepat, necesse est indulgentiam et privilegium societatis amittat.
 
 
-[0304B] {#pl.4.0304b}
+[304B] {#pl.4.304b}
 547 II. Videant igitur quid in hoc negotio agere conentur 548 . Nam, si aliud quidem Evangelium, aliud autem martyres dicunt posuisse decretum, collidentes contra Evangelium martyres utrobique periclitabuntur. Nam et Evangelii fracta jam et jacens videbitur esse majestas, si potuit alterius decreti novitate superari, et de martyrum capite gloriosa confessionis corona detracta, si non illam de Evangelii conservatione inveniantur consecuti unde martyres fiunt; ut merito nulli magis sit competens nihil contra Evangelium decernere quam qui martyris nomen ex Evangelio laborat 549 accipere. Illud 41 praeterea vellemus addiscere: si martyres non propter aliud martyres fiunt nisi ut non sacrificantes teneant Ecclesiae usque ad effusionem sanguinis sui pacem, ne cruciatus, dolore superati, perdendo pacem, perdant salutem, quo pacto salutem quam, si sacrificassent, se habituros non putaverunt, illis existimant donandam qui sacrificasse dicantur, cum legem hanc debeant in aliis tenere quam ipsi videbantur sibi ante posuisse? In quo negotio hoc ipsum quod pro se ipsis facere putaverunt animadvertimus contra se ipsos protulisse. Nam, si dandam illis pacem martyres putaverunt, cur ipsi non dederunt? cur illos ad episcopum, ut ipsi dicunt, remittendos censuerunt? Is enim qui jubet fieri potest utique facere quod fieri jubet. Sed, ut intelligimus, immo, ut res ipsa loquitur et clamat, sanctissimi martyres utrobique adhibendum putaverunt temperamentum et pudoris et veritatis. Nam, quia a multis urgebantur, dum ad episcopum 550 illos remittunt, verecundiae propriae, ne ulterius inquietarentur, consulendum putaverunt; et dum illis non ipsi communicant, evangelicae legis illibatam sinceritatem custodiendam judicaverunt.
 
 
-[0305B] {#pl.4.0305b}
+[305B] {#pl.4.305b}
 551 III. Tu tamen, frater, numquam pro tua charitate desistas lapsorum animos temperare et errantibus veritatis praestare medicinam, licet animus aegrorum 552 medentium respuere soleat industriam. Recens est lapsorum nuper hoc vulnus et adhuc in tumorem plaga consurgens: et idcirco certi sumus quod, spatio productioris temporis impetu isto consenescente, amabunt hoc ipsum, ad fidelem se dilatos esse medicinam, si tamen desint qui illos arment ad periculum proprium, et, in perversum instruentes, pro salutaribus dilationum 553 remediis exitiosa deposcant illis properatae communicationis venena. Neque enim credimus sine instinctu quorumdam ausuros fuisse omnes tam petulanter sibi pacem vindicare. Novimus Carthaginensis ecclesiae fidem, novimus institutionem, novimus humilitatem: unde etiam mirati sumus quod quaedam in te per epistolam injecta durius notaremus, cum amorem vestrum mutuum et charitatem exemplis multis reciprocae affectionis in vos invicem saepe comperissemus. Tempus est igitur ut agant delicti poenitentiam, ut probent lapsus sui dolorem, ut ostendant verecundiam, ut monstrent humilitatem, ut exhibeant modestiam, ut de submissione provocent in se Dei clementiam, et de honore debito in Dei sacerdotem 554 eliciant in se divinam misericordiam. Quanto meliores ipsorum litterae fuissent si pro ipsis preces stantium humilitate ipsorum adjutae fuissent! quoniam et facilius impetratur quod petitur quando is pro quo petitur condignus est ut quod petitur impetretur.
 
 
-[0306B] {#pl.4.0306b}
+[306B] {#pl.4.306b}
 555 IV. Quod autem pertinet ad Privatum Lambesitanum, pro tuo more fecisti, qui rem nobis tamquam 556 sollicitam nuntiare voluisti; omnes enim nos decet 557 pro corpore totius Ecclesiae, cujus per varias quasque provincias membra digesta sunt, excubare. Sed nos etiam ante litteras tuas fraus callidi hominis latere non potuit: nam, cum antehac quidam ex ipsius nequitiae cohorte venisset vexillarius Privati Futurus, et fraudulenter litteras a nobis elicere curaret, nec quis esset latuit, nec litteras quas volebat accepit. Optamus te in Domino bene valere.
 
 ### 42 EPISTOLA XXXI.(Erasm., II, 7. Pamel., Rigalt., Baluz., XXXI. Paris., XXX, Oxon., Lips., XXX; Novatian. opp. edit. Jackson. p. 277. Galland., Biblioth. Vett. PP. III, p. 291.) CLERI ROMANI AD CYPRIANUM.
 
 
-[0307A] {#pl.4.0307a}
+[307A] {#pl.4.307a}
 558 42 EPISTOLA XXXI.(Erasm., II, 7. Pamel., Rigalt., Baluz., XXXI. Paris., XXX, Oxon., Lips., XXX; Novatian. opp. edit. Jackson. p. 277. Galland., Biblioth. Vett. PP. III, p. 291.) CLERI ROMANI AD CYPRIANUM.
 ARGUMENTUM.-- Quod paucis epistola praecedenti, nunc latius et solide tractat Clerus Romanus, respondens alteri quoque epistolae Cypriani, e qua verba aliquot citat, quae exstare non putatur, obiter etiam gratias agit Cypriano pro missis litteris ad martyres et confessores Romanos. Scripta est autem, uti et praecedentes Cleri Romani, vacante Sede post mortem Fabiani.
 
 
-[0307B] {#pl.4.0307b}
+[307B] {#pl.4.307b}
 559 I. Cypriano papae presbyteri et diaconi Romae consistentes salutem. Quamquam bene sibi conscius animus, et evangelicae disciplinae vigore 560 subnixus, et verus sibi in decretis 561 coelestibus testis effectus, soleat solo Deo judice esse contentus, nec alterius aut laudes petere aut accusationes pertimescere, tamen geminata sunt laude condigni qui, cum conscientiam sciant Deo soli debere se judici, actus tamen suos desiderant etiam ab ipsis suis fratribus comprobari. Quod te, frater Cypriane, facere non mirum est, qui, pro tua verecundia et ingenita 562 industria consiliorum tuorum, nos non tam judices voluisti quam participes inveniri, ut in tuis rebus gestis laudem tecum, dum illas probamus, inveniremus, et tuorum consiliorum bonorum cohaeredes 563 , quia et affirmatores, esse possimus. Idem omnes credimur operati 564 , in quo deprehendimur eadem omnes censurae et disciplinae consensione sociati.
 
 
-[0308A] {#pl.4.0308a}
+[308A] {#pl.4.308a}
 565 II. Quid enim magis aut in pace tam aptum aut in bello persecutionis tam necessarium quam debitam 566 severitatem divini vigoris tenere? quam qui remiserit, instabili rerum cursu erret 567 semper necesse est, et huc atque illuc variis et incertis negotiorum tempestatibus dissipetur, et, quasi extorto de manibus consiliorum gubernaculo, navim ecclesiasticae salutis illidat in scopulos; ut appareat non aliter saluti ecclesiasticae consuli posse nisi si qui et contra ipsam faciunt, quasi quidam adversi fluctus repellantur, et disciplinae ipsius semper custodita ratio quasi salutare aliquod gubernaculum in tempestate servetur. Nec hoc nobis nunc nuper consilium cogitatum est, nec haec apud nos adversus improbos modo supervenerunt repentina subsidia; sed antiqua haec apud nos severitas, antiqua fides, disciplina legitur antiqua: quoniam nec tantas de nobis laudes Apostolus protulisset 568 dicendo, Quia fides vestra praedicatur in toto mundo (Rom. I, 8) , nisi jam exinde vigor iste radices fidei de temporibus illis mutuatus fuisset; quarum laudum et gloriae degenerem 569 fuisse maximum crimen est. Minus est enim dedecoris numquam ad praeconium laudis accessisse, quam de fastigio laudis ruisse: minus 570 est criminis honoratum bono testimonio non fuisse, quam honorem bonorum testimoniorum perdidisse: Minus est sine praedicatione virtutum ignobilem sine laude jacuisse 571 , quam exhaeredem fidei factum laudes proprias perdidisse. Ea enim quae in alicujus gloriam proferuntur, nisi anxio et sollicito labore serventur, in invidiam maximi criminis intumescunt.
 
 
-[0309B] {#pl.4.0309b}
+[309B] {#pl.4.309b}
 572 III. Hoc nos non falso dicere superiores nostrae litterae probaverunt, in quibus vobis sententiam nostram dilucida expositione protulimus et adversus eos qui se ipsos infideles illicita nefariorum libellorum professione prodiderant, quasi evasuri irretientes illos diaboli laqueos viderentur, quo 573 non minus quam, si ad nefarias aras accessissent, hoc ipso quod ipsum contestati fuerant tenerentur, sed etiam adversus illos qui acta 574 fecissent, licet praesentes cum fierent non affuissent, cum praesentiam suam utique ut sic scriberentur mandando fecissent. Non est enim immunis a scelere qui ut fieret imperavit, nec est alienus a crimine 43 cujus consensu, licet non a se admissum crimen, tamen publice legitur; et cum totum fidei sacramentum in confessione Christi nominis intelligatur esse digestum, qui fallaces in excusatione praestigias quaerit negavit, et qui vult videri propositis adversus Evangelium vel edictis vel legibus satisfecisse, hoc ipso jam paruit quod videri paruisse se voluit; necnon etiam contra illos quoque qui illicitis sacrificiis manus suas atque ora polluerant, pollutis ante mentibus propriis, unde etiam sunt ipsae manus atque ora polluta, fidem nostram consensumque monstravimus. Absit enim ab Ecclesia Romana vigorem suum tam profana facilitate dimittere et nervos severitatis eversa fidei majestate dissolvere; ut, cum adhuc non tantum jaceant, sed et cadant eversorum fratrum ruinae, properata nimis remedia communicationem utique non profutura praestentur, et nova per misericordiam falsam vulnera 575 veteribus transgressionis vulneribus imprimantur, ut miseris ad eversionem majorem eripiatur et poenitentia! Ubi enim poterit indulgentiae medicina proficere, si etiam ipse medicus intercepta poenitentia indulget periculis, si tantummodo operit vulnus, nec sinit necessaria temporis remedia obducere cicatricem? Hoc non est curare, sed, si dicere verum volumus, occidere.
 
 
-[0311A] {#pl.4.0311a}
+[311A] {#pl.4.311a}
 576 IV. Quamquam confessorum quoque quos hic adhuc in carcerem dignitas suae confessionis inclusit, et ad certamen evangelicum sua fides in confessione jam gloriosa semel coronavit, litteras habeas conspirantes cum litteris nostris, quibus severitatem evangelicae disciplinae protulerunt et illicitas petitiones ab Ecclesiae pudore revocarunt. Nisi hoc fecissent, disciplinae evangelicae ruinae non facile sarcirentur 577 , praesertim cum nulli magis tam congruens esset tenorem evangelici vigoris illibatum dignitatemque servare 578 , quam qui se excruciandos et excarnificandos pro Evangelio furentibus tradidissent, ne martyrii 579 honorem merito perderent, si in occasione 580 , martyrii praevaricatores Evangelii esse voluissent. Nam qui id quod habet non custodit in eo ex quo illud possidet, dum id ex quo possidet violat, amittit illud 581 quod possidebat.
 
 
-[0311B] {#pl.4.0311b}
+[311B] {#pl.4.311b}
 582 V. In quo loco maximas tibi atque uberes gratias referre debemus et reddimus quod illorum carceris tenebras litteris tuis illuminasti 583 , quod ad illos venisti, quomodo introire potuisti, quod illorum animos sua fide et confessione robustos tuis allocutionibus litterisque recreasti, quod, felicitates eorum condignis laudibus prosecutus 584 , accendisti ad multo ardentiorem coelestis gloriae cupiditatem, quod pronos impulisti, quod, ut credimus et optamus, victores futuros viribus tui sermonis animasti 585 ; ut, quamquam hoc totum de fide confitentium 586 et de divina indulgentia venire videatur, tamen in martyrio suo tibi ex aliquo debitores facti esse videantur. Sed, ut ad id unde digressus sermo videbatur esse rursus revertatur, quales litteras in Siciliam quoque miserimus subjectas habebis: quamquam nobis differendae hujus rei necessitas major incumbat, quibus, post excessum nobilissimae memoriae viri Fabiani, nondum est episcopus propter rerum et temporum difficultates constitutus, qui omnia ista moderetur 587 et eorum qui lapsi sunt possit cum auctoritate et consilio habere rationem: quamquam nobis in tam ingenti negotio placeat quod et tu ipse tractasti, prius Ecclesiae pacem 588 sustinendam, deinde, sic collatione consiliorum cum episcopis, presbyteris, diaconis, confessoribus pariter ac stantibus laicis facta, lapsorum tractare rationem. Perquam enim nobis et 44 invidiosum et onerosum videtur non per multos examinare quod per multos commissum videatur fuisse, et unum sententiam dicere, cum tam grande crimen per multos diffusum notetur exisse; quoniam nec firmum decretum potest esse quod non plurimorum videbitur habuisse consensum. Aspice totum orbem pene vestatum et ubique jacere dejectorum reliquias et ruinas, et idcirco tam grande expeti consilium quam late propagatum videtur esse delictum. Non sit minor medicina quam vulnus, non sint minora remedia quam funera, ut, quomodo qui ruerunt ob hoc ruerunt quod caeca temeritate nimis incauti fuerunt, ita qui hoc disponere nituntur, omni consiliorum moderamine utantur ne quid non ut oportet factum tamquam irritum ab omnibus judicetur.
 
 
-[0313A] {#pl.4.0313a}
+[313A] {#pl.4.313a}
 589 VI. Uno igitur eodemque consilio, iisdem precibus et fletibus tam nos, qui usque adhuc videmur temporis istius ruinas subterfugisse, quam illi qui in has temporis videntur clades incidisse, divinam majestatem deprecantes pacem ecclesiastico nomini postulemus. Mutuis votis nos invicem foveamus, custodiamus, armemus. Oremus pro lapsis ut erigantur, oremus pro stantibus ut non ad ruinas usque tententur, oremus ut qui cecidisse referuntur, delicti sui magnitudinem agnoscentes, intelligant non momentaneam neque praeproperam desiderare medicinam. Oremus ut effectus indulgentiae lapsorum subsequatur et poenitentia, ut, intellecto suo crimine, velint nobis interim praestare patientiam, nec adhuc fluctuantem turbent Ecclesiae statum, ne interiorem nobis persecutionem ipsi incendisse videantur, et accedat ad criminum cumulum quod etiam inquieti fuerunt. Maxime enim illis congruit verecundia quorum in delictis damnatur mens in verecunda. Pulsent sane fores, sed non utique confringant; adeant ad limen Ecclesiae, sed non utique transiliant 590 : castrorum coelestium excubent portis, sed armati modestia, qua intelligant se desertores fuisse. Resumant precum suarum tubam, sed qua non bellicum clangant: arment se quidem modestiae telis, et quem negando mortis metu fidei dimiserant clypeum resumant, sed ut contra hostem diabolum vel nunc armati, non contra Ecclesiam, quae illorum dolet casus, armatos esse se credant. Multum illis proficiet petitio modesta, postulatio verecunda, humilitas necessaria, patientia non otiosa. Mittant legatos pro suis doloribus lacrymas, advocatione fungantur ex intimo pectore prolati gemitus, dolorem probantes commissi criminis et pudorem.
 
 
-[0314A] {#pl.4.0314a}
+[314A] {#pl.4.314a}
 591 VII. Immo, si dedecoris admissi magnitudinem perhorrescunt, si pectoris et conscientiae suae lethalem plagam et sinuosi vulneris altos recessus vere medica manu tractant, erubescant et petere; nisi quia majoris est rursum et periculi et pudoris auxilium pacis non petisse: sed hoc totum in sacramento, sed in ipsius postulationis lege, temporis facto temperamento, sed postulatione demissa, sed prece subdita, quoniam et qui petitur flecti debet, non incitari 592 ; et sicut respici debet divina clementia, sic respici debet et divina censura; et sicut scriptum est, Donavi tibi omne debitum, quia me rogasti (Matth. XVIII, 32) , sic scriptum est: Qui me negaverit coram hominibus, negabo et ego eum coram patre meo et coram angelis ejus (Matth. X, 33) . Deus enim ut est indulgens, ita est praeceptorum suorum exactor, et quidem diligens; et sicut ad convivium vocat, sic habitum nuptiarum non habentem 593 ligatis manibus et pedibus extra sanctorum coetum foras jactat. Paravit coelum, sed paravit et tartarum: paravit refrigeria, sed paravit etiam aeterna supplicia: 45 paraviti naccessibilem lucem, sed paravit etiam perpetuae noctis vastam aeternamque 594 caliginem.
 
 
-[0314B] {#pl.4.0314b}
+[314B] {#pl.4.314b}
 595 VIII. Cujus temperamenti moderamen nos hic tenere quaerentes diu, et quidem multi, et quidem cum quibusdam episcopis vicinis nobis et appropinquantibus, et quos ex aliis provinciis longe positis persecutionis istius ardor ejecerat, ante constitutionem episcopi nihil innovandum putavimus, sed lapsorum curam mediocriter temperandam esse credimus; ut interim, dum episcopus dari a Deo nobis sustinetur, in suspenso eorum qui moras possunt dilationis sustinere causa teneatur, eorum autem quorum vitae suae finem urgens exitus dilationem non potest ferre, acta poenitentia et professa frequenter suorum detestatione factorum, si lacrymis, si gemitibus, si fletibus dolentis ac vere poenitentis animi signa prodiderint, cum spes vivendi secundum hominem nulla substiterit, ita demum caute et sollicite subveniri, Deo ipso sciente quid de talibus faciat et qualiter judicii sui examinet pondera, nobis tamen anxie curantibus ut nec 596 pronam nostram improbi homines laudent facilitatem, nec vere poenitentes accusent nostram quasi duram crudelitatem. Optamus te, beatissime ac gloriosissime papa, in Domino semper bene valere et nostri meminisse.
 
 ### EPISTOLA XXXII.(Erasm., III, 4. Pamel., Rigalt., Baluz., Oxon., Lips., XXXII.) AD CLERUM CARTHAGINENSEM, DE MISSIS ROMAM ET ACCEPTIS INDE LITTERIS.
 
 
-[0315B] {#pl.4.0315b}
+[315B] {#pl.4.315b}
 597 EPISTOLA XXXII.(Erasm., III, 4. Pamel., Rigalt., Baluz., Oxon., Lips., XXXII.) AD CLERUM CARTHAGINENSEM, DE MISSIS ROMAM ET ACCEPTIS INDE LITTERIS.
 ARGUMENTUM.-- Monetur clerus Carthaginensis ut litteras Cleri Romani et Cypriani responsa communicanda curet.
 
 
-[0316A] {#pl.4.0316a}
+[316A] {#pl.4.316a}
 Cyprianus presbyteris et diaconibus fratribus salutem. Quales litteras ad Clerum Romae agentem fecerim, quidque illi mihi rescripserint, quid etiam Moyses et Maximus presbyteri et Nicostratus et Rufinus 598 diaconi et caeteri cum eis confessores in custodia constituti, aeque ad litteras meas rescripserint, ut scire possetis, fratres charissimi, exempla vobis legenda transmisi. Vos curate quantum potestis pro diligentia vestra ut scripta nostra et illorum rescripta fratribus nostris innotescant. Sed et si qui de peregrinis episcopi 599 collegae mei, vel presbyteri, vel diacones 600 praesentes fuerint vel supervenerint, haec omnia de vobis audiant; et si exempla epistolarum transcribere 601 et ad suos perferre voluerint, facultatem transcriptionis accipiant: quamvis et Saturo lectori fratri nostro 602 mandaverim ut singulis desiderantibus describendi faciat potestatem, ut in ecclesiarum statu quoquo modo interim componendo servetur ab omnibus una et fida 603 consensio. De caeteris vero quae agenda erunt, sicut et collegis meis plurimis scripsi, plenius consilio communi tractabimus quando convenire in unum, permittente Domino, coeperimus. Opto vos, fratres charissimi ac desiderantissimi, semper bene valere. Fraternitatem salutate. Valete.
 
 ### 46 EPISTOLA XXXIII.(Erasm., II, 51. Pamel., Rigalt., Baluz., XXXIII. Paris., XXXII. Oxon., Lips., XXXVIII.) AD CLERUM ET PLEBEM, DE AURELIO LECTORE ORDINATO.
 
 
-[0317A] {#pl.4.0317a}
+[317A] {#pl.4.317a}
 46 EPISTOLA XXXIII.(Erasm., II, 51. Pamel., Rigalt., Baluz., XXXIII. Paris., XXXII. Oxon., Lips., XXXVIII.) AD CLERUM ET PLEBEM, DE AURELIO LECTORE ORDINATO.
 ARGUMENTUM.-- Clero et plebi renuntiat Cyprianus Aurelium confessorem a se lectorem ordinatum, obiter virtutis illius et animi constantiam commendans, quibus etiam ulteriorem gradum in ecclesia merebatur.
 604 I. Cyprianus presbyteris et diaconibus et plebi universae salutem. In ordinationibus clericis 605 , fratres charissimi, solemus vos ante consulere, et mores ac merita singulorum communi consilio ponderare. Sed expectanda non sunt testimonia humana cum praecedunt divina suffragia. Aurelius frater noster, illustris adolescens, a Domino jam probatus et Deo 606 charus, in annis adhuc novellus, sed in virtutis 607 ac fidei laude provectus, minor in aetatis suae indole, sed major in honore, gemino hic agone certavit; bis confessus, et bis confessionis suae victoria gloriosus, et quando vicit in cursu 608 factus extorris, et cum denuo certamine fortiore pugnavit 609 , triumphator et victor in praelio passionis. Quoties adversarius provocare servos Dei voluit, toties promptissimus ac fortissimus miles et pugnavit et vicit. Parum fuerat sub oculis ante paucorum, quando extorris fiebat, congressum fuisse, meruit et in foro congredi clariore virtute, ut post magistratus etiam proconsulem vinceret, et post exilium tormenta superaret. Nec invenio quid in eo praedicare plus debeam, gloriam vulnerum, an verecundiam morum, quod honore virtutis insignis est, an quod pudoris admiratione laudabilis. Ita et dignitate excelsus est et humilitate submissus, ut appareat illum divinitus reservatum qui ad ecclesiasticam disciplinam caeteris esset exemplo, quomodo servi Dei in confessione virtutibus vincerent, post confessionem moribus eminerent.
 
 
-[0319A] {#pl.4.0319a}
+[319A] {#pl.4.319a}
 610 II. Merebatur talis clericae ordinationis ulteriores gradus et incrementa majora, non de annis suis sed de meritis aestimandus. Sed interim placuit ut ab officio lectionis incipiat, quia et nihil magis congruit voci quae Dominum gloriosa praedicatione confessa est, quam celebrandis 611 divinis lectionibus personare; post verba sublimia quae Christi martyrium prolocuta sunt, Evangelium Christi legere, unde martyres fiunt; ad pulpitum post catastam venire, illic fuisse conspicuum gentilium multitudini, hic a fratribus conspici, illic auditum esse cum miraculo circumstantis populi, hic cum gaudio fraternitatis audiri. Hunc igitur, fratres dilectissimi, a me et a collegis qui praesentes aderant ordinatum sciatis. Quod vos scio et libenter amplecti et optare tales in ecclesia nostra quamplurimos ordinari. Et quoniam semper gaudium properat, nec potest moras ferre laetitia, dominico legit interim nobis, id est 612 , auspicatus est pacem dum 613 dedicat lectionem. Vos orationibus frequenter insistite, et preces nostras vestris precibus adjuvate, ut Domini misericordia favens nobis, cito plebi suae et sacerdotem reddat incolumem et martyrem cum sacerdote lectorem. Opto vos, fratres charissimi 614 , in Deo Patre et Christo Jesu semper bene valere.
 
 ### 47 EPISTOLA XXXIV.(Erasm., IV, 5. Pamel., Rigalt., Baluz., XXXIV. Paris., XXXIII. Oxon., Lips., XXXIX.) AD CLERUM ET PLEBEM, DE CELERINO LECTORE ORDINATO.
 
 
-[0320A] {#pl.4.0320a}
+[320A] {#pl.4.320a}
 615 47 EPISTOLA XXXIV.(Erasm., IV, 5. Pamel., Rigalt., Baluz., XXXIV. Paris., XXXIII. Oxon., Lips., XXXIX.) AD CLERUM ET PLEBEM, DE CELERINO LECTORE ORDINATO.
 
 
-[0320B] {#pl.4.0320b}
+[320B] {#pl.4.320b}
 ARGUMENTI pene ejusdem est cum praecedenti, praeterquam quod multis commendet Celerini in confessione fidei constantiam. Utramque autem in secessu scriptam, ipsae contextus circumstantiae satis indicant.
 616 I. Cyprianus presbyteris et diaconibus et plebi universae, fratribus in Domino, salutem. Agnoscenda et amplectenda sunt, fratres dilectissimi, beneficia divina, quibus Ecclesiam suam Dominus illustrare temporibus nostris et honestare dignatus est, commeatum dando bonis confessoribus suis et martyribus gloriosis, ut, qui sublimiter Christum confessi essent, clerum postmodum Christi ministeriis ecclesiasticis adornarent. Exultate itaque et gaudete nobiscum litteris 617 nostris, quibus ego et collegae mei qui praesentes aderant, referimus ad vos Celerinum fratrem nostrum, virtutibus pariter et moribus gloriosum, clero nostro, non humana suffragatione sed divina dignatione conjunctum. Qui cum consentire dubitaret ecclesiae, ipsius admonitu et hortatu in visione per noctem compulsus est ne negaret 618 nobis suadentibus. Cui plus licuit et coegit quia nec fas fuerat nec decebat sine honore ecclesiastico esse quem sic Dominus honoravit coelestis gloriae dignitate.
 
 
-[0321B] {#pl.4.0321b}
+[321B] {#pl.4.321b}
 619 II. Hic ad temporis nostri praelium primus 620 , hic inter Christi milites antesignanus, hic inter persecutionis initia ferventia cum ipso infestationis principe et auctore congressus, dum inexpugnabili firmitate certaminis sui adversarium vincit, vincendi caeteris viam fecit, non brevi compendio vulnerum victor, sed adhaerentibus diu et permanentibus 621 poenis longae colluctationis miraculo triumphator. Per decem et novem dies custodia carceris septus in nervo ac ferro fuit; sed, posito in vinculis corpore, solutus ac liber spiritus mansit. Caro famis ac sitis diuturnitate contabuit, sed animam fide et virtute viventem nutrimentis spiritalibus Deus pavit. Jacuit inter poenas poenis suis fortior, inclusus includentibus major, jacens stantibus celsior, vincientibus firmior vinctus 622 , sublimior judicantibus judicatus; et quamvis ligati nervo pedes essent, calcatus serpens et obtritus et victus est. Lucent in corpore glorioso clara vulnerum signa, eminent et apparent 623 in nervis hominis ac membris longa tabe consumptis expressa vestigia. Sunt magna, sunt mira quae de virtutibus ejus ac laudibus fraternitas audiat. Et si aliquis Thomae similis exstiterit qui minus auribus credat, nec oculorum fides deest ut quis quod audit et videat. In servo Dei victoriam gloria vulnerum fecit, gloriam cicatricum memoria 624 custodit.
 
 
-[0322B] {#pl.4.0322b}
+[322B] {#pl.4.322b}
 625 III. Nec rudis iste aut novus est in Celerino charissimo nostro titulus gloriarum; per vestigia cognationis suae graditur, parentibus ac propinquis suis honore consimili divinae dignationis aequatur. Avia ejus Celerina jam pridem martyrio coronata est. Item patruus ejus et avunculus Laurentius 626 et Egnatius, in castris et ipsi quondam saecularibus militantes, sed veri et spiritales Dei milites, dum diabolum Christi confessione 627 prosternunt, palmas a Domino 628 et coronas illustri passione meruerunt. Sacrificia pro eis semper, ut meministis, offerimus quoties martyrum passiones et dies anniversaria 629 commemoratione celebramus. Nec degener ergo esse nec minor poterat quem sic domesticis exemplis virtutis ac fidei provocabat familiae dignitas et generosa 48 nobilitas. Quod si in familia saeculari praedicationis 630 et laudis est esse patricium, quanto majoris laudis et honoris est fieri in coelesti praedicatione generosum! Non invenio quem beatiorem magis dicam, utrumne illos de posteritate tam clara, an hunc de origine gloriosa. Ita aequaliter apud eos recurrit et commeat divina dignatio, ut et illorum coronam dignitas sobolis 631 illustret, et hujus gloriam sublimitas generis illuminet.
 
 
-[0323B] {#pl.4.0323b}
+[323B] {#pl.4.323b}
 632 IV. Hunc ad nos, fratres dilectissimi, cum tanta Domini dignatione venientem, testimonio et miraculo ejus ipsius qui se persecutus fuerat illustrem, quid aliud quam super pulpitum, id est super tribunal ecclesiae, oportebat imponi, ut, loci altioris celsitate 633 subnixus, et plebi universae pro honoris sui claritate conspicuus, legat praecepta et Evangelium Domini, quae fortiter ac fideliter sequitur? Vox Dominum confessa in his quotidie quae Dominus locutus est audiatur. Viderit an sit ulterior gradus ad quem profici 634 in ecclesia possit. Nihil est in quo magis confessor fratribus prosit 635 quam ut, dum evangelica lectio de ore ejus auditur, lectoris fidem quisquis audierit imitetur. Jungendus in lectione Aurelio fuerat, cum quo et divini honoris societate conjunctus est, cum quo omnibus virtutis et laudis 636 insignibus copulatus est. Pares ambo, et uterque consimiles, in quantum gloria sublimes; in tantum verecundia humiles, quantum divina dignatione promoti, tantum sua quiete et tranquillitate summissi, et virtutum pariter et morum singulis exempla praebentes, et congressioni et paci congruentes, illic robore, hic pudore laudabiles.
 
 
-[0324A] {#pl.4.0324a}
+[324A] {#pl.4.324a}
 637 V. In talibus servis laetatur Dominus; in ejusmodi confessoribus gloriatur, quorum secta et conversatio sic proficit ad praeconium gloriae, ut magisterium caeteris praebeat disciplinae. Ad hoc eos Christus esse hic in Ecclesia diu voluit, ad hoc de media morte subtractos, quadam, ut ita dixerim, resurrectione circa eos facta, incolumes reservavit, ut, dum nihil in honore 638 sublimius, nihil in humilitate summissius a fratribus cernitur, hos eosdem fraternitatis secta 639 comitetur. Hos tamen lectores interim constitutos sciatis, quia oportebat lucernam super candelabrum poni, unde omnibus luceat, et gloriosos vultus in loco altiore constitui, ubi, ab omni fraternitate circumstante conspecti, incitamentum gloriae videntibus praebeant. Caeterum presbyterii honorem designasse nos illis jam sciatis, ut et sportulis iisdem cum presbyteris honorentur, et divisiones mensurnas 640 aequatis 641 quantitatibus partiantur, sessuri nobiscum provectis et corroboratis annis suis; quamvis in nullo minor possit videri aetatis indole qui consummavit aetatem gloriae dignitate. Opto vos, fratres charissimi et desiderantissimi, semper bene valere.
 
 ### EPISTOLA XXXV.(Erasm., IX, 10. Pamel., Rigalt., Baluz., XXXV. Paris., XXXIV. Oxon., Lips., XL.) AD EOSDEM, DE NUMIDICO ORDINATO PRESBYTERO.
 
 
-[0324B] {#pl.4.0324b}
+[324B] {#pl.4.324b}
 642 EPISTOLA XXXV.(Erasm., IX, 10. Pamel., Rigalt., Baluz., XXXV. Paris., XXXIV. Oxon., Lips., XL.) AD EOSDEM, DE NUMIDICO ORDINATO PRESBYTERO.
 
 
-[0324C] {#pl.4.0324c}
+[324C] {#pl.4.324c}
 ARGUMENTUM.-- Nuntiat clero et plebi Numidicum a se ordinatum presbyterum, paucis dignitatem illius commendans.
 Cyprianus presbyteris et diaconibus et plebi universae, charissimis ac desiderantissimis fratribus, salutem. Nuntiandum 643 vobis fuit, fratres charissimi, quod pertineat et ad communem laetitiam et ad ecclesiae nostrae maximam gloriam. Nam admonitos nos et instructos sciatis dignatione divina 49 ut Numidicus presbyter adscribatur presbyterorum Carthaginensium numero et nobiscum sedeat in clero, luce clarissima confessionis illustris 644 , et virtutis ac fidei honore sublimis; qui hortatu suo copiosum martyrum 645 numerum, lapidibus et flammis necatum, ante se misit 646 ; quique uxorem adhaerentem lateri suo concrematam 647 simul cum caeteris, conservatam magis dixerim, laetus aspexit. Ipse semiustulatus et lapidibus obrutus et pro mortuo derelictus, dum 648 postmodum filia sollicito pietatis obsequio cadaver patris inquirit, semianimis inventus et extractus et 649 refocillatus, a comitibus quos ipse praemiserat remansit invictus 650 . Sed remanendi, ut videmus, haec fuit causa ut eum clero nostro Dominus adjungeret et desolatam per lapsum quorumdam presbyterorum nostrorum copiam 651 gloriosis sacerdotibus adornaret. Et promovebitur quidem, cum Deus permiserit, ad ampliorem locum regionis suae, quando in praesentiam protegente Domino venerimus. Interim quod ostenditur fiat, ut cum gratiarum actione suscipiamus hoc Dei munus, sperantes de misericordia Domini ejusmodi ornamenta complura, ut, redintegrato Ecclesiae suae robore, tam mites et humiles faciat in consessus nostri honore florere. Opto vos, fratres charissimi ac desiderantissimi, semper bene valere.
 
 ### EPISTOLA XXXVI.(Erasm., III, 24. Pamel., Rig., Baluz., XXXVI. Paris. XXXV. Oxon., Lips., VII.) AD CLERUM, DE CURA PAUPERUM ET PEREGRINORUM.
 
 
-[0326A] {#pl.4.0326a}
+[326A] {#pl.4.326a}
 652 EPISTOLA XXXVI.(Erasm., III, 24. Pamel., Rig., Baluz., XXXVI. Paris. XXXV. Oxon., Lips., VII.) AD CLERUM, DE CURA PAUPERUM ET PEREGRINORUM.
 ARGUMENTUM.-- Monet ne glomeratim martyres visitent, ne viduas, infirmos, pauperesve aut peregrinos negligant.
 Cyprianus presbyteris et diaconibus, fratribus charissimis, salutem. Saluto vos, fratres charissimi, per Dei gratiam incolumis, optans cito ad vos venire, ut desiderio tam meo quam vestro et omnium fratrum satisfiat 653 . Oportet nos tamen paci communi consulere et interdum, quamvis cum taedio animi nostri, deesse vobis, ne praesentia nostra invidiam et violentiam gentilium provocet, et simus auctores rumpendae pacis, qui magis quieti omnium consulere debemus. Quando ergo vos scripseritis, rebus compositis, me venire debere, aut si ante dignatus fuerit Dominus ostendere, tunc ad vos veniam. Ubi enim mihi aut melius possit esse aut laetius quam illic ubi me Deus et credere voluit et crescere? Viduarum et infirmorum et omnium pauperum curam peto diligenter habeatis. Sed et peregrinis, si qui indigentes fuerint, sumptus suggeratis de quantitate mea propria quam apud Rogatianum compresbyterum nostrum dimisi. Quae quantitas ne forte jam universa erogata sit, misi eidem per Naricum acolythum aliam portionem, ut largius et promptius circa laborantes fiat operatio. Opto vos, fratres charissimi, semper bene valere et nostri meminisse. Fraternitatem vestram meo nomine salutate, et ut nostri memores sint admonete.
@@ -722,80 +721,80 @@ Cyprianus presbyteris et diaconibus, fratribus charissimis, salutem. Saluto vos,
 ### 50 EPISTOLA XXXVII.(Erasm., III, 6. Pamel., Rigalt., Baluz., XXXVII. Paris., XXXVI, Oxon., Lips., XII.) AD CLERUM, UT CONFESSORIBUS IN CARCERE CONSTITUTIS OMNIS HUMANITAS PRAEBEATUR.
 
 
-[0327A] {#pl.4.0327a}
+[327A] {#pl.4.327a}
 654 50 EPISTOLA XXXVII.(Erasm., III, 6. Pamel., Rigalt., Baluz., XXXVII. Paris., XXXVI, Oxon., Lips., XII.) AD CLERUM, UT CONFESSORIBUS IN CARCERE CONSTITUTIS OMNIS HUMANITAS PRAEBEATUR.
 
 
-[0327B] {#pl.4.0327b}
+[327B] {#pl.4.327b}
 ARGUMENTUM.-- Hortatur clerum suum ut omnis humanitas et cura adhibeatur circa confessores, tum vivos, tum in carcere defunctos; ut dies mortis eorum diligenter adnotentur, ad celebrandam quotannis eorum memoriam; denique ut pauperum etiam non obliviscantur.
 655 I. Cyprianus presbyteris et diaconibus fratribus salutem. Quamquam sciam vos, fratres charissimi, litteris meis frequenter admonitos esse ut gloriosa voce Dominum confessis et in carcere constitutis omnis diligentia praebeatur, tamen identidem vobis incumbo, ne quid ad curam desit iis quibus ad gloriam nihil deest. Atque utinam loci et gradus mei conditio permitteret ut ipse nunc praesens esse possem! promptus et libens solemni ministerio cuncta circa fortissimos fratres nostros dilectionis obsequia complerem. Sed officium meum vestra, quaeso, diligentia representet, et faciat omnia quae fieri oportet circa eos quos in talibus meritis fidei ac virtutis suae 656 illustravit divina dignatio. Corporibus etiam omnium qui, etsi torti non sunt in carcere, tamen glorioso exitu mortis excedunt, impertiatur et vigilantia et cura propensior. Neque enim virtus eorum aut honor minor est quo minus ipsi quoque inter beatos martyres aggregentur: quod in illis est, toleraverunt quicquid tolerare parati et prompti fuerunt. Qui se tormentis et morti sub oculis Dei obtulit, passus est quicquid pati voluit 657 ; non enim ipse tormentis, sed tormenta ipsi defuerunt 658 . Qui in me confessus fuerit coram hominibus, et ego in illo confitebor coram Patre meo qui in coelis est (Matth. X, 32) , dicit Dominus 659 . Confessi sunt Qui toleraverit usque ad finem hic salvus erit 660 (Ibid., 22) , dicit Dominus. Toleraverunt, et ad finem usque incorrupta et immaculata virtutum suarum merita pertulerunt. Et iterum scriptum est: Esto fidelis usque ad mortem, et dabo tibi coronam vitae (Apoc. II, 10) . Usque ad mortem fideles et stabiles et inexpugnabiles perseveraverunt. Cum voluntati et confessioni nominis in carcere et in vinculis accedit 661 et moriendi terminus, consummata martyris gloria est.
 
 
-[0328B] {#pl.4.0328b}
+[328B] {#pl.4.328b}
 662 II. Denique et dies eorum quibus excedunt annotate, ut commemorationes eorum inter memorias martyrum celebrare possimus: quamquam Tertullus, fidelissimus et devotissimus frater noster, pro caetera sollicitudine 663 et cura sua quam fratribus in omni obsequio operationis impertit, qui nec illic circa curam corporum deest, scripserit et scribat ac significet mihi dies quibus in carcere beati fratres nostri ad immortalitatem gloriosae mortis exitu transeunt, et celebrentur hic a nobis oblationes et sacrificia ob commemorationes eorum, quae cito vobiscum, Domino protegente, celebrabimus. Pauperibus quoque, ut saepe jam scripsi, cura ac diligentia vestra non desit, iis tamen qui, in fide stantes et nobiscum fortiter militantes, Christi castra non reliquerunt; quibus quidem nunc major a nobis et dilectio et cura praestanda est quod nec paupertate adacti, nec persecutionis tempestate prostrati, cum Domino fideliter serviunt, caeteris quoque pauperibus exemplum fidei praebuerunt. Opto vos, fratres charissimi ac desiderantissimi, semper bene valere et nostri meminisse. Fraternitatem meo nomine salutate. Valete.
 
 ### 51 EPISTOLA XXXVIII.(Pamel., Rigalt., Baluz., XXXVIII. Paris., XXXVIII. Oxon., Lips., XLI.) AD CALDONIUM, HERCULANUM ET CAETEROS, DE ABSTINENDO FELICISSIMO.
 
 
-[0329B] {#pl.4.0329b}
+[329B] {#pl.4.329b}
 664 51 EPISTOLA XXXVIII.(Pamel., Rigalt., Baluz., XXXVIII. Paris., XXXVIII. Oxon., Lips., XLI.) AD CALDONIUM, HERCULANUM ET CAETEROS, DE ABSTINENDO FELICISSIMO.
 ARGUMENTUM.-- Felicissimus, una cum seditionis suae sociis, a communione omnium arcendus.
 665 I. Cyprianus Caldonio et Herculano collegis, item Rogatiano et Numidico compresbyteris salutem. Vehementer contristatus sum, fratres charissimi, acceptis litteris vestris, ut, cum mihi propositum semper et votum sit universam fraternitatem nostram incolumem continere, et illibatum gregem, secundum quod charitas exigit, reservare, nunc nuntietis Felicissimum multa improbe et insidiose esse molitum; ut praeter fraudes veteres 666 et rapinas, de quibus jampridem multa cognoveram, nunc quoque cum episcopo portionem plebis dividere, id est, a pastore oves et filios a parente separare 667 , et Christi membra dissipare tentaverit. Cumque ego vos pro me vicarios miserim, ut expungeretis necessitates fratrum nostrorum sumptibus, si qui etiam vellent suas artes exercere, additamento quantum satis esset desideria eorum juvaretis, simul etiam et aetates eorum et conditiones et merita discerneretis, ut etiam nunc ego, cui cura incumbit omnes optime nosse, et dignos quosque et humiles et mites ad ecclesiasticae administrationis officia promoverem, ille 668 intercesserit ne quis posset expungi, neve ea quae desideraveram possent diligenti 669 examinatione discerni, comminatus sit etiam fratribus nostris qui primi expungi accesserant potentatu improbo et terrore violento quod secum in morte 670 non communicarent qui nobis obtemperare voluissent.
 
 
-[0330B] {#pl.4.0330b}
+[330B] {#pl.4.330b}
 671 II. Cumque post haec omnia, nec loci mei honore motus, nec vestra auctoritate et praesentia fractus, instinctu suo quietem fratrum turbans proripuerit se cum plurimis, ducem se factionis et seditionis principem temerario furore contestans; in quo quidem gratulor plurimos fratres ab hac audacia recessisse et vobis acquiescere maluisse, ut cum Ecclesia matre remanerent et stipendia ejus episcopo dispensante perciperent; quod quidem et caeteros pro certo scio cum pace facturos et cito ab errore temerario recessuros. Interim, cum Felicissimus comminatus sit non communicaturos in morte secum qui nobis obtemperassent, id est qui nobis communicarent, accipiat sententiam quam prior dixit, ut abstentum se a nobis sciat, quando ad fraudes ejus et rapinas, quas dilucida veritate cognovimus, adulterii etiam crimen accedit, quod fratres nostri graves viri deprehendisse se nuntiaverunt, et probaturos se asseverarunt. Quae omnia tunc cognoscemus quando in unum cum collegis pluribus permittente Domino convenerimus. Sed et Augendus, qui, nec Episcopum nec Ecclesiam cogitans, pariter se cum illo conspiratione et factione sociavit, si ultra cum eo perseveraverit, sententiam ferat quam ille in se factiosus et temerarius provocavit. Sed et quisquis se conspirationi et factioni ejus adjunxerit, sciat se in ecclesia nobiscum non esse communicaturum, qui sponte maluit ab ecclesia separari. Hac litteras meas fratribus nostris legite, et Carthaginem ad clerum quoque transmittite, additis nominibus eorum qui cum Felicissimo se junxerunt. Opto vos, fratres charissimi, semper bene valere et nostri meminisse. Valete.
 
 ### 52 EPISTOLA XXXIX.(Pamel., Rigalt., Baluz., XXXIX. Paris. XXXVIII. Oxon., Lips., XLII.) CALDONII, HERCULANI ET CAETERORUM EPISTOLA AD CYPRIANUM, DE ABSTENTO FELICISSIMO CUM SUIS.
 
 
-[0331A] {#pl.4.0331a}
+[331A] {#pl.4.331a}
 672 52 EPISTOLA XXXIX.(Pamel., Rigalt., Baluz., XXXIX. Paris. XXXVIII. Oxon., Lips., XLII.) CALDONII, HERCULANI ET CAETERORUM EPISTOLA AD CYPRIANUM, DE ABSTENTO FELICISSIMO CUM SUIS.
 
 
-[0331B] {#pl.4.0331b}
+[331B] {#pl.4.331b}
 ARGUMENTUM.-- Quod jusserat illis epistola praecedens, perficiunt Caldonius, Herculanus ac caeteri.
 Caldonius cum Herculano et Victore collegis, item Rogatiano cum Numidico presbyteris. Abstinuimus a communicatione Felicissimum et Augendum, item Repostum de extorribus, et Irenem Rutilorum, et Paulam sarcinatricem; quod ex annotatione mea scire debuisti. Item abstinuimus Sophronium, et ipsum de extorribus, Soliassum budinarium.
 
 ### EPISTOLA XL.(Erasm., I, 8. Pamel., Rigalt., Baluz., XL. Paris., XXXIX. Oxon., Lips., XLIII.) AD PLEBEM, DE QUINQUE PRESBYTERIS SCHISMATICIS FACTIONIS FELICISSIMI.
 
 
-[0332A] {#pl.4.0332a}
+[332A] {#pl.4.332a}
 EPISTOLA XL.(Erasm., I, 8. Pamel., Rigalt., Baluz., XL. Paris., XXXIX. Oxon., Lips., XLIII.) AD PLEBEM, DE QUINQUE PRESBYTERIS SCHISMATICIS FACTIONIS FELICISSIMI.
 ARGUMENTUM.-- Quemadmodum epistola ante hanc secunda clero, sic nunc plebi nuntiat Cyprianus vitandum Felicissimum, cum suae factionis quinque presbyteris, qui tum lapsis sine discrimine pacem dabant, tum seditionem et schisma adversum se concitarent.
 
 
-[0332B] {#pl.4.0332b}
+[332B] {#pl.4.332b}
 673 I. Cyprianus plebi universae salutem. Quamquam, fratres charissimi, Virtius 674 , fidelissimus atque integerrimus presbyter, item Rogatianus et Numidicus, presbyteri confessores et gloria divinae dignationis illustres, sed et diaconi, boni viri et ecclesiasticae administrationi per omnia obsequia devoti, cum caeteris ministris 675 plenam vobis praesentiae suae diligentiam praebeant, et exhortationibus assiduis singulos corroborare, sed et lapsorum mentes consiliis salubribus regere et reformare non desinant, tamen ego quantum possum admoneo et quomodo possum visito vos litteris meis. Litteris, inquam, fratres charissimi: hoc enim quorumdam presbyterorum malignitas et perfidia perfecit 676 , ne ad vos ante diem Paschae venire licuisset, dum, conjurationis suae memores, et antiqua illa contra episcopatum meum, immo contra suffragium vestrum et Dei judicium, venena retinentes, instaurant veterem contra nos impugnationem suam, et sacrilegas machinationes insidiis solitis denuo renovant. Et quidem de Dei providentia, nobis hoc nec volentibus nec optantibus, immo et ignoscentibus et tacentibus, poenas quas meruerant pependerunt, ut a nobis non ejecti ultro se ejicerent, ipsi in se pro conscientia sua sententiam darent, secundum vestra et divina suffragia conjurati et scelerati de Ecclesia sponte se pellerent.
 
 
-[0333B] {#pl.4.0333b}
+[333B] {#pl.4.333b}
 677 II. Nunc apparuit 678 Felicissimi factio 679 unde venisset, quibus radicibus et quibus viribus staret. Hi fomenta olim quibusdam confessoribus et hortamenta tribuebant ne concordarent cum episcopo suo, ne ecclesiasticam disciplinam cum fide, et quiete juxta praecepta Dominica, continerent, ne confessionis suae gloriam incorrupta et immaculata conversatione servarent. Ac, ne parum fuisset corrupisse quorumdam confessorum mentes et contra sacerdotium Dei portionem ruptae fraternitatis armare voluisse, nunc se ad lapsorum perniciem venenata sua deceptione verterunt, ut aegros, et saucios et ad capienda fortiora consilia per calamitatem ruinae suae minus idoneos et minus solidos, a medela vulneris sui avocent, et 53 intermissis precibus et orationibus, quibus Dominus longa et continua satisfactione placandus est, ad exitiosam temeritatem mendacio captiosae pacis invitent.
 
 
-[0334A] {#pl.4.0334a}
+[334A] {#pl.4.334a}
 680 III. Sed oro vos, fratres, vigilate contra insidias diaboli, et, pro vestra salute solliciti, contra mortiferam fallaciam diligentius excubate. Persecutio est haec alia, et alia tentatio. Quinque isti presbyteri nihil aliud sunt quam quinque primores illi qui edicto nuper magistratibus fuerant copulati ut fidem nostram subruerent, ut gracilia fratrum corda ad lethales 681 laqueos praevaricatione veritatis averterent. Eadem nunc ratio, eadem rursus eversio per quinque presbyteros Felicissimo copulatos ad ruinam salutis inducitur, ut non rogetur Deus, nec qui negavit Christum, eumdem Christum quem negaverat deprecetur, post culpam criminis tollatur et poenitentia, nec per episcopos et sacerdotes Domino satisfiat, sed, relictis Domini sacerdotibus; contra evangelicam disciplinam nova traditio sacrilegae institutionis exsurgat; cumque semel placuerit tam nobis quam confessoribus et clericis urbicis, item universis episcopis vel in nostra provincia vel trans mare constitutis ut nihil innovetur circa lapsorum causam, nisi omnes in unum convenerimus, et, collatis consiliis, cum disciplina pariter et misericordia temperatam sententiam fixerimus, contra hoc consilium nostrum rebelletur, et omnis sacerdotalis auctoritas et potestas factiosis conspirationibus destruatur.
 
 
-[0335A] {#pl.4.0335a}
+[335A] {#pl.4.335a}
 682 IV. Quas nunc poenas patior, fratres charissimi, quod ipse ad vos in praesentiarum venire non possum, ipse singulos aggredi, ipse vos, secundum Domini et Evangelii ejus magisterium 683 , cohortari! Non suffecerat 684 exsilium jam biennii et a vultibus atque ab oculis vestris lugubris separatio, dolor jugis et gemitus, qui me solum sine vobis continua lamentatione discruciat, lacrymae diebus ac noctibus profluentes, quod sacerdoti quem tanto amore et ardore fecistis, necdum vos salutare, necdum complexibus vestris inhaerere contingat. Accessit hic tabescenti animo nostro dolor major, quod in tanta sollicitudine ac necessitate excurrere ad vos ipse non possum, dum, per minas et per insidias perfidorum, cavemus ne advenientibus nobis tumultus illic major oriatur, et, cum paci et tranquillitati episcopus providere in omnibus debeat, ipse materiam 685 seditioni dedisse et persecutionem denuo exacerbasse videatur. Hinc tamen, fratres dilectissimi, hinc admoneo pariter et consulo ne perniciosis vocibus temere credatis, ne fallacibus verbis consensum facile commodetis, ne pro luce tenebras, pro die noctem, pro cibo famem, pro potu sitim, venenum pro remedio, mortem pro salute sumatis. Ne 686 aetas vos eorum nec auctoritas fallat, qui ad duorum presbyterorum veterem nequitiam (Dan. XIII) respondentes, sicut illi Susannam pudicam corrumpere et violare conati sunt, sic et hi adulterinis doctrinis Ecclesiae pudicitiam corrumpere et veritatem evangelicam violare conantur.
 
 
-[0336A] {#pl.4.0336a}
+[336A] {#pl.4.336a}
 687 V. Clamat et dicit Dominus: Nolite audire sermones pseudoprophetarum, quoniam visiones cordis eorum frustrantur eos. Loquuntur, sed non ab ore Domini. Dicunt eis qui abjiciunt verbum Domini: Pax erit vobis (Hier. XXIII, 16, 17) . Pacem nunc offerunt qui ipsi non habent pacem. In Ecclesiam 688 lapsos reducere et revocare promittunt qui de Ecclesia 689 recesserunt. Deus unus est et Christus unus (Ephes. IV, 5) , et una Ecclesia, et Cathedra una super petram Domini voce fundata. Aliud altare constitui aut sacerdotium novum fieri praeter unum altare et unum sacerdotium non potest. Quisquis alibi collegerit, spargit. Adulterum est, impium 54 est, sacrilegum est quodcumque humano furore instituitur ut dispositio divina violetur. Procul ab hujusmodi hominum contagione discedite, et sermones eorum velut cancer et pestem fugiendo vitate, praemonente Domino et dicente: Caeci sunt duces caecorum. Caecus autem caecum ducens simul in foveam cadent (Matth. XV, 14) . Intercedunt precibus vestris, quas 690 nobiscum diebus ac noctibus Deo funditis ut eum justa satisfactione placetis. Intercedunt lacrymis vestris, quibus commissi delicti crimen abluitis. Intercedunt paci quam vere et fideliter de Domini misericordia postulatis, nec sciunt scriptum esse: Et propheta ille aut somnium somnians ille qui locutus est ut errare te faceret a Domino Deo tuo, interficietur (Deut. XIII, 6) . Nemo vos, fratres charissimi, errare a Domini 691 viis faciat: nemo vos Christianos ab Evangelio Christi rapiat: nemo filios Ecclesiae de Ecclesia tollat. Pereant sibi soli qui perire voluerunt: extra Ecclesiam soli remaneant qui de Ecclesia recesserunt. Soli cum episcopis non sint qui contra episcopos rebellarunt. Conjurationis suae poenas soli subeant qui olim, secundum vestra 692 suffragia, nunc secundum Dei judicia, sententiam conjurationis et malignitatis suae subire meruerunt.
 
 
-[0337A] {#pl.4.0337a}
+[337A] {#pl.4.337a}
 693 VI. Monet nos Dominus in Evangelio suo dicens: Rejicitis mandatum Dei ut traditionem vestram statuatis (Marc. VII, 9) . Qui mandatum Dei rejiciunt et traditionem suam statuere conantur, fortiter a vobis et firmiter respuantur: sufficiat lapsis ruina una. Nemo volentes surgere sua circumventione praecipitet; nemo jacentes, pro quibus nos rogamus ut Dei manu et brachio subleventur, prosternat gravius et deprimat: nemo semianimes et ut salutem suam pristinam recipiant deprecantes, ab omni spe salutis avertat; nemo nutantibus lapsus sui caligine omne itineris 694 salutaris lumen extinguat. Instruit Apostolus dicens: Si quis aliter docet, et non acquiescit sanis verbis Domini nostri Jesu Christi et doctrinae ejus, stupore 695 elatus, discede ab hujusmodi (I Tim. VI, 3-5) . Et iterum dicit ipse: Nemo vos decipiat inanibus verbis. Propterea enim venit ira Dei super filios contumaciae. Nolite ergo esse participes eorum (Ephes. V, 6, 7) . Non est quod, decepti inanibus verbis, pravitatis eorum incipiatis esse participes 696 . Discedite a talibus, quaeso vos, et acquiescite consiliis nostris, qui pro vobis quotidie continuas Domino preces fundimus, qui vos ad Ecclesiam revocari 697 per Domini clementiam cupimus, qui de Deo pacem plenissimam prius matri, tum et filiis ejus oramus. Cum precibus atque orationibus nostris vestras quoque orationes et preces jungite, cum fletibus nostris vestras lacrymas copulate. Vitate lupos, qui, oves a pastore secernunt. Vitate linguam diaboli venenatam, qui, ab initio mundi fallax semper et mendax, mentitur ut fallat, blanditur ut noceat, bona promittit ut malum tribuat, vitam pollicetur ut perimat. Lucent nunc quoque verba ejus, et venena manifesta sunt: pacem pollicetur, ne perveniri possit ad pacem; salutem promittit, ne qui deliquit veniat ad salutem; Ecclesiam spondet, quando id agat ut qui illi credit in totum ab Ecclesia pereat.
 
 
-[0338B] {#pl.4.0338b}
+[338B] {#pl.4.338b}
 698 VII. Nunc est, fratres dilectissimi, ut et qui statis fortiter perseveretis, et stabilitatem vestram gloriosam, quam in persecutione tenuistis, perpetua firmitate servetis, et si 699 qui, circumveniente adversario, lapsi estis, in secunda hac tentatione spei et paci vestrae fideliter consulatis; et ut vobis Dominus ignoscat, a sacerdotibus Domini non recedatis, cum scriptum sit: Et homo quicumque fecerit in superbia, ut non exaudiat sacerdotem aut judicem quicumque fuerit in diebus illis, morietur 55 homo ille (Deut. XVII, 12) . Persecutionis istius novissima haec est et extrema tentatio, quae et ipsa cito, Domino protegente, transibit, ut repraesenter vobis post Paschae diem cum collegis meis; quibus praesentibus, secundum arbitrium quoque vestrum et omnium nostrum commune consilium, sicut semel placuit, ea quae agenda sunt disponere pariter et limare poterimus. Si quis autem, poenitentiam agere et Deo satisfacere detrectans, ad Felicissimi et satellitum ejus partes concesserit, et se haereticae factioni conjunxerit, sciat se postea ad Ecclesiam redire et cum episcopis et plebe Christi communicare non posse. Opto vos, fratres charissimi, semper bene valere et circa Domini misericordiam exorandam continuis nobiscum precibus insistere.
 
 ### EPISTOLA XLI.(Erasm., II, 11. Pamel., Rigalt., Baluz., XLI. Paris., XL. Oxon., Lips., XLIV.) AD CORNELIUM, QUOD ORDINATIONEM NOVATIANI NON RECEPERIT.
 
 
-[0339A] {#pl.4.0339a}
+[339A] {#pl.4.339a}
 EPISTOLA XLI.(Erasm., II, 11. Pamel., Rigalt., Baluz., XLI. Paris., XL. Oxon., Lips., XLIV.) AD CORNELIUM, QUOD ORDINATIONEM NOVATIANI NON RECEPERIT.
 ARGUMENTUM.-- Nuntii a Novatiano missi, qui illius ordinationem ecclesiae Carthaginensi significaverant, a Cypriano rejiciuntur.
 (Hanc epistolam ad tomum III hujusce bibliothecae, cum epistolis S. Cornelii papae consociandam, remisimus.)
@@ -804,19 +803,19 @@ ARGUMENTUM.-- Nuntii a Novatiano missi, qui illius ordinationem ecclesiae Cartha
 56 EPISTOLA XLII.(Erasm., II, 10. Pamel., Rigalt., Baluz., XLII. Paris., XLI. Oxon., Lips., XLV. Coustant., Epist. Rom. Pontif., I, p. 127. Galland., Bibl. vett. PP., III, p. 334.) AD CORNELIUM, DE ORDINATIONE EJUS A SE COMPROBATA ET DE FELICISSIMO.
 
 
-[0339B] {#pl.4.0339b}
+[339B] {#pl.4.339b}
 ARGUMENTUM.-- Excusat se Cyprianus quod indubitatam fidem non habuerit ordinationi Cornelii, priusquam ad se pervenirent litterae collegarum Caldonii et Fortunati, quibus illa legitima fuisse comprobatur: idque, ob contrariam Novatianae partis factionem, obiter repetens, quod illi statim in ipsis primordiis non adhaeserit, sed potius Cornelio, usque adeo ut criminationes contra hanc suscipere detrectarit.
 (Hanc epistolam, sicut praecedentem et sequentem, ad tomum tertium, ubi de S. Cornelii papae epistolis, transferendam duximus.)
 
 ### 58 EPISTOLA XLIII.(Erasm., II, 9. Pamel., Rigalt., Baluz., XLIII. Paris., XLII. Oxon., Lips., XLVII. Coustant., Epist. Rom. Pont., I, p. 130. Galland., Bibl. vett. PP., p. 335.) AD EUMDEM, QUOD AD CONFESSORES A NOVATIANO SEDUCTOS LITTERAS FECERIT.
 
 
-[0339C] {#pl.4.0339c}
+[339C] {#pl.4.339c}
 58 EPISTOLA XLIII.(Erasm., II, 9. Pamel., Rigalt., Baluz., XLIII. Paris., XLII. Oxon., Lips., XLVII. Coustant., Epist. Rom. Pont., I, p. 130. Galland., Bibl. vett. PP., p. 335.) AD EUMDEM, QUOD AD CONFESSORES A NOVATIANO SEDUCTOS LITTERAS FECERIT.
 ARGUMENTUM Epistolae titulus satis indicat; constat autem ex nuntio unam missam hanc epistolam et sequentem cum praesenti.
 
 
-[0340A] {#pl.4.0340a}
+[340A] {#pl.4.340a}
 (Vide notam duabus epistolis praecedentibus subjectam.)
 
 ### EPISTOLA XLIV.(Erasm., III, 2. Pamel., Rigalt., Baluz., XLIV. Paris., XLIII. Oxon., Lips., XLVI.) AD CONFESSORES ROMANOS, UT AD UNITATEM REDEANT.
@@ -827,12 +826,12 @@ Cyprianus Maximo et Nicostrato et caeteris confessoribus salutem. Cum frequenter
 ### 59 EPISTOLA XLV.(Erasm., IV, 8. Pamel., Rigalt., Baluz., XLV. Paris., XLIV. Oxon., Lips., XLVIII. Coustant., Epist. Rom. Pont., I, p. 131. Galland., Bibl. vett. PP., III, p. 335.) AD CORNELIUM, DE POLYCARPO HADRUMETINO.
 
 
-[0341A] {#pl.4.0341a}
+[341A] {#pl.4.341a}
 59 EPISTOLA XLV.(Erasm., IV, 8. Pamel., Rigalt., Baluz., XLV. Paris., XLIV. Oxon., Lips., XLVIII. Coustant., Epist. Rom. Pont., I, p. 131. Galland., Bibl. vett. PP., III, p. 335.) AD CORNELIUM, DE POLYCARPO HADRUMETINO.
 ARGUMENTUM.-- Hac se purgat epistola quid factum sit, ut interea dum Hadrumeti fuerit, non ad Cornelium, sed ad Clerum Romanum litterae inde a Polycarpi Clero fuerint factae, cum tamen antea ipse Polycarpus ad Cornelium potius scripserit. Constat autem ex ipso contextu paulo, post praecedentes hanc esse conscriptam.
 
 
-[0341B] {#pl.4.0341b}
+[341B] {#pl.4.341b}
 (Vide tom. III.)
 
 ### 60 EPISTOLA XLVI.(Erasm., III, 11. Pamel., Rigalt., Baluz., XLVI. Paris., XLV. Oxon., Lips., XLIX. Coustant., Epist. Rom. Pontif., I, p. 135. Galland., Biblioth. vett. PP. III, p. 337. Routh., Reliq. sacr., III, p. 6, 23.) CORNELII AD CYPRIANUM, DE CONFESSORIBUS AD UNITATEM REVERSIS.
@@ -843,7 +842,7 @@ ARGUMENTUM.-- Cornelius Cyprianum certiorem facit de solemni, quem describit, co
 ### 61 EPISTOLA XLVII.(Erasm., II, 12. Pamel., Rigalt., Baluz., XLVII. Paris., XLVI. Coustant., Epist. Rom. Pontif., I, p. 143. Galland., Bibl. vett. PP. III, p. 340.) CYPRIANI AD CORNELIUM, RESPONSUM CONGRATULATORIUM DE ILLORUM REDITU EX SCHISMATE.
 
 
-[0341C] {#pl.4.0341c}
+[341C] {#pl.4.341c}
 61 EPISTOLA XLVII.(Erasm., II, 12. Pamel., Rigalt., Baluz., XLVII. Paris., XLVI. Coustant., Epist. Rom. Pontif., I, p. 143. Galland., Bibl. vett. PP. III, p. 340.) CYPRIANI AD CORNELIUM, RESPONSUM CONGRATULATORIUM DE ILLORUM REDITU EX SCHISMATE.
 (Vid. tom. III.)
 
@@ -851,7 +850,7 @@ ARGUMENTUM.-- Cornelius Cyprianum certiorem facit de solemni, quem describit, co
 62 EPISTOLA XLVIII.(Erasm., III, 12. Pamel., Rigalt., Baluz., XLVIII. Paris., XLVII. Coustant., Epist. Rom. Pont., I, p. 133. Galland., Bibl. vett. PP., III, p. 336. Routh., Reliq. sacr. III, p. 5 et 18.) CORNELII AD CYPRIANUM, DE FACTIONE NOVATIANI CUM SUIS.
 
 
-[0342A] {#pl.4.0342a}
+[342A] {#pl.4.342a}
 ARGUMENTUM.-- Cornelius Cypriano rationem reddit factionis Novatianae.
 (Vid. tom. III.)
 
@@ -863,7 +862,7 @@ ARGUMENTUM.-- Laudat Cornelium quod opportune illum admonuerit, utpote cum postr
 ### 64 EPISTOLA L.(Erasm., III, 3. Pamel., Rigalt., Baluz., L. Paris., XLIX. Oxon., Lips., LIII.) MAXIMI ET CAETERORUM CONFESSORUM AD CYPRIANUM, DE SUO REDITU EX SCHISMATE.
 
 
-[0342B] {#pl.4.0342b}
+[342B] {#pl.4.342b}
 704 64 EPISTOLA L.(Erasm., III, 3. Pamel., Rigalt., Baluz., L. Paris., XLIX. Oxon., Lips., LIII.) MAXIMI ET CAETERORUM CONFESSORUM AD CYPRIANUM, DE SUO REDITU EX SCHISMATE.
 ARGUMENTUM.-- Cyprianum certiorem reddunt se ad Ecclesiam rediisse.
 Cypriano fratri Maximus, Urbanus, Sidonius et Macharius salutem. Certi sumus, frater charissime, te quoque nobiscum pari voto congaudere nos 705 , habito consilio, utilitatibus Ecclesiae et paci magis consulentes, omnibus rebus praetermissis et judicio Dei servatis, cum Cornelio episcopo nostro pariter et cum universo clero pacem fecisse 706 . Cum gaudio etiam universae Ecclesiae, prona etiam omnium charitate, hoc factum his litteris nostris scire certissime debuisti. Oramus te, frater charissime, multis annis bene valere.
@@ -871,32 +870,32 @@ Cypriano fratri Maximus, Urbanus, Sidonius et Macharius salutem. Certi sumus, fr
 ### 65 EPISTOLA LI.(Erasm., III. Pamel., Rigalt., Baluz., LI. Paris., L. Oxon., Lips., LIV.) CYPRIANI AD CONFESSORES, DE REDITU EX SCHISMATE CONGRATULATORIA.
 
 
-[0342C] {#pl.4.0342c}
+[342C] {#pl.4.342c}
 65 EPISTOLA LI.(Erasm., III. Pamel., Rigalt., Baluz., LI. Paris., L. Oxon., Lips., LIV.) CYPRIANI AD CONFESSORES, DE REDITU EX SCHISMATE CONGRATULATORIA.
 ARGUMENTUM.-- Gratulatur Cyprianus confessoribus Romanis de eorum reditu in Ecclesiam et litteris eorum respondet.
 707 I. Cyprianus Maximo presbytero, item Urbano, et Sidonio et Machario fratribus salutem. Lectis litteris vestris, fratres charissimi, quas ad me de vestra regressione et de ecclesiastica pace ac fraterna redintegratione fecistis, in tantum me laetatum esse confiteor in quantum fueram et ante laetatus quando confessionis vestrae gloriam comperi et militiae vestrae coelestem ac spiritalem laudem 708 gratulabundus excepi. Nam et haec fidei 709 et laudis vestrae alia confessio est unam esse Ecclesiam confiteri, nec alieni erroris vel potius pravitatis participem fieri, repetere eadem castra unde prodistis, unde ad gerendum praelium et adversarium subigendum fortissimis viribus prosilistis. Illuc enim erant de acie trophaea referenda unde ad aciem fuerant arma suscepta, ne quos ad gloriam Christus parasset, eosdem gloriosos Christi Ecclesia non haberet. Nunc vero et vos congruentem fidei vestrae tenorem atque individuae charitatis et concordiae legem Dominica pace 710 tenuistis, et exemplum caeteris dilectionis et pacis vestro itinere fecistis, ut Ecclesiae veritas et evangelici sacramenti 711 unitas, quae a nobis tenebatur, vestro etiam consensu ac vinculo necteretur, nec confessores Christi erroris duces fierint qui virtutis et honoris auctores laudabiles extitissent.
 
 
-[0343B] {#pl.4.0343b}
+[343B] {#pl.4.343b}
 II. Viderint quantum vobis caeteri gratulentur, vel quantum apud se ipsos singuli glorientur. Ego me et gratulari magis vobis et plus caeteris gloriari in hac vestra pacifica regressione 712 et charitate confiteor. Simpliciter enim quid in meo corde fuerit debetis audire. Dolebam vehementer et graviter angebar quod eis communicare non possem quos semel diligere coepissem. Posteaquam vos 713 de carcere prodeuntes schismaticus et haereticus error excepit, sic res erat quasi vestra gloria in carcere remansisset. Illic enim resedisse 714 vestri nominis dignitas videbatur quando milites Christi non ad Ecclesiam de carcere redirent, in quem prius cum Ecclesiae laude et gratulatione venissent.
 
 
-[0344A] {#pl.4.0344a}
+[344A] {#pl.4.344a}
 715 III. Nam, etsi videntur in Ecclesia esse zizania, non tamen impediri debet aut fides aut charitas nostra, ut quoniam zizania esse in Ecclesia cernimus, ipsi de Ecclesia recedamus. Nobis tantum modo laborandum 716 est ut frumentum esse possimus, ut, cum coeperit frumentum Dominicis horreis condi, fructum pro opere nostro et labore capiamus. Apostolus in epistola sua dicit: In domo autem magna non solum vasa sunt aurea et argentea, sed et lignea et fictilia, et quaedam quidem honorata, quaedam vero inhonorata (II Tim. II, 20) . Nos operam demus, fratres charissimi, et quantum possumus laboremus ut vasa aurea vel argentea simus 717 . Caeterum, fictilia vasa confringere Domino soli concessum est, cui et virga ferrea data est. Esse non potest major domino suo servus; nec quisquam sibi quod soli filio pater tribuit vindicare potest, ut putet aut, ad aream ventilandam et purgandam, palam ferre 718 posse, aut a frumento universa zizania humano judicio separare 719 . Superba est ista obstinatio et sacrilega praesumptio quam sibi furor pravus 66 assumit; et, dum dominium sibi 720 semper quidam plusquam mitis justitia deposcit assumunt, de Ecclesia pereunt; et dum se insolenter extollunt, ipso suo tumore caecati, veritatis lumen amittunt. Propter quod et nos temperamentum tenentes et librum Domini contemplantes, et Dei Patris pietatem ac misericordiam cogitantes, diu multumque tractatu inter nos habito justa moderatione quae sunt agenda libravimus.
 
 
-[0345A] {#pl.4.0345a}
+[345A] {#pl.4.345a}
 721 IV. Quae omnia penitus potestis inspicere, lectis libellis quos hic nuper legeram et ad vos qnoque legendos pro communi dilectione transmiseram; ubi lapsis nec censura deest quae increpet, nec medicina quae sanet. Sed et catholicae 722 Ecclesiae unitatem quantum potuit expressit nostra mediocritas. Quem libellum magis ac magis nunc vobis placere confido, quando eum jam sic legitis ut et probetis et ametis; siquidem quod nos verbis conscripsimus vos factis impletis quando ad Ecclesiam charitatis ac pacis unitate remeatis. Opto vos, fratres charissimi ac desiderantissimi, semper bene valere.
 
 ### EPISTOLA LII.(Erasm., IV, 2. Pamel., Rigalt., Baluz., LII. Paris., LI. Coustant., Epist. Rom. Pont., I, p. 159: Galland., Bibl. vett. PP. III, p. 347.) AD ANTONIANUM, DE CORNELIO ET NOVATIANO.
 
 
-[0345B] {#pl.4.0345b}
+[345B] {#pl.4.345b}
 EPISTOLA LII.(Erasm., IV, 2. Pamel., Rigalt., Baluz., LII. Paris., LI. Coustant., Epist. Rom. Pont., I, p. 159: Galland., Bibl. vett. PP. III, p. 347.) AD ANTONIANUM, DE CORNELIO ET NOVATIANO.
 ARGUMENTUM.-- Cum Antonianus, acceptis litteris a Novatiano, in partes illius animo propendere coepisset, confirmat illum Cgprianus in priori sententia, ut nempe cum Cornelio, hoc est cum Ecclesia catholica communicare pergat. Quod ut persuadeat, totius tragediae inter Cornelium et Novatianum historiam texit, et Cornelium virum optimum et legitime electum, Novatianum vero multis sceleribus obnoxium illegitimam electionem usurpasse docet: obiter etiam sub initium epistolae se excusans de mutata quod ad lapsorum rationem attinet sententia, et sub finem in quo Novatiana haeresis consistat explicans.
 
 
-[0346A] {#pl.4.0346a}
+[346A] {#pl.4.346a}
 (Huic epistolae opportuniorem locum dari visum est in tom. III, ubi tota Novatiani schismatis historia cum omnibus instrumentis describitur.)
 
 ### 76 EPISTOLA LIII.(Erasm., III, 23. Pamel., Rigalt., Baluz., LIII. Paris., LII. Oxon., Lips., LVI.) AD FORTUNATUM ET ALIOS COLLEGAS, DE IIS QUI PER TORMENTA SUPERANTUR.
@@ -904,37 +903,37 @@ ARGUMENTUM.-- Cum Antonianus, acceptis litteris a Novatiano, in partes illius an
 ARGUMENTUM.-- Consultus Cyprianus a collegis num admittendi essent ad communionem lapsi quidam per tormenta superati, respondet, quia triennio jam poenitentiam egissent, sibi quidem videri admittendos esse, sed cum post Paschae solemnia concilium episcoporum apud se futurum esset, se cum illis rem tractaturum.
 
 
-[0346B] {#pl.4.0346b}
+[346B] {#pl.4.346b}
 I. Cyprianus Fortunato, Ahymmo, Optato, Privatiano, Donatulo et Felici fratribus salutem. Scripsistis mihi, fratres charissimi, quod, cum in Capsensi civitate propter ordinationem episcopi essetis, pertulerit ad vos Superius frater et collega noster Ninum, Clementianum, Florum fratres nostros, qui in persecutione apprehensi prius fuerant, et nomen Domini confessi violentiam magistratus et populi frementis 724 impetum vicerant, postmodum cum apud proconsulem poenis gravibus excruciarentur, vi tormentorum subactos esse, et de gradu gloriae, ad quam plena fidei virtute tendebant 725 , diutinis cruciatibus excidisse, nec tamen post hunc gravem lapsum non voluntate sed necessitate susceptum a poenitentia 726 agenda per hoc triennium destitisse. De quibus consulendum putastis an eos ad communicationem jam fas esset admittere.
 
 
-[0347A] {#pl.4.0347a}
+[347A] {#pl.4.347a}
 727 II. Et quidem quod ad mei animi sententiam pertinet, puto his indulgentiam Domini non defuturam quos constat stetisse in acie, nomen Domini 728 confessos esse, violentiam magistratuum et populi furentis incursum immobilis fidei obstinatione vicisse, passos esse carcerem, diu inter minas proconsulis et fremitum populi circumstantis tormentis laniantibus ac longa iteratione cruciantibus 729 repugnasse; ut quod in novissimo 730 infirmitate carnis subactum videtur, meritorum praecedentium defensione relevetur, et sit satis talibus gloriam perdidisse, non tamen debere nos eis et veniae locum claudere atque eos a paterna pietate et a nostra communicatione privare; quibus existimamus ad deprecandam clementiam Domini posse sufficere quod triennio jugiter ac dolenter, ut scribitis, cum summa poenitentiae lamentatione planxerunt. Certe non puto incaute et temere his pacem committi quos videmus militiae suae fortitudine nec prius pugnae defuisse, et si acies etiam denuo venerit, gloriam suam posse reparare. Nam, cum in concilio placuerit poenitentiam agentibus in infirmitatis periculo subveniri et pacem dari, debent utique in accipienda pace praecedere quos videmus non animi infirmitate cecidisse, sed in praelio congressos et vulneratos per imbecillitatem carnis confessionis suae coronam non potuisse perferre; maxime cum cupientibus mori non permitterentur occidi, sed tamdiu fessos tormenta Ianiarent quamdiu non fidem, quae invicta est, vincerent, sed carnem, quae infirma est 731 , fatigarent.
 
 
-[0347C] {#pl.4.0347c}
+[347C] {#pl.4.347c}
 III. Quoniam tamen scripsistis ut cum pluribus collegis 732 de hoc ipso plenissime tractem 733 et res tanta exigit majus et impensius de multorum collatione consilium, et nunc omnes fere inter Paschae prima solemnia apud se cum fratribus demorantur, quando solemnitati 77 celebrandae apud suos satisfecerint et ad me venire coeperint, tractabo cum singulis plenius, ut de eo quod consuluistis figatur apud nos et rescribatur vobis firma sententia multorum sacerdotum consilio ponderata. Opto vos, fratres charissimi, semper bene valere.
 
 ### EPISTOLA LIV.(Erasm., I, 2. Pamel., Rigalt., Baluz., LIV. Paris., LIII. Oxon., Lips., LVII. Coustant., Epist. Rom. Pont., I, p. 167. Galland., Bibl. vett. PP. III, p. 350. Routh., Rel. sacr. III. p. 69.) AD CORNELIUM, DE PACE LAPSIS DANDA.
 
 
-[0348A] {#pl.4.0348a}
+[348A] {#pl.4.348a}
 EPISTOLA LIV.(Erasm., I, 2. Pamel., Rigalt., Baluz., LIV. Paris., LIII. Oxon., Lips., LVII. Coustant., Epist. Rom. Pont., I, p. 167. Galland., Bibl. vett. PP. III, p. 350. Routh., Rel. sacr. III. p. 69.) AD CORNELIUM, DE PACE LAPSIS DANDA.
 ARGUMENTUM.-- Cum prius statuissent Africani episcopi in concilio quodam, ut lapsi non, nisi diu poenitentia, acta admitterentur ad pacem, nisi forte periculum infirmitatis urgeret; jam instante nova persecutione statuerunt, omnibus qui poenitentiam egissent pacem dandam, ut fortiores essent ad passionis praelium. Id episcoporum statutum, totius synodi nomine, nuntiat Cornelio papae Cyprianus, atque adeo non tam ipsius Cypriani quam synodi Africanae est haec epistola.
 
 
-[0348B] {#pl.4.0348b}
+[348B] {#pl.4.348b}
 (Hanc epistolam, ut et alias omissas, inter pontificias tom. praecedentis epistolas suo loco reperies.)
 
 ### 79 EPISTOLA LV.(Erasm., I. 3. Pamel., Rigalt., Baluz., LV. Paris., LIV. Oxon., Lips., LIX. Coustant., Epist. Rom. Pont., I, p. 172. Galland., Bibl. vett. PP. III, p. 352.) AD CORNELIUM, DE FORTUNATO ET FELICISSIMO, SIVE CONTRA HAERETICOS.
 79 EPISTOLA LV.(Erasm., I. 3. Pamel., Rigalt., Baluz., LV. Paris., LIV. Oxon., Lips., LIX. Coustant., Epist. Rom. Pont., I, p. 172. Galland., Bibl. vett. PP. III, p. 352.) AD CORNELIUM, DE FORTUNATO ET FELICISSIMO, SIVE CONTRA HAERETICOS.
 
 
-[0348C] {#pl.4.0348c}
+[348C] {#pl.4.348c}
 ARGUMENTUM.-- In primis monet Cornelium Cyprianus hac epistola, ut Felicissimi et Fortunati contra se calumnias non audiat, nec minis eorum terreatur, sed forti sit animo, sicuti Dei sacerdotem contra haereticos decet; utpote qui pro more haereticis usitato, haeresin suam et schismata incoeperint ex contemptu unius in ecclesia episcopi; obiter etiam indicans unde oriri soleant haereses et schismata, ut merito a Morelio inscribatur CONTRA HAERETICOS.
 
 
-[0349A] {#pl.4.0349a}
+[349A] {#pl.4.349a}
 (Vid. not. ad Ep. praeced.)
 
 ### 90 EPISTOLA LVI.(Erasm., IV, 6. Pamel., Rigalt., Baluz., LVI. Paris., LV. Oxon., Lips., LVIII.) AD THIBARITANOS, DE EXHORTATIONE MARTYRII.
@@ -942,57 +941,57 @@ ARGUMENTUM.-- In primis monet Cornelium Cyprianus hac epistola, ut Felicissimi e
 ARGUMENTUM.-- Excusat primum se Cyprianus Thibaritanis quod illos non visisset, et de persecutione imminente admonet; tum stimulos subdit ad martyrium alacriter subeundum.--Hinc proponuntur exempla piorum a mundi initio qui martyrium passi. In primis quae omnia exempla superat Domini nostri passio.--Quid, quod stadii et theatri agones fortiter et alacriter tolerati incitamento sint ad martyrii passiones?--Demum consideretur futura merces, quae jam superque ad omnia sustinenda animat et accendit.
 
 
-[0349B] {#pl.4.0349b}
+[349B] {#pl.4.349b}
 734 I. Cyprianus plebi Thibari consistenti salutem. Cogitaveram quidem, fratres dilectissimi, atque in votis habebam, si rerum ratio ac temporis conditio permitteret, secundum quod frequenter desiderastis, ipse ad vos venire, et quantulacumque mediocritate exhortationis nostrae praesens 735 illic fraternitatem corroborare. Sed, quoniam sic rebus urgentibus detinemur ut longe istinc excurrere et diu a plebe cui de divina indulgentia praesumus abesse non datur facultas, has interim pro me ad vos vicarias litteras misi. Nam, cum Domini instruentis dignatione instigemur saepius et admoneamur, ad vestram quoque conscientiam admonitionis nostrae sollicitudinem perferre debemus. Scire enim debetis et pro certo credere ac tenere pressurae diem super caput esse coepisse et occasum saeculi atque antichristi tempus appropinquasse, ut parati omnes ad praelium stemus, nec quicquam nisi gloriam vitae aeternae et coronam confessionis Dominicae cogitemus. Nec putemus talia esse quae veniunt qualia fuerunt illa quae transierunt: gravior nunc et ferocior pugna imminet, ad quam fide incorrupta et virtute robusta parare se debeant milites Christi, considerantes idcirco se quotidie calicem sanguinis Christi bibere, ut possint et ipsi propter Christum sanguinem fundere. Hoc est enim velle cum Christo inveniri, id quod Christus et docuit et fecit imitari 736 , secundum Joannem apostolum dicentem: Qui dicit se in Christo manere, debet quomodo ille ambulavit et ipse ambulare (I Joa. II, 6) . Item beatus Paulus apostolus exhortatur et docet dicens: Sumus filii. Si autem filii Dei, et haeredes Dei, cohoeredes autem Christi, siquidem compatiamur, ut et commagnificemur (Rom. VIII, 16, 17) .
 
 
-[0350B] {#pl.4.0350b}
+[350B] {#pl.4.350b}
 737 II. Quae nunc omnia consideranda sunt nobis, ut nemo quicquam de saeculo jam moriente desideret, sed sequatur Christum, qui et vivit in aeternum, et vivificat servos suos in fide sui nominis constitutos. Venit enim tempus, fratres dilectissimi, quod jampridem Dominus noster praenuntiavit et docuit advenire dicens: Veniet hora ut omnis qui vos occiderit putet se officium Deo facere. Sed haec facient, quoniam non cognoverunt Patrem, neque me. Haec autem locutus sum vobis, ut cum venerit hora eorum, memores sitis quia ego dixi vobis (Joa. XVI, 2-4) . Nec quisquam miretur persecutionibus nos assiduis fatigari et pressuris angentibus frequenter urgeri, quando haec futura in novissimis temporibus Dominus ante praedixerit, et militiam nostram magisterio et hortamento sui sermonis instruxerit, Petrus quoque apostolus ejus docuerit ideo persecutiones fieri ut probemur, et ut dilectioni Dei, justorum praecedentium exemplo, nos etiam morte et passionibus copulemur. Posuit enim in Epistola sua dicens: Charissimi, nolite mirari ardorem accidentem vobis, qui ad tentationem vestram fit, nec excidatis tamquam novum aliquid vobis contingat; sed quotiescumque communicatis Christi passionibus, per omnia gaudete, ut et in revelatione facta claritatis ejus gaudentes exultetis. Si improperatur vobis in nomine Christi, beati estis, quia majestatis et virtutis Domini nomen in vobis requiescit, quod quidem secundum illos 91 blasphematur, secundum nos autem honoratur (I Pet. IV, 12 14) . Docuerunt autem nos Apostoli ea quae de praeceptis Dominicis et coelestibus mandatis ipsi quoque didicerunt, Domino ipso scilicet corroborante nos et dicente: Nemo est qui relinquat domum, aut agrum, aut parentes, aut fratres, aut sorores, aut uxorem, aut filios propter regnum Dei, et non recipiat septies tantum in isto tempore, in saeculo autem venturo vitam aeternam (Marc. X, 29; Luc. XVIII, 29, 30) . Et iterum: Beati, inquit, eritis cum odio vos habuerint homines, et separaverint vos, et expulerint, et maledixerint nomini vestro quasi nequam propter Filium hominis. Gaudete in illa die et exultate: ecce enim merces vestra multa est in coelis (Luc. VI, 22, 23) .
 
 
-[0351B] {#pl.4.0351b}
+[351B] {#pl.4.351b}
 738 III. Gaudere nos et exultare voluit in persecutionibus Dominus, quia, quando persecutiones fiunt, tunc dantur coronae 739 fidei, tunc probantur milites Dei, tunc martyribus patent coeli. Neque enim sic nomen militiae dedimus ut pacem tantummodo cogitare, et detrectare et recusare militiam debeamus, quando in ipsa militia primus ambulaverit Dominus humilitatis et tolerantiae et passionis magister, ut quod fieri docuit prior faceret, et quod pati hortatur, prior 740 pro nobis ipse pateretur. Sit 741 ante oculos vestros, fratres dilectissimi, quod qui omne judicium a Patre solus accepit et qui venturus est judicaturus, jam judicii sui et cognitionis futurae sententiam 742 protulerit, praenuntians et contestans confessurum se coram Patre suo confitentes et negaturum negantes. Si mortem possemus evadere, merito mori timeremus: porro autem, cum mortalem mori necesse sit, amplectamur occasionem de divina promissione et dignatione 743 venientem, et fungamur exitu mortis cum praemio immortalitatis, nec vereamur occidi, quos constat quando occidimur coronari.
 
 
-[0352B] {#pl.4.0352b}
+[352B] {#pl.4.352b}
 744 IV. Nec quisquam, fratres dilectissimi, cum populum nostrum fugari conspexerit metu persecutionis et spargi, conturbetur quod collectam fraternitatem non videat, nec tractantes episcopos audiat. Simul tunc omnes esse non possunt, quibus occidere non licet, sed occidi necesse est. Ubicumque in illis diebus unusquisque fratrum fuerit a grege interim necessitate temporis corpore non spiritu separatus 745 , non moveatur ad fugae illius horrorem, nec recedens et latens deserti loci solitudine terreatur. Solus non est cui Christus in fuga comes est; solus non est qui, templum Dei servans, ubicumque fuerit sine Deo non est. Et si fugientem in solitudine ac montibus latro oppresserit, fera invaserit, fames aut sitis aut frigus afflixerit, vel per maria praecipiti navigatione properantem tempestas ac procella submerserit, spectat militem suum Christus ubicumque pugnantem, et persecutionis causa pro nominis sui honore morienti praemium reddit quod daturum se in resurrectione promisit. Nec minor est martyrii gloria non publice et inter multos perisse, cum pereundi causa sit propter Christum perire. Sufficit ad testimonium martyrii 746 sui testis ille qui probat martyres et coronat.
 
 
-[0353A] {#pl.4.0353a}
+[353A] {#pl.4.353a}
 747 V. Imitemur, fratres dilectissimi, Abel justum, qui initiavit martyria dum propter justitiam primus occiditur. Imitemur Abraham Dei amicum, qui non est cunctatus ut filium victimam suis manibus offerret, dum Deo fide devotionis 748 obsequitur. Imitemur tres pueros, Ananiam, Azariam et Misahelem, qui, nec aetate territi, nec captivitate fracti, Judaea devicta et Hierosolymis captis, in ipso regno suo regem fidei virtute vicerunt; qui, adorare statuam quam Nabuchodonosor rex fecerat jussi, et minis regis et flammis fortiores extiterunt, proclamantes et fidem suam per haec verba 92 testantes: Nabuchodonosor rex, non opus est nobis de hoc verbo respondere tibi. Est enim Deus, cui nos servimus, potens eripere nos de camino ignis ardentis, et de manibus tuis, rex, liberabit nos 749 . Et si non, notum sit tibi quia diis tuis non servimus, et imaginem auream quam statuisti non adoramus (Dan. III, 16-18) . Credebant se illi secundum fidem 750 posse evadere; sed addiderunt, et si non, ut sciret rex illos propter Deum quem colebant et mori posse. Hoc est enim robur virtutis et fidei credere et scire quod Deus a morte praesente liberare possit, et tamen mortem non timere nec cedere, ut probari fortius fides possit. Erupit per os eorum Spiritus sancti incorruptus et invictus vigor, ut appareant vera esse quae in Evangelio suo Dominus dixit 751 : Cum autem vos apprehenderint 752 , nolite cogitare quid loquamini; dabitur enim vobis in illa hora quid loquamini: non enim vos estis qui loquimini, sed Spiritus Patris vestri qui loquitur in vobis (Matth. X, 19, 20) . Dixit quid loqui et respondere possimus dari nobis in illa hora divinitus et offerri 753 , nec nos tunc esse qui loquimur, sed Spiritum Dei Patris, qui, cum a confitentibus non discedit neque dividitur, ipse in nobis et loquitur et coronatur. Sic et Daniel cum compelleretur adorare idolum Bel, quem tunc populus et rex colebat, in asserendum 754 Dei sui honorem plena fide et libertate 755 prorupit dicens: Nihil colo ego nisi 756 Dominum Deum meum, qui condidit coelum et terram (Dan. XIV, 4) .
 
 
-[0354A] {#pl.4.0354a}
+[354A] {#pl.4.354a}
 757 VI. Quid in Machabaeis, beatorum martyrum gravia tormenta, et multiformes septem fratrum poenae, et confortans liberos suos mater in poenis et moriens ipsa quoque cum liberis, nonne magnae 758 virtutis et fidei documenta testantur, et nos ad martyrii triumphum suis passionibus adhortantur? Quid prophetae, quos ad praescientiam futurorum Spiritus sanctus animavit? quid Apostoli, quos Dominus elegit? Nonne cum 759 justi occiduntur propter justitiam mori nos quoque docuerunt? Christi nativitas a martyriis infantium statim coepit, ut ob nomen ejus a bimatu et infra qui fuerant necarentur: aetas necdum habilis ad pugnam idonea extitit ad coronam: ut appareret innocentes esse qui propter Christum necantur, infantia innocens ob nomen ejus occisa est. Ostensum est neminem esse a periculo persecutionis immunem, quando et tales martyria fecerunt. Quam vero 760 gravis causa sit hominis christiani servum pati nolle, cum prior passus sit Dominus, et pro peccatis nostris nos pati nolle, cum peccatum suum proprium non habens passus sit ille pro nobis? Filius Dei passus est ut nos filios Dei faceret, et filius hominis pati non vult ut esse Dei filius perseveret! Si odio saeculi laboramus, odium saeculi sustinuit prior Christus. Si contumelias in hoc mundo, si fugam, si tormenta toleramus, graviora expertus est mundi factor et dominus, qui et admonet dicens: Si saeculum, inquit, vos odit, mementote quia me priorem vobis odiit. Si de saeculo essetis, saeculum quod suum esset amaret: sed, quia de saeculo non estis et ego elegi vos de saeculo, propterea odit vos saeculum 761 . Mementote sermonis quem dixi vobis: Non est servus major domino suo; si me persecuti sunt, et vos persequentur (Joan. XV, 18-20) . Dominus et Deus noster quicquid docuit, et fecit, ut discipulus excusatus esse non possit qui discit et non facit.
 
 
-[0355A] {#pl.4.0355a}
+[355A] {#pl.4.355a}
 762 VII. Neque aliquis ex vobis, fratres dilectissimi, futurae persecutionis metu aut antichristi imminentis adventu sic terreatur, ut non evangelicis exhortationibus et praeceptis ac monitis coelestibus ad omnia inveniatur armatus. Venit antichristus, sed et supervenit Christus: grassatur et saevit inimicus, sed et statim 93 sequitur Dominus passiones nostras et vulnera vindicaturus: irascitur adversarius et minatur, sed est qui possit de ejus manibus liberare. Ille metuendus est cujus iram nemo poterit evadere, ipso praemonente et dicente: Ne timueritis eos qui occidunt corpus, animam autem non possunt occidere. Magis autem metuite eum qui potest et corpus et animam occidere in gehennam (Matth. X, 28) . Et iterum: Qui amat animam suam, perdet illam, et qui odit animam suam in isto saeculo, in vitam aeternam conservabit illam (Joan. XII, 25) . Et in Apocalypsi instruit et praemonet dicens: Si quis adorat bestiam et imaginem ejus, et accipit notam in fronte sua et in manu, bibet et ipse de vino irae Dei mixto in poculo irae ejus, et punietur igne et sulphure sub oculis sanctorum Angelorum et sub oculis Agni, et fumus de tormentis eorum ascendet in saecula saeculorum, nec habebunt requiem die ac nocte quicumque adorant bestiam et imaginem ejus (Apoc. XIV, 9-11) .
 
 
-[0355B] {#pl.4.0355b}
+[355B] {#pl.4.355b}
 763 VIII. Ad agonem saecularem exercentur homines et parantur; et magnam gloriam computant honoris sui si illis, spectante populo et imperatore praesente, contigerit coronari. Ecce agon sublimis et magnus et coronae coelestis praemio gloriosus, ut spectet nos certantes Deus, et super eos quos filios facere dignatus est oculos suos pandens, certaminis nostri spectaculo perfruatur. Praeliantes nos et fidei congressione pugnantes spectat Deus, spectant Angeli ejus, spectat et Christus 764 . Quanta est gloriae dignitas et quanta felicitas praesente 765 Deo congredi et Christo judice coronari! Armemur, fratres dilectissimi, viribus totis et paremur ad agonem mente incorrupta, fide integra, virtute devota. Ad aciem quae nobis indicitur Dei castra procedant: armentur integri, ne perdat integer quod nuper stetit: armentur et lapsi, ut et lapsus recipiat quod amisit. Integros honor, lapsos dolor ad praelium provocet. Armari et praeparari nos beatus Paulus apostolus docet dicens: Non est nobis colluctatio adversus carnem et sanguinem, sed adversus potestates et principes hujus mundi et harum tenebrarum, adversus spiritus nequitiae 766 in coelestibus. Propter quod induite tota arma, ut possitis resistere in die nequissimo; ut cum omnia perfeceritis, stetis accincti lumbos vestros in veritate, induti loricam justitiae, et calciati pedes in praeparatione evangelii pacis, assumentes scutum fidei, in quo possitis omnia ignita jacula nequissimi extinguere, et galeam salutis, et gladium spiritus, qui est sermo Dei (Eph. VI, 12-17) .
 
 
-[0356B] {#pl.4.0356b}
+[356B] {#pl.4.356b}
 767 IX. Haec arma sumamus, his nos tutamentis spiritalibus et coelestibus muniamus, ut in die nequissimo, resistere diaboli minis et repugnare possimus. Induamus loricam justitiae, ut contra inimici jacula munitum sit pectus et tutum. Calciati sint evangelico magisterio et armati pedes, ut, cum serpens calcari a nobis et obteri coeperit, mordere et supplantare non possit. Portemus fortiter scutum fidei, quo protegente quicquid jaculatur inimicus possit extingui. Accipiamus quoque ad tegumentum capitis galeam salutarem, ut muniantur aures, ne audiant edicta feralia; muniantur oculi, ne videant detestanda simulachra; muniatur frons, ut signum Dei incolume servetur; muniatur os, ut Dominum suum Christum victrix lingua fateatur. Armemus et dexteram gladio spiritali, ut sacrificia funesta fortiter respuat, ut, Eucharistiae memor, quae Domini corpus accepit, ipsum complectatur, postmodum a Domino sumptura praemium coelestium coronarum.
 
 
-[0357A] {#pl.4.0357a}
+[357A] {#pl.4.357a}
 768 X. O dies ille qualis et quantus adveniet, fratres dilectissimi, cum coeperit populum suum Dominus recensere et divinae cognitionis examine singulorum merita recognoscere, mittere in 94 gehennam nocentes, et persecutores nostros flammae poenalis perpetuo ardore flammare, nobis vero mercedem fidei et devotionis exsolvere! Quae erit gloria et quanta laetitia admitti ut Deum videas, honorari ut cum Christo Domino Deo tuo salutis ac lucis aeternae gaudium capias; Abraham et Isaac et Jacob et patriarchas omnes et prophetas et apostolos et martyres salutare; cum justis et Dei amicis in regno coelorum datae immortalitatis voluptate gaudere; sumere illic quod nec oculus vidit, nec auris audivit, nec in cor hominis ascendit (I Cor. II, 9) ! Majora enim nos accipere quam quod hic aut operamur aut patimur Apostolus praedicat dicens: Non sunt condignae passiones hujus temporis ad superventuram claritatem quae revelabitur in nobis (Rom. VIII, 18) . Cum revelatio illa venerit, cum claritas super nos Dei fulserit, tam beati erimus et laeti, dignatione Domini honorati, quam rei remanebunt et miseri qui, Dei desertores aut contra Deum rebelles, voluntatem fecerunt diaboli, ut eos necesse sit cum ipso simul inextinguibili igne torqueri.
 
 
-[0357B] {#pl.4.0357b}
+[357B] {#pl.4.357b}
 XI. Haec, fratres dilectissimi, haereant cordibus nostris 769 . Haec sit armorum nostrorum praeparatio, haec diurna ac nocturna meditatio, ante oculos habere et cogitatione 770 semper ac sensibus volvere iniquorum supplicia et praemia ac merita justorum, quid negantibus Dominus comminetur ad poenam, quid contra confitentibus promittat ad gloriam. Si haec cogitantibus ac meditantibus nobis supervenerit persecutionis dies, miles Christi praeceptis ejus et monitis eruditus non expavescit ad pugnam, sed paratus est ad coronam. Opto vos, fratres charissimi, semper bene valere.
 
 ### EPISTOLA LVII.(Erasm., I, 1. Pamel., Rigalt., Baluz., LVII. Paris., LVI. Oxon., Lips., LV.) AD CORNELIUM IN EXILIO, DE EJUS CONFESSIONE.
 
 
-[0358A] {#pl.4.0358a}
+[358A] {#pl.4.358a}
 EPISTOLA LVII.(Erasm., I, 1. Pamel., Rigalt., Baluz., LVII. Paris., LVI. Oxon., Lips., LV.) AD CORNELIUM IN EXILIO, DE EJUS CONFESSIONE.
 
 
-[0358B] {#pl.4.0358b}
+[358B] {#pl.4.358b}
 ARGUMENTUM.-- Laudat Cyprianus in Cornelio et plebe ejus confessionem nominis Christi ad exilium usque, hortaturque ad constantiam et mutuas pro invicem orationes, tum ob instantem certaminis diem in hac vita, tum post obitum. Meminit autem hujus epistolae Damasus in vita Cornelii, utpote propter quam calumnia facta, occasionem necis sumpserit tyrannus.
 (Pontificiis tom. III. Epistolis haec Cypriani merito adjungitur.)
 
@@ -1001,7 +1000,7 @@ ARGUMENTUM.-- Laudat Cyprianus in Cornelio et plebe ejus confessionem nominis Ch
 ARGUMENTUM.-- Gratulatur Lucio Cyprianus cum collegis de reditu ab exilio, docens dilatam martyria gloriam non minuere. Deinde, indicans divinitus contigisse Cornelii martyrium et Lucii exilium, ad confundendos Novatianos, praedicit illi instans martyrium; ita Deo ordinante, ut non foris, sed apud suos consummaretur ejus martyrium.
 
 
-[0359A] {#pl.4.0359a}
+[359A] {#pl.4.359a}
 (Vid. not. ad Epist. praeced.)
 
 ### 97 EPISTOLA LIX.(Erasm., III, 8. Pamel., Rigalt., Baluz., LIX. Paris., LVIII. Oxon., Lips., LXIV. Routh., rell. scr. III, p. 74 et 116.) AD FIDUM, DE INFANTIBUS BAPTIZANDIS.
@@ -1009,322 +1008,322 @@ ARGUMENTUM.-- Gratulatur Lucio Cyprianus cum collegis de reditu ab exilio, docen
 ARGUMENTUM-- hujus epistolae praecipuum paucis indicat D. Augustinus, Epistola XXVIII ad Hieronymum: « Beatus Cyprianus, inquit, non aliquod decretum condens novum, sed Ecclesiae fidem firmissimam servans, ad corrigendum eos qui putabant ante octavum diem nativitatis non esse parvulum baptizandum, mox natum rite baptizari posse, cum suis quibusdam coepiscopis, censuit. Obiter tamen sub principium pacem Victori cuidam, quamvis contra decreta synodorum de lapsis datam, non revocat, sed Therapio episcopo ne deinceps id faciat interdicit. » E quo loco satis constat scriptam hanc epistolam post utramque synodum de lapsis quarum supra mentio Epistola LIV. Verum an paulo post, an longo post tempore, incertum est; in pace tamen scriptam contextus indicat.
 
 
-[0359B] {#pl.4.0359b}
+[359B] {#pl.4.359b}
 (Haec epistola supra recensetur inter acta conciliorum Carthaginiensium quae sub S. Cypriano habita fuere.)
 
 ### 99 EPISTOLA LX.(Pamel., Rigalt., Baluz., LX. Paris., LIX. Oxon., Lips., LXII.) AD EPISCOPOS NUMIDAS, DE REDEMPTIONE FRATRUM EX CAPTIVITATE BARBARORUM.
 771 99 EPISTOLA LX.(Pamel., Rigalt., Baluz., LX. Paris., LIX. Oxon., Lips., LXII.) AD EPISCOPOS NUMIDAS, DE REDEMPTIONE FRATRUM EX CAPTIVITATE BARBARORUM.
 
 
-[0359C] {#pl.4.0359c}
+[359C] {#pl.4.359c}
 ARGUMENTUM.-- Deplorata sub initium captivitate fratrum, Cyprianus sibi per episcopos Numidas nuntiata, mittere se dicit sestertiorum centum millia, adscriptis nominibus singulorum tum fratrum et sororum, tum collegarum, qui aliquid contribuerant. Verisimile est autem factam hanc captivitatem ab illis Barbaris, contra quos Decius in bellum profectus, interfectus est. Primi autem recens ediderunt hanc epistolam Manutius et Morelius.
 772 I. Cyprianus Januario, Maximo, Proculo, Victori, Modiano, Nemesiano, Nampulo, et Honorato fratribus salutem. Cum maximo animi nostri gemitu et non sine lacrymis legimus litteras vestras, fratres charissimi, quas ad nos, pro dilectionis vestrae sollicitudine, de fratrum nostrorum et sororum captivitate fecistis. Quis enim non doleat in ejusmodi casibus, aut quis non dolorem fratris sui suum proprium non computet, cum loquatur apostolus Paulus et dicat: Si patitur unum membrum, compatiuntur et caetera membra; si laetatur membrum unum, collaetantur et caetera membra. (I Cor. XII, 26) . Et alio loco: Quis infirmatur, inquit, et non ego infirmor (II Cor. II, 29) ? Quare nunc et nobis captivitas fratrum nostra captivitas computanda est, et periclitantium dolor pro nostro dolore numerandus est, cum sit scilicet adunationis nostrae corpus unum, et non tantum dilectio, sed et religio instigare nos debeat et confortare ad fratrum membra redimenda.
 
 
-[0360B] {#pl.4.0360b}
+[360B] {#pl.4.360b}
 773 II. Nam, cum denuo apostolus Paulus dicat, Nescitis quia templum Dei estis, et Spiritus Dei habitat in vobis (I Cor. III, 16) ? etiamsi charitas nos minus adigeret ad opem fratribus ferendam, considerandum tamen hoc in loco fuit Dei templa esse quae capta sunt, nec pati nos longa cessatione et neglecto dolore debere ut diu Dei templa captiva sint, sed quibus possumus viribus elaborare et velociter gerere ut Christum judicem et Dominum et Deum 100 nostrum promereamur obsequiis nostris. Nam, cum dicat Paulus apostolus, Quotquot in Christo baptizati estis, Christum induistis (Gal. III, 27) , in captivis fratribus nostris contemplandus est Christus, et redimendus de periculo captivitatis qui nos redemit de periculo mortis; ut qui nos de diaboli faucibus exuit, nunc ipse qui manet et habitat in nobis, de barbarorum manibus exuatur, et redimatur nummaria quantitate qui nos cruce redemit et sanguine; qui idcirco haec fieri interim patitur ut fides nostra tentetur an faciat unusquisque pro altero quod pro se fieri vellet, si apud barbaros teneretur ipse captivus. Quis enim, non humanitatis memor et mutuae dilectionis admonitus, si pater est, illic esse nunc filios suos computet, si maritus est, uxorem suam illic captivam teneri cum dolore pariter ac pudore vinculi maritalis existimet? Quantus vero communis omnibus nobis moeror atque cruciatus est de periculo virginum quae illic tenentur! pro quibus non tantum libertatis, sed et pudoris jactura plangenda est, nec tam vincula barbarorum quam lenonum et lupanarium stupra deflenda sunt, ne membra Christo dicata et in aeternum continentiae honore pudica virtute devota insultantium libidine et contagione foedentur.
 
 
-[0361A] {#pl.4.0361a}
+[361A] {#pl.4.361a}
 774 III. Quae omnia istic, secundum litteras vestras, fraternitas nostra cogitans et dolenter examinans, prompte omnes et libenter ac largiter subsidia nummaria fratribus contulerunt, semper quidem secundum fidei suae firmitatem ad opus Dei proni, nunc tamen magis ad opera salutaria contemplatione tanti doloris accensi. Nam, cum Dominus in Evangelio suo dicat, Infirmus fui, et visitastis me, quanto nunc quoque cum majore operis nostri mercede dicturus est: Captivus fui, et redemistis me (Matth. XXV, 36) . Et cum denuo dicat, In carcere fui, et venistis ad me, quanto plus est cum coeperit dicere: « In carcere captivitatis fui, et clausus et vinctus apud barbaros jacui, et de carcere illo servitutis liberastis me, » cum judicii dies venerit praemium de Domino recepturi? Denique maximas vobis gratias agimus quod nos vestrae sollicitudinis et tam bonae ac necessariae operationis participes esse voluistis, ut offerretis nobis agros uberes, in quibus spei nostrae semina mitteremus, expectaturi messem de amplissimis fructibus qui de hac coelesti et salutari operatione proveniunt. Misimus autem sestertia centum millia nummorum, quae istic in ecclesia cui de Domini indulgentia praesumus, cleri et plebis apud nos consistentis collatione collecta sunt, quae vos illic pro vestra diligentia dispensabitis.
 
 
-[0361B] {#pl.4.0361b}
+[361B] {#pl.4.361b}
 775 IV. Et optamus quidem nihil tale de caetero fieri et fratres nostros, Domini majestate protectos, ab ejusmodi periculis incolumes reservari. Si tamen, ad explorandam nostri animi charitatem et examinandam nostri pectoris fidem, tale aliquid acciderit, nolite cunctari nuntiare haec nobis litteris vestris, pro certo habentes ecclesiam nostram et fraternitatem istic universam ne haec ultra fiant precibus orare; si facta fuerint, libenter et largiter subsidia praestare. Ut autem fratres nostros ac sorores, qui ad hoc opus tam necessarium prompte ac libenter operati sunt, ut semper operentur, in mente habeatis in orationibus vestris, et eis vicem boni operis in sacrificiis et precibus repraesentetis, subdidi nomina singulorum, sed et collegarum quoque et consacerdotum nostrorum, qui et ipsi, cum praesentes essent, et suo et plebis suae nomine quaedam pro viribus contulerunt, nomina addidi; et praeter quantitatem propriam nostram, eorum quoque summulas significavi et misi, quorum omnium secundum quod fides et charitas 101 exigit, in orationibus et precibus vestris meminisse debetis. Optamus vos, fratres charissimi, semper bene valere et nostri meminisse.
 
 ### EPISTOLA LXI.(Erasm., I, 10. Pamel., Rigalt., Baluz., LXI. Paris., LX Oxon., Lips., II.) AD EUCHRATIUM, DE HISTRIONE.
 
 
-[0362A] {#pl.4.0362a}
+[362A] {#pl.4.362a}
 776 EPISTOLA LXI.(Erasm., I, 10. Pamel., Rigalt., Baluz., LXI. Paris., LX Oxon., Lips., II.) AD EUCHRATIUM, DE HISTRIONE.
 
 
-[0362B] {#pl.4.0362b}
+[362B] {#pl.4.362b}
 ARGUMENTUM.-- Histrionem, si in turpi artificio persistat, communicare prohibet in ecclesia. Neque vero excusari debere quod ipse histrionicam non exerceat, quamdiu illam alios docet; aut ob rei familiaris inopiam, cum ecclesiae sumptibus illi alimenta praestari possint; atque adeo, si Ecclesiae Euchratii bona non sufficiant, Carthaginem monet ut veniat.
 777 I. Cyprianus Euchratio fratri salutem. Pro dilectione mutua et verecundia tua, consulendum me existimasti, frater charissime, quid mihi videatur de histrione quodam, qui, apud vos constitutus, in ejusdem adhuc artis suae dedecore perseverat, et magister et doctor non erudiendorum sed perdendorum puerorum, id quod male didicit caeteris quoque insinuat, an talis debeat communicare nobiscum. Quod puto ego nec majestati divinae nec evangelicae disciplinae congruere, ut pudor et honor Ecclesiae tam turpi et infami contagione foedetur. Nam, cum in Lege 778 prohibeantur viri 779 induere muliebrem vestem et maledicti ejusmodi judicentur, quanto majoris est criminis, non tantum muliebria indumenta accipere, sed et gestus quoque turpes et molles et muliebres magisterio impudicae artis exprimere?
 
 
-[0363A] {#pl.4.0363a}
+[363A] {#pl.4.363a}
 780 II. Nec excuset se quisquam si a theatro ipse cessaverit, cum tamen hoc caeteros doceat. Non potest enim videri cessasse qui vicarios substituit et qui pro se uno plures succedaneos suggerit, contra institutionem Dei, erudiens et docens quemadmodum masculus frangatur 781 in feminam et sexus arte mutetur, et diabolo divinum plasma maculanti per corrupti atque enervati corporis delicta placeatur. Quod si penuriam talis et necessitatem paupertatis obtendit, potest, inter caeteros qui alimentis Ecclesiae sustinentur, hujus quoque necessitas adjuvari, si tamen contentus sit frugalioribus sed innocentibus 782 cibis. Nec putet salario se esse redimendum ut a peccatis cesset, quando hoc non nobis sed sibi praestet. Caeterum, quantum velit 783 inde quaerat qualis quaestus est qui de convivio Abraham et Isaac et Jacob homines rapit, et, male ac perniciose in saeculo saginatos, ad aeternae famis ac sitis supplicia deducit. Et ideo, quantum potes, ab hac eum pravitate et dedecore ad viam innocentiae atque ad spem vitae aeternae revoca, ut sit contentus Ecclesiae sumptibus, parcioribus quidem, sed salutaribus. Quod si illic ecclesia non sufficit ut laborantibus praestet alimenta, poterit se ad nos transferre, et hic quod 784 sibi ad victum atque ad vestitum necessarium fuerit accipere, nec alios extra ecclesiam mortalia docere, sed ipse salutaria in ecclesia discere. Opto te, frater charissime, semper bene valere.
 
 ### 102 EPISTOLA LXII.(Erasm., I, 11. Pamel., Rigalt., Baluz., LXII. Paris., LXII. Oxon., Lips., IV.) AD POMPONIUM, DE VIRGINIBUS.
 
 
-[0364A] {#pl.4.0364a}
+[364A] {#pl.4.364a}
 102 EPISTOLA LXII.(Erasm., I, 11. Pamel., Rigalt., Baluz., LXII. Paris., LXII. Oxon., Lips., IV.) AD POMPONIUM, DE VIRGINIBUS.
 ARGUMENTUM.-- Cyprianus cum collegis aliquot Pomponio collegae respondet, virgines quae statum continenter et firmiter tenere decreverant, repertas tamen postea in eodem lecto cum masculis, si virgines adhuc repertae fuerint, communione recepta, admittendas ad Ecclesiam; sin secus, cum non mariti sed Christi sint adulterae, ad plenam poenitentiam cogendas; quae vero obstinatae perseverant de Ecclesia ejiciendas: obiter interjiciens disciplinae genus quo contineri possint in officio virgines, et quaedam de excommunicandi potestate in Ecclesia.
 
 
-[0364B] {#pl.4.0364b}
+[364B] {#pl.4.364b}
 785 I. Cyprianus, Caecilius, Victor, Sedatus, Tertullus, cum presbyteris qui praesentes aderant, Pomponio fratri salutem. Legimus litteras tuas, frater charissime, quas per Paconium fratrem nostrum misisti, postulans et desiderans ut tibi rescriberemus quid nobis de iis virginibus videatur quae cum semel statum suum continenter et firmiter tenere decreverint, detectae sint postea in eodem lecto pariter mansisse cum masculis, ex quibus unum diaconum esse dicis, plane easdem quae se cum viris dormisse confessae sint asseverare se integras esse. Circa quam rem, quoniam consilium nostrum desiderasti, scias nos ab evangelicis et apostolicis traditionibus non recedere quominus fratribus et sororibus nostris constanter et fortiter consulatur 786 , et per omnes utilitatis et salutis vias ecclesiastica disciplina servetur 787 , cum Dominus loquatur et dicat: Et dabo vobis pastores secundum cor meum, et pascent vos pascentes cum disciplina (Hier. III, 15) ; et iterum scriptum sit, Disciplinam qui abjicit infelix est (Sap. III, 11) ; et in Psalmis quoque Spiritus sanctus admoneat et instruat dicens: Continete disciplinam, ne forte irascatur Dominus, et pereatis a via recta, cum exarserit cito ira ejus super vos (Psal. II, 12) .
 
 
-[0365A] {#pl.4.0365a}
+[365A] {#pl.4.365a}
 788 II. Primo igitur in loco, frater charissime, et praepositis et plebi nihil aliud elaborandum est quam ut qui Deum timemus, cum omni observatione disciplinae divina praecepta teneamus, nec patiamur errare fratres nostros et pro arbitrio et ructu suo vivere, sed ad vitam singulis fideliter consulere, nec pati virgines cum masculis habitare; non dico simul dormire, sed nec simul vivere, quando et sexus infirmus et aetas adhuc lubrica per omnia fraenari a nobis et regi debeat, ne diabolo insidienti et saevire cupienti ad nocendum detur occasio, quando et Apostolus dicat: Nolite locum dare diabolo (Ephes. IV, 27) . Liberanda est vigilanter de periculosis locis navis, ne inter scopulos et saxa frangatur. Exuenda est velociter de incendio sarcina prius quam flammis supervenientibus concremetur; nemo diu tutus 789 est periculo proximus; nec evadere diabolum 790 servus Dei poterit, qui se diaboli laqueis implicavit. Intercedendum est cito talibus ut separentur dum adhuc separari innocentes possunt, quia dividi postmodum nostra intercessione non poterunt postea quam conscientia gravissima cohaeserunt. Denique, quam graves multorum ruinas hinc fieri videmus, et per hujusmodi illicitas et periculosas conjunctiones corrumpi plurimas virgines cum summo animi nostri dolore conspicimus. Quod si ex fide se Christo dicaverunt, pudicae 791 et castae sine ulla fabula perseverent, et ita fortes et stabiles praemium virginitatis expectent. Si autem perseverare nolunt vel non possunt, melius est ut nubant quam in ignem delictis suis 792 cadant. Certe nullum fratribus aut sororibus scandalum faciant, cum scriptum sit: Si cibus scandalizat fratrem, non manducabo carnem in saeculum 793 , ne fratrem scandalizem (I Cor. VIII, 13) .
 
 
-[0367A] {#pl.4.0367a}
+[367A] {#pl.4.367a}
 794 III. Nec aliqua putet se posse 795 hac excusatione defendi quod et inspici et probari possit an virgo sit, cum et manus obstetricum et oculi saepe fallantur, et si incorrupta inventa fuerit 103 virgo ea parte sui qua mulier potest esse, potuerit tamen ex alia corporis parte peccasse quae corrumpi potest et tamen inspici non potest. Certe ipse concubitus, ipse complexus, ipsa confabulatio et inosculatio, et conjacentium duorum turpis et foeda dormitio, quantum dedecoris et criminis confitetur! Si superveniens maritus sponsam suam jacentem cum altero videat, nonne indignatur et fremit et per zeli dolorem fortassis et gladium in manum sumit? Quid Christus et Dominus et judex noster, cum virginem suam sibi dicatam et sanctitati suae destinatam jacere cum altero cernit, quam indignatur et irascitur, et quas poenas incestis ejusmodi conjunctionibus comminatur, cujus ut gladium spiritalem et venturum judicii diem unusquisque fratrum possit evadere omni consilio providere et elaborare debemus? Et cum omnes omnino disciplinam tenere oporteat, multo magis praepositos et diaconos curare hoc fas est, qui exemplum et documentum caeteris de conversatione et moribus suis praebeant. Quomodo enim possunt integritati et continentiae praeesse, si ex ipsis incipiant corruptelae et vitiorum magisteria procedere?
 
 
-[0369B] {#pl.4.0369b}
+[369B] {#pl.4.369b}
 796 IV. Et idcirco consulte et cum vigore fecisti, frater charissime, abstinendo diaconum qui cum virgine saepe mansit, sed et caeteros qui cum virginibus dormire consueverant. Quod si poenitentiam hujus illiciti concubitus sui egerint et a se invicem recesserint, inspiciantur interim virgines ab obstetricibus diligenter; et, si virgines inventae fuerint, accepta communicatione, ad Ecclesiam admittantur, hac tamen interminatione, ut si ad eosdem masculos postmodum reversae fuerint, aut si cum eisdem in una domo et sub eodem tecto simul habitaverint, graviore censura ejiciantur, nec in Ecclesiam postmodum tales facile recipiantur. Si autem de eis aliqua corrupta fuerit deprehensa, agat poenitentiam plenam, quia quae hoc crimen admisit, non mariti, sed Christi adultera est, et ideo aestimato justo tempore postea, exomologesi facta, ad Ecclesiam redeat. Quod si obstinate perseverant, nec se ab invicem separant, sciant se cum hac sua impudica obstinatione numquam a nobis admitti in Ecclesiam posse, ne exemplum caeteris ad ruinam delictis suis facere incipiant. Nec putent sibi vitae aut salutis constare rationem si episcopis et sacerdotibus obtemperare noluerint, cum in Deuteronomio Dominus Deus dicat: Et homo quicumque fecerit in superbia, ut non exaudiat sacerdotem aut judicem quicumque fuerit in diebus illis, morietur homo ille, et omnis populus cum audierit timebit, et non agent impie etiam nunc (Deut. XVII, 12, 13) . Interfici Deus jussit sacerdotibus suis non obtemperantes et judicibus a se ad tempus constitutis non obaudientes 797 . Et tunc quidem gladio occidebantur, quando adhuc et circumcisio carnalis manebat. Nunc autem, quia circumcisio spiritalis esse apud fideles servos Dei coepit, spiritali gladio superbi et contumaces necantur dum de Ecclesia ejiciuntur. Neque enim vivere foris possunt, cum domus Dei una sit, et nemini salus esse nisi in Ecclesia possit. Indisciplinatos autem perire, dum non audiunt nec obtemperant salubribus praeceptis, testatur Scriptura divina quae dicit: Non diligit indisciplinatus castigantem se. Qui autem oderunt correptiones, consumentur turpiter (Prov. XV, 12, 10) .
 
 
-[0371B] {#pl.4.0371b}
+[371B] {#pl.4.371b}
 798 V. Ergo, ne indisciplinati consumantur et pereant da operam, frater charissime, ut, quantum potes, consiliis salutaribus 799 fraternitatem regas et singulis ad salutem suam consulas. Arcta et angusta est via per quam ingredimur ad vitam, sed summus et magnus est fructus cum 104 pervenimus ad gloriam 800 . Qui se semel castraverunt propter regnum coelorum, Deo per omnia placeant, nec sacerdotes Dei aut Ecclesiam Domini scandalo suae pravitatis offendant 801 . Et si ad praesens a nobis quidam ex fratribus nostris contristari videntur, nos tamen in salubri persuasione maneamus, scientes et Apostolum dixisse: Ergo ego inimicus factus vobis sum verum dicens vobis (Gal. IV, 16) ? Quod si obtemperaverint nobis, lucrati sumus fratres, et eos ad salutem pariter et dignitatem nostro sermone formavimus. Si autem quidam de perversis obtemperare noluerint, sequamur eumdem Apostolum dicentem: Si hominibus placerem, Christi servus non essem (Gal. I, 10) . Si quibusdam suadere non possumus ut eos Christo placere faciamus, nos certe, quod nostrum est, Christo Domino et Deo nostro, praecepta ejus servando, placeamus. Opto te, frater charissime ac desiderantissime, in Domino bene valere.
 
 ### EPISTOLA LXIII.(Erasm., II, 3. Pamel., Rigalt., Baluz., LXIII. Paris., LXII Oxon., Lips., LXIII.) AD CAECILIUM DE SACRAMENTO DOMINICI CALICIS.
 
 
-[0372A] {#pl.4.0372a}
+[372A] {#pl.4.372a}
 802 EPISTOLA LXIII.(Erasm., II, 3. Pamel., Rigalt., Baluz., LXIII. Paris., LXII Oxon., Lips., LXIII.) AD CAECILIUM DE SACRAMENTO DOMINICI CALICIS.
 
 
-[0372B] {#pl.4.0372b}
+[372B] {#pl.4.372b}
 ARGUMENTUM.-- Docet Cyprianus, contra aquarios, in calice Dominico non aquam solam, sed vinum aqua mixtum esse offerendum; per eam in Scripturis Baptismum, minime vero Eucharistiam designari. Typis ex Veteri Testamento sumptis, usus vini in Sacramento corporis Dominici illustratur, populumque christianum per aquae symbolum intelligi declaratur.
 
 
-[0373A] {#pl.4.0373a}
+[373A] {#pl.4.373a}
 803 I. Cyprianus Caecilio fratri salutem. Quamquam sciam, frater charissime, episcopos plurimos, ecclesiis Dominicis in toto mundo divina dignatione praepositos, evangelicae verita tis ac Dominicae traditionis tenere rationem, nec ab eo quod Christus magister et praecepit et gessit humana et novella institutione 804 decedere; tamen, quoniam quidam, vel ignoranter vel simpliciter, in calice Dominico sanctificando et plebi ministrando non hoc faciunt quod Jesus Christus Dominus et Deus noster, sacrificii hujus auctor et doctor fecit et docuit, religiosum pariter ac necessarium duxi has 805 ad vos litteras facere; ut, si quis in isto errore adhuc tenetur 806 , veritatis luce perspecta, ad radicem atque originem traditionis Dominicae revertatur. Nec nos putes, frater charissime, nostra et humana conscribere aut ultronea voluntate hoc nobis audacter assumere, cum mediocritatem nostram semper humili et verecunda moderatione teneamus. Sed quando aliquid Deo inspirante et mandante praecipitur, necesse est Domino servus fidelis obtemperet, excusatus apud omnes quod nihil sibi arroganter assumat, qui offensam Domini timere compellitur, nisi faciat quod jubetur.
 
 
-[0374A] {#pl.4.0374a}
+[374A] {#pl.4.374a}
 807 II. Admonitos autem nos scias 808 ut in calice offerendo Dominica traditio servetur, neque aliud fiat a nobis quam quod pro nobis Dominus prior fecerit, ut calix qui in commemorationem ejus offertur, mixtus vino offeratur. Nam cum dicat Christus, Ego sum vitis vera (Joa. XV, 1) , sanguis Christi non aqua est utique, sed vinum. Nec potest videri sanguis ejus, quo redempti et vivificati sumus, esse in calice quando vinum desit calici, quo Christi sanguis ostenditur, qui Scripturarum omnium sacramento ac testimonio praedicetur 809 .
 
 
-[0375A] {#pl.4.0375a}
+[375A] {#pl.4.375a}
 810 III. Invenimus enim et in Genesi circa sacramentum in Noe hoc idem praecucurrisse et figuram Dominicae passionis illic extitisse quod vinum bibit, quod inebriatus est (Gen. IX, 21) , quod in domo sua nudatus est, quod fuit recubans nudis et patentibus femoribus, quod nuditas illa patris a medio filio denotata est et foras nuntiata, a duobus vero, majore et minore, contecta, et caetera quae necesse non est exequi, cum satis sit hoc solum 105 complecti, quod Noe, typum futurae veritatis ostendens, non aquam sed vinum biberit, et sic imaginem Dominicae passionis expresserit.
 
 
-[0375B] {#pl.4.0375b}
+[375B] {#pl.4.375b}
 811 IV. Item in sacerdote Melchisedech sacrificii Dominici 812 sacramentum praefiguratum videmus, secundum quod Scriptura divina testatur et dicit: Et Melchisedeh, rex Salem, protulit panem et vinum (Gen. XIV, 18) . Fuit autem sacerdos Dei summi, et benedixit Abraham. Quod autem Melchisedech typum Christi portaret, declarat in Psalmis Spiritus sanctus ex persona Patris ad Filium dicens: Ante luciferum genui te. Tu es sacerdos in aeternum secundum ordinem Melchisedech (Psal. CIX, 4, 5) . Qui ordo utique hic est de sacrificio illo veniens et inde descendens, quod Melchisedech sacerdos Dei summi fuit, quod panem et vinum obtulit, quod Abraham benedixit. Nam quis magis sacerdos Dei summi quam Dominus noster Jesus Christus, qui sacrificium Deo Patri obtulit, et obtulit hoc idem quod Melchisedech obtulerat, id est panem et vinum, suum scilicet corpus et sanguinem? Et circa Abraham benedictio illa praecedens ad nostrum populum pertinebat. Nam, si Abraham Deo credidit et deputatum est 813 ei ad justitiam (Gen. XV, 6.) , utique quisquis Deo credit et fide vivit, justus invenitur, et jam pridem in Abraham fideli benedictus et justificatus ostenditur, sicut beatus apostolus Paulus probat dicens: Credidit Abraham Deo, et deputatum 814 est ei ad justitiam (Gal. III, 6, 7) . Cognoscitis ergo quia qui ex fide sunt, hi sunt filii Abrahae. Providens autem Scriptura quia ex fide justificat gentes Deus, praenuntiavit Abrahae quia benedicentur in illo omnes gentes (Gen. XII, 3) . Igitur qui ex fide sunt benedicti sunt cum fideli Abraham. Unde in Evangelio invenimus de lapidibus excitari, id est de gentibus colligi filios Abrahae (Matth. III, 9) . Et cum Zachaeum laudaret Dominus, respondit et dixit: Salus hodie domui huic facta est, quia et hic filius est Abrahae (Luc. XIX, 9) . Ut ergo in Genesi per Melchisedech sacerdotem benedictio circa Abraham posset rite celebrari, praecedit ante imago sacrificii Christi, 815 in pane et vino scilicet constituta; quam rem perficiens et adimplens Dominus panem et calicem mixtum vino obtulit, et qui est plenitudo veritatis veritatem praefiguratae imaginis adimplevit.
 
 
-[0377B] {#pl.4.0377b}
+[377B] {#pl.4.377b}
 816 V. Sed et per Salomonem Spiritus sanctus typum Dominici sacrificii 817 ante praemonstrans 818 immolatae hostiae et panis et vini sed et altaris et Apostolorum faciens mentionem, Sapientia, inquit, aedificavit sibi domum, et subdidit columnas septem. Mactavit suas hostias, miscuit in cratera vinum suum, et paravit mensam suam. Et misit servos suos, convocans cum excelsa praedicatione ad crateram dicens: Qui est insipiens declinet ad me. Et egentibus sensu dixit: Venite, edite de meis panibus, et bibite vinum quod miscui vobis (Prov. IX, 1-5) . Vinum mixtum declarat, id est calicem Domini aqua et vino mixtum prophetica voce praenuntiat, ut appareat in passione Dominica id esse gestum quod fuerat ante praedictum.
 
 
-[0378A] {#pl.4.0378a}
+[378A] {#pl.4.378a}
 819 VI. In benedictione quoque Judae hoc idem significatur, ubi et illic Christi figura exprimitur, quod a fratribus suis laudari et adorari haberet, quod inimicorum dorsa cedentium atque fugientium manibus, quibus crucem pertulit et mortem vicit, compressurus fuisset, quodque ipse sit leo de tribu Juda, et recubet dormiens 820 in passione, et surgat, et sit ipse spes gentium. Quibus Scriptura divina adjungit et dicit: Lavabit in vino stolam suam et in sanguine uvae amictum suum (Gen. XLIX, 11) . Quando autem sanguis uvae dicitur, quid aliud quam vinum calicis Dominici sanguinis ostenditur?
 
 
-[0378B] {#pl.4.0378b}
+[378B] {#pl.4.378b}
 VII. Necnon et apud Esaiam hoc idem Spiritus sanctus de Domini passione testatur dicens: Quare rubicunda 106 sunt vestimenta tua, et indumenta tua velut a calcatione torcularis pleni et percalcati (Isa. LXIII, 2) ? Numquid rubicunda vestimenta aqua potest facere, aut in torculari aqua est quae pedibus calcatur vel praelo exprimitur? Vini utique mentio 821 ideo ponitur ut Domini sanguis intelligatur 822 , et quod in calice Dominico postea manifestatum est Prophetis annuntiantibus praediceretur 823 . Torcularis quoque calcatio et pressura taxatur, quia, quomodo ad potandum vinum veniri non potest nisi botrus calcetur ante et prematur, sic nec nos sanguinem Christi possemus bibere 824 , nisi Christus calcatus prius fuisset et pressus, et calicem prior 825 biberet, in quo 826 credentibus propinaret.
 
 
-[0379A] {#pl.4.0379a}
+[379A] {#pl.4.379a}
 827 VIII. Quotiescumque autem aqua sola in Scripturis sanctis nominatur, Baptisma praedicatur, ut apud Esaiam significari videmus: Nolite, inquit, priora meminisse et antiqua nolite reputare: ecce ego facio nova quae nunc orientur, et cognoscetis 828 , et faciam in deserto viam, et flumina in loco inaquoso 829 adaquare genus meum electum, plebem meam, quam acquisivi, ut virtutes meas exponeret (Isa. XLIII, 18-21) . Praenuntiavit illic per prophetam Deus quod apud Gentes in locis quae inaquosa prius fuissent, flumina postmodum redundarent et electum genus Dei, id est per generationem Baptismi filios Dei factos, adaquarent. Item, denuo praecanitur et ante praedicitur Judaeos, si sitierint et Christum quaesierint, apud nos esse potaturos, id est Baptismi gratiam consecuturos: Si sitierint, inquit, per deserta adducet illos, 830 aquam de petra producet illis, findetur petra, et fluet aqua, et bibet 831 plebs mea (Isa. XLVIII, 21) . Quod in Evangelio adimpletur, quando Christus, qui est petra, finditur ictu lanceae in passione: qui et admonens quid per prophetam sit ante praedictum clamat et dicit: Si quis sitit, veniat et bibat. Qui credit in me, sicut Scriptura dicit 832 , flumina de ventre ejus fluent aquae vivae (Joan. VII, 37-39) . Atque, ut magis posset esse manifestum quia non de calice sed de Baptismo illic loquitur Dominus, addidit Scriptura dicens: Hoc autem dixit de Spiritu quem accepturi erant qui in eum credebant. Per Baptisma enim Spiritus sanctus accipitur, et sic a baptizatis et Spiritum sanctum consecutis ad bibendum calicem Domini pervenitur. Neminem autem moveat quod, cum de Baptismo loquatur Scriptura divina, sitire nos dicit et bibere, quando et Dominus in Evangelio dicat: Beati esurientes et sitientes justitiam (Matth. V, 6) ; quia quod avida et sitienti cupiditate suscipitur, plenius et uberius hauritur. Sicut et alio loco ad Samaritanam mulierem Dominus loquitur dicens 833 : Omnis qui biberit ex aqua ista, sitiet iterum: qui autem biberit ex aqua quam ego dedero, non sitiet in aeternum (Joan. IV, 13, 14) . Quo et ipsum Baptisma salutaris aquae significatur 834 , quod semel scilicet sumitur, nec rursus iteratur. Caeterum calix Domini in Ecclesia semper et sititur et bibitur.
 
 
-[0380B] {#pl.4.0380b}
+[380B] {#pl.4.380b}
 835 IX. Nec argumentis plurimis opus est, frater charissime, ut probemus appellatione aquae Baptisma significatum semper esse et sic nos intelligere debere 836 , quando Dominus adveniens Baptismi et Calicis manifestaverit veritatem, qui aquam illam fidelem, aquam vitae aeternae, praeceperit credentibus in Baptismo dari, calicem vero docuerit exemplo magisterii sui vini et aquae conjunctione misceri. Calicem etenim sub die passionis accipiens, benedixit et dedit discipulis suis dicens: Bibite ex hoc omnes. Hic est enim sanguis novi testamenti, qui pro multis effundetur in remissionem peccatorum. Dico vobis, non bibam amodo ex ista creatura vitis usque in diem illum quo vobiscum bibam novum vinum in regno Patris mei (Matth. XXXVI, 28, 29) . Qua in parte invenimus calicem mixtum fuisse quem Dominus obtulit 107 , et vinum fuisse quod sanguinem suum dixit. Unde apparet sanguinem Christi non offerri si desit vinum calici, nec sacrificium Dominicum 837 legitima sanctificatione celebrari nisi oblatio et sacrificium nostrum responderit passioni. Quomodo autem de creatura vitis novum vinum cum Christo in regno Patris bibemus, si in sacrificio Dei Patris et Christi vinum non offerimus, nec calicem Domini Dominica traditione miscemus?
 
 
-[0381A] {#pl.4.0381a}
+[381A] {#pl.4.381a}
 838 X. Beatus quoque apostolus Paulus, a Domino electus et missus et praedicator veritatis evangelicae constitutus, haec eadem in Epistola sua ponit dicens 839 : Dominus Jesus in qua nocte tradebatur accepit panem, et gratias egit 840 et fregit et dixit: Hoc est corpus meum quod pro vobis tradetur. Hoc facite in meam commemorationem. Simili modo 841 et calicem, postquam coenatum, est accepit dicens: Hic calix novum testamentum 842 est in meo sanguine. Hoc facite, quotiescumque biberitis, in meam commemorationem. Quotiescumque enim ederitis panem istum et calicem biberitis, mortem Domini annuntiabitis quoadusque veniat (I Cor. II, 23-26) . Quod si et a Domino praecipitur 843 , et ab Apostolo ejus hoc idem confirmatur et traditur, ut quotiescumque biberimus, in commemorationem Domini hoc faciamus quod fecit et Dominus, invenimus 844 non observari a nobis quod mandatum est, nisi eadem quae Dominus fecit nos quoque faciamus, et calicem Domini pari 845 ratione miscentes a divino magisterio non recedamus. Ab evangelicis autem praeceptis omnino recedendum non esse 846 , et eadem quae magister docuit et fecit discipulos quoque observare et facere debere, constantius et fortius alio in loco beatus Apostolus 847 docet dicens: Miror quod sic tam cito demutamini 848 ab eo qui vos vocavit ad gratiam, ad aliud evangelium, quod non est aliud, nisi si sunt aliqui qui vos conturbant et volunt convertere Evangelium Christi. Sed, licet aut nos aut Angelus de coelo aliter annuntiet praeterquam quod annuntiavimus vobis, anathema sit. Sicut praediximus, et nunc iterum dico: Si quis vobis annuntiaverit praeterquam quod accepistis, anathema sit (Gal. I, 6-9) .
 
 
-[0382A] {#pl.4.0382a}
+[382A] {#pl.4.382a}
 849 XI. Cum ergo neque ipse Apostolus neque Angelus de coelo annuntiare possit aliter aut docere praeterquam quod semel Christus docuit et Apostoli ejus annuntiaverunt, miror satis unde hoc usurpatum sit ut, contra evangelicam et apostolicam disciplinam, quibusdam in locis aqua offeratur in Dominico calice, quae sola Christi sanguinem non possit exprimere. Cujus rei sacramentum nec in Psalmis tacet Spiritus sanctus faciens mentionem dominici calicis et dicens: Calix tuus inebrians perquam optimus 850 (Psal. XXII, 5) . Calix autem qui inebriat, utique vino mixtus est 851 : neque enim aqua inebriare quemquam potest. Sic autem calix Dominicus inebriat ut et Noe in Genesi vinum bibens inebriatus est. Sed, quia ebrietas Dominici calicis et sanguinis non est talis qualis est ebrietas vini saecularis, cum diceret Spiritus sanctus in Psalmo, Calix tuus inebrians, addidit perquam optimus, quod scilicet calix Dominicus sic bibentes inebriat ut sobrios faciat, ut mentes ad spiritalem sapientiam redigat, ut a sapore isto saeculari ad intellectum Dei unusquisque resipiscat, et quemadmodum vino isto communi mens solvitur et anima relaxatur et tristitia omnis exponitur, ita, epotato 852 sanguine Domini et poculo salutari, exponatur memoria veteris hominis, et fiat oblivio conversationis pristinae saecularis, et moestum pectus ac triste, quod prius peccatis angentibus premebatur, divinae indulgentiae laetitia resolvatur; quod tunc demum potest laetificare in Ecclesia Domini bibentem, si quod bibitur 108 Dominicam teneat veritatem.
 
 
-[0383A] {#pl.4.0383a}
+[383A] {#pl.4.383a}
 853 XII. Quam vero perversum est quamque contrarium ut, cum Dominus in nuptiis de aqua vinum fecerit (Joan. II, 7) , nos de vino aquam faciamus, cum sacramentum quoque rei illius admonere et instruere nos debeat ut in sacrificiis Dominicis vinum potius offeramus. Nam, quia apud Judaeos defecerat gratia spiritalis, defecit et vinum: vinea enim Domini sabaoth domus erat Israël (Isa. V, 7) . Christus autem, docens et ostendens gentium populum succedere, et in locum quem Judaei perdiderant nos postmodum merito fidei pervenire, de aqua vinum fecit, id est, quod ad nuptias Christi et Ecclesiae, Judaeis cessantibus, plebs magis gentium conflueret et conveniret ostendit. Aquas namque populos significare 854 in Apocalypsi Scriptura divina declarat dicens: Aquae quas vidisti, super quas sedet meretrix illa, populi et turbae et gentes ethnicorum sunt et linguae (Apoc. XVII, 15) . Quod scilicet perspicimus et in sacramento calicis contineri.
 
 
-[0383B] {#pl.4.0383b}
+[383B] {#pl.4.383b}
 855 XIII. Nam, quia nos omnes portabat Christus, qui et peccata nostra portabat, videmus in aqua populum intelligi, in vino vero ostendi 856 sanguinem Christi. Quando autem in calice vino aqua miscetur, Christo populus adunatur, et credentium plebs ei in quem credidit copulatur et conjungitur. Quae copulatio et conjunctio aquae et vini sic miscetur in calice Domini ut commixtio illa non possit ab invicem separari. Unde et Ecclesiam, id est plebem in Ecclesia constitutam, fideliter et firmiter in eo quod credidit perseverantem, nulla res separare poterit a Christo quominus haereat semper et maneat individua dilectio. Sic autem in sanctificando calice 857 Domini offerri aqua sola non potest, quomodo nec vinum solum potest. Nam, si vinum tantum quis offerat, sanguis Christi incipit esse sine nobis: si vero aqua sit sola, plebs incipit esse sine Christo. Quando autem utrumque miscetur et adunatione confusa sibi invicem copulatur, tunc sacramentum spiritale et coeleste perficitur. Sic vero calix Domini non est aqua sola aut vinum solum, nisi utrumque sibi misceatur, quomodo nec corpus Domini potest esse farina sola aut aqua sola, nisi utrumque adunatum fuerit et copulatum et panis unius compage solidatum. Quo et ipso sacramento populus noster ostenditur adunatus; ut, quemadmodum grana multa in unum collecta et commolita et commixta panem unum faciunt, sic in Christo, qui est panis coelestis, unum sciamus esse corpus, cui conjunctus sit noster numerus et adunatus.
 
 
-[0384B] {#pl.4.0384b}
+[384B] {#pl.4.384b}
 858 XIV. Non est ergo, frater charissime, quod aliquis existimet sequendam esse quorumdam consuetudinem, si qui in praeteritum in calice Dominico aquam solam offerendam putaverunt. Quaerendum est enim ipsi quem sint secuti. Nam, si in sacrificio quod Christus obtulit, non nisi Christus sequendus est, utique id nos obaudire et facere oportet quod Christus fecit et quod faciendum esse mandavit, quando ipse in Evangelio dicat: Si feceritis quod mando vobis, jam non dico 859 vos servos, sed amicos (Joan. XV, 14, 15) . Et quod Christus debeat solus audiri, Pater etiam de coelo contestatur dicens: Hic est filius meus dilectissimus 860 in quo bene sensi, ipsum audite (Matth. XVII, 5) . Quare, si solus Christus audiendus est, non debemus attendere quid alius ante nos faciendum esse putaverit, sed quid qui ante omnes est Christus prior fecerit. Neque enim hominis consuetudinem sequi oportet, sed Dei veritatem, cum per Esaiam prophetam Deus loquatur et dicat: Sine causa autem colunt me, mandata et doctrinas hominum docentes (Isa. XXIX, 13) . Et iterum Dominus in Evangelio hoc idem repetat dicens: 109 Rejicitis mandatum Dei, ut traditionem vestram statuatis (Marc. VII, 13) . Sed et alio in loco ponit et dicit: Qui solverit unum ex mandatis istis minimis, et sic docuerit homines, minimus vocabitur in regno coelorum (Matth. V, 19) . Quod si nec minima de mandatis Dominicis licet solvere, quanto magis tam magna, tam grandia, tam ad ipsum Dominicae passionis et nostrae redemptionis sacramentum pertinentia fas non est infringere, aut in aliud quam quod divinitus institutum sit humana traditione mutare? Nam, si Jesus 861 Christus Dominus et Deus noster ipse est summus 862 sacerdos Dei Patris, et sacrificium Patri se ipsum primus obtulit 863 , et hoc fieri in sui commemorationem 864 praecepit, utique ille sacerdos vice Christi vere fungitur qui id quod Christus fecit imitatur, et sacrificium verum et plenum tunc offert in Ecclesia Deo Patri, si sic incipiat offerre secundum quod ipsum Christum videat obtulisse.
 
 
-[0386A] {#pl.4.0386a}
+[386A] {#pl.4.386a}
 865 XV. Caeterum omnis religionis et veritatis disciplina subvertitur, nisi id quod spiritaliter praecipitur fideliter reservetur 866 , nisi si in sacrificiis matutinis hoc quis veretur ne per saporem vini redoleat sanguinem Christi. Sic ergo incipit et a passione Christi in persecutionibus fraternitas retardari, dum in oblationibus discit de sanguine ejus et cruore confundi. Porro autem Dominus in Evangelio dicit: Qui confusus me fuerit, confundetur 867 eum Filius hominis. (Marc. VIII, 38) . Et Apostolus quoque loquitur dicens: Si hominibus placerem, Christi servus non essem (Gal. I, 10) . Quomodo autem possumus propter Christum sanguinem fundere, qui sanguinem Christi erubescimus bibere?
 
 
-[0386B] {#pl.4.0386b}
+[386B] {#pl.4.386b}
 868 XVI. An illa sibi aliquis contemplatione blanditur, quod, etsi mane aqua sola offerri videtur, tamen, cum ad coenandum venimus, mixtum calicem offerimus. Sed cum coenamus ad convivium nostrum plebem convocare non possumus, ut sacramenti veritatem fraternitate omni praesente celebremus. Atenim non mane, sed post coenam, mixtum calicem obtulit Dominus. Numquid ergo Dominicum post coenam celebrare debemus, ut sic mixtum calicem frequentandis dominicis offeramus? Christum offerre opportebat circa vesperam diei, ut hora ipsa sacrificii ostenderet occasum et vesperam mundi, sicut in Exodo scriptum est: Et occident illum omne vulgus synagogae filiorum Israel ad vesperam (Exod. XII, 6) . Et iterum in Psalmis: Allevatio manuum mearum sacrificium vespertinum (Psal. CXL, 2) . Nos autem resurrectionem Domini mane celebramus.
 
 
-[0387A] {#pl.4.0387a}
+[387A] {#pl.4.387a}
 869 XVII. Et quia passionis ejus mentionem in sacrificiis omnibus facimus (passio est enim Domini sacrificium quod offerimus), nihil aliud quam quod ille fecit facere debemus. Scriptura enim dicit: Quotiescumque enim ederitis panem istum et calicem istum biberitis, mortem Domini annuntiabitis quoadusque veniat (I Cor. II, 26) . Quotiescumque ergo calicem in commemorationem Domini et passionis ejus offerimus, id quod constat Dominum fecisse faciamus. Et viderit, frater charissime; si quis de antecessoribus nostris vel ignoranter vel simpliciter non hoc observavit et tenuit quod nos Dominus facere exemplo et magisterio suo docuit, potest simplicitati ejus de indulgentia Domini venia concedi. Nobis vero non poterit ignosci, qui nunc a Domino admoniti et instructi sumus ut calicem Dominicum vino mixtum, secundum quod Dominus obtulit, offeramus; et de hoc quoque ad collegas nostros litteras dirigamus, ut ubique lex evangelica et traditio Dominica servetur, et ab eo quod Christus et docuit et fecit non recedatur.
 
 
-[0387B] {#pl.4.0387b}
+[387B] {#pl.4.387b}
 870 XVIII. Quae ultra jam contemnere et in errore pristino perseverare, quid aliud est quam incurrere in objurgationem 110 Domini increpantis in Psalmo et dicentis: Ad quid exponis justificationes meas et assumis testamentum meum per os tuum? Tu autem odisti disciplinam, et abjecisti sermones meos retro. Si videbas furem, concurrebas ei, et inter moechos particulam ponebas (Psal. XLIX, 16-18) . Exponere enim justificationes et testamentum Domini, et non hoc idem facere quod fecerit Dominus, quid aliud est quam sermones ejus abjicere et disciplinam Dominicam contemnere, nec terrena sed spiritalia furta et adulteria committere, dum quis de evangelica veritate furatur Domini nostri verba et facta, corrumpit atque adulterat praecepta divina? Sicut apud Hieremiam scriptum est: Quid est, inquit, paleis ad triticum? Propter hoc ecce ego ad prophetas, dicit Dominus, qui furantur verba mea unusquisque a proximo suo, et seducunt populum meum in mendaciis suis et in erroribus suis (Hier. XXIII, 28, 30, 32) . Item apud eumdem alio loco: Et moechata est, inquit, in lignum et lapidem 871 , et in his omnibus non est reversa ad me (Hier. IX, 10) . Quod furtum et adulterium ne in nos etiam cadat cavere sollicite et timide ac religiose observare debemus. Nam, si sacerdotes Dei et Christi sumus, non invenio quem magis sequi quam Deum et Christum debeamus, quando ipse in Evangelio maxime dicat: Ego sum lumen saeculi. Qui me secutus fuerit, non ambulabit 872 in tenebris, sed habebit lumen vitae (Joan. VIII, 12) . Ne ergo in tenebris ambulemus, Christum sequi et praecepta ejus observare debemus, quia et ipse in alio loco, mittens Apostolos, dixit: Data est mihi omnis potestas in coelo et in terra. Ite ergo et docete omnes Gentes, tingentes eos in nomine Patris et Filii et Spiritus sancti, docentes eos observare omnia quaecumque praecepi 873 vobis (Matth. XXIII, 18-20) . Quare si in lumine Christi ambulare volumus, a praeceptis et monitis ejus non recedamus, agentes gratias quod, dum instruit in futurum quid facere debeamus, de praeterito ignoscit quod simpliciter erravimus. Et quia jam secundus ejus adventus nobis appropinquat, magis ac magis benigna ejus et larga dignatio corda nostra luce veritatis illuminat.
 
 
-[0388C] {#pl.4.0388c}
+[388C] {#pl.4.388c}
 874 XIX. Religioni igitur nostrae congruit et timori et ipsi loco atque officio sacerdotii nostri, frater charissime, in Dominico calice miscendo et offerendo custodire traditionis Dominicae veritatem, et quod prius apud quosdam videtur erratum, Domino monente, corrigere; ut, cum in claritate sua et majestate coelesti venire coeperit, inveniat nos tenere quod monuit, observare quod docuit, facere quod fecit. Opto te, frater charissime, semper bene valere.
 
 ### EPISTOLA LXIV.(Erasm., I, 7. Pamel., Rigalt., Baluz., LXIV. Pariss., LXIII. Oxon., Lips., LXV.) AD EPICTETUM ET PLEBEM ASSURITANORUM, DE FORTUNATIANO QUONDAM EORUM EPISCOPO.
 
 
-[0389A] {#pl.4.0389a}
+[389A] {#pl.4.389a}
 EPISTOLA LXIV.(Erasm., I, 7. Pamel., Rigalt., Baluz., LXIV. Pariss., LXIII. Oxon., Lips., LXV.) AD EPICTETUM ET PLEBEM ASSURITANORUM, DE FORTUNATIANO QUONDAM EORUM EPISCOPO.
 ARGUMENTUM.-- Monet Epictetum et plebem Assuritanorum ut Fortunatianum, quondam episcopum, sed lapsum, ad episcopatum redire non permittant; tum aliis de causis, tum quod statutum esset ne episcopi lapsi ad priorem gradum admitterentur.
 
 
-[0389B] {#pl.4.0389b}
+[389B] {#pl.4.389b}
 875 876 877 I. Cyprianus Epicteto fratri et plebi Assuras 878 consistenti salutem. Graviter et dolenter motus sum, fratres charissimi, quod cognoverim Fortunatianum quondam apud vos episcopum post gravem lapsum ruinae suae pro integro nunc agere velle et episcopatum sibi vindicare coepisse. Quae res contristavit me, primo propter ipsum, qui miser, vel diaboli tenebris in totum excoecatus, vel quorumdam sacrilega persuasione deceptus, cum debeat satisfacere et ad Dominum exorandum diebus ac noctibus lacrymis et111 orationibus et precibus incumbere, audet sibi adhuc sacerdotium quod prodidit vindicare, quasi post aras diaboli accedere ad altare Dei fas sit, aut non majorem in se iram et indignationem Domini in die judicii provocet, qui, cum fidei et virtutis dux fratribus esse non potuerit, perfidiae et audaciae et temeritatis magister existat, et qui non docuit fratres in praelio fortiter stare, doceat eos qui victi et prostrati sunt nec rogare, cum Dominus dicat: Illis fudistis libamina, et illis imposuistis sacrificia; super haec omnia ergo 879 non indignabor? dicit Dominus (Isa. LVII, 6) . Et alio loco: Sacrificans diis eradicabitur, nisi Domino soli (Exod. XXII, 19) . Item Dominus denuo loquitur et dicit: Adoraverunt eos quos fecerunt digiti eorum, et curvatus est homo et humiliatus est vir, et non laxabo illis (Isa. II, 8, 9) . In Apocalypsi quoque legimus iram Domini comminantis et dicentis: Si quis adorat bestiam et imaginem ejus, et accipit notam in fronte sua et in manu, bibet et ipse de vino irae Dei mixto in poculo irae ejus, et punietur igne et sulphure sub oculis sanctorum Angelorum et sub oculis Agni, et fumus de tormentis eorum in saecula saeculorum ascendet, nec habebunt requiem die ac nocte qui adorant bestiam et imaginem ejus (Apoc. XIV, 9-11) .
 
 
-[0390B] {#pl.4.0390b}
+[390B] {#pl.4.390b}
 880 II. Cum ergo haec tormenta, haec supplicia in die judicii Dominus comminetur iis qui diabolo obtemperant et idolis sacrificant, quomodo se putat posse agere pro Dei sacerdote qui obtemperavit et servivit diaboli sacerdotibus? aut quomodo putat manum suam transferri posse ad Dei 881 sacrificium et precem Domini quae captiva fuerit sacrilegio et crimini, quando in Scripturis divinis Deus ad sacrificium prohibeat accedere sacerdotes etiam in leviori crimine constitutos, et in Levitico dicat (XXI, 17) : Homo in quo fuerit vitium et macula non accedet offerre dona Deo. Item in Exodo (XIX, 22) : Et sacerdotes qui accedunt ad Dominum Deum sanctificentur, ne forte derelinquat illos Dominus. Et iterum: Et cum 882 accedunt ministrare ad altare sancti, non adducent in se delictum, ne moriantur (Ibid. XXIX, 43) . Qui ergo gravia in se delicta adduxerunt, id est, qui idolis sacrificando sacrilega sacrificia fecerunt, sacerdotium Dei sibi vindicare non possunt, nec ullam in conspectu ejus precem pro fratribus facere, quando in Evangelio scriptum sit: Deus peccatorem non audit; sed si quis 883 Deum coluerit et voluntatem ejus fecerit, illum audit (Joan. IX, 31) . Quamvis sic quorumdam pectora tenebrarum ingruentium 884 profunda caligo caecaverit, ut de praeceptis salubribus nihil lucis admittant, sed se mel a recto limite veri itineris aversi, per praeceps et per abruptum 885 criminum suorum nocte atque errore rapiantur.
 
 
-[0391A] {#pl.4.0391a}
+[391A] {#pl.4.391a}
 886 III. Nec mirum si consilia nostra aut Domini praecepta nunc abnuunt qui Dominnm negaverunt: stipes et oblationes et lucra desiderant, quibus prius insatiabiles incubabant; et coenis atque epulis etiam nunc inhiant, quarum crapulam superstite nuper in dies cruditate ructabant, nunc manifestissime comprobantes nec ante se religioni, sed ventri potius et quaestui profana cupiditate servisse. Unde et ipsam venisse perspicimus et credimus de Dei exploratione censuram, ne apud altare consistere et contrectare ulterius perseverarent pudorem incesti, fidem perfidi, religionem profani, divina terreni, sancta sacrilegi. Quod ne tales ad altaris impiamenta et contagia fratrum denuo redeant, omnibus viribus excubandum est, et omni vigore nitendum ut quantum possumus ab hac eos sui sceleris audacia retundamus, ne adhuc agere pro sacerdote 887 conentur qui ad mortis extrema dejecti, ultra lapsos laicos 888 ruinae majoris pondere proruerunt.
 
 
-[0392A] {#pl.4.0392a}
+[392A] {#pl.4.392a}
 889 IV. Si vero apud insanos furor 112 insanabilis perseverarit, et, recedente Spiritu sancto, quae coepit caecitas in sua nocte permanserit, consilium nobis erit singulos fratres ab eorum fallacia separare, et, ne quis in laqueos erroris incurrat, ab eorum contagione secernere, quando nec oblatio sanctificari illic possit ubi Spiritus sanctus non sit, nec cuiquam Dominus per ejus orationes et preces prosit qui Dominum ipse violavit. Quod si Fortunatianus, aut immemor criminis sui per diaboli caecitatem, aut minister et servus diabol factus ad decipiendam fraternitatem, in hoc suo furore permanserit, vos quantum potestis elaborate, et in hac caligine diaboli saevientis fratrum mentes ab errore revocate, ne alienae dementiae facile consentiant, ne se desperatorum delictis participes faciant, sed teneant integri salutis suae et integritatis conservatae a se et custoditae perpetuum tenorem.
 
 
-[0392B] {#pl.4.0392b}
+[392B] {#pl.4.392b}
 890 V. Lapsi vero magnitudinem delicti sui cognoscentes, a deprecando Domino non recedant, nec Ecclesiam catholicam, quae una et sola est a Domino constituta, derelinquant; sed, satisfactionibus immorantes et Domini misericordiam deprecantes, ad Ecclesiam pulsent, ut recipi illic possint ubi fuerunt, et ad Christum redeant, a quo recesserunt. Nec audiant eos qui se fallaci 891 et mortali seductione decipiunt, cum scriptum sit: Nemo vos decipiat inanibus verbis. Propterea enim venit ira Dei super filios contumaciae. Nolite ergo esse participes eorum (Ephes. V, 6, 7) . Ergo contumaces et Deum non timentes et ab Ecclesia in totum recedentes nemo comitetur. Quod si quis impatiens fuerit ad deprecandum Dominum qui offensus est, et nobis obtemperare noluerit, sed desperatos et perditos secutus fuerit, sibi imputabit 892 cum judicii dies venerit. Quomodo enim deprecari in die illo Dominum poterit qui et ante hoc Christum et nunc quoque Ecclesiam Christi negavit et, episcopis sanis et integris et viventibus non obtemperans, comitem se et participem morientibus praebuit? Opto vos, fratres charissimi ac desiderantissimi, semper bene valere.
 
 ### EPISTOLA LXV.(Erasm., III, 9. Pamel., Rigalt., Baluz., LXV. Pariss., LXIV. Oxon., Lips., III.) AD ROGATIANUM, DE DIACONO QUI CONTRA EPISCOPUM CONTENDIT.
 
 
-[0393B] {#pl.4.0393b}
+[393B] {#pl.4.393b}
 893 EPISTOLA LXV.(Erasm., III, 9. Pamel., Rigalt., Baluz., LXV. Pariss., LXIV. Oxon., Lips., III.) AD ROGATIANUM, DE DIACONO QUI CONTRA EPISCOPUM CONTENDIT.
 ARGUMENTUM.-- Rogatianum episcopum monet Cyprianus, ut diaconi superbiam qui illum contumeliis exacerbaverat coerceat, et audaciae suae poenitentiam agere cogat, ea occasione denuo repetens quaecumque de sacerdotali sive episcopali potestate supra dicta sunt Epistola LV. Quo autem tempore scripta sit, non satis constat, nisi quod in eadem synodo scriptam cum sequenti, initium utriusque epistolae simile persuadeat.
 
 
-[0394A] {#pl.4.0394a}
+[394A] {#pl.4.394a}
 894 I. Cyprianus Rogatiano fratri salutem. Graviter et dolenter commoti sumus ego et collegae mei qui praesentes aderant, frater charissime, lectis litteris tuis, quibus de diacono tuo conquestus es quod, immemor sacerdotalis loci tui et officii, ac ministerii sui oblitus, contumeliis et injuriis suis te exacerbaverit. Et tu quidem honorifice circa nos et pro solita tua humilitate fecisti, ut malles de eo nobis conqueri, cum, pro episcopatus vigore et cathedrae auctoritate, haberes potestatem qua posses de illo statim vindicari, certus quod collegae tui omnes gratum 895 haberemus quodcumque circa diaconum tuum contumeliosum sacerdotali potestate fecisses, habens circa hujusmodi homines praecepta divina, cum Dominus Deus in Deuteronomio dicat: Et homo quicumque fecerit in superbia ut non exaudiat sacerdotem aut judicem, quicumque fuerit in diebus illis, morietur homo ille, et omnis populus audierit timebit, et non agent impie etiam nunc (Deut. XVII, 12) . Et ut sciamus hanc Dei vocem 113 cum vera et summa majestate ejus 896 processisse ad honorandos ac vindicandos sacerdotes suos, cum adversus Aaron sacerdotem tres de ministris, Chore et Dathan et Abiron, ausi sunt superbisse et cervicem suam extollere et sacerdoti praeposito se adaequare, hiatu terrae absorpti ac devorati, poenas statim sacrilegae audaciae persolverunt. Nec soli illi, sed et caeteri ducenti quinquaginta qui eis comites ad audaciam fuerunt, prorumpente a Domino igne consumpti sunt, ut probaretur sacerdotes Dei ab eo qui sacerdotes facit vindicari. In libro quoque Regnorum, cum Samuel sacerdos a Judaeorum populo ob senectutem, sicut tu modo, contemneretur, exclamavit iratus Dominus et dixit: Non te spreverunt, sed me spreverunt (I Reg. VIII, 7) . Et ut hoc ulcisceretur, excitavit eis Saul regem, qui eos injuriis gravibus affligeret, et per omnes contumelias et poenas superbum populum calcaret et premeret, ut contemptus sacerdos de superbo populo ultione divina vindicaretur.
 
 
-[0395B] {#pl.4.0395b}
+[395B] {#pl.4.395b}
 897 II. Sed et Salomon in Spiritu sancto constitutus testatur et docet quae sit sacerdotalis auctoritas et potestas, dicens: Ex tota anima tua time Deum, et sacerdotes ejus sanctifica. Et iterum 898 : Honora Deum ex tota anima tua, et honorifica 899 sacerdotes ejus (Eccli. VII, 29, 31) . Quorum praeceptorum memor beatus apostolus Paulus, secundum quod in Actibus Apostolorum legimus, cum ei diceretur: Sic insilis in sacerdotem Dei maledicendo, respondit et dixit 900 : Nesciebam, fratres, quia pontifex est. Scriptum est enim: Principem populi tui non maledices (Act. XXIII, 4) . Dominus etiam noster ipse Jesus Christus, rex et judex et Deus noster, usque ad passionis diem servavit honorem pontificibus et sacerdotibus, quamvis illi nec timorem Dei nec agnitionem 901 Christi servassent. Nam, cum leprosum emundasset, dixit illi: Vade, et monstra te sacerdoti, et offer donum (Matth. VIII, 4) . Humilitate ea qua nos quoque esse humiles docuit, sacerdotem adhuc appellabat quem sciebat esse sacrilegum. Item sub ictu 902 passionis cum alapam accepisset, et ei diceretur, Sic respondes pontifici, nihil ille contumeliose locutus est in personam pontificis, sed magis innocentiam suam tuitus est dicens: Si male locutus sum, exprobra 903 de malo. Si autem bene, quid me caedis (Joan. XVIII, 23) ? Quae omnia ab eo ideo facta sunt humiliter atque patienter ut nos humilitatis ac patientiae haberemus exemplum. Docuit enim sacerdotes veros legitime et plene honorari, dum circa falsos sacerdotes ipse talis exstitit.
 
 
-[0396B] {#pl.4.0396b}
+[396B] {#pl.4.396b}
 904 III. Meminisse autem diaconi debent quoniam Apostolos, id est episcopos et praepositos, Dominus elegit, diaconos autem, post ascensum Domini in coelos, Apostoli sibi constituerunt episcopatus sui et Ecclesiae ministros. Quod si nos aliquid audere contra Deum possumus, qui episcopos facit, possunt et contra nos audere diaconi, a quibus fiunt. Et ideo oportet diaconum 905 de quo scribis agere audaciae suae poenitentiam, et honorem sacerdotis agnoscere et episcopo praeposito suo plena humilitate satisfacere. Haec sunt enim initia haereticorum et ortus atque conatus schismaticorum male cogitantium, ut sibi placeant, ut praepositum superbo tumore contemnant. Sic de Ecclesia receditur, sic altare profanum foris collocatur, sic contra pacem Christi et ordinationem atque unitatem Dei rebellatur. Quod si ultra te contumeliis suis exacerbaverit et provocaverit, fungeris circa eum potestate honoris tui, ut eum vel deponas vel abstineas. Nam, si apostolus Paulus ad Timotheum scribens dixit: Juventutem tuam nemo despiciat 906 (I Tim. IV, 12) , quanto magis tibi a collegis tuis dicendum est: « Senectutem tuam nemo despiciat. » Et quoniam114 scripsisti quemdam cum eodem diacono tuo se miscuisse et superbiae ejus atque audaciae participem esse, hunc quoque, et si qui alii tales exstiterint et contra sacerdotem Dei fecerint, vel coercere poteris vel abstinere: nisi quod hortamur et monemus ut peccasse se potius intelligant et satisfaciant, et nos propositum nostrum tenere patiantur. Magis enim optamus et cupimus contumelias et injurias singulorum clementi patientia vincere, quam sacerdotali licentia vindicare. Opto te, frater charissime, semper bene valere.
 
 ### EPISTOLA LXVI.(Erasm., I, 9. Pamel., Rigalt., Baluz., LXVI. Paris., LXV. Oxon., Lips., I.) AD CLERUM ET PLEBEM FURNIS CONSISTENTEM, DE VICTORE QUI FAUSTINUM PRESBYTERUM TUTOREM NOMINAVIT.
 
 
-[0397B] {#pl.4.0397b}
+[397B] {#pl.4.397b}
 907 EPISTOLA LXVI.(Erasm., I, 9. Pamel., Rigalt., Baluz., LXVI. Paris., LXV. Oxon., Lips., I.) AD CLERUM ET PLEBEM FURNIS CONSISTENTEM, DE VICTORE QUI FAUSTINUM PRESBYTERUM TUTOREM NOMINAVIT.
 ARGUMENTUM.-- Cum, contra concilii episcoporum statutum, Geminius Victor testamento tutorem sive curatorem suum nominasset Geminium Faustinum presbyterum, prohibet pro illo offerri aut sacrificium pro dormitione illius celebrari; obiter, exemplo Leviticae tribus, deducens clericos molestiis saecularibus immiscere se non debere.
 I. Cyprianus presbyteris et diaconibus et plebi Furnis consistentibus salutem. Graviter commoti sumus ego et collegae mei qui praesentes aderant, et compresbyteri nostri qui nobis assidebant 908 , fratres charissimi, cum cognovissemus quod Geminius Victor frater noster de saeculo excedens Geminium Faustinum presbyterum tutorem testamento suo nominaverit, cum jam pridem in concilio episcoporum statutum sit ne quis de clericis et Dei ministris tutorem vel curatorem 909 testamento suo constituat, quando singuli divino sacerdotio honorati et in clerico ministerio constituti non nisi altari et sacrifieiis deservire et precibus atque orationibus vacare debeant. Scriptum est enim: Nemo militans Deo obligat 910 se molestiis 911 saecularibus, ut possit placere ei cui se probavit (II Tim. II, 4) . Quod cum de omnibus dictum sit, quanto magis molestiis et laqueis saecularibus obligari non debent qui divinis rebus et spiritalibus 912 occupati, ab ecclesia recedere et ad terrenos et saeculares actus vacare non possunt? Cujus ordinationis et religionis formam levitae prius in lege tenuerunt, ut, cum terram 913 dividerent et possessiones partirentur undecim tribus, Levitica tribus, quae templo et altari et ministeriis divinis vacabat, nihil de illa divisionis portione perciperet, sed, aliis terram colentibus, illa tantum Deum coleret, et ad victum atque alimentum suum ab undecim tribubus de fructibus qui nascebantur decimas perciperet 914 . Quod totum fiebat de auctoritate et dispositione divina, ut qui operationibus divinis insistebant, in nulla re avocarentur, nec cogitare aut agere saecularia cogerentur. Quae nunc ratio et forma in clero tenetur, ut qui in Ecclesia Domini ordinatione clerica promoventur, in nullo ab administratione divina avocentur, nec molestiis et negotiis saecularibus alligentur, sed in honore 915 sportulantium fratrum, tamquam decimas ex fructibus accipientes, ab altari et sacrificiis non recedant, sed die ac nocte coelestibus rebus et spiritualibus serviant.
 
 
-[0399A] {#pl.4.0399a}
+[399A] {#pl.4.399a}
 916 II. Quod episcopi antecessores nostri religiose considerantes et salubriter providentes, censuerunt ne quis frater excedens ad tutelam vel curam clericum nominaret, ac si quis hoc fecisset, non offerretur pro co 917 , nec sacrificium pro dormitione ejus celebraretur. Neque enim apud altare Dei meretur nominari in sacerdotum prece qui ab altari sacerdotes et ministros voluit avocare. Et ideo Victor, cum, contra formam nuper in concilio a sacerdotibus datam, Geminium Faustinum presbyterum 115 ausus sit tutorem constituere, non est quod pro dormitione ejus apud vos fiat oblatio, aut deprecatio aliqua nomine ejus in Ecclesia frequentetur, ut sacerdotum 918 decretum religiose et necessarie factum servetur a nobis, simul et caeteris fratribus detur exemplum ne quis sacerdotes et ministros Dei altari ejus et Ecclesiae vacantes ad saeculares molestias devocet. Observari enim de caetero poterit ne ultra hoc fiat circa personam clericorum, si quod nunc factum est fuerit vindicatum. 919 Opto vos, fratres charissimi, semper bene valere.
 
 ### EPISTOLA LXVII.(Erasm., III, 13. Pamel., Rigalt., Baluz., LXVII. Paris., LXVI. Lips., Oxon., LXVIII. Coustant., Epist. Rom. Pont. 4. p. 211.) AD STEPHANUM, DE MARCIANO ARELATENSI, QUI NOVATIANO CONSENSIT.
 
 
-[0399B] {#pl.4.0399b}
+[399B] {#pl.4.399b}
 EPISTOLA LXVII.(Erasm., III, 13. Pamel., Rigalt., Baluz., LXVII. Paris., LXVI. Lips., Oxon., LXVIII. Coustant., Epist. Rom. Pont. 4. p. 211.) AD STEPHANUM, DE MARCIANO ARELATENSI, QUI NOVATIANO CONSENSIT.
 ARGUMENTUM.-- Cum Martianus, Arelatensis episcopus, Novatiani sectam secutus multos seduxisset, et se communione caeterorum episcoporum per schisma separasset, monet Stephanum, summum Pontificem, ut pro sua auctoritate, absente illo, alium in locum ejus substituat, et tum lapsis tum per illum seductis, acta poenitentia, pax detur, et ad Ecclesiam reditus concedatur.
 
 ### 117 EPISTOLA LXVIII.(Erasm., I, 4. Pamel., Rigalt., Baluz., LXVIII. Paris., LXVII. Oxon., Lips., LXVII. Routh. Rell. Scr., III, p. 77 et 122.) AD CLERUM ET PLEBES IN HISPANIA CONSISTENTES, DE BASILIDE ET MARTIALE.
 
 
-[0399C] {#pl.4.0399c}
+[399C] {#pl.4.399c}
 117 EPISTOLA LXVIII.(Erasm., I, 4. Pamel., Rigalt., Baluz., LXVIII. Paris., LXVII. Oxon., Lips., LXVII. Routh. Rell. Scr., III, p. 77 et 122.) AD CLERUM ET PLEBES IN HISPANIA CONSISTENTES, DE BASILIDE ET MARTIALE.
 
 
-[0400A] {#pl.4.0400a}
+[400A] {#pl.4.400a}
 ARGUMENTUM.-- Cum Basilides et Martialis, episcopi, lapsi essent et libellis idololatriae contaminati, laudat Cyprianus cum coepiscopis clerum et plebem Hispaniarum, quod in locum eorum Sabinum et Felicem legitima electione substituissent; praesertim cum, juxta Cornelii statutum, episcopi lapsi ad poenitentiam quidem agendam admitti possent, sed a sacerdotali honore prohiberentur, obiter etiam quaedam attingens de veteri electionis episcoporum ritu. Sub Stephano autem scriptam esse, contextus indicat.
 
 ### 121 EPISTOLA LXIX.(Erasm., IV, 9. Pamel., Rigalt., Baluz., LXIX. Paris., LVIII. Oxon., Lips., LXVI.) AD FLORENTIUM PUPIANUM, DE OBTRECTATORIBUS.
 
 
-[0400B] {#pl.4.0400b}
+[400B] {#pl.4.400b}
 121 EPISTOLA LXIX.(Erasm., IV, 9. Pamel., Rigalt., Baluz., LXIX. Paris., LVIII. Oxon., Lips., LXVI.) AD FLORENTIUM PUPIANUM, DE OBTRECTATORIBUS.
 ARGUMENTUM.-- Purgat se apud Florentium Pupianum Cyprianus de variis ab illo objectis criminibus; et animi ejus levitatem arguit, quod tam temere obtrectatoribus crediderit. Ex eo autem quod dicit se jam tum sex annis episcopatu functum, satis constat sub Stephano scriptam.
 920 I. Cyprianus, qui et Thascius, Florentio, cui et Pupiano, fratri salutem. Ego te, frater, credideram tandem jam ad poenitentiam converti, quod in praeteritum tam infanda, tam turpia, tam etiam gentilibus execranda aut audisses de nobis temere aut credidisses. Porro autem etiam nunc in litteris tuis animadverto eumdem te adhuc esse qui prius fueras, eadem te de nobis credere et in eo quod credideris perseverare, et, ne forte claritatis et martyrii tui dignitas nostra communicatione maculetur, in mores nostros diligenter inquirere, et post Deum judicem, qui sacerdotes facit, te velle, non dicam de me (quantus enim ego sum 921 )! sed de Dei et Christi judicio judicare. Hoc est in Deum non credere, hoc est rebellem adversus Christum et adversus Evangelium ejus existere, ut cum ille dicat: Nonne duo passeres asse vaeneunt? et neuter eorum cadit in terram sine Patris voluntate (Matth. X, 29) , et probet majestas ejus et veritas sine conscientia et permissu Dei etiam minora non fieri, tu existimes sacerdotes Dei sine conscientia ejus in Ecclesia ordinari? Nam credere quod indigni et incesti sint qui ordinantur, quid aliud est quam credere 922 quod non a Deo nec per Deum sacerdotes ejus in Ecclesia constituantur?
 
 
-[0401A] {#pl.4.0401a}
+[401A] {#pl.4.401a}
 923 II. An putas majus esse de me meum quam Dei testimonium, cum Dominus ipse doceat et dicat testimonium non esse verum si quis ipse de se testis existat, eo quod unusquisque utique sibi faveat 924 , nec contra se aliquis infesta et adversa depromat, fides vero sincera sit veritatis 925 , si in praedicationibus nostris alius sit praedicator ac testis: Si testimonium, inquit, dixero de me, testimonium meum non est verum. Alius est enim qui testis est de me (Joan. V, 31, 32) . Quod si ipse Dominus, omnia 926 postmodum judicaturus 927 , noluit de testimonio suo sibi credi, sed maluit de judicio ac testimonio Dei Patris probari, quanto magis hoc servos ejus observare oportet, qui judicio ac testimonio Dei non probantur tantum, sed etiam gloriantur. Praevaluit autem apud te contra divinam sententiam et contra conscientiam nostram, fidei suae viribus nixam, inimicorum et malignorum commentum, quasi apud lapsos et profanos et extra Ecclesiam positos, de quorum pectoribus excesserit Spiritus sanctus, esse aliud possit nisi mens prava et fallax lingua et odia venenata et sacrilega mendacia; quibus qui credit, cum illis necesse est inveniatur cum judicii dies venerit.
 
 
-[0401C] {#pl.4.0401c}
+[401C] {#pl.4.401c}
 928 III. Quod vero dixisti sacerdotes humiles esse debere, quia et Dominus et Apostoli ejus humiles fuerunt, humilitatem meam et fratres omnes et gentiles quoque optime norunt et diligunt; et tu quoque noveras et diligebas, 122 cum adhuc in Ecclesia esses et mecum communicares. Quis autem nostrum longe est ab humilitate, utrumne ego, qui quotidie fratribus servio, et venientes ad Ecclesiam singulos benigne et cum voto et gaudio suscipio? an tu, qui te episcopum episcopi et judicem judicis 929 ad tempus a Deo dati constituis? cum Dominus Deus in Deuteronomio dicat: Et homo quicumque fecerit in superbia ut non exaudiat sacerdotem aut judicem, quicumque fuerit in diebus illis, morietur homo ille, et omnis populus cum audierit timebit, et non agent impie etiam nunc (Deut. XVII, 12, 13) . Et iterum ad Samuelem loquitur et dicit: Non te spreverunt, sed me spreverunt (III Reg. VII, 7) . Et adhuc Dominus in Evangelio, cum ei dictum esset, Sic respondes Pontifici, custodiens et docens sacerdotalem 930 honorem servari oportere, contra Pontificem nihil dixerit, sed innocentiam suam tantummodo purgans responderit dicens: Si male locutus sum, exprobra de malo. Si autem bene, quid me caedis (Joan. XVIII) ? Item beatus Apostolus, cum ei dictum esset, Sic insilis iu sacerdotem Dei maledicendo (Act. XXIII, 4, 5) , nihil contumeliose locutus sit adversus sacerdotem, quando et potuerit se constanter exerere adversus eos qui Dominum crucifixissent et qui jam Deum et Christum et templum et sacerdotium perdidissent 931 ; sed, quamvis in falsis et spoliatis sacerdotibus umbram tamen ipsam inanem sacerdotalis nominis cogitans dixerit: Nesciebam, fratres, quia pontifex est. Scriptum est enim: Principem populi 932 tui non maledices (Exod. XXII, 23) .
 
 
-[0402C] {#pl.4.0402c}
+[402C] {#pl.4.402c}
 933 IV. Nisi si sacerdos tibi fui ante persecutionem, quando mecum communicabas, post persecutionem sacerdos esse desivi. Persecutio enim veniens te ad summam martyrii sublimitatem provexit, me autem proscriptionis onere depressit, cum publice legeretur: « Si quis tenet vel possidet de bonis Caecilii Cypriani episcopi Christianorum; » ut etiam qui non credebant Deo episcopum constituenti, vel diabolo crederent 934 episcopum proscribenti. Nec haec jacto, sed dolens profero, cum te judicem Dei constituas et Christi, qui dicit ad Apostolos, ac per hoc ad omnes praepositos qui Apostolis vicaria ordinatione succedunt: Qui audit vos, me audit; et qui me audit, audit cum qui me misit. Et qui rejicit vos, me rejicit et eum qui me misit (Luc. XI) .
 
 
-[0403A] {#pl.4.0403a}
+[403A] {#pl.4.403a}
 935 V. Inde enim schismata et haereses obortae sunt et oriuntur, dum episcopus, qui unus est et Ecclesiae praeest, superba quorumdam praesumptione contemnitur, et homo dignatione Dei honoratus indignus hominibus judicatur. Quis enim hic est superbiae tumor, quae arrogantia animi, quae mentis inflatio, ad cognitionem suam praepositos et sacerdotes vocare, ac nisi apud te purgati fuerimus et sententia tua absoluti, ecce jam sex annis nec fraternitas habuerit episcopum, nec plebs praepositum, nec grex pasotrem, nec Ecclesia gubernatorem, nec Christus antistitem 936 , nec Deus sacerdotem. Subveniat Pupianus et sententiam dicat et judicium Dei et Christi in acceptum referat, ne tantus fidelium 937 numerus, qui sub nobis arcessitus est, sine spe salutis et pacis exisse videatur, nec novus credentium populus nullam per nos consecutus esse Baptismi et Spiritus sancti gratiam judicetur, ne tot lapsis et poenitentibus pax data et communicatio nostra examinatione concessa judicii tui auctoritate solvatur. Annue aliquando et dignare pronuntiare de nobis et episcopatum nostrum cognitionis tuae auctoritate firmare, ut Deus et Christus ejus agere tibi gratias possint quod per te sit antistes et rector altari eorum pariter et plebi restitutus.
 
 
-[0404A] {#pl.4.0404a}
+[404A] {#pl.4.404a}
 938 VI. Apes habent regem et ducem pecudes, et ei fidem servant: latrones mancipi 939 obsequio pleno123 humilitatis obtemperant. Quanto simpliciores et meliores vobis sunt brutae pecudes et muta animalia, et cruenti licet ac furentes inter gladios atque inter arma praedones? Praepositus illic agnoscitur et timetur quem non sententia divina constituit, sed in quem factio perdita et nocens caterva consensit.
 
 
-[0404B] {#pl.4.0404b}
+[404B] {#pl.4.404b}
 940 VII. Dixisti sane scrupulum tibi esse tollendum de animo, in quem incidisti. Incidisti, sed tua credulitate irreligiosa; incidisti, sed tua mente et voluntate sacrilega, dum incesta, dum impia, dum nefanda contra fratrem, contra sacerdotem facile audis, libenter credis, aliena mendacia quasi propria et privata defendis; nec recordaris scriptum esse: Sepi aures tuas spinis, et noli audire linguam nequam (Eccli. XXVIII, 28) . Et iterum: Malus obaudit linguae iniquorum, justus autem non intendit labiis mendacibus (Prov. XVII, 4) . Quare in hunc scrupulum non inciderunt martyres sancto Spiritu pleni et ad conspectum Dei et Christi ejus passione jam proximi, qui ad Cyprianum episcopum litteras de carcere direxerunt, sacerdotem Dei agnoscentes et contestantes ei. Quare in hunc scrupulum non inciderunt tot episcopi collegae mei, qui vel cum de medio recederent 941 proscripti sunt, vel apprehensi in carcerem conjecti et in catenis fuerunt, aut qui, in exilium relegati, illustri itinere ad Dominum profecti sunt, aut qui quibusdam locis animadversi coelestes coronas de Domini clarificatione sumpserunt. Quare in hunc scrupulum non inciderunt de plebe ista nostra quae apud nos est, et nobis de Dei dignatione commissa est, tot confessores quaestionati et torti et insignium vulnerum et cicatricum memoria gloriosi, tot virgines integrae, tot laudabiles viduae, ecclesiae denique universae per totum mundum nobiscum unitatis vinculo copulatae? Nisi si omnes 942 isti communicantes mecum, secundum quod scripsisti, polluto nostro ore polluti sunt et spem vitae aeternae communicationis nostrae contagione perdiderunt. Pupianus solus integer, inviolatus, sanctus, pudicus, qui nobis miscere se noluit, in paradiso atque in regno coelorum solus habitabit.
 
 
-[0405B] {#pl.4.0405b}
+[405B] {#pl.4.405b}
 943 VIII. Scripsisti quoque quod Ecclesia nunc propter me portionem sui in disperso habeat, quando omnis Ecclesiae populus et collectus sit et adunatus et individua concordia sibi junctus, soli illi foris remanserint qui, etsi intus essent, ejiciendi fuerant, nec patiatur Dominus, populi sui protector et tutor, triticum de area sua diripi, sed solae possint paleae de Ecclesia separari, quando et Apostolus dicat: Quid enim si exciderunt a fide quidam illorum? Numquid infidelitas illorum fidem Dei evacuavit? Absit. Est enim Deus verax, omnis autem homo mendax (Rom. III, 3, 4) . Et Dominus quoque in Evangelio, cum eum loquentem discipuli derelinquerent, conversus ad duodecim dixit: Numquid et vos vultis ire? Respondit ei Petrus dicens: Domine, ad quem ibimus 944 ? Verbum vitae 945 aeternae habes: et nos credimus et cognovimus quoniam tu ' es Filius Dei vivi (Joan. VI, 67) . Loquitur illic Petrus, super quem aedificanda fuerat Ecclesia, Ecclesiae nomine docens et ostendens quia, etsi contumax ac superba obaudire nolentium multitudo discedat, Ecclesia tamen a Christo non recedit, et illi sunt Ecclesia plebs sacerdoti adunata et pastori suo grex adhaerens. Unde scire debes episcopum in Ecclesia esse et Ecclesiam in episcopo, et si quis cum episcopo non sit, in Ecclesia non esse; et frustra sibi blandiri eos qui pacem cum sacerdotibus Dei non habentes obrepunt et latenter apud quosdam communicare se credunt, quando Ecclesia, quae catholica et una est, scissa non sit neque divisa, sed sit utique connexa et cohaerentium124 sibi invicem sacerdotum glutino copulata.
 
 
-[0406B] {#pl.4.0406b}
+[406B] {#pl.4.406b}
 IX. Quamobrem, frater, si majestatem Dei, qui sacerdotes ordinat, cogitaveris; si Christum 946 , qui arbitrio et nutu ac praesentia sua et praepositos ipsos et Ecclesiam cum praepositis gubernat, aliquando respexeris, si de innocentia sacerdotum, non humano odio, sed divino judicio credideris, si temeritatis et superbiae atque insolentiae tuae agere vel sero poenitentiam coeperis, si Deo et Christo ejus, quibus servio et quibus puro atque immaculato ore sacrificia et in persecutione pariter et in pace indesinenter offero, plenissime satisfeceris, communicationis tuae poterimus habere rationem, manente tamen apud nos divinae censurae respectu et metu, ut prius Dominum meum consulam an tibi pacem dari et te ad communicationem Ecclesiae suae admitti sua ostensione et admonitione permittat.
 
 
-[0407A] {#pl.4.0407a}
+[407A] {#pl.4.407a}
 947 X. Memini enim quid jam mihi sit ostensum, immo quid sit servo 948 obsequenti et timenti de Dominica et Divina auctoritate praeceptum; qui, inter caetera quae ostendere et revelare dignatus est, et hoc addidit: « Itaque qui Christo non credit 949 sacerdotem facienti, et postea credere incipiet 950 sacerdotem vindicanti. » Quamquam sciam somnia ridicula et visiones ineptas quibusdam videri, sed utique illis qui malunt contra sacerdotes credere quam sacerdoti. Sed nihil mirum, quando de Joseph fratres sui dixerunt: Ecce somniator ille venit: nunc ergo venite, occidamus illum (Gen. XXXVII, 19, 20) , et somniator postea quod somniaverat consecutus sit, et occisores ac venditores confusi sint; ut qui verbis prius non credidissent, factis postmodum crederent. De iis autem quae tu egisti vel in persecutione vel in pace stultum est ut velim te judicare, quando tu magis judicem te nostri constitueris. Haec pro animi mei pura conscientia et pro Domini et Dei mei fiducia rescripsi. Habes tu litteras meas, et ego tuas. In die judicii ante tribunal Christi utrumque recitabitur 951 .
 
 ### EPISTOLA LXX.(Erasm., 1, 2. Pamel., Rigalt., Baluz., Oxon., Lips., LXX. Paris., LXIX. Routh., Rell. scr. III, p. 84 et 135.) AD JANUARIUM ET CAETEROS EPISCOPOS NUMIDAS, DE BAPTIZANDIS HAERETICIS.
 
 
-[0407B] {#pl.4.0407b}
+[407B] {#pl.4.407b}
 EPISTOLA LXX.(Erasm., 1, 2. Pamel., Rigalt., Baluz., Oxon., Lips., LXX. Paris., LXIX. Routh., Rell. scr. III, p. 84 et 135.) AD JANUARIUM ET CAETEROS EPISCOPOS NUMIDAS, DE BAPTIZANDIS HAERETICIS.
 
 
-[0408A] {#pl.4.0408a}
+[408A] {#pl.4.408a}
 ARGUMENTUM.-- Argumentum hujus et sequentis epistolae habes tertia post hanc epistola ad Stephanum in haec verba: « Baptismum non esse quo haeretici utuntur, nec quemquam apud eos qui Christo adversantur per gratiam Christi posse proficere, diligenter nuper expressum est in epistola quae ad Quintum, collegam nostrum in Mauritania constitutum super ea rescripta est; item in litteris quas collegae nostri ad episcopos in Numidia praesidentes ante fecerunt, cujus utriusque epistolae exempla subdidi. » Utriusque etiam fit mentio in epistola ad Jubaianum, et hujus epistola sequenti.
 
 ### 126 EPISTOLA LXXI.(Erasm. ad Quintinum, p. 337. Pamel., Rigalt., Baluz., Oxon. Lips. LXXI Paris., LXX.) AD QUINTUM, DE HAERETICIS BAPTIZANDIS.
 
 
-[0408B] {#pl.4.0408b}
+[408B] {#pl.4.408b}
 126 EPISTOLA LXXI.(Erasm. ad Quintinum, p. 337. Pamel., Rigalt., Baluz., Oxon. Lips. LXXI Paris., LXX.) AD QUINTUM, DE HAERETICIS BAPTIZANDIS.
 ARGUMENTUM.-- Respondetur Quinto, in Mauritania episcopo, consulenti de haereticis baptizandis.
 952 I. Cyprianus Quinto fratri salutem. Retulit ad me, frater charissime, Lucianus compresbyter noster te desiderasse ut significaremus tibi quid sentiamus de his qui apud haereticos et schismaticos baptizati videntur. De qua re quid nuper in concilio plurimi coepiscopi, cum compresbyteris qui aderant, censuerimus ut scires, ejusdem epistolae exemplum tibi misi. Nescio etenim qua praesumptione ducuntur quidam de collegis nostris, ut putent eos qui apud haereticos 953 tincti sunt, quando ad nos venerint, baptizari non oportere, eo quod dicant unum Baptisma esse: quod unum scilicet ideo est, quia Ecclesia una est, et esse Baptisma extra Ecclesiam non potest. Nam, cum duo baptismata esse non possint, si haeretici vere baptizant, ipsi habent baptisma. Et qui hoc illis patrocinium de auctoritate sua praestat, cedit illis et consentit ut hostis et adversarius Christi habere videatur abluendi et purificandi et sanctificandi hominis potestatem. Nos autem dicimus eos qui inde veniunt non rebaptizari apud nos, sed baptizari. Neque enim accipiunt illic aliquid ubi nihil est; sed veniunt ad nos ut hic accipiant ubi et gratia et veritas omnis est, quia et gratia et veritas una est. Porro autem quidam de collegis nostris malunt haereticis honorem dare quam nobis consentire; et dum, unius Baptismi asseveratione, baptizare venientes nolunt, sic aut duo baptismata ipsi faciunt, dum et apud haereticos baptisma esse dicunt, aut certe, quod est gravius, haereticorum sordidam et profanam tinctionem vero et unico et legitimo Ecclesiae catholicae Baptismo praeponere et praeferre contendunt, non considerantes scriptum esse: Qui baptizatur a mortuo, quid proficit lavatio ejus 954 (Eccli. XXXIV, 30) ? Manifestum est autem eos qui non sunt in Ecclesia Christi inter mortuos computari, nec posse ab eo vivificari alterum 127 qui ipse non vivat, quando una sit Ecclesia, quae vitae aeternae gratiam consecuta et vivit in aeternum et vivificat Dei populum.
 
 
-[0409C] {#pl.4.0409c}
+[409C] {#pl.4.409c}
 955 II. Et dicunt se in hoc veterem consuetudinem sequi, quando apud veteres haereseos et schismatum prima adhuc fuerint initia, ut hi illic essent qui de Ecclesia recedebant, et hic baptizati prius fuerant; quos tunc tamen, ad Ecclesiam revertentes et poenitentiam agentes, necesse non erat baptizare. Quod nos quoque hodie observamus, ut quos constet hic baptizatos esse et a nobis ad haereticos transiisse, si postmodum, peccato suo cognito et errore digesto, ad veritatem et matricem redeant, satis sit in poenitentiam manum imponere; ut quia ovis jam fuerat 956 , hanc ovem abalienatam et errabundam in ovile suum pastor recipiat. Si autem qui ab haereticis venit, baptizatus in Ecclesia prius non fuit, sed alienus in totum et profanus venit, baptizandus est ut ovis fiat, quia una est aqua in Ecclesia sancta quae oves faciat. Et idcirco, quia nihil potest esse commune mendacio et veritati, tenebris et luci, morti et immortalitati, antichristo et Christo, per omnia debemus Ecclesiae catholicae unitatem tenere, nec in aliquo fidei et veritatis hostibus cedere.
 
 
-[0410B] {#pl.4.0410b}
+[410B] {#pl.4.410b}
 957 III. Non est autem de consuetudine praescribendum, sed ratione vincendum. Nam nec Petrus, quem primum Dominus elegit, et super quem aedificavit Ecclesiam suam, cum secum Paulus de circumcisione postmodum disceptaret, vindicavit sibi aliquid insolenter aut arroganter assumpsit, ut diceret se primatum tenere et obtemperari a novellis et posteris sibi potius oportere. Nec despexit Paulum quod Ecclesiae prius persecutor fuisset, sed consilium veritatis admisit, et rationi legitimae quam Paulus vindicabat facile consensit (Gal. II, 14) ; documentum scilicet nobis et concordiae et patientiae tribuens, ut non pertinaciter nostra amemus, sed quae aliquando a fratribus et collegis nostris utiliter et salubriter suggeruntur, si sint vera et legitima, ipsa potius nostra ducamus 958 . Cui rei Paulus quoque prospiciens, et concordiae et paci fideliter consulens, in epistola sua posuit dicens: Prophetae autem duo aut tres loquantur, et caeteri examinent. Si autem alii revelatum fuerit sedenti, ille prior taceat (I Cor. XIV, 29, 30) . Qua in parte docuit et ostendit multa singulis in melius revelari, et debere unumquemque, non pro eo quod semel imbiberat et tenebat pertinaciter congredi, sed, si quid melius et utilius extiterit, libenter amplecti. Non enim vincimur quando offeruntur nobis meliora, sed instruimur, maxime in his quae ad Ecclesiae unitatem pertinent et spei ac fidei nostrae veritatem; ut nos sacerdotes Dei, et Ecclesiae ejus de ipsius dignatione praepositi sciamus remissam peccatorum non nisi in Ecclesia dari posse, nec posse adversarios Christi quidquam sibi circa ejus gratiam vindicare.
 
 
-[0411A] {#pl.4.0411a}
+[411A] {#pl.4.411a}
 959 IV. Quod quidem et Agrippinus, bonae memoriae vir, cum caeteris coepiscopis suis qui illo in tempore in provincia Africa et Numidia Ecclesiam Domini gubernabant, statuit et librato consilii communis examine firmavit. Quorum sententiam et religiosam et legitimam et salutarem, fidei et Ecclesiae catholicae congruentem, nos etiam secuti sumus. Et quales super hac re litteras fecerimus ut scires, exemplum earum ad notitiam tam tuam quam 960 coepiscoporum nostrorum qui illic sunt, pro communi dilectione, transmisimus. Opto te, frater charissime, semper bene valere.
 
 ### 128 EPISTOLA LXXII.(Erasm., II, 1. Pamel., Rigalt., Baluz., Oxon., Lips., LXXII. Paris., LXXI. Coustant., Epist. Rom. Pont., 1, p. 216. Routh. Rell. scr. III, p. 88 et 144.) AD STEPHANUM PAPAM, DE CONCILIO.
 
 
-[0411B] {#pl.4.0411b}
+[411B] {#pl.4.411b}
 128 EPISTOLA LXXII.(Erasm., II, 1. Pamel., Rigalt., Baluz., Oxon., Lips., LXXII. Paris., LXXI. Coustant., Epist. Rom. Pont., 1, p. 216. Routh. Rell. scr. III, p. 88 et 144.) AD STEPHANUM PAPAM, DE CONCILIO.
 ARGUMENTUM.-- Cyprianus cum collegis in concilio quodam, nuntiat Stephano Romano Pontifici, a sese statutum esse, tum ut ab haereticis ad Ecclesiam revertentes baptizentur, tum ut alia conditione non recipiantur episcopi aut presbyteri ab iisdem venientes, quam ut communicarent iaici.
 
 ### 129 EPISTOLA LXXIII.(Erasm. ad Jubaian. de Haeret. bapt., p. 322. Pamel., Rigalt., Baluz. Oxon. Lips., LXXIII. Paris., LXXII.) AD JUBAIANUM, DE HAERETICIS BAPTIZANDIS.
 
 
-[0412A] {#pl.4.0412a}
+[412A] {#pl.4.412a}
 129 EPISTOLA LXXIII.(Erasm. ad Jubaian. de Haeret. bapt., p. 322. Pamel., Rigalt., Baluz. Oxon. Lips., LXXIII. Paris., LXXII.) AD JUBAIANUM, DE HAERETICIS BAPTIZANDIS.
 ARGUMENTUM hujus epistolae habes initio synodi Carthagin., supra tom. III, in haec verba: Cyprianus dixit: « Audistis, collegae dilectissimi, quid mihi Jubaianus coepiscopus noster scripserit, consulens mediocritatem nostram de illicito et profano haereticorum baptismo, et quid ego ei rescripserim, censens scilicet quod semel atque iterum et saepe censuimus, haereticos ad Ecclesiam venientes, Ecclesiae Baptismo sanctificari et baptizari oportere. » Pertinet itaque etiam haec ad errorem Cypriani et coepiscoporum.
 
 
-[0412B] {#pl.4.0412b}
+[412B] {#pl.4.412b}
 (Eam porro, sicut et praecedentem, inter magnae Rebaptismatis causae monumenta demandavimus. Vide t. III.)
 
 ### 138 EPISTOLA LXXIV.(Erasm. ad Pompeium contra epist. Stephani, p. 332. Pamel., Rigalt., Baluz., LXXIV. Paris., LXXIII. Oxon., Lips., LX.) AD POMPEIUM CONTRA EPISTOLAM STEPHANI DE HAERETICIS BAPTIZANDIS.
@@ -1334,144 +1333,144 @@ ARGUMENTUM hujus Epistolae istud est apud D. Augustin. lib. V contra Donatist., 
 ### 142 EPISTOLA LXXV.(Pamel., Rigalt., Baluz., Oxon., Lips., LXXV. Paris., LXXIV. Routh. Script. Ecclesiasticor. Opusc. praecip., 1, p. 221.) FIRMILIANI, EPISCOPI CAESAREAE CAPPADOCIAE, AD CYPRIANUM, CONTRA EPISTOLAM STEPHANI.
 
 
-[0413B] {#pl.4.0413b}
+[413B] {#pl.4.413b}
 142 EPISTOLA LXXV.(Pamel., Rigalt., Baluz., Oxon., Lips., LXXV. Paris., LXXIV. Routh. Script. Ecclesiasticor. Opusc. praecip., 1, p. 221.) FIRMILIANI, EPISCOPI CAESAREAE CAPPADOCIAE, AD CYPRIANUM, CONTRA EPISTOLAM STEPHANI.
 ARGUMENTUM.-- Argumenti prorsus ejusdem est cum praecedenti, sed paulo vehementius et acerbius quam episcopum deceat scripta, ea potissimum, quantum suspicor, de causa, quod ad Firmilianum, Helenum et caeteros illarum partium episcopos Stephanus aliam quoque epistolam scripserat, se illis non communicaturum quamdiu in ea sententia de baptizandis haereticis persisterent: uti ex Epistola Dionysii Alexandrini ad Xistum Stephani successorem docet Eusebius Hist. Eccles., lib. VII, c. 4. Atque adeo fortassis consultius foret, nunquam editam fuisse hanc Epistolam, ita ut putem consulto illam omisisse Manutium. Verum quum a Morellio evulgata sit, praetermittere nolui: tum quod res quasdam memorandas contineat, tum quod Antidoti loco esse queant verba Epistolae dicti Dionysii ad Stephanum, quam habet dicti lib. c. 3 Eusebius, et repetit latius Nicephorus Hist. Eccles. lib. VI, c. 7, ex quibus Palinodiam illum (quod aiunt) cecinisse constat: « Scito (inquit) frater, orientales atque etiam ulteriores ecclesias, quae antea dissidebant, ad unitatem esse reductas, omnesque utique earum antistites unanimes et consentientes, supra modum de pace et concordia quae praeter expectationem accidit laetari: Demetrianum in primis Antiochenum, Theoctistum Caesariensem, Mazabenem Eliensem Alexandri defuncti successorem, Marinum Tyrium, Heliodorum Laodicensem qui in locum Thelymedris surrogatus est, Helenum Tharsensem, et ecclesias Ciliciae omnes, Firmilianum, et Cappadociam omnem. Praecipuos enim Episcoporum nominavi, ne epistola longior fiat. neve multis verbis sim molestior. Sed et universae Syriae et Arabiae, Mesoptamia ipsa, Pontus, Bythinia: et (ut semel dicam) exultant, ubique omnes, concordia et fraterna charitate glorificantes Deum. » Hactenus Dionysius. Cui similia videre est apud D. Hieronymum contra Luciferianos, et apud D. Aug., l. III contra Cresc. Gramm., c. 1, 2 et 3, ubi ex ipsa confessione Donatistarum refert, Orientales Episcopos rescidisse seu potius correxisse suum judicium, quo eis placuerat, de ista Baptismi quaestione Cypriano et Africano Concilio consentire oportere.--De hujus caeterarumque Epistolarum quae ad litem rebaptizantium pertinent, indole, authentia auctoritate et tenore vide sis quae tomo praecedenti disputantur. [EDD.]
 
 ### 151 EPISTOLA LXXVI.(Erasm., I, 6 I-XI, et IV, 7 XII-XVI. Pamel., Rigalt., Baluz., LXXVI. Paris., LXXV., Oxon., Lips., LXIX.) AD MAGNUM DE BAPTIZANDIS NOVATIANIS ET DE IIS QUI IN LECTO GRATIAM CONSEQUUNTUR.
 
 
-[0414B] {#pl.4.0414b}
+[414B] {#pl.4.414b}
 151 EPISTOLA LXXVI.(Erasm., I, 6 [I-XI], et IV, 7 [XII-XVI]. Pamel., Rigalt., Baluz., LXXVI. Paris., LXXV., Oxon., Lips., LXIX.) AD MAGNUM DE BAPTIZANDIS NOVATIANIS ET DE IIS QUI IN LECTO GRATIAM CONSEQUUNTUR.
 ARGUMENTUM.-- Prior Epistolae pars ejusdem est argumenti cum praecedentibus praeterquam quod hic inculcat de Novatianis quod in genere prius de omnibus haereticis dixerat; obiter etiam insinuans successionem legitimam in Cathedra Petri, notam esse qua cognosci possit Ecclesia. Secunda parte (quam hactenus perperam pro alia Epistola editam titulus satis indicat) aeque verum Baptismum esse docet, qui per aspersionem in lecto fit, atque qui per immersionem fit in Ecclesia. Vide tom. III, col.
 
 ### 158 EPISTOLA LXXVII.(Erasm., III, 25. Pamel., Rigalt., Baluz., LXXVII. Paris., Oxon., Lips., LXXVI.) AD NEMESIANUM ET CAETEROS MARTYRAS IN METALLO CONSTITUTOS.
 
 
-[0414C] {#pl.4.0414c}
+[414C] {#pl.4.414c}
 158 EPISTOLA LXXVII.(Erasm., III, 25. Pamel., Rigalt., Baluz., LXXVII. Paris., Oxon., Lips., LXXVI.) AD NEMESIANUM ET CAETEROS MARTYRAS IN METALLO CONSTITUTOS.
 ARGUMENTUM.-- Miris praeconiis effert martyres ad metallum damnatos, singulis tormentis singula solatia pulchra antithesi opponens. In exilio autem scriptam colligere est, ex illis verbis: Nisi me ob confessionem nominis relegatum praefiniti termini arcerent.
 961 I. Cyprianus Nemesiano, Felici, Lucio, alteri Felici, Litteo, Poliano, Victori, Juderi Dativo coepiscopis, item compresbyteris et diaconibus, et caeteris fratribus in metallo constitutis martyribus Dei patris omnipotentis et Jesu Christi Domini et Dei conservatoris nostri aeternam salutem. Gloria quidem vestra poscebat, beatissimi ac dilectissimi fratres, ut ad conspectum atque ad complexum vestrum venire ipse deberem, nisi me quoque ob confessionem nominis relegatum praefiniti loci termini coercerent. Sed quomodo possum repraesento me vobis, et ad vos, etiamsi corpore et gressu venire non datur, dilectione tamen et spiritu venio, exprimens litteris animum meum, quo in istis virtutibus et laudibus vestris laetus exulto, participem me computans vobis, etsi non passione corporis, consortio charitatis. An ego possim tacere et vocem meam silentio premere cum de charissimis meis tam multa et gloriosa cognoscam quibus vos divina dignatio honoravit, ut ex vobis pars jam martyrii sui consummatione praecesserit meritorum suorum coronam de Domino receptura, pars adhuc in carcerum claustris sive in metallis et vinculis demoretur 962 , exhibens per ipsas suppliciorum moras corroborandis fratribus et armandis majora documenta, ad meritorum titulos 963 ampliores tormentorum tarditate proficiens, habitura tot mercedes in coelestibus praemiis quot nunc dies numerat in poenis? Quae quidem vobis, fortissimi ac beatissimi fratres, pro merito religionis ac fidei vestrae accidisse non miror, ut vos sic Dominus ad gloriarum sublime fastigium clarificationis suae honore provexerit, qui semper in Ecclesia ejus custodito fidei tenore viguistis, conservantes firmiter Dominica mandata, in simplicitate innocentiam, in charitate concordiam, modestiam in humilitate, diligentiam in administratione, vigilantiam in adjuvandis laborantibus, misericordiam in fovendis pauperibus, in defendenda veritate constantiam, in disciplinae severitate censuram. Ac, ne aliquid ad exemplum bonorum factorum deesset in vobis, etiam in confessione nunc 159 vocis et passione corporis fratrum mentes ad divina martyria provocatis, duces vos exhibendo virtutis, ut, dum grex pastores suos sequitur et quod fieri a praepositis cernit imitatur, paribus obsequiorum meritis a Domino coronetur.
 
 
-[0415C] {#pl.4.0415c}
+[415C] {#pl.4.415c}
 964 II. Quod autem, fustibus caesi prius graviter et afflicti, per ejusmodi poenas initiastis confessionis vestrae gloriosa primordia, execranda nobis ista res non est. Neque enim ad fustes christianum corpus expavit, cujus est spes omnis in ligno. Sacramentum salutis suae Christi servus agnovit. Redemptus ligno ad vitam aeternam ligno provectus est ad coronam. Quid vero mirum si vasa aurea et argentea in metallum, id est auri et argenti domicilium, dati estis, nisi quod nunc metallorum natura conversa est, locaque quae aurum et argentum dare ante consueverant, accipere coeperunt. Imposuerunt quoque compedes pedibus vestris, et membra felicia ac Dei templa infamibus vinculis ligaverunt, quasi cum corpore ligetur et spiritus 965 , aut aurum vestrum ferri contagione maculetur. Dicatis Deo hominibus et fidem suam religiosa virtute testantibus ornamenta sunt ista, non vincula; nec Christianorum pedes ad infamiam copulant, sed clarificant ad coronam. O pedes feliciter vincti, qui non a fabro sed a Domino resolvuntur! o pedes feliciter vincti, qui in itinere salutari ad paradisum diriguntur! o pedes in saeculo ad praesens legati, ut sint semper apud Dominum liberi! o pedes compedibus et traversariis interim cunctabundi, sed celeriter ad Christum glorioso itinere cursuri 966 ! Quantum vult hic vel invida crudelitas vel maligna, nexibus vos suis et vinculis teneat, cito a terris et poenis istis ad coelorum regna venietis. Non fovetur in metallis lecto et culcitris corpus, sed refrigerio et solatio Christi fovetur. Humi jacent fessa laboribus viscera; sed poena non est cum Christo jacere. Squalent sine balneis membra situ et sorde deformia; sed spiritaliter intus abluitur quod foris carnaliter sordidatur. Panis illic exiguus: at non in solo pane vivit homo, sed in sermone Dei (Deut. VIII, 3) . Vestis algentibus deest; sed qui Christum induit, et vestitus abundanter et cultus est. Semitonsi capitis capillus horrescit; sed, cum sit caput viri Christus, qualecumque illud caput deceat necesse est quod ob Domini nomen insigne est. Omnis ista deformitas detestabilis et tetra gentilibus, quali splendore pensabitur? Saecularis haec et brevis poena quam clari et aeterni honoris mercede mutabitur, cum, secundum beati Apostoli vocem transformaverit Dominus corpus humilitatis nostrae conformatum corpori claritatis suae (Philip. III, 21) ?
 
 
-[0417A] {#pl.4.0417a}
+[417A] {#pl.4.417a}
 967 III. Sed nec in illo, fratres dilectissimi, aliqua potest aut religionis aut fidei jactura sentiri quod illic nunc sacerdotibus Dei facultas non datur offerendi et celebrandi sacrificia divina. Celebratis, immo atque offertis sacrificium Deo et pretiosum pariter et gloriosum et plurimum vobis ad retributionem praemiorum coelestium profuturum, cum Scriptura divina loquatur et dicat: Sacrificium Deo spiritus contribulatus, cor contritum et humiliatum Deus non despicit (Psal. L, 18) . Hoc vos sacrificium Deo offertis, hoc sacrificium sine intermissione die ac nocte celebratis, hostiae facti Deo, et vosmetipsos sanctas atque immaculatas victimas exhibentes, sicut Apostolus adhortatur et dicit: Oro ergo vos, fratres, per misericordiam Dei, ut constituatis corpora vestra hostiam vivam, sanctam, placentem Deo, nec configuremini saeculo huic, sed transformemini in renovatione sensus, ad probandum quae sit voluntas Dei bona et placens et perfecta (Rom. XII, 1; Phil. III, 21) .
 
 
-[0417B] {#pl.4.0417b}
+[417B] {#pl.4.417b}
 968 IV. Hoc est enim quod praecipue Deo placeat, hoc est in quo majoribus 160 meritis ad promerendam voluntatem Dei opera nostra proveniant; hoc est quod solum Domino 969 de beneficiis ejus grandibus et salutaribus fidei ac devotionis nostrae obsequia retribuant, praedicante in Psalmis et contestante Spiritu sancto: Quid retribuam, inquit, Domino pro omnibus quae tribuit mihi? Calicem salutaris accipiam, et nomen Domini invocabo. Pretiosa in conspectu Domini mors justorum 970 ejus (Psal. CXV, 12, 13, 15) . Quis non libenter et prompte 971 calicem salutis accipiat? quis non appetat gaudebundus et laetus in quo aliquid et ipse Domino suo retribuat? quis non pretiosam in conspectu Domini mortem fortiter et constanter excipiat, placiturus ejus oculis qui nos in congressione nominis sui constitutos desuper spectans, volentes comprobat, adjuvat dimicantes, vincentes coronat, retributione bonitatis ac pietatis paternae 972 remunerans in nobis 973 quidquid ipse praestitit, et honorans quod ipse perfecit?
 
 
-[0418A] {#pl.4.0418a}
+[418A] {#pl.4.418a}
 V. Ipsius enim esse quod vincimus et quod ad maximi certaminis palmam, subacto adversario, pervenimus declarat et docet Dominus in Evangelio suo dicens: Cum autem vos tradiderint, nolite cogitare quomodo aut quid loquamini; dabitur enim vobis in illa hora quid loquamini. Non enim vos estis qui loquimini, sed Spiritus Patris vestri qui loquitur in vobis (Matth. X, 19, 20) . Et iterum: Ponite in cordibus vestris non praemeditari excusare. Ego enim dabo vobis os et sapientiam cui non poterunt resistere adversarii vestri (Luc. XXI, 14, 15) . In quo quidem et credentium magna fiducia est et culpa gravissima perfidorum non credere ei qui se opem suam daturum confitentibus pollicetur, nec rursus eumdem timere qui aeternam poenam negantibus comminatur.
 
 
-[0418B] {#pl.4.0418b}
+[418B] {#pl.4.418b}
 974 VI. Quae vos omnia, fortissimi ac fidelissimi milites Christi, insinuastis fratribus nostris, implentes 975 factis quod verbis ante docuistis, futuri maximi in regno coelorum, pollicente Domino et dicente: Qui fecerit et sic docuerit, maximus vocabitur in regno coelorum (Matth. V, 19) . Denique exemplum vestrum secuta, multiplex plebis portio confessa est vobiscum pariter et pariter coronata est, connexa vobis vinculo fortissimae charitatis, et a praepositis suis nec carcere nec metallis separata. Cujus numero nec virgines desunt, quibus ad sexagenarium fructum centenus accessit (Matth. XIII, 8) , quasque ad coelestem coronam gloria gemina provexit. In pueris quoque virtus major aetate annos suos confessionis laude transcendit, ut martyrii vestri beatum gregem et sexus et aetas omnis ornaret.
 
 
-[0419A] {#pl.4.0419a}
+[419A] {#pl.4.419a}
 VII. Qui nunc vobis, dilectissimi fratres, conscientiae victricis vigor, quae sublimitas animi, quae in sensu exultantia, qui triumphus in pectore, unumquemque vestrum stare ad promissum Dei praemium, de judicio Dei esse securum, ambulare in metallis, captivo quidem corpore, sed corde regnante 976 , scire Christum secum esse praesentem, gaudentem tolerantia servorum suorum per vestigia et vias suas ad regna aeterna gradientium? Exspectatis quotidie laeti profectionis vestrae salutarem diem, et jam jamque 977 de saeculo recessuri, ad martyrum munera et domicilia divina properatis, post has mundi tenebras visuri candidissimam lucem, et accepturi majorem passionibus omnibus et conflictationibus claritatem, Apostolo contestante et dicente: Non sunt condignae passiones hujus temporis ad superventuram claritatem quae revelabitur in nobis (Rom. VIII, 18) . Plane, quia nunc vobis in precibus efficacior sermo est, et ad impetrandum quod in pressuris petitur facilior oratio est, petite impensius et rogate ut confessionem omnium nostrum dignatio divina consummet, ut de istis tenebris et laqueis mundi nos quoque vobiscum integros et gloriosos Deus liberet, ut qui charitatis 161 et pacis vinculo copulati contra haereticorum injurias et pressuras gentilium simul stetimus pariter in regnis coelestibus gaudeamus. Opto vos, beatissimi ac dilectissimi fratres, in Domino bene valere et nostri semper et ubique meminisse.
 
 ### EPISTOLA LXXVIII.(Pamel., Rigalt., Baluz., LXXVIII. Paris., Oxon., Lips., LXXXII.) NEMESIANI, DATIVI, FELIGIS ET VICTORIS RESPONSUM AD CYPRIANUM.
 
 
-[0419C] {#pl.4.0419c}
+[419C] {#pl.4.419c}
 EPISTOLA LXXVIII.(Pamel., Rigalt., Baluz., LXXVIII. Paris., Oxon., Lips., LXXXII.) NEMESIANI, DATIVI, FELIGIS ET VICTORIS RESPONSUM AD CYPRIANUM.
 
 
-[0420A] {#pl.4.0420a}
+[420A] {#pl.4.420a}
 ARGUMENTUM.-- Epistola haec et duae sequentes nihil aliud quam responsa continent ad epistolam praecedentem, utpote quae gratiarum actionem continent, tum pro consolatione litteraria, tum pro subsidio una misso. Ex eo autem quod tres diversae epistolae rescriptae sunt ad unicam Cypriani, colligere est in diversis metalli fodinis constitutos fuisse episcopos qui eas scribunt. Quod confirmat Epistola LXXX, ubi certi metalli fit mentio.
 978 I. Cypriano fratri Nemesianus, Dativus Felix, et Victor in Domino aeternam salutem. Semper magnis sensibus pro temporis conditione litteris tuis locutus es, Cypriane dilectissime; quibus assidue lectis et pravi corriguntur et bonae fidei homines corroborantur. Dum enim non desinis tractatibus tuis sacramenta nudare, sic nos in fide 979 facis crescere et de saeculo homines ad credulitatem accedere. Nam quaecumque bona in multis libris tuis intulisti, nescius ipsum te nobis designasti; es enim 980 omnibus hominibus in tractatu major, in sermone facundior, in consilio sapientior, in patientia simplicior, in operibus largior, in abstinentia sanctior, in obsequio humilior, et in actu bono innocentior. Scis ei ipse, charissime, nostrum optabile votum esse quod te videamus, doctorem et amatorem nostrum, ad coronam magnae confessionis pervenisse.
 
 
-[0420C] {#pl.4.0420c}
+[420C] {#pl.4.420c}
 981 II. Nam, quasi bonus et verus doctor, quid nos discipuli secuti apud praesidem dicere deberemus, prior apud acta proconsulis pronuntiasti, et tuba canens Dei milites, coelestibus armis instructos, ad congressionis praelium excitasti, et in acie prima pugnans spiritali gladio diabolum interfecisti, agmina quoque fratrum hinc et inde verbis tuis composuisti, ut insidiae inimico undique tenderentur, et cadaveris ipsius publici hostis nervi concisi calcarentur. Crede nobis, charissime, quoniam non est a centesimo praemio minor tua innocens anima, quae nec saeculi primos impetus timuit, nec ire in exsilium recusavit, nec relinquere civitatem dubitavit, nec in deserto loco commorari 982 horruit; et, quoniam multis documentum confessionis dedit, ipsa martyrum prior duxit. Alios enim ad martyria facienda exemplo suo provocavit; et non tantum martyrum de saeculo jam excedentium socia esse coepit, sed cum et futuris coelestem amicitiam copulavit.
 
 
-[0421B] {#pl.4.0421b}
+[421B] {#pl.4.421b}
 983 III. Agunt ergo tibi nobiscum damnati maximas apud Deum gratias, Cypriane dilectissime, quod litteris tuis laborantia pectora recreasti, fustibus vulnerata membra curasti, compedibus pedes ligatos resolvisti, semitonsis capitis 984 capillaturam adaequasti, tenebras carceris illuminasti, montes metalli in planum deduxisti, naribus etiam fragrantes 985 , flores imposuisti, et tetrum odorem fumi exclusisti 986 . Fecit autem et prosecutum ministerium tuum et Quirini dilectissimi nostri quod per Herennianum hypodiaconum, et Lucianum et Maximum et Amantium acolytos distribuendum misisti 987 quaecumque necessitatibus corporum defuerant expediri. Simus ergo orationibus nostris alterutrum adjutores, et rogemus, sicut mandasti, ut Deum et Christum et Angelos in omnibus actibus nostris habeamus fautores. Optamus te, domine frater 162, semper bene valere et nostri meminisse. Saluta omnes qui tecum sunt. Omnes nostri qui nobiscum sunt te amant et salutant, et videre desiderant.
 
 ### EPISTOLA LXXIX.(Erasm., IV, 7. Pamel., Rigalt., Baluz., LXXIX. Paris., Oxon., Lips., LXXVIII.) AD EUMDEM LUCII ET CAETERORUM MARTYRUM RESPONSUM.
 
 
-[0422A] {#pl.4.0422a}
+[422A] {#pl.4.422a}
 988 EPISTOLA LXXIX.(Erasm., IV, 7. Pamel., Rigalt., Baluz., LXXIX. Paris., Oxon., Lips., LXXVIII.) AD EUMDEM LUCII ET CAETERORUM MARTYRUM RESPONSUM.
 ARGUMENTI esse ejusdem cum praecedenti, verba ipsa epistolae demonstrant, atque adeo non Lucii Romani Pontificis, sed Lucii martyris et episcopi Africani epistola est, multo minus autem Cypriani ad Lucium Papam.
 989 I. Cypriano fratri et collegae, Lucius et qui mecum sunt fratres, omnes in Domino salutem. Exultantibus nobis et laetantibus in Deo quod nos ad congressionem 990 armaverit et in praelio victores sua dignatione fecerit, supervenerunt litterae tuae, frater charissime, quas per Herennianum hypodiaconum et Lucianum et Maximum et Amantium acolythos misisti nobis; quibus lectis, recipimus 991 in vinculis laxamentum, in pressura solatium et in necessitate praesidium, et excitati 992 sumus et robustius animati ad si quid amplius fuerit poenarum. Nam ante passionem a te sumus ad gloriam provocati, qui prior nobis ducatum ad confessionem nominis Christi praebuisti 993 . Nos vero, secuti vestigia confessionis tuae, parem gratiam tecum speramus. Nam qui prior est in cursu prior est et ad praemium; et qui prior occupasti de quo coepisti, inde hoc nobis communicasti, demonstrans scilicet individuam charitatem 994 , quia semper nos dilexisti; ut quibus unus fuit spiritus in conjunctione pacis, esset precum tuarum 995 gratia et una corona confessionis.
 
 
-[0423A] {#pl.4.0423a}
+[423A] {#pl.4.423a}
 996 II. Accessit autem tibi, frater charissime, ad confessionis coronam retributio operum abundans mensura, quam accipies a Domino in die remunerationis, qui et te nobis litteris tuis repraesentasti, ut pectus illud tuum candidum et beatum, quod semper novimus, manifestares, et secundum latitudinem ejus nobiscum laudes Deo diceres, non quantum nos meremur audire, sed quantum tu potes dicere. Tuis enim vocibus et quae minus in nobis instructa erant exornasti et coufirmasti ad sustentationem earumdem passionum quas patimur, securi de praemio coelesti et de corona martyrii et de regno Dei, ex prophetia quam litteris tuis Spiritu sancto plenus spopondisti. Hoc totum 997 fiet, dilectissime, si nos orationibus tuis in mente habueris, quod te facere confido, sicut et nos utique facimus.
 
 
-[0423B] {#pl.4.0423b}
+[423B] {#pl.4.423b}
 III. Accepimus itaque, frater desiderantissime, id quod a Quirino et a te ipso misisti sacrificium 998 ex omni opere mundo. Sicut et Noe obtulit Deo, et delectatus est Deus in odorem suavitatis, et respexit in sacrificium ejus, ita et in vestrum respiciat et delectetur 999 reddere vobis hujus tam boni operis mercedem. Peto autem ut litteras quas ad Quirinum 1000 fecimus transmitti praecipias. Opto te, frater charissime ac desiderantissime, semper bene valere et nostri meminisse. Saluta omnes qui tecum sunt. Vale 1001 .
 
 ### 163 EPISTOLA LXXX.(Pamel., Rigalt., Baluz., LXXX. Paris., Oxon., Lips., LXXIX.) FELICIS, JADERIS, POLIANI, ET CAETERORUM MARTYRUM RESPONSUM AD CYPRIANUM.
 1002 163 EPISTOLA LXXX.(Pamel., Rigalt., Baluz., LXXX. Paris., Oxon., Lips., LXXIX.) FELICIS, JADERIS, POLIANI, ET CAETERORUM MARTYRUM RESPONSUM AD CYPRIANUM.
 
 
-[0423C] {#pl.4.0423c}
+[423C] {#pl.4.423c}
 ARGUMENTUM.-- Martyres supra dicti subsidium a Cypriano transmissum grati agnoscunt.
 Cypriano charissimo et dilectissimo Felix, Jader, Polianus, una cum presbyteris et omnibus nobiscum commorantibus apud metallum Siguense, aeternam in Domino salutem. Resalutamus te, frater charissime, per Herennianum 1003 hypodiaconum, Lucianum et Maximum fratres nostros fortes et incolumes adjuvantibus orationibus tuis; a quibus accepimus oblationis nomine non minimam quantitatem una cum litteris tuis quas scripsisti, in quibus dignatus es de verbis coelestibus nos tamquam filios confortare. Et Deo Patri omnipotenti per Christum ejus gratias egimus et agimus quod sic confortati et corroborati sumus per tuam allocutionem, petentes de animi tui candore ut nos assiduis orationibus tuis in mente habere digneris, ut confessionem vestram et nostram, quam Dominus in nobis conferre dignatus est, suppleat. Saluta omnes qui tecum commorantur. Optamus te, frater charissime, in Deo semper bene valere. Felix scripsi. Jader subscripsi. Polianus legi. Dominum meum Eutychianum 1004 saluto.
 
 ### EPISTOLA LXXXI.(Erasm., IV, 1. Pamel., Rigalt., Baluz., LXXXI. Paris., LXXX. Oxon., Lips., VI.) CYPRIANI AD SERGIUM ET ROGATIANUM ET CAETEROS CONFESSORES IN CARCERE CONSTITUTOS.
 
 
-[0424B] {#pl.4.0424b}
+[424B] {#pl.4.424b}
 EPISTOLA LXXXI.(Erasm., IV, 1. Pamel., Rigalt., Baluz., LXXXI. Paris., LXXX. Oxon., Lips., VI.) CYPRIANI AD SERGIUM ET ROGATIANUM ET CAETEROS CONFESSORES IN CARCERE CONSTITUTOS.
 ARGUMENTUM.-- Rogatianum et collegas confessores, in carcere constitutos consolatur, et exemplo Rogatiani senioris et Felicissimi martyrum animos illis addit. In exilio scriptam epistola ipsa indicat.
 
 
-[0424C] {#pl.4.0424c}
+[424C] {#pl.4.424c}
 1005 I. Cyprianus Sergio et Rogatiano et caeteris confessoribus in Domino perpetuam salutem. Saluto vos, fratres charissimi ac beatissimi, optans ipse quoque conspectu vestro frui, si me ad vos pervenire loci conditio permitteret. Quid enim mihi optatius et laetius posset accidere quam nunc vobis inhaerere, ut complecteremini me manibus illis quae purae et innocentes et Dominicam fidem servantes sacrilega obsequia respuerunt? Quid jucundius et sublimius quam osculari nunc ora vestra, quae gloriosa voce Dominum confessa sunt, conspici etiam praesentem ab oculis vestris, qui, despecto saeculo, conspiciendo Deo digni extiterunt? Sed, quoniam huic laetitiae interesse facultas non datur, 1006 has pro me ad aures et ad oculos vestros vicarias litteras mitto, quibus gratulor pariter et exhortor ut in confessione coelestis gloriae fortes et stabiles persevcretis, et ingressi viam Dominicae dignationis, ad accipiendam coronam spiritali virtute pergatis 1007 , habentes Dominum protectorem et ducem qui dixit: Ecce vobiscum sum omnibus diebus usque ad consummationem mundi 1008 (Matth., XXVIII, 20) . O beatum carcerem, quem illustravit vestra praesentia! o beatum carcerem, qui homines mittit ad coelum! o tenebras lucidiores sole ipso et luce hac mundi clariores, ubi modo constituta sunt! Dei templa et sanctificanda divinis confessionibus membra vestra.
 
 
-[0425B] {#pl.4.0425b}
+[425B] {#pl.4.425b}
 1009 II. Nec quicquam versetur in 164 cordibus et mentibus vestris quam divina praecepta et mandata coelestia, quibus vos ad tolerantiam passionis Spiritus sanctus semper animavit. Nemo mortem cogitet, sed immortalitatem, nec temporariam poenam, sed gloriam sempiternam, cum scriptum sit: Pretiosa est in conspectu Domini mors justorum 1010 ejus (Psal. CXV, 15) . Et iterum: Sacrificium Deo 1011 spiritus contribulatus, cor contritum et humiliatum Deus non despicit (Psalm. L, 19) . Et iterum, ubi loquitur Scriptura divina de tormentis quae martyres Dei consecrant et in ipsa passionis probatione sanctificant: Et si coram hominibus tormenta passi sunt, spes eorum immortalitate plena est. Et in paucis vexati, in multis bene disponentur, quoniam Deus tentavit illos, et invenit illos dignos se. Tamquam aurum in fornace probavit illos et quasi holocausti hostiam accepit illos, et in tempore erit respectus illorum. Fulgebunt justi, et tamquam scintillae in arundineto discurrent. Judicabunt nationes et dominabuntur populis, et regnabit eorum dominus in perpetuum (Sap. III, 4-8) . Quando ergo judicaturos vos et regnaturos cum Christo Domino cogitatis, exultetis necesse est et futurorum gaudio praesentia supplicia calcetis, scientes ab initio mundi sic institutum ut laboret istic in saeculari conflictatione justitia, quando in origine 1012 statim prima Abel justus occiditur, et exinde justi quique et Prophetae et Apostoli missi. Quibus omnibus Dominus quoque in se ipso constituit exemplum, docens ad suum regnum non, nisi eos qui se per 1013 viam suam secuti sint, pervenire dicens: Qui amat animam suam in isto saeculo, perdet illam. Et qui odit animam suam in isto saeculo, in vitam aeternam conservabit illam (Joa. XII, 25) . Et iterum: Nolite timere eos qui occidunt corpus, animam vero non possunt occidere: magis autem metuite eum qui potest et animam et corpus occidere in gehennam (Matth. X, 28) . Paulus etiam nos adhortatur ut qui ad Domini promissa venire cupimus, imitari Dominum in omnibus debeamus: Sumus, inquit, filii Dei. Si autem filii, et haeredes, haeredes quidem Dei, cohaeredes autem Christi, siquidem compatiamur, ut et commagnificemur 1014 . (Rom. VIII, 16) . Addidit etiam comparationem praesentis temporis et futurae claritatis dicens: Non sunt condignae passiones hujus temporis ad superventuram claritatem quae revelabitur in nobis (Ibid. 18) . Cujus claritatis gloriam cogitantes, pressuras omnes et persecutiones tolerare nos convenit, quia, etsi sunt multae pressurae justorum, ex omnibus tamen liberantur qui in Deum fidunt.
 
 
-[0427A] {#pl.4.0427a}
+[427A] {#pl.4.427a}
 1015 III. Beatas etiam feminas quae vobiscum sunt in eadem confessionis gloria constitutae, quae, Dominicam fidem tenentes et sexu suo fortiores, non solum ipsae ad gloriae coronam proximae sunt, sed et caeteris quoque feminis exemplum de sua constantia praebuerunt. Ac, ne quid deesset ad gloriam numeri vestri 1016 , ut omnis vobiscum et sexus et aetas esset in honore, pueros etiam vobis gloriosa confessione sociavit divina dignatio, repraesentans nobis tale aliquid quale Ananias, Azarias et Misahel illustres pueri aliquando fecerunt; quibus inclusis in caminum 1017 cesserunt ignes et refrigerium flammae dederunt, praesente cum illis Domino et probante quod in confessores et martyres ejus nihil posset gehennae ardor operari, sed quod qui in Deum crederent 1018 , incolumes semper et tuti in omnibus perseverarent. Et consideretis diligentius peto, pro vestra religione, quae apud pueros fides fuerit, quae promereri Dominum plenius potuit. Ad omnia enim parati, sicut omnes esse debemus, aiunt regi: Nabuchodonosor rex, non opus est nobis de hoc verbo respondere tibi. Est enim Deus, cui nos servimus, potens eripere nos de camino ignis ardentis,165 et de manibus tuis, rex, liberabit nos. Et si non, notum tibi sit quoniam diis tuis non servimus et imaginem auream quam statuisti non adoramus (Dan. III, 16-18) . Cum se crederent et pro fide sua scirent posse etiam de praesenti supplicio liberari, jactare hoc tamen et vindicare sibi noluerunt dicentes, Et si non, ne minor esset confessionis virtus sine testimonio passionis. Addiderunt posse omnia Deum facere, sed tamen non in hoc fidere ut liberari in praesentia vellent, sed illam libertatis et securitatis aeternae gloriam cogitarent.
 
 
-[0428A] {#pl.4.0428a}
+[428A] {#pl.4.428a}
 1019 IV. Quam fidem vos quoque retinentes et die ac nocte meditantes, toto corde ad Deum prompti, contemptu praesentium futura tantummodo cogitatis, ut ad fructum regni aeterni et ad complexum et osculum Domini et conspectum venire possitis, ut sequamini in omnibus Rogatianum presbyterum, gloriosum senem, viam vobis 1020 ad gloriam temporis nostri religiosa virtute et divina dignatione facientem, qui cum Felicissimo fratre nostro quieto semper et sobrio excipiens ferocientis populi impetum, primum hospitium vobis in carcere praeparavit, et metator quodam modo vester, nunc quoque vos antecedit. Quod ut consummetur in vobis, assiduis orationibus Dominum deprecamur, ut, initiis ad summa pergentibus, quos confiteri fecit, faciat et coronari. Opto vos, fratres charissimi ac beatissimi, in Domino semper bene valere et ad coronam coelestis gloriae pervenire. Victor diaconus et qui mecum sunt vos salutant.
 
 ### EPISTOLA LXXXII.(Pamel., Rigalt., Baluz., LXXXII. Paris., LXXXI. Oxon., Lips., LXXX.) AD SUCCESSUM, DE NUNTIIS ROMA REVERSIS PERSECUTIONEM NUNTIANTIBUS.
 
 
-[0429A] {#pl.4.0429a}
+[429A] {#pl.4.429a}
 1021 EPISTOLA LXXXII.(Pamel., Rigalt., Baluz., LXXXII. Paris., LXXXI. Oxon., Lips., LXXX.) AD SUCCESSUM, DE NUNTIIS ROMA REVERSIS PERSECUTIONEM NUNTIANTIBUS.
 ARGUMENTUM.-- Nuntiat Successo episcopo Cyprianus, persecutione acriori jam decreta per Valerianum imperatorem (haud dubie cum Gallieno), passum Romae Xistum pontificem VIII idus Augusti, idque ut collegis caeteris significet petit, quo suum quisque gregem ad martyrium animet. Cum autem paulo post mense septembri passus sit Cyprianus, non dubium quin sub finem vitae scripta sit haec epistola.
 
 
-[0429B] {#pl.4.0429b}
+[429B] {#pl.4.429b}
 1022 I. Cyprianus Successo fratri salutem. Ut non vobis in continenti scriberem, frater charissime, illa res fecit, quod universi clerici sub ictu agonis constituti, recedere istinc omnino non poterant, parati omnes pro animi sui devotione ad divinam et coelestem gloriam. Sciatis autem eos venisse quos ad Urbem propter hoc miseram, ut quomodocumque de nobis rescriptum fuisset, exploratam sibi veritatem ad nos perferrent. Multa enim varia et incerta opinionibus ventilantur. Quae autem sunt in vero ita se habent. Rescripsisse Valerianum ad senatum ut episcopi et presbyteri et diacones in continenti animadvertantur, senatores vero et egregii viri et equites Romani 1023 , dignitate amissa, etiam bonis spolientur; et, si ademptis facultatibus christiani esse perseveraverint, capite quoque mulctentur; matronae vero, ademptis bonis, in exsilium relegentur; Caesariani autem quicumque vel prius confessi fuerant vel nunc confessi fuerint, confiscentur et vincti in Caesarianas possessiones descripti 1024 mittantur. Subjecit etiam Valerianus imperator orationi suae exemplum litterarum quas ad praesides provinciarum de nobis fecit: quas litteras quotidie speramus venire, stantes secundum fidei firmitatem ad passionis tolerantiam, et expectantes de ope et indulgentia Domini vitae aeternae coronam. Xistum autem in cimiterio animadversum sciatis octavo iduum augustarum die, et cum eo diacones quatuor 1025 . Sed et huic persecutioni quotidie insistunt praefecti in Urbe; ut, si qui sibi oblati fuerint, animadvertantur, et bona eorum 166 fisco vindicentur.
 
 
-[0430B] {#pl.4.0430b}
+[430B] {#pl.4.430b}
 II. Haec peto per vos et caeteris collegis nostris innotescant, ut ubique hortatu eorum possit fraternitas corroborari et ad agonem spiritalem praeparari, ut singuli ex nostris non magis mortem cogitent quam immortalitatem, et, plena fide ac tota virtute Domino dicati, gaudeant magis quam timeant in hac confessione; in qua sciunt Dei et Christi milites non perimi, sed coronari. Opto te, frater charissime, semper in Domino bene valere.
 
 ### EPISTOLA LXXXIII.(Pam., Rigalt., Baluz., LXXXIII. Paris., LXXXI. Oxon., Lips., LXXXI.) AD CLERUM ET PLEBEM, DE SUO SECESSU, PAULO ANTE PASSIONEM.
 
 
-[0431A] {#pl.4.0431a}
+[431A] {#pl.4.431a}
 1026 EPISTOLA LXXXIII.(Pam., Rigalt., Baluz., LXXXIII. Paris., LXXXI. Oxon., Lips., LXXXI.) AD CLERUM ET PLEBEM, DE SUO SECESSU, PAULO ANTE PASSIONEM.
 ARGUMENTUM.-- Cum jam, sub finem vitae, ad hortos suos reverso Cypriano nuntiaretur missos esse qui se Uticam ad supplicium pertraherent, secessit. Ne vero metu mortis id fecisse crederetur, hac epistola causam reddit, ut nempe non alibi quam Carthagine, in conspectu suorum, martyrium subiret.
 1027 I. Cyprianus presbyteris et diaconibus et plebi universae salutem. Cum perlatum ad nos fuisset, fratres charissimi, commentarios esse missos qui me Uticam perducerent, et consilio charissimorum persuasum esset ut de hortis nostris interim secederemus, justa interveniente causa, consensi, eo quod congruat episcopum in ea civitate in qua Ecclesiae Dominicae praeest, illic Dominum confiteri et plebem universam praepositi praesentis confessione clarificari. Quodcumque enim sub illo confessionis momento confessor episcopus loquitur, aspirante Deo, ore omnium loquitur. Caeterum mutilabitur honor ecclesiae nostrae tam gloriosae, si ego episcopus alterius ecclesiae praepositus, accepta apud Uticam super confessione sententia, exinde martyr ad Dominum proficiscar, quandoquidem ego et pro me et pro vobis apud vos confiteri et ibi pati, et exinde ad Dominum proficisci, orationibus continuis deprecer et votis omnibus exoptem et debeam. Expectamus ergo hic, in secessu abdito constituti, adventum proconsulis Carthaginem redeuntis, audituri ab eo quid imperatores super Christianorum laicorum et episcoporum nomine mandaverint, et dicturi quod ad horam Dominus dici voluerit.
 
 
-[0432A] {#pl.4.0432a}
+[432A] {#pl.4.432a}
 1028 II. Vos autem, fratres charissimi, pro disciplina quam de mandatis Dominicis a me semper accepistis, et secundum quod me tractante saepissime didicistis, quietem et tranquillitatem tenete, nec quisquam vestrum aliquem tumultum fratribus moveat, aut ultro se gentilibus offerat. Apprehensus enim et traditus loqui debet; siquidem in nobis Dominus positus illa hora loquatur, qui nos confiteri magis voluit quam profiteri 1029 . Quid autem de caetero nos observare conveniat antequam in me super confessione nominis Dei proconsul sententiam ferat, instruente Domino in commune disponemus. Incolumes vos, fratres charissimi, Dominus noster in Ecclesia sua permanere faciat et conservare dignetur. Ita fiat per suam misericordiam 1030 .
 
 
-[0432B] {#pl.4.0432b}
+[432B] {#pl.4.432b}
 167 Tres epistolae quae sequuntur inter epistolas Cypriani reperiuntur in quibusdam libris antiquis 1031 .
 
 ### EPISTOLA CORNELII PAPAE AD CYPRIANUM.
@@ -1481,164 +1480,164 @@ Dilectionis tuae non delectabilia et contra fidei regulam scripta suscepi, in qu
 ### AD PLEBEM CARTHAGINIS.
 
 
-[0433A] {#pl.4.0433a}
+[433A] {#pl.4.433a}
 AD PLEBEM CARTHAGINIS.
 Cyprianus plebi Carthagini consistenti aeternam in Domino salutem. Gratias quidem agimus Deo Patri et Domino Jesu Christo, qui vos adunatos atque in conventicula restituit. Propter quam rem memoravimus et scriptum beatissimorum martyrum atque confessorum voluimus ad consilium nostrum servare. Jubet desuper majestas atque Spiritus sanctus, cujus in nobis gratia testis est salutaris. Nam, cum tractaret de traditoribus, jubet tam in Evangelio quam in Apostolo, tam in Psalmis quam in Prophetis et caeteris Scripturis: Scrutamini (Joa. V, 39) . Quo scrutato a nobis, inventis 1032 ab iis qui Scripturas sanctas tradiderunt non mereri eos congredi consilium nostrum, id est consilium habitare. Nemo est enim qui hoc consilium condreatur 1033 non coelestem spectet. Ac propterea memoravimus ut ii qui taliter Scripturas tractaverunt ad statum plebis et judicium ab ipsis porrectum, nec aliqua actio ab ipsis promi, sed nec etiam ad statum sacrificii neque plebis esse proximi; qui utique, jam dudum derelicta plebe, nudata altaria, prompta sacrificia 1034 . Merito haec memorantes cum moestitia atque dolore animi profici teste ad Dominum quod debuimus statuere, quam omnes disceptationes et dissensiones et haereses et scandala hauserant, ne ulterius provocent se homines seu minus fidei seu Scripturis leves sint et lectores id statuimus atque statuimus 1035 , atque statuto nostro recedi nolumus, ut si qui tradidit praepositus huic plebi mereantur antistitem administrantem altari ac corpore integro. Iis vero jussimus a quibus et sacrificium offerri jubemus, merito praeceptis iis 168 obtemp erari debet, nec aliud fiet quam statim evangelica vox sincera cata Johannem loquitur: Nolo, inquit, de manibus vestris sacrificia, quia non venistis ad me cum hostia munda. Qui utique hostiam mundam non offert, hostia de manibus ejus non ascendit. Nam iterum legimus: In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum (Joan. I, 1) . Qui per Verbum finctionem finxerint dare res inhabitabiles apud illos seu veras scripturas sanctas seu fictas, qui dat vocem et qui dat desideria proxima, qui utique finget tradere supplebit traditionem. Merito negantes volumus interim veniam habere confitentes patres. Nam qui dicit se Scripturas non habere, utique paratus fuit et torqueri, quorum exempla habemus. Tertio negaverunt, et sacramentum non tradiderunt. Hi autem qui nec interrogati obtulerunt, interim usque ad statum consilii laici communicabunt. Verumtamen in statum consilii quod Scriptura sancta promoverit, secundum sententiam fixam sanctis et amicis Dei suppleri volumus, cum jam testes et proximi aliquid jam dudum statuerant nostri antecessores. Ob quam rem necesse est nos testibus consentire complecti et supplere. Opto vos in Domino semper bene valere. Amen. Deo gratias.
 
 ### AD TURASIUM PRESBYTERUM.
 
 
-[0434A] {#pl.4.0434a}
+[434A] {#pl.4.434a}
 AD TURASIUM PRESBYTERUM.
 Cyprianus benedicto et dilectissimo parenti Turasio in Domino aeternam salutem. Charitatis tuae scripta percepi, quibus animum tuum dolore commotum de filiae dormitione cognovi. Non aliud principaliter admiratus sum quam christiani pectoris in te jactatam fuisse virtutem, ut animum flecteres ad dolorem. Stupeo murum fidei penetratum vulneribus orbitatis, quem sepire debuerat spes resurrectionis et regni coelestis. Numquam spes cum dolore concordat, nec fides aliquando sentit quacumque jacturam. Resurgere credimus mortuos, et plangimus: quid faceremus, si mori tantummodo sine resurrectione praeciperet Deus? Voluntas utique ejus sola sufficeret ad solatium, cui nullum praeponendum scimus affectum. Quod dederat abstulit qui creaverat. Quid certas plangere quod ad tempus acceperas? Commodaverat ut haberes quantocumque tempore voluisset, et cum vellet rursus auferret. Nihil abstulit tuum qui recipere dignatus est proprium. Creditum suum recipere decuerat creditorem, et nihil aliud decet quam creditori suo gratias agere mutuantem. Sic Job legimus quam sequamur devotissimam vocem: Dominus, inquit, dedit, Dominus abstulit. Sicut Domino placuit, ita factum est. Sit nomen Domini benedictum (Job I, 21) . Parum ergo non erat haec sola consolatio contra luctum quod nemo lugere debeat cum aliquid reddiderit alienum, quia fas non erat apud alium detineri quod domino suo fuerat necessarium. Additur consolationis alia providentia, quae jaculis occurrat orbitatis. Gaudere debuimus de saeculo recedentibus, si saeculi contra nos inimicitias sentiremus, et plangimus beneficia Domini, qui nobis quod praestat infirmitati nostrae praestat. Periclitari volebat adhuc qui dolet aliquem dormientem, et inter fluctus vitae praesentis videre cupiebat miserum laborare. Ad quid christianum et fidelem animam putas intra carcerem mundi remorari debuisse, cui totus mundus naufragium est? 169 Tantis et talibus tempestatibus vitae tot impugnationes diaboli, tot corporis bella, tot clades saeculi, tot calamitates evasit. Et lacrymas fundis, quasi nescias quid in te ipse quotidie patiaris. Propter quod Dominus sic admonet Apostolos suos dicens: Si me diligeretis, gauderetis, quoniam vado ad patrem (Joan. XIV, 28) . Plane mortuum Lazarum flevit, sed non tuis lacrymis. Resurrectionis promissor dolere non poterat, ne fidem perfidiam faceret quam docebat. Doluit Lazarum non dormientem, sed potius resurgentem, et flebat quem cogebatur, propter salvandos alios et confundendos incredulos, ad saeculum revocare. Hanc vitam dans Dominus ingemiscebat, quam tu doles esse sublatam. Contra lacrymas ejus pugnant lacrymae tuae, et amor tuus amori ejus non convenit. Fletus ejus non habet parem. Ille nolebat reddere laboribus quem dilexerat, et tu amare te credis cui laborum volebas adhuc restare tormenta? Caeterum, si putas eum mortuum Lazarum doluisse, ante non permisisset exire qui repellere poterat mortem, aut certe non fleret qui mortuum resuscitandi postmodum habuerat potestatem. Unde apparet eum sola ea causa fuisse commotum, quod ad hostilem vitam charissimum suum revocare denuo propter credituros aliquos vel confundendos incredulos urgebatur. Denique sic subsecutus est Dominus dicens: Ergo, Pater, ut credant quia tu me misisti, ait clara voce: Lazare, prodi foras (Joan. XI, 43) . Et factum est. Gaudere ergo debes unde ille coactus est flere, ne videaris dormientis felicitatibus invidere. Ab alieno mundo ad proprium transivit, transivit ad Dominum, et de hostili patria ad paternam patriam migravit ad coelum, dicente Apostolo: Scimus, inquit, quoniam, si terrena domus nostra hujus corporis resolvatur, quod habitationem habemus non manu factam aeternam in coelis (II Cor. V, 1) . Caruit ergo domo, quam nec nosse debuerat; caruit malis civibus, quorum odia sustinebat, ne adhuc peregrinaretur in terra contraria, sicut Apostolus memorat dicens: Quamdiu sumus in hoc saeculo, peregrinamur a Domino (Ibid., 6) . Non nobis ergo debet luctus incumbere, quisquis a peregrinatione redire meruerit ad propriam regionem, maxime cum non inanis et vacuus redire noscatur qui christianitatis mercatus est lucrum, propter quod venit ad mundi commercium. Negotium explicavit, rediit, et Deo debitum solvit. Comparavit propter quam descenderat emptionem, et ad Dominum regredi properavit, cui offerat mercem, ut comparatae mercis tam securitatem accipiat quam honorem. Et ego, inquies, nulla promissorum coelestium dubitatione conturbor, sed sola separatione morientis aestuans desolatus solatio pii pignoris jactor. Excusatio haec est sine dubio fragilitatis humanae, quae patrocinari non potest diffidentiae. Si enim desolationem homines ferre non valerent, numquam prorsus a se sua pignora dimisissent. Destitutos se a morientibus conqueruntur, et vivos filios aut propter litteras aut propter honores aut propter negotia peregrinis regionibus credunt, et, gaudent tota vita sine affectibus commorari, dummodo capiant quod de suis cupiunt pignoribus adipisci; et ut ad palatia pergant, peregrinantur. Ad studia dignitatis navigant acquirenda, vel causas patrimonii explicandas per labores et pericula proficiscentes impellunt, nec secum vacare quos diligunt patiuntur. Et ut ad palatium coeli, ad studia Christi, ad honorem vitae perpetuae, ad patrimonium possessionis aeternae 170 cum securitate valeant pervenire, nemo filios suos libenter a se gratulatur abscedere. Propter incerta per incerta filium vel fratrem vel parentem peregrinari unusquisque compellit, et propter certa per certa suorum aliquem proficisci nullus admittit. Ad comparanda peccata gaudent tam parentes a filiis quam filii a parentibus separari provocante diabolo, ad indulgentiam percipiendam nolunt ab invicem Deo vocante discerni, ut appareat non pro nostra ratione nos dolere quemcumque videmur amittere, sed indicium magis ostendere diffidentiae, qui non sustinemus nostrorum profectiones ad Dominum, quorum peregrinationes in saeculo gratulamur. Quia credimus mundi lucris, toleramus divisa nostri corporis membra. Si crederemus Dei promissis, post abscessionem nostrorum nihil aliud quam gratias debuerant resonare nostri pectoris gaudia. Mihi crede, semper in omnibus incredulitas moeret, et sicut non potest nosse fides quod doleat, sic diffidentia sola doloribus tenetur ancilla. Nam si dormientes dicimus, dormientes utique credere debemus, non mortuos, sed requiescentes interim secundum vocem Domini fideliter loquentis: Omnis, inquit, qui credit in me, licet moriatur, vivet (Joan., XI, 25) . Si cui medicus homo promitteret quicquam, sine dubio promissioni ejus negare non poterit omnino laetitiam. Nunc quia Dominus Christus fabricator et resuscitator promittit, non times plangere, ut fideliorem Christo pariter et potentiorem medicum videaris in promissionibus judicare. Sed destitutam, dicis, doleo senectutem, quia debueram meos liberos potius antecedere, ne in laboribus remanerem. Quando de spiritualibus bonis quodcumque tractatur, nihil est omnino de carnalibus ante oculos reponendum. Ego tibi melius profiteor evenisse, quoniam non carnalem sed spiritualem circa te considero fidelitatem. Tu te dicis de alicujus pignoris obitu in senectute confectum. Ego contra comprobo sublevatam senectutem tuam. Amputavit Dominus sollicitudinem quae te torquebat de viva filia ne periret. Melius utique nunc mortuam saeculo redisse ad Dominum vivam quam vivam saeculo doleres forsitan apud Dominum mortuam. Gaude tibi quod christianam mereberis sequi, quam secutus in coelo gaudeas rursus amplecti. Non te deseruit, sed praecessit; et ne doleret excedentem patrem suscipere festinavit. Non amisisti tua nutrimenta. Si luctum horrueris et senex tuum obtulisse pignus Domino deputare poteris, potes secundum votum habere post Abraham, si non potes primum, ut quod ille non trepidavit offerre, tu saltem videaris de sublato gaudere. Ab illo Dominus postulavit, a te tulit. Ille jussioni paruit, tu voluntati consensisti. Ille per illicitam legem naturae quem Dominus sibi probavit devotum, te saltem per licitam conditionem religionis annotet religiosum, advocet religiosum. Nam sive voluntate nec necessitate compelleris devotionis Domino aliquid exhibere, in qua parte te christianum poteris approbare. Erubescat incredulitas nostra cum gentilibus, si Domino vult esse subjecta. Communis est nobis cum illis exitus mortis, et dolores illorum superamus doloribus nostris. Quid ageremus si peculiariter aliquid exigeretur a nobis quod ad dedecus nostrum pertineret? Gentiles dolores saepe contemnunt, cum non ad promissa coelestia sed ad poenas tartari rapiantur. Et nos 171 plangimus euntes ad coelum. Consideret christianus talis quid deinceps mereatur qui nec imitari contendit exempla sanctorum, nec contemptum habere gentilium. Illi luctus desperando despiciunt, et nos sperando despicere conamur. Denique vendere liberos saepe non dubitant, ut vivos, quod pejus est, spernant. Et nos nec defunctorum obitus sublevant. Et nos sublatos captivitati et libertate donatos volumus servire. Filios suos intrepide mortalibus tradunt, et nos de nostro simul et suos liberos et nostros liberandos dimittere sacrilega mente cunctamur, quasi tutius apud homines judicemus magis quam penes Dominum commendari aliquem filiorum. Pudendum nescio quid christianus est apud gentiles opprobrii; quibus pejores sine dubio judicantur quos pares habere non dicam meliores fuerat putare criminosum. Christiani nolunt vel gratulatione suos deducere ad bona, gentiles tradere non cunctantur ad mala. Postremo vel cum ipsa felicitate nostrorum morientium cogamur animum flectere, et desideriis eorum desideria nostra incipiant repugnare. Laetantur illi qui exeunt venientes ad requiem. Laetemur et nos cum ipsis, saltem computantes nostrorum exeuntium beatitudinem. Si religiosus vel novitius qui evasit, si non potes vel exulta quia placuisse cognoscis participium tui sanguinis Christo, maxime quod vel de occasione debeas tolerare Domini voluntatem, cui non potes contradicere. Et cum sit omnibus communis hic casus, vanus dolor est, qui nec primus videtur esse nec solus. Sed dicis: Nullus me de mea desolatione mentis angor exulcerat, sed pro delictis parvuli morientis humanitatis affectus impulsat. Nec hoc licet commovere animum christianum, ne contra Christi imperia luctetur. Quid est inter quoscumque et qualescumque filios dimisisse, quos jubeamur a Domino pro causa devotionis odisse, Melius nunc salvat animam suam moriens. Relinquit in pace, ne persecutionem dimittere cum suo interitu non valeret, ipse illi auxiliatur in mundo quorum mater habitat in coelo, et qui matri subvenit, et filiis pro certo succurrit. Postremo vide si habeat aliquis dolore concidi, ubi sine aliquo remedio potest aliquis fatigari. Sapienter debet dolere qui dolet, ne perdat sine causa quod dolet. Nunc autem contra luctum sumenda sunt arma, ut spes nostra possit habere victoriam. Principaliter quod Dominus voluit suscipere gratulemur. Denique quia hoc omnibus in mundo commune additur, privatum particulare nostrum quod ad requiem revocamur. Sequitur consummatio omnium gaudiorum, quae in resurrectione invicem nobis Domino reformante reddetur, sicut Apostolus pollicetur: Nolumus igitur ignorare vos, fratres, de dormientibus, ut non contristemini sicut et caeteri qui spem non habent. Si enim credimus quod Jesus mortuus est et resurrexit, sic et eos qui dormierunt in Jesu adducet cum eo (I Thess. IV, 12) . Haec tibi, benedicte, pro charitate mutua transmisi. Caeterum scio te bene valere, alios consolari. Tunc te orbitas non inveniet penetrabilem, si alios contra illam non cessabis armare. Opto te, frater charissime, semper bene valere et nostri meminisse.
 
 
-[0191A] {#pl.4.0191a}
+[191A] {#pl.4.191a.2}
 369 EPIST. I.--Hanc epistolam habent omnes editiones et plerique libri veteres. Non extat tamen in uno bibliothecae Regiae, in uno monasterii sancti Remigii Remensis, in duobus monasterii Compendiensis, in eo quem habui ex monasterio sancti Michaelis in periculo maris, neque demum in Corbeiensi. Quod ideo annotandum esse arbitratus sum quia vir doctissimus Nicolaus Rigaltius, haud dubie lapsu memoriae, vel per incogitantiam, in observationibus suis ad opera sancti Cypriani refert plures varias lectiones istius epistolae ex codice Corbeiensi, in quo ea non habetur.
 
 
-[0191B] {#pl.4.0191b}
+[191B] {#pl.4.191b}
 Primum illa locum obtinet in multis codicibus antiquis, in Veronensi nimirum omnium vetustissimo, in Seguieriano item antiquissimo, in duobus Vaticanis, in omnibus iis quibus usus est Guillelmus Morellius, in eo qui fuit Raymundi episcopi Acconensis, ut annotatum reperi manu Simonis Goulartii, qui eo usus est, et in viginti et uno eorum cum quibus ego contuli opera beati Martyris. Immo in codice sancti Eligii Attrebatensis ita scriptum vidi in calce istius epistolae: Explicit prima epistola.
 Illam sanctus Augustinus citat, ex eaque fragmenta refert in libro IV de Doctrina Christiana, cap. 14, et in Sermone 312, in nova editione pag. 1256. Cyprianumque graviter reprehendit quod illam spumeo verborum ambitu ornaverit; quia nimirum putabat, ut opinor, regnum Dei, ut verbis utar Sulpitii Severi in prologo libri de Vita Sancti Martini, non in eloquentia sed in fide constare. Ego vero mecum saepenumero admiratus sum illam Augustini censuram in hac epistola, quae tota de Deo est et reprehensio morum corruptorum et depravatorum saeculi, reprehendentis gravitatem et eloquentiam sermonis, tamquam si res Dei electissimis verbis gravissimisque sententiis rhetorice ornare fas non esset. Contra, si uspiam opus est eloquentia, id vero in primis, mea quidem sententia, palam est obtinere debere in compositionibus ad majestatem et gloriam summi Dei pertinentibus, quamvis, ut ait sanctus Hilarius in libro II de Trinitate, ad ea quae Dei sunt exequenda sermo omnis infirmus sit. Item Macarius Mucius in praefatione ad carmen suum de Triumpho Crucis: Negare non ausim, inquit, eam esse divinarum rerum vim atque dignitatem, ut nullo stylo assequi possimus non tamen ita remotam censeo, ut Camoenis inaccessibilem rear. Nam, ut ait Novatianus in libro de Trinitate, ad cogitandam et ad eloquendam Dei majestatem, et eloquentia omnis merito muta est et mens exigua est. Exemplis talibus plena sunt omnia. Quis umquam reprehendit eloquentiam in sancto Joanne Chrysostomo? quid eruditius aut acutius Apologetico Tertulliani? qui, ut ait sanctus Hieronymus in epistola ad Magnum adversus Jovinianum, cunctam saeculi continet disciplinam: quid elegantius Octavio Minucii Felicis? Neque Arnobio sua defuit eloquentia. Lactantii libros divinarum Institutionum omnes consentiunt Tullianam eloquentiam redolere. Etiam lucubrationes sancti Hieronymi, tamen etsi is in epistola ad Pammachium scribat dissimulandam et fugiendam esse eloquii venustatem in interpretatione ecclesiastica, quam ipse vitavit in interpretatione librorum sacrae Scripturae, rhetoricae tamen flosculis ubique abundant et ambitiosa eloquentia, et illorum qui hoc scribendi genere utuntur defensionem suscepit in eadem epistola ad Magnum. Ex quo necessario consequitur reprehensioni obnoxios esse auctores ecclesiasticos melioris 370 notae, si censura a sancto Augustino lata adversus hanc Cypriani epistolam justa est ac legitima. Quare amplectenda omnino mihi videtur Lactantii sententia qui (lib. V, cap. 1) ait scientiam litterarum non modo nihil nocere religioni atque justitiae, sed etiam prodesse quamplurimum si is qui eas didicerit sit virtutibus instructior et veritate sapientior. Etiam is qui anno 1483 procuravit editionem Venetam operum sancti Cypriani ita loquitur in praefatione sua: Aequo enim satis animo ferre nequaquam possum recentiorum quorumdam novam haeresim, qui nullum orationis florem sequentes putant quod expolito limatoque tractatur eloquio rei sacrae admodum officere. Et paulo post: Nam si eloquentiam rem mediam esse agnoscunt, qua et recte uti et male possumus, quis mentis compos dicere audet non debere dogmatis christiani professores in defendenda veritate ea uti qua in extollenda falsitate omnes abusi sunt gentiles? Ita etiam sensit Joannes Maldonatus scribens ad Petrum Madurum: Cur enim, inquit, Christus non habeat meliores oratores quam diabolus? In eadem quoque sententia fuisse Joannem Sichardum liquet ex praefatione ejus ad libros Recognitionum sancti Clementis. Extat in volumine Orationum M. Antonii Majoragii oratio adversus eos qui ornandae orationis studium et dicendi elegantiam vituperant, eorumque opinionem vocat haeresim. Paulus quoque Cortesius in prooemio libri sui sententiarum damnat eos theologos qui disserendi elegantiam a theologia sejungunt. Et nihilominus verum est quod ait sanctus Hieronymus in epistola de Filio prodigo ad Papam Damasum, in ecclesiasticis rebus non quaeri verba sed sensus. Ita etiam sensit Faustinus episcopus in praefatione libri de Fide contra Arianos: In causa, inquit, fidei non sermonum sublimitas requirenda est, quando ipsa sola testimonia sufficiunt. Ad Donatum de erroribus mundi et contemptu ejus Camb. Dun. Vict. De disciplina ad Donatum Voss. 4. de Gratia Dei. Oxon. Gold.
 
 
-[0193C] {#pl.4.0193c}
+[193C] {#pl.4.193c}
 I.-- Bene admones. In libro Fuxensi scriptum est: Vere admones, et in margine, Alii dicunt: Bene. Hanc porro lectionem esse meliorem, praeter auctoritatem veterum exemplarium, probatur etiam auctoritate Rufini in prologo Homiliarum Origenis in Numeros, apud Henricum Valesium in annotationibus ad Historiam Ecclesiasticam Eusebii (pag. 129) , ubi sic habetur: Utor verbis tibi, frater, beati martyris. « Bene admones, Donate charissime. Nam et promisisse me memini. » Et paulo post: « Sed reddendae pollicitationi non tempestivum, ut ille ait, sed tempestuosum nobis tempus ac turbidum fuit. » Ex his interim beati Cypriani verbis colligi posse videtur illum in hac epistola respondere ei qua Donatus eum admonuerat uti promissis ac recepto suo satisfaceret. Non inde tamen colligi debet epistolium quod Pamelius invenit in codice Camberonensi, quodque nos invenimus etiam in veteri libro qui fuit Francisci Pithoei, inde, inquam, colligi non debet epistolium illud, in cujus fronte positum est nomen Donati ad Cyprianum scribentis, esse admonitionem qua permotus Cyprianus hanc epistolam ad eum dedit Non dubitabat Pamelius quin legitimus Donati foetus esset, eamque sententiam facile amplexus est illustrissimus cardinalis Baronius in Annalibus ecclesiasticis. Alii illud ut spurium rejecerunt, quorum ego opinioni lubenter accedo. Et tamen arbitror istic, uti fecere Rigaltius et episcopus Oxoniensis, esse ponendum, ne quam mihi negligentiam curiosus lector imputare possit. Sic ergo habet:
 
 
-[0193D] {#pl.4.0193d}
+[193D] {#pl.4.193d}
 Donatus Cypriano. Credo te retinere, sanctissime Cypriane, quae nobis fuerit apud oratores garrulitas, unus sensus, una cogitatio, individua dilectio. Quare non et in divina lectione ita animis roboramur, aut non ea semper nobis fuit cogitatio, sicut promittebamus, ut simul crederemus?
 Donate. Donati nomen vulgatissimum erat in Africa, ut etiam scriptum est in capite tertio epistolae secundae sancti Augustini ad Eleusium, Glorium et Felices. Sequenti saeculo, Lactantius librum de Mortibus Persecutorum scripsit ad Donatum confessorem, illum ipsum, ut opinari licet, cui dicavit etiam librum de Ira Dei. Persto enim in ea sententia quam prompsi cum ederem librum de Mortibus Persecutorum. Scio virum optimum et mihi reverendum Nicolaum Le Nourry aliter sensisse, et Donatum cui inscriptus est liber de Ira Dei putasse fuisse diversum ab eo cujus nomen extat in initio libri a me editi. Diversos autem fuisse hinc se probare putavit vir optimus quod ex libro de Ira Dei manifestum sit Donatum cui dicatus est fuisse recenter conversum ad religionem Christi, quod de alio dici non posse ait. Erravit in nomine vir clarissimus. Transtulit ad Donatum ea quae pertinebant ad Demetrianum, cui dicatus est liber de Opificio Dei, ex quo constat Demetrianum rudem adhuc fuisse nostrorum mysteriorum.--371 Donate. In codice sancti Arnulphi Metensis scriptum est: Bene admones, frater charissime Donate.
 
 
-[0194B] {#pl.4.0194b}
+[194B] {#pl.4.194b}
 Indulgente vindemia. Ennodius, lib. IX, epist. 2: Sit inter nos felicium vindemiarum vice colloquium.
 Solemnes ac statas. Multum variant in hoc loco libri veteres. Quidam enim habent statutas pro ratas, alii ratas tutasque, vel ratas tantum. Unus vero habet solemnes ac ratas, et supra lineam vel statutas. Ego praefero lectionem vulgatam, quae mihi videtur optima et certissima. Nam Cicero dixit alicubi solemne et statum sacrificium In lege III Cod. de Dilationib., legitur: Feriae sunt vel repentinae vel solemnes. Solemnes autem jurisconsulti eas esse aiunt quae sunt anniversariae ac legitimae. Recte igitur Cyprianus dixit inducias sive ferias solemnes ac statas, quas ideo statas appellari ait Festus quia certo statutoque die observantur. Vide Macrobium lib. I Saturn., caput 16, et Juretum ad Symmachum, lib. III, epist. 21, ad illum locum, et feriarum reliquiae.
 
 
-[0194C] {#pl.4.0194c}
+[194C] {#pl.4.194c}
 Locus etiam. Cicero in libro de claris Oratoribus: Sed, quo facilius sermo explicetur, sedentes, si videtur, agamus. Cum idem placuisset illis, tum in propatulo propter Platonis statuam consedimus. Hieronymus, lib. II adversus Jovinianum: Platonici quoque et Stoici in templorum locis et porticibus versabantur. Rusticus diaconus in praefatione dialogi adversus Acephalos: Silentium loci et temporis commoditas et commune constitutum et ab aliis rebus feriae nobiscum interim concurrunt simul.
 
 
-[0194D] {#pl.4.0194d}
+[194D] {#pl.4.194d}
 Fatiscentis Id est fessi et labentis, ut apud Virgilium et Ovidium. Hanc lectionem, quae optima et verissima est, non inveni nisi in uno libro meo veteri optimo. Reliqui omnes et omnes editiones habent fatigantis. Lucretius, libro III, loquens de anima, cum dixisset eam ceu fumum dissolvi in altas aeris auras, addit, Simul aevo fessa fatiscit. Et lib. V dicit omnia vinci ab aevo, etiam saxa et altas turres, Et delubra deum simulacraque fessa fatisci. Similem errorem in Actis sanctarum martyrum Perpetuae et Felicitatis annotavit Lucas Holstenius, ubi, pro eo quod legitur defatigationibus, censet legendum esse de factionibus. (Male codicum prope omnium et editionum lectioni Baluzius ex uno libro substituit fatiscentis. Fatigantis enim idem est ac jocantis, ludentis. Cf. Chr. Gfr. Mulleri obss. ad 5 loca epist. Cypr., Gerae 1776, p. 2 sqq. [GOLDHORN.])
 
 
-[0195B] {#pl.4.0195b}
+[195B] {#pl.4.195b}
 Studentibus fabulis. Ego semper existimavi locum hunc esse mendosum et viros doctissimos frustra hactenus laborasse in eo emendando vel explicando. Cum vero ei quaererem medicinam, occurrit mihi commutandam fortean esse vocem studentibus cum voce ludentibus, ut istic legatur ludentibus fabulis, ut apud Minucium fabulis fallentibus. Nam fabulis ludere dixit Ausonius in epistola tertia ad librum, ut eat ad Probum: Suescat peritis fabulis simul jocari et ludere. Ludentibus igitur fabulis, sed peritis et seriis, colloquium agebant Cyprianus et Donatus. Neque enim putandum est eorum sermones fuisse ludicros aut rerum colloquia leviorum, cum de rebus maximi momenti ad gloriam et religionem summi Dei pertinentibus tractaretur inter viros graves: nisi si, qui mos est dialogorum, Donatum et se ipsum locutos esse supposuit Cyprianus quae numquam locuti erant, ut de se ipso et Varrone ait Cicero in initio Academicarum Quaestionum. Julius Firmicus in praefatione librorum de Institutione Matheseos, honestas et varias sermonum fabulas serebamus.
 
 
-[0195C] {#pl.4.0195c}
+[195C] {#pl.4.195c}
 Erudire. Deest hic aliquid; sensus enim non est integer. Sed sunt pleraque istiusmodi in Cypriano. Cum videret autem Lombertus sensum non esse integrum, sic vertit hunc locum ac si Cyprianus scripsisset, conscientiam pectoris erudire juvat.
 Familiae strepentis. Sanctus Hieronymus in Epistola ad Demetriadem, de virginitate servanda, eam laudat quod inter gemmas et sericum, inter eunuchorum et puellarum catervas, et adulationem et ministeriae familiae perstrepentis, et exquisitas epulas, quas amplae domus praebebat abundantia, appetisset jejuniorum laborem, asperitatem vestium, victus continentiam. Item in epistola ad Laetam, de institutione filiae, monet ne intersit nuntiis servitorum, neque familiae perstrepentis lusibus misceatur. Et in calce libri adversus Helvidium, inter incommoda matrimonii rursum numerat familiam perstrepentem.
 
 
-[0195D] {#pl.4.0195d}
+[195D] {#pl.4.195d}
 Petamus hanc sedem. Citat hunc locum Abaelardus in extremo libro II Theologiae Christianae.
 Erratici palmitum nexus. Cicero in libro de Senectute: « Vitis quidem, quae natura caduca est, et nisi fulta sit, ad terram fertur, eadem, ut se erigat, claviculis suis quasi manibus quicquid est nacta complectitur, quam serpentem multiplici lapsu et erratico ferro amputans coercet ars agricolarum, ne silvescat sermentis et in omnes partes fundatur. » 372 Sidonius lib V, Epist. 17: « Hic pars sub umbra palmitis adulti quam stipitibus altatis cancellatimque pendentibus pampinis superducta texuerat. » Vide infra in notis ad librum primum Testimoniorum adversus Judaeos cap. 21, in voce cilicium.
 Viteam porticum. Virgilius, lib. III Georgicorum: Hic noctem ludo ducunt, et pocula laeti Fermento atque acidis imitantur vitea sorbis. Prudentius in Hamartigenia: Sepibus et densis vallentur vitea rura. Et in Hymno ante cibum: Hic ubi vitea pampineo Brachia palmite luxuriant.
 
 
-[0196B] {#pl.4.0196b}
+[196B] {#pl.4.196b}
 Frondea tecta. Ex Virgilio, lib. IV Georgicorum, Et frondea semper Tecta petunt. Ovidius, lib. III Fastorum, Frondea facta casa est. Arator. lib. II Actuum Apostolicorum, dixit frondeam comam veris. Sic Cicero, enarraturus sermones inter ipsum, Quintum fratrem et Titum Pomponium Atticum habitos de legibus, cum dixisset Platonem cum Clinia et cum Lacedaemonio Mogillo aestivo die in cupressetis Cnidiorum et spatiis sylvestribus de institutis rerum publicarum ac de optimis legibus disputasse, ait se et Quintum et Atticum, inter procerissimas populos, in viridi opacaque ripa inambulantes, tum autem residentes, quaesiisse iisdem de rebus aliquid uberius quam forensis usus desideret. Sic Lucianus in Dialogo domus Socratem ait sub platano frondente et herba virescente et fonte limpido sedisse cum Phaedro Myrrhinusio. Vide Sirmondum in notis ad Sidonium, lib. II, Epist. 1, in verbo hyppodromus.
 
 
-[0196C] {#pl.4.0196c}
+[196C] {#pl.4.196c}
 In aures. Codex Beccensis habet in auras, quod satis congruit cum his quae sequuntur.
 Animus simul. Idem codex, anima simul et auditus instruitur et pascitur obtutus.
 Oculus tuus. Haec est lectio veterum editionum et plurimorum veterum codicum optimae notae. Primus omnium Rigaltius mutavit et edidit, oculos tuos fixus es. Secuta est postea editio Anglicana, quae Rigaltianam imitata est, quamvis in ea adnotatum sit lectionem quam nos revocamus extare in pluribus antiquis codicibus manuscriptis. Miror autem eam lectionem, quae latina non est, potuisse placere hominibus eruditis. Ortam illam esse manifestum est ex permutatione litterarum o et u, quas Quintilianus, lib. I, cap. 4, adnotat olim persaepe mutari solitas in scribendo, quod etiam adnotatum reperi in libro primo Prisciani. Itaque in vetustissimo epistolarum sancti Cypriani codice, 1305 bibliothecae Calbertinae, qui fuit olim Thuanae, diserte scriptum est oculos tuos fixus est, sed supra lineam littera u juncta est cum his duabus vocibus, ut sciret lector emendationem esse et eam esse veram lectionem quae superposita erat. Nam ego saepe vidi in vetustis codicibus aliorum scriptorum eumdem modum emendationis servatum, nimirum ubi per errorem scripta erat littera o superpositam esse litteram u et e converso. Confirmat autem lectionem libri Colbertini etiam ille qui fuit Raymundi episcopi Acconensis, in quo scriptum erat oculus tuus fixus es. Quare recte mea sententia fecit Lucas Fredericus Reinhartus, qui in sua Epistolarum sancti Martyris editione veterem lectionem revocavit, et ad marginem rejecit eam quam Rigaltius substituerat. Plinius, lib. XI, cap. 37: Animo autem videmus, animo cernimus. Oculi, ceu vasa quaedam, visibilem ejus partem accipiunt atque transmittunt.
 
 
-[0197B] {#pl.4.0197b}
+[197B] {#pl.4.197b}
 Tam aure. Antea legebatur tam ore quam mente, pessimo sensu. Neque enim ore audimus, sed aure. Psalmo XLVIII: Auribus percipe verba oris mei, et alibi saepe. Hunc Cypriani locum ego emendaveram ex certissima conjectura. Putabam autem me primum fuisse qui illum emendasset; verum postea deprehendi eam emendationem fuisse factam ante me a Rigaltio in observationibus suis. Neque mihi placet censura Gronovii censentis hanc Rigaltii emendationem non esse legitimam: nihil enim ad hunc locum faciunt verba Plinii, attentus et pendens, quae Gronovius, lib. III Observat., cap. 12, affert ut ostendat vocem ore non esse mutandam in aure.
 
 
-[0197C] {#pl.4.0197c}
+[197C] {#pl.4.197c}
 Totus auditor. Plinius lib. I, cap. 7, loquens de Deo; Totus est visus, totus auditus. Item Novatianus in libro de Trinitate: Caeterum ipse totus oculus, quia totus videt; totus auris, quia totus audit. Hinc sanctus Leo papa in sermone Nativitatis Domini: Dominus tuus ubique praesens. Et Cyprianus ipse, in initio libri de Oratione Dominica (pag. 204) , ait: Deum ubique esse praesentem, audire omnes et videre. Quod Ar. Ben. Bod. 3. Quo Lamb. Eb. Lin. NC. 1. Spir. Thu. Voss. Vict. Quo indultis vindemiis resolutus Voss. 4. Statutas Lam. Ben. Ebor. Lin. NC. 1. Reg. Voss. 4. Sed male. Ratas Foss. Vict. Sortiatur Lam. Bod. 3. Ebor. Lin. NC. 1. Ben. Foss. Vict. Voss. 4. Feriatur Thu. Stupentibus Vict. Eloquium Lam. Ebor. Lin. NC. 1. Ben. Vites videmus Eb. Ar. Pem. Lam. Reg. Vites quas videmus Bod. 3. NC. 1. Spir. Pem. Et. Man. Fossat. Videmus oblectantem prospectum Thu. Et vites Oxon. Ut pascit Salis. Cura nunc Mich. Vict. Oculos tuos fixus es Oxon. Quo ore qua Lam. Lin. NC. 1. Ebor. Voss. 2. Tam ore quam Bod. 3. Fossat. Spir. Rem. Erasm. Moen. Morell. Quo more qua mente Thu. Vict. O quam recta mente Voss. 4. Quam ore, quam mente Oxon.
 II.-- Exilis ingenii. Hieronymus in praefatione libri tertii in Epistolam ad Galatas: 373 Exilis ingenii rivulum vix parvo strepentem murmure sentientes. Ruricius episcopus Lemovensis, lib. I, Epist. 10: Me sciatis laborare egestate ac sterilitate exilis ingenii. Symmachus lib. IX, Epist. 10: Mei ingenii exilitas etiam parum miratur. Aliis verbis idem dixit Lactantius, in capite primo libri de Opificto Dei: Quantum possibilitas intelligentiae meae pervidet. Cassianus in praefatione Collationum: In quantum tenuitas nostri suffecit ingenii. Julius Firmicus in praefatione de Institutione Matheseos: In nobis tenue est ingenium. Pro quo Martialis lib IX, epigr. 51, dixit pusillum ingenium Hieronymus in epitaphio Nepotiani: Grandes materias ingenia parva non sustinent. Arnoldus Bonevallensis in editione Anglicana: Sublimes materias sublimium ingeniorum exigunt tractatores. Recte. Etenim magna ingenia, ut ait Velleius Paterculus, magnis adjutoribus egent. Praeclare Quintilianus in praefatione Oratoriarum Institutionum: Illud tamen in primis testandum est, nihil praecepta atque artes valere nisi adjuvante natura. Quapropter, cui deerit ingenium non magis haec scripta sunt, quam de agrorum cultura sterilibus terris. Idem, lib. VIII, cap. 4, ait ut terram cultu, sic animam disciplinis uberiorem fieri. Ammianus Marcellinus, initio libri XVI: Instrumenta omnia mediocris ingenii si suffecerint commoturus.
 
 
-[0198B] {#pl.4.0198b}
+[198B] {#pl.4.198b}
 Culminibus. Ita omnes editiones ante Pamelianam. Consentiunt etiam vetera exemplaria. Quamquam autem vox culmis, quam Pamelius alteri substituit, bona sit et bonum sensum constituat, revocandam esse putavi veterem lectionem, quae et ipsa optima est: culmen enim significat summitatem alicujus rei. In codice Turonensi scriptum est culminibus, et supra lineam vel culmis.
 Non eloquentiae viribus. Hieronymus in epistola ad Pammachrum pro libris suis adversus Jovinianum: Porro eloquentiam, quam pro Christo in Cicerone contemnis, in parvulis non requiras Ecclesiastica interpretatio, etiamsi habet eloquii venustatem, dissimulare eam debet et fugere.
 
 
-[0198C] {#pl.4.0198c}
+[198C] {#pl.4.198c}
 Non diserta. Hieronymus in epistola ad Nepotianum de vita clericorum: Audi igitur, ut beatus Cyprianus ait, non diserta, sed fortia. Raricius, lib. I, Epist. 17. Certi sumus quod non tam diserta cupitis audire sed fortia. Julianus Pomerius, lib. III, de vita contemplativa, cap. 34; Prudentibus viris non placent phalerata sed fortia.
 Nec ad audientiae. Codex episcopi Acconensis, nec audientiae popularis illecebra culto sermone fucata. Culmis Oxon. Facultatem Ben. Metum Goul. In judicii contentione Vict. Lin. Goul. Judicii concione Thu. Foss. Nobili Fab. Domino et de Deo Foss. Et de Domino et de Deo Thu. Purae Voss. 4. Illecebras Ar. Lam. Fucatam Thu.
 III.-- Ego cum in tenebris. Citat hunc locum sanctus Augustinus, Sermone 312, in nova editione. Videtur autem Sedulius ab hoc loco mutuasse quae de sua conversione ad Deum scribit in Epistola ad Macedonium. Cum saecularibus igitur studiis occupatus, inquit, vim impatientis ingenii, quod Divinitatis in me providentia generavit, non utilitati animae sed inani vitae dependerem, et litterariae solatia disciplinae lusibus infructuosi operis, non auctori, deservire, tandem misericors Deus rerum conditor clementius fabricam sui juris aspexit et stultos in me mundanae sapientiae diutius haberi sensus indoluit, ac fatuum prudentiae mortalis ingenium coelesti sale condivit Mox ut carnis oculos interior caligo deseruit, per sentes dumosi ruris errantia in herbam florei cespitis revolvi vestigia, tutoque nisu melioris arbitrii cultum illustrati pectoris Deo dicavi. Minucius Felix de se loquens: Cum, discussa caligine, de tenebrarum profundo in lucem sapientiae et virtutis emergerem. Lucianus, presbyter Antiochenus, apud Rufinum, lib. IX, cap. 6, asserens fidem nostram adversus gentiles: Erravimus etiam nos aliquando, et simulacra quae ipsi finximus deos coeli ac terrae putabamus auctores. Commodianus, Instructione 26: Gens et ego fui, perversa mente moratus, et vitam istius saeculi veram esse putabam. Vide etiam Instruct. 1 et 33.
 
 
-[0198D] {#pl.4.0198d}
+[198D] {#pl.4.198d}
 In nocte caeca. Id est idololatria. Hieronymus in caput tertium Jonae: Proponamus beatum Cyprianum, qui prius idololatriae assertor fuit, et in tantam gloriam crevit eloquentiae ut oratoriam quoque doceret Carthagini, audisse tandem sermonem Jonae, et ad poenitentiam conversam in tantam venisse virtutem ut Christum publice praedicaret, et pro illo cervicem gladio flecteret.
 
 
-[0199C] {#pl.4.0199c}
+[199C] {#pl.4.199c}
 Renasci. Non enim nascimur sed renascimur Christiani. Tertullianus in Apologetico: Fiunt, non nascuntur Christiani. Item Hieronymus in libro adversus Vigilantium et in Epistola ad Laetam de Institutione filiae. Apud Primasium in Prologo commentarii in Epistolas Pauli, Christiani aiunt ad Judaeos: Filios Abrahae non facit nativitas, sed fides. Vide quae de Christianorum nativitate ait Munnulus a Girba in Concilio Carthaginensi, et quae Pontius diaconus in vita Cypriani dicit de nativitate coelesti.
 In auro . . . purpura. Hieronymus in Epistola ad Heliodorum de Laude vitae solitariae, et in Epistola ad Laetam de Institutione filiae, In auro atque purpura ludere. M. Cato apud A. Gellium, lib. II, cap. 18: Fures privatorum facinorum in nervo atque in compedibus aetatem agunt, fures publici in auro atque in purpura. Sanctus Ambrosius sive quis alius, lib. III Officior., cap. 3, ait: Servorum tamen occulta furta, divitum rapinae publicae. Seneca, Epist. LXXVI: Nemo ex istis quos purpuratos vides felix est, non magis quibus sceptrum et chlamydem in scena fabulae assignant.
 
 
-[0199D] {#pl.4.0199d}
+[199D] {#pl.4.199d}
 Fascibus ille. Ista Cyprianum de se scripsisse censuit Guillelmus Cave, quia putabat illum honoribus in republica functum antequam fieret christianus. Verum cum nuspiam inveniamus illum habuisse honores, magistratus, imperia, nulla nos ratio movere potest ut verba illa pertinere putemus ad Cyprianum. Rhetorem fuisse scimus, sed non proconsulem, praetorem, aut praesidem, nec ullo alio magistratu functum. Error ille hinc ortus est quod Cyprianum nostrum confudit cum Cypriano Antiocheno. Porro fascium decus et imperium dixit Columella in praefatione librorum de Agricultura.
 
 
-[0200C] {#pl.4.0200c}
+[200C] {#pl.4.200c}
 Officiosi agminis. In uno ex veteribus libris meis legitur honestioris agminis . . . Sic etiam habebat codex episcopi Acconensis.
 Poenam putat. Vide quae de hoc argumento annotat Casaubonus ad librum tertium Suetonii in verbo: Si non dominaris.
 Illecebris. In editionibus Pamelii et Rigaltii additur assuetum. Angli annotant Pamelium vocem illam addidisse contra fidem omnium veterum exemplarium. Quod verum est. Ego enim illam non reperi nisi in uno regio quod fuit olim sancti Martini Turnacensis. In Divionensi, in recentiore Remigiano, et in uno meo scriptum est deditum. Quod indicare videtur adjectam hanc vocem fuisse ab eo qui putaret deesse hic aliquid. Itaque arbitratus sum recte censuisse Anglos illam esse eliminandam.
 
 
-[0200D] {#pl.4.0200d}
+[200D] {#pl.4.200d}
 Libido praecipitet. Seneca, Epist. X: Tunc audaciam acuit, libidem irritat, iracundiam instigat. Commodianus Instructione 63: Libido praecipitat. Ubi interim admonendum est, quamvis res sit exigui momenti, in veteri libro Commodiani istic scriptum esse Belligerare cupis pro eo quod Rigaltius edidit Belligerare quaeris. Ergo Pamei. nullis praesidiis posuit. Hujus Voss. 4. Forte viae Oxon. Armatus Ar. Lam. Eb. Exponeret: corporis licet male impressi fere omnes et mss. Corporea Rigalt. Manente materia Thu. Hominem ac mentem Vict. Quid impossibilius aiebam, quam Pem. Lam. Eb. Reg. Quin Pem. Foss. Spir. Rem. Manu. Cui Goul. Lam. Quomodo Voss. 4. Genitum in sinu, nota marginalis vet. cod. Gemino situ Voss. 4. Spir. Genitum in sinu Bod. 3. Et libido praecipitet Thu.
 IV.-- Erroribus. Plerique libri veteres et editiones omnes ante Manutianam praeferunt horroribus. Et tamen multi libri habent erroribus. Quod ego puto istic esse melius. Contra paulo infra retinui horroribus in hac ipsa Epistola, ut suo loco dicetur.
 Offavebam. Ita scriptum vidi in quibusdam libris veteribus, pro quo veteres editiones ante Rigaltianam adfavebam. Infra in Epistola LII, videmus offocari pro suffocari et offectura pro effectura in sententia quam in causa baptismi haereticorum protulit Munnulus a Girba in concilio Carthaginensi.
 In proprias laudes. Ruricius, lib. II, Epist. I; In propriis laudibus, sicut dicitur, est odiosa jactatio. Ita vetus codex sancti Galli, pro quo Canisius edidit jactantia. Quo verbo usum esse Cyprianum satis constat. Vera profecto est illa Cypriani sententia. Unde illud vulgatum: Laus proprio sordescit in ore. Proverbiorum XXI: Laudet te alienus, et non os tuum. Augustinus in Epistola ad Valerium Comitem: Et ideo de te narratio suavior nobis erat quia ea dicebat quae ipse non posses, ne quidem me inquirente, rescribere, ne tuarum laudum, quod sancta Scriptura prohibet, fieres praedicator. Apud Eusebium, lib. II Hist. eccles., cap. 30, multum vituperatur Paulus Samosatenus quod de se magnifice loqueretur, non ut episcopus, sed ut sophista quidam et impostor. Plinius, lib. I, Epist. VIII: Etenim, si alienae quoque laudes parum aequis auribus accipi solent, quam difficile est obtinere ne molesta videatur oratio de se aut de suis disserentis. Dionysius Halicarnasseus in initio Historiarum suarum ait non futurum se esse multum in propriis laudibus quod audientibus graves molestasque se esse sciret. Symmachus, lib. I, Epist. I: Nempe derides quod de me aliqua justo indulgentius praedicavi. Et haec est vera atque digna reprehensio. Omnis quippe ostentatio non caret suspicione mendacii; quia quicquid assumitur, proprium non putatur. Dehinc jactantia avara laudis multum decoquit de pudore. Hinc fortassis illud Symmachianum a Sidonio laudatum: Ut vera laus ornat, ita falsa castigat. Cui sententiae consonat Anastasius papa in epistola ad Joannem episcopum Hierosolymitanum: Duplex enim causa me hoc poscere constringit, ne consacerdotis tui sensibus aut dolorem falsa laus ingerat, aut pudorem vera succendat. Quintilianus lib. IV, cap. 1: Nonnumquam contingit relatio meritorum, de quibus verecundius dicendum erit sua quam aliena laudantis. Et lib. XI, cap. 1: Omnis sui vitiosa jactatio est, affertque audientibus non fastidium modo, sed plerumque etiam odium. Ante eum Cicero dixerat in libro I Officiorum: Deforme etiam est de se ipso praedicare. Sciebat enim verum esse quod Julius Caesar ait in libro secundo Commentariorum de bello civili, libenter homines de suis laudibus praedicare: quod non factitasse illum tradit Dio Cassius lib. XXXVII. Et tamen idem Cicero putabat licere interdum de se magnifice praedicare. Ait quippe in libro Officiorum: Licet enim, Marce fili, apud te gloriari, ad quem et haereditas hujus gloriae et facinorum imitatio pertinet. Idem in Oratione de Responsis aruspicum: Potest quisquam in rebus magnis cum invidia versatus satis graviter contra inimici contumeliam sine sua laude respondere. Plautus in Amphitruone: Qui non deliquit, decet audacem esse, confidenter pro se et proterve loqui. Licet enim aliquando excurrere in proprias laudes, exemplo sancti Pauli apostoli in Epistola secunda ad Corinthios (XI, 22): In quo quis audet, ut insipiens dico, audeo et ego. Hebraei sunt, et ego. Israelitae sunt, et ego. Ministri Christi sunt, ut minus sapiens dico, plus ego. In sudoribus plurimis, in carceribus abundantius, in plagis supra modum, in mortibus frequenter, etc. Quomodo autem se quis possit aliquando laudare explicat sanctus Augustinus in Psalmum CXLIV. Extat apud Plutarchum libellus qua quis ratione se ipsum citra invidiam laudare possit. Aristoteles de semetipso, ut Valerius Maximus tradit lib VII, cap. 3, in neutram partem loqui debere praedicabat, quoniam laudare se vani, vituperare stulti esset. Nam in se dicere non est fere nisi scurrarum, ut ait Quintilianus lib. VI, cap. 3. Vide Demosthenis orationem de Corona.
 
 
-[0202C] {#pl.4.0202c}
+[202C] {#pl.4.202c}
 Timor innocentiae custos. Columella in praefatione libri XII: Metus plurimum confert ad diligentiam custodiendi. T. Livius lib. XXXIV: Disciplina custos infirmitatis, quam inter validiores optime timor continet. Vegetius lib. IV, cap. 12: Timor magis frangit insuetos. Tertullianus lib. II, de Cultu feminarum: Timor fundamentum salutis est. In Psalmo CXVIII: Initium sapientiae timor Domini. Et alibi: Beatus vir qui timet Dominum. Lactantius in libro de Ira Dei, cap. 11, ait religionem esse non posse ubi metus nullus est. Item illud in libro III Thebaidos et apud Petronium: Primus in orbe deos fecit timor. Relatio Leonis Papae II, ad Constantinum imperatorem inserta actis sextae synodi: Pietas enim vestra fructus misericordiae est. Potestas autem custos est disciplinae. Ennodius in Vita sancti Epiphanii ait verecundiam esse matrem bonorum operum.
 
 
-[0202D] {#pl.4.0202d}
+[202D] {#pl.4.202d}
 Ne securitas. Cyprianus in libro de Lapsis p. 132: Traditam nobis disciplinam pax longa corruperat. Secnndae enim res, ut ait T. Livius libro VI, negligentiam creant; ideoque eis non multum fidendum idem ait in libro XLII. Vide notas nostras ad librum sextum Salviani. Ego memini Ebor. Ben. Nam et ipse Lam. Ebor. Voss. 2. Vict. Implicatus Thu. Foss. Segnis vitiis Thu. Eram desperatione Thu. Voss. Fict. Desuper se lumen deest apud Pam. Rig. Coeperunt add. Voss. 4. Putabatur esse, agnoscere terrenum fuisse, quod prius ut vere Dei esse . . . . . Lam. Et. Goul. Vict. Scribere in proprias Ben. Ebor. Lam. In propriis laudibus Pem. Otiosa Spir. Rem. Eras. Foss. Vict. Peccatum fuerit Lam, Ar. Eb. Generis NC. 1. Dei omne Oxon. Sumpto vigore Voss. 4. Quod in mentes nostras clementer Dominus influxit Ar. Ebor. Inflixit, Ben. Lam. Bod. 3. Voss. 4. Spir. NC. 1. Pem. Eras. Manut. Inluxit Morell. Vict. Justam per orationem Ben, Ar. Ne cum accepta s. i. par. vetus Pem. Lam. Eb. Ben. Voss, 2. Nec recepta Foss.
 V.-- Viam teneas. Quidam libri veteres praeferunt semitam. Pamelius, a quo caeteri acceperunt, edidit: Si justitiam teneas, si illapsa firmitate vestigii tui incedas, si in Deum viribus totis etc.
 Illapsa. Id est, si ita firmo pede viam justitiae teneas ut ab ea non deflectas, ut non labaris: illapsa, id est, non lapsa. Libellus Precum Marcellini et Faustini: Inlapsa firmitate vestigii. Quae sunt verba Cypriani.
 Virtute sincera. Ista exciderunt in editionibus Pamelii et Rigaltii. Extant enim in aliis et in multis antiquis codicibus. Anglicana editio reposuit.
 
 
-[0203B] {#pl.4.0203b}
+[203B] {#pl.4.203b}
 Medelam dolentium. Ita codex monasterii Beccensis et codex episcopi Acconensis. Veronensis et unus Vaticanus medellam dolentium. Veteres editiones habebant in medulla adolescentium. Morellius posuit in medulla adolentium. In codice sancti Arnulphi Metensis scriptum est in medela adolentium. In uno regio et in uno meo, inde medela languentium. Atque hanc lectionem esse meliorem existimasse videtur Rigaltius, et vocem dolentium, quae hodie extat in vulgatis editionibus, censet esse potius ab interprete quam ab auctore. Et quia in antiquis editionibus videbat scriptum esse in medulla adolescentium, quam scripturam confirmant quaedam vetera exemplaria, hinc collegit emendatissimum fore hunc locum si scriberetur in medelam dolescentium. Verum ego hanc vocem nuspiam reperi. Itaque puto lectionem veterum librorum, quam retinui, praeferendam esse voci novae, quae nullam aliam habet originem quam conjecturam Rigaltii. In Epistola LIV, pag. 77, scriptum est: Merito trahebatur dolentium poenitentia. Porro medulla pro medela positum aliquando fuisse per errorem librariorum videre poterit lector in tomo Capitularium pag. 1011.
 
 
-[0203D] {#pl.4.0203d}
+[203D] {#pl.4.203d}
 Venenorum. Duo libri veteres habent veternorum.
 Erraticos spiritus. Infra in libro de Idolorum Vanitate, pag. 226, Spiritus insinceri et vagi. Ubi vide notas.
 Ejulantes. Tertullianus in Apologetico: Christum timentes in Deo et Deum in Christo subjiciuntur servis Dei et Christi. Ita de contactu atque afflatu nostro, contemplatione et repraesentatione ignis illius correpti, etiam de corporibus nostro imperio excedunt inviti et dolentes et vobis praesentibus erubescentes. Idem, adversus Scapulam: Daemones autem non tantum respuimus, verum et revincimus et quotidie traducimus et de hominibus expellimus, sicut plurimis notum est. Minucius Felix: Haec omnia sciunt plerique vestrum ipsos daemones de semetipsis confiteri quoties a nobis et tormentis verborum et orationis incendiis de corporibus exiguntur. Julius Firmicus, de Errore profanarum religionum: Sic in corpore hominum constituti dii vestri verbo Dei spiritualium flammarum igne torquentur, et qui apud vos quasi dii coluntur, apud nos religiosae fidei medela, Christi gratia, humano subjacentes imperio et tormenta repugnantes sustinent, et victi poenis ultricibus subjugantur. Lactantius lib. IV, cap. 27: Quanto terrori sit daemonibus hoc signum sciet qui viderit, quatenus adjurati per Christum de corporibus quae obsederint fugiant. Etiam reliquiae martyrum fugabant daemones. In libello quippe Precum Marcellini et Faustini scriptum est de virtute reliquiarum Rufiniani martyris: Sciunt hoc Neapolitani in Campania, ubi reliquiae cruoris ejus in obsessis corporibus daemonia affligunt. Vide Hieronymum in libro adversus Vigilantium, ubi idem testatur de reliquiis martyrum. Justitiae Semitam Lin. Teneas illapsa firmitate vestigii Lam. NC. 1. Ebor. Thu. Foss. Vestigiis tuis Voss. 4. Morel. Qualis Voss. 4. Munere divino Vict. Censura Lam. Eb. Lin. Refraenatur Lam. Ben. Ebor. Thu. Vict. Illic fide Viet. Sancta Ben. Extingui Thu. Ad expugnandos homines Vict. Immerserant Thu. Sed poena Thu. Quia Oxon.
 
 
-[0204C] {#pl.4.0204c}
+[204C] {#pl.4.204c}
 VI.-- Malorum. Erasmus addidit blandientium. Sed haec vox neque in veteribus libris extat neque in antiquis editionibus. Infra tamen legitur malorum blandientium virus. Hinc ergo videtur Erasmus accepisse.
 Operti. Nescio qua auctoritate ductus Rigaltius maluit edere opertas contra omnium veterum librorum et editionum fidem. Nam epitheton illud nullo modo convenit cum tenebris, quae semper opertae sunt. Nisi si vidit codicem sancti Arnulphi Metensis, in quo solo reperi scriptum opertas. Scio Apuleium scripsisse, noctemque et opertas exoptat ultro tenebras. Verum ejus auctoritas tanti non est ut mutari propterea debeat oratio Cypriani. Nam ipse Cyprianus in libro de Opere et eleemosynis pag. 242, dixit: Oculi superfusi nigroris tenebris et nocte contecti. Et Virgilius: Nox operit terras. Apud Ovidium; Aemus mons opertus nubibus, . . . . Et fluidis adopertus nubibus aether. Palladius lib. I, de Re rustica tit. 3: Loca nebularum noctibus absoluta. Et nihilominus Angli retinuerunt editionem Rigaltii. Miror autem eum monuisse scriptum esse operti in codice Corbeiensi, in quo certum est non haberi epistolam ad Donatum.
 
 
-[0204D] {#pl.4.0204d}
+[204D] {#pl.4.204d}
 In montis ardui. Hieronymus in Epitaphio Nepotiani: O si possemus in talem ascendere speculam de qua universam terram sub nostris pedibus cerneremus, jam tibi ostenderem totius orbis ruinas, gentes gentibus et regnis regna collisa. Matthaeus Bossus lib. I, Epist. I ad Philippum Parmensem; in qua disputat de mundi fuga atque contemptu: Quod tu quoque ut plene percipias, a caeteris animum oro parumper averte atque veluti in sublimi specula pone atque constitue, unde uno spectes et cernas intuitu quae deorsum hic inter homines miseranda et tetra geruntur. Sic Mercurius apud Lucianum in contemplantibus volens ostendere Charonti ea quae in orbe terrarum fiebant, eum in excelsum montem arboribus densum deducit, ut inde omnia videre possit.
 
 
-[0205B] {#pl.4.0205b}
+[205B] {#pl.4.205b}
 Homicidium cum admittunt. Seneca: Ex senatusconsultis plebisque scitis saeva exercentur, et publice jubentur vetita privatim. In comoedia Queroli scriptum est neminem dicere verum, et falsum dicere crimen non esse, quia commune est, id est vulgo fit, et ideo licitum est. Vetus auctor altercationis Synagogae et Ecclesiae, fol. 41: Sed quoniam mos erat, crimen non erat.
 
 
-[0205C] {#pl.4.0205c}
+[205C] {#pl.4.205c}
 Virtus vocatur. Lactantius lib. I, cap. 18: Quo plures homines afflixerint, spoliaverint, occiderint, eo se nobiliores et clariores putant, et inanis gloriae specie capti sceleribus suis nomen virtutis imponunt. Seneca, Hercule furente: Prosperum ac felix scelus virtus vocatur. Idem, Hercule Oeteo: Vitium impotens virtus vocatur. Lucanus lib. I: Scelerique nefando nomen erit virtus. Auctor Epistolae secundae ad Amicum aegrotum inter opera Hieronymi: Injuriam fecisse virtus est. Detersa Lam. Cernes tu Ar. Pem. Diffusa Ar. Lam. Ebor. Ben. Vitii Lin.
 VII.-- Celebritatem Contra in Epistola Zosimi papae ad Hesychium: Monachorum solitudo omni frequentia major. Nam, ut ait Hieronymus in Epitaphio Marcellae, monachorum erat immodica multitudo. Quippe monachi, quibus interdictae erant civitates, deserta loca et vastas solitudines sequi atque habitare jubentur, ut est in Codice Theodosiano. Hieronymus in Epistola ad Rusticum monachum scripsit: Quid desideramus urbium frequentiam qui de singularitate censemur? Sed ista disciplina, ut ferme accidit, in diversum mutata fuit sequentibus temporibus, et monachi paulatim, relictis sedibus suis, in urbes commearunt. Non damno posteriorem hanc institutionem, cum sciam, una et sola fidei regula irreformabili manente, ut Tertullianus ait, caetera conversationis et disciplinae admittere novitatem correctionis. Scio praeterea et mecum totus orbis scit ingentia commoda provenisse reipublicae christianae ex monachorum inter nos habitantium conversatione et ex studiis eorum in communem, eamque magnam, Ecclesiae utilitatem. Sed a me obtinere non possum quin damnem sarabaïtas quosdam et gyrovagos qui se eremitas esse aiunt, et nihil minus sunt, cum frequentissime derelinquant solitudines suas et urbes frequentent aperte contra vitae formam quam sibi praescripserunt. Illud in primis saepe miratus sum, fuisse paulo ante hos trecentos annos unum episcopum, Joannem videlicet episcopum Giennensem, qui, dimisso episcopatu, palam et publice professus est se velle ducere vitam eremiticam, et tamen semper residebat in curia Romana, et qui secundum institutum suum procul abesse debebat a tractatione negotiorum publicorum, se totum dabat miscendis rebus in initiis nefandi illius schismatis quod post mortem Gregorii Papae XI exortum est in Ecclesia Romana.
 
 
-[0206B] {#pl.4.0206b}
+[206B] {#pl.4.206b}
 Homo occiditur. Seneca Epist. VII: Nunc omissis nugis mera homicidia sunt. Idem lib. I, de Vita beata, cap. 2: Gladiatoribus quare populus irascitur et tam inique ut injuriam putet quod non libenter pereunt! Contemni se judicat, et vultu, gestu, ardore de spectatore in adversarium vertitur. Tertullianus in libro de Spectaculis: Certe quidem gladiatores innocentes in ludum veniunt ut publicae voluptatis hostiae fiant. Etiam qui damnantur in ludum, quale est ut de leviore delicto in homicidas emendatione proficiant. Et paulo post: Immo qui propter homicidae poenam probandam ad spectaculum venit, idem gladiatorem ad homicidium flagellis et virgis compellit invitum. Acta sanctarum Perpetuae et Felicitatis: Cum populus illos in medio postularet ut gladio penetranti in eorum corpore oculos suos comites homicidii adjungeret, etc. Prudentius in Hamartigenia: Sanguinis humani spectacula publicus edit Consessus. Observant hilarem de funere plebem. Idem lib. I, adversus Symmachum: Funditur humanus latiali in funere sanguis, Consessusque illic spectantem solvit ad aram Platonis fera vota sui.
 
 
-[0206D] {#pl.4.0206d}
+[206D] {#pl.4.206d}
 Vide Lactantium lib. V, cap. 20; Cassiodorum lib. V, Epist. 42; et Muretum in Epistolam VII Senecae.
 Quos nemo damnavit. In editione Morellii legitur quos nemo damnavit ad bestias. Sed istud est purum glossema.
 Aetate integra. Pacuvius apud A. Gellium lib. XIII, cap. 28: Aetate integra, feroci ingenio, facie procera virum.
@@ -1647,413 +1646,413 @@ Veste pretiosa. Infra in libro de Habitu virginum, pag. 175: Aut veste pretiosa,
 Viventes. Pamelius adjecit juvenes ex codice Camberonensi. Verum cum ea auctoritas sit singularis, et non constet hic agi de juvenibus, sed de viris fortibus, haec vox sublata est in sequentibus editionibus. Quamquam lectio quae juvenes habet potest confirmari ex iis veterum locis quae refert Bulengerus in libro de Venatione circi, cap. 3.
 
 
-[0207B] {#pl.4.0207b}
+[207B] {#pl.4.207b}
 (i) In ultroneum funus. Id est, se ipsi sponte et ultro destinant ad mortem. Funus autem istic significat mortem, cadaver, non vero solemnia exequiarum, uti fusius ostendemus ad Epistolam XXXI Cypriani. Non cepit ergo sensum hujus loci Lombertus. Sic enim vertit: Des gens à la fleur de leur aage, bien faits, bien vestus, s' aprestent de sang froid pour faire eux-mesmes leurs funérailles.
 Pugnant ad bestias. Rigaltius scripsit: Pugnant ad bestias bestiae. Quod ille mihi videtur accepisse ex annotatione marginali Nicolai Fabri ad editionem Pamelianam, ubi vir doctissimus scripsit: Pugnant ad bestias bestiae, non nomine, sed furore. Sed non indicavit locum unde accepit hanc lectionem. At ego inveni ita scriptum fuisse in libro Veronensi. Vocem vero bestiae, quae certe inutilis est in hoc loco, neque in aliis libris antiquis inveni neque in antiquis editionibus. Et hunc quoque locum infeliciter vertit Lombertus, non sua culpa, sed quia exprimere voluit id quod legebat in editione Rigaltii. Sic ergo vertit: Des bestes combattent ainsi contre des bestes, non pour expier leurs crimes, mais pour assouvir leur fureur. Verus sensus est iste: Pugnant gladiatores ad bestias, id est cum bestiis, non crimine, id est, non ad bestias damnati pro suis criminibus, sed furore, ut videlicet se fortes ostendant et peritos in arte gladiatoria. Recte igitur Angli sustulerunt vocem bestiae ab hoc loco, quoniam, ut ipsi aiunt, cum de hominibus agat auctor, minime putandus est illos frigido et populari convicio bestias appellasse. Ludum bestiarium et bestiariorum dixit Seneca Epist. LXVI et LXX. Vide eumdem, lib. II, de Ira Dei, cap. 8, et Symmachum lib. II, Epist. XLVI, cum notis Jureti. Caeterum admoneo Rigaltium in addendis ad observationes suas dicere scriptum esse errore pro furore in libro Nicolai Fabri. Quod verum non est.
 
 
-[0207D] {#pl.4.0207d}
+[207D] {#pl.4.207d}
 Non crimine. Arnobius lib. II: Interficere se alios nullius ob meriti causam, sed in gratam voluptatem consessorum. Rufinus lib. XI, cap. 18: Vindictam dari non crimini sed furori. Ad urbes oculos Bod. 1. Siccum Spir. Bem. Ad ruinam corporis membrorum Ben. Lam. Ebor. N C. 1. Et arvinae roris Spir. Rem. Assidui nidoris Eras. Peremit Foss. Pro dolore Vict. Duris sceleribus Pem. Voss. 2. Ebor. Lin. N C. 1. Oculi plerique mss. et impr.
 VIII.-- Diversi spectaculi. Ita veteres libri fere omnes et veteres editiones. Pro quo Pamelius et alii post eum posuerunt diversa. Quam lectionem, ne quid dissimulem, reperi in duobus antiquis codicibus.
 Contagia. Lubenter arripio occasiones quae se offerunt emendandi loca veterum scriptorum quae mihi videntur esse depravata. In Epistola quinta Hormisdae Papae ad episcopos per Hispaniam constitutos ita vulgo scriptum est: Ab omni vos errantium communione separetis, et in margine contagione. At in vetustissimo et optimo codice bibliothecae Colbertinae egitur cognatione, et in alio item vetustissimo monasterii sancti Remigii Remensis, cognitione. Quae duae lectiones, quamvis falsae, ostendunt legendum esse contagione. Confirmant autem hanc lectionem ea quae praecedunt.
 
 
-[0208B] {#pl.4.0208b}
+[208B] {#pl.4.208b}
 Parricidiis. Ita scriptum vidi in editione Morelliana et in tredecim codicibus antiquis. Sic etiam in suo se legisse testatur Gronovius cap. 3 Observationum suarum in Scriptoribus ecclesiasticis. Aliae editiones et decem libri veteres habent parricidis. Illud quoque addam, quamvis fortasse sit extra rem: Hieronymum in Dialogo adversus Pelagianos parricidam vocare eum qui cum possit hominem de morte liberare non liberat, et in libro II adversus Jovinianum parricidas ex sententia Pythagoreorum qui abietem quemcumque succiderint. Optatus autem in libro VII adversus Donatistas ait illum esse homicidam qui nulla necessitate cogente, nulla jussione, nulla potestate, sed furore adactus, de voluntate sua fecerit quod prohibent leges. Widus monachus in Epistola ad Heribertum archiepiscopum in libro I. Miscellaneorum nostrorum pag. 412: Fraternae mortis crimen incurrit quisquis, cum potest, fratrem a morte minime defendit. Apuleius lib. VII, Metamorphoseon: An ignoras eos etiam qui morituris auxilium salutare denegarint, quia contra bonos mores id ipsum fecerint, solere puniri?
 
 
-[0208C] {#pl.4.0208c}
+[208C] {#pl.4.208c}
 Horror. Retinui hanc vocem, quamvis Angli, auctoritate sumpta ex codice Gronovii, illam expunxerint et ejus loco scripserint error, quam lectionem reperi etiam in libro Fuxensi. Sed in omnibus aliis antiquis, qui sunt numero duo et viginti, et in antiquis editionibus scriptum est horror. Itaque non audeo mutare contra tot auctoritates, praesertim cum certum sit hanc lectionem constituere bonum sensum. Sic apud Ciceronem in oratione pro Milone scribi debere afferunt tamen oratori horroris aliquid, non vero terroris, observat Dionysius Lambinus. Apud Avitum Viennensem Epist. VI, legitur: Quis ergo mihi persuadere conetur post errores funerum sepulchrum posse mundari? pro quo scriptum est horrores in codice Marnaesii. Contra in libello Precum Marcellini et Faustini, cum in editione vulgata legatur quod moveat ad horrorem, in quibusdam vetustis codicibus scriptum est quod moveat ab errore. Hic interim locus utilis esse poterit ad emendandos similes errores ubi defuerit auctoritas veterum exemplarium.
 
 
-[0208D] {#pl.4.0208d}
+[208D] {#pl.4.208d}
 Magisterio. Prima fronte mihi videbatur mendum esse in hoc loco et emendandum ita esse ut legeretur magisterium. Nam ita scriptum vidi in duobus antiquis codicibus. Verum omnes alii repugnant, itemque omnes editiones. Denique penitius inspicienti quid dicere voluerit Cyprianus persuasum mihi fuit illum scripsisse magisterio, ita ut dicere voluerit delectari multitudinem cum videt mimos actitare turpitudines, et histriones flagitia repraesentare. Id quod fieri ait turpitudinum magisterio, id est, magisterio impudicae artis, ut in Epistola LXI ad Euchratium, arte quae magistra est turpitudinum docendarum, quod mimi magistri sint ostendendarum turpitudinum. Nam aetas lasciva magnam voluptatem capiebat ex illa licentia theatrorum. Inde est quod cum castiores esse oporteat ludos spectante censore, ut ait Flavius Vopiscus in Carino, cum M. Porcius Cato, ut lib. II, cap. 10 testatur Valerius Maximus, ludos florales spectaret, populus ut mimae nudarentur postulare erubuit, et eo discedente, mox laetitia publica subsecuta est. In celebratione enim ludorum floralium, ut tradit Lactantius, feminae nudabantur ad lasciviam juvenum hominum oculis explendam. Quod etiam in Epistola LXXIX testatur Seneca. Hinc ergo illustratur locus Cypriani paulo obscurior.
 
 
-[0209B] {#pl.4.0209b}
+[209B] {#pl.4.209b}
 Adulterium discitur. Seneca Epist. VII: Homines cum docent discunt. Certum est ludos florales fuisse ludos impudentiae, et licentiam theatralem fuisse immoderatam et infinitam apud Romanos, multas illic turpitudines criminosas, multas in spectaculis impuritates, ut Salviani verbis utar, committi consuevisse. In theatrorum impudicitiam sic invehitur Tertullianus lib. de Spectact., c. 17: Similiter impudicitiam omnem, inquit, amoliri jubemur. Hoc igitur modo etiam a theatro separamur, quod est privatum consistorium impudicitiae ubi nihil probatur, quam quod alibi non probatur. Ita summa gratia ejus de spurcitia plurimum concinnata est, quam Atellanus gesticulator, quam mimus etiam per mulieres repraesentat sexum pudoris exterminans, ut facilius domi quam in scena erubescant; quam denique Pantomimus a pueritia patitur in corpore. ut artifex esse possit. Ipsa etiam prostibula publicae libidinis hostiae in scena proferuntur, plus miserae in praesentia feminarum, quibus solis latebant, perque omnis aetatis, omnis dignitatis ora transducuntur, locus, stipes, elogium, etiam quibus opus non est, praedicatur. Taceo de reliquis, ea quae in tenebris et speluncis suis delitescere decebat, ne diem contaminarent. Erubescat senatus, erubescant ordines omnes. Ipsae illae pudoris sui interemptrices de gestibus suis ad lucem et populum expavescentes semel anno erubescunt. Quod si nobis omnis impudicitia execranda est, cur liceat audire quae loqui non licet? Cum etiam scurrilitatem et omne vanum verbum judicatum a Deo sciamus, cur aeque liceat videre quae facere flagitium est? Insitus erat ethnicorum animis tantus amor theatrorum, ut plures, teste Tertulliano, a Christianorum secta magis periculum voluptatis, quam vitae avocaret. Nec deerant qui Christianos existimarent, expeditum morti genus, ad hanc obstinationem abdicatione voluptatum erudiri, quo facilius vitam contemnant, amputatis quasi retinaculis ejus (Ibid., cap. 1 et 2) . Quamvis autem impermissa essent Christianis spectacula, nec hujus Religionis hac in re severitas ethnicos ipsos lateret; residebant tamen interdum in nonnullis Christianis hujus vitii, id est, spectaculorum amoris, veluti quaedam fibrae in quibus evellendis non segniter Sancti Patres elaborarunt. Inter rationum momenta, quibus uti solebant, videtur illud memorabile quod ex promissionibus Baptismi ducebant, ut ex duobus locupletibus testibus perspici potest, Tertulliano et Cyrillo Hierosolymitano, quorum primus sic loquitur in libro de Baptismo cap. 24: Quot adhuc modis perorabimus, inquit, nihil ex his quae spectaculis deputantur, placitum Deo esse, aut congruens Dei servis, quod Domino placitum non sit, si omnia propter diabolum instituta, et ex diaboli rebus instructa monstravimus? nihil enim non diaboli est, quidquid Dei non est, vel Deo displicet: hoc erit pompa diaboli, adversus quam in signaculo fidei ejeramus. Quod autem ejeramus, neque facto, neque dicto, neque visu, neque prospectu participare debemus Caeterum nonne ejeramus et rescindimus signaculum, rescindendo testationem ejus? Numquid ergo superest ut ab ipsis ethnicis responsum flagitemus? Illi jam nobis renuntient, an liceat Christianis spectaculo uti. Atqui hinc vel maxime intelligunt factum christianum de repudio spectaculorum. Itaque negat manifeste qui, per quod agnoscitur, tollit. Quid autem spei superest in hujusmodi homine? Nemo in castra hostium transit, nisi projectis armis suis, nisi destitutis signis et sacramentis principis sui, nisi pactus simul perire. An ille recogitavit eo tempore de Deo, positus illic ubi nihil est de Deo? Pacem, opinor, habebit in animo contendens pro auriga, pudicitiam ediscet, attonitus in mimos. Immo in omni spectaculo nullum magis scandalum occurret, quam ipse ille mulierum et virorum accuratior cultus: ipsa consensio, ipsa in favoribus aut conspiratio aut dissensio, inter se de commercio scintillas libidinum conflabellant. Nemo denique in spectaculo ineundo prius cogitat, nisi videri et videre. Sed tragoedo vociferante exclamationes ille alicujus Prophetae retractabit. Inter effeminationis modos Psalmum secum comminiscetur, et cum athletae agent, ille dicturus est repercutiendum non esse; poterit et de misericordia moveri defixus in morsus ursorum, et spongias retiariorum. Avertat Deus a suis tantam voluptatis exitiosae cupiditatem. Quale est enim de Ecclesia Dei in diaboli ecclesiam tendere? de coelo, quod aiunt, in coenum? illas manus quas ad Dominum extuleris, postmodum laudando histrionem fatigare? ex ore quo Amen in sanctum protuleris, gladiatori testimonium reddere, Ε ἰς αἰῶνας alii omnino dicere nisi Deo Christo? Sic etiam Cyrillus Hierosolymitanus in Cateches. mystag. I, docet Christianos spectaculis renuntiasse, cum in Baptismo pompis diaboli renuntiarunt. Postea dicis, inquit, ET OMNI POMPAE ILLIUS. Pompa vero diaboli, theatrorum insaniae, equorum cursus in hippodromis, venationes in circo, et reliqua hujuscemodi vanitas, de qua liberari se postulans sanctus Deo dicit: Averte oculos meos, ne videant vanitatem (Psal. CXVIII, 37) . Ne tibi studio et cordi sit theatri insania, ubi conspicias mimorum petulantias omni contumelia et dedecore abundantes, atque effeminatorum virorum furoris et amentiae plenas saltationes. Neque illa eorum qui in circensibus venationibus sese feris exponunt, ut infelicem alvum demulceant; qui ut ventrem alimentis deliniant, ipsi revera ventris immitium ferarum pabulum fiunt: atque ut rectius dicam, pro ventre quem unum Deum noverunt, propriam vitam in praecipitium singularibus certaminibus abjiciunt. Fuge etiam equorum curricula, quod prorsus insanum est supinasque animas dejicit spectaculum. Haec enim omnia diaboli pompae existunt. Nec omittenda quae leguntur in libro de Spectaculis, qui S. Cypriano adscribitur: Sed ut de hoc scenae inquinamento inverecundo transitum faciam, inquit auctor p. 341: Pudet referre quae dicuntur, pudet etiam accusare quae fiunt, argumentorum strophas, adulterorum fallacias, mulierum impudicitias, scuriles jocos, parasitos sordidos, ipsos quoque patres familias togatos modo stupidos, modo obscenos, in omnibus stolidos, in omnibus inverecundos. Et cum nulli hominum aut generi aut professioni ab improborum istorum sermone parcatur, ab omnibus tamen ad spectaculum convenitur. Commune dedecus delectat, videre vel recognoscere otia vel discere. Concurritur illic ad pudorem publicum lupanaris, ad obscenitatis magisterium, ne quid secreto minus agatur quam quod in publico discitur; et inter ipsas leges docetur quidquid legibus interdicitur. Quid inter haec Christianus fidelis facit, cui vitia non licet nec cogitare, quid oblectatur simulacris libidinis, ut in ipsis deposita verecundia audacior fiat ad crimina? Discit et facere dum consuescit videre.
 
 
-[0210D] {#pl.4.0210d}
+[210D] {#pl.4.210d}
 Matrona. Mulier quae in matrimonium cum viro convenit, ut ait A. Gellius, sed in primis nobilis et primi ordinis, non e plebe. Unde in libro Tertulliani de Pallio legimus matronas sine stola redargutas, quia stola erat insigne matronarum, quam mariti dabant novis nuptis, ut docet etiam Cicero in secunda Philippica: et in Libro secundo ejusdem Tertulliani ad Uxorem notatur dives matronae nomine inflata. Et apud Rufinum lib. I in Oseam: Mulier quae matronalibus illustratur insignibus. In Actis passionis sanctarum Perpetuae et Felicitatis ita scriptum est: Ubia Perpetua honesta liberaliter instituta, matrona licet nupta, habens patrem et matrem. In hoc loco intelligendo laboravit Lucas Holstenius, vitio nimirum interpunctionis, cum sit legendum: matrona, licet nupta, habens patrem et matrem. Hinc matronalis sedulitas apud Columellam in Praefatione libri duodecimi; apud Plinium lib. V, Epist. 16, matronalis gravitas; in libro secundo Tertulliani de Cultu feminarum, matronalia decoramenta, et feriae matronales in libro de Idololatria. Lampridius in Heliogabalo: Facta sunt S. C. ridicula de legibus matronalibus. Elegans est et dignus referri locus Columellae de maritis ad villas suas proficisci cupientibus. Sic ergo ait lib. I, cap. 4: Jucundius itaque viro si etiam matrona comitetur, cujus ut sexus, ita animus est delicatior. Quamobrem amaenitate aliqua demerenda erit, quo patientius moretur cum viro. In libello Precum Marcellini et Faustini scriptum est Damasum papam in tantum a matronis dilectum fuisse ut earum auriscalpius diceretur. Sed haec scribebantur ab adversariis ejus. Apud Ovidium lib. II Metamorph., et lib. XVI Fastorum, tum etiam apud Silium Italicum, Juno vocatur matrona tonantis. Vide Lambinum ad Horatium lib. III, od. 2.
 
 
-[0211D] {#pl.4.0211d}
+[211D] {#pl.4.211d}
 Revertitur impudica. Infra in libro de Habitu Virginum pag. 179: Quantum a proposito suo virgo deficit quando pudica qnae venerat impudica discedit? Salvianus lib. VI, cap. 3: Itaque in illis imaginibus fornicationum omnis plebs animo fornicatur, et qui forte ad spectaculum puri venerant, ac theatro adulteri revertuntur.
 Evirantur mares. Codex Laetiensis, Hebetatur maris honor in hominibus, et vigor, etc.
 Virum in feminam fregerit. Infra Epist. LXI, docens quo modo masculus frangatur in feminam. Salvianus lib. VII, cap. 19: Cum enim muliebrem habitum viri sumerent, et magis quam mulieres gradum frangerent. Arnobius lib. II, vigorem virilitatis exponere et in habitum feminarum deliciasque mollire. Hieronymus in Epistola ad Heliodorum: Histrio fractus in feminam. Tertullianus in Libro de Spectaculis: Quae privata et propria sunt scenae, de gestu et flexu corporis mollitiae Veneris et Liberi immolant. Lactantius lib. VI, cap. 20: Histrionum quoque impudici motus quid aliud nisi libidines docent et instigant, quorum enervata corpora et in muliebrem incessum habitumque mollita impudicas feminas inhonestis gestibus mentiuntur? Sanctus Ambrosius in Epistola ad Sabinum episcopum: Quid utique tam deforme visibili spectaculo quam histrionicos sinuare gestus et femineo usu mollire membra? Prudentius in Hamartigenia: Turpe semivirorum membra theatrali spectat vertigine ferri. Et infra: Cernas mollescere cultu heroas vetulos. Columella in Praefatione Librorum de Agricultura ait aetatem suam miratam fuisse gestus effeminatorum, quod a natura sexum viris denegatum muliebri motu mentirentur, deciperentque oculos spectantium. Vide Quintilianum lib. II, cap. 1.
 
 
-[0212D] {#pl.4.0212d}
+[212D] {#pl.4.212d}
 Eo peritior quo turpior. Phaedra Hippolyto apud Ovidium. Pejor adulterio turpis adulter obest.
 Religiosa delicta. Lactantius lib. I, cap. 20: Quid mirum si ab hac gente universa flagitia manaruut apud quam ipsa vitia religiosa sum? Diversa Oxon. Prisco carmine Bod. 3. Facinora carminum Lam. Ebor. Lin. NC. 1. Ben. Thu. Vict. Prisca carminum facinora Oxon. Incitamenta Vict. Legemque nascendi Voss. 4. Et laudem consequitur Vict. Eo peritior Bod. 3. Libenter admittitur Voss. 4. Florescere Spir. Rem. Cnm deos Voss. 4. Miseris religiosa Bod. 3.
 IX.-- Quasi conscientia. Tres libri veteres praeferunt, quasi conscientiam suam non posse effugere satis non sit.
 Hujusmodi. Ore illo. Antea legebatur hujusmodi ore illo. Quaedam vetera exemplaria me docuerunt hunc locum ita esse constituendum et interpungendum. Et ita ante me monuerat Gronovius lib. III. Dissertat. cap. 12. Praeterea hae duae postremae voces perperam conjunguntur cum antecedentibus in vulgatis editionibus, cum quae supra dicuntur nullam cum his vocibus connexionem habeant. Nihil enim illic scriptum est de ore. Erasmus, Manutius, et Pamelius ediderunt ore illo polluto. Sed hanc postremam vocem neque veteres libri, si unum excipias, agnoscunt, neque veteres editiones. Mens Lam. N C. 1. Ebor. Gementes Spir. Rem. Eras. Illis ipsis Pam. Et alios cum admiserint Mor. Pro conviciis faciens Eras. Favens Lam. Ben. Ebor. Conviciis faciens Spir. Rem.
 
 
-[0213C] {#pl.4.0213c}
+[213C] {#pl.4.213c}
 X.-- Inter leges ipsas. Hieronymus lib. I, pag. 4, adversus Jovinianum: Quotidie moechorum sanguis effundetur, adulteria damnantur, et inter leges ipsas et secures ac tribunalia flagrans libido dominatur. Symmachus Lib. II, Epist. 52: Nos legum inane nomen vocamus. Valerius Maximus Lib. IX, cap. 1, Legum victrix audacia. Seneca Hercule furente ait arma vincere leges. Et apud Ciceronem in Oratione pro Milone: Silent leges inter arma. Ovidius lib. V, Tristium: Non metuunt leges, sed cedit viribus aequum, Victaque pugnaci jura sub ensejacent. In Tito Livio vero lib. X: Jam regi leges, non regere. Seneca lib. IX de Beneficiis cap. 28: Legum praesidio qui plurimum in illas peccaverunt proteguntur. Tacitus lib. I Annalium, Invalido legum auxilio. et infra: Victa est sine dubio lex. Citat porro hunc Cypriani locum Agobardus, sed valde decurtatum, ut assolet.
 Inter togas. Infra in Libro adversus Demetrianum pag. 219: Hostem quereris exurgere, quasi et si hostis desit, esse pax inter ipsas togas possit. Seneca lib. II de Ira cap. 7: Inter istos quos togatos vides nulla pax est. Tertullianus in libro de Pallio: Plus togae laesere republicam quam loricae. Florus lib. IV, cap. 12. Togas et saeviora armis jura viderunt. Illud quoque admoneri non incongruum est, in codice Tornacensi bibliothecae regiae scriptum esse, Inter reges pace rupta, et supra lineam, vel togas. Sed etiam lectionem constat esse falsissimam, itemque eam quae extat in libro Fuxensi, inter treugas pace rupta, nondum invento vocabulo treugarum.
 
 
-[0213D] {#pl.4.0213d}
+[213D] {#pl.4.213d}
 Quam membra. Aliae editiones habent quam membra sunt. Sic etiam legitur in quinque libris veteribus. At cum vox illa ultima non extet in reliquis exemplaribus antiquis quibus usus sum nec in pluribus Anglicanis, et dictio sit elegantior absque voce illa, quam puto esse ex glossemate, eam sustuli. Infra Epist. VIII, pag. 16: Quamvis torquerentur in servis Dei jam non membra sed vulnera.
 
 
-[0214B] {#pl.4.0214b}
+[214B] {#pl.4.214b}
 Testamentum subjicit. Quidam codices habent subducit, alii substituit, id est, supponit. Valerius Maximus lib. IX, cap. 4: Cum falsum testamentum quidam in Graecia subjecissent. A. Gellius lib. V, cap. 9: Sortem nominis falsam subjici. Julius Paulus lib. IV: Sentent. tit. 7: Non tantum is qui testamentum subjecit. Cicero in Paradoxis, Testamenta subjecta. Arnobius lib. II: Idcirco animas misit ut viarum aliae infestarent meatus, aliae circumscriberent nescios testamenta supponerent falsa. Lactantius Lib. V, cap. 9: Non enim de nostro sed de illorum numero semper existunt qui haereditates captant, testamenta supponunt. Testamentorum insidias dixit Plinius lib. XXIX, cap. 1.
 
 
-[0214C] {#pl.4.0214c}
+[214C] {#pl.4.214c}
 Nullus de legibus metus. Cassiodorus in Praefatione Variarum: Deinde mores pravos corrigis auctoritate rectoris, audaciam frangis, timorem legibns reddis. T. Livius lib. II dixit jus vi obrutum. Horatius lib. I, sat. 3. Jura inventa metu injusti fateare necesse est.
 De quaesitore. qui quaestionum judicia exercet, qui capitalibus judiciis praeest, ut loquitur Pomponius lib. II, D. de Origine juris. Ammianus Marcellinus lib. XXIX, ait quaesitoris iniquitatem omnibus esse criminibus graviorem. Prudentius in Carmine de sancto Hippolyto: Inde furens quaesitor ait: Jam, tortor, ab uno Desine. Si vana est quaestio, morte agitur. Aliud est officium quaesitoris apud Julianum antecessorem.
 
 
-[0214D] {#pl.4.0214d}
+[214D] {#pl.4.214d}
 Quod potest redimi. In lege Salica tit. LV, manus quae praecidi debuerat secundum legem redimitur pretio. Et Lib. III. Capitularium, cap. 10, poena constituitur adversus perjurum ut perdat manum vel redimat. Vide Notas ad Reginonem pag. 593. Et tamen erant quaedam peccata quae non redimebantur, veluti si quis perjurium fecisset lib. V, Capitularium, cap. 196. Si quis post pacem factam cum inimico suo eum occiderit lib. VI, cap. 272. Illi enim manum perdere debent, neque eis licet eam redimere.
 Malos quisquis. Tacitus Lib. IV Annalium: Etiam gloria ac virtus infensos habet, ut nimis ex propinquo diversa arguens. Castigare enim videtur (ut aiunt Lactantius Lib. V, cap. 9; et Hieronymus in Epistola ad Virginem exulem ) quisquis ab ejus conversatione dissentit. Sculp. Severus Lib. II, sacrae Historiae: Quippe semper inimica virtutibus vitia sunt, et optimi quique ab improbis quasi exprobrantes aspiciuntar. Est enim, ut Lib. II, cap. 12; et Lib. III, cap. 7, ait Quintilianus, quaedam virtutum vitiorumque vicinia. Et Seneca, Epist. XLV, ait vitia sub virtutum nemine obrepere et illis immixta trahere secum illas. Vereque dixit T. Livius mala bonis adhaerere et in animis hominum potentiora esse. Vide A. Gellium Lib. VI, cap, 1.
 
 
-[0215C] {#pl.4.0215c}
+[215C] {#pl.4.215c}
 Caepit licitum esse. Tertullianus in libro de Corona: Sed quod non prohibetnr ultro permissum est. Immo prohibetur quod non ultro permissum est. Sanctus Ambrosius in Epistola ad Paternum: Praetendis enim in litteris tuis quia permissum hoc divino jure connubium hujusmodi pignoribus existimatar eo quod non prohibitum. Ego autem et prohibitum assero. Et paulo post: Quod si ideo permissum putas quia specialiter non est prohibitum, nec illud prohibitum sermone legis reperias ne pater filiam suam accipiat uxorem. . . Numquid ideo licet quod non est prohibitum. Ex indulgentia enim est quod cumque permittitur, ut ait Tertullianus in libro de Exhortatione Castitatis. In comoedia Queroli scriptum est falsum dicere non esse crimen, quia commune est, et adulterium quoque crimen non esse, et ideo licitum esse quia nec permitti nec prohiberi potest. Vetus auctor Altercationis synagogae et Ecclesiae: Pro magno crimine objiciuntur Jacob quatuor uxores. Sed quoniam mos erat, crimen non erat. Nunc autem crimen est, quia mos non est. Publico aere praefixo Pem. Lam. Eb. N C. 1. Voss. 2. Publica Voss. 4. Praefixa Spir. Rem. Proscripta. Man. Patronus scilicet Voss. 4. Judex sententiam Voss. 4. Inimicus insimulat, calumniatur, impugnat testes, infamat verum, ubique grassatur Vict. Criminis Rig. Pem. Bod. 3. Voss. 2. Lin. Spir. Rem. Man. Mor. Cum nocentibus innocentes pereunt Lam. Ben. Ar. NC. 1. Criminis est Oxon. Malus quisquis dum non imitatur Ebor. Lam. Soli ubi Lam. Ebor. An. Thu. Eras. Morel. Voss. 4.
 
 
-[0215D] {#pl.4.0215d}
+[215D] {#pl.4.215d}
 XI.-- Epota res est. Multum variant in hoc loco libri veteres et veteres editiones. In quibusdam enim legitur epota est. in aliis epotata, epotaris, epotatum est, immo etiam epotandum. Cum autem lectio quam nos praeferimus reperiatur in multo pluribus antiquis codicibus quam aliae, confirment etiam illam codex Segnierianus et editiones quae Pamelianam antecesserunt, existimavimus illam esse revocandam. Caeterum quia Pamelius, ut editioni suae adderet auctoritatem alicujus vetustioris, adnotavit Gravium ita restituisse hunc locum: monendus est lector istud non esse verum. Nam in editione quae dicitur Gravii aperte scriptum est, epota res est, et in margine, epotavimns. Gronovius, lib III, Observat. cap. 24, monet se in Fuxensi codice vidisse scriptum, epota res est. Quod verum est.
 
 
-[0216B] {#pl.4.0216b}
+[216B] {#pl.4.216b}
 Matutinus salutator. Virgilius lib. II, pag. 5, Georgicorum: Si non ingentem foribus domus alta superbis Mane salutantum totis vomit aedibus undam. Martialis lib. X, Epigr. 10: Mane salutator limina mille teras.
 
 
-[0216C] {#pl.4.0216c}
+[216C] {#pl.4.216c}
 Ideo Horatius Epodon XI, scripsit, Superba civium potentium limina. Claudianus lib. I, in Rufinum: Turba salutantum latas ibi perstrepit aedes. Eo autem processerat ambitio salutationum matutinarum ut qui cupiebant esse primi salutantes noctem vigilem ducerent ante januas eminentium potestatum, ut docet Symmachus lib. IV, Epist. XLI. Adnotat Suetonius Caligulam natura timidum ac diffidentem salutatoribus scrutatores semper opposuisse acerbissimos, sed eam consuetudinem omissam esse a Vespasiano. Aelius Lampridius, in Vita Alexandri Severi scribit illum admisisse salutatores quasi unum de senatoribus, patente velo, admissionalibus remotis, cum antea salutare principem non liceret, quod eos videre non poterat. Salutatus autem, inquit idem auctor, consessum obtulit omnibus senatoribus; atque ideo nisi honestos et bonae famae homines ad salutationem non admisit, jussitque ut nemo ingrediatur nisi qui se innocentem noverit. Per proeconem edixit ut nemo salutaret principem qui se furem esse nosset. Contra Maximinus junior, ut tradit Julius Capitolinus, in satutationibus superbissimus erat, et manum porrigebat, et genua sibi osculari patiebatur, nonnumquam etiam pedes. Simile quid apud Lucianum in Necromantia, ubi irridet eos qui, cum in potestate constituti essent, felices et beatos salutantes se facturos putarent, si pectus dextram ve porrigentes darent osculandam. De honore et jure salutationum multae extant constitutiones in Codice Theodosiano. Plura de hoc argumento dici possent; sed ista sufficiunt. Vide nihilominus Senecam Epist. XCI; et A. Gellium Lib. IV, et Lib. XX, cap. 1; et sanctum Augustinum Lib. VI, Confess. cap. 1.
 
 
-[0216D] {#pl.4.0216d}
+[216D] {#pl.4.216d}
 Auceps temporum. Qui tempus aucupatur, ut ait Cicero in Oratione pro Roscio Amerino. Id vero facere palpatores id est adulatores constat. In aliquot antiquis codicibus et editionibus legitur anceps.
 Assecla foedavit. Id est, nudum latus reliquit, uti recte explicatum est in Editione Anglicana. Quod evenisse Aggippinae matri Neronis notat Tacitus Lib. XIII Annalium, ubi ait desertam illam fuisse a turba salutantium postquam et excubias militares et Germanos custodes Nero removit. Hieronymus in Epistola ad Furiam de Viduitate servanda: Nec procurator calamistratus, nec formosus collactaneus, nec candidus et rubicundus assecla adhaereat lateri tuo. Arcadius et Honorius AA. in Constitutione lata adversus Eutropium eunuchum in l. XVII; Cod. Theodos. de Poenis: Divinum praemium consulatus lutulentum prodigium contagione foedavit. Hinc illud vulgatum: Omnia cesserunt ennucho Consule monstra. Sed videamus Lam. Ebor. NC. 1. Nos videamus. Bod. 3. Manut. Morel. Rigalt. omnia per interrog. repetitas sextulit. Magistratibus--Principatibus NC. 1. Eb. Lam. Et omitt. Oxon. Calamitatis abstrusae Pem. Voss. 2, sed omiss. Cujusdam Voss. 2. Quibus hic Voss. 4. Prius omittit Voss. Quae tumentum Bod. Spir. Ren. Foss. Contumeliosis vestigiis Ar. Ben. Lam. Ebor. Stipatus clientium Spir. Eras. Cuneis, Oxon. Salutantium Lamb. Eras. Exhausta Spir. Rem. Eras. Jactatio Pem. Voss. 2.
 
 
-[0217B] {#pl.4.0217b}
+[217B] {#pl.4.217b}
 XII.-- Bibat gemma. Virgilius Lib. II, Georgicon, Ut gemma bibat; et lib. I Aeneidos: Hic regiua gravem gemmis auroque poposcit Implerique mero pateram. Seneca cap. 3 de Providentia: Quanto magis huic invidendum est quam illis quibus gemma ministratur. Julius Capitolinus in Aelio Vero: Data etiam aurea atque argentea pocula et gemmata. Item in Galieno, Gemmata vasa fecit. Martialis Lib. XII, Epigr. 12: Te potare decet gemma, id est in vase gemmato, in vase gemmis ornato. Juvenalis Sat. X: Cum pocula sumes gemmata. Idem in Satira V ait parasito, si ei propinetur in convivio vas aureum, custodem dari qui numeret gemmas. Propertius lib. III, Eleg. 3: Nec bibit a gemma divite nostra suis. Silius Italicus lib. XIII: Poculaque Eoa luxum irritantia gemma. Statius lib. I Thebaidos: Nec cura mero committere gemmas. Aelius Spurtianns scribit Zenobiam usam esse vasis aureis gemmatis ad convivia. Latinus Pacatus Drepanius in Panegyrico Theodosii: Nisi aestivam in gemmis capacibus glaciem flamma fregissent. Sidonius Lib. II, Epist. 13: Fumarent falerno gemmae capaces. Idem in Carmine 2: Gemmatam pateram rex ipse retenta. Lucianus in Cataplo memorat pocula gemmis distincta, et Apuleius, Lib. II, Metamorphoseon, gemmas formatas in pocula vini. Hieronymus in Vita Pauli eremitae: Vos gemma bibitis, ille concavis naturae manibus satisfecit. Idem in Epistola ad Paulum de Alphabeto Hebraico: Habeant sibi caeteri, si velint, suas opes, gemma bibant. Seneca Epist. CXIX: Utrum sit aureum poculum, an crystallinum, an murrhinum, an Tiburtinus calix, an manus concava, nihil refert. Caeterum hic admonendum est Rigaltium edidisse bibat gemmas, et ideo Lombertum, qui illius editione utebatur, male vertisse, ils boivent des perles et de l' ambre gris. Addidit tamen Lombertus hanc postremam vocem, cum nihil simile extet apud Cyprianum. Sunt qui putant hoc genus liquoris fuisse incognitum antiquis. Alii tamen aiunt esse succinum, de quo vide Diodorum Siculum lib. V.
 
 
-[0217D] {#pl.4.0217d}
+[217D] {#pl.4.217d}
 Vigilat in pluma. Seneca in Libro de Providentia cap. 3: Tam vigilabit in pluma quam ille in cruce. Martialis Lib. IX, Epigr. 94: Pervigil in pluma Caius ecce jacet. Hieronymus in Epistola ad Marcellam de Aegrotatione Blesillae: Illo tempore plumarum quoque dura mollities videbatur, et in extructis thoris jacere vix poterat. Seneca Hercule Oetaeo: Aurea numquam tecta quietem, vigilesque trahit purpura noctes. Prudentius in Hamartigenia: At nos delicias plumarum et linea texta sternimus. Rigaltius scripsit vigilat tamen in pluma contra omnium veterum librorum et editionum fidem. Puto autem illum addidisse vocem tamen ex exemplari editionis Pamelianae quo Nicolaus Faber utebatur, in cujus margine vir doctissimus eam posuerat sua manu, nulla mentione loci ubi invenerat. Certe non extat in veteri libro monasterii Fossatensis cum quo ille contulit plurima loca sancti Cypriani. Eam tamen vocem retinuit editio Anglicana. Reinhartus explosit. Certe non est necessaria.
 
 
-[0218C] {#pl.4.0218c}
+[218C] {#pl.4.218c}
 Possideri magis. Infra in Libro de Lapsis pag. 185: Possidere se credunt qui potius possidentur. Hieronymus in Epistola ad Paulinum de Institutione Monachi: Crates ille Thebanus, homo quondam ditissimus, cum ad philosophandum Athenas pergeret, magnum auri pondus abjecit: non putavit se simul posse et virtutes et divitias possidere. Item in Libro secundo adversus Jovinianum et in Epistola consolatoria ad Julianum: Crates ille Thebanus, projecto in mare non parvo auri pondere, Abite, inquit, pessum, malae cupiditates. Ego vos mergam, ne ipse mergar a vobis. Projiciens autem opes suas in mare, ut docet Gregorius Nazianzenus Oratione in Laudem Basilii, dixit: Crates cratetem Thebanum libertate donat. Sed illum propterea culpatum esse ab Apollonio Tyanaeo refert Philostratus in Vita ejus lib. II, cap. 10. Seneca cap. 22 de Vita beata: Divitiae meae sunt, tu divitiarum es. Item Epist. CXV; Majore tormento pecunia possidetur quam quaeritur. Item Epist. CXIX: Nam quod ad illos pertinet quos falso divitiarum nomen invasit occupata paupertas, sic divitias habent quomodo habere dicimur febrem, cum illa nos habeat. E contrario dicere debemus: Febris illum tenet. Eodem modo dicendum est: Divitiae illum tenent. Valerius Maximus lib. IX, cap. 4: Procul dubio is non possidet divitias, sed a divitiis possessus est. Simile quid apud Philostratum in Vita Apollonii Tyanaei lib. V, cap. 8.
 
 
-[0218D] {#pl.4.0218d}
+[218D] {#pl.4.218d}
 Atque opes. Has duas voces, quas non inveni in antiquis editionibus neque in ullo eorum veterum exemplarium quibus utor, quae a Pamelio adjectae sunt, et Gronovius lib. III Observat. cap. 12 monuit esse delendas, ego quoque putaveram omitti debere, cum praesertim viderem Ciceronem in Libro de Amicitia ponere discrimen inter divitias et opes. Ait enim: Divitiae, ut utare; opes, ut colare. Verum nihil mutare volui, quia video receptam esse hanc lectionem. Potest enim adjuvari ex discrimine quod Cicero ponit inter divitias atque opes. Lombertus ita vertit hunc locum ac si voces illae non essent Cypriani, quia divitiae et opes eodem vocabulo exprimuntur apud Gallos. Quod Pem. Mor. Securus Lam. Ebor. Spir. Rem. Eras. Securos Voss. 2. Mor. Securum Voss. 4. Condat Lam. Ebor. Lin. Ben. Condidit. Divitias. O detestabilis Ebor. Lin. Atque adeo detest. Lam. Instabilis Mor. NC. 1. Ebor. sensu procedente. Opes. O detest. Oxon. Divitias atque o detest. Gold. Participatio, portio Lam. Eb. Ben. M. A.
 
 
-[0219B] {#pl.4.0219b}
+[219B] {#pl.4.219b}
 XIII.-- Tam ille timere. Cicero in libro primo de Officiis: Etenim qui se metui volunt a quibus metuuntur, eosdem metuant ipsi necesse est. Idem in Libro de Amicitia: Quis enim aut eum diligit quem metuit, aut eum a quo se metui putat? Seneca lib. I, de Clementia cap. 9: Tantum enim necesse est timeat quantum timeri voluit. Idem Epist. 105: Adjice nunc quod qui timetur timet. Idem lib. IV de Beneficiis cap. 19: Nec quisquam amat quos timet. Non potest enim (ut idem ait in Epistola 47) amor cum timore misceri. Seneca Oedipo: Qui sceptra duo saevus imperio regit, timet timentes. Idem Agamemnone: Metui cupiunt, metuique timent. Elegans est in Octavia ejusdem auctoris Dialogus inter Neronem et Senecam. Nero ait: Ferrum tuetur principem. Seneca respondet: Melius fides. Reponit Nero: Decet timeri Caesarem. Seneca vero: At plus diligi. Recte profecto. Adnotat enim Velleius Paterculus Caesarem, quem Dio Cassius lib. XXXVIII et XLII scribit natura placidum et mansuetissimum et nequaquam iracundum fuisse, itemque Augustum, ita a patre, ut idem Dio Lib. XLVII testatur, edoctum, adnotat inquam Velleius Caesarem, cum ei Pansa et Hirtius consulerunt ut principatum armis quaesitum armis teneret, respondisse, amari se quam timeri malle, diversum nimirum a Maximino, cui, ut ait Julius Capitolinus, persuasum erat nisi crudelitate imperium non teneri. Nam amari, coli, diligi majus imperio esse scripsit Symmachus Lib. X, Epist. 54, sive in Relatione ad Imperatores Laudat Sidonius Lib. II, Epist. 3, regem Gothorum Theodoricum, et ponit inter praecipuas ejus laudes: Dicam quod sentio. Timet timeri. Et tamen aliquando timor signum est amoris, et Martialis dicit lib. X, epigr. 59; res est imperiosa timor. Vulcatius Gallicanus ait de Avidio Cassio: Meruit timeri quia non metuit. Id ipsum dixerat Lucanus Lib. V: Meruitque timeri non metuens. Ammianus Marcellinus Lib. XV adnotat Julianum Imperatorem dilectum arctissime dum timeretur, et lib. XXVII, Praetextatum praefectum Urbi, cum timeretur, amorem non perdidisse civium; quia maximo amori, ut ait Mamertinus, maximus timor junctus est. Contra Flavius Vopiscus queritur de Infelicitate principis Aureliani, qui cum esset optimus, timebatur quidem, sed non amabatur. Sunt enim aliquando subjecti protervi et contumaces, quia, ut ait Xenophon in Libro V de Paedia Cyri, metus et lex satis sunt ad amorem inhibendum. Sunt enim aliquando principes ita parum amantes subjectos ut se ab illis amari non curent, uti de Alexandro M. testatur Seneca lib. I de Beneficiis, c. 15, aiens illum summum bonum duxisse terrori esse cunctis mortalibus. Sane justum est ut populi obediant principibus eosque timeant. Alioqui corruit respublica. Sed tamen principes omni ope niti decet ut se plus amari diligant quam timeri, uti faciebat Titus Imperator, ob hoc vocatus Deliciae generis humani. Sic se tutos praestabunt adversus insidias et conspirationes, et se liberabunt a metu. Nam verum est quod multi prodidere, necesse esse ut multos timeat quem multi timent. Nemo enim potest terribilis esse securus, ut ait Seneca Epist. CV.
 
 
-[0220C] {#pl.4.0220c}
+[220C] {#pl.4.220c}
 Protectum Latus. Hinc orta dignitas Protectorum inclinante imperio Romano, qui ita dicti sunt quod principis latus protegerent. Imperatores Honorius et Theodosius l. IX Cod. Theodos. de Domesticis et Protectoribus: Devotissimos Protectores, qui armatam militiam subeuntes, non solum defendendi corporis sui, verum etiam protegendi lateris nostri sollicitudinem patiuntur, unde etiam Protectorum nomen sortiti sunt, inglorios esse non patimur.
 
 
-[0220D] {#pl.4.0220d}
+[220D] {#pl.4.220d}
 Arridet ut saeviat. Infra in libro de Habitu Virginnm pag. 130: Hic diabolus blanditur ut fallat, arridet ut noceat, illicit ut occidat. Ruricius lib. II, Epist. XII: Blanditur ut capiat, famulatur ut teneat, illicit ut occidat.
 Honorum. Miror auctorem editionis quae dicitur Gravii, Pameiium, Rigaltium, et Anglos maluisse scribere bonorum. Et enim omnes editiones antiquae et omnia vetera exemplaria quibus usus sum habent honorum vel honoris. In uno tamen Regio, qui fuit olim monasterii sancti Martini Tornacensis, mendose scriptum est bonorum. Septum Bod. 3. Quam facit Aod. 3. Fallat extollit Pem. Voss. 2.
 XIV.-- Et perpetua. Ista desunt in duodecim vetustis exemplaribus optimis. Extant tamen in septem. Si ratio habenda esset numeri ad numerum, expungenda essent. Videntur autem esse ex glossemate.
 Fundatus. Ita reposuimus secuti auctoritatem optimorum librorum et veterum editionum pro eo quod Rigaltius edidit fundetur. Et tamen ea quoque lectio reperitur in quibusdam codicibus antiquis.
 
 
-[0221C] {#pl.4.0221c}
+[221C] {#pl.4.221c}
 Gratuitum de Deo munus. Eam sententiam, inquit Morellius, cum quidam non intelligerent, verba alia interseruerunt; itaque imprimendum curarunt gratuitum de Deo munus religiosa mente concipitur et facile est. Notat editionem Erasmi.
 Veritatem. Ita codex Seguierianus et alii veteres etiam ille quo Florus utebatur. Pro quo Rigaltius omnium primus posuit firmitatem, ex libro, ut opinor, Nicolai Fabri cujus supra feci mentionem. Miror autem eam lectionem, quam ipse Rigaltius ait arbitrari se esse falsissimam, ab eo tamen positam fuisse in textu Cypriani. Rigaltianam editionem secuti sunt Angli et Reinhartus.
 
 
-[0221D] {#pl.4.0221d}
+[221D] {#pl.4.221d}
 Dies luminat. Haec extant in omnibus editionibus ante Rigaltianam et in plerisque codicibus manuscriptis, etiam in Seguieriano et in eor quo Florus utebatur, tum etiam in iis qnos Angli viderunt. Et tamen illi quoque ea omiserunt in sua editione. Illa etiam in sua versione omisit Lombertus, non aliam ob causam quam quia non extabat in editione Rigaltii. Reinhartus posuit dies illuminat. Oculos tollit Voss. 2. Bonis affluens Goul. Morel. Videre Mor. Videri Lam. Manu Lin. Et gratuitum Voss. 2. Munus religiosa mente concipitur Voss. Facile est. Sponte Lam. Eb. Solo altior Oxon. Nunc tu cum Ar. Eb. Lam. Ben. Mandatorum suorum fecerit Pem. Voss 2. Fab. Cum semel pectus Ar. Pem. Esse excolendum Vos 2. Lin. Illuminemus Pam. Rig. Pigmentum parietis auro Lam. Ebor. Lin. NC. 1. Possessionibus Pem. Lam. Bod. 3. Firmitatem. Manet Voss. 3.
 XVI.-- Feriata nunc quies. Ego puto errare eos qui ex his verbis et ex iis quae statim sequuntur collegerunt Cyprianum frequentasse adhuc forum eo tempore quo scripsit hanc Epistolam. Nam cum constet illam scriptam esse postquam Cyprianus amplexus est fidem Christi, probabile non est illum forum, adversus quod fortiter declamat, frequentasse cum illam scripsit. Adde quod Pontius in Vita ejus ait illum presbyterium et sacerdotium statim accepisse. Denique nuspiam invenitur illum fuisse senatorem ac forum frequentasse.
 
 
-[0222C] {#pl.4.0222c}
+[222C] {#pl.4.222c}
 Hora convivii. Tertullianus in Apologetico: Si honesta causa est convivii, reliquum ordinem aestimare qui sit de religionis officio. Nihil vilitatis, nihil immodestiae admittit. Non prius discumbatur quam oratio ad Deum praegustetur. Aeque oratio convivium dirimat. Optatus lib. VII: Omnis tractatus in Eccelesia a nomine Dei incipiatur et ejusdem Dei nomine terminetur. Hieronymus in Epistola de vitando suspecto Contubernio: Personabit interim aliquis lector ad mensam et inter Psalmos dulci modulamine aure etc. Idem in Epistola ad Marcellam qua eam invitat ut commigret Bethleem: Ambrosius noster refert se numquam cibum Origene praesente sine lectione sumpsisse, numquam inisse somnum nisi unus e fratribus sacris litteris personaret, hoc diebus egisse et noctibus, ut et lectio orationem exciperet et oratio lectionem. Ambrosii istius, qui amicus erat Origenis, praeclaram mentionem, ut id quoque obiter dicam, facit Eusebius lib IV, cap. 18. Iterum Hieronymus in Epistola ad Eustochium de acceptis ab ea Munusculis ait: Ita tibi semper comedendum est ut cibum et oratio subsequatur et lectio. Item in Libro adversus Vigilantium: Inter phialas philosophatur, et ad placentas liguriens Psalmorum modulatione mulcetur. Vide quae de hoc argumento ex Clemente Alexandrino et Eusebio Caesariensi adnotavit doctissimus et optimus amicus noster Domnus Bernardus a Montefalcone in Notis ad librum Philonis de Vita contemplativa pag. 129.
 
 
-[0222D] {#pl.4.0222d}
+[222D] {#pl.4.222d}
 Mulcedo. A. Gellius lib. XIX, cap. 9: Ejusque linguae exercitationes doceret quae multas voluptates nullamque mulcedinem Veneris atque Musae haberet. Sanctus Hieronymus, seu quis alius, in Epistola ad Amicum aegrotum: Pars est enim procul dubio maximarum medelarum fraterni consolaminis fructus et fomes dictorum mulcedine consolationis levamen fessis animis introduxit. Boetius Lib. II de Consolatione philosophiae: Jam cantum illa finierat cum me audiendi avidum stuporem arrectisque adhuc auribus carminis mulcedo defixerat. Sidonius Lib. V, Epist. XVII: Cultu peracto vigiliarum, quas alternante mulcedine monachi clericique psalmicines concelebraverant, quisque in diversa secessimus. Mulcebritatem ante hos ducentos annos dixit quidam frater Bertholdus ordinis fratrum Praedicatorum in opusculo quod inscriptum est Horologium devotionis. Inter jocos Andreae Arnaldi extat sequens distichum incerti auctoris: Quos anguis dirus tristi dulcedine pavit, Hos sanguis mirus Christi dulcedine lavit. Si facile--de bonitate patientiae Voss. 2. Mentem in Deum solidam Ar. Pem. Lin. In Domino Lin. Deo Oxon. In dicendo Fab. In Deo Spir. Rem. Man. Morel. Desunt in Rig. et Pamel. Locuturi L in. Voss. 2. Ebor. Impressi fere omnes. Inclinante Voss. Psalmus Voss. Ex ore tuo magis Morel. Magis enim Fab. Pasces: sit Lam. Ebor. Bod. Lin. NC. 1.
 
 
-[0223C] {#pl.4.0223c}
+[223C] {#pl.4.223c}
 EPIST. II.--Istius Epistolae duo vetera exemplaria habuimus, unum e bibliotheca nostra, aliud ex urbe Gratianopolitana. Angli unum habuere ex bibliotheca Bodleiana. Guillelmus Morellius, qui primus illam edidit admonuit in titulo scriptam esse a Celerino ad Lucianum, haud dubie quia in veteri codice ex quo is eam descripsit sequebatur, ut in uno meo veteri in Gratianopolitano, et in 199 Vaticano, post epistolam Luciani ad Celerinum. Pamelius vero, qui videbat illam non esse scriptam ab uno aliquo, sed a pluribus, neque ad unum Lucianum, qui presbyter non fuit, sed ad plures presbyteros conscriptam, titulum hunc mutare non est veritus, potissimum cum ex vicinitate literarum error potuerit contingere ut pro eo quod erat cleri Romani substitutum sit a quopiam Celerini. Atque hanc Pamelii emendationem, quia bona est, secutae sunt posteriores editiones. Itaque in veteri libro meo legitur: Incipit Epistola rescripta ad Cyprianum a clero Romano. Quod est aliquanto melius quam in editione Morellii. At in codice Gratianopolitano scriptum est: Celerini responsio ad Lucianum de cura pastoris et ad obviandam idololatriam. Nescio autem quam ob causam Angli inscriptionem istius Epistolae rejecerunt ad marginem. Nam docendus erat primo intuitu lector a quibus et ad quos scripta erat Epistola. Iidem refutant Rigaltium, qui scripserat cleri vocem perperam trahi ad personas ecclesiasticas hominesque sacris ordinibus institutos designandos. Sane verum est Rigaltii observationem admodum prolixam esse verum paralogismum, in quo nihil sani, nihil veri scriptum est. Tertullianus in libro de Exhortatione castitatis: Differentiam inter ordinem et plebem constituit Ecclesiae auctoritas. Vide Opuscula Petri de Marca pag. 72 ubi agit de Discrimine clericorum et laicorum ex jure divino.
 
 
-[0224B] {#pl.4.0224b}
+[224B] {#pl.4.224b}
 I.-- Benedictum. Non est cognomen hoc loco Benedictus, ut observavit Sirmondus ad Sidonium, sed epithetum quo christianos viros plerique ornabant. Exemplis a viro doctissimo allatis addo ego Tertullianum in libro de Pudicitia Zephyrinum vocare benedictum Papam.
 Papam. Vetus codex meus, Papatem. Sic etiam in codicibus in editione Anglicana laudatis et in annotationibus Morellii. Sic etiam legebat Latinus Latinius in libris suis veteribus. Vide Epist. XVI et XL.
 Crementio. Ita codex meus et editio Morellii. Quo etiam modo nominatum illum invenio in plerisque libris antiquis. Puto autem eam esse veram lectionem. Nam et Crementii martyris mentio est in martyrologio Romano XVI Kal. Maii.
 Propterea quod. Haec duo vocabula, quae deerant in editione Rigaltii, nos revocavimus, quia exstant in editionibus Morellii et Pamelii et in uno codice meo optimo. Rigaltius nullum vetus exemplar habuit istius Epistolae cujus auctoritate uteretur ad mutandam hanc lectionem. Latinius putabat vocem quod esse delendam.
 
 
-[0224C] {#pl.4.0224c}
+[224C] {#pl.4.224c}
 Persona insignis. Id est cui debeatur reverentia, ut ait Quintilianus lib. VI, cap. 1; quam ideo honoratiorem personam vocat Childebertus rex in constitutione edita a Sirmondo. In capitulari Metensi Pipini regis cap. 2: De ecclesiasticis vero qui supradicta facinora commiserint, si bona persona fuerit, id est insignis, ut planum est ex iis quae sequuntur. AUTHENTICAM personam pro INSIGNI dixit Philippus episcopus Firmanus apostolicae Sedis legatus in capite 26 Concilii quod apud Budam celebravit anno 1279. Vide t. IV Capitularium pag. 1030 extrema.
 Qui videmur praepositi. Nimirum quia post mortem episcopi Romani cura illius ecclesiae incumbebat Clero urbico. Ne quis ista cum Baronio, Binio, Papebrochio transferat ad praerogativam illius Ecclesiae, ad quam sede vacante pertineat sollicitudo omnium ecclesiarum, adeoque clericis Romanis, quod Petri Ecclesiae essent administri, universalis gregis cura mandata: nam etiam nostris temporibus, quamvis constet Sedis Apostolicae auctoritatem et potestatem valde explicatam et amplificatam fuisse, cardinales tamen, qui successerunt clericis urbicis, penes quos est regimen Ecclesiae Romanae vacante sede, curam et sollicitudinem suam nullatenus extendunt ad alias ecclesias, ut etiam testatur Guillelmus de Montelauduno in cap. Ubi majus, de Elect., in Sexto. Item Alvarus Pelagius lib. I de Planctu Ecclesiae cap. 20, ubi diserte scribit quod vacante papatu nullus succedit Papae in jurisdictione, etiam coetus cardinalium, nisi in minimis. Vide etiam Jacobatium lib. IV, art. 3; et Augustinum de Anchona, quaest. III, art. 8, de potestate ecclesiastica. Certe manifestum est ex contextu Epistolae Clerum Romanum de nulla tum ecclesia gubernanda sollicitum fuisse quam de sua, ex usu nimirum ubique recepto, ut ecclesia episcopo viduata regeretur a clero ecclesiae vacantis ut agnoscit etiam Naclantus episcopus Clugiensis in tractatione de Papae et Concilii potestate. Quod liquet etiam ex eo quod, post mortem papae Martini istius nominis primi, quia episcopatus cessavit spatio triginta et quinque dierum, presbyteri Ecclesiae Romanae praefuerunt, ut legitur in gestis pontificalibus, id est illi ex presbyterio Romano qui caeteris praeeminebant, id est archidiaconus, archipresbyter et primicerius, ut docet ejusdem Martini epistola ad Eliterum. Hi enim locum repraesentabant pontificis. Ubi interim annotabo vitio scriptoris factum videri ut archidiaconus istic nominetur ante archipresbyterum, nisi jam tum ita imminuta erat disciplina Ecclesiae Romanae, ut archidiaconus praeferretur archipresbytero. Nam ex libro diurno Pontificum constat archipresbyterum primo loco nominatum ante archidiaconum in epistola a Clero Romano scripta ad exarchum de transitu Pontificis.
 
 
-[0225C] {#pl.4.0225c}
+[225C] {#pl.4.225c}
 Vice pastoris. Veteres libri habent pastorum. Nihil tamen mutare voluimus, quia constat hanc Epistolam a Clero Romano scriptam esse ad Cyprianum eo tempore quo Romana Ecclesia non habebat pastorem. David Blondellus, ut ostenderet presbyteros esse aequales episcopis et vicarios quoque Christi esse, in hoc loco ad vocem pastoris addidit nimirum Christi. Sed profecto multum erravit. Istic enim per vocem pastoris manifeste intelligitur Episcopus Romanus. Et tum, extincto Fabiano, Clerus Romanus regebat Ecclesiam vice pastoris donec alius episcopus substitueretur in loco Fabiani.
 
 
-[0225D] {#pl.4.0225d}
+[225D] {#pl.4.225d}
 Antecessoribus nostris. Haec verba, quae quamdam habent obscuritatem, Angli transtulerunt ad sacerdotes Judaeorum, quia certo constat illa ab Ezechiele scripta esse adversus eos.
 Quoniam perditum. Hic locus Ezechielis, qui valde mutilus est, multo integrior exstat in Epistola LIV. Haec verba et quae postea sequuntur sanctus Hieronymus illa explicans transtulit ad superbiam episcoporum, quos acriter perstringit. Haec sunt ejus verba: Quod proprie ad supercilium episcoporum pertinet, inquit, eorum videlicet qui operibus dedecorant nominis dignitatem, et pro humilitate assumunt superbiam, ut honorem se putent consecutos, non onus, et quoscumque in Ecclesia viderint praepotentes et Dei habere sermonem, opprimere videntur. Ab his longe distabat Valerii cum Augustino humilis et a propriae laudis amore aliena agendi ratio.
 
 
-[0226B] {#pl.4.0226b}
+[226B] {#pl.4.226b}
 Lac eorum. In uno veteri libro legitur lactem. Glossae Philoxeni: Lactem, Γάλα. Plautus, Bacchidibus: Quae nec lactem nec lanam ullam habent. Sic apud Apuleium lib. VIII Metamorphoseon, Nonius Marcellus adnotat antiquos dixisse lacte in nominativo.
 
 
-[0226C] {#pl.4.0226c}
+[226C] {#pl.4.226c}
 Lupum venientem. Hieronymus ibidem: Mercenarii, qui lucrum tantum de gregibus considerant, et cum lupum viderint, fugiunt, quorum negligentia grex Domini devoratur a bestiis agri.
 Quo cessit. Locus obscurus. Latinius monuit in uno veteri codice legi gessit, in alio vero gestum. Sed in meo et in editione Morellii legitur cessit. Rigaltius ista refert ad tempus illud quo, post apprehensum Christum a Judaeis, Petrus non proprie fugit, sed cessit sive abscessit aut recessit. Nam, ut est in Evangelio, sequebatur quidem Christum, sed longo intervallo, quod fugae speciem praebuit; adeoque in Evangelio legitur discipulos omnes relicto Christo fugisse. Sed, quod Rigaltii pace dixerim et Anglorum, qui ejus observationem adscivere, hujus loci est sententia: verbum Christi, Pasce oves meas, ex actu ipso quo cessit, id est ex eo quem habuit exitu impletum cognoscimus. Opponit enim Clerus Romanus Christum et Apostolos pastoribus Judaeorum, nec Petro exprobrat fugam in passione Christi, sed laudat ejus diligentiam in pascendis ovibus, quemadmodum ei Christus post resurrectionem mandaverat.
 
 
-[0226D] {#pl.4.0226d}
+[226D] {#pl.4.226d}
 Et caeteri discipuli. Subjungit Rigaltius hanc Cleri Romani Epistolam Petrum magis onerare quod ait et caeteri discipuli similiter fecerunt, tamquam ad exemplum Petri. Sed haec observatio falsa est, ut jam dixi; nec Clerus Romanus his verbis, et caeteri discipuli similiter fecerunt, indicat Apostolos fugientem Petrum secutos esse, sed potius ejus exemplo in pascendis ovibus summum studium adhibuisse. Nihil magis alienum a proposito cleri Romani, quam a Petro et aliis discipulis exemplum ignaviae in pascendis ovibus repetere. Praeterea claudicat Rigaltii ratiocinatio: Petrus fugit, fugerunt etiam alii discipuli: fugerunt igitur ad exemplum Petri, qui dedit illis exemplum fugiendi. Matthaeus enim et Marcus aiunt omnes discipulos relicto Christo fugisse, nulla Petri mentione. Colluctandi causa, simul cum Vat. 1. Portaverit Oxon. Collegimus Vat. 1. Prophetis dixit Vat. 1. Relinquens et fugit Vat. 2. Simoni dicit Vat. 1.
 II.-- Ascendentes, in capitolium videlicet, ibi sacrificaturi diis gentium. Sed de ea re pluribus agemus ad Epistolam LV.
 Ecclesia, Romana, quam vocat fortem, quia firma et immobilis constitit inter durissimas persecutiones. Quamquam ne in hac quidem Ecclesia lapsi defuerunt, siquidem eorum causam clerus integram servavit ad electionem episcopi. Sed hi pauciores numero fuere quam Carthagine. Invenire Imp. Vestros stare Vat. 1. Oxon. Ne praeceps iens Oxon. Haec solum Vat. 2. Ante oculos habentes--magis quam Vat. 2. Paratos esse debere ire Oxon. Attendentes ad hoc Impr. Ecclesia ista fortis in fide Impr. Revertuntur Imp. Ruerunt Oxon.
 
 
-[0227C] {#pl.4.0227c}
+[227C] {#pl.4.227c}
 III.-- Clinomeni. Codex meus habet domeni, Gratianopolitanus chlidomeni; Morellius posuit clydomeni, Latinius et Rigaltius clinomeni. Postea secuta est editio Anglicana, in qua, rejectis caeteris lectionibus, absque ulla veterum librorum auctoritate, tantum ex conjectura sumpta ex epistola papae Cornelii ad Fabium episcopum Antiochenum, quae graece exstat apud Eusebium, scriptum est thlibomeni. Et quamquam ea emendatio videatur esse bona, transferenda tamen non erat in contextum absque majori auctoritate. Nam reliquae lectiones possunt etiam esse bonae. Caeterum ea emendatio, quam Angli videntur accepisse ex annotationibus Henrici Valesii ad Historiam ecclesiasticam Eusebii, neque Valesii est neque Anglorum, sed illustrissimi viri Francisci Bosqueti, qui eam primus protulit anno 1633, in libro primo Historiarum Ecclesiae Gallicanae. Porro quos Graeci vocant thlibomenos. Rufinus vertit indigentes, Baronius fluctuantes, valde diverso sensu. Vide primam Dissertationem Cyprianicam viri clarissimi Henrici Dodwelli. (Ed. Lipsensis sequitur conjecturam Dodwelli in Dissertat. Cypr. I, 7 legentis: Clydonizomeni. )
 
 
-[0227D] {#pl.4.0227d}
+[227D] {#pl.4.227d}
 Catecumini. Sic scribere placuit, non solum quia ita invenimus scriptum in omnibus antiquis codicibus, sed in primis propter auctoritatem Commodiani, qui nos dubitare non sinit quin hoc vocabulum vetustis temporibus ita scriberetur. Sane in veteri glossario bibliothecae regiae legi: CATECUMNUS, instructus, audiens. In veteri item glossario meo: CATECUMENUS, instructus sive audiens, pro eo quod adhuc doctrinam fidei audiat, necdum tamen Baptismum recepit. Et in libro Corbeiensi et in Fuxensi, quando agitur de hoc hominum genere legitur Caticuminos, quod idem est. Notum quippe est litteras i et e saepe permutari solitas apud antiquos. Adnotat Holstenius in notis ad acta sanctarum Perpetuae et Felicitatis cathecumini scriptum esse in vetustis membranis Casinensibus et apud Mombritium, existimare autem se ita eo saeculo prolatas fuisse hujusmodi voces. Hieronymus in Epistola ad Oceanum in causa matrimonii: Audiant cathecumini, qui sunt fidei candidati. Sic apud Marium Mercatorem in editione nostra, pag. 347, legitur catecismi pro catechismi. Vide Caelium Calcagninum lib. I, Epist. IX; et notas ad Capitularia, p. 1250.
 
 
-[0228C] {#pl.4.0228c}
+[228C] {#pl.4.228c}
 Corpora martyrum. Ut diversa sunt hominum ingenia, ita diversae sunt opiniones. Hunc locum Rigaltius interpretatus est de cura tantum sepeliendorum martyrum. Ego vero eo usus sum ut ostenderem errare vehementer eos qui contendunt veteres Christianos nullam curam habuisse reliquiarum hominum sanctorum. Id quod a me ostensum est in oratione quam habui publice Lutetiae cum in collegio regio interpretarer titulum Decretalium de Reliquiis et veneratione Sanctorum. Tanta enim tum cura erat sepeliendorum hominum sanctorum, ut nihil omitterent eorum quae poterant demonstrare eorum memoriam et venerationem erga eos; adeo ut Tertullianus in Apologetico testetur plurioris et charioris suas merces Christianis sepeliendis profligasse quam diis fumigandis. Ex quo colligi posse videtur illos condidisse etiam eorum corpora odoribus Arabicis, quos in sepeliendis corporibus adhibitos fuisse constat. Sane Plinius lib. XII, cap. 18, scribit Neronem plus cynnamomi in funere Poppaeae incendisse quam Arabia producat in anno uno. Vide Baronium in Notationibus ad Martyrologium Romanum die IV Augusti.
 
 
-[0228D] {#pl.4.0228d}
+[228D] {#pl.4.228d}
 Bassianum. Assentior Pamelio existimanti illum fuisse e clero Romano. Illius mentio est etiam in Epistola XXII, quae est Luciani ad Celerinum tum Romae constitutum. Expulsi a sedibus. Vat. 1. Sed et nos Imo.
 
 
-[0229B] {#pl.4.0229b}
+[229B] {#pl.4.229b.2}
 EPIST. III.--I. Boni viri. Fabiani episcopi Romani. Hoc epithetum tribuere consuevit Cyprianus episcopis defunctis, ut in Epistola LXXII, Agrippino episcopo Carthaginensi. Epistolae ab Origene scriptae ad Fabianum, Romanae urbis episcopum, meminit Hieronymus in Epistola ad Pammachium et Oceanum, itemque Rufinus in libro priore Apologiarum suarum adversus Hieronymum.
 Praepositi. Baronius, loquens de excessu Papae Fabiani, notat illum a Cypriano nominatum modo collegam, modo praepositum, utpote qui, cum coepiscopus esset, potestate tamen in hierarchiae ecclesiasticae ordine caeteris ille praepositus esset episcopis. Poterat Baronius suam illam opinionem confirmare auctoritate epistolae Bonifacii papae II ad Eulalium, in qua Episcopus Romanus dicitur esse unus ad quem possit recurri praepositus. Verum Baronius sciebat epistolam illam esse supposititiam. Officii mei est annotare errores commissos in interpretatione eorum quae scripta reperiuntur a Cypriano. Baronii observatio posset habere speciem veri, si Cyprianus solum Papam nominaret praepositum: at, cum certum sit illum omnes episcopos vulgo vocare praepositos, ruit omnino sententia Baronii. Itaque istic Cyprianus Fabianum papam vocat praepositum, quia episcopus erat et collega Cypriani episcopi. Agendum est in rebus historicis simpliciter, procul ab omni affectu; alioqui perit fides rerum. Clementium Oxon. Quanto Lam. Ebor. NC. 1.
 
 
-[0229D] {#pl.4.0229d}
+[229D] {#pl.4.229d}
 II.-- Nec quis scripserit. Retinuimus lectionem quam veteres editiones praeferunt, quam omnes libri veteres confirmant. Primus Manutius posuit, nec qui scripserint. Quae lectio bona non est. Nam epistola quae omnium nomine scripta erat ab uno scripta erat, ut in calce Epist. XVI: Lucianus scripsit; ut docet etiam Epist. XXII, quae est Cypriani ad presbyteros et diaconos Romae consistentes. Sic in conciliis unus pro omnibus loquebatur, quemadmodum a nobis observatum est in dissertatione de Concilio Teleptensi.
 
 
-[0230B] {#pl.4.0230b}
+[230B] {#pl.4.230b.2}
 Epistolam remisi. Vide quae de ea re dicuntur infra ad Epistolam XX.
 Scripturam et subscriptionem. Ita veteres libri et veteres editiones. Editio Manutii, scriptura et subscriptio. Hanc auctoritatem secutae sunt posteriores editiones, eamque lectionem male mutatam fuisse ait Gronovius cap. 14. Observationum suarum in Scriptoribus ecclesiasticis.
 
 
-[0230D] {#pl.4.0230d}
+[230D] {#pl.4.230d}
 An vestra. In libro Fuxensi scriptum est, an a manu vestra. Quod puto ego esse ex glossemate, cum certum sit, uti mox dicebam, epistolas ab uno scribi solitas. In concilio Chalcedonensi pag. 1091, ex nostra recensione legitur, cujus manus sit. Ubi vide annotationem Rustici. Legi etiam litteras Oxon.
 EPIST. IV.--Prima Epistolae istius editio prodiit ex typograghia Manutii. Rarissima sunt vetusta illius exemplaria. Ego quinque habui: unum ex mea bibliotheca, aliud quod fuit collegii Fuxensis, tertium ex monasterio sancti Dionysii Remensis, quartum ex monasterio Montis sancti Eligii, quintum ex urbe Gratianopolitana.
 I.-- Summula. Antea legebatur summa. Sequi placuit auctoritatem veterum librorum. Attamen Dionysianus habet summa.
 Non glomeratim. Hoc loco usus est Holstenius in Notis ad Acta sanctarum Perpetuae et Felicitatis ut probaret fideles christianos caute et timide plerumque accessisse ad carceres, et fere singulos, ne semetipsos perderent, aut invidiam concitarent apud persecutores, si catervatim eo influerent. Apud Angelum Politianum lib. I Epistolarum extat Epistola Pomponii Laeti ad Politianum, in qua sic legitur: Cum de altitudine ingenii tui cogito, non possum non admirari cur nostri graculatim et sturmatim ad te non advolent.
 
 
-[0231D] {#pl.4.0231d}
+[231D] {#pl.4.231d}
 Totum perdamus. Guillelmus Durandi episcopus Mimatensis in libro II de Modo generalis Concilii celebrandi cap. 7: Proverbium vulgare est: Qui totum vult, totum perdit. Ecclesia Romana sibi vindicat universa. Unde timendum est quod universa perdat. Vide additionem nostram ad caput primum libri primi de Concordia Sacerdotii et Imperii.
 Salutant vos. In codice sancti Eligii legitur: Salutant vos Victor diaconus et qui cum eo sunt fratres. In Gratianopolitano: Salutant vos Victor, et qui mecum sunt salutant. Non desinat: etsi Morel. Pem. Rig. Hoc tutius possit impleri Vat 1. Desideratissimi Oxon.
 EPIST. V.--In editione Anglicana adnotatum est pauca reperiri exemplaria istius Epistolae. Ego habui novem.
 I.-- Quos et in fide. Codex Fossatensis et Carnotensis et veteres editiones, quos in constantia et fidei virtute. Manutius mutavit et induxit aliam lectionem. Lector judicabit utra sit melior. Utraque enim bona est.
 
 
-[0232C] {#pl.4.0232c}
+[232C] {#pl.4.232c}
 Delimare. Ita libri veteres et veteres editiones, etiam Erasmica. Manutii editio, itemque Morelliana, et codex Gratianopolitanus habent limare. Nonius Marcellus, limare, delimare. Plinius lib. XXXIV cap. 11: Alii delimatam aeris scobem aceto spargunt. In bulla Hadriani Papae I pro monasterio sancti Martini Turonensis: Quod si abbas ejusdem monasterii nullo modo voluerit inter eos delimari, etc. In simili privilegio pro monasterio sancti Dionysii in Francia ita scriptum est: Quod si abbu ejusdem monasterii ullo modo voluerit inter eos declamari. Pro quo puto scribendum esse delimari, ut in bulla sancti Martini. Bulla Gregorii Papae V pro eodem monasterio sancti Martini: Quod si abbas ejusdem monasterii nullo modo voluerit inter eos sententiam delimare.
 
 
-[0232D] {#pl.4.0232d}
+[232D] {#pl.4.232d}
 391 Flagitatus, ad leonem, ut infra Epist. XIV, et XV. Hinc quoque Foss. Vict. Bod. 1. Gubernaculum Oxon. Sincera Vat. 2. Impendens Oxon. Nec iis locis in quibus totiens Foss.
 II.-- Circa fidentes, id est fortes in fide, ut loquitur Apostolus. Certum est aliquot vetera exemplaria et omnes editiones ante Manutianam, etiam Spirensem, praeferre hanc lectionem. Alia, quae habet circa fidem exstat etiam in aliquot antiquis codicibus et in posterioribus editionibus. Ego vero puto primam esse meliorem. Comparatio est inter fidentes, id est fortes, et laborantes, id est pauperes et indigentes, ut Cyprianus loquitur in Epistola IV, victus necessitatem patientes. Ait ergo Cyprianus timendum esse ne ii qui inconcussa fide stantes sive fortes fuerunt, necessitate labantur, si eorum paupertati non subveniatur. Cicero, lib. III Quaestionum Tusculanarum: Qui fortis est, idem fidens est. Seneca, Epist. LXXXV: Qui fortis est, sine timore est. Cicero, lib. I Tusculanarum Quaestionum: Fidenti animo gradiatur ad mortem. Ammianus Marcellinus, lib. XVI: Hi quieti et cauti animi, isti fidentes, grandissimis illis corporibus freti; et paulo post: Quos Romanus jam fidenter stravit. Horat., l. III, Od. 3: Fidens juventus horrida brachiis. Seneca tragicus, Hercule furente: Quemcumque fortem videris, miserum neges. Ipse Cyprianus in Epistola LII, ad Antonianum, pag. 72: Manet vero fidentium robur immobile, et apud timentes et diligentes corde toto Dominum stabilis et fortis perseverat integritas. Idem, in libro de Mortalitate, pag. 232: Datur velocius tutela fidentibus, perfidis poena. In libro contra Demetrianum, pag. 221, Certi et fidentes, alio sensu. Istic enim vox fidentes significat eos qui confidunt in promissionibus Christi. Josephus, in libro de Imperio Rationis, ex interpretatione Erasmi: Qui sapiens itaque et fortis, hic totius dominus est passionis, utpote qui bene cogitatam praecogitat, et acceptam respuit nusquam. Eodem isto ultimo sensu quo vox fidentes usurpatur a Cypriano, Ammianus Marcellinus, lib. XVII, dixit: Rogaturi suppliciter pacem, fidentes ad principis venere conspectum.
 
 
-[0233D] {#pl.4.0233d}
+[233D] {#pl.4.233d}
 Discipulorum. Antea legebatur Apostolorum. Verum, quia libri manuscripti et veteres editiones habent discipulorum, quo etiam modo scriptum est in Evangelio secundum Joannem, nos eam lectionem revocavimus. Ut qui . . . fuerint Man. Oxon. Faciatis aliis Foss. Vict. Man. Sectemus Man. Ab aliquo, sed Man.
 
 
-[0234C] {#pl.4.0234c}
+[234C] {#pl.4.234c}
 III.-- Concubitus illicitos. Infra, Epist. IV, pag. 12: Turpi et infami concubitu. Item Epist. LXII, pag. 103: Conjacentium duorum turpis et foeda dormitio quantum sceleris et criminis confitetur. Hieronymus in epistola de vitando suspecto Contubernio: Ad extremum hoc dico, quod si etiam haec conscientia criminis vulnus non habet, habet tamen fama ignominiam. Cassianus Collat. XXI, cap. 33: Voluntas ipsa culpabilis est, et ad velocissimos adulteriorum raptatur excessus consuetudo concubitus. De contubernalibus clericorum feminis vide Notas Frontonis Ducaei in librum sancti Joannis Chrysostomi adversus eos qui subintroductas habent, Petavii animadversiones ad Epiphanium agentem de haeresi Antidicomarianitarum, et Henricum Valesium in Annotationibus ad librum VII Historiae ecclesiasticae Eusebii, cap. 30. Exaltabuntur . . . humiliaverint Bod. 1. Maturius Ver. Salutare et exhortatione Man.
 
 
-[0234D] {#pl.4.0234d}
+[234D] {#pl.4.234d}
 IV.-- Fortunatus. Nomen istius hominis deest in antiquis editionibus et in plerisque codicibus antiquis. Exstat tamen in uno meo optimo et in Gratianopolitano. Manutiana editio invexit, Pamelius monuit desiderari in codice Affligemensi.
 Novatus. Et istud quoque nomen desideratur in libro Fuxensi, quamvis haec epistola bis in eo descripta sit.
 Opto vos. Haec omnia desunt in antiquis libris et editionibus, et edita sunt primum a Manutio. Exstant tamen in meo et in Gratianopolitano.
 
 
-[0235C] {#pl.4.0235c}
+[235C] {#pl.4.235c}
 EPIST. VI.--I.-- Rogatiano. Censuit Pamelius hunc Rogatianum fuisse diversum ab eo cui inscripta est Epistola LXXXI, quem editiones quaedam et quidam libri veteres vocant juvenem, et ex illa Epistola collegit Rogatianum ad quem ista data est, martyrio consummatum fuisse eo tempore quo altera scripta est, quia sanctus Cyprianus ait illum caeteris confessoribus hospitium praeparasse in carcere, in quem conjectus erat cum Felicissimo, et nunc quoque eos antecedere. Ista quidem videntur ostendere Rogatianum fuisse martyrii candidatum. Sed non probant eum subiisse martyrium.
 
 
-[0235D] {#pl.4.0235d}
+[235D] {#pl.4.235d}
 Praepositi gloria. Quidam libri veteres habent honor.
 II.--392 Devita nostra. Id est, quotidie sumus in periculo vitae nostrae. Hic est veros et genuinus horum verborum sensus. Non possum igitur assentiri Rigaltio scribenti istic agi de vita aeterna. Nihilo magis verum est haec verba ex Epistola XIII, pag. 23, vitae ipsi omnium nostrum convenit, habere eum sensum. In Epistola XXVI, pag. 36, scriptum est: Propter te interficimur tota die, pro eo quod in capite octavo Epistolae ad Romanos legitur: Propter te mortificamur tota die. Hieronymus, in Epistola ad Rusticum: Nihil Christiano laboriosius, qui de vita quotidie periclitatur. Idem, in Epistola ad Suniam et Fretelam, tractans de loco illo Psalmi CXVIII, Anima mea in manibus meis semper, ait istius loci hunc esse sensum: Quotidie periclitor, et quasi in manibus meis sanguinem meum porto. Caius Caesar apud Salustium in Catilina: Libertas et anima nostra in dubio est.
 
 
-[0236C] {#pl.4.0236c}
+[236C] {#pl.4.236c}
 Posse servare. Ovidius, lib. II de Arte amandi: Non minor est virtus quam quaerere parta tueri. Julius Caesar in Oratione ad suos legatos et centuriones apud Dionem Cassium lib. XXXVIII, ait iisdem artibus et quaeri bona et retineri. Et M. Antonius, in oratione funebri in Caesarem, apud eumdem Dionem lib. XLIV, scribit difficilius esse conservare res quam parare. Quod etiam sensisse Maecenatem liquet ex Oratione ejus ad Augustum in libro LII ejusdem Dionis. Apud T. Livium: Vincere scis, Hannibal, victoria uti nescis.
 
 
-[0236D] {#pl.4.0236d}
+[236D] {#pl.4.236d}
 Puta hoc illum. Membrum hoc deerat in antiquis editionibus. Erasmus restituit. Exstat autem in multis codicibus antiquis. Deest in codice sancti Arnulphi. Fortiter NC. 2. Aliquid tibi deterius contingat Bod. 1. Non ambulaverunt, datam . . . non potuerunt Lam. Ebor. NC. 1. Bod. 1, 3.
 III.-- Implere confessores. Rigaltius scripsit implere vos confessores. Ego vero vocem vos, quae neque in antiquis editionibus habetur neque in antiquis codicibus, sustuli. Scio illam nihil officere sententiae Cypriani. Sed, quia alibi non inveni quam in editione Rigaltiana, existimavi esse tollendam. Id vero admoneo ne quis imputet mihi temeritatem,
 Lucete sicut. Vide annotationes Erasmi in caput secundum Epistolae Pauli ad Philippenses.
 
 
-[0237C] {#pl.4.0237c}
+[237C] {#pl.4.237c}
 Detrectant. Ita nos reposuimus, secuti lectionem meliorum librorum et veterum editionum. Codex Fuxensis et editio Rigaltii habent retractant. Sed in lingua latina aliud est retractare, aliud detrectare. T. Livius lib. XXXVIII: Caeca est invidia, nec quicquam aliud scit quam detrectare virtutes. In eumdem sensum Apuleius in libro primo Floridorum: In magna civitate hoc quoque genus invenitur, qui meliores obtrectare malint quam imitari. Prospicit Ebor. NC. 1. Recipit Lin. Confessores in terra Lam. NC. 1. Conversationem vestram Pem. Inter gentes Ebor. NC. 1. Lam. A confessionis ipsius honore Bod. 3. Lin.
 IV.-- Aliquis temulentus. Antea legebatur alius ab aquis tumulentus, id est a Baptismo, ut interpretatur Rigaltius. Aliae editiones, ut idem annotat, habent quando alius aliquis vel quando unus aliquis. Quae postrema lectio extat in codice Thuano. Vetus codex sancti Remigii Remensis habet, apud aquas; Corbeiensis, apud aquas temulentus; Turonensis, quando unus apud aquas. Angli retinuerunt veterem editionem, nullam aliam auctoritatem afferentes pro lectione supposita a Rigaltio quam ipsius Rigaltii, cujus tamen refellunt lectionem. Reinhartus quoque revocavit veterem lectionem. Ego secutus sum auctoritatem codicis Seguieriani, Metensis, Beccensis, Gratianopolitani et Lamoniani.
 
 
-[0237D] {#pl.4.0237d}
+[237D] {#pl.4.237d}
 Demoratur. Haec lectio constans est in editionibus tam antiquis quam novis, et in antiquis exemplaribus manuscriptis. Et tamen Goulartius annotat nonnullos scribere denotatur, et in margine libri sui excusi scripsit ita legere Bezam. Hanc quoque variam lectionem notavit Reinhartus in margine suae editionis, ex Rigaltio nimirum, qui in observationibus suis ait quaedam Cypriani exemplaria habere denotatur. Sed ego eam lectionem non inveni nisi in uno codice Vaticano citato in margine exemplaris mei editionis Manutianae et in exemplari editionis Pamelianae quod fuit Nicolai Fabri. Sic etiam in margine editionis Lugdunensis anni 1550, scriptum reperi a quodam studioso. Existimat autem Goulartius lectionem demoratur, si retineatur, posse idem significare quod moratur, prima longa, id est insanit, seu morionem agit, quod a Graecis sumptum esse ait et a Suetonio usurpatum in Nerone.
 
 
-[0238C] {#pl.4.0238c}
+[238C] {#pl.4.238c}
 Apprehensus. Reposui vocem quae melius convenire visa est cum stylo Cypriani. Quidam enim vetusti codices et quaedam editiones habent ut deprehensus; alii, et ii quidem optimi, unde apprehensus. Vide quae notavi ad librum de Lapsis.
 Quasi Christianus. Apud Rufinum, lib. V Hist. eccles. c. 8, refertur ex 393 Apollonio Alexandrum socium Priscae prophetissae, qui semetipse martyrem dicebat, judicatum fuisse apud Aemilium Frontinum proconsulem Ephesi, non propter nomen Christi, sed propter quaedam latrocinia. Ante Cyprianum sanctus Petrus dixerat in Epistola sua prima cap. IV: Nec quisquam vestrum tamquam fur aut homicida patiatur, aut tamquam maleficus, aut curas alienas agens, sed tamquam Christianus. Conversationis et laudis Lam. Ebor. NC. 1. Bod. 1. 2. Contradicens Lin. NC. 1. 2. Ille in lege gessit Voss. 2. Quanto quisque Pem. Quanto quisquis Oxon.
 
 
-[0238D] {#pl.4.0238d}
+[238D] {#pl.4.238d}
 V.-- Dei templa. Hieronymus, in Epistola ad Paulinum de Institutione monachi: Verum Christi templum anima credentis est.
 Cubilia cum feminis. Rem tractat valde periculosam, ut notat etiam Marbodus, episcopus Redonensis in Epistola ad Robertum de Arbrissello. Nam, quia ille nimio continentiae zelo inter duas puellas nocte cubare ferebatur, et eo modo conabatur accensum carnis ardorem extinguere, novo et inaudito, ut ad eum scribit Goffridus abbas Vindocinensis, sed infructuoso genere martyrii; addit Goffridus illud nullo modo posse esse utile neque fructuosum quod contra rationem noscitur esse praesumptum. Videtur autem Goffridus id quod dixit de novo martyrii genere mutuatus ex libro primo sancti Ambrosii de Virginibus, cap. 2, ubi loquens de sancta Agnete, Novum martyrii genus, inquit. Nondum idonea poenae, et jam matura victoriae, certare difficilis, facilis coronari, etc. Eleganter, ut solet, et prudenter Hieronymus in Epistola ad Laetam de Institutione filiae: Quidam putant majoris esse virtutis praesentem contemnere voluptatem. Tamen ego arbitror securioris continentiae esse nescire quod quaerat.
 
 
-[0239C] {#pl.4.0239c}
+[239C] {#pl.4.239c}
 Promiscua. Haec lectio, quam omnes editiones habent, quam confirmant libri veteres, optima est. Et tamen Rigaltius ei bonae lectioni praetulit erroneam quae exstat in codice Thuano; in quo, omissa una litterula a librario, scriptum est promisca. Erratum est igitur in editione Anglicana, ubi adnotatum est in codice Thuano scriptum esse promiscua, cum contra Rigaltius in observationibus suis rationem reddiderit cur hanc lectionem rejecerit. Apud A. Gellium legitur promisca, impromisca, impromisce in editione Henrici Stephani. Nicolaus Perottus pag. 752, 1185, adnotat veteres promiscam pro promiscue scripsisse. Promisce legi apud Macrobium pro promiscue in editione Henrici Stephani.
 
 
-[0239D] {#pl.4.0239d}
+[239D] {#pl.4.239d}
 Lingua quae Christum. Idem Cyprianus in libro de Exhortatione martyrii cap. 11: Producta et exsecta prius lingua quae confessa Deum fuerat. Plinius, lib. VII, cap. 23: Anaxarchus cum torqueretur, praecisam dentibus linguam unamque opem indicii in tyranni os expuit. Eamdem historiam fusius refert Valerius Maximus lib. III, cap. 3. Vide Cujacium, lib. XIX Observat. cap. 6. Foeminis permisceant Lin. NC. 1. Exempla monstrantur Lam. nascantur Bod. 1. Ebor. Lin. A conviciis maledicis NC. 2. Lam. Saeculo renuntiamus Bod. 1. 2. Ebor. NC. 1. 2.
 VI.-- Et quamquam clero. Tamenetsi Rigaltius, qui primus hoc segmentum reperit in codice sancti Remigii, illud cum ipsa epistola non ediderit, sed retulerit inter observationes; tamenetsi Angli secuti sint exemplum Rigaltii, ego illud attexui epistolae, non dubitans quin sit Cypriani, quamvis in uno tantum veteri libro repertum sit. Reinhartus non attexuit epistolae, sed addidit in calce, admonens Rigaltium edidisse ex codice Remensi.
 
 
-[0240C] {#pl.4.0240c}
+[240C] {#pl.4.240c}
 Sumpticulis propriis. Vel de quantitate propria, ut in Epistola XXXVI, pag. 49, loquitur ipse Cyprianus, id est ex bonis quae erant Caecilii Cypriani, quorum mentio est in Epistola LXIX ad Florentium. Non puto enim istud esse intelligendum de ea parte reddituum Ecclesiae quae ad episcopum pertinebat, nondum inventa divisione bonorum, quia Ecclesia nondum habebat divitias atque opes. Ea tum sustentabatur oblationibus fidelium, quae gratuitae erant ac voluntariae, non coactae. Tertullianus in Apologetico: Modicam unusquisque stipem menstrua die, vel cum velis, et si modo possis, apponit. Nam nemo compellitur, sed sponte confert. Haec quasi deposita pietatis sunt. Nam inde non epulis nec potaculis nec ingratis veretrinis dispensatur, sed egenis alendis humandisque. Habuisse Cyprianum bona constat: de hortis ab eo venditis inter initia fidei suae et Dei indulgentia restitutis testatur ipse Cyprianus Epist. LXIII, et Pontius diaconus in Vita ejus.
 
 
-[0240D] {#pl.4.0240d}
+[240D] {#pl.4.240d}
 Opto vos. Retinui editionem vulgatam, quae bona est. Admoneo tamen editionem Spirensem, veterem Venetam, eam quae est Rembolti, Erasmicam, et Morellianam praeferre Opto te, frater, et ita etiam scripdum esse in sedecim codicibus antiquis. Et haec quoque lectio optima est. Tamenetsi enim epistola scripta sit ad plures, praecipue tamen et nominatim scripta est ad Rogatianum, personam illustrem. Et ideo Cyprianus finem ei imponens, clausulam valedictoriam, ut solet, ad eum dirigere potuit. Exhortationibus et precibus Lin. NC. 2. Incorruptos Bod.
 394 EPIST. VII.-- De precando Deo. Miror Rigaltium, qui sciebat sanctum Augustinum, l. IV de Baptismo contra Donatistas, c. 2, ea verba referre tamquam Cypriani, sciebat praeterea ea haberi in quibusdam antiquis editionibus; miror, inquam, eum illa omisisse in sua. Illa etiam omiserunt Angli. Nos restituimus propter auctoritatem Augustini et plurimorum veterum librorum.
 
 
-[0241D] {#pl.4.0241d}
+[241D] {#pl.4.241d}
 I.-- Religiosam sollicitudinem. Haec est lectio omnium veterum librorum et editionum. In Rigaltiana tamen scriptum est religionem vestram. Angli reposuerunt veterem lectionem.
 Viam Domini non tenemus. Citat hunc quoque locum sanctus Augustinus in libro paulo ante laudato, cap. 3. Religionem vestram, ut Rig. Fecerit M. R. Tumor Corb. In tormenta venerunt, tormenta Corb. Defecerit Oxon. Viis meis Voss. 1. Pem. Dignatur Oxon. Impetrabitis Bod. 3. Vet. innom. Dissonantes voces et dissipatas Lin. Duo ex vobis convenerint Bod. 1, 3. Voss. 1, 2. conveneritis Rig.
 
 
-[0242D] {#pl.4.0242d}
+[242D] {#pl.4.242d}
 IV.-- Oriretur. In uno codice regio legitur, vastitatis hujus accederet et impetus malitiae nostrae erga nos ingrueret. Sed alii codices repugnant et omnes editiones. In vetustissimo codice Remigiano scriptum est, tempestas vastationis hujus oriretur. In Lamoniano, tempestas vastis hujus operaretur. Operaretur Lin. Et videmus Vet. innom.
 
 
-[0243D] {#pl.4.0243d}
+[243D] {#pl.4.243d}
 V.-- Pectoris nostri. Duae sunt hujus loci lectiones in antiquis codicibus. Eam quam nos retinemus invenimus in octo codicibus. Aliam, quae habet peccati nostri, exhibent omnes editiones quae Pamelianam antecesserunt, eam vero praeferunt etiam undecim libri veteres; eaque adjuvari potest ex eo quod in initio libri Job reperitur: ut quaeras iniquitatem meam et peccatum meum scruteris. Nostram vero confirmant plurima sacrae Scripturae loca in quibus Deus vocatur scrutator cordis et renis, ut etiam adnotatur in calce Epistolae octavae. In codice Flori scriptum erat peccati nostri. Jam olim Erasm. Nostra peccata Lin. Voss. 1, 2. Bod. 1. Pem.
 VII.-- Nec ipsi denique. Quamquam prior lectio, quae habet utique, bona sit, eam praetuli quae nititur auctoritate omnium fere veterum exemplarium.
 Intercipere, id est supprimere, modo loquendi multum remoto a vera significatione hujus vocabuli. Et tamen Tacitus in Vita Agricolae videtur eo vocabulo usus esse in eodem sensu quo Cyprianus. Ait enim: Nec Agricola unquam per alios gesta avidus intercepit, sed centurio seu praefectus incorruptum facti testem habebat. Item Seneca, lib. de Beneficiis, p. 17: Urit illum et angit intercepti beneficii conscientia. Q. Curtius lib. XV: Alieno enim sanguine partam gloriam intercipi. Arnobius lib. III: Nam intercipere scripta et publicatam velle submergere lectionem non est deos defendere, sed veritatis testificationem timere. Cassianus, l. IX, c. 11: Intercipiens efficaciam orationum, et Collat. lib. I, cap. 11: Charitas nullo intercipiatur tempore.
 
 
-[0244D] {#pl.4.0244d}
+[244D] {#pl.4.244d}
 Perdidit. Ita veteres editiones et omnes fere libri veteres. In uno tamen meo scriptum est indicit. Quod videtur esse melius. In vetustissimo Remigiano percidit. Ipsi utique Oxon. Jacentium Bod. 1. Stantium paucitatem Lin. Pem. Bod. 1, 3. Voss. 2. Thu. Foss. Pacem Ecclesiae suae Voss. 1. Bod. 3. In plerisque Foss. Corb.
 
 
-[0245D] {#pl.4.0245d}
+[245D] {#pl.4.245d}
 EPIST. VIII.-- Ecclesia gloriatur. In codice sancti Arnulphi Metensis legitur Ecclesia gratulatur. Et nuper quidem. In Carnotensi gratulatur vel gloriatur. Et nuper.
 Devotione redistis. Iidem codices habent prodistis.
 Quaestio. Revocavi hanc lectionem, quam et libri veteres et editiones antiquae praeferunt. In editione Manutiana scriptum est laniena. Pamelius ita quoque posuit. Sed nostra lectio, quae nititur auctoritate, recte congruit cum his quae paulo ante dicta sunt: Tolerastis durissimam quaestionem, et infra, in quaestione victores. Angli protulerunt quasdam varias lectiones quae probare possunt aliam lectionem posse esse bonam.
 Credentes. Hanc lectionem praeferunt veteres libri et editiones, nisi quod interdum vidi scriptum credentis. In libro tamen Divionensi et in recentiore Remigiano legitur constanter. Quod mihi videtur esse melius. Sed mutare non sum ausus propter repugnantiam aliorum exemplarium.
 
 
-[0246D] {#pl.4.0246d}
+[246D] {#pl.4.246d}
 395 Torti . . . fortiores. Sulpitius Severus in Epistola ad Eusebium: Sed his tolerandis atque vincendis praecipuam semper justorum fuisse virtutem, dum per omnia tentamenta patientes, semper invicti, tanto fortius vincerent quanto gravius pertulissent. Apud Rufinum lib. V, cap. 1, in historia martyrum Lugdunensium: Ex ipsa quippe sanctorum patientia saevior eis contentionis rabies accendebatur, et velut pudore quodam fatigabantur, quia major inesset cruciatis quam cruciantibus virtus.
 Jam non membra. Sic supra, in epistola ad Donatum, p. 5: Jam non membra, sed vulnera. Ammianus Marcellinus lib. XXIX, enarrans lanienam exercitam in Diogenem quemdam ut verba placentia principi loqueretur, ait illum, cum poenis non sufficerent membra, vivum combustum. Idem lib. XIV, loquens de Eusebio quodam misere cruciato ait illum ita evisceratum ut cruciatibus membra deessent. Sanctus Ambrosius in libro I de Virginibus, loquens de martyrio sanctae Agnetis: Fuitne in illo corpusculo vulneri locus! T. Livius lib. IV, quid jam integri esse in corpore loci ad nova vulnera recipienda? Justinus lib. II: Velut a singulis membris poenae exigerentur. Eleganter varia illa tormentorum et cruciatuum genera describuntur in libro I Silii Italici: Non ignes, candensque calybs, non verbera passim Ictibus innumeris lacerum scindentia corpus. Carnificesve manus, penitusque infusa medullis Pestis, et in medio lucentes vulnere flammae Cessavere.
 
 
-[0247D] {#pl.4.0247d}
+[247D] {#pl.4.247d}
 Spectaculum Domino. Codices sancti Arnulphi et Carnotensis habent Domini.
 Quam laetus illic. Iidem codices praeferunt in illis.
 Mappalicus. Kalendarium Carthaginiense editum a Mabillonio: XIII kalend. maias martyris Mappalici. At in Martyrologio monasterii Einsidlensis edito ab eodem Mabillonio est XV kal. maii, uti etiam in antiquis martyrologiorum scriptoribus. Sanctum Cyprianum fuisse sepultum in loco qui Mappalia vocatur scribit Victor Vitensis lib. I, cap. 5.
 Praedixit. Veteres editiones Manutiana antiquiores et quaedam vetera exemplaria praeferunt promisit.
 
 
-[0248C] {#pl.4.0248c}
+[248C] {#pl.4.248c}
 Accipiet. In quibusdam codicibus antiquis scriptum est concipiet. Sic etiam editiones quae praecesserunt Erasmicam.
 Coronam gloriae. Ex Epistola I beati Petri, Percipietis immarcessibilem gloriae coronam. Hic Cypriani locus varie legitur in antiquis codicibus. Quidam enim habent coronam gloriae, alii gloriam coronae. Hanc discrepantiam invexit audacia librariorum. Bonam lectionem habebat etiam liber Flori. Apud Cassianum lib. VI, cap. 3, lego coronae gloriam pro quo fortassis reponendum esset coronam gloriae.
 
 
-[0248D] {#pl.4.0248d}
+[248D] {#pl.4.248d}
 Ut occupetis. Postea sequebatur in quibusdam vetustis codicibus et editionibus: Omnis autem qui agonizat in omnibus continens est. Sed cum segmentum illud non inveniatur in multis codicibus, desit autem in editionibus Manutii et Morellii, cum videam hunc ipsum Pauli locum descriptum in libro tertio Testimoniorum cap. 26 absque illo segmento, rursum non haberi in Epistola ad Fortunatum de exhortatione martyrii in optimis et vetustissimis exemplaribus, expunxi ubique, quia existimo additum fuisse a quodam studioso ex Epistola Pauli, ubi extat. Sic in pluribus Cypriani locis addita sunt segmenta ex libris sacrae Scripturae quae omissa putabant ii qui illa addiderunt. Vide annontationes Erasmi in hunc Pauli locum.
 Ejusdem congressionis. Codex sancti Arnulphi habet consensionis, Carnotensis consensionis vel congressionis.
 Voluntas integra. Hieronymus, lib. II adversus Jovinianum: In martyre enim voluntas, ex qua ipsa mors nascitur, coronatur. Vide notas ad epistolam LII, in verbo passus est.
 
 
-[0249C] {#pl.4.0249c}
+[249C] {#pl.4.249c}
 Ad coronam de eo. Iidem codices habent ad coronam Dei. Sic etiam quaedam editiones.
 Fratres charissimi. Codex sancti Arnulphi, fratres dilectissimi.
 
 
-[0249D] {#pl.4.0249d}
+[249D] {#pl.4.249d}
 Accepto commeatu. Id est indulgentia permanendi in hac vita, uti recte explicat Rigaltius in librum Tertulliani de Fuga in persecutione.
 Pax et acies. In libro de Zelo et livore p. 260: Habet et pax coronas suas. 396 Et in libro de Opere et eleemosynis, p. 246: In pace vincentibus coronam candidam pro operibus dabit, in persecutione purpuream pro passione geminabit. In libro de exhortatione martyrii ad Fortunatum p. 274: In persecutione militia, in pace conscientia coronabitur. Hieronymus in Epistola ad Furiam de Viduitate servanda et in Epistola ad Heliodorum de laude Vitae solitariae: Virginum lilia et martyrum rosas. Idem in vita Malchi monachi: Habet et servata pudicitia martyrium suum. Sanctus Ambrosius in Epistola ad Simplicianum: Sunt nobis quaedam et in pace praelia et in bello pax.
 Opto vos. Haec desunt in libro Carnotensi. This note appears at the foot of column 248, but its callout letter, (f), is not printed in the text. Ego jam immolor Bod. 3. Delibor Foss. Corb. Certaminis praemium Pem. Pretium Corb. Victoriae proximos Oxon. Tolerantes Pem. Utique Bod. 1. Finem dolorum Oxon. Laniena Oxon. Laniatio Pem. Laniandi mora Bod. Lanio gravior Ben. Quaestio Thu. Spiritale certamen, praelium Oxon. Spiritale praelium Christi. Vos. 2. Bod. 1, 3. Pem. Fidei ardentis armatos Pem. Pretiosa vis sanguinis Corb. Coronam Dei Bod. 3. Pem. Agone coelestis exhibitionis Voss. 2. Exhibitus est Bod. 1. Utero Thu. Foss. Bod. 1, 2. et Adv. Jud. Incorruptibilem Voss. 2. Bod. 1. Provocaverit Oxon. Dei Oxon.
 EPIST. IX.--Inscriptio istius epistolae, cujusmodi istic ponitur, descripta est ex codice nostro Fossatensi, ex vetere Victorino, ex Michaelino, et ex editione Spirensi, tum etiam ex vetere Veneta. Possimum illius summarium posuerunt Angli in margine.
 
 
-[0250C] {#pl.4.0250c}
+[250C] {#pl.4.250c.2}
 I.-- Patientiam tenui. Arcadius et Honorius Imperatores lib. XIV Cod. Theodos., de desertoribus: Ut in his patientiam tenemus.
 Aliqui de presbyteris. Angli putant hic agi de quinque presbyteris seditiosis; de quibus videndae notae nostrae ad Epistolam XXXVIII.
 
 
-[0250D] {#pl.4.0250d}
+[250D] {#pl.4.250d}
 Antecessoribus nostris. Infra, Epist LXX, ad episcopos Numidas: Sententiam nostram non novam promimus, sed jam pridem ab antecessoribus nostris statutam. Non agitur istic de episcopis Carthaginiensibus antecessoribus Cypriani, sed in universum de episcopis qui ecclesiam Africanam gubernaverunt ante Cyprianum, de septuaginta nimirum episcopis quos interfuisse concilio habito sub Agrippino docet sanctus Augustinus in libro de unico Baptismo contra Petilianum et lib. III de Baptismo contra Donatistas cap. 12.
 II.-- Prostrata salute. Ita omnia fere vetera exemplaria et editiones omnes ante Manutianam, in qua scriptum est contra fratrum nostrorum salutem. Sed hanc lectionem ego non reperi nisi in duobus antiquis. Reinhartus maluit veterem lectionem. Eam porro adjuvant haec verba in Epistola XI, p. 21, Persecutionis infestatione prostrati; et Epistola XXXVII, p. 50, Persecutionis tempestate prostrati. Optatus Milevitanus lib. I: Persecutio nonnullos funestam prostravit in mortem. Lambinus putat apud Ciceronem in Catilinaria secunda legi debere: Jacet ille nunc prostratusque est. Et mox ait: Plus enim est prostratum esse quam jacere. Quae sententia Lambini convenit cum his verbis Cypriani ex Epistola XL, p. 54: Nemo jacentes prosternat et deprimat.
 
 
-[0251C] {#pl.4.0251c}
+[251C] {#pl.4.251c}
 Sed reus est. Pro his in vetustiore libro Remigiano scriptum est, Neque hic neque in venturo, quod sumptum est ex capite XII Evangelii secundum Matthaeum. Hieronymus in Epistola ad Marcellam de blasphemia in Spiritum sanctum: Probet itaque Novatianus aliquem de his qui sacrificare compulsi sunt ante tribunal judicis respondisse omnia quae in Evangelio scripta sunt non a Filio Dei, sed a Beelzebud principe daemoniorum esse profecta, et tunc poterit approbare irremissibilem in Spiritum sanctum esse blasphemiam.
 
 
-[0251D] {#pl.4.0251d}
+[251D] {#pl.4.251d}
 Miseros. Codex Fuxensis, innocentes. Id quod dicturus sum non pertinet ad explicationem loci istius Cyprianici: dicam tamen propter hanc vocem, qua significantur etiam miseri apud Ammianum Marcellinum. Scribit ille in libro XXVIII, Valentinianum, hominem propalam ferocem, inter imperandi exordium duos homines minime malos, Dioclem videlicet ex Comite largitionum Illyrici, et Diodorum ex agente in rebus, jussisse occidi. Quorum memoriam, inquit Marcellinus, apud Mediolanum colentes nunc quoque Christiani, locum ubi sepulti sunt ad innocentes appellant. Et mox eos ut martyres ait cultos fuisse a christianis.
 Agentes poenitentiam. Multum variant in hoc loco vetera exemplaria. Ego amplexus sum lectionem quae mihi visa est melior. Illud interim admoneo, pro eo quod istic scriptum est, misericordi, veteres editiones ante Manutianam praeferre ad misericordiam. Quam lectionem reperi etiam in codice Fossatensi, in Compendiensi vetere, et in recentiore Remigiano. Vetus Victorinus habet utramque lectionem. Etenim cum in illo scriptum primo fuisset misericordi, additum est supra lineam vel ad misericordiam.
 
 
-[0252C] {#pl.4.0252c}
+[252C] {#pl.4.252c}
 397 Offertur nomen eorum. Hanc lectionem, quae est vulgata, habent quinque libri veteres. In duobus aliis legitur, offeruntur nomina eorum; in Fuxensi pro nomine eorum. Alii quatuor et editio Manutii, offertur nomine eorum. Insignis est locus Tertulliani in libro de Monogamia, ubi agens de muliere juncta viro, quem repudiare non potest, ait: Enimvero et pro anima ejus orat, et refrigerium interim adpostulat ei, et in prima resurrectione consortium, et offert annuis diebus dormitionis ejus. Vide scholia Jacobi Billii ad Orationem Gregorii Nazianzeni in laudem Caesarii fratris et dissertationem V Cyprianicam Henrici Dodwelli. Vide etiam tom. II Capitularium, pag. 1129. Contumeliam . . . possum Oxon. Hominum. Qui autem Bod. 2. Blasphemaverit Spiritum Oxon. Non habet Ar. Ebor. Lam. NC. 1. Possunt agere poenitentiam, Deoque Patri Ar. Lam. Ebor. Bod. 2. NC. 1.
 
 
-[0252D] {#pl.4.0252d}
+[252D] {#pl.4.252d}
 III.-- Memores loci. Ita codex Fuxensis et editio Manutiana. Superiores editiones et plures libri veteres in editione Anglicana laudati habent legis nostrae. Atque hanc lectionem magis probat Gronovius in capite 14 observationum suarum in Scriptoribus ecclesiasticis. et ait Cyprianum hic intelligere evangelicam legem, a qua arcessit disciplinam ecclesiasticam; et ut ostendat opinionem suam esse bonam, affert hunc locum ex Epistola sequenti, in qua sic legitur: Illi contra evangelicam legem, et mox alia quaedam loca similia ex quibusdam aliis Epistolis.
 Domini lege. In libro Beccensi scriptum est, Contempta dominicae legis observatione. Legem tenuerunt, rei autem qui praesunt Ar. Bod. 2. Lam. NC. 1. Exponunt de invidia Lam. Ebor. NC. 1. Memores legis nostrae Lam. Ebor. NC. 1. Bod. 2. Contemplantes contra legem Dei Oxon. Legem Domini Lips.
 
 
-[0253D] {#pl.4.0253d}
+[253D] {#pl.4.253d}
 IV.-- Admonitione. Id est suspensionis censura, ut interpretatur Baronius hunc Cypriani locum referens. Interim morari Foss. Vict. Mich. Perseveraverint vitare admonitionem Mss. R.
 EPIST. X.--Inscriptionem hujus epistolae talem posuimus qualem reperimus in plurimis antiquis exemplaribus et in vetustioribus editionibus.
 I.-- Fratres. Antea legebatur martyres, quod non solet Cyprianus. Ego emendavi ex veteri libro sancti Michaelis in periculo maris. Nam etiam in hac ipsa Epistola Cyprianus ad eos scribens ait, fortissimi et charissimi fratres.
 Ab episcopo et clero. Sic etiam in Epistola sequenti. Ergo non solus episcopus imponebat manum lapsis ad Ecclesiam redeuntibus. Vide Petavii animadversionem ad Epiphanium in haeresi LIX, quae est Novatianorum.
 
 
-[0254D] {#pl.4.0254d}
+[254D] {#pl.4.254d}
 Offerre pro illis. Ita veteres libri et veteres editiones. Quo etiam modo scriptum est in Epistola sequenti. Manutius posuit offerre lapsis pacem. Morellius, ea mutatione insuperhabita, retinuit veterem lectionem. Rigaltius sequi maluit editionem Manutii. Angli reposuerunt veterem. Reinhartus secutus est editiones Manutii et Rigaltii. Sic se habent hominum ingenia. Domino Oxon. Honestos milites Veron. Convenientes martyres Ver. Inveniri Corb. Impr.
 II.-- Properantes. Sic in Epistola sequenti: Properandum tamen non puto, nec incaute aliquid et festinanter agendum. Epist. XII, Temeraria festinatione deposita.
 Ante est. Ita veteres editiones ante Manutianam. Angli novam lectionem, quam non alibi reperi, invexerunt. Ediderunt enim, A Domino pacem mater, omissa voce Ante.
 
 
-[0255C] {#pl.4.0255c}
+[255C] {#pl.4.255c}
 Vestra desideria. Codex Fuxensis, vestram petitionem. Vivificari optet Corb. Servent, ad pacem . . . expectantes Ar. Lam. Ebor. Bod. 2. A Domino pacem Oxon. ex cod. Lam. Ebor. NC. 1. mss. R. Bod. 1. Foss. Corb. Ante Domini pacem Imp. Tractabitur Ver.
 
 
-[0255D] {#pl.4.0255d}
+[255D] {#pl.4.255d}
 III.-- Impudentia. Idem codex et Veronensis, ab impudentibus quibusdam. Sic etiam scriptum vidi in libro sancti Dionysii Remensis.
 Inviolata. Idem codex Fuxensis, immaculata. Consenserint Ar. Lam. Bod. 2. Sollicite petentium desideria. Ut aut gratificent Ar. Ebor Lam. NC. 1.
 IV.-- Communicet ille. Cujus nomen hic positum erat. Olim, ut patet ex libro diurno pontificum Romanorum, ex Hieronymo, Cassiodoro, et aliis locis, sic indicabant nomina eorum quae scribenda erant. Sequens aetas posuit litteram N, omissa veteri formula.
@@ -2061,35 +2060,35 @@ Incerta et caeca. Ea lectio certa est. Et tamen quinque libri veteres et vetusti
 Satisfactioni proximam conspicitis. Ita veteres libri et veteres editiones. Rigaltius scripsit, quorum poenitentiam scitis. Quod ego puto illum accepisse ex codice Veronensi, in quo, haud dubie per incogitantiam scriptoris, omissa erant haec duo vocabula, satisfactioni 398 proximam, quae omissa sunt etiam in Fuxensi. Ea vero defuisse in Veronensi annotatum est in margine exemplaris mei editionis Manutianae. Ut inde colligi possit Rigaltium, qui usus est exemplari ejusdem editionis in quo exstabant eaedem variae lectiones quae habentur in meo, illius exemplaris auctoritate delevisse has voces in sua editione. Angli reposuerunt. Accepit Lam. Ebor. NC. 1. Fidelissimi Ver.
 
 
-[0256D] {#pl.4.0256d}
+[256D] {#pl.4.256d}
 EPIST. XI.--Ex hac Epistola collegit Rigaltius non tantum clericos, sed etiam laicos, tum judicasse cum episcopo et clericis de rebus gravissimi momenti, nempe de poenitentia lapsorum, de recipiendis in Ecclesiam lapsis, de libellis quos ipsi impetraverant a martyribus, de pace lapsis a martyribus data. Concilium Carthaginense IV, can. 23: Ut episcopus nullius causam audiat absque praesentia clericorum plebiumque. Sic enim legitur in vetustissimo codice ms. ecclesiae Urgellensis. Vide Epist. XIII, XXVI, XXVIII et XXXI.
 I.-- Ruinas. Rigaltius et editio Anglicana habent ruinam. Sed huic lectioni repugnant omnia vetera exemplaria et omnes editiones. Sic etiam vulgo solet scribere Cyprianus.
 Qui et ipse . . . . . ingemisco. Haec desunt in sex antiquis codicibus et in editionibus quae antecesserunt Manutianam. Exstant tamen in multis libris veteribus. Properamus, dum tamen non putem Lam. Ebor. NC. 2. Ne si temere pax usurpetur Ar. Lam. Ebor. Bod. 2. N. C. 1. Tunc omisit Oxon. ex M. R. 2. Hoc majus in his Lam. Ebor NC. 1. Bod. 1, 2. Quod quidem nostros Ar. Lam Bod. NC. 1. Ebor. Timorem in satisfactione Ar. Lam. Bod. 1. 2. Ebor. N. C. 1.
 
 
-[0257D] {#pl.4.0257d}
+[257D] {#pl.4.257d}
 III.-- Properet. Ita Manutius et alii post eum. Superiores editiones habent potest.
 Et vestram quoque sententiam. Hoc segmentum, quod exstat in editionibus Manutii et Morellii, quod nos etiam reperimus in quatuor libris antiquis, retinere placuit. Pamelius expunxit, professus se ita facere quia nuspiam apud Cyprianum tantum auctoritatis plebi tributum reperiebat ut sententiam illi dicere permittat. In quo falsum esse Pamelium liquet ex his quae dicta sunt paulo ante et ex pluribus aliis locis sancti martyris. Miror autem Rigaltium omisisse hoc segmentum in sua editione. Miror etiam Anglos, qui illud invenerant in suis codicibus, illud nihilominus omisisse. Puto autem illos omisisse quia incommodabat censura quam ipsi protulerunt adversus observationem Rigaltii de suffragio plebis in judiciis ecclesiasticis. Omissum quoque est in editione Reinharti. Consilium meum Lam. Ebor. NC. 2. Sic Bod. 2.
 EPIST. XII.--In veteri codice ms. monasterii sancti Eligii Atrebatensis haec Epistola dicitur scripta ad clerum Capuae. Quae lectio fortassis daret ansam existimandi canonem 48, codicis canonum ecclesiae Africanae, in quo agitur de plenaria synodo Capuensi, non debere intelligi de concilio apud Capuam Campaniae habito in causa ecclesiae Antiochenae et Bonosi episcopi Macedonis negantis virginitatem matris Domini, sed de quadam plenaria synodo Africana habita apud Capuam. Hanc conjecturam juvare potest fragmentum veteris codicis ms. bibliothecae Bodleianae, in quo scriptum est sanctum Cyprianum per Epistolas hortatum esse Augustinum et Felicitatem, qui passi sunt apud civitatem Capuensem metropolim Campaniae. Quo loco illustrissimus episcopus Oxoniensis, qui fragmentum illud edidit cum operibus sancti Cypriani, suspicatur haec verba, metropolim Campaniae, esse additamentum librarii, cui notior erat Italia quam Africa. Existimabat igitur doctissimus episcopus fuisse in Africa civitatem Capuensem. Recte. Nam vix opinari licet synodum plenariam cujus meminit canon Africanus alibi habitam fuisse quam in Africa. Ubi autem sita fuerit haec Capua Africae, si tamen ulla fuit, difficile exploratu est. Capsa vero erat in provincia Byzacena. Vide Joannem Tristanum a sancto Amantio in tomo secundo commentarorium suorum pag. LX.
 
 
-[0259C] {#pl.4.0259c}
+[259C] {#pl.4.259c.2}
 I.-- Nihil mihi. Haec est lectio veterum librorum veterum editionum. Veronensis tamen et Fuxensis habent nunquam mihi rescripsisse. Hinc ergo profecta est lectio quam praeferunt editiones Rigaltii et Anglorum.
 Quoniam tamen. Vide Ferdinandum Mendozam ad canonem 32 Illiberitanum.
 
 
-[0259D] {#pl.4.0259d}
+[259D] {#pl.4.259d}
 399 Quod tempus infirmitatibus assiduis. Sic Ruricius, lib. II, Epist. 32, se excusans apud Caesarium Arelatensem quod Agathensi synodo non interfuisset, ait non potuisse se adesse propter aestus istius regionis, primae nimirum Narbonensis, in qua sita est Agatha: quia aestivis etiam in hospitio meo, inquit, et locis frigidis ipsam consuetudinariam infirmitatem sustentare non valeo.
 Et praerogativae . . . . . possunt. Ista, quae certe necessaria non sunt, desunt in sex libris antiquis. Esse tamen Cypriani putat Pamelius, uti ego non diffiteor quin possint esse Cypriani. Manutius addidit ex codice Veronensi, ut opinor. Exstant enim in Fuxensi, quem puto descriptum esse ex Veronensi aut ex alio quodam simili, et in Beccensi. Exstant etiam in editione Morellii.
 Apud diaconum. Vide Petavii diatribam de Poenitentia et reconciliatione veteris Ecclesiae moribus recepta, cap. 2 et 4.
 
 
-[0260C] {#pl.4.0260c}
+[260C] {#pl.4.260c}
 Exomologesin. Vide eamdem diatribam cap. 1 et 2, et animadversiones ejusdem Petavii ad Epiphanium p. 71, 233 et 230, editionis Parisiensis. Infestat Bod. 1, 2. Lam. Ebor. NC. Desideraverunt. Partem Rig. Operationibus perseveraverant Lam. Ebor. NC. 1. Opinionibus Neap. Meminit exorare Ar. Lam. Ebor. NC. 1. Bod. 2
 EPIST. XIII.--Inscriptionem hujus Epistolae talem posui; dualem reperi in omnibus antiquis exemplaribus, duobus exceptis, in quibus legitur eucharistiam pro pacem. Quo etiam modo legitur in vetere editione Veneta, in ea quam Remboltus emisit, et in editionibus Erasmi et Morellii. Sed Spirensis, Manutiana, caeterae, habent pacem. Angli aliter posuerunt pro captu ingenii sui.
 
 
-[0260D] {#pl.4.0260d}
+[260D] {#pl.4.260d}
 I.-- Divini praecepti memor. Locum hunc supplevimus ex fide vetusti codicis Regiani. Respicit autem Cyprianus ad illud Evangelii secundum Matthaeum: Discite a me quia mitis sum et humilis corde.
 Operibus. Ita codex sancti Dionysii Remensis et Gratianopolitanus, tum etiam vetus editio Veneta et Morelliana. Aliae veteres editiones et novem libri veteres habent opinionibus. Ego praefero operibus, voce sueta sancto Martyri. Divinis praeceptis mitis Oxon. Divini mitis Lam. Ebor. N. C. 1.
 II.-- Vobis a me. In libro Beccensi legitur, vobis a me dari litteras, sciatis plene scripsisse me.
@@ -2097,12 +2096,12 @@ Qui libellum. Vide animadversiones Petavii ad Epiphanium p. 233, 250, editionis 
 Acceperunt. Codex Gratianopolitanus habet: Acceperint et auxilio eorum adjuvari apud Dominum in delictis suis possunt, si premi infirmitate aliqua et periculo coeperint, exomologesi facta, et manu eis a vobis in poenitentiam posita, pace a martyribus promissa ad Dominum remittantur. Caeteri vero qui nullo libello, etc.
 
 
-[0261C] {#pl.4.0261c}
+[261C] {#pl.4.261c.2}
 Exomologesi. Id est satisfactione, si vera est interpretatio Dallaei. At Tertullianus in libro de monogamia Exomologesin ait esse petitionem veniae, quia qui petit veniam, delictum confitetur. Vide eumdem in libro de Poenitentia.
 Cum pace. Id est viatico. Vide Beveregium in canonem 13 Nicaenum.
 
 
-[0261D] {#pl.4.0261d}
+[261D] {#pl.4.261d}
 Ecclesiae ipsius. Vetus codex Remigianus, Ecclesiae prius publicam pacem. Supra, Epist. X: Ante est ut a Domino pacem mater prior sumat.
 Praepositi cum clero. Duo libri veteres praeferunt, Ut episcopi plures in unum convenientes. Recte. Quippe Cyprianus vulgo per praepositos intelligit episcopos.
 Stantium plebe. Hieronymus, in Epistola ad Salvinam de servanda viduitate: Ex quo intelligimus illum non stantibus coronam, sed jacentibus manum porrigere.
@@ -2110,46 +2109,46 @@ Qui si nimium properant. Hoc fragmentum refertur infra, in Epistola LII, ad Anto
 Largiente. Hanc vocem nuspiam reperi quam in libro Gratianopolitano. Sane largienter vel largiter scriptum est in aliis, et alterutrum horum vocabulorum sic illic constituit initium sequentis periodi: Largiter acies adhuc geritur. Et stantium plebe Oxon. Adstante plebe Benev. Et ante ad Ecclesiam Oxon. Calor permanet Ar. N. C. 1. Lam. Ebor. Bod. 2.
 
 
-[0262C] {#pl.4.0262c}
+[262C] {#pl.4.262c}
 400 EPIST. XIV.--Illustrissimus Cardinalis Baronius ait hanc Epistolam scriptam a Cypriano esse ad clerum Romanum, cui Cyprianus instituti sui, ut par erat, rationem reddit. Sed erravit vir doctissimus. Scripta est ad eos e clero Carthaginensi qui Romae tum erant, ut manifeste patet ex ultimis verbis Epistolae, in qua Cyprianus scribit se eos expectare ut cum eorum consilio disponere singula et reformare possit. Itaque hinc colligi non potest Cyprianum pro debito suo scripsisse ad clerum Romanum, quem constat, uti antea dixi, non habuisse curam universalis Ecclesiae sede vacante. Angli tamen crediderunt scriptam esse Epistolam ad clerum Romanum, itemque Reinhartus, qui novam inscriptionem posuit.
 
 
-[0262D] {#pl.4.0262d}
+[262D] {#pl.4.262d}
 I.-- Sicut Domini mandata. Duo libri veteres habent, Sicut Domini mandatis instruimur.
 Orto. Mirum est hanc vocem, absque qua constare potest sensus, sed quae tamen illum clariorem reddit, deesse in decem optimis exemplaribus antiquis et in antiquis editionibus. Primus Manutius illam addidit, Morellius rejecit. Exstat tamen in sex codicibus antiquis. Verecundam Lin. Nec scriptis Bod. 1. Posset mea mediocritas Lin.
 II.-- Extorribus. Id est iis qui sponte seu coacti profecti erant in exilium pro causa fidei. In quibusdam vetustis codicibus legitur extorrentibus. Vide Epist. XXXIX, et annales Cyprianicos ad annum 250. Vide etiam Carolum Guyetum lib. II, pag. 173, Heortologiae.
 Timorem Dei. Codex Fuxensis, et timorem Domini suggerere nostra mediocritas potuit. Postea vero quam, etc.
 
 
-[0263C] {#pl.4.0263c}
+[263C] {#pl.4.263c}
 Confortandos. Rigaltius posuit confirmandos, contra omnium veterum codicum et editionum fidem. Miror autem Anglos, qui lectionem quam nos revocamus inveniebant etiam in vetustis exemplaribus suis, retinuisse quod erat scriptum in editione Rigaltii. Reinhartus reposuit confortandos.
 
 
-[0263D] {#pl.4.0263d}
+[263D] {#pl.4.263d}
 Diaconis non defuit. Erant illi in tertio sacerdotio constituti, ut in libro primo ait Optatus, et multa facere poterant in absentia episcoporum et presbyterorum. Itaque recte ait Cyprianus non defuisse illis sacerdotii vigorem. Vide epistolam Augustini presbyteri ad Valerium.
 Animum. Hanc vocem, quae deerat in aliis editionibus, et deest in multis codicibus antiquis, Manutiana editio addidit. Inveni autem illam in octo codicibus manuscriptis. Rigaltius posuit animos. Sic Lam. Lin. Bod. 1, 2. NC. 1. Ebor. Ecclesiasticam disciplinam servarent Bod. 1, 2.
 III.-- Sive aliquo incitatore. In libro Fuxensi legitur, sine aliquo disputatore. In Divionensi et in uno Remigiano, nescio quo disputatore incitante.
 Proruerent. Ita omnes veteres libri et editiones, etiam ea quae est Reinharti. Codex Veronensis habet prorumperent. Hinc ergo orta est mutatio quam Rigaltius invexit in hunc locum. Proruperint Lam. Ebor. NC. 1. Bod. 1, 2. Clementium Oxon.
 
 
-[0264C] {#pl.4.0264c}
+[264C] {#pl.4.264c}
 EPIST. XV.--I. Celerinus. Cujus egregias laudes commemorat sanctus Cyprianus Epist. 34, ad clerum et plebem (pag. 47), et cujus perhonorifica mentio habetur in epistola Cornelii Papae ad Fabium episcopum Antiochenum apud Eusebium, lib. VI, cap. 43, Historiae ecclesiasticae, scripta, ut opinor, eo tempore quo Celerinus erat apud Cornelium. Omnino enim sentio cum illustrissimo Cardinale Baronio Celerinum in hac Cornelii epistola laudatum, eum esse qui fuit lector ecclesiae Carthaginensis. Illud autem obiter admonebo, Marianum Victorium in annotationibus suis ad opera sancti Hieronymi confudisse hunc Fabium episcopum Antiochenum cum Flaviano episcopo Constantinopolitano, cujus multa mentio in concilio Ephesino et in Chalcedonensi. In hunc errorem inductus401 est vir doctissimus ex falsa lectione quae antiquitus irrepsit in librum sancti Hieronymi de Viris illustribus, ubi scriptum est Cornelium Papam scripsisse quatuor epistolas ad Flavianum episcopum Antiochenum; pro quo vetera illius libri exemplaria et postrema Hieronymianorum operum editio recte habent scriptum nomen Fabii. Hujus porro Celerini epistola ad Lucianum extat infra inter epistolas sancti Cypriani. Vide notas ad Epistolam XXXIV.
 
 
-[0265C] {#pl.4.0265c}
+[265C] {#pl.4.265c}
 Alterius Celerini, qui pater erat Ageruchiae, meminit sanctus Hieronymus in epistola ad Ageruchiam; alterius inscriptio vetus, edita a Reinesio, pag. 161. Celerini praetoris nomen extat in historia passionis sanctorum Chrysanthi et Dariae apud Surium, tom. V.
 Vos in illo. Ruricius, lib. II, epist. 32: Frater et compresbyter noster Capillutus dupliciter hac vice nobis gratus apparuit, dum et ipse nobis jamdiu desideratus occurrit, et quamdam vestri praesentiam per vestras litteras repraesentat.
 Ornamenta. Ita Rigaltius, propterea reprehensus in editione Anglicana. Et tamen auctorem hujus lectionis habuit editionem Manutianam, in qua ita scriptum est, eique scripturae consentiunt novem vetera exemplaria. Sane vox hortamento, quam praeferunt veteres editiones et decem item vetera exemplaria, bona esse potest. Illam ergo praetulit Reinhartus. Adjuvari autem potest ex hoc loco libri de Lapsis (pag. 183): Episcopi plurimi, quos et hortamento esse oportet caeteris et exemplo.
 
 
-[0265D] {#pl.4.0265d}
+[265D] {#pl.4.265d}
 In secessu. Duo libri veteres habent in secreto, quod videtur melius. Et tamen mutare noluimus, quia omnes fere libri veteres et omnes editiones habent in secessu.
 A Domino faventiam. Codices Carnotensis et Beccensis habent Domini faventiam. Festus: Faventia bonam orationem significat. Accius Oenom., apud Nonium Marcellum: Omnibus faustis acceptam habeant faventiam. Sic enim recte hunc locum emendavit Hadrianus Junius.
 Spirantes. Codex Carnotensis, sperantes: Metensis sancti Arnulphi, spirantes vel sperantes.
 Mora ipsa passionis. Codices Fuxensis et Eligianus, hora ipsa. Corbeiensis, ad horam ipsam.
 
 
-[0266C] {#pl.4.0266c}
+[266C] {#pl.4.266c}
 Non trahitis. Codex Carnotensis, subtrahitis. Congressibus Oxon. De charitate Corb. Inhaeremus Oxon. Nostra Ebor. Separari enim Lam. Me hic N. Fab. Domini faventiam Lam. Bod. 3. NC. 1. 2. Lin. Sperantes Bod. 1. Vat. Thu. Corb. Subtrahitis Bod. 1. Thu. Foss. Corb. Manens in praeliis Lam.
 II.-- Honoris annui. Vetus Remigianus, annuo claritatis honore.
 Signata est. Codex sancti Arnulphi, signatur.
@@ -2158,87 +2157,87 @@ Mensium. Veteres libri habent mensuum. Quo etiam modo saepe scriptum vidi in vet
 Hibernum. Antea editum erat tempus hibernum. Ego sustuli vocem tempus, quia plerique codices illam non habent, ideoque videtur esse ex glossemate et quia antiqui dicebant hibernum tantum. Seneca Epist. XV: Una Hannibalem hiberna solverunt. Tertullianus, lib. I adversus Marcionem: Totus annus hibernum est. Sunt etiam alia exempla. Sed ista sufficiunt. Vide notas ad Capitularia, pag. 1185.
 
 
-[0266D] {#pl.4.0266d}
+[266D] {#pl.4.266d}
 Pensabitis. Codex sancti Arnulphi, pensatis. Quod videtur melius.
 Aderant. Ita plerique libri veteres. In quinque tamen et in antiquis editionibus scriptum est adhaerebant. Morellius eddidit adhaerent.
 Metistis. Codices Carnotensis et sancti Arnulphi, metitis.
 Purgati. Veteres editiones, etiam Erasmica et Manutiana, praeferunt probati. Ita etiam multi veteres libri. Pamelius maluit purgati, nullum tamen veterem librum laudans. Nos secuti sumus illius emendationem, quia credidimus illam esse bonam, eamque confirmatam vidimus auctoritate aliquorum veterum librorum.
 
 
-[0267C] {#pl.4.0267c}
+[267C] {#pl.4.267c}
 Torcular vestrum. Ita legi in octo codicibus antiquis. At veteres editiones ante Pamelianam et novem vetera exemplaria habent nostrum. Nostra editio est melior.
 Torquente sentitis. Hanc lectionem reperi in omnibus libris antiquis et in omnibus editionibus, nisi quod codex Turonensis habet fudistis pro sentitis. Nescio porro unde Rigaltius sumpsit id quod est in ejus editione, ubi legitur torquentes tantum. 402 Puto tamen eum in hunc errorem inductum fuisse ex codice Corbeiensi, in quo omissa est per incuriam librarii vox sentitis. Nam caetera sunt paria. Miror autem Anglos praetulisse editionem Rigaltii, quae obscuritatem inducit in hoc loco. Vetus, quae nostra est, plana est et minime difficilis intellectu. Pensatis Bod. 1. Thu. Perspicitis Bod. 1. Corb. Fugendi temporis Lam.
 
 
-[0267D] {#pl.4.0267d}
+[267D] {#pl.4.267d}
 III.-- Comitum. In quibusdam vetustis codicibus scriptum est militum, quam lectionem non probo. Illam affero tantum ut interdum proferam aliqua exempla licentiae veterum librariorum.
 Vestra pugna. Haec est, ut opinor, vera lectio hujus loci, quam et veteres editiones et plures optimi libri confirmant. Alia, quae sequitur, videtur esse ex glossemate. In quibusdam itaque codicibus legitur, vestra confessio vel pugna. Morellii editio habet vestra confessio tantum. Eam lectionem adjuvant ea quae dicuntur paulo ante: Beatum facit prima et una confessio.
 Subigitur. Codices Carnotensis et sancti Arnulphi subjicitur.
 Nec mors metuitur. Tertullianus in libro de Spectaculis ait Christianos esse expeditum morti genus. Antoninus Pius in rescripto ad Asianos, apud Rufinum, lib. IV, cap. 13, ait Christianos animam ponere pro Deo suo et mortem libenter amplecti. Vide Luciferum Calaritanum in libro ad Constantium de moriendo pro Dei Filio. Comitum gloriam Pem. Lin. Ebor. NC. 1, 2. Confessio Thu. Bod. 1. Honoretur Man. Voss. 1. 3. M. R. Thu. Foss. Corb. Vicerint honorentur Bod. 1. 3.
 
 
-[0268C] {#pl.4.0268c}
+[268C] {#pl.4.268c}
 IV.-- De Domini bonitate. Haec est lectio omnium editionum quae prodierunt ante eam quae est Rigaltii, qui istic posuit voluntate. Accepit autem hanc lectionem ex antiquo codice monasterii sancti Remigii Remensis, ex Corbeiensi et ex Fuxensi: usus est enim his tribus exemplaribus. Eadem exstat in Turonensi. Bonam, quae nostra est, exhibent omnes fere reliqui veteres libri, etiam ii quos editio Anglicana commemorat. Et tamen Angli retinuerunt in contextu lectionem quam non esse bonam ostendunt etiam sequentia. Duo libri veteres praeferunt pietate.
 
 
-[0268D] {#pl.4.0268d}
+[268D] {#pl.4.268d}
 De indulgentia Domini. In codice Turonensi et in Corbeiensi legitur, de indulgentia et Domini voluntate quod non impetrare. Vide notas nostras ad caput 36 Lactantii de Mortibus Persecutorum.
 Evangelicam disciplinam. Ante editionem Manutianam legebatur evangelicam viam. Sed hanc lectionem in nullo eorum veterum codicum reperi quibus usus sum. Et tamen ea placuit Morellio. Super petrae robustam molem Bod. 3.
 EPIST. XVI.--Istius epistolae, quae primum prodiit in editione Manutiana, habuti duo vetera exemplaria, unum e bibliotheca mea, aliud ex urbe Gratianopolitana. Angli nullum laudant praeter Veronense, id est, ut puto, editionem Manutianam, uti Rigaltius quandoque laudat codicem Veronensem pro editione Manutiana. Recte, ut opinor; nam mihi constat eos qui editionem illam adornarunt usos fuisse codice Veronensi.
 Cypriano papae. Codex meus et editio Manuliana, Papati. Sic etiam legebat Latinus Latinius in libris suis veteribus. Vide tom. IV Analectorum Mabillonii, pag. 104. Sic Thomati pro Thomae in collatione cum Severianis, et Menati pro Menae in vetustis codicibus mss. Liberati. Papae nomen olim commune erat omnibus episcopis. Postea istud displicuit Romanis. Qua de re vide quae dicta olim a nobis sunt ad Epistolam 81 Lupi Ferrariensis, et Ludovicum Caelium Rhodiginum, lib. VI, cap. 43.
 
 
-[0269C] {#pl.4.0269c}
+[269C] {#pl.4.269c}
 Dedisse pacem. Vel hic locus ostendit errorem Goulartii scribentis nuspiam neque apud Tertullianum neque apud Cyprianum inveniri martyres pacem dedisse lapsis. Praeterea ex epistola Luciani ad Celerinum et ex epistola istius ad Lucianum liquet Paulum et caeteros in carcere constitutos dedisse pacem lapsis. Et nota est tempestas quae orta est in ecclesia Africana quia Cyprianus recusabat eis dare pacem quibus concessa erat a martyribus. Tertullianus in libro de Pudicitia: Pacem quidam in Ecclesia non habentes a martyribus in carcere exorare consueverunt. Vide Henrici Valesii notas ad librum VI Historiae ecclesiasticae Eusebii, cap. 42.
 Optamus te. Angli putarunt verba haec interminationem continere, ita nimirum ut, si haec minus praestaret Cyprianus, martyres cum ipso non communicarent.403 Quam observationem ut certam et minime ambiguam repetunt in observationibus ad Epistolam XXII, quae data est ad presbyteros et diaconos Romae consistentes. At ego non video quonam modo excommunicatio possit his verbis intelligi. Videbant Lucianus et caeteri qui cum eo erant confessores Cyprianum se praebere admodum difficilem in recipiendis lapsis quibus martyres et confessores, quorum illi magnam in hoc credebant esse auctoritatem, pacem dederant, quibus Lucianus et caeteri dederant pacem in nomine martyrum et confessorum, et aegre ferebant duram illam antistitis sui disciplinam, quam praeter aequum et bonum esse putabant. Hanc ob causam, quia seditio propterea commota erat in quibusdam oppidis provinciae, optant ei scribentes ut pacem habeat cum martyribus, ut severitatem misericordia mitiget, sic concordiam et pacem redintegrari posse inter eum et martyres ac plebem commotam. An ideo minantur excommunicationem, si eorum desideriis non adquiescat? Non ita sane. Preces sunt, non mandata, nec minae. Aliud est optare, aliud jubere, aliud poenam intentare. Nemo sic petit ut minetur, inquit Hieronymus in vita Pauli primi eremitae. Item Petrus Venerabilis, abbas Cluniacensis, lib. I, epist. 8: Precibus non minis, obsequiis non contumeliis, solet quod petitur impetrari. Sane Cyprianus vehementer admodum conqueritur de audacia Luciani, non tamen propter minas excommunicationis, quarum ne verbo quidem meminit, sed quia, quod ei minime conveniebat neque licebat, pacem dederat lapsis in nomine martyrum et confessorum absque ulla interventione auctoritatis episcopi, et quia se vulgi imperiti auctorem constituerat, quod eo suasore seditiones multas esse factas et conflatas constabat. Haec est Cypriani conquestio de Luciano. Quae quamvis magna et justa foret, ei tamen Cyprianus non minatur excommunicationem. Vide quae adnotamus ad Epistolam XXX.
 
 
-[0270C] {#pl.4.0270c}
+[270C] {#pl.4.270c}
 Praesente. Haec vox deest in libro meo vetere, ubi locus vacuus relictus est. In Gratianopolitano scriptum est Praeterea. Editio Manutii habet presbyter. Ego puto ponendum esse praesente de clero et exorcista et lectore, ut significare voluerint confessores epistolam scriptam esse praesentibus exorcista et lectore, praesente pro praesentibus, ut apud Plautum legisse me memini praesente nobis. Dicebant autem, ut docet Nonius Marcellus, absente nobis et praesente nobis pro praesentibus et absentibus nobis. Et mox affert locum Plauti ex Amphitryone. Vide etiam in verbo Praesente et Salmasium ad scriptores Historiae Augustae, pag. 91.
 
 
-[0270D] {#pl.4.0270d}
+[270D] {#pl.4.270d}
 Lucianus. A quo scriptam esse hanc epistolam docet Cyprianus Epist. XXII. Ad te Ver.
 EPIST. XVII.--Pamelius, in annotationibus ad epistolam XXI, notat istam esse fictitiam. Non possum autem divinare quibus rationibus permotus ita senserit.
 Sententiam exspectet. Melius in codice Carnotensi spectet. Atque ita posuissem si codicem illum, qui sero venit in manus meas, habuissem eo tempore quo epistola ista excudebatur.
 
 
-[0271B] {#pl.4.0271b}
+[271B] {#pl.4.271b}
 Patientiam. Hanc lectionem non inveni nisi in duobus libris veteribus. Alii et veteres editiones praeferunt poenitentiam. Utraque lectio potest esse bona. Itaque nihil mutare volui. Nam persaepe in antiquis codicibus manuscriptis vidi patientiam positam pro poenitentia et e converso. Pamelius praetulit ultimam lectionem. Ea placuit etiam Reinharto.
 Delicto proprio. Codex Carnotensis habet priori. Recte. Et ita reponendum est.
 Dum nec nobis. Hanc lectionem improbat Gronovius, cap. 14 observationum suarum in Scriptoribus ecclesiasticis, aiens hunc fastum numquam fuisse beatissimi Cypriani, ut nolle sibi quemquam, non solum illos, servire quereretur. Ego puto hanc observationem falsam esse et Pamelium frustra vapulare a Gronovio in editione hujus loci. Pamelius enim non fuit primus qui ita scripserit, cum profiteatur se expressisse editiones Manutii et Morellii. Ipse Cyprianus ait in Epistola XXXVIII, nec loci mei honore motus. Sunt etiam alia loca in quibus commemorat suam dignitatem et auctoritatem ut episcopus. Esse hujusmodi Lam. Ebor. NC. 2. Tum magis Bod. 1. Manut. tunc maxime Neap. Spectet M. R. Manut. Expectet Oxon. Baluz. Lips. Perscripserunt Manut.
 
 
-[0271C] {#pl.4.0271c}
+[271C] {#pl.4.271c}
 404 EPIST. XVIII.--Prima editio istius epistolae prodiit ex typographia Manutii. In nullo autem eorum veterum exemplarium quibus utor illam reperi nisi in uno meo, in Gratianopolitano et in eo quod habui ex monasterio Remensi sancti Dionysii. Angli unum habuerunt ex bibliotheca Bodleiana. Pamelius nullum habuisse videtur, neque Rigaltius.
 Caldonii ad Cyprianum. Hanc inscriptionem, quae certa est, addidi ex libro meo.
 
 
-[0271D] {#pl.4.0271d}
+[271D] {#pl.4.271d}
 Temporum. Ita codices Remensis et Bodleianus, quibus consentiunt editiones Manutii et Rigaltii. At Morelliana et Anglicana praeferunt temporis. Quae lectio reperitur etiam in libro meo et in Gratianopolitano.
 Iterato tenti. Sic emendavimus, repugnantibus licet antiquis codicibus et editionibus. Emendatio certa est. Nam et Celerinus, pag. 28, dicet: te pro nomine Domini nostri tentum, et Lucianus, pag. 30: iterato reclusi sumus. Sunt etiam alia loca his similia in lucubrationibus Cypriani. Sulpitius Severus, Dial. I, cap. 14: tentus in vinculis. Rufinus, lib. V Hist. eccl., cap. 16: Quis eorum pro nomine Domini tentus non est? Gesta pontificalia edita ab Emmanuele Schelstrato, pag. 431, tentus a Maximiano. Hieronymus in epistola ad Lucianum Boeticum: Adolescens ille qui opertus syndone sequebatur Jesum, quia tentus fuerat a ministris, terrenum abjiciens operimentum nudus evasit. Rhabanus in libro de Computo, cap. 64: Dominum eadem vespera tentum a Judaeis. Recte. Nam in Evangelio Matthaei scriptum est Judaeos manus injecisse in Jesum et tenuisse eum. Hinc in actis sancti Savini episcopi et martyris, in libro II miscellaneorum notrorum, pag. 47, Maximianus Aug. ait: Tamen, patres conscripti, concedam facultatem ut ubicumque inventi fuerint Christiani, teneantur a praefecto. Apud Ammianum Marcellinum, lib. XVI, sed fastus barbaricus ridens, tentis legatis adusque perfectum opus castrorum. Antoninus Constantiniensis in epistola consolatoria ad Arcadium: Ecce pro homine tentus es. Vide acta passionis sancti Stephani papae et martyris.
 
 
-[0272B] {#pl.4.0272b}
+[272B] {#pl.4.272b}
 Presbyterium subministrabat. Quamvis alii aliter sentiant, ego puto meliorem esse opinionem Pamelii censentis illic intelligi hunc Felicem vices exercuisse Decimi in ecclesia cujus cura commissa erat Decimo, qui, aut extorris aut tentus in carcere, non poterat exequi ministerium suum.
 
 
-[0272C] {#pl.4.0272c}
+[272C] {#pl.4.272c}
 Proximus mihi vinculis. Hanc lectionem, quam praefert editio Morellii, quam praeferunt etiam antiqui codices, revocari debere visum est. Est enim optima. Alia, quae habet vicinus pro vinculis, non potest esse bona.
 Felix et Victoria. Vetus Kalendarium ecclesiae Carthaginensis editum a Mabillonio: V idus feb. sanctorum Felicis, Victoris et Januarii.
 Extorres. Codex Dionysianus et meus habent extorrentes. In eodem codice meo scriptum est extorrentes in epistola 20, pag. 29, et de extorrentibus in epistola 39, pag. 52. Quo etiam modo positum est in editione Manutiana. Ita etiam habuisse codicem Veronensem hinc colligo quod in variis lectionibus ex codice illo descriptis, in margine exemplaris mei editionis Manutianae nulla varia lectio apposita est ad hanc epistolam. Extorris porro est qui extra patrium solum et terram patriam ejectus est. Cyprianus in libro de Lapsis, pag. 184: Relinquenda erat patria et patrimonii facienda jactura. Vide Baronium ad annum 25, et in annotationibus ad martyrologium Romanum die secunda januarii. Vide etiam Glossarium latinum Cangii.
 
 
-[0272D] {#pl.4.0272d}
+[272D] {#pl.4.272d}
 Sed et mulier. Editio Morelliana, sed et seu per se aut per eosdem mulier nomine Bona. Codex Remensis, sed et super se opera eadem mulier nomine Ibono. Bodleianus, sed et super se et pro eodem. Gratianopolitanus, sed et superest aut eodem. Meus, sed et super se opere eadem mulier nomine Bono. Alterius Bonae mentio est in martyrologio Romano die 24 aprilis. Sed illa erat Remensis. Altera vero Bona, cujus mentionem facit Petrus de Natalibus, lib. VIII, cap. 71, erat Aegyptiaca, quae alio nomine apud suos Aegyptios Cordimunda vocabatur.
 
 
-[0273C] {#pl.4.0273c}
+[273C] {#pl.4.273c}
 Quae conscientia. Editio Manutii et codex Remensis, quae conscientiam non 405 commisit. Morellius, quae etiam conscientia non commissi. Sic etiam in meo vetere. Rigaltius, quae conscientia non commissi. Codex Gratianopolitanus, quae conscientia non commisit.
 Sacrificaverunt. Ita editio Morellii et codex Remensis. Sic etiam legitur in meo et in Gratianopolitano. Aliae editiones habent sacrificabant. Et postea additur in iisdem codicibus et in editione Morelliana, sic ipse coepit dicere.
 
 
-[0273D] {#pl.4.0273d}
+[273D] {#pl.4.273d}
 Consilium. Antea scriptum erat consultum. Sed hujus vocis alia est significatio, videlicet de re deliberata. Emendatum est ex manuscriptis.
 Videantur debere. In codice Remensi, in Gratianopolitano et in meo legitur videantur ac debeant accipere. Sic etiam editio Morelliana.
 Salutate nostros. Angli monent legendum esse vestros. Quae conjectura videtur esse bona. Verum editiones et scripti libri repugnant.
@@ -2246,126 +2245,126 @@ Opto vos. Sic reposuimus ex eodem codice Remensi, cum antea legeretur: Opto vos 
 EPIST. XIX.-- Impertiendam. Hanc lectionem reperi in quatuordecim exemplaribus antiquis. Editio Spirensis et vetus Veneta, quamvis sint in hoc loco mendosae, monstrant tamen hanc lectionem esse bonam. Habent enim impertinentiam. Remboltus, impertitam.
 
 
-[0274C] {#pl.4.0274c}
+[274C] {#pl.4.274c}
 Maculam pristinam. Plerique libri veteres et editiones habent primam.
 Potiore virtute. Nonnulli codices antiqui praeferunt posteriore.
 Librum. De Lapsis, ut interpretatur Rigaltius. Angli contra, rejecta Rigaltii sententia, interpretantur de fasciculo epistolarum. Sed profecto erraverunt. Quippe Cyprianus apertissime distinguit librum ab epistolis, librum cum epistolis numero quinque misi. Transmittere Ar. Lam. Ebor. Bod. 1, 2. NC. 1.
 
 
-[0274D] {#pl.4.0274d}
+[274D] {#pl.4.274d}
 EPIST. XX.--Hanc epistolam primus omnium edidit Morellius. Postea Pamelius, qui fatetur se nullum vetus illius exemplar habuisse, illam recudit, eamque ex ingenio interdum emendavit. Latinius habuit duo vetera illius exemplaria, et in ejus adnotationibus ad Cyprianum, pag 195, adnotatum est illum feliciter emendasse hanc epistolam. Quod verum non est, cum difficile admodum sit eam bene emendare ob errores qui in eam irrepserunt in antiquis exemplaribus. Ego duo habui, unum ex urbe Gratianopolitana, aliud ex bibliotheca mea. Angli laudant unum Vaticanum et unum Bodleianum. Certe extat hodieque in Vaticano (199) , uno eorum, ut opinor, quae Latinius viderat.
 I.-- Hujus mundi. Antea legebatur hujusmodi, nullo sensu. Angli protulerunt veram lectionem. Monet autem Latinius illam extare in suis exemplaribus. Ita etiam legitur in meo et in Gratianopolitano.
 
 
-[0275B] {#pl.4.0275b}
+[275B] {#pl.4.275b.2}
 Sciebas. Cum haec lectio habeatur in editionibus Morellii, Pamelii et Rigaltii, tum etiam in codice Vaticano, confirment autem illam duo vetera exemplaria quibus utor, tamenetsi in meo scriptum sit per errorem sciebam, Angli tamen maluerunt scribas. At si attendissent Celerinum de Luciano conqueri quod ad se non scripserit per Montanum, quem sciebat ad se esse venturum, aliter sensissent. Itaque certum est eam lectionem quam nos retinuimus esse bonam.
 
 
-[0275C] {#pl.4.0275c}
+[275C] {#pl.4.275c}
 Nam ut tibi. Repraesentavimus istic lectionem veterum librorum et editionum. Angli ex ingenio, nullum enim vetus exemplar citant, scripserunt: Nam ut tum quoque de infimo tuo vel fratre dicam, si fuero dignus; Celerinus audiretur. Sane Latinius, cum in codice Vaticano scriptum videret ut est in meo et in vulgatis editionibus, legendum censuerat ferme uti ab Anglis excusum est. In Gratianopolitano scriptum est oblitum esse te mihi scribere, ut tu quoque de infimo vel fratre dicam, etc.
 406 Cum essem . . . in tam. Id est, cum essem in carcere constitutus propter nomen Domini.
 
 
-[0275D] {#pl.4.0275d}
+[275D] {#pl.4.275d}
 Ut si ante. Haec est lectio editionis Morellianae. Sic etiam in veteri libro meo et in Bodleiano. Male in Gratianopolitano, ut a me cruore illo. Pamelius existimans non licuisse Luciano rescribere post cruoris pro Christo effusionem, credidit deesse in hoc loco negationem, ideoque illam interserere non est veritus. Non placuit ea audacia Latinio, qui censuit hanc orationem nulla indigere negatione. Angli in eadem sententia fuere quoad negationem, sed alio transtulerunt argumentum. Ita quippe interpretantur hunc locum, alioqui satis obscurum et implicitum, tamquam si Celerinus, timens ne Lucianus excederet ante datam pacem et indulgentiam sororibus suis, quae lapsae erant, petiisset a Domino ut earum misereretur, eisque post excessum Luciani daret indulgentiam quam Lucianus morte praeventus non dedisset. Verum ea interpretatio ferri non potest, cum nulla sororum Celerini mentio facta fuerit antea. Vera itaque, ut ego quidem arbitror, ac genuina hujus loci sententia haec est. Conquestus erat Celerinus de negligentia Luciani in scribendo, qui tamenetsi sciret Montanum venturum ad se esse, nihil per eum scripserat de salute sua vel quid apud eum ageretur. Nunc vero petit ut, si ante Lucianus spiritum effuderit quam hae litterae perveniant ad ea loca in quibus habitabat, nihil rescribat, rescribat tamen si adhuc superstes fuerit cum illae huc pervenerint. Et hoc solet Oxon. Dicat si fuero Impr. Audires P. Salv. Si coronet te. Vat. Nos coram vel cum Christo Bod. Vat. Per te sim Impr.
 
 
-[0276C] {#pl.4.0276c}
+[276C] {#pl.4.276c}
 II.-- In laetitia Paschae. Codex Gratianopolitanus, in hac die laetitiae. Cassiodorus, lib. IV, Epist. 42: Marciani atque Maximi nos querela pulsavit cum paschalibus diebus paterni luctus essent vulnere sauciati et in ipso laetitiae tempore, etc.
 Paschae. Ita scribebant antiqui. Tertullianus in libro de Corona: Eadem immunitate a die Paschae in Pentecosten usque gaudemus. Idem, lib. II ad uxorem: Quis denique solemnibus Paschae abnoctantem securus sustinebit? Item, lib. IV adversus Marcionem: Nam e tot festis Judaeorum Paschae diem elegit. Concilium Cabarsussitanum, intra diem Paschae futurae. Appendix commonitorii Honorii Aug. in causa Eulalii et Bonifacii contendentium de episcopatu Romano apud Baronium, dies qui imminebant sanctae Paschae. Arator, lib. II Actuum apostolicorum: Gaudia Paschae electo latrone colis. Sic etiam Rufinus in libris Historiae ecclesiasticae et in libris Recognitionum D. Clementis. Vide notas Sirmondi ad Concilium primum Arelatense.
 
 
-[0276D] {#pl.4.0276d}
+[276D] {#pl.4.276d}
 Subveniat. Ego addidi hanc vocem ex conjectura, tantum ut sensum eo modo constituerem. Si quis maluerit substituere aliud vocabulum, non repugno.
 Postulaturus. Codex Gratianopolitanus, postulandum est subveniat tam nefando naufragio.
 Pro sororibus nostris. Ita editio Anglicana, quam confirmat codex Gratianopolitanus. Ita quoque se scriptum vidisse in duobus antiquis codicibus testatur Latinius. In meo legitur per sorores nostras. Magna constitutum scias Impr. Lacrymabundos dies Vat. A quibus postulandum est ut subvenerit tam nefando naufragio Vat. Subveniat tam nefando Lips. Memor sum enim Vatic.
 
 
-[0277B] {#pl.4.0277b}
+[277B] {#pl.4.277b}
 III.-- Et nunc super ipsos. Codex meus, et nunc super ipsos factus antistites Dei recognovit id est minister. Sic etiam in Gratianopolitano, nisi quod illic scriptum est antistes. Sidonius lib. VII, Epist. 17: Quaeso ut abbas sit frater Auxanius, tu vero et supra abbatem.
 Fratribus tuis. Ita veteres libri et editiones. Male in editione Anglicana, fratribus tuis et meis, meis dominis.
 
 
-[0277C] {#pl.4.0277c}
+[277C] {#pl.4.277c}
 Etecusam. Gisbertus Cuperus, in epistola ad Paulum Voetium, monet episcopum Cestriensem rescripsisse Aecusam. Aecusam dixit Julius Firmicus in quibusdam editionibus, in aliis Aethusam. Verum Aecusa illa multum differt ab Etecusa. (Haud contemnenda profecto esset conjectura Dodwelli Diss. Cypr. ad ep. 22 (?), legendum esse aecusam; ἀεκοῦσαι enim dicebantur, quae contra voluntatem vi contumeliisque superatae cesserant. Modo mss. faverent.[GOLDAST.] )
 Tria Fata. Ita codex Vaticanus in editione Anglicana laudatus, duo vetera exemplaria Latinii, unum ex mea bibliotheca. Neque dubium est quin haec sit vera lectio. Hic autem locus, qui nullam, ut ego quidem arbitror, habet difficultatem, valde vexatus est ab interpretibus, existimantibus eam lectionem non esse bonam. Et tamen mihi constat nullam aliam posse esse bonam praeter istam. Confirmant porro eam loca ad explicationem hujus loci ex gestis pontificalibus allata a viris doctissimis. Negari quippe non potest quin Romae, unde haec epistola scripta est, fuerit locus appellatus Tria Fata. Hujus rei locuples nobis testis est Procopius, lib. I, cap. 25, de bello Gothico; ubi scribit Janum aedem habuisse in foro ex adverso curiae super Tria Fata. Constat autem mulierem de qua agitur in hac epistola Celerini ascendisse, in capitolium videlicet, ut sacrificaret, 407 sed substitisse ad Tria Fata, et inde descendisse, poenitudine videlicet ductam. Cum vero Procopius scribat Tria Fata fuisse prope aedem Jani ex adverso curiae, cum P. Victor templum Jani ponat prope forum, cum Dionysius Halicarnasseus, lib. II, doceat forum positum fuisse medio inter Capitolium et palatium spatio, in planitie capitolio subjecta, Onuphrius autem Panvinius in descriptione urbis Romae annotaverit montem palatinum habere ad occasum forum Romanum et Capitolium et ad septentrionem viam sacram, et auctor Gestorum pontificalium tradat basilicam sanctorum Cosmae et Damiani, quae erat sita in Tribus Fatis, fuisse sitam in via Sacra, quam Ovidius, in libro III Tristium, locat prope forum et palatium, ubi Fabium fornicem fuisse docet Cicero in Oratione pro Cn. Plancio, hunc autem fornicem fuisse vicinum rostris doceat Seneca in capite II libri, Quod in sapientem non cadit injuria, et fornicem illum Asconius Paedianus in commentario ad actionem primam in Verrem scripserit situm fuisse in clivo capitolino et inde rectam viam ad forum fuisse per forum et per Tria Fata, Dio vero Cassius, lib. LIV, et Herodianus, lib. IV, aditum fuisse per viam Sacram in forum, manifestum est eam lectionem esse veram quam nos retinuimus. Quare nollem viros doctissimos fuisse tam faciles in recipienda conjectura Gronovii scribentis in capite 14 Observationum in Scriptoribus ecclesiasticis dryfacta reponendum esse in hac epistola Celerini pro Tria Fata, cum certum sit eam emendationem esse tentatam contra omnium veterum librorum et editionum fidem et absque ulla necessitate. Itaque jure meritoque rejecta est in editione Anglicana. Porro Celerinum, quod nobis nunc incumbit probandum, fuisse tum Romae, et alii jam monuerunt, et liquet ex loco ipsius epistolae, pag. 29, ubi Celerinus ait supersessum esse causae quarumdam mulierum donec episcopus constituatur, id est, donec locus Petri, qui vacabat post mortem Fabiani, accepisset episcopum, praecipue vero ex Epistola 22, pag. 32, in qua Cyprianus scribit ad presbyteros et diaconos Romae consistentes mittere se ad eos epistolam Celerini ad Lucianum, ut recognoscant an vera sit. Missam autem fuisse per Crementium hypodiaconum facile colligitur ex Epistolis IV et XIV.
 
 
-[0278D] {#pl.4.0278d}
+[278D] {#pl.4.278d}
 Praepositi. Id est, illi e clero qui ecclesiam Romanam gnbernabant post mortem Fabiani. Floride omnium eorum ministerium Vat. Suscipe Impr. Enim minister Bod. 1. Tria facta Impr. Has Vat. Operationes Vat. Nobis Vat. Qui Vat.
 IV.-- Sanctimonio. Ita libri veteres et hic et alibi. Possem plurima exempla proferre ut ostenderem veteres ita vulgo scripsisse. Sed supersedeo, quia puto lectores mihi facile fidem praestituros. Eodem modo dicebant blasphemium pro blasphemia, ut notavimus ad Marium Mercatorem, pag. 451. Addo tamen doctissimos monachos quibus debemus novam editionem operum sancti Augustini posuisse in epistola LXI sanctimonii et continentiae. Item in rescripto Honorii et Theodosii AA. ad Aurelianum contra Pelagianos.
 Sed et Statium. Ita codex meus et Gratianopolitanus. Ita quoque constat habuisse vetera exemplaria Latinii. Sic etiam legendum esse censuerat Pamelius, cum antea scriptum esset statim. Vide notas ad epistolam LIV.
 
 
-[0279C] {#pl.4.0279c}
+[279C] {#pl.4.279c}
 Machario. Satis scio scribendum fuisse Macario, si constaret Afros scripsisse uti Graeci scribebant. At cum invenirem hoc vocabulum in vetustis exemplaribus Cypriani scriptum cum aspiratione, scirem praeterea Afros et plerosque Latinos quaedam vocabula scripsisse diverse, ut patet in verbo catecuminus et in verbo acolytus, tum etiam in vocabulo Arrius, censui debere me in hoc loco sequi scripturam veterum exemplarium sancti Cypriani. Sic etiam scribit Franciscus Maria Florentinius in editione vetustissimi martyrologii, VI idus decembris: In Africa sanctorum Primi, Macharii, Justi. Et in epistola XXIX sancti Augustini, in nova editione, scriptum est Machario, juxta fidem codicis Cisterciensis ex quo edita est. Est confessus Oxon.
 
 
-[0279D] {#pl.4.0279d}
+[279D] {#pl.4.279d}
 EPIST. XXI.--Duo tantum hujus epistolae vetera exemplaria habui, unum ex urbe Gratianopolitana, aliud ex bibliotheca mea. Angli unum laudant ex Vaticana, illud nimirum, ut opinor, quod notatum est numero 199 in bibliotheca Vaticana. Habuisse se eam in suis 408 codicibus testatur Latinius, sed ita corruptam ut vix intelligi sententia ejus posset. Pamelius et Rigaltius fatentur se nullum vetus illius exemplar habuisse.
 I.-- Anguem majorem. Id est Decium imperatorem, quem execrabile animal vocat Lactantius in libro de Mortibus Persecutorum. Sic Prudentius in carmine de sancto Fructuoso episcopo Tarraconensi, Aemilianum praesidem vocat cruentum colubrum. Sic Hunericus, rex Vandalorum, vocatur veternosus anguis in historia passionis martyrum qui VI non. julii passi sunt apud Carthaginem sub ejus imperio. Et auctor vitae Gregorii Papae IX, apud Odoricum Rainaldum, an. 1238, § 72, Fridericum II imperatorem vocat tortuosum colubrum. Nabuchodonosor vocatur aquila grandis ab Hieronymo et Theodoreto, ut notat Fronto Ducaeus in annotationibus ad tomum primum operum sancti Joannis Chrysostomi. Ad Decium pertinent haec verba Cypriani de Celerino in Epistola XXXIV, pag. 47: Hic inter persecutionis initia cum ipso infestationis principe et auctore corgressus; et fortassis ea quae de hominis maligni, velut serpentis astutia venenata, ait in Epistola XLVI, pag. 60.
 
 
-[0280D] {#pl.4.0280d}
+[280D] {#pl.4.280d}
 Metatorem antichristi. Lucifer episcopus Calaritanus Constantium imperatorem Arrianum vocat praecursorem antichristi, quod idem est. Contra Lactantius, lib. IV, cap. 11, Christum vocat metatorem templi Dei, id est Ecclesiae. De metatoribus vide quae dicuntur infra ad Epistolam LXXXI.
 Te novi. Quamvis editio Morellii, ex qua aliae propagatae sunt, habeat tenoris, cum tamen veteres libri, etiam unus quem laudat Latinius, habeant te novi, hanc lectionem arbitratus sum esse retinendam, tum quia veterum librorum auctoritate nititur, tum quia videtur esse melior. Perpetua gravatione Impr. Litteras tuas quos Oxon. ex Vat. Memorari Oxon. ex Vat. Dicis Impr. Majorem et atrociorem Vat. Deputandos Vat.
 II.-- Quoniam partim. Ita reposui secutus fidem libri mei veteris et Gratianopolitani. Vaticanus in editione Anglicana laudatus habet quoniam partem. Editiones, quod tam placuit.
 Afficerent. Ita editio Morelli et reliquae. Codex Latinii et meus, ut non afficiebat. Gratianopolitanus, ita quod non efficiebatur.
 
 
-[0281C] {#pl.4.0281c}
+[281C] {#pl.4.281c}
 Bassi in pejerario. Ita Morellius. Rigaltius conjecit legendum esse in petrario, id est in lapidicina. Codex Vaticanus et Latinius, in perario vel imperario, quod adjuvare potest conjecturam Rigaltii. Unus Bodleianus, pegrario. Meus, pignerario. Gratianopolitanus imperario, ut in codice Latinii. Angli posuerunt in contextu conjecturam Rigaltii. Maximus episcopus Taurinensis in homilia de non timendis hostibus carnalibus: Piraterium latine experimentum dici potest. Haec homilia olim exstabat in editionibus operum sancti Ambrosii. Sed monachi Benedictini recte monuerunt esse Maximi.
 
 
-[0281D] {#pl.4.0281d}
+[281D] {#pl.4.281d}
 In quaestione. Infra Epist. LXIX, pag. 123, tot confessores quaestionati et forti, non ut veritas quaereretur, sed ut per tormenta quaestionis cogerentur ad relinquendam veritatem. Hinc quaestionarii in actis sanctorum Luciani et Marciani dicti quorum officium erat reos applicare ad quaestionem et tormentis exagitare. Iidem dicti carnifices, ut ostendit in suo glossario latino doctissimus amicus olim noster Carolus Dufresnius Cangius. Quaestionis autem tormenta cogebant interdum innocentes ad confitendum crimina de quibus accusabatur, uti notatum a nobis est in notis ad vitas Paparum Avenionensium, pag. 599.
 Animum. Codex Vaticanus et meus, tum etiam is qui fuit Latinii habent animam. Des Oxon. Cum jussimus Impr. Ignis vapore; et pressura nostra intoler. erat Oxon. Tam enim ut Oxon.
 III.-- Comitibus. Ita editio Morelliana. Angli maluerunt omnibus, testati se ita scriptum vidisse in codice Vaticano. Sic etiam codex Latinii. At Gratianopolitanus habet comitibus. Meus motibus, quod propius accedit ad vocem comitibus.
 
 
-[0282C] {#pl.4.0282c}
+[282C] {#pl.4.282c}
 Maris, Collecta. Haec lectio reperitur in editione Morellii, in veteri libro meo, et in Gratianopoli tano. Pamelius mutavit ex ingenio, absque ullius veteris exemplaris auctoritate, et posuit, Macarius, Cornelia, quia videbat Macarii et aliorum decem martyrum festum celebrari sexto idus aprilis. Et tamen Maris nomen non est obscurum in historia ecclesiastica. Maris episcopus Chalcedonensis claruit aevo Juliani imperatoris. Alter Maris etiam episcopus Chalcedonensis interfuit concilio Chalcedonensi, Maris Dolichensis concilio Constantinopolitano primo. Nota est controversia de epistola Ibae episcopi Edesseni ad Marim Persam in concilio quinto, cujus etiam mentio facta est in Ephesino. Maris monachi meminit Theodoretus in capite 20 Historiae religiosae.
 
 
-[0282D] {#pl.4.0282d}
+[282D] {#pl.4.282d}
 409 EPIST. XXII.--Hanc epistolam, quae primum excusa est in editione Manutiana, in nullo eorum veterum exemplarium quibus utor reperi quam in Fuxensi, in Gratianopolitano, in uno meo, et in eo quod servatur in monasterio Remensi sancti Dionysii. Angli unicum habuerunt ex bibliotheca Bodleiana. Pamelius eam invenerat in codice Anglicano Joannis Harrisii.
 I.-- Post factas. Editio Morellii, codex meus, Gratianopolitanus et unus Bodleianus habent: Factis ad vos litteris.
 Imperii jampridem. Vox jampridem deest in codice Remensi. In Fuxensi scriptum est imperitia sua pridem se. Quae lectio videtur convenire cum iis quae paulo ante dixit Cyprianus de Luciano, illum minus Dominica lectione fundatum fuisse. Vocatur autem iterum imperitus in hac ipsa epistola. Sanctus Hieronymus in epistola ad Nepotianum de vita clericorum: Celeritate dicendi apud imperitum vulgus admirationem sui facere indoctorum hominum est. Et infra: Nihil tam facile quam vilem plebeculam et indoctam concionem linguae volubilitate decipere, quae quicquid non intelligit plus miratur. Arnulphus Lexoviensis, epist. XXXII: Sunt enim quidam qui eo difficilia majoris aestimant quia minus intellecta mirantur, et tanquam puerilia reputant quae jucunda lucidi sermonis serenitas illustrat. Notum est quod tradit Quintilianus, lib. VIII, cap. 2, fuisse praeceptorem aliquem qui discipulos obscurare quae dicerent juberet.
 
 
-[0283B] {#pl.4.0283b}
+[283B] {#pl.4.283b}
 Scripti libelli. Codex Fuxensis, in quo bis descripta est haec epistola, habet in uno loco libellus scriptus gregatim multis nomine Pauli daretur.
 
 
-[0283C] {#pl.4.0283c}
+[283C] {#pl.4.283c}
 Multis. In codice sancti Dionysii Remensis scriptum est ructis, in Fuxensi rustis. In vita sanctae Tygris virginis Maurianae in Sabaudia edita in tomo quinto Junii Bollandiani legitur, pag. 75: Concessit etiam vallem Cottianam in gyrum Maurianae structam et rustes et fivum, quae muris et tectis ecclesiae ministrarent. Ubi Daniel Papebrochius conjicit per rustes intelligi debere rusticos, quos alias dicimus servos glebae. Ex quo fortassis colligi posset reponendum esse rusticis, tamquam Cyprianus in eo perstiterit quod paulo ante dixit, Lucianum se imperiti vulgi auctorem constituisse. Si quis hanc conjecturam approbat, ea uti potest.
 Matri suae. Haec tantum editio Manutii. Morellius et Pamelius adjecerunt et sorori. Nulla porro sororis mentio est in codice Remensi, neque in Fuxensi, in quibus scriptum est quae lapsa fuerat. In variis lectionibus quas habeo ex codice Veronensi nulla quoque sororis mentio. Exstat tamen in meo et in Gratianopolitano.
 
 
-[0283D] {#pl.4.0283d}
+[283D] {#pl.4.283d}
 Sub ejus nomine. Codex Remensis, sub ejusmodi occasione perseveraverit.
 Litteras non nosset. Hinc ergo colligi potest hunc Aurelium esse diversum ab Aurelio lectore ecclesiae Carthaginensis, de cujus ordinatione agitur in epistola XXXII. Sic in prima collatione Carthaginensi inter Catholicos et Donatistas, cap. 133, Trifolius episcopus Aborensis subscribit pro Paulino Zumensi praesente litteras nesciente. Et in professione Zenonis chorepiscopi sectae quartodecimanorum, relata in actione prima concilii Chalcedonensis, Flavius Palladius subscribit pro eo ob quod praesens diceret litteras se ignorare. Immo in concilio Chalcedonensi, post relecta acta quaedam Ephesinae primae synodi, subscribit Elias episcopus Hadrianopolis per Romanum episcopum Myrorum, ob quod nesciebam litteras, et Cajumas episcopus Phoenicensis vel Phaunae, ut est in veteribus libris, per coepiscopum suum Dionysium, propter quod litteras ignorem. Itaque sequens aetas providit huic incommodo, et statuit ut illiterati ad ecclesiasticum servitium non admitterentur, quia litteris carens non potest sacris aptus esse officiis, ut legitur in epistola Papae Gelasii ad episcopos per Lucaniam et Brutios et Siciliam constitutos. Fulbertus episcopus Carnotensis, ad Robertum regem Francorum scribens epist. 88 de electione Franconis episcopi Parisiensis, ait se illam approbare si est optime litteratus. Anno 1097, cum vacaret ecclesia Pragensis, electus est Normannus diaconus ut illic episcopus esset, vir, quae prima est in clerico virtus, inquit Cosmas decanus Pragensis, apprime litteratus. In concilio Remensi anni 991, Arnulphus episcopus Aurelianensis ait in capite 28 nullum 410 pene hoc tempore Romae fuisse qui litteras didicerit. In hac autem epistola et in pluribus aliis in eamdem sententiam scriptis, sic de libellis martyrum loquitur Cyprianus, ut minime neget eorum meritis lapsos adjuvari posse. Nam in Epistola XIII edicit, ut qui libellos a martyribus acceperunt, et praerogativa eorum apud Deum adjuvari possunt, si incommodo aliquo et infirmitatis periculo occupati fuerint, non exspectata ipsius praesentia, apud presbyterum quemcumque praesentem, vel si presbyter repertus non fuerit et urgere exitus coeperit, apud diaconum quoque exomologesin delicti sui facere possint, etc. Credebat ergo Cyprianus martyrum praerogativa, vel ut ait in Epistola XIV, auxilio eorum adjuvari apud Dominum in delictis suis posse. Sic etiam in libro de Lapsis, pag. 187, fatetur martyrum mandatis aliquid concedi posse, si justa, si licita, si non contra ipsum Dominum a Dei sacerdote facienda, si obtemperantis facilis et prona consensio, si petentis fuerit religiosa moderatio. Quare non ipsam consuetudinem, quae dudum in Ecclesia vigebat, sed abusum vituperat, et nimiam nonnullorum confessorum, inprimis Luciani licentiam, qui libellos in hanc sententiam scriptos dabant: Communicet ille cum suis; nec observabant quod Cyprianus praeceperat in Epistola XI, ut diligenter inspicerent et actum et opera et merita singulorum, ipsorum quoque delictorum genera et qualitates, et quos ipsi noverant quorum poenitentiam satisfactioni proximam conspiciebant, eos nominatim libellis designarent. Duo autem adhuc observanda sunt; 1o confessores non dedisse pacem, sed petiisse ut daretur; 2o ne illud quidem ausos fuisse postulare, ut ante reditum Cypriani pax lapsis daretur, sed hac in re morem episcopo suo gessisse. Quare non eorum auctoritate quinque presbyteri, sed sua improbitate adducti sunt ut ante reditum episcopi, ac eo prorsus inconsulto, lapsos ad communionem admitterent. Robustus minus Impr. Imperite jam se auctorem Ver. Et sorori quae lapsae fuerunt Oxon. Ab illo esse mandatum Bod. 1.
 
 
-[0284D] {#pl.4.0284d}
+[284D] {#pl.4.284d}
 II.-- Evangelii ratio. Codex Fuxensis, evangelicae traditionis disciplina.
 Lucianus epistolam scripsit. Id est Epistolam XVI. Nomine haec Vat.
 
 
-[0285D] {#pl.4.0285d}
+[285D] {#pl.4.285d}
 III.-- Pacem quam semel. Tertullianus in libro ad Martyres: Quam pacem quidam in Ecclesia non habentes a martyribus in carcere exorare consueverunt. Vide Dallaeum, lib. VII de poenis et satisfactionibus humanis, cap. 16.
 Caldonius. Cujus epistola ad Cyprianum est XVIII, inter Epistolas Cypriani. Cyprianus autem ei respondet Epist. XIX.
 Lucianus. Idem procul dubio cujus mentio est in Epistola LXXVIII, pag. 161, in qua vocatur Lucanus in quibusdam vetustis codicibus et editionibus.
 Sectae nostrae. Sic olim vocabatur Ecclesia catholica. Hodie vocabulum illud invidiosum est, ut pridem monuit Erasmus in caput XXIV Actorum. Vide Pamelii notas ad hanc epistolam et Xisti Betuleii notas ad Lactantium, pag. 482. ( Sectae nomine in bonam partem frequenter utitur Tertullianus, pro confessione christiana, uti videre est libris de Fuga in persecutione, de Pallio et Apologetico contra gentes. Quem pro more suo imitatur Cyprianus, tum hic tum Epistola XXXIV, de Celerino, et praefat. lib. I Testimoniorum ad Quirinum. Sic etiam Actor. XXVI, αἰρεσιν in bonam partem accepisse Apostolum, testis est Beda Retractatione sua in Acta, pro quo ibidem sectam non male vertit noster interpres. [PAMEL.]
 
 
-[0286D] {#pl.4.0286d}
+[286D] {#pl.4.286d}
 Minus peritus. Codex Remensis et Fuxensis, imperitus.
 Molestus. Codex Remensis et Gratianopolitanus et editio Manutii, modestus. Quo etiam modo scriptum est in libro meo vetere. Fuxensis in uno exemplari habet molestus, in alio immodestus. Nam Oxon. Multitudinum Impr. Quamvis semel Veron. quam viae Lat. Sententiam Bod. 1. Laborare circa Bod. 1. Veritate ipsa Bod. 1. Diximus imperitus Bod. 1. Quibus minus Bod. 1. Praeterquod Bod. 1. Praeterquam adnuntiavimus Oxon.
 IV.-- Secundum Evangelii legem. In codice Remensi et in uno exemplari Fuxensi legitur, legem misi et vobiscum fortiter et unanimiter etiam nostra concurrat. Praesentia Bod. 1. Desideratissimi Oxon. Lips.
 
 
-[0287D] {#pl.4.0287d}
+[287D] {#pl.4.287d}
 EPIST. XXIV.-- Quidque ego rescripserim. Ista desunt in editionibus quae Manutianam antecesserunt. Desunt etiam in octo codicibus antiquis a me visis et in quibusdam Anglicanis.
 Clero. Id est iis ex clero Carthaginensi qui tum Romae erant, ad quos scripta est Epistola XXII.
 Ministerium quotidiani operis. In libro meo vetere legitur ministerii cotidiani opus. In Fuxensi ministerium cotidianum non sufficere. In Beccensi et in Carnotensi, ministerium cotidianum operis sufficere.
@@ -2373,35 +2372,35 @@ Cum presbyteris. Hic locus valde perturbatus est in antiquis exemplaribus. Pamel
 Omnia. Ita omnes libri veteres et editiones. Verum quia in editione Rigaltii mendose 411 excusum est monia pro omnia. Angli absque ulla vetusti codicis auctoritate, existimantes haud dubie syllabas testi excidisse typographis Rigaltii, posuerunt testimonia. Et tamen Rigaltius monuerat in erratis legendum esse omnia. Scio enim Lam. Ebor. NC. 1. M A. Qui ministrent Ar. Ebor. Lam. NC. 1. MR.
 
 
-[0288D] {#pl.4.0288d}
+[288D] {#pl.4.288d}
 EPIST. XXV.--In vetusto codice Remigiano epistola ista dicitur scripta Mosi, Maximo, Nicostrato et caeteris. In veteri catalogo episcoporum Ecclesiae Romanae, quem Rigaltius laudat ex codice Nicolai Fabri Peirescii, legitur: Post passionem Fabii Moyses et Maximus presbyteri et Nicostratus diaconus comprehensi sunt et in carcerem sunt missi. Ita etiam in alio catalogo quem ex Cuspiniano edidit Aegidius Bucherius; ex quo colligitur pro Fabii, quod est in libro Peirescii, reponendum esse Fabiani. Maximum fuisse presbyterum Ecclesiae Romanae testatur Papa Cornelius apud Eusebium, lib. VI, cap. 3, Historiae ecclesiasticae. Vide Baronii annotationes ad martyrologium Romanum die 19 novembris. Carissimi Lam. Ebor. Illustraverit Ver. Inconcussa fidei stabilitate Lam. Contingit Oxon. Consummare Ver. Confessione Lam. Ebor. NC. 1. Vestras MR.
 II.-- Domino copulatos. In codice Beccensi scriptum est Domini.
 Praeter Dominum. In plerisque veteribus libris scriptum est per Dominum. In uno meo, nam praeter Dominum martyrem fieri. In Beccensi, nec propter Dominum martyria fieri. Ita etiam fere Carnotensis.
 
 
-[0289D] {#pl.4.0289d}
+[289D] {#pl.4.289d}
 Honoratis. Codex Gratianopolitanus, honeratis. Quidam libri veteres et quaedam editiones habent coronatis.
 Aetatem nostram. Ita nos reposuimus secuti auctoritatem veterum editionum et octo veterum exemplarium. Fatendum tamen est lectionem quae habet aetate nostra exstare etiam in octo codicibus antiquis.
 In calce hujus Epistolae et in calce Epistolae XXXIV, scriptum est antiquitus in codice Pithoei: Emendavit Justinus Romae. Ad gloriosae militiae Pem. Voss. Domini Bod. 1. Fecistis Ver. Firmas Bod. 1. Et hanc aciem quae Evangelium--impias inferre Lam. Ebor. NC. 1. Quae in Evangelio coronatur Ver. Vat. innom. Spir. Remb. Baptizantes Ebor. NC. 1. Ponit et dicit Pem. Lin. Voss. 2. Cum custodienda Oxon. Pro Domino NC. 2. Nolle Pem. Dilectissimi fratres Lam. Lin. Ebor. NC. 1. Illis Pem. Desunt reliqua in Corb.
 EPIST. XXVI.--In vetustissimo codice sancti Remigii Remensis scriptum est antiquitus in titulo istius Epistolae: Incipit rescriptum Mysei et Maximi ad Cyprianum, quam dictavit Novatianus. In Gratianopolitano Myseus saepe dicitur quem vulgo vocamus Moysem. In martyrologio edito a Florentinio XV februarii, civitate Astae Moysei. In fragmentis Paciani, in codice Flori, legitur in paraenesi ad poenitentiam, apud Moseum et veteres, et paulo post, Moyseum pro blasphematore. In initio conflictus Arnobii cum Serapione legitur Moseo. Vide praefationem viri clarissimi domni Bernardi de Montefalcone ad Athanasium, pag. 34. De Novatiani eloquentia, a quo epistola ista dicitur dictata, vide quae notantur infra ad Epistolam XXX.
 
 
-[0290D] {#pl.4.0290d}
+[290D] {#pl.4.290d}
 I.-- Caecilio Cypriano. Hanc inscriptionem accepimus ex eodem codice sancti Remigii. Eam vero ob eam in primis causam posuimus, quod ex ea discamus formam scribendi illorum temporum. Nam haud dubie inscripta fuit epistola eo modo quo legitur in illo veteri libro.
 Pastos et saginatos. Supra in Epistola ad Donatum, pag. 3 (col. 192): Impletur in succum cibis fortioribus corpus, ut saginatus in poenam carius pereat. Mos olim erat, ut annotat Holstenius ad Acta sanctarum Perpetuae et Felicitatis, eos qui vel poenae causa ad gladiatorium vel venatorium ludum dati essent, aut sponte se iisdem addicerent, saginari prius a magistris ludi, ut habiliores ac valentiores producerentur. Apud T. Livium, lib. V, scriptum est saginare plebem populares suos ut jugulentur. Tacitus in libro II Historiarum: Ibi militibus Vitellius paratos cibos et gladiatoriam saginam dividebat. Hieronymus in libro II adversus Jovinianum: Athletas, quorum vita et ars sagina est. Q. Curtius, lib. IX: Intererat epulis Dionysius Atheniensis, pugil nobilis, et ob eximiam virtutem virium a rege promotus et gratus. Invidi malignique increpabant per seria et ludum saginati corporis sequi inutilem belluam. Vide Cassianum lib. VI, cap. 7, de institutis renuntiantium. Fratrum omittit Oxon. Et rectissimus Bod. 2. Lam. Ebor. NC. 1. Et recreati Ben. Dolenti animae roboris fomenta Lam. Lin. NC. 1. Bod. 2. Instructius Manut. Exorta Bod. 2. Ben. Lam. Ebor. NC. 1. Lux refulgens Ben. Bod. 2. Certamen animi Lam. Bod. 2. Ebor.
 
 
-[0291D] {#pl.4.0291d}
+[291D] {#pl.4.291d}
 II.--412 Prosequendi. Ita nos restituimus, secuti auctoritatem vetusti codicis Remigiani, cum antea legeretur personandi. Et certe nostra lectio semper melior apparebit.
 Perhibentem. Codex Fuxensis, Perhibentem atque reddentem. Quasi contemplati Lam. NC. 1. Ebor. Ben. Bod. 1, 2. Vat. Vet. innom. Reddentem Lam. Ebor. NC. 1. Ben. Similiter sensimus Bod. 2. Lam. Ebor. NC. 1. Ben. Accendit Ben. intendit Impr.
 III.-- In ipso interitu. In editione Manutii, cui prima editio istius epistolae debetur, et in editionibus quae postea secutae sunt legitur interritum. Quod cum vir doctissimus Dionysius Petavius existimaret esse mendosum, censuit in notis ad Themistium reponi debere inter ictus. Quae conjectura videbatur ei loco admodum convenire; eamque ego valde probabam, praesertim cum ea confirmari posse videretur auctoritate etiam Cypriani, qui scribit in epistola LIV, pag. 71, sub ictu mortis, in Epistola LXV, p. 113, sub ictu passionis, ut apud Pontium quoque diaconum in Vita ejus, in epistola LXXXI, pag. 165, sub ictu agonis, et in calce libri adversus Demetrianum, pag. 224, sub ipso exitu vitae. Verum, inventa semel vera lectione, non opus est uti conjecturis. Lectionem autem a me restitutam reperi in eodem libro Remigiano. Eamdem habuisse Anglos in suis codicibus, satis constat.
 
 
-[0292C] {#pl.4.0292c}
+[292C] {#pl.4.292c}
 Quam judicis . . . . fuisse. Segmentum istud deest in tribus antiquis codicibus, in Remigiano nimirum, in Divionensi et in Sorbonico.
 
 
-[0292D] {#pl.4.0292d}
+[292D] {#pl.4.292d}
 Non exisse. Id est, non excessisse a vita. Ipse Cyprianus in libro de Mortalitate, pag. 234, Pati timetis, exire non vultis. Hinc exitus pro morte saepe apud eumdem Cyprianum. Saevientes Lam. Ebor. NC. 1. Excruciato corpore Lam. Ebor. NC. 1. Bod. 1. 2. Excoriatum Lam. Bod. 2. Ebor. Vixisse Vat. Bod. 2. Vicisse Ver. Ben.
 IV.-- Et qui plus diligit animam. Haec, quae exstant in editione Manutii, et desunt in Morelliana, Pamelius consilio potius quam auctoritate praetermisit, quia non reperiuntur, ut ille ait, neque in graecis neque in latinis codicibus. Sed ego in emendandis Cypriani operibus non quaero quid reperiatur in graecis et latinis exemplaribus sacrorum Bibliorum, sed quid Cyprianus scripserit. Extat autem haec sententia in duobus antiquis codicibus sancti Remigii Remensis, in Sorbonico et in Fuxensi, id est in omnidus fere codicibus antiquis. Etenim sex tantum epistolae istius antiqua exemplaria habui. Exstat etiam in quatuor antiquis codicibus laudatis in editione Anglicana.
 Odio habuerint. Ita vetus codex Remigianus, Sorbonicus, Divionensis, Gratianopolitanus et Fuxensis. Ita etiam editio Manutiana.
@@ -2411,11 +2410,11 @@ Victimae. Ita etiam in epistola ad Fortunatum de Exhortatione Martyrii, cap. 6, 
 Supervincimus. Cum viderem pro hac voce, quae latina non est, scriptum esse speramus in codice Remigiano veteri, in Gratianopolitano et in Divionensi, tum etiam in quinque quorum variae lectiones exstant in editione Anglicana, huc valde inclinabat animus ut vocem minime latinam expungerem, eam quae latina est substituerem, praesertim cum ea exstet in Vulgata editione Epistolae sancti Pauli ad Romanos, et illa quoque utatur sanctus martyr in libro de Exhortatione Martyrii ad Fortunatum. Verum, cum viderem illum posuisse supervincimus in libro III Testimoniorum, cap. 18, eamque vocem retentam esse a Tertulliano in Scorpiace et a sancto Augustino, lib. IV de Doctrina christiana, cap. 20, et lib. II de Civitate Dei, cap. 23, tum etiam in epistola Evodii ad Augustinum, existimavi nihil esse mutandum. Sic in Psalmis saepe legitur supersperavi; apud Tertullianum, in libro de Poenitentia, superscenditur; apud Symmachum, lib. I, Epist. 56, superpingo; apud Sidonium, lib. IX, Epist. 3, superinspicis. Heic interim admonendum est codicem Veronensem habere supervincimus in libro ad Fortunatum, non vero speramus. Sic Ben. omittit Oxon. Patiuntur Lam. Ebor. NC. 1. Beati estis Bod. 1. Sic Lam. Ebor. NC. 1 Oderint Oxon. Praesides Bod. 1. 2. Lam. Ebor. NC. 1. Paulus Lam. Ebor. NC. 1. Ben.
 
 
-[0294C] {#pl.4.0294c}
+[294C] {#pl.4.294c}
 V.-- Provocamus, id est, ultro nos offerimus persecutoribus, mori optantes, ut fecerant olim martyres Lugdunenses et Viennenses apud Eusebium. Tertullianus in libro ad Scapulam: Denique, cum omni saevitia vestra concertamus, etiam ultro erumpentes. Vide Acta passionis sancti Stephani Papae et martyris in ipso initio. Et tamen publica temporis illius disciplina prohibebat ne quis ultro se offerret, cum hoc Scriptura divina prohibeat, ut legitur in Actibus proconsularibus de martyrio Cypriani; quia non temeritas sed fides et modestia coronatur, 413 ut legitur in epistola ecclesiae Smyrnaeorum apud Eusebium, ex versione Rufini. Deinde Mensurius episcopus Carthaginensis istud ita severe prohibuit ut etiam honorari prohibuerit Christianos qui se offerrent persecutionibus non comprehensi, uti pluribus dictum a nobis est ad caput undecimum Lactantii de Mortibus Persecutorum. Vide etiam sanctum Ambrosium, sive quis alius auctor est (cap. 37) Officiorum, et concilium Eliberitanum, canone 60, et Rigaltium ad Epistolam IV Cypriani.
 
 
-[0294D] {#pl.4.0294d}
+[294D] {#pl.4.294d}
 Fundere. Haec est lectio veteris libri Remigiani, certe optima. Sic etiam habent tres libri veteres laudati in editione Anglicana.
 Nemo hanc. Idem codex Remigianus: Nemo hanc dilectionem nostram more dementiae judicet.
 Quae impedimentum gloriae facit. Istud deest in eodem codice Remigiano.
@@ -2423,14 +2422,14 @@ Exercuit et probavit. Codex Divionensis et recentior Remigianus, et probavit et 
 Galeam salutis. Istud addidimus ex vetusto Remigiano, auctoritatem quoque secuti quinque veterum exemplarium Anglicanorum. Perlegimus Oxon. Vincimus Lam. Ebor: NC. 1. Bod. 2. Civitatem leges Ver. Fudisse Oxon. Certamine ubi decertat fides Lam. Ebor. NC. 1. Ben. Martyres praelio non Lam. Ebor. NC. 1. Ben. Liberius Lam. Ebor. NC. 1. Probet ac formet Lam. Ebor. NC. 1. Ben. Qua optimus Ver. Quia Vat. Galea--frangi omittit Oxon. Destinatae Ver. Ben.
 
 
-[0295C] {#pl.4.0295c}
+[295C] {#pl.4.295c}
 VI.-- Licet interim. In eodem vetusto codice Remigiano legitur, licet inter initia fratribus pro temporis conditione destrictis, haud dubie pro distractis. Ita etiam quinque codices Anglicani.
 Te congruente censura. Idem codex Remigianus, tua congruente censura eos digne. Ita etiam recentior Remigianus et Compendiensis.
 Eos objurgasse. Respicit hic locus ad Epistolam XXII, in qua agitur de pace quam quidam turbulenti sibi datam aiebant a confessoribus et martyribus. Quae res magnam invidiam conflaverat Cypriano, quia id aiebat factam esse contra disciplinam ecclesiasticam. Vide etiam Epist. XIV.
 Per absentiam tuam. Editio Manutiana et quatuor libri veteres, per impatientiam. Utraque lectio potest esse bona.
 
 
-[0295D] {#pl.4.0295d}
+[295D] {#pl.4.295d}
 Canibus. Haec vox itemque vox porcis desunt in omnibus libris veteribus.
 Stantibus laicis. Id est laicis qui constantes fuerant in confessione nominis, qui non cesserant tormentis, qui non sacrificaverunt idolis. Inde in Epistola sequenti scriptum est Ecclesiam esse constitutam etiam in stantibus. Vide etiam Epistolam XXX.
 Ubi enim. Vetus Remigianus: Ibi enim divinus metus relinquitur cum tam facile peccantibus venia praestatur. Vocem metus habent etiam aliquot alii libri veteres.
@@ -2438,18 +2437,18 @@ Et de Scripturis instruendi. Haec desunt in tribus antiquis codicibus.
 Quia multi sunt. Tertullianus in initio libri de Pudicitia: Quasi non facilius sit errare cum pluribus, quando veritas cum paucis ametur. Hieronymus in dialogo adversus Pelagianos: Multitudo sociorum numquam te catholicum, sed haereticum esse demonstrabit. Nam, ut idem alibi ait, peccantium multitudo non quaerit errori patrocinium. Seneca in libro de Vita beata cap. 2: Non tam bene cum rebus humanis agitur ut meliora pluribus placeant. Argumentum pessimi turba est. Idem lib. I de Clementia, cap. 21: Fecit enim consuetudinem peccandi multitudo peccantium. Quintilianus, lib. I, cap. 6: Unde enim tantum boni ut pluribus quae vera sunt placeant? Ovidius, lib. I de Arte amandi: Pleraque sunt semper deteriora bonis. Matthaeus Bossus in disputatione, quae est de Gaudio: Levitatis et pessimi erroris auctor semper est turba. Et Cicero in initio libri Tusculanarum quaestionum: Ad vitia consentiens multitudo. Annotat Nonius Marcellus antiquos paucorum numerum posuisse pro bonis, sicut et multorum pro malis. T. Livius lib. XXI: Pauci ac optimus quisque Hannoni assentiebantur.
 
 
-[0296D] {#pl.4.0296d}
+[296D] {#pl.4.296d}
 Valere. Haec vox non habetur in editione Morelliana, et deest etiam in quinque codicibus antiquis. Pro ea autem vetus Remigianus praefert proficere.
 Patientia. Quidam codices habent poenitentia, facili et multum obvio errore, uti monuimus ad Epistolam XVII, pag. 403. Codex Gratianopolitanus et editio Morellii habent sapientia.
 Dejectae mentis ruinas. Vetus Remigianus, declives et trementes ruinas erigit et extollit.
 Vaporem restinguit. Tres libri veteres habent extinguit: Congruas escas medicus aegris dat. Non enim, etc. Vetus Remigianus, morbum restinguit et finit. Ita etiam Gratianopolitanus. Provocasti Lam. Ebor. NC. 1. Bod. 2. Extorsisse dicuntur Lam. Ebor. Bod. 2. NC. 1. Prona Ver. Divini metus Lam. Ebor. Bod. 1. NC. 1. Lapsorum Vat. Impudens contulit Vat. Subjectio: Hoc est Lam. Ebor. Sed de suo actu Bod. 1. Hoc impresso Ver. Sanis corporibus, sed aegris medicus dabitur Lam. Ebor. 2. NC. 1. Saevientis omitt. Lam. NC. 1. Ebor. Attenuante sanari Lam. Bod. 1, 2. NC. 1. Attenuari Ver. Videatur produci Lam. Ebor. Bod. 1, 2. Ben. Manut.
 
 
-[0297C] {#pl.4.0297c}
+[297C] {#pl.4.297c}
 VII.--414 Nisi patientia. Idem codex Remigianus, non est impatientia. Ita etiam Sorbonicus, Fuxensis et Gratianopolitanus. In recentiore Remigiano et in Divionensi: Non est nisi patientia in morbis. Lucanus IX: Gaudet patientia duris.
 
 
-[0297D] {#pl.4.0297d}
+[297D] {#pl.4.297d}
 Intolerabili festinatione. Vetere exemplaria, intolerabilem festinationem communicationis. Sed hanc lectionem Pamelius ait esse pessimam.
 Querula. Quidam libri veteres, querelosa.
 Optamus te. Revocavimus hanc clausulam veterum editionum, quam reperimus etiam in quatuor antiquis codicibus. Nescio autem qua auctoritate Rigaltius aliam induxit, quam ego nuspiam reperi. Angli tamen eam retinuerunt. Malis Ben. Lam. Ebor. NC. 1. Misera omittit. Lam. NC. 2. Ben. Patienter addit. NC. 1. Veris sermonibus Lam. Ebor. NC. 1. Ben. Novellandus est animus Lam. Bod. 1, 2. Ebor. NC. 1. Ben. Satisfacientes Lam. Ebor. 1. NC. 1. Ben. Extinguitur Vat. Cui non Lam. Ebor. NC. 1. Ben. Praestentur. Incendium flammae Lam. Ebor. NC. 1. Lamina revocatur Ver. Caeterum ubi erit quod judicia patiuntur, quod carcere includuntur Lam. Ebor. NC. 1. Bod. 2. Ben. Dei renuerunt Lam. Ebor. NC. 1. Manut. Ubi qui detenti gloriosas, Lam. Ebor. NC. 1. Manut. Praeferunt minimam patientiam Ben. Vat. Lam. Ebor. Bod. 1, 2. NC. 2. Impatientiam prae se ferunt Oxon. Nunc necessitate Lam. Ebor. NC. 1. Optamus te, frater Rigalt. Oxon.
@@ -2457,205 +2456,205 @@ EPIST. XXVII.--Haec epistola in veteri libro sancti Dionysii Remensis et in uno 
 I.-- Cujus praecepta. Sequi in hoc loco placuit scripturam libri Fuxensis, quam puto esse meliorem ea quam praeferunt editiones Manutii et Morellii et vetus liber meus, ubi scriptum est, cujus praecepta debemus metuere et observare. Codex sancti Dionysii Remensis, praecepta servire et observare.
 
 
-[0298C] {#pl.4.0298c}
+[298C] {#pl.4.298c}
 Non vincent eam. Ita etiam in libro de Unitate Ecclesiae, pag. 194. Codex Fuxensis, non praevalebunt adversus eam. Apud Pacianum in epistola ad Symphronianum contra tractatus Novatianorum, non convalescent adversus eam.
 
 
-[0298D] {#pl.4.0298d}
+[298D] {#pl.4.298d}
 Tibi dabo claves. Quamvis istic claves non dentur Petro, sed promittantur, veteres tamen existimarunt et recte, datas esse, easque solum Petrum accepisse ait Optatus, sed communicandas cum caeteris. Gerebat enim, ut ait sanctus Augustinus, totius Ecclesiae figurata generalitate personam; et erant utique caeteri Apostoli quod fuit Petrus, pari consortio praediti et honoris et potestatis, ut ait Cyprianus in libro de Unitate Ecclesiae. Vide epistolam Stephani episcopi Larissaeae ad Bonifacium papam II, editam in collectione Romana Holstenii, epistolam Mapinii episcopi Remensis apud Freherum et Duchesnium, et Franciscum Masonum lib. IV, cap. 3, 4, de Ministerio Anglicano.
 Ut Ecclesiae . . . facerent. Ista addita sunt ex libro meo vetere et ex editione Morellii. Quae miror praetermissa fuisse a Pamelio et Rigaltio, cum absque iis sensus non sit integer. Recte ergo fecerunt Angli ista reponentes. Reinhartus omisit, quia ea non inveniebat in editione Rigaltii.
 
 
-[0299D] {#pl.4.0299d}
+[299D] {#pl.4.299d}
 Quando Ecclesia. Verba sunt lapsorum ad Cyprianum.
 Invicta. Non admonerem hanc vocem, quam praeferunt editiones Manutii, Morellii, et Pamelii, quae exstat etiam in libro meo veteri et in Gratianopolitano, positam a me esse in hoc loco, nisi Rigaltius et editio Anglicana pro ea haberent, invidiam, nullo sensu aut certe pessimo Puto autem Rigaltium eam pravam lectionem accepisse ex libro Fuxensi, quo usum esse illum constat. Loquitur Ecclesiae Bod. 1. Hoc ita divina lege Bod. 1. Voluisse, quando Impr. Ne Domini Oxon.
 
 
-[0300D] {#pl.4.0300d}
+[300D] {#pl.4.300d}
 II.-- Benignitate. Liber meus et editio Morelliana, bonitatem.
 EPIST. XXVIII.--Haec epistola primum edita est a Manutio. Pamelius nullum illius vetus exemplar habuit. Angli unum habuerunt ex bibliotheca Bodleiana. Ego unum habui ex Colbertina, quod fuit olim collegii Fuxensis. Habui etiam unum ex mea, aliud ex urbe Gratianopolitana. Porro epistola ista bis descripta est in libro Fuxensi.
 I.-- Composita. Ita codex Fuxensis et editiones Manutii et Morellii. At codex meus et Gratianopolitanus praeferunt corrupta. Sic etiam in uno Bodleiano legi monuerunt Angli. Utilitate Bod. 1. Domini Bod. 1.
 II.-- Blanditiis. Tacitus lib. I Historiarum: Blanditiae pessimum veri affectus venenum. 415 Et in vita Agricolae: Pessimum inimicorum genus laudantes. Cicero in libro de Amicitia ait nullam pestem esse majorem quam adulationem, blanditiam, assentationem. Dio Chrysostomus Orat. III, scribit omnium vitiorum turpissimum esse adulationem. Hieronymus in epistola ad Eustochium de virginitate servanda: Adulator quisque blandiens inimicus est. Idem in Dialogo contra Pelagianos: Semper insidiosa, callida, blanda est adulatio. Sanctus Ambrosius, seu quis alius, lib. III Officior. cap. 16: Non est enim vera amicitia ubi est fallax adulatio. Seneca dixit Epist. XLV, adulationem esse similem avaritiae. Apud Plutarchum exstat liber quomodo possit adulator ab amico internosci. Symmachus lib. I, Epist. 31: Quassa fide sunt qui jugiter blandiuntur. Ovidius lib. III Amorum, eleg. 8: Impia sub dulci melle venena latent. Placentinos vocat adulatores vetus auctor glossae ad capitulare Karoli M. de causis Italiae, ut monuimus tom. II Capitularium pag. 1043.
 
 
-[0301D] {#pl.4.0301d}
+[301D] {#pl.4.301d}
 Inaudientiam. Codex Fuxensis, inobedientiam. Et tamen idem codex in Epistola XLII, pag. 56, habet, quae discordiosis et inaudientibus scandalum. Tertullianus in libro de Exhortatione Castitatis dixit obaudientiam. Nescientes scriptum esse: Qui vos et beatos Bod. Blandientis Conjic. Rigalt.
 III.-- Non potui me solum. Ita Manutius et Rigaltius. At in libro meo veteri, in Gratianopolitano et in uno Bodleiano legitur, non puto me solum debere sententiam dare. Sic etiam in editione Morellii, nisi quod posuit potui pro puto.
 Locum suum. Ita Pamelius et caeteri. Manutius edidit, hoc solum. Quo etiam modo legitur in codice Fuxensi. Sic etiam reperi scriptum fuisse in uno codice Vaticano.
 Sero. Haec est lectio editionis Manutianae et codicis Gratianopolitani. Editio Morellii et unus Bodleianus, sorte. In meo, sorore, pro sorte, ut opinor.
 
 
-[0302C] {#pl.4.0302c}
+[302C] {#pl.4.302c}
 Ministros. Quamvis non dubitem quin haec lectio sit bona, admonere tamen debeo in codice Fuxensi, in quo, ut antea dixi, Epistola ista bis descripta est, constanter scriptum esse omnes viros. Quo etiam modo scriptum fuisse in Veronensi mihi constat. Sed alii libri veteres et editiones praeferunt ministros.
 A divisione. Sic edidit Morellius pro eo quod editio Manutii habet, dictione. Sed in codice Latinii et in Veronensi, tum etiam in Fuxensi, scriptum est, a dictione. Meus confirmat editionem Morellii.
 Mensurna. Infra Epist. XXXIV, pag. 28, divisiones mensurnas aequatis quantitatibus parliantur. Rufinus lib. IV, cap. 28, centum quinquaginta denariis menstruae praestationis. Codex Fuxensis et Gratianopolitanus et editio Morellii mensurantium, meus mensuratantum. Cognitio haec differatur Bod. 1.
 
 
-[0302D] {#pl.4.0302d}
+[302D] {#pl.4.302d}
 EPIST. XXIX.--Tria istius Epistolae, quam debemus editioni Manutianae, exemplaria habui, unum ex bibliotheca Colbertina, quod fuit olim collegii Fuxensis, aliud ex mea, tertium ex urbe Gratianopolitana. Angli unum habuerunt ex Bodleiana.
 Hypodiaconum. Postea in omnibus editionibus quae prodierunt post Manutianam additur fratres nostros. Quae verba, addita videlicet a Morellio, nos sustulimus ut superflua, quia non exstant in libris nostris veteribus. Et tamen in Gratianopolitano post hypodiaconum additur fratrem nostrum.
 Quorumdam conspirata. Nescio qua auctoritate Morellius addidit quorumdam prospecta temeritate. Nam, praeterquam quod vox prospecta istic necessaria non est, ea non exstat in editione Manutii, neque in veteribus codicibus nostris, neque in Anglicanis. Quare mirum est illam fuisse retentam in editione Anglicana.
 
 
-[0303C] {#pl.4.0303c}
+[303C] {#pl.4.303c}
 Salubribus. Nos secuti in hoc loco sumus auctoritatem veterum exemplarium et editionem Morellii. Rigaltius et Angli praetulerunt lectionem quae habet salutaribus. Quorumdam prospecta temeritas Oxon. De quorumdam temeritate Manut.
 416 EPIST. XXX.--I. Primus Manutius edidit hanc Epistolam. Rarissima autem sunt vetera illius exemplaria. Ego duo habui, unum ex bibliotheca mea, aliud ex urbe Gratianopolitana. Angli usi sunt in ea emendanda uno Bodleiano.
 
 
-[0303D] {#pl.4.0303d}
+[303D] {#pl.4.303d}
 Lombertus et Guillelmus Cave aiunt illam scriptam fuisse a Novatiano nomine Cleri Romani antequam is faceret schisma, sed non probant. Fortassis ita conjecerunt ex his verbis Epistolae LII, p. 67: Novatiano tunc scribente. In veteri codice Remigiano annotatum est Epistolam XXVI dictatam esse a Novatiano, ut illic monuimus. Hieronymus in Epistola de quinque Quaestionibus ad papam Damasum, Novatianum vocat eloquentissimum virum, et in Epistola ad Paulum Concordiensem facit mentionem epistolarum Novatiani. Et Cyprianus ipse Epist. LII, pag. 73, ad Antonianum, loquens de Novatiano: Jactet se licet et philosophiam veleloquentiam suam superbis vocibus praedicet. Ejus habemus tractatum de Trinitate editum cum operibus Tertulliani.
 
 
-[0304C] {#pl.4.0304c}
+[304C] {#pl.4.304c}
 Papae. In libro meo veteri, in codice 199 bibliothecae Vaticanae et in Gratianopolitano scriptum est papati. Sic apud Liberatum cap. 23, quatuor vetusti codices habent Menate pro eo quod in editionibus legitur Menna, ut monuimus ad Epistolam XVI. Vide etiam notas ad Epistolam secundam, pag. 387.
 Verborum temeritatem. Hic locus adjuvare potest opinionem illustrissimi episcopi Oxoniensis existimantis verba quaedam minus decocta quae exstant in Epistola XVIII confessorum ad Cyprianum, continere minas excommunicationis. Verum cum hujusmodi minarum nullam mentionem faciat sanctus martyr in Epistola XXII, in qua conqueritur de temeritate Luciani, manifestum videtur verborum temeritatem quae istic reprehenditur respicere tantum ad temeritatem notatam in Epistola praecedenti.
 
 
-[0304D] {#pl.4.0304d}
+[304D] {#pl.4.304d}
 Quia ab eo. Antea legebatur a Deo. Emendavimus ex auctoritate codicum Vaticanorum citatorum in ora editionis, Manutianae in exemplari excuso quod penes me est, tum etiam ex Gratianopolitano, et ex uno meo optimo. Sic vero scribi debere postulat etiam sensus. Temperata Bod. 1. Juste coercet et hortando Oxon, Ostendit Oxon.
 II.-- Unde martyres fiunt. Supra, Epist. XXII, pag. 32: Minime consideravit quod non martyres Evangelium faciunt, sed per Evangelium martyres fiunt. Infra, Ep. XXXIII, pag. 46: Evangelium Christi legere unde martyres fiunt. Et in libro de Lapsis pag. 188: Qui de Evangelio martyres fiunt.
 
 
-[0305C] {#pl.4.0305c}
+[305C] {#pl.4.305c}
 Tam petulanter, id est, commota seditione adversus praepositos ut pacem ab illis extorquerent, ut videre est in Epistola XXII, pag. 32. Agere cogentur Bod. 1. Laborabat Oxon. Qui ad ep. Bod. 1.
 III.-- Novimus institutionem. Puto Romanos istic loqui de institutione sive initiis ecclesiae Carthaginensis, quam sanctus Augustinus in libro de Unitate Ecclesiae, cap. 15, ex eo collegit accepisse fidem Christi in initiis fundatae Ecclesiae quia manifestissimis testimoniis constat Ecclesiam tum fuisse toto orbe diffusam. Quod etiam sensisse Tertullianum liquet, ex libro ejus adversum Judaeos et ex libro de Praescriptionibus; ex quo colligere licet illum existimasse ecclesiam Africanam initia fidei suae debere Episcopis Romanis. Ait enim: Si autem Italiae adjaces, habes Romam, unde nobis quoque auctoritas praesto est. Et Augustinus in epistola ad Severinum ait christianae fidei auctoritatem in Africam manavisse ab Ecclesia transmarina, id est Romana. Quae opinio confirmari potest auctoritate epistolae quam Innocentius papa scipsit ad Decentium episcopum Eugubinum, in qua ait manifestum esse nullum instituisse ecclesias in Italia, Galliis, Hispaniis, Africa atque Sicilia, nisi eos quos venerabilis Petrus aut ejus successores constituerunt sacerdotes; et hinc concludit ecclesias illas oportere hoc sequi quod Ecclesia Romana custodit, a qua eas principium accepisse non dubium est, ne dum peregrinis assertionibus student, Caput institutionum videantur omittere. Ita etiam sanctus Gregorius lib. VII, indict. I, Epist. 32, scribens ad Dominicum episcopum Carthaginensem: Scientes praeterea unde in Africanis partibus sumpserit ordinatio sacerdotalis exordium, laudabiliter agitis quod Sedem apostolicam diligendo ad officii vestri originem prudenti recordatione recurritis. Eadem mente sanctus Leo papa ita scripsit ad episcopos per Siciliam constitutos: Quam culpam nullo modo 417 potuissetis incidere, si unde consecrationem honoris accepistis, inde legem totius observantiae sumeretis, et beati Petri apostoli sedes, quae vobis sacerdotalis mater est dignitatis, esset ecclesiasticae magistra rationis. Suppar Innocentio et Leoni Salvianus non dubitabat quin ecclesia Carthaginensis instituta fuisset ab Apostolis. Aevo quoque Gregorii M. Numidae credebant ecclesiam Africanam fundatam fuisse ab Apostolis. Porro illustrissimus episcopus Oxoniensis in notis ad librum Pontii diaconi de Vita sancti Cypriani putavit Simonem zelotem fuisse Afrorum Apostolum, Eysingrenius vero sanctum Crescentem.
 
 
-[0306D] {#pl.4.0306d}
+[306D] {#pl.4.306d}
 Quod quaedam. Difficile est certo constituere lectionem hujus loci. Sed, ut lector scire possit in quo consistat difficultas, afferam lectiones veterum librorum. In meo vetere optimo sic scriptum est, quod quaedam interpretare Epistolam injecta durius. In Gratianopolitano vero sic, quod quaedam interprete per epistolam injectam durius. Aegrotans Bod. 1. Dilationis Bod. 1. Sacerdote Oxon.
 IV.-- Privatum Lambesitanum. Vide Annales Cyprianicos, anno CCLII, § 8, et Pamelium ad Epistolam LV Cypriani.
 Vexillarius, id est signifer seditionis, ut vocatur in Epistola LV, pag. 83, ad Cornelium, eo modo quo Paschasius vocatur signifer furoris in epistola concilii Aquileiensis ad Gratianum imperatorem, et eo etiam modo quo Latinus Pacatus Drepanius ducem copiarum Maximi tyranni vocavit vexillarium sacrilegae factionis, in panegyrico quem dixit Theodosio Augusto, et auctor panegyrici dicti Maximiano Augusto ejus adversarium vocat signiferum nefariae factionis. Sic Robertus Gervasii episcopus Senecensis in tractatu de Schismate, Bartholomaeum archiepiscopum Barensem vocat vexillarium schismaticae pravitatis, in notis ad Vitas Paparum Avenionensium, pag. 1270.
 
 
-[0307C] {#pl.4.0307c}
+[307C] {#pl.4.307c}
 Futurus. Ita codex Veronensis. Miror Anglos, qui Rigaltianam editionem sequi solent, excudisse futurus. Pessime Reinhartus, qui, repudiata editione Rigaltii, quae bona est, veterem revocavit et scripsit: Privati et furto ac fraudulenter. In libro meo veteri legitur futuros ac fraudolenter. Pamelius existimavit Futurum et Felicissimum esse eumdem hominem. Tanquam delet Oxon. Nos docet Bod. 1.
 
 
-[0307D] {#pl.4.0307d}
+[307D] {#pl.4.307d}
 EPIST. XXXI.--Haec Epistola valde mutila et nihilominus interpolata est in codice sancti Arnulphi Metensis; cui paulo post initium insertum est prolixum fragmentum ex libro de Laude Martyrii, nimirum ab his verbis pag. 343, ut quantum in exprimenda, usque ad secum ipse convolvens. Sed post ista reditur ad epistolam in his verbis pag. 44, habitum nuptiarum non habentem usque ad finem. Praeterea magna pars istius Epistolae disjuncta exstat supra in codice illo post Epistolam XVII, quae data est ad Cornelium et incipit: Et egisse nos.
 I.-- Quamquam . . . sibi. In variis excerptis quae exstant in calce Operum sancti Cypriani in veteri codice, qui fuit olim monasterii Fossatensis, nunc vero meus est, cum illic descriptum sit initium istius Epistolae, sic legitur in titulo: Incipit ad Romanos. Quamquam sibi bene conscius. Et in fine additum est: Explicit ad Romanos. Sed istud falsum esse constat ex tenore ipsius Epistolae, quae certo scripta est a Clero Romano ad Cyprianum, uti etiam adnotatum est in codice Gratianopolitano in fronte Epistolae: Cleri Romani ad Cyprianum. Et tamen Hincmarus in libro de Praedestinatione adversus Gothescalcum pag. 73, citat ex Epistola ad Romanos. Ex quo liquet errorem esse vetustum.
 
 
-[0308C] {#pl.4.0308c}
+[308C] {#pl.4.308c}
 Decretis coelestibus. Hanc lectionem reperi in octo codicibus antiquis. Angli monent in codice Vaticano legi castris coelestibus. Quam lectionem merito ait Rigaltius sibi non placere. De castris coelestibus vide quae notantur ad Epistolam XLIV.
 Dum illas probamus. Infra, Epist. LXXI, pag. 127: Quae salubriter suggeruntur, si sint vera et legitima, ipsa potius nostra ducamus. Quod enim probamus nostrum facimus, ut ait imperator Justinianus in constitutione de Conceptione Digestorum. Item Coelestinus papa, sive quis alius auctor sit collectionis cujusdam quae inter decreta ejus circumfertur, loquens de sententiis sancti Augustini de gratia Christi, ait eas suas fecisse antistites apostolicos cum probarunt. Cassianus, lib. VI de Incarnatione Domini, cap. 9: Repetamus confessionem symboli et tuam. Tua enim quae illius, quia confessionem illius tuam confitendo fecisti. Joannes Saresberiensis in prologo Policratici: Quicquid ubique bene dictum est, 418 facio meum. Idem, Epist. CCXXX: Nonne et omnia nostra facimus quibus nostram impertimur auctoritatem. Rigore Bod. 1. Castris Vat. Et ingenita omit. Lin. Consiliorum haeredes Snir Lin. Operari Lin.
 
 
-[0308D] {#pl.4.0308d}
+[308D] {#pl.4.308d}
 II.-- Navim. Codex sancti Remigii Remensis, navem ecclesiasticae disciplinae illidat. Divionensis et recentior Victorinus, navem Ecclesiae falsos illidat in scopulos.
 Antiqua . . . severitas. Ista, quae addita sunt in editione Manutiana, desunt in antiquis editionibus et in duobus antiquis codicibus. Habentur autem in aliis.
 
 
-[0309C] {#pl.4.0309c}
+[309C] {#pl.4.309c}
 Litterae probaverunt. Postea sequitur in codice sancti Arnulphi fragmentum ex libro de Laude Martyrii. Quam ut debeat Lin. Ruat Lin. Protulit Lin. Bod. 2. Degeneres Lin. Minoris Bod. 1. Tacuisse Lin.
 III.-- Irretientes. In uno libro meo veteri legitur retinentes; in Remensi sancti Dionisii, in retinendis illis diaboli laqueis.
 Mandando. Sic in actis Collationis Carthaginensis inter Catholicos et Donatistas videmus plures episcopos mandasse collegis suis ut suam praesentiam sua pro ipsis subscriptione exhiberent. Sic, ne e longinquo tantum exempla repetantur, Natalis ab Oea sententiam dixit in Concilio Carthaginensi sub Cypriano pro se et pro Pompeio Sabratensi et Dioga Leptimagnensi, qui mihi mandaverunt.
 Non est immunis. Cicero apud Ammianum Marcellinum lib. XXVII: Quid enim interest inter suasorem facti et probatorem? quod sumptum est ex secunda Philippica. Seneca, Troade: Qui non vetuit peccare cum possit, jubet. Et infra: Ad auctorem redit sceleris coacti culpa. Auctor Epistolae ad Celantiam, inter Opera Hieronymi: Quantum enim ad peccati rationem pertinet, nocuit qui et nocere disposuit. Valerius Maximus lib IX, caput 2: Iniquo animo scelus intueri scelus admittere fuit. Arator, lib. II Actuum Apostolorum: Nec poena sequestrat quos par culpa ligat.
 
 
-[0309D] {#pl.4.0309d}
+[309D] {#pl.4.309d}
 Imperavit. Haec lectio videtur optima. Et tamen illam non inveni nisi in uno veteri libro. Caeteri et editiones Pamelianae vetustiores habent impetravit. Pamelius autem mutavit, secutus conjecturam Costerii, quamvis fateatur se ubique legisse impetravit. Sic in Epistola XLIV Codicis Encyclii scriptum est in codice Bellovacensi, quibus impetrare divino judicio, pro imperare. Facilis error, qui admissus est etiam in alio veteri codice ejusdem ecclesiae, in breviario nimirum Liberati cap. 18, ubi pro, nihil impetrantes dimisit, uti habent editiones et tres libri veteres, codex ecclesiae Bellovacensis habet imperantes. Sic apud Fulgentium Placiadem lib. II Mythol., ubi agit de Vulcano et Minerva, legendum est Jupiter imperavit, pro eo quod ibi legitur impetravit. Confirmat lectionem a me retentam in hoc loco Cypriani Lactantius in epitome Divinarum Institutionum cap. 64: Vetus praeceptum est non occidere. Quod sic accipi debet, non tamquam jubeamur ab homicidio tantum, quod olim legibus publicis jubetur, manus abstinere, sed nec jussione interposita nec verbo licebit periculum inferre. Illum enim tormentis subdi oportere cujus consilio atque instinctu alius ad accusationem accesserit pronuntiavit imperator Constantinus in titulo Codicis Theodosiani ad legem Juliam Majestatis. Et apud Julium Paulum lib. V, tit. 23: Mandatores caedis perinde ut homicidae puniantur. Salvianus lib. VII, cap. 19: Potestas quippe magna et potentissima, quae inhibere scelus maximum potest, quasi probat debere fieri, si sciens patitur perpetrari. In cujus enim manu est ut prohibeat, jubet agi si non prohibet admitti. Ennodius lib. I Epist. V: Fecisse scelus creditur qui potuisse facere perhibetur. Pacianus in Paraenesi ad Poenitentiam: Addo etiam non solas manus in homicidio plecti, sed et omne consilium quod alterius animam impegit in mortem. Epistola episcoporum Aegypti ad Leonem imperatorem in capite VII Codicis Encyclii: Postea etiam homicida pene manibus propriis hoc nefas efficiens, et propterea condemnandus, quando agenti qui jubet malum fieri in supplicio proximus est.
 
 
-[0310D] {#pl.4.0310d}
+[310D] {#pl.4.310d}
 Proficere. Ita emendandum esse existimavi, secutus auctoritatem veterum exemplarium et editionum pro eo quod posteriores editiones praeferunt procedere. Sed hanc tamen ultimam lectionem ego me reperisse fateor in duobus libris meis veteribus, in Gratianopolitano et in uno Victorino, tum etiam in editione Manutiana. Codex Remensis sancti Dionysii et Lamonianus habent prodesse, eodem sensu. Hoc evasuri in retinendis illos diaboli laqueos viderentur, quod Lin. Accepta Lin. Bod. 1. Benev. Manut. Oxon. Lips. Facta vulnera Lin.
 
 
-[0311D] {#pl.4.0311d}
+[311D] {#pl.4.311d}
 IV.-- Martyrii honorem. Hoc fragmentum istius Epistolae exstat, ut diximus, in loco non suo in codice sancti Arnulphi. Sarcirent Bod. 1. Illibata dignitate servare Vat. Tradidissent martyris Bod. 1. Occisione Lin. Violat, violat illud Oxon.
 V.-- Et ruinas. Editio Spirensis et tres libri veteres non habent haec duo vocabula. Veneta vetus habet. Duo alii libri veteres praeferunt laqueos pro ruinas.
 Funera. Codex sancti Arnulphi habet vulnera. Quae lectio mihi videtur esse melior; 419 eamque posuissem in contextu, si tum cum hic locus cudebatur habuissem codicem illum. At si quis retinendam putat vocem funera, intelligere oportet mortes, seu potius cadavera mortuorum. Supra in Epistola ad Donatum, p. 3: Viventes in ultroneum funus ornantur. Funus enim frequenter sumitur pro corpore mortuo sive cadavere. Apud Virgilium lib. IX Aeneidos, funus lacerum, id est cadaver dilaniatum, ut Servius intepretatur. Juvenalis in prima Satyra: Ducitur iratis plangendum funus amicis. Statius initio Thebaidos, tumulisque carentia regum funera. Silius Italicus lib. VIII: Fratrisque petebat Mancini stratum sparsa inter funera corpus. Tacitus lib. I Annalium, ut porta triumphali duceretur funus. Ubi vide notas Freinshemii. Epitome Aurelii Victoris in Diocletiano: Funus ejus Galieni sepulchro infertur. Apuleius lib. VIII Metamorphoseon: Funus vero toto feralem pompam prosequente populo deducitur ad sepulturam. Ammianus Marcellinus lib. XVI: Rex Chonodomarius lapsus per funerum strues. Idem lib. XXIX: Funus ejus per Vespillones illatum pullati praecedere honorati quamplures. Item liber XXXI: Imperator diris pavoribus circumseptus, paulatimque insiliens funerum moles, ad lancearios confugit. Julius Capitolinus in Antonino philosopho: Denique prius quam funus conderetur. Optatus Milevitanus lib. II: Unicuique sepulchro sufficit unum funus et clauditur. Hieronymus in Epistola ad Paulinum de Institutione Monachi. Quanti hodie sic vivendo portant sua funera, et quasi sepulchra dealbata, pleni sunt ossibus mortuorum. Idem in Epitaphio Nepotiani: Quem haeredem putavimus funus tenemus. Idem in Vita Malchi monachi: Prosecutus ergo me de monasterio quasi funus efferret. Rufinus lib. I, c. 8, Hist. eccles.: Funera liberorum. Libellus precum oblatus Valentiniano et Marciano AA, a Basso episcopo Ephesino in concilio Chalcedonensi: Super haec etiam multos homines meorum diversis plagis morti tradiderunt, ita ut funera ante januas Sanctae Dei Ecclesiae quidam exponerent. Ubi pro funera auctores editionis Romanae posuerunt in margine cadavera per speciem interpretationis. Sulpitius Severus, lib. II Sacrae Historiae loquens de inventione sanctae Crucis Domini nostri Jesu Christi: Capiunt deinde consilium ut aliquem recens mortuum crucibus admoverent. Nec mora, quasi Dei nutu funeris extincti solemnibus exequiis deferebatur, concursuque omnium feretro corpus eruitur.--funus excussum, et inter spectatores suos adstitit. Comoedia Queroli: Et nos ipsi funus illud nescio quo ferebamus. Sidonius lib. VII, Epist. 17: Sibi maximus honorandi funeris partes ipse praeripit. Idem carmine XVI extremo: Seu mage funeribus mentem distractus humandis. Cassiodorus lib. III, Epist. 19: Areae ad recondenda funera. Acta Concilii Bagaiensis, pereuntium funeribus plena sunt littora. Liberatus cap. 11 loquens de morte Proterii episcopi Alexandrini: Occiditur, laniatur, ejicitur, et funus ejus incenditur; sparguntur et cineres ejus in ventos. Assentior Livineio et Acidalio, qui pro eo quod apud Drepanium in panegyrico Theodosii A. legitur, damnatorum fraena tractassent, putant reponendum esse funera. Animasti Fab. Persecutus Oxon. Armasti Bod. 1. Hanc totam confidentiam Bod. 1. Mederetur Lin. Prius; Ecclesiae disting. Oxon.
 
 
-[0313D] {#pl.4.0313d}
+[313D] {#pl.4.313d}
 VI.-- Ecclesiastico nomini. Ita nos reposuimus editionem Anglicanam et auctoritatem quorumdam veterum librorum secuti. Si quis tamen legere malit nomine, non repugno.
 
 
-[0314C] {#pl.4.0314c}
+[314C] {#pl.4.314c}
 Non momentaneam. Non enim lenta remedia nec segnes medicos expetunt quaedam tempora, ut apud Q. Curtium lib. III de se aiebat magnus Alexander. Sic in Epistola concilii Chalcedonensis ad Imperatores in editione Rustici diaconi legitur: Magnae passiones et medicamenta fortia et medicos indigent sapientes.
 Desiderare. Duo libri veteres habent desiderare debere medicinam.
 Poenitentia. Antea legebatur poenitentiam, eamque lectionem confirmant veteres editiones et septem vetera exemplaria. Nostram, quae videtur esse melior, confirmant tres antiqui codices.
 
 
-[0314D] {#pl.4.0314d}
+[314D] {#pl.4.314d}
 Mittant legatos. Tertullianus in libro de Poenitentia: Presbyteris advolvi et caris Dei adgeniculari, fratribus legationes deprecationis suae injungere. Ut transiliant vetus innom. Spir.
 VII.-- Convivium. Ita scriptum est in editione Morelliana et in tribus antiquis codicibus. Veteres editiones et quinque libri veteres praeferunt convivio. Citari Lin. Non habentium manus Bod. 1. Et tetram Vat.
 VIII.-- Episcopis vicinis. Qui cum viderent diversas esse in Ecclesia Christi opiniones circa lapsos, existimarent autem orienti malo occurrendum esse, Romam commearunt ut de eorum causa tractarent. Causa communis erat, quae commovebat universam Ecclesiam. Sciebant autem illi singulis episcopis incumbere ut provideant ne quid ea capiat detrimenti. Itaque ex compacto Romam profecti, non vero convocati a clero Romano, ut putavit Baronius, Synodum cum presbyteris et diaconis urbicis celebraverunt, ut firmato consilio, quemadmodum scribit in epistola XL Cyprianus, quid circa personam eorum observari deberet consensu omnium statueretur. Hinc collegit Baronius Concilium eo tempore habitum a clero Romano. Ego non contradico quin eo tempore habitum sit Romae Concilium. Certum quippe est Concilium esse cum episcopi congregati in causa religionis consulunt in commune. Et tamen R. P. Harduinus aliter sensit. Concilii enim istius nullam mentionem facit in sua Conciliorum editione, quamvis Binius et Labbeus illud posuissent in suis. Sed quod ait Simon Starovolscius Concilium illud a clero Romano congregatum fuisse ad requisitionem D. Cypriani, merum commentum est.
 
 
-[0315C] {#pl.4.0315c}
+[315C] {#pl.4.315c}
 In suspenso. Sic emendavit Morellius pro eo quod antea legebatur in suspendio. Unus liber meus habet voto suspenso.
 
 
-[0315D] {#pl.4.0315d}
+[315D] {#pl.4.315d}
 Moras possunt. Codex Gratianopolitanus, qui foris possunt dilectionem sustinere. Vetustiores editiones, foris possunt dilatione sustineri.
 Nobis tamen. Codex sancti Dionysii Remensis: Nos autem anxie curavimus.
 Optamus. Unus codex meus vetus habet: Opto te, frater carissime ac sanctissime, semper bene valere et nostri meminisse. Gratianopolitanus: Opto te, gloriosissime ac beatissime Papa, semper in Domino bene valere. Ut in eo Bod. 1.
 EPIST. XXXII.--Haec Epistola in editione Spirensi, in codice Fossatensi, in vetere Compendiensi, in Pithoeano, in Beccensi, in uno Victorino, et in Michaelino inscribitur Epistola prima ad Romanos, in vetere Victorino, in Laetiensi, in Metensi sancti Arnulphi, et in fragmentis Bigotianis; Epistola Cypriani ad Romanos. Melius in recentiore Remigiano et in Divionensi; Epistola beati Cypriani presbyteris et diaconibus Carthaginis. Unus meus vetus: Ad clerum Carthaginensem de his quae ad confessores et clerum Romanum scripserat et de eorum rescriptis. At in alio meo vetere ita scriptum est: Ad presbyteros et diaconos Romae consistentes. In veteri editione Veneta: Ad presbyteros Romae consistentes. Codex Remensis sancti Dionysii: Presbyteris et diaconibus fratribus Romae consistentibus. Ex quodam ergo simili codice emersit lectio Rembolti, Erasmi, et Morellii, quae habet: Presbyteris et diaconibus Romae consistentibus. Pamelius voces Romae consistentibus expunxit, quia ipsi ex ipso contextu constabat non ad Romanum sed ad Carthaginensem clerum has litteras dirigi.
 
 
-[0316C] {#pl.4.0316c}
+[316C] {#pl.4.316c}
 Innotescant. Haec lectio est optima, eamque praeferunt aliquot libri veteres et editiones. At aliam, id est innotescatis, habent etiam aliquot libri veteres et editio Spirensis, tum etiam vetus Veneta. Est autem ea quoque optima. Vide notas ad librum Agobardi de insolentia Judaeorum.
 De per. episcopis. Codex sancti Arnulphi: Sed et si qui peregrini episcopi.
 
 
-[0316D] {#pl.4.0316d}
+[316D] {#pl.4.316d}
 Et ad suos. Reliqua istius Epistolae desunt in eodem codice sancti Arnulphi, et in eorum loco positum est prolixum fragmentum Epistolae XXXI, pag. 42, ab his verbis, vobis sententiam nostram dilucida, usque ad, martyrii honorem.
 Saturo lectori. In editione Manutii legitur Saturo semper lectori, in codice sancti Dionysii Remensi et in Lamoniano, Satyro collegae lectori. Verum hae lectiones non sunt bonae.
 Una et fida. Ita ferme vetera exemplaria. Quaedam tamen habent una fide. Ex quo fortassis colligi posset veram esse lectionem Rembolti, qui edidit una fidei consensio. Hanc vero lectionem retinuerunt Erasmus, Morellius, et Pamelius. Rigaltius mutavit. Mutationem Rigaltii approbavit editio Anglicana. Ego vero eorum opinioni lubenter accedo. Quippe istic non agitur de doctrina fidei, sed de bono disciplinae. Reinharto tamen magis placuit editio Rembolti. Illam confirmant codices Carnotensis et sancti Arnulphi.
 
 
-[0317B] {#pl.4.0317b}
+[317B] {#pl.4.317b}
 Quando convenire. In codice Fuxensi scriptum est, quando in unum, permittente Domino, venerimus. Rufus Lam. Episcopis Bod. 1. Diaconi Ar. Lam. Ebor. NC. 2. Transferre Neap. Lectori nostro Lam. Bod. 2. Una fide Lin. Bod. 1. Fidea NC. 1. Una fida.
 EPIST. XXXIII.--I. Presbyteris . . . . universae. Sic etiam in Epistola sequenti. In margine libri impressi Nicolai Fabri ita scriptum est: Ad presbyteros et diaconos et plebem universam Hipponensem. Ex quo colligi posset hanc Epistolam fuisse encyclicam et missam fuisse ad omnes ecclesias Africanas, eas saltem quae constitutae erant in provincia proconsulari.
 Ordinationibus clericis. Haec est vera lectio. Quidam tamen antiqui codices habent clericorum, sed per speciem emendationis. Etenim in illis scriptum primo fuit clericis, et emendatio posita est supra lineam. In Gratianopolitano et in veteri editione Veneta legitur: In ordinandis clericis. Codex sancti Arnulphi: De ordinandis clericis.
 
 
-[0317C] {#pl.4.0317c}
+[317C] {#pl.4.317c}
 Solemus vos ante consulere. Ista disciplina tumubique recepta erat ut episcopi neminem in clerum adsciscerent nisi cum consensu cleri et plebis; idque semper servabatur, nisi magna aliqua causa subesset festinandi. Quare mirum non est episcopum Romanum qui Novatianum ordinavit presbyterum, cum id fieri clerus universus multique ex populo justam ob hoc causam repugnarent, ab omnibus, ut lib. VI. cap. 31, Hist. eccles. scribit Rufinus, specialem gratiam poposcisse ut sibi hoc de isto uno concederetur. Fuit igitur specialis gratia concessa episcopo a clero et a plebe ut Novatianum ordinaret presbyterum. Et tamen Baronius mirum in modum laudans istic modestiam admirandam Summi Pontificis, cujus cum auctoritas in Ecclesia summa esset, tamen non pro animi arbitrio sed fratrum consensu solitus cuncta facere, quos sibi renitentes videret, non vi ulla aut potestate cogeret, sed submisso animo exoraret. Rhetoricatur istic Baronius, et mores illorum temporum accommodans, ut solet, ad nostros, ad facilitatem boni istius Papae refert specialem gratiam ei factam a clero et plebe, ut manifeste patet ex ea historia. In rebus historicis non speciem expositionis quaerimus, sed fidem, ut utar verbis Quintiliani.
 
 
-[0317D] {#pl.4.0317d}
+[317D] {#pl.4.317d}
 Aurelius . . . . adolescens. Hinc constat hunc Aurelium esse diversum ab eo cujus mentio facta est in Epistola XXII, pag. 31.
 Deo carus. Ita omnia fere vetera exemplaria. In duobus tamen legitur Deo suo carus. Quod Rigaltio melius arrisit. Ego puto aliam lectionem esse meliorem.
 In annis novellus. Mirum non est Aurelium, qui istic dicitur in annis novellus et adolescens, factum fuisse lectorem in ecclesia Carthaginensi, cum videamus apud Victorem Vitensem lib. V cap. 9, plurimos in ea ecclesia lectores infantulos fuisse sub episcopo Eugenio.
 
 
-[0318B] {#pl.4.0318b}
+[318B] {#pl.4.318b}
 In cursu. Ita editiones Morellii et Rigaltii. Angli posuerunt incursu, unica dictione, uti scriptum est in codice sancti Arnulphi et in Carnotensi. Vetus codex ecclesiae sancti Martini Turonensis habet excursu, Corbeiensis ex cursu. Rigaltius retinuit lectionem quae duo vocabula constituit. Et tamen in observationibus suis aliam praetulit, excursum aiens significare prolusionem ad fortius certamen, quod probat auctoritate Vegetii. Cyprianus in libro de Lapsis, pag. 182, ait perfectionis incursu; pro quo codex Fuxensis habet impetu. Incursus alibi quidvis aliud significat, si vera est lectio veterum codicum et veterum editionum epitomes Victoris de Caesaribus, in quibus legitur Augustum, dolore permotum ob exercitum amissum trans Rhenum, cerebri vario incursu parietem pulsasse. Sed haec lectio non placuit Andreae Schotto, qui, insuperhabita ea auctoritate, reposuit incussu. Certum autem est Augustum ea clade adeo consternatum fuisse ut per continuos menses barba capilloque submisso, caput interdum foribus illideret.
 
 
-[0318C] {#pl.4.0318c}
+[318C] {#pl.4.318c}
 Passionis. Ita omnes libri veteres et omnes editiones ante Rigaltianam. Nescio autem unde ille acceperit vocem confessionis, quam istic posuit.
 Quoties. In veteribus libris saepissime scriptum videmus quotiens et totiens, etiam in iis qui continent Opera sancti Cypriani. Cum autem viderem tantum consensum veterum in retinenda scriptura illa, facile adducebar ut ego quoque ita scriberem. Abstinui tamen, ratus veram esse observationem Dionysii Lambini, viri doctissimi, qui in annotationibus suis ad orationem Ciceronis pro P. Quintio monuit debere semper scribi quoties et toties, errorem vero eorum qui posuerunt quotiens et totiens ortum esse ex consuetudine qua utebantur antiquissimi Romani, qui interdum notabant vocalem e, si longa esset, linea tenui et non ita longa, hoc modo, quotiês, totiês, hincque factum esset ut indocti scriptores librarii, cum existimarent lineolam illam vicem obtinere litterae n, scripserint quotiens et totiens. Addit autem Lambinus hanc scripturam jampridem tacito omnium consensu ejectam et explosam esse. Vide etiam quae de hoc argumento scripsit Antonius Augustinus, lib. II Emendationum, cap. 6.
 
 
-[0318D] {#pl.4.0318d}
+[318D] {#pl.4.318d}
 Prompt. ac fortis. Hanc lectionem reperi in undecim codicibus antiquis. Alia habet fortissimus ac promptissimus. De ordinationibus Bod. 1. Ordinandis Pem. Corb. Ordinationibus clericorum Bod. 3. N C. 2. Lin. Probatus est Voss. 2. Et in Deo Oxon. Virtute Lem. Ebor. Lin. Bod. 1. Vicit excursu Corb. Repugnavit Lam. Lin.
 
 
-[0319C] {#pl.4.0319c}
+[319C] {#pl.4.319c}
 II.-- Non de annis suis. Virgilius lib. IX Aeneidos: Ante annos animumque gerens curamque virilem. Nazarius in panegyrico Constantini ait: Ostendisti cursum aetatis non expectandum in festinatione virtutis. Et mox de Crispo, in quo velox virtus aetatis mora non retardata pueriles annos gladiis triumphalibus occupavit. Apud Victorem Vitensem lib. V, cap. 10, mentio est duodecim clericorum infantulorum ecclesiae Carthaginiensis, quos Ariani suis blanditiis avocare non potuerunt a professione rectae fidei, et superiores suis inventi sunt annis. Gravissimis enim tormentis afflicti sunt, et tamen aetas minor non defecit in dolore. Istud ipsum versibus elegantissimis expressit vir cum antiquis comparandus Petrus Cornelius in tragoedia Cidi. Ejus verba merentur hic describi: Je suis jeune il est vrai, mais aux âmes bien nées La valeur n' attend pas le nombre des années.
 Ad pulpitum, id est tribunal ecclesiae, ut infra, Epist. XXXIV, pag. 48, dicet Cyprianus. Ambonem posterior aetas vocavit. Concilium Laodicenum can. 15 ex interpretatione Dionysii Exigui: De his qui debent in ambone, id est in pulpito, psallere. Vide Ciampinum in libro de sacris Aedificiis, p. 15, 52, et in Collectione veterum monumentorum pag. 18. Vide etiam notas nostras ad Capitularia pag. 1147.
 
 
-[0319D] {#pl.4.0319d}
+[319D] {#pl.4.319d}
 Catastam. Vide Victorem Giselinum in notis ad Hymnum Prudentii de martyribus Calagurritanis.
 Gaudium properat. Hieronymus in Epistola ad Demetriadem de virginitate servanda ait omnes per Italiam et Africam, insulas audito sanctae virginis proposito, repletas fuisse hoc rumore, et inoffenso pede gaudia longius cucurrisse. Symmachus lib. I, Epist 32, scribit difficilem esse patientiam gaudiorum. Martialis lib. VIII, epig. 21: Phosphore, redde diem: quid gaudia nostra moraris! Sanctus Leo papa, Epist. 52, ad episcopos Galliae: Nam fratrem Ingenuum nolumus hac expectatione tardari, cum ob hoc ipsum properantius remeare debuerit, ne diutius vobis esset incognita omnium materia gaudiorum. Cassiodorus, lib. IV, Epist. 4: Gaudia semper animos inquietant. Modus enim raro rebus laetis imponitur, qui magis in tristibus invenitur. Nam, ut ait Tertullianus in libro de Pudictia, magis tristiora cunctantur quam laeta. Symmachus, lib. VII, Epist. 1: Longiora enim fiunt quae differuntur. Petronius de Ascylto, Tardum est differre quod placet. Cicero, libro quarto quaestionum Tusculanarum, ponit discrimen inter gaudium et laetitiam. Lactantius, lib. VI, cap. 11: Laetitia nihil est quam profusum gaadium. Hieronymus in caput quartum Epistolae ad Galatas: Gaudium quippe esse aiunt elationem animi super his quae digna sunt exultantis, laetitiam vero effraenati animi elationem quae medium nesciat et in his quoque quae vitio sunt mixta laetatur. Vide Ludovicum Caelium Rhodiginum, lib. V, cap. 33.
 
 
-[0320C] {#pl.4.0320c}
+[320C] {#pl.4.320c}
 Nec moras. Omnis enim nimia longa properanti mora est: ut ait Seneca in Agamemnone. Epistola Heronis ad Leandrum apud Ovidium: Longa mora est nobis omnis quae gaudia differt. Seneca, Hercule furente: Odit verus amor nec patitur moras. Idem, Thebaide: Omitto poenas languidas longae morae. Apuleius, lib. IV Metamorphoseon dixit impatientiam animae. Juvenalis sat. 6: Impatiensque morae silet. Lucanus, lib. VII. Aeger quippe moroe flagransque cupidine regni.
 
 
-[0320D] {#pl.4.0320d}
+[320D] {#pl.4.320d}
 Dominico. In libro de Opere et eleemosynis, pag. 242: Dominicum celebrare te credis. Epist. LXIII, p. 109. Numquid ergo dominicum post coenam celebrare debemus. Vide Acta martyrum Donatistarum in libro secundo Miscellaneorum nostrorum, pag. 61, 63, 64, 66.
 Id est. Ita libri octo veteres. Quidam alii habent idem, alii id enim: errore nimirum librariorum. In Carnotensi hac die. In recentiori Remigiano scriptum est: Dominico legit interim nobis. Interim nobis hac die auspicatus est pacem.
 Dedicat. Id est incipit, incohat, ut palam est. An vero hinc colligi possit Aurelium, cnm ei recitandi Evangelii potestas esset facta, allocutum esse et salutasse populum et pacem et benedictionem Christi Domini fidelibus condonasse, aliis excutiendum relinquo. Vide notas Albaspinei ad concilium tertium Carthaginense. Quam celebrantibus Lam. N C. 1, 2. Lin. Hodie Ebor. Auspicatus est, dum Ebor. Semper add. Pem. Voss. 2. Lam. Lin. N C. 1, 2. Et nostri meminisse Lam. N C. 1.
 EPIST. XXXIV.--In codice 137 bibliothecae Colbertinae sic scriptum est in titulo istius Epistolae: Incipit Epistola sancti Cypriani episcopi de Celerino lectore ad plebem, cujus natalis celebratur tertio Nonas Februarii. Recte. Ejus enim hac die mentio est in martyrologiis. At in ecclesia ejus nomini dicata, de qua mox dicam, festum ejus celebratur die septima Maii. In vetustissimo martyrologio monasterii Gellonensis, cum quo concordat vetus codex monasterii sancti Galli in Helvetia, nominatur eo die Celerinus, sed absque titulo, qui tamen in additionibus ad novam editionem Usuardi vocatur episcopus et confessor. In diocesi Cenomanensi exstat parochialis ecclesia sub nomine sancti Celerini ad Sartam fluvium, media, ut aiunt, via inter Bellum montem et Alenconium. Ibi est prioratus ordinis sancti Benedicti. In chartulario Cenomanensi Majoris monasterii Turonensis, a quo dependet hic prioratus, exstant plures chartae veteres mentionem facientes hujus parochiae sancti Celerini, et in earum una vocatur Serenicus, per errorem, ut opinor. Nam constat ecclesiam illam et castrum in eodem loco situm habuisse semper antiquitus nomen sancti Celerini, uti etiamnum habent. Ex quo colligi facile potest castrum sancti Serenici commemoratum in Historia ecclesiastica Orderici Vitalis esse diversum ab isto, adeoque falli eos qui sumpta auctoritate ex Orderico erroris arguunt scriptores historiarum qui mentionem faciunt belli quod fuit anno 1432 inter Francos et Anglos propter castrum sancti Celerini. In chartulario supra nominato, ut ad id redeam unde digressus sum, reperio donum quod tempore Bartholomaei abbatis fecit Hugo dominus de Brajetello. Dedit autem, annuente uxore sua, consentientibus quoque Gauffredo genero ejus et filia ejus Hervisa, quamdam ecclesiam quam coeperat aedificare in honorem sanctae Trinitatis in parochia sancti Celerini, ipsam ecclesiam sancti Celerini cum omnibus redditibus ad eam pertinentibus.
 
 
-[0322C] {#pl.4.0322c}
+[322C] {#pl.4.322c}
 I.-- Commeatum. Id est commeatum permanendi adhuc aliquantisper in saeculo, ut explicat, et recte, Rigaltius. Hieronymus in Epistola ad Paulam super obitu Blaesillae filiae: Itaque dum spiritus hos artus regit, dum vitae hujus fruimur commeatu.
 Cui plus licuit. Sic distinguendum. Ut autem ita facerem sensus ipse monebat, et auctorem habui ut ita distinguerem codicem 801 bibliothecae Colbertinae et Nicolaum Fabrum, qui sic manu sua emendavit in libro suo impresso. Vide observationes Latini Latinii ad hunc locum. Lectis litteris Oxon. ex multis edd. et codd. Est negaret Rigalt.
 II.-- Inclusus incl. major. Sic Hieronymus in Epistola ad Paulinum de divinae historiae libris, loquens de Platone venundato, ait: major emente se fuit. Vide, lector, scholion Erasmi ad hunc Hieronymi locum: ridebis.
@@ -2663,112 +2662,112 @@ Calcatus. Haec lectio certa est. Et tamen quidam libri veteres habent galeatus.
 Nec oculor. Plautus: Plus valet oculatus testis unus quam auriti decem: Qui audiunt audita sciunt qui vident plane sciunt. Moyses eremita apud Rufinum lib. XI, cap. 6: Numquid potest verior esse fides quae auribus capitur, quam quae oculis pervidetur? Contra Apuleius in initio libri primi Floridorum tradit Socratem in ista re non congruisse cum Plauto et ita convertisse hunc versum: Sed ista referebat ad oculos mentis, ad animi judicia. Vide Lambinum in illud Horatii ex Arte poetica: Segnius irritant animos demissa per aurem Quam quae sunt oculis subjecta fidelibus. Primus ingressus Lam. Ebor. Ben. N C. 1. Admanentibus Corb. Vincentibus . . . victus Ebor. N C. 4. Eminent apparenter Lam. Bod. 1, 3. Gloria cicatricum memoriam Lam. Ebor. N C. 1.
 
 
-[0322D] {#pl.4.0322d}
+[322D] {#pl.4.322d}
 III.-- Per vestigia cogn. Simile quid apud Cassiodorum lib. III, Epist. VI.
 Celerina. Istius Celerinae, ut opinor, mentio exstat in libro primo Victoris Vitensis de persecutione Africana. Item alterius in libro inscriptionum sancti Pauli de Urbe pag. 26. Apud sanctum Augustinum in nova editione sermones 48 et 174 notantur habiti in basilica Celerinae.
 Palmas a Domino. Sic veteres editiones et quidam libri veteres. Atque ego lectionem illam puto esse meliorem ea quae praefert palmas Domini, quamvis ista plurium veterum codicum auctoritate nitatur. Codex Turonensis habet palmas a Deo.
 
 
-[0323D] {#pl.4.0323d}
+[323D] {#pl.4.323d}
 Egnatius. Ita codex Thuanus et aliquot alii. At in aliis vocatur Ignatius. Utraque lectio bona est. Pamelius scribere maluit Ignatius. Sed alia mens fuit Latinio, qui ait eos qui meliorum codicum fidem secuti sunt, et posuerunt Egnatius, recte fecisse. Vide Cotelerium in Epistolam Ignatii martyris ad Ephesios.
 Et dies. Haec desunt in codice 801 bibliothecae Colbertinae. Et puto posse omitti absque ullo incommodo.
 Generosum. Ego non dubito quin haec lectio sit optima. Moneo tamen gloriosum legi in quatuor antiquis codicibus.
 Celsitate. Idem codex Colbertinus, celsitudine. Laurentinus Egnatius Oxon. Congressione Oxon. Palmas Domini Oxon. Anniversarios Pem. Majoris et laudis Lam. Dignitatis soboles Lam. Ebor. NC. 1.
 
 
-[0324D] {#pl.4.0324d}
+[324D] {#pl.4.324d}
 IV.-- Profici. Retinui hanc lectionem, quamvis antiquiores editiones et sex antiqua exemplaria praeferant proficisci, quia ista nititur auctoritate plurium veterum librorum et editionum. Inveni enim illam in septem codicibus antiquis. Neutra autem bona est. Conjici posset legendum esse praefici. Sed haec constructio non esset latina. Melius scriberetur promoveri. Verum omnes libri veteres et omnes editiones repugnant.
 Aurelio. De cujus ordinatione actum est in Epistola superiore. Celebritate Pem. Proficisci Bod. 3. Possit Pem. Voss. 2. Et fidei Lam. NC. 1. Ebor.
 V.-- Fraternitatis secta. Ita codex Pithoeanus. Editiones vulgatae, quibus consentiunt alii libri veteres, habent fraternitas sectata. Verum nostram lectionem esse meliorem satis constat, praesertim cum sumpta sit ex codice veteri antiquitus emendato in urbe Roma a quodam Justino, ut adnotatum est in calce Epistolae in codice Pithoeano.
 Divisiones mensurnas. Multum variant libri veteres in hoc loco. Quidam enim praeferunt divisiones mensurnas, alii divisiones menstruas, divisiones mensuras, divisiones mensuriae, divisiones mensurae. Hadrianus Saravia maluit menstruas. In humilitate Bod. 1. Sectata Oxon. Sortita Bod. 3. Menstruas Pem. Lam. Aequales Bod. 1. Ebor. NC. 1.
 
 
-[0325C] {#pl.4.0325c}
+[325C] {#pl.4.325c}
 EPIST. XXXV.-- Numidicus presbyter. Retinui lectionem vulgatam. Vox presbyter deest in duobus antiquis codicibus. Adscribit illum Cyprianus numero presbyterorum Carthaginensium. Quod sane efficere nemo posse videtur nisi episcopus. Quare mirum videri potest quod ait Cassianus collat. IV, cap. 1. Danielem, diaconum Paphnutii presbyteri, promotum ab eo fuisse ad honorem presbyterii, nulla episcopi mentione. Verum satis commode ad hunc locum commentatur Alardus Gazaeus, non fuisse Danielem promotum a Paphnutio, sed missum ad episcopum ut ab eo promoveretur. Exempla sequentium temporum allata a Gazaeo fuerunt.
 
 
-[0325D] {#pl.4.0325d}
+[325D] {#pl.4.325d}
 Presbyteror. Aliae editiones et tria exemplaria vetera habent presbyterii Carthaginensis. Quae lectio bona quoque est. Sed ea quam ego posui, quam inveni in pluribus antiquis codicibus, mihi videtur esse melior.
 Martyr. numerum. In codice Thuano et in Fuxensi scriptum est martyrem verum. Sed haec lectio non est bona. Gratianopolitanus habet: Bonos martyres et veros lapidibus et flammis necatos ante se misit.
 Concrematam. Codex Lamonii, omnino crematam.
 A comitibus. Tria exemplaria vetera praeferunt ex comitibus, quod idem est. Ait enim Cyprianus Numidicum remansisse seu superstitem fuisse comitibus seu sociis martyrii sui, eo modo quo Dominus episcopus Antiochenus remansit ab orthodoxorum depositione, uti diximus in praefatione nostra ad concilium Chalcedonense cap. 37. Vide rursum quae notamus ad librum de Oratione dominica.
 
 
-[0326C] {#pl.4.0326c}
+[326C] {#pl.4.326c}
 Presbyter. nostr. Hanc lectionem reperi in octo codicibus antiquis et in editionibus quae antecesserunt Pamelianam. Pamelius maluit presbyterii nostri. Presbyterium lapsum non est, sed presbyteri quidam. Lectio itaque nostra melior est.
 Cum Deus permiserit. In quibusdam vetustis exemplaribus et editionibus legitur cum tempus permiserit.
 Regionis. Antea legebatur religionis. Hanc emendationem, quae est optima, inveni in duobus libris antiquis. Notum est autem urbes fuisse divisas in regiones. Amplior autem locus regionis recte dicitur, non vero religionis. Apud Lactantium, lib. II, c. 18: Non in una potius sed in summa religione quaerendus est. Pro quo quidam libri veteres habent regione. Item lib. IV, cap. 27, per diversa regionum; pro quo codex Bononiensis a Thomasio laudatus praefert religionum. Lectio tamen quae habet religionis potest habere bonum sensum. Mandandum Lam. Ebor. Bod. 2. Confessionis muneri NC. 2. Confessionis et virtutis ac fidei honore Ebor. Lin. Gloriosum martyrem Ben. Ver. Lam. Ebor. Lin. Bod. 1, 2. Ante praemisit Ben. Igne crematam NC. 2. Prope modum relictus. Denique dum Ben. Et retractus et vix Ver. Manut. Refocillatus remansit invitus Bod. 1. Presbyterii nostri copiam Oxon. presbyterorum nostram copiam Lam. Ebor. Lin. Bod. 1.
 
 
-[0326D] {#pl.4.0326d}
+[326D] {#pl.4.326d}
 EPIST. XXXVI.--Haec epistola est ejusdem argumenti cum quinta, consule.
 Ostendere. Per visionem, in somno. Modus loquendi frequenter usurpatus a Cypriano.
 Aut laetius . . . crescere. Haec desunt in antiquis editionibus. Hunc ergo hiatum supplevit editio Manutii, aut laetius quam illic ubi me Dominus esse decrevit. Morellius autem sic: Ubi me Deus et credere voluit et crescere. Putavit autem Pamelius illos ita supplevisse ex ingenio. Frustra. Ea enim quae Morellius posuit exstant in uno codice Vaticano et in tribus aliis antiquis a me visis, nisi quod in uno eorum, in Fuxensi nimirum, scriptum est secedere pro credere.--Crescere. Caelestinus papa ad episcopos per Viennensem et Narbonensem provincias constitutos: Non mirum si contra ecclesiasticum morem faciunt qui in Ecclesia non creverunt. Assentior autem illustrissimo episcopo Oxoniensi existimanti Carthaginem intelligi in hoc loco, ubi Cyprianusprimo credidit in Christum, ubi baptizatus est, ubi crevit, factus illic episcopus.
 
 
-[0327C] {#pl.4.0327c}
+[327C] {#pl.4.327c}
 De quantitate mea. Vide Notas ad postremam partem epistolae sextae pag. 393.
 Laborantes. Pauperes, indigentes, quos Constantinus imperator in l. III, et VI, Codicis Theodos. De episcopis et clericis ait ecclesiarum divitiis sustentari debere. Augustinus in Sermone decimo de Verbis Domini laborantes dixit pro indigentibus, itemque Graecus episcopus Massiliensis ad Ruricium Lemovicensem scribens. Symmachus, lib. IV, Epist 18 Interea laborantium murmur est. Vide supra, pag. 391. De fratribus satisfiat S. Mich.
 
 
-[0327D] {#pl.4.0327d}
+[327D] {#pl.4.327d}
 EPIST. XXXVII.--In veteri codice sancti Lamberti Laetiensis ita scriptum est in titulo istius Epistolae: Cyprianus ad clerum quod non posset temere Carthaginem venire, ut his confessoribus qui in carcere sunt constituti humanitas omnis praebeatur. In Compendiensi vero: Incipit ad clerum eo quod non posset temere Carthaginem venire propter corpora quae in Carthagine reddiderunt. Ista ponebantur pro captu et ingenio veterum librariorum.
 I.-- Perseveraverunt. Quidam libri veteres, et ii quidem optimi, habent pervenerunt. Suae deest in Oxon. Potuit Bod. Sicut scriptum est addit Oxon., ex Bod. 1. Dicit Dominus deest in Oxon. Salvabitur Bod. 1. Cum voluntate et confessionis nomine in carcere accidit Impr. Bod. 1.
 
 
-[0328C] {#pl.4.0328c}
+[328C] {#pl.4.328c}
 II.-- Dies eorum. Tertullianus in libro de Corona: Oblationes pro defunctis, pro natalitiis annua die facimus. idem in libro de Exhortatione castitatis mentionem facit oblationum quae fiebant pro defunctis et eorum spiritu. Vide scholia viri doctissimi Jacobi Billii ad Orationem Gregorii Nazianzeni in laudem Caesarii fratris et Euchologium Goaris, pag. 143.
 Tertullus. Quia sanctus Cyprianus istic ait Tertullum sibi significasse dies quibus martyres ad immortalitatem gloriosae mortis exitu transierant, existimarunt Angli Tertullum artem notariam didicisse sub Cypriano rhetore, quem constare satis putant eam artem scisse, et notis usum esse ad acta martyrum excipienda. Verum non agitur in hoc loco de actis martyrum excipiendis, ubi notae poterant esse necessariae, sed tantum 426 de significatis diebus quibus Martyres excesserant. Quod sane facile fieri potest absque usu notarum. Quare non bene ex hoc loco collegerunt Angli munus describendi acta martyrum concreditum fuisse Tertullo in persecutione Deciana. An vero Cyprianus scierit artem notariam, aliis examinandum relinquo. Alius Tertulli diaconi Ecclesiae Romanae mentio extat in nova nostra collectione Conciliorum pag. 1464, tempore Symmachi papae. Eadem porro tempestate vivebat alter Tertullus civis Romanus, qui filium suum Placidum tradidit in disciplinam sancto Benedicto.
 
 
-[0328D] {#pl.4.0328d}
+[328D] {#pl.4.328d}
 Immortalitatem. Codex Fuxensis, ad immortalitatis gloriosae palmam mortis exitu transeunt. Salustius in Jugurtha: Etenim nemo ignavia immortalis factus.
 
 
-[0329C] {#pl.4.0329c}
+[329C] {#pl.4.329c}
 Adacti. Ita plerique libri veteres et editiones. Morellius posuit adjecti, quam lectionem ego inveni in libro Gratianopolitano. Angli scripserunt victi ex fide codicis Bodleiani. Eamdem ego lectionem reperi in septem codicibus antiquis. Et tamen praefero veterem.
 
 
-[0329D] {#pl.4.0329d}
+[329D] {#pl.4.329d}
 Pauperibus. Vetus codex Remigianus habet fratribus. Pro certa sollicitudine Ver.
 EPIST. XXXVIII.--Haec epistola primum prodiit in editione Manutiana. Duo porro vetera illius exemplaria habuerunt Angli, unum ex bibliotheca Vaticana, aliud ex Bodleiana. Ego illam contuli cum quatuor antiquis; quorum unum extat in bibliotheca sancti Dionysii Remensis, aliud, quod fuit olim collegii Fuxensis, extat nunc in Colbertina, tertium in mea: quartum habui ex urbe Gratianopolitana.
 I.-- Expungeretis. Matricula necessitatum continebat nomina personarum egentium. Cujus ergo necessitas beneficentia fratrum sublevabatur, ejus et nomen expungebatur. Sic beneficentia necessitatem et cum necessitate nomen egentis expungebat. [RIGALT.]
 
 
-[0330C] {#pl.4.0330c}
+[330C] {#pl.4.330c}
 Additamento. Codex Fuxensis, exercere addidit tamen tamquam sua satis esse desideria. Meus, exerceret, addidi tamen tamquam sua satis essent.
 
 
-[0330D] {#pl.4.0330d}
+[330D] {#pl.4.330d}
 Accesserant. Codex sancti Dionysii, arcessebantur.
 In morte. Ita veteres libri. Manutius, Morellius, et Pamelius maluerunt in monte. Ita etiam Angli, tamenetsi moneant in codice Vaticano scriptum esse in morte. Nescio autem quem istic montem apud Carthaginem comminiscatur Pamelius. Et tamen Rigaltius multum approbavit ejus opinionem. Vide quae idem Rigaltius de monte Bellonae scribit in addendis ad observationes suas in Tertullianum pag. 127. Baronius anno 254 legit in monte, et hinc repetit originem Montensium sive Donatistarum. Vide notas nostras ad caput 11 Lactantii de Mortibus Persecutorum et ad acta purgationis Caeciliani. Fraudes suas Bod. 1. A pastore oves separare et filios a parente secernere Bod. 1. Illi Rig. Diligentiae vestrae Bod. 1. Sic edd. et Vat. In monte Manut. Morel. Pamel. Oxon. Lips.
 
 
-[0331B] {#pl.4.0331b}
+[331B] {#pl.4.331b.2}
 II.-- Augendus. Hic homo confundendus non est cum Augendo confessore cujus mentio est in Epistola XLVIII, pag. 62.
 Carthaginem. Fuit nuper vir quidam doctus et eruditus qui locum istum existimans esse mendosum censuit hanc vocem esse amovendam ab hoc loco et scribendum esse Romam. Et sane argumenta ejus ita fortia sunt et valida ut necessaria videatur haec emendatio, quamvis omnes editiones et omnia vetera exemplaria, ut ipse annotat et verum est, habeant Carthaginem. Quae sententia hinc quoque confirmari posse videtur quod epistola ista scripta est in initiis schismatis Felicissimi, qui de Romano itinere cogitabat, ut in Epistola LV, pag. 85, docet Cyprianus. Et ideo operae pretium videbatur illum praevenire et admonere clerum Romanum ne se decipi ac falli sineret fraude et perfidia hominis scelerati.
 
 
-[0331C] {#pl.4.0331c}
+[331C] {#pl.4.331c}
 EPIST. XXXIX.--Hanc epistolam, cujus duo tantum vetera exemplaria habui, unum ex bibliotheca mea, aliud ex urbe Gratianopolitana, primum prodiit ex typographia Manutii. Variae sunt autem opiniones ad quem vel ad quos scripta sit. Ego non dubito quin sit Caldonii reddentis Cypriano rationem eorum quae ab eo et aliis vicariis collegis suis gesta fuerant adversus Felicissimum et socios ejus. Itaque optima est lectio librorum qui habent debuisti. Solus enim Caldonius scribit nomine suo et collegarum suorum. Arbitror 427 autem litteras scriptas ad clerum Romanum habuisse aliam formam et explicasse latius, ut par erat, causam Felicissimi, addita porro fuisse nomina eorum qui se Felicissimo junxerant, uti Cyprianus praescripserat. Hanc meam opinionem confirmat codex Bodleianus ab illustrissimo episcopo Oxoniensi laudatus, in quo epistola ista dicitur scripta ad Cyprianum. Caeterum assentiri non possum iis qui putant illam esse tabellam publice affixam et propositam in ecclesia Carthaginiensi. Est enim certo epistola Caldonii. Istud tamen non impedit quin aliquid simile publicatum sit in ecclesia.
 
 
-[0331D] {#pl.4.0331d}
+[331D] {#pl.4.331d}
 Extorribus. Veteres libri et editio Manutii istic et paulo post habent extorrentibus. Quae lectio confirmari potest ex iis quae observata sunt supra ad Epistolas XIV et XVIII.
 Sarcinatricem. Salmasius ad scriptores Historiae Augustae, pag. 408, scripsit farcinatricem, forte errore typographi. Nonius Marcellus: Sarcinatricis, non, ut quidam volunt, sarsitricis, quasi a sarciendo, sed magis a sarcinis, quod plurimum vestium sumant, Varro onos lyras: Homines rusticos in vindemia incondita cantare sarcinatricis in machinis.
 
 
-[0332C] {#pl.4.0332c}
+[332C] {#pl.4.332c}
 Annotatione. Id est subscriptione. Vide novam nostram collectionem Conciliorum, pag. 1011, 1090.
 Debuisti. Ita editio Manutii et libri veteres. Morellius et Pamelius posuerunt debuistis, itemque editio Anglicana. Sed ista lectio non est bona. Epistola enim est Caldonii scribentis, ut dixi, nomine suo et collegarum suorum ad Cyprianum. Rigaltius, tamenetsi posuerit in contextu debuistis, in observationibus censet legendum esse debuisti.
 Budinarium. Vetus liber meus habet budianarium. At Salmasius in loco mox laudato censet reponi debere butinarium a voce Graeca βουτίνω apud Hesychium, et inde dictum butinum, quod acetabulum significat. Si ea conjectura esset certa, facile amplecterer opinionem Salmasii, cum Quintilianus, lib. I, cap. 4, scribat quamdam cognationem esse inter litteras t et d, ac propterea facile existimarem Cyprianum heic loqui de artifice acetabulorum sive lagenarum, ut interpretatur Cangius, id est parvorum vasorum in quibus reponuntur olea, vina, et alia liquida, praesertim cum voce butina utatur Joannes Damascenus a Cangio citatus. Plinius, lib. XXI, cap. 34, scribit, cum acetabuli mensura dicitur, significari heminae quartam partem, id est drachmas quindecim. Illustrissimus episcopus Oxoniensis contendit legendum esse istic apud Cyprianum burdonarium, qua voce significari mulionem ait. Sed haec conjectura mihi non probatur, cum nihil in verbo budinarium extet ex quo ea sumi possit, praesertim cum burdonarii nuspiam reperiantur apud auctores linguae Latinae. Si genus illud farciminis quod nos vocamus bodinos fuisset olim in Africa et vocabulum accedens ad nostrum vulgare deprehendi posset in aliquo veteri scriptore, absoluta res esset. Verum nihil istiusmodi reperio.
 
 
-[0332D] {#pl.4.0332d}
+[332D] {#pl.4.332d}
 EPIST. XL.--I. Virtius. Ita scripsi, secutus editionem Manutii, et quia ita scriptum vidi in multis codicibus antiquis. Quaedam editiones et quidam libri veteres habent Briccius. Ista sunt levioris momenti. Et tamen erant annotanda.
 
 
-[0333C] {#pl.4.0333c}
+[333C] {#pl.4.333c}
 Ecclesiasticae administrationi. Quidam libri veteres habent ecclesiasticae disciplinae administrationi.
 Praebeant. Codex Fuxensis praestent.
 Quorumdam presbyterorum. Nominantur in Epistola LV, pag. 84, quam consule.
@@ -2776,28 +2775,28 @@ Conjurationis. Agitur heic de causa Felicissimi, ut patet etiam ex his quae sequ
 Veterem contra nos. Cum Pontii diaconi testimonio constet quosdam se opposuisse electioni Cypriani, hinc colligi posse videtur Felicissimum fuisse ex illorum numero, et fortasse principem illius factionis.
 
 
-[0333D] {#pl.4.0333d}
+[333D] {#pl.4.333d}
 Renovant. Revocavimus antiquam lectionem, quae nititur auctoritate plurium veterum librorum. Rigaltius posuit revocant, quia ita scriptum invenit in Fuxensi. Ea vero lectio extat etiam in Michaelino et in Lamoniano. Caeteri et editiones Rigaltiana antiquiores habent uti nos reposuimus. Et tamen Angli maluerunt sequi editionem Rigaltii, 428 nullum interim istius suae opinionis testimonium referentes ex libris veteribus, immo plura adducentes in favorem antiquarum editionum Reinhartus quoque retinuit editionem Rigaltii.
 Ignoscentibus. In uno codice Anglicano scriptum est ignorantibus. Quo etiam modo in margine libri sui impressi scripsit Nicolaus Faber.
 Pependerunt. Non admonerem omnes antiquas editiones et omnia fere vetera exemplaria praeferre hanc lectionem, nisi Rigaltius edidisset rependerunt. Quae sane lectio nititur auctoritate codicis Veronensis et illius quem habui ex monasterio sancti Eligii Attrebatensis.
 
 
-[0334C] {#pl.4.0334c}
+[334C] {#pl.4.334c}
 Ultro. Codex sancti Arnulphi habet ipsi. Viritus MR. Thu. Ministeriis Lam. Ebor. NC. 1. Thu. Mich. Perficit Rigalt. Vict. Perfert Bod. 3.
 II.-- Contra sacerdotium. In uno codice Vaticano et in Lamoniano legitur adversus dispositionem Domini et contra sacerdotium Dei. Ubi admoneri convenit hanc lectionem non reperiri in codice Thuano, neque in Fossatensi, in quibus Angli dixerunt eam extare. Nunc apparebit Lin. Provectis Vic. Fat. Profectio Thu.
 III.-- Subruerent. Ita omnes libri veteres et editiones Rigaltiana antiquiores, si tres priores excipias, in quibus legitur obruerent. Solus ex codicibus a me visis Fuxensis habet subverterent. Scio tamen ita quoque scriptum fuisse in Veronensi. Verum alia lectio mihi magis placet, eam porro liquet adjuvari ex lectione antiquarum editionum.
 
 
-[0334D] {#pl.4.0334d}
+[334D] {#pl.4.334d}
 Gracilia. In codice Veronensi et in uno Anglicano scriptum est fragilia. Sic etiam scripsit Nicolaus Faber in margine libri sui impressi. In codice Lamonii legitur gracilium, tanquam si istud referendum esset ad fratres.
 Clericis urbicis. Id est Romanis, quia Urbis vocabulo olim intelligebatur Roma Gentium domina, ut ait Quintilianus, lib. VI, cap. 3, et lib. VIII, cap. 12. Optatus lib. I: Zephyrino urbico, et lib. II, urbica commoratio; et apud Victorem vitensem, lib. I, c. 8, urbici captivi . . . Vide Heriberti Rosweydi notas in D. Paulinum pag. 745. In praefatione symboli editi in concilio Toletano primo legitur cum praecepto Papae urbis Romae Leonis. At in tribus antiquissimis et praestantissimis codicibus manuscriptis, uno illustrissimae ecclesiae Lugdunensis, altero qui fuit Leidradi Archiepiscopi Lugdunensis, et censetur nunc in bibliotheca Seguieriana, tertio bibliothecae Colbertinae, in quibus continetur vetus collectio canonum facta, ut opinor, paulo post concilium Toletanum duodecimum; in tribus inquam codicibus illis deest vox Romae, et legitur simpliciter cum praecepto Papae Urbis Leonis. Extat Hieronymi Epistola ad Paulum urbicum, quae incipit, Nudius tertius, et in Epistola Augustini ad Casulanum legitur sermonem cujusdam urbici. Apud Burchardum, lib. III, cap. 226; Juonem, par. III, cap. 270; et Gratianum, dist. 2, de consecrat., reperitur quoddam decretum ex concilio urbico quod sic habet: In altari in quo episcopus Missam celebravit, presbyter eodem die aliam celebrare non praesumat; quod etiam reperitur in canone decimo synodi Autissiodorensis sub Aunachario. Et tamen non semper verum est vocabulum urbici significare civem Romanum. In Epistola quippe Evodii ad Augustinum civis quaedam cujusdam oppidi Africae vocatur urbica id est civis illius loci: Sed ecce post biennium quaedam vidua honesta urbica de Frigentibus.
 
 
-[0335D] {#pl.4.0335d}
+[335D] {#pl.4.335d}
 Trans mare. Id est Romam. Inde appellationes transmarinae postea vetitae in codice canonum ecclesiae Africanae, et ut episcopi Africae trans mare non proficiscantur nisi consulto primae sedis episcopo; quod et ipsum confirmatum est a papa Innocentio. Etiam transmarina judicia prohibita. Vide codicem canonum ecclesiae Africanae, cap. 23, 25, 56, 94. Allectare Bod. 1. Thu.
 
 
-[0336C] {#pl.4.0336c}
+[336C] {#pl.4.336c}
 IV.-- Quem tanto amore. Codex sancti Eligii Attrebatensis, quem tanto honore et amore fecistis. Fuxensis, tanto ardore, pari dolore. Ubi videtur legendum pari honore. Vide Pontium diaconum ubi agit de electione Cypriani.
 Paci et tranquillitati. Omnes fere libri veteres habent pacem et tranquillitatem.
 Videatur. Codex Lamonii videamur. Ministerium Nic. Fab. Nos affectat Lam. affecerat Ebor. NC. 1. Magisterium Thu. Nec Pem. Bod. 3. Voss. 2. Lam. Thu. Foss. Vict.
@@ -2805,23 +2804,23 @@ V.-- Cancer. Duo libri veteres praeferunt cancerem, alii quatuor, canorum. Micha
 Super petram. Veteres editiones et XVII libri veteres ita scribunt. Manutius posuit Petrum. Atque eam lectionem retinuit Pamelius, testatus tamen aliam reperiri in codicibus antiquis. Hinc propagata est, in posteriores editiones, etiam in Anglicanam. 429 Sane verum est quod adnotat Pamelius alibi frequentissime Cyprianum dicere Ecclesiam esse fundatam super Petrum, adeoque mirum non esse si etiam istic eo modo loquatur. Ego non disputo an Ecclesia fundata sit super Petrum. Id enim scio sensisse Cyprianum. Sed aio istic retinendam esse lectionem quam major veterum librorum numerus et veteres editiones praeferunt. Petram quippe fuisse Christum et super hanc petram fundatam esse Ecclesiam nemo ambigit. Qua de re vide quae notamus infra ad librum de Unitate Ecclesiae. Caeterum ex prava lectione quae irrepsit in hunc locum potuit auctor Epistolae II Pelagii II ad episcopos Istriae accepisse quod scripsit, qui Cathedram Petri, super quem fundata est Ecclesia, deserit.
 
 
-[0336D] {#pl.4.0336d}
+[336D] {#pl.4.336d}
 Interficietur. Haec vox deest in antiquis editionibus et in omnibus antiquis codicibus quibus usus sum. Scio tamen illam fuisse in Veronensi et in Neapolitano uno. In codice Lamonii scriptum est morietur, eodem sensu. In uno meo vetere legitur, ut errare te faceret a Domino tuo, et caetera. Ex quo facile est colligere addenda fuisse nonnulla in hoc loco. Itaque cum plura addenda fuerint, non sufficiebat addere vocem interficietur aut morietur. Erasmus primus scripsit interficietur. Addendus autem erat integer locus ex capite XIII Deuteronomii, aut edendus ut exstat in veteribus libris, omissa voce illa.
 
 
-[0337D] {#pl.4.0337d}
+[337D] {#pl.4.337d}
 A Domini viis. Haec est lectio multorum veterum exemplarium et editionis Manutianae.
 Pereant sibi soli. Nescio an sit praeferenda lectio unius ex vetustis codicibus bibliothecae regiae, in quo legitur pereant illi soli.
 Nunc secundum. Ita editio Manutii et septem libri veteres. In recentiore Remigiano, et secundum. Male in Sorbonico nec, in Eligiano non. In antiquis editionibus et in sex antiquis codicibus scriptum est olim secundum Dei judicia. In Ecclesia lapsos Vict. De Ecclesiae communione NC. 1. Precibus quas Ver. nostris Rig. Dominicis Pem. Bod. 1. Nostra Nic. Fab.
 VI.-- Ruina una. Ita XVI libri veteres et editio Manutiana. Veteres editiones et tria exemplaria vetera habent ruina sua.
 
 
-[0338C] {#pl.4.0338c}
+[338C] {#pl.4.338c}
 Non acquiescit sanis verbis. Sex libri veteres, non acquiescit sanis sermonibus. Sic etiam in editione vulgata Epistolae sancti Pauli ad Ephesios.
 Discede ab hujusmodi. Ita scriptum vidi in XIV exemplaribus antiquis. Reliqua multum variant.
 
 
-[0338D] {#pl.4.0338d}
+[338D] {#pl.4.338d}
 Contumaciae. Ita etiam Epist. LXIV, pag. 112; et in libro de Unitate Ecclesiae, pag. 202. Vide Annotationes Erasmi ad hunc locum Pauli. Muneris Lin. Tumore Erasm. Non sit quod dec. vos. in verb. non pravitatis eorum incipiatis esse participes Nic. Fab. Revocare Vict. Foss.
 VII.-- Nunc est fratres. Veteres editiones habent. Nunc curandum est fratres. Editio Manutiana expunxit vocem curandum. Ea vero deest in quinque antiquis exemplaribus, et videtur esse ex glossemate.
 Repraesenter. Quatuor libri veteres habent repraesentem me.
@@ -2831,7 +2830,7 @@ Concesserit. Codex Fuxensis, consenserit.
 Misericordiam. Codex Laetiensis, clementiam. Sed postrema ista pars deest in codice sancti Arnulphi. Et qui Pem. Voss. 2. Bod. 1, 2. Lam.
 
 
-[0339D] {#pl.4.0339d}
+[339D] {#pl.4.339d}
 EPIST. XLIV.-- Nicostrato. Diacono Ecclesiae Romanae, ut notat Pamelius. Erat ille socius Maximi, quem supra ad Epistolam XLI, diximus ad Ecclesiam esse reversum. Nicostratus tamen non rediit, sed factus est episcopus in Africa factione Novatianorum.
 Contra ecclesiasticam. Duo libri veteres habent divinam. Quidam alii neque ecclesiasticam habent neque divinam. Gronovius, cap. 14 Observationum suarum in scriptoribus ecclesiasticis, ait sibi magis placere quod erat in membranis, contra dispositionem Dei.
 Alium episcopum. Novatianum, qui Sedem apostolicam invasit post electionem Cornelii. Vide Epistolam. II, Paciani ad Symphronianum et Henrici Valesii annotationes ad librum VI Eusebii cap. 43.
@@ -2839,504 +2838,504 @@ Consensisse. In antiquis editionibus et in veteri libro sancti Eligii Attrebaten
 Ecclesiam aliam. Quidam libri veteres habent alteram, eodem sensu.
 
 
-[0340D] {#pl.4.0340d}
+[340D] {#pl.4.340d}
 Corpus unum. Vox unum, quae certe necessaria non est, et omitti potest absque ullo incommodo, deest in codice Gratianopolitano.
 Ad matrem revertamini. Uti eos fecisse diximus ad Epistolam XLI.
 Nec putetis. Duodecim codices antiqui nostri et sex Anglicani habent Nec potestis.
 Domestica castra. Quamvis sciam Juvenalem satyra 10 dixisse castra domestica, ego istic mallem castra dominica, ut dicit ipse Cyprianus in Epistola LIV, p. 77. Prosper, lib. II de Promissionibus et Praedictionibus Dei, cap. 6: Sic in toto leprae macula vitiati a castris dominicis etiam ipsi pulsi sunt. Acta martyrum Donatistarum in libro II miscellaneorum nostrorum, pag. 57: Ubi quisque hostem repererat, castra illic dominica collocabat. Nicolaus Papa I, Epist. VII: Ex laicis subito in dominicis castris impetu irrepere. Cyprianus dixit spiritalia castra in Epistola ad Donatum, pag. 6: alibi saepe castra Christi et castra coelestia. Lucifer Calaritanus in libro Quod moriendum sit pro Dei filio: Nisi e castris diaboli ad exercitum in coelestibus castris constitutum feceris transitum.
 
 
-[0341D] {#pl.4.0341d}
+[341D] {#pl.4.341d}
 434 Nostram fraternitatem. Ita vetus editio Spirensis et aliae. Remboltus posuit vestram, eaque lectio consentientes habet XVIII libros nostros veteres et septem Anglicanos. Utraque lectio bona est. Catholicae veritatem Lam. Bod. 2. Nec potestis Lam. Ebor. Lin, NC. 1, 2. Vestram Ben. Neap. Lam. Ebor. NC. 1, 2.
 439 EPIST. L.-- Quod nos habito. Certum est constructionem hujus periodi non congruere. Eam tamen talem exhibent omnes libri veteres et omnes editiones ante Pamelianam. Pamelius expunxit vocem quod absque auctoritate, ea opinor de causa quod constructio peccabat adversus regulas grammaticae. Sed ista ratio non sufficit. Extant enim quandoque in melioribus auctoribus, etiam in Cicerone, paria peccata. Exemplum insigne refert sanctus Augustinus, lib. II de Doctrina Christiana cap. 13, ubi sic legitur: Illud etiam quod jam auferre non possum de ore cantantium populorum, super ipsum autem floriet sanctificatio mea, nihil profecto sententiae detrahit. Auditor tamen peritior mallet hoc corrigi, ut non floriet, sed florebit diceretur. Nec quicquam impedit correctionem nisi consuetudo cantantium. Sane Hieronymus in quadam Epistola ad Augustinum de se testatur incurrisse se in gravem reprehensionem quia in capite quarto Jonae emendaverat locum, 440 ut sibi videbatur, vitiosum, et lectionem substituerat quam putabat esse meliorem. Posset tamen in hac Cypriani Epistola reponi fecimus pro fecisse, cum plerique codices Anglicani praeferant eam lectionem. Quod nos Lam. Ar. Ebor. Bod. 1, 2. NC. 1. Fecimus Lam. Ar.
 
 
-[0343C] {#pl.4.0343c}
+[343C] {#pl.4.343c}
 440 EPIST. LI.--I. Christus parasset. Ita plurimi libri nostri optimi. Alii quidam et veteres editiones Pameliana antiquiores habent Christi Ecclesia parasset. Coeleste et spiritale gaudium Lin. Hujus fidei Ar. Lam. NC. 1. Ebor. Dominicam pacem Lam. Bod. 2. MR. Ar. NC. 2. Ebor. Mic. Evangelii ac Ben. Bod. 1. Ver. Evangelica Ar. Lam. Ebor. NC. 1. Bod. 2. Ingressione Ar. Postquam vos enim Ver. Recessisse Ar. Lam. Ebor. NC. 1.
 III. Zizania. Quidam codices heic et paulo post habent zizaniam. Gratianopolitanus: Nam etsi videtur in Ecclesia esse zizania. Avenas pro zizaniis dixerunt Tertullianus et Symmachus. Ita etiam putasse videtur Hyeronimus in Dialogo adversus Luciferianos. Non solum in Ecclesia, inquit, morantur aves, nec mundae tantum aves volitant, sed frumentum in agro seritur et inter nitentia cultu lappoeque et tribuli et steriles dominantur avenae.
 
 
-[0343D] {#pl.4.0343d}
+[343D] {#pl.4.343d}
 III.-- Frumentum esse possimus. Augustinus, libro III contra Cresconium, c. 5: Audi Cyprianum, tolera zizanias, esto frumentum. Vide etiam Epistolam ad Macrobium, ubi verba Cypriani referuntur. Tertullianus, in libro de Fuga in persecutione: Haec pala illa quae et nunc dominicam aream purgat, Ecclesiam scilicet, confusum acervum fidelium eventilans, et discernens frumentum martyrum et paleas negatorum. Ignatius episcopus Antiochenus apud Eusebium, lib. III, cap. 36: Frumentum Christi sum, dentibus bestiarum molar. Vide Samuelem Petitum in commentario ad leges Atticas, pag. 136.
 Vasa aurea. Ita nos posuimus secuti auctoritatem veterum exemplarium. Ita etiam scriptum est in Epistola LII, ad Antonianum, pag. 78. Sic etiam sanctus Leo in Epistola ad Episcopos Mauritaniae Caesariensis.
 
 
-[0344C] {#pl.4.0344c}
+[344C] {#pl.4.344c}
 Ut se putet. Unus codex meus vetus habet, putet ad aream ventilandam et purgandam paleam jam ferre se ventilabrum. Lectio vero ista libri mei extat apud sanctum Augustinum in Epistola ad Macrobium. Eam quoque Goulartius invenisse se scribit in libro episcopi Acconensis. In libro sancti Arnulphi scriptum est vindicare se putet. Ventilabrum pro pala posuit etiam vetus interpres Matthaei. Et tamen ventilabrum instrumentum est agricolarum diversum a pala. Columelia, lib. II, cap. 10. Nam cum acervus paleis granisque mixtus in unum fuerit congestus, paulatim ex eo ventilabris per longius spatium jactatur. Plautus in Poenulo: Palas vendundas sibi ait et margas datas ut hortum fodiat atque ut frumentum metat. Margam grammatici aiunt esse furcam qua acervi frugum fiunt. Vide notas viri doctissimi Frontonis Ducaei in Homilias sancti Basilii in Hexaemeron. pag. 4.
 
 
-[0344D] {#pl.4.0344d}
+[344D] {#pl.4.344d}
 Humano judicio separare. Hanc lectionem, quam puto esse meliorem, inveni in codice Flori et in pluribus aliis. Infra in Epistola LII, pag. 74: paleas conetur a tritico separare.
 Furor assumit. In codice Veronensi et in Fuxensi legitur pravus insipienter assumit. Fratres carissimi Laborandum Ver. Aut argentea esse possimus Ver. Vas aureum vel argenteum simus. Ferre se ventilabrum Cod. Goulart. Segregare Oxon. Lips. Et dum sibi amplius quiddam Lin. NC. 2. Semper quiddam Ver. Ben. Aug.
 
 
-[0345C] {#pl.4.0345c}
+[345C] {#pl.4.345c}
 IV.-- Catholicae Ecclesiae unitatem. Respicit Cyprianus ad librum suum de Unitate Ecclesiae, quem hinc constat scriptum esse eo tempore quo Novatianus schisma fecit.
 Sic legitis. Imitatum ex carmine de operibus Virgilii quod Augusto tribuitur: Laudetur, vigeat, placeat, relegatur, ametur. Item in carmine sacrorum Bibliorum quae Karolo calvo regi oblata sunt a Viviano abbate sancti Martini Turonensis edito in tomo II Capitularium, p. 1572: Cujus honore rogant placeat, laudetur, ametur. Ecclesiae charitatis ac pacis unitatem Ar. Ebor.
 
 
-[0345D] {#pl.4.0345d}
+[345D] {#pl.4.345d}
 450 EPIST. LIII.--I. Superius. Ita scriptum fuisse in vetustissimo codice Veronensi mihi constat, et monet etiam Rigaltius. Sic etiam edidit Manutius. Testatur autem Pamelius codicem Anglicanum quo ille utebatur habere sicut Manutius habet. Et tamen nupera editio Anglicana nullum illius lectionis vetus exemplar allegat quam Veronense. Adjuvant nihilominus illam codices Eligianus et Beccensis, in quibus scriptum est superus, et decem alii veteres, qui habent super. In exemplari editionis Basileensis anni 1540, quod fuit Jacobi Cujacii, et nunc penes me est, vir ille doctissimus scripsit in margine ex quodam 451 veteri libro superus ut in codice sancti Eligii et in Beccensi. Veteres editiones, etiam Morelliana et tria vetera exemplaria praeferunt nuper. Alius Superius presbyter in libro secundo miscellaneorum nostrorum, pag. 101, et Superius stationarius apud Optatum Milevitanem in calce libri primi.
 Ninum. In duobus antiquis codicibus scriptum est Saturninum. Saturnini mentio extat in variis epistolis apud Cyprianum. Nini nulla alibi, quod sciam, mentio habetur. Quod fortassis approbare posset lectionem horum duorum veterum librorum. Verum nulla uspiam memoria de lapsu Saturnini. Itaque aut alius fuit Saturninus, si vera est lectio, aut certe retinendum est istic nomen Nini. Episcopum fuisse hinc colligi posset quod Cyprianus eum vocat fratrem, nisi constaret persbyteros quoque ab eo vocatos fuisse fratres. Poenituisse Ninum quod fidem fregisset testatur abunde Cyprianus; adeoque puto illum postea gloriam suam reparasse. Nam in vetustissimo martyrologio ad XVI kal. decembris notatur: In Mauritania Nini, et XVIII kal. januarii: In Africa Nini. Non dicitur fuisse martyr. Itaque existimari posset eum non esse diversum a Nino confessore, cujus mentio habetur in narratione de quodam qui vidit filium Dei. Ea narratio exstat in codice Fossatensi. Sic autem incipit: Quidam presbyter fuit religiosus valde Airgils nomine, frequenter Missarum solemnia celebrans ad corpus sancti Nini episcopi et confessoris.
 
 
-[0346D] {#pl.4.0346d}
+[346D] {#pl.4.346d}
 Proconsulem, Africae nimirum. Magnae illum dignationis et auctoritatis fuisse liquet ex testimonio Salviani, qui, lib. VII, cap. 16, ait illum, quantum ad nomen quidem proconsulem, sed quantum ad potentiam consulem fuisse. Proconsulum Africae multa mentio est apud veteres historiarum scriptores. Multae praeterea exstant in Codice Theodosiano constitutiones Imperatorum directae ad proconsules Africae. Frequentis Bod. 1. Pervenerant Ver. Susceptos ad poenitentiam agendam Thu. Mich.
 
 
-[0347D] {#pl.4.0347d}
+[347D] {#pl.4.347d}
 II.-- Nomen Domini. Addidi vocem Domini, quamvis sciam illam non esse necessariam in hoc loco, quia ita reperi scriptum in omnibus fere vetustis exemplaribus quibus usus sum et in antiquis editionibus. Pamelius expunxit.
 Novissimo. Id est postea. Sic restitui debere visum est pro co quod Rigaltius et Angli posuerunt novissime. Quippe omnes libri veteres et editiones ante Rigaltianam babent eam lectionem quam ego revocavi. Quapropter miror Anglos, qui sciebant illam exstare in libris nostris veteribus, praetulisse eam quae nuspiam habetur quam in editione Rigaltii. Quid si mendum illius editionis imputemus typographo?
 Clementiam. Codex Fuxensis, misericordiam.
 Permitterentur. Citat hunc locum Hieronymus in Vita Pauli monachi: Verum hostis callidus tarda ad mortem supplicia conquirens animas cupiebat jugulare, et ut ipse qui ab eo passus est Cyprianus ait, volentibus mori non permittebatur occidi. Codex Fuxensis istic apud Cyprianum habet paterentur. Sed Hieronymus habebat in suo exemplari permitterentur. Lucanus, lib. VI: Ah miser, extremum cui mortis munus iniquae Eripitur non posse mori. Seneca Thebaide: Occidere est vetare cupientem mori.
 
 
-[0348D] {#pl.4.0348d}
+[348D] {#pl.4.348d}
 Venire coeperint. Hinc colligi posse videtur consuevisse eo tempore episcopos Africanos convenire Carthaginem apud episcopum; magnae illius ecclesiae, sicut episcopi Italiae et Siciliae apud Romanum, sed tamen necesse fuisse ut in praecipuis festivitatibus essent in suis civitatibus. Editio Anglicana male hunc locum interpretata est de synodis habendis bis in anno. Ea regula nondum inventa erat. Domini deest in Oxon. Cruciatus Mich. Novissima Oxon. Rigalt. Quae victa est Lam. Ebor NC. 1. Cum plurimi collegae Ver. Celebrata Lam. Ebor. Bod. 2, Plenius tractarem Ebor. Lin. NC. 1.
 
 
-[0349C] {#pl.4.0349c}
+[349C] {#pl.4.349c}
 462 EPIST. LVI.--I. Plebi Thibari. In concilio Carthaginensi habito sub sancto Cypriano adfuit Vincentius a Thibari, et collationi Carthaginensi inter Catholicos et Donatistas Victor episcopus Thibaritanus Catholicus et Victorinus episcopus Thibaritanus Donatista, qui nominantur inter episcopos provinciae Byzacenae. Quare existimari potest Thibarim fuisse in ea provincia, praesertim cum ex hac epistola constet eam urbem non fuisse multum remotam a Carthagine. Alioqui enim plebs illa non expetiisset a Cypriano ut ad se veniret.
 Fraternitatem. Expunxi vocem vestram, quae postea sequebatur in editionibus, non solum quia mihi superflua videbatur, sed in primis quia neque in antiquis exemplaribus habetur neque in antiquis editionibus. Pamelius illam adjecit ex manuscriptis, ut ipse ait, Camberonensi et Affligemensi.
 
 
-[0349D] {#pl.4.0349d}
+[349D] {#pl.4.349d}
 Saepius. Postea sequebatur in editionibus vox amplius, quam sustuli, quia neque in veteribus libris exstat neque in antiquis editionibus. Pamelius illam adjecit ex iisdem duobus libris veteribus.
 Hoc est enim velle. Ista usque ad Sumus filii desunt in codice Beccensi. Pro his vero sequentia substituta sunt, sacrum Christi sanguinem ad quoddam documentum Christi figuratum. Joannem quoque Baptistam atque praecursorem Domini, qui Christum in aqua tinxit, atque ab eo factus est ipse spiritus qui venit super Joannem figura quae hodie est in nobis, sicut Apostolus hortatur nos dicens: Ipse Spiritus testimonium reddit spiritui463 nostro quod sumus filii Dei. Et statim sequitur: Sumus filii etc. Sed ista alibi non reperi quam in libro Beccensi.
 
 
-[0350C] {#pl.4.0350c}
+[350C] {#pl.4.350c}
 Id quod Christus. Quidam libri veteres habent, si id quod Christus fieri voluit imitemur. Etiam quidam qui habent si id quod Christus, non habent imitemur. Praesentem Ebor. Bod. 2. NC. 1. Vestram Oxon. Fieri voluerit imitemur Lam. Ebor.
 II.-- Officium. Ita omnes libri nostri et Anglicani, tum etiam editiones antiquae. Pamelius, qui posuit obsequium, scribit se eam vocem substituisse ex laudatis paulo ante duobus codicibus pro eo quod erat officium. Sane in vulgata editione Novi Testamenti legitur obsequium. Sed ea auctoritas nullius momenti est contra fidem tot veterum exemplarium et editionum. Contra id quoque probat retinendam non esse istic vocem obsequium quod constet Cyprianum alia versione usum esse quam ea quam vulgatam vocamus, et quia officium legitur etiam in capite 11 Epistolae ad Fortunatum de Exhortatione martyrii et apud Augustinum in Epistola ad Bonifacium comitem. Tamen adversus ea quae disseruimus opponi potest referri in libro III Testimoniorum, cap. 16, et illic legi obsequium. Ad quod respondeo vocabulum illud exstare sane in quibusdam codicibus antiquis, deesse in aliis, nimirum prout diverse placuit antiquis librariis. Vide annotationes Erasmi in hunc locum Joannis et in caput IX Epistolae Pauli ad Romanos et in caput II Epistolae ad Philippenses.
 
 
-[0350D] {#pl.4.0350d}
+[350D] {#pl.4.350d}
 Sumus filii. Lege Sumus filii Dei. Error typographicus.
 Memores sitis. Quatuor libri veteres habent reminiscamini. Sic etiam in editione vulgata Novi Testamenti. Verum retinenda est istic lectio quam editiones et major veterum librorum pars asserunt.
 
 
-[0351C] {#pl.4.0351c}
+[351C] {#pl.4.351c}
 Copulemur. Reliqua istius epistolae desunt in libro monasterii Beccensis.
 Nolite mirari. Ita etiam in Epistola ad Fortunatum de Exhortatione martyrii, cap. 9. Sumptum est istud ex Epistola I sancti Petri, c. IV, in qua legitur, nolite peregrinari in fervore. Multum ab ea et Cypriani versione discedunt recentiores interpretes. Vide quae ibi commentatur Erasmus.
 
 
-[0351D] {#pl.4.0351d}
+[351D] {#pl.4.351d}
 Novum aliquid. Addidi vocem aliquid secutus auctoritatem duorum veterum librorum. Et alioqui habetur in Epistola Petri.
 Aut sorores. Haec desunt in omnibus Cypriani codicibus. Extant tamen in capite X Evangelii secundum Marcum, sed non in capite XVIII Lucae, ubi locus iste refertur.
 Septies. Legi centies in tribus libris veteribus, uti etiam legitur in Evangelio D. Marci. Et in aliis antiquis et in editionibus scriptum est septies, uti etiam in libro de Lapsis et lib. III Testimoniorum cap. 16. Sic etiam legisse Gregorium IX papam liquet ex Epistola ejus ad Germanum patriarcham CP. apud Odoricum Raynaldum, an. 1232, § 51.
 III.-- Milites Dei. Quatuor libri veteres habent milites Christi, uti amat dicere Cyprianus. Lactantius cap. 16 de Mortibus Persecutorum: Hoc est esse discipulum Dei, hoc est militem Christi.
 
 
-[0352C] {#pl.4.0352c}
+[352C] {#pl.4.352c}
 Mori. Revocavimus hanc lectionem, quam et omnes libri veteres et omnes veteres editiones praeferunt. Pamelius posuit mortem ex unico MS. et gloriam captat ex ea emendatione. Et tamen infra Epist. LVII, pag. 95, Cyprianus ait Christianos hoc ipso invictos esse quia mori non timent. Datur coronae Lam. Bod. 3. Qui prior hortatur Bod. 1. 4. Si ante oculos Lam. Bod. 1, 2, 3, 4. Rig. Futuram sententiam Lam. Divina dignatione Lam. Ebor. Bod. 2. NC. 1.
 IV.-- Occidere non licet. Tertullianus in Apologetico: Si non apud istam disciplinam magis occidi liceret quam occidere. Lucifer Calaritanus in libro ad Constantinum de Moriendo pro Dei Filio: Hostis quippe Dei religionis, in qua pietas, humanitas, omnisque justitia versatur, in qua nec malum pro malo discitur reddere, in qua non occidere sed occidi propter Dei Filium docemur . . . Gerohus Reicherspergensis in libro de Corrupto Ecclesiae statu, pag. 215: Semota penitus intentione aliquem occidendi, quod a spiritualis propositi viris non licet fieri, qui malle debent occidi quam occidere. Vide supra, pag. 402, 461.
 
 
-[0352D] {#pl.4.0352d}
+[352D] {#pl.4.352d}
 Solus non est. Refert hunc locum sanctus Fulgentius in capite 17 libri II ad Trasimundum.
 In solitudine et montibus. Rufinus, lib. VI, cap. 31: Quid vero memorem quantae multitudines in desertis et in montibus oberrantes fame, siti, frigore, languore, latronibus, bestiisque consumptae sunt.
 Resurrectione. Veteres editiones et codex Turonensis habent surrectione. Ita etiam Arator, lib. I Actuum apostolicorum. At omnes alii libri veteres praeferunt 464 resurrectione; eamque lectionem Angli posuerunt in sua editione. Aliae editiones habent persecutione, etiam Rigaltiana. Et tamen ille in observationibus suis ait non videre se cur scriptura quae habet resurrectione deleri debuerit.
 
 
-[0353D] {#pl.4.0353d}
+[353D] {#pl.4.353d}
 Propter Christum. Unus codex Remigianus habet pro Christo, eodem sensu. Spiritu segregatus Lin. Testimonium martyris Ebor. Bod. 1, 2. NC. 1, 2.
 V.-- Abel initiavit. Ita etiam in libro de Bono Patientiae, pag. 250. Prosper, lib. I de Promissionibus et Praedictionibus Dei cap. 6, loquens de caede Abelis: Praeclara hinc fulsere martyria, dum justi occiduntur ab impiis. Vide Homiliam octavam sancti Joannis Chrysostomi adversus Judaeos in nova editione, pag. 686.
 
 
-[0354D] {#pl.4.0354d}
+[354D] {#pl.4.354d}
 Fide et libertate. Revocavimus lectionem veterum editionum, quam etiam omnes fere libri veteres exhibent. Emendationem enim Erasmi, qui posuit fidei libertate, in nullo alio libro reperi quam in Turonensi. Reinhartus tamen illam retinuit, aliam repudiavit. Fide et devotione NC. 2. Manibus tuis liberabit nos Lam. Bod. 1, 2. Fidem suam Ebor. NC. 2. Lam. Bod. 2. Edixit Bod. 1, 2. Dixit dicens Lam. Bod. 3, 4. Tradiderunt Lam. Bod. 2. Nobis et in illa hora divinitus offerri Bod. 3. Asserendo . . . honore Bod. 3. Fidei libertate Oxon. Nisi unum Deum Bod. 2.
 VI.-- Aetas necdum habilis. Vide quae supra, p. 393, relata sunt de sancta Agnete ex Ambrosio.
 Me priorem. Duo libri veteres habent me primo. Magna Lam. bod. 2. Qui justi Oxon. Ergo Oxon. De mundo . . . mundus Bod. 3.
 
 
-[0355C] {#pl.4.0355c}
+[355C] {#pl.4.355c}
 VII.-- Futurae persecutionis metu. Unus codex regius habet futuram persecutionem metuat.
 Occidere in gehennam. Iidem duo libri habent perdere.
 Imaginem ejus. Postea sequitur in codice Gratianopolitano, magis insistere precibus et orare et primo ipsum rogare, tunc deinde Deo patri satisfacere debemus. Habemus autem advocatum et deprecatorem pro peccatis nostris Jesum Christum Dominum nostrum et Deum, si modo nos in praeteritum peccasse poeniteat et confitentes atque intelligentes debita nostra, quibus nunc Domino offendimus, vel de caetero nos ambulare in viis ejus et praecepta metuere spondeamus. Non ausus sum ista ponere in contextu, quia non videntur mihi cohaerere cum argumento quid istic tractatur.
 
 
-[0355D] {#pl.4.0355d}
+[355D] {#pl.4.355d}
 VIII.-- Pandens. Codex Pithoei spandens. Forte reponendum est expandens, sicut saepe vidi in pluribus libris spectans pro expectans et e contra. Vide glossarium Latinum Cangii in verbo spando. Ita splendor pro explendor in libro Tertulliani de Anima, ut notat Rigaltius. Sic in tomo II Capitularium, pag. 984, straneis pro extraneis. Sic saepe alibi in antiquis codicibus MSS. et in instrumentis publicis legi strumenta pro instrumenta. Vide Obsopaeum ad Epistolam LX Senecae.
 
 
-[0356C] {#pl.4.0356c}
+[356C] {#pl.4.356c}
 Armari et praeparari. Ita veteres editiones, undecim libri nostri veteres, sex Anglicani, et codex Flori. Ita etiam editiones Manutii et Morellii. Alia editio, quae habet Armat et praeparat nos beatus Apostolus dicens, placuit Pamelio, Rigaltio, et Anglis.
 
 
-[0356D] {#pl.4.0356d}
+[356D] {#pl.4.356d}
 Tota arma. In editione Erasmi, quam secuti sunt Pamelius, Rigaltius, et Angli, additur vox Dei. Verum hoc additamentum nuspiam reperi in antiquis exemplaribus. In Sorbonico legitur induite vos arma lucis. Pithoeanum habet induite tota arma.
 Qui est sermo Dei. In tribus antiquis codicibus scriptum est, quod est verbum Dei, eodem sensu. Sed tamen istud admoneri debere visum est ob discrepantiam versionum. Christus ejus Lam. Ebor. Bod. 2. NC. 1. Praeside Bod. 1, 2. Lin. NC. 1, 2. Ebor. Nequam Ebor. NC. 1.
 IX.-- Galeam salutarem. Hanc lectionem intulit Erasmus, eamque Manutius et Morellius retinuerunt. Habent autem illam tres libri veteres. At alii quinque et antiquiores editiones praeferunt spiritalem. Ita etiam in excerptis Flori. Supra, in Epistola XXVI, pag. 36, legitur galeam salutis. Vide annotationes Erasmi in caput VI Epistolae ad Ephesios.
 Signum Dei. In fronte positum. Lactantius, cap. 10 de Mortibus Persecutorum; Imposuerunt frontibus suis immortale signum. Idem lib. IV Institut. cap. 27: Imposito frontibus signo, et quos signum immortale munierit. Item Cyprianus in libro de Unitate Ecclesiae, pag. 200: Leprae varietate in fronte maculatus est, ea parte corporis notatus offenso Domino ubi signantur qui Dominum promerentur. Victor Vitensis, lib. I, cap. 14: Frontem in qua Christus vexillum suae fixerat crucis. Vide Savaronem ad Sidonium, lib. III, Epist. 12.
 
 
-[0357C] {#pl.4.0357c}
+[357C] {#pl.4.357c}
 Armemus et dexteram. Citat et egregie illustrat hunc locum eminentissimus Cardinalis Joannes Bona, lib. II Rerum liturgicarum, cap. 17 quem consule.
 
 
-[0357D] {#pl.4.0357d}
+[357D] {#pl.4.357d}
 Domini corpus accepit. In manu dextera videlicet. Vide quae de ea re dixit idem eminentissimus Cardinalis in loco mox laudato. Lubenter enim utor auctoritate465 viri optimi et doctissimi, quo ego amico gloriabar, et cui me multum debere professus sum in praefatione ad Capitularia.
 Ipsum complectatur. Recentior codex Victorinus, in ipso Dominum suum complectatur, postmodum Dominum sumptura. Sic etiam in editione Morellii, nisi quod in extrema parte in ea scriptum est a Domino.
 X.-- Ardore flammare. Ita omnino scriptum est in uno libro vetere bibliothecae regiae. Atque ego eam lectionem facile praefero, tum quia vox est latina tum quia vocem damnare, quae istic ponitur pro flammare in aliis vetustis exemplaribus et editionibus, suppositam fuisse arbitror a quodam librario imperito, cui satis nota non erat alia lectio. Ignorantia enim priscae latinitatis non paucas maculas insperserunt his elegantissimis litteris imperiti librarii, ut conqueritur Josephus Scaliger in initio notarum suarum ad libros Varronis de Re rustica. Confirmare quoque videtur hanc emendationem locus iste ex libro adversus Demetrianum, pag. 224: Cremabit addictos ardens semper gehenna.
 
 
-[0358C] {#pl.4.0358c}
+[358C] {#pl.4.358c}
 Quae erit gloria. Codex Fuxensis, quae erit gloriae dignitas. Potest hanc lectionem adjuvare alter locus ex libro adversus Demetrianum, pag. 224: Quae tunc erit fidei gloria, quae poena perfidiae cum judicii dies venerit.
 Cum justis. Duo libri veteres, cum justis omnibus et Dei amicis.
 
 
-[0358D] {#pl.4.0358d}
+[358D] {#pl.4.358d}
 Claritatem. Idem libri duo veteres, gloriam. Sic saepe librarii mutaverunt vocabula apud Cyprianum et alios veteres scriptores. Sed legendum esse claritatem docet ipse Cyprianus, qui locum hunc Pauli describens in Epistola LXXII, ad Nemesianum et alios, in Epistola de Exhortatione martyrii, cap. 12, et in libro III Testimoniorum, cap. 17, semper ponit claritatem.
 Dei desertores . . . rebelles. Infra, Epist. LXXIII, p. 131: Boni militis est adversus rebelles et hostes imperatoris sui castra defendere. Itaque qui deserebant castra sui imperatoris adeo odiosi erant et detestabiles ut si in desertione deprehenderentur, extremo periculo subjacerent, ut ait sanctus Joannes Chrysostomus in initio Paraenesis II ad Theodorum lapsum, et si desertorem servus proderet, liberate donaretur. Qua de re consulenda sunt quae de desertoribus erudite scripsit Godeschalcus Stewechius ad Vegetium. Cordibus vestris. Haec diurna Rig. Habere et cogitare Lam. Bod. 2, 3.
 
 
-[0359D] {#pl.4.0359d}
+[359D] {#pl.4.359d}
 470 EPIST. LX.--Angli aiunt hanc epistolam rarissime occurrere in antiquis exemplaribus et se nullum vidisse in quo ea reperiretur. Ego unum habui ex monasterio sancti Dionysii Remensis. Caeterum, quamquam nulla episcoporum Numidiae neque rerum Numidicarum mentio exstet in hac epistola, tamen scriptam esse ad episcopos Numidas, ut recte censuit auctor annalium Cyprianicorum, satis constat ex inscriptione quae exstat in editione Manutiana, ubi primum prodiit, et in codice Remensi, tum etiam ex eo quod in Epistola LXXII, pag. 128, istius mentio fieri videtur his verbis: Item in litteris quas collegae nostri ad episcopos in Numidia praesidentes ante fecerunt. Eisdem quoque inscripta est Epistola LXXII. Scriptam esse nihilominus ad episcopos Mauritaniae putavit Hadrianus Saravia in capite 11 tractatus de Honore praesulibus et presbyteris debito.
 
 
-[0360D] {#pl.4.0360d}
+[360D] {#pl.4.360d}
 Captivitate. I.--Vide Annales Cyrianicos ad annum 253.
 II.-- Pudore. Codex Remensis, ac vinculi maritalis amore.
 
 
-[0361C] {#pl.4.0361c}
+[361C] {#pl.4.361c}
 III.-- Sestertia. Secuti sumus heic editionem Manutii, Pamelii, et Rigaltii. Angli posuerunt sestertium, sed absque ullius vetusti codicis mentione, tantum quia Rigaltius monuerat ita scribendum esse, et propter analogiam sermonis, cum scirent veteres auctores linguae latinae scribere sestertium in numero plurali. Quod tamen non esse semper verum probant haec verba Sosipatris Charisii: Nec statim centies nummum dicere possumus, sed centies sestertium: nec tamen quinquaginta sestertium, sed quinquaginta sestertia dicimus. Juvenalis Satira prima: Simplexne furor sestertia centum Perdere. Et Satira quarta: --Mullum sex millibus emit Aequantem sane paribus sestertia libris.471 Vide Lambini Annotationes in Orationem Ciceronis pro Sex. Roscio Amerino, et Joannem Tristanum a sancto Amantio t. II commentariorum suorum, p. 576. Vide etiam Baronium, anno 254, sub finem.
 
 
-[0361D] {#pl.4.0361d}
+[361D] {#pl.4.361d}
 IV.-- Pro certo habentes. Codex Remensis addit et scientes.
 EPIST. LXI.--Hanc epistolam inveni in XXIII exemplaribus antiquis. Sunt vero nonnulla ex iis quae nomen Euchratii varie referunt. Verum fere omnia habent uti nos edidimus. Euchratius episcopus a Thenis interfuit concilio Carthaginensi sub Cypriano. Thenis autem vel Thenarum colonia erat in provincia Byzacena haud procul ab Usula, uti dictum est alias a nobis.
 
 
-[0362C] {#pl.4.0362c}
+[362C] {#pl.4.362c}
 I.-- Pro dilectione. Codex Carnotensis itemque Beccensis et editio Morellii praeferunt: Pro dilectione tua et verecundia mutua.
 Histrione. Quaerit Plutarchus in libro de Quaestionibus Romanis cur scenici artifices Baccho sacri histriones dicantur.
 Magister et doctor: id est doctor artium ludicrarum, ut in libro XIV loquitur Ammianus Marcellinus. Lactantius in Epitome Divinarum Institutionum, c. LXIII: Histrionici etiam impudici gestus, quibus infames feminas imitantur, libidines quas saltando exprimunt docent. Vide etiam lib. VI, cap. 20. Tacitus, in lib. I Annalium: Erat in castris Percennius quidam, dux olim theatralium operarum, dein gregarius miles, procax lingua, et miscere coetus histrionali studio doctus. Idem in libro II Historiarum scribit habuisse Vitellium apud se scurras, histriones, et aurigas, quibus ille amicitiarum dehonestamentis mire gaudebat.
 
 
-[0362D] {#pl.4.0362d}
+[362D] {#pl.4.362d}
 Gestus turpes. Vide Theodoretum, lib. IV, cap. 22 Historiae religiosae.
 Magisterio impudicae artis. Apuleius, in Apologia sua: Negatur enim quicquam histrionis habuisse praeter impudicitiam.
 Quod puto ego. Nescio qua ratione motus Pamelius ex unico codice Cauchii mutavit lectionem superiorum editionum, quae est haec nostra. Illam enim exhibent omnia vetera exemplaria. Et probabile est ita factum esse in libro Cauchii per errorem librarii, ut saepe accidit in libris veterum, praecipue vero in operibus sancti Cypriani, quorum nulla reperiuntur antiqua exemplaria in quibus non exstent istiusmodi errores. Lege Dei Lam. Ebor. Bod. 2. Prohibeatur vir Lam. Bod. 2.
 
 
-[0363C] {#pl.4.0363c}
+[363C] {#pl.4.363c}
 II.-- Succedaneos. Ita veteres editiones et undecim libri veteres. Hoc porro vocabulum exstat apud Plautum, apud quem, prout variant interdum libri veteres, scriptum quandoque reperitur succidaneos. Quae est lectio novem veterum exemplarium sancti Cypriani. Vide A. Gellium, lib. IV, cap. 6.
 
 
-[0363D] {#pl.4.0363d}
+[363D] {#pl.4.363d}
 Sexus arte mutetur. Constitutio Constantii et Constantis in titulo Codicis Theodosiani de adulteris, ubi sexus perdidit locum. Seneca, Epist. CXXII: Non videtur tibi contra naturam vivere qui commutavit cum feminis vestem? Quintilianus, lib. V, cap. 9, ait signum esse mollis et parum viri si vir muliebrem vestem sumpserit. Portentosam historiam de exoleto Neronis narrat Dio Chrysostomus Orat. XX. Vide Guillelmi Beveregii annotationes in canonem XIII synodi Gangrensis.
 Quaerat. Quatuor libri veteres habent acquirat. Caeterum omnes fere libri veteres sequentia distinguunt ab hoc verbo et alteram periodum inchoant. Quod nos existimavimus esse sequendum.
 Vitae aeternae. Sic emendavimus ex codice Fuxensi et Gratianopolitano, cum antea male legeretur vitae suae. Infra, Epist. LXXI, pag. 127: Quando una sit Ecclesia, quae vitae aeternae gratiam consecuta. Et tamen quidam libri veteres habent vitae suae.
 
 
-[0364C] {#pl.4.0364c}
+[364C] {#pl.4.364c}
 Frater charissime. Haec est vera lectio, quam exhibent multa vetera exemplaria manuscripta et antiquae editiones, etiam Morelliana, et ea quoque quam Simon Goulartius emisit post Pamelianam. At Pamelius, qui fili videbat scriptum in Manutiana, ita scripsit in sua. Et hinc ea prava lectio derivata est in editionem Rigaltii et in Anglicanam. Quod ideo visum est admonere ne quis deinceps in hoc fallatur. Nam is qui nuper composuit vitam sancti Cypriani, ea falsa scriptura deceptus, hinc capi posse 472 putavit argumentum ad asserendam dignitatem episcopi Magno, ad quem Epistola LXXVI, scripta est, tamenetsi ibi Cyprianus eum vocet filium, non fratrem, ut solet scribens ad episcopos. Sciebat enim Euchratium fuisse episcopum. Et nihilominus videbat illum appellari filium in calce istius Epistolae. Fingatur MR. Frugalioribus et innocentibus cibis NC. 1, 2. Lam. Ebor. Lin. Quantum vult Lam. Ebor. NC. 1. Bod. 2. Et id quod Lam. Ebor. Bod. 2.
 
 
-[0364D] {#pl.4.0364d}
+[364D] {#pl.4.364d}
 EPIST. LXII.--I. Pomponio, Episcopo Dionysianensi in provincia Byzacena. Interfuit concilio Carthaginensi sub Cypriano. Concilio Cabarsussitano subscripsit Fortunatus episcopus Dionysianensis. In collatione Carthaginensi inter Catholicos et Donatistas adfuit Victor episcopus Dionysianensis Donatista, qui profitetur se non habere adversarium. Quamquam id negatum est statim ab Aurelio episcopo Macomadiensi catholico.
 Cum presbyteris. In uno libro meo veteri legitur presbyteris Romanis.
 Cum semel statum. Restituimus lectionem veterum librorum quibus nos usi sumus. Sic etiam in uno Bodleiano legi testatur editio Anglicana. Rigaltius ediderat, cum in statu suo esse et continentiam firmiter tenere decreverint. Quam lectionem ego in exemplari meo editionis Manutianae vidi scriptam in margine et illic adnotatum eam esse ex codice Veronensi, cum quo consentire etiam videtur Fuxensis, in quo sic legitur, cum semel in statu essent, continentiam firmiter tenere decreverint. Fortiter consuleremus per Lin. Per omnes vias ecclesiasticae disciplinae Bod. 1, 2. Omnes utilitates et salutes ecclesiasticae disciplinae Ebor. Lam. N C. 1.
 
 
-[0365C] {#pl.4.0365c}
+[365C] {#pl.4.365c}
 II.-- Ructu. Autea legebatur fructu, non solum in editionibus, sed etiam in libris antiquis. Rigaltius monuit scriptum esse ructu in Veronensi, eamque lectionem pronuntiavit esse verissimam. Ego contra putabam esse falsissimam. Quid enim, aiebam, commune arbitrio cum ructu, quo res inhonesta significatur, quam Stoici, ut Cicero testatur, aequo passu incedere volebant cum crepitu; Columella, lib. VI, cap. 6, cum sonitu ventris; Hieronymus, in Epistola ad Principiam virginem et in libro II adversus Jovinianum cum crepitu ventorum qui oritur ex ventre pleno et exaestuanti? Conjiciebam itaque legendum fortean esse cum arbitrio et ritu, ut apud Hieronymum in libro II adversus Jovinianum, vel nutu, ut apud T. Livium, lib. IV: sub nutu atque arbitrio, et apud Cyprianum Epist. LXIX, ubi legitur Christum Ecclesiam gubernare suo arbitrio et nutu. Sed cum animadvertissem vocabulum ructus in eodem sensu positum esse a Pontio diacono in Vita sancti Cypriani, amplexus sum lectionem quam Rigaltius ait esse verissimam. Haec sunt verba Pontii: Absit ut malum hoc intra conscientiam religiosae mentis admittam ut de tam beatissimo Martyre ructus hominis judicaret.
 
 
-[0365D] {#pl.4.0365d}
+[365D] {#pl.4.365d}
 Virgines cum masculis. Hieronymus in Epistola ad Paulum Concordiensem: Unum miser locutus, quod virgines saepius deberent cum mulieribus esse quam cum masculis, totius oculos urbis offendi, cunctorum digitis notor. Vide Homiliam sancti Joannis Chrysostomi adversus eos qui apud se virgines subintroductas habent, itemque ejusdem Homiliam; Quod regulares feminae viris cohabitare non debeant.
 Exuenda est. Costerius, ut testatur Pamelius, existimabat legendum esse eruenda, uti ego reperi in duobus libris veteribus optimis. Sed hanc conjecturam pluribus argumentis refellit Gronovius, cap. XIV Observationum suarum in Scriptoribus ecclesiasticis.
 
 
-[0366C] {#pl.4.0366c}
+[366C] {#pl.4.366c}
 Periculo proximus. Hieronymus, in Epistola ad Paulam de interpretatione alphabeti Hebraici: Nemo, ut beatus Cyprianus ait, satis tutus periculo proximus. Idem in Epistola de Vitando suspecto Contubernio: Securius est perire posse quam juxta periculum non perisse.
 Ut separentur. Nescio quo modo factum est ut haec verba et ea quae sequuntur, postea quam conscientia gravissima cohaeserat, omissa sint in editione Rigaltii, cum exstent in omnibus anterioribus editionibus et in omnibus libris nostris veteribus, tum etiam in sex Anglicanis. Quo magis mirum est Anglos eam quoque partem omisisse in sua editione. Vetus codex Remigianus et Fuxensis habent conscientiae glutino cohaeserunt. Hieronymus in Epistola de Vitando suspecto Contubernio: Si peccatorum vos existimarem glutino cohaesisse.
 473 Sine ulla fabula. Id est re passim vulgata, ut ait Varro libro V, de Lingua Latina. Horatius, Satyra I: Mutato nomine de te Fabula narratur. Petronius in Historia matronae Ephesinae: Una igitur in tota civitate fabula erat. Apuleii Apologia: Mulier sancte pudica, tot annis viduitatis sine culpa, sine fabula. Ovidius lib. II Tristium: Strinxerit ut nomen fabula nulla tuum. Lib. IV, Eleg. 10: Nomine sub nostro fabula nulla fuit. Amorum lib. III, Eleg 1: Fabula, nec sentis, tota jactaris in urbe. Lib. II de Arte amandi: Ut quamque attigeris, fabula turpis erit. Possem multa similia exempla proferre. Sed ista sufficiunt.
 
 
-[0366D] {#pl.4.0366d}
+[366D] {#pl.4.366d}
 Melius est ut nubant. Inde ansam sumunt Protestantes declamitandi adversus vota. Sed si ex verbis Cypriani sequitur tolerata olim in nonnullis ecclesiis fuisse virginum connubia, probata fuisse minime sequitur. Nam S. Augustinus, qui de nonnullis virginibus ait, melius nuberent quam urerentur, lib. de Virginit., cap. 34, probat ex Scripturis non solum capessere nuptias, sed etiamsi non nubatur, nubere velle damnabile esse virginibus, lib. de Bono Viduitatis, cap. 9. Sed sancti Doctoris verba referenda sunt. Multas, inquit in lib. de Virginit. cap. 34, earum revocat a nubendo, non amor praeclari propositi, sed aperti dedecoris timor, veniens et ipse de superbia, qua formidatur magis hominibus displicere, quam Deo. Haec igitur quae nubere volunt, et ideo non nubunt quia impune non possunt, quae melius nuberent quam urerentur, id est, quam occulta flamma concupiscentiae in ipsa conscientia vastarentur, quas poenitet professionis et piget confessionis, nisi correctum cor dirigant, et Dei timore rursus libidinem vincant, in mortuis deputandae sunt. Et in libro de Bono Viduitatis, cap. IX: In conjugali quippe vinculo si pudicitia conservatur, damnatio non timetur: sed in viduali et virginali continentia, excellentia muneris amplioris expetitur; qua expetita et electa et voti debito oblata, jam non solum capessere nuptias, sed etiamsi non nubatur, nubere velle damnabile est. Nam ut hoc demonstraret Apostolus, non ait, cum in deliciis egerint, in Christo nubunt, sed, nubere volunt: habentes, inquit, damnationem; quoniam primam fidem irritam fecerunt: etsi non nubendo, tantum volendo: non quia ipsae nuptiae vel talium damnandae judicantur, sed damnatur propositi fraus, damnatur fracta voti fides, damnatur non susceptio a bono inferiore, sed ruina ex bono superiore: postremo damnantur tales, non quia conjugalem fidem posterius inierunt, sed quia continentiae primam fidem irritam fecerunt (I Tim., V, 11, 12) . Quam non violabilia vota crediderit Cyprianus perspici potest ex hac ipsa epistola, et ex sexagesima et libro de Habitu Virginum. Corruptas virgines non mariti sed Christi adulteras esse declarat, pag. 103 et 172. Hinc eis tam gravem poenitentiam imponendam esse duxit. Eas sese Christo dicavisse et tam carne quam mente Deo vovisse docet, pag. 174, eorumque membra Christo dicata esse, et in aeternum continentiae honore pudica virtute devota, pag. 100. Diuturnus Bod. 1. Diaboli manus Lin. NC. 2. Si pudice Bod. 2. Pro delictis Lam. Ebor. NC. 1. In aeternum Lam. Ebor. Bod. 2. Lin.
 
 
-[0367D] {#pl.4.0367d}
+[367D] {#pl.4.367d}
 III.-- Oculi saepe fallantur. Sic antiquae editiones, septem vetera exemplaria nostra, et duo Anglicana. Alia duo nostra et duo item Anglicana habent oculos saepe fallat. Alia sex nostra et editio Manutii, oculus saepe fallatur. Notum est illud: Frons, oculi, vultus persaepe mentiuntur.
 Mulier potest esse. Mulieris nomen generale est et in universum significat feminas expertas venerem et inexpertas, id est virgines. Hinc illud Hieronymi in Epistola de vitando suspecto Contubernio: Mulieres cito senescunt, praesertim quae juxta viros sunt. Ad quam rem apposite Ovidius, lib. III de Arte amandi: Adde quod et partus faciunt breviora juventae Tempora. Attamen saepe vocabulum mulieris sumitur pro iis tantum quae viros expertae sunt, ut istic et apud Tertullianum, in libro de Virginibus velandis. Quintilianus, lib. VI, cap. 1, tradit Ciceronem, cum eum quidam objurgarent quod sexagenarius Popiliam virginem duxisset, respondisse: Cras mulier erit. Ulpianus, in lib. Alioquin Dig. de contrah. empt. ait: Quid si ego me virginem emere putarem, cum esset mulier, emptio valebit. In sexu enim non est erratum. Lactantius, lib. I, cap. 17: Si virgo fuit primo, postea mulier. Hieronymus in libro adversus Helvidium, in primo libro adversus Jovianum, et in Epistola ad Eustochium de Virginitate servanda, refert locum Pauli apostoli ex capite septimo prioris Epistolae ad Corinthios, ubi pro eo quod in editione Vulgata scriptum est, mulier innupta et virgo, vetus interpres posuit: Divisa est virgo et mulier. Atque hunc locum ex illa veteri versione citat etiam Tertullianus in libro de Virginibus velandis. Ex quo apparet veterem hunc interpretem mulierem vocasse eam quae virgo non est. Idem sensit sanctus Ambrosius, seu quis alius, lib. III Offic. cap. 8, scribens, mulieres suas et pueros direptioni futuros. Optatus Milevitanus, lib. II: Inde revertentes Urbanus Formensis et Felix 474 Idicrensis invenerunt matres quas de castimonialibus fecerant mulieres. Hinc nova mulier apud Catullum in carmine de Attine. M. Cato, apud A. Gellium, lib. XVII, cap. 6. Voconiam legem suadens his verbis usus est: Principio vobis mulier magnam dotem attulit. Hieremiae cap XV: Mulieres in Sion humiliaverunt et virgines in civitatibus Juda. Nos Lemovices etiamnum mulierem, Moulier, vocamus feminam in matrimonio constitutam, deducto videlicet vocabulo a voce latina. mollier, quam Varro apud Lactantium, cap. 12 de Opificio Dei, ait ita vocatam a mollitie. Itali dicunt moglie. Vide to. II Capitularium p. 796.
 
 
-[0368C] {#pl.4.0368c}
+[368C] {#pl.4.368c}
 Corrumpi possit. Ita omnes editiones et omnes fere libri nostri veteres, tum etiam tres Anglicani. Tres tamen habent violari. Vocem autem istam primus in contextum Cypriani intulit Rigaltius. Emendationem nostram esse bonam hinc quoque colligi potest quod paulo supra in hac epistola scriptum est, corrumpi plurimas virgines.
 Inosculatio. Haec est lectio veterum editionum et septem exemplarium, quam puto esse bonam, quamvis eam, quod sciam, non agnoscant antiqui Latini. Nam eo modo dici potest inosculatio quo videmus antiquos vocasse inoculationem genus insitionis quae fit per implastrationem; cum oculus unius arboris alteri adhibetur, seu oculus in arbore aperitur, ut videre est apud Plinium et Columellam. Sic inosculatio est applicatio osculi ad osculum. Manutius et qui postea secuti sunt posuerunt osculatio. Quam lectionem ego reperi in septem libris veteribus. Hieronymus, lib. I adversus Rufinum: Hebraei juxta linguae suae proprietatem deosculationem pro veneratione ponunt. Ecce in Hieronymo vocabulum aeque rarum in lingua latina ac inosculatio.
 
 
-[0368D] {#pl.4.0368d}
+[368D] {#pl.4.368d}
 Si superveniens maritus. Apud Xenophontem, lib. V de Paedia Cyri: Si quis uxori suae ita morem gereret ut illam faceret magis amicam quam tibi, num te hoc beneficio laetum redderet? Vide quae in simili argumento dixit Venantius a Timisa in concilio Carthaginensi sancti Cypriani, p. 335.
 Zeli dolorem. Ita omnes libri veteres et omnes editiones. Rigaltius posuit livorem, eamque lectionem retinuerunt Angli, quamvis fateantur dolorem legi in octo codicibus antiquis. Illud tamen moneo, codicem Veronensem et Fuxensem habere livorem. Hinc ergo accepit Rigaltius.
 
 
-[0369B] {#pl.4.0369b}
+[369B] {#pl.4.369b.2}
 Praepositos ei diaconos. Vulgo Cyprianus praepositorum vocabulum adaptat episcopis. Heic tamen videtur loqui de presbyteris, conjungens eos cum diaconis. Clarius infra, Epist. LXV, pag. 113: Meminisse autem diaconi debent quoniam Apostolos id est episcopos et praepositos Dominus elegit. Certe presbyteri gubernabant Ecclesiam cum episcopo. Testis Cyprianus, qui nihil quod esset alicujus momenti agebat nisi coacto presbyterio. Clerus Romanus sic de se loquitur, pag. 7: Et cum incumbat nobis, qui videmur esse praepositi et vice pastoris custodire gregem. Sic etiam Celerinus loquens de clero Romano: Quarum jam causa audita, praeceperunt eas praepositi tantisper sic esse donec episcopus constituatur. Cyprianus in Epistola XI, quae est ad Martyres et Confessores, eadem voce clerum suum designat. Sed praepositorum est, inquit, praeceptum tenere et vel properantes, vel ignorantes instruere, ne qui ovium pastores esse debent, lanii fiant. Presbyteri vocantur etiam sacerdotes a Cypriano, velut cum ait, in Epistola XXXV, pag. 49. Numidicum in vita remansisse, ut eum Dominus clero Carthaginensi adjungeret, et desolatam per lapsum quorumdam presbyterorum copiam gloriosis sacerdotibus adornaret. Vide Epistolam XL, pag. 53. Posse deest in Oxon.
 
 
-[0369D] {#pl.4.0369d}
+[369D] {#pl.4.369d}
 IV.-- Diaconum qui cum virgine. Vide epistolam Hieronymi ad Sabinianum diaconum.
 Inspiciantur interim. Ita etiam apud Ivonem, par. VII, cap. 128. Sed apud Gratianum, XXVII, q. I, cap. Quid si poenitentiam, legitur iterum. At glossa monet alibi legi interim quae est vera lectio.
 Inspiciantur virgines. Cum omnia quae ad virgines spectant debeant esse casta et pudica, miror eam mentem sedisse interdum antiquis ut juberent eas inspici per obstetrices, ut sciri posset an virgines essent, ut fecit sanctus Cyprianus. Immo eo usque audaciae olim processum est ut, teste Clemente Alexandrino in libro septimo Stromatum, quidam dicerent Mariam virginem, postquam peperisset, inspectam ab obstetricibus, inventam fuisse virginem. Adversus hanc fabulam vehementer exardescit Matthaeus Bossus, libro primo, Epist. LXXVII, ad Polycletum. Hunc tamen morem diu retentum fuisse in Ecclesia Dei facile probari potest. Sanctus Ambrosius, in Epistola ad Syagrium episcopum narrat historiam Indiciae virginis Veronensis; quae cum accusata fuisset impudicitiae, 475 et Syagrius eam ab obstetricibus inspici et videri vellet, rejecta est ejus postulatio, cum bonis testimoniis probatum fuisset illam inoffensi virginem muneris esse. Sanctus Augustinus, lib. III de Civitate Dei cap. 18: Obstetrix virginis cujusdam integritatem manu velut explorans, sive malevolentia, sive inscitia, sive casu, dum inspicit, perdidit. Nam inspectio ipsa saepe etiam falsum deprehendit, ut ait Quintilianus, lib. V, cap. 6. Recte itaque Rigaltius ad hunc locum sancti Cypriani dixit inspectionem virginum esse turpe negotium et virginitatem occidi inter manus obstetricum. Ars enim obstetricum est valde obscura et incerta in rebus istis; et Laurentius Joubertus, lib. V Errorum popularium cap. 4, contendit nihil certi statui posse ex inspectione ejus partis qua virgo mulier esse potest. Victor Vitensis, lib. II, cap. 7, loquens de persecutione Hunerici regis Vandalorum: Praecepit deinde sacras virgines congregari, dirigens Vandalos cum suae gentis obstetricibus ad inspicienda et contrectanda contra jura verecundiae verecunda pudoris. Vide Matthaeum Bossum, in Epistola ad Polycletum paulo ante laudata. Vide etiam caput Proposuisti in titulo Decretalium de Probationibus.
 
 
-[0370C] {#pl.4.0370c}
+[370C] {#pl.4.370c}
 Sub eodem tecto. Hieronymus in Epistola de Vitando suspecto Contubernio: Separentur domus vestrae, dividaturque convivium, ne maledici homines sub uno tecto vos manentes lectulum quoque criminentur habere communem.
 
 
-[0370D] {#pl.4.0370d}
+[370D] {#pl.4.370d}
 Habitaverint. Codex Fuxensis, habitare voluerint.
 Postmodum tales facile. Ita octo libri nostri veteres, quinque Anglicani, et veteres editiones. Vox tales deest in sex aliis vetustis exemplaribus. Major pars veterum exemplarium et editionum persuasit ut eam reponeremus.
 Aliqua corrupta. Veteres editiones et sex vetera exemplaria habent aliquae corruptae. Vetus Remigianum et Fuxense, aliquae contumaces fuerint. Ita etiam Pithoeanum. Sed in isto supra vocem contumaces scriptum est per speciem emendationis corruptae. Lectio quae habet contumaces adjuvari potest ex iis quae paulo post sequuntur, superbi et contumaces necantur.
 Salubribus praeceptis. Veteres editiones et duo libri veteres praeferunt consiliis salutaribus. At omnes alii libri habent praeceptis. Post verbum salubribus nihil aliud ex ista epistola exstat in codice sancti Arnulphi, et eorum quae desunt loco adjecta sunt consequenter duo fragmenta aliarum epistolarum, unum nimirum ex Epistola LXIV, ad Epictetum, et aliud ex Epistola LXXI, ad Stephanum usque ad finem. Judicii sui sic tempus constituit non obedientibus et Bod. 1.
 
 
-[0371C] {#pl.4.0371c}
+[371C] {#pl.4.371c}
 V.-- Ingredimur. Rigaltius posuit gradimur, ex libro nimirum Veronensi, cum quo consentit etiam Fuxensis. Vetus Remigianus habet graditur. Veram lectionem quam nos revocavimus exhibent omnia alia vetera exemplaria, septem Anglicana, et omnes editiones Rigaltiana antiquiores. Recte itaque fecit Reinhartus retinens lectionem veterum editionum. Angli maluerunt gradimur.
 
 
-[0371D] {#pl.4.0371d}
+[371D] {#pl.4.371d}
 Lucrati sumus fratres. Ista non reperi nisi in tribus codicibus antiquis. Alii, id est quatuordecim nostri et septem Anglicani, ita ferme habent, gratissimum est nobis. Stare eos ad salutem pariter nostro sermone formavimus. Difficile est inter ista constituere quid scripserit Cyprianus. Ego, si licet conjecturam facere, existimarem legendum esse ut in antiquis libris et editionibus: Quod si obtemperaverint, gratissimum est nobis. Stantes eos ad salutem pariter dignatione nostri sermonis formavimus.
 Christo Domino. Hanc lectionem praeferunt septem vetera exemplaria. Alia octo et quatuor Anglicana habent Christi Domini et Dei nostri praecepta servantes placeamus. Salubribus Lam. Ebor. Fructus pervenientis ad gloriam Bod. 1. Scandalo se fratribus offerant Lam. Bod. 2. NC. 1.
 EPIST. LXIII.--Sanctus Augustinus citat hanc epistolam et ex ea magnum fragmentum affert lib. IV de Doctrina christiana, cap. 21. Ac sicut dixerat Cypriani Epistolam ad Donatum ornatam esse spumeo verborum ambitu, sic istam ait scriptam esse submisso dicendi genere. Contra Goulartius putat Cyprianum istic vehementem fuisse.
 
 
-[0372C] {#pl.4.0372c}
+[372C] {#pl.4.372c}
 I.-- Ad Caecilium. Quamvis id quod dicturus sum videri possit aliquibus exigui momenti, dicam tamen. Posteditum librum Lactantii de Mortibus Persecutorum fuere qui disputarent 476 an Caecilii nomen scribendum esset cum diphthongo vel sine diphthongo. Ego vero aio plurimos veteres operum sancti Cypriani codices, et in his etiam Seguierianum omnium nostrorum vetustissimum, plures inscriptiones antiquas, et nummos veteres habere diphthongum. Novae tamen hujus disputationis praesidio fretus vir clarissimus, qui nuper nova editione donavit hunc librum Lactantii, hoc illius nomen scripsit absque diphthongo, ea de causa quod ita scriptum videbat in veteri codice ex quo liber ille emissus est in publicum, non animadvertens plurimos saepe errores contra orthographiam admissos esse a veteribus librariis et in antiquis inscriptionibus et nummis. Contendit autem vir optimus, ut id quoque dicam, librum illum non esse Lactantii, quia nomen ejus non habetur in veteri libro, omissum videlicet a librario festinante qui, ut in simili causa dixit Sirmondus vir istarum rerum peritissimus, cum omnia scriptoris istius nomina brevitatis studio describere nollet, pro ultimo, quod proprium erat, id potius imperite delegit quod primo loco occurrebat. Cum hanc viri celeberrimi observationem, qua ego usus eram, non inveniret novus ille editor in Sidonio Sirmondi, me in suspicionem malae fidei trahere voluit, tamquam si falso usus essem auctoritate Sirmondi ut id probarem quod susceperam probandum, non facturus haud dubie si legisset brevem istius praefationem de nominibus propriis mediae aetatis editam in initio notarum ad Sidonium. Vellem autem ut vir doctissimus et optimus Christophorus Matthaeus Pfaffius non scripsisset in praefatione ad editionem Epitomes Lactantii, nullum antiquum codicem operum Lactantii habere nomen Lucii Caecilii. Nam ego diu ante quam ista editio Epitomes prodiret monueram exstare heic Lutetiae in bibliotheca regia duos antiquissimos codices, in quorum uno vocatur Lucius Caecilius, in alio Lucius Caelius. Quod eodem redit.
 
 
-[0373B] {#pl.4.0373b}
+[373B] {#pl.4.373b}
 Caecilio fratri. Episcopo, ut reor, Biltensi in provincia proconsulari. Quippe Caecilius a Bilta interfuisse reperitur concilio Carthaginensi sub Cypriano. Alius est Caecilius presbyter qui Cyprianum ad agnitionem verae divinitatis a saeculari errore correxit. Illum enim e vivis excessisse ante Cyprianum, cui conjugem ac liberos suos de saeculo excedens commendavit, planum est ex libro quem Pontius diaconus scripsit de Vita Cypriani. Hanc historiam in contrarium convertit Baronius aiens, Pontii testimonio male usus, Cyprianum, cum Christi religionem amplexus esset, charissimam conjugem et dulcissimos liberos commendasse Caecilio presbytero. Idem Baronius existimavit hunc presbyterum fuisse aliquando magistrum Diadumeni Imperatoris. Verum hanc illius opinionem non posse esse veram ostendit vir doctissimus Pearsonius in annalibus Cyprianicis.
 
 
-[0373C] {#pl.4.0373c}
+[373C] {#pl.4.373c}
 Has ad vos. Melius, ut opinor, in libro Beccensi, de hoc ad te. Nondum videram hunc librum cum ista epistola excudebatur.
 Nostra et humana. Hanc lectionem praefert codex Seguierianus. Carnotensis et editio Morellii, nostra et humana mente. Fuxensis, hac humana mente, omissis illis nostra et, quae etiam desunt in Corbeiensi et in Turonensi. Beccensis, nostra et humana conscientia. Bodleiani duo, humana et novellam institutionem. Vide observationes Rigaltii.
 
 
-[0373D] {#pl.4.0373d}
+[373D] {#pl.4.373d}
 Tenetur. Non adnotassem varias hujus loci lectiones quae reperiuntur in vetustis exemplaribus, nisi Rigaltius monuisset legisse se in quibusdam libris veteribus tenebratur, eamque lectionem praetulisset vulgatae. Invenit autem illam in margine editionis Manutianae, ubi quidam studiosus adnotavit varias lectiones ex codicibus Italiae, et monuit tenebratur scriptum esse in Vaticanis duobus. At ego, qui tot vetera exemplaria contuli cum operibus Cypriani, in duobus tantum inveni tenebratur. Omnia alia habent tenetur, teneretur, tenebatur, aut teneantur. Caeterum arbitror nemini placere posse opinionem Rigaltii. Cicero in Oratione de Consulatu suo dixit: Nescio quis me tenet error. Et in Oratione pro Marcello: Etsi aliqua culpa tenear erroris humani. Ovidius lib. III. Metamorphoseon, Tantus tenet error amantem. Virgilius lib. X. Aeneidos dixit teneri malo errore.
 
 
-[0374B] {#pl.4.0374b}
+[374B] {#pl.4.374b}
 Quando aliquid. Fragmentum istud refert Paschalis II Papa in Epistola ad Pontium abbatem Cluniacensem, quae edita est in tomis Conciliorum.
 Inspirante. Ita antiquae editiones. Vocem aspirante, quam Rigaltius substituit, non alibi reperi. Angli, tamenetsi viderent in codicibus suis antiquis scriptum esse inspirante, retinuerunt editionem Rigaltii. Reinhartus rejecit. Exstat in epistola papae Paschalis. Humanam et novellam institutionem Bod. 3, 4. Duxi de hoc Lam. NC. 1, Bod. 1, 2, 3, 4. Tenebratur NC. 2. Vat.
 
 
-[0374C] {#pl.4.0374c}
+[374C] {#pl.4.374c}
 477 II.-- Commemorationem. Ita veteres editiones Manutiana antiquiores, sex libri nostri veteres, et quinque Anglicani, tum etiam Rhabanus, lib. I de Institutione Clericorum, cap. 31, ubi refert hunc Cypriani locum. Recte, ut opinor. Nam in capite XXII Evangelii secundum Matthaeum et in capite XI prioris Epistolae beati Pauli ad Corinthios Christus, cum institueret sacramentum Eucharistiae, dixisse fertur discipulis suis: Hoc facite in meam commemorationem. Dissimulandum tamen non est lectionem Manutii, id est commemoratione, inveniri in octo libris veteribus. Pamelius et Reinhartus posuerunt commemorationem, Rigaltius commemoratione. Et tamen idem Rigaltius in calce istius epistolae, ubi ista repetuntur, bis scripsit commemorationem. Angeli retinuerunt lectionem Rigaltii.
 Mixtus vino offeratur. Concilium Carthaginense III, canone 24: Ut in sacramento corporis et sanguinis Domini nihil amplius offeratur quam Dominus tradidit, hoc est panis et vinum aquae mixtum. Vinum autem poni debet in majori quantitate quam aqua, ut scribit etiam Richardus archiepiscopus Armachanus, lib. IX, cap. 9, de Quaestionibus Armenorum. Quare cum contra fieret olim in regno Sueciae, Honorius Papa III, scribens ad archiepiscopum Upsalensem, vetuit ne deinceps fieret, inquiens id perniciosum, valde esse. Ejus ea de re constitutio exstat in libris Decretalium et in quinta compilatione. Vide Emmanuelis Gonzales commentarium in titulum Decretalium de Celebratione Missarum. Singularis est constitutio synodalis Didaci Escolani episcopi Majoricensis edita anno 1659, his verbis: Cum sacrosanctum altaris sacrificium, in quo fons omnis sanctitatis et nitoris retinetur, minus decenter peragatur dum vinum rubrum consecratur, cum sic mundities altaris vix conservari possit, ideo hortamur omnes hujus diocesis presbyteros ut posthac vino albo in celebratione missarum utantur.
 
 
-[0374D] {#pl.4.0374d}
+[374D] {#pl.4.374d}
 Sanguis Christi non est aqua. Non legerat haud dubie hunc Cypriani locum Innocentius Papa VIII, cum Norvegis permisit ut sacrificium missae celebrarent sine vino. Quod illum eis concessisse testatur Raphael Voleterranus, lib. VII, pag. 159. Norvegiae Innocentii VIII pont. concessione permissum sine vino calicem sacrificare, quod ob immensa frigora vinum in ea regione importatum acescat. Cujus rei gratia legatio missa. In vetusto missali ms. ecclesiae sancti Martini Turonensis legi sequentia: Si per negligentiam evenerit ut perlecto canone et peracta consecratione nec vinum nec aqua reperiatur in calice, statim debet infundi utrumque, et sacerdos iterabit consecrationem ab illo loco canonis, scilicet, Simili modo postea quam coenatum est, » usque ad finem, ita tamen ut illas duas cruces omittat quas singulariter fecerit super panem. Quod si de simplici vino vel de aqua sine vino fiat consecratio, vinum reputatur pro sacramento, sed aqua non reputatur. Et ideo ista negligentia de aqua major est et majori poenitentia emendanda. Armeni, ut tradit Guido de Perpiniano, aiebant aquam non esse misecudam vino in sacramento altaris, et si aqua ponatur, dicebant nullum sacramentum esse. Hunc eorum errorem confutavit Eugenius Papa IV, apud Odoricum Raynaldum an. 1439, § 15. Etiam lacte pro vino usos esse quosdam antiquitus in sacrificio missae ostendit Joannes Baptista Casalius in opere de Veteribus sacris Christianorum Ritibus, c. 11, ubi tractat de calicis usu. Vide etiam Epistolam Joannis S. R. E. diaconi ad Senarium cap. 12, in tomo I Musei Italici Mabillonii, pag. 75, et notas Cotelerii in librum VIII Constitutionum Apostolicarum, c. 8.
 
 
-[0375D] {#pl.4.0375d}
+[375D] {#pl.4.375d}
 Vivificati. Unus codex regius et Rhabani editiones habent justificati. At duo codices manuscripti bibliothecae regiae et Colbertinae, in quibus habentur libri Rhabani de Institutione Clericorum, praeferunt vivificati. Et haec est vera lectio. Vos sciatis August. Testimonio effusus praedicatur Oxon.
 III.-- Recubans. Ita veteres editiones et plerique libri veteres et editio Reinharti. Pamelius scripsit recumbens, auctoritate sumpta, ut opinor, ex Rhabano. Quippe nullum veterem librum laudat ex quo acceperit hanc lectionem. Rigaltius illam invenit in Corbeiensi. Sane lectio Pamelii, sumpta videlicet, ut dixi, ex Rhabano, habetur in codice 4064 bibliothecae regiae et in codice 584 Colbertinae, in quibus exstat hic Rhabani liber. At codex 4063, ejusdem bibliothecae regiae et duo Colbertini sane vetustissimi et optimi, in quibus idem liber exstat, praeferunt recubans.
 
 
-[0376B] {#pl.4.0376b}
+[376B] {#pl.4.376b}
 Denotata. Ita veteres editiones et plerique libri veteres. In uno regio, in uno item Anglicano, in Gratianopolitano, in Fuxensi, in duobus a Pamelio laudatis, et apud sanctum Augustinum legitur denudata, in capite nono Geneseos et apud Rhabanum nudata, id est patefacta, revelata. In vetustis tamen Rhabani codicibus scriptum est notata. Hieronymus in Dialogo adversus Luciferianos: Nudatum patrem irrisit major filius et minor texit. Tertullianus in libro de Cultu Feminarum: Bonum non amat tenebras, gaudet videri, et in ipsas denotationes exultat, id est ostensiones, ut recte interpretatur Pamelius. Cassianus, Collat. 12, c. 9: Si qua forte inverecundius fuerint denudata, 478 id est denotata. Itaque istic voces denotatae et denudatae habent eamdem significationem. Alio sensu apud Tertullianum lib. I, ad Nationes cap. 10, ubi vide notas Gothofredi.
 
 
-[0376C] {#pl.4.0376c}
+[376C] {#pl.4.376c}
 IV.-- Genui te. Postea sequitur in antiquis editionibus et in quinque antiquis codicibus: Juravit Dominus et non poenitebit eum. Verum ea desunt in aliis codicibus antiquis, etiam in Veronensi et in Seguieriano et apud Rhabanum. Habentur tamen in Psalmo CIX, ex quo locus iste sumptus est et in libro primo Testimoniorum cap. 17. Manutius expunxit, Morellius reposuit, Pamelius rejecit. Pamelianam editionem secutae sunt posteriores. Certe absque illo additamento, quod superfluum videtur recte constat sensus. Epistola ad Demetriadem edita inter opera Hieronymi, quam quidam viri docti putant esse Pelagii: Melchisedech sacerdos Dei legitur, cujus meritum ex hoc facile intelligi potest quod multo post futurum Domini Sacramentum ante signaverit ac sacrificio panis et vini mysterium corporis et sanguinis expressit et sacerdotii sui typo Christi Sacramentum figuravit. Citat autem hunc Cypriani locum Alcuinus in Epistola ad Karolum M. edita in libro primo miscellaneorum nostrorum. De temporali porro sacerdotio Christi vide Matthaeum Bossum, lib. I, Epist. 77, ad Polycletum.
 
 
-[0376D] {#pl.4.0376d}
+[376D] {#pl.4.376d}
 Providens autem. Antiquae editiones et quinque libri veteres habent praevidens. Utraque lecti obona est.
 
 
-[0377C] {#pl.4.0377c}
+[377C] {#pl.4.377c}
 Benedicti sunt. Veteres editiones et quidam libri veteres praeferunt benedicentur. Verum lectionem vulgatam, quae nostra etiam est, confirmant editiones Manutii, Morellii, et Pamelii, tum etiam tredecim vetera exemplaria.
 Plenitudo veritatis. Ita nos restituimus ex fide trium veterum exemplarium, in quibus sic scriptum est, plenitudo veritatis veritatem praefiguratae imaginis adimplevit. Cyprianus, Epist. 74, p. 171: Consuetudo sine veritate vetustas erroris est. Propter quod, relicto errore, sequamur veritatem, et paulo post, quam veritatem nobis Christus ostendens in Evangelio suo dixit: Ego sum veritas. Citatur hic locus apud Gratianum, dist. 8, ex Epistola Gregorii ad Wimundum episcopum Aversanum, itemque alius ex Epistola ad Pompeium. Vide notas nostras ad Gratianum, pag. 443. Redeo nunc in viam. Tertullianus in libro de Virginibus velandis: Dominus noster Christus veritatem se non consuetudinem nominavit. Confirmat hanc emendationem nostram codex Fuxensis, in quo ita scriptum est, qui est plenitudo veritatis praefiguratam imaginem adimplevit, ubi excidit vocabulum veritatem, quod alii codices habent. Vetustum autem esse hunc errorem hinc colligi potest, quod cum nonnulli qui describebant opera sancti Cypriani legerent praefiguratae imaginis, viderent porro periodum non esse integram, addiderunt vocem rem, ita scribentes, veritatis praefiguratae imaginis rem adimplevit. Sic enim scriptum est in tribus antiquis exemplaribus. Videntur autem moti ad hanc vocem addendam, quia paulo ante legitur, quam rem per ficiens et adimplens Dominus. Sacramenti Dominici mysterium praefiguratum Aug. Reputatum NC. 1, 2. Ebor. Reputatum NC. 1, 2. Ebor. Sacrificii in pane Bod. 1, 2, 3. NC. 1, 2. Lin. Ebor.
 
 
-[0378C] {#pl.4.0378c}
+[378C] {#pl.4.378c}
 V.-- Praemonstrans immolatae. Vetus codex Remigianus, praenuntians immolare Christus.
 Subdidit. Ne quid dissimulem, facile mutassem hanc lectionem, eamque praetulissem quam reperi in codice sancti Eligii Attrebatensis, in quo legitur excidit. Quo etiam modo scriptum est in capite nono Proverbiorum. Nam vox subdidit non significat id quod dicere voluit Salomon. Verum non sum ausus mutare contra tot veterum librorum et editionum auctoritatem, praesertim cum videam scriptum subdidit in libro III Testimoniorum, et quia Prosper, sive quis alius, in libro II de Promissionibus et Praedictionibus Dei, c. 2, ita etiam legit. Sanctus Augustinus, lib. VII de Civitate Dei, cap. 20, legit suffulsit, et in capite II Epistolae ad Galatas substituit. Quid si istic apud Cyprianum poneretur subscidit pro subdidit? Vide notas Flaminii Nobilii ad caput IX Proverbiorum.
 
 
-[0378D] {#pl.4.0378d}
+[378D] {#pl.4.378d}
 Mactavit. Quatuor libri veteres habent occidit, editio vulgata sacrae Scripturae immolavit. Vide iterum Nobilium.
 Servos suos. Ita etiam lib. II Testimoniorum cap. 2. In libro Proverbiorum scriptum est ancillas suas in editione vulgata. At in Graeco LXX, legitur δούλοις.
 479 Excelsa. Unus codex regius magna, vetus Remigianus Sublimi. Vel hinc liquet quantum sibi licentiae et auctoritatis arrogaverint antiqui librarii. Sacramenti Lam. Bod. 2. Ebor. NC. 1. Praemonstrat Oxon.
 VI.-- Recubet. Soleo, ut vides, lector, adnotare frequenter hanc veterum librariorum audaciam, quae magna fuit etiam in hoc loco. Quidam enim libri veteres habent recubet dormiens, alii recubat dormiens, alii recumbit, recubuit, recubans dormiat, recubans et dormiens, et recubavit. Recubans et dormiens in passione et surgens Lin. Vinum itaque mixtum Ebor. NC. 2. Vino intelligatur Lam. Bod. 1, 2, 3, 4. Ebor. NC. 1. Praedicatur Lin. Bod. 1, 2. Ebor. NC. 1. Praedicetur NC. 2. Possumus Bod. 1. Ebibere Lin. NC. 1. Prius NC. 2. In quem Bod. 2.
 
 
-[0379C] {#pl.4.0379c}
+[379C] {#pl.4.379c}
 VIII.-- Praecanitur. Bona est haud dubie lectio earum editionum quae habet praecinitur. Mihi tamen visum est reponendam esse lectionem veterum editionum et tredecim veterum exemplarium. Sane codex sancti Albini habet praecanitur. Sed emendatum est antiquitus et positum praecinitur. In uno meo veteri scriptum est praecinitur.
 
 
-[0379D] {#pl.4.0379d}
+[379D] {#pl.4.379d}
 Praedicitur. Et heic quoque sequi placuit scripturam veterum editionum et veterum librorum nostrorum, quibus consentiunt etiam aliquot Anglicani. In Veronensi scriptum erat praedicatur.
 Findetur. Quamvis sciam omnes editiones et omnes fere veteres libros habere findetur, facile praetulissem lectio nem Fuxensis, in quo scriptum est scindetur, quia in capite XLVIII. Isaiae, ad quod respicit hic locus, legitur: Aquam de petra produxit eis, et scidit petram, et fluxerunt aquae. At cum viderem in libro quoque primo Testimoniorum, cap. 12, scriptum esse findetur, non sum ausus mutare.
 Beati esurientes. Ita omnes editiones et sex libri veteres, inter quos nomino Seguierianum. Recte profecto. Nam in libro III Testimoniorum cap. 1, legitur: Beati qui esuriunt justitiam; ubi editio Anglicana monet scriptum esse in octo codicibus antiquis: Beati esurientes et sitientes. Admonendum tamen existimavi decem antiqua exemplaria istic praeferre, Beati sitientes et esurientes. Cognoscetis veritatem Lam. Bod. Ebor. NC. 1. Loca inaquosa Lam. Ebor. NC. 1. Illis aquam Bod. 1, 2. Ebor. Lin. NC. 1. Bibetis, plebs Bod. 1. Sicut scriptum est Lam. Loquitur et dicit Lam. Significatum Bod. 3.
 
 
-[0380D] {#pl.4.0380d}
+[380D] {#pl.4.380d}
 IX.-- Hic est enim. Haec est lectio omnium fere veterum exemplarium. Tria tamen vetera et antiquae editiones praeferunt Hoc est enim. Quo etiam modo Nicolaus Faber in margine exemplaris sui editionis Pamelianae adnotavit se legisse in vetustissima editione quam ipse habebat.
 Novi testamenti. Vox novi deest in tredecim codicibus antiquis.
 Novum vinum. Vox vinum deest in Evangelio Matthaei, apud Hieronymum in titulo quaestionis secundae ad Hedibiam, in undecim codicibus antiquis, et in editionibus Manutii et Morellii. Deesse etiam constat in novem Anglicanis. Lectio vulgata, quae habet Cum illud bibam vobiscum novum in regno patris mei, magis placuit Pamelio, qui testatus est se eam invenisse in codice Affligemensi. Apud Varronem, libro V de Lingua latina: Novum vetus vinum bibo.
 Offerri. Codex Monasteriensis addit aut et celebrari.
 
 
-[0381C] {#pl.4.0381c}
+[381C] {#pl.4.381c}
 Si desit vinum. Codex Fuxensis, nisi vinum calici misceatur. Debemus NC. 2. Dominum Bod. 3, 4. Ebor. NC. 1, 2. Lin.
 X.-- Gratias egit. Haec est lectio omnium editionum quae Pamelianam antecesserunt. Pamelius autem ex unico codice Camberonensi mutavit et edidit gratias agens fregit. Quo etiam modo nos scriptum vidimus in Eligiano et in Remensi sancti Dionysii. At cum omnes fere libri nostri veteres et etiam Anglicani praeferant lectionem quam Pamelius rejecit, existimavimus illam esse revocandam. Sed sive hoc, sive alio modo legas, sensus est idem; adeoque retinenda erat vetus lectio.
 
 
-[0381D] {#pl.4.0381d}
+[381D] {#pl.4.381d}
 Aliter annuntiet. In codice Seguieriano scriptum est evangelizaverit. Ponit et dicit Lam. Bod. 1, 2. Gratias egit et Lam. Ebor NC. 1, 2. Agens fregit et Oxon. Similiter Lam. Hic est calix novi testamenti Lam. Lin. Ebor. Praecipiatur Bod. 3. Inveniemus Bod. 1. Calicem pari Bod. 1, 2, 3. Lam. Ebor. NC. 1, 2. Lin. Non est Lam. Bod. 2. Beatus Paulus docet Lin. Transferimini NC. 2.
 XI.-- Perquam. Ita istic et paulo post scriptum est in octodecim exemplaribus nostris et in sex Anglicanis. Quo etiam modo legisse Joachimum Vadianum videre est in libro II Aphorismorum ejus de Eucharistia. Ita quoque habent editiones Pameliana antiquiores. Pamelius itaque omnium primus posuit quam peroptimus, aiens verisimile esse hanc esse genuinam Cypriani lectionem. Sed ego puto illum in hoc errasse. Perquam etenim adverbium est quod emphasis causa praeponi solet, et quo usus est Cyprianus Epist. III, pag. 8: Perquam enim grave est, et in Epistola XXXI, pag. 43: Perquam enim nobis et invidiosum et onerosum videtur, etiam in editione Pamelii. Et ut exempla sumamus de saeculari litteratura. Cicero in libro II de Oratore dixit: Perquam optanda nobis varietas et incredibilis illa vis dicendi Carneadis. Valerius Maximus, lib. VII, cap 4: Perquam optimo genere consilii. A. Gellius, lib. I, cap. 4: Antonius Julianus rhetor perquam fuit honesti atque amoeni ingenii. Vide etiam Quintillianum, lib. VIII, in Prooemio, et c. 3, et lib IX, c. 1. Dissimulandum interim non est usum me esse quatuor exemplaribus antiquis in quibus scriptum480 est quam peroptimus. Porro quod ait Pamelius Remboltum fuisse primum qui scripserit perquam optimus, id certe verum non est. Nam ea lectio habetur in editione Spirensi et in veteri Veneta, quae multo antiquiores sunt ea quam Remboltus emisit.
 
 
-[0382D] {#pl.4.0382d}
+[382D] {#pl.4.382d}
 Redigat. Codex Fuxensis et unus Bodleianus, reducat. Unus meus et Monasteriensis, ad spiritalem amorem redigat.
 Sapore. Diverse scribitur hic locus. In editionibus Pameliana antiquioribus, in novem libris nostris veteribus, in tribus Anglicanis, in Camberonensi quoque quem laudat Pamelius, legitur sopore. At sapore praeferunt alia novem vetera exemplaria nostra et duo laudata a Pamelio. Dubitatum autem fuisse olim quonam modo scribendum esset colligi videtur ex uno libro meo vetere, in quo scriptum est sopore et supra lineam vel sapore. Praetulit autem Pamelius sapore ex conjectura olim sua, quam gavisus est invenisse se confirmatam auctoritate codicum Affligemensis et Coloniensis.
 
 
-[0383C] {#pl.4.0383c}
+[383C] {#pl.4.383c}
 Dominicam teneat veritatem. Codex Fuxensis, Dominica mente teneat veritatem. Quam peroptimus Oxon. Mixtus sit oportet. Neque enim aqua sola Lin. Et potato Lam. Ebor. Et poto Ver. Bened. Potans Lin. Potus sanguinem NC. 2. Epoto Oxon.
 XII.-- Apud Judaeos. Ista quae statim sequuntur usque ad de aqua vinum desunt in libro Beccensi et in eorum loco ista posita sunt. Nam quae apud Judaeos offerebantur spiritualem intellectum significabant. Quae Judaei in veteri testamento offerebant, omnia nunc completa sunt, quia lex vetus umbra fuit. Postmodum Dominus in Novum Testamentum in Cana Galileae coram Judaeis de aqua, etc.
 
 
-[0383D] {#pl.4.0383d}
+[383D] {#pl.4.383d}
 Et turbae. Ista non habentur in capite XVII Apocalypsis. Porro pro et turbae codex Remensis sancti Dionysii habet et tribus. Aquis . . . Significari NC. 2.
 XIII.-- Videmus in aqua. Haec verba, quae certo non sunt Julii Papae, ex Julio tamen refert Eugenius IV in Confessione missa ad Armenos apud Odoricum Raynaldum an. 1439, § 15. At Regino, lib. I, cap. 66, citat ex concilio Wormaciensi, cap. 29, ubi exstat in canone quarto in editionibus conciliorum. Vide notas ad Reginonem, pag. 550.
 Credentium plebs. Codex veronensis, credentium plebi sanguini ejus in quem credidit copulatur et conjungitur.
 Ut commixtio. In codice Beccensi scriptum est, ut commixtio illa non ab invicem separetur et unitas intelligatur Ecclesiae, id est plebis in Ecclesia constituta, si fideliter et firmiter in eo quod credidit perseveraverit, quam nulla res separare poterit ut nec ex eo quod minus erat semper maneat individua dilectione.
 
 
-[0384C] {#pl.4.0384c}
+[384C] {#pl.4.384c}
 Individua dilectio. Hanc lectionem, quae est optima, reperi in quatuordecim libris veteribus et in editione Pamelii, qui primus illam protulit. At editiones Manutii et Morellii et codex Beccensis habent individua dilectione. Veteres editiones et quatuor libri veteres, in divina dilectione. Ea lectio melior est quam ego retinui. Nam et in Epistola LVII, pag. 96: Perseveret apud Dominum nostra dilectio.
 Nam si vinum. Puto Paschasium Radbertum, cum eo loco uteretur, Cypriani verba mutasse ut illa faceret sua. Sic enim posuit in capite XI libri de Corpore et Sanguine Domini: Nam si vinum sine aqua offeratur, sanguis Christi incipit esse sine nobis. Si autem aqua sola, jam plebs videtur esse sine Christo. Quando autem utrumque miscetur et conjungitur, tunc recte mysterium Ecclesiae spiritaliter perficitur.
 
 
-[0384D] {#pl.4.0384d}
+[384D] {#pl.4.384d}
 Coeleste perficitur. Reliqua istius epistolae descripta non sunt in libro Beccensi.
 Sanctificando. Duo libri nostri veteres et duo Anglicani praeferunt sacrificando.
 Grana multa. Infra, Epist. LXXVI, pag. 153: Nam quando Dominus corpus suum panem vocat de multorum granorum adunatione congestum.
 Et commolita. Haec desunt in excerptis Flori, exstant tamen in codice Seguieriano. Ostendit Rigalt. Calicem Lin. NC. 1, 2.
 
 
-[0385C] {#pl.4.0385c}
+[385C] {#pl.4.385c}
 XIV.-- Si solus Christus. Citat hunc locum Gratianus dist. 8, cap. Si solus, cap. Si consuetudinem, et cap. Consuetudo. Ad locum autem istum Cypriani, ubi dicit solum Christum audiendum esse, Joannes cardinalis de Turrecremata ait vocem solus non excludere papam vel praelatos vel alios doctores aut praedicatores bonos, sed tantum antichristos, id est contrarios Christo, qui contraria praedicant.
 Alius ante nos. Ita scriptum reperimus in septem codicibus antiquis. Veteres editiones, etiam Manutiana et Morelliana, quod aliquis ante nos. Ita etiam codex 481 Thuanus et Carnotensis et duo libri veteres laudat in editione Pameliana. In Fuxensi scriptum est alius aliquid ante, in Turonensi aliud aliquis, in Corbeiensi alius aliquis.
 
 
-[0385D] {#pl.4.0385d}
+[385D] {#pl.4.385d}
 Neque enim. Codex Monasteriensis, nec alterius hominis consuetudinem sequi quemquam oportet.
 Traditione mutare. Unus codex regius habet ratione praecipitare. Non dicam Lam. Bod. 1, 2. NC. 2. Ebor. Dilectus Bod. 2. Ebor. NC. 1, 2. Nam Jesus Bod. 1. Ipse summus Bod. 1. Deo patri seipsum obtulit Lam. Ebor. NC. 1. Commemoratione Bod. 1, 2. Lin. Ebor. NC. 1, 2.
 XV.-- Redoleat sanguinem. Postea codex Corbeiensis addit, flagrantem ab infideli conscientia odor umbris matutinis fuerit agnitus et cognoscatur esse Christianus dum nos sanguine Christi confundimur. Quod ego miror animadversum non fuisse a Rigaltio. Hanc additionem inveni etiam in codice Turonensi et in Fuxensi. Sed non habetur in Seguieriano omnium vetustissimo. Hieronymus in Epistola ad Nepotianum de Vita Clericorum: Numquam vinum redoleas, ne audias illud philosophi: Hoc non est osculum porrigere, sed vinum propinare. Tertullianus in Apologetico: Idcirco et oscula propinquis offerre etiam necessitas erat, ut Spiritu judicarentur. At nunc in feminis prae vino nullum liberum est osculum. Respicit ad mores Romanarum mulierum, quibus non licebat bibere vinum, ut docent Plinius, lib. XIV, c. 13, et A Gellius, lib. X, cap. 23. De Moribus autem Christianorum, de quibus agitur in hoc Cypriani loco, vide Petavii animadversiones ad Epiphanium, pag. 265; et Josephum Vicecomitem, lib. III de Missae Ritibus, pag. 236.
 
 
-[0386C] {#pl.4.0386c}
+[386C] {#pl.4.386c}
 Qui confusus. Ita plerique libri veteres. At in uno Remigiano, in Divionensi, et in Gratianopolitano legitur: Qui me confessus fuerit coram hominibus, confitebitur eum filius hominis. Sic etiam in Pithoeano nisi quod illic legitur confundet pro confitebitur. At in libro de Lapsis, p. 190, scribit: Qui me confusus, etc. Vide Pamelii notas ad hunc locum. Specialiter percipitur et fideliter observatur Vat. Confusus me fuerit, coram hominibus confundet eum Bod. 2. NC. 1. Ebor.
 
 
-[0386D] {#pl.4.0386d}
+[386D] {#pl.4.386d}
 XVI.-- Dominicum celebrare, id est sacrificia divina offerre, sacrificare, ut recte explicat Pamelius. Alibi Dominicum significat Ecclesiam in quam Christiani conveniebant ad celebranda mysteria. Vide Baronium, ad diem 25 Decembris, Cardinalem Bonam, lib. I, cap. 3 et 19 Rerum Liturgicarum, et glossarium Latinum Cangii. Acta martyrum Donastistarum in libro II, Miscellaneorum nostrorum, pag. 66: An nescis, Satanas, in Dominico Christianum et in Christiano Dominicum constitutum? Aliud videtur esse Dominicum in Epistola falsa synodi Nicaenae ad Sylvestrum Papam edita in collectione Merlini.
 Post coenam. Vide Durantum lib. II, cap 51 de Ritibus Ecclesiae Catholicae.
 
 
-[0387C] {#pl.4.0387c}
+[387C] {#pl.4.387c}
 XVII.-- Scriptura enim. Undecim libri veteres, et in his Seguierianus, omissa mentione panis, ita referunt hunc locum: Scriptura enim dicit ut quotiescumque calicem in commemorationem Domini et passionis, etc.
 Et viderit. Rursum hic locus ostendit audaciam, negligentiam et oscitantiam veterum librariorum. Quidam enim libri veteres habent et viderit, alii, et videris, sed vide, sed videris, sed videamus. Aliquas enim harum lectionum falsas esse necesse est.
 
 
-[0387D] {#pl.4.0387d}
+[387D] {#pl.4.387d}
 XVIII.-- Increpantis. Quatuor antiqui codices ita distinguunt, objurgationem Domini. Increpantis vox est in Psalmo.
 Concurrebas ei. Sic etiam Epist. LXIII, pag. 120, ubi locus iste refertur, Tertullianus in libro de Spectaculis et quidam libri veteres habent concurrebas cum eo. Quo etiam modo legitur in Epistola Siricii Papae ad Himerium. Quidam alii simul currebas cum eo. Quam lectionem Pamelius ait se invenisse in codice Affligemensi et in Coloniensi.
 Particulam. In quibusdam exemplaribus antiquis, legitur portionem. Quo etiam modo scriptum est in Epistola LXVIII, et in Epistola Siricii.
 Ad Prophetas. In duobus libris veteribus scriptum est pseudoprophetas. Quod fortassis est melius. Nam Cyprianus in libro de Unitate Ecclesiae, pag. 197, referens alium locum ex eodem capite Hieremiae legitur dixisse: Nolite audire sermones pseudoprophetarum.
 
 
-[0388C] {#pl.4.0388c}
+[388C] {#pl.4.388c.2}
 Lumen saeculi. Retinui hanc lectionem, quia illam inveni in sexdecim codicibus antiquis. Alioqui praetulissem eam quae habet lux mundi, quam et veteres editiones et quinque libri veteres exhibent, nisi quod in Carnotensi scriptum est mundi vel saeculi. Κόσμον enim, quod est in Graeco, significat proprie mundum. Unde et Graeci, inquit Tertullianus in Apologetico, nomen mundo Κόσμον accommodaverunt. Ita etiam sanctus Hilarius, in libro I de Trinitate. Plinius, lib. II, cap. 4: Nam quem Κόσμον Graeci nomine ornamenti appellaverunt, eum et nos a perfecta absolutaque elegantia mundum. Vide Ludovicum 482 Caelium Rhodiginum, lib. I, cap. 5. Quamquam verum est scriptores ecclesiasticos saepe usurpare saeculum pro mundo.
 
 
-[0388D] {#pl.4.0388d}
+[388D] {#pl.4.388d}
 Tingentes. Quinque libri veteres et Affligemensis a Pamelio laudatus habent baptizantes, eodem sensu. Sic placuit librariis mutare pro arbitrio suo dictiones sancti Cypriani. De ligno et lapide NC. 2. Non ambulat Ebor. Mandavi NC. 2.
 
 
-[0389C] {#pl.4.0389c}
+[389C] {#pl.4.389c}
 XIX.-- Opto te. Vetus Remigianus: Semper vale in Deo Domino, frater charissime.
 EPIST. LXIV.--I. Epicteto, episcopo Assuritano in provincia proconsulari. Illi in ea cathedra successisse Victorem liquet ex concilio Carthaginensi sancti Cypriani. In concilio Bagaiensi damnatus est Praetextatus episcopus Assuritanus, in cujus loco Donatistae posuerunt Rogatum; in Collatione Carthaginiensi inter Catholicos et donatistas adfuit Evangelus, episcopus ecclesiae Assuritanae Catholicus.
 
 
-[0389D] {#pl.4.0389d}
+[389D] {#pl.4.389d}
 Fratres charissimi. Tres libri veteres praeferunt frater charissime. Quae lectio potest esse bona. Quippe epistola scripta est ad episcopum et plebem, et potuit Cyprianus eo modo scribere quo scripsisse reperitur Epist. LVII, ad Cornelium: quae cum scripta sit ex aequo ad Cornelium et ad omnem Ecclesiam Romanam, tamen inquit Cognovimus frater charissime, et mox stylum convertit Cyprianus ad omnes, qui propterea fratres charissimi vocantur paulo post. Ea discrepantia lectionum in Cypriano videtur orta esse ex notis. Nam anidmaverti frater charissime et fratres charissimi quandoque ita scribi in antiquis codicibus F. K. et FF. CC. eo modo quo dilectissimi vidi saepe scriptum DD.
 Fortunatianum, quem apostasia dejecerat ab episcopatu, cum sacrificasset idolis. Unde in codice sancti Arnulphi, cum scriptum fuisset apepiscopum scriptum est supra lineam apostatam eadem, ut videtur, manu. Propterea ergo Cyprianus eum ait quondam episcopum fuisse, nunc non esse. Similem loquendi modum adnotavimus in Epistola LIX, p. 97, de Victore quondam presbytero.
 
 
-[0390C] {#pl.4.0390c}
+[390C] {#pl.4.390c}
 Quod prodidit. Codex sancti Arnulphi perdidit.
 Fidei et virtutis. Quamvis haec lectio, quam et veteres editiones et duodecim libri veteres praeferunt, sit optima, silere tamen non debeo editionem Morellianam et quinque libros veteres habere virtutis et fidei. This note appears at the foot of column 392, but its callout letter, (f), has not been printed in the text Consecrata Ver. Asturas Lin. Thu. Foss. Corb. Asturas Lin. Thu. Foss. Corb.
 
 
-[0390D] {#pl.4.0390d}
+[390D] {#pl.4.390d}
 II.-- Diaboli sacerdotibus. Codex Fuxensis, diabolo aut sacerdotibus ejus.
 Sacrilegio et crimini. Codex Gratianopolitanus, quae capta fuerat sacrilegio et crimine. Corbeiensis, sacrilegiorum et criminum. Quae lectio videtur esse melior, si vox captiva retineatur. Hieremiae cap. XLIX, captivos filiorum Anmon. Neque enim dicitur servus domino, sed servus domini. Hinc apud Ciceronem servi legum, seditionum, cupiditatum. Idem dicendum de captivis, qui sui juris non sunt.
 Ad altare sancti. Ita omnes fere libri veteres, etiam Anglicani, et editiones omnes ante Erasmicam, in qua legitur ad altare sanctum. Quamquam hanc quoque lectionem praeferunt duo libri veteres. Rigaltius, omissa voce altare, posuit ad sanctum, auctoritate, ut ipse ait, codicis Veronensis, quod ego tamen non inveni in margine exemplaris mei editionis Manutianae, et lectionem illam ait esse rectissimam, non animadvertens hunc eumdem locum infra Epist. LXVIII, pag. 117 et Epist. LXII, pag. 129 editum à semetipso fuisse eodem omnino modo quo ego istic restitui. Is qui scripsit codicem Fuxensem posuit ad altare Domini, quod confirmat emendationem nostram. Ait autem Pamelius reperire se non potuisse quem Scripturae locum citet Cyprianus. Goulartius vero ait alludere eum ad varia Mosis dicta in Exodo, praesertim de sacerdotum altari Jehovae inservientium officio. Recte profecto. Nam locus iste sumptus est ex capite XXVIII Exodi secundum versionem Septuaginta interpretum. In editione nostra Vulgata sacrae Scripturae legitur: Vel quando appropinquant ad altare ut ministrent in sanctuario, ne iniquitatis rei moriantur. Versio qua sanctus Martyr usus est dilucidior est et facilior ad intelligendum sensum hujus loci. Hieronymus in Dialogo adversus Luciferianos legebat, cum accedunt ministrare sancta. Quae lectio multum accedit ad eam quae citatur ex codice Veronensi.
 
 
-[0391D] {#pl.4.0391d}
+[391D] {#pl.4.391d}
 Quorumdam pectora. Codex Gratianopolitanus, quosdam peccatores. Dei deest in Corb. Qui accedunt Bod. 1, 2. Lam. Ebor. NC. 1, 2. Lin. Si qui Oxon. Irruentium Lin. NC. 1. Abrupta Bod. 1.
 III.--483 Cruditate. Hieronymus in Epistola ad Rusticum monachum, erumpentem cruditatem, quae parens libidinum est. Salvianus lib IV, cap. 3, cruditate, distenderis, ubi codex Corbeiensis habet crudelitate; lib. VII, cap. 16, alios cruditate distentos, ubi codex Colbertinus habet crudelitate. Et apud Avitum Viennensem Epist. LXXXV, gentium distantia cruditatem. Pro quo in codice Viennensis Marnaesii scriptum est crudelitate. Crudelitatem itaque et cruditatem antiqui librarii quandoque commutabant.
 Ad altaris impiamenta. Hic in primis locus ostendit audaciam et inscitiam veterum librariorum. Codices enim Fuxensis, Metensis, sancti Arnulphi, et Gratianopolitanus habent impia mente, Monasteriensis amplas mentes; Divionensis et unus Remigianus per simplas mentes unus meus vetus, per simplicia merita. Quarum lectionum nulla bona est. Sex Anglicani habent ad altaris sanctificationem impia mente accedunt, ubi vox sanctificationem addita videtur a librario non intelligente quod scribebat.
 
 
-[0392C] {#pl.4.0392c}
+[392C] {#pl.4.392c}
 Impiamenta. Festus Pompeius: impiatus, sceleratus. Vocabulum deductum a verbo impio, quod significat committere crimen adversus pietatem. Unde apud Plautum Rudente legitur: Si erga parentem aut deos impiavi; quod interpretes exponunt ac si Plautus dixisset: Si impius fui erga parentes. Apuleius, lib. I Metamorphoseon: Ut adhuc credam cruore me esse humano aspersum atque impiatum, et lib. II, Habetis itaque reum tot caedibus impiatum. Contra dicebant etiam Piamentum. Plinius lib. XXV, cap. 4: Hac evulsa scrobem repleri vario genere frugum religio est ad terrae piamentum, et cap. 9; Favis ante et melle terrae ad piamentum datis; lib. XXXVII, cap. 1, satis piamenti in unius gemmae voluntario damno videretur. PIARE vetus verbum est quod invenitur apud Plautum, Horatium, Senecam, alios. Significat autem purgare vel expiare.
 
 
-[0392D] {#pl.4.0392d}
+[392D] {#pl.4.392d}
 Et omni vigore nitendum. Cum ista exstent in omnibus antiquis editionibus, in omnibus codicibus nostris et in Anglicanis, mirum est excidisse in Rigaltiana. Reinhartus et Angli reposuerunt. Agere sacerdotem Lin. Lapsus laicos Oxon.
 IV.-- Sed teneant. In uno codice regio legitur, sed teneant integri salutis suae tenorem et integritatis conservent et custodiant perpetuum vigorem. Melius in codice sancti Arnulphi, salutis suoe tenorem et integritatis conservatae a se et custoditae perpetuum vigorem. Atque ita reponendum esse puto. In Gratianopolitano desunt haec, integri salutis suae tenorem.
 
 
-[0393C] {#pl.4.0393c}
+[393C] {#pl.4.393c}
 V.-- Fallaci et mortali. Ita Erasmus et quatuor libri veteres. At vetustiores editiones et quatuor item libri veteres habent falsa et mortali seductione.
 Seductione. Ita reponendum esse permotus sum auctoritate veterum editionum et omnium fere veterum librorum. Nam vocem circumventione, quam Erasmus invexit, non reperi nisi in tribus antiquis codicibus. Angli testantur illam non fuisse in suis.
 Desiderantissimi. Ista, quae exstant in undecim codicibus antiquis et in antiquis editionibus, quae vero Erasmus expunxit, ac postea alii omiserunt, ego restitui, eam etiam ob causam quod scio Cyprianum frequenter ea formula usum esse in scribendo. Praeter auctoritatem veterum exemplarium sancti Cypriani, in quibus semper vidi scriptum desiderantissimi, exstat apud Sponium pag. 208, inscriptio vetus quae sic etiam habet. Item apud Julium Capitolinum in Albino, fratri amantissimo et desiderantissimo. In editionibus Epistolarum sancti Leonis Papae ad Eutychem legitur: Dilectissimo filio Eutycheti. At in codicibus Rustici diaconi legitur Desiderantissimo filio Eutychi; et in calce pro dilectissime fili legitur fili desiderantissime, ut monui in mea Conciliorum editione pag. 1011. Ibidem pag. 1514, legi desiderantissimis, in Epistola Cyrilli ad Monachos edita in actis concilii quinti, ubi vulgo scriptum est desiderantissimis. Et sane cum ista vox descendat a participio desiderans, necesse est ut scribamus desiderantissimus. Benedictini nostri ita interdum scripserunt in sua editione Operum sancti Augustini. Qui se falsa Bod. 1. NC. 2. Imputabitur Lam. NC. 1. Bod. 2. Ebor.
 
 
-[0393D] {#pl.4.0393d}
+[393D] {#pl.4.393d}
 EPIST. LXV.--Hanc Epistolam fere totam integram exscripsit et suam fecit Goffridus abbas Vindocinensis lib. IV, Epist. XXII, scribens ad Amblardum abbatem sancti Martialis Lemovicensis, mutatis mutandis. Nam quae istic de diacono superbo dicuntur, ea Goffridus 484 transtulit ad monachum contumacem et contumeliosum in abbatem suum. Alterius diaconi superbi vocati Maximiani mentio est apud Augustinum in libro de Correctione Donatistarum, cap. 4, et in Epistola ad Bonifacium comitem.
 
 
-[0394C] {#pl.4.0394c}
+[394C] {#pl.4.394c}
 De diacono. Retinuimus hanc inscriptionem, quam et veteres editiones praeferunt et omnes fere libri veteres. Quidam habent de diacono tantum, alii de diacono ejus, alli denique de diacano contumaci.
 I.-- Rogatiano. Episcopo Novensi in Mauritania. Interfuit concilio Carthaginensi sub Cypriano. Collationi Carthaginensi inter Catholicos et Donatistas adfuit Felix episcopus Novensis Catholicus. Alia fuit Nova in Moesia secunda, cujus episcopus Petrus nominatur in codice encyclio cap. 19, in editione nostra; cap. 12, in editione Harduini, qui sequi noluit nostram, sed turbavit ordinem institutum ab eo qui primus collegit Epistolas in codice encyclio contentas. Et tamen sciebat me conquestum esse de iis qui Romanae Conciliorum editioni praefuerunt quod mutassent ordinem veterem contra mentem ejus qui collegit Epistolas encyclias.
 
 
-[0394D] {#pl.4.0394d}
+[394D] {#pl.4.394d}
 Collegae mei. Angli, qui vocem mei legebant in suis codicibus manuscriptis, illam tamen omiserunt in sua editione. Quod cur ita fecerint divinare non potui, nisi quod puto illos, ut saepe alias, voluisse retinere lectiones editionis Rigaltianae. Agnoscere tamen facile poterant erratum istic esse in editione illa, indicante etiam errorem Epistola sequenti, in cujus initio scriptum est: Graviter commoti sumus ego et collegae mei qui praesentes aderant. Caeterum vocem a Rigaltio et Anglis omissam praeferunt omnes editiones antiquae, XVIII libri nostri veteres, et etiam quidam Anglicani. Itaque si deest in aliquibus, qui sane sunt pauci, existimandum est id evenisse per indiligentiam et oscitantiam librariorum.
 De diacono tuo. Si lectio libri Lamoniani et alius cum veteris in editione Anglicana laudati certa est, diaconus ille vocabatur Cassius. Concilio Carthaginensi sub Cypriano interfuit Cassius episcopus Macomadiensis.
 
 
-[0395C] {#pl.4.0395c}
+[395C] {#pl.4.395c}
 Superbisse. Hanc lectionem inveni in tribus tantum libris veteribus. Habetur tamen in antiquis editionibus. Manutius posuit superbi esse. Sic etiam septem libri nostri veteres et septem Anglicani. Morellius scripsit superbire.
 
 
-[0395D] {#pl.4.0395d}
+[395D] {#pl.4.395d}
 Probaretur. Ita duodecim libri nostri veteres et septem Anglicani. Veteres editiones ante Pamelianam habent probarentur. Ipse emendavit ex quatuor codicibus manuscriptis et veteri excuso pro eo quod Remboltus ediderat probarentur. In quo falsus est Pamelius. Nam editio quoque Spirensis et Veneta vetus habent eamdem lectionem; eamque nos etiam invenimus in octo exemplaribus manuscriptis. Ratum Erasm. Ejus omit. Oxon.
 II.-- Populi tui. Septem libri veteres habent plebis tuae. At in Epistola LV, pag. 80, et in Epistola LXIX, pag. 122, et lib. III Testimoniorum, cap. 12, scriptum est populi tui. Sic etiam legitur in editione vulgata Novi Testamenti, cap. XXIII Actorum. Vide supra pag. 454.
 Dominus etiam. Hunc locum valde decurtatum et mutilum refert Juo parte V, cap. 355, et Gratianus dist. 93. Correctores Romani suppleverunt ex Epistola Cypriani.
 
 
-[0396C] {#pl.4.0396c}
+[396C] {#pl.4.396c}
 Sub ictu passionis. Tertullianus in libro de Oratione dixit sub instantia passionis, ut recte monuit Rigaltius, qui refert locum similem ex sermone VIII sancti Leonis de Passione Domini. At Pamelius edidit substantia passionis. Quo etiam modo scriptum est in libro Agobardi bibliothecae regiae.
 
 
-[0396D] {#pl.4.0396d}
+[396D] {#pl.4.396d}
 Exprobra. Sic etiam in Epistola LXIX, ad Florentium pag. 122. Apud Hieronymum lib. II, adversus Pelagianos legitur argue de zelo seu de peccato.
 Quae omnia. Vide notas nostras ad Agobardum pag. 107. Dicit add. Lam. Bod. 1, 2. Et honora Bod. 1. Respondit dicens Bod. 2, Lam. Dignationem Bod. 1. Subditus Lin. Testimonium improba Lam. Ebor. Bod. 2, NC. 1, 2.
 III.-- Diaconi . . . . Apostoli constituerunt. Vide Tertullianum in libro de Exhortatione Castitatis.
@@ -3345,35 +3344,35 @@ Et honorem sacerdotis. Codex Beccensis, et ut honorem sacerdotis agnoscat. Carno
 485 Circa eum. Quamvis haec lectio ferri possit, mallem tamen eam quam quinque exemplaria vetera praeferunt, in quibus scriptum est contra eum. Ego enim saepe vidi scriptum in antiquis codicibus circa pro contra ut e diverso. Nihil tamen volui mutare. Oportet Cassium diaconum Lin. Contemnat Lam. NC. 1, Ebor.
 
 
-[0397C] {#pl.4.0397c}
+[397C] {#pl.4.397c}
 EPIST. LXVI.--I. Furnis. Collationi Carthaginensi inter Catholicos et Donatistas adfuit Florentius episcopus Furnitanus Donatista, concilio vero Carthaginensi sub Bonifactio episcopo Simon episcopus plebis Furnitanae. Eo vero tempore quo haec scribebat Cyprianus Furnitanorum episcopus erat Geminius, ut docent acta concilii Carthaginensis habiti sub Cypriano, idem fortasse qui Geminius Victor istic nominatur, ut conjecit Pamelius, quem refellit Pearsonius in annalibus Cyprianicis ad annum 249.
 
 
-[0397D] {#pl.4.0397d}
+[397D] {#pl.4.397d}
 In concilio. Nulla, quod sciam, istius concilii mentio habetur alibi quam in hac Epistola. Rigaltius putavit haec Cypriani verba transcripta ab illo esse ex decreto concilii. Nescio autem an ea sententia possit esse vera. Vide Julium Nigronium in Tractatu XIV Ascetico, cap. 2.
 Clerico ministerio. Hanc lectionem, quam undecim libri veteres exhibent, praefero, quia puto illam melius convenire cum stylo Cypriani. Et tamen difficile est constituere veram lectionem hujus loci. Veteres enim editiones et quatuor libri veteres habent clericali ministerio, editio Manutiana et undecim libri veteres clerico ministerio, cum quibus consentit vetus Remigianus, quamvis illic per errorem scriptum sit cleri comministerio. Fuxensis et Beccensis habent cleri ministerio, Pithoeanus clericorum ministerio.
 
 
-[0398C] {#pl.4.0398c}
+[398C] {#pl.4.398c}
 Quanto magis molestiis. Rigaltius posuit quanto magis clerici molestiis. Verum vocem clerici non agnoscunt aliae editiones, excepta Anglicana, quae Rigaltianam imitatur, neque vetera exemplaria. Certe supervacanea est et inutilis. Itaque recte Reinhartus illam expunxit. Nos secuti sumus vetera exemplaria et veteres editiones
 
 
-[0398D] {#pl.4.0398d}
+[398D] {#pl.4.398d}
 Ordinatione clerica. Et hanc quoque lectionem praefero ob congruentiam cum stylo sancti Cypriani, quamvis eam non repererim nisi in quinque libris veteribus et in editione Manutiana. Morelliana et unus vetus codex regius habent ordinatione clericali, Veronensis et alii octo ad ordinationem clericam, veteres editiones et octo vetera exemplaria ad ordinationem clericalem. Editio mea confirmatur etiam auctoritate Cypriani, qui Epist. XXXIII, pag. 46, dixit: Merebatur talis clericae ordinationis ulteriores gradus. Item in versione Epistolae Firmiliani, pag. 149: Sibi potestatem clericae ordinationis assumentes. Assistebant Foss. Spir. Remb. Nobiscum Thu. Corb. Custodem Lam. Ebor. Ben. Implicat Foss. Negotiis Lam. Ebor. Lin. NC. 1, 2. Bonis rebus Bod. 2. Ebor. NC. 2. Lam. Qui spiritualibus Impr. Et cum terram Thu. Reciperet Oxon. Donaria NC. 2.
 
 
-[0399D] {#pl.4.0399d}
+[399D] {#pl.4.399d}
 II.-- Pro dormitione. Hoc loco rursum observanda est inscitia et incuria veterum librariorum. Duo libri veteres pro dormitione habent ordinatione, falso et inepto sensu. Idem dicendum de voce deprecatio, quae paulo post sequitur, pro qua in libro Corbeiensi et in Fuxensi legitur delegatio. Angli monent ita quoque scriptum esse in Thuano. Quod verum non est. Quippe hae duae voces, aut deprecatio, in illo desunt, et nihil in earum loco positum est.
 Dormitione. Mortis nomen, ut ad Epistolam tertiam observat Rigaltius, quantum poterant evitabant Christiani ob spem resurrectionis et vitae sempiternae. Itaque pro mortuo dicebant praemissum, et pro morte obitum, excessum, dormitionem, et assumptionem, uti facile esset probare testimoniis Tertulliani, Cypriani, Hieronymi, et aliorum. Vide annotationes Erasmi in caput IX Lucae. Assumptionem Petri, assumptionem Pauli et caeterorum saepe reperi in antiquis codicibus qui continent vitas sanctorum. Nota est controversia quae aevo nostro emersit in ecclesia Parisiensi propter Assumptionem beatissimae virginis Mariae. Non est hujus loci eam retractare. Illud tantum dicam: Joannem Papam XXII putasse illam nondum in coelum ivisse et illam non intraturam in gaudium domini sui ante diem judicii. Vide notas nostras ad vitas Paparum Avenionensium, pag. 789.
 
 
-[0400D] {#pl.4.0400d}
+[400D] {#pl.4.400d}
 Sacerdotes et ministros. Codex Fuxensis, sacerdotes et Dei ministros ab altario ejus et ecclesia evacuant ad saeculares molestias devocant.
 Ministros. Editiones Erasmi et Morellii addunt suos levitas. Ego hanc Epistolam inveni in XIX exemplaribus antiquis, et in nullo eorum reperi hoc additamentum. Recte ergo fecerunt Manutius et alii illud abjicientes. Pro eo sacrificium, nec pro dormitione Lam. Ebor. Bod. 2. NC. 1, 2. Oblatio aliqua nomine ejus in Ecclesia, ut sacerdotum Bod. 1. Thu. Aut delegatio aliqua nomine ejus Corb. Desunt seqq. in Lam. Ebor. NC. 1; et quidem formula ista valedictoria in mss. plerisque perpetuo abest.
 493 EPIST. LXIX.--I. Pupiano. Joannes Tristanus a sancto Amantio in tomo secundo Commentariorum suorum pag. 493 suspicatur legi heic posse Pupienus, quia in Historia Augusta invenit plures ita nominatos. (Crediderim Pupianum invidisse Cypriano Caecilii nomen et per contemptum Thascii titulo salutasse, quo inter gentiles noscebatur. [OXON.])
 
 
-[0401D] {#pl.4.0401d}
+[401D] {#pl.4.401d}
 Minora. Codex Carnotensis, minima. Sum deest in Spir. Innom. Erasm. Contendere. Lam. Ebor. Bod., 2. NC. 1, 2. Ben. Neap. Concedere Ver.
 II.-- Fides vero sincera. Codex sancti Arnulphi: Fides vero incerta sit veritatis, nisi alius sit praedicator et testis.
 Testis est de me. Codex Fuxensis, testificat de me.
@@ -3381,71 +3380,71 @@ Fidei suae viribus. Ita legi in undecim antiquis exemplaribus et in editionibus 
 III.-- Quia et Dominus. Codex sancti Arnulphi, quia et Apostoli humiles fuerunt.
 
 
-[0402D] {#pl.4.0402d}
+[402D] {#pl.4.402d}
 Exerere. Idem codex experiri.
 Populum. Retinui hanc lectionem, quia convenit cum pluribus antiquis codicibus, et quia ita legitur in Epistola LV, pag. 81, et in Epistola LXV, pag. 113. Et tamen plebis tuae scriptum est in duodecim vetustis exemplaribus nostris et in septem Anglicanis, in veteribus editionibus, et etiam in Manutiana et Morelliana.
 Persecutio enim. Codex sancti Arnulphi: Persecutio enim te venientem ad summam. Episcopum episcopo, et judicem judici Bod. 2. Lam. Ebor. Sacerdotibus Lin. NC. 2. Amisissent Lin. NC. 2. Plebis Bod. 1, 2. Lam. Ebor. Lin. NC. 1, 2.
 IV.-- Me autem. Multum variant in hoc loco libri veteres. In Divionensi quippe, in Metensi sancti Arnulphi, et In Lamoniano scriptum est: Me autem proscriptionis honore depressit, cum magis publice legeretur: Si quis de bonis Caecilii Cypriani episcopi. Sic etiam fere unus meus vetus. Unus Remigianus sic: Me autem cum proscriptio Caecilii Cypriani legeretur, Si quis tenet possidet, honore depressit, cum magis publice legeretur: Si quis tenet 494 de bonis Caecilii Cypriani episcopi Christianorum, proscribatur, ut etiam, etc.
 
 
-[0403C] {#pl.4.0403c}
+[403C] {#pl.4.403c}
 Onere. Sex libri nostri veteres duo Angelicani, et Veronensis habent honore, ut in locis paulo ante laudatis tria horrore. Vide observationes Rigaltii.
 Episcopi Christianorum. Erasmi editio addit proscribatur. Quod ego nuspiam inveni quam in Remigiano quem paulo ante laudavi. Sed illic omnia sunt valde confusa et permixta.
 Vicaria ordinatione. Vide notas nostras ad Lupum Ferrariensem pag. 422, 425, 427. Credebat . . . crederet Bod. 1, 2. Lam. Ebor. Lin. NC. 1, 2.
 V.-- Inde enim. Veteres editiones et Morelliana et octo vetera exemplaria habent: Unde enim schismata et haereses obortae sunt et oriuntur nisi dum episcopus. Nos secuti sumus auctoritatem plurium veterum exemplarium.
 
 
-[0403D] {#pl.4.0403d}
+[403D] {#pl.4.403d}
 Indignus hominibus. Hanc lectionem confirmant undecim libri veteres et editiones Manutii et Morellii. At antiquae et duo libri manuscripti praeferunt ab indignis hominibus. Sic Paulinus episcopus Treverensis indignus Ecclesia ab episcopis Arrianis judicatus est, ut monuimus ad Lupum Terrariensem, pag. 486.
 Nec fraternitas. Codex Fuxensis, nec clerus habuerit episcopum. Quam lectionem ego lubenter praeferrem, si plurium veterum librorum auctoritate niteretur.
 Et communicatio. Quatuor libri veteres, et lege communicationis tradita.
 Cognitionis tuae auctoritate. Tres libri veteres, cognitionis tuae judicio reformare. Duo alii, cognitionis tuae vigore reformare. Ita etiam Sorbonicus, nisi quod in eo vox vigore excidit librario. In Thuano scriptum est cognitionis tuae victore formare. In Lameniano cognitionis tuae victorem. Quae omnia viderentur innuere legendum fortean esse cognitionis tuae vigore. Spiritus sanctus antistitem Lin. Novus credentium Bod. 1, 2. Lam. Ebor. Lin. NC., 1, 2.
 
 
-[0404C] {#pl.4.0404c}
+[404C] {#pl.4.404c}
 VI.-- Et ducem pecudes. Quidam libri veteres istic omittunt vocem pecudes, et judicem scriptum habent pro ducem.
 Latrones mancipi. Id est principi, duci suo, seu praeposito, ut dicet paulo post Cyprianus. Lucifer Calaritanus, in Apologia secunda pro sancto Athanasio: Ex fructibus tuis, Imperator Constanti, non esse Christianus sed plane manceps latronum esse cognosceris. Mancipem operarum dixit Suetonius in Vespasiano eum qui ex Umbria in Sabinis ad culturam agrorum quotannis commeare solebat. Prudentius in Carmine de sancto Vincentio martyre custodem carceris vocat mancipem: Tum ipse manceps carceris et vinculorum janitor. Cicero lib. I Officiorum: Etiam leges latronum esse dicuntur quibus pareant, quas observent. Item in Oratione pro domo sua: Postremo ne in praedae quidem societate mancipem aut praedonem factum reperire potest. Caelius Calcagniuus lib. I, Epist. 21, mancipes interpretatur, conductores redemptoresque vectigalium. Vide Jacobi Gothofredi notas ad librum primum Tertulliani, ad Nationes cap. 9.
 
 
-[0404D] {#pl.4.0404d}
+[404D] {#pl.4.404d}
 Quanto simpliciores. Quinque libri veteres habent: Quanto simpliciora et meliora vobis sunt bruta et crudeles ac furentes. In uno vero in quo eadem lectio reperitur scriptum, est muta pro bruta. Fuxensis: Quanto simpliciores et meliores bruta animalia. Et fidem servant latrones, mancipi Oxon. Mancipia Lam. Bod., 1, 2. Ebor. NC. 1.
 
 
-[0405C] {#pl.4.0405c}
+[405C] {#pl.4.405c}
 VII.-- Tot episcopi. Revocavi lectionem veterum editionum, quae confirmatur auctoritate veterum exemplarium. Manutius et Morellius posuerunt coepiscopi. Quae lectio reperitur in septem antiquis codicibus.
 Quaestionati. Id est quaestioni appliciti. Carnifices vocantur quaestionarii in veteri versione concilii Ephesini et apud Marium Mercatorem. Vide supra, p. 408.
 Solus integer. Sic Hieronymus in Epistola ad Pammachium, alloquens Joannem Hierosolymitanum, ait: Tu beatissimus Papa et fastidiosus antistes, solus dives, solus sapiens, solus nobilis ac disertus, conservos tuos et redemptos sanguine Domini tui rugata fronte et obliquis oculis despicis. Contrario sensu Socrates apud Ap uleium in libro primo Metamorphoseon vocatur integer, sanus, incolumis. Recesserunt Bod. 1. Nisi omne Lam. Ebor. Lin. Bod. 2. NC. 1.
 
 
-[0405D] {#pl.4.0405d}
+[405D] {#pl.4.405d}
 VIII.-- Ejiciendi forent. Rufinus in Psal. XXIV, loquens de hujusmodi hominibus, ait: Non solum enim foris, sed etiam in ipsa intus Ecclesiae communione non desunt inimici.
 Aedificanda. Sic omnino scribendum est. Nondum enim cum haec dicta a Petro sunt, Christus ei sponsionem fecerat de aedificanda super ipsum Ecclesia. Hanc autem lectionem praeferunt plures antiqui codices et veteres editiones. Vide annotationes Erasmi in caput XVI Matthaei.
 495 Ecclesiae nomine. Quia Petrus gerebat totius Ecclesiae figurata generalitate personam, ut ait Augustinus. Inutiliter se torquent qui argumentum hoc alio transferre conantur.
 Obaudire nolentium. Ita veteres editiones et quatuor libri veteres. Ita etiam apud Nicolaum de Cusa lib. XI, cap. 14 de Concordantia Ecclesiae Catholicae. Manutius posuit volentium. Quod etiam placuit Morellio, Pamelio, et Rigaltio, qui tamen in Erratis annotavit legendum esse nolentium. Id vero non animadverterunt Angli, qui alioqui fere semper sequuntur editionem Rigaltii. Posuerunt enim in sua volentium. Reinhartus amplexus est emendationem Rigaltii. Haec autem est vera lectio. Alia ferri non potest.
 
 
-[0406C] {#pl.4.0406c}
+[406C] {#pl.4.406c}
 Scire debes. Apud Juonem parte V, cap. 360, et apud Gratianum VII, q. 1 citatur ex Epistola Cypriani ad Papaianum sive ad Papinianum, ut alii scripsere. Correctores Romani emendaverunt et monuerunt exstare in Epistola ad Florentium Pupianum. Ex hoc loco Joannes de Turre Cremata sumpsit argumentum invehendi in episcopos titulares, qui neque ecclesiam habent neque plebem, de quibus nos nuper nonnulla satis curiosa diximus lib. III, cap 19, Historiae Tutelensis. De his tollendis actum est anno 1547, die sabbati quinta Februarii in Concilio Tridentino, quod ab iis multa damna et incommoda sustineat Ecclesia et nullam vel modicam utilitatem recipit, ut ex codice MS. archivi Vaticani docuit Odoricus Raynaldus an. 1547, § 76. De iis etiam tollendis actum postremo est ad relationem illustrissimi viri Francisci Bosqueti episcopi Lodovensis anno 1656, in conventu Ecclesiae Gallicanae. Vide Acta, pag. 300, 344.
 
 
-[0406D] {#pl.4.0406d}
+[406D] {#pl.4.406d}
 Episcopum in Ecclesia. Certissimum est episcopum in Ecclesia esse et Ecclesiam in episcopo. Ecclesia enim est plebs sacerdoti adhaerens. Fuit quidam scriptor non incelebris qui desinente Christi saeculo XVI, ita explicaret hunc Cypriani locum ac si Cyprianus sensisset summum Pontificem esse supra concilium, cum tamen nulla istic mentio fiat Episcopi Romani neque concilii. Sic saepe fit ut zelus abripiat homines in opiniones detortas. Imus Rigalt. contra mss. et edd. Verba vitae Oxon. Ordinat Christi Lam. Lin. Ebor. NC. 1. Bod. 1. Spir. Innom.
 
 
-[0407C] {#pl.4.0407c}
+[407C] {#pl.4.407c}
 X.-- Quid mihi sit ostensum. Vetustis illis temporibus revelationes aecipiebantur in somno, ut patet ex Tertulliano, Cypriano, Rufino, et aliis. Postea, cum Religio Christiana libertate integra fruebatur, Christus, beata virgo Maria, Petrus apostolus, et caeteri sancti se conspicuos praebuerunt piis et credulis hominibus et cum eis loquebantur facie ad faciem sicut amicus loqui solet ad amicum suum. Harum visionum infinita exstant exempla in Historia Ecclesiastica. Sanctus Vincentius Ferrarii Sermone in Octava Innocentium: Multa somnia sunt quae creduntur divinae revelationes et sunt illusiones. Vide supra, pag. 452.
 
 
-[0407D] {#pl.4.0407d}
+[407D] {#pl.4.407d}
 Somnia. Ammianus Marcellinus, lib. XV, tradit doctos quosdam doluisse quod apud Atlanteos nati non essent, ubi memorantur somnia non videri. Idem testatur Martianus Capella, lib. VI, in Descriptione interioris Africae.
 Visiones ineptas. Aelius Spartianus in Adriano, cum narrasset historiam de muliere quadam quae dicebat somnio se monitam ut insinuaret Adriano ne se occideret, addit Marium Maximum commemorare haec per simulationem facta. Nam ethnici multum tribuebant nocturnis illis visionibus, ut patet ex extrema parte Metamorphoseon Apuleii, ex libro secundo T. Livii, Valerio Maximo, et aliis. Quintilianus, lib. IV, cap. 2: Somniorum et superstitionum colores ipsa jam facilitate auctoritatem perdiderunt. Vide etiam Lactantium lib. II, cap. 8, et praefationem Nicolai Gerbelii ad librum Pastoris.
 
 
-[0408C] {#pl.4.0408c}
+[408C] {#pl.4.408c}
 Utrumque recitabitur. Ita veteres editiones, duodecim libri nostri veteres, et unus Bodleianus. Manutius edidit: utraeque recitabuntur. Quamvis autem sciam lectionem illam extare in tribus antiquis exemplaribus et posse esse bonam, non dubito quin ea praeferenda sit quam retinui. Quid servo Oxon. Crederet Impr. Incipit Rigalt. Utraeque recitabuntur Oxon.
 
 
-[0408D] {#pl.4.0408d}
+[408D] {#pl.4.408d}
 497 EPIST. LXXI.--I. Hujus Epistolae prima editio debetur Erasmo, qui illam edidit anno 1519. Verum quia exstat extra ordinem Epistolarum, et posita est post libros Testimoniorum, post Epistolas ad Jubaianum et ad Pompeium, non animadvertens Eckius illam esse extra numerum Epistolarum, cum illius exemplar haberet, ex ea tamquam inedita fragmentum attulit in libro II, cap. 1, de Primatu Papae, et quaedam ejus verba describit ex libro II Augustini contra Donatistas, cap. 1. Emendavi illam collatione facta cum sexdecim codicibus antiquis.
 Quinto fratri. Episcopum fuisse in Mauritania docebit sequens epistola.
 Lucianus. Illum ego esse puto qui scripsit Epistolas XVI et XXI, cujus etiam mentio habetur in Epistola XXII.
@@ -3453,54 +3452,54 @@ In concilio. Vide Epistolam LXX ad Numidas.
 Quidam de collegis, ut Florentius cognomento Pupianus, ut patet ex Epistola LXIX ad eum scripta.
 
 
-[0409C] {#pl.4.0409c}
+[409C] {#pl.4.409c.2}
 Quod unum scilicet. Retinui lectionem quinque veterum librorum, quae mihi videtur esse optima. Erasmus et alii post eum posuerunt, quod unum scilicet in Ecclesia Catholica est. Quae Ecclesia si est una, esse extra Ecclesiam Baptisma non potest. Quidam libri veteres habent praeter Ecclesiam.
 
 
-[0409D] {#pl.4.0409d}
+[409D] {#pl.4.409d}
 Duo baptismata. Editiones Erasmi et Morellii addunt aut multa. Verum ea desunt in quatuordecim libris veteribus. Habentur tamen in Corbeiensi. Arator lib. II Actuum Apostolicorum: Quid geminum Baptisma cupis simulare profana. Optatus, lib. I: Vides ergo, fratrer Parmeniane, haereticos a domo veritatis extorres solos habere varia et falsa baptismata, quibus inquinatus non possit abluere, immundus emundare, supplantator erigere. Ubi nemo non videt legendum esse supplantatus.
 Hostis et adversarius. Sic restituimus hunc locum pro eo quod aliae editiones habent hostes et adversarii, quia ita scriptum vidimus in omnibus antiquis codicibus.
 498 Qui baptizatur. Hunc morem explicat sanctus Joannes Chrysostomus in initio Homiliae XL, in primam Pauli Epistolam ad Corinthios. Vide Rigaltii observationes ad librum Tertulliani de Resurrectione carnis, Christophorum Justellum in notis ad Canonem XII synodi Antiochenae, Fridericum Spanhemium et Joannem Harduinum in dissertationibus quas emiserunt de Baptismo pro mortuis. Vide etiam praefationem Amboesii ad Abaelardum, pag. 24. Et schismaticos Lam. Ebor. NC. 1. Bod. 2. Lavatione Bod. 1. Lin.
 
 
-[0410D] {#pl.4.0410d}
+[410D] {#pl.4.410d}
 II.-- Abalienatam. Tres libri veteres habent abigeatam, octo alii abjectam, alius abactam, unus regius abjectam et tremebundam in ovile. Rigaltius magis probat abigeatam. Ovis fuerat Oxon.
 III.-- Nam nec Petrus. Refert hunc locum sanctus Augustinus in initio libri secundi de Baptismo adversus Donatistas.
 Se primatum tenere. In glossemate libri de Unitate Ecclesiae: Primatus Petro datur ut una Christi Ecclesia et una Cathedra esse monstretur. Vide illic observationes Rigaltii. Ipsa potius amplectamur Thu. Ista Foss.
 
 
-[0411C] {#pl.4.0411c}
+[411C] {#pl.4.411c}
 IV.-- Agrippinus bonae memoriae vir. Citat hunc locum sanctus Augustinus lib. II de Baptismo contra Donatistas, cap. 9. Sed ego non invenio in hoc loco Cypriani quod Augustinus paulo ante ait Cyprianum dixisse consuetudinem de recipiendis haereticis absque novo Baptismo quasi coepisse corrigi per Agrippinum, et mox de suo ait eam per Agrippinum corrumpi coepisse, non corrigi. Ista explicanda sunt. Ait Augustinus quaestionem de repetitione Baptismi nondum aetate Cypriani fuisse pertractatam diligenter, sed tamen saluberrima consuetudine tenuisse Ecclesiam, Romanam videlicet, ut planum est ex Epistola Firmiliani, in ipsis quoque schismaticis et haereticis corrigere quod pravum erat, non iterare quod datum esset. Alia erat consuetudo ecclesiae Africanae. Et quia Papa Stephanus nihil afferebat ad confirmandam opinionem suam quam consuetudinem, sugillat Cyprianus hanc disputandi methodum, et ait Epist. LXXI, p. 127 et Epist. LXXIV, pag. 141, agendum esse ratione, non consuetudine, quam vocat erroris vetustatem. Nam quamvis consuetudo legem imitetur et non minus quam quod scriptum est usurpetur, tamen non de longa consuetudine praescribendum est, nisi sit rationabilis et per tantum temporis duraverit quod ejus initium non teneatur in hominum memoria. Consuetudinem enim aiunt jurisconsulti esse usum rationabilem competenti tempore firmatum, nullo actu contrario interruptum. Cyprianus contra consuetudini Romanorum, quam aiebat non dimanare de fonte Apostolico, ut agnovit etiam Baronius, opponebat consuetudinem veritatis, quam putabat esse in ecclesia Africana. Sane Augustinus ait consuetudinem cedere debere veritati manifestatae. Et quia illa non erat manifestata aevo Cypriani, ut quae nondum pertractata fuerat diligenter, propterea illum excusat, et putat illum recepturum fuisse veritatem, si tum ea fuisset manifestata, uti postea fuit in Consilio plenario. Caeterum istic adnotandum est diu ante Cyprianum receptam fuisse disciplinam de baptizandis haereticis ad Ecclesiam venientibus, ut dicemus in notis ad Concilium Carthaginense, adeoque falsum fuisse Nicephorum Callistum cum scripsit Cyprianum primum fuisse qui baptizandos esse censuerit haereticos. Addam in hoc loco Gregorium Papam VII, usum esse auctoritate Cypriani adversus consuetudinem cujus usus contrarius est veritati, quia quaelibet consuetudo, quantumvis vetusta, quantumvis vulgata, veritati est postponenda. Exstat ea Gregorii, Epistola apud Gratianum, dist. VIII, cap. Si consuetudinem.
 
 
-[0412D] {#pl.4.0412d}
+[412D] {#pl.4.412d}
 Librato. Tres libri veteres, librato consilio communi. Alii septem et editio Erasmi, librata consilii communis examinatione. Qui scribendi modus exstat etiam in initio Epistolae sequentis. Tuam tamquam Bod. 2.
 
 
-[0413D] {#pl.4.0413d}
+[413D] {#pl.4.413d}
 517 EPIST. LXXVII.--I. In metallo. Siguensi in Epistola XXX. De Christianis damnatis ad metalla vide Baronii notationes ad diem 16 Februarii.
 
 
-[0414D] {#pl.4.0414d}
+[414D] {#pl.4.414d}
 Confessionem nominis. Veteres editiones et tres libri veteres addunt nomen Christi. Manutius expunxit. Recte sane. Non exstat enim in XIX libris antiquis. Necessarium non esse patet ex multis locis similibus apud Cyprianum. Vide Pamelium.
 
 
-[0415C] {#pl.4.0415c}
+[415C] {#pl.4.415c.2}
 Corpore et gressu. Codex Fuxensis et unus Anglicanus, coporeo gressu.
 Habitura tot mercedes. Sulpitius Severus in Epistola ad Claudiam sororem: Quantam in coelestibus beatitudinem virginitas sancta possideat, praeter Scripturarum testimonia, Ecclesiae etiam consuetudine edocemur, qua dicimus peculiare illi subsistere meritum cujus est specialis consecratio. Haec epistola edita antea fuerat inter opera Hieronymi. Immo in codice 1128 bibliothecae Colbertinae inserta est Epistola ad Eustochium de Virginitate servanda. In concilio vero Aquisgranensi anni 816, lib. II, cap. 6, dicitur esse sancti Athanasii, itemque in appendice Codicis Regularum editi ab Holstenio.
 
 
-[0415D] {#pl.4.0415d}
+[415D] {#pl.4.415d}
 Numerat. Ego praefero eam lectionem pro eo quod antea legebatur numerantur. Eam porro restitutionem confirmant quindecim libri veteres; eamque confirmari posse puto etiam auctoritate duorum Anglicanorum, in quibus scriptum est numerant. Quo etiam modo legi in quibusdam nostris.
 Custodito fidei tenore. Ita sex libri veteres. Alii quatuor habent custoditae 518 fidei tenore viguistis. Sic etiam septem Anglicani. Alii tres, custoditae fidei vigorem tenuistis. Vide Pamelium.
 
 
-[0416C] {#pl.4.0416c}
+[416C] {#pl.4.416c}
 Dominica mandata. Duo libri veteres habent divina, eodem sensu.
 Exhibendo virtutis. Codex sancti Arnulphi virtutibus. Metallis demoretur Lam. Ebor. Bod. 2. NC. 1. Martyrii titulos Pem. Voss. 2.
 
 
-[0416D] {#pl.4.0416d}
+[416D] {#pl.4.416d}
 II.-- Gloriosa primordia. Antea legebatur religiosa. Sic etiam habet codex sancti Arnulphi. Lectio quam ego substinui melius mihi convenire videtur cum stylo et cum sententia sancti Martyris. Inveni autem illam in quinque antiquis exemplaribus.
 Metallorum natura conversa. Rufinus lib. II, cap. 6, Per idem tempus Ecclesia, velut persecutionis igne conflante, purior auri metallo refulgebat.
 Dicatis Deo hominibus. Hunc locum illustrant ea quae in simili argumento notavit Cotelerius in Epistolam sancti Ignatii ad Ephesios.
@@ -3509,96 +3508,96 @@ Traversariis. Ita editio Morellii et duodecim libri veteres. Alii quinque et edi
 Infra Epist. LXXVIII, pag. 161, Semitonsis capitis capillaturam adaequasti. Annotat vir doctissimus Joannes Morinus in Exercitatione XV, de Tonsura clericali, cap. 1, § 9, tonderi et radi ignominiosum servitutisque insigne fuisse; id quod probat pluribus exemplis. Honorius et Theodosius AA. l. IV Codicis Theodosiani, de Habitu quo uti oportet intra urbem, aiunt: Majores crines, indumenta pellium etiam in servis, inter urbem sacratissimam praecipimus inhiberi. Vide concilium Epaonense canone 39. Romani enim tonsa barba et capite incedere solebant, ut annotavit Baronius in tomo primo Annalium ecclesiasticorum. Ligetur et Christus Lam. Ebor. Bod. 2. NC. 1. Recursuri hanc Bod. NC. 1. Ebor. Curritur Pem.
 
 
-[0417D] {#pl.4.0417d}
+[417D] {#pl.4.417d}
 III.--In codice Flori, sacrificia. Vos divina celebratis. In codice vero Lamonii, sacrificandi officia divina.
 Placentem Deo. Codex Veronensis addit, rationabile ministerium vestrum.
 IV.-- Gaudebundus. Ita veteres libri et editiones. Alii habent gaudibundus, quod idem est. Apuleius, lib. VIII Metamorphoseon, soboli novorum maritorum gaudibundus. In libro de Passione Maximiani et Isaac martyrum Donatistarum, qui editus est a doctissimo viro Ludovico Ellies du Pin, legitur: Hoc illi miraculum gaudebundus cunctis praesentibus demonstravit. Ex eo fonte orta sunt plurima similia vocabula, ut nudabundus in Epistola Cypriani ad Donatum, cruciabundus in Epistola XV, ad Cornelium, turchinabundus et lurchabundus apud Quintilianum; apud Suetonium ludibundus, gratulabundus, osculabundus, apud Senecam reptabundus, apud A. Gellium amorabundus, stomachabundus, et errabundus, apud Apuleium bacchabundus, murmurabundus, imaginabundus, munerabundus. Abundat autem hic auctor similibus vocabulis, quae necesse non est commemorare. Apud Q. Curtium bacchabundus. Apud Nonium Marcellum, vitabundus.
 
 
-[0418D] {#pl.4.0418d}
+[418D] {#pl.4.418d}
 Constitutos. Tres libri veteres exegerunt ut adderemus hoc vocabulum. Sed tamen puto non esse necessarium. Domino de omnibus Vos. 2. Lam. Ebor. Sanctorum Lam. Ebor. Bod. 1. Libenter et prospere NC. 2. Bonitatis paternae Lam. Bod. 2. Ebor. NC. 1. In bonis Lam. Bod. 2. NC. 1. Ebor.
 
 
-[0419C] {#pl.4.0419c}
+[419C] {#pl.4.419c.2}
 VI.-- Gemina. Ita veteres editiones, quatuordecim libri nostri, et septem Anglicani. Alia lectio, quae habet geminata, quam Erasmus invexit, Manutius et Morellius retinuerunt, exstat in quinque codicibus antiquis.
 In pueris quoque. Infra Epist. LXXXI, pag. 164, Pueros etiam vobis gloriosa confessione sociavit divina dignatio. Multa virtutis ac fidei puerorum exempla nobis subministrat antiquitas. Ex multis quae proferri possent afferam tantum nonnulla illustriora. Apud Eusebium videmus Pontium quindecim annorum puerum martyrio affectum cum Blandina martyre Lugdunensi, et Dioscorum quindecim quoque annorum puerum sub Decio multa passum apud Alexandriam pro nomine Christi. Prudentius in Carmine de sancto Romano martyre Antiocheno, celebrat incredibilem fere constantiam pueri adhuc lactentis. In Actis Martyrum Donatistarum editis in libro secundo miscellaneorum nostrorum pag. 70, cap. 15, mentio est Hilariani parvuli fortiter passi pro nomine Christi. Victor Vitensis commemorat filium cujusdam nobilis Carthaginensis annorum circiter septem post multos cruciatus demersum in gurgite. In Passione vero beatissimorum Martyrum 519 qui VI nonas julii passi sunt apud Carthaginem sub Hunerico rege Vandalorum nominatur infantulus nomine Maximus cum illis excruciatus et extinctus. Sufficiunt haec exempla.
 
 
-[0419D] {#pl.4.0419d}
+[419D] {#pl.4.419d}
 Exultantia. Quinque libri veteres praeferunt exultatio.
 
 
-[0420C] {#pl.4.0420c}
+[420C] {#pl.4.420c.2}
 De judicio Dei. Quamvis hanc lectionem non invenerim nisi in tribus libris veteribus, non dubito tamen quin sit melior quam ea quae habet de judicii die. Et tamen illa exstat in pluribus antiquis codicibus. Quod ideo annoto ut si quis illam praeferat, sciat se posse facere cum auctoritate.
 In metallis. Ita veteres editiones et XXVII libri veteres., Rufinus lib. VII, cap. 7, in metalla destinatos, et lib. IV, cap. 23, per metalla fratribus relegatis. Manufius posuit in metallo. Complentes Bod. 1, 2. Lam. Ebor. NC. 1, 2. Corde regnantem scire Lam. Bod. 2. Ebor. Et etiam Voss. 2.
 
 
-[0420D] {#pl.4.0420d}
+[420D] {#pl.4.420d}
 EPIST. LXXVIII.--I. Et amatorem. Ista duo vocabula non habentur in editione Manutii, qui primus hanc epistolam edidit. Desunt etiam in codice Moyssiacensi, in Fuxensi, et in Lamoniano. Exstant autem in pluribus aliis antiquis, etiam in Veronensi et in editione Morelliana. Emendabo autem, data occasione, locum valde mendosum in Epistola XXXV Aviti episcopi Viennensis, qui sic habet: Nam per majorem domus Tullii, qui amorem tuum Dominum meum Sigismundum a patre tuo, etc. Multum torsit hic locus virum praestantissimum Jacobum Sirmondum. Neque id hercle injuria. At si Sirmondus vidisset veterem librum Petri Marnaesii senatoris Gratianopolitani, nullum in explicatione hujus loci laborem habuisset. Sic enim scriptum est in libro illo veteri: Nam per majorem domus tuae, qui damnatorem domnum meum Sigismundum a patre tuo, etc. Ubi tamen reponendum est amatorem pro damnatorem. Similis emendatio fortassis adhibenda est Epistolae XI Nicolai Papae I, in qua legitur: Apparet te minus saluti communi quam sorti privatae intendere. Nam in veteri codice ms. monasterii sancti Remigii Remensis scriptum est quam amori privato. Fidem Voss. 2. Etenim omnibus NC. 2.
 
 
-[0421D] {#pl.4.0421d}
+[421D] {#pl.4.421d}
 II.-- Cadaveris. Duo libri veteres habent cadavera ipsius publici hostis et nervi concisi calcarentur. Sic etiam tres Anglicani. Ita quoque habuisse Veronensem omnium antiquissimum mihi compertum est. His auctoritatibus fultus constitui veram lectionem. Nam praeterea certum est non esse plura cadavera in uno hoste. Morari Lin. NC. 2.
 III.-- Per Herennianum. Codex Remensis sancti Dionysii, per Felicem Herennianum hypodiaconum et Lucianum et Maximum et Augustum et Amandum presbyterum distribuendam, etc. Sic etiam ferme in duobus Anglicanis. Hunc Herennianum Baronius putat illum esse per quem Cyprianus, cum esset exul, pecuniarum subsidia misit ad confessores ad metalla damnatos. Capitibus Lin. Flagrantibus Voss. 2. Discussisti Pem. NC. 2. Voss. 2. Mandasti Pem.
 
 
-[0422D] {#pl.4.0422d}
+[422D] {#pl.4.422d}
 EPIST. LXXIX.--Difficile est certo definire an haec epistola Cypriani sit, an vero Lucii, quamvis videatur esse Cypriani potius quam Lucii. In tribus enim antiquis codicibus dicitur scripta a Cypriano ad Lucium et qui cum eo sunt, in aliis vero Lucii ad Cyprianum. Duo autem tribuunt Lucio episcopo Romano. Existimat tamen Pamelius hunc Lucium esse diversum ab eo qui fuit episcopus Romanus. Ea vero Pamelii opinio hinc confirmari posse videtur quod si epistola ista est Cypriani, cum missa sit per eosdem qui attulerant eam quae scripta est ad Nemesianum, missa videtur in Africam ad quemdam Lucium. Certe in Epistola LXXVII Cypriani ad Martyres in metallo constitutos, pag. 158, Lucius nominatur inter episcopos Afros ad quos ea scripta est.
 I.-- Parem gratiam. Duo libri veteres habent parem gloriam. In congressione Ar., et ad congressionem Lam. Bod. 2. Recepimus Oxon. Exercitati Ar. NC. 1. Tribuisti Bod. 2. NC. 1. Ebor. Inde eamdem NC. demonstrationem scilicet individuae charitatis Ar. Voss. 2. Lin. Bod. Demonstrasti scilicet individuam Pem. Unitarum Oxon.
 
 
-[0423C] {#pl.4.0423c}
+[423C] {#pl.4.423c.2}
 II.-- Quas patimur. Codex Veronensis, octo libri nostri, et duo Anglicani praeferunt uti nos edidimus. Antea legebatur quas patienter ferimus. Sed eam lectionem ego puto ortam esse ex prurigine corrigendi. Hoc tamen Ar. Tantum Bod. 2. Vestrum add. Lin. NC. 2. Respiciet et delectabitur. Ver. Reddens Lin. NC. 2. Cyrinum Ver. Praecipias. Vale Sem. Voss. 2. Bod. 1.
 
 
-[0423D] {#pl.4.0423d}
+[423D] {#pl.4.423d}
 520 EPIST. LXXX.--Hujus epistolae prima editio facta est in officina typographica Manutii. Ea autem editio Victorium Herenniano praeponit. Sed nomen Victorii non comparet in ullo veterum codicum cum quibus ego contuli opera sancti Cypriani, neque in editionibus quae postea secutae sunt, una excepta Rigaltiana et ea quam procuravit Reinhartus.
 Siguense. Ita libri duo veteres. Alii sex habent Singuense, Manutius Sibuense. Vir clarissimus Domnus Bernardus a Montefalcone in tomo II novae suae collectionis Patrum Graecorum, edidit Cosmae Indicopleustae librum, de Christianorum Opinione de mundo, ubi lib. II, pag. 142, Cosmas loquens de veteri tabula Ptolemaei Evergetae, commemorat illum in Aegyptum profectum subegisse Agamen et Siguen. Unde fortassis colligi posset confessores fuisse projectos in solitudines Aegypti. At Baronius anno 260 putat intelligendum esse de metallo Sigensi in Mauritania Tingitana. Quod fortasse melius est.
 
 
-[0424D] {#pl.4.0424d}
+[424D] {#pl.4.424d}
 Quas scripsisti. Quinque libri veteres, quinque item Anglicani, et editiones Manutii et Morellii habent quas misisti, eodem sensu.
 Tamquam filios. Tres libri veteres addunt tuos.
 Felix scripsi. Istud additum est ex editione Anglicana. Non inveni enim in aliis editionibus neque in libris nostris. Itaque si vera est lectio, uti eam puto veram, Epistolam scripsit hic Felix qui priore loco nominatur inter episcopos a quibus Epistola scripta est. Jader, qui secundo loco nominatur, subscripsit; Polianus, qui tertio, legit. Victorium, Herenn. Imp. Eutychianum abest in codd. Lam. Ebor. NC. 2.
 EPIST. LXXXI.--I. Sergio. Ita edidit Pamelius et alii post eum; eamque lectionem exhibent tria vetera exemplaria. Alia habent Seagrio vel Seugeio. In Remigiano vetere: Cyprianus Sergio et Rogatiano et Victori et Felicissimo et caeteris confessoribus. Quod autem nonnulli veteres libri et editiones habent ad Rogatianum juniorem, id male positum esse recte censuerunt Angli, qui hanc suam sententiam multis rationibus ostenderunt esse veram. Sergii porro nomen non habetur in codice Vaticano 195, neque in Gratianopolitano, neque demum in Lamoniano. Non exstitisse etiam in veteri codice optimo liquet ex annotatione Nicolai Fabri posita in exemplari editionis Pamelianae, ubi vir doctissimus monuit in eo codice legi simpliciter Rogatiano et caeteris confessoribus, uti etiam habetur in codice sancti Arnulphi.
 
 
-[0425D] {#pl.4.0425d}
+[425D] {#pl.4.425d}
 Complecteremini me. Haec est vera lectio, quam confirmant omnes fere libri veteres et omnes editiones antiquae. Pamelius tamen, ea auctoritate insuperhabita, mutavit et edidit, ut complecterer manus illas, tantum quia lectionem illam invenerat adjectam ad marginem codicis Affligemensis. Eam quam nos revocamus praeferunt octodecim libri nostri et decem Anglicani. Pamelio favent duo tantum.
 Dominum confessa. Codex Burgundicus, nomen Domini confessa.
 O beatum carcerem. Tertullianus in libro ad Martyras loquens de eorum carcere ait: Si enim recogitemus ipsum magis mundum carcerem esse, exisse vos e carcere quam in carcerem introisse intelligemus. Et mox addit de carcere: Habet tenebras, sed lumen estis ipsi. Habet vincula, sed vos Deo soluti estis. Arator, lib. II Actuum apostoloricum: O felix de clade locus, cui clara refulgent Lumina pro tenebris.
 
 
-[0426C] {#pl.4.0426c}
+[426C] {#pl.4.426c}
 Dei mittit. Duo libri veteres, homines dimittit ad coelum. Vetus Remigianus, homines Dei dimittit ad coelum. Interesse non datur Lam. Vitae coronam spiritali virtute Ebor. Pem. Lam. Bod. 1, 2, 3. Saeculi Lam. Ebor. Bod. 2.
 
 
-[0426D] {#pl.4.0426d}
+[426D] {#pl.4.426d}
 II.-- Tolerantiam. Illustrat hunc locum Holstenius in notis ad Passionem sanctarum Perpetuae et Felicitatis, ubi auctor ponit sufferentiam pro eo quod Cyprianus dixit 521 tolerantiam. Vox est Africana; quae reperitur etiam in Actis martyrum Donatistarum in libro II miscellaneorum nostrorum, pag. 60, et sequentibus. Vide glossarium Latinum Cangii.
 Fulgebunt . . . . . discurrent. Haec desunt in undecim codicibus manuscriptis et in editione Manutii. Deerant etiam in capite 12 Epistolae ad Fortunatum de Exhortatione martyrii. Nos reposuimus.
 In gehennam. Reliqua istius epistolae desunt in codice sancti Arnulphi, et in eorum quae desunt loco substituta est consequenter magna pars Epistolae ad Antonianum, incipiendo ab his verbis pag. 71: Exomologesis apud inferos non est, etc., usque ad finem Epistolae ad Antonianum, et in calce scriptum est: Ad Antonianum de Cornelio et Novatiano explicit. Sic etiam in Thuano. Porro Epistolae ad Antonianum prima pars desideratur in utroque codice, et incipit uterque ab his verbis exomologesis apud inferos non est, etc.
 
 
-[0427C] {#pl.4.0427c}
+[427C] {#pl.4.427c}
 Claritatem. Codex Fuxensis, gloriae coronam. Sanctorum Lam. Bod. 2. Ebor. N C. Sacrificium Dei Bod. 1. In origine mundi Bod. 3. Eos qui semper Bod. Lam. Ebor. N C. 1. Ut sic glorificemur Veron. Ut et commagnificemur, Bod. 1, 2. Lam. Lin. Ebor.
 III.-- Sexu suo fortiores. Infra, in libro de Habitu virginum, pag. 175: Fortior femina viris torquentibus invenitur. Lactantius lib. V, cap. 13: Ecce sexus in firmus et fragilis aetas dilacerari et toto corpore urique perpetitur. Hieronymus in Epistola ad Eustochium de Custodia Virginitatis: Beata martyr Agnes et aetatem vicit et tyrannum et titulum castitatis martyrio consecravit. Idem in Epistola de Muliere septies icta: Mulier sexu infirmior, virtute fortior. Eusebius, lib. VI, cap. 41, refert historiam sanctae Apolloniae. Rufinus eam quoque referens, lib. VI, cap. 31, cum dixisset illam sponte prosiliisse in ignem quem persecutores minabantur, addit: Ita ut perterrerentur etiam ipsi crudelitatis auctores quod promptior inventa est ad mortem femina quam persecutor ad poenam. Vide etiam historiam Blandinae martyris apud eumdem Eusebium. Florus, lib. II, cap. 15, meminit cujusdam feminae Carthaginensis quae in excidio urbis Carthaginensis, a culmine se domus in medium misit incendium, eo tempore quo se quadraginta millia virorum dediderunt duce Asdrubale. Ait ergo Florus: Quanto fortius femina. Aelius Spartianus de Zenobia uxore Odenati ait: Quae multorum sententia fortior marito fuisse perhibetur. Statius, lib. IX, Thebaidos: Ipsa nihil metuens, sexusque oblita minoris.
 
 
-[0427D] {#pl.4.0427d}
+[427D] {#pl.4.427d}
 Refrigerium. Ita veteres editiones et quatuor libri veteres. Manutius edidit refrigerii locum. Quo etiam modo legitur in undecim codicibus et in editione Morellii.
 De hoc verbo. Codex Pithoeanus, de hoc sermone. Et tamen Cyprianus Epist. LV, ad Thibaritanos, in capite XI Epistolae ad Fortunatum de Exhortatione martyrii, et lib. III Testimoniorum, cap. 10, semper ponit de hoc verbo. Itaque mutandum istic non fuit. Vide annotationes Erasmi ad caput primum Evangelii secundum Joannem. Numero vestro Neap. Muneris vestri Ver. In camino Lam. In Deum se crederent Bod. 1, 2. Lam. N C. 1, 2. Ebor. Lin.
 
 
-[0428C] {#pl.4.0428c}
+[428C] {#pl.4.428c}
 IV.-- Cogitatis. Hunc locum nos emendavimus ex fide duorum veterum exemplarium.
 Metator vester. Vocabulum hoc, quod diversas habet significationes, ortum est ex agricolarum arte. Sic enim vocantur qui arbores in seminario vel arbusto disponunt et ordine quodam digerunt, origine ducta a meta, id est agrorum termino seu linea a qua incipit mensura ad disponendas arbores. Istic accipitur de eo qui praecedens milites castra locat, hospitia praeparat. Vegetius, lib. II, cap. 7, Metatores, qui praecedentes locum eligunt castris. Nonius Marcellus: Metari, parare. Unde et metatores. Praefatio Celsi in Altercationem Jasonis et Papisci: Frequentatur ubique aut manifestat prophetatio cunctorum qui sancto Spiritu praemonente adventus Domini metatores esse soliti sunt. Victor Vitensis, lib. V, cap. 12: Vel superare posset aqua mendax tantae voluntatis propositum, quod jam homo Dei metantibus lacrymis miserat legatum in coelum. Iidem vocantur mensores in titulo Codicis Theodosiani de Metatis. Lucianus, in Epistola ad Celerinum, pag. 50, vocat Decium metatorem antichristi. Quem locum male Rigaltius transtulit ad artem agricolarum, tamquam si Lucianus ita scribens respexisset ad lineam sive funiculum metatoris arbores suas disponentis. (Veget., Instit, rei mil., II, 7: Metatores dicuntur, qui praecedentes locum castris idoneum eligunt. [GOLDAST.])
 
 
-[0428D] {#pl.4.0428d}
+[428D] {#pl.4.428d}
 Antecedit. Certum est metatores vocatos fuisse antecessores, quia antecedunt milites ut eis hospitia praeparent. Itaque castrensi vocabulo usus est sanctus Cyprianus. Vide Vegetium.
 
 
-[0429C] {#pl.4.0429c}
+[429C] {#pl.4.429c}
 Victor Diaconus. Haec addita sunt ex vetusto codice Remigiano. Viam nobis Oxon.
 522 EPIST. LXXXII.--Hujus Epistolae, cujus prima editio debetur Manutio, habui decem vetera exemplaria. Pamelius habuit duo. Angli nullum habuerunt.
 I.-- Successo, Episcopo ab Abbir Germaniciana, qui interfuit concilio Carthaginensi sub Cypriano. Martyrio vitam finiisse docent Acta passionis sanctorum Montani, Lucii et aliorum edita a sociis Bollandianis et Theoderico Ruinarto.
@@ -3606,28 +3605,28 @@ Illa res fecit. Sic legendum apud Ruricium, lib. II, Epist. 14. Apud Caesarium A
 Sub ictu agonis. Acta sanctorum martyrum quae mox citavimus: Negavit esse in passionis ictu dolorem. Vide quae dicta sunt supra ad Epistolam XXVI, in ipso interitu pag. 412.
 
 
-[0429D] {#pl.4.0429d}
+[429D] {#pl.4.429d}
 Clerici. Per quos mitti consueverant Epistolae ecclesiasticae, ut alii animadverterunt et satis notum est vel ex unico Cypriano. Hieronymus in Epitaphio Paulae: Misit tibi per clericum suum epistolam.
 Parati omnes. Editio Morelliana et quinque libri veteres, parati omnes pro animatione divina et coelesti corona.
 Valerianum. Vide notas nostras ad caput V Lactantii de Mortibus Persecutorum.
 Xistum. Pontius diaconus in Vita sancti Cypriani: Jam de Xisto bono et pacifico sacerdote ac propterea beatissimo Martyre ab Urbe nuntius venerat. Vide Annales Cyprianicos et dissertationem XI Cyprianicam Dodwelli. Hieronymus in Epistola ad Ctesiphontem adversus Pelagianos; Evagrius Ponticus confudit Xistum Pythagoreum cum Sixto martyre et episcopo Romanae Ecclesiae.
 
 
-[0430C] {#pl.4.0430c}
+[430C] {#pl.4.430c}
 Mulctentur. Tres libri veteres habent puniantur, duo plectantur.
 Octavo iduum. Quinque libri veteres praeferunt quinto. Sed in martyrologiis scriptum est octavo, in Gestis pontificalibus sexto.
 Diacones quatuor. Scio istic legi in quibusdam veteribus libris et in posterioribus editionibus et cum eodem Quartum. At ego praefero lectionem Manutii et Morellii, et puto veterum librorum lectionem qui habent Quartum ortam esse ex prava lectione hujus loci Cyprianici. Error autem ortus est, ut opinor, ex eo quod in quodam libro veteri scriptum erat in compendio et cum eo d. IV. quemadmodum ego quoque vidi scriptum IV. in uno veteri libro. Ex quo sequentes librarii fecerunt et cum eodem Quartum. Nam sunt aliqui libri veteres qui habent tantum et cum eodem quatuor, omissa voce diacones. Certum est porro nullam Quarti mentionem alibi reperiri quam apud martyrologos, qui citant Epistolam Cypriani. Certum quoque est Felicissimum et Agapitum diaconos decollatos fuisse cum Xisto. Quare puto falsam esse animadversionem Pamelii censentis nullo modo defendi posse lectionem Manutii et Morellii. Sane istic commemorantur quatuor diaconi cum Xisto passi. Et tamen duo tantum cum eo decollati dicuntur in Actis ejus. In Gestis vero pontificalibus, quae citantur etiam, in antiquis martyrologiis, scriptum est sex cum illo passos esse. Sed ista repugnantia nullius est momenti. Felicissimus et Agapitus mortem obierunt cum Xisto, reliqui aliquo ex diebus sequentibus. Et delevit Lips. editor, suadente Neandro Kg. 1, p. 141, n. 3, cui adsensit Muenterus primord. Eccl. Afric. p. 171, n. 1. Et scripti Ver. Quarto Ver. Cum eodem quartum Oxon.
 
 
-[0431C] {#pl.4.0431c}
+[431C] {#pl.4.431c}
 EPIST. LXXXIII.--I. Commentarios. Manutius, cui prima Epistolae istius editio debetur, et Morellius posuerunt frumentarios; quam lectionem praefert etiam codex Remensis sancti Dionysii. Omnes alii et duo laudati a Pamelio habent commentarios. Istam lectionem sibi magis probari dixit Pamelius, et tamen edidit frumentarios. Commentarii sive commentarienses, quorum multa mentio in Codice Theodosiano, ubi vocantur nequissimi, ii erant, ut ait Julius Firmicus in libro de Institutione Matheseos, quibus damnatorum 523 cura committebatur, vel carcerum custodes, quos nos vocamus geolarios, geôliers. Sic enim recte explicantur in Actis primi ingressus Joannis d' Orleans, episcopi Aurelianensis, in urbem suam anno 1552; Episcopatus Aurelianensis carcerum commentarienses sive geolarios. Iisdem, ut ait idem Firmicus, publicarum catenarum cura demandabatur; de quibus vide etiam Ludovicum Caelium Rhodiginum lib. IX, cap. 34. Recte ergo Cyprianus ait missos esse commentarios qui eum Uticam perducerent. Iidem lictores vocantur in Epistola Hieronymi de Muliere septies icta: Turbatur tali nuntio urbs propinqua, et tota lictorum caterva glomeratur, e quibus medius, ad quem damnatorum cura pertinebat, erumpens, etc. De frumentariis vide notas Andreae Schotti ad Aurelium Victorem; Henricum Valesium ad librum VI, cap. 30, Hist. Eccles. Eusebii, et glossarium Latinum Cangii. Alio sensu Jacobus Billius in scholiis ad Orationem Gregorii Nazianzeni de Plaga Grandinis, frumentarios eos vocat qui idcirco frumentum emunt ut fratres suos opprimant.
 
 
-[0432C] {#pl.4.0432c}
+[432C] {#pl.4.432c}
 De hortis nostris. Vide quae de hortis istis dicta sunt ad Epistolam VI, pag. 393.
 II.-- Proconsul sententiam ferat. Quinque libri veteres, proconsulis sententia feriat.
 In commune. Quamquam ista lectio sit optima, non displicet tamen ea quam codex 2442 bibliothecae Colbertinae et Fuxensis exhibent. Exhibent autem in comminus, id est cum simul erimus, cum in unum convenerimus. Cum autem frequenter observaverim codices Veronensem et Fuxensem praeferre easdem lectiones, haec mea observatio fulcitur etiam testimonio istius loci. Veronensis enim habebat comminus. Quo etiam modo scriptum vidi apud Suetonium in Vita Caesaris. Apollonius apud Rufinum, lib. V. Hist. Eccles., cap. 18, aut si confidunt, in cominus veniant.
 
 
-[0432D] {#pl.4.0432d}
+[432D] {#pl.4.432d}
 Ita fiat. Istud addidimus ex libro Fuxensi. Temere profiteri Vat. 1. Haec ultima verba rejiciunt Oxon. Lips. Quamvis nolim praestare has tres epistolas esse Cypriani, putavi tamen debere me illas edere in hoc loco, quia referuntur in quibusdam veteribus libris Epistolarum sancti Cypriani. Viri docti illas examinabunt. Prima, quae est Cornelii Papae, inventa est, ut ad Epistolam LXX. dictum est, in duobus libris veteribus, secunda in codice Fuxensi bibliothecae Colbertinae, tertia in eodem codice Fuxensi et in eo qui servatur Remis in abbatia sancti Dionysii. Inventum est conjicit Baluz. Congrediatur forte. Edd. Forte dereliquerunt. Edd. Atque statuimus. Haec supersunt ac psalma amanuensis redolent. Edd.

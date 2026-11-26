@@ -1,17 +1,17 @@
 ---
-id: pl.135.6684
-sigla: pl.135.historical-notice-on-pope-benedict-vi
+id: pl.135.6684.la
+work: pl.135.6684
 title: "Historical notice on Pope Benedict VI"
-work: "Historical notice on Pope Benedict VI"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 135"
+authority-type: father
+edition: "PL 135"
 columns: "135"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6684.xml)"
 status: current
-anchors: "sigla.reference — {#pl.135.colN}"
+anchors: "migne-column — {#pl.135.colN}"
 ---
 
 # Historical notice on Pope Benedict VI
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.135.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 135  
 **Columns**: 135  
-
 [135] {#pl.135.135}
 Notitia historica
 NOTITIA HISTORICA.(MANSI Conciliorum generalium tom. XIX, col. 37.)

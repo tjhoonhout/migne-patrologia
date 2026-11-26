@@ -1,109 +1,108 @@
 ---
-id: pl.150.20
-sigla: pl.150.to-the-reader
+id: pl.150.20.la
+work: pl.150.20
 title: "To the reader"
-work: "To the reader"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
-columns: "150–0020B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 150"
+columns: "150–20B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/20.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # To the reader
 
 **Author**: Lucas Acherius  
 **Series**: PL 150  
-**Columns**: 150–0020B  
-
+**Columns**: 150–20B  
 [150] {#pl.150.150}
 Ad lectorem
 AD LECTOREM.
 Ita est, Lector, nequaquam mens fuisset magni Lanfranci evulgationem aggredi, nedum adnotationibus illustrare, ni jussissent animumque addidissent, e quorum nutu pendeo totus, superiores, necnon et plures viri docti, cum verbis, tum litteris impensius adhortassent. Et vero suae inscitiae non nescius, coenobiticis exercitamentis necessario interpellatus, ac proinde interruptis studiis duntaxat incumbere valens, tam nobile opus digne, et pro rerum gravitate, in lucem prodere, notis et observationibus adornare quis potest? En causa, ut scias, benigne lector, cur tandiu beatissimi illius archiepiscopi opera publici juris facere protelaverim, et cur votis nonnullorum ocius ac felicius forsan non responderim. Ut ut sit tandem, quod bono animo contuli, aequi bonique consulas velim.
 
 
-[0012D] {#pl.150.0012d}
+[12D] {#pl.150.12d}
 In hac porro editione quid praestiterimus paucis non abs re erit aperire. Vitam B. Lanfranci, publicam a nobis in lucem emissam, ipsius operibus praefiximus; multa tamen notatu dignissima, et varietate jucunda, quaeque viri scientiam, doctrinam, pietatem, sapientiam spectabiliorem reddunt, auctor praetermisisse videtur, nos pro singulari in sanctissimum doctorem devotione, ex diversis praecipue coaelaneis vel supparibus scriptoribus ea colligere, notisque et observationibus inserere sumus majorem in modum delectati. Adjecimus his fundationes et privilegia monasteriorum Sancti Stephani, necnon Sanctissimae Trinitatis Cadomensium; eorum enim auctor fuit ac veluti fundator B. Lanfrancus; in summo versabantur discrimine (quemadmodum suis locis indicavimus) atque haec ipsa exoptabant docti viri permulti. Illae tandem adnotationes non spernendis monumentis, in pulvere et situ luctantibus, fuere a nobis decoratae.
 
 
-[0013A] {#pl.150.0013a}
+[13A] {#pl.150.13a}
 Elucubrationes in Epistolas B. Pauli, propter operis dignitatem, primum obtinent locum; SS. Ambrosium et Augustinum continuo ferme, bis aut ter solummodo SS. Hieronymum et Gregorium Magnum in medium profert, praefertque suae sententiae auctor noster. Loca citavimus B. Augustini, praeter paucissima; sancti vero Ambrosii nullatenus, quippe inter ejus opera ne verbum quidem citatorum a B. Lanfranco, etsi diutius multumque in illis adinveniendis desudaverimus, licuit invenire; sed maxime ab Epistola ad Romanos ad Epistolam ad Galatas usque; siquidem in Epistolas ad Romanos et ad Corinthios verba sub nomine D. Ambrosii producta, in Commentario ipsi perperam ascripto occurrere nonnulla; haud equidem consequenter, sed una aut altera linea intra paginae dimidium identidem desumpta videtur, nonnunquam duo aut tria verba. Unde magna mihi suspicio est B. Lanfranci aevo Commentaria sancti Ambrosii exstitisse, quae ad nostra tempora haudquaquam pervenerunt, vel latere alicubi. Ab hac conjectura minime abhorret Antonius Possevinus in Apparatu sacro de hisce Commentariis agens: « Jam vero, inquit, Commentarios in Epistolas Pauli non esse Ambrosii, hosce qui dati sunt prelo, sed interiisse persuasum est fere doctoribus. »
 
 
-[0013C] {#pl.150.0013c}
+[13C] {#pl.150.13c}
 Agnoveris etiam in hoc eodem Lanfranci Commentario quasdam sententias, quae Ambrosii nomen prae se ferunt, revera esse Augustini, videlicet, pag. 128, in Epist. ad Galatas, ad haec verba capitis 3: Mediator autem, etc., si Filius Dei naturali, etc. Item ibidem, pag. 129: Sed conclusit Conclusio, etc. Et ad caput 4 ejusdem Epistolae pag. 131: Elementa id est, temporibus servitutis, etc. Exstant haec apud Augustinum, lib. Expositionis Epistolae ad Galatas, ante medium. Et haec objicienda putavi, quatenus si qua id genus offenderis, lector, colligas ea promiscue et oscitanter a librario fuisse B. Ambrosio assignata. Omnia autem percurrere, atque ad amussim revocare, et locos ex utroque doctore ab eodem Lanfranco mutuatos conferre, ingentis esset (ne dicam humanas propemodum vires excedentis) et laboris forsitan vacui.
 
 
-[0013D] {#pl.150.0013d}
+[13D] {#pl.150.13d}
 Caducae adeo erant litterae ac minutissimae (coaetanea tamen et non ineleganti manu exaratae), uti visum fugerent aliquando; lituris insuper Commentarius plerisque in locis contaminabatur, mendis non carebat, asteriscis et obelis subobscuris marginulae onerabantur. Obliqua multa et transversa inerant, ita quod ordo textus Epistolarum minime servaretur, verum quae ex uno auctore proferebantur in qualibet pagina, v. g., S. Augustini continuo scripturae ordine inverso, expendebantur. Verumtamen cum nullum aliud exemplar (licet diversis diversarum regionum viris doctis, et antiquariis, Anglis praesertim, Nortmannis, et Belgis scripsissem, ob idque plurimas Parisiis Bibliothecas lustrassem) suppeditari potuisset, omnem curam, omnem laborem, omne studium, omnem denique industriam adhibui ut quam castigatissime Commentarius iste, ad limam saepius et incudem revocatis sententiis, ederetur; impedire nihilominus id operae nequivit quin errata irrepserint, sicut et in appendice, quod minus studiose diligenterque chalcographi sese habuerint.
 
 
-[0014B] {#pl.150.0014b}
+[14B] {#pl.150.14b}
 Glossula quidem interlinearis in autographo exstabat, sed cum obscuritatem ingerere videretur (litteram enim grammatice explanat subinde) interjectam, nimirum explicatius verba enodantem placuit evulgare; ab auctoris tamen et mente, et sensu verborum, non transversum, ut aiunt, unguem discessi. At quantum fas fuit, potuique divinare, germana Lanfranci verba descripsi, et ubi litteras sensumve explicare non valerem, puncta interjeci loco verborum; vel sane si quando obscuriora attexuerim, in margine conjecturas adjeci.
 Loca divinae Scripturae cum vulgatis Bibliis, et sententias B. Augustini cum editione Antuerpiensi, omnium castigatissima, contulimus: Quantum ad S. Ambrosium, conferre licuit nihil, propter rationes superius allatas.
 
 
-[0014C] {#pl.150.0014c}
+[14C] {#pl.150.14c}
 Et quia B. Lanfrancus glossula sua continuo prope textum emendat, nos ea de re glossulam, ubi simplex fuit correctio, subticuimus, et Vulgatam hanc ipsam sumus in nostra editione secuti, paucis saltem exceptis quae inconsulto irrepsere, exempli gratia, holocaustomata pro holocautomata, quamvis idem sonent.
 Illo in Commentario duas potissimum ob causas (mea sententia) brevitati studuit auctor; altera est quoniam id tunc temporis, ac multo prius, divinarum rerum commentatores sacram Scripturam λακωνικῶς interpretabantur; altera vero, quia studii parum, meditationis quamplurimum divinis in Scripturis intelligendis, usu probe vir ille divinae theoriae scientissimus noverat insumendum.
 
 
-[0014D] {#pl.150.0014d}
+[14D] {#pl.150.14d}
 Loca e Petri Lombardi lucubrationibus in Paulum descripta ac initio Commentariorum a nobis attexta, aliud opus in Epistolas Apostoli edidisse Lanfrancum indigitare videntur, utpote quae, praeter duo posteriora, minime prostant in his Commentariis. Forte aliud sepultum hactenus pulvere, blattis tineisque depraedantibus exesum. Cum vero ullus dubitationis meae assertor nusquam occurrat, quod publicamus Commentarium nobis interim fuerit solatio.
 Tractatum De eucharistiae sacramento (repetita editione multoties evulgatum) primus eruit Franciscus Carreus seu Quadratus, Beccensis coenobita, quod ipsemet in sua, quam tractatui praefiximus, nuncupatoria epistola commonstrat. Sed vero cum in illa Carrei editione Berengarii professionem pontifice Gregorio VII factam, et quaedam praecedentia et subsequentia verba animadvertissem, ab his videlicet, Ad haec Gregorii septimi, etc., ad illa: Cum autem sub Nicolao, etc. adjecta fuisse ab evulgatore hacce conjectura movebar: haud enim me latebat B. Lanfrancum epistola 3 ad Alexandrum papam tractatum suum De corpore et sanguine Domini contra Berengarium, Cadomi abbatis fungentem officio, elucubrasse professum; constabatque Gregorium non eadem tempestate, verum plus tribus post annis fuisse creatum (cum jam in Cantuariensi cathedra sederet Lanfrancus) ac proinde dictam professionem suo libello inserere haud potuisse videbatur.
 
 
-[0015B] {#pl.150.0015b}
+[15B] {#pl.150.15b}
 Deinde collato Tractatu ad tria ms. bibliothecarum Regiae, Beccensis et Petavianae, necnon ad omnes quae occurrerunt editiones cum ejuscemodi professionis ne vel minima syllaba legeretur, magis augebatur suspicio. Nihilo tamen secius additamenta esse quae protulimus non est cur affirmemus, quandoquidem adjecisse ea B. Lanfrancum, elaborasseque ut amplior atque emendatior foret libellus, vero simillima est ratio; quod et solent plerique auctores, saepiuscule opera a se edita sub incudem revocare. Non hic immoror in commendando praeconiis isto opere aureo; satis enim superque de eodem supra numerum tradidere scriptores, et nos pariter in observationibus ex iisdem adnotavimus plura. Mendis, quibus scatebat, expurgavimus, distribuimusque in capita libellum, et citationibus (discussis prius cum ms. vel editis codicibus) margines adornavimus.
 
 
-[0015C] {#pl.150.0015c}
+[15C] {#pl.150.15c}
 Proxime sequuntur decreta pro ordine sancti Benedicti (De annotatiunculis ad Cassianum dictum est in observationibus ad Vitam pag. 41 et 252) semel duntaxat typis ab erudito aeque ac pio Benedictino congregationis Anglicanae Clemente Reynero mandata, sed enim characteribus obliteratis mendisque libraria oscitantia passim referta; quae, prout facultas suppetiit (nullus enim Codex ms. occurrit), correximus; colis, caesis et punctis plurima ex parte distinximus, nonnullaque capita (sua prolixitate importuniora) in sectiones varias divisimus. Enimvero, ut dicam quod sentio, gravitatem stylique majestatem B. archiepiscopi non referunt ubique (scio in hoc scribendi genere concinna verba non esse quaerenda); ea propter suspicor multa inibi decreta a consarcinatore congesta fuisse, et revera id demonstrare videntur quae, capitis 2 sectione 2. pag. 257, D. habentur, ubi ille ipse citatur Lanfrancus: « Cantent matutinas (Decretas Lanfranci) laudes. » Et, cap. 8, sect. I, praescribitur ut cellerarius, quo die computuum rationem reddet, festivum prandium fratribus exhibeat; quod plane virum sanctum summae abstinentiae addictum, ac monachos, sanctae regulae observatores, qui in resarcienda disciplina monastica omnem operam navarent, dedeceret. Caeterum instaurationem vitae solitariae, quae asservatur in collegio Benedictino Cantabrigiae, aliam minime esse a Decretis, sive, ut vocant, Caeremoniis, fidem facit Seldenus ad Eadmeri Historiam praefatione.
 
 
-[0016A] {#pl.150.0016a}
+[16A] {#pl.150.16a}
 Ad epistolas quod attinet, adhibuimus ipsissimum exemplum cujus meminit cardinalis Baronius Annal. ecclesiasticorum tomo II, ad annum 1070 (illorum etenim nonnullas ad sacram Historiam spectantes, eisdem Annalibus intexuit), qui posteaquam Lanfranci epistolam Alexandro II inscriptam retulit, ista profert: « Hucusque epistola ad Alexandrum pontificem, quam accepi una cum aliis ab amico conjunctissimo mihi christiana charitate Nicolao Fabro Parisiensi. » etc. Fabrum ex celebri bibliotheca Cottoniana in Anglia accepisse testis mihi est idem qui supra Seldenus loco citato. Atque illud quidem apographum liberalissime communicavit doctissimus Sirmondus; quo potissimum in nostra hac usi sumus editione. Suppetias quoque attulit exemplum earumdem litterarum (e monasterio, ni fallor, Sancti Stephani Cadomensis) ab eruditissimo Joanne le Prévôt Rothomagensi canonico transmissum. Unam aut alteram ex Vita B. Lanfranci et Eadmeri Historia excerpsi; trigesimam septimam (cujus initium duntaxat utrumque apographum continebat) integram misit idem le Prévôt, quemadmodum suo loco adnotavimus. Porro complures alias scripsisse litteras nemo qui non videat; quippe cujus doctrina, virtus, prudentia, sanctitas per universam pene Europam insonuerat; quique cum a summis pontificibus, tum ab episcopis, tum etiam a principibus, et aliis cujuslibet conditionis hominibus consulebatur; at ne saltem unam ab eo exaratam, priusquam infulas deferret, fas fuit reperire: obvolutae fuerunt haud dubie sub ruinis, dum circiter an. 1624, ditissima illa atque omni veneratione digna ruit Beccensis Bibliotheca (proh dolor! quanta pernicies viris litteratis) ubi scilicet codices mss. cura et studio tam B. Lanfranci quam S. Anselmi elucubrati et castigati, studiose asservabantur.
 
 
-[0016C] {#pl.150.0016c}
+[16C] {#pl.150.16c}
 Notas et observationes adjunximus, et, quantum nobis integrum fuit resque postulavere, vetusta monumenta hactenus carie et squalore foedata, susquedeque habita interseruimus; quae spero antiquarum rerum curiosis exploratoribus fore non injucunda: tametsi quaedam benigna manu expungi ab eis peropto, maxime quae, pag. 338, ex pervetustis membranis formulam denuntiandae mortis defuncti monachi produxisse me affirmavi; siquidem hanc ipsam jampridem prelo suppositam, et Marbodi episcopi Redonensis operibus praefixam fuisse intellexi.
 
 
-[0016D] {#pl.150.0016d}
+[16D] {#pl.150.16d}
 Neque mihi succenseas oro, quod saepiuscule forsan res monasticas qualibet data occasione videtur congessisse; duae praesertim causae sunt quae me ad hoc impulerunt. Altera id rei exegit (per se patet) ut plerumque easdem pertractarem; altera, quia coram et scriptis identidem me convenerint viri non mediocriter eruditi, nonnihil, quae ad ordinis Benedictini antiquitatem ac splendorem spectant in dubium revocantes, varias disputationes instituerunt, puta de antiqua et universali regulae in Galliis observatione, de insignibus sanctitate et scientia viris qui inter sodales ejusdem ordinis solent recenseri; quibus ut facerem satis, cum locupletissima seges exsurgeret, longius sermonem porrigendum putavi. Certe quidem priusquam hoc opus notis et observationibus concinnare aggrederer, me procul dubio nonnullorum criticis lectorum unguibus et lituris vapulaturum identidem mente revolvi. Etenim satis mihi compertum semper fuit primae in dicendo celebritatis viros, et scientia praestantissimos, deletiles censorum spongias diu pertulisse. Ecquid mirum ergo, si mihi laboris primitias eventilanti hoc eveniat? Et sane cum Christus ipse id haudquaquam praestiterit ut omnium votis responderet. Multum deliro, si cuique placere requiro. Omnia qui potuit hac sine dote fuit.
 
 
-[0017B] {#pl.150.0017b}
+[17B] {#pl.150.17b}
 Verum enim vero si quid animadversione dignum prudens et eruditus lector adverterit, verbis litterisve certiorem me reddat impense rogo; cujus monitis submisso lubentique animo acquiescam, atque in editione repetita (si vitam dederit et otium fecerit Deus) quidquid corrigendum notaverit, emendare et calculum reducere non gravabor; scio namque scriptum: Qui odit correptionem, odit sapientiam. De noc genere esse nolim hominum qui, quidquid in buccam venerit, vel aliquod opus compegerint, magis quam fabrefecerint, statim extollunt et dignum existimant a nemine reprehendi; quin etiam, ut approbent omnes et lecturiant, seipsos ostentant.
 
 
-[0017C] {#pl.150.0017c}
+[17C] {#pl.150.17c}
 Subsequitur epistolas pericope orationis a beato Lanfranco in Londoniensi concilio dictae. Hanc, opinor, Malmesburiensis ex illius Historia ecclesiastica mutuavit. Posteriorem locum obtinet libellus De celanda confessione, quem verum illustrissimi nostri archiepiscopi fetum, ubi in manus primum devenisset, mihi non probatum fatear oportet; quippe verborum sensus subobscurus, implicatae sententiae, opiniones nostro aevo non vulgares apparebant; unde abhorrebat animus inter tanti viri opera id genus opusculi adnumerare, qui tam laute, eleganter et dilucide suis in aliis scriptis eloquitur. Verum propius verba cum dispexissem, sensum observassem expendissemque aequa lance sententias, non has singulares aut alienas a caeterorum theologorum, imo vero in easdem cum suppares, tum medios quotquot revolvi auctores pedibus ire animadverti, quemadmodum suo loco assertum est. Haud inficior tamen quibusdam in locis sensum abstrusum, neque facili negotio posse explicari. Quod amanuensium vitio atque inscitiae vertendum, caetera B. Lanfranci scripta percurrentem qui non perspiciat arbitror neminem.
 
 
-[0018A] {#pl.150.0018a}
+[18A] {#pl.150.18a}
 Nec mirum, opinor, apud te fuerit, lector, magnum Lanfrancum, adeo multiplicis litteraturae summaeque doctrinae locupletem ab universis propemodum scriptoribus celebratum, paucissima sui ingenii ac peritiae posteris consignasse monumenta, quippe qui tempus, operam et studium in erudienda juventute, in diversis auctoribus praelegendis, et theologia edocenda, confutandaque coram et scriptis Berengagariana haeresi, antequam archiepiscopatus munere donaretur: post vero, in subeundo primatus onere ponderoso totum seipsum tradidit; atque in dirimendis Ecclesiae controversiis et pace promovenda, in corrigendis et ad unguem elimandis tum libris sacris, tum etiam sanctorum Patrum scriptis, quae ignorantia ecclesiasticorum et librariorum inscitia adulteraverant, immensos labores et sudores exantlavit. De his fuse in ejus Vita et epistolis atque observationibus ad utrumque. Haud dissimili ratione complures e Benedictina familia spectatae doctrinae viri, diversis Ecclesiae muniis implicati, multa utique scripta elucubrare nequiverunt. Nae tu, candide lector, conatibus nostris fave, votis obsequere; et sicubi magni illius archiepiscopi Commentarium in psalmos, et Historiam ecclesiasticam, seu, ut aliis placet, Vitam Guillelmi Conquestoris, delitescere cognoveris, mihi litteris significes rogo obtestorque.
 
 
-[0018B] {#pl.150.0018b}
+[18B] {#pl.150.18b}
 Appendicem subjecimus ad ornanda potissimum beati Lanfranci opera, in qua prima fronte Chronicon Beccense offendes, quod ad integritatem operis ideo conferre putavi, quia beatus iste archispiscopus una cum B. Herluino ejusdem coenobii exstructor fuit; in eoque optima disciplinae monasticae fundamenta jecit. Primus inibi scholas aperuit, discipulos singulari scientia et doctrina eatenus imbuit, quo ad supremas Ecclesiae dignitates evecti universum orbem ecclesiasticum suo splendore illustrarent. Et id quidem pluribus post saeculis perseveravit. Testes sunt qui in Beccensi academia pietati ac litteris operam dedere, Alexander II papa: archiepiscopi Anselmus et Theobaldus Cantuarienses, Guimundus Aversanus et Guillelmus Rothomagensis; episcopi, Ivo Carnotensis; Hernostus et Gundulphus Roffenses; Fulco Belvacensis: Richardus et Gaufridus Ebroicenses; et Turoldus Bajocensis; abbates ex quampluribus, Gilbertus Crispinus Westmonasteriensis; Paulus S. Albani, Lanfrancus nepos S. Vandregesili; Michael et Vincentius Pratellenses; Rogerius et Gaufridus Gemeticenses; Joannes de Bouleia et Joannes Ribaldus Cerasienses; Bernardus et Robertus, cognomento de Monte, S. Michaelis in periculo maris, sive de Tumba; Robertus le Telier S. Ebrulfi, alias Uticensis. Unde quidquid in illis virtutis, quidquid gloriae, quidquid laude digni est atque utilitatis, quidquid ex iisdem Ecclesiae catholicae accesserit, Lanfranco velut patri et magistro referendum asserunt scriptores universi: quod et satis innuit B. Herluinus, dum sic effusis precibus et lacrymis beatum illum virum a Deo impetravit, et suo monasterio acquisivit, quatenus coenobitae institutis monasticis instrui possent ab eo iisque perpetuo adhaerescerent; produnt id etiam utriusque Vita et Chronicon Beccense, necnon et scholis doctorem Lanfrancum in hoc monasterio praefuisse, atque ad ipsum non secus ac litterarum instauratorem ex universa propemodum Gallia, Anglia, Italia et Germania alumnos confluxisse. Ex iis, quam feliciter societati religiosae, quae pietatem aeque ac scientiam excolit, et acri studio ad eas adipiscendas animum appellit, res succedere soleant, colligere est; inhabitat enim tum sapientia quacum veniunt pariter omnia bona.
 
 
-[0019A] {#pl.150.0019a}
+[19A] {#pl.150.19a}
 Ex Codice papyraceo Chronicum istud excerptum est; adeo scilicet contaminate exaratum, ut, nisi quanto [vix, E. P.] dici potest labore ac taedio legi describique potuerit. Mendis scatebat; dictionum contractiones percrebrae et obscurae, atque inversa verba inerant plura; quo factum est uti nobis passim fuerit conjecturis utendum. Certum et sui similem scribendi modum auctor non habet, sed stylum mutat subinde, praesertim ad sua usque tempora; (velut inspicienti constabit) multa enim ex BB. Herluini et Lanfranci atque abbatum Beccensium gestis ad verbum emendicata, paucis aliquando recisis additisve, expilavit. Consilium erat id Chronici pingui Minerva, ut aiunt, consarcinatum, et sui saeculi barbarie inquinatum elegantiori stylo concinnare; verum ab hoc proposito amici, viri doctissimi, et antiquitatis amatores removerunt, quod historica veritas et res ignotae non ornamenta, non lenocinia verborum in hisce monumentis desiderarent. Praeterea cum auctor ille maxima parte ex chartophylacio Beccensi recenseat, causa est cur nihil prorsus immutaverimus. Brevem Chronico appendicem subjecimus, quo tota coenobii Beccensis abbatum series lectori exhiberetur.
 
 
-[0019C] {#pl.150.0019c}
+[19C] {#pl.150.19c}
 Additae sunt, eorumdem amicorum adhortatione, Beccensium abbatum quatuor priorum Vitae (consulto B. Anselmi Vitam, utpote multoties excusam, praetermisimus) perinde atque illius Chronici Commentarius; malui namque integras edere, quam varia fragmenta observationibus nostris insuere; sicuti jampridem in suis ad epistolas B. Anselmi adnotationibus praestitit Joannes Picardus S. Quintini Belvacensis canonicus regularis, de viris litteratis, dum viveret, et post funera, optime meritus.
 
 
-[0020A] {#pl.150.0020a}
+[20A] {#pl.150.20a}
 Vitam S. Augustini Anglorum apostoli, primi Cantuariensis archiepiscopi et totius Britanniae primatis, ex ruinis praedictae bibliothecae et pulvere ereptam, publicamus, quandoquidem ea, ad probandum Cantuariensis Ecclesiae primatum in Eboracensem, saepissime foret producenda; scriptam autem ab amanuensi B. Lanfranco compare indicant characteres.
 
 
-[0020B] {#pl.150.0020b}
+[20B] {#pl.150.20b}
 Novissime appendici non indignos luce, neque extra rem tractatus duos De eucharistiae sacramento contra Berengarium, duximus apponendos; horum auctores sunt Hugo Lingonensis episcopus, et Durandus abbas Troarnensis, ambo beati Lanfranci synchroni; qui fortissimi Ecclesiae catholicae milites sub eodem labaro dimicarunt, idem iniere certamen, eumdem hostem aggressi sunt et vicerunt. De Hugone et Durando testimonia in fronte cujusque operis praefiximus, vide si lubet. Fuerit operae pretium tantummodo scire locum, qui, pag. 102, D. sic incipit: Unus panis, unum corpus, etc., exstare apud sanctum Bedam in I Corinth. X, minime vero apud D. Augustinum; tametsi quae sequuntur verba proxime post eumdem, locum, nimirum ab iis: Si quis manducaverit ex hoc pane, etc., tractatu 26 ejusdem Augustini in Joannem, legere est. Hoc nostro qualicunque labore fruere, Christiane lector, et vale in Domino, cui soli honor et gloria in aeternum. Amen.

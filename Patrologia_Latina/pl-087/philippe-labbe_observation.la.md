@@ -1,17 +1,17 @@
 ---
-id: pl.087.6276
-sigla: pl.87.observation
+id: pl.087.6276.la
+work: pl.087.6276
 title: "Observation"
-work: "Observation"
 creator: "Philippe Labbe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6276.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Observation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Philippe Labbe  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Observatio
 OBSERVATIO PHILIPPI LABBE, S. J.

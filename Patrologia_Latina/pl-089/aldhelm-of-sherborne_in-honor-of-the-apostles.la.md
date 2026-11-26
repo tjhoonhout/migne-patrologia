@@ -1,17 +1,17 @@
 ---
-id: pl.089.268
-sigla: pl.89.in-honor-of-the-apostles
+id: pl.089.268.la
+work: pl.089.268
 title: "In honor of the Apostles"
-work: "In honor of the Apostles"
 creator: "Aldhelm of Sherborne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/268.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # In honor of the Apostles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Aldhelm of Sherborne  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 In honorem apostolorum
 VERSUS IN HONOREM APOSTOLORUM SCRIPTI, DUM AUCTOR ECCLESIAM EORUM ROMAE INTRARET.

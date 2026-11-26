@@ -1,25 +1,24 @@
 ---
-id: pl.219.4064
-sigla: pl.219.index-on-divine-revelation
+id: pl.219.4064.la
+work: pl.219.4064
 title: "Index on divine revelation"
-work: "Index on divine revelation"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0322"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–322"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4064.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on divine revelation
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0322  
-
+**Columns**: 219–322  
 [219] {#pl.219.219}
 Index de revelatione divina
 LIV. INDEX DE REVELATIONE DIVINA. ORDINE CONCINNATUS ANALOGICO ET VARIAS DE ILLA PATRUM SENTENTIAS EXHIBENS.
@@ -35,7 +34,7 @@ INDEX DE REVELATIONE DIVINA.
 ### I.--Quid sit Revelatio.
 
 
-[0319] {#pl.219.0319}
+[319] {#pl.219.319}
 I.--Quid sit Revelatio.
 Revelatio est ipsarum rerum visio, et quasi extrinsecus admonitio, qua per Spiritum sanctum, in quocunque tempore aliquid subito indicatur victorinus Afer, VIII, 1151 , 1248 .--S. Hieronymus, XXIV, 1145.--S. Augustinus. XLII, 171 , 172.--S. Gregorius Magnus, LXXVI, 892 , 1310 .--Lanfrancus Cantuar., CL, 202 .
 
@@ -46,7 +45,7 @@ Ipse Dominus semper ad humana colloquia descendit; ab initio conversatus est cum
 ### III.--An utilis, imo et necessaria sit Revelatio.
 
 
-[0321] {#pl.219.0321}
+[321] {#pl.219.321}
 III.--An utilis, imo et necessaria sit Revelatio.
 Homo per seipsum pervenire ad veritatis scientiam non potest, nisi doceatur a Deo.--Quid esset verum ipsum, neque sciebant homines, neque quomodo, aut ubi, aut qua mente quaerendum.--Rationem rerum coelestium cognoscere nullo modo possumus.--Mysterium Dei Patris et Domini Jesu, homines cognoscere, nisi ex Revelatione non potuerunt.--Dum philosophi studio contradicendi insaniunt, dum sua etiam falsa defendunt, aliorum etiam vera subvertunt, non solum elapsa illis veritas est, sed ipsi eam potissimum suo vitio perdiderunt.--Lex spiritualis est, et Revelatione opus est ut intelligatur.--In Scriptura sacra docet Deus quidquid scire nos decet.--Revelatio utilis est ad solatium et ad sanctificationem.--Illud mirandum est in Evangelio, quod omnibus hominum conditionibus vitae verba praebuit, ut unusquisque in suo statu salutem aeternam consequi valeat.--Scriptura sacra est via ad coelum, paradisus voluptatis.--Lex dies fuit quae fugatis ignorantiae tenebris, cultum unius Dei docuit, ostendens quid Deo, quid proximo debeamus; quae poena pro peccatis, quae virtutibus remuneratio reponeretur.--Vis Ecclesiae est veritas Revelationis. Tertullianus, II, 50 .--Lactantius, VI, 267 , 350 , 432 , 734 , et per totum librum VII.--Victorinus Afer, VIII, 1261 .--S. Hilarius, IX, 987 .--S. Ambrosius, XV, 1693 ; XVI, 617 ; XVII, 765 .--S. Hieronymus, XXII, 1543; XXIV, 16, 27 , 156 - 158 , 160 , 434 , 511 , 543 , 607 , 1120.--S. Augustinus, XXXIV, 121 , 128 , 554 ; XXXVI, 357 ; XXXVII, 581, 1481; XL, 951; XLII, 821 .--Cassiodorus, LXX, 66 , 331 , 490 , 517 .--S. Gregorius Magnus, LXXVI, 747, 1267 et seqq., 1378; LXXVII, 712 .--B. Alcuinus, XCIX, 384 , 460 .--Rabanus Maurus. CIX, 675 ; CX, 311 .--Haymo Halberstatens., CXVII. 366 .--Joan. Scotus, CXXII, 296.--Othlonus, CXLVI, 174 .--Lanfrancus Cantuar., CL, 365 .--S. Bruno Carthusian., CLIII, 362 .--S. Bruno Signiens., CLIV, 1129, 1257; CLV, 62 .--Guibertus ven., abb., CLVI, 125 .--S. Anselmus Cantuar., CLVIII, 264 .--Rupertus abb., CLXVII, 76, 248 .--Hildebertus Turon., CLXXI, 564 , 1101 .--Hervaens monac., CLXXX, 1606.--S. Bernard. Claraev., CLXXXIII, 938 .--Wolbero abb., CXCV, 65 .--Absalo abb., CCXI, 22.
 
@@ -57,7 +56,7 @@ Revelatione veritatis nihil jucundius, et verbo Dei nihil praeponendum.--Credite
 ### V.--Revelatio an adversetur rationi.
 
 
-[0322] {#pl.219.0322}
+[322] {#pl.219.322}
 V.--Revelatio an adversetur rationi.
 Verbo et ratione fides nostra fundatur; revelatio enim nedum rationem destruat naturalem, eam e contra perficit, velut auxilium quoddam a Deo missum.--Ratio humana et divina Revelatio sunt velut duo quaedam luminaria ex eodem sole accensa, quae eidem viae praelucent: duae sunt germanae sorores quae sibi mutuo manus consociare amant, hominique libenter ac benigne praebere auxilium, ut illum ad eumdem finem ducant.--Ratio ac Revelatio divina ex eodem fonte, qui est Deus, originem trahunt atque ad idem et unum tendunt.--Duo modi sunt, duae viae, duae manifestationum species, per quas a principio Deus absconditus seipsum hominis menti revelavit, ratio scilicet humana et divina revelatio.--Ratio autem Deum detegit in seipsa atque ex iis quae extrinsecus sunt; Revelatio vero nobis manifestat quod de Deo ignotum erat, et divinorum attributorum quae jam noscebantur, fidem corroborat. S. Hilarius, X, 76, 95, 143.--Faustinus, XIII, 39 .--S. Ambrosius, XV, 1535 ; XVI, 665 , 780 ; XVII, 964 .--Gezo abb., CXXXVII, 376 , 380 .--Hugo de S. Victore, CLXXV, 441 , 442 .
 

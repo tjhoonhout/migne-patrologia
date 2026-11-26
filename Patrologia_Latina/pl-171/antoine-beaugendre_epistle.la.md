@@ -1,17 +1,17 @@
 ---
-id: pl.171.2998
-sigla: pl.171.epistle
+id: pl.171.2998.la
+work: pl.171.2998
 title: "Epistle"
-work: "Epistle"
 creator: "Antoine Beaugendre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2998.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Antoine Beaugendre  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Epistola
 EMINENTISSIMO DOMINO D. CAESARI D' ESTRÉES CARDINALI EPISCOPO ALBANENSI, DUCI AC PARI FRANCIAE, REGIORUM ORDINUM COMMENDATORI, SANCTI GERMANI A PRATIS ABBATI, ETC.
@@ -29,7 +28,7 @@ Et certe non immerito. « Tam divinarum enim, » ait idem vetus auctor 3 , « qu
 Haec sunt illa eximia scripta, quae per septem fere saeculorum curriculum, iniquorum injuria temporum, ad (magnum utique Christianae pietatis et reipublicae litterariae dispendium) pulvere obruta latuerunt; haec sunt quae tot ab annis, ut luci suae, qua olim potita fuerant, redderentur, celebriorum vota litteratorum expetierunt; haec, inquam, quae, ut tandem e profundioribus latebris eruerentur, manum adjutricem implorare sponte videbantur.
 
 
-[0011] {#pl.171.0011}
+[11] {#pl.171.11}
 Hanc ipsam tandem apud te, Cardinalis eminentissime, pro suis his Operibus nactum se esse gratulatur Hildebertus, dum manum meam, tremulam licet, sed illustrissimo tuo nomine firmatam ausus fuerim illi porrigere.
 Audax profecto, ne quid dissimulem, et ultra vires octogenario mihi seni facinus, ut « magni sacerdotis et excelsi in verbo gloriae 4 » Opera e tenebris ad lucem publicam revocare tentaverim. Sed quid non sub tutissimo Eminentiae Tuae praesidio sibi pollicitus fuisset vel tardioris languor ingenii? Quid non ausa fuisset vel annis confectior aetas? Illud vero eo fidentius te mihi non denegaturum speravi, quo propensum tuum in omnes litteratos animum nemo est qui non sit feliciter expertus. Fuit ergo satis, ut quibus tot ab annis obedientiam vovi, tuis in nostram congregationem et in hoc etiam monasterium beneficiis moti, me jam olim benevolentiae in me tuae signis permotum, de illa tua benignitate qua nos amplecti dignaris, me certum facerent, ut emortuae propemodum vires ad tuum percelebre tota Europa nomen reviviscerent, et animus de propria quidem diffisus tenuitate, sed de potentissimo Eminentiae Tuae patrocinio confisus quidlibet aggrederetur, dum in evulgandis et suo nitori restituendis Venerabilis Hildeberti Operibus non ingratam tibi fore qualemcunque suam opellam ausus est sperare.
 Hinc sane nobis ad memoriam recurrerunt fausti illi quos vidimus, dies, quibus, vel in ipsa juvenilis aetatis lanugine, stupentem jam ad tuam eruditionem spectavimus Sorbonam tot titulis celeberrimam, quae vix secundo post vicesimum tuae aetatis anno, supremam doctrinae lauream capiti tuo, sibimet applaudens, imponere gloriata est, dum tot jam fructus in floribus vernis gemmare prospexit, praecoces quidem, sed totos jam (si tulisset aetas) sacrae purpurae maturos.
@@ -39,18 +38,18 @@ Nec minorem procul dubio orbi toti movit admirationem ea tua summa modestia, qua
 Inde sane summa illa vel apud summum pontificem et purpuratos Patres omnes merita quae tibi contigit, existimatio; et inde a rege omnium maximo impensa crevit gratia; et inde tandem exquisitissimus ille delectus, quo te tot legationibus per Italiam, Germaniam, Hispaniam, Lusitaniam orbi spectaculum fecit, quem devotissimum et perspicacissimum rerum suarum ubique moderatorem, ut olim parentem tuum fortissimum vindicem, fuerat expertus.
 
 
-[0013] {#pl.171.0013}
+[13] {#pl.171.13}
 Talem te noster hic Hildebertus quasi redivivus ambit patronum, dum fere ignotus in novum velut resurgit orbem. Illi quid gloriosius? Illi quid tutius? Quid enim inde praesidii adversus obtrectatores quoscunque praesul hic orbi redditus non speret ab eruditissimo, perspicacissimo, aequissimo praesule? Quid non subsidii a potentissima ipsa Estraeorum gente, tota sacris infulis pro meritis spectabili, tota pro partis terra, marique victoriis, militaribus, iisque summis honoribus illustri? Quid non tandem speret officii, « totius reverentiae praesul, » (sic iterum Hildebertum Bernardus) 6 ab eminentissimo cardinali, qui sacra tandem purpura fulgens, se totum Ecclesiae, regi, patriae dicavit, et quod non nisi submissis, sed exsultantibus animis praedicamus, se nobis adeo benevolum praebere dignatus est, statim ut a munificentissimo rege, aequissimo (si quis unquam), meritorum arbitro, illi, vel incognitanti, commendata est Sangermanensis nostra haec regalis abbatia. Hinc maxime nobis, eminentissime Ecclesiae Princeps, gloriari et applaudere per te liceat, quos tot benevolentiae signis totos tibi devincis, quos ad utcunque utilia quandoque forte futura orbi catholico studia, tuis adhortationibus erigis et foves, quos denique ad decorem domus Dei munificentia tua ditas et solaris.
 Dum interim aliqua celebrior, et te dignior observantiae a nobis tibi exhibendae sese offerat occasio, patere, cardinalis eminentissime, ut grati nostri erga te animi vadem se praebeat Hildebertus noster.
 Et ne de propositi nostri sinceritate dubites, benigne suscipe supparem ejus et amicissimum illi Marbodum Redonensem episcopum, et ipsum ad hoc redivivum, ut in ore duorum praesulum, omni exceptione majorum, fixum et firmum stet humillimae erga te nostrae reverentiae verbum. Marbodum dico, praesulem illum vita et scriptis olim conspicuum, qui de bonarum litterarum, quibus quondam Andegavi floruerat, cathedra, cathedram pontificalem conscendere meruit, cui tam pie, tam sancte insedit, ut qui, dum viveret, inter litteratos, sicut suppar suus, et familiaris amicus Hildebertus, nominatissimus habitus fuerat, post obitum, sicut et ipse, Galliae sanctorum fastis meruit inscribi 7 . Et hic etiam, eminentissime Praesul, tantillis curis nostris quasi resurgens e tumulo, quo se sub vitae finem, abdicato sponte pontificatu, Christo consepelierat 8 , novus e veteri prodit, ut Eminentiae Tuae sua, quae recenter e pluribus detegi potuerunt, dicet Opuscula, quae tibi eo gratiora fore confidit, quo sinceriorem tuae illius venerandae senectae, qua viges, iconem prophetico qua si penicillo depictam supplicabundus offert, dum verbis ejus nobis praedicare licet quod hac aetate etiam nostra, et nostris his oculis, Jucundos clarosque senes florere videmus Pectore qui memori recitant linguaque diserta Res noviter gestas, imitandaque facta priorum 9 . Nimirum. Nec vel corporeis te fraudat viribus aetas, Ingenium tibi mensque vigent, et tempore crescunt; Nec tibi contemptum peperit maturior aetas, Sed cani capitis crevit reverentia major.
 Crevit revera, Praesul eminentissime, et apud omnes crescet in immensum illa tot titulis debita tibi reverentia, dum decus illud quod Sedes Apostolica tibi merito sacra sua purpura contulit, tot illi virtutum et gratiarum splendore, centuplo quasi fenore referes: dum rex ipse Christianissimus (et quantus rex!) te ut ministrum ad obsequia quaecunque paratissimum, sincereque et ex animo totum illi devotum ornare, fovere, praedicare non desinet; dum denique illa venerabilis, qua viges oris et totius personae dignitas et praestantia, dum illa, quae in oculis micat, officiosa et amabilis comitas omnium tibi cultum conciliabit et corda devinciet. Nusquam tamen, audacius dicam, apud ullos magis illa reverentia crescet, quam apud nos, quos ut tuos totos adeo paterne foves, quos ita benigne tueris, quos tot benevolentiae signis decorare non desistis. Felicem interim me, si hunc qualemcunque ultimum solitudinis mihi sub extrema vitae periodo concessae fructum, non insipidum tibi fore speravero. Felicem, inquam, me, si hoc quodcunque sincerioris erga te obsequentiae meae monimentum benignis illis, quibus soles, oculis, inspicere non dedignaris. Hinc ardentiora mea, sed et meorum sodalium vota, ut ad Ecclesiae suae decus, ad regis regnique gloriam et profectum, ad bonorum omnium tutelam et solatium Deus Opt. Max. patriarchales etiam de nostris, tibi semper incolumi longos et felices addat annos. Ita totius nostrae congregationis, et suo nomine ex animo vovet.
 
 
-[0015] {#pl.171.0015}
+[15] {#pl.171.15}
 Eminentiae Tuae
 Addictissimus et obsequentissimus Fr. Antonius BEAUGENDRE, monachus Benedictinus e congregatione S. Mauri.
 E monasterio tuo Sangermanensi
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Epist. 124 edit. Mabill. In hac relata sub num. 44 libri II. Eccl. Hist. lib. X, p. 770. Ubi supra. Sic Bern. Epist. praecitata vocat Hildebertum. Epist. 13, lib. II hujus editionis, pag. 94. Ep. 123, edit. Mabill., hic relata sub num. 44, libri II. Martyrologium Gallicanum Tullensis episcopi. Revera Marbodus abdicato pontificatu, in monasterio S. Albini Andegavensis monachus professus sanctissime obiit an. 1123. Marbodus in lib. X Capitulorum, capite De senectute.

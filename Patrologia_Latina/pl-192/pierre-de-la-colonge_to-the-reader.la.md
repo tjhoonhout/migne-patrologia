@@ -1,17 +1,17 @@
 ---
-id: pl.192.3659
-sigla: pl.192.to-the-reader
+id: pl.192.3659.la
+work: pl.192.3659
 title: "To the reader"
-work: "To the reader"
 creator: "Pierre de la Colonge"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3659.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Pierre de la Colonge  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Ad lectorem
 BENEVOLO LECTORI PETRUS COLONAEUS SALUTEM.

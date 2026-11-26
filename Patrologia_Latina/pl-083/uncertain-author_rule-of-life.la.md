@@ -1,17 +1,17 @@
 ---
-id: pl.083.1524
-sigla: pl.83.rule-of-life
+id: pl.083.1524.la
+work: pl.083.1524
 title: "Rule of Life"
-work: "Rule of Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1252B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1524.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Rule of Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1252B  
-
 [83] {#pl.83.83}
 Norma vivendi
 APPENDIX XV NORMA VIVENDI.

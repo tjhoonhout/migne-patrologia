@@ -1,17 +1,17 @@
 ---
-id: pl.142.3213
-sigla: pl.142.general-calculation-on-the-beginning-of-the-advent-of-the-lo
+id: pl.142.3213.la
+work: pl.142.3213
 title: "General Calculation on the Beginning of the Advent of the Lord"
-work: "General Calculation on the Beginning of the Advent of the Lord"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1088A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3213.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # General Calculation on the Beginning of the Advent of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142–1088A  
-
 [142] {#pl.142.142}
 Ratio generalis de initio adventus Domini
 BERNONIS ABBATIS AUGIENSIS RATIO GENERALIS DE INITIO ADVENTUS DOMINI SECUNDUM AUCTORITATEM HILARII EPISCOPI.(Apud Pez, ubi supra, 49.)

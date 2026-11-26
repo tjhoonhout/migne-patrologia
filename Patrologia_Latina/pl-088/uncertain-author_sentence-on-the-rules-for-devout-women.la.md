@@ -1,17 +1,17 @@
 ---
-id: pl.088.1902
-sigla: pl.88.sentence-on-the-rules-for-devout-women
+id: pl.088.1902.la
+work: pl.088.1902
 title: "Sentence on the Rules for Devout Women"
-work: "Sentence on the Rules for Devout Women"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1902.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Sentence on the Rules for Devout Women
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Uncertain author  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Sententia de regulis devotarum
 SENTENTIA DE REGULIS DEVOTARUM.

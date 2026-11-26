@@ -1,17 +1,17 @@
 ---
-id: pl.083.1070
-sigla: pl.83.differences
+id: pl.083.1070.la
+work: pl.083.1070
 title: "Differences"
-work: "Differences"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1331C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1070.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Differences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1331C  
-
 [83] {#pl.83.83}
 Differentiae
 426 APPENDIX XXIII. DIFFERENTIARUM, SIVE DE PROPRIETATE SERMONUM, LIBER. Ex Parisiensi Editione.
@@ -443,7 +442,7 @@ Vat. 624, et innocuum . . . . . innocuus, qui non habet vim nocendi.
 60. Legendum simitu, non simitum; nam simitu vox antiqua, et fere comica saepe occurrit apud Plautum pro una, simul, uno tempore. Vide Nonium, cap. 2, n. 814.
 
 
-[1323D] {#pl.83.1323d}
+[1323D] {#pl.83.1323d.2}
 63. Redibidum non facile apud alios reperietur. Discrimen inter recidivivum et redivivum a grammaticis vulgo explicatur.
 65. Confer infra, num. 158.
 72. Aliter num. 152.
@@ -452,7 +451,7 @@ Vat. 624, et innocuum . . . . . innocuus, qui non habet vim nocendi.
 85. In comment. ad Prudentium hymn. 6 Cathem., vers. 150, de nomine reclinis et reclivis disserui, ubi verba haec Isidori ita reformari posse innui, quod declinis sol, declivis locus . . . ut acclinis homo, acclinis locus. Et hoc acclivum dicitur.
 
 
-[1324D] {#pl.83.1324d}
+[1324D] {#pl.83.1324d.2}
 87. Vat. 624, quod prior alterum praecedit, primus omnes.
 96. Vox tuga ne apud Ducangium quidem occurrit. Tofus Latine dici solet, pro quo medio aevo tufus scribebatur. Tufa, aut tupha, pro genere quodam vexilli a nonnullis accipitur.
 105. Pro flemma legendum videtur phlegma, aut flegma; et pro plemma reponendum plemina; de qua voce vide Festum. Nihilominus Caper, de orthograph., pag. 2243, apud Putsch., ita habet: Flemina sunt ubi abundant crura sanguine; plemina, cum in manibus vel in pedibus callosi sulci sunt. In Ms. Vat. 624: Inter flemina et plemina hoc interest, quod flemina . . . plemina.
@@ -469,33 +468,33 @@ Vat. 624, et innocuum . . . . . innocuus, qui non habet vim nocendi.
 140. Post hanc differentiarum in Vat. 624 additur: Inter COMPTUM et COMPOSITUM hoc interest, quod COMPTUS cura dicitur, COMPOSITUS natura.--Inter CONSEQUIMUR et ASSEQUIMUR hoc interest, quod CONSEQUIMUR pedibus, ASSEQUIMUR studio.--Inter CONSTRUERE et EXSTRUERE hoc interest: CONSTRUERE aedificare dicitur, EXSTRUERE vero externere [forte, sternere].--Inter CONSUERE, SUERE et ASSUERE hoc interest, quod CONSUERE est vestium, sive codicum, ASSUERE corium, SUERE denique dicimus, quando rupta atque aperta quaeque texuntur.
 
 
-[1327D] {#pl.83.1327d}
+[1327D] {#pl.83.1327d.2}
 149. Delitum est a delino, inlitum ab inlino, seu illino. Sed ignoro auctorem differentiae quae hic profertur.
 152. Confer num. 72.
 153. Enubo et denubo de iis dici solent quae infra suam conditionem nubunt.
 158. Diversa sunt quae num. 65 exponuntur de differentia harum vocum, e diversis nimirum auctoribus.
 
 
-[1328D] {#pl.83.1328d}
+[1328D] {#pl.83.1328d.2}
 179. Vat. 624: Inter ULCISCI et VINDICARE hoc interest.
 181. In editis erat cum moles in caput; reposui mola.
 182. Versus Ovidii ita in editis exhibebatur: Victima dextra habet. Alia librarii omiserant. Locus est I Fastor., 335.
 
 
-[1329D] {#pl.83.1329d}
+[1329D] {#pl.83.1329d.2}
 188. Vat. 624, singulari referri possunt.
 190. Hoc quod de avello hic dicitur nescio quem auctorem habeat. Libenter legerem duellum inter cives, etc. Festus: Duellum, bellum videlicet, quod duabus partibus de victoria contendentibus dimicatur.
 195. In Excusis erat missibilia, pro missilia.
 212. Vat. 624. Inter ARBITRARI et AESTIMARE hoc interest, quod AESTIMARE apud animum nostrum est, ARBITRARI judicium animi proferre. Alibi, ut hic, sed latenti rei suspicit formam.
 
 
-[1330D] {#pl.83.1330d}
+[1330D] {#pl.83.1330d.2}
 214. Vat. 624, sine corpore solido nobis se ostentat . . . auribus objicitur, prodigium . . . corporibus producitur . . . cometa stella, et in nocte.
 215. In Editis erat Eticuere, quod mutavi in Reticuere; nam respondet infra reticuit. Vat. 624: Inter CONTICUIT, et OBTICUIT, et RETICUIT . . . undique silentio vocis praestitit . . . nullam spem loquendi.
 216. Vat 624: Sepulcrum locus in quo uruntur corpora; a sepeliendo sepulcrum dicitur.
 
 
-[1331C] {#pl.83.1331c}
+[1331C] {#pl.83.1331c.2}
 228. Vat. 624: Quod dimidium non potest significare partes, nisi subduci ad integrum. Dimidiatum est . . . quasi totum, sine hora non potest dimidia esse . . . dimidiatum autem aut dimidia portio, alia diminuta.
 238. De hac differentia vide n. 78.
 240. Vat. 624: Inter COGNOSCERE et AGNOSCERE.

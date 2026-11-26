@@ -1,17 +1,17 @@
 ---
-id: pl.185.1307
-sigla: pl.185.index-to-the-illustrious-lineage-of-st-bernard
+id: pl.185.1307.la
+work: pl.185.1307
 title: "Index to the illustrious lineage of St. Bernard"
-work: "Index to the illustrious lineage of St. Bernard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1307.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Index to the illustrious lineage of St. Bernard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Index in genus illustre S. Bernardi
 INDEX IN GENUS ILLUSTRE SANCTI BERNARDI. Revocatur lector ad numeros crassiores textui insertos.
@@ -59,5 +58,5 @@ W
 Y Suessionensis comes, 53. Sugerius abbas S. Dionysii, 3, 4, 6, 9, 15. Summarii, 19. Tabula pulsari solita pro morientibus, 148, 166, 168, 198, 207, 217. Tartense puellarum monasterium Cisterciensis ordinis primum, 403, 443, 449, 450. Tecelinus pater S. Bernardi, dominus de Fontanis, 105, 108, 520, 638. Tentationes carnis discussae, 169, 232. Tharsus, 40. Theobaldus Campaniae comes, 145, 148, 150, 156, 157, 276. Theodericus Flandrensis comes, 42, 60, 74. Thomas (S.) Cantuariensis archiepiscopus martyrium patitur, 83. Trium sanctorum regum corpora Mediolano Coloniam translata, 82. Tullensis comes Fridericus, 448. Turcia, 48 Uxor pia a barbaro marito occisa miraculis claret, 387. Verdunum, 17. Vestis gloriae, 165. Vexillum S. Dionysii, 15, 16. Vezeliacum, 3, 11. Victus et vestitus asperitas mira in primis Claraevallensibus, 115, 117, 118. Vinea excommunicatur, et iterum benedicitur, 123, 124. Vitriaci clades, et deflagratio, 2. Warenensis comes, 33, 66. Wichardus ex abbate Pontiniaci archiepiscopus Lugdunensis, 84. Wirceburgis, 21. Wormatia, 21. Ysodenges cella in Alemannia, 140. Yssoldunensis familia, 556, 559. Yvodiense regis cum imperatore colloquium, 88.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type between Migne' s columns 1199 and 1544

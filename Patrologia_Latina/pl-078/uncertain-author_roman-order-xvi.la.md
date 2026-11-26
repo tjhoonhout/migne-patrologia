@@ -1,17 +1,17 @@
 ---
-id: pl.078.1706
-sigla: pl.78.roman-order-xvi
+id: pl.078.1706.la
+work: pl.078.1706
 title: "Roman Order XVI"
-work: "Roman Order XVI"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1706.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order XVI
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus XVI
 ORDO ROMANUS XVI, VEL INDEX SOLEMNIUM COLLECTARUM ET STATIONUM S. R. E.Ex duobus membraneis Codicibus Vaticanis.
@@ -83,5 +82,5 @@ Dominica 16 post Pentecosten.--Feria 4, statio ad sanctam Mariam Majorem.--Feria
 In Purificatione sanctae Mariae, statio ad sanctam Mariam Majorem.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Hoc oratorium erat ad turres basilicae Vaticanae, ut facile ex superioribus intelligitur, quod tamen hic noto propter Baronium, qui ecclesiam beatae Mariae in Turribus fuisse Pantheon existimavit ad annum 1087.

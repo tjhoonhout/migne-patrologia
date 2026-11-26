@@ -1,17 +1,17 @@
 ---
-id: pl.067.3810
-sigla: pl.67.letter-on-the-calculation-of-easter
+id: pl.067.3810.la
+work: pl.067.3810
 title: "Letter on the Calculation of Easter"
-work: "Letter on the Calculation of Easter"
 creator: "Dionysius Exiguus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3810.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Letter on the Calculation of Easter
@@ -19,72 +19,71 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Dionysius Exiguus  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Epistola de ratione Paschae
 EPISTOLA DIONYSII DE RATIONE PASCHAE, SCRIPTA ANNO CHRISTI VULGARI DXXVI.
 Dominis a me plurimum venerandis, Bonifacio primicerio notariorum, et Bono secundicerio, Dionysius Exiguus salutem 3 .
 
 
-[0513B] {#pl.67.0513b}
+[513B] {#pl.67.513b}
 Observantiae 4 paschalis regulam, diu sancto ac venerabili Petronio episcopo commonente, tandem stylo commendare compulsus, omnem deinceps ambiguitatem diversitatis, oppugnantiamque 5 sublatam fore credideram: maxime quod sanctorum trecentorum octodecim antistitum qui apud Nicaeam convenerant auctoritatem totis nisibus insinuare curaveram, qui in illo 6 concilio venerando decemnovennalem cyclum regulariter affigentes, quartas decimas lunas paschalis observantiae per omnia tempora lege suae 7 revolutionis immobiles adnotaverunt. Sed quoniam sanctitas vestra, orta rei hujus quaestione, de archivo Romanae Ecclesiae, Paschasini, venerabilis episcopi, scripta, quem constat, pro persona beatissimi papae Leonis, sancto Chalcedonensi praesedisse concilio, ad eumdem papam per idem tempus directa nunc protulit, quae sanctis Patribus evidenti ratione consentiunt, haec 8 praesenti indidimus operi: ut hujus etiam viri testimonio niteremur, qui manifesto miraculo venerabilium pontificum paschalia decreta confirmat. Quia vero in scriptis ipsius 9 communium annorum et embolismorum mentio facta est, et a nonnullis haec ratio, quae ex Hebraeorum, ut fertur, traditione descendit, magnopere quaeritur, scire volentibus utrum huic paterna regula 10 consonare videatur, necessarium duximus et hanc notitiam, ne probetur in aliquo dissidere, coacta brevitate digerere.
 
 
-[0513C] {#pl.67.0513c}
+[513C] {#pl.67.513c}
 Noverimus itaque quia idem decemnovennalis cyclus 11 per ogdoadem et hendecadem semper in se revolvitur. Octo namque et undecim ipse numerus explicatur. Ogdoas ergo, quae incipit a primo decemnovennali cyclo, qui est lunaris decimus septimus, hac ratione peragitur: ut annos primum et secundum communes, id est minores habeat; tertium embolismum, id est majorem; annum quartum et quintum item communes, sextum embolismum, septimum communem, octavum embolismum. Ac per hoc ogdoadis communes anni quinque et tres embolismi jugiter ascribuntur. Communis autem annus duodecim lunares menses colligit, qui dies trecentos quinquaginta quatuor efficiunt. Embolismus autem annus et lunas tredecim, et dies trecentos octoginta quatuor habere monstratur. Item hendecas hac lege decurrit 12 . Incipit a nono 13 cyclo decemnovennali, qui est lunaris sextus; cujus primus et secundus annus communis est, tertius embolismus, quartus et quintus communis, sextus embolismus, septimus et octavus communes, nonus embolismus, decimus communis, undecimus embolismus: sicque hendecas communibus annis septem, embolismis quatuor terminatur. Embolismorum autem ista ratio probatur existere, quia annorum communium videtur damna supplere, quatenus ad solare tempus lunaris exaequetur excursio. Quamvis enim anni solaris circulum 14 per singulos menses luna circumeat, tamen ejus perfectionem duodecim suis mensibus implere non valet 15 . Denique in annis communibus ad rationem solaris anni undecim dies lunae deesse cernuntur. In embolismis vero novemdecim diebus eumdem annum videtur solarem 16 luna transcendere. Quapropter ogdoadis et hendecadis annos, juxta praefati circuli ordinem, in medium proferamus, et liquido probabimus per octo annos et undecim lunae cursum cum sole contendere, quando tot dies illa colligat quot ille cucurrerit.
 
 
-[0514C] {#pl.67.0514c}
+[514C] {#pl.67.514c}
 In ogdoade diximus quinque annos esse communes, tres embolismos. Quinquies ergo 17 trecenteni quinquageni quaterni, fiunt mille septingenti septuaginta; et ter trecenteni octogeni quaterni, mille centum quinquaginta duo, ac per hoc simul fiunt bis mille nongenti viginti duo. Similiter octo anni solares, si in summam redigantur, id est octies trecenti sexageni quini, et quadrans 18 , faciunt simul bis mille nongentos viginti duos. Simili modo et hendecadis annos, qui sunt communes septem et quatuor embolismi, si in summam ea qua diximus supputatione congesseris, tantumdem pene reperies, quantum undecim solares anni conficiunt, hoc est quater mille quatuordecim 19 . Haec est ergo embolismorum, sicut praediximus, ratio, ut incrementis suis communium annorum detrimenta compensent.
 
 
-[0515A] {#pl.67.0515a}
+[515A] {#pl.67.515a}
 Sed jam pulcherrimam vobis atque praeclaram collectionem ipsius cycli decemnovennalis ostendam, per quam omnem deinceps ambiguitatem, si qua mota fuerit, auferatis: nec sit ita quis nimio stupore perculsus, qui demonstrata sibi 20 veritatis luce non gaudeat, et ignorantiae relictis tenebris, tantae rationi protinus non acquiescat. A decima quinta luna paschalis festi, anni, verbi gratia, praecedentis, usque ad decimam quartam sequentis Paschae 21 , si communis annus est, trecentos quinquaginta quatuor dies habebit; si embolismus, trecentos octoginta quatuor. Quod si dies unus plus minusve contigerit, evidens error est. Excepto videlicet anno 22 primo saepe dicti decemnovennalis cycli, quem a decima quarta luna Paschae ultimi, id est nonidecimi anni, usque ad decimam quartam ejusdem primi numerare curamus 23 . Propter quod idem ultimus epactas, id est adjectiones lunares, octodenas tunc retinens 24 , primo anno, non undecim, ut in caeteris annis fieri solet, sed duodecim dies accommodat. Et quia triginta dierum fine volvuntur 25 , nulla epacta in principio ipsius cycli ponitur, secundus autem annus epactas undecim suscipit: et ideo, sicut diximus, a decima quinta luna Paschae primi cycli, usque ad finem ejus, in communibus et embolismis annis praefixos dies nos invenire non dubium est. Quod si aliter aliquando calculantium imperitia fuerit fortassis expositum, hac observantia ratiocinationis eorum falsitas arguetur.
 
 
-[0517A] {#pl.67.0517a}
+[517A] {#pl.67.517a}
 Atque ut hoc manifestius possit intelligi, praesentis anni exemplo monstremus. Indictio quippe quarta 26 est, et lunaris circulus undecimus; decemnovennalis cyclus decimus quartus 27 . Et quoniam hendecadis sextus annus est, eum embolismum esse necesse est. A decima quinta itaque luna praeteriti festi usque ad decimam quartam praesentis, quot sunt dies diligentius inquiramus, et inveniemus procul dubio quando Pascha celebrare debeamus. Transacto anno 28 per indictionem tertiam (in Pascha) 29 lunam decimam quartam nono calendarum Aprilium die, id est vigesimo quarto mensis Martii fuisse, quis dubitet, qui curam hujus rei habere quantulumcunque cognoscitur? Et ideo ab octavo calendarum Aprilium die numerandi sumamus exordium: habemus Martii dies septem, Aprilis triginta, Maii triginta et unum, Junii triginta, Julii triginta et unum, Augusti triginta et unum, Septembris triginta, Octobris triginta et unum, Novembris triginta, Decembris triginta et unum, Januarii triginta et unum, Februarii viginti octo, Martii triginta et unum, Aprilis duodecim dies, quod est pridie idus Aprilis. Fiunt simul trecenti octoginta quatuor. Quod si, juxta eorum definitionem 30 qui lunam aliter quam se veritas habet computant, decimam quartam, non pridie iduum Aprilium, sed tertio iduum demus occurrere, trecenti octoginta tres dies imminuto numero colligentur 31 ; quod nullo fieri pacto conceditur. Et ita semper quoties dubitatio talis occurrerit, a decima quinta luna transactae festivitatis, usque in decimam quartam Paschae, 32 quod quaerimus, dies sollicite computemus. Et si communis annus est, trecentos quinquaginta quatuor dies; si embolismus est, trecentos octoginta quatuor inveniemus: nec inaequalitas 33 prorsus eveniet, quia regula cycli hujus hac ratione subsistit, cujus enucleatam formulam subjecta descriptione pandemus.
 
 
-[0517C] {#pl.67.0517c}
+[517C] {#pl.67.517c}
 Anno decemnovennalis circuli 34 primo, lunaris decimo septimo, a decimo quinto calendas Maii usque nonas Aprilis, quia communis annus est, fiunt 35 dies trecenti quinquaginta quatuor.
 
 
-[0518A] {#pl.67.0518a}
+[518A] {#pl.67.518a}
 Anno decemnovennalis circuli secundo, lunaris decimo octavo, ab octavo idus Aprilis usque in octavum calendas Aprilis, quia communis annus est, fiunt dies trecenti quinquaginta quatuor.
 Anno decemnovennalis circuli tertio, lunaris decimo nono, a septimo calendas Aprilis usque in idus Aprilis, quia embolismus est, fiunt dies trecenti octoginta quatuor.
 Anno decemnovennalis circuli quarto, lunaris primo, a decimo octavo calendas Maii usque in quartum nonas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 
 
-[0518B] {#pl.67.0518b}
+[518B] {#pl.67.518b}
 Anno decemnovennalis circuli quinto, lunaris secundo, a tertio nonas Aprilis usque in undecimum calendas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 Anno decemnovennalis circuli sexto, lunaris tertio, a decimo calendas Aprilis usque in quartum idus Aprilis, quia embolismus est, fiunt dies trecenti octoginta quatuor.
 Anno decemnovennalis circuli septimo, lunaris quarto, a tertio idus Aprilis usque in tertium calendas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 Anno decemnovennalis circuli octavo, lunaris quinto, a pridie calendas Aprilis usque in decimum quartum calendas Maii, quia embolismus est, fiunt dies trecenti octoginta quatuor.
 
 
-[0518C] {#pl.67.0518c}
+[518C] {#pl.67.518c}
 Anno decemnovennalis circuli nono, lunaris sexto, a decimo tertio calendas Maii usque in septimum idus Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 Anno decemnovennalis circuli decimo, lunaris septimo, a sexto idus Aprilis usque in sextum calendas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 Anno decemnovennalis circuli undecimo, lunaris octavo, a quinto calendas Aprilis usque in decimum septimum calendas Maii, quia embolismus est, fiunt dies trecenti octoginta quatuor.
 Anno decemnovennalis circuli duodecimo, lunaris nono, a decimo sexto calendas Maii usque in pridie nonas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 
 
-[0519A] {#pl.67.0519a}
+[519A] {#pl.67.519a}
 Anno decemnovennalis circuli decimo tertio, lunaris decimo, a nonis Aprilis usque in nonum calendas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 Anno decemnovennalis circuli decimo quarto, lunaris undecimo, ab octavo calendas Aprilis usque in secundum idus Aprilis, quia embolismus est, fiunt dies trecenti octoginta quatuor.
 Anno decemnovennalis circuli decimo quinto, lunaris duodecimo, ab idibus Aprilis usque in calendas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 
 
-[0519B] {#pl.67.0519b}
+[519B] {#pl.67.519b}
 Anno decemnovennalis circuli decimo sexto, lunaris decimo tertio, a quarto nonas Aprilis usque in duodecimum calendas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 
 
-[0520A] {#pl.67.0520a}
+[520A] {#pl.67.520a}
 Anno decemnovennalis circuli decimo septimo, lunaris decimo quarto, ab undecimo calendas Aprilis usque in quintum idus Aprilis, quia embolismus est, fiunt dies trecenti octoginta quatuor.
 Anno decemnovennalis circuli decimo octavo, lunaris decimo quinto, a quarto idus Aprilis, usque in quartum calendas Aprilis, quia communis est, fiunt dies trecenti quinquaginta quatuor.
 Anno decemnovennalis circuli decimo nono, lunaris decimo sexto, a tertio calendas Aprilis usque in decimum quintum calendas Maii, quia embolismus est, fiunt dies trecenti octoginta quatuor.
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Si noscere velis quam ob causam hanc epistolam jam col. 23 exscriptam hoc iterum loco posuerimus, vide quae ad epistolam Petronio directam notavimus col. 483: idem enim de praesenti epistola sentiendum. [EDIT]. Hoc anno scriptam esse hanc epistolam, probant characteres ipsius jam supra notati, et consentiunt Bucherius de Doctrina temp., p. 489; Noris. de Cyclo Rav., p. 200, etc. Nos illam, a Petavio licet et Bucherio jam editam, cum duplici codice ms. Cottoniano, Tiber. E. 4, et Calig. A. 15, Digbaeano 63, et Bodleiano F. N E. 3, 5, contulimus. Quorum primum signabimus per C 1, alterum per C 2, tertium per D, quartum per B. Vox haec in utroque Cottoniano deest. Alii, reverentiae: non bene. [BUCHERIUS].--Sic et uterque codex Cotton. Ita C 2 et D.--In editis legitur: omnem diversitatis oppugnationem. Sic C 2 pro ipso, quod est in editis. Sic uterque C. Petavius, legis suae; Bucherius, legi. Ita B et D. Petav. et Buch., huic. Sic C 1 et B, pro ipsis, quod est in editis. Al., paternae regulae. [BUCHERIUS]. Consentit C 1, 2 et B. B, circulus. Ita Cottonianus. Editi, discurrit. Sic Digb. et Bodlei., ex quibus correximus lectionem Petavii: anno cyclo dec. C 1, solis annuum cyclum. Consentit B; C 2 habet solis anni (forte annuum) cyclum. Ita B et C. Editi, praevalet. Haec vox in D deest. C 1 addit dies. D, quadrantes. Haec desunt in B et in utroque C; sed D ea retinet. C 1, paulo post, alieno licet loco, haec inserta habet, ad praesentem locum spectantia: Congeramus ergo endecadem per solarem et lunarem cursum, 7 communes annos, et 4 embolismos. Septies ergo dies CCCLIV fiunt II CCCCLXXVIII, et quaterni (scilicet embolismi 384 dierum) I DXXXVI. Fiunt simul IIIImacr; XIIII. Item XI solares annos eodem supputationis tramite calculemus. Undecies dies trecenteni sexageni quini, et quadrantes fiunt IIIImacr; XVII et 18 horae. Idcirco in ogdoade (forte legendum in endecade) videtur sol tribus diebus et 18 horis praecellere lunam. Ideo dixit: pene tantumdem reperies, quia aliquid differre praevidit, et hoc praecipue in quadrantibus accidit sibi. In C 1 deest. Ita D. Editi habent, sequentis quod quaerimus. Sed duo haec posteriora verba in omnibus nostris mss. desunt. Valde perplexa et impedita est Dionysiana haec oratio. Sententia quidem in hunc fere modum ex illius doctrina concipi potest. Annus quilibet communis diebus constat 354; embolimaeus vero 384. Excipe decemnovennalem primum, qui 353 dies duntaxat obtinet. Nam prima dies illius est decima quinta paschalis, aurei numeri XIX, quae est XV cal. Maii, sive dies 17 April.; ultima dies est decima quarta paschalis, aurei numeri I, nempe quinta dies Aprilis. Proinde 353 dies ei anno competunt. Etenim aureus numerus XIX, ad epactas priores XVIII, non XI dies, ut caeteri, sed 12 adjicit: ex quibus epactae XXX, vel 0, id est nullae conficiuntur, quae congruunt aureo numero I, uti lib. IV de Doctr. temp. demonstratum est. Hinc lunaris saltus oritur, cum dies unus supprimitur ac dissimulatur. At Dionysius ficulneum huic incommodo remedium paravit. Jussit enim eumdem bis numerari diem. Nam ultimus dies ejus anni, qui numero aureo XVIII praeditus est, id est die 17 April., sive 14 paschalis, aurei numeri XIX, primus dies computatur anni sequentis, qui aureo numero XIX labente incipit. Itaque dies uterque plenos habet, ille 384, iste 354, ut ex diagrammate Dionysiano liquet. Sed idem minime sibi constat, dum eumdem modo ultimum, modo primum appellat annum. Demonstratum est lib. VI de Doctr. temp. cap. 10, annum primum cycli decemnovennalis eum esse qui a XIV luna incipit, aurei numeri XIX, nimirum a XV cal. Maias, et in non. April. desinit, habetque dies 354, ut in diagrammate disertis verbis asseverat. Secundus autem incipit a luna aurei numeri I, videlicet a die 6 April., ac desinit in VIII cal. Aprilis, quae est luna XIV, aurei numeri II. Itaque primus annus cycli, cum aureum numerum habeat XIX, ejus epactae sunt XVIII; secundi 0, vel XXX. At hoc loco Dionysius contrarium indicat, et se ipsum evertit. Quippe verbis istis: excepto videlicet anno primo, etc., primum appellat annum qui a Paschate coepit aurei numeri XIX, ejusque IX fere menses occupat ad exeuntem usque Decembrem. Cum autem subjicit, illum ipsum cycli decemnovennalis annum primum a XIV luna Paschae ultimi, id est noni decimi anni progredi; ultimum eumdem vocat, quem paulo ante primum nominabat. Haec sunt incondita. Videtur Dionysius primum ac secundum annum cycli pro primo ac secundo aureo numero usurpare voluisse.[PETAVIUS] .--Mirum est tantum astronomum hic non animadvertisse discrimen, ab ipso Dionysio tam luculenter inculcatum, inter annum lunarem, sive paschalem et ecclesiasticum, et inter solarem, civilem, ac speciatim Romanum. Illum Dionysius, ab uno termino paschali usque ad alterum numeratum, 354, aut, si embolimaeus sit, 384 diebus constare docet; hunc vero apud Alexandrinos a die 29 Augusti, apud Romanos a subsequentibus calendis Januarii inchoatum, 395 diebus, et 6 fere horis absolvi, alio loco agnoscit. Illum, non hunc, a decima quarta luna Paschae ultimi, id est, noni decimi anni, usque ad decimam quartam primi, numerare curavit. Contra ea hunc (solarem), non illum (lunarem), secundum aeram Christianam numerare instituit. Hoc dum non attendunt Petavius et nonnulli eum secuti doctissimi viri, ex verbis Dionysii male intellectis, perperam exsculpere conati sunt, Dionysium annos Christi integro fere anno prius quam hodie in aera nostra Christiana fieri solet, videlicet a mense Martio vel Aprili, nostri anni initium antecedente, numerasse. Vide quae post alios, ex Petavii sententia et ex hoc ipso Dionysii loco, fuse et operose, sed frustra, contra Bedam, quasi novae aerae auctorem, disputat clarissimus quondam mathematicus Georg. Alb. Hambergerus in diss. de Ortu et auctore epochae Christianae, Ienae 1707, ed. p. 14 sqq. At integra verba Dionysii controversa sic accipienda et explicanda sunt: Excepto anno primo (lunari) saepe dicti cycli decemnovennalis (ad novemdecim annos solares et Julianos accommodati, et ab iisdem ita dicti) quem (annum lunarem sive paschalem) a decima quarta luna Paschae ultimi, id est noni decimi, anni (solaris, qui erat periodi Julianae 5244, aerae Dionysianae 521) usque ad decimam quartam ejusdem primi (anni solaris qui in capite cycli Dionysiani positus, erat annus incarnationis 532, ut diserte testatur Beda de Rat. Temp. cap. 47) numerare curamus. Sic ergo annus lunaris sive paschalis, antecedentis anni solaris ultimi finem, et consequentis primi initium occupabat: atque adeo nulla incondita, aut se mutuo evertentia in verbis Dionysii occurrunt. Alii, causavimus. [BUCHERIUS]. In editione Petavii legitur, retinet, Primo; sed cum Bucherii, quam hic retinemus, lectione consentiunt mss. Digb. et Cott. uterque. B, volvitur. D, revolvuntur. Hunc locum exposuimus lib. XII, c. 3, in fine: ubi et ostendimus legendum paulo post, transacto anno, indictione 3, non 5, quod et in scriptis et in cusis apud Bedam exstabat, et nobis imposuerat. Eodem igitur anno Juliano posterior scripta est quo prior epistola. [PETAVIUS].--Recte ita legendum censuit Petavius, quod non modo Marianus Scotus ad an. 526, ubi verba Dionysii citat, sed et omnes codd. nostri confirmant. Sed quomodo hinc inferre possit, eodem anno Juliano posteriorem hanc epistolam scriptam esse, quo priorem, puta praefat. ad Petronium, non capio. Nam praefationem hanc anno Christi 525, Juliano 570, scriptam esse, supra invictis argumentis ostendimus; alteram vero illam epistolam Dionysii ad Bonifacium anno Christi communi 526, Juliano 571 exaratam esse, vel characteres hic additi, indictio 4, cyclus decemn., sive aureus numerus XIV, etc., luculentissime produnt. D, decemnovennalis circuli XIIII. Anno puta Christi 525, cyclo lunae Alexand. 13, littera dominicali E. [BUCHERIUS]. Haec in editione Petavii desunt. In D legitur, per indictionem IV paschale luna XIV, etc. Fortasse legendum: paschalem lunam. Lunarem Victorii cyclum V hic notat; quem ad Martii 29 apposuimus, uno ante cyclum Alexandrinorum XIV die, recte ad Dionysii mentem. [BUCHERIUS]. Ita D et uterque C. Editi, colligemus. D, quam. Alias, inaequaliter. Bucher., C 2, nec aliter. Petavius et Bucherius hic pariter ac in sequentibus annis legunt anno decemnovennali . . . . . lunari . . . . , sed omnes mss. nostri ubique pro ablativo habent genitivum, sensu evidentiori, et cum tabula cycli Dionysiani magis congruente. Editi in anno primo et secundo habent, sunt; in reliquis fiunt. Sed mss. posteriorem vocem ubique usurpant.

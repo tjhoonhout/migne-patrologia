@@ -1,17 +1,17 @@
 ---
-id: pl.021.1386
-sigla: pl.21.index-of-words-and-sentences
+id: pl.021.1386.la
+work: pl.021.1386
 title: "Index of words and sentences"
-work: "Index of words and sentences"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1386.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Index of words and sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Index verborum et sententiarum
 INDEX VERBORUM ET SENTENTIARUM QUAE IN OPERIBUS RUFINO ASCRIPTIS CONTINENTUR. ( In hoc Indice revocatur lector ad numeros in textu Operum Rufino ascriptorum crassiori charactere expressos. )

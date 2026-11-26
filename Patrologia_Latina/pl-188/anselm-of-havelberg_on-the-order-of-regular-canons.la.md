@@ -1,17 +1,17 @@
 ---
-id: pl.188.467
-sigla: pl.188.on-the-order-of-regular-canons
+id: pl.188.467.la
+work: pl.188.467
 title: "On the Order of Regular Canons"
-work: "On the Order of Regular Canons"
 creator: "Anselm of Havelberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/467.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # On the Order of Regular Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Anselm of Havelberg  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 De ordine canonicorum regularium
 ANSELMI HAVELBERGENSIS EPISCOPI LIBER DE ORDINE CANONICORUM REGULARIUM(Edit. R. P. PEZIUS, Thesaur. Anecdot., IV, II, 74.)
@@ -446,5 +445,5 @@ In omnibus his, hi duo, de quibus loquimur, ordines simul currunt, et juncto gre
 Explicit tractatus de ordine canonicorum regularium reverendi in Christo patris ac domini, domini Anselmi Havelbergensis Ecclesiae episcopi, Eugenii tertii contemporanei.
 
 
-[188] {#pl.188.188}
+[188] {#pl.188.188.2}
 Promissis non stetit. De Vita contempl. lib. II, cap. 11.

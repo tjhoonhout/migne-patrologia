@@ -1,17 +1,17 @@
 ---
-id: pl.148.5318
-sigla: pl.148.on-the-author-of-the-following-short-works
+id: pl.148.5318.la
+work: pl.148.5318
 title: "On the Author of the Following Short Works"
-work: "On the Author of the Following Short Works"
 creator: "Jakob Gretser"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148–1059"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5318.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On the Author of the Following Short Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Jakob Gretser  
 **Series**: PL 148  
 **Columns**: 148–1059  
-
 [148] {#pl.148.148}
 De auctore sequentium opusculorum
 DE AUCTORE SEQUENTIUM OPUSCULORUM.(GRETSERUS, Opp. tom VI, pag. 23.)

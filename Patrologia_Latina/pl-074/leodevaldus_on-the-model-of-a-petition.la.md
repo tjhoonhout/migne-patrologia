@@ -1,17 +1,17 @@
 ---
-id: pl.074.6386
-sigla: pl.74.on-the-model-of-a-petition
+id: pl.074.6386.la
+work: pl.074.6386
 title: "On the Model of a Petition"
-work: "On the Model of a Petition"
 creator: "Leodevaldus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74–1264D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6386.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # On the Model of a Petition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Leodevaldus  
 **Series**: PL 74  
 **Columns**: 74–1264D  
-
 [74] {#pl.74.74}
 De exemplari praecariae
 SANCTI CARILEFI SACERDOTIS ET MONACHI DE EXEMPLARI PRAECARIAE A SANCTO INNOCENTE EPISCOPO SIBI FACTAE.(Mabill., loc. cit. )

@@ -1,17 +1,17 @@
 ---
-id: pl.053.3558
-sigla: pl.53.letter-to-pope-saint-leo
+id: pl.053.3558.la
+work: pl.053.3558
 title: "Letter to Pope Saint Leo"
-work: "Letter to Pope Saint Leo"
 creator: "Ceretius; Salonius of Vienne; Veranus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3558.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Letter to Pope Saint Leo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Ceretius; Salonius of Vienne; Veranus  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Epistola ad S. Leonem Papam
 CERETII, SALONII ET VERANI EPISTOLA AD S. LEONEM PAPAM.

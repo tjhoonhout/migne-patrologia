@@ -1,17 +1,17 @@
 ---
-id: pl.188.98
-sigla: pl.188.letters-and-privileges
+id: pl.188.98.la
+work: pl.188.98
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Adrianus IV"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1583C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/98.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Adrianus IV  
 **Series**: PL 188  
 **Columns**: 188–1583C  
-
 [188] {#pl.188.188}
 Epistolae et privilegia
 ADRIANI IV EPISTOLAE ET PRIVILEGIA.De libris adhibitis vide Indicem bibliographicum tomo CLXXIX praefixum.
@@ -3655,7 +3654,7 @@ Cette pierre avait six pieds de long, deux et demi de large, et cinq pouces d' �
 Traduction: « L' étude du comput, dont Sicfarius a donné les solides règles, fleurit dans les écoles de ce monastère; il a fait honneur à la dignité de prieur par son esprit et en faisant construire ce magifique appartement qui se voit au levant, il a ainsi réparé la bibliothéque où se retrouvent, par ses ordres salutaires, les auteurs qui ont le mieux écrit de nos sacrés mystères en faveur de ceux qui voudraient en acquérir l' intelligence. »
 
 
-[1363A] {#pl.188.1363a}
+[1363A] {#pl.188.1363a.2}
 Cette bulle ne contient qu' une sentence provisoire en faveur des écoles de l' abbaye de Saint-Remi; nous n' avons pu, malgré nos recherches, découvrir la sentence définitive. Lacourt paraît cependant en avoir eu connaissance, à moins qu' il n' ait regardé comme définitif un jugement provisoire qu' aucun autre n' avait suivi. Voici le passage de Lacourt:
 
 

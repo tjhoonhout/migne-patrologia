@@ -1,17 +1,17 @@
 ---
-id: pl.216.6010
-sigla: pl.216.register-on-the-affairs-of-the-roman-empire
+id: pl.216.6010.la
+work: pl.216.6010
 title: "Register on the Affairs of the Roman Empire"
-work: "Register on the Affairs of the Roman Empire"
 creator: "Innocentius III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 216"
+authority-type: father
+edition: "PL 216"
 columns: "216"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6010.xml)"
 status: current
-anchors: "sigla.reference — {#pl.216.colN}"
+anchors: "migne-column — {#pl.216.colN}"
 ---
 
 # Register on the Affairs of the Roman Empire
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.216.colN}"
 **Author**: Innocentius III  
 **Series**: PL 216  
 **Columns**: 216  
-
 [216] {#pl.216.216}
 Registrum super negotio Romani imperii
 REGISTRUM DOMINI INNOCENTII III SUPER NEGOTIO ROMANI IMPERII.(BALUZ., Epist. Innocentii III, tom I, p. 687,)
@@ -28,30 +27,30 @@ REGISTRUM DOMINI INNOCENTII III SUPER NEGOTIO ROMANI IMPERII.(BALUZ., Epist. Inn
 I. ARCHIEPISCOPO MOGUNTINO EPISCOPO SABINENSI. De electione imperatoris. (Laterani, V Non. Maii.)
 
 
-[0995A] {#pl.216.0995a}
+[995A] {#pl.216.995a}
 Solidata in devotione sedis apostolicae fides tua, et in obsequio ejus probata tempore juventutis, non deficiet, imo proficiet fortius in aetate matura; nec frigescet etiam frigescente corpore, sed de die in diem amplius incalescet. Qui enim, cum Petri quondam navicula jactaretur fluctibus, et venti et mare insurgerent contra eam, ita ut nunc de scopulosis fluctibus pendere videretur in praeceps, nunc inter intumescentes undas, imas formidaret arenas, cum reges terrae ac principes astitissent in unum adversus eam et Christum ejus, illi fideliter et inseparabiliter adhaesisti, pro ea in mortem et in carcerem ire paratus, nec minas principis nec latentes insidias nec proprium exsilium expavescens, jam nunc, cum cadentibus fluctibus et vento spirante propitio aequora noscitur sulcare pacata, et Petrus, veteri timore deposito, super undas maris incedat, quis te poterit a charitate sedis apostolicae separare? Sane nec persecutio, nec gladius, nec fames, nec aliud te ab Ecclesiae devotione divellet, in qua post summum pontificem locum nosceris praecipuum obtinere. Fortis est enim ut mors dilectio, et dura sicut infernus est aemulatio, nec aquae multae possunt exstinguere charitatem. Unde cum inter caeteros fratres nostros apud nos primus existas, licet a nobis, etsi non mente, corpore tamen multo sis spatio separatus, in arduis tamen negotiis quae nobis incumbunt, tuo uti volumus consilio et favore. Noveris igitur, imo jam nosti, quod post Henrici quondam imperatoris decessum vota se principum diviserunt, ita quod quidam eorum Othonem H, quondam ducis Saxoniae filium, quidam vero Philippum, quondam fratrem dicti Henrici imperatoris, nominarunt in regem. Venerabilis autem frater noster Coloniensis archiepiscopus et alii qui in nominatione praedicti Othonis favorem praestiterant et assensum, congregato exercitu obsederunt pariter Aquisgranum, et eo capto, praedicto Othoni in sede posito augustali dictus archiepiscopus regni coronam imposuit, sicut ad ipsum de jure dicitur pertinere: qui in die electionis suae apud Coloniam de conservando jure Romanae Ecclesiae et aliarum etiam Ecclesiarum per seipsum praestitit juramentum, et postmodum etiam se astrinxit juratoria cautione quod Ecclesiis et principibus, quae dicti imperatores injuste abstulerunt, restitueret universa, pravam etiam consuetudinem relaxavit, per quam iidem imperatores bona ecclesiasticorum principum decedentium occupabant. Dictus vero Philippus, et qui eum nominarunt regem, venerabilem fratrem nostrum Tarantasiensem episcopum vocaverunt, qui regalem imposuit eidem Philippo coronam. Et licet ipsi duo, Philippus scilicet et Otho, semel et iterum inter se invicem dimicarint, neuter tamen plenam victoriam est adeptus. Nos autem, qui non ad destructionem imperii, sicut quidam pestilentes homines mentiuntur, intendimus, sed ad conservationem et provisionem ipsius potius aspiramus, cum etsi quidam imperatores persecuti fuerint Ecclesiam, alii tamen multipliciter honorarunt, exspectavimus hactenus, et in neutram partem voluimus declinare, licet uterque de favore nostro et benevolentia glorietur, exspectantes si forsan principes redirent ad cor, et imperio super tantae dissensionis incommodo providerent. Sed quidam eorum adhuc in sua obstinatione persistunt, et non minus quam nominati praedicti partem quam fovent, juste vel injuste tuentur. Ex quo spoliantur Ecclesiae, pauperes opprimuntur, strages corporum provenit et periculum animarum.
 
 
-[0996C] {#pl.216.0996c}
+[996C] {#pl.216.996c}
 Cum igitur non expediat de caetero populo Christiano, nec nobis etiam dissimulare incommoda tantae dissensionis sit tutum, tibi facti seriem duximus intimandam, ut cum non tam Maguntinensis archiepiscopatus quam, Sabinen. episcopatus consideratione, post Romanum pontificem maximum Ecclesiae Dei membrum existas, in tam arduo negotio favorem tuum habeamus pariter et assensum. Quia vero necessitates terrae orientalis, et quid ei expediat, plenius cognovisti, super mora vel reditu tuo fraternitati tuae nihil expresse mandamus, quam credimus id acturam quod magis viderit expedire. Monemus igitur fraternitatem tuam et exhortamur attentius, per apostolica tibi scripta mandantes, quatenus cum huic tractatui non possis personaliter interesse, arbitrium tuum nobis per litteras tuas apertas committas, ratum habiturus et firmum quod in tanto negotio, prout Dominus nobis dignatus fuerit inspirare ac de fratrum nostrorum consilio et voluntate processerit, statuemus. Universis etiam officialibus tuis, canonicis, praelatis, comitibus, baronibus et aliis tibi et Ecclesiae Maguntinensi subjectis per litteras tuas districte praecipias ut eum cujus nominatio per sedem fuerit apostolicam approbata, in regem recipiant et partem ejus potenter foveant et viriliter tueantur. Credimus enim quod sic, dante Domino, in hoc negotio procedemus. quod Deo et hominibus erit acceptum, et apud Deum meritum et apud homines ex hoc gloriam consequemur. Tuum etiam et tuorum profectum pariter et honorem in ipso negotio diligenti curabimus studio promovere. Nec erit de facili qui se statutis nostris opponat, si tuus nobis suffragetur assensu, et devotio tuorum accedat, cum et tanta sit per Dei gratiam apostolicae sedis auctoritas, ut quasi certum ab omnibus habeatur quod ille praevalebit omnino cui suum dignata fuerit favorem praestare.
 
 
-[0997B] {#pl.216.0997b}
+[997B] {#pl.216.997b}
 Datum Laterani, V Nonas Maii, pontificatus nostri anno secundo.
 
 ### II. UNIVERSIS TAM ECCLESIASTICIS QUAM SAECULARIBUS PRINCIPIBUS ALEMANNIAE. De eodem argumento. (Laterani.)
 II. UNIVERSIS TAM ECCLESIASTICIS QUAM SAECULARIBUS PRINCIPIBUS ALEMANNIAE. De eodem argumento. (Laterani.)
 
 
-[0997C] {#pl.216.0997c}
+[997C] {#pl.216.997c}
 Quanta debeat esse concordia inter regnum et sacerdotium in seipso Christus ostendit, qui est Rex regum et Dominus dominantium, sacerdos in aeternum secundum ordinem Melchisedech, qui et secundum naturam carnis assumptae de sacerdotali pariter et regali stirpe descendit. Ad quod etiam designandum beatissimus Petrus ad fidem Christi conversis dicebat: Vos estis genus electum, regale sacerdotium (I Petr. II . Et ad Christum in Apocalypsi clamatur: Fecisti nos, Deo nostro regnum et sacerdotium (Apoc. I) . Haec enim sunt duo cherubin, qui versis vultibus in propitiatorium, super ipsum duabus alis conjunctis mutuo se describuntur respicere. Haec sunt duae mirabiles et speciosae columnae positae juxta ostium in vestibulo templi, quas ambit linea duodecim cubitorum 1 . Haec sunt duo magna luminaria, quae Deus in firmamento coeli constituit: luminare majus, ut praeesset diei; et luminare minus, ut nocti praeesset. Isti sunt duo gladii de quibus apostoli responderunt: Ecce gladii duo hic (Luc. XXII) . Quorum omnium rationem aliorumque multorum quae de sacris libris excerpta concordiam expresse significant inter Ecclesiam et imperium, exponere praetermittimus, cum utilitas ex ipsa proveniens expressius hanc exponat. Per hanc enim concordiam propagatur fides, haeresis confutatur, plantantur virtutes, vitia succiduntur, servatur justitia, iniquitas propulsatur, viget tranquillitas, persecutio conquiescit, cum pace populi Christiani paganorum barbaries subjugatur, cum incremento imperii Ecclesiae libertas accrescit, cum incolumitate corporum salus proficit animarum, et tam clero quam populo sua jura servantur. Et licet Romanam Ecclesiam quasi matrem universa regna respiciant, in quibus nomen colitur Christianum, Romanum tamen imperium eam arctius debet ac devotius amplexari, ut et ipsa per illud accipiat defensionis auxilium et illud per ipsam in suis necessitatibus adjuvetur. Ille vero qui paci semper invidet et quieti, sicut Romanam tunc divisit Ecclesiam, ita nunc Romanum divisit imperium, et tantam inter vos discordiam seminavit, ut duos vobis in reges praesumpseritis nominare, quibus inter vos ipsos divisi pertinaciter adhaeretis, non attendentes quot et quanta discrimina per hoc non solum Romano contingant imperio, sed universo proveniant populo Christiano. Et ecce per hujus dissensionis materiam imperii libertas minuitur, jura depereunt, et dignitas decurtatur, destruuntur ecclesiae, laeduntur pauperes, principes opprimuntur, universa terra vastatur, et, quod est longe deterius, strages corporum imminet et periculum animarum. Ex hoc etiam inimici fidei Christianae non modicam audaciam contra fideles assumunt.
 
 
-[0998B] {#pl.216.0998b}
+[998B] {#pl.216.998b}
 Nos igitur, hujusmodi auditis et cognitis, tacti fuimus dolore cordis intrinseco, et nimio moerore turbati; quia non, ut quidam pestilentes homines mentiuntur, ad imperii destructionem vel depressionem intendimus, sed ad conservationem et exaltationem ipsius potius aspiramus, cum, etsi quidam imperatores Ecclesiam vehementer afflixerunt, alii tamen eam multipliciter honorarunt. Exspectantes autem hactenus exspectavimus si forte vos ipsi saniori ducti consilio, tantis malis finem imponere curaretis, videlicet ad nostrum recurreretis auxilium, ut per nos, ad quos ipsum negotium principaliter et finaliter noscitur pertinere, vestro studio mediante, tanta dissensio sopiretur. Verum quia vos in hac parte negligentes et desides hactenus exstitistis, nos, qui, juxta verbum propheticum, constituti sumus a Deo super gentes et regna, ut evellamus et destruamus, aedificemus etiam et plantemus, officii nostri debitum exsequi cupientes, universitatem vestram monemus attentius et exhortamur in Domino, per apostolica scripta mandantes, quatenus Dei timorem habentes prae oculis et honorem zelantes imperii, ne libertas ejus depereat et dignitas annulletur, ad provisionem ipsius melius intendatis: ne fovendo discordiam, per vos imperialis sublimitas destruatur, quae per vestrum deberet studium conservari. Alioquin, quia mora de caetero trahit ad se grave periculum, nos quod expedire noverimus procurantes, ei curabimus favorem apostolicum impertiri quem credemus majoribus studiis et meritis adjuvari.
 
 
-[0999A] {#pl.216.0999a}
+[999A] {#pl.216.999a}
 Datum Laterani, etc., pontificatus nostri anno II.
 
 ### III. LITTERAE REGIS OTTONIS AD D. PAPAM.
@@ -1950,5 +1949,5 @@ Si commode posset fieri, procul dubio expediret ut ad invicem loqueremur; sicut 
 Datum Laterani, V Idus Octobris, pontificatus nostri anno duodecimo.
 
 
-[216] {#pl.216.216}
+[216] {#pl.216.216.2}
 Vide lib. I, epist. 401, et cap. Solitae, De major. et obedientia. Vide lib. X, epist. 218. Vide Gesta Innoc. III, cap. 22. Vide lib. II, epist. 168, et Gesta Innoc. III, cap. 24. Vide gesta Innoc. III, § 23. Id est, marchaldus. Vide lib. II, epist. 201, 204. Vide Gesta Innoc. III, c. 22, et infra epist. 62. Vide infra epist. 63. Vide Roger de Hoveden ad an. 1200, pag. 799 et 802, edit. Francof. Id est, Fridericus rex Siciliae. Vide Gesta Innoc. III, cap. 19, et Godefrid. monac. S. Pantaleon. ad ann. 1196 et 1199. Id est, Philippus. Vide infra epist. 33. Vide Gesta Innoc. III, c. 22, et infra epist. 62. Vide concil. Lateran., ann. 1212. Id est Burdinum; de quo vide lib. III Miscellaneor. nostror. pag. 472. Vide Radevic. lib. I, cap. 8, 9, 10. Vide Albericum ad an. 1192. Vide Gesta Innoc. III, cap. 9. Vide supra epist. 29. Vide Gesta Innoc. III, cap. 22. Vide supra epist. 29. Id est epist. 34. Id est epist. 35. Vide Dubravium lib. XV. Id est epist. 44. Id est Philippi. Vide Godefrid. monach. S. Pantal. ad an. 1202. Vide infra epist. 106. Vide eumdem ad an. 1199, et supra epist. 23. Vide Godefrid. ad. an 1201. Vide infra epist. 84. Vide Gesta Innoc. III, cap. 25. Ibid., cap. 34. Rainald. conniventiam. Vide lib. III Miscellaneor. nostr., pag. 490 seqq. Apud Baron. ad an. 1014, 5, 7. Cap. Absente 3, q. 9. Vide Innoc. III, lib., epist. 591. Cap. Venerabilem, De elect. Vide supra epist. 21. Supra epist. 62. Vide supra epist. 23, et infra epist. III, 128. Vid. lib. I, epist. 277; lib. XIV, epist. 125, et lib. XVI, epist. 63, 158. Vide supra epist. 75, 76, et infra epist. 83. Vide lib. I, epist. 88, et Gesta Innoc. III, cap. 9. Vide infra epist. 111, et lib. V, epist. 50 et lib. II, epist. 4, 5. Vide supra epist 78. Vide supra epist. 56. Vide Raynald. ad an. 1203, § 28. Id est epist. 90 Id est epist. 29, 33. Vide Gesta Innoc. III, c. 36. Vide Godefrid. monach. Sancti Pantaleon. ad an. 1203. Vide supr. epist. 60. Arnold. Lubec., lib. VII, cap. 4. Vide supra epist. 56. Vide supra epist. 56, 84. Vide supra epist. 60. Vide supra epist. 80, et lib. II, epist. 4, 134. Id est culpabilis. Arnoldus Lubec. lib. VII, cap. 3. Vide Godefrid. monach. Sancti Pantaleonis ad. an 1205. Vide Godefrid. monach. Sancti Pantaleonis ad an. 1205. Vide cap. Novit, De judiciis. Vide supra epist. 13, 66, 111. Vide epist., 126. Vide infra epist. 183, et lib. XII, epist. 118 et seqq. Vide Arnold. Lubec. VII, c. 6. Leonem tit. S. Crucis. Vide Arnold. Lubec. lib. VII, c. 14. Vide Caesar. Heïsterb. lib. VI, c. 26. Cum filia Philippi Beatrice. Vide infra epist. 169, 178, 181, 182. Vide supra epist. 153, 178. Vide Godefrid. monach. Sancti Pantaleon. ad an. 1208-1209. Vide lib. X, epist. 52. Vide supra epist. 153. Vide supra epist. 153. Vide supra epist. 178. Vide supra epist. 139, et lib. II, epist. 220.

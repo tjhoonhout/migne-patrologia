@@ -1,17 +1,17 @@
 ---
-id: pl.120.4515
-sigla: pl.120.verses
+id: pl.120.4515.la
+work: pl.120.4515
 title: "Verses"
-work: "Verses"
 creator: "Engelmodus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 120"
+authority-type: father
+edition: "PL 120"
 columns: "120"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4515.xml)"
 status: current
-anchors: "sigla.reference — {#pl.120.colN}"
+anchors: "migne-column — {#pl.120.colN}"
 ---
 
 # Verses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.120.colN}"
 **Author**: Engelmodus  
 **Series**: PL 120  
 **Columns**: 120  
-
 [120] {#pl.120.120}
 Versus
 ENGELMODI EPISCOPI VERSUS AD RADBERTUM ABBATEM.

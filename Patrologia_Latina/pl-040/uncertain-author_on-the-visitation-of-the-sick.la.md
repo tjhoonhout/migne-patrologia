@@ -1,17 +1,17 @@
 ---
-id: pl.040.1046
-sigla: pl.40.on-the-visitation-of-the-sick
+id: pl.040.1046.la
+work: pl.040.1046
 title: "On the Visitation of the Sick"
-work: "On the Visitation of the Sick"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1046.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Visitation of the Sick
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De visitatione infirmorum
 DE VISITATIONE INFIRMORUM
@@ -77,14 +76,14 @@ LIBER SECUNDUS.
 ### CAPUT PRIMUM. Occasio hujus argumenti.
 
 
-[1151] {#pl.40.1151}
+[1151] {#pl.40.1151.2}
 CAPUT PRIMUM. Occasio hujus argumenti.
 Superioris tractatus cursum me clausisse putaveram, cum quidam de fratribus illum accipientes, ipsi attentius inhaerentes, accurate collaudaverunt, et, sicuti testabantur, pro alia utilitate sui gratanter relegerunt, et eum communi decedentium a saeculo consolationi necessarium judicaverunt. Ego autem fraternum gaudium meum existimans, ita illud complexatus sum, ut in ipsorum laetitia mihi meum complaceret opusculum, et quod ipse impraemeditatus dictaveram, solitario peragerem 3 scrutinio. Erant autem quae scripta fuerant simpliciter, sed, ut reor, catholice dicta. Unde et dictorum simplicitati propter fratrum benevolentiam, qui jam ita laudaverunt, peperci. Ipsi autem licet volumen esset parvulum, Visitationem infirmorum illud appellaverunt: ego autem superiora uti erant, manere passus sum. Sed quoniam epistolari studueram brevitati, quaedam praetermiseram quae ad eamdem infirmi visitationem necessaria fuissent. Ea ergo quae compendii gratia praetermiseram, necnon et ea quae super idem negotium a me postea requisita sunt, stilo subsequenti commendavi. Erant quoque ordine praecedentia, sed ipsa praeposteravit ad alia tendendi non inutilis velocitas.
 
 ### CAPUT II. Fides hinc migraturo necessaria. Maxime circa Christum versanda. Christus hominem super Angelos extulit.
 
 
-[1152] {#pl.40.1152}
+[1152] {#pl.40.1152.2}
 CAPUT II. Fides hinc migraturo necessaria. Maxime circa Christum versanda. Christus hominem super Angelos extulit.
 Mi charissime, recessurus a nobis (te etenim compellit dies ultima), fidelis esto: sine fide enim non potes placere Deo; neque enim infidelis Deo est acceptabilis. Sunt ergo de Deo multa credenda ad salutem animae necessaria. Sacramentis igitur divinis fides plus quam verborum argumentatio adhibenda est. Neque etenim singillatim de Deo credenda per rationis argumenta possumus comprehendere, possumus autem et debemus credere. Nam neque de Deo loquimur, quin a nobismetipsis aliquantulum mente excedamus: ubi igitur est mentis excessio, idonea est fidei successio. Mirabile ergo illud de Trinitatis unitate, de unitatis deifica Trinitate sacramentum, magis est credendum quam exponendum. Enimvero credatur sacrae Scripturae testimoniis. Sunt et alia de Deo Filio quasi nobis propinqua et contigua, et ex ipsa sui propinquitate et contiguitate nobis familiaria, et ex ipsa familiaritate nobis delectabilia. Delectabile quippe est homini et salutare morienti, loqui et satiari de humanitate Christi. Quod enim Verbum caro factum est, et habitavit in nobis (Joan. I, 14) , hominis est; quod homo Deus factus est, hominis est; utrumque igitur hoc ineffabile sacramentum hominis est. Quoniam ergo infirmus hominis intellectus ex sui ipsius humanitate ponderosa hebetatus, videns nunc per speculum in aenigmate (I Cor. XIII, 12) , Dei non potest divinitatem, ut dignum est comprehendere; ad illam quae sua est, Christi humanitatem oculum suum intellectualem reflectat. In illa delectetur, ex illa quoque satietur, ad ipsam faciem suam convertat, sicut de Ezechia dictum est, Convertit Ezechias faciem suam cum lacrymis ad parietem (IV Reg. XX, 2) . Paries, Christi humanitas est. Unde ita Salomon: En ipse stat post parietem nostrum (Cant. II, 9) : Divinitas ipsius videlicet ad nullum deflexa vel deflectenda peccatum, sub carne nostra latitabat. Nam et in terris visus est, et cum hominibus conversatus est (Baruch III, 38) . Ad hunc revera parietem Ezechias sub mortis articulo, quem ei propheta per spiritum praedixerat, faciem convertit: et ita convaluit. Hac valetudinis exspectatione tandem securus Jacob ita tripudiat: Vidi Dominum facie divinitatis, in qua erat Deus, ad faciem humanitatis, quam erat assumpturus; et sic salva facta est anima mea (Gen. XXXII, 30) . Hujus incarnationis desiderio flagrabant omnes sancti: quippe quibus erat manifestum, non aliter posse salvari genus humanum, nisi per Filium Dei incarnatum. Non enim est in alio aliquo salus; nec enim nomen est aliud sub coelo datum hominibus, in quo oporteat hominem salvari (Act. IV, 12) . Ad hunc igitur parietem nostrum, mediatorem nostrum converte faciem tuam familiarius, quod tuum est aggredere securius. Scit compati tuis infirmitatibus, qui factus est tuae infirmitatis participando consocius. Praerogativam nostrae carnis in coelos evexit superius, quia exaltatus est super coelos homo Deus. Participatus est nostrae humanitatis, ut nos participaremur suae divinitatis. Aude igitur, fili mi, de homine tuo Deo facere quoddam participium; quia prior fecit Deus de homine tuo puro sibi participium. Ex divinitate processit salvatio, ex humanitate redemptio; utrumque tamen ex utroque. Sed quia meum est meum 4 , quia et ex me mihi quadam cogitatione 5 et cognatione, et secreta quadam affectione conglutino, quodam proprio jure consanguinitatis mihi vindico: tutius et jucundius loquor ad meum Jesum, quam ad aliquem sanctorum spirituum: plus debet mihi Christus, quam cuilibet coelestium spirituum. Quod tu es, fieri dignatus est Deus: non factus est quod est angelus, etsi sit magni consilii Angelus. Te exaltavit super Angelos; tu etenim judicabis Angelos. Nollem habere locum angeli, si possem habere locum debitum homini. Ad curiam Dei sui, Dei tui praecessit Deus tuus, homo tuus, tunica tua, tunica polymita, quam sibi decentissime coaptavit, indutus: ibi assiduus interpellat pro nobis, non jam ab Angelis minoratus, imo gloria et honore coronatus, et super opera manuum Dei constitutus (Psal. VIII, 6) . Quem igitur habes intercessorem, habes mediatorem, constitue tibi propitium adjutorem. Et si Deus pro te, quis contra te (Rom. VIII, 31) ? Firmiter igitur et fideliter credenda est Dei incarnatio, passio et resurrectio, et super coelos ascensio, nec non et tui ipsius futura reformatio. Haec, fili mi, fides tua habeat, perscrutetur et teneat cor tuum: nihil dulcius sapiat, os tuum audacter confiteatur et concinat. Corde etenim creditur ad justitiam, ore autem confessio fit ad salutem (Id. X, 10) .
 
@@ -132,5 +131,5 @@ Jam vide quid de ignorantia ignorantium proveniat. Audivit quidam ex minus erudi
 Si autem hujuscemodi putredinibus quod apponendum sit cataplasma scire desideras, ut saltem sub occasione tui doceantur presbyteri, et hoc etiam proficiat saluti, quod in extremo positis et tamen confitentibus responderem, subtexo: Nemini imponendum est quod aut impossibilitas ei abdicat, aut tempus evanescens adimplere prohibeat. Si autem aliquid quod pauperibus prodesse habeat, manus ejus invenerit, aut amici sui de suo dare voluerint, legale est ut peccata sua eleemosynis redimantur; orationes etiam amicorum ei profuturas credimus. Sin autem quantulacumque pecuniae summa 9 deerit, aut qui orent pro eo amicorum religiositas defuerit, et ex toto nihil nisi confiteri et poenitere valebit, enormitas quoque culparum eum aggravabit, quid isti faciam? Deducam eum, aut ego etiam de eo in desperationem deducar? Sed quis, o bone Jesu, a misericordia tua desperet? Audenter pronuntio, quoniam cumulatius delictum est a te desperatio, quam qualiscumque humanae fragilitatis offensio. Quare Apostolorum primicerio lacrymae profuerunt, nisi prosint et mihi? Latronis illius in Evangelio memoria quare nobis tam venerabiliter recensita est? Quibus eleemosynis quibusve operibus, vel quibus orationibus respondisti, mi Jesu benignissime, dulcissime, misericordissime, quasi sub jurejurando, Amen dico tibi, hodie mecum eris in paradiso: nisi fidei suae orationique brevissimae, Memento mei, Domine, dum veneris in regnum tuum (Luc. XXIII, 43, 42) ? Dico itaque omnibus, dico tandem confitentibus, dico confessis consulentibus, ne confessi desperent, ne sacerdotes post mortem aliquos ligent: imo cum suo Jesu dicant, Solvite eum, et sinite abire (Joan. XI, 44) . Melius est enim ut talis prosit, vel non noceat absolutio, quam obsit indiscreta ligatio. Nec praetendant sacerdotes de fallaci securitate occasionem: quoniam melius est ut morientem in manu misericordissimi Dei committant, quam desperantem cum quibusdam induciarum fabulis a regno Dei eliminent. Nam quomodo dicet sacerdos pro defuncto quem ipse ligavit, Absolve, Domine, animam famuli tui, vel caeteras absolutionum eulogias? Absolvendi sunt itaque omnes, absolutionem duntaxat rogantes, nec suspendendi sunt a fidelium communione, quibus mors timetur sine dilatione, et quos peccatorum amara recordatio vel ciet in lacrymas, vel metus mortis ducit ad veniam, sicut Scriptura testatur, Et territi purgabuntur (Job. XLI, 16) . Si tamen tales convaluerint, canonum diuturnam non negligant subire censuram. Subitaneum ergo dum non diutius licuerit, hoc in extremo positis adhibeatur consilium. Hoc etiam charissime, do tibi, amice; ascende oraturus in templum Domini corde, si non potes corpore. Dic justificandus cum illo jam justificato peccatore, Deus propitius esto mihi peccatori (Luc. XVIII, 13) : ut ascendas justus ad Deum, justificatus ab ipso, qui vivit et regnat per omnia saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Ms. Regius, in puncto. Mss., utillimum. Mss. Regii, peragrarem. Editi non repetunt, meum. Sic Mss. At editi, agnatione. Alias, praecipue. Mss., lautius est. Mss., peritiores. Mss., summitas.

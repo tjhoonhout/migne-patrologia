@@ -1,17 +1,17 @@
 ---
-id: pl.016.359
-sigla: pl.16.on-the-duties-of-ministers
+id: pl.016.359.la
+work: pl.016.359
 title: "On the Duties of Ministers"
-work: "On the Duties of Ministers"
 creator: "Ambrose of Milan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/359.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # On the Duties of Ministers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Ambrose of Milan  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 De officiis ministrorum
 SANCTI AMBROSII MEDIOLANENSIS EPISCOPI DE OFFICIIS MINISTRORUM LIBRI TRES.
@@ -27,7 +26,7 @@ SANCTI AMBROSII MEDIOLANENSIS EPISCOPI DE OFFICIIS MINISTRORUM LIBRI TRES.
 ### LIBER PRIMUS.
 
 
-[0023] {#pl.16.0023}
+[23] {#pl.16.23}
 LIBER PRIMUS.
 
 ### 1 CAPUT PRIMUM.
@@ -35,131 +34,131 @@ LIBER PRIMUS.
 CAPUT PRIMUM.
 
 
-[0023A] {#pl.16.0023a}
+[23A] {#pl.16.23a}
 Episcopi proprium munus, docere: sibi autem discendum esse, ut doceat; immo etiam docendum quod non didicerit, aut saltem et discendum simul, et docendum.
 1. Non arrogans videri arbitror, si inter filios suscipiam affectum docendi; cum ipse humilitatis magister dixerit: Venite, filii, audite me; timorem Domini docebo vos (Psal. XXXIII, 12) . In quo licet et humilitatem verecundiae ejus spectare et gratiam. 3 Dicendo enim, timorem Domini, qui 2 communis videtur esse omnibus, expressit insigne verecundiae. Et tamen cum ipse timor initium sapientiae sit, 4 et effector beatitudinis (quoniam timentes Deum beati sunt), praeceptorem se sapientiae edocendae, et demonstratorem beatitudinis adipiscendae, 5 evidenter significavit.
 
 
-[0023B] {#pl.16.0023b}
+[23B] {#pl.16.23b}
 2. Et nos ergo ad imitandam verecundiam seduli, ad conferendam gratiam non usurpatores, 6 quae illi Spiritus infudit sapientiae, ea per illum nobis manifestata, et 7 visu comperta atque exemplo, vobis quasi liberis tradimus; cum jam effugere non possimus officium docendi, quod nobis refugientibus imposuit sacerdotii necessitudo: Dedit enim Deus quosdam quidem apostolos, quosdam autem prophetas, alios vero evangelistas, alios autem pastores et doctores (Ephes. IV, 11) .
 
 
-[0024A] {#pl.16.0024a}
+[24A] {#pl.16.24a}
 3. Non igitur mihi 8 apostolorum gloriam vindico. 3 Quis enim hoc, nisi quos ipse Filius elegit Dei? Non prophetarum gratiam, non virtutem evangelistarum, non pastorum circumspectionem: sed tantummodo intentionem et diligentiam circa Scripturas divinas opto assequi, quam ultimam posuit Apostolus inter officia sanctorum, et hanc ipsam ut docendi studio possim discere. Unus enim verus magister est, qui solus non didicit 9 quod omnes doceret: homines autem discunt prius quod doceant, et ab illo accipiunt quod aliis tradant.
 
 
-[0024B] {#pl.16.0024b}
+[24B] {#pl.16.24b}
 4. Quod ne ipsum quidem mihi accidit. Ego enim raptus de tribunalibus atque administrationis 10 infulis ad sacerdotium, docere vos coepi, quod ipse non didici. Itaque factum est ut prius docere inciperem, quam discere. Discendum igitur mihi simul et docendum est; quoniam non vacavit ante 11 discere.
 
 ### CAPUT II.
 
 
-[0025A] {#pl.16.0025a}
+[25A] {#pl.16.25a}
 CAPUT II.
 Multiplex loquendo incurri periculum, cujus remedium Scriptura in silentio demonstrat esse positum.
 5. Quid autem prae caeteris debemus discere, quam tacere, ut possimus loqui: ne prius me vox condemnet mea, quam absolvat aliena; scriptum est enim: Ex verbis tuis condemnaberis (Matth. XII, 37) . Quid opus est igitur ut properes periculum suscipere condemnationis, loquendo; cum tacendo possis esse tutior? Quamplures vidi loquendo peccatum incidisse, vix quemquam tacendo: ideoque tacere nosse quam loqui difficilius est. Scio loqui plerosque, cum tacere nesciant. Rarum est tacere quemquam, cum sibi loqui nihil prosit. Sapiens est ergo qui novit tacere. Denique Sapientia Dei dixit: Dominus dedit mihi linguam eruditionis, quando oporteat sermonem dicere (Esai. L, 4) . Merito ergo sapiens qui a Domino accipit, quo tempore sibi loquendum sit. Unde bene ait Scriptura: Homo sapiens tacebit usque ad tempus (Eccli. XX, 7) .
 
 
-[0025B] {#pl.16.0025b}
+[25B] {#pl.16.25b}
 6. Ideo sancti Domini, qui scirent quia vox hominis plerumque 12 peccati annuntiatio est, et initium erroris humani, sermo est hominis, amabant tacere. Denique sanctus Domini ait: Dixi custodiam vias meas, ut non delinquam in lingua mea (Psal. XXXVIII, 2) . Sciebat enim et legerat divinae esse protectionis, ut homo a linguae suae flagello absconderetur, et a conscientiae suae testimonio (Job V, 21) . Verberamur enim tacito cogitationis nostrae opprobrio; et judicio conscientiae: verberamur etiam vocis nostrae verbere, cum loquimur ea quorum sono caeditur animus noster, et mens consauciatur. Quis autem est qui mundum cor a peccatorum habeat colluvione, aut non delinquat in lingua sua? Et ideo quia neminem videbat 13 sanctum os servare posse ab immunditia sermonis, ipse sibi silentio legem imposuit innocentiae; 4 ut tacendo culpam declinaret, quam vix effugere posset loquendo.
 
 
-[0025C] {#pl.16.0025c}
+[25C] {#pl.16.25c}
 7. Audiamus ergo cautionis magistrum: Dixi, custodiam vias meas, 14 hoc est, dixi mihi, tacito cogitationis praecepto indixi mihi, ut custodirem vias meas. Aliae sunt viae quas debemus sequi, aliae quas custodire: sequi vias Domini, custodire nostras; ne in culpam dirigant. Potes autem custodire, si non cito loquaris. Lex dicit: Audi, Israel, Dominum Deum tuum (Deut. VI, 3) . Non dixit, loquere, sed audi. Ideo Eva lapsa est, quia locuta est viro, quod non audierat a Domino Deo suo. Prima vox Dei dicit tibi: Audi. 15 Si audias, custodis vias tuas: et si lapsus es, cito corrigis. In quo enim corrigit juvenior viam suam, nisi in custodiendo verba Domini (Psal. CXVIII, 9) ? Tace ergo prius, et audi, ut non delinquas in lingua tua.
 
 
-[0026A] {#pl.16.0026a}
+[26A] {#pl.16.26a}
 8. Grave malum ut aliquis ore suo condemnetur. Etenim si pro otioso verbo reddet unusquisque rationem (Matth. XII, 36) , quanto magis pro verbo impuritatis et turpitudinis! Graviora enim sunt verba praecipitationis quam otiosa. Ergo, si pro otioso verbo ratio poscitur, quanto magis pro sermone impietatis poena exsolvitur!
 
 ### CAPUT III.
 
 
-[0026B] {#pl.16.0026b}
+[26B] {#pl.16.26b}
 CAPUT III.
 Non perpetuum nec otiosum esse debere silentium: et quo pacto custodia cordi ac ori contra inordinatos affectus adhibenda sit.
 9. Quid igitur? Mutos nos esse oportet? Minime. Est enim tempus tacendi, et est tempus loquendi (Eccles. III, 7) . Deinde si pro otioso verbo reddimus rationem, videamus ne reddamus et pro otioso silentio. 16 Est enim et negotiosum silentium; ut erat Susannae, quae plus egit tacendo, quam si esset locuta (Dan. XIII, 3) . Tacendo enim apud homines, locuta est Deo: nec ullum majus indicium suae castitatis invenit, quam silentium. Conscientia loquebatur, ubi vox non audiebatur: nec quaerebat pro se hominum judicium, quae habebat Domini testimonium. Ab illo igitur volebat absolvi, quem sciebat nullo modo posse falli. Ipse Dominus in Evangelio (Matth. XXVI, 63) tacens operabatur 17 salutem hominum. Recte ergo David non silentium sibi indixit perpetuum, sed custodiam.
 
 
-[0026C] {#pl.16.0026c}
+[26C] {#pl.16.26c}
 10. Custodiamus ergo cor nostrum, custodiamus os nostrum; utrumque enim scriptum est: hic, ut os custodiamus, alibi tibi dicitur: Omni custodia serva cor tuum (Prov. IV, 23) . Si custodiebat David, tu non custodies? Si immunda labia habebat Esaias, qui dixit: O miser ego, quoniam compunctus sum, quia cum sim homo, et immunda labia habeam (Esai. VI, 5) : si propheta Domini immunda habebat labia, quomodo nos munda habemus?
 
 
-[0027A] {#pl.16.0027a}
+[27A] {#pl.16.27a}
 11. Et cui, nisi unicuique nostrum scriptum est: Sepi possessionem tuam spinis . . . et argentum 5 et aurum tuum alliga, et ori tuo fac ostium et vectem, et verbis tuis jugum et stateram (Eccli. XXVIII, 28, 29) ? Possessio tua mens tua est: aurum tuum cor tuum est: argentum tuum eloquium tuum est: Eloquia Domini, eloquia casta, argentum igne examinatum (Psal. XI, 7) . Bona etiam possessio mens bona. Denique possessio pretiosa homo mundus. Sepi ergo hanc possessionem, et circumvallato cogitationibus, munito 18 spinis, sollicitudinibus; ne in eam irruant, et captivam ducant irrationabiles corporis passiones, ne incursent motus graves, 19 ne diripiant vindemiam ejus, transeuntes viam. Custodi interiorem hominem tuum. Noli eum quasi vilem negligere ac fastidire, quia pretiosa possessio est. Et merito pretiosa, cujus fructus non caducus et temporalis, sed stabilis atque aeternae salutis est. Cole ergo possessionem tuam, 20 ut sint tibi agri.
 
 
-[0027B] {#pl.16.0027b}
+[27B] {#pl.16.27b}
 12. Alliga sermonem tuum, ne luxuriet, ne lasciviat, et multiloquio peccata sibi colligat. Sit restrictior, et ripis suis coerceatur. Cito lutum colligit amnis exundans. Alliga sensum tuum, non sit remissus ac defluus, ne dicatur de te: Non est malagma apponere, neque oleum, neque alligaturam (Esai. I, 6) . Habet suas habenas mentis sobrietas, quibus regitur et gubernatur.
 13. Sit ori tuo ostium, ut claudatur ubi oportet: et obseretur diligentius; ne quis in iracundiam excitet vocem tuam, et contumeliam rependas contumeliae. Audisti hodie lectum: Irascimini et nolite peccare (Psal. IV, 5) . 21 Ergo etsi irascimur, quia affectus naturae est, non potestatis; malum sermonem non proferamus de ore nostro, ne in culpam ruamus: sed jugum sit verbis tuis et statera, hoc est, humilitas atque mensura; ut lingua tua menti subdita sit. Restringatur habenae vinculis, frenos habeat suos, quibus revocari possit ad mensuram: sermones proferat libra examinatos justitiae: ut sit gravitas in sensu, in sermone pondus, atque in verbis modus.
 
 ### CAPUT IV.
 
 
-[0027C] {#pl.16.0027c}
+[27C] {#pl.16.27c}
 CAPUT IV.
 Eadem custodia prospicitur, ne a pravis motibus, sed a recta ratione prodeat oratio: in qua potissimum nobis diabolus insidiatur.
 
 
-[0028A] {#pl.16.0028a}
+[28A] {#pl.16.28a}
 14. Haec si custodiat aliquis, fit mitis, mansuetus, modestus. Custodiendo enim 22 os suum, et retinendo linguam suam, nec prius loquendo quam interroget, et expendat atque examinet 23 verba sua, si dicendum hoc, si dicendum adversus hunc, si tempus sermonis hujus est: is profecto exercet modestiam, ac mansuetudinem, et patientiam; ut non ex indignatione et ira in sermonem erumpat, non alicujus passionis indicium det in verbis suis, non ardorem libidinis flammare in sermone suo indicet, 6 et inesse dictis suis stimulos iracundiae: ne sermo postremo qui commendare interiora debet, vitium aliquod esse in moribus, aperiat et prodat.
 15. Tunc enim maxime insidiatur adversarius, quando videt nobis passiones aliquas generari: tunc fomites movet, laqueos parat. Unde non immerito, sicut audisti hodie legi, Propheta dicit: Quia ipse 24 liberavit me de laqueo venantium et a verbo aspero (Psal. XC, 3) . 25 Symmachus irritationis verbum dixit, alii perturbationis. Laqueus adversarii est sermo noster: sed etiam ipse non minus adversarius nobis. Loquimur plerumque quod excipiat inimicus, et quasi nostro gladio nos vulneret. Quanto tolerabilius est alieno gladio, quam nostro perire!
 
 
-[0028B] {#pl.16.0028b}
+[28B] {#pl.16.28b}
 16. Explorat ergo adversarius nostra arma, 26 et concutit sua tela. Si viderit moveri me, inserit aculeos suos, ut seminaria jurgiorum excitet. Si emisero verbum indecorum, laqueum suum stringit. Interdum mihi quasi escam proponit vindictae possibilitatem; ut dum vindicari cupio, ipse me inseram laqueo, et nodum mortis astringam mihi. Si quis ergo hunc adversarium sentit praesentem esse, tunc magis custodiam adhibere debet ori suo, ne det locum adversario: sed non multi hunc vident.
 
 ### CAPUT V.
 
 
-[0028C] {#pl.16.0028c}
+[28C] {#pl.16.28c}
 CAPUT V.
 Contra visibilem etiam adversarium, cum nos instigat, utendum silentio, cujus unius ope superiores evadimus, et humilitatem quae exhibenda adversus omnes, conservamus.
 17. Sed etiam ille cavendus est, qui videri potest, quicumque irritat, quicumque incitat, quicumque exasperat, quicumque incentiva luxuriae aut libidinis suggerit. Quando ergo aliquis nobis conviciatur, lacessit, ad violentiam provocat, ad jurgium vocat: tunc silentium exerceamus, tunc muti fieri non erubescamus. Peccator est enim qui nos provocat, qui injuriam facit, et nos similes sui fieri desiderat.
 
 
-[0029A] {#pl.16.0029a}
+[29A] {#pl.16.29a}
 18. Denique si taceas, si dissimules, solet dicere: Quid taces? Loquere, si audes. Sed non audes: mutus es, elinguem te feci. Si ergo taceas, plus rumpitur: victum sese putat, irrisum, posthabitum atque illusum. Si respondeas, superiorem se factum arbitratur, quia parem invenit. Si enim taceas, dicetur: Ille conviciatus est, hunc contempsit iste. Si referas contumeliam, dicetur: Ambo conviciati sunt. Uterque condemnatur, nemo absolvitur. Ergo illius est studium, ut irritet, ut similia illi loquar, similia agam: justi est autem dissimulare, nihil loqui, tenere bonae fructum conscientiae, plus committere bonorum judicio, quam criminantis insolentiae, 7 contentum esse gravitate morum suorum. Hoc est enim silere a bonis; quia bene sibi conscius, falsis non debet moveri: nec aestimare plus ponderis in alieno esse convicio, quam in suo testimonio.
 
 
-[0029B] {#pl.16.0029b}
+[29B] {#pl.16.29b}
 19. Ita fit ut etiam humilitatem custodiat. Si autem nolit humilior videri, talia tractat, et dicit ipse secum: 27 Hic ergo ut me contemnat, et in conspectu meo loquatur talia adversum me, quasi non possim ego ei aperire os meum? Cur non etiam ergo dicam, in quibus eum moestificare possim? Hic ergo ut mihi injurias faciat, quasi vir non sim, quasi vindicare me non possim? Hic ut me criminetur, quasi ego non possim graviora in eum componere?
 20. Qui talia dicit, non est mitis atque humilis, non est sine tentatione. Tentator eum exagitat, ipse ei tales opiniones inserit. Plerumque 28 adhibet hominem, atque apponit nequam spiritus, qui haec illi dicat: sed tu in petra fixum vestigium tene. Etsi servus convicium dicat, 29 justus tacet; etsi infirmus contumeliam faciat, justus tacet: etsi pauper criminetur, justus non respondet. Haec sunt arma justi, ut cedendo vincat. Sicut periti jaculandi cedentes solent vincere, et fugientes gravioribus sequentem vulnerare ictibus.
 
 ### CAPUT VI.
 
 
-[0029C] {#pl.16.0029c}
+[29C] {#pl.16.29c}
 CAPUT VI.
 Hac in re silentium atque humilitatem David imitanda esse, ne digni videamur injuria.
 21. Quid enim opus est moveri, cum audimus convicia? Cur non imitamur dicentem: Obmutui, et humiliatus sum, et silui a bonis (Psal. XXXVIII, 3) ? An hoc dixit tantummodo, non etiam fecit David? Immo et fecit (II Reg. XVI, 6 et seq.) . Nam cum ei conviciaretur 30 Semei filius Jemini, tacebat David: et quamvis septus armatis, non retorquebat convicium, non ultionem quaerebat, eousque ut dicenti sibi Sarviae filio quod vindicare in eum vellet, non permiserit. Ibat ergo tamquam mutus et humiliatus, ibat tacens, nec movebatur, cum vir appellaretur sanguinis, qui erat conscius propriae mansuetudinis. Non ergo movebatur conviciis, 31 cui abundabat bonorum operum conscientia.
 
 
-[0030A] {#pl.16.0030a}
+[30A] {#pl.16.30a}
 22. Itaque is qui cito injuria movetur, facit se dignum videri contumelia, dum vult ea indignus probari. Melior est itaque qui contemnit injuriam, quam qui dolet; qui enim contemnit, quasi non sentiat, ita despicit: qui autem dolet, quasi senserit, 32 torquetur.
 
 ### 8 CAPUT VII.
 
 
-[0030B] {#pl.16.0030b}
+[30B] {#pl.16.30b}
 8
 CAPUT VII.
 Quam pulchre prooemii loco usurpatus fuerit psalmus XXXVIII, quo inductus Vir sanctus de Officiis scribere constituit: idque potiori jure quam olim Cicero ad filium, et quam ob causam.
 23. Neque improvide ad vos filios meos scribens, hujus psalmi prooemio (Psal. XXXVIII, 1) usus sum. Quem psalmum 33 propheta David sancto Idithum canendum dedit, ego vobis tenendum suadeo, delectatus ejus sensu profundo et virtute sententiarum. Advertimus enim ex his quae breviter libavimus, et silendi patientiam, et opportunitatem loquendi, et in posterioribus (Ibid., 8) contemptum divitiarum, quae maxima virtutum fundamenta sunt, hoc psalmo doceri. Dum igitur hunc psalmum considero, successit animo de Officiis scribere.
 
 
-[0030C] {#pl.16.0030c}
+[30C] {#pl.16.30c}
 24. De quibus etiamsi quidam Philosophiae studentes scripserint, 34 ut Panaetius, et filius ejus apud Graecos, Tullius apud Latinos; non alienum duxi a nostro munere, ut etiam ipse scriberem. Et sicut Tullius 35 ad erudiendum filium, ita ego quoque ad vos informandos filios meos; neque enim minus vos diligo quos in Evangelio genui, quam si conjugio suscepissem. Non enim vehementior est natura ad diligendum, quam gratia. Plus certe diligere debemus quos perpetuo nobiscum putamus futuros, quam quos in hoc tantum saeculo. Illi degeneres nascuntur frequenter, qui dedeceant patrem: vos ante elegimus, ut diligamus. Itaque illi necessitate diliguntur, quae non satis idonea atque diuturna est ad perpetuitatem diligendi magistra: vos judicio, quo magnum 36 charitatis pondus ad vim diligendi adjungitur, probare quos diligas, et diligere quos elegeris.
 
 ### CAPUT VIII.
 
 
-[0031A] {#pl.16.0031a}
+[31A] {#pl.16.31a}
 CAPUT VIII.
 Nomen Officii, non solum philosophis, sed etiam scriptoribus sacris usitatum esse; et unde hoc deductum?
 25. Ergo quoniam personae conveniunt, videamus utrum res ipsa conveniat scribere de Officiis: et utrum hoc nomen philosophorum tantummodo scholae aptum sit, an etiam in Scripturis reperiatur divinis. Pulchre itaque dum legimus hodie Evangelium (quasi adhortaretur ad scribendum) Spiritus sanctus obtulit nobis lectionem, qua confirmaremur etiam in nobis Officium dici posse. Nam cum Zacharias sacerdos obmutuisset in templo, et loqui non posset: Factum est, inquit, ut impleti sunt dies 37 Officii ejus, abiit in domum suam (Luc. I, 23) . Legimus igitur Officium dici a nobis posse.
 
 
-[0031B] {#pl.16.0031b}
+[31B] {#pl.16.31b}
 9 26. Nec ratio ipsa abhorret, quandoquidem 38 Officium ab efficiendo dictum putamus, quasi efficium: sed propter decorem sermonis una immutata littera, officium 39 nuncupari: vel certe, ut ea agas, quae nulli officiant, prosint omnibus.
 
 ### CAPUT IX.
@@ -167,251 +166,251 @@ CAPUT IX.
 Officium ab honesto et utili, nec non ab amborum inter se comparatione desumi: sed a Christianis nihil quod ad futuram vitam non conferat, honestum aut utile agnosci; atque adeo non supervacaneum fore hunc de Officio tractatum.
 
 
-[0031C] {#pl.16.0031c}
+[31C] {#pl.16.31c}
 27. Officia 40 autem ab honesto et utili duci existimaverunt, et de iis duobus eligere quid praestet: 41 deinde incidere ut duo concurrant honesta, et duo utilia; et quaeratur quid honestius, et quid utilius. Primum igitur in tres partes Officium dividitur: honestum, et utile, et quid praestantius. Deinde haec tria in quinque genera diviserunt, in duo honesta, et duo utilia, et eligendi judicium. Prima pertinere dicunt ad decus honestatemque vitae, secunda ad vitae commoda, copias, opes, facultates: de iis eligendis subesse judicium. Haec illi.
 
 
-[0032A] {#pl.16.0032a}
+[32A] {#pl.16.32a}
 28. 42 Nos autem nihil omnino nisi quod deceat et honestum sit, futurorum magis quam praesentium metimur formula: nihilque utile nisi quod ad vitae illius aeternae prosit gratiam definimus, non quod ad delectationem praesentis. Neque aliqua commoda in facultatibus et copiis opum constituimus: sed incommoda haec putamus, si non rejiciantur; 43 eaque oneri cum sint aestimari magis, quam dispendio cum erogantur.
 29. Non superfluum igitur scriptionis nostrae est opus, quia Officium diversa aestimamus regula atque illi aestimaverunt. Illi saeculi commoda in bonis ducunt, nos haec etiam in detrimentis; quoniam qui hic recipit bona, ut ille dives, illic cruciatur: et Lazarus qui mala hic pertulit, illic consolationem invenit (Luc. XVI, 25) . Deinde qui illa non legunt, nostra legent si volent: qui non sermonum supellectilem, neque artem dicendi; sed simplicem rerum exquirunt gratiam.
 
 ### CAPUT X.
 
 
-[0032B] {#pl.16.0032b}
+[32B] {#pl.16.32b}
 CAPUT X.
 Prius sacris litteris decorum quam in philosophorum libris frequentatum esse: Pythagoram silentii sui legem mutuatum a Davide: sed hujus tamen praestare disciplinam; cum primum officium sit loquendi modus.
 30. Decorum 44 autem in nostris Scripturis primo constitui loco (quod Graece πρέπον 10 dicitur) instruimur et docemur, legentes: Te decet hymnus, Deus, in Sion (Psal. LXIV, 2) : vel Graece, Σοὶ πρέπει ὑμνὸς ὦ Θεὸς, ἐν Σίων. Et Apostolus ait: Loquere quae decent sanam doctrinam (Tit. II, 1) . Et alibi: Decebat autem eum per quem omnia, et propter quem omnia, multis filiis in gloriam adductis, ducem salutis eorum per passionem consummari (Hebr. II, 10) .
 
 
-[0032C] {#pl.16.0032c}
+[32C] {#pl.16.32c}
 31. Numquid 45 prior Panaetius, numquid Aristoteles, qui et ipse disputavit de Officio, quam David; cum et ipse Pythagoras, qui legitur Socrate antiquior, prophetam secutus David (Psal. XXXVIII, 2 et seq.) , legem silentii dederit suis? Sed ille ut per quinquennium discipulis usum inhiberet loquendi: David autem non ut naturae munus imminueret; sed ut custodiam proferendi sermonis doceret. Et Pythagoras quidem ut non loquendo loqui doceret, David ut loquendo magis disceremus loqui. Quomodo enim sine exercitio doctrina, aut sine usu profectus?
 
 
-[0033A] {#pl.16.0033a}
+[33A] {#pl.16.33a}
 32. Qui disciplinam bellicam vult assequi, quotidie exercetur armis, et tamquam in procinctu positus praeludit praelium, et velut coram posito praetendit hoste: atque ad peritiam viresque jaculandi, vel suos explorat lacertos, vel adversariorum declinat ictus, et 46 vigilanti exit obtutu. Qui navim in mari regere gubernaculis studet, vel remis ducere, prius in fluvio praeludit. Qui canendi suavitatem et vocis affectant praestantiam, prius sensim canendo vocem excitant. Et qui viribus corporis, legitimoque luctandi certamine coronam petunt, quotidiano usu palaestrae durantes membra, nutrientes patientiam, laborem assuescunt.
 
 
-[0033B] {#pl.16.0033b}
+[33B] {#pl.16.33b}
 33. 47 Haec ipsa natura nos in parvulis docet, quod prius sonos meditantur loquendi, ut loqui discant. Itaque 48 sonus exercitatio quaedam et palaestra vocis est. Ita ergo et qui volunt discere cautionem loquendi, quod naturae est, non negent: quod custodiae est, exerceant; ut qui in specula sunt, speculando intendant, non dormiendo. Omnis enim res propriis ac domesticis exercitiis augetur.
 
 
-[0033C] {#pl.16.0033c}
+[33C] {#pl.16.33c}
 34. Ergo David tacebat non semper, sed pro tempore: non jugiter, neque omnibus; sed irritanti adversario, provocanti peccatori non respondebat. Et, sicut alibi ait (Psal. XXXVII, 13, 14) , loquentes vanitatem, et cogitantes dolum, non audiebat quasi surdus, et quasi mutus non aperiebat illis os suum; quia et alibi habes: Noli respondere imprudenti ad imprudentiam ejus, ne similis illi fias (Prov. XXVI, 4) .
 35. Primum igitur officium est loquendi modus. Hoc sacrificium laudis Deo dependitur, 11 hoc reverentia exhibetur, cum Scripturae divinae leguntur, hoc honorantur parentes. 49 Scio loqui plerosque, cum tacere nesciant. Rarum est tacere quemquam, cum sibi non prosit loqui. Sapiens ut loquatur, multa prius considerat, quid dicat, aut cui dicat, quo in loco, et tempore. Est ergo et tacendi et loquendi modus: est etiam facti modus. Pulchrum igitur tenere mensuram officii.
 
 ### CAPUT XI.
 
 
-[0034A] {#pl.16.0034a}
+[34A] {#pl.16.34a}
 CAPUT XI.
 Officium omne, aut medium, aut perfectum esse Scripturae testimoniis ostenditur: cui subjungitur misericordiae laus, atque ad eam exhortatio.
 36. Officium autem omne 50 aut medium, aut perfectum est, quod aeque Scripturarum auctoritate probare possumus. Habemus etenim in Evangelio dixisse Dominum: Si vis in vitam aeternam venire, serva mandata. Dixit ille? Quae? Jesus autem dixit illi: Non homicidium facies, non adulterabis, non facies furtum, non falsum testimonium dices: honora patrem et matrem: et, Diliges proximum tuum sicut te ipsum (Matth. XIX, 17 et seq.) . Haec sunt media officia, quibus aliquid deest.
 37. Denique dicit illi adolescens: Omnia haec custodivi a juventute mea, quid adhuc mihi deest? Ait illi Jesus: Si vis perfectus esse, vade, vende omnia bona tua, et da pauperibus, et habebis thesaurum in coelo, et veni, sequere me (Ibid., XX, 21) . Et supra (Matth. V, 44, 45) ita est scriptum, ubi diligendos inimicos, et orandum dicit pro calumniantibus et persequentibus nos, et benedicere maledicentes; hoc nos facere debemus, si volumus perfecti esse, sicut Pater noster qui in coelo est, qui super bonos et malos solem jubet radios suos fundere, et pluvia et rore terras universorum sine ulla discretione pinguescere. Hoc est igitur perfectum officium, 51 quod κατόρθωμα dixerunt Graeci, quo corriguntur omnia, quae aliquos potuerunt lapsus habere.
 
 
-[0034B] {#pl.16.0034b}
+[34B] {#pl.16.34b}
 38. Bona etiam misericordia, quae et ipsa perfectos facit, quia imitatur perfectum Patrem. Nihil tam commendat Christianam animam quam misericordia. 52 Primum in pauperes, ut communes judices partus naturae, quae omnibus ad usum generat fructus terrarum; ut quod habes, largiaris pauperi, et consortem et conformem tuum adjuves. Tu nummum largiris, ille vitam accipit: tu pecuniam das, ille substantiam suam aestimat. Tuus denarius, census illius est.
 
 
-[0034C] {#pl.16.0034c}
+[34C] {#pl.16.34c}
 39. Ad haec plus ille tibi confert, cum sit debitor salutis. Si nudum vestias, te ipsum induis justitiam. Si peregrinum sub tectum inducas tuum, si suscipias egentem: ille tibi acquirit sanctorum amicitias et aeterna tabernacula. Non mediocris ista gratia. Corporalia seminas, et recipis spiritalia. Miraris judicium Domini de sancto Job? Mirare virtutem ejus, qui poterat dicere: 12 Oculus eram caecorum, pes claudorum. Ego eram infirmorum pater, velleribus agnorum meorum calefacti sunt humeri eorum. Foris non habitabat peregrinus: ostium autem meum omni venienti patebat (Job XXIX, 15, 16) . Beatus plane, de cujus domo numquam vacuo sinu pauper exivit; neque enim quisquam magis beatus, quam qui intelligit super pauperis necessitatem et infirmi atque inopis aerumnam. In die judicii habebit salutem a Domino, quem habebit suae debitorem misericordiae.
 
 ### CAPUT XII.
 
 
-[0035A] {#pl.16.0035a}
+[35A] {#pl.16.35a}
 CAPUT XII.
 Ne quis ab exercenda misericordia revocetur, ostenditur Deum curare actus hominum, et quemlibet improbum in ipsa opum affluentia miserum esse Jobi auctoritate demonstratur.
 40. Sed plerique revocantur ab officio dispensatricis misericordiae, dum putant hominis actus non curare Dominum, aut nescire eum quid in occultis geramus, quid teneat nostra conscientia: aut judicium ejus nequaquam justum videri, quando peccatores divitiis abundare vident, gaudere honoribus, sanitate, liberis: contra autem, justos inopes degere, inhonoros, sine liberis, infirmos corpore, luctu frequenti.
 
 
-[0035B] {#pl.16.0035b}
+[35B] {#pl.16.35b}
 41. Nec mediocris ea quaestio, quando quidem tres illi reges amici Job, propterea eum peccatorem pronuntiabant, quia inopem factum ex divite, orbatum liberis ex fecundo parente, perfusum ulceribus, 53 inhorrentemque vibicibus, exaratum vulneribus a capite usque ad pedes videbant (Job. IV, 3, 11, 14 et seq.) . Quibus hanc sanctus Job proponit assertionem: Si ego propter peccata mea haec patior, Cur impii vivunt? Inveteraverunt autem, et in divitiis semen eorum secundum voluntatem, filii eorum in oculis, domus ipsorum abundant, timor autem nusquam: Flagellum autem a Domino non est in ipsis (Job XXI, 7 et seq.) .
 
 
-[0035C] {#pl.16.0035c}
+[35C] {#pl.16.35c}
 42. Haec videns infirmus corde exagitatur, et studium avertit suum. Cujus dicturus sermones, ante sanctus praemisit Job, dicens: Portate me, ego autem loquar, deinde videte me. Nam et si arguor, quasi homo arguor. Portate ergo onus sermonum meorum (Ibid., 1 et seq.) . Dicturus enim sum quod non probo: sed ad vos redarguendos proferam sermonis iniquos. Aut certe; quia ita est 54 versus. Quid autem? Numquid ab homine arguor? hoc est, 55 homo me non potest redarguere quia peccavi, etsi argui dignus sum; quia non ex evidenti culpa me arguitis, sed ex injuriis aestimatis merita delictorum. Videns ergo infirmus abundare 56 injustos successibus prosperis, se autem alteri, dicit Domino: Discede a me, vias tuas scire nolo (Ibid., 14) . Quid prodest, quia servivimus ipsi: aut quae utilitas, quia occurrimus ipsi? In manibus ipsorum omnia bona, opera autem impiorum non videt.
 
 
-[0036A] {#pl.16.0036a}
+[36A] {#pl.16.36a}
 43. Laudatur in 57 Platone, quod in Politia sua 13 posuit eum qui contra justitiam disputandi partes recepisset, postulare veniam dictorum quae non probaret, et veri inveniendi atque examinandae disputationis gratia, illam sibi impositam personam dicere. Quod eousque Tullius probavit, ut ipse in libris quos scripsit de Republica, in eam sententiam dicendum putaverit.
 44. 58 Quanto antiquior illis Job, qui haec primus reperit, nec eloquentiae phalerandae gratia, sed veritatis probandae, praemittenda aestimavit? Statimque ipse quaestionem enodem reddidit, subjiciens quod exstinguatur lucerna impiorum, et futura sit eorum eversio (Job. XXI, 17) : non falli Deum doctorem sapientiae et disciplinae, sed esse veritatis judicem (Ibidem, 22) : et ideo non secundum forensem abundantiam aestimandam beatitudinem singulorum; sed secundum interiorem conscientiam, quae innocentium et flagitiosorum merita discernit, vera atque incorrupta poenarum praemiorumque arbitra. Moritur innocens in potestate simplicitatis suae, in abundantia propriae voluntatis, sicut adipe repletam animam gerens (Ibid., 23 et seq.) . At vero peccator quamvis foris abundet, deliciis diffluat, et odoribus fragret, in amaritudine 59 animae suae vitam exigit, et ultimum diem claudit, nihil secum eorum quae 60 epulatus fuerit, boni referens: nihil secum auferens, nisi scelerum suorum pretia.
 
 
-[0036C] {#pl.16.0036c}
+[36C] {#pl.16.36c}
 45. Haec cogitans nega, si potes, divini esse judicii remunerationem. Ille suo affectu beatus, hic miser: ille suo judicio absolutus, hic reus: ille in exitu laetus, hic moerens. Cui absolvi potest, qui nec sibi innocens est? Dicite, inquit, mihi, ubi est protectio tabernaculorum ejus (Job XXI, 28) ? Signum ejus non invenietur. Vita etenim facinorosi, ut somnium. Aperuit oculos, transivit requies ejus, evanuit delectatio: licet ipsa quae videtur, etiam dum vivunt, impiorum requies in inferno sit: viventes enim in inferna descendunt.
 46. Vides convivium peccatoris, interroga conscientiam ejus. Nonne gravius omnibus fetet sepulcris? Intueris laetitiam ejus, et salubritatem miraris corporis filiorum atque opum abundantiam: introspice ulcera et vibices animae ejus, et cordis moestitudinem. Nam de opibus quid loquar, cum legeris: Quia non in abundantia est vita ejus (Luc. XII, 15) : cum scias quia etsi tibi videatur dives, sibi pauper est, et tuum judicium 14 suo refellat? De multitudine quoque filiorum, et de indolentia quid loquar; cum se ipse lugeat, et sine haerede futurum judicet, cum imitatores sui successores suos esse nolit? Nulla enim haereditas peccatoris. Ergo impius ipse sibi poena est: justus autem 61 ipse sibi gratia; et utrique aut bonorum aut malorum operum merces ex se ipso solvitur.
 
 ### CAPUT XIII.
 
 
-[0037A] {#pl.16.0037a}
+[37A] {#pl.16.37a}
 CAPUT XIII.
 Refelluntur philosophorum opiniones qui Deo vel mundi totius, vel alicujus ex ejus partibus curam abjudicant.
 47. Sed revertamur ad propositum, ne divisionem factam praeteriisse videamur, quia occurrimus opinioni eorum qui videntes sceleratos quosque divites, laetos, honoratos, potentes, cum plerique justorum egeant, atque infirmi sint, putant vel nihil Deum curare de nobis, ut 62 Epicurei dicunt: vel nescire actus hominum, ut flagitiosi putant: vel si scit omnia, iniquum esse judicem; ut bonos egere patiatur, abundare improbos. Nec superfluus velut quidam excursus fuit, ut opinioni hujusmodi ipsorum affectus responderet, quos beatos judicant, cum ipsi se miseros putent. Arbitratus enim sum quod ipsi sibi facilius quam nobis crederent.
 
 
-[0037B] {#pl.16.0037b}
+[37B] {#pl.16.37b}
 48. Quo decurso, proclive aestimo, ut refellam caetera. Et primo eorum assertionem, qui Deum putant curam mundi nequaquam habere, sicut 63 Aristoteles asserit usque ad lunam ejus descendere providentiam. Et quis operator negligat operis sui curam? Quis deserat et destituat quod ipse condendum putavit? Si injuria est regere, nonne est major injuria fecisse; cum aliquid non fecisse nulla injustitia sit, non curare quod feceris, summa inclementia?
 
 
-[0038A] {#pl.16.0038a}
+[38A] {#pl.16.38a}
 49. 64 Quod si aut Deum creatorem suum abnegant, aut ferarum et bestiarum se haberi numero censent: quid de illis dicamus, qui hac se condemnant injuria? Per omnia Deum ire ipsi asserunt, et omnia in virtute ejus consistere, vim et majestatem ejus per omnia elementa penetrare, terras, coelum, maria: et putant injuriam ejus, si mentem hominis qua nihil nobis ipse praestantius dedit, penetret, et divinae majestatis ingrediatur scientia?
 50. Sed horum magistrum velut 65 ebrium, et 15 voluptatis patronum, ipsi qui putantur sobrii, irrident philosophi? Nam de Aristotelis opinione quid loquar, qui putat Deum suis contentum esse finibus, et praescripto regni modo degere, ut poetarum loquuntur fabulae, qui mundum 66 inter tres ferunt esse divisum; ut alii coelum, alii mare, alii inferna coercenda imperio, sorte obvenerint: eosque cavere ne usurpata alienarum partium sollicitudine, inter se bellum excitent. Similiter ergo asserit quod terrarum curam non habeat, sicut maris vel inferni non habet. Et quomodo ipsi 67 excludunt quos sequuntur, poetas?
 
 ### CAPUT XIV.
 
 
-[0038B] {#pl.16.0038b}
+[38B] {#pl.16.38b}
 CAPUT XIV.
 Dei cognitionem nihil fugere et Scripturarum testimoniis, et solis comprobatur exemplo, qui licet creatura sit, tamen vel lumine, vel calore cuncta penetrat.
 
 
-[0038C] {#pl.16.0038c}
+[38C] {#pl.16.38c}
 51. Sequitur illa responsio, utrum Deum, si operis sui cura non praeterierit, praetereat scientia. Ergo qui plantavit aurem, non audit: qui finxit oculum, non videt, non considerat?
 
 
-[0039A] {#pl.16.0039a}
+[39A] {#pl.16.39a}
 52. Non praeteriit haec vana opinio sanctos prophetas. Denique David inducit eos loquentes, quos superbia inflatos asserit. Quid enim tam superbum, quam cum ipsi sub peccato sint, alios indigne ferant peccatores vivere, dicentes: Usquequo peccatores, Domine, usquequo peccatores gloriabuntur (Psal. XCIII, 3) ? Et infra: Et dixerunt. Non videbit Dominus, neque intelliget Deus Jacob. Quibus respondet propheta dicens: Intelligite nunc insipientes in populo, et stulti aliquando sapite. Qui plantavit aurem, non audit: et qui finxit oculum, non considerat? Qui corripit gentes, non arguit, qui docet hominem scientiam? Dominus scit cogitationes hominum, quoniam vanae sunt (Ibid. 7 et seq.) . Qui ea quaecumque vana sunt deprehendit, ea 68 quae sancta sunt, nescit, et ignorat quod ipse fecit? Potest opus suum ignorare artifex? Homo est, et in opere suo latentia deprehendit; et Deus opus suum nescit? Altius ergo profundum in opere, quam in auctore. Et fecit aliquid quod supra se esset, cujus meritum ignoraret auctor, cujus affectum nesciret arbiter? Haec illis.
 
 
-[0039B] {#pl.16.0039b}
+[39B] {#pl.16.39b}
 53. Caeterum nobis satis est ipsius testimonium, qui ait: Ego sum scrutans corda et renes (Jerem. XVII, 10) . Et in Evangelio ait Dominus Jesus: Quid cogitatis mala in cordibus vestris (Luc. V, 22) ? Sciebat enim quod cogitarent mala. Denique Evangelista testatur dicens: Sciebat enim Jesus cogitationes eorum (Luc. VI, 8) .
 54. Quorum non poterit satis movere opinio, si facta eorum consideremus. Nolunt supra se esse judicem, quem nihil fallat: nolunt ei dare occultorum scientiam, qui metuunt occulta sua prodi. Sed etiam Dominus sciens opera eorum, tradidit eos in tenebras. In nocte, inquit, erit fur. Et oculus adulteri servabit tenebras, dicens: Non considerabit me oculus: et latibulum personae posuit suae (Job XXIV, 14, 15) . 16 Omnis enim 69 qui lucem fugit, diligit tenebras, studens latere, cum Deum latere non possit, qui intra profundum abyssi, et intra hominum mentes non solum tractata, sed etiam volvenda cognoscit. Denique et ille qui dicit in Ecclesiastico: Quis videt me? Et tenebrae cooperiunt me, et parietes, quem vereor (Eccli. XXIII, 25, 26) ? quamvis in lecto suo positus haec cogitet, ubi non putaverit, comprehenditur. Et erit, inquit, dedecus, quod non intellexerit timorem Dei (Ibid., 31) .
 
 
-[0039D] {#pl.16.0039d}
+[39D] {#pl.16.39d}
 55. Quid autem tam stolidum, quam putare quod Deum quidquam praetereat; cum sol qui minister luminis est, etiam abdita penetret, et in fundamenta domus vel secreta conclavia vis caloris ejus irrumpat? Quis neget verna temperie tepefieri interiora terrarum, quas glacies hiberna constrinxerit? Norunt ergo arborum occultam vim caloris vel frigoris, adeo ut radices arborum aut urantur frigore, aut fotu solis virescant. Denique ubi clementia coeli arriserit, 70 varios terra se fundit in fructus.
 
 
-[0040A] {#pl.16.0040a}
+[40A] {#pl.16.40a}
 56. Si igitur radius solis fundit lumen suum super omnem terram, et in ea quae clausa sunt, se inserit, nec vectibus ferreis aut gravium valvarum obicibus, quominus penetret, impeditur; quomodo non potest intelligibilis Dei splendor in cogitationes hominum et corda semet quae ipse creavit, inserere: sed ea quae ipse fecit, non videt, et fecit ut meliora sint quae facta sunt, et potentiora, quam ipse est qui ea fecit, ut possint quando volunt, cognitionem sui operatoris latere? Tantam ergo virtutem et potestatem inseruit mentibus nostris; ut eam comprehendere cum velit, ipse non possit?
 
 ### CAPUT XV.
 
 
-[0040B] {#pl.16.0040b}
+[40B] {#pl.16.40b}
 CAPUT XV.
 Quibus displicet quod bonis male, et malis bene sit, eis Lazari exemplo et Pauli auctoritate ostenditur post vitam poenas ac praemia reservari.
 57. Duo absolvimus et, ut arbitramur, non incongrue nobis hujusmodi cecidit disputatio. Tertium genus quaestionis residet hujusmodi: cur peccatores abundent opibus et divitiis, epulentur jugiter, sine moerore, sine luctu; justi autem egeant, et afficiantur aut conjugum amissione, aut liberorum? Quibus satisfacere debuit illa Evangelii parabola, quod dives bysso et purpura induebatur, et epulas copiosas exhibebat quotidie: pauper autem plenus ulcerum de mensa ejus colligebat reliquias. Post obitum vero utriusque, pauper erat in sinu Abrahae requiem habens, dives in suppliciis (Luc. XVI, 25) . Nonne evidens est meritorum aut praemia aut supplicia post mortem manere?
 
 
-[0040C] {#pl.16.0040c}
+[40C] {#pl.16.40c}
 58. Et recte, quia in certamine labor est, post certamen aliis victoria, aliis ignominia. Numquid priusquam cursus conficiatur, palma cuiquam datur, aut defertur corona? Merito Paulus: Certamen, inquit, bonum certavi, cursum consummavi, fidem servavi: quod reliquum est, reposita est mihi corona justitiae, quam reddet mihi Dominus 17 in illa die, justus judex: non solum autem mihi, sed etiam his qui diligunt adventum ejus (II Tim. IV, 7, 8) . In illa, inquit, die reddet, non hic. Hic autem in laboribus, in periculis, in naufragiis, quasi athleta bonus decertabat; quia sciebat quoniam per multas tribulationes oportet nos introire in regnum Dei. Ergo non potest quis praemium accipere, nisi legitime certaverit; nec est gloriosa victoria, nisi ubi fuerint laboriosa certamina.
 
 ### CAPUT XVI.
 
 
-[0040D] {#pl.16.0040d}
+[40D] {#pl.16.40d}
 CAPUT XVI.
 Confirmato quod supra de praemiis et poenis dictum fuerat, subjungitur non mirum esse si quibus merces in futuro non destinatur, hic illi non laborent neque confligant: additurque ideo temporalia bona ipsis concedi, ne qua relinquatur excusatio.
 
 
-[0041A] {#pl.16.0041a}
+[41A] {#pl.16.41a}
 59. Nonne injustus est, qui 71 ante dat praemium, quam certamen fuerit absolutum? Ideoque Dominus in Evangelio ait: Beati pauperes spiritu, quoniam ipsorum est regnum coelorum (Matth. V, 3) . Non dixit: Beati divites, sed pauperes. Inde incipit beatitudo judicio divino, ubi aerumna aestimatur humana. Beati qui esuriunt, quia ipsi saturabuntur. Beati qui lugent, quoniam ipsi consolationem habebunt. Beati misericordes, quoniam ipsis miserebitur Deus. Beati mundo corde, quoniam ipsi Deum videbunt. Beati qui persecutionem patiuntur propter justitiam, quoniam ipsorum est regnum coelorum. Beati estis, cum vobis maledicent, et persequentur, et dicent omne malum adversum vos, propter justitiam. Gaudete et exsultate quoniam merces vestra copiosa est in coelo (Ibid., 5 et seq.) . Futuram, non praesentem: in coelo, non in terra mercedem promisit esse reddendam. Quid alibi poscis, quod alibi debetur? quid praepropere coronam exigis, antequam vincas? quid detergere pulverem? quid requiescere cupis? quid epulari gestis, antequam stadium solvatur? Adhuc populus spectat, adhuc athletae 72 in scammate sunt, et tu jam otium petis.
 
 
-[0041B] {#pl.16.0041b}
+[41B] {#pl.16.41b}
 60. Sed forte dicas: Cur impii laetantur? cur luxuriantur? cur etiam ipsi non mecum laborant? Quoniam qui non subscripserint ad coronam, non tenentur ad laborem certaminis: qui in stadium non descenderint, non se perfundunt oleo, non oblinunt pulvere. Quos manet gloria, exspectat injuria. 73 Unguentati spectare solent, non decertare: non solem, aestus, pulverem, imbresque perpeti. Dicant ergo et ipsis athletae: Venite, nobiscum laborate. Sed respondebunt spectatores: Nos hic interim de vobis judicamus: vos autem sine nobis coronae, si viceritis, gloriam vindicabitis.
 
 
-[0041C] {#pl.16.0041c}
+[41C] {#pl.16.41c}
 61. Isti igitur qui in deliciis, qui in luxuria, rapinis, quaestibus, honoribus, studia posuerunt sua, spectatores magis sunt quam praeliatores. Habent 74 lucrum laboris, fructum virtutis 18 non habent. Fovent otium, astutia et improbitate aggerant divitiarum acervos: sed exsolvent, seram licet, nequitiae suae poenam. Horum requies in infernis, tua vero in coelo: horum domus in sepulcro, tua in paradiso. Unde pulchre vigilare eos in tumulo Job dixit (Job. XXI, 32) ; quia soporem quietis habere non possunt, quem ille dormivit, qui resurrexit.
 
 
-[0041D] {#pl.16.0041d}
+[41D] {#pl.16.41d}
 62. Noli igitur ut parvulus sapere, ut parvulus loqui, ut parvulus cogitare, ut parvulus vindicare ea quae sunt posterioris aetatis. Perfectorum est corona. Exspecta, ut veniat quod perfectum est, quando non per speciem in aenigmate, sed facie ad faciem formam ipsam redopertae veritatis possis agnoscere. Tunc qua causa ille dives fuerit, qui erat improbus et raptor alieni, qua causa potens alius, qua causa ille abundaverit liberis, ille fultus honoribus, revelabitur.
 
 
-[0042A] {#pl.16.0042a}
+[42A] {#pl.16.42a}
 63. Fortasse ut dicatur raptori: Dives eras, qua causa aliena rapiebas? Egestas non compulit, inopia non coegit. Nonne ideo te divitem feci, ut excusationem habere non possis? Dicatur etiam potenti: Cur non adfuisti viduae, orphanis quoque injuriam patientibus? Numquid tu infirmus eras? Numquid non poteras subvenire? Ideo te feci potentem, ut non inferres violentiam, sed repelleres. Non tibi scriptum est: Eripe injuriam accipientem (Eccli. IV, 9) ? Non tibi scriptum est: Pauperem, et egenum de manu peccatoris liberate (Psal. LXXXI, 4) ? Dicatur etiam abundanti: Liberis, et honoribus cumulavi te, salubritatem corporis concessi tibi; cur non secutus es praecepta mea? Famule meus, quid feci tibi, aut quid contristavi te? Nonne ego tibi liberos dedi, honores contuli, salutem donavi; cur me negabas? Cur aestimabas quod ad scientiam meam quae gereres non pervenirent: cur tenebas dona mea, despiciebas mandata mea (Mich. VI, 3 et seq.) .
 
 
-[0042B] {#pl.16.0042b}
+[42B] {#pl.16.42b}
 64. Denique de Juda proditore haec colligere licet, qui et apostolus inter duodecim electus est, et loculos pecuniarum quas pauperibus erogaret, commissos habebat, ne videretur aut quasi inhonorus, aut quasi egenus Dominum prodidisse. Et ideo ut justificaretur in eo Dominus, haec ei contulit; ut non quasi injuria exasperatus, sed quasi praevaricatus gratiam, majori esset offensae obnoxius.
 
 ### CAPUT XVII.
 
 
-[0042C] {#pl.16.0042c}
+[42C] {#pl.16.42c}
 CAPUT XVII.
 Adolescentis officia, et exempla eidem aetati accommoda proponuntur.
 65. Quoniam igitur et poenam improbitati, et virtuti fore praemium satis claruit, de Officiis aggrediamur dicere; 75 quae nobis ab adolescentia spectanda sunt, ut cum aetate accrescant 76 simul. Est igitur bonorum adolescentium timorem Dei habere, deferre parentibus, honorem habere senioribus, castitatem tueri, 19 non aspernari humilitatem, diligere clementiam ac verecundiam, quae ornamento sunt minori aetati. Ut enim in senibus gravitas, in juvenibus alacritas; ita in adolescentibus verecundia, velut quadam dote commendatur naturae.
 
 
-[0043A] {#pl.16.0043a}
+[43A] {#pl.16.43a}
 66. Erat Isaac Dominum timens, utpote Abrahae indoles, deferens patri usque adeo, ut adversus paternam voluntatem nec mortem recusaret (Gen. XXII, 9 et seq.) . Joseph quoque cum somniasset quod sol et luna et stellae adorarent eum, sedulo tamen obsequio deferebat patri (Gen. XXXVII, 6 et seq.) : castus ita ut ne sermonem quidem audire vellet nisi pudicum: humilis usque ad servitutem, verecundus usque ad fugam, patiens usque ad carcerem, remissor injuriae usque ad remunerationem. Cujus tanta verecundia fuit, ut comprehensus a muliere, vestem in manibus ejus fugiens mallet relinquere, quam verecundiam deponere (Gen. XXXIX, 8 et seq.) . Moyses quoque et Hieremias electi a Domino, ut oracula Dei praedicarent populo, quod poterant per gratiam, excusabant per verecundiam (Exod. IV, 10; Jerem. I, 6) .
 
 ### CAPUT XVIII.
 
 
-[0043B] {#pl.16.0043b}
+[43B] {#pl.16.43b}
 CAPUT XVIII.
 De partibus verecundiae: quemadmodum sermonem ac silentium temperet, pudicitiam comitetur, preces nostras Deo commendet, motibus corporeis moderetur; ubi refertur historia de duobus clericis observatu minime indigna: tum subnectitur qua ratione componendus ex eadem virtute incessus, quantave cautio ne quid inverecundum ore proferatur, aut detegatur in corpore, adhibenda sit: et haec omnia exemplis appositissimis illustrantur.
 67. Pulchra igitur 77 virtus est 78 verecundiae, et suavis gratia, quae non solum in factis, sed etiam in ipsis spectatur sermonibus; ne modum progrediaris loquendi, ne quid indecorum sermo resonet tuus. Speculum enim mentis plerumque in verbis refulget. Ipsum vocis sonum librat modestia, ne cujusquam offendat aurem vox fortior. Denique in ipso canendi genere prima disciplina verecundia est: immo etiam in omni usu loquendi; ut sensim quis aut psallere, aut canere, aut postremo loqui incipiat; ut verecunda principia commendent processum.
 
 
-[0043C] {#pl.16.0043c}
+[43C] {#pl.16.43c}
 68. Silentium quoque ipsum, in quo est reliquarum virtutum otium, maximus actus verecundiae est. Denique si aut infantiae putatur aut superbiae, probro datur: si verecundiae, laudi ducitur. Tacebat in periculis Suzanna, et gravius verecundiae, quam vitae damnum putabat, nec arbitrabatur periculo pudoris tuendam salutem. Deo soli loquebatur (Dan. XIII, 35) , cui poterat casta verecundia eloqui: refugiebat ora intueri virorum; est enim et in oculis verecundia, ut nec videre viros femina, nec videri velit.
 
 
-[0044A] {#pl.16.0044a}
+[44A] {#pl.16.44a}
 69. Neque vero quisquam solius hanc laudem 20 castitatis putet. Est enim verecundia pudicitiae comes, cujus societate castitas ipsa tutior est. Bonus enim regendae castitatis pudor est comes: 79 qui si se praetendat ad ea quae prima pericula sunt, pudicitiam temerari non sinat. Hic primus in ipso cognitionis ingressu, Domini matrem commendat legentibus, et tamquam testis locuples, dignam quae ad tale munus eligeretur, astruit: quod in cubiculo, quod sola, quod salutata ab angelo tacet, et mota est in introitu ejus, quod ad virilis sexus 80 speciem peregrinam turbatur aspectus Virginis (Luc. I, 20 et seq.) . Itaque quamvis esset humilis, prae verecundia tamen salutantem non resalutavit, nec ullum responsum retulit, nisi ubi de suscipienda Domini generatione cognovit; ut qualitatem effectus disceret, non ut sermonem referret.
 
 
-[0044B] {#pl.16.0044b}
+[44B] {#pl.16.44b}
 70. In ipsa oratione nostra multum verecundia placet, multum conciliat gratiae apud Deum nostrum. Nonne haec praetulit Publicanum, et commendavit enim qui nec oculos suos audebat ad coelum levare? Ideo justificatur magis Domini judicio, quam ille Pharisaeus, quem deformavit praesumptio (Luc. XVIII, 13, 14) . Ideoque oremus in incorruptione quieti et modesti spiritus, qui est ante Deum locuples, ut ait Petrus (I Petr. III, 4) . Magna igitur modestia, quae cum sit etiam sui juris remissior, nihil sibi usurpans, nihil vindicans, et quodammodo intra vires suas contractior, dives est apud Deum, apud quem nemo dives. Dives est modestia, quia portio Dei est. Paulus quoque orationem deferri praecepit cum verecundia et sobrietate. Primam hanc et quasi praeviam vult esse orationis futurae, ut non glorietur peccatoris oratio: sed quasi 81 colore pudoris obducta, quo plus defert verecundiae de recordatione delicti, hoc uberiorem mereatur gratiam (Tim. II, 9) .
 
 
-[0044C] {#pl.16.0044c}
+[44C] {#pl.16.44c}
 71. Est etiam 82 in ipso motu, gestu, incessu tenenda verecundia. Habitus enim mentis in corporis statu cernitur. Hinc homo cordis nostri absconditus, aut levior, aut jactantior, aut turbidior: aut contra gravior, et constantior, et purior, et maturior aestimatur. Itaque vox quaedam est animi, corporis motus.
 
 
-[0044D] {#pl.16.0044d}
+[44D] {#pl.16.44d}
 72. 83 Meministis, filii, quemdam amicum, cum sedulis se videretur commendare officiis; hoc solo tamen in clerum a me non receptum, quod gestus ejus plurimum dedeceret: alterum quoque cum in clero reperissem, jussisse me ne umquam praeiret mihi; quia velut quodam insolentis incessus verbere oculos feriret meos. Idque dixi, cum redderetur post offensam muneri. Hoc solum excepi, nec fefellit sententia; uterque enim ab Ecclesia recessit, ut qualis incessu prodebatur, talis perfidia animi demonstraretur. Namque alter Arianae infestationis tempore, fidem deseruit: alter pecuniae studio, ne judicium 84 subiret sacerdotale, se nostrum negavit. 21 Lucebat in illorum incessu imago levitatis, species quaedam scurrarum percursantium.
 
 
-[0045A] {#pl.16.0045a}
+[45A] {#pl.16.45a}
 73. Sunt etiam qui 85 sensim ambulando imitantur histrionicos gestus, et quasi quaedam fercula pomparum, et statuarum motus nutantium, ut quotiescumque gradum transferunt, modulos quosdam servare videantur.
 
 
-[0045B] {#pl.16.0045b}
+[45B] {#pl.16.45b}
 74. Nec cursim ambulare honestum arbitror, nisi cum causa exigit alicujus periculi, 86 vel justa necessitas. Nam plerumque festinantes anbelos videmus torquere ora, quibus si causa desit festinationis necessariae, naevus est justae offensionis. Sed non de his dico, quibus rara properatio ex causa nascitur: sed quibus jugis et continua in naturam vertitur. Nec in illis ego tamquam simulacrorum effigies probo, nec in istis tamquam excussorum ruinas.
 75. Est etiam gressus probabilis, in quo sit species auctoritatis, gravitatisque pondus, tranquillitatis vestigium; ita tamen si studium desit atque affectatio, sed motus sit purus ac simplex; nihil enim fucatum placet. Motum natura informet. Si quid sane in natura vitii est, industria emendet; ut ars desit, non desit correctio.
 
 
-[0045C] {#pl.16.0045c}
+[45C] {#pl.16.45c}
 76. Quod si etiam ista spectantur altius, quanto magis cavendum est ne quid turpe ore exeat; hoc enim graviter coinquinat hominem. Non enim cibus coinquinat, sed injusta obtrectatio, sed verborum 87 obscoenitas. Haec etiam vulgo pudori sunt. In nostro vero officio nullum verbum quod inhoneste cadat, non incutiat verecundiam. Et non solum nihil ipsi indecorum loqui, sed ne aurem quidem debemus hujusmodi praebere dictis: sicut Joseph ne incongrua suae audiret verecundiae, veste fugit relicta (Gen. XXXIX, 12) ; quoniam quem delectat audire, alterum loqui provocat.
 
 
-[0046A] {#pl.16.0046a}
+[46A] {#pl.16.46a}
 77. Intelligere quoque quod turpe sit, pudori maximo est. Spectare vero si quid hujusmodi fortuitu accidat, quanti horroris est! Quod ergo in aliis displicet, numquid potest in se ipso placere? 88 nec ipsa natura nos docet? quae perfecte quidem omnes partes nostri corporis explicavit; ut et necessitati consuleret, et gratiam venustaret. Sed tamen eas quae decorae ad aspectum forent, in quibus formae apex quasi in arce quadam locatus, et figurae suavitas, et 22 vultus specie semineret, operandique usus esset paratior, obvias atque apertas reliquit: eas vero in quibus esset naturalis obsequium necessitatis, ne deforme sui praeberent spectaculum, partim tamquam in ipso amandavit atque abscondit corpore, partim docuit et suasit tegendas.
 
 
-[0046B] {#pl.16.0046b}
+[46B] {#pl.16.46b}
 78. Nonne igitur ipsa natura est magistra verecundiae? Cujus exemplo 89 modestia hominum (quam a modo scientiae quid deceret appellatam arbitror) id quod in hac nostri corporis fabrica abditum reperit, operuit et texit; ut ostium illud quod ex transverso faciendum in arca illa Noe justo dictum est (Gen. 6, 16) ; in qua vel Ecclesiae, vel nostri figura est corporis: per quod ostium egeruntur reliquiae ciborum. Ergo naturae opifex sic nostrae studuit verecundiae, sic decorum illud et honestum in nostro custodivit corpore, ut 90 ductus quosdam atque exitus cuniculorum nostrorum post tergum relegaret, atque ab aspectu nostro averteret, ne purgatio ventris visum oculorum offenderet. De quo pulchre Apostolus ait: Quae videntur, inquit, membra corporis infirmiora, necessariora sunt: et quae putamus ignobiliora esse membra corporis, his abundantiorem honorem circumdamus: et quae inhonesta sunt nostra, honestatem abundantiorem habent (I Cor. XII, 23) . Etenim imitatione naturae industria auxit gratiam. Quod alio loco etiam altius interpretati sumus (Lib. I de Noe et Arca, cap. 8) , ut non solum abscondamus ab oculis, verum etiam quae abscondenda accepimus, eorum indicia ususque membrorum suis appellationibus nuncupare indecorum putemus.
 
 
-[0047A] {#pl.16.0047a}
+[47A] {#pl.16.47a}
 79. Denique si casu aperiantur hae partes, confunditur verecundia: si studio, impudentia aestimatur. Unde et filius Noe Cham offensam retulit, quia nudatum videns patrem risit: qui autem operuerunt patrem, acceperunt benedictionis gratiam (Gen. IX, 22 et seq.) . 91 Ex quo mos vetus et in urbe Roma, et in plerisque civitatibus fuit, ut filii puberes cum parentibus, vel generi cum soceris non lavarent, ne paternae reverentiae auctoritas minueretur: licet plerique se et in lavacro quantum possunt tegant; ne vel illic ubi nudum totum est corpus, hujusmodi intecta sit portio.
 80. Sacerdotes quoque veteri more, sicut in Exodo legimus, brachas accipiebant, sicut ad 23 Mosen dictum est a Domino: Et facies illis brachas lineas, ut tegatur 92 turpitudo pudoris. A lumbis usque ad femora erunt, et habebit eas Aaron et filii ejus, cum intrabunt in tabernaculum Testimonii: et cum accedent sacrificare ad aram Sanctuarii, et non inducent super se peccatum, ne moriantur (Exod. XVIII, 42, 43) . Quod nonnulli nostrorum servare adhuc feruntur: plerique spiritali interpretatione ad cautionem verecundiae et custodiam castitatis, dictum arbitrantur.
 
 ### CAPUT XIX.
 
 
-[0047B] {#pl.16.0047b}
+[47B] {#pl.16.47b}
 CAPUT XIX.
 Decorum quomodo describatur ab Oratore: an et quantum ad virtutem conferat formositas: postremo qua cura ne quid affectatum aut effeminatum in nobis appareat, efficiendum?
 
 
-[0048A] {#pl.16.0048a}
+[48A] {#pl.16.48a}
 81. Delectavit me diutius in partibus demorari verecundiae; quia ad vos loquebar, qui aut bona ejus ex vobis recognoscitis, aut damna ignoratis. Quae cum sit omnibus aetatibus, personis, temporibus et locis apta, tamen adolescentes, juvenilesque annos maxime decet.
 82. In omni autem servandum aetate, ut deceat quod agas et conveniat, et quadret sibi ordo vitae tuae. Unde 93 Tullius etiam ordinem putat in illo decore servari oportere: idque positum dicit in formositate, ordine, ornatu ad actionem apto: quae difficile ait loquendo explicari posse, et ideo satis esse intelligi.
 83. Formositatem autem cur posuerit, non satis intelligo; quamvis ille etiam vires corporis laudet. Nos certe in pulchritudine corporis locum virtutis non ponimus, gratiam tamen non excludimus; quia verecundia et vultus ipsos solet pudore obfundere, gratioresque reddere. Ut enim artifex in materia commodiore melius operari solet, sic verecundia in ipso quoque corporis decore plus eminet; ita tamen ut etiam ipse non sit affectatus decor corporis: sed naturalis, simplex, neglectus magis quam expetitus, non pretiosis 94 et albentibus adjutus vestimentis sed communibus; ut honestati vel necessitati nihil desit, nihil accedat nitori.
 
 
-[0049A] {#pl.16.0049a}
+[49A] {#pl.16.49a}
 24 84. Vox ipsa non remissa, non fracta, nihil femineum sonans, qualem multi gravitatis specie simulare consuerunt, sed formam quamdam et regulam ac succum virilem reservans. Hoc est enim pulchritudinem vivendi tenere, convenientia cuique sexui et personae reddere. Hic ordo gestorum optimus, hic ornatus ad omnem actionem accommodus. Sed ut molliculum et infractum aut vocis sonum, aut gestum corporis non probo; ita neque agrestem ac rusticum. Naturam imitemur: ejus effigies, formula disciplinae, forma honestatis est.
 
 ### CAPUT XX.
@@ -419,20 +418,20 @@ CAPUT XX.
 Ad conservandam verecundiam intemperantium hominum consortia, convivia extraneorum, ac mulierum commercia vitanda: sed otium nostrum domi in piis honestisque studiis insumendum.
 
 
-[0049B] {#pl.16.0049b}
+[49B] {#pl.16.49b}
 85. Habet sane suos scopulos verecundia, non quos ipsa invehit, sed quos saepe incurrit; si intemperantium incidamus consortia, qui sub specie jucunditatis venenum infundunt bonis. Hi si assidui sunt, et maxime in convivio, ludo ac joco, enervant gravitatem illam virilem. Caveamus itaque ne dum relaxare animum volumus, solvamus omnem harmoniam, quasi concentum quemdam bonorum operum; usus enim cito inflectit naturam.
 86. 95 Unde quam prudenter factis convenire ecclesiasticis, et maxime ministrorum officiis arbitror, declinare extraneorum convivia: vel ut ipsi hospitales sitis peregrinantibus, vel ut ea cautione nullus sit opprobrio locus. Convivia quippe extraneorum occupationes habent, tum etiam 96 epulandi produnt cupiditatem. Subrepunt etiam fabulae frequenter de saeculo ac voluptatibus: claudere aures non potes, prohibere, putatur superbiae. Subrepunt etiam praeter voluntatem pocula. Melius est tuae domui semel excuses, quam alienae frequenter: et ut ipse sobrius surgas, tamen ex aliena insolentia condemnari non debet praesentia tua.
 
 
-[0049C] {#pl.16.0049c}
+[49C] {#pl.16.49c}
 87. 97 Viduarum ac virginum domos, nisi visitandi gratia, 25 juniores adire non est opus: et hoc cum senioribus, hoc est, vel cum episcopo, vel si gravior est causa, cum presbyteris. Quid necesse est ut demus saecularibus obtrectandi locum? Quid opus est ut illae quoque visitationes crebrae accipiant auctoritatem? Quid si aliqua illarum forte labatur? cur alieni lapsus subeas invidiam? Quam multos etiam fortes illecebra decepit! Quanti non dederunt errori locum, et dederunt suspicioni!
 
 
-[0050A] {#pl.16.0050a}
+[50A] {#pl.16.50a}
 88. Cur non illa tempora, quibus ab Ecclesia vacas, lectioni impendas? Cur non Christum revisas, Christum alloquaris, Christum audias? Illum alloquimur cum oramus, illum audimus cum divina legimus oracula. Quid nobis cum alienis domibus? Una est domus, quae omnes capit. Illi potius ad nos veniant, qui nos requirunt. Quid nobis cum fabulis? Ministerium altaribus Christi, non obsequium hominibus deferendum recepimus.
 
 
-[0050B] {#pl.16.0050b}
+[50B] {#pl.16.50b}
 89. Humiles nos esse decet, mites, mansuetos, graves, patientes, modum tenere in omnibus; ut nullum vitium esse in moribus vel tacitus vultus, vel sermo annuntiet.
 
 ### CAPUT XXI.
@@ -441,28 +440,28 @@ Iracundiam priusquam oriatur, praecavendam; si oborta fuerit, reprimendam ac mit
 90. Caveatur 98 iracundia, aut si praecaveri non potest, cohibeatur; 99 mala enim illex peccati indignatio est: quae ita animum perturbat, ut rationi non relinquat locum. Primum est igitur, si fieri potest, ut morum tranquillitas usu quodam, 100 affectione, proposito, in naturam vertatur. Deinde quoniam ita plerumque motus infixus est naturae ac moribus, ut evelli 101 atque evitari non queat: si praevideri potuerit, ratione reprimatur. Aut si prius occupatus fuerit animus ab indignatione, quam consilio prospici ac provideri potuerit, ne occuparetur: meditare quomodo motum animi tui vincas, iracundiam temperes. Resiste irae, si potes: cede, si non potes; quia scriptum est: Date locum irae (Rom. XII, 19) .
 
 
-[0051A] {#pl.16.0051a}
+[51A] {#pl.16.51a}
 91. Jacob fratri indignanti pie cessit (Gen. XXVII, 42 et seq.) , et Rebeccae, id est, patientiae instructus consilio, abesse maluit et peregrinari, quam excitare fratris indignationem; et tunc redire, cum fratrem mitigatum putaret. Et ideo tantam apud Deum invenit gratiam. Quibus deinde obsequiis, quantis muneribus fratrem ipsum reconciliavit sibi; ut ille praereptae benedictionis non meminisset, meminisset delatae satisfactionis (Gen. XXXII, 3 et seq.) !
 92. Ergo si praevenerit et praeoccupaverit mentem tuam iracundia, et ascenderit in te, non relinquas locum tuum. Locus tuus patientia est, 26 locus tuus sapientia est, locus tuus ratio est, locus tuus sedatio indignationis est. Aut si te contumacia respondentis moverit, et perversitas impulerit ad indignationem: si non potueris mitigare mentem, reprime linguam tuam. Sic enim scriptum est: Cohibe linguam tuam a malo, et labia tua ne loquantur dolum. Deinde inquire pacem, et sequere eam (Psal. XXXIII, 14, 15) . Pacem illam sancti 102 Jacob vide, qua tu primum sedato animum: si non praevalueris, frenos linguae impone tuae: deinde reconciliationis studium non praetermittas. Haec oratores saeculi de nostris usurpata in suis posuere libris: sed ille sensus hujus habet gratiam, qui prior dixit.
 
 
-[0051B] {#pl.16.0051b}
+[51B] {#pl.16.51b}
 93. Vitemus ergo, aut temperemus iracundiam; ne sit ejus aut in laudibus exceptio, aut in vitiis exaggeratio. Non mediocre est mitigare iracundiam: non inferius quam omnino non commoveri. Hoc nostrum est, naturae illud. Denique commotiones in pueris innoxiae sunt, quae plus habent gratiae, quam amaritudinis. Et si cito pueri inter se moventur, facile sedantur, et majori suavitate in se recurrunt. Nesciunt se subdole artificioseque tractare. Nolite hos contemnere pueros, de quibus Dominus ait: Nisi conversi fueritis, et efficiamini sicut puer iste, non intrabitis in regnum coelorum (Matth. XVIII, 3) . Itaque et ipse Dominus, hoc est, Dei virtus, sicut puer, cum malediceretur, non remaledixit: cum percuteretur non repercussit (I Petr. II, 23) . Ita ergo te compara, ut quasi puer injuriam non teneas, malitiam non exerceas: omnia a te innocenter proficiscantur. Non consideres quid ab aliis 103 in te revertatur. Locum tuum serva, simplicitatem et puritatem tui pectoris custodi. Noli respondere irato ad iracundiam ejus, sive imprudenti ad imprudentiam. Cito culpa culpam excutit. Si lapides teras, nonne ignis erumpit?
 
 
-[0051D] {#pl.16.0051d}
+[51D] {#pl.16.51d}
 94. Ferunt gentiles, ut in majus omnia verbis extollere solent 104 Architae Tarentini dictum philosophi, quod ad villicum suum dixerit: O te infelicem, quem afflictarem, nisi iratus essem! Sed jam David et armatam dexteram in indignatione compresserat (I Reg. XXV, 32) . Et quanto plus est non remaledicere, quam non vindicare? Et bellatores adversus Nabal ad ultionem paratos, Abigail deprecatione revocaverat. Unde advertimus tempestivis quoque intercessionibus non solum cedere nos, sed etiam delectari oportere. Eo usque autem delectatus est, ut benediceret intervenientem, quod ab studio vindictae revocatus foret.
 
 
-[0052A] {#pl.16.0052a}
+[52A] {#pl.16.52a}
 95. Jam dixerat de inimicis suis: Quoniam declinaverunt in me iniquitatem, et in ira molesti erant mihi (Psal. LIV, 4) . Audiamus turbatus in ira quid dixerit: Quis dabit mihi pennas sicut columbae, et volabo, et requiescam (Ibid., 7) ? Illi ad iracundiam provocabant, hic tranquillitatem eligebat.
 
 
-[0052B] {#pl.16.0052b}
+[52B] {#pl.16.52b}
 96. Jam dixerat: Irascimini, et nolite peccare (Psal. IV, 5) . Moralis magister, qui naturalem affectum inflectendum magis ratione doctrinae, quam extirpandum 27 noverat, moralia docet; hoc est, Irascimini ubi culpa est, cui irasci debeatis. 105 Non potest enim fieri, ut non rerum indignitate moveamur: alioquin non virtus, 106 sed lentitudo et remissio judicatur. Irascimini ergo ita, ut a culpa abstineatis. Vel sic: Si irascimini, nolite peccare, sed vincite ratione iracundiam. Vel certe sic: Si irascimini, vobis irascamini, quia commoti estis, et non peccabitis. Qui enim sibi irascitur, quia cito commotus est, desinit irasci alteri: qui autem vult iram suam justam probare, plus inflammatur, et cito in culpam cadit. Melior est autem secundum Salomonem (Prov. XVI, 32) , qui iracundiam continet, quam qui urbem capit; quia ira etiam fortes decipit.
 
 
-[0052C] {#pl.16.0052c}
+[52C] {#pl.16.52c}
 97. Cavere igitur debemus, ne in perturbationes prius incidamus, quam animos nostros ratio componat; exanimat enim mentem plerumque aut ira, aut dolor, aut formido mortis, et improviso percellit ictu. Ideo praevenire pulchrum est cogitatione, quae volvendo mentem exerceat; ne repentinis excitetur commotionibus, sed jugo quodam rationis et habenis astricta mitescat.
 
 ### CAPUT XXII.
@@ -470,32 +469,32 @@ CAPUT XXII.
 De cogitationibus, et appetitu: deque decoro sermonis in confabulatione, ac disceptatione servando.
 
 
-[0052D] {#pl.16.0052d}
+[52D] {#pl.16.52d}
 98. Sunt autem gemini motus, hoc est, 107 cogitationum et appetitus: alteri cogitationum, alteri appetitus: non confusi, sed discreti et dispares. Cogitationes verum exquirere, 108 et quasi emolere muneris habent: appetitus ad aliquid impellit agendum atque excitat. Itaque ipso genere naturae suae et cogitationes tranquillitatem sedationis infundunt, et appetitus motum agendi excutit. Ita ergo informati simus, ut bonarum rerum subeat animum cogitatio: appetitus rationi obtemperet (si vere ut illud decorum custodiamus, animum volumus intendere) ne rationem excludat rei alicujus affectus: sed ratio quid honestati conveniat, examinet.
 
 
-[0053A] {#pl.16.0053a}
+[53A] {#pl.16.53a}
 99. 109 Et quoniam ad conservationem decori 28 spectare diximus, ut sciamus in factis dictisve quis modus: prior autem ordo loquendi quam faciendi est; sermo in duo dividitur, in colloquium familiare, et in tractatum, disceptationemque fidei atque justitiae. In utroque servandum, ne sit aliqua perturbatio: sed tamquam mitis et placidus, et benevolentiae plenus et gratiae, sine ulla sermo ducatur contumelia. Absit pertinax in familiari sermone contentio; quaestiones enim magis excitare inanes, quam utilitatis aliquid afferre solet. Disceptatio sine ira, suavitas sine amaritudine sit, monitio sine asperitate, hortatio sine offensione. Et sicut in omni actu vitae id cavere debemus, ne rationem nimius animi motus excludat, sed teneamus consilii locum: ita etiam in sermone formulam eam teneri convenit, ne aut ira excitetur, aut odium, aut cupiditatis nostrae, aut ignaviae aliqua exprimamus indicia.
 
 
-[0053B] {#pl.16.0053b}
+[53B] {#pl.16.53b}
 100. Sit igitur sermo hujusmodi de Scripturis maxime. Quid enim magis nos oportet loqui, quam de conversatione optima, adhortatione observationis, disciplinae custodia. Habeat 110 caput ejus rationem et finis modum. Sermo enim taediosus iram excitat. Quam vero indecorum, ut cum omnis confabulatio habere soleat incrementum gratiae, habeat naevum offensionis?
 
 
-[0054A] {#pl.16.0054a}
+[54A] {#pl.16.54a}
 101. Tractatus quoque de doctrina fidei, de magisterio continentiae, de disceptatione justitiae, adhortatione diligentiae, non unus semper, sed ut se dederit lectio, nobis et arripiendus est, et prout possumus, prosequendus: neque nimium prolixus, neque cito interruptus; ne vel fastidium derelinquat, vel desidiam prodat atque incuriam. Oratio pura, simplex, dilucida, atque manifesta, plena gravitatis et ponderis: non affectata elegantia, sed non intermissa gratia.
 
 ### CAPUT XXIII.
 CAPUT XXIII.
 
 
-[0054B] {#pl.16.0054b}
+[54B] {#pl.16.54b}
 Jocos etsi nonnumquam honesti sint, tamen in ecclesiasticis viris omnino proscribendos: vocem autem puram ac simplicem esse oportere.
 102. 111 Multa praeterea de ratione dicendi dant praecepta saeculares viri, quae nobis praetereunda arbitror, 112 ut de jocandi disciplina. 29 Nam licet interdum honesta joca ac suavia sint, tamen ab ecclesiastica abhorrent regula; quoniam quae in Scripturis sanctis non reperimus, ea quemadmodum usurpare possumus?
 103. Cavenda enim etiam in fabulis, ne inflectant gravitatem severioris propositi. Vae vobis, qui ridetis, quia flebitis (Luc. VI, 21) ! ait Dominus: et nos ridendi materiam requirimus, ut hic ridentes, illic fleamus? Non solum profusos, sed omnes etiam jocos declinandos arbitror; nisi forte 113 plenum suavitatis et gratiae sermonem esse, non indecorum est.
 
 
-[0055A] {#pl.16.0055a}
+[55A] {#pl.16.55a}
 104. Nam de voce quid loquar, quam simplicem et puram esse satis arbitror: 114 canoram autem esse naturae est, non industriae. Sit sane distincta pronuntiationis modo, et plena succi virilis; ut agrestem ac subrusticum fugiat sonum, non ut rythmum affectet scenicum, sed 115 mysticum servet.
 
 ### CAPUT XXIV.
@@ -503,130 +502,130 @@ CAPUT XXIV.
 Tria in vitae actibus observanda, nimirum ut rationi appetitus subjiciatur, ut in studiis justa servetur moderatio, denique ut suo quaeque tempore atque ordine gerantur. Quae omnia in sanctis veteris Testamenti viris adeo praefulserunt, ut manisfestum sit eos cardinalibus, quas vocant, virtutibus egregie instructos fuisse.
 
 
-[0055B] {#pl.16.0055b}
+[55B] {#pl.16.55b}
 105. De ratione dicendi satis dictum puto, nunc de actione vitae quid congruat, consideremus. 116 Tria autem in hoc genere spectanda cernimus: unum, ut rationi appetitus non reluctetur; hoc enim solummodo possunt officia nostra illi decoro convenire. Si enim appetitus rationi obediat, facile id quod deceat in omnibus officiis conservari potest. Deinde ne majore studio quam res ipsa est quae suscipitur, 117 vel minore: aut parvam magno ambitu suscepisse, aut magnam inferiore destituisse videamur. Tertium de moderatione studiorum, operumque nostrorum: de ordine quoque rerum et de opportunitate temporum, non dissimulandum puto.
 106. Sed primum illud quasi fundamentum est omnium, ut appetitus rationi pareat: secundum et tertium idem est, hoc est, in utroque moderatio. Vacat enim apud nos speciei liberalis, quae pulchritudo habetur, et dignitatis contemplatio. Sequitur de ordine rerum, et de opportunitate temporum. Ac per hoc tria sunt, quae videamus utrum in aliquo sanctorum consummata possimus docere.
 
 
-[0055C] {#pl.16.0055c}
+[55C] {#pl.16.55c}
 107. Primum ipse pater Abraham, qui ad magisterium futurae successionis informatus et instructus est, jussus, exire de terra sua, et de cognatione sua, et de domo patris sui (Gen. XII, 1 et seq.) ; nonne 118 multiplicatae necessitudinis praestrictus affectu, tamen appetitum rationi obedientem praebuit? Quem enim terrae suae, cognationis, domus quoque propriae gratia non delectaret? Et hunc ergo mulcebat suorum suavitas, sed imperii coelestis 30 et remunerationis aeternae consideratio movebat amplius. Nonne considerabat uxorem imbecillem ad labores, teneram ad injurias, decoram ad incentiva insolentium, sine summo non posse duci periculo? Et tamen subire omnia, quam excusare consultius dijudicavit. Deinde cum descenderet in Aegyptum, monuit ut diceret se sororem esse, non uxorem ipsius.
 
 
-[0056A] {#pl.16.0056a}
+[56A] {#pl.16.56a}
 108. Adverte, quanti appetitus. Timebat uxoris pudori, timebat propriae saluti, suspectas habebat Aegyptiorum libidines; et tamen praevaluit apud eum ratio exsequendae devotionis. Consideravit enim quod Dei favore ubique tutus esse posset, offenso autem Domino, etiam domi non posset illaesus manere. Vicit igitur appetitum ratio, et obedientem sibi praestitit.
 109. 119 Capto nepote, non perterritus neque tot regum turbatus populis, bellum repetit: victoria potitus, praedae partem cujus ipse fuit auctor, recusavit (Gen. XIV, 14 et seq.) . Promisso quoque sibi filio, cum consideraret emortui corporis sui vires depositas, sterilitatem conjugis, et supremam senectutem, etiam contra usum naturae Deo credidit (Gen. XV, 6) .
 
 
-[0056B] {#pl.16.0056b}
+[56B] {#pl.16.56b}
 110. Adverte convenire omnia. Appetitus non defuit, sed repressus est: animus aequalis gerendis, qui nec magna pro vilibus, nec minora pro magnis duceret, moderatio pro negotiis, ordo rerum, opportunitas temporum, mensura verborum. Fide primus, justitia praecipuus, in praelio strenuus, in victoria non avarus, domi hospitalis, uxori sedulus.
 111. Sanctum quoque ejus nepotem Jacob delectabat domi securum degere: sed mater voluit peregrinari, ut daret fraternae iracundiae locum (Gen. XXVII, 24 et seq.) . Vicit appetitum consilii salubritas. Exsul domo, profugus a parentibus, ubique tamen convenientem mensuram negotiis tenuit, et temporibus opportunitatem reservavit. Acceptus domi parentibus, ut alter maturitate provocatus obsequii benedictionem daret, alter amore pio propenderet (Gen. XXV, 34) . Fraterno quoque judicio praelatus, cum cibum suum fratri cedendum putasset: delectabatur utique alimento secundum naturam, sed secundum pietatem cessit petito. Pastor domino gregis fidus, socero gener sedulus, impiger in labore, in convivio parcus, in satisfactione praevius, in remuneratione largus (Gen. XXXI, 6 et seq.) . Denique sic fraternam mitigavit iracundiam; ut cujus verebatur inimicitias, adipisceretur gratiam (Gen. XXXIII, 1) .
 
 
-[0056C] {#pl.16.0056c}
+[56C] {#pl.16.56c}
 112. Quid de Joseph loquar, qui utique habebat cupiditatem libertatis, et suscepit servitii necessitatem? Quam subditus in servitute, quam in virtute constans, quam benignus in carcere, sapiens in interpretatione, in potestate moderatus, in ubertate providus, in fame justus, ordinem laudis rebus adjungens, et opportunitatem temporibus, aequitatem populis officii sui moderatione dispensans (Gen. XXXIX, 1 et seq.) ?
 
 
-[0056D] {#pl.16.0056d}
+[56D] {#pl.16.56d}
 113. Job quoque juxta secundis, atque adversis rebus irreprehensibilis, patiens, gratus Deo atque acceptus, vexabatur doloribus, sed se consolabatur (Job. II, 3 et seq.) .
 
 
-[0057A] {#pl.16.0057a}
+[57A] {#pl.16.57a}
 31 114. David etiam fortis in bello, patiens in adversis, in Hierusalem pacificus, in victoria mansuetus, in peccato dolens, in senectute providus, rerum modos, vices temporum per singularum sonos servavit aetatum; ut mihi videatur non minus vivendi genere, quam canendi suavitate praedulcis 120 immortalem Deo sui fudisse meriti cantilenam (I Reg. XVII) .
 115. Quod his viris principalium virtutum officium defuit? Quarum primo loco 121 constituerunt prudentiam, quae in veri investigatione versatur, et scientiae plenioris infundit cupiditatem: secundo justitiam, quae suum cuique tribuit, alienum non vindicat, utilitatem propriam negligit, ut communem aequitatem custodiat: tertio fortitudinem, quae et in rebus bellicis excelsi animi magnitudine, et domi eminet, corporisque praestat viribus: quarto temperantiam, quae modum, ordinemque servat omnium, quae vel agenda, vel dicenda arbitramur.
 
 ### CAPUT XXV.
 
 
-[0057B] {#pl.16.0057b}
+[57B] {#pl.16.57b}
 CAPUT XXV.
 Exposito cur ductum non fuerit a memoratis virtutibus exordium, easdem in veteribus Patribus exstitisse pressius demonstratur.
 116. Haec forsitan aliquis dicat primo loco poni oportuisse, quoniam ab his quatuor virtutibus nascuntur officiorum genera. Sed hoc artis est, 122 ut primo officium definiatur, postea certa in genera dividatur. Nos autem artem fugimus, exempla majorum proponimus: quae neque obscuritatem afferunt ad intelligendum, neque ad tractandum versutias. Sit igitur nobis vita majorum disciplinae speculum, non calliditatis commentarium: imitandi reverentia, non disputandi astutia.
 
 
-[0057C] {#pl.16.0057c}
+[57C] {#pl.16.57c}
 117. Fuit igitur in sancto Abraham primo loco prudentia, de quo dicit Scriptura: Credidit Abraham Deo, et reputatum est illi ad justitiam (Gen. XV, 6) . Nemo enim prudens, qui Deum nescit. Denique insipiens dixit quia non est Deus (Psal. XIII, 1) ; nam sapiens non diceret. Quomodo enim sapiens qui non requirit auctorem suum, qui dicit lapidi: Pater meus es tu (Jerem II, 27) : 123 qui dicit diabolo, ut Manichaeus: Auctor meus es tu? Quomodo sapiens Arianus, qui mavult imperfectum auctorem habere atque degenerem, quam verum atque perfectum? 124 Quomodo sapiens Marcion atque Eunomius, qui malunt Deum malum quam bonum habere? Quomodo sapiens, qui Deum suum non timet? Initium enim sapientiae timor Domini (Psal. CX, 9) . Et alibi habes: Sapientes non declinant de ore Domini, sed tractant 32 in confessionibus suis (Prov. XXIV, 7) . Simul quoque dicente Scriptura: Reputatum est ei ad justitiam; alterius virtutis ei gratiam detulit.
 
 
-[0058B] {#pl.16.0058b}
+[58B] {#pl.16.58b}
 118. Primi igitur nostri definierunt prudentiam in veri consistere cognitione. Quis enim illorum ante Abraham, David, Salomonem? Deinde justitiam spectare ad societatem generis humani. Denique David ait: Dispersit, dedit pauperibus, justitia ejus manet in aeternum. Justus miseretur, justus commodat (Psal. CXI, 9) . Sapienti et justo totus mundus divitiarum est. Justus communia pro suis habet, sua pro communibus. Justus se ipsum, priusquam alios, accusat. Ille enim justus, qui nec sibi parcit, et occulta sua latere non patitur. Vide quam justus Abraham. In senectute susceperat filium per repromissionem (Gen. XXII, 3 et seq.) , reposcenti Domino negandum ad sacrificium, quamvis unicum, non putavit.
 
 
-[0058C] {#pl.16.0058c}
+[58C] {#pl.16.58c}
 119. Adverte hic omnes virtutes quatuor in uno facto. Fuit sapientiae, Deo credere, nec filii gratiam anteferre auctoris praecepto: fuit justitiae, acceptum reddere: fuit fortitudinis, appetitum ratione cohibere. Ducebat hostiam pater, interrogabat filius, tentabatur affectus patrius, sed non vincebatur. Repetebat filius appellationem paternam, compungebat paterna viscera, sed non minuebat devotionem. Accedit et quarta virtus, temperantia. Tenebat justus et pietatis modum, et exsecutionis ordinem. Denique dum sacrificio necessaria vehit, dum ignem adolet, dum filium ligat, dum gladium educit, hoc immolandi ordine meruit, ut filium reservaret.
 
 
-[0059A] {#pl.16.0059a}
+[59A] {#pl.16.59a}
 120. Quid sapientius sancto Jacob, qui Deum vidit facie ad faciem, et meruit benedictionem (Gen. XXXII, 1 et seq.) ? Quid justius, qui ea quae acquisierat, oblatis muneribus cum fratre divisit? Quid fortius, qui cum Deo luctatus est? Quid modestius eo qui modestiam ita et locis et temporibus deferebat, ut filiae injuriam mallet praetexere conjugio, quam vindicare; eo quod inter alienos positus amori potius consulendum, quam odia colligenda censebat?
 121. Noe quam sapiens, qui tantam fabricavit arcam (Gen. VI, 14 et seq.) ! Quam justus, qui ad semen omnium reservatus, solus ex omnibus et praeteritae generationis superstes est factus, et auctor futurae, mundo potius et universis magis quam sibi natus! Quam fortis, ut diluvium vinceret! Quam temperans, ut diluvium toleraret! quando introiret, qua moderatione degeret, quando corvum, quando columbam dimitteret, quando 33 reciperet revertentes, quando exeundi opportunitatem captaret, agnosceret?
 
 ### CAPUT XXVI.
 
 
-[0059B] {#pl.16.0059b}
+[59B] {#pl.16.59b}
 CAPUT XXVI.
 In inquirenda veritate contra sua praecepta peccasse philosophos: Moysen vero illis sapientiorem se praebuisse. Eo majori studio enitendum ad comparandam sapientiam, quo major est ipsius dignitas, ad quam omnes ipsa natura impelluntur.
 
 
-[0059C] {#pl.16.0059c}
+[59C] {#pl.16.59c}
 122. Itaque tractant 125 in veri investigatione tenendum illud decorum, ut summo studio requiramus quid verum sit, non falsa pro veris ducere, non obscuris vera involvere, non superfluis vel implexis atque ambiguis occupare animum. Quid tam indecorum, quam venerari ligna, quod ipsi faciunt? Quid tam obscurum, quam de astronomia et geometria tractare, quod probant; et profundi aeris spatia metiri, coelum quoque et mare numeris includere: relinquere causas salutis, errores quaerere.
 123. At non ille eruditus in omni sapientia Aegyptiorum Moyses probavit ista: sed illam sapientiam detrimentum et stultitiam judicavit, et aversus ab ea, intimo Deum quaesivit affectu; ideoque vidit, interrogavit, audivit loquentem. Quis magis sapiens quam ille quem docuit Deus, qui omnem sapientiam Aegyptiorum, omnesque artium potentias operis sui virtute evacuavit (Exod. III, 1 et seq.) ? Non hic incognita pro cognitis habebat, hisque temere assentiebatur: quae duo in hoc maxime naturali atque honesto loco vitanda discant, qui sibi nec contra naturam esse, nec turpe judicant saxa adorare, et a simulacris auxilium petere, quae nihil sentiant.
 
 
-[0060A] {#pl.16.0060a}
+[60A] {#pl.16.60a}
 124. Quanto igitur excelsior virtus est sapientia, tanto magis enitendum arbitror, ut assequi eam possimus. Itaque ne quid contra naturam, ne quid turpe atque indecorum sentiamus, duo haec, id est, et tempus et diligentiam ad considerationem rerum examinandi gratia referre debemus. Nihil est enim quo magis homo caeteris animantibus praestet, quam quod rationis est particeps, causas rerum requirit, generis sui auctorem investigandum putat, in cujus potestate vitae necisque nostrae potestas sit, qui mundum hunc suo nutu regat, cui sciamus rationem esse reddendam nostrorum actuum. Nihil est enim quod magis proficiat ad vitam honestam, quam ut credamus eum jadicem futurum, quem et occulta non fallant, et indecora offendant, et honesta delectent.
 
 
-[0060B] {#pl.16.0060b}
+[60B] {#pl.16.60b}
 125. Omnibus igitur hominibus inest secundum naturam humanam verum investigare, quae 34 nos ad studium cognitionis et scientiae trahit, et inquirendi infundit cupiditatem. In quo excellere universis pulchrum videtur, sed pancorum est assequi: qui volvendo cogitationes, consilia examinando, non mediocrem impendunt laborem; ut ad illud beate honesteque vivendum pervenire possint, atque operibus appropinquare. Non enim qui dixerit, inquit, mihi: Domine, Domine, intrabit in regnum coelorum, sed qui fecerit ea quae dico (Matth. VII, 21) . Nam studia scientiae sine factis, haud scio an etiam involvant magis.
 
 ### CAPUT XXVII.
 CAPUT XXVII.
 
 
-[0060C] {#pl.16.0060c}
+[60C] {#pl.16.60c}
 Primum officii fontem esse prudentiam, ex qua derivatae tres aliae virtutes, ita cum ea atque inter se connexae sunt, ut ab invicem divelli ac separari nequeant.
 126. Primus igitur Officii fons 126 prudentia est. Quid enim tam plenum officii, quam deferre Auctori studium atque reverentiam? Qui tamen fons et in virtutes derivatur caeteras; neque enim potest justitia sine prudentia esse, cum examinare quid justum, quidve injustum sit, non mediocris prudentiae sit; summus in utroque error. Qui enim justum judicat injustum, injustum vero justum, exsecrabilis apud Deum. Ut quid abundant 127 justitiae imprudenti? Salomon ait (Prov. XVII, 15, 16) . Neque iterum prudentia sine justitia est; pietas enim in Deum initium intellectus. Quo advertimus illud ab hujus saeculi translatum magis quam inventum sapientibus; quia pietas fundamentum est omnium virtutum.
 
 
-[0060D] {#pl.16.0060d}
+[60D] {#pl.16.60d}
 127. Justitiae 128 autem pietas est prima in Deum, secunda in patriam, tertia in parentes, item in omnes: quae et ipsa secundum naturae est magisterium. Siquidem ab ineunte aetate ubi primum sensus infundi coeperit, vitam amamus tamquam Dei munus, patriam, parentesque diligimus, deinde aequales quibus sociari cupimus. Hinc charitas nascitur, quae alios sibi praefert, non quaerens quae sua sunt, in quibus est principatus justitiae.
 
 
-[0061A] {#pl.16.0061a}
+[61A] {#pl.16.61a}
 128. Omnibus quoque animantibus innascitur, 129 primum salutem tueri, cavere quae noceant, expetere quae prosint, ut pastum, ut latibula quibus se a periculo, imbribus, sole defendant, quod est prudentiae. Succedit quoque ut omnium genera animantium congregabilia natura sint: primo generis sui ac formae consortibus, tum etiam caeteris; ut videmus boves armentis, 130 equos gregibus, et maxime pares paribus delectari: cervos quoque cervis, et plerumque 35 hominibus adjungi. Jam de procreandi studio et sobole, vel etiam generantium amore, quid loquar, in quo est forma justitiae praecipua?
 
 
-[0061B] {#pl.16.0061b}
+[61B] {#pl.16.61b}
 129. Liquet igitur et has, et reliquas cognatas sibi esse virtutes. Siquidem et fortitudo (23, quaest. 3, c. Fortitudo) quae vel in bello tuetur a barbaris patriam, vel domi defendit infirmos, vel a latronibus socios, plena sit justitiae: et scire quo consilio defendat atque adjuvet, captare etiam temporum et locorum opportunitates, prudentiae ac modestiae sit: et temperantia ipsa sine prudentia modum scire non possit: opportunitatem noscere, et secundum mensuram reddere, sit justitiae: et in omnibus istis magnanimitas necessaria sit, et quaedam fortitudo mentis, plerumque et corporis; ut quis quod velit, possit implere.
 
 ### CAPUT XXVIII.
 CAPUT XXVIII.
 
 
-[0061C] {#pl.16.0061c}
+[61C] {#pl.16.61c}
 Societatem constare justitia et beneficentia: illius partes duas ultionem et privatam possessionem a Christianis non agnosci: quod vero de rerum communitate ac mutuo auxilio tradunt Stoici, hoc eos e Scripturis sacris mutuatos esse. Quantus justitiae splendor, et quinam scopuli accessum ad illam praepediant.
 130. Justitia 131 igitur ad societatem generis humani, et ad communitatem refertur. Societatis enim ratio dividitur in duas partes, justitiam et beneficentiam, quam eamdem liberalitatem et benignitatem vocant: justitia mihi excelsior videtur, liberalitas gratior: illa censuram tenet, ista bonitatem.
 131. Sed 132 primum ipsum quod putant philosophi justitiae munus, apud nos excluditur. Dicunt enim illi eam primam esse justitiae formam, ut nemini quis noceat, nisi lacessitus injuria: quod Evangelii auctoritate vacuatur (Luc. IX, 56) ; vult enim Scriptura, ut sit in nobis spiritus Filii hominis, qui venit conferre gratiam, non inferre injuriam.
 
 
-[0062A] {#pl.16.0062a}
+[62A] {#pl.16.62a}
 132. Deinde formam justitiae putaverunt, ut quis 133 communia, id est, publica pro publicis habeat, privata pro suis. Ne hoc quidem secundum naturam, natura enim omnia omnibus in commune profudit. Sic enim Deus generari jussit omnia 134 ut pastus omnibus communis esset, et terra foret omnium quaedam communis possessio. Natura igitur jus commune generavit, usurpatio jus fecit privatum. Quo in loco aiunt 135 placuisse Stoicis, quae in terris gignantur, omnia ad usus hominum creari: homines autem hominum causa esse generatos; ut ipsi inter se aliis alii prodesse possint.
 
 
-[0062B] {#pl.16.0062b}
+[62B] {#pl.16.62b}
 133. Unde hoc, nisi de nostris Scripturis dicendum assumpserunt? Moyses enim scripsit, quia dixit Deus: Faciamus hominem ad imaginem nostram et secundum similitudinem, et habeat potestatem piscium maris, et volatilium coeli, et pecorum, 36 et omnium repentium super terram (Gen. I, 26) . Et David ait: Omnia subjecisti sub pedibus ejus, oves et boves universas, insuper et pecora campi: volucres coeli, et pisces maris (Psal. VIII, 8, 9) . Ergo omnia subjecta esse homini de nostris didicerunt, et ideo censent propter hominem esse generata.
 134. Hominem quoque hominis causa generatum esse in libris Moysi reperimus, dicente Domino: Non est bonum esse hominem solum, faciamus ei adjutorium simile sibi (Gen II, 18) . Ad adjumentum ergo mulier data est viro, quae generaret; ut homo homini adjumento foret. Denique antequam mulier formaretur, dictum est de Adam: Non est inventus adjutor similis illi (Ibid., 20) ; adjumentum enim homo nisi de homine habere non poterat. Ex omnibus igitur animantibus nullum animal simile, et ut absolute dicamus, nullus adjutor hominis inventus est: muliebris igitur sexus adjutor exspectabatur.
 
 
-[0062C] {#pl.16.0062c}
+[62C] {#pl.16.62c}
 135. 136 Ergo secundum Dei voluntatem, vel naturae copulam, invicem nobis esse auxilio debemus, certare officiis, velut in medio omnes utilitates ponere, et ut verbo Scripturae utar, adjumentum ferre alter alteri, vel studio, vel officio, vel pecunia, vel operibus, vel quolibet modo; ut inter nos societatis augeatur gratia. Nec quisquam ab officio vel 137 periculi terrore revocetur: sed omnia sua ducat, vel adversa vel prospera. Denique sanctus Moyses pro populo patriae bella suscipere gravia non reformidavit, nec regis potentissimi trepidavit arma, nec barbaricae immanitatis expavit ferociam: sed abjecit salutem suam, ut plebi redderet libertatem.
 
 
-[0063A] {#pl.16.0063a}
+[63A] {#pl.16.63a}
 136. 138 Magnus itaque justitiae splendor, quae aliis potius nata quam sibi, communitatem et societatem nostrane adjuvat: 139 excelsitatem tenet; ut suo judicio omnia subjecta habeat, opem aliis ferat, pecuniam conferat, officia non abnuat, pericula suscipiat aliena.
 
 
-[0063B] {#pl.16.0063b}
+[63B] {#pl.16.63b}
 137. Quis non cuperet hanc virtutis arcem tenere, 140 nisi prima avaritia infirmaret atque inflecteret tantae virtutis vigorem? Etenim dum augere opes, aggregare pecunias, occupare terras possessionibus cupimus, praestare divitiis; justitiae formam exuimus, beneficentiam communem amisimus. Quomodo enim potest justus esse, qui studet eripere alteri, quod sibi quaerat?
 138. Potentiae 141 quoque cupiditas, formam justitiae virilem effeminat? Quomodo enim potest pro aliis intervenire, qui alios sibi subjicere conatur: et infirmo adversus potentes opem ferre, qui ipse gravem libertati affectat potentiam?
 
@@ -635,125 +634,125 @@ Societatem constare justitia et beneficentia: illius partes duas ultionem et pri
 CAPUT XXIX.
 
 
-[0063C] {#pl.16.0063c}
+[63C] {#pl.16.63c}
 Justitiam in bello etiam atque ipsis hostibus servari oportere Moysis ac Elisaei exemplis ostenditur: ab Hebraeis mutuo veteres accepisse, ut hostes appellarent nomine molliori: denique justitiae fundamentum in fide esse, ac formam in Ecclesia.
 139. Quanta autem justitia sit ex hoc intelligi potest, quod nec locis, nec personis, nec temporibus excipitur, quae etiam 142 hostibus reservatur; ut si constitutus sit cum hoste aut locus aut dies praelio, adversus justitiam putetur aut loco praevenire, aut tempore. Interest enim utrum aliquis pugna aliqua et conflictu gravi capiatur, 143 an superiore gratia, vel aliquo eventu. Siquidem vehementioribus hostibus et infidis, et his qui amplius laeserint, vehementior refertur ultio; ut de Madianitis qui per mulieres suas plerosque peccare fecerant ex plebe Judaeorum, unde et Dei in populum patrum iracundia effusa est. Et ideo factum est ut nullum Moyses victor superesse pateretur (Num. XXXI, 3 et seq.) : Gabaonitas autem qui fraude magis quam bello tentaverant plebem patrum, non expugnaret Jesus; sed conditionis impositae afficeret injuria (Josue IX, 20 et seq.) . Syros vero Elisaeus, quos obsidentes in civitatem induxerat, momentanea caecitate percussos, ut quo ingrederentur videre non possent, volenti regi Israel percutere non acquiesceret dicens: Non percuties quos non captivasti in lancea et in gladio tuo: pone eis panem et aquam, ut manducent et bibant, et remittantur et eant ad dominum suum (IV Reg. VI, 14 et seq.) ; ut humanitate provocati gratiam repraesentarent. Denique postea in terram Israel venire piratae Syriae destiterunt.
 
 
-[0064A] {#pl.16.0064a}
+[64A] {#pl.16.64a}
 140. Si ergo etiam in bello justitia valet, quanto magis in pace servanda est? Et hanc gratiam propheta his detulit, qui ad eum corripiendum venerant. Sic enim legimus, quod in obsidionem ejus miserat rex Syriae exercitum suum, cognito quod Elisaeus esset, qui consiliis et 144 argumentationibus ejus obviaret omnibus. Quem videns exercitum Giezi servus prophetae, de salutis periculo trepidare coepit. Cui dixit propheta: Noli timere, quoniam plures nobiscum sunt, quam cum illis. Et rogante propheta ut aperirentur oculi servo suo, aperti sunt. Et vidit itaque Giezi totum montem equis repletum et curribus in circuitu Elisaei. Quibus descendentibus ait propheta: Percute, Deus, caecitate exercitum Syriae. Quo impetrato, dixit ad Syros: Venite post me, et ducam vos ad hominem quem quaeritis. Et viderunt Elisaeum, quem corripere gestiebant: et videntes, tenere non poterant. Liquet 38 igitur etiam in bello fidem et justitiam servari oportere, nec illud decorum esse posse, si violetur fides.
 
 
-[0064C] {#pl.16.0064c}
+[64C] {#pl.16.64c}
 141. Denique etiam 145 adversarios molli veteres appellatione nominabant, ut peregrinos vocarent; hostes enim antiquo ritu peregrini dicebantur. Quod aeque etiam ipsum de nostris assumptum dicere possumus; adversarios enim suos Hebraei Allophylos, hoc est, alienigenas Latino appellabant vocabulo. Denique in libro Regnorum primo sic legimus: Et factum est in diebus illis, convenerunt alienigenae in pugnam ad Israel (I Reg. IV, 1) .
 142. 146 Fundamentum ergo est justitiae fides; justorum enim corda meditantur fidem: et qui se justus accusat, justitiam supra fidem collocat; nam tunc justitia ejus apparet, si vera fateatur. Denique et Dominus per Esaiam: Ecce, inquit, mitto lapidem in fundamentum Sion (Esai. XXVIII, 18) , id est, Christum in fundamenta Ecclesiae. Fides enim omnium, Christus: Ecclesia autem quaedam forma justitiae est. Commune jus omnium: 147 in commune orat, in commune operatur, in commune tentatur. Denique qui se ipsum sibi abnegat; ipse justus, ipse dignus Christo est. Ideo et Paulus fundamentum posuit Christum (I Cor. III, 11) , ut supra eum opera justitiae locaremus; quia fides fundamentum est: in operibus autem aut malis iniquitas, aut bonis justitia est.
 
 ### CAPUT XXX.
 
 
-[0065A] {#pl.16.0065a}
+[65A] {#pl.16.65a}
 CAPUT XXX.
 De beneficentia et ejus partibus benevolentia et liberalitate: quomodo illae simul jungendae sint; quaenamve adjuncta, ut liberalitatem cum laude ac merito quis exerceat, requirantur?
 143. Sed jam de beneficentia loquamur, quae dividitur etiam ipsa in benevolentiam et liberalitatem. Ex his igitur duobus constat beneficentia, ut sit perfecta. Non enim satis est bene velle (Dist. 86, c. Non satis) , sed etiam bene facere: nec satis est iterum bene facere, nisi id ex bono fonte, hoc est, bona voluntate proficiscatur: Hilarem enim datorem diligit Deus (II Cor. IX, 7) . Nam si invitus facias, quae tibi merces est? Unde Apostolus generaliter: Si volens hoc ago, mercedem habeo: si invitus, dispensatio mihi credita est (I Cor. IX, 17) . In Evangelio quoque multas disciplinas accepimus justae liberalitatis.
 
 
-[0065B] {#pl.16.0065b}
+[65B] {#pl.16.65b}
 144. Pulchrum est igitur bene velle, et eo largiri consilio, 148 ut prosis, non ut noceas. Nam si luxurioso ad luxuriae effusionem, adultero ad mercedem adulterii largiendum putes; non est beneficentia ista, ubi nulla est benevolentia. Officere enim istud est, non prodesse alteri, si 39 largiaris ei qui conspiret adversus patriam, qui congregare cupiat tuo sumptu perditos, qui impugnent Ecclesiam. Non est haec probabilis liberalitas, si adjuves eum qui adversus viduam et pupillos gravi decernit jurgio, aut vi aliqua possessiones eorum eripere conatur.
 
 
-[0065C] {#pl.16.0065c}
+[65C] {#pl.16.65c}
 145. Non probatur largitas, 149 si quod alteri largitur, alteri quis extorqueat: si injuste quaerat, et juste dispensandum putet; nisi forte ut ille Zacchaeus (Luc. XIX, 8) , reddas prius quadruplum ei quem fraudaveris: et gentilitatis vitia fidei studio et credentis operatione compenses. Fundamentum igitur habeat liberalitas tua.
 146. Hoc primum quaeritur, ut cum fide conferas, fraudem non facias oblatis; ne dicas te plus conferre, et minus conferas. Quid enim opus est dicere? Fraus promissi est: in tua potestate est largiri quod velis. Fraus fundamentum solvit, et opus corruit. Numquid Petrus ita indignatione efferbuit, ut Ananiam exstingui vellet, vel uxorem ejus (Act. V, 3 et seq.) ? Sed exemplo eorum noluit perire caeteros.
 
 
-[0066A] {#pl.16.0066a}
+[66A] {#pl.16.66a}
 147. Nec illa perfecta est liberalitas, 150 si jactantiae causa magis quam misericordiae largiaris. Affectus tuus nomen imponit operi tuo: quomodo a te proficiscitur, sic aestimatur. Vides quam moralem judicem habeas. Te consulit, quomodo opus tuum suscipiat, mentem tuam prius interrogat. Nesciat, inquit, sinistra tua, quid faciat dextera tua (Matth. VI, 3) . Non de corpore loquitur, sed etiam unanimus tuus, frater tuus quod facis nesciat; ne dum hic mercedem quaeris jactantiae, illic remunerationis fructum amittas. Perfecta autem est liberalitas, ubi silentio quis tegit opus suum, et necessitatibus singulorum occulte subvenit: quem laudat os pauperis, et non labia sua.
 
 
-[0066B] {#pl.16.0066b}
+[66B] {#pl.16.66b}
 148. Deinde 151 perfecta liberalitas (Dist. 86, c. Non satis, § Perfecta liberalitas) fide, causa, loco, tempore commendatur; ut primum opereris circa domesticos fidei. Grandis culpa si, sciente te, fidelis egeat: si scias eum sine sumptu esse, 152 famem tolerare, aerumnam perpeti, qui praesertim egere erubescat: si in causam ceciderit aut captivitatis suorum, aut calumniae, et non adjuves: si sit in carcere, et poenis, et suppliciis propter debitum aliquod justus excrucietur (nam etsi omnibus debetur misericordia, tamen justo amplius) si tempore afflictionis suae nihil a te impetret: si tempore periculi quo rapitur ad mortem, plus apud te pecunia tua valeat, quam vita morituri. De quo pulchre Job dixit: Benedictio perituri in me veniat (Job. XXIX, 13) .
 
 
-[0066C] {#pl.16.0066c}
+[66C] {#pl.16.66c}
 149. Personarum quidem Deus acceptor non est, quia novit omnia. Nos autem omnibus quidem debemus misericordiam: sed quia plerique fraude eam quaerunt, et affingunt aerumnam; 40 ideo ubi causa manifestatur, persona cognoscitur, tempus urget, largius se debet profundere misericordia. Non enim avarus Dominus est, ut plurimum quaerat. Beatus quidem qui dimittit omnia, et sequitur eum: sed et ille beatus est, 153 qui quod habet, ex affectu facit. Denique duo aera viduae illius divitum muneribus praetulit (Luc. XXI, 3) ; quia totum illa quod habuit, contulit: illi autem ex abundantia partem exiguam contulerunt. Affectus igitur divitem collationem aut pauperem facit, et pretium rebus imponit. Caeterum Dominus non vult simul 154 effundi opes, sed dispensari (Dist. 86, c. Dominus non vult) : nisi forte ut Elisaeus boves suos occidit, et pavit pauperes ex eo quod habuit (III Reg. XIX, 21) ; ut nulla cura teneretur domestica, sed relictis omnibus, in disciplinam se propheticam daret.
 
 
-[0067A] {#pl.16.0067a}
+[67A] {#pl.16.67a}
 150. Est etiam illa probanda liberalitas (Dist. 86, c. Est probanda) , 155 ut proximos seminis tui non despicias, si egere cognoscas. Melius est enim ut ipse subvenias tuis, quibus pudor est ab aliis sumptum deposcere, aut alicui postulare subsidium necessitati: non tamen ut illi ditiores eo fieri velint, quod tu potes conferre inopibus; causa enim praestat, non gratia. Neque enim propterea te Domino dicasti, ut tuos divites facias: sed ut vitam tibi perpetuam fructu boni operis acquiras, et pretio miserationis peccata redimas tua. Putant se parum poscere? Pretium tuum quaerunt, vitae tuae fructum adimere contendunt, 156 et se juste facere putant. Et accusat quod eum divitem non feceris, cum te ille velit aeternae vitae fraudare mercede.
 
 
-[0067B] {#pl.16.0067b}
+[67B] {#pl.16.67b}
 151. Consilium prompsimus, auctoritatem petamus. Primum neminem debet pudere, si ex divite pauper fiat, dum largitur pauperi; quia Christus pauper factus est, cum dives esset, ut omnes sua inopia ditaret. Dedit regulam quam sequamur, ut bona ratio sit exinaniti patrimonii; si quis pauperum famem repulit, inopiam sublevavit. Unde et consilium in hoc do, Apostolus dicit: Hoc enim vobis utile est, ut Christum imitemini (II Cor. VIII, 10) . Consilium bonis datur, correptio errantes coercet. Denique quasi bonis dicit: Quia non tantum facere, sed et velle coepistis ab anno praeterito (Ibid.) . Perfectorum utrumque est, non pars. Itaque docet et liberalitatem sine benevolentia, et benevolentiam sine liberalitate non esse perfectam. Unde ad perfectum hortatur, dicens: Nunc ergo et facere consummate, ut quemadmodum prompta est in vobis voluntas faciendi, ita sit et perficiendi ex eo quod habetis. Si enim voluntas prompta est, secundum id quod habet, acceptum est, non secundum quod non habet. Non enim ut aliis refectio sit, vobis autem angustia: sed ex aequalitate in hoc tempore, vestra abundantia ad illorum inopiam, ut illorum abundantia sit ad 41 vestram inopiam; ut fiat aequalitas, sicut scriptum est: Qui multum, non abundavit: et qui modicum, non minoravit (Ibid., 11 et seq.) .
 
 
-[0068A] {#pl.16.0068a}
+[68A] {#pl.16.68a}
 152. Advertimus quemadmodum et benevolentiam, et liberalitatem, et modum comprehendit, et fructum, atque personas. Ideo modum quia imperfectis dabat consilium, non enim patiuntur angustias, nisi imperfecti. 157 Sed et si quis Ecclesiam nolens gravare in sacerdotio aliquo constitutus aut ministerio, non totum quod habet, conferat; sed operetur cum honestate quantum officio sat est, non mihi imperfectus videtur. Et puto quod hic augustiam non animi, sed rei familiaris dixerit.
 
 
-[0068B] {#pl.16.0068b}
+[68B] {#pl.16.68b}
 153. De personis autem puto dictum: Ut vestra abundantia sit ad illorum inopiam, et illorum abundantia ad vestram inopiam; id est, ut populi abundantia sit bonae operationis ad illorum sublevandam alendi inopiam: et illorum abundantia spiritalis adjuvet in plebe inopiam meriti spiritalis, et conferat ei gratiam.
 154. Unde exemplum optimum posuit: Qui multum, non abundavit: et qui modicum, non minuit. bene hortatur ad officium misericordiae omnes homines istud exemplum; quoniam et qui plurimum auri possidet, non abundat; quia nihil est quidquid in hoc saeculo est: et qui exiguum habet, non minuit; quia nihil est, quod amittit. Res sine dispendio est, quae tota dispendium est.
 
 
-[0068C] {#pl.16.0068c}
+[68C] {#pl.16.68c}
 155. Est etiam sic intellectus bonus: Qui plurimum habet, et si non donat, non abundat; quia quantumvis acquirat, eget semper, qui plus concupiscit: et qui exiguum habet, non minuit; quia non multum est quod pauperem pascit. Similiter ergo et ille pauper qui confert spiritalia pro pecuniariis, et si plurimum habeat gratiae, non abundat; non enim onerat gratia, sed allevat mentem.
 156. Sed etiam sic potest intelligi: Non abundas, o homo. Quantum est enim quod accepisti, etsi tibi multum est? Joannes quo nemo major est inter natos mulierum, inferior tamen erat eo, qui minor est in regno coelorum.
 
 
-[0069A] {#pl.16.0069a}
+[69A] {#pl.16.69a}
 157. Potest et sic: Non abundat Dei gratia corporaliter, quia spiritalis est. Quis potest ejus aut magnitudinem aut latitudinem comprehendere, quam non videt? Fides si fuerit sicut granum sinapis, montes transferre potest, et non tibi datur ultra granum sinapis. Si abundet in te gratia 158 , non est verendum ne mens tua tanto munere incipiat extolli; quia multi sunt qui ab altitudine cordis sui gravius corruerunt, quam si nullam habuissent Domini gratiam? Et qui parum habet, non minuit; quia non est corporeum ut dividatur: et quod parum videtur habenti, plurimum est cui nihil deest.
 42 158. Consideranda 159 etiam in largiendo (Dist. 86, c. Consideranda) aetas atque debilitas, nonnumquam etiam verecundia, quae ingenuos prodit natales; ut senibus plus largiaris, qui sibi labore jam non queunt victum quaerere. Similiter et debilitas corporis, et haec juvanda promptius. Tum si quis ex divitiis cecidit in egestatem: et maxime si non vitio suo, sed aut latrociniis, aut proscriptione, aut calumniis, quae habebat, amisit.
 
 
-[0069B] {#pl.16.0069b}
+[69B] {#pl.16.69b}
 159. Sed forte dicat aliquis: Caecus uno loco sedet et praeteritur, et juvenis validus frequenter accipit. Et verum est, quia obrepit per importunitatem. Non est illud judicii, sed taedii. Nam et Dominus ait in Evangelio (Luc, XI, 8) de eo qui jam clauserat ostium suum, si quis ostium ejus procacius pulset, quia surgit et dat illi propter importunitatem.
 
 ### CAPUT XXXI.
 CAPUT XXXI.
 
 
-[0069C] {#pl.16.0069c}
+[69C] {#pl.16.69c}
 Acceptum beneficium largiori manu remetiendum terrae praecipitur exemplo: nec non adductus ad eamdem rem Salomonis de convivio locus, postea spiritali sensu exponitur.
 160. Pulchrum quoque est propensiorem ejus haberi rationem, qui tibi aut 160 beneficium aliquod, aut munus contulit, si ipse in necessitatem incidit. Quid enim tam contra officium, quam non reddere quod acceperis? Nec mensura pari, sed uberiore reddendum arbitror, et 161 usum pensare beneficii; ut et tu subvenias, quantum ejus aerumnam repellas. Etenim superiorem non esse in referendo 162 quam in conferendo beneficio, hoc est minorem esse, quoniam qui prior contulit, tempore superior est, humanitate prior.
 
 
-[0069D] {#pl.16.0069d}
+[69D] {#pl.16.69d}
 161. Unde imitanda nobis est in hoc quoque natura terrarum, quae susceptum semen multiplicatiori solet numero reddere quam acceperit. Ideo tibi scriptum est: Sicut agricultura est homo insipiens, et tamquam vinea homo egens sensu. Si reliqueris eum, desolabitur (Prov. XXIV, 30, 31) . Sicut agricultura ergo etiam sapiens, ut tamquam fenerata sibi majore mensura semina suscepta restituat. Terra ergo aut spontaneos fructus germinat, aut creditos uberiore cumulo refundit ac reddit. Utrumque debes quodam haereditario usu parentis, ne relinquaris sicut in foecundus ager. Esto tamen ut aliquis excusare possit 163 quod non dederit, quomodo excusare potest quod non reddiderit? 164 Non dare cuiquam vix licet, non reddere vero non licet.
 
 
-[0070A] {#pl.16.0070a}
+[70A] {#pl.16.70a}
 162. Ideo pulchre Salomon ait: Si sederis coenare ad mensam potentis, sapienter intellige ea quae apponuntur tibi: et mitte manum tuam sciens quod oportet te talia praeparare. Si autem insatiabilis es, 43 noli concupiscere escas ejus; haec enim obtinent 165 vitam fallacem (Prov. XXIII, 1 et seq.) . Quas nos imitari cupientes sententias, scripsimus. Conferre gratiam bonum est: at qui referre nescit, durissimus. Humanitatis exemplum ipsa terra suggerit. Spontane os fructus ministrat quos non severis, multiplicatum quoque reddit quod acceperit. Negare tibi pecuniam numeratam non licet, quomodo licet acceptam non referre gratiam? 166 In proverbiis quoque habes, quod ita plurimum redhibitio ista gratiae apud Deum consuevit valere, ut etiam in die ruinae inveniat gratiam quando possunt praeponderare peccata. Et quid aliis utar exemplis, cum Dominus ipse remunerationem uberiorem sanctorum meritis in Evangelio polliceatur, atque exhortetur ut operemur bonum opus, dicens: Dimittite et dimittetur vobis; date et dabitur vobis; 167 mensuram bonam, commotam, supereffluentem dabunt in sinum vestrum (Luc. VI, 37, 38) ?
 
 
-[0070C] {#pl.16.0070c}
+[70C] {#pl.16.70c}
 163. Itaque et illud convivium Salomonis non de cibis, sed de operibus est bonis. Quo enim melius epulantur animi, quam bonis factis? Aut quid aliud tam facile potest justorum explere mentes, quam boni operis conscientia? Qui autem jucundior cibus, quam facere voluntatem Dei? Quem cibum sibi solum Dominus abundare memoravit, sicut scriptum est in Evangelio: Meus cibus est, ut faciam voluntatem Patris mei qui est in coelo (Joan. IV. 34) .
 
 
-[0070D] {#pl.16.0070d}
+[70D] {#pl.16.70d}
 164. Hoc cibo delectemur, de quo ait Propheta: Delectare in Domino (Psal. XXXVI, 4) . Hoc cibo delectantur; qui superiores delectationes mirabili ingenio comprehenderunt, qui possunt scire qualis sit illa munda et intelligibilis mentis delectatio. Edamus ergo panes sapientiae; et saturemur in verbo Dei; quia non in solo pane, sed in omni verbo Dei vita est hominis facti ad imaginem Dei. De poculo vero satis expresse dicit sanctus Job: Sicut terra exspectans pluviam, sic et isti sermones meos (Job. XXIX, 23) .
 
 ### CAPUT XXXII.
 
 
-[0071A] {#pl.16.0071a}
+[71A] {#pl.16.71a}
 CAPUT XXXII.
 Praemisso quid gratiae ob memorati convivii fercula sit referendum, variae reddendi beneficii rationes recensetur; ubi et de benevolentiae laude, effectis atque ordine disseritur.
 165. Pulchrum est ergo ut divinarum Scripturarum humescamus alloquio, et quasi ros sic in nos Dei verba descendant. Cum igitur sederis ad illam mensam potentis, intellige quis sit iste potens: et in paradiso delectationis positus, atque in convivio sapientiae locatus, considera quae apponuntur tibi. Scripura divina convivium sapientiae est: singuli libri singula sunt fercula. 44 Intellige prius quae habeant ferculorum dapes, et tunc mitte manum; ut ea quae legis vel quae accipis a Domino Deo tuo, operibus exsequaris, et collatam in te gratiam officiis repraesentes: ut Petrus et Paulus, qui evangelizando vicem quamdam largitori muneris reddiderunt, ut possent singuli dicere: Gratia autem Dei sum quod sum, et gratia ejus egena in me non fuit: sed abundantius illis omnibus laboravi (I Cor. XV, 10) .
 
 
-[0071C] {#pl.16.0071c}
+[71C] {#pl.16.71c}
 166. Alius ergo fructum accepti beneficii, ut aurum auro, argentum argento rependit: alius laborem, alius, haud scio an etiam locupletius, 168 solum restituit affectum. Quid enim si reddendi nulla facultas suppetit? In beneficio referendo plus animus quam census operatur: magisque praeponderat benevolentia, quam possibilitas referendi muneris. Gratia enim in eo ipso quod habetur, refertur. Magna igitur benevolentia, quae etiam si nihil conferat, plus exhibet: et cum in patrimonio nihil habeat, largitur pluribus; idque facit sine ullo sui dispendio, et lucro omnium. Et ideo praestat benevolentia supra ipsam liberalitatem. Ditior haec moribus, quam illa muneribus; plures enim sunt qui indigent beneficio, quam qui abundant.
 
 
-[0072A] {#pl.16.0072a}
+[72A] {#pl.16.72a}
 167. Est autem benevolentia etiam conjuncta liberalitati, a qua ipsa liberalitas proficiscitur, cum largitatis affectum sequitur largiendi usus: et separata atque discreta. Ubi enim deest liberalitas, benevolentia manet, communis quaedam parens omnium, quae amicitiam connectit et copulat: 169 in consiliis fidelis, in prosperis laeta, in tristibus moesta; ut unusquisque benevolentis se magis quam sapientis credat consilio: ut David cum esset prudentior, Jonathae tamen junioris consiliis acquiescebat. 170 Tolle ex usu hominum benevolentiam, tamquam solem e mundo tuleris, ita erit; quia sine ea usus hominum esse non potest 171 ut peregrinanti monstrare viam, revocare errantem, 172 deferre hospitium, (non igitur mediocris virtus, de qua sibi plaudebat Job dicens (Job. XXXI, 32) : Foris autem non habitabat hospes, janua mea omni venienti patebat ) aquam de aqua profluenti dare, lumen de lumine accendere. Benevolentia itaque in his est omnibus, tamquam fons aquae reficiens sitient em, et tamquam lumen quod etiam in aliis luceat, nec illis desit, qui de suo lumine aliis lumen accenderint.
 
 
-[0072B] {#pl.16.0072b}
+[72B] {#pl.16.72b}
 168. Est etiam illa benevolentiae liberalitas, ut si quod habes debitoris chirographum, scindens restituas, nihil a debitore consecutus debiti. Quod exemplo sui facere nos debere Job sanctus admonet (Ibid., 35 et seq.) . Nam qui habet, non mutuatur: qui non habet, non liberat syngrapham. Quid igitur etiam si ipse non exigas, avaris haeredibus reservas, quam potes cum benevolentiae laude sine damno pecuniae repraesentare?
 
 
-[0072C] {#pl.16.0072c}
+[72C] {#pl.16.72c}
 45 169. Atque ut plenius discutiamus; 173 benevolentia a domesticis primum profecta personis, id est, a filiis, parentibus, fratribus, per conjunctionum gradus in civitatum pervenit ambitum, et de paradiso egressa mundum replevit. Denique cum in viro et femina benevolentem Deus posuisset affectum, dixit: Erunt ambo in una carne (Gen. II, 24) , et in uno spiritu. Unde se Eva serpenti credidit; quoniam quae benevolentiam acceperat, esse malevolentiam non opinabatur.
 
 ### CAPUT XXXIII.
@@ -762,21 +761,21 @@ Benevolentiam in Ecclesia maxime, et earumdem aut affinium virtutum hominibus pe
 170. Augetur benevolentia coetu 174 Ecclesiae, fidei consortio, initiandi societate, percipiendae gratiae necessitudine, mysteriorum communione. Haec enim etiam appellationes necessitudinum, reverentiam filiorum, auctoritatem et pietatem patrum, germanitatem fratrum sibi vindicant. Multum igitur ad cumulandam spectat benevolentiam necessitudo gratiae.
 
 
-[0073A] {#pl.16.0073a}
+[73A] {#pl.16.73a}
 171. Adjuvant etiam parium 175 studia virtutum. Siquidem benevolentia etiam morum facit similitudinem. Denique Jonathas filius regis imitabatur sancti David mansuetudinem, propter quod diligebat eum (I. Reg. XIX, 2 et seq.) . Unde et illud: Cum sancto sanctus eris (Psal. XVII, 26) , non solum ad conversationem, sed etiam ad benevolentiam derivandum videtur. Nam utique et filii Noe simul habitabant, et non erat in his morum concordia (Gen. IX, 22 et seq.) . Habitabant etiam in domo patria Esau et Jacob, sed discrepabant (Gen. XXV, 27) . Non enim erat benevolentia inter eos, quae sibi praeferret alterum: sed magis contentio, quae praeriperet benedictionem (Gen. XXVII, 14 et seq.) . Nam cum alter praedurus, alter mansuetus esset, inter dispares mores, et studia compugnantia, benevolentia esse non poterat. Adde quia sanctus Jacob paternae degenerem domus virtuti praeferre non poterat.
 
 
-[0073B] {#pl.16.0073b}
+[73B] {#pl.16.73b}
 172. Nihil autem tam 176 consociabile, quam cum aequitate justitia: quae velut compar et socia 46 benevolentiae, facit ut eos quos pares nobis credimus, diligamus. Habet autem in se benevolentia, etiam fortitudinem; nam cum amicitia ex benevolentiae fonte procedat, non dubitat pro amico gravia vitae sustinere pericula: Et si mala mihi, inquit, evenerint per illum, sustineo (Eccli. XXII, 31) .
 
 ### CAPUT XXXIV.
 
 
-[0073C] {#pl.16.0073c}
+[73C] {#pl.16.73c}
 CAPUT XXXIV.
 
 
-[0074A] {#pl.16.0074a}
+[74A] {#pl.16.74a}
 Alia nonnulla benevolentiae commoda memorantur.
 173. Benevolentia etiam gladium iracundiae extorquere consuevit. Benevolentia facit ut amici vulnera utilia quam voluntaria inimici oscula sint (Prov. XXVII, 6) . 177 Benevolentia facit, ut unus fiat ex pluribus; quoniam si plures amici sint, unus fiunt, in quibus unus spiritus et una sententia est. Simul advertimus etiam 178 correptiones in amicitia gratas esse, quae aculeos habent, dolorem non habent. Compungimur enim censoriis sermonibus, sed benevolentiae delectamur sedulitate.
 174. Ad summam, non 179 omnibus eadem semper officia debentur, nec personarum semper, sed plerumque causarum et temporum praelationes sunt, ut vicinum quis interdum magis quam fratrem adjuverit. Quoniam et Salomon dicit: Melior vicinus in proximo, quam frater longe habitans (Ibid., 10) . Et ideo plerumque amici se benevolentiae quisque committit, quam fratris necessitudini. Tantum valet benevolentia, ut plerumque pignora vincat naturae.
@@ -784,155 +783,155 @@ Alia nonnulla benevolentiae commoda memorantur.
 ### CAPUT XXXV.
 
 
-[0074B] {#pl.16.0074b}
+[74B] {#pl.16.74b}
 CAPUT XXXV.
 De fortitudine quae dividitur in bellicam atque domesticam: primam sine justitia et prudentia virtutem non esse: alteram maxime in tolerantia esse positam.
 175. Satis copiose justitiae loco honesti naturam et vim tractavimus. Nunc de 180 fortitudine tractemus, quae velut excelsior caeteris, dividitur in res bellicas et domesticas. Sed bellicarum rerum studium a nostro officio jam alienum 47 videtur, quia animi magis quam corporis officio intendimus: nec ad arma jam spectat usus noster, sed ad pacis negotia. Majores autem nostri, ut Jesus Nave, Hierobaal, Samson, David summam rebus quoque bellicis retulere gloriam.
 
 
-[0075A] {#pl.16.0075a}
+[75A] {#pl.16.75a}
 176. Est itaque fortitudo velut excelsior caeteris, sed numquam incomitata virtus; non enim seipsam committit sibi: alioquin 181 fortitudo sine justitia iniquitatis materia est. Quo enim validior est, eo promptior ut inferiorem opprimat; cum in ipsis rebus bellicis justa bella an injusta sint, spectandum putetur.
 177. Numquam David nisi lacessitus bellum intulit. Itaque prudentiam fortitudinis comitem habuit in praelio. Nam et adversus Goliam immani mole corporis virum singulari certamine dimicaturus, arma quibus oneraretur, respuit (I Reg. XVII, 40) ; virtus enim suis lacertis magis quam alienis integumentis nititur. Deinde eminus, quo gravius feriret, ictu lapidis hostem interemit. Postea numquam nisi consulto Domino (II Reg. V, 19 et seq.) , bellum adorsus. Ideo in omnibus victor praeliis, usque ad summam senectutem manu promptus, bello adversum Titanas suscepto, ferocibus bellator miscebatur agminibus (II Reg. XXI, 15 et seq.) gloriae cupidus, incuriosus salutis.
 
 
-[0075B] {#pl.16.0075b}
+[75B] {#pl.16.75b}
 178. Sed non haec sola praeclara fortitudo est; sed etiam illorum gloriosam fortitudinem accipimus, qui per fidem magnitudine animi obstruxerunt leonum ora, exstinxerunt virtutem ignis 182 , effugerunt aciem gladii, convaluerunt de infirmitate fortes (Hebr. XI, 33, 34) : qui non comitatu et legionibus succincti communem cum multis victoriam, sed nuda virtute animi singularem de perfidis retulerunt triumphum. Quam insuperabilis Daniel, qui 183 circa latera sua rugientes non expavit leones! Fremebant bestiae, et ille epulabatur (Dan. XIV, 38) .
 
 ### CAPUT XXXVI.
 
 
-[0075C] {#pl.16.0075c}
+[75C] {#pl.16.75c}
 CAPUT XXXVI.
 Fortitudinis officium aliud esse, ut injuriam a debiliori depellamus: aliud ut non rectos animi motus coerceamus: aliud demum tum ut aspernemur humilia, tum ut honesta infracto animo prosequamur. Quae ab universis quidem Christianis, sed potissimum ab Ecclesiasticis viris praestanda demonstrantur.
 178*. Non igitur in 184 viribus corporis et lacertis tantummodo fortitudinis gloria est, sed magis in virtute animi: 185 neque in inferenda (23, q. 2, c. Non in inferenda) , sed in depellenda injuria lex virtutis est. Qui enim non repellit a socio injuriam, si potest, tam est in vitio, quam ille qui facit. Unde (Exod. II, 11 et seq.) sanctus Moyses hinc prius orsus est tentamenta bellicae fortitudinis. Nam cum vidisset Hebraeum ab Aegyptio injuriam accipientem, defendit; ita ut Aegyptium sterneret, atque in arena absconderet. Salomon quoque ait: Eripe eum qui ducitur ad mortem (Prov. XXIV, 10) .
 
 
-[0076A] {#pl.16.0076a}
+[76A] {#pl.16.76a}
 48 179. Unde igitur hoc vel Tullius, vel etiam Panaetius, aut ipse Aristoteles transtulerint, apertum est satis. Quamquam etiam his duobus antiquior dixerit Job: Salvum feci pauperem de manu potentis, et pupillum cui adjutor non erat, adjuvi. Benedictio perituri in me veniat (Job XXIX, 12, 13) . Nonne hic fortissimus, qui tam fortiter pertulit impetus diaboli, et vicit eum virtute mentis suae? Neque vero de ejus dubitandum fortitudine, cui dicit Dominus: Accinge sicut vir lumbos tuos, suscipe altitudinem et virtutem: omnem autem injuriosum humiliato (Job. XL, 2) . Apostolus quoque ait: Habetis fortissimam consolationem (Hebr. VI, 18). Est ergo fortis qui se in dolore aliquo consolatur.
 
 
-[0076B] {#pl.16.0076b}
+[76B] {#pl.16.76b}
 180. Et re vera jure ea fortitudo vocatur, quando unusquisque se ipsum 186 vincit, iram continet, nullis illecebris emollitur atque inflectitur, non adversis perturbatur, non extollitur secundis, et quasi vento quodam, variarum rerum circumfertur mutatione. Quid autem excelsius et magnificentius, quam exercere mentem, afficere carnem et in servitudinem redigere; ut obediat imperio, consiliis obtemperet, ut in adeundis laboribus impigre exsequatur propositum animi ac voluntatem?
 181. Haec igitur prima vis fortitudinis, quoniam in duobus generibus 187 fortitudo spectatur animi. Primo, ut externa corporis pro minimis habeat, et quasi superflua despicienda magis quam expetenda ducat. Secundo, ut ea quae summa sunt, omnes quae res in quibus honestas et illud 188 πρέπον cernitur, praeclara animi intentione usque ad affectum persequatur. Quid enim tam praeclarum, quam ut ita animum informes tuum ut, neque divitias, neque voluptates, neque honores in maximis constituas, neque in his studium omne conteras? Quod cum ita affectus animo fueris, necesse est illud honestum ac decorum praeponendum putes, illique mentem ita intendas tuam, ut quidquid acciderit quo 189 frangi animi solent, aut patrimonii amissio, aut honoris immunitio, aut obtrectatio infidelium, quasi superior non sentias. Deinde ut te salutis ipsius pericula pro justitia suscepta non moveant.
 
 
-[0076D] {#pl.16.0076d}
+[76D] {#pl.16.76d}
 182. Haec vera fortitudo est, quam habet Christi athleta, 190 qui, nisi legitimo certamine, non coronatur. An mediocre tibi videtur praeceptum fortitudinis: Tribulatio patientiam operatur, patientia probationem, probatio autem spem (II Cor VII, 5) ? Vide quot certamina, et una corona. Quod praeceptum non dat, nisi qui est confortatus in Christo Jesu, cujus caro requiem non habebat. Afflictio undique: foris pugnae, intus timores. Et quamvis in periculis, in laboribus plurimis, in carceribus, in mortibus positus; animo tamen non frangebatur, sed praeliabatur, adeo ut potentior suis fieret infirmitatibus.
 
 
-[0077A] {#pl.16.0077a}
+[77A] {#pl.16.77a}
 183. Itaque considera quemadmodum eos qui ad officia Ecclesiae accedunt, despicientiam rerum humanarum habere debere doceat. Si ergo 49 mortui estis cum Christo ab elementis hujus mundi, quid adhuc velut viventes de hoc mundo decernitis? Ne tetigeritis, ne attaminaveritis, ne gustaveritis, quae sunt omnia 191 ad corruptelam ipso usu (Coloss. II, 20 et seq.) . Et infra: Si ergo consurrexistis cum Christo, quae sursum sunt quaerite, non quae super terram (Coloss. III. 1) . Et iterum: Mortificate ergo membra vestra, quae sunt super terram (Ibid., 5) . Et haec quidem adhuc omnibus fidelibus: tibi autem, fili, contemptum divitiarum, profanarum quoque et anilium fabularum, suadet declinationem, nihil permittens nisi quod te exerceat ad pietatem; quia corporalis exercitatio nulli rei usui est: pietas autem ad omnia utilis.
 
 
-[0077B] {#pl.16.0077b}
+[77B] {#pl.16.77b}
 184. Exerceat ergo te pietas ad justitiam, continentiam, mansuetudinem; ut fugias juvenilia opera, confirmatus et radicatus in gratia bonum fidei subeas certamen: non te implices negotiis saecularibus, quoniam Deo militas. Etenim si is qui imperatori militat, a 192 susceptionibus litium, actu negotiorum forensium, venditione mercium prohibetur humanis legibus; quanto magis qui fidei exercet militiam, ab omni usu negotiationis abstinere debet, agelluli sui contentus fructibus, si habet: si non habet, 193 stipendiorum suorum fructu! Siquidem bonus testis est qui dicit: Juvenis fui, et senui, et non vidi justum derelictum, nec semen ejus quaerens panem (Psal. XXXVI, 25) . Ea est enim tranquillitas animi et temperantia, quae neque studio quaerendi afficitur, neque egestatis metu angitur.
 
 ### CAPUT XXXVII.
 
 
-[0078A] {#pl.16.0078a}
+[78A] {#pl.16.78a}
 CAPUT XXXVII.
 Servandam ut in prosperis, ita et in adversis mentis aequalitatem: mala tamen interdum declinanda.
 
 
-[0078B] {#pl.16.0078b}
+[78B] {#pl.16.78b}
 185. Ea est etiam quae dicitur 194 vacuitas animi ab angoribus; ut neque in doloribus molliores simus, neque in prosperis elatiores. Quod si hi qui 195 ad capescendam rempublicam adhortantur aliquos, haec praecepta dant, quanto magis nos qui ad officium Ecclesiae vocamur, talia debemus agere quae placeant Deo; ut 50 praetendat in nobis virtus Christi, et ita simus nostro probati imperatori, ut membra nostra arma justitiae sint, arma non carnalia in quibus peccatum regnet, sed arma fortia Deo quibus peccatum destruatur: moriatur caro nostra, ut in ea omnis culpa moriatur; et quasi ex mortuis viventes, novis resurgamus operibus ac moribus!
 186. Haec sunt plena honesti et decori officii stipendia fortitudinis. 196 Sed quia in omnibus quae agimus, non solum quid honestum, sed etiam quid 197 possibile sit quaerimus, ne forte aggrediamur aliquid quod non possimus exsequi. Unde nos tempore persecutionis de civitate in civitatem concedere, immo ut verbo ipso utar, fugere (Matth. X, 23) vult Dominus; ne temere aliquis dum martyrii desiderat gloriam, offerat se periculis, quae fortasse caro infirmior, aut remissior animus ferre ac tolerare non queat.
 
 ### CAPUT XXXVIII.
 
 
-[0079A] {#pl.16.0079a}
+[79A] {#pl.16.79a}
 CAPUT XXXVIII.
 Adversus futura incommoda mentem exercitatione roborandam, nec non confirmandam praevidentia: et quae hic incurrant difficultates?
 187. Nec rursus propter 198 ignaviam cedere quis ac deserere fidem debet metu periculi. Qua gratia praeparandus est animus, exercenda mens, stabilienda ad constantiam, ut nullis perturbari animus possit terroribus, nullis frangi molestiis, nullis suppliciis cedere. Quae difficile quidem sustinentur: sed quia omnia supplicia graviorum suppliciorum vincuntur formidine, ideo si consilio firmes animum tuum, nec a ratione discedendum putes, et proponas divini judicii metum, perpetui supplicii tormenta, potes animi subire tolerantiam.
 
 
-[0079B] {#pl.16.0079b}
+[79B] {#pl.16.79b}
 188. Hoc igitur 199 diligentiae est, ut quis ita se comparet: illud ingenii, si quis potest vigore mentis praevidere quae futura sunt, et tamquam ante oculos locare quid possit accidere, et quid agere debeat, si ita acciderit, definire; interdum 51 duo et tria simul volvere animo, quae conjiciat aut singula aut conjuncta accidere posse, et aut singulis aut conjunctis disponere actus quos intelligat profuturos.
 
 
-[0079C] {#pl.16.0079c}
+[79C] {#pl.16.79c}
 189. Fortis ergo est viri non dissimulare cum aliquid immineat, sed praetendere, et tamquam explorare de specula quadam mentis, et obviare cogitatione provida rebus futuris, 200 ne forte dicat postea: Ideo ista incidi, quia non arbitrabar posse evenire. Denique nisi explorentur adversa, cito occupant. Ut in bello improvisus hostis vix sustinetur, et si imparatos inveniat, facile opprimit: ita animum mala inexplorata plus frangunt.
 190. 201 In his igitur duobus illa est animi excellentia, ut primum animus tuus bonis exercitus cogitationibus, mundo corde quod verum et honestum est videat: Beati enim mundo corde, quia ipsi etiam Deum videbunt (Matth. V, 8) : atque id quod honestum est solum bonum judicet: deinde nullis 202 perturbetur occupationibus, nullis cupiditatibus fluctuet.
 
 
-[0080A] {#pl.16.0080a}
+[80A] {#pl.16.80a}
 191. Neque vero id facile quisquam facit. Quid enim tam difficile quam dispicere tamquam ex arce aliqua sapientiae opes, aliaque omnia quae plerisque videntur magna et praecelsa? Deinde ut judicium tuum stabili ratione confirmes, et quae judicaveris levia, tamquam nihil profutura contemnas? Deinde ut si quid acciderit adversi, idque grave et acerbum putetur, ita feras, ut nihil praeter naturam accidisse putes, cum legeris: 203 Nudus sum natus, nudus exibo. Quae Dominus dedit, Dominus abstulit (Job I, 21) ; utique et filios amiserat et facultates. Servesque in omnibus personam sapientis et justi, sicut ille servavit qui ait: Sicut Domino placuit, ita factum est: sit nomen Domini benedictum (Ibid.) . Et infra: Sicut una insipientium mulierum locuta es. Si bona suscepimus de manu Domini, quae mala sunt non sustinebimus (Job II, 10) ?
 
 ### CAPUT XXXIX.
 
 
-[0080B] {#pl.16.0080b}
+[80B] {#pl.16.80b}
 CAPUT XXXIX.
 Fortitudinem adversus omnia vitia dimicare debere, praecipue adversus avaritiam: quod in sancto Job docetur factum.
 192. Non est igitur mediocris nec discreta a caeteris animi fortitudo, quae bellum cum virtutibus gerat: sed quae sola defendat ornamenta virtutum omnium, et judicia custodiat; et quae 204 inexpiabili praelio adversus omnia vitia decernat, invicta ad labores, fortis ad pericula, rigidior adversus voluptates, dura adversus illecebras, quibus aurem deferre nesciat, nec (ut dicitur) ave dicat; pecuniam negligat, 205 avaritiam fugiat tamquam labem quamdam, quae 52 virtutem effeminet. Nihil enim tam contrarium fortitudini, quam lucro vinci. Frequenter pulsis hostibus, et inclinata in fugam adversariorum acie 206 , dum exuviis caesorum capitur praeliator, inter ipsos quos stravit, miserandus occubuit: et triumphis suis dejectae legiones dum spoliis occupantur, hostem in se revocaverunt, qui fugerat.
 
 
-[0080C] {#pl.16.0080c}
+[80C] {#pl.16.80c}
 193. Fortitudo igitur tam immanem pestem repellat et proterat, nec tentetur cupiditatibus, nec frangatur metu; quia virtus sibi constat, ut fortiter omnia persequatur vitia, tamquam virtutis venena: iracundiam velut quibusdam propulset armis, quae tollat consilium, et tamquam aegritudinem vitet. Gloriae 207 quoque caveat appetentiam, quae frequenter nocuit immoderatius expetita, semper autem usurpata.
 
 
-[0081A] {#pl.16.0081a}
+[81A] {#pl.16.81a}
 194. Quid horum sancto Job vel in virtute defuit, vel in vitio obrepsit? Quomodo laborem aegritudinis, frigoris, famis pertulit? Quomodo despexit salutis periculum? Numquid rapinis divitiae coacervatae, de quibus tanta inopibus affluebant? 208 Numquid avaritiam census, aut voluptatis studia cupiditatesque excitavit? Numquid trium regum injuriosa contentio, vel servorum contumelia in iram excussit? Numquid gloria sicut levem extulit, qui imprecabatur gravia sibi, si umquam vel non voluntariam celavisset culpam, vel reveritus esset multitudinem plebis, quominus annuntiaret eam in conspectu omnium? Neque enim consentaneae sunt vitiis virtutes, 209 sed sibi constant. Quis igitur tam fortis quam sanctus Job: cui secundus adjudicari potest, qui parem vix reperit?
 
 ### CAPUT XL.
 
 
-[0081B] {#pl.16.0081b}
+[81B] {#pl.16.81b}
 CAPUT XL.
 Virtutem bellicam nostris etiam non defuisse, veterum exemplis, maximeque praeclaro Eleazari facto demonstratur.
 195. Sed fortasse aliquos 210 bellica defixos gloria tenet, ut putent solam esse 211 praeliarem fortitudinem; et ideo me ad haec deflexisse, quia illa nostris deforet. Quam fortis Jesus Nave, ut uno praelio quinque reges captos sterneret cum populis suis (Josue X, 5 et seq.) ! Deinde cum adversum Gabaonitas 212 urgeret praelium, et vereretur ne nox impediret victoriam, magnitudine mentis et fidei clamavit: Stet sol; et stetit, donec victoria consummaretur. Gedeon in trecentis viris de ingenti populo et acerbo hoste revexit triumphum (Judic. VII, 8 et seq.) . Jonathas adolescens 213 virtutem fecit in magno praelio (I Reg. XIV, 1 et seq.) . Quid de Machabaeis loquar (I Mach. II, 35 et seq.) ?
 
 
-[0081C] {#pl.16.0081c}
+[81C] {#pl.16.81c}
 196. Sed prius de populo dicam Patrum, qui cum essent parati ad repugnandum pro templo 53 Dei, et pro legitimis suis, dolo hostium die lacessiti sabbati, maluerunt vulneribus offerre nuda corpora, quam repugnare, ne violarent sabbatum. Itaque omnes laeti se obtulerunt morti. Sed Machabaei considerantes quod hoc exemplo gens omnis posset perire, sabbato etiam, cum ipsi in bellum provocarentur, ulti sunt innocentium necem fratrum suorum. Unde postea stimulatus rex Antiochus, cum bellum accenderet per duces suos Lysiam, Nicanorem, Gorgiam, ita cum Orientalibus suis et Assyriis attritus est copiis, ut quadraginta et octo millia in medio campi a tribus millibus prosternerentur.
 
 
-[0082A] {#pl.16.0082a}
+[82A] {#pl.16.82a}
 197. Virtutem ducis Judae Machabaei de uno ejus milite considerate (I Machab. VI, 43 et seq.) . Namque Eleazarus cum supereminentem caeteris elephantum, lorica vestitum regia, adverteret, arbitratus quod in eo esset rex, cursu concitus in medium legionis 214 se proripuit, et abjecto clypeo, utraque manu interficiebat, donec pervenit ad bestiam, atque intravit sub eam, et subjecto gladio interemit eam. Itaque cadens bestia oppressit Eleazarum, atque ita mortuus est. Quanta igitur virtus animi! Primo, ut mortem non timeret: deinde, ut circumfusus legionibus inimicorum, in confertos raperetur hostes, medium penetraret agmen, et contempta morte ferocior, abjecto clypeo, utraque manu vulneratae molem bestiae subiret ac sustineret: post infra ipsam succederet, quo pleniori feriret ictu; cujus ruina inclusus magis quam oppressus, suo est sepultus triumpho.
 
 
-[0082B] {#pl.16.0082b}
+[82B] {#pl.16.82b}
 198. Nec fefellit opinio virum, quamvis regius fefellerit habitus; tanto enim virtutis spectaculo defixi hostes 215 inermem, occupatum incursare non ausi, post casum ruentis bestiae sic trepidaverunt, ut impares se omnes unius virtuti arbitrarentur. Denique rex 216 Antiochus Lysiae filius, qui cum centum vinginti millibus hominum armatis venerat et cum triginta duobus elephantis; ita ut ab ortu solis per singulas bestias velut montes quidam splendor armorum corusco, tamquam lampadibus ardentibus refulgeret, unius territus fortitudine, pacem rogaret. Itaque Eleazarus haeredem virtutis suae pacem reliquit. Sed haec triumphorum sint.
 
 ### CAPUT XLI.
 
 
-[0082C] {#pl.16.0082c}
+[82C] {#pl.16.82c}
 CAPUT XLI.
 Laudata Judae ac Jonathae magnitudine animi, martyrum in tolerando constantia, quae pars non minima fortitudinis, ob oculos ponitur.
 199. Verum quia fortitudo non solum secundis rebus, sed etiam adversis probatur: spectemus nunc Judae Machabaei exitum (I Marc. IX, 8 et seq.) . 54 Is enim post victum Nicanorem regis Demetrii ducem, securior adversus viginti millia exercitus regis, cum nongentis viris bellum adorsus, volentibus his cedere, ne multitudine opprimerentur, gloriosam magis mortem, quam turpem fugam suasit: Ne crimen, inquit, nostrae relinquamus gloriae. Itaque commisso praelio, cum a primo ortu diei in vesperam dimicaretur, dextrum cornu, in quo validissimam manum advertit hostium, aggressus facile avertit. Sed dum fugientes sequitur, a tergo vulneri locum praebuit: ita 217 gloriosiorem triumphis locum mortis invenit.
 
 
-[0083A] {#pl.16.0083a}
+[83A] {#pl.16.83a}
 200. Quid Jonatham fratrem ejus attexam; qui cum parva manu adversus exercitus regios pugnans, desertus a suis, et cum duobus tantum relictus reparavit bellum, avertit hostem, fugitantes suos ad societatem revocavit triumphi?
 
 
-[0083B] {#pl.16.0083b}
+[83B] {#pl.16.83b}
 201. Habes fortitudinem bellicam, in qua non mediocris honesti ac decori forma est; quod mortem servituti praeferat ac turpitudini. Quid autem de martyrum dicam passionibus? Et ne longius evagemur, non minores de superbo rege Antiocho Machabaei 218 pueri revexerunt triumphos, quam parentes proprii. Siquidem illi armati, isti sine armis vicerunt (II Machab. VII, 1 et seq.) . Stetit invicta septem puerorum cohors, regiis cincta legionibus: defecerunt supplicia, cesserunt tortores, non defecerunt martyres. Alius corium capitis exutus, speciem mutaverat, virtutem auxerat. Alius linguam jussus amputandam promere, respondit: Non solum Dominus audit loquentes, qui audiebat Moysen tacentem. (Exod. XIV, 15) . Plus audit tacitas cogitationes suorum, quam voces omnium. Linguae flagellum times, flagellum sanguinis non times? Habet et sanguis vocem suam, qua clamat ad Deum, sicut clamavit in Abel (Gen. IV, 10) .
 
 
-[0084A] {#pl.16.0084a}
+[84A] {#pl.16.84a}
 202. Quid de matre loquar, quae spectabat laeta filiorum quot funera tot trophaea, et morientium vocibus tamquam psallentium cantibus delectabatur, pulcherrimam ventris sui citharam in filiis cernens, et pietatis harmoniam omni lyrae numero dulciorem (II Machab. VII, 20 et seq.) ?
 203. Quid de 219 bimulis loquar, qui ante palmam victoriae acceperunt, quam sensum naturae? Quid de sancta Agne, quae in duarum maximarum rerum posita periculo, castitatis et salutis, castitatem protexit, salutem cum immortalitate commutavit?
 
 
-[0084B] {#pl.16.0084b}
+[84B] {#pl.16.84b}
 204. Non praetereamus etiam sanctum Laurentium, qui cum videret Xystum episcopum suum ad martyrium duci, flere coepit, non passionem illius, sed suam remansionem. Itaque his verbis appellare coepit: Quo progrederis sine filio, pater: quo, sacerdos sancte, sine diacono properas 55 tuo? Numquam sacrificium sine ministro offerre consueveras. quid in me ergo displicuit, pater? Num degenerem probasti? Experire certe utrum idoneum ministrum elegeris. Cui commisisti Dominici 220 sanguinis consecrationem, cui consummandorum consortium sacramentorum, huic sanguinis tui consortium negas? Vide ne periclitetur judicium tuum, dum fortitudo laudatur. Abjectio discipuli detrimentum est magisterii. Quid! quod illustres et praestantes viri discipulorum certaminibus quam suis vincunt. Denique Abraham filium obtulit (Gen. XXII, 9) , Petrus Stephanum praemisit (Act. VII, 57) . Et tu, pater, ostende in filio virtutem tuam, offer quem erudisti, ut securus judicii tui comitatu nobili pervenias ad coronam.
 
 
-[0085A] {#pl.16.0085a}
+[85A] {#pl.16.85a}
 205. Tunc Xystus ait: Non ego te, fili, relinquo ac desero: sed majora tibi debentur certamina. Nos quasi senes levioris pugnae cursum recipimus: te quasi juvenem manet gloriosior de tyranno triumphus. Mox venies, flere desiste, post triduum me sequeris. 221 Sacerdotem et levitam hic medius numerus decet. Non erat tuum sub magistro vincere, quasi adjutorem quaereres. Quid consortium passionis meae expetis? Totam tibi haereditatem ejus dimitto. Quid praesentiam meam requiris? Infirmi discipuli magistrum praecedant, fortes sequantur, ut vincant sine magistro, qui jam non indigent magisterio. Sic et Elias Elisaeum reliquit. Tibi ergo mando nostrae virtutis successionem.
 
 
-[0085B] {#pl.16.0085b}
+[85B] {#pl.16.85b}
 206. Talis erat contentio, digna sane de qua certarent sacerdos et minister, quis prior pateretur pro Christi nomine. In fabulis ferunt tragicis excitatos theatri magnos esse plausus, cum se Pylades Orestem diceret; Orestes, ut erat, Orestem se esse asseveraret: ille ut pro Oreste necaretur, Orestes ne Pyladem pro se pateretur necari. Sed illis non licebat vivere, quod uterque 56 esset parricidii reus: alter qui 222 fecisset, alter qui adjuvisset. Hic Laurentium sanctum ad hoc nullus urgebat, nisi amor devotionis; tamen et ipse post triduum, cum illuso tyranno, impositus super craticulam exureretur: Assum est, inquit, versa et manduca. Ita animi virtute vincebat ignis naturam.
 
 ### CAPUT XLII.
 
 
-[0086A] {#pl.16.0086a}
+[86A] {#pl.16.86a}
 CAPUT XLII.
 Potestates non irritandas, neque adulationi praebendas aures.
 207. Cavendum etiam reor, ne dum aliqui nimia gloriae ducuntur cupiditate, insolentius abutantur potestatibus, et plerumque aversos a nobis animos gentilium in studia persecutionis excitent, atque inflamment ad iracundiam. Itaque ut illi perseverare possint, et supplicia vincere, quantos perire faciunt?
@@ -942,35 +941,35 @@ Potestates non irritandas, neque adulationi praebendas aures.
 CAPUT XLIII.
 
 
-[0086B] {#pl.16.0086b}
+[86B] {#pl.16.86b}
 De temperantia et praecipuis ejus partibus, nimirum animi tranquillitate ac moderatione, honestatis cura, et decoris consideratione.
 209. Quoniam de tribus virtutibus diximus, 224 restat ut de quarta virtute dicamus, quae temperantia ac modestia vocatur: in qua maxime tranquillitas animi, studium mansuetudinis, moderationis gratia, honesti cura, decoris consideratio spectatur et quaeritur.
 210. Ordo igitur quidam vitae nobis tenendus est, ut a verecundia prima quaedam fundamenta ducantur: quae socia ac familiaris est mentis 57 placiditati, proterviae fugitans, ab omni aliena luxu, sobrietatem diligit, honestatem fovet, decorum illud requirit.
 
 
-[0086C] {#pl.16.0086c}
+[86C] {#pl.16.86c}
 211. Sequatur conversationis electio, 225 ut adjungamur probatissimis quibusque senioribus. Namque ut aequalium usus dulcior, ita senum tutior est, qui magisterio quodam et ductu vitae colorat mores adolescentium, et velut murice probitatis inficit. Namque si hi qui sunt ignari locorum, cum solertibus viarum iter adoriri gestiunt; quanto magis adolescentes cum senibus debent novum sibi iter vitae aggredi, quo minus errare possint, et a vero tramite virtutis deflectere! Nihil enim pulchrius quam eosdem et magistros vitae et testes habere.
 
 
-[0087A] {#pl.16.0087a}
+[87A] {#pl.16.87a}
 212. Quaerendum etiam in omni actu 226 quid personis, quid temporibus conveniat atque aetatibus, quid etiam singulorum ingeniis sit accommodum. Saepe enim quod alterum decet, alterum non decet. Aliud juveni aptum, aliud seni: aliud in periculis, aliud in rebus secundis.
 213. Saltavit ante arcam Domini David (II Reg. VI, 14) : non saltavit Samuel; nec ideo ille reprehensus, sed magis iste laudatus. Mutavit vultum 227 contra regem, cui nomen Achis (I Reg. XXI, 13) : at hoc si fecisset remota formidine quo minus cognosceretur, nequaquam levitatis reprehensione carere potuisset. Saul quoque vallatus choro prophetarum, etiam ipse prophetavit; et de solo quasi indigno memoratum est: Et Saul inter prophetas (I Reg. XIX, 24) .
 
 ### CAPUT XLIV.
 
 
-[0087B] {#pl.16.0087b}
+[87B] {#pl.16.87b}
 CAPUT XLIV.
 Officio sibi congruo quemque studere oportere: sed multos impediri paternorum imitatione studiorum; contra quam Ecclesiastici viri faciunt.
 214. Unusquisque igitur suum ingenium 228 noverit, et ad id se applicet, quod sibi aptum elegerit. Itaque quid sequatur, prius consideret. 229 Noverit bona sua, sed etiam vitia cognoscat: aequalemque se judicem sui praebeat, ut bonis intendat, vitia declinet.
 215. Alius 230 distinguendae lectioni aptior, alius psalmo gratior, alius exorcizandis qui malo laborant spiritu, sollicitior, alius sacrario oportunior habetur. Haec omnia spectet sacerdos, et quid cuique congruat, id officii deputet. Quo etenim unumquemque suum ducit ingenium, aut quod officium decet, id majore 231 impletur gratia.
 
 
-[0087C] {#pl.16.0087c}
+[87C] {#pl.16.87c}
 216. Sed id cum in omni vita difficile, tum in 58 nostro actu difficillimum est. 232 Amat enim unusquisque sequi vitam parentum. Denique plerique ad militiam feruntur, quorum militaverunt parentes, alii ad actiones diversas.
 
 
-[0088A] {#pl.16.0088a}
+[88A] {#pl.16.88a}
 217. In ecclesiastico vero officio nihil rarius invenias quam eum qui sequatur institutum 233 patris: vel quia gravis deterret actus, vel quia in lubrica aetate difficilior abstinentia, vel quia alacri adolescentiae videtur vita obscurior; et ideo ad ea convertuntur studia, quae plausibiliora arbitrantur. Praesentia quippe plures quam futura praeferunt. Illi autem praesentibus, nos futuris militamus. Unde quo praestantior causa, eo debet esse cura attentior.
 
 ### CAPUT XLV.
@@ -979,54 +978,54 @@ De pulchro et honesto: quid sit inter illa discriminis tam apud profanos auctore
 218. Teneamus igitur verecundiam, et eam quae totius vitae ornatum attollit modestiam. Non enim mediocre est rebus singulis modum servare, atque impartiri ordinem, 234 in quo vere praelucet illud quod decorum dicitur: quod ita cum honesto jungitur, ut separari non queat. Siquidem et quod decet, honestum est, et quod honestum est, decet; ut magis in sermone distinctio sit, quam in virtute discretio. Differre enim ea inter se intelligi potest, explicari non potest.
 
 
-[0088B] {#pl.16.0088b}
+[88B] {#pl.16.88b}
 219. Et ut conemur aliquid eruere distinctionis, 235 honestas velut bona valetudo est, et quaedam salubritas corporis: decus autem tamquam venustas et pulchritudo. Sicut ergo pulchritudo super salubritatem ac valetudinem videtur excellere, et tamen sine his esse non potest, neque ullo separari modo; quoniam nisi bona valetudo sit, pulchritudo esse ac venustas non potest: sic honestas decorum illud in se continet, ut ab ea profectum videatur, et sine ea esse non possit. Velut salubritas igitur totius operis actusque nostri honestas est, et sicut species est decorum, quod cum honestate confusum, opinione distinguitur. Nam etsi in aliquo videatur excellere, tamen in radice est honestatis, sed flore praecipuo, ut sine ea decidat, in ea floreat. Quid enim est honestas, nisi quae turpitudinem quasi mortem fugiat? Quid vero inhonestum, nisi quod ariditatem ac mortem afferat? Virente igitur substantia virtutis, decorum illud tamquam flos emicat, quia radix salva est: at vero 236 propositi nostri radice vitiosa, nihil germinat.
 
 
-[0089A] {#pl.16.0089a}
+[89A] {#pl.16.89a}
 59 220. Habes hoc in nostris aliquanto expressius. Dicit enim David: Dominus regnavit, decorem induit (Psal. XCII, 1) . Et Apostolus ait: Sicut in die, honeste ambulate (Rom. XIII, 13) . 237 Quod Graeci dicuntεὐσχημόνως, hoc autem proprie significat, bono habitu, bona specie. Deus ergo primum hominem cum conderet, bona habitudine, bona membrorum compositione formavit, et optimam ei speciem dedit. Remissionem non dederat peccatorum: sed posteaquam renovavit eum spiritu, et infudit ei gratiam, qui venerat in servi forma, et in hominis specie assumpsit decorem redemptionis humanae. Et ideo dixit Propheta: Dominus regnavit, decorem induit. Deinde alibi dicit: Te decet hymnus, Deus, in Sion (Psal. LXIV, 2) ; hoc est dicere: Honestum est ut te timeamus, te diligamus, te precemur, te honorificemus; scriptum est enim: Omnia vestra honeste fiant (I Cor. XIV, 40) . Sed possumus et hominem timere, diligere, rogare, honorare: hymnus specialiter Deo dicitur. Hoc tamquam excellentius caeteris credere est decorum, quod deferimus Deo. Mulierem quoque 238 in habitu ornato orare convenit: sed specialiter eam decet orare velatam, et orare promittentem castitatem cum bona conversatione (I Tim. II, 9, 10) .
 
 ### CAPUT XLVI.
 
 
-[0089B] {#pl.16.0089b}
+[89B] {#pl.16.89b}
 CAPUT XLVI.
 Proponitur bifida decori divisio: tum postquam ostensum est quod secundum naturam sit, honestum: quod secus, turpe censendum; exemplis illustratur haec ipsa divisio.
 
 
-[0089C] {#pl.16.0089c}
+[89C] {#pl.16.89c}
 221. Est igitur decorum quod praeeminet, cujus 239 divisio gemina est. Nam est decorum quasi generale, quod per universitatem funditur honestatis, et quasi in toto spectatur corpore: est etiam speciale, quod in parte aliqua enitet. Illud generale ita est, ac si aequabilem formam atque universitatem honestatis in omni actu suo habeat concinentem; cum omnis sibi ejus vita consentit, nec in ulla aliqua re discrepat: hoc speciale, cum aliquem actum in suis habet virtutibus praeeminentem.
 222. Simul illud adverte quod et 240 decorum est secundum naturam vivere, secundum naturam degere, et turpe est quod sit contra naturam. Ait enim Apostolus quasi interrogans: Decet mulierem non velatam orare Deum? Nec ipsa natura 241 docet vos quod vir quidem si comam habeat, ignominia est illi; quoniam contra naturam est (I Cor. XI, 13) ? Et iterum dicit: Mulier vero si capillos habeat, gloria est illi (Ibid. 15) . Est enim secundum naturam, quoniam quidem capilli pro velamine sunt; hoc est enim naturale velamen. Personam igitur nobis et speciem natura ipsa dispensat, quam servare debemus: 60 utinamque et innocentiam ejus custodire possimus, nec acceptam nostra malitia mutaret!
 
 
-[0090A] {#pl.16.0090a}
+[90A] {#pl.16.90a}
 223. 242 Habes hoc decorum generale, quia fecit Deus mundi istius pulchritudinem. Habes et per partes, quia cum faceret Deus lucem, et diem noctemque distingueret (Genes. I, 3 et seq.) , cum conderet coelum, cum terras et maria separaret, cum solem et lunam et stellas constitueret lucere super terram, probavit singula. Ergo decorum hoc, quod in singulis mundi partibus elucebat, in universitate resplenduit, sicut probat Sapientia, dicens: Ego eram cui applaudebat . . . . . cum laetaretur orbe perfecto (Prov. VIII, 30, 31) . Similiter ergo et in fabrica humani corporis grata est uniuscujusque membri portio: sed plus in commune compositio membrorum apta delectat, quod ita sibi quadrare et convenire videantur.
 
 ### CAPUT XLVII.
 
 
-[0090B] {#pl.16.0090b}
+[90B] {#pl.16.90b}
 CAPUT XLVII.
 Ut in vita nostra eluceat decorum illud, quid praestare nos oporteat, quosve appetitus refraenare?
 224. Si quis igitur 243 aequabilitatem universae vitae, et singularum actionum modos servet, ordinem quoque, et constantiam dictorum atque operum, moderationemque custodiat, in ejus vita decorum illud excellit, et quasi in quodam speculo elucet.
 
 
-[0090C] {#pl.16.0090c}
+[90C] {#pl.16.90c}
 235. Accedat tamen 244 suavis sermo, ut conciliet sibi affectum audientium, gratumque se vel familiaribus, vel civibus, vel, si fieri potest, omnibus praebeat. Neque adulantem se, neque adulandum cuiquam exibeat; alterum enim calliditatis est, vanitatis alterum.
 226. Non 245 despiciat quid de se unusquisque et maxime vir optimus sentiat; hoc enim modo discit bonis deferre reverentiam. Nam negligere bonorum judicia vel arrogantiae, vel dissolutionis est: quorum alterum superbiae ascribitur, alterum negligentiae.
 
 
-[0091A] {#pl.16.0091a}
+[91A] {#pl.16.91a}
 227. Caveat etiam 246 motus animi sui; ipse enim sibi et observandus et circumspiciendus est: et ut adversum se cavendus, ita etiam de se tuendus. Sunt enim motus, in quibus est appetitus ille, qui quasi quodam prorumpit impetu; unde Graece ὁρμὴ dicitur quod 247 vi quadam se repente proripiat. Non mediocris in his vis quaedam animi atque naturae est. Quae tamen vis gemina est, una in appetitu, altera in ratione posita, quae appetitum refrenet, et sibi obedientem praestet, et ducat quo velit: et tamquam sedulo magisterio edoceat quid fieri, quid evitari oporteat, 248 ut bonae domitrici obtemperet.
 228. Solliciti enim debemus esse, 249 ne quid timere aut incuriose geramus, aut quidquam 61 omnino cujus probabilem non possimus rationem reddere. Actus enim nostri causa, etsi non omnibus redditur, tamen ab omnibus examinatur. Nec vero habemus, in quo nos possimus excusare Nam etsi vis quaedam naturae in omni appetitu sit; 250 tamen idem appetitus rationis subjectus est lege naturae ipsius, et obedit ei. Unde boni speculatoris est ita praetendere animo, ut appetitus neque praecurrat rationem, neque deserat; ne praecurrendo perturbet atque excludat, eamque deserendo destituat. Perturbatio tollit constantiam, destitutio prodit ignaviam, accusat pigritiam. Perturbata enim mente latius se ac longius fundit appetitus, et tamquam efferato impetu frenos rationis non suscipit, nec ulla sentit aurigae moderamina, quibus possit reflecti. Unde plerumque non solum 251 animus exagitatur, amittitur ratio; sed etiam inflammatur vultus, vel iracundia, vel libidine: pallescit timore, voluptate se non capit, et nimia gestit laetitia.
 
 
-[0091C] {#pl.16.0091c}
+[91C] {#pl.16.91c}
 229. Haec cum fiunt, abjicitur illa 252 naturalis quaedam censura, gravitasque morum: nec teneri potest illa quae in rebus gerendis atque consiliis sola potest auctoritatem suam, atque illud quod deceat tenere, constantia.
 230. Gravior autem appetitus 253 ex indignatione nimia nascitur, quam acceptae plerumque accendit injuriae dolor. De quo satis nos psalmi quem in praefatione posuimus (Cap. II. 6, 7) , praecepta instruunt. Pulchre autem et hoc accidit, ut scripturi de Officiis, ea praefationis nostrae assertione uteremur quae et ipsa ad officii magisterium pertineret.
 
 
-[0092A] {#pl.16.0092a}
+[92A] {#pl.16.92a}
 231. 254 Sed quia supra, ut oportebat, perstrinximus quemadmodum unusquisque cavere possit, ne excitetur accepta injuria, verentes ne praefatio prolixior fieret, nunc de eo uberius disputandum arbitror. Locus enim opportunus est, ut in partibus temperantiae dicamus quemadmodum reprimatur iracundia.
 
 ### CAPUT XLVIII.
@@ -1034,101 +1033,101 @@ CAPUT XLVIII.
 Repetito compescendae iracundiae argumento, tres eorum qui lacessuntur injuriis, ordines explicantur: ad quorum perfectissimum Apostolus ac David dicuntur pervenisse: ubi ex occasione quaedam hujus ac futurae vitae traduntur discrimina.
 
 
-[0092B] {#pl.16.0092b}
+[92B] {#pl.16.92b}
 232. Tria itaque genera esse hominum injuriam accipientium in Scripturis divinis demonstrare volumus, si possumus. Unum est eorum quibus peccator insultat, 255 conviciatur, inequitat. Iis quia deest justitia, pudor crescit, augetur dolor. Horum similes plurimi de meo ordine, de meo numero. Nam mihi infirmo si quis injuriam faciat, forsitan, licet infirmus, donem injuriam meam. 256 Si crimen objiciat, 62 non sum tantus, ut sim contentus conscientia mea, etiamsi me ejus objecti alienum noverim: sed cupio abluere 257 ingenui pudoris notam, tamquam infirmus. Ergo oculum pro oculo, et dentem pro dente exigo, et convicium convicio rependo.
 233. Si vero is sum qui proficiam, etsi nondum perfectus, non retorqueo contumeliam: etsi 258 influat ille convicium, et inundet aures meas contumeliis, ego taceo, et nihil respondeo.
 
 
-[0092C] {#pl.16.0092c}
+[92C] {#pl.16.92c}
 234. Si vero perfectus sim (verbi gratia loquor, nam veritate infirmus sum) si ergo perfectus sim, benedico maledicentem, sicut benedicebat et Paulus; qui ait: Maledicimur, 259 et benedicimus (I Cor. IV, 12) . Audierat enim dicentem: Diligite inimicos vestros, orate pro calumniantibus et persequentibus vos (Matth. V, 44) . Ideo ergo Paulus persecutionem patiebatur, et sustinebat, quia vincebat et mitigabat humanum affectum propositae mercedis gratia; ut filius Dei fieret, si dilexisset inimicum.
 235. Tamen et sanctum David in hoc quoque genere virtutis imparem Paulo non fuisse edocere possumus. Qui primo quidem cum malediceret ei filius Semei (II Reg. XVI, 7 et seq.) et crimina objiceret, tacebat et humiliabatur, et silebat a bonis suis (Psal. XXXVIII, 3) , hoc est bonorum operum conscientia: deinde expetebat maledici sibi, 260 quia maledicto illo divinam acquirebat misericordiam.
 
 
-[0093A] {#pl.16.0093a}
+[93A] {#pl.16.93a}
 236. Vide autem quomodo et humilitatem et justitiam et prudentiam emerendae a Domino gratiae reservaverit. Primo dixit: Ideo maledicit mihi, quia Dominus dixit illi ut maledicat (II Reg. XVI, 10) . Habes humilitatem; quia ea quae divinitus imperantur, aequanimiter quasi servulus ferenda arbitrabatur. Iterum dixit: Ecce filius meus qui exivit de ventre meo, quaerit animam meam (Ibid., 11) . Habes justitiam; si enim a nostris graviora patimur, cur indigne ferimus quae inferuntur ab alienis? Tertio ait: Dimitte illum ut maledicat; quoniam dixit illi Dominus, ut videat humiliationem meam, et retribuat mihi 261 Dominus pro maledicto hoc (Ibid., 12) . Nec solum conviciantem pertulit, sed etiam lapidantem et sequentem illaesum reliquit (II Reg. XIX, 22) , quin etiam post victoriam petenti veniam libenter ignovit.
 
 
-[0093B] {#pl.16.0093b}
+[93B] {#pl.16.93b}
 237. Quod ideo inserui, ut Evangelico spiritu sanctum David non solum inoffensum, sed etiam gratum fuisse convicianti docerem, et delectatum potius quam exasperatum injuriis, pro quibus mercedem sibi reddendam arbitrabatur. Sed tamen quamvis perfectus, adhuc perfectiora quaerebat. Incalescebat injuriae dolore, quasi homo: 262 sed vincebat quasi bonus miles; tolerabat quasi athleta fortis. Patientiae autem finis, promissorum exspectatio, et ideo dicebat: Notum fac mihi, Domine, finem meum, et numerum dierum meorum, quis est, ut sciam quid desit mihi (Psal. XXXVIII, 5) . 63 Finem illum quaerit promissorum coelestium, vel illum, quando unusquique surget in suo ordine: Primitiae Christus, deinde hi qui sunt Christi, qui in adventum ejus crediderunt, deinde finis (I Cor. XV, 23) . Tradito enim regno Deo et Patri, et evacuatis omnibus potestatibus, ut Apostolus dixit, perfectio incipit. Hic ergo impedimentum, hic infirmitas etiam perfectorum, illic plena perfectio. Ideo et dies illos requirit vitae aeternae, qui sunt, non qui praetereunt; ut cognoscat quid sibi desit, quae terra sit repromissionis perpetuos fructus ferens, quae prima apud patrem mansio, quae secunda, quae tertia, in quibus pro ratione meritorum unusquisque requiescet.
 
 
-[0094A] {#pl.16.0094a}
+[94A] {#pl.16.94a}
 238. Illa igitur nobis expetenda, in quibus perfectio, in quibus veritas est. Hic umbra 263 , hic imago, illic veritas. Umbra in Lege, imago in Evangelio, veritas in coelestibus (Hebr. X. 1, et seq.) . Ante agnus offerebatur, offerebatur et vitulus, nunc Christus offertur: sed offertur quasi homo, quasi recipiens passionem; et offert se ipse quasi sacerdos, ut peccata nostra dimittat: hic in imagine, ibi in veritate, ubi apud patrem pro nobis quasi advocatus intervenit. 264 Hic ergo in imagine ambulamus, in imagine videmus: illic facie ad faciem, ubi plena perfectio; quia perfectio omnis in veritate est.
 
 ### CAPUT XLIX.
 
 
-[0094B] {#pl.16.0094b}
+[94B] {#pl.16.94b}
 CAPUT XLIX.
 Hic servandam in nobis virtutum imaginem, diaboli vero et vitiorum eradendam, ac in primis avaritiae: quae libertatem nobis adimit, variisque turbatos vanitatibus imagine Dei spoliat.
 239. Ergo dum hic sumus, servemus imaginem, ut ibi perveniamus ad veritatem. Sit in nobis imago justitiae, sit imago sapientiae; quia venietur ad illum diem. et secundum imaginem aestimabimur.
 240. Non inveniat in te adversarius imaginem suam, non rabiem, non furorem; in his enim imago nequitiae est. Adversarius enim diabolus sicut leo rugiens quaerit quem occidat, quem devoret. Non inveniat auri cupiditatem, non argenti acervos, non vitiorum simulacra; ne auferat tibi vocem libertatis. Vox enim libertatis illa est, ut dicas: Veniet hujus mundi princeps, et in me inveniet nihil (Joan. XIV, 30) . Itaque si securus es quod nihil in te inveniat, cum venerit 64 perscrutari, dices illud quod dixit ad Laban Jacob patriarcha: Cognosce si quid tuorum apud me est (Gen. XXXI, 32) . Merito beatus Jacob, apud quem nihil Laban suum potuit reperire! Absconderat enim Rachel simulacra deorum ejus aurea et argentea.
 
 
-[0095A] {#pl.16.0095a}
+[95A] {#pl.16.95a}
 241. Itaque si sapientia, si fides, si contemptus saeculi, si gratia tua abscondat omnem perfidiam, beatus eris; quia non respicis in vanitates et insanias falsas (Psal. XXXIX, 5) . An mediocre est tollere vocem adversario, ut arguendi te non possit habere auctoritatem? Itaque qui non respicit in vanitates, non conturbatur; qui enim respicit conturbatur, et vanissime quidem. Quid est enim congregare opes, nisi vanum; quia caduca quaerere vanum est satis? Cum autem congregaveris, qui scias an possidere liceat tibi?
 242. Nonne vanum est ut mercator noctibus ac diebus conficiat iter, 265 quo aggregare possit thesauri acervos, 266 merces congreget, conturbetur ad pretium, ne forte minoris vendat quam emerit, aucupetur locorum pretia, et subito aut latrones 267 in se invidia famosae negotiationis excitet, aut non exspectatis serenioribus flatibus, dum lucrum quaerit, 268 naufragium impatiens morae incidat?
 
 
-[0095B] {#pl.16.0095b}
+[95B] {#pl.16.95b}
 243. Annon conturbatur etiam ille vane, qui summo labore coacervat, quod nesciat cui haeredi relinquat? Saepe quod avarus summa congesserit sollicitudine, praecipiti effusione 269 dilacerat haeres luxuriosus: et diu quaesita turpis helluo, praesentium caecus, futuri improvidus, quadam absorbet voragine. Saepe etiam speratus successor invidiam 270 partae acquirit haereditatis, et celeri obitu extraneis aditae successionis transcribit compendia.
 244. Quid 271 ergo vane araneam texis, quae inanis et sine fructu est, et tamquam casses suspendis inutiles divitiarum copias: quae etsi fluant, nihil prosunt; immo exuunt te imaginem Dei, et induunt terreni imaginem? 272 Si tyranni aliquis imaginem habeat, nonne obnoxius est damnationi? Tu deponis imaginem aeterni imperatoris, et erigis in te imagiginem mortis. Ejice magis de civitate animae tuae imaginem diaboli, et 273 attolle imaginem Christi. Haec in te fulgeat, in tua civitate, hoc est, anima resplendeat, quae oblitterat vitiorum imagines. De quibus ait David: Domine, in civitatetua, 65 ad nihilum deduces imagines eorum (Psal. LXXII, 20) . Cum enim depinxerit Hierusalem Dominus ad imaginem suam, tunc adversariorum omnis imago deletur.
 
 ### CAPUT L.
 
 
-[0096A] {#pl.16.0096a}
+[96A] {#pl.16.96a}
 CAPUT L.
 Levitas a terrenis cupiditatibus maxime alienos esse debere. Quae sint illorum virtutes ex Apostolo, quantave in ipsis castimonia requiratur: item quae dignitas eorum atque officium, ad quod primariae virtutes sunt necessariae. Hasce ignotas non fuisse philosophis, sed in ordine illos peccavisse: nonnulla esse natura secundum officium, quae ob adjuncta fiant contra officium; unde colligitur quantas dotes postulet dignitas levitarum: quae sequitur verborum Moysis tribui leviticae benedicentis expositio.
 245. Quod si Evangelio Domini etiam populus ipse ad despicientiam opum informatus atque institutus est; quanto magis vos levitas oportet terrenis non teneri cupiditatibus, quorum Deus portio est? Nam cum divideretur a Moyse possessio terrena populo parum, excepit levitas Dominus 274 a terrenae possessionis consortio, quod ipse illis esset funiculus haereditatis (Num. XVIII, 23) . Unde ait David: Dominus pars haereditatis meae, et calicis mei (Psal. XV, 5) . Denique sic appellatur levita 275 ipse meus, vel ipse pro me. Magnum ergo munus ejus, ut de eo Dominus dicat: Ipse meus; vel quemadmodum Petro dixit de statere in ore piscis reperto: Dabis eis pro me et pro te (Matth. XVII, 26) . Unde et Apostolus cum episcopum dixisset debere esse sobrium, pudicum, ornatum, hospitalem, docibilem, non avarum, non litigiosum, domui suae bene praepositum, addidit: Diaconos similiter oportet esse graves, non bilingues, non multo vino deditos, non turpe lucrum sectantes, habentes mysterium fidei in conscientia pura (I Tim. III, 8) . Et hi autem probentur primum, et sic ministrent, nullum crimen habentes.
 
 
-[0096C] {#pl.16.0096c}
+[96C] {#pl.16.96c}
 66 246. Advertimus quanta in nobis requirantur: ut abstinens sit a vino minister Domini, ut testimonio bono fulciatur non solum fidelium, 276 sed etiam ab his qui foris sunt. Decet enim actuum operumque nostrorum testem esse publicam existimationem, ne derogetur muneri; ut qui videt ministrum altaris congruis ornatum virtutibus, auctorem praedicet, et Dominum veneretur, qui tales servulos habeat. Laus enim Domini, ubi munda possessio, et innocens familiae disciplina.
 
 
-[0097A] {#pl.16.0097a}
+[97A] {#pl.16.97a}
 247. De 277 castimonia autem quid loquar, quando una tantum (Dist. 26, Una tantum) , nec repetita permittitur copula? Et in ipso ergo conjugio lex est non iterare conjugium, nec secundae conjugis sortiri conjunctionem. Quod plerisque mirum videtur, cur etiam ante baptismum iterati conjugii ad electionem muneris et ordinationis praerogativam impedimenta generentur; cum etiam delicta obesse non soleant, si lavacri remissa fuerint sacramento. Sed intelligere debemus quia baptismo culpa dimitti potest, lex aboleri non potest. In conjugio non culpa, sed lex est. Quod culpae est igitur in baptismate relaxatur: quod legis est in conjugio non solvitur. Quomodo autem potest hortator esse viduitatis qui ipse conjugia frequentaverit?
 
 
-[0097B] {#pl.16.0097b}
+[97B] {#pl.16.97b}
 248. Inoffensum autem exhibendum et immaculatum ministerium, 278 nec ullo conjugali coitu violandum cognoscitis, qui integri corpore, incorrupto pudore, alieni etiam ab ipso consortio conjugali, sacri ministerii gratiam recepistis? Quod eo non praeterii, quia in plerisque abditioribus locis cum ministerium gererent, vel etiam sacerdotium, filios susceperunt: et id tamquam usu veteri defendunt, quando per intervalla dierum sacrificium deferebatur; et tamen castificabatur etiam populus per biduum aut triduum, ut ad sacrificium purus accederet, ut in veteri Testamento legimus (Exod. XIX, 10) ; et lavabant vestimenta sua. Si in figura tanta observantia, quanta 67 in veritate? Disce, sacerdos atque levita, quid sit lavare vestimenta tua, ut mundum corpus celebrandis exhibeas sacramentis. Si populus sine ablutione vestimentorum suorum prohibebatur accedere ad hostiam suam, tu illotus mente pariter et corpore audes pro aliis supplicare, 279 audes aliis ministrare?
 
 
-[0098B] {#pl.16.0098b}
+[98B] {#pl.16.98b}
 249. Non mediocre officium levitarum, de quibus dicit Dominus: Ecce eligo levitas de medio filiorum Israel pro omni primogenito aperiente vulvam filiis Israel: redemptiones eorum erunt isti, et erunt mihi levitae. Mihi enim sanctificavi primogenitum in terra Aegypti (Num. III, 12 et 13) . Cognovimus quia non inter caeteros levitae computantur, sed omnibus praeferuntur, qui eliguntur ex omnibus, et sanctificantur; ut primogenita fructuum atque primitiae quae Domino deputantur, in quibus est votorum solutio, et redemptio peccatorum. Non accipies, inquit, eos inter filios Israel: sed constitues levitas super tabernaculum testimonii, et super omnia vasa ejus astare, et super quaecumque sunt in ipso. Ipsi tollant tabernaculam et omnia 280 vasa ejus, et ipsi ministrent in eo, et in circuitu tabernaculi castra ipsi constituant, et promovendo, tabernaculum ipsi deponant levitae: et constituendo castra, rursum ipsum tabernaculum ipsi statuant. Alienigena quicumque accesserit, morte moriatur (Num. I, 49 et seq.) .
 
 
-[0099B] {#pl.16.0099b}
+[99B] {#pl.16.99b}
 250. Tu ergo electus es ex omni numero filiorum Israel, inter sacros fructus quasi primogenitus aestimatus, praepositus tabernaculo, ut praetendas in castris sanctitatis et fidei, ad quae si alienigena accesserit, morte morietur, positus ut operias arcam Testamenti. Non enim omnes vident alta mysteriorum, quia operiuntur a levitis; ne videant qui videre non debent, et sumant qui servare non possunt. Moyses denique circumcisionem vidit spiritualem: sed operuit eam, ut in signo circumcisionem praescriberet. Vidit azyma veritatis et sinceritatis, vidit passionem Domini: operuit azymis corporalibus azyma veritatis, operuit passionem Domini, agni vel vituli immolatione. 281 Et boni levitae servaverunt mysterium, fidei suae tegmine; et tu mediocre putas quod commissum est tibi? Primum ut alta Dei videas, quod est sapientiae: deinde 282 ut excubias pro populo deferas, quod est justitiae: castra defendas, tabernaculumque 68 tuearis, quod est fortitudinis: te ipsum continentem ac sobrium praestes, quod est temperantiae.
 
 
-[0100A] {#pl.16.0100a}
+[100A] {#pl.16.100a}
 251. Haec 283 virtutum genera principalia constituerunt etiam hi qui foris sunt: 284 sed communitatis superiorem ordinem quam sapientiae judicaverunt; cum sapientia fundamentum sit, justitia opus sit, quod manere non potest, nisi fundamentum habeat. Fundamentum autem Christus est (I Cor. III, 11) .
 252. Prima ergo fides, 285 quae est sapientiae, ut Salomon dicit, secutus patrem: Initium sapientiae timor Domini (Prov. IX, 10) . Et lex dicit: Diliges Dominum Deum tuum, diliges proximum tuum (Deut. VI, 5) . Pulchrum est enim ut gratiam tuam atque officia in societatem humani generis conferas. 286 Sed primum illud decorum est, ut quod habes pretiosissimum, hoc est, mentem tuam, qua nihil habes praestantius, Deo deputes. Cum solveris auctori debitum, licet ut opera tua in beneficentiam et adjumenta hominum conferas, atque opem feras necessitatibus, aut pecunia, aut officio, aut etiam quocumque munere; quod late patet in vestro ministerio: pecunia, ut subvenias: debito, ut obligatum liberes: officio, ut servanda suscipias, quae metuat amittere, qui deponenda credidit.
 
 
-[0100B] {#pl.16.0100b}
+[100B] {#pl.16.100b}
 253. Officium est igitur depositum servare ac reddere. 287 Sed interdum commutatio fit, aut tempore, aut necessitate, ut non sit officium reddere quod acceperis; ut si quis contra patriam, opem Barbaris ferens, pecuniam apertus hostis reposcat: aut si cui reddas, cum adsit qui extorqueat: si furenti restituas, cum servare non queat: si insanienti gladium depositum non neges, quo se ille interimat, nonne solvisse contra officium est? Si furto quaesita sciens suscipias, ut fraudetur qui amiserat, nonne contra officium est?
 
 
-[0100C] {#pl.16.0100c}
+[100C] {#pl.16.100c}
 254. Est etiam contra officium (22, quaest. 4, c. Est etiam) nonnumquam 288 solvere promissum, sacramentum custodire: ut Herodes qui juravit quoniam 289 quidquid petitus esset, daret filiae Herodiadis, et necem Joannis praestitit, ne promissum negaret (Matth. XIV, 7 et seq.) . Nam de Jephthe quid dicam, qui immolavit filiam, quae sibi victori prima occurrerat, quo votum impleret, quod spoponderat, ut quidquid sibi primum occurrisset, offerret Deo (Judic. XI, 39) ? Melius fuerat 69 nihil tale promittere, quam promissum solvere parricidio.
 
 
-[0101A] {#pl.16.0101a}
+[101A] {#pl.16.101a}
 255. Haec quanti consilii sit prospicere, non ignoratis. Et ideo eligitur levita 290 , qui sacrarium custodiat, ne fallatur consilio, ne fidem deserat, ne mortem timeat, ne quid intemperantius gerat, ut specie ipsa gravitatem praeferat 291 : nec solum animum, sed etiam oculos continentes habere quem deceat; ne vel ipse frontem sobrietatis fortuitus violet occursus; quoniam: Qui viderit mulierem ad concupiscendam eam, adulteravit eam in corde suo (Matth. V, 28) . Ita adulterium non solum facti colluvione, sed etiam aspectus intentione committititur.
 
 
-[0101B] {#pl.16.0101b}
+[101B] {#pl.16.101b}
 256. Magna haec videntur, ac nimis severa, sed in magno munere non superflua; quando tanta est levitarum gratia, ut de his Moyses in benedictionibus diceret: Date Levi 292 viros ejus, date Levi manifestos ejus, date Levi sortem suffragii sui, et veritatem ejus viro sancto, quem tentaverunt in tentationibus, maledixerunt super 70 aquam contradictionis. Qui dicit patri suo et matri: Non novi te; et fratres suos non cognovit, et filios suos abdicavit: hic custodit verba tua, et testamentum tuum observavit (Deut. XXXIII, 8 et seq.) .
 
 
-[0102A] {#pl.16.0102a}
+[102A] {#pl.16.102a}
 257. Illi ergo viri ejus, et manifesti ejus, qui nihil in corde doli habeant, nihil fraudis occultent, sed verba ejus custodiant, et in corde suo conferant, sicut conferebat et Maria (Luc. II, 19) : qui suos parentes officio suo non noverint praeferendos, qui violatores oderint castitatis, pudicitiae ulciscantur injuriam, noverint officiorum tempora; quod majus, quod minus sit, quod cui aptum tempori est, et ut id solum sequantur quod honestum est; 293 sane ubi duo honesta, id quod honestius est, praeponendum putent; hi jure benedicti.
 
 
-[0102B] {#pl.16.0102b}
+[102B] {#pl.16.102b}
 28. Si quis ergo manifestet justitias Dei, 294 incensum imponat: Benedic, Domine, virtutem ipsius, opera manuum ejus suscipe (Deut. XXXIII, 10) ; ut gratiam prophaeticae benedictionis inveniat apud eum qui vivit et regnat in saecula saeculorum, Amen.
 
 ### LIBER SECUNDUS.
@@ -1137,78 +1136,78 @@ LIBER SECUNDUS.
 ### 69 CAPUT I.
 
 
-[0103] {#pl.16.0103}
+[103] {#pl.16.103}
 69
 CAPUT I.
 
 
-[0103A] {#pl.16.0103a}
+[103A] {#pl.16.103a}
 Vitae beatitudinem acquiri honestate, quippe qua Christianus gloriam et favores hominum spernens, opera sua Deo soli placere in votis habet.
 1. Superiore 295 libro de officiis tractavimus, quae convenire honestati arbitraremur, in qua vitam beatam positam esse nulli dubitaverunt, quam Scriptura appellat vitam aeternam. Tantus enim splendor 296 honestatus est, ut vitam beatam efficiant tranquillitas conscientiae, et securitas innocentiae. Et ideo sicut exortus sol lunae globum et caetera stellarum abscondit lumina, ita fulgor honestatis, ubi vero et incorrupto vibrat decore, caetera quae putantur bona secundum voluptatem corporis, 70 aut secundum saeculum clara et illustria, obumbrat.
 2. Beata plane, quae non alienis aestimatur judiciis, sed domesticis percipitur sensibus, tamquam sui judex. Neque enim populares opiniones pro mercede aliqua requirit, neque pro supplicio pavet. Itaque quo minus sequitur gloriam, eo magis super eam eminet. Nam qui gloriam requirunt, his ea merces praesentium, umbra futurorum est, quae impediat vitam aeternam; quod in Evangelio scriptum est: Amen dico vobis, perceperunt mercedem suam (Matth. VI, 2) ; de his scilicet qui velut 297 tuba canente, vulgare liberalitatem suam quam faciunt circa pauperes, gestiunt. Similiter et de jejunio quod ostentationis causa faciunt: Habent, inquit, mercedem suam.
 
 
-[0103B] {#pl.16.0103b}
+[103B] {#pl.16.103b}
 3. Honestatis igitur est vel misericordiam facere, 71 vel jejunium deferre in abscondito; ut mercedem videaris a solo Deo tuo quaerere, non etiam ab hominibus. Nam qui ab hominibus quaerit, habet mercedem suam: qui autem a Deo, habet vitam aeternam: quam praestare non potest nisi auctor aeternitatis, sicut illud est: Amen, dico tibi, hodie mecum eris in paradiso (Luc. XXIII, 43) . Unde expressius Scriptura vitam aeternam appellavit eam quae sit beata; ut non hominum opinionibus 298 aestimandum relinqueretur, sed divino judicio committeretur.
 
 ### CAPUT II.
 
 
-[0104A] {#pl.16.0104a}
+[104A] {#pl.16.104a}
 CAPUT II.
 Variae philosophorum de beatitudine opiniones: eam in Dei cognitione ac bonorum operum studio consistere primum probatur ex Evangelio: tum ne a philosophis videatur hoc sumptum, prophetarum testimoniis confirmatur.
 4. Itaque philosophi 299 vitam beatam, alii in non dolendo posuerunt, ut Hieronymus: alii in rerum scientia, ut Herillus, qui audiens ab Aristotele et Theophrasto mirabiliter laudatam esse rerum scientiam, solam eam quasi summum bonum posuit; cum illi eam quasi bonum, non quasi solum bonum laudaverint. Alii 300 voluptatem dixerunt, ut Epicurus: alii, ut Callipho, et post eum Diodorus, ita interpretati sunt, ut alter ad voluptatem, alter ad vacuitatem doloris, consortium honestatis adjungerent, quod sine ea non possit esse beata vita. Zenon Stoicus solum et summum bonum quod honestum est: Aristoteles autem vel Theophrastus et caeteri peripatetici in virtute quidem, hoc est honestate vitam beatam esse, sed compleri ejus beatitudinem etiam 301 corporis atque externis bonis asseruerunt.
 
 
-[0104B] {#pl.16.0104b}
+[104B] {#pl.16.104b}
 5. Scriptura autem divina vitam aeternam in cognitione posuit divinitatis, et fructu bonae operationis. Denique utriusque assertionis Evangelicum suppetit testimonium. Nam et de scientia ita dixit Dominus Jesus: Haec est autem vita aeterna, ut cognoscant te solum verum Deum, et quem misisti Jesum Christum (Joan. XVII, 3) . Et de operibus ita respondit: Omnis qui reliquerit domum, vel fratres, aut sorores, aut patrem, aut matrem, aut uxorem, aut filios, aut agros propter nomen meum, centuplum accipiet, et vitam aeternam possidebit (Matth. XIX, 29) .
 
 
-[0104C] {#pl.16.0104c}
+[104C] {#pl.16.104c}
 6. Sed ne aestimetur hoc recens esse, et prius tractatum a philosophis, quam in Evangelio praedicatum (anteriores enim Evangelio philosophi, id est, Aristoteles et Theophrastus, vel Zenon atque Hieronymus, sed posteriores prophetis), 72 accipiant quam longe antequam philosophorum nomen audiretur, per os sancti David utrumque aperte videatur expressum. Scriptum est enim: Beatus quem tu erudieris, Domine; et de lege tua docueris eum (Psal. XCIII, 12) . Habemus et alibi: Beatus vir qui timet Dominum, in mandatis ejus cupiet nimis (Ps. CXI, 1) . Docuimus de cognitione, cujus praemium aeternitatis fructum esse memoravit, adjiciens Propheta, 302 quia in domo hujus timentis Dominum, vel eruditi in Lege, et cupientis in mandatis divinis: Gloria et divitiae, et justitia ejus manet in saeculum saeculi (Ibid. 3) . De operibus quoque in eodem psalmo subjunxit vitae aeternae suppetere praemium viro justo. Denique ait: Beatus vir qui miseretur et commodat, disponet sermones suos in judicio; quia in saeculum non commovebitur. In memoria aeterna erit justus (Ibid., 5, 6) . Et infra: Dispersit, dedit pauperibus, justitia ejus manet in aeternum (Ibid., 9) .
 
 
-[0105B] {#pl.16.0105b}
+[105B] {#pl.16.105b}
 7. Habet ergo vitam aeternam fides, quia fundamentum est bonum: habent et bona facta, quia vir justus et dictis et rebus probatur. Nam si exercitatus sit in sermonibus, et desidiosus in operibus, prudentiam suam 303 factis refellit: et gravius est scire quid facias, nec fecisse quod faciendum cognoveris. Contra quoque strenuum esse in operibus, affectu infidum, ita est ac si vitioso fundamento pulchra culminum velis elevare fastigia: quo plus exstruxeris, plus corruit; quia sine munimento fidei bona opera non possunt manere. Infida statio in portu navem perforat, et arenosum solum cito cedit, nec potest impositae aedificationis sustinere onera. Ibi ergo plenitudo praemii, ubi virtutum perfectio, et quaedam in factis atque dictis aequalitas sobrietatis.
 
 ### CAPUT III.
 
 
-[0105C] {#pl.16.0105c}
+[105C] {#pl.16.105c}
 CAPUT III.
 Petita e Scripturis beatitudinis definitio expenditur, demonstraturque nihil ipsi vel propter externa bona accedere, vel decedere propter incommoda.
 8. Et quoniam sola rerum scientia explosa est, vel quasi inanis secundum Philosophiae disputationes superfluas, vel quasi semiperfecta sententia; consideremus quam enodem de eo divina scriptura absolvat sententiam, de quo 304 tam multiplices et implicatas atque confusas videmus esse quaestiones Philosophiae. Nihil enim bonum Scriptura nisi quod honestum asserit, virtutemque in omni rerum statu beatam judicat, quae neque augeatur bonis corporis, vel externis, neque minuatur adversis: nihilque tam beatum, nisi quod a peccato alienum sit, 73 plenum innocentiae, repletum gratiae Dei. Scriptum est enim: Beatus vir qui non abiit in consilio impiorum, et in via peccatorum non stetit, et in cathedra pestilentiae non sedit: sed in lege Domini fuit voluntas ejus (Ps. I, 1, 2) . Et alibi: Beati immaculati in via, qui ambulant in lege Domini (Ps. CXVIII, 1) .
 
 
-[0106A] {#pl.16.0106a}
+[106A] {#pl.16.106a}
 9. Innocentia igitur et scientia beatum faciunt. Bonae quoque operationis mercedem esse beatitudinem vitae aeternae superius advertimus (Sup., cap. 2) . Restat igitur ut spreto patrocinio voluptatis, aut doloris metu (quorum alterum quasi infractum et molliculum, alterum quasi eviratum et infirmum 305 despuit), in ipsis doloribus vitam beatam eminere demonstret. Quod facile doceri potest, cum legerimus: Beati estis, cum vobis maledicent, et persequentur, et dicent omne malum adversus vos propter justitiam. Gaudete et exsultate, quoniam merces vestra copiosa est in coelo. Sic enim persecuti sunt et prophetas, qui erant ante vos (Matth. V, 11, 12) . Et alibi Qui vult venire post me, 306 tollat crucem suam, et sequatur me (Matth. XVI, 24) .
 
 ### CAPUT IV.
 
 
-[0106B] {#pl.16.0106b}
+[106B] {#pl.16.106b}
 CAPUT IV.
 Idem argumentum, scilicet rebus externis non minui neque augeri beatitudinem, veterum exemplis illustratur.
 10. Est ergo beatitudo et in doloribus, quos plena suavitatis virtus comprimit et coercet, ipsa sibi domesticis opibus abundans, 307 vel ad conscientiam, vel ad gratiam. Neque enim parum beatus Moyses, cum Aegyptiorum vallatus populis, et mari clausus, per fluctus sibi et populo patrum pedestrem viam piis meritis invenisset (Exod. XIV, 13) . Quando autem fortior, quam tunc cum extremis circumventus periculis non desperabat salutem, sed exigebat triumphum?
 
 
-[0106C] {#pl.16.0106c}
+[106C] {#pl.16.106c}
 11. Quid Aaron, quando se beatiorem credidit, quam tunc quando medius stetit inter vivos ac mortuos, et objectu sui statuit mortem, ne ad vivorum transiret agmina a cadaveribus mortuorum (Num. XVI, 48) ? Quid de puero Daniele loquar, qui tam sapiens erat, ut inter leones fame exasperatos, nulla bestialis saevitiae formidine frangeretur: ita alienus a metu, ut posset epulari, nec vereretur, ne ad pastum exemplo sui feras provocaret (Dan. XIV) ?
 
 
-[0106D] {#pl.16.0106d}
+[106D] {#pl.16.106d}
 12. Est ergo et in dolore virtus, quae sibi bonae suavitatem exhibeat conscientiae; et ideo indicio est, quod non minuat dolor virtutis voluptatem. Sicut ergo nulla virtuti decessio beatitudinis per dolorem, ita etiam nulla accessio per voluptatem corporis aut commodorum gratiam. De quibus pulchre Apostolus ait: Quae mihi lucra fuerunt, haec duxi propter Christum detrimenta esse (Phil. III, 7, 8) . Et addidit: Propter quem omnia damna duxi, et aestimo ut stercora, ut Christum lucrifaciam (Hebr. XI, 26) .
 
 
-[0107A] {#pl.16.0107a}
+[107A] {#pl.16.107a}
 13. Denique Moyses damnum suum credidit thesauros esse Aegyptiorum, et opprobrium Dominicae crucis praetulit: nec tunc dives cum abundaret pecunia, nec postea pauper cum egeret alimento; nisi forte tunc alicui minus beatus 74 videretur fuisse, cum in deserto quotidiana alimonia sibi et populo suo deforet. Sed quod summi boni ac beatitudinis nemo negare audeat, manna ei, hoc est, panis Angelorum ministrabatur e coelo: carnis quoque quotidiana pluvia totius plebis epulis redundabat (Exod. XVI, 13 et seq.) .
 
 
-[0107B] {#pl.16.0107b}
+[107B] {#pl.16.107b}
 14. Eliae quoque sancto panis ad victum deerat, si quaereretur (III Reg. XVII, 6) : sed non videbatur deesse, quia non quaerebatur. Itaque diurno corvorum obsequio mane panis, caro ad vesperam deferebatur. Numquid ideo minus beatus, quia pauper erat sibi? Minime. Immo eo magis beatus, quia erat Deo dives. Aliis enim quam sibi divitem esse praestat, ut iste erat, qui tempore famis cibum a vidua petebat, largiturus ut hydria farinae per triennium et sex menses non deficeret, et quotidianos usus olei vas viduae inopi sufficeret ac ministraret (Ibid., 14) . Merito ibi volebat Petrus esse, ubi istos videbat (Matth. XVII, 4) . Merito in monte cum Christo in gloria apparuerunt; quia et ipse pauper factus est, cum dives esset.
 
 
-[0107C] {#pl.16.0107c}
+[107C] {#pl.16.107c}
 15. Nullum ergo adminiculum praestant divitiae ad vitam beatam. Quod evidenter Dominus in Evangelio demonstravit dicens: 308 Beati pauperes, quoniam vestrum est regnum Dei. Beati qui nunc esuriunt et sitiunt, quia saturabuntur. Beati qui nunc fletis, quia ridebitis (Luc. VI, 20 et seq.) . Itaque paupertatem, famem, dolorem, quae putantur mala, non solum impedimento non esse ad vitam beatam, sed etiam adjumento evidentissime pronuntiatum est.
 
 ### CAPUT V.
@@ -1217,17 +1216,17 @@ Quae putantur bona, plerumque impedimento esse ad beatam vitam: et quae mala, ma
 16. Sed et illa quae videntur bona, divitias, satietatem, laetitiam expertem doloris, detrimento esse ad fructum beatitudinis, Dominico declaratum judicio liquet, cum dicitur: Vae vobis divitibus, quia habetis consolationem vestram! Vae vobis qui saturati estis, quia esurietis (Ibid., 24 et seq.) ! Et illis qui rident, quia lugebunt. Sic ergo non solum adminiculo non sunt ad vitam beatam 309 corporis, aut externa bona, sed etiam dispendio sunt.
 
 
-[0108A] {#pl.16.0108a}
+[108A] {#pl.16.108a}
 17. Inde enim beatus Nabuthe etiam cum lapidaretur a divite (III Reg. XXI, 13) , quia pauper et infirmus adversus opes regias, solo erat affectu et religione dives, ut pecunia regali non commutaret paternae vineae haereditatem: eoque perfectus, quia sanguine proprio defenderet jura majorum suorum. Inde quoque miser Achab etiam suo judicio, quia pauperem necari fecerat; ut ejus possideret vineam.
 18. Certum est solum et summum bonum esse virtutem, eamque abundare solam ad vitae fructum beatae: nec externis aut corporis bonis, sed virtute sola vitam praestari beatam, per quam vita aeterna acquiritur. Vita enim beata fructus praesentium: vita autem aeterna spes futurorum est.
 
 
-[0108B] {#pl.16.0108b}
+[108B] {#pl.16.108b}
 75 19. Sunt tamen qui in hoc corpore tam infirmo, tam fragili, impossibilem vitam beatam putent, in quo necesse est 310 angi, dolere, deplorare, aegrescere: quasi vero ego in corporis exsultatione dicam vitam beatam consistere, et non in altitudine sapientiae, suavitate conscientiae, virtutis sublimitate. Non enim in passione esse, sed victorem esse passionis beatum est, nec frangi temporalis 311 motu doloris.
 20. Pone accidere haec quae gravia ad vim doloris feruntur, caecitatem, exsilium, famem, stuprum filiae, amissionem liberorum. Quis neget beatum Isaac, qui non videbat in senectute, et beatitudines suis benedictionibus conferebat (Gen. XVII, 1 et seq.) ? Annon beatus Jacob qui profugus patria domo, mercenarius pastor exsilium sustinuit, filiae pudicitiam ingemuit esse temeratam, famem pertulit (Gen. XXXI, 1, et seq.) ? Non ergo beati quorum fide Deus accipit testimonium, cum dicitur: Deus Ahrabam, Deus Isaac, Deus Jacob (Gen. XXXIV, 1 et seq.) ? Misera est servitus, sed non miser Joseph; immo plane beatus, cum dominae libidines in servitute positus coerceret (Gen. XXXIV, 8 et seq.) Quid de sancto David loquar, qui trium filiorum deploravit 312 obitum (II Reg. XIII, 3) , et quod his durius, incestum filiae (II Reg. XVIII, 33) ? Quomodo non beatus, de cujus successionne beatitudinis auctor exortus est, qui plurimos fecit beatos? Beati enim qui non viderunt et crediderunt (Joan. XX, 29) . Fuerunt et ipsi in sensu infirmitatis, sed evaluerunt de infirmitate fortes. Quid laboriosius autem sancto Job vel 313 in domus incendio, vel filiorum decem interitu momentaneo, doloribus corporeis? Numquid minus beatus, quam si illa non pertulisset, in quibus magis probatus est (Job I, 14 seq.; II, 7 seq.) ?
 
 
-[0109A] {#pl.16.0109a}
+[109A] {#pl.16.109a}
 21. Esto tamen fuisse in illis aliquid acerbitatis, quem virtus animi non abscondit dolorem. Neque enim 314 profundum mare negaverim, quia vadosa sunt littora; neque coelum lucidum, quia interdum obtexitur nubibus: neque terram fecundam, quia aliquibus locis jejuna 315 glarea est: aut laetas segetes, quia intermixtam solent habere sterilem avenam. Similiter puta 316 beatae messem conscientiae interpellari aliquo acerbo doloris. Nonne totius manipulis vitae beatae, si quid forte accidit adversi atque amaritudinis, tamquam sterilis avena absconditur, aut tamquam lolii amaritudo frumenti suavitate obducitur? 317 Sed jam ad proposita pergamus.
 
 ### 76 CAPUT VI.
@@ -1235,104 +1234,104 @@ Quae putantur bona, plerumque impedimento esse ad beatam vitam: et quae mala, ma
 CAPUT VI.
 
 
-[0109B] {#pl.16.0109b}
+[109B] {#pl.16.109b}
 De utili non quaestuoso illo, sed justo et honesto, quod etiam damnis quaeritur: ac dividitur in utile corporeum et pietatis.
 22. Superiore libro ita 318 divisionem fecimus, ut primo loco esset honestum ac decorum, a quo officia ducerentur, secundo loco quid utile. Et quemadmodum in primo diximus quia inter honestum et decorum est quaedam distinctio, quae magis intelligi quam explicari possit: sic et cum utile tractamus, considerandum videtur quid utilius.
 23. 319 Utilitatem autem non pecuniarii lucri aestimatione subducimus, sed acquisitione pietatis; sicut Apostolus ait: Pietas autem ad omnia utilis est, promissionem habens vitae praesentis et futurae (I Tim. IV, 8) . Itaque in scripturis divinis, si diligenter quaeramus, saepe invenimus quod honestum est, utile vocari: Omnia mihi licent, sed non omnia utilia sunt (I Cor., VI, 12) . Supra de vitiis loquebatur. Hoc ergo dicit: Licet peccare, sed non decet. In potestate sunt peccata, sed non sunt honesta. Luxuriari promptum, sed non justum. Non enim Deo esca, sed ventri colligitur.
 
 
-[0109C] {#pl.16.0109c}
+[109C] {#pl.16.109c}
 24. Ergo quia quod utile, id etiam justum: justum est ut 320 serviamus Christo qui nos redemit; ideo justi, qui pro ejus nomine morti se obtulerunt: injusti qui declinaverunt, 321 de quibus dicit: Quae utilitas insanguine meo (Psal. XXIX, 10) ; id est, qui justitiae meae profectus? Unde et illi: Alligemus justum, quia inutilis est nobis Esai. III, 10), 322 id est, injustus qui nos arguit, condemnat, corripit. Licet hoc possit etiam ad avaritiam hominum impiorum derivari, quae perfidiae vicina est; sicut in Juda proditore legimus, qui avaritiae studio et pecuniae cupiditate, laqueum proditionis incurrit atque incidit.
 
 
-[0110A] {#pl.16.0110a}
+[110A] {#pl.16.110a}
 25. De hac igitur tractandum est utilitate, quae sit plena honestatis, sicut ipsis verbis definivit Apostolus dicens: Hoc autem ad utilitatem vestram dico, non ut laqueum injiciam vobis, sed ad id quod honestum est (I Cor. VII, 35) . Liquet igitur 323 quod honestum est, utile esse; et quod utile, honestum: et quod utile justum; et quod justum, utile. Neque enim mihi ad mercatores lucri cupidine avaros, sed ad filios sermo est, et sermo de Officiis, quae vobis quos elegi in ministerium Domini, inculcare gestio atque infundere; ut ea quae mentibus ac moribus vestris usu atque institutione inolita atque 77 impressa sunt, etiam sermone ac disciplina aperiantur.
 
 
-[0110B] {#pl.16.0110b}
+[110B] {#pl.16.110b}
 26. Itaque de utilitate dicturus, utar illo versiculo prophetico: Declina cor meum in testimonia tua, et non in avaritiam (Psal., 118, 36) ; ne utilitatis sonus excitet pecuniae cupiditatem. Denique aliqui habent: Declina cor meum in testimonia tua, et non ad utilitatem; hoc est, illam quaestuum nundinas aucupantem utilitatem, illam usu hominum ad pecuniae studia inflexam ac derivatam. Vulgo enim hoc solum dicunt utile, quod quaestuosum: nos autem de ea tractamus utilitate, quae damnis quaeritur; ut Christum lucremur, cujus quaestus est pietas cum sufficientia (I Tim. VI, 6) . Magnus profecto quaestus, 324 quo pietatem acquirimus, quae apud Deum dives est, non caducis facultatibus, sed muneribus aeternis; in quibus non tentatio lubrica, sed constans et perpetua sit gratia.
 
 
-[0110C] {#pl.16.0110c}
+[110C] {#pl.16.110c}
 27. Est igitur utilitas alia corporalis, alia pietatis, sicut divisit Apostolus: Corporalis enim exercitatio ad modicum, inquit, utilis est: pietas autem ad omnia utilis est (I Tim. IV, 8) . Quid autem tam honestum, quam integritas? Quid tam decorum, quam immaculatum servare corpus, et inviolatum atque intaminatum pudorem? Quid etiam tam decorum, quam ut vidua uxor defuncto conjugi fidem servet? Quid etiam hoc utilius, quo regnum coeleste acquiritur? Sunt enim qui se castraverunt propter regnum coelorum (Matth., XIX, 12) .
 
 ### CAPUT VII.
 
 
-[0111A] {#pl.16.0111a}
+[111A] {#pl.16.111a}
 CAPUT VII.
 Utilitatem idem esse ac honestatem; nihil autem utilius dilectione, quae mansuetudine, affabilitate, beneficentia, justitia aliisque virtutibus comparatur; quemadmodum ex Moysis atque Davidis historia datur intelligi: postremo et e dilectione fidem nasci, et rursus e fide dilectionem.
 28. Est igitur non solum familiare contubernium honestatis et utilitatis, sed eadem quoque utilitas, quae honestas. Ideo et ille qui regnum coelorum volebat omnibus aperire, non quod sibi utile quaerebat, sed quod omnibus. Unde ordo quidam nobis et gradus faciendus est, etiam ab his usitatis et communibus ad ea quae sunt praecellentia; ut ex pluribus utilitatis colligamus profectum.
 
 
-[0111B] {#pl.16.0111b}
+[111B] {#pl.16.111b}
 29. Ac primum noverimus nihil tam utile, 325 quam diligi: nihil tam inutile, quam non amari; nam odio haberi exitiale ac nimis capitale arbitror. Itaque id agamus, ut omni sedulitate commendemus existimationem opinionemque nostram, ac primum 326 placiditate mentis et animi benignitate influamus in affectum hominum. Popularis enim et grata est omnibus bonitas, nihilque quod tam facile illabatur humanis sensibus. Ea si mansuetudine morum ac facilitate, tum moderatione praecepti, 327 et affabilitate sermonis, verborum honore, patienti quoque sermonum vice, modestiaeque adjuvetur gratia, incredibile quantum procedit ad cumulum dilectionis.
 
 
-[0111C] {#pl.16.0111c}
+[111C] {#pl.16.111c}
 78. 30. 328 Legimus enim non solum in privatis; sed etiam in ipsis regibus, quantum facilitas blandae 329 affabilitatis profecerit, aut superbia verborumque obfuerit tumor; ut regna ipsa labefactaret, et potestatem solveret. Jam si quis 330 consilio, usu, ministerio, officiis popularem comprehendat gratiam: aut si quis periculum suum pro universa plebe offerat; non est dubium quod tantum charitatis a plebe in eum refundatur, ut populus salutem ejus et gratiam sibi praeferat.
 31. Quantas Moyses a populo illatas 331 absorbebat contumelias (Exod. XXXII, 11 et seq.) : et cum Dominus in insolentes vindicare vellet; se tamen pro populo offerebat frequenter, ut indignationi divinae plebem subduceret! 332 Quam miti sermone post injurias appellabat populum, consolabatur in laboribus, delinibat oraculis, fovebat operibus: et cum Deo constanter loqueretur (Gen., XXXIII, 8 et seq.) ; homines tamen humili et grata appellatione affari solebat! Merito aestimatus est supra homines, ut et vultum ejus non possent intendere (Gen., XXXIV, 29 et seq.) , et sepulturam ejus non repertam crederent (Deut., XXXIV, 6) ; quia sic sibi totius plebis mentes devinxerat, ut plus eum pro mansuetudine diligerent, quam pro factis admirarentur (I Reg. X, 12, et alibi) .
 
 
-[0112A] {#pl.16.0112a}
+[112A] {#pl.16.112a}
 32. Quid ejus imitator sanctus David, electus ex omnibus ad plebem regendam, quam mitis et blandus, humilis spiritu, sedulus corde, facilis affectu! Ante regnum se pro omnibus offerebat: rex cum omnibus aequabat suam militiam, et partiebatur laborem: fortis in praelio, mansuetus in imperio, patiens in convicio, ferre magis promptus quam referre injurias. Ideo tam charus erat omnibus, ut juvenis ad regnum etiam invitus peteretur, resistens cogeretur, senex ne praelio interesset a suis rogaretur; quod mallent omnes pro ipso periclitari, quam illum pro omnibus.
 
 
-[0112B] {#pl.16.0112b}
+[112B] {#pl.16.112b}
 33. Ita sibi gratis officiis plebem obligaverat (II Reg., II, 2, et seq.) , primum, ut in discordiis populi exsulare in Hebron mallet, quam in Hierusalem regnare: deinde, ut etiam in hoste positam virtutem diligeret: justitiam etiam his qui arma contra se tulerant aeque ac suis praestandam putaret: denique (II Reg., III, 32 et seq.) fortissimum adversae partis propugnatorem Abner ducem et inferentem praelia miratus est, et orantem pacis gratiam non aspernatus, honoravit convivio: interemptum insidiis doluit et flevit, prosecutus exsequias honestavit; mortem ultus, conscientiae fidem praestitit, quam filio inter haereditaria jura transcripsit, magis sollicitus, ne innocentis mortem inultam relinqueret, quam quo suam mortem doleret.
 
 
-[0112C] {#pl.16.0112c}
+[112C] {#pl.16.112c}
 34. Non mediocre istud, praesertim in rege, sic obire humilitatis munia, ut communem se exhiberet etiam infimis, alieno periculo cibum non quaerere, potum recusare (II Reg. XXIII, 13 et seq.) , peccatum fateri, seque ipsum pro populo offerre morti, ut in se divina indignatio converteretur, cum ferienti angelo offerens se diceret: Ecce sum, ego peccavi, 79 et ego pastor malum feci, et iste grex quid fecit? Fiat manus tua in me.
 35. Nam quid alia dicam, quod dolum meditantibus os suum non aperiebat, et, tamquam non audiens, nullum sermonem referendum putabat: non respondebat conviciis: cum sibi derogaretur, orabat: cum malediceretur, benedicebat? Ambulans in simplicitate, et superborum 333 fugitans, sectator immaculatorum, qui cinerem miscebat alimentis suis, cum peccata propria deploraret, et potum suum temperabat fletibus (Psal. XXXVII, 14, et alibi) . Merito sic expetitus est ab universo populo, ut venirent ad eum omnes tribus Israel dicentes: Ecce nos ossa tua et caro tua sumus: heri et nudiustertius cum esset Saul, et regnaret super nos; tu eras qui producebas et inducebas Israel. Et dixit tibi Dominus: Tu pasces populum meum (II Reg. V, 1 et seq.) . Et quid plura de eo dicam, de quo hujusmodi Dei processit sententia, ut de eo diceret: inveni David secundum cor meum (Psal. LXXXVIII, 21) ? Quis enim in sanctitate cordis et justitia sicut iste ambulavit, ut impleret voluntatem Dei: propter quem et delinquentibus posteris ejus venia data, et praerogativa est reservata haeredibus (III Reg. XI, 12, 13) ?
 
 
-[0113B] {#pl.16.0113b}
+[113B] {#pl.16.113b}
 36. Quis igitur non diligeret eum, quem videbat ita charum amicis; ut quia ipse sincere amicos diligebat, aeque diligi se a suis amicis arbitraretur? Denique parentes eum filiis suis, filii praeferebant parentibus. Unde graviter indignatus Saul, percutere Jonathan filium hasta voluit; quia pluris apud eum valere David amicitiam judicabat, quam vel pietatem, vel auctoritatem paternam (I Reg. XX, 30 et seq.) .
 37. Etenim ad incentivum charitatis communis plurimum proficit, si quis vicem amantibus reddat, nec minus redamare se probet, quam ipse amatur, idque amicitiae fidelis 334 pateat exemplis. Quid enim tam populare, quam gratia? Quid tam insitum naturae, quam ut diligentem diligas? Quid tam inolitum atque impressum affectibus humanis, quam ut eum amare inducas in animum, a quo te amari velis? Merito sapiens dicit: Perde pecuniam propter fratrem et amicum (Eccli. XXIX, 13) . Et alibi: Amicum salutare non erubescam, et a facie illius non me abscondam (Eccli. XXII, 31) . Siquidem vitae et immortalitatis medicamentum in amico esse Ecclesiasticus sermo testatur (Eccli. VI, 16) : et summum in charitate praesidium nemo dubitaverit, cum Apostolus dicat: Omnia suffert, omnia credit, omnia sperat, omnia sustinet, charitas numquam cadit (I Cor. XIII, 7 et seq.) .
 
 
-[0113C] {#pl.16.0113c}
+[113C] {#pl.16.113c}
 38. Ideo David non cecidit, quia charus fuit omnibus, et diligi a subjectis quam timeri maluit. 335 Timor enim temporalis tutaminis servat excubias, nescit diuturnitatis custodiam. Itaque ubi timor decesserit, audacia obrepit; quoniam fidem non timor cogit, sed affectus exhibet.
 
 
-[0113D] {#pl.16.0113d}
+[113D] {#pl.16.113d}
 39. Prima ergo ad commendationem nostri est 336 charitas. Bonum est ergo testimonium habere de plurimorum dilectione. Hinc nascitur 80 fides, ut committere se tuo affectui non vereantur etiam alieni, quem pluribus charum adverterint. Similiter etiam per fidem ad charitatem pervenitur; ut qui uni aut duobus praestiterit fidem, tamquam influat in animos universorum, et omnium acquirat gratiam.
 
 ### CAPUT VIII.
 
 
-[0114A] {#pl.16.0114a}
+[114A] {#pl.16.114a}
 CAPUT VIII.
 Nihil ad conciliandam gratiam magis valere quam consilia: sed eis confidere posse neminem, nisi justitia nitantur ac prudentia: quantum autem hae duae virtutes eluxerint in Salomone, ex ipsius celeberrimo judicio palam fieri.
 40. Duo igitur haec ad commendationem nostri plurimum operantur, 337 charitas et fides; et tertium hoc, si habeas quod in te admiratione dignum plerique existiment, et jure honorandum putent.
 
 
-[0114B] {#pl.16.0114b}
+[114B] {#pl.16.114b}
 41. Et quia consiliorum usus maxime conciliat homines, ideo 338 prudentia et justitia in unoquoque desideratur, et ea exspectantur a pluribus; ut in quo ea sint, illi deferatur fides, quod possit utile consilium ac fidele desideranti dare. Quis enim ei se committat, quem non putet plus sapere, quam ipse sapiat qui quaerit consilium? Necesse est igitur ut praestantior sit a quo consilium petitur, quam ille est qui petit. Quid enim consulas hominem, quem non arbitreris posse melius aliquid reperire, quam ipse intelligis?
 42. Quod si eum inveneris qui vivacitate ingenii, mentis vigore atque auctoritate praestet, et accedat eo ut exemplo et usu paratior sit, praesentia solvat pericula, prospiciat futura, denuntiet imminentia, argumentum expediat, remedium ferat in tempore, paratus sit non solum ad consulendum, sed etiam ad subveniendum; huic ita fides habetur, ut dicat qui consilium petit: Et si mala mihi evenerint per illum, sustineo (Eccli. XXII, 31) .
 
 
-[0114C] {#pl.16.0114c}
+[114C] {#pl.16.114c}
 43. Hujusmodi igitur viro salutem nostram et existimationem committimus, qui sit, ut supra diximus, justus et prudens. Facit enim 339 justitia, ut nullus sit fraudis metus: facit etiam prudentia, ut nulla sit erroris suspicio. Promptius tamen nos justo viro quam prudenti committimus, ut secundum usum vulgi loquar. 340 Caeterum sapientum definitione, in quo una virtus est, concurrunt caeterae, nec potest sine justitia esse prudentia. Quod etiam in nostris invenimus; dicit enim David: Justus miseretur et fenerat (Psal. XXXVI, 21) . Quid feneret justus, alibi dicit: Jucundus vir qui miseretur et fenerat, disponet sermones suos in judicio (Psal. CXI, 5) .
 
 
-[0114D] {#pl.16.0114d}
+[114D] {#pl.16.114d}
 44. Ipsum illud nobile Salomonis judicium nonne sapientiae plenum ac justitiae est? Itaque spectemus illud si ita est. Duae, inquit mulieres in conspectu regis Salomonis steterunt, et dixit una ad eum: Audi me, domine. Ego et 81 haec mulier in uno habitantes cubiculo, ante diem tertium partu edito, singulos filios suscepimus, et erramus una, arbiter nullus domi, nec ulla alia nobiscum femina, nisi nos solae: et mortuus est filius ejus hac nocte, ut obdormivit super eum: et surrexit media nocte, et accepit filium meum de sinu meo, et collocavit eum in gremio suo, et filium suum mortuum posuit in sinu meo. Et surrexi mane, ut lactarem parvulum, et inveni mortuum. Et consideravi illum diluculo, et non erat filius meus. Et respondit altera: Non, sed filius meus est, qui vivit: filius autem tuus, qui mortuus est (III Reg. III, 16 et seq.) .
 
 
-[0115B] {#pl.16.0115b}
+[115B] {#pl.16.115b}
 45. Et haec erat contentio, cum utraque filium sibi vindicarent superstitem: defunctum autem suum negarent. Tunc rex jussit afferri machaeram, et infantem dividi, ac singulas partes dari singulis: dimidiam uni, et dimidiam alteri. Exclamabat mulier quae vero erat affectu percita: Nequaquam, domine, infantem dividas: detur potius illi, et vivat, et non interficias eum. At illa respondit altera: Neque meus, neque hujus sit infans, dividite eum. Et statuit rex dari infantem ei mulieri quae dixerat: Nolite interficere eum, sed date eum illi mulieri; quia mota sunt, inquit, viscera ejus in filio suo.
 46. Itaque non immerito aestimatus est intellectus Dei in eo esse; 341 quoniam quae occulta sunt Deo? Quid autem occultius internorum viscerum testimonio, in quae sapientis intellectus velut quidam pietatis descendit arbiter, et velut quamdam genitalis alvi vocem eruit; quia maternus patuit affectus, qui eligeret filium suum vel apud alienam vivere, quam in conspectu matris necari.
 
 
-[0115C] {#pl.16.0115c}
+[115C] {#pl.16.115c}
 47. Sapientiae igitur fuit latentes distinguere conscientias, ex occultis eruere veritatem; et velut quadam machaera, ita spiritus gladio penetrare non solum uteri, sed etiam animae et mentis viscera: justitiae quoque, ut quae suum necaverat, alienum non tolleret; sed vera mater reciperet suum. Denique etiam Scriptura hoc pronuntiavit: Audivit, inquit, omnis Israel hoc judicium, quod judicavit rex: et timuerunt a facie regis, eo quod intellectus Dei in eo esset, ut faceret justitiam (III Reg. III, 28) . Denique et ipse Salomon ita poposcit sapientiam, ut daretur sibi cor prudens audire et judicare cum justitia (Ibid., 9) .
 
 ### CAPUT IX.
 
 
-[0116A] {#pl.16.0116a}
+[116A] {#pl.16.116a}
 CAPUT IX.
 Quamvis individuae sint justitia atque prudentia, vulgi tamen cardinales virtutes distinguentis ingenio serviendum esse.
 48. Liquet igitur etiam secundum scripturam divinam, quae antiquior est, sapientiam sine justitia esse non posse; quia ubi una earum virtutum, ibi utraque est. Daniel quoque 82 quam sapienter alta interrogatione fraudulentae accusationis deprehendit mendacium, ut calumniatorum sibi responsio non conveniret! Prudentiae igitur fuit vocis suae testimonio reos prodere: justitiae quoque, nocentes supplicio dare, innocentem subducere (Dan. XIII, 54 et seq.) .
@@ -1341,60 +1340,60 @@ Quamvis individuae sint justitia atque prudentia, vulgi tamen cardinales virtute
 ### CAPUT X.
 
 
-[0116B] {#pl.16.0116b}
+[116B] {#pl.16.116b}
 CAPUT X.
 Salutem justi viri quam prudentis consilio magis committi: eum autem qui justitiam ac prudentiam in se conjunxerit, ab omnibus expeti solere: hujus rei exemplum fuisse tum Salomonem, de quo verba reginae Sabae exponuntur; tum Josephum, et Danielem.
 
 
-[0116C] {#pl.16.0116c}
+[116C] {#pl.16.116c}
 50. Prudentissimo cuique causam nostram committimus, et ab eo consilium promptius quam a caeteris poscimus. Praestat tamen fidele 344 justi consilium viri, et sapientissimi ingenio frequenter praeponderat. 345 Utilia enim vulnera amici, quam aliorum ascula (Prov. XXVII, 6) . 346 Deinde quia justi judicium est, sapientis autem argumentum: in illo censura disceptationis, in hoc calliditas inventionis.
 51. Quod si utrumque connectas, erit magna consiliorum salubritas, quae ab universis spectatur admiratione sapientiae et amore justitiae; ut omnes quaerant audire sapientiam ejus viri, in quo utriusque virtutis copula sit: sicut quaerebant omnes reges terrae videre faciem Salomonis, et audire sapientiam ejus; ita ut et Saba regina veniret ad eum, et tentaret eum in quaestionibus: Et venit, et omnia locuta est quae habebat in corde suo, et audivit omnem sapientiam Solomonis, nec ullum verbum praeterivit eam (III Reg. X, 2 et 3) .
 
 
-[0117A] {#pl.16.0117a}
+[117A] {#pl.16.117a}
 52. Quae sit ista, quam nihil praetereat, nec sit aliquid quod ei non annuntiaverit verus Salomon, cognosce, o homo, ex his quae audis loquentem: Verus est, inquit, sermo quem audivi in terra mea de sermonibus tuis, et de prudentia tua, et non credidi his qui dicebant mihi, donec veni, et viderunt oculi mei: et nunc non est nec dimidia quidem pars secundum ea quae annuntiabant mihi. Apposuisti bona super omnia quae audivi 83 in terra mea. Beatae mulieres tuae, et beati pueri tui qui assistunt tibi, qui audiunt omnem prudentiam tuam (Ibid., 6 et seq.) . Intellige convivium veri Salomonis, et quae apponuntur in eo convivio, intellige sapienter, et considera in qua terra congregatio nationum audierit famam sapientiae verae atque justitiae, et quibus eum viderit oculis, contemplantibus utique ea quae non videntur. Quoniam quae videntur, temporalia sunt: quae autem non videntur, aeterna (II Cor. IV, 14) .
 
 
-[0117B] {#pl.16.0117b}
+[117B] {#pl.16.117b}
 53. Quae sunt beatae mulieres, nisi illae de quibus dicitur, 347 quia multae verbum Dei audiunt et pariunt (Luc. XI, 28) ? Et alibi: Quicumque enim verbum Dei fecerit, ipse meus frater et soror et mater est (Matth. XII, 50) . Qui etiam pueri tui beati qui assistunt, nisi Paulus qui dicebat: Usque in hunc diem sto protestans minori ac majori (Act. XXVI, 22) , Simeon qui exspectabat in templo ut videret consolationem Israel (Luc. II, 25) ? Quomodo enim dimitti posceret, nisi quia assistens Domino, discedendi habere facultatem non poterat, nisi voluntatem Domini adeptus esset? Exempli causa propositus est nobis Salomon, a quo certatim ut audiretur ejus sapientia, postulabatur.
 
 
-[0117C] {#pl.16.0117c}
+[117C] {#pl.16.117c}
 54. 348 Joseph quoque nec in carcere feriatus erat, quo minus de rebus incertis consuleretur. Cujus consilium Aegypto universae profuit; ut non sentiret septem annorum sterilitatem, aliosque populos miserae famis levaret jejunio (Gen. XLI, 10 et seq.) .
 55. Daniel ex captivis, regalium consultorum arbiter factus, consiliis suis emendavit praesentia, annuntiavit futura. Ex his enim quae frequenter interpretatus ostenderat 349 veri se esse annuntium, fides ei in omnibus deferebatur (Dan. II, 10 et seq.) .
 
 ### CAPUT XI.
 
 
-[0117D] {#pl.16.0117d}
+[117D] {#pl.16.117d}
 CAPUT XI.
 
 
-[0118A] {#pl.16.0118a}
+[118A] {#pl.16.118a}
 Tertia conditio quae ad fidem alicui conciliandam valet, in Moyse, Daniele ac Josepho fulsisse ostenditur.
 56. Sed etiam 350 tertius locus de his qui admiratione digni aestimarentur, Joseph, Salomonis et Danielis exemplo decursus videtur. Nam quid de Moyse loquar, cujus omnis Israel quotidie consilia praestolabatur, quorum vita fidem faciebat prudentiae, admirationemque ejus augebat? Quis se non committeret consilio Moysi, cui seniores, si qua supra suum intellectum et virtutem esse arbitrarentur, dijudicanda servabant?
 57. Quis Danielis consilium refugeret, de quo Deus ipse dixit: Quis Daniele sapientior (Ezech. XXVIII, 3) ? Aut quomodo homines de eorum dubitare mentibus possent, quibus Deus tantam conferebat gratiam? Moysi consilio bella conficiebantur: Moysi meritis de coelo affluebat alimonia, potus e petra.
 
 
-[0118B] {#pl.16.0118b}
+[118B] {#pl.16.118b}
 58. Quam purus Danielis animus, ut mulceret barbaros mores, mitigaret leones (Dan. XIV, 39) ! Quae in illo temperantia! Quanta animi et corporis 84 continentia! Nec immerito mirabilis factus omnibus, quando (quod vehementer admirantur homines) regalibus fultus amicitiis, aurum non quaerebat, nec delatum sibi honorem pluris faciebat quam fidem. Quin etiam periclitari malebat pro lege Domini, quam pro gratia hominis inflecti.
 59. Nam de sancti Joseph (quem pene praeterieram) castimonia et justitia quid dicam; quarum altera illecebras beriles respuit, refutavit praemia: altera mortem contempsit, metum repulit, carcerem praeoptavit (Gen. XXXIX, 8 et seq.) ? Quis hunc privatae causae ad consulendum idoneum non judicaret, cujus ferax animus et mens fertilis, temporis sterilitatem quodam consiliorum et cordis ubere fecundavit (Gen. XLI, 25 et seq.) .
 
 ### CAPUT XII.
 
 
-[0118C] {#pl.16.0118c}
+[118C] {#pl.16.118c}
 CAPUT XII.
 Neminem ab homine vitiis contaminato consilium poscere; nec rursus a moroso et difficili: sed ab eo cujusmodi exemplar habemus in Scripturis.
 60. Advertimus igitur quod in acquirendis consiliis plurimum adjungat vitae probitas, virtutum praerogativa, benevolentiae usus, 351 facilitatis gratia. Quis enim in coeno fontem requirat? Quis e turbida aqua potum petat? Itaque ubi 352 luxuria est, ubi intemperantia, ubi vitiorum confusio; quis inde sibi aliquid hauriendum existimet? Quis non despiciat morum colluvionem? Quis utilem causae alienae judicet, quem videt inutilem vitae suae? Quis iterum 353 improbum, malevolum, contumeliosum non fugiat, et ad nocendum paratum; quis non eum omni studio declinet?
 
 
-[0119A] {#pl.16.0119a}
+[119A] {#pl.16.119a}
 61. Quis vero quamvis instructum ad consilii opem, difficili tamen accessu, ambiat; in quo sit illud, tanquam si quis aquae fontem praecludat? Quid enim prodest habere sapientiam, si consilium neges? Si consulendi intercludas copiam, clausisti fontem; ut nec aliis influat, nec tibi prosit.
 62. Pulchre autem et de illo convenit, qui habens prudentiam, 354 commaculat eam vitiorum sordibus, eo quod aquae exitum contaminet. 355 Degeneres animos vita arguit. Quomodo enim eum potes judicare consilio superiorem, quem videas inferiorem moribus? Supra me debet esse, cui me committere paro. An vero idoneum eum putabo, qui mihi det consilium, quod non det sibi: et mihi eum vacare credam, qui sibi non vacet: cujus animum voluptates occupent, 356 libido devincat, avaritia subjuget, cupiditas perturbet, quatiat metus? Quomodo hic consilii locus, ubi nullus quieti?
 
 
-[0119B] {#pl.16.0119b}
+[119B] {#pl.16.119b}
 63. Admirandus mihi et suspiciendus consiliarius (Esai. III, 3) , quem propitius Dominus Patribus dedit, offensus abstulit. Hujus imitator debet esse qui potest consilium dare, et alienam a vitiis custodire prudentiam, quoniam nihil inquinatum in illam incurrit.
 
 ### 85 CAPUT XIII.
@@ -1404,135 +1403,135 @@ Declarata divinis testimoniis sapientiae pulchritudine, ad probandam ejus cum vi
 64. Quis igitur 357 tanquam vultu speciem praeferat pulchritudinis, et belluinis posterioribus ac ferinis unguibus formae superioris dehonestet gratiam; cum tam 358 admirabilis et praeclara forma virtutum sit, et specialiter pulchritudo sapientiae, sicut series Scripturae indicat? Est enim haec speciosior sole, et super omnem stellarum dispositionem luci comparata 359 invenitur prior. Lucem etenim hanc suscipit nox, sapientiam autem non vincit malitia (Sap. VII, 29) .
 
 
-[0119C] {#pl.16.0119c}
+[119C] {#pl.16.119c}
 65. Diximus de ejus pulchritudine, et Scripturae testimonio comprobavimus: superest ut doceamus Scripturae auctoritate nullum ei contubernium cum vitiis esse, sed inviduam cum caeteris virtutibus conjunctionem: cujus spiritus est disertus, sine inquinamento, certus, sanctus, amans bonum, acutus, qui nihil vetet benefacere, benignus, stabilis, securus, omnem habens virtutem, omnia prospiciens (Sap. VII, 22 et seq.) . 360 Et infra: Sobrietatem docet, et justitiam et virtutem (Sap. VIII, 7) .
 
 ### CAPUT XIV.
 
 
-[0120A] {#pl.16.0120a}
+[120A] {#pl.16.120a}
 CAPUT XIV.
 Prudentiam cum omnibus virtutibus conjunctam esse, maxime vero cum opum despicientia.
 66. Omnia 361 igitur operatur prudentia, cum omnibus bonis habet consortium. Nam quomodo potest utile consilium dare, nisi 362 habeat justitiam, ut induat constantiam, 363 mortem non formidet, nullo terrore, nullo revocetur metu, nulla adulatione a vero deflectendum putet: exsilium non refugiat, quae noverit sapienti patriam mundum esse: egestatem non timeat, quae nihil deesse sapienti sciat, cui totus mundus divitiarum est? Quid enim praecelsius illo viro, qui auro moveri nesciat, contemptum habeat pecuniarum, et velut ex arce quadam despiciat hominum cupiditates? Quod qui fecerit, hunc homines supra hominem esse arbitrantur: Quis est, inquit, hic, et laudabimus eum? Fecit enim mirabilia in vita sua (Eccli. XXXI, 9) . Quomodo enim non admirandus, qui divitias spernit, 86 quas plerique saluti propriae praetulerunt?
 
 
-[0120B] {#pl.16.0120b}
+[120B] {#pl.16.120b}
 67. 364 Decet igitur omnes censura frugalitatis, continentiae auctoritas, et maxime eum qui honore praestet, ne praeeminentem virum thesauri possideant sui, et pecuniis serviat, qui praeest liberis. Illud magis decet, ut supra thesaurum sit animo, et infra amicum obsequio. Humilitas enim gratiam auget. Haec plena laudis et digna primario viro, non communem cum Tyriis negotiatoribus et Galaaditis mercatoribus habere turpis lucri cupidinem, nec omne bonum locare in pecunia, et tamquam mercenario munere quotidianos numerare quaestus, 365 calculari compendia.
 
 ### CAPUT XV.
 
 
-[0120C] {#pl.16.0120c}
+[120C] {#pl.16.120c}
 CAPUT XV.
 De liberalitate. Quibusnam potissimum impartienda: et qua ratione illam tenuioris census homines opera et consiliis exerceant.
 68. Quod si ab his sobrium gerere animum laudabile est, quanto illud praestantius si 366 dilectionem multitudinis liberalitate acquiras, neque superflua circa importunos, neque restricta circa indigentes!
 69. Plurima autem 367 genera liberalitatis sunt, non solum quotidiano sumptu egentibus, quo vitam sustinere suam possint, disponere ac dispensare alimoniam; verum etiam his qui publice egere verecundantur, consulere ac subvenire, quatenus communis egenorum alimonia non exhauriatur. De eo enim loquor qui praeest alicui muneri, ut si officium sacerdotis gerat, aut dispensatoris; ut de his suggerat episcopo, nec reprimat si quem positum in necessitate aliqua cognoverit, aut dejectum opibus ad inopiae necessitatem redactum: 368 maxime si non effusione adolescentiae, sed direptione alicujus et amissione patrimonii in eam reciderit injuriam, ut sumptum exercere diurnum non queat.
 
 
-[0121A] {#pl.16.0121a}
+[121A] {#pl.16.121a}
 70. Summa etiam liberalitas, 369 captos redimere, eripere ex hostium manibus, subtrahere neci homines, et maxime feminas turpitudini, reddere parentibus liberos, parentes liberis, cives patriae restituere. Nota sunt haec nimis 370 Illyrici vastitate et Thraciae: quanti ubique venales 87 erant toto captivi orbe, quos si revoces, unius provinciae numerum explere non possint! Fuerunt tamen qui et quos Ecclesiae redemerunt, in servitutem revocare vellent, ipsa graviores captivitate, qui inviderent alienam misericordiam. Ipsi si in captivitatem venissent, servirent liberi: si venditi fuissent, servitutis ministerium non recusarent; et volunt alienam libertatem rescindere, qui suam servitutem non possent rescindere, nisi forte pretium recipere emptori placeret: in quo tamen non rescinditur servitus, sed redimitur.
 
 
-[0121B] {#pl.16.0121b}
+[121B] {#pl.16.121b}
 71. Praecipua est igitur liberalitas, 371 redimere captivos, et maxime ab hoste barbaro, qui nihil deferat humanitatis ad misericordiam, nisi quod avaritia reservaverit ad redemptionem: aes alienum subire, si debitor solvendo non sit, atque arctetur ad solutionem, quae sit jure debita, et inopia destituta: enutrire parvulos, pupillos tueri.
 
 
-[0122A] {#pl.16.0122a}
+[122A] {#pl.16.122a}
 72. Sunt etiam qui virgines orbatas parentibus tuendae pudicitiae gratia connubio locent, nec solum studio, sed etiam sumptu adjuvent. Est etiam genus illud liberalitatis quod Apostolus docet: Ut si quis fidelis habet viduas, subministret illis, ut earum alimoniis Ecclesia non gravetur, ut his quae vere viduae sunt, sufficiat (I Tim. V, 16) .
 73. Utilis igitur hujusmodi liberalitas, sed non communis omnibus. Sunt enim plerique etiam viri boni, qui tenues sunt censu, contenti quidem exiguo ad sui usum, sed non idonei ad subsidium levandae paupertatis alienae; tamen suppetit aliud beneficentiae genus, quo juvare possint inferiorem. 372 Est enim duplex liberalitas: una quae subsidio rei adjuvat, id est, usu pecuniae; altera 373 quae operum collatione impenditur, multo frequenter splendidior, multoque clarior.
 
 
-[0122B] {#pl.16.0122b}
+[122B] {#pl.16.122b}
 74. Quanto illustrius Abraham captum armis victricibus recepit nepotem (Gen. XIV, 16) , quam si redemisset! Quanto utilius regem Pharaonem sanctus Joseph consilio providentiae juvit, quam si contulisset pecuniam! Pecunia enim unius civitatis non redemit ubertatem: prospicientia totius Aegypti 374 per quinquennium famem repulit (Gen. XLI, 33 et seq.) .
 75. Facile autem 375 pecunia consumitur, consilia exhauriri nesciunt. Haec usu augentur: pecunia minuitur, et cito deficit, atque ipsam destituit benignitatem; tatem; ut quo pluribus largiri volueris, eo pauciores adjuves, et saepe tibi desit quod aliis conferendum putaveris. Consilii 88 autem operisque collatio, quo in plures diffunditur, eo redundantior manet, et in suum fontem recurrit. In se enim refluit ubertas prudentiae: et quo pluribus fluxerit, eo exercitius fit omne quod remanet.
 
 ### CAPUT XVI.
 
 
-[0123A] {#pl.16.0123a}
+[123A] {#pl.16.123a}
 CAPUT XVI.
 Modum in liberalitate servandum, ne profundatur in indignos quod dignioribus debebatur; non tamen nimis parce ac timide ministrandas eleemosynas: sed imitandum beatum Joseph, cujus prudentia prolixioribus verbis commendatur.
 76. Liquet igitur debere esse 376 liberalitatis modum, ne fiat inutilis largitas. Sobrietas tenenda est, maxime sacerdotibus, ut non pro jactantia, sed pro justitia dispensent. Nusquam enim 377 major aviditas petitionis. Veniunt validi, veniunt nullam causam nisi vagandi habentes, et volunt subsidia evacuare pauperum, exinanire sumptum: nec exiguo contenti, majora quaerunt, ambitu vestium captantes petitionis suffragium, et natalium simulatione licitantes incrementa quaestuum. His si quis facile deferat fidem, cito exhaurit pauperum alimoniis profutura compendia. Modus largiendi adsit, ut nec illi inanes recedant, neque transcribatur vita pauperum in spolia fraudulentorum. Et ergo mensura sit, ut neque humanitas deseratur, nec destituatur necessitas.
 
 
-[0123B] {#pl.16.0123b}
+[123B] {#pl.16.123b}
 77. Plerique simulant debita. Sit veri examen. Exutos se per latrocinia deplorant: aut injuria fidem faciat, aut cognitio personae, quo propensius juventur. 378 Ab Ecclesia relegatis sumptus impartiendus, si desit eis alendi copia. Itaque qui modum servat, avarus nulli, sed largus omnibus est: non enim solas aures praebere debemus audiendis precantium vocibus, sed etiam oculos considerandis necessitatibus. Plus clamat operatori bono debilitas, quam vox pauperis. Neque vero fieri potest ut non extorqueat amplius importunitas vociferantium: sed non semper 379 impudentiae locus sit. Videndus est ille, qui te non videt: requirendus ille, qui erubescit videri. Ille etiam clausus in carcere occurrat tibi; ille affectus aegritudine mentem tuam personet, qui aures non potest.
 
 
-[0124A] {#pl.16.0124a}
+[124A] {#pl.16.124a}
 78. Quo plus te operari viderit populus, magis diliget. Scio plerosque sacerdotes, quo plus contulerunt, plus abundasse; quoniam quicumque bonum operarium videt, 380 ipsi confert quod 89 ille suo officio dispenset, securus quod ad pauperem sua perveniat misericordia: nemo enim vult, nisi pauperi proficere suam 381 collationem. Nam si quem aut immoderatum aut nimis tenacem dispensatorem viderit, utrumque despiciet: si aut superfluis erogationibus dissipet alieni fructus laboris, aut recondat sacculis. Sicut igitur modus liberalitatis tenendus est, ita etiam 382 calcar plerumque adhibendum videtur. Modus ideo, 383 ut quod benefacis, id quotidie facere possis; ne subtrahas necessitati, quod indulseris effusioni: calcar propterea, quia melius operatur pecunia in pauperis cibo, quam in divitis sacculo. Cave ne intra loculos tuos includas salutem inopum, et tanquam in tumulis sepelias vitam pauperum.
 
 
-[0124B] {#pl.16.0124b}
+[124B] {#pl.16.124b}
 79. Potuit donare Joseph totas Aegypti opes, et effundere thesauros regios; noluit tamen de alieno effusus videri: maluit frumenta vendere, quam donare esurientibus; quia si paucis donasset, plurimis defuisset. Eam liberalitatem probavit, quo abundaret omnibus. Patefecit horrea, ut omnes emerent subsidium frumentarium (Gen. XLI, 56, 57) , ne gratis accipiendo, cultus terrarum relinquerent; quoniam qui alieno utitur, suum negligit.
 
 
-[0124C] {#pl.16.0124c}
+[124C] {#pl.16.124c}
 80. Itaque primum omnium coacervavit pecunias, deinde instrumenta caetera, ad postremum jura terrarum regi acquisivit, non ut omnes exueret suo, 384 sed fulciret: 385 publicum tributum constitueret, quo sua tutius habere possent. Quod ita fuit gratum omnibus quibus terras ademerat; ut non venditionem sui juris, sed redemptionem salutis putarent. Denique dixerunt: Sanasti nos, invenimus gratiam in conspectu Domini nostri (Gen. XLVII, 14 et seq., 25) . Nam et de proprietate nihil amiserant, qui jus receperant: et de utilitate nihil perdiderant, qui acquisierant perpetuitatem.
 
 
-[0125A] {#pl.16.0125a}
+[125A] {#pl.16.125a}
 81. O 386 virum magnum, qui non largitatis superfluae temporalem captavit gloriam, sed perpetuam commoditatem constituit providentiae! Fecit enim ut tributis populi se juvarent suis, nec in tempore necessitatis aliena subsidia desiderarent. Melius enim fuit conferre aliquid de fructibus, quam totum de jure amittere. Quintam 387 portionem collationis statuit et in providendo perspicacior, et in tributo liberalior. Denique nunquam postea Aegyptus hujusmodi famem pertulit.
 
 
-[0125B] {#pl.16.0125b}
+[125B] {#pl.16.125b}
 82. Quam praeclare autem collegit futura! Primum quam argute regalis interpres somnii veritatem expressit! Somnium regis primum hoc fuit: Septem juvencae ascendebant de flumine, visu decorae, et pingues corpore, et ad oram pascebantur fluminis. Aliae quoque vitulae visu deformes 388 ac jejunae corpore, post illas juvencas 90 ascendebant de flumine, et juxta eas in ipso riparum thoro pascebantur: et visae sunt hae vitulae tenues atque exiles devorare illas quae praestabant et forma et gratia. Et somnium secundum hoc fuit: Septem spicae pingues, electae et bonae 389 de terra surgebant: et post eas septem spicae exiles et vento 390 corruptae ac marcidae se subjicere moliebantur: et visum est quod laetas et uberes spicas steriles spicae et tenues devoraverunt.
 
 
-[0125C] {#pl.16.0125c}
+[125C] {#pl.16.125c}
 83. Hoc somnium ita aperuit sanctus Joseph, eo quod septem juvencae septem anni forent, et septem spicae similiter septem anni forent, ex fetu et fructu interpretatus tempora. Fetus enim juvencae annum exprimit, et fructus segetis annum consummat integrum. Quae ideo ascendebant de flumine, quod dies, anni, ac tempora fluminum praetereunt modo, et cursim labuntur. Annos itaque septem priores uberis terrae fertiles ac fecundos declarat futuros: posteriores autem alios septem annos steriles atque infecundos, quorum sterilitas absumptura foret ubertatem superiorum. Qua gratia prospiciendum admonuit, ut uberioribus annis congregaretur subsidium frumentarium, quod sustentare posset inopiam futurae infecunditatis.
 
 
-[0125D] {#pl.16.0125d}
+[125D] {#pl.16.125d}
 84. Quid primum mirer? Ingenium quo in ipsum veritatis descendit cubile: an consilium quo tam gravi atque diuturnae prospexit necessitati: an vigilantiam atque justitiam; quarum altera, imposito sibi tanto munere, congregavit tam multiplices commeatus: alteraque aequalitatem per omnes servavit? Nam de magnanimitate quid loquar; quod venditus a fratribus in servitutem, non retulit injuriam, sed famem depulit? Quid de suavitate, qua dilecti fratris praesentiam pia fraude quaesivit, quem simulato per elegantiam furto, reum statuit rapinae, ut obsidem teneret gratiae (Gen. XLIV, 2 et seq.) .
 
 
-[0126A] {#pl.16.0126a}
+[126A] {#pl.16.126a}
 85. Unde merito ei a patre dicitur: 391 Filius ampliatus meus Joseph, filius ampliatus meus, zelotes filius meus adolescentior . . . . Adjuvit te Deus meus, et benedixit te benedictione coeli a summo, et benedictione terrae, terrae habentis omnia, propter benedictiones patris tui et matris. Praevaluit super benedictiones montium manentium, et desideria collium aeternorum (Gen. XLIX, 22 et seq.) , et in Deuteronomio: Qui visus es, inquit, in rubo, ut venias super caput Joseph, et super verticem ipsius. Honorificus inter fratres: primitivus tauri decus ejus, cornua unicornui cornua ipsius. In ipsius cornu gentes ventilabit simul usque ad extremum terrae. 392 Ipsi decem millia Ephraem, et ipsi millia Manasses (Deut. XXXIII, 16 et seq.) .
 
 ### 91 CAPUT XVII.
 
 
-[0126B] {#pl.16.0126b}
+[126B] {#pl.16.126b}
 91
 CAPUT XVII.
 Quas virtutes in eo quem consulamus, inesse oporteat: et qua ratione iisdem Joseph ac Paulus ornati fuerint?
 86. Talis itaque debet esse qui consilium alteri det, ut se ipsum formam aliis praebeat ad exemplum bonorum operum, in doctrina, in integritate, in gravitate; ut sit ejus sermo salubris atque irreprehensibilis, consilium utile, vita honesta, sententia decora.
 
 
-[0126C] {#pl.16.0126c}
+[126C] {#pl.16.126c}
 87. Talis erat Paulus, qui consilium dabat virginibus (I Cor. VII, 25 et seq.) , magisterium sacerdotibus (Tit. II, 7) , ut primum se ipsum formam nobis praeberet ad imitandum. Ideo et humiliari sciebat, sicut scivit et Joseph, qui summo ortus patriarcharum genere, non dedignatus degenerem servitutem, exhibebat eam obsequiis, illustrabat virtutibus. Scivit humiliari, qui et venditorem et emptorem passus est, et dominum appellabat eum. Audi humiliantem se: Si Dominus meus 393 propter me nihil scit in domo sua, et omnia quaecamque habet, dedit in manus meas, neque subtractum est a me quidquam praeter te, quia uxor illius es; quomodo faciam verbum malum hoc, et peccabo coram Domino (Gen. XXXIX, 8 et seq.) ? Plena vox humilitatis, plena castimoniae: humilitatis, quia domino 394 deferebat; honorificentiae, quia referebat gratiam: plena quoque castimoniae, quia turpi flagitio contaminari grave peccatum putabat.
 
 
-[0127A] {#pl.16.0127a}
+[127A] {#pl.16.127a}
 88. Talis igitur debet esse consiliarius, qui nihil nebulosum habeat, 395 nihil fallax, nihil simulatum, quod vitam ejus ac mores refellat; nihil improbum ac malevolum, quod avertat consulentes. 396 Alia sunt enim quae fugiuntur, alia quae contemnuntur. Fugimus ea quae possunt nocere, quae malitiose possunt in noxam serpere; ut si is qui consulitur, dubia sit fide, et pecuniae avidus, ut possit pretio mutari: si injuriosus, hic fugitur ac declinatur. Qui vero voluptuarius, intemperans, etsi alienus a fraude; tamen avarus et cupidior lucri turpis, hic contemnitur. Quod enim specimen industriae, quem fructum laboris edere potest, quam recipere animo curam ac sollicitudinem, qui se torpori dederit atque ignaviae?
 
 
-[0127B] {#pl.16.0127b}
+[127B] {#pl.16.127b}
 89. Ideo boni vir consilii dicit: Ego enim didici, in quibus sum, sufficiens esse (Phil. IV, 11) . Sciebat enim omnium malorum radicem esse avaritiam, et ideo suo contentus erat, alienum non requirebat (I Tim. VI, 10) . Satis mihi est, inquit, quod habeo; sive parum, sive plurimum habeam, mihi plurimum est. Expressius aliquid dicendum videtur. Signato verbo usus est: 397 Sufficit mihi, inquit, in quo sum; id est, nec deest, nec superfluit. Non deest, quia nihil quaero amplius: non superfluit, quia non solum mihi habeo, sed pluribus. Hoc de pecunia.
 
 
-[0127C] {#pl.16.0127c}
+[127C] {#pl.16.127c}
 92 90. Caeterum de omnibus dici potest quia sufficiebant illi praesentia, hoc est, non honorem majorem, non obsequia uberiora desiderabat; non gloriae immodicae cupidus, aut gratiam indebite quaerebat: sed debiti finem certaminis, patiens laboris, securus meriti praestolabatur: Scio, inquit, et humiliari (Phil. IV, 12) . Non ergo indocta humilitas, sed quae habeat sui modestiam et scientiam, laudi datur. Est enim humilitas formidinis, est imperitiae atque ignorantiae; et ideo Scriptura ait: Et humiles spiritu salvabit (Psal. XXXIII, 19) . Praeclare ergo dixit: Scio et humiliari, id est, quo in loco, qua moderatione, quo fine, in quo officio, in quo munere. Nescivit Pharisaeus humiliari, ideo dejectus est: scivit publicanus, ideo justificatus est (Luc. XVIII, 11 et seq.) .
 
 
-[0127D] {#pl.16.0127d}
+[127D] {#pl.16.127d}
 91. Sciebat et abundare Paulus, quia animum habebat divitem; etsi thesaurum divitis non habebat. Sciebat abundare, qui non quaerebat datum in pecunia, sed requirebat fructum in gratia. Possumus et sic intelligere, quia sciebat abundare, qui poterat dicere: Os nostrum patet ad vos, o Corinthii, cor nostrum dilatatum est (II Cor. VI, 11) .
 
 
-[0128A] {#pl.16.0128a}
+[128A] {#pl.16.128a}
 92. In omnibus erat imbutus, et saturari et esurire. Beatus qui sciebat saturari in Christo. Non ergo illa corporalis, sed spiritualis est satietas, quam operatur scientia. Et merito scientia opus est; quia non in pane solo vivit homo, sed in omni verbo Dei (Deut. VIII, 3) . Ergo qui sic sciebat saturari et sic esurire, sciebat ut semper nova quaereret, 398 esuriret Deum, sitiret in Dominum. Sciebat esurire, qui sciebat quia esurientes manducabunt (Matth. V, 6) : sciebat et poterat abundare, qui nihil habebat, et possidebat omnia (II Cor. VI, 10) .
 
 ### CAPUT XVIII.
 
 
-[0128B] {#pl.16.0128b}
+[128B] {#pl.16.128b}
 CAPUT XVIII.
 Quantum iniqui consiliarii damni afferant, exemplo decem tribuum a rege Roboam desciscentium sat intelligi.
 93. Egregie itaque viros alicui 399 praesidentes muneri commendat justitia: contra iniquitas destituit atque impugnat. Exemplo nobis est Scriptura quae dicit quia cum populus Israel post mortem Salomonis rogasset filium ejus Roboam, ut relevaret cervices eorum a servitute dura, et paterni imperii temperaret austeritatem, illum spreto senili consilio de suggestione adolescentium responsum dedisse hujusmodi, quia et onus adjiceret super patrium jugum, et leviora gravioribus suppliciis mutaret (III Reg. XII, 4 et seq.) .
 
 
-[0128C] {#pl.16.0128c}
+[128C] {#pl.16.128c}
 94. Quo responso exasperati responderunt populi: Non est nobis portio cum David, neque haereditas in filiis Jesse. Revertere unusquisque in tabernacula tua, Israel (Ibid. 16) ; 400 quoniam hic homo neque in principem, neque in ducem erit nobis. Itaque desertus a populo ac destitutus, vix duarum tribuum propter David meritum habere potuit societatem.
 
 ### 93 CAPUT XIX.
@@ -1542,69 +1541,69 @@ Justitia et benevolentia et affabilitate plurimos conciliari: sed hanc sinceram 
 95. Claret ergo quoniam et 401 aequitas imperia confirmet, et injustitia dissolvat. Nam quomodo potest malitia regnum possidere, quae ne unam quidem privatam potest regere familiam? Summa igitur benignitate opus est, ut non solum publica gubernacula, sed etiam privata jura tueamur. Plurimum juvat benevolentia, quae omnes studet beneficiis amplecti, devincire officiis, oppignerare gratia.
 
 
-[0128D] {#pl.16.0128d}
+[128D] {#pl.16.128d}
 96. Affabilitatem quoque sermonis diximus ad conciliandam gratiam valere plurimum. Sed hanc volumus esse 402 sinceram ac sobriam sine ulla adulatione, ne simplicitatem ac puritatem alloquii 403 dedeceat sermonis adulatio; forma enim esse debemus caeteris non solum in opere, sed etiam in sermone, in castitate ac fide. Quales haberi volumus, tales simus: et qualem affectum habemus, talem aperiamus. Neque dicamus in corde nostro verbum iniquum, quod abscondi putemus silentio; quia audit in occulto dicta, qui occulta fecit: et cognoscit secreta viscerum, qui sensum visceribus infudit. Ergo tamquam sub oculis constituti judicis, quidquid gerimus, in luce positum putemus, ut omnibus manifestetur.
 
 ### CAPUT XX.
 
 
-[0129A] {#pl.16.0129a}
+[129A] {#pl.16.129a}
 CAPUT XX.
 
 
-[0129B] {#pl.16.0129b}
+[129B] {#pl.16.129b}
 Omnibus multum prodesse bonorum familiaritatem, maxime vero adolescentibus: hoc Jesu Nave ac Moysi, aliisque exemplis probari: quibus subjicitur qui aetate sint dispares, virtute interdum pares esse, ut Petrus ac Joannes patefaciunt.
 97. Plurimum itaque prodest unicuique bonis jungi. 404 Adolescentibus quoque utile, ut claros et sapientes viros sequantur; quoniam qui congreditur sapientibus, sapiens est: qui autem cohaeret imprudentibus, imprudens agnoscitur. Et ad instructionem 405 itaque plurimum proficit, et ad probitatis testimonium. Ostendunt enim adolescentes eorum se imitatores esse, quibus adhaerent; et ea convalescit opinio, quod ab his vivendi acceperint similitudinem, cum quibus conversandi hauserint cupiditatem.
 
 
-[0129C] {#pl.16.0129c}
+[129C] {#pl.16.129c}
 98. Inde tantus Jesus Nave, quod eum non solum erudivit ad Legis scientiam Moysi copula, verum etiam sanctificavit ad gratiam (Exod. XXIV, 13) . Denique cum in ejus tabernaculo divina 406 refulgere praesentia videretur majestas Domini, solus erat in tabernaculo Jesus Nave. Moyses cum Deo 94 loquebatur, Jesus pariter nube sacra tegebatur. Presbyteri et populus deorsum stabant; Jesus cum Moyse ad accipiendam Legem ascendebat (Exod. XXXIII, 11) . Omnis populus intra castra erat, Jesus extra castra in tabernaculo testimonii. Cum columna nubis descenderet, et loqueretur cum Moyse, quasi fidus astabat minister: nec exibat de tabernaculo juvenis, cum seniores longe positi divina trepidarent miracula.
 
 
-[0129D] {#pl.16.0129d}
+[129D] {#pl.16.129d}
 99. Ubique igitur inter admiranda opera et reverenda secreta sancto Moysi individuus adhaerebat. Unde factum est ut qui fuerat socius conversationis, fieret successor potestatis (Deut. XXXIV, 9) . Merito vir hujusmodi evasit, ut sisteret fluminum cursus (Josue III, 15 et seq.) , diceret: Stet sol, et staret sol (Josue X, 12, 13) ; quasi ejus spectator victoriae noctem differret, diem produceret: quid! (quod Moysi negatum est) solus eligeretur, ut populum introduceret in terram repromissionis. Magnus vir fidei miraculis, magnus triumphis. Illius augustiora opera, hujus prosperiora. Uterque igitur divina subnixus gratia, ultra humanam processit conditionem (Exod. XIV, 21) : ille mari, hic coelo imperavit.
 
 
-[0130A] {#pl.16.0130a}
+[130A] {#pl.16.130a}
 100. Pulchra itaque 407 copula seniorum atque adolescentium (Gen. XII, 4) . Alii testimonio, alii solatio sunt: alii magisterio, alii delectationi. Omitto quod Abrahae adhaesit Loth adolescentulus etiam proficiscenti; ne forte hoc propinquitatis magis fuisse existimetur, et necessariae potius quam voluntariae adjunctionis. Quid Eliam atque Elisaeum loquamur? Licet non expresse Elisaeum juvenem Scriptura significaverit, advertimus tamen et colligimus juniorem fuisse (III Reg. XIX, 21) . In Actibus apostolorum Barnabas Marcum assumpsit, Paulus Silam, Paulus Timotheum, Paulus Titum (Act. XII et alibi) .
 
 
-[0130B] {#pl.16.0130b}
+[130B] {#pl.16.130b}
 101. Sed illis superioribus videmus divisa officia, ut seniores consilio praevalerent, juniores ministerio. Plerumque etiam virtutibus pares, dispares aetatibus, sui delectantur copula, sicut delectabantur Petrus et Joannes. Nam adolescentem legimus in Evangelio 408 Joannem et sua voce, licet meritis et sapientia nulli fuerit seniorum secundus, erat enim in eo senectus venerabilis morum et cana prudentia. Vita enim immaculata bonae senectutis stipendium est.
 
 ### CAPUT XXI.
 
 
-[0130C] {#pl.16.0130c}
+[130C] {#pl.16.130c}
 CAPUT XXI.
 Plurimum valere ad commendationem, si defendas infirmos, aut peregrinos suscipias, similiave officia exhibeas, et hoc maxime viris probatis. Ubi injecta avaritiae vituperatione, potissimum prodigalitas in sacerdotibus improbatur.
 102. Adjuvat hoc quoque ad profectum bonae existimationis, 409 si de potentis 95 manibus eripias inopem, de morte damnatum eruas, quantum sine perturbatione fieri potest; ne videamur jactantiae magis causa facere, quam misericordiae, et graviora inferre vulnera, dum levioribus mederi desideramus. Jam si oppressum opibus potentis, et factione magis quam sceleris sui pretio gravatum liberaveris, egregae convalescit opinionis testimonium.
 
 
-[0131A] {#pl.16.0131a}
+[131A] {#pl.16.131a}
 103. Commendat plerosque etiam 410 hospitalitas. Est enim publica species humanitatis, ut peregrinus hospitio non egeat, suscipiatur officiose, pateat advenienti 411 janua. Valde id decorum totius est orbis existimatione, peregrinos cum honore suscipi, non deesse mensae hospitalitatis gratiam, occurrere officiis liberalitatis, explorare adventus hospitum.
 104. Quod Abrahae laudi est datum, qui ante januam suam speculabatur, ne forte praeteriret peregrinus aliquis: et diligenter praetendebat excubias, ut occurreret, ut praeveniret, ut rogaret, ne transiret hospes, dicens: Domine, si inveni gratiam ante te, ne praeterieris puerum tuum (Gen. XVIII, 1 et seq.) . Et ideo pro hospitalitatis mercede fructum posteritatis recepit.
 
 
-[0131B] {#pl.16.0131b}
+[131B] {#pl.16.131b}
 105. Loth quoque nepos ejus non solum genere, sed etiam virtute proximus, propter hospitalitatis affectum Sodomitana a se suisque supplicia detorsit (Gen. XIX, 1 et seq.) .
 106. Decet igitur hospitalem esse, benignum, justum, non alieni cupidum; immo 412 de suo jure cedentem potius aliqua, si fuerit lacessitus, quam aliena jura pulsantem, fugitantem litium, abhorrentem a jurgiis, redimentem concordiam et tranquillitatis gratiam. Siquidem de suo jure virum bonum aliquid relaxare, non solum liberalitatis, sed plerumque etiam commoditatis est. Primum dispendio litis carere, non mediocre est lucrum; deinde accedit ad fructum quod augetur amicitia, ex qua oriuntur plurimae commoditates, 413 quae contemnenti aliqua in tempore, postea fructuosae erunt.
 
 
-[0132A] {#pl.16.0132a}
+[132A] {#pl.16.132a}
 107. In officiis autem hospitalibus, omnibus quidem humanitas impartienda est: 414 justis autem uberior deferenda honorificentia: Quicumque enim justum receperit in nomine justi, mercedem justi accipiet (Matth. X, 41, 42) , ut Dominus pronuntiavit. Tanta autem est apud Deum hospitalitatis gratia, ut ne potus quidem aquae frigidae a praemiis remunerationis immunis sit. Vides quia Abraham Deum recepit hospitio, dum hospites quaerit? Vides quia Loth angelos recepit? 415 Unde scis ne et tu cum suscipis hominem, suscipias Christum? Licet in hospite sit Christus; quia Christus 96 in paupere est, sicut ipse ait: In carcere eram, et venistis ad me: nudus eram, et operuistis me (Matth. XXV, 36) .
 
 
-[0132B] {#pl.16.0132b}
+[132B] {#pl.16.132b}
 108. Suave est igitur non pecuniae, sed gratiae studere. 416 Verum hoc malum jamdudum humanis influxit mentibus, ut pecunia honori sit, et animi hominum divitiarum admiratione capiantur. Inde se immersit avaritia, veluti quaedam bonorum ariditas officiorum; ut homines damnum putent quidquid praeter morem impenditur. Sed etiam in hoc adversus avaritiam, ne quod afferre possit impedimentum, prospexit Scriptura venerabilis, dicens: Quia melior est hospitalitas cum oleribus (Prov. XV, 17) . Et infra: Melior est panis in suavitate cum pace (Prov. XVII, 1) . Non enim prodigos nos docet esse Scriptura, sed liberales.
 109. Largitatis enim 417 duo sunt genera 418 : unum liberalitatis, alterum prodigae effusionis. Liberale est hospitio recipere, nudum vestire, redimere captivos, non habentes sumptu juvare: prodigum est, sumptuosis effluescere conviviis, et vino plurimo; unde legisti: Prodigum est vinum, et contumeliosa ebrietas (Prov. XX, 1) . Prodigum est popularis favoris gratia exinanire proprias opes: quod faciunt qui ludis circensibus, vel etiam theatralibus, et muneribus gladiatoriis, vel etiam venationibus patrimonium dilapidant suum, ut vincant superiorum celebritates; cum totum illud sit inane, quod agunt. Quandoquidem etiam bonorum operum sumptibus immoderatum esse non deceat.
 
 
-[0133A] {#pl.16.0133a}
+[133A] {#pl.16.133a}
 110. 419 Pulchra liberalitas (Dist. 86, cap. Pulchra) erga ipsos quoque pauperes 420 mensuram tenere, ut abundes pluribus: non conciliandi favoris gratia ultra modum fluere. Quidquid ex affectu puro ac sincero promitur, hoc est decorum: 421 non superfluas aedificationes aggredi, nec praetermittere necessarias.
 
 
-[0133B] {#pl.16.0133b}
+[133B] {#pl.16.133b}
 111. Et maxime sacerdoti hoc convenit, ornare Dei templum decore congruo, ut etiam hoc cultu aula Domini resplendeat: impensas misericordiae convenientes frequentare: quantum oporteat largiri peregrinis; non superflua, sed competentia: non redundantia, sed congrua humanitati; ne sumptu pauperum alienam sibi quaerat gratiam, nec restrictiorem erga clericos aut indulgentiorem se praebeat. Alterum enim inhumanum, alterum prodigum; si aut sumptus desit necessitati eorum quos a sordidis negotiationis aucupiis retrahere debeas: aut voluptati superfluat.
 
 ### 97 CAPUT XXII.
@@ -1612,24 +1611,24 @@ Plurimum valere ad commendationem, si defendas infirmos, aut peregrinos suscipia
 CAPUT XXII.
 
 
-[0133C] {#pl.16.0133c}
+[133C] {#pl.16.133c}
 Modum inter nimiam remissionem ac severitatem esse statuendum; eos enim qui affectata remissione in aliorum animos irrepere moliuntur, solidum ac duraturum nihil consequi: quod Abessalonis exemplum satis ostendit.
 112. Quin etiam verborum ipsorum et praeceptorum esse mensuram convenit; ne aut nimia remissio videatur, aut nimia severitas. Plerique enim 422 remissiores malunt esse, ut videantur boni esse: sed nihil simulatum et fictum verae virtutis esse certum est; quin etiam diuturnum esse non solet. In principio vernat, in processu tamquam flosculus dissipatur et solvitur: quod autem verum ac sincerum, alta radice fundatur.
 113. Et ut exemplis assertiones nostras probemus, quoniam quae simulata sunt, diuturna esse non possunt, sed tamquam ad tempus virentia cito decidunt, ex ea familia ex qua nobis plurima ad virtutis profectum exempla accersivimus, unum simulationis et fraudis proferamus testimonium (II Reg. XIV, 25) .
 
 
-[0133D] {#pl.16.0133d}
+[133D] {#pl.16.133d}
 114. Abessalon (II Reg. XV, 1 et seq.) erat David regis filius, decore insignis, egregius forma, praestans juventa; ita ut vir talis in Israel non reperiretur, a vestigio pedis usque ad verticem immaculatus. Is fecit sibi currus et equos, et viros quinquaginta, qui praecurrerent ante eum. Surgebat diluculo, et stabat ante portam in via: et si quem advertisset regis judicia quaerentem, accedebat ad eum, dicens: Ex qua civitate es tu? Respondebat ille: Ex una tribu sum de tribubus Israel, servus tuus. Referebat Abessalon: Verba tua bona sunt et directa, et qui te audiat non est tibi datus a rege. Quis constituet me judicem, et quisquis ad me veniet, cuicumque fuerit judicium necessarium, justificabo illum? Talibus delinibat singulos sermonibus. Et cum accederent adorare eum, extendens manus suas, apprehendebat atque osculabatur eos. Sic convertit in se corda omnium, dum blanditiae hujusmodi intimorum tangunt viscerum sensum.
 
 
-[0134B] {#pl.16.0134b}
+[134B] {#pl.16.134b}
 115. Sed delicati isti et ambitiosi elegerunt honorabilia et grata ad tempus et jucunda: ubi parva processit dilatio, quam prudens omnium propheta paulisper cedendo interponendam putavit, non potuerunt tolerare ac sustinere. Denique (II Reg. XVIII, 5) non dubitans de victoria David, commendabat filium dimicaturis, ut ei parcerent. Ideoque nec praelio 423 interesse maluit; ne vel referre arma, parricidae licet, videretur, sed tamen filio.
 116. Liquet igitur ea esse perpetua ac solida, quae vera sunt, et quae sincere potius quam dolo congregantur: ea vero quae simulatione atque assentatione parata sunt, non posse diu perseverare.
 
 ### 98 CAPUT XXIII.
 
 
-[0134C] {#pl.16.0134c}
+[134C] {#pl.16.134c}
 98
 CAPUT XXIII.
 Eorum qui vel pecunia vel ambitu redempti fuerint, fluxam fidem esse.
@@ -1639,67 +1638,67 @@ Eorum qui vel pecunia vel ambitu redempti fuerint, fluxam fidem esse.
 ### CAPUT XXIV.
 
 
-[0134D] {#pl.16.0134d}
+[134D] {#pl.16.134d}
 CAPUT XXIV.
 Bonis artibus ad honores nitendum, maxime ecclesiasticos: adeptum vero munus moderate ac sapienter administrandum. Nec inferiores ordines simulatis virtutibus episcopo derogare, nec item episcopum cleri invidum esse debere: sed justum in omnibus, atque comprimis in judicando.
 
 
-[0135A] {#pl.16.0135a}
+[135A] {#pl.16.135a}
 119. Ergo 425 bonis actibus et sincero proposito nitendum ad honorem arbitror, et maxime ecclesiasticum; ut neque resupina arrogantia, vel remissa negligentia sit: neque turpis affectatio, et indecora ambitio. Ad omnia abundat animi directa simplicitas, satisque se ipsa commendat.
 120. In ipso vero munere 426 neque severitatem esse duram convenit, nec nimiam remissionem; ne aut potestatem exercere, aut susceptum officium nequaquam implere videamur.
 121. Enitendum quoque ut beneficiis atque officiis 427 obligemus plurimos, et collatam reservemus gratiam; ne jure beneficii fiant immemores, qui se graviter laesos dolent. Saepe enim usu venit ut quos gratia foveris, vel aliquo superiore cumulaveris gradu, avertas, si indigne aliquem eis praeponendum judices. Sed et sacerdotem beneficiis suis vel judiciis favere convenit, ut aequitatem custodiat, et presbytero vel ministro deferre, ut parenti.
 
 
-[0135B] {#pl.16.0135b}
+[135B] {#pl.16.135b}
 122. Neque hos quia semel probati sunt, arrogantes esse oportet; sed magis tamquam memores gratiae, humilitatem tenere: neque offendi sacerdotem, si aut presbyter, aut minister, aut quisquam de clero, aut misericordia, aut jejunio, aut integritate, aut doctrina et lectione existimationem accumulet suam: 428 Gratia enim Ecclesiae laus doctoris est. Bonum, opus 99 alicujus praedicari, ita tamen si nullo studio fiat jactantiae. Laudent enim unumquemque proximorum labia, et non os suum: et commendent opera, non studia sua.
 
 
-[0135C] {#pl.16.0135c}
+[135C] {#pl.16.135c}
 123. 429 Caeterum si quis non obediat episcopo, extollere atque exaltare sese desideret, obumbrare merita episcopi simulata affectatione doctrinae aut humilitatis, aut misericordiae, is a vero devius superbit; quoniam veritatis ea est regula, 430 ut nihil facias commendandi tui causa, quo minor alius fiat: neque si quid boni habeas, id ad deformationem alterius et vituperationem exerceas.
 
 
-[0136A] {#pl.16.0136a}
+[136A] {#pl.16.136a}
 124. Ne 431 defendas improbum, et sancta indigno committenda arbitreris: neque iterum urgeas et impugnes, cujus crimen non deprehenderis. Nam cum in omnibus 432 injustitia cito offendat, tum maxime in Ecclesia, ubi aequitatem esse oportet, ubi aequalitatem haberi decet; ut nihil sibi potentior plus vindicet, nihil plus usurpet ditior. Sive enim pauper, sive dives, in Christo unum sunt. Nihil sanctior plus sibi arroget; ipsum enim par est esse humiliorem.
 125. Sed nec personam alterius accipiamus in judicio: gratia absit, 433 causae merita decernant. Nihil sic opinionem, immo fidem gravat, quam si in judicando potentiori dones causam inferioris: vel pauperem innocentem arguas, divitem excuses reum culpae. Pronum quidem est genus hominum favere honoratioribus, ne laesos sese putent, ne victi doleant. Sed primum si offensam vereris, 434 non recipias judicium: si sacerdos es, aut si quisquam alius, non lacessas. Licet tibi silere in negotio duntaxat pecuniario; quamquam sit constantiae adesse aequitati. In causa autem Dei, ubi communionis periculum est, etiam dissimulare peccatum est non leve.
 
 ### CAPUT XXV.
 
 
-[0136B] {#pl.16.0136b}
+[136B] {#pl.16.136b}
 CAPUT XXV.
 Beneficia in pauperes potius conferenda quam in divites; hos enim aut quaesitam a se beneficii vicem putare, aut indignari quod videantur hinc facti debitores: pauperes vero et debitorem pro se Deum ipsum constituere, et libenter accepta beneficia confiteri. Quibus additur ad pecuniae contemptum adhortatio.
 
 
-[0136C] {#pl.16.0136c}
+[136C] {#pl.16.136c}
 126. Quid autem et tibi prodest favere diviti? An quia citius amantem remuneratur? 435 His enim favemus frequentius, a quibus referendae vicem speramus gratiae. Sed eo 100 magis infirmo et inopinos studere convenit; quia pro eo qui non habet, remunerationem speramus a Domino Jesu (Luc. XIV, 12, 13) : qui sub specie convivii generalem virtutum edidit formam: ut his potius nostra conferamus beneficia, qui nobis ea non possunt repraesentare, docens ad convivium atque epulas non eos qui divites sunt, sed pauperes invitandos. Divites enim rogari videntur, ut ipsi quoque nobis reddant convivium; pauperes, quia non habent quod restituant, cum acceperint, remuneratorem nobis faciunt Dominum, qui se pro paupere obligandum obtulit.
 
 
-[0137A] {#pl.16.0137a}
+[137A] {#pl.16.137a}
 127. Ad ipsum quoque saeculi usum collatio beneficii facta in pauperes magis quam in locupletes plus juvat; 436 quia dives dedignatur beneficium, et pudet eum debitorem esse gratiae. Quin etiam id quod collatum est sibi, meritis suis arrogat, quod velut debitum acceperit, vel ideo datum sit eo quod is qui dedit, reddendum sibi a divite uberius existimaverit. Ita in accipiendo beneficio, eo ipso quod acceperint divites, dedisse se magis quam accepisse existimant: 437 pauper vero etsi non habet unde reddat pecuniam, refert gratiam. In quo certum est quod plus reddat, quam acceperit; pecunia enim nummo solvitur, gratia numquam exinanitur. Reddendo vacuatur pecunia: gratia autem et habendo solvitur, et solvendo retinetur. Deinde quod dives refugit, pauper fatetur quod sit obligatus debito, sibique subventum, non honori suo delatum putat: donatos sibi arbitratur filios, vitam redditam, servatam familiam. Quanto igitur melius apud bonos, quam apud ingratos locare beneficium?
 
 
-[0137B] {#pl.16.0137b}
+[137B] {#pl.16.137b}
 128. Unde Dominus ad discipulos ait: Nolite possidere aurum, neque argentum, neque pecuniam; (Matth. X, 9) ; quia velut falce, pullulantem in pectoribus humanis succidit avaritiam. Petrus quoque claudo, qui ex utero matris suae portabatur, ait: Argentum et aurum non habeo: sed quod habeo, do tibi. In nomine Jesu Christi Nazareni surge et ambula (Act. III, 6) . Itaque pecuniam non dedit, sanitatem dedit. Quanto melius est salutem habere sine pecunia, quam pecuniam sine salute! Surrexit claudus, quod non sperabat: pecuniam non accepit, quam sperabat. Sed haec vix in sanctis Domini reperiuntur, ut divitiae contemptui sint.
 
 ### 101 CAPUT XXVI.
 
 
-[0137C] {#pl.16.0137c}
+[137C] {#pl.16.137c}
 101
 CAPUT XXVI.
 Quam vetus malum sit avaritia, multis veteris testamenti exemplis clarum esse; hincque praeterea patere quam inanis sit pecuniarum possessio.
 129. Caeterum ita incubuerunt 438 mores hominum admiratione divitiarum, ut nemo nisi dives honore dignus putetur. Neque hic recens usus: sed jamdudum, quod pejus est, inolevit hoc vitium humanis mentibus. Siquidem cum Hiericho magna civitas tubarum sacerdotalium sono corruisset, et Jesus Nave potiretur victoria, cognovit infirmatam esse virtutem populi per avaritiam, atque auri cupiditatem. Nam cum de spoliis urbis incensae sustulisset Achar vestem auream, et ducenta argenti didrachmata, et 439 linguam auream, oblatus Domino negare non potuit, sed prodidit furtum (Josue VII, 19 et seq.) .
 
 
-[0138A] {#pl.16.0138a}
+[138A] {#pl.16.138a}
 130. Vetus igitur et antiqua avaritia est, quae cum ipsius divinae legis coepit oraculis, immo propter ipsam reprimendam lex delata est. Propter avaritiam Balach putavit Balaam praemiis posse tentari, ut malediceret populum patrum: et vicisset avaritia, nisi Dominus a maledicto 440 eum abstinere jussisset (Num. XXII, 7 et seq.) . Propter avaritiam praecipitatus Achar, in exitium deduxerat totam plebem parentum. Itaque Jesus Nave, qui potuit 441 solem statuere, ne procederet (Josue X, 12, 13) , avaritiam hominum non potuit sistere, ne serperet. Ad vocem ejus sol stetit, avaritia non stetit. Sole itaque stante, confecit Jesus triumphum: avaritia autem procedente, pene amisit victoriam.
 
 
-[0138B] {#pl.16.0138b}
+[138B] {#pl.16.138b}
 131. Quid fortissimum omnium Samson, nonne Dalilae mulieris avaritia decepit? Itaque ille qui rugientem leonem manibus discerpsit suis, qui vinctus et alienigenis traditus, sine ullo adjutore solus dissolutis vinculis, mille ex his peremit viros: qui funes intextis nervis velut mollia sparti fila disrupit; is super genua mulieris inflexa cervice truncatus, invicti crinis ornatum, praerogativam suae virtutis amisit. Influxit pecunia in gremium mulieris, et a viro discessit gratia (Judic. XVI, 5 et seq.) .
 
 
-[0138C] {#pl.16.0138c}
+[138C] {#pl.16.138c}
 132. Feralis igitur avaritia, illecebrosa pecunia, quae habentes contaminat, non habentes non juvat 442 . Esto tamen ut aliquando adjuvet pecunia, inferiorem tamen et ipsam desiderantem. Quid ad eum qui non desiderat, qui non requirit, qui auxilio ejus non indiget, studio non flectitur? Quid ad alios, si sit ille copiosior qui habet? Numquid idcirco honestior; quia habet quo honestas plerumque amittitur, quia habet quod custodiat magis quam quod possideat? Illud enim possidemus quo utimur: 102 quod autem ultra usum est, non utique habet possessionis fructum, sed custodiae periculum.
 
 ### CAPUT XXVII.
@@ -1707,48 +1706,48 @@ CAPUT XXVII.
 In pecuniae contemptu inesse formam justitiae: quam virtutem nec non alias nonnullas sectari debent tam clerici quam antistites; ubi potissimum de non ferenda praecipitanter excommunicatione.
 
 
-[0138D] {#pl.16.0138d}
+[138D] {#pl.16.138d}
 133. Ad summam novimus quod pecuniae contemptus justitiae forma sit; et ideo avaritiam declinare debemus, et omni studio intendere, ne quid faciamus umquam adversus justitiam, sed in omnibus gestis et operibus custodiamus eam.
 
 
-[0139A] {#pl.16.0139a}
+[139A] {#pl.16.139a}
 134. Si volumus commendare nos Deo, charitatem habeamus, unanimes simus, humilitatem sequamur, alterutrum existimantes superiorem sibi. Haec est enim humilitas, si nihil sibi quis arroget, et inferiorem se esse existimet. Episcopus ut membris suis utatur clericis, et maxime ministris qui sunt vere filii; quem cuique viderit aptum muneri, ei deputet.
 135. 443 Cum dolore amputatur etiam quae putruit pars corporis, et diu tractatur, si potest sanari medicamentis: si non potest, tunc a medico bono absciditur. Sic episcopi affectus boni est, ut optet sanare infirmos, serpentia auferre ulcera, adurere aliqua, non abscidere: postremo quod sanari non potest, cum dolore abscidere. Unde pulcherrimum illud praeceptum magis eminet, ut cogitemus non quae nostra sunt, sed quae aliorum (Phil. II, 4) . Hoc enim modo nihil erit, quod vel irati nostro indulgeamus affectui, vel faventes nostrae plus justo tribuamus aliquid voluntati.
 
 ### CAPUT XXVIII.
 
 
-[0139B] {#pl.16.0139b}
+[139B] {#pl.16.139b}
 CAPUT XXVIII.
 Misericordiam etiam cum invidia propria largius exercendam: ad quod refertur memorabilis vasorum sacrorum in captivorum redemptionem ab Ambrosio fractorum historia, et pulcherrima de auri et argenti quae Ecclesia possidet, legitimo usu praecipiuntur. Hinc postquam ex facto sancti Laurentii quinam veri sint Ecclesiae thesauri ostensum est, regulae in conflandis atque impendendis vasis initiatis servandae proponuntur.
 
 
-[0139C] {#pl.16.0139c}
+[139C] {#pl.16.139c}
 136. Hoc maximum incentivum misericordiae, ut compatiamur alienis calamitatibus (Dist. 86, cap. Pulchra, § Compatiamur) , necessitates aliorum, quantum possumus, juvemus; et plus interdum quam possumus. Melius est enim pro misericordia causas praestare, vel invidiam perpeti, quam praetendere inclementiam; ut nos aliquando in invidiam 103 incidimus, quod confregerimus vasa 444 mystica, ut captivos redimeremus, quod arianis displicere potuerat; nec tam factum displiceret, quam ut esset quod in nobis reprehenderetur. Quis autem est tam durus, immitis, ferreus, cui displiceat quod homo redimitur a morte, femina ab impuritatibus barbarorum, quae graviores morte sunt: adolescentulae, vel pueruli, vel infantes ab idolorum contagiis, quibus mortis metu inquinabantur?
 
 
-[0140A] {#pl.16.0140a}
+[140A] {#pl.16.140a}
 137. Quam causam nos etsi non sine ratione aliqua gessimus; tamen ita in populo prosecuti sumus, ut confiteremur, multoque fuisse commodius astrueremus, ut animas Domino quam aurum servaremus (Matth. X, 9) . Qui enim sine auro misit apostolos, Ecclesias sine auro congregavit. Aurum Ecclesia habet (12, quaest. 2, cap. Aurum) ; non ut servet, sed ut eroget, et subveniat in necessitatibus. Quid opus est custodire quod nihil adjuvat? An ignoramus quantum auri atque argenti de templo Domini Assyrii sustulerint (IV Reg. XXIV, 13) ? Nonne melius 445 conflant sacerdotes propter alimoniam pauperum, si alia subsidia desint, quam ut sacrilegus contaminata asportet hostis? Nonne dicturus est Dominus: Cur passus es tot inopes fame mori? Et certe habebas aurum, ministrasses alimoniam. Cur tot captivi deducti 446 in commercio sunt, nec redempti, ab hoste occisi sunt? Melius fuerat ut vasa viventium servares, quam metallorum.
 
 
-[0140B] {#pl.16.0140b}
+[140B] {#pl.16.140b}
 138. His non posset responsum referri. Quid enim diceres: Timui ne templo Dei ornatus deesset? Responderet: Aurum sacramenta non quaerunt: neque auro placent, quae auro non emuntur. Ornatus sacramentorum redemptio captivorum est. Vere illa sunt vasa pretiosa, quae redimunt animas a morte. Ille verus thesaurus est Domini, qui operatur quod sanguis ejus operatus est. Tunc vas Dominici sanguinis 447 agnoscitur, cum in utroque viderit redemptionem; ut calix ab hoste redimat, quos sanguis a peccato redimit. Quam pulchrum, ut cum 448 agmina captivorum ab Ecclesia redimuntur, dicatur: Hos Christus redemit! Ecce aurum quod probari potest, ecce aurum utile, ecce aurum Christi quod a morte liberat, ecce aurum quo redimitur pudicitia, servatur castitas.
 
 
-[0141A] {#pl.16.0141a}
+[141A] {#pl.16.141a}
 139. Hos ergo malui vobis liberos tradere, quam aurum reservare. Hic numerus captivorum, hic ordo praestantior est, quam 449 species poculorum. Huic muneri proficere debuit aurum Redemptoris, ut redimeret periclitantes. Agnosco infusum auro sanguinem Christi non solum irrutilasse, verum etiam divinae operationis impressisse virtutem redemptionis munere.
 
 
-[0141B] {#pl.16.0141b}
+[141B] {#pl.16.141b}
 140. Tale aurum sanctus martyr Laurentius 104 Domino reservavit, a quo cum quaererentur thesauri Ecclesiae, promisit se demonstraturum. Sequenti die pauperes duxit. Interrogatus ubi essent thesauri quos promiserat, ostendit pauperes dicens: Hi sunt thesauri Ecclesiae. Et vere thesauri, in quibus Christus est, in quibus fides est. Denique Apostolus ait: Habemus thesaurum in vasis fictilibus (II Cor. IV, 7) . Quos meliores thesauros habet Christus, quam eos in quibus se esse dixit? Sic enim scriptum est: Esurivi, et dedistis mihi manducare: sitivi, et dedistis mihi bibere: hospes eram, et collegistis me (Matt. XXV, 35) . Et infra: Quod enim uni horum fecistis, mihi fecistis (Ibid., 40) . Quos meliores Jesus habet thesauros, quam eos in quibus amat videri?
 
 
-[0141C] {#pl.16.0141c}
+[141C] {#pl.16.141c}
 141. Hos thesauros demonstravit 450 Laurentius, et vicit, quod eos nec persecutor potuit auferre. Itaque Joachim qui aurum in obsidione servabat, nec dispensabat alimoniae comparandae; et aurum vidit eripi, et se in captivitatem deduci (IV Reg. XXIV, 13) . Laurentius qui aurum Ecclesiae maluit erogare pauperibus, quam persecutori reservare, pro singulari suae interpretationis vivacitate sacram martyrii accepit coronam. Numquid dictum est sancto Laurentio: Non debuisti erogare thesauros Ecclesiae, vasa sacramentorum vendere?
 142. Opus est ut quis fide sincera et perspicaci providentia munus hoc impleat. Sane si in sua aliquis derivat emolumenta, crimen est: sin vero pauperibus erogat, captivum redimit, misericordia est. Nemo enim (12, q. 2, cap. Aurum, § Nemo potest) potest dicere: Cur pauper vivit? Nemo potest queri, quia captivi redempti sunt: nemo potest accusare, quia templum Dei est aedificatum: nemo potest indignari, quia humandis fidelium reliquiis spatia laxata sunt: nemo potest dolere, quia in sepulturis Christianorum requies defunctorum est. In his tribus generibus vasa Ecclesiae etiam initiata confringere, conflare, vendere licet.
 
 
-[0142A] {#pl.16.0142a}
+[142A] {#pl.16.142a}
 143. Opus est ut de Ecclesia mystici poculi forma non exeat, ne ad usus nefarios sacri calicis ministerium transferatur. Ideo intra Ecclesiam primum quaesita sunt vasa quae initiata non essent: deinde comminuta, postremo conflata, 451 per minutias erogationis dispensata egentibus, captivorum quoque pretiis profecerunt. Quod si desunt nova, et quae nequaquam initiata videantur, in hujusmodi usus, quos supra diximus, arbitror omnia pie posse converti.
 
 ### 105 CAPUT XXIX.
@@ -1757,46 +1756,46 @@ CAPUT XXIX.
 Deposita viduarum, immo omnium fidelium in Ecclesia cum sui etiam periculo defendi oportere: quae res Oniae sacerdotis, Ambrosii ac Ticinensis episcopi exemplis lucem capit.
 
 
-[0142B] {#pl.16.0142b}
+[142B] {#pl.16.142b}
 144. Illud sane diligenter intuendum est, ut deposita viduarum intemerata maneant, sine ulla serventur offensione, non solum viduarum, sed etiam omnium; fides enim exhibenda omnibus est, sed major est viduarum causa et pupillorum.
 145. Denique hoc solo viduarum nomine, sicut in libris Machabaeorum legimus (II Machab. III, 10 et seq.) , commendatum templo omne servatum est. Nam cum indicium factum esset pecuniarum, quas in templo Hierosolymis maximas reperiri posse Simon nefarius Antiocho regi prodidit, missus 452 in rem Heliodorus, ad templum venit, et summo sacerdoti aperuit indicii invidiam, et adventus sui causam.
 
 
-[0142C] {#pl.16.0142c}
+[142C] {#pl.16.142c}
 146. Tunc sacerdos deposita esse dixit viduarum victualia et pupillorum: 453 quaedam autem Hircani Tobiae viri sancti, eaque demonstravit. Argenti talenta quadraginta erant, auri vero ducenta. Quae cum Heliodorus ereptum ire vellet, et regis vindicare commodis, sacerdotes ante altare jactaverunt se, induti sacerdotales stolas: et Deum vivum qui de depositis legem dederat, flentes invocabant, ut custodem se praeceptorum praestaret suorum. Vultus vero et color summi sacerdotis immutatus declarabat dolorem animi, et mentis intentae sollicitudinem. Flebant omnes, quod in contemptum locus venturus foret, si nec in Dei templo tuta fidei servaretur custodia: accinctaeque mulieres pectus, et clausae virgines pulsabant januam: ad muros alii currebant, per fenestras alii prospectabant, omnes ad coelum tendebant manus, orantes ut suis Dominus adesset legibus.
 
 
-[0142D] {#pl.16.0142d}
+[142D] {#pl.16.142d}
 147. Heliodorus autem nec his territus, quod intenderat, urgebat, et satellitibus suis aerarium sepserat; cum subito apparuit illi terribilis eques armis praefulgens aureis: equus autem ejus erat insigni ornatus opertorio. Alii quoque duo juvenes apparuerunt in virtute inclyta, decore grato, cum splendore gloriae, speciosi amictu, qui circumsteterunt eum, et utraque ex parte flagellabant sacrilegum, sine 106 ulla intermissione continuato verbere. Quid multa? Circumfusus caligine in terram concidit, et evidenti divinae operationis indicio exanimatus jacebat, nec ulla spes in eo residebat salutis. Oborta est laetitia metuentibus, metus superbis: 454 dejectique ex amicis Heliodori quidam rogabant Oniam, vitam poscentes ei, quoniam supremum gerebat spiritum.
 
 
-[0143A] {#pl.16.0143a}
+[143A] {#pl.16.143a}
 148. Rogante itaque sacerdote summo, iidem juvenes iterum Heliodoro apparuerunt, iisdem amicti vestibus, et dixerunt ad eum: Oniae summo sacerdoti gratias age, propter quem tibi vita est reddita. Tu autem expertus Dei flagella, vade, et nuntia tuis omnibus, quantam cognoveris templi religionem, et Dei potestatem. His dictis, non comparuerunt. Heliodorus itaque recepto spiritu, hostiam Domino obtulit, Oniae sacerdoti gratias egit, et cum exercitu ad regem revertitur dicens: Si quem habes hostem, aut aliquem insidiatorem rerum tuarum, illuc illum dirige, et flagellatum recipies eum.
 
 
-[0143B] {#pl.16.0143b}
+[143B] {#pl.16.143b}
 149. Servanda est igitur, filii, depositis fides, adhibenda diligentia. Egregie hinc vestrum enitescit ministerium, si suscepta impressio potentis, quam vel vidua vel orphani tolerare non queant, Ecclesiae subsidio cohibeatur: si ostendatis plus apud vos mandatum Domini, quam divitis valere gratiam.
 150. Meministis ipsi quoties adversus regales impetus pro viduarum, immo omnium depositis certamen subierimus. Commune hoc vobiscum mihi. Recens exemplum Ecclesiae Ticinensis proferam, quae viduae depositum, quod susceperat, amittere periclitabatur. Interpellante enim eo qui sibi illud imperiali rescripto vindicare cupiebat, 455 clerici non tenebant auctoritatem: honorati quoque et intercessores dati non posse praeceptis imperatoris obviari ferebant. Legebatur rescripti forma directior, magistri officiorum statuta, agens in rebus imminebat. Quid plura? 456 Traditum erat.
 
 
-[0144A] {#pl.16.0144a}
+[144A] {#pl.16.144a}
 151. Tamen communicato mecum consilio, obsedit sanctus episcopus ea conclavia, ad quae translatum illud depositum viduae cognoverat. Quod ubi non potuit auferri, receptum sub chirographo est. Postea iterum flagitabatur ex chirographo: praeceptum imperator iteraverat, ut ipse per semetipsum nos conveniret. Negatum est: et exposita divinae legis auctoritate, et serie lectionis, et Heliodori periculo, vix tandem 107 rationem imperator accepit. Post etiam tentata fuerat obreptio; sed praevenit sanctus episcopus, ut redderet viduae quod acceperat. Fides interim salva est: 457 impressio non est formidini; quia jam res, non fides periclitatur.
 
 ### CAPUT XXX.
 
 
-[0144B] {#pl.16.0144b}
+[144B] {#pl.16.144b}
 CAPUT XXX.
 Libri conclusio per exhortationem ad fugiendos invidos, atque ad prudentiam, fidem aliasque virtutes prosequendas.
 152. Filii, fugite improbos, cavete invidos. Inter improbum et invidum hoc interest: improbus suo delectatur bono, invidus torquetur alieno: ille diligit mala, hic bona odit; ut prope tolerabilior sit, qui sibi vult bene, quam qui male omnibus.
 133. Filii, ante factum cogitate: et cum diutius cogitaveritis, tunc facite quod probatis. 458 Laudabilis mortis cum occasio datur, rapienda est illico. Dilata gloria fugit, nec facile comprehenditur.
 
 
-[0145A] {#pl.16.0145a}
+[145A] {#pl.16.145a}
 108 154. Fidem diligite, quoniam per fidem et devotionem Josias magnum sibi 459 ab adversariis amorem acquisivit; quoniam celebravit pascha Domini, cum esset annorum decem et octo, quemadmodum nemo ante eum (IV Reg. XXIII, 21 seq.) . Zelo itaque ut vicit superiores, ita et vos, filii, zelum Dei sumite. Exquirat vos Dei zelus et devoret; ut unusquisque vestrum dicat: Exquisivit me zelus domus tuae (Psal. LXVIII, 10) . Apostolus Christi zelotes dictus est (Luc. VI, 15) . Quid de Apostolo dico? Ipse Dominus ait: Zelus domus tuae comedit me (Joan. II, 17) . Sit ergo Dei zelus, non iste humanus 460 quem invidia generat.
 
 
-[0146A] {#pl.16.0146a}
+[146A] {#pl.16.146a}
 155. Sit inter vos pax, quae superat omnem sensum. Amate vos invicem. Nihil charitate dulcius, nihil pace gratius. Et vos ipsi scitis quod prae caeteris vos semper dilexi et diligo: quasi unius patris filii coaluistis in affectum germanitatis.
 156. Quae bona sunt tenete, et Deus pacis et dilectionis erit vobiscum in Domino Jesu: cui est honor, gloria, magnificentia, potestas, cum Spiritu sancto in saecula saeculorum. Amen.
 
@@ -1806,63 +1805,63 @@ LIBER TERTIUS.
 ### 107 CAPUT PRIMUM.
 
 
-[0145] {#pl.16.0145}
+[145] {#pl.16.145}
 107
 CAPUT PRIMUM.
 
 
-[0145B] {#pl.16.0145b}
+[145B] {#pl.16.145b}
 A Davide ac Salomone nobis praeceptum, qua ratione cum corde nostro conversandum sit, proindeque Scipionem dicti, quod ei tribuitur, primum auctorem non reputandum. Quam pulchra in otio suo perpetraverint sancti prophetae: horum atque aliorum otia conferuntur, ostenditurque numquam solum aut in angusto justum esse.
 1. David propheta docuit nos tamquam in ampla domo deambulare in corde nostro, et conversari cum eo tamquam cum bono contubernali; ut ipse sibi diceret, et loqueretur secum, ut est illud: Dixi, custodiam vias meas (Psal. XXXVIII, 2) . Salomon quoque filius ejus ait: Bibe aquam de tuis vasis, et de puteorum tuorum fontibus (Prov. V, 15) ; hoc est tuo consilio utere. Aqua enim alta, consilium in corde viri (Prov. XX, 5) . Nemo, inquit, alienus particeps sit tibi. Fons aquae tuae sit tibi proprius: et jucundare cum uxore, quae est tibi a juventute. Cervus amicitiae et pullus gratiarum confabulentur tecum (Prov. V, 17, 18) .
 
 
-[0145C] {#pl.16.0145c}
+[145C] {#pl.16.145c}
 2. Non ergo primus 461 Scipio scivit solus non esse, cum solus esset; 462 nec minus otiosus, cum otiosus esset: scivit ante ipsum Moyses, qui cum taceret, clamabat (Exod. XIV, 15) : cum otiosus staret, praeliabatur; nec solum praeliabatur, sed etiam de hostibus, quos non contigerat, triumphabat (Exod. XVII, 11 et seq.) . Adeo otiosus, ut manus ejus alii sustinerent: nec minus 108 quam caeteri negotiosus, qui otiosis manibus expugnabat hostem, quem non poterant vincere qui dimicabant. Ergo Moyses et in silentio loquebatur, et in otio operabatur. Cujus autem majora negotia, quam hujus otia, qui quadringinta diebus positus in monte, totam Legem complexus est, et in illa solitudine qui cum eo loqueretur, non defuit (Exod. XXIV, 15 et seq.) ? Unde et David ait: Audiam quid loquatur in me Dominus Deus (Psal. LXXXIV, 9) . Et quanto plus est si cum aliquo Deus loquatur, quam ipse secum!
 
 
-[0146] {#pl.16.0146}
+[146] {#pl.16.146}
 3. Transibant apostoli, et umbra eorum curabat infirmos. Tangebantur vestimenta eorum, et sanitas deferebatur (Act. V, 16) .
 4. Sermonem locutus est Elias, et pluvia stetit nec cecidit super terram tribus annis et sex mensibus. Iterum locutus est, et hydria farinae non defecit, et vas olei toto famis diurnae tempore non est exinanitum (III Reg. XVII, 1 et seq.) .
 
 
-[0146C] {#pl.16.0146c}
+[146C] {#pl.16.146c}
 5. Et quoniam plerosque delectant bellica; quid est praestantius, exercitus 463 magni lacertis, an solis meritis confecisse praelium? Sedebat Elisaeus in uno loco, et rex Syriae magnam belli molem inferebat populo patrum, diversisque consiliorum acervabat fraudibus, et circumvenire insidiis moliebatur: sed omnes ejus apparatus propheta deprehendebat, et vigore mentis per gratiam Dei ubique praesens, cogitationes hostium suis annuntiabat, et monebat quibus 109 caverent locis. Quod ubi regi Syriae manifestatum est, misso exercitu, clausit prophetam. Oravit Elisaeus, et omnes illos caecitate percuti fecit, et captivos intrare in Samariam, qui venerant obsidere eum (IV Reg. VI, 8 et seq.) .
 
 
-[0146D] {#pl.16.0146d}
+[146D] {#pl.16.146d}
 6. Conferamus 464 hoc otium cum aliorum otio. Alii enim requiescendi causa abducere animum a negotiis solent, et a conventu coetuque hominum subtrahere sese; et aut ruris petere secretum, captare agrorum solitudines, aut intra urbem vacare animo, indulgere quieti et tranquillitati: Elisaeus autem aut in solitudine Jordanem transitu suo dividit (IV Reg. II, 8) ; ut pars defluat posterior, superior autem in fontem recurrat: aut in Carmelo resoluta 465 difficultate generandi, inopina sterilem conceptione fecundat: aut resuscitat mortuos: aut ciborum temperat amaritudines, et facit farinae admixtione dulcescere: aut decem panibus distributis, reliquias colligit, plebe saturata: aut ferrum securis excussum, et in fluvii Jordanis mersum profundum, misso in aquas ligno, facit supernatare: aut emundatione leprosum, aut siccitatem imbribus, aut famem mutat fecunditate (IV Reg. IV, 16 et seq., et alibi.)
 
 
-[0147B] {#pl.16.0147b}
+[147B] {#pl.16.147b}
 7. Quando ergo justus solus est, qui cum Deo semper est? Quando solitarius est, qui numquam separatur a Christo? Quis nos, inquit, separabit a dilectione Christi? Confido quia neque mors, neque vita, neque angelus (Rom. VIII, 35) . Quando autem feriatur a negotio, qui numquam feriatur a merito, quo consummatur negotium? Quibus autem locis circumscribitur, cui totus mundus divitiarum possessio est? Qua aestimatione definitur, qui numquam opinione comprehenditur? Etenim quasi ignoratur et cognoscitur: quasi moritur, et ecce vivit: quasi tristis, et semper laetior: ut egenus, et largus: ut qui nihil habeat, et possideat omnia (II Cor. VI, 8) . Nihil enim spectat vir justus, nisi quod constans et honestum est. Et ideo etiamsi alii videatur pauper, sibi dives est: qui non eorum quae caduca, sed eorum quae aeterna sunt, aestimatione censetur.
 
 ### CAPUT II.
 
 
-[0147C] {#pl.16.0147c}
+[147C] {#pl.16.147c}
 CAPUT II.
 Quod philosophi de honesti atque utilis comparatione disputant, hoc apud Christianos locum non habere, quibus nihil utile nisi quod justum. Quae officia perfecta, quaeve media? Easdem voces diversis diverse convenire: postremo virum justum numquam alieno incommodo commodum suum quaerere, sed contra semper aliorum studere utilitati.
 8. Et quoniam de duobus superioribus locis diximus, in quibus 466 honestum illud et utile tractavimus, sequitur utrum honestatem et utilitatem inter se comparare debeamus, et quaerere quid sit sequendum. Sicut enim supra 110 tractavimus, utrum honestum illud an turpe esset; et secundo loco, utrum utile an inutile: similiter hoc loco, utrum 467 honestum sit an utile nonnulli requirendum putant.
 
 
-[0148A] {#pl.16.0148a}
+[148A] {#pl.16.148a}
 9. Nos autem movemur, ne haec inter se velut compugnantia inducere videamur, quae jam supra unum esse ostendimus: nec 468 honestum esse posse, nisi quod utile: nec utile, nisi quod honestum; quia non sequimur sapientiam carnis, apud quam utilitas pecuniariae istius commoditatis pluris habetur, sed sapientiam quae ex Deo est, apud quam ea quae in hoc saeculo magna aestimantur, pro detrimento habentur.
 10. Hoc etenim κατορθώμα, quod 469 perfectum et absolutum officium est, a vero virtutis fonte proficiscitur. Cui secundum est commune officium, quod ipso sermone significatur non esse arduae virtutis ac singularis, quod potest plurimis esse commune. Nam pecuniae compendia captare familiare multis, elegantiori convivio et suavioribus delectari epulis usitatum est: jejunare autem et continentem esse paucorum est; et alieni cupidum non esse, rarum: contra autem detrahere velle alteri, et non esse contentum suo; nam in hoc cum plerisque consortium est. Alia igitur prima, alia 470 media officia. Prima cum paucis, media cum pluribus.
 
 
-[0148B] {#pl.16.0148b}
+[148B] {#pl.16.148b}
 11. Denique in iisdem verbis frequenter discretio est. Aliter enim bonum Deum dicimus, aliter hominem: aliter justum 471 Deum appellamus, aliter hominem. Similiter et sapientem Deum aliter dicimus, aliter hominem. Quod et in Evangelio docemur: Estote ergo et vos perfecti, sicut et pater vester qui in coelis est, perfectus est (Matth. V, 48) . Ipsum Paulum lego perfectum et non perfectum. Nam cum dixisset: Non quod jam acceperim, aut jam perfectus sim: sequor autem si comprehendam (Phil. III, 12) , statim subjecit: Quicumque ergo perfecti sumus (Ibid., 15) . Duplex enim forma perfectionis: alia medios, alia plenos numeros habens: alia hic, alia ibi: alia secundum hominis possibilitatem, alia secundum perfectionem futuri. Deus autem justus per omnia, sapiens super omnia, perfectus in omnibus.
 
 
-[0148C] {#pl.16.0148c}
+[148C] {#pl.16.148c}
 12. Inter ipsos quoque homines distantia est. Aliter Daniel sapiens, de quo dictum est: Quis Daniele sapientior (Ezech. XXVIII, 3) ? Aliter alii sapientes, aliter Salomon, qui repletus est sapientia super omnem sapientiam antiquorum, et super omnes sapientes Aegypti (III Reg. IV, 29 et seq.) . Aliud est enim communiter sapere, aliud sapere perfecte. 472 Qui communiter sapit, pro temporalibus sapit, pro se sapit; ut alteri aliquid detrahat, et sibi adjungat. Qui perfecte sapit, nescit sua spectare commoda: sed ad illud quod aeternum est, quod decorum atque honestum, toto affectu intendit, quaerens non quod sibi utile est, sed quod omnibus.
 
 
-[0149A] {#pl.16.0149a}
+[149A] {#pl.16.149a}
 13. Itaque 473 haec sit formula, ut inter duo illa, honestum atque utile, errare nequeamus; eo quod 111 justus nihil alteri detrahendum putet, nec alterius incommodo suum commodum augeri velit. Hanc formam tibi praescribit Apostolus dicens: Omnia licent, sed non omnia expediunt: omnia licent, sed non omnia aedificant. Nemo quod suum est quaerat, sed quod alterius (I Cor. X, 22) ; hoc est nemo commodum suum quaerat, sed alterius: nemo honorem suum quaerat, sed alterius. Unde et alibi dicit: Alter alterum existimantes superiorem sibi, non quae sua sunt singuli cogitantes, sed quae aliorum (Philipp. II, 3, 4) .
 
 
-[0149B] {#pl.16.0149b}
+[149B] {#pl.16.149b}
 14. Nemo etiam suam gratiam quaerat, nemo suam laudem, sed alterius. Quod evidenter etiam in Proverbiis declaratum possumus advertere, dicente sancto per Salomonem Spiritu: Fili, si sapiens fueris, tibi sapiens eris et proximis; si autem malus evaseris, solus hauries mala (Prov. IX, 12) . Sapiens enim aliis consulit, sicut justus; quando quidem consors sui est, utriusque forma virtutis.
 
 ### CAPUT III.
@@ -1870,174 +1869,174 @@ CAPUT III.
 Praemissum de non quaerendo proprio emolumento praeceptum urgetur, primum a Christi exemplo, tum ab interpretatione nominis, denique ab ipsa membrorum forma et usibus. Unde ostendit quam flagitiosum sit alienae utilitati detrahere; cum hoc scelere naturalis lex aeque ac divina violetur, atque insuper illud amittatur quo praestamus caeteris animantibus, ad postremum leges civiles cum summa infamia conculcentur.
 
 
-[0149C] {#pl.16.0149c}
+[149C] {#pl.16.149c}
 15. Si quis igitur vult placere omnibus, per omnia quaerat non quod sibi utile est, sed quod multis, sicut quaerebat et Paulus. Hoc est enim conformari Christo, alienum non quaerere, nihil alteri detrahere, ut acquirat sibi (Philipp. II, 6 et seq.) . Christus enim Dominus cum esset in Dei forma, exinanivit se, ut formam susciperet hominis, quam operum suorum locupletaret virtutibus. Tu ergo spolias, quem Christus induit? Tu exuis, quem vestivit Christus? Hoc enim agis, quando alterius detrimento tua commoda augere expetis.
 16. Considera, o homo, unde nomen sumpseris; ab humo utique, quae nihil cuiquam eripit, sed omnia largitur omnibus, et diversos in usum omnium animantium fructus ministrat. Inde appellata humanitas specialis et domestica virtus hominis, quae consortem adjuvet.
 
 
-[0149D] {#pl.16.0149d}
+[149D] {#pl.16.149d}
 17. Ipsa te doceat 474 forma tui corporis, membrorumque usus. Numquid membrum tuum alterius membri officia sibi vindicat, aut oculus officium oris, aut os oculi officium sibi vindicat, aut manus pedum ministerium, aut pes manuum? Quin etiam ipsae manus dextera ac sinistra dispartita habent officia pleraque, ut si usum commutes utriusque, adversum naturam sit; priusque totum hominem exuas, quam membrorum tuorum ministeria convertas: si aut de sinistra cibum suggeras, aut de dextera fungaris ministerio sinistrae, ut reliquias ciborum abluas nisi forte poscat necessitas.
 
 
-[0150A] {#pl.16.0150a}
+[150A] {#pl.16.150a}
 18. Finge hanc et da oculo virtutem, ut possit detrahere sensum capiti, auditum auribus, 112 menti cogitationes, odoratum naribus, ori saporem, et sibi conferat; nonne omnem statum dissolvet naturae? Unde pulchre Apostolus ait: Si totum corpus oculus, ubi auditus? Si totum auditus, ubi odoratus (I Cor. XII, 17) ? Omnes ergo unum corpus sumus et diversa membra, sed omnia corpori necessaria; non enim potest 475 membrum de membro dicere: Non est mihi necessarium. Quin etiam ipsa quae videntur infirmiora membra esse, multo magis necessaria sunt, et majorem plerumque tuendi se requirunt sollicitudinem. Et si quid dolet membrum unum, compatiuntur ei membra omnia.
 
 
-[0150B] {#pl.16.0150b}
+[150B] {#pl.16.150b}
 19. Unde quam grave est ut detrahamus aliquid ei, cui nos compati oportet: et cui debemus consortium ministerii, ei fraudi et noxae simus! Haec utique lex naturae est, quae nos ad omnem astringit humanitatem, ut alter alteri tamquam unius partes corporis invicem deferamus. Nec detrahendum quidquam putemus, cum contra naturae legem sit non juvare. Sic enim nascimur ut consentiant membra membris, et alterum alteri adhaereat, et obsequantur sibi mutuo ministerio. Quod si unum desit officio suo, impediantur caetera: ut si eruat oculum manus, nonne sibi operis sui usum negavit? Si pedem vulneret, quantorum sibi actuum profectum inviderit? Et quanto gravius est totum hominem quam unum membrum detrahi? Jam si in uno membro totum corpus violatur, utique in uno homine communio totius humanitatis solvitur; violatur natura 476 generis humani, et sanctae Ecclesiae congregatio, quae in unum connexum corpus atque compactum unitate fidei et charitatis assurgit: Christus quoque Dominus, qui pro universis mortuus est, mercedem sanguinis sui evacuatam dolebit.
 
 
-[0150D] {#pl.16.0150d}
+[150D] {#pl.16.150d}
 20. Quid! quod etiam 477 ipsa lex Domini hanc formam tenendam edocet, ut nihil alteri detrahas, tui commodi servandi gratia, cum dicit: Non transferas terminos, quos statuerunt patres tui (Prov. XXII, 28) ; cum vitulum errantem fratris tui reducendum praecipit (Exod. XXIII, 4) , cum furem mori jubet (Exod. XXII, 2) , cum vetat mercenarium debita mercede fraudari, cum pecuniam sine usuris reddendam censuit (Levit. XIX, 13) . Subvenire enim non habenti humanitatis est: duritiae autem plus extorquere quam dederis (Deut. XXIII, 19) . Etenim 478 si ideo auxilio tuo erit opus, quia non habuit unde de suo redderet; nonne impium est ut sub humanitatis simulatione amplius ab eo poscas, qui non habebat unde minus solveret? Absolvis igitur alteri debitotorem, ut condemnes tibi: et hanc humanitatem vocas, ubi est 479 iniquitatis auctio?
 
 
-[0151A] {#pl.16.0151a}
+[151A] {#pl.16.151a}
 21. Hoc praestamus caeteris animantibus, quod alia genera animantium conferre aliquid nesciunt: ferae autem eripiunt, homines tribuunt. Unde et Psalmista ait: Justus miseretur, et tribuit (Psal. XXXVI, 21) . Sunt tamen quibus et ferae conferant. Si quidem collatione sobolem suam nutriunt, et aves cibo suo pullos satiant suos: homini autem soli tributum est, ut omnes tamquam suos pascat. Debet istud ipso naturae jure. Quod si non licet non dare, quomodo detrahere licet? Nec ipsae 480 leges 113 nos docent? ea quae detracta sunt alicui, cum injuria personae, aut rei ipsius cumulo, restitui jubent; quo furem a detrahendo, aut poenis deterreant, aut mulcta revocent.
 
 
-[0151B] {#pl.16.0151b}
+[151B] {#pl.16.151b}
 22. Pone tamen quod aliquis possit aut poenam non timere, aut mulctae illudere; numquid dignum est 481 ut aliqui alteri detrahant? Servile hoc vitium, et familiare ultimae conditioni; adeo contra naturam, ut inopia magis hoc extorquere videatur, quam natura suadere. Servorum tamen occulta furta, divitum rapinae publicae.
 23. Quid autem tam 482 contra naturam, quam violare alterum tui commodi causa; cum pro omnibus excubandum, subeundas molestias, suscipiendum laborem naturalis affectus persuadeat: et gloriosum unicuique ducatur, si periculis propriis quaerat universorum tranquillitatem: multoque sibi unusquisque arbitretur gratius excidia patriae repulisse, quam propria pericula: praestantiusque esse existimet quod operam suam patriae impenderit, quam si in otio positus tranquillam vitam voluptatum copiis functus egisset.
 
 ### CAPUT IV.
 
 
-[0151C] {#pl.16.0151c}
+[151C] {#pl.16.151c}
 CAPUT IV.
 Ubi strictius ostensum est eum qui commodi sui causa noceat alteri, graves conscientiae suae paenas luiturum, colligitur uni utile nihil esse, quod itidem non sit omnibus: atque adeo propositae a philosophis de naufragis duobus quaestioni locum non esse apud Christianos, quibus ubique charitas atque humilitas exercendae sunt.
 
 
-[0152A] {#pl.16.0152a}
+[152A] {#pl.16.152a}
 24. Hinc ergo 483 colligitur quod homo, qui secundum naturae formatus est directionem, ut obediat ei, nocere non possit alteri: quod si cui noceat, naturam violet: neque tantum esse commodi quod adipisci sese putet, quantum incommodi, quod ex eo sibi accidat. Quae enim poena gravior, quam interioris vulnus conscientiae? Quod severius judicium, quam domesticum, quo unusquisque sibi est reus, seque ipse arguit quod injuriam fratri indigne fecerit? Quod non mediocriter 484 Scriptura commendat dicens: Ex ore stultorum baculum contumeliae (Prov. XIV, 3) . Stultitia igitur condemnatur, quia contumeliam facit. 485 Nonne hoc magis fugiendum, quam mors, quam dispendium, quam inopia, 486 quam exsilium, quam debilitatis dolor? Quis enim vitium corporis, aut patrimonii damnum non levius ducat vitio animi, et existimationis dispendio?
 
 
-[0152B] {#pl.16.0152b}
+[152B] {#pl.16.152b}
 114 25. 487 Liquet igitur 488 id spectandum et tenendum omnibus, quod eadem singulorum sit utilitas, quae sit universorum: nihilque judicandum utile, nisi quod in commune prosit. Quomodo enim potest 489 uni prodesse? Quod inutile sit omnibus, nocet. Mihi certe non videtur, qui inutilis est omnibus, sibi utilis esse posse. Etenim si una lex naturae omnibus, una utique utilitas universorum, ad consulendum utique omnibus naturae lege constringimur. Non est ergo ejus qui consultum velit alteri secundum naturam, nocere ei adversus legem naturae.
 
 
-[0152C] {#pl.16.0152c}
+[152C] {#pl.16.152c}
 26. Etenim si hi 490 qui in stadio currunt, ita feruntur praeceptis informari atque instrui, ut unusquisque celeritate non fraude contendat, cursuque, quantum potest, ad victoriam properet; supplantare autem alterum aut manu dejicere non ausit: quanto magis in hoc cursu vitae istius, sine fraude alterius et circumscriptione 491 gerenda nobis victoria est?
 27. Quaerunt aliqui, 492 si sapiens in naufragio positus insipienti naufrago tabulam extorquere possit, utrum debeat? Mihi quidem, etsi praestabilius communi videatur usui sapientem de naufragio quam insipientem evadere; tamen non videtur quod vir christianus, et justus, et sapiens, quaerere sibi vitam aliena morte debeat: utpote qui etiam si latronem armatum incidat, 493 ferientem referire non possit; ne dum salutem defendit, pietatem contaminet. De quo in Evangelii libris aperta et evidens sententia est: Reconde gladium tuum; omnis enim qui gladio percusserit gladio ferietur (Matth. XXVI, 52) . Quis latro detestabilior, quam persecutor qui venerat ut Christum occideret? Sed noluit se Christus persecutorum defendi vulnere, qui voluit suo vulnere omnes sanare.
 
 
-[0153A] {#pl.16.0153a}
+[153A] {#pl.16.153a}
 28. Cur enim 494 te potiorem altero judices, cum viri sit christiani praeferre sibi alterum, nihil sibi arrogare, nullum sibi honorem assumere, non vindicare meriti sui pretium? Deinde cur non tuum tolerare potius incommodum, quam alienum commodum diripere assuescas? Quid tam adversus naturam, quam non esse contentum eo quod habeas, aliena quaerere, ambire turpiter? Nam si honestas secundum naturam, omnia enim fecit Deus bona valde, turpitudo utique contraria est. Non potest ergo honestati convenire et turpitudini, cum haec inter se discreta naturae lege sint.
 
 ### 115 CAPUT V.
 
 
-[0153B] {#pl.16.0153b}
+[153B] {#pl.16.153b}
 115
 CAPUT V.
 Justum nihil agere quod sit contra officium, etiamsi latendi spem habuerit; ad hoc ipsum significandum fabulam de Gygis annulo excogitatam esse a philosophis, qua explosa, Davidis ac Joannis Baptistae certa et vera exempla proferuntur.
 
 
-[0153C] {#pl.16.0153c}
+[153C] {#pl.16.153c}
 29. 495 Sed jam ut etiam in hoc libro ponamus fastigium, in quo velut in fine disputationis nostrae dirigamus sententiam: ut nihil expetendum sit, nisi quod honestum. 496 Nihil agit sapiens, nisi quod cum sinceritate, sine fraude sit: neque quidquam facit, in quo se crimine quoquam obliget, etiamsi latere possit. Sibi enim est reus priusquam caeteris; nec tam pudenda apud eum publicatio flagitii, 497 quam conscientia est. Quod non fictis fabulis, ut philosophi disputabant, sed verissimis justorum virorum exemplis docere possumus.
 
 
-[0154A] {#pl.16.0154a}
+[154A] {#pl.16.154a}
 30. Non igitur ego simulabo terrae hiatum, quae magnis quibusdam dissiluerit 498 soluta imbribus, in quem descendisse Gyges, atque ibi 499 fabularum illum equum aeneum offendisse a Platone inducitur, qui in lateribus suis fores haberet: quas ubi aperuit, animadvertit annulum aureum in digito mortui hominis, cujus illic exanimum corpus jaceret, aurique avarum sustulisse annulum. Sed cum se ad pastores recepisset regios de quorum ipse numero foret, casu quodam, 500 quod palam ejus annuli ad palmam converterat, ipse omnes videbat, atque a nullo videbatur: deinde cum in locum suum revocasset annulum, videbatur ab omnibus. Cujus solers factus miraculi, per annuli opportunitatem reginae stupro potitus, necem regi intulit, caeterisque interemptis, quos necandos putaverat, ne sibi impedimento forent, Lydiae regnum adeptus est.
 
 
-[0154B] {#pl.16.0154b}
+[154B] {#pl.16.154b}
 31. Da, inquit, 501 hunc annulum sapienti, ut beneficio ejus possit latere, cum deliquerit: non enim minus fugiet peccatorum contagium, quam si non possit latere. Non enim latebra sapienti spes impunitatis, sed innocentia est. Denique lex non justo, sed injusto posita est (I Tim. I, 9) ; quia justus legem habet mentis suae, et aequitatis ac justitiae suae normam: ideoque non terrore poenae revocatur a culpa, sed honestatis regula.
 32. Ergo ut ad propositum redeamus, non fabulosa pro veris, sed vera pro fabulosis exempla proferam. Quid enim mihi opus est fingere hiatum terrae, equum aeneum, annulumque aureum in digito defuncti repertum; cujus annuli tanta sit vis, ut pro arbitrio suo qui eum sit indutus annulum, 116 appareat, cum velit: cum autem nolit, e conspectu se praesentium subtrahat, ut praesens non possit videri? 502 Nempe eo tendit istud, utrum sapiens etiam si isto utatur annulo, quo possit propria flagitia celare, et regnum assequi; nolitne peccare, et gravius ducat sceleris contagium poenarum doloribus: an vero spe impunitatis utatur ad perpetrandum scelus? Quid, inquam, mihi opus est figmento annuli, cum possim docere ex rebus gestis quod vir sapiens cum sibi in peccato non solum latendum, sed etiam regnandum videret, si peccatum admitteret; contra autem periculum salutis cerneret, si declinaret flagitium; elegerit tamen magis salutis periculum, ut vacaret flagitio, quam flagitium quo sibi regnum pararet?
 
 
-[0155A] {#pl.16.0155a}
+[155A] {#pl.16.155a}
 33. Denique David cum fugeret a facie regis Saul, quod eum rex cum tribus millibus virorum electorum ad inferendam necem in deserto quaereret, ingressus in castra regis, cum dormientem offendisset, non solum ipse non percussit, sed etiam protexit; ne ab aliquo qui simul ingressus fuerat, perimeretur. Nam cum diceret ei Abessa: Conclusit hodie Dominus inimicum tuum in manibus tuis, et nunc occidam eum? respondit: Non consumas eum, quoniam quis injiciet manum suam in christum Domini, et purus erit? 503 Et addidit: Vivit Dominus, quoniam nisi Dominus percusserit illum, aut nisi hora illius venerit, ut moriatur, 504 aut in pugna discesserit, et apponatur mihi; non sit a Domino injicere manum meam in christum Domini (I Reg. XXVI, 8 et seq.) .
 
 
-[0155B] {#pl.16.0155b}
+[155B] {#pl.16.155b}
 34. Itaque non permisit necari eum, sed solam lanceam quae erat ad caput ejus, et lenticulam sustulit. Itaque dormientibus cunctis, egressus de castris transivit in cacumen montis, et coarguere coepit stipatores regios, et praecipue principem militiae Abner, quod nequaquam fidam custodiam regi et domino suo adhiberet: denique demonstraret, ubi esset lancea regis, vel lenticula quae erat ad caput ejus. Et appellatus a rege lanceam reddidit: Et Dominus, inquit, restituat unicuique justitias suas, et fidem suam: sicut tradidit te Dominus in manus meas, et nolui 505 vindicare manu mea in christum Domini. Et cum haec diceret, timebat tamen insidias ejus, et fugit, sedem exsilio mutans. Nec tamen salutem praetulit innocentiae, cum jam secundo facultate sibi tributa regis necandi, noluisset uti occasionis beneficio: quae et securitatem salutis metuenti, et regnum offerebat exsuli.
 
 
-[0155C] {#pl.16.0155c}
+[155C] {#pl.16.155c}
 35. Ubi opus fuit Joanni Gygeo annulo, qui si tacuisset, non esset occisus ab Herode (Marc. VI, 18) ? Praestare hoc illi potuit silentium suum, ut et videretur et non occideretur: sed quia non solum 117 peccare se propter salutis defensionem passus non est, sed ne alienum quidem peccatum ferre ac perpeti potuit; ideo in se causam necis excitavit. Certe hoc negare non possunt potuisse fieri ut taceret, qui de illo Gyge negant potuisse fieri ut annuli beneficio absconderetur.
 
 
-[0156A] {#pl.16.0156a}
+[156A] {#pl.16.156a}
 36. Sed fabula, etsi vim non habet veritatis, hanc tamen rationem habet, ut si possit celare se vir justus; tamen ita peccatum declinet, quasi celare non possit: 506 nec personam suam indutus annulum, sed vitam suam Christum indutus abscondat, sicut Apostolus ait: Quia vita nostra abscondita est cum Christo in Deo (Coloss. III, 3) . Nemo ergo hic fulgere quaerat, nemo sibi arroget, nemo se jactet (Luc. IX, 36) . Nolebat se Christus hic cognosci, nolebat praedicari in Evangelio nomen suum, cum in terris versaretur: venit ut lateret saeculum hoc. Et nos ergo simili modo abscondamus vitam nostram Christi exemplo, fugiamus jactantiam, 507 praedicari non exspectemus. Melius est hic esse in humilitate, ibi in gloria. Cum Christus, inquit, apparuerit, tunc et vos cum illo apparebitis in gloria (Coloss. III, 4) .
 
 ### CAPUT VI.
 
 
-[0156B] {#pl.16.0156b}
+[156B] {#pl.16.156b}
 CAPUT VI.
 Praevalere apud nos emolumentum non oportere. Quid obtendere soleant qui a frumentis lucrum captant: quidve illis debeat responderi? Ubi eisdem Evangelica parabola et Salomonis effata sub oculis ponuntur.
 37. Non vincat igitur 508 honestatem utilitas, sed honestas utilitatem: hanc dico utilitatem, quae aestimatur secundum vulgi opinionem. Mortificetur avaritia, moriatur concupiscentia. Sanctus in negotiationem introisse se negat; quia pretiorum captare incrementa non simplicitatis, sed versutiae est. Et alius ait: Captans pretia frumenti, maledictus in plebe est (Prov. XI, 26) .
 
 
-[0156C] {#pl.16.0156c}
+[156C] {#pl.16.156c}
 38. Definita est sententia, nihil disputationi relinquens, 509 quale controversum genus solet dicendi esse, cum alius allegat agriculturam laudabilem apud omnes haberi, fructus terrae simplices esse, plus qui seminaverit eo probatiorem fore, 510 uberiores reditus industriae non fraudari, negligentiam magis et incuriam ruris inculti reprehendi solere.
 
 
-[0157A] {#pl.16.0157a}
+[157A] {#pl.16.157a}
 39. Aravi, inquit, studiosius, uberius seminavi, diligentius excolui, bonos collegi proventus, sollicitius recondidi, servavi fideliter, provide custodivi. Nunc in tempore famis 511 vendo, subvenio esurientibus: vendo frumentum non alienum, sed meum; non pluris quam caeteri, immo etiam minori pretio. Quid hic fraudi est, cum multi possent periclitari, si non haberent quod emerent? Num industria in crimen vocatur? Num diligentia reprehenditur? Num providentia vituperatur? Fortasse dicat: Et Joseph 118 frumenta in abundantia collegit, in charitate vendidit. Num charius aliquis emere compellitur? Num vis adhibetur emptori? Omnibus defertur emendi copia, nulli irrogatur injuria.
 
 
-[0157B] {#pl.16.0157b}
+[157B] {#pl.16.157b}
 40. His igitur quantum cujusque fert ingenium disputatis, exsurgit alius, dicens: Bona quidem agricultura, quae fructus ministrat omnibus, quae simplici industria accumulat terrarum fecunditatem, nihil doli, nihil fraudi interserens. Denique si quid vitii fuerit, plus dispendii est; quia si bene aliquis seminaverit, melius metet: si sincerum tritici granum severit, puriorem ac sinceram messem colligit. Fecunda terra multiplicatum reddit, quod acceperit: fidelis ager feneratos solet restituere proventus.
 41. De reditibus igitur uberis glebae exspectare debes tui mercedem laboris, de fertilitate pinguis soli justa sperare compendia. 512 Cur ad fraudem convertis 513 naturae industriam? Cur invides usibus hominum 514 publicos partus? Cur populis minuis abundantiam? Cur affectas inopiam? Cur optari facis a pauperibus sterilitatem? Cum enim non sentiunt beneficia fecunditatis, te auctionante pretium, te condente frumentum, optant potius nihil nasci, quam te de fame publica negotiari. Ambis frumentorum indigentiam, alimentorum penuriam, uberes soli partus ingemiscis, fles publicam fertilitatem, horrea frugum plena deploras, exploras quando sterilior proventus sit, quando exilior partus. Votis tuis gaudes arrisisse maledictum, ut nihil cuiquam nasceretur. Tunc messem tuam venisse laetaris, tunc tibi de omnium miseria congeris opes: et hanc tu industriam vocas, hanc diligentiam nominas, quae calliditatis versutia, quae astutia fraudis est; et hoc tu remedium vocas, quod est commentum nequitiae. Latrocinium hoc, an fenus appellem? Captantur tamquam latrocinii tempora, quibus in viscera hominum durus insidiator obrepas. Augetur pretium tamquam sorte cumulatum fenoris, quo periculum capitis acervatur. Tibi conditae frugis multiplicatur usura: tu frumentum quasi fenerator occultas, quasi venditor auctionaris. Quid imprecaris male omnibus, quia major futura sit fames, quasi nihil frugum supersit, quasi infecundior annus sequatur? Lucrum tuum damnum publicum est.
 
 
-[0158A] {#pl.16.0158a}
+[158A] {#pl.16.158a}
 42. Joseph sanctus omnibus aperuit horrea, non clausit: nec pretia captavit annonae, sed perenne subsidium collocavit: nihil sibi acquisivit, sed quemadmodum fames etiam in posterum vinceretur, provida ordinatione disposuit (Gen. XLI, 56) .
 43. Legisti quemadmodum hunc 515 frumentarium pretii captatorem exponat in Evangelio Dominus Jesus, cujus possessio divites fructus attulit, et ille quasi egens dicebat: Quid faciam? Non habeo quo congregem, destruam horrea, et majora faciam (Luc. XII, 17, 18) ; 119 cum scire non posset, utrum sequenti nocte anima sua ab eo reposceretur. Nesciebat quid faceret: quasi ei alimenta deessent, haerebat ambiguo. Non capiebant horrea annonam, et ille se egere credebat.
 
 
-[0158B] {#pl.16.0158b}
+[158B] {#pl.16.158b}
 44. Recte igitur Salomon: Qui continet, inquit, frumentum, relinquet illud nationibus (Prov. XI, 26) , non haeredibus, quoniam avaritiae emolumentum ad successorum jura non pervenit. Quod non legitime acquiritur, quasi ventis quibusdam, ita extraneis diripientibus dissipatur. Et addidit: Captans annonam maledictus in plebe est: 516 benedictio autem ejus qui participat (Ibid.) . Vides ergo quod largitorem frumenti esse deceat, non pretii captatorem. Non est igitur ista utilitas, in qua plus honestati detrahitur, quam utilitati adjungitur.
 
 ### CAPUT VII.
 
 
-[0158C] {#pl.16.0158c}
+[158C] {#pl.16.158c}
 CAPUT VII.
 Peregrinos tempore famis ex urbe neutiquam expellendos. Egregium hac in re christiani senis consilium refertur: cui opponitur indignum facinus Romae admissum; nec non utroque inter se comparato, primum cum honestate atque utilitate conjunctum fuisse ostenditur, secus vero secundum.
 45. Sed et illi qui 517 peregrinos urbe prohibent, nequaquam probandi: expellere eo tempore quo debent juvare, separare a commerciis 518 communis parentis, fusos omnibus partus negare, inita jam consortia vivendi averruncare: cum quibus fuerint communia jura, cum his nolle in tempore necessitatis subsidia partiri. Ferae non expellunt feras, et homo excludit hominem. Fere ac bestiae communem putant omnibus victum, quem terra ministrat. Illae etiam conformem sui generis adjuvant, homo impugnat, qui nihil a se alienum debet credere quidquid humani est.
 
 
-[0159A] {#pl.16.0159a}
+[159A] {#pl.16.159a}
 46. Quanto ille rectius, qui cum jam provecta processisset aetate, et famen toleraret civitas, atque (ut in talibus solet) peterent vulgo ut peregrini 519 urbe prohiberentur, praefecturae urbanae curam caeteris majorem sustinens, convocavit honoratos et locupletiores viros, poposcit ut in medium consulerent, 520 dicens quam immane esse peregrinos ejici, quam hominem ab homine exui, qui cibum morienti negaret. Canes ante mensam impastos esse non patimur, et homines excludimus: quam inutile quoque tot populos mundo perire, quos dira conficiebat tabes: quantos urbi suae perire, qui solerent adjumento esse, 120 vel in conferendis subsidiis, vel in celebrandis commerciis: 521 neminem famem alienam juvare: protrahere ut plurimum diem posse, non inopiam repellere; immo tot cultoribus exstinctis, tot agricolis occidentibus, occasura in perpetuum subsidia frumentaria. Hos igitur excludimus, qui victum nobis inferre consuerunt: hos nolumus in tempore necessitatis pascere, qui nos omni aetate paverunt? Quanta sunt quae ab ipsis nobis hoc ipso tempore ministrantur! Non in solo pane vivit homo (Deut. VIII, 3) . Nostra illic familia, plerique etiam nostri parentes sunt. Reddamus quod accepimus.
 
 
-[0159B] {#pl.16.0159b}
+[159B] {#pl.16.159b}
 47. Sed veremur ne cumulemus inopiam. Primum omnium misericordia numquam destituitur, sed adjuvatur. Deinde subsidia annonae, quae his impartienda sunt, collatione redimamus, reparemus auro. Numquid his deficientibus, non alii nobis redimendi cultores videntur? 522 Quanto vilius est pascere, quam emere cultorem! Ubi etiam repares, ubi invenias quem reformes? Adde si invenias, quod ignarum, et alieni usus, numero possis substituere, non cultui.
 
 
-[0159C] {#pl.16.0159c}
+[159C] {#pl.16.159c}
 48. Quid plura? Collato auro, coacta frumenta sunt. Ita nec abundantiam urbis minuit, et peregrinis alimoniam subministravit. Quantae hoc commendationis apud Deum fuit sanctissimo seni, quantae apud homines gloriae! Hic magnus vere probatus, qui vere potuit imperatori dicere, demonstrans provinciae totius populos: Hos tibi omnes reservavi, hi vivunt beneficio tui senatus, hos tua curia morti abstulit.
 
 
-[0160A] {#pl.16.0160a}
+[160A] {#pl.16.160a}
 49. Quanto hoc utilius quam illud quod proxime Romae factum est, ejectos esse urbe amplissima, qui jam plurimam illic aetatem transegerant, flentes cum filiis abiisse, quibus velut civibus amoliendum exsilium deplorarent, interruptas complurium necessitudines, diremptas affinitates! Et certe arriserat anni fecunditas, invectitio urbs sola egebat frumento: potuisset juvari, si peteretur ab Italis frumentum, quorum filii expellebantur. Nihil hoc turpius, excludere quasi alienum, et exigere quasi suum. Quid illum ejicis, qui de suo pascitur? Quid illum ejicis, qui te pascit? Servum retines, trudis parentem? Frumentum suscipis, nec affectum impertis? Victum extorques, nec rependis gratiam?
 
 
-[0160B] {#pl.16.0160b}
+[160B] {#pl.16.160b}
 50. Quam deforme hoc, quam inutile! Quomodo? enim potest utile esse quod non decet? 121 Quantis 523 corporatorum subsidiis dudum Roma fraudata est? Potuit et illos non amittere, et evadere famem, exspectatis ventorum opportunis flatibus, et speratarum commeatu navium.
 51. Quam vero illud superius honestum atque utile! Quid enim tam decorum atque honestum, quam collatione locupletum juvari egentes, ministrari victum es urientibus; nulli cibum defore? Quid tam utile, quam 524 cultores agro reservari, non interire plebem rusticanorum?
 
 
-[0160C] {#pl.16.0160c}
+[160C] {#pl.16.160c}
 52. Quod honestum igitur, et utile est: et quod utile, honestum. Et contra quod inutile, indecorum; quod autem indecorum, id etiam inutile.
 
 ### CAPUT VIII.
 CAPUT VIII.
 
 
-[0161A] {#pl.16.0161a}
+[161A] {#pl.16.161a}
 Eos qui honestum utili anteponant a Deo probari, Josue, Caleb, et aliorum exploratorum patere exemplis.
 53. Quando majores nostri servitio exire potuissent, nisi id non solum turpe, sed etiam inutile credidissent regi servire Aegyptiorum (Exod. XII, 34 et seq.) ?
 54. Jesus quoque et Caleb missi ad explorandam terram, uberem quidem terram, sed a ferocissimis inhabitari gentibus nuntiaverunt. Terrore belli populus infractus, recusabat terrae ejus possessionem (Num. XIII, 28 et seq.) . Suadebant missi exploratores Jesus et Caleb terram esse utilem: indecorum putabant cedere nationibus: lapidari potius eligebant, quod minabatur populus, quam decedere de honestate. Dissuadebant alii; 525 plebs reclamabat, dicens adversus diras et asperas gentes bellum fore, cadendum sibi in praelio, mulieres suas et pueros direptioni futuros.
 
 
-[0161B] {#pl.16.0161b}
+[161B] {#pl.16.161b}
 55. Exarsit Domini indignatio, ut omnes vellet perdere: sed rogante Moyse, temperavit sententiam, ultionem distulit, satis esse perfidis supplicii judicans, etsi parceret interim, nec percuteret incredulos, ad eam tamen terram quam recusaverant, propter incredulitatis suae pretium non pervenirent: sed pueri et mulieres qui non immurmuraverant, vel sexu, vel aetate veniabiles, caperent ejus terrae promissam haereditatem. Denique quicumque erant a vigesimo anno et supra in deserto, eorum membra ceciderunt, sed aliorum dilata est poena. Qui autem ascenderunt cum Jesu, et dissuadendum putaverunt, 526 plaga magna statim mortui sunt: Jesus vero et Caleb cum innoxia aetate vel sexu in terram promissionis intraverunt (Num. XIV, 6 et seq.) .
 
 
-[0161C] {#pl.16.0161c}
+[161C] {#pl.16.161c}
 56. Pars igitur melior gloriam saluti praetulit, deterior salutem honestati. Divina autem sententia eos probavit, qui honesta utilibus praestare arbitrabantur: eos vero condemnavit, apud quos ea quae videbantur saluti potius quam honestati accommoda, praeponderabant.
 
 ### 122 CAPUT IX.
@@ -2046,120 +2045,120 @@ CAPUT IX.
 Fraudes et turpia lucra maxime dedecere clericos, quorum est utilitati omnium inservire: illos in causis pecuniariis intervenire nequaquam debere, secus vero in capitalibus. Eisdem ne cui, etiam lacessiti, noceant, exemplum David; neu autem vitam honestati praeferant, caedes Nabuthe proponitur.
 
 
-[0161D] {#pl.16.0161d}
+[161D] {#pl.16.161d}
 57. Nihil itaque deformius quam nullum habere amorem honestatis, et usu quodam degeneris mercaturae, quaestu sollicitari ignobili, avaro aestuare corde, diebus ac noctibus hiare in alieni detrimenta patrimonii, non elevare animum ad honestatis nitorem, non considerare verae laudis pulchritudinem.
 
 
-[0162A] {#pl.16.0162a}
+[162A] {#pl.16.162a}
 58. 527 Hinc nascuntur 528 aucupio quaesitae haereditates, continentiae atque gravitatis simulatione captatae: quod abhorret a proposito christiani viri; omne enim quod arte elicitum, et fraude compositum est, caret merito simplicitatis. In ipsis qui nullum Ecclesiastici ordinis officium receperint, incongrua judicatur affectatae ambitio haereditatis. In supremo fine vitae positos suum habere judicium, ut libere testentur quod sentiunt, qui postea non sunt emendaturi: cum honestum non sit 529 competentia 530 compendia aliis vel debita, vel parata avertere; cum vel sacerdotis vel ministri sit prodesse, si fieri potest, omnibus, obesse nemini.
 
 
-[0162B] {#pl.16.0162b}
+[162B] {#pl.16.162b}
 59. Denique (14, quaest. 5, cap. Denique) si non potest alteri subveniri, nisi alter laedatur, commodius est neutrum juvari, quam gravari alterum. Ideoque in causis pecuniariis intervenire non est sacerdotis: in quibus non potest fieri, quin frequenter laedatur alter qui vincitur, quoniam intercessoris beneficio se victum arbitratur. Sacerdotis est igitur nulli nocere, prodesse velle omnibus: posse autem solius est Dei. Nam in causa capitis nocere ei quem juvare debeas periclitantem, non sine peccato est gravi: in causa autem pecuniae odia quaerere, insipientiae est; cum pro salute hominis graves frequenter fiant molestiae: in quo etiam periclitari gloriosum sit. Proposita igitur forma in sacerdotis officio teneatur; 531 ut nulli noceat, ne lacessitus quidem, et aliqua injuria offensus. Bonus enim est vir qui dixit: Si reddidi retribuentibus mihi mala (Psal. VII, 5) . Quae enim est gloria, si eum non laedimus, qui nos non laeserit? Sed illa virtus est, si laesus remittas.
 
 
-[0162C] {#pl.16.0162c}
+[162C] {#pl.16.162c}
 60. Quam honestum, 532 quod cum potuisset regi inimico nocere, maluit parcere (I Reg. XXIV, 5 et seq.) ! Quam etiam utile, quia successori hoc profuit, ut discerent omnes fidem regi proprio servare, nec usurpare imperium, sed vereri! Itaque et honestas utilitati praelata est, et utilitas secuta honestatem est.
 123 61. Parum est quod pepercit, addidit quod etiam in bello doluit occisum, et flebiliter deploravit dicens: Montes qui estis in Gelbeal, neque ros, neque pluvia cadat super vos. Montes mortis, quoniam ibi sublata est protectio potentium, protectio Saul. 533 Non est unctus in oleo et sanguine vulneratorum, et ex adipe belligerantium. Sagitta Jonathae non est reversa retro, et gladius Saul non est reversus vacuus. Saul et Jonathas speciosi et charissimi, inseparabiles in vita sua, et in morte non sunt separati. Super aquilas leviores, super leones potentiores. Filiae Israel, plorate super Saul, qui vestiebat vos vestimenta coccinea cum ornamento vestro, qui imponebat aurum super vestimenta vestra. Quomodo ceciderunt potentes in media pugna? Jonathas in morte vulneratus est. Doleo in te, frater meus, Jonatha, speciosus mihi valde. Ceciderat amor tuus in me, sicut amor mulierum. Quomodo ceciderunt potentes, et perierunt arma concupiscenda (II Reg. I, 21 et seq.) ?
 
 
-[0163A] {#pl.16.0163a}
+[163A] {#pl.16.163a}
 62. Quae mater sic unicum defleret filium quemadmodum hic deflevit inimicum? Quis gratiae auctorem tantis prosequeretur laudibus, quantis iste prosecutus est insidiatorem capitis sui? Quam pie doluit, quanto ingemuit affectu! Aruerunt montes prophetico maledicto, et divina vis sententiam maledicentis implevit. Itaque pro regiae necis spectaculo poenam elementa solverunt.
 
 
-[0163B] {#pl.16.0163b}
+[163B] {#pl.16.163b}
 63. Quid vero sancto Nabuthe, quae fuit causa mortis, nisi honestatis contemplatio? Nam cum ab eo vineam rex posceret, pecuniam daturum se pollicens; indecorum pretium pro paterna recusavit haereditate, maluitque morte declinare hujusmodi turpitudinem. Non mihi, inquit, faciat Dominus, ut dem tibi haereditatem patrum meorum (III Reg. XXI, 3) ; hoc est, tantum mihi opprobrium non fiat, non permittat Deus tantum extorqueri flagitium. Non utique de vitibus dicit, neque enim de vitibus cura est Deo, neque de terreno spatio, sed de jure loquitur patrum. Potuit utique alteram vineam de vineis regis accipere, et amicus esse; in quo non mediocris saeculi hujus utilitas aestimari solet: sed quod turpe erat, judicavit non videri utile: maluitque periculum 534 cum honestate subire, quam utilitatem cum opprobrio: vulgarem utilitatem loquor, non illam in qua etiam honestatis gratia est.
 
 
-[0163C] {#pl.16.0163c}
+[163C] {#pl.16.163c}
 64. Denique et ipse rex potuit extorquere, sed impudens arbitrabatur, sed occisum doluit. Dominus quoque 535 mulieris immanitatem, quae honestatis immemor turpe antetulit lucrum, congruo supplicio plectendam annuntiavit.
 65. Turpis est itaque 536 omnis fraus. Denique etiam in rebus vilibus exsecrabilis est staterae fallacia, et fraudulenta mensura. Si in foro rerum venalium, in usu commerciorum fraus plectitur, potestne irreprehensibilis videri inter officia 124 virtutum? Clamabat Salomon: Pondus magnum et exiguum, et mensurae duplices immundae sunt 537 coram Domino (Prov. XX, 10) . Supra quoque ait: Statera adultera, abominatio est Domino, pondus autem aequum acceptabile est illi (Prov. XI, 1) .
 
 ### CAPUT X.
 
 
-[0164A] {#pl.16.0164a}
+[164A] {#pl.16.164a}
 CAPUT X.
 De fraude in omni contractu fugienda non solum in politico jure cautum esse, verum etiam in sacris litteris, ut Josue ac Gabaonitarum patet exemplo.
 66. In omnibus igitur decora est fides, justitia grata, 538 mensura aequitatis jucunda. Quid autem loquar de contractibus caeteris, ac maxime de coemptione praediorum, vel transactionibus, atque pactis? 539 Nonne formulae sunt, 540 dolum malum abesse: eumque cujus dolus fuerit deprehensus, duplici poenae obnoxium fore? Ubique igitur honestatis praeponderat consideratio, quae dolum excludit, fraudem ejicit? Unde recte generalem David propheta prompsit sententiam dicens: Nec fecit proximo suo malum (Psal. XIV, 3) . Non solum 541 itaque in contractibus (in quibus etiam vitia eorum quae veneant, prodi jubentur, ac nisi intimaverit venditor, quamvis in jus emptoris transcripserit, doli actione vacuantur), sed etiam generaliter 542 in omnibus dolus abesse debet: aperienda simplicitas, intimanda veritas est.
 
 
-[0164B] {#pl.16.0164b}
+[164B] {#pl.16.164b}
 67. Veterem autem istam de dolo non jurisperitorum formulam, sed patriarcharum sententiam Scriptura divina evidenter expressit in libro Testamenti veteris, qui Jesu Nave inscribitur. Nam cum exisset fama per populos, siccatum esse mare in Hebraeorum transitu, fluxisse aquam de petra, de coelo diurnam ministrari alimoniam tot populi millibus abundantem; corruisse muros Hierico sacro tubarum 543 sono, ictu et ululatu plebis arietatos; Hethaeorum quoque regem victum, et suspensum in ligno usque ad vesperam: Gabaonitae metuentes validam manum, venerunt cum versutia, simulantes se de terra longinqua esse, diuque peregrinatos dirupisse calceamenta, detrivisse amictus vestium, quarum veterascentium indicia monstrarent; causam autem tanti laboris, emerendae pacis, et ineundae cum Hebraeis esse amicitiae cupiditatem; et coeperunt ab Jesu Nave poscere, ut secum firmaret societatem. Et quia adhuc erat ignarus locorum, atque incolarum inscius, non cognovit fraudes eorum, neque Deum interrogavit: sed cito credidit.
 
 
-[0165A] {#pl.16.0165a}
+[165A] {#pl.16.165a}
 68. Adeo sancta erat illis temporibus fides eorum, ut fallere aliquos posse non crederetur. Quis hoc reprehendat in sanctis, qui caeteros de suo affectu aestimant; et quia ipsis amica est veritas, mentiri neminem putant, fallere quid sit 125 ignorant: libenter credunt quod ipsi sunt, nec possunt suspectum habere quod non sunt. Hinc Salomon ait: Innocens credit omni verbo (Prov. XIV, 15; 22, q. 4, c. Innocens). Non vituperanda facilitas, sed laudanda bonitas. Hoc est innocentem esse ignorare quod noceat: et si circumscribitur ab aliquo; de omnibus tamen bene judicat, qui fidem esse in omnibus arbitratur.
 69. Hac igitur mentis suae devotione inclinatus ut crederet, testamentum disposuit, pacem dedit, confirmavit societatem. Sed ubi in terras eorum ventum est, deprehensa fraude, quod cum essent finitimi, advenas se esse simulaverant, circumscriptum sese populus patrum indignari coepit. Jesus tamen pacem quam dederat, revocandam non censuit; quia firmata erat sacramenti religione; ne dum alienam perfidiam arguit, suam fidem solveret. Mulctavit tamen eos vilioris obsequio ministerii. Clementior sententia, sed diuturnior; manet enim officiis poena veteris astutiae, haereditario in hunc diem ministerio deputata (Josue IX, 15 et seq.) .
 
 ### CAPUT XI.
 
 
-[0165B] {#pl.16.0165b}
+[165B] {#pl.16.165b}
 CAPUT XI.
 Inductis per reticentiam rhetoricam fraudum quarumdam exemplis, eas atque alias omnes apertius in Scriptura damnari ostenditur.
 
 
-[0165C] {#pl.16.0165c}
+[165C] {#pl.16.165c}
 70. Non ego 544 in haereditatibus adeundis digitorum percussiones, et 545 nudi successoris saltationes notabo; nam haec etiam vulgo notabilia: non simulatae piscationis compositas copias, ut emptoris illiceretur affectus. Cur enim tam studiosus luxuriae ac deliciarum repertus est, ut hujusmodi fraudem pateretur?
 71. Quid mihi tractare de Syracusano illo amoeno secretoque secessu, et de 546 Siculi hominis ealliditate: qui cum peregrinum aliquem reperisset, cognito quod cupidus esset hortorum venalium, ad coenam in hortos rogaverit: 547 promisisse invitatum, postridie venisse: offendisse illic magnam piscatorum multitudinem, exquisitis copiis adornatum convivium, in prospectu coenantium ante hortulos compositos piscatores, ubi numquam ante jaciebant retia: unusquisque quod ceperat, certatim offerebat epulantibus: supra mensam pisces ingerebantur, oculos recumbentium resilientes verberabant. Mirari hospes tantam copiam piscium, 548 tantumque numerum cymbarum. Responsum quaerenti, aquationem illic esse, dulcis aquae gratia innumerabiles eo pisces convenire. Quid multa? Pellexit hospitem, ut sibi extorqueret hortos: vendere volens cogitur, 549 pretium gravatus suscipit.
 
 
-[0166A] {#pl.16.0166a}
+[166A] {#pl.16.166a}
 72. Sequenti die ad hortos emptor cum amicis venit, navigium nullum invenit. Percontanti num aliqua piscatoribus eo esset die feriarum solemnitas, respondetur nulla, nec umquam illic 126 praeter hesternum diem piscari solitos. Quam hic redarguendi haberet auctoritatem doli, qui tam turpe captarit aucupium deliciarum? Qui enim alterum peccati arguit, ipse a peccato debet alienus esse. Non ergo hujusmodi nugas ego in hanc Ecclesiasticae censionis auctoritatem vocabo, quae generaliter condemnat omnem lucri turpis appetentiam, brevique sermonis compendio excludit levitatem ac versutiam.
 
 
-[0166B] {#pl.16.0166b}
+[166B] {#pl.16.166b}
 73. Nam de illo quid loquar, qui de eo 550 testamento quod ab aliis licet factum, falsum tamen cognoverit, haereditatem sibi aut legatum vindicet, et lucrum quaerat alieno crimine: cum etiam leges publicae eum qui sciens falso utitur, tamquam reum facinoris astringant? Regula autem justitiae manifesta est, quod a vero declinare virum non deceat bonum, nec damno injusto afficere quemquam, nec doli aliquid annectere fraudisve componere.
 74. Quid evidentius eo quod Ananias (Act. V, 1 et seq.) , qui fraudavit de pretio agri sui, quem ipse vendiderat, et portionem pretii tamquam summae totius numerum ante pedes posuit apostolorum, sicut reus fraudis interiit? Licuit utique illi nihil offerre, et hoc sine fraude fecisset. Sed quia fraudem admiscuit, non liberalitatis gratiam reportavit, sed fallaciae poenam exsolvit.
 
 
-[0166C] {#pl.16.0166c}
+[166C] {#pl.16.166c}
 75. Et Dominus in Evangelio cum dolo accedentes repudiabat, dicens: Vulpes foveas habent (Matth. VIII, 20) ; quoniam in simplicitate cordis, et innocentia nos jubet vivere. David quoque ait: Sicut novacula acuta fecisti dolum (Psal. LI, 4) ; nequitiae arguens proditorem, eo quod instrumentum hujusmodi ad hominis adhibetur ornatum, et plerumque ulcerat. Si quis igitur praetendat gratiam, et dolum nectat proditoris exemplo, ut 551 eum quem protegere debeat, prodat ad mortem; instrumenti istius comparatione censetur, quod ebriae mentis et titubantis vitio manus vulnerare consuevit. 552 Sicut iste malitiae ebrius vino, per funestae proditionis indicium 553 Abimelech sacerdoti necem detulit, eo quod Prophetam hospitio recepisset, quem rex invidiae accensus stimulis persequebatur (I Reg. XXII) .
 
 ### CAPUT XII.
 
 
-[0167A] {#pl.16.0167a}
+[167A] {#pl.16.167a}
 CAPUT XII.
 Nihil promittendum quod sit inhonestum, nec si quid injustum juraveris, id observandum; contra quam peccasse Herodes demonstratur. Culpatur etiam votum a Jephthe nuncupatum, itemque alia omnia quae sibi exsolvi Deus nolit. Denique filia ejusdem Jephthe cum duobus Pythagoraeis componitur ac praeponitur.
 76. Purum igitur ac sincerum oportet esse affectum, ut unusquisque (22, q. 4, c. Unusquisque) simplicem sermonem proferat, vas suum in sanctitate possideat, nec fratrem circumscriptione verborum inducat, 554 nihil promittat inhonestum: ac si promiserit, 127 tolerabilius est promissum non facere, quam facere quod turpe sit.
 
 
-[0167B] {#pl.16.0167b}
+[167B] {#pl.16.167b}
 77. Saepe plerique 555 constringunt seipsos jurisjurandi sacramento: et cum ipsi cognoverint promittendum non fuisse; sacramenti tamen contemplatione faciunt quod spoponderunt: sicut de Herode supra scripsimus (Sup. c. 9) , qui saltatrici praemium turpiter promisit, crudeliter solvit. Turpe, quod regnum pro saltatione promittitur: crudele, quod mors prophetae pro jurisjurandi religione donatur. Quanto tolerabilius tali fuisset perjurium sacramento? Si tamen perjurium posset dici, quod ebrius inter vina juraverat, quod 556 eviratus inter saltantium choros promiserat. Infertur disco prophetae caput: et hoc aestimatum est fidei esse, quod amentiae fuit.
 
 
-[0167C] {#pl.16.0167c}
+[167C] {#pl.16.167c}
 78. Neque umquam adducar ut credam non incaute principem 557 promisisse Jephthe, ut immolaret Deo quidquid sibi revertenti intra limen domus suae occurreret; cum et ipsum voti poenituerit sui, postquam filia occurrit sibi. Denique conscidit vestimenta sua, et dixit: Heu me! filia mea, 558 impedisti mihi, stimulus doloris facta es mihi (Judic. XI, 35) . Qui licet pio metu ac formidine acerbitatem durae solutionis impleverit; tamen luctum annuum etiam posteris deplorandum statuit ac dereliquit. Dura promissio, acerbior solutio, quam necesse habuit lugere etiam ipse qui fecit. Denique factum est praeceptum et decretum in Israel ex diebus in dies: Ambulabant, inquit, filiae populi Israel, lugentes filiam Jephthe Galaaditidis quatuor diebus in anno (Ibid., 40) . Non possum accusare virum qui necesse habuit implere quod voverat; sed tamen miserabilis necessitas, quae solvitur parricidio (22, q. 4, cap. Unusquisque, § Miserabilis) .
 
 
-[0168A] {#pl.16.0168a}
+[168A] {#pl.16.168a}
 79. Melius est non vovere, quam vovere id quod sibi cui promittitur, nolit exsolvi. Denique in Isaac habemus exemplum (Gen. XXII, 13) , pro quo arietem Dominus statuit immolari sibi. Non semper igitur promissa solvenda omnia sunt (22, q. 4, cap. Non semper) . Denique ipse Dominus frequenter suam mutat sententiam, sicut Scriptura indicat. Nam et in eo libro qui inscribitur Numeri, proposuerat percutere morte et perdere populum: sed postea rogatus a Moyse, reconciliatus est populo suo (Num. XVI, 12 et seq.) . Et iterum ad Moysen et Aaron ait: Dividite vos de medio Synagogae ejus, et consummabo eos simul (Num. XVI, 21) . Quibus discedentibus de coetu, Dathan et Abiron subito impios terra praerupto soluta hiatu absorbuit.
 
 
-[0168B] {#pl.16.0168b}
+[168B] {#pl.16.168b}
 80. Praecellentius et antiquius istud exemplum de filia Jephthe, quam illud quod memorabile habetur apud philosophos 559 de duobus Pythagoraeis quorum alter cum a tyranno Dionysio capitis damnatus esset, praescripto mortis die, poposcit ut domum pergendi ei facultas daretur, quo commendaret suos: ac ne revertendi 128 nutaret fides, vadem mortis obtulit, ea conditione ut si ipse deforet ad constitutum diem, vas ejus sibi pro eo moriendum agnosceret. Nec qualitatem sponsionis qui offerebatur recusavit, constantique animo diem necis praestolabatur. Itaque alter se non subtraxit, 560 alter ad diem recepit. Quod eousque fuit mirabile, ut tyrannus eos sibi in amicitiam adscisceret, quorum urgebat periculum.
 
 
-[0168C] {#pl.16.0168c}
+[168C] {#pl.16.168c}
 81. Quod ergo in spectatis et eruditis viris plenum miraculi est, hoc in virgine multo magnificentius, multoque illustrius deprehenditur, quae ingemiscenti patri ait: Fac mihi ut exivit de ore tuo (Jud. XI, 36 et seq.) . Sed spatium duorum poposcit mensium, ut cum aequalibus conventum ageret in montibus, quae virginitatem ejus praedestinatam neci pio affectu prosequerentur. Nec fletus aequalium movit puellam, nec dolor flexit, nec gemitus retardavit, nec dies praeteriit, nec fefellit hora. Rediit ad patrem, quasi ad votum rediret, et voluntate propria cunctantem impulit, fecitque arbitratu spontaneo, ut quod erat impietatis fortuitum, fieret pietatis sacrificium.
 
 ### CAPUT XIII.
 
 
-[0169A] {#pl.16.0169a}
+[169A] {#pl.16.169a}
 CAPUT XIII.
 Juditham cum multa pericula pro honestate subiisset, multiplicem reportasse utilitatem.
 82. Ecce tibi Judith se offert mirabilis, quae formidatum populis virum Holophernem adit, Assyriorum triumphali septum caterva. Quem primo formae gratia et vultus decore perculit, deinde sermonis circumscripsit elegantia (Judith X, 12 et seq.) . Primus triumphus ejus fuit, quod integrum pudorem de tabernaculo hostis revexit: secundus, quod femina de viro reportavit victoriam, 561 fugavit populos consilio suo (Judith XIII, 20) .
 
 
-[0169B] {#pl.16.0169b}
+[169B] {#pl.16.169b}
 83. Horruerunt Persae audaciam ejus. Utique quod in illis Pythagoraeis duobus mirantur, non expavit mortis periculum, sed nec pudoris, quod est gravius bonis feminis: non unius ictum carnificis, sed nec totius exercitus tela trepidavit. Stetit inter cuneos bellatorum femina, inter victricia arma, secura mortis. Quantum ad molem spectat periculi, moritura processit: quantum ad fidem, dimicatura.
 84. Honestatem igitur secuta est Judith, et dum eam sequitur, utilitatem invenit. Honestatis enim fuit prohibere ne populus Dei se profanis dederet, ne ritus patrios et sacramenta proderet; ne sacras virgines, viduas graves, pudicas matronas barbaricae subjiceret impuritati; ne obsidionem deditione solveret: honestatis fuit se malle pro omnibus periclitari, ut omnes eximeret periculo (Judith VIII, 10 et seq.) .
 
 
-[0169C] {#pl.16.0169c}
+[169C] {#pl.16.169c}
 85. Quanta honestatis auctoritas, ut consilium 129 de summis rebus femina sibi vindicaret, 562 nec principibus populi committeret! Quanta honestatis auctoritas, ut Deum adjutorem praesumeret: quanta gratia, ut inveniret!
 
 ### CAPUT XIV.
@@ -2167,59 +2166,59 @@ CAPUT XIV.
 Elisaei factum quam honestum atque utile fuerit. Ejusdem cum decantato Graecorum facinore comparatio. Joannem pro honestate vitam impendisse: nec non Susannam eadem causa se mortis periculo objecisse.
 
 
-[0169D] {#pl.16.0169d}
+[169D] {#pl.16.169d}
 86. Quid vero Elisaeus nisi honestatem secutus est, cum exercitum Syriae, qui ad obsidendum eum venerat, captivum introduxit in Samariam, cujus oculos caecitate obduxerat, et dixit: Domine, aperi oculos eorum, ut videant, et viderunt (IV Reg. VI, 18 et seq.) ? Itaque cum rex Israel percutere ingressos vellet, eamque sibi dari a propheta facultatem posceret; respondit non percutiendos, quorum captivitatem non esset manu operatus, armisque bellicis, sed magis subsidio alimentorum juvandos. Denique epularibus refecti copiis, numquam postea in terram Israel piratae Syriae revertendum putarunt.
 
 
-[0170A] {#pl.16.0170a}
+[170A] {#pl.16.170a}
 87. Quanto hoc sublimius, quam illud Graecorum 563 quod cum duo populi adversum se de gloria imperioque decertarent, et alter ex his haberet copiam quemadmodum naves alterius populi clanculo exureret, turpe credidit: maluitque minus posse honeste, quam plus turpiter. Et isti quidem sine flagitio hoc facere nequibant, ut eos qui consummandi belli Persici gratia in societatem convenerant, hac fraude deciperent; quam licet possent negare, non possent tamen non erubescere: Elisaeus autem non fraude, deceptos licet, sed potestate Domini percussos, maluit tamen servare quam perdere; quia decorum foret hosti parcere, et adversario donare vitam, quam potuisset auferre nisi pepercisset.
 
 
-[0170B] {#pl.16.0170b}
+[170B] {#pl.16.170b}
 88. Liquet igitur id quod decorum est, semper esse utile. Nam et Judith sancta decoro contemptu propriae salutis solvit obsidionis periculum, 564 et publicam honestate propria acquisivit utilitatem: et Elisaeus gloriosius ignovit, quam perculit: et utilius reservavit hostes quos ceperat.
 89. Quid autem aliud Joannes nisi honestatem consideravit? ut inhonestas nuptias etiam in rege non posset perpeti, dicens: 565 Non licet tibi illam uxorem habere (Marc. XIV, 4) . Potuit tacere, nisi indecorum sibi judicasset mortis metu verum non dicere, 566 inclinare regi propheticam auctoritatem, adulationem subtexere. Sciebat utique moriturum se esse, quia regi adversabatur: sed honestatem saluti praetulit. Et tamen quid utilius quam quod passionis viro sancto advexit gloriam?
 
 
-[0170C] {#pl.16.0170c}
+[170C] {#pl.16.170c}
 90. Sancta quoque Susanna denuntiato falsi testimonii terrore, cum hinc se videret urgeri 130 periculo, inde opprobrio, maluit honesta morte vitare opprobrium, quam studio salutis turpem vitam subire ac sustinere. Itaque dum honestati intendit, etiam vitam reservavit: quae si id quod sibi videbatur ad vitam utile praeoptavisset, non tantam reportasset gloriam: immo etiam id quod non solum inutile, sed etiam periculosum foret, poenam criminis forsitan non evasisset (Dan. XIII) . Advertimus igitur quia id quod turpe est, non possit esse utile: neque rursus id quod honestum est, inutile; quia complex honestatis est semper utilitas, et utilitatis honestas.
 
 ### CAPUT XV.
 
 
-[0170D] {#pl.16.0170d}
+[170D] {#pl.16.170d}
 CAPUT XV.
 
 
-[0171A] {#pl.16.0171a}
+[171A] {#pl.16.171a}
 Relato Romanorum generoso consilio, maximam fuisse Moysi honestatis curam, ex ejus factis declaratur.
 91. Memorabile ferunt rhetores, quod 567 dux Romanorum cum ad eum adversarii regis medicus venisset, pollicens daturum se regi venenum, vinctum eum ad hostem remiserit. Et revera praeclarum, ut qui virtutis certamen susceperat nollet fraude vincere. Non enim in victoria honestatem ponebat, sed ipsam, nisi honestate quaesitam, victoriam 568 turpem pronuntiabat.
 92. Redeamus ad nostrum Moysen, atque ad superiora revertamur; ut quanto praestantiora, tanto antiquiora promamus. Nolebat Aegypti rex populum dimittere patrum. Dixit Moyses sacerdoti Aaron, ut extenderet virgam suam super omnes aquas Aegypti. Extendit Aaron, et conversa est aqua fluminis in sanguinem, et nemo poterat bibere aquam, omnesque Aegyptii siti peribant: sincera autem fluenta patribus abundabant (Exod. VII, 20) . Jactaverunt favillam in coelum, et facta sunt ulcera, et 569 vesicae candentes in hominibus et quadrupedibus (Exod. IX, 10 et seq.) . Deduxerunt grandinem in igne flammeo, contrita erant super terram omnia. Rogavit Moyses, et universa in suam gratiam reverterunt: grando sedata est, sanata ulcera, solitos potus flumina praebuerunt (Ibid. 30) .
 
 
-[0171B] {#pl.16.0171b}
+[171B] {#pl.16.171b}
 93. Iterum caligantibus tenebris operta erat terra per triduum, ex quo Moyses manum levaverat, et tenebras infuderat (Exod. X, 22) . Moriebatur omne primogenitum Aegypti, cum Hebraeorum omnis esset inoffensa progenies. 570 Rogatus Moyses, ut his quoque finem exitiis daret, oravit et impetravit (Exod. XII, 29 et seq.) . In illo praedicandum, quod a fraudis consortio temperaverit: in hoc mirabile quoniam divinitus intentata supplicia virtute propria etiam ab hoste detorserit, vere nimium, sicut scriptum est, mansuetus et mitis. Sciebat quod fidem rex non servaret promissis; tamen honestum putabat ut rogatus oraret, laesus benediceret, appetitus remitteret (Num. XII, 3) .
 
 
-[0171C] {#pl.16.0171c}
+[171C] {#pl.16.171c}
 94. Projecit virgam, et serpens factus est, qui devoravit serpentes Aegyptiorum (Exod. VII, 12) : significans quod Verbum caro fieret, quae serpentis diri venena 131 vacuaret per remissionem et indulgentiam peccatorum. Virga est enim Verbum directum, regale, plenum potestatis, insigne imperii. Virga serpens facta est, quoniam qui erat Filius Dei ex Deo Patre natus, Filius hominis factus est, natus ex Virgine: qui quasi serpens exaltatus in cruce, medicinam vulneribus infudit humanis. Unde et ipse Dominus ait: Sicut Moyses exaltavit serpentem in deserto, ita exaltari oportet Filium hominis (Joan. III, 14) .
 
 
-[0171D] {#pl.16.0171d}
+[171D] {#pl.16.171d}
 95. Denique et alterum signum ad Dominum Jesum pertinet, quod fecit Moyses: Manum suam misit in sinum, et protulit eam, et facta est manus ejus sicut nix. Iterum misit, et protulit eam, et erat sicut carnis humanae species (Exod. IV, 6, 7) ; significans Domini Jesu primum fulgorem Divinitatis, postea susceptionem carnis, in qua fide credere omnes gentes populosque oporteret. Merito manum misit, quia dextera Dei Christus est, in cujus divinitate et incarnatione si quis non crediderit, quasi reprobus flagellatur: sicut iste rex qui quoniam signis non credidit evidentibus, postea flagellatus orabat, ut veniam mereretur. Quantus igitur honestatis affectus esse debeat, ex his probatur, et eo maxime quod se objiciebat pro populo, dicens ut remitteret populo Deus, aut certe de libro viventium se deleret.
 
 ### CAPUT XVI.
 
 
-[0172A] {#pl.16.0172a}
+[172A] {#pl.16.172a}
 CAPUT XVI.
 
 
-[0172B] {#pl.16.0172b}
+[172B] {#pl.16.172b}
 Paucis de Tobia injectis, Raguelem honestate philosophis antecelluisse evincitur.
 96. Tobis quoque formam expressit honestatis evidentius, cum relicto convivio mortuos sepeliret, et ad cibos pauperis mensae invitaret inopes (Tobiae II, 2 et seq.) . Raguel praecipue, qui contemplatione honestatis, cum rogaretur ut filiam suam in conjugium daret, vitia quoque filiae non tacebat; ne circumvenire petitorem videretur tacendo. Itaque cum Tobis filius Tobis posceret ut sibi daretur puella, respondit lege quidem ipsi eam deberi tamquam propinquo, sed dedisse se eam jam sex viris, et omnes eos esse mortuos. Justus itaque vir plus alienis timebat, et malebat innuptam sibi manere filiam, quam propter nuptias ejus extraneos periclitari (Tobiae VII, 13 et seq.) .
 
 
-[0172C] {#pl.16.0172c}
+[172C] {#pl.16.172c}
 97. Quam breviter absolvit omnes quaestiones philosophorum. 571 Illi de vitiis tractant domorum, tegenda an prodenda a venditore videantur: noster iste nec filiae vitia celanda arbitratus est. Et certe non ipse affectabat ut eam traderet, sed rogabatur. Quanto utique iste honestior sit illis, dubitare non possumus, si conferamus quanto praestantior sit filiae causa, quam rei venalis pecunia.
 
 ### 132 CAPUT XVII.
@@ -2229,46 +2228,46 @@ Quanto honestatis studio antiqui patres in captivitatem abituri, sacrum ignem oc
 98. Consideremus aliud quod in captivitate gestum, summum tenuit honestatis decorem. Nullis enim adversis honestas impeditur, quae in his eminet, et magis praecellit quam in prosperis. Inter vincula itaque, inter arma, flammas, servitutem, quae liberis omni supplicio gravior est, inter poenas morientium, excidia patriae, 572 vivorum formidinem, sanguinem peremptorum, non excidit tamen cura honestatis majoribus nostris: sed inter eversae patriae cineres et favillas 573 in affectibus piis resplenduit et refulsit.
 
 
-[0173A] {#pl.16.0173a}
+[173A] {#pl.16.173a}
 99. Nam cum in Persidem ducerentur patres nostri, qui tunc Dei omnipotentis cultores erant, acceptum ignem de altari sacerdotes Domini occulte in valle absconderunt. Erat illic 574 velut patens puteus, aquae secessu infrequens, nec populari usui patens, ignoto et ab arbitris remoto loco: ibi obsignaverunt 575 indicio sacro pariter ac silentio ignem reconditum (II Mach. I, 19 et seq.) . Non illis studio fuit aurum defodere, argentum abscondere, quod servarent posteris suis: sed inter extrema sua honestatis curam habentes, sacrum ignem servandum putarunt; ne eum vel impuri contaminarent, vel defunctorum sanguis exstingueret, vel deformium ruinarum acervus aboleret.
 100. Abierunt itaque in Persidem sola religione liberi; quoniam sola illis per captivitatem extorqueri nequivit. Post vero plurimum temporis, quando placuit Deo, dedit hanc mentem regi Persarum, ut restaurari in Judea templum, et legitimos reparari Hierosolymis ritus juberet. Cujus gratia muneris Neemiam sacerdotem rex Persarum direxit. At ille secum deduxit sacerdotum illorum nepotes, qui profecturi de patrio solo, sacrum ne periret ignem absconderant. Venientes autem, ut patrum sermone est proditum, non invenerunt ignem, sed aquam. Et cum deesset ignis, quo adolerent altaria, haurire eos aquam Neemias sacerdos, sibique deferre, et aspergere super ligna jussit. Tunc, visu mirabile! cum esset coelum intextum nubibus, sol repente illuxit, accensus est magnus ignis; ita ut omnes in tam evidenti Domini gratia factum stupentes, laetitia perfunderentur. Orabat Neemias, psallebant sacerdotes 576 hymnum Deo. Utque consumptum est sacrificium, jussit iterum Neemias residua aqua majores perfundi lapides: quo facto flamma accensa est, 577 lumen autem refulgens ab altari consummatum illico est.
 
 
-[0173C] {#pl.16.0173c}
+[173C] {#pl.16.173c}
 101. Hoc patefacto indicio, rex Persarum eo loco in quo ignis fuerat absconditus, et postea reperta est aqua, templum fieri mandavit, cui 133 inferebantur dona plurima. Appellaverunt autem illud qui erant cum sancto Neemia, 578 ephthar, quod interpretationem habet purificationis: a plurimis nephthe vocatur. Invenitur autem in descriptionibus Hieremiae prophetae, quod jusserit accipere de igne eos qui postea essent futuri. Hic est ignis qui cecidit super sacrificium Moysi, et consumpsit illud, sicut scriptum est: Quia exivit ignis a Domino, et consumpsit universa quae erant super altare holocausta (Levit. IX, 24) . Hoc igne oportebat sanctificari sacrificium; ideoque et in filios Aaron qui alienum ignem inferre voluerunt, exivit iterum ignis a Domino et consumpsit eos, ita ut mortui extra castra projicerentur (Levit. X, 1 et seq.) .
 
 
-[0174A] {#pl.16.0174a}
+[174A] {#pl.16.174a}
 101*. 579 Veniens autem Hieremias in locum, invenit domum in modum speluncae, et tabernaculum et arcam, et altare incensi intulit illuc, et obstruxit ostium: quod cum hi qui simul venerant, curiosius perscrutarentur, ut notarent sibi locum; nequaquam comprehendere atque invenire potuerunt. Ut autem cognovit Hieremias quod affectassent, dixit: Ignotus erit locus, donec congreget Deus congregationem populi, et propitius fiat. Tunc Deus ostendet haec, et apparebit majestas Domini (II Mach. II, 5 et seq.) .
 
 ### CAPUT XVIII.
 
 
-[0174B] {#pl.16.0174b}
+[174B] {#pl.16.174b}
 CAPUT XVIII.
 Superioris eventus, ac potissimum oblati a Neemia sacrificii narratione Spiritum sanctum, Christianorumque baptisma significari: et eodem etiam Moysis et Eliae sacrificium, atque historiam Noe referri.
 102. Congregationem populi tenemus, 581 propitiationem Domini Dei nostri agnoscimus, quam propitiator in sua operatus est passione. Arbitror quod nec ignem istum possimus ignorare, cum legerimus quia baptizat Dominus Jesus in Spiritu sancto et igni, sicut in Evangelio dixit Joannes (Joan. I, 33) . Merito consumebatur sacrificium, quoniam pro peccato erat. Ille autem ignis typus Spiritus sancti fuit, qui descensurus erat post Domini ascensionem, et remissurus peccata omnium: qui quasi ignis inflammat animum ac mentem fidelem. Unde ait Hieremias accepto Spiritu: Et factum est in corde meo ut ignis ardens, flammigerans in ossibus meis: et dissolutus sum undique, et ferre non possum (Jer. XX, 9) . Sed etiam in Actibus apostolorum cum descendisset super apostolos Spiritus, et plerosque, qui exspectabant promissa Domini, tamquam ignem 582 dispersas esse linguas legimus. Denique sic vaporabatur singulorum animus, ut musto 583 repleti esse aestimarentur, qui acceperant linguarum diversitatem (Act. II, 4 et seq.) .
 
 
-[0174C] {#pl.16.0174c}
+[174C] {#pl.16.174c}
 103. Quid ergo sibi vult esse quod ignis aqua factus est, et aqua ignem excitavit; nisi quia spiritalis gratia per ignem exurit, per aquam mundat peccata nostra? Eluitur enim peccatum, et exuritur. Unde et Apostolus ait: Uniuscujusque 134 opus quale sit, ignis probabit (I Cor. III, 13) ; et infra: Si cujus opus arserit, detrimentum patietur, ipse autem salvus erit, sic tamen quasi per ignem (Ibid., 15) .
 
 
-[0175A] {#pl.16.0175a}
+[175A] {#pl.16.175a}
 104. Quod ideo posuimus, ut probaremus per ignem exuri peccata. Notum est ergo hunc esse vere ignem sacrum, qui tunc in typo futurae remissionis peccatorum descendit super sacrificium.
 105. Hic igitur ignis absconditur captivitatis tempore, quo culpa regnat: tempore autem 584 libertatis promitur. Et licet in aquae speciem mutatus, tamen servat ignis naturam, ut consumeret sacrificium. Nec mireris cum legeris, quia Pater Deus dixit: Ego sum ignis consumens (Deut. IV, 24) ; et alibi: Me dereliquerant fontem aquae vivae (Jerem. II, 13) . Ipse quoque Dominus Jesus quasi ignis inflammabat audientium corda (Luc. XII, 49) , quasi fons refrigerabat; nam ipse in Evangelio suo dicit quod ideo venerit, ut ignem in terras mitteret, et potum sitientibus aquae vivae ministraret (Joan. VII, 37 et seq.) .
 
 
-[0175B] {#pl.16.0175b}
+[175B] {#pl.16.175b}
 106. Eliae quoque tempore descendit ignis, quando provocavit prophetas gentium, ut altare sine igne accenderent. Et cum illi nequissent facere, hostiam suam tertio ipse perfudit aqua, et manabat aqua in circuitu altaris, et exclamavit, et cecidit ignis a Domino de coelo, et consumpsit holocaustum (III Reg. XVIII, 38) .
 107. Hostia illa tu es. Considera tacitus singula. In te descendit vapor Spiritus sancti, te videtur exurere, cum tua peccata consumit. Denique quod consumptum est sacrificium Moysi tempore, sacrificium pro peccato erat. Unde Moyses ait, sicut in Machabaeorum scriptum est libro (II Mach. II, 11) , eo quod non sit manducatum quod erat pro peccato, consumptum est. Nonne tibi consumi videtur, quando in baptismatis sacramento interit 585 homo totus exterior? Vetus homo noster confixus est cruci, Apostolus clamat (Rom. VI, 6) . Illic, sicut Patrum exempla te docent, 586 Aegyptius demergitur, Hebraeus resurgit, sancto renovatus Spiritu, qui etiam per mare Rubrum inoffenso transivit vestigio, ubi baptizati sunt patres sub nube, et in mari (I Cor. X, 1 et seq.) .
 
 
-[0175C] {#pl.16.0175c}
+[175C] {#pl.16.175c}
 108. In diluvio quoque Noe tempore mortua est omnis caro, justus tamen cum sua progenie servatus est (Gen. VII, 21 et seq.) . Annon consumitur homo, 587 cum absolvitur mortale istud a vita? Denique exterior corrumpitur, sed interior renovatur. Nec solum in baptismate, sed etiam in poenitentia fit carnis interitus ad profectum spiritus; sicut Apostolica docemur auctoritate, dicente sancto Paulo: Judicavi ut praesens eum qui sic operatus est, tradere hujusmodi Satanae in interitum carnis, ut spiritus salvus sit in die Domini nostri Jesu Christi (I Cor. V, 3, 4) .
 
 
-[0176A] {#pl.16.0176a}
+[176A] {#pl.16.176a}
 109. Prolixior excursus admirandi gratia mysterii factus videtur, dum studemus revelatum plenius sacramentum pandere, quod eo usque plenum honestatis est, ut sit plenum religionis.
 
 ### 135 CAPUT XIX.
@@ -2278,121 +2277,121 @@ Narratur admissum in levitae cujusdam uxorem a civibus Gabaa flagitium, atque ex
 110. Quanta autem honestatis cura majoribus fuit, ut unius mulieris injuriam stupro illatam intemperantium bello persequerentur, et victo populo, tribus Benjamin obtestarentur in conjugium se eis proprias filias non daturos! Remanserat tribus sine ullo posteritatis subsidio, nisi fraudis necessariae accepisset licentiam. Quae tamen indulgentia congruo intemperantiae supplicio non videtur vacare, quando illis hoc solum permissum est, ut rapto inirent conjugia, non connubii sacramento. Et revera dignum fuit ut qui alienum contubernium solverant, ipsi nuptiarum amitterent solemnitatem.
 
 
-[0176B] {#pl.16.0176b}
+[176B] {#pl.16.176b}
 111. Quam plena autem miserationis historia! Vir, inquit (Judic. XIX, et seq.) , levita acceperat sibi jugalem ( 588 quam a concubitu 589 concubinam appellatam arbitror) quae aliquanto post quibusdam, ut fieri solet, offensa rebus, ad patrem se contult, et fuit illic quatuor mensibus. Et surrexit vir ejus, et abiit ad soceri sui domum, ut cum sua jugali repararet gratiam, et revocaret eam, ac reduceret; occurrit ei mulier, atque in domum patris sui introduxit maritum.
 
 
-[0176C] {#pl.16.0176c}
+[176C] {#pl.16.176c}
 112. Laetatus est adolescentulae pater: venit obviam, et sedit cum eo tribus diebus; et epulati sunt, et quieverunt. Et sequenti die surrexit levita diluculo, et retentus est a socero, ut tam cito non desereret convivii jucunditatem. Et alio et tertio die non permisit pater adolescentulae proficisci generum suum, donec laetitia et gratia inter eos omnis consummaretur. Sed die septimo cum jam ad vesperum declinaret dies, post mensas et laeta convivia, cum praetexeret finitimae noctis viciniam, ut apud suos potius, quam apud extraneos requiescendum putaret, nequivit tenere, et dimisit una cum filia sua.
 
 
-[0176D] {#pl.16.0176d}
+[176D] {#pl.16.176d}
 113. Verum ubi facta est aliqua progressio, cum vesper jam propior urgeret, 590 et appropinquatum foret ad urbem Jebusaeorum, dicente servulo, ut ad eam dominus suus deflecteret, non acquievit dominus suus; quia non erat ea civitas filiorum Israel: sed intendit pervenire usque Gabaa, quae habitabatur a populo tribus Benjamin. Nec erat quisquam qui advenientes reciperet hospitio, nisi vir peregrinus progressa aetate. Qui cum aspexisset eos, et interrogasset levitam: Quo vadis, vel unde venis? quo respondente quod esset viator, et repeteret montem Ephraem, et non esset qui colligeret eum, hospitium ei obtulit, et adornavit convivium.
 
 
-[0177A] {#pl.16.0177a}
+[177A] {#pl.16.177a}
 114. At ubi satietas epulandi facta est, et mensae remotae, irruerunt pestilentes viri, et circumierunt domum. Tunc senior filiam suam virginem, 136 et 591 coaequalem ejus cum qua cubitare solita esset, offerebat viris iniquitatis, tantum ne vis irrogaretur hospiti. Verum ubi parum ratio processit, et vis praevaluit, cessit levites jugali sua: et cognoverunt eam, et tota nocte illuserunt ei. Qua atrocitate, vel dolore victa injuriae, 592 ante ostium hospitis, quo vir suus diverterat, projecit se atque exhalavit spiritum, supremo licet vitae munere affectum bonae conjugis servans, ut exsequias saltem sui funeris marito reservaret.
 
 
-[0177B] {#pl.16.0177b}
+[177B] {#pl.16.177b}
 115. Quo cognito (ne multis morer) omnis prope populus Israel in bellum exarsit, dubioque eventu cum anceps maneret praelium, tertia tamen praeliandi vice, traditus est populus Benjamin populo Israel, et divina judicatus sententia, poenas intemperantiae luit. Condemnatus quoque ne quis ei 593 ex numero patrum filiam suam daret in uxorem: idque confirmatum jurisjurandi sacramento est. Sed compuncti quod tam acerbam in fratres tulissent sententiam, ita severitatem ejus temperaverunt, ut orbatas parentibus virgines in conjugium sibi adsciscerent, quorum patres pro delicto perempti forent, vel rapto copulam sociarent; quia pro tam turpis commissi facinore, qui alieni matrimonii jus violaverant, indignos se impetrando exhibuere matrimonio. Sed ne periret una populo tribus, fraudis indulta est conniventia.
 
 
-[0177C] {#pl.16.0177c}
+[177C] {#pl.16.177c}
 116. Quanta igitur honestatis cura majoribus fuerit, hinc proditur, ut quadraginta millia virorum stringerent gladium adversus fratres suos de tribu Benjamin, dum ulcisci volunt 594 injuriam pudicitiae; quia temeratores 595 castitatis non sufferebantur. Itaque eo bello caesa sunt utrinque 596 sexaginta quinque millia bellatorum, et exustae urbes. Et cum inferior primo fuisset populus Israel, tamen nec adversi metu belli percitus, vindicandae castitatis sequestravit dolorem. Ruebat in praelium, vel sanguine suo parans commissi flagitii diluere notam.
 
 ### CAPUT XX.
 
 
-[0177D] {#pl.16.0177d}
+[177D] {#pl.16.177d}
 CAPUT XX.
 
 
-[0178A] {#pl.16.0178a}
+[178A] {#pl.16.178a}
 Post solutam ex Elisaei vaticinio diram Samariae obsidionem, quanta fuerit quatuor leprosis honesti cura, enarratur.
 117. Et quid mirum si populo Dei decorum illud atque honestum curae fuit, quando etiam leprosis, sicut in libris Regnorum legimus (IV Reg. VI) , honestatis non defuit consideratio?
 118. Fames erat magna in Samaria, quia obsederat eam Syrorum exercitus. Rex militares excubias supra murum sollicitus revisebat; interpellavit eum mulier dicens: Persuasit mihi haec mulier ut afferrem filium meum, et attuli, et coximus, et comedimus eum; et promisit ut et ipsa postea filium suum afferret, et carnes illius simul manducaremus: nunc autem 597 filium suum abscondit, et non vult eum afferre. Motus rex quod non solum humanis, sed etiam parricidalibus 137 cadaveribus mulieres pastae viderentur, et tam atrocis calamitatis exemplo percitus, Elisaeo prophetae denuntiavit necem, cujus in potestate fore crederet, ut obsidionem solveret, propulsaret famem: vel quia non permiserat regi ut percuteret Syros, quos caecitate perfuderat.
 
 
-[0178B] {#pl.16.0178b}
+[178B] {#pl.16.178b}
 119. Sedebat Elisaeus cum senioribus 598 in Bethel, et priusquam introiret ad eum regis nuntius, ait ad seniores viros: Si vidistis quoniam filius homicidae illius misit auferre caput meum? Et introivit nuntius, et mandatum regis pertulit, denuntiantis praesens capitis periculum (IV Reg. VI, 32, 33) . Cui respondit propheta: Hac hora die crastina mensura similaginis siclo, et duae mensurae hordei siclo in porta Samariae. Et cum missus a rege nuntius non credidisset, dicens: si pluerit Dominus de coelo abundantiam frumenti, nec sic quidem id posset effici; dixit ad eum Elisaeus: Quia non credidisti, oculis tuis videbis, et non manducabis (IV Reg. VII, 1, 2) .
 
 
-[0178C] {#pl.16.0178c}
+[178C] {#pl.16.178c}
 120. Et factus est subito in castris Syriae velut quadrigarum sonus 599 , et vox multa equitum, et vox magnae virtutis, atque ingens belli tumultus: et arbitrati sunt Syri quod rex Israel in societatem advocasset praelii regem Aegypti, et regem Amorrhaeorum: et fugerunt diluculo relinquentes tabernacula sua; quoniam verebantur ne improviso adventu novorum opprimerentur hostium, et conjunctis regum viribus non possent resistere. Id incognitum Samariae erat, quoniam victi metu, et fame tabidi, nec praetendere audebant (Ibid. 6, 7) .
 
 
-[0178D] {#pl.16.0178d}
+[178D] {#pl.16.178d}
 121. Erant autem leprosi quatuor ad portam civitatis, quibus vita erat supplicium, et mori lucrum; et dixerunt ad se invicem: Ecce nos hic sedemus, et morimur. Si ingredimur urbem, moriemur fame; si manemus hic, nullum subsidium vivendi suppetit nobis: eamus in castra Syriae, aut compendium mortis erit, aut salutis remedium. Perrexerunt itaque, et intraverunt in castra: et ecce omnia nuda hostium. Ingressi tabernacula, primum repertis alimentis fugaverunt famem, deinde auri et argenti quantum potuerunt, diripuerunt. Et cum 600 soli praedae incumberent, disposuerunt tamen nuntiare regi fugisse Syros; quia id honestum arbitrabantur, quam represso indicio fovere fraudis rapinam.
 
 
-[0179A] {#pl.16.0179a}
+[179A] {#pl.16.179a}
 122. Quo indicio egressus est populus, et diripuit castra Syriae, et commeatus hostium abundantiam fecit, annonae vilitatem reddidit secundum propheticum dictum; ut mensura similaginis siclo, et duae mensurae hordei pari pretio constarent. In hac laetitia plebis nuntius ille in quo requiescebat rex, 601 contritus inter exeuntium festinationem et remeantium exsultationem, conculcatus a plebe, mortuus est (IV Reg. VII, 3 seq., 8 seq.) .
 
 ### 138 CAPUT XXI.
 
 
-[0179B] {#pl.16.0179b}
+[179B] {#pl.16.179b}
 138
 CAPUT XXI.
 Esther vitae periculo honestatis decus secutam esse, immo et regem barbarum, illata nece viro amicissimo; amicitiam enim honestati semper conjungendam, ut Jonathae atque Alchimelech exempla probant.
 123. Quid Esther regina, nonne ut populum suum periculo exueret, quod erat decorum atque honestum, morti se obtulit, nec immitis regis trepidavit furorem (Esther IV, 16) ? Ipse quoque rex Persarum ferox, atque tumido corde, tamen decorum judicavit indici insidiarum quae sibi paratae forent, gratiam repraesentare, populumque liberum a servitute eripere, eruere neci, 602 nec parcere ei, qui tam indecora suasisset (Esther VI, 3 et seq.) . Denique quem secundum a se, ac praecipuum inter omnes amicos haberet, cruci tradidit, quod dehonestatum se ejus fraudulentis consiliis animadvertisset (Esther VII, 9) .
 
 
-[0179C] {#pl.16.0179c}
+[179C] {#pl.16.179c}
 124. Ea enim 603 amicitia probabilis, quae honestatem tuetur, praeferenda sane opibus, honoribus, potestatibus: honestati vero praeferri non solet, sed honestatem sequi. Qualis fuit Jonathae, qui pro pietate nec offensam patris, nec salutis periculum refugiebat (I Reg. XX, 29 et seq.) . Qualis fuit Abimelech, qui pro hospitalis gratiae officiis necem potius sui, quam proditionem fugientis amici, subeundam arbitrabatur (I Reg. XXI, 6) .
 
 ### CAPUT XXII.
 
 
-[0180A] {#pl.16.0180a}
+[180A] {#pl.16.180a}
 CAPUT XXII.
 Honestatem amici causa non deserendam; si tamen adversus amicum testimonium dicendum fuerit, cautionem adhibendam. Inter amicos quis candor in aperiendo pectore, quae generositas in patiendo, quae in arguendo libertas requiratur? Amicitiam virtutum custodem esse, nec nisi in similium morum hominibus inveniri. Eamdem in corripiendo mitem, atque a propriis commodis alienam esse oportere; et inde quam rari divitibus veri amici! Quanta amicitiae dignitas; quae quo major, eo detestabilior amici perfidia, ut Judae atque amicorum Job exemplis cognoscitur.
 125. Nihil igitur praeferendum honestati, quae tamen ne amicitiae studio praetereatur, etiam hoc Scriptura admonet de amicitia. Sunt enim pleraeque philosophorum quaestiones: 604 utrum amici causa quisquam contra patriam sentire necne debeat, ut 3amico obediat? Utrum oporteat ut fidem deserat, dum indulget atque intendit amici commoditatibus?
 
 
-[0180B] {#pl.16.0180b}
+[180B] {#pl.16.180b}
 126. Et Scriptura quidem ait: Clava, et gladius, et sagitta ferrata, sic homo est testimonium dans falsum adversus amicum suum (Prov. XXV, 18) . Sed considera quid astruat. Non testimonium reprehendit dictum in amicum, sed falsum testimonium. Quid enim si Dei causa, quid si patriae cogatur aliquis dicere testimonium? Numquid praeponderare debet amicitia religioni, 605 praeponderare charitati civium? 139 In his tamen ipsis rebus requirenda est veritas testimonii; ne amicus appetatur amici perfidia, cujus fide absolvi debeat. Amicus itaque neque noxio gratificari debet, neque innocenti insidiari.
 
 
-[0180C] {#pl.16.0180c}
+[180C] {#pl.16.180c}
 127. Sane si necesse sit dicere testimonium, si quid in amico vitii cognoverit, 606 corripere occulte; si non audierit, corripere palam. Sunt enim bonae correptiones, et plerumque meliores quam tacita amicitia. Et si laedi se putat amicus, tu tamen corripe; et si amaritudo correctionis animum ejus vulneret, tu tamen corripe, ne verearis: 607 Tolerabilia sunt enim amici vulnera, quam adulantium oscula (Prov. XXVII, 6) . Errantem igitur amicum corripe, innocentem amicum ne deseras. 608 Constans enim debet esse amicitia, perseverare in affectu; non puerili modo amicos mutare vaga quadam debemus sententia.
 
 
-[0180D] {#pl.16.0180d}
+[180D] {#pl.16.180d}
 128. Aperi 609 pectus tuum amico, ut fidelis sit tibi et capias ex eo vitae tua jucunditatem. Fidelis enim amicus medicamentum est vitae, et immortalitatis gratia (Eccli. VI, 16) , 610 Defer amico ut aequali, nec te pudeat ut praevenias amicum officio; amicitia enim nescit superbiam. Ideo enim Sapiens dicit: Amicum salutare non erubescas (Eccli. XXII, 31) . 611 Nec deseras amicum in necessitate, nec derelinquas eum, neque destituas; quoniam amicitia vitae adjumentum est. Ideo onera nostra portemus, sicut Apostolus docuit (Galat. VI, 2) ; dicit enim his 612 quos ejusdem corporis complexa est charitas. Etenim si amici secundae res amicos adjuvant, cur non et in adversis amici rebus amicorum adjumentum suppetat? Juvemus consilio, conferamus studia, compatiamur affectu.
 
 
-[0181A] {#pl.16.0181a}
+[181A] {#pl.16.181a}
 129. Si necesse est, toleremus propter amicum etiam aspera. Plerumque inimicitiae subeundae sunt propter amici innocentiam, saepe obtrectationes, si restiteris vel responderis, cum amicus arguitur et accusatur. Nec te poeniteat ejusmodi offensionis; justi enim vox est: Etsi mala mihi evenerint propter amicum, sustineo (Eccli. XXII, 31) . In adversis enim amicus probatur; nam in prosperis amici omnes videntur. Sed ut in adversis amici patientia et tolerantia necessaria, sic in prosperis auctoritas congrua est; ut insolentiam extollentis se amici reprimat et redarguat.
 
 
-[0181B] {#pl.16.0181b}
+[181B] {#pl.16.181b}
 130. Quam pulchre in adversis positus Job dicit: Miseremini mei, amici, miseremini (Job. XIX, 21) . Non quasi abjecta vox ista est, sed quasi censoria. Nam cum injuste argueretur ab amicis, respondit: Miseremini mei, amici; hoc est, misericordiam debetis facere: opprimitis autem vos et impugnatis hominem, cujus aerumnis compati 140 pro amicitia vos oportebat.
 
 
-[0181C] {#pl.16.0181c}
+[181C] {#pl.16.181c}
 131. Servate igitur, filii, initam cum fratribus amicitiam, qua nihil est in rebus humanis pulchrius. 613 Solatium quippe vitae hujus est, ut habeas cui pectus aperias tuum, cum quo arcana participes, cui committas secretum pectoris tui; ut colloces tibi fidelem virum, qui in prosperis gratuletur tibi, in tristibus compatiatur, in persecutionibus adhortetur. Quam boni amici Hebraei pueri, quos a sui amore nec fornacis ardentis flamma divisit (Dan. III, 16 et seq.) ! De quo supra diximus (Supr. c. 9) . Bene ait sanctus David: Saul et Jonathas speciosi et charissimi, inseparabiles in vita sua, et in morte non sunt separati (II Reg. I, 23) .
 
 
-[0182A] {#pl.16.0182a}
+[182A] {#pl.16.182a}
 132. Hic est amicitiae fructus, 614 ut non fides 615 propter amicitiam destruatur. Non potest enim homini amicus esse, qui Deo fuerit infidus. Pietatis custos amicitia est, et aequalitatis magistra; ut superior inferiori se exhibeat aequalem, inferior superiori. Inter 616 dispares enim mores non potest esse amicitia; et ideo convenire sibi utriusque debet gratia. Nec auctoritas desit inferiori, si res poposcerit, nec humilitas superiori. Audiat quasi parem, quasi aequalem: et ille quasi amicus moneat, objurget, non jactantiae studio, sed affectu charitatis.
 
 
-[0182B] {#pl.16.0182b}
+[182B] {#pl.16.182b}
 133. Neque 617 monitio aspera sit, neque objurgatio contumeliosa; sicut enim adulationis fugitans amicitia debet esse, ita etiam aliena insolentiae. Quid est enim amicus, nisi consors amoris, 618 ad quem animum tuum adjungas atque applices, et ita misceas, ut unum velis fieri ex duobus, cui te tamquam alteri tibi committas, a quo nihil timeas, nihil ipse commodi tui causa inhonestum petas? 619 Non enim vectigalis amicitia est, sed plena decoris, plena gratiae. Virtus est enim amicitia, non quaestus; quia 620 non pecunia paritur, sed gratia: nec licitatione pretiorum, sed concertatione benevolentiae.
 134. Denique meliores amicitiae sunt inopum plerumque quam 621 divitum: et frequenter divites sine amicis sunt, quibus abundant pauperes. Non est enim vera amicitia, ubi est fallax adulatio. Divitibus itaque plerique assentatorie gratificantur: erga pauperem 622 nemo simulator est. Verum est quidquid defertur pauperi, hujus amicitia invidia vacat.
 
 
-[0182C] {#pl.16.0182c}
+[182C] {#pl.16.182c}
 135. Quid amicitia pretiosius, quae angelis communis et hominibus est? Unde et Dominus Jesus dicit: Facite vobis amicos de iniquo mammona, qui recipiant vos in aeterna tabernacula sua (Luc. XVI, 9) . Ipse nos Deus amicos ex servulis facit, sicut ipse 141 ait: Jam vos amici mei estis, si feceritis quae ego praecipio vobis (Joan. XV, 14) . Dedit formam amicitiae quam sequamur, ut faciamus amici voluntatem, utaperiamus secreta nostra amico quaecumque in pectore habemus, et illius arcana non ignoremus. Ostendamus illi nos pectus nostrum, et ille nobis aperiat suum. Ideo, inquit, vos dixi amicos, quia omnia quaecumque audivi a Patre meo, nota feci vobis (Joan. XV, 14) . Nihil ergo occultat amicus, si verus est: effundit animum suum, sicut effundebat mysteria Patris Dominus Jesus.
 
 
-[0183A] {#pl.16.0183a}
+[183A] {#pl.16.183a}
 136. Ergo qui facit mandata Dei, amicus est; et hoc honoratur nomine. Qui est unanimis, ipse amicus est: quod unitas animorum in amicis sit: neque quisquam detestabilior, quam qui amicitiam laeserit. Unde in proditore Dominus hoc gravissimum invenit, quod ejus condemnaret perfidiam, quod gratiae vicem non repraesentaverit, et conviviis amicitiae venenum malitiae miscuerit. 623 Itaque sic ait: Tu vero homo unanimis, dux meus et notus meus, qui semper mecum dulces capiebas cibos (Psal. LIV, 14) ! Hoc est, non potest sustineri istud, quia unanimis appetisti eum, qui tibi donaverat gratiam: Nam si inimicus meus maledixisset mihi, sustinuissem utique (Ibid., 13) ; et ab eo 142 qui me oderat, absconderem me. Inimicus vitari potest, amicus non potest, si insidiari velit. Illum cavemus cui non committimus consilia nostra: hunc cavere non possumus, cui commisimus. Itaque ad acervandam peccati invidiam non dixit: Tu vero servus meus, apostolus meus; sed: Unanimis meus; hoc est, non meus, sed etiam tuus proditor es, qui unanimem prodidisti.
 
 
-[0184A] {#pl.16.0184a}
+[184A] {#pl.16.184a}
 137. Dominus ipse cum a tribus regibus offensus esset, qui sancto Job non detulissent, ignoscere his per amicum maluit, ut amicitiae suffragium remissio fieret peccatorum. Itaque rogavit Job, et Dominus ignovit. Profuit illis amicitia, quibus obfuerat insolentia (Job, XLII, 7 et seq.) .
 
 ### CONCLUSIO.
@@ -2400,5 +2399,5 @@ CONCLUSIO.
 138. Haec apud vos deposui, filii, quae custodiatis in animis vestris: quae utrum aliquid profectus habeant, vos probabitis; interim copiam multam exemplorum offerunt: nam prope omnia Majorum exempla, plurima quoque dicta his tribus inclusa libris tenentur; ut et si sermo nihil deferat gratiae, series tamen vetustatis quodam compendio expressa plurimum instructionis conferat.
 
 
-[16] {#pl.16.16}
+[16] {#pl.16.16.2}
 Vox ministrorum deerat in superioribus edit. ac recentioribus aliquot mss., nos vero eam ex optimis quibusque ac frequentissimis reposuimus. Qua de re vide quae supra in admonitione dicta sunt. Scripti circ. an. 391. Mss. aliquot, docendo enim timorem, etc. Plures autem ac potiores, nec non edit. omnes, ut in textu. Rursus ubi vet. edit. cum mss. nonnullis, insigne documentum verecundiae; melius Rom. cum longe maxima parte mss., insigne verecundiae, hoc est, signum et quasi vexillum verecundiae. Vat. cod. unus, et effectae beatitudinis. Ita edit. ant. et scripti cod. magno numero: Rom. vero et plures ex eisdem ant. in margine, pudenter significavit: edit. ultimae Paris. ac mss. non pauci, prudenter; unus etiam, potenter significavit. Mss. aliquot, quae ille Spiritus. Era. et seq. edit. cum tribus aut quatuor mss., usu comperta: melius Amerb. cum mss. ut minimum, viginti quinque, visu comperta. Quomodo enim sibi usu, id est, experientia, comperta diceret, eo loci quo se adeo in scientia ecclesiastica tironem profitetur? sed visu, id est, legendo, comperta; indicat videlicet exempla virtutum quae consignata in Scripturis animadvertit, se traditurum. Sed praeterea non obscure significat vix aliud quidpiam esse quod arctius sanctiusve astringat episcopos, quam docendi munus. Verum quidem est jam inde a primis Ecclesiae saeculis hanc provinciam a quibusdam praesulibus demandatam fuisse presbyteris, inter quos illud officium Augustinus et Chrysostomus tanta cum Ecclesiae utilitate obierunt, quanta cum ejusdem pernicie infamis Arius: attamen S. Ambrosius has episcopatus sui partes ipse per se numquam non implevit, qui non solum clericos, sed etiam populum suum erudiebat, publice singulis dominicis verba faciens; ut Confess. lib. VI, cap. 3, testatum reliquit Augustinus, et nos superiore tomo, admonit. in exposit. Evang. sec. Lucam observavimus. Nonnulli mss. et Gill. in margine, vigilantiam apostolorum. Non pauci mss., quod homines doceret. Infula erat capitis ornamentum e laneo filo, quod non solum magistratibus conveniebat, sed etiam supplicibus oratoribus, sacerdotibus, immo vero et victimis ipsis. Quod porro Ambrosius raptum se a tribunalibus ad sacerdotium dicit, id fusius explicat Paulinus in ejus vita; unde eamdem rem alii postea mutuati sunt. Omnes edit. post verbum discere, sic prosequuntur: Et quantumlibet quisque profecerit, nemo est qui doceri non egeat, dum vivit. Sed cum isthaec omnino in mss. desiderentur, si Laudinum unum excipias, at vix edit. ipsis antiquiorem, nec paucis interpolatum hujusce modi laciniis; manifestum est non aliud nisi marginalem aliquam notam esse, quae incogitanter in textum inducta est. Vet. edit cum mss. aliquot, peccati annuntia est: eaedem edit. in margine, ac Rom. in textu cum mss. uno vel altero, peccato adjuncta est: alii codd. frequentissimi nobiscum faciunt. Erasm. et seq. edit. cum paucis mss., castum os servare. Erasm. et seq. edit., hoc est tacito. Ita mss. exceptis tribus, quorum unus legit custodias, alter autem, cito corrigas. edit. vero cum mss. Full., si audis, custodis (Rom. et Full., custodi) vias tuas: et si lapsus es, cito corrige. Infra autem ubi ex mss. fere omnibus reposuimus, ut non delinquas: edit. cum paucis mss. legunt, et non delinques. Gill. ac Rom. edit., est enim magnum et negotiosum. Scripti codd. magno numero, salutem omnium; aliqui tamen et omnes edit., salutem hominum. Ant. edit., spinis sollicitudinum: quaedam in marg. et pauci mss. in corp., piis sollicitudinibus, quod Rom. in textum admisit. Mss. autem alii non pauci, spinis, sollicitudinis; plures tamen et probatiores, spinis, sollicitudinibus. Big. vero utrumque, spinis, piis sollicitudinibus, non male. Mss. aliquot et Gill. in marg., ne disrumpant vindemiam. Ita vet. edit. ac prope omnes mss. At Rom. cum codd. aliis nonnullis, ut sint tibi agni, quae etiam annotat in marg. Prov. XXVII, nempe vers. 26, verum eone respexerit sanctus Praesul, haud satis patet. Edit. ultimae Paris. ac mss. aliquot, Ergo et irascimur. quia effectus naturae est. Mss. aliquot. ac edit. Era. et Gill. in marg., cor suum. Rursus post pauca, ubi nos cum ant. edit. ac mss. prope omnibus, quam interroget: Rom. edit. cum paucis mss. atque Era. in marg., quam interrogetur: sed interroget hoc loco refertur ad, verba sua, estque synonymum cum duobus verbis illic adjunctis. Mss. non pauci, verba sua, si custodiendum hoc. Sic omnes edit. ac plures probatioresque mss. cum Psalterio Rom. et Vulg.: nonnulli tamen, liberabit me; quibus accedunt plurima e vet. Psalt. et Augustinus: Hieron. autem ex aliquot Graecis cod. liberabit te. At vero pro quod est, verbo aspero, Symmachus quidem scripsit, λόγον ἐπήρειας, sermonem violenti insultus, contumeliae, injuriae: Theodoretus,τὸν λόγον ταραχώδη, sermonem turbulentum, ac perturbationis. Tres mss., Symmachus a verbo irritationis. Rom. edit. ac pauci mss., et acuit tela sua. Hinc edit. Gill. ac Rom. unius aut alterius mss. auctoritate triplicem particulam ut sustulerant: quam tamen aliae edit. ac mss. frequentissimi elegantius exhibent. Est autem ibi quaedam ellypsis supplenda per verbum patiar, ferendum est, aut quid simile. Rom. edit. sola, adhibet hominem nequam spiritus. Mss. non pauci hic et infra, justus taceat: et post pauca, justus non respondeat. Mss. non pauci, Semei filius, tacebat David; alii aliquot, Semei filius Gera, tacebat David. Rom. edit., Semei filius Gera, filii Gemeni, etc. Cod. Theod., cui abundabat honor et operum conscientia. Plerique mss., post quasi senserit, omittunt torquetur: cujus loco legit cod. Laud., est quasi senserit. Confer hunc locum et ea quae priori tomo pag. 841, num. 1 et 2, in titulum hujus ipsius psalmi dicuntur, et affinitatem non parvam utrobique animadvertes. Panaetium, cujus mentionem non uno loco Tullius facit, Rhodium fuisse ex Strabone refert Vossius lib. de Phil. sectis, cap. 19, pag. 103, quem consule. De filio autem ejus qui scripserit aliquid, praeter Ambrosium forte reperias neminem, nisi quis aut Possidonium ejus discipulum et successorem intelligat, de quo Tull. lib. III de Offic. et epist. 16 ad Attic. vel Hecatonem Panaetii quoque auditorem, quem idem Tull. sex libros de hoc ipso argumento scripsisse auctor est. Lib. I de Offic. pag. 351, tom. IV ejusdem Cic. operum Genevae apud Jer. des Planches an. 1584 editorum, quam edit. in sequentibus semper laudabimus, lin. 3: Sed cum statuissem aliquid hoc tempore ad te scribere, etc. Item ad Attic. epist. 327, lib. XV. Vet. edit. cum paucis mss., charitati pondus. Ita edit. Vulg. Graecus autem textus, τῆς λειτουργίας αὐτόν, ministrationis, seu ministerii ejus. Sed cum officium sit id quod cuique convenit, unde dicitur Graece κάθηκον: nihil vero sacro ministro aeque conveniat, atque ipsa ministratio; hinc intelligas haud absurde Ambrosianam hanc officii acceptionem defendi posse. Hanc Officii etymologiam probat Franc. Sanctius, Minervae lib. IV, De Antiphrasi, § 4, et Donati auctoritate confirmat: secundam refellit hoc ipso D. Ambrosii testimonio. Sed male, cum utramque perinde amplectatur S. Antistes. Plures mss., dici existimaverant, non recte. Cic. lib. I de Offic. pag. 351: Triplex igitur est, etc. Mss. non pauci, deinde indicere; quidam, incedere. Sententiam hanc non nihil impeditam ita explica: Nos autem sola decentia et honesta tractamus ac definimus, idque facimus magis regula futurorum, quam praesentium. Era. et seq. edit. cum uno vel altero mss., eaque oneri magis cum sint aestimari, quam, etc. Sed ea transpositio quae reliquis mss. et Amerb. edit. contraria est, loci non tollit obscuritatem. Hanc ergo ut amoveas, subintellige verbum putamus; et interpretare, cum sint, positum pro, cum adsint; ut opponatur sequenti membro, cum erogantur. Lib. I Offic. pag. 363: Hoc loco continetur id, quod dici Latine decorum, etc. Quod Aristoteles disputasse de officio dicitur, non ita accipimus quasi peculiarem sub hoc titulo ediderit commentationem: sed quod multa quae ad singulorum officia pertineant, tradiderit in lib. Politic. Oeconom., maxime vero in tribus Moralium suorum voluminibus, quae manibus omnium evolvuntur. Quod vero David hisce philosophis asseritur esse antiquior, id cum chronologia consentire jam observavimus tomo I, pag. 766 et 982. Et certe Panaetius florebat tantum an. ab Urbe condita circ. 625, id est, 126 an. ante salutis reparationem; Aristoteles an. ab Orbe condito circ. 3570, id est, an. ferme 380 ante Christum; Socrates anno mundi 3525; Pythagoras denique ante Virginis partum circ. 550, hoc est, an. 500 post Davidem. Porro qui plura de his philosophis desideraverit, adeat de Pythagora Laertium, Porphyrium, Anonymum apud Photium; August. De Civit. Dei lib. XVIII, cap. 37; Vayerium, De Virtute paganorum; et Naudeum, Apologia illustrium Virorum; de Socrate autem, praeter plures e memoratis, Diodorum Sicul., Aristidem orat. 2, Eusebium, Suidam et alios. Nam de Panaetio jam quantum sufficiat, attigimus. Ita vet. edit. ac mss. fere ad unum: Rom. autem edit., vigilanti excipit obtutu. Sed nihil mutandum. Quidni enim recte dicatur, exire ictum vel exire extra ictum, quemadmodum e contrario dicimus, venire intra jactum aut ictum teli? Mss. aliquot, Nec ipsa natura; edit. vet., Nec non ipsa natura. Mss. nonnulli, sonus excitatio. Hanc sententiam jam legimus cap. 2, num. 5, eisdem verbis. Et eam quidem hoc loco non habet ms. Vat. unus et Tellerianus: verum cum in aliis omnibus atque edit. reperiatur, ipsam loco movere noluimus; praesertim cum Ambrosio insolens non sit easdem sententias subinde repetere. Cic. lib. I Offic. pag. 531, lin. 36: Atque etiam alia divisio est, etc. Adverte interim Ambrosii doctrinam de praeceptorum et consiliorum distinctione, quae tam pertinaciter ab heterodoxis neotericis impugnatur et rejicitur. Ibid. pag. 351, lin. 37: Perfectum autem officium, etc. Lib. II Offic. pag. 383, lin. 12: In illo autem altero genere, etc. Mss. aliquot, inhorrentemque vili cibo: quidam . . . varicibus: neutri satis commode, nec mutanda vox Auctori nostro familiaris. Versus hoc loco ponitur pro conversus; aliam enim ejusdem loci Ambrosius, ut alibi saepe, versionem proponit. Cod. Tell., homo mentiens non potest redarguere. Quidam mss., injustos successionibus prosperis. Plato lib. II de Rep. Glauconem in eorum qui justitiae praeferendam injustitiam dicebant, loquentem inducit, atque impositum sibi munus ita excusantem:Ἑπεὶ ἔμοιγε, ὦ Σώκρατες, ἔτι οὐ δοκεῖ οὕτως. Et infra: Μὴ ἐμὲ οἴου λέγειν, ὦ Σώκρατες, ἀλλὰ τοὺς ἐπαινοῦντας, πρὸ δικαιοσύνης ἀδικίαν ἐροῦσι δὲ τάδε . Job scriptorum omnium antiquissimus vulgo creditur, natusque anno post orbem conditum circiter 2330, cum Plato vix ante annum 3550 floruerit. Non desunt tamen a quibus liber qui ipsius nomine inscribitur, non ei, sed Moysi attribuatur. Videsis Jobi Historiam multa eam eruditione a Spanhemio elucubratam. Pauci mss., animae suae ille victum accipit. Vet. edit. et quidam mss., epulatus fuerit, referens: bonorum nihil, etc. Edit. et mss. aliquot, ipse sibi gloria: plurimi vero et optimi quique, ipse sibi gratia; id est, quies atque oblectatio. Cum providentia et mundi administratione non solum felicitatem divinam stare non posse docuit Epicurus, sed multo minus humanam. Quocirca omni modo conatus est ex hominum animis numinis metum evellere; ut videre licet apud cl. Petrum Gassendum in Syntagm. Epic. Phil., II part., sect. 2, c. 5 et 6, nec non III part., cap. 20 et 21, quam ob impietatem discipulus ejus Lucretius eumdem miris laudibus extollit tum in ipso limine lib. I ac II, tum maxime III, ubi ipsum ob eam causam in deos referendum canit. Diog. Laertius in vita hujus philosophi eamdem opinionem ipsi attribuit, hisce verbis, διατείνει δὲ αὐτοῦ (Θεοῦ) τὴν πρόνοιαν μέχρι τῶν οὐρανίων, τὰ δὲ ἐπιγεία κατὰ πρὸς ταῦτα συμπάθειαν οἰκονομεῖσθαι.. Sed ea sententia in iis, quae restant, Aristotelis scriptis non legitur. Epicuro Deum neque creatorem mundi, neque, uti supra diximus, gubernatorem esse, ignorat nemo: qua de re adiri potest cl. Gassendus Phil. Epic. Syntagm. parte II, sect. 1, cap. 3, et sect. 2, cap. 2, 3, 4, 5 et 6. Porro quod Epicurei esse in ea opinione dicuntur, ut Deum asserant rebus admisceri omnibus, videtur istud respicere ad Lucretium qui lib. I initio haec ipsa sub Veneris nomine atque involucro significat. Hinc autem desumptos constat celebres duos Virgilii locos, alterum Georgic. IV, alterum I AEneid.; quos consule. Epicurum ebrium hic vocat, quippe qui ter in die, ut quidam tradidere, crapulam evomere consueverit, et priusquam in balneo voluntariam obiret mortem: Τὸν ἄκρατον ἔσπασεν, ut loquitur Diog. Laert. in ejus vita. Quod vero spectat ad susceptum ab eo voluptatis patrocinium, frustra sunt qui eum de animae voluptate intelligendum aiunt; cum ejus verba ab eodem Diog. memorata contrarium demonstrent; sunt autem hujusmodi: Οὐ γὰρ ἔγωγε ἔχω τί νοήσω τ ἀγαθὸν. ἀφαιρῶν μὲν τὰς διὰ χυλῶν ἡδονὰς, ἀφαιρῶν δὲ τὰς δι ἀφροδισίων, καὶ τὰς δι ἀκροαμάτων, καὶ τὰς διὰ μορφὰς.. Et hoc non minus evincit ejusdem cum perditissimis adolescentibus ac mulierculis consuetudo. Neque tamen dissimulandum eumdem Laertium ibidem scribere hanc dementiam illi ab aemulis invidiae conflandae ergo fuisse attributam; nec defuisse magnos viros, qui se defensores Epicuri profiterentur, quorum antesignanum doctissimum Gassendum propter ejusdem philosophi vitam erudite admodum ab eo scriptam jure nominamus. Verum cum Tullius lib. III Tusc. Quaest. haec ipsa in libro Epicuri De summo bono, quem ejus esse negabat nemo, contineri asserat: cumque sancti Patres eamdem ipsi de voluptate sententiam tribuant; credibilius est, ut indicat idem Tullius, Epicuri discipulos invidiae levandae causa ad animi voluptatem tamquam ad sacram ancoram, cum urgerentur, confugisse. Cunctae edit. ac mss. haud pauci, in tres ferunt, etc. Melius alii, inter tres, etc. Iterum eaedem edit. ac mss. aliquot, coercenda imperii sorte obvenerint: mss. plures et antiquiores, coercenda imperio, etc. Melius, ut vox imperio referatur ad coercenda. De divisione autem illa qua mundus inter tres, Jovem nimirum. Neptunum ac Plutonem divisus fertur, opera Philosophi ad nos transmissa nihil habent. Aristoteles quidem lib. I Metaph. cap. 2, poetas de diis indigna fabulantes negat audiendos, eorumque fabulas ibidem lib. XIV, cap. 8, exagitat: sed hoc multo uberius tractatum reperias apud Platonem cum alibi, tum praecipue libris II, III, et X de Rep. Edit. cum mss. aliquot, quae facta sunt. Sed in plurimis ac probatissimis legitur quae sancta sunt. In qua lectione inest antithesis non inelegans. Rom. edit. qui male agit, lucem fugit, etc. Mss. aliquot, varios terras effundit in fructus. Era. et sequentes edit., qui ante quaerat praemium. Amerb. et mss. omnes, qui ante dat praemium. Non male; utrumque enim injustitiae ascribi debet. Ant. edit. cum paucis mss., in stemmate: Rom. cum aliis pluribus, in scammate. Quid sit autem scamma, dictum est ad lib. de Elia et jejunio, cap. 13, pag. 550. Nonnulli mss., Unguentati spectatores solent. Et continuo post quidam alii, non solent aestus, etc. Lucrum laboris, id est, immunitatem laboris; non vero lucrum quod ex labore gignitur. Cic. Offic. lib. I, pag. 368, lin. 4: Et quoniam officia non eadem disparibus aetatibus tribuuntur, aliaque sunt juvenum, etc. Omnes edit., simul studia bonorum actuum: sed quae resecavimus, a mss. absunt, nec videntur sensui ullo modo necessaria. Rursus edit. et pauci recentioresque mss., deferre parentibus honorem, habere senioribus reverentiam: plures autem ac potiores mss. jugulata voce reverentiam, verbum deferre absolute ponunt; nec non et infra duobus locis, quorum e primo expungunt vocem honorem, quae in edit. posita erat ante, deferens: in altero autem scribunt sedulo tamen obsequio, pro sedulum tamen obsequium, editionum. Nonnulli mss., virtus est misericordiae et suavis gratiae. Cic. Offic. lib. I, pag. 369, lin. 43: In primis provident, ne sermo vitium aliquod indicet inesse moribus, etc. Ita edit. ac mss. perpauci: alii frequentissimi, qui si praetendat, et quae prima . . . tentari non sinat: unus, qui sibi praetendat, et quae prima, etc., alius, quasi praetendat, etc., quae lectio satis arridet. Mss. nec pauci, nec inferioris notae, speciem peregrinatur, quidam, peregrinatus, aspectus, etc. Infra vero ubi edit. ac pauci mss. sermonem refelleret; reliqui legunt partim, sermonem praeferret, aliqui, proferret: partim, sermonem referret, quod ultimum sensui videtur esse magis congruum. Mss. haud pauci, colorem pudoris obducat. Cic. lib. I Offic., pag. 368, lin. 28: Sed quoniam decorum illud in omnibus factis et dictis, in corporis denique motu et statu cernitur. Mirare quantam in corporeo ipso Clericorum habitu perfectionem requirebat sanctus Praesul; et hinc collige quas et quantas in eisdem animi virtutes expetebat. Sic mss. magno consensu, si duos excipias qui perinde ac vet. edit. habent: subiret, sacerdotem se nostrum, etc. Sola edit. Rom., subiret sacerdotum, se nostrum, etc., sensu a lectione nostra non alieno. Videtur autem hic acceptae administrationis aut furti cujuspiam rationem reddere defugiens, transfugisse ad Arianos. Porro de judiciis ecclesiasticis, ac bonorum Ecclesiae oeconomia alio loco dicetur commodius. Cic. lib. I Offic. pag. 369, lin. 8: Nam et palaestrici motus, etc. Et infra 14: Cavendum est autem ne aut tarditatibus, etc. Varii generis erant fercula apud antiquos, alia enim in triumphis usurpabantur, cum devictarum gentium spolia, vestem pretiosam, aurum sive factum sive signatum, coronas, arma, machinas, ipsas denique urbium captarum imagines in plaustris ante currum triumphantium portabantur: alia erant ludorum ac spectaculorum, non multum prioribus illis absimilia: alia denique sacrorum, in quibus gestabantur deorum simulacra; et de ultimis hisce ferculis maxime hic loqui Ambrosium ipse videtur declarare in sequentibus. Caeterum ab istis parum admodum abhorruisse constat funerum gestamina, quibus defuncti cadaver dum efferretur, avorum ejus praemittebantur imagines. Quae omnia cum non sine magna gravitate veherentur atque incessus tarditate, locum dare Ambrosianae Ciceronianaeque comparationi facile potuerunt. Mss. aliquot, vel justae necessitatis. Cic. lib. I Offic., pag. 368, lin 39: Quarumque partium corporis usus sunt necessarii eas neque partes, etc. Ibid., lin. 32: Principio corporis nostri magnam natura ipsa videtur habuisse rationem, etc. Hic autem in Ambrosii contextu Era. et seq. edit. praeferunt: Haec ipsa natura nos docet, mss. vero constantissime, nec ipsa natura, Amerb., nec hoc ipsa natura, etc. Non male; est enim coeptae interrogationis continuatio. Ibid., pag. 372, lin. 47: Itaque ut eamdem nos modestiam, etc. Edit., ut velut ductus quosdam aquae, exitus cuniculorum, etc. Mss. vero prope ad unum ut nos in textu. Cic. lib. I Offic. pag. 369, lin. 3: Nostro quidem more cum parentibus puberes filii, etc. Laudabilem hanc consuetudinem in Africa non obtinuisse indicat sanctus Augustinus Confess. lib. II, cap. 3. Nam alioquin antiquis Christianis publicarum balnearum usu interdictum neutiquam fuisse non solum inde intelligimus, quod Marcianus aliique Christiani ac pii imperatores thermas construxere, verum etiam ex eo quod legamus apud Irenaeum lib. III, cap. 3, nec non apud alios scriptores ecclesiasticos Joannem apostolum cum aliquando lavatum ivisset; ac intus Cerinthum reperisset, illotum discessisse, ne videlicet corrueret balneum in quo veritatis inimicus lavaret. Et certe usque adeo usum balnei, dummodo necessitatis non luxuriae causa adhiberetur, vitiosum non putavit Gregorius Magnus, ut lib. XI, epist. 3, responderit eo ne dominica quidem die abstinendum. Porro valetudinem in causa fuisse cur eodem Joannes Evangelista uteretur, auctor est Theodoretus lib. II Haeret. fabul., quamvis rem totam aliter narret Epiphanius Haer. 30, quem consule. Augustinus etiam ut moestitudinem sibi allatam ex matris obitu deliniret, balneum se petiisse commemorat lib. IX Confess. cap. 12. Sola igitur luxuria in balneis interdicitur; unde DD. Athanasius, lib. de Virginibus, et Leander, de Instit. Virginum cap. 10, illas virginibus non omnibus quidem, sed sanis prohibuit, sicut e contrario easdem sanctus Benedictus Reg. cap. 36, monachis concessit aegrotis. Fuere tamen qui nec infirmi quidem iis uti vellent, ut Egesippus et Hieronymus narrant de Jacobo apostolo, Palladius de Isidoro atque Evagrio, de Basilio Gregor. Nazianzenus. Immo nec defuere inter philosophos qui hanc eamdem laudem sibi vindicarent, quemadmodum Seneca epist. 108, de seipso, et de Plotino Porphyrius tradidere. Mss. aliquot, turpitudo sudoris: melius alii longe plurimi, ac vet. edit., turpitudo pudoris; ubi reposuit Rom.. . . . corporis; nimirum ex. LXX, apud quos: Καλύψαι ἀσκημοσύνην χρωτὸς αὐτῶν. Vulg. vero, ut operiant carnem turpitudinis: text. Hebr., . . nuditatis. Cic. lib. I Offic. pag. 368, lin. 29: Idque positum est in tribus rebus formositate, etc. Ibid., lin. 49: Quibus in rebus duo sunt maxime fugienda, etc. Albas vestes laetitiae indices olim fuisse in confesso est. Hinc non solum Romanos in festis et in coenis eum colorem indui solitos frequentissima scriptorum testimonia prodidere; verum etiam sacri interpretes, quod Christi vestimenta in transfiguratione alba facta sint, quodque angeli post resurrectionem albati apparuerint, ad eamdem trahunt significationem: quo etiam non absurde id referatur, quod recens baptizati per octavam Paschatis in alba veste incedere soliti erant; in quo tamen innocentiae quoque demonstrabatur indicium. Sed nec adeo laetitiae addictus erat candidus color, ut non luctui etiam inserviret; novimus enim quondam mulieres apud Romanos albatas fuisse in funeribus: quem morem etiam in Gallia servatum a reginis viduis fuisse volunt nonnulli. Alias tristitiae niger seu pullus color convenire existimabatur; unde sibi eum monachi, quorum est tum sua tum aliorum peccata flere delegerant. Quapropter Magnus Antonius, martyrii desiderio incensus, ne coloris monastici cognitus indicio, ab accessu judicis prohiberetur, album induit, ut disserit in ejusdem vita Rosveidus. Eo similiter colore sacras virgines indui solitas Baronius ad an. 57 scribit. Idem vero e quodam loco epistolae Hieronymi ad Nepotianum, quam ad annum 393 refert, clericos antiquitus non pulla nec alba, sed castanea veste ac violacea usos colligens, addit in Ecclesiam tunc primum irrepsisse colorem nigrum, cum monachismus in nonnullis Ecclesiis a clericis receptus est, et ex monachis episcopi creati sunt. Certe quidem in hac posteriori parte cum doctissimo Cardinali facere videtur, quod scribitur in vita sancti Martini, eum postquam ad episcopalem sedem evectus esset, nigrum pallium, quo prius monachum agens utebatur, retinuisse: verum ille in exponendo Hieronymi loco dissentit a Petro Cluniacensi; hic enim eum ita interpretatur, ac si tantum admoneatur Nepotianus, in utriusque coloris usu fastum caveat. Sed quamvis minus coacta videatur Baronii expositio, certum tamen est ab Ambrosio hoc loci aliud nihil clericis prohiberi, nisi candorem vestium affectatum ac nimis lucentem; ut quae sequuntur satis ostendunt, nihil accedat nitori. Et hoc profecto mirifice convenit cum iis quae Basilius epist. I, ad Gregorium Nazian., praecipit. Sed illam ipse consulas licet. Ita edit. ac mss. nonnulli: alii vero partim, unde prudenter facilis convenire; partim, unde quod prudenter agitis, convenire, etc., non incongrue. Mss. aliquot, epulandi producunt cupiditatem. Magnam semper gessit Ecclesia existimationis ministrorum suorum curam. Hinc est quod Ambrosius hoc loco tot conditionibus clericorum adolescentiorum cum viduis ac sacris virginibus congressum circumscribit. Qua etiam prudentia inducti quartae synodi Carthaginiensis antistites, ut significarent omnem hujusmodi familiaritatis occasionem tollendam e medio, definierunt can. 102: Ad reatum episcopi pertinere . . . si sustentandae vitae praesentis causa (qua tamen vix al a justior esse potest) viduae vel sanctimoniales clericorum familiaritatibus subjiciantur. Cum autem qua ratione a clericis hujusmodi feminae accedentes excipiendae sint, S. Doctor nequaquam praecipiat; inde conjicias haud ita frequenter eas domo egredi ad invisendum quempiam consuevisse. Ab Ecclesia tamen universim provisum reperimus, ne mulier sine diaconissa ad diaconum debeat accedere. Quod si tanta cautione de simplici feminae ad diaconum aditu constitutum sit, quis miretur presbyterorum cum mulieribus contubernium tot canonibus proscriptum esse? Cic. lib. I Offic. pag. 363, lin. 12: Prohibenda maxime ira, etc. Hic porro dissidet a Cicerone noster Ambrosius; quandoquidem ille virtutem more Stoicorum in affectuum vacuitate, hic autem ex Christianorum scitis in moderatione constituit. Vet. edit. ac mss. aliquot, mala enim lex peccati. Quidam mss., affectione propositi in naturam vertat. Nonnulli mss. et edit. Gill. in marg. ac Rom. in corp., atque evinci non queat. Rom. edit. sola, Jacob vide. Quanta primum sedatio animi. Vet. edit. et pauci mss., Jacob vide qua primum sedato animum: alii nonnulli, Jacob, Vide quanta: primum, etc.; caeteri denique ut in textu, nisi quod pro, qua tu, legunt aliqui, quanto: perperam. Vet. edit. ac mss. nonnulli, in te referatur. Val. Maximus eadem refert de Archita lib. IV, cap. 1. Hunc autem fuisse constat Davide multo posteriorem; ejus enim praeceptorem Pythagoram vixisse anno demum 3389 post mundum conditum communior chronologorum calculus sancit; cum David jam inde ab anno 2887 floruerit. Alii tamen aliis haec ipsa attribuerunt, ut Laertius Platoni, Plutarchus Charillo, Theanoni Stobaeus. Cic. lib. I Offic. pag. 370, lin. 4: Objurgationes etiam nonnumquam incidunt necessariae, etc. Ant. edit. cum parte mss., sed lenitudo: Gill. in marg. ac Rom. in textu, cum aliis mss., sed lentitudo: commodius; haec siquidem in vitiis est: at non alia. Cic. lib. I, pag. 369, lin. 19: Motus autem animorum duplices sunt, alteri cognitionis, alteri appetitus, etc. Mss. aliquot, et quasi emoliri. Cic. lib. I Offic. pag. 369, lin. 23: Et quoniam magna vis orationis, etc. Infra etiam, lin. 39: Sit igitur hic sermo, in quo Socratici excellunt, lenis, etc. Item lin. 40: Sed quoniam in omni vita, etc. Universam autem concionum ecclesiasticarum materiam duobus membris comprehensam proponit Ambrosius; aut enim ea circa fidem versatur, aut circa mores sive morales virtutes: has autem sub justitia, virtute scilicet universali, complectitur. Sic ipse Christus ad Joannem Baptistam, oportet nos implere omnem justitiam, id est, omnem virtutem; et sanctus praesul eamdem justitiam generalem infra quasi in propria membra distribuit, nimirum in continentiam quae ad nos ipsos, in justitiam particularem quae ad proximum, denique in diligentiam quae maxime ad Dei cultum atque obsequium pertinet. Quod autem subdit non unum tractatum esse oportere, sed prout se dederit peracta in Ecclesiae conventu lectio, arripiendum; praecipit quidem aliter sermonem cum in Scriptura de continentia agitur, aliter cum de justitia vel de pietate instituendum: non tamen meditationem seu praeparationem removet; immo potius eam requirit, ubi orationem aequo breviorem vetans fieri, causam hanc reddit, ne desidiam prodat atque incuriam. Sed forte iterum hac de re dicendi nascetur locus. Ibid., lin. 49: Et ut incipiendi ratio fuerit, ita sit desinendi modus. Supra, lin. 25: Contentionis praecepta Rhetorum sunt multa, etc. Pag. 365, lin. 13: Ludo autem et joco uti illis quidem licet, etc. S. Thomas 2-2, quaest. 168, art. 2, ad 1. Ambrosii verbis nihil aliud vult significari, nisi jocos christianis oratoribus populo sacram doctrinam exponentibus abjiciendos esse. At bona cum venia tanti doctoris, jocos ab ecclesiastica regula abhorrere non idem videtur ac jocis abstinendum in tradenda sacra doctrina, sed nullam esse in sacris paginis aut canonibus regulam, qua jocari clericis permittatur. Sed ut maxime de tradenda populo doctrina Christiana intelligatur hic locus, non tamen vim solvit objectionis; sibi enim ille opposuerat ejusdem doctoris verba ex num. seq. ubi de fabulis, id est, familiari confabulatione agens, proposita Christi adversus ridentes comminatione, nullum omnino jocum non damnat. Neque vero mirum est Ambrosium jocorum usu clericis indicere, cum universim ridere homini christiano fas esse neget Basilius Reg. brevior. Inter. 31. Hunc etiam consule epist. 411, et Constit. monastic. cap. 12, quem in hac quoque doctrina S. Benedictus Regulae suae cap. 6 est imitatus. Quae quidem ita pertinent ad ascetas, ut etiam omnibus quotquot virtutis studiosi fuerint, conveniant, et maxime sacerdotibus, de quibus vere juxta ac pie Bernardus lib. II de Consid. cap. 13: Inter saeculares, inquit, nugae, nugae sunt: in ore sacerdotis, blasphemiae. Adi similiter Tract. de Ordine vitae et morum Instit. inter opera S. Bernardo male ascripta, ubi cap. 3 textus Ambrosii, quo de agimus, ad verbum exscribitur. Caeterum fatendum in hoc genere omnium gravissime peccare eos, qui theatrales lacetias ad sacrum transferunt suggestum, et histrionica scurrilique dicacitate gravitatem evangelicam solvunt et conspurcant. Vide Mabillonii nostri notam ad Bernardi locum supra laudatum, J. B. Thiers et alios. Vet. edit. et quidam mss., plenum tamen suavitatis. Cic. lib. I Offic., pag. 369, lin. 29: In voce autem duo sequamur, ut clara sit et suavis, etc. Mysticum servet, id est, mysteriorum sanctitati congruum. Cic. lib. I, pag. 370, lin. 37; In omni autem actione suscipienda, tria sunt tenenda, etc. Mss. non pauci, vel minorem ac parvam magno ambitu, etc. Nonnulli mss. ac edit., multiplicatae; quaedam, multiplici necessitudinis perstrictus affectu. Rom. edit. cum uno vel altero mss., Captum nepotem . . . . bello repetit. Ita mss. frequentissimi, ac edit. Era. et Gill. in marg. Alii tamen nonnulli et omnes edit. in contextu, moralem Deo: Benig., immortali Deo sui, etc. Cic lib. I, pag. 352, lin. 36: Sed omne quod honestum est, id quatuor partium oritur ex aliqua, etc. Pag. 351, lin. 27: Placet igitur, quoniam omnis disputatio de officio futura est, ante definire, etc. Plana sunt quae hic tribuuntur Manichaeo atque Ario; hunc enim imperfectionem Christo, quem in creaturarum ordinem dejecit, affinxisse, illum vero corporalium rerum creationem diabolo adjudicasse, nemo est qui nesciat. At vero id fortasse cuipiam moveat difficultatem, quod Marcioni potius quam Ario jungatur Eunomius. Constat siquidem hunc Aetii fuisse discipulum cum Arianis, ut Socrates lib. II, cap. 15, testatur, idem et dicentis et sentientis, cujus etiam sectae postea nomen dedit ipse Eunomius, ut idem Socrates loco citat., sicut et lib. I, cap. 7 et 13 significat. Cui jungere licet Sozomenum lib. IV, cap. 25, et lib. VI, cap. 26, atque alios. Sed nodum solvit Theodoretus; hic enim cum lib. II Hist. cap. 29, tantum scripsisset Eunomium Arii blasphemiam nova impietatis accessione cumulasse, in lib. IV Haer. fabul. rem evolvit enucleatius ita inquiens: Baptizantes usque ad pectus aqua madefaciunt, reliquis autem partibus tamquam exsecrandis aquam adhibere prohibent . . . . Sed et aliud audere illos dicunt, quod scriptis committere non ausim, etc. Hinc profecto aperte colligitur eum admisisse duplex principium, bonum alterum a quo partes corporis superiores quas bonas esse non negabant, procederent: malum alterum a quo inferiores, quas malas esse iidem contendebant. Unde miramur eos qui collectos ejusdem Eunomii errores scripto prodiderunt, ut puta ex antiquis Epiphanium et Augustinum, e recentioribus vero Baronium, Petavium aliosque omnes, impietatem de qua hic loquitur beatus Doctor, non advertisse. Porro in causa forte fuit ejusdem erroris atrocitas, cur in quibusdam imperatorum legibus, qualis ea Gratiani fuit, cujus meminit Sozomenus lib. VII, c. 1, cum liberum cuique relinquatur quamcumque religionem aut coetum sectari pro libito, adjectum fuerit, exceptis Manichaeis, Photinianis et Eunomianis. Non videtur certe dubium quin Ambrosius ipse ad hancce blasphemiam respexerit lib. II Hexaem. cap. 5, ubi nominantur Eunomiani radicis degeneris, Arianorum scilicet, fructus deterior. Mss. non pauci, Quomodo sapiens, ut Arianus . . . . . ut Marcion. Cic. lib. I Offic., pag. 352, lin. 42: Velut ex ea parte, quae primo descripta est . . . . inest indagatio atque inventio veri, etc. Ibidem pag. 353, lin. 4: Ex quatuor autem locis in quos, etc. Sic vet. edit. cum mss. pluribus nec non antiquioribus: Rom. vero cum aliis, pecuniae imprudenti. LXX interp., Ἵνα τὶ ὑπῆρξε χρήματα ἅφρονι: quibus non abludunt caeterae versiones; nisi quod Aq. et Theod. scribunt ἵνα τί τοῦτο ἀντάλλαγμα ἐν χειρὶ ἀνοήτου, magis ad textum Hebraicum. Cic. ibid. lin. 22: De tribus autem reliquis, latissime patet ea ratio, etc. Docet hoc loco sanctus Ambrosius pietatem justitiae annexam esse, quod etiam astruit Angelicus Doctor, 2-2, q. 8, a 1. Et haec pietas donum est Spiritus sancti, ut docet idem Thomas 2-2, q. 121, art. 1, de illa vero quae ad parentes, quamque virtutem ipse vocitat, in eo dissentit ab Ambrosio, quod parentes patriae, Ambrosius autem patriam parentibus praeponi jubet. Praeivit autem sancto Praesuli Cicero lib. Offic. pag. 353, lin. 32: Sed quoniam, ut praeclare scriptum est a Platone, non nobis solum nati sumus, ortusque nostri partem patria vindicat, partem parentes, partem amici, etc. Item pag. 358, lin. 35: Sed cum omnia ratione animoque lustraveris, omnium societatum nulla est gratior, nulla charior, quam ea quae cum Rep. est unicuique nostrum. Chari sunt parentes, chari liberi, etc. Lib. quoque III, pag. 400, lin. 30: Quid si tyrannidem occupare, si patria prodere conabitur pater? . . . . . Ad extremum si ad perniciem patriae res spectabit, patriae salutem anteponet saluti patris. Caeterum quae verba ex Platone a se translata dicit Orator, ea reperiuntur epist. 9 ejusdem philosophi, quae est ad Architam 1, hunc in modum: Ἀλλὰ κἀκεῖνο δεῖ σε ἐνθυμεῖσθαι ὅτι ἕκαστος ἣμῶν οὐχ αὑτῶ μόνον γέγονεν, ἀλλὰ τὴς γενέσεως ἡμῶν τὸ μέν τι ἡ πατρὶς μερίζεται, τὸ δέ τι οἱ γεννήσαντες, τὸ δὲ οἱ λοιποὶ φίλοι. Cic. lib. I Offic. pag. 352, lin. 4: Principio generi animantium omni est a natura tributum, ut se, vitam, corpusque tueatur, declinetque ea, etc. Nonnulli mss., equos vel arietes gregibus. Cic. lib. I Offic., pag. 353, lin. 22: De tribus autem reliquis latissime patet ea ratio, etc. Ibid., lin. 25: Sed justitiae primum munus est ut ne cui, etc. Ibid., lin. 26: Deinde ut communibus utatur pro communibus, privatis ut suis. Sunt autem, etc. Mss. aliquot, ut partus omnibus communis esset. Et terra ergo foret, etc. Melius alii ac edit. ut in textu. Cic. lib. I Offic., pag. 353, lin. 32: Sed quoniam, ut praeclare scriptum est, etc. Ibid., lin. 36: In hoc naturam debemus ducem sequi, etc. Item pag. 357, lin. 37: Optime autem societas hominum, etc. Cic. lib. I Offic., p. 354, lin. 35: Est enim difficilis cura rerum alienarum; quamquam Terentianus, etc. Ibid., pag. 553, lin. 23: In qua virtutis splendor est maximus. Ibid., pag. 352, lin. 25: Ex quo animi magnitudo, etc. Ibid., pag. 353, lin. 49: Maximam autem partem ad injuriam faciendam aggrediuntur nonnulli. etc, Ibid., pag. 354, lin. 7: Maxime autem adducuntur plerique, etc. Cic. lib. I Offic. pag. 355, lin. 23: Atque in republica maxime conservanda jura belli, etc. Superiore gratia, id est, majori aliqua temporis aut loci opportunitate, ut contextus clare demonstrat. Argumentatio non idem hic sonat atque argumenti seu rationis explicatio: sed idem prorsus valet, atque argute sive acute excogitata machinatio. Cic. lib. I Offic., pag. 355, lin. 46: Equidem illud etiam animadverto quod qui proprio nomine perduellis esset, etc. Ibid. pag. 353, lin. 39: Fundamentum autem est justitiae fides, etc. Ad frequentandas Ecclesiae synaxes precesque in communi apud Deum fundendas maximo semper opere populum Christianum exhortati sunt antiqui Patres, ut cognoscimus non modo ex vetustissima illa epistola nomine beati Barnabae promulgata, verum etiam ex Ignatii epist. ad Ephes. ex Apologet. Tertulliani cap. 39, aliisque innumeris tum Patrum testimoniis, tum canonibus conciliorum. Verum tamen non de publicis hisce precibus hic agi verisimilius est: sed cum dicitur, in commune orat, etc., hoc tantummodo significari, pro omnibus, sive in omnium utilitatem orat, operatur, ac tentatur: in quo sanctorum communio posita est. Neque tamen ita Ecclesia orat in commune, ut non etiam preces nuncupet pro singulis: vidimus quippe tomo superiori Ambrosium peccatoribus, ut ad Ecclesiae orationes confugerent, non semel suasisse: at vero hae ipsae preces pro singulorum utilitatibus conceptae, etiam in commodum universorum charitatis beneficio derivantur. Juvat etiam hic adnotare sanctum doctorem continuo post, non uni fidei, quod heterodoxi faciunt, sed etiam operibus ex fide atque charitate profectis justificationem attribuere. Cic. lib. I Offic., pag. 356, lin. 37: Videndum est enim primum ne obsit benignitas et iis ipsis quibus, etc. Cic. lib. I Offic., pag. 356, lin. 42: Et qui aliis nocent, ut in alios liberales sint, in eadem sunt injustitia, etc. Ibid., pag. 357, lin. 3: Videre etiam licet plerosque non tam natura liberales, quam quadam gloria ductos, etc. Ibid., lin. 6: Tertium est propositum ut in liberalitate delectus, etc. Item lin. 33: Sed in collocando beneficio, etc. Mss. aliquot et vet. edit., fame laborare. Edit. ultimae Paris, cum uno aut altero mss., qui quod debet; melius aliae ac reliqui codd., qui quod habet, supple, in potestate: ut Marci XIV, 8, quod habuit, haec fecit. Cic. lib. I, pag. 356, lin. 49: Alter erat locus cautionis, etc. Item pag. 358, lin. 9: Sed quoniam copiae parvae sunt, etc. Ibid., pag. 358, lin. 40: Sed si contentio quaedam et comparatio fiat, etc. Et se juste facere putant, absunt isthaec ab ant. edit. ac maximo numero mss. ea tamen non solum in edit. Rom. sed etiam in mss. quatuor invenire est. Infra vero ubi edit. omnes, Consilium praemisimus; mss. fere ad unum legunt, Consilium prompsimus. Obiter autem animadverte quanta Ambrosii prudentia hic innotescat, quae ita pietati quod suum est, ascribit, ut nihil detrahat justitiae. Etenim pietatis est cognatos affinesque in beneficentia collocanda non praeterire, sed eos primorum pauperum habere loco: justitiae vero, non illos ex eo quod aliis debetur pauperibus, ditare. Nec vero existimandum est hoc veluti majoris cujusdam perfectionis esse consilium, alioqui enim neutiquam adderetur, et accusat quod eum divitem non feceris, cum te ille velit aeternae vitae fraudare mercede. Facessant igitur inepta cupiditatis humanae tegumenta. Ecclesiae numquam fuit hoc propositum vel sacerdotis luxui, vel consanguineorum ejus ambitioni satisfacere. Ne quis crederet modum omnem in largiendo semper esse imperfectioni conjunctum, ex eo nimirum quod proxime dixerat, Ideo modum, quia imperfectis dabat consilium; clarius mentem suam exponit, asserens qui sibi partem aliquam patrimonii retinuerit, ne oneri sit Ecclesiae, eum nequaquam, imperfectum existimandum. Hinc cognoscimus ad Ambrosii nostri sententiam Augustinum severitatis aliquid adjecisse, qui clericos omnino patrimonio suo spoliatos volebat communem vitam simul agere, ut discere est e compluribus ejusdem operum locis, sed maxime ex lib. de Comm. vita Clericorum. Negatio non deest in edit. omnibus et mss. nonnullis; ea tamen in longe pluribus potioribusque cod. reperitur. Si per interrogationem sententiam nobiscum acceperis; non incongrue. Cic. lib. I, pag. 357, lin. 6: Tertium est propositum, ut in beneficentia, etc. Item lib. II, pag. 382, lin. 12: In illo autem altero genere largiendi, etc. Ibid., lib. I, pag. 357, lin. 20: Sin autem erunt merita, ut non ineunda, sed referenda sit gratia, etc. Edit. ac. pauci mss. usum pensandum beneficii, ut tanto subvenias, quanto, etc. Quam in conferendo, desunt in duobus mss. et Rom. edit. sed in reliquis exstant, nec sensum ullo modo impediunt. Cic. lib. I Offic., pag. 357, lin. 24: Annon imitari agros fertiles qui multo plus afferunt quam acceperunt. Ibid., lin. 27: Demus necne in nostra potestate est: non reddere viro bono non licet. Omnes edit. et pauci mss., vitam falsam. Alii multo plures, vitam fallacem. LXX, ταῦτα γὰρ ἔχεται ζωῆς ψευδοῦς. Aq. et Th., Καὶ αὐτὸς ἄρτος ψευσμάτων. Et continuo post edit. Amerb., quam nos; aliae quem nos, etc.; mss. prope ad unum, quas nos, etc. Rom. edit. sola, In Salomone quoque habes: sed aut Ambrosius locum memoriter citavit, aut non libri titulum, sed materiam designavit; constat enim proverbialibus sententiis Ecclesiasticus. Infra vero eadem edit., illud convivium in proverbiis non de cibis, etc. Rom. edit. sola, Mensuram bonam confertam. Cic. Offic. lib. II, p. 384, lin. 26: Nimirum enim inops ille, si bonus est vir, etiamsi referre gratiam non potest, habere certe potest, commode autem, etc. Cic. Offic. lib. I, p. 358, lin. 46: Consilia, sermones, cohortationes, etc. Translata est haec sententia ex Cic. lib. de Amicitia, p. 425, lin. 18, ubi habetur: Solem enim e mundo tollere videtur, qui amicitiam e vita tollunt. Cic. lib. I Offic. p. 358, lin. 5: Ex quo sunt illa communia: non prohibere aquam profluentem: pati ab igne, etc. Post voces, deferre hospitium, edit. Rom. continuo subjungit, aquam de aqua profluenti dare, lumen de lumine accendere. Verum non satis attenderunt qui ei praefuerunt, viri doctissimi, verba ista, Non igitur, etc., quamdam esse parenthesin quae per causam verborum, deferre hospitium, introducta est. Cic. Offic. lin. I, pag. 357, liv. 37: Optime autem societas hominum, etc. Item, pag. 358, lin. 16: Arctior vero colligatio societatis propinquorum . . . . . . prima societas in ipso est conjugio, etc. Nec non lin. 40: Sed si contentio quaedam, etc. Ibid., pag. 358, lin. 24: Magnum est enim eadem habere, etc. Videtur autem per voces percipiendae gratiae necessitudine potissimum ea signari necessitudo, quae inter ordinantem atque ordinatum, baptizantem et baptizatum, nec non inter catechizantem et catechizatum contrahitur, quo etiam referri potest quae inter susceptores atque susceptos nascitur sacra cognatio. Quarum autem appellationum Ecclesiae societas origo est, primam dicit reverentiam filiorum, qua videlicet non solum Christiani laici, sed et clerici quoque episcopos patris nomine salutabant, ut infra, cap. 41, beatum Sixtum ter compellat eo nomine sanctus Laurentius. Secundum vero statuit auctoritatem et pietatem patrum, qua nempe ibidem Sixtus vicissim appellat Laurentium, et Ambrosius cum passim hoc in opere clericos suos, tum alibi pluribus locis sacras virgines atque viduas filias nominat, quod quidem non minus pietatis esse quam auctoritatis ipsemet satis indicavit cap. 7, ubi ait: Neque enim minus vos diligo, quos in Evangelio genui, quam si in conjugio suscepissem, etc. Tertio demum loco germanitatem fratrum collocat, quo vocabulo primos Christianos nominari consuevisse ex bene multis intelligitur Actuum apostolorum, canonicarumque epistolarum locis. Cic. Offic. lib. I, p. 358, lin. 25: Sed omnium societatum nulla praestantior est, etc. Item lin. 30: Nihil autem est amabilius, etc. Ibid., lin. 28: Et quamquam omnis virtus nos ad se allicit, facitque ut eos diligamus, etc. Ibid., lin. 32: Efficiturque id quod Pythagoras, etc. Ibid., lin. 46: Interdum etiam objurgationes in amicis, etc. Ibid., lin. 43: Sed his omnibus officiis tribuendis, etc. Ibid., pag. 359, lin. 11: Intelligendum est autem, cum proposita, etc. Quod Ambrosius armorum tractationem clericis illicitam esse patefaciens, particulam jam semel et iterum hic adhibeat, manifestum est hoc modo eos distingui vel ab antiqui foederis sacerdotibus ac levitis quibus arma ferre nefas non erat, vel potius a laicis Christianis, quos quidem Evangelica lex non prohibet a militia. Scimus tamen Erasmum traduci a Sixto Sen. lib. VI Biblioth., annot. 156, nec non ab aliis nonnullis, quasi in suis Annot. in cap. III, maxime veroin XXII Evang. secundum Lucam voluerit licitum non esse Christianis bellum gerere; adversaeque opinioni notam inusserit impietatis. Verum ipsemet ita mentem explicat suam, ut sola Christianorum in Christianos bella penitus damnet, Christianorum autem contra Barbaros eatenus dicat se approbare cum Ambrosio, ut simul admoneat haec ipsa puritatis evangelicae non esse. Attamen hoc non ita habere vel hinc intelligas quod hi Caesares quos ob gesta bella laudatos ab Ambrosio Erasmus narrat, non omnes semper pugnavere contra Barrbaros. Etenim qui inter illos principes ordinem ducit Theodosius, bello Maximum atque Eugenium tyrannos, Christianos tamen, est persecutus. Et certe infra lib. III, cap. 3, bellum a se non improbari S. Doctor palam indicat, ubi ait: Cum gloriosum unicuique ducatur, si periculis propriis quaerat universorum tranquillitatem, etc. Quod igitur sanctus Martinus ubi primum christianus factus est, militiam, Sulpitio Severo teste, abdicare cogitans, Christi, inquit, ego sum, pugnare non mihi licet; hoc ad singularem Spiritus sancti impulsum, quo ille ad perfectius vocabatur pugnandi genus, referri debet. Hinc est quod imperatores, qui suis edictis milites spiritali hac militia interdixere, a sanctis Patribus liberius objurgati sunt. Alias autem eis qui Christo nomen dedissent, liberum semper fuisse armorum usum vel hoc evincit, quod primis temporibus referti erant militibus christianis exercitus etiam ethnicorum imperatorum. Vide Tertullianum de Corona militis, cap. 11; Aug. de Lib. Arbit., cap. 5; Serm. 303, de S. Laurentio; de Civ. Dei lib. 1, cap. 21, et alibi pluribus locis, et praeter caeteros S. Thomam 2-2, q. 40. Cic. Offic. lib. I, pag. 359, lin. 22: Sed ea animi elatio quae cernitur in periculis et laboribus, si justitia vacat, etc. Ita Gill. et Rom. edit. cum parte mss.; ant. vero cum alia, effugarunt aciem gladii. Sed in Graeco textu habetur, ἔφυγον στόματα μαχαίρας, effugerunt, etc., cui consentiunt variae translationes. At infra ubi omnes edit. ac mss. aliquot, legionibus succincti; legunt alii mss., legionibus subjecti, quidam legionibus subjectis, etc. Plures mss., circa latera sua rudentes. Cic. Offi. lib. I, pag. 361, lin 38: Omnino autem illud honestum, quod ex animo excelso, etc, Ibid., pag. 353, lin. 42: Sed injustitiae duo genera sunt, etc. Ibid., pag. 360, lin. 13: Non est autem consentaneum, qui metu non frangitur, eum frangi cupiditate, etc. Mss. aliquot, fortitudo flectatur; quidam, flectitur animi. Cic. Offic. lib. I, pag. 359, lig. 49: Omnino fortis animus et magnus duabus rebus maxime cernitur, etc. In mss. dictio πρέπον varias peperit ineptias; in quibusdam enim legitur, honestum cernitur; in aliis, proponi cernitur; in nonnullis, praeponderare; in aliquibus, praepotens cernitur. Mss. aliquot, frangi homines solent. Nonnulli mss., nisi qui legitime certaverit. Quidam mss., ad corruptelam ipsorum, et infra, fili, inquit, Thimothee, contemptum divitiarum . . . ; suadeo, etc. Tria olim prohibita militibus fuisse ostendit Ambrosius, nimirum alienarum causarum defensionem aut procurationem, negotiorum etiam propriorum nedum alienorum in foro prosecutionem, distractionem rerum venalium. Et de mercatura quidem, quam per leges vetitam fuisse militibus Chrysostomus quoque in Epist. I ad Timotheum prodit, plana sunt Auctoris nostri verba: duas vero priores partes non alio, quam quo eas interpretamur, sensu explicandus esse ex iis legibus, quae plures in eamdem materiam supersunt, intelligere est. Etenim quas ille litium susceptiones vocat, quis non videat hoc ipsum esse quod lege 6 de Cognitor. et Procur. Olybrio et Probino coss. ab Arcadio atque Honorio sancita exprimitur in illa verba: Nemo militantium fiat susceptor defensorve causarum, nec ad cognitionem alieni jurgii suffragator, etc. Quam vero conveniunt hae voces, actu negotiorum forensium cum lege 3 de Commeatu, iisdem coss. atque ab iisdem principibus data, ubi legimus: Hi qui vacationem temporariam . . . . impetrarint, nihil sibi necessitatis usurpent, nullorum actibus misceantur, etc.: item cum seq. 15 et 17 de Re militari; quarum in priore quae Arcadium IV, Honorium III coss. praefert, sic habetur: Si quis posthac militem in privato negotio repertus fuerit retinere, etc.; in posteriore autem quae Honor. IV et Eutych. coss., ita scriptum est: Si quis miles . . . repertus fuerit vel sibi vacans, vel alieno negotio contentus, nobis illico nuntietur, etc. Quibus sane militem perinde a domesticis atque exteris arceri negotiis manifestum est. Neque tamen crediderimus Ambrosium respexisse ad eas leges, ut pote multo posteriores hocce tractatu: sed ipsas in aliarum similium quae postea interciderint, confirmationem scriptas arbitramur. Quod etiam colligere licet ex Vegetio lib. II, cap. 19. Caeterum Ambrosius ipsos forenses actus satis proscribit his verbis, ab omni usu negotiationis; cum ea respondeant superioribus illis, non te implices negotiis saecularibus, quibus contentiosa quoque fori negotia planum est contineri. De aliis vero negotiationis generibus ejusdem verba non tam rigide atque ad apices exponenda sunt. Constat siquidem non modo presbyteris et diaconis bonorum Ecclesiae solitam committi administrationem; sed et sanctum Felicem omnibus pro Christo facultatibus exutum tria, ut scribit Paulinus, agri jugera conduxisse, unde suae nec non aliorum seipso pauperiorum vitae consuleret: praeterea can. 3 synodi IV Carthag. praecipitur ut clerici victum vestitumque sibi comparent, vel artificioli vel agriculturae beneficio. Quae omnia perfici sine quadam negotiatione non poterant. Videsis hac de re Sozom. lib. III, cap. 17, edit. Vales.; Decr. dist. 88 et 89; Godefridum ad legem 6 imperatorum Arcadii et Honorii supra indicatam; Spencaeum lib. II Digress. cap. 15; Ren. a Valle in Hipparcho sive lib. de Relig. negot., Thaumassinum atque alios. Stipendium ad significandam pensionem viris ecclesiasticis ad victum atque vestitum praeberi solitam e castris translatum; quando non solum Ambrosium hic, Augustinum Serm. 19 de verbis Domini. Hincmarum de Archid. et presbyt. eo usos reperias: verum etiam conc. Carth. IV, can. 18; Agath. can. 36; Aquisgr. cap. 119, et alia non pauca. Cic. Offic. lib. I, pag. 360, lin. 20: Vacandum autem est omni animi perturbatione, etc. Item pag. 363, lin. 17: Atque etiam in rebus prosperis et ad voluntatem nostram fluentibus, etc. Cic. Offic. lib. I, pag. 360, lin. 45: Capescentibus autem rempublicam nihilominus quam philosophis, etc. Item pag. 362, lin. 34: Omnino qui reip. profuturi sunt, etc. Hic Rom. edit. jugulaverat voculam quia, et pro quaerimus, posuerat quaeramus; quod videlicet sensum quodammodo suspensum efficiat antiqua lectio: verum eamdem cum aliae edit. ac mss. omnes exhibeant, nobis visa est in integrum restituenda. Quare periodum ita interpreteris, ut ejus pars ultima sit, ne forte aggrediamur, etc., quae verba tantumdem valent, ac si scriberetur, caveamus ne aggrediamur, etc. Ibid., pag. 361, lin. 3: Ad rem gerendam autem qui accedit, caveat ne id modo consideret, etc. Ibid., lin. 4: In quo ipso considerandum est, etc. Ibid., lin. 6: In omnibus autem negotiis, etc. Item lin. 47: Fortis vero animi et constantis est non perturbari, etc. Cic. lib. 1: Offic. pag. 362. lin. 1: Nec committere ut aliquando dicendum sit: Non putaram. In edit. Ben. numerum 189 sequuntur numeri 200, 201, etc., evidenti mendo.[ EDD.] Tres mss., perturbatur cogitationibus. Cod. Fisc., Nudus egressus sum de utero matris meae. Benign. et alii nonnulli, inexplebili praelio: Fisc., insuperabili. Cic. Offic. lib. 1, pag. 360, lin. 15: Quamobrem et haec vitanda sunt, et pecuniae, etc. Eodem sensu Polybius lib. X Histor.: Καὶ πολλοὶ δή τινες κατορθώσαντες τὰς ἐπιβολὰς . . . . οὐ μόνον ἐξέπεσον, ἀλλὰ τοῖς ὅλοις ἐσφάλησαν. Exemplum ejus rei ipsemet suggerit lib. V. In Xenoeta Antiochi praefecto Molonis perduellis arte ad internecionem deleto. Alia suppeditant Justinus lib. I in Cyro Tomyris astutia profligato, atque truncato; Corn. Tacitus libro I Annalium in Armenio Germanorum duce a Caecina Germanici legato, et alii in aliis. Quae quidem haud annotaremus, nisi Christanorum, qui patrum memoria Turcas apud Erlam in Hungaria fusos ac stratos aviditate praedae in se revocarunt, lugenda simul et erubescenda clades admoneret imperatores nostros alieno damno nihilo fieri cautiores. Prudenter ergo rex Israel l. IV Reg. c. 8, ne sibi praedae occasione fraus strueretur, prospiciebat. Similiter etiam Romani obser vatione illius moris de quo Polybius l. X, jam allegato. Cic. Offic. lib. I, pag. 359, lin. 46: Facillime autem ad res injustas, etc. Item pag. 360, lin 18: Cavenda est etiam gloriae cupiditas, etc. Ita mss. fere ad unum: edit. vero, Numquid avaritia, census, aut voluptatis, etc. Mss. aliquot, Sed sibi consistunt; Benig., Sed sibi contra sistunt: quae lectio, si vox sibi dispungeretur, non displiceret. Cic. Offic. lib. I, pag, 361, lin. 7: Sed cum plerique arbitrentur res bellicas majores esse, etc. Mss. aliquot, praeliatorum fortitudinem. Vet. edit. ac mss. non pauci, surgeret praelium. Rom. edit. sola, virtutem magnam fecit in praelio. Edit. Gill. ac Rom. cum mss. aliquot, se prorupit: melius aliae cum mss. pluribus ac potioribus, se proripuit. Rursus vero ubi ant. edit. et plures mss., interficiebat bestiam; elegantius edit. Rom. atque alii mss. licet pauciores, interficiebat, donec pervenit (Rom. edit., perveniret) ad bestiam. Quomodo inermem, qui gladio armatus utraque manu hostes interficiebat? Sed hoc ad abjectum clypeum referendum est, juxta illud Ciceronis orat. pro Cecina, pag. 45: Arma esse suis nominibus alia ad legendum, alia ad nocendum: quae qui non habuerint eos inermes fuisse, etc. Sic edit. Gill. et Amerb. in marg. cum mss. longe plurimis: aliae vero cum mss. nonnullis omittunt, Lysiae filius; quod videlicet contrarium Scripturae auctoritati videatur. Sed hoc loco filius idem est ac pupillus sive alumnus; creditus enim a patre fuerat Lysiae fidei et quasi tutelae hic Antiochus. Erasm. ac seq. edit. cum mss. duobus, gloriosiorem triumphis mortem. Non pigeat conferre hanc narrationem de martyrio fratrum Machabaeorum cum eorumdem historia lib. II de Jacob et Vita beata cap 11, latius exposita, nec non cum illis cap. seq. num. 53, verbis: Quae cithara dulciores ederet cantus, etc.; videbisque alteram alteri exemplaris loco fuisse propositam. Infantes intelligit a bimatu et infra Herodis jussu trucidatos, quos Ecclesiae traditio semper numeravit inter martyres. Non incongruum scilicet esse creditum est, ut quibus ad peccati debitum aliena voluntas suffecerat, eis etiam sufficeret ad gloriae meritum aliena, id est, Christi voluntas, et parentum dolor: Quando Rachel ploravit filios suos, ut lacrymis ablutos suis pro Christo offerret infantes, ut Ambrosius ipse loquitur epist. ad Horontianum, olim in vet. edit. 39, quam inde avulsam Rom. edit. inter Enarrationes in Genesim collocarunt. Habuerunt varii SS. Patres sermones in natalem SS. Innocentium, maxime vero Augustinus atque Bernardus; quos consule. Ita vet. edit. quibus consentiunt omnes mss. nisi quod unus e Vat. et decem e Gall. habent Dominici corporis et sanguinis consecrationem. At Rom. edit. ab omnibus et scriptis et excusis Ambr. cod. discedens pro consecrationem reposuit dispensationem. Ex qua mutatione causam legitimam habere se sibi visi sunt heterodoxorum non pauci, ut corruptionem ac malam editorum fidem clamarent invidiosissime. Sed non satis consulta isthaec accusatio; meminisse enim ipsos oportuerat Hospinianum lib. V. Hist. Sacram. cap. 6, non editioni Rom. quae jam multis ab annis vulgata fuerat, verum Eutropio corruptionem hanc attribuere. Nec forte vacat etiam temeritate haec ipsa Hospiniani in simulatio. Etenim non solum in vita beati Sixti apud Lipomanum, Venetae edit. an. 1554, verum etiam in vita sancti Laurentii, ut habetur in legenda Lombardica Jac. Genuensis excusa Nuremburgi an. 1487, legimus Dominici sanguinis dispensationem: quod quidem haud levi indicio est, alicubi exstare exemplar aliquod, in quo sic legatur. Verumtamen antiquiori atque genuinae, minimeque, ut cum card. Bona dicamus, formidandae lectioni standum est. Enimvero sumitur consecratio vel pro ipso consecrandi actu, vel pro ejusdem effectu, id est, jam peracta consecratione, quorum neutrum a sensu catholico abhorret. Nam si placeat prima ratio, quid mirum Diacono consecrationem attribui, cum Guerricus abbas serm. 5, de Purif., etiam populum asserat consecrare? Sane diacono competit non tamquam uni e fidelium conventu, sed tamquam primario consecrantis sacerdotis ministro illius actioni cooperari per modum cujusdam, ut sic loquamur, concelebrationis: quo spectat synodi Rom. can. 3, ad episcop. Gall., apud Sirmond. tom. I Conc. Gall. Et hoc sensu accipiendos putamus locos duos, alterum Petri Blesensis epist. 123 ad episc. Londin., alterum Petri Cant. lib. de Verbo Mirif. cap. 41, quorum utrumque Hallerius lib. III Hierar. pag. 375, de sola dispensatione, priorem vero de sola praesentia Cardin. Bona lib. I Rer. Liturg. cap. 25, num. 4, interpretatur, quos consule, sicut et Menardum nostrum in Sacrament. S. Gregorii. Porro secunda consecrationis acceptio, nimirum pro rei consecratae distributione, omni prorsus caret offendiculo, maximeque nobis arridet: tum quia vox commisisti aliquid jam perfectum signat, et aliae illae consummandorum consortium sacramentorum, pulchre ad eamdem dispensationem referuntur: tum quia proprium Diaconorum officium erat plebi Dominicum sanguinem administrare, quemadmodum Conc. Aquisgr. cap. 7: Nam sicut in sacerdote, inquit, consecratio, ita in ministro dispensatio sacramenti est. Ille oblata sanctificat, hic sanctificata dispensat. Quae verba etiam reperire est apud Isidorum lib. II Off. Eccl. cap. 8, et veterem auctorem qui Hieronymi titulum falso praefert. Coactior autem haec ei non videbitur explicatio, qui cum Ant. Godello Historiae Eccl. tom. I, pag. 579, perpenderit in ipso missae sacrificio dum in calice particula hostiae sacrae immittitur, consecrationem sumi pro re consecrata. Huc adde quod ait cardinalis Bona loco laudato, dici diaconum consecrare, quatenus sanguinem dispensat, qui est consecratio et sanctificatio nostra, et fons atque essentia omnis sanctificationis. Apage ergo vanum quorumdam cum Hospiniano commentum, qui loco citato et lib. I ejusdem Hist. Sacr. cap. 23, ex his Ambrosii verbis exprimere conatur licuisse olim diaconis in sacerdotum absentia eucharistam conficere. Nam praeterquam quod in mss. plusquam 24, et in omnibus scriptoribus a quibus hic idem locus citatur, corporis Dominici omittitur mentio; ipsemet sanctus Levita non sacrificantem, sed sacrificantis ministrum se profitetur, nec de sacerdotis absentia loquitur, sed de consortio. Quapropter sicubi diaconos alio sensu legimus consecrasse, id superbae ac temerariae ascribendum est usurpationi. Omnes edit. et mss. aliquot, Inter sacerdotem, etc. At plures mss. omittunt inter. Cum autem per sacerdotem episcopus intelligatur, et per levitam diaconus (nam ut postea Syn. Aquisgr. cap. 7, ex lib. II Constit. Apost. cap. 25, et epist. 85 sancti Hieron. definivit: Diaconorum ordo a tribu Levi accepit exordium) apte asseritur inter utrumque tridui interstitium convenire; sunt enim tres in hierarchia distincti gradus, episcopi, presbyteri ac diaconi, ut Patres Tridentini majorum traditioni adhaerentes, confirmarunt. Alter qui fecisset, id est, Orestes qui matrem Clytemnestram in ultionem occisi ab ea patris Agamemnonis interemerat. Alter qui adjuvisset, Pylades nimirum ejusdem Orestis cognatus atque amicus adeo fidelis, ut uterque pro verae amicitiae forma fuerit habitus. Hic autem locus desumptus translatusque est, non ex Euripidis Iphigenia in Tauris, ut in margine notavit Rom. edit., sed ex Cicer. lib. V de Fin. Bon. et Mal. pag. 109, et Dial. de Amic. pag. 422, ubi hos plausus in M. Pacuvii tragoedia excitatos narrat. Cic. Offic. lib. I, pag. 363, lin. 30: Cavendum est ne assentatoribus patefiaciamus aures, nec adulari nos sinamus, etc. Ibid., lin. 44: Sequitur ut de illa reliqua parte honestatis dicendum sit, in qua verecundia, etc. Cic. Offic. lib. I, p. 368, lin. 5: Est igitur adolescentis majores natu, etc. Item lib. II, pag. 380, lin. 38: Facillime autem, et in optimam partem cognoscuntur adolescentes, etc. Cic. Offic. lib. I, pag. 365, lin. 42: Altera autem quae proprie singulis est attributa; ut enim in corporibus, etc. Edit. et mss. non pauci coram rege: alii vero non pauciores, sed iidem antiquiores, contra regem, id est, ex adverso regis. Cic. Offic. lib. I, pag. 366, lin. 16: Admodum autem tuenda sunt sua cuique, etc. Et infra, lin. 40: Suum igitur quisque noscat ingenium, etc. Item pag. 367, lin. 30: In qua deliberatione ad suam cujusque naturam, consilium est omne revocandum, etc. Pauci mss. et vet. edit., Non solum noverit, etc. Quamvis hic nulla fiat mentio acolythi et ostiarii, minime tamen hinc sequitur eorum ordines in Ecclesia tum temporis non exstitisse, cum illi quatuor qui recensentur, tantum exempli causa memorentur. Quod autem cum lectore atque exorcista numerantur psalmista et sacrarii custos, quorum apud nos jam nulli sunt ordines; hoc inde putamus factum quod cum minores illi clericatus ecclesiasticae tantum institutionis sint, pro variis necessitatibus modo aucti, modo imminuti ab Ecclesia reperiuntur. De psalmista quidem sive cantore loquitur conc. Carthag. III, can. 21; item IV, can. 10; Gregorius magnus lib. XI, 54; Ordo Rom. et alii: de custode vero sacrarii atque ipsius officio dicemus ad caput hujus libri L. Observa interim non omnes omnibus, sed singulis singulos ordines tribui solitos: nec non in episcopi positum fuisse arbitrio quem cui ordini destinaret. Ita mss. melioris notae: alii vero et edit., majore implet gratia, parum admodum diverso sensu. Cic. Offic. Lib. I, pag. 367, lin. 5: Quorum vero patres aut majores aliqua gloria praestiterunt, eorum plerique in hoc genere, etc. Patris, spiritalis scilicet, id est, institutoris ac magistri: aut si contenderis patrem naturalem intelligendum, minime sane repugnabimus, modo intellexeris de patre in minoribus tantum gradibus constituto, et eatenus de initiato majoribus, quatenus eos liberos ante ordinationem suam sustulerit. Etenim ab hoc ultimo necessarie servandam continentiam Ambrosium nostrum docuisse postea suo loco evidentissime ostendemus. Cic. Offic. lib. I, pag. 363, lin. 47: Hoc loco continetur id quod dici Latine decorum potest, etc. Ibid., pag. 364, lin. 10: Ut enim venustas et pulchritudo corporis secerni non potest a valetudine, etc. Mss. aliquot, in virtute propositi nostri; at commodius in aliis, nec non in edit. deest, in virtute. Edit. et quidam mss., Quod Graece dicitur. Rom. edit., in habitu ordinato: caeterae non modo cum mss. sed etiam cum vulgata vers. in habitu ornato ex Graeco scilicet, ἐν καταστολῆ κοσμίω. Rursus vero eadem edit. Rom. pro eo quod aliae, ac mss. plures habent, cum bona conversatione reposuit cum nonnullis, per bonam conversationem, respiciens scilicet ad illud Apostoli ex loco citato, ἀλλὰ (ὁ πρέπει γυναιξὶν ἐπαγγειλλομέναις θεοσέβειαν) δι ἔργων ἀγαθῶν promittentes pietatem per bona opera: ubi Ambrosius pietatem etiam mutavit in castitatem. Cic. Offic. lib. I, pag. 364, lin. 13: Est autem ejus descriptio duplex. Nam et generale quoddam decorum, etc. Ibid., lin. 15: Decorum id esse quod consentaneum sit hominis excellentiae, etc. Item infra lin. 40: Officium autem quod ab eo ducitur, hanc primum, etc. Ibid., pag. 367, lin. 31: Nam cum in omnibus quae aguntur, etc. Omnes edit., nos docet quod vir, etc., sed contra mss. auctoritatem, quibus etiam suffragatur textus Apostolicus, διδάσκει ὑμᾶς ὅτι ἀνὴρ, etc. non veroδιδάσκει ἡμᾶς, etc. Nonnulli mss. et vet. edit., Habes hunc decorem generalem. Cic. Offic. lib. I, pag. 364, lin. 33: Sic hoc decorum quod elucet in vita, movet, etc. Ibid., pag. 370, lin. 3: Maximeque curandum, eos quibuscum sermonem conferimus et vereri et diligere videamur. Ibid., pag. 364, lin. 35: Adhibenda est igitur quaedam reverentia adversus homines, etc. Cic. Offiic. lib. I, p. 364, lin. 44: Neque enim solum corporis . . . . . sed multo etiam magis animi, etc. Mss. aliquot, vi quadam serpente. Omnes edit. ac mss. aliquot, ut bonae dominatrici; alii plures potioresque, ut bonae domitrici. Aptius id quidem; refertur enim ad superiora, quae appetitum refrenet, etc. Cic. Offic. lib. I, pag. 364, lin. 48: Omnis autem actio vacare debet temeritate et negligentia, etc. Cic. lib, I, Offic., lin. I: Efficiendum autem est ut appetitus rationi obediant, etc. Ibid., pag. 365, lin. 6: A quibus non modo animi perturbantur, sed etiam corpora. Licet ora ipsa cernere, etc. Ibid., lin. 11: Neque enim ita generati . . . . sed ad severitatem potius. etc. Ibid., pag. 370, lin. 12: Rectum est autem etiam in illis contentionibus quae cum inimicissimis fiunt, etc. In superior. edit. hoc erat initium cap. 48, sed incommode. Mss. aliquot, conviciator iniquus; unus conviciator iniquitatis: alii non pauci, conviciatur iniquitas; aliqui et edit. Amerb., conviciatur iniquitate; nonnulli, ac Eras. et Gill., conviciatur, inquietat; duo, conviciatur, iniquitates incitat; caeteri denique atque edit. Rom., conviciatur, inequitat: quod verbum a scribis minime intellectum tantam peperit diversitatem; cum hic inequitat, nihil aliud sit, quam veluti calcaribus incitat exagitatque. Cod. Big., Sciens me non egisse quae objiciat, non sum tantus, . . . ; etiamsi mei objecti alienum noverim. Mss. nonnulli, injecti pudoris notam. Edit. et pauci mss., influat ille conviciis; alii mss. longe plurimi . . . . . . . convicium. Rursus vero ubi edit. et mss. plerique, nihil respondeo; mss. nonnulli habent, nihil rependo. Duo mss., et benedicimus; persecutionem patimur, et sustinemus. Ms. unus, quia maledictio illa. Duo mss. Dominus benedictionem pro maledicto hoc. Ita mss. plures ac probatiores: alii nonnulli, atque edit. Sed vincebat spiritu quasi, etc. Thuan. cod. ac tres alii, hic imago, veritas in coelestibus. Verum alia lectio non solum multo pluribus mss. omnibusque edit. nititur, verum etiam consensione alterius loci ex Expos. psal. XXXVIII, num. 25, ubi haec eadem verba sine ulla diversitate legere est. Porro Edm. Albertinus lib. II. cap. 2, pag. 505, his Ambrosii verbis, imago in Evangelio, et nunc in imagine, etc., hunc sensum affingit, quasi neget Vir sanctus Christum jam hic offerri, nisi in imagine, cum e contra in coelis offerat se in veritate; atque ita imago et veritas invicem opponantur, ut altera alteram excludat. Verum nisi partium studio occaecatus esset, pervidisset utique Christum non alia de causa in imagine offerri dictum, nisi quia offertur quasi homo, quasi passionem recipiens. Quapropter ut clare sancti Doctoris mens pateat, advertendum est his verbis, Hic umbra, hic imago, etc.; Ecclesiam ab eo sic describi, ut sit status quidam medius inter Synagogam et coelum; quod videlicet in illa fuerit sola umbra, in hoc autem sola veritas: at in Ecclesia utraque res simul conjuncta. Et certe adeo verum est ab Ambrosio veritatem cum imagine in Evangelico foedere copulatam significari, ut eas sejungere non potuerit, quin ipsiusmet cruenti sacrificii, atque adeo Dominicae incarnationis veritatem funditus everteret; cum haec mysteria ex mente ipsius non ad Synagogam, neque ad coelum referri queant, sed ad Ecclesiam. Sed ipse Ambrosius mentem suam loco citato Expos. psal. XXXVIII, tam claris verbis expromit, ut nullam cavillis relinquat ansam. Videmus nunc, inquit, per imaginem bona, et tenemus imaginis bona. Vidimus Principem sacerdotum ad nos venientem, vidimus et audivimus offerentem pro nobis sanguinem suum. Sequimur, ut possumus . . . quia etsi nunc Christus non videtur offerre, tamen ipse offertur in terris, quando Christi corpus offertur, etc. Ms. Thuan., Hic ergo in imagine videmur. Mss. aliquot, quo aggerare; quidam, augere possit. Edit. ac pauci mss. merces congerat. Ms. unus, in se vindices amor negotiationis excitet. Mss. nonnulli, naufragium patiens mare; unus mortem incidat. Quidam mss. et edit., dilapidat haeres luxuriosus. Nonnulli mss., partitae acquirit haereditatis. Rom. edit. sola, Quid ergo telam araneae texis? Confer, si lubet, quae hic dicuntur cum iis quae tom. I, lib. IV de Interpell. num. 24, et Expos. in Psal. XXXVIII, num. 27. Sed praeter hos duos locos ad quos hic respexisse Ambrosium ipsa res loquitur, alibi quoque non semel ut puta lib. VI Hexaem. cap. 9, num. 57, et Serm. 10, Expos. in psal. CXVIII, num. 25, meminit imaginum imperatoriarum. Neque mirum id quidem; certum enim est non alio honoris genere Romanos principes ambitiosius coli solitos. Namque ut omittamus imagunculas illas, quas privatim nonnulli secum ferebant, et quibus depromptis, eos qui sibi mali quidpiam minitarentur, absterrebant, ut Corn. Tacitus lib. III Annal. auctor est; iisdem imperatoribus maxime postquam recens proclamati fuerant, aut insignem aliquam victoriam adepti, statuas aureas, argenteas, aut ex alia pretiosa materia, non modo in earum urbium ubi erat imperii sedes, privatis ac publicis aedibus erigi, verum etiam ad remotiores provincias mitti consuesse ex multis veterum monumentis colligere est. Videsis Zosimi Hist. lib. IV, Libanii epist. 841, ad Sever., et quae nos superiori tomo pag. 1095 annotavimus. Cod. Big., et attollere in imaginem Christi. Mss. duo, aeternae possessionis consortio: sed minus commode. Hanc eamdem interpretationem habes tomo I, col. 210, num. 11, et fusius col. 1056, num. 4. Mss. aliquot, sed etiam infidelium, id est, eorum qui foris sunt. Cic. Offic. lib. I, pag. 368, lin. 8: Maxime autem haec aetas a libidinibus, etc. Ob verba autem Ambrosiana Madeburgenses Cent. IV, cap. 10, Doctorem nostrum insimularunt, quod secundas nuptias videatur damnare. Sed illa vel de quibuslibet christianis dicta putaverunt, et sic auctoris mentem non pervidere: vel de solis clericis acceperunt, ut re vera accipienda sunt, atque ita non in unum Ambrosium, sed in Ecclesiam universam recidit ea criminatio. Siquidem digamiae impedimentum ad sacros ordines antiquissimum est omnium, ut pote in ipsis Apostoli ad Timotheum ac Titum praeceptis stabilitum. At enim mirum profecto videatur illud ita intelligi non tantum ab heterodoxis, sed quibusdam etiam catholicis, quasi nihil aliud sacris ministris interdicatur, nisi plurimarum eodem tempore uxorum usus. Quasi vero in Ecclesia umquam vel ipsis laicis permissa fuerit hujusmodi polygamia? Sed non est immorandum in eo errore refutando, qui tota Ecclesiasticae traditionis serie invictissime profligatur. Est autem aliud quod doctores antiquos in opiniones diversas scidit, nimirum utrum qui aliam conjugem ante baptismum, aliam jam baptizatus accepisset, digamiae lege teneretur. Affirmat hic et epist. ad Vercell. Ambrosius; Hieronymus vero lib. I in Jovin., epist. 83, ad Ocean., et in cap. 1 ad Titum negat. Primum secuti sunt fidelissimus ejus discipulus Augustinus lib. de Bono conjug. cap. 18, num. 21; Innoc. I, epist. ad Maced., quae in codice canonum Quenellii cura edito exhibetur; et Leo etiam I, duabus epist. quarum altera est ad Anast. Thessal. episc., altera ad episc. Metropol. per Illyr. Quae quidem horum summorum pontificum definitio in Ecclesia occidentali apud omnes (si unum aut alterum excipias) deinceps obtinuit. Sunt autem viri eruditi qui apud orientalem Hieronymi valuisse sententiam autument, ducti potissimum annotationibus Zonarae ac Balsamonis in can. 17 apostolorum, quem ipsum aperte Hieronymo favere existimant. Verumtamen idem ille canon nullam conjugii ante susceptum baptisma initi facit mentionem. Et ut demus eorumdem auctorum, qui etiam non de conjugio, sed de peccatis regenerationis sacramentum antecedentibus loquuntur, eam quae ipsis tribuitur, mentem esse; tamen quid ipsi sentiant, non quid universa orientis Ecclesia, eos testari contendemus. Quis enim credat memoratum Doctorem si tot auxiliaribus copiis fuisset succinctus, adeo timide in priore adversus Rufinum Apologia responsurum, ut cum ad Oceanum adversam sententiam Cainitarum haeresi tantum non accenseret, in allegato opere animos demittens ita scriberet: Sed interrogati a fratribus quid nobis videretur, respondimus, nulli praejudicantes sequi quod velit, nec alterius decretum nostra sententia subvertentes. Neque vero cum omnem mundum plenum esse hujusmodi ordinationibus prius asseverasset, hic verba sua ad sacerdotes nonnullos restringeret. Nihil autem agit Franciscus a Messana, dum hoc Ambrosii atque Hieronymi dissidium metaphysicis quibusdam distinctionibus nititur conciliare; non enim argutiis tam manifesta tollitur discrepantia. Caeterum haud facile alium in Patribus Ambrosio vetustiorem qui de hac digamia scripserit, invenimus. Nam quo jure ad Tertullianum revocaverit Spencaeus hanc quaestionem, non satis constat, cum e contrario digamiam ex marito ante baptismum contractam viduis obesse noluerit idem ille Pater Lib. de Monogamia cap. 11. Ambrosianus hic locus pro clericali continentia tam clarus tamque apertus est, ut Centuriatores iisdem Cent. et cap. supra cit. ad solitas artes confugere coacti fuerint, id est, auctorem ipsum in falsi dogmatis crimen vocare. Atqui hoc loco non legislatorem agit sanctus Praesul, qui novum clericorum cervicibus jugum imponat: sed receptae atque inolitae consuetudini praebet testimonium. Enim vero quam universalis illa fuerit quamque firma vel hoc satis indicat, quod non nisi in abditioribus locis, quo solent vitia quaerere perfugium, invenirentur, qui institutum illud violare attentarent. Accedit praeterea quod isti non ullam novi foederis auctoritatem, non cujusquam concilii canonem, non usum quarumdam Ecclesiarum in defensionem afferebant suam: sed tantum veteris Testamenti morem. Hoc autem incontinentium clericorum integumentum egregie discutit sanctus Doctor. Confer etiam quae idem super hoc ipso argumento disputat epist. ad Vercellenses. Edit. cum. mss. aliquot, laudes pro aliis ministrare. Melius in aliis pluribus potioribusque omittitur praepositio. Et post duos versus ubi vet. edit. cum mss. omnibus, Ecce eligo levitas, etc., sola Rom. edit., Ecce tuli ego levitas in medio filiorum Israel: redemptiones eorum erunt, et erunt mihi levitae. Mihi enim ex quo die percussi primogenitum in terra Aegypti, sanctificavi omne primogenitum in omni Israel. Nobiscum autem satis consentiunt paginae sacrae, nisi quod ultimam partem quam contractam exhibet Ambrosius, illae paulo fusius dilatant in haec verba: Mihi enim omne primogenitum. In qua die percussi omne primogenitum in terra Aegypti, sanctificavi mihi omne primogenitum in Israel. Erasm. in marg. et Gill. in corp. cum mss. nonnullis, vasa ejus, altare, et super; Rom. edit., vasa ejus, et super. Duo mss., ut bono levitae servaretur mysterium fidei suae tegmine, unus, et boni levitae . . . . servaverunt et tegmina: reliqui nobiscum faciunt exceptis paucis illisque junioris manus, qui cum edit. legunt, Et boni levitae . . . . sub hoc tegmine. Mss. non pauci, ut excubias populo deferas. Cic. lib. I Offic., pag. 372, lin. 22: Nam cum omnis honestas . . . . Placet igitur aptiora esse naturae ea officia quae ex communitate, etc. Culpat autem philosophos Ambrosius noster, quod justitiam quae ad communitatem societatemque hominum refertur, anteposuerint sapientiae; cum hujus initium sive pars prima ad fidem divinumque cultum pertineat. Verumtamen hoc loco S. Ambrosius nequaquam videtur Ciceronis doctrinam satis expendisse. Hic enim illi soli prudentiae, quam Graeci φρόνησιν dicunt, justitiam praefert, non vero illi principi omnium virtutum, quam σοφίαν Graeci vocant: quae rerum est divinarum atque humanarum scientia, in qua continetur Deorum et hominum communitas, et societas inter ipsos. Ubi vides divinitatis cognitionem, ac religionis officia sapientiae ab Oratore accenseri. Quod porro illam φρόνησιη jubet postponi justitiae, non mirum id cuiquam videatur; cum ad hanc etiam referat cultum divinum, etc. Et sane ipsemet Ambrosius supra cap. 27, pietatem in Deum justitiae subjicit. Quod autem prudentiae dignitatem supra justitiam ex eo extollit, quod hujus illa sit fundamentum, fundamentum autem Christus, pie et christiane id quidem; non absurde tamen Tullius pag. 372, lin. 30 et seq., societatem omnibus officiis antecellere ita colligit: etenim, inquit, cognitionem prudentiamque sequitur considerata actio; ita fit ut considerate agere pluris sit, quam cogitare prudenter. Sed facile conciliabitur illud dissidium, si dixerimus originis ac necessitatis in prudentia, in justitia vero dignitatis ac utilitatis esse praestantiam. Mss. aliquot, sed commutavimus superiorem ordinem, quem, etc. Minus commode. At continuo post ubi edit. cum paucis mss., fundamentum sit, justitia opus sit, quod, etc.; alii partim, fundamentum sit, justitiae opus sit, quod, etc.; partim, fundamentum sit justitiae, opus sit; tria, et opus sit quod, etc. Era. et seq. edit. cum paucis mss., quae est sapientia. Cic. Offic. lib. I, pag. 373: In ipsa autem communitate sunt gradus officiorum . . . . ut prima Diis immortalibus, etc. Ibid., pag. 354, lin. 41: Sed incidunt saepe tempora, cum ea quae maxime, etc. Cic. Offic. lib. I, lin. 47: Potest etiam accidere promissum aliquod, etc. Ultimae edit. Paris., quidquid petitura esset. Jam dixerat supra, cap. 44, sanctus Ambrosius, alius sacrario opportunior: quae verba magnis viris qui vel non legerant hunc locum, vel se legisse non meminerant, haud parum negotii facessivere. Nonnulli secretarii custodiam rati sunt illis etiam quandoque demandatam, qui nullum ordinem ne minorem quidem accepissent: quidam vero etsi ordinis alicujus ab aliis distincti nomen non esse arbitrarentur, hoc tamen officium hypodiaconis aut ostiariis committi solitum contenderunt. Cum autem sacrarii nomine secretarium seu sacristia, et sanctuarium praecipue intelligantur, essent forte qui objicerent synodi Laodic., can. 20, quo hypodiaconis et eorumdem locorum ingressu et sacrorum vasorum tactu interdicitur. Responderi tamen poterat cum Balsamone ac Zonara, ingressum in sacrarium non nisi cum sacra mysteria illic celebrarentur, tactum vero vasorum initiatorum non nisi cum Christi sanguinem continebant aut in supplicationibus ferebantur, illis prohibitum; si locus hic rem non decideret in eorum gratiam qui sacrarii curam diaconis impositam volunt. Hinc sacrarium idem esse docent atque apud Graecos διακόνικον et σκευοφυλάκιον; licet huic officio non solum diaconos, verum etiam presbyteros et chorepiscopos Constantinopoli praefectos fuisse reperiamus. Sacrarium autem etiam idem erat, quod in orientali Ecclesia martyrium, sive coemeterio accipias extra basilicas posito, ubi martyrum corpora sepulta essent, sive pro ipsis basilicis quae non nisi super martyrum reliquiis aedificabantur, sive pro ipso sanctuario atque adeo sancto altari, sub quo cum sanctorum reconderentur sacri cineres, proprie martyrum confessio atque memoria vocitabatur. Vide plura Hallerium de Eccl. Hierar., cap. de num. Eccles. Ordin.; Morinum de Sacr. Ordin. Exercit. II, cap. 1; cardin. Bonam, lib. I Rer. Liturgic., c. 24; Thaumassinum parte I Discipl. Eccl., lib. I, c. 36; et cl. Cangium verbo Sacrarium. Porro dubium non est quin Sanctus noster provinciam hanc potissimum diaconis commissam voluerit, ut locum sanctum majori auctoritate prohiberent ab injuria, maxime vero a profanis illis conviviis, de quibus nos aliquid lib. de Elia et Jejunio jam attigimus, et forte in posterum, ubi se dederit occasio, non nihil adjiciemus. Cic. lib, I, p. 357, lin. 10: Bene Pericles . . . At enim praetorem, Sophocles, decet non solum manus, sed etiam oculos abstinentes habere. Edit. omnes, veros ejus; mss. e contrario, viros ejus. Potuit quidem fieri ut mss. recentiores antiquum aliquod exemplar secuti sint, in quo i pro e fuerit positum, ut advertimus in Thuaneo plusquam 1000 an. scriptum esse docit, studit, quodlibit, mercidem, et similia; veri tamen similius est viros ejus germanum esse, repositumque ab editoribus viros, ut esset quasi synonymum voci manifestos, cum LXX tantummodo habeant Δότε Λευὶ δήλους αὐτοῦ, καὶ ἀλήθειαν, etc. Sed fallacem esse eam conjecturam vel hinc intelligas, quod cum sanctus Ambrosius, lib. de Benedict. Patriarch., cap. 3, tantum posuerit, Date Levi sortem suffragii sui et veritatem, etc., hinc conjecerit Flam. Nobilius S. Doctorem legisse κλήρους, loco δήλους; cum tamen eum utrumque legisse hic locus demonstret. Textus autem Hebraicus praefert, Perfectiones et illuminationes tuae viro pio tuo. Vulg.: Perfectio tua et doctrina tua viro sancto tuo. Chald. paraph.: Perfectione et lumine induisti virum, qui inventus est sanctus coram te. Cic., lib. I Offic., p. 372, lin. 20: Eorum autem ipsorum quae honesta sunt, etc. Ita mss. complures, quibus etiam edit. accedunt, nisi quod secunda parte nonnihil immutata praeferunt, et incensum ponat. Codex autem Thuan. et alii aliquot bonae antiquitatis, manifeste justitias Dei incensum imponat. Neque id pessime, si tamen hoc modo interpreteris: Si quis remota dissimulatione justitias Dei pro incenso vel tamquam incensum quoddam offerat. Iterum vero mss. plures et antiquiores post verbum inveniat finiunt primum librum: alii autem atque edit. addunt, apud eum; cod. Big., apud Deum qui vivit et regnat; quatuor mss., apud te qui vivis et regnas, etc. Cic. Offic., lib. II, p. 373, lin. 45: Quemadmodum officia ducerentur ab honestate . . . explicatum arbitror libro superiore. Ultimae edit. Paris., honestati arbitrabamur; positam esse minime dubitabamus. Edit. et quidam mss., tuba canendo; alii, tuba canentes. Edit., aestimanda relinqueretur; mss., aestimandum relinqueretur: supple, negotium. Quae de variis philosophorum opinionibus circa naturalem beatitudinem hic referuntur, ea desumpta sunt a Cicerone, non quidem ex Officiorum, sed ex aliis ejusdem philosophicis libris, puta ex iis qui supersunt Academ. quaest. e quinque libris lib. de Finibus bon. et mal. ac potissimum e quinto, nec non e libris totidem Tuscul. quaest., et maxime etiam ex ultimo: ubi tantam locutionum, doctrinae, atque in multis ipsius ordinis consensionem cum eis quae hoc et proximis duobus capitibus traduntur, advertere est; ut non sit dubium quin eo respexerit sanctus Ambrosius. Voluptatem hanc non tam corpoream quam spiritalem intelligi debere, sunt qui contendant: qua de re satis diximus ad cap. 13, num. 50. Edit. ac pauci mss., corporis voluptatibus atque externis bonis: alii nonnulli, corporis egregiis voluptatibus, etc. Sed Thuan., duo Vatic., totidem Laudun. et alii aliquot, corporis, atque externis bonis. Optime, siquidem vox corporis congruit cum bonis; ut infra clarius exprimitur. Et post duos versus ubi edit., vitam beatam in cognitione; unus ms., in conjunctione, etc.; omnes alii legunt vitam aeternam, etc. Idque ita legendum esse declarant quae continuo post adducuntur Scripturae testimonia, tum quod infra dicitur, Habet ergo vitam aeternam fides. Porro ex tota serie facile intelligas non hic agi de illa aeterna vita, quae resurrectionem secutura est, sed quae per hanc etiam lucis usuram a justis vivitur; ac proinde vitam aeternam appellari eam quae sit beata, ut supra sub finem cap. 1 declaratur, proptereaque in sensu non errasse editiones. Ita mss. multo plures potioresque: alii autem atque edit., quae sint in domo . . . Gloria, inquit, et divitiae in domo ejus, etc. Edit. ac mss. aliquot, factis repellit. Tullius in libris de Fin. bon. et mal. nec non in Tuscul. quaest. tam multas opiniones circa naturalem hujus vitae beatitudinem esse agnoscit, ut confusionis vitandae causa cogatur illas ad certum quemdam ordinem atque capita revocare. Sanctus autem Augustinus lib. XIX de Civ. Dei, cap. 1, a Varrone proditum scribit easdem usque ad 288 posse perduci. Adeundum hoc idem caput sicut duo proxime sequentia, ex quibus non parum lucis his quae traduntur ab Ambrosio, adjici potest. Edit. cum uno aut altero mss., despuitur . . . . . demonstrem: alii mss. magno numero et consensu, despuit . . . demonstrat. Non incommode, si modo ista duo verba referas ad Scripturam de qua numero superiori. Edit., post me, abneget semetipsum, tollat; mss., post me, tollat. Mss. nonnulli, vel ad constantiam,. Mss. aliquot, Beati pauperes spiritu; sequenti autem versu edit. solae, et sitiunt justitiam. Mss. quatuor, corporis voluptates, aut externa bona; melius alii, corporis aut externa bona; uti supra, 71. Nonnulli mss., angi dolore, deplorare. Paris. quaedam edit., metu doloris; aliae ac mss., motu doloris. Continuo autem ubi omnes edit. cum duobus omnino mss., metuentem accidere; mss. aliquot, poenae accidere, perperam; alii nonnulli, nec poenae accidere haec. Melius quidem; sed omnium optime Thuan. et alii longe plurimi: Pone accidere, id est, fac, esto, finge: quae verba rhetoricae concessioni inserviunt. Ita mss. summo consensu; edit. vero subdunt, interitum Ammon et Absalon atque infantuli ex ea quae fuit Uriae nati . . . . filiae Thamar. Mss. nonnulli, in domorum incendio: sed cum nullam Jobi domum incendio consumptam in sacris paginis reperiamus, non deerunt forte qui suspectam habeant utramque lectionem. Attamen recte dici potest domus incendium, pro clade illius ac ruina. Ex Ciceronis lib. V de Fin. bon. et mal. sub finem, ubi haec habentur: At enim qua in vita est aliquid mali, ea beata esse non potest. Ne seges quidem igitur spicis uberibus et crebris, si avenam uspiam videris: nec mercatura quaestuosa, si in maximis lucris parum aliquid damni contraxerit. An hoc usquequaque aliter in vita, et non ex maxima parte de tota judicabis? etc. Glarea, terra est arenosa, minutisque scrupis et calculis referta: de qua Virg. lib. II Georg. versu 212: Nec jejuna quidem clivosi glarea ruris Vix humiles apibus casias roremque ministrat. Sic. edit. omnes, ac plerique mss.; alii tamen aliquot partim, beatam conscientiam, partim beatae esse conscientiae. Ubi vero eaedem edit. ac pauci mss., acerbo dolore: alii plures legunt, acervo, partim, beatam conscientiam, partim, beatae esse doloris: commodius vero Thuan. et reliqui, acerbo doloris. Cic. lib. II, pag. 374, lin. 49: Sed jam ad instituta pergamus. Ibid. Quinque igitur rationibus propositis officii persequendi quarum duae ad decus, etc. Ibid., pag. 375, lin. 4: Quod utile appellatur; in quo verbo lapsa consuetudo, etc. Alluditur ad id quod ibidem, pag. 376, lin. 48, dicitur: Atque etiam subjiciunt se homines imperio alterius et potestati, etc. Edit., de quibus dicitur . . . . dum descendo in corruptionem, id est, quis, etc. Sex mss., id est injustis: cui lectioni conjecturae suae calculum adjecit vir non indoctus: alii tamen 28 et omnes edit., id est, injustus. Magis apposite: non enim ad vocem, nobis: sed ad inutilis referenda est vox, injustus: cum id agat hoc loco sanctus Doctor, ut et utile pro justo, et contra inutile pro injusto sumi demonstret. Ita mss. omnes, duobus exceptis, in quibus est aliquid confusionis: edit. vero, quod honestum est, utile et justum esse: et quod utile, honestum et justum: et quod justum, utile et honestum. Cic. lib. II, pag. 375, lin. 18: Deos placatos pietas efficiat et sanctitas, etc. Cic. lib. II, pag. 377, lin. 2: Rerum autem omnium nec aptius est quidquam ad opes tuendas quam diligi, etc. Edit., ac facilitate animi, moderatione praecepti, et affabilitate sermonis, verborumque honore. Cic. lib. II, pag. 378, lin. 24: Sed est alius quidam aditus ad multitudinem, ut in universorum animos tamquam influere, etc. Cic. lib. II, pag. 380, lin. 48: Sed tamen difficile dictu est quantopere conciliet animos hominum, etc. Ibid. lin. 49: Exstant epistolae et Philippi ad Alexandrum . . . quibus praecipiunt ut oratione benigna multitudinis animos, etc. Rom. edit. sola, affabilitatis profuerit. Et infra, a populo Dei illatas, etc. Quidam mss., consilii usus ministerio. Nonnulli mss., absolvebat contumelias. Ult. edit. Paris., quam mitis in sermone. Edit. ac mss. duo, fugitans arrogantiam: alii paulo plures, conventicula fugiens: reliqui maximo numero et auctoritate neque arrogantiam agnoscunt, neque conventicula: sed nec ulli omnino verbum exstitit, quod in editis legitur post, sectator. Mss. nonnulli, faciat exemplis; quidam exemplum. Cic. lib. II, pag. 377, lin. 8: Malus enim custos diuturnitatis metus, etc. Ibid., pag. 378, lin. 13: Certum igitur hoc sit, idque et primum et maxime necessarium familiaritates habere fidas, etc. Ibid., pag. 376, lin. 38: Quaecumque igitur homines, etc. Item pag. 378, lin. 21: Summa igitur et perfecta gloria constat, etc. Ibid., pag. 378, lin. 34: Fides autem ut habeatur, duabus rebus effici potest, etc. Ibid., lin. 39: Justis autem et fidis hominibus id est, bonis . . . Harum igitur duarum ad fidem faciendam justitia plus pollet, etc. Ibid., lin. 46: Sed ne quis sit admiratus cur cum inter omnes philosophos constet . . . . qui unam haberet, etc. Omnes edit. ac pauci mss., in quo occulta sunt Dei; alii sex aut septem, quoniam quae occulta sunt Dei, manifesta facta sunt ei. Caeteri ferme, quoniam quae occulta sunt Deo potent; sed cum verbum, patent, omittatur in antiquissimis, qui sententiam interrogationis forma efferendam non perspexere, de suo quisque quod sensui necessarium visum est, addiderunt. Cic. lib. II, pag. 378, lin. 50: Quamobrem ut vulgus, ita nos hoc loco loquimur, ut alios fortes, etc. Paris. edit. nonnullae, quae eliminandae veritatis causa. Non satis recte. Cic. lib. II, Offic. pag. 378, lin. 41: Harum igitur duarum ad fidem faciendam justitia plus pollet, etc. Edit. cum mss. pauculis, Utiliora (Amerb., utilia) enim vulnera amici, quam alienorum oscula. Mss. vero multo plures ac vetustiores, Utilia . . . quam aliorum oscula. Hunc versiculum, qui habetur apud solos LXX crebro citari ab Ambrosio advertas licet, semper autem illum ita exprimit, ut pro utiliora mss. probatiores exhibeant utilia, ubi subintellige adverbium magis, at vero pro aliorum oscula, quod hic scribitur, nusquam non invenias, voluntaria oscula inimici, ut LXX, nimirum ἐκούσια φιλήματα ἐχθροῦ. Huc usque cap. 9, in vet. edit. protendebatur: quam autem recte, quivis lectorum facile judicabit. Rom. edit. sola, Beatae quae verbum Dei, etc. Sed hic Scripturae sensum, potius quam verba citari manifestum est. In superioribus edit. hinc incipiebat, cap. 11, sed male. Namque hoc et sequens exemplum ad cap. 10 spectare constat: postea vero de tertia illa parte agi, quae capitis 8 initio proposita est. Mss. aliquot, vera se esse annuntiatum. Cic. lib. II, pag. 379, lin. 3. Erat igitur ex tribus, quae ad gloriam pertinent, hoc tertium, etc. Omnes edit., frugalitatis gratia. Elegantius mss. prope ad unum, facilitatis gratia; nam frugalitas in vitae probitate supra continetur, de facilitate vero infra etiam acturus est sanctus Ambrosius. Cic. lib. II Offic., pag. 379, lin. 8: Despiciunt autem eos et contemnunt in quibus nihil virtutis, etc. Ibid., lin. 10: Nam quos improbos, maledicos, etc. Cic. lib. II Offic., lin. 15: Nam et voluptates, blandissimae dominae, etc. Translatum ex illo Virg. Aeneid. IV: Degeneres animos timor arguit . . . . . . . . . Edit. ac pauci mss., libido devinciat. Era. et seq. edit. tantam vultu speciem; Amerb. autem cum mss. ferre omnibus, tanquam vultu speciem. Non incommode. Confer hunc locum cum initio tract. Horatiani de Arte Poet. Cic. lib. II, Offic., pag. 379, lin. 19: Quis non admiretur splendorem pulchritudinemque virtutis, etc. Erasm. et seq. edit. cum mss. quibusdam, invenitur parior. Ita Amerb. et mss. excepto quod nonnulli, veritatem legunt, non virtutem. Cum autem eam sententiam Era. et Gill. resecuissent, illam edit. Rom. restituerat sic immutatam: Et alibi: Sobrietatem enim et prudentiam edocet, justitiam et fortitudinem. Cic. lib. II Offic., pag. 379, lin. 25: Itaque illa tria omnia justitia conficit, etc. Erasm. et seq. edit. ac mss. aliquot, habeat justitiam, induat constantiam. Ibid., lin. 22: Nemo enim justus esse potest, qui mortem, etc. Paris. aliquot edit, Docet igitur omnes; et infra, Illud magis docet, etc. Omnes edit., calculari compendio: contra vero mss., calculari compendia, multo commodius. Cic. lib. I Offic., pag. 378, lin. 26: Quae quidem benevolentia beneficiis capitur maxime. Item pag. 382; lin. I: Nonnumquam tamen est largiendum, etc. Ibid., pag. 383, lin. 12: In illo autem genere largiendi, etc. Multa sunt in Ambrosiano textu quae non perfunctorie, sed attentius videntur observanda; primo enim hinc cognoscitur antiquis illis episcopis haud mediocri curae fuisse, ne quis vel manifesto vel clanculum ac secreto, indigentium necessario ad sustentandam vitam subsidio destitueretur: deinde constitui solitos quibus ea demandaretur provincia, sive illi e sacerdotum numero eligerentur, quod etsi frequentius erat in Ecclesia orientali, tamen in occidentali quoque nonnumquam usu venisse ex hoc et sequenti capite intelligimus: sive assumerentur ex ordine diaconorum, quod fere obtinuisse per occidentem non modo quae sanctus Praesul frequenter hoc in opere de beato Laurentio, nec non et Prudentius in Hymno de eodem martyre tradunt, palam faciunt; verum etiam quod Sulp. Severus in Vita sancti Martini ab eo archidiaconum suum ei muneri praefectum fuisse commemorat. Postremum autem illud est quod hinc advertas, dispensatores illos non pro libito, sed ex episcopi, ad quem omnia referre consueverant, nutu et voluntate cuncta gessisse; ita ut nihil in ejus potestate non esset positum. Et hoc sane oppido quadrat cum apostolorum can. 39, 40 et 41, synodi Laodic. can. 57, et sequentium conc. definitionibus prope innumeris. Cic. lib. I Offic., pag. 378, lin. 14: Propensior benignitas . . . nisi forte erunt digni, etc. Ibid., lin. 25: Atque haec benignitas etiam reip. utilis est, redimi e servitute captos, etc. Hanc Illyrici Thraciaeque populationem Baronius auctor est anno reparatae salutis 387 contigisse. Verum hoc loco non satis cohaerentia loquitur Cardinalis eruditissimus. Etenim si hoc eodem anno conflata et venumdata fuerint ab Ambrosio vasa sacra, necessario hinc eruitur non nisi post memoratum annum hosce libros Officiorum editos esse: cum tamen ipsos toto decennio prius in lucem prodiisse ad annum 377 affirmaverit. Caeterum multo probabilius videtur cladem hanc, cujus hoc loco meminit sanctus Ambrosius, atrocem Valentis imperatoris exitum secutam esse; cum ipsius ducibus Trajano et Sebastiano caesis, omnique adeo exercitu internecione deleto, Gothi aliique barbari, vastato Illyrico usque ad Alpes Julianas ac Venetorum regionem, omnia igne ferroque populati sunt, ut post Ammianum Marc., Socratem, Sozomenum atque Theodoretum Baronius ipse scripto prodidit. Adi etiam cl. v. Hermannum in Ambrosii Vita, lib. II, cap. 12. Cic. lib. II Offic., pag. 382, lin. 15: Liberales autem qui facultatibus aut captos a praedonibus redimunt . . . aut in filiarum collocatione adjuvant, etc. Ibid. pag. 381, lin. 33: Deinceps de beneficentia dicendum: cujus est ratio duplex, etc. Erasm. et seq. edit., Quae operum collatione. Gill. in marg. et Rom. edit. in corpore, per septennium. Sed cum aliae omnes ac mss. praeferant quinquennium, credibile est sanctum Antistitem ita posuisse, quod putaverit populum Aegyptium saltem primis duobus annis victitasse privatis fructibus, antequam eum ad regia horrea confugere fames cogeret. Sane huic sensui videtur favere, quod legitur,καὶ ἐγένετο λιμὸς έν πάση τῆ, γῆ, ἐν δὲ πάση τῆ γῆ Αἰγύπτου ἦσαν ἄρτοι. Licet dissimulandum non sit haberi in mss. nonnullis, οὐκ ἦσαν ἄρτοι, cui etiam concinit Syriaca versio. Sed aliarum omnium, ipsiusque textus hebraici consensus, nec non orationis ipsa series aliam adstruit lectionem. Cic. lib. II Offic., pag. 381, lin. 37: Largitioque quae fit ex re familiari, fontem ipsum benignitatis exhaurit, etc. Cic. lib. II Offic., pag. 382, lin. 7: Quamobrem nec ita claudenda est res familiaris, ut eam benignitas aperire non possit, etc. Mss. aliquot, major aviditas. Petitionis causa veniunt validi. Et continuo post, alii pauci, nisi vacandi habentes. Sic edit. omnes, et major potiorque pars mss. Aliqui tamen: Ab Ecclesia relegatis. Quaeritur autem in prima lectione, quinam sunt illi, ab Ecclesia relegati? Voluerunt nonnulli eos hoc loco intelligendos qui propter fidem ab Ecclesiis suis exsulare coacti essent. Sed numquam tam parce ac tenuiter de his locuturus erat sanctus Doctor. Eos ergo intelligimus qui ab Ecclesiae sacris poenitentiae causa fuerant separati; quibus etsi Ecclesiasticas eleemosynas auferri consuevisse testetur Augustinus, tamen in extrema necessitate christiana liberalitas non deerat. Potest etiam ita explicari, ut ab Ecclesia referatur ad impartiendus, minime vero ad relegatis, id est, exsulibus. Quaedam edit. Paris., imprudentiae locus sit. Non sane properanti oculo transmittenda est laudabilis ea consuetudo, qua prisci illi christiani pecuniam suam oeconomo seu dispensatori Ecclesiae in manus tradebant, ab eodem postea fidelium pauperum gregibus distribuendam. Insignis hac de re locus est in beati Justini Apologia secunda proxime ante finem, cujus verba non pigebit hic subjicere: Caeterum qui locupletiores sunt, inquit, et volunt, pro arbitrio quisque suo quod visum est, conferunt: et quod ita colligitur, apud praepositum deponitur: atque ille inde opitulatur pupillis et viduis, et his qui propter morbum aut aliquam aliam causam egent, quique in vinculis sunt, et peregre advenientibus hospitibus; et ut simpliciter dicam, indigentium is omnium curator est. Nonnulli mss., suam consolationem. Sed omnino cum aliis, atque edit. legendum, suam collationem, id est, suam eleemosynam, quam collectam vocat Apostolus. Et infra ubi edit. ac mss. non pauci, utrumque despiciet; Thuan. et alii aliquot praeferunt, utrumque displicet. Codex Thuan. et alii non parvo numero, calcar plerumque. Adhibendus videtur modus, etc. Cic. lib. II Offic., pag. 382, lin. 3: Quid autem est stultius, quam quod libenter facias, etc. Mss. aliquot, sed fulciret publicam, vel publico: tributum, etc. Sic. lib. II Offic., pag. 385, lin. 3: Danda est opera omnino, si possit, etc. Item lin. 15: Danda etiam opera est, ne . . . . tributum sit conferendum, etc. Cic. lib. II Offic., pag. 386, lin. 33: O virum magnum, dignumque, etc. Mss. nonnulli, portionem collativam statuit. Mss. non pauci, ac jejuno corpore. Mss. aliquot, de terrae surgebant sinu. Thuan. et alii aliquo mss., corruptae ac madidae; alii non pauci, corruptae ac mucidae, quod non displicet. Haec duo testimonia e Genesi ac Deuteronomio paulo aliter citantur lib. de Benedict. Patriarch. cap. 11, num. 46 et 53. Satis autem hoc loco conveniunt ant. edit. cum mss. nisi quod habent illae, zelotes filius meus, filius meus adolescentior. Adjuvet te . . . . et benedicat te . . . . in rubo, veniat super caput, etc. Sed eas varietates sicut et quas addidit edit. Rom. ad scriptos cod. et maxime ad Thuan. castigavimus. Rom. edit. sola, Ipse decem millia Ephraim, et ipse millia Manasses. At omnes aliae, ac mss. nobiscum faciunt; quibus etiam hebraicus textus patrocinatur. LXX vero praeferunt: Αὗται μυριάδες Ἐφραὶμ, καὶ αὗται χιλιάδες Μανασσῆ; et his accedunt reliquae versiones. Edit. vet. et quaedam Paris., cum paucis mss., praeter me nihil scit, . . . quae uxor illius es. Rom. cum potiori parte mss. ut in textu; et quidem commodius, cum id reddatur, quod est apud LXX, οὐ γινώσκει δι ἐμὲ οὐδὲν . . . . διὰ τό σε γυναῖκα αὐτοῦ εἶναι. Ita mss. optimi quique ac numerosissimi: aliqui tamen et cunctae edit., deferebat honorificentiam, quia referebat gratiam. Omnes edit., nihil fallax, nihil fabulosum: sed nihil fabulosum in mss. longe plurimis nec non antiquissimis praetermittitur. Cic. lib. II Offic., pag. 379, lin. 9: Non enim omnes eos contemnunt, de quibus male existimant, etc. Vetustissimi cod., Efficit mihi, inquit, . . . . quia efficiebant illis. Omnes edit., esurire et sitire Dominum; mss. nonnulli, esurire Deum, sitiret, aut sitire et Dominum; alii magno numero, esuriret Deum, sitiret in Dominum; in quorum tamen aliquibus non legitur in praepositio. Cic. lib. II Offic., pag. 385. lin. 40: Nullum igitur vitium tetrius . . . . quam avaritia, praesertim in principibus, etc. Quoniam hic homo, etc. non reperiuntur in bibliis; sicut nec ultima verba, erit nobis, in pluribus potioribusque mss. quorum etiam aliqui pro neque in ducem, legunt neque in judicem. Cic. lib. II Offic., pag. 378, lin. 8: Quae si populo Rom. injuste, etc. Item pag. 379, lin 43: Cum igitur tanta vis justitiae sit, etc. Cic. lib. II Offic., pag. 380, lin. 9: Quam praeclare Socrates hanc viam . . . . ut qualis haberi vellet, talis esset. Quod si qui simulatione, etc. Edit. ultimae Paris. cum paucis mss., deleat sermonis adulatio. Cic. lib. II Offic., pag. 380, lin. 38: Facillime autem . . . . adolescentes qui se ad claros et sapientes, etc. Superiores Edit., itaque bonis jungi plurimum proficit. Edit. cum mss., refulgeret praesentia et videretur majestas, etc. Cic. lib. de Senectute pag. 409, lin. 9: Etenim adolescentibus bona indole praeditis sapientes senes delectantur, etc. Rom. edit. resecaverat, et sua voce, quod tamen in aliis edit. et cunctis mss. reperimus. Cic. lib. II Offic. pag. 381, lin. 29: Maxime autem et gloria paritur et gratia defensionibus, etc. Quod autem ait Ambrosius, de morte damnatum eruas, de hoc adeas licet, quae nos tomo I Expos. in psal. CXVIII, serm. 8, num 41, subnotavimus. Hic vero id unum libet adjicere, cautionem appositam hoc loco hinc promanasse, quod cum interdum episcopi, clerici vel etiam monachi ferventiore quam prudentiore zelo reos suppliciis eripere niterentur, aut seditionibus, aut saltem gravibus judicum imperialium querelis ansam dabant. Adde quod etiam fieri poterat, ut quos per corruptionem ipsi liberaverant, eos per vim ab episcopis raptos causarentur. Tollendo igitur huic malo leges nonnullae reperiuntur datae ab imperatoribus; ut puta a Theodosio et Arcadio lib. XV et XVI, de Poenis. Porro morem hunc quo clerici ac monachi supplicio reos alias eximebant, Cujacius, Paratitlo cod. de Episc. audientia, autumat ortum duxisse ab exemplo paganorum sacrificorum; hoc enim eo jure potitos esse Taciti, Suctonii et Plutarchi auctoritate idem astruit. Superest autem etiamnum apud nos vestigium quoddam priscae hujus consuetudinis, dum Rothomagi singulis annis, festo Ascensionis die, unus de reis homicidii, postquam solemni ritu sacrum Romani episcopi feretrum humeris subivit, absolvitur: Aureliani quoque novo episcopo in eam urbem ingredienti quisquis occurrerit, si rerum capitalium noxa teneatur, eadem donatur impunitate; cujus privilegii meminit Ivo Carnot. epist 53. Cic. lib. II Offic. pag. 386, lin. 37: Recte etiam a Theophrasto est laudata hospitalitas, etc. Quidam mss., janua. Quanta gratia et merces est, qui hospites et peregrinos suscipit. Valde id, etc. Ibid., pag. 383, lin. 30: In omni re contrahenda . . . . aequum et facilem, multa multis de suo jure decedentem, etc. Edit. omnes, quae contemnenti aliquo in tempore, postea fructuosae sint? mss. vero omnes, ut in contextu; si tamen unum aut alterum excipias, ubi legitur, quae contemnenti aliqua in tempore, postea fructuosa erunt. Cic. lib. II Offic., pag. 384, lin. 22: Itaque vulgo loquuntur se in beneficiis collocandis mores hominum, etc. Plures edit. et quidam mss., Qui scis an et tu cum suspicis hospitem . . . . cum in hospito sit Christus. Cic. lib. II Offic., pag. 384, lin. 23: Sed quis est tandem qui inopis et optimi viri causae non anteponat, etc. Item lin. 43: Sed corrupti mores depravatique sunt admiratione divitiarum. Ibid., pag, 382, lin. 12: Omnino duo sunt genera largorum, quorum alteri prodigi dicuntur, etc. Quae autem prodigalitatis exempla subjecit sanctus Ambrosius, eadem jam priore tomo saepius exagitaverat; enimvero conviviorum luxum atque effusionem cum alibi non semel, tum plurimis locis lib. de Elia et Jejunio, suis coloribus descripta reperies: de circi autem ac theatri spectaculis praecipue habes in psal. CXVIII, serm. 5, pag. 1025. Quod autem in gladiatorum munera non ita crebro invehitur, hinc forte merito collexeris, Mediolani parum usitatum fuisse crudele illud oblectationis genus, quod numquam non summo cum stomacho detestati sunt antiqui Patres. De hujusmodi certaminibus praeter veteres auctores e recentioribus accuratissime disputavit J. Lipsius lib. duob. Saturnalium: Rosinus in Antiq. Rom. nonnulla, Laurentius in Polymathia multa congessit. Ultimum tandem prodigi sumptus exemplum ponit venationes, circenses videlicet in quibus feras insolitas per totam Africam aliasque dissitissimas regiones maximis impensis conquisitas populo exhibebant: de qua venandi ratione multa sunt apud Martialem epigrammata: nonnulla quoque habet Suetonius, atque alii: sed adeundus prae caeteris Tertull. de Spectaculis, et Cassiod. lib. V Var. Cod. Big. post vocem genera subjungit, De duobus generibus largitatis. Sed ex margine. Grat. Pulchra etiam liberalitas est in ipso pauperis dato mensuram tenere. Cic. lib. II Offic., pag. 383, lin. 34: Habenda autem est ratio rei familiaris, etc. Ibid., lin. 3. Atque etiam illae impensae meliores sunt, muri, navalia, portus, etc. Cic. lib. II Offic., pag. 380, lin. 11: Quod si qui simulatione, et inani ostentatione, etc. Item pag. 382, lin. 27: Ipsaque illa delinitio multitudinis, etc. Rom. edit., interesse voluit, ne vel inferre arma. Ibid., pag. 376, lin. 45: Male enim se res habet, cum quod virtute effici debet, etc. Item pag. 381, lin. 42: Praeclare in epistola quadam Alexandrum filium Philippus accusat, etc. Sic Amerb. cum mss. prop. omnibus: Era, autem ac sequentes edit., bonis artibus. Cic. lib. I Offic., pag. 363, lin. 5: In juris aequabilitate exercenda etiam est facilitas . . . . et tamen ita probanda est mansuetudo, etc. Lib. II, pag. 376, lin. 12: Proprium hoc statuo esse virtutis, conciliare sibi animos, etc. Item p. 384, lin. 12: Licet tamen opera prodesse multis, etc. Mss. aliquot, Grata enim Ecclesia laus, etc. Clericos episcopo suo perinde ac Deo ipsi morem gerere oportere beatus Ignatius multis epistolarum locis praecipit, maxime vero epist. ad Ephes., epist. ad Magnes. et epist. ad Trallian. Cyprianus vero epist. 55 et 65 docet non aliunde exoriri solere haereses atque schismata, nisi ex eo quod praesulibus suis obedire cleri detrectent ac refugiant. Cujus quidem rei exemplum luctuosum in Ario proponit Theodoretus Hist. Eccl. lib. I, cap. 2, et in aliis alii. Codex Thuan., ut nihil fuci commendandi tui, etc. non male, si verbum aliquod subintelligas, quod forte a scriptore fuerit praetermissum. Cic. lib. II Offic., pag. 381, lin. 21: Atque etiam hoc praeceptum officii diligenter tenendum est, neque unquam innocentem judicio capitis accersus . . . . Nec tamen ut hoc fugiendum est, ita habendum est religioni contrarium, etc. Ibid., pag. 384, lin. 48: Extremum autem praeceptum . . . . ne quid contendas, etc. Omnes edit. ac mss. aliquot, causam merita decernant; mss. nonnulli, discernant: Thuan. vero et antiquissimi quique, causae merita decernant; id est, confligant, ac decertent. His verbis non obscure innuere videtur Ambrosius, episcopis licitum fuisse causarum ac litium saecularium recusare arbitrium; cum tamen alii hoc munus ab Apostolo I Cor. VI, 1 et seq., ipsis impositum fuisse contendant. Verumtamen observat Augustinus lib. de Opere Monach. cap. 15, a Paulo ipso impetrari non potuisse, ut hujusmodi munia exerceret. Quin immo ipsemet Christus Dominus delatam ad se de patrimonio quod fratrum duorum alter cum altero dividere nolebat, querelam non admisit. Quid igitur mirum, si sanctissimos quosque antistites hanc litium decidendarum necessitatem, sibi populorum improbitate obtrusam, tam frequenter, tamque graviter questos reperiamus. Cic. lib. II, pag. 384, lin. 24: A quo enim expeditior et celerior remuneratio fore videtur, etc. Cic. lib. II Offic., p. 384, lin. 29: At qui se locupletes honoratos, etc. Ibid., lin. 33: At vero ille tenuis, cum quidquid factum sit, se spectatum putet, etc. Ibid., lin. 43: Sed corrupti mores depravatique sunt admiratione divitiarum, etc. Ita Era. cum sequent. edit. ac potioribus mss. Amerb. vero, lineam; et mss. non pauci, regulam, aliqui, laminam auream. Et infra ubi nos cum melioris aevi cod. lex delata est, alii partim cum ant. edit. lex Dei data est, partim cum Rom. lex Dei lata est. Omnes edit., eum abstinere vetuisset, contrario et inepto sensu, cui tamen etiam omnes mss. patrocinantur, excepto Fulliac. quem hoc loco caeteris ducimus praeponendum. Erasm. et seq. edit., solem sistere. Cic. lib. II Offic., p. 384, lin. 45: Illum fortasse adjuvat, qui habet, etc. Eodem pietatis sensu hic affectum se ostendit Ambrosius noster, quo Ecclesia filiorum suorum mater amantissima moveri sese contestatur, dum generalibus in conciliis a suo corpore quempiam cogitur abscindere. Ephesina synodus act. 1, in sententia contra Nestorium lata loquitur in hunc modum: Coacti per sacros canones, et epistolam sanctissimi Patris nostri et comministri Coelestini Romanae Ecclesiae episcopi, lacrymis subinde perfusi ad lugubrem hanc contra eum sententiam necessario venimus. Conc. quoque Chalcedonense act. etiam I, et Constant. 7, adversus Eutychen ita lamentantur: Unde lacrymantes et gementes perfectam ejus perditionem, decrevimus, etc. Vide similiter in conc. Chalced., act. 3, Patrum adversus Dioscorum subscriptiones, imprimis vero Maximi, Cyri, Constantini, Patricii atque Epiphanii. Discimus ex hoc toto capite jam inde a primis seculis in Ecclesia fuisse vasa pretiosa, quorum alia ad usum sacramentorum initiata et consecrata essent, alia minime, sed tantum ad decus et ornamentum: utraque vero tam multa exstitisse, ut redimendae innumerorum captivorum multitudini sufficerent. Hinc praeterea intelligimus auream illam Ecclesiae supelleculem Ambrosio nullo modo fuisse improbatam, cum non nisi certis ac definitis casibus, et deficientibus aliis subsidiis eam jure distrahi posse concedat. Itaque sicubi nonnulli sancti Patres, ut Hieronymus epist. 2, ad Nepotianum; Chrysostomus hom. 52 in Matth. et 60 ad populum Antioch.; Isidorus Pelusiota lib. II, epist. 88, et Bernardus, cap. 11 Apologiae, videntur aureorum argenteorumve ornamentorum in Ecclesiis usum condemnare; ita mens eorum interpretanda est, ut non usum legitimum, sed abusum proscriptum velint, videlicet aut luxum et fastum plane profanum, aut praeposteram eorum religionem qui multos pauperes perire, quam aureum aliquod vasculum e sacrario decedere levius ferrent. Hoc autem animo fuisse agnoscimus arianos illos, qui sancto nostro invidiam, hujus numquam satis laudati facinoris occasione, conflare moliebantur. Huc refer quae supra habentur pag. 86, num. 70, ubi quo tempore ea acciderint subnotavimus, sicut et in Admonit. nostra ad hos de Offic. Minist. libros. Era. et edit. seq. cum mss. nonnullis, conflat sacerdos propter alimoniam (edit. Rom., pro alimonia) pauperum. . . . quam sacrilegus contaminata asportet; quidam mss., contaminat, asportat hostis. Rom. edit., quam ut sacrilegus contaminet et asportet, etc. Amerb. cum aliis longe plurimis, ut in textu, nisi quod aliqui mss. pro, sacrilegus, legunt sacrilegiis. Edit. ac pauci mss., in commercium, nec redempti? Cur tot ab hoste, etc. Era. et seq. edit. cum mss. nonnullis, agnosco, cum in utroque videro, etc. Codex Thuan. et alii magno numero, agmina peccatorum. Quidam mss., species vasculorum. Nonnulli mss., Laurentius, et vidit quos eos, etc. Edit. ac multi mss. per minutas erogationes: Thuan. vero et alii aliquot bonae notae, per minutias erogationis. Edit. omnes ac plerique mss., missus in Hierusalem: verum potiores antiquioresque constanter legunt, missus in rem, supple praesentem, id est, in ipsum locum. Quaedam autem . . . . auri vero ducenta, desunt isthaec omnia in Thuan. aliisque pluribus ac melioris aevi cod. Et proinde nobis majorem in modum suspecta sunt. Attamen cum in nonnullis, atque omnibus edit. habeantur eis spongiam inducendam non putavimus. Quatuor mss., quaedam autem orphani Tobiae. Quaedam edit., delectique ex amicis. Consequenter autem omnes edit. ac pauci mss., ut vitam posceret ei. Denique Rom. edit. sola, agebat spiritum. Mss. plures et antiq., Clerici contendebant auctoritatem; quatuor, contemnebant auctoritatem; unus, obtendebant; alius, non tenebant, contendebant auctoritatem. Attamen videtur potior aliorum et edit. lectio; nisi quis id velit per contendebant, significari, clericos intendisse ac verbis amplificasse Caesaream auctoritatem; propterea quod ei cederent: quod non male cohaeret cum sequentibus. Infra vero ubi edit. Amerb. et Era. cum mss. aliquot, Legebatur rescripti forma directior, magister officiorum statuta agens in rebus imminebat. Gill. autem ac Rom. cum mss. etiam nonnullis, Legebatur rescripti forma, directio magistri, officiorum, etc. Quidam mss . . . . , rescripti forma directi, magister; quidam etiam, rescripti forma, direptio magistri; reliqui tandem in quibus Thuan. et alii probatioris notae, ut nos in textu. Porro quid esset rescriptum, quibusve nominibus diceretur priore tomo jam diximus: de quo etiam videas licet jurisconsulti Bulengeri lib. III de Imperat. Rom. cap. 12. Sunt autem alia quaedam vocabula, quae ne morae sint legenti, explicabimus. Interpellare hoc loco idem est ac compellare, convenire et juridice postulare. Honorati non alii intelliguntur quam qui publicis muneribus ante defuncti, emerito honore pollebant. Sic non solum hic et lib. III, cap. 7, sed etiam apud scriptores Ambrosio aequales supparesve, nec non in Cod. Theod. tit. de Officio jud. ea vox accipienda est. Vide Cassiod. Variarum lib. II, epist. 3, 4, 8, 29, 40. Adi similiter eumdem Bulenger. de Imperio Rom. lib. II, cap. 16. Intercessores, teste Gothofrido in lib. I de Pignoribus, erant ii qui a rectoribus provinciarum exsecutores dabantur. Magister Officiorum palatinis praeerat officiis. Agentes autem in rebus dicti sunt, quod sub Magistro Officiorum agerent, ut docet Gothofridus, tit. de Agentibus in rebus: Bulengerus vero de hoc utroque officio tractat lib. III de Imperio Rom., cap. 14, et lib. VI, cap. 42. Postremo dicitur rescripti forma directior, id est, plana et aperta, nec ullis ambagibus involuta. De illo autem viduae deposito apud Ecclesiam Ticinensem egimus in Admonit. in hosce de Offic. libros. Mss. Divion., creditum erat. Mss. Feron. et Laud., tradendum erat. Sed nihil mutandum in lectione aliorum atque edit. saepe enim per praeteritum efferimus, quod statim futurum significamus; ut cum dicimus, hoc factum puta, vel urbs capta erat, nisi auxilio venisset, etc. Vet. edit., oppressio non est formidini. Rursus vero ubi eaedem cum Rom. et pluribus mss., quia jam res, non fides periclitatur; cod. Thuan. et alii aliquot, quia res non est, fides periclitabatur. Sed forte non est, librarii lapsu scriptum est, pro non et, sive, non etiam, nisi hic quoque fuerit transpositio pro, et non. Omnes edit. cum mss. nonnullis, Laudabilis mors, cum occasio, etc. Cod Thuan. et alii probatiores, Laudabilis mortis, etc. Magis apposite; non enim omnis mors laudabilis, nec proinde quaelibet mortis occasio rapienda. Ita mss. plures ac potiores: non pauci tamen atque omnes edit, ab universis. Veri tamen similius est hoc loco alludere Ambrosium ad id quod lib. II Paralip. cap. XXXV memoratur cum eo regem Aegypti non nisi invitum, et postquam amanter eum dissuadere conatus esset, manus conseruisse. Cod. Carn., qui invidiam generat. Cic. lib. III Offic. statim initio: Publium Scipionem, Marce fili, eum qui primus, etc. De hac autem sententia multo fusius disputat Ambrosius epist. 3, ad Sabinum. Vet. edit., nec minus negotiosus, cum otiosus esset, Rom. cum mss. prope omnibus, nec minus otiosus, cum, etc. Sententiam autem hanc cum non satis assequerentur, qui ultimis Paris. edit. praefuerunt, particulam quam, ante voces, cum otiosus esset, quasi sensui necessariam addidere. Sed ea hoc loci non est opus, cum procul dubio ellipsis quaedam sit ita supplenda: Nec primus scivit minus otiosus esse, cum otiosus esset. Duo tamen codices legunt, nec minus pugnaret quam caeteri, nec otiosus esset, etc. Non satis apte. Amerb., Gill. ac mss. non pauci, magnis lacertis; melius tamen, magni lacertis, ut in caeteris. Et continuo post, Era. et seq. edit. cum paucissimis mss. suis meritis; Amerb. vero cum aliis longe plurimis ac probatissimis, solis meritis. Cic. lib. III Offic., pag. 387, lin. 47: Sed neo otium hoc cum Africani otio, nec haec solitudo, etc. Mss. aliquot, Difficultate et generandi inopia, sterilem conceptionem; quidam, conceptione fecundat. Cic. lib. III, pag. 388, lin. 30: Panaetius igitur . . . . tribus generibus propositis, etc. Mss. nonnulli, et ultimae edit. Paris., honestum sit an inutile: concinnius reliqui, . . . an utile. Rursus vero ubi omnes edit., Nos autem monemus; mss. fere ad unum praeferunt, Nos autem movemur, haud incommode; idem siquidem est, ac si scriptum sit, Nos autem veremur, etc. Cic. lib. III Offic., pag. 389, lin. 3: Nam sive honestum solum bonum est ut, stoicis placet, etc. Ibid., lin. 15: Etenim quod summum bonum a stoicis dicitur convenienter, etc. Ibid., lin. 23: Haec igitur omnia officia . . . . media stoici appellant, ea communia, etc. Ibid., lin. 35: Nec vero cum duo Decii, aut duo Scipiones fortes viri commemorantur, aut cum Fabricius, etc. Ibid., lin. 48: Qui autem omnia metiuntur emolumentis et commodis, neque ea volunt, etc. Cic. lib. III Offic., p. 390, lin. 11: Itaque ut sine errore dijudicare possimus . . . . formula quaedam constituenda est, etc. Et infra lin. 21: Detrahere igitur aliquid alteri, et hominem, etc. Cic. lib. III Offic. pag. 390, lin. 27: Ut enim si unumquodque membrum sensum hunc haberet, etc. Edit. ac pauci mss., membrum membro dicere: Non es mihi, etc. Cic. lib. III Offic. pag. 390, lin. 32: Illud quidem natura non patitur, etc. Ibid., lin. 37: Atque hoc multo magis exigit ipsa naturae ratio, quae est lex divina et humana, etc Ita mss. longe plurimi atque antiquissimi: nonnulli tamen et omnes edit., si ideo inops auxilio tuo eguit, etc. Mss. aliquot, iniquittais actio. Minus commode. Cic. lib. III Offic., pag. 390, lin. 36: Hoc enim spectant leges, hoc volant, etc. Rom. edit., ut alter alteri detrahat. Cic. lib. III Offic., pag. 390, lin. 45: Itemque magis est secundum naturam pro omnibus gentibus, etc. Ibid., pag. 391, lin. 1: Ex quo efficitur hominem naturae obedientem homini nocere non posse. Omnes edit. ac pauci mss., Scriptura condemnat; elegantius autem alii, Scriptura commendat. Hoc enim refertur ad domesticum judicium conscientiae, de quo agitur. Cic. lib. III Offic., pag. 391, lin. 1: Sin fugiendum id quidem censet, sed et multo illa pejora, mortem, paupertatem, etc. Nonnulli mss., quam exsilium, debilitas, dolor. Ibid., lin. 8: Ergo unum debet esse omnibus, etc. Mss. aliquot et edit. omnes, id expetendum; alii non pauci, id exspectandum, reliqui tandem etiam multi, id spectandum; quod aliis praestare negabit nemo. Edit. omnes, at pauci nec non recentiores mss., uni prodesse quod inutile sit omnibus? Alii paulo plures, uni prodesse, quod omnibus noceat? Quidam etiam utrumque, . . . quod inutile est et omnibus nocet? Aptius vero Thuan. ut in contextu. Iterum autem ubi cunctae edit. cum uno aut altero codice junioris manus, utilitas universorum; quod si una utilitas universorum, ad consulendum, etc., caeteri mss. omittunt quae resecuimus. Cic. lib. III Offic., pag. 393, lin. 26: Scite Chrysippus . . . qui stadia, inquit, currunt, etc. Sic Amerb. cum longe plurimis veterrimisque mss. Era. autem et seq. edit. cum aliis, quaerenda nobis, etc. Cic. lib. III Offic., pag. 391, lin. 24: Forsitan quispiam dixerit: Nonne igitur sapiens, etc. Item pag. 400, lin. 20: Si tabulam de naufragio stultus arripuerit, etc. Cic. lib. II Offic., pag. 376, lin. 22: Si quid importetur nobis incommodi, propulsemus ulciscamurque, etc. Item pro Milone, Si vita nostra in aliquas insidias . . . omnis honesta ratio esset expediendae salutis. Confer cum hac Ambrosii doctrina quae super eodem argumento tradit Tertullianus in Apologet.; Cyprianus epist. ad Thebanos edit. Priorianae 56 et 57, ad Cornelium papam; synodus Ancyr. can. 22, de homicidio involuntario, et Basilius epist. ad Amphiloch. can. 11. Ex his enim facile intelliges Doctorem nostrum non in Ciceronis aliorumque licet honestiorum inter paganos, sed in eadem Christi schola, qua sancti illi patres edoctum esse. Ibid., pag. 391, lin., 39: Modo hoc ita faciat, ut ne ipse de se bene existimans, etc. Quidam mss., Sed ne jam in hoc libro ponamus fastidium. Cic. lib. III Offic., pag. 392, lin. 2: Sed quoniam operi inchoato . . . tamquam fastigium, etc. Omnes edit. Nihil namque agit sapiens, nisi quod honestum sit: verum quae omisimus, in omnibus mss. desiderantur. Cic. lib. III Offic., pag. 392, lin. 33: Quamobrem hoc deliberantium genus pellatur e medio, etc. Et infra lin. 37: Atque etiam in omni deliberatione celandi et occultandi spes, etc. Rom. edit., quam conscientiae est. Haud satis recte; nec enim hic significatur minus pudendam esse flagitii publicationem, quam conscientiae publicationem, sed quam conscientiam ipsam, id est, interiorem admissi flagitii cognitionem. Infra etiam eadem edit. Rom., quem magna quadam imbrium tempestate exorta, terram fecisse, et in quem, etc. Sed quorsum ea mutatio spectet, non satis assequimur. Cic. lib. III Offic., pag. 392, lin. 40: Hinc ille Gyges inducitur a Platone, qui cum terra decessisset, etc. Edit. Amerb. et Erasm., fabularium illum equum; Gill. et Rom., fabularem, etc. Mss. omnes scribunt, paleam; tres tamen ex illis explicationis ergo haec habent in margine: Al. palam; sic enim vocat superiorem partem annuli, in qua lapis infixus est. Cic. lib. III Offic., pag. 392, lin. 49: Hunc igitur ipsum annulum si habeat sapiens, etc. Ibid., pag. 393, lin. 3: Haec est vis hujus annuli et hujus exempli, etc. Rom. edit, et ait David: Vivit Dominus. Vet. edit. ac Rom. hoc loco non discrepant, nisi quod haec sic interpungit, . . . . et apponatur, mihi non sit a Domino, etc. Nimirum ut respondeat his verbis ex LXX: Καὶ προστῆ, μηδαμῶς μοι, etc. Mss. autem cum veteribus magis faciunt, excepto quod hae praeferunt, vel in pugnam, hi vero, ut in pugnam; et pro descenderit, Thuan. discesserit. Et post pauca, ubi omnes edit., et lenticulam tulit aquae, dormientibusque, etc., scribitur in mss. ut in textu. Omnes edit., injicere manum meam in christum Domini: quidam mss. inducere manum, etc.; caeteri omnes ut in textu. Mss. aliquot, nec personam suam indutus abscondat. Romanis Apostolus ait. Era. et seq. edit., praedicari non expetamus; Amerb. et mss. aliquot, praedicari non exspectamus; alii demum elegantius, . . . non exspectemus. Cic. lib. III Offic., pag. 394, lin 26: Maneat ergo, quod turpe sit, id numquam esse utile, etc. Edit. omnes, et mss. nonnulli, quale controversiarum genus; alii autem numero et antiquitate praestantiores, quale controversum genus. Infra etiam ubi in iisdem edit. ac mss. pauculis habetur, simplices esse triplos; in longe plurimis probatissimisque omittitur, triplos. Hunc omnem locum ex Cic. lib. Oeconomicῶn, qui jam non exstant, desumptum esse forsitan haud sine causa quis conjecerit. Etenim quod hic dicitur: Uberiores reditus industriae, etc., id apertissime cum Xenophontis, cujus librum ejusdem argumenti ab Oratore translatum scimus, his verbis quadrat:Τοὺς γὰρ ἄριστα θεραπεύοντας αὐτὴν πλεῖστα ἀγαθὰ ἀντιποιεῖ; et illis, ἀνὴρ οὐ λαμβάνει σῖτον ἐκ τοῦ ἀγροῦ, οὐ γὰρ ἐπιμελεῖται ὡς αὐτῶ σπείρηται ἢ ὡς κόπρος γίνηται. Alia similia ipse per te observes licet. Rom. edit. inde expunxerat verbum, vendo: sed cum aliarum et mss. omnium injuria. Cic. lib. III Offic., pag. 394, lin. 31: Si vir bonus Alexandria Rhodum magnum frumenti, etc. Edit. ac mss. nonnulli, naturae industriam et indulgentiam. Mss. aliquot hic et infra non partus, sed pastus, scribunt. Iterum vero post pauca nonnulli cod. habent, te auctionante, et propter pretium condente frumentum. Erasm. et seq. edit., frumentarii pretii agrorum reservari. Omnes edit. ac pauci mss., benedictio autem ejus in capite. Era. et seq. edit., in capite ejus qui participat. Quae lectio cum hebraeo textu et praecipuis versionibus quadrat: antiquissimi tamen cod. cum Paraphr. Chald. omittunt vocem, in capite, idque sine ullo sententiae incommodo. Cic. lib. III Offic., pag. 394, lin. 6: Male etiam qui peregrinos urbibus uti prohibent, etc. Mss. non pauci, nec infimae notae, communes parentes. Haud ita male; ut referatur ad id quod infra legitur, Plerique etiam nostri parentes sunt; concinnius tamen, communis parentis, id est, Romae, quae totius imperii erat quasi mater, vel potius terrae quae communis omnium mater est. Rom. edit., urbe pellerentur. Qui porro fuerit pius ille senex, cujus consilio Roma exacti non sint peregrini, aegre intelligas. Id tamen certum videri potest, fuisse videlicet eum Christianae religioni addictum, cum ab Ambrosio sanctissimus senex appelletur: ac praeterea non annonae praefectum, sed urbis exstitisse; illum enim sub hujus auctoritate fuisse, ac utrumque annonae civilis curam gessisse auctor est J. C. Bulengerus lib. VI de Imperio Rom. cap. 2, nec alio spectare dixerimus Ambrosiana verba, praefecturae urbanae curam caeteris majorem sustinens: quibus verbis cum aliae minores, tum potissimum annonae praefectura includitur, sicut etiam frumenti dividendi, de qua idem Bulengerus ibidem lib. V, cap. 13. Quod autem Baronius hoc factum Graccho ascribendum autumat, quamquam nullo nititur alicujus auctoritatis momento, saltem nihil involvit contrarietatis. Cum enim is secundam illam frumenti penuriam de qua continuo post agitur, collocet anno 383, quid prohibeat, quominus prior accidere potuerit an. 376 aut 377, quibus Graechum praefecturam gessisse tradit Gothofridus lib. III de Quaestionibus, ubi etiam duos locos, alterum Hieronymi, Prudentii alterum, de eadem praefectura explicat. Sed in hoc cum Gothofrido Hermannus vitae Ambr. lib. I, cap. 6, non concinit, sicut nec cum Baronio de fame anni 383, primam quippe contigisse hoc anno ibidem lib. III, cap. 8, vero putat simillimum. Era. et seq. edit., dicens quam immane esset peregrinos ejici, quam hominem exueret qui, etc. Amerb. et propemodum omnes mss. ut in contextu, nisi quod nonnulli pro, ab homine, habent, ex homine: quidam vero utrumque confodiunt. Sic Amerb. ac mss. majori consensu: Era. vero et seq. edit., neminem fame aliena juvari; qua lectione ambiguitas evitatur, sed auctoris verba non retinentur. Gill. in marg. et quaedam Paris. edit. in corpore, Quanto utilius est, etc. Perperam: vilius enim hoc loco idem est, ac minori pretio atque impensis. Corporati dicuntur in variarum artium societates et collegia cooptati, ut puta sculptorum, pictorum, etc. De his loquitur Symmach. lib. X, epist. 27 et 58. Vid. Gothofrid. in lib. II de Privilegiis corporatorum, Cod. Theod., Scalig. et alios. Edit et pauci mss., cultores agrorum reservari. Mss. aliquot, plebes reclamabant dicentes. Edit. cum uno vel altero mss., plaga mala statim, etc. Cic. lib. III Offic., pag. 398, lin 2: Mihi quidem etiam verae haereditates non honestae videntur, etc. Ita mss. longe plurimi ac vetustissimi; quidam tamen atque omnes edit., aucupia quaesitae haereditatis. Era. et seq. edit. expunxerunt, competentia, quae vox tamen in Amerb. ac mss. prope omnibus reperitur. Quae porro de causis tum pecuniariis, tum capitis hic dicuntur, cum his conferenda sunt quae habentur sup. pag. 93 et 100. Cic. lib. III Offic., pag. 398, lin. 11: Homo autem justus . . . . nihil cuiquam quod in se transferat, detrahet, etc. Ibid., lin, 14: Jam se ipse doceat eum virum bonum esse, qui prosit quibus possit; noceat nemini, nisi lacessitus injuria. Vide quod hanc in rem annotatum est a nobis pag. 114, ad num. 27. Ibid., pag. 396, lin. 28: Sive vir bonus est, qui prodest, quibus potest, nocet nemini, etc. Ita mss. plures ac potiores, quibus accedunt edit. nisi quod praefertur, sed sanguine; alii vero aliquot, quasi non sit unctus oleo et a sanguine vulneratorum. Erasm. et seq. edit., cum honestate, quam utilitatem. Edit. Rom., mulieris osus immanitatem; mss. autem aliquammulti, muliebris ausus immanitatem; alii denique majori numero, necnon edit. Amerb. atque Era. ut in contextu. Cic. lib. III Offic., pag. 396, lin. 29: Numquam igitur est utile peccare, quia semper est turpe, etc. Omnes edit., apud Deum; omnes mss., coram Domino: nonnulli, coram Deo. Nonnulli mss., mensura aequalitatis. In edit. omnibus habetur: Nonne honestatis formulae sunt; in cunctis vero mss. desideratur honestatis. Cic. lib. III Offic., pag 396, lin. 5: Atque iste dolus malus etiam legibus erat vindicatus, etc. Item infra lin. 31: Ac de jure quidem praediorum., . . . . . duplicem poenam subiret, etc. Ibid., lin. 34: Quidquid enim inest praedio vitii, id statuerunt . . . . praestare oportere, etc. Ibid., pag. 397, lin. 6: Ratio igitur hoc postulat, ne quid insidiose, etc. Item lin. 21: Quintus quidem Scaevola . . . . fideique bonae munus existimabat manare latissime, etc. Item lin 29: Nec vero in praediis solum jus civile ductum a natura, etc. Ita mss. fere ad unum: omnes autem edit., sono ictos, et ululatu, etc., sed ictu ad collisionem lagenarum referendum est. Cic. lib. III Offic., pag. 398, lin. 7: Itaque si vir bonus habeat hanc vim: ut si digitis concrepuerit . . . . At si daret hanc vim M. Crasso . . . . in foro, mihi crede, saltaret. Ponitur autem digitorum percussio seu crepitus pro re vilissima; unde proverbium, digitorum crepitu non emam. Vet. edit. cum mss. longe plurimis, nudi; mss. aliquot, crudi, successoris salutationes; Rom., nudis successoribus salutationes. Melius alii mss. ut nos in textu. Cic. lib. III Offic., pag. 395, lin. 30: Caius Canius eques Romanus . . . . . cum se Syracusas otiandi causa, non negotiandi, etc. Era. et seq. edit. cum mss. duobus, iisque recentioribus, Promisit invitatus postridie se venire, veniens offendit, etc. Mss. aliquot, tantorumque numerum convivarum. Amerb. et mss. non pauci, rogatus suscipit; aliae edit., gravatim; mss., gravatus suscipit. Cic. lib. III Offic., pag. 395. lin. 41: L. Minuti Basilii, locupletis hominis falsum testamentum quidam e Graecia, etc. Sic mss. magno consensu, si unum aut alterum exceperis, ubi sicut et in edit. legitur, Doech proditoris . . . . quem celare et protegere debeat. Cod. Laud., Sicut iste idem Doech maligne ebrius vino. Erasm. et seq. edit., Achimelech. Cic. lib. III Offic., pag. 400, lin. 47: Quid si sapiens rogatus sit ab eo, qui eum haeredem faciat. . . . ut antequam haereditatem adeat, luce palam in foro saltet, etc. Cic. lib. III Offic., pag. 401, lin. 4: Ac ne illa quidem promissa servanda sunt, quae non sunt iis ipsis utilia, etc. Amerb. cum mss. aliquot, dejeratus; quidam alii ejuratus . . . . promiserat; non pauci, prompserat; aliae vero edit. ac mss. nobiscum faciunt, nisi quod pro eviratus, in quibusdam legitur, iratus: prorsus incongrue. Cic. lib. III, pag. 401, lin. 11: Quid Agamemnon cum devovisset, etc. Vet. edit., impedisti mihi, impedisti mihi, in stimulum dolorum facta es mihi. Rom., Decepisti me, impedimentum in oculis meis, in stimulum dolorum facta es mihi. Mss. vero inter se consentiunt, nisi quod aliqui legunt, impedisti mihi, in stimulum, etc., ubi reliqui, impedisti me, stimulus, etc. Cic. lib. III Offic., pag. 393, lin. 43: Damonem et Pythiam pithagoraeos, ferunt hoc animo inter se fuisse, etc. Vide etiam lib. V Tusc. Quaest., pag. 186, lin. 48, et Val. Max. lib. IV, cap. 7, et rursus Ambr. lib. II de Virgin. Omnes edit. ac mss. aliquot, alter ad diem repedavit; reliqui autem partim rediit, partim se recepit, partim etiam receptus est; Thaun. vero et alii nonnulli melioris notae, alter ad diem recepit. Haud male, si ad vadem referas; idem enim prorsus erit ac si legeretur: alter spopondit ad diem constitutum, nisi rediisset reus, mortem subiturum. Mss. aliquot, fugavit populos cum filio suo. Ms. Thuan., nec a principibus populi adjutorem praesumeret. Cic. Offic. lib. III, pag. 394, lin. 17: Themistocles post victoriam hujus belli, quod cum Persis fuit, etc. Idem legimus apud Plutarchum in Aristide. Mss. aliquot, et publicam honestatem, propriam acquisivit utilitatem; alii nonnuli, et publicam honestatem propria acquisivit utilitate. Magis scite reliqui ac edit. ut in textu. Rom. edit., Non licet tibi habere uxorem fratris tui. Ita mss. longe plurimi; alii autem aliquot et omnes edit., inclinari regi, propheticam auctoritatem adulatione subtexere. Cic. lib. III Offic., pag. 399, lin. 42: Quanquam id quidem cum saepe alias, tum Pyrrhi bello . . . . . perfuga ab eo venit in castra Fabricii, eique est pollicitus, si praemium, etc. Mss. aliquot, turpem renuntiabat. Vet. edit. ac mss. nonnulli, vesicae cadentes, forte calentes; quidam, scatentes. Mss. ac vet. edit. hoc tantum dissident, quod pro rogatur, plures mss. legunt rogatus, et pro exitiis, mss. nonnulli habent exitus. Rom. autem edit. post verbum daret, adjecit et benediceret, sublatis hisce aliis oravit et impetravit. Cic. Offic. lib. III, pag. 395, lin. 4: Vendat aedes vir bonus propter aliqua vitia, quae ipse norit, etc. Amerb. cum mss. non paucis, virorum formidinem. In affectibus piis resplenduit, et refulsit, desunt in mss. pluribus nec inferioris notae, quorum in nonnullis pro sed inter, legitur nec inter minime male. Aliorum mss. et omnium edit. lectio praeferenda. Mss. aliquot, velut puteus haud quaquam patens, aquae secessu infrequens; unus, velut puteus aquae non patiens; alter, haud aquam patiens, atque secessu infrequens. Indicio sacro, id est, nota aliqua mystica cujus ope locus postea dignosci posset. Edit. et pauci mss., hymnum Deo usquequo consumptum est, etc. Ita mss. ac vet. edit. magno consensu, nisi quod aliqui et edit. legunt, consumptum est, ubi probatissimi quique, consummatum est. Rom. edit. sola, quae tandem lumine refulgente ab altari consumpta illico est. Rom. edit. ex LXX, nehpthar; vet. autem edit. cum Aldino cod. eorumdem LXX, ephthar, quo etiam accedunt mss., nisi quod eorum complures scriptorum inscitia exhibent, alii epathar, alii ephatar, quidam etiam phatur. Infra vero ubi omnes edit. multique mss. nephthe, mss. aliquot praeferunt nephe. Adisis Plinium lib. II, cap. 118, et lib. XXXV, c. 15. Indicio sacro, id est, nota aliqua mystica cujus ope locus postea dignosci posset. Vide col. 204, not. 580 . Sicubi idem numerus, etiam omisso asterisco, bis continenter occurrerit, sciat lector, nos in his aut similibus casibus nihil mutasse, nisi forte major lacuna inter duos numeros, graviori mendo, irrepsisset. Mss. aliquot, propitiationem non cognoscimus. Haud male, si modo per figuram admirationis aut interrogationis efferatur. Rom. edit., dispertitas apparuisse linguas. Cuncti propemodum mss., repleti esse qui acceperant, aestimarentur linguarum diversitate. Rom. edit., libertatis revelatur. Omnes edit., homo noster exterior crucifixus est. Edit. omnes ac mss. aliquot, Aegyptus demergitur. Ita mss. plures ac potiores: alii vero et edit., cum absorbetur. Pauci mss. quam . . . . concubinam appellabat. Adverte pulcherrime hinc confirmari, quod observatione in lib. I de Abraham cap. 4, col. 290, volum. I, num. 23, diximus, nimirum legitimam uxorem haud raro concubinae nomine vocitari. Omnes edit., et appropinquandum foret. Edit. et pauci mss., jugalem ejus . . . solitus esset; sed optimi quique iidemque frequentissimi ut in textu. Nonnulli mss., ante hospitium hospitis. Erasm. et seq. edit., ante ostium hospitii. Cod. Thuan., ex numero pater. Quaedam edit., injuriam impudicitiae; aptius reliquae, ac mss., injuriam pudicitiae: nempe quam acceperat pudicitia. Gill. in marg. et Rom. edit. in corp., castitatis non offerebantur. Ita edit, ac mss. aliquot; alii vero, partim quadraginta, partim quadraginta quinque millia. Sed nisi locum Ambrosius memoriter citavit, omnino legendum 65 millia, ut in sacris codicibus haberi, subducta mortuorum in singulis praeliis ratione, cognoscitur. Mss. aliquot, filium suum negat, et abscondit eum. Edit., in domo sua. Et infra post duos versus, filius hic homicidae. Utrobique autem mss. prope ad unum ut in textu. Edit. cum uno vel altero mss., et vox multitudinis; alii mss. non multi, et voces multae, quantum et vox magnae virtutis; caeteri nobiscum faciunt. Rursus vero ubi nos cum ant. edit. et cunctis mss., et regem Ammorrhaeorum, Rom. edit. substituerat, et regem Ethaeorum. Sic mss. longe plurimi, ac notae probatioris: nonnulli tamen et omnes edit., soli possent praedae incubare, elegerunt, etc. Omnes edit. cum paucis mss. constitutus in porta inter, etc. Omnes edit., nec parcere neci ejus. Cic. lib. III Offic., pag. 393, lin. 30: Maxime autem perturbantur officia in amicitiis, etc. Ibid., lin. 33: At neque contra rempublicam, etc. Item de Amic. pag. 424, lin. 1: Quamobrem videamus, si placet, quatenus amor in amicitia progredi debeat, etc. Rom. edit., praeponderare charitati vitium. Cic. Offic. lib. I, pag. 358, lin. 46: Interdum etiam objurgationes in amicis vigent maxime. Item de. Amic. pag. 425, lin. 5: Consilium verum dare gaudeamus libere, etc. Roma. edit. sola: Utiliora sunt amici vulnera: vet. autem ac mss., Tolerabilia, seu, tolerabiliora; quidam tamen, probabiliora sunt amici vulnera, etc. Cic. de Amic. pag. 428, lin. 1: Non enim amicitiarum esse debent, sicut aliarum rerum satietates, etc. Ibid., pag. 426, lin. 15: Tum sit inter eos omnium rerum, consiliorum et voluntatum, etc. Cic. de Amic., pag. 427, lin. 38: Quid, haec ut omittam, quam graves, quam difficiles plerisque videntur calamitatum societates, etc. Ibid., pag. 428, lin. 20: Sed maximum est in amicitia, superiorem parem esse inferiori, etc. Edit. ac pauci mss., Quos eadem complexa est charitas. Cic. de Amic. p. 421, lin. 39: Quid dulcius quam habere quicum omnia audeas sic loqui, ut tecum, etc. Lib. III Offic., pag. 393, lin. 41: Nam si omnia facienda sint quae amici velint, etc. Item de Amic. pag. 424, lin. 15: Quod si rectum statuerimus vel concedere amicis, etc. Item lin. 27: Haec igitur prima lex in amicitia, etc. Erasm. et seq. edit. cum mss. nonnullis, propter amicitiam deseratur. Cic. de Amic. pag. 425, lin. 45: Quamobrem hoc quidem . . . . constat, ut opinor, bonis inter bonos, etc. Item pag. 429, lin. 49: Par est autem primum esse virum bonum, tum alterum similem sui quaerere, etc. Lib. I Offic. pag. 370, lin. 9: Magna autem ex parte clementi castigatione licet uti, etc. Item de Amic. pag. 430, lin. 48: Nam et monendi amici saepe sunt et objurgandi, etc. Cic. de Amic. pag. 429, lin. 41: Est enim is amicus quidem, qui est tamquam alter idem . . . . Et alterum acquirit cujus animum ita cum suo commisceat, etc. Ibid., pag. 425, lin. 50: Atque etiam mihi quidem videtur, qui utilitatis causa fingunt amicitias, etc. Edit. ac mss. aliquot, non pecunia quaeritur. Cic. de Amic. p. 426, lin. 12: Haec enim est tyrannorum vita, nimirum in qua nulla fides, nulla charitas . . . Coluntur tamen simulatione amicitiae, etc . . . . Multorum opes praepotentium excludunt fideles amicitias, etc. Gill. ac Rom. edit., nemo assentator est. Cod. Benig., de quo loco, ut supra diximus, bene ait sanctus David: tu vero, etc.

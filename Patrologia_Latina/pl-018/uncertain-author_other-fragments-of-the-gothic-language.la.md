@@ -1,17 +1,17 @@
 ---
-id: pl.018.1176
-sigla: pl.18.other-fragments-of-the-gothic-language
+id: pl.018.1176.la
+work: pl.018.1176
 title: "Other Fragments of the Gothic Language"
-work: "Other Fragments of the Gothic Language"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1176.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Other Fragments of the Gothic Language
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Uncertain author  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Fragmenta alia Gothicae linguae
 FRAGMENTA ALIA GOTHICAE LINGUAE.
@@ -27,7 +26,7 @@ FRAGMENTA ALIA GOTHICAE LINGUAE.
 ### MONITUM EDITORIS( Ex Praef. ad gloss. partim excerptum ).
 
 
-[0871] {#pl.18.0871}
+[871] {#pl.18.871}
 MONITUM EDITORIS( Ex Praef. ad gloss. partim excerptum ).
 Praeter ulfilanam versionem, duo supersunt monumenta, quae, si dubii sunt auctoris, gothicitatem tamen haud ambiguam prae se ferunt, Skeireins scilicet et Calendarium gothicum. Cum autem prioris textus, quem Massmannus restituit et castigavit (coll. Ienaische Allgem. Litteraturzeitung, 1835, no 61; Loebe Beyträge zur Textberichtigung und Erklärung der Skeireins, Altenburg 1839), et posterioris in solo Specimine partium ineditarum Ulfilae inveniantur, hoc proposito nostro convenientissimum esse duximus, si utrumque infra subjecerimus. Jam vero, quo faciliores fiant investigationes, ad marginem textus Skeireins paginas et columnas codicis secundum Massmanni recensionem romanis cifris et litteris indicavimus, quibus etiam in glossario usi sumus; paginas vero ejusdem textus a Massmanno editi et restituti arabicis numeris designavimus, his etiam in annotationibus textus Ulfilani jam adhibitis. Variantes autem lectiones codicum per C, editorum vero per M (Massmannum et Cast. (Castillionaeum) notavimus.
 
@@ -38,10 +37,10 @@ I. SKEIREINS. 1
 ### II. CALENDARIUM GOTHICUM.
 
 
-[0877] {#pl.18.0877}
+[877] {#pl.18.877}
 II. CALENDARIUM GOTHICUM. 103
 Nauhaimbair 107 note kþbar; gaminþi marytre þize bi verekan papan jah batvin bilaif aikklesjons fullaizos ana gutþiudai gabrannidaize kg þize ana gutþiudai managaize marytre jah friþareikeis. kd ke kq kz kh . l. . fruma jiuleis ·l· a q dauriþaius aipiskaupus b g kustanteinus þiudanis. d e z h þ i ia ib ig id iþbar; þize alþjane ïn ie filippaus apaustaulus ïn jairupulai. iq iz n bairaujai ·m· samana k ka kb kg kd ke kq kz kh kp andriïns apaustaulus. l.
 
 
-[18] {#pl.18.18}
+[18] {#pl.18.18.2}
 Numbers and letters in square brackets are printed in the left margin in Migne. leg. staua? C. usaunein. C. (?) M. garehsn. C. gaagveir. C. (?) laisjareis. M. aftragalaþon. M. ïnþizei. M. gaaggvein. M. gavandein ai . . . M. leik ïs. M. ïnuhþis. C. þvalh. M. neikaudemus. M. ïnuhþis. C. M. man. M. aftragaleiþan. M. aftragaleiþan. C. þeiha. M. dugarehsn. C. gatemiband. M. gatemi band. C. garehsnais. M. . . . na gavesun. M. om. M. nauh þanuh. C. (?) M. undrunnun. C. (?) M. þau. M. ïnþizei. Leg. sinteinom? M. ei þan. M. om. C. munandane. M. frauja. C. minizei. M. ïnuhþis. M. laiseiþ þiuþa. C. (?) M. gaggida; s. Zus. zu S. 33. M. ei þan. C. sokjandans. M. ïnuh þis. C. (?) M. und. M. alamanne. M. ïnuhþis. M. ïnþizei. M. þauh jabai C. anairþai. M. ana airþa. M. þehaldis. C. þai. M. ïnþis. M. markaillaus. C. sveiha. hier fehlt etwas wie qiþiþ ainana od. qiþiþ anþariana. C. frijondan. C. taiknjandanþaranuh. M. tvaandvairþja. C. ainohun. M. ja. Leg. gakunnan? vgl. Gal. 2, 5. M. ei þan. C. M. waþaramma. M. vairþida; im Cod. am Ende der Zeile. C. svasverand. Fort. haidau? Leg. silba? M. ïnþizei. In Cod. nicht lesbar; etwa atsewun? M. ei þan. M. þuhta; Cod. hier sehr verloschen M. maht. Leg. sunjai? M. unandsokana. M. ïnuhþis. Cast. sanda. Leg. veitvodei? M. ïnþizei. M. þize(i ). M. ïnuhþis. C. gas. w..; Cast. gas[aiwiþ ]. M. om. M. fimf. C. M. visandin. M. þize(i ). M. tvalif. M. gahabaida ïze; der C. unleserlich. C. (?) M. ainwarjamma. M. fidvortiguns. M. tvalif. M. fimf. M. tvaim. M. om. M. du we. M. ïn þizei. M. silkaleikjandans. M. si(j)uþ. C. baitreins þvairheins. M. baitrein þvairheins M. þammei. C. ainhun. M. neikaudemau. M. om. jah qiþandin. C. (?) ainhun. M. fareisaie ïmma. C. (?) raihts. Castill. Ulphilae partium inedit. specimen 26 sq. Cast. madagrize. C. friþareikeikeis. C. gabrannidai. Cast. om. C. aipisks C. alþjanoine. Cast. alþjinoine.

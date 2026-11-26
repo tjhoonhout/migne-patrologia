@@ -1,17 +1,17 @@
 ---
-id: pl.142.8916
-sigla: pl.142.historical-and-bibliographical-notice-on-wipo
+id: pl.142.8916.la
+work: pl.142.8916
 title: "Historical and Bibliographical Notice on Wipo"
-work: "Historical and Bibliographical Notice on Wipo"
 creator: "Wipo the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8916.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical and Bibliographical Notice on Wipo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Wipo the Priest  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Notitia historica
 IN WIPPONEM NOTITIA HISTORICA ET BIBLIOGRAPHICA.( Histoire littéraire de la France, tom. VII, pag. 443.)
@@ -61,5 +60,5 @@ Canisius est le premier qui ait tiré de l' obscurité ces deux pièces de la mu
 5o Nous apprenons de Vippon même qu' il avait encore composé un autre poëme de cent vers sur la rigueur extrême du froid qu' il fit en 1033, lorsque Conrad, à qui il le présenta, était occupé à reconquérir, en Bourgogne, les places dont Eudes, comte de Champagne, s' était emparé. Ce poëme est perdu.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Animadvertit tamen Fabricius ( Biblioth. med. et inf. Lat. VI, 326 in Wippone, ad hunc versum) « patriam mediis temporibus idem notasse ac regionem. »

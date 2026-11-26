@@ -1,17 +1,17 @@
 ---
-id: pl.093.3037
-sigla: pl.93.interpretation-of-the-art-of-chanting-the-psalter
+id: pl.093.3037.la
+work: pl.093.3037
 title: "Interpretation of the art of chanting the Psalter"
-work: "Interpretation of the art of chanting the Psalter"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 93"
+authority-type: father
+edition: "PL 93"
 columns: "93–1102C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3037.xml)"
 status: current
-anchors: "sigla.reference — {#pl.93.colN}"
+anchors: "migne-column — {#pl.93.colN}"
 ---
 
 # Interpretation of the art of chanting the Psalter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.93.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 93  
 **Columns**: 93–1102C  
-
 [93] {#pl.93.93}
 Interpretatio artis cantilenae psalterii
 INTERPRETATIO PSALTERII ARTIS CANTILENAE, VEL SPECIERUM SINGULARUM, VEL NOMINUM QUAE COMMEMORANTUR IN PSALMIS.

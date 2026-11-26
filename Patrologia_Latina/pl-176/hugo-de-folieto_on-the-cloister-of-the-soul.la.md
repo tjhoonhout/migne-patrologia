@@ -1,17 +1,17 @@
 ---
-id: pl.176.5932
-sigla: pl.176.on-the-cloister-of-the-soul
+id: pl.176.5932.la
+work: pl.176.5932
 title: "On the Cloister of the Soul"
-work: "On the Cloister of the Soul"
 creator: "Hugo de Folieto"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176–1182D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5932.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # On the Cloister of the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: Hugo de Folieto  
 **Series**: PL 176  
 **Columns**: 176–1182D  
-
 [176] {#pl.176.176}
 De claustro animae
 HUGONIS DE FOLIETO UT VIDETUR DE CLAUSTRO ANIMAE LIBRI QUATUOR.

@@ -1,17 +1,17 @@
 ---
-id: pl.115.7777
-sigla: pl.115.tractory-letter
+id: pl.115.7777.la
+work: pl.115.7777
 title: "Tractory Letter"
-work: "Tractory Letter"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7777.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Tractory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Epistola tractoria
 SANCTI PRUDENTII TRECENSIS EPISCOPI EPISTOLA TRACTORIA AD VENILONEM, Quam per vicarium misit ad ordinationem Aeneae Parisiensis, cum ipse adesse non posset.
@@ -65,5 +64,5 @@ Quarto. Ut credat atque confiteatur Deum omnipotentem quoscunque vult salvare, e
 Et licet quaedam sint alia quibus in Pelagio damnatis universaliter Ecclesia consenserit, satagerit atque subscripserit, haec tamen specialiter adversus eum ejusque complices per apostolicam sedem, instantia beatissimi Aurelii, Carthaginensis episcopi, atque Augustini, cum aliis ducentis quatuordecim episcopis ab ejus pravissimis sensibus eruta, vindicata, et multis tam epistolis quam libris toto orbe vulgata, omnis hodieque gaudet, confitetur, praedicat, et tenet atque tenebit Ecclesia. His per omnia consentaneam, praedicabilem paternitatem, fraternitatemque vestram gratia superna invictam atque praevalidam, et suo munere gaudentem perpetuo conservare dignetur.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 Vide Hincmarum, lib. de Praedestinatione, cap. 21.

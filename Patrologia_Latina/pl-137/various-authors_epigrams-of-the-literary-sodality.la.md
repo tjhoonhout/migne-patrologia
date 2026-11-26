@@ -1,25 +1,24 @@
 ---
-id: pl.137.2534
-sigla: pl.137.epigrams-of-the-literary-sodality
+id: pl.137.2534.la
+work: pl.137.2534
 title: "Epigrams of the literary sodality"
-work: "Epigrams of the literary sodality"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
-columns: "137–0972B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 137"
+columns: "137–972B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2534.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Epigrams of the literary sodality
 
 **Author**: Various authors  
 **Series**: PL 137  
-**Columns**: 137–0972B  
-
+**Columns**: 137–972B  
 [137] {#pl.137.137}
 Epigrammata sodalitatis litterariae
 SODALITATIS LITTERARIAE EPIGRAMMATA, In Norinbergae conventu principum et decretoriis Imperii diebus constituta, in Opera Hrosvithae, clarissimae virginis et monialis Germanicae.
@@ -31,7 +30,7 @@ Quae paucis aetas concessit patria sexus, Hrosvitha, virgineo praestitit ingenio
 ### Aliud ejusdem.
 
 
-[0971A] {#pl.137.0971a}
+[971A] {#pl.137.971a}
 Aliud ejusdem.
 Affro laus scenae, lyra Flacco, bella Maroni: Multiplicem laurum Hrosvitha docta gerit.
 
@@ -46,7 +45,7 @@ Quantum Germanis faveant pia numina coeli, Hac nunc in docta virgine nosse potes
 ### Ololikos de Stein (alsz Gitelvolff).
 
 
-[0971B] {#pl.137.0971b}
+[971B] {#pl.137.971b}
 Ololikos de Stein (alsz Gitelvolff).
 Hac de Germana quid, Graie, quid, Itale, sentis? Non minus ac vestrae verba Latina canit.
 
@@ -69,14 +68,14 @@ Invide, divinos non cessas carpere vates Tanquam mendaces vaniloquosque viros. N
 ### Joannes Vernerus.
 
 
-[0971C] {#pl.137.0971c}
+[971C] {#pl.137.971c}
 Joannes Vernerus.
 Hrosvitha Germanis nunc maxima gloria terris, Carminibus Latios nectere docta modos. Nec minus et voces describit culta solutas, Libera Terentii comica facta sequens.
 
 ### Martinus Mellerstat, medicus.
 
 
-[0972A] {#pl.137.0972a}
+[972A] {#pl.137.972a}
 Martinus Mellerstat, medicus.
 Gloria quanta fuit magnis Oddonibus armis, Gloria tanta tibi Hrosvitha in historia.
 
@@ -89,7 +88,7 @@ Joannes Lateranus.
 Olim in arctoa generata terra, Saxonae gentis generosa virgo, Cujus antiquum memoratur esse. Hrosvitha nomen
 
 
-[0972B] {#pl.137.0972b}
+[972B] {#pl.137.972b}
 Illa divinos cecinit calores, Martyrum sanctas modulata Vitas, Arte quam magna Druidumque gesta Docta recenset.
 Quam sacro denam numero sororum Phoebus ascripsit, miserans laborum, Et sibi dignos cumulans honores Laude perenni.
 

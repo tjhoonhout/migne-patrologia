@@ -1,25 +1,24 @@
 ---
-id: pl.151.8649
-sigla: pl.151.double-epitaph
+id: pl.151.8649.la
+work: pl.151.8649
 title: "Double Epitaph"
-work: "Double Epitaph"
 creator: "Urbanus II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
-columns: "151–0584A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 151"
+columns: "151–584A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8649.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Double Epitaph
 
 **Author**: Urbanus II  
 **Series**: PL 151  
-**Columns**: 151–0584A  
-
+**Columns**: 151–584A  
 [151] {#pl.151.151}
 Epitaphium duplex
 B. URBANI EPITAPHIUM DUPLEX(D. RUINART, Vita Urb., App., p. 280.)
@@ -31,6 +30,6 @@ Canonicus Remensis Odo, quem Cluniacensis Hugo facit monachum, papa fit eximius?
 ### II.
 
 
-[0584A] {#pl.151.0584a}
+[584A] {#pl.151.584a}
 II.
 Urbanum papam, quem Francia dixit Odonem, Quae regio tenerum protulerat puerum, Vitales aurae morientem deseruere, In quo sic orbis lingua diserta ruit, Ut simili careat doctore superstite mundus Hic igitur posuit flens sua Roma suum.

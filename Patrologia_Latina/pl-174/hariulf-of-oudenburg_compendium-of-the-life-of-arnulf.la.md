@@ -1,17 +1,17 @@
 ---
-id: pl.174.5463
-sigla: pl.174.compendium-of-the-life-of-arnulf
+id: pl.174.5463.la
+work: pl.174.5463
 title: "Compendium of the Life of Arnulf"
-work: "Compendium of the Life of Arnulf"
 creator: "Hariulf of Oudenburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174–1440B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5463.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Compendium of the Life of Arnulf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Hariulf of Oudenburg  
 **Series**: PL 174  
 **Columns**: 174–1440B  
-
 [174] {#pl.174.174}
 Compendium vitae Arnulfi
 EJUSDEM S. ARNULFI VITAE COMPENDIUM.( Ex iisdem codd. mss. )

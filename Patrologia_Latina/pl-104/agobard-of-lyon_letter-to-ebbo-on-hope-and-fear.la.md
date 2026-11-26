@@ -1,17 +1,17 @@
 ---
-id: pl.104.158
-sigla: pl.104.letter-to-ebbo-on-hope-and-fear
+id: pl.104.158.la
+work: pl.104.158
 title: "Letter to Ebbo on Hope and Fear"
-work: "Letter to Ebbo on Hope and Fear"
 creator: "Agobard of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
+authority-type: father
+edition: "PL 104"
 columns: "104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/158.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Letter to Ebbo on Hope and Fear
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.104.colN}"
 **Author**: Agobard of Lyon  
 **Series**: PL 104  
 **Columns**: 104  
-
 [104] {#pl.104.104}
 Epistola ad Ebbonem de spe et timore
 AGOBARDI EPISTOLA AD EBBONEM EPISCOPUM RHEMENSEM, DE SPE ET TIMORE.
@@ -27,13 +26,13 @@ Magnificentissimo ac desideratissimo domno patri et fratri Ebboni Ecclesiae Rhem
 Cum quadam die valde diligenda, honoranda atque laudanda devotio tua praecipue mihi (cui gratis, id est, absque merito, sola tua te benignitate instigante, piam amicitiam impendis) et manibus gestaret et ore proferret ea quae ad aedificationem bonarum mentium pertinent, cognoverunt qui praesentes aderant solertissimam intentionem tuam velle secum semper habere de Scripturis divinis aliqua, in quibus non solum in equum ascendens, sed etiam de equo descendens, pro locis et temporibus congruae quantitatis secundum beatum virum, qui non abiit in consilio impiorum, in lege Domini meditareris die ac nocte; quatenus vere esse possis tanquam lignum juxta fluenta Scripturarum plantatum, cujus omnia prosperantur quae facit: et quae facit? utique poma et folia, quae intelliguntur facta et dicta; ut poma sint in actibus, folia in verbis; cujus ligni folium non defluit: quia (secundum quod scriptum est de Samuele, Non cadit de omnibus sermonibus ejus in terra ) curat sollicite, ne quid frivolum vel inane proferat, quod oblivione potius quam memoria dignum sit. Sic enim Apostolus unanimem comitem instruit, dicens: Ineptas autem et aniles fabulas devita; et iterum praecipit denuntiare quibusdam, ne intendant fabulis et genealogiis interminatis, quae quaestiones praestant magis quam aedificationem quae est in fide. Et iterum: Profana autem et inaniloquia devita. Multum enim proficiunt ad impietatem, et sermo eorum ut cancer serpit.
 
 
-[0323C] {#pl.104.0323c}
+[323C] {#pl.104.323c}
 Igitur Deo devota et fidelis sanctitas tua cum mihi dignaretur talia pandere, suggestum est a me ut in primis juberes tibi scribere in eodem quod gestabas Enchiridion, de divinis libris arduas et difficiles sententias ad observandum, quae praecipuae sunt ad deprimendas per timorem mentes hominum, ne elevari possint in vanam praesumptionem; et his diu diligenterque perspectis, juberes demum talia quae viderentur congrua, 1 proprio inserere manuali. Cumque haec ego suggessissem, dignatus es praecipere, ut ego inchoarem sicut mihi videbatur, et sanctitati tuae dijudicanda transmitterem. Omnis itaque Scriptura divinitus, ut ait Apostolus, inspirata, utilis est ad docendum, ad corripiendum, ad erudiendum in justitia, ut perfectus sit homo Dei, ad omne opus bonum instructus. Quae Scriptura, tantae perpetuitatis est, ut auctor illius, sempiterna Veritas, Verbum et sapientia Patris, Dominus et Redemptor noster testetur de illa, dicens: Facilius est coelum et terram transire, quam de lege unum apicem cadere. Et iterum: Coelum et terra transibunt, verba vero mea non transient. Cumque haec perennia verba, plena sint regulis morum, ac disciplinarum, atque virtutum, operis, et fidei, inter caetera exstant duae res penitus necessariae moderationi mentium humanarum, id est, spes et timor, de quibus sacerdotibus et omnium plebium doctoribus Dominus mystice per legem praecipit dicens: Non auferes loco pignoris superiorem et inferiorem molam. Quae molae licet utrumque testamentum recte figurare possint, intelliguntur tamen utiliter spes et timor; ut inferior dicatur timor, superior spes. Cui autem una defuerit, farinam facere non potest: quia in mente sua nihil sanum pertractare potest, quem aut timor sine spe premit, aut spes sine timore levat. Unde Psalmista in utrumque conjungens dicit: Beneplacitum est Domino super timentes eum, et in eis qui sperant super misericordia ejus. Judas denique proditor, post Dominicam traditionem, quia sine spe timuit, dicens: Peccavi tradens sanguinem justum, ideo abiens laqueo se suspendit, et crepuit medius, atque effusa sunt viscera ejus. E contrario autem, quia sine timore sola spe elevabantur illi qui Domino respondebant, Semen Abrahae sumus, et nemini servivimus unquam, dedignati sunt credere in Salvatorem, quia praesumebant non se esse salvandos, sed salvatos: cujus rei exemplis tota est plena Scriptura divina. Semper autem necesse est ut hae duae molae fidelium mentibus incessanter adsint; ut quia spes animum semper erigit, metus autem premit, et metus spem et spes temperet metum; ac ne spes in superbiam erigat, metus continuo adjacens mentem premat; rursum, ne immoderatus metus animum in desperationem obruat, hunc confestim spes erigat. Metus namque, si sine spe fuerit, desperatio rectius vocatur. Spes vero, si fuerit sine metu, vana praesumptio esse monstratur. Tali namque temperamento, quasi quodam antidoto, vult nos coelestis medicus uti; ut pote qui solus est scrutator et cognitor internarum infirmitatum, cui dicitur: Tu solus nosti corda filiorum hominum. Quique dicit: Ego sum scrutans renes et corda. Cujus sermo est vivus et efficax, et penetrabilior omni gladio ancipiti, et pertingens usque ad divisionem animae ac spiritus, compagum quoque ac medullarum, et est discretor cogitationum et intentionum cordis; sciens mentem humanam his duabus virtutibus in meditullio stabiliter posse servari. Cum haec ergo ita sint, visum mihi est ut primum de illis sententiis quae ad inferiorem molam pertinent, id est, ad ineffabilem terrorem mentium, quoniam sunt nimis arduae, aliqua describam; ut quia praeceptum nobis est ut cum timore et tremore nostram ipsorum salutem operemur, et omnes fideles salutem desiderant, prius illa cum quibus salus operatur, id est, timor et tremor, in studiis nostris fundentur; ut superponenda, quia faciliora sunt, istarum impulsione necessario requirantur. Nam et naturale est animae humanae, ut timorem non sine quadam molestia tolerans, rursum sponte ad spem recurrere festinet, quae laetior putatur; quanquam timor non sit minus necessarius et utilis. Quia igitur si de omnibus divinis libris hujusmodi sententias excerpimus, nimis prolixum opus efficitur, illas nunc nobis assumere sufficiat quae in promptu habentur, et magis in usu; maxime quia et vos tale fieri jussistis opus, quod paulisper manu gestetur, non quod in armario vel in scrinio reservetur. Haec mihi igitur 2 inchoanti obtulit se prima illa sententia septimi psalmi, quam cantamus, dicentes: Domine Deus meus, si feci istud, si est iniquitas in manibus meis, si reddidi retribuentibus mihi malum, decidam merito ab inimicis meis inanis. Persequatur inimicus meus animam meam, et comprehendat et conculcet in terra vitam meam, et gloriam meam in pulverem deducat.
 
 
-[0326B] {#pl.104.0326b}
+[326B] {#pl.104.326b}
 Multa desunt.
 
 
-[104] {#pl.104.104}
+[104] {#pl.104.104.2}
 Proprio inserere manuali, id est, libro qui semper est in manibus. Unde sic loquitur ipse Agobardus in fine istius epistolae: « Maxime quia et vos tale fieri jussistis opus, quod paulisper manu gestetur, non quod in armario vel in scrinio reservetur. » Quamobrem Duodena, Bernardi ducis uxor, cum monita scriberet ad filium suum Willelmum, librum ilum monitorum inscripsit Manuale, hoc modo: Liber Manualis Duodenae, quem ipsa misit ad filium suum Willelmum. Viderat unum libri istius exemplar vir clarissimus Gulielmus Catellus senator Tolosanus. Aliud vero nos diu habuimus in potestate, vivente illustrissimo viro Petro de Marca archiepiscopo Pari siensi, qui illud postea dono dedit clarissimo viro domno Lucae Dacherio monacho Benedictino congregationis sancti Mauri. Inchoanti obtulit se. Vel ex eo loco constat multa hic deesse, et inchoationem hoc potius libri esse, quam librum. Quo factum est ut in fine haec addi voluerimus, tametsi in manuscripto codice non exstent, Multa desunt.

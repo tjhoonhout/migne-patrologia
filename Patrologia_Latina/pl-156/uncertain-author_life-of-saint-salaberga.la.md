@@ -1,17 +1,17 @@
 ---
-id: pl.156.2038
-sigla: pl.156.life-of-saint-salaberga
+id: pl.156.2038.la
+work: pl.156.2038
 title: "Life of Saint Salaberga"
-work: "Life of Saint Salaberga"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2038.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Life of Saint Salaberga
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Uncertain author  
 **Series**: PL 156  
 **Columns**: 156  
-
 [156] {#pl.156.156}
 Vita S. Salabergae
 VITA SANCTAE SALABERGAE ABBATISSAE S. JOANNIS LAUDUNENSIS, SUPPARI AUCTORE.
@@ -248,5 +247,5 @@ Interea, ut assolet in rerum opulentia, discordiam etiam inter propinquos genera
 Obiit praefata famula Christi decimo Kalendas Octobris, qua die sacra Thebeorum Mauricio duce Agauno celebratur passio. Reliquiae quoque ejus in eodem conduntur loco. Ad cujus poliandrum clarae post obitum patuerunt virtutes.
 
 
-[156] {#pl.156.156}
+[156] {#pl.156.156.2}
 Hic videtur auctor B. Salabergae suppar.

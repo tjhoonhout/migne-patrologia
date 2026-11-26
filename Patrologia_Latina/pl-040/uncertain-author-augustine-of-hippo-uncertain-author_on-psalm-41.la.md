@@ -1,17 +1,17 @@
 ---
-id: pl.040.2127
-sigla: pl.40.on-psalm-41
+id: pl.040.2127.la
+work: pl.040.2127
 title: "On Psalm 41"
-work: "On Psalm 41"
 creator: "Uncertain author (Augustine of Hippo?); Uncertain author ("
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2127.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Psalm 41
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (Augustine of Hippo?); Uncertain author (  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 In Psalmum XLI
 SERMO IN PSALMUM XLI, AD NEOPHYTOS. Iste quoque Hieronymo falso tributus in editis.
@@ -37,5 +36,5 @@ Pro quibus universis cum illis diabolus insultaret et diceret, Ubi est Deus tuus
 Dicite ergo qui Christum nunc induistis, et ductum nostrum sequentes, quasi pisciculi hamo, ita sermone Dei de gurgite saeculi istius sublevamini, In nobis rerum natura mutata est. Pisces enim qui de mari extracti fuerint, moriuntur: nos autem ideo Apostoli de mundi istius mari extraxerunt atque piscati sunt, ut vivi ex mortuis fieremus. Quamdiu eramus in saeculo, oculi nostri in profundo, et vita nostra versabatur in coeno: postquam de fluctibus erepti sumus, coepimus solem videre, coepimus verum lumen aspicere: et prae nimio gaudio conturbati, ad animam nostram dicimus, Spera in Deum; quoniam confitebor illi, salutare vultus mei, et Deus meus. Et deinceps, Propterea memor ero tui de terra Jordanis et Hermon a monte modico. Abyssus abyssum invocat (Psal. XLI, 6-8) . Et nos de terra Jordanis, id est de flumine in quo baptizatus est Dominus; et Hermon, hoc est de saeculi istius maledictione (quoniam Hermon interpretatur Anathema), et de monte modico hujus mundi (quamvis enim aliquis sanctus sit, dum in isto certatur 4 saeculo, non est in monte grandi atque sublimi sed in monte modico atque humili), clamemus ad Dominum, et profunda Scripturarum ipsius de aliis Scripturarum testimoniis interpretemur. Quidquid in abysso 5 Veteris Testamenti non possumus invenire, hoc de absconso Novi Testamenti solvimus in voce cataractarum Dei, hoc est, Prophetarum ipsius et Apostolorum. Omnia excelsa Domini, et fluctus ipsius, et impetus fluminis qui laetificant civitatem Dei (Psal. XLV, 5) , super nos transierunt in Christo Jesu, cui gloria et imperium in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Apud Hieronymum, in aquis. Apud Hieronymum, baptizantis. Forte legendum, baptizandi. Apud Hieronymum, et mysterium intellexerunt hoc, etc. Apud Hieronymum, versatur. Apud Hieronymum, absconso.

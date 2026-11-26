@@ -1,17 +1,17 @@
 ---
-id: pl.142.5103
-sigla: pl.142.letters
+id: pl.142.5103.la
+work: pl.142.5103
 title: "Letters"
-work: "Letters"
 creator: "Gerard I of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5103.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Gerard I of Cambrai  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Epistolae
 GERARDI I CAMERACENSIS ECCLESIAE EPISCOPI EPISTOLAE.( Actes de la province ecclésiastique de Reims, tom. II, pag. 49.)
@@ -97,5 +96,5 @@ Domino Ambianensium episcopo FULCONI, GERARDUS, gratia Dei Cameracensium episcop
 Quod confrater noster Tarvanensium episcopus Drogo a comite Balduino tantis injuriis impulsatur, plorandum est non solum nobis confratribus suis, verum etiam cunctis fidelibus Christianis. Quod certe, ut audivimus, non aliter quam ille qui patitur, fraternae intuitu charitatis aegre portamus. Quis enim tam saevus aut duricors, qui sedem ecclesiasticam vivo pastore non defleat viduatam? Ergo monemus vos, in Dei nomine, atque precamur, ut fratri dejecto, quocunque modo potestis, succurrere satagatis. Nullus enim, Deo gratias, melius potest, et certe debetis, quia olim vester fuit clericus, ac vestro suffragio ad tantae dignitatis gratiam sublimatus; decet enim vos meminisse, quam obnoxius sit et canonicis et apostolicis sanctionibus quicunque episcopum quemlibet naufragantem distulerit adjuvare, si possit. Vestram itaque charitatem humiliter imploramus ut, domno archiepiscopo, una cum fratribus caeteris coepiscopis convocatis, ad suffragium fratris regem fortiter excitetis; quippe hoc ei intimantes quia, si sanctam Ecclesiam mutilari permittet, coelestis ira regnum suum discindet 10 .
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Concile de Meaux, de l' an 845, can. 2. Imposturetur, pour adulteretur. Les canous defendent à un évêque d' absoudre une personne excommuniée par un autre évêque. Can. Apost. c. 33. Voyez le concile de Reims de l' an 1148, can. 1. Balderic, Chronic. Camerac., lib. III, cap. 28. Adalbéron avait fait une sorte de traité simoniaque avec Gui, neveu de l' évêque de Soissons, pour lui assurer sa succession à l' évéché de Laon. Gérard sut empêcher ce projet par les lettres qu' il écrivit à Adalbéron, à Ebale et à Bérold. Balderic, Chronic. Camerac. lib. III, cap. 29. Balderic, Chronic. Camerac., lib. III, cap. 30. Balderic, Chronic. Camerac., lib. III, cap. 31. Balderic. Chronic. Camerac., lib. III, c. 32. Balderic. Chronic. Camerac., lib. III, c. 34.

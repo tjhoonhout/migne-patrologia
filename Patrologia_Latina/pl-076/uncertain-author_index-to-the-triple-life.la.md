@@ -1,17 +1,17 @@
 ---
-id: pl.076.1317
-sigla: pl.76.index-to-the-triple-life
+id: pl.076.1317.la
+work: pl.076.1317
 title: "Index to the triple life"
-work: "Index to the triple life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 76"
+authority-type: father
+edition: "PL 76"
 columns: "76"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1317.xml)"
 status: current
-anchors: "sigla.reference — {#pl.76.colN}"
+anchors: "migne-column — {#pl.76.colN}"
 ---
 
 # Index to the triple life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.76.colN}"
 **Author**: Uncertain author  
 **Series**: PL 76  
 **Columns**: 76  
-
 [76] {#pl.76.76}
 Index in triplicem vitam
 INDEX IN TRIPLICEM SANCTI GREGORII VITAM. Numeri hujus Indicis respondent crassioribus insertis in textu triplicis Vitae, quam habes, lector, initio tomi praecedentis a col. 41 ad col. 500..
@@ -95,5 +94,5 @@ X
 Z Vitalianus papa cantores ad reformandum per Gallias cantum mittit, 48. Vitalianus Sipontinus episcopus negligentiae arguitur, 103. Vitalis in Sardinia defensor, 246. Viviana vidua, 67. Warnilfrida Ariulfi a consiliis, 282. S. Wilfridus, Regulae S. Benedicti in Anglia propagator, 267. Wisigothorum monarchia Hispanias et Galliam Narbonensem complectebatur, 221. Wisigothi ad fidem per S. Leandrum vocati, ibid. Witericus, rex Hispaniae, 296. Xenia quid sint, 11. Olim dicta exenia, ibid. A xeniis accipiendis quam alienus S. Gregorius, 96, 97. Xenodochiis rectores a Gregorio constituuntur, 63, 64. Xenodochia negligi non permisit, 303. Xenodochium Jerosolymae instituit, 64. Zabarda Sardiniae dux, quomodo Barbaricinos ad Christi fidem coegerit, 246. Zacharias papa, 172. Zacharias Anagninae civitatis praesul, quo tempore, 182, 185. Zacharias medicus, apostata factus ad Sarracenos transit, 179. Zelus Gregorii in corrigendis vitiis, 137. S. Zeno, episcopus et Martyr, 35. Illius ecclesiam aquae in Athesis inundatione ingredi non audent, 35. Zeno, episcopus, 68.
 
 
-[76] {#pl.76.76}
+[76] {#pl.76.76.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type in PL75, columns 41 to 500.

@@ -1,17 +1,17 @@
 ---
-id: pl.196.7974
-sigla: pl.196.on-the-four-degrees-of-violent-charity
+id: pl.196.7974.la
+work: pl.196.7974
 title: "On the Four Degrees of Violent Charity"
-work: "On the Four Degrees of Violent Charity"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1222A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7974.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Four Degrees of Violent Charity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1222A  
-
 [196] {#pl.196.196}
 De quatuor gradibus violentae charitatis
 TRACTATUS DE QUATUOR GRADIBUS VIOLENTAE CHARITATIS.

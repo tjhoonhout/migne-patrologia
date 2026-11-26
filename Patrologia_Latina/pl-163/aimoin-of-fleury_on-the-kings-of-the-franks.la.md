@@ -1,17 +1,17 @@
 ---
-id: pl.163.180
-sigla: pl.163.on-the-kings-of-the-franks
+id: pl.163.180.la
+work: pl.163.180
 title: "On the Kings of the Franks"
-work: "On the Kings of the Franks"
 creator: "Aimoin of Fleury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/180.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # On the Kings of the Franks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Aimoin of Fleury  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 De regibus Francorum
 AIMOINUS FLORIACENSIS DE REGIBUS FRANCORUM. Excerpta ex miraculis S. Benedicti.

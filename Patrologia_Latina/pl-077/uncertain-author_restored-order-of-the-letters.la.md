@@ -1,17 +1,17 @@
 ---
-id: pl.077.1723
-sigla: pl.77.restored-order-of-the-letters
+id: pl.077.1723.la
+work: pl.077.1723
 title: "Restored order of the letters"
-work: "Restored order of the letters"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77–1368C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1723.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Restored order of the letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: Uncertain author  
 **Series**: PL 77  
 **Columns**: 77–1368C  
-
 [77] {#pl.77.77}
 Ordo restitutus epistolarum
 EPISTOLARUM ORDO RESTITUTUS ARGUMENTIS DEMONSTRATUR.

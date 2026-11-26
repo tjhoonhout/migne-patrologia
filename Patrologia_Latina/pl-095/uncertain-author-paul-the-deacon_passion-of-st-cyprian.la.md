@@ -1,17 +1,17 @@
 ---
-id: pl.095.2355
-sigla: pl.95.passion-of-st-cyprian
+id: pl.095.2355.la
+work: pl.095.2355
 title: "Passion of St. Cyprian"
-work: "Passion of St. Cyprian"
 creator: "Uncertain author (Paul the Deacon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2355.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Passion of St. Cyprian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author (Paul the Deacon?)  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Passio S. Cypriani
 S. CYPRIANI PASSIO PAULO DIACONO ATTRIBUTA.(Ex S. Cypriani Opp. Edit. Felli Oxon.)

@@ -1,17 +1,17 @@
 ---
-id: pl.127.1060
-sigla: pl.127.deposition-of-bishops
+id: pl.127.1060.la
+work: pl.127.1060
 title: "Deposition of Bishops"
-work: "Deposition of Bishops"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1060.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Deposition of Bishops
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Uncertain author  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Depositio episcoporum
 DEPOSITIO EPISCOPORUM.( Ex eodem Bucherio. )

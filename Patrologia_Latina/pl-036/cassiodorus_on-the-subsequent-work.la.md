@@ -1,17 +1,17 @@
 ---
-id: pl.036.3506
-sigla: pl.36.on-the-subsequent-work
+id: pl.036.3506.la
+work: pl.036.3506
 title: "On the Subsequent Work"
-work: "On the Subsequent Work"
 creator: "Cassiodorus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 36"
+authority-type: father
+edition: "PL 36"
 columns: "36"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3506.xml)"
 status: current
-anchors: "sigla.reference — {#pl.36.colN}"
+anchors: "migne-column — {#pl.36.colN}"
 ---
 
 # On the Subsequent Work
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.36.colN}"
 **Author**: Cassiodorus  
 **Series**: PL 36  
 **Columns**: 36  
-
 [36] {#pl.36.36}
 De subsequente opere
 DE SUBSEQUENTE AUGUSTINI OPERE, CASSIODORUS SENATORIN PROLOGO AD SUUM COMMENTARIUM IN PSALMOS.

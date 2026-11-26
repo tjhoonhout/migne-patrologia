@@ -1,17 +1,17 @@
 ---
-id: pl.153.7452
-sigla: pl.153.index-to-the-works-of-bruno
+id: pl.153.7452.la
+work: pl.153.7452
 title: "Index to the works of Bruno"
-work: "Index to the works of Bruno"
 creator: "Theodorus Petreius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7452.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Index to the works of Bruno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Theodorus Petreius  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Index in opera Brunonis
 INDEX IN OPERA DIVI BRUNONIS.
@@ -75,5 +74,5 @@ V Viduae verae quae, II, 327 . Earum Topazius lapis pretiosus, I, 500. Torculari
 Z bona judicia, II, 327 . Viae Domini quae, I, 72 , I, 79. Vigiliarum commendatio, I, 220 . Vineae Dei sunt congregationes clericorum et monachorum, I, 434. Vinum compungens dicitur tribulatio, I, 210 . Vinum septiformis gratiae spiritus sancti, I, 410. Vino uti stomacho prodest, II, 329 Vir gloria Dei, II, 127. Caput mulieris, II, 250 , II, 106 . Ejus mors solvit mulierem a lege viri, II, 39 . Viri sanguinum dicuntur animarum interfectores, I, 76 . Virga et baculum quid sig., I, 69 . Virga Aaron quid sig., II, 391 . Virga regis cerea esse solet, II, 360 . Virginitas an praecepta, II, 111 . Quae meritoria, II, 342 . Virtutes quatuor principales, I, 38 . Virtutis definitio, I, 355 . Est cibus animae, I, 328. Perficit infirmitas, II, 198 . Ejus arma, II, 253 . Virtutes coelorum quid, I, 585 . Viscera pro anima, I, 172 . Visiones cur dormientibus magis quam vigilantibus ostendantur, II, 333 . Vita aeterna designata per terram Chanaan, I, 418 . Contemplativa melior activa, I, 574 . Eam perdit qui discedit a Deo, II, 367. Vitia populi nomine signif., I, 146 . Vivens et vivificans differunt, II, 150 . Vocationes Dei diversimodae, II, 5. Voluntas vultus dicitur, et cur, 41 . Voluntas mala quando dicitur interiorae carnis intrare, I, 441 . Quando vero ossa, I, 441 . Voluntas Dei duplex, II, 317. Votum reddere perfectius quam vovere, I, 227. Vox hujus magis afficit quam lectio, II, 325 . Vultus pro voluntate ponitur, I, 100. Pro similitudine, I, 134. Pro gratia, I, 138 . Pro pulchritudine, I, 147. Filio Dei, I, 236 . Vulva pro genitura, I, 198 . Ziphaei quos designent, I, 180. Zymut fermentum dicitur, II, 102 .
 
 
-[153] {#pl.153.153}
+[153] {#pl.153.153.2}
 The following index refers to the complete works of Bruno Carthusiensis found in volumes 152 and 153.

@@ -1,17 +1,17 @@
 ---
-id: pl.164.3375
-sigla: pl.164.exposition-on-the-valiant-woman
+id: pl.164.3375.la
+work: pl.164.3375
 title: "Exposition on the valiant woman"
-work: "Exposition on the valiant woman"
 creator: "Bruno of Asti"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 164"
+authority-type: father
+edition: "PL 164"
 columns: "164–1234B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3375.xml)"
 status: current
-anchors: "sigla.reference — {#pl.164.colN}"
+anchors: "migne-column — {#pl.164.colN}"
 ---
 
 # Exposition on the valiant woman
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.164.colN}"
 **Author**: Bruno of Asti  
 **Series**: PL 164  
 **Columns**: 164–1234B  
-
 [164] {#pl.164.164}
 Expositio de muliere forte
 S. BRUNONIS ASTENSIS EPISCOPI SIGNIENSIS EXPOSITIO DE MULIERE FORTE

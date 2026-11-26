@@ -1,17 +1,17 @@
 ---
-id: pl.105.4720
-sigla: pl.105.historical-notice-on-haito-of-basel
+id: pl.105.4720.la
+work: pl.105.4720
 title: "Historical notice on Haito of Basel"
-work: "Historical notice on Haito of Basel"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4720.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Historical notice on Haito of Basel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Notitia historica
 NOTITIA HISTORICA IN HATTONEM.(Apud Fabricium, Biblioth. med. et infim. Lat.)

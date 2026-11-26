@@ -1,83 +1,82 @@
 ---
-id: pl.089.785
-sigla: pl.89.appendix-to-the-life-of-st-boniface
+id: pl.089.785.la
+work: pl.089.785
 title: "Appendix to the Life of St. Boniface"
-work: "Appendix to the Life of St. Boniface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
-columns: "89–0670C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 89"
+columns: "89–670C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/785.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Appendix to the Life of St. Boniface
 
 **Author**: Uncertain author  
 **Series**: PL 89  
-**Columns**: 89–0670C  
-
+**Columns**: 89–670C  
 [89] {#pl.89.89}
 Appendix ad Vitam S. Bonifacii
 APPENDIX AD PRAECEDENTEM S. BONIFACII DUPLICEM VITAM. De reliquis sancti Bonifacii gestis, aetate, martyrii anno, sociis, et auctoribus; deque ejus cultu, ecclesiis, translatione et scriptis.
 1. Cum nonnulla sancti Bonifacii gesta, aliaque ad ipsum pertinentia, a Vitae scriptoribus praetermissa sint, juvat hoc loco corollarii instar ea subjicere.
 
 
-[0665A] {#pl.89.0665a}
+[665A] {#pl.89.665a}
 2. In primis commemoratione digna est Danielis Wentanae civitatis apud occiduos Saxones antistitis epistola, qua sancto Bonifacio salubria quaedam monita praescribit ad facilem Evangelii propagationem. Epistolae summa est Bonifacio non esse laborandum ut contraria iis quae Germani de falsorum deorum genealogia credunt astruat; quinimo concedat eos asserere, ut saltem modo hominum natos deos ac deas potius homines, non deos, fuisse, qui ante non erant, probet. Cum vero initium habere deos coacti didicerint, interroget utrum initium habere hunc mundum, an sine initio semper extitisse arbitrentur. Si initium habuit, quis hunc creavit? Sin oppositum dicant, refutandi. Haec aliaque plura non absurde prosequitur Daniel in epistola sua, quae inter Bonifacianas ordine 67 reperitur.
 3. Bonifacii zelum et apostolicam vere libertatem arguit non solum epistola ab Othlono, lib. II, cap. 11, relata, qua intelligitur Bonifacium apud Zachariam papam de Romanorum simonia aliisque vitiis querelas deposuisse, id quod etiam ex cap. 1 constat; sed et alia Bonifacii ipsius epistola 19, Editionis Serarianae, in qua Ethelbaldum Merciorum Regem de furtis, adulteriis, scortationibus et incestis, rerumque ecclesiasticarum violatione objurgat; et Cuthbertum Cantuariensem archiepiscopum monet alia epistola, quae 105 est, ut sanctimoniales ob luxum ac pompam vestium castiget. Et ne miraretur, inquit Willelmus Malmesburiae monachus, lib. I de Reg. Angl., cap. 4, quod alienum negotium ageret, cum sua nihil interesset quomodo et quibus moribus Anglorum gens viveret, scire se a Gregorio papa III [Lege II] sacramento astrictum, ne conterminarum gentium mores apostolicae notitiae subtraheret. Quapropter admonitionibus non succedentibus acturum se ne hujusmodi vitia papam laterent. Nec inanes, subdit Willelmus, esse potuerunt tanti viri epistolae, quas ille legationis suae et compatriatarum amoris intuitu vigilatis sensibus emittebat. Nam et Cuthbertus archiepiscopus et rex Ethelbaldus concilium coegere, emendaturi superflua quae ille increpasset, nempe concilium Cloveshoviae, cujus capitula XXXI idem auctor, lib. I de gestis pontif. Dorob., perstringit. Sed et loco paulo ante citato refert scriptum Ethelbaldi devotionis ejus index, in eodem concilio factum, quo ecclesiis ac monasteriis libertatem restituit, conceditque immunitatem a publicis vectigalibus, pro amore coelestis patriae et remedio animae suae. Quae sane recte facta Bonifacii admonitionibus ac zelo tribuenda sunt.
 
 
-[0665C] {#pl.89.0665c}
+[665C] {#pl.89.665c}
 4. Qui Carolum Magnum a Bonifacio baptizatum fuisse aiunt in villa regia Ingelheim, duobus a Moguntia milliaribus distante, rem omnino incertam dicunt. At Pippinum ab ipso unctionem regiam accepisse explorata res est, tametsi a Vitae scriptoribus praetermissa. Idipsum enim attestantur Francorum Annales, de rebus gestis Pippini et Caroli M., anno 750, uti et Eginbardi Annales; Fuldenses vero anno 752; Aimoinus anno 751. Praeferendi Annales Francorum et Eginhardi, quibus Regino abbas Prumiensis, Marianus Scotus, Sigebertus monachus, aliique subscribunt. Neque opponas vulgatum Anastasium, in Vita Stephani papae III, et Ludovicii Pii imp. epistolam ad Hilduinum, in qua (sicut et apud Anastasium) unctio Pippini a Stephano papa facta dicitur his verbis: Propter altare quod ante sepulcrum sancti Dionysii una cum duobus filiis Carolomanno et Carolo in regem Francorum unctus dicitur. Ne, inquam, haec opponas. Bis siquidem Pippinus, a Bonifacio primum, deinde a Stephano papa, inunctus memoratur in Annalibus Eginhardi, cujus haec verba: Anno 750. Hoc anno secundum Romani pontificis sanctionem Pippinus rex Francorum appellatus est, et ad hujus dignitatem honoris unctus sacra unctione manu sanctae memoriae Bonifacii archiep. et mart., et more Francorum elevatus in solium regni in civitate Suessona. Et anno 754, Stephanus papa postquam a rege Pippino Ecclesiae Romanae defensionis firmitatem accepit, ipsum sacra unctione ad regiae dignitatis honorem consecravit et cum eo duos filios ejus Carolum et Carolomannum.
 
 
-[0666A] {#pl.89.0666a}
+[666A] {#pl.89.666a}
 5. Joannes Gerbrandus Carmelita, in lib. III Chron. Belg., capp. 12 et 13, refert diplomata duo Pippini regis, quibus res ab antecessoribus concessas Ecclesiae Trajectensi confirmat in gratiam Bonifacii archiepiscopi. Idem auctor, cap. 14, commemorat contentionem sancti Bonifacii cum Hilgero episcopo Coloniensi, ipsiusque Bonifacii ea de re epistolam ad Stephanum papam, quod jam in Vita sancti Willibrordi expendimus.
 
 
-[0666B] {#pl.89.0666b}
+[666B] {#pl.89.666b}
 6. Nunc locus esset ut sancti Bonifacii virtutes ob oculos poneremus. Jam zelum ejus superius ostendimus. Humilitatem testatur epistola 25 his verbis: Et quia ultimus et pessimus sum omnium legatorum quos catholica et apostolica Romana Ecclesia ad praedicandum Evangelium destinavit, ut omnino sine fructu Evangelii non moriar, pietatem Domini precamini, ut spiritu principali confirmet cor meum, qui me indignum pastorem in populo vocari voluit, ut, lupo veniente, more mercenarii non fugiam, sed exemplo boni Pastoris agnos pariter cum matribus, Ecclesiam scilicet catholicam cum filiis et filiabus suis, contra haereticos et schismaticos vel hypocritas fideliter ac fiducialiter defensare studeam. Sollicitudinem ejus pro suis et populis recens ad fidem conversis probat epistola 92. Verum, his omissis, ad mortis ejus tempus et auctores veniendum est.
 
 
-[0666C] {#pl.89.0666c}
+[666C] {#pl.89.666c}
 7. Willibaldus tempus martyrii sancti Bonifacii consignat anno Inc. Domini 755, indict. 8, post episcopatus annos XXXVI, menses VI, et dies VI. Loco episcopatus legendum est apostolatus; tot enim anni effluxerunt a missione sancti Bonifacii ad ipsius mortem, quae missio quatuor annis episcopalem ejus ordinationem praevertit. Othloni lectio a Willibaldo non dissidet, nisi, quod librariorum (ut verisimile est) incuria, pro anno quinquagesimo quinto, scriptum reperitur in Codicibus mss. quinquagesimo. His accedunt Adamus Bremensis canonicus, in historiae capite 8, et Lambertus Scafnaburgensis, in Chronico, uterque gravis auctor, at tempore inferior. Et tamen auctores subpares plerique martyrium sancti Bonifacii anno 754 ascribunt, nempe Eginhardus, continuator epitomes venerabilis Bedae, Hincmarus Rhemorum antistes, in opusculi seu epistolae 44 cap. 30; Annales et scriptores Fuldenses, quorum primus, Eigil, in Vita sancti Sturmii abbatis; Annales Mettenses, et Bertiniani; item Marianus Scotus et Sigebertus. Quibus subscribendum videtur, ut pote auctoribus gravissimis, subparibus, plerisque domesticis.
 
 
-[0667A] {#pl.89.0667a}
+[667A] {#pl.89.667a}
 8. Sic igitur Bonifacii aetas componi potest. Anno circa 680 Creditoni in Devonia natus est, Winfred appellatus. Monachis coenobii Adescamcastrensis traditus est fere septennis. Apud Nutscellenses monachos litteras didicit adolescens, sacerdos factus anno aetatis trigesimo, Christi circa 710. Paulo post a Patribus in concilio quodam apud West-Saxones adunatis mittitur Cantuariam ad Berectwaldum archiepiscopum, oblaturus capitula in synodo sancita. Anno fere 716 in Frisiam primo trajecit, ut constat ex Caroli ducis Francorum cum Radbodo discidio tum temporis fervente, quod anno praedicto agitari coepit. Belli tempus evangelicae praedicationi haud idoneum ratus Bonifacius, vix dimidio anno expleto, patriam repetiit. Anno 718, seu abdicata seu recusata abbatis dignitate, iterum Frisiam cogitat, et Danielis episcopi litteris munitus, ineunte autumno, Romam petit, a Gregorio papa II benedictionem accepturus. Qua accepta, redeunte vere, cum Gregorii litteris Idibus Maii, Leonis Augusti anno 3, indict. 2, id est, anno 719 datis, in Germaniam mittitur. Frisia adita cum Willibrordo, exegit annos tres, post Thuringis et Hessis quamplurimis Christianam religionem persuadet. Quo nuntio accepto, laetus Gregorius Bonifacium ad se arcessitum episcopali ordinatione dignatur, Leonis imp. anno 7, indict. VI, prid. Kal. Decemb. Eumdemque Gregorius Tertius archiepiscopali dignitate et pallio donavit anno 732. Ea dignitate auctus Bonifacius posteaquam tertio Romam profectus est, anno 742 synodum in Germania celebrat, ejusque acta anno sequenti in synodo Liptinensi confirmat. Tum anno 744 concilium apud Suessionas cogit. Anno postero sedi Moguntiacensi incardinatur, qui fuerat hactenus indefinitae sedis archiepiscopus. Pippinum in jam dicta urbe Suessionica Regem inungit anno 750. Ac demum in Frisia pro religione, quam tanto studio vivens praedicaverat, mortem oppetiit senex, annorum circa quinque et septuaginta. Quae omnia ex ipsius Actis et adjectis notationibus conspicua sunt.
 
 
-[0667C] {#pl.89.0667c}
+[667C] {#pl.89.667c}
 9. Othlonus ex Willibaldi contextu male intellecto scripsit, in lib. II, cap. 21, Bonifacium a novitiis fidei cultoribus, qui ipso die confirmationis sacramentum accepturi erant, martyrio fuisse affectum. Quod certe non sensit Willibaldus, sed loco neophytorum inimicos seu paganos dicit irruisse in Bonifacium die praestituto, quo neophytis manus impositio fieri debebat. Willibaldi mentem explicat anonymus his verbis: Evangelici sermonis praeco totam tuba salutari intonuit Frisiam. Ast serpens antiquus, omnium bonorum invidus, et ab initio saeculi semper inimicus humano generi, quosdam instigavit de gente crudeli, qui necdum fuerant a diabolicis superstitionibus emancipati, suos videlicet satellites contra famulum Dei suosque commilitones. Dicebant enim se mori malle quam patrios ritus derelinquere. Mox ut haec athletae Dei audierunt, cum proprio pastore quantocius ad vicum qui vocatur Dokinga gaudentes ibant, in quo noverant carnifices cum cruenta multitudine congregatos, ut trucidarent Dei famulos. Quanquam martyres sancti non sese carnificum manibus objecisse, sed eas potius in se generose admisisse, ab aliis auctoribus dicuntur. Sunt qui dicant istorum sicariorum progeniem hactenus exstare, albo capillorum globo in vertice notatam divinitus in diri sacrilegii signum.
 
 
-[0667D] {#pl.89.0667d}
+[667D] {#pl.89.667d}
 10. Socios martyres ita designat anonymus. Illucescente igitur gloriosi certaminis die, sanctus Eobanus ejus cooperator et coepiscopus, una cum caeteris sociis videlicet presbyteris, monachis, diaconibus quorum haec sunt nomina: Wintrung et Walthere simul et Adelhere sacerdotali gradu sublimati; Hamund, Scirbald et Bosa levitici ordinis officio deputati; Waccar et Gundecar, Illehere et Batthewlf, monachiae vitae subditi, etc. Eadem fere nomina habent tum Willibaldus et Othlonus, tum Rabanus Maurus et Notkerus monachus, in Martyrologiis, nisi quod Othlonus pro Bosa legit Bderso; et pro Illehere Williheri; et Hadolt pro Batthewlf, seu Batowlf, Rabanus vero et Notkerus Hadowlfe. Addit anonymus: Numerus quoque fuit sanctorum martyrum, qui cum beato pontifice Bonifacio passi sunt pro Christo, quinquaginta duo. Sed corpora supranominatorum martyrum aliorumque tredecim a fidelibus in sarcophago collocata sunt, et in navim cum beato pontifice Bonifacio immissa, felici gaudio cursuque prospero usque Trajectum pervenerunt. Illic vero cum hymnis et psalmis Dei suscepta fuerunt, et in Ecclesia quae est in honore sanctissimae Trinitatis consecrata, cum omni timore et veneratione sepulta. Non post multos autem dies corpus sancti Bonifacii ad Fuldense coenobium perlatum est. Alia quoque sanctorum martyrum corpora, quorum propter desidiam et negligentiam oblivioni tradita sunt nomina, sed in libro vitae procul dubio scripta, in eodem loco, ubi palmam martyrii susceperunt, a fideli populo suscepta sunt, in quo postea Christo propitio regalique praecepto pro honore sanctorum martyrum constructa est ecclesia. His in locis, videlicet Trajecti, Fuldae, Dockingae, in signis et virtutibus per sanctorum martyrum merita fideli populo divinitus praestantur beneficia. Hactenus anonymus, cujus lucubrationem in ms. Codice Compendiensi legimus. In Bedae epitome dicitur Bonifacius cum quinquaginta tribus martyrio coronatus fuisse. Numerum LII habent Hucbaldus Elnonensis monachus, in Vita sancti Lebuini; Joannes de Beka et Willelmus Heda, in Chron. Traject. Item Joannes Gerbrandus, in Chron. Belg. cap. 16.
 
 
-[0668B] {#pl.89.0668b}
+[668B] {#pl.89.668b}
 11. Haud multo post martyrium, sanctus Bonifacius solemni cultu apud Anglos cultus est. Cujus rei fidem facit epistola Cuthberti archiepiscopi Cantuariensis, inter Bonifacianas ordine 70, his verbis: Hunc inter egregios et optimos orthodoxae fidei doctores et amabiliter habemus, et laudabiliter veneramur. Unde in generali synodo nostra, ubi et de caeteris omnibus quae vestrae modo sanctitati paucis depromimus, et plenius inter nos conferebamus, ejus diem natalitium illiusque cohortis cum eo martyrizantis insinuantes statuimus annua frequentatione solemniter celebrare, etc. Lege epistolas 74 et 78. Nec ejus cultum neglexerunt Germaniae Galliaeve populi, qui sancti Bonifacii diem passionis paulo post ejus mortem ritu festivo celebrarunt, ut constat tum ex epistola 5 Lupi abbatis Ferrariensis, tum ex carmine quod Walafridus Strabus in ejus natali cecinit. Gaudia praesentis, Bonifaci sancte, diei Nos salvent, Domino dante, tuis meritis. Sanctus Meinwercus Paderbornensis episcopus, ineunte saeculo XI, diem sancti Bonifacii et sociorum ejus celebrari per totum episcopatum Patherbronnensem annua observantia instituit. Quin etiam eidem sancto martyri varia oratoria et ecclesias statim post ipsius mortem condiderunt, et religiosis votis frequentarunt.
 
 
-[0668C] {#pl.89.0668c}
+[668C] {#pl.89.668c}
 12. Prima sit ecclesia sanctorum Pauli et Bonifacii in loco martyrii Dockinga nomine exstructa, de qua Wionius refert hos versus Alcuino ascriptos, qui tamen inter Alcuini epigrammata non exstant. Hic Pater egregius meritis Bonifacius almis Cum sociis pariter fundebat sanguinis undam, Inclyta martyrii sumentes stemmata sacri. Terra beata nimis sanctorum sanguine dives! Transvolat hic victor miles ad praemia coeli. Suadeo quapropter curvato poplite supplex, Tu quicunque legis, terris his oscula fige, Spesque tibi fiat lacrymis ascendere coelum. Hic potuisset . . . . . Hic manet ille cruor cuncto pretiosior auro, Membraque coelesti rore haec [ Forsan, hic] perfusa quiescunt. Adjuvat hinc Paulus, doctor Bonifacius inde, Haec illis quoniam constat simul aula dicata. Dockinga sive Dockum, vulgo Dockem et Dockum, ad Burdonem amnem, Ecclesiae adjuncto monasterio (ut ex fine Vitae a sancto Willibaldo scriptae discimus) evasit in oppidum dioecesis Leowardensis, ubi Codex Evangeliorum sancti Bonifacii manu exaratus custodiri dicitur.
 
 
-[0669A] {#pl.89.0669a}
+[669A] {#pl.89.669a}
 13. Nec praetermittendum id quod Eginhardus in Annalibus (Annal. Franc. veter. apud Chesnium, t. II, pag. 14) et Fuldenses, ad annum 774 commemorant de ecclesia Fridislariensi. Quippe Carolo Magno in Italica expeditione adversus Desiderium Langobardorum regem occupato, Saxones, ut scribunt Annales Francorum, exierunt cum magno exercitu super confinia Francorum usque Buriaburg. Ipsi confiniales castellum sunt ingressi, et ipsi Saxones venerunt ad quamdam basilicam quae dicitur Fridislar, quam sanctus Bonifacius consecravit, atque per spiritum prophetiae praedixit quod nunquam incendio cremaretur. Coeperunt autem ipsi Saxones cum nimia intentione adversus ipsam basilicam, quemadmodum eam per quodlibet ingenium [Gallice engin] cremare potuissent. Et dum haec agerentur, apparuerunt quibusdam Christianis qui erant in castello, similiter et quibusdam paganis qui in ipso loco aderant, duo juvenes in albis vestibus, qui ipsam basilicam protexerunt, et non fuit concremata. Addunt Fuldenses: Unus tamen ex hostibus juxta basilicam, flexis genibus, additis lignis et igni incumbens, specie flantis repertus est mortuus. Idem factum Regino commemorat. Confer Acta sancti Wigberti abbatis ad. ann. 747, cap. 19.
 
 
-[0669B] {#pl.89.0669b}
+[669B] {#pl.89.669b}
 14. Ecclesia Parthenonis in Cellis appellati, qui Parthenon Fulda distat octodecim fere millibus passuum ad ortum solstitialem, juxta collimitium orientalis Franciae et tractus Hennebergii, anno 815 dedicata est ab Heistulfo Moguntiacensi archiepiscopo, rogatu Raitgeri Fuldensis Ecclesiae abbatis, in honorem Domini nostri Jesu Christi et sancti Bonifacii martyris, sancti Joannis Bapt., sanctorum Petri et Pauli, Martini, Benedicti, Ceciliae, ut legitur apud Browerum, in lib. II Antiq. Fuld., cap. 12.
 15. Mitto alias ecclesias seu oratoria quae sancto Bonifacio, tum primaevo illo tempore, tum procedente, dedicata sunt, ut veniam ad celebrem basilicae Fuldensis dedicationem. Ubi primum sancti martyris corpus Fuldam translatum est, porticu seu arcuato opere inclusum, inquit Browerus, lib. II Antiq., cap. 1, medio templo versus ortum solis in absida quievit, prope ab ara quam vivens condiderat vir sanctus, ubi tumulari mortuus optavit; atque distinctis intervallis hinc a Septentrione Liobam, praestanti religione et exploratae sanctitatis feminam, quae virginibus Bischofheimiensis monasterii praefecta fuerat; inde Sturmin abbatem ad Australem plagam, pari item sanctimonia, in sua quemque absida conditum habuit. Quod etiam Candidus, in Vita sancti Sturmii abbatis et Ruodolfus in Actis sanctae Liobae suo loco referendis tradunt. Huc pertinent versus Rabani Mauri, inscriptione 82, in ecclesia sanctae Mariae juxta sepulcrum sancti Bonifacii positi. Postquam martyrium explevit Bonifacius almus, Martyr et antistes aethera celsa petens; De Frisia huc vectus, cum theca hac rite locatus, Sanguinis hic partem liquerat hinc abiens. Desuper hunc tumulum Rabanus condere jussit Ad laudem sancti exiguus famulus, Indignus praesul, vernaculus attamen hujus. Pro quo tu, lector, funde preces Domino. Anno 778, sicuti in Annalibus Fuldensibus legitur, monachi Fuldensis coenobii, propter timorem Saxonum, assumptis secum sancti Bonifacii martyris ossibus, fugerunt de monasterio per millia fere XIV. Lege Vitam sancti Sturmii, num. 23, ad ann. 779. Reliquiae sacrae in tumulum relatae, nova basilica a sancto Eigile exaedificata, de qua in ejus Vita saeculo proximo, in crypta orientali repositae sunt, et super fornicis convexum locata ara in sancti Bonifacii honorem dedicata, uti et principalis ecclesia, quod ex vetusto Instrumento constat, relato a Browero, lib. II, cap. 3, in hunc modum: Anno Dominicae Inc. 818, indict. 12, mense Novemb., prima die mensis, dedicatum est hoc templum ab Heistolfo archiepiscopo Moguntiacensis Ecclesiae in honorem sancti Salvatoris, videlicet, nostri Jesu Christi et in honorem sanctae Dei genitricis Mariae et sancti Petri apost., et caeterorum apost. Domini et sancti Johannis Bapt. et sancti Bonifacii martyris Christi et aliorum plurimorum sanctorum, et translatum est ipsa die ab eodem archiepiscopo et caeteris episcopis atque sacerdotibus corpus sancti martyris Christi Bonifacii post martyrium ejus expletis annis LXV, mensibus IV, diebus XXVI, in locum quem praeparaverat ei venerabilis abbas Eigil una cum fratribus ejusdem monasterii magno studio et pia devotione. Asservantur etiamnunc in eadem basilica ejusdem sancti reliquiae, caput quidem in scrinio peculiari, ossa vero alia in theca pretiosa. Asservantur item nonnulli ipsius libri, quos ad Willibaldi caput 12 notavimus; pastorale pedum, cingulum et annulus. De sancto Bonifacio ista sint dicta.
 
 ### VERSUS QUI OLIM IN TEMPLO ARCIS MOGUNTINAE LEGEBANTUR.
 
 
-[0670C] {#pl.89.0670c}
+[670C] {#pl.89.670c}
 VERSUS QUI OLIM IN TEMPLO ARCIS MOGUNTINAE LEGEBANTUR.
 E stirpe natus regia Bonifacius, Britanniam ultro deserens, Auctoritate pontificis summi, fuit Apostolus Germaniae.

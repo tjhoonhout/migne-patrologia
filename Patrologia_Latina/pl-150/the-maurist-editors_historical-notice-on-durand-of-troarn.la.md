@@ -1,17 +1,17 @@
 ---
-id: pl.150.6950
-sigla: pl.150.historical-notice-on-durand-of-troarn
+id: pl.150.6950.la
+work: pl.150.6950
 title: "Historical notice on Durand of Troarn"
-work: "Historical notice on Durand of Troarn"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6950.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Durand of Troarn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA( Histoire littéraire de la France, VIII, 424)

@@ -1,17 +1,17 @@
 ---
-id: pl.008.6760
-sigla: pl.8.on-physics
+id: pl.008.6760.la
+work: pl.008.6760
 title: "On Physics"
-work: "On Physics"
 creator: "Marius Victorinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6760.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # On Physics
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Marius Victorinus  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 De physicis
 VICTORINI DE PHYSICIS LIBER.( Maii Coll. t. III.)
@@ -143,5 +142,5 @@ XXVI. Sitivit iterum in cruce Jesus, et exclamavit: Sitio. Sed causa sitis ejus 
 XXVII. Et hoc tamen licet a divino spiritu dictum credendum est; tamen, ut caetera, etiam hoc physicis rationibus paucis comprobemus 58 . Liberatos a morte passione dominica nos iterum ad immortalitatis statum perduxit; ac nos prius coelesti impares, nunc coelestibus sociavit. Quibusdam tamen hoc videtur injustum; non quia non potest Deus, sed quia justitiae suae non convenire videatur, cum protoplastum culpa adhuc vacuum et a crimine alienum, paradisi tantum dominum praestitisset, hoc donum Dei competens judicando; nunc post peccatum offensionemque revocato, cum non esset parum ad id rediisse quod fuerat, et coelestia regna concesserit. Quod tamen justissimum comprobatur. Si enim prius gratia sua, nullis devotionis officiis promerenti, paradisi sedem homini concesserat; utique nunc contra impatientiam carnis ac desideria iniquitatis jam mota, contra mundi principem et potestates ejus repugnantem, saeculo calcato; coeleste praemium oportuit repensare; ut et is qui, imitando Deum, vitam divinam in terris habuit constitutus in corpore, cum eodem corpore jam immortali facto coelos habitaret, jam terrenis sublatis. Deinde ad hujus muneris causam illud accedit, quod dignum est carnem hominis coelis inferre, cujus habitator Deus esse dignatus est: nec potest videri hominem contra meritum factum esse incolam coeli, cujus vaginam non dedignatus sit spiritus ipse Deus: justumque fuit corpus, in quo Deus habitando, terram visitare dignatus est, per quod particeps nostri ad immortalitatem genus nostrum perduxit, etiam in coelestibus collocare. Ubi namque Dei habitatio esse debet, nisi in regno Dei? Ubi autem regnum ejus nisi in coelis?
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 (1) Codd. dominum, ob male intellectum olim vocabuli compendium. (2) Codd. scilicet. (3) Codd. sui miraculo. (1) Codd. ei. (2) Codd. coaptatur. (1) Codd. Jam. (2) Subintellige egerat vel egisset. (3) Codd. una substantia. (4) Ita codd. (5) Codd. aut. (6) Ita cod. pro omnes. (1) Hellenismus. (2) Sic loquitur ferreus Victorinus, a caeteris scriptis suis minime dissonans. Intellige autem essentiam efficere non possent. (3) Subintellige stare, id est essentiam. (4) Codd. quis, pro Deus. (1) Codd. miscere, pro dinoscere. (2) Id est non factus ut Deo utilis esset, qui nullius eget. (1) Codd. ab omnibus. (2) Ita codd. (3) Ita codd. pro caeterum. (1) Codd. aut non. (2) In margine corrigitur causa. (3) Notemus de gratia Dei auxiliante doctrinam antiquissimi auctoris Victorini. (4) In margine glossa sapientissime. (5) Codd. magis. (6) Nempe abjecit. (1) Sermo jam est de Adamo. (2) Id est manducavit. (3) Nempe victa Eva. Est autem hellenismus abἐχομένη, (4) Scilicet quatenus vitium est. Caeteroquin legesis Lactantii hac super re doctrinam in opusculo de ira Dei. (5) Codd. haec. (1) Adquin pro atqui. (2) Ita codex antiquior pro iisdem. (3) In codd. videtur judex. (4) Ita prorsus codd. (5) Codd. absolutione. (6) Id est competit. (1) Codd. ipsud. (2) Codd. gignantis heic et infra. (1) Codd. quoddam idem. (2) Codd. adquin. (3) Codd. magis. (4) Ita codd. (5) Codd. que. (6) Codd. necessaria. (1) Codd. aut. (1) Codd. credant. (2) Codd. oppressione. (3) Baruch. III, 36. seq. Et notemus antiquissimam Victorini nostri auctoritatem pro divina Baruchi prophetia. (4) I. Petr. II, 22. (1) Codd. per quam. (2) Codd. admitteret. (3) Codd. ad. (4) Id est cibum non coepisset. (5) Mallem qui quidem. (1) Vel intellige aquam, vel scribe divina. (1) Codd. loco. (2) Codd. comprobamus.

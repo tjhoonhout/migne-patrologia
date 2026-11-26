@@ -1,17 +1,17 @@
 ---
-id: pl.096.6746
-sigla: pl.96.testimony
+id: pl.096.6746.la
+work: pl.096.6746
 title: "Testimony"
-work: "Testimony"
 creator: "Juan Mariana"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1252A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6746.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Testimony
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Juan Mariana  
 **Series**: PL 96  
 **Columns**: 96–1252A  
-
 [96] {#pl.96.96}
 Testimonium
 DE HOC CHRONICO MARIANAE TESTIMONIUM.

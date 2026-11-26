@@ -1,17 +1,17 @@
 ---
-id: pl.029.767
-sigla: pl.29.appendix
+id: pl.029.767.la
+work: pl.029.767
 title: "Appendix"
-work: "Appendix"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 29"
+authority-type: father
+edition: "PL 29"
 columns: "29"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/767.xml)"
 status: current
-anchors: "sigla.reference — {#pl.29.colN}"
+anchors: "migne-column — {#pl.29.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.29.colN}"
 **Author**: Uncertain author  
 **Series**: PL 29  
 **Columns**: 29  
-
 [29] {#pl.29.29}
 Appendix
 APPENDIX AD DIV. BIBLIOTHECAM S. HIERONYMI.
@@ -32,57 +31,57 @@ ABBREVIATIO CHRONICAE.
 AETAS PRIMA.
 
 
-[0871C] {#pl.29.0871c}
+[871C] {#pl.29.871c}
 Adam cum esset centum XXX annorum genuit Seth. Seth autem habens annos CV genuit Enos, vivente Adam, et habente annos CCXXXV. Enos quippe habens annos XC genuit Cainan, vivente Adam, et habente annos CCCXXV. Cainan vero habens annos LXX genuit Malaleel, vivente Adam et habente annos CCCXCV. Malaleel habens annos LXIV genuit Jareth, vivente Adam, et habente annos CCCLX. Jareth autem habens annos CLXII genuit Enoch, vivente Adam, et habente annos DCXXII. Enoch vero habens annos LXV genuit Mathusalem, vivente Adam et habente annos DCLXXXVII. Et Mathusalem habens annos CLXXXVII genuit Lamech, vivente Adam, et habente annos DCCCLXXIV. Lamech enim habens annos CLXXXII genuit Noe. Noe habens annos D genuit Sem. Sem autem habens annos C diluvium factum est. Et hic perficitur numerus annorum millesimus sexcentesimus quinquagesimus sextus.
 
 ### AETAS SECUNDA.
 AETAS SECUNDA.
 
 
-[0871D] {#pl.29.0871d}
+[871D] {#pl.29.871d}
 Anno secundo post diluvium, Sem annorum centum 2 duorum genuit Arfaxat. Arfaxat vero habens annos XXXV genuit Sale. Sale autem habens annos XXX genuit Heber. Heber autem habens annos XXXIV genuit Falech. Falech habens annos XXX genuit Reu. Reu habens annos XXXII genuit Seruch. Seruch habens annos XXX genuit Nachor. Nachor habens annos XXIX genuit. Thara. Thara habens annos LXX genuit Abraham. Hic finitur numerus secundae aetatis annos habens CCXII. Et fiunt simul anni duarum aetatum MDCCCCXLVIII.
 
 ### AETAS TERTIA.
 
 
-[0872C] {#pl.29.0872c}
+[872C] {#pl.29.872c}
 AETAS TERTIA.
 Abraham cum esset centum annorum genuit Isaac. Isaac autem habens annos LX genuit Jacob. Jacob habens annos XC genuit Joseph, qui vixit annos CX. Fueruntque ab eo usque ad egressionem filiorum Israel 3 usque ad Josue anni XL. A Josue ergo usque ad Othonielem, sunt anni XXVI. Et ab Othoniele usque ad Aoth, anni XL. Ab Aoth vero usque ad Debbora, fiunt anni LXXX. A Debbora autem usque ad Gedeonem, fiunt anni XL. Et a Gedeone usque ad Abimelech, anni XL. Ab Abimelech enim usque Thola, fiunt anni III. A Thola quippe usque ad Jair, anni sunt XXIII. A Jair vero usque ad Jephte, sunt anni XXII. Et de Jephte usque ad Abessan, fiunt anni VI. De Abessa autem usque ab Achialonem, sunt anni VII. Ab Achialone usque ad Labdonem, fiunt anni X. A Labdone vero usque ab Samsonem, fiunt anni VIII. Et a Samsone usque Heli, anni XX. Ab Heli enim usque ad Samuelem, sunt anni XL. Et a Samuele usque ad Saulem, sunt anni XII. A Saule ergo usque ad David sunt anni XX. Hic perficitur numerus tertiae aetatis annorum DCCCCXLII. Et fiunt simul anni trium aetatum MMDCCCXC.
 
 ### AETAS QUARTA.
 
 
-[0873A] {#pl.29.0873a}
+[873A] {#pl.29.873a}
 AETAS QUARTA.
 A David usque ad Salomonem, fiunt anni XL. A Salomone autem usque ad Roboam, computantur anni XL. Et a Roboam usque ad Abiam, sunt anni XVII. Ab Abia usque ad Asa, fiunt anni III. Et ab Asa usque ad Josaphat, anni XLI. A Josaphat autem usque ad Joram, sunt anni XXV. De Joram ad Azariam, fiunt anni VIII. Et ab Azaria usque ad Athaliam, fit annus unus. Ab Athalia enim usque ad Joam, sunt anni VI. A Joa vero usque ad Amaziam, sunt anni XL. Et ab Amazia usque ad Oziam, sunt anni XXIX. Ab Ozia autem usque ad Joatham, fiunt anni LII. De Joatham usque ad Achaz, sunt anni XVI. Et ab Achaz usque ad Ezechiam, sunt anni XVI. Ab Ezechia ergo usque ad Manassen, sunt anni XXIX. A Manasse vero usque ad Amon, sunt anni LV. Ab Amon usque ad Josiam, sunt anni duo. Et de Josia usque ad Joachim, sunt anni XXXI. A Joachim usque ad Sedechiam, sunt anni XI. De Sedechia usque ad Nabugorosor anni XI. Hic finitur numerus quartae aetatis continens annos CCCCLXIII. Et anni quatuor aetatum fiunt simul MMMCCCLXIII.
 
 ### AETAS QUINTA.
 
 
-[0873B] {#pl.29.0873b}
+[873B] {#pl.29.873b}
 AETAS QUINTA.
 Sunt anni quintae aetatis usque ad Cyrum XXX. A Cyro usque ad Cambisem, sunt anni XXX. A Cambise usque ad Darium anni IX. A Dario usque ad Xerxen anni XXXVI. A Xerxe usque ad Artaxerxen, sunt anni XXI. Et de Artaxerxe usque ad Darium, sunt anni XL. A Dario usque ad item Artaxerxen, anni XIX. Ab Artaxerxe autem usque item Artaxerxen, fiunt XL. Et ab Artaxerxe usque Arsen, anni XXVI. Ab Arse vero usque ad Darium fiunt anni IV. A Dario autem usque ad Alexandrum, sunt anni VI. Ab Alexandro enim usque ad Ptholemaeum, sunt anni V. Et de Ptholemaeo usque ad Philadelphum, fiunt anni XL. A Philadelpho usque ad Evergetem, anni XXXVIII. Ab Evergete autem usque ad Philaphatorem, fiunt anni XXVI. A Philaphatore enim usque ad Epiphanem, sunt anni XVII. Et de Epiphane usque ad Philometorem, anni XXIV. A Philometore quidem usque item ad Evergetem, anni XXXV. Et ab Evergete usque ad Soterem, sunt anni XXIX. A Sotere usque ad Alexandrum, anni XVII. Ab Alexandro vero usque ad Ptholemaeum, fiunt anni X. A Ptholemaeo usque ad Dionysium, anni VIII. A Dionysio vero usque ad Cleopatram, sunt anni XXX. Et a Cleopatra usque ad Julium Caesarem, anni duo. A Julio usque ad Octavianum Augustum, sunt anni V. Et ab Octaviano Augusto usque ad Christum, fiunt anni XLII. Hic finitur quinta aetas annos habens DLXXX [ Lege DLXXXIX]. Et fiunt simul anni quinque aetatum MMMDCCCCLII.
 
 ### AETAS SEXTA.
 
 
-[0873C] {#pl.29.0873c}
+[873C] {#pl.29.873c}
 AETAS SEXTA.
 A nativitate Domini nostri Jesu Christi usque ad Tiberium, numerantur anni 4 XXIV. A Tiberio vero usque ad passionem Christi, sunt anni XV [ Lege XVIII, ex Beda ]. Et a Christi passione usque ad Gaium, sunt anni V. A Gaio usque ad Claudium, anni IV. Et a Claudio usque ad Neronem, fiunt anni XIV. A Nerone vero usque ad Vespasianum, sunt anni XIV. Et de Vespasiano usque ad Titum, anni IX. A Tito usque ad Domitianum, anni duo. Et a Domitiano usque ad Nervam, anni XVI. A Nerva usque ad Trajanum, fit annus unus. A Trajano quidem usque ad Adrianum, anni XIV [ Pro XIX]. Ab Adriano usque ad Antoninum, fiunt anni XXI. Et ab Antonino usque ad item Antoninum, anni XXIII. Ab Antonino autem usque ad Commodum, fiunt anni XIX. A Commodo enim usque ad Helvium Pertinacem, anni XIII. Et de Helvio usque ad Severum, fit annus unus. A Severo usque ad Antoninum Caracallam, sunt anni XVIII. Ab Antonino Caracalla usque ad Macrinum, anni VII A Macrino vero usque ad Aurelium fit annus unus. Et de Aurelio usque ad Alexandrum, anni IV. Ab Alexandro usque ad Maximinum, fiunt anni XIII. A Maximino quoque usque ad Gordianum, anni III. A Gordiano ad Philippum anni VI. Et a Philippo usque ad Decium, anni VII. A Decio usque ad Gallum et Volusianum, annus unus. A Gallo ad Valerianum anni duo. A Valeriano usque ad Claudium, anni XV. A Claudio enim usque ad Aurelianum, anni duo. Ab Aureliano usque ad Tacitum, anni V. A Tacito usque ad Probum, anni duo. A Probo ad Carum, anni V. Et a Caro usque ad Diocletianum, anni duo. A Diocletiano vero usque ad Constantinum, anni fiunt XX. De Constantino usque ad Constantium, anni XXX. A Constantio usque ad Julianum anni XXIV. Et a Juliano usque ad Jovianum, anni duo. A Joviano ergo usque ad Valentinianum fit annus unus. De Valentiniano usque ad Valentem, anni XI. Et de Valente usque ad Theodosium, anni IV. A Theodosio vero usque ad Archadium, anni XVII. Ab Archadio usque ad Honorium, anni XIII. Ab Honorio usque ad Theodosium, anni XV. A Theodosio usque ad Martianum anni XXVI. Et a Martiano usque ad Leonem, anni VI. A Leone vero usque ad item Leonem, anni XXVII. Item a Leone usque ad Zenonem fit annus unus. Et de Zenone usque ad Anastasium, fiunt anni XVI. Ab Anastasio vero usque ad Justinum, sunt anni XVII. Et a Justino usque ad Justinianum, anni IX. Item a Justiniano usque ad Justinum sunt anni XXXIX. Item a Justino usque ad Tiberium, anni XIII. A Tiberio usque ad Mauricium, fiunt anni IV. A Mauricio usque ad Focam sunt anni XX. A Foca usque ad Heraclium, anni VIII. Ab Heraclio usque ad 5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . fiunt anni XXVII. A Constantino usque ad Justinianum, anni XVII. A Justiniano usque ad Pippinum seniorem fiunt anni duo. A Pippino seniore usque ad Carolum, anni XXVII. A Carolo usque ad Pippinum et Carlomanum, anni XXVII. Et a Pippino et Carlomano usque dum Pippinus rex constitutus est, fiunt anni X. A Pippino vero usque ad Carlum et Carlomanum, anni XVII. Et a Carlo et Carlomano usque ad Carlum, fiunt anni IV. Et inde Domnus Karolus solus regnum suscepit, et Deo protegente, gubernat usque in praesentem annum feliciter, qui est annus regni ejus XLII, imperii autem IX. Sunt autem totius summae ab origine mundi anni usque in praesentem annum MMMMDCCLXI 6 . A Hludowico Imperatore usque ad Hlotharium anni XXVII. A Hlothario imperatore usque ad Hlotharium filium ejus, anni XVIII.
 
 ### ADMONITIO IN SUBSEQUENTEM COLLECTIONEM VARIANTIUM LECTIONUM.
 
 
-[0874D] {#pl.29.0874d}
+[874D] {#pl.29.874d}
 ADMONITIO IN SUBSEQUENTEM COLLECTIONEM VARIANTIUM LECTIONUM.
 
 
-[0875] {#pl.29.0875}
+[875] {#pl.29.875}
 Variantes subsequentes Lectiones collegit in unum corpus clarissimus vir, summus in re archeologica, Blanchinus. Desiderio valde habentes in hac nova recensione Bibliothecae Divinae opus quam maxime locupletari, non dubitavimus in appendicem huc afferre documentum cujus opportunitas patet ex titulo: Divina Bibliotheca, seu Variantes Lectiones Veteris Testamenti juxta Hebraicam veritatem translati, et Novi Graecae fidei redditi a S. Eusebio Hieronymo Stridonensi presbytero, nunc primum in lucem emissae, ex antiquissimo codice manuscripto Toletanae Ecclesiae, Gothicis litteris scripto, et ad editionem Bibliorum Sacrorum F. Joannis Hentenii Nechliniensis, anno Domini 1569, Lugduni excussorum apud Gulielmum Rovillium, sub Scuto Veneto, diligentissime exacto, atque cum eadem editione summa fide collato, a doctissimo viro magistro Christophoro Palomares, cujus collationis exemplar autographum exstat in bibliotheca Vaticana, n. 50. Documenti succincte sic exposita ratione, submittit judiciosus Collector praefationem ab ipso Christophoro exemplari suo praepositam, non alia admonitione jure putans clariore opus esse. Sic igitur se habet laudata praefatio:
 En, candide lector, ex bibliotheca Toletanae Ecclesiae Vulgatae editionis manuscriptum pervetustum exemplar, litteris Gothicis exaratum; quae licet a Latinis elementis fluxerint, adeo tamen a Latina elegantia degeneraverunt, ut primo intuenti potius Hebraeas aut peregrinas quasdam notas referant, quam Latinas; ac propterea difficillimae lectu sint. Augent hanc difficultatem quarumdam litterarum inter se maxima similitudo, compendia dictionum, connexio verborum, rara periodorum distinctio, nulla ferme ortographiae nec punctorum ratio; quo fit ut passim lector cogatur haerere, et de vera lectione dubitare. Universam istam difficultatem, assiduitate lectionis, et sedula cura superavi: atque ita integra fide lectiones istius exemplaris in margine hujus excussi transcripsi, denuo cum illo contuli et correxi, ne forte aliquae falsae subreperent: nonnullas etiam, quae nimium ab excussis discrepabant, vel depravata videri poterant, iterum et tertio revisi, ut integrum et sincerum eumdem Gothicum codicem tibi exhiberem. Plurimas item lectiones a barbaro scriptore, et Latinae linguae prorsus ignaro vitiatas, quemadmodum scriptas reperi, exscripsi; quia saepius ex eis conjici facile potest, quae olim fuerit pura et germana lectio; istius tamen rei nullum judicium feci, quia cum hoc munus susceperim mandato illustrissimi D. D. mei Gasparis a Quiroga cardinalis et archiepiscopi Toletani, tantum mihi ab eo injunctum fuit, ut lectiones Gothicas, quae ab excussis differunt, exciperem, illarum examen et lectionem relinquens congregationi a domino nostro Xisto Quinto factae pro recognoscenda et exornanda Vulgata editione, cui praeest doctissimus pariter acris ingenii, et maturi judicii vir, illustrissimus dominus cardinalis Carafa. Enim vero, quamtumvis infelicem et barbarum exceptorem hic noster codex sit nactus, sua tamen vetustate multas lectiones maximi momenti, quae valde utiles, et usui futurae sunt, eis quibus sacrorum Bibliorum recognitio demandata est, conservavit, quae temporis injuria in aliis codicibus interciderant. Qua porro aetate scriptum sit, certo sciri nequit; illud solum constat, sexcentesimo ab hoc anno Joannem quemdam Cordubensem episcopum ad alia exemplaria istum codicem tamquam vetustum castigasse, atque veluti e re pretiosissima donum ex eo fecisse Ecclesiae Hispalensi, ut idem Joannes in fine hujus exemplaris scripsit caracteribus Gothicis majoribus, his verbis: In nomine Domini Salvatoris nostri Jesu Christi. Auctor possessorque hujus libri, in quo vetus novumque omne sacrum Testamentum continetur, Servandus divae memoriae fuit: cum enim vero natus eruditusque in beata Spalensi sede, postea cathedram Bastigitanae meruit tenere: a quo inclito viro concessus est hic codex Joanni sodali intimoque suo. Qui etiam postquam in hanc eximiorem sedem Spalensis nutritus, et a patruo suo beatae memoriae Stephano sapientissimo luculentissimoque Spalensis episcopo eruditus, ac sacerdotii ordine dedicatus, ad Carthaginem sedem missus est episcopus; et item inde translatus, Cordubae magnaeque regiaeque praesul electus, ex qua sede egregie incolomis corpore et mente, decrevit hunc codicem compte perfectum, Domino Deo offerre in supra fata Spalensis sede penes memoriam Sanctae semperque Virginis Mariae decimo kalendas Januarias aera millesima vigesima sexta, cum tali ditione, ut nullus clericorum audeat hunc codicem . . . . aut mutare a . . . . . . , ac e supra fata sede. Et si quis, quod absit, fecerit, sit a Deo, et angelis suis, sanctisque omnibus condemnatus. Haec ille. Scimus autem ab hoc Joanne istum codicem ex aliis esse correctum, quia dicit, se hunc librum mittere compte perfectum: unde a libro Geneseos usque ad Apocalypsim in eo visuntur nonnulla verba erasa, quaedam mutata, alia pleraque litteris Gothicis recentioribus inter lineas vel in margine addita; ea autem, quae ita mutantur vel adduntur, non ejus generis sunt, de quibus suspicari possit, esse glossas ab aliquo studioso ascriptas (nullae enim hujusmodi insunt); sed ipsamet loca indicant esse correctionem ex aliis libris factam, quod singulis in locis, istis verbis, additur vel adduntur, significavi, vel longiori oratione admonui. Quod si quae in margine scripta inveni non recentius emendata, sed ex colore atramenti, et characteris forma, ea esse novi, quae per oscitantiam idem scriptor praetermisit, et sarsit; haec; inquam, non animadverti nec mutavi, sed tamquam certam et germanam lectionem intacta reliqui. Caeterum, ut brevitati et angustiae marginis consulerem, quibusdam notis sum usus, quarum significatio haec est: Ea quae non habet Gothicus codex, sed in excusso redundant, linea--per medium secui; si una tantum littera adimenda fuit, transversa virgula / confodi; si ista, quae his lineis auferuntur, quod frequenter accidit, a Joanne praedicto in margine vel inter lineas ex aliis exemplaribus suppleta sunt, cruce + super prima dictione et in margine posita, illis verbis, additur vel adduntur, significavi. Quae autem excussus codex non habet, sed ei ex manuscripto sunt inserenda, hoc pyramidali tetragono caudato * indicavi, ut lectio, quae in margine hoc signo affecta est, eo in loco, ubi idem signum in contextu est fixum, inseratur, et cum excussa lectione copuletur; Varias lectiones asterisco + notavi, subter excussas deducta linea, ut loco eorum verborum, quae asterisco et linea signata sunt, ea legantur, quae etiam asterisco in margine sunt notata; Quando verba tantum transponi debent, ut ea, quae posteriorem locum tenent, prius legantur, sub posterioribus lineam produxi binis his " linearum frustis supra dictionem priorem fixis, eisdem frustis inter eas dictiones collocatis, ubi haec posteriora verba praelegenda sunt; Demum, ne multa minuscula visum effugerent, hoc signum, §, lineis excussis praefixi, nihil aliud indicans quam in ea linea quidpiam esse vel ablatum vel immutatum. Hac igitur ratione totus codex 7 summa et sincera fide, ut res tanta postulat, a me est transcriptus, praeter libros Baruch, et Psalmorum; nam ut tituli librorum tertii et quarti Regum in hoc exemplari praefantur, cum haec editio sit ex translatione divi Hieronymi, qui in praefatione in Jeremiam fatetur, se Baruch praetermisisse, ideo in his Bibliis desideratur: et propter eamdem causam, psalmi hujus exemplaris non consentiunt cum excussorum versione, sed sunt ex translatione divi Hieronimi, quae circumfertur inter ejus opera, ac propterea non fuit operae pretium varias Psalmorum lectiones exprimere. Accipe igitur, humanissime lector, eo animo, quo tibi offertur, hoc vetustum Vulgatae editionis exemplar; et si ex ingenti hoc nostro labore vel unum verbum primae suae puritati restitueris, tantam curam, et operam in re hac impendisse gratissimum mihi erit. Toleti decimo quinto kalendas Novembris anni millesimi quingentesimi octuagesimi octavi. »
 
 
-[0877] {#pl.29.0877}
+[877] {#pl.29.877}
 Cum vero praefationem hanc confecisset, opusque integrum vix esset typis mandaturus editor Palomares, ei curae venit de novo praefari haec ad lectorem:
 « Ultimam manum jam imposueram, cum incidi in duo loca divi Hieronymi ex epistolis ad Lucinium Baeticum, et ad Theodoram ejus uxorem; ex quibus constat, adhuc vivente divo Hieronymo, ejus opera, quae ad illum usque diem dictaverat (erat enim aetate decrepita) pervenisse ad Hispaniam Baeticam, in qua scriptum videtur hoc exemplar, ut conjectare licet ex verbis suprascriptis Joannis Hispalensis, Cordubae episcopi (Hispalis enim et Corduba in Baetica sitae sunt et quia in eodem exemplari, ut in praefatione monui, haec editio dicitur esse secundum translationem divi Hieronymi, credere par est, istum codicem fuisse transcriptum ex libris dicti Lucinii, vel ex eis, qui ab illis descripti in Baetica ferebantur; ac propterea rem gratam me lectori facturum existimavi, si verba divi Hieronymi hic subjicerem. Opuscula mea (inquit, epist. 28, ad Lucinium Baeticum) quae non sui merito, sed tua bonitate desiderare te dicis, ad describendum hominibus tuis dedi; ac frequenter monui, ut conferrent diligentius, et emendarent. (Et infra circa finem epistolae:) Ego insignia paupertatis, et quotidianae symbola poenitentiae tibi et sorori tuae misi, quatuor ciliciola apta proposito et usibus vestris, et codicem, hoc est Visiones Esaiae, quas nuper historica explanatione disserui. Et in epistola 29, ad Theodoram uxorem Lucinii Baetici, prosequens laudes Lucinii, ait: Omnem substantiam suam dispersit et dedit pauperibus, ut justitia ejus maneret in aeternum: nec patriae suae largitate contentus, misit Hierosolymarum, et Alexandrinae Ecclesiae tantum auri, quanto multorum possit inopia subveniri; quod cum multi mirentur, et praedicent, ego in illo magis laudabo fervorem et studium Scripturarum, quo ille desiderio opuscula nostra flagitavit; et missis sex notariis, quia in hac provincia Latini sermonis, scriptorumque penuria est, describi sibi fecit quaecumque ab adolescentia usque in praesens tempus dictavimus. »
 
@@ -95,11 +94,11 @@ LIBRI GENESIS.
 ### CAPUT I.
 
 
-[0879] {#pl.29.0879}
+[879] {#pl.29.879}
 CAPUT I.
 
 
-[0879A] {#pl.29.0879a}
+[879A] {#pl.29.879a}
 EDITIO BASILEEN. ANN. 1569. JO. ENTENII.-- Vers. 22. Crescite. ( Desideratur primum folium in Gothico exemplari TOLETANAE ECCLESIAE, et ideo verba hujus capitis usque ad hunc locum in eo non habentur.)--24. (Ex impress. ) secundum species: ( Ex Codice) juxta species. --26. universaeque terrae: universae terrae. --27. ad imaginem et similitudinem: et similitudinem. (Verba vero ad imaginem non habentur in contextu Gothici; sed litteris Gothicis sunt addita a Joanne Cordubensi, de quo in praefatione. )--31. cuncta quae fecerat: cuncta quae fecit.
 
 ### CAPUT II.
@@ -109,14 +108,14 @@ Vers. 2. Septimo: ( Lectio vetus ita etiam habebat; sed modo litteris Gothicis v
 ### CAPUT III.
 
 
-[0879B] {#pl.29.0879b}
+[879B] {#pl.29.879b}
 CAPUT III.
 Vers. 2. Cur praecepit vobis Deus, ut non comederetis ex omni ligno paradisi?: Cur praecepit Dominus Deus vobis ut non comederetis ex ligno paradisi? --11. Cui dixit Dominus: Cui dixit Deus.--Ibid. de quo praeceperam tibi: quae tibi praeceperam. (Litteris recentioribus relativum quae in quod mutatur. )--13. et dixit Dominus Deus: et dixit Dominus. --17. Comedes ex ea: Comedes eam. --19. Pane tuo: ( Cod. Pane.)--20. Et vocavit Adam nomen uxoris suae, Heva: Et vocavit Adam uxori suae, Heva. --23. Emisit eum Dominus Deus de paradiso: et emisit eum Dominus de paradiso.
 
 ### CAPUT IV.
 
 
-[0879C] {#pl.29.0879c}
+[879C] {#pl.29.879c}
 CAPUT IV.
 Vers. 1. uxorem suam Hevam; quae, etc.: uxorem suam; quae, etc.--Ibid. per Deum: per Dominum. --4. Abel quoque obtulit de primogenitis: Abel quoque de primogenitis. --7. peccatum tuum aderit: peccatum aderit. --9. nunquid custos: nun custos. --14. Ecce ejicis: Ecce ejicisti.--Ibid. et ero vagus: et ego vagus.--Ibid. profugus in terra: profugus super terram. --15. qui occiderit Cain, septuplum, etc.: qui occiderit Cain, in septuplum, etc.--Ibid. posuitque Dominus in Cain: posuitque Dominus Cain. --17. et peperit Henoch: et peperit filium nomine Henoch. --18. Irad genuit Mauiael, et Mauiael: Irad genuit Manuiahel, et Manuiahel. --21. et nomen fratris ejus Jubal: et nomen fratris ejus Jobal. --25. posuit mihi Deus: posuit mihi Dominus.
 
@@ -127,21 +126,21 @@ Vers. 1. nomen eorum Adam, in die, etc.: nomen eorum Adam et Eva, in die, etc. -
 ### CAPUT VI.
 
 
-[0880A] {#pl.29.0880a}
+[880A] {#pl.29.880a}
 CAPUT VI.
 Vers. 1. et filias procreassent: et filios procreassent. --2. filias hominum; filias eorum. --3. eruntque dies illius: eruntque dies vitae illius. --4. isti sunt potentes: isti potentes. --7. ab homine usque ad animantia, a reptili usque ad volucres coeli: ab homine usque ad animantia, reptile usque ad volucrem coeli. --9. Hae sunt generationes: Hae generationes. --13. disperdam eos cum terra: ( Additur eos litteris recentioribus. )--16. consummabis summitatem ejus: consumabis summitatem. --17. ut interficiam: et interficiam.--Ibid. subter Coelum et universa: subter Coelum universa. --21. et comportabis apud te; et erunt tam tibi, quam illis in escam: et portabis apud te; et erunt tam tibi, quam illis in cibum.
 
 ### CAPUT VII.
 
 
-[0880B] {#pl.29.0880b}
+[880B] {#pl.29.880b}
 CAPUT VII.
 Vers. 2. tolles septena, et septena; tolles septena septena.--Ibid. de animantibus vero immundis duo, et duo, masculum, etc.: de animantibus vero immundis duo, duo, masculum, etc. --3. de volatilibus coeli septena et septena de volatilibus coeli septena septena. --8. et de volucribus et ex omni: et de volucribus ex omni. --9. praeceperat Dominus Noe: praeceperat Deus Noe. --10. inundaverunt super terram: inundaverunt terram. --13. et uxor illius: uxor illius. --17. quadraginta diebus super terram: quadraginta diebus et quadraginta noctibus super terram. (Verba quadraginta noctibus scribuntur litteris recentioribus. )--18. vehementer enim inundaverunt: vehementer inundaverunt. --20. super montes: super omnes montes. --24. obtinueruntque aquae terram: obtinueruntque aquae terras.
 
 ### CAPUT VIII.
 
 
-[0880C] {#pl.29.0880c}
+[880C] {#pl.29.880c}
 CAPUT VIII.
 Vers. 1. cunctorumque animantium: cunctorum animantium. --3. reversaeque sunt aquae: reversaeque aquae.--Ibid. centum quinquaginta dies, requievitque arca: centum quadraginta dies, requievit arca. --7. et non revertebatur: et revertebatur. --9. extenditque manum suam: extenditque manum. --13. exsiccata esset: exsicasset. --15. Deus: Dominus. --17. cuncta animantia: cunctaque animantia.--Ibid. et universis reptilibus; et in universis reptilibus. --19. egressa sunt de arca: egressa sunt. --21. cogitatio humani cordis: cogitatio hominis cordis.--Ibid. omnem animam viventem: omnem animantem.
 
@@ -152,14 +151,14 @@ Vers. 1. replete: implete. --2. super terram: in terram. --5. de manu viri, et d
 ### CAPUT X.
 
 
-[0881A] {#pl.29.0881a}
+[881A] {#pl.29.881a}
 CAPUT X.
 Vers. 1. Hae sunt generationes: Hae generationes. --2. et Madai, et Javan: et Madai, Javan. --3. Ascenez et Riphath: Aschanez et Nipheth. --5. unusquisque secundum linguam suam et familias suas in nationibus suis: ( Haec verba scribuntur in margine litteris recentioribus praeter suam et suas, quae neque in margine scribuntur. )--7. filii autem Chus; Saba, Hevila: filii Chus; Saba, et Avila. --13. Ludim et Anamim: ( In margine sunt scripta litteris recentioribus. )--14. Laabim et Nephthuim et Phetrusim et Chasluim: Labaim Nephthuim, et Phetrusim et Caslaim.--Ibid. et Caphtorim: Caphtorim. --16. et Gergesaeum, et Havaeum, et Aracaeum, Sinaeum, et Aradium, Samaraeum, et Hamathaeum; e per hos: Gerseum, Hevaeum, et Aracaeum, Asannaeum, et Aradium, Samaritem, et Hamathaeum; et post haec. --19. usque ad Gazan: usque Gazan.--Ibid. usque Lasa. Hi sunt filii: usque Lesa. Hi filii. --21. nati sunt, patre, etc.: nati sunt, de patre, etc.--Ibid. Japheth majore, filii Sem; Aelam et Assur: Japheth priore. filii Sem; Aelam Assur. --23. Hus et Hul, et Gether, et Mes: Cus et Hul, et Gothor, et Mosoch. --27. et Adoran, et Uzal, et Decla, et Hebal: et Aduran, et Uzal, Decla, et Heula. --31. isti sunt filii; isti filii.
 
 ### CAPUT XI.
 
 
-[0881C] {#pl.29.0881c}
+[881C] {#pl.29.881c}
 CAPUT XI.
 Vers. 2. et habitaverunt: at habitaverunt. --6. unum est labium: unum labium. --10. Hae sunt generationes: Hae generationes.--Ibid. Sem erat centum annorum: Sem erat centum quadraginta ( vel decem) annorum (quia non potest certo dignosci, utrum sit quadraginta, vel decem, quia nota horum numerorum, quae Gothis simillima est, vetustate est ferme abrasa, sed potius videtur scriptum fuisse, quadraginta).--19. vixitque Phaleg: vixit Phaleg. --21. ducentis septem annis: trecentis septem annis. --25. centum decem et novem annis: centum decem annis. --27. Hae sunt autem generationes: Hae sunt generationes.--Ibid. Abram, Nachor: Abram, et Nachor. --31. et Sarai nurum suam, uxorem Abram filii sui: ( Haec verba adduntur in margine litt. Goth. vetust. alterius tamen scriptoris; atqui Abram neque in margine legitur. )
 
@@ -167,7 +166,7 @@ Vers. 2. et habitaverunt: at habitaverunt. --6. unum est labium: unum labium. --
 CAPUT XII.
 
 
-[0881D] {#pl.29.0881d}
+[881D] {#pl.29.881d}
 Vers. 2. faciamque te in gentem magnam, et benedicam tibi, et magnificabo nomen tuum: faciamque te in gentem magnam et magnificabo semen tuum. --6 et usque: usque. --7. aedificavit ibi altare: aedificavit altare. --8. orientem Bethel: orientem in Bethel.--Ibid. ab oriente Hai: ab oriente Achi.--Ibid. et invocavit nomen: et invocavit ibi nomen. --12. dicturi sunt, uxor illius est: dicturi sunt, quod uxor ipsius est. --16. et famulae: et familiae. --18. quidnam est hoc quod fecisti: quidnam est quod fecisti.--Ibid. indicasti mihi, quod: indicasti, quod.
 
 ### CAPUT XIII.
@@ -177,14 +176,14 @@ Vers. 3. et Hai: et Achi. --7. unde facta est, unde et facta est. --9. ego dexte
 ### CAPUT XIV.
 
 
-[0882A] {#pl.29.0882a}
+[882A] {#pl.29.882a}
 CAPUT XIV.
 Vers. 1. Amraphel: Amraphal.--Ibid. Chodorlahomor: Chodor rex Lacomer. --4. Chodorlahomor: Codor Lagomer. --5. Chodorlahomor: Chodor Lagomer.--Ibid. in Astaroth et Carnaim: in Astaroth Carnaim. --7. venerunt usque ad fontem Misphat; venerunt ad fontem Mesphat. --9. Chodorlahomor: Chodor lagomor. --10. et rex Gomorrhae: et Gomorrhae. --13. Et ecce unus: ecce unus. --15. percussitque eos, et, etc.: percussitque eos nocte, et, etc.--Ibid. Phoenicen: Obat. --17. Chodorlahomor: Chodor lagomor. --18. erat enim Sacerdos Dei Altissimi: ( Haec verba tantum scribuntur in margine litteris vetustis, et alio atramento. )
 
 ### CAPUT XV.
 
 
-[0882B] {#pl.29.0882b}
+[882B] {#pl.29.882b}
 CAPUT XV.
 Vers. 3. et ecce: ecce. --9. et respondens: respondens. --10. divisit ea per medium: divisit per medium. --17. et lampas: lampas. --20. et Cenezaeos, Cedmonaeos, et Hethaeos: et Cenezaeos, et Ecethmoneos Hethaeos.
 
@@ -195,7 +194,7 @@ Vers. 1. genuerat sibi liberos: genuerat liberos. --4. qui ingressus est ad eam:
 ### CAPUT XVII.
 
 
-[0882C] {#pl.29.0882c}
+[882C] {#pl.29.882c}
 CAPUT XVII.
 Vers. 1. Dominus: Deus. --3. Deus: Dominus. --6. vehementissime: vehementer.--Ibid. ponam te: ( Additur te.)--7. seminis tui: semini tuo. --10. pactum meum, quod: pactum, quod. --16. et reges populorum orientur ex eo: et reges populorum. --17. risit in corde suo, dicens: risit, dicens in corde suo. --18. Ismahel: Smael. --20. Ismahel: Smael. --23. Ismahel: Smael. --24. Abraham nonaginta et novem: nonaginta novem. --25. Ismahel filius suus: Smael filius ejus. --26. Ismahel: Smael.
 
@@ -206,21 +205,21 @@ Vers. 2. tabernaculi sui: tabernaculi. --4. laventur pedes vestri: lavate pedes 
 ### CAPUT XIX.
 
 
-[0882D] {#pl.29.0882d}
+[882D] {#pl.29.882d}
 CAPUT XIX.
 Vers. 1. vidisset eos, surrexit: vidisset, surrexit. --2. proficiscemini: proficiscimini. --3. et coxit: coxit. --4. quam irent: quam inirent. --10. introduxerunt: intromiserunt. --12. filios: filium. --14. filias ejus: filias suas.--Ibid. Surgite et egredimini: Surgite, egredimini. --15. duas filias: duas filias tuas. --17. locuti sunt ad eum, dicentes; salva, etc.: locutus est ad eum; salva, etc. --18. dixitque: dixit quoque. --26. respiciensque uxor: respiciens uxor. --29. recordatus est Abrahae; et liberavit, etc.-- recordatus Abrahae; et liberavit, etc. --30. filiae ejus cum eo: filiae ejus. --33. dederunt itaque: dederuntque. --34. Ut salvemus: et salvemus. --35. dederuntque etiam et illa nocte patri suo bibere vinum: dederunt et illa nocte patri vinum.--Ibid. vel quando: nec quando.
 
 ### CAPUT XX.
 
 
-[0883A] {#pl.29.0883a}
+[883A] {#pl.29.883a}
 CAPUT XX.
 Vers. 3. nocte: noctis. --7. uxorem, et orabit pro te, quia propheta est: uxorem, quia propheta est, et orabit pro te. --12. alias autem et vere: alias autem vere.--Ibid. et duxi eam in uxorem: et accepi eam uxorem. --16. memento te deprehensam: mementoque te deprehensam. --18. concluserat enim Dominus: concluserat Deus.
 
 ### CAPUT XXI.
 
 
-[0883B] {#pl.29.0883b}
+[883B] {#pl.29.883b}
 CAPUT XXI.
 Vers. 9. cum Isaac filio suo: cum filio suo. --10. ejice ancillam hanc: ejice ancillam.--Ibid. filius ancillae: filio ancillae. --16. contra: e contra. --20. est juvenis: est vir. --23. per Deum: per Dominum. --25. vi: ( Additur vi.)--26. responditque: respondit. --33. exercitus ejus: militiae ejus.
 
@@ -231,14 +230,14 @@ Vers. 3. Deus: Dominus. --5. ego autem et puer: ego et puer. --8. dixit autem Ab
 ### CAPUT XXV.
 
 
-[0883C] {#pl.29.0883c}
+[883C] {#pl.29.883c}
 CAPUT XXV.
 Vers. 11. Puteum nomine viventis: puteum viventis. --12. Ismahel: Smahel. --13. Ismahelis Nabaioth: Smahelis Nabeoth.--Ibid. Mabsam: Mabsar. --14. Massa: Massan. 16. et Jetur et Naphis: Jetur et Naves, vel Naaes. (Similia valde sunt Gothis a et u, atque in hoc loco certo sciri nequit, ut sit legendum. )--16. Ismahelis; et haec: Smahelis; et haec. --17. Ismahelis: Smahelis. --21. deprecatusque est Isaac Dominum: deprecatusque est Dominum. --23. dividentur: dividuntur. --24. in utero ejus: in utero. --25. vocatumque est nomen: vocavitque nomen. --29. coxit autem Jacob pulmentum: coxit autem pulmentum. --33. juravit ei Esau: juravit Esau.
 
 ### CAPUT XXVI.
 
 
-[0883D] {#pl.29.0883d}
+[883D] {#pl.29.883d}
 CAPUT XXVI.
 Vers. 6. mansit itaque: mansit autem. --8. et ibidem: Ibid. --9. et accersito eo: et accersito.--Ibid. mentitus es eam sororem: mentitus es sororem. --12. sevit autem Isaac: ( Ita videtur habuisse lectio vetus; nunc vero, ea ablata, recentioribus litteris seminavit Isaac scribitur.)--Ibid. in ipso anno: in illo anno. --14. habuitque possessiones: habuit quoque possessionem.--Ibid. ob hoc: ob haec. --17. discedens: descendens. --19. foderuntque in torrente, et repererunt aquam: foderunt in torrente, et repererunt ibi aquam. --21. Foderunt autem et alium: foderuntque alium. --25. invocato nomine: invocato ibi nomine. --26. locum cum venissent: locum venissent. --29. auctum benedictione: ac cum benedictione. --34. uxores duas: uxores.
 
@@ -249,7 +248,7 @@ Vers. 7. de venatione tua: venationem tuam. --8. consilis meis: sermonibus meis.
 ### CAPUT XXVIII.
 
 
-[0884B] {#pl.29.0884b}
+[884B] {#pl.29.884b}
 CAPUT XXVIII.
 Vers. 1. benedixit eum: benedixit. --5. pervenit: venit. --7. parentibus suis: (parentibus. additur in margine litteris recentioribus. )--9. Ismahelem: Smahelem.--Ibid. Ismahel: Smahel.--Ibid. Nabaioth: Nabeoth. --12. et acumen: et cucumen. --14. semen tuum: germen tuum.--Ibid. Occidentem et Septemtrionem: Occidentem Septemtrionem.--Ibid. et in semine: et semini. --17. non est hic: non hic.--Ibid. et porta coeli: et portae coeli. --18. ergo Jacob mane: ergo mane. --20. in via, per quam ego ambulo, et dederit mihi panem: in viam, per quam ambulo, et dederit mihi panes.
 
@@ -260,35 +259,35 @@ Vers. 2. tres quoque greges: tresque greges. --3. morisque erat: moris quippe er
 ### CAPUT XXX.
 
 
-[0884C] {#pl.29.0884c}
+[884C] {#pl.29.884c}
 CAPUT XXX.
 Vers. 1. invidit Sorori suae: invidet Sorori. --10. edente filium: edente filio. --13. quippe me: quippe.--Ibid. appellavit eum Aser: appellavit nomen ejus Aser. --16. redeuntique ad vesperam Jacob de agro, egressa est in occursum ejus Lia, et ait; ad me, inquit: redeuntique ad vesperam Jacob, egressa est in occursum Lia; et ad me, inquit.--Ibid. dormivitque cum ea: dormivit cum ea. --17. exaudivit Deus: exaudivit Dominus. --19. Lia concipiens: Lia concepit. --20. dotavit me: ditavit me. --22. Recordatus quoque Dominus: Recordatus est Dominus. --25. in patriam meam: in patriam. --26. tu vero nosti: tu nosti. --27. ait illi Laban: et ait Laban. --30. antequam venirem ad te: antequam venirem.--Ibid. tibi Deus: tibi Dominus. --31. at ille ait: at ille.--ibid. nihil volo: nihil prorsus volo. (Ita videtur habuisse vetus lectio; quia post vocem nihil, p semierasum est, et caetera sunt ablata, et atramento recentiori superscriptum V in dictione volo.)--33. respondebitque: responditque. --33 et 34. argues. dixitque Laban: arguent. Dixit Laban. --35. hircos, et arietes: hircos, arietes.--Ibid. cunctum autem: ac cunctum.--Ibid. tradidit: et tradidit. --36. generum, qui pascebat: generum suum, qui pascebat. --37. et ex platanis: et plataninas.--Ibid. spoliata fuerant, candor apparuit: scoriata fuerint, candore paravit.--Ibid. integra fuerant: integra erant. --39. colore respersa: colore dispersa. --40. virgas in canalibus: virgas.--Ibid. et nigra quaeque, Laban: quaeque et nigra, Laban. --42. erat: erant.
 
 ### CAPUT XXXI.
 
 
-[0885A] {#pl.29.0885a}
+[885A] {#pl.29.885a}
 CAPUT XXXI.
 Vers. 1. quae fuerunt Patris: quae fuit patris. ----3. maxime dicente: maximeque dicente. --6. totis viribus servierim: totis viribus meis servierim. --8. greges alba: greges albae. --11. Angelus Dei: Angelus Domini. --12. universos masculos: omnes masculos. --14. responderuntque Rachel: responderunt Rachel. --16. tibi Deus, fac: tibi, fac. --18. omnem substantiam suam: omnem substantiam. --20. socero suo, quod: socero, quod, etc. --21. pergeret: pergerent. --23. comprehendit eum in Monte: comprehendit in monte. --25. cumque ille consecutus fuisset eum: cum ille consecutus eum. --26. quasi captivas: ( Ita etiam habet lectio vetus; litteris vero recentioribus quasi captivas ducens legitur. )--27. et citharis: et cithara. --28 et 29. et nunc quidem. Valet, etc.: et nunc valet quidem.--Item 29. patris tui: patris vestri.--Ibid. contra Jacob: cum Jacob. --20. Esto ad tuos: et si tu ad tuos. --32. inveneris, aufer: inveneris, et aufer. --35. accidit mihi: accedit mihi. --36. timensque: tumensque.--Ibid. peccatum meum sic: peccatum sic. --39. furtim perierat: furti perierat. --40. fugiebatque somnus: fugiebat somnus. --41. sicque per viginti: sic per viginti.--Ibid. pro gregibus tuis: pro gregibus. --42. nisi Deus: et nisi Deus.--Ibid. et timor: et timoris.--Ibid. forsitan modo nudum: forsitan nudum. --43. respondit ei Laban: filiae meae, et filii: respondit Laban: filiae et filii. --47. tumulum: tumulus. --49. intueatur et judicet Dominus: intueatur Dominus, et judicet. --53. intravit ergo Jacob: intravit Jacob. --55. reversusque est in locum: reversus in locum.
 
 ### CAPUT XXXII.
 
 
-[0885C] {#pl.29.0885c}
+[885C] {#pl.29.885c}
 CAPUT XXXII.
 Vers. 1. Jacob autem abiit in itinere, quod coeperat: Jacob quoque abiit in itinere, quo coeperat. --3. et nuntios: nuntios.--Ibid. in regionem Edom: regionis. Edomi. --6. reversique sunt nuntii: reversique nuntii.--Ibid. in occursum tuum: in occursum tibi. --10. miserationibus tuis, et veritate tua, quam, etc.: miserationibus, et veritatem, quam, etc. Ibid. regredior: egredior. --11. de manu fratris mei Esau: de manu fratris mei, de manu Esau. --13. dormisset: obdormisset. (Ita modo legitur litteris vetustis Gothicis, abrasa priori lectione.)--Ibid. separavit de his: separavit. --14. et arietes: arietes. --15. cum pullis suis: cum filiis suis. --17. habueris fratrem meum Esau: habueris Esau fratrem meum.--Ibid. cujus sunt ista: cujus ista. --18. Domino suo: Domino meo. --20. videbo illum, forsitan: videbo, forsitan. --22. mature surrexisset: mane surrexisset. --28. At ille: ( Adduntur verba at ille.)--30. vocavitque Jacob: vocavit Jacob. --32. comedunt: comedent.
 
 ### CAPUT XXXIII.
 
 
-[0885D] {#pl.29.0885d}
+[885D] {#pl.29.885d}
 CAPUT XXXIII.
 Vers. 4. collum ejus, et: collum, et. --7. accessit quoque: accessitque.--Ibid. cum pueris suis: cum liberis suis. --8. dixitque Esau: ait Esau.--Ibid. quas obviam habui: quas obvias habui.--Ibid. domino meo: domino: (Additur meo).--9. At ille ait; habeo plurima: Et ille; habeo, ait, plurima. --10. dixitque Jacob: dixit Jacob. --13. dixitque Jacob; nosti: dixit Jacob; nosti. --14. sicut videro, parvulos meos posse: ( Ita olim videtur scriptum fuisse in exemplari Gothico; modo, illa ablata, ita habetur, sic ut videre possim parvulos meos, atque incertum est, utrum legendum sit sicut vel sic ut.)--15. de populo, qui, etc.: de populo meo, qui, etc.--Ibid. viae tuae. Non est: viae tuae. dixitque Jacob, non est. (Haec verba, dixitque Jacob, in margine habentur; sed videntur scripta eadem manu, qua contextus. )
 
 ### CAPUT XXXIV.
 
 
-[0886A] {#pl.29.0886a}
+[886A] {#pl.29.886a}
 CAPUT XXXIV.
 Vers. 2. adamavit eam, et rapuit: adamavit, et rapuit. --8. adhaesit anima: adhaesit animae. --9. traditae nobis: contraditae nobis. --12. augete dotem, et munera postulate; et libenter, etc.: augete dotem, munera postulate; et libenter, etc. --15. et circumcidatur in vobis omnis: ut circumcidatur in vobis omne. --17. si autem: sin autem. --20. locuti sunt ad populum: locuti sunt populo. --22. unum est, quo: unum est, quod. --24. assensique sunt: assensi sunt. --29. eorum et uxores: et uxores eorum. --30. fecistis me Chananaeis: fecistis Chananaeis.
 
@@ -299,25 +298,25 @@ Vers. 1. Deo: Domino. --2. mutate vestimenta vestra: mutate vestimenta. --4. in 
 ### CAPUT XXXVI.
 
 
-[0886B] {#pl.29.0886b}
+[886B] {#pl.29.886b}
 CAPUT XXXVI.
 Vers. 4 et 5. Rahuel; Oolibama genuit: Raguel; Oolibama edidit. --9. Hae autem sunt: hae sunt. --10. nomina filiorum ejus: nomina filiorum.--Ibid. Rahuel quoque filius: Raguel filius. --11. Sepho, et Gatham, et Cenez. Erat autem, etc.: Sephu, et Gatham, et Cenez, et Core. Erat autem, etc. --12. Ada: Ade. --13. Rahuel, Nahath et Zara, Samma: Raguel, Nahath et Zara Semma. --14. Anae: Ana. --15. Sepho: Sephu.--16 et 17. Ada; hi quoque filii Rahuel: Ade; hi quoque filii Raguel.--Ibid. Samma: Semma. --17. hi autem duces Rahuel: hi duces Raguel.--18 et 19. Anae uxoris Esau. Isti sunt filii Esau, et hi duces eorum: Ana uxoris Esau, et hi duces eorum. --20. isti sunt filii: isti filii. --21. et Ana, et Dison, et Aser, et Disan: et Anam, Deson, et Eser, et Desan. --22. Hori, et Hemam: Horri, et Themam. --23. Alvan et Manahat et Ebal et Sepho: Aluhan, et Manehet et Ebal, Sephi. --24. Aia et Ana: et Ahaia, et Aman.--Ibid. asinas Sebeon: asinos Sabahon. --25: Dison: Desan. --26. Dison: Desan.--Ibid. Eseban: Esban. --27. Zavan: Zefan. --28. Disan: Desan. --30. dux Dison, dux Eser, dux Disan: dux Deson, dux Eser, dux Desan. --32. Bela: Bale. --33. Bela: Bale. --35. Avith: Aahit. --38. Balanan: Balaanan. --39. Adar: Adad.--Ibid. Phau: Phou.--Ibid. Meetabel filia Matred: Methezabel filia Matrahid. --40. nomina ducum Esau: nomina Esau.--Ibid. Alua, dux Jetheth: Aluhan, dux Jethetheth. --43. Mapsar, dux Magdiel: Mabzar, dux Maldiel.--Ibid. ipse est Esau: ipse est pater Esau.
 
 ### CAPUT XXXVII.
 
 
-[0886D] {#pl.29.0886d}
+[886D] {#pl.29.886d}
 CAPUT XXXVII.
 Vers. 2. generationes ejus: ( Huc usque in Exemplari Gothico praetenditur caput praecedens.)--Ibid. patrem crimine: patrem suum crimine. --3. super omnes filios, eo quod, etc.: super omnes filios suos, eo quod, etc. --4. a patre plus cunctis. ( Additur plus.)--5. fratribus suis, quae: fratribus, quae, etc. --8. Haec ergo causa: Haec causa. --13. pascunt oves: pascent oves. --14. ait ei: ait.--Ibid. prospera sint erga: prospera sunt erga.--Ibid. quid agatur: quid agitur. --15. interrogavit quid quaereret: interrogavit eum, quid quaeris? --17. audivi autem: audivi enim. --18. accederet: accederat. --20. prosint somnia sua: prosunt somnia sua. --21. audiens autem hoc: audiens hoc. --23. ad fratres suos: ad fratres. --24. in cisternam veterem quae, etc.: in cisternam quae, etc. --25. Ismahelitas: Smahelitas. --27. Ismahelitis: Smahelitis. --28. Madianitis: Smahelitis.--Ibid. vendiderunt eum Ismahelitis: vendiderunt Smahelitis. --30. ad fratres suos ait: ad fratres ait. --31. quem occiderant: quem coxerant, et ederant. --32. qui ferrent ad patrem, et dicerent: qui ferret ad patrem, et diceret. --34. lugens filium suum: lugens filium. --36. Madianitae: Madianaei.--Ibid. in Aegypto Phutiphari: in Aegypto, emitque eum Phutiphar.--Ibid. militum: militiae.
 
 ### CAPUT XXXVIII.
 
 
-[0887A] {#pl.29.0887a}
+[887A] {#pl.29.887a}
 CAPUT XXXVIII.
 
 
-[0887B] {#pl.29.0887b}
+[887B] {#pl.29.887b}
 Vers. 2. Sua: Sue. --4. rursumque: rursum.--Ibid. vocavit Onan: nominavit Onan. --7. fuit quoque Her: fuit Her. --10. eo quod rem: quod rem. --11. sicut fratres: sicut et fratres. --12. Sua uxor: Sue uxor.--Ibid. Odollamites: Adollamita. --17. rursumque: rursum. --18. quem manu: quem in manu. --20. Odollamiten: Adollamiten. --21. interrogavit homines: interrogavit hominem. --22. reversus est ad Judam, et dixit: reversus ad Judam, dixit. --23. non potest: non poterit. --24. dixitque Judas: dixit Judas. --25. cum duceretur: cum educeretur. --28. in qua: in quo. --30. frater ejus: frater.
 
 ### CAPUT XXXIX.
@@ -327,7 +326,7 @@ Vers. 1. princeps exercitus sui: princeps exercitus.--Ibid. Ismahelitarum: Smahe
 ### CAPUT XL.
 
 
-[0887C] {#pl.29.0887c}
+[887C] {#pl.29.887c}
 CAPUT XL.
 Vers. 1. his itaque gestis: his ita gestis. --4. et illi in custodia: et illi qui in custodia. (qui additur. )--6. vidisset eos tristes: vidisset tristes. --8 et 9. quid videritis. Narravit prior: quod vidistis. Narravit prius.--Ibid. somnium suum: somnium. --10. in gemmas: gemmas. --13. ministerii tui: magisterii tui. --14. ut educat: et educat. --21. porrigeret ei poculum: porrigeret regi poculum.
 
@@ -338,28 +337,28 @@ Vers. 3. et pascebantur: pascebantur. --7. evigilans Pharao post quietem: evigil
 ### CAPUT XLII.
 
 
-[0888A] {#pl.29.0888a}
+[888A] {#pl.29.888a}
 CAPUT XLII.
 Vers. 6. Joseph erat princeps in Terra Aegypti; Joseph princeps Aegypti. --9. ait ad eos; ait. --11. pacifici venimus: pacifice venimus. --13. At illi dixerunt: et illi. --16. falsa sint: falsa sunt. --17. tradidit ergo illos: tradidit illos. --18. facite, quae: facite, quod. --21. sunt ad invicem: sunt invicem.--Ibid. dum deprecaretur: cum deprecaretur. --23. loqueretur ad eos: loquebatur ad eos. --25. tollensque Simeon: tollens Simeon.--Ibid. jussit ministris: jussitque ministris. --26. in asinis suis: in asinis. --28. in sacco: in sacculo. --30. exploratores esse provinciae: exploratores provinciae. --32. cum patre nostro est: cum patre nostro versatur. --34. et istum: ut istum. --35. Saccorum: Sacculorum. --36. et Beniamin: Beniamin. --37. trade illum in manu: trade in manu.--Ibid. tibi restituam: restituam. --38. et ipse solus: ipse solus.--Ibid. adversitatis: adversi.
 
 ### CAPUT XLIII.
 
 
-[0888B] {#pl.29.0888b}
+[888B] {#pl.29.888b}
 CAPUT XLIII.
 Vers. 2. emite nobis pauxillum: emite pauxillum. --3. attestatione jurisjurandi: testificatione jurandi. --4. si ergo vis: si enim vis. --6. Dixit eis: Dixit enim eis. --12. pecuniam quoque duplicem: pecuniamque duplicem. --14. Deus autem meus omnipotens: Deus autem omnipotens.--Ibid. tenet in vinculis, et, etc.: tenet, et, etc. --15. tulerunt autem: tulerunt ergo. --18. et nos: nos. --20. audias nos: audias. --21. saccos: sacculos. --22. quae nobis necessaria: quae necessaria. --23. in saccis: in sacculis. --25. ingrederetur: egrederetur. --26. domum suam: domum.--Ibid. in manibus suis; in manibus. --27. interrogavit eos: interrogavit. --28. servus tuus, pater noster, adhuc vivit: servus tuus adhuc.
 
 ### CAPUT XLIV.
 
 
-[0888C] {#pl.29.0888c}
+[888C] {#pl.29.888c}
 CAPUT XLIV.
 Vers. 1. pecuniam: pecunias. --4. urbem exierant: urbe exierant.--Ibid. domus ait; domus suae.--Ibid. inquit, et persequere: inquit, persequere. --10. qui dixit eis: qui dixit. --11. aperuerunt singuli: aperuerunt singula. --17. vos autem abite: vos abite. --18. accedens autem propius: accedens propius. --26. descenderit: descendet. --30. dependeat: pendeat. --32. servus tuus sim: servus tuus. --34. patrem meum, absente, etc.: patrem, absente, etc.
 
 ### CAPUT XLV.
 
 
-[0888D] {#pl.29.0888d}
+[888D] {#pl.29.888d}
 CAPUT XLV.
 Vers. 1. praecepit, ut egrederentur: praecepit, egrederentur. --3. non poterant: nec poterant.--Ibid. nimio terrore: nimio timore. --4. Joseph frater vester, quem, etc.: Joseph, quem, etc. --6. est enim, quod: est, quod.--Ibid. poterit: poterint. --17. fratribus suis dicens: fratribus suis.--21. feceruntque filii: fecerunt filii. --22. singulis quoque: singulisque. --26. Joseph filius tuus vivit; et ipse dominatur in omni, etc.: Joseph vivit; et ipse dominatur omni, etc.--Ibid. quo audito, Jacob, quasi, etc.: quo audito quasi, etc. --27. illi e contra: illi contra.
 
@@ -370,7 +369,7 @@ Vers. 2. ecce adsum: adsum. --4. manus suas: manum suam. --5. surrexit autem Jac
 ### CAPUT XLVII.
 
 
-[0889B] {#pl.29.0889b}
+[889B] {#pl.29.889b}
 CAPUT XLVII.
 Vers. 2. constituit: statuit. --11. terrae loco: Terrae solo. --12. patris sui: patris ejus. --15. emptoribus pretium: emptores pretio.--Ibid. morimur: moriemur. --18. venerunt quoque; veneruntque. --19. moriemur: morimur. --24. reliquas permitto; reliqua praemitto.--Ibid. et in cibum: in cibis. --29. mortis suae; mortis.--Ibid. manum tuam: manum. --30. majorum meorum: majorum.
 
@@ -381,14 +380,14 @@ Vers. 1. duobus filiis: duobus filiis suis. --4. faciam te in turbis: faciam in 
 ### CAPUT XLIX.
 
 
-[0890A] {#pl.29.0890a}
+[890A] {#pl.29.890a}
 CAPUT XLIX.
 Vers. 1. congregamini, et annuntiem, quae ventura sunt vobis in diebus novissimis: ( adduntur in margine litteris vetustis. )--4. cubile: cubiculum. --6. non veniat: non eveniat. --8. laudabunt: conlaudabunt. --10. de femore: de femoribus. --11. lavabit in vino: lavabit vino.--Ibid. et in sanguine: et sanguine. --12. pulchriores sunt oculi: pulchriores oculi.--Ibid. dentes ejus lacte: dentes lacte. --13. et in statione: et estatione. --14. inter terminos: in terminos. --15. optima: optimam. --19. ante eum: ante Dominum. --23. et jurgati sunt: et jurgatae sunt. --26. Nazaraei; Nazorei. --28. benedixitque singulis: benedixitque eis. --31. cum Rebecca conjuge sua: cum Rebecca conjuge.
 
 ### CAPUT L.
 
 
-[0890B] {#pl.29.0890b}
+[890B] {#pl.29.890b}
 CAPUT L.
 Vers. 9. habuit quoque: habuitque.--Ibid. et equites: equites. --11. vocatum est: appellaverunt. --13. Ephron: Ebron. --17. servo Dei patri tuo: servis Dei patris tui. --18. proni adorantes: proni in terram adorantes. --24. asportate ossa: asportate vobiscum ossa. --25. mortuus est: mortuusque est.
 
@@ -398,11 +397,11 @@ LIBER EXODUS.
 ### CAPUT I.
 
 
-[0889] {#pl.29.0889}
+[889] {#pl.29.889}
 CAPUT I.
 
 
-[0889C] {#pl.29.0889c}
+[889C] {#pl.29.889c}
 Vers. 1. In Aegyptum: Aegyptum. --3. et Beniamin: Beniamin. --5. erant igitur omnes animae eorum, qui egressi sunt de femore Jacob, septuaginta: ( Omnia haec verba non habentur in contextu exemplaris Gothici; sed litteris recentioribus in margine haec scribuntur, erant autem animae eorum, qui egressi sunt de femore Jacob, septuaginta quinque.)--6. cognatione sua: cognatione illa. --10. inimicis: virtus inimicis (Additur virtus.)--11. Ramesses; Ramesse. --13. illudentes eis: illudentes eis, et invidentes eis. (Adduntur verba et invidentes eis.)--14. vitam eorum. ( Additur eorum.)--16. obstetricabitis: obstetricaveritis. --22. praecepit ergo: praecepit autem.
 
 ### CAPUT II.
@@ -412,21 +411,21 @@ Vers. 1. et accepit; accepit. --3. exposuit: posuit. --8. matrem suam: matrem ej
 ### CAPUT III.
 
 
-[0889D] {#pl.29.0889d}
+[889D] {#pl.29.889d}
 CAPUT III.
 Vers. 1. soceri sui: cognati sui. --2. de medio rubi: de medio igni. --3. comburatur rubus: combureretur. (Additur rubus.)--8. educam de terra: educerem de terra.--Ibid. quae fluit: qua fluit. --9. afflictionem eorum, qua, etc.: afflictionem eorum, quum, vel quam, etc. --11. dixitque Moyses ad Deum: dixit Moyses ad Dominum. --12. ego ero: ( Additur ego.)-- Ibid. cum reduxeris: cum eduxeris. --13. ad Deum: ad Dominum. --14. dixit Dominus: dixit Deus. --17. et Pherezaei: Pherezaei. --18. ibimus viam: ibimus via.--Ibid. in solitudinem: per solitudinem. --20. extendamque: extendam enim.--Ibid. hoc dimittet vos: haec dimittet eos.
 
 ### CAPUT IV.
 
 
-[0890C] {#pl.29.0890c}
+[890C] {#pl.29.890c}
 CAPUT IV.
 Vers. 2. quid est quod: quid est hoc, quod. --3. Dixitque Dominus; projicito: ait; projice. --8. signi: ( Additur. )--10. et ex quo: ex quo. --15. pone verba: ponam verba.--Ibid. et ego ero in ore tuo, et in ore, etc.: ego ero in ore tuo, et ore, etc. --16. et ipse: ipse. --18. socerum: cognatum.--Ibid. cui ait Jethro: cui Jethro. --20. tulit ergo Moyses uxorem suam: tulit Moyses uxorem. --13. filium meum, ut, etc.: filium meum primogenitum, ut, etc. --26. Sponsus sanguinum tu mihi es; ob, etc.: Sponsus sanguinum, ob, etc. --28. pro quibus: quibus. --29. seniores filiorum Israel: seniores Israel.
 
 ### CAPUT V.
 
 
-[0890D] {#pl.29.0890d}
+[890D] {#pl.29.890d}
 CAPUT V.
 Vers. 1. ingressi sunt: ingressus est. --3. dixeruntque: dixerunt. --7. colligant stipulas: colligant stipulam. --8. quam prius: quos prius. --11. invenire poteritis: invenire potueritis. --19. in malum: in malo. --21. odorem nostrum: sudorem nostrum. --22. reversusque est Moyses: reversusque Moyses.--Ibid. et ait: ait. --23. ex eo enim, quo: ex eo enim die, quod. (Additur die.)
 
@@ -434,14 +433,14 @@ Vers. 1. ingressi sunt: ingressus est. --3. dixeruntque: dixerunt. --7. colligan
 CAPUT VI.
 
 
-[0891A] {#pl.29.0891a}
+[891A] {#pl.29.891a}
 Vers. 1. dixitque Dominus: dixit Dominus. --6. Ego Dominus educam: ego Dominus, qui educam. --8. et induxerim vos in terram: et induxero in terram. --12. responditque: respondit.--Ibid. audiet Pharao: audiet me Pharao. --13. Locutusque est: locutus est. --14. Israelis: Israeli. --15. Jamuel: Iemuel.--Ibid. Sohar, et Saul: Sohar et Aser et Saul. --16. et Caath: Caath. --17. Lobni: Lobeni. --18. Amram, et Isaar, et Hebron: Ambram, et Isaar, et Hefron.--Ibid. anni quoque: annique. --20. Accepit autem Amram uxorem: accepit autem uxorem Ambram.--Ibid. et Moysen: et Moysen et Mariam. (In margine haec duo verba adduntur. sororem eorum, ut legatur, et Mariam sororem eorum.)--21. Nepheg: Napheg. --23. Ithamar: Iathamar. --24. Aser: Asir. --25. de filiabus: de filiis. --27. iste est Moyses: iste Moyses. --29. quae loquor: quae ego loquor.
 
 ### CAPUT VII.
 CAPUT VII.
 
 
-[0891B] {#pl.29.0891b}
+[891B] {#pl.29.891b}
 Vers. 1. ecce constitui: ecce ego constitui.--Ibid. et Aaron: Aaron. --2. et ille: ille. --4. super Aegyptum: in Aegyptum. --5. quia ego: quod ego.--Ibid. qui extende: quod extende. (Ita habet lectio vetus; sed recentius superscribitur cum.)--11. fecerunt etiam ipsi: fecerunt ipsi.--Ibid. Aegyptiacas: Aegyptias.--Ibid. similiter: similia. --12. virgas suas: virgas. --15. conversa est: versa est. --19. manum tuam: manum.--Ibid. et sit cruor: et sit. (Additur cruor.)
 
 ### CAPUT VIII.
@@ -451,21 +450,21 @@ Vers. 5. manum tuam super fluvios: manum super fluvium. --7. autem: quoque. --8.
 ### CAPUT IX.
 
 
-[0891C] {#pl.29.0891c}
+[891C] {#pl.29.891c}
 CAPUT IX.
 Vers. 2. renuis, et retines eos: renues, et retines eum. --9. et jumentis: et in jumentis.--Ibid. ulcera: vulnera. --10. ulcera vesicarum: vulnera vesicarum. --11. ulcera, quae: vulnera, quae. --13. Dixitque: Dixit quoque. --14. quod non sit similis mei in omni terra: qui non sit similis mei. --15. extendens manum: Extendam manum meam. --21. sermonem Domini: verbum Domini. --22. et super jumenta: et jumenta. --25. cunctamque herbam: cunctam herbam. --27. et ego: ego autem. (Additur autem.)--28. ut desinant: ut desinat. --31. esset virens: erat virens. --33. ex urbe: et ex urbe.--Ibid. nec ultra: et nec ultra. --34. cessassent: cessasset.
 
 ### CAPUT X.
 
 
-[0891D] {#pl.29.0891d}
+[891D] {#pl.29.891d}
 CAPUT X.
 Vers. 3. et dixerunt ei: et dixerunt ad eum. --4. sin autem: si autem. --10. et respondit Pharao: et respondit Pharao. ( Additur Pharao.)--12. super terram: super eam.--Ibid. residua fuerit: residua fuit. --15. igitur herba: igitur omnis herba.--Ibid. in arboribus: arboribus.--Ibid. nihil quoque: nihilque.--Ibid. Aegypto: Aegypti. --16. festinus. festinans. --18. egressusque est Moyses de, etc.: egressusque est de, etc. --21. super terram: super omnem terram. 22. extenditque: extendit. --24. oves tantum: oves autem. --26. in cultum Domini Dei: in cultu Dei. --28. ad Moysen: ad eum.--Ibid. et cave: cave.
 
 ### CAPUT XI.
 
 
-[0892A] {#pl.29.0892a}
+[892A] {#pl.29.892a}
 CAPUT XI.
 Vers. 2. vasa argentea, et aurea: vasa aurea, et argentea. --3. populo suo: populo. (Additur inter lineas. )--5. a primogenito: a primogenita. --10. omnia signa et ostenta: omnia ostenta.
 
@@ -476,7 +475,7 @@ Vers. 4. possunt ad esum: possint ad esum. --7. de sanguine ejus, ac ponent: de 
 ### CAPUT XIII.
 
 
-[0892C] {#pl.29.0892c}
+[892C] {#pl.29.892c}
 CAPUT XIII.
 Vers. 2. de jumentis: in jumentis. --5. celebrabitis: celebrabis. --9. semper sit in ore: semper in ore (Additur sit).--14. Dominus de Terra Aegypti: Dominus de Aegypto. --15. nam cum induratus esset Pharao, et, etc., nam cum indurasset Pharao cor suum, et, etc. --16. ante oculos: inter oculos.--Ibid. in manu forti eduxit nos: manu forti eduxerit nos. --17. non eos duxit: non eos perduxit.
 
@@ -484,7 +483,7 @@ Vers. 2. de jumentis: in jumentis. --5. celebrabitis: celebrabis. --9. semper si
 CAPUT XIV.
 
 
-[0892D] {#pl.29.0892d}
+[892D] {#pl.29.892d}
 Vers. 2. Sephon: Sebon. --6. populum suum: populum. --7. et quicquid: quicquid. --9. erant in Phi-hahiroth contra Beel-Sephon: erat in Phiharoth contra Beel Sebhon. --12. melius erat: melius est. --15. loquere filiis: dic filiis.--Ibid. manum tuam: manum. --16. in medio mari: in medio maris. --17. et in curribus: in curribus. --19. praecedebat castra: praecedebat eos castra. --20. ita ut; ut. --21. et vertit: evertit. --22. a dextra eorum, et leva: ad dextram eorum, et levam. --23. et omnis: omnis. --26. manum tuam: manum.--Ibid. ut revertantur: et revertantur.
 
 ### CAPUT XV.
@@ -494,14 +493,14 @@ Vers. 6. est in fortitudine: est mihi in fortitudine. --8. in medio mari: in med
 ### CAPUT XVI.
 
 
-[0893A] {#pl.29.0893a}
+[893A] {#pl.29.893a}
 CAPUT XVI.
 Vers. 3. panem: panes.--Ibid. induxistis; eduxistis. --4. pluam vobis panes de Coelo: pluam vobis de Coelo. --7. audivi enim: audivit enim. --8. murmurati estis: murmurastis. --9. Dixit quoque: dixitque.--Ibid. congregationi filiorum Israel: congregationi Israel. --13. cooperuit castra: operuit castra.--Ibid. per circuitum: super circuitum. ----15. Manhu : ( Ita habetur inter lineas eodem atramento. )--22. in die autem: in die vero.--Ibid. venerunt autem omnes: venerunt omnes. --23. quae coquenda sunt: quae coquenda est. --25. Domini: Domino. --26. est Domini, idcirco: est Domino, idcirco.--Ibid. invenietur: invenitur. --27. venitque septima; venit septima. --28. custodire mandata: servare mandata. --29. tribuit vobis: tribuerit vobis.--Ibid. et nullus: nullus. --31. appellavitque domus Israel: appellavitque populus. --36. est ephi: est oephi.
 
 ### CAPUT XVII.
 
 
-[0893B] {#pl.29.0893b}
+[893B] {#pl.29.893b}
 CAPUT XVII.
 Vers. 1. castramentati sunt: castramenta est. --3. liberos nostros: parvulos nostros. --4. paululum, et lapidabit: pauxillum, et lapidabunt. --5. et ait Dominus: ait Dominus. --6. senioribus Israel: senibus Israel. --7. est ne Dominus: est ne Deus. --10. locutus erat: locutus ei fuerat. --14. sub coelo: de sub coelo. --16. solii: solius.--Ibid. et bellum Domini: et bellum Dei.
 
@@ -509,7 +508,7 @@ Vers. 1. castramentati sunt: castramenta est. --3. liberos nostros: parvulos nos
 CAPUT XVIII.
 
 
-[0893C] {#pl.29.0893c}
+[893C] {#pl.29.893c}
 Vers. 1. fecerat Deus: fecerat Dominus.--Ibid. et quod eduxisset: eo quod deduxisset. --8. Dominus Pharaoni: Deus Pharaoni.--Ibid. universumque: universum.--Ibid. et quod; quo. --11. quia magnus: quod magnus. --12. hostias Domino: hostias Deo.--Ibid. seniores Israel; senes.--Ibid. coram Deo: coram Domino. --13. sedit Moyses; sedit autem Moyses. --16. cumque: cum. --19. ut referas: ut reveles. --20. quod facere debeant: quod facere. --21. sapientes et timentes Deum: potentes et timentes Dominum.--Ibid. constitue; constituite.--Ibid. et decanos; decanos. --24. quae illi suggesserat; quae ille suggesserat. --27. cognatum suum: cognatum.
 
 ### CAPUT XIX.
@@ -519,21 +518,21 @@ Vers. 7. convocatis majoribus natu populi: vocatis majoris natu filiorum Israel.
 ### CAPUT XX.
 
 
-[0893D] {#pl.29.0893d}
+[893D] {#pl.29.893d}
 CAPUT XX.
 Vers. 1. locutusque est: locutus quoque est. --4. et quae in terra: neque quae in terra. --5. generationem eorum: generationem his. --7. Domini tui: Domini Dei tui. 10. septimo autem die Sabathum Domini Dei tui est: septimo autem die Sabbathi Domini Dei tui.--Ibid. opus in eo tu, etc.: opus tu, etc. --11. in die: die.--Ibid. benedixit Dominus: benedixit Deus. --12. et matrem tuam: et matrem. --17. non concupisces domum: non concupiscas rem. --19. non loquatur: et non loquatur. --21. ad caliginem: in caligine. --22. praeterea Dominus: praeterea Deus. --22. locutus sim: locutus sum. --23. non facietis Deos: non facietis mecum Deos. --25. cultrum super: cultrum tuum super.
 
 ### CAPUT XXI.
 
 
-[0894A] {#pl.29.0894a}
+[894A] {#pl.29.894a}
 CAPUT XXI.
 Vers. 1. propones: praepones. --6. et erit ei servus: et erit servus. --7. exire: ( Additur exire.)--8. tradita fuerat, dimittet: tradita fuerit, dimittat.--Ibid. non habebit: non habeat. --9. sin autem filio suo desponderit eam, juxta morem filiarum faciet illi: si autem filio spoponderit eam, juxta morem filiarum faciat illi. --13. in quem: quo. --14. per industriam: de industria.--Ibid. et per insidias ab altari meo evelles eum: et per insidias (refugerit ad altare meum,) ab altario meo avelles, etc. (Conclusa verba adduntur in codice. )--15. aut matrem; et matrem. --16. qui maledixerit patri suo vel matri, morte moriatur: ( Haec verba translata sunt ut infra. )--17. morte moriatur. Si: morte moriatur. Qui maledixerit patri suo et matri, morte moriatur. --19. percusserit: percussit. --20. vel ancillam: et ancillam.--Ibid. in manibus: in manu. --23. mors ejus: mors ei. --28. si bos cornu percusserit virum, aut, etc. si bos cornipetierit virum, ac, etc.--ibid. obruetur: obruatur.--ibid. Dominus quoque: Dominus quo. --29. cornupeta: cornipeta.--ibid. aut mulierem: aut mulierem in utero habentem, et exiverit infans necdum formatus, damno mulctabitur; quodcumque vir mulieris petierit, dabit cum dignitate: si autem formatus fuerit vel maturus, dabit animam pro anima. (Haec omnia adduntur in margine litteris vetustissimis. )--30. quicquid: quantum. --31. et filiam: aut filiam. --35. dispertient: divident. --36. si autem: sin autem.
 
 ### CAPUT XXII.
 
 
-[0894C] {#pl.29.0894c}
+[894C] {#pl.29.894c}
 CAPUT XXII.
 Vers. 3. ipse venundabitur: venundabitur. --5. restituet: restituat. --6. invenerit spicas: invenerit spinas.--Ibid. succenderit: incendit. --8. si latet fur: si latet.--Ibid. manum in rem: manum in rem. (Additur vero in.)--9. perveniet: perveniat. --10. ad custodiam: ad custodiendum. --16. habebit eam uxorem: habebit uxorem. --20. praeterquam: praeter. --21. enim et: etenim. --23. ego audiam: ego exaudiam. --26. reddes ei: redde ei. --28. non maledices: non maledicas. --29. reddere: offerre.
 
@@ -544,7 +543,7 @@ Vers. 1. junges: jungas. --3. judicio: negocio. --5. te jacere: te jacentem. --6
 ### CAPUT XXIV.
 
 
-[0895A] {#pl.29.0895a}
+[895A] {#pl.29.895a}
 CAPUT XXIV.
 Vers. 2. solusque: solus quoque. --4. ad radices: ad radicem. --5. vitulos duodecim: ( Haec verba abrasa sunt. )--9. de senioribus Israel: e senioribus. --10. Deum Israel, et sub, etc.: Dominum Israel; sub, etc. --11. manum suam: manum. --13. montem Dei: montem Domini. --18. diebus, et quadraginta noctibus: dies, et quadraginta noctes.
 
@@ -555,7 +554,7 @@ Vers. 2. accipietis: recipietis. --3. debetis: debeatis. --5. rubricatas, pelles
 ### CAPUT XXVI.
 
 
-[0895B] {#pl.29.0895b}
+[895B] {#pl.29.895b}
 CAPUT XXVI.
 Vers. 1. ita facies: ita fiet. --10. cum altero: cum alio. --14. ianthinis: iacinthinis. --17. fient: fiant. --29. ipsas quoque: ipsasque.--Ibid. in eis: eis.--Ibid. aureas: ( Additur litteris vetustis. ) 35. in parte: in latere. --36. opere plumario: opere plumarii.
 
@@ -566,7 +565,7 @@ Vers. 4. quatuor annuli: quatuor anguli. --6. aeneis: aereis. --similiter et in 
 ### CAPUT XXVIII.
 
 
-[0895C] {#pl.29.0895c}
+[895C] {#pl.29.895c}
 CAPUT XXVIII.
 Vers. 1. Eleazar: et Eleazar. --2. Aaron fratri tuo: fratri tuo. --4. facient: faciant. --5. coccumque: et coccumque.--Ibid. et byssum: et byssum retortam. (Additur retortam.)--8. purpura, coccoque: purpura et cocco. --19. ligurius: ligidius. --26. rationalis, in oris: rationalis, et in oris. --28. annulis suis. ( Adduntur. )--29. ingredietur: ingreditur. --30. ingredietur coram: ingreditur coram. 34. malum punicum: malum. --38. obtulerunt et sanctificaverunt: obtulerint et sanctificaverint.--Ibid. sit ei: sit eis. --42. ad femora: ad femina.
 
@@ -574,14 +573,14 @@ Vers. 1. Eleazar: et Eleazar. --2. Aaron fratri tuo: fratri tuo. --4. facient: f
 CAPUT XXIX.
 
 
-[0895D] {#pl.29.0895d}
+[895D] {#pl.29.895d}
 Vers. 2. crustulam: scrutula.--Ibid. conspersa sit: conspersa sint. --4. cum filiis suis: cum filiis. --5. vestimentis: ( Ita modo legitur, erasa veteri lectione. )--9. sacerdotes mihi: sacerdotes mei. --10. applicabis: manus applicabis. --12. de sanguine: sanguinem. --17. ipsum autem arietem: ipsum arietem. --18. in incensum: incensum.--Ibid. oblatio est Domino: oblationes Domini.--Ibid. victimae Domini: victimae Dei. --20. extremum auriculae dextrae: extremum dexterae auriculae. --21. consecratisque ipsis: consecratisque et ipsis. --23. tortamque panis: tortam panis. --24. super manus: super manum. --28. filiorum ejus: filii ejus. --31. consecrationis: consecrationum. --40. mensuram. ( Additur. )--42. sacrificium est Domino: sacrificium Domino.--Ibid. generationes vestras: generationibus vestris.
 
 ### CAPUT XXX.
 CAPUT XXX.
 
 
-[0896A] {#pl.29.0896a}
+[896A] {#pl.29.896a}
 Vers. 3. coronam: coronulam. --8. collocabit eas; collocat eas. --9. nec libabitis libamina: nec liba libabitis. --13. nomen: ( Ita habebat lectio vetus; modo superscribitur Dominum.)-- Ibid. dimidium: dimidimnum. --14. a viginti: viginti. --18. inter tabernaculum: in tabernaculum. --19. in ea: in eo. --23. quinquaginta siclos: quinquaginta. --24. olei: oleum.--Ibid. mensuram: mensura. --28. pertinet: pertinent. --32. non facietis: non faciatis. --35. thymiama. ( Additur. )--36. tabernaculo testimonii: testimonio tabernaculi.
 
 ### CAPUT XXXI.
@@ -592,7 +591,7 @@ Vers. 4. quicquid fabrefieri potest ex auro, et argento, et aere: fabre quicquid
 CAPUT XXXII.
 
 
-[0896B] {#pl.29.0896b}
+[896B] {#pl.29.896b}
 Vers. 1. dixit, surge: ait, surge. --2. et filiarum vestrarum: et filiarum. --3. fecitque: fecit. --9. ait Dominus ad Moysen: ait ad Moysen. --11. Dominum Deum suum: Dominum suum. --14. ne faceret malum: ne faceret. --15. in manu sua: in manu. --16. et factas opere Domini: factas opere Dei. --25. ignominiam sordis: ignominiam cordis. --26. congregatique sunt ad eum: congregatique ad eum. --28. feceruntque: fecerunt.--Ibid. triginta tria millia: tria millia. --29. et in fratre: et fratre. --30. locutus et Moyses ad, etc.: locutus est ad, etc. --31. peccatum maximum: peccatum magnum. --32. facis: facies. --34. quo locutus: de quo locutus. --35. fecerat Aaron: fecit Aaron.
 
 ### CAPUT XXXIII.
@@ -602,7 +601,7 @@ Vers. 1. ad Moysen dicens, vade, ascende: ad Moysen, vade, et ascende. --4. audi
 ### CAPUT XXXIV.
 
 
-[0896C] {#pl.29.0896c}
+[896C] {#pl.29.896c}
 CAPUT XXXIV.
 Vers. 7. qui aufers: qui auferes.--Ibid. qui reddis iniquitatem patrum: qui reddes iniquitatem patrum: (Additur patrum.)-- Ibid. progeniem: generationem. --9. et auferas: ut auferas. --10. populus iste: populus. --11. mandavi tibi: mando tibi. --16. accipies: accipias.--Ibid. et filios: filios. --18. septem diebus: septem dierum.--Ibid. praecepi tibi: praecepi. --19. masculini: masculi. --27. cum Israel: cum filiis Israel. --28. fuit ergo: fecit ergo. --31. locutus est ad eos: locutus ad eos.
 
@@ -613,14 +612,14 @@ Vers. 5. et prono: et prompto. --6. et purpuram: purpuram. --8. et ut conficiatu
 ### CAPUT XXXVI.
 
 
-[0896D] {#pl.29.0896d}
+[896D] {#pl.29.896d}
 CAPUT XXXVI.
 Vers. 1. praecepit Dominus: praecepit Dominus fieri. --8. opus tabernaculi, cortinas, etc.: opus tabernaculi Domini Dei Israel, cortinas, etc. (Adduntur, Domini Dei Israel.)--19. janthinis: hyacinthinis. --21. semis cubitum: semicubitum. --22. jungeretur: jungerentur. --29. quae et junctae: quae junctae.--Ibid. compaginem: compagem. --30. argenteas sedecim: argenteas simul sedecim. --33. Quoque vectem: Quoque et vectem. --34. induci possent: induci possint. --35. et purpura: et purpura. (Sed additur et.)--36. columnas de lignis setim: columnas setim. --38. aeneas: aeneas, quas operuit auro.
 
 ### CAPUT XXXVII.
 
 
-[0897A] {#pl.29.0897a}
+[897A] {#pl.29.897a}
 CAPUT XXXVII.
 Vers. 1. semis cubitos: semicubitos. --6. semis: semise. --9. et illud: et illuc. --16. et cyathos: cyathos.--Ibid. libamina: liba. (Ita habet lectio vetus; modo libamina scribitur. )--20. simul et lilia: et lilia. --22. sphaerulae: spherae. --23. ubi ea quae: ubi quae.--Ibid. mundissimo: purissimo. --27. in eo: in eos. --29. thymiamata: thymiama.
 
@@ -628,13 +627,13 @@ Vers. 1. semis cubitos: semicubitos. --6. semis: semise. --9. et illud: et illuc
 CAPUT XXXVIII.
 
 
-[0897B] {#pl.29.0897b}
+[897B] {#pl.29.897b}
 Vers. 2. procedebant: praecedebant. --5. retiaculi: retinaculi. --7. ex tabulatis: ex tabulis. --9. fecit et atrium: et atrium. --12. ad occidentem: occidentem.--Ibid. columnarum, et tota operis caelatura, etc.: columnarum caelatura, etc. --14. tenebant: tenebat. --15. inter utraque: utraque.--Ibid. fecit: facit.--Ibid. columnaeque: columnae. --16. retorta: torta. --17. cum cunctis caelaturis: cum caelaturis. --22. quae: quas. --24. oblatum est: oblatum. --30. ad usum: ad usus.
 
 ### CAPUT XXXIX.
 
 
-[0898A] {#pl.29.0898a}
+[898A] {#pl.29.898a}
 CAPUT XXXIX.
 Vers. 3. possent: possint. --7. superhumeralis: humeralis. --13. et beryllus: beryllus. --15. et catenulas: catenulas. --19. ne laxa: ne laxe.--Ibid. praecepit: praeceperat. --20. tunicam: et tunicam. --23. purissimo: mundissimo. --24. tintinnabulum autem: tintinnabulum. --35. cum vasis suis: cum vasis. --36. lucernas: lucernam. --37. et thymiama: thymiama. --39. tentoria: tentorium. --40. atrii, funiculosque, etc.: atrii, et columnas cum basibus suis, funiculosque. --43. completa: expleta.
 
@@ -645,25 +644,25 @@ Vers. 5. tabernaculi testimonii: tabernaculi. --14. praeceperat: praeceperat ei.
 ### LIBER LEVITICUS.
 
 
-[0898B] {#pl.29.0898b}
+[898B] {#pl.29.898b}
 LIBER LEVITICUS.
 
 
-[0897] {#pl.29.0897}
+[897] {#pl.29.897}
 Hebraice, Vaicra, id est, et Vocavit.
 
 ### CAPUT I.
 CAPUT I.
 
 
-[0897B] {#pl.29.0897b}
+[897B] {#pl.29.897b.2}
 Vers. 2. Dices: dic.--Ibid. ovibus: de ovibus. --7. strue: instrue. --10. sive de capris holocaustum; agnum anniculum et absque, etc.: sive capris holocaustum; masculum anniculum absque, etc. (masculum vero additur. )--11. Aquilonem: ad Aquilonem. --14. de avibus holocausti, etc.: holocaustum de avibus, etc. --15. offeret: offerat.--Ibid. faciet: facies. --16. prope: propter. --17. supposito: composito.
 
 ### CAPUT II.
 CAPUT II.
 
 
-[0897C] {#pl.29.0897c}
+[897C] {#pl.29.897c}
 Vers. 2. ponet: ponent. --4. consperso: conspersos. --5. conspersae: conspersa. --6. divides eam: divides eas. Ibid. super eam oleum: super oleum. --7. simila: similae. --8. quam offerens: quas offerens. --12. imponentur: ponetur. --14. si autem: sin autem.--Ibid. torrebis igni: torres eas igni.--Ibid. in morem: in modum. --15. super ea oleum: super oleum.
 
 ### CAPUT III.
@@ -677,35 +676,35 @@ Vers. 7. de eodem: eodem. --10. offertur: aufertur --12. lignorum struem: lignor
 ### CAPUT V.
 
 
-[0897D] {#pl.29.0897d}
+[897D] {#pl.29.897d}
 CAPUT V.
 Vers. 6. de gregibus: de ovibus.--Ibid. pro ea: pro eo. --7. sin autem: si autem. --8. pennulas: pinnulas. 10. in holocaustum: holocaustum. --11. columbarum, offeret pro peccato suo similae, etc.: columbae, offerat pro peccato similam.--Ibid. imponet: imponat. --12. tradetque eam: tradetque ea.--Ibid., ex ea: ex toto. --14. locutusque est: locutus est. --16. quintam partem ponet supra, tradens: et quintam partem ponens supra, tradet. --19. in Domino: in Dominum.
 
 ### CAPUT VI.
 
 
-[0898B] {#pl.29.0898b}
+[898B] {#pl.29.898b.2}
 CAPUT VI.
 Vers. 1. locutusque est: locutus est. --8. locutusque est: locutus est. --9. in eodem: ex eodem. --10. tolletque: tollensque.--Ibid. vorans: vorax. --11. efferet: efferat. --15. odoris: altaris. --20. ejus: ( Non est in cod. )--24. locutus est autem: locutus est. --loquere Aaron: loquere ad Aaron. (Abrasa alia antiqua lectione, ad superscribitur.)--Ibid. ista: ita. (Sed litteris recentioribus mutatur in ista.)--29. de carnibus: carnibus.
 
 ### CAPUT VII.
 
 
-[0898C] {#pl.29.0898c}
+[898C] {#pl.29.898c}
 CAPUT VII.
 Vers. 2. immolabitur: immolatur. --10. aequa: aeque. --13. cum hostia: cum hostiae.--Ibid. immolatur: immoletur. --15. cujus carnes; cujus carnem.--Ibid. nec remanebit ex eis quicquam usque mane. Si voto, vel sponte quispiam obtulerit hostiam, eadem similiter edetur die; sed et si quid, etc. ( Adduntur in margine, erasis e contextu tribus aut quatuor verbis; et ubi in excussis legitur. Si voto, vel sponte, legitur in praefata margine. Si vero sponte.)--19. ex ea: ea. --28. locutusque est: locutus est. --29. Israel, dicens, qui, etc.: Israel, qui, etc. --35. in die: die. --36. et quae: quae. --37. et pacificorum: pacificorum. --38. quam: quas.
 
 ### CAPUT VIII.
 
 
-[0898D] {#pl.29.0898d}
+[898D] {#pl.29.898d}
 CAPUT VIII.
 Vers. fecitque Moyses: fecit Moyses.--Ibid. fores tabernaculi: fores.--6. lavisset: libasset. --7. induens eum: induens. --9. Cidari quoque texit: Citharis quoque texuit. --10. linivit: levit. --11. labiumque: labrum quoque. --13. balteis: balteo.--Ibid. jusserat: dixerat. --14. posuisset: posuissent. --16. adipem vero: adipem quoque. --17. et carnibus: carnibus. --21. Domino: Domini.--Ibid. praeceperat ei: praeceperat ei Deus. --23. sanguine ejus, tetigit, etc.: sanguine, et tetigit, etc. --31. consecrationis: propositionis.--Ibid. Dominus, dicens: Dominus Deus, dicens. --32. reliquum: reliqui. --33. quoque: autem.--Ibid. usque ad diem, quo complebitur: usque quo compleatur. --34. impraesentiarum: et impraesentiarum.
 
 ### CAPUT IX.
 
 
-[0899A] {#pl.29.0899a}
+[899A] {#pl.29.899a}
 CAPUT IX.
 Vers. 2. immaculatum: immaculatos. --3. annicuum: anniculos.--Ibid. in holocaustum: holocaustum. --7. Et dixit: dixit et.--Ibid. pro eis: pro eo. --10. adipemque: adipem quoque. --13. ipsam etiam: ipsam quoque. --22. ad populum: contra populum. --23. in tabernaculum: tabernaculum. --24. et ecce egressus: et egressus.
 
@@ -720,11 +719,11 @@ Vers. 1. locutusque: locutus. --2. Israel; Haec sunt, etc.: Israel; Custodite om
 ### CAPUT XII.
 
 
-[0899B] {#pl.29.0899b}
+[899B] {#pl.29.899b}
 CAPUT XII.
 
 
-[0899C] {#pl.29.0899c}
+[899C] {#pl.29.899c}
 Vers. 1. Locutusque: locutus. --4. triginta tribus diebus: triginta diebus.--Ibid. in Sanctuarium: Sanctuarium. --5. peperit: peperit.--Ibid. sexaginta sex: sexaginta ac sex. --6. sive pro filia: sive filia. --7. orabit: rogabit.--Ibid. aut faeminam: ac faeminam. --8. columbarum: columbae.
 
 ### CAPUT XIII.
@@ -734,21 +733,21 @@ Vers. 1. locutusque: locutus. --2. cute et: ( Adduntur. )--3. et ad arbitrium: e
 ### CAPUT XIV.
 
 
-[0899D] {#pl.29.0899d}
+[899D] {#pl.29.899d}
 CAPUT XIV.
 Vers. 3. lepram: ( Additur. )--4. vermiculumque: vermiculum. --5. in vase: et in vase. --7. hyssopo: et hyssopo. --7. ut jure: et jure. --9. radet: radat. --13. in loco sancto: pro peccato. --16. coram: contra. --22. duos pullos columbae: duos columbae. --24. levabit: libabit. --28. manus: manuum. --34. terram: in terram. --35. nuntians: nuntiat. --36. efferant: efferat.--Ibid. intrabitque postea, ut: intrabit post eam, et. --38. claudet illam: claudat eam. --42. lapidesque: lapides quoque. --45. destruent: destruant. --48. lita fuerit: lita est. --49. in purificatione: in purificationem. --57. mundum quid vel immundum sit: mundum sit, et immundum.
 
 ### CAPUT XV.
 
 
-[0900A] {#pl.29.0900a}
+[900A] {#pl.29.900a}
 CAPUT XV.
 Vers. 2. dicite: dicetis. --5. lectum: lectulum. --7. qui tetigerit carnem ejus, lavavit vestimenta sua: et ipse lotus aqua, immundus erit usque ad vesperum. 8. Si salivam ejuscemodi homo jecerit super eum qui mundus est, lavabit vestimenta sua; et lotus aqua, immundus erit usque ad vesperum: ( Ab hoc loco in margine adduntur: et vestem suam legitur. )--10 vestimenta sua: vestem suam. --11. omnis quem: omne quod.--Ibid. et lotus: et ipse lotus. --13. retinet: sustinet. --21. et in quo dormierit vel sederit diebus separationis suae, polluetur. 22. Qui tetigerit lectum ejus, lavabit vestimenta sua; et ipse lotus aqua, immundus erit usque ad vesperum: ( Adduntur. )--23. et ipse lotus: et lotus. --28. sanguis: sanguinis. --29. columbarum: columbae. --31. immunditias: immunditiam. --32. ista est: ita est.--Ibid. fluxum seminis: fluxum sanguinis vel seminis. (Adduntur sanguinis vel.)
 
 ### CAPUT XVI.
 
 
-[0900B] {#pl.29.0900b}
+[900B] {#pl.29.900b}
 CAPUT XVI.
 Vers. 2. ut non moriatur: ne moriatur. --4. cunctis: ( Additur. )--8. mittensque: mittens. --11. immolabit: immolabitque. --16. tabernaculo: tabernaculi. --23. Sanctuarium: in Sanctuarium. --27. in Sanctuarium ut: ut in Sanctuario. --32. initiatae sunt: initiatae. --32. et expiabit sanctuarium, et tabernaculum testimonii, etc.: expiabit tabernaculum, et sanctuarium testimonii, etc.--34. ut oretis: et oretis.
 
@@ -759,7 +758,7 @@ Vers. 2. dicens: et dices. --4. quasi si: quasi. (quasi habebat lectio vetus: mo
 ### CAPUT XVIII.
 
 
-[0900C] {#pl.29.0900c}
+[900C] {#pl.29.900c}
 CAPUT XVIII.
 Vers. 4. praecepta mea: praecepta. --6. accedet: accedat. --16. turpitudo fratris: uxor fratris. --17. ignominiam: turpitudinem. --19. accedes: accedas.--Ibid. foeditatem: turpitudinem. --21. nomen Dei: nomen Domini Dei. --22. commiscearis: commisceberis. --30. et ne: ne.
 
@@ -770,14 +769,14 @@ Vers. 3. patrem suum et matrem suam timeat: matrem et patrem suum timeat. --5. h
 ### CAPUT XX.
 
 
-[0900D] {#pl.29.0900d}
+[900D] {#pl.29.900d}
 CAPUT XX.
 Vers. 3. sanctum meum: sanctum meum. (Additur meum.)--4. qui dedit: qui dederit. --5. ut fornicaretur: ut fornicarentur. --6. et ariolos: et ad ariolos. --7. ego sum Dominus: ego Dominus. --12. si quis dormierit cum nuru sua, uterque moriatur; quia scelus operati sunt, sanguis eorum sit super eos: ( Adduntur. )--15. morte moriatur: moriatur. --17. populi sui: populi. --20. avunculi sui: avunculi. --24. in haereditatem: haereditatem. --25. ergo et vos: ergo vos.--Ibid. et avem mundam ab immunda: ( Adduntur.)--Ibid. in pecore et avibus: in pecore, et in avibus.
 
 ### CAPUT XXI.
 
 
-[0901A] {#pl.29.0901a}
+[901A] {#pl.29.901a}
 CAPUT XXI.
 Vers. 1. in mortibus: in morte. --5. nec radent: non radent. --10. vestimenta: vestimenta sua. --13. ducet: ducat. --14. viduam autem: viduam. --17. non offeret: non offerat. --21. non accedet: non accedat. --24. et ad filios: et filios.
 
@@ -788,35 +787,35 @@ Vers. 3. ego sum Dominus: ego Dominus. --8. in eis; ego sum Dominus: ab eis; ego
 ### CAPUT XXIII.
 
 
-[0901B] {#pl.29.0901b}
+[901B] {#pl.29.901b}
 CAPUT XXIII.
 Vers. 1. locutusque: locutus. --8. celebrior: celeberrimus.--Ibid. facietis: fiet. --10. spicarum: segetem.--Ibid. et sanctificabit: sanctificabit. --12. eodem die: eo die. --18. in holocaustum: in holocausta. --19. duosque: duos quoque. --20. elevaverit: libaverit. --21 erit in, etc.: erit vobis in, etc. ( Additur vobis.)--22. peregrinis dimittetis: peregrinis carpenda dimittetis. (Additur carpenda.)-- Ibid. ego sum Dominus: ego Dominus. --24. memoriale: memorabile. --26. locutusque: locutus. --28. omne opus servile: omne opus. --31. habitationibus: habitaculis. --37. holocausta: et holocausta. --38. tribuetis: tribuitis.
 
 ### CAPUT XXIV.
 
 
-[0901C] {#pl.29.0901c}
+[901C] {#pl.29.901c}
 CAPUT XXIV.
 Vers. 2. ut afferant: ut offerant. --3 foederis: foederis Domini. --4. candelabrum mundissimum: candelabrum testimonii mundissimum. --9. erunt que: erunt. --10. Israelite: Israelita. --11. nomen Domini: nomen Dei. --16. multitudo populi: multitudo. --18. qui percusserit animal, reddet: qui percusserit, et occiderit animal, reddat. --20. inflixerit: infixerat. --21. punietur: morietur. --22. judicium sit: judicium fuerit.
 
 ### CAPUT XXV.
 
 
-[0902A] {#pl.29.0902a}
+[902A] {#pl.29.902a}
 CAPUT XXV.
 Vers. 3. putabis: potabis. --5. gignet: gignit. --9. buccina: buccinam. --10. rediet ad familiam: redeat ad familiam. --11. atque metetis: neque metetis. --12. oblata: ablata. --17. quia ego: ego. --18. et judicia custodite: custodite.--Ibid. absque ullo. ( Additur ullo.)--19. fructus suos: fructus. --23. vendetur: venit. --28. ut reddat: unde reddat.--Ibid. redibit: redit. --31. si ante: sin ante. --34. suburbana autem eorum non veneant: suburbana autem non vendet. --38. et essem: ut essem. --41. possessionem patrum: possessionem suam vel patrum. --42. veneant conditione servorum: venient conditione servili. --47. si invaluerit: si invaluerint. --48. fratribus suis: fratribus. --49. consanguineus: consanguinei. --51. et praetium: praetium. --55. sunt servi filii: sunt filii.
 
 ### CAPUT XXVI.
 
 
-[0902B] {#pl.29.0902b}
+[902B] {#pl.29.902b}
 CAPUT XXVI.
 Vers. 1. titulos: titulo.--Ibid. ego enim sum Dominus: ego Dominus. --2. Sanctuarium meum: a Sanctuario meo. --4. pluvias: pluviam. --6. bestias: bestias a vobis. --13. Aegyptiorum: Aegypti. --16. animas vestras: animas vestras. (Additur vestras.)--17. his qui, etc.: inimicis qui, etc. --22. consument vos: consumant et vos.--Ibid. desertaeque fiant: desertaeque fient. --23. si nec: si non.--Ibid. sed et ambulaveritis: sed ambulaveritis. --25. et trademini in manibus hostium, postquam confregero baculum panis vestri: ( Adduntur. )--28. et ego: ego. --29. comedatis carnes: comedatis carnem. --33. civitates vestrae dirutae: civitates dirutae. --36. quasi gladium: quasi ante gladium. (Additur ante.)-- Ibid. persequente: sequente. --39. in iniquitatibus: iniquitatibus. --40. ambulaverunt: ambulaverint. --44. attamen etiam: et tamen. --45. Dominus inter se: Deus inter se.--Ibid. per manum: in manu.
 
 ### CAPUT XXVII.
 
 
-[0902C] {#pl.29.0902c}
+[902C] {#pl.29.902c}
 CAPUT XXVII.
 Vers. 8. valebit: valuerit. --17. quanto valere potest, tanto, etc.: quantum valere potest, tantum, etc.--20. sin autem: si autem. 23. et dabit: dabit. --27. aestimationem suam: aestimationem tuam.--Ibid. fuerit ante: a te fuerit. --28. consecratur: fuerit consecratum.--Ibid. non veniet: non vendetur. --32. bovis et ovis: boves et oves. --33. et pro quo mutatum est: ( Desunt in cod. )
 
@@ -824,20 +823,20 @@ Vers. 8. valebit: valuerit. --17. quanto valere potest, tanto, etc.: quantum val
 LIBER NUMERI,
 
 
-[0901] {#pl.29.0901}
+[901] {#pl.29.901}
 Hebraice, Vaiedabber, id est, et Locutus est.
 
 ### CAPUT. I.
 CAPUT. I.
 
 
-[0901D] {#pl.29.0901d}
+[901D] {#pl.29.901d}
 Vers. 10. Ammind: Ammiod. --12. Ammi-Saddai: Ammiseddai. --13. Phegiel filius Ochran: Phagiel filius Acharan. --14. de Gad, Elisaph: de Gad, Elisaphath. --20. De Ruben: de filiis Ruben. (Adduntur, de filiis.)--24. cognationum suarum recensiti sunt per, etc.: cognationum suarum per, etc.-- Ibid. qui ad bella procederent: qui potuissent ad bellum procedere, recensiti sunt. --28. ad bella: ad bellum. --37. triginta quinque millia: viginta quinque millia. (Veru confossum viginta.)--38. vicesimo anno; viginti annis. --43. quadrigenti: trecenti. (Veru confossum. )--45. omnis numerus filiorum: omnes filii. --46. millia virorum quingenti, etc.: millia quingenti, etc.--49. neque pones: neque ponas. --50. et cuncta: cuncta. --51. erigent: erigent, et ipsis in giro castra constituentibus, reliqui secundum divisionem et tribuum tentoria collocabunt. (Haec habentur in margine, et videntur scripta eadem manu, qua contextus. )--53. fiat: fiet.--Ibid. custodiis tabernaculi: custodiis singulorum tabernaculi.
 
 ### CAPUT II.
 
 
-[0902D] {#pl.29.0902d}
+[902D] {#pl.29.902d}
 CAPUT II.
 Vers. 5. fuit: fuerit. --8. omnisque: omnis. --9. annumerati sunt, fuerunt centum: annumerati sunt centum. --14. Eliasaph: Elisaphath. --15. pugnatorum ejus, qui, etc.: pugnatorum qui, etc.--17. erigetur ita et deponetur: erigitur ita et deponitur. --18. Ammiud: Ammiod. --21. cunctusque exercitus: cunctus exercitus. --25. Ammisaddai: Ammiseddai. --27. Ochran: Ocharan. --33. praeceperat: praecepit.
 
@@ -848,21 +847,21 @@ Vers. 3. repletae: repletae sunt. --4. sunt enim Nadab: sunt Nadab. --Levitas: L
 ### CAPUT IV.
 
 
-[0903A] {#pl.29.0903a}
+[903A] {#pl.29.903a}
 CAPUT IV.
 Vers. 5. quod pendet: quando deponent. --6. velamen ianthinarum: velamine hyacinthinarum.--ibid. hyacinthinum, et, etc.: hyacinthinum pellium, et, etc.--7. hyacinthino: in hyacinthino. --8. ianthinarum: iacintinum. --9. operient: operiant. --10. ianthinarum: hyacinthinarum. --11. ianthinarum: hyacinthinarum. --12. ianthinarum: hyacinthinarum. --14. ianthinarum: hyacinthinarum. --15. Sanctuarium: tabernaculum.--Ibid. ut portent involuta: et non tangent vasa Sanctuarii, ne moriantur. ista sunt onera filiorum Caath: ( Adduntur; et tangant scribitur. )--16. incensum et sacrificium, quod semper, etc.: incensum, et semper, etc.--17. Moysen et Aaron, dicens: Moysen dicens. --21. locutusque est: locutus est. --25. ianthinum: hyacinthinum. --27. scient singuli cui debeant: sciant singuli cui debent. --29. recensebis: recensebitis. --36. et inventi: inventi. --37. intrant: intrat. --46. fecit: fecerunt. --48. quingenti octoginta: sexcenti triginta.
 
 ### CAPUT V.
 
 
-[0903B] {#pl.29.0903b}
+[903B] {#pl.29.903b}
 CAPUT V.
 Vers. 5. locutusque est: locutus est. --8. erit sacerdotis, exempto: erunt Sacerdotis, excempto.--Ibid. hostia: hostiae. --10. a singulis: a singulis, excepto ariete, qui offertur pro expiatione, ut sit placabilis hostia. ( Adduntur litteris vetustis verba haec postrema. )--15. offeret: offerat.--ibid. imponet: ponet. --16. statuet coram: statuet eam coram. --20. cum altero viro: cum altero. --21. tumens: tumescens. --23. scribetque: scribet. --25. imponetque illud super: imponetque super. --27. computrescet: computrescit. --29. declinaverit a viro: declinaverit mulier a viro.
 
 ### CAPUT VI.
 
 
-[0903C] {#pl.29.0903c}
+[903C] {#pl.29.903c}
 CAPUT VI.
 Vers. 2. fecerint: fecerit. --3. a vino: vino. --4. ad acinum: acinum. --22. locutusque: locutus. --23. dicetis eis: dicetis. --27. invocabuntque: invocabunt.
 
@@ -873,14 +872,14 @@ Vers. 1. et omnia vasa: et vasa. --10. dedicationem: dedicatione. --14. aureis: 
 ### CAPUT VIII.
 
 
-[0903D] {#pl.29.0903d}
+[903D] {#pl.29.903d}
 CAPUT VIII.
 Vers. 2. candelabrum in australi parte erigatur. Hoc igitur praecipe, ut lucernae contra boream e regione respiciant ad mensam panum propositionis: ( Desunt in codice.)--Ibid. quam: quas. --7. fuerint, tollent: fuerint coram Domino, tollent. (Adduntur, coram Domino.)--11. in conspectu Domini: coram Domino. --17. sunt enim omnia: sunt omnia. --23. locutusque: locutus. --26. sibi fuerint: sibi fuerunt.--Ibid. ipsa: ipsi.
 
 ### CAPUT IX.
 
 
-[0904A] {#pl.29.0904a}
+[904A] {#pl.29.904a}
 CAPUT IX.
 Vers. 5. ad vesperum in monte Sinai: in tempore suo. --7. ut non valeamus: ut valeamus.--Ibid. tempore suo: tempore illo. 11. in mense: mense --12. relinquent: relinquant. --14. suas: ejus. --16. quasi species: species. --18. tabernaculum: tentoria. --20. tentoria: tabernacula. --21. nubes: dies. (Lectio recentior nubes habet ).--22. si vero biduo: si biduo.--Ibid. aut uno mense: aut mense.--Ibid. movebant: movebantur.
 
@@ -891,14 +890,14 @@ Vers. 1. Locutusque: locutus. --4. multitudinis Israel: multitudinis filiorum Is
 ### CAPUT XI.
 
 
-[0904B] {#pl.29.0904b}
+[904B] {#pl.29.904b}
 CAPUT XI.
 Vers. 1. audisset Dominus, iratus. etc.: vidisset, iratus, etc.--2. ad Dominum: Dominum. --6. respiciunt: respicit.--Ibid. oculi nostri: ( Desunt. )--12. Porta eos: porta eam. --15. afficiar: affligar. --16. senibus: senioribus.--Ibid. sint: sunt. --17. sustentent tecum onus: sustentent onus: (Additur tecum.)-- Ibid. et non: ut non, --21. ad Dominum: ( Deest in cod. )--26. Eldad: Elidad. --27. Eldad: Elidad. --30. et majores: et omnis majores: (Ita scribitur. )--32: multitudinem: ( Deest in cod. )--34. desideraverat: desideraverat carnes.
 
 ### CAPUT XII.
 
 
-[0904C] {#pl.29.0904c}
+[904C] {#pl.29.904c}
 CAPUT XII.
 Vers. 1. uxorem ejus: uxorem. --2. iratus est: iratus est valde. --4. ad Aaron: Aaron. --8. et non: non. --13. Deus: Domine Deus. --15. revocata est: revocaretur.
 
@@ -910,7 +909,7 @@ Vers. 1. Profectusque est Populus de, etc.: Profectus est de, etc.--2. ad Moysen
 CAPUT XIV.
 
 
-[0904D] {#pl.29.0904d}
+[904D] {#pl.29.904d}
 Vers. 10. cunctis videntibus filiis: cunctis filiis. --11. detrahet: detrahit.--Ibid. credet: credunt. --19. populi tui: populi. --22. per decem: decem. --22. eorum; nec quispiam ex illis, qui detraxit mihi: eorum; filiis autem ipsorum dabo illam, qui sunt mecum hic, qui non noverunt bonum nec malum; id est omnibus, qui juniores sunt, et non tentaverunt me, dabo terram; nec quisquam ex illis, qui detraxerunt mihi. (Ita modo in margine legitur, erasis aliquibus verbis ex contextu veteris lectionis, quae videtur habuisse sicut in excusis exemplaribus. )--31. autem: quoque. --33. patrum: ( Additur. )--42. non enim est Dominus: non est Deus. --43. concidens: concidentes.--Ibid. Horma: Horna.
 
 ### CAPUT XV.
@@ -920,7 +919,7 @@ Vers. 1. Locutus est: locutusque est. --3. et victimam: aut victimam. --8. imple
 ### CAPUT XVI.
 
 
-[0905A] {#pl.29.0905a}
+[905A] {#pl.29.905a}
 CAPUT XVI.
 Vers. 1. Isaar: Gessar. --2. Consilii: Concilii. --3. cumque: cum. --5. locutusque: locutusque que. --11. contra Dominum? quis, etc.: coram Domino quid, etc.--20. locutusque Dominus: locutusque est Dominus. --24. Et Dathan: Dathan. --27. uxoribus: uxoribus eorum. --29. et caeteri: caeteri. --31. eorum: ejus. --32. substantia eorum: substantia. --34. gyrum: circuitum. --37. Sacerdoti: Sacerdotis. --38. ut cernant: ut cernat.
 
@@ -932,7 +931,7 @@ Vers. 5. contra vos murmurant: contra murmurant.
 CAPUT XVII.
 
 
-[0905B] {#pl.29.0905b}
+[905B] {#pl.29.905b}
 Vers. 5. Sanctuarii: tabernaculi. --8. locutusque: locutus. --9. atque: ac pro.--Ibid. cedit: cecidit. --11. filiis tuis: filiis. --15. erumpit: erumpet. --16. siclis: sicli. --19. salis est: salutis erit. (Ita etiam legitur in II Paral. XIII, 5. Pactum pacis. habetur Ezechiel. XXXIV, 35.) -- Ibid. sempiternum: sempiternum erit. --26. Cumque: Cum. --27. ut reputetur: et reputetur. --28. accipitis: accipietis. --29. cuncta: ( Deest in cod. )--32. oblationes: oblationem.
 
 ### CAPUT XIX.
@@ -943,7 +942,7 @@ Vers. 1. Locutusque: locutus. --2. religio: regio: (Veru notatur. )--3. tradetis
 CAPUT XX.
 
 
-[0905C] {#pl.29.0905c}
+[905C] {#pl.29.905c}
 Vers. 1. sepulta: sepulta est. --2. convenerunt: coierunt. --5. in locum: in montem. --6. clamaveruntque ad Dominum, atque dixerunt: Domine Deus, audi clamorem hujus populi, et aperi eis thesaurum tuum fontem aquae vivae, ut satiati cesset murmuratio eorum: ( Adduntur. )--10. congregata: congregata omni.--Ibid. dixitque: dixit.--Ibid. num.: numquid. --11. ut populus: ut et populus. --14. haec mandat frater tuus Israel: ( Adduntur. )--18. transibis: transibitis.
 
 ### CAPUT XXI.
@@ -953,14 +952,14 @@ Vers. 7. oravitque: oravit. --8. aeneum: ( Deest. )--9. posuit eum: posuit.--Ibi
 ### CAPUT XXII.
 
 
-[0905D] {#pl.29.0905d}
+[905D] {#pl.29.905d}
 CAPUT XXII.
 Vers. 4. ipse autem erat: ipse erat. --7. perrexeruntque: perrexerunt.--Ibid. cumque: qui cum. --8. hic nocte: hic hac nocte.--Ibid. mihi dixerit: responderit mihi.--Ibid. manentibus autem: manentibus. --11. maledic ei: maledic eis. --12. Deus: Dominus. --14. ad Balac: Balac. --15. multo: ( Deest in cod. )--17. Dabo tibi: dare. --19. et scire: ut scire. --21. asina sua: asina. --22. Deus: Dominus. --23. verberaret: verberasset. --29. commeruisti: conteruisti. --30. at ille ait: at ille. --31. adoravitque eum: adoravitque. --32. asinam tuam: asinam. --35. vide ne aliud quam: cave ne aliud quod. --37. ad Balaam: Balac. (Ita habet lectio vetus; sed recentius scribitur in marg. ad Balaam. ut lectio integra sit. Dixitque Balac ad Balaam.)
 
 ### CAPUT XXIII.
 
 
-[0906A] {#pl.29.0906a}
+[906A] {#pl.29.906a}
 CAPUT XXIII.
 Vers. 1. hic septem: septem. --4. locutusque: locutusque est. --8. quem Dominus: quem Deus. --10. justorum: istorum. --14. supra vitulis atque arietibus: desuper vitulo atque ariete. --16. et haec loqueris: et loqueris. --26. et ille ait; nonne dixi, etc.: et ille, nonne ait, dixi.--ibid. imperaret: imperasset. --29. arietes: arietes per singulas aras. (Adduntur verba per singulas aras.)
 
@@ -971,7 +970,7 @@ Vers. 2. in tentoriis: in tentoriis suis.--Ibid. Dei: Domini. --4. Dei: qui: Dom
 ### CAPUT XXV.
 
 
-[0906B] {#pl.29.0906b}
+[906B] {#pl.29.906b}
 CAPUT XXV.
 Vers. 1. setim: sathim. --4. avertatur: auferatur. --5. ad judices: ad principes et judices. --9. hominum: hominis. --11. filii Aaron: ( Adduntur. )--14. Zambri: Jambri.
 
@@ -982,7 +981,7 @@ Vers. 1. Eleazarum: ad Eleazarum. --9. Abiron principes populi, qui, etc.: Abiro
 ### CAPUT XXVII.
 
 
-[0906D] {#pl.29.0906d}
+[906D] {#pl.29.906d}
 CAPUT XXVII.
 Vers. 1. Noa: Ona. --4. habet: habuit. --7. in haereditatem: haereditate. --10. dabitis: dabis. --14. me voluistis: voluistis. --17. vel: et. --18. Dei: ( Additur. )--22. tulisset Josue: tulisset Moyses Josue: (Additur Moyses.)
 
@@ -993,42 +992,42 @@ Vers. 5. partem hin: partem. --8. oblationem: ( Deest.)--Ibid. Domino: Domini. -
 ### CAPUT XXIX.
 
 
-[0907A] {#pl.29.0907a}
+[907A] {#pl.29.907a}
 CAPUT XXIX.
 Vers. 2. et agnos: agnos. --4. unam decimam per, etc.: unam et decimam decimae per, etc. (Additur decimae.)--11. pro delicto: ( Desunt in cod.)--Ibid. in expiationem: pro expiatione.--Ibid. et sacrificio: in sacrificio.--Ibid. eorum: singulorum. --12. venerabilis, omne, etc.: venerabilis, et affligetis animas vestras, omne, etc. (Adduntur rotunda verba. )--13. vitulos de armento tredecim, arietes duos, agnos anniculos immaculatos quatuordecim: et in libamentis eorum similae oleo conspersae tres decimas per vitulos singulos qui sunt simul vituli tredecim: et duas decimas arieti uno, id est simul arietibus duobus: et decimam decimae agnis singulis qui sunt simul agni quatuordecim: vitulum de armento unum, arietem unum, agnos anniculos immaculatos septem, et in sacrificiis eorum similae oleo conspersae tres decimas per vitulos singulos: duas decimas per arietem: decimam decimae per agnos singulos; qui sint simul septem agni: et hircum pro peccato absque his quae offerri pro delicto solent, in expiationem et holocaustum sempiternum in sacrificio et libaminibus eorum. Quinta decima vero die mensis septimi, quae vobis erit sancta atque venerabilis, omne opus servile non facietis; sed celebrabitis solemnitatem Domino septem diebus, offeretisque holocaustum in odorem suavissimum Domino, vitulos de armento tredecim. (Alia, quae, uti supra, in impresso sequuntur, et ansulis conclusimus, in codice non habentur. )--17. in die altero offeretis vitulos de armento duodecim: ( Desunt in cod.)--Ibid. quatuordecim. Sacrificiaque, etc.: quatuordecim. Et in libamentis eorum similae oleo conspersae tres decimas per vitulos singulos, qui sunt simul vituli tredecim, et duas arieti uno, id est simul arietibus duobus, et decimam decimae agnis singulis: qui sunt simul agni quatuordecim: et hircum pro peccato, absque holocausto sempiterno, et sacrificio et libamina ejus: in die altero offeres vitulos de armento duodecim, arietes duos, agnos anniculos immaculatos quatuordecim. Sacrificia, etc. --18. celebrabitis: celebrabis. --19. Sacrificioque et libamine ejus: Sacrificioque ejus et libamine. --21. celebrabitis: celebrabis. --22. Sacrificioque et libamine ejus. V. 23. Die quarto offeretis: Sacrificiaque ejus et libamina singulorum. Die quarto offeres. --24. Sacrificiaque et, etc.: Sacrificiaque ejus et, etc. --26. offeretis: offeres. --27. celebrabitis: celebrabis. --29. offeretis: offeres. --30. celebrabitis: celebrabis. --32. offeretis: offeres. --33. celebrabitis: celebrabis. --37. celebrabitis: celebrabis. --38. ejus. ( Deest. )--39. et in hostiis: in hostiis.
 
 ### CAPUT XXX.
 
 
-[0907C] {#pl.29.0907c}
+[907C] {#pl.29.907c}
 CAPUT XXX.
 Vers. 1. omnia quae ei: cuncta quae sibi. --4 et in aetate: aetate. --5. pollicita est: placita est. --8. reddetque: reddet. 9. obstrinxerat: obstrinxerit. --14. juramento: voto.--Ibid. sive faciat: ut faciat. --15. in alteram diem: in alteram.
 
 ### CAPUT XXXI.
 
 
-[0907D] {#pl.29.0907d}
+[907D] {#pl.29.907d}
 CAPUT XXXI.
 Vers. 1, locutusque est: locutusque. --4. ex Israel: Israel. --5. de singulis: de cunctis. --6. Phinees: Phinee.--Ibid. vasaque: vasa quoque. --8. gentis: eorum. --12. Eleazarum: ad Eleazarum. --25. dixit quoque: dixitque. --29. dabis eam: dabis. --30. quinquagesimum: et quinquagesimum. --39. asini sexaginta unus: asinae LXI.--43. de media vero parte: de media parte vero.--Ibid. triginta septem. triginta octo. --45. quingentis: ( Deest in cod. )
 
 ### CAPUT XXXII.
 
 
-[0908A] {#pl.29.0908a}
+[908A] {#pl.29.908a}
 CAPUT XXXII.
 Vers. 1. terras: regiones. --3. Dibon: Bidon.--Ibid. Hesebon, et Eleale: et Hesebon, Eleale.--Ibid. Sabam: Saba. --4. terra: terram.--Ibid. regionis huberrimae est: regiones huberrimae sunt. --8. Cadesbarne; Cadesberne. --9. lustrata: lustrati sunt. --14. Et ecce: ecce. --15. Quod: qui. --18. usque dum: usque quo. --23. si autem: sin autem.--Ibid. in Deum: in Domino. --30. armati: ( Deest in cod. )--31. locutus est: locutus. --32. trans Jordanem: ante Jordanem. --34. Dibon.: Bidon. --35. et Jegbaa: Jegbaa. --38. Nabo: Nebo.--Ibid. Sabama: Sebama. 41. Havoth-Jair: Aahoth Jair id est villas Jair. 42. Nobe: Nohe.
 
 ### CAPUT XXXIII.
 
 
-[0908B] {#pl.29.0908b}
+[908B] {#pl.29.908b}
 CAPUT XXXIII.
 Vers. 3. Ramesse: Ramasse. --10. egressi, fixerunt, etc.: egressi venerunt in Depheca; fixerunt, etc. --12. in Dephea: in Depheca. --13. de Daphea: Depheca. --14. egressique: egressi.--Ibid. in Raphidim: Raphidim. --18. in Rethma: in Regma. --19. de Rethma: de Regma. 22. egressique: egressi. --31. in Bene-iaacan: in Banciecan. --32. Profectique de Bene-iaacan: egressique de Baneiecan --33. unde: inde.--Ibid. Jethebatha. Hietabatha. --34. Jethebatha: Hietabatha. --36. Cades: in Cades. --38. Aaron sacerdos: Aaron. --42. Phunon: Phinon. --43. Phunon: Phinon. --45. Dibon-gad: Bidongad: --46. Helmon: Halmon. --47. Helmon: Halmon. --48. transierunt: venerunt. --52. terrae: regionis. (Regionis modo legitur, erasa veteri lectione, qua terrae videtur scriptum fuisse; relativum vero illius additur. )--54. paucioribus: paucis.
 
 ### CAPUT XXXIV.
 
 
-[0908C] {#pl.29.0908c}
+[908C] {#pl.29.908c}
 CAPUT XXXIV.
 Vers. 1. dicens: ( Deest in cod. )--3. a solitudine: a deserto. --4. in Senna: Senna. --7. plagam: partem.--Ibid. incipiant pervenientes: accipient. --8. venient: venies. --9. ad Zephrona: Zephrona. --11. Reblatha: Rebla.--Ibid. Cenereth: Chenereth. --12. ad Jordanem: Jordanem. --15. acceperunt partem suam: accipient partes suas. --20. Ammiud: Ammiod. --21. Elidad filius Chaselon: Eliad filius Chaslon. --23. Ephod: Ebod. --25. Pharnach: Pharenach. --26. Ozan: Azan. --27. Ahiud: Aidod. --28. Phedael: Phadael. --29. praeceperat: ( Ita prius legebatur; modo praecepit superscribitur. )
 
@@ -1039,7 +1038,7 @@ Vers. 1. haec quoque: haecque.--Ibid. ad Moysen: ad Moysen: (Additur ad.)--4. sp
 ### CAPUT XXXVI.
 
 
-[0908D] {#pl.29.0908d}
+[908D] {#pl.29.908d}
 CAPUT XXXVI.
 Vers. 6. haec lex: haec est lex. --10. ut fuerat: ut sibi fuerat.
 
@@ -1049,17 +1048,17 @@ LIBER DEUTERONOMII.
 ### CAPUT I.
 
 
-[0907] {#pl.29.0907}
+[907] {#pl.29.907}
 CAPUT I.
 
 
-[0907D] {#pl.29.0907d}
+[907D] {#pl.29.907d.2}
 Vers. 1. Laban: Lalan. --2. barne: berne. --4. Astaroth: Aseroth. --8. Abraham: Abrahae. --9. dixitque: dixit quoque. --10. plurimi: plurimae. --15. et quinquagenarios: quinquagenarios. --17. personarum: peregrinarum. --19. solitudinem: ( Deest in cod.)--ibid. nobis: vobis.--Ibid. venissemus in: venissetis usque in. --20. noster daturus est nobis: vester daturus est vobis. --21. vide terram, quam Dominus tuus dat tibi: videte terram, quam Dominus Deus vester dabit tibi.--Ibid. Deus noster patribus, etc.; Deus patribus, etc.--ibid. quicquam: quemquam. --22. omnes; ( Deest in cod. )--27. traderet nos in manu: traderet in manu. --28. et ad coelum: ad coelum. --30. vester: noster. --33. per ignem: per diem. --40. in solitudinem: per solitudinem. --44. qui: et qui.--Ibid. solent: volens.
 
 ### CAPUT II.
 
 
-[0909A] {#pl.29.0909a}
+[909A] {#pl.29.909a}
 CAPUT II.
 Vers. 6. aquam; et aquam. --7. novit; qui novit. --8. habitabant: habitant. --10. populus: et populus. --14. quo: quod. --19. et accedens: ut accedas.--Ibid. de terra: terram. --Ammonitae vocant Zomzommim: Amanitae vocant Zozoim. --21. populus magnus; populus magnus et multus. --22. Horrhaeos: Amorrhaeos. --32. Jasa: Jesa. --33. filiis suis: filiis. --34. interfectis: interfectisque.
 
@@ -1070,14 +1069,14 @@ Vers. 3. Deus noster: Deus vester. --4. omnem: omnemque. --9. Sarion: Sacrion. -
 ### CAPUT IV.
 
 
-[0909B] {#pl.29.0909b}
+[909B] {#pl.29.909b}
 CAPUT IV.
 Vers. 1. vestrorum: nostrorum. --2. mandata Domini Dei: mandata Dei. --5. Dominus Deus meus: Dominus Deus.--Ibid. facietis in terra ea: facietis ea in terra. --6. et intelligens gens magna: et intelligens magna. --7. sicut Deus: sicut Dominus Deus. --10. audiant: audiat.--Ibid. discant: discat.--Ibid. vivunt in terra, doceantque: vivit in terra doceatque. --11. ad radices; ad radicem.--Ibid. et nubes: nubes. --13. ut faceretis: ut doceretis. --21. iratusque est: iratus est. --22. moriar: morior.--Ibid. transibo: transivi. --28. nec audiunt, nec comedunt, nec odorantur: non audiunt, non comedunt, non odorantur. --30. autem: ( Deest in cod. )--31. quia Deus: quia Dominus. --32. a summo coelo: a summo coeli. --33. Dei: Domini.--Ibid. vidisti; vixisti. --34. tolleret: tollat.--Ibid. pro vobis: vobis. --35. unum: eum. --38. earum: eorum. --39. ipse est: ipse sit. --42. nec sibi fuerit; nec fuerit.--Ibid. et ad harum; ut ad harum. --44. coram filiis: contra filios. --48. et Hermon: Hermon.
 
 ### CAPUT V.
 
 
-[0909C] {#pl.29.0909c}
+[909C] {#pl.29.909c}
 CAPUT V.
 Vers. 6. de domo: et de domo. --9. et non: neque. --14. et bos: bos. --15. ut observares: ut observes. --21. non concupisces: nec concupisces. --22. vestram: nostram. --24. vocem enim ejus: vocem ejus. --27. tu magis: tu autem. --28. audivi: audi. --30. ergo: ( Deest in cod. )
 
@@ -1085,7 +1084,7 @@ Vers. 6. de domo: et de domo. --9. et non: neque. --14. et bos: bos. --15. ut ob
 CAPUT VI.
 
 
-[0909D] {#pl.29.0909d}
+[909D] {#pl.29.909d}
 Vers. 3. quae praecepit tibi Dominus: Haec autem sunt praecepta et justitiae et judicia, quae praecepit Moyses filiis Israel in eremo, cum exissent de terra Aegypti. (Adduntur in cod. )--5. dilige: diliges. --9. et ostiis: et in ostiis. --12. de domo: et de domo. --14. ibitis; ibis. --18. juravit Dominus patribus; juravit patribus. --19. locutus est: locutus est tibi. --23. super qua: pro qua. --24. ut bene: et bene. --25. nostri: ( Additur in cod. )
 
 ### CAPUT VII.
@@ -1096,7 +1095,7 @@ Vers. 1. et Chananaeum: Chananaeum.--Ibid. majoris: majores sunt. --2. Deus tuus
 CAPUT VIII.
 
 
-[0910A] {#pl.29.0910a}
+[910A] {#pl.29.910a}
 Vers. 3. quod: quem.--Ibid. vivat: vivet. --8. et oliveta: ( Adduntur in cod. )--9. ulla: nulla.--Ibid perfrueris: perfruaris. --11. ne quando obliviscaris: ne obliviscaris. --13. boum: ( Deest in cod. )--19. oblitus Domini: oblitus fueris Domini.--Ibid. secutus fueris deos, etc.: secutus deos, etc.
 
 ### CAPUT IX.
@@ -1107,7 +1106,7 @@ Vers. 2. Enacim: Exim. --5. terras earum: terram earum.--Ibid. Isaac: et Isaac. 
 CAPUT X.
 
 
-[0910B] {#pl.29.0910b}
+[910B] {#pl.29.910b}
 Vers. 4. quae locutus: quod locutus. --7. in Gadgad: Gadgad.--Ibid. Jetebatha: Thabatha. --9. promisit ei Dominus Deus tuus: promisit Dominus tuus. --10. noluit; voluit. --13. praecipio tibi: praecipio tibi. (Erasum est tibi, cum prius legeretur. )--17. et potens: potens.
 
 ### CAPUT XI.
@@ -1119,7 +1118,7 @@ CAPUT XII.
 Vers. 3. de locis illis: de locis illius. --8. facimus; faciemus. --9. usque in praesens: in praesens. --11. elegerit: elegit.--Ibid. et hostias: hostias. --12. Levites qui in urbibus vestris commorantur: Levitae, qui in vestris finibus commorantur. --15. si autem: sin autem.--Ibid. esus: esu. --18. et filia tua, et servus, etc.: et filia, servus, etc.--Ibid. Levites: Levita. --19. Levitem in omni, etc.: Levitam omni. --21. placeat; placet. --23. debes animam comedere cum carnibus. 24. sed super terram fundes quasi:
 
 
-[0910C] {#pl.29.0910c}
+[910C] {#pl.29.910c}
 ( Haec verba non habentur in veteri lectione contextus; sed adduntur in margine litteris recentioribus, eraso quopiam verbo, quod habebatur loco illius verbi, debes.)--29. disperdiderit: disperserit.--Ibid. egrederis: ingrederis. --30. et ego colam: ego colam. --31. abominationes: aversiones.--Ibid. et filias: et filias suas. --32. minuas: minues.
 
 ### CAPUT XIII.
@@ -1129,7 +1128,7 @@ Vers. 3. corde: corde vestro. --4. ipsi servietis: ipsi soli servietis: (Additur
 ### CAPUT XIV.
 
 
-[0910D] {#pl.29.0910d}
+[910D] {#pl.29.910d}
 CAPUT XIV.
 Vers. 5. et capream, bubalum, etc.: capream, et bubalum, etc.--Ibid. pygargum, orygem, camelopardalum: pipargon, orygem, camelopardum. --9. ex omnibus: ex ea. --13. ixon: ixion. --18. upupam quoque: upupamque. --19. pennulas: pinnas.--Ibid. et non; nec. --21. autem; ( Deest in cod. )--23. omni tempore: in omni tempore. --27. est: sunt.
 
@@ -1140,14 +1139,14 @@ Vers. 3. habebis: habes. --4. Dominus Deus tuus: Dominus. --6. fenerabis gentibu
 ### CAPUT XVI.
 
 
-[0911A] {#pl.29.0911a}
+[911A] {#pl.29.911a}
 CAPUT XVI.
 Vers. 1. verni primum: vernum primi.--Ibid. Deo tuo: ( Deest in cod. )--2. de bobus: bobus. --4. immolatum est; immolatur. --6. nomen ejus: Dominus Deus tuus. (His verbis semierasis, superscribitur. nomen ejus.)--7. maneque; mane quoque. --11. et ancilla tua; et ancilla. --14. in festivitate: in festivitate tua.--Ibid. et filia tua: et filia. --15. tibi: ( Deest in cod.)--Ibid. frugibus: fructibus. --16. masculinum tuum: ( Deest tuum.)-- Ibid. et in solemnitate: et solemnitate.--Ibid. et in solemnitate: et solemnitate. --18. per singulas: super singulas. --19. nec in alteram: ne in alteram. --22. nec facies tibi atque constitues: nec facies nemus nec constituas. (Ita modo legitur litteris recentioribus; cum prius legeretur. nec facies tibi atque constituas.)
 
 ### CAPUT XVII.
 
 
-[0911B] {#pl.29.0911b}
+[911B] {#pl.29.911b}
 CAPUT XVII.
 Vers. 1. Domino Deo tuo: Domini Dei tui. --2. intra unam portarum: infra unam urbium.--Ibid. Dominus Deus: Dominus Deus tuus.--Ibid. malum: mala. --7. mittetur: mittet. --9. illo tempore: in illo tempore. --11. sequerisque: sequeris.--Ibid. neque: vel. --12. Deo tuo: Deo tuo. (Hoc loco in contextu inseruntur verba plurima capitis XIX et XX, videlicet numerum 16 capitis XIX usque ad numerum 6 capitis XX inclusive. )--13. intumescat: intumebit. --14. terram: in terram. --19. quae in lege: quae lege.
 
@@ -1158,7 +1157,7 @@ Vers. 2. accipient: accipiant. --3. ovem immolaverint: ovem dum immolaverint. --
 ### CAPUT XIX.
 
 
-[0911C] {#pl.29.0911c}
+[911C] {#pl.29.911c}
 CAPUT XIX.
 Vers. 3. sternens: sternes. --6. percutiat: percusserit. --8. Deus tuus: ( Desunt in cod. )--12. morietur: moriatur. --13. non: nec.--Ibid. ut bene: et bene. --15. fuerit: fuerit deprehensus.
 
@@ -1169,7 +1168,7 @@ Vers. 1. equitatus: equitatum.--Ibid. habeas: habes. --3. inimicos vestros: inim
 ### CAPUT XXI.
 
 
-[0911D] {#pl.29.0911d}
+[911D] {#pl.29.911d}
 CAPUT XXI.
 Vers. 3. caeteris: ( deest in cod. )--5. quos elegerit Dominus Deus tuus ut ministrent ei: ( Adduntur in cod., et elegit scribitur. )--6. venient: ( Deest in cod. )--9. praecepit Dominus: praecepit tibi Dominus. --12. eam: ( Deest in cod.)--Ibid. tuam: ( Additur in cod. )--14. dimittes: dimitte.--Ibid. poteris pecunia: poteris eam pecunia. --15. genueritque ex eis; genuerintque ex eo. --17. cuncta: ( Deest in cod. )--18. audierit: audiet. --19. ducent: educent. --20 luxuriae: luxuriis. --23. a Deo est qui: est a Deo omnis qui.
 
@@ -1177,7 +1176,7 @@ Vers. 3. caeteris: ( deest in cod. )--5. quos elegerit Dominus Deus tuus ut mini
 CAPUT XXII.
 
 
-[0912A] {#pl.29.0912a}
+[912A] {#pl.29.912a}
 Vers. 3. de asino: et, de asino. --12. operiris: operieris. --19. dimittere eam omnibus diebus vitae suae: dimittere omni tempore. --20. inventa ( Deest in cod. )--21. in domo patris: in domo patris sui. --25. repererit vir puellam: reperitur puella. --26. animam ejus: animam suam. --27. sola: quia sola. --29. humiliavit illam; non, etc.: humiliavit eam uxorem non, etc. (Additur uxorem.)
 
 ### CAPUT XXIII.
@@ -1187,7 +1186,7 @@ Vers. 2. in Ecclesiam: Ecclesiam.--Ibid. ad decimam: in decimam. --3. generation
 ### CAPUT XXIV.
 
 
-[0912B] {#pl.29.0912b}
+[912B] {#pl.29.912b}
 CAPUT XXIV.
 Vers. 4. poterit: poterat. --8. plagam: in plagam. --13. Domino Deo: Domino Deo tuo. --15. contra te ad Dominum: contra Dominum. --19. et pupillum: pupillum. --20. collegeris: colligens. --21. advenae, pupilli, ac viduae: ad viduam, pupilli, et advenae.
 
@@ -1198,7 +1197,7 @@ Vers. 1. justum esse: justum.--Ibid. justitiae palmam: justitiam palam. --7. con
 ### CAPUT XXVI.
 
 
-[0912C] {#pl.29.0912c}
+[912C] {#pl.29.912c}
 CAPUT XXVI.
 Vers. 2. frugibus tuis: frugibus. --7. angustiam: angustias. --10. primitias frugum terrae, quam Dominus dedit: primitias terrae frugum quam Dominus Deus dedit.--Ibid. et adorato: adorato. --11. epulaberis: et epulaberis. --12. Levitae: Levitis. --13. et pupillo: pupillo. --16. ut custodias: et custodias. --17. ut custodias caeremonias: et custodias caeremonias. --19. et nomen: et in nomen.
 
@@ -1209,49 +1208,49 @@ Vers. 2. levigabis: legabis. --3. ut introeas terram: et introeas in terram. --4
 ### CAPUT XXVIII.
 
 
-[0912D] {#pl.29.0912d}
+[912D] {#pl.29.912d}
 CAPUT XXVIII.
 Vers. 1. si autem: sin autem. --4. armentorum tuorum, et caulae ovium tuarum: armentorum, et caulae ovium. --6. ingrediens: et ingrediens. --9. suscitabit: suscitabitque. --12. terrae tuae: terrae. Ibid. benedicetque cunctis: benedicet te in cunctis. --13. tamen: ( Deest in cod. ) 16. maledictus in agro: et maledictus in agro. --20. tu facies: facies. --21. ingrederis: ingredieris. --22. percutiat: percutiet.--Ibid. ardore et: ( Desunt in cod. )--25. egrediaris: ingrediaris. --27. egeruntur: digeruntur. --29. palpare: palpari.--Ibid. caecus: ( Additur in cod. )--30. dormiat: dormiet. --35. percutiat: percutiet. 40. defluent, et deperibunt: defluunt, et peribunt. 47. Domino Deo tuo: Deo tuo. --48. omni: omnium. --50, seni, nec, etc.: seni honorem, nec, etc.--53. filiorum tuorum: filiorum.--Ibid. qua: quia. --55. ne det eis de, etc.: nec det de, etc. --57 secundinarum: secundarum. --58. Dominum Deum tuum: Dominum tuum. --61. donec te conterat: donec conterat. --62. pauci: ( Additur in cod.)--Ibid. qui prius: quia prius. --63. ante: ( Deest in cod. )--65. tibi: ( Deest in cod. )
 
 ### CAPUT XXIX.
 
 
-[0913A] {#pl.29.0913a}
+[913A] {#pl.29.913a}
 CAPUT XXIX.
 Vers. 2. Israel: Israelem. --4. Dominus: ( Deest in cod.)--Ibid. possunt: possint. --6. ipse est: ego sum. --7. occurrentes: occurrens. --10. omnis: omnisque. --11. advenae qui tecum morantur: advena qui tecum moratur. --13. in populum: populum.--Ibid. locutus est tibi: locutus est Dominus Deus tuus tibi. --16. quomodo: ut. --17. abominationes: et abominationes. --20. deleat Dominus nomen: deleat nomen. --22. plagas: plagam. --23. in furore suo: furore suo. --28. in furore, et in, etc.: furore et in, etc. --29. universa legis: universa verba legis.
 
 ### CAPUT XXX.
 
 
-[0913B] {#pl.29.0913b}
+[913B] {#pl.29.913b}
 CAPUT XXX.
 Vers 1. sermones: ( Deest in cod. )--2. et reversus reversus.--Ibid. imperiis; imperio. --3. reducet te Dominus Deus tuus de captivitate tua: reducet Dominus Deus tuus captivitatem tuam. 4. si ad cardines: si cardines. --5. introducet: reducet. --5. faciet, quam fuerint: faciet Dominus quam fuerunt. --6. ut possis: et possis. --7. convertet super, etc.: convertet Dominus super, etc.--Ibid. persequuntur: persequentur. --9. in fructu: fructu.--Ibid. enim: ( Deest in cod. )--11. tibi: ( Deest in cod. )--12. nec in coelo situm: ( Adduntur in cod.)--Ibid. ut audiamus: et audiamus.--Ibid. opere: ( Additur. )--13. qui e nobis: quis e nobis. --15. proposuerim: proposuerit. --16. et diligas: ut diligas.--Ibid. ingredieris: ingrederis. --18. ingredieris: ingrederis. --19. invoco: voco.--Ibid. vobis: ( Deest in cod. )
 
 ### CAPUT XXXI.
 
 
-[0913C] {#pl.29.0913c}
+[913C] {#pl.29.913c}
 CAPUT XXXI.
 Vers. 1. itaque: ergo. --2. et Dominus: Dominus. --3. ergo: enim. --4. facietque Dominus: faciatque Deus.--Ibid. delebitque: delevitque. --6. ad conspectum: a conspectu.--Ibid. dimittet, nec, etc.: dimittet te, nec, etc. --12. sermones legis hujus: sermones ejus. --14. ut praecipiam ei; Abierunt ergo Moyses, et Josue, et steterunt in tabernaculo testimonii: ( Desunt in cod. )--15. Dominus in columna: Dominus ibi in columna. --16. ingreditur, ut habitet: ingredietur, et habitabit. --17. invenient eum: invenientque eum.--Ibid. ut dicat: ut dicant. --23. Dominus: ( Deest in cod. )--29. per opera: in opera. --30. locutus est ergo: locutus ergo.
 
 ### CAPUT XXXII.
 
 
-[0914A] {#pl.29.0914a}
+[914A] {#pl.29.914a}
 CAPUT XXXII.
 Vers. 3. magnificentiam Deo: magnitudinem Domino Deo. --5. et non filii: non filii. --6. reddis: reddes.--Ibid. possedit te: possedit. --7. memento: mementote. 8. juxta numerum filiorum Israel: secundum numerum angelorum Dei filiorum Israel. --9 Domini populus ejus Jacob: Domini Jacob populus ejus. --11. assumpsit eum: assumpsit eos. --13. constituit eum super: constituit super. --14. biberet: biberent. --15. dereliquit Deum: derelinquit Dominum Deum.--Ibid. salutari suo: salvatore suo. --17. diis: dii. --27. Dominus: Deus. --32. botri amarissimi: botrus amaritudinis. --35. eis: ( Deest in cod. )--36. et clausi: clausi. --37. dicet: dicent. --39. videte: videte videte.--Ibid. sim solus: sum solus.--Ibid. non sit alius: non est alius.--Ibid. et ego vivere: et vivere. --40. manum meam. ( Haec non habentur in contextu; in margine vero haec adduntur, manum meam, et jurabo per dexteram meam.)--43. erit terrae: erit Deus terrae. --46. vobis; tibi.--Ibid. implere; imple: (Additur. )--48. in eadem die: eadem die. --49. transituum: transitum. --51. deserti: deserto.
 
 ### CAPUT XXXIII.
 
 
-[0914B] {#pl.29.0914b}
+[914B] {#pl.29.914b}
 CAPUT XXXIII.
 Vers. 2. Sinai; Sina. --8. et doctrina tua viro sancto: et doctrina tua Levi viro sancto. --9. matri suae; matri. --11. oderunt eum: oderunt. --12. confidenter in eo: confidenter.--Ibid. requiescet: requiescit. --16. de frugibus; et de frugibus.--Ibid. et de plenitudine: et plenitudine. --18. in exitu tuo: in tabernaculo tuo.--Ibid. in tabernaculis tuis; in exitis tuis. --21. judicium suum; judicium. --23. de Nephthali; et Nephthali. --24. in oleo: ( Adduntur in cod. )--26. non est Deus alius; non est alius. 29. beatus es tu: beatus tu.
 
 ### CAPUT XXXIV.
 
 
-[0914C] {#pl.29.0914c}
+[914C] {#pl.29.914c}
 CAPUT XXXIV.
 Vers. 7. centum et viginti: centum viginti.
 
@@ -1259,11 +1258,11 @@ Vers. 7. centum et viginti: centum viginti.
 LIBER JOSUE.
 
 
-[0913] {#pl.29.0913}
+[913] {#pl.29.913}
 Argumentum in librum Josue quod incipit Jesus filius Nave, etc., non habetur in codice Gothico.
 
 
-[0913C] {#pl.29.0913c}
+[913C] {#pl.29.913c.2}
 Hieronymi Praefatio in Josue quae incipit Tandem, etc., habetur in cod.
 
 ### PRAEFATIO HIERONYMI.
@@ -1271,7 +1270,7 @@ PRAEFATIO HIERONYMI.
 IMPRESS. linea 12. inimici: COD. amici.--Lin. 27. statuam contra: statuam illa contra.
 
 
-[0913D] {#pl.29.0913d}
+[913D] {#pl.29.913d}
 -- Lin. 28. vel legentis: ( Deest in cod.)--Ibid. laborando: labore.--Lin. 30. oblata: ablata.--Lin. 34. negligunt; non legunt.--Lin. 46. litteris: de litteris.
 
 ### CAPUT I.
@@ -1286,14 +1285,14 @@ Vers. 1. in abscondito: abscondito. --6. autem: vero. --10. feceritis: fecerit.-
 CAPUT III.
 
 
-[0914C] {#pl.29.0914c}
+[914C] {#pl.29.914c.2}
 Vers. 7. tecum sim: tecum sum. --10. disperdet: disperdat. --14. de tabernaculis suis: de tabernaculis. --15. sui tempore: sui quam tempore.--ibid. impleverat. impleret. --16. et ad instar: et instar.
 
 ### CAPUT IV.
 CAPUT IV.
 
 
-[0914D] {#pl.29.0914d}
+[914D] {#pl.29.914d}
 Vers. 3. fixeritis hac nocte: fixeritis nocte. --5. inde: ( Deest in cod. )--9. Domini: ( Deest in cod. )--11. omnes: homines. --12. fratres suos: ante. --13. per plana: super plana. --19. die mensis primi: mense, prima die mensis. --22. transivit: descendit. --23. nostro aquas ejus in conspectu nostro: vestro aquas ejus in conspectu vestro.
 
 ### CAPUT V.
@@ -1303,7 +1302,7 @@ Vers. 1. magni maris loca: maris loca. (Ita videtur habuisse lectio vetus; modo 
 ### CAPUT VI.
 
 
-[0915A] {#pl.29.0915a}
+[915A] {#pl.29.915a}
 CAPUT VI.
 Vers. 4. tollent: tollant.--Ibid. est in jubileo, et praecedent: es in jubileo et praecedant. --6. tollant: tollent. 7. praecedentes: et praecedentes. --8. buccinis: buccinas. --10. autem: ( Deest in cod. )--13. jubileo: jubileis. --19. aut argenti: et argenti.--Ibid. tuis: ejus. 22. et omnia: omniaque. --24. inventa sunt in ea: in ea erant.
 
@@ -1314,7 +1313,7 @@ Vers. 1. Zabdi: Zebdi. --2. Beth-aven: Bethaun. --5. triginta sex: triginta et s
 ### CAPUT VIII.
 
 
-[0915B] {#pl.29.0915b}
+[915B] {#pl.29.915b}
 CAPUT VIII.
 Vers. 1. dixit autem; dixit quoque. --5. ascendemus: accedemus.--Ibid. fecimus: ( Ita habebat lectio vetus; modo, ea abrasa superscribitur fecerunt.)--7. persequentibus: sequentibus. --8. et sic: sic. --14. direxitque: direxit. --18. dixit: dixitque. --19. elevasset: levasset. --29. praecepitque Josue, et, etc.: praecepitque, et, etc.
 
@@ -1325,14 +1324,14 @@ Vers. 1. versabantur in montanis, et campestribus, in maritimis ac littore: mora
 ### CAPUT X.
 
 
-[0915C] {#pl.29.0915c}
+[915C] {#pl.29.915c}
 CAPUT X.
 Vers. 3. Jerimoth ad Japhia: Jeremoth, ad Japhie. --5. Jerimoth: Jeremoth. --6. convenerunt enim: convenerunt. --10. eos. ( Deest in cod. ) 11. ad Azeca: Azeca. --12. Aialon: Ailon. --17. urbis Maceda: Maceda. --19. nec: ne. --23. feceruntque; fecerunt.--Ibid. adduxerunt: eduxerunt.--Ibid. Jerimoth: Jeremoth. --24. adducti: educti.--Ibid. omnes viros Israel: omnes Israel. --29. transivit autem: transivitque. --31. cum omni Israel: ( Desunt in cod. )--33. Horam: Iram.--Ibid. cum omni populo: cum populo. --35. in eadem: eadem.--Ibid. Lachis: Lachi. --36. ascendit quoque: ascenditque. --38. Dabir: Dabira. --40. et meridianam: ( Desunt in cod. )--41. Gessen: Gosson. --42. universosque, universos.
 
 ### CAPUT XI.
 
 
-[0915D] {#pl.29.0915d}
+[915D] {#pl.29.915d}
 CAPUT XI.
 Vers. 1. Jobad; Joab. --2. Generoth: Ceneroth.--Ibid. regionibus: in regionibus. --3. Chananaeum quoque: Chananaeumque.--Ibid. Hevaeum quoque qui, etc.: Hevaeum qui. etc.--Ibid. Maspha: Masphe. --4. turmis: turbis. --8. Itaque: ita. --9. fecitque: fecit.--Ibid. igni: ( Deest in cod. )--11. peremit: permissit. --15. nec unum: ne unum. --16. Gessen; Gossen. --19. enim: ( Deest in cod. )--21. et Anab: Enab. --22. Azonto in quibus solum: Azotu in quibus solis.
 
@@ -1340,7 +1339,7 @@ Vers. 1. Jobad; Joab. --2. Generoth: Ceneroth.--Ibid. regionibus: in regionibus.
 CAPUT XII.
 
 
-[0916A] {#pl.29.0916a}
+[916A] {#pl.29.916a}
 Vers. 1. ad Solis ortum: a Solis ortu. --3. Beth-Simoth; et ab australi parte, quae subjacet Asedoth, usque Phasga: Bethsemoth et ab australi parte, quae subjacent Asedoth, Phasga. --4. Salecha: Salacha. --8. et in solitudine, ac in meridie: et solitudine, ac meridie. --10. Rex Jerusalem unus, rex Hebron unus, rex Jerimoth unus: ( Desunt in cod. )--11. rex Lachis unus: rex Lachis, quae est ex latere Bethel, unus. (Adduntur in C. rotunda verba ).--14. Hered: Erth. --15. Adullam: Adollam. --19. rex Madon unus, rex Assor unus, rex Semeron unus: ( Desunt in cod. )--22. Cedes: Cades.--Ibid. Jachanam: Jachanem.
 
 ### CAPUT XIII.
@@ -1350,7 +1349,7 @@ Vers. 3. et Azotios: Azoditos. --5. Baalgad: Baalged. --12. Edrai: Edraim. --16.
 ### CAPUT XIV.
 
 
-[0916B] {#pl.29.0916b}
+[916B] {#pl.29.916b}
 CAPUT XIV.
 Vers. 5. praeceperat: praecepit. --9. calcavit: calcaverit. --12. potuero: potero.--Ibid. promisit: promiserat. --13. tradidit ei Hebron: tradidit Hebron.--Ibid. possessionem: promissionem. --15. inter: in terra.
 
@@ -1361,7 +1360,7 @@ Vers. 2. meridiem: in meridiem. --3. Addar, et circuiens Carcaa: Dara et circuie
 ### CAPUT XVI.
 
 
-[0917A] {#pl.29.0917a}
+[917A] {#pl.29.917a}
 CAPUT XVI.
 Vers. 2. Archiatharoth: Ocitharoith. --5. et factus est terminus filiorum Ephraim: ( Adduntur in cod. )--6. Machmethath: Machathim et Thanath. Ibid. Thanathselo: Thamnaselo. --7. Naaratha: Moaratha.--Ibid. in Jericho; Jericho.--Ibid. ad Jordanem: Jordanem. --8. pertransit: pertransitque.
 
@@ -1372,7 +1371,7 @@ Vers. 1. ipse enim est: ipse est. --2. Esriel: Asriel.--Ibid. isti filii; isti s
 ### CAPUT XVIII.
 
 
-[0917B] {#pl.29.0917b}
+[917B] {#pl.29.917b}
 CAPUT XVIII.
 Vers. 9. perrexerunt, et lustrantes eam; perrexerunt eam, et lustrantes terram. --11. filiorum: ( Deest in cod. )--14. ad meridiem: a meridie.--Ibid. ad occidentem: et occidentem. --16. in Gehennom: Gehennom. --18. Aben; ad Aban. --19. ad australem plagam: ab australi plaga. --20. et familias suas: familias singulas. --22. Samaraim: Semaraim. --23. et Avim: Avim.--Ibid. Ophera: Ophra. --24. villa hemona et Ophni et Gabee: villa hamona et Aphni et Gebee. --26. et Caphara: Caphera. --27. Jarephel et Tharela, et Sela, Eleph; Jerephel et Tharala, et Sela, Aleph.--Ibid. filiorum; ( Deest in cod. )
 
@@ -1380,13 +1379,13 @@ Vers. 9. perrexerunt, et lustrantes eam; perrexerunt eam, et lustrantes terram. 
 CAPUT XIX.
 
 
-[0917C] {#pl.29.0917c}
+[917C] {#pl.29.917c}
 Vers. 1. per cognationes: juxta familias et cognationes. --2. Molada: Molada. --3. et Haser-sual, Bala et Asem: et Hasersua, Bela et Asom. --5. et Haser susa: Haser sua. --6. Beth-lebaoth: Beth-labaoth. --7. Remmon et Athar: Remnon et Ethar. --8 Beer Ramath: et Ramoth. --9. possederunt in medio: possederunt juxta cognationes eorum in medio. --11. Medalaa; Marala.--Ibid. Jeconam: Jecenam. --12. Sared: Sarid.--Ibid. finem Cheseleth: fines Chaseleth.--Ibid. Dabereth: Deberath. --13. usque: ( Deest in cod.)--Ibid. Geth-hepher et Tacasin: Geth-hapher Feleta et Casin.--Ibid. Amthar: Amphar. --14. Hanathon: Henathon.--Ibid. Jephtahel: Sephthael. --13. et Careth et Naalol et Semeron et Jedala: et Cartha, et Naalon et Semron et Jadela. --16. tribus: ( Deest in cod. )--18. Casaloth: Caseloth. --19. Hapharaim et Seon: Haphraim Seon. --20. Rabboth: Rabbith.--Ibid. Abes: Aemes. 21. En-hadda: Ennadda. --22. Sehesima: Sasima. --23. viculi: viculis. --24. ceciditque sors, cecidit sors.--Ibid. filiorum: ( Deest in cod. )--25. Halcath et Chali et Beten, et Axaph, ( vers. 26) et Elmelech et Amaad et Messal: Eleachoth et Odali et Beten et Acsaph, Elammelech et Emmaath et Mesphal. --27. Bethemec et Nemiel: Bethlemec et Ael. --28. Abran. Achran.--Ibid. Hamon et Cana: Abdon et Canaa. --31. urbesque: urbes. 32. sors: pars. --33. Heleph.: Haleph.--Ibid. Adami: Adamme. --34. Hucuca. Hucoca.--Ibid. Azer: Aser. --35. et Cenereth: Cenereth. --36. Edema et Arama Asor, ( vers. 37) et Cedes et Edrai, En hasor, ( vers. 38) et Jeron et Magdalel, Horem et Bath-anath et Beth-sames: Adama et Aram, Asor et Cades, et Hedrai, Nasor, et Jeron, et Magdalel, Horam et Bethana et Beth-semes: --41. Hir-semes: Athir-semes. --42. Selebin: Salabin. --43. Acron: Accaron. --44. Elthece, Gebbethon et Balaath, ( vers. 45) et Jud et Bane et Barac et Geth-remmon, ( vers. 46) et Meaiarcon et Arecon: Elthecon, et Igabaton, et Baalath, Jud et Banebarac, et Gethremmon; atque Jeracon et Erecon. --47. percusserunt eam in ore: percusserunt in ore. --48. tribus: ( Deest in cod. )
 
 ### CAPUT XX.
 
 
-[0918A] {#pl.29.0918a}
+[918A] {#pl.29.918a}
 CAPUT XX.
 Vers. 3. nescius: nesciens. --6. fugerat: fugierit. --7. Cedes: Cades.--Ibid. Nephtali, et Sichen in monte: ( Adduntur in cod. )--8. et Ramoth in Galaad: Ramoth Galaad.--Ibid. et Gaulon: Gaulon.
 
@@ -1397,14 +1396,14 @@ Vers. 1. et Josue: et ad Josue. --2. terrae: terra. --4. egressaque est sors: eg
 ### CAPUT XXII.
 
 
-[0918B] {#pl.29.0918b}
+[918B] {#pl.29.918b}
 CAPUT XXII.
 Vers. 2. dixitque: dixit. --3. imperium: praecepta. --5. famulus: servus.--Ibid. omnibus: ( Deest in cod. )--7. occidentalem plagam: occidentalem ejus plagam. --8. auro, aere: auro, et aere. --17. vobis permaneat: nobis permaneat. --19. terram possessionis vestrae, transite ad, etc.: ( Adduntur in cod. )--21. dimidia tribus: dimidiae tribus. --22. Deus Dominus: Dominus Deus fortissimus Dominus Deus.--Ibid. custodiat nos, sed puniat nos in, etc.: custodiat, sed puniat in, etc. --25. et filii Gad: et Gad.--Ibid. in Domino: in Domino Deo Israel. --27. et holocausta: holocausta.--Ibid. non est vobis: non est vobis. (Additur vobis.)--30. legationis: legationum. --32. retulit eis: retulerunt eis. --34. et filii Gad: et Gad.
 
 ### CAPUT XXIII.
 
 
-[0918C] {#pl.29.0918c}
+[918C] {#pl.29.918c}
 CAPUT XXIII.
 Vers. 5. auferet: auferat. --9. Deus: ( Deest in cod. )--13. non eas: nos eas. --14. vobis esse pollicitus: vobis pollicitus.--Ibid. praeterierit: praeteriet.
 
@@ -1415,17 +1414,17 @@ Vers. 11. et Hethaeus et Gergesaeus: ( Adduntur in cod. )--22. ad populum: ad po
 ### LIBER JUDICUM.
 
 
-[0918D] {#pl.29.0918d}
+[918D] {#pl.29.918d}
 LIBER JUDICUM.
 
 ### CAPUT I.
 
 
-[0919] {#pl.29.0919}
+[919] {#pl.29.919}
 CAPUT I.
 
 
-[0919A] {#pl.29.0919a}
+[919A] {#pl.29.919a}
 Vers. 2. Ecce: et ecce.--Ibid. manus ejus: manu ejus. --6. persecuti: secuti. --7. Deus: Dominus. --9. in campestribus: et in campestribus. --10. Sesai, et Aimam: Sisai et Ahimem. --13. Cenez: Cenezer.--Ibid. Axam; ( Deest in cod. )--16. Cinaei: Cenaei.--Ibid. Arad: Marath. --27. Tamach cum viculis suis et: ( Haec non habentur in contextu; in margine, ut pleraque alia, adduntur litteris recentioribus, et Canach in principio legitur. )--29. habitabat: habitavit. --31. Ahalab, et Achazib, et Helba et Aphec, etc.: Abab, et Achazib, et Aphec, etc. --33. quoque: ( Deest in cod. )--35. Salebim: Salabim.
 
 ### CAPUT II.
@@ -1435,7 +1434,7 @@ Vers. 1. Galgalis: Galgal. --6. filii Israel: ( Adduntur in cod. )--9. montis: i
 ### CAPUT III.
 
 
-[0919B] {#pl.29.0919b}
+[919B] {#pl.29.919b}
 CAPUT III.
 Vers. 2. et postea discederent: ut postea discerent. --3. habitabat: habitabant. --8. in manus: in manu. --9. videlicet: ( Deest in cod.)--Ibid. Cenez: Cenezer. --18. socios: caeteros. --19. circa eum: cum eo. --21. femore suo: femore. --(suo deest.)--Ibid. ventrem: ventre. --29. potuit: poterit.
 
@@ -1446,7 +1445,7 @@ Vers. 2. in manus: in manu. --4. prophetis: prophetisa. --6. Barac: Brarac.--Ibi
 ### CAPUT V.
 
 
-[0919C] {#pl.29.0919c}
+[919C] {#pl.29.919c}
 CAPUT V.
 Vers. 1. in die dicentes: in die canticum novum dicentes. --6. Sangar: Sengar. --8. apparuerunt: apparuerit. --10. super: ( Additur. )--12. surge, surge et loquere: surge et loquere. --16. diviso contra se ruben, magnanimorum reperta est contentio: ( Desunt in cod. )--17. Galaad: ( Ita habebat lectio vetus; modo Gad superscribitur. )--18. alas suas: animas suas.--Ibid. Merome: Rame. --19. Mageddo: Mageddon. --21. Cadumim: Cademim. --23. sanctissimorum: fortissimorum. --24. et benedicatur: benedicatur. --26. vulneri: vulneris. --30. dividit: dividet. --31. quievitque; quievit.
 
@@ -1454,7 +1453,7 @@ Vers. 1. in die dicentes: in die canticum novum dicentes. --6. Sangar: Sengar. -
 CAPUT VI.
 
 
-[0919D] {#pl.29.0919d}
+[919D] {#pl.29.919d}
 Vers. 1. fecerunt autem: feceruntque. --8. eduxi vos de domo: eduxi de domo. --12. angelus Domini: ( Desunt in cod. )--13. ei: ( Deest.)--Ibid. mi: ( Deest.) Ibid. omnia?: omnia mala?--Ibid. dereliquit nos Dominus, etc.: dereliquit nos. etc.--Ibid. in manus: in manu. --21. panes: ( Deest in cod. )--24. cumque adhuc: cum adhuc. --26. succidetis: succideris. --27. praeceperat ei Dominus: praeceperat Dominus. --30. huc: ( Deest in cod.)--Ibid. quia: qui. --31. ut pugnetis: et pugnatis. --32. fodit aram: sufodit altare. --34. se: ( Deest. )--35. nuntios: nuntium.--Ibid. Azer: Aser. --36. facis: facies. --38. implevit: complevit.
 
 ### CAPUT VII.
@@ -1464,25 +1463,25 @@ Vers. 2. in manu: in manus. --3. reversi: reversa. --4. duc eos: educ eos. --7. 
 ### CAPUT VIII.
 
 
-[0920A] {#pl.29.0920a}
+[920A] {#pl.29.920a}
 CAPUT VIII.
 Vers. 1. nos: ( Additur in cod.)--Ibid. jurgantes fortiter, et prope vim inferentes: ( Adduntur. )--2. melior: melius. --3. vestras: nostras. --5. Salmana reges: Salmana et reges. (Additur reges.)--6. principes: ( Ita habebat lectio vetus; modo, ea abrasa, viri legitur. )--7. et cum reversus fuero, victor in pace: ( Desunt in cod. )--8. cui: ( Deest. )--10. Bellatorum: pugnatorum. --11. Nobe: Nobee. --19. respondit: ait. --23. vobis: ( Deest in cod. )--24. Ismaelitae: Smaelitae. --28. per quadraginta: quadraginta. --31. genuit ei filium: genuit filium. --32. sepultus est in sepulcro: sepultus in sepulcro. --33. sunt in Baalim: cum Baalim. --34. de manibus inimicorum suorum omnium: de manu omnium inimicorum suorum.
 
 ### CAPUT IX.
 
 
-[0920B] {#pl.29.0920b}
+[920B] {#pl.29.920b}
 CAPUT IX.
 Vers. 1. domus patris matrisque suae: domus matris suae. --2. quod: quia. --4. phano Baal-berith: phana Baalbriht.--Ibid. sibi: ( Deest. )--5. in Ephra: Ephra.--Ibid. Joatham: Jonathas. --6. stabat: stat. --7. Joatham: Jonatham.--Ibid. ita ut audiat: ita audiat. --11. caetera: ( Deest in cod. )--12. locutaque sunt ligna ad vitem: locuta quoque sunt ligna et ad vitem. --13. eis: ( Deest in cod.)--Ibid. ligna: ( Deest.)--Ibid. promoveri: commoveri. --15. si autem: sin autem. --19. laetamini: laetemini. --20. Mello; egrediaturque: Mello, eo quod frater vester sit; egrediaturque: (Adduntur in cod. verba rotundi charact. )--21. ob metum: metu. --23. Dominus: Deus. --24. adjuverant: adjuraverat. --25. praestolabantur: praestolantur. --27. calcantes: conculcantes. --28. Zebul: Zabul.--Ibid. Emor: Semor. --35. portae: ( Additur in cod.)--Ibid. autem: itaque. --36. decipieris: deciperis. --39. spectante: speculante. --41. socios expulit: socios ejus expulit. --42. ergo: autem. --44. persequebantur: sequebantur. --46. Berith: Brith. --47. quoque: vero. --49. qui circumdantes praesidium: quos circumdantes praesidio.--Ibid. turris. urbis. --51. et clausa: clausa. --52. ostio ignem: ostio turris ignem. (Additur turris.)
 
 ### CAPUT X.
 
 
-[0920C] {#pl.29.0920c}
+[920C] {#pl.29.920c}
 CAPUT X.
 
 
-[0920D] {#pl.29.0920d}
+[920D] {#pl.29.920d}
 Vers. 1. Thola filius Phua: Thoa filius Phoa.--Ibid. Samir: Samir. --2. est: ( Deest in cod.)--Ibid. Samir: Sanir. --3. per: ( Deest in cod. )--4. Jair: Air.--Ibid. Jair: Air. --5. Jair: Air. --7. Dominus: ( Deest in cod. )--8. in terra: terra. --10. Dominum: ( Deest in cod. )--13. ultra: ( Deest in cod. )--15. Dixeruntque: dixerunt. --16. quae dicentes: qui haec dicentes.--Ibid. Deo: ( Deest in cod. )--17. castrametati: congregati. --18. ex nobis: a nobis.
 
 ### CAPUT XI.
@@ -1492,14 +1491,14 @@ Vers. 1. fuit itaque in tempore illo: fuit eo tempore.--Ibid. Galaadites: Galaat
 ### CAPUT XII.
 
 
-[0921A] {#pl.29.0921a}
+[921A] {#pl.29.921a}
 CAPUT XII.
 Vers. 1. incendemus domum: incendemus te et domum. --3. in manus meas: in manu mea. --6. Schibboleth: Sebboleth.--Ibid. Sibboleth: Tebboleth.--Ibid. tempore: die. --7. judicavit itaque: judicavitque. --11. Ahialon: Ahilon. --13. Elel: Allel. --15. Pharathon: Pharaathon.
 
 ### CAPUT XIII.
 
 
-[0921B] {#pl.29.0921b}
+[921B] {#pl.29.921b}
 CAPUT XIII.
 Vers. 2. Manue: Manoe. --5. enim: autem. --6. maritum suum: maritum. --7. nec siceram: et siceram.--Ibid. matris suae: matris. --8. Manue Dominum: Manoe ad Dominum. --9. deprecantem Manue: precantem Manoe.--Ibid. Dei: Domini. --12. Manue: Manoe. --13. Domini ad Manue: Dei ad Manoe. --15. Manue: Manoe.--Ibid. faciamus: faciam. --16. si autem: sin autem.--Ibid. Manue: Manoe.--Ibid. Domini: Dei. --19. Manue: Manoe. --20. Manue: Manoe. --21. Manue: Manoe. --22. Dominum: Deum. --25. Esthaol: Esthaal.
 
@@ -1510,7 +1509,7 @@ Vers. 2. matri suae: matri. --3. cui dixerunt: cui dixit.--Ibid. populo tuo: pop
 ### CAPUT XV.
 
 
-[0921C] {#pl.29.0921c}
+[921C] {#pl.29.921c}
 CAPUT XV.
 Vers. 1. aliquantulum. aliquantum.--Ibid. instarent: adstarent. --7. petam: expetam. --9. ubi: ( Deest in cod. )--11. imperent: imperant. --sic; ( Deest in cod. )--12. quibus Samson, jurate, ait, et spondete mihi, quod: Respondit, jurate mihi quod. --13. tulerunt eum: tulerunt. --14. ita vincula: ita et vincula. --15. arripiens: et arripiens.
 
@@ -1521,11 +1520,11 @@ Vers. 3. humeris suis: humeris. --5. habeat: habet.--Ibid. mille et centum: mill
 ### CAPUT XVII.
 
 
-[0921D] {#pl.29.0921d}
+[921D] {#pl.29.921d}
 CAPUT XVII.
 
 
-[0922A] {#pl.29.0922a}
+[922A] {#pl.29.922a}
 Vers. 1. fuitque: fuit. --4. igitur eos matri: igitur matri.--Ibid. dedit eos: (Additur eos.)--5. idola, implevitque unicus filiorum suorum manum: idolum, implevitque unus filiorum suorum, manu. --9. venisset: venis?. --10. Dixitque Michas; ( Desunt in cod.)--Ibid. mane apud: mane, inquit, apud. --11. acquievit: acquievitque.
 
 ### CAPUT XVIII.
@@ -1535,14 +1534,14 @@ Vers. 2. Sara et Esthaol: Saraa ei Esthaal. --4. et me mercede: et mercede. --5.
 ### CAPUT XIX.
 
 
-[0922B] {#pl.29.0922b}
+[922B] {#pl.29.922b}
 CAPUT XIX.
 Vers. 4. et amplexatus: amplexatus. --7. velle; ( Deest in cod. )--8. Mane autem facto, parabat: Mane facto, paravit.--Ibid. Obsecro: oro te. --9. declivior sit, et propinquat: proclivior sit, et propinquet. --11. juxta: contra. --15. voluit: volebat. --16. et ecce apparuit homo: ecce apparuit eis homo. --18. in Beth-lehem: de Beth-lehem. --21. eum: eos.--Ibid. in convivium: in convivio. --23. fratres: fratres mei. --28. erat: esset. --29. partes ac frusta: partes divisit ac frusta. (Additur divisit.)
 
 ### CAPUT XX.
 
 
-[0922C] {#pl.29.0922c}
+[922C] {#pl.29.922c}
 CAPUT XX.
 Vers. 1. congregati: conglobati.--Ibid. Bersabee: Bersebee. --3. scelus: ( Additur in cod. )--10. ei: ( Deest in cod. )--16. quoque: ( Deest in cod. )--18. Dominum: eum. --21. egressique filii: egressique inde filii. --22. filiis: filii. --23. ad eos: ad eum. --24. filios: ( Deest in cod. )--27. interrogaverunt: ( Ita habebat lectio vetus; modo, ea abrasa, in terra jacuerunt superscribitur. )--31. ferebatur: ferebat.--Ibid. et altera: altera. --35 in illo die: illo die. --37. eam: ( Additur in cod. )--38. ut postquam: ut postquam. (Sed additur ut.)-- Ibid. ut ascendente in altum fumo, captam urbem demonstrarent: ( Adduntur suprascripta a verba in cod.; et ascendente legitur. )--39. persequebantur: sequebantur. --43. atque prostrati: atque ita prostrati. (Additur ita.)
 
@@ -1550,7 +1549,7 @@ Vers. 1. congregati: conglobati.--Ibid. Bersabee: Bersebee. --3. scelus: ( Addit
 CAPUT XXI.
 
 
-[0922D] {#pl.29.0922d}
+[922D] {#pl.29.922d}
 Vers. 2. et magno: et cum magno. --5. se: ( Deest in cod. )--6. fratre suo Benjamin: fratres suos filios Benjamin. --7. enim: ( Additur in cod.)--Ibid. nos: ( Deest in cod. )--8. Et ecce: ecce.--Ibid. Jabes: Jabis. --9. eo quoque: eoque. --10. Jabes: Jabis. --11. omne generis masculini: omnes masculos.--Ibid. autem: ( Deest in cod. )--12. Jabes: Jabis. --13. eis: ( Deest in cod.)--Ibid. eas: eos. --14. veneruntque: venerunt.--Ibid. in illo tempore: in Silo tempore.--Ibid. Jabes: Jabis. --15. poenitentiam: poenitudinem. --18. enim: ( Deest in cod.)--Ibid. juramento et maledictione qua, etc. juratione et maledicto quod, etc. --19. Septentrionem urbis Bethel ad orientalem plagam: Septentrionalem plagam.--Ibid. Lebona: Lebna. --20. et latitate: latete. --21. rapite ex eis: rapite eas. --22. ac fratres: aut fratres.
 
 ### LIBER RUTH.
@@ -1559,11 +1558,11 @@ LIBER RUTH.
 ### CAPUT I.
 
 
-[0923] {#pl.29.0923}
+[923] {#pl.29.923}
 CAPUT I.
 
 
-[0923A] {#pl.29.0923a}
+[923A] {#pl.29.923a}
 Vers. 2. Et duo filii, alter Mahalon et alter Chelion Ephrataei: e duobus filiis, alter vocabatur, Mahalon; et alter Chelion, Euphrataei. --4. Moabitidas: ( Additur in cod. )--6. et surrexit: surrexit. --7. nuru: nuru sua.--Ibid. revertendi posita: positae revertenti. --8. matris vestrae: patris vestri. --13. premit: pressit. --14. rursum: ( Additur in cod.)--Ibid. reversa est: reversa. --16. enim; ( Deest in cod.)--Ibid. et ubi: ubi. --17. et te: ( Ita videtur habuisse lectio vetus; modo superscribitur a te.)--19. sunt simul, et venerunt: simul venerunt. (Secundis curis codex habet, ut Editio. )--20. vocate me Mara: vocate me Mara. (Additur vero me.)
 
 ### CAPUT II.
@@ -1573,7 +1572,7 @@ Vers. 1. viro: vir.--Ibid. opum: facultatum.--Ibid. clementis in me; clementissi
 ### CAPUT III.
 
 
-[0924A] {#pl.29.0924a}
+[924A] {#pl.29.924a}
 CAPUT III.
 Vers. 3. potumque: potumve. --4. operitur: operietur. --7. esset: fuisset. --9. ait illi: ait.--Ibid. illaque: illa. --10. juvenes pauperes: juvenes sive pauperes. --11. enim: autem. --13. ille: ( Deest in cod. )--14. usque ad noctis, etc.: usque noctis, etc. --16. narravitque ei: narravitque.--Ibid. fecisset: dixit. --17. Et ait; ecce sex modios hordei dedit mihi: ( Adduntur in cod.)--Ibid. socrum: domum.--(Ita habet lectio vetus; sed socrum superscribitur litteris recentioribus.
 
@@ -1584,25 +1583,25 @@ Vers. 3. vendet: vendit. --7. ut si quando: si quando.--Ibid. cessionis: concess
 ### LIBER PRIMUS SAMUELIS
 
 
-[0924B] {#pl.29.0924b}
+[924B] {#pl.29.924b}
 LIBER PRIMUS SAMUELIS
 
 
-[0923] {#pl.29.0923}
+[923] {#pl.29.923.2}
 Quem nos primum Regum dicimus.
 
 ### HIERONYMI IN LIBROS REGUM PRAEFATIO.
 HIERONYMI IN LIBROS REGUM PRAEFATIO.
 
 
-[0923B] {#pl.29.0923b}
+[923B] {#pl.29.923b}
 ( Habetur in cod. )
 IMPRESS. lin. 14. et nomen: COD. nomen.--Lin. 17. et centesimus decimus octavus: ( Desunt in cod.)--Lin. 44. facta ejus narrantur: facta narrantur.--Lin. 45. quem nos Regum: quem nos Regnorum.--Lin. 47. quarto Regum: quarto Regnorum.--Col. 2. Lin. 3. Misle: Misaloth.--Ibid. Quartus: ( Deest in cod.)--Lin. 4. Ecclesiasten: et Ecclesiasten.--Ibid. Coheleth: Accoheleth.--Ibid. Quintus, Canticum, etc.: et Canticum, etc.--Lin. 32. in templo Dei: in tabernaculo Dei.--Lin. 39. ea quae viliora: eadem quae viliora.
 
 ### CAPUT I.
 
 
-[0923C] {#pl.29.0923c}
+[923C] {#pl.29.923c}
 CAPUT I.
 Vers. 1. Thohu: Thahu. --4. et immolavit: ut immolaret --5. tristis quia Annam: tristi qui Annam. (Ita habet contextus; sed litteris recentioribus. quia. superscribitur. )--6. exprobraret quod: exprobraret eam eo quod. --7. ad templum: templum. --9. domus Domini: templi Domini. --12. autem: ergo. --15. nimis: ( Deest in cod.)--Ibid. vinumque: vinum. --17. et Deus: et Dominus Deus. (Additur vero et.) 21. ejus ( Additur. )--22. ut appareat: et appareat. --23. et lactavit filium suum: ( Adduntur in cod. )--25. vitulum: Ita etiam habebat contextus; modo vero vitulos superscribitur. )--26. Anna: ( Deest in cod. )--28. oravit: adoravit.
 
@@ -1613,7 +1612,7 @@ Vers. 1. Deo: Domino. --5. repleti: saturati. --6. inferos: infernum. --9. suoru
 ### CAPUT III.
 
 
-[0923D] {#pl.29.0923d}
+[923D] {#pl.29.923d}
 CAPUT III.
 Vers. 2. ergo: autem. --5. et abiit: abiit. --9. vocavit: vocaret. --13. filios: filios suos. --15. usque mane: usque in mane. --17. celaveris me: celaveris a me.
 
@@ -1621,7 +1620,7 @@ Vers. 2. ergo: autem. --5. et abiit: abiit. --9. vocavit: vocaret. --13. filios:
 CAPUT IV.
 
 
-[0924B] {#pl.29.0924b}
+[924B] {#pl.29.924b.2}
 Vers. 1. illius: illis. --2. Philisthaeis: a Philisthaeis. --3. ut salvet; et salvet. --6. est haec: est haec.--(Additur vero est.)--7. dicentes ( Deest in cod. )--9. sicut et illi servierunt nobis: sicut illi servierunt vobis. --12. in die illa: ( Non habentur in cod. )--13. Dei: Domini. --17. Respondens: Respondit.--Ibid. ille: ( Deest in cod.)--Ibid. Dei: Domini. --19. subiti: subito. --20. ejus: ( Desideratur in cod. )--22. ait: et ait.
 
 ### CAPUT V.
@@ -1631,14 +1630,14 @@ Vers. 2. Tuleruntque: tulerunt. --3. ante: ( Additur in cod.)--Ibid. eum: ( Dees
 ### CAPUT VI.
 
 
-[0924C] {#pl.29.0924c}
+[924C] {#pl.29.924c}
 CAPUT VI.
 Vers 3. recedat: recedet. --4. ei: ( Deest in cod. )--5. terram: terram vestram. --6. aggravatis: gravatis. --7. unum: ( Additur in cod. )--8. tolletisque: tolletis. --9. finium: confinium.--Ibid. Bethsames, ipse: Bethsemes ipsa. --12. Bethsames: Bethsemes. --13. et elevantes oculos suos: elevantes oculos.--Ibid. cum vidissent; ( vers. 14.) Et plaustrum venit in agrum, etc.: cum eam vidissent et plaustrum. Venit in agrum, etc.--Ibid. conciderunt: concidentes. --15. Viri Bethsamitae: viri autem Bethsamitae. --18. erat usque in die: erat in die. --19. eo quod Dominus: quod Dominus. --21. reducite: ducite.
 
 ### CAPUT VII.
 
 
-[0924D] {#pl.29.0924d}
+[924D] {#pl.29.924d}
 CAPUT VII.
 Vers. 1. reduxerunt: duxerunt.--Ibid. Domini. ( vers. 2.) Et factum est, ex qua die mansit arca: ( Adduntur in cod.)--Ibid. omnis domus Israel post Dominum. ( vers. 3.) Ait autem Samuel ad universam: ( Haec in margine habentur litt. recent., erasis e contextu quibusdam litteris.)--Ibid. Dominum: Dominum Deum vestrum.--Ibid. Baalim: ( Non habetur in cod. )--5. Dominum: ad Dominum. --10. Philisthiim iniere praelium: Philistheos inire coeperunt praelium. (Additur coeperunt.)--11. viri: filii. --12. loci: ( Deest in cod. )--13. ut venirent: venire. --14. Israeli: ( Non habetur in cod.) Ibid. liberavitque: liberavit. --16. Galgala: Galgal. --17. enim: ( Deest in cod. )
 
@@ -1646,7 +1645,7 @@ Vers. 1. reduxerunt: duxerunt.--Ibid. Domini. ( vers. 2.) Et factum est, ex qua 
 CAPUT VIII.
 
 
-[0925A] {#pl.29.0925a}
+[925A] {#pl.29.925a}
 Vers. 1. super: ( Deest in cod. )--2. Bersabee: Bersebee. --6. ad Dominum: Dominum. --9. jus regis qui regnaturus: jussa regis qui regnaturus. --11. jus regis qui imperaturus: jussa regis qui imperaturus. --16. etiam: autem. --17. quoque: ( Non habetur in cod. )
 
 ### CAPUT IX.
@@ -1660,7 +1659,7 @@ Vers. 1. suum: ejus.--Ibid. in circuitu ejus sunt: in circuitu sunt.--Ibid. Deus
 ### CAPUT XI.
 
 
-[0925B] {#pl.29.0925b}
+[925B] {#pl.29.925b}
 CAPUT XI.
 Vers. 4. haec: ( Deest in cod. )--5. veniebat: veniebat mane. --6. Domini: Dei. --9. in Jabes: Jabes. --12. num regnabit?: non regnabit.
 
@@ -1671,7 +1670,7 @@ Vers. 2. incanui: canui. --5. testis est Dominus: testis Dominus. --6. adest: ( 
 ### CAPUT XIII.
 
 
-[0925C] {#pl.29.0925c}
+[925C] {#pl.29.925c}
 CAPUT XIII.
 Vers. 1. erat: ( Deest in cod. )--2. duo millia; ( Non habentur in cod. )--7. in terram: terram.--Ibid. Galgala: Galgal. --14. et praecepit ei Dominus ut esset dux super populum suum: ( Adduntur in cod )--15. ascendit: descendit. --17. praeliandum: praedandum.--Ibid. Ephra: Ephrata. --18. Sabaa: Saba. --22. Saule et Jonatha: Saul et cum Jonatha. --23. transcenderet: transcenderent.
 
@@ -1682,7 +1681,7 @@ Vers. 1. in quadam: quadam.--Ibid. Jonathas: Jonathan: (Ita constanter legit cod
 ### CAPUT XV.
 
 
-[0926A] {#pl.29.0926a}
+[926A] {#pl.29.926a}
 CAPUT XV.
 Vers. 2. Dominus: Dominus Deus. --3. et percute: percute.--Ibid. parcas ei: parcas eis.--Ibid. ex rebus ipsius: ex ipsis--Ibid. et parvulum atque: et a parvulo usque. --4. Juda: de Juda. --6. recedite: et recedite. --7. venias ad Sur: venit Assur. --18. pugnabis: pugna. --23. Dominus: ( Deest in cod. )--27. quae et scissa: quae scissa. --33. concidit eum Samuel coram, etc.: concidit Samuel Agag coram, etc.
 
@@ -1693,35 +1692,35 @@ Vers. 1. providi enim in filiis ejus mihi regem: providi enim mihi in filiis sui
 ### CAPUT XVII.
 
 
-[0926B] {#pl.29.0926b}
+[926B] {#pl.29.926b}
 CAPUT XVII.
 Vers. 2. Saul: (David legebatur; sed modo abrasum est, atque recentiori atramento scribitur Saul.) Ibid. filii: viri.--Ibid. ad pugnandum: ( Adduntur in cod. )--3. et Israel stabat supra montem ex altera parte: ( Desunt in cod.)--Ibid. vallisque: vallis, quae. --6. aereus: ( Ita habet lectio vetus; modo superscribitur ferreus.)--13. et nomina: haec nomina.--Ibid. tertius quoque Samma: tertiusque Semma. --15. a Saul: a Saule. --33. est: ( Non habetur in cod. )--34. et tollebat: tollebantque. --35. persequebar: sequebar. --36. quoniam quis est iste Philisthaeus incircumcisus? ( Desunt in cod. )--37. eripuit: eruit. --39. non usum: nec usum. --40. processit: projecit. --42. Erat autem: erat enim. --50. percussumque Philisthaeum interfecit: ( Adduntur litteris vetustis. )--51. eduxit eum de vagina: eduxit de vagina. --52. persecuti sunt Philisthaeos: persecuti Philisthaeos. --52. portas: portam.--Ibid. de Philisthiim in via Saraim: Philisthiim in via Sarim. --55. adolescens? adolescens Abner?.
 
 ### CAPUT XVIII.
 
 
-[0926C] {#pl.29.0926c}
+[926C] {#pl.29.926c}
 CAPUT XVIII.
 Vers. 4. et arcum: arcum. --5. se: ( Deest in cod. )--6. et in sistris: et sistris. --8. autem: ( Deest in cod. )--10. Saul: in Saul.--Ibid. manu: in manu. --13. intrabat: stabat. --16. autem: ( Non habetur in cod. )--17. dixitque: dixit autem.--Ibid. autem: ( Non habetur in cod. )--20. dilexit autem David Michol filiam Saul alteram: Dilexit autem Michol filia Saul altera David. --21. dixitque: dixit ergo.--Ibid. ad David: ( Non habetur in cod. )--25. ut fiat ultio de inimicis regis. Porro Saul cogitabat tradere David in manus Philisthinorum: ( Adduntur in cod. )--27. abiit cum viris: abiit in Accaron cum viris.--Ibid. ex: ( Deest in cod.)--ibid. gener ejus: gener regis. --28. quod: quia. --29. factusque est: factus est. --30. a principio autem egressionis: a principio ingressionis.
 
 ### CAPUT XIX.
 
 
-[0926D] {#pl.29.0926d}
+[926D] {#pl.29.926d}
 CAPUT XIX.
 Vers. 3. ad patrem meum: ad patrem meum bona. --9. manu sua: in manu sua. --11. misit ergo: misit autem.--Ibid. suos in domum, etc.: suos nocte in domum, etc. --12. deposuit: et deposuit. --13. operuit eam: operuit ea. --18 nuntiavit: renuntiavit --19. autem: ( Non est in cod.)--Ibid. Ramatha: Rama. --20. etiam: autem. --21. misit et alios: misit alios. --22. interrogavit: interrogabat.--Ibid. Ramatha: Rama. --23. Ramatha, et factus: Rama et factus.--Ibid. ingrediens, et prophetabat: ( Adduntur in cod.)--Ibid. Ramatha: Rama. --24. ipse: ( Non habetur in cod. )
 
 ### CAPUT XX.
 
 
-[0927A] {#pl.29.0927a}
+[927A] {#pl.29.927a}
 CAPUT XX.
 Vers. 1. Ramatha: Rama. --2. celavit me: celavit a me. --3. dicet: dicit. --6. si: etsi. --8. tecum: ( Deest in cod. )--9. a me: a te. --11. veni et egrediamur foras in agrum: veni egrediamur in agrum. --13. Jonathae, et haec addat: In Jonathan, et haec augeat. --14. si vero: si autem. --15. in sempiternum, quando, etc.: in sempiternum, aut si non fecero, quando, etc. --16. et requisivit Dominus de manu inimicorum David: ( Desiderantur in cod.)--Ibid. enim: ( Deest in cod. )--19. quando: quo. --22. nihil est mali: nihil mali.--Ibid. in pace: ( Non habentur in cod. )--23. autem: ( Deest in cod.)--Ibid. sumus: fuimus. --27. vacuus: ( Additur in cod. )--33. a patre suo: patri suo. --38. iterum: ( Non habetur in cod. )--43. David; ( Desideratur in cod. )
 
 ### CAPUT XXI.
 
 
-[0927B] {#pl.29.0927b}
+[927B] {#pl.29.927b}
 CAPUT XXI.
 Vers. 1. Et dixit ei: Et surrexit obviam et dixit ei. --2. missus es a me: emissus es.--Ibid. et illum: et in illum. --3. ergo: autem --4. Sacerdos ad: ( Desunt in cod.)--Ibid. David: ( Ita habebat contextus; modo vero, eo abraso, Sacerdos scribitur.)--Ibid. a mulieribus? Et, etc.: a mulieribus manducent. Et, etc. --7. quidam: ( Deest in cod.)--Ibid. pastorum Saul: pastorum Saul; hic pascebat mulas Saul: (Adduntur verba hic pascebat . . . )--8. gladium? quia: gladium? da mihi quia, etc. (Sed adduntur verba da mihi.)--11. dixeruntque servi: dixeruntque ei servi.--Ibid. ad eum: ( Non leguntur in cod. )--12. David: ( Deest in cod. )--13. coram eis: coram Achis. --14. Et ait: et cecidit ad ostia civitatis, et ait. (Adduntur, cecidit . . . )--15. hiccine ingredietur domum meam? dimitte illum hinc, et ne ingrediatur domum meam.
 
@@ -1729,21 +1728,21 @@ Vers. 1. Et dixit ei: Et surrexit obviam et dixit ei. --2. missus es a me: emiss
 CAPUT XXII.
 
 
-[0927C] {#pl.29.0927c}
+[927C] {#pl.29.927c}
 Vers. 1. inde: ( Deest in cod. )--2. aere alieno: a rege alieno. --5. profectus est David et venit: profectus David venit.--Ibid. hareth: Dareth. --7. audite me nunc: audite nunc.--Ibid. agros et vineas: agros aut vincas. --8. vicem meam doleat: vicem doleat.--Ibid. insidiantem mihi usque hodie: inimicum insidiantem mihi usque hodie; (Adduntur in cod. verba insidiantem mihi.)--9. Respondens autem Doeg: Respondit Doeg.--Ibid. sacerdotem: ( Additur in cod. )--11. Rex: Saul rex.--Ibid. sacerdotem: ( Deest in cod.)--Ibid. Achitob: Achitob sacerdotem. --13. Dominum: Deum. --17. et non: non. --18. ad Doeg: ad Doeg Idumaeum. (Additur Idumaeum.)-- Ibid. Sacerdotes: Sacerdotes Domini. --19. percussit: percusserunt.--Ibid. et parvulos: parvulos.--Ibid. bovemque: bovem. --21. Sacerdotes: ( Ita modo legitur, erasa veteri lectione. )
 
 ### CAPUT XXIII.
 CAPUT XXIII.
 
 
-[0927D] {#pl.29.0927d}
+[927D] {#pl.29.927d}
 Vers. 1. Ceilam: Ceila. --2. percuties: percutias.--Ibid. et Ceilam salvabis: et salvabis Ceila. --3. Ceilam: Ceila --4. rursum ergo: rursumque. -- Ibid. Ceilam: Ceila. --5. ergo: ( Deest in cod. )-- Ibid. Ceilam: Ceila. --6. Ceilam: Ceila. --7. autem: ( Non habetur in cod.)--Ibid. Ceilam: Ceila.--Ibid. et serae sunt: et serae. --10. Ceilam: Ceila. --13. sexcenti, et: sexcenti viri, et.--Ibid. salvatus esset: salvatus est.--Ibid. exire: rex ire. --19. Hachila: acile. --20. desideravit: desiderat. --22. ergo: ( Deest in cod.)--Ibid. ubi sit pes ejus, vel, etc.: ubi sit pes ejus velociter, vel, etc.--Ibid. eum ibi, recogitat, etc.-- eum ibi, ubi dixistis, recogitat. etc. --23. certam: incertam. --24. in Ziphante: Ziphante.--Ibid. Jesimon: Jesimath. --26. Et ibat Saul ad: Stabat Saul, et servi ejus ad.--Ibid. et viri ejus erant in latere: et servi ejus in latere.
 
 ### CAPUT XXIV.
 CAPUT XXIV.
 
 
-[0928A] {#pl.29.0928a}
+[928A] {#pl.29.928a}
 Vers. 4. caulas ovium: caulas quoque ovium. --5. tibi: ( Deest in cod. )--7. vivit Dominus, quia nisi Dominus percusserit eum, aut dies ejus venerit ut moriatur aut descendens in praelium perierit, propitius mihi sit Dominus, ut non mittam manum meam in Christum Domini: ( Non habentur in cod. )--9. David post, etc.: et David post, etc.--Ibid. Saul, dicens, etc.: David, dicens, etc. --10. loquentium David: loquentium et dicentium David: (Adduntur verba rot. charact. ) 11. cogitavit: cogitavi. --12. summitatem; oram. --14. sicut et in, etc.: sicut in, etc. --15. persequeris: sequeris.--Ibid. persequeris: sequeris.--Ibid. persequeris: sequeris.
 
 ### CAPUT XXV.
@@ -1753,14 +1752,14 @@ Vers. 1. autem; ( Non habetur in cod.)--Ibid. universus; ( Additur in cod.)--Ibi
 ### CAPUT XXVI.
 
 
-[0928B] {#pl.29.0928b}
+[928B] {#pl.29.928b}
 CAPUT XXVI.
 Vers. 1. hachila: achilae.--Ibid. solitudinis: solitudinis in via. --3. hachila: achilae. --4. illuc: ( Non habetur in cod. )--5. et Saulem: Saulem. --9. extendet: extendit. --11. igitur: autem. --12. David: ( Non habetur in cod.)--Ibid. evigilaret: vigilaret. --16. fecistis: fecisti.--Ibid. ubi sit scyphus: ubi scyphus. --17. numquid vox haec tua fili mi: num vox haec tua est fili mi.--Ibid. et ait David: et David. --21. enim: ( Non legitur in cod.)--Ibid. in oculis tuis hodie: in oculis tuis: hodie, etc. (Duo illa puncta praemittuntur hodie.)-- Ibid. enim: ( Non habetur. )--22. regis: ( Deest in cod. )--23. hodie: ( Desideratur in cod.)--Ibid. extendere: levare.
 
 ### CAPUT XXVII.
 
 
-[0928C] {#pl.29.0928c}
+[928C] {#pl.29.928c}
 CAPUT XXVII.
 Vers. 1. una: in una.--Ibid. ut desperet: et desperet. --3. et domus: vir et domus.--Ibid. duae: ( Additur in cod.)--Ibid. Achi-noam: Achinoem. --8 Gerzi: Gedri. --10. respondebat: respondebatque.
 
@@ -1771,7 +1770,7 @@ Vers. 1. praepararentur: pararentur.--Ibid. egredieris: ingredieris. --3. Ramath
 ### CAPUT XXIX.
 
 
-[0928D] {#pl.29.0928d}
+[928D] {#pl.29.928d}
 CAPUT XXIX.
 Vers. 1. ergo: autem.--Ibid. universa: ( Deest in cod. )--3. numquid: num. --4. praelium, ne, etc.: praelium, et non sit consiliarius noster. ne, etc. (Adduntur verba et non . . . )-- Ibid. enim: ( Additur. )--8. quid enim feci: quid enim mali feci.
 
@@ -1782,11 +1781,11 @@ Vers. 5. duae: ( Additur in cod.)--Ibid. Achinoam: Achinoem. --8. persequar latr
 ### CAPUT XXXI.
 
 
-[0929A] {#pl.29.0929a}
+[929A] {#pl.29.929a}
 CAPUT XXXI.
 
 
-[0930A] {#pl.29.0930a}
+[930A] {#pl.29.930a}
 Vers. 1. Interfecti: vulnerati. --2. et in filios: et filios.--Ibid. Melchisua: Melchisue. --4. terrore: timore.--Ibid. gladium suum: gladium. --7. filii: viri. --12. veneruntque: et venerunt.--Ibid. Galaad: ( Non habetur in cod.)--Ibid. igni: ( Deest in cod. )
 ( Hic in Exemplari Gothico haec habentur: ) Incipiunt capitula Libri secundi, secundum quosdam; nam secundum hanc S. Hieronymi editionem, quae ex Hebraeo translata est, primus et secundus Samuelis unus in Canone habetur.
 
@@ -1801,7 +1800,7 @@ Vers. 4. Fugit populus ex, etc.: fuit populus a, etc. --5. ei. ( Deest in cod. )
 ### CAPUT II.
 
 
-[0929B] {#pl.29.0929b}
+[929B] {#pl.29.929b}
 CAPUT II.
 Vers. 1. ad eum: ( Non habetur in cod. )--2. Achinoam: Achinoem. --6. et ego: ego. --10. coepisset: coepit. --11. imperans: imperasse. --12. pueri: (Puer modo scribitur, erasa lectione priori. )--13. convenissent: venissent.--Ibid. in una parte: ex una parte. --15. ergo: enim. --19. neque: sive. --21. urgeret: ut urgeret. --22. et noli: noli. --23. illum: ( Non habetur in cod. )
 
@@ -1812,21 +1811,21 @@ Vers. 1. longa: grandis. --2. ejus: ( Deest in cod)--Ibid. Achi-noam: Achinoem. 
 ### CAPUT IV.
 
 
-[0929C] {#pl.29.0929c}
+[929C] {#pl.29.929c}
 CAPUT IV.
 Vers. 1. Isboseth: ( Desideratur in cod. )--4. tollens itaque: tollensque. --6. ingressi sunt autem domum latenter assumentes spicas tritici, et, etc.: et assumentes spicas tritici, latenter ingressi sunt domum, et, etc. --7. nocte: die. --10. occidi eum in Siceleg: occidi in Siceleg.--Ibid. mercedem dare: mercedem me dare. --11. nunc cum homines: nunc homines.--Ibid. non: (nunc superscriptum est, abraso non de veteri lectione. )--12. pueris suis: pueris.
 
 ### CAPUT V.
 
 
-[0929D] {#pl.29.0929d}
+[929D] {#pl.29.929d}
 CAPUT V.
 Vers. 2. sed et heri: sed heri. --3. venerunt quoque et seniores Israel: veneruntque senes de Israel.--Ibid. David in regem: David regem. --5. super Judam: ( Desunt in cod. )--6. est David: est ad David. --8. David: ( Desideratur in cod.)--Ibid. abstulisset: ( Non habetur in cod.)--Ibid. in templum: templum. --10. exercituum: ( Deest in cod. )--13. ergo: autem.--Ibid. David: ( Deest in cod. )--14. et Nathan: Nathan. --15. Jehahar: Ahiaar.--Ibid. et Nepheg: Nepheg. --16. et Elioda et Eliphalet: Elida et Eliphelet. --17. ergo: vero.--Ibid. David in regem: David regem. --20. ergo: autem. --21. sibi: ibi. --23. contra eos: obviam eis. --24. ut percutiat: et percutiet. --25. Gabaa: Gabee.
 
 ### CAPUT VI.
 
 
-[0930B] {#pl.29.0930b}
+[930B] {#pl.29.930b}
 CAPUT VI.
 Vers. 2. David: ( Non habetur in cod.)--Ibid. Domini: Dei. --3. tuleruntque eam de domo Abinadab, qui erat in Gabaa; Oza autem et Ahio, filii Abinadab, minabant plaustrum novum: ( Adduntur in cod. )--6. Nachor: Nachon.--Ibid. Dei: Domini.--Ibid. declinaverunt eam: declinaverunt ad eam. --7. iratusque est: iratus est. --9. in die illa: ( Adduntur in cod. )--13. percutiebat in organis armigatis, et, etc.: ( Non habentur in cod. )--15. domus. ( Deest in cod. )--16. in civitatem: civitatem.--Ibid. saltantem: psallentem. --17. imposuerunt: posuerunt. --20. reversusque est: reversus est. --21. in Israel: Israel. --22. meis: tuis. --23. in diem: ad diem.
 
@@ -1837,21 +1836,21 @@ Vers. 6. illa: ( Deest in cod.)--Ibid. ambulabam: ambulavi. --7. aedificastis: a
 ### CAPUT VIII.
 
 
-[0930C] {#pl.29.0930c}
+[930C] {#pl.29.930c}
 CAPUT VIII.
 Vers. 3. Adar-ezer: Adezer.--Ibid. Ephraten: Euphraten. --5. de Syria: Syria.--Ibid. Adarezer: Adedezer. --6. servavitque Dominus: servavit Dominus. --7. arma aurea, quae, etc.: arma aurea, et torques, quae, etc.--Ibid. Adar-ezer: Adadezer. --8. Adar-ezer: Adadezer.--Ibid. et mare aeneum et columnas et altare: ( Non habentur in cod. )--9 Adar-ezer: Adadezer. --10. Adarezer: Adadezer.--Ibid. Adar-ezer: Adadezer.--Ibid. vasa aurea, et vasa argentea: vasa argentea, et vasa aurea. --12. Adar-ezer: Adadezer. --13. decem et octo: duodecim.--Ibid. viginti tria millia: viginti millia. --16. Ahilud: Ahiud. --17. Achimelec: Abimelech.
 
 ### CAPUT IX.
 
 
-[0930D] {#pl.29.0930d}
+[930D] {#pl.29.930d}
 CAPUT IX.
 Vers. 3. numquid superest: num superest. --7. et tu comedes: et comedes. --11. ad regem: ( Desunt in cod.)--Ibid. faciet: faciat.--Ibid. mensam meam: mensam tuam. --12. serviebat: serviebant. --13. quia: qui.
 
 ### CAPUT X.
 
 
-[0931A] {#pl.29.0931a}
+[931A] {#pl.29.931a}
 CAPUT X.
 Vers. 5. David, manete, etc.: David, dicens, manete, etc.--Ibid. crescat barba vestra: crescant barbae vestrae. --8. ergo: autem.--Ibid. et Rohob: ( Deest in cod. )--12. Dei nostri: Domini nostri. --14. Jerusalem: in Jerusalem. --16. Adar-ezer: Adadezer.--Ibid. Adar-ezer: Adadezer. --17. Helam: Elema. --19. autem: ( Deest in cod.)--Ibid. Adar-ezer: Adadezer.--Ibid. esse: ( Non habetur in cod. )
 
@@ -1862,7 +1861,7 @@ Vers. 1. autem: ergo, ut. --2. deambularet: ambularet. --3. Hethaei: Chethaei. -
 ### CAPUT XII.
 
 
-[0931B] {#pl.29.0931b}
+[931B] {#pl.29.931b}
 CAPUT XII.
 Vers. 1. dixit ei, Duo, etc.: dixit ei, responde mihi judicium, Duo, etc. --3. quae: ( Deest in cod. )--4. quidam: ( Non habetur in cod. )--6. reddet: reddat.--Ibid. fecerit: fecerat. --7. vir. Haec, etc.: vir, qui fecisti hanc rem. Haec, etc. --9. Hethaeum: Cethaeum.--Ibid. in uxorem tibi: uxorem. --10. Hethaei: Cethaei. --12. autem; vero. --15. in domum: domum. Ibid. percussit quoque: percussitque. --22. vivat: vivet. --24. ingressusque: ingressus est. --31. quoque; autem--Ibid. in Jerusalem: Jerusalem.
 
@@ -1873,96 +1872,96 @@ Vers. 1. filii David Sororem speciosissimam: filio David esset Soror speciosissi
 ### CAPUT XIV.
 
 
-[0931C] {#pl.29.0931c}
+[931C] {#pl.29.931c}
 CAPUT XIV.
 Vers. 3. loqueris: loquaris.--Ibid. verba: sermones. --9. sit: ( Deest in cod. )--14. aquae: aqua. --16. de haereditate Domini: ( Non sunt in cod.)--Ibid. simul. Dicat, etc.: simul de haereditate Dei. Dicat, etc. --7. sicut: quasi.--Ibid. Domini: Dei. --18. ei: ( Deest in cod. )--22. sermonem rex servi, etc.; sermonem servi. --27. elegantis formae: eleganti forma. --29. ad eum: ( Non habentur in cod.) --30. succenderunt ergo servi Absalom segetem igni: ( Desiderantur in cod.)--Ibid. succenderunt servi: succenderunt pueri. --31. in domo ejus: in domum suam. --32; et diceres: ut diceres. --33. itaque; ( Deest in cod.)--Ibid. omnia: ( Desideratur in cod.)--Ibid. et intravit: intravit.
 
 ### CAPUT XV.
 
 
-[0931D] {#pl.29.0931d}
+[931D] {#pl.29.931d}
 CAPUT XV.
 Vers. 7. quadraginta: quatuor. --12. cumque immolaret victimas, facta, etc.: cum immolaret victimas, et facta, etc. --14. impleat: impellat. --15. exsequemur: exsequimur. --16. reliquit: dereliquit. --18. pugnatores validi: pugnatores et validi.--Ibid. pedites: ( Additur in cod. )--20. compelleris. impelleris.--Ibid. quia: ( Deest in cod. )--21. mi rex, sive, etc.: mi rex, ibo, sive, etc. --22. Gethaeus, et omnes: Gethaeus et rex, et omnes. --23. omnesque flebant: omnesque viri flebant. --24. Dei, et, etc.: Dei a Bethlem, et, etc. (Adduntur a Bethlem.)-- Ibid. foederis: ( Deest in cod. )--25. reporta arcam Dei: reportate arcam Domini. --26. mihi: ( Non habetur in cod. )--29. ergo: ( Deest in cod. )--30. scandens: ascendens.--Ibid. ascendebat: ascendebant. --31. et Achitophel: Achitophel.--Ibid. quaeso Domine consilium Achitopel: quaeso consilium Achitophel Domine. --32. ei: ( Additur in cod. )--34. Absalom: Absaloni. --36. enim: autem.--Ibid. quodcumque: quod.
 
 ### CAPUT XVI.
 
 
-[0932A] {#pl.29.0932a}
+[932A] {#pl.29.932a}
 CAPUT XVI.
 Vers. 1. alligaturis: ligaturis. --2. pueris: servis. --5. domus: Dominus. --4. Oro: adoro; (Forte legendum, at oro.)--5. Bahurim: ad Bahurim.--Ibid. inde: ( Deest in cod.)--Ibid. procedebatque: procedebat. --6. et a sinistro: et sinistro. --7. loquebatur: latebatur. (Vitiosa lectio est; forte blatebatur pro blaterabat, quod Gothicis familiare est, ut infra cap. XIX, num. 9, certabatur pro certabat.)--8. Dominus regnum: Dominus universum regnum.--Ibid. premunt: nunc premunt. --10. est: ( Non habetur in cod.)--Ibid. fecerit?: fecerit Dominus? --11. servis suis: servis regis.--Ibid. hic: ( Deest in cod. )--12. die: ( Desideratur in cod. )--14. venit itaque rex: venitque rex. --15. ejus: Israel. --17. ivisti: venisti. --18. responditque: respondit.--Ibid. ad Absalom: Absalom.--Ibid. elegit: elegerit.
 
 ### CAPUT XVII.
 
 
-[0932B] {#pl.29.0932b}
+[932B] {#pl.29.932b}
 CAPUT XVII.
 Vers. 2. Omnis populus: ( Desunt in cod. )--3. reverti: revertenti. --5. Chusai: Husai. (Ita semper constanter legit exemplar Gothicum. )--7. est: ( Desideratur in cod. )--10. omnis: ( Deest in cod. )--13. civitati illi fones: civitatem illam funibus. --14. utile, ut induceret, etc.: utile, ut videretur consilium Husai bonum coram Absalon, ut induceret, etc. --15. Sadoc et Abiathar: ad Sadoc et ad Abiathar. --16. cito: ( Additur in cod. )--17. referrent: ferrent. --20. eis: ( Deest in cod. )--23. consilium suum: ( Additur suum).-- Ibid. surrexitque: ( Desunt in cod.)--ibid. domo sua: in domo sua. --24. Israel cum eo: Israel qui erant cum eo. --25. fuit: erat. --27. Castra, Sobi: Castra, Madian, Sobi, --28. polentam, et fabam, et lentem, et frixum: pulmentum, et fabam et lentum frixum oleo.
 
 ### CAPUT XVIII.
 
 
-[0932C] {#pl.29.0932c}
+[932C] {#pl.29.932c}
 CAPUT XVIII.
 Vers. 1. eos: eum. --2. teriam partem sub manu Joab: tertiam sub manu Joab.--Ibid. tertiam partem sub manu Ethai: tertiam sub manu Ethai. --3. sive: si. --5. principibus pro, etc.: principibus Israel pro, etc. --8. fuit autem ibi praelium: fuit ibi praelium autem. --9. insederat: insedebat. --14. tulit ergo tres: tulit ergo Joab tres. --18. suo, et, etc.: suo, monimentum nominis mei, et, etc. --26. alter: ( Additur in cod. )--28. homines: omnes.
 
 ### CAPUT XIX.
 
 
-[0932D] {#pl.29.0932d}
+[932D] {#pl.29.932d}
 CAPUT XIX.
 Vers. 5. ingressus ergo: ingressus est ergo.--Ibid. dixit: et dixit. --6. et de servis tuis: ( Desunt in cod. )--9. certabat: certabatur. --11. Abiathar: ad Abiathar.--Ibid. in domo ejus: ut reducerent eum in domum ejus.--Ibid. Juda: ( Non habetur in cod. )--13. es? ( Additur in cod. )--15. usque in Galgala: ( Deest usque.)--17. servi cum eo: servi erant cum eo. --19. egressus: ingressus. --20. et idcirco: sed idcirco. --22. mihi: ( Deest in cod. )--26. Et respondens: qui respondens.--Ibid. dixique: dixi.--Ibid. et ascendens; ascendens. --27. es: ( Non habetur in cod. )--29. ei: ( Deest in cod. )--34. dies: ( Desideratur in cod. ) 35. possum: ( Additur in cod.--Ibid. sit: fit. --36. procedam famulus tuus ab Jordane tecum; non, etc.: praecedam famulus tuus ad Jordanem tecum; nec, etc. --37. Chamaam: Chamaa. 38. Dixit itaque: Dixitque.--Ibid. Chamaam: Chamaa. --40. Galgalam, et Chamaam: Galgala, et Chamaa. --43. regem, magisque, etc.: regem et primogenitus ego sum, magisque, etc.
 
 ### CAPUT XX.
 
 
-[0933A] {#pl.29.0933a}
+[933A] {#pl.29.933a}
 CAPUT XX.
 Vers. 1. quoque ut ibi esset: ut ibi esset quoque.--Ibid. Seba: Siba.--Ibid. in in domo David.--Ibid. revertere: vade. --2. Seba: Siba.--Ibid. Jerusalem: in Jerusalem. --3. in custodiam: custodiam. --6. Seba: Siba. --7. quoque: ( Deest in cod. )--14. usque: ( Non habetur in cod.)--Ibid. Beth-maacha.-- in Bethmecha. --15. Beth-maacha: Bethmecha. --17. Et ille respondit, Ego: qui respondit; ego sum.--Ibid. Sermones: Sermonem. --18. illa, sermo, etc.; illa dixit, rogantes rogant qui sunt in Abela, et in Dan dicentes, Sermo, etc.--Ibid. proficiebant. ( vers. 19.) Nonne ego sum quae, etc.: pertranseant. Non ego sum qui, etc.--Ibid. matrem in Israel: matrem Israel. --21. suam: ( Deest in cod.)--Ibid. recedemus: recedimus. --23. ergo: autem.--Ibid. omnem: ( Non habetur in cod. )--24. Ahilud: Ahiud.
 
 ### CAPUT XXI.
 
 
-[0933B] {#pl.29.0933b}
+[933B] {#pl.29.933b}
 CAPUT XXI.
 Vers. 1. sanguinum: et sanguinem. --2. erant de filiis Israel: sunt de Israel.--Ibid. et voluit Saul percutere: ne perimerent illos, et voluit Saul ut percuteret. --3. Quid faciam vobis? et quod erit vestri piaculum, ut benedicatis haereditati Domini; ( Vers. 4) dixeruntque ei Gabaonitae: ( Adduntur in cod. )--6. ut: et. --8. Aia: Achia.--Ibid. Michol: Merob. --9. in monte: ( Desunt in cod. )--10. Aia: Achia. --11. fecerat Respha, filia Aia: fecit Respha, filia Achia. --13. colligentes: colligens. --14. et Jonathae: et ossa Jonathae. --16. Jesbi-benob: Jesbidenob. --18. Saph: Seph.--Ibid. de genere gigantum:( Adduntur in cod. )--20. vir fuit excelsus: vir excelsus.--Ibid. de origine: de genere. --21. Et blasphemavit. blasphemavit.
 
 ### CAPUT XXII.
 
 
-[0933C] {#pl.29.0933c}
+[933C] {#pl.29.933c}
 CAPUT XXII.
 Vers. 3. Deus fortis: Deus meus fortis. Ibid. liberabis: liberabit. --6. inferni inferi. --7. veniet: veniat. --8. concussa: commota.--Ibid. eis: ( Deest in cod. )--9. de ore: de nare.--Ibid. succensi: incensi. --10. et inclinavit: inclinavit. --12. latibulum: latibulum suum. --13. fulgore: fulgure. --14. dabit: dedit. --15. fulgur et consumpsit: fulgura consumpsit. --16. Domini, ab, etc.: Domini et ab, etc. --18. et ab his: ab his. 19. afflictionis meae: afflictionis et tribulationis meae. --20. complacui: placui. --29. tu Domine: ( Desunt in cod. )--32. quis est Deus: quis Deus.--Ibid. Deum nostrum?: Dominum nostrum? --34. statuens: statuit. --37. deficient: deficiant. --38. convertar: convertatur. --39. consumam eos: ( Non habentur in cod. )--40. accinxisti: accingit.--Ibid. incurvasti: incurvabis.--Ibid. subtus me: sub me. --44. custodies me in, etc.: custodies in, etc.--Ibid. serviet: servient. --45. filii alieni resistent mihi, auditu auris obedient mihi: ( Ita habebat lectio vetus; modo, ea erasa, ita superscribitur: auditu auris obaudient mihi, filii alieni resistent mihi.)
 
 ### CAPUT XXIII.
 
 
-[0934A] {#pl.29.0934a}
+[934A] {#pl.29.934a}
 CAPUT XXIII.
 Vers. 3. hominum: omnium. --5. voluntas: volumptas. (Ita scriptum inveni. )--8. fortium David David sedens: fortium David sedens.--Ibid. interfecit: interficit. --9. Ahohites: Ahohi. --15. aquam de lacu: ( Desunt in cod.)--Ibid. o: ( Deest in cod. )--20. in diebus: diebus. --21. interfecit: percussit. --25. Harodi, Elica de Harodi, ( vers. 26.) Heles de Phalti, Hira filius Acces: Arari, Elica de Harodi, Helas de Phelethi, Hiras filius Sacces. --28. Ahohites Maharai Netophathites, ( vers. 29.) Heled filius Baana, et ipse Netophathites: Achiothes Maharai Phathites. --29. de Gabaath: delebeth: (Ita scriptum inveni. )--30. Pharathonites: Phrathonites. --32. Eliaba de Salaboni: Elialba de Salboni.--Ibid. Jonathan: Jonatha et Ara. --33. Sarar, Ararites: Saar, Arorites. --34. Aasbai: Saasbai. --38. Jethrites, Gareb et ipse Jethrites: Bicthrites, Jereb et ipse Bicthrites.
 
 ### CAPUT XXIV.
 
 
-[0934B] {#pl.29.0934b}
+[934B] {#pl.29.934b}
 CAPUT XXIV.
 Vers. 2. rex: David.--Ibid. Ber-sabee: Bersebee. --4. principum exercitus: principum ejus exercitus: (Additur vero ejus.)-- Ibid. principes militum: princeps militum. --5. Gad: Gaath. --6. Hadsi: Hodsi. --10. transferas: transeas. --11. videntem David: videntem. --13. veniet: veniat. --14. Coarctor: arctor undique.--Ibid. hominum: hominis. --15. usque ad Bersa-bee: usque Ber-sabee. --16. suam: ( Deest in cod.)--Ibid. afflictionem: afflictionem eorum.--Ibid. sufficit: sufficit, sufficit--Ibid. nunc contine manum tuam: ( Adduntur, praeter adverbium nunc, quod nec in contextu, nec in margine habetur. )--18. Autem: ( Additur in cod. )--20. transire: venire. --21. et egressus: egressus. --25. propitiatus: repropitiatus.
 
 
-[0934C] {#pl.29.0934c}
+[934C] {#pl.29.934c}
 ( Ita habetur in cod. Ghotico litteris majoribus, sicut et in fronte hujus libri, et sequentis: ) Explicit liber, qui secundum Septuaginta secundus habetur: in hac autem sancti Hieronymi editione, quae ex Hebraeo est, primus et secundus Samuelis, unus in canone computatur.
 
 ### LIBER TERTIUS REGUM.
 LIBER TERTIUS REGUM.
 
 
-[0933] {#pl.29.0933}
+[933] {#pl.29.933}
 Liber Regum tertius secundum Hebraeos primus Malachim. ( Ita impress.): Incipit Regum liber tertius secundum LXX, secundum vero S. Hieronymum secundus. (Ita habetur in cod. Coth. litteris majoribus. )
 
 ### CAPUT I.
 CAPUT I.
 
 
-[0933D] {#pl.29.0933d}
+[933D] {#pl.29.933d}
 Vers. 1. Dies: annos. --3. Sunamitidem: Sunamitem. --6. valde secundus: valde et secundus. --8. cerethi et pheleti: Ethei. --9. Zohelet: Zohel. --10. quosque: quoque. --13. vade et ingredere: vade ingredere.--Ibid. Nonne tu: non tu. --17. tuae, Salomon, etc.: tuae, dicens, Salomon, etc. --22. rege, Nathan: rege, ecce Nathan. --23. cumque introisset in, etc.: cum introisset et stetisset ante, etc.--Ibid. eum: ( Deest in cod. )--31. David in aeternum: David rex in aeternum. --34. super Israel: super Israel et Judam. --37. faciat: fiat. --39. sumpsitque: sumpsit. --42. nuntians: annuntians. --43. enim: ( Deest in cod. )--47. Deus: Dominus. --48. insuper et haec: insuper haec. --49. ergo: ( Non habetur in cod. )--52. morietur: morte morietur.
 
 ### CAPUT II.
@@ -1972,21 +1971,21 @@ Vers. 2. Ego ingredior: Ecce ego ingrediar. --3. Et observa ut custodias mandata
 ### CAPUT III.
 
 
-[0934D] {#pl.29.0934d}
+[934D] {#pl.29.934d}
 CAPUT III.
 Vers. 3. autem: itaque. --7. parvulus: parvus. --9. populum tuum hunc: populum hunc. --11. Dominus: Deus. --12. similis tui: tibi similis. --15. Jerusalem: in Jerusalem. --20. intempestae noctis: intempesta nocte. --26. tibi sit: ( Deest sit.)--27. Respondit: respondens.--Ibid. et ait: ( Deest et.)-- Ibid. enim: autem:
 
 ### CAPUT IV.
 
 
-[0935A] {#pl.29.0935a}
+[935A] {#pl.29.935a}
 CAPUT IV.
 Vers. 3. Sisa: Sesa. --6. Ahisar: Athasar.--Ibid. Adoniram: Odoniram. --9. Salebim, et in Bethsa mes, et in Elom, et in Beth-banam, ( vers. 10) Bethesed: Salebrim, et in Bethsames, et Eloeni, Bethanam Beneseth. --11. habebat uxorem: habuit uxorem. --12. Bana: Bena. --Thanach: Thenach. -- Ibid. Maggeddo: Maleddo.--Ibid. mechula e regione Jecmaan: mahula e regione leeman. --14. Abinadab: Ahianaas.--Ibid. Manaim: Maiam. --15. Basemath: Bathmath. --19. Amorrhaei: Amorrhaeorum. Ibid. super: insuper. --24. a Thaphsa: Thaphsa.--Ibid. usque ad Gazam: usque Gazam. --30. et: ( Deest in cod. )--31. Ezrahite: Ezralite.--Ibid. Chalcol: Chalcal. --32. quoque: autem.
 
 ### CAPUT V.
 
 
-[0935B] {#pl.29.0935b}
+[935B] {#pl.29.935b}
 CAPUT V.
 Vers. 2. Salomon; et Salomon. --4. et: ( Deest in cod. )--6. servi tui: ( Desiderantur in cod.)--Ibid. petieris: praeceperis.--Ibid. quomodo: quia. --7. Deus: ( Desideratur in cod. )--9. deponent: deponant. --10. et ligna abiegna: ( Desunt in cod. )--12. dedit quoque: deditque. --13. operarios: operas. --15. fueruntque: fuerunt itaque. --18. porro Giblii praeparaverunt ligna et lapides ad aedificandam domum: ( Adduntur, et Biblii legitur. )
 
@@ -1995,7 +1994,7 @@ CAPUT VI.
 Vers. 1. autem: ( Deest in cod.) Ibid. Domino: Domini. --2. et viginti cubitos in latitudine: ( Non habentur in contextu; in margine autem ita legitur, latitudine XX.)--6. et medium tabulatum sex cubitorum latitudinis: ( Non sunt in cod. )--9. domum: ( Additur in cod. )--10. quinque cubitis altitudinis, et operuit domum: ( Adduntur )--15. cedrinis: Deest in cod. )--18. tornaturas: tornaturas suas.--Ibid. juncturas suas: juncturas. --20. purissimo, sed: purissimo, et affixit laminas clavis aureis. (Verba et affixit . . . adduntur. )--24. unius: ( Deest in cod. )--25. in mensura: mensura. --34. se ipsum: se invicem. --39. suis: ( Deest in cod. )
 
 
-[0935C] {#pl.29.0935c}
+[935C] {#pl.29.935c}
 ( In hoc loco, scilicet pag. 102, habentur delineationes Templi ex utraque parte. )
 
 ### CAPUT VII.
@@ -2003,7 +2002,7 @@ CAPUT VII.
 Vers. 6. columnas: columnas fecit. --8. sedebatur: sedetur. --9. a fundamento; a fundamentis. --10. de lapidibus: lapidibus. --15. columnam unam: columnarum. --16. fusilia ex aere: fusili aere. --18. singulorum: ( Additur in cod. )--21. Jachin: Jachin firmitas. (Lectio contextus est; inter lineas vero litteris recentioribus additur, id est, ut lectio integra sit, Jachin id est firmitas.)-- Ibid. Booz: Booz id est a robore. --25. super: desuper: --26. et tria millia; tria millia. --27. aeneas: aereas. --29. in juncturis: inter juncturas.--Ibid. et subter: Et super. --30. respectantes: respicientes. --32. sibi: ( Deest in cod. )--35. rotunditas: runditas. --38. decem bases posuit, ( vers. 39.) Et constituit: ( Adduntur in cod. )--51. in thesauris: thesauris.
 
 
-[0935D] {#pl.29.0935d}
+[935D] {#pl.29.935d}
 ( In hoc loco, videlicet pag. 104, habentur delineationes Domus Saltus Libani; et aliae, etc.)
 
 ### CAPUT VIII.
@@ -2013,21 +2012,21 @@ Vers. 1. congregati sunt: congregavit. --2. Bethanim: Ethanim. --11. enim: ergo.
 ### CAPUT IX.
 
 
-[0936A] {#pl.29.0936a}
+[936A] {#pl.29.936a}
 CAPUT IX.
 Vers. 3. domum hanc quam: domum quam. --5. non auferetur vir de genere tuo de solio Israel: non auferetur tibi vir de solio Israel. --6. caeremonias meas: caeremonias. --7. projiciam a conspectu meo: ( Adduntur in cod. )--9. coluerunt eos: coluerunt. --12 dederat: dedit. --14. Salomonem: ( Deest in cod. )--24. Salomon: ( Non habetur in cod. )--25. Domino: Domino Deo suo.--Ibid. et adolebat thymiama coram Domino: ( Desunt in cod. )--26. Ailath: Ailam. --28. detulerunt ad regem Salomonem: ( Ita etiam superscribitur, erasa veteri lectione. )
 
 ### CAPUT X.
 
 
-[0936B] {#pl.29.0936b}
+[936B] {#pl.29.936b}
 CAPUT X.
 Vers. 1. Saba: Sabaa. --2. cum comitatu: comitatu.--Ibid. regem: ( Deest in cod. )--3. proposuit: proposuerat.--Ibid. regem: rem. --5. ordines: ordinem. --7. et opera: ( Desiderantur in cod. )--9. complacuisti: placuisti. --10. Saba: Sabaa. --12. fulcra domus: pulchram domum. --13. Saba: Sabaa. --15. afferebant: offerebant.--Ibid. vendentes: videntes. --16. purissimo: puro. --17. trecentaeque minae: trecentae minae.--Ibid. saltus: silvae. --26. in Jerusalem: ( Adduntur in cod. )--28. educebantur: adducebantur.--Ibid. Negotiatores enim regis emebant de Coa: ( Adduntur in cod. )--28. educebantur: adducebantur.--Ibid. Negotiatores enim regis emebant de Coa: ( Adduntur in cod. )
 
 ### CAPUT XI.
 
 
-[0936C] {#pl.29.0936c}
+[936C] {#pl.29.936c}
 CAPUT XI.
 Vers. 1. adamavit: amabat. --5. Deam: Deum.--Ibid. idolum: Deum filiorum. --6. David: ( Deest in cod. )--19. Pharaone valde, etc.: Pharaone rege Aegypti. --22. obsecro te ut, etc. obsecro ut, etc. --23. Adar-ezer: Adedezer. --26. Ephrathaeus: Euphrathaeus.--Ibid. servus Salomonis: ( Desunt in cod.)--Ibid. Serua, mulier vidua: Saraa mulier vidua Seruvae Salomonis. --27. et haec est causa: et haec causa. --30. coopertus: opertus. --33. Astarthen Deam: Astaroth Deum. --38. mandata mea et, etc.: mandata et, etc. --39. semen: domum. --40. Sesac: Sar. --41. dierum: ( Deest in cod. )--42. omnem: ( Non habetur. )
 
@@ -2038,14 +2037,14 @@ Vers. 2. vero: ( Deest in cod. )--6. huic: ( Non habetur in cod. )--7. ei: ( Non
 ### CAPUT XIII.
 
 
-[0936D] {#pl.29.0936d}
+[936D] {#pl.29.936d}
 CAPUT XIII.
 Vers. 5. Domini: Dei. --6. oravitque: oravit. --11. illa: in illa. --15. Dixitque: Dixit. --17. Non comedes panem, et non bibes aquam ibi, nec: Non comedas panem et non bibas aquam, nec. --18. ut comedat: et comedat. --29. intulit in civitatem prophetae senis: intulit illud in civitatem prophetes senex. --30. heu, mi frater: heu, frater.
 
 ### CAPUT XIV.
 
 
-[0937A] {#pl.29.0937a}
+[937A] {#pl.29.937a}
 CAPUT XIV.
 Vers. 3. enim: ( Deest in cod. )--5. qui: quia. --8. esset: est. --10. ecce: ( Deest in cod.)--Ibid. de Jeroboam: de domo Jeroboam. --13. inferetur: ingredietur. --20. dormivit cum, etc.: dormivit Jeroboam cum. etc. --21. decem: et decem.--Ibid. annos: annis--Ibid. regnavit: ( Additur in cod.)--Ibid. Ammanitis: Ammanites. --24. feceruntque: fecerunt. --28. in domum: domum. --29. et omnia: et omnium.--Ibid. sermonum: verborum. --31. Abiam: Abia.
 
@@ -2056,7 +2055,7 @@ Vers. 1. Abiam: Abia. --4. ut suscitaret filium ejus post eum, et statueret Jeru
 ### CAPUT XVI.
 
 
-[0937B] {#pl.29.0937b}
+[937B] {#pl.29.937b}
 CAPUT XVI.
 Vers. 1. Baasa: Baasam. --7. Baasa: Baasam. --11. ex ea: ex eo. --12. ad Baasa: ( Desideratur in cod. )--13. Baasa: Baasae. --17. Ascendit: Ascendens.--Ibid. et obsidebant: obsidebant. --22. praevaluit autem: praevaluitque. --24. et vocavit: vocavitque. --25. fuerunt: erant. --32. in templo Baal: in templo Baali. --34. Hiel: Ahiel.
 
@@ -2067,7 +2066,7 @@ Vers. 6. ei: ( Deest in cod. )--9. Sarephta: Serephta. --10. Sarephta: Sereptham
 ### CAPUT XVIII.
 
 
-[0937C] {#pl.29.0937c}
+[937C] {#pl.29.937c}
 CAPUT XVIII.
 Vers. 4. et quinquagenos: ( Non habentur in cod. )--10. quia: ( Deest in cod. )--11. nunc tu dicis: nunc dicis. --12. et ingressus: ingressus.--Ibid. inveniens te: inveniet te, et. --16. venitque: venit ergo. --23. sibi: Deest in cod.)--Ibid. ignem autem: ignemque. --24. propositio: propositio, quam locutus est Elias. --26. responderet: responderet eis. (Additur. eis.)--36. Deus Abraham, et Isaac: Deus Abraham, Deus et Isaac. --37. exaudi me, Domine: exaudi, Domine. --38. Domini: a Deo de coelo. --44.currum tuum: ( Desunt in cod. )
 
@@ -2078,21 +2077,21 @@ Vers. 1. prophetas gladio: prophetas Baal gladio. (Additur Baal.)--4. super: sub
 ### CAPUT XX.
 
 
-[0938A] {#pl.29.0938a}
+[938A] {#pl.29.938a}
 CAPUT XX.
 Vers. 1. triginta duos: triginta et duos. --3. ait: et ait. --7. insidietur nobis, misit enim: insidiatur nobis, misit ergo. --9. in initio: initio --10. sequitur: sequuntur. --11. ait: et ait. --12. Ben-adad: ( Deest in cod. )--13. ait ei: ait. --18. At ille ait, sive: At ille, sive ait. --20. veniebat: venerat. --27. castraque metati sunt: castrametati sunt. --29. dirigebantque: dirigebant.--Ibid. ex adverso hi, atque illi acies: hi, atque illi acies ex adverso. --30. in civitatem: civitatem. --31. itaque: ( Deest in cod. )--32. funiculos: funes. --33. Ben-adad: Ben-adad vivit. (Additur vivit.)-- Ibid. ad me: ( Desunt in cod. )--34. tulit: abstulit.--Ibid. reddam: reddam tibi. (Additur tibi.)--37. inveniens: conveniens. --39. aut: ut.--Ibid. appendes: appendens. --41. eum: ( Deest in cod. )--43. in Samariam: Samariam.
 
 ### CAPUT XXI.
 
 
-[0938B] {#pl.29.0938b}
+[938B] {#pl.29.938b}
 CAPUT XXI.
 Vers. 1. tempore illo: ( Desunt in cod. )--6. tibi placet: tibi commodius placet: (Additur commodius.)--8. optimates: et ad optimates.--(Additur ad.)--9. primos: primates. --13. Deum et regem: Deo et regi. --18. descendit: descendet. --20. inimicum tibi?: inimice mei? --23. de Jezabel: ( Additur de.)--26. factus est: effectus est. --27. ambulavit: ambulabat. --28. et factus est sermo: factus est autem sermo.
 
 ### CAPUT XXII.
 
 
-[0938C] {#pl.29.0938c}
+[938C] {#pl.29.938c}
 CAPUT XXII.
 Vers. 5. et equites mei, equites tui: equites mei, et equites tui. --8. possumus: possimus. --9. ergo: itaque. --11. Chanaana: Chanaan. --12. regis: regis inimicos ejus. --13. ergo sermo: ergo et sermo. --14. Dominus, hoc, etc. ( Non habetur Dominus.)--15. manus regis: manu regis. --24. Chanaana: Chanaan. --25. in cubiculum: cubiculum. --30. Dixit itaque: Dixitque. --34. Vir autem: Unus autem.--Ibid. in incertum: incertum. --37. Samaria: Samariae. --39. autem: vero.--Ibid. sermonum: verborum. --40. Ochozias: Oozias. --43. erat: est. --49. poterant: potuerant. --50. Ochozias: Oozias. --51. Josephat: ( Deest in cod.)--Ibid. cum eis: ( Desunt in cod. )--52. Ochozias: Oozias. --54. servivit quoque: servivitque.
 
@@ -2103,7 +2102,7 @@ IMPRESS. Quartus Regum liber; secundum Hebraeos Malachim Secundus: COD. Incipiun
 ### CAPUT I.
 
 
-[0937D] {#pl.29.0937d}
+[937D] {#pl.29.937d}
 CAPUT I.
 Vers 2. Ochozias: Oozias.--Ibid. mea: ( Deest in cod. )--3. et ascende: ascende. --4. Dominus: Dominus Deus. --5. Ochoziam: Ooziam. --6. mittis: misisti. --7. ille: ( Deest in cod. )--9. sub: cum. --10. sum: sum ego. --11. Rursumque: rursum. --13. Qui cum: Quumque. --17. autem; ergo. --18. Ochoziae: Ooziae.
 
@@ -2111,7 +2110,7 @@ Vers 2. Ochozias: Oozias.--Ibid. mea: ( Deest in cod. )--3. et ascende: ascende.
 CAPUT II.
 
 
-[0938D] {#pl.29.0938d}
+[938D] {#pl.29.938d}
 Vers. 2. descendisset: descendissent. --4. in Jericho: Jericho. --6. Dixit autem ei Elias: dixit autem Elias ad Eliseum.--Ibid. usque ad Jordanem: usque Jordanem. --10. tibi: ( Deest in cod. )--14. percussit aquas; et non sunt divisae: ( Adduntur; et pro et non, legitur quae non.)--16. possunt: possint. --23. in Beth-el: Beth-el. --24. cum respexisset: cum post se respexisset.
 
 ### CAPUT III.
@@ -2121,14 +2120,14 @@ Vers 1. Judae: Juda. --4. centum millia agnorum: centum agnorum. --7. contra eum
 ### CAPUT IV.
 
 
-[0939A] {#pl.29.0939a}
+[939A] {#pl.29.939a}
 CAPUT IV.
 Vers 4. ostium tuum: ostium. --5. illi offerebant vasa, et illa infundebat: ( Adduntur in cod. )--7. autem; ( Deest in cod. )--8. facta est: factum est. --10. ergo ei; ( Additur ei.)-- Ibid. lectulum: lectum. --12. ad Giezi puerum suum, voca Sunamitidem istam. Qui cum vocasset eam, et illa stetisset coram eo, dixit: ( Adduntur in margine, erasis e contextu duobus tribusve verbis. )--15. ante ostium; ad ostium. --16. in hac: et in hac. --19. doleo, caput meum doleo. At, etc.: et caput meum, At, etc.--Ibid. duc eum: et duc eum. --20. duxisset: adduxisset. --23. ob causam vadis ad eum? hodie: ob causam vadis hodie? --31. ante: ( Deest in cod. )--36. Sunamitidem: Sunamitem. --38. pone ollam grandem: pone ollam, ollam grandem. --41. cumque tulissent misit: Et misit. --43. opponam: ponam.
 
 ### CAPUT V.
 
 
-[0939B] {#pl.29.0939b}
+[939B] {#pl.29.939b}
 CAPUT V.
 Vers. 13. Pater et si: Pater si.--Ibid. nunc; ( Deest in cod. )--15. reversusque ad: reversusque est ad.--Ibid. alius: ( Non habetur in cod. )--22. misit me ad te: misit ad te. --23. ligavitque duo talenta argenti in, etc.; ligavit duo talenta in, etc. --24. viros: pueros. --27. usque: ( Deest in cod. )
 
@@ -2139,7 +2138,7 @@ Vers. 1. autem: ergo. --2. ut aedificemus: et aedificemus. --5. caderet: cadere.
 ### CAPUT VII.
 
 
-[0939C] {#pl.29.0939c}
+[939C] {#pl.29.939c}
 CAPUT VII.
 Vers. 2. in coelo: in coelo aperiri. (Additur. aperiri.)--6. audire: audiri. --7. asinos in castris: asinos et mulos in castris. --8. rursum: et rursum. --9. nuntiare: indicare. --17. portae: ( Deest in cod. )--18. erunt, et, etc.: erunt in porta Samariae, et.--Ibid. in porta Samariae: ( Desunt in cod.; in vero additur. )--19. in coelo, numquid, etc.: in coelo aperiri, numquid, etc.
 
@@ -2150,21 +2149,21 @@ Vers. 1. ubicunque; quocumque --3. et pro agris: et agris. --5. narraret: narras
 ### CAPUT IX.
 
 
-[0939D] {#pl.29.0939d}
+[939D] {#pl.29.939d}
 CAPUT IX.
 Vers. 4. puer: ( Additur in cod. )--5. mihi ad te, o princeps; mihi est ad te, princeps. --6. et ait: et dixit. --7. et ulciscar: et ut ulciscar. --11. hominem, et: hominem insanum, et. --15. egrediatur: ingrediatur. --16. Ochozias: Aazias (et ita infra semper. )--17. ego: ( Deest in cod. )--18. pacata ne sunt: pacata sunt. --19. nunquid pax: num pax. --20, autem: ( Non est in cod. )--25. Badacer: Badaler. --26. reddam tibi in agro isto, dicit Dominus: ( Adduntur in cod.)--Ibid. et projice: projice. --27. et percusserunt eum: ( Non habentur in cod. )-- Ibid. Jeblaam: Jebbaam. --29. Anno: in anno. --30. venitque Jehu in Jezrahel : venit Jehu Jezrahel. --31. per portam: ( Adduntur in cod. )--33. ungulae conculcaverunt: ungulae qui conculcaverunt. --34. introgressus: ingressus.
 
 ### CAPUT X.
 
 
-[0940A] {#pl.29.0940a}
+[940A] {#pl.29.940a}
 CAPUT X.
 Vers. 2. firmas: munitas. --5. nobis: ( Additur in cod.)--Ibid. quaecumque tibi placent: quodcumque tibi placet. --8. nuntius, et: nuntius ad eum, et.--Ibid. ad duos: in duos. --9. quis: qui. --13. regis Juda: in via regis Juda.--Ibid. Qui responderunt: At illi responderunt. --15. ad eum: ad eum Jehu. ( Additur Jehu.)--16. in curru suo: curru suo. --20. Et dixit; Sanctificate diem solemnem Baal: ( Non habentur in contextu; sed in margine, ita, Dixit, Sanctificate solemnitatem Baal.)--21. qui non veniret. Et ingressi sunt templum Baal: ( Adduntur in cod. )--24. hominibus: omnibus. --25. autem: ergo. --27. Destruxerunt quoque: destruxeruntque. --33. Aroer: Arohel.--Ibid. quae: ( Additur in cod. )--35. Joachaz: Joaz.
 
 ### CAPUT XI.
 
 
-[0940B] {#pl.29.0940b}
+[940B] {#pl.29.940b}
 CAPUT XI.
 Vers. 2. Josaba: Josapha.--Ibid. abscondit eum a facie: abscondit a facie. --4. Joiada: Joiadas. --6. Tertia pars: Tertia autem pars.--Ibid. excubias: excubitum. --6. excubias: excubitum. --7. circa regem: circum regem. --13. autem: ( Deest in cod. )--15. Joiada: Joiadas. Ibid. septa: consepta. --17. Joiada: Joiadas. --18. populus: ( Deest in cod. )
 
@@ -2175,7 +2174,7 @@ Vers. 3. enim: ( Deest in cod. )-- Ibid. immolabat, et adolebat in excelsis ince
 ### CAPUT XIII.
 
 
-[0940C] {#pl.29.0940c}
+[940C] {#pl.29.940c}
 CAPUT XIII.
 Vers. 1. Joachaz: Joaaz. (Et infra ita semper. )--2. et non: non. --3. eos: ( Non habetur in cod. )-- Ibid. Hazael: Hazaelis.--Ibid. Hazael: Hazaelis. --5. regis: ( Non habetur in cod. )--6. sed: ( Nec est in cod. )--11. sed: ( Deest in cod. )--12. et fortitudo: sed et fortitudo.--Ibid. dierum; ( Non habetur in cod. )--20. ergo: autem.--Ibid. autem: quoque. --21. quod cum tetigisset ossa Elisei, revixit: Quod ambulavit et tetigit ossa Elisei, et revixit. --23. et Isaac et Jacob; et noluit disperdere, etc.: Isaac, et noluit Dominus disperdere, etc. --25. Hazael: Hazaelis.--Ibid. Israel: Israeli.
 
@@ -2186,14 +2185,14 @@ Vers. 1. in anno secundo: anno secundo. --2. Joadan: Joiadem. --4. incensum: ( D
 ### CAPUT XV.
 
 
-[0940D] {#pl.29.0940d}
+[940D] {#pl.29.940d}
 CAPUT XV.
 Vers. 1. Juda: Judae. --5. autem: ( Deest in cod. )--11. verborum: sermonum. --12. iste: ipse. --14. in Samariam: Samariam. --16. enim: ( Non habetur in cod. )--18. fecitque: fecit. --20. singulos: singulos annos. (Additur annos.)--21. fili Nabat, qui peccare fecit Israel: ( Desiderantur in cod. )--25. autem: ( Additur. )-- Ibid. Romeliae: Romoliae.--Ibid. Arie: Arihet. --27. Romeliae: Romoliae. (Et infra semper. )--20. Aion: Ioan.--Ibid. Machaa: Maacha.--Ibid. et universam: universam. --30. autem: ( Deest in cod.--Ibid. Osee filius Ela contra: Osehela contra.
 
 ### CAPUT XVI.
 
 
-[0941A] {#pl.29.0941a}
+[941A] {#pl.29.941a}
 CAPUT XVI.
 Vers. 1. Juda: Judae. --4. immolabat quoque: immolabatque. --5. obsiderent: obsideret. --6. Ailam. illam. --8. thesauris: thesauro. --11. Sacerdos: ( Deest in cod. )--14. templi, et de, etc.: templi, de, etc. --16. praeceperat rex: praeceperat ei rex. --19. sermonum: verborum. --20. David: ( Deest in cod. )
 
@@ -2201,14 +2200,14 @@ Vers. 1. Juda: Judae. --4. immolabat quoque: immolabatque. --5. obsiderent: obsi
 CAPUT XVII.
 
 
-[0941B] {#pl.29.0941b}
+[941B] {#pl.29.941b}
 Vers. 5. obsedit eam: et obsedit cam. (Adduntur in cod. )--7. enim: autem. --8. filiorum Israel, et, etc.: filiorum Israel quia similiter fecerant, et intraverunt filii Israel, et, etc. --9. offenderunt: irritaverunt. 11. ibi: ( Deest in cod. )--13. et in Juda: et Juda.--Ibid. in manu: per manus. --16. sibi: ( Non habetur in cod. )--17. ut irritarent: et irritaverunt. --18. eos: ( Nec est in cod. )--20. tradidit eos in, etc.: tradidit in, etc.--21. regem: ( Deest in cod.)--Ibid. Domino, et: Domino Deo, et. --22. fecerat; et non, etc.: fecerat; non, etc. --24. Auah: Alutha. --26. et immisit in eos Dominus leones: et ecce, interficiunt eos, eo quod ignorent ritum Dei terrae: ( Adduntur; et ignorant legitur. )--29. fecerant: aedificaverant.--Ibid. habitabat: habitabant. --30. Cuthaei: Cuthaeni. --31. Anamelech: Anamalech. --35. colatis eos, et non: colatis, et ne. --38. percussit: pepigit. --41. patres: parentes.
 
 ### CAPUT XVIII.
 CAPUT XVIII.
 
 
-[0941C] {#pl.29.0941c}
+[941C] {#pl.29.941c}
 Vers. 2. Abi: Abia. --3. quod erat bonum: quod rectum erat. --4. aeneum: aereum.--Ibid. nomen ejus Nobestan: eum Naastan. --7. Rebellavit: Rebellabat. --8. munitam: muratam. --9. in Samariam: Samariam. --11. collocavitque: collocavit. --13. regis: ( Deest in cod. )--14. in Lachis: Lachis. --17. Jerusalem: in Jerusalem. --18. Sobna: Sobnas. --20. audeas: adeas. --22. dixeritis: dixeris. --24. minimis?: minimissimis?. --27. dicens: ( Deest in cod. )--28. et exclamavit: et clamavit. --31. Nolite audire Ezechiam. Haec enim dicit rex Assyriorum: ( Adduntur in cod. )--32. vini: ( Non habetur in cod.)--Ibid. terram olivarum: ( Desiderantur in cod. )
 
 ### CAPUT XIX.
@@ -2218,14 +2217,14 @@ Vers. 4. audiat: audiet.--Ibid. audivit: audierat. --7. gladio: gladium. --10. J
 ### CAPUT XX.
 
 
-[0941D] {#pl.29.0941d}
+[941D] {#pl.29.941d}
 CAPUT XX.
 Vers. 1. tu: ( Deest in cod. )--3. quaeso ( Non habetur in cod. )--5. et vidi: vidi. --6. Et addam: et ecce addam. (Additur ecce.)--9. ascendat: descendat. --11. Invocavit: Innuit. (Sed hac lectione veteri abrasa, Invocavit superscribitur. )--14. ad me: ( Desiderantur in cod. )--15. quaecumque sunt: quae sunt. --18. tollentur: tollent. --21. Dormivitque: dormivit.
 
 ### CAPUT XXI.
 
 
-[0942A] {#pl.29.0942a}
+[942A] {#pl.29.942a}
 CAPUT XXI.
 Vers. 3. aras: ( Additur in cod. ) 7. nomen meum in, etc.: nomen meum ibi in, etc. --8. opere: per. --14. in manus: in manu. --15. malum coram: malum magnum coram (Additur magnum.) 17. ejus: ( Deest in cod. )--19. duobus quoque: duobusque.--Ibid. Messalemeth: Messellameth. --21. servivitque. servivit quoque. --26. repelieruntque: dormivitque cum patribus suis; sepelieruntque.
 
@@ -2236,14 +2235,14 @@ Vers. 1. triginta uno: triginta et uno.--Ibid. Hadaia de Besecath: Fadaia de Bes
 ### CAPUT XXIII.
 
 
-[0942B] {#pl.29.0942b}
+[942B] {#pl.29.942b}
 CAPUT XXIII.
 Vers. 2. universique: universi. --4. eorum: ( Deest in cod. ) 10 Thopheth: Thapheth. --11. Judae: Juda. --13. Idolo: Idola. --16. misitque: misit quoque. --20. est Jerusalem: est in Jerusalem. --22. a diebus: in diebus. --24. et abominationes: abominationesque.--Ibid. et Jerusalem: et in Jerusalem. --28. sermonum: verba. --29. Nechao: Nechac. --30. pertulerunt: portaverunt.--Ibid. Joachaz: Joaz. --31. Joachaz: Joaz. --33. vinxitque: vixit. (Forte vicit.)-- Ibid. Nechao in Reblata: Nechac in Rebla.--Ibid. talentis argenti et talento: talenta argenti, et talenta. --34. Nechao: Nechac.--Ibid. Joachaz: Joaz. --35. juxta: secundum.
 
 ### CAPUT XXIV.
 
 
-[0942C] {#pl.29.0942c}
+[942C] {#pl.29.942c}
 CAPUT XXIV.
 Vers. 2. latrunculos Chaldaeorum: ( Desiderantur in cod.)--Ibid. filiorum: filios ejus. --3. hoc verbum: hoc per verbum. --8. Nohesta: Nestha. --12. ipse et mater ejus et servi ejus, et principes ejus, et eunuchi ejus; et suscepit eum rex Babylonis: ( Adduntur in cod. )--13. templo: domo. --14. inclusorem: clusorem. --16. inclusores: clusores.--Ibid. et bellatores: bellatores. --17. Mathaniam: Mathan.
 
@@ -2252,7 +2251,7 @@ CAPUT XXV.
 Vers. 4. Sedecias: ( Deest in cod. )--13. et bases: et in bases.--Ibid. omne: omnium. --16. unum: aereum. --17. retiaculum: reticulum. --18. Saraiam: Saraim. --21. interfecit eos in, etc.: interfecit in, etc. --22. Ahicam: Aciam. --23. Saraia filius Thanehumeth: Sareia filius Thenaumec. --25. qui et mortuus: qui mortuus. --26. consurgensque: consurgens autem.--Ibid. principes: princeps. --27. in anno: anno. --28. Et locutus: Locutus.
 
 
-[0942D] {#pl.29.0942d}
+[942D] {#pl.29.942d}
 Explicit Malachin, id est Regum, secundum Septuaginta Liber IV; secundum hanc vero beati Hieronymi, Secundus; quia in Hebraeo canone Primus et Secundus unum sunt. Similiter Tertius et Quartus idem sunt.
 (Hic ita habetur in exemplari Gothico litteris majoribus. Et sequitur Isaias propheta in eodem exemplari Gothico.)
 
@@ -2260,14 +2259,14 @@ Explicit Malachin, id est Regum, secundum Septuaginta Liber IV; secundum hanc ve
 LIBER PARALIPOMENON PRIMUS.
 
 
-[0943] {#pl.29.0943}
+[943] {#pl.29.943}
 Hebraice, Dibre Haiamim.
 
 ### B. HIERONYMI PRAEFATIO.
 B. HIERONYMI PRAEFATIO.
 
 
-[0943A] {#pl.29.0943a}
+[943A] {#pl.29.943a}
 In exemplari Gothico post librum Danielis habetur haec praefatio ante librum Paralipomenon. IMPRESS. lin. 7. nostro silentio: COD. ( Adduntur in cod.)--Lin. 37. haec quae: haec diceretur quae.--Ibid. interpretibus: ( Non est in cod. )
 Ad Domnionem et Rogatianum in librum Paralipomenon praefatio B. Hieronymi: ( Non habetur in cod. )
 
@@ -2278,14 +2277,14 @@ Vers. 3. Mathusale: Mathusalam. --4. Noe, Sem: Noe filii Noe, Sem. (Sed adduntur
 ### CAPUT II.
 
 
-[0943C] {#pl.29.0943c}
+[943C] {#pl.29.943c}
 CAPUT II.
 Vers. 2. et Aser: Aser. --3. Onan: Aunan.--Ibid. Chananitidis: Chananitide, cui nomen erat Saba. (Adduntur verba cui nomen . . . . )-- Ibid. Juda: Judae. --4. Juda: Judae. --6. Zamri: Zabdi.--Ibid. Darda: Dardan. --7. Filii Charmi; Achar, qui, etc.: filius Zabdi Carmi; filius Carmi, Achan qui, etc.--9. Jerameel: Jeremahel.--Ibid. Calubi: ( Ita conjicitur habuisse lectio vetus; sed modo, ea abrasa, Caleph superscribitur. )--10. autem: ( Deest in cod. )--13. Simmaa: Semmaa. --17. Amasa: Amasan. --23. Aram oppida: Aram et oppida. --24. Hesron: ( Additur in cod.)--Ibid. Ashur: Assur. --27. primogeniti: primogenitus.--Ibid. Jamin: et Jamin. --29. vero: ( Deest in cod.--Ibid. ei: ( Non habetur in cod. )--30. autem: ( Nec est in cod. )--31. Oholai: Oholi. --32. Jada: Jadai. --33. fuerunt: ( Non habetur in cod. )--35. Ethei: Eththet. --36. Ethei autem: Et Eththet. --39. Helles et Helles: Hellas, et Hellas. --41. autem: ( Deest in cod. )--42. Mesa: Mosa. --43. Taphua: Taphu. --44. Sammai: Semmei. --45. Sammai, Maon; et Maon pater, etc.: Semmei, Maon pater, etc.--46. Epha: Ephra.--Ibid. Mosa: Musa. --47. autem: ( Deest in cod.)--Ibid. Epha: Apha. --51. Hariph: Gader Harib. --52. Sobal: Sobab. --53. Jethreci: Ethrei.--Ibid. et Semathei: ( Desunt in cod. )-- Ibid. Maserei: Masrei.--Ibid. Esthaolitae: Estholitae.
 
 ### CAPUT III.
 
 
-[0944A] {#pl.29.0944a}
+[944A] {#pl.29.944a}
 CAPUT III.
 Vers. 1. Achinoam: Achinoem. --2. Tholmai: Tholmei. --3. Abital, sextum Jethraham: Abitaim, sextum Jetharam. --4. ei: ( Additur in cod. )--5. Simmaa et Sobab, et Nathan; Samma Sobab, Nathan. --7. Eliphalet: Eliphal.--Ibid. Nepheg. Napheg. --8. nec non Elisama et Eliada, et Eliphelet: nec non et Elisama Eliade, et Eliphalet. --9. habueruntque: habuerunt. --11. Ochoziam: Ooziam. --18. Phadaia, Senneser: Phadaias, et Ennaser. --20. Hasabam quoque: Hasabamque. --21. Jeseiae: Esaiae.--Ibid. Sechenias: Secema. --22. filius Secheniae Semeia; cujus filii Hattus et Jegaal et Baria: Filius Secemiae, Semaia; cujus filius Hattus et Jegal, et Baraia.--Ibid. et Sesa: Sesa.--Ibid. sex numero: sex in numero. --24. Eliasub: Elisub.
 
@@ -2293,51 +2292,51 @@ Vers. 1. Achinoam: Achinoem. --2. Tholmai: Tholmei. --3. Abital, sextum Jethraha
 CAPUT IV.
 
 
-[0944B] {#pl.29.0944b}
+[944B] {#pl.29.944b}
 Vers. 1. Sobal ( vers. 2) Raja: Sabal. Reaia.--Ibid. Sobal genuit Jahath: Jabal genuit Jeth.--Ibid. Ahumai et Laad: Ahimai et Jeth. --3. Asalelphuni: Asalephuni. --5. Halaa: Aala. --6. Ahasthari: Esthani.--Ibid. Naara: Naarae. --7. Halaa; Sereth, et Sahar et Ethnan: Aalae; Sereth, Isaar, et Ethaan. --8. Saboba: Sobaba.--Ibid. Aharehel: Aral. --9. Fuit: Jabes fuit: (Additur Jabes.)--12. Tehinna: Thena. --14. Mahonathi: ( Non habetur in cod. )-- Ibid. Ophra. Saraia: Orpha. Saraias. --15. Naham. filii quoque Ela, Cenez, ( vers. 16) Filii quoque Jaleleel: Nahem filius Ela, Cenez quoque filius Jaiel. Filii Jaleleel. --17. Epher: Thepher.--Ibid. Sammai: Thamanhi. --18. Icuthiel patrem Zanoe: Thicuthiel patrem Zano.--Ibid. Bethiae: Ethethiae.--Ibid. Mered: Maret. --20. Rinna: Renna.--Ibid. Jesi: Zesi.--Ibid. et Benzobeth: ( Adduntur in cod. )--21. Judae: Juda. --22. Lahem: Laleem. (Ita habet lectio vetus; sed recentius superscribitur Betleem.)--23. sunt figuli: sunt viri figuli.--Ibid. et in sepibus: et praesepibus. --24. Namuel: Mamuel. --25. filius ejus Masma: ( Adduntur in cod. )--26. ejus: ( Additur in cod. )-- Ibid. Semei filius ejus: ( Adduntur in cod. )--27. autem: ( Deest in cod. )--29. Bala: Ballaa. --30. Horma: Ornan. --31. Bethmarchaboth: Beth-Marchatboth.--Ibid. Hasar: Hasa.--Ibid. Saarim: Saraim. --32. Etam et Aen, Remmon: Methaim et Aen, et Remmon. --34. Mosobab: Masobab.--Ibid. Jemlech: Iemelech. --35. Saraiae: Saraiael. --36. Asaia: ( Ita habebat lectio vetus; modo mutatur in Asael.)-- Ibid. Ismiel et Banaia: Simiel et Beneia. --39. Gador: Dagor. --41. habitaveruntque: habitaverunt. --42. Phaltiam: Phalathiam.--Ibid. filios Jesi: filium Iesiae.
 
 ### CAPUT V.
 
 
-[0944C] {#pl.29.0944c}
+[944C] {#pl.29.944c}
 CAPUT V.
 Vers. 2. qui erat: cum esset.--Ibid. Joseph: ( Additur in cod. )--3. Esron: et ron. --4. Samia filius ejus, Gog: Samaia filius Gog. (Additur vero ejus.)-- Ibid. filius ejus. Micha. etc.: filius Micha, etc.--6. Thelgath-phalnasar: Theglath-phalnasar. --7. ejus: ( Deest in cod.) Ibid. per familias suas: ( Adduntur in cod. )--9. possidebant: possidebat. --11. e regione eorum: ( Ita videtur habuisse lectio vetus; sed modo, ea abrasa, et cognatio eorum legitur.)--Ibid. Selcha: Secha. --12. Sapham: Sepham.--Ibid. Janai: Janaai. --13. Jorai: Jori. --14. Jara: Jaro. --15. princeps: princepes. --17. Juda et in diebus Jeroboam: Judae, et in diebus Jeroboae. --19. Naphis: Naphei. --21. et asinos: asinos.--Ibid. et animas: animas. --22. ad transmigrationem: ad transmigrationem Babilonis. (Additur Babilonis.)--25. Deus: Dominus. --26. Thel-gath-phalnasar: Theglath-phalnasar.--Ibid. Lahela: Alae.--Ibid. et in Habor: et Habor.
 
 ### CAPUT VI.
 
 
-[0945A] {#pl.29.0945a}
+[945A] {#pl.29.945a}
 CAPUT VI.
 Vers. 1. et Merari: Merari. --2. et Oziel: Oziel. --8. et Sadoch: Sadoch. --12. et Sadoch: Sadoch. --17. Lobni: Lobeni. --20. Lobni: Leboni. --21. Joah: Zoha.--Ibid. Zara: Zaari. --23. Abiasaph: Abisaphac. --26. Sophai: Sophei. --27. Eliab filius ejus, Jeroham filius ejus, Elcana filius ejus: Eliab filius ejus, Elcana filius ejus, Jeroham filius ejus. --28. Vasseni, et, etc.: Vasseni, Joel, et, etc.--29. Lobni: Lobeni. --30. Haggia filius ejus, Asaja: Haggi filius ejus, Saia. --34. Jeroham: Eroham. --39. frater: fratris. --40. Basajae; Basiae. --41. Athanai: Athaniae. --42. filii Zamma: ( Adduntur in cod. )--44. fratres: fratris. --49. praeceperat; praecepit.--Ibid. Dei; Domini. --50. autem: ( Deest in cod.) Ibid. Abisue: Abiesu. --58. Esthemo: Esthmo.--Ibid. et Helon: Helon.--Ibid. suburbanis suis. (vers. 59) Asan quoque et Beth-semes: suburbanis. Esan quoque et Meth-semes. --61. de cognatione sua: cognationibus suis. --62. Nephthali et de, etc.: Nephthali et de, etc. ( Additur vero et.)--63. sorte: sortem. --65. ex tribu filiorum Juda, et: ( Adduntur in cod.)--Ibid. suis: ( Non habetur in cod. )--68. Lecmaam: Jemaam.--Ibid. Beth-horon: Bethhron. --69. remmon: remnon. --70. Balaam: Baalam. --73. Anem: Anuem. --74. suis: ( Non habetur in cod. )--75. Asach: Athac. --76. Cariathaim: Cariathiarim. --78. adverso: transverso. --79. Mephaath: Misaat. --80. de: ( Non habetur in cod. )--81. et Hesebon: Hesbon.
 
 ### CAPUT VII.
 
 
-[0945B] {#pl.29.0945b}
+[945B] {#pl.29.945b}
 CAPUT VII.
 Vers. 1. Simeron: Amaron. --3. Izrahia: Ezrahia.--Ibid. Jesia: Jasia. --4. Cumque: Et cum.--Ibid. fortissimi, triginta: fortissimi ad pugnandum triginta. (Adduntur, ad pugnandum.)--5. fratres quoque: fratresque.--Ibid. robustissimi ad, etc.: robustissimi atque ad, etc. 6. Bela et Bechor: Bale et Bocho. --7. Bela: Balae. --8. Bechor: Bochor.--Ibid. Almath: Calmathan.--Ibid. Bechor: Bochor. --10. filii autem Balan: ( Desiderantur in cod.)--Ibid. Aod, et Chanaana, et Zethan: Tahot, et Chanana, et Jotan.--Ibid. Ahisahar: et Ahisahar. --12. Hasim: Asmi. --13. Jeser: Asar.--Ibid. Bala: Balaa. --15. uxorem filiis suis Happhim et Saphan: uxores filii suis Ophim et Sephaim. --16. Sares: Saras. --18. Regina: ( Ita modo legitur, erasa veteri lectione.) Ibid. Virum: ( Ita legebat lectio vetus; modo filium.)--19. Semida; Ahin: Semeida; Anin. --20. Suthala Bared: Suthal, Abaret.--Ibid. Thahath: Thath.--Ibid. Zabad: Zadab. --23. ingressusque: Ingressus.--Ibid. Beria: Beriia. --25. ejus: ( Deest in cod. )--26. Amiud, qui genuit: Amiud genuit. --28. orientem Noran, ac: orientalem Noran. ad.--Ibid. Gazer et filiae ejus, Sichem: Gazen, et filiae ejus Sechem.--Ibid. ad Asa cum filiabus; Aza et filias. --29. Thanath: Thamnath. --30. Jemna: Omna. Ibid. Jessui: Issui. --31. Barsaith: Barzaith. --33. Chamaal, et Asoth: Chamaab, et Asoch. --34. Roaga, et Haba: Goaza, et Jaba. --36. Harnapher: Arrapheth. --38. Jether: Ither.
 
 ### CAPUT VIII.
 
 
-[0945D] {#pl.29.0945d}
+[945D] {#pl.29.945d}
 CAPUT VIII.
 Vers. 1. Asbel: Asbal.--Ibid. Abara tertium. v. 2. Nohaa: Ora tertium, Nahaa. --3. Addar: Addor. --4. Naaman, et Ahoe: Neman, Ahoe. --7. Naaman: Nooman. --8. Saharaim: Saarim. --9. Hodes: Ede.--Ibid. Molehon. v. 10. Jehus: Molchon, Ihebus. --12. Samad: Samaad. --13. Baria: Bara.--Ibid. Aialon: Ahilon. --16. Joha: Joaha. --17. Zabadia: Gabadia. --18. Jobab: Joab. --19. Jacim. Jachim. --21. Baraia: Baraiaith. --24. Aelam et Anathothia:-- Ahilam, et Anathia. (Ita habet vetus lectio; recentius vero, Ahilam et Anania, et Ailam et Ananatothia, inter lineas scribitur. )--26. Otholia: Chotholia. --27. Jeroham: Eoran. --29. Abigabaon, et nomen, etc.: Abi, Gabaon, et Jaihel nomen, etc.--Ibid. Maacha: Macha. --30. Cis, et Baal, et Nadab: Chis, et Baal, et Ner. --31. Zacher, et Macelloth: Zacer et Machelloth. --32. et Macelloth genuit Samaa: Machelloth quoque genuit Samat. --33. Melchi-sua, et Abinadab et Esbaal: Melchisue, et Esbaal, et Abinadab. --35. Tharaa et Ahaz: Thahra, et Achaz. --36. et Ahaz genuit Joada; et Joada genuit Alamath: et Achaz genuit Almoth. --37. Banaa cujus filius fuit Rapha, de quo ortus est Elasa: Baana cujus filius fuit Raphaim, de quo ortus est Sela. --38. Ezricam: Azricam.--Ibid. Obdia, et Hanam: Abadia, Hanam. --39. Jehus: Hus. --40. fueruntque filii: fuerunt filii.
 
 ### CAPUT IX.
 
 
-[0946A] {#pl.29.0946a}
+[946A] {#pl.29.946a}
 CAPUT IX.
 
 
-[0946B] {#pl.29.0946b}
+[946B] {#pl.29.946b}
 Vers. 2. Israel: et Israel. --3. Juda et de, etc.; Juda de, etc. --4. filius Ammiud, filii Amri, filii Omrai: filii Ammiud, filius Semeri, filii Ornai. --6. Jehuel: Jahuel. --8. Jeroham: Hiroam.--Ibid. Mochori: Mochri.--Ibid. filius Saphatiae: Saphatae.--Ibid. Jebaniae: Jabaniae. --10. Jedaia: Jedeba. --12. Adaias: Adias.--Ibid. Phassur, filii Melchiae; et Maasa: Phasor filii Melchiae, et Masaia.--Ibid. Mosollamith: Mosollamoth.--Ibid. Emer: Emeri. --13. Dei Domini. --15. Galal: Gaalal.--Ibid. filii Zechri: filius Zechri. --16. qui: ( Additur in cod. )--17. Accub: Sabuc. --19. Abiasaph: Aliasaph. --20. Eleazari: Eleazar. --21. Mosollamia: Mosollam.--Ibid. tabernaculi; ( Additur in cod. )--22. constituerunt: constituerat. --24. et ad aquilonem: ad aquilonem. --31. Mathathias: Matthias. (Additur in cod. )--33. moborantur, ut, etc.: moborantur ita ut, etc. --35. Jehiel: Jael. --36. et Cis, et Baal: Isbaal. --37. Gedor: Godor. --38. Samaan: Semaan. --39. Melchisua: Melchisue. --40. Jonathan, Merib-baal; et meribbaal: Jonathae, Meribaal; et Meribaal. --41. Micha, Phiton: Micha filii Phithon. (Additur filii.)-- Ibid. Tharaa: Thahara. --42. Alamath, et Azmoth, et Zamri. Zamri autem genuit, etc.: Almath, et Azimoth, et Zaman, et Zaman genuit, etc. --43. vero genuit Banaa: autem genuit Baana.--Ibid. Elasa: Iesa.--Ibid. Asel: Esel. --44. Asel sex filios: Esel sex filios.--Ibid. hi sunt filii Asel: hi filii Esel.
 
 ### CAPUT X.
 
 
-[0946C] {#pl.29.0946c}
+[946C] {#pl.29.946c}
 CAPUT X.
 Vers. 1. viri: filii. --2. Melchisua: Melchisue. --3. Et aggravatum est praelium contra Saul: ( Adduntur in cod.--Ibid. eum sagittarii: eum viri sagittarii. --8. Philisthiim: ( Deest in cod. )--9. caput: caput ejus. --12. cadavera cadaver. --13. etiam: ( Additur in cod. )
 
@@ -2348,14 +2347,14 @@ Vers. 3. ergo: autem. --6. omnis; ( Additur in cod. )--9. proficiebatque; profic
 ### CAPUT XII.
 
 
-[0947A] {#pl.29.0947a}
+[947A] {#pl.29.947a}
 CAPUT XII.
 Vers. 3. Ahiezer: Abizer.--Ibid. Baracha: Barachia. --4. Jeheziel: Jeziel.--Ibid. Jezabad: Jezbad. --5. Eluzai: Luzai. --6. et Jesia: Eiesia.--Ibid. Azareel: Zrael. --8. et de Gaddi: et Gaddi. --9. Obdias: et Obdias. --12. Johanan: et Johanan. --13. Machbanai: Bachanai. --14. militibus: millibus. --17. est: ( Non habetur in cod. )--18 Amasai: Amessiam. --20. et Ednas: ( Desunt in cod. )--31. ex dimidia tribu: ex dimidia parte tribus. --34. mille: mille centum.--Ibid. triginta et septem millia: triginta septem millia. --35. viginti octo: triginta octo. --38. expediti: et expediti.--Ibid. ut constituerent: et constituerunt.
 
 ### CAPUT XIII.
 
 
-[0947B] {#pl.29.0947b}
+[947B] {#pl.29.947b}
 CAPUT XIII.
 Vers. 2. ut congregentur: et congregentur. --5. cunctum Israel: cunctum populum Israel. --8. et in citharis: et citharis. --11. vocavitque: vocavit. --12. Deum tunc temporis: Dominum tunc eo temporis. --13. Gethaei: Cethei.
 
@@ -2366,7 +2365,7 @@ Vers. 2. est regnum suum super: esset regnum super. --4. Samna: Samum. --5. Elis
 ### CAPUT XV.
 
 
-[0947C] {#pl.29.0947c}
+[947C] {#pl.29.947c}
 CAPUT XV.
 Vers. 1. locum: domum. --3. praeparaverat: paraverat. --6. ducenti: centum. --8. Semeias: Semaias. --12. praeparatus: paratus. --15. Dei: ( Non habetur in cod. )--17. Casaiae: Casiae. --18. Ani, Ehab: Ani et Eliab. --20. Banaias: Benejes. --22. Levitarum: ( Non est in cod.)--Ibid. praeerat, ad, etc.: praeerat et ad, etc. --24. Amasai: Amasaia.--Ibid. Jehias: Aias.--Ibid. Arcae: Arcae Dei. --27. etiam indutus erat: indutus erat etiam.
 
@@ -2377,7 +2376,7 @@ Vers. 6. Jahiel: Aziel. --9. ei: ( Deest in cod. )--36. hymnum Deo: hymnus Domin
 ### CAPUT XVII.
 
 
-[0947D] {#pl.29.0947d}
+[947D] {#pl.29.947d}
 CAPUT XVII.
 Vers. 2. Deus: Dominus. --5. eduxi Israel: eduxi filios Israel de terra Aegypti. --10. meo: ( Deest in cod. )--16. Deus, et, etc.: Deus meus, et, etc. --17. Deus: Deus meus. --25. auriculam: aurem. --27. Domine: ( Deest in cod. )
 
@@ -2388,7 +2387,7 @@ Vers. 1. Philisthiim, et: Philisthiim quindecim millia. (Adduntur quindecim mill
 ### CAPUT XIX.
 
 
-[0948A] {#pl.29.0948a}
+[948A] {#pl.29.948a}
 CAPUT XIX.
 Vers. 1. ejus: ( Additur in cod. )--2. pervenissent: venissent. --3. consolarentur: consolentur.--Ibid. venerint: venerunt. --4. David: ( Non habetur in cod. )--6. Soba: Saba. --7. currum, et regem: currum et equum et regem. (Adduntur et equum.)--9. portam civitatis: ( Ita habet lectio vetus; recentior vero civitatem).-- Ibid. ejus; ( Deest in cod. )--13. viriliter: fiducialiter. --17. annuntiatum: nuntiatum.
 
@@ -2399,7 +2398,7 @@ Vers. 4. initum est bellum: initum bellum.--Ibid. Sobochai Husathites, Saphai de
 ### CAPUT XXI.
 
 
-[0948B] {#pl.29.0948b}
+[948B] {#pl.29.948b}
 CAPUT XXI.
 Vers. 3. Joab. Augeat, etc.: Joab, et dixit, Augeat, etc. --5. Davidi: David.--Ibid. inventus est omnis numerus Israel, etc.: inventus omnis Israel numerus, etc.--Ibid. quadringenta: trecenta. --6. Joab: ( Deest in cod. )--7. jussum erat: jusserat. --8. obsecro, aufer: obsecro, Domine, aufer. --9. Davidis: ( Non habetur in cod )--10. ei: ( Nec est in cod. )--12. pestilentiam; aut: pestilentiam; famis aut. --16. proni: et proni. --18. Davidi, ut: David et ut.--Ibid. exstrueretque: exstrueret. (Ita modo legitur, erasa veteri lectione. )--19. ei: ( Additur in cod. )--20. angelum: angelum Domini. --21. veniret: venisset. --22. areae tuae: in area. --23. praebebo: offero. --30. Deum: Dominum.
 
@@ -2410,7 +2409,7 @@ Vers. 2. Dei: Domini --5. autem: ( Deest in cod. )--8. ad me: ( Adduntur in cod.
 ### CAPUT XXIII.
 
 
-[0948C] {#pl.29.0948c}
+[948C] {#pl.29.948c}
 CAPUT XXIII.
 Vers. 3. viginti: triginta. --5. canentes: concinnentes. --8. princeps Jahiel: principes Hieihel. --9. Samei; Salomith et Hosiel: Semei; Salomith et Oziel. --12. Oz el: Eziel. --13. Sanctosanctorum: Sanctasanctorum.--Ibid. adoleret: adolerent. --18. Salomith: Salomith. --19. Jeriau: Jeriaus. --20. Micha primus, Jesia: Melmicha primus, Thesias. --23. Jerimoth: Therimut. --29. et ad lagana: ad lagana.--Ibid. torrendum: ferventem.
 
@@ -2421,11 +2420,11 @@ Vers. 1. Abiu: Abiud. --2. Abiu: Abiud. --3. Ahi-melech: Abimelech. --4. domos s
 ### CAPUT XXV.
 
 
-[0948D] {#pl.29.0948d}
+[948D] {#pl.29.948d}
 CAPUT XXV.
 
 
-[0949A] {#pl.29.0949a}
+[949A] {#pl.29.949a}
 Vers. 1. et Heman: Heman. --3. Jeseias, et Hasabias: Isaias, et Sabias. --4. Bocciau, Mathaniau, Oziel Subuel: Bocciahu, Mathanau, Oziel Sudubiel.--Ibid. Eliatha: Elietha.--Ibid. Romenthi-ezer: Romethieter.--Ibid. Mahasioth: Mazioth. --5. regis: regem. --8. Miseruntque: miserunt. --9. prima: ( Additur in cod.)--Ibid. Secunda Godoliae, ipsi et filiis ejus, et fratribus ejus duodecim: filiis, et fratribus ejus duodecim secunda Godoliae, ipsi et filiis ejus, et fratribus duodecim. --14. Isreela: Israela. --15. Jesaiae: Isaiae. --18. Azareel: Ezrael. --26. Mellothi: Melloth. --29. Geddelthi: Godollathi. --30. Mahazioth: Maziath. --31. Romemthi-ezer: Romathiezer.
 
 ### CAPUT XXVI.
@@ -2435,11 +2434,11 @@ Vers. 1. Coritis: Corintis. --3. Aelam quintus, Jobanan; Ailam quintus Johana. -
 ### CAPUT XXVII.
 
 
-[0949B] {#pl.29.0949b}
+[949B] {#pl.29.949b}
 CAPUT XXVII.
 
 
-[0950A] {#pl.29.0950a}
+[950A] {#pl.29.950a}
 Vers. 3. princeps: principes. --4. Dudia: Dudi.--Ibid. partem: ( Deest in cod. )--8. Samaoth Jezerites: Samoth. --11. Husathites: Husothites. --13. Netophathites: Neophathites. --16. praeerant in Israel: praeerat Israel.--Ibid. dux: ( Additur in cod.)--Ibid. Saphatias: Saphatath. --18. Juda: Jude. --19. Ozriel: Oziel. --20. Phadaiae: Phadiei. --25. regis fuit Azmoth: regis David fuit Azomoth. --27. Semeias: Semaias. --28. Gederites: Gaderites. --29. Saron: Sarona. --30. et super asinos, Iadias Meronathites. ( Vers. 31.) super oves quoque Jaziz Agarenus: super oves quoque Jaziz Agarenus; et super asinos Madias Meronathites. --32. Hachamoni: Hachomoni.
 
 ### CAPUT XXVIII.
@@ -2449,7 +2448,7 @@ Vers. 1. igitur: autem. --5. Dominus: Deus. --8. Domini: ( Non habetur in cod. )
 ### CAPUT XXIX.
 
 
-[0950B] {#pl.29.0950b}
+[950B] {#pl.29.950b}
 CAPUT XXIX.
 Vers. 1. enim: autem. --2. domus Dei: domus Domini Dei.--Ibid. ligna: lignum.--Ibid. et lapides: lapides.--Ibid. omnemque: omnem. --3. domum Dei: domum Domini Dei.--Ibid. praeparavi: paravi. --4. templi. ( Vers. 5.) Et ubicunque: templi. 5. Ubicunque.--Ibid. ubicunque opus est argentum: ubicunque argentum. --6. principum: ( Non habetur in cod. )--8. thesauros: thesaurum.--Ibid. Jahiel; Mihehiel. --10. in aeternum: et in aeternum. --14. dedimus: damus. 19. tua, testimonia: tua, et testimonia. --27. fuerunt: ( Deest in cod.)--Ibid. in Jerusalem annis triginta tribus: in Jerusalem triginta tribus.
 
@@ -2459,11 +2458,11 @@ LIBER SECUNDUS PARALIPOMENON.
 ### CAPUT I.
 
 
-[0949] {#pl.29.0949}
+[949] {#pl.29.949}
 CAPUT I.
 
 
-[0949C] {#pl.29.0949c}
+[949C] {#pl.29.949c}
 Vers. 4. Autem: ( Deest in cod.)--Ibid. praeparaverat: paraverat. --14. sibi; ( Non habetur in cod. )--16. autem: ( Nec habetur in cod.)--Ibid. emebant: coemebant.
 
 ### CAPUT II.
@@ -2474,7 +2473,7 @@ Vers. 4. ut consecrem: et consecrem.--Ibid. solennitatibus Domini: solennitatibu
 CAPUT III.
 
 
-[0949D] {#pl.29.0949d}
+[949D] {#pl.29.949d}
 Vers. 3. cubitos: cubitorum.--Ibid. cubitos: cubitorum. --11. cherubim viginti cubitis extendebantur: cherubim utrisque viginti cubitis tendebantur. --12. ejus: ejusdem. --13. exteriorem: interiorem. --14. cocco: coccino.--Ibid. cherubim: cerufim. (Ita fere semper legit. )--17. Jachin, et quae ad laevam Booz: Jachin, hoc est, firmitas, et quae ad laevam, Booz, hoc est, in robore.
 
 ### CAPUT IV.
@@ -2484,7 +2483,7 @@ Vers. 1. longitudinis: altitudinis.--Ibid. et decem cubitorum altitudinis: ( Des
 ### CAPUT V.
 
 
-[0950C] {#pl.29.0950c}
+[950C] {#pl.29.950c}
 CAPUT V.
 Vers. 1. domus: ( Additur in cod. )--3. itaque ad regem omnes: igitur omnes. --11. adhuc in illo: adhuc illo. --12. cymbalis: et cymbalis. --13. et dicere: et dicerent. --14. ne possent: nec possent.
 
@@ -2495,7 +2494,7 @@ Vers. 3. rex: ( Deest in cod. )--4. quod locutus: quod ore locutus. --7. Domini:
 ### CAPUT VII.
 
 
-[0950D] {#pl.29.0950d}
+[950D] {#pl.29.950d}
 CAPUT VII.
 Vers. 2. templum Domini. Sed, etc.: templum. Sed, etc. --3. in saeculum: in aeternum. --7. adipes: adipem. --16. cor meum ibi: ero ibi. --18. qui non sit: qui sit. --19. dereliqueritis: reliqueritis.
 
@@ -2503,7 +2502,7 @@ Vers. 2. templum Domini. Sed, etc.: templum. Sed, etc. --3. in saeculum: in aete
 CAPUT VIII.
 
 
-[0951A] {#pl.29.0951a}
+[951A] {#pl.29.951a}
 Vers. 6. quaecunque: quae. --7. et Amorrhaeis: Amorrhaeis. --10. regis: ( Non habetur in cod. )--11. rex: ( Nec habetur in cod.)--Ibid. est in eam: est eam. --14. in divisionibus suis: juxta dispositiones suas. --17. Asiongaber: Gesion.--Ibid. quae: quod. --18. manus: manum.--Ibid. abierunt: venerunt.--Ibid. attulerunt: tulerunt.
 
 ### CAPUT IX.
@@ -2513,7 +2512,7 @@ Vers. 2. quod non perspicuum ei fecerit: quod ei non perspicuum fecerit. --4. et
 ### CAPUT X.
 
 
-[0951B] {#pl.29.0951b}
+[951B] {#pl.29.951b}
 CAPUT X.
 Vers. 1. constituerent: constitueret. --10. ut: ( Deest in cod.)--Ibid. ei: ( Non habetur in cod. )--11. caedam vos scorpionibus: caedam scorpionibus. --13. dura: dure. --14. Ego vero caedam: Ego caedam. --15. Dei: Domini.--Ibid. Silonitis: Selonitis. --18. misitque rex Roboam Aduram: misitque Roboam Uriam.
 
@@ -2524,7 +2523,7 @@ Vers. 1. centum: in centum.--Ibid. millia: millibus.--Ibid. ad se regnum: ad reg
 ### CAPUT XII.
 
 
-[0951C] {#pl.29.0951c}
+[951C] {#pl.29.951c}
 CAPUT XII.
 Vers. 2. Sesac: Sasac. --4. Juda: Juda et Beniamin: ( Additur Beniamin.)--5. Sesac: Sasac.--Ibid. Haec dicit Dominus: ( Adduntur in cod.)--Ibid. et 7 et 9. Sesac: Sasac.--Ibid. ab Jerusalem: ( Deest in cod. )--10. rex aeneos: rex Roboam aeneos: (Additur Roboam.)--11. referebant eos ad, etc.: referebant ad, etc. --12. siquidem in, etc.: siquidem et in, etc. --13. autem: quoque.
 
@@ -2535,7 +2534,7 @@ Vers. 2. Michaia: Maacha.--Ibid. filia Uriel de Gabaa: ( Non habentur in cod. )-
 ### CAPUT XIV.
 
 
-[0951D] {#pl.29.0951d}
+[951D] {#pl.29.951d}
 CAPUT XIV.
 Vers. 9. trecentis: trecenta millia. --10. ei: ( Deest in cod. )--12. Aethiopes: Aethiopas. --14. urbes: ( Ita modo superscribitur, erasa veteri lectione, quae videtur habuisse turbas.)--15. in Jerusalem: Jerusalem. (in additur in cod. )
 
@@ -2543,7 +2542,7 @@ Vers. 9. trecentis: trecenta millia. --10. ei: ( Deest in cod. )--12. Aethiopes:
 CAPUT XV.
 
 
-[0952A] {#pl.29.0952a}
+[952A] {#pl.29.952a}
 Vers. 1. Dei: Domini. --2. dereliqueritis eum: dereliqueritis. --4. reversi: ( Additur in cod.)--Ibid. reperient eum: reperient. --10. in Jerusalem: Jerusalem. --15. voluntate quaesierunt: voluntate sua quaesierunt. --16. Maacham: Maacha.--Ibid. in luco: in loco. --18. Eaque: Ea.--Ibid. intulit: tulit.
 
 ### CAPUT XVI.
@@ -2554,7 +2553,7 @@ Vers. 1. autem: ( Deest in cod.)--Ibid. de regno: regno. --2. autem: ergo. --3. 
 CAPUT XVII.
 
 
-[0952B] {#pl.29.0952b}
+[952B] {#pl.29.952b}
 Vers. 1: ejus: ( Non est in cod. )--2. Juda: Judae.--Ibid. quas coeperat Asa: ( Adduntur in cod. )--3. primis, et non: primis, et novissimis, et non. --7. Ben-hail: Beneil. --8. Adoniamque: Adoniam.--Ibid. et Thob-adoniam: Adon.--Ibid. Joram: Zoram. --9. populum: ( Deest in cod. )--11. sed et Philisthaei: sed Philisthaei. --14. iste numerus: iste est numerus.--Ibid. robustissimi viri: robustissimorum. --15. hunc: istum vero. --16. illum: istum.--Ibid. Zechri: Jechri.--Ibid. virorum: ( Non habetur in cod. )--18. Jozabad: Zoiabad. --19. in universo: et in universo.
 
 ### CAPUT XVIII.
@@ -2564,21 +2563,21 @@ Vers. 2. persuasitque: persuasit. --4. Dixit: Dixitque.--Ibid. obsecro: etiam. -
 ### CAPUT XIX.
 
 
-[0952C] {#pl.29.0952c}
+[952C] {#pl.29.952c}
 CAPUT XIX.
 Vers. 1. in domum: domum. --3. requireres Dominum Deum patrum tuorum: requireres Deum. --7. enim: ( Deest in cod. )--8. et Sacerdotes: Sacerdotes.--Ibid. ejus: suis. --10. Dominum et ne veniat: Deum et veniat.--Ibid. super vestros: super fratres vestros.--Ibid. agentes: agetis et. --11. vester: ( Additur in cod.)--Ibid. bonis: bono.
 
 ### CAPUT XX.
 
 
-[0952D] {#pl.29.0952d}
+[952D] {#pl.29.952d}
 CAPUT XX.
 Vers. 1. Ammonitis: Ammanitis. --2. Asason: Ason. --4. deprecandum Dominum: precandum Deum.--Ibid. eum: Deum. --6. regnis: regibus.--Ibid. potest: poterit. --7. omnes: ( Additur in cod. )--10. transirent.--14. Jahaziel: Jaziel.--Ibid. Banaiae: Benaiae. --15. Josaphat: o Josaphat. --16. sis: sus. --17. egrediemini: egredimini. --20. Thecua: Thecuae.--Ibid. viri: ( Deest in cod. )--21. eum: Dominum. --24. Juda: Judas.--Ibid. spelucam: speculam. --26. quoniam: ( Non habetur in cod.)--Ibid. illum: ( Additur in cod.)--Ibid. Vallis: Vallem. --27. et Josaphat ante eos in Jerusalem: ( Adduntur in cod. )--28. in Jerusalem: Jerusalem. --31. et nomen. nomen.--Ibid. Selahi: Salathi. --34. in libros: in librum.--Ibid. Israel: ( Ita videtur habuisse lectio vetus; modo Juda legitur. )--36. feceruntque: fecerunt.
 
 ### CAPUT XXI.
 
 
-[0953A] {#pl.29.0953a}
+[953A] {#pl.29.953a}
 CAPUT XXI.
 Vers. 2. Azariam. ( Deest in cod.)--Ibid. Jahiel: Hiehiel. --3. deditque eis: dedit eis.--Ibid. in: ( Additur in cod. )--4. autem: ergo. --8. illis: illius. --15. tui: ( Deest in cod. )--17. ei. ( Additur in cod. )--19. in: ( Additur in cod. )
 
@@ -2590,7 +2589,7 @@ Vers. 1. regnavitque: regnavit autem. --2. et nomen: nomen.--Ibid. Athalia: Otho
 CAPUT XXIII.
 
 
-[0953B] {#pl.29.0953b}
+[953B] {#pl.29.953b}
 Vers. 1. Joiada: Joiade pontifex.--Ibid. Jeroham: Jheroham.--Ibid. Adaiae: Adeiae.--Ibid. Zechri: Jechri. --3. Dei: Domini.--Ibid. Joiada: Joiade. --4. ergo: ( Deest in cod. )--5. ad portam: in porta. --8. omnia: ( Deest in cod.)--Ibid. qui impleverant: qui jam impleverant.--Ibid. et egressi erant: et egressuri erant. --11. et testimonium: ( Non habentur in cod.)--Ibid. sunt ei: sunt. --14. Egressus autem: egressus est autem. --17. aras: aram. --18. Domini, sub: Domini, et sub.
 
 ### CAPUT XXIV.
@@ -2600,14 +2599,14 @@ Vers. 5. Israel: ( Non habetur in cod.)--Ibid. nostri: vestri.--Ibid. egere: ege
 ### CAPUT XXV.
 
 
-[0953C] {#pl.29.0953c}
+[953C] {#pl.29.953c}
 CAPUT XXV.
 Vers. 1. Joiadan: Joaden. --4. suis: ( Deest in cod. )--5. sursum: sursumque. --6. centum millia: centum viginti millia.--Ibid. centum talentis: centum millia talentis. --8. Deus: Dominus.--Ibid. et adjuvare: adjuvare.--Ibid. convertere: vertere. --9. talentis quae: talentis argenti quae. --10. itaque: autem.--Ibid. ad eum: ( Deest in cod. )--13. usque ad Beth-horon: usque Beth-horon. --14. vero: autem. --16. Deus: Dominus.--Ibid. quia: qui et.--Ibid. et insuper: insuper et. --17. veni: et veni. --18. At ille. ( Desunt in cod.)--Ibid. remisit nuntios, dicens: remisitque Joas rex Israel ad Amasiam regem Juda, dicens. --24. Obededom: Obedon.--Ibid. in Samariam: in Samariam. (Additur vero in.)--25. Joachaz: Achaz. --26. autem: vero. --27. fugisset in Lachis: fuisset Lachis.
 
 ### CAPUT XXVI.
 
 
-[0953D] {#pl.29.0953d}
+[953D] {#pl.29.953d}
 CAPUT XXVI.
 Vers 1. Juda. ( Additur in cod. )--5. Dominum: Deum.--Ibid. Dominum: Deum. --7. et adjuvit eum Deus contra Philisthiim: ( Adduntur, et Dominus legitur.)--Ibid. Arabes: Arabas.--Ibid. Gurbaal: Gurba.--Ibid. Ammonitas: Ammanitas. --8. Appendebantque Ammonitae: pendebantque Ammanitae. --9. aedificavitque: aedificavit quoque.--Ibid. super: ( Non habetur in cod. )--11. Jehiel: Jeel.--Ibid. Maasiaeque: Maasiae quoque. --13. septem: octo. --19. iratusque Ozias: Iratusque est Ozias. --20. eo; ( Deest in cod. )--21. rex. ( Nec est in cod. ).
 
@@ -2615,7 +2614,7 @@ Vers 1. Juda. ( Additur in cod. )--5. Dominum: Deum.--Ibid. Dominum: Deum. --7. 
 CAPUT XXVII.
 
 
-[0954A] {#pl.29.0954a}
+[954A] {#pl.29.954a}
 Vers. 2. omnia quae: omne quod. --9. Joatham: ( Non est in cod. ).
 
 ### CAPUT XXVIII.
@@ -2625,35 +2624,35 @@ Vers. 1. Viginti annorum: viginti quinque annorum. --4. et thymiama: thymiama. -
 ### CAPUT XXIX.
 
 
-[0954B] {#pl.29.0954b}
+[954B] {#pl.29.954b}
 CAPUT XXIX.
 Vers. 6. patres nostri: patres vestri. --9. filii nostri: et filii nostri.--Ibid. ductae: ( Non habetur in cod. )--10. avertet: auferat. --11. colatisque: colatis.--Ibid. ei: ( Non habetur in cod. )--12. Mahath filius Amasai: Maha filius Amasiae.--Ibid. Abdi, et Azarias filius Jalaleel: Abdai et Azarias filius Jaileel.--Ibid. autem: ( Non est in cod.)--Ibid. Joah filius Zemma, et Eden filius Joah: Joia filius Semma, et En filius Joaa. --14. Oziel: Oziel hi fuerunt quatuordecim. --15. congregaveruntque: congregaverunt.--Ibid. ingressi sunt juxta: ingressi juxta. --17. autem: que.--Ibid. prima: ( Additur in cod.)--Ibid. expiaveruntque: expiaverunt. --18. sunt: ( Non habetur in cod. )--20. Ezechias rex adunavit omnes principes civitatis, et ascendit in domum Domini: Ezechias rex ascendit in domum Domini, et adunavit omnes principes civitatis. --21. et arietes: arietes.--Ibid. dixitque: dixit quoque. --22. immolaveruntque: immolaverunt. --23. imposueruntque: posueruntque. --24. coram: ( Deest in cod. )--25. manum: manus. --27. laudes: laudare.--30. sermonibus: de sermonibus.--Ibid. incurvato: curvato. --31. etiam: ( Non est in cod. )--34. quippe: quoque.
 
 ### CAPUT XXX.
 
 
-[0954C] {#pl.29.0954c}
+[954C] {#pl.29.954c}
 CAPUT XXX.
 Vers. 1. et: ut. --2. et principum, et universi: et universorum principum universi. --3. occurrerant: occurrerant. (Ad. n, signum pluralis numeri.)--Ibid. fuerat: erat. --6. et Isaac: Isaac. --10. Manasse usque ad Zabulon: Manassem usque Zabulon. --12. ut facerent: et facerent. --18. pro eis. ( Desunt in cod. )--22. pacificorum. ( Ita habebat lectio vetus; modo pacificas legitur.)--Ibid. et laudantes Dominum Deum patrum suorum: ( Adduntur in cod. )--23. etiam: ( Non habetur in cod.)--Ibid. et: ( Deest in cod. )--25. omnis turba: est omnis terra.
 
 ### CAPUT XXXI.
 
 
-[0954D] {#pl.29.0954d}
+[954D] {#pl.29.954d}
 CAPUT XXXI.
 Vers. 1. et de Ephraim: de Ephraim. --2. autem: vero.--Ibid. videlicet: ( Non habetur in cod.)--Ibid. et confiterentur: ei confiterentur. --4. Jerusalem: in Jerusalem.--Ibid. ut possent: et possint. --5. decimas obtulerunt. ( vers. 6) sed et filii Israel et Juda qui habitabant in urbibus Juda obtulerunt: ( Adduntur. )--10. et remanserunt: remanseruntque. --12. intulerunt: tulerunt. --13. Jahiel: Eihel.--Ibid. Jerimoth, Jozabad quoque; et Eliel, et Jesmachias: Erimoth, Joabad quoque, et Zehel et Thesmachias. --13. Dei: Domini. --15. Semeias Amarias: Sameias Samarias.--Ibid. suis. ( Deest in cod. )--16. conducebat: conducebant. --19. et Levitis: Levitis. --20. in omni Juda; in domo Juda. --21. Deum: Dominum Deum.
 
 ### CAPUT XXXII.
 
 
-[0955A] {#pl.29.0955a}
+[955A] {#pl.29.955a}
 CAPUT XXXII.
 Vers. 1. post quae et hujuscemodi: et post hujuscemodi.--Ibid. et ingressus: ingressus. --3. qui erant: quae erant. --5. instauravitque: instauravit. --7. nec paveatis: ne paveatis. --8. enim. ( Non est in cod.)--Ibid. Deus: ( Desideratur in cod. )--10. habentes: habetis. --11. decepit: decipit.--Ibid. de manu regis Assyriorum?; de manu mea, --14. ut possit; ut posset. --15. regionum; regnorum.--Ibid. de manu mea: de hac manu. --17. scripsit plenas blasphemiae: misit plenas blasphemia.--Ibid. populum suum: populos suos. --18. personabat: personabant.--Ibid. eos: ( Additur in cod. ) 19. Israel: Jerusalem. --22. regis Assyriorum: ( Desunt in cod. )--27. et auri et lapidis: auri lapidis. --28. caulasque pecorum: caulas quoque pecoribus. --29. sibi: ( Deest in cod. )--30. fontem: ( Non habetur in cod.)--Ibid. Gihon: Geon.
 
 ### CAPUT XXXIII.
 
 
-[0955B] {#pl.29.0955b}
+[955B] {#pl.29.955b}
 CAPUT XXXIII.
 Vers. 5. autem: que.-- 6. transireque: transire quoque. --7. et in Jerusalem: in Jerusalem. --8. movere: moveri. --11. in Babylonem: Babylonem. --12. coangustatus: angustatus. --13. ipse esset: ipse est. --14. Gihon: Geon.--Ibid. per circuitum: ( Desunt in cod.) Ibid. Ophel: Aophel. --16. praecepitque: praecepit. --18. gestorum: sermonum.--Ibid. Deum: Dominum. --21. Amon: ( Non habetur in cod. )--23. Domini: Dei.
 
@@ -2664,14 +2663,14 @@ Vers. 2. non: nec. --3. Jerusalem ab, etc.: Jerusalem usque ab, etc. --4. Baalim
 ### CAPUT XXXV.
 
 
-[0956A] {#pl.29.0956a}
+[956A] {#pl.29.956a}
 CAPUT XXXV.
 Vers. 1. in Jerusalem: ( Non habentur in cod. )--3. arcam: arcam Domini. --5. Et: ( Deest in cod. )--7. triginta millia: viginti millia. --8. populo: templo.--Ibid. Jahiel: Jeiel.--Ibid. commixtim: mixtim. --9. et Semeias: Semeias.--Ibid. Jehiel, et Josabad: Jahiel, et Jozabad. --11. Phase asperseruntque: Phase Domino asperserunt. --12. in libro: in lege. --13. quod in lege: quod lege. --18. Judae: Juda.--Ibid. in Jerusalem: Jerusalem. --20. processit: praecessit. --21. tibi est rex: tibi rex.
 
 ### CAPUT XXXVI.
 
 
-[0956B] {#pl.29.0956b}
+[956B] {#pl.29.956b}
 CAPUT XXXVI.
 Vers. 2. Joachaz: ( Non habetur in cod. )--3. in Jerusalem: Jerusalem. --8. regum: ( Additur in cod.)--Ibid. regnavit autem: regnavitque. --9. regnavit: ( Deest in cod. )--10. patruum: fratrem. --12. in oculis: in conspectu.--Ibid. Domini: Dei. --17. enim: ( Deest in cod.)--Ibid. nec decrepiti: ne decrepiti.--Ibid. in manibus: manibus. --19. destruxeruntque: destruxerunt. --21. Ut compleretur: Et compleretur. --22. Domini: ( Deest in cod.) Ibid. fuerat: est.
 Oratio Manasse regis Juda, cum captus teneretur in Babylone: ( Non habetur in exemplari Gothico. )
@@ -2680,13 +2679,13 @@ Oratio Manasse regis Juda, cum captus teneretur in Babylone: ( Non habetur in ex
 ESDRAE LIBER PRIMUS.
 
 
-[0955] {#pl.29.0955}
+[955] {#pl.29.955}
 Hieronymi praefatio ad Dominionem et Rogatianum: ( Habetur in cod.)--Lin. 6. difficultatis: facultatis.
 
 ### CAPUT I.
 
 
-[0955C] {#pl.29.0955c}
+[955C] {#pl.29.955c}
 CAPUT I.
 Vers. 1. Jeremiae: Jeremiae prophetae. --3. in Jerusalem: Jerusalem.--Ibid. quae est in Judaea, et aedificet domum Domini Dei Israel, ipse est Deus qui est in Jerusalem: ( Desunt in cod. )--4. Dei: Domini. --5. Juda et Ben-iamin: Judea de Beniamin.--Ibid. ascenderet: ascenderent. --6. et jumentis: in jumentis. --7. Domini: ( Deest in cod. ).
 
@@ -2697,7 +2696,7 @@ Vers. 2. Jesua: Jesu.--Ibid. Rahelaia: Relata. --4. Sephatia: Sephetia. --5. sep
 ### CAPUT III.
 
 
-[0956C] {#pl.29.0956c}
+[956C] {#pl.29.956c}
 CAPUT III.
 Vers. 3. Dei: ( Deest in cod. )--5. Domino: Deo. --9. stetitque: fecit quoque.--Ibid. in templo: templo.--Ibid. et filii: filii. --12. etiam: ( Deest in cod. )
 
@@ -2708,14 +2707,14 @@ Vers. 2. immolavimus: immolamus. --3. dixit eis: dixit.--Ibid. Deo nostro: Domin
 ### CAPUT V.
 
 
-[0956D] {#pl.29.0956d}
+[956D] {#pl.29.956d}
 CAPUT V.
 Vers. 2. Dei: Domini. --3. autem: ( Deest in cod.)--Ibid. Thathanai: Tantannai.--Ibid. muros ejus: muros hos. --6. Thathanai: Thannai. --7. sic: ( Deest in cod. )--8. opusque illud: opus illud. --9. hos: ( Deest in cod. )--10. scripsimusque nomina eorum virorum: quae scripsimus nomina virorum. --11. sermonem: sermone. --12. tradidit: et tradidit. --14. Dei; ( Deest in cod. )--17. fuerit: sit.
 
 ### CAPUT VI.
 
 
-[0957A] {#pl.29.0957a}
+[957A] {#pl.29.957a}
 CAPUT VI.
 Vers. 2. Ecbatanis: Athanis.--Ibid. Medena: Madena. --3. Dei aedificaretur quae est in Jerusalem, in loco, etc.: in Jerusalem Dei aedificetur, quae est, in loco, etc.--5. in Jerusalem: Jerusalem. --6. Sthar-bulanai: Sthar-Buzanai.--Ibid. ab illis: ab eis. --7. ut: ( Deest in cod.)--Ibid. loco suo: loco sancto suo. --12. Dei: ( Deest in cod. )--13. Thathanai: ( Additur illud Tha.)--14. Deo: Domino Deo.--Ibid. Artaxerxe: ( Deest in cod.)--Ibid. Persarum: Persarum et Artaxerxes. --19. Israel: ( Deest in cod. )--20. quasi unus: quasi vir unus. (Additur vir litteris vetustis. )--21. omnes qui se separaverant: omnis qui separaverat.
 
@@ -2726,18 +2725,18 @@ Vers. 4. Zarahiae: Zaraiae. --9. die mensis quinti: mensis quinti. --10. autem: 
 ### CAPUT VIII.
 
 
-[0957B] {#pl.29.0957b}
+[957B] {#pl.29.957b}
 CAPUT VIII.
 Vers. 4. Phahath: Fet. --5. Ezechiel: Jheziel. --6. De filiis Adan, Abed filius Jonathan; et cum eo quinquaginta viri: ( Desunt in cod. )--7. Alam, Isaias filius Athaliae: Elam, Jasaias filius Nathaliae. --8. Saphariae: Saphaziae. --9. Jahiel: Hiehiel. --10. filius: filii. --12. Azgad: Ezeath. --13. Jehiel: Jhehiel. --15. Ahava: Ahavaa. --16. Semeiam, et Elnathan, et Jarib: Semeam, et Elnatham, et Jaribus.--Ibid. Joiarib: Joaribus. --17. Eddo: Eldon.--Ibid. Dei nostri: Domini. --19. fratresque ejus: fratres ejus. --21. ibi: ( Deest in cod.)--Ibid. Ahava: Ahavaa. --23. Deum: Dominum Deum. --24. et Hasabiam; Hasabiam. --26. auri: et auri. --27. crateres: crateras. --29. appendatis coram, etc.: appendatis ea coram. etc.-- Ibid. in thesaurum: et thesaurum. --31. Ahava: Ahavaa.--Ibid. manus Dei; manus Domini Dei. --33. Meremoth; Remoth.--Ibid. Jozabed: Jozadech. --35. populo: ( Deest in cod. )--36. qui erant de conspectu regis: ( Deest in cod. ).
 
 ### CAPUT IX.
 
 
-[0957C] {#pl.29.0957c}
+[957C] {#pl.29.957c}
 CAPUT IX.
 
 
-[0958A] {#pl.29.0958a}
+[958A] {#pl.29.958a}
 Vers. 1. Ammonitarum: Ammanita. --2. transgressione: transmigratione. --3. barbae: barbam. --4. autem: ergo. --5. meum: ( Deest in cod. )--6. nostrum: ( Deest in cod. )--7. graviter: granditer.--Ibid. et in gladium et in captivitatem et in rapinam et in confusionem vultus, sicut et die hac: ( Desunt in cod. )--8. daretur nobis pax: daretur pax. --9. domum Dei: nomen Dei.--Ibid. ut daret: et daret. --14. ad salutem: et salutem. --15. Deus Israel justus es tu: Deus noster justus tu.--Ibid. stari: stare.
 
 ### CAPUT X.
@@ -2747,25 +2746,25 @@ Vers. 1. Deum: eum.--Ibid. est: ( Deest in cod.)--Ibid. et puerorum: puerorum.--
 ### LIBER NEHEMIAE,
 
 
-[0958C] {#pl.29.0958c}
+[958C] {#pl.29.958c}
 LIBER NEHEMIAE,
 
 
-[0957] {#pl.29.0957}
+[957] {#pl.29.957}
 Qui et Esdrae secundus dicitur.
 
 ### CAPUT I.
 CAPUT I.
 
 
-[0957C] {#pl.29.0957c}
+[957C] {#pl.29.957c.2}
 Vers. 2. Juda: ex Juda. --3. et derelicti: et qui derelicti. --4. diebus multis: diebus tribus. --6. fiant aures tuae auscultantes: fiat auris tua auscultans. --7. tuum: ( Deest in cod.)--Ibid. famulo: servo. --8. servo: famulo.--Ibid. cum transgressi: cumque transgressi.--Ibid. ego: et ego.--Ibid. in populos: in populis. --9. praecepta: mandata.--Ibid. abducti: adducti.--Ibid. reducam: inducam vos. --11. enim: autem.
 
 ### CAPUT II.
 CAPUT II.
 
 
-[0957D] {#pl.29.0957d}
+[957D] {#pl.29.957d}
 Vers. 2. tristis est cum, etc.: tristis cum, etc.--Ibid. nescio quod in corde tuo est: in corde tuo nescio quid est. --6. constitui ei: constituit mihi. --8. ut tegere: et tegere.--Ibid. templi: ( Deest in cod.)--Ibid. muros: muri.--Ibid. domum quam: domum in quam. --12. et non indicavi: et indicavi. --13. nocte: per noctem. --14. et ad aquae: et aquae. --16. nesciebant: nesciebat.--Ibid. ego: ( Deest in cod.)--Ibid. loci: locorum. --18. locutus esset: locutus est. --20. vobis: vobiscum.
 
 ### CAPUT III.
@@ -2775,14 +2774,14 @@ Vers. 1. gregis: regis. --2. Zacchur: Zecchur. --3. Asnaa: Asannaa. --4. juxta e
 ### CAPUT IV.
 
 
-[0958D] {#pl.29.0958d}
+[958D] {#pl.29.958d}
 CAPUT IV.
 Vers. 2. lapides de acervis pulveris: lapidibus pulveris.--Ibid. qui: ( Ita habebat lectio vetus; modo cum superscribitur. )--5. et peccatum eorum: ( Desunt in cod. )--6. ad operandum: ad aedificandum. --7. muri: ( Non habetur in cod. )--8. sunt; ( Deest in cod.)--Ibid. molirentur: molierunt. --10. portantis; operantis. --12. ex omnibus; et omnibus. --13. statui: et statui. --14. Et perspexi: perspexi.--Ibid. et magistratus: et ad magistratus.--Ibid. vestris, et uxoribus: ( Non exstant in cod. vestris et.)-- Ibid. domibus vestris: ( Deest in cod. vestris.)--16. faciebat: faciebant. --21. faciamus: faciemus.
 
 ### CAPUT V.
 
 
-[0959A] {#pl.29.0959a}
+[959A] {#pl.29.959a}
 CAPUT V.
 Vers. 5. et sicut: sicut. --7. mecum: ( Deest in cod. )--8. vendetis fratres vestros et redimemus: vendite fratres nostros et ememus. --9. quare: vere. --11. et vineas suas et oliveta: vineas suas, oliveta. --12. reddemus: reddimus.--Ibid. quaeremus: quaerimus. --14. rex: ( Deest in cod. )
 
@@ -2793,14 +2792,14 @@ Vers. 1. Sanaballat: Sanabellath: (Et ita fere semper.)--Ibid. posueram: imposue
 ### CAPUT VII.
 
 
-[0959B] {#pl.29.0959b}
+[959B] {#pl.29.959b}
 CAPUT VII.
 Vers. 2. Hanani: Haneni.--Ibid. de Jerusalem: Jerusalem.--Ibid. ipse enim quasi: ipse enim erat quasi. --7. Josue, Nehemias, Azarias, Raamias, Nahamani: Jhesue, Neemia, Azaria, Raamia, Nahamin. --8. duo millia: mille. --9. Saphatia: Saphatiae. --11. Phahath: Pheth. --19. Beguai: Badgovi. --26. filii: viri. --28. Beth-azmoth: Beth-amoth. --29. Beroth: Beloth. --30. Geba: Gabaa. --34. alterius: ( Deest in cod. )--37. viginti: ( Non habetur in cod. )--39. Sacerdotes: ( Nec habetur in cod.)--Ibid. Idaia in domo Jesua: Adaia in domo Josua. --43. Levitae: ( Deest in cod.)--Ibid. et Cedmiel filiorum Oduiae, Septuaginta quatuor: et Cadmiel filiorum Daia Septuaginta tria. --45. Ater: Er.--Ibid. triginta: quinquaginta. --46. Soha, filii Hasupha: Osa, filii Aspha. --47. Phadon: Phado. --48. Selmai: Selmon. --49. Gaher. ( vers. 50) filii Raaia: Guer, filii Raia. --50. Necoda: Necuda. --51. Gezem: Gazem.--Ibid. Phasea: Phasca. --53. Bacbuc: Bethbuc. --54. Mahida: Meida --56. Nasia: Nesia. --57. Pharida: Pherida. --58. Jahala, filii Darcon: Jacchala, filii Dercon. --59. Sabaim: Abaim. --61. Thelmela, Thelhaarsa: Thelmelath, Thelassar. --62. quadraginta duo: quinquaginta duo. --63. Habia filii Accos: Obia, filii Acchor. --65. staret: surgeret. --67. qui erant: ( Desunt in cod. )--68. Equi eorum, septingenti triginta sex; muli eorum ducenti quadraginta quinque: ( Desunt in cod. )--69. eorum: ( Non habetur in cod. )--70. Huic versiculo praemittuntur in edito sequentia verba, Hucusque refertur quid in commentario scriptum fuerit: exin Nehemiae historia texitur. ( Non habentur in cod. )--70. Athersatha: Atharsatha.--Ibid. triginta: ( In cod. haec duo signa habentur, XX.)--71. mnas: minas. --72. mnas: minas.--Ibid. et tunicas: tunicas. --73. in civitatibus suis: in civitatibus.
 
 ### CAPUT VIII.
 
 
-[0959D] {#pl.29.0959d}
+[959D] {#pl.29.959d}
 CAPUT VIII.
 Vers. 1. erant: ( Deest in cod. )--4. Mathathias, et Semeias, et Ania, et Uria: Mathathias et Sema, et Anania, et Aaria.--Ibid. Hasbadana: Asepdana. --6. voce magna: magno. --7. Bani et Serebia: Baani et Sereba.--Ibid. Odia, Maasia. Maasa.--Ibid. Hanan, Phalaia, Levitae: Danam, Phalaia, et Levitae. --8. aperte: apposuit. --9. et scriba et Levitae: scriba et legerunt. --10. his qui non praeparaverunt: ei qui non praeparavit.
 
@@ -2811,57 +2810,57 @@ Vers. 1. et in saccis: et saccis. --4. surrexerunt: surrexit.--Ibid. Bani: Baani
 ### CAPUT X.
 
 
-[0960A] {#pl.29.0960a}
+[960A] {#pl.29.960a}
 CAPUT X.
 Vers. 3. Amarias, Melchias: Amaria, Melchia. --5. Harem. Merimuth: Amer, Mermuth. --8. Maazia, Belgai: Mazia, Belga. --9. Azaniae: Azariae.--Ibid. Henadad: Edendada. --10. Sebenia: Secenia.--Ibid. Odaia; Odedia. --13. Odaia: Odia. --14. Pharos, Phahath: Pheros Pheth.--Ibid. Zethu: Zeddu. --15. Bonni: Bonnin. --16. Adonia, Begoai: Odonia, Behoai. --18. Odaia: Odovia. --19. Hareph: Ares. --20. Megphias: Necphia. --22. Pheltia: Pheletia.--Ibid. Anaia: Ania. --24. Phalea, Sobec; Phalean, Sobee. --25. Rehum, Maasia. ( vers. 26) Echaia: Rehum, Asebna, Math-sia, Ethaia. --27. Haran: Haren. --28. omnes qui poterant: omnis qui poterat. --30. et ut non: et non. --32. statuemus: statuimus.--Ibid. domus Dei nostri, ad, etc.: domus Domini Dei nostri, et ad, etc. --34. populum ut inferrentur: populos ut inferremus.--Ibid. a temporibus: temporibus. --35. et ut afferremus: ut afferremus. --36. ministrant: ministrabant. --38. in domo: ( Deest in cod.) Ibid. in domo: ( Nec est in cod. )--39. dimittemus: dimittimus.
 
 ### CAPUT XI.
 
 
-[0960B] {#pl.29.0960b}
+[960B] {#pl.29.960b}
 CAPUT XI.
 Vers. 1. plebs: sors.--Ibid. novem vero partes in civitatibus: ( Non habentur in cod. )--3. autem: Non habetur in cod. )--4. de filiis: ( Nec habentur in cod. )--5. Maasia: Amasia.--Ibid. Silonitis: Salomites. --6. omnes hi filii: omnes filii.--Ibid. novem: octo. --7. Colaia: Coloia.--Ibid. Masia, filius Etheel, filius Isaia, ( vers. 8) et post eum Gebbai: Amasia, filius Setheel, filius Isai et post eum Gabbai. --9. Judas: Juda. --11. Meraioth, filius Achitob: Maraioth, filius Achitub. --12. Phelelia: Phelia. --13. Amassai filius Azreel: Amassa filius Azriel. --15. Semeia filius, Hasub, filius Azaricam: Secema filius Asob, filius Azricam. --16. omnia: ( Deest in cod. )--17. Mathania: Mathanai.--Ibid. Zebedei: Zebdei.--Ibid. princeps: principes.--Ibid. ad confitendum: confitendum.--Ibid. Becbecia: Bececia.--Ibid. ejus, et Abda filius Samua, filius Galal: suis, et Abdia filius Sammua, filius Galalal. --19. Acub: Accob. --20. unusquisque: ( Deest in cod. )--21. Ophel: obel.--Ibid. Siaha: Siaca. --22. De filiis Asaph cantores: filius Asaph cantoris. --24. Phathahia filius Mesebel de filiis Zara: Phatahia filius Mesezebel de filiis Zera. --26. Jesue: Jhesue. --29. in Remmon: in Aim Remon.--Ibid. Saraa: Sara. --30. Zanoa: Zonoa.--Ibid. et in filiabus: et filiabus. --31. Mechmas: Machmas.--Ibid. Hai, et Beth-hel: Asa Beth-hel. --32. Anania: Anania Neballa, Loth. --33. Asor, Rama, Gethaim, ( vers. 34) Hadid Seboim, et Neballat: ( Non habentur in cod. )--36. Judae: Juda.
 
 ### CAPUT XII.
 
 
-[0960D] {#pl.29.0960d}
+[960D] {#pl.29.960d}
 CAPUT XII.
 Vers. 1. hi sunt autem sacerdotes: Et hi sacerdotes.--Ibid. Jeremias Esdras: Jheremias Esdra. --2. Hattus: Hattu. --3. Sebenias: Seccenia.--Ibid. Merimuth. ( vers. 4) Addo, Genthon, Abia: ( Non habentur in cod. )--5. Belga: Ibelga. --6. Joiarib: Joarib. --7. Sellum, Amoc, Helcias, Idaia: ( Non habentur in cod. )--8. Jesua: Jesue.--Ibid. Sarebia: Sarabia. --10. et Eliasib: Eliasib. --11. et Jonathan: Jonathan. --12. et principes: principes.--Ibid. Maraia; Jeremiae: Amaria, Jeremia. --13. Esdrae: Esdra. --14. Milicho: Ineulicho. --15. Haram: Harem. --16. Zacharia: Zachariae.--Ibid. Mosollam: Mesollam. --18. Belgae: ( Deest in cod. )--19. Mathanai; Jodaiae: Mathan Jadaiae Azzi; Salaiae. --22. Johanam: Jonan. --24. Jesue: Josue. --25. Telmon: Telmoan. --27. et cantico, et in cymbalis: et in cantico, in cymbalis. --28. autem filii cantorum de, etc.: ergo filii cantorum et de. --33. Esdras: Esdra.--Ibid. Jeremias: Jeremia. --34. Michaiae: Michaia. --35. Semeia, et Azareel, Malalai: Semeie, et Azarel, et Malalai.--Ibid. Maai: Mai. --38. gregis: regis. --40. Miamin: Minaamim.--Ibid. Zacharia, Hanania: Zacharias Hananias. --41. Et clare: clare. --42. et immolaverunt: immolaverunt. --43. actionis: actiones.--Ibid. et Levitis: et in Levitis.
 
 ### CAPUT XIII.
 
 
-[0961A] {#pl.29.0961a}
+[961A] {#pl.29.961a}
 CAPUT XIII.
 Vers. 1. volumine Moysi: volumine legis Moysi.--Ibid. Ammonites: Ammanites. --2. conjunxerint: conduxerunt.--Ibid. eis: ei. --4. praepositus: positus. --5. et decimam frumenti, vini: decimam frumenti, et vini. --6. quia anno: quia in anno. --9. emundaverunt gazophylacium: mundaverunt gazophylacia. --10. quod: quoniam.--Ibid. et de his: de his. --12. apportabat: apportabant.--Ibid. frumenti, vini: frumenti, et vini. --13. Phadaiam: Sadaiam. 15. portantes: et portantes.--Ibid. et inferentes: inferentes.--Ibid. die Sabbathi: in die Sabbathi.--Ibid. ut in die: in die. --16. et Jerusalem: in Jerusalem. --18. noster: ( Deest in cod. )--19. Jerusalem in die, etc.: Jerusalem die, etc.--Ibid. usque post: usque in post. --21. venerunt in sabbatho: venerunt in Jerusalem in sabbatho. --23. Ammonitides: Ammanitides. --24. ex media parte: ( Desunt in cod.)--Ibid. populi et populi: populi. --25. Et cecidi ex eis: cedi ex ipsis.--Ibid. in Deo: in Domino.--Ibid. et non: ut non. --26. numquid non in hujuscemodi peccavit: numquid hujuscemodi re peccavit. --27. numquid et nos: numquid nos. --30. igitur: Et. --31. primitiis: primitivis.--Ibid. amen: amen;
 
 
-[0962A] {#pl.29.0962a}
+[962A] {#pl.29.962a}
 In editione sequitur liber Esdrae tertius. In exemplari autem Gothico, cum sit secundum translationem divi Hieronymi, qui Tertium et Quartum libros Esdrae apocryphos reputat in prologo super Esdram, non habentur praedicti libri. Continentur in impress. a pag. 148 usque ad 159. In cod. sequitur liber Esther.
 
 ### LIBER TOBIAE.
 
 
-[0962B] {#pl.29.0962b}
+[962B] {#pl.29.962b}
 LIBER TOBIAE.
 
 
-[0961] {#pl.29.0961}
+[961] {#pl.29.961}
 Hic liber in exemplari Gothico habetur post Ecclesiasticum.
 Hieronymi ad Chromatium et Heliodorum in Tobiam praefatio: ( Haec praefatio habetur in cod. Goth. ).
 
 ### CAPUT I.
 
 
-[0961B] {#pl.29.0961b}
+[961B] {#pl.29.961b}
 CAPUT I.
 Vers. 3. Concaptivis: captivis.--Ibid. ejus: ( Deest in cod. )--6. Deum Israel: Deum suum Israel. --10. quem: ( Non habetur in cod. )--12. cum: ( Deest in cod.)--Ibid. ipse: iste. --13. Deus: Dominus. --15. ad omnes: per omnes. --17. in: ( Non habetur in cod. )--18. ejus: Additur in cod. --19. quotidie: ( Non habetur in cod. )--20. nudisque: nudis. --22. tulit omnem: tulit ei omnem. Ibid. ejus: ( Deest in cod. )--24. quadraginta quinque: quadraginta et quinque.
 
 ### CAPUT II.
 
 
-[0961C] {#pl.29.0961c}
+[961C] {#pl.29.961c}
 CAPUT II.
 Vers. 2. ut: et. --3. ei: ( Deest in cod. )--10. in domum suam: domum. --12. Dominus: Deus. --15. irridebant: et irridebant. --22. irata: ita.
 
@@ -2872,21 +2871,21 @@ Vers. 3. et ne vindictam: ne vindictam. --4. ideo: et.--Ibid. et in fabulam et i
 ### CAPUT IV.
 
 
-[0961D] {#pl.29.0961d}
+[961D] {#pl.29.961d}
 CAPUT IV.
 Vers. 2. fundamentum: fundamenta. --5. sepelias: sepelies. --6. autem: ( Non habetur in cod.)--Ibid. habeto: habe.--Ibid. peccato: ( Deest in cod.)--Ibid. Domini Dei nostri: Dei tui. --7. tuam: ( Deest in cod.)--Ibid. Domini: Dei. --9. tibi: ( Deest in cod. )--12. facientibus: qui faciunt. --13. patiaris: ( Non habetur in cod. )--14. sumpsit: consumpsit. --15. tui: ( Deest in cod.)--Ibid. non remaneat: non maneat. --16. oderis: odis. --17. et egenis: egenis. --18. vinum tuum super: vinum super. --21. dum adhuc infantulus esses: dum infantulus essem. --22. restituas: restitues. --23. habebimus: habemus.
 
 ### CAPUT V.
 
 
-[0962B] {#pl.29.0962b}
+[962B] {#pl.29.962b.2}
 CAPUT V.
 Vers. 1. suo: ( Deest in cod. )--2. et ego eum ignoro: neque ego illum.--Ibid. per quam: qua. --3. illius: ( Deest in cod. )--4. eam: ( Nec habetur in cod. )--6. eum: ( Non est in cod. )--10. Tobias: ( Deest in cod. )--14. civitatem: ( Deest. )--15. Ego ducam et reducam eum ad te: Ego eum ducam, et reducam ad te. --17. quaeris: queres. --21. ait: dixit. --22. tunc: ( Deest in cod.)--Ibid. in via portanda: adportanda.--Ibid. suo: ( Non habetur in cod. )--24. fuisset: esset. --27. quod: quoniam.
 
 ### CAPUT VI.
 
 
-[0962C] {#pl.29.0962c}
+[962C] {#pl.29.962c}
 CAPUT VI.
 Vers. 1. Profectus est autem Tobias, et canis secutus, etc. Profectusque est Tobias, et canis ejus secutus, etc. (Additur ejus.)--3. Tobias: ( Deest in cod.)--Ibid. invadit me: invadet me. --5. et fel: et fel ejus. --6. tulerunt: sustulerunt. --7. Azaria: Azarias. --8. Angelus: ( Deest in cod.)--Ibid. omne genus daemoniorum: omne daemonium. --9. Et fel valet ad unguendos oculos in quibus fuerit albugo, et sanabuntur: ( Adduntur in margine, praeter verbum valet.)--11. Saram: Sarram. --13. in uxorem: uxorem. --14. hoc audivi: haec audivi. --15. ad inferos: ad infernum. --17. se, et: ( Desunt in cod.)--Ibid. libidini ita vacent: libidini vacent.--Ibid. quibus: in quibus. --22. libidine: libidinis.
 
@@ -2894,7 +2893,7 @@ Vers. 1. Profectus est autem Tobias, et canis secutus, etc. Profectusque est Tob
 CAPUT VII.
 
 
-[0962D] {#pl.29.0962d}
+[962D] {#pl.29.962d}
 Vers. 5. loqueretur: loquerentur. --8. Sara: Sarra. (Et ita semper. )--9. prandium: prandendum. 11. qui ingressi sunt ad eam: ( Non habentur in cod. )--13. preces: praecesserit vos. --14. eam tradam: eam non tradam. --19. illuc: in eum.--Ibid. filiam, et, etc. . filiam suam, et, etc. --20. mea. ( Deest in cod. ).
 
 ### CAPUT VIII.
@@ -2904,7 +2903,7 @@ Vers. 3. tunc: ( Non habetur in cod. )--4. et deprecemur: deprecemur. --5. sicut
 ### CAPUT IX.
 
 
-[0963A] {#pl.29.0963a}
+[963A] {#pl.29.963a}
 CAPUT IX.
 Vers. 1. Azaria: Azarias. --3. te: ( Deest in cod).--Ibid. civitatem: ( Non habetur in cod. )--4. quoniam: quod. --5. Et certe: Per te.--Ibid. adjuravit: conjuraverit. --6. civitatem: ( Deest in cod.)--Ibid. ab eo: ( Desunt in cod. )--8. invicem: alterutrum.--Ibid. et flevit Gabelus, benedixitque Deum: ( Non habetur in cod. --9. Deus Israel: Dominus Deus Israel. --11. et videatis: ut videatis.
 
@@ -2915,18 +2914,18 @@ Vers. 4. irremediabilibus: irremissibilibus.--Ibid. spem. spes. --5. simul: ( De
 ### CAPUT XI.
 
 
-[0963B] {#pl.29.0963b}
+[963B] {#pl.29.963b}
 CAPUT XI.
 Vers. 1. Charan: Charran. --2. Dixitque angelus: Dixit Angelus. --4. cumque hoc: cum hoc. --5. autem: vero.--Ibid. quotidie: ( Non habetur in cod. ) 8. scias enim quoniam: sciens. n. quod. --9. simul fuerat: simul cum eis fuerat. (Adduntur cum eis.)--10. Et consurgens: Unde contingit ut exsurgens.--Ibid. ejus: ( Deest in cod.)--Ibid. occurrit obviam: occurrit in obviam. --11. ambo: ( Non habetur in cod. )--12. Deum: Dominum. --13. patris sui. ( vers. 14.) Et sustinuit: patri suo. Et sustinens.--Ibid. et coepit: coepit. --16. Deum: Dominum. ----17. salvasti: sanasti.--Ibid. ego: ( Deest. in cod. )--18. illa: alia. --20. Achior: Achor.--Ibid. et congratulantes: congratulantes. --21. cum gaudio: gaudio.
 
 ### CAPUT XII.
 
 
-[0963C] {#pl.29.0963c}
+[963C] {#pl.29.963c}
 CAPUT XII.
 
 
-[0964A] {#pl.29.0964a}
+[964A] {#pl.29.964a}
 Vers. 1. Tobias: Tobiam. --2. patri suo: ( Desunt in cod. )--3. recepit: suscepit.--Ibid. ipse: ( Non habetur in cod. )--4 roges: rogemus.--Ibid. medietatem: ( Deest in cod. )--6. Tunc dixit eis: dixitque eis. --7. honorificum est: honorificum. --8. recondere: condere. --9. facit invenire misericordiam, et vitam: faciet invenire vitam. --12. tuum: ( Deest in cod.) Ibid. eos: ( Non habetur in cod. )--13. Deo: Domino. --16. cumque haec audissent, turbati sunt, et trementes ceciderunt super terram in faciem suam: cumque haec audissent, ceciderunt super faciem suam. --18. eram: ( Non habetur in cod. )
 
 ### CAPUT XIII.
@@ -2936,24 +2935,24 @@ Vers. 1. suum: ( Deest in cod. )--2. ad Inferos: ad Infernum. --4. inter: in.--I
 ### CAPUT XIV.
 
 
-[0964B] {#pl.29.0964b}
+[964B] {#pl.29.964b}
 CAPUT XIV.
 Vers. 1. Tobias: ( Non habetur in cod. )--5. suos: ejus. --6. excidit verbum Domini: excedit verbum Dei. --7. Dei: ( Deest in cod. )--8. et relinquent gentes idola sua: ( Non habentur in cod. )--9. reges terrae: Nec habentur in cod.)--Ibid. Regem: Deum. --11. tempore in veritate et in tota: ( Non habentur in cod )--12. in uno sepulcro: in sepulcro. --14. sua: ( Deest in cod.)--Ibid. et filiorum filiis: ( Desunt in cod. )--16. Domini cum gaudio sepelierunt eum. ( vers. 17.) Omnis autem cognatio ejus: Dei cum gaudio sepelierunt eum omnis cognatio ejus.--Ibid. et in sancta: et sancta.--Ibid. habitantibus in terra: habitatoribus terrae.
 
 ### LIBER JUDITH.
 
 
-[0964C] {#pl.29.0964c}
+[964C] {#pl.29.964c}
 LIBER JUDITH.
 
 
-[0963] {#pl.29.0963}
+[963] {#pl.29.963}
 Hieronymi praefatio in librum Judith: ( Habetur in cod. )
 
 ### CAPUT I.
 
 
-[0963C] {#pl.29.0963c}
+[963C] {#pl.29.963c.2}
 CAPUT I.
 Vers. 3. Earum: eorum.--Ibid. posuitque: atque. --4. Et gloriabatur: Exsultabatur. --6. Ragau: Ragath.--Ibid. Jadason: Hiadasin. --7. elevatum: elatum. --9. ad Jerusalem: Jerusalem.--Ibid. terminos: montes. --11. et remiserunt: et miserunt. --12. indignatus Nabuchodonosor: indignatus est Nabuchodonosor.--Ibid. juravit: et juravit--Ibid. regionibus: ( Deest in cod. )
 
@@ -2961,7 +2960,7 @@ Vers. 3. Earum: eorum.--Ibid. posuitque: atque. --4. Et gloriabatur: Exsultabatu
 CAPUT II.
 
 
-[0963D] {#pl.29.0963d}
+[963D] {#pl.29.963d}
 Vers. 2. natu: ( Non habetur in cod.)--Ibid. et bellatores: bellatores. --5. ei: ( Deest in cod. )--6. tuus ulli: meus illi. --12. Ange: Gange.--Ibid. omnem: ( Non habetur in cod. )--13. Melothi: Meluthi.--Ibid. Ismahel: Srael.--Ibid. Cellon: Telcon. --14. tibi: ibi.
 
 ### CAPUT III.
@@ -2975,35 +2974,35 @@ Vers. 1. Juda: Judaeae. --2. fecerat: fecerit. --4. circumdederunt vicos: circum
 ### CAPUT V.
 
 
-[0964C] {#pl.29.0964c}
+[964C] {#pl.29.964c.2}
 CAPUT V.
 Vers. 2. in iracundia: iracundia. --4. et quare: quare.--Ibid. nos: ( Non habetur in cod. )--5. audire: ( Non habetur. )--9. Charan: Charran. --10. Dominum: Deum. --11. a se: ( Desunt in cod.)--Ibid. et ad suum servitium revocare: ( Non habentur in cod. )--14. occupaverunt: occurrerunt. --17. a cultu: a cultura. 22. a multis: multis. --23. autem: ( Deest in cod.)--Ibid. Dominum: ( Non habetur in cod.)--Ibid. possident: possiderunt.--Ibid. sanctorum: eorum. --24. et ascendamus: ascendamus. --25. vero: autem. --26. haec: ( Non habetur in cod. )--28. ascendamus: ascendemus.
 
 ### CAPUT VI.
 
 
-[0964D] {#pl.29.0964d}
+[964D] {#pl.29.964d}
 CAPUT VI.
 Vers. 1. vehementer: ( Deest in cod. )--4. probabis: probabit.--Ibid. per: ( Non habetur in cod. )--5. obtinet: obtinuit. --7. servis ut, etc.: servis suis ut, etc.--Ibid. et perducerent: ut ducerent. --11. Simeon: Simeonis. --12. propter hoc verbum: ( Non habentur in cod. )--13. et quemadmodum: quemadmodum.--Ibid. Israelitis hac, etc.: Israelitis populis hac, etc.--Ibid. vicerit: vincerit.--Ibid. et ipsum: etiam ipsum.--Ibid. propter hoc quod: propter quod. --14. Dominum: Deum. --16. itaque: jam. --17. cujus tu virtutem: cujus virtutem. --18. tibi: ( Deest in cod.)--Ibid. nobiscum: ( Non habetur in cod. )--19. Tunc Ozias: Ozias autem.--Ibid. ei; ( Deest in cod. )--21. convocatus est omnis: convocatus omnis.
 
 ### CAPUT VII.
 
 
-[0965A] {#pl.29.0965a}
+[965A] {#pl.29.965a}
 CAPUT VII.
 Vers. 2. juventutis: juventutes. --3. ad Chelmon: Chelmon. --5. per loca: super loca. --6. et incidi: incidi. --9. aquam: ( Deest in cod. )--10. in montibus: civitatem montibus.--Ibid. coram satellitibus: coram omnibus satellitibus. --11. Bethuliam: in Bethuliam.--Ibid. populis: populo. --12. juvenes, et parvuli: juvenes, senes, et parvuli. --16. Dominum; Deum.--Ibid. viderimus: videamus.--Ibid. et infantes nostros: ( Desunt in cod. )--17. ut sit: et sit. --19. iniquitatem: iniquitates. --24. dabit: dat. --25. transactis: transitis.
 
 ### CAPUT VIII.
 
 
-[0965B] {#pl.29.0965b}
+[965B] {#pl.29.965b}
 CAPUT VIII.
 Vers. 1. verba: ( Deest in cod.)--Ibid. Raphaim, filii Achitob: Raphoim filii Achitob, filii Eli.--Ibid. Simeon: Simeonis. --2. hordeaceae, ( vers. 3) instabat: hordiariae, stabat. --4. ejus: ( Deest in cod. )--7. copiosam: multam. --9. Charmi: Charmin. --13. diem: dies. --14. est: ( Non habetur in cod.)--Ibid. fusis: ( Deest in cod. )--15. comminabitur: condemnabitur. --17. faciat nobiscum cito misericordiam suam: fiat nobiscum misericordia sua. --20. humiliabit: humiliat. --21. vos estis: vos qui estis.--Ibid. et ex vobis: ex vobis.--Ibid. ad eloquium vestrum: eloquio vestro. --24. impatientiam suam et improperium: patientiam suam in improperium. --27. quibus quasi servi corripimur: quasi servi qui corripimur.--Ibid. et non: non.--Ibid. evenisse: venisse. --30. quod; ( Deest in cod.)--Ibid. cognoscitis: cognoscitur. --33. ut: ( Deest in cod. )--34. et Dominus: Deus.
 
 ### CAPUT IX.
 
 
-[0965C] {#pl.29.0965c}
+[965C] {#pl.29.965c}
 CAPUT IX.
 Vers. 1. ascendentibus: abscedentibus.--Ibid. clamabat: clamavit. --8. eos: ( Non habetur in cod. )--9. et in scutis: ( Nec habetur in cod. )--11. nominis; honoris. --13. laqueo: gladio. --14. virtutem, ut, etc.: virtutem ejus, ut, etc. --15. hoc: ( Nec habetur in cod.)--Ibid. dejecerit: abjecerit. --16. tua est, nec, etc.: tua, nec, etc. --17. exaudi me miseram: exaudi miseram. --18. sanctificatione tua permaneat: sanctificatione permaneat.
 
@@ -3014,11 +3013,11 @@ Vers. 1. in: ( Deest in cod. )--3. myrto: mirro.--Ibid. super caput suum: capiti
 ### CAPUT XI.
 
 
-[0965D] {#pl.29.0965d}
+[965D] {#pl.29.965d}
 CAPUT XI.
 
 
-[0966A] {#pl.29.0966a}
+[966A] {#pl.29.966a}
 Vers. 5. ejus: ( Non habetur in cod.)--Ibid. ad corruptionem: ad correctionem. --8. populum, quod: populum istum quod. --9. et: ( Deest in cod.)--Ibid. Deum: Dominum.--Ibid. tremor tuus: cor eorum mortuum. --11. Denique: nam. --12. et sancta: sancta.--Ibid. Dei: ( Non habetur in cod. )--14. Deum: Dominum. --15. reddat: reddet.--Ibid. canis: ( Non habetur in cod. )--17. haec ipsa: hoc ipsum. --20. tu: ( Deest in cod. )
 
 ### CAPUT XII.
@@ -3032,7 +3031,7 @@ Vers. 9. Deus in hac, etc.: Deus Israel in hac, etc. --14. presbyteros: principe
 ### CAPUT XIV.
 
 
-[0966B] {#pl.29.0966b}
+[966B] {#pl.29.966b}
 CAPUT XIV.
 Vers. 8. Holofernis: ( Deest in cod. )--9. egressum: ingressum. --11. regis: ( Non habetur in cod. )--12. nos ad: ( Desunt in cod. )--14. vidensque: vidit jacens. --16. et dixit: et ait.
 
@@ -3043,39 +3042,39 @@ Vers. 2. festinabant: ( Non habetur in cod.)--Ibid. audierant, fugientes: audier
 ### CAPUT XVI.
 
 
-[0966C] {#pl.29.0966c}
+[966C] {#pl.29.966c}
 CAPUT XVI.
 Vers. 2. illi: ( Non habetur in cod. )--5. ex montibus: rex a montibus. --8. dissolvit: disperdit. --9. vestimento: vestimenta.--Ibid. vestimento; vestimenta. --10. et colligavit: colligavit.--Ibid. accepit stolam novam: ( Non habentur in cod. )--14. enim: ( Non habetur in cod.)--Ibid. Dei: ( Nec est in cod. )--15. Deo; Domino: --16. tua: ( Deest in cod. )--22. Et factum est: factum est. --23. vasa: ( Deest in cod.)--Ibid. de cubili ipsius obtulit: ( Non habentur in cod. )--26. virtuti castitas: virtus castitatis. --31. festivitatis: festivitatem.--Ibid. accipitur: accepit.
 
 
-[0966D] {#pl.29.0966d}
+[966D] {#pl.29.966d}
 In Exemplari Gothico sequitur liber Machabaeorum.
 
 ### LIBER ESTHER.
 LIBER ESTHER.
 
 
-[0965] {#pl.29.0965}
+[965] {#pl.29.965}
 Hieronymi in librum Esther praefatio. ( Deest in cod. )
 
 ### CAPUT I.
 
 
-[0965D] {#pl.29.0965d}
+[965D] {#pl.29.965d.2}
 CAPUT I.
 Vers. 1. Viginti septem: viginti et septem. --2. Susan: Susa. --3. inclytis: ( Deest in C. ) 4. gloriae: ( Non habetur. )--5. Susan: Susis. --6. aerei: aerei. -- Ibid. et argentei super: super argentei. --7. erant: fuerant. --8. abundans: et abundans. --10. Bazatha: Bazathan.--Ibid. Zethar. Zarath. --11. ut ostenderet: et ostenderet. --14. Marsana: Marsena. --16. laesit: contempsit. --18. parvipendent; parvipendant. --19. Si; Et si.--Ibid. illa: ( Deest in cod. )--21. ejus: istud.
 
 ### CAPUT II.
 
 
-[0966D] {#pl.29.0966d}
+[966D] {#pl.29.966d.2}
 CAPUT II.
 Vers. 3. adducant eas ad civitatem Susan: adducant ad civitatem Susis.--Ibid. tradant eas in: tradant in. --7. Edissae: Edessae.--Ibid. patre: parente. --8. mandatum: mandata. --9. et praecepit eunucho: ( Desunt in cod. )--10. enim praeceperat ei: autem praeceperat. --13. ad regis cubiculum: ( Non habentur in cod. )--15. Abihail; Abail. --17. adamavit: amavit. --20. nec dum: necdumque.--Ibid. enim: ( Deest in cod. )--21. Bagatan: Bagaddan. --23. appensus est uterque: appensus uterque.--Ibid. mandatumque est historiis: mandatumque historiis.
 
 ### CAPUT III.
 
 
-[0967A] {#pl.29.0967a}
+[967A] {#pl.29.967a}
 CAPUT III.
 Vers. 1. Amadathi: Madaddi.--Ibid. et posuit: posuit. --2. genua: genu. --6. magisque: magis quoque. --10. Amadathi de progenie: Madathi progenie. --11. tu: ( Non habetur in cod. )--12. ejusdem mensis; et scriptum, etc.: ejus scriptum. --13. omnes: ( Deest in cod. )--15. Susan; Susis.--Ibid. Judaeis: ( Non habetur in cod )
 
@@ -3086,7 +3085,7 @@ Vers. 3. jejunium, ululatus et fletus: ( Non habentur in cod. )--4. indueret eam
 ### CAPUT V.
 
 
-[0967B] {#pl.29.0967b}
+[967B] {#pl.29.967b}
 CAPUT V.
 Vers. 1. suum: ( Deest in cod. )--2. oculis: in oculis. --3. petieris dabitur tibi: mei petieris dabo tibi. --5. eis: ei. --8. eis: ( Deest in cod. )--9. nec motum: ne motum. --10. reversus in, etc.: reversus est in, etc.--Ibid. suos: ( Non habetur in cod. )--11. suos: ( Deest in cod. )--12. pransurus sum: pransuri sumus.
 
@@ -3097,7 +3096,7 @@ Vers. 3. Dixerunt: dixeruntque. --4. rex: ( Deest in cod. )--6. Aman: ( Non habe
 ### CAPUT VII.
 
 
-[0967C] {#pl.29.0967c}
+[967C] {#pl.29.967c}
 CAPUT VII.
 Vers. 2. etiam secunda: etiam in secunda.--Ibid. ut detur tibi? et quid vis fieri?: et quid vis fieri? ut detur tibi? --8. regis: ejus. --9. et 10. paraverat: praeparaverat.--Ibid. quievit: requievit die illo.
 
@@ -3108,14 +3107,14 @@ Vers. 1. die illo: ( Non habentur in cod. )--3. locuta ad, etc.: locuta est ad, 
 ### CAPUT IX.
 
 
-[0967D] {#pl.29.0967d}
+[967D] {#pl.29.967d}
 CAPUT IX.
 Vers. 2. et oppida: oppida.--Ibid. penetraret: penetrabat. --3. ac: ( Deest in cod. )--4. posse: esse. --6. Susan: Susis.--Ibid. extra decem: et decem extra. --7. Esphatha: Sesphatha. --8. Phoratha, et Adalia, et Aridatha: Phorotha, et Adalia, et Adridatha. --9. Arisai: Arisa.--Ibid. Jezatha: Aaizatha. --10. quos cum occidissent, praedas de substantiis eorum agere noluerunt: ( Non habentur in cod. )--11. Susan: Sunsis. (Et infra semper. )--16. contingeret: contingerit. --17. gaudio: gaudiis. --19. ac villis: et in viculis.--Ibid. Adar: ( Deest in cod. )--21. solenni: solennia.--Ibid. honore: ( Non habetur in cod. )--22. essentque dies isti: esset quae ista dies. --24. enim: vero. --25. in caput: super caput. --26. sunt: ( Deest in cod. )--27. sustinuerunt: sustinuerint.--Ibid. sunt: sint.--Ibid. quos: quam. --29. filia Abihail: ( Non habentur in cod.)--Ibid. etiam: ( Deest in cod. )--31. constituerant: constituerat. --32. continentur: continetur.
 
 ### CAPUT X.
 
 
-[0968A] {#pl.29.0968a}
+[968A] {#pl.29.968a}
 CAPUT X.
 Vers. 2. qua: quae. --3. Judaici: Judaei.--Ibid. apud: inter.--Ibid. pertinerent: pertinerent. FINIT. ( Ita habet Exemplar Gothicum. )
 In impress.: Quae habentur in Hebraeo, plena fide expressi. Haec autem quae sequuntur, scripta reperi in editione vulgata, quae Graecorum lingua et litteris contineatur: et interim post finem libri hoc capitulum ferebatur, quod juxta consuetudinem nostram obelo, id est veru praenotavimus: ( Itidem et haec habentur in cod. )--4. Dixitque: Dixit. --9. malis: ( Deest in cod. )--10. et alteram: alteram. --11. utraque: ( Deest in cod.)--Ibid. statutum: statum. --12. misertus est haereditatis: misertus haereditatis. --13. isti in mense: isti mense.
@@ -3123,7 +3122,7 @@ In impress.: Quae habentur in Hebraeo, plena fide expressi. Haec autem quae sequ
 ### CAPUT XI.
 
 
-[0968B] {#pl.29.0968b}
+[968B] {#pl.29.968b}
 CAPUT XI.
 Vers. 1. Dositheus: Dosideus.--Ibid. ferebat: referebat.--Ibid. filium in Jerusalem: filium Jerusalem.
 In impress.: Hoc quoque principium erat in editione vulgata, quod nec in Hebraeo, nec apud ullum fertur interpretum: ( In cod.: Hoc quoq. in principio erat in editione vulgata, quod nec in Hebraeo, nec apud illum fertur interpretem.)--2. Jairi: Jaeri. --4. Juda; Judae. --6. magni: ( Deest in cod. )--10. clamaveruntque ad Deum: clamaverunt ad Dominum. --12. de stratu: de stratu suo.
@@ -3131,7 +3130,7 @@ In impress.: Hoc quoque principium erat in editione vulgata, quod nec in Hebraeo
 ### CAPUT XII.
 
 
-[0968C] {#pl.29.0968c}
+[968C] {#pl.29.968c}
 CAPUT XII.
 Vers. 6. bugeus: Agageus.
 In impress.: Huc usque prooemium. Quae sequntur, in eo loco posita erant ubi scriptum est in volumine: Et diripuerunt bona vel substantias eorum: quae in sola vulgata editione reperimus: ( In cod.: Huc usque prooemium. Quae sequuntur, in eo loco positum erat ubi scriptum est in volumine: Et diriperent bona vel substantias eorum: quae in sola vulgata editione comperimus.--Epistolae autem hoc exemplar fuit: ( Ita et cod. )
@@ -3143,7 +3142,7 @@ Post versic. 7 haec habentur in edit.: Hucusque exemplar epistolae. ( Ita et in 
 In impress.: Quae sequuntur post eum locum scripta reperi ubi legitur: Pergensque Mardochaeus fecit omnia quae ei (ei deest in cod.) mandaverat Esther. Nec tamen habentur in Hebraico; et apud nullum penitus (penitus non habetur in cod. ) feruntur interpretum.
 
 
-[0968D] {#pl.29.0968d}
+[968D] {#pl.29.968d}
 Vers. 9. enim: ( Deest in cod. )--12. non pro superbia: non superbia. --14. timui ne honorem: timui honorem. --15. nostri: ( Non habetur in cod. )--17. tuum, Domine, et ne claudas: tuum et non claudas.
 
 ### CAPUT XIV.
@@ -3154,7 +3153,7 @@ Vers. 2. antea: ( Non habetur in cod. )--7. enim: ( Deest in cod. )--9. laudanti
 CAPUT XV.
 
 
-[0969A] {#pl.29.0969a}
+[969A] {#pl.29.969a}
 Haec quoque addita reperi in editione vulgata. ( Ita et habentur in Gothic.)--Vers. 2. memorare: memor. (Post vers. 3. habentur haec: ) Nec non et ista quae subdita sunt. ( Habentur etiam in Gothic. )--9. residebat: sedebat. --10. elevasset: levasset. --13. Non morieris: Non enim morieris. --18. et pene exanimata est: ( Desiderantur in cod. )--19. ejus consolabantur: ejus et consolabantur.
 
 ### CAPUT XVI.
@@ -3162,7 +3161,7 @@ CAPUT XVI.
 Exemplar epistolae regis Artaxersis, quam pro Judaeis ad totas regni sui provincias misit, quod et ipsum in Hebraico volumine non habetur. ( Habentur haec verba in exemplari Gothico.)--Vers. 4. gratias non agere beneficiis, et: gratiam agere beneficii, sed.--Ibid. arbitrantur: arbitrabantur. --5. omnium: omni.--Ibid. subvertere: evertere. --6. et ex sua: ex sua. --7. et ex veteribus: ex veteribus. --10. Amadathi: ( Additur da in cod. )--12. ut regno: ut et regno. --17. direxerat: misserat. --18. pendet: pendent. --19. proponatur: praeponatur. --20. die: ( Non habetur in cod. )--21. eis: ( Deest in cod. )--23. omnes: ad omnes.--Ibid. insidiantur regno eorum: insidiatur regno Persarum eorum. --24. et civitas: vel civitas.
 
 
-[0970A] {#pl.29.0970a}
+[970A] {#pl.29.970a}
 In exemplari Gothico sequitur liber Sapientiae.
 
 ### LIBER JOB.
@@ -3171,11 +3170,11 @@ LIBER JOB.
 ### B. HIERONYMI PRAEFATIO.
 
 
-[0969] {#pl.29.0969}
+[969] {#pl.29.969}
 B. HIERONYMI PRAEFATIO.
 
 
-[0969B] {#pl.29.0969b}
+[969B] {#pl.29.969b}
 IMPRESS. lin. 17. maxima detruncabitur: COD. maxima voluminis detruncabitur.--Lin. 24. obliquis: obolicus.--Col. 4, lin. 12. pedum: lege.--Lin. 41. pulchros codices: pulchros habere codices.
 Alia ejusdem praefatio et argumentum in librum Job non habentur in exemplari Gothico.
 
@@ -3190,7 +3189,7 @@ Vers. 2. ut diceret: et diceret. --5. in faciem benedicat tibi: in facie tua ben
 ### CAPUT III.
 
 
-[0969C] {#pl.29.0969c}
+[969C] {#pl.29.969c}
 CAPUT III.
 Vers. 10. Quia: qui. --24. tamquam: quasi.
 
@@ -3205,7 +3204,7 @@ Vers. 1. ad: ( Additur in cod. ) 2. virum: vere virum. --5. sitientes: ( Additur
 ### CAPUT VI.
 
 
-[0969D] {#pl.29.0969d}
+[969D] {#pl.29.969d}
 CAPUT VI.
 Vers. 2. calamitas quam: calamitates quas. --6. est: ( Non habetur in cod.)--Ibid. esse: ( Additur in cod. )--10. Sancti: ( Ita habebat lectio vetus; modo s additur, ut Sanctis legatur. )--19. Thema: Themam. --22. et de substantia: de substantia.--Ibid. donate: et donate. --25. me: ( Deest in cod. )
 
@@ -3221,7 +3220,7 @@ Vers. 3. aut: et. --11. virere: ( Ita habebat lectio vetus; modo vivere.)--22. t
 CAPUT IX.
 
 
-[0970B] {#pl.29.0970b}
+[970B] {#pl.29.970b}
 Vers. 1. ait: dixit. --3. pro mille: de mille. --11. eum: ( Deest in cod.)--Ibid. intelligam: intelligam eum. --12. ita: ( Non habetur in cod. )--14. ut: qui. --18. concedit: concedet. --20. ostendero: ostendere. --22. est quod: est enim quod. --24. in manus: in manu.
 
 ### CAPUT X.
@@ -3239,7 +3238,7 @@ Vers. 2. morietur: moratur. --6. Deum cum: Deum tamquam inquisitio non sit futur
 ### CAPUT XIII.
 
 
-[0970C] {#pl.29.0970c}
+[970C] {#pl.29.970c}
 CAPUT XIII.
 Vers. 11. conturbabit: turbabit. --17. sermonem meum: sermones meos. --22. ego: ( Deest in cod. )--27. pedem meum: pedes meos.
 
@@ -3254,7 +3253,7 @@ Vers. 9. ignoremus?: ignoramus?. --15. nemo immutabilis, et, etc.: immutabilis e
 ### CAPUT XVI.
 
 
-[0970D] {#pl.29.0970d}
+[970D] {#pl.29.970d}
 CAPUT XVI.
 Vers. 13. me: ( Deest in cod. )--15. vulnere: vulnera. --16. carnem meam: Corpus meum. --22. hominis: ( Additur in cod. )
 
@@ -3269,7 +3268,7 @@ Vers. 2. jactabis?: ( Ita modo legitur; cum prius legi videretur jactabitis?)--3
 ### CAPUT XIX.
 
 
-[0971A] {#pl.29.0971a}
+[971A] {#pl.29.971a}
 CAPUT XIX.
 Vers. 25. vivit: vivat.--Ibid. die: ( Deest in cod. )--27. sinu meo: sinu meo, et haereditas mea in Deo meo. (Habentur inter lineas litteris vetustis, ac videntur scripta eadem manu, qua contextus. )--29. iniquitatum: iniquitatis.
 
@@ -3281,7 +3280,7 @@ Vers. 3. qua me: (quam habet lectio vetus; modo e additur, ut legatur qua me.)--
 CAPUT XXI.
 
 
-[0971B] {#pl.29.0971b}
+[971B] {#pl.29.971b}
 Vers. 6. concutit: concutiet. --10. abortivit: abortit. --15.Quis: quid. --17. eis: ( Additur in cod.)--Ibid. inundatio: indignatio. (Ita habebat lectio vetus; modo inundatio superscribitur. )--19. reddiderit: reddiderint. --21. numerus mensium: numerus dierum. --22. scientiam: scientia. --33. Cocyti: ( Ita legitur, ablata veteri lectione. )
 
 ### CAPUT XXII.
@@ -3292,7 +3291,7 @@ Vers. 4. timens arguet te: timens te arguet te. --5. plurimam: ( Additur in cod.
 CAPUT XXIII.
 
 
-[0971C] {#pl.29.0971c}
+[971C] {#pl.29.971c}
 Vers. 9. agam: agat. --14. cumque expleverit: cum expleverit. --17. enim: ( Deest in cod. )
 
 ### CAPUT XXIV.
@@ -3314,7 +3313,7 @@ Vers. 4. eos: et eos. --7. eam: ( Deest in cod. )----8. institorum: institutoris
 ### CAPUT XXIX.
 
 
-[0971D] {#pl.29.0971d}
+[971D] {#pl.29.971d}
 CAPUT XXIX.
 Vers. 2. Deus: ( Additur in cod. )--12. eo: ( Deest in cod. )--13. perituri: ( Ita modo legitur, erasa veteri lectione. )--14. et vestivi me, sicut vestimento et: ut vestimento vestivi me ut. (Ita modo legitur, erasa vet. lect., quae habuisse videtur, ut vestivi me et diademate.)--19. messione: menssione. --20. instaurabitur: restaurabitur. --25. primus: prius.
 
@@ -3325,7 +3324,7 @@ Vers. 1. partes: ( Modo legitur patres, erasa veteri lectione. )--2. putabantur:
 ### CAPUT XXXI.
 
 
-[0972A] {#pl.29.0972a}
+[972A] {#pl.29.972a}
 CAPUT XXXI.
 Vers. 2. haberet: habet: (Ita habebat lectio vetus; sed superscribitur haberet.)--3. injustitiam?: iniquitatem? --5. et: aut, --6. appendat: appendet. --24. et: si. --29. ad ruinam: de ruina. --34. expavi: ( Ita habebat lectio vetus; sed modo exspectavi superscribitur. )--35. auditorem: adjutorem. --39. animam: animas.
 
@@ -3336,7 +3335,7 @@ Vers. 1. sibi videretur: sibi esse videretur. --2. est: ( Non habetur in cod.)--
 ### CAPUT XXXIII.
 
 
-[0972B] {#pl.29.0972b}
+[972B] {#pl.29.972b}
 CAPUT XXXIII.
 Vers. 9. ego, et absque delicto: ego absque peccato. --14. repetit: repetet. --16. disciplina: disciplinam. --17. avertat: avertet. --23. unus: unum. --24. et: ( Deest in cod. )--30. luce: lumine.
 
@@ -3352,7 +3351,7 @@ Vers. 13. audiét: exaudiet.
 CAPUT XXXVI.
 
 
-[0972C] {#pl.29.0972c}
+[972C] {#pl.29.972c}
 Vers. 6. tribuit: tribuet. --7. illic: illi. --9. et scelera eorum: ( Adduntur in cod. )--10. ut corripiat et loquetur: et corripiet, et loquentur. --11. si autem: sin autem. --16. habente: habentis. --20. noctem: nocte. --22. similis in legislatoribus: similis latoribus. --23. potest: poterit. --27. effundit: infundet. --31. escas: escam.
 
 ### CAPUT XXXVII.
@@ -3366,7 +3365,7 @@ Vers. 23. et: ( Deest in cod. )--31. Pleiadas: Pleiadis. --32. terrae: hominum. 
 ### CAPUT XXXIX.
 
 
-[0972D] {#pl.29.0972d}
+[972D] {#pl.29.972d}
 CAPUT XXXIX.
 Vers. 15. reddat: reddet. --16. Penna struthlonis similis est pennis: Pinna struthionum similis est pinnis. --21. equum: equitem. --24. armatis: armatus. --28. ubi audierit: ubi autem audierit. --30. numquid: aut. --31. commoratur: moratur. --38. non addam: nihil addam.
 
@@ -3378,7 +3377,7 @@ Vers. 1. dixit: ait. --3. facies: facis. --6. in: ( Deest in cod. )--12. stringi
 CAPUT XLI.
 
 
-[0973A] {#pl.29.0973a}
+[973A] {#pl.29.973a}
 Vers. 3. et verbis: verbis. --4. medium: in medium. --8. adhaerebit: haerebunt. --13. praecedit: praecedet. --22. profundum mare; et: fundum maris.
 
 ### CAPUT XLII.
@@ -3389,11 +3388,11 @@ In edito sequitur Prologus B. Hieronymi in Psalterium, quod secundum Septuaginta
 ### LIBER PROVERBIORUM,
 
 
-[0974A] {#pl.29.0974a}
+[974A] {#pl.29.974a}
 LIBER PROVERBIORUM,
 
 
-[0973] {#pl.29.0973}
+[973] {#pl.29.973}
 Quem Hebraei Misle appellant.
 
 ### CAPUT I.
@@ -3403,7 +3402,7 @@ Vers. 4. Adolescenti scientia: ( Lectio vetus adolescenti et habebat; sed modo a
 ### CAPUT II.
 
 
-[0973B] {#pl.29.0973b}
+[973B] {#pl.29.973b}
 CAPUT II.
 Vers. 6. prudentia et scientia: sapientia et prudentia, procedet. (Verbum procedet non est de contextu, sed additur in margine. )--12. et: ( Non habetur in cod. )--15. sunt: ( Non habetur in cod. )--18. enim: ( Deest in cod.)--Ibid. inferos: impios. --20. custodias: custodies.
 
@@ -3414,7 +3413,7 @@ Vers. 3. cordis tui; ( vers. 4) et invenies: cordis tui die sapientiae, soror me
 ### CAPUT IV.
 
 
-[0973C] {#pl.29.0973c}
+[973C] {#pl.29.973c}
 CAPUT IV.
 Vers. 6. conservabit: servabit. --7. posside: ( Ita habebat lectio vetus; modo possides.)-- Ibid. acquire: quaere. --11. ducam: duxi. --13. via: vita. --27. neque: et.--Ibid. enim: ( Non habetur in cod.)--Ibid. cursus: gressus.--Ibid. producet: perducet.
 
@@ -3429,7 +3428,7 @@ Vers. 5. manu: insidiis. --8. in aestate: aestate. --10. manus: manibus pectus. 
 ### CAPUT VII.
 
 
-[0973D] {#pl.29.0973d}
+[973D] {#pl.29.973d}
 CAPUT VII.
 Vers. 1. Fili, honora Dominum, et valebis; praeter eum vero ne timueris alienum: ( Non habentur in cod. )--3. scribe: et scribe. --5. custodiat: custodiant. --8. per plateas juxta angulum, et prope: in platea juxta angulum et propter. --10. decipiendas: capiendas. --16: stravi: et stravi. 18. huberibus, et fruamur cupitis amplexibus donec illucescat dies: huberibus donec illucescat dies, et fruamur cupitis amplexibus. --20. in domum: domum. --23. quod: quia. --24. fili mi; fili.--Ibid. verbis: verba. --26. interfecti: vulnerati.
 
@@ -3437,7 +3436,7 @@ Vers. 1. Fili, honora Dominum, et valebis; praeter eum vero ne timueris alienum:
 CAPUT VIII.
 
 
-[0974B] {#pl.29.0974b}
+[974B] {#pl.29.974b}
 Vers. 1. non: ( Additur in cod. )--11. opibus: ( Non habetur in cod. )--14. est: ( Nec habetur in cod.)--Ibid. prudentia mea: prudentia et mea. --18. superbae: superfluae. --19. enim: ( Non habetur in cod. )--36. laedet: laedit.--Ibid. diligunt: diligent.
 
 ### CAPUT IX.
@@ -3452,7 +3451,7 @@ Vers. 2. Nil: Non. --6. Domini: ( Deest in cod.)--Ibid. operit iniquitas: operie
 ### CAPUT XI.
 
 
-[0974C] {#pl.29.0974c}
+[974C] {#pl.29.974c}
 CAPUT XI.
 Vers. 2. et contumelia: contumelia.--Ibid. est: ( Non habetur in cod. )--5. diriget: dirigit.--Ibid. corruet: corruit. --8. tradetur: traditur. --13. est, celat amici commissum: est, animi celat commissum. --14. corruet: corruit. --15. affligetur: affligitur. --17. etiam: ( Non habetur in cod. )--26. maledicetur: maledicitur. --28. confidit: confidet. --29. possidebit: possidet.
 
@@ -3463,21 +3462,21 @@ Vers. 2. in: ( Deest in cod. )--4. est: ( Non habetur in cod.)--Ibid. ejus quae 
 ### CAPUT XIII.
 
 
-[0974D] {#pl.29.0974d}
+[974D] {#pl.29.974d}
 CAPUT XIII.
 Vers. 5. autem: ( Deest in cod. )--6. peccatorem: peccatores. --9. Lux justorum: Lux autem justorum.--Ibid. autem: ( Non habetur in cod.)--Ibid. extinguetur: extinguatur. Animae dolosae erant in peccatis, justi vero misericordes sunt, et miserentur. --10. autem: ( Deest in cod.)--Ibid. cum: ( Non habetur in cod. )--13. Animae dolosae errant in peccatis; justi autem misericordes sunt et miserantur: ( Non habentur. )--17. autem: ( Deest. )--18. acquiescit: acquiescet. --20. efficietur: efficitur. --21. persequitur: sequetur. --22. relinquit: relinquet. --23. aliis: alii. --24. virgae, odit, etc.: virgae suae, odit, etc. --25. comedit: comedet.
 
 ### CAPUT XIV.
 
 
-[0975A] {#pl.29.0975a}
+[975A] {#pl.29.975a}
 CAPUT XIV.
 Vers. 1. mulier: ( Additur.)--Ibid. aedificat: aedificabit. --3. autem: ( Deest. )--4. manifesta est fortitudo: manifesta fortitudo. --autem: ( Deest in cod. )--7. nescit: nescito. 10. in: ( Additur in cod. )--11. tabernacula justorum: tabernacula autem justorum. --13. occupat: ( Ita habebat lectio vetus; modo occupabit.)--15. filio doloso nihil erit boni: servo autem sapienti prosperi erunt actus, et dirigetur via ejus: ( Non habentur in cod. )--16. a malo: malum. --21. pauperis: pauperi.--Ibid. Qui credit in Domino misericordiam diligit: ( Non habentur in cod. )--23. bono: ( Nec habetur in cod.)--Ibid. ibi: ( Additur in cod. )--31. pauperis: pauperi. --34. autem: ( Deest in cod. )
 
 ### CAPUT XV.
 
 
-[0975B] {#pl.29.0975b}
+[975B] {#pl.29.975b}
 CAPUT XV.
 Vers. 4. autem: ( Non habetur in cod. )--5. in abundanti justitia virtus maxima est; cogitationes autem impiorum eradicabuntur: ( Non habentur in cod. )--10. vitae: ( Deest in cod. )--16. insatiabiles: instabiles. --19. pigrorum: impiorum. --21. suos: ( Non habetur in cod. )--24. semita: semitae. --26. firmabitur ab eo: ( Non habentur in cod. )--27. per misericordiam et fidem purgantur peccata; per timorem autem Domini declinat omnis a malo: ( Desiderantur in cod. )--28. meditabitur obedientiam; os, etc.: meditatur obedientiam; et os, etc. --32. qui autem acquiescit: qui acquiescet. --33. praecedit: praecedet.
 
@@ -3488,21 +3487,21 @@ Vers. 1. Domini: Dei. --2. hominis: hominum. --5. est: ( Additur in cod.)--Ibid.
 ### CAPUT XVII.
 
 
-[0975C] {#pl.29.0975c}
+[975C] {#pl.29.975c}
 CAPUT XVII.
 Vers. 5. ruina: in ruina. --8. vertit: verterit. --11. mittetur: mittitur. --13. recedet: recedit. --15. qui: Et qui. --16. possit: posset.--Ibid. Qui altam facit domum suam, quaerit ruinam; et qui evitat discere, incidet in mala: ( Non habentur in cod. )--18. spoponderit: sponderit. --19. discordias: discordiam.--Ibid. os suum: ostium suum, --23. de: ( Additur in cod. )--28. reputabitur: putabitur.
 
 ### CAPUT XVIII.
 
 
-[0975D] {#pl.29.0975d}
+[975D] {#pl.29.975d}
 CAPUT XVIII.
 Vers. 5. in judicio: ( Desunt in cod. )--6. miscent se rixis, et os ejus jurgia provocat: inmiscent se rixis, et ore ejus jurgia provocant. --8. pigrum dejicit timor; animae autem effeminatorum esurient: ( Non habentur in cod. )--21. diligunt: continent: (Modo ita legitur, erasa veteri lectione, qua videtur fuisse scriptum diligunt.)-- Ibid. comedent: comedunt. --22. mulierem bonam: ( Ita modo legitur, erasa vet. lect.)--Ibid. Qui expellit mulierem bonam, expellit bonum; qui autem tenet adulteram, stultus est et insipiens: ( Non habentur in cod. )--23. affabitur: effabitur.
 
 ### CAPUT XIX.
 
 
-[0976A] {#pl.29.0976a}
+[976A] {#pl.29.976a}
 CAPUT XIX.
 Vers. 1. dives: ( Deest in cod.)--Ibid. sua et: ( Non habentur in cod. )--2. offendet: offendit. --3. et contra: contra. --6. tribuentis: tribuenti. --11. noscitur: loquitur. --12. et hilaritas: hilaritas. --16. negligit viam suam: negliget vias suas. --17. pauperis: pauperi. --18. autem: ( Additur in cod. )--22. melior est pauper: melior pauper.
 
@@ -3514,7 +3513,7 @@ Vers. 2. et: ( Additur in cod. ) 4. ergo: autem.--11. et recta sint: et si recta
 CAPUT XXI.
 
 
-[0976B] {#pl.29.0976b}
+[976B] {#pl.29.976b}
 Vers. 3. placet: placent. --4. est: et. --5. est: ( Abrasum est in cod. )--6. et excors: ( Adduntur in cod. )--12. a malo: in malum. --13. obthurat: obdurat. --21. justitiam: et justitiam. --22. destruxitque: et dextruxit. --27. quae: quia. --28. loquetur: loquitur.
 
 ### CAPUT XXII.
@@ -3524,7 +3523,7 @@ Vers. 3. videt: vidit. --5. autem: ( Deest in cod.)--Ibid. recedit: recedet. --6
 ### CAPUT XXIII.
 
 
-[0976C] {#pl.29.0976c}
+[976C] {#pl.29.976c}
 CAPUT XXIII.
 Vers. 1. apposita sunt: posita sint. --2. in potestate animam: potestatem in animam. --5. pennas: pinnas. --10. agrum: ( Ita habebat lectio vetus; modo agros.)--15. recta: rectum. --17. Non: Ne. --21. symbola: ( Ita habebat lectio vetus; modo sibila.)--28. viderit: invenerit. --30. commorantur: morantur.--Ibid. calicibus: calcibus. (Ita habebat lectio vetus; modo calicibus.)-- Ibid. epotandis: potandis. --32. sed: et. --33. extraneas: extranea.
 
@@ -3535,7 +3534,7 @@ Vers. 10. lapsus: lassus. --14. spem: ( Deest in cod. )--22. consurget: consurgi
 ### CAPUT XXV.
 
 
-[0976D] {#pl.29.0976d}
+[976D] {#pl.29.976d}
 CAPUT XXV.
 Vers. 1. Juda: Judae. --2. est: ( Non habetur in cod. )--9. gratia et amicitia liberant, quas tibi serva, ne exprobrabilis fias: ( Desunt in cod. )--15. lenietur; linitur.--Ibid. confringet: confringit. --17. satiatus oderit: satiatus tui oderit. --18. suum: ( Non habetur in cod. )--20. qui: et qui.--Ibid. sicut tinea vestimento, et vermis ligno; ita tristitia viri nocet cordi: ( Non habentur in cod. )
 
@@ -3543,7 +3542,7 @@ Vers. 1. Juda: Judae. --2. est: ( Non habetur in cod. )--9. gratia et amicitia l
 CAPUT XXVI.
 
 
-[0977A] {#pl.29.0977a}
+[977A] {#pl.29.977a}
 Vers. 2. sicut: nam sicut.--Ibid. alta: aliam. --4. responde: respondeas. --6. verba: verbum. --7. habet: habeat. --12. insipiens: stultus. --13. Leo est in via, et leaena: leaena est in via, leo. --15. super: sub. --17. impatiens, et: et impatiens. --26. consilio: concilio. --27. incidet: incidit.
 
 ### CAPUT XXVII.
@@ -3557,19 +3556,19 @@ Vers. 2. quae dicuntur, vita ducis: quo ducuntur, vita principis. --5. non: ( De
 ### CAPUT XXIX.
 
 
-[0977B] {#pl.29.0977b}
+[977B] {#pl.29.977b}
 CAPUT XXIX.
 Vers. 1. ei: ( Non habetur in cod. )--2. gemet: gemit. --6. involvet: involvit. --8. vero: ( Additur in cod. )--10. autem: ( Deest in cod. )--12. habet: habebit. --15. tribuit: tribuet.--Ibid. voluntati: voluptati. --18. vero: ( Non habetur in cod. )--20. stultitia: stulti. --21. nutrit: nutrierit. --24. participat odit animam suam; adjurantem: partitur, odit animam suam; aut si jurantem.--Ibid. audit: ( Deest in cod.)--Ibid. indicat: ( Ita modo legitur, abrasa vet. lect. qua judicat scriptum fuisse videtur. )--27. Abominantur justi virum impium: Abominatio justorum vir iniquus.--Ibid. et abominantur impii, etc.: abominantur autem impii, etc.--Ibid. Verbum custodiens filius, extra perditionem erit: ( Desunt in cod. )
 
 ### CAPUT XXX.
 
 
-[0978A] {#pl.29.0978a}
+[978A] {#pl.29.978a}
 CAPUT XXX.
 Vers. 4. et: aut. --9. nomen Dei: nomen Domini Dei. --14. suis: ( Deest in cod. )--16. satiatur: satiabitur.--Ibid. aqua ( Non habetur in cod. )--17. effodiant eum: ( Additur eum.)--20. est et via: est via. --21. quartum non: quartum quod non. --23. et per ancillam: per ancillam. --24. minima: animae. --25. qui praeparat: quae praeparant. --27. suas: ( Deest in cod. )--29. quod incedit: quod non incedit. --32. apparuit; apparuerit.--Ibid. suo: ( Deest in cod. )--33. eliciendum: ( Ita habebat lectio vetus; sed, ea abrasa, ejiciendum scribitur. )
 
 
-[0978B] {#pl.29.0978b}
+[978B] {#pl.29.978b}
 VERBA LAMUELIS REGIS,
 VISIO QUA ERUDIVIT EUM MATER SUA.
 ( In Cod. habetur Lamuel.)
@@ -3582,14 +3581,14 @@ Vers. 7. sui ( Deest in cod. )--11. confidit: confidet. --17. fortitudine: forti
 ECCLESIASTES,
 
 
-[0977] {#pl.29.0977}
+[977] {#pl.29.977}
 Qui ab Hebraeis Coheleth appellatur.
 
 ### CAPUT I.
 CAPUT I.
 
 
-[0977C] {#pl.29.0977c}
+[977C] {#pl.29.977c}
 Vers. 1. Ecclesiastae: Ecclesiastes. --2. et: ( Deest in cod. )--6. Meridiem: (Diem habebat lectio vetus; sed meridiem modo.)--Ibid. in circuitu: circuitu. --7. in mare: mare. --8. saturatur; ( Ita habebat lectio vetus; modo saturabitur.)-- Ibid. impletur: ( Additur in cod. )--11. nec: ne. --13. et investigare: investigare.--Ibid. occuparentur: occupentur. --16. sapienter et didici: et didici sapienter. --17. errores: errorem. --18. addit et laborem: addit dolorem.
 
 ### CAPUT II.
@@ -3599,7 +3598,7 @@ Vers. 1. ergo: ego. --3. meum: ( Deest in cod.)--Ibid. quo: quod. --4. et planta
 ### CAPUT III.
 
 
-[0977D] {#pl.29.0977d}
+[977D] {#pl.29.977d}
 CAPUT III.
 Vers. 5. amplexibus: complexibus. --21. Adam: hominum.--Ibid. si: ( Non habetur in cod. )
 
@@ -3610,7 +3609,7 @@ Vers. 1. alia: alias.--Ibid. et vidi calumnias: ( Adduntur in cod. )--3. felicio
 ### CAPUT V.
 
 
-[0978C] {#pl.29.0978c}
+[978C] {#pl.29.978c}
 CAPUT V.
 Vers. 2. invenietur: invenitur. --5. facias: faciat.--Ibid. contra sermones tuos: super sermonem tuum. --6. plurimae sunt vanitates: plurimae vanitates. --7. super: ( Additur in cod.)--Ibid. hos: hoc. --9. fructum non capiet: fructus non accipiet.
 
@@ -3625,7 +3624,7 @@ Vers. 3. futurum: futurus. --4. per tristitiam: prae tristitia. --8. perdet: per
 ### CAPUT VIII.
 
 
-[0978D] {#pl.29.0978d}
+[978D] {#pl.29.978d}
 CAPUT VIII.
 Vers. 8. potestate: ditione. --10. cum: dum.--Ibid. est: ( Non habetur in cod. )--13. transient: transeant.--Ibid. Domini: Dei. --14. mala: multa.--Ibid. judico: judicio. --15. suae: ( Deest in cod.)--Ibid. Deus: Dominus. --17. inveniat: inveniet.
 
@@ -3633,7 +3632,7 @@ Vers. 8. potestate: ditione. --10. cum: dum.--Ibid. est: ( Non habetur in cod. )
 CAPUT IX.
 
 
-[0979A] {#pl.29.0979a}
+[979A] {#pl.29.979a}
 Vers. 2. deierat: ( Ita habebat lectio vetus; modo dixerat.)--3. deducentur: deducantur. --4. vivus: vivens. --5. esse: ( Non habetur in cod. )--9. et in labore: et in labore. (Additur vero in.)--11. ad aliud: alio. --12. in: ( Deest in cod. )--15. inventusque est in ea: inventusque in ea.--Ibid. et liberavit: liberavit.
 
 ### CAPUT X.
@@ -3643,7 +3642,7 @@ Vers. 8. incidet: incidit. --9. affligetur: affligitur. --10. hebetatum fuerit: 
 ### CAPUT XI.
 
 
-[0980A] {#pl.29.0980a}
+[980A] {#pl.29.980a}
 CAPUT XI.
 Vers. 3. in: ( Additur in cod. )--6. semen tuum: sementem tuam. --9. ergo: ( Deest in cod. )--10. enim: ( Additur in cod. )
 
@@ -3655,14 +3654,14 @@ Vers. 2. tenebrescant: tenebrescat. --4. humiditate: humilitate. --8. et: ( Non 
 CANTICUM CANTICORUM SALOMONIS,
 
 
-[0979] {#pl.29.0979}
+[979] {#pl.29.979}
 Quod Hebraice dicitur Sirhasirim.
 
 ### CAPUT I.
 CAPUT I.
 
 
-[0979B] {#pl.29.0979b}
+[979B] {#pl.29.979b}
 Vers. 1. Osculetur me, etc.: [** Vox Ecclesiae:] Osculetur me. (Hae voces signatae sunt in margine exemplaris Gothici, et quia videntur scriptae eadem manu qua contextus, propterea eas transcripsi, et hac ** nota signavi. )--4. in odorem unguentorum tuorum: ( Desunt in cod. )--5. Nigra: [** Vox sinagogae:] Nigra. --6. decoloravit. (decoravit habebat lectio vetus; modo ut in excussa.)--Ibid. vineis: in vineis. --7. Indica; [** Vox Ecclesiae:] indica. --8. Si ignoras: [** Vox Christi:] Si ignoras.--Ibid. pulcherririma: pulchra. --10. monilia; manilia. --13. Fasciculus: [** Vox Ecclesiae:] Fasciculum. --15. Ecce: [** Vox Christi:] Ecce. --16. Ecce [** Vox Ecclesiae:] Ecce. --17. tigna: tecta.
 
 ### CAPUT II.
@@ -3672,7 +3671,7 @@ Vers. 1. ego: [** Vox Christi:] ego. --3. sicut, etc.: [** Vox Ecclesiae:] sicut
 ### CAPUT III.
 
 
-[0979C] {#pl.29.0979c}
+[979C] {#pl.29.979c}
 CAPUT III.
 Vers. 1. noctes: noctem. --4. pertransissem: transissem. --6. Quae, etc.: [** Vox Christi:] Quae. --7. En: [** Ecclesia de Christo dicit:] En. --8. et ad bella: et bella. --11. desponsationis: dispositionis.
 
@@ -3684,20 +3683,20 @@ Vers. 1. Quam, etc.: [** Vox Christi:] Quam.--Ibid. monte: montibus. --3. ita et
 CAPUT V.
 
 
-[0979D] {#pl.29.0979d}
+[979D] {#pl.29.979d}
 Vers. 1. Veniat, etc.: [** Vox Ecclesiae:] Veniat.--Ibid. veni, etc.: [** Vox Christi:] Veni.--Ibid. et bibite: bibite. --2. vox, etc.: [ Vox Ecclesiae:] Vox.--Ibid. Aperi, etc.: [** Vox Christi:] Aperi. --4. Dilectus, etc.; [** Vox Ecclesiae:] Dilectus.--Ibid. suam: ( Additur in cod. )--5. et: ( Deest in cod. )--6. ostii mei aperui: ostii aperui. --7. et vulneraverunt me: ( Adduntur in cod.)--Ibid. meum: ( Additur in cod. )--9. Qualis, etc.: [** Vox sinagogae ad Ecclesiam:] Quis, etc. --10. Dilectus, etc.: [** Vox Ecclesiae ad sinagogam:] Dilectus. --13. arcolae: areola. --16. ipse: iste. --17. Quo, etc.: [** Vox sinagogae ad Ecclesiam:] Quo.
 
 ### CAPUT VI.
 
 
-[0980B] {#pl.29.0980b}
+[980B] {#pl.29.980b}
 CAPUT VI.
 Vers. 1. Dilectus etc.: [** Vox Ecclesiae ad sinagogam:] Dilectus.--Ibid. aromatum: aromatis. --3. Pulchra etc.: [** Vox Christi:] Pulchra.--Ibid. ordinata: ordinatae. --5. ascenderum: ascendunt. --6. sicut cortex mali punici, sic genae tuae absque occultis tuis: ( Adduntur in cod. )--9. castrorum: ( Additur in cod.--Ibid. ordinata?: ordinate? --10. convallium, et: convallis, ut. --11. conturbavit: turbavit. --12. Sunamitis: Sulamitis. (Ita habebat lectio vetus; modo ut in excussa. )
 
 ### CAPUT VII.
 
 
-[0980C] {#pl.29.0980c}
+[980C] {#pl.29.980c}
 CAPUT VII.
 Vers. 1. Sunamite: Sulamite: (Nunc etiam Sunamite.)-- Ibid. filia: filiae.--Ibid. monilia: manilia. --8. et apprehendam: apprehendam. --11. Veni, etc.: [** Vox Ecclesiae ad Christum:] Veni. --13. in portis: in hortis.
 
@@ -3709,37 +3708,37 @@ Vers. 1. deosculer te: ( Deest te in cod. )--4. neque: et. --5. Quae est: [** Vo
 ### LIBER SAPIENTIAE.
 
 
-[0980D] {#pl.29.0980d}
+[980D] {#pl.29.980d}
 LIBER SAPIENTIAE.
 
 ### CAPUT I.
 
 
-[0979] {#pl.29.0979}
+[979] {#pl.29.979.2}
 CAPUT I.
 
 
-[0979D] {#pl.29.0979d}
+[979D] {#pl.29.979d.2}
 Vers. 5. A superveniente: superveniente. --8. non potest latere, nec: non poterit latere, sed nec. --9. enim: ( Deest in cod.)--Ibid. sermonum: sermonis.--Ibid. ad Deum: ad Dominum.--Ibid. iniquitatum: iniquitatis. --11. sermo obscurus: responsum absconditum.--Ibid. occidit: occidet. --14. in terra: in terra viventium. --15. Justitia enim perpetua est et immortalis: Justitia enim immortalis est. --16. impii autem, etc.: injustitia enim, mortis est acquisitio; impii autem, etc.
 
 ### CAPUT II.
 CAPUT II.
 
 
-[0980D] {#pl.29.0980d}
+[980D] {#pl.29.980d.2}
 Vers. 1. est tempus: ( Additur in cod. est.)--2. tanquam non: tanquam qui nati non.--Ibid. flatus: afflatus.--Ibid. commovendum: comburendum. --3. extinctus: extincta.--Ibid. nostrum: ( Deest in cod.)--Ibid. mollis aer: lubricus aer.--Ibid. et transibit vita nostra tanquam vestigium nubis: ( Desunt in cod.)--Ibid. nebula: ( Non habetur in cod.)--Ibid. dissolvetur: difundetur. --4. et nomen, etc.: ( Hoc in loco integra linea erasa est, et litteris Gothicis recentioribus, quae sequuntur, sunt superscripta: Et vita nostra tanquam vestigia nubis, et sicut nebula dissolvetur, quae efugata est a radiis solis, et a calore illius agravata. Et nomen, etc.--5. Umbrae enim transitus est tempus nostrum, et non: ( Haec etiam verba scribuntur litteris Gothicis recentioribus, in principio eorum quibusdam vetustis abrasis.)--Ibid. revertitur: revertetur.--Ibid. in juventute: juventute. --7. pratum: paratum. --9. Nemo vestrum exors sit luxuriae nostrae: ubique. ( Haec etiam verba sunt recentius scripta, aliquibus vetustis abrasis; et nostrum scribitur loco vestrum.)--10. veterano nec revereamur: veterani revereamur. --11. invenitur: invenietur. --12. contrarius est operibus: contrarius operibus. --13. se scientiam Dei habere: scientiam Dei se habere. --15. nobis: enim nobis.--Ibid. vita: et vita. --19. ut sciamus: et sciamus; --20. ei: ( Deest in cod. )--24. autem: ( Non habetur in cod. )--25. autem: ergo.
 
 ### CAPUT III.
 
 
-[0981A] {#pl.29.0981a}
+[981A] {#pl.29.981a}
 CAPUT III.
 Vers. 2. et: ( Non est in cod. )--7. justi: ( Deest in cod. )--9. electis ejus: dilectis illius. --11. eorum: illorum sunt, --12. sunt: ( Non habetur in cod. )--13. et: ( Deest in cod.)--Ibid. habebit fructum: habebit enim fructum.--Ibid. sanctarum: ( Additur in cod. )--15. concidit: concidet. --18. Et: ( Non habetur in cod.)--Ibid. fuerint: erunt. --19. consummationis: consummationes.
 
 ### CAPUT IV.
 
 
-[0981B] {#pl.29.0981b}
+[981B] {#pl.29.981b}
 CAPUT IV.
 Vers. 1. immortalis est enim memoria: immortalitas enim est in memoria.--Ibid. quoniam et apud: quoniam apud. --2. eam: ( Deest in cod.)--Ibid. se eduxerit: seduxerit. --4. a vento: vento. --5. enim: ( Non habetur in cod.)--Ibid. inutiles, et acerbi: inutiles sunt et acerbi. --6. in: ( Deest in cod. )--7. si morte: si qua morte. --10. factus dilectus: factus est dilectus. --11. aut ne fictio: aut afflictio. --12. inconstantia: instantia. --14. praecordiis talia: praecordiis suis talia. --17. enim: ( Additur in cod.)--Ibid. de illo: de illis. --19. periet: peribit.
 
@@ -3747,76 +3746,76 @@ Vers. 1. immortalis est enim memoria: immortalitas enim est in memoria.--Ibid. q
 CAPUT V.
 
 
-[0981C] {#pl.29.0981c}
+[981C] {#pl.29.981c}
 Vers. 2. insperatae salutis dicentes intra se: insperatae salutis gementes prae angustia spiritus dicent inter se. (Adduntur gementes prae angustia spiritus.)--3. in derisum: in risu. --5. ecce quomodo: quomodo ergo. ( Additur vero ergo.)--6. intelligentiae: ( Additur in cod. )--7. et ambulavimus vias: ambulavimus solitudines. --8. Quid: Quod. --9. praecurrens: percurrens. --11. cujus nullum invenitur: et nullum invenietur.--Ibid. transvolavit: volavit. Ibid. invenitur: invenietur. --12. sagitta emissa: sagittae emissae. --14. in inferno hi qui: ( Adduntur in cod. )--15. est, quae a vento tollitur: ( Adduntur in cod. )--17. et in brachio sancto suo: et brachio suo. --18. Et accipiet armaturam zelus: ( Ita habet lectio vetus; recentius vero in haec mutatur, Et accipient armaturam coeli.)--20. inexpugnabile: inexpugnabilem. --21. acuet autem diram iram: acuet autem iram. (Ita habet lectio vetus; recentius vero additur duram.)--22. et ad, etc.; ( Deest et.)--23. excandescet: et excandescet. --24. perducet: ( Additur in cod.)--Ibid. illorum: ( Deest in cod. )
 
 ### CAPUT VI.
 
 
-[0981D] {#pl.29.0981d}
+[981D] {#pl.29.981d}
 CAPUT VI.
 Vers. 1. vires: virtus.--Ibid. prudens quam: prudens magis quam. --7. conceditur: concedetur. --8. cujusquam Deus, nec reverebitur magnitudinem cujusquam: cujusdam Dominus, nec reverebitur magnitudinem cujusdam Deus. --9. cruciatio: cruciatus. --10. ergo reges: ergo, o reges. --11. juste judicabuntur: justa justificabuntur.--Ibid. justa: ista. --13. marcescit: marcescat.--Ibid. invenitur: invenietur. --14. prior: priorem. --foribus: in foribus. --16. ergo: enim. --17. in viis ostendet: in viis suis ostendet.--Ibid. hilariter: hilarior. --18. est disciplinae: est et disciplinae. (Additur et.)--19. custodia: custoditio. --21. deducit: deducet.--Ibid. perpetuum: ( Additur in cod. ) 22. et sceptris o reges: et stematibus reges. --24. sacramenta: sacramentum. --25. talis homo: ista. --26. sapientium: sapientiae.
 
 ### CAPUT VII.
 
 
-[0982A] {#pl.29.0982a}
+[982A] {#pl.29.982a}
 CAPUT VII.
 Vers. 1. omnibus: hominibus.--Ibid. factus: finctus. --2. decem: ( Ita modo legitur, erasa veteri lectione, qua novem videtur fuisse scriptum.)--Ibid. coagulatus sum in sanguine: coagulatus in sanguine. --3. in similiter: similiter in.--Ibid. et primam: primam.--Ibid. omnibus: hominibus. --4. in involumentis: involumentum. --7. venit in me: invenit me. --10. dilexi illam et proposui pro luce habere: ( Haec scribuntur in margine, abrasa e contextu una alterave dictione.)--Ibid. inextinguibile: inextinctum. --12. in omnibus: in his omnibus.--Ibid. me: ( Additur in cod. )--15. dedit ( additur in cod.)--Ibid. digna horum: digne ea. --16. operum scientiae disciplina: opera scientiae et disciplina. --18. initium et: initium enim et.--Ibid. vicissitudinum permutationes, et consumationes temporum: ( Haec superscribuntur, abrasa veteri lectione. )--20. virgultorum: arborum. --22. intelligentiae: intelligibilis.--Ibid. certus: manifestus.--Ibid. vetat: vetet. --23. capiat: capit.--Ibid. intelligibilis: intelligibiles. --24. ubique propter: ubique et capit propter. --26. emanatio: emundatio.--Ibid. est: ( Desideratur.)--Ibid. Dei syncera: syncera Dei.--Ibid. in eam: in illa. --27. innovat: invocat.--Ibid. transfert: transferens.--Ibid. constituit: constituet. --28. enim: ( Non est in cod. )--29. invenitur prior: purior invenietur.
 
 ### CAPUT VIII.
 
 
-[0982B] {#pl.29.0982b}
+[982B] {#pl.29.982b}
 CAPUT VIII.
 Vers. 1. ergo: enim. --2. et exquisivi eam: exquisivi.--Ibid. quaesivi: exquisivi.--Ibid. mihi eam assumere: mihi assumere. --5. Et: Sed. --7. labores hujus magnas habent: dilectio illius multas habet.--Ibid. prudentiam: sapientiam.--Ibid. hominibus: hominis. --8. multitudinem: similitudinem. --10. propter: per.--Ibid. juvenis: et juvenes. --11. et acutus: acutus. --13. Praeterea: Et. --16. meam: ( Non est in cod.)--Ibid. non enim habet: non habet enim. --17. immortalis: immortalitas. --18. honestas: divitiae. --20. coinquinatum: incoinquinatum. --21. possem: possum.--Ibid. sapientia: summa sapientiae.--Ibid. adii: ( Ita modo superscribitur, erasa veteri lectione, qua audivi scriptum fuisse conjectura est. )
 
 ### CAPUT IX.
 
 
-[0982C] {#pl.29.0982c}
+[982C] {#pl.29.982c}
 CAPUT IX.
 Vers. 1. patrum meorum: parentum nostrorum. (Lectio recens est. )--2. facta est: ( Ita habebat lectio vetus; modo, ea erasa, factae sunt superscribitur. )--5. sum: ( Deest in cod.)--Ibid. tuae, homo, etc.: tuae sum, homo, etc. --8. et dixisti me aedificare: dixisti aedificare.--Ibid. altare: aram. --9. sapientia tua: sapientia.--Ibid. et affuit: affuit.--Ibid. directum: rectum. --10. magnitudinis tuae: agnitionis tuae.--Ibid. ut sciam: et sciam. --11. operibus: actibus. --13. Deus: Dominus. --15. corpus enim quod corrumpitur: corruptibile enim corpus. --16. terra: terris.--Ibid. cum labore: ( Adduntur in cod. )--17. sciet: scivit. --18. sint: sunt.--Ibid. didicerint: didicerunt. --19. Nam per sapientiam sanati: Et per sapientiam salvati.
 
 ### CAPUT X.
 
 
-[0982D] {#pl.29.0982d}
+[982D] {#pl.29.982d}
 CAPUT X.
 Vers. 1. primus formatus est: primum finctus est.--Ibid. a Deo: ( Non habetur in cod. )--3. fraternitas: fraternitatis: (Ita modo legitur; cum prius fraternitas fuisset scriptum. )--4. quod: quem.--Ibid. sanavit: salvavit. --5. superbiae: nequitiae.--Ibid. extulissent: contulissent.--Ibid. conservavit: servavit.--Ibid. misericordiam: misericordia. --7. quibus: cujus.--Ibid. incerto: in consummato.--Ibid. figmentum salis: staticulus salis. --8. Sapientiam enim: Sapientiam autem--Ibid. et; ( Non habetur in cod.)--Ibid. suae: ( Additur in cod. )--9. autem hos qui se observant: enim hos qui sibi famulantur. --10. autem: ( Deest in cod. )--11. illum affuit illi, et honestum fecit illum: ( Hoc in loco erasa est integra linea, et subjecta verba superscribuntur, illum affuit, et honestum illum fecit.)--12. certamen forte dedit illi: certaminis fortis bravium dedit ei.--Ibid. potentior: potens. --13. justum: ( Deest in cod.)--Ibid. descenditque: descendit. --14. deprimebant: comprimebant. --16. servi Dei: famuli Domini. --17. et deduxit: deduxit.--Ibid. luce stellarum per noctem: flamma stellarum nocte. --18. et transtulit: transtulit.--Ibid. per aquam. ( Additur per.)
 
 ### CAPUT XI.
 
 
-[0983A] {#pl.29.0983a}
+[983A] {#pl.29.983a}
 CAPUT XI.
 Vers. 2. desertis fixerunt casas: secretis fixerunt tabernacula. --5. sui; cum: sui; in eis cum. --6. deessent: deesset. --8. Qui cum minuerentur: Quo commonerentur.--Ibid. dedisti illis: illis autem dedisti.--Ibid. insperale: insperatae salutis; ( Additur salutis.)--14. Dominum: Deum.--Ibid. in: ( Non est. )--15. prava: parva.--Ibid. deriserunt, in finem: deriserunt isti sicientes, in finem. (Adduntur isti sicientes.)--16. iniquitates: iniquitatis. --18. invisa: informi. --19. aut ignotas: et ignotas.--Ibid. immittentes: committentes. 25. eorum: horum. Ibid. aut fecisti: ( Desunt in cod. )--26. posset; possit. --27. sunt Domine: sunt Dominator Domine.
 
 ### CAPUT XII.
 
 
-[0983B] {#pl.29.0983b}
+[983B] {#pl.29.983b}
 CAPUT XII.
 Vers. 1. Quam bonus et suavis est, Domine, spiritus: ( Superscribuntur litteris recentioribus, aliquibus verbis prioris lectionis erasis. )--2. Ideoque eos: propter quod hos.--Ibid. de quibus: de his quibus: (Additur his.)-- Ibid. admones: admonens.--Ibid. et alloqueris: ( Additur et.)--3. Illos: Et illos.--Ibid. sanctae tuae: sanctae tuae odiens.--Ibid. quos exhorruisti: ( Adduntur in cod. )--5. suorum: ( Deest in cod.)--Ibid. et devoratores: ( Superscribuntur, erasa veteri lectione. )--7. terra: in terra. --8. ut illos: ut illas. --11. enim: ( Additur. )--12. in conspectu tuo: in conspectum tuum. --13. Non: nec.--Ibid. judicium: ( Scribitur inter lineas, abrasa quadam littera post verbum judicas.)--15. perdidisti: tu perdidisti.--Ibid. condemnare: condemnas, et. --17. et horum qui te nesciunt, audaciam traducis: et hos qui sciunt audatia traducis. (Ita habet vetus lectio; recentius audatiam est scriptum. )--18. judicas, et, etc.: judicas peccatores, et, etc.--Ibid. volueris: voles. --19. judicans: ( Non habetur in cod. )--20. possent: possint. --22. et cum de: et de.--Ibid. misericordiam tuam: misericordiam. --26. et increpationibus: increpationis. --27. condemnationis eorum veniet super illos: condemnationis illis venit.
 
 ### CAPUT XIII.
 
 
-[0983C] {#pl.29.0983c}
+[983C] {#pl.29.983c}
 CAPUT XIII.
 Vers. 1. in: ( Deest in cod.)--Ibid. quis: qui. --3. Quorum si specie delectari deos putaverunt: Quod si specie delectati deos estimaverunt. --4. ab illis quoniam qui haec fecit: ab ipsis quanto qui haec constituit. --9. Dominum: Dominatorem. --10. autem: enim.--Ibid. et similitudines: similitudines. --11. secuerit: secat.--Ibid. usus: ausus. --12. reliquiis: reliquias.--Ibid. ejus: hujus. --13. est: ( Non habetur in cod.)--Ibid. faciat: facit.--Ibid. vacuitatem suam: ostium suum. --14. fuco: fusco. --15. faciat ei: faciens illi.--Ibid. et in pariete: in pariete.--Ibid. et confirmans: ( Additur et.) 19. inutilis: indigens.
 
 ### CAPUT XIV.
 
 
-[0983D] {#pl.29.0983d}
+[983D] {#pl.29.983d}
 CAPUT XIV.
 Vers. 1. feros: feroces. --2. enim: quidem. --4. es ex omnibus: ( Adduntur.)--Ibid. sanare: salvare.--Ibid. aliquis adeat mare? ( vers. 5.) Sed ut non essent vacua: ( Erasa veteri lectione, superscribitur, aliquis adeat. Sed ut non esset vacua.) 5. propter hoc: ( Adduntur in cod.)--Ibid. et: ( Deest in cod.)--Ibid. ratem: rates. --6. Sed ab initio: Sed et ab initio. --8. autem: enim.--Ibid. et ipsum: ipsum. --11. Propter hoc et idolis nationum non erit respectus; quoniam creaturae Dei in odium factae sunt, et in tentationem animabus: Propter quod et in idolis nationum erit dubitatio, quoniam creaturae Dei in abominatione factae sunt, et tentationem scandali animis. --12. corruptio vitae est: corruptio vitae. --14. hominum haec adinvenit: hominum venit. --15. fecit: facit.--Ibid. et illum: illum.--Ibid. quasi: ( Deest in cod. )--17. Et: ( Non habetur in cod.)--Ibid. palam: facie.--Ibid. hoc: ( Non habetur in cod.)--Ibid. essent: habitarent.--Ibid. reges: regem. --18. et: ( Non est in cod.)--Ibid. eximia diligentia: eximiam diligentiam. --19. illi: huic.--Ibid. assumpsit: assumpserat. --20. hominum: ( Deest in cod.)--Ibid. abducta: adducta.--Ibid. fuerat: est. --22. inscientiae: ignorantiae. --23. sacrificia: mysteria. --24. invidiam: insidias. --25. et infidelitas: infidelitas. --26. Dei: Domini.--Ibid. inconstantia: ( Deest in cod.)--Ibid. impudicitiae: impudicitia. --28. certe: ( Non est in cod.)--Ibid. peierant: perjurant. --29. noceri: laedi. --31. jurantium: juratorum.--Ibid. in justorum: in injustorum.
 
 ### CAPUT XV.
 
 
-[0984B] {#pl.29.0984b}
+[984B] {#pl.29.984b}
 CAPUT XV.
 Vers. 2. apud te: ( Desunt in cod. )--6. sunt: ( Non habetur in cod. )--7. similiter quae his sunt contraria: quae his sunt contraria similiter. --8. et cum labore vano: Et male laborans vanum.--Ibid. et post: post.--Ibid. se: ( Non est in cod.)--Ibid. quam: quae. --10. enim: ( Deest in cod.)--Ibid. supervacua: ( Ita superscribitur, eraso priori verbo. )--11. qui se finxit et: qui finxit eum et.--Ibid. insufflavit: flavit.--Ibid. ei: illi. (Sed additur. )--12. Sed et aestimaverunt lusum: sed aestimaverunt ludum. --13. Hic: Iste.--Ibid. se: ( Deest in cod.)--Ibid. omnes delinquere: omnes quoque delinquere. --15. percipiendum: recipiendum. --16. illos: illa.--Ibid. illos : illa. --18. miserrima: deterrima.--Ibid. illis: aliis.
 
@@ -3824,85 +3823,85 @@ Vers. 2. apud te: ( Desunt in cod. )--6. sunt: ( Non habetur in cod. )--7. simil
 CAPUT XVI.
 
 
-[0984C] {#pl.29.0984c}
+[984C] {#pl.29.984c}
 Vers. 1. haec et per: hoc per.--Ibid. digne: digna. --5. colubrorum: serpentium. --6. sed: ( Deest in cod.)--Ibid. in perpetuum: usque ad finem. --7. te: ( Additur in cod. )--9. enim: autem, --11. incidentes: incedentes. --13. Tu es enim, Domine, qui vitae: Tu enim vitae. --14. quidem: ( Non habetur in cod. )--15. sed tuam: tuam autem. --16. aquis: pluviis.--Ibid. pluviis: imbribus.--Ibid. passi, et per, etc.: passi sine excusatione, et per, etc. --17. vindex: defensor. --19. exardescebat undique: ardebat. --21. substantiam enim tuam et dulcedinem: substantia enim tua dulcedinem.--Ibid. quisque: quis. --23. etiam suae: etiam viri suae. --24. exardescit: excandescit. --25. tunc in omnia: tunc omni.--Ibid. deserviebant ad voluntatem eorum qui a te desyderati sunt: deserviebat ad voluntatem horum qui te intelligebant. --26. nativitatis fructus pascunt homines: nativitates fructuum pascunt hominem. --28. praevenire solem ad benedictionem tuam: pervenire solem ad gratiarum actionem.--Ibid. te adorare: te Deum adorare. --29. fides: spes.--Ibid. disperiet tanquam aqua supervacua: disperibit tanquam aqua inutilis.
 
 ### CAPUT XVII.
 
 
-[0984D] {#pl.29.0984d}
+[984D] {#pl.29.984d}
 CAPUT XVII.
 Vers. 1. Domine: ( Deest in cod.)--Ibid. verba tua: opera tua: (Adduntur in cod. )--4. illis: ( Non est in cod. )--5. nulla vis poterat: nullam poterat.--Ibid. lumen: lucem. --6. quae videbantur: quae non videbantur. --7. sapientiae gloria correptio: sapientia et gloria correpti. --8. promittebant: permittebant.--Ibid. perturbationes: turbationes. --9. quem: quum.--Ibid. se: ( Additur in cod. )--10. Frequenter enim praeoccupant pessima, redarguente conscientia: ( Desunt in cod. )--11. condemnationis: condemnati.--Ibid. perturbata: conturbata. --13. computat: putat. --15. animae: animi. --16. reclusus: inclusus. --19. precipitatarum petrarum: praecipitatorum saxorum.--Ibid. de altissimis: e curvatis. --21. superventura illis erat: superventurae illis erant.
 
 ### CAPUT XVIII.
 
 
-[0985A] {#pl.29.0985a}
+[985A] {#pl.29.985a}
 CAPUT XVIII.
 Vers. 1. tuis: ( Additur in cod.)--Ibid. per: ( Additur in cod.)--Ibid. te: ( Deest in cod. )--2. donum: ( Additur in cod. )--3. Propter quod ignis: pro quibus ignem. --6. enim: ( Additur in cod.)--Ibid. cognata est a patribus: cognita est a parentibus. --7. sanitas: salus. --8. laesisti: excruciasti.--Ibid. et nos: nos. --9. justitiae legem in concordiam disposuerunt: divinitatis legem in concordia disposuerunt eadem.--Ibid. et bona: bona.--Ibid. recepturos justos, patri omnium decantantes laudes: percepturos ustos patriam decantantes laudem. --11. est: ( Non habetur in cod. )--13. primum: ( Deest in cod.)--Ibid. se: ( Additur in cod. )--15. exiliens: ( Deest in cod.)--Ibid. de coelo: e coelo.--Ibid. sedibus: ( Additur in cod. )--17. malorum: horrendorum. --18. mortis: ( Non habetur in cod. )--21. deprecari pro populis proferens: propugnavit proferens.--Ibid. allegans: alligans.--Ibid. necessitati: calamitati. --22. in virtute: virtute.--Ibid. illum qui se vexabat: vexatorem. --23. impetum: iram. --25. His autem cessit: Haec autem his cessit: (Ita superscribitur, erasa vet. lect.)--Ibid. sola: solita.
 
 ### CAPUT XIX.
 
 
-[0986A] {#pl.29.0986a}
+[986A] {#pl.29.986a}
 CAPUT XIX.
 Vers. 2. quoniam cum ipsi permisissent ut se educerent: quoniam ipsi cum reversi essent ut seducerent.--Ibid. consequebatur illos poenitentiae actus: persequebantur illos poenitentia acti. --3. luctum: luctus. --4. illos: ( Deest in cod.)--Ibid. commemorationem: memoriam.--ibid. repleret punitio: replerent punitione. --6. enim: ( Additur in cod.)--Ibid. refigurabatur: figurabatur. --7. obumbrabat: adumbrabat. --8. videntes tua mirabilia: videntes mirabilia. --9. escam. ( Deest in cod.)--Ibid. qui: ( Ita habebat lectio vetus: modo quia.)--10. terra muscas: de terra sciniphes. --11. escas: escam. --12. ascendit illis: ( Additur illis.)--13. advenas; ( Ita modo superscribitur, erasa veteri lectione, qua adventantes legebatur.)--Ibid. redigebant: accipiebant. --14. haec: hoc.--Ibid. quidem: quis.--Ibid. erat: erit. --16. sicut illi in etc.: sicut et illi qui in etc. --17. elementa dum convertuntur: elementum convertebatur.--Ibid. aestimari ex ipso visu certo potest: est aestimare ex ipso certo visu. --19. supra suam virtutem: suae virtutis oblitus. --20. bonam: ambrosiam.--Ibid. tuum: ( Additur in cod. )
 
 ### ECCLESIASTICUS.
 
 
-[0986B] {#pl.29.0986b}
+[986B] {#pl.29.986b}
 ECCLESIASTICUS.
 
 ### D. HIERONYMI PRAEFATIO.
 
 
-[0985] {#pl.29.0985}
+[985] {#pl.29.985}
 D. HIERONYMI PRAEFATIO.
 
 
-[0985B] {#pl.29.0985b}
+[985B] {#pl.29.985b}
 IMPRESS. lin. 1. nobis et: nobis est et.--Lin. 2. alios: ( Ita superscribitur, erasa veteri lectione, quae aliorum videtur habuisse.)--Lin. 7. extraneos posse et discentes: alios posse et dicentes.--Lin. 8. amplius: ( Additur in cod.)--Ibid. lectionis: ( Deest in cod.)--Lin. 12. discere, et illorum periti fieri: discerent et illorum peritia informati.--Lin. 14. et attentiori studio lectionem facere, et veniam habere in illis in quibus videmur: et attentior esse lectioni, et veniam dare in his in quibus videbimur.--Lin. 16. et deficere: deficere.--Lin. 17 et verba: verba.--Ibid. quando inter se dicuntur. Nam in octavo et: quum in alteram eloquutionem de propria lingua vertuntur. Octavo igitur et.--Lin. 22. et cum multum: cum multum.--Lin. 23. fuissem: fecissem.--Ibid. ibi: ( Deest in cod.)--Ibid. relictos: ( Additur in cod.)--Ibid. parvae: parvos.--Lin. 25. interpretandi librum istum; et multa vigilia attuli doctrinam in spatio temporis ad illa quae ad finem ducunt, librum istum dare, et illis qui volunt animum intendere et discere: ad interpretandum hunc librum; et multa vigilia elaboravi, ut non fraudarentur eis qui volunt discere.
 
 ### CAPUT I.
 
 
-[0985C] {#pl.29.0985c}
+[985C] {#pl.29.985c}
 CAPUT I.
 Vers. 2. Et dies seculi: ( Adduntur in cod. )--3. dimensus: mensus. --7. multiplicationem: multiplicationum.--Ibid. intellexit: invenit. --8. et rex; rex. --9. in spiritu: spiritu. --11. Domini: Dei. --16. graditur: creditur.--Ibid. agnoscitur: ( Ita superscribitur, erasa veteri lectione. )--17. Scientiae: scientia et. --18. Religiositas: ( Additur in cod. )--19. Dominum: Deum. Ibid. illius: suae. --20. est: ( Non habetur in cod. )--23. et vidit et dinumeravit eam: ( Adduntur in cod. )--26. scientiae: scientia et. --27. Domini: Dei. --33. concupiscens: concupisce. --35. illius: tuos. --36. Ne: non. --37. scandalizeris: scandalizaberis.--Ibid. in: ( Deest in cod, )--39. absconsa: abscondita. --40. ad Dominum: ad Deum.
 
 ### CAPUT II.
 
 
-[0985D] {#pl.29.0985d}
+[985D] {#pl.29.985d}
 CAPUT II.
 Vers. 1. et in timore: et timore. --7. Dominum: Deum. --8. Dominum: Deum. --9. Dominum: Deum.--Ibid. et in oblectationem veniet vobis misericordia. ( vers. 10) Qui timetis dominum, diligite illum: ( Haec verba non sunt de contextu; sed alterius scribae manu habentur in margine litteris gothicis vetustis. )--11. quia nullus speravit: quis speravit. (Ita videtur scriptum in vet. lect., sed modo ut in excusa legitur. )--12. quis enim: ( Desunt in cod. )--13. remittet: remittit.--Ibid. die: tempore.--Ibid. et protector est: ( Non habentur in cod. )--15. et ( Deest in cod. )--16. et qui: qui. --17. Dominus?: Deus?. --18, 19, 20, 21. Dominum: Deum.--Ibid. custodiunt mandata: custodient mandatum. --22. Domini; Dei. --23. est: ( Non habetur in cod. )
 
 ### CAPUT III.
 
 
-[0986C] {#pl.29.0986c}
+[986C] {#pl.29.986c}
 CAPUT III.
 Vers. 1. filii sapientiae: fili sapientia. --2. filii, et, etc.: filii dilecti, et, etc. --3. firmavit: ( Deest in cod. )--4. et in oratione: in oratione. --6. suum: ( Deest in cod.)--Ibid. et in die orationis suae exaudietur: ( Desunt in cod. )--7. obedit: obaudit. --8. Dominum: Deum --9. patientia: ( Ita superscribitur, erasa vet. lectione. )--13. sui: ( Additur in cod.)--Ibid. filii; filiis. --14. non: ne. --17. et in die: in die.--Ibid. commemorabitur: memorabitur.--Ibid. glacies, solventur: glacies ita solventur. (Additur ita.)--18. derelinquit; relinquit. --21. et: ( Additur in cod. )--22. quaesieris: scrutaveris.--Ibid. scrutatus fueris: exquesieris. --24. noli scrutari: non scruteris. --25. hominum: hominis. --27. illo: ipso. --28. pravus corde: pravicordius. --29. in doloribus: doloribus. --30. eradicabitur: ( Ita modo legitur; cum prius radicabitur appareat fuisse scriptum.)--Ibid. et non intelligetur: ( Adduntur in cod. )--33. resistit: resistet. --34. prospector est ejus qui reddit: conspector qui reddet.
 
 ### CAPUT IV.
 
 
-[0986D] {#pl.29.0986d}
+[986D] {#pl.29.986d}
 CAPUT IV.
 Vers. 4. contribulati: angustiati. --5. propter iram: ( Desunt in cod. )--6. animae: ( Non habetur in cod.)--Ibid. deprecatio: precatio. --8. declina pauperi sine tristitia aurem: inclina pauperi animam.--Ibid. illi: ( Deest in cod. )--9. feras in anima tua: feras animam tuam. --10. misericors: ( Additur in cod. )--11. tu; ( Deest in cod.)--Ibid. obediens: obaudiens. --12. inspirat: inspirabit. --13. placorem: decorem. --16. judicabit: judicat. --17. illorum: illius. 18. eligit: eliget. --19. inducet: inducit.--Ibid. suis: illius. --20. et laetificabit illum: ( Adduntur in cod. )--21. illi: ( Additur in cod.)--Ibid. thesaurizabit: thesaurizat. --24. ne confundaris; non confundaris. --27. Ne reverearis: Non reverearis. --28. suo: ejus. --29. verbo sensati: verbis veritatis. --30. verbo: ( Deest in cod.)--Ibid. veritatis: veritati.--Ibid. confundere: erubesce: --31. omni: ( Non habetur cod. )--Pro justitia: in justitia.--Ibid. pro te: ( Additur. )
 
 ### CAPUT V.
 
 
-[0987A] {#pl.29.0987a}
+[987A] {#pl.29.987a}
 CAPUT V.
 Vers. 2. Ne; non.--Ibid. in fortitudine tua: ( Desunt in cod. )--5. de propitiato peccato: de propitiatu peccatorum.--Ibid. adjicias; adjicies. --7. proximant: proximat. --8. ad Dominum et ne etc.: ad Deum neque. --9. veniet: venit. --10. non: nihil.--Ibid. in die: in tempore. --11. omnis; ( Deest in cod.)--Ibid. in duplici: duplici. --12. Domini: Dei. --13. proferas: proferes. --15. vero: ( Additur in cod. )--15. est: ( Non habetur in cod. )--16. et lingua tua ne capiaris: in vita tua ne lingua tua capiaris: (Ita modo superscribitur, erasa veteri lectione. )--18. magnum: magnatem.
 
 ### CAPUT VI.
 
 
-[0987B] {#pl.29.0987b}
+[987B] {#pl.29.987b}
 CAPUT VI.
 Vers. 1. peccator invidus: peccator et invidus. --2. comedat: comedet. --3. perdat: perdet. --4. inimicis: inimici. --5. lingua eucharis: lingua gratiosa. --6. consiliarius sit: consiliarii sint. --7. ne: non. --9. convertitur: egreditur. --10. permanebit: permanet. --17. Deum: Dominum. --19. et qui seminat: et seminat. --21. hominibus: ( Additur in cod. )--23. manifesta: manifestata. --32. eam: te. --34. Si inclinaveris: Et si inclinaveris.--Ibid. audire, sapiens, etc.: audire doctrinam sapiens, etc. (Additur doctrinam.)--35. sapientiae: sapientia.--Ibid. effugiant a te: effugiant te. --37. tuum: ( Deest in cod. )
 
@@ -3910,7 +3909,7 @@ Vers. 1. peccator invidus: peccator et invidus. --2. comedat: comedet. --3. perd
 CAPUT. VII.
 
 
-[0987C] {#pl.29.0987c}
+[987C] {#pl.29.987c}
 Vers. 3. fili: ( Non habetur in cod. )--9. animo tuo: anima tua. --10. ne: non. --12 animae: animae suae.--Ibid. circumspector: circum inspector. --16. laboriosa opera: laboriosam operam. --19. vermis: vermes. --21. Domini gratia: Dei gratiae. --24. attende illis: attende in illis. --28. si: ( Deest in cod.)--Ibid. tuo: ( Non habetur in cod. )--29. Honora patrem: Fili, honora patrem. --30. quoniam: ( Additur in cod. )--32. tua: ( Non habetur in cod.)--Ibid. ne: non. --34. Da illis: Da illi. --35. Domino et: ( Desunt in cod.)--Ibid. initia: in vita. --38. consolatione: rogatione. --40. novissima tua: novissimorum tuorum.
 
 ### CAPUT VIII.
@@ -3920,7 +3919,7 @@ Vers. 3. enim: ( Deest in cod. )--8. inimico tuo: ( Desunt in cod.)--Ibid. volum
 ### CAPUT IX.
 
 
-[0987D] {#pl.29.0987d}
+[987D] {#pl.29.987d}
 CAPUT IX.
 Vers. 5. scandalizeris in: scandalizet te, et tedieris in. --6. Ne: Non. --8. compta et ne: composita, et non. --10. conculcabitur: conculcatur: (Ita habebat lectio vetus, modo autem ut in excusa. )--11. exardescit: exardescet. --12. ne sedeas: non sedeas. --15. veterascet: veterescat. --21. tuo: ( Additur in cod. )--23. Dei: ( Deest in cod.)--Ibid. enarratio: narratio. (Sed additur in cod. )--24. in manu artificum opera laudabuntur, et princeps, etc.: in manibus artificum opera laudabitur, et principes, etc.
 
@@ -3928,7 +3927,7 @@ Vers. 5. scandalizeris in: scandalizet te, et tedieris in. --6. Ne: Non. --8. co
 CAPUT X.
 
 
-[0988A] {#pl.29.0988a}
+[988A] {#pl.29.988a}
 Vers. 1. Judex sapiens judicabit populum suum, et principatus sensati stabilis erit: ( Adduntur in cod. )--2. in ea: ( Adduntur in cod. )--4. execrabilis: exclamabilis. --7. est: ( Non habetur in cod. )--12. praecidit: praecidet. --13. morietur: moritur. --15. est: ( Additur in cod.)--Ibid. eum: eos. --17. ducum: judicum. --19. Gentium evertit: gentium superbarum evertit. (Additur vero superbarum.)--23. Deum: Dominum.--Ibid. exhonorabitur quod: exhonorabitur hominum, quod.--Ibid. mandata: mandatum. --25. pauperum, timor Dei est; non: pauperum. Timor Dei est, non. --28. et disciplinatus: ( Additur et.)--29. te: ( Non habetur in cod. )--33. honorificatur: honoratur. --34. autem: ( Deest in cod.)--Ibid. paupertate: paupertate sua: ( Additur sua.)
 
 ### CAPUT XI.
@@ -3938,11 +3937,11 @@ Vers. 1. exaltabit: exaltat. --4. nec in die: nec die. --6. oppressi: ( Additur 
 ### CAPUT XII.
 
 
-[0988B] {#pl.29.0988b}
+[988B] {#pl.29.988b}
 CAPUT XII.
 
 
-[0988C] {#pl.29.0988c}
+[988C] {#pl.29.988c}
 Vers. 2. Domino: Deo. --3. enim: ( Non est in cod.)--Ibid. in: ( Deest in cod.)--Ibid. eleemosynas; eleemosinam. --6. dare: dari. --7. quaecumque feceris illi: ( Desunt in cod. )--8. agnoscetur: agnoscitur. --9. malitia: malis. --10. nequitia: malitia. --11. tuum: ( Non habetur in cod. )--12. nec sedeat ad dexteram tuam: ( Nec sunt in cod.)----Ibid. in loco tuo, ne, etc.: in loco tuo nec sedeat ad dexteram tuam, ne, etc. --13. sic et qui; sic qui. --17. et: ( Non habetur in cod. )--18. in oculis suis lacrymatur inimicus: ( Desunt in cod. )
 
 ### CAPUT XIII.
@@ -3952,7 +3951,7 @@ Vers. 3. se: ( Deest in cod. )--8. deridebit: derideat.--Ibid. derelinquet: reli
 ### CAPUT XIV.
 
 
-[0988D] {#pl.29.0988d}
+[988D] {#pl.29.988d}
 CAPUT XIV.
 Vers. 3. ad: ut. --7. facit: faciet. --8. faciem suam, et: faciem, et. --10. indigens: ( Non est in cod. )--13. vires tuas: virtutem tuam. --18. veterascet: veterascit. --19. Alia generantur, et alia dejiciuntur: Alia generat, et alia decidit. --22. sapientia morabitur: sapientia sua morabitur .--23. absconditis suis: absconsis illius.--Ibid. consistens: consistet. --24. fenestras illius: fenestras ejus. ( Additur ejus.)--25. statuet: statuit.--Ibid. requiescent in casula illius: requiescunt in aula ejus. --26. statuet filios suos sub tegmine: statuit filios suos sub tegumine. --27. protegetur: et protegitur in.
 
@@ -3963,77 +3962,77 @@ Vers. 1. bona: illud. --4. exaltabit: inaltabit. --5. et adimplebit; adimplebit.
 ### CAPUT XVI.
 
 
-[0989A] {#pl.29.0989a}
+[989A] {#pl.29.989a}
 CAPUT XVI.
 Vers. 1. nec: non.--Ibid. in illis: cum ipsis. --2. ne: non. --3. enim: ( Deest in cod. )--4. est: ( Non habetur in cod. )--7. exardebit: Ibid. exardescet: exardescit. --8. destructi sunt: destruxerunt. --12. exoratio: ex oratione. --13. hominem: homines. --14. sufferentia: sufferentiam. --15. faciet: facit. --16. A Deo: ab eo: ( Ita habebat lectio vetus; nunc vero ut in excusa legitur. )--17. non agnoscar: ( Ita superscribitur, erasa veteri lectione, etc. )--18. Ecce: Filii ecce. ( Additur ecce.)-- Ibid. commovebuntur: ( Additur in cod. )--20. ab illo: ( Desunt in cod. )--21. procellam: procella. --22. sed: ( Deest in cod.)--Ibid. ejus: ( Non habetur in cod.)--Ibid. hominum: omnium. --24. in corde: ex corde.--Ibid. tuo: ( Additur in cod. )--25. enarrare: enarratione.--Ibid. et in verbis meis attende in corde tuo: ( Desunt in cod.)--Ibid. dico; dicam.--Ibid. enuntio: enuntiabo. --30. Anima: animam.--Ibid. autem; ( Deest in cod.)--Ibid. denuntiabit: denudabit.--Ibid. in ipsa; ipsa.
 
 ### CAPUT XVII.
 
 
-[0989B] {#pl.29.0989b}
+[989B] {#pl.29.989b}
 CAPUT XVII.
 Vers. 3. dominatus est: dominatur. --10. constituit; statuit.--Ibid. et justitiam: ( Desunt in cod. )--12. suo; ( Additur in cod. )--16. Et omnia: omnia. --17. per; super. --19. illis; ( Deest in cod.)--Ibid. interiores: inferiores. --20. viam justitiae et confirmavit: vitam justitiae et corroboravit. --22. Domini, et minue offendicula: ejus, et minuetur offendiculum. --23. tua; ( Deest in cod. )--24. altissimi Dei: altissimi. --25. Deo: ( Non habetur in cod. )--26. ante mortem confitere: ( Desunt in cod.)--Ibid. confessio: ( Non habetur in cod. )--28. Domini; Dei. --29. quoniam non est immortalis filius hominis: ( Adduntur in cod. )
 
 ### CAPUT XVIII.
 
 
-[0989C] {#pl.29.0989c}
+[989C] {#pl.29.989c}
 CAPUT XVIII.
 Vers. 4. autem: ( Deest in cod. )--7. Quid est homo, et quae est gratia illius? et quid est bonum: Quid homo, aut quid gratia illius? aut quid bonum? --8. maris deputati sunt: et sicut: a mari deputatus est; et quasi. --13. docet, et erudit: et docet, erudit. --14. misereatur: miseretur.--Ibid. festinant: festinat. --15. et in omni: et omni. --16. quam datum: est quam datus. --17. sed: et. --18. datus: datio. --21. infirmitatis: infirmitatum. --22. ne; non. --24. Memento irae in die: Memento ire in die in diem. (Ita habebat lectio vetus; modo autem, memento irae in diem.)--26. immutabitur: mutatur. --27. metuit: metuet. --29. verbi: verbis.--30.--(Hoc in loco, in cod. Gothico minio et majoribus litteris sequens titulus scribitur, DE CONTINENTIA ANIMAE.)-- Ibid. voluntate: volumptate. (Ita reperi scriptum. )--31. concupiscentias: concupiscentiam.--Ibid. tuis: ( Deest in cod. )--32. modicis; assidua: modicis delecteris ad duas. --33 seculo: sc+o (Hoc compendio scribitur, ac potest legi sacculo et saeculo.)
 
 ### CAPUT XIX.
 
 
-[0989D] {#pl.29.0989d}
+[989D] {#pl.29.989d}
 CAPUT XIX.
 Vers. 4. est: ( Non habetur in cod. )--5. iniquitate: iniquitati.--Ibid. correptionem minuetur: corruptionem, minuitur. --6. animam suam: anima sua. --8. narrare: enarrare. --9. custodiet te: custodiet.--Ibid. et sic aderit: et si suasserit. --10. tuum: ( Deest in cod. )--13. forte non: forte cum fecerit injuriam et non.--Ibid. et dicat: dicat. --14. dixerit: dixerat. --16. lingua: in lingua sua.--Ibid. in: ( Non habetur in cod. )--20. et in ipsa: et ipsa. --21. minuitur sapientia et deficiens: ( Ita habebat lectio vetus; modo vero superscribitur, deficit Sapientia, et deficiens deficit.)--24. qui se nimium submittit a multa humilitate; et est justus: ( Adduntur in cod.)--Ibid. suam: ( Deest in cod. )--25. vetetur: vitetur. --27. enuntiant: enuntiat.--Ibid. ipse est prudens: ipse prudens.
 
 ### CAPUT XX.
 
 
-[0990A] {#pl.29.0990a}
+[990A] {#pl.29.990a}
 CAPUT XX.
 Vers. 1. Quam bonum: Melius. --3. iniquum: inique. --8. sumit: assumit. --10. datum quod non est utile; et est datum: datio quae non sit utilis; et est datio. --11. propter: post. --12. redimat: redimit.--Ibid. in: ( Deest in cod. )--13. fatuorum: ( Ita modo legitur, erasa veteri lectione. )--16. expetit: expetet.--Ibid. est: ( Non habetur in cod. )--18. panem illius, falsae linguae sunt: panis illius falsi linguae erunt. --19. distribuit: distribuet. --20. in; ( Non est in cod.)--Ibid. venient: veniet. --21. acharis: acris.--Ibid. vana in: vana et in. --23. prae: ab. --24. perdet: perdit.--Ibid. perdet: perdit. --25. inimicum: inimicus. --26. assidue: assidua. --27. Potior: potius. --28. illorum cum ipsis: illius cum ipso.--(Hoc loco in exemplari Goth. sequens titulus habetur scriptus minio et majoribus litteris, VERBUM PARABOLARUM.)--29. ducet: ducit. --30. inaltabit: inaltavit.--Ibid. frugum: fructuum.--Ibid. exaltabitur: exaltatur.--Ibid. vero: verbo. --31. Xenia: munera.--Ibid. avertit: avertet. --33. melior est qui celat: melius in hominibus qui abscondunt.--Ibid. homo: ( Deest in cod.)--Ibid. abscondit: abscondunt.
 
 ### CAPUT XXI.
 
 
-[0990B] {#pl.29.0990b}
+[990B] {#pl.29.990b}
 CAPUT XXI.
 Vers. 1. dimittantur: remittantur. --2. illa: illam. --3. ejus: eorum. --4. plagae: plaga. --5. Objurgatio: Cataplectatio.--Ibid. et domus quae nimis locuples est annullabitur superbia: ( Desunt in cod. )--6. ejus: ( Additur in cod.)--Ibid. perveniet: veniet. --9. suam: ( Additur in cod.)--Ibid. colligit lapides suos: colligat lapides nudos. --11. poenae: poena. --15. ubi est: ubi abundat. --17. confractum: fractum. --18. et adjiciet: et ad se adjiciet.--Ibid. audivit: audiet. --21. fatuo: ( Ita habebat lectio vetus; modo superscribitur fatuosa.)-- Ibid. insensati: sensati. --23. exaltat: inaltat. --27. auscultare: audire. --29. et in corde: et corde. --30. animam suam: animae suae. --31. permanserit: manserit.
 
 ### CAPUT XXII.
 
 
-[0990C] {#pl.29.0990c}
+[990C] {#pl.29.990c}
 CAPUT XXII.
 Vers. 3. filia: in filia. --4. confundit: confundet. --7. conglutinat testam: conglutinet testa. --8. excitat: excitet. --9. Cum dormiente loquitur, qui enarrat stulto sapientiam; et in fine narrationis dicit: qui enumerat stulto, et in fine dicit. --10. deficit: defecit. --14. ne: non. --15. peccato: in peccato. --17. quid: ( Deest in cod.)--Ibid. gravabitur?: gravabitur. --18. ferre: portare.--Ibid. imprudentem: ( Additur litteris velustis. )--21. sicut paleae in excelsis et caementa sine impensa: sicut pali in excelsis, et citamenta in inspensa. --22. resistet: resistit. --23. sicut Cor: sic et Cor.--Ibid. omni tempore non metuet: in omni timore non metuit.--Ibid. et: ( Additur in cod. )--24. pungens oculum deducit lachrymas, et qui pungit: Pingens oculum producit lachrymas, et qui punget. --25. dissolvit: dissolvet. --27. mysterii revelatione: a mysteriis revelatio. --28. amico: proximo.--Ibid. et: ( Deest in cod. )--30. maledicta, et: maledictae. --31. a facie illius non me abscondam: et si mala mihi evenerint per illum sustinebo: et a facie illius non te abscondas, et si male mihi evenerit per eum sustinebo. --33. non: ne.--Ibid. perdat: perdet.
 
 ### CAPUT XXIII.
 
 
-[0990D] {#pl.29.0990d}
+[990D] {#pl.29.990d}
 CAPUT XXIII.
 Vers. 1. ne derelinquas: non relinquas.--Ibid. illa: illis.--Ibid. exprobratione: ( Deest in cod. )--2. superponit: superponet.--Ibid. parcant: parcat. --3. et ne adincrescant: ne adcrescant.--Ibid. meorum: ( Deest. )--5. Extollentiam: Et extollentiam.--Ibid. desyderium averte: desyderium pravum averte: (Additur pravum.)--7. Doctrinam: ( Hoc loco sequens titulus scribitur minio et majoribus litteris, DE DOCTRINA ORIS.)-- Ibid. periet labiis: periet in labiis. --8. peccator: et peccator. --13. delinquit: delinquet. --15. Et: enim.--Ibid. inveniatur: invenitur. --16. volutabuntur: volutabunt. --17. indisciplinatae loquelae: indisciplinose. --19. obliviscatur: obliviscantur.--Ibid. Deus: ( Non habetur in cod.)--Ibid. patiaris: sentiaris.--Ibid. tuae maledicas: tuae ne maledicas. --21. adducit: adducet. --24. non fatigabitur transgrediens: non cessabit transgrediens a lecto suo.--Ibid. usque ad finem. ( vers. 25.) Omnis homo qui transgreditur lectum suum: ( Adduntur in cod. )--26. vereor?: verebor?. --27. intelligit: intelliget.--Ibid. hominis: homo. --28. plus: ( Additur in cod.)--Ibid. sunt: ( Non habetur in cod.)--Ibid. et circunspicientes: circunspicientes.--Ibid. profundum: profunda.--Ibid. absconditas: absconsas. --30. vindicabitur et quasi: saltabitur quasi.--Ibid speravit: sperabit. --31. eo: ( Deest in cod.)--Ibid. Domini: Dei. --33. statuit: constituit. --35. tradent: trahent. --36. derelinquet: delinquent. --37. est: ( Non habetur in cod. )--38. Gloria: Et gloria.--Ibid. enim: ( Deest in cod.)--In fine versus ultimi hujus capitis, nempe versus 38. (In hoc loco sequitur, SAPIENTIAE LAUS.)
 
 ### CAPUT XXIV.
 
 
-[0991B] {#pl.29.0991b}
+[991B] {#pl.29.991b}
 CAPUT XXIV.
 Vers. 2. ecclesiis: ecclesia. --3. in medio: et in medio.--Ibid. sui: ( Deest in cod.)--Ibid. et: ( Non habetur in cod. )--7. in altissimis: in altis. --11. et in his: in his.--Ibid. Domini: ejus. --12. Tunc: Tum.--Ibid. et dixit: ( Desunt in cod. )--13. inhabita: habita. --16. in partes: in parte. --18. quasi palma: et quasi palma. --19. et quasi platanus exaltata sum juxta aquam in plateis: juxta aquas et quasi platanus exaltata sum in plateis. --20. balsamum: asphaltum. (Haec lectio vitiosa videtur, et aspalatum legendum existimo; nam asphaltum, non inter aromata, sed inter species bituminis computatur ex Plinio lib. VII, cap. 15, et Hegesippo lib. IV, cap. 18, aspalatum vero lignum est odoriferum, de quo Plinius lib. XXIV cap. 13, lib. XV cap. 7, et Dioscorides lib. I cap. 19.)--Ibid. aromatizans odorem: ( Haec verba scribuntur litteris Gothicis recentioribus, erasa priori lectione, qua ita legi conjectura est, et aspalatum odorem dedi, rejecto participio aromatizans.)--21. gutta et quasi: gutta quasi.--Ibid. incisus: incensus. --23. fructus: flores. --28. generationes: generatione. --32. et testamentum: testamentum. --34. et in throno: in throno. --38. perficit: perfecit. --39. in: ( Deest in cod. )--41. Ego quasi trames: Ego trames.--Ibid. de fluvio: ( ita modo scribitur erasa veteri lectione. )--43. appropinquavit: propinquavit. --44. antelucanum: ante lucanum (Additur vero ante.)--45. omnes ( Deest in cod.)--Ibid. et inspiciam: inspiciam.--Ibid. Domino: Deo. --46. prophetiam: prophetam. --47. soli: solum.
 
 ### CAPUT XXV.
 
 
-[0991D] {#pl.29.0991d}
+[991D] {#pl.29.991d}
 CAPUT XXV.
 Vers. 2. bene: ( Deest in cod. )--5. quomodo et quomodo.--Ibid. invenies?: invenies ea?: ( Additur ea.)--6. speciosum canitiei judicium: speciosi judicibus cani. --7. Quam speciosa veteranis sapientia, et gloriosus intellectus, et consilium: ( Adduntur in cod. )--10. suorum: ( Non est in cod.)--Ibid. servivit: servit. --14. se: ( Deest in cod. )--15. homo: ( Non habetur in cod. )--17. mulieris: mulieris est. ( Additur est.)--18. videbis: videbit. --25. ingemuit vir ejus: ( Desunt in cod. )--26. cadat: cadet. --28. respicias in: respicies in ( Additur in.)--29. et confusio: ( Additur et.)--32. debiles: debilis. --33. morimur: moriuntur.
 
 ### CAPUT XXVI.
 
 
-[0992A] {#pl.29.0992a}
+[992A] {#pl.29.992a}
 CAPUT XXVI.
 Vers. 1. beatus vir: beatus est vir. --9. Zelotypa: infideli. --10. apprehendit: apprehendat. --11. tegetur: contegetur. --12. agnoscetur: cognoscitur. --14. oculis: oculi ejus. --15. aperiet: aperiat. --16. delectabit: delectat. --20. continentis: continenti. --22. et: ( Deest in cod. )--28. a negligentia: a mendacii crimine.--Ibid. labiorum: labii: Additur in cod. )
 
@@ -4044,21 +4043,21 @@ Vers. 1. avertit: avertet. --2. Sicut: ( Additur in cod.)--Ibid. sic et inter: s
 ### CAPUT XXVIII.
 
 
-[0992B] {#pl.29.0992b}
+[992B] {#pl.29.992b}
 CAPUT XXVIII.
 Vers. 1. illi: illius. --2. relinque: dimitte. --7. ejus: ( Deest in cod. )--13. adducit: adducet. --14. exardebit: exardescit. --20. nec habebit amicum in quo requiescat: nec habitabit cum requie. --21. comminuet: comminuit. --23. et in vinculis: et in vinculis. (Additur in.)--25. inferis: inferus. --27. incident in illam, et exardebit in illis: incidunt in illam, et exardescit in illos.--Ibid. immittetur: immittitur.--Ibid. laedet: laedit. --28. auribus tuis: ( Desunt in cod. )--30. et attende: attende.--Ibid. labaris: laberis.--Ibid. in mortem: in morte. (DE FOENORE.)
 
 ### CAPUT XXIX.
 
 
-[0992C] {#pl.29.0992c}
+[992C] {#pl.29.992c}
 CAPUT XXIX.
 Vers. 1. suo: ( Deest in cod. )--2. tuo: tibi. --5. accipiant, osculantur manus: accipiat, osculatur manum. --6. taedii: accidiae. --7. adversabitur, solidi vix: adversatus, solide et vix. --8. inimicum: inimicus. --9. et pro honore: pro honore. --11. fortior: patiens. --13. tuum: ( Deest in cod. )--16. Eleemosyna viri quasi sacculus cum ipso, et gratiam hominis quasi pupillam conservabit; ( vers. 17.) et postea resurget et retribuet illis retributionem unicuique in caput illorum: ( Desunt in cod. )--23. derelinquetur: relinquetur. --26. incidet: incidit.--Ibid. incidet: incidit. --28. hominis: ( Non habetur in cod. )--29. Melior est victus pauperis: melius victus pauperi. --30. Minimum pro magno: super minimum et maximum. --31. hospitandi: hospitanti.--Ibid. aget: agit. --32. ingratos: ( Deest in cod. )--34. meorum: ( Non habetur in cod. )--Filii in disciplina, etc.: de Filiis.
 
 ### CAPUT XXX.
 
 
-[0992D] {#pl.29.0992d}
+[992D] {#pl.29.992d}
 CAPUT XXX.
 Vers. 6. contra inimicos: ( Non sunt in cod. )--8. evadit: evadet. --15. est: ( Non habetur in cod.)--Ibid. immensus: innumerus. --16. oblectamentum: oblectatio. --18. abscondita: absconsa. --19. manducabit: manducat. --20. mercedes: mercedem. --23. vita: via. (Ita habebat lectio vetus, modo superscribitur vita.)--24. Cor: ( Additur in cod. )--25. Multos: Multo. --26. minuunt: minuent. --27. est: ( Non habetur in cod.)--Ibid. fiunt: fient.
 
@@ -4069,63 +4068,63 @@ Vers. 1. tabefaciet: tabefacit. --6. specie: facie. --10. illi gloria: illi in g
 ### CAPUT XXXII.
 
 
-[0993A] {#pl.29.0993a}
+[993A] {#pl.29.993a}
 CAPUT XXXII.
 Vers. 2. consydera: conside. --3. accipias: accipies.--Ibid. corrogationis: rogationis. --5. musicam: musica. --6.auditus non est: auditus est (est etiam habet exemplar Gothicum; sed legendum videtur es.)-- Ibid. sermonem: sermonem. (Deest virgula.)--Ibid. et importune: importune et. --8. in jucundo: jucundo. --12. quaerens: verens. --14. et ante verecundiam praeibit gratia: ( Desunt in cod. )--16. conceptiones: acceptiones. --17. ab omnibus: in omnibus. --18. Dominum: Deum. --19. ab ea: in ea. --20. lumen accendent: legem accendet. --22. disperdet intelligentiam: disperiet intelligentia.--Ibid. pertimescet: pertimescit. --24. facias: facies. --25. offendes: offendas.--Ibid. viae. ( Additur in cod. )--27. omni: ( Additur in cod.)--Ibid. tuo: ( Deest in cod. )--28. confidit in illo non minorabitur: confident in illo non minorabuntur.
 
 ### CAPUT XXXIII.
 
 
-[0993B] {#pl.29.0993b}
+[993B] {#pl.29.993b}
 CAPUT XXXIII.
 Vers. 1. conservabit: conservat. --2. illidetur: illudetur. --5. axis: ( Non habetur in cod. )--8. A Domini, etc.: in Domini, etc. --9. festos ipsorum, et in illis dies: ( Adduntur in cod. )--10. magnificavit: sanctificavit.--Ibid. et ex ipsis: ex ipsis. --12. Ex: Et ex. --14. et: ( Deest in cod. )--15. in: ( Non habetur in cod.)--Ibid. Duo contra duo, et unum: Duo duo, unum. --16. evigilavi: vigilavi. --21. aspiras, non: aspiras, et non. --22. enim: ( Deest in cod.)--Ibid. respicere: aspicere.--Ibid. in: ( Additur in cod. )--26. laxa: et laxa. --30. in opera: in opere.--Ibid. curva: grava. --31. quasi: et sicut.--Ibid. animae comparasti: animae tuae parasti: ( Additur parasti.)--32. in fugam convertetur; et si: ( Non habentur in cod. )--33. quaeras: quaeres.
 
 ### CAPUT XXXIV.
 
 
-[0993C] {#pl.29.0993c}
+[993C] {#pl.29.993c}
 CAPUT XXXIV.
 Vers. 3. alterius: ( Deest in cod. )--5. vanitas: divinitas. --6. phantasias patitur: phantasiam patietur. --8. legis: ( Deest in cod.)--Ibid fidelis: fideli. --10. multiplicat: multiplicavit. --11. Qui tentatus non est qualia scit? qui implanatus est, abundabit nequitia: ( Non habetur in cod. ) 12. enarrando: narrando. --14. quaeritur: quaeretur.--Ibid. benedicetur: benedicentur. --20. et vitam: vitam. --25. pauperum: pauperis. 26. aufert: fraudat.--Ibid. occidit: occidat.--Ibid. suum: ( Non est in cod. )--27. facit mercenario: facit mercede mercenario.--Ibid. fratres sunt: ( Desunt in cod. )--28. illis: illi. --31. exaudiet: audiet.
 
 ### CAPUT XXXV.
 
 
-[0993D] {#pl.29.0993d}
+[993D] {#pl.29.993d}
 CAPUT XXXV.
 Vers. 2. est: ( Non habetur in cod.)--Ibid. omni: ( Deest in cod. )--3. sacrificiis: sacrificii.--Ibid. super injustitias, et deprecatio pro peccatis recedere ab injustitia. ( vers. 4.) Retribuet gratiam qui offert similaginem. ( Non habentur in cod. )--5. pro peccatis: ( Desunt in cod. )--7. Dei: Domini. --15. Et noli: Noli. --16. deprecationem: precationem. --18. deducentem: educentem. --19. enim: ( Deest in cod.)--Ibid. ascendunt: ascendit.--Ibid. usque ad coelum: ( Desunt in cod.)--Ibid. delectabitur: delectans. --20. Deum: Dominum. --21. humiliantis: humiliantium.--Ibid. propinquet, non consolabitur: propinquet Domino corroborabitur.--Ibid. aspiciat: aspiciet. --22. elongabit: longinquabit.--Ibid. justos; injustos.--Ibid. --ipsorum: illorum. --24. reddat: reddet.
 
 ### CAPUT XXXVI.
 
 
-[0994A] {#pl.29.0994a}
+[994A] {#pl.29.994a}
 CAPUT XXXVI.
 Vers. 1. lucem miserationum tuarum: lumen miserationis tuae. --2. ut cognoscant: et cognoscant. --11. devoretur qui salvatur: devorentur qui salvantur. --12 inimicorum: iniquorum. --17. precationes: praedicationes. --19. justitiae: justitiae tuae.--Ibid. habitant: inhabitant. --21. fauces contingunt: faucibus contingunt cibum.--Ibid. insensatum: sensatum. --25. si: sic.--Ibid. curationis est et mitigationis et misericordiae: curationis et mitigationis misericordia.--Ibid. secundum: contra. --26. bonam: ( Non est in cod.)--Ibid. secundum: contra. --27. ingemiscit egens: gemiscit agens.
 
 ### CAPUT XXXVII.
 
 
-[0994B] {#pl.29.0994b}
+[994B] {#pl.29.994b}
 CAPUT XXXVII.
 Vers. 2. inimicitiam: amicitiam. --3. illius: ( Deest in cod. )--4. oblectationibus: oblectatione. --8. semetipso: temetipso. --9. a consiliario serva: a consiliario malo serva.--Ibid. sit: est. 11. stet e contrario: stet contrario.--Ibid. eveniat: eveniet. --12. de justitia, et cum muliere de his, etc.: de justitia noli consiliari cum eo qui suspectum te habet; et ab emulantibus tibi absconde consilium, et cum muliere de ea etc. (Adduntur noli . . . . consilium)-- Ibid. viro: ( Deest in cod. )--15. sed: ( Non habetur in cod. )--16. condolebit: condolet. --17. tecum: ( Non habetur in cod. )--18. in excelso: ( Desunt in cod. --20. omnia opera: omnem operam. --22. erudivit: erudit. --23. in: ( Non est in cod. ) 24. Domino: Deo. --27. benedictionibus et videntes: benedictione, et vigentes. --33. aviditas: apoplexia. --34. crapulam: apoplexiam.
 
 ### CAPUT XXXVIII.
 
 
-[0994C] {#pl.29.0994c}
+[994C] {#pl.29.994c}
 CAPUT XXXVIII.
 Vers. 2. enim omnis: ( Desunt in cod. )--5. amara: ( Additur in cod. )--7. sanitatis: suavitatis. --9. infirmitate ne despicias te ipsum, sed ora Dominum: virtute non despicias, sed ora ad Deum. --10. manus, et ab omni: manum ab omni. --12. et enim illum Dominus creavit: ( Desunt in cod. )--14. sanitatem, propter conversationem: sanctitatem propter conversionem. --16. cotege: conde. --17. autem: ( Deest in cod. )--19. cooperit: cooperiet.--Ibid. flectit: flectet. --21. Ne: Non. --22. huic nihil proderis et teipsum: illi non proderis et temetipsum. --23. erit et tuum: erit tuum. --26. et qui gloriatur: et non gloriatur.--Ibid. agitat: agit.--Ibid. enarratio: narratio. --28. signaculo: signacula. --30. innovat: innovabit.--Ibid. oculus: oculi. --31. imperfectionem: inconsummationem. --32. in solicitudine: in solitudine.--Ibid. omnis. ( Deest in cod. )--33. suos: ejus. --37. et in Ecclesiam: in Ecclesiam. --39. animam suam: animas suas.
 
 ### CAPUT XXXIX.
 
 
-[0994D] {#pl.29.0994d}
+[994D] {#pl.29.994d}
 CAPUT XXXIX.
 Vers. 1. Sapientiam: Scientiam.--Ibid, sapiens: ( Deest in cod. )--2. simul introibit: conversabitur. --4. magnatorum: magnorum. --7 Aperiet os suum in oratione, et pro delictis suis deprecabitur: ( Adduntur in cod. )--10. Et ipse: ipse. --11. doctrinae suae: doctrinae. --14. gentes, et laudem: gentes, laudem. --15. plus quam: ( Desunt in cod. )--17. rivos: rivum. --19. et date: date. --20. vestrorum et in: vestrorum in.--Ibid. citharis: cyniris. --23. ipsius: illius. --26. quaerentur: quaeruntur. --29. in siccitatem: ( Desunt in cod. )--31. sal: ( Additur in cod. )--32. bona: bonam.--Ibid. sic et impiis: sic impiis. --34. confundent: effundent. --36. impios: impiorum. 38. confirmatus sum: confirmatus.--Ibid. scripta: inscripta.
 
 ### CAPUT XL.
 
 
-[0995A] {#pl.29.0995a}
+[995A] {#pl.29.995a}
 CAPUT XL.
 Vers. 1. in matrem: in matre. --2. Cogitationes: Et cogitationes. --5. et: ( Deest in cod. ) 6. quasi: tanquam. --7. et: ( Non habetur in cod. )--9. et contritio: contritio. --11. enim: ( Nec habetur in cod. )--13. personabuntur: manebunt. --16. evelletur: evellentur. --19. computabitur: computatur. --22. hoc: haec. --25. argentum est constitutio pedum: argentum constituit pedem. --31. autem: enim.--Ibid. et: ( Deest in cod. )--32. imprudentis: prudentis.
 
@@ -4136,56 +4135,56 @@ Vers. 2. directae: rectae. --6. tibi: ( Deest in cod. )--8. fiunt: ( Non habetur
 ### CAPUT XLII.
 
 
-[0995B] {#pl.29.0995b}
+[995B] {#pl.29.995b}
 CAPUT XLII.
 Vers. 3. et de: de. --4. ponderum, de, etc.: ponderum, et de, etc. --5. filiorum, et servo: filiorum servo. --6. claude: clude. --8. fatui, et de, etc.: fatui, de, etc. --10. suis: ( Deest in cod. )--11. confirma: firma.--Ibid. objectione: abjectione. --13. vestimentis: vestimento. --14. enim: ( Deest in cod. )--17. quae: quia. --19. occultorum oculorum.--Ibid. ullus: omnis. --21. suae: ( Non habetur in cod. )--22. minuitur, et non eget: minuetur et negat. --23. omnia: ( Non habetur in cod.)--Ibid. consyderare: desyderare. 24. vivunt: vivent.--Ibid. necessitate omnia obaudiunt: necessitate obaudiunt.
 
 ### CAPUT XLIII.
 
 
-[0995C] {#pl.29.0995c}
+[995C] {#pl.29.995c}
 CAPUT XLIII.
 Vers. 1. est: ( Non habetur in cod. )--3. exurit: exuret. --5 festinavit iter: festinabitur. 7. minuitur: minuetur. --9. gloriose: ( Non est in cod. )--11. deficient: exardescent. --12. eum: ( Deest in cod. )--13. aperuerunt: aptaverunt. --18. verberavit: exprobravit. --19. et sicut: sicut. --20. candoris: coloris. --21. effundet: effundit.--Ibid. fiet: fit. --22. ac aqua: ab aqua.--Ibid. omnem: ( Deest in cod.)--Ibid. requiescet: requiescit. 23. Et devorabit montes, et exuret desertum, et extinguet viride: devorabit montes, exuret desertum, extinguet viridem, --24. et ros: ros.--Ibid. efficiet: efficit. --25. siluit: silebit.--Ibid. et cogitatione sua placuit abyssum: ( Desunt in cod.) Ibid. Jesus: ( Deest in cod. )--26. Qui navigant mare, enarrant pericula ejus: Qui navigat mare, narrat periculum ejus.--Ibid. nostris: non. --29. dicemus, et deficiemus in verbis: dicimus, et deficimus verbis. --30. enim: autem. --31. et mirabilis potentia ipsius. vers. 32. Glorificantes Dominum: ( Desunt in cod. )--34. comprehendetis: habetis. --35. quis videbit eum et enarrabit?: quis videt eum et narrabit?. --36. his: horum. --37. autem: enim. --LAUS PRIORUM PATRUM, etc.: DE LAUDE PATRUM.
 
 ### CAPUT XLIV.
 
 
-[0995D] {#pl.29.0995d}
+[995D] {#pl.29.995d}
 CAPUT XLIV.
 Vers. 2. gloriam: ( Deest in cod.)--Ibid. magnificentia sua: magnificentiam suam. --3. potestatibus: potentatibus.--Ibid. prophetis: ( Deest in cod.)--Ibid. dignitatem: dignitate. --5. peritia: pueritia.--Ibid. scripturarum: in scriptura. --6. Homines divites in virtute pulchritudinis studium habentes: pacificantes in domibus suis: viri praedicti in virtute multum studium habentes --7. Omnes isti in generationibus gentis suae gloriam adepti sunt, et in diebus suis habentur in laudibus: ( Desunt in cod. )--8. nomen: semen. --9. perierunt: et perierunt.--Ibid. qui: ( Deest in cod.)--Ibid. nati: facti. Ibid. cum ipsis: cum illis. --10. illi: hi.--Ibid. sunt: ( Non habetur in cod. )--11. permanent bona, vers. 12. haereditas sancta nepotes eorum, et in testamentis stetit semen eorum. (vers. 13) et filii eorum propter illos usque in aeternum manent: perseverat bona haereditas; nepotum illorum stetit semen in testamento, et filiorum ipsorum propter illos usque in aeternum manet. --13. eorum: illorum.--(Additur vero in cod. )--14. ipsorum: sanctorum.--Ibid. vivit in generationem et generationem: vivet in generationes et generationes. --17. reconciliatio: reconciliator. --25. Dominus: ( Deest in cod. )--27. illi: illis.
 
 ### CAPUT XLV.
 
 
-[0996A] {#pl.29.0996a}
+[996A] {#pl.29.996a}
 CAPUT XLV.
 Vers. 1. Dilectus Deo: Dilectus a Deo. --5. enim: ( Non habetur in cod.)--Ibid. induxit: introduxit. --6. cor ad praecepta: coram praecepta. Ibid. et legem: legem.--Ibid. suum: ( Non est in cod. )--8. ei: ( Deest in cod. )--9. et induit: induit.--Ibid. virtutis: virtutum. --10. Circumpedes: Circumpediles. --13. sculptis: sculptilis. --14. expressam: expresso.--Ibid. et gloria: gloria. --16. templum: tempus. --17. consumpta: consumata. --20 offerre: adofferre.--Ibid. placare pro populo: placare populo. --21. et dedit: dedit. --23. non: ( Deest in cod. )--25. frugum: fructuum. --26. ipsis: ipsius.--Ibid. satietatem: satietate.--Ibid. nam et sacrificia: nam sacrificia. --27. non: ( Deest in cod.)--Ibid. ipse est enim: ipse enim. --28. gloria est, imitando eum: gloria in imitando ipsum. --30. illi: ad illum.--Ibid. sit: ( Non habetur in cod. )--31. et gloriam: gloriam.--Ibid. gentem: gente.
 
 ### CAPUT XLVI.
 
 
-[0996B] {#pl.29.0996b}
+[996B] {#pl.29.996b}
 CAPUT XLVI.
 Vers. 6. Altissimum: excelsum.--Ibid. virtutis valde fortis: virtutes valde fortes. --9. et prohibere: prohibere.--Ibid. a peccatis: peccatis. --11. in senectutem: ad senectutem.--Ibid. semen ipsius obtinuit: semini ipsius tenuit. --13. qui: quia --15. permanet in aeternum, permanes: permanet in aeternum, permanet. --16. Deo: ( Deest in cod. )--17. Deum: Dominus. --19. Dominum omnipotentem: Deum potentem.
 
 ### CAPUT XLVII.
 
 
-[0996C] {#pl.29.0996c}
+[996C] {#pl.29.996c}
 CAPUT XLVII.
 Vers. 1. haec: hoc.--Ibid. David: David regis. --2. separatus a carne: separatus est a carne. --3. Cum: In.--Ibid. agnis: haedis.--Ibid. et: ( Deest in cod.)--Ibid. in agnis: cum agnis. --5. dejecit: jecit. --6. ubi: nam.--Ibid. omnipotentem: potentem.--Ibid. in dexteram: dexteram. --7. decem: ( Non habetur in cod. )--8. undique, et: undique in aeternum, et.--Ibid. usque in aeternum: ( Desunt. )--12. Dei: Diei. --13. et exaltavit: exaltavit. --16. anima sua: anima tua. --18. sunt terrae: sunt gentes terrae. --21. Potestatem: Et potestatem. --22. gloria tua: gloriam tuam.--Ibid. ad liberos: in liberos.--Ibid. in caeteris stultitiam: in citari in stultitiam. --23. imperare: imperaret. --26. finem habuit: requievit. --27. dereliquit: reliquit. --29. dedit viam: dedit Efrem viam.--Ibid. Ephraim: ( Deest in cod. )--30. a terra: de terra. --31. omnes nequitias: omnem nequitiam.
 
 ### CAPUT XLVIII.
 
 
-[0996D] {#pl.29.0996d}
+[996D] {#pl.29.996d}
 CAPUT XLVIII.
 Vers. 1. facula: fax. --2. sua: ( Non est in cod.)--Ibid. enim poterat: poterat enim. --3. Verbo Domini contrivit: verbum Domini exaltavit. --4. similiter sic: ( Desunt in cod. )--6. de lecto: delicto. --8. ungis: unges. --10. indiciis: judiciis.--Ibid. cor: corda. --12. autem: ( Non habetur in cod. )--13. et in Elisaeo: et Elisaeo. --15. operatus est: opera ejus. --16. populus: populum. --17. perpauca: pauca. --18. Deo: Domino. --20. Rabsacen, et sustulit: Rabsacen, et abiit et sustulit. --22. expandentes: patentes.--Ibid. suas: ( Deest in cod.)--Ibid. cito: ( Non habetur in cod. )--24. Dejecit: subjecit.--Ibid. Domini: Dei. --26. retro: ( Non habetur in cod. )--28. ostendit futura: ostendit et futura.
 
 ### CAPUT XLIX.
 
 
-[0997A] {#pl.29.0997a}
+[997A] {#pl.29.997a}
 CAPUT XLIX.
 Vers. 2. ut: ( Non est in cod. )--4. ad Dominum cor: Dominus ad cor.--Ibid. ipsius et in, etc.: ipsius in, etc. --6. Altissimi reges Juda: potentes reges Judae. --7. alienigenae: aliae. --10. Cherubim: Seraphim. --12. corroboraverunt: rigaverunt. --13. Israel: in Israel. --14. filium: ( Deest in cod. )--15. Et Nehemias: Nehemias.--Ibid. erexit: fecit. --16. terra qualis: terra talis, qualis.--Ibid. nam et ipse: nam ipse. --17. qui: ( Non habetur in cod. )--19. homines: hominem.
 
@@ -4194,7 +4193,7 @@ CAPUT L.
 Vers. 1. suis: ( Additur in cod.)--Ibid. templum: ( Deest in cod. )--2. et excelsi parietes: excelsa parietis. --3. emanaverunt: remanaverunt. --4. perditione: pernitie. --5. praevaluit: valuit.--Ibid. ingressum: ingressus.--Ibid. amplificavit; amplificatus est. --8. refulgens: efulgens.--Ibid. vernis, et quasi: verni, quasi. --11. extollens: tollens. --14. et quasi: quasi. Ibid. plantatio: plantatio: (Additur vero o.)-- Ibid. Libano: Libani. --18. productilibus: ( Deest in cod.)--Ibid. Deo: Domino. --19. simul: ( Non habetur in cod.)--Ibid. properaverunt: propriaverunt.--Ibid. Deum: ( Non habetur in cod. )--22. a labiis: labiis. --24. Et plus oravit Deum omnium, qui: Et nunc orate Dominum omnium, quia. --26. nobiscum: nobis: (Ita habet lectio vetus; recentius vero legitur ut in excusa. )--29. in codice: in corde.--Ibid. Sirach Jerosolymita: Sirach Eleazari Jerosolymita.
 
 
-[0998A] {#pl.29.0998a}
+[998A] {#pl.29.998a}
 ORATIO Jesu filii Sirach: Incipit ORATIO Jesu filii Sirach.
 
 ### CAPUT LI.
@@ -4202,26 +4201,26 @@ CAPUT LI.
 Vers. 4. praeparatis: paratis. --5. portis tribulationum: multis tribulationibus. --9. erit: erat. --11. et cooperationis tuae quae a saeculo sunt: et operationis quae a saeculo est. --12. eruis: erues.--Ibid. Domine: ( Non habetur in cod.)--Ibid. manibus: manu. --16. Et liberasti: liberasti.--Ibid. et eripuisti: eripuisti. --17. et benedicam: benedicam. --18. oberrarem, quaesivi: oberrem, inquisivi.--Ibid. in oratione: oratione. --19. et florebit: defloriet. --23. zelatus: et zelatus. --26. luxit: lux.--Ibid. anima mea, et ignorantias meas illuminavit: ( Desunt in cod. )--28. ipsa: ipsis. --31. appropiate: appropinquate. --33. argento, et, etc.: argento sapientiam, et, etc. --34. suscipiat: suscipiet.
 
 
-[0998B] {#pl.29.0998b}
+[998B] {#pl.29.998b}
 In exemplari Gothico sequitur liber Thobiae.
 
 ### PROPHETIA ISAIAE.
 PROPHETIA ISAIAE.
 
 
-[0997] {#pl.29.0997}
+[997] {#pl.29.997}
 ( In exemplari Gothico Isaias sequitur post quartum librum Regum.)
 
 ### B. HIERONYMI PRAEFATIO
 B. HIERONYMI PRAEFATIO
 
 
-[0997B] {#pl.29.0997b}
+[997B] {#pl.29.997b}
 AD PAULAM ET EUSTOCHIUM, IN TRANSLATIONEM ISAIAE EX HEBRAICA VERITATE.
 Impress. lin. 3. et aliquid: COD. et eos aliquid.--Lin. 4. vel operibus: vel de operibus.--Lin. 34. Babyloniae: Babylonium.--Lin. 36. ejus: ei.
 
 
-[0997C] {#pl.29.0997c}
+[997C] {#pl.29.997c}
 Argumentum in Prophetiam Isaiae: ( Non habetur in cod. )
 
 ### CAPUT I.
@@ -4236,7 +4235,7 @@ Vers. 3. venite, et ascendamus: venite, ascendamus. --10. et abscondere in fossa
 CAPUT III.
 
 
-[0997D] {#pl.29.0997d}
+[997D] {#pl.29.997d}
 Vers. 3. et Sapientem: Sapientem et. --5. et unusquisque: unusquisque. --7. me: ( Non est in cod. )--9. Sodoma: Sodomae. --14. vineam, et: vineam meam, et.--Ibid. pauperis: pauperum. --16. gradu: gressu. --19. et discriminalia: discriminalia. --20. palliola: pallia.
 
 ### CAPUT IV.
@@ -4250,7 +4249,7 @@ Vers. 3. viri: vir. --5. ego: ( Deest in cod. )--7. justitiam: injustitia. --8. 
 ### CAPUT VI.
 
 
-[0998C] {#pl.29.0998c}
+[998C] {#pl.29.998c}
 CAPUT VI.
 Vers. 1. replebant: implebant. --2. Seraphim: Et Seraphim. (Inter lineas additur duo, ut legatur, duo Seraphim.)--Ibid. stabant: stabat: (Habet lectio vetus; sed recentiori atramento linea super a ponitur, ut legatur stabant.)--4. repleta: impleta. --9. dices: dic.
 
@@ -4265,7 +4264,7 @@ Vers. 1. detrahe: ( Ita habebat lectio vetus; modo detrahere.)--3. praedari: pra
 ### CAPUT IX.
 
 
-[0998D] {#pl.29.0998d}
+[998D] {#pl.29.998d}
 CAPUT IX.
 Vers. 2. ambulabat: habitabat. --3. qui: ( Deest in cod. )--6. et filius: filius.--Ibid. super humerum ejus: ejus super humeros.--Ibid. fortis, pater: fortis dominator pater: (Additur dominator litteris vetustis. )--7. pacis non: pacis ejus non.--Ibid. et justitia: et in justitia. --11. tumultum vertet. ( vers. 12) Syriam: tumultum, Vertet Syriam.
 
@@ -4276,7 +4275,7 @@ Vers. 1. condunt: colunt. --3. confugietis: fugietis. --5. est: ( Non habetur in
 ### CAPUT XI.
 
 
-[0999A] {#pl.29.0999a}
+[999A] {#pl.29.999a}
 CAPUT XI.
 Vers. 2. super eum: in eo. --11. Aelam: Aelamitis. --14. humeros: humero. --16. Israeli: Israel. Ibid. illa: ( Deest in cod.)
 
@@ -4291,7 +4290,7 @@ Vers. 4. et: ( Non habetur in cod. )--7, contabescet: tabescet. --10. obtenebrat
 ### CAPUT XIV.
 
 
-[0999B] {#pl.29.0999b}
+[999B] {#pl.29.999b}
 CAPUT XIV.
 Vers. 2. in locum: ad locum.--Ibid. et ancillas: et in ancillas. --3. labore: opere. --11. concidit: et concidit. --32. fundavit: fundavit.
 
@@ -4310,7 +4309,7 @@ Vers. 5. Raphaim: ( Additur in cod. )--6. et relinquetur in eo: ( Adduntur in co
 ### CAPUT XVIII.
 
 
-[0999C] {#pl.29.0999c}
+[999C] {#pl.29.999c}
 CAPUT XVIII.
 Vers. 2. alius; ad gentem expectatam, et conculcatam: alius; gentem axpectantem, expectantem et conculcatam. --6. super: subter.
 
@@ -4325,7 +4324,7 @@ Vers. 2. tua: ( Non habetur in cod. )--4. iuvenem, et senem: iuvenum, et senum.-
 ### CAPUT XXI.
 
 
-[0999D] {#pl.29.0999d}
+[999D] {#pl.29.999d}
 CAPUT XXI.
 Vers. 5. in: ( Deest in cod.)--Ibid. principes; arripite: principes Assyrii arripite. (Additur Assyrii.)--8. clamavit leo: clamavit ut leo. (Additur ut.)--9. bigae: bis.--Ibid. in terram: in terra. --13. Dedanim: Dodanim.
 
@@ -4579,14 +4578,14 @@ Hieronymi in Jeremiam praefatio, Jeremias, etc.: (Habetur in cod.)--Argumentum i
 ### CAPUT I.
 
 
-[1003D] {#pl.29.1003d}
+[1003D] {#pl.29.1003d.2}
 CAPUT I.
 Vers. 3. Juda: Judae. --6. A a a: Ah, ah, ah.--7. dicere puer: dicere quia puer.--Ibid. quaecumque mandavero tibi: quae tibi mandavero. --15. ponent: ponet. --16. omnem malitiam: omni malitia.
 
 ### CAPUT II.
 
 
-[1004D] {#pl.29.1004d}
+[1004D] {#pl.29.1004d.2}
 CAPUT II.
 Vers. 6. Dominus: Deus.--Ibid. traduxit: transduxit. --13. et foderunt: ut foderent. --15. Super, etc.: Ecce dies venient, dicit Dominus, et suscitabo David germen justum, et regnabit rex et sapiens erit, et faciet judicium et justitiam super terram. (Haec adduntur in margine litteris Gothicis recentioribus, sed alterius manu, quam illius, qui caetera omnia addidit et correxit; quae verba etiam in hoc codice Gothico habentur infra cap. XXIII.) Super, etc. --16. Taphnes: Taphneos. --18. cum via: cum viis. --19. Deum: ( Deest in cod. )--21. mihi: ( Non est in cod. )--23. suas: tuas. --32. aut: ( Non habetur in cod.)--Ibid. fasciae: fascia. --35. et innocens: innocens.
 
@@ -5303,7 +5302,7 @@ Praefatio in Osee prophetam, Temporibus Oziae, etc. ( Habetur in cod. )
 ### CAPUT I.
 
 
-[1021C] {#pl.29.1021c}
+[1021C] {#pl.29.1021c.2}
 CAPUT I.
 Vers. 1. Ezechiae: et Ezechiae. --2. Domino: Dominum.--Ibid. fac tibi: ( Desunt in cod. )--3. ei: ( Non est in cod. )--5. Et: ( Deest in cod. )--9. dixit: dixit ei.--Ibid. non ero vester: non vester Deus.
 
@@ -5317,7 +5316,7 @@ Vers. 2. ipsa non: non ipsa.--Ibid. et ego: ego. --3. diem: ( Additur in cod. )-
 ### CAPUT III.
 
 
-[1022C] {#pl.29.1022c}
+[1022C] {#pl.29.1022c.2}
 CAPUT III.
 Vers. 2. et dimidio coro hordei: ( Desunt in cod. )--5. novissimo: in novissimo.
 
@@ -5404,7 +5403,7 @@ Vers. 4. aspectus: et aspectus. --7. viri in viis suis gradientur, et non declin
 ### CAPUT III.
 
 
-[1024C] {#pl.29.1024c}
+[1024C] {#pl.29.1024c.2}
 CAPUT III.
 Vers. 4. reddetis: reddidistis. --8. manibus: manu. --10. Quia: ( Deest in cod. )--12. ascendant: descendant. --15. obtenebrati sunt: obtenebrescent. --17. alieni: alienigena.
 
@@ -5412,7 +5411,7 @@ Vers. 4. reddetis: reddidistis. --8. manibus: manu. --10. Quia: ( Deest in cod. 
 PROPHETIA AMOS.
 
 
-[1023] {#pl.29.1023}
+[1023] {#pl.29.1023.2}
 Praefatio in Amos Prophetiam: Osias rex, etc.: ( Habetur sub nomine Divi Hieronymi. )
 
 
@@ -5477,7 +5476,7 @@ Prologus in Abdiae Prophetiam; Jacob patriarcha, etc.: ( Habetur sub nomine divi
 ### CAPUT I.
 
 
-[1025B] {#pl.29.1025b}
+[1025B] {#pl.29.1025b.2}
 CAPUT I.
 Vers. 1. Auditum: Auditu. --2. tu es: es. --3. petrarum: petrae.--Ibid. tuum: suum--Ibid. Quis: Qui. --5. per noctem: pro nocte. --7. emiserunt: immiserunt.--Ibid. comedunt: comedent. --9. a Meridie: Meridie. --11. eum: ( Deest in cod.)--Ibid. ingrediebantur: egrediebantur. --12. in die: inedia.--Ibid. laetaberis: laetabaris. --13. emitteris: mitteris. --14. exitibus: exitibus viarum: ( Additur viarum.)--15. convertet; convertens. --16. enim: ( Deest in cod.)--Ibid. absorbebunt: obsorbent. --17. domus: ( Ita modo superscribitur, ferme erasa veteri lectione, qua Deus scriptum fuisse aliqua conjectura est. )--19. ad Austrum sunt, montem: ab Austro, montem.
 
@@ -5488,7 +5487,7 @@ Vers. 1. Auditum: Auditu. --2. tu es: es. --3. petrarum: petrae.--Ibid. tuum: su
 JONAE PROPHETIA.
 
 
-[1025] {#pl.29.1025}
+[1025] {#pl.29.1025.2}
 Prologus in Prophetiam Jonae, Jonam sanctum, etc.; ( Habetur in Exemplari Gothico. )
 
 ### CAPUT. I.
@@ -5517,7 +5516,7 @@ Vers. 5. Orientem civitatis: orientis civitatem. --7. et paravit Deus vermem asc
 MICHAEAE PROPHETIA.
 
 
-[1025] {#pl.29.1025}
+[1025] {#pl.29.1025.3}
 Prologus in Michaeae Prophetiam, Temporibus, etc.: ( Habetur in cod. )
 
 ### CAPUT I.
@@ -5589,7 +5588,7 @@ Vers. 2. et equi frementis: et equi frementes.--Ibid. ferventis et equitis ascen
 PROPHETIA HABACUC.
 
 
-[1027] {#pl.29.1027}
+[1027] {#pl.29.1027.2}
 Prologus in Prophetiam Habacuc, Quatuor, etc.: ( Habetur in cod. )
 
 ### CAPUT I.
@@ -5616,7 +5615,7 @@ Vers. 1. auditionem tuam: auditum tuum. --6. et contriti; conturbati. --7. vidi:
 SOPHONIAE PROPHETIA.
 
 
-[1027] {#pl.29.1027}
+[1027] {#pl.29.1027.3}
 Prologus in Sophoniae Prophetiam, Tradunt, etc.: ( Habetur. )
 
 ### CAPUT I.
@@ -5653,14 +5652,14 @@ Prologus in Prophetiam Aggaei, Jeremias, etc.: ( Habetur in exemplari Gothico su
 ### CAPUT I.
 
 
-[1029A] {#pl.29.1029a}
+[1029A] {#pl.29.1029a.2}
 CAPUT I.
 Vers. 6. Sacculum: sacellum. --8. ligna, et: lignum. --12. Dei sui: Domini sui.--Ibid. eos: ipsos. --13. suum: ( Deest in cod. )--14. suscitavit: suscitabit.
 
 ### CAPUT II.
 
 
-[1030A] {#pl.29.1030a}
+[1030A] {#pl.29.1030a.2}
 CAPUT II.
 Vers. 4. sit: sint. --6. pepigi: placui. --12. sacerdotes: sacerdotem: (Ita lectio vetus; sed recentius mutatur sic interrogate sacerdotes.)--17. et intraretis: intraretis. --20. vinea: vineae.
 
@@ -5668,7 +5667,7 @@ Vers. 4. sit: sint. --6. pepigi: placui. --12. sacerdotes: sacerdotem: (Ita lect
 PROPHETIA ZACHARIAE.
 
 
-[1029] {#pl.29.1029}
+[1029] {#pl.29.1029.2}
 Prologus in Zachariae Prophetiam, Secundo anno, etc.: ( Habetur sub nomine divi Hieronymi. )
 
 ### CAPUT I.
@@ -5742,7 +5741,7 @@ Vers. 4. ad Occidentem: Occidentem et. --7. vesperi: vespertini. --8. et in hyem
 PROPHETIA MALACHIAE.
 
 
-[1029] {#pl.29.1029}
+[1029] {#pl.29.1029.3}
 Prologus in Malachiae Prophetiam: ( Habetur in cod. )
 
 ### CAPUT I.
@@ -5755,7 +5754,7 @@ Vers. 2. Dilexisti: dilexit. --3. ejus: ( Deest in cod. )--6. pater ego sum: pat
 ### CAPUT II.
 
 
-[1030D] {#pl.29.1030d}
+[1030D] {#pl.29.1030d.2}
 CAPUT II.
 
 
@@ -5910,7 +5909,7 @@ In Secundum librum Machabaeorum argumentum: Non habetur in exemplari Gothico.
 ### CAPUT I.
 
 
-[1035D] {#pl.29.1035d}
+[1035D] {#pl.29.1035d.2}
 CAPUT I.
 Vers. 1. Per Aegyptum: in Aegypto.--Ibid. Judaea et pacem bonam: Judae pacem bonam. --2. locutus: ( Deest in cod. )--3. et faciatis: ut faciatis. --4. et faciat: ( Non habetur et.)--8. panes: panem. --10. Jerosolymis: in Jerosolymis.--Ibid. et in Judaea: et Judaea.--Ibid. in Aegypto: Aegypto. --12. et sanctam civitatem: ( Desunt in cod. )--14. etenim: ut enim.--Ibid. Antiochus et amici ejus: ( Non sunt in cod. )--15. eas: ejus. --16. cum intrasset: et cum intrasset.--Ibid. eos: ( Deest in cod. )--18. die: ( Nec est in cod.)--Ibid. et vos: vos. --19. et siccus: siccus. --20. Persidis: Persarum. --21. sacerdos: sacerdotes. --27. et contemptos: contemptos. --28. nos: ( Deest in cod. )--30. esset: est. --31. esset: fuisset. --32. sed et ex: sed ex. --33. ut: at.--Ibid. res: ( Non habetur in cod. )--34. sacrificia: sacrificium. --35. examinans: determinans.--Ibid. templum, ut probaret, etc.: templum, et si quibus rex donaverat multa bona, accipiebat ex hoc et retribuebat innumera, ut probaret, etc. --36. hunc locum: hoc.
 
@@ -6210,7 +6209,7 @@ Vers. 2. In Isaia propheta: ( Adduntur; non enim sunt de contextu, sed inter lin
 CAPUT II.
 
 
-[1046C] {#pl.29.1046c}
+[1046C] {#pl.29.1046c.2}
 Vers. 3. ad eum ferentes: ferentes ad eam. --5. Cum autem vidisset: Cum vidisset autem. --7. peccata: ( Additur in cod. )--9. an: aut. --10. quia filius hominis habet potestatem: quia potestatem habet filius hominis. --12. surrexit ille: ille surrexit.--Ibid. mirarentur: admirarentur. --14. Levi: Levin. --16. publicanis et peccatoribus: peccatoribus et publicanis. --22. novum: novellum.--Ibid. dirumpit: dirumpet. --26. nisi Sacerdotibus: nisi solis Sacerdotibus.
 
 ### CAPUT III.
@@ -6321,7 +6320,7 @@ Hieronymus in Catalogo Scriptorum Ecclesiasticorum, Lucas Medicus: ( Non habetur
 ### CAPUT I.
 
 
-[1049C] {#pl.29.1049c}
+[1049C] {#pl.29.1049c.2}
 CAPUT I.
 Vers. 3. Omnia a principio: a principio omnibus. --6. autem: enim.--Ibid. Deum: Dominum. --8. fungeretur in ordine: fungeretur Zacharias in ordine. --10. populi erat: erat populi. --22. egressus autem: egressus est autem. --25. fecit mihi: mihi fecit. --26. Deo: Domino. --27. de domo: ( Adduntur litteris valde vetustis. )--28. Ave gratia: Ave Maria gratia: (Additur Maria.)--50. a progenie in progenies: in progenies et progenies. --54. recordatus: memorari. --60. mater ejus dixit: mater ejus Elisabeth dixit: ( Additur vero dixit.)--63. scripsit: et scripsit. --64. illico: statim. --65. Judaeae: Judaeae. --66. quis: quid. --67. repletus: impletus. --68. Dominus: ( Deest in cod. )--71. ex inimicis: de inimicis. --72. sui Sancti: Sancti sui. --77. eorum: ( Non est in cod. )
 
@@ -6505,7 +6504,7 @@ Vers. 1. homo: ( Deest in cod. )--2. Jesum: eum. --4. iterum: iterato. --5. Spir
 ### CAPUT IV.
 
 
-[1056C] {#pl.29.1056c}
+[1056C] {#pl.29.1056c.2}
 CAPUT IV.
 Vers. 1. quod: quia.--Ibid. baptizat: baptizabat. 5. Joseph filio suo: filio suo Joseph. --6. supra fontem: super puteum. --9. mulier illa: illa mulier. --11. unde habes: unde ergo habes. --12. nobis: ( Additur in cod.)--Ibid. puteum, et: puteum hunc, et. --14. ego: ( Deest in cod. )--18. et nunc: et hunc. --22. quod nescitis: quem nescitis.--Ibid. quod scimus: quem scimus. --24. adorant: adorent. --25. scio: Domine, scio: (Additur Domine.)--28. illis hominibus: hominibus illis. --30. ergo: ( Deest in cod. )--36. fructum: fructus. --40. eum: illum. --43. abiit: fuit. --45. exceperunt: et ceperunt.--Ibid. ad diem: in diem. --46. Cana: Canaan. --47. adveniret: advenisset. --52. habuerit: habuerat. --53. ei: ( Non est in cod. )
 
@@ -6954,7 +6953,7 @@ Vers. 1. in sublimitate: per sublimitatem. --2. Jesum Christum: Christum Jesum. 
 ### CAPUT III.
 
 
-[1072D] {#pl.29.1072d}
+[1072D] {#pl.29.1072d.2}
 CAPUT III.
 Vers. 2. Carnales estis: estis carnales. --4. dicat: dicit. --5. sicut: ( Additur in cod. )--8. autem plantat: plantat autem. --12. super: supra. --13. Domini: ( Deest in cod. )--14. super aedificavit: super aedificat. --17. enim sanctum: enim Dei sanctum. --18. Nemo se seducat: Nemo vos seducat: (Additur vos.)--21. Nemo itaque: itaque nemo.--Ibid. hominibus: omnibus.
 
@@ -7052,7 +7051,7 @@ Argumentum in secundam Epistolam Pauli ad Corinthios, Post actam, etc.: (Habetur
 ### CAPUT I.
 
 
-[1075A] {#pl.29.1075a}
+[1075A] {#pl.29.1075a.2}
 CAPUT I.
 Vers. 1. Omnibus sanctis: sanctis omnibus: --2. Domino Jesu: Domino nostro Jesu. --6. et salute; sive exhortamur pro vestra exhortatione et salute: ( Adduntur in cod. )--7. est: ( Non habetur in cod. )--9. Deo: Domino. --10. nos eripuit: eripuit nos.--Ibid. eruit: eruet. --11. facierum: ( Deest in cod. )--12. hoc: ( Deest. )--13. cognoscitis: cognovistis. --14. quod: quia. --16. transire: transirem.--Ibid. venire: venirem. --17. Cum ergo hoc: cum haec ergo. --18. fuit: sit.--Ibid. et non: et non sed est in illo, est. --22. qui et: et qui.--Ibid. nostris: vestris.
 
@@ -7096,7 +7095,7 @@ Vers. 1. Notam: Notum. --2. quod: quoniam.--Ibid. fuit: ( Non habetur in cod. )-
 ### CAPUT IX.
 
 
-[1076A] {#pl.29.1076a}
+[1076A] {#pl.29.1076a.2}
 CAPUT IX.
 Vers. 2. Quoniam et Achaia: quoniam Achaia. --4. Macedones mecum: mecum Macedones. --5. perveniant: veniant.--Ibid. repromissam: promissam.--Ibid. tanquam: quasi. --7. aut ex necessitate: aut necessitate. --8. autem: enim.--Ibid. omnem: omnes. --13. in obedientia: in obedientiam.--Ibid. simplicitate: simplicitatem.--Ibid. communicationis in illos: communicationis vestrae in illos. --14. et in ipsorum obsecratione: et ipsorum obsecrationem.
 
@@ -7129,20 +7128,20 @@ Vers. 2. praesens: praesens bis.--Ibid. ante: ( Non habetur in cod. )--3. vobis:
 EPISTOLA PAULI AD GALATAS.
 
 
-[1075] {#pl.29.1075}
+[1075] {#pl.29.1075.2}
 Argumentum in Epistolam Pauli ad Galatas, Galatae, etc.: (Habetur in cod. )
 
 ### CAPUT I.
 
 
-[1075D] {#pl.29.1075d}
+[1075D] {#pl.29.1075d.2}
 CAPUT I.
 Vers. 7. Convertere: subvertere. --8. quod: ( Non habetur in cod. )--10. an Deo: aut Deo. --14. meos: ( Deest in cod. )--15. ex utero: de utero. --16. ut evangelizarem: et evangelizarem. --17. veni Jerosolymam: veni in Jerosolymam. --22. facie: faciei.--Ibid. Christo: Christo Jesu.
 
 ### CAPUT II.
 
 
-[1076D] {#pl.29.1076d}
+[1076D] {#pl.29.1076d.2}
 CAPUT II.
 
 
@@ -7215,7 +7214,7 @@ Vers. 1. justum est: est justum. --2. tuam: ( Non est in cod.)--Ibid. mandatum p
 EPISTOLA PAULI AD PHILIPPENSES.
 
 
-[1077] {#pl.29.1077}
+[1077] {#pl.29.1077.2}
 Argumentum in Epistolam Pauli ad Philippenses, Philippenses, etc.: (Habetur. )
 
 ### CAPUT I.
@@ -7256,7 +7255,7 @@ Argumentum in Epistolam Pauli ad Colossenses, Colossenses, etc. (Habetur. )
 ### CAPUT I.
 
 
-[1079A] {#pl.29.1079a}
+[1079A] {#pl.29.1079a.2}
 CAPUT I.
 Vers. 2. Eis: his. --3. Domino Jesu Christo: Jesu Christo Domino nostro. --9. agnitione: in agnitione. --12. Deo et Patri: Deo Patri.--Ibid. nos: vos. --14. remissionem: in remissione. --16. quoniam: quia. --17. et omnia in ipso constant. ( vers. 18) Et ipse: Et omnia illi constant. Et in ipso constant omnia. Et ipse, etc. (Ita modo legitur, erasa una dictione de veteri lectione post verbum omnia, cujus loco illi superscribitur. )--19. plenitudinem inhabitare: plenitudinem divinitatis habitare corporaliter. --20. reconciliare: reconciliari. --21. Et inimici sensu, in: inimici sensu, et in. --25. vobis: vos. --28. omnem hominem: ( Adduntur in cod. )
 
@@ -7270,7 +7269,7 @@ Vers. 2. Patris Christi Jesu: Christi Jesu patris et Domini. --5. vestrum, et fi
 ### CAPUT III.
 
 
-[1080A] {#pl.29.1080a}
+[1080A] {#pl.29.1080a.2}
 CAPUT III.
 Vers. 3. est abscondita: abscondita est. --4. Cum Christus: cum autem Christus.--Ibid. apparebitis cum ipso: cum ipso apparebitis. --6. super filios: in filios. --10. illum: eum. --11. liber; sed: liber; masculus et femina. --13. vobismetipsis: vobis ipsis.--Ibid. adversus aliquem habet: adversun: habet aliquem. --16. hymnis et canticis: hymnis canticis. --17. Jesu Christi, gratias: Jesu facite, gratias. --19. uxores: uxores vestras. --24. quod: quia.
 
@@ -7285,7 +7284,7 @@ Vers. 1. quod: quoniam. --2. instate; vigilantes in ea in: instate; vigilantes i
 EPISTOLA PAULI AD THESSALONICENSES PRIMA.
 
 
-[1079] {#pl.29.1079}
+[1079] {#pl.29.1079.2}
 ( Haec Epistola non habetur hoc loco in cod. Goth., sed habetur quae sequitur. )
 
 ### INCIPIT EPISTOLA AD LAODICENSES.
@@ -7341,7 +7340,7 @@ Argumentum in Epistolam secundam ad Thessalonicenses: ( Habetur in cod. )
 ### CAPUT I.
 
 
-[1081A] {#pl.29.1081a}
+[1081A] {#pl.29.1081a.2}
 CAPUT I.
 Vers. 1. Christo: Christo salutem. --3. semper Deo: Deo semper.--Ibid. uniuscujusque vestrum: uniuscujusque omnium vestrum. --4. vestris: ( Non est in cod. )--5. regno: in regno. --6. tribulationem: retributionem. --7. vobis: vos.--Ibid. Domini: Christi. --8. iis: in his. --9. interitu: interitum. --12. nostri et Domini: et Domini nostri.
 
@@ -7352,7 +7351,7 @@ Vers. 2. a vestro sensu, neque terreamini ( Adduntur in cod. )--5. Num: Non. --8
 ### CAPUT III.
 
 
-[1082A] {#pl.29.1082a}
+[1082A] {#pl.29.1082a.2}
 CAPUT III.
 Vers. 1. Dei: Domini. --3. est: ( Non habetur in cod.)--Ibid. confirmabit: confirmavit. --7. quoniam non inquieti fuimus inter vos: ( Adduntur in cod. )--8. in labore et in fatigatione: in omni labore et fatigatione. --11. ambulantes inquiete: ambulare in quietem. --12. in Domino Jesu Christo: in Christo Jesu. --14. et ne: et non. --17. est: ( Non habetur in cod.)--Ibid. ita: ( Additur in cod. )--18. Amen: ( Deest in cod. )
 
@@ -7363,7 +7362,7 @@ Vers. 1. Dei: Domini. --3. est: ( Non habetur in cod.)--Ibid. confirmabit: confi
 EPISTOLA PAULI AD TIMOTHEUM PRIMA.
 
 
-[1081] {#pl.29.1081}
+[1081] {#pl.29.1081.2}
 Argumentum in primam Epistolam ad Timotheum: ( Habetur in cod. )
 
 ### CAPUT I.
@@ -7385,7 +7384,7 @@ Vers. 2. ornatum pudicum: pudicum ornatum. --12. Diaconi: Diacones.--Ibid. praes
 CAPUT IV.
 
 
-[1082B] {#pl.29.1082b}
+[1082B] {#pl.29.1082b.2}
 Vers. 4. est: ( Non habetur in cod. )--7. autem: ( Deest in cod. )--16. insta in illis: insta illis.--Ibid. eos: ( Non habetur in cod. )
 
 ### CAPUT V.
@@ -7403,7 +7402,7 @@ Vers. 4. est: ( Non habetur in cod. )--5. esse pietatem: esse Dei culturam et pi
 EPISTOLA PAULI AD TIMOTHEUM SECUNDA.
 
 
-[1081] {#pl.29.1081}
+[1081] {#pl.29.1081.3}
 Argumentum in Epistolam Pauli secundam ad Timotheum: ( Habetur in cod.)--Lin. 3. ab urbe Roma: a Laudocia.
 
 ### CAPUT I.
@@ -7423,7 +7422,7 @@ Vers. 6. percipere: accipere. --8. Dominum: ( Non habetur in cod. )--12. negaver
 ### CAPUT III.
 
 
-[1082C] {#pl.29.1082c}
+[1082C] {#pl.29.1082c.2}
 CAPUT III.
 Vers. 4. et: ( Deest. )--8. Mambres: Mamres. --11. et: ( Deest. )--13. proficient: proficiunt.--Ibid. errorem mittentes: errorem multos mittentes.
 
@@ -7438,20 +7437,20 @@ Vers. 1. Jesu Christo: Christo Jesu.--Ibid. et per adventum: et adventum. --5. s
 EPISTOLA PAULI AD TITUM.
 
 
-[1081] {#pl.29.1081}
+[1081] {#pl.29.1081.4}
 Argumentum in Epistolam Pauli ad Titum: ( Habetur in cod. )
 
 ### CAPUT I.
 
 
-[1081D] {#pl.29.1081d}
+[1081D] {#pl.29.1081d.2}
 CAPUT I.
 Vers. 1. Apostolus autem Jesu Christi: Apostolus Christi Jesu. --5. disposui tibi: tibi disposui. --10. inobedientes: et inobedientes. --12. proprius ipsorum propheta: ( Ita habebat lectio vetus; modo. proprius ipsorum poeta. superscribitur. )
 
 ### CAPUT II.
 
 
-[1082D] {#pl.29.1082d}
+[1082D] {#pl.29.1082d.2}
 CAPUT II.
 Vers. 4. suos: ( Deest in cod. )--5. sobrias: ( Non est in cod.)--Ibid. viris suis: suis viris. --8. dicere de nobis: de nobis dicere.
 
@@ -7475,24 +7474,24 @@ Argumentum in Epistolam Pauli ad Philemonem: ( Habetur in cod. )
 ### CAPUT UNICUM.
 
 
-[1083A] {#pl.29.1083a}
+[1083A] {#pl.29.1083a.2}
 CAPUT UNICUM.
 Vers. 1. Christi Jesu: Jesu Christi. --2. charissimae: ( Non est in cod. )--6. quod est in vobis: in nobis. --9. propter: per. --10. pro: de. --11. et mihi et tibi: et tibi et mihi. --12. tibi: ( Deest in cod.)--Ibid. ut: id est. --16. ut: ( Non habetur in cod. )--24. et: ( Deest in cod. )
 
 ### EPISTOLA PAULI APOSTOLI AD HEBRAEOS.
 
 
-[1084A] {#pl.29.1084a}
+[1084A] {#pl.29.1084a.2}
 EPISTOLA PAULI APOSTOLI AD HEBRAEOS.
 
 ### CAPUT I.
 
 
-[1083] {#pl.29.1083}
+[1083] {#pl.29.1083.2}
 CAPUT I.
 
 
-[1083A] {#pl.29.1083a}
+[1083A] {#pl.29.1083a.3}
 Vers. 1. loquens; locutus est. --6. Et adorent: adorent.--Ibid. Dei: ejus. --8. virga: et virga. --11. omnes: omnia. --12. eos: ea.--Ibid. ipse: ( Deest in cod. )
 
 ### CAPUT II.
@@ -7535,7 +7534,7 @@ Vers. 2. Dominus: Deus. --6. sancitum est: sanctum est. --8. venient: veniunt. -
 ### CAPUT IX.
 
 
-[1084A] {#pl.29.1084a}
+[1084A] {#pl.29.1084a.3}
 CAPUT IX.
 Vers. 5. superque eam erant: super quae erant. --6. Sacrificiorum officia consummantes: ( Adduntur in cod. )--8. propalatam: prolatam. --10. et in potibus: et potibus. --12. aut: et. --14. emundavit: et mundavit.--Ibid. nostram: vestram. --16. testamentum est: testamentum. --21. similiter aspersit: aspersit similiter. --22. secundum legem mundantur: mundantur secundum legem.--Ibid. effusione: fusione. --24. manufacta sancta: manufactis sanctis.--Ibid. verorum: virorum.--Ibid. sed in ipsum: sed ipsum. --27. est hominibus: est in hominibus.
 
@@ -7613,11 +7612,11 @@ Vers. 1. vestris: ( Deest in cod. )--3. vobis iram: ( Desunt in cod. )--4. quae 
 EPISTOLA PETRI APOSTOLI PRIMA.
 
 
-[1085] {#pl.29.1085}
+[1085] {#pl.29.1085.2}
 Hieronymus in Catalogo Scriptorum Ecclesiasticorum Simon, etc.: (Non habetur. )
 
 
-[1085B] {#pl.29.1085b}
+[1085B] {#pl.29.1085b.2}
 Argumentum in Epistolam catholicam Petri primam, Discipulos Salvatoris, etc. (Deest in cod. )
 
 ### CAPUT I.
@@ -7627,7 +7626,7 @@ Vers. 1. Jesu Christi: Christi Jesu.--Ibid. Cappadociae: ( Additur in cod. )--2.
 ### CAPUT II.
 
 
-[1086B] {#pl.29.1086b}
+[1086B] {#pl.29.1086b.2}
 CAPUT II.
 Vers. 1. invidias: invidiam. --2. rationabiles sine: rationabiles et sine. --3. quoniam: quia. --5. ipsi: vos.--Ibid. domos spirituales sacerdotium sanctum, offerre: domum spiritualem in sacerdotium sanctum, offerentes. --9. annuntietis ejus: ejus annuntietis.--Ibid. vocavit in admirabile lumen suum. ( vers. 10.) Qui aliquando non populus, nunc autem populus Dei, qui non consecuti misericordiam; nunc autem misericordiam consecuti; vocavit in illud admirabile lumen suum, qui aliquando non populus; nunc autem populus Dei; quorum aliquando non misertus est, nunc autem miseretur. --11. obsecro vos tanquam: obsecro tanquam.--Ibid. et peregrinos: atque peregrinos. --12. detrectant; detrahunt.--Ibid. Deum: Dominum. --13. igitur: ( Deest in cod.)--Ibid. creaturae propter Deum: ordinationi propter Dominum. --15. imprudentium: insipientium. --18. in omni: cum omni.--Ibid. dominis, non; dominis vestris, non.--Ibid. discolis: difficilioribus. --19. Dei conscientiam: conscientiam Dei. --20. est gloria: gloria est.--Ibid. patienter: et patientes. --21. passus est pro nobis, vobis relinquens exemplum: pro vobis passus est relinquens vobis exemplum.--Ibid. vestigia: vestigium. --23. maledicebat: remaledicebat.--Ibid. judicanti se injuste: se judici judicanti injuste. --24. ipse: ( Deest in cod.)--Ibid. vivamus. cujus livore sanati estis. vers. 25. Eratis enim sicut oves errantes: viveremus. cujus vulnere sanati estis. Qui sicut oves errabatis.
 
@@ -7675,7 +7674,7 @@ Vers. 1. Sortiti sunt fidem in justitia: adepti sunt fidem, justitiam. --2. cogn
 ### CAPUT II.
 
 
-[1088C] {#pl.29.1088c}
+[1088C] {#pl.29.1088c.2}
 CAPUT II.
 Vers. 1. introducent: subintroducent.--Ibid. Dominum negant; super ducentes: Dominatorem abnegantes; superducent. --4. rudentibus: ruentibus Catenis.--Ibid. cruciandos in judicium reservari: in judicium reservari cruciandos. --5. impiorum: super impios. --7. injuria ac luxuriosa conversatione eripuit: impudica conversatione eruit. --8. operibus: factionibus. --9. tentatione: tentationibus.--Ibid. reservare cruciandos: cruciandos reservare. --10. concupiscentia: concupiscentiam.--Ibid. sectas: majestatem.--Ibid. introducere: ( Deest in cod. )--11. se execrabile: se a Domino execrabile. --13. voluptatem existimantes diei delicias coinquinationis et maculae; deliciis affluentes in: existimantes voluptates diurnas delitias coinquinati et conmaculati delitiis affluentes, et in. --14. adulterii et incessabilis delicti. Pellicientes: adulteriis et indesinentis delicti, illicientes.--Ibid. avaritia: avaritiae. --15. ex Bosor qui mercedem iniquitatis amavit, ( vers. 16) correptionem: filii Beor, qui mercedem injustitiae dilexit, increpationem.--Ibid. mutum animal hominis: mutum in hominis. --18. pelliciunt- illiciunt.--Ibid. effugiunt: effugerunt. --19. illis: aliis.--Ibid. servi sint: sint servi.--Ibid. corruptionis: peccati. --20. cognitione: agnitionem.--Ibid. his: et. --21. ab eo quo illis traditum est: a tradito sibi. --22. eis illud: illis res.--Ibid. luti: ceni.
 
@@ -7720,7 +7719,7 @@ Vers. 1. simus: sumus.--Ibid. quia non novit eum: quia et ipsum ignoravit. --2. 
 ### CAPUT IV.
 
 
-[1090A] {#pl.29.1090a}
+[1090A] {#pl.29.1090a.2}
 CAPUT IV.
 Vers. 1. omni spiritui credere: credere omni spiritui.--Ibid. exierunt in mundum: prodierunt in hunc mundum. --3. de quo: quem. --4. eum: eos. --5. eos audit: audit eos. --6. qui non est ex Deo; non audit nos: qui ex Deo non est; non audit nos: (Sed adduntur in cod. )--7. nos: ( Deest in cod.)--Ibid. quia: quoniam.--Ibid. diligit, ex: diligit fratrem suum, ex. --12. Si: Quod si. --13. cognoscimus: intelligimus. --15. quoniam: quia. --16. credidimus: credimus. --17. Charitas nobiscum: Charitas Dei in nobis.--Ibid. quia sicut ille est, et nos sumus: ut sicut ille est, et nos simus. --21. a Deo; ab eo.
 
@@ -7738,7 +7737,7 @@ Vers. 1. Jesus est Christus: Jesus Christus.--Ibid. eum qui genuit; diligit et e
 EPISTOLA JOANNIS APOSTOLI SECUNDA.
 
 
-[1089] {#pl.29.1089}
+[1089] {#pl.29.1089.2}
 Argumentum in Epistolam secundam Joannis Apostoli, Usqueadeo, etc.: (Non habetur. )
 
 ### CAPUT UNICUM.
@@ -7748,7 +7747,7 @@ Vers. 1. Senior, Electae Dominae et natis: Joannes senior Electae Dominae et fil
 ### EPISTOLA JOANNIS APOSTOLI TERTIA.
 
 
-[1090D] {#pl.29.1090d}
+[1090D] {#pl.29.1090d.2}
 EPISTOLA JOANNIS APOSTOLI TERTIA.
 
 
@@ -7769,7 +7768,7 @@ Vers. 2. De omnibus orationem facio prospere te ingredi et valere: per omnia opt
 JUDAE APOSTOLI EPISTOLA CATHOLICA.
 
 
-[1091] {#pl.29.1091}
+[1091] {#pl.29.1091.2}
 Hieronymus in Catal. Script. Eccles. Judas Frater, etc.: (Deest in cod.) Argumentum in Epistolam Judae apostoli, Judas apostolus, etc.: (Deest. )
 
 ### CAPUT UNICUM.
@@ -7786,11 +7785,11 @@ Vers. 1. Jesu Christi: Christi Jesu.--Ibid. sunt: ( Deest in cod.)--Ibid. et Chr
 APOCALYPSIS JOANNIS APOSTOLI.
 
 
-[1091] {#pl.29.1091}
+[1091] {#pl.29.1091.3}
 ( Hoc argumentum praefertur Apocalypsi in cod. Goth. sine Auctore tamen. )
 
 
-[1091B] {#pl.29.1091b}
+[1091B] {#pl.29.1091b.2}
 Beatus Joannes apostolus, post passionem, atque ascensionem Domini, et Salvatoris nostri: in una urbium Asiae, quae appellatur Ephesus, Ecclesiam sua institutione constituit; cui et usque in diem obitus sui praefuit: nam ibi praesentis vitae cursu felicissime consummato, grandevus (ut historia ecclesiastica refert) et defunctus est, et sepultus. Is ergo cum fidem Christi, per totam Asiam Judaeis et gentibus instantissime praedicaret, prius quam evangelium suum scriberet, ob eamdem, quam praedicabat fidem, a Domitiano Vespasiani filio, qui fratri Tito in regno successerat, quinto decimo imperii ejus anno, in Pathmo insula relegatus, hanc Apocalypsim scripsit: ut quemadmodum per Moysem (qui prae omnibus hominibus mansuetus exstitit) inchoatio libri Geneseos, ab incorruptibili principio sumpsit exordium; ita per Joannem prae caeteris dilectum discipulis, in novi testamenti clausula, finis incorruptibilis redderetur; dicente ipso, qui et in Moyse et Joanne locutus est, Ego sum Α et Ω, primus et novissimus, principium et finis. Deus quippe charitas est, qui et principium sine principio, et finis sine fine est: Unde et Deitas ( forte legendum Charitas) finis praecepti est. Et ideo in cunctis fere Scripturae divinae voluminibus nihil aliud insinuatur, quam Dei proximique dilectio. Sicut ergo plenitudo legis est charitas, ita haec Apocalypsis, et veteris, et novi Testamenti perfecta plenitudo Legis est. Scripsit itaque juxta mystica septiformis Spiritus Sacramenta, ad septem Ecclesias; quarum principes et in quibus, universas per totum orbem ecclesias, appellatione dignitatis angelicae, vel in virtutibus laudat, vel arguit in deliciis. Finis.
 
 ### CAPUT I.
@@ -7930,5 +7929,5 @@ CAPUT XXII.
 Vers. 1 fluvium: flumen. --2. et ex: ex. --5. Et nox ultra non erit; et non egebunt lumine lucernae, neque lumine solis, quoniam Dominus Deus illuminat illos, et regnabunt in saecula saeculorum: ( Adduntur in cod.; et eos habet. )--6. sunt et vera: et vera sunt. --8. Et postquam: Postquam.--Ibid. ostendebat: annuntiabat. --9. Vide: ( Deest in cod. )-- Ibid enim: ( Non habetur in cod. )--10. dicit: dixit. --11. et qui justus est: et justus.--Ibid. justificetur: justitiam faciat. --15. Foris: Et foris. --17. Et Spiritus: Spiritus.--Ibid. et qui vult: qui vult.--Ibid. gratis: gratis. Amen. --18. Contestor enim omni audienti verba prophetiae libri hujus, si quis apposuerit ad haec; apponet Deus super illum plagas scriptas in libro isto. ( vers. 19.) Et si quis diminuerit de verbis libri prophetiae hujus; auferet Deus partem ejus de libro vitae, et de civitate Sancta, et de his quae scripta sunt in libro isto. ( vers. 20.) dicit qui testimonium perhibet istorum. Etiam venio cito; Amen. Veni, Domine Jesu ( vers. 21.) Gratia Domini nostri Jesu Christi cum omnibus vobis. Amen: ( Haec non habentur in exempl. Gothico.
 
 
-[29] {#pl.29.29}
+[29] {#pl.29.29.2}
 This appendix refers to the Divina bibliotheca in Patrologia Latina volumes 28 and 29. Hoc non concordat cum textu sacro. Lege, Fueruntque ab eo usque ad egressionem filiorum Israel anni CXLV. Et ab egressione filiorum Israel usque ad Josue, etc. Ut liquet ex collecta summa annorum tertiae hujus aetatis, et trium simul aetatum. Quamvis amanuensis quidam hoc errore deceptus, suum adjecerit, hanc in margine relinquens notam: Ab Adam usque ad Mosen anni IICCCCVIII pro IICCCCLIII. Legendum XIV, ut ex Beda colligere est, ex quo fere tota sumpta videtur haec Chronologia. Haec vetustate deleta legi minime potuerunt. Is est annus Christi 809. Caetera quae sequuntur adjecta videntur. Ut habeat lector plane intelligentiam signorum quae adhibuerat magister Palomares in exemplari sua manu annotato, ea Blanchinus lectoris amantissimus sic exemplis elucidat. Praxis notarum seu signorum, quibus codex Gothicus est descriptus in hoc excusso. Capite I Genesis, numero 24, codex excussus habet, terrae secundum species: in margine habetur juxta; utrumque subtersignatum linea. Significatur, codicem Gothicum in hoc loco variare ab excusso, et legere, terrae juxta species. In numero 26 excussus habet, universae terrae; Τὸ que virgula secatur. Significat, illud que non haberi in Gothico codice, sed legere, universae terrae. Numero 27 excussus, et creavit Deus hominem ad imaginem (imaginem, et linea etiam secatur) et similitudinem: et in margine habetur, Adduntur. Significat, quod illa verba, ad imaginem, non sunt in contextu Gothici, sed quod litteris Gothicis sunt addita recentius a Joanne Cordubensi episcopo, de quo supra in nostra Praefatione; atque ita codex Gothicus legit, et creavit Deus hominem ad similitudinem, etc. Cap. II Genesis, num. 19, excussus, omne enim quod vocavit Adam; in margine habetur, nomen, signatum pyramidali tetragono caudato. Significat, quod Gothicus legit, omne enim nomen quod vocavit Adam. Cap. VII Genesis, num. 2, excussus: tolles septena et (et, virgula transversa feritur) septena. Virgula significat, quod illud et non habetur in Gothico, quia legit, tolles septena septena: semper enim virgulae transversae, vel lineae secantes litteram aut litteras, dictiones vel lineas, significant, illa, quae ita confodiuntur, non haberi in Codice Gothico. Cap. VII Genesis, num. 17, excussus, quadraginta diebus super terram (ante super terram ponitur tetragonus caudatus). In margine habetur, et quadraginta noctibus (cum eadem nota). Mea annotatio habet: Haec verba scribuntur inter lineas litteris recentioribus. Significat, quod contextus Gothici codicis consentit cum lectione excussi, et quod inter lineas vel in margine illa verba a dicto Joanne sunt addita, ut legatur, quadraginta diebus et quadraginta noctibus super terram. Paralip. I, cap. IX, num. 41, excussus, Porro filii Micha, Phithon (Phithon praenotatur tetragono). In margine habetur: Filii additur. Significat, quod Gothicus codex legit ut excussus; sed quod in margine additum est ab illo Joanne, vel ab altero, filii: ut legatur, Porro filii Micha, filii Phithon. Similiter ad Roman. XIV excussus, scio et confido (et confido notatur item tetragono). In margine habetur: enim additur. Item significat, quod lectio contextus codicis Gothici consentit cum excussi lectione, sed quod in margine additur, enim, ut legatur, scio enim et confido. Secunda ad Chorinth. cap. V, num. 12, excussus, non iterum, commendamus" nos vobis. Illa linearum frusta significant, haec verba esse transposita in codice Gothico, atque ita legendum, non iterum nos commendamus vobis. Haec nota index est, significans, aliquid esse mutatum in illa linea, cui praefigitur. Animadvertendum, omnes lectiones, quae sunt inter lineas vel in margine codicis Gothici, esse scriptas litteris Gothicis; eas nihilominus saepe in annotationibus nomino recentiores, non quod non sint vetustissimae, sed quia non sunt scriptae a notario, qui scripsit universum hunc codicem, sed a praedicto Joanne, vel ab alio.

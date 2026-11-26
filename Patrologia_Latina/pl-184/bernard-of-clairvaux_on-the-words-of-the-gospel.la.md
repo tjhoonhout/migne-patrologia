@@ -1,17 +1,17 @@
 ---
-id: pl.184.3178
-sigla: pl.184.on-the-words-of-the-gospel
+id: pl.184.3178.la
+work: pl.184.3178
 title: "On the Words of the Gospel"
-work: "On the Words of the Gospel"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1131A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3178.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Words of the Gospel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 184  
 **Columns**: 184–1131A  
-
 [184] {#pl.184.184}
 In verba Evangelii
 SERMO In verba Evangelii: « Ecce nos reliquimus omnis. » (Matth. XIX, 27.)

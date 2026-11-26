@@ -1,17 +1,17 @@
 ---
-id: pl.012.4810
-sigla: pl.12.preface
+id: pl.012.4810.la
+work: pl.012.4810
 title: "Preface"
-work: "Preface"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12–1100B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4810.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 12  
 **Columns**: 12–1100B  
-
 [12] {#pl.12.12}
 Praefatio
 JOAN. ALBERTI FABRICII AD LIBRUM S. PHILASTRII DE HAERESIBUS PRAEFATIO ANNO 1721 EDITIONI HAMBURGENSI PRAEMISSA.

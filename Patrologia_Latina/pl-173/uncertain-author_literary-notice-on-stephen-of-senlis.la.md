@@ -1,17 +1,17 @@
 ---
-id: pl.173.1590
-sigla: pl.173.literary-notice-on-stephen-of-senlis
+id: pl.173.1590.la
+work: pl.173.1590
 title: "Literary notice on Stephen of Senlis"
-work: "Literary notice on Stephen of Senlis"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1590.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Literary notice on Stephen of Senlis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Uncertain author  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Notitia Litteraria
 NOTITIA LITTERARIA. ( Hist. littéraire de la France, t. XII, p. 153.)
@@ -44,5 +43,5 @@ X. Les religieuses de l' abbaye d' Hières sont redevables de leur fondation en 
 XI. Enfin nous donnerons pour dernier écrit d' Etienne de Senlis une lettre sans date et sans adresse, écrite vraisemblablement à un légat touchant une contestation qui s' était élevée entre Matthieu de Montmorenci et sa belle-mère. La dame s' était plainte d' un déni de justice, parce qu' Etienne, au tribunal duquel l' affaire avait été portée, ne se pressait pas de juger. Le prélat s' excuse en disant que le roi lui ayant demandé un délai pour Matthieu, dont il avait besoin pour faire la guerre à Dreux de Mouchi et a Lancelin, il n' avait pu le refuser; « cependant, ajoute-t-il, en conséquence de vos ordres nous lui avons fait signifier depuis peu qu' il eût à comparaître devant vous à Reims; à quoi il a repondu qu' il n' trait point plaider hors de sa province, disposé d' ailleurs à subir votre jugement dans celle-ci, pourvu qu' on lui assigne un lieu sûr pour se défendre. » Cette lettre a été publiée dans le IIIe volume du Spicilége (p. 163).
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Du Cange, verbo Puer. Dubois, Hist. eccl. Paris, t. II. p. 24. Ibid., p, 30, 32. Conc. t. X, p. 974; Mab. not. in ep. Bern. 158. Conc. ibid., p. 978. Duchesne, Histoire des chanceliers de France, p. 168.

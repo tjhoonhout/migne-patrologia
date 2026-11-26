@@ -1,17 +1,17 @@
 ---
-id: pl.063.3526
-sigla: pl.63.notice-on-trifolius-the-presbyter
+id: pl.063.3526.la
+work: pl.063.3526
 title: "Notice on Trifolius the Presbyter"
-work: "Notice on Trifolius the Presbyter"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3526.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # Notice on Trifolius the Presbyter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: William Cave  
 **Series**: PL 63  
 **Columns**: 63  
-
 [63] {#pl.63.63}
 Notitia
 NOTITIA.(Ex Cave.)

@@ -1,17 +1,17 @@
 ---
-id: pl.021.6231
-sigla: pl.21.letter-to-rufus
+id: pl.021.6231.la
+work: pl.021.6231
 title: "Letter to Rufus"
-work: "Letter to Rufus"
 creator: "Anonymous"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6231.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Letter to Rufus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Anonymous  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Epistola ad Rufum
 EPISTOLA AD RUFUM.

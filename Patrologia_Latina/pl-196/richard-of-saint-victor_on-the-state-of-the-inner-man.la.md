@@ -1,17 +1,17 @@
 ---
-id: pl.196.7977
-sigla: pl.196.on-the-state-of-the-inner-man
+id: pl.196.7977.la
+work: pl.196.7977
 title: "On the State of the Inner Man"
-work: "On the State of the Inner Man"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1158B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7977.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the State of the Inner Man
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1158B  
-
 [196] {#pl.196.196}
 De statu interioris hominis
 DE STATU INTERIORIS HOMINIS.

@@ -1,17 +1,17 @@
 ---
-id: pg.035.445
-sigla: pg.35.gregory-the-theologian-archbishop-of-constantinople-s-gregor
+id: pg.035.445.grc
+work: pg.035.445
 title: "Gregory the Theologian, Archbishop of Constantinople (S. Gregorius Theologus, Archiepiscopus Constantinopolitanus)"
-work: "Gregory the Theologian, Archbishop of Constantinople (S. Gregorius Theologus, Archiepiscopus Constantinopolitanus)"
 creator: "Gregory of Nazianzus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 35"
+authority-type: father
+edition: "PG 35"
 columns: "9–241"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/445.xml)"
 status: current
-anchors: "sigla.reference — {#pg.35.colN}"
+anchors: "migne-column — {#pg.35.colN}"
 ---
 
 # Gregory the Theologian, Archbishop of Constantinople (S. Gregorius Theologus, Archiepiscopus Constantinopolitanus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.35.colN}"
 **Author**: Gregory of Nazianzus  
 **Series**: PG 35  
 **Columns**: 9–241  
-
 [9] {#pg.35.9}
 
 
@@ -168,12 +167,7 @@ anchors: "sigla.reference — {#pg.35.colN}"
 
 
 [107] {#pg.35.107}
-Οὐδὲν γὰρ οὕτως οὔποτε
-Ὁλὴν ἔσεισε γῆν
-Ὡς Πνεύματος παῤῥησία
-Θεοῦ βοωμένου.
-Ὃ καὶ προσάντη τοῖς φίλοῖς
-Τέθεικεν, οἶδαμεν.
+Οὐδὲν γὰρ οὕτως οὔποτε Ὁλὴν ἔσεισε γῆν Ὡς Πνεύματος παῤῥησία Θεοῦ βοωμένου. Ὃ καὶ προσάντη τοῖς φίλοῖς Τέθεικεν, οἶδαμεν.
 
 ### De Incarnatione.
 

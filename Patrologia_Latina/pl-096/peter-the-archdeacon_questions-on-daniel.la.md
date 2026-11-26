@@ -1,17 +1,17 @@
 ---
-id: pl.096.7620
-sigla: pl.96.questions-on-daniel
+id: pl.096.7620.la
+work: pl.096.7620
 title: "Questions on Daniel"
-work: "Questions on Daniel"
 creator: "Peter the Archdeacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7620.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Questions on Daniel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Peter the Archdeacon  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Quaestiones in Danielem
 INCIPIT LIBER DE DIVERSIS QUAESTIUNCULIS CUM RESPONSIONIBUS SUIS. QUEM JUSSIT DOMNUS REX CAROLUS TRANSCRIBERE EX AUTHENTICO PETRI ARCHIDIACONI.
@@ -314,5 +313,5 @@ Hoc est quod nunc dicitur: per multos annos Ptolomeus Philadelphus et Antiochus 
 Explicit.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Hic deest una interrogatio, forte: Quid differunt arioli, magi et malefici? Orosium supra in ms. antiqua manu, forte eadem. Hanc quidem Baltasaris aviam fuisse scribit Josephus lib. X Antiquitatum Judaicarum cap. 10. At vero Origenis opus nullum in Danielem habemus.

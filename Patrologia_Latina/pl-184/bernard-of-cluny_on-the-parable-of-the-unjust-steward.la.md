@@ -1,17 +1,17 @@
 ---
-id: pl.184.3193
-sigla: pl.184.on-the-parable-of-the-unjust-steward
+id: pl.184.3193.la
+work: pl.184.3193
 title: "On the Parable of the Unjust Steward"
-work: "On the Parable of the Unjust Steward"
 creator: "Bernard of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1030D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3193.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Parable of the Unjust Steward
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Bernard of Cluny  
 **Series**: PL 184  
 **Columns**: 184–1030D  
-
 [184] {#pl.184.184}
 In parabolam de villico iniquitatis
 646 IN PARABOLAM DE VILLICO INIQUITATIS SERMO. Indignus Bernardo nostro. Est Bernardi alterius monachi Cluniacensis.

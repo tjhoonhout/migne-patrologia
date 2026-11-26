@@ -1,17 +1,17 @@
 ---
-id: pl.108.7806
-sigla: pl.108.commentary-on-the-book-of-judges
+id: pl.108.7806.la
+work: pl.108.7806
 title: "Commentary on the Book of Judges"
-work: "Commentary on the Book of Judges"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 108"
+authority-type: father
+edition: "PL 108"
 columns: "108–1199A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7806.xml)"
 status: current
-anchors: "sigla.reference — {#pl.108.colN}"
+anchors: "migne-column — {#pl.108.colN}"
 ---
 
 # Commentary on the Book of Judges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.108.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 108  
 **Columns**: 108–1199A  
-
 [108] {#pl.108.108}
 Commentaria in librum Judicum
 INCIPIUNT COMMENTARIA IN LIBRUM JUDICUM.

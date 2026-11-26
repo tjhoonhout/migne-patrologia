@@ -1,17 +1,17 @@
 ---
-id: pl.056.1335
-sigla: pl.56.index-of-things
+id: pl.056.1335.la
+work: pl.056.1335
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 56"
+authority-type: father
+edition: "PL 56"
 columns: "56"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1335.xml)"
 status: current
-anchors: "sigla.reference — {#pl.56.colN}"
+anchors: "migne-column — {#pl.56.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.56.colN}"
 **Author**: Uncertain author  
 **Series**: PL 56  
 **Columns**: 56  
-
 [56] {#pl.56.56}
 Index rerum
 INDEX RERUM ET SENTENTIARUM MEMORABILIUM. In hoc Indice revocatur lector ad numeros crassiori charactere expressos.
@@ -96,5 +95,5 @@ X
 Z Zosimus papa ad Esicium episcopum Salonitanum scribit, 264. Quidam ejus clerici ad comitatum pergunt, ipsum accusaturi, 267. Eos ut rebelles litteris missis a communione sua abscindit, 268. Sed de sociis eorum judicium differt, ibid. Cur Zosimus cum Coelestio mitius egerit, 874. Quid Africani notare potuerint in Zosimo decepto a Coelestio, 799, not. Africanorum metus de Zosimo a Quesnello perperam assertus ostenditur, 874. Tres Zosimi epistolae ad Africanos datae in causa Pelagiana, 850, 851. Prioris epistolae tempus, 854. Zosimi judicium contra Coelestium et Pelagium quando latum fuerit, 877. Latum probatur antequam lex Honorii ederetur contra eosdem, et haec lex a Zosimo petita ostenditur, 882 et seqq. Objecta Quesnelli rejecta, Valerius comes, ad quem Augustinus scripsit, et misit librum primum de Nuptiis et Concupiscentia, 870. Quid egerit contra Pelagianos, 872. Venia et absolutio non danda nisi correctis, 335, 336. Vercellensibus episcopis addendus Regembertus CCLXXXVII. Versio totius Graeci canonum codicis quae ab Isidoro postea recepta, Isidoriana vocari solet, quam antiqua sit, LXIX Quam pervulgata, LXX. Versio prisca. Vid. Prisca. Versio Dionysii Exigui. Vid. Dionysius Exiguus. Versiones peculiares canonum Nicaenorum. Vid. Nicaeni canones. Quidam canones unius versionis in quibusdam codicibus inter polati ex alia versione, CXIV, CLXXX. Vestes sacrae non convertendae in usus profanos, 673 Quid agendum si vetustate consumptae sint, 674. Pallae e vela sacra cum sordidata, quomodo lavanda sint, 675. Viaticum communionis, 185, 658. Victricius episcopus Rothomagensis Romanae Ecclesiae normam et auctoritatem petiit, 204. Romae cum Innocentio papa fuit, 211. Viduae seniores, univirae et matriculariae in Ecclesia tanquam ordinatae non constituendae, 436. Viduae propria voluntate professae, 418. Quid si propositum violaverint, ibid., 668, not. Viduae deputandae instructioni mulierum baptizandarum, quales esse debeant, 668. Quae viduae stipendiis Ecclesiae sustentandae, ibid. Viduae adolescentes corpore debiles sumptu Ecclesiae sustentandae. 660. Viduae non velandae. 414. Vigilius Tapsensis non est auctor symboli Quicunque, 958. Nec librorum contra Varimadum, qui Idatio inscripti sunt, ibid. Nec librorum duodecim de Trinitate inter Athanasii opera editorum, ibid. Vindemialis Africani episcopi legatio contra Pelagianos ad imperatorem missa, commentitia ostenditur. 869 et seqq. Virgines sacrae parentibus orbatae quibus commendandae, 98. Virgines quibus diebus velandae, 413. Qua aetate consecrandae, 640. Virgo sanctimonialis consecranda quibus vestibus utatur, 678. Virginitatis professio, et quid de praevaricantibus 113, 234, 417, Virgines velatae si postea publice nupserint, vel occulte corruptae fuerint, 211. Nondum velatae quae in proposito virginitatis se permanere simulaverant, si postea nubere voluerint, subjiciendae sunt poenitentiae, 212. Virginitatis laudes, 260. Vitalis et Misenus episcopi a Felice papa missi Constantinopolim ad imperatorem, ut expelleretur Petrus episcopus Alexandrinus haereticus, et restitueretur Joannes episcopus catholicus, 318. Quomodo tractati ab Acacio, ibid. Cesserunt eidem, et a Pontifice honore et communione privati, ibid. Vitalis presbyteri Antiocheni causam Damasus dereliquit Paulini episcopi voluntati et judicio, 397. Conditionibus praescriptis quibus ille suscipiendus sit, 398. Quid Vitalis egerit, ibid. not. Volusiani praefecti Urbi edictum contra Coelestium, 182. Walterius Spirensis episcopus adjuvit Burchardum in collectione canonum, CCXC. Xysti papae gesta de ejus purgatione apocrypha, CXV, CXXI. Zellense concilium Africae, Telensis, vel Teleptensis nomine editum. Vid. Teleptense. Zeno imperator suis litteris professus est cuncta sese Acacii gessisse consilio, 373. Acacius eidem non assensit, cum Petro Antiocheno voluit communicare, ibid. Acacii specialis fautor et amator, 354. Litteris suis Simplicium papam laudibus extulit, quod haeretico constantissime restitisset, ibid. Zeno Tyrius a Nicaenorum Patrum catalogo non expungendus, XX. 887 et seqq. Jussionis terror, quo Romani clerici antea Coelestio faventes, eum condemnarunt, non ex lege Honorii, sed ex Zosimi judicio manavit, 891. Tractoria Zosimi post idem judicium lucubrata; 880. Quando edita, 894. Quando delata in Africam, 898 . In qua plenaria synodo eidem subscriptum fuerit, 895. Rescriptum ad Zosimum ex eadem synodo, 897. Zosimi epistola pro sede Arelatensi Silvestro papae supposita et interpolata in gratiam Sedis Augustodunensis, CXXXV.
 
 
-[56] {#pl.56.56}
+[56] {#pl.56.56.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

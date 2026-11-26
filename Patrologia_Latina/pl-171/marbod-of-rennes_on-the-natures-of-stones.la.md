@@ -1,17 +1,17 @@
 ---
-id: pl.171.6713
-sigla: pl.171.on-the-natures-of-stones
+id: pl.171.6713.la
+work: pl.171.6713
 title: "On the Natures of Stones"
-work: "On the Natures of Stones"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6713.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Natures of Stones
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De lapidum naturis
 ITEM EJUSDEM DE LAPIDUM NATURIS.( Ex eod. ms. Nusquam editus. )
@@ -63,7 +62,7 @@ Subsequuntur deinde sexdecim versus veteri Gallico idiomate eadem manu et script
 Deinde in altero folio sequenti sic habetur: Hic sunt intitulata nomina lapidum pretiosorum quorum virtutes et naturae in isto Lapidario declarantur. Primo dicitur:
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 GALLICE. Aimant. Acate. Allectoire. Jaspe. Saphir. Calcedoine. Smaragde. Sardoine. Onix. Sardoine. Crisolite. Beryl. Topace. Jagunde. Crisopras. Amétiste. Celidoine. Jaiet. Magnete. Coral. Alamandine. Corneole. Charbuncle. Ligurium. Echite. Silenite. Gagatromee. Ceraunie. Eleotrope. Gerachite. Epistite. Ematite. Abestos. Peanite. Sade. Medus. Gelace. Exacontalitos. Chelonite. Prasine. Cristal. Galatide. Orite. Hyene. Liparée. Enidros. Iris. Androdragme. Optale. Margarite al. Perle.
 
 
@@ -71,5 +70,5 @@ GALLICE. Aimant. Acate. Allectoire. Jaspe. Saphir. Calcedoine. Smaragde. Sardoin
 Sunt hic supra enumerati LXI lapides pretiosi. LATINE. Panthere. De adamante. Absictos. De achate. Calcofanos. De allectorio. Melochite. De jaspide. Gegolitus. De sapphiro. Pyrite. De chalcedone. Diacodos De smaragdo. Dionise. De sardonyce. Chriselectre. De onyce. Chrisopace.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.3}
 e eni. sup. ipam qi TTIS est ocul' 7. amoris 7 justicie. TO cuing. Cum e multis horum caracterum et verborum interpretationibus quae aut a peritioribus in his divinandis, aut a nobis potuerunt excogitari, nulla nobis occurrerit quae ad auctoris sensum accederet, maluimus illa graphice figurata sicut et duo verba sequentia sagacitati lectoris felicioris offerre, quam non intellecta subjicere. Sic exacte in ipso ms.

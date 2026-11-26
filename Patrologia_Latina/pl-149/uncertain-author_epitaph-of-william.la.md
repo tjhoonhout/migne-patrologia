@@ -1,17 +1,17 @@
 ---
-id: pl.149.1134
-sigla: pl.149.epitaph-of-william
+id: pl.149.1134.la
+work: pl.149.1134
 title: "Epitaph of William"
-work: "Epitaph of William"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1134.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Epitaph of William
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Uncertain author  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Epitaphium Willelmi
 EPITAPHIUM WILLELMI DUCIS NORTHMANNORUM ET REGIS ANGLORUM.( Hist. litt. de la France, tom. VIII, p. 180.)

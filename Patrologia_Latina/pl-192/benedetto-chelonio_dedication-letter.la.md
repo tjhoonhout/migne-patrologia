@@ -1,25 +1,24 @@
 ---
-id: pl.192.3564
-sigla: pl.192.dedication-letter
+id: pl.192.3564.la
+work: pl.192.3564
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Benedetto Chelonio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
-columns: "192–0967"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 192"
+columns: "192–967"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3564.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Dedication Letter
 
 **Author**: Benedetto Chelonio  
 **Series**: PL 192  
-**Columns**: 192–0967  
-
+**Columns**: 192–967  
 [192] {#pl.192.192}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA.
@@ -27,5 +26,5 @@ Invictissimo atque magnanimo imperatori MAXIMILIANO Caesari Augusto, Benedictus 
 Rebuspublicis ut salvae consistere possint, sapientiae deditos oportere praeesse, Platonis est sententia, Maximiliane Caesar piissime. Quod quam verum sit et quod utile, ut Graecas omittamus et Latinas, Barbarorum quoque indicant historiae. Sapiens autem animus, qui dux atque imperator vitae mortalium est, is mihi demum videtur, si religiosus est. Inde fit ut sapientia, quam Graeci philosophiam vocant, quae Seneca teste format animum, vitamque disponit, et actionum nostrarum rectrix, agenda et omittenda demonstrat, cum sit non modo humanarum, verum etiam divinarum rerum cognitio, indissolubilem cum religione germanitatem habeat. Ea quisquis imbutus est, recte vivit, agitque feliciter. Huic fortuna omnis despicitur, coelumque ipsum militat. Cui si rerum summam gerendam deferas, pulcherrimum cernere est imperium. Quod prisci Romani non nescientes imperiale fastigium pontificia dignitate frequenter accumularunt. Eaque augusta majestas, sacra quoque, in hunc usque diem dicitur. Quo quidem sanctitudinis respectu veteres, apud quos, praeter ea quae publice administrabantur, contra hostem quoque nihil inauspicatum feliciter, ut eorum ferebat opinio, gerebatur, tantum Romanam rempublicam crevisse autumabant, quantam fuisse novimus. Quorum nihilominus non sacra, imo exsecranda erat religio, stultaque sapientia, et profana superstitio. Nos itaque qui non ethnica, sed orthodoxa pietate sumus instituti, et non Martem, sed Christum fortunis nostris invocamus, cum ea tuis evenisse constet temporibus, quae nullis prioribus visa sunt saeculis, et omnis admirabitur posteritas, utpote publicis commoditatibus praesentissima et prope, nisi oculis cernerentur, incredibilia, cur non tuis quoque sacratissimis ascribenda putemus auspiciis? Transeo nova, quae hostes tui plurifariam experti sunt, disciplinae militaris instituta, quibus tibi ab adolescentia in senectutem usque contumax eorum semper est debellata superbia, ut infiniti tui testantur triumphi: quos Joannes Stabius majestatis tuae historicus, in grandem, quem triumphalem nuncupat, arcum collegit. Cujus nos Commentarium ex Germanico in Latinum, jussu tuo vertimus. Taceo novas atque stupendas, quarum tonitru fulmineque, vel Alpes contremiscant et corruant, et quibus valeat obsistere nihil, per te divina in omnibus praeditum industria, inventas ad praelia machinas. Pacis interea, cujus gratia bella omnia tibi sunt suscepta, quantum fuerit studium, inde potest colligi, quod tantos reges, totque in tua foedera, tuasque affinitates magno ingenii tui artificio principes, et praecipue nuper Viennae, perduxisti. Tot etenim summates purpuratos atque torquatos, ex toto orbe Romano abs te accitos tunc eo confluxisse conspeximus, quot nusquam ulla commemorat aetas convenisse. Quem praeclarissimum aeternaque memoria celebrandum conventum, duobus libris, versibus heroicis perscripsimus, inque sacratissimas tuas manus obtulimus. Haec, inquam, taceo, atque consulto quidem, quod non modo meas vires, imo et sese ipsa superent. Propter quae etiam, in te Virgilianum illud, quo principem optimum idem poeta complexus est, compleri video. Tu regere imperio populos, Romane, memento: Hae tibi erunt artes, pacique imponere morem, Parcere subjectis, et debellare superbos. Ad unum id, quod principum ab origine mundi o nium fata superet, veniam. Novimus Bacchum et Herculem remotissimas in sua imperia coegisse gentes. Pompeium item atque Julium multosque Romanorum principum alios nationes devicisse quamplurimas, at nobis haud incognitas tamen, Latinoque adjecisse imperio: te autem ferme nascente, atque subinde parente tuo fortissimo imperatore, posteaque te fortissime imperante, alius nobis terrarum orbis, aliaeque nullis ante saeculis cognitae, ac ne somniatae quidem gentes, Hispanis, et unde tibi maternum genus est, Lusitanis, praecipue navali ac prope insana, si dicere liceat, indagatione tropicos ambos, et extremum, qui antipodum est, pelagum superantibus, Christiano accessere imperio. Quibus etiam temporibus novum quoddam Palladi vel ipsi, ut opinor, eousque ignotum scribendi genus, quod chalcographiam vocamus, in lucem prodiit. Cujus occasione praeclarissima illa nunc late proveniunt ingenia, crescunt litterae, et ad Philadelphicam quoque aemulationem complentur passim bibliothecae. Quae singula pluraque multo alia, tuo fato, tuisque jure auspiciis ascribenda, qui digne memorare velit, aestivum diem, centumque linguas et ferream quaerat vocem. Non minus tui generis, quod antiquissimum est, et a magno illo Chamo descendere legimus, amplissimam claritudinem, in nepotes usque tuos, quibus nunc mundus universus nil pretiosius habet, et stemmata qui regia, carptim duntaxat dicere tentet, non tantum de exordio, quantum de inveniendo fine sollicitus sit: inque auxilium vocet Calliopen, et ipsum quem nihil historiarum latet Apollinem, suasque nihilominus incassum nitentes rideat vires. Omittamus tuae stirpis reliquos maximis ubique laudibus decantatos, Carolum specimen tibi simillimum, tyrannorum fulmen, et occidentis nunc, moxque, te satagente, orientis regem quem catholicum vocare justum est, potentissimum gloriae tuae permagnumque quis mortalium esse nesciat incrementum? quis dignis prosequatur laudibus? Quo Ferdinandus natu minor, par indole, natus et idem in sceptra, germano quam dignissimus noscitur. Tuarum uterque virtutum egregius aemulator, Christianis omnibus, alter, quam de se optimam praebet, spe, alter etiam reipsa, immensum suscitat gaudium. Ob eas itaque plurimasque alias, maximasque tibi, utpote singulariter divo principi coelitus concessas gloriae dotes, et in primis ob religionis Christianae, quem sedulo juvas ac fortissime defendis cultum, Bandinus noster Medlici pridem inter alia quae ibidem quamplurima sunt, vetustissima inventus volumina, et a D. Sigismundo viro moribus egregiis et studiis optimis longe ornatissimo, artiumque, quas liberales appellamus, magistro, ejusdem monasterii abbate pervigili, productus in lucem, sese ad manum me ducente laetissimus offert, tuisque quod longaevo carcere tandem sit liberatus, felicibus ascribit auspiciis. Felicibus, inquam, quippe cui juste pieque vivere ex consuetudine puero assumpta, in naturam versum est. Quo nunc nemo fortior prudentiorque, nemo cautior, integrior et sanctior, nemo in victos clementior, et litterarum, quas optime calles, invenitur amantior. Illum, sacratissime Caesar, favore tuo dignare, parvum quidem pondere, sed religionis nostrae sanctis refertum dogmatibus. Unde, ut mea multorumque aliorum non imperitorum fert opinio, Petrus ille Longobardus grande suum atque quadripartitum volumen propagasse videtur. Similiter et nos, quibus tanto obsecundare principi decus existimatur pulcherrimum, tantoque te frui patrono tutissimum ducitur praesidium, tuae majestatis obsecutores paratissimos tuorum, quos optimos semper habes in clientum numero, conscribere dignare.
 
 
-[0967] {#pl.192.0967}
+[967] {#pl.192.967}
 Viennae ad Scotos 1518.

@@ -1,17 +1,17 @@
 ---
-id: pl.155.8582
-sigla: pl.155.letter-to-the-archbishops-and-bishops
+id: pl.155.8582.la
+work: pl.155.8582
 title: "Letter to the archbishops and bishops"
-work: "Letter to the archbishops and bishops"
 creator: "Thomas of York"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1626C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8582.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Letter to the archbishops and bishops
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Thomas of York  
 **Series**: PL 155  
 **Columns**: 155–1626C  
-
 [155] {#pl.155.155}
 Epistola ad archiepiscopos et episcopos
 EPISTOLA AD ARCHIEPISCOPOS ET EPISCOPOS PER ANGLIAM CONSTITUTOS De sanitate sibi coelitus restituta.(Rog. DE HOVEDEN, Annal. parte I, p. 263, edit. Lond. 1596.)

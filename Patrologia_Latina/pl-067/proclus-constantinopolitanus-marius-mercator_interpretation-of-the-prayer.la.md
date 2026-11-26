@@ -1,17 +1,17 @@
 ---
-id: pl.067.7738
-sigla: pl.67.interpretation-of-the-prayer
+id: pl.067.7738.la
+work: pl.067.7738
 title: "Interpretation of the prayer"
-work: "Interpretation of the prayer"
 creator: "Proclus Constantinopolitanus; Marius Mercator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7738.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Interpretation of the prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Proclus Constantinopolitanus; Marius Mercator  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Interpretatio orationis
 INTERPRETATIO ORATIONIS PROCLI DE DEIPARA.

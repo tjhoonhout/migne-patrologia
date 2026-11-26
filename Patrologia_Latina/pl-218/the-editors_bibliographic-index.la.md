@@ -1,17 +1,17 @@
 ---
-id: pl.218.3959
-sigla: pl.218.bibliographic-index
+id: pl.218.3959.la
+work: pl.218.3959
 title: "Bibliographic Index"
-work: "Bibliographic Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3959.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Bibliographic Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218  
-
 [218] {#pl.218.218}
 Index bibliographicus
 XXII. INDEX BIBLIOGRAPHICUS.
@@ -218,5 +217,5 @@ Z
 Zaccaria, Dell' antichissima badia di Leno libri tre. Venezia, 1767, in-4. Zacharia, Anectota medii aevi. Augustae Taurinorum, 1755, in-folio. Zacharia, Cremonensium episcoporum series. Mediolani, 1749; in-4. Zacharia, Bibliotheca Pistoriensis. Augustae Taurinorum, 1752, in-4. Zapf, Monumenta anecdota. Augustae Vindelicorum, 1785, in-4. Zenonis (S.), Veronensis episcopi Opera cura Petri et Hieronymi Balleriniorum fratrum. Veronae, 1739, in-folio, 1 vol. Ziegelbauer, Historia literaria ordinis S. Benedicti. Augustae Vindelic. et Herbipoli, 1754, in-folio, 4 vol. Zyllesius, Defensio abbatiae imperialis S. Maximini, 1638. in-folio.
 
 
-[218] {#pl.218.218}
+[218] {#pl.218.218.2}
 Histoire littéraire de la France par des religieux bénédictins, continuée par l' Institut, tome XIII, p. 218 Paris, Firmin Didot, 1814, in-4.

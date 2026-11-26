@@ -1,32 +1,31 @@
 ---
-id: pl.221.3965
-sigla: pl.221.botanical-index
+id: pl.221.3965.la
+work: pl.221.3965
 title: "Botanical index"
-work: "Botanical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0546"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–546"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3965.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Botanical index
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0546  
-
+**Columns**: 221–546  
 [221] {#pl.221.221}
 Index botanicae
 CCXX. INDEX BOTANICAE. ORDINE RERUM ALPHABETICO MEMORANS QUIDQUID SCRIPSERE PATRES DE VARIIS PLANTIS ET DE ILLORUM PROPRIETATIBUS.
 Aaron maculatum (Herba Aaron.) S. Hildegard., CXCVII, 1148.
 
 
-[0529] {#pl.221.0529}
+[529] {#pl.221.529}
 Abies, cur sic dicta, Hugo de S. Victore, CLXXVII, 114 , 135 .--Abies dicta quod prae caeteris arboribus longe eat, S. Isidor., LXXXII, 614 ; Raban. Maur., CXI, 516.--Hanc quidam Gallicam vocant propter candorem, S. Isidor., LXXXII, 615 .
 Abratanum (olus odoratum), S. Isidor., LXXXII, 639 .
 Absinthium, Walafrid. Strabus, CXIV, 1124 .--Absinthum nascitur in Ponti regione, S. Isidor., LXXXII, 630 ; Werner. abb. CLVII, 1151 .
@@ -40,7 +39,7 @@ Adeps frumenti, S. Aug., XXXVII, 1046, 1930.
 Adoreum tritici genus, quod idem vulgo semen dicitur. Ador quondam appellatum ab edendo, S. Isidor., LXXXII, 599 .
 
 
-[0530] {#pl.221.0530}
+[530] {#pl.221.530}
 Aesculus ab esca, arbor glandifera, S. Isidor., LXXXII, 614 ; Rab. Maur., CXI, 515; Hugo de S. Victore, CLXXVII, 113 .
 Agaricum radix vitis albae, S. Isidor., LXXXII, 633 .
 Agenbaum, S. Hildegard., CXCVII, 1243.
@@ -53,7 +52,7 @@ Alnus vocatur quod alatur amue, S. Isidor., LXXXII, 616 ; Raban. Maur., CXI, 519
 Aloa, arbor odoris suavissimi India atque Arabia gignitur, S. Isidor., LXXXII, 622 ; Raban. Maur., CXI, 525 .
 
 
-[0531] {#pl.221.0531}
+[531] {#pl.221.531}
 Aloe herba amarissimi succi, S. Isidor., LXXXII, 627 ; S. Hildegard., CXCVII, 1196, 1209.
 Alsine medica (Hunsdarm), S. Hildegard., CXCVII, 1189.
 Atthea quod in altum surgit, malva agrestis, sive malvae viscus S. Isidor., LXXXII, 632 .--Althea officinalis (ybischa), S. Hildegard., CXCVII, 1187.
@@ -81,7 +80,7 @@ Aromata sunt quaeque fragrantis odoris quae India vel Arabia mittit, sive aliae 
 Aromatici arbores, S. Isidor., LXXXII, 620 ; Raban. Maur., CXI, 506 , 511 , 523 ; Hugo de S. Victore, CLXXVII, 111 , 137 .
 
 
-[0532] {#pl.221.0532}
+[532] {#pl.221.532}
 Arrotonum, Walafrid. Strab., CXIV, 1129.
 Artemisia (άρτεμις), S. Isidor., LXXXII, 629 .--Artemisia abrotanum (Stagwurtz), S. Hildegard., CXCVII, 1161.--Artemisia absinthium (Wermuda) CXCVII, 1172.--Artemisia vulgaris (Riboz), ibid., 1171.
 Arundo dicta, quod cito arescat, S. Isidor., LXXXII, 618 ; Raban. Maur., CXI, 521.
@@ -135,7 +134,7 @@ Cardamomum, S. Isidor., LXXXII, 625 .
 Cardus, S. Hildegard., CXCVII, 1210.
 
 
-[0533] {#pl.221.0533}
+[533] {#pl.221.533}
 Carduus, S. Isidor., LXXXII, 638 .--Carduus benedictus (Distel), S. Hildegard., CXCVII, 1168.
 Carex acuta herba et durissima, S. Isidor., LXXXII, 635 .
 Caries putredo lignorum, S. Isidor., LXXXII, 608 .
@@ -176,7 +175,7 @@ Costum radix herbae est nascentis in India, Arabia, et Syria, sed melius Arabicu
 Croco magna, expressis aromatibus crocini unguenti in pannusculos fit et ideo sic appellatur, S. Isidor., LXXXII, 624 .
 
 
-[0534] {#pl.221.0534}
+[534] {#pl.221.534}
 Crocum dictum ab oppido Ciliciae quod vocatur Coricium; optimum est, boni odoris, etc., S. Isidor., LXXXII, 624 ; Raban. Maur., BXI, 527 .
 Crustumia eadem et volemis dicta, eo quod voleam compleat magnitudine, S. Isidor., LXXXII, 619 .
 Cucumeres quod sint interdum amari, S. Isidorus, LXXXII, 637 .
@@ -220,7 +219,7 @@ Far dicitur, eo quod initio frangeretur, S. Isidor., LXXXII, 599 .
 Farrago (a farre ), est herba hordeacea adhuc viridis, S. Isidor., LXXXII, 600 .
 
 
-[0535] {#pl.221.0535}
+[535] {#pl.221.535}
 Frasetas vile genus leguminis, S. Isidor., LXXXII, 602 ; Raban. Maur., CXI, 596 .
 Felbaum, S. Hildegard., CXCVII, 1240.
 Feniculum Latini vocant quod ejus thyrsi seu radicis succus acuat visum, S. Isidor., LXXXII, 688 ; Raban. Maur., CXI, 632 .--De feniculo, Walafrid. Strab., CXIV, 1123 .
@@ -259,7 +258,7 @@ Geranium pratense (storcksnabel), S. Hildegardis, CXCVII, 1191.
 Germina. --Germen dicimus surculum praegnantem a gerendo; unde et germinatio, S. Isidorus, LXXXII, 608 ; Hugo de S. Victore, CLXXVII, 112 .
 
 
-[0536] {#pl.221.0536}
+[536] {#pl.221.536}
 Germinatio, S. Ambrosius, XIV, 166 , 169 ; S. Isidorus, LXXXII, 608 ; Hugo de S. Victore, CLXXVII, 112 .
 Geum urbanum (benedicta), S. Hildegardis, CXCVII, 1192.
 Gladiolus quod sit foliis gladii similibus, S. Isidorus, LXXXII, 633 .--Gladiola, Walafridus Strab., CXIV, 1125 .--Gladiolus communis (swertula), S. Hildegardus, CXCVII, 1177.
@@ -301,7 +300,7 @@ Inula helenicum (alant), S. Hildegardis, CXCVII, 1167.
 Insitio dicitur cum fisso trunco surculus fecundae arboris sterili inseritur, Hugo de S. Victore, CLXXVII, 111 .
 
 
-[0537] {#pl.221.0537}
+[537] {#pl.221.537}
 Intubus, quod intus sit tophus, S. Isidor., LXXXII, 637 .
 Inula, quam rustici alano vocant, radice aromatica, S. Isidorus, LXXXII, 639 .
 Iris, Illyrica a similitudine Iris coelestis nomen accepit, S. Isidorus, LXXXII, 624 .
@@ -339,7 +338,7 @@ Lubestuckel, S. Hildegard., CXCVII, 1186.
 Lucus (a luce) est densitas arborum solis lucem detrahens, S. Isidor., LXXXII, 606 , 607 ; Hugo de S. Victore, CLXXVII, 111 .
 
 
-[0538] {#pl.221.0538}
+[538] {#pl.221.538}
 Lupinus, Graecum nomen, quia vultum amaritudine contristat, S. Isidor., LXXXII, 602 .--Lupinus albus (Vigbona). S. Hldegard., CXCVII, 1201.
 Lyciniae (λύχνος) eo quod optimum dent lumen, S. Isidor., LXXXII, 619 .
 Lychnum dicitur quod lumen dat, S. Isidor., LXXXII, 608 ; S. Isidor., CLXXVII, 112 .
@@ -378,7 +377,7 @@ Myrrha Arabiae altitudinis quinque cubitorum, Gutta ejus sponte manans pretiosio
 Myrtus a mari dicta et quod magis littorea arbor sit, S. Isidor., LXXXII, 617 ; Raban. Maur., CXI, 519, 520 --Myrtus communis (mirtelbaum), S. Hildegard., CXCVII, 1240.
 
 
-[0539] {#pl.221.0539}
+[539] {#pl.221.539}
 Napocaulis ex duabus oleribus compositum nomen habet, S. Isidor., LXXXII, 636 .
 Napus, S. Isidor., LXXXII, 636 .
 Narcissus herba fabulose impositum nomen habet a quodam puero cujus membra in hunc florem transierunt, S. Isidor., LXXXII, 626 .
@@ -417,7 +416,7 @@ Papaver herba somnifera, S. Isidor. LXXXII, 627 .--De papavere, Walafrid. Strab.
 Paphiae a Papho unde prius allatae sunt, S. Isidor., LXXXII, 619 .
 
 
-[0540] {#pl.221.0540}
+[540] {#pl.221.540}
 Papyrus dictus quod igni et cereis est aptum, S. Isidor., LXXXII, 634 .
 Parnassia palustris (morkrut), S. Hildegard., CXCVII, 1189.
 Pastinaca, vocata quod radix ejus praecipuus pastus sit hominis, S. Isidor., LXXXII, 636 .--Pastinaca sativa, S. Hildegard., CXCVII, 1204.
@@ -454,7 +453,7 @@ Polyqodium, herba cujus radix hirta atque crinita ut est polypus, S. Isidor, LXX
 Poma, S. Isidor., LXXXII, 606 .--Poma ab opimo, id est a copiae ubertate, ibid., 608 ; Raban. Maur., CXI, 514 ; Hugo de S. Victore, CLXXVII, 152 , 157 .--De simplicium pomorum differentia, S. Ambros., XIV, 182 .
 
 
-[0541] {#pl.221.0541}
+[541] {#pl.221.541}
 Populus dicta, quod ex ejus calce multitudo nascatur, cujus genus duplex est. Nam altera est alba, altera nigra, S. Isidor., LXXXII, 616 , 617 ; Raban. Maur., CXI, 519; Hugo de S. Victore, CLXXVII, 115 .--Populus tremula (aspa), S. Hildegard., CXCVII, 1266 .
 Porrum, cujus duo genera sunt, capitatum et sectile, S. Isidor., LXXXII, 637 .
 Portulaca, S. Isidor., LXXXII, 632 .--Portulaca sativa (burtel), S. Hildegard., CXCVII, 1161.
@@ -488,7 +487,7 @@ Ros marinus cujus folia feniculi sunt similia, S. Isidor., LXXXII, 632 .
 Rosa dicta quod rutilante colore rubeat, S. Isidor., LXXXII, 626 ; Raban. Maur., CXI, 528 .--De rosa, Walafrid. Strabus, CXIV, 1128 .--Rosa rubicunda, odorifera, speciosa, ex spinis nascitur, Hugo de S. Victore, CLXXVII, 159 .--De rosa quae primo sine spinis nata, illis postmodum inhorruit et vitae nostrae speculum facta est, S. Ambros., XIV, 175 .--Rosa centifolia, S. Hildegard., CXCVII, 1139.
 
 
-[0542] {#pl.221.0542}
+[542] {#pl.221.542}
 Rubia dicta quod radix ejus sit rubra, S. Isidor., LXXXII, 636 .
 Rubus, Raban. Maur., CXI, 513; Werner. abb., CXIV, 1152 .--Rubus caesius et fructicosus (brema), S. Hildegard., CXCVII, 1193.--Rubi folia interimunt serpentem, Werner. abb., CLVII, 1151 .
 Rumer acetasus (amphora), S. Hildegard., CXCVII, 1145.
@@ -531,7 +530,7 @@ Spartus, frutex virgosus, sine foliis, ab asperitate vocatus, S. Isidor., LXXXII
 Spica, S. Isidor., LXXXII, 600 ; S. Hildeg., CXCVII, 1204.
 
 
-[0543] {#pl.221.0543}
+[543] {#pl.221.543}
 Spina, Raban. Maur., CXI, 518.--Spina firmiter haeret, humilis est, aspera, pungitiva, dura, Hugo de S. Victore, CLXXVII, 161 .
 Splenos dicta, quod splenem auferat, S Isidor., LXXXII, 630 .
 Stellaria media (syme), S. Hildegard., CXCVII, 1191.
@@ -571,7 +570,7 @@ Truncus est statura arboris insistens radici, S. Isidorus, LXXXII, 607 ; Hugo de
 Tubera tumor terrae prodit, eaque causa nomen dedit, S. Isidorus, LXXXII, 638 .
 
 
-[0544] {#pl.221.0544}
+[544] {#pl.221.544}
 Turbiscus quasi turba, quod de uno cespite ejus multa virgulta surgant, S. Isidorus, LXXXII, 618 .
 Tussilago petaliles (hufflata major), S. Hildegard., CXCVII, 1206.--Tussilago farfara (hufflata minor), ibid.
 Typhe quae se ab aqua inflat, S. Isidorus, LXXXII, 635 .--Typhae species (dudelkolbe), S. Hildegard., CXCVII, 1208.
@@ -612,10 +611,10 @@ Xyliglycon (ξύλον γλυκὺ) arbor cujus pomo succus expressus acatia a G
 Xylobalsamum, Rabanus Maurus, CXI, 526.
 
 
-[0545] {#pl.221.0545}
+[545] {#pl.221.545}
 Zizania, quod poeta semper infelix lolium dicunt, quod sit infecundum et inutile, S. Isidorus, LXXXII, 635 ; Rabanus Maurus, CXI, 529.--Lolium et zizania nunquam ex frumenti semine nascitur, S. Ambrosius, XIV, 173 .
 
 
-[0546] {#pl.221.0546}
+[546] {#pl.221.546}
 Zucker, S. Hildegardis, CXCVII, 1197.
 Zugelnich, S. Hildegardis, CXCVII, 1208.

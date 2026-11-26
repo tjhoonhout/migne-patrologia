@@ -1,17 +1,17 @@
 ---
-id: pl.099.5000
-sigla: pl.99.historical-notice-on-leidradus
+id: pl.099.5000.la
+work: pl.099.5000
 title: "Historical notice on Leidradus"
-work: "Historical notice on Leidradus"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5000.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Historical notice on Leidradus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Notitia historica
 NOTITIA HISTORICA IN LEIDRADUM.(Ex Galland., Biblioth. vet. Patrol., tom. XIII.)

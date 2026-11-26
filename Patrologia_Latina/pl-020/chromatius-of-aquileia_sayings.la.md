@@ -1,17 +1,17 @@
 ---
-id: pl.020.3587
-sigla: pl.20.sayings
+id: pl.020.3587.la
+work: pl.020.3587
 title: "Sayings"
-work: "Sayings"
 creator: "Chromatius of Aquileia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3587.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Sayings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Chromatius of Aquileia  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Dicta
 95 DICTA A SANCTO CHROMATIO, Dum Presbyter esset Aquileiensis Ecclesiae, In Concilio Aquileiae habito, anno 381, sub sancto Valeriano episcopo Aquileiensi, contra Palladium et Secundianum Haereticos Arianos: (Ex Gestis ejusdem concilii Aquileiensis, inter Opera sancti Ambrosii editionis Parisiensis BB. S. Mauri 1686, 1690, tomo II, col. 798, 45, et col. 800, 51.)
@@ -27,14 +26,14 @@ DICTA A SANCTO CHROMATIO, Dum Presbyter esset Aquileiensis Ecclesiae, In Concili
 Palladius dixit: Modo vultis tractatum plenum haberi, an non?
 
 
-[0367D] {#pl.20.0367d}
+[367D] {#pl.20.367d}
 CHROMATIUS presbyter dixit: Creaturam non negasti, potentem negasti. Omnia negasti, quae fides catholica profitetur.
 Palladius dixit: Auditores veniant.
 
 
-[0368D] {#pl.20.0368d}
+[368D] {#pl.20.368d}
 CHROMATIUS presbyter dixit: Salva condemnatione sacerdotali; quin et qui Palladii sunt, 1 etiam nunc in pleno legantur.
 
 
-[20] {#pl.20.20}
+[20] {#pl.20.20.2}
 Rom. Edit: etiam nunc audiantur. Aliae ac Tell. ut in textu.

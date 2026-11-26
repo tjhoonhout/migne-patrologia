@@ -1,17 +1,17 @@
 ---
-id: pl.039.7034
-sigla: pl.39.note
+id: pl.039.7034.la
+work: pl.039.7034
 title: "Note"
-work: "Note"
 creator: "Jacques-Paul Migne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 39"
+authority-type: father
+edition: "PL 39"
 columns: "39"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7034.xml)"
 status: current
-anchors: "sigla.reference — {#pl.39.colN}"
+anchors: "migne-column — {#pl.39.colN}"
 ---
 
 # Note
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.39.colN}"
 **Author**: Jacques-Paul Migne  
 **Series**: PL 39  
 **Columns**: 39  
-
 [39] {#pl.39.39}
 Nota
 NOTA.

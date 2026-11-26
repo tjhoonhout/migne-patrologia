@@ -1,17 +1,17 @@
 ---
-id: pl.140.68
-sigla: pl.140.life-of-saint-henry
+id: pl.140.68.la
+work: pl.140.68
 title: "Life of Saint Henry"
-work: "Life of Saint Henry"
 creator: "Adelbold of Utrecht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/68.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Life of Saint Henry
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Adelbold of Utrecht  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Vita S. Henrici
 ADELBOLDI VITA S. HENRICI IMPERATORIS

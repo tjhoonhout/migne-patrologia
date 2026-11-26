@@ -1,17 +1,17 @@
 ---
-id: pl.050.1651
-sigla: pl.50.pontifical-notice
+id: pl.050.1651.la
+work: pl.050.1651
 title: "Pontifical notice"
-work: "Pontifical notice"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1651.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Pontifical notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Uncertain author  
 **Series**: PL 50  
 **Columns**: 50  
-
 [50] {#pl.50.50}
 Notitia pontificalis
 NOTITIA LIBRI PONTIFICALIS.(Ex Nova et Ampliss. Coll. Concil. D. Mansi tom. V.)

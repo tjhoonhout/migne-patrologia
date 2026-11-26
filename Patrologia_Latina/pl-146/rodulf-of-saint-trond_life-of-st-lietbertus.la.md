@@ -1,17 +1,17 @@
 ---
-id: pl.146.8039
-sigla: pl.146.life-of-st-lietbertus
+id: pl.146.8039.la
+work: pl.146.8039
 title: "Life of St. Lietbertus"
-work: "Life of St. Lietbertus"
 creator: "Rodulf of Saint-Trond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8039.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Life of St. Lietbertus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Rodulf of Saint-Trond  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Vita S. Lietberti
 VITA SANCTI LIETBERTI CAMERACENSIS EPISCOPI, AUCTORE RODULPHO ABBATE S. TRUDONIS.(Apud ACHERIUM, Spicilegii tom. IX, pag. 675.)
@@ -569,5 +568,5 @@ Mane facto, detulerunt illud ad monasterium Sancti Sepulcri quod a fundo sicut e
 Decimo Kalendas Julii obiit domnus Lietbertus episcopus Cameracensis atque Atrebatensis tricesimus primus, anno Dominicae Incarnationis 1076, quarto Kalendas Octobris. Translatio ejus anno Dominicae Incarnationis 1211. Ab obitu usque ad translationem ejus 135; a translatione prima usque ad secundam anni 61, quae facta est octavo Idus Junii
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Leg. III, si Henricum cognomento Aucupem imperatoribus adnumeres, alias II, uti scribit Baldericus in Chronici lib. III, c. 64, qui primum locum tribuit S. Henrico Bajoario: nam Lietbertus an. 1050 consecratus est episcopus, quo tempore Henricus II seu III imperabat. Id est, quae de eo claro praesule referunt scriptores in Annal. Lege Balduini Chronicon., lib. III c. 61 et seqq. Forte Thessalonicam, si de Demetrio proconsule insigni mart. hic agit auctor. V. notas Colvenerii ad Chronic. Camerac., lib. III, cap. 63. Hic deest aliquid, ut opus completum est. Is fuit primus abbas S. Sepulchri, de quo Colvenerius in notis ad cap. 78 lib. III Hist. Balduini. Urbanus III in conc. Claromontano anno 1094 proprium utrique Ecclesia episcopum assignavit. Imo 289 siquidem anno 1048 Gerardo successit, ex cap. 46, interfuitque jam episcopus Philippi regis coronationi anno 1049, ex cap. 51.

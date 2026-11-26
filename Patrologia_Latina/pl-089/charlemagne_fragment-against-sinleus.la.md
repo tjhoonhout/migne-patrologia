@@ -1,17 +1,17 @@
 ---
-id: pl.089.3492
-sigla: pl.89.fragment-against-sinleus
+id: pl.089.3492.la
+work: pl.089.3492
 title: "Fragment against Sinleus"
-work: "Fragment against Sinleus"
 creator: "Charlemagne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89–1264D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3492.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Fragment against Sinleus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Charlemagne  
 **Series**: PL 89  
 **Columns**: 89–1264D  
-
 [89] {#pl.89.89}
 Fragmentum adversus Sinleum
 FRAGMENTUM PLACITI REGII ADVERSUS SINLEUM Qui bona Ecclesiam Fuldensem attinentia usurpaverat.

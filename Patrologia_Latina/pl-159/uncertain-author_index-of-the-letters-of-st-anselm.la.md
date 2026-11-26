@@ -1,17 +1,17 @@
 ---
-id: pl.159.1285
-sigla: pl.159.index-of-the-letters-of-st-anselm
+id: pl.159.1285.la
+work: pl.159.1285
 title: "Index of the letters of St. Anselm"
-work: "Index of the letters of St. Anselm"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1285.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Index of the letters of St. Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Uncertain author  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Index epistolarum S. Anselmi
 INDEX EPISTOLARUM SANCTI ANSELMI ORDINE ALPHABETICO DIGESTUS.
@@ -67,5 +66,5 @@ V
 W Valerannus Anselmo, lib. II, ep. 135. Valeranno, lib. I, ep. 134. Habetur prima parte. Valeranno, lib. III, ep 136. Vir quidam Anselmo, Charissime Pater, lib. III, ep. 72. Waleranno olim cantori Ecclesiae Parisiensis, Audivi, amice, lib. III, ep. 13. Walchelino episcopo Wintoniensi, Secundum quod, lib. II, ep. 30. Waltero cardinali, Quoniam de vestrae, lib. IV, ep. 115. Warnero, Benedictus Deus, lib. III, ep. 103. Willermo, Expertus sum, lib. IV, ep. 112. Wlfrico, Philippo et Willelmo fratrib, Audivi quia, lib. III, ep. 102. Wlstano episcopo Wigorniensi, Sanctitas et sapientia, lib. III, ep. 19. Wlstanus Wigornien. episcop. Anselmo, Novit prudentia vestra, lib. III, ep. 164. Item, De iis unde, lib. IV, ep. 3.
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 This index refers to the works of Anselmus Cantuariensis in PL 158 and 159.

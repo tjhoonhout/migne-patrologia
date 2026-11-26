@@ -1,17 +1,17 @@
 ---
-id: pl.123.83
-sigla: pl.123.prayer
+id: pl.123.83.la
+work: pl.123.83
 title: "Prayer"
-work: "Prayer"
 creator: "Ado of Vienne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 123"
+authority-type: father
+edition: "PL 123"
 columns: "123"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/83.xml)"
 status: current
-anchors: "sigla.reference — {#pl.123.colN}"
+anchors: "migne-column — {#pl.123.colN}"
 ---
 
 # Prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.123.colN}"
 **Author**: Ado of Vienne  
 **Series**: PL 123  
 **Columns**: 123  
-
 [123] {#pl.123.123}
 Precatio
 PRECATIO ADONIS.

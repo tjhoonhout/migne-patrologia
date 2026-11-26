@@ -1,17 +1,17 @@
 ---
-id: pl.127.7209
-sigla: pl.127.epistle
+id: pl.127.7209.la
+work: pl.127.7209
 title: "Epistle"
-work: "Epistle"
 creator: "Franciscus Oliverius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7209.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Franciscus Oliverius  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Epistola
 CLEMENS PAPA XI AD FUTURAM REI MEMORIAM.

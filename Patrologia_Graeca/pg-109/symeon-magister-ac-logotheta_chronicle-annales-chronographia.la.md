@@ -1,0 +1,42 @@
+---
+id: pg.109.4043.la
+work: pg.109.4043
+title: "Chronicle (Annales, Chronographia)"
+creator: "Symeon Magister ac Logotheta"
+language: la
+original-language: no
+translation-of: pg.109.4043.grc
+authority-type: father
+edition: "PG 109"
+columns: "662–924"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/4043.xml)"
+status: current
+anchors: "migne-column — {#pg.109.colN}"
+---
+
+# Chronicle (Annales, Chronographia)
+
+**Author**: Symeon Magister ac Logotheta  
+**Series**: PG 109  
+**Columns**: 662–924  
+[662] {#pg.109.662}
+runt, aliorum facultates publicarunt. Ac videre erat magnam civitatem ea tunc mala experiri, quæ nec a Barbaris capta direptaque perpessa esset. 9. Igitur qui ducem ejusque filium interemerant, eorum præscindentes capita, ad Nicolaum, seu verius Agricolaum, ejusque complices detulerunt: qui ea agnoscentes, non vulgaribus honoribus atque præmiis, eos, qui detulerant, affecerunt. Cumque ne sic quidem nefarii homines iras exsatiassent, cæsorum cadavera omnia in mare jacienda urbis præfecto injungunt, nulla vel communis fidei ratione, nulla generis miseratione, ac ne familiæ quidem ac affinium pietate, ut vel funera efferri sinerent ac sepeliri: sed plaustris imposita, dissecta, nuda, mutila, immanes illæ feræ, publica raptantes, velut canum cadavera in mare projiciebant. 10. Porro aiunt plures tribus millibus fuisse, qui seipsos in mortem tradidere, sacramento adacti, ne gladium stringerent, aut telum intorquerent. De his vero qui in furcis pependerunt, multi ac fide digni testati sunt: vidisse non raro super unumquemque eorum stellam noctu e cœlo venientem, atque ad auroræ usque tempus micantem; Deo scilicet palam monstrante, injusta eos cæde ac insontes sublatos esse. Etenim duce interempto, reliquis parcendum erat, qui nec manum levarent, nec contenderent, neque clamorem efferrent 1. Atilli enimvero immani sævitia sanguinem innoxium fuderunt. Proh illorum miseriam, qui talia perpetrarunt ! Væ illis in tremendo judicii die, eo quod Dominus sanguinem fratrum suorum requiret ex manibus eorum 2. 11. Viso, ut mox dicebamus, Ducis capite, exsecrabiles illi ei illuserunt, jusseruntque per totam urbem confixum ad spectaculum propudiosaque pompa circumferri; ut, aiebant, confunderetur, qui spes suas in eum collocaverant, ac denique in mare cum reliquo trunco devolvi. Ac quidem corpus tali interitu periit; ejus vero sempiterna dignum memoria spiritum Abrahæ sinus suscepit. Non enim tyrannice, ut præfati sumus, regiam invasit, sed horrendorum sacramentorum religione fretus. Cumque liceret etiam armis decernere, aut palatio ignem injicere, atque ea ratione eos ulcisci, qui se illo arce tuebantur, haudquaquam fecit : sed causam suam seque Deo committens, per eam tribulationem regnum cœlorum consecutus est. Cæterum non tam iis imputandum est quidquid istud est facinoris, qui custodiebant palatium, quam ovium rationalium pastori, Hettilao potius dixerim, quam Nicolao; plebis scilicet cladi labitione, non ejus victoriæ, quasi ex nominis ipsa ratione. O quomodo impuris manibus suis evolvit
+
+
+[663] {#pg.109.663}
+quitur: Bonus pastor animam suam ponit pro ovi- νόμος. bus? Sed huic contrarius omnino exstitit, eas mactans, atque jugulans, homo gladii hæres.
+a Joan. x, 11.
+AD SYMEONIS MAGISTRI ET LOGOTHETÆ ANNALES FRANCISCI COMBEFISII PRÆFATIO.
+Scripsit et ab orbe condito, exstantque altero, ac majori Regio codice. Opus est ex diversis congestum historicis et annalium scriptoribus; ipsum tamen haud satis plenum. Hic nobis verus annalista, alterque continuator erit, ipso pene Theophanis digestus schemate, quantum codex alter, ipse Regius minor repræsentavit: hoc unum a majore discrepans, quod superiora illa a Logotheta remotiora, ac, in quibus levius opera perfunctus videatur, omisit: quo et nobis consilio præivit: ac quod una hæc, in præsentem rem nostram faciant, eademque alio auctore ac stylo sub una libri serie repetita, lucis plurimum sibi mutuo afferant; ut et Leoni Grammatico, qui inter reliquos magis ipse genus ac cribratissimus est. Superiora Majoris illius Regii codicis alia-molitio dederit, et qua jam editi auctores chronographi, Eusebius, Syncellus, Theophanes, Cedrenus (cum quo illi magis convenit) collatis singulis, in rem litterariam ac lucem temporum e Regia una Lupara, haud leviter illustrari possint. Adscriptum majori illi codici, alia manu pauloque recentiori, Hic est Metaphrastes; cujus tanti Annales et Chronica Hippolyto Thebano, ut et omnibus anteponat. Debemus, ex quo exscripsi, codicem, Raphaeli Trichet du Fresne, ex cujus libris, ipso defuncto, in gazam Regiam illatus; aliaque Græca (ac in eis Maximi plenissimus codex atque optimus) me illi potissimum auctore, extrema sua in Italiam profectione, ditanda Græcis Gallis nostra, eaque Christianum orbem, Parisios allata.
+SYMEONIS MAGISTRI AC LOGOTHETÆ ANNALES A LEONE ARMENIO AD NICEPHORUM PHOCAM
+Romanorum imperator Leo Armenius Iconomachus, B Ρωμαίων βασιλεὺς Λέων ὁ Ἀρμένιος καὶ imperavit annos vii, menses 5. Εἰκονομάχος, ἔτη ζ´ μῆνας ε´.
+603 1. Mundi annas 6307, divinæ incarnationis [P. 400, 401] Κόσμου ἔτος ͵ςτζ´, τῆς θείας σαρ807. Romanorum imperator Leo Armenius, qui et κώσεως ἔτος ωζ´, Ῥωμαίων βασιλεὺς Λέων ἈρμέChamæleon dictus est, fidei desertor et Iconoma- νιος ὁ καὶ Χαμαιλέων, ὁ Παραβάτης καὶ Εἰκονομάchus, annos 7, menses 5. Homo statura pusillus (quo χος, ἔτη ζ´ μῆνας ε´. Ἦν δὲ τὴν ἡλικίαν κοντὸς (διὸ etiam nomine Chamæleon appellatus est) corpulen- καὶ Χαμαιλέων προσηγόρευται), ἐπίμεστος, εὐπρεtus atque torosus, decorus, barba plena, constipata πὴς, γένειον ἔχων καθιστάμενον, ὀχυρὸς τὴν κόμην, cæsarie, voce leonis in morem tonante; audax pari- φωνὴν ἔχων βροντώδη δίκην λέοντος, θρασὺς τε καὶ ter et timidus: ex duplici unus prosapia, Assyriorum δειλός. [P. 402] Διγενὴς δὲ ἦν ἐξ Ἀσσυρίων καὶ
+
+
+[924] {#pg.109.924}
+862 extremum manibus pedibusque excisis in Circi funda combustus est ; quo ex tempore abolitus istiusmodi processus est.
+28. Aliquo autem interjecto tempore ascendit Marcus sapientissimus œconomus ejusdem ecclesiæ (is nimirum qui complevit tetraodium magni Sabbati, a domino Cosma compositum), ac cum imperatore mensæ accumbens ex eo efflagitabat ne exscinderetur festæ diei solemnitas. Abnuente imperatore at Marcus : *Olim jam a Davide scriptum erat* (Ps. Lxx, 3), *domine, id tibi eventurum esse : prophetavit namque, dicens : Quanta malignatus est inimicus in sancto tuo, et gloriati sunt qui oderunt te in medio solemnitatis tuæ* ! Oportet enim te, domine, abhine annos decem imperium tenere. Quod et contigit : codem enim die quo ietum, acceperat, et mortuus est.
+29. Zoe quarta Leonis uxor non erat corollis nuptialibus donata. Imperatore solenni pompa procedente ad Uti emporium ad Christophori protovestiarii sui monasterium dedicandum, venit nuntius, Agarenorum classem ducere Tripolita adversus Cpolim ascendere. Mittit itaque imperator Eustathium navalium drungarium cum omni classe et tribunis ac officialibus adversus Tripolitam : qui, cum non licuisset aciem adversam jungere, inani conatu rediere.
+30. Venit itaque Tripolita, et ingressus est intra Abydum, Parium usque. Quo cognito imperator in magnam 863 venit animi dejectionem ac afflictionem. Mittitque Himerium a secretis primum classis ducem ac caput adversus Tripolitam, qui prorsus non ausi sunt propius classem Agarenorum adire. Quæ autem Dei judicia sunt, mutato consilio idem Leo Tripolita vela obvertens Thessalonicam profectus est. Quam et expugnavit, cepitque cum Leone Chatzilacio eorum prætore ac duce, magna data civium strage multisque abductis captivis. Rodophylius autem quispiam cubicularius necessaria quadam ex causa in Siciliam missus, habens secum auri libras centum, cum forte fortuna in via agrotans Thessalonicam ut lavaret ingressus esset, et ut vires reciperet, captus a Leone est. Hac vero iter habens Symeon a secretis, qui postea patricius primusque a secretis fuit, tam aurum recepit tum munera, quibus Rodophyllus in via relictis, multis excruciatus tormentis exstinctus est. Cumque Tripolitæ constitutum esset ut urbem everteret, intelligens Symeon significat ei ut aurum accipiat et urbem immunem sinat, quod et factum est.
+31. Samonas autem simulato consilio exeundi in monasterium suum, quod Spira dicunt et in Damatri situm est, fuga in Syriam usus est cum pecuniis et equis suis, publicos equus per singulas stationes subnervans. Quo cognito imperator post

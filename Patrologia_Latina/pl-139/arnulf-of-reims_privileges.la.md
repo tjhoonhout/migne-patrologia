@@ -1,17 +1,17 @@
 ---
-id: pl.139.571
-sigla: pl.139.privileges
+id: pl.139.571.la
+work: pl.139.571
 title: "Privileges"
-work: "Privileges"
 creator: "Arnulf of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/571.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Arnulf of Reims  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Privilegia
 ARNULFI ARCHIEPISCOPI REMENSIS PRIVILEGIA.( Les Actes de la province ecclésiastique de Reims, t. I, p. 630, et t. II, 1.)
@@ -84,5 +83,5 @@ Actum Lauduni in monasterio sanctae Mariae, anno ab Incarnatione Domini nostri J
 Ego in Dei nomine Bardo cancellarius scripsi.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Werpire vel guerpire, abandonner. Constumias, service établi par la coutume.

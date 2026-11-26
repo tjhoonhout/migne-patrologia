@@ -1,17 +1,17 @@
 ---
-id: pl.141.3513
-sigla: pl.141.letter-to-hildegard
+id: pl.141.3513.la
+work: pl.141.3513
 title: "Letter to Hildegard"
-work: "Letter to Hildegard"
 creator: "Catwallon of Redon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1281B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3513.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letter to Hildegard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Catwallon of Redon  
 **Series**: PL 141  
 **Columns**: 141–1281B  
-
 [141] {#pl.141.141}
 Epistola ad Hildegardem
 CATWALLONI EPISTOLA AD HILDEGARDEM ANDECAVORUM DUCEM, FULCONIS NERRAE CONJUGEM.(MABILL., Annal. Bened., IV, 321.)

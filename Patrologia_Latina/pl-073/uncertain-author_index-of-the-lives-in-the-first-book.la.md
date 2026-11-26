@@ -1,17 +1,17 @@
 ---
-id: pl.073.1389
-sigla: pl.73.index-of-the-lives-in-the-first-book
+id: pl.073.1389.la
+work: pl.073.1389
 title: "Index of the lives in the first book"
-work: "Index of the lives in the first book"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1389.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Index of the lives in the first book
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Uncertain author  
 **Series**: PL 73  
 **Columns**: 73  
-
 [73] {#pl.73.73}
 Index vitarum libri primi
 INDEX VITARUM LIBRI PRIMI.

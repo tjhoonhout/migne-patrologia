@@ -1,17 +1,17 @@
 ---
-id: pl.157.1364
-sigla: pl.157.index-of-things-and-words
+id: pl.157.1364.la
+work: pl.157.1364
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1364.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Uncertain author  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM QUAE IN OPERIBUS GOFFRIDI VINDOCINENSIS CONTINENTUR. (Hujus voluminis col. 9-293.) Revocatur Lector ad numerales notas crassiori charactere textui insertas.

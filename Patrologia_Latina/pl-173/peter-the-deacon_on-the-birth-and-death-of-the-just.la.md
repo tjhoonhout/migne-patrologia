@@ -1,17 +1,17 @@
 ---
-id: pl.173.7627
-sigla: pl.173.on-the-birth-and-death-of-the-just
+id: pl.173.7627.la
+work: pl.173.7627
 title: "On the Birth and Death of the Just"
-work: "On the Birth and Death of the Just"
 creator: "Peter the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7627.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # On the Birth and Death of the Just
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Peter the Deacon  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 De ortu et obitu Justorum
 PETRI DIACONI LIBER DE ORTU ET OBITU JUSTORUM COENOBII CASINENSIS.(Ex codice Vaticano edidit Angelo MAI, Collectio nova, t. VI, p. II, p. 245.)
@@ -673,5 +672,5 @@ LXVIII. BENEDICTUS
 sub Desiderio abbate Casinensis monachus, Capuamque coenobii praepositus veniens, quam creber fuerit in psalmodiis, quam studiosus in eleemosynis, quam sedulus in orationibus, quamque pervigil in vigiliis, luce clarius patet. Hic apud Capuanum monasterium infirmitate tactus, defunctus est XI Kal. Julii. Sepultus vero est ante ostium ejusdem monasterii ad dexteram partem introeuntibus ecclesiam, ubi usque hodie mira virtus divina patrare non cessat.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Intellige Gordiani lucubrationem, quae exstat in Actis Sanctorum Benedict. I. Nemo putet ereptam nobis in hac lacuna (quam fecit amanuensis) notitiam operum Varronianorum. Etenim Petrus diaconus nihil aliud dicturus erat, quam quod est apud Augustinum De civ. Dei lib. VI, 3. Apud Augustinum op. cit. VI, 2. Imo vero Valentinianus tertius imperium adiit anno Christi 424. Haec ego supplementa ex Theophane apud Pagium sumo, in Baron. Critic. ad an. Chr. 484. De exsilio Petri Diaconi legesis additamenta ad ejus libellum De viris ill. Casin. cap. 47, itemque epistolam Ptolomaei consulis Romanorum (de quo noster p. 247) in adnotationibus ad librum IV Chronici Casinensis apud Murator., SS. RR. II, t. IV, p. 488. Haec amanuensis adnotatio est, qui Petri Diaconi verbositatem non patiens, permulta resecuit. Bertharii hujus abbatis et martyris sunt mihi in manibus homiliae duae, de S. Matthia ap., et de S. Scholastica in pervetusto codice scriptae, quas idoneo tempore cum aliis, ut puto, Casinensium auctorum scriptis vulgabo. In chronico Casin. lib. II Aligernus. Neapolitanorum, ut chron. et lib. cit. cap. 1. Additur in chron. Casin. II, 2, Adenulfum captivum cuncta abbati restituisse quae interceperat, atque ita ab abbate dimissum gratis et incolumem. Hanc sancti Guinizonis Vitam impetrarunt a Casinensi bibliotheca edideruntque Bollandiani t. VI Maii p. 450 sqq. cum prologo, quam Vaticani codicis scriptor praetermisit, ego autem a Bollandianis acceptum in seriem revocavi. Nam Petri Diaconi codicem Casinensem pleniorem esse Vaticano, non hoc solum exemplo intelligimus, verum etiam ex amanuensis pag. 251 et 263, confessione, qui honestae brevitati consulens, partes operis exemisse dicit. Codicem autem archetypum hujus commentarii de justis Casinensibus narrant Bollandiani pag. 250, antiquis litteris Longobardicis scriptum in monasterio Casinensi sub arctissima custodia asservari. Caeteroquin exemplar Bollandianis ab imperito amanuense suppeditatum et parum fidele fuit et valde mendosum, ut codex Vaticanus, quo utor, mihi demonstrat. Diaboli testimonium nemo necessario admittet. Nam quod ipse bibliographus postea affirmat, id quoque ex hoc diaboli dicto pendet. Est autem catholicae Ecclesiae doctrina, sententiam damnationis post obitum esse irrevocabilem. Quominus tamen hac super re theologice heic disputem, otium ipse mihi feci, qui ad Nicephori Blemmydae a me editam orationem satis disserui de illorum opinione qui Trajani imp. animam precibus S. Gregorii PP. ab inferis liberatam autumarunt. Pro hic significat contra, ut mox sub finem vitae Victoris. Alias apud infimi aevi scriptores significat causa.

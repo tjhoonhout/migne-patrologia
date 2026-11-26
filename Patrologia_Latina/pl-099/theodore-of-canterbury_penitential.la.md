@@ -1,17 +1,17 @@
 ---
-id: pl.099.8554
-sigla: pl.99.penitential
+id: pl.099.8554.la
+work: pl.099.8554
 title: "Penitential"
-work: "Penitential"
 creator: "Theodore of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8554.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Penitential
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Theodore of Canterbury  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Poenitentiale
 THEODORI SANCTISSIMI AC DOCTISSIMI ARCHIEPISCOPI CANTUARIENSIS POENITENTIALE.
@@ -28,57 +27,57 @@ THEODORI SANCTISSIMI AC DOCTISSIMI ARCHIEPISCOPI CANTUARIENSIS POENITENTIALE.
 CAPUT PRIMUM. De ecclesia, vel de iis quae intus geruntur.
 
 
-[0927A] {#pl.99.0927a}
+[927A] {#pl.99.927a}
 2 In ecclesia ubi mortuorum cadavera infidelium sepeliuntur, sacrificare [ Al., sanctificare] non licet: sed si apta videtur ad consecrandum, inde evulsa, et rasis vel lotis lignis ejus reaedificetur. Si haec consecrata prius fuit, missas in ea celebrare licet, si religiosi ibi sepulti sunt. 3 Si vero paganus, sic mundare, et jactare foras melius est. Gradus non debemus facere ante altare, ubi 4 reliquiae sanctorum venerandae sunt. Si potest [ Al. add. fieri], candela ardeat ibi per singulas noctes; si autem paupertas loci non sinit, non nocet eis. 5 Incensum Domini incendatur in natali sanctorum pro reverentia diei, quia ipsi sicut lilia dederunt odorem suavitatis, et asperserunt Ecclesiam Domini, sicut incenso aspergitur primitus juxta altare [ Al., incensum aspergit ecclesiam]. 6 Laicus non debet in ecclesiis lectionem recitare, nec Alleluia dicere: sed psalmos tantum, aut responsoria sine Alleluia. Aquam benedictam aspergant, quoties voluerint, qui habitant in eis. 7 Et quando quis consecrat aquam, primum orationem faciat.
 
 ### CAPUT II De tribus gradibus Ecclesiae principalibus
 
 
-[0927B] {#pl.99.0927b}
+[927B] {#pl.99.927b}
 CAPUT II De tribus gradibus Ecclesiae principalibus
 Episcopo 8 licet in campo confirmare, si necesse sit; similiter et presbytero agere, si diaconus vel presbyter ipse [ Al. add. vel] calicem et oblationem manibus tenuerit. 9 Episcopus non debet abbatem cogere ad synodum ire, nisi etiam aliqua rationabilis causa sit. Episcopus dispenset causas pauperum usque ad quinquaginta solidos: rex vero, si plus est.
 
 
-[0927C] {#pl.99.0927c}
+[927C] {#pl.99.927c}
 10 Episcopus et abbas hominem scelerati [ Al. sceleratum] servum possunt habere, si pretium redimendi non habet. Episcopo licet votum solvere, si vult. 11 Presbytero soli liceat missas facere, et populum benedicere in parasceve, et crucem sanctificare. 12 Presbyter decimas dare non cogitur. 13 Presbytero non licet peccatum episcopi prodere, quia super eum est. 14 Sacrificium non est accipiendum de manu sacerdotis, qui oblationes vel lectiones secundum ritum implere non potest. Presbyter si responsoria cantat in missa, vel quaecunque 15 cappam suam non tollat, sed evangelium legens super humeros ponat. Presbyter fornicans, si postquam compertum fuerit, baptizaverit, iterum baptizentur illi quos baptizavit. 16 Si quis presbyter ordinatus deprehendit se non esse baptizatum, baptizetur et ordinetur iterum, et omnes quos prius baptizavit. 17 Diacones cum Graecis non frangant panem sanctum, nec collectionem dicant, vel Dominus vobiscum, vel completam. 18 Non licet diacono, laico poenitentiam dare; sed episcopi aut presbyteri dare debent. Diaconi possunt baptizare, et cibum et potum benedicere, non panem dare. Similiter monachi et clerici possunt benedicere cibum.
 
 ### CAPUT III. De ordinatione diversorum.
 
 
-[0928B] {#pl.99.0928b}
+[928B] {#pl.99.928b}
 CAPUT III. De ordinatione diversorum.
 19 In ordinatione episcopi debet missa cantari ab ipso episcopo ordinante. In ordinatione presbyteri sive diaconi oportet episcopum missas celebrare, sicut Graeci solent in electione abbatis agere vel abbatissae. In monachi vero ordinatione abbas debet missas agere, et tres orationes super caput ejus complere: et septem dies velet caput suum cuculla sua, et septima die abbas tollat velamen suum. Sicut in baptismo presbyter solet infantibus auferre, ita et abbas debet monacho, quia secundum baptisma est juxta judicium Patrum, in quo omnia peccata dimittuntur. Presbyter potest abbatissam consecrare cum missae celebratione. 20 In abbatis vero ordinatione episcopus debet missam agere, et eum benedicere inclinato capite, cum duobus vel tribus testibus de fratribus suis, et donet ei baculum et pedules. Sanctae moniales vero basilicas sibi commissas semper debent consecrare. Graeci simul benedicunt viduam, et virginem, et utramque semper habent consecrare. Abbatem eligunt. Romani non velant viduam. 21 Secundum Graecos presbytero licet virginem sacro velamine consecrare, et reconciliare poenitentem, et facere oleum exorcizatum, et infirmis chrisma, si necesse est. Secundum Romanos non licet, nisi episcopo soli.
 
 ### CAPUT IV. De baptismatis confirmatione.
 
 
-[0929A] {#pl.99.0929a}
+[929A] {#pl.99.929a}
 CAPUT IV. De baptismatis confirmatione.
 In baptismate dimittuntur non conjunctiones mulierum, quia filii qui ante baptismum, sic et posteriorum fiunt. Si vero non putatur esse uxor, [ Al. add. ergo], nec filii ante generati pro filiis habentur, nec inter se fratres vocare, vel haereditatis consortes fieri possunt. Si quis gentilis eleemosynam fecerit, [ Al. add. et abstinentiam haberet, etc.] et alia bona, quae enumerare non possumus, nunquid ea in baptismo perdidit? Non bonum aliquod perdit, sed malum abluit. Hoc 22 Innocentius papa de catechumeno gesta pro exemplo ponens affirmavit. 23 Gregorius Nazianzenus dicit secundum baptismum esse lacrymarum. Nullum perfectum credimus in baptismo. Confirmationem episcopi non disputamus; 24 tamen in Nicaena synodo fuit chrisma constitutum. 25 Pannos chrismatos iterum super alium baptizatum imponi non est absurdum. 26 In catechumenae et baptismate et confirmatione unus potest esse pater, si necesse sit: non est tamen consuetudo. Per singula singuli suscipiunt. 27 Non licet alium suscipere, qui non est baptizatus. Viro autem licet feminam suscipere in baptismo, similiter et feminae virum, suscipere. 28 Non licet baptizatis cum catechumenis manducare [ Al. add., neque osculum eis dare], quanto magis gentilibus.
 
 ### CAPUT V. De missa defunctorum et mortuorum.
 
 
-[0929C] {#pl.99.0929c}
+[929C] {#pl.99.929c}
 CAPUT V. De missa defunctorum et mortuorum.
 29 Secundum Romanam Ecclesiam mos est monachos vel religiosos defunctos in ecclesiam portare, et cum chrismate ungere pectora, ibique pro eis missas celebrare; deinde cum cantatione portare ad sepulturas: et cum positi fuerint in sepulcris, funditur pro eis oratio. Denique humo vel petra operiuntur. Prima et tertia et nona, nec non trigesima die pro eis missa agatur. Exinde post annum, si voluerint, servetur. 30 Missae vero saecularium mortuorum tres in anno, tertia die, et nona, et trigesima; quia surrexit Dominus tertia die, et nona hora spiritum emisit, et triginta diebus Moysem planxerunt filii Israel. In missa quoque monachorum per singulas septimanas nomina recitare mos est. Pro defuncto monacho missa agatur die sepulturae ejus, et tertia die: postea, quantum voluerit abbas: pro laico bono tertia die vel septima; [ Al. add., post jejunium: pro poenitente trigesima die] et propinquos ejus oportet jejunare septem diebus, et oblationem offerre ad altare, sicut in Jesu filii Sirach legitur: et pro Saul filii Israel jejunaverunt, postea, quandiu voluerint presbyteri. 31 Multi dicunt non licere pro infantibus missas facere ante septem annos. Sed licet 32 Dionysius Areopagita dicat blasphemiam Deo facere, qui missas offert pro malo homine: 33 Augustinus tamen dicit pro omnibus Christianis hoc esse faciendum, quia hoc vel eis proficit aut offerentibus, aut petentibus. Et non est licitum missas celebrare presbytero, vel diacono, cui non licet, vel qui non vult communionem accipere.
 
 ### CAPUT VI. De abbatibus, et monachis, vel monasteriis.
 
 
-[0930B] {#pl.99.0930b}
+[930B] {#pl.99.930b}
 CAPUT VI. De abbatibus, et monachis, vel monasteriis.
 34 Abbas potest pro humilitate cum permissione episcopi locum suum derelinquere; tamen fratres eligant sibi abbatem de ipsis, si habent; sin autem, de extraneis. 35 Nec episcopus debet violenter retinere abbatem in loco suo. Congregatio debet sibi eligere abbatem post ejus mortem, aut eo vivente, si discesserit vel peccaverit. Ipse non potest aliquem ordinare de suis propinquis, neque alienis, nec alium abbatem dare sine voluntate fratrum. 36 Si vero peccaverit abbas, episcopo non licet tollere possessionem monasterii, quamvis peccaverit abbas: sed mittat eum in aliud monasterium in potestate alterius abbatis. Non licet abbati, neque episcopo terram ecclesiae convertere ad aliam, quamvis ambae in potestate ejus sint. 37 Si mutare vult terram ecclesiae, faciat cum consilio episcopi, et fratrum suorum [ Al., cum consensu amborum], [ Al. add., si quis vult monasterium suum in alium locum ponere] et dimittat in priorem locum presbyterum ad ministeria ecclesiae. Non licet viris feminas habere monachas, neque feminis viros, tamen non destruamus illud, quod consuetudo est in hac terra. 38 Monacho non licet votum vovere sine consensu abbatis: Sin minus, frangendum est. Abbas si habuerit monachum, quem elegit [ Al. add., dignum debet dare, si necesse est. Puero non licet etiam nubere, prolato ante monachi voto. Si quis monachus, quem elegerit, etc.] congregatio, ut ordinet eum in gradu presbyterii, non debet dimittere priorem conversationem suam. Si autem postea inventus fuerit ut superbus, vel otiosus [ Al., vitiosus], et in meliori gradu priorem vitam quaerat; deponatur: et in ultimum locum constitutus satisfactione emendet. In potestate et libertate monasterii est susceptio infirmorum in monasterio. In libertate quoque monaterii est 39 lavandi pedes laicorum; nisi in coena Domini non coguntur. 40 Nec libertas monasterii est poenitentiam saecularibus 41 judicare, quia proprie clericorum est.
 
 ### CAPUT VII. De ritu mulierum in ecclesia, vel monasterio.
 
 
-[0931B] {#pl.99.0931b}
+[931B] {#pl.99.931b}
 CAPUT VII. De ritu mulierum in ecclesia, vel monasterio.
 42 Mulieres non velent altare de corporali: nec oblationes super altare, neque calicem ponant: neque stent inter ordinatos in ecclesia: neque in convivio sedeant inter sacerdotes. Mulieri non est licitum alicui poenitentiam dare, quia in canone nulli licitum est, nisi solis sacerdotibus. Mulieres possunt sub nigro velamine [ Al. add. ut Basilius judicavit] sacrificium accipere.
 
 
-[0931C] {#pl.99.0931c}
+[931C] {#pl.99.931c}
 43 Mulier potest oblationes facere secundum Graecos, non secundum Romanos.
 
 ### CAPUT VIII. De moribus Graecorum et Romanorum.
@@ -88,21 +87,21 @@ In Dominica Graeci et Romani non navigant, nec equitant: non panem faciunt, nequ
 ### CAPUT IX. De communicatione Scotorum et Britonum, qui in Pascha et tonsura catholicae non sunt Al., catholici non sunt adunati Ecclesiae.
 
 
-[0932A] {#pl.99.0932a}
+[932A] {#pl.99.932a}
 CAPUT IX. De communicatione Scotorum et Britonum, qui in Pascha et tonsura catholicae non sunt [Al., catholici non sunt] adunati Ecclesiae.
 47 Qui ordinati sunt Scotorum vel Britonum episcopi qui in Pascha vel tonsura catholicae non sunt adunati Ecclesiae, iterum a catholico episcopo manus impositione confirmentur. [ Al. add. Similiter et ecclesiae quae ab ipsis episcopis ordinantur, aqua exorcizata aspergantur, et aliqua collectione confirmentur.] Licentiam quoque non habemus eis poscentibus chrisma vel eucharistiam dare, nisi ante confessi fuerint velle nobiscum esse in unitate Ecclesiae. Et qui ex eorum similiter gente, vel quicunque de baptismo suo dubitaverit, baptizetur.
 
 ### CAPUT X. De vexatis a diabolo, et de iis qui se occidunt.
 
 
-[0932B] {#pl.99.0932b}
+[932B] {#pl.99.932b}
 CAPUT X. De vexatis a diabolo, et de iis qui se occidunt.
 Si homo vexatus est a diabolo, et nescit aliquid nisi ubique discurrere, et occidit semetipsum quacunque causa, 48 prodest ut oretur pro eo, si ante religiosus erat: si pro desperatione, aut pro timore aliquo, aut pro causis ignotis, Deo relinquamus hoc judicium, et non ausi sumus orare pro illo. Qui se occiderit propria voluntate, 49 missas pro eo facere non licet, sed tantum orare et eleemosynas largiri. 50 Si quis subita tentatione mente sua exciderit, vel per insatiam seipsum occiderit, quidam pro eo missas faciunt.
 
 ### CAPUT XI. De quaestionibus conjugiorum.
 
 
-[0932C] {#pl.99.0932c}
+[932C] {#pl.99.932c}
 CAPUT XI. De quaestionibus conjugiorum.
 51 Qui in matrimonio sunt, tres noctes obstineant se a communione, antequam communicent. Vir abstineat se ab uxore sua quadraginta dies ante pascha, et usque in octavas Paschae: inde ait Apostolus, ut vacetis orationi (I Cor. VII, 5) .
 52 Mulier tribus mensibus abstineat se a viro suo quae concepit, ante partum et post tempus purgationis, hoc est quadraginta diebus et noctibus, 53 sive masculum et feminam genuerit. Mulieri quoque licet per omnia ante communicare, quando debet parere. 54 Si cujus uxor fornicata fuerit, licet dimittere eam et aliam accipere; hoc est, si vir dimiserit uxorem suam propter fornicationem, si prima fuerit uxor, licitum est ut aliam accipiat uxorem: illa vero si voluerit poenitere sua peccata post duos annos, alium accipiat virum. 55 Mulieri non licet virum dimittere, licet sit fornicator [ Al. add. nisi forte pro monasterio]. Basilius hoc judicavit. Legitimum conjugium non licet separare sine consensu amborum, 56 potest tamen alter alteri licentiam dare accedere ad servitutem Dei in monasterio, 57 et sibi nubere, si in primo conjugio erat secundum Graecos; et tamen non est canonicum: sin tamen in secundo erat, non licet tertio 58 vivente viro vel uxore. Maritus si ipse seipsum in furto aut fornicatione servum facit, vel quocunque peccato, mulier si prius non habuit conjugium, habet potestatem post annum alterum accipere virum. Diaconi autem relictae non licet [ Al., Bigamo autem non licet]. Muliere mortua, licet viro 59 post mensem alteram accipere: mortuo viro post annum licet mulieri alterum tollere virum. Mulier si adultera est, et vir ejus non vult habitare cum ea, si vult illa monasterium intrare, quartam partem suae haereditatis obtineat: si non vult, nihil habeat. Quaecunque mulier adulterium perpetraverit, in potestate viri est, si velit reconciliari mulieri adulterae. Si reconciliata in clero, non proficit vindicta illius, ad proprium virum pertinet. Vir et mulier in matrimonio si ille voluerit et illa noluerit, vel ille infirmatus 60 seu illa infirmata; tamen omnino cum consensu amborum separentur. Mulier 61 quae vovit post mortem viri ejus, non accipiat alterum: et mortuo illo, praevaricatrix si accipiat alium, 62 iterumque nupta cum eo poenitentia mota si implere vult vota sua, in potestate viri ejus utrum impleat, an non. Ergo unam licentiam dedit 63 Theodorus, quae confessa est votum post undecim annos nubere cum illo viro. Et si quis in saeculari habitu votum voverit sine consensu episcopi, 64 ipse episcopus habet potestatem mutare sententiam ejus si vult. Legitimum conjugium aequaliter licet in die et nocte, sicut scriptum est: Tuus est dies, et tua est nox (Psal. LXXIII, 16) . 65 Si quis dimiserit gentilem uxorem post baptismum, in potestate ejus erit eam habere vel non habere: simili modo si quis eorum baptizatus erit, alter gentilis, sicut Apostolus dicit 66 : Infidelis autem si discedit, discedat (I Cor. VII, 15) . Ergo cujus uxor infidelis et gentilis, et non potest converti, demutetur [ Al., dimittatur]. Si mulier discesserit a viro suo despiciens eum, et nolens reverti, et reconciliari viro, post quinque annos 67 cum consensu episcopi aliam accipere liceat uxorem: si in captivitate per vim ducta redimi non potest, post annum alteram accipere. Item si in captivitate ductus fuerit vir ejus, quinque annos exspectet: similiter autem et mulier, si talia contigerint. Si igitur alteram duxerit uxorem, 68 priorem de captivitate reversam accipiat, posteriorem dimittat: similiter autem illa, sicut superius diximus, si talia contigerint, faciat. Si cujus uxorem hostis abstulerit, et ipse eam adipisci non potest, licet aliam tollere; melius est sic facere, quam fornicari. Si iterum post haec uxor illa venerit ad eum, non debet recipi [ Al., add. ab eo], si aliam habet: sed illa tollat alium virum, si unum ante habuerit. Eadem sententia [ Al. add., stat] de servis transmarinis. 69 In tertia propinquitate carnis licet nubere secundum Graecos, sicut in lege scriptum est: in quinta secundum Romanos, tamen in tertia non solvunt, si post [ Al., postquam] factum fuerit. Ergo in quinta generatione conjungantur. In quarta si inventi fuerint, non separantur. In tertia tamen propinquitate non licet uxorem alterius accipere post obitum ejus. 70 Aequaliter vir conjungitur in matrimonio his qui sibi consanguinei sunt, et uxoris suae consanguineis post mortem uxoris. Duo quoque fratres duas sorores possint habere: 71 et pater filiusque, matrem et filiam. Maritus qui cum uxore sua dormierit, lavet se antequam intret in ecclesiam. 72 Maritus non debet uxorem suam nudam videre. Si quis nuptias habet vel matrimonia non licita, tamen licitum est escam, quam habent, manducare, quia Propheta dixit: Domini est terra et plenitudo ejus. 73 Si vir et mulier conjunxerint se in matrimonio, et postea dixerit mulier de viro suo non posse [ Al. add., nubere cum eo]; si quis poterit probare quod verum sit, accipiat alium virum. 74 Puellam desponsatam non licet parentibus dare alii viro, nisi illa omnino resistat; tamen ad monasterium licet ire, si voluerit. Illa autem desponsata si non vult habitare cum eo viro cui est desponsata, 75 reddatur ei pecunia quam dedit, et tertia pars addatur; sin autem illa noluerit, perdat pecuniam quam pro illa dedit. Puella autem tredecim annorum sui corporis potestatem habet. 76 Puer usque ad quindecim annos sit in potestate patris sui. Tunc seipsum potest monachum facere. Puella vero sexdecim vel septemdecim annorum, in potestate parentum. Post autem hanc aetatem patri non licet filiam suam contra ejus voluntatem in matrimonium dare.
@@ -110,27 +109,27 @@ CAPUT XI. De quaestionibus conjugiorum.
 ### CAPUT XII. De servis et ancillis.
 
 
-[0935A] {#pl.99.0935a}
+[935A] {#pl.99.935a}
 CAPUT XII. De servis et ancillis.
 Pater filium necessitate coactus potestatem habet tradere in servitium septem annos; deinde sine voluntate filii licentiam tradendi non habet. Homo tredecim annorum seipsum potest facere servum. Non licet homini servo tollere pecuniam, quam ipse acquisivit. 77 Si servum et ancillam dominus amborum in matrimonium conjunxit, postea liberato servo vel ancilla, si non potest redimi quae in servitio est, libero licet ingenuam conjungere. 78 Si quis liber ancillam in matrimonio acceperit, non habeat licentiam dimittere, si ante cum consensu amborum conjuncti sunt. Si praegnantem quis liberam comparat, 79 liber est ex ea generatus. Qui ancillam praegnantem mulierem liberat, quem generat est servus.
 
 ### CAPUT XIII. De diversis quaestionibus.
 
 
-[0935B] {#pl.99.0935b}
+[935B] {#pl.99.935b}
 CAPUT XIII. De diversis quaestionibus.
 
 
-[0935C] {#pl.99.0935c}
+[935C] {#pl.99.935c}
 80 Jejunia legitima tria sunt in anno [ Al., pro populo]; praeterea quadraginta ante Natale Domini, et post Pentecosten quadraginta dies [ Add., noctes]. De promissione sua laici non debent facere moram, quia mors non tardat. 81 Servo Dei nullatenus licet pugnare, multorum licet sit consilio servorum Dei. 82 Infans pro infante potest dari ad monasterium Deo, quamvis alium vovisset: tamen melius est votum implere; similiter pecora 83 aequali pretio possunt mutari, si necesse sit. Rex si alterius regis terram habet, potest donare pro anima sua. Inventio in via tollenda est, 84 si inventus fuerit possessor, reddatur ei. Tributum ecclesiae sit sicut est consuetudo provinciae, id est, ne tantum pauperes in decimis aut in aliquibus rebus vim patiantur. Decimas non est legitimum dare nisi pauperibus et peregrinis. Pro reverentia regenerationis in albis Pentecostes orandum est, in quinquagesima oratur. Oratio potest sub velamine esse, cum necessitas cogit. Qui pro homine mortuo jejunat, seipsum adjuvat. De mortuo autem Dei solius est notitia. 85 Infirmis licet omni hora cibum et potum sumere, quando desiderant vel possunt, si opportune possunt.
 
 ### CAPUT XIV De reconciliatione.
 
 
-[0936B] {#pl.99.0936b}
+[936B] {#pl.99.936b}
 CAPUT XIV De reconciliatione.
 Romani reconciliant hominem intra absidem. Graeci nolunt. Reconciliatio poenitentium in coena Domini tantum est ab episcopo, et consummata 86 Si vero episcopo difficile sit, presbytero potest necessitatis causa praebere potestatem, ut impleat. Reconciliatio in hac provincia non est, quia et publica poenitentia non est.
 
 
-[99] {#pl.99.99}
+[99] {#pl.99.99.2}
 Vide observationes et notas fusiores ad calcem voluminis. Theod. cap. 68, ex tom. IX Spicileg. R. et cl. D. Lucae Acherii; Caroli Magni Capit. lib. V, c. 49; Burch. l. III, c. 38; Ivo p. III, c. 43; Grat. de Consecratione, dist. 1, c. Ecclesiam, ex concilio Agrippinensi. Burch. lib. III, cap. 13; Ivo p. III, c. 15, de Consecrat., dist. 1, c. 27, ex concilio Aurelianensi, c. 3. Hic incipit capit. 25 in capp. Theodori editis tom. IX Spicileg. Al. in cap. Theod. 27. C. M. Capit. l. V, c. 49; cap. 136 Heraldi Turonensis; Burch. lib. VIII, c. 87; Ivo p. VII, c. 109, ex concilio Moguntino, c. 9 et 18. Conc. Nannet. c. 4; Regin. lib. I de Eccl. Discip., cap. 105; Burch. lib. XVIII in argumento. Burch. l. IV, c. 68, ex conc. Rhemensi, c. 10. Burch. l. VIII, c. 73, ex conc. Turonensi, c. 2. Conc. Aurel. III, c. 13; Aurel. IV, c. 30. Theodor. cap. 49, t. IX Spicil. Cap. 24. Cap. 120. C. M. Capitul. l. V, c. 51. Ivo p. II, cap. 44, ex decretis Fabiani papae, c. 10. Al. cap. Theod. 110. C. M. Capitul. l. VI, c. 93: Burch. l. IV, c. 100, ex dictis S. Isidori episcopi; Ivo p. l, c. 268, ex conc. apud Compendium, cap. 5. Theod. cap. 5, t. IX Spicileg. Theod. cap. 43; Regino l. I de Eccles. Discipl., c. 295, ex Poenit. Romano; Burch. lib. XIX, c. 110. Theod. cap. 1, tom. IX Spicileg.; Burchard. l. I, c. 225; Ivo p. V, c. 338, ex dictis Theodori arch. Theod cap. 3, t. IX Spicileg.; Ordo Roman. ex Theodoro, tit. Ordinatio abbatis. Theod. capit. 20, t. IX Spicileg. Innocent. papa I in epist. 2, cap. 6; epist. 4, cap. 2; epist. 22, cap. 2; ep. 23, cap. 6. Greg. Naz. in orat. 39. Theod. cap. 4. Burch. l. IV, cap. 94, ex concil. Beluac., c. 8. Burch. l. IV, c. 26, ex concil. Mogunt., c. 2; Ivo p. I, c. 218, ex decretis Hygini papae, cap. 10, de consecrat., dist. 4, in catechismo. Burch. l. IV, c. 26, ex conc. Mogunt., c. 2; Ivo p. I, c. 220, de Consecrat., dist. 4, c. in baptismo. Theod. cap. 86, t. IX Spicileg.; C. M. Capitul. l. VI, c. 92; Burch. l. IV, c. 95. Theod. cap. 90, t. IX Spicileg. Cap. 19 Theod., t. IX Spicileg. Theod. cap. 69, t. IX Spicileg. Hierarch. Eccles. cap. 7; Theod. cap. 56, t. IX Spicileg.; resp. 3 Greg. III, ep. 1, ad Bonifacium; Burch. l. III, c. 65; Ivo p. III, c. 67, ex dictis Dionysii Areopagitae. S. Aug. Enchirid. cap. 10, et lib. de cura pro mortuis gerenda, cap. 4; Amalarius lib. IV, c. 42; de consecratione dist. 1, visum, ex conc. Cabilon. II, c. 39. Burch. l. VIII, c. 86, ex conc. Mogunt., cap. 18. Theod. cap. 46, t. IX Spicileg. V. Poenit. cum cap. collatum. V. epist. Agathonis pp. ad Ethelredum regem Merciorum et Theodorum arch. Cap. Theod. 47, t. IX Spicileg; Burch. l. VIII, c, 87, ex conc. Mogunt., c. 10. Theod. cap. 48. V. Poenit. cum capp. Theod. in Spicil. ed. collatum. Burch. l. III, c. 28. Burch. l. VIII, c. 42; Ivo p. VIII, c. 32, causa 20, q. 4, ex dictis Basilii, Monacho. Theod. cap. 38, t. IX Spicileg Conc. Tolet. XVII, c. 3; Conventus Aquisgranensis sub Ludovico IV, c. 23. V. Theod. cap. 43, t. IX Spicileg. Burch. l. VIII, c. 84, ex conc. Rhemensi, praesente Ludovico imper., cap. 5. Theod. cap. 28, t. IX Spicileg. Cap. 8, t. IX Spicileg.; lib. I Capitul., c. 81; Regin. l. I de Eccl. Disciplin., c. 372, ex Capp. Caroli Magni; Burch. lib. II, cap. 82. Theod. cap. 23, t. IX Spicileg. Al. in cap. Theod. 29. V. Bed. in notis et capitula selecta canonum Hibernensium ex lib. I collect., cap. 6, a R. et cl. D. Luca Acherio edit. in Spicileg. tom. IX. Halitgar. l. IV, c. 6; Raban. Poenitent. l. III, cap. 6; Regino l. II de Eccl. Discipl., c. 92, ex conc. Brach., c. 15; v. c. Brach. I, c. 16; Burch. lib. XIX, c. 130; l. VII, c. 384. Rab. Poenit. l. III, cap. 6. Theod. cap. 64, t. IX Spicileg. Beda de Remediis peccatorum cap. 10; Regino l. I. c. 328, 329; Burch. l. V, c. 22, ex conc. Eliber., c. 3. Poenitent. Egberti Eborac. arch. Burch. l. XIX c. 141, ex Theodoro; Ivo p. XV, c. 150, 151. Theod. cap. 116, t. IX Spicileg.; concil. Compend. c. 8; C. M. Capitul. l. V, c. 19; concil. Triburiense tempore Formosi papae, c. 41. Basilius in epist. ad Amphilochium, c. 9; concil. Comp., c. 16. Capitul. C. M. l. VI, c. 206. Theod. cap. 13, t. IX Spicil.; Excerpt. Ergberti Eborac., c. 118, ex can. African.; conc. Comp. c. 13; Regino l. II de Eccl. Discipl., c. 107, ex dictis Hieron. Capitul. C. M. l. VI, c. 316. Excerpt. Egb. Ebor., e. 116, Synodus dixit. Theod. cap. 76, t. IX Spicileg.; Capitul. l. VI, c. 206. Poenit. Rom., tit. 8. Distinct. 24, c. Si vir. Theod. cap. 12, t. IX Spicileg. Vide notas. C. M. Capitul. l. V, c. 50. Theod. cap. 13, t. IX Spicileg.; Burch. l. IX, c. 59, ex decreto Eutych. pp. Theod. cap. 45, t. IX Spicileg.; Burchard. l. IX, c. 60. Excerpt. Egb. Ebor. c. 122, canon Dicit; Regino l. II de Eccl. Discipl., c. 124; Burch. l. IX, c. 54. Excerpt. Egb. Ebor., c. 125, canon Dicit Theod. cap. 84, t. IX Spicileg.; Rabanus in epist. ad Humbertum episc.; Regino l II de Eccl. Discipl., cap. 200, ex epistola Rabani. Rabanus in epist. ad Humbertum episcopum; Regino l. II de Eccles. Discipl., cap. 200, ex ep. Rabani, causa 35, q. 3, ex Fabiano. Theod. cap. 75. V. Poenit. cum cap. et canon. collatum. Theod. cap. t. IX Spicileg. Conc. Vermer. c. 17; Raban. ep. ad Heribald., c. 29; Regino l. II, c. 32, 242, ex ep. Rabani lib. VI, cap. 55; Burch. l. IX, c. 40, 41; Ivo p. VIII, c. 76. Theod. cap. 102; l. VI, cap. 91, C. M.; Burch. l. IX, c. 40; Ivo p. VII, c. 40. Capitul. C. M. l. VI, c. 25. Theod. capit. 86, 116, 118, t. IX Spicileg.; conc. Tolet. X, c. 6; Excerpt. Egb. Eborac., c. 90, 91; l. I Capit., c. 46 et c. 115; Regin. l. II, c. 177; Burch. l. 8, c. 18. Theod. cap. 71, t. IX Spicileg.; Excerpt. Egb. Ebor. c. 124, canon Dicit. Burch. l. IX, c. 19. Ex conc. Matiscensi, Capitul. l. VI, c. 94. Al. cap. Theod. 74, t. IX Spicil. Theod. cap. 109, t. IX Spicileg.; l. VI Capitul., c. 184. Theod. cap. 39; t. IX Spicileg. Cap. 42. Vide notas. Theod. cap. 22, t. IX Spicileg.; Burch. l. VIII, c. 6. V. Aug. serm. de verbis Apost. c. 6. Burch. l. XVIII, c. 20; Ivo p. 15, c. 42; ex cong. Mog. c. 20. Halitg. in praefat. Poenit Rom.; Regino l. I de Eccl. Discipl., cap. 296, constitutiones Edmundi arch. Cantuariensis, c. 12.

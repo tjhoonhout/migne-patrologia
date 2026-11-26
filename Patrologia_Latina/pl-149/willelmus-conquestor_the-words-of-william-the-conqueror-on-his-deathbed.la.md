@@ -1,17 +1,17 @@
 ---
-id: pl.149.8893
-sigla: pl.149.the-words-of-william-the-conqueror-on-his-deathbed
+id: pl.149.8893.la
+work: pl.149.8893
 title: "The Words of William the Conqueror on His Deathbed"
-work: "The Words of William the Conqueror on His Deathbed"
 creator: "Willelmus Conquestor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1289A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8893.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # The Words of William the Conqueror on His Deathbed
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Willelmus Conquestor  
 **Series**: PL 149  
 **Columns**: 149–1289A  
-
 [149] {#pl.149.149}
 Verba Willelmi Conquestoris in extremis positi
 VERBA WILLELMI CONQUESTORIS IN EXTREMIS POSITI.(ORDERIC VITAL, lib. VII, p. 656, apud DUCHESNE, Script. Rer. Norm. )

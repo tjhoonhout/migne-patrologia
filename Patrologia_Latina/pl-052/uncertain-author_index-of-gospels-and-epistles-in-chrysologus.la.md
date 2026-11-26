@@ -1,17 +1,17 @@
 ---
-id: pl.052.1289
-sigla: pl.52.index-of-gospels-and-epistles-in-chrysologus
+id: pl.052.1289.la
+work: pl.052.1289
 title: "Index of Gospels and Epistles in Chrysologus"
-work: "Index of Gospels and Epistles in Chrysologus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1289.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Index of Gospels and Epistles in Chrysologus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Uncertain author  
 **Series**: PL 52  
 **Columns**: 52  
-
 [52] {#pl.52.52}
 Index evangeliorum et epistolarum in Chrysologo
 INDEX EVANGELIORUM ET EPISTOLARUM Quae in Chrysologo enarrata sunt. (Ex editione Coloniensi.)

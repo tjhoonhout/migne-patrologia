@@ -1,17 +1,17 @@
 ---
-id: pl.141.3514
-sigla: pl.141.letter-to-letgard
+id: pl.141.3514.la
+work: pl.141.3514
 title: "Letter to Letgard"
-work: "Letter to Letgard"
 creator: "Catwallon of Redon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1283B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3514.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letter to Letgard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Catwallon of Redon  
 **Series**: PL 141  
 **Columns**: 141–1283B  
-
 [141] {#pl.141.141}
 Epistola ad Letgardem
 CATWALLONI EPISTOLA AD LETGARDEM ABBATISSAM S. MARIAE DE CARITATE. Gratias agit ob litteras sibi missas ab eadem abbatissa, quae ab eo precum subsidia petierat. (MABILL., Annal. Bened., IV, Append., p. 732 ex cod, ms. S. Sergii Andegav.)

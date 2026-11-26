@@ -1,17 +1,17 @@
 ---
-id: pl.203.6390
-sigla: pl.203.life-of-philip-of-harveng
+id: pl.203.6390.la
+work: pl.203.6390
 title: "Life of Philip of Harveng"
-work: "Life of Philip of Harveng"
 creator: "Jean Lepaige"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6390.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Life of Philip of Harveng
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Jean Lepaige  
 **Series**: PL 203  
 **Columns**: 203  
-
 [203] {#pl.203.203}
 Vita Philippi de Harveng
 PHILIPPI ABBATIS BONAE SPEI VITA.(LEPAIGE, Bibliotheca Praemonstratensis ordinis, Parisiis 1633, fol., p. 508.)

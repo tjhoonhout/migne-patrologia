@@ -1,17 +1,17 @@
 ---
-id: pl.011.1601
-sigla: pl.11.notice-of-the-bishops-who-undertook-the-conference-of-cartha
+id: pl.011.1601.la
+work: pl.011.1601
 title: "Notice of the bishops who undertook the Conference of Carthage"
-work: "Notice of the bishops who undertook the Conference of Carthage"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11–1230C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1601.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Notice of the bishops who undertook the Conference of Carthage
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Uncertain author  
 **Series**: PL 11  
 **Columns**: 11–1230C  
-
 [11] {#pl.11.11}
 Notitia episcoporum supra memoratum
 229 NOTITIA EPISCOPORUM SUPRA MEMORATORUM QUI COLLATIONEM CARTHAGINENSEM SUSCEPERUNT.

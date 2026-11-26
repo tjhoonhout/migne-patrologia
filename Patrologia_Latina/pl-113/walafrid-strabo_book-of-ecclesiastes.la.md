@@ -1,17 +1,17 @@
 ---
-id: pl.113.8805
-sigla: pl.113.book-of-ecclesiastes
+id: pl.113.8805.la
+work: pl.113.8805
 title: "Book of Ecclesiastes"
-work: "Book of Ecclesiastes"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113–1126C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8805.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Book of Ecclesiastes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 113  
 **Columns**: 113–1126C  
-
 [113] {#pl.113.113}
 Liber Ecclesiastes
 LIBER ECCLESIASTES. Qui Hebraeis COHELETH

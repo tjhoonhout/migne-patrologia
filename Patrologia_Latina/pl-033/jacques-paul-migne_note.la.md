@@ -1,25 +1,24 @@
 ---
-id: pl.033.7033
-sigla: pl.33.note
+id: pl.033.7033.la
+work: pl.033.7033
 title: "Note"
-work: "Note"
 creator: "Jacques-Paul Migne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
-columns: "33–0049"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 33"
+columns: "33–49"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7033.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Note
 
 **Author**: Jacques-Paul Migne  
 **Series**: PL 33  
-**Columns**: 33–0049  
-
+**Columns**: 33–49  
 [33] {#pl.33.33}
 Nota
 NOTA.
@@ -29,5 +28,5 @@ PP. Bened.
 Ab exacta PP. Benedictinorum editione, Rev. Godefridus Besselius, monasterii Gottwicensis in Germania abbas, geminas Augustini epistolas in codicibus Mss. invenit, quas praefatione adornatas edidit Vindobonae 1732, quasque Jacobus Martin, Maurinus, cum nova praefatione, monitisque ac adnotationibus, Parisiis vulgavit 1734. Gravis profecto momenti est hujuscemodi adinventum; sed, ne priorum editionum ordo misceatur, utramque epistolam non numero notantes peculiari, numero quem sequuntur voculam Bis praefiximus, ut videre est post epistt. CXXXIV et CCII.
 
 
-[0049] {#pl.33.0049}
+[49] {#pl.33.49}
 M.

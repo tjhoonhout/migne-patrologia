@@ -1,17 +1,17 @@
 ---
-id: pl.078.6197
-sigla: pl.78.on-the-lateran-church
+id: pl.078.6197.la
+work: pl.078.6197
 title: "On the Lateran Church"
-work: "On the Lateran Church"
 creator: "John the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6197.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # On the Lateran Church
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: John the Deacon  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 De ecclesia Lateranensis
 II. JOANNIS DIACONI LIBER DE ECCLESIA LATERANENSI
@@ -228,5 +227,5 @@ Postquam in honore tui nominis, mundi Salvator, et commemoratione tui, sancte Jo
 Si quis forte tristando miratur quod haec ornamenta, et alia quae superius notata ab imperatore Constantino fuerunt oblata, modo non appareant, legat et scrutetur Gesta Romanorum pontificum, et inveniet, quando et quomodo ab invasoribus hinc fuerint inique sublata.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Infra, tarantasmum ad cooperimentum altaris; paulo inferius, sarantasmum, quae genuina esse lectio videtur. Alium Gregorii lectum memorat Anastasius sub finem vitae Stephani VI, cum laudat oratorium beati Gregorii, ubi ejus lectus habetur, juxta ecclesiam Principis apostolorum. Verum ibi lecti nomine tumulus intelligitur. Id est Sixtus tertius, testante libro Pontificum. Sed ante eum Liberius illam basilicam construxerat, juxta macellum Libiae seu Liviae, ex eodem libro unde et basilica Liviae primitus appellata. Sergius secundus cameram praesepii Domini nostri Jesu Christi argenteis tabulis ac deauratis perornavit, ex Anastasio.

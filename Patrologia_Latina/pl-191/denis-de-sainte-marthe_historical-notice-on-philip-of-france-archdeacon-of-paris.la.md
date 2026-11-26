@@ -1,17 +1,17 @@
 ---
-id: pl.191.8221
-sigla: pl.191.historical-notice-on-philip-of-france-archdeacon-of-paris
+id: pl.191.8221.la
+work: pl.191.8221
 title: "Historical notice on Philip of France, Archdeacon of Paris"
-work: "Historical notice on Philip of France, Archdeacon of Paris"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 191"
+authority-type: father
+edition: "PL 191"
 columns: "191"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8221.xml)"
 status: current
-anchors: "sigla.reference — {#pl.191.colN}"
+anchors: "migne-column — {#pl.191.colN}"
 ---
 
 # Historical notice on Philip of France, Archdeacon of Paris
@@ -19,20 +19,19 @@ anchors: "sigla.reference — {#pl.191.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 191  
 **Columns**: 191  
-
 [191] {#pl.191.191}
 Notitia historica
 NOTITIA HISTORICA.( Gallia Christiana vetus, t. VII, col. 68, in episcopis Parisiensibus.)
 Theobaldi defuncti in locum communibus canonicorum votis suffectus est Philippus, Ludovici Crassi filius, frater autem Ludovici VII. Uxorem primum duxerat, at disrupto postea matrimonio, cum militiae sacrae nomen dedisset, Henrici fratris, qui Cisterciensem ordinem inierat, in sacerdotia successit, archidiaconique, non decani, ut habet Robertus de Monte, in Ecclesia Parisiensi munus tunc obibat, cum electus est episcopus. At quae Philippi virtus erat et modestia, in gratiam Petri quondam praeceptoris dignitati lubens renuntiavit, archidiaconusque obiit anno 1161, memoratus in Necrologio pridie Nonas Septemb. et sepultus est retro majus altare sub capsa sancti Marcelli cum hoc epitaphio: Hic jacet Philippus filius Ludovici Crassi regis Francorum, archidiaconus Ecclesiae Parisiensis, qui obiit anno 1161.
 
 
-[0009B] {#pl.191.0009b}
+[9B] {#pl.191.9b}
 Petrus itaque, Lombardus dictus quia Novariae natus est apud Insubres, quam provinciam postea Longobardi incoluere, primis Bononiae studiis operam dedit, tum amore discendi incensus, in Gallias venit, episcopi Lucensis litteris sancto Bernardo commendatus, ut illi in Galliis necessaria procuraret. Remis aliquantulum temporis commoratus, eundi Parisios impetum concepit. Bernardus itaque ad Gilduinum Sancti Victoris abbatem scripsit epistolam 410, ut ei ad Nativitatem beatae Mariae victum subministraret. At tantum Parisiis profecit Petrus, ut non solum ibi permanserit, sed et docendi magisterium sibi sumpserit, qua quidem in exercitatione multum temporis insumpsit, magnamque scientiae laudem consecutus est. Unde a clero Parisiensi Philippus electus praeceptori suo jam Carnotensi canonico locum et dignitatem gratanter cessit, quam ab anno 1159 ad 1160 tenuit Petrus, ut constat ex chronico Nicolai Trivetti 1 , ex charta in annalibus Victorinis, qua Petrus canonicis hujusce domus asserit decimam apud Rezias anno 1159, episcopatus primo, et ex instrumento quo sanctimoniales de Edera investivit de tertia parte decimae apud Athias, dato apud S. Victorem anno 1159, episcopatus primo. Id etiam confirmatur ex annis Mauritii, qui episcopatum auspicatus est anno 1160. Joannes Parisiensis ad eumdem ejusdem Petri annotat obitum. Pauca nobis supersunt monumenta de ejus episcopatu, quippe cujus tempus brevius fuit: sed hoc unum, idque magnificum pro pluribus erit; desumitur ex Chronico Ricobaldi Ferrariensis apud Claudium Etiennot tomo VII Fragm. hist. pag. 186: Per haec tempora Petrus Lombardus de territorio Novariae agnoscitur clarus ingenio, qui librum Sententiarum composuit, vir peritus et humilis. Hic dum esset episcopus Parisinus, quidam optimates illius pagi quo fuerat genitus, causa salutandi cum matre illius, quam cum eis ducebant, Parisios sunt profecti, et quia mater paupercula erat, eam ut decere opinabantur vestibus ornaverunt. Quibus illa ait: « Ego novi filium meum, qui non gaudebit hoc cultu. » Profecti igitur ad episcopum Petrum matrem offerunt, quam ille intuitus, ait: « Haec mater mea non est, nam ego fui pauperculae filius, » et avertit oculos ab ea. Mater tandem comitibus: « Heu! dixit, vobis dixi, novi filium meum et mores ejus, date mihi ut vestiam vestes solitas, tunc me noscet. » Resumpto ergo solito cultu ad filium reducitur. At Petrus ubi illam sic aspexit, ait: « Haec mater mea est, haec est paupercula mater, quae me genuit, lactavit, fovit, educavit; » et surgens eam sinu suo suscepit, et se juxta fecit sedere. Hic etiam Pauli apostoli Epistolas utiliter explicuit. Defunctus sepelitur Petrus in ecclesia collegiata suburbii S. Marcelli, cujus tumulo legitur etiamnum haec inscriptio: Hic jacet Magister Petrus Lombardus Parisiensis episcopus, qui composuit librum Sententiarum, glossas Psalmorum, et Epistolarum, cujus obitus dies est XIII Kal. Augusti 2 ; cui quidem inscriptioni perperam adjectus est posteris saeculis annus 1164.
 
 
-[0010B] {#pl.191.0010b}
+[10B] {#pl.191.10b}
 Porro nemo est in theologicis vel minimum versatus, qui de Lombardo non audierit. Summis hunc laudibus prosecuti sunt Matthaeus Paris, Trithemius, sanctus Antoninus, Sixtus Senensis, auctuarium Affligemense et Aquicinctinum, Henricus Gandavensis, Opmeerus, Baronius et Bellarminus cardinales, Genebrardus, Possevinus, Massonus in Annalibus Francicis, sexcentique alii. Albericus in Chronico recitat egregias tanti viri lucubrationes, librum Sententiarum, Glossaturam super B. Pauli Epistolas, opus satis grande super Psalterium, et haec est in scholis quae dicitur Major Glossatura. Addit Aubertus Miraeus ex Chronico Belgico eum compilasse ex dictis sanctorum Patrum, hoc est Ambrosii, Hilarii, Augustini et Cassiodori, commendabile opus Sententiarum, in divinis etiam Scripturis studiosissimum et notabiliter doctum fuisse, ingenio subtilem, qui nomen suum cum tanta gloria transmisit ad posteros, ut suis opusculis theologorum schola ubique exercitata singulari veneratione Magistrum eum nominet. Sententiarum ejus libros commentariis illustrarunt doctissimi scholasticorum Guillelmus Antissiodorensis, Albertus Magnus, S. Thomas, S. Bonaventura, Guillelmus Durandus, Aegidius de Roma, Gabriel major, Scotus, Okamus, et Guillelmus Estius. Plures a Lombardo sermones scriptos asserit Eisingrenius. Libros ejus Sententiarum, partim scriptorum vitio corruptos et mutatos, partim Lombardi ipsius bona fide, sed non satis cauta, multis falsis citationibus et aliis mendis laborantes, ut qui plura ab Hugone de Sancto Victore et Glossa ordinaria mutuatus est, ad veri regulas revocarunt tum Joannes Alealmus, tum Lovanienses; commentaria vero in Psalmos, quae vocant Hymnos, et Soliloquia illustravit, et in lucem edidit Richardus Cenomanus. Cum autem primus theologiae vastissimum pelagus totum aggressus esset, non mirum si vir alioquin doctissimus in aliquot scopulos erroris incurrat aliquando: loca videsis apud Sixtum Senensem in libris V et VI Bibliothecae sanctae adnotat. 62 et 71. Apud Alexandrum vero III haeresis nomine cum fuisset insimulatus, quod docuisset Christum ut hominem non esse aliquid, summus pontifex Willelmo Senonensi archiep. mandavit ut in conventu episcoporum apud Parisios hanc Petri quondam Parisiensis episcopi doctrinam penitus abrogare studeret, theologisque docere juberet Christum ut perfectum Deum sic perfectum hominem esse ex anima rationali et humana carne subsistentem. Scripsit quoque libellum contra Lombardum Joachimus abbas Florensis coenobii; at vero in concilio generali Romano ipse accusator Joachimus damnatur anno 1215. Eamdem Petri Lombardi doctrinam fortiter impugnavit Gualterus sextus prior Sancti Victoris Parisiensis quatuor libris nondum editis, qui in bibliotheca Victorina asservantur, in quibus eum annumerat Petro Abaelardo, Petro Pictaviensi et Gilberto Porretano, quos appellat quatuor Franciae Labyrinthos, vehementerque insectatur quod ad Aristotelicam dialecticam fidei altissima mysteria metiantur. Alii Petrum Lombardum plagii insimulant, dicuntque ex libris Sententiarum Petri Abaelardi eum non parum profecisse, et Bandinum quemdam obscuri nominis theologum in quatuor Sententiarum libris, qui Viennae prodierunt anno 1519, pene integrum exscripsisse. Vide Jacobum Thomasium De plagio litterario, a sect. 493 ad 502. In cap. Fraternitatem extra De donationibus in vetusto cod. ms. S. Germani a Pratis Alexander III scribens ad episcopum Parisiensem ait P. (Petrum Lombardum) decessorem ejus graves donationes fecisse in detrimentum ecclesiae canonicis suis inconsultis. Quod spectat ad eos qui volunt Lombardi fratres fuisse Petrum Comestorem, et Gratianum ex adulterio natos, fabulam reprobat S. Antoninus, ex eo quod Lombardus patria fuerit Novariensis, Gratianus decreti compilator Etruscus, et Petrus Comestor Trecensis.
 
 
-[191] {#pl.191.191}
+[191] {#pl.191.191.2}
 Spicil. tom. VIII, pag. 445. Sauval. tom. I, pag. 432.

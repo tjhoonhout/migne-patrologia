@@ -1,17 +1,17 @@
 ---
-id: pl.150.8023
-sigla: pl.150.commentary-on-the-song-of-songs
+id: pl.150.8023.la
+work: pl.150.8023
 title: "Commentary on the Song of Songs"
-work: "Commentary on the Song of Songs"
 creator: "Robertus de Tumbalena"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8023.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Commentary on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Robertus de Tumbalena  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Commentaria in Cantica canticorum
 ROBERTI DE TUMBALENA S. VIGORIS ABBATIS COMMENTARIORUM IN CANTICA CANTICORUM LIBRI DUO.(OUDIN Script. eccles., II, 773.)
@@ -158,5 +157,5 @@ CAPUT PRIMUM.
 22. Vers. 12. Fasciculus myrrhae dilectus meus mihi, inter ubera mea commorabitur. Mortuorum corpora myrrha condiri solent, ne putrescant. Myrrham quippe, etc. Reliqua usque ad finem Commentarii habes ad verbum in Expositione quae sub nomine S. Gregorii Magni inter ejus Opera edita est. Vide Patrologiae tom. LXXIX, col. 471.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Robertus. Ita nomen integrum in ms. Balernensi, cum ms. codex S. Victoris Parisiensis litteram tantum initialem R habeat: unde occasionem errandi habuit Jacobus Hommey, Augustinianus eremita, in Supplemento Patrum, pag. 276, hoc opus Radulfo Fontanellensi abbati, scriptori imaginario, sancto novi Kalendarii, absque duce et consule, ascribens.

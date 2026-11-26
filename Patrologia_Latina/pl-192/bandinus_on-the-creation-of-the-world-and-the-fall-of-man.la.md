@@ -1,17 +1,17 @@
 ---
-id: pl.192.2973
-sigla: pl.192.on-the-creation-of-the-world-and-the-fall-of-man
+id: pl.192.2973.la
+work: pl.192.2973
 title: "On the Creation of the World and the Fall of Man"
-work: "On the Creation of the World and the Fall of Man"
 creator: "Bandinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2973.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # On the Creation of the World and the Fall of Man
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Bandinus  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 De creatione mundi et de lapsu hominis
 MAGISTRI BANDINI DE MUNDI CREATIONE ET HOMINIS LAPSU LIBER QUI EST SENTENTIARUM SECUNDUS.
@@ -600,5 +599,5 @@ An aliquando sit resistendum potestati. Ne autem per hoc videatur, diabolo vel a
 Finis libri de rerum creatione et hominis lapsu, aliisque eo pertinentibus: qui est sententiarum Bandini secundus.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 Confer cum prima distinctione Pet. Lombardi in II. Sentent. Circa finem secundi de generatione et 8 physicorum. In l. I. De doct. Chr. cap. 13. Aug. l. XXII De civitate Dei c. I, et Enchir. cap. 29. Aug. super Genes. l. II. cap. 1. Super Genes. De Gen. ad lit. l. XII, cap. 23. Super Ezech hom. 1. super illud: Vidi quasi spec. Super Genes. in l. I, cap. 2, 3, 4 et 6. Super Genes. l. XXI, c. 19 et 20. Aug., l. XI De Genes. ad lit., c. 23. Super Genes. l. XI, c. 14. L. XI, super Genes., cap. 17. Tom. I, hom. 85, ad lib. Josue. In tractatu De filio prodigo, ad Damasum papam in fine. Lib. I De sum. bon. cap. 12. Contra Maximinum l. III, c. 12. In Enchir. c. 105. De summo bono l. I, c. 12. Super Gen. l. II, c. 17. Lib. III De Trin., c. 7. De Trin. l. III, c. eodem. Lib. III De Trin., c. 1. De Gen. ad lit. l. III, c. 10. Aug., De doct. eccl., c. 33. Super illum locum Act. V: Cur tentavit Satanas cor tuum? Lib. I De coelesti hierarch. Hom. 34, Evang. Hom. 34, super Evangelium Lucae XV. Loco superius citato. Cap. 7, et ad verbum Gr. hom. 34. Super Mattheum ubi supra. Originaliter super Gen. l. V, c. 16. Hier. in epist. ad Eph. c. 3. Lib. IV Dialogorum c. 3, et l. XX Moralium, c. 3. Lib. de Gen. contra Dan. I, c. 7. Super Genes. Ambr. lib. 1 Hexam. c. 9. Super Gen. De Gen. ad lit. I, c. 3-5. Aug. l. I De Gen. ad lit. cap. 11. Super Gen. l. I, cap. 2 et 9. In expositione epistolae ad Hebr. hom. 2, cap. 1. Super Genes. variis locis Damas. l. II, orth. c. 6. Aug. l. II De gen. ad lit. c. 3. In l. De quantitate animae c. 2. De Trin. l. VII, c. 6 in fine. C. 57, secundum translationem, LXX. Super Genes., lib. VII, c. 25 et 27. De Gen., ad lit. lib VI, c. 13. Aug., lib. VIII, De gen. ad lit., c. 3. Ex Aug., lib. De Gen. ad lit. c. 13. Ex Aug., lib. XII, De civitate Dei, c. 26. Super psal. XXXII. Super Gen., lib. VI, c. 19 et 24 Lib. Quaest. veteris et nov. leg., c. 19. Super Gen., lib. VI, cap. 25. Loco sup. citato in quaest. Novi et Vet. Test. De peccat. mer. et remis., 37. Lib. II, cap., 5. Lib. De Gen. ad litteram, II, c. 30. Aug. De Gen. ad litteram, loco prius citato. Lib. II De Gen., c. 42. Psal. LXVIII, super illum locum, Quae non rapui. Aug. tract. 17 super Joan. V, sed et Patrem suum dicebat Deum. Super Genes. lib. II, c. 24. Super Genes. lib. II, c. 35. De summo bono, lib. VI, c. 17. Ad Valentinianum. Ubi supra. In Ench. c. 107. In homilia De filio prodigo ad Damasum. De civitate Dei, lib. XXII, cap. 30. In lib. De fide. II, cap. 3. In Ench., cap. 105. In Ench., cap. 30. August., epistola 106 ad Bonifac. In Ench., c. 106. Super Joannem, tract. 26. Lib. I De praedestinatione sanctorum, c. 2. Aug. super psalmum CXVIII. In Ench. c. 32. Lib. I Retract. Lib. II De lib. arb. c. 18. Epist. 105. Ad Six. presbyterum epist. 105. Tract. 40. Lib. III De doct. Christ., cap. 10. In lib. De duabus animabus, cap. 12. In lib. De lib. arbitrio III cap. 18. Lib. Retr. lib. I c. 9. Aug. in lib. De duabus animabus, c. 12. In I lib. Retr., c. 15. In lib. cont. Adimantum Manichaei disc, c. 26. Eodem lib. cap. 27. Aug., lib. Retract. I, c. 23. In expositione fidei ad Damasum papam, cujus initium: Credimus in Deum. In Ench. c. 10. In quadam homilia super Genes. Ambr. ad Sabinum Ambr. super Psalm. Habentur haec verba in glossa super Exod. XIII: Primogenitum, etc. De natura et gratia. August. super Psal. L: Ecce in iniquitatibus. De verbis Apostoli, sermone 12. Lib. VI contra Jul. c. 7. In lib. I, De baptismate parvulorum. In caput VII ad Rom. Idem Ambr. paulo inferius. In lib. I Retract. c. 15. Lib. De civit. Dei. XIV, cap. 3. De baptismo parvulorum lib. I, cap. 39. De nuptiis et concupisc. lib. I, cap. 25-27. In Ench. cap. 93. Hier. Super Exod. Super Ezech. cap. 18. In ench. cap. 44. Contra Julianum haereticum lib. I. cap. 3. quoad sensum, sed II lib. De nuptiis et concup. cap. 28. In enc. cap. 11 et 12. Contra Faustum Manichaeum lib. XXII. De duabus animabus, cap. 27. (322-323) In lib. De paradiso. Super illum locum psal. LVII: Supercecidit ignis. Super Ezech. ho. 21, circa illud sed et si conversus. Lib. I Retract., cap. 9. Lib. I De praedestinatione sanctorum, cap. 10. In lib. LXXXIII Quaestionum, q. 21, quod in lib. Retract., exponit lib. I, cap. 26. In Ench. cap. 14. Lib. LXXXIII, quaest. 3. In enar. psal. LXVIII. super illum versum, Non est substantia. Super Joan. cap. 1. In Ench. cap. 121. Super illum locum, Scrutans corda. Lib. XV De Trinit., cap. 8. Lib. contra mendacium, cap. 7. Aug. habet in lib. contra mendacium. Lib. Offic. II, cap 30. Super psal. XXXI. De Spiritu et lit. lib. XIV, et lib. Sententiar. pros. cap. 272, denique lib. I Confess., c. 12. Lib. I, De lib. arb., cap. 12; similiter lib. Retract. I, cap. 9. In quaest. super Leviticum. lib III. Quaest. 20, lib. XXXI, Moralium c. 31. Lombardus habet paulo clarius. Lib. II, De Gen. ad lit., c. 3. Sermone 6, De Verbis Domini.

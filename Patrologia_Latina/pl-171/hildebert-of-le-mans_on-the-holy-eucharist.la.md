@@ -1,17 +1,17 @@
 ---
-id: pl.171.5736
-sigla: pl.171.on-the-holy-eucharist
+id: pl.171.5736.la
+work: pl.171.5736
 title: "On the Holy Eucharist"
-work: "On the Holy Eucharist"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5736.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Holy Eucharist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De sacra eucharista
 VEN. HILDEBERTI LIBER DE SACRA EUCHARISTIA.(E ms. Colbertino, num. 6327. Nondum editus. Omnia summaria sunt in ms. minio picta.)
@@ -207,5 +206,5 @@ Praeparet ergo Deo sua pectora quisque fidelis, Fiat ut illius in mundis mansio 
 CONCLUSIO. Quod sacerdos et quisque fidelis capiti suo, quod est Christus, conformari debet, et eum sequi spiritualiter ad coelos. Ergo prius sacrifex quoties haec sacra recenset, Ut se conformet Christo carnis cruce penset, Cum vitiis crucifixa caro prius emoriatur, Vivificata Deo mens surgat, eumque sequatur. Sic bene cum moritur consurgit, ei quoque vivit; Sicque redemptus abit homo quo suus actor abivit.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Pro duodecim. Exod. XXVIII. Coloss. II. Hos versus omnes omnino ms. tribuunt Hildeberto, et hic inveniuntur in hoc ms. Duo iidem qui col. 1193. Exod. XVI. Id est, gloria. Hebr. IV. Forte regemque, ut sequentis carminis fini consonet. Alludit ad ritum sacrifici veteris, in quo hostia cum cauda jubebatur offerri. Offerent de pacificorum hostia sacrificium Domino: adipem, et caudam totam (Levit. III, 9) . Alludit ad victorias Josue, de quibus Psalmista ait: Disperierunt in Endor facti sunt ut stercus terrae (Psal. LXXXII, 11) . Matth. XI. Prov. XXIII. Psal. XXXIII. I Cor. XI. Levit. XVI. Id est in ara. Id est monumento.

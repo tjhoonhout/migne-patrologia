@@ -1,17 +1,17 @@
 ---
-id: pl.035.6852
-sigla: pl.35.admonition-on-questions-on-the-gospels
+id: pl.035.6852.la
+work: pl.035.6852
 title: "Admonition on Questions on the Gospels"
-work: "Admonition on Questions on the Gospels"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 35"
+authority-type: father
+edition: "PL 35"
 columns: "35"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6852.xml)"
 status: current
-anchors: "sigla.reference — {#pl.35.colN}"
+anchors: "migne-column — {#pl.35.colN}"
 ---
 
 # Admonition on Questions on the Gospels
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.35.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 35  
 **Columns**: 35  
-
 [35] {#pl.35.35}
 Admonitio
 ADMONITIO IN PROXIME SUBJECTUM OPUSCULUM.

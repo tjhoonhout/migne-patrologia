@@ -1,17 +1,17 @@
 ---
-id: pl.002.4209
-sigla: pl.2.admonition-on-the-catalogue-of-tertullians-library
+id: pl.002.4209.la
+work: pl.002.4209
 title: "Admonition on the catalogue of Tertullian's library"
-work: "Admonition on the catalogue of Tertullian's library"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4209.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Admonition on the catalogue of Tertullian's library
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: The Editors  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 Monitum
 MONITUM.

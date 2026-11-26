@@ -1,17 +1,17 @@
 ---
-id: pl.070.6607
-sigla: pl.70.epistle
+id: pl.070.6607.la
+work: pl.070.6607
 title: "Epistle"
-work: "Epistle"
 creator: "Scipio Maffeus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6607.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Scipio Maffeus  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 Epistola
 SCIPIO MAFFEIUS NICOLAO COLETIO. S. D.
@@ -93,5 +92,5 @@ Aetas Lucilli facilius constat, cum anno 347 Sardicensi concilio subscripserit. 
 Quod attinet ad nondum agnitos eruendos praesules, mirum quidem videri possit post tot indagines quemquam adhuc latere; multo enim magis peccatum est in intrudendis pluribus, quam in praetermittendis. Duos tamen suggeram. Inter scriptores rerum Brunsvicensium, quos collegit Leibnitius, catalogus exstat eorum qui e Goslariensi canonicorum congregatione ad episcopalem sedem evecti sunt. Vilhelmus in his numeratur praepositus XI, deinde Veronensis episcopus, quem nemo adhuc noverat. Floruit ea congregatio sub Henricis III, IV et V. Inter Dietboldum forte, et Aldegerium, quibus Perettus duos interserit ab Ughello rejectos, Vilhelmus iste collocari possit. Episcopus alter, quem profero, nullis typis nomen dedit unquam; erui siquidem ex ms. libro missali pulcherrimo, inter bibliothecae capitularis vetustissimas, sed laceras, semesas, ac discerptas membranas integro atque incorrupto. In eo magnae hebdomadae recensetur ordo ad benedictionem cerei: Precamur ergo te, Domine, ut nostrum populum, una cum papa nostro, illo et gloriosissimo rege nostro Ottone, nec non et venerabili antistite nostro Volfkango, et caetera. Qua prece Volfangus noster ab oblivionis tenebris emergit, catalogis adjiciendus in posterum. Quo tempore Ecclesiam nostram rexerit investigandum est. Sub Ottone IV aegre crediderim, cum liber altiorem prodat aetatem. Alamannicum quoque nomen et genus superiorem aetatem subindicant, cum a XII ingresso saeculo ex canonica cleri Veronensis electione indigenae ut plurimum prodierint episcopi. Mea vero sententia ex iis, rege nostro Ottone ab an. 983 ad 996 tempus designatur; nam caeteroquin Ottonis nomen sine imperii titulo nequaquam afferretur: at illo temporis intervallo vacavit imperatoria dignitas, et Otto III, corona atque insignibus a Gregorio V nondum acceptis, rex tantum dictus. Eidem spatio temporis Volfangum nostrum assignabimus, quem intrusum fuisse, sunt qui suspicentur: sedisse tamen vetustus et magnificus, quem appellavi, Veronensis Ecclesiae missalis liber evincit. Ecclesiastica ejus saeculi ejusque praecipue periodi historia nostra valde in ancipiti est, quod ipse animadvertit Ughellius. Extricassem, ut sperabam, nisi tabularium capitulare non multis ab hinc annis gravissimas ob causas repente obsignatum fuisset, ac nulli hominum reseratum amplius. Inter Veronenses a nobis hactenus minime recensitos antistites. Nottingus quoque numerandus videbatur, ad quem Rabanus Maurus epistolam dedit de Praedestinatione adversus Gotescalum; Veronensis enim dicitur in ejus epistolae editione a P. Sirmundo procurata: sed virum doctissimum erronea quaedam inscriptio fefellit, nam Brixianae Ecclesiae Nottingum praefuisse constat, quod etiam v. cl. Paulus Galeardus, quem honoris causa nomino, in notis ad Ughellum tom. IV, nuper patefecit. Haec habui, Coleti amicissime, quae de antiquioris aevi praesulibus nostris, ac de nondum detectis proferrem. Cura ut valeas.
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Tomo V nuperae editionis Italiae Sacrae subsequens epistola inserta est, in qua capitulares Veronensis ecclesiae membranae memorantur. Iterum autem hic exhibetur, quod ex manco quodam et inemendato exemplari prior typographus non uno loco fuerit deceptus, ut conferenti patebit.

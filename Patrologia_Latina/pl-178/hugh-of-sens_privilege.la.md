@@ -1,17 +1,17 @@
 ---
-id: pl.178.5927
-sigla: pl.178.privilege
+id: pl.178.5927.la
+work: pl.178.5927
 title: "Privilege"
-work: "Privilege"
 creator: "Hugh of Sens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5927.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Privilege
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Hugh of Sens  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Privilegium
 Heloissa. Paraclitensis abbatissa locum Pomerii ad construendam abbatiam Blesensi comitissae concedit.

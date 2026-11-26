@@ -1,17 +1,17 @@
 ---
-id: pl.051.5986
-sigla: pl.51.list-of-consuls
+id: pl.051.5986.la
+work: pl.051.5986
 title: "List of Consuls"
-work: "List of Consuls"
 creator: "Idatius of Chaves"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5986.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # List of Consuls
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Idatius of Chaves  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Descriptio consulum
 IDATII EPISCOPI DESCRIPTIO CONSULUM EX QUO PRIMUM ORDINATI SUNT. Ex Codice ms. biblothecae collegii Parisiensis soc. Jesu. Annos ab Urbe condita Varronianos ad oram addidit Labbeus.

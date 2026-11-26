@@ -1,17 +1,17 @@
 ---
-id: pl.089.260
-sigla: pl.89.on-the-basilica-built-by-bugge
+id: pl.089.260.la
+work: pl.089.260
 title: "On the Basilica Built by Bugge"
-work: "On the Basilica Built by Bugge"
 creator: "Aldhelm of Sherborne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/260.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # On the Basilica Built by Bugge
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Aldhelm of Sherborne  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 De basilica aedificata a Bugge
 DE BASILICA EDIFICATA A BUGGE FILIA REGIS ANGLIAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.099.6192
-sigla: pl.99.excerpts-from-the-penitential-of-johannes-de-deo
+id: pl.099.6192.la
+work: pl.099.6192
 title: "Excerpts from the Penitential of Johannes de Deo"
-work: "Excerpts from the Penitential of Johannes de Deo"
 creator: "John of Deo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99–1108C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6192.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Excerpts from the Penitential of Johannes de Deo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: John of Deo  
 **Series**: PL 99  
 **Columns**: 99–1108C  
-
 [99] {#pl.99.99}
 Excerpta ex Poenitentiali Joannis de Deo
 EXCERPTA EX POENITENTIALI MAGISTRI JOANNIS DE DEO, DOCTORIS DECRETORUM.

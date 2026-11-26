@@ -1,17 +1,17 @@
 ---
-id: pl.192.5919
-sigla: pl.192.against-the-heretics-of-his-time
+id: pl.192.5919.la
+work: pl.192.5919
 title: "Against the Heretics of His Time"
-work: "Against the Heretics of His Time"
 creator: "Hugh of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192–1298A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5919.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Against the Heretics of His Time
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Hugh of Rouen  
 **Series**: PL 192  
 **Columns**: 192–1298A  
-
 [192] {#pl.192.192}
 Contra haereticos sui temporis
 HUGONIS ROTHOMAGENSIS ARCHIEPISCOPI CONTRA HAERETICOS SUI TEMPORIS SIVE DE ECCLESIA ET EJUS MINISTRIS LIBRI TRES.(Opp. Guiberti Novigentini, Append., p. 690.)
@@ -59,7 +58,7 @@ CAPUT PRIMUM.
 Sol oriens, effuso lumine, toto orbe noctium tenebras expellit. Sole clarior sana doctrina passim exposita haeresim destruit. Sana doctrina profitetur et praedicat, quia Creator omnium Deus omnipotens et solus est Pater, et Filius, et Spiritus sanctus, Trinitas inconfusa, Deitas indivisa. Veritas haec sublimis, et praecelsa transgreditur universa. Non eam temporalis intelligentia, non ratio capit humana; excedit omnem tam angelicae quam et humanae mentis altitudinem: hoc Psalmista testatur, dicens: Accedet homo ad cor altum, et exaltabitur Deus (Psal. LXIII, 7) ; et alibi: Ascendit, inquit, super Cherubim et volavit, volavit super pennas ventorum (Psal. XVII, 11) , id est, super excellentiam alta quaerentium. Invisibilis est Deus soli sibi cognitus: nescit eum penitus ulla creatura, nisi ea, quam sapientia Dei Patris, ut scire valeat gratanter illustrat. Audi Evangelistam: Deum, ait, nemo vidit unquam (Joan. I, 18) . Dicimus ergo, Joannes unde scire potuit quod evangelizavit: In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum (Joan. I, 1) , si nemo unquam vidit Deum? Inde mox respondit, et ait: Unigenitus Filius, qui est in sinu Patris, ipse enarravit. Ipso igitur enarrante potuit dicere Deum apud Deum, apud Patrem Filium, qui dedit potestatem filios Dei fieri, his qui credunt in nomine ejus (Joan. I, 12) . Veritas quoque dicit: Nemo novit Filium, nisi Pater; et nemo novit Patrem, nisi Filius, et cui voluit Filius revelare (Matth. XI, 27) . Revelavit ei qui dixit: Audiam quid loquatur in me Dominus Deus (Psal. LXXXIV, 9) : et Apostolo dicenti: An experimentum quaeritis ejus qui in me loquitur Christus? (II Cor. XIII, 3.) Revelatum est et Moysi in monte Sinai, de creatione mundi sub aeterni trigona forma senarii, de requie Domini omnibus completis in die septima, sine mane, et absque vespera; de lege, et mandatis, de tabernaculo foederis, de ritu sacrorum, et caeremoniis, quorum omnium exemplar in monte perspexit. Revelata sunt etiam patribus et prophetis quam multa de consilio, de misericordia, de judicio Dei; sed ista prosequi non est de instanti: revelat et seipsum nobis Filius, qui ait: Exivi a Patre, et veni in mundum, iterum relinquo mundum, et vado ad Patrem (Joan. XVI, 28) . Judaeis quoque dixit: Est Pater meus qui glorificat me, quem vos dicitis, quia Deus vester est (Joan. VIII, 58) . Ad hoc consequenter alias intulit: Creditis in Deum, et in me credite (Joan. XIV, 1) . Hoc si quidem non sequeretur, nisi Christus esset Deus.
 
 
-[1258A] {#pl.192.1258a}
+[1258A] {#pl.192.1258a.2}
 Adora igitur Patrem, adora Filium, adora pariter utrumque Deum unum. Alius quidem est Pater, alius Filius, non alius Deus Pater, alius Deus Filius. Diversae sunt personae Pater et Filius, non autem duo sunt dii sed unus. Audi, inquit, Israel Deus tuus. Deus unus est (Deut. VI, 4) . Huic Veritas attestatur: Ego, inquit, et Pater unum sumus (Joan. X, 30) . Sumus dicit, qui alia est persona Patris, alia Filii. Unum dicit, quia una et eadem est essentia Patris et Filii. Spiritus quoque sanctus ipse est Patris et Filii unus ex Patre et Filio, tertia persona, non tertius Deus. Verbo, inquit, Domini coeli firmati sunt; et Spiritu oris ejus omnis virtus eorum (Psal. XXXII, 6) . Et: Tres sunt qui testimonium dant in coelo, Pater, Verbum, et Spiritus sanctus, et hi tres unum sunt (I Joan. V, 6, 7) . Sunt dixit, quia tres personae, unum pro inseparabili divinitate. Spiritus iste sanctus, Spiritus est Patris in Evangelio: Non enim vos estis qui loquimini; sed Spiritus Patris vestri qui loquitur in vobis (Matth. X, 10) . Et Joannes apostolus ait: In Deo manemus, et ipse in nobis, quia de Spiritu suo dedit nobis; et nos vidimus et testificamur quoniam Pater misit Filium suum Salvatorem mundi (I Joan. IV, 13) . Spiritus iste sanctus sicut est Patris, ita est et Filii. Super hoc idem Filius ita dicit: De meo accipiet, et annuntiabit vobis. Omnia quaecunque habet Pater mea sunt, propterea dixi, quia de meo accipiet, et annuntiabit vobis (I Joan. XVI, 14) .
 
 

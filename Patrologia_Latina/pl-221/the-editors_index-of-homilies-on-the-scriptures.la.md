@@ -1,25 +1,24 @@
 ---
-id: pl.221.4118
-sigla: pl.221.index-of-homilies-on-the-scriptures
+id: pl.221.4118.la
+work: pl.221.4118
 title: "Index of homilies on the Scriptures"
-work: "Index of homilies on the Scriptures"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0042"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–42"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4118.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of homilies on the Scriptures
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0042  
-
+**Columns**: 221–42  
 [221] {#pl.221.221}
 Index homiliarum de Scripturis
 CXC. INDEX HOMILIARUM OMNIUM DE SCRIPTURIS, QUAE EXSTANT IN PATROLOGIA, JUXTA LIBRORUM SACRORUM ORDINEM CANONICUM DISPOSITUS.
@@ -32,14 +31,14 @@ Josue. cap. XX, vers. 1, Godefrid., CLXXIII, 1073 .
 Judic. cap. XVII, vers. 1, ibid., 1077.-- XXII, 7 , ibid., 1081 .
 
 
-[0040] {#pl.221.0040}
+[40] {#pl.221.40}
 III Reg. cap. XX, vers. 37, ibid., 1097.
 Tob. cap. IV, vers. 7, S. Laurent., LXVI, 105 ;--VI, 2, Godefrid., CLXXIV, 1101 .
 Psal., XXVIII, vers. 1, S. Petr. Chrysol., LII, 214 .--XL, 2, ibid., 231 .--LX, 9, ibid., 702 --LXXXVII, 2, ibid., 266 .--XCIX, 1, ibid., 206 .-- CXV, 15 , ibid., 838 , 741 , 744 .--CXXXII, 1, Ernaldus, CLXXXIX, 1569 .--CXXXII, 2, ibid., 1572.--CXXXII, 3, ibid., 1576.--CXXXII, 4, ibid., 1578, 1583.
 Prov. cap. III, vers. 11. S. Petrus Chrysol., LII, 691 .-- XXX, 15 , Godefrid., CLXXIV, 1104 .-- XXX, 18 , ibid., 1106.-- XXX, 21 , ibid., 1108.
 
 
-[0041] {#pl.221.0041}
+[41] {#pl.221.41}
 Sap. cap. I, vers. 11, S. Petr. Chrysolog., LII, 709 .-- VII, 30 . Guibertus, CLXXXIV, 1031.
 Eccli. cap. I, vers. 1, Godefrid., CLXXIV, 1110 .--XXIV, 11, S. Anselm., CLVIII, 585.--XXVIII, 16, S. Petr. Chrysolog., LII, 706 .
 Isa. cap. VI, vers. 1, Godefridus, CLXXIV, 1113 ; S. Hierosolymus, XXIV, 901 .-- VII, 12 , S. Hieronymus, XXIV, 906 .
@@ -69,7 +68,7 @@ Cap. XXVI, vers. 41, S. Petrus Chrysolog., LII, 275 .
 Cap. XXVII, vers. 52, Petr. Venerab., CLXXXIX, 973 .
 
 
-[0042] {#pl.221.0042}
+[42] {#pl.221.42}
 Cap. XXVIII, vers. 1, S. Petrus Chrysolog., LII, 408 , 417 , 422 , 429.--5, ibid., 411 , 414 , 424 , 436 .
 Marc. Cap. III, vers. 13, Calixtus II papa, CLXIII, 1375 .
 Cap V, vers. 3, Petrus Chrysol., LII, 243 .

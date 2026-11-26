@@ -1,17 +1,17 @@
 ---
-id: pl.185.2521
-sigla: pl.185.documents-on-a-journey
+id: pl.185.2521.la
+work: pl.185.2521
 title: "Documents on a Journey"
-work: "Documents on a Journey"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2521.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Documents on a Journey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Various authors  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Documents sur un voyage
 DOCUMENTS SUR UN VOYAGE DE S. BERNARD EN FLANDRES, ET SUR LE CULTE DE NOTRE-DAME D' AFFLIGHEM, Recueillis par le R. P. Dom PITRA, de l' ordre de Saint-Benoît.
@@ -270,5 +269,5 @@ Il nous resterait, après Notre-Dame, à décrire Saint-Pierre d' Afflighem, à 
 Ce complément de notre travail était presqu' achevé: d' autres soins nous appellent ailleurs, et déjà peut-être l' attention de nos lecteurs est loin de nous. Qui peut, à l' heure du monde où nous sommes, penser à la veille ou au lendemain? Viennent des jours plus reposés, quelques heures sereines: nous retrouverons l' abbaye ducale, la congrégation nous retrouverons l' abbaye ducale, la congrégation belge, et son heureuse devise: FELIX CONCORDIA. D' ici là, nous fiant à la garde de Dieu et de la bonne Vierge, qu' il nous souvienne de Notre-Dame d' Afflighem. Virginis matris statua haec, Mariae Voce, Bernardo retulit salutem. Hanc quoque, aeternae cupidus salutis, Saepe saluta.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Voir Revue catholique de l' université de Louvain, ann. 1848, t. III, p. 400 et 457. La dissertation qui précède les documents que nous publions, est reproduite dans la forme qu' elle a dû prendre pour s' accommoder aux lecteurs ordinaires des ouvrages périodiques. Ignace-Bernard-Marie d' Haens, né en 1771, à Termonde, fit profession, sous le nom de Vérémond, le 23 juin 1793, en l' abbaye d' Afflighem, releva son Ordre en Belgique en 1838, et mourut au monastêre de Termonde, au milieu des bénédictins d' Afflighem, le 26 août 1846. Il faut lire 1146, comme nous espérons l' établir. Voir ci-après les Pièces justificatives, n' XXIX. Voir au 20 aout. La note est à peine loyale: pour une série de faits qui y sont pêle-mêle réprouvés, on cite, entr' autres garants, Mabillon, lequel, ni aux endroits assignés, ni à d' autres que nous avons cherchés, n' a rien dit contre la tradition d' Afflighem. Nous sommes heureux d' aiouter que, grâce à M. l' abbé de Ram, qui a bien voulu accueillir nos observations, cette note, dans la dernière réimpression belge des Vies des Saints, n' a point reparu sans un sévère correctif. Voir Pièces justificatives, no XXVIII. Ibid., no XXVI. M. le comte de Montalembert, qui prépare un monument historique à saint Bernard, a cru devoir nous écrire qu' il partageait notre opinion et qu' il en verrait avec plaisir la démonstration développée et publiée. Nous pouvons ajouter que les nouveaux Bollandistes nous ont exprimé les mêmes sympathies. C' est encore à l' obligeance de M. van der Meersch que l' on doit un fac simile de cette pièce, placé au commencement de ce volume. Il est fâcheux que la gravure en bois n' ait pas pu reproduire plus exactement ce précieux monument. Hugo Annales Praemonstrat. t. II, p. 227. in appendic.; Van Gestel, Historia arch. Mechliniensis, t. II, p. 317; Foppens, Miraei opp. diplomat. t. IV; De Smet, Chroniques belges inédit., t. IV, p. 751; De Saint-Génois, Notice sur le dépôt des archives de la Flandre orientale, au Messager des arts et sciences de Gand. Voir au fac simile la topographie de ces églises. Voir Piéces justific., no IX. Ou Dronghene, de l' ordre des Prémontrés, près de Gand. V. Patrol. t. CLXXXII, col. 65. Voir Pièces justificatives, no V. V. l' Hist. d' Anchin, par M. le Dr Lescalier. D' Achery. Spicil. t. II, p. 924, n. 112. Eodem tempore, dit le chroniqueur, qui peu auparavant a nommé la 24e année de Simon de Noyon, élu en 1122. Voir Pièces justificativ., nos XIV et XV Nous nous sommes strictement borné à ce qui convenait à notre sujet dans l' examen de cette charte, et bien que nous ayons pu paraître minufieux, nous sommes loin d' avoir épuisé cette intéressante étude. Nous aurions pu nous arrêter à cette forme chirographaire, aussi commune dans les chancelleries du Nord des Gaules qu' elle est rare ailleurs. La topographie de cette charte, l' importance des lieux contestés, le patronage de saint Amand et de saint Nicolas mis en cause, la reprise de la discussion, les nouvelles plaidoiries portées au tribunal du Métropolitain et du Souverain-Pontife, enfin une dernière sentence en 1180, que l' abbé de Prémontré prononce ab irato et pour en finir par un coup d' autorité, auraient mérité au moins une mention moins sèche que cette note. Il y aurait eu plus de choses à dire sur les compagnons de saint Bernard qui figurent dans cette charte; sur Baudouin de Chatillon qui y porte encore le titre d' abbé, et qui se retrouve en Allemagne; sur Gaufroi, humble moine et qui deviendra un personnage considérable par ses écrits et par ses importantes fonctions. Enfin sans intempérance d' érudition, ce premier sceau de saint Bernard prêtait à une glose attrayante. Contre l' usage général, ni la figure de l' abbé, ni le nom de saint Bernard ne s' y lisent. La main qui porte la crosse, se meut d' un nuage, et exprime énergiquement l' investiture divine et les premiers mots de la charte: Ego Bernardus, DEI GRATIA. Nous ne pouvons nous empêcher de signaler une ressemblance très frappante entre la crosse figurée dans ce sceau, et le pavillon conservé par les Bénédictins d' Afflighem. En considérant le second sceau de saint Bernard, retrouvé à Rouen, et relisant une lettre adressée à l' Institut de France, à ce sujet, nous avons failli nous égayer de l' embarras du docte correspondant qui voyant saint Berrnard, comme dans tous les sceaux des abbés depuis six à sept cents ans, tenir le livre de la Règle, se demande si cet objet ne serait pas un sablier mythologique, ou plus probablement une porte d' église avec chapiteaux, colonnettes, et double-venteau! --Que serait-ce, si allant aux conjectures nous avions examiné jusqu' à quel point cette charte ne serait pas un autographe de saint Bernard? Nous avons été frappé de la ressemblance de cette écriture avec une petite bandelette de parchemin, déposée parmi les ossements de saint Bernard, que l' on a soupçonnée être un autographe du grand abbé de Clairvaux. Nous voudrions au moins que ces notes indicatives et ces courtes études donnassent assez de prix à cette charte, à ce sceau vénérable pour qu' on leur décernât, au nom de l' autorité ecclésiastique, une place plus convenable non-seulement dans un hôtel d' archives, mais bien plutôt dans une église et au trésor d' une cathédrale.

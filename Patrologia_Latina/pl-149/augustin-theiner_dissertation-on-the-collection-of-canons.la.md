@@ -1,110 +1,109 @@
 ---
-id: pl.149.8525
-sigla: pl.149.dissertation-on-the-collection-of-canons
+id: pl.149.8525.la
+work: pl.149.8525
 title: "Dissertation on the Collection of Canons"
-work: "Dissertation on the Collection of Canons"
 creator: "Augustin Theiner"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
-columns: "149–0554D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 149"
+columns: "149–554D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8525.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Dissertation on the Collection of Canons
 
 **Author**: Augustin Theiner  
 **Series**: PL 149  
-**Columns**: 149–0554D  
-
+**Columns**: 149–554D  
 [149] {#pl.149.149}
 Dissertatio de canonum collectione
 APPENDIX PRIMA. DE SANCTI ANSELMI LUCENSIS CANONUM COLLECTIONE DISSERTATIO(Augustinus THEINERUS, Disquisitiones criticae, pag. 563.)
 Omnium quotquot Gratianum praecesserunt canonum collectorum tum sanctissimus tum doctissimus fuit S. Anselmus Lucensis. Ab Anselmo episcopo quondam Lucensi, qui sub nomine Alexandri II an. 1051 ad summum Ecclesiae principatum evectus est, anno 1075 episcopus Lucensis designatus, et a S. Gregorio VII Alexandri successore rite consecratus fuit 1 .
 
 
-[0535C] {#pl.149.0535c}
+[535C] {#pl.149.535c}
 Ob eximiam qua praeditus fuit sanctitatem, a Mathilde celeberrima Etruriae comitissa electus, ut ipsi a confessionibus esset, S. Gregorium septimum tum opere tum scriptis, uti narrat Paulus Bernriedensis 2 , ordinis S. Benedicti monachus in Bavaria, et S. Anselmi coaevus, strenue defendit, atque ipsius causa aerumnas et persecutiones animo prorsus intrepido sustinuit. S. Anselmus Ecclesiae et ordinis S. Benedicti, cujus alumnus fuit, immortale ornamentum, Mantuae XV Kalend. April. an. 1086 exsul diem supremum obiit.
 
 
-[0536C] {#pl.149.0536c}
+[536C] {#pl.149.536c}
 Varia S. Anselmus in Ecclesiae illiusque summi hierarchae Gregorii VII defensionem opera conscripsit, quorum aliqua typis edita sunt, alia, ut ipse S. episcopi poenitentiarius ac biographus jam adnotat 3 , memoria retinentur, et, ut suspicari licet, in bibliothecis latent. Principem vero inter ipsius opera locum sine dubio celeberrima canonum Collectio obtinet, quam, adhortante atque suadente Gregorio VII, adornasse vero simillimum est. Id enim operis epigraphe demonstrare videtur, quam inclytae Barberiniorum bibliothecae codex ante medium saeculum decimum tertium exaratus exhibet, quaeque ita se habet: Incipit authentica et compendiosa Collectio regularum et sententiarum SS. Patrum et auctorabilium conciliorum, facta tempore Gregorii sanctissimi papae a B. Anselmo Lucensi ejus diligenti imitatore et discipulo, cujus jussione et praecepto desideranter consummavit hoc opus. Eamdem inscriptionem habent codex Vaticanus num. 3531 chartaceus, nec non duo Parisienses, Bibliothecae Regiae alter, bibliothecae vero celeberrimi Maurinorum monasterii S. Germani a Pratis alter, qui tamen omnes nonnisi praelaudati codicis apographa sunt.
 
 
-[0537B] {#pl.149.0537b}
+[537B] {#pl.149.537b}
 Quanquam vero haec inscriptio non ab ipso S Anselmo operi suc apposita videatur, nihil tamen ex eo deduci potest quod nostram sententiam evertat, cum eadem plane manu qua ipse codex exaratus est, conscripta sit, ac proinde tanquam cujusdam S. Anselmi coaevi testimonium considerari possit. Accedit quod codex iste Barberinius Lucae exaratus esse videatur. In ejus enim exordio tum charta manumissionis, tum littera, quam dicere solemus formata, in ecclesiae Lucensis usum conscriptae exstant Celeberrimus Dom. Mansius, archiepiscopus quondam Lucensis, et doctissimus sacrorum corciliorum editor hanc manumissionis chartam ex nostro codice exscripsit et typis pervulgavit 4 .
 
 
-[0537C] {#pl.149.0537c}
+[537C] {#pl.149.537c}
 Caeterum idem codex versus quosdam in S. Anselmi opus exhibet, qui eumdem ac inscriptio auctorem habere videntur, quosque hic apponere lubet. In Trinitatis nomine Sanctae et individuae Incipit hinc feliciter Istius libri series; Quem scilicet ex Italia Anselmus, quique pontifex Lucanae fuit Ecclesiae, Vir prudens ac catholicus, In Christi fide fervidus, Carpsit ex toto canonum Et Patrum sanctorum corpore.
 
 
-[0538A] {#pl.149.0538a}
+[538A] {#pl.149.538a}
 Anselmiani operis codices quod attinet, maxime inter se varii sunt. De qua re consule ea quae doctissimi fratres Ballerinii disserunt 5 . Codices nimirum in multis locis interpolati sunt, iisque documenta plurima inserta conspiciuntur, quae Anselmo tum priora, tum posteriora sunt.
 Inter ea quae posteriora sunt, synodi Placentinae an. 1109 habitae capitula, necnon summorum pontificum Urbani II, Calixti II, Paschalis II, imo et Innocentii II epsitolae quaedam decretales habentur. Unde factum esse putamus ut nonnulli hanc collectionem S. Anselmo Lucensi tribuendam esse negaverint, quorum vana argumenta a fratribus Balleriniis docte et scite explosa sunt, ad quos proinde benignos lectores remittimus, cum nos in hac nostra dissertatione, quam De S. Anselmi canonum Collectione inscripsimus, ea tantummodo daturi simus quae virorum illorum sagacitatem effugerant, vel quae Anselmiani operis naturam atque indolem melius declarare possunt.
 
 
-[0538B] {#pl.149.0538b}
+[538B] {#pl.149.538b}
 Caeterum documenta illa, quae, uti diximus, Anselmianae Collectioni adjecta sunt, in singulorum librorum fine passim addita conspiciuntur. Ita ad libri septimi calcem, in codice bibliothecae Barberinianae, Innocentii II decretales habentur, quas celeberrimus Sartius typis edidit 6 . Nos hic dabimus aliam ejusdem Innocentii II epistolam ad libri decimi calcem in codice Vaticano num. 1364, fol. 255, ascriptam. Idem codex in fine libri sexti alteram Urbani II epistolam dilecto filio Lucio praeposito ecclesiae S. Juventii apud Ticinum directam habet, quam Mansius publici juris fecit 7 . Gratianus eamdem Urbani P. epistolam integram fere Decreto suo C. 1, q. 3, c. 8, inseruit.
 
 
-[0538C] {#pl.149.0538c}
+[538C] {#pl.149.538c}
 Plurima vero ex istis documentis, sive Anselmo priora sive posteriora, quae in Anselmianae Colleectionis codicibus reperiuntur, in illis etiam collectionibus exstant quae ex Anselmi Collectione decerptae sunt 8 . Quod prae caeteris ex Collectione quam Bonizo Sutrinus episcopus, et S. Anselmi coaevus, paulo post anno 1089 composuit et Decretale seu syntagma decretorum ecclesiasticorum inscripsit, dein ex illis quas Gregorius presbyter et Deusdedit 9 adornarunt, nec non ex Anselmianis excerptis, Vindobonensi nempe et Cassinensi, ac denique ex amplissima illa et a nobis saepius laudata canonum Collectione apparet, quae olim in celeberrima societatis Jesu bibliotheca Parisiis exstabat, nunc vero Berolini in clarissimi Savignii bibliotheca asservatur. Hinc facillime fieri potuit ut ejusmodi documenta ex istis collectionibus, quae omnes cum Anselmiano opere maximam similitudinem habent, desumerentur, atque codicibus in quibus Anselmi Collectio describebatur, adjungerentur.
 
 
-[0539B] {#pl.149.0539b}
+[539B] {#pl.149.539b}
 Sed jam de codicibus mss. Anselmianis nonnulla dicenda esse videntur. Nos in elaborandis nostris in Anselmi et Gratiani opera disquisitionibus tum Vaticanos tum Parisienses codices inspeximus. Codices Parisienses parum aut nihil ad rem facere possunt, quippe qui omnes recentiores, et, prout jam superius adnotavimus, ex codicibus Romanis, Barberiniano scilicet et Vaticano num. 4993, paucis solummodo, quae alii Anselmiani codices forsitan Vaticani suppeditarunt, adjectis, exscripti sunt. Codex Vaticanus modo citatus, chartaceus atque nullius pretii, jussu sacrae cengregationis de emendatione Decreti Gratiani conscriptus est. Librarius omnes operis Anselmiani codices Vaticanos ad suum codicem exarandum adhibuisse, atque capitula quae unus prae aliis plura exhibet, in suum codicem recepisse videtur. Hujusmodi codice correctores Romani prae caeteris usi sunt, unde factum credimus quod plurima capita quae tanquam ex Anselmi Collectione a Gratiano mutuata afferunt, in genuinis illius operis codicibus minime inveniantur.
 
 
-[0539C] {#pl.149.0539c}
+[539C] {#pl.149.539c}
 Codex Barberinianus, qui Vaticano mox laudato simillimus est, septem priores tantummodo Collectionis libros complectitur, ac parum aut fere nihil rei criticae adjumento esse poterit ex eo quod nimis interpolatus sit. Doctissimus Sartius, ordinis Camaldulensis decus, quem de juris civilis et canonici antecessorum historia optime meritum esse constat, operi quod De claris archigymnasii Bononiensis professoribus publici juris fecit, accuratam ac diligentem ejusdem codicis illustrationem inseruit 10 .
 
 
-[0539D] {#pl.149.0539d}
+[539D] {#pl.149.539d}
 Restat ut de aliis duobus codicibus Vaticanis, n. 1363 et 1364 signatis, pauca dicamus. Posterior mancus est, et libro undecimo caret. Uterque membranaceus ac elegantissimus, medio, uti videtur, saeculo duodecimo conscriptus est. Codex vero num. 1364 longe praestantior, et mira diligentia exaratus. Nos etsi hisce duobus codicibus prae caeteris usi simus, nequaquam tamen reliquos adire negleximus, in iis praesertim quae ad restituendam capitulorum seriem, quam in omnibus fere Anselmiani operis codicibus turbatam esse deprehendimus, aliquid inservire posse videbantur.
 
 
-[0540A] {#pl.149.0540a}
+[540A] {#pl.149.540a}
 Anselmus opus suum in tredecim libros divisit, quorum singuli, prout rerum tractandarum argumentum expostularet, tum majorem, tum minorem capitulorum numerum complectuntur. Juvat librorum rubricas una cum capitulorum numero ex Balleriniorum opere hic apponere: Lib. I. De primatu et excellentia Romanae Ecclesiae. Alias, De potestate et primatu apostolicae sedis. C. 90, al. 91, vel 94. II. De libertate appellationis. Alias, De primatu Romanae Ecclesiae et libertate appellationis. C. 78, al. 81, vel 82. III. De ordine accusandi, testificandi et judicandi. C. 117, al. 124, vel 127, vel 131. IV. De privilegiorum auctoritate. C. 55, vel 56, aut 57 V. De ordinationibus ecclesiarum, et de omni jure ac statu illarum. Alias, De ordinatione et jure ac statu ecclesiarum. C. 71, al. 83, vel 93. VI. De electione, et ordinatione ac de omni potestate sive statu episcoporum. C. 201, al. 203, vel 207. VII. De vita et ordinatione clericorum. Alias, De vita et ordinatione presbyterorum, diaconorum et reliquorum ordinum. C. 207, vel 209, aut 213. VIII. De lapsis. C. 39. IX. De sacramentis. C. 74, al. 69. X. De conjugiis. C. 63, al. 68, vel 70, aut 76. XI. De poenitentia. C. 174, al. 179. XII. De excommunicatione. C. 75. XIII. De vindicta et persecutione justa. C. 28, al. 29, vel 34.
 
 
-[0540C] {#pl.149.0540c}
+[540C] {#pl.149.540c}
 Ad methodum quod spectat quam Anselmus in suo opere compilando adhibuit, illum ab antecessorum vestigiis minime recessisse deprehendimus. Summorum pontificum decretales litteras modo integras, modo in partes discerptas compilationi inseruit, in quibus recipiendis potius Burchardi Wormatiensis Decretum, quam aliam illam Anselmo dedicatam Collectionem adhibuisse dicendus est.
 
 
-[0540D] {#pl.149.0540d}
+[540D] {#pl.149.540d}
 Minime necessarium ducimus ut modum fusius explicemus quo Anselmus Burchardi Decreto usus est, cum hoc a viris doctissimis Antonio Augustino et Stephano Baluzio satis superque demonstratum fuerit. Illud unum praetermittere non possumus, quod Burchardiana capitula in septem prioribus Anselmi libris raro admodum occurrant, in reliquis vero ejusdem libris Burchardi Decretum saepissime adhibitum fuerit. Ad priores nempe illos libros compilandos Anselmus Collectionem Anselmo dedicatam adiit 11 , eaque eodem modo usus est quo hoc ab aliis canonum collectoribus factum esse jam saepius animadvertimus.
 
 
-[0541A] {#pl.149.0541a}
+[541A] {#pl.149.541a}
 Verum praeter ea decretalium pontificiarum documenta quae Anselmus tum ex Burchardi Decreto, tum ex Collectione Anselmo dedicata excerpsit, alia quaedam summorum praesulum decreta in Anselmi Lucensis opere inveniuntur, quae ex ipsis archivii Romani scriniis desumpta esse videntur. Huc referenda censemus excerpta nonnulla inscripta ex Libro pontificum Romanorum, quae res mere historicas exhibent, atque a rebus quae Anastasius Bibliothecarius in opere quod vulgo sub eodem Libri pontificum titulo notum est, narrat, in multis differunt 12 . Frequenter etiam loca quaedam ex Libro diurno Romanorum pontificum 13 , nec non ex Ordine Romano 14 desumpta occurrunt, quorum alia genuinam documentorum inscriptionem prae se ferunt, alia ejus generis monumenta quamplurima continent, quae ad veterem Ecclesiae disciplinam illustrandam maximi momenti sunt. Sic, ut unum tantum exemplum proferamus, habetur in libri sexti capite 49 celeberrima Joannis P. VIII constitutio de jure cardinalium, quam Mansius in sua conciliorum Collectione typis mandavit 15 .
 
 
-[0541C] {#pl.149.0541c}
+[541C] {#pl.149.541c}
 Nullae, uti jam adnotavimus, RR. PP. decretales in genuina S. Anselmi collectione deprehenduntur, quae decretalibus a S. Gregorio VII editis recentiores sint; ejusdem vero pontificis canones, in conciliis Romanis editi, collectioni inserti sunt. Caeterum decretales litterae ab Anselmo adductae non raro ampliores accuratioresque inscriptiones apud ipsum quam apud alios canonum collectores habent; subscriptiones quoque saepissime illis additae sunt 16 ; quin imo Anselmus eas aliquando in iis etiam decretalibus litteris affert, in quibus in ipsis decretalium regestis desiderantur. Sic e. gr. libri decimi caput sextum Gregorii Magni ad Velocem magistrum militum 17 datam litteram exhibet una cum subscriptione: Data die V Kalend. Octobris, indictione decima, quae subscriptio, adnotantibus doctissimis Operum S. Gregorii editoribus Maurinis, nonnisi in uno eoque vetustissimo codice Colbertino Parisiensi, nec non in S. Gregorii epistolarum collectione quam Paulus diaconus adornaverat, invenitur. Gratianus c. 23, q. 8, c. 17, epistolam hanc fere integram, rejecta solummodo inscriptione, ab Anselmo mutuatus est. Pseudo-Ivo nonnisi exiguum ejusdem epistolae fragmentum operi suo (p. X, c. 70) inseruit.
 
 
-[0542B] {#pl.149.0542b}
+[542B] {#pl.149.542b}
 Quod sacros conciliorum, praecipue Graecorum, canones spectat, eos Anselmus fere omnes ex Dionysii Exigui collectione mutuatus est. Tamen etiam alias Graecorum canonum versiones, tum eam quam genuina Ecclesiae Hispanae canonum Collectio, nuper, anno nempe 1821, regiae Matritensium academiae curis et impensis edita, exhibet, tum eam quae huic proxime accedit atque a Pseudo-Isidoro in suam collectionem recepta est. Saepius etiam unius ejusdemque canonis duplicem versionem affert, Isidorianam scilicet et Dionysianam. Paulo frequentior alia demum Graecorum canonum versio in Anselmiano opere occurrit, quae tum a modo relatis, tum ab illa quam in vetustis Italicis Collectionibus deprehendimus, ideoque priscam versionem Italam nuncupamus, quam maxime recedit.
 
 
-[0543A] {#pl.149.0543a}
+[543A] {#pl.149.543a}
 Verum, ut hujusce versionis indoles melius pateat, nonnullorum canonum tum textum Graecum, tum illam eorum versionem hic apponendam esse censuimus, quam priscam Italam vocamus, quamque fratres Ballerinii ex vetustis Italiae membranis primi sedulo studio collegerunt 18 , et celeberrimus dein Mansius amplissimae suae conciliorum Collectioni inseruit 19 . Animadvertendum interim est Gratianum, qui Anselmi opus fere totum in suum Decretum recepit, hanc illi propriam versionem penitus neglexisse, qua de causa rei criticae studiosos haec nostra specimina grato animo suscepturos esse confidimus.
 
 ### LIB. XI, CAP. 36, ex concilio Ancyrano, cap. 20.
 
 
-[0543B] {#pl.149.0543b}
+[543B] {#pl.149.543b}
 LIB. XI, CAP. 36, ex concilio Ancyrano, cap. 20.
 « Mulieres quae fornicantur et partus suos necant, et illae quae ex utero suo conceptos excutiunt, antiqua definitio usque ad exitum vitae eas ab Ecclesia removet. Nunc vero humanius definitum est: decem annos poeniteant. »
 Collectio codicis Saviniani, lib. X, cap. 32, priora hujus canonis verba paulo aliter habet: Antiqui Patres constituerunt usque ad exitum vitae.
 Prisca versio Itala.
 
 
-[0543C] {#pl.149.0543c}
+[543C] {#pl.149.543c}
 « Quae erunt fornicatae, et interficiunt natos, et festinant abortivum facere, primum constitutum usque ad exitum vetuit, et hoc definito humaniore aliquid consequantur, constituimus eas decennio tempore, secundum gradus qui sunt constituti. »
 Apud Ballerinios loc. cit, pag. 488, et Mansium, tom. VI, pag. 119.
 Textus Graecus hujus canonis audit:
@@ -114,17 +113,17 @@ Apud Mansium t. II, pag. 520.
 ### LIB. VI, CAP. 141, ex conc. Chalced, cap. 26.--Ut omnis Ecclesia habens episcopum, habeat aeconomum.
 
 
-[0543D] {#pl.149.0543d}
+[543D] {#pl.149.543d}
 LIB. VI, CAP. 141, ex conc. Chalced, cap. 26.--Ut omnis Ecclesia habens episcopum, habeat aeconomum.
 « Quoniam, ut in quibusdam ecclesiis reperimus, sine oeconomis res ecclesiasticas tractant episcopi, placuit omnino ut omnis ecclesia habens episcopum etiam oeconomum habere de proprio clero [debeat, qui res ecclesiasticas dispenset cum consensu episcopi sui; ne, cum dispensatio sine testimonio fuerit, res ecclesiasticae dispensae sint ad contumeliam pontifici irrogandam. Si vero hoc non fecerint, reos eos sanctis subjacere canonibus judicamus. »
 
 
-[0544A] {#pl.149.0544a}
+[544A] {#pl.149.544a}
 Versio prisca.
 « Quoniam in quibusdam Ecclesiis, sicut reperimus, sine oeconomis res ecclesiastica tractatur, placuit omnem Ecclesiam episcopum habentem oeconomum habere de suo clero dispensantem ecclesiasticas res cum voluntate sui episcopi, ut ne sine testimonio sit dispensatio ecclesiae, et ex hoc dispergantur ejusdem ecclesiae res, et detractio infligatur sacerdotum (sacerdotio). Si vero hoc non fecerit, subjacere eum sacris canonibus. »
 
 
-[0544B] {#pl.149.0544b}
+[544B] {#pl.149.544b}
 Apud Ballerinios, pag. 622; Mansium, pag. 1230.
 Textus Graecus hujus canonis.
 Ἐπειδὴ δὲ ἔν τισιν ἐκκλησίαις, ὡς περιηχήθημεν, διχα οἰκονόμων οἱ ἐπίσκοποι τὰ ἐκκλησιαστικὰ χειρίζουσι πράγματα· ἔδοξε πᾶσαν ἐκκλησίαν ἐπίσκοπον ἔχουσαν, καὶ οἰκονόμον ἔχειν ἐκ τοῦ ἰδίου κλήρου, οἰκονομοῦντα τὰ ἐκκλησιαστικὰ κατὰ γνώμην τοῦ ἰδίου ἐπισκόπου ὥστε μὴ ἀμάρτυρον εἷναι τὴν οἰκονομίαν τῆς ἐκκλησίας, καὶ ἐκ τούτου τὰ τῆς ἐκκλησίας σκορπίζεσθαι πράγματα, καὶ λοιδορίαν τῆ ἱερωσύνη προστρίβεσθαι· εἰ δὲ μὴ τοῦτο ποιήση, ὑποκεῖσθαι αὐτὸν τοῖς θείοις κανόσι.
@@ -132,48 +131,48 @@ Mansi tom. VII, pag. 368.
 Gratianus canonem hunc concilii Chalcedonensis bis recepit: ex versione Pseudo-Isidori, D. 89, cap. 4, et ex versione Dionysii Exigui, C. 16, q. 7, c. 21.
 
 
-[0544C] {#pl.149.0544c}
+[544C] {#pl.149.544c}
 Capitulum 156 libri septimi Collectionis S. Anselmi exhibet fragmentum perexiguum canonis 24 concilii Antiocheni ex versione nostra prisca Itala.
 Praeter eos conciliorum Graecorum canones, quos ex modo dictis versionibus mutuatus est Anselmus, plurima eorumdem capita ex capitulis S. Martini Braccarensis et Adriani P. desumpsit. Priora passim cum inscriptione: Ex concilio Martini papae Braccarensis, seu Ex Decreto Martini P. occurrunt, quorum plurima Gratianus sub eadem Martini P. Braccarensis, seu concilii Martini P. inscriptione in suo Decreto affert 20 . Inde factum esse credimus quod nonnulli ejusmodi capitula S. Martino P. I ascribere voluerint, eumdemque sanctissimum pontificem tanquam veteris ecclesiasticae disciplinae corruptorem insimulare auderent, propterea quod permiserit ut bigami in minoribus ordinum gradibus permanere possint. Recentiorum nonnulli eo usque proterviae progressi sunt, ut haec Pseudo-Martini P. capitula in suae opinionis suffragium adducerent, atque episcopos nostris quoque temporibus in irregularitate ad ordines minores suscipiendos dispensare posse contenderent. At quantum hoc a vero distet, nemo est qui ignoret, et summus pontifex Sixtus V ejusmodi cavillationes satis superque explosit 21 .
 
 
-[0545A] {#pl.149.0545a}
+[545A] {#pl.149.545a}
 In indice alphabetico quem in praecipuas, quibus Gratianus usus est, canonum Collectiones elaboravimus, passim falsam Martini Braccarensis inscriptionem retinuimus, quoties nempe illam in veteribus Collectionibus invenimus.
 Caeterum S. Martini Braccarensis capitula, uti notum est, omnibus tum spuriae tum genuinae Collectionis Isidorianae codicibus inserta sunt. Jacobus Merlinus una cum Pseudo-Isidori Collectione primus ea vulgavit, ac dein in omnes fere conciliorum collectiones transierunt. Mansius eadem ex Garsiae Loaisae et P. Labbei S. J. recensione recusit 22 quod etiam Justellus 23 et Harduinus 24 fecerunt. Posterior cum adnotet se capitula ista in amplissima collegii S. J. Parisiensis canonum Collectione ms. invenisse, non de alia quam de illa canonum Collectione locutus esse videtur, quae in Saviniano codice a nobis saepius commemorato continetur. Codex enim iste olim in illa collegii soc. J. bibliotheca Parisiis servabatur, atque ipsa Collectio integra ex S. Anselmi Lucensis opere desumpta est. Posteriores canonum collectores, qui ex decretis seu ex concilio Martini papae S. Martini capitula citant, nullo modo codicis Saviniani Collectionem, uti fratres Ballerinii opinantur 25 , sed ipsum S. Anselmi Lucensis opus prae oculis habuerunt.
 
 
-[0545C] {#pl.149.0545c}
+[545C] {#pl.149.545c}
 Ad Adriani P. capitula quod attinet, ea Anselmus vel singulatim vel plura simul sese invicem excipientia suae Collectioni inseruit. Quae singulatim hinc illinc in diversis libris sparsa deprehenduntur, passim ex decreto Adriani P. inscripta sunt; quod si vero eorum seriem recepit, vulgarem inscriptionem iis praefixit. Sic. e. gr. post 85 libri tertii caput sequentia Adriani P. capitula exhibentur: 22, 50, 52, 53, 54, 55, 72 et 80; et quidem cum hac inscriptione: Incipiunt capitula quae ex Graecis et Latinis canonibus et synodis Romanis atque decretis praesulum ac principum Romanorum sparsim collecta sunt, et Angelramno Mediomatricae urbis episcopo Romae a beato papa Adriano tradita sunt XIII Kal. Octobris, indictione IX, quando pro sui negotii causa agebatur. Integra capitulorum Adriani pont. series, hac eadem inscriptione praemissa, in plurimis vetustis Pseudo-Isidorianae Collectionis codicibus exstat, unde Anselmus sine dubio sua capitula deprompsit. Gratianus saepissime eadem capitula affert 26 , atque Antonius Augustinus ea integra doctissimo commentario instructa publici juris fecit 27 .
 
 
-[0546B] {#pl.149.0546b}
+[546B] {#pl.149.546b}
 Praeter haec monumenta, quae ecclesiastica sunt, S. Anselmus plura fragmenta tum ex jure Romano, tum ex regum Francorum capitularibus recepit, quae ad res ecclesiasticas spectant. De juris Romani usu vide quae a Reisachio in dissertatione, quam de hac re nostris disquisitionibus adjunxit 28 , dicta sunt, ubi indicem quoque a clariss. Savinio adornatum invenies, in quo omnia capitula ab Anselmo ex jure Romano mutuata notata sunt.
 Gratianus, ut jam saepius admonuimus, S. Anselmi collectione in adornando Decreto quam maxime usus est, ita quidem ut, si celebrem canonum Collectionem. quam Tripartitam nuncupamus, et Ivonis Panormiam excipias, nullo canonum opere tam frequenter usus esse dicendus sit. Quod cum celeberrimi correctores Romani animadverterent, singulis Gratiani capitulis ex Anselmiano opere desumptis, ejusdem et libri et capitis numerum in margine addiderunt.
 
 
-[0546C] {#pl.149.0546c}
+[546C] {#pl.149.546c}
 Caeterum in excerpendo S. Anselmi opere Gratianus eamdem omnino methodum retinuit, quam ab eo quoad Collectionem Tripartitam atque Ivonis Panormiam observatam fuisse demonstravimus 29 . Anselmi capitula aut integra aut in partes dissecta recepit 30 , nonnunquam etiam plura duo vel tria se invicem sequentia retentis eorum inscriptionibus in unum conjunxit. Saepius capitulis pauca verba addidit, in aliis vero quaedam reliquit. Inscriptiones quae apud Ansel. longiores erant, Gratianus contraxit, quod etiam cum summulis, singulis capitulis ex more praefixis, fecit. Epistolarum decretalium subscriptiones, quas Anselmus saepissime exhibet, fere omnes omisit.
 
 
-[0547A] {#pl.149.0547a}
+[547A] {#pl.149.547a}
 Quae cum ita sint, dubium non est Anselmianae Collectionis ope multa Gratiani capitula, quorum inscriptiones aut deperditae aut depravatae sunt, restitui, textumque ipsum, qui nonnunquam magis integer ac correctior in S. Anselmi Collectione quam in Gratiani decreto deprehenditur, emendari posse. Nimis longum atque a nostro instituto plane alienum esset, si singula Gratianeae Collectionis capitula adnotare vellemus, quae ope Collectionis Anselmianae corrigi possunt. Attamen pauca quaedam hic exempla dabimus, ut pateat quanti momenti sit Anselmi opus pro iis qui critices ope Gratianei. Decreti textum emendatiorem reddere student.
 
 ### LIB. IV, CAP. 3. Privilegium omnino, c. 11, q. 3, c. 63.
 
 
-[0547B] {#pl.149.0547b}
+[547B] {#pl.149.547b}
 LIB. IV, CAP. 3. Privilegium omnino, c. 11, q. 3, c. 63.
 Gratianus ex solo Anselmo capitulum hocce mutuatus est, idem vero inscripsit: Ex registro Gregorii M. Anselmus offert genuinam ipsius inscriptionem: Simplicius P. Joanni episcopo Ravennati. Hard. t. II, p. 803; Mansi t. VI; Burchardus lib. I, cap. 29 et Pseudo-Ivo p. V, cap. 140, idem fragmentum sub genuino Simplicii P. nomine proferunt, ast multo amplius et locupletius. Cod. Sav. lib. I, cap. 13, Anselmum quidem ex ungue secutus est, sed capitulum falso inscripsit: Leo P. cognomento magnus.
 
 ### LIB. IV, CAP. 14, 15 et 19. In qualibet civitate.--Universos quos.--Sancimus. C. 23, q. 8, c. 23.
 
 
-[0547C] {#pl.149.0547c}
+[547C] {#pl.149.547c}
 LIB. IV, CAP. 14, 15 et 19. In qualibet civitate.--Universos quos.--Sancimus. C. 23, q. 8, c. 23.
 Anselmus hic tria inter se discrepantia legum saecularium fragmenta profert, et quidem l. 16 et 26 C. Theod. De episcopis, ecclesiis et clericis (XVI, 27), et l. 22, c. De SS. Ecclesiis (I, 2). Gratianus tria ista fragmenta, in unum vero conjuncta, integra recepit. Cod. Savinianus, et codices operis S. Anselmi qui Parisiis exstant in bibliotheca regia, integram constitutionem Justiniani imp. l. 22, c. De SS. Ecclesiis exhibent, cujus Gratianus et codd. Anselmiani Vaticani nonnisi fragmentum proferunt, ex quo patet Gratianum Romano vel saltem Italico Anselmi exemplari usum fuisse.
 
 
-[0548A] {#pl.149.0548a}
+[548A] {#pl.149.548a}
 Caeterum de hisce legum fragmentis eorumque usu in monumentis ecclesiasticis conf. doctis. J. Dan. Ritterum in edit. sua Cod. Theodos. t. VI, p. I, p. 49 et 65. Lipsiae, 1713, in-fol.
 
 ### LIB. IV, CAP. 39. Nemo. C. 9, q. 3, c. 13.
@@ -183,24 +182,24 @@ Gratianus capitulum istud ex Anselmo quidem integrum recepit, sed falso inscrips
 ### LIB. V, CAP. 1. Ecclesia una est. C. 24, q. 1, c. 18. Loquitur Dominus ad Petrum.
 
 
-[0548B] {#pl.149.0548b}
+[548B] {#pl.149.548b}
 LIB. V, CAP. 1. Ecclesia una est. C. 24, q. 1, c. 18. Loquitur Dominus ad Petrum.
 
 
-[0548C] {#pl.149.0548c}
+[548C] {#pl.149.548c}
 Locus quem Anselmus hic profert desumptus est ex S. Cypriani libro De unitate Ecclesiae. Alterum hujusce Cyprianei loci fragmentum: Loquitur Dominus ad Petrum occurrit in eodem Anselmi opere lib. I, cap. 11. Polycarpus lib. VII, tit. 3, utrumque fragmentum ex Anselmo recepit, sed in unum conjunxit, posterius priori praeponens. Gratianus in recipiendis hisce duobus fragmentis Polycarpum secutus esse videtur, cum ea in eodem omnino ordine, verbis solummodo paucis resecatis, exhibeat. Caeterum Gratianus aurea ista Cyprianea verba fragmento nostro inserta, Hanc Ecclesiae unitatem qui non tenet, tenere se fidem credit? Qui Ecclesiae renititur et resistit, in Ecclesia se esse confidit? supra paululum mutata denuo profert: D. 93, c. 3: Qui cathedram Petri, super quam fundata est Ecclesia, deserit, in Ecclesia se esse non confidat. Gratianus locum istum ex Collectione Tripartita p. III, tit. 9, cap. 18, et ex Pseudo-Ivone p. V, cap. 361, excerpsit. Uterque auctor tum Collectionis tripartitae, tum Decreti Pseudo-Ivonis, verba quaedam fragmento nostro praemittit: Petri unitatem qui non tenet, tenere se fidem credit? Quae Gratianus rescidit, cum ea in argumentum vel summulam capituli transtulerit: Non est in Ecclesia, qui cathedram Petri non sequitur. Locus noster hisce verbis conceptus in veteribus cod. mss. Vaticanis et Gallicanis omnino deest, sed in nonnullis aliis itemque vetustis deprehenditur, uti correctores Romani et eruditissimus Operum S. Cypriani editor, Stephanus Baluzius, adnotarunt. Unde animadvertas quam injuste criticae modernae sectatores Gratianum nostrum ceu textuum SS. Patrum corruptorem accusent.
 
 ### LIB. VI, CAP. 49. Concesso. C. 12, q. 2, c. 26.
 
 
-[0549B] {#pl.149.0549b}
+[549B] {#pl.149.549b}
 LIB. VI, CAP. 49. Concesso. C. 12, q. 2, c. 26.
 Gratianus locum nostrum, omissis tantummodo quibusdam verbis, ex Anselmo, quem et auctor Collectionis Caesaraugustanae lib. IV, cap. 74, secutus est, desumpsit, sed in duas partes divisit, posterius fragmentum: Venerabilis baptismi infra D. 4, De consecrat., c. 17, Decreto suo inserens. Gratianus vero posteriori fragmento aliam inscriptionem dedit, idque inscripsit Gelasius P. clero et plebi Tarentino, Ivonem, ut videtur secutus, qui capitulum hocce (Panorm. lib. I, cap. 21) sub inscriptione Gelasii P. clero et plebi Tharensi profert. Auctor pseudo-decreti Ivonis idem capitulum bis exhibet, tum sub inscriptione: Gregorii P. clero et plebi Tarensi (p. I, cap. 63) , tum sub inscriptione: Ex concilio Wormatiensi, cap. 10 (p. I, cap. 202) , Pseudo-Ivo in primo loco Ivonis Panormiam prae oculis habuit, in posteriori vero Burchardi Decretum, ubi lib. IV, cap. 7, capitulum istud ex conc. Wormatiensi inscriptum conspicitur, mutato solummodo ejus initio Sacrosancti baptismi loco Venerabilis baptismi. Et revera caput hocce una cum initio Sacrosancti inter canones conc. a. 868 Wormatiae editos deprehenditur apud Hartzheimium Concil. Germaniae t. II, pag. 868; Harduin. t. V, pag. 737, et Mansi t. XV, pag. 871. Quod capituli nostri inscriptionem, quam Pseudo-Ivo p. I, cap. 63, exhibet, attinet, ea sine dubio incuria librariorum orta est, cum caput quod hic in opere Pseudo-Ivonis praecedit, inscriptionem Gregorii Augustino respondentis habeat. Caeterum animadverti debet eadem fere hujus capituli verba in capitulari Gregorii P. II, Martiano episcopo, Georgio presbytero et Dorotheo subdiacono euntibus in Bajoariam ablegatis decreto deprehendi apud Harduin. t. III, pag. 1681; Hartzheim t. I, pag. 36; Mansi t. XII, pag. 258. Mansius utrumque capitulum, tum ex Anselmi Collectione, tum ex decreto Gratiani inter decreta S. Gelasii P. I recepit, Collect. Ampliss. concilior. t. VIII, pag. 87, 120, 135 et 139. Conferatur etiam Harduinus Collect. concilior. t. II, pag. 930 et 936.
 
 ### LIB. VI, CAP. 89, D. 100, c. 3.
 
 
-[0550A] {#pl.149.0550a}
+[550A] {#pl.149.550a}
 LIB. VI, CAP. 89, D. 100, c. 3.
 Anselmus uti Polycarpus legunt rectius Novit fraternitas tua. Ita habet littera S. Gregorii M. ad Joannem Corinthiorum episcopum, cujus nostrum caput fragmentum est. Lib. V, epist. 59.
 
@@ -211,69 +210,69 @@ Anselmus et Deusdedit offerunt genuinam inscriptionem Joannes P. VIII Wuiliberto
 ### LIB. XIII, CAP. 33. Si quis. C. 1, q. 3, c. 7
 
 
-[0550B] {#pl.149.0550b}
+[550B] {#pl.149.550b}
 LIB. XIII, CAP. 33. Si quis. C. 1, q. 3, c. 7
 Capitulum hocce in genuinis Collectionis Anselmianae codicibus omnino deest, et ex Collectionibus Deusdedit, Gregorii presbyteri, Bonizonis aliorumque, quae Anselmi opus communem originem habent, in illam Anselmi transmigrasse videtur. Collectio aeque codicis Saviniani lib. IX, cap. 247, idem capitulum exhibet cum inscriptione: Paschalis P. in epistola ad Mediolanensem Ecclesiam in libro VII. Ivo in Panormia idem caput inscriptum: Ex decretis Paschalis P. cap. 18 profert, ex veteri, ut apparet, canonum collectione nondum cognita depromptum. Pseudo-Ivo (p. II, cap. 84) integram Paschalis P. I epistolam sub eadem inscriptione insertam habet, quam celeberr. Mansius ex Burchardi Wormatiensis pervetusto codice Lucensi S. Martini denuo recusit Collect. ampliss. t. XIV, pag. 378 sq., ignorans eam in Pseudo-Ivonis decreto jam reperiri.
 
 ### C. 12, q. 5, c. 17. Decrevit.
 
 
-[0550C] {#pl.149.0550c}
+[550C] {#pl.149.550c}
 C. 12, q. 5, c. 17. Decrevit.
 Etiam hoc capitulum in nonnullis codicibus Collectionis Anselmi falso deprehenditur lib. III, cap. 98. Buchardus lib. XII, cap. 20, et Collectio codicis Saviniani lib. XII, cap. 109, idem caput sub genuina inscriptione ex concilio apud S. Medardum cap. 4, exhibent. Gratianus omnino eamdem inscriptionem retinuit. Fragmentum hocce, alioquin multo integrius, occurrit in capitulari Caroli Calvi (tit. XI, cap. 8, inter Jac. Sirmundi Opera, t. III, pag. 70, Parisiis 1696, in-fol., in ejusque Concilia Galliae, t. III, p. 89; apud S. Baluzium, Capitularia regg. Franc. t. II, pag. 53; Hard. Coll. Concil. t. V, pag. 53; Mansii Collect ampliss. t. XVII, pag. 39, in Append.) , nec non in Reginone De eccles. disciplinis. lib. II, cap. 319, pag. 333, ed. Steph. Baluzii, Parisiis, 1671, in-8o. Fragmentum istud in capit. Caroli Calvi inscriptum est ex synodo Suessionensi anni 853, quanquam inter canones hujus concilii, quod apud Suessiones in monasterio S. Medardi a. 853 celebratum fuit, non invenitur. Vide quae viri docti Hartzhemius Concil. Germ. t. II, pag. 563, et P. J. de Riegger in editione sua Reginonis ad loc. cit. pag. 333, Viennae Austriae 1765, in-4o, adnotent. Mansius recte canonem nostrum a Gratiano receptum una cum tribus aliis a Burchardo ex eodem conc. apud S. Medardum alibi relatis, actis suis concilii Suessionensis a. 853 inseruit. Collect. concil. ampliss. t. XIV, pag. 995. Caeterum auctor Collectionis codicis Saviniani in fine capituli hujus verba quaedam adjecit, quae nullibi deprehenduntur, et sunt: Sin autem, ut perjurium sponte commissum singuli poeniteant.
 
 
-[0551A] {#pl.149.0551a}
+[551A] {#pl.149.551a}
 Haec pauca de S. Anselmi Collectione disseruisse sufficiat, cum a nostro scopo plane alienum sit hic integrum opus notis criticis illustrare, quod insuper fastidiosum nimis et inutile prorsus esset, si non simul totius Collectionis textum daremus. Caeterum cum nostrae Collectionis tum in Antonii Augustini, Stephani Baluzii aliorumque operibus, tum in animadversionibus quas correctores Romani Gratiani Decreto adjecerunt, frequens occurrat mentio, nonnulli, in errorem inducti, S. Anselmi Collectionem jam dum typis vulgatam esse dixerunt. Forsitan non pauci ex eo decepti sunt quod celeberrimus et eruditissimus Andreas Schottus S. J., in laudatione quam in Antonii Augustini funere habuit, defuncti opera commemorans dicat: Sacro vero juri illustrando, post duos Antonios Gados Democharem et Contium. qui in Gratiani collectaneis elaborarunt, Ilerdae Collectiones integras Anselmi Lucensis, ut dixi, foras dedit, opus rarum et utile 31 . Quis non videt oratorem hic de editione locutum fuisse quam Antonius Augustinus de veteribus decretalium epistolarum collectionibus, Bernardi nempe Papiensis aliorumque, adornavit? quod Gregorius Majansius, celeberrimus sui temporis jurisperitus Hispanus, jam animadvertit 32 .
 
 
-[0552A] {#pl.149.0552a}
+[552A] {#pl.149.552a}
 Multi inter viros doctos S. Anselmi Collectionis typis mandandae consilium coeperunt. Lucas Waddingius, celeberrimus ordinis Minorum annalium compilator, pluries de hac re cogitavit, ut praefatio quam opusculis S. Anselmi, ejus curis editis, praefixit, demonstrat. At praematura morte abreptus curam hanc posteris reliquit. Si fidem Stephano Baluzio habemus 33 , Lucas quoque Dacherius S. Anselmi opus prelo jam praeparatum habuit, et quam maxime dolendum est ipsum consilium suum non ad exitum perduxisse, cum codex integer ac vetustus, qui in celeberrima Benedictinorum S. Germani a Pratis bibliotheca asservabatur, seditionis Gallicae tempore deperditus sit. Docti insuper viri Andreas Rota 34 et Mich. Ang. Monsacratus 35 idem consilium habuisse videntur. At nobis eorum opera inspicere minime licuit. Una tandem eademque virorum doctorum sententia est ut S. Anselmi Lucensis Collectio typis edatur.
 
 ### DE CODICE ANSELMIANO, QUI IN SACROSANCTAE BASILICAE VATICANAE BIBLIOTHECA ASSERVATUR.
 
 
-[0552B] {#pl.149.0552b}
+[552B] {#pl.149.552b}
 DE CODICE ANSELMIANO, QUI IN SACROSANCTAE BASILICAE VATICANAE BIBLIOTHECA ASSERVATUR.
 
 
-[0551] {#pl.149.0551}
+[551] {#pl.149.551}
 Collectio quam codex hic num. 118 C signatus, exhibet, a multis pro eadem ac illa quam S. Anselmi Lucensis decretorum opus complectitur, habita fuit. Quam opinionem etsi jam Ballerinii falsam demonstrarent 36 , nihil tamen attulerunt quo istius operis indoles illustrari possit. Quocirca pauca de illo hic proferamus.
 
 
-[0551C] {#pl.149.0551c}
+[551C] {#pl.149.551c}
 Canonum collectio de qua loquimur universa ex Anselmi opere excerpta est, ad quod propius adhuc ac illae Bonizonis, Deusdedit et Gregorii Collectiones accedit. Auctor in ea ordinanda eamdem fere rationem eamdemque methodum secutus est, quam in collectione Saviniana Berolinensi, saepius a nobis laudata, nec non in excerptis Anselmianis, altero Vindobonensi et altero Cassinensi, observatam fuisse animadvertimus. Ipsum quidem Anselmi opus adiit, librorum vero numerum ad novem contraxit, quorum singulis exscriptionem generalem praefixit, quas hic apponimus: Lib. I. De potestate et primatu apostolicae sedis. Lib. II. De praelatorum electione. Lib. III. De consecrandis ecclesiis et earum ritibus. Lib. IV. De sedibus episcoporum et auctoritate praedicationis. Lib. V. De Excommunicatione. Lib. VI. De accusatione. Lib. VII. De unitate Ecclesiae. Lib. VIII. De conjugio et adulterio. Lib. IX. De raptoribus et furibus.
 
 
-[0552C] {#pl.149.0552c}
+[552C] {#pl.149.552c}
 Singuli libri plura vel pauciora capitula complectuntur, quibus eodem modo ac Gregorius, vulgo Polycarpus dictus, fecit, generales quaedam inscriptiones seu summulae praefixae sunt. Quod si canones ex diversis conciliis quae idem nomen habent afferuntur, concilia numeris minime distinguuntur; canonum quoque numerus passim deest, quod in RR. pontificum decretalibus litteris nec non in SS. Patrum et scriptorum et ecclesiasticorum operum fragmentis pariter animadvertimus. Praeter nuda conciliorum, pontificum aliorumque scriptorum nomina, aliud nihil occurrit, atque in multis capitulis, inscriptiones penitus omissae sunt.
 
 
-[0552D] {#pl.149.0552d}
+[552D] {#pl.149.552d}
 In singulis dein libris plurimae habentur inscriptiones, rubro colore exaratae, quae rubricis simillimae videntur, quaeque non raro tria, quatuor et plura etiam capitula, saepissime vero nonnisi unum amplectuntur. Aliquando, et quidem non raro, 20, 30, 40, imo et 50 capitula se invicem excipiunt, quibus praeter hujusmodi inscriptionem nulla alia praefixa est, quaeque, uti ex eorum argumento apparet, ad praecedentem inscriptionem minime pertinent. Hinc non sine ratione concludi posset ejusmodi inscriptiones nihil aliud esse quam generales quidam argumentorum indices, qui a rubricis differunt, atque ab auctore ad lubitum appositi sunt. Caeterum nec capitula singula, nec inscriptiones numeris distincta sunt.
 
 
-[0553A] {#pl.149.0553a}
+[553A] {#pl.149.553a}
 Praefatio omnino deest, et plura in diversis Collectionis libris ab aliena eaque posteriore, licet vetusta, manu codici ascripta sunt, qui insuper hac illac folia nonnulla habet quae vel ex integro vel ex parte vacua sunt. Minime tamen hac de causa cum Balleriniis asserere auderem opus ipsum incompletum esse, cum nullibi appareat auctorem opus ex omni parte absolutum edere voluisse. Quod si investigare velimus undenam factum sit quod nostra collectio sancto Anselmo Lucensi tribueretur, certum quidem est id non ex eo explicari posse quod codex inscriptionem: Anselmi decretum, praeseferat. Haec enim inscriptio a posteriori manu ac multo tardius apposita est. Potius ipsa hujus nostri operis ratio, ac maxima quae ipsum inter et Anselmi Collectionem intercedit similitudo, doctos in errorem induxerunt, qui cum viderent singulos nostri operis libros eisdem omnino capitulis incipere quibus iidem in Anselmiana Collectione incipiunt, atque inter inscriptiones plurimas invenirent quae ad verbum ex Anselmi capitulorum inscriptionibus desumptae sunt, opus quoque ipsum universum idem omnino ac Anselmi decretorum opus esse crediderunt 37 .
 
 
-[0553C] {#pl.149.0553c}
+[553C] {#pl.149.553c}
 Caeterum plurima in nostra Collectione capitula occurrunt quae neque in Anselmi, neque in aliorum qui eum propius secuti sunt, uti Bonizonis, Deusdedit, et Gregorii Collectionibus exstant 38 . Frequentiora itidem sunt fragmenta ex jure Romano desumpta, quorum nonnulla, praesertim ea quae ex Digestis et ex Codice excerpta sunt, a posteriori manu circa saeculi XIII initium codici ascripta esse videntur. Ab eodem manu libellus accusationis, quem Ballerinii ex nostra Collectione publici juris fecerunt, exaratus est. Incertum omnino est utrum auctor ejusmodi capitula, ab Anselmo praetermissa, ex alia Collectione desumpserit, et quamnam ipse adierit. Burchardi tamen Wormatiensis Decretum saepissime adhibuisse videtur, cum plurima capitula ex eo in suum opus receperit 39 .
 
 
-[0554A] {#pl.149.0554a}
+[554A] {#pl.149.554a}
 Restat ut videamus quomodo nostra Collectio ad Gratiani Decretum se habeat. Indubium porro est Gratianum eam et cognovisse et adhibuisse, cum loca permulta quae tum in Anselmi Collectione, tam in aliis illis Collectionibus quas correctores Romani ad emendandum Gratiani Decretum adhibuerunt, penitus desiderantur, in nostra Collectione habeantur, atque ex ea a Gratiano in Decretum recepta sint. Sic e. g. ex nostrae Collectionis lib. II, fol. 23, est C. 19, q. 2, c. 10, et c. 19, q. 3, c. 2; ex lib. III, fol. 33, C. 16, q. 7, c. 13 et 17. C. 16, q. 2, c. 1. 40 et c. 6, C. 1, q. 1, c. 124; ex lib. IV, fol. 37, D. 1, De consecr., c. 68. D. 33, c. 3, ex lib. V, fol. 58. C. 24, q. 3, c. 17. C. 11, q. 3, c. 73. C. 7, q. 1, c. 22. C. 24, q. 3, c. 17. C. 25, q. 6, c. 4; lib. VII, fol. 83. C. 7, q. 1, c. 8. C. 1, q. 1, c. 56. Serie non interrupta recepit Gratianus ex lib. IV, cap. 16, 17, 18 et 19, in Decreto c. 11, q. 3, c. 21, 22, 23 et 24; ex lib. IX, cap. 5 et 6, c. 14, q. 5, c. 2 et 3. Supervacaneum esse credimus plura ejusmodi exempla hic apponere, cum jam ex his paucis sat superque appareat quanti momenti haec nostra collectio pro emendando plurimorum Gratiani locorum textu sit.
 
 
-[0554C] {#pl.149.0554c}
+[554C] {#pl.149.554c}
 Quod ad tempus quo Collectio haec nostra compilata fuit attinet, ea paulo post S. Anselmi mortem adornata videtur, cum praeter quaedam Urbani II ac Paschalis II litteras decretales, recentius documentum nullum in ea occurat. Litterae vero haec decretales eaedem fere sunt quae et in aliis interpolatis S. Anselmi Collectionis codicibus exstant, ex quo mirifice confirmatur opinio quam superius enuntiavimus, ejusmodi scilicet documenta in Anselmi Collectionem ex Collectionibus ipsi proximioribus recepta fuisse.
 
 
-[0555A] {#pl.149.0555a}
+[555A] {#pl.149.555a}
 Codex versus saeculi duodecimi finem exaratus; at Collectio ipsa in Italia compilata esse videtur; conciliorum enim tum Gallicanorum tum Germanorum nomina multis erroribus proferuntur. Sic e. g. concilium Magotiense, Warmiense, Avirense, Gabilense, Ludinense, occurit loco: concilium Magontinum, Wormatiense, Cabillonense, Lugdunense, etc., etc. Similiter pontificis Aniceti nomen semper Anitius scribitur, qua scribendi ratione collectores Itali ab aliis distinguuntur.
 
 
-[0555B] {#pl.149.0555b}
+[555B] {#pl.149.555b}
 Nos pro more Collectionis rubricas hic apponimus.
 
 ### LIB. I. De potestate et primatu apostolicae sedis.
@@ -283,78 +282,78 @@ LIB. I. De potestate et primatu apostolicae sedis.
 ### LIB. II. De praelatorum electione.
 
 
-[0557C] {#pl.149.0557c}
+[557C] {#pl.149.557c}
 LIB. II. De praelatorum electione.
 1. De electione. 2. De eodem. 3. Quod principatus non sit ambiendus nec seditionibus extorquendus. 4. Ut institutionis ecclesiasticae ignari non ordinentur episcopi. 5. De eadem re. 6. De populo non sequendo. 7. Ut ex laicis sacerdotes subito non ordinentur. 8. De eodem. 9. De purgatione ordinandi episcopi. 10. De eodem. 11. De concilio Bragarensi si non licet populo per se sacerdotes eligere. 12. Quae sint custodienda in electione 13. Quales eligendi sint. 14. De eodem. 15. Ut irrita sit omnis electio episcopi vel presbyteri vel diaconi quae a principe fit. Ex secunda actione VI synodi CCCL episcoporum. 16. De his qui se a populo electos asseverant. 17. Ut extranei non praeponantur his qui bene servierunt in Ecclesiis suis. 18. Quod jus ordinationis debet amittere qui neophytum improvide consecravit. 19. Ut inter episcopos vel abbates non habeantur nec audiantur qui de laicis hanc susceperint dignitatem, et idem de inferioribus dignitatibus. 20. Quod bigamus aut concubinam habens non potest fieri episcopus, aut presbyter, nec diaconus nec caetera. 21. Quod Mediolanensis episcopus, jubente papa, ordinatus est. 22. Ut episcopus minus quam a tribus non ordinetur. 23. Ut ordinatio episcopi non differatur. 24. Ut modica civitate episcopus non ordinetur. 25. De episcopo qui non potest accedere ad parochiam cui ordinatus est. 26. De episcopis non receptis a sua parochia. 27. Qualiter ordinentur presbyteri et caeteri clerici. 28. De ordine presbyterorum. 29. Ut in principio Dominicae noctis fiant ordinationes. 30. Quod clericus semel consecratus in eodem ordine consecrari non debet. 31. Ut presbyteri a pseudo-episcopis ordinati consecrentur. 32. Quomodo reparandi sunt qui injuste dejiciuntur. 33. De receptione sedis et sacerdotii Athanasii. 34. Quod irrita sit ordinatio illius qui ordinatur nesciente proprio episcopo. 35. Ut Ecclesiis duarum civitatum clericus non ordinetur. 36. Ut extraneus clericus sine commendatitiis litteris non ministret. 37. Ut clericus in aliena civitate non ordinetur. 38. Ut metropolitanus suam provinciam gubernet salva auctoritate apostolici. 39. Ut nullus metropolitanus audiat causas aliquorum absque comprovincialibus episcopis. 40. Ut in duos metropolitanos provincia non dividatur. 41. Qui sint vocandi primates. 42. De his civitatibus ubi primates sunt ponendi. 43. De honore Jerosolimitani episcopi. 44. Quot civitates provincia continere debeat. 45. Quomodo possunt habere episcopum qui nunquam habuerunt.
 
 ### LIB. III. De consecrandis ecclesiis et earum ritibus.
 
 
-[0558C] {#pl.149.0558c}
+[558C] {#pl.149.558c}
 LIB. III. De consecrandis ecclesiis et earum ritibus.
 1. De ecclesia haereticorum consecranda. 2. De ecclesiarum benedictione quid sit observandum. 3. De non sacrificandis nisi in loco sancto. 4. De solemnitate dedicationis. 5. Ut missa non cantetur nisi in sacro loco. 6. De re aliena non consecrata. 7. Ne ligna ecclesiae ad laicorum opera admittantur. 8. De vasis sacris. 9. Ut vestimenta ecclesiae non tangantur nisi a sacris viris. 10. Ut altaria nisi lapidea consecrentur. 11. Ut in omni missa pro defunctis oretur. 12. De ministeriis ecclesiasticis. 13. Quantum spatii quaeque ecclesia obtinere debeat. 14. Quod non sit habenda ecclesia per pretium consecrata. 15. De invasoribus ecclesiasticae rei. 16. De episcopi potestate in rebus ecclesiarum et qualiter eas expendant. 17. Quod praesuli non liceat praedia ecclesiastica alienare. 18. Ut res ecclesiae propriis usibus non applicentur. 19. De damnatione rectoris ecclesiae. 20. De raptoribus et consentientibus. 21. Ut qui ecclesiasticas res sine jussu episcopi tenet de Ecclesia pellatur. 22. De raptoribus ecclesiasticae rei. 23. De poena illius qui ecclesiam combussit. 24. Quod damnandus sit qui de ecclesia subtractum aliquid vendidit. 25. De persecutione sacerdotum, et quod gravius sit sacrilegium fornicatione. 26. De vexantibus ecclesiastica praedia. 27. Quod episcopus sine consilio fratrum quaedam ab ecclesia alienare potest. 28. Ut episcopus nec nescientibus clericis nec ipsi eo nesciente res ecclesiae vendant. 29. Ut nullus rem tituli sui usurpet, et de salariis ecclesiae. 30. Ne res ecclesiae dentur vel vendantur. 31. Qualiter episcopus rebus ecclesiae utatur. 32. Ne praedia ecclesiastica a militibus teneantur. 33. Ut pro captivis redimendis res ecclesiae vendantur. 34. Quod faciendum sit cum necesse est rem ecclesiae vendere. 35. Ut temere alienatum ab ecclesia revocetur. 36. Ut nec in vadium res ecclesiae dentur. 37. Quibus personis res ecclesiae vendi possint. 38. Quam curam habeant haeredes fundatoris ecclesiae. 39. Quod decimae sunt tributa egentium animarum. 40. Quod qui decimas ecclesiae baptismalis contendunt damnum componant. 41. Ut decimae dari debeant. 42. Quod fiat de negligentibus decimam dare. 43. Quae decimae a laicis possideantur. 44. Ut decimae sub manu episcopi sint et quid ex his faciatur. 54. Ordinationes pretio vel precibus vel obsequio 45. Quibus personis episcopi decimas conferre debeant. 46. Ut episcopi et abbates de agris suis decimas dent. 47. Quod si quis agrum suum ecclesiae legaverit, decimam dare non potest. 48. Ut anathematizentur qui decimas non dant. 49. Quod decimae non sint exigendae a communiter viventibus. 50. Ut ecclesiae nec decimis nec aliqua possessione priventur. 51. Ut ecclesiae praeter suas novas non perdant justitiam aut decimam. 52. Quod consensu apostolici sui proprii episcopi licet abbas vel monachus decimas detinere. 53. Ut quidquid in ecclesia pro pecunia gestum fuerit irritum habeatur, et quod ordinati a Simoniacis nescienter misericorditer suscipiantur. factae cassandae sunt. 55. Quod a communione privetur qui donum Dei emit. 56. Quod res ex consecratione provenientes sine ea non emuntur. 57. Quod Simonia sit altare et decimas vendere. 58. Ut quilibet ex clero per pecuniam non ordinetur. 59. Quod non sit elemosina quae sit ex pecunia per Simoniam accepta. 60. Quod contra Simoniam vehementer sit exardendum. 61. Non esse ordines humana gratia largiendos. 62. Quod sacerdotium et imperium humanam maxime vitam ordinat, et de eligendis ordinandisque episcopis et de damnatione Simoniacae pravitatis. 63. De septem diaconis in unaquaque civitate habendis. 64. Ut episcopus testes habeat. 65. De septem diaconis urbis Romae. 66. De subdiaconis et notariis. 67. Ut in sacrificando sanus succedat infirmo. 68. Ut celebrationem missarum ante tertiam horam non celebrent. 69. Ubi celebranda sit. 70. Sanus succedat infirmo 71. Presbyter sine duobus non cantet missam. 72. Ut missa tota audiatur. 73. De novem praefationibus. 74. De capite non velando. 75. Ut missa ab eo quo incipitur peragatur. 76. De discretione eucharistiae. 77. Ut sacrum corpus non sumatur sine sacro cruore. 78. De illusionis discretione.
 
 ### LIB. IV. De sedibus episcoporum et de auctoritate praedicationis.
 
 
-[0560A] {#pl.149.0560a}
+[560A] {#pl.149.560a}
 LIB. IV. De sedibus episcoporum et de auctoritate praedicationis.
 1. De potestate episcoporum. 2. De juramento ad papam. 3. Quibus sacri ordines tribuendi, quibus negandi. 4. Ne quis cito post baptisma presbyter fiat et qui post crimen ordiati sunt ab ordine decidant. 5. Qui sint promovendi ad clericatum vel non. 6. Qui viduam duxit uxorem sive ante baptisma sive post non sit clericus. 7. De quibus laicis intelligi debeat. 8. Ne ordinati ab haereticis nullo modo ordinentur. 9. Ut ordinandus probatur per prolixum tempus. 10. Qui sint admittendi ad clerum. 11. Si quis contra canones ordinatur honore privetur. 12. De illicita ordinatione ne fiat. 13. Qui extra catholicam Ecclesiam baptizantur non ordinentur. 14. De transmarinis clericis. 15. De marito duarum matronarum. 16. Quod nec ante baptismum bigamus ordinetur episcopus. 17. Quod ex acolythis et subdiaconis possint promoveri ad presbyterum. 18. Ut obnoxii licet ordinati sint dominis suis reddantur. 19. Ut servi non promoveantur. 20. Ut obnoxii dominis suis ignorantibus non admittantur ad clerum. 21. Quod ex monachis presbyteri possint ordinari in ecclesiis. 22. Quod monachi possint aggregari officiis clericorum. 23. Quod qui concubinam habuerit non promoveatur. 24. Quod qui post baptismum secundo nupserit aut concubinam habuerit non sit episcopus vel clericus. 25. Ut viduae maritus si ordinatus fuerit deponatur. 26. Ut omnes ministri altaris continentiam servent. 27. Ut XXV annorum ordinetur sacerdos. 28. Quod sit cito manus alicui imponere. 29. De eo qui ens in crimine sine examinatione ordinatur. 30. Ut poenitens non ordinetur. 31. Qui non sunt ordinandi. 32. Quos ordines poenitentes possint accipere. 33. Ut qui invitus ad poenitentiam in monasterium mittitur non ordinetur. 34. Propter cingulum militiae non ordinetur quis. 35. Clericus viduam non ducat uxorem. 36. Ut poenitentes vel aliqua membrorum damna perpessi non promoveantur. 37. Quod debilitus in corpore post susceptum ordinem non abjiciatur. 38. Quid fiat de sacerdote redeunte ad lectum uxoris. 39. Ne clerici frequentent domos vel colloquia feminarum. 40. De incontinentia sacerdotum. 41. Quod nec subdiacono conceditur carnale connubium. 42. Ut subdiaconus non ordinetur nisi castitatem promiserit. 43. Ut clerici excommunicentur qui se post tertiam admonitionem non convertuntur. 44. Ut presbyter conjugium non sumat. 45. Ut mulieres cum episcopis non habitent. 46. Diaconi uxoribus non misceantur. 47. Ut subdiaconi uxoribus non misceantur. 48. De presbyteris filios generantibus. 49. De his qui post sacerdotium filios procreaverint. 50. Ut sacerdotes uxores non abjiciant. 51. De filiis subdiaconorum. 52. Qui clerici uxores accipiant. 53. De relicta presbyteri. 54. Ne presbyter conjugatus spernatur. 55. Ut lapsus in peccato carnis sacro ordine careat. 56. Ut lapsi in ordinem non redeant. 57. Quid fiat de presbytero fornicatore, perjuro et fure aut homicida. 58. De diacono fornicario. 59. Difficile est post crimen redire. 60. Quod lapso post poenitentiam concedatur. 61. Differentia occulte peccantium sacerdotum. 62. Ut restituti altius quam fuerant non ascendant. 63. Ut clerici non misceant sese saecularibus negotiis. 64. Ne clerici sint cupidi vel feneratores. 65. Qui ordinandus non sit implicitus his criminibus. 66. Ut episcopus non cogatur dimittere clericum suum. 67. De his qui moveri volunt. 68. Quae culpa subditorum ad praelatos referenda sit. 83. Ut monachi vel clerici ministerio cubili pontificis 69. Ut singula officia ecclesiastica singulis committantur personis. 70. De yconimo eligendo. 71. Ne facultates ecclesiae committantur laicis. 72. Ut episcopus corrigat quod ab antecessore suo illicite commissum est. 73. Quod sola lectio non sufficiat. 74. De episcopo ne levitate credat. 75. De episcopo qui indignos consecrat. 76. De his qui negligunt plebes sibi commissas. 77. Ne quisquam episcoporum libros gentilium legat, 78. De episcopo qui concubinam habuit. 79. De correptione senioris episcopi et de ejus consiliariis excommunicatis. 80. De ministerio chorepiscopi. 81. Ut plebes quae proprium pastorem peremerunt vice parochiae gubernentur. 82. Ne diaconi cantores fiant. obsequantur. 84. Ut feretrum Romani pontificis non veletur. 85. Ne fiscali more titulos imprimant. 86. De portionibus ecclesiasticae oblationis. 87. De obedientia erga episcopos et de conspirantibus. 88. Ut clerici monasteriorum sint sub potestate episcopi. 89. Non esse communicandum inimicis episcopi. 90. Ut nemo contristet vel accuset suum episcopum. 91. Ut qui episcopo non obedierint ab Ecclesia arceantur. 92. De contumeliosis erga episcopos. 93. De his qui non obtemperant sacerdotibus. 94. De insidiantibus ut curiae tradantur.
 
 ### LIB. V. De excommunicatione.
 
 
-[0561D] {#pl.149.0561d}
+[561D] {#pl.149.561d}
 LIB. V. De excommunicatione.
 1. Quod audientia denegetur excommunicatis per annum, et quod fiat si ita moriuntur. 14. Convictum vel contumacem tantummodo excommunicandos 2. De poena communicantis cum excommunicato. 3. Ut damnati, si ministraverint, maneant sine spe reconciliationis. 4. De his qui ante audientiam communicant. 5. Ut excommunicatus et communicator ejus aeque puniantur. 6. Quod mortui excommunicati non possunt reconciliari. 7. Quod faciat presbyter excommunicatus. 8. Separatos esse qui falsa crimina intendunt. 9. Ut nec excommunicati ab alio recipiantur ab alio. 10. De separato ab Ecclesia. 11. Ut scienter excommunicatis communicans excommunicetur. 12. De his qui infra annum excommunicationis se non expurgant. 13. De his qui contra apostolicam Ecclesiam suas erigunt cervices. esse. 15. Excommunicandum esse qui aliena tollit nisi restituat. 16. Quod absolutionem quam superstes non quaesivit mortuus impetrare non possit. 17. Ut excommunicatis fidelitas non servetur. 18. Ut propria injuria episcopus non excommunicet. 19. Ut sententia episcopi timenda, licet injusta. 20. De episcopo qui totam domum pro unius excessu excommunicat. 21. Ut non excommunicetur nisi confessus vel convictus. 22. Qualiter episcopi debeant solvere vel ligare. 23. De injusta excommunicatione. 24. Quod papa possit absolvere ab alio excommunicatos. 25. De his qui excommunicatis fidelitate astricti sunt. 26. Quibus licitum sit cum excommunicato communicare. 40. De clericis non manentibus in suo proposito vel 27. Quod episcopi imperatores excommunicare possunt. 28. De privilegiis ecclesiarum. 29. Quibus clericis privilegia valeant. 30. Ut clerici vacatione gaudeant. 31. De privilegiis monasteriorum. 32. Ne episcopus faciat clericos in monasteriis. 33. Ut monasteria non sint habitacula clericorum. 34. Ut monasteria releventur a gravamine clericorum. 35. Ut clerici abbates non sint nisi omisso clericatu. 36. Ut privilegia indulta non confundantur. 37. Quod non liceat monasteriis diversoria saecularia fieri. 38. Ne decimae exigantur a monachis. 39. De monachis. monachis. 41. Quod non liceat monachis conjugium. 42. Quod liberum sit clericis monachos fieri. 43. Quod tribus modis monachi fiant. 44. Ut monachi non morentur in urbibus. 45. Ne quis promoveat aliquem de alterius monasterio. 46. De milite non recipiendo sine consensu papae. 47. De his qui reddunt bona quae vovent. 48. De communi vita servanda. 49. Quod conversi non possint testari. 50. Ut monachi commatres non habeant. 51. Ut episcopus tantum monachos judicet. 52. Non licet monachis abbatem expellere. 53. De proprietate Romanae Ecclesiae quam dedit Gregorius papa ad construendum monasterium. 54. Ut altare erigatur ubi fontes fuerunt. 55. De pacto servando. 56. De implendis voluntatibus defunctorum. 57. De monacho qui servus receptus est. 58. De viro non recipiendo nisi uxor convertatur. 59. Quae sint deliciae monachorum. 60. De monachis infirmis. 61. Quod laicus plus monacho habeat. 62. De his qui tonsurantur sine eorum voluntate. 63. De his qui, dimissa tonsura, uxorem ducunt. 64. Ut monachi in ecclesia non praedicent. 65. De monacho non exhaeredando. 66. De substantia monachi monasterium relinquentis. 67. Ut episcopus non cogat abbatem ire. 68. De novis cellis. 69. Ut unus abbas duobus monasteriis non praesideat. 70. Quid habeat fundator in monasterio suo. 71. De traditione vel commutatione monasteriorum. 72. De translatione monasteriorum. 73. De incognito per biennium probando. 74. Quod abbas pro humilitate proprium locum deserere potest. 75. Abbatem ab episcopo non esse eligendum. 76. De abbate qui per cupiditatem quemlibet tondit. 77. Nullum invitum praeter justam causam in monasterium retinendum. 78. Ad episcopos monasteria pertineant. 79. De venditione abbatis ab episcopo revocanda. 80. Ut monachi non prohibeantur mortuos sepelire vel missas facere. 81. De virginibus. 82. Ut de juvencula abbatissa non sit. 83. De sacris virginibus indicta poenitentia. 84. Quae vivente viro alteri nupserit ei non debetur poenitentia nisi alter eorum moriatur. 85. De virginibus non velatis si deviaverint. 86. De virginibus non servantibus propositum. 87. De puellis devotis, si nupserint postea. 88. De consecratis, si nupserint. 89. De virginibus sacris quae vim barbaricam tulerint. 90. De raptoribus virginum. 91. Ut viduae votum habentes non nubant. 92. Ut diaconissa ante annos XL non ordinetur. 93. De prescriptione vel integritate locorum servanda. 94. De praescriptione Romanae Ecclesiae. 95. De terminis non transferendis. 96. Quando valeat triennalis possessio. 97. Ut dioecesis quae episcopum non habuit non habeat, et quae aliquando habuit habeat. 98. De episcopis qui ultra sex menses loca sua negligunt. 99. Quod clericis non valet praescriptio quam in rebus per renuntiationem habuerunt. 100. Ex quo die computatio praescriptionis incipiat. 101. Quod non valet mora quam necessitas facit. 102. Ut episcopus in propria cathedra assiduus sit.
 
 ### LIB. VI. De accusatione.
 
 
-[0563D] {#pl.149.0563d}
+[563D] {#pl.149.563d}
 LIB. VI. De accusatione.
 1. Ut adversus sacerdotes vox mortui non audiatur. 2. Ut criminosis non credatur. 3. Ut accusatio absentis non recipiatur. 4. Doctores non esse accusandos. 5. Ut minores majores suos non accusent. 6. Ut infamis non testificetur. 7. De examinando accusatore et de ordine totius causae. 8. Quod non nocet si fuerit extorta confessio. 9. De accusatione clericorum. 10. Quod non sit facile credendum. 11. De eo qui non probanda detulit. 12. Ut apostatae non accusent. 13. Ut qui nuper inimici fuerunt abjiciantur. 14. Ut viles non accusent. 45. Ut nihil fiat contra quemlibet accusatum. 16. Episcopos prius familiariter conveniendos esse quam accusandos. 17. Ut inimicis familiaribus non credatur. 18. Ut propria voce et praesente accusato accusatio fiat. 19. Ut primates notificent accusatis quod eis opponitur. 20. Quod non sint accusati recipiendi. 21. De judicandis episcopis. 22. De alicui liceat convolare ad alias provincias sine praejudicio rei ecclesiae. 23. Qui sint ab accusatione submovendi. 24. Qui sint infames. 25. Ut non accuset nisi accusatus expurget. 26. Ut nemo per scriptum accuset. 27. Quatuor personas necessarias esse et quod singulae faciant. 28. Ut servus aut libertus non accuset. 29. De pastore non reprehendendo, nisi erret, et ut expulsus restituatur priusquam accusetur. 30. Ut accusatores episcoporum tales sint ad minus quod provehi possint ad sacerdotium. 31. Accusatores sacerdotum tales sint quales sacerdotes eligi debent. 32. Ut majores non dedignentur a minoribus accusari. 33. De induciis accusatorum. 34. Non esse accusandum aliquem ut melior fiat. 35. Quales debeant esse advocati. 36. Quare licet recedere ante latam sententiam. 37. De difficili accusatione. 38. De his qui non possunt accusare. 39. De non admittendis ad accusationem. 40. Ut qui primum non probaverint ad caetera non admittantur. 41. De testibus non admittendis. 42. Quod pagani et haeretici non possunt accusare. 43. Ut clericus non tradatur ad saeculare judicium si non per missum episcopi. 44. Ne laicus criminetur clericum 45. De calumnia. 46. De pastore non accusando a subditis nisi in fide erraverit. 47. Qualiter episcopus audiatur. 48. Quod fiat cum testes desunt. 49. De poena quorumdam qui ab accusatis destiterunt. 50. Ne clericus apud praesidem accusetur. 51. Manifestum crimen egere accusatore. 52. De exspoliatis. 53. De expulsis.
 
 ### Lib. VI. De judiciis et judicibus.
 
 
-[0564D] {#pl.149.0564d}
+[564D] {#pl.149.564d}
 Lib. VI. De judiciis et judicibus.
 1. De praecipitanda sententia. 2. De examinatione temporum. 3. De numero et qualitate judicum. 4. Quod sit certa provincia. 5. Nullus episcopus invadat alienam dioecesim. 6. Ut non idem sit accusatores et judices. 7. De stulta diffinitione. 8. Ut nemo absens judicetur. 9. Ut actio die ventiletur. 10. De judicio renovando. 11. De contumeliosis in majorem natum. 12. A quantis audiatur episcopus, presbyteri diaconus. 13. De clericis qui ecclesiasticum judicium relinquunt. 14. De provocatione et judicibus et consensu electis. 15. Irrita est sententia episcopi sine clericorum sententia. 16. De episcopo qui alicui crimen impingit. 17. Ut clericus ab Ecclesia damnatus non defendatur. 18. De clerico petente cognitionem publicorum judiciorum ab imperatore. 19. De juris actione omnium judicum, et de foro competenti. 20. Ut extra provinciam non deferatur judicium. 21. Quibus actoribus oporteat judicari. 22. Quod licet papae condere novas leges. 23. De scriptis authenticis et apocryphis.
 
 ### LIB. VII. De unitate Ecclesiae.
 
 
-[0565A] {#pl.149.0565a}
+[565A] {#pl.149.565a}
 LIB. VII. De unitate Ecclesiae.
 3. Quod divisus ab apostolica sede in schismate 1. De haereticis et schismaticis. 2. Quid sit haeresis. est. 4. Ut laicus episcopum sub digna custodia dirigat ad papam. 5. Ut schismatici per publicas potestates opprimantur. 6. De schismaticis ad correptionem cogendis. 7. Quod nomina schismaticorum inter divina mysteria non sint recitanda. 8. De clericis in haeresin lapsis et post conversis. 9. Qui non sint inter haereticos habendi. 10. Quod haeretici amittant Spiritum sanctum. 11. Qui nescienter vel scienter haereticis se commiscent. 12. Quod potius sit moriendum quam de manu haeretici communicandum. 13. Cur Deus permittat fieri haereticos. 14. De excommunicato ut cohibeatur a saecularibus. 29. Quod necessitate faciente in omni loco possumus 15. De malis cogendis ad bonum. 16. Quod par culpa sit communicare haeretico vel communicari. 17. Ut decreta promulgata contra suscitatam haeresin inconvulsa permaneant. 18. De his qui sacrificant ritu paganorum. 19. De incantatoribus, et qui magos consulant. 20. De Judaeis. 21. Non licet Judaeo Christianum retinere. 22. Non fit facultas Judaeo vel pagano non edendi volentem fieri Christianum. 23. Ut Judaei non cogantur vi ad baptismum. 24. De baptismo et manuum impositione. 25. Ut manuum impositio fiat post baptismum. 26. Utrum majus fit baptisma, an manus impositio. 27. Quod non ab aliquo quam ab episcopo possit fieri consignatio. 28. De tempore baptizandi. baptizare. 30. Ut baptizetur iste de quo dubitatur. 31. Ut baptizandi pretia non exigantur. 32. Ut presbyteri pium modum non excedant. 33. Ut diaconus praesente episcopo non baptizet. 34. De uno patrino. 35. Quod tota Ecclesia singulos in baptismate parit. 36. De manumissione in baptismate. 37. De muliere praegnante baptizanda. 38. Ut omnes, sive parvuli sive juvenes, prius exorcizentur quam baptizentur. 39. Ut baptizatus ab haereticis sola manuum impositione confirmetur. 40. Quod haeretici solummodo ad speciem sacramenta habeant. 41. De baptizato abrepto. 42. De baptismo Epiphaniae. 43. De sacerdotibus rebaptizatis. 44. De clericis et monachis rebaptizatis. 45. De pueris rebaptizatis. 46. De baptizatis ab Acatio. 47. Quod baptizatis parvulis parentum peccata non nocent. 48. Ut baptizati ab haereticis his modis ad Ecclesiam revocentur. 49. De baptizato ab haeretico 50. De baptismo infirmorum. 51. De jejunio. 52. De jejunio Quatuor Temporum. 53. De quadragesimali jejunio. 54. De eo qui jejunium solvit. 55. Quae medicinae sint contrariae divinis praeceptis. 56. De clericorum abstinentia. 57. De discretione jejunandi et manducandi. 58. Quot modis vitium gulae obrepat. 59. Quod non prodest homini jejunare nisi cessat ab iniquitate. 60. De abstinentiae et jejunii discretione. 61. De constitutione. 62. De observatione circa mortuos. 63. Quod non liceat oblata offerre pro defunctis impiis. 64. Ut oblatio defunctorum non retineatur. 65. Ut pro sepultura nihil exigatur. 66. De conjugum sepultura. 67. De sepulcris in loco sacro. 68. De animae absolutione.
 
 ### LIB. VIII.-- De conjugio et adulterio et consanguinitate.
 
 
-[0566B] {#pl.149.0566b}
+[566B] {#pl.149.566b}
 LIB. VIII.-- De conjugio et adulterio et consanguinitate.
 6. De separatione eorum qui filios suos de fonte 1. De legitimis conjugiis. 2. De conjugio non solvendo. 3. Quod religionis causa non sint solvenda conjugia. 4. De uxore captiva. 5. Ut uxor reddatur marito de captivitate redeunti. 19. Quod non sit bigamus qui unam ante baptisma, susceperunt. 7. De conjugatis non separandis, si necessitate filios suos baptizaverint. 8. Ut omnis abstineat se a spirituali filia patrui sui. 9. Ut nullus filiam patris sui spiritualem ducat uxorem. 10. De marito qui ob frigidam naturam coire non potest. 11. De numero uxorum. 12. De numero maritorum. 13. Quod propter amentiam non sint solvenda conjugia. 14. Ut dimissor vel dimissa sic maneant, ut reconcilientur. 15. De illo qui uxoris infirmitati compatitur. 16. De numero nuptiarum. 17. De gentili qui gentilem dimittit uxorem. 18. De mulfere nuptias condemnante. aliam post baptisma acceperit uxorem. 20. Quod nuptiarum foedera inter ingenuos sint legitima. 21. Quod separata a viro flagitioso non possit aliam ducere. 22. De fide a conjugatis servanda. 23. Quod etiam ex male conjunctis possint fieri nuptiae. 24. Quod conjugium remaneat inseparabile. 25. Quod conjugium remaneat in separatis, sicut ordinatio in separatis. 26. De his qui rapuerint puellas simul habitantes. 27. Quod sponsae liceat eligere monasterium. 28. Quod non liceat alterius sponsam in matrimonium soctiri. 29. De puella desponsata ab alio corrupta. 30. De sponsis benedicendis. 31. Ut quidam ducat uxorem quam corrumpit. 32. De presbytera. 33. De diacona. 34. De monacha. 35. De commatre. 36. De sorore. 37. De nepte. 38. De virgine non desponsata. 39. De conjugiis quatuor generationis quondam Anglis permissis. 40. De conjugio vitando. 41. De his qui infra septimam generationem nescienter conjuncti sunt. 42. Ut conjunctio consanguineorum prohibeatur. 43. De his qui se proximis copulant. 44. Quod matrimonia affectu contrahuntur. 45. De affinitate ex decretis innocentii. 46. Ut conjugia a presbyteris, diaconibus, subdiaconibus contracta dissolvantur. 47. De cognata vel quam cognatus habuit. 48. Isidori capitula de septem gradibus consanguinitatis. 49. De diversa fornicatione. 50. De mulieribus fornicantibus. 51. De fornicatione presbyteri. 52. De muliere quae cum duobus fratribus nupserit. 53. De concupita muliere. 54. De Sodomitico scelere. 55. Quod propter quamdam fornicationem separatus vel separata nubere potest. 56. Quid fiat de illo qui filiam vel filiastram ad confirmationem vel fontem tenuerit 57. De varietate homicidiorum. 58. Quod detractor sit homicida. 59. De voluntario homicida. 60. De homicidio non sponte commisso. 61. De occiso poenitente. 62. De uxoris interfectore. 63. De poena matricidae. 64. De patricida et fratricida. 65. De interfectione impii. 66. De juramentis. 67. De perjurio pro vita redimendo. 68. De perjuro qui alios in perjurium ducit. 69. De eo qui sciens perjurat. 70. De eo qui contra id quod suspicatur jurat. 71. De perjurio in manu episcopi vel cruce. 72. Quod verum jurare non sit peccatum. 73. De juramento synodali. 74. Ut pueri ante quatuordecim annos non cogantur jurare. 75. Ut perjurium emendetur sicut adulterium. 76. De his qui per capillum vel per caput Dei jurant. 77. De incuatis juramentis non servandis. 78. Si utendum sit fide veritatis per falsos deos. 79. De perjurio cavendo etiam in communi loquela. 80. Quacunque arte verborum quis juret? 81. De multimodis juramentis et mendaciis.
 
 ### LIB. IX. De raptoribus et furibus.
 
 
-[0568A] {#pl.149.0568a}
+[568A] {#pl.149.568a}
 LIB. IX. De raptoribus et furibus.
 1. De membrorum truncatoribus et incensoribus. 2. Quod non furtum, sed mens juris attenditur. 3. De eo qui aliquem exspoliavit. 4. Quod non sit sumendum exemplum spoliandi. 5. Quod oblatio de rapina maculosa sit. 6. Ut pauperum defensio ab imperatore postuletur. 7. Peccatum esse diviti ablatum pauperi dare. 8. Rapinam esse inventa non reddere. 9. Regum esse oppresos liberare, nec effusionem sanguinis esse malos punire. 10. De puniendis malis. 11. De oratione qua orat ut temperentur interdicta. 12. Quibus licitum sit malos occidere. 13. Ut mali non occidantur, sed corrigantur 14. De tolerandis vel fugiendis vel impugnandis malis. 15. Quod bella cum benevolentia sint agenda. 16. De persequendis vel depraedandis hostibus. 17. De praedandis hostibus ecclesiae. 18. De eo qui, cum possit, injuriam non repellit a socio. 19. De poenitentia. 20. De reconciliatione poenitentis. 21. De utili poenitentia. 22. Quod non tam mensura temporis quam doloris consideranda est. 23. Ut poenitentia publice agatur. 24. Post dignam poenitentiam posse aliquem docere. 25. Cur prohibeatur clericatus post poenitentiam. 26. Quod oblata oporteat poenitentem restituere. 27. Quod nullum peccatum sine poenitentia remittatur. 28. Quod pro conversione necessaria fit poenitentia. 29. Quod venia non accipiatur sine poenitentia. 30. Ne aliquis episcoporum alienum poenitentem suscipiat. 31. Indulgentia Dei nisi supplicationibus sacerdotum obtineri nequit. 32. De his qui se occulto crimine contaminarunt. 33. Quod par causa fit mulieris adulterium et viri adulterium. 34. De justa et injusta misericordia. 35. De persequentibus sacerdotes. 36. De cruce et imagine. 37. De reconciliatione excommunicatorum.
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 Juvat Domnizonem presbyterum O. S. Benedicti Canossensem et S. Anselmi coaevum de sancto nostro loquentem audire (Vita comitissae Mathildis, auctore Domnizone, lib. II, cap 3, apud Muratori SS. rer. ital. t. V, pag. 369 [Patrol. tom. CXLVIII]) : Huic similis, credo, fuit hoc in tempore nemo. Officium duplex monachorum pontificumque Nocte die complens, corpus macerabat ut hostem; Catholicus coelebs, pius et sobrius fuit aeque. De cujus vere tristantur morte fideles; Schismatici gaudent: erat his contrarius autem. Quem, sibi commissum per Gregorium, comitissa, Ut decuit digne sepelivit moesta benigne, Artus Anselmi condivit Mantua terris: De quo quod gliscit, monstrasti, Christe, Mathildi: Nam virtute tua fecit miracula plura. Servulus iste tuus de sanctis exstitit unus Catholicae parti signum quasi debilitatis, Inde triumphando gaudet comitissa precando. « Hic introducendus videtur praecipuus virtutum ejus sectator et haeres, beatus videlicet Anselmus Ecclesiae Lucensis antistes: qui ante omnia id studii semper habuit ut imitaretur cum in omnibus, adeo ut discrepare ab illo prorsus nollet in aliquo. Deinde quidquid in eo fuit, illius semper meritis attribuit. Gregorius namque veluti fons erat, Anselums quasi rivus fluebat, et arida irrigabat. Ille quasi caput totum corpus gubernabat; iste ceu manus studiosa, quod injunctum superabat. Ille sicut sol illuminavit omnia; iste velut splendor declaravit singula. » (Append. ad Marianum Scotum, ad a. 1082.) « Multa sibi sacris ex Scripturis divinitus exposita cognovimus, quorum aliqua ab ipso habemus scripta, aliqua retinemus in memoria; multos libellos propriis manibus conscripsit: Apologeticum unum ex diversis sanctorum Patrum voluminibus compilavit, quibus domni papae sententiam et universa ejus facta atque praecepta canonicis defenderet rationibus et approbaret orthodoxis auctoritatibus. In lamentationes Jeremiae dilucidissimam fecit expositionem. Psalterium quoque rogatu benedictissimae Dei anciilae Mathildae exposuit Inculentissime, breviter quidem, sed utiliter, usque ad illum in locum, ubi ait: Benediximus vobis in nomine Domini. » (Vita S. Anselmi, § 20, pag. 654, apud Bolland. Acta SS. ad 18 Martii, t. II, pag. 654, et apud Mabillon. Acta SS. O. S. Benedicti Saec. VI, p. II, pag. 480, edit. Venet. Eadem S. Anselmi Vita una cum variis ejusdem sancti opusculis a celeberrimo Luca Waddingio edita fuit Romae 1657, in-4.) Ampliss. Collect. concilior., t. XVIII, p. 221. De antiquis canonum collectionibus, etc., p. IV, cap 13, pag. 640-643, edit. cit. (Patrologiae tom. LVI, Opp. S. Leonis Magni III, init.) De claris archigymnasii bononiensis professoribus t. I, in append. num. 5, pag. 191-194. Bononiae 1769, in-fol.
 
 
-[0538D] {#pl.149.0538d}
+[538D] {#pl.149.538d}
 Ampliss. Collectio concil. t. XX, p. 660-663. Innocentii epistola est: Ut homines non prohibeantur accipere monachilem habitum in fine, neque sepeliri in monasteriis nisi excommunicati.
 « Innocentius episcopus, servus servorum Dei, venerabilibus fratribus R. Mediolanensi archiepiscopo, Ar. Cumano et J. Laudensi episcopis, salutem et apostolicam benedictionem.
 « Perlatum est ad aures nostras quod, contra Romanae Ecclesiae privilegia, quaedam nova et inaudita in vestris parochiis statuere contendatis, ut videlicet nullus deinceps saecularium in monasteriorum cimiteriis tumuletur; et si quis infirmitate praeventus se monachum fieri postulaverit, nullatenus suscipiatur. Mandamus itaque vobis et universo clero vestro quatenus ab hujusmodi praesumptione omnimodis desistatis, et eos qui in vita vel in morte in monasteriis converti vel sepeliri decreverint, ut, juxta consuetudinem hactenus habitam, eis liberam licentiam permittatis per apostolica vobis scripta mandando praecipimus, nisi forte excommunicati fuerint. Dat. Later. VIIII Maii. » Ballerinii loc. cit., p. IV, cap. 15, pag. 657-661. Ballerinii loc cit., p. IV, cap. 14, pag. 646-656. Loc. cit. Cf. adnot. 25, supra.
 
 
-[0541C] {#pl.149.0541c}
+[541C] {#pl.149.541c.2}
 Pauca tantum exempla haec probent. Sequentia capitula Collectionis Anselmo dedicatae in opus S. Anselmi transierunt.
 Ans. dic. lib. I, cap. 1, 10, 11, 17, 20, 21, 24, 27, 31, 38, 41, 42, 52, 64, 65, 67.
 Ans. Lucens., lib. III, c. 1; lib. II, c. 4; lib. I, c. 67, 34; lib. II, c. 47; lib. I, c. 14, 17; lib. II, c. 8, 49, 75; lib. I, c. 35; lib. IV, c. 29; lib. II, c. 62, 37, 25.
@@ -364,22 +363,22 @@ Ans. dic. lib. III. cap. 28, 32, 36, 44, 46, 52, 68, 73.
 Ans. Lucens., lib. III, c. 34, 30, 13, 35, 55, 14, 44, 46.
 
 
-[0541D] {#pl.149.0541d}
+[541D] {#pl.149.541d}
 Ans. dic. lib. IV, cap. 138, 141, 151, 152, 156, 157, 158.
 Ans. Lucens., lib. VII, c. 60, 59, 58, 57, 55, 54, 52, etc.
 Capitula haecce modo indicata Anselmiana in nulla alia canonum Collectione quam in illa Anselmo dedicata occurrunt. Vide quae de Athanasii Bibliothecarii Libro pontificum docti ejus editores L. A. Muratorius, Blanchini et Vignoli adnotent. Haud spernenda est doctissimi Pertzii, recentissimi monumentorum Germaniae editoris, disquisitio de Anastasio nostro in Itinere ejus Italico, Hannoverae a. 1823 edito. Liber diurnus Romanorum pontificum typis primum excusus fuit a docto J. Garnerio S. J. Parisiis 1680. Mabillonius in Museo Italico t. I, pag. 33 sq., monumenta quaedam inedita in appendicem Libri diurni adjecit, quae una cum Libro ipso diurno a Garnerio edito recusit 1. Chr. God. Hoffmann. Nova scriptorum et monumentorum collectio, Lipsiae 1735, tom. secundus in 4. P. J. de Riegger Viennae Austriae 1792 in-8o. Quid de hoc libro sentiendum consule eruditos editores monumentorum Ordinis Romani, Georgium Cassandrum, Melchiorem Hittorpium, Georgium Ferrarium, J Mabillonium Edm. Martenium et Durandum. Tom. XVII, p. 247.
 
 
-[0542C] {#pl.149.0542c}
+[542C] {#pl.149.542c}
 Cf. lib. V, cap. 6, d. 1, De cons., c. 7. Dat. Idib. Aprilis. lib. V, cap. 7, Dat. XIII Kal. Aug. C. 16. q. 7, c. 26; lib. V, cap. 19. Dat. Idus Maiarum Asterio et Praesidio V. V. coss. C. 13, q. 1, c. 1
 
 
-[0542D] {#pl.149.0542d}
+[542D] {#pl.149.542d}
 Lib. V, cap. 47, Joannis P. VIII decretum de ecclesiarum violatoribus, quod Baluzius primum edidit Miscellaneor. t. VII, pag. 352, Parisiis, 1705, in-8o, et t. I, pag. 402, editionis Dom. Mansi, Luccae, 1751, in-fol. et in ejusd. Collect. concil. ampliss. t. XVII, p. 244. Lib. V, cap. 51, S. Leonis P. IX decretum contra exemptionem monachorum cum integriori inscriptione quam quae in actis conciliorum legitur: Leo episcopus, servus servorum Dei, omnibus fidelibus in Christo per totam Italiam.--Data Romae, mense Aprilis die XX, indictione quinta.
 Cf. Collectiones concilior. Labbe et Cossart. t. IX, col. 484; Harduini t. VI, p. I, p. 961; Coleti Venet. t. XI, p. 1353; Mansi t. XIX, p. 670.--Haec pauca exempla sufficiant. Regest. S. Gregorii lib. II, ep. 3, pag. 101 edit. Venetae, t. VII. Inter Opera S. Leonis, p. I, t. III, pag. 473-622. Venetiis 1757, fol. T. VI, pag. 1109-1230. D. 50, c. 44, C. 26, q. 5, c. 3, et C. 32, q. 5, c. 9. Reliqua, quae ex hisce Martini Braccarensis capitulis in Gratianum abierunt, sunt: D. 18, c. 15. D. 23, c. 32. D. 24, c. 7, D. 27, c. 1. D. 28, c. 12. D. 30, c. 17. D. 34, c. 12, 17 et 18. D. 44, c. 12. D. 50, c. 8 et 22. D. 54, c. 7. D. 55, c. 9. D. 63, c. 6. D. 64, c. 7. D. 65, c. 2. D. 92, c. 3, 4 et 9. D. 95, c. 11. C. 1, q. 1, c. 67. C. 1, q. 7, c. 22. C. 6, q. 4, c. 2. C. 8, q. 1, c. 4. C. 9, q. 3, c. 1. C. 10, q. 2, c. 7 et 8. C. 11, q. 3, c. 7. C. 12, q. 1, c. 20. C. 14, q. 4, c. 4. C. 15, q. 8, c. 4. C. 17, q. 4, c. 38. C. 21, q. 5, c. 5. C. 26, q. 5, c. 3. C. 26, q. 6, c. 6. C. 26, q. 7, c. 13. C. 27, q. 1, c. 8 et 26. C. 32, q. 7, c. 9. C. 33, q. 4, c. 9. D. 1, De cons. c. 29, D. 2. De cons. c. 4 et 18. D. 3, De cons. c. 7. D. 4. De cons. c. 59, 116 et 124. Fagnanus in Commentario ad caput secundum De bigamis, tom. I, pag. 450. Venetiis 1709, fol. Concil. tom. IX, pag. 845-860. Bibliotheca juris canonici veteris, tom. I, in append. pag. 7-32. Parisiis 1661, fol. Collect. concil. tom. III, pag. 390. Loc. cit., p. IV, cap. 2, pag. 578-582. Omnium doctissime de hisce S. Martini Braccarensis capitulis disseruit Antonius Augustinus, De emendatione Gratiani dialogor. lib. prior. dialog. X, XI et XII, apud Galland. t. II, pag. 290-314, ed. cit., et post eum Carol. Sebast. Berardus, antecessor Taurinensis, in opere: Gratiani canones genuini ab apocryphis discreti, corrupti ad emendatiorum codicum fidem exacti, difficiliores commoda interpretatione illustrati. Venetiis, 1777, t. I, cap. 33, pag. 292-309. C. 2, q. 3, c. 3 et 4. C. 2, q. 6, c. 40. C. 2, q. 7, c. 50 et 33. C. 3, q. 5, c. 7. C. 3, q. 6, c. 16 et 18. C. 3, q. 7, c. 1. C. 3. q. 11, c. 3. C. 4, q. 6, c. 4. C. 5, q. 1, c. 1. C. 5, q. 3, c. 1 et 2. C. 5, q. 6, c. 1 et 5. C. 6, q. 1, c. 2 et 6. C. 11, q. 1, c. 48 et 49. C. 25, q. 4, c. 3, et C. 25, q. 1, c. 11. Operum t. III, pag. 349-369. Lucae, 1767, fol. Mansius capitula Adriani P. una cum Ant. Augustini Commentario recusit Collect. concil. t. XII, pag. 903-936. Vide quae C. Seb. Berardus de hisce capitulis adnotat: Gratiani canones, etc., t. I, pag. 350-355, ed. cit. In sylloge nostra dissertatio IV.
 
 
-[0546D] {#pl.149.0546d}
+[546D] {#pl.149.546d}
 Gratianus, in quantum fieri potuit, ordinem operis Anselmiani secutus est; pauca tantummodo exempla hoc comprobent.
 Ans. lib. I, cap. 11, 16, 31, 37, 39, 57 et 65.--C. 24, q. 1, c. 18, 15, 16, 10, 13, 22, 25; lib. I, c. 20, 25, 54.--C. 9, q. 3, c. 13, 14, 15.--lib. I, c. 33, 44, 46, 50.--C. 25, q. 1, c. 1, 2 et 4.
 Ans. lib. II, cap. 6, 7, 8, 10.--C. 2, q. 6, c. 8, 6, 4, 2.
@@ -388,34 +387,34 @@ Ans. lib. IV, cap. 1, 2, 5, 6, 7.--C. 25, q. 2, c. 1, 2, 7, 8, 9.
 Ans. lib. V. cap. 1, 2 et 3.--C. 24, q. 1, c. 18, 19, 20; lib. V, c. 4, 5, 6, 12, 16, 1 21, 22, 23.--D. 1, De cons., c. 6, 5, 7, 19, 36, 38, 21, 22, 16. Lib. V, c. 59, 60, 61.--C. 18, q. 2, c. 25, 26, 27; lib. V, c. 72, 73, 74, 75.--C. 16, q. 7, c. 40, 36, 35, 33.
 
 
-[0547D] {#pl.149.0547d}
+[547D] {#pl.149.547d}
 Ans. lib. VI, cap. 27, 28, 29, 30, 31.--D. 79, c. 9, 4, 3, 5, 6. Lib. VI, c. 42, 43, 54, 56.--D. 64, c. 6, 8, 1, 5; lib. VI, c. 64, 65.--C. 7, q. 1, c. 5 et 6. Lib. VI, c. 91.--95, 97, 99, 100.--D. 100, c. 1, 2, 9, 7, 8, 5, 11, 4. Lib. VI, c. 100-106, 107-111.--C. 7, q. 1, c. 34, 43, 31, 34, 35, 42, 44. Lib. VI, c. 121, 123, 129, 130. C. 23, q. 8, c. 26 et 27.--D. 99, c. 4 et 5.
 Ans. lib. VII, cap. 2-8.--C. 12, q. 1, c. 5, 8, 9, 3, 10, 11, 14, 1. Lib. VII, c. 18-20, 21-23, 32-34.--D. 50, c. 60, 56, 58.--D. 98, c. 1-3.--D. 55, c. 6, 7, 12. Lib. VII, c. 38-40.--D. 75, c. 3, 4, 7. Lib. VII, c. 48-55.--D. 33, c. 20, 19, 18, 17, 16, 15, 11, 7. Lib. VII, c. 56-58, 66 et 67, 108-110, 114 et 115.--D. 93, c. 13-15.--D. 92, c. 1 et 2.--D. 38, c. 3 5.--D. 68, c. 4 et 5.
 Ans. lib. VII, c. 140-142.--D. 81, c. 20, 21, 30, 31.--Lib. VII, c. 185, 186.--C. 18, q. 2, c. 19 et 20.
 
 
-[0548C] {#pl.149.0548c}
+[548C] {#pl.149.548c.2}
 Ans. lib. IX, cap. 22, 23, 25.--D. 5, De cons. c. 1, 2 et 3.
 
 
-[0548D] {#pl.149.0548d}
+[548D] {#pl.149.548d}
 Ans. lib. X, cap. 7-9, 18-20.--C. 27, q. 2, c. 30, 46, 49, 19, 21, 22.--Lib. X, c. 27, 28.--C. 30, q. 3, c. 1 et 2.
 Ans. lib. XI, cap. 51-54, 130 et 140.--C. 22, q. 5, c. 1-4,--D. 1, De poenit., c. 81 et 82.
 Ans. lib. XII, cap. 13, 14, 16, 18, 25-27, 32-34, 36.--C. 11, q. 3, c. 16 19, 27, 6, 9, 20, 3-5. Lib. XII, c. 41, 42, 44, 48, 52.--C. 24, q. 1, c. 31, 33, 34, 23, 30. Lib. XII, c. 45-47, 49-50, 53, 54-56, 64 et 65.--C. 23, q. 5, c. 42-45.--C 24, q.3, c. 26-28, 31.--C. 23, q. 4, c. 37-39, 18, 4.
 Ans. lib. XIII, cap. 3 et 4, 10-12, 15, 16, 28 et 29.--C. 23, q. 1, c. 1-3.--C. 23, q. 5, c. 1-3--C. 23, q. 4, c. 42 et 43, 48 et 49. Ita ex Gr. cap. 152 libri XI in sex partes discerpsit: D. 1. De poenit, cap. 50-56. Apud Galland. pag. 589, tom. II, edit. cit. « Anselmi Augustini Tarraconensis pontificis Vitae Historia quam Hispanice scribebat Gregorius Mayansias Siscarus, nobilis Valentinus, Hispaniarum regis bibliothecae custos et codicis Justinianei in Valentina academia interpres: Latine vertebant Fabius Prosper Cenamius et Joannes Baptista Montecatinius patricii Lucenses. » Inter Opera Ant. Augustini t. I, pag. XLI. Lucae, 1776, in-fol. Praefatio in Antonii Augustini dialogos De emendatione Gratiani, § XIX, pag. 215. Apud Galland. t. II. Notizie istoriche di S. Anselmo. Verona 1737, in 4o. S. Anselmi epistola nunc primum vulgata acc. in decretum ms. S. Anselmi animadversiones. Lucae. 1821, in 8o Loc. cit., p. IV, c. 13, § 8, p. 648.
 
 
-[0553C] {#pl.149.0553c}
+[553C] {#pl.149.553c.2}
 Nimis longum esset si hic fuse demonstrare vellemus quomodo Collectio nostra cum illa Anselmi in omnibus suis partibus cohaereat. Pauca exempla sufficiant,
 Lib. I, c. 1-8, 9-20, 23-30; Anselm. lib. I, c. 1-8, 10, 11, 13, 14, 15, 16, 17, 18-21, 22-31.
 Lib. II, cap. 1 et 2, 4-10. Anselm. lib. VI, cap. 35. Lib. VII, cap. 109, 30. Lib. VI, cap. 74, 17, 18, 19, 137. 21.
 
 
-[0553D] {#pl.149.0553d}
+[553D] {#pl.149.553d}
 Lib, VIII, cap. 1-3, 3-7, 9-11. Anselm. lib. X, c. 1, 2, 5, 20, 18, 19, 29 et 39, etc. Transcripsimus canonem lib. IV, fol. 47, ex Collectione Hibernensi, quem nullibi reperiri potuimus, quique antiquam Ecclesiae Hibernensis et Anglicanae disciplinam poenitentialem respicit. « Sancta Hibernensis synodus cui praefuit Leo S. R. Ecclesiae episcopus, tempore Caroli regis Francorum, cum Theodorico Anglorum et Hibernensium archiepiscopo multisque illarum regionibus episcopis de lapsu sacerdotum sic ait: Sacerdos si suggerente diabolo in fornicationem cecidit, et Deo miserante ad poenitentiae remedia confugit, IV annis in hunc modum expiabitur. Imprimis XL diebus et noctibus se expurget tuto loco remotus in solo pane. Quibus exactis primo anno primoano prosequitur similiter in pane et aqua, exceptis Dominicis diebus et paschalibus praecipuis festivitatibus, in quibus vino et omnibus pulmentis uti poterit, excepta sola carne. Caeteris vero diebus sola aqua et pane sit contentus, et tunc considerata personae qualitate in his indulgeatur ei de modico vino, legumine, lacte, pomis, pisciculis et oleribus, sicut suo confessori visum fuerit. Igitur decurso primo anno statim sacri corporis et sanguinis particeps fiat. Psalmos cum fratribus ultimus in choro canat et ad pacem veniat, minora gerat officia. Secundo anno tres legitimas ferias in unaquaque hebdomada expleat in pane et aqua. Expletis duobus annis si juxta praefixos poenituit, episcopus eum in suum gradum poterit revocare. » Cf. D. 82, c. 5.
 
 
-[0554D] {#pl.149.0554d}
+[554D] {#pl.149.554d}
 En quaedam exempla.
 Lib. III. c. 3, 6 et 12, ex Burch. lib. III, c. 63, 225, 90, 41, 39.
 Lib. V, c. 2, 4, 7, 12, 22, 23. Burch. lib. XI, c. 38, 31, 43, 36, 48.

@@ -1,17 +1,17 @@
 ---
-id: pl.096.2322
-sigla: pl.96.chronicle-of-the-visigothic-kings
+id: pl.096.2322.la
+work: pl.096.2322
 title: "Chronicle of the Visigothic Kings"
-work: "Chronicle of the Visigothic Kings"
 creator: "Uncertain author (Julian of Toledo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2322.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Chronicle of the Visigothic Kings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author (Julian of Toledo?)  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Chronica regum Wisigotthorum
 CHRONICA REGUM WISIGOTTHORUM.

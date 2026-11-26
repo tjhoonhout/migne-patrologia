@@ -1,17 +1,17 @@
 ---
-id: pl.202.5164
-sigla: pl.202.exposition-on-the-song-of-songs
+id: pl.202.5164.la
+work: pl.202.5164
 title: "Exposition on the Song of Songs"
-work: "Exposition on the Song of Songs"
 creator: "Gilbertus Foliot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5164.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Exposition on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Gilbertus Foliot  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Expositio in Cantica canticorum
 GILBERTI FOLIOT EPISCOPI LONDINENSIS EXPOSITIO IN CANTICA CANTICORUM. EDIDIT PATRICIUS JUNIUS BIBLIOTHECARIUS REGIUS. (Londini, ex typographio regio, 1638, in-4o.)
@@ -1228,5 +1227,5 @@ Haec Sponsi est ultima commonitio, qua Sponsam de laude sua commonet, dicens, «
 Haec est Ecclesiae ultima responsio, qua respondet Sponsa Dilecto suo, dicens, « Fuge, Dilecte mi. » Hanc Sponsus de laude commonet, hortatur ut laudem personet, non quod velit, quod nunc cantica laudis incipiat, sed exspectata communi omnium resurrectione, cum Sponsus in nube venerit, cum ejus adventum angelus clara voce personuerit, dicens, « Ecce Sponsus venit, Exite obviam ei (Matth. XXV, 6) ; » cum ad 71 resurgendum omnes tuba lugubris insonuerit, et Judex stipatus Angelis, in sede suae majestatis sederit, et ei, nullo excepto, mundus occurrerit, et horrendam in reprobos sententiam tulerit, et dederit electis suis omnibus sententiam quam dicturus est, « Venite, benedicti Patris mei, possidete paratum vobis regnum a constitutione mundi. » Tunc quidem Ecclesiae cum sanctis omnibus personabit laus et gratiarum actio, qualis audita non est a seculo, cunctique ejus laudis participes in secula benedicentur a Domino. Quod quia diligenti se Sponsae praemonstratum est, ideo non indignando, sed moram hanc patienter sustinendo, sic respondet, « Fuge, Dilecte mi, » quod est, a nostris te conspectibus ad praesens abstrahe; in hoc similis assistens capreae hinnuloque cervorum, quae munda quidem animalia sunt, et a conspectibus hominum se in jugis montium continentia. Quos quidem montes, ubi iste cervorum hinnulus habitat, ut a caeteris montibus discernat, addit, « aromatum. » Montes enim aromatum sunt sancta angelorum agmina, virtutumque omnium coelestium habitacula, a quibus spirant omnes aromatizantes gratiae, quas certum est Domino complacere. His Dominus de se vitae diffundit balsamum, ut eo peruncti jam vivant in aeternum: cui nimirum unctioni, Ecclesia se participem fieri desiderans, et ad hanc semper in his quae dicta sunt suspirans, osculum sibi dari sanctissimae jucunditatis expetiit, et jam nunc quod illud sit acceptura post paululum cum tota sui plenitudine, certissima Sponsi sui promissione certificata conquiescit.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 Forte describendum. Forte discernat. Forte, spe. Forte duximus. Forte in mortalium. Forte accendimur. Forte infirmat. Forte invalescit. Forte creatori. Forte ibique. Forte se. qui alio. f. bona. f. obvolvit, ut infra. f. et. Joannis etiam Apocalypsis. f. id castitate perimatur. f. mentis. f. fertur. f. addictas. Ministeria. f. auditoribus convenientia suspiciuntur ministrare. f. sinit. f. ministerio. f. laedit. f. De. f. quod. f. Huic. f. jamque. f. add. post. f. Designantur. f. hos f. minas et caedes. f. superata. f. constringuntur. f. homicidium. f. cohibent. f. subito, vel, cum dicto. f. una. f. quod usque. f. Nolentes f. quid facere debeat. F. quae prima et praecipua est. F. contemnunt. F. earum. F. notabile. F. praecedit. F. calcabat. F. numerabimus. F. pulchritudinem. F. unitos. F. aeternitatem. F. ita. F. simul nardo. F. astiterat. F. ut. Forte: Conficit et pluviae quemdam sic efficit imbrem. F. discretionis F. quod. F. add. credentibus. F. add. una cum. F. binario. F. spr f. martyrum notat passiones. F. adornatur. F. fragrant. F. palma utriusque sexus hominibus indulta, prae caeteris se aliquid promeruisse intelligantur. F. gressus. F. vesper. F. suppl. genus F. resuscitandum.

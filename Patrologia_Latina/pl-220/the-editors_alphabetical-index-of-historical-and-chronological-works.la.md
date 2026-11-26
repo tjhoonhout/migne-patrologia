@@ -1,17 +1,17 @@
 ---
-id: pl.220.3937
-sigla: pl.220.alphabetical-index-of-historical-and-chronological-works
+id: pl.220.3937.la
+work: pl.220.3937
 title: "Alphabetical index of historical and chronological works"
-work: "Alphabetical index of historical and chronological works"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220–1008"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3937.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Alphabetical index of historical and chronological works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220–1008  
-
 [220] {#pl.220.220}
 Index alphabeticus operum historicorum et chronologicorum
 CLXXVIII. INDEX ALPHABETICUS OMNIUM OPERUM HISTORICORUM ET CHRONOLOGICORUM, QUAE IN PATROLOGIAE LATINAE CURSU REPERIUNTUR, JUXTA NATIVUM UNIUSCUJUSQUE TITULUM EXARATUS.

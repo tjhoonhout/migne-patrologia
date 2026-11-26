@@ -1,17 +1,17 @@
 ---
-id: pl.157.7694
-sigla: pl.157.letter-to-pope-paschal
+id: pl.157.7694.la
+work: pl.157.7694
 title: "Letter to Pope Paschal"
-work: "Letter to Pope Paschal"
 creator: "Pibo of Toul"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7694.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Letter to Pope Paschal
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Pibo of Toul  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Epistola ad Paschalem papam
 EPISTOLA PIBONIS AD PASCHALEM PAPAM.

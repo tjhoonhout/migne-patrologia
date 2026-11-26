@@ -1,17 +1,17 @@
 ---
-id: pl.087.78
-sigla: pl.87.epistle
+id: pl.087.78.la
+work: pl.087.78
 title: "Epistle"
-work: "Epistle"
 creator: "Pope Adeodatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/78.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Pope Adeodatus  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Epistola
 EPISTOLA ADEODATI PAPAE AD UNIVERSOS GALLIAE EPISCOPOS, Qua immunitatem ab episcopali potestate concedit monasterio sancti Martini Turonensis, exceptis ordinatione sacerdotum et confectione chrismatis ( Ann. 674).(Ex Brequigny, Diplomata, Chartae, Leges.)
@@ -30,5 +29,5 @@ Dilectissimis fratribus universis episcopis in Galliae partibus commorantibus, A
 Bene valete dilectissimi fratres.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Saepissime typis mandata, cujus praecipuas tantum Editiones memorabimus. Vulgaverunt Papirius Massonius, de Roman. Pontif., fol. 118, vo, ex tabulario sancti Martini Turonensis; auctores Galliae Christianae, prior Edit., t. I, pag. 741, ex regesto panchartae nigrae sancti Martini, Launoius, in Disquisitione de juribus hujus ecclesiae, pag. 3 et 5, cum variis lectionibus; Cointius, in Annalibus, t. III, pag. 708; Mansi, Collectio conciliorum maxima, t. XI, col. 103. Exstat etiam in collectionibus conciliorum Sirmondi, t. I, pag. 507; Labbei, t. VI, pag. 523; Harduini, t. III, col. 1007, etc. Recudimus ad fidem apographi in judicium prolati anno 1708, et editi ad calcem defensionis jurium ecclesiae sancti Martini, inter prob. pag. 1, ab archiepiscopo Turonensi impugnatorum. Dicitur exscripta ex Exemplari quod saeculo quidem IX exaratum fuit, sed quo non exstabat antiquius; autographum enim jam perierat. Controversia de immunitate monasterii sancti Martini ab episcopali jurisdictione saepe et diu agitata fuerat. Adeodati epistolam qua potissimum nititur, oppugnaverat Launoius in Assertione inquisitionis suae de privilegio sancti Medardi Suessionensis, part. III, cap. 20; Monsnerius vero, in libro de Juribus ecclesiae sancti Martini propugnatis, cap. 1, epistolam Adeodati tueri conatus est. Illam Launoius iterum oppugnavit, in Examine privilegiorum sancti Martini, pag. 7 et seq. Hujus objecta nisus est refellere ecclesiae sancti Martini in judicio defensor, anno 1709. Launoii objectiones Cointius, Ann. t. III, pag. 709 et seq. longo ordine recenset, et cum Monsnerii responsionibus confert, ac, re omni diligenter perpensa, arbitratur nihil in epistola Adeodati occurrere quod formulae privilegii a Marculfo exhibitae, lib. I, form. 1, refragari videatur; ita ut illa nec supposititia videatur, nec subreptitia. His immorari diutius non sinunt notis nostris praescripti fines. Fas sit tantummodo dixisse bullam de qua agitur solemni judicio curiae Parisiensis, diei 13 Aprilis anni 1709, pro legitima fuisse habitam. Characteres chronologici nulli. Cum autem sedem pontificalem occupaverit Adeodatus ab anno 672 ad annum 675, epistolam ab ipso emissam fuisse conjicere licet, cum Cointio, anno 674.

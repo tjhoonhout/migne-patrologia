@@ -1,17 +1,17 @@
 ---
-id: pl.129.1631
-sigla: pl.129.historical-notice-on-liutbert-of-mainz
+id: pl.129.1631.la
+work: pl.129.1631
 title: "Historical notice on Liutbert of Mainz"
-work: "Historical notice on Liutbert of Mainz"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1631.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Historical notice on Liutbert of Mainz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Notitia historica
 NOTITIA HISTORICA.(Gall. Christ. vet., tom. l. in archiep. Mogunt.)

@@ -1,17 +1,17 @@
 ---
-id: pl.194.5148
-sigla: pl.194.preface-to-the-book-on-the-investigation-of-the-antichrist
+id: pl.194.5148.la
+work: pl.194.5148
 title: "Preface to the book on the investigation of the Antichrist"
-work: "Preface to the book on the investigation of the Antichrist"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1479D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5148.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Preface to the book on the investigation of the Antichrist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194–1479D  
-
 [194] {#pl.194.194}
 Praefatio in librum de investigatione antichristi
 GERHOHI PRAEFATIO IN LIBRUM DE INVESTIGATIONE ANTICHRISTI.(Opp. Jacobi Grotseri, t. VI, p. 243.)

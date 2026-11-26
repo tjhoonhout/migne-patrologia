@@ -1,17 +1,17 @@
 ---
-id: pl.012.2621
-sigla: pl.12.selected-testimonies
+id: pl.012.2621.la
+work: pl.012.2621
 title: "Selected testimonies"
-work: "Selected testimonies"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2621.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Selected testimonies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Various authors  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Selecta testimonia
 SELECTA VETERUM TESTIMONIA DE S. PHILASTRIO.
@@ -148,5 +147,5 @@ NOTA. Sunt qui scribant Philastrium concilio Nicaeno sub S. Silvestro papa, et C
 Videri praeterea potest Tillemontius, tom. VIII Memor., p. 541, etc.
 
 
-[12] {#pl.12.12}
+[12] {#pl.12.12.2}
 Gaudentius Sermonem illum habuit decimo quarto episcopatus sui anno. Memoria Philastrii 18 Jul., Gaudentii celebratur in Martyrologio Rom. 25 Octob. Blondellus, lib. de Eucharistia pag. 36, tradit Gaudentium obiisse A. C. 404. Sed Tillemontius tom. X. pag. 588, probat vixisse adhuc 406, immo 410, si idem est cui Rufinus versionem Recognitionum Clementis inscribit. Habuit hanc homiliam Gaudentius, Philastrii successor, S. Ambrosio adhuc superstite, cujus meminit his verbis: Sed beatus pater Ambrosius, caeterique venerandi Antistites sacramento, quo temere vos ipsos obligastis, astricti, tales ad me epistolas cum vestra legatione miserunt, ut sine damno animae meae ultra jam resistere non valerem, cui ab Orientalibus quoque episcopis, nisi meum ad vos reditum pollicerer, salutaris communio negaretur. Atque iterum, quibusdam interjectis: Obsecro communem patrem Ambrosium, ut post exiguum rorem sermonis mei, ipse irriget corda vestra divinarum mysteriis litterarum. Fallitur Thomas Malvenda, qui lib. de Antichristo p. 108, perspicuum sphalma Baronii vocat, quod ex hisce Gaudentii verbis Philastrium superstite adhuc Ambrosio obiisse conclusit. Obiit S. Ambrosius A. C. 397, prid. non. April. At Philastrii mortem ad A. 387 refert Labbeus tom. II, de Script. Eccles., p. 213. Hunc numerum non tantum Augustini codices hoc loco, et cap. 41 constanter praeferunt, sed etiam auctor appendicis ad Ildefonsum de Script. Eccles. cap. 3 et Trithemius c. 84 Augustini vestigiis insistentes confirmant. In edito autem Philastrii libro non plures post adventum Domini reperias haereses quam CXXII, et credibile est capita postrema libri Philastrii, in quo nullum clausulae vestigium, intercidisse. Etiam ante Philastrium scripsit Epiphanius, ex cujus scriptis ille profecit. Prolixissimum librum vocat non ob magnitudinem voluminis, sed ob prolixum haeresium quas commemorat numerum epiphaniano longe majorem. Per Venetenses fratres a Damaso, et apud Theodoritum II, 22, Hist., Sozomennm VI, 23, et Nicephorum XI, 31 (ubi eadem epistola Graece legitur), intelligi Philastrium et Evagrium, uti per Gallos Hilarium, notavit Valesius p. 142, ad Sozomenum. In Corporibus Conciliorum tom. II Labbei, p. 979, et tom. I Harduin. p. 825, et inter S. Ambrosii opera tom. II edit. novae Benedictinor. p. 802, nec non inter Vigilii Tapsensis scripta in lucem edita a Francisco Chiffletio. Cap. 122. Cap, 79 de Haeres. In editis tantum sunt 122, ut supra ad Augustini locum notavi. In editis non plures sunt quam 150. Idem Trithemius, cap. 95, etiam Epiphanium ait scripsisse de haeresibus 90, cum in editis non plures feruntur quam 80. Idem, cap. 100, inter Hieronymi scripta refert librum de octoginta quatuor haeresibus cujus initium Simoniani a Simone. At ille Augustini est non Hieronymi. Scalig. c. 20. elenchi Trihaeres. Immo Puteoritas dixit Philastrius, ut Musoritas et Hermioritas. Philastrius, haer. 129, mortuos baptizantium facit mentionem. Aliis Italus.

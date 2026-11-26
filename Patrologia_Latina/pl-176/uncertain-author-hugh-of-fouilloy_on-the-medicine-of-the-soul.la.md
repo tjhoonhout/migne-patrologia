@@ -1,17 +1,17 @@
 ---
-id: pl.176.2306
-sigla: pl.176.on-the-medicine-of-the-soul
+id: pl.176.2306.la
+work: pl.176.2306
 title: "On the Medicine of the Soul"
-work: "On the Medicine of the Soul"
 creator: "Uncertain author (Hugh of Fouilloy?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176–1202C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2306.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # On the Medicine of the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: Uncertain author (Hugh of Fouilloy?)  
 **Series**: PL 176  
 **Columns**: 176–1202C  
-
 [176] {#pl.176.176}
 De medicina animae
 DE MEDICINA ANIMAE AUCTORE, UT VIDETUR, HUGONE DE FOLIETO.

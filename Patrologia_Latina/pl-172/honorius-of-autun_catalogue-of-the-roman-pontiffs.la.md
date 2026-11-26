@@ -1,17 +1,17 @@
 ---
-id: pl.172.5817
-sigla: pl.172.catalogue-of-the-roman-pontiffs
+id: pl.172.5817.la
+work: pl.172.5817
 title: "Catalogue of the Roman Pontiffs"
-work: "Catalogue of the Roman Pontiffs"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5817.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Catalogue of the Roman Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Catalogus Romanorum Pontificum
 CATALOGUS ROMANORUM PONTIFICUM.( Biblioth. Patr. Lugdun., XX, 1026.)

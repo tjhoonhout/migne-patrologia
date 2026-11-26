@@ -1,17 +1,17 @@
 ---
-id: pl.115.7778
-sigla: pl.115.excerpts-from-the-pontifical
+id: pl.115.7778.la
+work: pl.115.7778
 title: "Excerpts from the Pontifical"
-work: "Excerpts from the Pontifical"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7778.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Excerpts from the Pontifical
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Excerpta ex Pontificali
 EXCERPTA EX PONTIFICALI S. PRUDENTII, SIVE ANTIQUI RITUS ECCLESIAE TRECENSIS.(Apud Marten., de Ant. Eccl. Rit., tom. I.)
@@ -463,5 +462,5 @@ Die autem Dominico non celebrentur agenda mortuorum, nec nomina eorum celebrentu
 Missa pro defuncto in die tertio, septimo et trigesimo.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 Adde oleo

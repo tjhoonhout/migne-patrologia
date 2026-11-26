@@ -1,17 +1,17 @@
 ---
-id: pl.016.664
-sigla: pl.16.admonition-on-the-hymns-of-saint-ambrose
+id: pl.016.664.la
+work: pl.016.664
 title: "Admonition on the Hymns of Saint Ambrose"
-work: "Admonition on the Hymns of Saint Ambrose"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/664.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Admonition on the Hymns of Saint Ambrose
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Uncertain author  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 Admonitio
 IN HYMNOS SANCTI AMBROSII ADMONITIO.
@@ -55,5 +54,5 @@ Duodecimi cognitionem debemus beato Ildephonso, qui semel ac iterum in sermone d
 Hymnus Te decet laus Ambrosianus vocatur lib. I Miraculorum sancti Richarii, sed quonam sensu ita dictus sit, haud satis liquet; cum enim ille non constet metris, neque ab Ambrosio, neque ad formam Ambrosianam factum oportet. De cantico eucharistico Te Deum laudamus, pigeret hic anxie dicere; nemo quippe est hac nostra aetate non plane rudis, qui fabulam esse inficiatur, quod eumdem hymnum post baptizatum ab Ambrosio magnum Augustinum ab utroque alternis vicibus decantatum olim jactabant. Non negamus autem hymnorum qui vulgati sunt in superioribus editionibus, maxime vero eorum qui ad horas diurnas et feriarum vesperas decurruntur, aliquos pertinere ad Ambrosium: sed quia eos ab alienis dignoscere hoc opus, hic labor est, eo minori cum dubitatione illos omisimus, quod fere in omnibus Breviariis, aliisque libris maxime obviis circumferuntur 1 .
 
 
-[16] {#pl.16.16}
+[16] {#pl.16.16.2}
 Adisis Appendicem hujus tomi II editionis Benedictinianae (Patrologiae tom. XVII), ubi ad secundae partis calcem ultra quinquaginta hymnos legere est, Ambrosii nomine inscriptos.

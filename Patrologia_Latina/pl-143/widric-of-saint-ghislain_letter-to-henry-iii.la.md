@@ -1,17 +1,17 @@
 ---
-id: pl.143.8873
-sigla: pl.143.letter-to-henry-iii
+id: pl.143.8873.la
+work: pl.143.8873
 title: "Letter to Henry III"
-work: "Letter to Henry III"
 creator: "Widric of Saint-Ghislain"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1371B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8873.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Letter to Henry III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Widric of Saint-Ghislain  
 **Series**: PL 143  
 **Columns**: 143–1371B  
-
 [143] {#pl.143.143}
 Epistola ad Henricum III
 WIDRICI ABBATIS EPISTOLA AD HENRICUM III IMPERATOREM, COGNOMENTO NIGRUM. (Edidit Dom MABILL. Annal. Bened. t. V, p. 26.)

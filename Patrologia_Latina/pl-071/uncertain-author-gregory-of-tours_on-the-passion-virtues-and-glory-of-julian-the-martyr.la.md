@@ -1,17 +1,17 @@
 ---
-id: pl.071.2254
-sigla: pl.71.on-the-passion-virtues-and-glory-of-julian-the-martyr
+id: pl.071.2254.la
+work: pl.071.2254
 title: "On the Passion, Virtues, and Glory of Julian the Martyr"
-work: "On the Passion, Virtues, and Glory of Julian the Martyr"
 creator: "Uncertain author (Gregory of Tours?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2254.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # On the Passion, Virtues, and Glory of Julian the Martyr
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Uncertain author (Gregory of Tours?)  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 De passione, virtutibus et gloria Juliani Martyris
 SANCTI GREGORII EPISCOPI TURONENSIS LIBER DE PASSIONE, VIRTUTIBUS ET GLORIA SANCTI JULIANI MARTYRIS.( Ex Codicibus mss. )
@@ -55,5 +54,5 @@ Quod totum juxta divinam voluntatem carnifices nesciendo fecerunt, ut videlicet 
 Beatissimi vero senes qui, succensi spiritali gratia, sacrosanctum corpus sepulturae mancipaverant, ita redintegrati sunt, ut in summa senectute positi, juvenilis aetatis vigore firmati, tanquam juvenes haberentur. Hic igitur Christi martyr et testis ibidem studiose reconditus, laeta quotidie fidelium devotione veneratur: ubi tanta beneficia virtutesque patrantur assidue, ut eas humana lingua 1269 nullatenus sufficiat enarrare. In loco 7 autem illo, quo beatus martyr percussus est, fons habetur splendidus, lenis, et dulcibus aquis uberrimus, in quo a persecutoribus caput amputatum ablutum est, de quibus aquis multae sanitates tribuuntur infirmis Nam saepe caecorum oculi ab his tacti illuminati sunt; tertianarum, quartanarumve febrium accensi, ut potati qui patiuntur fuerint, conquiescunt. Nam et si quis gravi laborans incommodo, inspirante martyre, desiderium 1270 habuerit hauriendi, protinus ut hauserit convalescit, et ita velociter exstinguitur vis febrium, ceu si videas super immensum rogum projectis undis incendia universa restingui. Semper enim de tanti patroni gratia, indulto supplicationis affectu [Nonne leg. effectu?] , populus gaudet; et quos locus ille moerentes excipit, laetosremittit, regnante Domino nostro Jesu Christo, cui cum Patre et Spiritu sancto est honor, virtus et gloria in saecula saeculorum. Amen.
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Maj. m. duo, quo impellit me. In Gem. hic habetur, explicit praefatio, tum capitulorum index, post quem: Incipit passio sancti Juliani egregii martyris. Cap I: Sanctus, etc. Aliquot Scripti, omni instantia. Maj. m. duo, Gem. et Germ. u, ubi ubi, id est ubicunque, ut habet Germ. c. Vide reg. sancti Benedicti cap. 46, Aliquot Codd., reperiret. In plerisque deest amplius. Maj m. duo et Gem., devotationem. Haec usque ad semper enim desunt in Germ. b et Germ. u; in aliis vero Mss. et Edit. est caput. 3.

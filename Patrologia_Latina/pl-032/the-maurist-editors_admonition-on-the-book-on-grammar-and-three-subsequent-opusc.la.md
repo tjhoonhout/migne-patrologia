@@ -1,17 +1,17 @@
 ---
-id: pl.032.6843
-sigla: pl.32.admonition-on-the-book-on-grammar-and-three-subsequent-opusc
+id: pl.032.6843.la
+work: pl.032.6843
 title: "Admonition on the Book on Grammar and Three Subsequent Opuscules"
-work: "Admonition on the Book on Grammar and Three Subsequent Opuscules"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6843.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Admonition on the Book on Grammar and Three Subsequent Opuscules
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Admonitio
 ADMONITIO DE LIBRO DE GRAMMATICA ET TRIBUS PROXIME SEQUENTIBUS OPUSCULIS.

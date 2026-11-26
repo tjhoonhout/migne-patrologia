@@ -1,17 +1,17 @@
 ---
-id: pl.209.8960
-sigla: pl.209.notice-on-elias-of-coxida
+id: pl.209.8960.la
+work: pl.209.8960
 title: "Notice on Elias of Coxida"
-work: "Notice on Elias of Coxida"
 creator: "Charles de Wisch"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 209"
+authority-type: father
+edition: "PL 209"
 columns: "209"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8960.xml)"
 status: current
-anchors: "sigla.reference — {#pl.209.colN}"
+anchors: "migne-column — {#pl.209.colN}"
 ---
 
 # Notice on Elias of Coxida
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.209.colN}"
 **Author**: Charles de Wisch  
 **Series**: PL 209  
 **Columns**: 209  
-
 [209] {#pl.209.209}
 Notitia
 NOTITIA.(Bibliotheca Cisterciensis C. de Wisch, edit. secunda, anno 1656, Coloniae Agrippinae data, in-4o, p. 90.)

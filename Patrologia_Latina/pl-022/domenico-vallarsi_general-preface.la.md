@@ -1,17 +1,17 @@
 ---
-id: pl.022.8677
-sigla: pl.22.general-preface
+id: pl.022.8677.la
+work: pl.022.8677
 title: "General Preface"
-work: "General Preface"
 creator: "Domenico Vallarsi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22–XLI"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8677.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # General Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Domenico Vallarsi  
 **Series**: PL 22  
 **Columns**: 22–XLI  
-
 [22] {#pl.22.22}
 Praefatio generalis
 Praefatio GENERALIS.

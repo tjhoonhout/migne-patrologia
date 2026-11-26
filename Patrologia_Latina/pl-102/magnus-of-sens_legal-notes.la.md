@@ -1,17 +1,17 @@
 ---
-id: pl.102.6611
-sigla: pl.102.legal-notes
+id: pl.102.6611.la
+work: pl.102.6611
 title: "Legal Notes"
-work: "Legal Notes"
 creator: "Magnus of Sens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6611.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Legal Notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Magnus of Sens  
 **Series**: PL 102  
 **Columns**: 102  
-
 [102] {#pl.102.102}
 Notae juris
 NOTAE JURIS A MAGNONE COLLECTAE. Haec juris σημεῖα libens rex accipe Carle Offert devotus quae tibi Magno tuus.

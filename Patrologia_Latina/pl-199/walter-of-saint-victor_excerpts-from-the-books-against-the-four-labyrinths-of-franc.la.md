@@ -1,17 +1,17 @@
 ---
-id: pl.199.5341
-sigla: pl.199.excerpts-from-the-books-against-the-four-labyrinths-of-franc
+id: pl.199.5341.la
+work: pl.199.5341
 title: "Excerpts from the books against the four labyrinths of France"
-work: "Excerpts from the books against the four labyrinths of France"
 creator: "Walter of Saint-Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199–1172A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5341.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Excerpts from the books against the four labyrinths of France
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Walter of Saint-Victor  
 **Series**: PL 199  
 **Columns**: 199–1172A  
-
 [199] {#pl.199.199}
 Excerpta ex libris contra IV labyrinthos Franciae
 EXCERPTA EX LIBRIS GUALTERI DE S. VICTORE CONTRA QUARTUOR LABYRINTHOS FRANCIAE.( Historia Universitatis Parisiensis, auctore Caesare Egassio Bulaeo ( Duboulay ); Parisiis 1665-1673, 6 vol. in-fol., tom II, p. 629-660.)
@@ -325,7 +324,7 @@ EX LIBRO QUARTO.
 Hujusce libri decem et octo sunt capita, in quibus disputat praesertim contra Petrum Pictavium, Lombardi discipulum: 24. Quod summa gratia et congruentia homo assumptus 12. Hoc nomen aliquid ponit essentiam, non personam; et hoc nomen homo praedicat de Christo 4. Quod non debet Christianus bibere calicem, id est 1. De philosophis, quantum sibimet contrarii sunt et veritati. 2. De blanda et ideo mortifera Senecae doctrina. 3. De Socrate omnium magistro. doctrinam Christi, et calicem daemoniorum. 5. Quod doctrina Christiana defendi deberet contra philosophos. 6. De compilatoribus qui cogunt Christianos arare simul in bove et asino. 7. De Aristotele et dialecticis verisimilia pro veris propinantibus fatuis. 8. Quod novi, imo omnes haeretici, a philosophis et dialecticis generantur. 9. Quod sicut rerum, ita argumentorum infinita conversio, et quae sint regulae dialecticorum. 10. Ab hinc ponentur errores illorum, quod nullus homo vivens sit persona, et de haeresibus Joannis Damasceni. 11. Quod in Christo natura non est persona, sed in natura persona, et quod non est Deus, et quod homo, nec humanitas facta quid. habitum, de aliis subjectum: quam regulam nec dialectici servant, nec theologi. 13. De alia haeresi Joannis Damasceni. 14. Solutio haereticorum diabolica. 15. Quae sit summa illorum. 16. De similitudine falsa qua vestitur Verbum Dei. 17. Quod anima et corpus Christi nec homo, nec hominis fuerunt. 18. Definitio de phantastico Christo dialecticorum. 19. Verissime dicunt haeretici quod Christus illorum nec Deus, nec homo, nec prorsus aliquid sit, sicut nec Manichaeorum. 20. Quod isti novi haeretici ex sola Judaeorum et daemoniorum perfidia plene opprimuntur, 21. Qualis est Christus Christianorum, teste toto mundo. 22. Quid significat hoc nomen Christus. 23. Epilogatio supradictorum. naturaliter est et Deus et persona in Trinitate, quod haereticis et novis et veteribus videtur abusio et inconveniens. 25. Quod non solum de divinitate, sed et de anima Christi dictum est: « Ego et pater unum sumus (Joan. X) . » Et quod non debet dici Dominicus homo, qui Dominus est. 26. Quod ultima sententia, omnes calumniae novorum haereticorum apertissime exsufflantur.
 
 
-[1160B] {#pl.199.1160b}
+[1160B] {#pl.199.1160b.2}
 Jam quae sunt in istis capitulis notabiliora placet exponere. In primo sic habet:
 
 

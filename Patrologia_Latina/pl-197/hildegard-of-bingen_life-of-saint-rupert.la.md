@@ -1,17 +1,17 @@
 ---
-id: pl.197.5773
-sigla: pl.197.life-of-saint-rupert
+id: pl.197.5773.la
+work: pl.197.5773
 title: "Life of Saint Rupert"
-work: "Life of Saint Rupert"
 creator: "Hildegard of Bingen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 197"
+authority-type: father
+edition: "PL 197"
 columns: "197"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5773.xml)"
 status: current
-anchors: "sigla.reference — {#pl.197.colN}"
+anchors: "migne-column — {#pl.197.colN}"
 ---
 
 # Life of Saint Rupert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.197.colN}"
 **Author**: Hildegard of Bingen  
 **Series**: PL 197  
 **Columns**: 197  
-
 [197] {#pl.197.197}
 Vita S. Ruperti
 VITA SANCTI RUPERTI DUCIS BINGAE IN DIOECESI MOGUNTINA A SANCTA HILDEGARDE ABBATISSA SCRIPTA.( Acta Sanctorum Bolland., Maii t. III, die 15, p. 503.)
@@ -112,5 +111,5 @@ Acta sunt haec in metropolitana civitate Moguntia, in sacello curiae serenissimo
 LOCUS SIGILLORUM.
 
 
-[197] {#pl.197.197}
+[197] {#pl.197.197.2}
 Hinc incipit Trithemius Vitam. Nomen Lotharingiae postea natum, ac initio dictum Regnum-Lotharii, vulgo Lother-rijck. Post cujus Lotharii regis obitum, anno 870 divisio regni ejus facta est inter Carolum Calvum et Ludovicum regem patruos ejus, et huic tunc accesserunt Binga et vicina loca. Hic digressio longa inserta, tanquam minus necessaria, a Busaeo omissa est et a Kebelio Germanice edita. Hinc incipiunt mss. compendia Ultrajectinum et Rubeae Vallis. Oraculum pro oratorio sumi, saepius adnotavimus. Ita mss. et perperam apud Busaeum et Serrarium legitur: « Dicit enim Christus; » est autem hic locus Isaiae XVIII. Hunc locum totum a se descriptum edidit Freherus in Originibus Palatinis par. II, cap. 11, at quod exspectabamus, ipsa loca et maxime fluvii ubi sint siti, non indicavit. Habelius in Vita Germanica Selsam fluvium statuit ad Ingelhemium oppidum, scilicet Sursum ad Rhenum; nec procul inde fluvioli Wiza et Apsa statuuntur, vulgo Selss, Wijss, Apffel dicti. Simera urbs ducatus titulo celebris est ad amnem Simeram, qui in navim defluit et hinc termini ducatus S. Ruperti videntur assignandi. Altera hic interjecta digressio fuerat. Trevirensis urbis excidium contigit anno 882, et sequenti. Binga hic appellatur civitas Roboldi, patris S. Ruperti. Hermannus praefuit Ecclesiae Hildesheimensi ab an. 1160 usque ad an. 1174, quo redux e Palaestina obiit in Italia. At S. Hildegardis vixit usque ad annum 1177.

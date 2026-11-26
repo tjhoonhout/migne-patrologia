@@ -1,17 +1,17 @@
 ---
-id: pl.090.6616
-sigla: pl.90.admonition-on-the-hisperic-sayings
+id: pl.090.6616.la
+work: pl.090.6616
 title: "Admonition on the Hisperic Sayings"
-work: "Admonition on the Hisperic Sayings"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90–1188B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6616.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Admonition on the Hisperic Sayings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 90  
 **Columns**: 90–1188B  
-
 [90] {#pl.90.90}
 Monitum
 MAII MONITUM.

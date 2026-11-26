@@ -1,25 +1,24 @@
 ---
-id: pl.019.2878
-sigla: pl.19.epitaphs-of-heroes
+id: pl.019.2878.la
+work: pl.019.2878
 title: "Epitaphs of heroes"
-work: "Epitaphs of heroes"
 creator: "Ausonius of Bordeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 19"
-columns: "19–0866A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 19"
+columns: "19–866A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2878.xml)"
 status: current
-anchors: "sigla.reference — {#pl.19.colN}"
+anchors: "migne-column — {#pl.19.colN}"
 ---
 
 # Epitaphs of heroes
 
 **Author**: Ausonius of Bordeaux  
 **Series**: PL 19  
-**Columns**: 19–0866A  
-
+**Columns**: 19–866A  
 [19] {#pl.19.19}
 Epitaphia heroum
 EPITAPHIA HEROUM.
@@ -30,7 +29,7 @@ EPITAPHIA HEROUM QUI BELLO TROICO INTERFUERUNT.
 ### I. Agamemnoni.
 
 
-[0861B] {#pl.19.0861b}
+[861B] {#pl.19.861b}
 I. Agamemnoni.
 Rex regum, Atrides, fraternae conjugis ultor, Oppetii manibus conjugis ipse meae. Quid prodest Helenes raptum punisse dolentem, Vindicem adulterii cum Clytemnestra necet?
 
@@ -45,7 +44,7 @@ Ajacis tumulo pariter tegor obruta Virtus, Illacrymans bustis funeris ipsa mei: 
 ### IV. Achilli.
 
 
-[0861C] {#pl.19.0861c}
+[861C] {#pl.19.861c}
 IV. Achilli.
 Non una Aeacidem tellus habet, ossa teguntur Littore Sigeo, crinem Larissa cremavit. Pars tumuli. . . . . . . . . . . . . Orbe sed in toto. . . . . Homer. . . .
 
@@ -56,7 +55,7 @@ Conditur hoc tumulo Laerta natus Ulixes. Perlege Odyssean, omnia nosse volens.
 ### VI. Diomedi.
 
 
-[0861D] {#pl.19.0861d}
+[861D] {#pl.19.861d}
 VI. Diomedi.
 Conditur hic genitore bono melior Diomedes: Crimen ob uxoris pulsus dotalibus agris. Argyripam, clarosque viris qui condidit Arpos: Clarior urbe nova, patriae quam sede vetusta.
 
@@ -71,7 +70,7 @@ Hoc tegor in tumulo quarti jam prodigus aevi Nestor, consilio clarus, et eloquio
 ### IX. Pyrrho.
 
 
-[0862B] {#pl.19.0862b}
+[862B] {#pl.19.862b}
 IX. Pyrrho.
 Orbe tegor medio, major virtute paterna, Quod puer, et regis Pyrrhus opima tuli. Impius ante aras quem fraude peremit Orestes. Quid mirum? caesa jam genitrice furens.
 
@@ -82,7 +81,7 @@ Nec me non dignum titulo Pleuronia credit: Cui communis erat cum Diomede domus, 
 ### XI. Guneo.
 
 
-[0862C] {#pl.19.0862c}
+[862C] {#pl.19.862c}
 XI. Guneo.
 Gunea pontus habet, tumulus sine corpore nomen. Fama homines inter; coelum animus repetit. Cuncta elementa duci tanto commune sepulcrum. Quae? coelum, et tellus, et mare, et ora virum.
 
@@ -93,7 +92,7 @@ Fatale ascriptum nomen mihi Protesilao. Nam primus Danaum bello obii Phrygio, Au
 ### XIII. Deiphobo.
 
 
-[0862D] {#pl.19.0862d}
+[862D] {#pl.19.862d}
 XIII. Deiphobo.
 Proditus ad poenam, sceleratae fraude Lacaenae, Et deformato corpore Deiphobus, Non habeo tumulum, nisi quem mihi voce vocantis Et pius Aeneas, et Maro composuit.
 
@@ -108,7 +107,7 @@ Flos Asiae, tanta unus de gente superstes, Parvulus, Argivis sed jam de patre ti
 ### XVI. Sarpedoni.
 
 
-[0863A] {#pl.19.0863a}
+[863A] {#pl.19.863a}
 XVI. Sarpedoni.
 Sarpedon Lycius, genitus Jove, numine patris Sperabam coelum; sed tegor hoc tumulo, Sanguineis fletus lacrymis. Proh ferrea fata! Et patitur luctum, qui prohibere potest?
 
@@ -123,7 +122,7 @@ Hectore prostrato, nec dis, nec viribus aequis Congressus saevo Troilus Aeacidae
 ### XIX. Polydoro.
 
 
-[0863B] {#pl.19.0863b}
+[863B] {#pl.19.863b}
 XIX. Polydoro.
 Cede procul, myrtumque istam fuge nescius, hospes, Telorum seges est sanguine adulta meo. Confixus jaculis, et ab ipsa caede sepultus, Condor in hoc tumulo bis Polydorus ego. Scit pius Aeneas, et tu, rex impie, quod me Thracia poena premit, Troia cura tegit.
 
@@ -134,7 +133,7 @@ Euphemum Ciconum ductorem Troia tellus Condidit hastati Martis ad effigiem. Nec 
 ### XXI. Hippothoo, et Pylaeo, in horto sepultis.
 
 
-[0863C] {#pl.19.0863c}
+[863C] {#pl.19.863c}
 XXI. Hippothoo, et Pylaeo, in horto sepultis.
 Hippothoum, Pyleumque tenet gremio infima tellus. Caulibus et malvis terga superna virent. Nec vexat cineres horti cultura quietos: Dum parcente manu molle olus excolitur.
 
@@ -149,7 +148,7 @@ Hic Priami non est tumulus, nec condor in ista Sede: caput Danai diripuere meum.
 ### XXIV. Item Priamo.
 
 
-[0863D] {#pl.19.0863d}
+[863D] {#pl.19.863d}
 XXIV. Item Priamo.
 Qui tumulum Priami quaerit, legat Hectoris ante. Ille meus, nato quem prius ipse dedi. Hectoris, et patris simul est commune sepulcrum, Amborum quoniam juncta ruina fuit.
 
@@ -160,7 +159,7 @@ Quae regina fui, quae claro nata Dymante, Quae Priami conjunx, Hectora quae genu
 ### XXVI. Polyxenae.
 
 
-[0864A] {#pl.19.0864a}
+[864A] {#pl.19.864a}
 XXVI. Polyxenae.
 Troas Achilleo conjuncta Polyxena busto Malueram nullo cespite functa tegi. Non bene discordes tumulos miscetis, Achivi: Hoc violare magis, quam sepelire fuit.
 
@@ -174,7 +173,7 @@ Thebarum regina fui, Sipyleia cautes Quae modo sum: laesi numina Latoidum. Bis s
 ### XXVIII. Eidem.
 
 
-[0864B] {#pl.19.0864b}
+[864B] {#pl.19.864b}
 XXVIII. Eidem.
 Vivebam. Sum facta silex, quae deinde polita Praxitelis manibus, vivo iterum Niobe. Reddidit artificis manus omnia, sed sine sensu. Hunc ego, cum laesi numina, non habui.
 
@@ -185,7 +184,7 @@ Habet sepulcrum non id intus mortuum. Habet nec ipse mortuus bustum super. Sibi 
 ### XXX. Didoni.
 
 
-[0864C] {#pl.19.0864c}
+[864C] {#pl.19.864c}
 XXX. Didoni.
 Infelix Dido, nulli bene nupta marito: Hoc pereunte fugis, hoc fugiente peris.
 
@@ -200,14 +199,14 @@ Omnia quae longo vitae cupiuntur in aevo, Ante quater plenum consumpsit Anicia l
 ### XXXIII. Glauciae, immatura morte praevento.
 
 
-[0864D] {#pl.19.0864d}
+[864D] {#pl.19.864d}
 XXXIII. Glauciae, immatura morte praevento.
 Laeta bis octono tibi jam sub consule pubes Cingebat teneras, Glaucia adulte, genas. Et jam desieras puer, anne puella, videri: Cum properata dies abstulit omne decus. Sed neque functorum socius miscebere vulgo Nec metues Stygios flebilis umbra lacus. Verum aut Persephonae Cinyreius ibis Adonis: Aut Jovis Elysii tu catamitus eris.
 
 ### XXXIV. Callicrateae.
 
 
-[0865A] {#pl.19.0865a}
+[865A] {#pl.19.865a}
 XXXIV. Callicrateae.
 Viginti atque novem genitrici Callicrateae Nullius sexus mors mihi visa fuit. Sed centum et quinque explevi bene messibus annos, Intremulam baculo non subeunte manum.
 
@@ -218,14 +217,14 @@ Phosphore, clamosi spatiosa per aequora Circi Septenas solitus victor obire vias
 ### XXXVI. In tumulo hominis felicis.
 
 
-[0865B] {#pl.19.0865b}
+[865B] {#pl.19.865b}
 XXXVI. In tumulo hominis felicis.
 Sparge mero cineres, bene olenti et unguine nardi, Hospes, et adde rosis balsama puniceis. Perpetuum mihi ver agit illacrymabilis urna. Et commutavi saecula, non obii. Nulla mihi veteris perierunt gaudia vitae: Seu meminisse putes omnia, sive nihil.
 
 ### XXXVII. Sepulcrum Cari vacuum.
 
 
-[0866A] {#pl.19.0866a}
+[866A] {#pl.19.866a}
 XXXVII. Sepulcrum Cari vacuum.
 Me sibi, et uxori, et natis commune sepulcrum Constituit seras Carus ad exsequias. Jamque diu monumenta vacant, sitque ista querela Longior: et veniat ordine quisque suo, Nascendi qui lege datus: placidumque per aevum Condatur, natu qui prior, ille prior.
 

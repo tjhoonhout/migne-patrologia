@@ -1,17 +1,17 @@
 ---
-id: pl.032.6898
-sigla: pl.32.short-preface-to-the-appendices
+id: pl.032.6898.la
+work: pl.032.6898
 title: "Short Preface to the Appendices"
-work: "Short Preface to the Appendices"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6898.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Short Preface to the Appendices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Brevis praefatio in appendices
 IN APPENDICES AUGUSTINIANAS ET ALIA HOC IN VOLUMINE CONTENTA Brevis praefatio.
@@ -29,7 +28,7 @@ Hinc natum est triplex incommodum: unum quod genuinorum ejus operum dignitas et 
 Hoc negotium ab eruditis nonnullis primum inchoatum, a Lovaniensibus deinde, tum a Joanne Verlino et a Bernardo Vindingo, Augustinianis, multum promotum, et magna ex parte confectum, necdum tamen penitus absolutum, operam etiam nunc aliquam exigere videbatur. Nihil vero a nobis praetermissum, ut ei fieret satis. Ejus rei causa veteres manuscriptos codices, in quibus sua cuique auctori adscribuntur, quam plurimos adhibuimus: viros doctos, qui ex familiari sancti Doctoris lectione et frequenti usu stilum ejus ac genium persentire assuefacti sunt, consuluimus; nosque ipsi cum indubitatis Augustini Operibus ea quae dubia et non ita certa erant, diligenter contulimus; et stilo, sententiis, doctrina, Scripturarum citationibus et explicandi ratione invicem comparatis, rem eo a nobis perductam existimamus, ut nullum, aut fere nullum inter genuina Augustini opera rejiciendum supersit, quod non rejectum sit; nullum, aut fere nullum rejectum, quod non aequis censoribus rejiciendum videatur.
 
 
-[0029] {#pl.32.0029}
+[29] {#pl.32.29}
 Verum quia notha haec opera discernere haud sufficiebat, nisi etiam veri eorum auctores indicarentur; id quoque, quantum nobis licuit, praestare conati sumus, rati nullius fere pensi a lectoribus haberi ea scripta, quorum scriptores ignorantur. Neque certe nos operae nostrae poenituit. Datum quippe est detegere bene multos, quorum seriem inferius exhibituri sumus. In aliis haud paucioribus auctorum superiorum fragmenta observavimus, quae vel asteriscis, vel etiam uncinulis distinximus, notatis locis, ex quibus haec translata et accepta erant. Unde fit ut facili negotio deprehendatur tempus quo unaquaeque haec opera conscripta sint. Hinc traditionis ecclesiasticae curiosus indagator perspiciet, saeculo duodecimo superiores non esse, nedum ad Augustini tempus revocandos, libros de Spiritu et Anima, de Diligendo Deo, Manuale, ubi in eis adverterit fragmenta ex Anselmo, Bernardo, et Hugone Victorino. Caeterum ne ejusmodi spuriis opusculis Augustini doctrina quodammodo contaminaretur, si res de quibus in eis agitur, in eumdem indicem permixtim conjiceremus; peculiarem Appendicibus indicem generalem rejecimus in ultimum huncce tomum, de quo in praesens agendum est.
 In postremo hocce tomo post hanc Praefationem sequitur Vita sancti Augustini, ex ipsius scriptis a nobis concinnata: qua in re magno nobis usui fuere commentarii piae memoriae Sebastiani Le Nain Tillemontii, qui nobiscum suos in hanc Vitam commentarios liberaliter communicavit, nullo alio animo, quam ut Ecclesiae Dei consuleret, cui universos labores suos, maximos sane et utilissimos, unice consecravit, ab inani vani nominis gloriola supra communem modum alienus. Haec Vita erit instar Augustinianorum, imo ecclesiasticorum ejus temporis, Annalium quorum sanctissimus Doctor pars magna fuit; singulisque annis ad marginem adnotatis, sua facta, quantum veterum rerum longinquitas patitur, assignabuntur. Aliam breviorem vitam a Possidio compositam habes in fine tomi decimi.
 Prolixiori illi Vitae succedent tres indices Operum S. Augustini. In primo exhibetur series et ordo cujusque tomi Operum, cum Lovaniensi, cui Erasmianus fere concordat, comparatus: in secundo, ordo antiquus cum novo collatus: in tertio denique, singula Opuscula ordine alphabetico referuntur. Horum Indicum auxilio qui antiquis editionibus assuefacti sunt, facili negotio unumquodque Opusculum reperturi sunt 1 .
@@ -37,7 +36,7 @@ Triplicem hunc Indicem excipiet Index universalis, et quidem copiosissimus omniu
 Extremum denique locum tenebit Index alius generalis omnium spuriorum Opusculorum, quae in Appendicibus cuique tomo subjunctis continentur. Hic Index omnino necessarius visus est ad levandum lectorum laborem, qui Augustini scriptis lectitandis assueti, vix ac ne vix quidem alienis ejusmodi scriptiunculis, quas inter multae quisquiliae sunt, tempus et otium terere sustinerent. Tametsi non pauca in his reperiuntur scripta veterum quorumdam insignium auctorum, lectorum studio haudquaquam indigna: qualia sunt Joannis Chrysostomi, Ambrosii, Maximi Taurinensis, Fulgentii Ruspensis, et aliorum ejusmodi opuscula, uti et sermones Caesarii episcopi Arelatensis; sed quae vel solo auctorum nomine lectorem alliciant. Horum omnium auctorum et aliorum, quantumvis ignobilium vel ignotorum, Indicem generalem, ab Augustiniano sejunctum, conficere quoddam operae pretium duximus: ut hoc compendio, absque magno dispendio temporis, lectores dispicere possint, quidquid in illis opusculis lectu aut scitu dignum reperiatur. In tanta vero, tamque varia diversorum auctorum et opusculorum congerie fieri non potuit, quin diversae subinde pugnantesque de una eademque re occurrant sententiae, imo etiam errores et exoticae opiniones. Quod qui in malam rapiat partem, nae ille contra rectae rationis leges pugnaverit. Paulo minus ab aequitate aberraverit, qui nos marginalium notarum fecerit approbatores aut fidejussores. In his enim nostri tantum muneris est, non nostra, sed aliena indicare et proferre; neque contextum ad amussim repraesentare, sed notas quasdam et signa extra lineas ponere, quae lectorem properantem, et cui per otium integra illa Opuscula perlegere non vacet, admoneant argumenti de quo agitur, invitentque ad ea penitius discutienda quae e re sua esse intellexerit.
 
 
-[0031] {#pl.32.0031}
+[31] {#pl.32.31}
 His absolutis, tria duntaxat a nobis insuper desiderari posse videntur: nempe indicatio variarum sancti Augustini editionum, quae ab inventa arte typographica factae sunt: deinde commemoratio virorum omnis ordinis clarissimorum, qui nobis veterum codicum suppetias contulerunt ad hanc editionem adornandam: denique collectio testimoniorum ex vetustis saltem auctoribus, qui sanctissimum Doctorem ejusque scripta elogiis exornarunt.
 Ad primum quod attinet, res propemodum infinita esset omnes commemorare Augustinianorum Operum, sive omnium, sive singulorum, editiones. Post libros de Civitate Dei, qui novae typographicae artis primos fere honores lucemque meruerunt, alia sanctissimi Doctoris Opera subinde vulgavit Joannes Amorbachius, eaque omnia in unum tandem corpus redigere coepit anno 1504, quod undecim in partes distinctum intra biennium absolvit: dum interim Jodocus Badius Ascensius quaedam sancti Doctoris Opuscula variis annis tum Parisiis, tum Lugduni, typis imprimi curavit. Majorem collectionem decem tomis, anno 1529, Basileae in lucem emisit Desiderius Erasmus: cujus editionem multae aliae variis in locis subsecutae sunt usque ad annum 1577, quo Doctores Lovanienses auctiorem et longe accuratiorem Antwerpiae publici juris fecerunt.
 Jam vero quoties haec Lovaniensis editio recusa sit, si quis percensere vellet, res abiret in longum, nec forte tanti esset. Quis porro singulorum Opusculorum singulas editiones enumeret? In his Joannes Ulimmerius novum volumen, cui titulum inscripsit de Diversis, constans Sermonibus centum triginta duobus, partim antea ineditis, partim ab ipso castigatis, anno 1564, cum Vita Augustini a Possidio scripta et ejus Operum Indiculo in vulgus emisit. Alios sermones nostro tempore e tenebris eruerunt Jacobus Sirmondus, et Hieronymus Vignerius, quorum posterior Opus imperfectum contra Julianum primus vulgavit.
@@ -46,5 +45,5 @@ At sine ingrati animi vitio silere non possumus, quantam habeamus gratiam tum em
 Postremo veterum de Augustino testimonia congerere haud operae pretium fuerit: cum illustriora ejus elogia cuivis erudito lectori aliunde obvia sint; nec alia necessaria videantur ad tantum virum commendandum, quem in exponendis fidei dogmatibus, et morali doctrina christiana explicanda, Doctorem maximum, integerrimum, et puriori Christi doctrinae maxime inhaerentem universa agnoscit Ecclesia.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Translata huc utraque Bened. praefatione, tres tamen Indices, de quibus agitur, in ultimo tomo videre est. [M.]

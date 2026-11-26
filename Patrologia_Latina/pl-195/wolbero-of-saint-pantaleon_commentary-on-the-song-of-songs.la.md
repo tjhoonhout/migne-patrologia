@@ -1,17 +1,17 @@
 ---
-id: pl.195.8923
-sigla: pl.195.commentary-on-the-song-of-songs
+id: pl.195.8923.la
+work: pl.195.8923
 title: "Commentary on the Song of Songs"
-work: "Commentary on the Song of Songs"
 creator: "Wolbero of Saint Pantaleon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 195"
+authority-type: father
+edition: "PL 195"
 columns: "195"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8923.xml)"
 status: current
-anchors: "sigla.reference — {#pl.195.colN}"
+anchors: "migne-column — {#pl.195.colN}"
 ---
 
 # Commentary on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.195.colN}"
 **Author**: Wolbero of Saint Pantaleon  
 **Series**: PL 195  
 **Columns**: 195  
-
 [195] {#pl.195.195}
 Commentaria in Canticum canticorum
 COMMENTARIA VETUSTISSIMA ET PROFUNDISSIMA SUPER CANTICUM CANTICORUM SALOMONIS, QUOD HEBRAICE DICITUR SIR HASIRIM, IN IV LIBROS DISTRIBUTA AUCTORE R. D. WOLBERONE Abbate S. Pantaleonis intra Coloniam, Ordinis S. Benedicti, Nunc primum in gratiam concionatorum meliorem in ordinem digesta, notisque cum indice copioso illustrata, opera R. P. Henrici Gravii SS. Theol. Baccal. ejusdem Ord. Bened. (Coloniae Agrippinae, sumptibus Michaelis Demen, bibliopolae, sub signo Nominis Jesu, anno M.DC.XXX, permissu superiorum)
@@ -119,7 +118,7 @@ Moleste aliquantum vos accepisse comperi, quod codicem subito perfectum non remi
 PRAEFATIO GENERALIS WOLBERONIS IN CANTICUM CANTICORUM SALOMONIS.
 
 
-[1009] {#pl.195.1009}
+[1009] {#pl.195.1009.2}
 In sancta Scriptura multa dicuntur cantica quae diverso causarum genere differentia, nunc generaliter, nunc specialiter pro loco et tempore sunt decantata; loco, quia vel in patria vel in aliena terra; tempore, quia vel in pace vel in captivitate. Dicitur enim Canticum Moysi, Canticum Annae, Canticum Habacuc prophetae, vel alia hujusmodi; sed haec omnia simpliciter cantica. Hic autem dicuntur Cantica canticorum, eo quod omnia canticorum genera mystici intellectus majestate praecellant.
 
 
@@ -3826,5 +3825,5 @@ Et iste cantus sive laus Dei non est nisi in Ecclesia sanctorum, quia quod sanct
 Vos itaque, dilectae sorores, quia tabernaculum Dei estis, sive in tabernaculis Dei habitatis, hoc novum semper concinite canticum humilitate, castitate, patientia, obedientia, carnis mortificatione, Dei et proximi dilectione. Cantabiles vobis sint justificationes Domini in loco peregrinationis vestrae, (Psal. CXVIII) , ut quandoque de Aegypto hujus saeculi exeuntes et ad terram promissionis pervenientes atque bonis ipsius terrae, quae nec oculus vidit, nec auris audivit, nec in cor hominis ascendit (I Cor. II, Isa. LXIV) , aeterna liter perfruentes, cum omni suavitate et dulcedine sine intermissione cantetis non solum canticum novum, sed et canticum canticorum, per omnia saecula saeculorum. Amen.
 
 
-[195] {#pl.195.195}
+[195] {#pl.195.195.2}
 Haec nova editio multis erroribus typographiae et correctionis purgata cum securitate fructuque consuli potest. [EDIT.] Arator, Epist. ad Flor. v. 7. Patrol. t. LXVIII, p. 64. Deest aliquid. Locus obscurus.

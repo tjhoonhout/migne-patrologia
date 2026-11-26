@@ -1,17 +1,17 @@
 ---
-id: pl.220.3963
-sigla: pl.220.biographical-index
+id: pl.220.3963.la
+work: pl.220.3963
 title: "Biographical Index"
-work: "Biographical Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220–1262"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3963.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Biographical Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220–1262  
-
 [220] {#pl.220.220}
 Index biographicus
 CLXXXII. INDEX BIOGRAPHICUS Complectens Sanctorum et virorum illustrium Vitas quae in Patrologia sunt recusae, Juxta auctorum initialem litteram.

@@ -1,17 +1,17 @@
 ---
-id: pg.056.1413
-sigla: pg.56.note-on-the-four-homilies-on-job
+id: pg.056.1413.grc
+work: pg.056.1413
 title: "Note on the Four Homilies on Job"
-work: "Note on the Four Homilies on Job"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 56"
+authority-type: father
+edition: "PG 56"
 columns: "563"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1413.xml)"
 status: current
-anchors: "sigla.reference — {#pg.56.colN}"
+anchors: "migne-column — {#pg.56.colN}"
 ---
 
 # Note on the Four Homilies on Job
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.56.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 56  
 **Columns**: 563  
-
 [563] {#pg.56.563}
 
 ### AD QUATUOR HOMILIAS IN JOBUM.

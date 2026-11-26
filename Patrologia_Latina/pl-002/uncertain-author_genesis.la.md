@@ -1,17 +1,17 @@
 ---
-id: pl.002.1196
-sigla: pl.2.genesis
+id: pl.002.1196.la
+work: pl.002.1196
 title: "Genesis"
-work: "Genesis"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1196.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Genesis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Uncertain author  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 Genesis
 INCERTI AUCTORIS GENESIS.

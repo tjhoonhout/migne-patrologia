@@ -1,17 +1,17 @@
 ---
-id: pl.186.8452
-sigla: pl.186.testament
+id: pl.186.8452.la
+work: pl.186.8452
 title: "Testament"
-work: "Testament"
 creator: "Suger of Saint-Denis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8452.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Suger of Saint-Denis  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Testamentum
 TESTAMENTUM SUGERII ABBATIS. (ANNO 1137.)(Dom FÉLIBIEN, Histoire de l' abbaye royale de Saint-Denys en France, Preuves, p. XCIX ex authentico.)
@@ -34,5 +33,5 @@ Cum magna multitudo dulcedinis Domini, quam abscondens timentibus se, perficit e
 Actum apud Sanctum Dionysium in communi capitulo XV Kalend. Julii, anno incarnati Verbi 1137, indict. XV, epacta XXVI, concurrente IV, luna XXIV, anno vero administrationis nostrae XVI Signum domini Hervei prioris. S. Teuvini subprioris. S. Bernardi praecentoris. S. Willelmi chartographi. S. Stephani thesaurarii. S. Gaufridi capiciarii. S. Johannis infirmarii. S. Henrici cellarii. S. Alberti quondam abbatis. S. Vincentii quondam abbatis. S. Christiani sacerdotis. S. Rodulfi sacerdotis. S. Adae sacerdotis. S. Wildrici sacerdotis. S. Philippi sacerdotis. S. Roberti sacerdotis. S. Petri sacerdotis. S. Willelmi sacerdotis. S. Joannis diaconi. S. Girardi diaconi. S. Hugonis diaconi. S. Arnulphi diaconi. S. Theobaldi diaconi. S. Ricardi diaconi. S. Salomonis diaconi. S. Willelmi diaconi, S. Girardi diaconi. S. Rainerii diaconi. S. Willelmi subdiaconi. S. Hugonis subdiaconi. S. Rodulphi subdiaconi. S. Araldi subdiaconi. S. Huberti subdiaconi. S. Eustachii subdiaconi S. Wineberti subdiaconi. S. Gilberti subdiaconi. S. Radulphi subdiaconi. S. Petri subdiaconi. S. Hemelini pueri. S. Ernaldi pueri. S. Warnerii pueri. S. Ilberti pueri. S. Philippi pueri. S. Petri pueri. S. Cononis pueri. S. Bernerii pueri. S. Widonis pueri. S. Amblardi pueri. S. Gosleni Suessionis episcopi. S. Gaufredi Carnotensis episcopi. S. Hugonis Turonensis archiepiscopi. S. Rotberti abbatis Corbeiae 1 note S. Samsonis Remorum archiepiscopi. S. Milonis Morinorum episcopi. S. Guarini Ambianensis episcopi. S. Odonis Belvacensis episcopi. .
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 Ce testament et quelques autres semblables semblent prouver que les canons qui ôtent aux abbés réguliers le pouvoir de tester, n' ont pas toujours été également observés dans tous les temps, et que la discipline a varié à cet égard. On peut dire cependant que ces sortes de testaments ne doivent être regardés que comme une confirmation de la première disposition que les abbés avaient faite de leurs biens, lorsqu' ils en étaient encore les maîtres. De plus, si l' on y prend garde, on remarquera dans la plupart de ces testaments que les abbés qui les ont faits, n' en ont usé ainsi que pour demander des priè es à leurs religieux, ou pour faire distribuer quelques aumônes à des églises de leur dépendance, ou enfin pour affermir certaines pratiques qu' ils avaient établies pendant leur vie: à quoi ils ne doutaient pas que leurs disciples ne se rendissent, en voyant la dernière volonté de leur abbé exprimée dans un acte authentique, souvent approuvé par des évêques et par d' autres personnes de la premiere distinction.

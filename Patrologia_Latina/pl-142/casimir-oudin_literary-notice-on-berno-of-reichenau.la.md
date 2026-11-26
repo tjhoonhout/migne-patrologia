@@ -1,17 +1,17 @@
 ---
-id: pl.142.7303
-sigla: pl.142.literary-notice-on-berno-of-reichenau
+id: pl.142.7303.la
+work: pl.142.7303
 title: "Literary notice on Berno of Reichenau"
-work: "Literary notice on Berno of Reichenau"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1051A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7303.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Literary notice on Berno of Reichenau
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 142  
 **Columns**: 142–1051A  
-
 [142] {#pl.142.142}
 Notitia litteraria
 NOTITIA LITTERARIA.(Apud Oudin, Comment. de Scriptoribus et scriptis eccles. II, 598.)

@@ -1,17 +1,17 @@
 ---
-id: pl.017.1117
-sigla: pl.17.letters-concerning-the-possessed-monk
+id: pl.017.1117.la
+work: pl.017.1117
 title: "Letters concerning the possessed monk"
-work: "Letters concerning the possessed monk"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1155B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1117.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Letters concerning the possessed monk
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17–1155B  
-
 [17] {#pl.17.17}
 Epistolae de monacho energumeno
 EPISTOLAE DUAE DE MONACHO ENERGUMENO.

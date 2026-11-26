@@ -1,25 +1,24 @@
 ---
-id: pl.219.4102
-sigla: pl.219.index-of-old-testament-figures
+id: pl.219.4102.la
+work: pl.219.4102
 title: "Index of Old Testament figures"
-work: "Index of Old Testament figures"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0260"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–260"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4102.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of Old Testament figures
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0260  
-
+**Columns**: 219–260  
 [219] {#pl.219.219}
 Index figurarum Veteris Testamenti
 XLVIII. INDEX FIGURARUM VETERIS TESTAMENTI EXEGETICUS, ORDINE DIGESTUS ANALOGICO, SED IN ANALOGIA SERVANS ORDINEM RERUM ALPHABETICUM SIMUL AC PATRUM CHRONOLOGICUM.
@@ -41,11 +40,11 @@ Figura est antiphrasis, cum per contrarium verba dicuntur. S. Augustinus, XXXVII
 ### I.--Figurae quae Christum praesignant.
 
 
-[0242] {#pl.219.0242}
+[242] {#pl.219.242}
 I.--Figurae quae Christum praesignant.
 
 
-[0243] {#pl.219.0243}
+[243] {#pl.219.243}
 AARON sacerdos, sacerdotem praefigurabat Christum; et illius virga miracula germinans, Christi praesignabat carnem, quae virga dicitur a propheta; haec enim arida floruit, quia mortua resurrexit, S. Ambrosius, XIV, 1060 ; XVI, 560 ; XVII, 25 ; S. Hieronymus, XXII, 545 ; S. Prosper, LI, 779 ; S. Gregorius Magnus, LXXVI, 1244 ; S. Isidorus Hispal., LXXXIII, 109 ; Alcuinus, C, 637 ; S. Petrus Damian., CXLV, 1034 ; Rupertus abbas, CLXVIII, 1368.
 ABEL, ovium pastor, de primogenitis gregis offerens, Christum, bonum pastorem animarum, sacrificium suae passionis offerentem praesignabat; et innocens fraterna mactatus impietate, Christum innocentem exprimebat a Judaeis fratribus immolatum, S. Ambrosius, XIV, 1061 ; XVII, 813 ; S. Augustinus, XXXIX, 145, 460, 461; S. Leo, LV, 118 ; LVI, 1136 ; S. Maximus Taurin., LVII, 355 ; S. Paulinus Nolan., LXI, 359 ; Eugyppius, LXII, 672: S. Gregorius Magnus, LXXVI, 515; S. Isidorus Hispal., LXXXIII, 99 ; B. Alcuinus, C, 768 ; S. Paschasius Radbertus, CXX, 674 ; S. Bruno Astens., CLXIV, 173 ; Rupertus abbas, CLXVII, 328 , 343 .
 ABRAHAM, relicta cognatione sua, peregrinans in terris, et in monte filium suum immolans unicum, Salvatorem referebat in hunc mundum venientem, et pro mundi vita morientem, S. Augustinus, XXXVIII, 133 ; S. Prosper, LI, 746 ; S Leo, LV, 148 ; S. Paulinus Nolan., LXI, 359 ; S. Isidorus Hispal., LXXXIII, 104 ; Rabanus Maurus, CVII, 551, 563 ; Rupertus abbas, CLXIX, 100 .
@@ -64,7 +63,7 @@ BOOZ, vir potens et magnarum opum, Elimelech consanguineus, Redemptor noster, qu
 CHORE, per passionem Christi redimendum populum praefiguravit, quia Chore interpretatur calvitium, sicut Dominus noster Jesus Christus in loco Calvarim crucifixus est, S, Augustinus, XXXVII, 1069.--S. Gregorius Turon., LXXI, 1097 .--S. Paschasius Radbertus, CXX, 1003 .
 
 
-[0244] {#pl.219.0244}
+[244] {#pl.219.244}
 CIS, qui durus dicitur, non solum electos, sed ipsum etiam Redemptorem significat; nemo enim sibi durior exstitit. S. Gregorius Magnus, LXXIX, 249 , 282.
 CYRUS rex, Dominum Salvatorem et nomine designat et actis, quod non ex nostra conjectura, sed ex manifestissimis Isaiae prophetae verbis constat. Rabanus Maurus, CIX, 536 .--Rupertus abbas, CLXVII, 1521 .
 DAN, qui judicium vel judex interpretatur, ad illum transfertur qui judex exspectatur vivorum et mortuorum. Rufinus, XXI, 322 .
@@ -81,7 +80,7 @@ EZECHIAS. qui interpretatur apprehendens Dominum, vel fortitudo Domini, serpente
 EZECHIEL typus fuit Christi, et cum dicitur filius hominis, et cum triginta annos natus vidit coelos apertos, sicut de Christo evangelica traditio narrat; et cum stat juxta fluvium Chobar, etc. S. Hieronymus, XXV, 698.--S. Prosper, LI, 812 .--S. Gregorius Magnus, LXXVI, 796 , 797 .--S Isidorus Hispal., LXXXIII, 114 .--Rabanus Maurus, CX, 647 ; CXI, 67 .--Rupertus abbas, CLXVII, 1422 .
 
 
-[0245] {#pl.219.0245}
+[245] {#pl.219.245}
 GAD exprimit Christum qui in secundo eventu suo contra Antichristum dimicabit. S. Isidorus Hispalensis, LXXXIII, 107 .
 GEDEON, qui cum trecentis perrexit ad proelium, typum Christi portavit, qui in signo crucis de mundo victoriam reportavit: trecentorum enim numerus T littera continetur, quae speciem crucis ostendit: et sic in aliis circumstantiis. S. Prosper, LI, 786 .--S. Isidorus Hispal., LXXXIII, 111 .--Rabanus Maurus, CVIII, 1157, 1158, 1163, 1172; CXI, 56 .--Petrus Damian., CXLIV, 893 .--Rupertus abbas, CLXVII, 1035 ; CLXVIII, 17.--Godefridus abbas, CLXXIV, 34 , 655 .--Hugo de S. Victore, CLXXVII, 1092 .
 HELCANA Christum praefigurabat, et ejus sacrificium exprimebat Christi passionem. S. Gregorius Magnus, LXXIX, 21 , 30 .
@@ -99,7 +98,7 @@ JOB, justus, verax, dives, tentatus a diabolo, amittens facultates et filios; ul
 JONAS, typum per omnia tenuit et implevit Salvatoris: sive cum fugit a facie Domini, sive cum auctor suae demersionis exsistit; sive cum demersus est in profundum et triduano die sanus evadit, S. Hilarius, IX, 473 .--S. Zeno, XI, 418 .--S. Hieronymus, XXII, 546.--S. Augustinus, XXXIII, 384 .--S. Petrus Chrysolog., LII, 303 .--S. Maximus Taurin., LVII, 357.--S. Paulinus Nolan., LXI, 404 , 405 .--S. Isidorus Hispal., LXXXIII, 115 .--S. Paschasius Radbertus, CXX, 474 , 475 , 477, 532 , 553 .--Rupertus abbas, CLXVIII, 402 ; CLXX, 125 .
 
 
-[0246] {#pl.219.0246}
+[246] {#pl.219.246}
 JONATHAS, Christi figura. S. Bernardus, CLXXXIV, 761 .
 JOSEPH sive somnians, sive mortis in lacum missus, vel a fratribus venditus, aut in Aegyptum traductus, et enutriens esurientes Aegyptios, etc., etc., per omnes vitae suae eventus Christum Salvatorem mundi exprimebat. Tertullianus, II, 346.--S. Cyprianus, IV, 689 .--S. Ambrosius, XIV, 405 , 644 , 645 , 649 , 688 , 1096 , 1110 .--Panlus Mediolan., XX, 727 .--Rufinus, XXI, 328 .--S. Hieronymus, XXII, 462 ; XXV, 1493 .--S. Prosper, LI, 752 , 753 , 755 , 756 .--S. Petrus Chrysolog., LII, 595.--S. Leo, LVI, 1136 .--S. Paulinus Nolan., LXI, 359 .--S. Gregorius Turon., LXXI, 166 .--S. Gregorius Magnus, LXXVI, 1217 .--S. Isidorus Hispal., LXXXIII, 107 .--B. Alcuinus, C, 792 .--Rabanus Maurus, CVII, 622 624 , 629 , 663 ; CIX, 223 .--S. Bruno Astens., CLXIV, 218 .--Rupertus abbas, CLXVII, 448 , 506 , 524 , 526 , 535 , 576 ; CLXX, 107 .--Godefridus abbas, CLXXIV, 1148 , 1151 .--Hugo de S. Victore, CLXXV, 651 .--S. Bernardus, CLXXXIV, 760 , 1025 ; CLXXXV, 141 .--Alanus de Insulis, CCX, 231 , 236 .
 JOSIAS praesignavit Christum pro nobis passum, qui vitia dejicit, exusta comminuit, et in hujus saeculi torrente projicit. S. Isidorus Hispal., LXXXIII, 114 .--Rabanus Maurus, CXI, 63 .
@@ -116,7 +115,7 @@ NABUCHODONOSOR lapidem pretiosum, id est, Christum somniavit. B. Alcuinus, C, 11
 NOE, qui interpretatur requies, de vinea inebriatus et nudatus in domo sua, cui non appareat Christi esse figuram, qui inebriatus est dum passus est, nudatus est cum crucifixus est; in domo sua, id est, in gente sua et in domesticis sanguinis sui, utique Judaeis; tunc enim nudata est mortalitas carnis ejus. Quam nuditatem, id est, passionem Christi, videns Cham irrisit; et Judaei Christi mortem videntes, subsannaverunt, etc., etc. S. Cyprianus, IV, 375 .--S. Ambrosius, XV. 1610 .--S. Augustinus, XXXV, 1022; XLI, 472 --S. Paulinus Nolan., LXI, 200 , 359 .--S. Gregorius Turon., LXXI, 164 .--S. Isidorus Hispal., LXXXIII, 102 . Rabanus Maurus, CVII, 320, 525 .--S. Bruno Astens., CLXIV, 185 .--Rupertus abbas, CLXVII, 340 , 346 , 362; CLXX, 151 , 231 .
 
 
-[0247] {#pl.219.0247}
+[247] {#pl.219.247}
 OSEE propheta Christum praefigurabat. Rupertus abbas, CLXVIII, 17, 158.
 OSIAS praesignabat Christum, qui ex fornicatione gentium assumpsit in corpore suo Ecclesiam. S. Isidorus Hispal., LXXXIII, 114 .
 OTHONIEL, civitatem Cariath percutiens, Christum exprimebat. Rupertus abbas, CLXVII, 1623.--Godefridus abbas. CLXXIV, 272 .
@@ -141,7 +140,7 @@ ADAM typus et custos Ecclesiae. S. Ambrosius, XV, 1632 .--S. Bruno Carthusian., 
 ANNA sterilis, custodiens et servans quae Dominum non clamosa petitione, sed modeste et tacite intra ipsas pectoris latebras precabatur, typum refert Ecclesiae, quae prius sterilis nunc largiter foecunditate pollet. S. Cyprianus, IV, 522 .--S. Gregorius Magnus, LXXIX, 27 , 62 , 90 .--S. Isidorus Hispal., LXXXIII, 112 .
 
 
-[0248] {#pl.219.0248}
+[248] {#pl.219.248}
 AOD, judex in Israel, bonorum Ecclesiae praelatorum typus, Rabanus Maurus, CVIII, 1131 .
 ARCA NOE, prophetia nostrorum fuit temporum, Ecclesiam Christi praefigurans. S. Hieronymus, XXII, 1054 .--S. Augustinus, XLI, 598 .
 BENJAMIN terra dicitur Ecclesia. S. Gregorius Magnus, LXXIX, 262 .
@@ -167,7 +166,7 @@ JUDAS designat Ecclesiam. Cassiodorus, LXX, 358 .--Adamus Scotus, CXCVIII, 191 .
 JUDITH, post peractam orationem exuens se vestimentis lugubribus, et induens se vestibus jucunditatis, signum est sanctae Ecclesiae, quae licet aliquando pro peccatis suis poenitentiae gerat affectum, spe tamen remissionis et futuri praemii anxium satis exhilarat animum, S. Hieronymus, XXV, 1337.--S. Isidorus Hispal., LXXXIII, 116 .--Rabanus Maurus, CIX, 365, 575 .
 
 
-[0249] {#pl.219.0249}
+[249] {#pl.219.249}
 MACHABAEI septem et illorum mater. designant Ecclesiam septiformem, quae martyrum multitudinem coronavit Christo. S. Cyprianus, IV, 669 .--S. Augustinus, XXXVIII, 1380 .--S. Isidorus Hispal., LXXXIII, 116 .
 MARDOCHAEUS, sacco indutus et interitum Judaeorum destinatum plangens, magistros Ecclesiae figurat. Rabanus Maurus, CIX, 654 .
 MARIA, soror Moysis, cum mulieribus tympanum quatiens, typus Ecclesiae fuit, quae cum omnibus Ecclesiis quas peperit, hymnum canens, populum Christianum ducit in coelum. S. Zeno, XI, 510 .
@@ -190,7 +189,7 @@ SARA, intacta ab Abimelech Abrahae restituta, praeclarus est sanctae Ecclesiae t
 SAREPTANA VIDUA Ecclesia est, quae gratia corporis Christi et chrismatis unctione nunquam minuitur. S. Gregorius Magnus, LXXVI, 808 .--S. Isidorus Hispal., LXXXIII, 113 .
 
 
-[0250] {#pl.219.0250}
+[250] {#pl.219.250}
 SEM, doctores Ecclesiae significabat. Rupertus abbas, CLXVII, 362.
 SEPHORA typum tenet Ecclesiae de gentibus, quae praeputium filii sui, id est, populi gentilis, acutissima petra, hoc est doctrina Spiritus sancti, sive illa petra de qua dicit Apostolus: Petra autem erat Christus, docet exspoliationem veteris hominis cum actibus ejus. Rabanus Maurus, CVIII, 27 .
 SUSANNA figuravit Ecclesiam, quam falsitate Judaei quasi adulteram accusant. S. Isidorus Hispal., LXXXIII, 116 .--Rabanus Maurus, CXI, 66 .
@@ -216,7 +215,7 @@ BETHSABEE, Virginis Mariae figura, Godefridus abbas, CLXXIV, 1026 .
 DANIEL, in coelibatu serviens Deo figuram expressit servorum Dei, id est, monachorum et continentium qui terrenis copiis non abutuntur. S. Augustinus, XXXVII, 1771; XL, 714 , 717 .--S. Isidorus Hispal., LXXXIII, 114 .--Ven. Hildebertus, CLXXI, 643 , 725 .--Godefridus abbas, CLXXIV, 1113 .--Richardus de S. Victore, CXCVI, 1243 .
 
 
-[0251] {#pl.219.0251}
+[251] {#pl.219.251}
 DAVID, hominem probum, contemplativum et humilem repraesentat, et per illum recte sanctam animam accipimus, quae illum qui quasi leo rugiens circuit quaerens quem devoret, in seipsa interfecit. S. Paulinus Nolan., LXI, 626.--S. Gregorius Magnus, LXXIX, 551.--Rupertus abbas, CLXVII, 1060 .--Godefridus abbas, CLXXIV, 467 .--Adamus Scotus, CXCVIII, 195 .
 DEBBORA, quae interpretatur avis, significat prophetiae suavitatem et coelestis doctrinae dulcedinem. Rabanus Maurus, CXI, 56 .
 ELCANA, pater Samuelis, in oratione perseverans, in pietate constantes praesignabat. Rabanus Maurus, CIX, 14.
@@ -240,7 +239,7 @@ JOEL signat eos qui fidei ostium et divinae scientiae incipiunt cognoscere sacra
 JOIADA qui in locum Achitophel substituitur, significat quod Juda praevaricante ac decidente de apostolatu, non remansit duodecimus locus vacuus, sed in loco praevaricatoris, Petro caeterisque apostolis ordinantibus, successit Matthias, humilis atque fidelis. Rabanus Maurus, CIX, 406 .
 
 
-[0252] {#pl.219.0252}
+[252] {#pl.219.252}
 JOSEPH apostolorum, castitatis et gratiae typus. S. Hilarius, IX, 923 .--S. Prosper, LI, 754 , 757 .--S. Paschasius Radbertus, CXX, 146 .--Godefridus abbas, CLXXIV, 199 .
 JOSIAS, typus electorum. Adamus Scotus, CXCVIII, 824 .
 JOSUE castos et qui baptismalem candorem servant designat. Ven. Guibertus abbas, CLVI, 587 .
@@ -274,7 +273,7 @@ ZACHARIAS, qui memor Domini interpretatur, et fuit filius Selemiae, doctores gen
 ### IV.--Figurae quae ad Judaeos et gentiles spectant.
 
 
-[0253] {#pl.219.0253}
+[253] {#pl.219.253}
 IV.--Figurae quae ad Judaeos et gentiles spectant.
 AARON cum Moyse loquens contra Pharaonem, legem et vetus sacerdotium significat, moriens illius sacerdotii interitum docet. Rupertus abbas, 581, 888.
 ABEL populum ex gentibus Christianum signat. Eugyppius abbas, LXII, 669 .
@@ -298,7 +297,7 @@ CHANAAN, qui pro patris delicto maledictione damnatur, exhibet posteritatem Juda
 DALILA, quae interpretatur paupercula vel situla, significat synagogam quae Christum in loco Calvariae crucifixit. S. Isidorus Hispal., LXXXIII, 112 .--Rabanus Maurus, CXI, 57 .--Rupertus abbas, CLXVII, 1050 , 1112.--Godefridus abbas, CLXXIV, 281 .
 
 
-[0254] {#pl.219.0254}
+[254] {#pl.219.254}
 DINA, figura synagogae vel animae quam in exterioribus curis repertam corrupit diabolus. S. Isidorus Hispal., LXXXIII, 108 .
 DOEG, populum Judaicum proditorem et parricidalem significat. S. Hilarius, IX, 310 .
 ELISAEO pueri insultantes, figura Judaeorum qui Christum in cruce deriserunt, et capti sunt a Tito et Vespasiano. S. Isidorus Hispal., LXXXIII, 113 .
@@ -325,7 +324,7 @@ LABAN, legis et diaboli typus, ex cujus corpore assumpsit sibi Christus duas con
 LEVI et auctor et figura principum sacerdotum qui Christum crucifixerunt. S. Isidorus Hispal., LXXXIII, 106 .
 
 
-[0255] {#pl.219.0255}
+[255] {#pl.219.255}
 LIA lippientibus oculis et fetosa, sacramenta demonstrat synagogae, quae infirmis oculis cordis sacramenta Dei speculari non potuit. S. Ambrosius, XV, 1488 .--S. Hieronymus, XXII, 1055 ; XXV, 930 .--S. Isidorus Hispal., LXXXIII, 105 .--Rupertus abbas, CLXVII, 475 , 503 .
 LOT, personam habet legis, de qua infidelitatis opera pariunt qui ea carnali intellectu utuntur; duae illius filiae monstrant Samariam et Jerusalem quae fornicantur in lege per adulterium illicitae doctrinae. S. Isidorus Hispal., LXXXIII, 105 , 106 .
 MANASSES, populi prioris typus. S. Isidorus Hispal., LXXXIII, 107 .
@@ -352,7 +351,7 @@ SUNAMITIS FILIUS, figura humani generis, super quod Christus spiritum septiforme
 THAMAR geminos in utero filios gestans, duos gestabat populos, quorum posterior natus qui manum prior ex utero misit, quia gentium populus antea quidem est per prophetas ostensus, sed postea revelatus cujus ideo obstetrix ligavit dexteram cocco, quia idem populus per sanguinem Christi crucis notatus est signo. S. Isidorus Hispal., CLXXXIII, 108 .
 
 
-[0256] {#pl.219.0256}
+[256] {#pl.219.256}
 TOBIAS priscae legis imaginem portat, cujus oculos Judaicae hirundines obcaecant, dum eos luminis sacramenta male intelligentes obcaecant. S Isidorus Hispal., LXXXIII, 116 .--Rabanus Maurus, CXI, 66 .
 URIAS cum litteris missus ut occidatur, populus est Judaicus portans legem per quam moriatur. S. Paschasius Radbertus, CXX, 67 .--Rupertus abbas, CLXVII, 1135 ; CLXX, 294 .
 VASTHI regina plebem exprimit Judaicam, quae quasi regina regnasse videbatur, cum in cultu unius Dei caeteris gentibus praeeminere inveniebatur. Rabanus Maurus, CIX, 642 .
@@ -377,7 +376,7 @@ AMMON, qui interpretatur filius moeroris, designat haereticos et illos omnes geh
 ANTIOCHUS, rex sceleratissimus, qui persecutus est opulum Dei, praefigurabat Antichristum, qui Christi populum persecuturus est. S. Cyprianus, IV, 669 .--S. Hieronymus, XXV, 568 .--S. Gregorius Magnus, LXXVI, 651.--Rupertus abbas, CLXIX, 1411 .--Godefridus abbas, CLXXIV, 1132 .
 
 
-[0257] {#pl.219.0257}
+[257] {#pl.219.257}
 ARCHELAUS, jactantiae typus. Adamus Scotus, 331.
 ASAEL typum tenet eorum quos vehementer arripiens furor in praeceps ducit; qui in eodem furoris impetu tanto cautius declinandi sunt, quanto insane rapiuntur. S. Gregorius Magnus, LXXVII, 77.--Rabanus Maurus, CIX, 76 .
 ASSUR, Antichristi typus. Rabanus Maurus, CX, 818.
@@ -406,7 +405,7 @@ JOACHAZ, qui interpretatur retentus, significat pravos rectores, quos populus te
 JOB amici tres praenotant haereticos, qui sub specie consolandi, studium gerunt seducendi; illius uxor quae ad maledicendum eum provocat, carnalium pravitatem ex primit. S. Hieronymus, XXV, 619.--S. Gregorius Magnus, LXXV, 526 , 621 , 729 --S. Isidorus Hispal., LXXXIII, 108 .--Rabanus Maurus, CXI, 50 .
 
 
-[0258] {#pl.219.0258}
+[258] {#pl.219.258}
 JORAM refert, eos qui catholica fide imbuti, ac Christiano baptismate regenerati, Ecclesiae instituebantur sacramentis; sed relinquentes fidei veritatem, errores sequuntur haereticorum. Rabanus Maurus, CXI, 61 .
 LABAN mundum hunc et praelatos Ecclesiae captatores designat. Rabanus Maurus, CVII, 607 .--Rupertus abbas, CLXVII, 441 , 481 , 958 .--Petrus Cantor., CCV, 83 .
 LAMECH, cujus crimen Christus diluit, signat et haereticos, et hujus saeculi figuram. S. Hieronymus, XXII, 1053 .--S. Isidorus Hispal., LXXXIII, 101 .
@@ -445,7 +444,7 @@ GOLIATH, superbus. S. Isidorus Hispal., LXXXIII, 113 --Rabanus Maurus, CIX, 52 ,
 HOLOPHERNES, iniquorum caput. Rabanus Maurus, CIX, 546 .
 
 
-[0259] {#pl.219.0259}
+[259] {#pl.219.259}
 LABAN, qui interpretatur dealbatio. Rabanus Maurus, CVII, 606 .
 MOLOCH. Rabanus Maurus, CVIII, 462.
 NABUCHODONOSOR, princeps confusionis. S. Isidorus Hispal., LXXXIII, 116 .--Rabanus Maurus, CIX, 272 ; CXI, 65 .--Rupertus abbas, CLXIX, 1344 ; CLXX, 338 .
@@ -456,7 +455,7 @@ RAPSACES. Godefridus abbas, CLXXIV, 73 .
 SEHON rex. S. Isidorus Hispal., LXXXIII, 109 .--Rabanus Maurus, CVIII, 719 , 850 .
 
 
-[0260] {#pl.219.0260}
+[260] {#pl.219.260}
 SISARA. S. Isidorus Hispal., LXXXIII, 111 .
 URIAS Hethaeus. S. Isidorus Hispal., LXXXIII, 112 .
 

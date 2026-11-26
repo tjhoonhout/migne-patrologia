@@ -1,17 +1,17 @@
 ---
-id: pl.166.721
-sigla: pl.166.admonition-on-the-origin-of-the-cistercian-monastery-and-ord
+id: pl.166.721.la
+work: pl.166.721
 title: "Admonition on the Origin of the Cistercian Monastery and Order"
-work: "Admonition on the Origin of the Cistercian Monastery and Order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/721.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Admonition on the Origin of the Cistercian Monastery and Order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Admonitio
 ADMONITIO IN EXORDIUM COENOBII ET ORDINIS CISTERCIENSIS.( Nomasticon Cisterciense. )

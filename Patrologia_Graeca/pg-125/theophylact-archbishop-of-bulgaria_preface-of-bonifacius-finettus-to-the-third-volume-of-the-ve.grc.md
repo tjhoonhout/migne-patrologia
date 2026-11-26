@@ -1,17 +1,17 @@
 ---
-id: pg.125.2375
-sigla: pg.125.preface-of-bonifacius-finettus-to-the-third-volume-of-the-ve
+id: pg.125.2375.grc
+work: pg.125.2375
 title: "Preface of Bonifacius Finettus to the Third Volume of the Venetian Edition of Theophylact"
-work: "Preface of Bonifacius Finettus to the Third Volume of the Venetian Edition of Theophylact"
 creator: "Theophylact, Archbishop of Bulgaria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 125"
+authority-type: father
+edition: "PG 125"
 columns: "405–477"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2375.xml)"
 status: current
-anchors: "sigla.reference — {#pg.125.colN}"
+anchors: "migne-column — {#pg.125.colN}"
 ---
 
 # Preface of Bonifacius Finettus to the Third Volume of the Venetian Edition of Theophylact
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.125.colN}"
 **Author**: Theophylact, Archbishop of Bulgaria  
 **Series**: PG 125  
 **Columns**: 405–477  
-
 [405] {#pg.125.405}
 
 
@@ -126,11 +125,9 @@ anchors: "sigla.reference — {#pg.125.colN}"
 
 ### Dæmodocus Antigono.
 
-### SECTIO XI.
-De postrema parte homiliæ undecimæ, In resurrectionem.
+### SECTIO XI. De postrema parte homiliæ undecimæ, In resurrectionem.
 
-### SECTIO XII.
-De Commentario in Acta apostolorum ex bibliotheca Florentino-Medicea.
+### SECTIO XII. De Commentario in Acta apostolorum ex bibliotheca Florentino-Medicea.
 
 
 [473] {#pg.125.473}

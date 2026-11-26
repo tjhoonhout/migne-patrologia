@@ -1,17 +1,17 @@
 ---
-id: pl.034.2799
-sigla: pl.34.on-the-following-books
+id: pl.034.2799.la
+work: pl.034.2799
 title: "On the Following Books"
-work: "On the Following Books"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 34"
+authority-type: father
+edition: "PL 34"
 columns: "34"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2799.xml)"
 status: current
-anchors: "sigla.reference — {#pl.34.colN}"
+anchors: "migne-column — {#pl.34.colN}"
 ---
 
 # On the Following Books
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.34.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 34  
 **Columns**: 34  
-
 [34] {#pl.34.34}
 De sequentibus libris
 DE SEQUENTIBUS DUOBUS LIBRIS DE GENESI CONTRA MANICHAEOS.

@@ -1,17 +1,17 @@
 ---
-id: pl.068.4992
-sigla: pl.68.notice-on-victor-of-tunnuna
+id: pl.068.4992.la
+work: pl.068.4992
 title: "Notice on Victor of Tunnuna"
-work: "Notice on Victor of Tunnuna"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 68"
+authority-type: father
+edition: "PL 68"
 columns: "68"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4992.xml)"
 status: current
-anchors: "sigla.reference — {#pl.68.colN}"
+anchors: "migne-column — {#pl.68.colN}"
 ---
 
 # Notice on Victor of Tunnuna
@@ -19,24 +19,23 @@ anchors: "sigla.reference — {#pl.68.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 68  
 **Columns**: 68  
-
 [68] {#pl.68.68}
 Notitia
 NOTITIA (Ex Gallandio).
 I. Circa medium saeculi VI claruit Victor Tununensis Ecclesiae in Africa episcopus. De urbe quae Victorem praesulem habuit, concertatio inter eruditos non minima esse comperitur: qua de re plura edisserit Wesselingius 1 . Nos interim ipsummet Victorem sequimur, qui Ecclesiam quam regebat, Tununensem nominat 2 . Neque aliter Isidorus Hispalensis, qui Victorem Tununensis Ecclesiae Africanae episcopum appellat 3 : licet alibi apud eumdem, errore sane librariorum, Turonensis dicatur 4 . Ob acerrimam trium capitulorum defensionem, ut refert idem antistes Hispalensis 5 , a Justiniano Aug. Ecclesia sua pulsus, exsilio in Aegyptum transportatur. Inde rursus Constantinopolim vocatus, dum Justiniano imperatori et Eutychio Constantinopolitanae urbis episcopo, obtrectatoribus eorumdem trium capitulorum, resisteret, in monasterium ejusdem civitatis custodiendus mittitur, atque in eadem damnatione, ut dicunt, permanens moritur. Sed noster Africanus episcopus imprimis audiendus, qui ad annum 555 post consulatum Basilii v. c. anno 15, haec de seipso articulatim scribit 6 : Victor Tununensis Ecclesiae episcopus, hujus auctor operis, post custodias simulque et plagas, quas Sala et Valericis perpessus, nec non in monasterio de Mandra primo ac secundo exsilio Egi Mauritaniae insulae, tertio Alexandrino una cum Theodoro Cebarsusitanae Ecclesiae episcopo, pro praefatorum trium capitulorum defensione exsilio mittitur, et carceri castelli Dioclesiani apud praetorianum carcerem truditur. Et rursus ad annum 556, post consulatum Basilii v. c. anno 16 7 : Victor, inquit, et Theodosius antefati episcopi Africani de carcere ejiciuntur: et post disputationes in praetorio continuas dierum 16, ad aliam custodiam monasterii Tabenensiotarum, quod est apud Canopum 12 millibus ab urbe Alexandrina, mittuntur. Ad quae quidem verba respiciens Breulius, operum Isidori Hispalensis editor, haec habet 8 : « Ibi suum deplorat exsilium, quo mihi valde dignus fuisse videtur. Restitit enim Vigilii papae, Justiniani imperatoris et synodi Constantinopolitanae decretis, dum tria capitula mordicus defendit. » Caeterum supremum diem obiisse Victorem existimamus paulo post annum 566, quo suum Chronicon absolvit.
 
 
-[0938A] {#pl.68.0938a}
+[938A] {#pl.68.938a}
 II. Exstat praesulis hujus Africani Chronicon continuans ubi Prosper desinit, nobis subinde memoratum. Hic, inquit Isidorus 9 , a principio mundi usque ad primum Justini Junioris imperii annum, brevem per consules annuos bellicarum ecclesiasticarumque rerum nobilissimam promulgavit historiam, laude et notatione illustrem, ac memoria dignissimam. Atque in eamdem sententiam alibi 10 , postquam laudavit Eusebium Caesariensem et Hieronymum, qui chronicorum canonum multiplicem ediderunt historiam, regnis simul et temporibus ordinatam; subdit de nostro scriptore: Dehinc alii atque alii; inter quos praecipue Victor Tununensis Ecclesiae episcopus, recensitis priorum historiis, gesta sequentium aetatum usque ad consulatum Justini Junioris imperatoris explevit. Isidorum, quem et Trithemius exscripsit 11 , paucis contraxit Honorius Augustodunensis 12 . « Sed si vere uterque ait, inquit Vossius 13 , Chronica orsum fuisse ab initio mundi, contigerit Victori idem ac Prospero; quem cum Gennadius dicat ab orbe condito inchoasse Chronicon suum, tamen ejus id omne deperiit quod tempus illud antecessit, ubi desiit beatus Hieronymus. Sane similiter nihil amplius habemus Victoris quam quod excipit tempora a Prospero descripta, ut indicant verba quae libello Victoris . . . . praemittuntur. Nec decipiat, quod apud Henricum Canisium 14 legatur, tum Gennadium de Prospero, tum Isidorum de eodem falsum fuisse; neutrum enim ab orbe condito coepisse, sed ubi Hieronymus desierat, ibi Prosperum; ubi Prosper finit, ibi Victorem coepisse: errandi vero occasionem eo et Gennadio et Isidoro, datam esse, quod in utriusque fine anni ab orbe condito colligantur usque ad illud tempus ubi fecissent scribendi finem. Nihil, inquam, horum movere debent, quando idem ille doctissimus vir eam opinionem notis in Prosperum retractat. » Hactenus Vossius; qui nimirum Isidori et Honorii auctoritate ductus conjecit, a mundi exordio Chronicon suum contexuisse Victorem; eique postmodum Caveum 15 aliosque adhaesisse intelligimus. Sed potior esse videtur illa sententia, Canisio primum, deinde aliis eruditis viris probata, atque operis inscriptioni, prout exstat in codicibus cum editis tum manu exaratis innixa; Victorem scilicet a XVIII consulatu Theodosii Junioris historiam prosecutum esse, ubi Prosper reliquit.
 
 
-[0939A] {#pl.68.0939a}
+[939A] {#pl.68.939a}
 III. Quanti porro faciendum sit Victoris Chronicon, Hispalensem antistitem magnum illius pretium extollentem modo audivimus. Ejus tamen praeconium ad Norisii crisin exigendum videtur: « Nimirum, inquit 16 , Victori, quod rerum gestarum veritatem spectat, totam fidem praesto; at quod ad annorum designationem pertinet, ejus Chronicon plenum mendis est, non Victoris, ut arbitror, sed corruptoris cujuspiam ignorantia. » Cujus quidem scriptoris eminentissimi judicium confirmant eruditi ejus operum editores 17 . « Ut Victoris elevetur auctoritas, inquiunt, non est cur plura ab eo perperam in chronologicis rebus scripta quispiam agglomeret: at quod historiam et facta spectat, obsequentissimam fidem meretur: neque enim in ea parte errores invenire, ac certis testimoniis demonstrare facile licet. Id autem, subdunt, cum primis animadvertendum lectoribus est ad ea quae deinceps in Garnerium pro Norisio scripturi sumus; ne chronologicorum errorum qui late exaggerantur, longa enumeratione praeoccupati, in historicis etiam rebus tanto historico nihil fidendum existiment. » Haec illi, digitum intendentes in Defensionem dissertationis Norisianae de synodo V adversus dissertationem Patris Garnerii, quam sub finem tomi IV operum Norisianorum edidere. Garnerii autem dissertatio quam refellendam susceperunt, exstat in ejus Auctario Theodoreti. Neque vero illud hic omittendum, quod laudato Garnerio adnotare placuit 18 , Victorem in suo Chronico se illaudatum esse non sivisse: si tamen, inquit, ipsius est pars extrema Chronici; quod non reor. Ea scilicet verba respexit, quae superius ex ipso auctore descripsimus. At vero cum verba illa Isidorus Hispalensis aliique Victoris esse agnoverint; cumque imprimis omnes tradiderint eum usque ad primum Justini Junioris imperii annum Chronicon suum perduxisse: propterea hujuscemodi conjecturam eidem erudito viro dimittimus.
 
 
-[0940A] {#pl.68.0940a}
+[940A] {#pl.68.940a}
 IV. Victoris Chronicon primus edidit Canisius, antequam Lectionibus antiquis manum admoveret, ex codice bibliothecae Toletanae quem exscriptum ad Marcum Velserum duumvirum Augustanum miserat Andreas Schottus, ut ipsemet in praefatione lectorem admonuit. Deinceps vero post Eusebii Chronicon Thesauro temporum illud intexuit Scaliger, qui ex chirographo, triennio ante editionem Canisianam Ingolstadiensem idem Chronicon a se descriptum fuisse testatur 19 . Utramque autem editionem haud paucis scatere mendis, satis ex notis intelligitur quas nostrae subjiciendas curavimus. De Scaligeriana potissimum conqueritur Wesselinguis 20 . Verum ad ea quae de Vigilio praevaricatore tanquam a Victore litteris consignata post consulatum Basilii v. c. anno XVII 21 ; ad ea, inquam, quae idem dissertator ingerit 22 ex quodam libro manu M. Velseri descripto sibique ab Hemsterhusio commodato, quaeque suspicatur a Canisio fuisse studio in Romanum pontificem oblitterata: illud primum advertimus, Canisium, ut modo innuimus, codice fuisse usum ab Andrea Schotto ex bibliotheca Toletana descripto atque ad M. Velserum misso, ex quo illum accepit; non autem codice manu ipsius Velseri, ut idem ait, exarato. Deinde codex ille quem triennio ante Canisii editum se descripsisse perhibet Scaliger, alius plane, ut videtur, ab eo fuit quem typis consignavit idem Canisius. Atqui utroque in eo codice nullum exstat eorum verborum vestigium, quae ex Velseriano exemplari litteris majusculis sic exhibet Wesselingius: Vigilius R. Ep. POSTQUAM PRAEVARICATUS EST, SUB EXCOMMUNICATIONE TOTIUS AFRICANAE ECCLESIAE PONTIFICUM, in insula Sicilia moritur. Quae quidem si suo in chirographo comperisset Scaliger, haud illa sane praetermittere aut negligere voluisset. Quid igitur de codice Velseri manu descripto censendum, unde sua vir criticus hausit? Nimirum inciderit Velserus in Victoris exemplar a nonnemine qui fuerit in defendendis tribus capitulis praesule nostro Africano ferventior, interpolatum, ut equidem existimarim. Porro hactenus observatis, evanescat prorsus necesse est nota illa cum praevaricationis, tum haereseos, quam Romano pontifici homo satis improvidus inurere ausus est.
 
 
-[68] {#pl.68.68}
+[68] {#pl.68.68.2}
 Alibi legitur Tunonensis: utrumque valet. [EDIT.] Wessel. Dissert. de Evang. in Victor. Tunun. cap. 4, pagg. 158 seqq. Victor. Chron. ad ann. 555; infra, col. 860 Isid. Hisp. de Scriptor. eccl. cap. 25. Id., Origin. lib. V, cap. 39, sub fin. Id., de Script. eccl. l. c. Victor. Chron. l.c. Id., ibid. Breul. ad opp. Isid. Hisp. pag. 786, edit. Paris. 1601. Isid. Hisp. de Script. eccl. l. c. Id., Origin, lib. V, l. c. Trithem. de Script. eccl. cap. 214. Honor. Aug. de Script. eccl. lib. III, c. 29. Voss. de Histor. Lat. lib. III, cap. 3, p. 748. Canis. praefat. in Chron. Prosp. Cav. Hist. litt. tom. I, p. 528. Noris. Dissert. de Synod. V, cap. 8, opp. tom. I, pag. 669, 670. Ballerin. ad opp. Noris. Observ. lib. III, cap. 4, tom. IV, p. 956. Garn. Auctar. Theodor., pag. 166. Scalig. Thesaur. temp. post Euseb. Chron., pag. 1 seqq. Wessel. Dissert. de Evang., etc., in Victor. Tunun. pag. 149 seq. Victor. Chron. infra, col. 861, et apud Scaliger. p. 11. Wessel. l. c., p. 148, 153.

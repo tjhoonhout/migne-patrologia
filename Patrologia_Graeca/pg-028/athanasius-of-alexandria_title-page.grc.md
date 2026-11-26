@@ -1,17 +1,17 @@
 ---
-id: pg.028.368
-sigla: pg.28.title-page
+id: pg.028.368.grc
+work: pg.028.368
 title: "Title Page"
-work: "Title Page"
 creator: "Athanasius of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 28"
+authority-type: father
+edition: "PG 28"
 columns: "5–19"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/368.xml)"
 status: current
-anchors: "sigla.reference — {#pg.28.colN}"
+anchors: "migne-column — {#pg.28.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.28.colN}"
 **Author**: Athanasius of Alexandria  
 **Series**: PG 28  
 **Columns**: 5–19  
-
 [5] {#pg.28.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΑΘΑΝΑΣΙΟΥ ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΑΛΕΞΑΝΔΡΕΙΑΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

@@ -1,17 +1,17 @@
 ---
-id: pl.204.5432
-sigla: pl.204.letters
+id: pl.204.5432.la
+work: pl.204.5432
 title: "Letters"
-work: "Letters"
 creator: "Guillelmus de Trahinaco"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5432.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Guillelmus de Trahinaco  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Epistolae
 GUILLELMI DE TRAHINACO EPISTOLAE.

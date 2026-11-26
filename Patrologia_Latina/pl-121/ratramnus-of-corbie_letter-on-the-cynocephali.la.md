@@ -1,17 +1,17 @@
 ---
-id: pl.121.7903
-sigla: pl.121.letter-on-the-cynocephali
+id: pl.121.7903.la
+work: pl.121.7903
 title: "Letter on the Cynocephali"
-work: "Letter on the Cynocephali"
 creator: "Ratramnus of Corbie"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7903.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Letter on the Cynocephali
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Ratramnus of Corbie  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Epistola de Cynocephalis
 RATRAMNI CORBEIENSIS MONACHI EPISTOLA DE CYNOCEPHALIS AD RIMBERTUM PRESBYTERUM SCRIPTA.(Apud Oudinum, de Script. eccles. tom. II.)
@@ -34,5 +33,5 @@ Quod nostrae petitionis memores effecti, scripsistis nobis illa quae de Cenoceph
 Huic intelligentiae non parum suffragari videtur libellus de martyrio sancti Christophori editus. Quemadmodum autem in eo legitur, hoc de genere hominum fuisse cognoscitur, cujus vita atque martyrium claris admodum virtutibus commendatur. Nam et baptismi sacramentum divinitus illum consecutum fuisse, nubis ministerio eum perfundente, sicut libellus ipse testatur, creditur. Fama quoque vulgante, plura feruntur quae hujusmodi hominum genus rationis compos insinuare videntur. Isidorus quoque cum de portentorum ex humano genere defluxorum varietate loqueretur in libris Etymologiarum, inter reliqua sic ait: « Sicut autem in singulis gentibus quaedam sunt monstra hominum, ita in universo genere humano quaedam monstra sunt gentium, ut Gigantes, Cenocephali, Cyclopes, et caetera. » Hoc dicens manifeste signavit quod Cenocephalos ex primi hominis propagine originem duxisse fuerit opinatus. Nam sicut in singulis gentibus quaedam contra legem naturae videntur procreari, ut bicipites, trimani, pumiliones, hermaphroditae, sive androgynae, vel alia perplura, quae tamen contra naturae legem non fiunt, sed propria quodammodo dispositione proveniunt, siquidem lex naturae Divinitatis est dispositio. Sic quoque universi generis humani ordini naturali videntur monstruosam inferre procreationem illa, quae superius commemorata sunt, hominum, prodigiosa portenta, vel alia plura, quae longum est commemorare, ut Pigmaei, Anticaudae, quorum aliis cubitalis dicitur inesse statura corporis, aliis plantarum conversio post crura, et in plantis octoni digiti: Hippodes, qui humanam formam pedibus miscent equinis; Macrobii, humanam staturam pene duplo superantes; gensque feminarum in India quinto anno concipiens, et octavum vitae annum non excedens, et alia complura fatuque incredibilia. Et quamvis ferantur ista ex humano genere duxisse originem non tamen mox neque temere homines ratione praeditos esse firmandum. De Gigantibus vero qui inter haec portenta numerantur, homines fuisse de hominibus natos nemo fere qui dubitet, quandoquidem divinarum auctoritate litterarum, hoc astrui non ignoremus. Quibus Cenocephali dum connumerantur, hoc etiam et de istis sentiendum esse putatur, maxime si illa constiterint quae de sancto Christophoro leguntur, ut quae fama de eis vulgaris dispergit. Nec tamen ista dicentes vel sentientes, consequitur ut quidquid de homine procreatur, hominem quoque esse humanaeque rationis ingenio praeditum. Verbi gratia, cum legatur vitulus ex muliere procreatus, aut serpens editus de femina. Proinde tamen neque vitulum, neque serpentum illum, humanam animam vel rationalem habuisse consenserim. Monstruosus quoque partus ille tempore regis Alexandri de muliere profusus, cujus superior pars hominem proferebat, inferior vero bestiarum formas diversarum viventiumque protulerit. Nec tamen bestias illas, licet humano semine procreatas, rationalem habuisse animam, nisi rationis expers, unquam puto praebebit assensum. Qua de re nec hos de quibus res agitur, propterea quia duxerant originem ex hominibus, eos continuo rationali pollere mente crediderim, si non vel ea quae scripsistis, vel quae leguntur et feruntur de iis talia, quomodo sentirem, moverent. Nunc autem tanta tamque fortia videntur esse quae super his dicuntur, ut his vel fidem non adhibere, vel contradicere velle, pervicacia potius videatur esse quam prudentia. Accedit ad haec, quod scripta vestra testantur, domesticorum omne genus animalium, quae nostris in regionibus habentur, apud illos haberi. Hoc vero fieri posse, si bestialem et non rationalem animam haberent, nequaquam video. Siquidem homini animalia terrae fuisse divinitus subjecta, Geneseos lectione cognoscimus. Ut vero bestiae alterius a se generis animantia, et maxime domestici generis, curent, et eis diligentiam adhibeant, suisque cogant imperiis subjacere et usibus parere, sicut nec auditum, ita nec creditum cognoscitur. At vero Cenocephali, cum domesticorum animalium dicuntur habere multitudinem, eis minime convenit bestialis feritas, quorum animalia domestica lenitate mansuefiunt. Haec sunt quae de Cenocephalis arbitror sentienda. Caeterum an et aliis sic sentire placuerit, an e diverso, non erit nostri judicii. De libro vero beati Clementis quod interrogastis, non inter doctos viros plenae auctoritatis habetur, quamvis non usquequaque repudietur. Leguntur enim quaedam in illo, nostro, id est ecclesiastico, dogmati non usquequaque respondentia. Verum quae de gestis Pauli apostoli scribuntur in illo, recipiuntur, ut pote nihil quod doctrinae Christianae vel contradicat vel repugnet, continente. Valere beatitudinem vestram semper in Christo gaudemus, et ut memor sis nostri deprecamur.
 
 
-[121] {#pl.121.121}
+[121] {#pl.121.121.2}
 ( Opusculum subsequens, suo loco omissum, seriem claudit Operum Ratramni Corbeiensis monachi, quae habes supra in hoc volumine. ) Sic mss. ubique.

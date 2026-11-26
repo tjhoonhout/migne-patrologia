@@ -1,17 +1,17 @@
 ---
-id: pl.220.4035
-sigla: pl.220.index-on-nuns
+id: pl.220.4035.la
+work: pl.220.4035
 title: "Index on nuns"
-work: "Index on nuns"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4035.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on nuns
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index de monialibus
 CLX. INDEX DE MONIALIBUS.
@@ -35,7 +34,7 @@ Puellas adolescentulas virginitatem profiteri posse. S. Ambrosius, XVI, 276 .--S
 ### II.-- De obligationibus monialium.
 
 
-[0715] {#pl.220.0715}
+[715] {#pl.220.715}
 II.-- De obligationibus monialium.
 De monialibus propositum castitatis non servantibus, S. Siricius papa. XIII, 1137 .--De virgine velata quae propositum mutarit, quid judicatum, ibid., 1182 .--Quae se spopondit Christo, et sanctum velamen accepit, jam nupsit, jam immortali juncta est viro, S. Ambrosius, XVI, 273 .--Virgo consecrata professione, si voluerit nubere communi lege conjugii, adulterium perpetrat, ancilla mortis efficitur, ibid. Ut ancillae Dei velatae si publice nubendo vel occulte se corruptioni tradiderint, non admittantur ad poenitentiam, nisi cui se junxerant de saeculo recesserit, S. Innocentius I, XX, 480 .--Monacha si nupserit, adultera reputabitur, S. August., XXXVII, 1058.--Ut virgines continentiam professae non nubant, Symmachus papa, LXVI, 55.--De virginibus nuptialia jura contrahentibus, Dionysius Exiguus, LXVII, 174 .--De virginibus velatis, si deviaverint, ibid., 244 .--Moniales non nubant, S. Gregorius Magnus, LXXVII, 1340 . Moniales si nupserint puniendae, ibid., 752 .--De virginibus velatis, si deviaverint, S. Zacharias papa, LXXXIX, 936 .--Poenae adversus sanctimoniales adulterium facientes, Carolus Magnus, XCVII, 452; XCVIII, 91 .--De virginibus propositum non servantibus, Halitgarius, CV, 689 . De Sanctimonialibus, si a proposito sacro deviaverint, Burchardus, CXL, 794 .--Ut non liceat Deo sacratis nuptialia jura contrahere, ibid., 797 .--De monachabus quae se sacrilega contagione miscuerint, ibid., 797 .--De virginibus quae praevaricatae sunt, ibid. --De virginibus propositum non servantibus, Ivo Carnot., CLXI, 548 .--De virginibus sacratis, si lapsae fuerint, ibid., 549 .--Quid puellae spontaneum virginitatis propositum deserentes delinquunt, ibid. --De virginibus sacris quae praevaricatae sunt, ibid., 556 .--Qualiter monachae poenitere debeant in adulterium delapsae, ibid., 572 .--De virginibus quae cum masculis in eodem lecto deprehensae corruptionem non fatentur, ibid., 573 .--Quod major sit incestus sanctimonialium, quam adulterium, ibid., 574 .--De viduis et virginibus quae a religionis proposito discedunt, ibid., 1178 .--Non licet puellis nuptias eligere, quae spontanea voluntate virginitatis susceperunt propositum, Gratianus, CLXXXVII, 1101 .
 Nosse debet Christum quem diligit, atque omne in eo, et ingenitae divinitatis, et assumptae mysterium incorporationis agnoscere, S. Ambrosius, XVI, 201 .--Insistat orationibus, et vultus ejus assidua observatione pallescat, XVI, 357 ,--Variae exercitationes virginis, S. Hieronymus, XXII, 1119 .--Os ejus resonet laudem Domini, gratiam sponsi, crucis confessionem, XVI, 353 .--De matutina et modo dicendi divinum officium, S. Hieronym., XXX, 419 .--De ordine dicendarum horarum primae, tertiae, sextae et nonae, ibid. Orationibus instate horis et temporibus constitutis, S. Augustinus, XXXIII, 960 .--Moniales in communi operentur, ibid., 963 .--Codices certa hora singulis diebus petant, ibid. --Operetur manibus, ornetur verecundia, ibid., 1455.--Virgo semper pavida se ipsa muniat verbi Dei meditatione, ibid., 1461.--Ut omni tempore duabus horis lectioni vacent, S. Caesarius Arel., LXVII, 1109 .--Sic lectioni et orationi debetis incumbere, ut ante omnia etiam manibus possitis aliquid exercere, S. Caesarius Arelat, ibid., 1124.--Ut sedentes ad opera, aut meditentur quae sancta sunt, aut taceant ibid., 1109 .--Ut jugiter virgo oret et legat, S. Leander, LXXII, 883 .--Qualiter ad officium divinum curritur, S. Donatus Vesont., LXXXVII, 280 .--De disciplina psallendi in Oratorio, ibid., 281 .--Qualiter silentio studere debeant sorores, ibid., --Quomodo vacent lectioni, ibid. Quomodo quotidianis diebus manibus sit operandum, id., LXXXVIII, 1063 .--De nutriendis et erudiendis infantibus, ibid., 1070 ; CV, 969 .--Quid agere debeant sanctimoniales, CXXXII, 316 .--De qualitate orationis, Adalgerus, CXXXIV, 928 .
@@ -44,14 +43,14 @@ Nosse debet Christum quem diligit, atque omne in eo, et ingenitae divinitatis, e
 III.-- De vita monialium, qualis esse debeat; de earum virtutibus.
 
 
-[0716] {#pl.220.0716}
+[716] {#pl.220.716}
 Quae debeant esse virginis virtutes. S. Ambrosius, XVI, 329 , 330 .--Sit sancta corpore et spiritu, XVIII, 84 .--Sponsi tui mores interroga, ibid., 85 .--Ornare se et componere virgo debet, ibid. Ornetur plane, sed interioribus ornamentis ut spiritualiter, non carnaliter componatur, ibid., 86 .--Resplendeat auro justitiae, gemmis refulgeat sanctitatis, ibid., 86 .--Age omnia quasi filia Dei, ibid. --Ita te exhibe, ut in te coelestis nativitas pareat, et ingenuitas divina clarescat, ibid. --Christi tibi exemplo vivendum est, ibid. --Sancta magis esse quam videri stude, ibid., 88 .--Quales esse debeant virgines quae jam votae sunt, ostendit Ambrosius, S. Augustinus, XXXIV, 113 .--Virginitatem qui voverunt, angelorum vitam ducunt in terra, XXXVIII, 736 .--Sanctimonialium communis vita laudatur, XXXVII, 1058.--Sanctimonialium vita communis excellentior, XL, 423 .--De ornamentis virtutum praeferendis, XXXII, 1462 .--Vita sit communis, ibid., 960 .--Omnes unanimiter et commoditer vivite, ibid. --Non affectetis vestibus placere, sed moribus, ibid., 961 .--In incessu, in statu, in habitu, in omnibus motibus vestris nihil fiat quod illiciat cujusquam libidinem, sed quod vestram deceat sanctitatem, ibid. --Qualis esse debeat virgo, S. Fulgentius, LXV, 338 .--Quantae estis securae de praeteritis, tantae sitis sollicitae de futuris, S. Caesarius Arel., LXVII, 1122.--Non sufficit vestes saeculares deponere, mores bonos jugiter retinere, vel contra malas dulcesque voluptates saeculi hujus quandiu vivimus, Christo adjutore laborare debemus, ibid. --Tenete firmiter manus in aratro et nolite respicere retro, ibid., 1123.--Sequimini Christum, tenendo perseveranter quod voluistis ardenter, ibid., 1124.--In hac vita necesse est ut nunquam desinat cum vitiis habere conflictum, si vult de hoste referre triumphum, ibid., 1136.--Cogita sine intermissione, quia hujus Ecclesiae es instituta lucerna, ibid., 1136.--Vita virginis Deo dedicatae, qualis, ibid., 1137.--Qualiter vita fugiatur privata, S. Leander Hispal., LXXII, 890 .--Quae sunt instrumenta bonorum operum, S. Donatus Vesont., LXXXVII, 276 .--Virgines prudentes, virgines fatuae, Hildebertus Cenom., CLXXI, 903 .--Vanitates hujus saeculi non te moveant. illae illa vel in morte deponent, te tua sanctitas non relinquet, S. Bernardus, CLXXXII, 259 .--Morum pravitate virginitatis titulus obscurabitur, ibid., 260 .--Ex hoc jam falsum nomen, et vacuum velamen, portabis, ibid.
 Debet esse mitis, humilis atque mansueta, S. Ambrosius, XVI, 327 .--De communitate et humanitate servanda, S. Hieronymus, XXX, 396 .--Intersit vera humilitas, S. Fulgentius Rusp., LXV, 338 .--Mansuetudo, ut illam possideas viventium terram, in qua se David bona Domini visurum plena credulitate confidit, ibid. Abjecta superbia cui Deus resistit, profundae humilitatis jaciat fundamentum, S. Caesarius Aurel., LXVII, 1122.--Humilitatem veram quantum possumus conservemus, ibid., 1123.--Praecipue fictam humilitatem fugiens, illam sectare quae vera est, quam Christus docuit, in qua non sit inclusa superbia, ibid., 1127.--Quot sunt gradus humilitatis, S. Donatus Vesont., LXXXVII, 285 et seqq. --De humilitate, Adalgerus, CXXXIV, 917 .--Christus voluit habere humilem matrem, vult et habere humiles filias, Hildebertus Cenom., CLXXI, 903 .--Sit mens pudica, vultus humilis, sermo mitis, ibid., 905 .
 Nihil tam contrarium, nihil tam exsecrabile Deo, quam aliquem odisse, aliquem velle laedere; nihil tam probabile, quam omnes amare, Hildebertus, XVIII, 87 .--De charitate et unitate servanda, S. Hieronym., XXX, 393 .--De dilectione Dei et proximi, ac primum ut in proximum exercenda a sanctimonialibus, S. Augustinus, XXXII, 1463 .--De dilectione Dei concitanda in meditatione mysteriorum Christi, ibid., 1465 .--Non autem carnalis, sed spiritualis inter vos debet esse dilectio, id., XXXIII, 964 .--Ita inter vos charitatis dulcedinem conservetis, ut vobis invicem per sancta colloquia medicamenta spiritualia praeparetis, S. Caesarius Aurel., LXVII, 1123.--Aequaliter diligas; neve unam plus, minus aliam ames, ibid., 1137.--Quae praeponenda dilectione, ibid. --De se invicem diligendo, id., LXXXVIII, 1058 .--Nolo eas animas christianas existimes, quae aut fratres aut sorores non dico, oderunt, sed quae proximos toto corde non diligunt, S. Benedictus Anian., CIII, 681 .--De charitate, Adalgerus, CXXXIV, 917 .--Haec est voluntas Dei, quod nulla invidia, nulla detractio sit inter vos, sed sola dilectio, Hildebertus Cenom., CLXXI, 904.
 De obedientia exhibenda praelatis, S. Hieronymus, XXX, 398 --De reverentia et subjectione erga abbatissam, ibid., 399 .--De promptitudine adimplendi mandata, ibid., 402 .--Praepositae tanquam matri obediatur, honore servato, ne in illa offendatur Deus, S. August., XXXIII, 964 .--Multo magis presbytero qui omnium vestrum curam gerit, ibid. --De habitu mutando et obedientia exhibenda, S. Caesarius Arelat., LXVII, 1107 .--De se invicem diligendo, vel sibi invicem obediendo, id., LXXXVIII, 1058 .--De obedientia, Adalger., CXXXIV, 918 .
 
 
-[0717] {#pl.220.0717}
+[717] {#pl.220.717}
 De austeritate exquirenda in stratu, S. Hieronymus, XXX, 418 .--De sobrietate, ibid., 421 .--De cibi et potus qualitate et quantitate, S. Augustinus, XXXII, 1457 .--Carnem vestram domate jejuniis et abstinentia escae et potus, quantum valetudo permittit, id., XXXIII, 960 .--De Quadragesimae observatione, S. Donatus Vesont., LXXXVII, 285 .--De ratione mensae qualiter administrandum vel observandum sit, id., LXXXVIII, 1062 .--De abstinentia, Adalgerus, CXXXIV, 924 .
 De non habendo aliquid proprium, S. Hieronymus, XXX, 394 .--Non dicatis aliquid proprium, sed vobis sint omnia communia, S. August., XXXIII, 960 .--Non ignoras quanta sacrae virgini debeat paupertas spiritus inesse, S. Fulgentius Rusp., LXV, 338 .--Nemo sibi aliquid proprium judicet, S. Caesarius Arelat., LXVII, 1109 .--Sint vobis omnia communia, et nulla suum proprium dicere aut vindicare praesumat, S. Aurelianus Arel., LXVIII, 402.--Ut nulli liceat rem propriam possidere, S. Donatus Vesont., LXXXVII, 278 .--Si paupertas vos coarctet, communiter patiamini, Hildebertus Cenom., CLXXI, 904.
 Obvia omnibus virginis modestia, S. Ambrosius, XVI, 893 .--Succingat sacrae virginitatis crinem modestia, ibid., 332 .--Virginem prius gravitas sua nuntiet, pudore obvio, gradu sobrio, vultu modesto, id., XVI, 223 .--Roseum verecundiae colorem et purpureum ruboris pudorisque possideat, id., XVIII, 86 .--Sit in te nova gravitas, honestas admirabilis, stupenda verecundia, virginalis incessus, et verae pudicitiae habitus, et sermo semper modestus, ibid., 86 .--In incessu, in statu, in habitu nihil fiat quod illiciat cujusquam libidinem, sed quod deceat vestram sanctitatem, S. August., XXXIII, 961 .--Nec dicatis vos habere animos pudicos, si habeatis oculos impudicos, ibid. --Quando simul estis in ecclesia, et ubicunque ubi et viri sunt, invicem vestram pudicitiam custodite, ibid., 962 .--De custodia oculorum, S. Caesarius Arel, LXVII, 1110 ; P. Donatus Ves., LXXXVII, 288 .--De continentia oculorum, Algerus, CXXXIV, 921 .--Cavete a tentatione oculorum, Hildebert. Cenom., CLXXI, 904.
@@ -63,7 +62,7 @@ Illud ante omnia admoneo, ut aemulationis, malum, quasi venenum vipereum fugiati
 Pro conservando virginitatis praemio consilium do, ut familiaritatem incongruam a vobis, vel a vestris animis, totis viribus repellere laboretis, S. Caesarius Arel., LXVII, 1124.--Familiaritatis mali effectus enumerantur, ibid. --Familiaritates virorum, quantum potest, rarius habeat, ibid., 1130.--Juvenes vero aut nunquam aut difficile videantur, ibid. --In familiaritate assidua nec laici unquam nec religiosi suscipiantur, ibid. --Ut videntur laicae mulieres, S. Leander Hisp., LXII, 881.--Ut viri sancti vitentur, ibid., 882 .--Ut declinare virgo debeat juvenes, ibid. --Viros, id., CV, 968 .
 
 
-[0718] {#pl.220.0718}
+[718] {#pl.220.718}
 Ut occulte ab aliquo litteras vel quaelibet munuscula non accipiat monialis, S. Aug., XXXII;, 962.--Nihil occulte accipiendum, S. Caesarius Arel., LXVII, 1111 .--Epistolae nullius hominum, etiam nec parentum, occulte accipiantur, ibid., 1118 .--Epistolas nec dandas nec accipiendas sine scientia aut permissu abbatissae, S. Aurelianus Arelat., LXVIII, 401.
 De detestatione pretiosarum vestium, S. Hieronym., XXX, 415 .--De periculo ambitionis vestium, ibid., 416 .--De abjectione exquirenda in vestibus, ibid., 417 .--Non sit notabilis earum habitus, non subter tegmina capitum retiola appareant, S. August., XXXIII, 961 .--De continentia vestitus, Adalgerus, CXXXIV, 923 .
 Lites aut nullas habeatis, aut quam celerrime finiatis, ne ira crescat in odium, et trabem faciat de festuca, et animam faciat homicidam, S. Augustin., XXXIII, 964 .--Lites nullas habeatis, S. Aurelianus Arel., LXVIII, 402.--Discordiarum et litium occasiones subterfuge, S. Benedictus Anian., CIII, 682 .
@@ -79,7 +78,7 @@ Praepositus, provisor, ubi etiam de episcopo. --De jurisdictione episcopi in sor
 ### VI.-- De culpis, confessione monialium.
 
 
-[0719] {#pl.220.0719}
+[719] {#pl.220.719}
 VI.-- De culpis, confessione monialium.
 Lapsus virginis consecratae plangitur perquam amarissime, S. Ambrosius, XVI, 367 .--Lapsus virginis consecratae Ecclesiam maculavit. et hinc omnis anima christiana grave vulnus accepit, ibid. --Virgini lapsae quanta et qualis necessaria poenitentia, ibid., 376 .--De delinquentibus admonendis et corripiendis, S. August., XXXIII, 962 .--Ut peccatum alterius non celetur, S. Caesarius Arel., LXXII, 1110 .--Qualiter distingui debeant quae aut furtum fecerint, aut invicem sibi manum miserint, ibid., 1111 .--Qualis debet esse modus excommunicationis, S. Donatus Vesont., LXXXVII, 294 .--De gravioribus culpis, ibid., 295 .--De his quae saepius correctae non emendaverint, ibid. --De culparum excommunicatione, id., LXXXVIII, 1067 .--Qualis debeat esse excommunicatio, ibid. --De his quae per sedulam correptionis curam saepius correctae emendare noluerunt, ibid. --Correptionis modus circa delinquentes, id., CV, 966 .
 Qualiter ad confessionem omnibus diebus veniant, S. Donatus Vesont., LXXXVII, 282 .--De assidue danda confessione, id., LXXXVIII, 1059 .--De non manifestandis sororum confessionibus, ibid., 1060 .--Ama confessionem, si affectas decorem, confessioni jungitur decor, jungitur pulchritudo, S. Bernardus, CLXXXII, 258 .--Si peccata sunt, in confessione lavantur: si bona opera, confessione commendantur, ibid. --Bonum animae ornamentum confessio, quae et peccatorem purgat, et justum reddit purgatiorem, ibid.
@@ -93,7 +92,7 @@ Ante sumnum conscientia excutienda, et dolendum de peccatis, S. Augustinus, XXXI
 ### VIII.-- De monasterio monialium.--Clausura.
 
 
-[0720] {#pl.220.0720}
+[720] {#pl.220.720}
 VIII.-- De monasterio monialium.--Clausura.
 De clausura domus, S. Hieronymus, XXX, 414 .--Imprimis observandum est ut de monasterio usque ad mortem suam nulla egrediatur, S. Caesarius Arelat., LXVII, 1107 ; S. Aurelianus Arelat., LXVIII, 399 .--Nec viri nec mulieres in monasterium ingrediantur, ibid., 401.--Ut nec ipsis provisoribus liceat in monasterium introire, nisi pro his utilitatibus quas in hac Regula statuimus, ibid. --Qualiter provisores monasterii, vel reliqui viri, intra monasterium debeant introire, S. Donatus Vesont., LXXXVII, 290 .--Ut neque matronae saeculares ingredi permittantur, vel puellae, ibid. --De clausura monialium, Robertus de Arbrissello, CLXII, 1081 . Amalarius Met., id., CV, 963 .
 
@@ -133,5 +132,5 @@ Sermones ad sanctimoniales, Hildebertus Cenom., CLXXI, 901 , 905 .
 Sermones ad sanctimoniales, S. Bernardus Claraev., CLXXXII, 256 , 259 . 1
 
 
-[220] {#pl.220.220}
+[220] {#pl.220.220.2}
 NOTA.--Ad ampliora documenta videre est tabulam de virginibus.

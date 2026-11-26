@@ -1,17 +1,17 @@
 ---
-id: pl.045.704
-sigla: pl.45.admonition-on-prosper-of-aquitaines-sentences-culled-from-au
+id: pl.045.704.la
+work: pl.045.704
 title: "Admonition on Prosper of Aquitaine's Sentences Culled from Augustine"
-work: "Admonition on Prosper of Aquitaine's Sentences Culled from Augustine"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/704.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Admonition on Prosper of Aquitaine's Sentences Culled from Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Uncertain author  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 Admonitio
 ADMONITIO IN SUBSEQUENTEM LIBRUM.

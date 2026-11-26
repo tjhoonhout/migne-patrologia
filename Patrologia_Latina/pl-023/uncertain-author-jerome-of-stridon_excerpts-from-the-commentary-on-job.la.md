@@ -1,17 +1,17 @@
 ---
-id: pl.023.2278
-sigla: pl.23.excerpts-from-the-commentary-on-job
+id: pl.023.2278.la
+work: pl.023.2278
 title: "Excerpts from the commentary on Job"
-work: "Excerpts from the commentary on Job"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2278.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Excerpts from the commentary on Job
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Excerpta ex commentario in Jobum
 EXCERPTA EX COMMENTARIO IN JOBUM, Qui manuscriptum Amstelodami in bibliotheca cl. Viri MARCI MEIBOMII exstabat ET PUTATUR ESSE S. HIERONYMI, Huc primum (Vallarsio loquente) adscita, nec non aliquot locis aucta, atque emendata ex romano altero manuscripto.
@@ -197,5 +196,5 @@ Pag. 158. Adversariorum semita fluctibus comparatur, quia pravorum insolenti inq
 Pag. 169. Librum in humero portare, est Scripturam sacram operando perficere.
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 Hanc praefert Roman. ms. epigraphen, qui et totum hocce prooemium undecim quasi titulis aut capitibus distinguit. Concinnius in Roman. ms., quod erronea sint, vel impossibilia, vel a se, etc. Erat ex Meibomiano cod. ministeriis, quod Roman. emendat, atque ipse horum Excerptorum Editor in Actis erudit. Lipsiensibus auni 1711 castigaverat quod perspicuum sit, innui ab hujus operis auctore sensum Scripturae mysticum. Leg. historiae. Id est, Davidis. Fortasse legendum perfecto. Rursum mendose scriptum in Meibomiano cod. vera pro vero. Leg., ultimus et junior, quod. Postremum hocce capitulum, quo tertius Scripturae sensus explicatur ad Auctoris mentem, ex Romano archetypo suffecimus. Hanc quoque ex Romano ms. pericopen attexere placuit. Fortasse legendum prae. Rescribendum censet editor Lipsiensis hoc pacto: Et id adhuc cogitant haeretici, qui se sapientes, etc. Constabit utcumque sensus, si legas subruit. Fortasse tamen scriptum ab auctore est, innuit et pravae, etc. Lipsiensis editor legi vult, fundamenta, pro statum ejus. Mavult editor Lips. quod dum ordinat. Idem reponit, nisi quod bonae actionis velamen non habentes. Nihilosecius impeditus valde est sensus, et contra Scriptoris mentem, Vigilantii fere doctrinam redolet. Pravae distinctionis vitio laborantem hunc locum ita restituit Lips. editor. Bene ita in ms. non secus ut in vulgata versione. Nota Relandi. Leg. fluenta. Leg. subaudi, nempe e principio versus 18. Praepositum quia rectius expunxeris. Leg. Fama. Mavult edit. Lips. Inde. His desinit Roman. codex, ex quo nunc primum tota haec cap. 38 pericope suppletur: caetera desiderantur. Ex Isidoro, quem et cl. Relandus laudat, haec delibantur, lib. XII, cap. 1. circ. medium: Ibices, quasi avites . . . quae animalia in petris altissimis commorantur, ut si quando ferarum, vel hominum adversitatem persenserint, de altissimis saxorum cacuminibus sese praecipitantes in suis se cornibus illaesae suscipiunt. Nonnulla ex eodem inferius totidem fere verbis describuntur. Legi vult editor Lipsiensis. Ecclesiae ex multiplicato. Proxime superius edita interlinear. Expositio in fin.: Beatus Job verbis et passionibus Christi expressit imaginem. Rursum eadem Exposit.: Conjux vero ejus (Job) carnalium typum designat, qui intra Ecclesiam positi vitam spiritualium moribus suis scandalizant. Et, Amici ejus figuram haereticorum designant. Atque ita quidem Hieron. in Onomastico sup. col. 87. Eliphaz, Dei contemptus. Baldad, vetustas sola. Sophar, spoculae dissipatio, etc. Rescribit Lipsiens. editor, amicorum. Septem Jobi filios denotari hic nullus dubito, per quos et juxta interlinear. Exposit., septiformis gratia Spiritus sancti explicatur. Suspecta adeo est mihi de mendo vox isthaec procis. Facile pro eis scripsit auctor, supplendaque est vox filii sic: Septem filii, pro eis sacrificia, etc. Ex S. Isidoro Orig. lib. XVI, cap. 6: Topazion ex virenti genere est, omnique colore resplendens.

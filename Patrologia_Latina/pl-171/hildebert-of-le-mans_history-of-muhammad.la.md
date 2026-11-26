@@ -1,17 +1,17 @@
 ---
-id: pl.171.5741
-sigla: pl.171.history-of-muhammad
+id: pl.171.5741.la
+work: pl.171.5741
 title: "History of Muhammad"
-work: "History of Muhammad"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5741.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # History of Muhammad
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Historia de Mahumete
 HISTORIA HILDEBERTI CENOMANENSIS EPISCOPI DE MAHUMETE.(Ita ms. codex ann. circiter 500, olim Elnonensis, sive S. Amandi in Pabula, nunc Regius, n. 274, qui solus inter mss. quos vidimus hanc habet Historiam.)
@@ -141,5 +140,5 @@ CANTUS XVI.
 Construxit fanum, fanum non, imo profanum, Cujus pro foribus sculptile marmoribus Carmen habebatur, quod tale fuisse putatur: Hic bene quod petitur per Mahumet dabitur. Hac in structura nihil exstabat sine cura; Tota domus pretio fulsit et ingenio. Marmore candebat paries quicunque patebat; 1295 Sed marmor parium vicit opus varium, Nam si vixisset opus atque loqui potuisset Materiam vici, diceret artifici. Taliter ornatum fanum fuit atque paratum. Sed si quis quaerit quanta domus fuerit; Cum procul hinc statur, mons aureus esse putatur, In tantum spatii continet et pretii. Plus mirareris si forsan egredereris, Fulgor enim lapidum te faciet stupidum. Sic sic ornatum gemmis, auro variatum Sicut nocturnum lucida stella polum. Sic opus elatum solo magnete paratum In medio steterat quod velut arcus erat, Sub quo portatur Mahumet, tumuloque locatur, 1296 Qui si quis quaerat aere paratus erat. Et quia revera tam grandia contrahat aera, In qua rex jacuit tumba levata fuit. Et sic pendebat, quod vis lapidum faciebat. Ergo rudes populi prodigium tumuli Postquam viderunt, rem pro signo tenuerunt Credentes miseri per Mahumet fieri. Pendere res plena quod pendeat absque catena, Nec sic pendiculum quod teneat tumulum. Haec ubi viderunt stulti, Mahumet coluerunt, Gente quod in Lybica fecerat ars magica. Hactenus errorum quia causas diximus horum, Musa manum teneat, et Mahumet pereat.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Godebaldus ille quis fuerit non liquet. Haec hypocritae et vaferrimi hominis descriptio non improbabiliter cadere posset in Sergium, non quidem illum patriarcham Constantinopolitanum, hujus nominis I, qui ipse Monothelita, Heraclium imperatorem Monothelitam, et Monothelitarum protectorem effecerat (ut quidam erronee sunt opinati), sed alium Sergium Armenum pseudomonachum, et sui ordinis apostatam, qui Arianorum et Nestorianorum erroribus infectus, impio Mahumeti suam tunc sectam instituere meditanti, tam tenaciter adhaeserat, ut illo nequissimus ille pseudopropheta ad Alcoranum suum concinnandum usus fuerit. Manifestus hic anachronismus, et huic poemati nonnullam suspicionis notam aspergens, cum Theodosius et S. Ambrosius circa an. 392 claruerint, Mahumetes autem non nisi circa an. 620 suas ineptias adinvenire coeperit.

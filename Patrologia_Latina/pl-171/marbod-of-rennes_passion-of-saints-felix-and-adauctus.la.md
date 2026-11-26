@@ -1,17 +1,17 @@
 ---
-id: pl.171.6722
-sigla: pl.171.passion-of-saints-felix-and-adauctus
+id: pl.171.6722.la
+work: pl.171.6722
 title: "Passion of Saints Felix and Adauctus"
-work: "Passion of Saints Felix and Adauctus"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6722.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Passion of Saints Felix and Adauctus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Passio SS. Felicis et Adaucti
 PASSIO SANCTORUM MARTYRUM FELICIS ET ADAUCTI.
@@ -37,5 +36,5 @@ ORATIO.
 Sancte Felix et Audacte pretiosi martyres, Qui per fidem superastis saevos mundi principes, Impetrate mihi vestro peccatorum veniam, Qui soletis sitienti terrae dare pluviam. Vidi bis cum siccitate morerentur segetes, Arva finderentur siti, desperarent homines Postquam vestra sacrosancta sunt prolata pignora, Statim venit de supernis exoptata pluvia. Rursum vidi cum natarent arva magnis imbribus, Premerentur curvae messes noxiis graminibus, Postquam vestras sacrosanctas prompsimus reliquias, Statim fulsit impetrata coelitus serenitas. Vos habetis potestatem coeli portas claudere, Rursus inde quando vultis largos imbres fundere. Irrigate, quaeso, meam sitientis animam, Non per imbrem, sed per illam, quae me mundet, gratiam. Vobis meus deservivit qualiscunque calamus, Per vos mundi conservator mihi sit propitius. Amen
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Forte Hercules dictus Buraicus a Bura urbe Achaiae in qua celebratur. F. deest dirum, vel simile quid.

@@ -1,17 +1,17 @@
 ---
-id: pl.147.1864
-sigla: pl.147.certain-things-worth-noting
+id: pl.147.1864.la
+work: pl.147.1864
 title: "Certain Things Worth Noting"
-work: "Certain Things Worth Noting"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1864.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Certain Things Worth Noting
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Uncertain author  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Quaedam digna notatu
 SEQUUNTUR QUAEDAM NOTATU DIGNA, Excerpta ex eodem ms. Ordinario ad usum cathedralis ecclesiae Rotomagensis. ( Ex eodem ms. Bigot. )
@@ -30,31 +29,31 @@ MANDATUM, SEU LOTIO PEDUM,
 ### FERIA QUINTA IN COENA DOMINI
 
 
-[0127D] {#pl.147.0127d}
+[127D] {#pl.147.127d}
 FERIA QUINTA IN COENA DOMINI
 Post prandium, Mandatum pauperum fiat, et Mandatum clericorum ita celebretur. Dominus archiepiscopus indutus alba cum diacono et subdiacono, et ceroferariis, ad navim ecclesiae pergant, et Dominico 187 exemplo Mandatum faciant, et quantum placuerit ex majoribus in albis pedes caeterorum lavent. Et debet dominus archiepiscopus facere distribui cuilibet canonico praesenti et custodi vestiarii unum linteum (Gallice devantel ), unam concham (Gallice gatte ), unam ollam terrae, unum scyphum de salice, et habeat quilibet canonicus unum clericum de praedicta [ al., prima] sede in superpellicio ad hauriendum [ al., sumendum] sibi de vino et aqua pro pauperibus. Interim cantore incipiente Dominus Jesus, Mandatum novum. Psal. Beati immaculati. Ant. Si ego Dominus. Psal. Beati qui scrutantur. Ant. Postquam surrexit Dominus. Deus misereatur, et Vos vocatis me. V\ Exemplum enim. Ant. In hoc cognoscent. Ant. In diebus illis. Psal. Miserere. V\ Remittuntur ei peccata. Ant. Maria ergo unxit pedes. Benedixisti. Ant. Diligamus nos. V\ Et hoc mandatum. Ant. Ubi fratres in unum. V\ Ubi est charitas. Psal. Miserere mei. Ant. Domine, tu mihi lavas. Venit ad Simonem. Ant. Domine, non tantum. V\ Quod ergo facio. Quo finito, eant in capitulum [ ms. capitulo], et ibi diaconus alba et stola indutus, cum cereis et thuribulo legat, more lectionis, Ante diem festum. Alii diaconi vel sacerdotes legant et juvent eum quousque veniant ad Surgite, eamus hinc. Tunc nebulae cum 188 vino distribuantur. Quo finito [ al., facto] redeant ad chorum, et sequenti modo Completorium cum silentio dicant.
 
 ### FERIA SEXTA IN PARASCEVE.
 
 
-[0129B] {#pl.147.0129b}
+[129B] {#pl.147.129b}
 FERIA SEXTA IN PARASCEVE.
 Finita Nona, ad ignem benedicendum pergant versificando sub silentio: Miserere mei, Deus, sicut in quinta feria, quo benedicto redeant ad chorum versificando psal. Dominus illuminatio. Hoc finito, dominus archiepiscopus, vel sacerdos omnibus vestimentis consacerdotalibus indutus cum diacono et subdiacono in albis accedat ad altare, et incipiatur ita servitium. Lectio legatur sine titulo ad aquilam, unus canonicus de secunda sede legat In tribulatione. Duo de secunda sede in albis ante aquilam tractum Domine, audivi. Demum [ al add. quo finito] sequatur Dominus vobiscum, Oremus, Flectamus genua, Levate. Deus a quo et Judas. Per omnia saecula saeculorum; dicto Amen, tum subdiaconus in albis legat lectionem sine titulo et more lectionis ante aquilam Dixit Dominus ad Moysen. Quatuor canonici, duo de majori sede, et duo de secunda, bini et bini versum suum, et sint in albis, ante altare cantent tractum Eripe me, Domine. Diaconus in alba (manipulo et stola) ante altare legat passionem more lectionis, excepta 189 voce Domini, quae more Evangelii legatur. Dominus vobiscum non dicatur, nec Gloria tibi, Domine respondeatur, et ita incipiatur. Passio Domini nostri Jesu Christi secundum Joannem. Egressus est Jesus, etc. Cum autem ventum fuerit ad locum ubi dicitur: Partiti sunt vestimenta, duo clerici nudent altare sindonibus quae prius super altare fuerant positae. Altare autem significat Dominum; sindones, apostolos qui comprehensum Jesum omnes [ al., relinquentes] fugerunt. Et cum venerit ad locum ubi dicitur: Et inclinato capite tradidit spiritum, omnes prosternant se ad terram. Finita passione dicantur orationes solemnes sine intervallo, et casula non tollatur, et pro Judaeis non flectantur genua. Ad primam orationem non dicatur: Flectamus genua, Levate, nec Per Dominum. Ad II orationem dicatur: Flectamus genua, Levate, et Per Dominum. Incipiunt sic: Oremus. Dilectissimi nobis pro ecclesia. Oremus Omnipotens, sempiterne Deus, qui gloriam tuam. Oremus et pro beatissimo papa nostro. Flectamus genua. Omnipotens sempiterne Deus, in cujus manu. Per. Oremus et pro catechumenis nostris, ut Deus et Dominus noster. Flectamus genua. Omnipotens; sempiterne Deus, moestorum consolatio. Per. Oremus et pro haereticis. Flectamus genua, Levate. Omnipotens, sempiterne 190 Deus, qui salvas omnes. Per. Oremus et pro perfidis Judaeis. Hic non dicatur Flectamus genua. Omnipotens, sempiterne, Deus, qui etiam Judaicam. Per. Oremus et pro paganis, ut Deus omnipotens auferat. Flectamus genua, Levate. Omnipotens, sempiterne Deus, qui non vis mortem. Quibus finitis, tollat casulam dominus archiepiscopus, vel sacerdos, et pergat cum diacono et subdiacono; illis sedentibus nudis pedibus super formam chori, duo sacerdotes nigris casulis induti velatam crucem retro altare teneant, et supplici voce dicant Popule meus. Duo diaconi ante aquilam nudi pedes, nigris cappis induti respondeant, flectendo genua, Agios, o Theos. Dominus archiepiscopus et alii sicut prius, Sanctus Deus. Tunc duo presbyteri crucem ante altare teneant, et dicant Quid ultra debui facere. Diaconi, sicut prius, Agios, o Theos. Dominus archiepiscopus et alii, sicut prius, Sanctus Deus. Hoc finito, dominus archiepiscopus, vel sacerdos, crucem cum baculo discooperiat genibus flexis, dicens Ecce lignum crucis, et chorus prosternat se in terram et finiat antiphonam. Psalmus: Beati immaculati. Chorus reiteret antiphonam Ecce lignum. Tunc crux adoretur prius a domino archiepiscopo, postea ab aliis secundum ordinem. Adoratio 191 omnium ita fiat ut uniuscujusque venter in terra haereat 1 , dum enim (juxta Augustinum in psalmo XLIII) genuflectitur, restat adhuc quod humilietur. Qui autem sic humiliatur ut totus in terra haereat, nihil amplius in eo humilitatis restat. Et oblatio facta ad adorationem crucis distribuatur duobus qui cantaverint Popule meus, et illis duobus qui cantaverint Agios, aequis portionibus. Dum adoratur crux cantor incipiat ant. Crucem tuam adoramus. Psal. Deus misereatur. Item alia antiphona: Tuam crucem. Item alia: Adoremus crucis signaculum. Dum fabricator. Item ant. O admirabile pretium. Item hymnus dicatur Crux fidelis. Pange lingua. Crux fidelis. Item, si necesse fuerit, dicatur hymnus Lustra sex. His finitis, et cruce adorata a clero et populo, crucifixus in commemoratione sanguinis et aquae fluentis de latere Redemptoris vino et aqua lavetur 2 ; et dum lavatus fuerit tollatur in altum, et cantetur ant. Super omnia ligna. Finita antiphona deferat dominus archiepiscopus aut sacerdos, et cum eo duo presbyteri qui cantaverint: Popule meus, crucifixum ad sepulcrum, cantore incipiente [ ms. cath.: Quo finito deferatur crucifixus ad sepulcrum a duobus presbyteris, qui cantaverint] R\ Sicut ovis ad occisionem. cum versu et regressu. Quo collocato, dicatur antiphona In pace in idipsum dormiam. Postea archiepiscopus 192 aut sacerdos lavet ostium sepulcri, et humili voce incipiat R\ Sepulto Domino. Quibus finitis, dominus archiepiscopus vel sacerdos induat casulam nigri coloris, et lotis manibus, cum magna reverentia ad sacrarium pergat, praecedentibus thuribulis, candelabris et torchiis, et corpus Domini ab heri servatum afferat super altare, et reponantur vinum et aqua in calice, sicut in aliis diebus consuetum est, et prius ante altare faciat confessionem 3 , dicendo Confiteor, etc. Quo facto accedat ad altare, et parum moratus humili voce dicat 4 Oremus: Praeceptis salutaribus, etc. Pater noster. Chorus respondeat Sed libera nos a malo. Dominus archiepiscopus, vel sacerdos, demissa voce et privatim dicat Amen. Libera nos, quaesumus, Domine. Ad Per eumdem Dominum faciat fractionem; qua facta, humili voce cantet Per omnia saecula saeculorum, Amen. Chorus in eadem voce respondeat Amen. Non dicatur Pax Domini, nec Agnus Dei cantetur, sed mittatur pars corporis Christi in calice, ut moris est, et dicat sacerdos orationes Domine sancte, Pater omnipotens, aeterne Deus; Domine Jesu Christe. Interim sacerdos utatur corpore Domini, dicens: Corpus Domini nostri, etc. Item quando accipit calicem dicat: Corpus et sanguis Domini, etc., 193 more solito; et communicentur qui voluerint, sicut hesterna die, et reservetur de corpore Christi Domini ad viaticum. Postea dominus archiepiscopus, vel sacerdos, tenens calicem in manibus incipiat ad Vesperas mediocri voce Calicem, etc., sicut heri notatum est, et chorus suaviter dicat Vesperas, et finitis quinque psalmis et antiphona, dominus archiepiscopus, vel sacerdos, incipiat antiphonam Cum accepisset acetum. Psal. Magnificat. Hoc finito, dominus archiepiscopus, vel sacerdos, abluat manus suas, et mediocri voce sine Dominus vobiscum, cantet Oremus, Refecti vitalibus, et Per omnia saecula saeculorum dicto, in fine Amen tantum respondeatur et sic ad refectionem panis et aquae pergant. Post prandium erigatur columna cerei, quo finito, Completorium cum silentio dicatur.
 
 ### EXPULSIO PUBLICE POENITENTIUM. FERIA QUARTA IN CAPITE JEJUNII.( Ex eodem ms. Bigot. )
 
 
-[0131A] {#pl.147.0131a}
+[131A] {#pl.147.131a}
 EXPULSIO PUBLICE POENITENTIUM. FERIA QUARTA IN CAPITE JEJUNII.( Ex eodem ms. Bigot. )
 Ad Nonam hymnus, antiphona, capitulum, responsorium, versus de serie psalmorum . . . . . Dehinc paret se archiepiscopus, vel ille qui in loco ejus fuerit ad absolutionem faciendam cum cantore; et diaconus et subdiaconus sint revestiti 194 in albis, et eant [ al., eatur] ante crucifixum, et ibi faciat Dominus archiepiscopus sermonem ad populum, quo finito, omnes sint prostrati. Cantor incipiat septem psalmos poenitentiales Domine, ne in furore, etc. Quibus finitis dicat dominus archiepiscopus orationes ibi pertinentes. Ultima oratio Absolutionem et remissionem, etc. Dehinc pergat dominus archiepiscopus ad majus altare, et super illud benedicat cineres cum orationibus ibi pertinentibus. Quibus peractis, tribuantur a domino archiepiscopo et aliis sacerdotibus, et interim cantetur haec antiphona Immutemur habitu. Alia ant. Juxta [al., Inter] vestibulum et altare. Qua finita, pergat dominus archiepiscopus cum processione ad occidentales portas ecclesiae ad expellendos poenitentes, et cantor incipiat Exaudi nos, Domine. Psal. Salvum me fac, Deus, et reiteretur Exaudi. Quibus finitis, legatur hic sermo a diacono: Vox sanguinis, dehinc poenitentes ejiciantur, cantando Ne reminiscaris. Tunc Dominus archiepiscopus cum eis loquatur, et claudantur [ al., claudat] fores ecclesiae. Quo finito, redeat processio ad altare dextrae crucis in capella sancti Spiritus, cantore incipiente hoc responsorium: Ecce Adam. V\ Cherubim 5 . Videte, et ibi cum prostratione, preces dicantur 195 cum Miserere mei Deus, et orationibus ibi pertinentibus. Quo finito, duo de secunda sede litaniam incipiant, quam in choro cum processione finiant. Hoc expleto, incipiatur missa, et celebretur more feriali.
 
 ### RECONCILIATIO POENITENTIUM. FERIA QUINTA IN COENA DOMINI.( Ex eodem ms. Bigot )
 
 
-[0132A] {#pl.147.0132a}
+[132A] {#pl.147.132a}
 RECONCILIATIO POENITENTIUM. FERIA QUINTA IN COENA DOMINI.( Ex eodem ms. Bigot )
 Finita Nona, dominus archiepiscopus, vel ejus vicarius indutus alba et stola cum cappa rubea, vel sacerdos sine cappa cum diacono et subdiacono indutis albis et stola, cum cantore, processione ordinata, pergat ad occidentales portas ecclesiae ad reconciliandos poenitentes. Et domino archiepiscopo sedente juxta januas ecclesiae, processione stante in navi ecclesiae 6 , legatur a diacono, more lectionis, haec lectio: Adest tempus, o venerabilis pontifex. Finita lectione, dominus archiepiscopus, vel ejus vicarius, se erigat et cantet antiphonam Venite, ter, et finiat. Cantor incipiat psalmum Benedicam Dominum, et dicatur totus psalmus, si necesse fuerit, et ad quemlibet versum repetatur antiphona Venite, Venite, et interim Dominus archiepiscopus, vel ejus vicarius, poenitentes in ecclesiam intromittat cum baculo, et reconciliati ardentes candelas ad altare deferant, alii exstinctas 196 vel nullas, et dominus archiepiscopus, vel ejus vicarius ponat manum suam super capita reconciliatorum, dans singulis pacis osculum, dicens: Pax tecum. His itaque peractis processio redeat cum silentio, et fiat sermo ad populum; quo finito, dominus archiepiscopus cum diacono et subdiacono dicat septem psalmos poenitentiales cum prostratione, choro respondente. Quibus finitis, antiphona Ne reminiscaris; qua finita, dominus archiepiscopus poenitentes prostratos absolvat, dicendo preces Kyrie, eleison, Christe, eleison, Kyrie, eleison. Pater noster. Et ne nos. V\ Salvos fac. V\ Mitte eis auxilium. V\ Domine exaudi. Dominus vobiscum. Oratio: Praesta, quaesumus, Domine, his famulis tuis. Oratio: Absolutionem et remissionem.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Ita apud Joannem Abrinc. p. 60, licet apud Augustinum paulo aliter habeatur. Hodie nec defertur crux ad sepulcrum, nec lavatur. Al., deest. Hodie non fit confessio. Hic non fit mentio elevationis hostiae. Nunc dicitur V\ Fecitque Dom. Haec lectio a nobis infra eruitur ex vetusto codice ms. bibl. cathed. eccles. Rotomag.

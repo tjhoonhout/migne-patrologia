@@ -1,17 +1,17 @@
 ---
-id: pl.143.5979
-sigla: pl.143.against-the-simoniacs
+id: pl.143.5979.la
+work: pl.143.5979
 title: "Against the Simoniacs"
-work: "Against the Simoniacs"
 creator: "Humbertus Silvae Candidae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1091D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5979.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Against the Simoniacs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Humbertus Silvae Candidae  
 **Series**: PL 143  
 **Columns**: 143–1091D  
-
 [143] {#pl.143.143}
 Adversus Simoniacos
 HUMBERTI S. R. E. CARDINALIS ADVERSUS SIMONIACOS LIBRI TRES.(Apud D. Martene, Thesaurus Anecdot., tom. V, pag. 629, ex bibliotheca Laurentiana. )
@@ -1475,10 +1474,10 @@ CAPUT LLV. De eo quod sanctus Gregorius adhuc diaconus Eutychium devitavit, et q
 (Hic desinit codex mutilus, scriptus auctoris aetate et optimae notae, in quo desunt octo capitula, in indice initio libri hujus praefixo notata.)
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Non videtur, inquit Fabricius (Biblioth. med. et inf. Lat. IV, 306) esse nomen hominis proprium, sed positum convicii loco in spinosiora adversarii. volumina. [EDIT. PATROL.] Solos quinquaginta canones admittit Gelasius, sequentibus inter apocrypha recensitis, can. Sancta, dist. 15. Haec Fabiani, uti et praecedentes Eusebii ac sequentes Dionysii et Gaii papae epistolae sunt spuriae, ab Isidoro Mercatore suppositae. Innuit hic Humbertus Ananiam et Saphiram corporali tantum morti addictos fuisse, id quod cum eo docent gravissimi sancti Patres, Origenes tract. 8 in Matth., Augustinus libro III contra Parmen. et serm. 148; Cassianus collat. 6; S. Benedictus in regul. cap. 57, et alii. Idem disertis verbis docet idem Humbertus infra lib. III, cap. 27.
 
 
-[1091D] {#pl.143.1091d}
+[1091D] {#pl.143.1091d.2}
 In ms. codice in margine haec leguntur:
 Secundum Hieronymum, vasa pastoris insignia illius et habitum debemus accipere, baculum, peram fistulam, sibulum. Judas semet Christum, Simoniaci millies Spiritum sanctum vendunt. Haec Pii papae I uti et sequentes Urbani, Lucii et Stephani epistolae sunt suppositae ab Isidoro Mercatore. Id est viventibus in communi, quales erant primi Christiani, quibus, ut ait liber Actuum apostolorum, erant omnia communia. Hanc Damasi ad Aurelium Carthaginensem episcopum epistolam esse spuriam et supposititiam consentiunt omnes eruditi.

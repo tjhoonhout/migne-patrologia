@@ -1,17 +1,17 @@
 ---
-id: pl.003.4105
-sigla: pl.3.general-index-to-the-works-of-tertullian
+id: pl.003.4105.la
+work: pl.003.4105
 title: "General index to the works of Tertullian"
-work: "General index to the works of Tertullian"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4105.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # General index to the works of Tertullian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: The Editors  
 **Series**: PL 3  
 **Columns**: 3  
-
 [3] {#pl.3.3}
 Index generalis in opera Tertulliani
 INDEX GENERALIS. IN OPERA TERTULLIANI.
@@ -122,5 +121,5 @@ X
 Z referre, ut non intelligamus esse aliquid in nobis ipsis, II, 915 B, sqq. Excusabitur omne delictum, si contenderimus nihil fieri in nobis sine Dei voluntate, II, 915 C. Quanta inde mala, ibid. Non omne quod permittit Deus, ex mera et tota voluntate ejus procedit, II, 917 A. Vid. PERMISSIO. VOLUPTAS nulla major, quam fastidium ipsius voluptatis, I, 659 C. Fugienda Christianis voluptas, I, 659 A. Illorum voluptas. quae, I, 659 sqq. Ubi voluptas, ibi et studium, per quod voluptas sapit, I, 647 B. Voluptatis nomen quieti et tranquillitati dederunt philosophi, I, 659 B. VOTUM continentiae, II, 905 A. VULCANUS faber, I, 574 B. VULCANII montes, ignis aeterni figurae, I, 1247 B. VULTURES, foeminae tantum, sine masculo matres, II, 557 A. VULVA fontem suum transfundit in ubera, II, 787 A. Vulvae adapertae nuptialem passionem agnovit Apostolus in Maria Virgine, II, 790 . XENOCRATES, II, 652 C. Animam in vertice praesidere dixit, II, 671 B. XEROPHAGIA panis angelici, II, 960 B. In xerophagiis tam antiquissimae quam efficacissimae religionis operatio est, II, 964 B. Xerophagias observabant Montanistae, II, 955 A. XYSTARCHES noster Spiritus sanctus, I, 624 B. ZACHAEUS, etsi allophylus, fortasse tamen aliquam notitiam Scripturarum ex commercio Judaico hauserat, II, 451 C. ZACHARIAS inter altare et aedem trucidatur, perennes cruoris sui maculas silicibus adsignans, II, 137 B. ZENO apud Prienenses tyrannidem affectat, I, 511 A. Ejus vigor, I, 651 B. Ejus in tormentis constantia, I, 533 A. A quo et cur occisus, ibid. Ejus animam Dionysii tormenta praetereunt, II, 751 A. Morte sua probavit contemptum mortis a philosophia doceri, I, 533 A. Zeno aerem et aetherem Deum dixit, II, 260 B. Ejus disciplina est ubi materia Deo adaequatur, II, 19 B. Deiλογον agnovit, I, 395 A. Consitum spiritum animam definit, II, 653 A. In tres partes eam dividit, II, 668 B. ZODIACUS taurum et leonem continet, II, 143 B. ZONA ignea ad introitum paradisi, I, 520 A. Zonarum vincula, II, 143 B.
 
 
-[3] {#pl.3.3}
+[3] {#pl.3.3.2}
 In this index, Roman numerals I and II refer to PL I and II. Arabic numbers refer to Migne' s columns.

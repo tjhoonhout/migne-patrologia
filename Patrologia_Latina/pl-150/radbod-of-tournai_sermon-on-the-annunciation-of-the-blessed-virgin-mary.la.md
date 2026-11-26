@@ -1,17 +1,17 @@
 ---
-id: pl.150.7852
-sigla: pl.150.sermon-on-the-annunciation-of-the-blessed-virgin-mary
+id: pl.150.7852.la
+work: pl.150.7852
 title: "Sermon on the Annunciation of the Blessed Virgin Mary"
-work: "Sermon on the Annunciation of the Blessed Virgin Mary"
 creator: "Radbod of Tournai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7852.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Sermon on the Annunciation of the Blessed Virgin Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Radbod of Tournai  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Sermo de annuntiatione B. Mariae Virginis
 RADBODI SERMO DE ANNUNTIATIONE BEATAE MARIAE VIRGINIS.( Actes de la Province eccles. de Reims, II, 100.)
@@ -81,5 +80,5 @@ LECTIO OCTAVA.
 Rejecto siquidem miseratione divina filo et resoluta ex toto lingua, imo recepto ad plenum loquendi officio, gratiarum quam maxime actiones referuntur, lacrymae in gaudia, gemitus in organa convertuntur. Fit laetitia magna in populo, undique laudes Domino personant, signis ecclesiae concrepantibus, Te Deum laudamus, spirituales clericorum ordines devote jubilant, utriusque sexus viris et mulieribus Deum laudantibus voce qua poterant. (Quia igitur pro recepta sanitate quae ad altare sanctissimae Virginis offerret in promptu paupercula non habuit, se ipsam ejus amodo capitalitiam astantium consilio gratanter dedit,) sicque post immensas gratiarum actiones qui prius pro compassione compungebatur, postmodum prae gaudio populus devote illacrymatus abscessit. Ex hinc itaque, fratres, quandoquidem de conceptione Domini disseruimus, aliquantulum sua ipsius gratia ad ipsam de qua conceptus est virginem scribendi convertamus calamum, et in laudibus ejus saltem parum immoremur, de cujus intemerato utero mirifice tantum nos Redemptorem suscepisse gaudemus. Hanc enim virginem sanctam, Deo devotam, ineffabilem et omnibus praeferendam fideles quique ante adventum Domini votis fidelibus exspectabant, prophetae sanctissimi sancto in Spiritu admirabilem ejus conceptionem praedicabant, et licet venturae glorificationis non nossent terminum, per eam tamen et sibi et futuris quibusque fidelibus (interminabile praestolabantur salutiferae redemptionis suffragium.) De hujus enim glorificatione virginis propheta Isaias nos docet: « Egredietur, inquit, virga de radice Jesse, et flos de radice ejus ascendet; » et iterum idem propheta expressius: « Ecce, inquit, virgo concipiet et pariet filium, » sic de Virgine propheta: « Ecce, inquit, virgo concipiet. » Angelus autem ad eamdem Virginem: « Ecce, inquit, concipies et paries filium, » etc. Audiant fideles non dissona prophetae verba et evangelistae. Admirentur ineffabilem virginis fidem et ineffabiliorem conceptionem Christi. Christi conceptionem dicam, an virginis? sed, ut verius fatear, et Christi dicam et virginis. Femina quidem concepit, et homo est conceptus, virgo eadem femina concepit, et conceptus est idem homo Christus. (Quicunque igitur hac conceptione se redemptos non deaestimant,) in hac solemnitate filio et matri congaudeant. Filii matrem venerentur in exsultatione, collaudent filium matris in sancta devotione; ut sicut laus discipuli honor est magistri, sic et veneratio virginis gloria sit Christi, et impleatur prophetae David admonitio: « Laudate Dominum in sanctis suis. » Nunquid enim et in hoc non condecet laudari Christum in sancta sua Genitrice, cum post multa et innumerabilia quae per eam operatus est miracula suae ad honorem solemnitatis puellae quam praetexuimus tam clementer dignatus est subvenire? Sed quia populus ille Noviomensis se ad augendam fidem credentium exauditum cognovit, quia in palam miracula mirabiliter ad honorem sanctae Virginis perpetrata fideliter percepit, solemnitatem hodiernam usque ad diem Coenae Dominicae illo in loco in perpetuum novit celebrandam, sanctorum quidem Patrum conciliis non dissentientes, verum se Domino post tanti manifestationem miraculi plenius et in hoc servituros non diffidentes. Celebremus igitur et nos, fratres, devotissime solemnitatem sanctae hujus Annuntiationis. Credamus nobis per hanc provenisse plenissime bonum redemptionis, per eamdem quoque fideles percepturos esse perpetuae gaudia resurrectionis, ad quae nos perducat idem Filius Dei et hominis qui natus ex Deo Patre ante tempora Deus, ex Spiritu sancto in tempore a matre homo concepus, cum eodem Patre in unitate ejusdem Spiritus sancti, vivit et regnat per omnia saecula saeculorum. Amen.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Ce sermon se lisait autrefois, en forme de leçons, aux matines de l' Annonciation, dans plusieurs églises du diocèse de Noyon.

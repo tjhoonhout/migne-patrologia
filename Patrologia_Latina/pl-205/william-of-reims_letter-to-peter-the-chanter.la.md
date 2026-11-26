@@ -1,17 +1,17 @@
 ---
-id: pl.205.8906
-sigla: pl.205.letter-to-peter-the-chanter
+id: pl.205.8906.la
+work: pl.205.8906
 title: "Letter to Peter the Chanter"
-work: "Letter to Peter the Chanter"
 creator: "William of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 205"
+authority-type: father
+edition: "PL 205"
 columns: "205"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8906.xml)"
 status: current
-anchors: "sigla.reference — {#pl.205.colN}"
+anchors: "migne-column — {#pl.205.colN}"
 ---
 
 # Letter to Peter the Chanter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.205.colN}"
 **Author**: William of Reims  
 **Series**: PL 205  
 **Columns**: 205  
-
 [205] {#pl.205.205}
 Epistola ad Petrum Cantorem
 EPISTOLA WILLELMI REMENSIS ARCHIEPISCOPI AD PETRUM CANTOREM De ejus electione in decanum Remensis capituli. (Anno 1196.)( Actes de la province ecclésiastique de Reims, II, 326.)

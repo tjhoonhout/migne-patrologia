@@ -1,17 +1,17 @@
 ---
-id: pl.036.4891
-sigla: pl.36.on-augustines-work-on-the-psalms
+id: pl.036.4891.la
+work: pl.036.4891
 title: "On Augustine's Work on the Psalms"
-work: "On Augustine's Work on the Psalms"
 creator: "Franciscus Petrarcha"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 36"
+authority-type: father
+edition: "PL 36"
 columns: "36"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4891.xml)"
 status: current
-anchors: "sigla.reference — {#pl.36.colN}"
+anchors: "migne-column — {#pl.36.colN}"
 ---
 
 # On Augustine's Work on the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.36.colN}"
 **Author**: Franciscus Petrarcha  
 **Series**: PL 36  
 **Columns**: 36  
-
 [36] {#pl.36.36}
 De opere Augustini in Psalmos
 FRANCISCUS PETRARCHA, JOAN. BOCCACIO, DE AUGUSTINI IN PSALMOS OPERE SIBI TRANSMISSO.

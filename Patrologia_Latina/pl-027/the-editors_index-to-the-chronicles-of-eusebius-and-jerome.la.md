@@ -1,17 +1,17 @@
 ---
-id: pl.027.4122
-sigla: pl.27.index-to-the-chronicles-of-eusebius-and-jerome
+id: pl.027.4122.la
+work: pl.027.4122
 title: "Index to the Chronicles of Eusebius and Jerome"
-work: "Index to the Chronicles of Eusebius and Jerome"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 27"
+authority-type: father
+edition: "PL 27"
 columns: "27"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4122.xml)"
 status: current
-anchors: "sigla.reference — {#pl.27.colN}"
+anchors: "migne-column — {#pl.27.colN}"
 ---
 
 # Index to the Chronicles of Eusebius and Jerome
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.27.colN}"
 **Author**: The Editors  
 **Series**: PL 27  
 **Columns**: 27  
-
 [27] {#pl.27.27}
 Index in Chronica Eusebii et Hieronymi
 INDEX IN CHRONICA EUSEBII ET HIERONYMI, A SCALIGERO PRIDEM CONCINNATUS AD NUMERUM EUSEBIANUM, Auctior nunc, pluribusque locis emendatior.
@@ -96,5 +95,5 @@ X Virgo Vestalis Maxima Cornelia viva defossa, 2107. Vitalis episcopus Antiochen
 Z Xystus alius, 2271. Xystus alius, 2448. Zabdas Jerosolymarum episcop., 2314. Zachaeus Jerosolymarum episc., 2127. Zacharias rex Israel, 1220. Zacharias propheta occiditur a rege Joas, 1130, 1158. Zacharias propheta, 1460, 1497. Zameis Assyriorum rex, 52. Zebennus Antiochenus episcop., 2244. Zeleucus Locrorum legislator, 1354. Zeno, 1560, 1581. Moritur, 1753. Zenobia Odenati Palmyreni uxor vincitur ab Aureliano, 2287. Triumphata, 2288. Zenobia familia Romae, 2288. Zephyrinus urbis Romae episcop., 2217. Zetus et Amphion, 597. Thebis regnat, 600, 631. Zeuxippus rex Sicyoniorum, 857. Zeuxis pictor, 1549. Zorobabel Hebraeorum dux, 1467, 1487. Zoroastes Bactrianus, 7. Zosimus urbis Rom. episcopus, 2432.
 
 
-[27] {#pl.27.27}
+[27] {#pl.27.27.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

@@ -1,17 +1,17 @@
 ---
-id: pl.130.4123
-sigla: pl.130.index-to-isidore-mercator
+id: pl.130.4123.la
+work: pl.130.4123
 title: "Index to Isidore Mercator"
-work: "Index to Isidore Mercator"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 130"
+authority-type: father
+edition: "PL 130"
 columns: "130"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4123.xml)"
 status: current
-anchors: "sigla.reference — {#pl.130.colN}"
+anchors: "migne-column — {#pl.130.colN}"
 ---
 
 # Index to Isidore Mercator
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.130.colN}"
 **Author**: The Editors  
 **Series**: PL 130  
 **Columns**: 130  
-
 [130] {#pl.130.130}
 Index in Isidorum Mercatorem
 INDEX ALPHABETICUS FIDELISSIMUS IN ISIDORUM MERCATOREM. Revocatur Lector ad numeros crassiores in textu positos.
@@ -96,5 +95,5 @@ V Viduae quae castitatem voverunt (si fidem violent) extra communionem sunt fide
 Z diu observantes, quae in monasteriis diu vixerunt, non debent ad nuptias convolare, 245. Viduae episcopi vel presbyteri ad nuptias convolantis detestatio, 143. Viduae vel sanctimoniales quibus creditae sunt mulieres baptizandae, 82. Viduae maritus admitti non debet ad clerum, 168. Viduam vel secundam ducens uxorem non debet in clerum admitti, 171. Viduam ducentis inhabilitas, 2, c. 18. Viduam clericus non debet uxorem accipere, 168, 171. Viduam accipiens non ordinetur, 112. Viduam furans in uxorem anathema est, 283. Viduarum mariti diaconi non possunt esse, 147. Viduarum mariti ad clerum non sunt promovendi, 176. Viduis non est injiciendus laqueus, ne nubant, 234. Viduis et virginibus optio sit, aut nubere aut castitati inservire, 110. Viduae castimoniae deditae cum personis extraneis non habeant congressum, 76. Viduitatem perpetuam eligens, qualiter debeat profiteri, 128. Vindictae cupidus apud Deum ne speret veniam, 36. Violentiam passo, sunt imprimis omnia restituenda, 53. Violentia in clericos vel pauperes reprimenda est, 105. Virginem rapiens, nisi desponsaverit excommunicetur, 283. Virgines sacrae parentibus orbatae in ministerio virginum debent commendari, 79. Virgines sacrae quando sint velandae, 233. Virgines non velentur nisi quadragenariae, 102. Virginibus sacris se immiscentium poena, 234. Virginitatem eligens conjugatos non debet vituperare, 63. Virginitas sic laudanda quod non damnetur matrimonium, 63. Virginum Deo dedicatarum quae fidem violarunt poena, 99. Virginum quae violatores in maritos accipiunt poenae, 99. Virgo Deo dedicata matrimonium contrahere non potest, 73. Virilia sibi voluntariae amputantis poena, 2. Virilia sibi secantes non sunt ordinandi, 234. Virtutis magnae opus est superare carnis gloriam, 174. Virtutum processionis reprobatio, 221. Zachariae papae epistola ad diversos, 290. Zozimi papae epistola ad episcopum Salonitanum de ordinandis monachis, vel laicis, 182. Zozimi papae monitorium ad clerum Ravennem, ibidem.
 
 
-[130] {#pl.130.130}
+[130] {#pl.130.130.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

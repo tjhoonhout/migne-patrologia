@@ -1,17 +1,17 @@
 ---
-id: pl.178.7464
-sigla: pl.178.hymns-and-sequences
+id: pl.178.7464.la
+work: pl.178.7464
 title: "Hymns and Sequences"
-work: "Hymns and Sequences"
 creator: "Peter Abelard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178–1774"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7464.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Hymns and Sequences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Peter Abelard  
 **Series**: PL 178  
 **Columns**: 178–1774  
-
 [178] {#pl.178.178}
 Hymni et Sequentiae
 HYMNI ET SEQUENTIAE PER TOTUM ANNI CIRCULUM AD USUM VIRGINUM MONASTERII PARACLITENSIS.
@@ -873,7 +872,7 @@ LIBELLUS TERTIUS HYMNI FESTIVITATUM SANCTORUM.
 ### PRAEFATIO. DE RATIONE PRAECEDENTIS LIBELLI.
 
 
-[1801] {#pl.178.1801}
+[1801] {#pl.178.1801.2}
 PRAEFATIO. DE RATIONE PRAECEDENTIS LIBELLI.
 Superioribus duobus libellis cottidianos feriarum hymnos et sollemnitatum divinarum proprios digessimus. Nunc vero superest ad caelestis gloriam regis et communem fidelium exortationem ipsam quoque superni curiam palatii debitis himnorum, prout possumus, efferre praeconiis. In quo quidem opere ipsi me praecipue adjuvent meritis quorum gloriosae memoriae qualiumcunque laudum munuscula cupio persolvere, juxta quod scriptum est: « Memoria justi cum laude 146 , » et iterum: « Laudemus viros gloriosos, etc. 147 . »
 Vos quoque obsecro, sorores karissimae Christoque dicatae, quarum 148 maxime precibus hoc opus aggressus sum, vestrarum adjungite devotionem orationum, illius memores beatissimi legislatoris qui plus orando quam populus potuit 149 dimicando. Et ut caritatem vestram in orationum copia largam inveniam, pensate diligenter quam prodigam vestra petitio nostram habeat facultatem. Dum enim divinae gratiae laudes pro nostri ingenioli 150 prosequi studeremus, quod de ornatu deest eloquentiae, recompensavimus hymnorum multitudine, singulis videlicet singularum sollemnitatum nocturnis proprios componentes hymnos, quum unus solummodo hucusque hymnus in festis quoque sicut in feriis ad nocturnos praecineretur.
@@ -912,7 +911,7 @@ COMMUNE APOSTOLORUM.
 ### LXII. IN I NOCTURNO ET AD VESPERAS.
 
 
-[1803] {#pl.178.1803}
+[1803] {#pl.178.1803.2}
 LXII. IN I NOCTURNO ET AD VESPERAS.
 Apostolici culmen ordinis Novis recreat mundum gaudiis, Quem exilarat festis annuis.
 Hi 159 signiferi sunt Ecclesiae. In dominica duces acie, Post hos martirum laus militiae.
@@ -920,7 +919,7 @@ Tamquam pedites sancti reliqui, Abstinentiae longae dediti, Non deficiunt castri
 Perpes gloria regi perpeti, Exercituum Christo principi, Patri pariter et Spiritui.
 
 
-[1804] {#pl.178.1804}
+[1804] {#pl.178.1804.2}
 AMEN.
 
 ### LXIII. IN II NOCTURNO ET AD VESPERAS.
@@ -1030,7 +1029,7 @@ IN FESTO SS. INNOCENTIUM
 ### LXXIV. IN I NOCTURNO ET AD VESPERAS.
 
 
-[1807] {#pl.178.1807}
+[1807] {#pl.178.1807.2}
 LXXIV. IN I NOCTURNO ET AD VESPERAS.
 Ad caelestis Ortum regis, Rex terrenus Jus auferri Timet sibi Principatus.
 Inauditum Stellae signum Ubi narrant, Civitatem Atque regem Magi turbant.
@@ -1051,7 +1050,7 @@ LXXVI. AD III NOCTURNUM ET AD VESPERAS.
 Ad lactantum 173 Sinus matrum, Ut ad castra, In lactentes 174 Ruit omnis Plebs armata.
 
 
-[1808] {#pl.178.1808}
+[1808] {#pl.178.1808.2}
 Ad micantem Infans ensem Laetabundus 175 , Irruenti Ridet hosti Perimendus.
 Quid est dictu Vel auditu Tam 176 stupendum? A natura Quid humana Tam remotum 177 ?
 Quid, Herodes, Metu langues Super Christo? Non est meum, Inquit, regnum De hoc mundo 178 .
@@ -1253,7 +1252,7 @@ HYMNUS IN ANNUNTIATIONE BEATAE MARIAE VIRGINIS.(Daniel, Thesaur. hymnologic., II
 Mittit ad virginem Non quemvis angelum Sed fortitudinem Suam, archangelum, Amator hominis.
 
 
-[1815C] {#pl.178.1815c}
+[1815C] {#pl.178.1815c.2}
 Fortem expediat Pro nobis nuntium, Naturae faciat Ut praejudicium In partu virginis.
 Naturam superat Natus rex gloriae, Regnat et imperat Et zyma scoriae Tollit de medio.
 
@@ -1263,7 +1262,7 @@ Superbientium Terat fastigia, Colla sublimium Calcet vi propria Potens in proeli
 Foras ejiciat Mundanum principem, Matremque faciat Secum participem Patris imperii.
 
 
-[1816C] {#pl.178.1816c}
+[1816C] {#pl.178.1816c.2}
 Exi qui mitteris, Haec dona dissere, Revela veteris Velamen literae Virtute nuntii.
 Accede, nuncia, Dic Ave cominus, Dic plena gratia, Dic tecum Dominus Et dic Ne timeas.
 
@@ -1289,7 +1288,7 @@ PLANCTUS VARII(GREITH, Spicilegium Vaticanum, Frauenfeld 1838, in 8o, p. 123.)
 ### I. PETRI ABAELARDI PLANCTUS DINAE FILIAE JACOB.
 
 
-[1817] {#pl.178.1817}
+[1817] {#pl.178.1817.2}
 I. PETRI ABAELARDI PLANCTUS DINAE FILIAE JACOB.
 Abrahae proles, Israelis nata, Patriarcharum sanguine clara, Incircumcisi viri rapina, Hominis spurii facta sum praeda. Generis sancti macula summa, Plebis adversae ludis illusa! Vae mihi miserae Per memet perditae! Quid alienigenas Juvabat me cernere? Quam male sum cognita Volens has cognoscere? Vae mihi miserae, Per memet perditae! Sichem in exitium Nate tui generis, Nostris in opprobrium Perpes facta posteris! Vae tibi misero Per temet perdito! Frustra circumcisio Fecit te proselytum, Non volens infamiae Tollere praeputium. Vae tibi misero Per temet perdito! Coactus me rapere, Mea raptus specie, Quovis expers veniae Non fuisses judice. Non sic censuistis, Simeon et Levi, In eodem facto Nimis crudeles et pii. Innocentes coaequastis In poena nocenti, Quin et patrem perturbastis, Ob haec execrandi. Amoris impulsio, Culpae sanctificatio, Quis sunt judicio Culpae diminutio? Levis aetas juvenilis Minusque discreta, Ferre minus a discretis Debuit in pena. Ira fratrum ex honore Fuit lenienda, Quem his fecit princeps terrae Ducta peregrina. Vae mihi, Vae tibi, Miserande juvenis. In stragem communem Gentis tantae concidis!
 
@@ -1297,7 +1296,7 @@ Abrahae proles, Israelis nata, Patriarcharum sanguine clara, Incircumcisi viri r
 II. PLANCTUS JACOB SUPER FILIOS SUOS.
 
 
-[1818] {#pl.178.1818}
+[1818] {#pl.178.1818.2}
 Infelices filii, Patre nati misero, Novo meo sceleri Talis datur ultio.
 Cujus est flagitii Tantum damnum passio, Quo peccato merui Hoc feriri gladio?
 Joseph decus generis, Filiorum gloria, Devoratus bestiis Morte ruit pessima.
@@ -1372,11 +1371,11 @@ Mortuos quos nuntiat Illata mors aggregat, Ut doloris nuntius Doloris sit socius
 Do quietem fidibus: Vellem ut et planctibus Sic possem et fletibus! Caesis pulsi manibus, Raucis planctu vocibus Deficit et spiritus.
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Ap. Fabricium, Biblioth. eccles., part. XI, p. 128. Hist. littér. de France, t. XII, p. 135. Catalogue des manuscrits de la Bibliothèque royale de Bourgogne, t. l, p. 203 et 204. Compte-rendu des séances de la Commission royale d' histoire, t. V (3 juillet 1841-6 août 1842) p. 164 et suiv. Lege tehillim. Male legit cl. v. Cousin habeatis. Ecclesia Gallicana tunc temporis sequebatur idem Psalterium quod nunc; videlicet antiquam Latinam versionem factam ex textu Graeco Septuaginta Interpretum, et correctam a S. Hieronymo. Vellet ei substitui Abaelardus versionem factam a S. Hieronymo secundum fidem Hebraicam, quod ipse sanctus doctor noluit. Eodem jure apocrypha est versio Evangelii. Cl. v. Cousin edidit nonnullas. « Nominis tui, Domine. » Psalm. CXVIII, v. 55. « Media nocte surgebam ad confitendum tibi. » Psalm. CXVIII, v. 62 « Laudem dixi tibi. » Psalm. CXVIII, v. 164. « In matutinis, Domine, meditabor in te. » Psalm. LXII, v. 7. « Nocte surgentes vigilemus omnes. » Hymn. Gregor. in Brev. Rom. Dominica ad Mat. « Noctem canendo rumpimus. » Hymn. Ambr. in Brev. Rom. fer. III ad Mat. « Morasque noctis rumpimus. » Hymn. Ambr. in Brev. Rom. fer. IV ad Mat. « Terrae colores omnium. » Hymn. Ambr. in Brev. Rom. fer. V ad Mat. « Noctis quieto tempore. » Hymn. Ambr. in Brev. Rom. fer. VI ad Mat. « Nunc concinendo rumpimus. » Hymn. Ambr. in Brev. Rom. Sabb. ad Mat. « Ecce jam noctis tenuatur umbra. » Hymn. Greg. in Brev. Rom. Dom. ad Laud « Lux ecce surgit aurea. » Hymn. Prudentii in Brev. Rom. fer. V ad Laud. « Aurora jam spargit polum. » Hymn. Ambr. in Brev. Rom. Sabb. ad Laud. « Aurora lucis rutilat. » Hymn. Ambr. in Brev. Rom. tempore paschali ad Laud., sed cum hoc initio: « Aurora caelum purpurat. » « Lucem propinquam praecinit. » Hymn. Prud. in Brev. Rom. fer. III ad Laud. Cod. et cl. v. Cousin Ortum. « Ortus refulget lucifer. » Hymn. Ambr. in Brev. Rom. fer. VI ad Laud. « Preces gementes fundimus; dimitte quod peccavimus. » Hymn. Ambr. in Brev. Rom. fer. IV ad Mat.--Verum haec si valeret ratio, abstinendum esset a Psalmis Davidicis. « Fletus benigne suscipe. » Hymn. Ambr. in Brev. Rom. Sabb. ad Mat. Hymnus iste ex plerisque Breviariis monasticis, multo magis ex aliis, plura jam saecula sublatus est. Placet eum hic recitare ex Breviario S. Maximini Trevirensi, anno 1600 typis excuso:
 
 
-[1773] {#pl.178.1773}
+[1773] {#pl.178.1773.2}
 Rex Christe, Martini decus, Hic laus tua, tu illius, Tu nos in hoc te colere, In te ipsum contribue. Qui das per orbis cardines Quod gemma fulget praesulum, Da quos premunt culpae graves Solvat per ingens meritum.
 En pauper hic et modicus Caelum dives ingreditur; Chori caelestes obviant, Linguae, tribus, gentes ovant.
 Ut vita fulget, transitus Caelis et arvo splendidus: Gaudere cunctis pium est, Cunctis salus sit haec dies.

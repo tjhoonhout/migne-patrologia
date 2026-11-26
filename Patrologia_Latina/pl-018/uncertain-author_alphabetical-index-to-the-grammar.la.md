@@ -1,17 +1,17 @@
 ---
-id: pl.018.1255
-sigla: pl.18.alphabetical-index-to-the-grammar
+id: pl.018.1255.la
+work: pl.018.1255
 title: "Alphabetical index to the Grammar"
-work: "Alphabetical index to the Grammar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18–1558"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1255.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Alphabetical index to the Grammar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Uncertain author  
 **Series**: PL 18  
 **Columns**: 18–1558  
-
 [18] {#pl.18.18}
 Index alphabeticus in Grammaticam
 INDEX ALPHABETICUS IN GRAMMATICAM.

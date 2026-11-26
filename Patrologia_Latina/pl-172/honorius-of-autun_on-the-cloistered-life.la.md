@@ -1,17 +1,17 @@
 ---
-id: pl.172.5828
-sigla: pl.172.on-the-cloistered-life
+id: pl.172.5828.la
+work: pl.172.5828
 title: "On the Cloistered Life"
-work: "On the Cloistered Life"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1248B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5828.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # On the Cloistered Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1248B  
-
 [172] {#pl.172.172}
 De vita claustrali
 DE VITA CLAUSTRALI.(Ex cod. carthusiae Gemnicensis eruit ven. P. Leopoldus Wydemann; edidit R. P. Bern. PEZ ubi supra, col. 363.)

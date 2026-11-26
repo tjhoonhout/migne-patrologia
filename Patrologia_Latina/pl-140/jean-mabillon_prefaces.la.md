@@ -1,17 +1,17 @@
 ---
-id: pl.140.6596
-sigla: pl.140.prefaces
+id: pl.140.6596.la
+work: pl.140.6596
 title: "Prefaces"
-work: "Prefaces"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140–1124D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6596.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Prefaces
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 140  
 **Columns**: 140–1124D  
-
 [140] {#pl.140.140}
 Prooemia
 PROOEMIA MABILLONII Ad Vitam S. Romualdi a sancto Petro Damiani scriptam.( Acta Sanctorum S. ord. Bened., tom. VIII, pag. 277.)

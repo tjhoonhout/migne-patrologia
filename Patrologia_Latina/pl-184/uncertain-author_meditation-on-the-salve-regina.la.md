@@ -1,17 +1,17 @@
 ---
-id: pl.184.1437
-sigla: pl.184.meditation-on-the-salve-regina
+id: pl.184.1437.la
+work: pl.184.1437
 title: "Meditation on the Salve Regina"
-work: "Meditation on the Salve Regina"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1080A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1437.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Meditation on the Salve Regina
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1080A  
-
 [184] {#pl.184.184}
 Meditatio in Salve Regina
 MEDITATIO IN SALVE REGINA.

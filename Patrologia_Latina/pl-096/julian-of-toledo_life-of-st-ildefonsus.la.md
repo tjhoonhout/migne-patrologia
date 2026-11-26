@@ -1,17 +1,17 @@
 ---
-id: pl.096.6247
-sigla: pl.96.life-of-st-ildefonsus
+id: pl.096.6247.la
+work: pl.096.6247
 title: "Life of St. Ildefonsus"
-work: "Life of St. Ildefonsus"
 creator: "Julian of Toledo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6247.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Life of St. Ildefonsus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Julian of Toledo  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Vita S. Hildefonsi
 SANCTI HILDEFONSI VITA.

@@ -1,17 +1,17 @@
 ---
-id: pl.168.8085
-sigla: pl.168.commentary-on-job
+id: pl.168.8085.la
+work: pl.168.8085
 title: "Commentary on Job"
-work: "Commentary on Job"
 creator: "Rupert of Deutz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 168"
+authority-type: father
+edition: "PL 168"
 columns: "168"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8085.xml)"
 status: current
-anchors: "sigla.reference — {#pl.168.colN}"
+anchors: "migne-column — {#pl.168.colN}"
 ---
 
 # Commentary on Job
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.168.colN}"
 **Author**: Rupert of Deutz  
 **Series**: PL 168  
 **Columns**: 168  
-
 [168] {#pl.168.168}
 Commentarius in Job
 R. D. D. RUPERTI ABBATIS TUITIENSIS IN S. JOB COMMENTARIUS.
@@ -32,440 +31,440 @@ Et hic liber apud Hebraeos fere totus, scilicet ab eo loco ubi ait: Pereat dies 
 ### SUPER JOB COMMENTARIUS.
 
 
-[0963A] {#pl.168.0963a}
+[963A] {#pl.168.963a}
 SUPER JOB COMMENTARIUS.
 
 
-[0963] {#pl.168.0963}
+[963] {#pl.168.963}
 428 CAP. I.
 
 
-[0963A] {#pl.168.0963a}
+[963A] {#pl.168.963a.2}
 VERS 1.-- « Vir erat in terra Hus. » Idcirco sanctus vir ubi habitaverit dicitur, videlicet in terra Hus, quae terra gentilium est, ut hoc laudibus ejus proficiat, quod juxta praeconium Sponsi: « Lilium inter spinas (Cant. II) , » id est bonus inter malos fuit. Qui quoniam singulariter cum diabolo fuerat certaturus quasi ante arenae spectaculum sacrae textus Historiae membra fortis athletae, id est, quatuor principales mentis virtutes describit dicens: « Eratque vir ille simplex, » et caetera. Nam in eo quod dicitur: « Simplex, » prudentia quoque intelligenda est, videlicet, quia sanctorum simplicitas sine prudentia non est, juxta quod Veritas praecipiens, « Estote, inquit, prudentes sicut serpentes, et simplices sicut columbae (Matth. X) . » In eo ergo, ut dictum est, quod simplex dicitur, prudentia, in eo quod rectus, fortitudo, in eo quod timens Deum, justitia, in eo quod recedens a malo, temperantia designatur. Post bona haec interiora ordinate subduntur exteriora.
 
 
-[0963B] {#pl.168.0963b}
+[963B] {#pl.168.963b}
 VERS. 2.-- « Natique sunt ei septem filii, et tres filiae. » Ac si diceret: Et quod magnum est, supradictas virtutes habuit in fecunditate prolis. Saepe enim cor parentis ad avaritiam allicit fecunditas prolis. Amplius autem et hoc quod sequitur:
 VERS 3.-- « Et fuit possessio ejus septem millia ovium. » Ejusdem proficit laudibus, ut consideres quantae sanctitatis vir fuerit, quem nec tot haeredum affectus ad avaritiam inclinavit, quique ad tam sedula Dei obsequia, et sic occupatus, vacavit. De quo constat quod cuncta haec sine amore possederit, quia sine dolore amisit. Eratque vir ille, scilicet tam justus, magnus, idest dives inter omnes Orientales. Quos quis ignorat esse praedivites? Ac si aperte diceretur: Ditior fuit divitibus. Et vir ille, id est, talis, tam magnus, hoc modo filiis suis, etiam cum corpore absens esset, sollicitudine praesens aderat.
 
 
-[0963C] {#pl.168.0963c}
+[963C] {#pl.168.963c}
 VERS. 4.-- « Filii ejus, » quod magnum est in magna substantia multum concordes, « ibant et faciebant » id est, ire et facere consuetudinem habebant « convivium, » quod celebrari sine culpa vix potest, « per domos, » scilicet omnes per domos suas, aequali dilectione nullam omittentes. « Faciebant, » inquam, « convivium unusquisque » caeteris fratribus suis « in die suo, » id est, in die septimanae secundum ordinem aetatis sibi deputato. « Et mittentes, » id est, inferiori sexui honorem impertientes « vocabant tres sorores suas, » id est, charitate indivisa, « ut comederent et biberent cum eis. » Quod totum est laus paternae institutionis.
 
 
-[0964A] {#pl.168.0964a}
+[964A] {#pl.168.964a}
 VERS 5.-- « Cumque in orbem, » id est, in circuitum, « transissent dies convivii, » id est dies septem, « mittebat Job, » scilicet curam gerens salutis eorum, « et sanctificabat illos, » videlicet purgatione sacrificiorum; hoc est quod sequitur: « Surgensque diluculo offerebat holocausta per singulos, » scilicet septem holocausta, filii quippe septem erant. Et nota quia qui octavo die sacrificia dicitur offerre, plenus Spiritu septiformis gratiae pro spe resurrectionis, quae octava mundi aetate celebrabitur, Domino deservisse perhibetur. « Offerebat, » inquam, « holocausta. Dicebat enim: Ne forte, » id est, non affirmans, sed pro sollicitudine dubitans, « ne forte peccaverint filii mei et benedixerint, » id est, detraxerint Domino, per antiphrasin, « in cordibus suis. » Temere namque de altenis cordibus judicare non debemus. Quod nota, quod perfectos esse in opere et sermone docuerat, quibus de sola cogitatione metuebat, dicendo « in cordibus suis. » -- « Sic, » id est, tam sancte, tam sollicite, « faciebat Job cunctis diebus, » id est perseveranter. Allegorice. « Vir nomine Job, » quod interpratur dolens, scilicet Dominus noster, qui « dolores nostros ipse portavit (Isa. LIII) , » -- « erat, » imo est, id est, habitat per fidem « in terra Hus, » id est, in corde populi, consiliatoris regnat. Hus quippe consiliator interpretatur. Et « sapientia » Dei, scilicet Christus, « habito, inquit, in consilio, et eruditis intersum cogitationibus (Prov. VIII) . » -- « Et ille vir erat simplex et rectus, » id est mansuetus et justus, et timens Deum, juxta quod scriptum est: « Et replebit eum Spiritus timoris Domini (Isa. XI) : » -- « Et recedens a malo, » videlicet quia « peccatum non fecit, nec inventus est dolus in ore ejus (I Petr. II) . » -- « Natique sunt ei septem filii, » id est apostoli gratia septiformis Spiritus implendi, « et tres filiae, » id est, plebes infirmiores, sed tamen fide Trinitatis solidatae. « Et fuit possessio ejus septem millia ovium, » id est innocentia perfectorum ex legis pascuis ad perfectionis gratiam venientium. « Et tria millia camelorum, » id est, in Trinitatem credentium fides gentilium, qui torti moribus, atque onusti criminibus, ab idolorum cultura venerunt, sive plebes Samaritanorum, qui sicut cameli quasi ruminant, sed nequaquam ungulam findunt, videlicet quia legem ex parte recipiunt, et ex parte contemnunt, dum fidem resurrectionis nesciunt. « Quingenta quoque juga boum et quingentae asinae. » 429 Numerus hic ex quinquagenario decies multiplicato perficietur. Et quinquagenarius requiem jubilaei, denarius autem summam exprimit perfectionis. Boum quoque nomine in praesenti Judaea, asinarum vero nomine gentilium figuratur stultitia. Idem ergo hic quod superius nominatis ovibus et camelis, et per boves et asinas designatur, videlicet quia aeternam et perfectam requiem Judaea gentilitasque quasi quingenta juga boum et quingentae asinae Christo colliguntur possidendae. Et quia per boum fidem prius stulta mundi, post etiam astuta collecta sunt, bene prius animalium multitudine descripta, in extremo ponitur, « ac familia multa nimis. » Eratque vir ille, scilicet de quo dictum est: « Ecce vir Oriens nomen ejus (Zach. VI) , » magnus inter omnes Orientales, id est inter omnes sanctos in fide ejusdem Orientis consistentes, videlicet quia caeteros sanctos adoptio facit esse Orientales, illum autem Divinitatis natura verum Orientem exaltat. « Et filii ejus, » id est praedicatores ejus sancti apostoli, « ibant per domos, » id est per diversas regiones, « et faciebant convivium, » id est audientibus ministrabant epulas virtutum, « unusquisque in die suo, » id est in intellectu suo. « Cumque transissent in orbem dies convivii, » id est peracto ministerio praedicationis, mittens scilicet Spiritum sanctum, « sanctificabat eos, » videlicet quia pro praedicaturis apostolis Patrem Redemptor noster exoravit. Dicebat enim: « Ne forte peccaverint filii mei, » id est praedicatores mei, « et benedixerint, » id est maledixerint, « Deo in cordibus suis. » Maledicere enim Deo est, de ejus munere sibi gloriam praebere. « Sic faciebat Job cunctis diebus, » videlicet quia sine intermissione pro nobis holocaustum Redemptor immolat, cum Patri suam pro nobis Incarnationem demonstrat. Moraliter: « Vir, » scilicet quisque electorum viriliter agens, « nomine Job, » id est dolens, videlicet de praesentibus, et ad aeterna festinans, « erat, » imo est, « in terra Hus, » id est animum inhabitat consiliatorem, et omnia cum consilio agentem. « Eratque vir ille simplex, » etc. Istud non mutatur ab eo modo, quo supradictum est in historico sensu. « Natique sunt ei, » videlicet per conceptum bonae cogitationis, « septem filii, » id est virtutes septem Spiritus sancti, « Spiritus sapientiae et intellectus (Isa. XI) , » etc. Nam, licet hae gratiae in solo Christo plenariae requieverint, tamen eisdem quisque electus pro suo modulo participatur. « Et tres filiae, » videlicet fides, spes, charitas, quarum pulchritudine, quidquid viriliter agit perornatur intrinsecus, et perfectionis summa, in septem filiis, et tribus his filiabus quasi denarius numerus impletur. « Et fuit, » scilicet in pascuis veritatis, « possessio ejus, » id est cogitationes ejus, « septem millia ovium, » id est innocuae cum perfecta cordis munditia. « Nam in septem millibus, » perfectio; in nomine « ovium, » munditia vel innocentia signatur. « Et tria millia camelorum, » id est item cogitationes sub cognitione Trinitatis sponte se in appetitu humilitatis inclinantes. Camelus enim portandis oneribus ultro dorsum praebet. Vel exemplo Domini, de quo dictum est: « Culicem liquantes et camelum glutientes (Matth. XXIII) . » Aut certe qui habentes aliquid saeculi et aliquid Dei, non quidem se penitus findunt ab omni terreno opere, sed tamen ruminant, temporalia dispensando bene. « Quingenta quoque juga boum, » id est virtutes concordes sub jugo Christi, mentis duritiam exarantes, « et quingentae asinae, » videlicet motus lascivientes dominante restricti ratione. « Quingentae » inquam, id est aeternae pacis, ut supradictum est, requiem perfectam desiderantes. « Ac familia multa nimis, » id est cogitationes innumerae, quae velut ancillulae, absente domina ratione, loquaciter perstre punt, opus negligunt, sed illa redeunte conticescunt, propriumque opus repetunt. « Eratque, » imo est, « vir ille, » id est talis, « magnus, » scilicet contemplatione socius, « inter omnes Orientales, » id est mentes excedens inter coelestes spiritus, Orientali, id est divinae luci inhaerens, dicensque: « Nostra autem conversatio in coelis est (Philip. III) . » « Et filii ejus, » scilicet supradicti, eunt per domos « et faciunt convivium, » id est virtutes singulae juxta modum proprium mentem pascunt, « unusquisque in die suo, » id est unaquaeque virtus in illuminatione sua, « Et mittentes vocant tertio sorores suas, » id est fidem, spem et charitatem, » ut comedant et bibant cum eis, » id est gaudeant in omne opus bonum cujusque virtutis. Et quia nonnunquam aliquantula elatione ipsa bona nos opera polluunt, bene subjungitur: « Cumque in orbem transissent dies convivii, » id est ubi peractus est sensus vel effectus cujusque virtutis, « mittebat Job et sanctificabat eos, » quia videlicet omne quod actum est districta retractatione vir sapiens studet emundare. « Consurgensque diluculo, » id est humanitatis noctem deserens, « diluculo, » inquam, id est in compunctionis luce « holocaustum per singulos offert filios, » id est pro unaquaque virtute devotae precis immolat hostiam. « Dicit enim: Ne forte peccaverint filii mei, et benedixerint Deo in cordibus suis, » id est ne forte virtutes meae, dum bona in aperto exercent, in occulto noxia molitae sint, et arrogando sibi quod sunt, Deo maledixerint. Quod bene et subtiliter Jeremias insinuat per viros quod ad offerenda Deo munera venientes in medio civitatis refert interfectos esse ab Ismahel (Jer. XLI) , quia divinis deditae operibus mentes, nisi magna se circumspectione custodiant, subripiente hoste, dum devotionis portant hostiam in ipso itinere, perdunt vitam thesauri; quibus se decem viri redemerunt ne interficerentur, spes est, quae in agro poenitentiae recondita supradictis sacrificiis omnem virtutem ad perfectum emundat. « Sic faciebat Job, » id est sic facit iste dolens vir, « cunctis diebus, » videlicet quia frustra velociter in bono opere currit, qui priusquam ad metas, id est ad bravium vitae perveniat, a proposito deficit.
 
 
-[0967B] {#pl.168.0967b}
+[967B] {#pl.168.967b}
 Ecce autem quasi quoddam speculum mentis nostrae oculis opponitur, cum talis viri tentatio describitur, qua diabolus non contra eumdem Job, sed ipsum habens pro materia contra Deum certamen hoc ordine proponit.
 VERS. 6.-- « Quadam autem die. » Primo notandum quia tentatio viri justi, qua ad victoriam ducitur, a die coepta perhibetur. Econtra divitis anima in Evangelio nocte repetitur (Luc. XII) , et Salomon nocte sapientiam accepit non perseveraturus (III Reg. III) . « Quadam ergo die cum venissent filii Dei, » scilicet electi angeli, qui per Paulum omnes dicuntur administratorii spiritus (Hebr. II) , cum inquam hi « filii Dei, » qui ad nos mittuntur « venissent, » videlicet spiritus conversione, et « assisterent coram Domino, » unde nulla discedunt mentis aversione, « adfuit inter eos etiam Sathan. » -- « Adfuit, » inquam, ita ut videretur non ut videret, « inter eos, » id est cuncta videntem latere non valens, sicut caecus solem non videns solis radiis perfunditur.
 
 
-[0967C] {#pl.168.0967c}
+[967C] {#pl.168.967c}
 VERS. 7.-- « Cui, » videlicet non electis angelis, sed Satan quem nescit, id est quem reprobat, « dixit Dominus: unde venis? » Videlicet quia dignum est ut itinera ejus, quae judicans damnat, quasi nesciens requirat. Hoc est dicere Dei, « unde venis? » itinera malitiae ejus increpare. « Respondens Satan, » cujus utique respondere est, omnipotenti majestati nil posse celare, « ait: Circuivi terram, et perambulavi eam. » Bene, quia quietus in coeli culmine stare contempsit, 430 idcirco laborans et anxius terram non transvolat, sed peccati pressus pondere perambulat, et ad gyrum laboris circuit, juxta illud: « In circuitu impii ambulant (Psal. XI) . »
 
 
-[0967D] {#pl.168.0967d}
+[967D] {#pl.168.967d}
 VERS. 8.-- « Dixitque Dominus: Nunquid considerasti servum meum Job, » subintellige qualis sit, et perspexisti, « quod non sit similis ei super terram? » Hoc dicere Dei est tales electos suos justificando facere, qualibus angelus apostata possit invidere. « Vir simplex, » etc. Hoc superius jam dictum est.
 VERS. 9, 10.-- « Nunquid frustra, » id est gratis, Job, qui tot bona in terra recepit, « timet Deum, » id est innocenter se gerit? Hoc dicere diaboli est, invidendo rimas reprobationis exquirere, et quasi vermem ad virentis arboris radicem ponere.
 
 
-[0968A] {#pl.168.0968a}
+[968A] {#pl.168.968a}
 VERS. 11.-- « Sed extende, » subintellige usque ad me, « manum, » id est potestatem tuam, videlicet feriendi licentiam, « et tange, » id est tangere me permitte, « cuncta quae possidet. » Ac si dicat: Cuncta quae dedisti subtrahe; « nisi in faciem benedixerit tibi, » id est nisi gratiam favoremque tuum maledicendo contempserit. Hoc dicere diaboli est, ad afflictionem bonorum malitiae aestibus anhelare.
 VERS. 12.-- « Ecce, » subintellige ad cursum malitiae te relaxo, « universa quae habet, » id est cuncta substantia ejus et filii ejus, « in manu, » id est in potestate tua sunt; « tantum, » subaudi, hoc prohibeo, « ne in eum, » id est in corpus ejus, « extendas manum. » Ac si dicat: Non sic laxo te hostem, ut undique feriam civem. « Egressusque, » id est relaxatus est « Satan a facie Domini, » id est a disciplinae vinculis, videlicet, quia diu ligata voluntas ad opus processit.
 
 
-[0968B] {#pl.168.0968b}
+[968B] {#pl.168.968b}
 VERS. 13.-- « Cum autem, » subaudi illo quaerente tempus aptum tentationi, « quadam die filii ejus et filiae comederent et biberent in domo fratris sui primogeniti, » videlicet dispensante et prodente nobis Deo, quia praenuntia tribulationis est laetitia satietatis.
 VERS. 14-19.-- « Nuntius venit ad Job, qui diceret: Boves arabant, et asinae, » etc. Haec et caeterorum verba nuntiorum, nunc interim in historico sensu expositione non indigent, nisi quod callide tentatoris instinctu damna et multa nuntiantur et subita, dum adhuc illo vel illo loquente venit alius, et quod hic ait, « boves arabant, » ut videlicet memorato fructu operis causa crescat doloris, « alius autem: Ignis, inquit, Dei cecidit de coelo, » « ignis, » inquam, « Dei, » tanquam si diceret, illius animadversionem sustines, quem tot hostiis placare voluisti.
 
 
-[0968C] {#pl.168.0968c}
+[968C] {#pl.168.968c}
 VERS. 20.-- « Tunc, » id est tandem, scilicet liberis amissis, « surrexit Job et scidit vestimenta sua, » quod videlicet magni doloris indicium erat, « et tonso capite, » videlicet quia capillos tempore tranquillitatis ad ornatum servaverat, « corruit in terram et adoravit, » videlicet tenens duo praecepta charitatis; corruit, amorem proximorum in dolore exprimens, et adoravit amorem Dei non deserens. Et vigilanter attendit qualis huc venerit, id est qualis natus sit.
 
 
-[0968D] {#pl.168.0968d}
+[968D] {#pl.168.968d}
 VERS. 21.-- « Nudus, » inquit, id est nihil habens, « egressus sum de utero matris meae, » terram videlicet quae nos omnes genuit matrem suam nominans. Sequitur enim: « Nudus revertar illuc, » scilicet quando sepeliar mortuus. Magis autem ex justitia Conditoris consolationem sibi adhibens, « Dominus, inquit, dedit, Dominus abstulit. » -- « Dominus, » inquam, non diabolus « abstulit. » Auferendo ergo qui dedit, sua recepit, non mea abstulit. Et ad Deum, cui nonnisi justum placet, suae voluntatis studium inclinans, « sicut Domino placuit, inquit, ita factum est. » Totumque quod rectum sentit benedictione concludit, gloriae personans hymnum: « Sit nomen Domini benedictum. »
 
 
-[0969A] {#pl.168.0969a}
+[969A] {#pl.168.969a}
 VERS. 22.-- « In omnibus his non peccavit Job labiis suis, » id est interioribus labiis, « neque » ore exterius « stultum aliquid contra Deum locutus est. » ALLEGORICE. Cuncti dies quibus sine intermissione, ut supradictum est, holocaustum corporis et sanguinis sui pro nobis Redemptor noster immolat, dies unus est, dies manifestatae sapientiae, dies salutis, de quo Apostolus: « Ecce nunc, inquit, tempus acceptabile, nunc dies salutis (II Cor. VI) . » Et Psalmista: « Hodie si vocem ejus audieritis (Psal. XCIV) . » De hac die nunc dicitur: « Quadam autem die cum venissent, » videlicet in recordationem, « filii Dei, » scilicet qui erant dispersi, « ut assisterent eoram Domino, » id est « congregarentur in unum, » sicut ait evangelista (Joan. XI) , « adfuit inter eos, » scilicet servientes ad electorum adjutorium, « et Satan, » videlicet serviens ad probationem ipsorum. « Cui dixit Dominus. » Quid sit dicere Dei, quid respondere Satan, jam supradictum est. « Unde venis? » Increpatio est, videlicet quia qui ante quasi non visus tolerabatur, incarnato Domino, diabolus increpatur. « Circuivi terram, » videlicet gentes omnes post me traxi ab Adam, « et perambulavi eam, » id est nullum a reatu liberum reliqui. « Nunquid servum meum Job, » id est Christum in forma servi, « considerasti? » id est deprehendisti, videlicet quia dicis: « Quid mihi et tibi? scio quia Filius Dei es (Marc. I) . » -- « Considerasti, inquam, quod non sit in terra, » id est in hominibus qui tantum homines sunt, « similis ei, » videlicet quia Deus et homo est. « Homo simplex, » etc. Hoc superius expositum est. « Et Satan, » quia idipsum quod de divinitate ejus suspicatus fuerat, in dubium sibi venit prae superbia, « Nunquid, ait, frustra, » et non magis pro praesenti qua remuneratur miraculorum gloria, hic « timet Deum, » adeo recedens a malo, ut Deus putetur, cum sit homo. « Nonne » ideo absque peccato incedit, quia « tu eum, » id est animam ejus, ne possit tentari ut caeteri homines, « vallasti, ac domum, » id est corpus ejus, « universamque substantiam per circuitum, » id est electos ejus ut invadere non praesumam? « Operibus, » scilicet miraculis, « manuum, » id est curationum, « ejus benedixisti, » videlicet ut multa sint, « et possessio ejus crevit in terra, » id est credentes in eum multiplicati sunt. Haec Satan Deo dixisse, est, talia invidendo sensisse. « Sed extende » et caetera usque: « Cum autem quadam die, » sicut superius accipienda sunt, nisi quod ait, « in manu tua sunt. » In qua nunc accipi debet potestas non perdendi sed tentandi, et cribrandi sicut triticum (Luc. XXII) . « Cum autem quadam die, filii ejus et filiae, » id est apostoli et inferiores discipuli, « in domo fratris sui primogeniti, » id est intra fines Judaici populi, qui ideo primogenitus dictus est, quia ad cultum Dei prior venit quam gentes, « comederent et biberent vinum, » id est praedicarent Evangelium, « nuntius » videlicet sermo propheticus, « venit, » id est impletus est, qui diceret: « Propterea captivus ductus est populus meus, quia non habuerunt scientiam (Isa. V) . » Videlicet hoc modo: « Boves arabant, » id est boni operatores concorditer verbo instabant, « et asinae, » id est simplices « pascebantur, » id est docebantur, « juxta eos, » id est eorum doctrinae consentientes, « et irruerunt Sabaei, » id est captivantes, videlicet spiritus maligni, « tuleruntque omnia, » videlicet in infidelitatis captivitatem, « et pueros, » id est nondum in fide robustos, « percusserunt gladio, » scilicet desperationis, « et effugi ego, » subaudi propheticus sermo, « solus, » videlicet quia cunctis superstes persecutionibus Christum annuntiat sermo propheticus. « Cumque adhuc ille loqueretur, venit alter, » id est aliud de sermone prophetico impletum est, scilicet hoc: « Zelus ignis apprehendit populum ineruditum. » Quod tali modo impletum est: « Ignis Dei, » id est flamma invidiae, Deo permittente, « cecidit, » id est exarsit, « de coelo, » id est a praepositorum cordibus, qui coelum dicuntur, juxta illud: « Attende, coelum, et loquar (Deut. XXXII) , » ob « tactas oves, puerosque, » id est ad consensum sui tactos simplices, « consumpsit, » id est a fide subvertit.
 
 
-[0970B] {#pl.168.0970b}
+[970B] {#pl.168.970b}
 431 VERS. 17.-- « Venit alius, » id est, impletum est aliud de sermone prophetico, verbi gratia istud: « Et tenentes legem nescierunt me (Jer. II) . » Impletum est, inquam, hoc modo: « Chaldaei, » id est feroces, scilicet persecutionis auctores, « fecerunt tres turmas, » id est Pharisaei, Herodiani, et Sadducaei, diviserunt se, « et invaserunt camelos, » id est, infirmorum mentes, verbi gratia Samaritanos, « et tulerunt eos, » id est, a fide et spe resurrectionis avertere moliti sunt, et caetera ut supra.
 
 
-[0970C] {#pl.168.0970c}
+[970C] {#pl.168.970c}
 VERS. 18, 19.-- « Et ecce intravit alius, » id est, impletum est aliud de sermone prophetico, scilicet hoc: « Proximi mei a longe steterunt (Psal. XXXVII) ; » vel illud: « Percutiam pastorem et dispergentur oves (Zach. XIII) . » Hoc, inquam, hoc modo impletum est. « Filiis tuis et filiabus vescentibus, » ut supra expositum est, « repente ventus vehemens, » id est tentatio fortis, « irruit a regione deserti, » id est, a Judaeis Deo desertis, vel a spiritibus immundis, « et concussit, » id est, ad persecutionem commovit, « quatuor angulos domus, » id est, quatuor ordines Synagogae, videlicet sacerdotes, Scribas, seniores et Pharisaeos. « Quae corruens, » scilicet in persecutionis crudelitatem, « oppressit liberos tuos, » id est, desperatione obruit apostolos.
 
 
-[0970D] {#pl.168.0970d}
+[970D] {#pl.168.970d}
 VERS. 28.-- « Tunc surrexit Job, » videlicet in mortuis, vel ad vindictam se erexit, « et scidit vestimenta sua, » id est, Synagogam quae sibi adhaeserat a se rejecit, « et tonso capite, » id est, a principibus abrasa sacerdotii dignitate, « corruit in terram, » id est, venit ad gentium notitiam. Terra namque hoc loco est gentilitas peccatrix, videlicet quia peccanti homini dictum est: « Terra es et in terram ibis (Gen. III) . » -- « Et adoravit, » id est, adorantes fecit juxta illud: « Propterea confitebor, » id est, confessores acquiram, « tibi in gentibus, et nomini tuo cantabo (Psal. XVII) , » id est, cantari faciam.
 
 
-[0971A] {#pl.168.0971a}
+[971A] {#pl.168.971a}
 VERS. 21.-- « Nudus, » inquit, id est, homo purus et absque ornatu divinitatis esse reputatus, « egressus sum, » id est recessi « de utero, » id est, a carnali sensu, « matris meae, » videlicet Synagogae. In cujus rei typum cum mulier Aegyptia Joseph incestis amplexibus tenere vellet, ille relicto pallio in manu ejus nudus profugit ab ea (Gen. XXXIX) . Sic Dominus noster, relicta in manu Synagogae legis littera, qua ejus conteguntur sacramenta, confugit ad gentes, dicens: « Nudus egressus sum de utero matris meae, » ut supra dictum est. Nudus in divinitate, conspicuus revertar illuc, videlicet in mundi termino, cum multitudo gentium subintroiret (Rom. XI) . Dominus a quo per hoc quod homo sum accepi omnia, dedit, scilicet Synagogam exspectantem meam Incarnationem, Dominus abstulit, scilicet eamdem meam praesentiam contemnentem. In omnibus his non peccavit Job: « Peccatum quippe non fecit, nec inventus est dolus in ore ejus (Isa. LIII; I Petr. II) . » MORALITER. Quia talis est unusquisque qualis et cogitatio ejus, tunc veniunt, scilicet filii Dei ut « assistant coram Domino, » cum coelestia volvimus in palatio mentis per amplitudinem contemplationis, id est inter eos et Satan, cum se interserit, ut bene cogitata perturbet. Caetera, usque: « Egressus est Satan a facie Domini; » sic sunt accipienda pene ut superius. Egresso itaque Satan, id est, permisso eum tentari, quem necesse est tentationibus erudiri, sequitur: « Cum autem quadam die filii et filiae ejus, » id est, virtutes superius dictae, « comederent et biberent, » id est, epulas vitae sumerent « in domo fratris sui primogeniti, » id est, in sacramentis fidei, primogenita namque virtutum omnium fides est, « sine fide quippe Deo placere impossibile est (Hebr. XI) , » -- « nuntius venit, » id est, discretio ad conscientiam recurrit, quae pereuntibus plerumque aliis virtutibus sola superest. « Boves, » inquit, « arabant, » id est, graves meditationes in bonis studiis, verbi gratia, in sacra Scriptura, se exercebant, « et asinae, » id est, simplices motus cordis, « pascebantur juxta eos, » id est, juxta sensum ejusdem Scripturae regebantur, « et irruerunt Sabaei, » id est spiritus maligni, « et tulerunt omnia, » videlicet in malis desideriis juxta nomen suum captivantes ea, « puerosque » custodes, id est, cordis circumspectiones, « gladio percusserunt, » id est, suo praeventu diruerunt. « Venit alter. » Eadem discretio nuntius alter dicitur, dum nuntiat aliud, et dixit: « Ignis Dei, » id est invidia permissu Dei, « cecidit de coelo, » scilicet aerio, id est ab immundis spiritibus, qui in aere vagantur. « Et tactas oves, » id est innocentiam « puerosque, » id est, cordis munditiam tangendo inflammatione pravae suggestionis « consumpsit. » Dixit et hoc: « Chaldaei, » id est feroces, scilicet iidem maligni spiritus, « fecerunt tres turmas, » id est, illicito opere, superflua locutione, inordinata cogitatione mentem impetivere, « et camelos, » id est bonas rerum temporalium dispensationes, « et pueros, » id est sensus istis praesidentes, gladio imprudentiae percussit [percusserunt]. Dixit et hoc: « Filiis tuis et filiabus, » et caetera ut supra, « repente ventus vehemens, » id est tentatio fortis, « irruit a regione deserti, » id est a spiritibus immundis Deo desertis, « et concussit quatuor angulos domus, » id est quatuor constantiae virtutes, prudentiam, temperantiam, fortitudinem, justitiam. « Quae corruens oppressit liberos tuos, » id est, omnes virtutes exstinxit. « Tunc surrexit Job, » id est, post haec, respiciente Domino, is qui tentatus est, ad decertandum assurgit, « et scidit vestimenta sua, » id est, cuncta sua retractat opera, « et tonso capite, » id est, rejectis cogitationibus vanis, « corruit in terram, » id est, confitetur infirmitatem suam, et « adoravit, » peccata sua confitens: « Nudus, » inquit, « egressus sum, » id est, nullis meis meritis renatus sum, « de utero matris meae, » videlicet primae gratiae. « Nudus, » id est, in sola misericordia, spem habens, « revertar illuc, » id est, ad eamdem gratiam. Dominus misericorditer dedit, Dominus juste abstulit, sicut Domino placuit, scilicet tollendi potestatem habenti sicut et largitatem dandi, ita factum est, videlicet et ad ejus judicium recurrere dignum est. « Sit nomen Domini benedictum, » id est in omnibus judiciis suis benedicam Dominum. Et hoc modo loquens, « in omnibus his non peccavit Job, » videlicet solerti cura custodire dolens animus debet ne ignis qui hunc velut aurum concremat, per excessum sermonis illiciti in paleae favillam vertat. Hoc idem quod de virtutibus dictum est, de donis Spiritus sancti sentire nil obstat. Alii namque prophetae, alii genera linguarum, alii virtutes curationum dantur (I Cor. XII) . Sed quia ipsa dona non semper in mente eodem modo sunt, liquido ostenditur quod ne se mens in praesumptione elevet, aliquando utiliter subtrahantur. Quod cum fit, dicatur recte: « Dominus dedit, Dominus abstulit, » etc.
 
 
-[0972C] {#pl.168.0972c}
+[972C] {#pl.168.972c}
 Quia Satan in primo certamine se succubuisse considerat, adhuc imprudenter de sancto viro mala sperans, malus enim bona credere non potest, vel experta, ad alia se tentationum bella hoc ordine restaurat.
 
 
-[0972D] {#pl.168.0972d}
+[972D] {#pl.168.972d}
 CAP. II,
 VERS. 1, 2, 3.-- « Factum est autem cum quadam die, » usque « Tu autem commovisti me. » Haec superius disserta sunt, et hic non mutantur. Non tamen ut prius, ita nunc accipiendum est, quod ait, « unde venis. » Nam quia victus est, nunc infirmitas ejus superbiae increpatur, ac si aperte dicatur: Ecce ab uno in infirma carne posito homine vinceris, qui te contra me auctorem omnium erigere conaris? « Tu autem, » inquit, « commovisti me adversus eum, » subaudi detrahendo illi. « Commovisti » nostro more dicit qui nonnisi commoti percutimus. « Ut affligerem eum, » subaudi tibi permittens, « frustra, » id est, pro nulla recidenda culpa, videlicet, 432 ut in dicto Domini veritas, in facto autem rectitudo teneatur, non frustra percutitur, quia augetur meritum: et tamen frustra percutitur, quia nullum punitur admissum.
 
 
-[0973A] {#pl.168.0973a}
+[973A] {#pl.168.973a}
 VERS. 4.-- « Respondens Satan, pellem, ait, pro pelle. » Adhuc detrahit, videlicet hoc asserens, quod idcirco Job aequanimiter flagella patitur, quia cavet ne ipse feriatur, sicut saepe dum venire ictum contra faciem cernimus, manum palpebris apponimus, ut ab ictu oculos defendamus. Hoc est quod ait, « pellem pro pelle dabit homo. » Nam exponens quid dixerit, « cuncta, » inquit, « quae habet homo dabit, » id est permittet auferri, « pro anima, » id est, pro vita sua, videlicet ne si irascatur et maledicat, percutiatur et ipsa.
 
 
-[0973B] {#pl.168.0973b}
+[973B] {#pl.168.973b}
 VERS. 5.-- « Alioquin, » id est, si ita esse non concedis, « mitte, » id est, mihi permitte, « manum, » id est potestatem tuam, « et tange, » id est, tangere sine me, « os ejus et carnem, et tunc videbis, » id est, sic experieris, « quod in faciem benedicat, » id est, maledicat per impatientiam, « tibi. »
 VERS. 6.-- « Ecce, » inquit Dominus, subaudi extendo. « In manu, » id est in potestate, « tua est » qualiter et quantum velis percutere; « verumtamen animam illius serva, » id est non penitus occidas.
 VERS. 7.-- « Egressus ergo Satan a facie Domini, » scilicet eo modo quo jam superius dictum est, « percussit Job ulcere pessimo. » In eo quod ait « pessimo, » qualitatem ulceris, in eo quod ait, « a planta pedis usque ad verticem, » quantitatem exprimit.
 
 
-[0973C] {#pl.168.0973c}
+[973C] {#pl.168.973c}
 VERS. 8.-- « Qui, » subaudi recte pensans quid esset, videlicet quia corpus ejus vas fictile confractum erat, « testa, » id est vasis fictilis fragmento, « saniem, » imo testa testam, luto lutum « radebat, » non digitos, non vestis mollitiem vel sic percussae carni impertiens. « Sedens in sterquilinio, » videlicet ut fragilitatem suam considerans etiam ex circumstantibus vim suae despectionis augeret, ponebat in sterquilinio corpus, ut quid esset carnis substantia perpenderet animus, et hoc ex loci fetore caperet, quod festine corpus ad fetorem rediret. Cum autem in alto mentem fixerat, quaerit hostis inferior scalam, id est conjugis cor, per quam ad cor ejus ascenderet, videlicet antiquae artis insidias repetens. Nam, quia scit quomodo Adam soleat decipi, ad Evam recurrit.
 
 
-[0973D] {#pl.168.0973d}
+[973D] {#pl.168.973d}
 VERS. 9, 10.-- « Dixit autem illi uxor sua: Adhuc permanes in simplicitate tua? » Verba sua Eva repetit. Nam quid est dicere simplicitatem deserere, nisi obedientiam contemnere? Et quid est dicere, « benedic Deo et morere, » nisi transcendendo praeceptum ultra quam es conditus vivere? Sed Adam noster fortis in sterquilinio jacens, qui in paradiso quondam debilis stetit: « Locuta es, » inquit, « quasi una de stultis mulieribus. » Non ait quasi una ex mulieribus, sed « quasi ex ineptis mulieribus, » videlicet quia non sexus, sed voluntas mulieribus in vitio est, et quod pravum sapiunt, accedentis stultitiae, non autem conditae est naturae. « Si bona, » scilicet dona vel temporalia vel aeterna « accepimus de manu Domini, « mala, » scilicet flagella praesentia, « cur non sustineamus? » -- « In omnibus his non peccavit Job labiis suis, » etc., id est, nec contra ferientem superba dixit, nec contra suadentem recta reticuit.
 
 
-[0974A] {#pl.168.0974a}
+[974A] {#pl.168.974a}
 VERS. 11.-- « Igitur audientes tres amici Job, » etc. Quod boni studii fuerint, non solum ex eo liquet quod veniunt ad consolationem afflicti, sed ex eo quoque quod tanti viri fuerunt amici.
 VERS. 12, 13.-- « Cumque elevassent procul oculos suos, non cognoverunt eum, » videlicet quia plaga percussi speciem mutaverat. Caetera per se satis patent. Sed utrum « septem continuis diebus et septem noctibus cum afflicto sederint, » an certe diebus et noctibus totidem instantia visitationis adhaeserint, ignoramus. ALLEGORICE. Ibi nunc allegoriae initium ponendum est, ubi post verba saepius repetita novi aliquid adjungitur. « Commovisti me, » inquit, « adversus eum, » sed innocentem Christum, tunc scilicet, cum in primum hominem, propter quem hic secundus ad flagella venit, commotus sum. « Commovisti, » inquam, « frustra » scilicet, quia peccatum non fecit (Isa. LIII) . « Pellem pro pelle, » et ut supra. « Verumtamen animam illius serva, » id est in inferno posse teneri ne confidas. « Egressus Satan, » etc. « A planta pedis usque ad verticem, » id est a puris hominibus, Abel et caeteris inchoans, usque ad ipsum caput Ecclesiae saeviendo pervenit. « Qui testa, » videlicet carne sua, per resurrectionem solidata, « saniem rasit, » id est peccata nostrae carnis delevit, « sedens in sterquilinio, » id est requiescens in gentilitate quam prius abjecerat, et gaudens super peccatore poenitentiam agente. « Dixit autem illi uxor sua, » id est carnales quique qui sunt in Ecclesia dicunt corpori Christi, quod est vera Ecclesia quando est in afflictione posita. « Adhuc permanes in simplicitate tua, » videlicet transitoria despiciens, et sola aeterna concupiscens? « Benedic Deo et morere, » id est aeterna despice et mala praesentia moriens evade. « Locuta es, » inquit electus quisque, « quasi una de stultis mulieribus, » scilicet de illis unus qui fluxa sectando merito mulieres vocantur. « Si bona suscepimus de manu Domini, » id est si ad bona aeterna tendimus, « cur mala » temporalia « non sustineamus? » -- « In omnibus his non peccavit, » etc., ut supra. « Igitur audientes tres amici Job. » Amici beati Job haereticorum speciem tenent, videlicet quia et si bona intentione conveniunt, ad culpam tamen indiscrete loquendo dilabuntur. Quorum scilicet haereticorum perversitas ex istorum quoque nominum interpretatione colligitur. Eliphaz namque Dei contemptus, Baldad vetustas sola, Sophar speculum dissipans interpretatur. Speculum, » inquam, id est mysteria fidei contemplantes, haereticus impugnando dissipat. Nomine quoque locorum de quibus conveniunt, scilicet Theman, id est Auster; Sui, id est loquens; Naama, id est decor, ad idem respiciunt, videlicet, quia sunt haeretici calidi ut Auster, scilicet ad rixam calentes, sunt et elate eloquentes, sunt et decori, scilicet superfluo nitore eloquii. « Condixerant enim » sibi, videlicet quia concorditer adversus Ecclesiam sentiunt, licet inter se discordes sint, « ut pariter venientes, » id est in falsitate sibi concordantes, « visitarent eum et consolarentur, » videlicet quia dum sanctam Ecclesiam docere desiderant, ad eam quasi consolantes appropinquant. » « Cumque elevassent procul oculos suos, » videlicet, quia in imo sunt qui terrena sapiunt, « non cognoverunt eum, » id est Ecclesiam in vulneribus positam pro spe futurorum non cognoscunt, quia praesentia ipsi pro magno appetunt. « Scissisque vestibus, » id est sequaces suos in multis scindentes partibus, « sparserunt pulverem, » id est terrenam intelligentiam, « super capita sua, » id est super corda sua in coelum, id est contra supernae locutionis praeceptum. « Sederuntque cum eo in terra, » quia videlicet quasi infirmanti sanctae Ecclesiae se condescendere simulant, « septem diebus, » id est in cunctis in quibus verum lumen intelligunt, nam per septenarium universitas, per diem designatur intelligentia, « et septem noctibus, » id est in cunctis in quibus ignorantiae tenebras patiuntur. Vel in terra cum Job sedere est, cum sancta Ecclesia veram Redemptoris carnem credere. Unde Dominus ait: « Altare de terra facietis mihi (Exod. XX) , » id est in incarnatione mediatoris sperabitis. « Et nemo loquebatur ei verbum, » scilicet eo tacente, videlicet quia haeretici mutis nobis amici sunt, loquentibus adversantur, unde et causa subditur: « videbant enim dolorem esse vehementem, » videlicet quia tunc loqui metuit adversarius, cum per amorem 433 Dei vehementi dolore transfigimur. MORALITER. Quod Satan beatum Job « a planta pedis usque ad verticem » percussit, id significat juxta moralitatem quod cum licentiam percipit, omne corpus mentis illatis tentationibus transfigit: quod « testa saniem radebat, » hoc designat quod vigor districtionis dijudicando mundat omnes pollutiones cogitationis. Quod « in sterquilinio sedit, » illud innuit quod humiliatus animus poenitendo peccata sua sibi apponit. Quod « uxor ait: Adhuc permanes in simplicitate tua, » etc., id significat quod carnalis suggestio mentem desperationis incursu fatigat. « Amici » quasi pro consolatione conveniunt, vitia sunt quae sub specie virtutum se contegunt, verbi gratia, cum immoderata ira justitia, dissoluta remissio videri vult misericordia. Quod « nemo loquebatur ei verbum, eo quod viderent dolorem vehementem, » id significat, quia triste cor mox ut vitia pulsaverint reprobata resiliunt. Si enim cor veraciter dolet, linguam contra nos vitia non habent.
 
 
-[0975D] {#pl.168.0975d}
+[975D] {#pl.168.975d}
 CAP. III,
 VERS. 1, 2.-- « Post haec aperuit Job os suum, » scilicet jam victor, in omnibus his non peccando labiis suis, « neque stultum quid contra Deum loquendo (Job I) . » -- « Post haec, » inquam, jam quietus, non commotus; sed tranquillus, jam super gressis omnibus propter quae moveri potuerat, « aperuit os suum. » Quae positio reverenter exspectanda indicat ea quae subjecta sunt, quia videlicet pretiosum est, quod in illo tanquam clauso vasculo continebatur, quod nunc aperto ore depromitur. « Et maledixit diei suo. » Non enim sicut littera sonat, ita simpliciter ea quae loquitur sunt accipienda. Nam cur vir tantus malediceret rei, quam nequaquam subsistere non ignoraret? Nempe hoc esset verbum otiosum, de quo sine dubio in die judicii ratio reddenda est (Matth. XII) . Maledicit ergo diabolum, et hoc non livore vindictae, sed judicio justitiae, quasi victor super victum dignas proferens sententias, hoc modo:
 
 
-[0976B] {#pl.168.0976b}
+[976B] {#pl.168.976b}
 VERS. 3.-- « Pereat dies in quo natus sum. » Ac si aperte dicat: Pereat angelus apostata, qui Adae in paradiso diem se simulans promittendo divinitatem emicuit dicens: « Et aperientur oculi vestri (Gen. III) ; » sed noctem se exhibens lucem immortalitatis eidem homini obscuravit. Non enim ait: Pereat dies in qua conditus sum, homo quippe in die justitiae conditus est, sed « in qua natus sum, » inquit, quia in tempore culpae omnis homo nascitur. « Pereat, » inquam, non ita ut non sit, sed ita ut male sit. Sequitur enim paulo post: « Et involvatur amaritudine. » Involvi namque amaritudine non potest, quod omnino perditum, penitus non est. « Pereat, » inquam, « dies, » scilicet diabolus. « et nox, » id est idem, ipse qui simulate quidem dies, sed vere nox est, « in qua, » id est secundum cujus malitiam, « dictum est, » scilicet a Deo, « Conceptus, » id est deceptus est « homo. » Tunc scilicet quando dixit ironice: « Ecce Adam quasi unus ex nobis factus est (Gen. III) . »
 
 
-[0976C] {#pl.168.0976c}
+[976C] {#pl.168.976c}
 VERS. 4.-- « Dies ille, » videlicet qui illudit simulato lumine « vertatur in tenebras, » id est qualis est, scilicet tenebrosus esse appareat, videlicet ne fictis prosperitatibus, quasi diei lumine, illudat et veris tenebris ad peccati tenebras pertrahat. « Non requirat eum Deus desuper. » Ac si dicat: Hominem quidem, qui ex infirmitate in culpam aliena malitia cecidit, « requirat, » id est redimat; eum autem qui nihil infirmum ex carne gestans superbiendo propria malitia corruit, « non requirat, » id est non redimat, « et non illustretur lumine, » id est nunquam pristini status lumen recipiat.
 
 
-[0976D] {#pl.168.0976d}
+[976D] {#pl.168.976d}
 VERS. 5.-- « Obscurent eum tenebrae, » id est erroris sui caecitas eum obruat, « et umbra mortis, » id est oblivio, quia sicut mors vitam, ita oblivio exstinguit memoriam, ut videlicet nequaquam ulterius ad lucem poenitentiae per divini respectus memoriam surgat. « Occupet eum, » videlicet nunc ante extremum supplicium, « caligo, » id est sui erroris confusio, « et involvatur, » scilicet in futuro, « amaritudine, » id est aeterno crucietur, et quasi in volucro, ligetur tormento gehennae.
 VERS. 6.-- « Noctem illam, » scilicet, quae ut dictum est, diem se simulat, « tenebrosus turbo possideat, » tunc scilicet quando « Deus noster manifeste veniet, et in circuitu ejus tempestas valida (Psal. XLIX) . » -- « Non computetur in diebus anni, » id est cum electis hominibus vel angelis, qui quasi dies sunt illius anni, id est et pleni et perfecti temporis, imo infiniti saeculi, de quo Isaias in persona Christi: « Ut praedicarem, inquit, annum placabilem Domini (Isa. LXI) : » -- « nec numeretur in mensibus, » id est cum multiplicatis Ecclesiis, vel cum ordinibus angelicis: nam sicut mensis multiplicatis diebus, sic singulae Ecclesiae de multis hominibus, et singuli ordines angelorum de multis angelis perficiuntur.
 
 
-[0977A] {#pl.168.0977a}
+[977A] {#pl.168.977a}
 VERS. 7.-- « Sit nox illa solitaria, » id est separetur a supernae patriae frequentia, « nec laude digna, » laude scilicet divinitatis, cujus appetitu cecidit, quamque sibimet usurpare ausus est in idolis.
 
 
-[0977B] {#pl.168.0977b}
+[977B] {#pl.168.977b}
 VERS. 8.-- « Maledicant ei, » subaudi nocti, qui tenebras ejus damnant omnes spiritus electi, « qui maledicunt diei, » id est qui fictae ejusdem adversantur claritati, nolentes superbiam ejus sequi, « qui Leviathan, » quod interpretatur additamentum eorum, videlicet quia primis hominibus bene conditis divinitatem se addere spopondit, « Leviathan, » inquam, nunc in puteo abyssi clausum, « suscitare, » id est ad apertiora certamina in fine mundi revocare « parati sunt. »
 VERS. 9.-- « Obtenebrentur, » subaudi nunc interim, « stellae, » id est hypocritae, « caligine, » id est malitia « ejus, » videlicet ut tales foris appareant, quales apud semetipsos intus latent. « Exspectet lucem. » Hoc ad corpus ejus referendum est, id est ad eosdem hypocritas, vel ad omnes qui fidem, quam nomine tenus tenent, operibus destruunt. « Exspectet, » inquam, corpus ejus « lucem. » id est Christum, juxta illud: Tollatur impius ne videat gloriam Domini, « nec ortum, » subaudi, videat, « surgentis aurorae, » id est exordium in judicio clarescentis Ecclesiae, quia in judicio quasi aurora, in regno autem erit quasi dies plena. Quod tamen in Judaea, quae de hoc eodem est corpore, et dicitur Synagoga Satanae, jam impletum est in eo quod lucem, id est Christum venturum exspectavit, et praesentem videre noluit.
 
 
-[0977D] {#pl.168.0977d}
+[977D] {#pl.168.977d}
 VERS. 10.-- « Quia non conclusit. » Ad ipsum caput revertitur, causasque tantarum maledictionum reddens, « quia non conclusit, » ait, id est conclusa esse non permisit, « ostia ventris, » scilicet paradisi, « qui portavit me, » id est concepit genus humanum in plasmatione Adam et Evae. « Non conclusit, » inquam, sed potius ut ad ejiciendum hominem aperiretur, in corde ejusdem hominis coelestia mandata dissolvit. « Nec abstulit mala ab oculis meis, » id est irrogavit. Nam quasi auferret, si quiesceret, et quasi clauderet, si ab irruptione cessaret. Sic de latronibus loquimur, qui captis suis donant vitam si non abstulerint. MORALITER. Beatus Job mortalitatis lapsum per prospera et adversa variantem cum despectabilem cerneret, maledicendo declaravit dicens: « Pereat dies, » id est prosperitas vel delectatio peccati, « in qua natus, » id est in opus peccati traductus sum, « et nox » id est adversitas vel caecitas mentis, « in qua, » id est cujus occasione, « dictum est: Conceptus est homo, » id est ad consensum peccati perductus est infirmus. « Homo » enim aliquando pro infirmitate ponitur, sicut scriptum est: « Maledictus qui spem ponit in homine (Jer. VII) . » -- « Dies illa, » id est eadem delectatio, « vertatur in tenebras, » id est in ipso sui exordio cognoscatur, 434 ad quem finem perditionis rapiat, et cum blandiri culpa inchoat, finem quoque, id est poenam subsequentem, mens sollicita praevideat. « Non requirat eum, » id est ignoscat, « Deus desuper, » subaudit veniens in judicio, « et non illustretur lumine, » id est tunc in conspectu omnium non publicetur. « Obscurent eum, » scilicet diem, « tenebrae, » id est misericorditer occupent inscrutabilia judicia Dei; « tenebrae, inquam, et umbrae mortis, » id est mors carnis Christi, quae ideo dicitur umbra mortis, quia comparatione verae mortis, quae est animae, qua nos mortui eramus, umbra tantum, id est quaedam similitudo mortis existit. Unam enim et simplam tantum mortem, scilicet carnis misericorditer accepit, et duplam nostram, id est carnis et animae, mortem subegit. Idem ipse quoque significare voluit, cum uno tantum die, sed noctibus duabus in sepulcro jacuit. Bene ergo dicitur, « et umbra mortis. » -- « Occupet eum, » id est digno moerore, perturbet « caligo, » id est poenitentiae afflictio, « et involvatur amaritudine, » id est cruciatu vel fletu ejusdem poenitentiae. « Noctem illam, » noctem scilicet supradictam, « tenebrosus turbo, » id est spiritus moerore concitatus possideat vel conterat juxta quod scriptum est- « In spiritu vehementi conteres naves Tharsis (Psal. XLVII) , » id est spiritu poenitentiae confundes explorationem gaudii. Hoc enim interpretatur Tharsis. « Non computetur, » id est et hoc modo fiat, ut « non computetur in diebus anni, » videlicet completo vitae praesentis tempore, quod significatur per annum, quando computabuntur hujus anni dies, id est praesentis vitae virtutes, « non computetur » illa nox peccati « in diebus anni, » id est in virtutibus, quas, si in illis computetur, obscurabit, « nec numeretur in mensibus, » id est in multiplicibus factis virtutum, quae facta ex virtutibus, sicut menses peraguntur ex multiplicatis diebus. Ac si aperte dicat: Quando bona computabis, Deus, ut remuneres, non etiam mala quae commissa sunt, contra requiras. « Sit nox illa, » subaudi culpa, « solitaria, » id est nulla defensione geminata, quomodo geminavit Adam in eo quod ait: « Mulier quam dedisti mihi sociam, ipsa mihi dedit, et comedi (Gen. III) . » -- « Solitaria, » inquam, « sit, nec laude digna, » id est nulla adulatione fota, sicut fit « quando laudatur peccator in desideriis animae suae (Psal. X) . » Qui vero culpam suam veraciter insequitur, designatur, cum subditur: « Maledicant ei, id est poenitendo feriant eam, subaudi culpam, illi « qui maledicunt diei, » id est qui despicientes calcant mundana, lucem prosperitatis videlicet, quia tales veri sunt poenitentes. « Qui parati sunt suscitare Leviathan, » id est qui vera conversione sua malitiam contra se diaboli invidentis inflammant, videlicet ita ut quasi excitatus tentationum jacula intorquendo confodere appetat cor sibi repugnantis, quod dudum quieto jure possidebat. Quod quia culpae ejusdem meritum exigit, ut quandiu hic vivitur, nemo quamlibet sanctus ad plenam contemplari queat lucem divinitatis, per concessionem justitia subdit: « Obscurentur stellae caligine ejus, » id est hi qui magnis virtutibus jam splendent, invisa tamen claritate adhuc noctis ejusdem reliquias patiantur. Quod haec eadem nox, id est ejusdem culpae conscientia « exspectet, » id est desideret, « lucem, » subaudi aeternam, et guandiu hic vivitur « non videat, » videlicet sicuti est, « nec ortum surgentis aurorae, » id est novam nativitatem resurrectionis futurae. « Quia non conclusit, » id est aperuit, sicut superius dictum est, « ostia ventris qui portavit me, id est desideria concupiscentiae carnalis, quae pervertit me, « et non abstulit mala, » scilicet corruptionis, « ab oculis meis, » id est irrogavit et experiri fecit. Hactenus in ipsam noctem, id est diabolum peccati auctorem invectus est, nunc in seipsum invehitur in persona generis humani, videlicet quia verus poenitens, non sic accusare debet deceptorem diabolum, ut excuset seipsum, cum scriptum sit: « Justus in principio accusator est sui (Prov. XVIII) . »
 
 
-[0979C] {#pl.168.0979c}
+[979C] {#pl.168.979c}
 VERS. 11.-- « Quare, inquit, non in vulva mortuus sum? » etc. Quia quatuor modis peccatum perpetratur in corde, videlicet suggestione, delectatione, consensu et defensione: quod item quatuor modis consummatur in opere, scilicet quia prius culpa latens agitur, postmodum impudenter aperitur, dehinc in consuetudinem ducitur, ad extremum obstinatione desperationis enutritur, ipsos eosdem modos vel perfectus tali conquestione insequitur: « Quare non in vulva, » id est in prima serpentis suggestione, « mortuus sum, » id est quae me mors sequeretur agnovi. « Egressus ex utero, » id est ab interiori suggestione ad exteriorem delectationem « non statim perii, » id est interius perire me non intellexi.
 
 
-[0979D] {#pl.168.0979d}
+[979D] {#pl.168.979d}
 VERS. 12.-- « Cur exceptus genibus, » id est cur delectationi adminiculatus est consensus? « Cur lactatus uberibus? » id est cur excusatione blanditus sum mihi dicendo: « Mulier quam dedisti mihi sociam, ipsa dedit mihi, et comedi (Gen. III) . »
 VERS. 13, 14.-- « Cur, » inquam, sic et sic feci? « Nunc enim, » id est si enim non fecissem, « nunc dormiens, » id est nullam contentionem carnis patiens nullumque habens tumultuantis infirmitatis certamen, « silerem et somno meo, » id est profunda pace et securitate, « requiescerem, » videlicet sine morte carnis tandem ad aeternae patriae ductus requiem. « Requiescerem, inquam, cum regibus, » id est cum summis angelicae potestatis dignitatibus. Qui bene reges dicuntur, juxta illud: Princeps Persarum restitit mihi (Dan. X) , « et consulibus terrae, » videlicet cum eisdem spiritibus. Qui adeo bene consules vocantur, quia nos in ipsis voluntatem Conditoris nuntiantibus consultum ab angustia nostrae tribulationis invenimus. Vel ita: « Cum regibus, » id est cum venturis Ecclesiae Christi rectoribus, quia videlicet quo nunc post passionem Christi homo Redemptus ascendit, illuc profecto si non peccasset, etiam sine redemptione pertingeret, Qui praedicatores bene reges et consules terrae vocantur: reges, quia semetipsos regunt; consules, quia peccatoribus exstinctis, vitae consultum praebent.
 
 
-[0980B] {#pl.168.0980b}
+[980B] {#pl.168.980b}
 VERS. 15.-- « Qui aedificant sibi, » scilicet fugiendo curarum saecularium frequentiam, « solitudinem, » id est vitam tranquillam. « Qui » hoc modo « possident aurum, » id est sapienter vivunt, sapientiam vocavit aurum de qua Salomon: « Thesaurus, inquit, desiderabilis et oleum in habitaculo justi, requiescit in ore sapientis (Prov. XXI) . »
 VERS. 16.-- « Et replent domos suas, » id est ornant conscientias suas, « argento, » id est eloquiis divinis. Nam « eloquia Domini eloquia casta, argentum igne examinatum (Psal. XI) . » Cum talibus, inquam, requiescerem. « Aut sicut abortivum absconditum, » id est sicut electi, qui ante tempus redemptionis, imo ante legem datam exorti, tamen seipsos mortificare naturali lege curaverunt, et ideo dicuntur abortivum, et quasi praeter paucos, de quibus Moses scripsit: « Occultata est nobis multitudo illorum, » ideo cum dixisset « abortivum » addidit, « absconditum. » -- « Sicut abortivum, » inquam, « vel sicut qui concepti, » scilicet, per admonitionem acceptae legis, « non viderunt lucem, » id est non pervenerunt ad Christi Incarnationem. De quibus ipse: « Multi, inquit, prophetae et justi cupierunt, desideraverunt videre quae vos videtis et non viderunt (Luc. X) . »
 
 
-[0980C] {#pl.168.0980c}
+[980C] {#pl.168.980c}
 VERS. 17.-- « Ibi, » id est in hac luce, quae electorum omnium locus est, « impii, » scilicet gentiles populi, « cessaverunt a tumultu, » id est requiem suis invenerunt animabus, videlicet in adventu ejus conversi quem diu praestolati sunt patres in lege positi, « et ibi 435 requieverunt, » videlicet, quia suave jugum ejus super se tulerunt, « fessi robore, » id est deficientes ab illa qua in terrenis fortes erant, inutili fortitudine.
 
 
-[0980D] {#pl.168.0980d}
+[980D] {#pl.168.980d}
 VERS. 18.-- « Fessi, » inquam, salubri defectione, « et quondam vincti, » id est, qui antequam ad illam lucem pervenirent, fuerant vincti, videlicet, molestia suae corruptionis, pariter, subaudi requieverunt, « sine molestia, » scilicet corruptelae animam aggravantis. Quare? Propter hoc quod sequitur: « Non exaudierunt vocem exactoris, » id est, tentati in praesenti vita, audierunt quidem vocem exactoris, id est diaboli, qui inde exactor dicitur, quia homini in paradiso pecuniam, peccata, commodavit, et hanc iniquitate crescente quotidie cum usuris exigit. « Audierunt, » quidem, inquam, sed non exaudierunt, quia consentire contempserunt.
 
 
-[0981A] {#pl.168.0981a}
+[981A] {#pl.168.981a}
 VERS. 19.-- « Parvus et magnus ibi sunt, » id est, ibi, in illa luce, differentia est meritorum, juxta illud: « In domo Patris mei mansiones multae sunt (Joan. XIV) . » -- « Parvus, » inquam, « et magnus, » videlicet quia secundum merita illic in retributionem, alius alium transcendit, « et servus, » id est, qui fuerat servus peccati, ibi est liber a domino suo, videlicet ab eodem peccato liber, inquam, quia transacti nullam omnino patietur confusionem peccati.
 VERS. 20.-- « Quare data est misero lux? » Supra dixerat, « quare non in vulva mortuus sum, » et deinceps contemplando supernam requiem, quam peccando perdidit homo, tandem et hoc dixit: « Parvus et magnus ibi sunt, et servus liber a domino suo. » Nunc perpendens quod praesentis mundi prosperitas vel honor homini miseriae sit augmentum potius quam solatium; furtive namque blanditur, et fallit eum, ne peregrinum se esse sentiat, aut quid perdiderit recogitet. Hoc, inquam, perpendens ait: « Quare data est misero lux? » id est, quare hi, qui in hac peregrinatione miseros se agnoscunt, claritatem transitoriae prosperitatis accipiunt? « Et vita » subaudi quare data est, id est, quare gloria temporalis arridet « his, qui in amaritudine animae sunt, » videlicet pro eo quod longe huc a facie conditoris projecti sunt.
 
 
-[0981C] {#pl.168.0981c}
+[981C] {#pl.168.981c}
 VERS. 21.-- « Qui exspectant mortem, » id est, desiderant plenissimam in se perfici ab omni vita gloriae temporalis mortificationem. « Et non venit, » videlicet, quia saepe occultis Dei judiciis, vel praeesse in regimine compelluntur, vel injunctis occupari honoribus. « Exspectant, » inquam, « mortem, quasi effodientes thesaurum, » id est, ad modum eorum, qui effodientes thesaurum tunc enixius in effossione laborant, cum se thesauro abscondito appropinquare existimant, ipsi quoque, quanto fiunt viciniores ad finem, tanto se in opere ardentiores exhibent.
 VERS. 22.-- « Gaudentque vehementer cum invenerint sepulcrum, » id est divinae contemplationis secretum, in quo sic anima a terrenis tumultibus, sicut in sepulcro corpus absconditur.
 
 
-[0981D] {#pl.168.0981d}
+[981D] {#pl.168.981d}
 VERS. 23.-- « Viro, » subaudi quare data est lux, « cujus abscondita est via, » id est qui sollicite cogitans ignorat ad quem finem perventura sit sua qualiscunque vita, vel, utrum Deo placeat, etiamsi videatur bona. « Et circumdedit eum Deus tenebris, » id est ignorantia, videlicet quia lucem suae visionis nobis auferendo, « posuit tenebras latibulum suum (Psal. XVII) . »
 VERS. 24.-- « Antequam comedam suspiro, » videlicet tenebris circumdatus, ut praedictum est, « antequam comedam, » id est, supernae lucis contemplationibus pascar, « suspiro, » id est, gemitu afficior, et sic, cum per gemitum acquisiero, vix tandem contemplatione reficior. Nisi enim suspirem, non comedo, juxta illud: « Fuerunt mihi lacrymae meae panes (Psal. XLI) . » -- « Suspiro, » inquam, « et tanquam inundantes aquae, » id est, multiplicibus fluminibus intumescentes, « sic rugitus meus, » videlicet dum occultam sententiam Dei trepido, pervenire ad Deum confidens, sed ne non perveniam metuens, praeterita deflens, et futura pertimescens.
 
 
-[0982A] {#pl.168.0982a}
+[982A] {#pl.168.982a}
 VERS. 25.-- « Quia timor quem timebam, » scilicet ne desererer, « evenit mihi, et quod verebar, » scilicet ne potestatem irae tuae incurrerem, « accidit. » Quam ob causam hoc accidit?
 VERS. 26.-- « Nonne dissimulavi? » Id est, nonne me potestate caeteros praeire conspiciens, quasi haec nescirem, ita humiliter de me in corde meo sensi? « Nonne silui, » subaudi ore? « Nonne quievi, » subaudi in opere? Videlicet quia per haec tria, scilicet in corde, in ore, in opere, animus effrenatur, cum mundi hujus prosperitate sublevatur. « Et venit super me indignatio, » subaudi cum sic bene egerim. Unde quisque consideret quae peccantes supplicia maneant, si etiam justos hic tam valida flagella castigant. Amici beati Job in hoc, ut superius dictum est, haereticorum speciem tenent, quod quaedam valde recte sentiunt, sed inter haec ad perversa dilabuntur, quae jam subtiliter pensanda sunt. Ubi duas partes, videlicet accusationis et defensionis, in auditorio totius Ecclesiae Christi compugnantes audis, videlicet hinc amicis accusantibus, hinc beato Job seipsum ab illorum accusationibus defendente. Idcirco nunc locus admonet, ut utriusque partis intentiones manifestius discernantur. Quid ergo intendunt accusantes? Videlicet in conjecturali constitutione causam ejus ponentes, multa pro argumentis conferunt, quorum omnium haec summa est, ac si hoc modo proponant. Palam ostendimus quod Deus aequo judicio percusserit Job; ac deinde rationem inferant, nam secundum quantitatem flagelli, quo durius feritur quam homines caeteri, quantitas quoque in eo est peccati, quo gravius quam caeteri homines Deum offendit. Hanc intentionem depellere vel infirmare nitens, ipse defensor suus beatus Job multa econtra et ipse reddit, quorum haec summa intentio est, ac si ipse hoc modo proponat: Intelligat hoc universa quae ab initio usque ad finem saeculi peregrinatur in hoc mundo, Ecclesia Dei, quod non aequo juxta sensum vestrum, judicio Deus me afflixerit; ac deinde rationem subjiciat. Nam non secundum quantitatem flagelli, quo durius ferior quam homines caeteri, quantitas quoque in me est peccati, quo gravius offenderim Deum quam homines caeteri. Et hanc rationem confirmat, ubi inter caetera ait: « Non enim reprehendit me cor meum in omni vita mea. » Sed jam intentione praemissa, disputatio ipsa hoc modo intensa sic incipit:
 
 
-[0982D] {#pl.168.0982d}
+[982D] {#pl.168.982d}
 CAP. IV,
 VERS. 1, 2.-- « Respondens Eliphaz Themanites dixit: Si coeperimus loqui tibi, forsitan moleste accipies. » Hoc quoque haereticorum est, ut loqui molliter inchoent, et blanda proponendo aspera subinferant. « Si coeperimus, » inquit, « loqui, » id est, causas tibi ostendere tuae percussionis, « forsitan moleste, » id est impatienter, « accipies. » Sed, quanquam ita sit, « conceptum sermonem tenere quis possit [poterit]? » subaudi nullus. Hoc ex sui experimento colligit, quod desperate de omnibus sentit. Sed vitiosa ratio est quorumdam vitium commune facere omnium.
 
 
-[0983A] {#pl.168.0983a}
+[983A] {#pl.168.983a}
 VERS. 3.-- « Ecce, » inquit, « docuisti plurimos [multos], » etc. Ac si dicat: Ecce claret qualis vitae eras qui alios docebas. « Docuisti plurimos, » subaudi, dicens et non faciens, « et manus lassas, » id est, ab opere bono deficientes « roborasti, » subaudi tu ipse operans nihil. « Vacillantes, » id est, propositum firmum non tenentes, « confirmaverunt sermones tui, » id est admonitiones tuae, « et genua trementia, » subaudi arduum iter aggredi, « confortasti. »
 
 
-[0983B] {#pl.168.0983b}
+[983B] {#pl.168.983b}
 VERS. 5.-- « Nunc autem venit super te plaga et defecisti, » id est, sed nunc claret quam infirmus eras ipse, qui alios confortabas, in eo quod « veniente plaga super te defecisti, » in eo quod « tetigit te et conturbatus es, » subaudi statim.
 VERS. 6.-- « Ubi est timor tuus, fortitudo 436 tua, patientia tua, et perfectio viarum tuarum? » id est, ubi est hoc quod videbaris esse timoratus, et fortis, et patiens, et perfectus? Bene quatuor gradibus vitam ejus numerando distinxit. Nam in via Dei non audacia, sicut in via saeculi, sed timor fortitudinem gignit, idcirco post timorem recte, fortitudinem posuit. Et quia fortitudo non nisi in adversitate ostenditur, mox post fortitudinem patientia, et post patientiam viarum perfectio subinfertur, videlicet quia perfectio de patientia nascitur. Sed per hypocrisin virtutes illas eum habuisse criminatur cum subjungit:
 
 
-[0983C] {#pl.168.0983c}
+[983C] {#pl.168.983c}
 VERS. 7.-- « Recordare, obsecro, quis unquam innocens periit, aut quando recti deleti sunt? » Vitiosum argumentum dedit. Si enim nullus innocens periret, propheta non diceret: « Justus perit, et nemo [non] est qui recogitet (Isa. LVII) . »
 VERS. 8, 9.-- « Quin potius vidi eos qui operantur iniquitatem, qui seminant dolores, » scilicet perversa agendo, « et metunt eos, » videlicet inde temporaliter excrescendo, « flante Deo perisse. » Appellatione flatus anima adversionem Dei voluit exprimere, videlicet ad similitudinem nostri, qui cum irascimur, flatu furoris inflammamur. Nam sequitur exponens quid dixerit: « Et spiritu irae ejus esse consumptos. » Sed et hoc vitiosum est. Nam tales plerumque diu subsistere et felices esse permittuntur, et « in labore hominum non sunt, et cum hominibus non flagellantur (Psal. LXXII) . » Postquam quasi clementer admonuit, jam aperta increpatione subjungit:
 
 
-[0983D] {#pl.168.0983d}
+[983D] {#pl.168.983d}
 VERS. 10.-- « Rugitus leonis, » id est severitas tua, « et vox leaenae, » id est loquacitas conjugis tuae, « et dentes catulorum leonum contriti sunt, » id est edaces filii tui convivantes exstincti sunt. Quae cuncta rigidus Eliphaz quasi jure damnata denuntiat, et exsultationem dominationis sic ingeminat:
 
 
-[0984A] {#pl.168.0984a}
+[984A] {#pl.168.984a}
 VERS. 11.-- « Tigris periit, » id est, varietas tuae simulationis exstincta est. Tigris enim animal aspersum maculis, beatum Job nota varietatis hic designat. « Tigris, » inquam, « periit eo quod non haberet praedam, » id est, hypocrisis tua deficit, eo quod ablata est adulatio laudis. In Septuaginta non tigris, sed myrmicoleon scriptum est, quod Latine dicitur formicarum leo, vel certe formica et leo. Et recte. Nam volatilibus formica est, ipsis autem formicis leo. Ac si aperte dicat: Non injuste percussus es, quia contra erectos timidus, contra subditos audax fuisti. Typice autem leo diabolum, leaena civitatem diaboli Babyloniam, catuli leonum quoslibet reprobos malignorum spirituum sequaces designant. Ac si aperte haeretici dicant: Nos ideo nullis flagellis atterimur, quia diabolum et terrenam gloriam, omnesque reprobos vitae meritis superando calcamus. Tigris quoque vel myrmicoleon, id est, vetus adversarius, in nobis praedam non habet, quia nostris studiis victus jacet. Haec insultando dicta sunt. Deinde his quae dicturus est, reverentiam exigens, qui mos est haereticorum.
 
 
-[0984B] {#pl.168.0984b}
+[984B] {#pl.168.984b}
 VERS. 12.-- « Porro, » id est, longe aliter, « ad me dictum est verbum absconditum, » id est sanctum, profundum, non de communi scientia caeterorum. « Et quasi furtive, » id est, non per communis intellectus ostium, « suscepit auris mea, » id est intelligentia mea, « venas, » id est, intimum sensum « susurri, » id est clausae dictionis « ejus. » Et altiora dicere nitens ipse sibi testis fit, quia quae profert vera non sunt, subjungendo:
 
 
-[0984C] {#pl.168.0984c}
+[984C] {#pl.168.984c}
 VERS. 13, 14.-- « In horrore visionis nocturnae. » Sic namque dubie cernitur, quando solet sopor occupare homines, sed nobis, qui ad superna vigilamus multum inferiores. Et ne quasi vile despicias, pavor, scilicet mentis, tenuit me, et tremor, scilicet corporis.
 VERS. 15.-- « Et cum Spiritus, » scilicet divinus « me praesente, » id est, sensu meo pervidente, « transiret; » -- « transiret, » inquam, non staret, ne facile comprehendi potuisse putes quod visum est, « inhorruerunt pili carnis meae, » id est, adeo vera fuit visio ut corpus quoque divino palpitaret horrore. Et unde fuerit horror subjungit.
 
 
-[0984D] {#pl.168.0984d}
+[984D] {#pl.168.984d}
 VERS. 16.-- « Stetit quidam, » inquit, scilicet invisibilium, « cujus non agnoscebam vultum, » utpote qui non erat de coetu mortalium. « Stetit, » inquam, « imago, » scilicet hominis potius quam homo, « coram oculis meis, » et adhuc ne mortalem quempiam fuisse putes, « vocem » non crassi corporis sed « quasi aurae lenis, audivi. » Talis quidem haereticorum arrogantia est, ut de se jactitent haec vel his similia. Sed quia haec in sanctis viris in veritate fiunt, eadem dicta subtilius disserenda sunt. Verbum absconditum, tum electorum mentibus dicitur, cum potestas unigeniti Filii Dei, qui est Verbum, quod absconditum erat in principio, apud Deum (Joan. I) , per locutionem Spiritus sancti credentibus in corde manifestatur. « Et quasi furtive, » inquit, id est raptim et occulte « suscepit auris mea, » id est intelligentia mea, non tantum susurrum, id est locutionem ejus, subaudi spiritus, sed « venas susurri, » id est origines, causarum ejusdem locutionis, quae sunt timor, amor, et talia. Quanquam intelligi et aliter valeat. Scilicet quandiu « ex parte cognoscimus, et ex parte prophetamus (I Cor. XIII) , » ipsa aspiratio qua in mente docemur, nondum locutio, sed quasi susurrum, vel venae susurri recte dicitur. Et quia mens virtutem illius considerans repressa formidat, recte subditur: « In horrore visionis nocturnae, » id est in pavore contemplationis occultae, et ideo nocturnae, quia non constanter quod futurum est, sed dubie videmus, et ex parte. Quia vero mens ad alta contemplationis non rapitur, nisi prius a terrenis desideriis sopiatur, recte subjungitur: « Quando solet sopor occupare homines. » Tunc enim anima sentire meretur coelestia, quando veraciter dicit: « Ego dormio et cor meum vigilat (Cant. V) . » -- « Pavor, » inquit, « tenuit me et tremor, » id est, cuncta humanarum virium soliditas contremuit, « et omnia ossa mea, » id est acta fortia, « perterrita sunt, » id est, nullius momenti apud me reputata sunt. Et unde apprime fortem me credidi ante conspectum judicis, inde titubavi. « Et cum me praesente, » id est invisibilia cognoscente, « spiritus » scilicet Dei « transiret, » id est non solide, sed raptim se videri sineret, « inhorruerunt pili carnis meae, » id est, aufugerunt cogitationes superfluae. Ut tamen paulo latius speculationi inhaererem, « stetit quidam, » scilicet idem Spiritus Deus qui transibat. Ipse enim est qui transit, quia cognitus teneri non valet, ipse qui stet, quia videlicet in quantum cognoscitur, incommutabilis apparet. « Cujus non agnoscebam vultum, » videlicet a visibilibus, quibus assuetus grossescit animus, ad invisibilem Deum vix parum quid intuitum mentis erigere valens. « Stetit, » inquam, « quidam, » scilicet « imago coram oculis meis, » id est Filius Dei. Imago quippe Patris Filius est, et, ut ait Apostolus, « figura substantiae ejus (Hebr. I) . » -- « Et vocem quasi aurae lenis, » id est, cognitionem Spiritus sancti interius, « audivi. » -- « Aurae, » inquam, « lenis, » quia videlicet Spiritus sanctus lippientibus mentis nostrae oculis claritatem suam, quandiu in hac vita sumus, tenuiter ostendit. De hac aura leni ad Heliam dicitur: « Post commotionem ignis, » id est, post divinum terrorem poenitentiae, ignis amoris cor concremat conversi peccatoris, peccata sua erubescentis, quod significatur per hoc quod Helias « pallio vultum suum operuit: et post ignem sibilus aurae tenuis (III Reg. XIX) , » qui dicitur hic vox aurae lenis, id est, sensus brevis et subitus de incomprehensibili substantia aeternitatis. Jam qui vocem aurae lenis audivit dicat quid ex ipsa didicerit:
 
 
-[0985D] {#pl.168.0985d}
+[985D] {#pl.168.985d}
 VERS. 17.-- « Nunquid homo comparatione Dei justificabitur, » subaudi, non, videlicet hominis justitia justitiae Dei 437 comparata sic annullatur, quomodo lucerna in solis radio posita tenebratur. « Aut factore suo purior erit vir? » Subaudi, ut tu tibi videris, qui contra flagellum querelam parans justitiam accusas ferientis? Subaudi, non.
 
 
-[0986A] {#pl.168.0986a}
+[986A] {#pl.168.986a}
 VERS. 18.-- « Ecce qui, » subaudi, argumentum de majoribus. « Qui serviunt ei, » scilicet in coelestibus, « non sunt stabiles, » id est immutabiles, quod ab effectu probat subjungens, « et in angelis suis, » id est in apostatis spiritibus, « reperit pravitatem. » Sola quippe Divinitas immutabilis naturae est, semperque id quod est. Et angeli sancti, qui cadentibus apostatis mutabilitatis suae motum bonae voluntatis studio fixerunt, hoc in remunerationem acceperunt, ut ei qui semper idem est, vinculis amoris colligati, amplius mutari non possint. Illi, inquam, « non fuerunt stabiles. »
 
 
-[0986B] {#pl.168.0986b}
+[986B] {#pl.168.986b}
 VERS. 19.-- « Quanto magis hi, » scilicet spiritus humani, « qui habitant domos luteas, » id est corpora de luto facta, « qui terrenum habent fundamentum, » id est terrenam de qua facta sunt materiam « consumentur, » scilicet vitiis « velut a tinea, » subaudi, consumitur vestis? Ac si dicat: Sicut de veste tinea nascitur, et ipsam consumit sine sonitus sic peccata a te commissa consumpserunt te, dum nescis et dum videris justus. Aliter: In angelis reperitur pravitas, quia ipsi sacerdotes qui, ut Malachias ait, « angeli sunt Domini exercituum (Malach. II) , » sine peccato non sunt, « quanto magis hi qui habitant domos luteas, » id est qui carnales sequuntur voluptates, « qui terrenum habent fundamentum, » id est « qui terrenam vitam ducunt, » videlicet multo magis hi in peccatis sunt. Hoc est quod sequitur:
 
 
-[0986C] {#pl.168.0986c}
+[986C] {#pl.168.986c}
 VERS. 20.-- « De mane usque ad vesperam, » id est ab exordio vitae usque finem ejus « succiduntur [ al. succidentur], » id est iniquitatis ictibus vulnerantur.
 VERS. 21.-- « Qui autem reliqui, » id est despecti « fuerint, » videlicet quos praesens saeculum quasi minimos indignosque se derelinquit et abjicit, « auferentur, » id est erigentur « ex eis, » Paulo attestante, qui ait: « Non multi sapientes secundum carnem, non multi potentes (I Cor. I) , » etc. Quod bene in libro Regum, per puerum Aegyptium signatur, qui lassus in via ab Amalechitis derelictus est, et a David inventus, atque refectus eumdem David super convivantes Amalechitis perduxit (I Reg. XXX) . « Succidentur, » inquam, hi, quos supra dixi, hoc modo: « Morientur, et non in sapientia, » id est vitam simul et sapientiam perdent, et non intelligentes « peribunt, » scilicet « in aeternum. » Talibus similem B. Job Eliphaz aestimans cum irrisione subjungit.
 
 
-[0986D] {#pl.168.0986d}
+[986D] {#pl.168.986d}
 CAP. V,
 VERS. 9.-- « Voca ergo si est qui tibi respondeat » ac si aperte dicat: Quia tu talis es, quantumlibet afflictus clames, Deum respondentem, id est adjuvantem non habes. Post hanc irrisionem infert sententiam, veram quidem, sed in tantum virum injuste prolatam.
 
 
-[0987A] {#pl.168.0987a}
+[987A] {#pl.168.987a}
 VERS. 2.-- « Virum [ al. Vere] stultum interficit iracundia. » Ac si aperte diceretur: Ira per zelum sapientem turbat, te autem, qui stulte contra Deum murmuras, per vitium trucidat. « Et parvulum occidit invidia. » Invidere non possumus nisi his quos nobis in aliquo meliores putamus. Qui ergo livore occiditur, parvulus est, videlicet comparatione ejus contra quem livore mordetur. Sed contra B. Job falso hoc dicitur, quia miser factus non invidebat felicibus.
 Amici B. Job multa ex familiaritate ipsius mystica didicerunt. Unde eorum verbis etiam Paulus utitur, et haec in assertionis suae adjutorium assumens, prolata esse ex veritate testatur. Possunt ergo mystice Eliphaz verba pensari quibus ad B. Job loquitur dicens:
 
 
-[0987B] {#pl.168.0987b}
+[987B] {#pl.168.987b}
 VERS. 3.-- « Ego vidi stultum, » etc. « Vidi, » scilicet cum admiratione, « stultum, » videlicet Judaicum populum, qui ipsam incarnatam sprevit sapientiam, « firma radice, » id est constantem ad exstinguendam electorum vitam, « et maledixi pulchritudini ejus, » id est prosperitati ejus, « statim, » id est nihil haesitans. « Maledixi, » inquam, id est perditionis ejus judicio consensi, dicens:
 VERS. 4.-- « Longe fiant filii ejus, » id est omnes qui generati sunt praedicatione ejus, « a salute, » sabaudi aeterna. Quod sic erit. « Longe fient, et conterentur in porta, » id est in Christo, qui dicit: « Ego sum ostium (Joan. X) , » -- « et non erit qui eripiat [ al. eruat]. » Quod ita fiet. « Non enim est in alio aliquo salus (Act. IV) . »
 
 
-[0987C] {#pl.168.0987c}
+[987C] {#pl.168.987c}
 VERS. 5.-- « Cujus, » subaudi stulti, « messem, » id est scientiam legis litteralem, « famelicus comedet, » id est gentilis populus quondam a scientia Dei jejunus spiritualiter intelliget, « et ipsum, » subaudi Judaicum populum, comedere, id est intelligere nolentem « rapiet armatus, » scilicet diabolus qui in Evangelio dicitur fortis armatus, qui non inveniens requiem in gentibus conversis, dicit de hoc stulto, id est de Judaeis: « Revertar in domum meam unde exivi (Luc. XI) . » -- « Et bibent, » id est suaviter accipient « sitientes, » id est iidem gentiles, « divitias, » id est divina eloquia « ejus » quae bene appellat divitias: nam et alibi dicuntur « argentum igne examinatum (Psal. XI) . » Comedere et bibere hoc loco differunt, quia quaedam obscura, dum nonnisi interpretata intelligimus, quasi comedimus; illa autem quae facilia sunt, quasi non mansa bibimus, dum ita sumimus ut invenimus. Moraliter de eodem stulto. « Ego vidi stultum. » Inter stultum et insipientem haec distantia est quod insipiens dicitur qui nescit, stultus qui non cavet malum quod scit. « Vidi. inquit, stultum firma radice, » id est temporali fultum prosperitate, « et maledixi, » id est, damnationem futuram dixi « pulchritudini, » id est gloriae ejus, « statim. » Nota quod addidit, « statim, » id est non more quorumdam infirmorum haesitavi, quorum est illa vox: « Mei autem pene moti sunt pedes, quia zelavi super iniquos, pacem peccatorum videns (Psal. LXXII) . » Nonnunquam, more illorum qui tunc primum quando vident gloriosos morientes, dicunt: Ecce quam nihil est homo. Sed « statim, » id est in ipso cursu felicitatis « maledixi. » -- « Longe fiant filii ejus, » id est imitatores ejus, « a salute. » Quod sic erit, videlicet quia « conterentur in porta, » id est in die judicii qui exitus praesentis et introitus erit futuri saeculi. « Et non erit qui eripiat, » scilicet quia redemptio non erit ultra. « Cujus, » subaudi stulti « messem, » habet enim stultus messem, id est praedicationis facultatem et interdum etiam officium; hujus, inquam, « messem famelicus comedit, » videlicet quisquis scientiam non habens, tamen ad Deum sanctis anhelat desideriis, et juxta praeceptum Domini dicentis: « Quae dicunt facite, quae autem faciunt, facere nolite (Matth. XXIII) 4 , » a quocunque audiat discit quod audit, agit quod didicit, bonum. « Et ipsum rapiet armatus, » id est stultitia ejus et fraude sua tectus diabolus. « Et bibent, » id est utiliter audient, « sitientes, » id est hebetes quidem, sed amantes « divitias ejus, » id est eloquia ejus. Haec dicendo beatum Job stultitiae redarguit, cui et supra dixerat: « Ecce docuisti plurimos (Job IV) , » etc. Et quasi quaereres cur negligenti donum intelligentiae tribuitur, et studioso plerumque non datur, protinus subdit: « Nihil fit in terra sine causa, » videlicet quia et stultus ideo donum accipit, ut justius prematur, et studiosus tardius consequitur, ut de labore quaerendi amplius remuneretur. « Et de humo non, » subaudi, sed de dispensatione divina, « egredietur [ al. oritur] dolor, » videlicet vel tuus qui nunc est, vel stulti alicujus cum punitur.
 
 
-[0988C] {#pl.168.0988c}
+[988C] {#pl.168.988c}
 VERS. 7.-- « Homo, » id est carnalis, videlicet similis tui, « ad laborem nascitur, » quia videlicet in omnibus laborat. Si acquirit, curis torquetur; si perdit, subaudi, ut nunc tu perdidisti, dolore fatigatur; « et avis ad volatum, » id est ad gaudium, quia sicut Salomon ait: « Non contristabit justum quidquid ei acciderit (Prov. XII) . »
 VERS. 8.-- « Quamobrem 438 et ego deprecabor, » id est non ut tu murmurabo, sed « deprecabor Dominum, et ad Deum, » id est ad Dei placitum, « ponam eloquium meum. »
 
 
-[0988D] {#pl.168.0988d}
+[988D] {#pl.168.988d}
 VERS. 9.-- « Qui facit magna, » subaudi mutando prospera in adversa, « et inscrutabilia, » subaudi humanae rationi, « et mirabilia absque numero, » subaudi tam in terra quam in coelo. Et in hoc beatum Job percutit quasi superius de adversis suis quaestiones contra Deum proposuerit, dicendo: « Quare data est misero lux (Job. III) , » et caetera. Et de mirabilibus mystice aliquid tangit, dicendo:
 VERS. 10.-- « Qui dat pluviam, » id est supernae praedicationis gratiam, « super faciem terrae, » id est in cordibus hominum, « et irrigat aquis, » id est donis Spiritus sancti, « universa, » id est non solum Judaeam, sed omnem absque personarum acceptione hominem.
 
 
-[0989A] {#pl.168.0989a}
+[989A] {#pl.168.989a}
 VERS. 11.-- « Qui ponit humiles, » id est humiliter eisdem donis utentes, « in sublimi, » videlicet ut cum Christo judices sint, « et moerentes, » id est pro ipso prospera fugientes et adversa patientes, « erigit sospitate, » id est hilares facit de salutis aeternae certitudine.
 VERS. 12.-- « Qui dissipat cogitationes malignorum, » scilicet contra bonos insurgentium, « ne possint implere manus eorum quod coeperant, » id est ne quantum volunt nocere praevaleant.
 
 
-[0989B] {#pl.168.0989b}
+[989B] {#pl.168.989b}
 VERS. 13.-- « Qui comprehendit [ al. apprehendit] sapientes in astutia eorum, » vertendo scilicet in bonum hoc quod ipsi malevole agunt, sicut venditionem Joseph (Gen. XLV) , sicut intentionem Saul, quando petivit a David centum praeputia Philistinorum (I Reg. XVIII) . « Et consilia pravorum dissipat, » videlicet ut non secundum eorum intentionem quidlibet proveniat, sicut verbi gratia, consilium quod de occidendo Domino dedit Caiphas (Joan. XI) . Nunc quia persecutorum memoriam fecit, haec de eorum caecitate justo Dei judicio illata subjungit:
 VERS. 14.-- « Per diem incurrent tenebras, » id est in ipsa veritatis praesentia sua illos caecabit perfidia, « et quasi in nocte, » id est sicut in antiqui erroris caligine, « sic palpabunt, » id est offendentes ibunt « in meridie, » id est praesente sole justitiae. Quod Judaeis congruit dicentibus: « Quousque animam nostram tollis? si tu es Christus, dic nobis palam (Joan. X) . »
 
 
-[0989C] {#pl.168.0989c}
+[989C] {#pl.168.989c}
 VERS. 15.-- « Porro salvum faciet. » Ac si dicat: Ipsi in caecitate sua persequentur, sed ipse, scilicet Deus, salvum faciet de gladio oris eorum clamantium, et dicentium: « Crucifige, crucifige (Joan. XIX) , » -- « et de manu violenti, » id est gentilitatis, quae manibus illum crucifixit, « pauperem, » id est Christum, videlicet resuscitando eum.
 VERS. 16.-- « Et, » illo resuscitato, « erit egeno, » id est humili fidelium populo, « spes, » id est aeternae vitae vel resurrectionis fiducia. Et quia, cum venerit ut judicet, qui judicatus est, infideles obmutescent, bene subditur: « Iniquitas autem contrahet, » id est continebit, « os suum, » vel claudet, videlicet hactenus in contumelia Conditoris dilatatum. MORALITER. Nunc moraliter indaganda sunt qualiter a pravis generaliter fiant. Quia de bonorum actibus reprobi in extenso livoris sui aculeo torquentur, recte dicitur: « Per diem incurrent tenebras, » id est in luce bonorum operum clausis cordis oculis aliquid quod in electis accusare possint, quasi palpantes quaerent. Unde et subditur: « Et quasi in nocte, » id est in tenebroso livore, « sic palpabunt in meridie, » id est in plena boni operis luce. Quod bene signatum est in eo, quod Loth protegentibus angelis Sodomitae caecitate percussi sunt, et ostium domus ejus invenire non poterant (Gen. XIX) , videlicet quando lux bonorum lucet coram hominibus (Matth. V) , mali telo caecantur invidiae, nec possunt bonum in proximis agnoscere, nec rursus circumeuntes criminandi aditum queunt invenire. « Sic, inquam, palpabunt. Porro salvum faciet, » subaudi Deus, « de gladio oris eorum, » id est de detractione, vel persuasione linguae eorum, « et de manu violenti, » id est de adversitate elatae potestatis, « pauperem, » videlicet, quales beatificat Dominus, dicendo: « Beati pauperes spiritu (Matth. V) . » -- « Salvum, inquam, faciet pauperem, » id est humilem. Quod hoc modo fiet: quod « erit egeno spes, » ad cujus spei cum pervenerit fructum, fiet quod hic subditur: « Iniquitas autem contrahet os suum, » id est omnis elatus qui nunc derogat obmutescet. Nec idcirco Eliphaz contra beatum Job loquitur, quia talem illum fuisse, et ob hoc percussum suspicatur: unde et subdit:
 
 
-[0990B] {#pl.168.0990b}
+[990B] {#pl.168.990b}
 VERS. 17.-- « Beatus homo qui corripitur a Domino. « Nam non probari putabat illum, sed corripi. Et ut ad beatitudinem tibi quoque proficiat, « increpationem ergo, inquit, Domini ne reprobes. » Nam ea quae supra beatus Job dixerat, murmurando illum dixisse aestimabat. « Ne reprobes, » inquam.
 VERS. 18.-- « Quia ipse vulnerat, » scilicet carnem, « et medetur, » scilicet mentem; « percutit, » scilicet te nunc, et in futuro « manus ejus sanabunt, » scilicet ne pereas in perpetuum. Hoc est quod sequitur:
 
 
-[0990C] {#pl.168.0990c}
+[990C] {#pl.168.990c}
 VERS. 19.-- « In sex, » id est in cunctis « tribulationibus, » scilicet mundi, qui in sex diebus perfectus est (Gen. II) , et sex aetatibus volvitur, « liberavit te, » scilicet, a peccatis tuis in mente, tribulando in carne, « et in septima, » scilicet ubi depositis corporibus requiescunt animae. Septima namque die requievit Deus (Gen. II) : et ob hoc per hoc septima mundi aetas, qua nunc animae requiescunt, significatur. « In septima, » inquam, tribulatione, « non tanget te malum, » subaudi, quod tangit nunc ante resurrectionem animas reproborum. Et his modis omnibus liberabit te, subaudi, si increpationem ejus non reprobes.
 
 
-[0990D] {#pl.168.0990d}
+[990D] {#pl.168.990d}
 VERS. 20.-- « In fame, » scilicet verbi, « eruet te de morte, » id est « pane vitae et intellectus cibabit te (Eccli. XV) ; » -- « et in bello, » id est in tentatione, « de manu gladii, » id est ab opere peccati, subaudi, « eruet te. »
 VERS. 21.-- « A flagello linguae, » id est ab exprobratione illatae contumeliae, « absconderis, » videlicet ut non quaerens laudes, etiam non sentias contumelias detractionis. « Et non timebis calamitatem, » subaudi multiformis adversarii, « cum venerit, » id est cum te impugnaverit, videlicet quia paratus et munimine ejus septus eris.
 VERS. 22.-- « In vastitate, » scilicet reproborum, « et fame, » scilicet eorum qu tollentur ne manducent panem in regno Dei, « in vastitate, inquam, et fame illorum ridebis, » id est de tua securitate, et illorum interitu in aeterno convivio gaudebis. Ridebis, inquam, quia tunc impiis et perditis compatiendum vel miserendum non erit. « Et bestias terrae, » scilicet diabolum qui de terra facto homini bestialiter invidit tunc saevientem « non formidabis, » videlicet quia nunc ab ipsa blandiente non seduceris.
 
 
-[0991A] {#pl.168.0991a}
+[991A] {#pl.168.991a}
 VERS. 23.-- « Non formidabis, inquam, sed cum lapidibus regionum, » id est cum sanctis et electis Ecclesiarum, quae plures sunt pro diversitate duntaxat locorum, « pactum tuum, » id est cohabitatio tua erit. « Et bestiae terrae, » id est malignus spiritus, « pacificae erunt tibi, » id est pacem invenies eos fecisse tibi, videlicet in eo quod te impugnando ad amorem Dei nolentem impellunt. « Pacificae, inquam, » non pacatae, quia pacem nullo modo habent, sed sua impugnatione, nolentes, ut dictum est, ad desiderandam pacem impellunt. Vel ita: « Bestiae terrae, » id est motus carnis, « pacificae erunt tibi, » quia dum te tentando lacessunt, ad amorem quietis intimae tendere cogunt. Utroque modo idem efficitur, scilicet hoc quod sequitur.
 
 
-[0991B] {#pl.168.0991b}
+[991B] {#pl.168.991b}
 VERS. 24.-- « Et scies, » videlicet per praesentem inchoationem, « quod pacem, » scilicet plenam et perfectam in futuro, « habeat tabernaculum tuum, » id est habiturum sit corpus tuum, quod mens inhabitat. Pax enim a vitiis hic inchoatur, quae tunc plena erit, cum caro per resurrectionem immutata fuerit. Et quia nulla est castitas quam non commendat charitas, subjungitur: « Et visitans speciem tuam, » id est diligens proximum 439 tuum, « non peccabis, » videlicet, quia non facies alii quod tibi fieri non vis (Tob. IV, 16; Matth. VII, 10; Luc. VI, 31) . Recte proximus noster species nostra dicitur, quia in illo cernimus quid simus, aut quid fuimus, aut quales fieri possumus. Sed et juxta saeculares philosophos, unus homo et plures secundum speciem unus homo est.
 
 
-[0991C] {#pl.168.0991c}
+[991C] {#pl.168.991c}
 VERS. 25.-- « Et scies illud quoque, » scilicet hoc faciendo quod dictum est, « quoniam multiplex erit semen tuum, » id est prae numeratione multiplicabitur tibi praedicationis verbum, « et progenies tua, » id est imitatores tui, sicut herba terrae, id est innumerabiles, exsurgent, vel viriditatem omnium terrenorum contemnent. « Multiplex, » inquam, « erit semen tuum, » adeo quod
 
 
-[0991D] {#pl.168.0991d}
+[991D] {#pl.168.991d}
 VERS. 26.-- « Ingredieris in abundantia sepulcrum, » id est contemplationis secretum. Sepulcrum hic significat vitae contemplativae quietem, ad quam non nisi vitae activae exercitatus labore debet quisquam aspirare. Alioquin non in abundantia, sed in penuria, sepulcrum ingreditur, timendumque est illi quod in Exodo dicitur: « Bestia si tetigerit montem lapidabitur (Exod. XIX) , » videlicet, quia mens irrationabilibus desideriis subdita, si ad alta contemplationis erigitur, lapidibus, id est superni ponderis ictibus necatur. Sicut ergo Jacob quoque ante Rachel pulchram quidem, sed sterilem, accepit Liam, lippam quidem, sed plus patientem (Gen. XXIX) , ita si activam, quae operosior est, prius exerceas vitam, bene et ordinate ingredieris contemplativam. Vel ita: « Ingredieris in abundantia sepulcrum, » id est post congesta bona vitae praesentis opera, in secreta requie patriae coelestis absconderis: « sicut infertur acervus tritici, » subaudi, in horreum, « in tempore suo, » scilicet post pluvias et ventos, post solis aestum, post trituram et separationem palearum. Sic, inquam, post eloquia veritatis, quibus quasi pluviis fidelis quisque nunc pinguescit, post ventorum, id est tentationum concussionem, post solis, id est superni luminis illustrationem, recedens a societate carnalium, tanquam ab involutione palearum, infertur in supernae pacis horreum. Quod non haec juxta litteram dixerit ipse innuit, qui post cuncta subjungit:
 
 
-[0992B] {#pl.168.0992b}
+[992B] {#pl.168.992b}
 VERS. 27.-- « Ecce hoc quod [ al. ut] investigavimus ita est. » Quia nimirum quod investigatur non jacet ante faciem; unde patet quia in his verbis sensus subtilior excedit litterae superficiem. Sed post cuncta ad stultitiam jactantiae pervenit dicens: « quod auditum mente pertractas: » quia videlicet gravem suam ostendit imperitiam in eo quod vult docere meliorem.
 CAP. VI.
 Quaedam in verbis beati Job admista sunt, quae apud humana judicia patientiae limitem transire videantur. Sed internus Judex et ante probationem praetulit illum dicens: « Quod non sit similis ei super terram (Job I) , » et post probationem ejus amicos redarguit dicens: « Non estis locuti rectum coram me sicut servus meus Job (Job XLII) . » Recta ergo sunt, nec patientiam excedunt, nec de percussione murmurat: sed potius mortem, quae per peccatum introivit in mundum (Rom. V) , hoc modo.
 
 
-[0992C] {#pl.168.0992c}
+[992C] {#pl.168.992c}
 VERS. 2.-- « Utinam appenderentur, » etc. Non vane aut superflue quod nunquam futurum sit, optat, sed quod vere futurum est prophetat, et cum desiderio exspectat, voce humani generis dicens: « Utinam peccata mea, quibus iram, » id est mortem, « merui, et calamitas quam patior, » id est ipsa aeterna mors, non enim ait, et calamitas quam videtis, sed « quam patior, » id est pro qua suspiro « cunctis diebus quibus nunc milito (Job XIV) , » -- « peccata, » inquam, « et calamitas, quam pro peccatis patior, utinam appenderentur in statera, » id est in mediatore Dei et hominum homine Christo Jesu (I Tim. II) . Quem idcirco stateram appellat, quia in illo « misericordia et veritas obviaverunt sibi (Psal. XXIV) , » et positis peccatis nostris in lance veritatis vel, judicii, nostram econtra calamitatem, quam pro ipsis patimur, in lance misericordiae appendit, moxque misericordia pondus calamitatis nostrae non sustinens, stateram ipsam, id est Deum et hominem Christum usque ad mortem inclinavit, et judicii lancem tanto impetu sustulit, ut peccata nostra decuteret, et, juxta prophetam, in profundum maris projiceret (Mich. VII) . Et hoc est, quod dicit:
 
 
-[0993A] {#pl.168.0993a}
+[993A] {#pl.168.993a}
 VERS. 3.-- « Quasi arena maris, » videlicet quae valde gravis est, « haec » scilicet calamitas, « gravior appareret. Unde, » scilicet, quia nondum hoc factum est, « verba mea dolore sunt plena, » videlicet,
 VERS. 4.-- « Quia sagittae Domini minae [in me], » id est sententiae damnationis, quas homini pro peccato intulit. « Quarum indignatio ebibit, » introrsum trahit exterioribus intentum « spiritum meum, » videlicet carnalem et elatum « et terrores Domini, » id est minae futuri judicii, « militant contra me, » id est ab inepta laetitia reprimunt me. Nunc ostendit oppositum, quod jure verba sua dolore sunt plena.
 
 
-[0993B] {#pl.168.0993b}
+[993B] {#pl.168.993b}
 VERS. 5.-- « Nunquid rugiet onager, » id est gentilis populus, qui quasi onager, id est agrestis asinus, nullis praeceptorum Dei vinculis, nullis disciplinae tenetur stabulis; « nunquid, » inquam, « rugiet, » id est jejunus, ut nunc, a verbo Dei gemet, « cum habuerit herbam, » id est cum praesentem supradictam Redemptoris acceperit gratiam? « Aut mugiet bos, » id est Judaicus populus, qui jugum legis consuevit trahere, « nunquid mugiet, » id est nunquid dicet, putas videbo? putas durabo? putas hic me inveniet illa nativitas? « Nunquid, » inquam, sic « mugiet, cum ante praesepe plenum steterit, » id est cum ille carnem suam comedendam, et sanguinem suum bibendum dederit pleno praesepi (AUGUST., in Purif. B. V.) , id est in sancto altari? Aut si quaeras cur non ante illud tempus gratiae gentilitas ad Deum converti voluerit per instructionem Veteris Testamenti.
 
 
-[0993C] {#pl.168.0993c}
+[993C] {#pl.168.993c}
 VERS. 6.-- « Nunquid, » ait, « poterit comedi insulsum, » id est nunquid poterit a gentilibus libenter accipi litterale Judaicae legis mandatum insulsum, verbi gratia, circumcisio carnis, et tale quid, « quod non est sale conditum, » id est vivificante Spiritu temperatum. « Aut gustare, » id est observare, « aliquis, » subaudi gentilium, « poterit, quod gustatum affert mortem, » id est per quod invalescens peccatum, sicut apostolus ait (Jac. I) , operatur mortem [Cum consummatum fuerit, generat mortem]: « Nam concupiscentiam nesciebam, » inquit, « nisi lex diceret: Non concupisces (Rom. VII) . » Non, inquam, tunc « mugiet onager, » sed dicet:
 
 
-[0993D] {#pl.168.0993d}
+[993D] {#pl.168.993d}
 VERS. 7.-- « Quae prius tangere nolebat anima mea, » videlicet illa Scripturae veteris sacramenta, « nunc prae angustia, » id est prae amoris vi, « cibi mei sunt. » Et « nunquid » tunc « mugiet bos? » Non, sed idem dicet: « Quae prius tangere nolebat anima mea, » id est gentiles, quos prius ut brutos et immundos despiciebam, et illud genus hominum, « quod gustatum, » id est mihi confoederatum, afferebat « mortem, » videlicet prohibente Deo, ne cum alienigenis foedus inirem, « nunc prae angustia, » id est prae filiorum Israel inopia, qui converti nolunt, « cibi mei sunt, » id est mihi per fidem concorporati sunt. Quando hoc bos, id est Synagoga, dixerit, habemus in Actibus apostolorum, dicentibus eisdem apostolis: « Quia vos indignos judicastis aeternae vitae, ecce convertimur ad gentes (Act. XIII) . » MORALITER. Moraliter haec ita accipi possunt, ut dicat fidelis anima, timore poenarum correpta: « Quia sagittae Domini minae sunt, » et caetera. Quae non mutantur a supradicto sensu. Sed quia « perfecta charitas foras mittit timorem (I Joan. IV) , » ut videre cupiat eum quem prius serviliter formidabat, apte subditur: « Nunquid rugiet onager, » etc. Hic onager illos signat qui in campo fidei constituti illius officii loris ligantur, bos vero illos quos suscepti officii vel ordinis jugum premit. Qui 440 nunc quasi rugiunt et mugiunt, cum a visione Dei, quem desiderant exclusi sunt. Sed « nunquid rugiet onager, » id est aliquid fidelis privatus, « cum habuerit herbam, » id est semper virentem ejusdem visionis Dei gloriam? « Aut mugiet bos, » id est aliquis sacri ordinis jugo pressus « cum ad praesepe plenum steterit, » id est cum ad plene videndum Deum admissus fuerit? Aut, si quaeras quare ante illud cessare a mugitu vel satiari non potest, quid interim comedet? « Nunquid poterit comedi insulsum, » id est nunquid illum delectare poterunt fabulationes, quas iniqui narraverunt (Psal. CXVIII) , aut aliquid tale, « quod non est sale, » id est divina sapientia, conditum? Aut si quaeras: Quare non festinat ut hinc effugiat per martyrium? Nunquid sua virtute poterit « aliquis gustare, » id est dicere vel facere pro veritate, « quod gustatum, » id est dictum vel factum, « affert mortem, » id est martyrium? Sed magis ac magis proficiens postmodum dicit quod sequitur: « Quae prius tangere nolebat anima mea, » id est amaritudines persecutionum, quas prius formidabam, « nunc prae angustia, » id est prae taedio peregrinationis meae, « cibi mei sunt, » id est delectabiles mihi sunt, in tantum ut desiderans dicam:
 
 
-[0994C] {#pl.168.0994c}
+[994C] {#pl.168.994c}
 VERS. 8.-- « Quis det ut veniat petitio mea? » Videlicet, quia peto ut de illis saturetur anima mea. « Et quod exspecto, » scilicet illud, propter quod has amaritudines desidero, « tribuat mihi Deus? » Videlicet, ubi sanctorum patientia remunerabitur. Hoc desiderium ipse exaudiat.
 
 
-[0994D] {#pl.168.0994d}
+[994D] {#pl.168.994d}
 VERS. 9.-- « Et qui coepit, » subaudi, conterere me, sicut videtis, « ipse me conterat, » videlicet, usque ad perfectam purgationem, ne quid remaneat in me rigidum, propter quod desertum me adversario ad contritionem tradat.
 VERS. 10.--Ipse, inquam, « solvat, » id est nulla recessione vel aversione ligatam habeat « manum suam, » nec dicat, Zelus meus recessit a te (Ezech. XVI) , « et succidat me, » subaudi, a statu elationis meae, id est humiliet me. « Et haec mihi sit consolatio, » id est in hoc scire me faciat, quod non sim suo dignus odio, « ut affligens me dolore non parcat, » videlicet, in praesenti. « Quem enim diligit Dominus corripit [castigat] (Hebr. XII) . » « Nec contradicam sermonibus Sancti, » id est non murmurabo de rationibus adversum me propositis: Sancti dico, ne me tumenti aut reprehendenti animo haec loqui arbitremini. Haec est petitio mea prae angustia supradicta.
 
 
-[0995A] {#pl.168.0995a}
+[995A] {#pl.168.995a}
 VERS. 11.-- « Quae est enim fortitudo mea, » id est quantam enim putatis esse cordis mei duritiam? Nunquid tantam, « ut sustineam, » id est non moleste feram peregrinationem meam? « Aut quis finis meus? » subaudi, nonne Deus, ad quem tendo toto cursu vitae hujus? « Quis, » inquam, id est qualis est, « hic finis meus? » Nunquid talis, tam levis, « ut patienter agam, » id est ut me nondum comprehendisse non doleam, vel patienter feram? Non. « Ista fortitudo, » id est duritia, « lapidum est, » id est insensibilinm hominum, qui saepe et supernos ictus accipiunt, et nulla tamen disciplinae percussione mollescunt. Sed:
 
 
-[0995B] {#pl.168.0995b}
+[995B] {#pl.168.995b}
 VERS. 12.-- « Nec fortitudo lapidum, » scilicet talium, « fortitudo mea, nec caro mea aenea est, » id est non sicut aes absque sensu sonitum reddit, sonat enim et non sentit, non, inquam, ita caro mea quae percussa est, vocem confessionis absque devotione cordis emittit. Ne autem arbitremini quod hanc teneritudinem cordis mihi arrogem,
 VERS. 13.-- « Ecce, » subaudi dico, « non est auxilium mihi in me. » Sed nec in alicujus hominis exhortatione quae aedificet me. Quod per hoc satis patet quia « Necessarii quoque mei recesserunt a me. » Quos nunquam tempore prosperitatis sibi per dilectionem adhaesisse comprobat, universali sententia subjungendo:
 
 
-[0995C] {#pl.168.0995c}
+[995C] {#pl.168.995c}
 VERS. 14.-- « Qui tollit ab amico suo misericordiam, » id est qui in adversis amico suo non est, neque compatitur, « timorem Domini derelinquit, » id est non habere se convincit: scilicet ejus timoris Domini partes sunt amor Dei et amor proximi. Non ergo in prosperitate me proximum vel amicum suum amaverunt, quem in adversis absque misericordia dereliquerunt. Consequitur quod mea dilexerunt, id est non propter me, sed propter mea mihi adhaeserunt. Et hoc est quod per simile ostendit.
 VERS. 15.-- « Fratres mei praeterierunt me, sicut torrens, qui raptim transit in convallibus, » id est sicut torrens inundat pastus aquis, quae decurrunt de montibus, et arescit eisdem aquis deficientibus, sic amici mei confluebant prosperis manentibus, nunc defluxerunt eisdem deficientibus. Nunc de talibus judicialem quoque profert sententiam.
 
 
-[0995D] {#pl.168.0995d}
+[995D] {#pl.168.995d}
 VERS. 16.-- « Qui timent pruinam, » id est qui abhorrent temporalem miseriam; pruina namque inferius congelascit, et ideo frigus significat terrenae adversitatis, qui, inquam, abhorrent pruinam ejus, quam in me vident, miseriae temporali, « irruet super eos nix, » id est gravius judicium de supernis. Nix enim de superioribus ruit, et ideo significat desuper venientem iram Dei.
 VERS. 17.-- « Tempore quo fuerint dissipati peribunt. » Permanet in metaphora. « Irruet, » inquit, « super eos nix, » et sicut nix ad horam nitet, et mox ut incaluerit liquescit, et perit, sic ipsi ad tempus nitidi, « tempore quo fuerint dissipati, » scilicet per separationem animae et corporis, « peribunt. » Et cum incaluerint [ut incaluerit], id est examine divino anxiati fuerint, « solventur, » scilicet sicut supradicta nix, « de loco suo, » id est de eo cui inhaeserant suae carnis oblectamento.
 
 
-[0996A] {#pl.168.0996a}
+[996A] {#pl.168.996a}
 VERS. 18.-- « Involutae sunt semitae gressuum eorum, » id est quia terrenorum amore nimio praepediuntur, etiamsi velint peccata effugere, in semetipsos relabuntur, et unum vitantes, in aliud, velut caeci, replicantur. Qui, quia sola quae transeunt cogitant, et de his quae secum permaneant, nihil curant, « ambulabunt, » inquit, « in vacuum, » videlicet nil secum praeter peccata portantes, « et peribunt. » Ab illorum imitatione compescens auditores suos, convertitur ad eos, et dicit:
 
 
-[0996B] {#pl.168.0996b}
+[996B] {#pl.168.996b}
 VERS. 19.-- « Considerate semitas Theman, » id est Austri. Theman enim interpretatur Auster, et significat nunc fluxam vivendi remissionem, quia tepidus ventus est. « Itinera Saba, » scilicet, « considerate. » Saba interpretatur rete. Ac si dicat: Considerate vitam eorum, ad quem finem deveniat, qui fluxe et remisse vivunt, et ideo peccatorum retibus involvuntur gressus eorum, ut supradictum est. « Et exspectate paulisper, » id est differte temporales hujus mundi delicias, ut inveniatis sempiternas.
 VERS. 20.-- « Confusi sunt, quia speravi. » -- « Exspectate, » inquam, « paulisper, » et videbitis quomodo gementes turbabuntur timore horribili, qui jam confusi sunt et erubescunt (Sap. V) , « quia speravi, » id est quia spem nequeunt extorquere mihi quam in Deo posui. « Venerunt quoque usque ad me, » id est non solum corporis vulnera viderunt, sed et mentis constantiam inter adversa deprehendendo nunc, in die autem judicii meam cum sancta Ecclesia gloriam conspiciendo, « venerunt » et venient « usque ad me, et pudore cooperti sunt, » nunc, quia, ut supradictum est, « speravi, » tunc autem et pudore cooperientur, cum a gloria, quam videbunt, fuerint repulsi. Haec sub persona Ecclesiae locutus est de his qui ab illa tempore tentationis recedunt (Luc. VIII) : nunc ex illorum numero amicos suos esse redarguit, dicens:
 
 
-[0996D] {#pl.168.0996d}
+[996D] {#pl.168.996d}
 VERS. 21.-- « Tunc [Nunc], » id est paulo ante, « venistis, » subaudi me consolari, et nunc [modo], id est tam cito, « videntes plagam meam timetis, » id est abhorretis, et cum horrore mei nunc primum tremendi judicii Dei recordamini, ac si dicat: Cur vobis tam cito gravis sum? Nunquid in aliquo vobis onerosus fui? Hoc est, quod subjungit:
 VERS. 22.-- « Nunquid dixi, Afferte mihi, 441 et de substantia vestra date [ al. donate] mihi, » videlicet quia pauper factus sum? hoc non dixi, quod vobis forsitan esset grave. Aut nunquid dixi:
 VERS. 23.-- « Liberate me de manu hostis, » id est de fortitudine vel percussione Satanae? « Et de manu robustorum, » id est de viribus malignorum spirituum « eruite me? » Nec hoc dixi, quod profecto vobis esset impossibile. Nunc concedendo dicit ironice:
 
 
-[0997A] {#pl.168.0997a}
+[997A] {#pl.168.997a}
 VERS. 24.-- « Docete me, et ego tacebo, » videlicet quia hoc vultis, ut vobis docentibus, id est reprehendentibus, « ego taceam, » scilicet veritatem conscientiae meae, « et si quid ignoravi, » id est ignoranter peccavi, « instruite, » id est corrigite « me. » Quam ironiam absque ullo tumore a se prolatam, manifeste innuit per hoc quod paulo inferius subjungit: « Super pupillum irruitis. » Ac si dicat: Hoc non est docere vel instruere, sed super me pupillum irruere. Qui in eo pupillus sum, quod totus mundus dereliquit me.
 Nunc eosdem et corripit humiliter et docet sapienter.
 
 
-[0997B] {#pl.168.0997b}
+[997B] {#pl.168.997b}
 VERS. 25.-- « Quare detraxistis, » scilicet in superiori sermone, quem sic finivit Eliphaz, « quod auditum mente pertracta (Job V) .--Quare, inquam, detraxistis sermonibus veritatis, » videlicet quos ego sic finivi, « et venit super me indignatio (Job III) , » -- « cum e vobis nullus sit, » subaudi, adeo simplicis oculi erga me, « qui possit arguere me, » subaudi, jure. Non enim debet arguere, nisi is qui irreprehensibiliter loquitur et ex charitate. Vos autem:
 VERS. 26, 27.-- « Ad increpandum tantum, » videlicet non etiam ad proficiendum « eloquia concinnatis, et in ventum, » id est absque pondere discretionis « verba profertis, et subvertere nitimini, » subaudi a spe sua, « amicum vestrum, » id est amantem vos etiam nunc, cum debitam subtrahitis benevolentiam. Sic videlicet sancta Ecclesia obtrectantium quoque haereticorum salutem amat.
 
 
-[0997C] {#pl.168.0997c}
+[997C] {#pl.168.997c}
 VERS. 28.-- « Verumtamen, » id est licet ego vos non amantes amem: « quae cogitastis [ al. coepistis] explete, » videlicet si non cessatis solo veritatis amore. « Explete, » inquam, scilicet ne putetis rationis conventum subterfugere. « Praebete aurem, » id est cordis benevolentiam, et illa purgante oculum intelligentiae: « videte an mentiar, » et hoc videntes, id est discernentes:
 VERS. 29.-- « Respondete, obsecro, » id est sensibus vestris consona dicite: « absque contentione, » videlicet quia fervor vel intentio contendendi facit haereticos, et omnes perversos, cum verum sentiant, mendacium loqui, quod est dicere verbum contra Spiritum sanctum. « Respondete, inquam, et loquentes id quod justum est judicate, » id est ab injusto discernite.
 
 
-[0997D] {#pl.168.0997d}
+[997D] {#pl.168.997d}
 VERS. 30.-- « Et » cum sic intenderitis, « non invenietis, » id est non confingetis, in lingua mea iniquitatem, » subaudi esse, « nec in faucibus meis stultitia personabit, » scilicet vestro quoque judicio. Abhinc incipiens et interloquentibus amicis prosequens omen, quod recte sentit, latius aperit.
 CAP. VII,
 VERS. 1.-- « Militia est vita hominis super terram. » Ac si dicat: Quid putatis, cur dixerim: « Pereat dies in qua natus sum (Job III) , » et caetera. Putatis quod de particulari die nativitatis meae dixerim, et non potius de universo humanae mortalitatis tempore, quae in maligno die posita est, et ut verius dicam, in nocte, id est in tenebrarum principe. De illo die dixi, ideo scilicet, quia in illo, id est propter illum, « vita hominis, » quae debuerat esse visio aeternae pacis, « militia est super terram. » -- « Et sicut dies mercenarii, » scilicet in labore et aestu praestolantis finem operis, ita « dies, » id est vita, « ejus, » subaudi hominis, videlicet qui ad hoc conditus est, ut non mercenarius esset, sed filius, civis; non peregrinus, non mendicus, sed dominus. Unde ego nunc doleo, videlicet quia:
 
 
-[0998A] {#pl.168.0998a}
+[998A] {#pl.168.998a}
 VERS. 2.-- « Sicut servus desiderat umbram, » sic in praesenti exsilio serviens in aestu afflictionis desidero umbram, id est refrigerium illius quietis, cujus plenitudinem primus homo perdidit: « et sicut mercenarius praestolatur finem operis, » videlicet a mercede vacuus antequam finiatur:
 
 
-[0998B] {#pl.168.0998b}
+[998B] {#pl.168.998b}
 VERS. 3.-- « Sic et ego habui, » id est transegi, « menses, » id est circuitus vitae mutabilis. Luna namque circumeundo, ac se permutando mensem perficit. « Menses, inquam, vacuos, » id est circuitus nondum remuneratos, et adhuc sui finis ignaros, videlicet quia quamvis fideliter militans non me comprehendisse arbitror (Philip. III) ; « et noctes laboriosas, » id est adversitates non solum inopia, sed et cruciatibus plenas « enumeravi mihi, » scilicet mercedem in spe computans mihi pro singulis. Satis perspicuum est qualiter haec dicta Ecclesiae congruant universaliter. Quae sequuntur, aperte in propria ejus patent persona, sed minus aperte, id est nonnisi per expositionem, haec intelligimus in sancta Ecclesia.
 
 
-[0998C] {#pl.168.0998c}
+[998C] {#pl.168.998c}
 VERS. 4.-- « Si dormiero, dicam: Quando consurgam? Et rursus evigilabo [ al. Et rursum exspectabo vesperam]. » In nocte quippe dies, inde vespera desideratur, quia nimirum dolor non permittit placere quae adsunt; « et replebor doloribus usque ad tenebras. » Et hoc in persona ejus clarum est, quia mens afflicti semper ad alia per exspectationem intendit. Sed et causa ejusdem doloris nota in eo, quam exprimit, dicendo:
 
 
-[0998D] {#pl.168.0998d}
+[998D] {#pl.168.998d}
 VERS. 5.-- « Induta est caro mea putredine » et caetera. Videlicet quia « a planta pedis usque ad verticem non erat in eo sanitas (Isa. I) . » Sed et haec in persona Ecclesiae, quam sua mutabilitas in hac peregrinatione fatigat, exponenda sunt. « Si dormiero, » id est si in contemplatione rapta fuero, ita sum mutabilis ut « dicam: Quando surgam, » id est, quando ad exteriora relaxabor: dicit enim palpando sibi nonnunquam etiam fortis animus: Non semper tenditur arcus. « Et rursum, » scilicet cum fuero remissa in exterioribus, « expectabo vesperam, » id est desiderabo contemplationis silentium, « et replebor doloribus usque ad tenebras, » id est donec praesens finiatur vita. Vel ita: « Si dormiero, » id est si in torpore otii fuero, exercitationem desiderans dico: « Quando consurgam? et rursus exspectabo vesperam, » id est et in quiete exercitium actionis, et in exercitatione, quaero otium quietis. Et hanc mutabilitatem mihi, scilicet Ecclesiae, causa haec maxime importat, quod « caro mea; » id est carnales, qui sunt membra mea, « induta sit putredine et sordibus pulveris, » id est per fidem quidem mundi, sed per operationem sunt immundi. Et haec causa, « quod cutis mea. » id est hi qui solis exterioribus intendunt, sicut cutis exterius in corpore tenditur. « aruit, » scilicet ab humore coelestium, « et contracta est, » scilicet diligendo praesentia, et non tendendo ad aeterna.
 
 
-[0999A] {#pl.168.0999a}
+[999A] {#pl.168.999a}
 VERS. 6.-- « Dies mei, » scilicet dies praesentis mortalitatis, « velocius transierunt, quam a texente tela succiditur. » Congrua valde similitudo. Nam, sicut tela infra supraque ligata, duobus lignis innectitur, sic vita praesens ortu et mortis occasu concluditur. Et sicut tela quanto inferius texta involvitur, tanto superius texenda deplicatur, et fit minus; sic vitae nostrae dies quo plures sunt praeteriti, eo pauciores sunt futuri. Sed « velocius, inquit, transierunt dies mei, » videlicet quia in texendo saepe mora fit, et laborantis manus otio figitur, sed nulla est in evolvendis mora diebus. « Et consumpti sunt absque ulla spe, id est praetereundo nil reliqui faciunt cur in illis debeam sperare. Nunc ad Deum a praedictis miseriis erigens oculos dicit:
 
 
-[0999B] {#pl.168.0999b}
+[999B] {#pl.168.999b}
 VERS. 7.-- « Memento » mei Deus, scilicet « quia » nisi memineris, « ventus est, » id est inanis, et perdita est « vita mea et non revertetur, » scilicet ad pristinam tui visionem, « oculus meus, » videlicet suasu serpentis tenebratus, cum ille diceret, « Aperientur oculi vestri (Gen. III) . » -- « Non, 442 inquam, revertetur ut videat bona. »
 
 
-[0999C] {#pl.168.0999c}
+[999C] {#pl.168.999c}
 VERS. 8.-- « Nec aspiciet me, » subaudi si non memineris mei, « visus hominis, » id est misericordia, scilicet Redemptoris. Non « aspiciet me, » dico, id est non visitabit me Verbi tui humanatio. Nam visitatio Filii Dei humanam formam assumentis, pulchre notatur hic per visum hominis. Vel ita: Memento mei, scilicet dum vivo, quia jam exutam carne animam, nequaquam visus hominis, id est gratia Redemptoris ad poenitentiam respicit. « Oculi tui in me, » id est districtio judicii tui, si non prius memineris, id est respexeris, stabit contra me, « et non subsistam, » id est ad perferendum judicium tuum non assurgam. Non subsistam, dico, sed,
 
 
-[0999D] {#pl.168.0999d}
+[999D] {#pl.168.999d}
 VERS. 9.-- « Sicut consumitur nubes et pertransit, » videlicet impulsa et calore solis dissipata ut evanescat, « sic qui descenderit ad inferos, » videlicet maligno spiritu abstractus, et calore solis, id est respectu superni judicii liquefactus, « non ascendet, » id est ad operationis usum non redibit.
 VERS. 10.-- « Nec revertetur ultra in domum suam, » id est in praesentem vitam, vel in corporis habitationem, vel ad Conditoris sui contemplationem, « neque cognoscet, » id est non requiret « eum amplius locus ejus, » id est conditor Deus, qui fugitivum subsequens, ut ita dixerim, ad retinendum quem amiserat hominem locus invenit.
 
@@ -3237,5 +3236,5 @@ VERS. 15.-- « Non sunt autem inventae mulieres speciosae sicut filiae Job in un
 VERS. 16.-- « Vixit autem Job centum quadraginta annis, » id est vivit Ecclesia post resurrectionem in perfectione aeternitatis, quae per hunc numerum recte signatur. Nam si quatuordecim per denirium ducimus, ad centesimum et quadragesimum numerum pervenimus. Quatuordecim autem ex decem et quatuor compositus perfectionem decalogi legis et Evangelii designat. Ecclesia ergo tam secundum legis decalogum quam secundum quatuor Evangelii libros usque ad perfectionis culmen extensa vivit in perpetuum. « Et vidit filios suos, » scilicet quos Deo acquisivit, « et filios filiorum suorum, » videlicet quos genuerunt successores apostolorum; « vidit, inquam, usque ad quartam generationem, » id est usque ad resurrectionem. Primum namque tempus ante legem, secundum sub lege, tertium sub gratia, quartum in resurrectione futura. Et quasi quarta generatione Ecclesia moritur, id est praesenti mundo penitus aufertur. Plena dicrum, id est plene remunerata mercede bonorum operum. Explicit iste liber Job feliciter. Amen.
 
 
-[168] {#pl.168.168}
+[168] {#pl.168.168.2}
 Hieron. in trad. Hebr. in Genes. De antiquitatibus. Ovid. in epistola Phyllis ad Demophoontem. « Omnia quaecunque dixerint vobis, servate et facite; secundum opera vero eorum nolite facere » D. Gregor. Moral lib. IX, cap. 11. Ibid. D. Gregor. Mor. lib. XIV, cap. 8.

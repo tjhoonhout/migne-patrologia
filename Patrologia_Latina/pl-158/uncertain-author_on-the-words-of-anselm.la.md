@@ -1,17 +1,17 @@
 ---
-id: pl.158.1044
-sigla: pl.158.on-the-words-of-anselm
+id: pl.158.1044.la
+work: pl.158.1044
 title: "On the Words of Anselm"
-work: "On the Words of Anselm"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158–1052B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1044.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # On the Words of Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Uncertain author  
 **Series**: PL 158  
 **Columns**: 158–1052B  
-
 [158] {#pl.158.158}
 De verbis Anselmi
 DE VERBIS VENERABILIS ANSELMI.(Edidit Marten. Ampl. Collect ., t. VI, p. 987, ex ms. codice reginae Sueciae.)

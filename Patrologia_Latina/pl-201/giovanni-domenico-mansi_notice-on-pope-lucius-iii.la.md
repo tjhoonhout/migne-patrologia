@@ -1,17 +1,17 @@
 ---
-id: pl.201.6648
-sigla: pl.201.notice-on-pope-lucius-iii
+id: pl.201.6648.la
+work: pl.201.6648
 title: "Notice on Pope Lucius III"
-work: "Notice on Pope Lucius III"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6648.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Notice on Pope Lucius III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 201  
 **Columns**: 201  
-
 [201] {#pl.201.201}
 Notitia
 NOTITIA.(MANSI, Concil., XXII, 473.)

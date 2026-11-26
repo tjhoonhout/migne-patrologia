@@ -1,17 +1,17 @@
 ---
-id: pl.089.3454
-sigla: pl.89.another-life-of-st-aldhelm
+id: pl.089.3454.la
+work: pl.089.3454
 title: "Another life of St. Aldhelm"
-work: "Another life of St. Aldhelm"
 creator: "John Capgrave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3454.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Another life of St. Aldhelm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: John Capgrave  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Alia vita S. Aldhelmi
 ALIA VITA S. ALDHELMI.E CAPGRAVII LEGENDIS NOVIS ANGLIAE.

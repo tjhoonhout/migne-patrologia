@@ -1,17 +1,17 @@
 ---
-id: pl.090.4469
-sigla: pl.90.argument-to-bedes-book-on-the-reckoning-of-time
+id: pl.090.4469.la
+work: pl.090.4469
 title: "Argument to Bede's book On the Reckoning of Time"
-work: "Argument to Bede's book On the Reckoning of Time"
 creator: "The Cologne Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4469.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Argument to Bede's book On the Reckoning of Time
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: The Cologne Editors  
 **Series**: PL 90  
 **Columns**: 90  
-
 [90] {#pl.90.90}
 Argumentum in librum Bedae De ratione temporum
 ARGUMENTUM IN LIBRUM VEN. BEDAE DE TEMPORUM RATIONE

@@ -1,17 +1,17 @@
 ---
-id: pl.048.4154
-sigla: pl.48.index-of-persons-and-things-in-the-latter-part
+id: pl.048.4154.la
+work: pl.048.4154
 title: "Index of Persons and Things in the Latter Part"
-work: "Index of Persons and Things in the Latter Part"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4154.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Index of Persons and Things in the Latter Part
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: The Editors  
 **Series**: PL 48  
 **Columns**: 48  
-
 [48] {#pl.48.48}
 Index personarum et rerum in posteriore parte
 INDEX PERSONARUM ET RERUM NOTABILIUM de quibus mentio fit in Posteriore parte operum Marii Mercatoris.
@@ -73,5 +72,5 @@ U Theodosius Magnus leges dedit adversus Eunomianos, 1123. Theodosii Junioris in
 V Unionis substantialis quis effectus, 1095. Unionis moralis effectus, ibid. Uniones tres nostri cum Christo in Eucharistiae participatione, 1163. Unum non potest fieri alterum, nisi quinque modis, 1099. Utilitas inquisitionis in haeresim Nestorii, 1089. Verbum ἐγένετο quomodo sit accipiendum, 937. Vox ὑπόστασις quomodo Latine reddita a Mercatore, 806. Vox, carnaliter natum, non insolita Patribus loquendi formula, 938. Verbum quomodo sit caro factum θεοπρεπῶς, 936. Verbum non est ab aeterno filius secundum Nestorium, 1135. Versuram solvere quid, 917. Vigilii papae in constituto num. 35 censura de Theodori fragmento, 1059. Virgo quomodo Deipara Nestorio, 1112. Virgo undeΘεοτόκος dicta Theodoreto, 972. Vitalis et Constantius laici Hispani consulunt Capreolum Carthaginensem de unione naturarum in Christo, 1070. Viri boni est zelo adversus haereticos incendi, 933. Vox Θεοφόρος veneni Nestoriani plenissima, 921.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 This index refers to the works of Marius Mercator between columns 699 and 1218 of this volume.

@@ -1,17 +1,17 @@
 ---
-id: pl.048.4155
-sigla: pl.48.index-of-persons-and-things-in-the-first-part
+id: pl.048.4155.la
+work: pl.048.4155
 title: "Index of persons and things in the first part"
-work: "Index of persons and things in the first part"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4155.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Index of persons and things in the first part
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: The Editors  
 **Series**: PL 48  
 **Columns**: 48  
-
 [48] {#pl.48.48}
 Index personarum et rerum in priore parte
 INDEX PERSONARUM ET RERUM NOTABILIUM, de quibus mentio fit in priore parte operum Marii Mercatoris.
@@ -80,5 +79,5 @@ V
 Z ibid. Episcopatum gessit annis 16, ibid. Theodoti obitus, 345. Theophilus Alexandrinus libellum offert per legatos Arcadio imperatori, 239. S. Thomae Aquinatis doctrina de peccato originali, 135, Timasius Pelagii discipulus ad fidem rectam conversus, 273. Tractare quid olim significabat, 392. Tractatores antiqui plures Pelagianis favere visi sunt, 652, 653. Tractatores primis temporibus qui dicerentur, 187. Tractoria unde dicta, 92. Tractoriarum genus multiplex, 90. Tractoriarum duplicis generis a summo pontifice datarum formulae, 92. Evocatoria, 91. Excusatoria, ibid. Procuratoria, ibid. Tractoriae ad majores sedes non missae, nisi ex concilio, 338. Traditio peccato originali explicando utilis, 135. Tribonianus cur nullam in codice mentionem facit legis ultimae de Judaeis et legis ultimae de haereticis, 414. Turbautius Juliani socius ad Ecclesiam redit, et quo tempore, 66. Turpilius comicus, 129. Universalis synodus quae dicta olim in Africa, 349. Urbanus Siccensis episcopus pugnat cum Pelagio de Augustini dicto, 552. Urbs primo vastata anno 409, die 24 Augusti, 67, 68. Urbe summoveri, quid, cum scribitur ad Praefectos, 392. Valentiniani III ortus, 369, 409. Sanctio adversus Pelagianos episcopos, 66, 94, 369. Placidiae tributa, 410. Constitutionis historia, 411. Et tempus, 283. Valentiniani III occisio, 298. Valentinus Valerius, 133. Valerianus Pelagianus ab interprete homiliarum Chrysostomi diversus, 303. Amicitia Cyrilli abutitur, 422. Valerius cubicularius imperatoris a Pelagianis corruptus, 179. Secundam Nestorii ad Coelestinum epistolam reddidit, ibid. Vandali in Africam trajiciunt, 117, 179, 547. Venerius Mediolanensis Origenem damnat, 237. Verolamii in Anglia synodus adversus Pelagianos, 371. Vidua ad quam Pelagius scripsit, an Demetriadis mater, 597. Vigilius papa Theodori Mopsuesteni libros legit, 217. Virtutum semina an homini naturaliter insita, 311. Visigothi Hispanias populati, 179. Volusianus P. U. Coelestio indulgens, 284. Inter catechumenos quando versatus, 407. Zosimus Innocentii successor, 283. Sedere coepit anno 417, 96, 338. Romae concilium cogit adversus Pelagium, 275. Non tantum privatum judicium, sed synodum vere habuit adversus Coelestium, 339. Quo tempore dederit litteras in causa Pelagianorum, 76. Urget Coelestium, 75. Conatur eum revocare ad sanam mentem, ibid. Excusat per litteras apud Africanos, ibid. Accusatur super Coelestii negotio, 79. Defenditur, ibid. Subscriptionem damnationi Pelagianorum omnibus primus mandavit, 527. A Juliano calumniam passus, 531. Zosimi litterae de Pelagio quando datae, 390. Priores de Coelestio quando datae, ibid. Decretalis simul et denuntiatoria, 91. Totam Pelagii et Coelestii causam complexa, 356, 433. Dogmata cum personis damnat, 433. Quid ipsius superest, 356, 357. Quando in Africam allata, 275. Ad totius orbis episcopos missa, 93, 292, 434. Quo in consessu Africae subscripta, 402. Tamquam fidei regula subscripta, 356. Ab omnibus episcopis et clericis, 397, 434, 528. Et a laicis saltem suspectis, 395. Tractoriae fructus, 357. Discrimen ab Innocentii I decreto, 435. Zosimi obitus, 140, 292, 528.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 This index refers to the works of Marius Mercator between columns 9 and 699 of this volume.

@@ -1,17 +1,17 @@
 ---
-id: pl.159.5205
-sigla: pl.159.disputation-on-the-christian-faith
+id: pl.159.5205.la
+work: pl.159.5205
 title: "Disputation on the Christian faith"
-work: "Disputation on the Christian faith"
 creator: "Gilbert Crispin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5205.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Disputation on the Christian faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Gilbert Crispin  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Disputatio de fide Christiana
 DISPUTATIO JUDAEI CUM CHRISTIANO DE FIDE CHRISTIANA, SCRIPTA A DOMNO GISLEBERTO ABBATE WESTMONASTERII.
@@ -132,5 +131,5 @@ Si unquam lex omne ita damnat sculptile, et nullo modo rei alicujus licet fieri 
 116 Reverendissimo ALEXANDRO, Dei gratia Lincolnensi episcopo, quidam fidei Christianae propugnator et servus, in spiritu Dei recta sapere, et de ejus semper consolatione gaudere. Quam plurimum litteris istis instructus, ait, non solum humanis, sed etiam divinis legibus eruditus, et personalis gratiae honore praeditus, mitto vobis disputatiunculam parvam vestro examinandam judicio, quam nuper cum quodam Judaeo confligens edidi. Quidam mihi cum cognitus esset Judaeus cujusdam negotii causa, tandem cogente amore frequenter illi suadebam quatenus Judaismo relicto Christianus efficeretur; cui etiam multimodas erroris sui vias veritatis luce monstraveram, et quod dicebam suae legis et nostrae testimoniis approbabam; sed cum obdurato corde in sua infidelitate persisteret, atque errorem suum ineptis quaestionibus et argumentationibus tueretur, tandem amicabili conventione convenimus, et disputandi gratia resedimus. Igitur rogaverunt me auditores ut hoc pro utilitate fidei litteris traderem, quibus libenter obediens pro capacitate ingenioli mei sub persona Judaei et Christiani disputantis apicibus adnotavi. In quo si quid bene dictum, Dei gratiae tribuatur; si quid otiosum et inutile, vestra prudentia noverit resecare, sive totum, sive partem, libentissime feram quidquid vobis placuerit facere. Ergo Judaeus ille plurimum sua lege peritus, nostrarum etiam litterarum non inscius sic incoepit.
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 Vict. non habet nomina haec interlocutorum, Judaeus, Christianus. Ms. Vict., erit Ms. Rem., et ne cui . . . animo recusemus. Ms. Vict., vicem pati. Mss. V. et R., causa fidei. Ms. S. Ger., Ms. Vict., distinctione omnino. Ms. Vict. S. Ger. omit. uncis inclusa. Ms. Vict., in terra. M Vict., semen. Ms. S. Ger., institutis. Ms. S. Ger., quaedam enim sacramenta. Ms. Rem., veritatis. Ms. Rem., observandum. Ms. Vict., ut damnemus. Ms. Rem. et S. Ger., vobis. Ms. R., si quid . . . peccati. Ms. Rem., intellexerimus. Ms. S. Ger. omit. Nam si. Ms. S. Ger., carnis. Ms. Vict., carne, et ipsius abstinentia tunc vobis necessaria erat. Ms. S. Ger., enumeravit. Ms. S. Ger., et V. omit. uncis inclusa. Ms. Rem., sic ergo. Ms. Vict. omit. quae. Ms. R. et S. Ger., et immunditia. Vulg.: Omne quod vobis apponitur manducate, nihil interrogantes propter conscientiam. Ms. S. Ger., prohibimur. Ms. S. Ger. omit. Universi. Ms. Vict., Christum. Ms. Vict. omit. uncis inclusa. Ms. Rem., etiam. Ms. S. Ger. omit. cui ergo. Ms. Vict., subditam sub quolibet. Ms. S. Ger. omit. vitae. Mss. Rem. et S. Germ., data, quae ab eis locis per totum orbem terrarum annuntiatur diffusa? sedete, inquit, in civitate, donec induamini virtute ex alto ( Luc. XXIV, 49); et inde ascensurus in coelum ait, euntes, etc. Ms. S. Ger., hoc enim est. Ms. Ger. omit. uncis inclusa. Ms. Rem., nomen Domini. Mss. Vict. et S. Ger., inferius. Mss. Vict. et S. Ger. approbatum. Mss. Rem. et S. Ger. omit uncis inclusa. Mss. V. et S. Ger., femina. Ms. Rem. omit. par. Mss. Rem. et S. Ger., quamvis itaque (enim) homo fuerit lapis probatus, angularis, pretiosus, et in eum credimus; quia, ut dixi, Christum Deum et hominem esse credimus. Quia et Deus est (unde consequitur: qui crediderit in eum, non confundetur ), credentes in eum, debito divinitatis cultu, non confundentur. Quod autem. Ms. Rem., alteratio. Ms. Vict. obumbratio. Ms. S. Germ. homo sit, etc. Ms. Rem., existat. Ms. Vict. et S. Germ., sacre. Ms. San. Ger. eo. Ms. Vict. omit. filium. Ms. Vict., nusquam id a propheta dictum accipitis. Ms. S. Ger. nunquid id a propheta, etc. Ms. Vict., iterum. Ms. Rem., annuente. Mss. Vict. et S. Ger., invocatione. Vulg., adversus. Vulg., tradidit. Vulg., dilecto. Ms. Rem. omit. uncis inclusa. Ms. S. Germ., divinitatis. Ms. Vict., omit. uncis inclusa. Ms. Vict., omit. uncis inclusa. Ms. Vict., omit. uncis inclusa. Ms. Rem., haec potentia est. Ms. Rem. sensu. Ms. Vict. hic deficit. Ms. Rem., diversa. Ms. Rem., conservatur. Ms. Rem., non exacto. Ms. Rem., opponentur. Ms. S. Ger., apponatur. Ms. S. Ger. omit. ex eo. Ms. S. Ger., gladius licet flammeus. Ms. S. Ger., Deo teste. Ms. S. Ger., captivum se fugisse. Ms. Rem., cui. Mss. Germ., subdidit. Ms. S. Ger., namque. Ms. Rem., non sua dando. Ms. Rem. omit. uncis inclusa. Ms. Rem. pristinae. Ms. Rem. omit. uncis inclusa. Ms. S. Germ, ei. Ms. S. Ger., ei. Ms. Rem., omnes. Ms. S. Ger., ante. Ms. S. Ger., omit. et. Ms. Rem., quia virgo clausa. Ms. Rem. virgo. Ms. S. Ger. deest est. Ms Rem., salva fide. Ms. Rem., itaque. Ms. Rem., verissima esse. Ms. Rem., Testamenti codices. Ms. S. Ger., est Dominus ad eum. Ms. Rem., sub. Ms. S. Ger., assensu contestantur. Ms. S. Ger., in manu. Ms. S. Ger., ego ipse. Ms. S. Ger., omit. uncis inclusa. Ms. S. Ger., orta est, hoc est natus ex femina. Ms. S. Ger., significat. Ms. Rem. omit. uncis inclusa. Ms. Rem., destinatos. M. S. Ger., unde in ipso. Ms. Rem., omit. uncis inclusa. Ms. S. Ger. omit. uncis inclusa. Ms. Rem., omit. uncis inclusa. Ms. Rem., locis. Ms. S. Ger., namque. Ms. S. Ger., credimus. Ms. Rem. omit. uncis inclusa. Ms. Rem., excludam. Ms. S. Germ., expectato. Haec epistola, ut liquet, est Gisleberti, et huic disputationi erat praemittenda; sicut in ms. Victor. ipsi praefigitur sub hoc titulo: Incipit altercatio cujusdam Christiani et Judaei de fide catholica.

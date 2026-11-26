@@ -1,17 +1,17 @@
 ---
-id: pl.040.954
-sigla: pl.40.on-charity
+id: pl.040.954.la
+work: pl.040.954
 title: "On Charity"
-work: "On Charity"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40–1226"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/954.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Charity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40–1226  
-
 [40] {#pl.40.40}
 De charitate
 TRACTATUS DE CHARITATE, SEU DE VERBIS PSALMI, TERRA DEDIT FRUCTUM SUUM. Vignierio, qui hoc fragmentum ex Divionensi codice eruit, imitatorem Augustini sapit, non Augustinum.

@@ -1,17 +1,17 @@
 ---
-id: pl.153.6299
-sigla: pl.153.statutes
+id: pl.153.6299.la
+work: pl.153.6299
 title: "Statutes"
-work: "Statutes"
 creator: "Lambert of Squillace"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153–1152A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6299.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Statutes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Lambert of Squillace  
 **Series**: PL 153  
 **Columns**: 153–1152A  
-
 [153] {#pl.153.153}
 Statuta
 MAGISTRI LAMBERTI STATUTA.(MABILL., ibid., tom. VI, app. p. 638.)

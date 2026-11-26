@@ -1,17 +1,17 @@
 ---
-id: pl.055.1251
-sigla: pl.55.index-to-the-second-part
+id: pl.055.1251.la
+work: pl.055.1251
 title: "Index to the second part"
-work: "Index to the second part"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1251.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # Index to the second part
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Uncertain author  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 Index ad posteriorem partem
 INDEX PRAECIPUARUM RERUM Quae in posteriore parte tomi continentur.
@@ -84,5 +83,5 @@ X
 Z Turbo legatione fungitur pro Manete, 50. Negat ad Manetem regredi, 52. Tamquam poenitens se sistit coram Archelao facto eidem confessione, 85. Nullam in se continet falsitatem, 91. Vindicatur a notis criticis Beausobrianis, ibid. et seqq. Turribii Asturicensis epistola de apocryphis scripturis ad S. Leonem, 115. Dictinii successor, 236. Ejus studium in disperdendis Priscillianistarum libris, 250. Scribit ad S. Leonem, et ejus scripta perierulit, ibid. Quandonam Asturgiam reversus, 251. Aliorum episcoporum studium excitat, 252. Nonnulla argumenta suppositionis proferuntur pro ejus scriptis, 253. Quid sentiendum de hujus epistola ad Idatium et Ceponium scripta, 254. Hujus epistolae scriptor saltem de oscitantia arguendus, ibid. Universalis traditio hanc epist. S. Leoni adjudicat, ibid. Ejus consultationes, 274. Unitas ecclesiastici corporis quemadmodum ex divina institutione servanda, 485. Urbium direptiones et excidia, 248. Urbs regia differt multum ab apostolica ecclesia, 513. Ursacii atque Valentis libellus poenitentialis, 422. Usserii opinio de Prospero Aquitano, 287. Valentinianus Manichaeos poenis plectendos decrevit, 164. Hujus novella contra eosdem Manichaeos, 274. Ejus epist. ad Theodosium, 399. Valentinum concilium, 218. Valeriani et Gallieni perseculio in Christianos, 10. Valerianus imp. Macriani dolo a Sapore captus, 95. Vandali foedere juncti Attalo, 249. Varia munera Christianis demandata ethnicorum impp. decretis, 104. Vegentini episcopi causa ad examen revocatur, 241. Velaminis significatio, 201. Vestium discretio a natura et lege praescripta, 207. Earumdem promiscua permutatio turpissimum vitium, ibid. Quando haec Romae et apud Gentiles obtinuerit, 206. Vestium mutatio quando licita, 288. Veterum catholicorum principum consuetudo novos Romanos praesules litteris salutandi, 181. Vetusta Romanarum provinciarum institutio, 106. Viator Manichaeus, 137. Victorinus Mallianensis subdiaconus Manichaeorum auditor, 138. In judicium vocatus ab Augustino, in exsilium pellitur, ibid. Victoris Aquitani canon paschalis, 531. Ejus judicium in controversia de Paschate, 532. Vigilii verba de esu carnium Lutheranos, Calvinistas, Centuriatores, aliosque sectarios perstringunt, 276. Argumenta contra hanc epist. adducta refelluntur, 278. Vox consessus pro concilio usurpata, 166. Vulgi agendi ratio et praeposterum judicium, 289. Xenaias tamquam Manichaeus habitus, 162. Nondum natus ante concilium generale Ephesinum, 183. Tamquam paganus accusatur, 184. Tamquam Manichaeus a Justino Seniore in exsilium pulsus, 185. Idem ab Anastasio CP. vocatus, 186, 189. An ejus scripta sint genuina, 187, 188. Zacagnii studium, 92. Idem laudatur, et quare, 99. Ejusdem judicium de Archelai disputatione, 101. Ejus lapsus ex codd. ortus, 102. Vindicatur a Beausobrianis censuris, cap. VI et VII et seqq. Zoarae improbitas et superstitiosa religio, 193.
 
 
-[55] {#pl.55.55}
+[55] {#pl.55.55.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

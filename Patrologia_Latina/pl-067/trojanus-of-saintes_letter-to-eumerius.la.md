@@ -1,17 +1,17 @@
 ---
-id: pl.067.8604
-sigla: pl.67.letter-to-eumerius
+id: pl.067.8604.la
+work: pl.067.8604
 title: "Letter to Eumerius"
-work: "Letter to Eumerius"
 creator: "Trojanus of Saintes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8604.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Letter to Eumerius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Trojanus of Saintes  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Epistola ad Eumerium
 EPISTOLA TROJANI AD EUMERIUM EPISCOPUM NAMNETENSEM. De puero qui an baptizatus esset nesciebat.

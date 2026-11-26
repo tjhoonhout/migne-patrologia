@@ -1,17 +1,17 @@
 ---
-id: pl.175.5976
-sigla: pl.175.critical-study
+id: pl.175.5976.la
+work: pl.175.5976
 title: "Critical Study"
-work: "Critical Study"
 creator: "Hugoninus, Flavianus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 175"
+authority-type: father
+edition: "PL 175"
 columns: "175"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5976.xml)"
 status: current
-anchors: "sigla.reference — {#pl.175.colN}"
+anchors: "migne-column — {#pl.175.colN}"
 ---
 
 # Critical Study
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.175.colN}"
 **Author**: Hugoninus, Flavianus  
 **Series**: PL 175  
 **Columns**: 175  
-
 [175] {#pl.175.175}
 Etude critique
 ETUDE CRITIQUE DES OEUVRES DE HUGUES DE SAINT-VICTOR, PAR L' ABBÉ HUGONIN, Licencié ès lettres de la Faculté de Paris, ancien élève de l' école ecclésiastique des Carmes.
@@ -361,5 +360,5 @@ Le traité De sacramentis est plus parfait. C' est bien l' oeuvre théologique l
 Le second livre traite: 1o de l' incarnation du Verbe; 2o de l' unité de l' Eglise qui est le corps de Jésus-Christ; 3o des ordres ecclésiastiques; 4o des ornements sacrés; 5o de la dédicace des églises; 6o du baptême; 7o de la confirmation; 8o de la sainte Eucharistie; 9o des petits sacrements, de minoribus sacramentis, ou des cérémonies pieuses établies par l' Eglise; 10o de la simonie; 11o du mariage; 12o des voeux; 13o des vertus et des vices; 14o du sacrement de pénitence; 15o de l' extrême-onction; 16o de la fin de l' homme; 17o de la fin du monde; 18o de l' état du monde futur. On voit par cette esquisse que le plan général de cet ouvrage présente un ensemble plus complet et mieux ordonné que celui de la Somme; il n' est cependant pas sans défaut. Ces deux ouvrages sont trop négligés; on y trouve des vues profondes et vraies sur la théologie.
 
 
-[175] {#pl.175.175}
+[175] {#pl.175.175.2}
 Les renvois entre parentèes indiquent la place de chaque ouvrage d' après le nouvel ordre suivi dans notre édition, où l' on a réuni les oeuvres authentiques sous la rubrique de Exegetica, Dogmatica et Mystica, et mis en appendices les écrits douteux ou étrangers à Hugues de Saint-Victor.[EDIT.] Dans notre édition, la première partie des Extraits allégoriques est placée dans l' Appendice aux oeuvres dogmatiques (t. III, col. 191) ; la deuxième, dans l' Appendice aux commentaires sur l' Ecriture (t. I, col. 633) ; la troisième dans l' Appendice aux oeuvres mystiques (t. III, col. 899) . Voyez t. I, col. 410. Livre III, « Quasi quoddam monstrum inter filios Dei sto, habitum monachi, non conversationem habens, in magna corona. » Appendice, tome VI. Cette interversion a dû être conservée dans notre édition, par suite de la division de Oeuvres de Hugues de Saint-Victor en Exegetica, Dogmatica et Mystyca. [EDIT.]

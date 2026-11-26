@@ -1,17 +1,17 @@
 ---
-id: pl.156.32
-sigla: pl.156.notes-on-the-relics-of-the-saints
+id: pl.156.32.la
+work: pl.156.32
 title: "Notes on the Relics of the Saints"
-work: "Notes on the Relics of the Saints"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156–1048B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/32.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Notes on the Relics of the Saints
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Lucas Acherius  
 **Series**: PL 156  
 **Columns**: 156–1048B  
-
 [156] {#pl.156.156}
 Notae de Pignoribus Sanctorum
 AD LIBROS DE PIGNORIBUS SANCTORUM

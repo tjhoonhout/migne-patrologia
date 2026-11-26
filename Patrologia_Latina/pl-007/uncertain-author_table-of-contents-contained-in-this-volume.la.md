@@ -1,17 +1,17 @@
 ---
-id: pl.007.1941
-sigla: pl.7.table-of-contents-contained-in-this-volume
+id: pl.007.1941.la
+work: pl.007.1941
 title: "Table of contents contained in this volume"
-work: "Table of contents contained in this volume"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
+authority-type: father
+edition: "PL 7"
 columns: "7–1132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1941.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Table of contents contained in this volume
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.7.colN}"
 **Author**: Uncertain author  
 **Series**: PL 7  
 **Columns**: 7–1132  
-
 [7] {#pl.7.7}
 Syllabus rerum quae in hoc tomo continentur
 SYLLABUS RERUM QUAE IN HOC TOMO CONTINENTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.179.4929
-sigla: pl.179.on-free-choice-to-adelbert
+id: pl.179.4929.la
+work: pl.179.4929
 title: "On Free Choice to Adelbert"
-work: "On Free Choice to Adelbert"
 creator: "Frowin of Engelberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179–1812B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4929.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # On Free Choice to Adelbert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Frowin of Engelberg  
 **Series**: PL 179  
 **Columns**: 179–1812B  
-
 [179] {#pl.179.179}
 De libero arbitrio ad Adelbertum
 EJUSDEM FROWINI DE LIBERO ARBITRIO AD ADELBERTUM MONACHUM LIBRI VIII Has Frowin chartas electo dogmate fartas Fecit conscribi: fac bene, Christe, sibi.

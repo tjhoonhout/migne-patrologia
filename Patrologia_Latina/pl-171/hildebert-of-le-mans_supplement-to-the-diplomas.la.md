@@ -1,17 +1,17 @@
 ---
-id: pl.171.5751
-sigla: pl.171.supplement-to-the-diplomas
+id: pl.171.5751.la
+work: pl.171.5751
 title: "Supplement to the Diplomas"
-work: "Supplement to the Diplomas"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1784B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5751.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Supplement to the Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171–1784B  
-
 [171] {#pl.171.171}
 Supplementum ad diplomata
 SUPPLEMENTUM AD HILDEBERTI DIPLOMATA. (Post col. 324.) Auctoramentum Hildeberti Cenomanensis episcopi de donatione ecclesiae S. Mariae de Meduana (Mayenne), anno 1125 Majoris Monasterii monachis a Joanne Meduanensi presbytero facta. ( Histoire des seigneurs de Mayenne, par J.-B. GUYARD DE LA FOSSE, prêtre.--Au Mans, 1850, in-12. Preuves, p. X.--Titres de Gehard.)

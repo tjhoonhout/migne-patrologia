@@ -1,17 +1,17 @@
 ---
-id: pl.203.3559
-sigla: pl.203.dedication-letter
+id: pl.203.3559.la
+work: pl.203.3559
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Nicolas Chamart"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203–VI"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3559.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Nicolas Chamart  
 **Series**: PL 203  
 **Columns**: 203–VI  
-
 [203] {#pl.203.203}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA.

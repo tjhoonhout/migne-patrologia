@@ -1,17 +1,17 @@
 ---
-id: pl.096.3512
-sigla: pl.96.epistolary-instruction
+id: pl.096.3512.la
+work: pl.096.3512
 title: "Epistolary Instruction"
-work: "Epistolary Instruction"
 creator: "Catulf"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1366D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3512.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Epistolary Instruction
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Catulf  
 **Series**: PL 96  
 **Columns**: 96–1366D  
-
 [96] {#pl.96.96}
 Instructio epistolaris
 CATULFUS. INSTRUCTIO EPISTOLARIS CATULFI AD BEATUM CAROLUM REGEM.(Ex Duchesn., Hist. Franc. Script.)

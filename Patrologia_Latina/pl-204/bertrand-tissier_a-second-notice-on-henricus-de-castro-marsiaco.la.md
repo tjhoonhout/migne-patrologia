@@ -1,17 +1,17 @@
 ---
-id: pl.204.8598
-sigla: pl.204.a-second-notice-on-henricus-de-castro-marsiaco
+id: pl.204.8598.la
+work: pl.204.8598
 title: "A second notice on Henricus de Castro Marsiaco"
-work: "A second notice on Henricus de Castro Marsiaco"
 creator: "Bertrand Tissier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8598.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # A second notice on Henricus de Castro Marsiaco
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Bertrand Tissier  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia altera
 NOTITIA ALTERA(D. Bertr. TISSIER, Biblioth. Patr. Cisterc., Bonafonte 1660, fol., t. III initio.)

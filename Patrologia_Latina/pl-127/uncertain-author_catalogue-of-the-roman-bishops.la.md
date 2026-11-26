@@ -1,17 +1,17 @@
 ---
-id: pl.127.867
-sigla: pl.127.catalogue-of-the-roman-bishops
+id: pl.127.867.la
+work: pl.127.867
 title: "Catalogue of the Roman Bishops"
-work: "Catalogue of the Roman Bishops"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/867.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Catalogue of the Roman Bishops
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Uncertain author  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Catalogus episcoporum Romanorum
 INCIPIT DE EPISCOPIS ROMANAE ECCLESIAE. (Ex eodem Mabillonio.)

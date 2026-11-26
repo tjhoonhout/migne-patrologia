@@ -1,17 +1,17 @@
 ---
-id: pl.149.6653
-sigla: pl.149.a-second-notice-on-pope-victor-iii
+id: pl.149.6653.la
+work: pl.149.6653
 title: "A second notice on Pope Victor III"
-work: "A second notice on Pope Victor III"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6653.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # A second notice on Pope Victor III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Notitia altera
 NOTITIA ALTERA.(MANSI, Concil. tom. XX, pag. 630.)

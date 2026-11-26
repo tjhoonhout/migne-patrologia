@@ -1,17 +1,17 @@
 ---
-id: pl.142.6896
-sigla: pl.142.admonition-on-a-poem-on-the-ruin-of-troy-attributed-to-berno
+id: pl.142.6896.la
+work: pl.142.6896
 title: "Admonition on a Poem on the Ruin of Troy Attributed to Berno"
-work: "Admonition on a Poem on the Ruin of Troy Attributed to Berno"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6896.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Admonition on a Poem on the Ruin of Troy Attributed to Berno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Admonitio
 IN CARMEN SUBSEQUENS ADMONITIO.( Histoire littéraire de la France, tom. VII, pag. 587.)

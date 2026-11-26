@@ -1,17 +1,17 @@
 ---
-id: pg.017.264
-sigla: pg.17.title-page
+id: pg.017.264.grc
+work: pg.017.264
 title: "Title Page"
-work: "Title Page"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 17"
+authority-type: father
+edition: "PG 17"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/264.xml)"
 status: current
-anchors: "sigla.reference — {#pg.17.colN}"
+anchors: "migne-column — {#pg.17.colN}"
 ---
 
 # Title Page
@@ -19,9 +19,6 @@ anchors: "sigla.reference — {#pg.17.colN}"
 **Author**: Origen  
 **Series**: PG 17  
 **Columns**: 5  
-
 [5] {#pg.17.5}
 
-### ΩΡΙΓΕΝΟΥΣ
-
-ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ
+### ΩΡΙΓΕΝΟΥΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ

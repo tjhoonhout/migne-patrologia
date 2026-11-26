@@ -1,25 +1,24 @@
 ---
-id: pl.220.4081
-sigla: pl.220.index-on-the-virtues
+id: pl.220.4081.la
+work: pl.220.4081
 title: "Index on the virtues"
-work: "Index on the virtues"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0674"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–674"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4081.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on the virtues
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0674  
-
+**Columns**: 220–674  
 [220] {#pl.220.220}
 Index de virtutibus
 CLV INDEX DE VIRTUTIBUS.
@@ -33,24 +32,24 @@ En virtutes de quibus in hoc indice tractatur: Abnegatio. Abstineutia. Aequitas.
 ### INDEX DE VIRTUTIBUS.
 
 
-[0586] {#pl.220.0586}
+[586] {#pl.220.586}
 INDEX DE VIRTUTIBUS.
 
 ### I.--DE VIRTUTE IN GENERE.
 
 
-[0585] {#pl.220.0585}
+[585] {#pl.220.585}
 I.--DE VIRTUTE IN GENERE.
 Nomine virtutis intelligitur donum Dei, quo quis ad cognoscenda et implenda officia vitae Christianae et facilitatem habet et propensionem. Haec autem propensio et facilitas a Deo est. Hanc nemo potest propriis viribus acquirere. « Et ut scivi, ait Scriptura sacra, quoniam aliter non possem esse continens, nisi Deus det, et hoc ipsum erat sapientiae, scire cujus esset hoc donum; adii Dominum et deprecatus sum illum. » Et alibi: « Omne datum optimum et omne donum perfectum desursum est descendens a Patre luminum. »
 Sunt aliae virtutis definitiones quae ad hanc omnes fere recidunt, ut, Virtus est bona qualitas mentis, qua recte vivitur, qua nullus male utitur, quam Deus in nobis sine nobis operatur; aut, Virtus est animi habitus bonum faciens habentem, et opus ejus bonum reddens; vel tandem, Virtus est habitus naturae modo atque rationi consentaneus, quae animam facit optimam.
 BONIFACIUS, Mogontin. archiepisc.--Considerare nos oportet praesentis vitae statum, vel qui actus sint nobis omni studio evitandi, vel qui tota virium nostrarum instantia sectandi. Inter omnia quae hic agi possint, semper aspicere debemus quomodo diabolo deceptori nostro resistamus, et quomodo Deo Jesu redemptori nostro placeamus. In eo illi placemus, si hoc agimus quod ille jussit, et quod ille interdixit refutamus. Peccata vero et iniquitates prohibet nos committere, commissa poenitentiae medicamine citius curare. Recte itaque vivere et pie, et aeterna quaerere praecepit nobis, et unumquemque locum et conditionem suam diligenter procurare, ne vacuus appareat vel minus utilis in loco suo. Una est enim corpori nostro anima, in qua vita consistit, sed multa sunt membra diversis distincta officiis. Sic in Ecclesia una est fides, quae per charitatem ubique operari debet, sed diversae dignitates proprias habentes ministrationes. Nam alius ordo praepositorum est, alius subditorum; alius divitum, alius pauperum; alius senum, alius juvenum; et unaquaeque persona habens sua propria praecepta, sicut unumquodque membrum habet suum proprium in corpore officium. Nam episcoporum officium est prava prohibere, pusillanimes consolari, protervos corripere. Deinde regius honor populis debet esse timori et venerationi, quia non est potestas nisi a Deo. Item, potentes et judices omnes qui regi adhaerent fideles sint oportet, et humiles et misericordes, in aequitate judicare et non in muneribus, viduas et pupillos et pauperes defendere, episcopis suis subditos esse, neminem vi opprimere, non injustis divitiis inhiare, sua magis indigentibus dare quam aliena rapere. Item sunt in populo Dei alii sapientes et aliis stulti. Sapientium est bona quae sciunt et opere complere et aliis praedicare. Quid prodest viatori scire viam, si non vult intrare? Ille vero qui viam Dei scit et intrat, aliosque introducit, similis est firmamento, quod multis splendet sideribus. Qui vero multos aedificat, multorum mercede gloriatur. Debent itaque potentes Deum habere sibi praesentem semper, et licet hominem non timeant, Deum tamen metuant, et potestate sibi concessa in Dei honorem et in salutem animae suae fruantur. Qui vero stulti sunt et indocti, discant humiliter a sapientibus, quia qui ignorat, ignorabitur, ne ignorantia se putent excusari posse apud districtum judicem; ille considerat occulta uniuscujusque.
 
 
-[0586] {#pl.220.0586}
+[586] {#pl.220.586.2}
 Tres distantiae sunt in humano genere; alii sunt qui bene sciunt, et faciunt quae sciunt; hi sunt optimi hominum ac Deo proximi. Secundus gradus est in hominibus qui per se bona nesciunt, volunt tamen discere a bene scientibus, et implere quae didicerint, et horum vita utilis est in Ecclesia. Qui bona quae ignorat discere contemnit, hujus vita omnibus inutilis est et plurimis noxia. Quapropter qui sciat bonum faciat, et qui nesciat discat, ut et ille de sua scientia gaudeat, et hic de sua industria proficiat. Alii sunt in Ecclesia divites, alii pauperes. Pauperibus praeceptum est humiles esse et sperare in Deum, qui dixit: « Beati pauperes spiritu, » et meliores divitias tanto avidius amare, quanto his terrenis vacui sunt. Divitibus praeceptum est sua dare, non aliena rapere, vestire, induere, quia multa sunt quae divites per abundantiam divitiarum superflua faciunt, vel in cibo, vel in vestitu. Ideo refectio pauperum abluat peccata quae superfluitas contraxit, quia « Sicut aqua exstinguit ignem, ita eleemosyna exstinguit peccatum. Dives qui parcit divitiis, non parcit animae, aut cui largus est qui semetipso tenax est? Cogitet unusquisque quanto pretio ab igne praesenti, si cogatur ardere vel unum diem, velit se redimere, quanto est acrior ignisjudicii? Agnis gehennae insuper aeternus est. Ideo qui habeat divitias, praeveniat faciem judicis, et misereatur miseris, ut ei misereatur Deus, qui pauperi miseretur; feneretur domino, et ipse reddet ei. Senes vero decet religiosos esse, compositis moribus, et canitiem ornare sobrietate, et semper de ingressu alterius vitae cogitare. Adolescentes convenit obedientiae et subjectioni seniorum operam dare ut proficiant semper in domo Dei, ut meliores ac meliores fiant, nec vanis oblectationibus et noxiis cupiditatibus malignos se spiritus mancipare sinant, sed castos se et immaculatos studeant ad maturam perducere aetatem.
 
 
-[0587] {#pl.220.0587}
+[587] {#pl.220.587}
 Parentibus quoque praeceptum est ut erudiant filios suos in timore Dei. Quid enim parenti proficit, si habeat filium tormentis perpetuis deputatum? Ideo diligentius crudiant in disciplina pietatis filios suos patres, ut benedictione haereditatis hic et in futuro saeculo habeant illos. Sed et filii obediant parentibus suis, nam et ipsemet Christus subditus fuisse parentibus suis legitur. Viri vero diligant uxores suas in castitate et continentia pura, et quasi fragiliori vasculo honorem eis competentem in timore Dei faciant; uxoresque viris suis sint subditae in timore et fide, scientes a Deo constitutam esse subjectionem uxoris viro. Sunt quoque alia communia in Ecclesia omni dignitati, aetati et sexui, praecepta, ut est diligere Dominum Deum ex toto corde, ex tota mente, totaque virtute, et proximum sicut seipsum, nullusque hoc alteri faciat quod sibi fieri nollet. Patientia quoque omnibus necessaria est et compassionis affectus, et misericordiae largitas et justitiae aequitas, et fidei puritas, et spei firmitas, orationumque instantia et mansuetudo morum. His enim et hujusmodi hostiis promeretur divina clementia. Haec enim salutis praecepta et omnibus conveniunt, et cunctis necessaria esse noscuntur. His passibus iter coeleste, et his clavibus supernae patriae janua panditur. Per haec vestigia omnes sancti cursum vitae praesentis peregerunt, et qui nunc regnant cum Christo, per has semitas ad eum pervenerunt, nec est haec via laboriosa, sed valde gloriosa, quae brevi spatio peragitur, sed perpetua laetitia et gloria coronatur. Qui vero hac pergere non cessat, angelicae beatitudinis consors efficitur, et ipsius Domini Dei omnipotentis aeterno fruitur aspectu. LXXXIX, 860 - 862 .
 Virtutes in genere sunt fides recta et vita immaculata; fides recta, quod est credere in Deum Patrem omnipotentem, et in Jesum Christum Filium ejus, et in Spiritum sanctum, unum omnipotentem Deum in Trinitate perfecta. Sed quia scriptum est: « Fides sine operibus mortua est, » oportet Deum diligere . . . . . .; deinde proximum . . . timor Domini, pax, benignitas, patientia, humilitas, continentia, modestia, justitia, misericordia . . . Bonifac., episc., LXXXIX, 856 .
 JULIANUS POMERIUS.--Omnis sancta virtus res est divina, incorporea prorsus atque mundissima; quam mentes inquinatae non inquinant, sed ipsa inquinatas emaculat; cujus participatione formantur informia, suscitantur mortua, sanantur infirma, corriguntur prava, reconciliantur adversa. Hanc non habet nisi Deus, et is cui dederit Deus. Quae in animo habitat, sed animum corpusque sanctificat; ad quam nullus accedit invitus, quam nullus amittit, nisi propria voluntate deceptus. Nemo eam sibi conferre potest, cum possit auferre; alteri autem nec conferre praevalet nec auferre.
@@ -59,13 +58,13 @@ Itaque cum talis ac tanta virtus cuilibet inter voluptates suas adhuc marcescent
 ### II.--DE VIRTUTIBUS THEOLOGICIS.
 
 
-[0589] {#pl.220.0589}
+[589] {#pl.220.589}
 II.--DE VIRTUTIBUS THEOLOGICIS.
 Virtutes theologicae eae sunt quae ad Deum immediate referuntur, quae nonnisi divina revelatione cognoscuntur, et quae sunt fides, spes et charitas. Notum est quod sic referantur immediate ad Deum, cum per fidem credimus in Deum; per spem speramus in eum, et per charitatem eum diligimus. Est ergo Deus objectum proprium, et primarium, et immediatum virtutum theologicarum.
 Virtutes morales plurimae sunt. Sed omnes reducuntur ad quatuor principales, quae cardinales dicuntur, quia sunt veluti cardines et fundamenta caeterarum; videlicet ad prudentiam, temperantiam, fortitudinem et justitiam. Istae non ad Deum immediate, sed ad mores recte componendos primo et directe, et immediate referuntur; qui quidem postea ad Deum referendi sunt. Deus enim est finis ultimus ad quem oportet omnia referri quae ad mores pertinent. Nec omnino puri mores sunt nisi ad Deum eorum sanctitas referatur. Si vis scire, ait S. Hieronymus, quales ornatus Dominus quaerat? Habeo prudentiam, justitiam, temperantiam, fortitudinem. His plagis coeli includere, haec te quadriga, velut aurigam Christi, ad metam concita ferat. Nihil hoc monili pretiosius, nihil hac gemmarum varietate distinctius; ex omni parte decori et ornamento tibi sint et tutamini. Philosophorum sententia est sibi haerere virtutes, et apostoli Jacobi, cui una defuerit, omnes deesse.
 
 
-[0590] {#pl.220.0590}
+[590] {#pl.220.590}
 PETRUS LOMBARDUS, magister sententiarum.--Fides, spes, charitas et operatio secundum aliquid aequalia sunt in praesenti. Unde S. Gregorius: « Fidem, spem, charitatem atque operationem, dum in hac vita vivimus, aequales sibi esse apud nos invenimus, quia quantum credimus, tantum amamus; et quantum amamus, tantum de spe praesumimus. Quisque enim fidelis tantum credit, quantum sperat et amat; et tantum operatur, quantum credit, et amat et sperat. Sed tamen major spe et fide charitas dicitur, quia, cum ad Dei speciem pervenitur, spes et fides transit, sed charitas permanet; et quia charitas mater est omnium virtutum, quae non ideo per fidem et spem ponitur, quod ex eis oriatur, sed quia post illa remanebit aucta. « Charitas nunquam excidit. » Praemissa autem aequalitas proprie secundum interiorum actuum intentionem consideranda est. Huic vero scilicet charitas non est ex fide et spe, sed e converso, videtur obviare quod ait Apostolus: « Finis praecepti est charitas de corde puro, et conscientia bona et fide non ficta » Quod S. Augustinus exponens ait: « Cor accipit pro intellectu, et conscientiam pro spe Qualis, inquit, charitas est finis praecepti procedens de corde puro, id est de puro intellectu, ut nihil nisi Deus diligatur; et conscientia, id est de spe bona et fide non ficta, id est, non simulata. Non ergo charitas fidem et spem, sed fides et spes charitatem praecedere videntur. Hoc ergo ea ratione traditum intellige, non quod fides et spes causa vel tempore charitatem omnium bonorum matrem praecedant, sed quia charitas illis in aliquo esse non potest, sed illae sine charitate possunt esse, quamvis non sit fixa fides vel spes sine charitate. Ideo ergo ex fide et spe procedere dicitur charitas, quia nulli provenit sine istis, CXCII, 510 , 511.
 Idem S. Augustinus: « Fides operans per dilectionem utique sine spe esse non potest; nec amor sine spenec sine amore spes, nec utrumque sine fide; et fides sine amore nihil prodest: potest tamen credi aliquid quod non speratur; nihil autem potest sperari quod non creditur. Ideoque credere, quod est actus fidei, naturaliter praecedit sperare, quod est actus spei, quia nisi aliquid credatur non potest sperari. Creditur enim aliquid quod non speratur. Inde est quod in Scriptura plerumque reperitur quod fides praecedit spem, et spes sequitur fidem, non quod virtus fidei praecedat virtutem spei virtute vel causa, sed quia actus fidei naturaliter praecedit actum spei; quod etiam quidam concedunt de ipsa virtute fidei, ut naturaliter praecedat spem, non tempore. Unde et recte ea sola dicitur fundamentum omnium virtutum et bonorum operum, non autem fundamentum est charitatis, quia non ipsa charitatis, sed charitas ipsius virtutis fidei causa est.
 Charitas enim causa est et mater omnium virtutum; quae si desit, frustra habentur caetera; si autem adsit, habentur omnia. Charitas autem Spiritus sanctus est. Ipsa est ergo causa omnium virtutum, non ipsius aliqua virtutum causa est, quia omnia munera excellit. Unde S. Augustinus: « Respice ad munera Ecclesiae, et universis excellentius charitatis munus cognosces, quae, ut oleum, non potest premi in imo, sed superexsilit. Non ergo ejus causa vel fundamentum fides est. » S. Gregorius dicit quia, nisi prius fides teneatur, nullatenus ad spiritualem amorem attingitur. Non enim charitas fidem, sed fides charitatem praecedit, quia nemo potest amare quod non crediderit, sicut nec sperare. Sed hoc accipi potest dictum de fide, quae virtus non est. Ipsa enim spem et charitatem frequenter praecedit; vel de actu fidei, qui forte naturaliter actum charitatis praecedit; sicut actum spei, quod verba praemissa diligenter notata innuunt, et ea etiam quae addit dicens: Nisi ea, inquit, quae audis credideris, ad amandum ea quae audis, non inflammaberis; quae tantum de non visis est . . . . . . . Unde S. Chrysostomus: Fides in anima nostra facit subsistere ea quae non videntur, de quibus proprie fides est; de visis enim non est fides, sed agnitio, CXCII, 807 .
@@ -79,21 +78,21 @@ Hic agemus: 1o de fide in se spectata; 2o de fidei nostrae fundamentis; 3o de fi
 Fides est lumen supernaturale a Deo mentibus nostris infusum, quo in Deum firmiter credimus, iisque omnibus plane assentimus, quae Deus revelavit, etiamsi illa captum nostrum superent. Quod explicatur. Est lumen, quia per eam mens nostra irradiatur et cognoscit quae a Deo revelata sunt. Per hoc lumen firmiter, hoc est sine dubitatione, cum assensu pleno, certissime, credimus Deum exsistere, ipsique omnino confidimus. Inter ea quae a Deo revelata sunt, alia intelligentia consequimur, alia ingenii nostri aciem superant, et utraque per fidem credimus. Intelligimus, v. g., coelum et terram fuisse a Deo condita. Non plane intelligimus qui fieri possit, ut Deus unus in tribus personis subsistat; utrumque fide certissima credimus, quia Deus utrumque revelavit, cum fidei hujus fundamentum sit Verbum Dei solum. Neque enim aliud fide theologica credimus quam quod dixit et revelavit. Et Deo revelanti credimus, quia Deus nec sapientissimus falli, nec optimus fallere potest; nam impossibile est mentiri Deum.
 
 
-[0591] {#pl.220.0591}
+[591] {#pl.220.591}
 Cognoscimus autem quae sunt a Deo revelata, per ministerium Ecclesiae Christi, cui Deus credidit verbi sui depositum. Quod Ecclesia sumit ex Scriptura sacra et traditione. Quiquid enim Deus revelavit hominibus, quidquid Ecclesia proponit de fide credendum, totum in Scriptura vel traditione continetur. Scripturae nomine intelligimus Verbum Dei scriptum in iis libris quos canonicos dicimus; traditionis nomine intelligimus Verbum Dei non scriptum in libris canonicis, sed ab apostolis ad nos usque continua successione, ore transmissum et veluti per manus traditum.
 Dicimus verbi Dei depositum, nimirum Scripturam et traditionem Ecclesiae fuisse a Christo commissum, quia ad solam Ecclesiam catholicam ex Christi instituto pertinet, tum Scripturas, tum traditiones seras et sinceras a falsis sacernere; et interpretari et significare quis sit sensus Scripturarum et traditionis.
 Ait S. Augustinus, lib. XIII contra Faustum, c. 4, 5. An Faustus apostolos nostros pro se testes vocabit? Non opinor homines producet, sed libros aperiet, quos non pro se, sed contra se apertos reperiet. Quod si eos infalsatos dixerit, ipse testium suorum fidem oppugnabit. Si autem alios quos dicat apostolorum nostrorum codices protulerit, quomodo eis ipse auctoritatem dabit quam per Ecclesias Christi ab ipsis apostolis constitutas non accepit, ut inde ad posteros firmata commendatione transcurreret? Nostrorum porro librorum auctoritas, tot gentium consensione, per successiones apostolorum, episcoporum, conciliorum roborata Manichaeis adversa est; vestrorum autem nulla est, quia et a tam paucis profertur, et ab iis qui Deum et Christum mendacem colunt.
 Et in lib. XXVIII, c. 2 et 4. Dices illam narrationem non esse Matthaei quam Matthaei esse dicit universa Ecclesia, ab apostolicis sedibus usque ad praesentes episcopos certa successione perducta . . . istum librum credite esse Matthaei, quem ex illo tempore quo Matthaeus ipse in carne vixit, non interrupta serie temporum Ecclesia certa connexionis successione usque ad tempora ista perduxit. Sed alium forte proferes librum, qui nomen habeat alicujus apostoli, quem a Christo constat electum, et ibi Christum natum ex Maria Virgine non esse lecturus es. Cum ergo necesse sit alterum horum librorum esse mendacem, cui nos potius censes fidem accommodare debere? Eine quem illa Ecclesia ab ipso Christo inchoata et per apostolos provecta certa successionum serie usque ad haec tempora, toto terrarum orbe dilatala, initio traditum et conservatum agnoscit atque approbat, an ei quem eadem Ecclesia incognitum reprobat? Si enim prolatae fuerint aliquae litterae, quae nullo alio narrante ipsius proprie Christi esse dicantur . . . quia et illae litterae si proferrentur, utique considerandum erat a quibus proferrentur. Si ab ipso, illis primitus sine dubio proferri potuerunt, qui tunc ei cohaerebant, et per illos etiam ad alios pervenire. Quod si factum esset per praepositorum et populorum successiones confirmatissima auctoritate clarescerent. Quis est ergo tam demens, qui hodie credat esse epistolam Christi quam protulerit Manichaeus, et non credat facta vel dicta esse Christi quae scripsit Matthaeus? aut si etiam de Matthaeo, utrum ipse ista scripserit dubitat, de ipso quoque Matthaeo non potius id credat quod invenit in Ecclesia, quae ab ipsius Matthaei temporibus usque ad hoc tempus certa successionum serie declaratur, et credat nescio cui ex transverso de Perside. Cum ipse apostolus Paulus post Ascensionem Domini, de coelo vocatus, si non inveniret in carne apostolos, quibus communicando, et cum quibus conferendo Evangelium, ejusdem societatis esse appareret, Ecclesia illi omnino non crederet? Sed cum cognovisset eum annuntiantem quod etiam illi annuntiabant, et in eorum communione atque unitate viventem, ita eum Domino commendante, meruit auctoritatem, ut verba illius hodie sic audiantur in Ecclesia, tanquam in illo Christus locutus audiatur. Et putat Manichaeus credi sibi debere ab Ecclesia Christi, loquenti contra Scripturas tanta et tam ordinata auctoritate firmatas, per quas ei praecipue commendatum est ut quisquis illi annuntiaverit praeterquam quod accepit, anathema sit.
 
 
-[0592] {#pl.220.0592}
+[592] {#pl.220.592}
 Cum igitur tantum auxilium Dei, pergit idem S. Augustinus in lib. De utilitate credendi, c. 17, n. 35. tantum profectum fructumque videamus, dubitabimus nos ejus Ecclesiae condere gremio, quae usque ad confessionem generis humani ab apostolica sede per successiones episcoporum, frustra haereticis circumlatrantibus, et partim plebis ipsius judicio, partim conciliorum gravitate, partim etiam miraculorum majestate damnatis culmen auctoritatis obtinuit? Cui nolle primas dare vel summae profecto impietatis est, vel praecipitis arrogantiae. Nam si nulla certa ad sapientiam salutemque animis via est, nisi cum eos rationi praecolit fides, quid est aliud ingratum esse opi atque auxilio divino, quam tanto robore praedictae auctoritati velle resistere? . . . . . Scripturarum a nobis tenetur veritas, cum hoc facimus quod universae jam placuit Ecclesiae, quam ipsam Scripturarum commendat auctoritas, ut, quoniam sancta Scriptura fallere non potest, quisquis falli metuit, hujus obscuritate quaestionis eamdem ecclesiam de illa consulat, quam sine ulla ambiguitate sancta Scriptura demonstrat.
 Vincentius Lirinens. in suo Commonitorio ait: Saepe igitur magno studio et summa attentione perquirens a quamplurimis sanctitate et doctrina praestantissimis viris, quonam modo possim certa quaedam et quasi generali ac regulari via catholicae fidei veritatem ab haereticae pravitatis falsitate discernere, hujusmodi semper responsum ab omnibus fere retuli. Quod sive ego, sive quis vellet exsurgentium haereticorum fraudes deprehendere, laqueosque vitare, et in fide sana sanus atque integer permanere, duplici modo munire fidem suam Domino adjuvante deberet, primum scilicet divinae legis auctoritate, tum deinde Ecclesiae catholicae traditione. Hic forsitan requirat aliquis: Cum sit perfectus Scripturarum canon, sibique ad omnia satis superque sufficiat, quid opus est ut ei ecclesiasticae intelligentiae jungatur auctoritas? Quia videlicet Scripturam sacram pro ipsa sui altitudine non uno eodemque sensu universi accipiunt, sed ejusdem alloquia alius aliter atque alius interpretatur, ut pene quot homines sunt, tot illinc sententiae erui posse videantur. Aliter namque illam Novatianus, aliter Sabellius, aliter Donatus exponit; aliter Arius, Eunomius, Macedonius; aliter Photinus, Apollinaris, Priscillianus, aliter Jovinianus, Pelagius, Coelestius, aliter postremo Nestorius. Atqui idcirco multum necesse est propter tantos tam varii erroris aufractus, ut propheticae et apostolicae interpretationis linea secundum ecclesiastici et catholici sensus normam dirigatur.
 Sancta Tridentina synodus de ista traditionis quaestione, decernit, ad coercenda petulantia ingenia, ut nemo suae prudentiae innixus, in rebus fidei et morum, ad aedificationem doctrinae Christianae pertinentiam, sacram Scripturam ad suos sensus contorquens, contra eum sensum quem tenuit et tenet sancta mater Ecclesia, cujus est judicare de vero sensu et interpretatione Scripturarum sanctarum, aut etiam contra unanimem consensum Patrum, ipsam Scripturam sacram interpretari audeat, etiamsi hujusmodi intepretationes nullo unquam tempore edendae forent. Consul. Matth. XI, 25 ; XVI, 18 ; XVIII, 17; XXVIII, 20. Luc. X, 16. Rom. I, 14; I Cor. I, 26. Ephes. IV, 14. I Timoth. III, 15
 Fides prorsus necessaria est ad salutem. Nulla salus iis qui firmiter non credunt quidquid credit et docet Ecclesia. Unde necesse est omnino, ut singuli credant in genere quidquid credit Ecclesia; et ex iis nonnulla capita, quae praecipua sunt, distincte norint; scilicet, Mysteria sanctissimae Trinitatis, Incarnationis Verbi, Redemptionis hominum per Christum, quaecunque apostolorum symbolo continentur; praecepta Dei et Ecclesiae; multa quae pertinent ad sacramenta, praesertim ad baptismum, Eucharistiam et poenitentiam. Quod sic explicamus: Distinctam articulorum fidei cognitionem majorem minoremve habere tenetur unusquisque pro ratione status, conditionis, ingenii, temporis et caeterorum hujusmodi. Quae cuique cognitio distincta necessaria sit difficile est certo statuere. Non hic quaestio est de iis quae ante Christum essent necessario credenda. Loquimur solum de baptizatis quibus adest liber rationis usus. Nullus ex iis salvari potest, quin noverit mysteria sanctissimae Trinitatis, Incarnationis et Redemptionis. Tenentur singuli addiscere saltem praecepta Dei et Ecclesiae, symbolum apostolorum, effectum baptismi, aliaque multa qua pertinent ad sacramenta sive confirmationis, sive Eucharistiae, sive poenitentiae, sive Extremae-Unctionis, et ad status sui atque conditionis rationem et officia.
 
 
-[0593] {#pl.220.0593}
+[593] {#pl.220.593}
 Haec dicta intelligantur de rudioribus inter Christianos. Qui enim religionem penitus investigare et cognoscere possunt, nec curant. iis periculosior est ignorantia. Nihil enim est, quod nostra pluris intersit, quod ad nos spectet magis, quam singula nosse quae Ecclesia credit, et omnium Ecclesiae observationum rituumque rationes investigare. Id si ita est, mirum plerosque Christianorum torpere oscitanter supina ignorantia, cujus valde timendus ipsis exitus est in tremendo Dei judicio. Quod conterunt tempus ludis, nugis, inanibus colloquiis, voluptatibus, id si in religionis studio collocarent, esset haec illis et facilis et jucunda et utilis occupatio. Non est quod excusent suam ignorantiam.
 PETRUS LOMBARDUS.--Dicendum de sufficientia fidei ad salutem. Illis enim qui praecesserunt adventum Christi et qui sequuntur, videtur profecisse fides secundum temporis processum, sicut profecit cognitio. Fides quippe magna dicitur cognitione et articulorum quantitate, vel constantia et devotione. Est autem quaedam fidei mensura sine qua nunquam potuit esse salus. Unde Apostolus: « Oportet accedentem ad Deum credere quia est, et quod remunerator est sperantium in se. » Sed quaeritur utrum hoc credere ante adventum et ante legem, ad salutem suffecerit. Nam tempore gratiae constat certissime hoc non sufficere; oportet enim universa credi quae in symbolis continentur. Sed nec ante adventum nec ante legem videtur hoc suffecisse, quia sine fide Mediatoris nullum hominem vel ante, vel post fuisse salvum sanctorum auctoritates contestantur. Unde S. Augustinus: « Illa fides sacra est qua credimus nullum hominem, sive majoris, sive minoris aetatis, liberari a contagione mortis et obligatione peccati, quod prima nativitate contraxit, nisi per unum mediatorem Dei et hominum Jesum Christum. » Cujus hominis ejusdemque Dei saluberrima fide etiam illi justi salvi facti sunt, qui priusquam veniret in carne crediderunt in carnem venturum. Eadem enim fides est et illorum et nostra. Proinde cum omnes justi sive ante incarnationem sive post, nec vixerint, nec vivant, nisi ex fide incarnationis Christi, profecto quod scriptum est, « non esse aliud nomen sub coelo, in quo oporteat salvari nos, ex illo tempore valet ad salvandum genus humanum, ex quo in Adam vitiatum est. » Idem S. Augustinus ait: « Nemo liberatur a damnatione, quae per Adam facta est, nisi per fidem Jesu Christi. Eadem fides Mediatoris quae nos salvat, salvos justos faciebat antiquos, pusillos cum magnis, quia, sicut credimus Christum in carne venisse, ita illi venturum: et sicut nos mortuum, ita illi moriturum; et sicut nos resurrexisse, ita illi et resurrecturum, et nos et illi ad judicium vivorum et mortuorum venturum . . . . . ., CXCII, 809 - 811 .
 Fides est virtus qua creduntur quae non videntur. Quae tamen non de omnibus quae non videntur accipiendum est, sed de his tantum quae credere ad religionem pertinent. Multa enim sunt quae si Christianus ignoret, nihil metuendum est, quia non ideo a religione deviat.
@@ -102,7 +101,7 @@ Accipitur autem fides tribus modis, scilicet pro eo quo creditur, et est virtus;
 ### 2. De fidei fundamentis quae sunt, Scriptura sacra, traditio et auctoritas conciliorum et Patrum.
 
 
-[0594] {#pl.220.0594}
+[594] {#pl.220.594}
 2. De fidei fundamentis quae sunt, Scriptura sacra, traditio et auctoritas conciliorum et Patrum.
 Cum diversis modis dicatur fides, fatendum est tamen unam fidem, ut ait Apostolus: « Unus Dominus, una fides. » Sive enim fides accipiatur pro eo quod creditur, sive pro eo quo creditur, recte dicitur fides una. Si enim pro eo quod creditur accipiatur, ex hac intelligentia dicitur una fides, quia idem jubemur credere, et unum idemque est quod creditur a cunctis fidelibus. Unde fides catholica dicitur esse, id est universalis. Si vero accipiatur fides pro eo quo creditur, ea ratione una dicitur esse fides, non quia sit una numero in omnibus, sed genere, id est similitudine. Unde S. Augustinus: Fides (quam qui habent fideles vocantur, et qui non habent infideles) communis est omnibus fidelibus; sicut plurimis hominibus, facies communis esse dicitur, cum tamen singuli suas habeant. Non enim fides numero est una, sed genere; quae cum sit in uno, est et in aliis, non ipsa, sed similis, et propter similitudinem magis unam dicimus esse, quam multas. Sicut idem volentium dicitur una voluntas, cum tamen cuique sit sua voluntas, et duorum simillimorum dicitur facies una.
 Notandum est quod fides proprie de non apparentibus tantum est. Unde S. Gregorius: « Apparentia non habent fidem, sed agnitionem Unde cum Paulus dicat: fides est substantia rerum sperandarum, argumentum non apparentium. » Hoc veraciter dicitur credi, quod non solet videri. Nam credi jam non potest, quod videri potest. Thomas aliud vidit, et aliud credidit, hominem vidit et Deum confessus est . . . , fidem ipsam videt quisque in corde suo esse, si credit; vel non esse si non credit . . . . . Cum ergo ideo credere jubeamur, quia id quod credere jubemur videre non possumus; ipsam tamen fidem, quando est in nobis videmus in nobis, quia et rerum absentium praesens est fides, et rerum quae foris sunt, intus est fides; et rerum quae non videntur, videtur fides, et ipsa temporaliter fit in cordibus hominum, et si ex infidelibus fideles fiant, perit ab eis . . . . Est ergo fides convictio non apparentium, quia per fidem subsistunt in nobis etiam modo speranda, et subsistunt in futuro per experientiam. Et ipsa est probatio et convictio non apparentium, quia, si quis de his dubitet, per fidem probantur, ut adhuc probatur futura resurrectio, quia ita crediderunt patriarchae et alii sancti. Vel probatio est et certitudo quod sint aliqua non apparentia. Proprie tamen fides dicitur substantia rerum sperandarum, quia sperandis substat, et quia fundamentum est bonorum, quod nemo putare potest, CXCII, 805 - 807 .
@@ -119,7 +118,7 @@ ALGERUS, scholast., CLXXX, 321, 838 , 884 , 936 , 941 .
 AMBROSIUS (S.), Mediolanens. episc., XIV, 137 , 214 , 350 , 356 , 428 , 492 , 624 , 660 , 670 , 753 , 789 , 877 , 966 , 997 , 1012 , 1020 , 1047 , 1061 , 1069 , 1086 , 1097 , 1174 , 1175 , 1219, 1233, 1267, 1279, 1316, 1324, 1353, 1365, 1394, 1419, 1432, 1439, 1441, 1443, 1452, 1484, 1499, 1501, 1520, 1538, 1550, 1559, 1561, 1597, 1599, 1633, 1637 1638, 1662, 1683, 1724, 1725, 1746, 1836; XV, 105, 113, 164, 166, 268, 278, 291, 331, 340, 420, 428, 432, 483, 500, 516, 529, 530, 548, 562, 588, 589, 674, 706, 711, 819, 827, 882, 887, 905, 924, 964, 976, 980, 981, 1006, 1008, 1014, 1138, 1152, 1209 , 1247 , 1257 , 1267 - 1269 , 1339 , 1389 , 1390 , 1512 .
 
 
-[0595] {#pl.220.0595}
+[595] {#pl.220.595}
 ANASTASIUS, Rom. abb., CXXVII, 1014 - 1016 ; CXXXVIII, 451 .
 ANSELMUS, Havelbergens. episc., CLXXXVIII, 1146, 1159, 1200.
 ARMENIUS, monac., LXXIV, 1243 , 1246 et seqq.
@@ -144,20 +143,20 @@ Libri canonici hi sunt qui apud nos continentur in nostris bibliis, etc. . . . .
 Sacrosancta, oecumenica et generalis Tridentina synodus in Spiritu sancto legitime congregata, . . . . . . . hoc sibi perpetuo ante oculos proponens, ut sublatis erroribus, puritas ipsa Evangelii in Ecclesia conservetur; quod promissum ante per prophetas in Scripturis sanctis Dominus noster Jesus Christus Dei Filius proprio ore primum promulgavit, deinde per suos apostolos, tanquam fontem omnis salutaris veritatis, et morum disciplinae, omni creaturae praedicari jussit; perspiciensque hanc veritatem et disciplinam contineri in Libris sacris et sine scripto traditionibus, quae ex ipsius Christi ore ab apostolis acceptae aut ab ipsis apostolis, Spiritu sancto dictante, quasi per manus traditae, ad nos usque pervenerunt, orthodoxorum Patrum exempla secuta omnes libros tam veteris quam novi Testamenti, cum utriusque unus Deus sit auctor, nec non traditiones ipsas, tum ad fidem, tum ad mores pertinentes, tanquam vel ore tenus a Christo, vel a Spiritu sancto dictatas, et continua successione in Ecclesia catholica conservatas, pari pietatis affectu ac reverentia suscipit ac veneratur.
 
 
-[0596] {#pl.220.0596}
+[596] {#pl.220.596}
 At debentne Christiani legere Scripturam sacram? Debent profecto. Etenim lectio divinarum Scripturarum, maxime novi Testamenti, Psalmorum et librorum moralium veteris Testamenti deberet esse castae deliciae et quotidiana exercitatio Christianorum, qui pietatem, non vanitatem aut curiositatem alere student. Id maxime probat et peroptat Ecclesia.
 Sed fatendum est in Christianis esse plurimos quibus prae ignorantia crassiori, vel prae ingenii tarditate Scripturarum lectio parum prodesset; alios quibus prae superbo et indocili ingenio noceret haec lectio. Aegri nimium, heu! quibus vel ipsum aegritudinis remedium mortiferum est. Unde Scriptura sacra debet legi cum mente venerabunda, submissa, docili; quae capiuntur ea tenenda sunt, quae captum superant credenda et suscipienda. In omnibus obsequendum Ecclesiae judicio. Deus orandus ante et post lectionem, aperiat nobis sensum ad intellectionem Scripturarum, et verba sua ipse cordibus nostris imprimat. Quidquid legitur, id alte animo infigendum, id jugiter ut sese dat occasio exprimendum in moribus, ne similes simus « homini consideranti vultum nativitatis suae in speculo; consideravit enim se et abiit, et statim oblitus est qualis fuerit. »
 Quae explananda sunt auctoritate Patrum . . . . . Audiatur primus S. Chrysostomus. Obsecro, ait homil. 2 in Matth., C. I, ut haec quae de Scripturis seminata sunt versetis. De tali enim studio, talique cura ingens quoddam animabus bonum ac salutare conquiritur. Nam et Deo placere possumus ista curando et ab injuriosis obscenisque sermonibus et conviciis munda ora servabimus, dum spiritualibus exercemur eloquiis, et daemonibus terrori esse poterimus, linguam nostram talium armis muniendo verborum, et tunc majorem Dei gratiam valebimus promereri. Hinc enim et mentis vestrae et acumen augetur et lumen . . . Non sum ego monachus, uxorem habeo, et filios et curam domus gero. Hoc est quod omnia quasi una quadam peste corrumpit; quoniam lectionem divinarum Scripturarum ad solos putatis monachos pertinere, cum multo magis vobis quam illis sit necessaria. Qui enim versantur in publico et vulnera quotidie accipiunt, magis indigent medicamine. Itaque multo est gravius atque deterius rem superfluam esse legem Dei putare, quam illam omnino non legere . . . . . . Ex Scripturis namque divinis sermo prolatus. ipso igne vehementius animam audientis accendit, atque in omnem illam praeparat usum bonorum. Sic etiam Paulus Corinthios, quos inflatos esse agnoverat ac tumentes, castigatione sermonis reddidit mitiores; et David post peccatum, quoniam sermonem audivit Dei ad salutarem illam poenitentiam convolavit . . . Non igitur contemnamus audire Scripturas divinas; diabolicae enim est mentis, non permittentis nos aspicere thesaurum, ne divitias acquiramus. Propterea ille suadet nihil omnino esse commodi divinas audire leges ne quando ex auditu, sequi etiam videat actionem . . . . .
 Idem, Conc. 3, de Lazaro, ait: Id semper hortor et hortari non desinam, ut non hic tantum attendatis iis quae dicuntur, verum etiam cum domi fueritis, assidue divinarum Scripturarum lectioni vacetis. Ne quis enim mihi dixerit: Sunt frigida illa verba, multa insunt quae contemni debeant; ego forensibus causis affixus sum, publica gero negotia, artificium exerceo, uxorem habeo, alo liberos, familiae curam gero, mundanus homo sum, non est meum legere Scripturas, sed eorum qui mundo dixerunt vale, qui montium vertices occuparunt, qui vitam hujusmodi continenter agunt. Quid ait, homo? Non est tui negotii Scripturas evolvere, quoniam innumeris curis distraheris? Imo tuum magis est quam illorum. Neque enim illi perinde Scripturarum egent praesidio atque vos in mediis negotiorum undis jactati. Nam monachi quidem a foro forensibusque negotiis liberi, quique in deserto fixere tuguriola, neque cum quoquam habent commercium, sed in illa quieta tranquillitate cum omni securitate philosophantur, ac velut in portu sedentes, rebus vehementer tutis fruuntur. Nos contra velut in medio mari fluctuantes, innumerisque, velimus, nolimus, peccatis obstricti, semper opus habemus perpetuo jugique Scripturarum solatio . . . . . . Quia perpetuo stas in acie, quia frequentes accipis plagas, idcirco magis opus est remediis . . . Necesse est indesinenter a Scripturis armaturam sumere . . . Prohibeamus eminus venientia diaboli spicula exstinguentes, depellentesque per assiduam Scripturarum lectionem. Neque enim fieri potest, non potest, inquam, fieri ut quisquam salutem assequatur, ni perpetuo versetur in lectione spiritali . . . Nobis artis instrumenta sunt Apostolorum ac prophetarum libri, omnisque Scriptura divinitus inspirata et utilis . . . Per nos fabricamur animam nostram depravatamque corrigimus, et inveteratam renovamus . . . Itaque ne negligamus nobis parere libros, ne circa vitalia vulnus accipiamus . . Nobis ipsis recondamus thesaurum librorum spiritualium . . . . . . Ubicunque fuerint libri spiritales, illinc omnis expellitur vis diabolica, multaque inhabitantibus accedit consolatio . . . Ex Libri sacris reddimur tutiores firmioresque. Nam simul atque tetigit aliquis Evangelium, mox composuit suam ipsius mentem, et a rebus mundanis abduxit, idque ex ipso solo aspectu. Quod si accesserit diligens lectio, non aliter quam in sacris adytis rebus divinis initiata anima, sic repurgatur, meliorque redditur, Deo cum ipsa per illas Scripturas colloquente. Quid igitur inquiunt, si non intelligamus ea quae continentur libris? Maxime quidem etiam si non intelligas illic recondita, tamen ex ipsa lectione multa nascitur sanctimonia. Quanquam fieri non potest ut omnia ex aequo ignores; propterea siquidem Spiritus gratia dispensavit illa temperavitque, quo publicani, piscatores, tabernaculorum opifices, pastores et apostoli, idiotae, illiterati, per hos libros salvi fierent, ne quis idiotarum ad hanc difficultatis confugere posset excusationem, ut omnibus facilia conspectu essent ea quae dicuntur, ut et opifex, et famulus et vidua mulier et omnium hominum indoctissimus ex audita lectione aliquid lucri utilitatisque reportaret . . . Cui enim non sunt manifesta quaecunque in Evangelio sunt scripta? Quis autem audiens beatos esse miles, beatos misericordes, beatos mundicordes, caeteraque hujusmodi, desiderabit praeceptorem, ut aliquid eorum discat quae dicuntur? Quin etiam signa, miracula, historiae, nonne cuivis nota manifestaque sunt? Praetextus iste est et causatio pigritiaeque velamentum. Non intelligis quae insunt? Quomodo possis aliquando intelligere quae ne leviter quidem inspicere velis? Sume librum in manus, lege historiam omnem, et quae nota sunt memoria tenens, ea quae obscura sunt parumque manifesta frequenter percurre. Quod si non potueris assiduitate lectionis invenire quod dicitur, accede ad sapientiorem, vade ad doctorem, communica cum his ea quae scripta sunt, declara vehemens studium; et si viderit te Deus tantam animi promptitudinem adhibere, non despiciet tuam vigilantiam ac sollicitudinem. Verum etiamsi nullus homo te docuerit quod quaeris, ipse sine dubio reserabit . . . Magna adversus peccatum munitio est, Scripturarum lectio; magnum praecipitium, profundum barathrum, Scripturarum ignoratio. Magna salutis perditio, nihil scire ex divinis legibus, ea res et haereses peperit, et vitam corruptam invexit. Nam fieri non potest, non potest, inquam, fieri ut quis sine fructu discedat, qui assidua attentaque Scripturarum lectione fruatur . . .
 
 
-[0597] {#pl.220.0597}
+[597] {#pl.220.597}
 Quid igitur, pergit idem in homil. 10 in cap. I Joan, a vobis contendimus? ut una dierum in hebdomade vel saltem Sabbato, curae vobis sit evangelicas legere lectiones, quas ante has conciones in manibus habere, domi frequenter repetere, earum diligenter sensum disquirere quid clarum, quid obscurum in his sit adnotare velitis, quid pugnare videatur, cum non pugnet: ita omnibus penitus examinatis, vos his concionibus quam attentissimos exhibeatis. Hoc pacto non parum utrisque nostrum emolumenti provenerit . . . Quod si qui sunt qui negotia, occupationesque et publicarum privatarumque rerum curas causantur, primum in hoc non parum errant quod in tot rebus versantur, et ita semper saecularibus negotiis affixi sunt, ut ne minimum quidem in his quae maxime necessaria sunt studium impendant. Deinde frivolam et nullius momenti excusationem afferunt, cum accusati potius hac in parte eorum cum amicis possent consuetudines, et morae in theatris et consessus, ut equorum certamina speculentur, in quibus saepenumero diem totum consumunt . . . . . . . . Est et his oscitantibus inepta excusatio, librorum scilicet inopia. Et divitibus quidem ad hoc respondere ridiculum est. Verum cum multos pauperes hac frequenter excusatione uti existimem, cum his parum perjocari, atque ita eos percontari placet, nunquid omnia artis suae habeant instrumenta, et si inopia in his comparandis admodum impediantur? . . . . . . . . Ita Paulum nonnulli ignorant, ut ne Epistolarum quidem numerum plane norint. Hoc vero non ignorantia facit, sed quod nolint hujus viri scripta assidue in manibus habere. Neque enim nos quae scimus ab ingenii bonitate atque acumine scimus, sed quod illi nos viro impense affecti, ab illius lectione nunquam discedimus . . . Quapropter si et vos quoque in animum induxeritis hujus lectioni studiosam ac diligentem operam navare, nihil sane erit quod aliud requirendum vobis sit.
 Nunc vero ut quosdam e nostris sanctis Latinis Patribus in medium adducamus, audiamus Hieronymum et Augustinum.
 Prior ait, Epist. ad Laetam: Pro gemmis et serico divinos codices amet filia tua, in quibus non auri et pellis Babylonicae vermiculata pictura, sed ad fidem placeat emendata et erudita distinctio. Discat primo Psalterium, his se canticis avocet, et in Proverbiis Salomonis erudiatur ad vitam. In Ecclesiaste consuescat quae mundi sunt calcare. In Job virtutis et patientiae exempla sectetur.
 
 
-[0598] {#pl.220.0598}
+[598] {#pl.220.598}
 Ad Evangelia transeat, nunquam ea positura de manibus. Apostolorum Acta et Epistolas tota cordis imbibat voluntate. Cumque pectoris sui cellarium his opibus locupletaverit, mandet memoriae prophetas, Heptateuchum, et Regum et Paralipomenon libros, Esdrae quoque et Esther volumina. Ad ultimum sine periculo discat Canticum canticorum, ne si in exordio legerit, sub carnalibus verbis, spiritualium nuptiarum epithalamium non intelligens vulneretur . . .
 S. Augustinus ait, lib. III Confess., cap. 5, n. 9: Itaque institui animum intendere in Scripturas sanctas, ut viderem quales essent. Et ecce video rem non compertam superbis, neque nudatam pueris, sed incessu humilem, successu excelsam et velatam mysteriis. Tumor meus refugiebat modum ejus, et acies mea non penetrabat interiora ejus. Verumtamen illa erat quae cresceret cum parvulis; sed ego dedignabar esse parvulus, et turgidus fastu mihi grandis videbar.
 Ideoque, lib. VI, Confess., cap. 5, n. 8: Cum essemus infirmi ad inveniendam liquida ratione veritatem, et ob hoc nobis opus esset auctoritate sanctarum Litterarum, jam credere coeperam nullo modo te fuisse tributurum tam excellentem illi Scripturae per omnes jam terras auctoritatem, nisi et per ipsam tibi credi et per ipsam te quaeri voluisses . . . Eoque mihi illa venerabilior et sacrosancta fide dignior apparebat auctoritas, quo et omnibus ad legendum esset in promptu, et secreti sui dignitatem in intellectu profundiore servaret, verbis apertissimis et humillimo genere loquendi se cunctis praebens et exercens intentionem eorum qui sunt leves corde, ut exciperet omnes populari sinu.
@@ -167,7 +166,7 @@ Modus, cap. 5. n. 18, autem dicendi ipse quo sancta Scriptura contexitur, quam o
 Omissis igitur, lib. De vera relig., cap. 51, n. 100, et repudiatis magis theatricis et poeticis, divinarum Scripturarum consideratione et tractatione pascamus animum atque potemus vanae curiositatis fame ac siti fessum et aestuantem, et inanibus phantasmatis tanquam pictis epulis, frustra refici satiarique cupientem: hoc vere liberali et ingenuo ludo salubriter erudiemur. Si nos miracula spectaculorum et pulchritudo delectant, illam desideremus videre sapientiam, quae pertendit a fine usque ad finem et disponit omnia suaviter.
 
 
-[0599] {#pl.220.0599}
+[599] {#pl.220.599}
 S. Bernardus, serm., 5 De adventu Domini, ait: Serva sermonem Dei; nam et ille panis vivus est et cibus mentis . . . . . . Custodi Verbum Dei; beati enim qui custodiunt illud. Ergo trajiciatur in viscera quaedam animae tuae, et transeat in affectiones tuas, et in mores tuos. Comede bonum, et delectabitur in crassitudine anima tua. Ne obliviscaris comedere panem tuum, ne arescat cor tuum, sed adipe et pinguedine repleatur anima tua.
 
 ### De secundo fidei fundamento, quod est auctoritas traditionis in rebus fidei.
@@ -180,7 +179,7 @@ Esto rudes et imperiti, seclusa auctoritate Ecclesiae, certi sint de fide versio
 In his adhuc objicitur: Fateor fieri non posse ut singuli Christiani, etiam rudes imperiti legitimum Scripturarum sensum propriis viribus assequantur. Sed si supremo Spiritus sancti lumine illustrentur, si Deus unicuique sensum aperiat ad intelligendas Scripturas, nihil obstabit quominus et ipsi Scripturas intelligant. At memini me audisse vel legisse uspiam hanc esse Protestantium opinionem, quod velint adesse Spiritum sanctum singulis fidelibus Scripturas vel legentibus vel audientibus, ut ipsis legitimum harum sensum suggerat, juxta id quod Christus promisit, « Spiritus veritatis docebit vos omnem veritatem. » Idque contendunt Apostolo confirmari, dum is refert hanc Jeremiae prophetiam: « Hoc est testamentum quod disponam domui Israel post dies illos, dicit Dominus: Dando leges meas in mentem eorum, et in corde eorum superscribam eas, et ero eis in Deum, et ipsi erunt mihi in populum; et non docebit unusquisque proximum suum et unusquisque fratrem suum; dicens: Cognosce Dominum; quoniam omnes scient me a minore usque ad majorem. » Quibus verbis videtur non obscure innui hanc esse Ecclesiae praerogativam, ut omnes omnino Christiani supremo Spiritus sancti afflatu illustrentur, ut legem Dei, et proinde Scripturas et eorum genuinum sensum intelligant . . . Respondetur: Non is est eorum Scripturae sacrae testimonium sensus. Prius enim quod protulisti ad apostolos et ad corpus Ecclesiae spectat; et si ad singulos tides extendatur sensus est a nemine haberi posse cognitionem omnis veritatis, nisi per Spiritum sanctum; neque enim omnem veritatem norunt omnes omnino Christiani, ut quotidiana experientia per se patet.
 
 
-[0600] {#pl.220.0600}
+[600] {#pl.220.600}
 Ad alterum testimonium ex Jeremia et ex Apostolo praelatum, quod spectat, certum est quoque non eum esse illius sensum, quod legem Dei et abstrusum Scripturarum sensum singuli Christiani sine magistro intellecturi sint. Is enim sensum et manifesta experientia refellitur, et aliis Scripturae locis non obscuris confutatur. « Fides, inquit Apostolus, ex auditu. Quomodo audient sine praedicante » ? Id unum ergo colligendum est ex hoc Jeremiae testimonio ab Apostolo prolato, hanc esse Novi Testamenti praerogativam, quod ita scribenda esse lex Dei in mentibus et cordibus hominum per Spiritum sanctum, ut legem hanc sine magno labore Christiani edocendi sint. Nimirum Deus ipse per gratiam suam singulorum mentibus cordibus insinuat quod ipsi a magistris docentur.
 Et certe si sensus testimoniorum hujusmodi, qui non pauci in Novo Testamento reperiuntur, is esset quod singuli omnino Christiani superno Spiritus sancti afflatu illuminandi essent, ad perspiciendum abstrusiorem Scripturarum sensum, jam nullus esset modus sectarum undique exsurgentium commentis. Se divinitus illustratum contendet Calvinus adversus Lutherum, Lutherus adversus Calvinum. Idem contendent Anabaptistae, et quotquot feret orbis fanaticos; contendet, inquam, quivis fanaticus, sibi divinitus infusum fuisse eum Scripturarum sensum, quo sua secta nititur. Sic patebunt omnia fabulis et erroribus et fallaciis. Nam potest Spiritus sanctus, Spiritus utique veritatis, sibi ipsi contradicere. Non potest revelare Luthero Christum esse revera praesentem in Eucharistia, et Zvinglio Christum reipsa abesse ab Eucharistia. Ex his collige, agnoscendam esse omnino hominibus auctoritatem supremam, quae erumpentes de religione quaestiones sine erroris formidine dirimat; alioqui patebunt omnia disputationibus; nihil nisi dubium occurret in rebus fidei, nec impediri poterit quo minus omnes « simus parvuli fluctuantes, et circumferamur omni vento doctrinae, in nequitia hominum, in astutia ad circumventionem erroris. »
 Huic incommodo occurrit ineffabili sua sapientia Deus opt. max. Nam jussit Ecclesiam ab omnibus audiri et consuli; promisitque permansuram esse ad finem usque saeculorum Ecclesiam, immaculatam utique et incorruptam, nec futurum unquam ut adversus eam portae inferi praevaleant.
@@ -191,7 +190,7 @@ Primum exemplum. Lotionem pedum omnino praetermittunt Protestantes, licet sic a 
 Alterum exemplum. Solemnis est ea lex ab apostolis in concilio Hierosolymitano sancita, qua praecipitur abstinentia a suffocatis et sanguine; a quibus tamen minime abstinemus, uti nec ipsi Protestantes abstinent. Verba ipsa concilii referre juvat: « Visum est Spiritui sancto et nobis, nihil ultra imponere vobis oneris quam haec necessaria: ut abstineatis vos ab immolatis simulacrorum, et sanguine et suffocato. » Nonnisi traditione novimus ad tempus id fuisse ab apostolis praeceptum.
 
 
-[0601] {#pl.220.0601}
+[601] {#pl.220.601}
 Itaque non possunt effugere Protestantes auctoritatem traditionis. Hanc vel inviti sequi tenentur, quidquid in contrarium effutiant.
 Nunc testimonia quorumdam Patrum de auctoritate traditionis relaturi sumus.
 Ignatius, ait Eusebius lib. III Hist. ecclesiast., cap. 36, secundus post Petrum Antiochensem Ecclesiam sortitus, cum per Asiam sub accuratissima satellitum custodia ductaretur, singularum nihilominus civitatum quas ingrederetur, Ecclesias sermonibus et cohortationibus suis confirmans monebat imprimis, ut alibi a pravis haereticorum opinionibus caverent, quae tunc primum in lucem emergere cum coepissent copiosius pullulabant, liortatusque est ut apostolorum traditionibus tenaciter inhaererent; quas quidem ad certiorem notitiam posteritatis testimonio suo confirmatas scriptis mandare necessarium duxit.
@@ -202,13 +201,13 @@ Clemens Alexandrinus, Strom., lib. I, ait: Sed qui veram quidem beatae doctrinae
 Tertullianus, De corona militis, cap. 3, ait: Hanc si nulla scriptura determinaverit, certe consuetudo corroboravit, quae sine dubio de traditione manavit. Quomodo enim usurpari quid potest, si traditum prius non est? Etiam in traditionis obtentu exigenda est, inquit, auctoritas scripta. Ergo quaeramus, an et traditio nisi scripta non debeat recipi. Plane negabimus recipiendam, si nulla exempla praejudicent aliarum observationum, quas, sine illius scripturae instrumento, solius traditionis titulo et exinde consuetudinis patrocinio vindicamus; denique ut a baptismate ingrediar, aquam adituri . . . . . . Sed et aliquanto prius in Ecclesia sub antistitis manu contestamur nos renuntiare diabolo, et pompae et angelis ejus. Dehinc ter mergitamur, amplius aliquid respondentes quam Dominus in Evangelio determinavit. Inde suscepti, lactis et meliis concordiam praegustamus, exque illa die lavacro quotidiano per totam hebdomadem abstinemus Eucharistiae sacramentum, et in tempore victus et omnibus mandatum a Domino, etiam antelucanis coelibus, nec de aliorum manu quam praesidentium sumimus Oblationes pro defunctis, pro natalitiis annua die facimus. Die Dominico jejunium nefas dicimus, vel de geniculis adorare. Eadem immunitate a die Paschae in Pentecosten usque gaudemus. Calicis aut panis etiam nostri aliquid decuti in terram anxie patimur. Ad omnem progressum, atque promotum, ad omnem aditum et exitum, ad vestitum et calceatum, ad lavacra, ad mensas, ad lumina, ad cubilia, ad sedilia, quaecunque nos conversatio exercet, frontem crucis signaculo terimus. Harum et aliarum ejusmodi disciplinarum si legem expostules Scripturarum, nullam invenies. Traditio tibi praetenditur auctrix, consuetudo confirmatrix, et fides observatrix. Rationem traditioni et consuetudini et fidei patrocinaturam aut ipse perspicies, aut ab aliquo qui perspexit disces. Interim non nullam esse credes, cui debeatur obsequium. Ergo non ad Scripturas provocandum est, nec in his constituendum certamen, in quibus aut nulla aut incerta victoria est, aut par incertae. Nam etsi non ita evaderet collatio Scripturarum, ut utramque partem sisteret, ordo rerum desiderabat illud prius proponi, quod nunc solum disputandum est. Quibus competat fides ipsa; cujus sint Scripturae, a quo et per quos, et quando et quibus sit tradita disciplina qua fiunt Christiani. Ubi enim apparuerit esse veritatem disciplinae et fidei christianae illic erit veritas Scripturarum et expositionum, et omnium traditionum christianarum.
 
 
-[0602] {#pl.220.0602}
+[602] {#pl.220.602}
 Christus (De praescript. cap. 20) quod homini agendum determinaret, quandiu in terris agebat, ipse pronuntiabat, sive populo palam, sive discentibus seorsum. Ex quibus duodecim praecipuos lateri suo allegerat destinatos nationibus magistros. Itaque uno eorum decusso, reliquos undecim digrediens ad Patrem post resurrectionem jussit ire et docere omnes gentes, tinguendas in Patrem et in Filium et in Spiritum sanctum. Statim igitur apostoli . ., assumpto per sortem duodecim Mathia in locum Judae . . . , consecuti promissam vim Spiritus sancti ad virtutes et eloquium, primo per Judaeam, contestata fide in Jesum Christum et Ecclesiis institutis; dehinc in orbem profecti, eamdem doctrinam ejusdem fidei nationibus promulgaverunt, et proinde Ecclesias apud unamquamque civitatem condiderunt, a quibus traducem fidei et semina doctrinae, caeterae exinde Ecclesiae mutuatae sunt et quotidie mutuantur ut Ecclesiae fiant. Ac per hoc et ipsae apostolicae deputantur, ut soboles apostolicarum Ecclesiarum. Itaque tot ac tantae Ecclesiae, una est illa ab apostolis prima, ex qua omnes. Sic omnes prima et apostolicae, dum una omnes unam probant unitatem, dum est illis communicatio pacis et appellatio fraternitatis, et contesseratio hospitalitatis, quae jura non alia ratio regit, quam ejusdem sacramenti una traditio.
 Hinc igitur, cap. 21, dirigimus praescriptionem: Si Dominus Jesus Christus apostolos misit ad praedicandum, alios non esse recipiendos praedicatores, quam quos Christus instituit: quia nec alius Patrem novit, nisi Filius, et cui Filius revelavit . . Quid autem praedicaveriut, id est, quid illis Christus revelaverit, et hic praescribam non aliter probari debere nisi per easdem Ecclesias quas ipsi apostoli condiderunt, ipsi eis praedicando tam viva, quod aiunt, voce, quam per Epistolas postea. Si haec ita sunt, constat proinde omnem doctrinam, quae cum illis Ecclesiis, apostolicis, matricibus et originalibus fidei conspiret veritati deputandam, sine dubio tenentem, quod Ecclesiae ab apostolis, apostoli a Christo, Christus a Deo suscepit. Reliquam vero omnem doctrinam de mendacio praejudicandam, quae sapiat contra veritatem Ecclesiarum et apostolorum, et Christi et Dei. Superest ergo uti demonstremus an haec nostra doctrina de apostolorum traditione censeatur, et ex hoc ipso an caeterae de mendacio veniant. Communicamus cum Ecclesiis apostolicis, quod nulla doctrina diversa, hoc est testimonium veritatis.
 Dogmata, ait S. Basilius, De Spirit. sanct., cap. 27, et instituta quae in Ecclesia praedicantur, quaedam habemus e doctrina scripto prodita, quaedam rursus ex apostolorum traditione in mysterio, id est in occulto, tradita recepimus; quorum utraque parem vim habent ad pietatem, nec his quisquam contradicit, quisquis sane vel tenuiter expertus est quae sint jura ecclesiastica. Nam si consuetudines quae scripto proditae non sunt, tanquam haud multum habentes momenti conemur rejicere, imprudentes gravissimum Evangelio detrimentum inferemus, imo potius ipsam fidei praedicationem ad nudum nomen contrahemus. Quod genus est, ut ejus quod primum est et vulgatissimum primo loco commemorem, ut signo crucis eos qui spem collocarunt in Christum signemus, quis scripto docuit? ut ad Orientem versi precemur, quae nos docuit Scriptura? invocationis verba cum conficitur panis Eucharistiae et poculum benedictionis, quis sanctorum in scripto nobis reliquit? Neque enim his contenti sumus, quae commemorat Apostolus aut Evangelium, verum alia quoque et ante et post dicimus, tanquam multum habentia momenti ad mysterium, quae ex traditione citra scriptum accepimus. Consecramus autem aquam baptismatis et oleum unctionis, praeterea ipsum qui baptismum accipit, ex quibus scriptis? Nonne a tacita secretaque traditione? Ipsam porro olei inunctionem, quis sermo scripto proditus docuit? Jam ter immergi hominem, unde e Scriptura haustum? Reliqua autem quae fiunt in baptismo, veluti renuntiare Satanae et angelis ejus, ex qua scriptura habemus? Nonne ex minime publicata et arcana hac traditione? Nonne ex doctrina, quam Patres nostri silentio quieto, minimeque curioso servaverunt? Pulchre quidem illi, nimirum docti arcanorum venerationem silentio conservari. Nam quae nec intueri fas est non initiatis, qui conveniebat horum doctrinam publicitus circumferri scripto? . . . Qui in primordiis Ecclesiae certos ritus praescripserunt apostoli et Patres, in occulto, silentioque mysteriis suam servavere dignitatem. Neque enim omnino mysterium est quod ad populares ac vulgares aures effertur. Haec est ratio cur quaedam citra scriptum tradita sunt, ne dogmatum cognitio propter assuetudinem vulgo veniret in contemptum. Aliud autem est dogma, aliud edictum; nam dogmata silentur, edicta vero publicantur. Est autem silentii species etiam obscuritas qua utitur Scriptura, intellectu difficilem reddens dogmatum sententiam, idque ad utilitatem in Scripturis versantium . . . . Deficiet me dies, si Ecclesiae mysteria citra scriptum tradita pergam recensere. Omitto caetera, ipsam fidei professionem, qua credimus in Patrem et Filium et Spiritum sanctum, e quibus habemus scriptis?
 
 
-[0603] {#pl.220.0603}
+[603] {#pl.220.603}
 Sufficit enim, ait S. Greg. Nyssenus, cont. Eunomium, ad nostri sermonis demonstrationem, quod habeamus a Patribus venientem ad nos traditionem, velut haereditatem quamdam per successionem ex apostolis per sanctos sequenter transmissam.
 Etiamsi, ait S. Hieronymus, Adv. Lucif., cap. 4, Scripturae auctoritas non subesset, totius orbis . . . . consensus instar praecepti obtineret. Nam et multa alia quae per traditionem in Ecclesiis observantur, auctoritatem sibi legis scriptae usurpaverunt; velut in lavacro ter caput mergitare; deinde egressos lactis et mellis praegustare concordiam, ad infantiae significationem; die Dominico et per omnem Pentecostem, nec de geniculis adorare, et jejunium solvere; multaque alia quae scripta non sunt, rationabilis sibi observatio vindicavit.
 S. Augustinus, lib. Contr. Jul., 10, n. 34, ait: Sancti Patres quod invenerunt in Ecclesia tenuerunt; quod didicerunt docuerunt; quod a patribus acceperunt, hoc filiis tradiderunt.
@@ -216,7 +215,7 @@ Saluberrimam consuetudinem tenebat Ecclesia, 1. De Baptis. cap. 7, n. 12, in ips
 Vincentius Lirinens., Com. I, cap. 3, ait: In ipsa item Ecclesia catholica magnopere curandum est, ut id teneamus quod ubique, quod semper, quod ab omnibus creditum est. Hoc est etenim vere proprieque catholicum, quod ipsa vis nominis ratioque declarat, quae omnia fere universaliter comprehendit. Sed hoc ita demum fiet, si sequamur universalitatem, antiquitatem, consensionem. Sequemur autem universalitatem hoc modo: si hanc unam fidem veram esse fateamur, quam tota per orbem terrarum confitetur Ecclesia; antiquitatem vero ita, si ab iis sensibus nullatenus recedamus, quos sanctos majores ac patres nostros celebrasse manifestum est; consensionem quoque itidem, si in ipsa vetustate omnium vel certe pene omnium sacerdotum pariter et magistrorum definitiones sententiasque sectemur. Christianus, cap. 4, si se aliqua Ecclesiae particula ab universali communione praeciderit, si contagio totam commaculare Ecclesiam conetur . . . , providebit ut antiquitati inhaereat, quae prorsus jam non potest ab ulla novitatis fraude seduci. Omnino curabit ut paucorum temeritati vel inscitiae si quae sunt universaliter antiquitus universalis concilii decreta praeponat. Operam dabit ut collatas inter se majorum consulat interrogetque sententias, eorum duntaxat qui diversis licet temporibus et locis, in unius tamen Ecclesiae catholicae communione et fide permanentes, magistri probabiles exstiterunt; et quidquid non unus aut duo tantum, sed omnes pariter uno eodemque consensu aperte, frequenter, perseveranter tenuisse, scripsisse, docuisse cognoverit, id sibi quoque intelligat absque ulla dubitatione credendum.
 
 
-[0604] {#pl.220.0604}
+[604] {#pl.220.604}
 Nihil novandum, cap. 9, nisi quod traditum est.
 Annuntiare ergo aliquid Christianis catholicis praeter id quod acceperunt nunquam licuit, nunquam licet, nunquam licebit, et anathematizare eos qui annuntiant aliquid praeterquam quod semel acceptum est, nunquam non oportuit, nunquam non oportet, nunquam non oportebit.
 Christi vero Ecclesia, cap. 32, sedula et cauta depositorum apud se dogmatum custos, nihil in his nunquam permutat, nihil minuit, nihil addit, non amputat necessaria, non apponit superflua, non amittit sua, non usurpat aliena; sed omni industria hoc unum studet ut vetera fideliter sapienterque tractando, si qua illa sunt antiquitus informata et inchoata accuset et poliat; si qua jam expressa et enucleata consolidet, firmet; si qua jam confirmata et definita custodiat. Denique quid unquam aliud conciliorum decretis enixa est, nisi ut quod antea simpliciter credebatur, hoc idem postea diligentius crederetur; quod antea lentius praedicabatur, hoc idem postea instantius praedicaretur. Antiqua, cap. 39, sanctorum Patrum consensio . . . . praecipue in fidei regula magno nobis studio et investiganda est et sequenda . . . . Sed eorum duntaxat Patrum sententiae conferendae sunt, qui in fide et communione catholica sancte, sapienter et constanter viventes, docentes et permanentes, vel mori in Christo fideliter, vel occidi pro Christo feliciter meruerunt, quibus tamen hac lege credendum est ut quidquid vel omnes vel plures uno eodemque sensu manifeste, frequenter, perseveranter, velut. quodam consentiente sibi magistrorum consilio, accipiendo, tenendo, tradendo firmaverint, id pro indubitato, certo ratoque habeatur; quidquid vero, quamvis ille sanctus et doctus, quamvis episcopus, quamvis confessor et martyr, praeter omnes aut etiam contra omnes senserit, id inter proprias et occultas et privatas opiniunculas a communis, publicae et generalis sententiae auctoritate secretum sit.
@@ -226,7 +225,7 @@ Eadem scilicet est prorsus traditionis auctoritas cum auctoritate Scripturae ver
 Sed dicitur: Quis certo scit non fuisse adulteratum verbum Dei, dum per tot ora, per tot saeculorum successiones ad nos usque transmeavit? Respondetur quod id fieri non potuisse constat: 1o quia Ecclesia spiritu Dei regitur, nec potest fieri ut erret unquam circa fidem; 2o quia Ecclesia regulam habet certam, qua verae traditiones a falsis secernantur. Haec autem in eo posita est, teste, post S. Augustinum. Vincentio Lirinensi, quod solum id habeatur pro tradito ab apostolis quod ubique docet vel servat diffusa per totum orbem Ecclesia, nec tamen aliquo certo tempore institutum fuisse cognoscitur. Et haec regula vocatur certa quia fieri non potest, ut diffusi per totum orbem Christiani, qui nullam habent inter se consiliorum societatem, qui non minus moribus et ingeniis et usibus (si fidem excipies), quam regionibus a se invicem disjuncti sunt; fieri non potest, inquam, ut ii in rebus quae ad religionem pertinent idem omnino doceant, idem servent, nisi id acceperint ab eodem magistro, qui discipulos suos per totum terrarum orbem miserit iisdem instructos praeceptis et mandatis.
 
 
-[0605] {#pl.220.0605}
+[605] {#pl.220.605}
 Objicitur adhuc: Quid si sensim incuria praepositorum seminatum et receptum aliquid per Ecclesiam fuerit contra Christi doctrinam, contra sanctiones apostolicas, nemine nisi post longa temporum spatia rem advertente?
 Respondetur, id fieri nequisse, si quaestio sit de re alicujus momenti, quod quidem sic demonstratur: 1o Christus promisit nunquam futurum ut Ecclesia erret in fide. 2o Est prorsum alienum ab hominum ratione et moribus, receptam ubique terrarum doctrinam et consuetudinem nemine advertente, nemine contradicente, subverti. Norunt omnes quas turbas, quas contradictiones excitare soleat rerum novarum molitio. 3o Si quis unquam novum dogma, novos in Ecclesiam mores invehere tentaverit, statim hunc deprehensum, confutatum, damnatum fuisse docet omnium saeculorum experientia, ut patet ex iis haeresibus quae unoquoque fere saeculo prodierunt. 4o Quod an apostolis ad nos usque traditione manavit, id scriptum subinde est a sanctis Patribus, qui singulis aetatibus floruerunt; refert unusquisque quid suo tempore sentiat, quid observet Ecclesia, hujus quoque rei vel vestigia, vel certa argumenta exstant in conciliis, in libris liturgicis, in aliis ejusmodi antiquitatis ecclesiasticae monumentis, libri illi jam pridem toto terrarum orbe diffusi sunt. Non potest traditio falsa pro vera supponi, quod spectat ad mores vel dogmata, quin simul adulterentur et corrumpantur scripta illa omnia ex quibus eruuntur verae et genuinae traditiones. Illud autem fieri posse qui in animum induxerit, nae is insanire videatur. Certumque et certissimum ergo est quod quidquid nunc Ecclesia credit id credederit jam ab apostolorum temporibus.
 Et de observationibus ecclesiasticis, quidquid per totam Ecclesiam sic observatur, ut ignoretur hujus observationis initium, v. gr., jejunium quadragesimale, signum crucis, baptisma parvulorum, etc., hoc ab apostolis ad nos traditione manasse certissimum est . . . . . .
@@ -239,13 +238,13 @@ In conciliis sedent episcopi, alii ut judices, alii ut assertores et vindices ca
 Soli episcopi sedent ut judices de jure. Sunt tamen alii quibus ex primaeva consuetudine jus suffragii concessum est ab Ecclesia, puta praepositi generales ordinum religiosorum et abbates, imperatores, reges, principes, vel missi ab iis oratores vel magistratus sedent ut assertores et vindices canonum et publicae tranquillitatis . . . . . . Sedent presbyteri, stant diaconi caeterique rerum ecclesiasticarum periti, ad ventilandas et discutiendas hinc inde controversias, ut, rebus mature discussis, et auditis consultorum votis, statuant judices quid duxerint esse definiendum. Vetus est in Ecclesia consuetudo congregandi in Ecclesia concilia; etenim jam a temporibus apostolorum invaluit. Ipsi subortas quaestiones graves inter conversos ex Judaeis vel ex gentibus fideles habito Hierosolymis concilio diremerunt, his verbis solemnibus: « Visum est Spiritui sancto et nobis. » Et his verbis usi sunt apostoli ut intelligamus sacrosanctis conciliis praeesse Spiritum sanctum ipsumque per Patres congregatos loqui.
 
 
-[0606] {#pl.220.0606}
+[606] {#pl.220.606}
 Conciliorum generalium definitio de fide certa est et erroris expers, quia haec concilia repraesentant universam Ecclesiam cui promissa a Christo est aeterna in recta fide stabilitas. « Portae inferi non, etc. » Ejusdem auctoritatis est caeterorum conciliorum definitio, si accesserit totius Ecclesiae consensus, quia ubi constat de totius Ecclesiae fide. sive Ecclesia sit congregata in generalibus conciliis, sive per totum orbem diffusa, consensum suum praebeat conciliis particularibus, perinde est. Satis est si constet de totius Ecclesiae fide. Quam enim fidem diffusa per totum orbem Ecclesia tenet; certum est hanc esse consentaneam traditioni, inconcussae utique fidei nostrae regulae. Hoc ut intelligatur, revocandum in mentem est fidei depositum Scriptura sacra et traditione contineri, duplicemque hanc esse fidei nostrae certissimamque normam. Ergo ubi de fide quaestiones excitantur, consulit Ecclesia Scripturam et traditionem. Et si quaestio sit de genuina intelligentia Scripturarum, ut fere semper usuvenit; nam obscuris Scripturarum sententiis abusi sunt semper haeretici ad suam et aliorum perditionem, inquit Petrus apostolus; tunc Scripturarum sensum genuinum Ecclesia a traditione accipit: nimirum traditio subortis quaestionibus antiquior et ad tempora apostolica continua successione recurrens, una et certa via est intelligendi quem Scripturarum sensum ab apostolis acceperit Ecclesia. Jam diximus id unum haberi pro traditione divina et apostolica quod tenet et tenuit semper Ecclesia per totum orbem diffusa. Variae sunt rationes certo intelligendi num in unum vel dogma vel usum omnes omnino Ecclesiae conveniant. Primo si convocentur omnes omnium omnino Ecclesiarum episcopi, quibus creditum est fidei depositum, ut singuli dicant quae sit Ecclesiae suae traditio circa subortam quaestionem. Id fit in conciliis generalibus. Sed quia non ita facile congregantur ejusmodi concilia, alia via est expeditior juxta et frequentior certo cognoscendi quae sit Ecclesiae traditio. Suum fert summus pontifex de proposita quaestione judicium; accedit singularum Ecclesiarum toto orbe consensus. Aliquando ferunt judicium episcopi in conciliis vel provincialibus vel nationalibus aggregati, Romam et ad caeteras Ecclesias haec judicia referuntur, confirmantur a Romano pontifice; accedit omnium Ecclesiarum consensus; agnoscunt singulae in hoc judicio quam profitentur fidem. Consensus hic Ecclesiarum in rem ab uno particulari concilio definitam certissimum est traditionis argumentum eamdemque obtinet auctoritatem ac concilium generale. Quamplurima exstant exempla haeresum hac multiplici via proscriptarum sive per concilia oecumenica, sive per summos pontifices, sive per episcopos, sive per concilia particularia, accedente totius Ecclesiae consensu. Quin et concilia quaedam quae non fuerunt oecumenica convocatione, accedente Ecclesiae consensu habita sunt pro oecumenicis. Tale fuit concilium primum Constantinopolitanum, in quo proscripta est haeresis Macedonii. Id in oecumenicis secundum numeratur, nec fuit convocatione nisi nationale totius Orientis; sed accedente consensu Occidentis oecumenicum evasit. Contra autem concilium Sardicense oecumenicum fuit convocatione, non exitu, ut asserunt plerique theologi, quia non accessit totius Ecclesiae consensus. Quod de fide diximus, dictum puta de disciplina et moribus Ecclesiae. Plures sunt canones circa disciplinam et mores a provincialibus conciliis conditi, qui cum ab universa Ecclesia recepti sint, auctoritatem habent oecumenicam, dicunturque merito « canones Spiritu sancto conditi, et totius orbis reverentia consecrati. »
 Scimus omnes Ecclesiam pro haereticis habere et sinu suo expellere eos qui eam definientem in fide non audiunt, juxta illud: « Si quis Ecclesiam non audierit, sit, etc. »
 Quaeritur adhuc quae ratio sit habenda sententiae sanctorum Patrum in rebus fidei. Ad haec respondetur Ecclesiam Patres venerari ut testes traditionis suo quemque saeculo. Si quis eorum unus a caeteris dissentiat, non magni facienda ejus hac in re sententia. Maximi facienda est sententia omnium vel plurimorum idem sentientium. Ubi sancti Patres alii aliud sentiunt, nihil ut plurimum definit Ecclesia, quia cum traditio ea de re certa nec una sit, non habetur pro traditione divina, vel apostolica. Hinc oritur inter catholicos theologos opinionum varietas de rebus ad fidem non pertinentibus
 
 
-[0607] {#pl.220.0607}
+[607] {#pl.220.607}
 At, circa haec, quaenam amplectenda est sententia in rebus ad fidem non pertinentibus, in quibus nihil definivit Ecclesia, nec una est theologorum opinio?
 Respondetur, quod tunc per Ecclesiam licet ad utramlibet partem se recipere. Quam quisque opinionem veriorem putat eam amplecti tenetur. Sed adhibenda cautio duplex: 1o sic nos affectos esse necesse est, ut opinionem deponamus et subjiciamus nos ex animo Ecclesiae, si forte Ecclesia definiat tandem aliud ab eo quod sentimus; 2o servanda pax et charitas est cum iis qui aliud a nobis sentiunt. Nihil enim debet esse antiquius pace et charitate: « In necessariis unitas, in dubiis libertas, in omnibus charitas servetur. »
 Et de his ad fidem non pertinentibus dicit adhuc sanctus Augustinus: Quod enim neque contra fidem neque contra bonos mores esse convincitur, indifferenter est habendum, et propter eorum inter quos vivitur societatem servandum est.
@@ -262,7 +261,7 @@ Sed accedat confirmatio ex Patribus. S. Cyprianus, l. II, epist. I, ad Stephanum
 Holden., lib. I De resol. fid., cap. 9, ait: Stabilita jam catholicae traditionis certitudine, eaque in unitate sua praecipue constituta, superest investigandum, qua via quove medio cognoscenda sint divinitus revelata et instituta, quae huic innituntur traditioni. Cum autem universum quid seu catholicum sit quod inquirimus (traditio scilicet universalis) constat evidentissime a nullo particulari et singulari homine sub hac petendum esse ratione. Quidquid enim declarare aut denuntiare valeat quivis particularis, quicunque ille fuerit, traditionis universalis rationem habere nequit sub hoc praeciso particularis denuntiationis titulo, licet fortassis ei possit competere haec ratio, eo quod universim et catholice idem ipsum sit et unius et totius societatis judicium. Imo tametsi plurimorum fuerit in concilio congregatorum testimonium, nisi universum et catholicum sit, traditionis certitudinem perfectam non habet. Ex his clare consequitur Ecclesiae Christi pastores et rectores, quamcunque alias habeant autoritatem, veritatum revelatarum esse tantummodo custodes et testes; fidelissimos quidem et invictissimos, sive sparsim per orbem universum in suis sigillatim dioecesibus et parochiis greges suos docentes et regentes, sive in debitis circumstantiis et conditionibus universim congregatos et consentientes. Verum articulorum fidei conditores audeat eos nemo vere catholicus et perspicax astruere. Omnem puta fidei revelatae articulum Dei revelantis auctoritati pernecessario inniti, novas autem communicari Ecclesiae revelationes, quae fidei catholicae dogma fundent, nullus agnovit catholicus; ac ideo fidei revelatae et catholicae articulorum numerum augeri posse, vel est ignorantis, vel calumniantis oratio. Christum igitur veritatum revelatarum et divinarum institutionum solum et unicum fundatorem ac conditorem fuisse, tanquam axioma indubitatum apud catholicos omnes, praesupponimus. Hanc veritatem subsequitur altera quam habet S. Augustinus, ep. 118 ad Jan.: Quae Christus praescripsit ea nemo audet variare, ut puta, sicut nequit Ecclesia novum aliquod divinitus revelatum aut institutum, fidei scilicet catholicae articulum tradere, condere, aut fidelibus obtrudere, ita neque in totius Ecclesiae potestate ac auctoritate situm est veritatem aliquam a Christo revelatam, aut institutionem divinitus editam, vel minime variare aut immutare, sub hoc, inquam, anathemate: « Non praeteribit unum iota, aut unus apex a lege »
 
 
-[0608] {#pl.220.0608}
+[608] {#pl.220.608}
 Statuendum ergo posse concilium generale certissime et absque omni erroris periculo denuntiare et declarare (quod alii vocant, decernere et definire,) quidquid sit directe et expresse divinitus revelatum aut institutum. Quod non aliud est quam posse hos omnes simul episcopos, et unumquemque seorsum testificari, quid in suis singulis et universis provinciis, vel creditur, vel exercetur, tanquam doctrinae revelatae articulus, aut divinitus institutum religionis exercitium . . . Episcopi et rectores Ecclesiae judicant in concilio generali velut praeceptores et doctores, populus vero tanquam discipuli discere et obedire tenentur.
 
 ### CONCILIA GENERALIA.
@@ -281,7 +280,7 @@ II. Anno 381, Constantinopolitanum secundum oecumenicum a Theodosio convocatum c
 III. Anno 431, Ephesinum tertium oecumenicum a Theodosio convocatum, cui praefuerunt legati pontificis Romani Coelestini, celeberrimum fuit ducentorum episcoporum, a quibus Nestorius duas personas in Christo admittens, anathemate percussus fuit, quique virginem Mariam dicendam esse matrem Dei negabat, sed tantum Christi matrem. Vicesima secunda die Junii fuit inchoatum anno 431, in quo iterum proscripta fuit haeresis Pelagii.
 
 
-[0609] {#pl.220.0609}
+[609] {#pl.220.609}
 IV. Anno 451, celebratum fuit Chalcedonense oecumenicum quartum, sexcentorum triginta episcoporum et quatuor legatorum sanctissimi Patris Leonis, cui interfuit imperator Marcianus cum imperatrice Pulcheria, magno senatorum et magistratuum ordine comitante, octava die Octobris inceptum est et in prima Novembris finitis tredecim Actionibus seu sessionibus, absolutum est; in quo concilium Ephesinum, anno 449 habitum cum Dioscoro et Eutyche qui naturas in Christo confundebant vel personas dividebant, condemnatum est.
 V. Anno 553, Constantinopolitanum II, quintum oecumenicum a Justiniano convocatum invito Vigilio pontifice Romano, qui postea tamen illud approbavit; et inde inter oecumenica annumeratum fuit; in quo errores Origenis, tum Tria Capitula damnata sunt.
 VI. Anno 680, Constantinopolitanum III sextum oecumenicum convocatum, et anno sequenti finitum, in quo quinque priora concilia probata fuere et contra Monothelitas definitum duas esse in Christo voluntates, Honorius quoque papa damnatus est.
@@ -310,7 +309,7 @@ XIV. Anno 1274, Lugdunense II decimum quartum oecumenicum sub Gregorio X de recu
 XV. Anno 1311, Viennense, oecumenicum decimum quintum, praeside Clemente V. Cui interfuerunt reges Galliarum. Angliae et Arragoniae, patriarchae Alexandrinus, Antiochenus et episcopi plures quam trecenti. Ordo Templariorum in eo abolitus est, damnata Fratricellorum, Dulcimistarum, Beguardorum et Beguinarum haeresis, et de recuperanda Terra Sancta actum est.
 
 
-[0610] {#pl.220.0610}
+[610] {#pl.220.610}
 XVI. Anno 1409, Pisanum, habetur in Gallia decimum sextum oecumenicum, eo quod a cardinalium collegio servatis omnibus juris formulis fuerit convocatum, sede vacante propter electos simul duos pontifices qui sedem Romanam ambiebant, et uterque tum Benedictus XIII et Gregorius XII depositi sunt, et in eorum loco suffectus Alexander V qui concilium illud approbavit et Constantiensem sequentem synodum indixit.
 XVII. Anno 1414, Concilium Constantiense habetur in Gallia decimum septimum oecumenicum vocatum, eo quod a Joanne XXIII, Alexandri V legitimo successore convocatum fuerit tanquam appendix et continuatio concilii Pisani, in quo Joannes XXIII sponte pontificatum abdicavit ad sedandum schisma, et in ejus locum Martinus V electus est, qui probavit quaecunque gesta fuerant in concilio. Haereses Viclefi et Joannis Hus proscriptae sunt, anno 1414 incoeptum et 1418 absolutum.
 XVIII. Anno 1429, Basileense in agro Ticinensi inceptum, postea Siennae continuatum, ab Eugenio IV, deinde Basileae convocatum, qui sexdecim priores sessiones probavit, et alias irritavit a vicesima sexta inclusive, quas etiam Ecclesia Gallicana viginti sex sessiones priores quae ad solam fere Bohemorum condemnationem pertinent approbandas retinuit. quibus decretum de immaculata Virginis Mariae Conceptione tricesimae sextae sessionis sacrae Theologiae Parisiensis Facultas adjunxit. Eam synodum Eugenius IV Ferrariam transtulit, postea Florentiam.
@@ -330,7 +329,7 @@ AMBROSIUS (S.), Mediolan. episc., XIV, 862 , 1396, 1758; XV, 201, 203, 268, 508,
 AUGUSTINUS (S), Hipponens. episc., XXXII, 603 , 605 , 643 , 921 , 1080 ; XXXIII, 375 , 377 - 379 ; XXXIV, 130 , 169 ; XXXVI, 1414 ; XXXVII, 20, 21, 171, 232; XXXVIII, 76 , 111 , 134 , 135 et seqq., 139 , 179 , 242 , 278 , 279 , 286 , 312 et seqq., 316 , 523 , 617 , 618 , 761 , 775 et seqq., 791 ; XXXIX, 75 et seqq., 89, 90, 91, 355; XL, 142 , 748 .
 
 
-[0611] {#pl.220.0611}
+[611] {#pl.220.611}
 BERNARDUS (S.), abb., CLXXXII, 349 , 623 ; CLXXXV, 947 .
 CANUTUS, rex, CLI, 1171 .
 CASSIANUS, presbyt., L, 270, 296.
@@ -386,7 +385,7 @@ ARNOBIUS, V, 1228.
 BERENGOSUS, abb., Trevirens., CLX, 975 .
 
 
-[0612] {#pl.220.0612}
+[612] {#pl.220.612}
 BERNARDUS, abb., CLXXXII, 737 ; CLXXXIII, 708 , 819 , 828 ; CLXXXIV, 313 ; CLXXXV, 227 , 471 .
 BRUNO (S.), Carth. institutor, 454.
 BRUNO (S.), Signiacens. episc., LLXIV, 101, 457.
@@ -440,7 +439,7 @@ ALCUINUS, abbas, C, 104, 144, 188, 446, 447, 963, 966; CI, 462 , 463 , 468 , 471
 ALEXANDER II, papa, CXLVI, 147 , 1460 , 1461 .
 
 
-[0613] {#pl.220.0613}
+[613] {#pl.220.613}
 AMBROSIUS (S.), Mediolanens. episc., XIV, 333 - 335 , 351 , 352 , 1002 , 1016 , 1028 , 1444, 1222, 1233, 1260, 1291, 1313, 1443, 1472 et seqq., 1479, 1513, 1514, 1516, 1834; XV, 44, 217, 223, 225, 249, 253, 307, 308, 357, 450, 451, 456 et seqq., 460, 517, 1017, 1028, 1082, 1163, 1217 , 1314 , 1392 .
 ANASTASIUS, Roman. abb., CXXVII, 1034 ; CXXVIII, 109.
 ANSELMUS (S.), episc. Havemergens., CLXXXVIII, 1107.
@@ -489,7 +488,7 @@ HARIULFUS, Aldenburg. abb., CLXXIV, 1225 .
 HAYMO, Halberst. episc., CXVI, 705 ; CXVIII, 898 et seqq., 901 .
 
 
-[0614] {#pl.220.0614}
+[614] {#pl.220.614}
 HERBERTUS DE BOSEHAM, S. Thomae, cleric. a secretis, CXC, 929.
 HERIGERUS, Lobiens. abb., CXXXIX, 1014, 1026.
 HERMANNUS, ex Judaeo Christian., CLXX, 825 .
@@ -546,7 +545,7 @@ RUPERTUS, Tuitiens. abb., CLXVII, 416 , 668 , 1173 , 1410 , 1518 ; CLXVIII, 120,
 SIGEBERTUS, Gemblacensis, CLX, 761 .
 
 
-[0615] {#pl.220.0615}
+[615] {#pl.220.615}
 SMARAGDUS, abb., CII, 594 , 791 , 792 , 970 .
 STEPHANUS. DE MURETO (S.), ord. Grandimont, CCIV, 1011 , 1018 , 1025 , 1127 .
 SYMPHORIUS AMALARIUS, chorepisc., CV, 965 .
@@ -573,7 +572,7 @@ De hac virtute, spe scilicet theologica, consulantur Patres qui infra hic citant
 ADALGERUS, incertae sedis episc., CXXXIV, 934 .
 
 
-[0616] {#pl.220.0616}
+[616] {#pl.220.616}
 ALANUS DE INSULIS, CCX, 135 .
 ALCUINUS, abb., CI, 616 , 78 .
 AMBROSIUS (S.), episc. Mediol., XIV, 230 , 503 , 816 , 1005 , 1077 , 1223, 1282, 1321, 1348, 1418, 1419, 1442, 1475, 1510, 1699; XV, 518, 1081.
@@ -629,7 +628,7 @@ Licet, Dei amoris, et charitatis nominibus, theologice loquendo, unum intelligat
 Charitas, seu amor Dei, est donum Dei quo fit ut diligamus Deum propter ipsum super omnia, et proximum propter Deum sicut nos ipsos.
 
 
-[0617] {#pl.220.0617}
+[617] {#pl.220.617}
 Explicatur, scilicet, est donum Dei. Hanc enim largitur solus Deus; hanc habere nemo potest a semetipso. « Charitas Dei diffusa est in cordibus nostris per Spiritum sanctum, » inquit Apostolus. Necesse est autem, inquit S. Augustinus, ut parum diligat Deum, qui non ab illo, sed a seipso bonum se arbitratur effectum.
 Quo fit, dicimus, ut diligamus Deum propter ipsum, hoc est, ut amemus Deum, nec amoris praemium aliud expetamus ullum, nec causam aliam amoris habeamus ullam, quam Deum ipsum.
 Super omnia, pergimus, hoc est, amori Dei praeferamus nihil, non nosmetipsos, non aliud quidquam.
@@ -642,7 +641,7 @@ Et quis est sensus adhuc horum verborum ex Moyse, « Erunt verba haec . . . . li
 Id ipsum a Paulo apostolo praecipitur Christianis: « Sive manducatis, inquit, sive bibitis, sive aliud quid facitis, omnia in gloriam Dei facite. » Quod quidem non eo sensu ab Apostolo dictum existima, ut quidquid fit sine charitate habituali, vel etiam actuali, proprie ac stricte dicta, eo ipso verum sit peccatum, nullamque in ordine salutis laudem mereatur. Actus quippe fidei, spei, timoris supernaturalis, et aliarum virtutum moralium, quibus homo peccator, coelesti aspirante et adjuvante gratia, sibi ad justitiam viam parat, vera peccata nec sunt nec dici possunt. Quamvis enim absente charitate plenam, perfectam, ac saluti assequendae parem laudem illa non habeant, habent tamen aliquam etiam in ordine salutis, ex divina scilicet gratia, qua mediante eliciuntur; quam quidem gratiam S. Augustinus interdum bonam voluntatem appellat et amorem recti. Praeceptum scilicet dilectionis, cum affirmativum sit, non obligat semper ac pro semper. Mens igitur Apostoli haec videtur esse, ut nihil unquam homo faciat, quod sit contra charitatem et legem Dei, ut Deo nihil praeferat, ut cor ejus non scindatur in duas partes, quarum una sit pro Deo et altera pro creatura, ut omnia referat ad Deum saltem indirecte et interpretative. Quidquid porro in homine boni est, totum illud in Deum, boni totius fontem et auctorem, quasi proprio pondere relabitur. Atque hoc sensu praeceptum amoris Dei negativum aliquid includere, nec semper, nec pro omni tempore obligare affirmant omnes theologi post S. Thomam, qui ait: Aliquis totum cor suum ponit in Deo, ita scilicet quod nihil cogitet vel velit quod divinae dilectioni sit contrarium.
 
 
-[0618] {#pl.220.0618}
+[618] {#pl.220.618}
 ABAEARDUS PETRUS, abbas Rugensis, CLXXVIII, 1748 .
 ADAMUS SCOTUS, ordin. Praemonstrat., CXCVIII, 146 , 507 , 547 , 817 .
 ADAMUS, Perseniae abb., CCXI, 596 , 631 , 683 .
@@ -679,7 +678,7 @@ ISIDORUS (S.), Hispalensis episcop., LXXXII, 147 ; LXXXIII, 9 , 92 , 623 , 688 ,
 JULIANUS POMERIUS, LIX, 507.
 
 
-[0619] {#pl.220.0619}
+[619] {#pl.220.619}
 LEO MAGNUS (S.), pap., LIV, 448 , 449 , 456 , 465 .
 PAULINUS (S.), Aquil. patriarch., XCIX, 197 , 214 -217.
 PAULUS (S.), papa, LXXXIX, 1147 .
@@ -709,14 +708,14 @@ Haec dilectio, qua nos, ut par est, diligimus, charitas etiam dicitur; est enim 
 INNOCENTIUS III, papa.--Sunt autem hae auctoritates quae formam praeferunt charitatis: « Diliges Dominum Deum tuum ex toto corde tuo . . . , et proximum sicut te ipsum . . . etc. . . » Augustinus ait: Omnia quaecunque facimus sine charitate, nihil nobis prosunt; fatuum et inane studium expendimus, si non habemus charitatem, quae Deus est. Item S. Gregorius: Tanto amplius rubigo peccatorum consumitur, quanto igne charitatis crematur cor peccatoris . . . Unde ex his sic procedendum: Quis praeditus Tulliana eloquentia, quis omniformatus sapientia sufficit laudes charitatis exprimere, ejusque virtutes ad unguem exprimere? Haec est charitas, quae docet illecebras fugere, voluptates calcare, carnis cohibere concupiscentias, desideria illicita frangere, honores contemnere, postremo universa blandimenta respuere. Dilectio ut mors est fortis. Nam sicut illa sensum carnis, sic ista affectum carnalis concupiscentiae punit. Dura est sicut infernus aemulatio, quia hos quos intus trahit desiderium aeternorum, non solum blanda respuere, sed etiam adversa, pro eo quod diligit adipiscendo, cogit tolerare. Haec est charitas quae Abel martyrem fecit, Abraham de terra sua eduxit. Haec Joseph in Aegypto servavit. Haec est flamma quae tribus pueris in fornace flammam exstinxit. Haec est charitas omnium bonorum maxima, cui nihil sapit extraneum, vel asperum, vel confusum, virtutes caeteras munimine suae perfectionis solidans. Quisquis in ejus radice se inserit, nec a viriditate deficit, nec a fructibus evanescit, quia fecunditatis opus efficaciter non amittit. De hac Isidorus ait: « Nullum praemium pensatur sine charitatis amore; quamvis recte credat, tamen sine charitate ad beatitudinem pervenire non potest, quia tanta est charitatis virtus, ut etiam prophetia et martyrium sine illa nil esse credatur. Charitas omnium virtutum obtinet principatum. »
 
 
-[0620] {#pl.220.0620}
+[620] {#pl.220.620}
 Haec est charitas, quae tantum in Deum praevaluit, quod eum de sede supernae majestatis ad infirmitatem nostrae humanitatis adduxit, vulneravit impassibilem, ligavit insuperabilem, traxit incommutabilem, aeternum fecit mortalem. Si tantum potuit charitas in Deum, quantum homo deberet posse in seipsum? Si Deus propter hominem tanta pertulit, quid homo propter Deum tolerare recusabit? Pudeat te, homo, non subjici charitati, quae sibi subjecit auctorem mundi, non pudeat subjici charitati lutum, quae sibi subjecit et figulum. Charitas omnium virtutum est origo; charitas mentem hominis illuminat, conscientiam mundat, animam laetificat, Deum demonstrat. Animam in qua charitas habitat, superbia non inflat, invidia non devastat, ira non vexat, avaritia non excaecat, tristitia mala non dissipat, gula non inflammat, luxuria non coinquinat. Semper munda est, semper quieta, semper casta, semper laeta, semper pacifica, semper benigna, semper modesta. In adversis secura, in prosperis non elata . . . , CCXVII, 761 - 764 .
 JULIANUS POMERIUS.--Charitas est recta voluntas ab omnibus terrenis ac praesentibus prorsus aversa, juncta Deo inseparabiliter et unita, igne quodam sancti Spiritus a quo est et ad quem refertur incensa, inquinamenti omnis extranea, corrumpi nescia, nulli vitio mutabilitatis obnoxia, supra omnia quae carnaliter diliguntur excelsa, affectionum omnium potentissima, divinae contemplationis avida, in omnibus semper invicta, summa actionum bonarum, salus morum, finis praeceptorum coelestium, mors criminum, vita virtutum, virtus pugnantium, palma victoriarum, anima sanctarum mentium, causa meritorum bonorum, praemium perfectorum. In peccatis suis mortuos suscitat, languentes sanat, perditos instaurat, spem desperatis inspirat, pacificas mentes inhabitat; fructuosa in poenitentibus, laeta in proficientibus, gloriosa in perseverantibus, victoriosa in martyribus, operosa in omnibus omnino fidelibus. Quam fides concipit, ad quam spes currit, cui profectus omnium servit, ex qua quidquid est boni operis vivit; sub qua obedientia crescit, per quam patientia vincit; propter quam carnalia blandimenta devotio religiosa contemnit; sine qua nullus Deo placuit, cum qua nec potuit aliquis peccare, nec poterit. Haec est charitas vera, germana, perfecta, quam excellentiorem viam nominat Apostolus . . . , LIX, 493-497.
 PETRUS LOMBARDUS, Parisiens. episcop.--Charitas est dilectio qua diligitur Deus propter se et proximus propter Deum vel in Deo. Haec habet duo mandata; unum pertinens ad dilectionem Dei, quod est maximum in lege mandatum, et alterum pertinens ad diligendum proximum illi simile: « Diliges Dominum Deum tuum, etc, et proximum sicut teipsum. » Ex una eademque charitate Deum proximumque diligimus. Una est charitas, et duo praecepta, quia qua charitate Deum diligimus, hoc est propter Deum, eadem proximum diligimus, hoc est propter Deum; duo praecepta sunt, quia duo motus in mente geruntur, cum Deus diligitur et proximus; movetur enim mens ad diligendum Deum, movetur et ad diligendum proximum; et multo magis erga Deum, quam erga proximum.
 Consequenter modum utriusque dilectionis advertamus. Haec regula dilectionis divinitus constituta est, ut Deum propter se ex toto corde, et proximum diligas sicut teipsum, id est ad quod et propter quod te ipsum diligere debes. In bono enim et propter Deum te ipsum diligere debes; in bono ergo diligendus est proximus, non in malo et propter Deum. Proximum vero, omnem hominem oportet intelligi, quia nemo est cum quo sit operandum male. Qui ergo amat homines, vel quia justi sunt, vel ut justi sint, amare debet; hoc est in Deo, vel propter Deum. Sic enim et seipsum amare debet, scilicet in Deo vel propter Deum, id est quia justus est, vel ut justus sit. Qui enim aliter se diligit, injuste se diligit, quia ad hoc se diligit, ut sit injustus; ad hoc ergo ut sit malus, non ergo jam se diligit . . . Dilectionis Dei modus est ut omnes cogitationes, et omnem vitam, et omnem intellectum in illum conferas, a quo habes ea quae confers illi. Sic nulla pars vitae nostrae vacare debet, sed quidquid venit in mentem, illuc rapiatur quo dilectionis impetus currit . . . CXCII, 812 , 814 .
 
 
-[0621] {#pl.220.0621}
+[621] {#pl.220.621}
 ABAELARDUS PETRUS, abbas Rugensis, CLXXVIII, 1569 , 1570 , 1574 , 1695 .
 ADALGERUS, episc., CXXXIV, 917 .
 ADAMUS SCOTUS, Praemonstrat. ordin., CXCVIII, 41 , 259 , 265 .
@@ -752,7 +751,7 @@ GERHOHUS, Reichersp. praeposit., CXCIII, 1623 .
 GODEFREDUS, Stabulens. monach., CXLIX, 381 .
 
 
-[0622] {#pl.220.0622}
+[622] {#pl.220.622}
 GRATIANUS, CLXXXVII. 234 , 1565.
 GREGORIUS MAGNUS (S.), papa, LXXV, 305 , 416 ; LXXVI, 846 , 1062 , 1067 ; LXXVII, 545 , 559 , 566 , 567 et seqq, 571 , 881 , 907 , 935 , 983 , 1050 ; LXXIX, 47 , 77 , 272 , 318 , 483 , 538 . 542 , 557 , 565 , 573 .
 GREGORIUS (S.), Turoneus. episc., LXXI, 494 .
@@ -811,7 +810,7 @@ RICHARDUS A S. VICTORE, CXCVI, 168 , 195 , 1207, 1288 .
 ROBERTUS PULLUS, cardin., CLXXXVI, 797 , 815 , 816 , 817 , 860 , 861 .
 
 
-[0623] {#pl.220.0623}
+[623] {#pl.220.623}
 RUFINUS, sedis incertae episc., CL, 1625 .
 RUPERTUS, abbas Tuitiensis, CLXVII, 278 , 679 , 772 , 1181 , 1232 , 1267 ; CLXVIII, 778; CLXIX, 141 , 155 et seqq., 160 ; CLXX, 95, 312, 329 .
 SIGEBERTUS, Gemblacensis, CLX, 675.
@@ -837,7 +836,7 @@ Unde salutem et quidquid ad salutem vel directe vel indirecte confert, proximo n
 Cum ea non sit hominum conditio ut omnibus omnino hominibus possint eadem ratione succurrere; solius enim Dei providentia ad omnes et singulos se extendit, satis est pro virium et facultatum nostrarum mediocritate, si constitutum et necessarium in his rebus charitatis ordinem servemus. Porro hic ordo charitatis est ut prius succurramus iis qui nobis sunt proximiores, ac deinde caeteris, quantum vires humanae suppetunt, servato semper ut par est ordine majoris minorisve proximitatis. Itaque prius succurrendum parentibus, filiis, fratribus, aliisque cognatione vel affinitate conjunctis, quam caeteris hominibus; prius Christianis quam infidelibus; prius pastoribus et caeteris qui parentum loco habentur, quam Christianorum vulgo; prius subditis quam extraneis, etc. . . Notae vero quibus cognosci potest revera an proximum nos diligamus sunt sequentes:
 
 
-[0624] {#pl.220.0624}
+[624] {#pl.220.624}
 1o Si nullum ipsi malum vel optemus, vel faciamus, vel quaeramus; imo si optemus ipsi omne genus boni, habita ratione conditionis ipsius et officiorum; si in omnibus adjuvemus eum pro viribus, servato ordine charitatis.
 2o Si, juxta praeceptum Apostoli, alter alterius onera portemus; si proximi vitia et infirmitates feramus patienter et benigne, quantum fieri potest, accipiamus.
 3o Uno verbo, si in omnibus faciamus alteri, quod nobis fieri vicissim et aequum est et volumus.
@@ -852,7 +851,7 @@ LACTANTIUS FIRMICUS.--Maximum pietatis officium est peregrinorum et pauperum sep
 Quin etiam non defuerunt, qui supervacaneam facerent sepulturam; nihilque esse dicerent mali jacere inhumatum atque abjectum; quorum impiam sapientiam, cum omne genus respuit, tum divinae voces, quae id fieri jubent. Verum illi non audent dicere, id non esse faciendum, sed si forte non fiat, nihil esse incommodi. Itaque in ea re non tam praecipientium quam consolantium funguntur officio, ut si forte id sapienti evenerit, ne se ob hoc miserum putet. Nos autem non quid sapienti ferendum sit dicimus, sed quid facere ipse debeat. Itaque non quaerimus nunc utrumne tota sepeliendi ratio sit utilis, necne; sed haec, etiamsi sit inanis (ut illi existimant), tamen facienda est, vel ob hoc solum quod apud homines bene et humane fieri videtur. Animus enim quaeritur et propositum ponderatur. Non ergo patiemur figuram et figmentum Dei feris ac volucribus in praedam jacere; sed reddemus id terrae unde ortum est; et quamvis in homine ignoto necessariorum munus implebimus, in quorum locum, quia desunt, succedat humanitas, ubicunque homo desiderabitur, ibi exigi officium nostrum putabimus. In quo autem magis justitiae ratio consistit, quam in eo, ut quod praestamus nostris per affectum, praestemus alienis per humanitatem; quae est multo certior justiorque? Quae cum fit, jam non homini praestatur, qui nihil sentit; sed Deo soli, cui charissimum sacrificium est opus justum . . , VI, 681 , 682 .
 
 
-[0625] {#pl.220.0625}
+[625] {#pl.220.625}
 Captivorum redemptio magnum atque praeclarum justitiae munus est. Quod quidem ipse Tullius approbat: « Atque haec benignitas, inquit, etiam reipublicae est utilis, redimi e servitute captos, locupletari tenuiores. Hanc ego consuetudinem benignitatis largitioni munerum longe antepono. Hoc est gravium hominum atque magnorum. » Proprium igitur opus justorum est redimere captivos, cum apud injustos, si qui haec faciant, graves et magni appellentur. Iis enim maximae laudis est benefacere, quos nemo speravit esse facturos. Nam qui bonum facit vel consanguineo, vel proximo, vel amico, aut nullam, aut certe non magnam laudem meretur, quia facere debet, sitque impius ac detestabilis, nisi fecerit id quod ab eo et natura ipsa, et necessitudo exigit; et si facit, non tam gloriae assequendae quam reprehensionis vitandae gratia facit. Qui autem fecit alieno et ignoto, is vero dignus est laude, quoniam ut faceret sola ductus est humanitate. Ibi ergo justitia est, ubi ad benefaciendum necessitatis vinculum nullum est, VI, 679 .
 Magnum justitiae opus est pupillos et viduas destitutos, et auxilio indigentes tueri atque defendere. Quod adeo universis divina lex illa praescribit, quando quidem boni quique judices ad officium suum judicant pertinere, ut eos naturali humanitate foveant, ac iisdem prodesse nitantur. Verum haec opera proprie nostra sunt, qui legem, qui verba ipsius Dei praecipientis accepimus. Nam illi sentiunt quidem natura esse justum tueri eos qui tutela carent, sed cur ita sit, non perspiciunt. Deus enim cujus perpetua clementia est, idcirco viduas pupillosque defendi ac foveri jubet, ne quis respectu ac miseratione pignorum suorum retardetur, quominus mortem pro justitia fideque suscipiat, sed incunctanter et fortiter subeat, cum sciat se charos suos Deo relinquere, nec his unquam praesidium defuturum. Aegros quoque, quibus defuerit qui assistat, curandos fovendosque suscipere, summae humanitatis et magnae operationis est . . . , VI, 680 .
 AUGUSTINUS (S.), Hipponens. episc.--Curatio funeris, conditio sepulturae, pompa exsequiarum, magis sunt vivorum solatia, quam subsidia mortuorum . . . Sepulturae curam philosophi contempserunt; et saepe universi exercitus, dum pro terrena patria morerentur, ubi postea jacerent, vel quibus bestiis esca fierent, non curarunt . . . .
@@ -863,7 +862,7 @@ Non ideo tamen contemnenda et abjicienda sunt corpora defunctorum, maximeque jus
 Eleemosynae nomine intelligitur quidquid erga proximum potest exerceri charitatis. Unde eleemosyna est vel spiritualis, vel corporalis; spiritualis si exerceantur opera spiritualia, corporalis autem si corporalia.
 
 
-[0626] {#pl.220.0626}
+[626] {#pl.220.626}
 Eleemosyna est ex praecepto charitatis, I Joan . . III, 14 , 17 , 18 , et ex oraculo Christi, Matth. XXV, 41 et seqq. Si quis his Christi oraculis non terreatur et ad exercendam erga pauperes misericordiam non flectatur, eum et corde induratum et pene reprobum non immerito dixeris.
 Utilior est eleemosyna danti quam accipienti. Leve et transitorium est quod das pauperi munus; aeternum est quod accipis a Deo praemium. Ut huic praecepto satisfiat dandum quidquid dempto necessario superfluit. Necessarium autem duplex est. Nimirum necessarium naturae et necessarium status. Necessarium naturae illud est quod ad victum et vestitum requiritur; necessarium status illud est quod ad decentiam status et conditionis omni luxu seposito requiritur.
 Rursus variae sunt pauperum necessitates. Vel enim pauperes patiuntur necessitatem communem, vel necessitatem gravem, vel necessitatem extremam. Necessitas communis est ea quam vulgo patiuntur pauperes omnes. Necessitas gravis est ea quam patitur is qui, nisi adsit amica manus, venit in vitae discrimen. Necessitas extrema est ea quam patiuntur hi qui sunt in extremo vitae periculo. His positis, ut eleemosynae praecepto satisfiat, ubi pauperes patiuntur solum necessitatem communem, dandum est omnino quidquid superest dempto status necessario. Ubi patiuntur necessitatem gravem, detrahendum aliquid prudenter de necessario status, plus minus pro majori vel minori pauperum necessitate. Ubi vero urget extrema necessitas, dandum prorsus, si aliter subveniri nequit, quidquid dempto necessario naturae superest. Qui secus fecerit venit in damnationis aeternae discrimen. Peccat enim plus minus pro majori vel minori superfluo; item pro majori vel minori pauperum necessitate: « Non pavisti pauperem, occidisti, » inquit sanctus Ambrosius.
@@ -898,7 +897,7 @@ GREGORIUS (S.), Turon. episc., LXXI, 339 , 503 .
 GUIBERTUS Venerab. abb. de Novigento, CLVI, 776 , 1066 .
 
 
-[0627] {#pl.220.0627}
+[627] {#pl.220.627}
 GUIGO I, Carthusian. prior general., CLIII. 775 .
 GUNTHERUS, Cisterciens. monach., CCXII, 209 et seqq., 222 .
 HAYMO, episc. Halberstatensis, CXVII, 213 ; CXVIII, 902 , 903 , 904 .
@@ -949,7 +948,7 @@ LACTANTIUS FIRMICUS.--Hospitalitas praecipua virtus est beneficentiae; quod phil
 Permanent non aliter, quam si praestantur hominibus iis qui prodesse nullo modo possunt. At ille in recipiendis illustribus nihil spectavit aliud nisi utilitatem, nec dissimulavit homo ingeniosus, quid ex eo commodi speraret. Ait enim qui id faciat, potentem apud exteros futurum per gratiam principum, quos sibi hospitii et amicitiae jure constrinxerit . . . quomodo ergo defenderet, quominus ambitiosa illa hospitalitas malitia esset? « Tu mihi, adjecit idem, per omnes portas circumcurris ut advenienti populorum atque urbium principes domum tuam invisantes, ut per eos apud cives eorum potentiam consequare, velisque te justum et humanum et hospitalem videri, cum studeas utilitati tuae. » En quod palam testificatus est non ad veram justitiam quam non teneat, praecepta se dare, sed ad umbram imaginemque justitiae: ignoscendum est igitur umbratico et imaginario praeceptori; nec ab eo veritas exigenda est, qui se nescire fateatur. VI, 678 , 679 .
 
 
-[0628] {#pl.220.0628}
+[628] {#pl.220.628}
 ALANUS DE INSULIS, CCX, 181 .
 ALCUINUS, C, 341.
 AMBROSIUS (S.), Mediol. episc., XIV, 229 , 289 , 435 , 1646, 1685, 1752; XV (1a parte), 131 , 132 , 235 , 984 , 1217.
@@ -998,7 +997,7 @@ WILLELMUS, Malmesbur. monac., CLXXIX, 1699.
 Homo, inquit sanctus Ambrosius, quam latus es, si ad amplitudinem praeceptorum coelestium sinum mentis tuae expandas! Quam latum est mandatum charitatis, « Diligite, inquit, inimicos vestros! » Omnes utique in affectu charitatis inclusit, qui non exclusit inimicos . . . Non potest dici Judaeis, non gentibus, ut cum omnibus pacem habeant. Illi vix suos diligunt . . . Christiano etiam inimicos non licet non amare. Christianum cum dico, perfectum dico. Audi latum mandatum: « Benedicite eos qui persequuntur vos . . . et nolite maledicere. Iste ipse qui latum dicit esse mandatum, probavit, dicens. « Illi quidem detrahebant, ego autem orabam. »
 
 
-[0629] {#pl.220.0629}
+[629] {#pl.220.629}
 De variis misericordiae in proximum operibus agitur in indicationibus quae infra notantur censendae.
 LACTANTIUS FIRMICUS. Tenendum est omni modo, ut ab officio misericordiae spes recipiendi absit omnino. Hujus enim operis et officii merces a Deo est exspectanda solo; nam si ab homine exspectes, jam non humanitas erit illa, sed beneficii feneratio; nec potest videri bene meruisse qui quod facit, non alteri, sed sibi praestat, et tamen res eodem cedit, ut quod alteri quisque praestiterit, nihil ab eo commodi sperans, vere sibi praestet qui mercedem a Deo capiet. Idem Deus praecepit ut, si quando coenam paraverimus, eos in convictum adhibeamus qui revocare non possint et vicem reddere, ut omnis actus vitae nostrae non careat misericordiae munere. Nec tamen quisquam interdictum sibi putet aut communione cum amicis, aut charitate cum proximis. Sed notum nobis Deus fecit quod sit verum et justum opus, ita nos oportet cum proximis vivere, dummodo sciamus illud ad hominem, hoc ad Deum pertinere, VI, 676 , 677 .
 VALERIANUS (S.), Cemeliens. episc. « Beati misericordes quoniam ipsi misericordiam consequentur. » Principatus misericordiae est quidem lapso manum porrigere, erranti viam salutis ostendere, infirmos visitare, in tribulatione positos solatiis inhaerere; sed illa est praecipue exspectanda, esurientem pascere, nudum vestire, captivum redimere, ad tempus non habenti necessaria commodare . . Nemo claudum refugiat, nemo surdum non audisse se fingat, nemo debili manu subtrahat . . . Tanta enim est apud Dominum nostrum cura miserorum, ut sibi praestitum putet quidquid egentibus erogatio miseranda contulerit. Si respiciamus ad nostri laboris fructum et coelestis indulgentiae pietatis multo plus recipimus quam damus. Ecce pro pastu pauperis in Evangeliis coelorum nobis regnum promittitur, pro erogatione fracti panis et hospitii receptaculo, vel nudati corporis vestimentis, opem suam nobis invocantibus per prophetas Dominus pollicetur. Ecce nos damus terrena, ille coelestia; a nobis temporanea offeruntur, ille sempiterna largitur, LII, 713 - 722 .
@@ -1034,7 +1033,7 @@ HIERONYMUS (S.), presbyt., XXII, 694 , 881 , 1042 ; XXIII, 36 ; XXV, 217 , 505 ;
 HILARIUS (S.), Pictav. episc, IX 933 .
 
 
-[0630] {#pl.220.0630}
+[630] {#pl.220.630}
 HILDEBERTUS Venerabil., Turonens. arch., CLXXI, 352 , 540, 1019 , 1024 .
 HUGO DE S. VICTORE, CLXXVII, 606 , 773 .
 INNOCENTIUS III, papa, CXVII, 1145 , 1146 .
@@ -1077,7 +1076,7 @@ Est quippe prudentia ratio docta, scilicet a gratia, vitare contagia injustitiae
 Quid hujus saeculi sapientibus cum virtutibus, qui Dei virtutem Christum ignoratis? ubinam, quaeso, vera prudentia nisi in Christi doctrina? unde vera justitia, nisi de Christi misericordia? ubi vera temperantia, nisi in Christi vita? ubi vera fortitudo, nisi in Christi passione? Soli ergo qui ejus doctrina imbuti sunt, prudentes dicendi sunt; soli justi, qui de ejus misericordia veniam peccatorum consecuti sunt; soli temperantes, qui ejus vitam imitari student; soli fortes, qui ejus patientiae documenta fortiter in adversis tenent. Incassum proinde quis laborat in acquisitione virtutum, si aliunde eas sperandas putat quam a Domino virtutum cujus doctrina seminarium prudentiae, cujus misericordia opus justitiae, cujus vita speculum temperantiae, cujus mors insigne est fortitudinis.--S. BERNARD. in serm. 73, De diversis.
 
 
-[0631] {#pl.220.0631}
+[631] {#pl.220.631}
 Et idem, in lib. De consid. pergit. Ibi etiam advertendum tibi est suavissimum quemdam concentum complexumque virtutum, atque alteram pendere ex altera, sicut hoc loco vides fortitudinis matrem esse prudentiam, nec fortitudinem, sed esse temeritatem quemlibet ausum quem non parturivit prudentia. Haec item est quae inter voluptates et necessitates media quasi quaedam arbitra sedens, utrinque certis limitibus disterminat fines, illis assignans et praebens quod sat est; illis quod nimis est demens, et sic ex alterutro tertiam formans virtutem quam dicunt temperantiam, nempe intemperantem ipsa consideratio censet, tam eum qui necessariis pertinaciter demit, quam qui indulget superfluis. Non est ergo temperantia in solis resecandis superfluis, est et in admittendis necessariis . . . . Hujus sententiae Apostolus non fautor tantum, sed auctor esse videtur qui curam carnis nostrae docet non perfici in desiderio; in his primis verbis superflua cohibet, et in istis « in desiderio, » necessaria non excludit. Unde non videtur omnino absurde definire temperantiam qui hanc nec praecedere necessitatem, nec excedere dicat, juxta illud philosophi: Ne quid nimis.
 Jam de justitia, quae una ex quatuor est, noune constat consideratione mentem praeveniri, ut se formet in ea? Se enim necesse est prius cogitet, ut ex se normam ducat justitiae, nec factura utique alteri quod sibi fieri nolit; nec quod sibi velit fieri negatura. In his nempe duobus, liquet integrum esse justitiae statum. Sed nec ipsa solitaria est. Intuere etenim nunc mecum etiam hujus pulchram connexionem et cohaerentiam cum temperantia, et item ambarum cum duabus superioribus, id est prudentia et fortitudine. Nam cum justitiae dicatur portio, quod sibi non vult fieri quid alii non facere; porro perfectio, quod ait Dominus: « Quaecunque vultis ut faciant vobis homines, et vos facite illis, » neutrum horum erit, nisi ipsa voluntas, de qua tota ducitur forma, sic ordinata fuerit, ut nec velit aliquid superfluum, nec necessarium quid superstitiose nolit; quod quidem temperantiae est. Denique ipsi justitiae, ut justa sit, temperantia modum imponit: « Noli nimium esse justus, » ait Sapiens, ostendens per hoc minime approbandam justitiam quae temperantiae moderamine non frenetur. Quid quod et ipsa sapientia hoc frenum non respuit, dicente Paulo: « Non plus sapere quam oportet sapere, sed sapere ad sobrietatem . . .? » Ergo modum tenere justitia est, temperantia est, fortitudo est . . . . Itaque justitia quaerit, prudentia invenit, fortitudo vindicat, temperantia possidet.
 Opus est fortitudine adversus tentamenta peccati, ut rugienti leoni resistamus fortes in fide, et ignita ipsius jacula hoc ipso clypeo viriliter repellamus. Opus est justitia, ut operemur bonum. Opus prudentia, ne cum fatuis virginibus reprobemur. Opus denique temperantia, ne voluptatibus indulgentes audiamus aliquando quod miser ille epularum pariter et vestium splendore finito, dum misericordiam precaretur audivit: « Memento, fili, quod recepisti bona in vita tua, et Lazarus similiter mala; nunc autem hic consolatur, tu vero cruciaris. »
@@ -1088,7 +1087,7 @@ Vera est illa philosophorum sententia, quae quatuor virtutes, velut quosdam virt
 ### DE VIRTUTIBUS CARDINALIBUS SEORSIM SPECTATIS.
 
 
-[0632] {#pl.220.0632}
+[632] {#pl.220.632}
 DE VIRTUTIBUS CARDINALIBUS SEORSIM SPECTATIS.
 
 ### De prudentia.
@@ -1126,7 +1125,7 @@ PASCHASIUS RADBERTUS (S.), abbas Corbeiensis, CXX, 420 , 835 .
 PETRUS CANTOR, CCV, 306 .
 
 
-[0633] {#pl.220.0633}
+[633] {#pl.220.633}
 PETRUS DAMIANUS (S.), cardin., CXLV, 233 .
 RABANUS MAURUS, archiep. Mogunt, CX, 1115 . CXII, 1253 , 1632 .
 RICHARDUS A S. VICTORE, CXCVI, 1290 .
@@ -1154,7 +1153,7 @@ ALGERUS, Scholast., CLXXX, 858, 859 , 968 .
 AMULO, Lugdunens. episc., CXVI, 107 et seqq., 115 .
 
 
-[0634] {#pl.220.0634}
+[634] {#pl.220.634}
 AMBROSIUS (S.), XIV, 282 , 283 , 363 , 498 , 845 , 953 , 956 , 1021 , 1429, 1464, 1563, 1651, 1657, 1670; XV, (1a parte), 57 , 60 , 61 , 63 , 114 , 128 , 295 , 910 , 1309.
 AUGUSTINUS (S.), XXXII, 1189, 1195 , 1235 ; XXIII, 296, 323 , 461 , 569 , 570 , 594 , 595 , 660, 760 , 768, 769 , 818, 875 , 881 ; XXXIV, 39 , 74 , 164 , 565 , 618 , 755 , 1337, 1494, 1609, 1760, 1840, 2006, 2010, 2093, 2094, 2095; XXXV, 87, 137, 239, 282, 283, 322, 446, 487, 639, 673, 674, 675, 744, 751, 904, 1001, 1065, 1080, 1314, 1330 , 1333 , 1370 , 1517 , 1522 , 1577 , 1638 , 1639 , 1827 , 1922 , 1930 , 1958 ; XXXVI, 36 , 694 , 700 , 753 , 788 , 789 , 790, 834 , 864 , 868 , 869 , 870 , 871, 872 , 877 , 898 , 915 , 918 et seqq., 923 , 926 , 929 , 930 , 931, 965 , 998 , 1170 , 1293 , 1295, 1323 , 1470 , 1515 , 1648 ; XXXVII, 20, 61, 99, 121, 330; XXXVIII, 376 , 380 , 531 , 629 , 641 , 649 , 656 , 657 , 658 , 739 , 740 ; XXXIX, 889, 954, 959, 968, 1026, 1028, 1046, 1052; XLI, 120, 154 , 155 , 157 , 158 , 162 , 164 , 169 , 170 , 183 , 201 , 202 , 204 , 206 , 209 , 211 , 231 , 232 , 236 , 242 et seqq., 249 , 282, 283 , 290, 299 , 300 , 367 , 368 , 395 , 597 , 600 et seqq., 606 , 616 , 622, 629 , 631 , 632 , 634 , 690 , 746 , 895, 896, 918, 1002, 1063, 1064, 1200, 1202, 1209, 1216, 1234, 1249, 1256, 1257, 1265, 1498, 1514, 1542, 1604.
 BALDUINUS, Cantuar. archiepisc., CCIV, 509 .
@@ -1212,7 +1211,7 @@ PHILIPPUS DE HARVENG, abb., Bonaespei, CCIII, 707 .
 PLACIDUS (S.), episcop., CLXIII, 681 .
 
 
-[0635] {#pl.220.0635}
+[635] {#pl.220.635}
 RABANUS MAURUS, arch. Mogunt., CVIII, 125; CIX, 17 , 769 ; CXII, 288, 686, 1254.
 RATHERIUS, Veronens. episc., CXXXVI, 162 .
 RODULPHUS, abb., CLXXIII, 199.
@@ -1236,7 +1235,7 @@ Nunquam David, nisi lacessitus bellum intulit. Itaque prudentiam fortitudinis co
 Sed non haec sola praeclara fortitudo est; sed etiam illorum gloriosam fortitudinem accipimus, « qui per fidem magnitudine animi obstruxerunt leonum ora, exstinxerunt virtutem ignis, effugerunt aciem gladii, convaluerunt de infirmitate fortes, » qui non comitatu et legionibus succincti communem cum multis victoriam, sed nuda virtute animi singularem de perfidis retulerunt triumphum . . . .
 
 
-[0636] {#pl.220.0636}
+[636] {#pl.220.636}
 Non igitur in viribus corporis et lacertis tantummodo fortitudinis gloria est, sed magis in virtute animi; neque in inferenda, sed in depellenda injuria lex virtutis est. Qui enim non repellit a socio injuriam, si potest, tam est in vitio quam ille qui facit . . . . .
 Et revera jure, ea fortitudo vocatur, quando unusquisque seipsum vincit, iram continet, nullis illecebris emollitur atque inflectitur, non adversis perturbatur, non extollitur secundis, et quasi vento quodam, variarum rerum non circumfertur mutatione. Quid autem excelsius et magnificentius, quam exercere mentem, affligere carnem, et in servitutem redigere, ut obediat imperio, consiliis obtemperet, ut in adeundis laboribus impigre exsequatur propositum animi atque voluntatem.
 Haec igitur prima vis fortitudinis, quoniam in duobus generibus fortitudo spectatur animi. Primo, ut externa corporis pro minimis habeat, et quasi superflua despicienda magis quam expetenda ducat. Secundo, ut ea, quae summa sunt, omnesque res in quibus honestas cernitur, praeclara animi intentione usque ad effectum persequatur. Quid enim tam praeclarum, quam ut ita animum informes tuum, ut neque divitias, neque voluptates, neque honores in maximis constituas, neque in his studium omne conferas? Quod cum ita affectus animo fueris, necesse est ut illud honestum ac decorum praeponendum putes, illique mentem ita intendas tuam, ut quidquid acciderit quo frangi animi solent, aut patrimonii amissio, aut honoris imminutio aut obtrectatio infidelium, quasi superior non sentias; deinde ut te salutis ipsius pericula pro justitia suscepta non moveant . . . Non est igitur mediocris nec discreta a caeteris animi fortitudo, quae bellum cum virtutibus gerat; sed quae sola defendat ornamenta virtutum omnium, et judicia custodiat, et quae inexpiabili praelio adversus omnia vitia decernat, invicta ad labores, fortis ad pericula, rigidior adversus voluptates, dura adversus illecebras quibus aurem deferre nesciat . . .
@@ -1246,7 +1245,7 @@ Eos vero quos ad tolerantiam passionum fortes Dei charitas reddit, nulla delecta
 Is ergo cui Dominus est animi fortitudo, nullis carnalibus desideriis cedat, nullis voluptatibus acquiescat, ambitionem ac popularem gloriam vincat. Non eum pecuniae amor addicat, non acerbitas passionum damnorumque subjiciat. Sit illi Deus laus tota, perfecta gloria, delectatio pura, spes certa, securitas firma, possibilitas sana, sanitas incorrupta, ut ei quidquid carnalibus placet, in hoc mundo displiceat; quidquid pretiosum videtur esse vilescat; quidquid nitidum futurorum contemplatione sordescat, nec ab his quae jam per gratiam Dei elisit, se patiatur elidi, quia et turpius videtur animum ab his vitiis vinci quae vicerat, et nihil ei prodest aliqua superasse, si alicui quod neglexerit superare subjaceat, quando non ille fortis haberi soleat qui in adeundis laboribus periculisque claruerit, aut frenandis voluptatibus ac domandis institerit; sed ille magnus et sublimis, ille potens, atque dignus fortitudinis appellatione censendus est, qui nihil sibi vitii rebellare aut dominari permiserit, modo absit ignavia, ne nos id desperemus posse quod possumus; absit praesumptio vitiosa, ne nobis hoc quod per Dei gratiam possumus ascribamus. Quia sive de munere Dei, quo fortes efficimur desperemus, sive nos de nostra possibilitate jactemus, idonei ad resistendum vitiis esse non possumus. Et utique animi fortitudo tam desperandi ignaviam debet excutere quam jactantiae contraire, LIX, 505.
 
 
-[0637] {#pl.220.0637}
+[637] {#pl.220.637}
 ALANUS DE INSULIS, CCX, 159 .
 ALCUINUS, abb., C, 944; CI, 640 .
 AMBROSIUS (S.), Mediolan. episc., XIV, 282 , 1554, 1818; XV (prima parte) 57 , 94 seqq, 246 , 295 .
@@ -1288,7 +1287,7 @@ Ex his definitionibus, quae eodem recidunt describi potest temperantia virtus qu
 Unde vult sermo divinus, aut Origenes, hom. VII, in I evit., sobrios in omnibus esse Domini sacerdotes, utpote qui ad Dei altare accedentes orare pro populo debeant, et pro alienis intervenire delictis, qui portionem in terra non habeant, sed ipse Dominus eorum portio sit . . . In ebrietatis aegritudine corpus simul et anima corrumpitur; spiritus pariter cum carne vitiatur. Omnia membra debilitat, pedem, manum, linguam resolvit, oculos tenebrat, mentem velat oblivio, ita ut hominem ne nec esse nec sentiat. Habet ergo istud primo dedecoris corporalis ebrietas. Jam vero si discutiamus quot modis mens inebriatur humana, inveniemus ebrios etiam eos qui sibi sobrii videntur. Iracundia inebriat animam; furor vero eam plus quam ebriam facit, si quid tamen esse ebrietate amplius potest. Cupiditas et avaritia non solum ebrium, sed et rabidum hominem reddunt. Et obscenae concupiscentiae inebriant animam, sicut e contrario et sanctae concupiscentiae inebriant eam. Sed ebrietate sancta illa de qua dicebat quidam sanctorum: « Et poculum inebrians quam praeclarum est . . . » Vide quanta sunt quae inebriant animam; et formido inebriat eam, et vana suspicio; invidia autem et livor supra omnem ebrietatem macerant eam.
 
 
-[0638] {#pl.220.0638}
+[638] {#pl.220.638}
 At in temperantia est animi tranquillitas. studium mansuetudinis, moderationis gratia, honesti cura, et decoris consideratio spectatur et quaeritur.
 Temperantia est socia ac familiaris mentis placiditati, proterviae fugitans, ab omni aliena luxu; sobrietatem diligit, honestatem fovet, decorum illud requirit, temperantia resecat cupiditates.
 Sed non illa solum laudabilis temperantia quae parca est ciborum, sed etiam illa quae concupiscentiae . . . . . Unde Paulus etiam in ipsis conjugiis temperantiam docet; est enim velut quidam adulter incontinens in matrimonio, qui legem apostolicam praevaricatur . . . . . . Imperas nobis continentiam . . . Da quod jubes, et jube quod vis . . . Tu nosti de hac re gemitum cordis mei et flumina oculorum meorum, S. August., lib. De moribus Eccl.
@@ -1319,7 +1318,7 @@ DE SEPTEM DONIS SPIRITUS SANCTI.
 EADMERUS, Cantuariens. monach--Septem sunt dona Spiritus sancti, videlicet timor, pietas, scientia, fortitudo, consilium, intellectus, sapientia. Horum autem donorum timor est primum, aliorumque velut fundamentum. Hunc namque Spiritus sanctus mentis in campo supponit, aliaque dona suo in ordine velut in aedificio superimponit. Prius mentem metuere facit, ne pro peccatis suis separetur a Deo, et in poenis inferni cum diabolo torqueatur. Huic denique timori superimponit pietatem, cum menti sic metuenti sui ipsius aspirat compassionem, pieque recolere facit quam miser erit si a Deo separata, et in inferno cum diabolo fuerit torta. Dehinc vero scientiam superimponit pietati, cum mens quae sic timet, sibique compatitur, quo valeat modo salvari scrutatur, eique Spiritus sanctus hujus rei cognitionem largitur. Exinde autem fortitudinem superimponit scientiae, cum mens pavida, sibique compatiens, jamque quid agere debeat sciens, fit fortis Spiritus sancti dono ad operandum quae didicit, quibusque salvari se posse confidit. Post haec vero consilium fortitudini superaedificat, cum mens jam fortis ad operandum, quae pie timendo scit esse facienda, suo experimento didicit Spiritus sancti gratia quid de his omnibus aliis consulere debeat, CLIX, 680 .
 
 
-[0639] {#pl.220.0639}
+[639] {#pl.220.639}
 Hoc autem quinque Spiritus sancti dona ad activam, duo vero quae sequuntur, id est intellectus et sapientia, ad contemplativam pertinent vitam. Ipse tamen Spiritus sanctus primis quinque superimponit, ut suorum aedificium donorum possit omnino compleri. Postquam enim Spiritus sanctus mentem facit paventem sibique compatientem, et ea quae scit esse facienda fortiter operantem, et de ipsis sui exemplo aliis consulentem, accendit eamdem ad intelligendum cur haec vel illa Deus praecipiat, cur homo, licet alteri homini benefaciat, nullam ab eo remunerationem exigere debeat. Quorum ut intellectum Spiritus sanctus menti aspirat, ad postremum etiam sapientiam superaccumulat, cum quod videlicet intelligit, fit sibi sapidum atque dulcissimum, soloque rectitudinis amore sequitur quod intelligit esse sequendum. Ab hac tamen sapientia, quam extremam posuimus Spiritus sanctus dona sua dinumerare per Prophetam incipit, et usque ad timorem, a quo coepimus ascendere, dinumerando descendit. Unde notandum quod nobis innuit descendendo quomodo ex iisdem donis construat in nobis aedificium ascendendo. Hoc igitur aedificio ita composito, Spiritus sanctus in eo residet, totamque familiam domus interioris, id est omnes animae sensus regit et ad obsequium disponit, CLIX, 681 .
 ABAELARDUS PETRUS, abbas Rugensis, CLXXVIII, 1703 , 1722 , 1728 .
 ALCUINUS, abbas, C, 235, 375, 390, 459; CI, 614 , 617 , 645 , 646 , 849 , 852 , 853 .
@@ -1344,7 +1343,7 @@ HERVAEUS, Burgidolens., monach., CLXXXI, 56
 HIERONYMUS (S.), presb., XXII, 528 , 530 , 531 , 644 , 815 ; XXIV, 1009, 1223, 1226; XXV, 87 , 253 , 334, 507 , 711, 858 .
 
 
-[0640] {#pl.220.0640}
+[640] {#pl.220.640}
 HILDEBERTUS, Turonens arch., CLXXI, 176 , 357 , 854, 1013 , 1088 .
 HILDEGARDIS (sancta), abbatissa, CXCVII, 180 , 363 , 979 .
 HROTSUITHA, monialis, CXXXVII, 1046 et seqq., 1062 .
@@ -1403,7 +1402,7 @@ HINCMARUS, Rhemens. archiepisc., CXXVI, 351, 483
 HONORIUS, Augustodun. monach., CLXXII, 1183 .
 
 
-[0641] {#pl.220.0641}
+[641] {#pl.220.641}
 HUGO DE S. VICTORE, CLXXVII, 804 .
 ISIDORUS (S.), Hispal. episc., LXXXIII, 59 , 565 , 600 .
 ISIDORUS MERCATOR, CXX, 52, 833.
@@ -1462,7 +1461,7 @@ INNOCENTIUS II, papa, CLXXIX, 531 .
 INNOCENTIUS III, pap., CXIV, 2, 910 , 936 ; CCXV, 28 , 54 , 636 , 813 , 1514 ; CCXVII, 54.
 
 
-[0642] {#pl.220.0642}
+[642] {#pl.220.642}
 ISIDORUS (S.), Hispal. episc., LXXXI, 296 , 599 ; LXXXII, 152 , 167 , 205 , 312 ; LXXXIII, 36 , 58 , 91 , 368 , 601 , 687 , 723 , 817 , 998 .
 ISIDORUS MERCATOR, CXXX, 27 , 45, 49 , 52 , 88, 189 , 194 , 198 , 261 , 417 , 443, 482 , 486 , 501 , 536 , 565 , 601 , 674 , 686 , 688 , 788 , 905 , 1044 .
 IVO (S.), Carnot. episc., CLXI, 59 et seqq., 134 , 1045 , 1058 .
@@ -1520,7 +1519,7 @@ VICTOR Vitens., LVIII, 219 , 234 , 245 .
 VICTORINUS MARINUS, Affric., VIII, 1235 .
 
 
-[0643] {#pl.220.0643}
+[643] {#pl.220.643}
 VIGILIUS, pap., LXIX. 64, 66 .
 VENANTIUS FORTUNATUS, LXXXVIII, 237 , 585, 586 592 .
 ZENO (S.), XI, 126 , 253 , 269 , 279, 669 , 670 , 684 .
@@ -1588,7 +1587,7 @@ BENEDICTUS (S.), Anianens., abb., CIII, 651 , 652 .
 BERNARDUS (S.), abbas Claraevallennis, CLXXXII, 129 ; CLXXXIII, 600 , 1016 , 1150 ; CLXXXV, 1146 , 1180 .
 
 
-[0644] {#pl.220.0644}
+[644] {#pl.220.644}
 CHRODEGANDUS (S.), Milevit., episcop., LXXXIX, 1094 , 1095 .
 GRATIANUS, CLXXXVII, 41 .
 GREGORIUS MAGNUS (S.), LXXV, 590 ; LXXIX, 45 , 150, 192 , 195 , 303 , 357 , 483 , 520 , 534 , 601 .
@@ -1624,7 +1623,7 @@ Timor veniens locum praeparat charitati; quippe dum tormenta judicis timemus, to
 Et quoniam jam nihil times, sed solum amas, jam in te perfecta est charitas: « Quoniam perfecta charitas foras mittit timorem. » Charitas ergo dum gradibus suis accressit, timor paribus in hac vita gradibus decrescit, donec charitas post mortem, ad summum provecta, non amplius secum patiatur timorem. Talem quippe naturam habet charitas atque timor, ut quem nimium timeas, nihil diligas, et quem perfecte diligas, nihil timeas. Ex quo autem vel ex parte quempiam amaveris, eum statim non nimis timeas, nimirum timorem charitas adveniens temperat, proveniens resecat. Quocirca quoniam quia infirmat non est perfectus in charitate. Hunc timorem Christus habere non poterat, quoniam perfectione charitatis praeeminebat . . . . . ., CLXXXVI, 815 , 816 .
 
 
-[0645] {#pl.220.0645}
+[645] {#pl.220.645}
 JULIANUS POMERIUS.--Ad poenam quae peccatis debetur, mens antequam peccet, aspiciat, cruciatus ac dolores, qui solent sequi peccantem carnalibus incentivis opponat; et nihil eam peccati oblectat, nec ad peccandum ulla delectatio corporalis inclinat. Denique non ideo cedimus illecebris ac voluptatibus nostris, quia repugnare non possumus, sed quia securitatem nobis occultandi criminis ipsi promittimus; et dum credimus colorari vel redimi posse quod facimus, spe praesumptae impunitatis illecti dominationem in nos nostra voluptati permittimus. Caeterum si eo tempore quo quis peccare deliberat, sana mente consideret quae poena exspectet in suis facinoribus ac flagitiis deprehensos, quod supplicium convictos excruciet qui tremor membra quatiat, pallor ora perfundat, quantum denique humiliet et exsecrabilis omnibus reddat; etiam ipsae sordidae opinionis opprobrium nescio an possit quibuslibet vitiis accommodare consensum. Quid enim mali operis fieri potest unde nec erubescant etiam illi quos ipsa flagitia sua delectant? Hinc est quod hi qui bona sua vane ac deformiter jactant, dedecora quibus remordentur et humiliantur occultant . . . . . ., LIX, 490.
 ABAELARDUS PETRUS, abbas Rugensis, CLXXVIII, 1452 , 1600 .
 ADAMUS SCOTUS, ordinis Praemonstrat., CXCVIII, 146 .
@@ -1664,7 +1663,7 @@ INNOCENTIUS III, papa, CCXVI, 831 .
 ISIDORUS (S.), Hispalensis, episc., LXXXIII, 32 , 1134 .
 
 
-[0646] {#pl.220.0646}
+[646] {#pl.220.646}
 IVO (S.), Carnotens. episc., CLXII, 142.
 JOANNES, cognom. Saresberiensis, Carnot. episc., CXCIX, 526 , 560 , 980 .
 JULIANUS POMERIUS, LIX, 480.
@@ -1696,7 +1695,7 @@ Omnia igitur praecepta divina referuntur ad charitatem, de qua dicit Apostolus: 
 At ad perfectionem vitae christianae, et ad perfectam charitatem per consilia evangelica pervenitur; unde dici potest quod charitatis perfectio consistit in praeceptis principaliter et essentialiter, et quod secundario et instrumentaliter consistit in consiliis; nam dilectio Dei et proximi non cadit sub praecepto secundum aliquam mensuram; et hoc ideo est quia finis praecepti est charitas. In fine autem non adhibetur aliqua mensura, sed solum in his quae sunt ad finem; et sic patet quod perfectio essentialiter consistit in praeceptis; secundo autem et instrumentaliter perfectio consistit in consiliis, quae omnia sicut et praecepta, ordinantur ad charitatem; sed aliter et aliter; nam praecepta alia a praeceptis charitatis ordinantur ad removendum ea quae sunt charitati contraria, cum quibus scilicet charitas esse non potest; consilia autem ordinantur ad removendum impedimenta actus charitatis, quae tamen charitati non contrariantur, sicut est matrimonium, occupatio negotiorum saecularium . . . . . ; et ideo abbas Moyses, in Collationibus, ait: Jejunia, vigilia, meditatio Scripturarum, nuditas, ac privatio omnium facultatum, non perfectio, sed perfectionis instrumenta sunt, quia non in ipsis consistit disciplinae illius finis, sed per illam pervenitur ad finem.
 
 
-[0647] {#pl.220.0647}
+[647] {#pl.220.647}
 Ergo consilia evangelica sunt res quaedam eximiae, quas fieri a christianis Christus hortatus est, non praecepit; et interest inter consilia et praecepta, quod praecepta omnibus de necessitate sint salutis; consilia non item, nisi forte quis ad consiliorum observationem se voto obstrinxerit.
 Praecipua consilia evangelica sunt castitas, paupertas et obedientia. Castitas evangelica est propositum perpetuae virginitatis vel continentiae; paupertas evangelica est abnegatio voluntaria divitiarum, ut sequamur perfectius vestigia Christi; et obedientia est abnegatio propriae voluntatis, et propositum subjiciendi se in omnibus voluntati superioris alicujus.
 Haec consilia, licet non sint ad salutem necessaria, Christus proposuit ut res ex sua natura eximias quae ducunt ad perfectionem, et faciliorem reddunt exsecutionem praeceptorum. Quod consilia evangelica sint quid eximium, id per se patet. Nemo non intelligit nihil fieri posse Deo gratius quam oblationem et velut sacrificium sui corporis, suae voluntatis, suae pecuniae et fortunae. Id autem fit per evangelicam castitatem, obedientiam et paupertatem.
@@ -1715,7 +1714,7 @@ ALCUINUS, abbas, C., 469, 470 et seqq.
 AMBROSIUS (S.), Mediol. episc., XIV, 155 , 233 , 454 , 677 , 1553, 1556, 1559, 1660, 1732; XV (pars I), 187 et seqq., 232 , 266 , 384 .
 
 
-[0648] {#pl.220.0648}
+[648] {#pl.220.648}
 ANSELMUS (S.), Cantuariensis archiepisc., CLVIII, 645, 725 , 726 .
 AUGUSTINUS (S.), Hipponens. episc., XXXII, 639 , 640 ; XXXIII, 229 , 571 , 572 , 645 ; XXXIV, 112 , 113 , 397 , 492 , 529 , 595 , 1449, 1459, 2141; XXXV, 161, 495, 513, 967, 1058, 1068, 1280, 1921 ; XXXVI, 105 , 348 , 573 , 574 , 575 , 736 , 804, 823 , 824 , 996 , 1010, 1011 , 1063 , 1065 , 1495 ; XXXVII, 392, 393, 396, 397-399, 467, 664; XXXIX, 45, 492; XLI, 142 , 337 , 416 , 728 , 799 , 1418, 1544, 1643.
 BALDUINUS, archiepisc., CCIV, 473 .
@@ -1772,7 +1771,7 @@ AMBROSIUS (S.), Mediol. episc., XIV, 281 , 664 , 1176 , 1224, 1275, 1276, 1281, 
 ANSELMUS (S.), Cantuar. archiep., CLVIII, 679 .
 
 
-[0649] {#pl.220.0649}
+[649] {#pl.220.649}
 AUGUSTINUS (S.), Hippon. episc., XXXII, 681 , 797 , 969 ; XXXIII, 427 , 850 ; XXXIV, 405 , 639 ; XXXV, 658, 928; XXXVI, 718 , 735 , 736 , 759 , 760 , 1439, 1463 , 1505 ; XXXVII, 514, 515, 545; XXXVIII, 30 , 32 , 41 ; XXXIX, 124, 225, 315, 316; XLI, 803, 846 .
 AVITUS (S.), episc., LIX, 369 et seqq., 382 .
 BENEDICTUS (S.), Anianensis abbas, CIII, 689 .
@@ -1822,7 +1821,7 @@ ADALGERUS, incertae sedis episc., CXXXIV, 920 et seqq., 923 .
 ALCUINUS, abbas, CI, 945 , 1079
 
 
-[0650] {#pl.220.0650}
+[650] {#pl.220.650}
 ALEXANDER II, papa, CXLVI, 1402 .
 AMBROSIUS (S), Mediolanens. episc., XIV, 233 ; XV, (I part), 258 .
 ANSELMUS (S.), Cantuar. archiep., CLVIII, 1191 .
@@ -1879,7 +1878,7 @@ BEDA Venerabil., XCIV, 759 .
 BENEDICTUS (S.), monach. patr., LXVI, 549 , 550 , 923 , 924 .
 
 
-[0651] {#pl.220.0651}
+[651] {#pl.220.651}
 BENEDICTUS (S.), Anianens. abb., CIII, 518 , 519 , 522 , 649 , 650 , 815 seq., 824 , 1367 .
 BERNARDUS (S.), abbas Claraevall, CLXXXII, 79 , 866 , 871 , 874 , 878 , 884 ; CLXXXIII, 439 , 653 ; CLXXXIV, III, 570 , 799 , 1189 , 1232 ; CLXXXV, 905 , 1301 .
 BRUNO (S.), Ligniens. episc., CLXV, 933 , 934, 935, 936 .
@@ -1946,7 +1945,7 @@ ALGRINUS, cardin., CCVI, 265 .
 AMBROSIUS (S.), Mediol. episc., XIV, 216 , 230 , 236 , 263 , 264 , 910 , 1070 , 1192 , 1236, 1405, 1650, 1713, 1769; XV (I part.), 123 , 137 , 141 , 182 , 348 , 941 , 1017 , 1047 , 1117 , 1213, 1255, 1292, 1309.
 
 
-[0652] {#pl.220.0652}
+[652] {#pl.220.652}
 ANSELMUS (S.), arch. Cant., CLVIII, 595 , 692.
 AUGUSTINUS (S.), Hippon. episc., XXXIII, 389 , 532 , 567 ; XXXVI, 215 , 219 , 247 , 327 , 916 , 1570 , 1572 ; XXXIX, 1605 .
 BEDA Venerab., XCII, 24 .
@@ -1998,7 +1997,7 @@ August. Exposit. in Luc. lib. V, 62.
 Cum praedicaret Dominus Jesus in quodam loco, et multos infirmos curaret, multae turbae convenerunt ad eum, et ascendit excelsiorem locum, et coepit docere eos, dicens: « Beati pauperes spiritu, quoniam ipsorum est regnum coelorum. Beati mites, quoniam ipsi possidebunt terram. Beati qui lugent, quoniam ipsi consolabuntur. Beati qui esuriunt et sitiunt justitiam, quoniam ipsi saturabuntur. Beati misericordes, quoniam ipsi misericordiam consequentur. Beati mundo corde, quoniam ipsi Deum videbunt. Beati pacifici, quoniam filii Dei vocabuntur. Beati qui persecutionem patiuntur propter justitiam, quoniam ipsorum est regnum coelorum. » Beatitudinem regni coelorum Dominus promisit sua praecepta servantibus, ut primo de humilitate loquitur, dicens:
 
 
-[0653] {#pl.220.0653}
+[653] {#pl.220.653}
 1. « Beati pauperes spiritu, etc., » ne putemus illos esse beatos quos necessitas et penuria pauperes facit; sed illi sunt vere beati qui humiliantur in spiritu, et, licet divitias habeant, non exaltantur in superbiam, sed in humilitate glorificant Deum, qui semper facit bene sperantibus in se. Humilitas enim omnium bonorum est fundamentum, quoniam ipsorum est regnum coelorum. Per superbiam et inobedientiam perdidit homo regnum coelorum; ideoque per humilitatem et obedientiam debemus acquirere regnum Dei.
 2. « Beati mites, etc. » Mitis est nobis Deus, tribuitque nobis cuncta necessaria; quod propterea facit, ut nos mites simus et benigni proximis nostris, et bona semper quae possumus libenter faciamus, sicut ipse Dominus in alio loco admonet, dicens: « Discite a me, quia mitis sum, etc. . . » Mites possidebunt terram, non istam corruptibilem terram quae corporibus mortuorum plena est, quae saepe per superbiam opprimitur, et per sanguinea bella polluitur; sed illam terram habebunt mites, de qua dicit quidam sanctus: « Credo videre bona Domini in terra viventium. » Illa est terra ubi habitant angeli et animae sanctorum, ubi aeterna est laetitia et sine fine felicitas.
 3. « Beati qui lugent, etc. » Beati sunt qui in hoc saeculo plangunt sua peccata, ne in aeternis poenis cum diabolo lugeant. Melius est hic parvo tempore poenitere pro delictis, et in aeternum gaudere cum sanctis, quam brevia istius saeculi gaudia immoderanter exercere, et post hanc vitam aeternis suppliciis puniri . . . . .
@@ -2008,7 +2007,7 @@ Cum praedicaret Dominus Jesus in quodam loco, et multos infirmos curaret, multae
 7. « Beati pacifici, etc. » Sic debemus pacem sectari, ut primum inter Deum et nos ipsos pacem efficiamus, sectantes quae ipse praecepit, et fugientes mala quae Deo sunt odiosa. Deinde pacificare debemus inter proximos nostros quoscunque viderimus inter se discordiam habere. Per pacem filii Dei vocabimur. Magna est bonitas Dei et ineffabilis clementia conditoris, non sumus digni servi Dei esse, et filii vocamur. Studeamus ergo ut nos ipsi per bona opera tantae haereditatis digni esse mereamur, et non segregemus nos ipsos a tam pio Patre, qui nos in filiorum sortem adnumerare dignatus est.
 
 
-[0654] {#pl.220.0654}
+[654] {#pl.220.654}
 8. « Beati qui persecutionem, etc. » Christus Filius Dei flagella et opprobria pro nobis sustinuit, et postremo ipsam mortem pro nobis suscepit; debemus ergo et nos pro ejus nomine adversa quaeque tolerare patienter, quia per multas tribulationes intrabimus in regnum Dei, si eas propter justitiam toleramus. Ergo beatitudo nobis in coelo parata est, ad illam bonis operibus nos praeparemus, ad illam toto desiderio curramus. Exspectant nos angeli omnes sancti in coelis et gaudent, ut ad eos venire velimus. Laudemus itaque misericordiam Dei, et ei in omnibus gratias agamus, eumque semper deprecemur, ut qui nos redimere dignatus est, ipse nos emundet ab omnibus peccatis, et sui regni consortes cum omnibus sanctis efficiat . . ., Bonifacius Mogunt., LXXXIX, 850 - 852 .
 
 ### De poenitentia.
@@ -2022,13 +2021,13 @@ Etsi beata vita diversis virtutibus quaeritur, tamen omnes uno eodemque consensu
 Jacob per patientiam et benedictionem lucratus est fratrem; dat iracundiae locum securus, ut redeat domum; patri commendat, sensim mitisque discedit, ut probet se et meruisse et non ambiisse quod meruit. Ac ne quis hanc patientiam timiditatis nomine obscuret in ducendis quoque uxoribus talis est conditio. Libens excipit, prolixa tempora observat; omnia soceri libens tolerat imperata; qui si esset impatiens, astu circumscriptus, pro Rachel postmodum tempore nunquam reparato serviret. Similiter Joseph patiens invenitur, e pascuo cum a fratribus rapitur; patiens cum in puteum demittitur, patiens dura cum hasta distrahitur, patiens in carcere, in regno patientior, patientissimus desideratos cum fratres agnosceret, et ubi jactantia se non potest continere, positus in honore continuit. Coelestis profecto est ista patientia, quam a suo statu non aerumna, non felicitas, non affectus potuit commovere.-- XI, 315 .
 
 
-[0655] {#pl.220.0655}
+[655] {#pl.220.655}
 Adversus Job diabolus, qui non fertur blandus aestimare licet quid moliri potuerit incitatus, maxime cum a Deo acceperit facultatem, ut atrocitatis inveteratae in examen justi, quibus possit armis, quibus possit viribus niteretur. Igitur novum ac pene incredibile committitur proelium. Ultra morem diabolus pugnat; sed Job dissimulando plus pugnat. Ille ejus magnum atque opulentissimum censum uno momento disperdit; cohortemque florentissimam dulcium liberorum, atrocissimo impulsu, tectis parietum cum ruina confusis, nimia crudelitate festinus sepelit antequam jugulet. Ipsum postremo, quem divitiis exspoliaverat magnis, magnis vestit ulceribus, quibus insuper vermes immittit edaces, ut in tormenta morientis cum homine adventitium vulnus inquilino vulnere finiretur. At Job cunctis viribus adversae partis exspectatione placida profligatis, in semet fortior nimis, omnibus, quaecunque deleverat bellum, recuperatis in melius felicitatis pristinae statum dissimulando non perdidit, sed mutavit. Hic ego patientiam Domini non audeo, ne quam Deus inter homines deputatus patiatur injuriam; idonea laus enim non est, cui principatum adimit peraequatio . . ., XI, 316 , 317 .
 Sed, o quam vellem te, si possim, rerum omnium regina patientia, magis moribus concelebrare! Scio enim quia libentius in tuis moribus, tuis fundamentis, tuisque consiliis, quam in alienis nudisque sermonibus conquiescis, neque tantam in multiplicandis virtutibus laudem ponis quantam in finiendis. Tu virginitati praestas, ne flos ejus ullo morbo, ullo tempore deflorescat. Tu variarum semper in tempestatum crebris turbinibus constitutae fidissimus viduitatis es portus. Tu sanctissimo conjugali jugo rudi cervice subeuntes, in nisum laboris, vel amoris aequalem, retinaculis blandis, quasi quidam peritus auriga, componis. Tu amicitiam idem velle atque idem nolle docuisti. Tu servituti unica ac fortissima consolatio saepe libertatem paris. Tu paupertati praestas, ut habeat totum sui contenta, cum sustinet totum. Tu prophetas provexisti; Christo tu apostolos glutinasti. Tu quotidiana martyrum et mater es et corona. Tu murus fidei, fructus spei, amica charitatis. Tu specialiter omnem populum, divinasque virtutes, quasi crines effusos in unius verticis nodum, honorem decoremque conducis. Felix, aeternumque felix est, qui semper te habuerit in se.-- XI, 317 , 318 .
 Cicero ait: « Si quis voluerit animi sui complicitam notionem evolvere, jam se ipse doceat, eum virum bonum esse, qui prosit quibus possit, nisi lacessitus injuria. » O quam iste philosophus simplicem veramque sententiam duorum verborum adjectione corrupit! Quid enim opus fuerit adjungere, nisi lacessitus injuria. Ut vitium bono viro quasi caudam turpissimam opponeret, patientiaeque, quae omnium virtutum maxima est, faceret expertem? Nociturum esse dixit bonum virum, si fuerit lacessitus; jam ex hoc ipso boni viri nomen amittat necesse est, si nocebit. Non minus enim mali est, referre injuriam quam inferre. Nam unde certamina inter homines, unde pugnae, contentionesque nascuntur, nisi quod improbitati opposita impatientia magnas saepe concitat tempestates? Quod si patientiam, qua virtute nihil verius, nihil homine dignius invenire potest, improbitati opposueris, exstinguetur protinus, tanquam igni aquam superfuderis. Sin autem provocatrix illa improbitas impatientiam sibi comparem nacta est, tanquam perfusa oleo, tantum excitabit incendium, ut id non flumen aliquod, sed effusio cruoris exstinguat. Magna itaque patientiae ratio est quam sapiens homo ademit bono viro. Ut enim nihil malorum fiat, haec sola efficit; quae si detur omnibus, nullum scelus, nulla fraus in rebus humanis erit. Quid igitur bono viro potest esse tam calamitosum, tamque contrarium quam irae frena permittere, quae illum non modo boni, sed etiam hominis appellatione despoliet? Si quidem nocere alteri, non est secundum hominis naturam . . . Nam et pecudes si lacessas, aut calce aut cornu repugnant; et serpentes ac ferae, nisi persequaris ut occidas, negotium non exhibent; et homines imperiti et insipientes, si quando accipiunt injuriam, caeco et irrationabili furore ducuntur, et iis qui sibi nocent vicem retribuere conantur. In quo igitur sapiens ac bonus vir a malis et insipientibus differt, nisi quod habet invictam patientiam qua stulti carent, nisi quod regere se ac mitigare iram suam novit quam illi, quia virtute indigent, refrenare non possunt? . .
 
 
-[0656] {#pl.220.0656}
+[656] {#pl.220.656}
 Duobus igitur verbis duas virtutes maximas bono et sapienti viro, innocentiam patientiamque detraxit. Sed quia ipse caninam facundiam exercuit, voluit quoque hominem canino modo vivere, ut remordeat lacessitus. Quae retributio contumeliae quam perniciosa sit, et quas edere soleat strages, unde opportunius petetur exemplum, quam ex ipsius praeceptoris casu tristissimo, qui dum his philosophorum praeceptis gestit obtemperare, ipse se perdidit? Quod si lacessitus injuria patientiam tenuisset, si dissimulare, si ferre contumeliam boni viri esse didicisset, nec illas nobiles orationes alieno titulo inscriptas impatientia et levitas et insania profudisset, nunquam capite suo rostra, in quibus ante floruerat, cruentasset; nec rem publicam funditus proscriptio illa delesset. Sapientis ergo ac boni viri non est velle certare, ac se periculo committere, quoniam et vincere non est in nostra potestate, et est anceps omne certamen; sed est sapientis et optimi viri, non adversarium velle tollere; quod fieri sine scelere ac periculo non potest; sed certamen ipsum, quod fieri et utiliter et juste potest. Summa igitur virtus habenda patientia est . . .
 Ergo quoniam naturae repugnare est impossibile et inutile, ut non commoveantur omnino, prius tamen quam commotio illa prosiliat ad nocendum, quod fieri potest, maturius sopiatur. Praecepit Deus non occidere solem super iram nostram, ne furoris nostri testis abscedat . . ., VI, 700 - 703 .
 
@@ -2043,7 +2042,7 @@ De liberalitate.
 JULIANUS POMERIUS. De justitiae fonte procedit liberalitas, quae exuberat etiam in eos qui nihil indigere videntur . . . Beneficentiae multa sunt opera quibus necessitati laborantium misericorditer subvenitur et de terreno censu regni coelestis haereditas comparatur, si modo absque ulla ostentatione opus beneficentiae fiat; nec nos ad misericordiam faciendam turpis amor gloriae popularis impellat. Inventi sunt quidam, qui diversis quidem diversorum necessitatibus subvenirent, sed aut appetitu comparandae opinionis impulsi, aut carnali pietate commoti, aut spe recipiendi quod darent, aut reddendi quod accepissent necessitate constricti.
 
 
-[0657] {#pl.220.0657}
+[657] {#pl.220.657}
 Sunt alii quos ad largiendum aliquid in pauperes sola movet versuta cupiditas, qui ad hoc aliqua erogant, ut hic majora recipiant; et quidquid eis velut pauperum pastoribus datum fuerit erogandum, esurientibus illis pro quibus sustentandis accipiunt, totum aut prope totum quod acceperunt in suas voluptates expendunt, et, quod est deterius, inter munificos atque misericordes haberi vel etiam prae illis praedicari turpiter concupiscunt. Ab his omnibus et horum similibus longe diversi sunt illi qui non se in operibus suis, sed Deum cupiunt praedicari, quos ad opus bonum spes futurae remunerationis adduxit; et ipsum solum volunt habere sui operis testem, a quo se recepturos credunt totae fidei firmitate mercedem, LIX, 506, 507.
 ALANUS DE INSULIS, CCX, 474 , 573 .
 BEDA, XCV, 125 .
@@ -2098,7 +2097,7 @@ WILLELMUS, Malmesburiens. monachus, CLXXIX, 1275.
 De aequitate.
 
 
-[0658] {#pl.220.0658}
+[658] {#pl.220.658}
 AMBROSIUS (S.), Med. episc., XV (pars. 2.), 11.
 AUGUSTINUS (S.). Hipp. episc., XXXV, 144.
 GERHOHUS, Venerab., CXCIII, 757 .
@@ -2174,7 +2173,7 @@ GERHOHUS, praepos. Reichersperg., CXCIV, 1231 , 1261 .
 GREGORIUS MAGNUS, papa, LXXVII, 1014 .
 
 
-[0659] {#pl.220.0659}
+[659] {#pl.220.659}
 HERVEUS, Burgidolens. monach., CLXXXI, 1192 .
 HIERONYMUS (S.), XXVIII, 420 .
 HILDEBERTUS, Turon. archiepisc., CLXXI, 1021 .
@@ -2254,7 +2253,7 @@ LEO IX, papa, CXLIII, 481 .
 PETRUS DAMIANUS (S.), card., CXLIV, 280 ; CXLV, 310 , 697 .
 
 
-[0660] {#pl.220.0660}
+[660] {#pl.220.660}
 RABANUS MAURUS, CVIII, 1114 ; CX, 101 .
 RICHARDUS A S. VICTORE, CXCVI, 1079 .
 RUPERTUS, abb., CLXVIII, 938, 944 .
@@ -2329,7 +2328,7 @@ BERNARDUS, abbas Claraevallens., CLXXXI, 286 , 327 , 1089 : CLXXXV, 1115 .
 BRUNO (S.), Carth. instit, CLIII, 417 .
 
 
-[0661] {#pl.220.0661}
+[661] {#pl.220.661}
 GELASIUS II, papa, CLXIII, 487 .
 GREGORIUS MAGNUS (S.), papa, LXXV, 292 , 333 , 360 , 793 .
 GUIBERTUS, abb. Sanctae Mariae de Novigento, CLVI, 41 .
@@ -2404,7 +2403,7 @@ ANSELMUS (S.), Cantuar. archiep., CLVIII, 655 , 721 .
 AUGUSTINUS (S.), XXXII, 793 , 1189, 1237 ; XXXIII, 1085 ; XXXIV, 1306 , 1307 , 1438, 1502; XXXV, 271, 559, 691, 1085, 1086, 1212, 1640 , 1661 , 1679 , 1764 , 1775 , 1777 , 1796 , 1797 , 1864 , 1870 , 1885 ; XXXVI, 142 , 861 , 935 , 1189 ; XXXVII, 330.
 
 
-[0662] {#pl.220.0662}
+[662] {#pl.220.662}
 BENEDICTUS (S.), Anianensis abbas, CIII, 515 .
 BERNARDUS (S.), abbas Claraevallensis, CLXXXIII 587 ; CLXXXIV, 261 ; CLXXXV, 115 .
 BRUNO (S.), ord. Carthus. instit., CLIII, 357 , 358 .
@@ -2466,7 +2465,7 @@ ANSELMUS (S.), Cantuar. archiep., CLVIII, 370 , 610 , 680 ; CLIX, 112.
 AUGUSTINUS (S.), XXXII, 674 , 701 , 826 , 1379 ; XXXIII, 442 , 485 , 642 , 983 , 1029 ; XXXIV, 1604, 1606, 1690, 1787, 1794, 2138; XXXV, 145, 159, 267, 270, 314, 320, 427, 428, 446, 947, 968, 993, 1082, 1119, 1128, 1142, 1165, 1184, 1186, 1203, 1204, 1205, 1229, 1233, 1234, 1280, 1338 , 1427 , 1429 , 1430 , 1454 , 1462 , 1472 , 1473 , 1492 , 1505 , 1541 , 1550 , 1555 , 1566 , 1589 , 1597 , 1669 , 1670 , 1671 , 1705 , 1712 , 1713 , 1714 , 1715 , 1727 , 1735 , 1751 , 1752 ; XXXVI, 107 , 108 , 112 , 115 , 142 , 191 , 341 , 354 , 383 , 387 , 586 , 671 , 684 , 685 , 687 , 778 , 780 , 782 , 876, 893, 981 , 1036 , 1278, 1287 , 1295, 1322 , 1396 , 1503 , 1535 , 1538 , 1560 , 1561 ; XXXVII, 82, 185, 316, 413 et seqq., 427; XXXVIII, 421 , XXXIX, 887, 957; XLI, 161 , 257 .
 
 
-[0663] {#pl.220.0663}
+[663] {#pl.220.663}
 BEDA, Venerab., XCIV, 759 .
 BENEDICTUS (S.), monach., LXVI, 371, 376.
 BENEDICTUS (S.), Anianens. abb., CIII, 449 , 517 , 648 , 649 , 692 , 833 et seqq., 870 .
@@ -2524,7 +2523,7 @@ RABANUS MAURUS, CVIII, 1212 ; CIX, 83 , 850 ; CXI, 742 ; CXII, 959 .
 RATHERIUS, Veron. episc., CXXXVI, 167,
 
 
-[0664] {#pl.220.0664}
+[664] {#pl.220.664}
 RICHARDUS A S. VICTORE, CXCVI, 463 , 1330 , 1346 .
 REMIGIUS, Antissiodorens. monach., CXXXI, 232.
 ROBERTUS PULLUS, cardinal., CLXXXVI, 1107 .
@@ -2595,7 +2594,7 @@ ANSELMUS (S.), Cantuar. archiep., CLVIII, 682 .
 AUGUSTINUS, (S.), XXXIII, 856 , 1020 , 1026 ; XXXIV, 1223 , 1546, 1665, 1901, 1902, 2066, 2142; XXXV, 319, 362, 1075, 1076, 1655 , 1656 , 1668 , 1688 , 1922 , 1930 ; XXXVI, 121 , 123 , 170 , 912 , 1582 , 1586 ; XXXVII, 66, 261, 262, 359, 360; XXXVIII, 84 , 108 , 440 , 444 , 546 , 547 , 636 seqq., 690 , 730 ; XXXIX, 166; XL, 85 , 308 , 694 .
 
 
-[0665] {#pl.220.0665}
+[665] {#pl.220.665}
 BEDA Venerabilis, XCII, 25 ; XCV, 82 .
 BENEDICTUS (S.), abb. CIII, 439 , 442 , 688 .
 BERNARDUS (S.), abb. Claraevall., CLXXXII, 129 , 285 , 916 , 1106 ; CLXXXIII, 725 , 740 .
@@ -2665,7 +2664,7 @@ ADAMUS SCOTUS, ordinis Praemonstrat., CXCVIII, 265 .
 ALANUS DE INSULIS, CCX, 140 .
 
 
-[0666] {#pl.220.0666}
+[666] {#pl.220.666}
 ALCUINUS, abb., C, 345, 346; CI, 132 , 330 .
 ALEXANDER III, papa, CC, 427 .
 AMBROSIUS (S.), Mediolan. episc., XIV, 1329, 1419; XV (prima parte), 600 , 1050 , 1315, 1319.
@@ -2730,7 +2729,7 @@ ANSELMUS (S.), Cantuar. archiepisc., CLVIII, 329, 333, 402 , 884 , 893 .
 AUGUSTINUS (S.), Hipp. episc., XXXIII, 986 ; XXXIV, 1725; XXXV, 66, 361, 665, 1809 ; XXXVI, 224 ; XXXVII, 21; XXXVIII, 328 , 742 ; XLI, 921 seqq., 1005, 1021, 1024, 1026, 1027.
 
 
-[0667] {#pl.220.0667}
+[667] {#pl.220.667}
 BERNARDUS (S.), abb. Claraevallens. CLXXXII, 139 , 527 , 558 , 644 ; CLXXXIV, 681 , 1235 .
 CASSIANUS, presbyt., XLIX, 676 .
 CYPRIANUS (S.), episc., IV, 654 .
@@ -2799,7 +2798,7 @@ HUMBERTUS, cardinal., CXLIII, 1170 , 1177 .
 INNOCENTIUS III, papa, CCXVII, 1143 .
 
 
-[0668] {#pl.220.0668}
+[668] {#pl.220.668}
 ODO (S.), abb., CXXXIII, 66 , 67 .
 PETRUS CANTOR, CCV, 194 .
 PETRUS DE HONESTIS, CLXIII, 720 .
@@ -2875,7 +2874,7 @@ AMBROSIUS (S.), XIV, 321 , 649 , 789 , 999 , 1008 , 1494; XV (prima parte), 97 ,
 AUGUSTINUS, XXXV, 102, 392, 603, 1008, 1068, 1286, 1317; XXXVI, 1560 , 1561 ; XLI, 1543.
 
 
-[0669] {#pl.220.0669}
+[669] {#pl.220.669}
 GREGORIUS MAGNUS (S.), papa, LXXIX, 327 .
 HENRICUS (S.), imperator, CXL, 120 .
 HIERONYMUS (S.), XXII, 962 .
@@ -2942,7 +2941,7 @@ MARTINUS, presbyt., CCVIII, 215; 662 ; CCIX, 17 , 154 .
 MAXIMUS (S.), Taurinensis, LVII, 459 , 460, 461 .
 
 
-[0670] {#pl.220.0670}
+[670] {#pl.220.670}
 ODO (S.), abbas Cluniacens., CXXXIII, 103 , 763 , 949 .
 PASCHALIS II, papa, CLXIII, 364 .
 PASCHASIUS RADBERTUS, abb., CXX, 150, 151, 156, 157 , 375 .
@@ -3005,7 +3004,7 @@ AUGUSTINUS, (S.) XXXIII, 341 , 342 , 347 , 650 , 655 , 1088 ; XXXIV, 728 , 773 ,
 BEDA, XCI, 869 ; XCIII, 370 , 434 ; XCIV, 534 , 538 , 539 , 540 .
 
 
-[0671] {#pl.220.0671}
+[671] {#pl.220.671}
 BENEDICTUS (S.), Anianensis abbas, CIII, 438 , 524 , 566 , 645, 646 , 647 , 694 .
 BERNARDUS (S.), abbas Claraevall., CLXXXII, 168 , 500 , 644 ; CLXXXIII, 696 ; CLXXXV, 434 , 995 , 1045 .
 BRUNO (S.), Signiensis episc., CLXIV, 177 , 361 .
@@ -3065,7 +3064,7 @@ SMARAGDUS, abbas, CII, 622 , 623 , 682 , 683 , 756 , 757 .
 TAIO, Caesaraugustanus episc., LXXX, 904 , 905 , 987 .
 
 
-[0672] {#pl.220.0672}
+[672] {#pl.220.672}
 TERTULLIANUS, presb., I, 486, 487, 936, 987, 1228, 1299 et seqq., 1268; II, 311 - 314 , 403 , 709 , 785 , 1001 .
 THOMAS (S.), Cantuar. archiepisc. et martyr, CXC, 292 .
 THEODORUS, archiepisc, XCIX, 1087 .
@@ -3144,7 +3143,7 @@ MANEGALDUS, CLV. 155 .
 MARTINUS (S.), Legionens, presbyter, CCVIII, 30, 1127 ; CCIX, 26 .
 
 
-[0673] {#pl.220.0673}
+[673] {#pl.220.673}
 ODO (S.), abbas Cluniacensis, CXXXIII, 129 .
 PASCHASIUS RADBERTUS (S.), abbas Corbeiensis, CXXI, 421 , 422 .
 PETRUS CANTOR, CCV, 333 .
@@ -3164,7 +3163,7 @@ HILDEBERTUS, archiepisc., CLXXI, 923, 1040 .
 ISIDORUS (S.), Hispalens. episc., LXXXIII, 1299 .
 
 
-[0674] {#pl.220.0674}
+[674] {#pl.220.674}
 MANEGALDUS, CLV, 155 .
 PASCHASIUS RADBERTUS (S.), abb., CXX, 836.
 PETRUS Blesens. arch., CCVII, 259 .

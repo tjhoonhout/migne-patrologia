@@ -1,17 +1,17 @@
 ---
-id: pl.151.8410
-sigla: pl.151.laws
+id: pl.151.8410.la
+work: pl.151.8410
 title: "Laws"
-work: "Laws"
 creator: "Stephen I of Hungary"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8410.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Laws
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Stephen I of Hungary  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Leges
 S. STEPHANI LEGES.
@@ -358,5 +357,5 @@ CAP. LV.
 De furto Uduornicorum, id est, libertinorum. Si quis illorum, cui vulgo Uduornic vocantur, furtum commiserit, lege liberorum dijudicetur. Testimonium autem ejus inter ipsos non recipiatur [ al., recipiant] 22 .
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Sensus hujus praefatio nis initio obscurior est, quia varie interpungi potest. Mihi legendum et interpungendum videtur, ut phrasim dedi, licet aliter interpunxerint alii. Sensus est: Opus regis, quod alendo catholicam fidem solidius promovet, solet aliis, operantibus ad eum dem finem, adesse seu succurrere. Totum hoc caput, uti et sequens, desumptum est ex concilio Moguntino anni 847, sub Rabano, ubi hoc est canon sextus, sequens vero septimus, uti videri potest apud Labbeum tom. VIII, col. 44. Ex eo corrigitur mendum illud supra, ubi divinitatis in omnibus legitur pro divinitus, ut est apud Labbeum. Rectius in Moguntino verba superiora, ut laici, etc., sic leguntur: Et ut laici in eorum ministerio obediant episcopis. Titulus ad marginem positus clarius sic exponi potest: De concessione tribuendi res suas. In alia editione poena sic exprimitur: Propter illorum negligentiam vapulent et depilentur. Pensa auri est nummus, de cujus valore nihil satis certo probatum inveni. Levis haec est poena pro crimine tam enormi; sed vide dicta in monito praevio: quae item observata volui pro variis legibus sequentibus. Observat editor hanc legem esse antiquatam. Haec lex mendose admodum apud Sambucum edita est. Agape facere hic videtur significare, opus charitatis exercere. Haec lex caute intelligenda est de matrimonio gentilium, cujus vinculum solvi potest, si uxor convertatur, et vir ideo discedat secundum Apostolum I Cor. VII, 15.: non vero de matrimonio Christianorum valide contracto et consummato, quod solvi sic nequit, ut ante conjugis mortem ad aliud matrimonium valide procedatur. Haec paucis observata oportuit: at plura de hisce dabunt theologi et canonistae. Fieri etiam potest ut menda quaedam in verba legis irrepserint. Vox striga, alias strix, hic designat veneficam aut maleficam. Hisce majora deinde supplicia statuta sunt, uti et pro aliis criminibus. Pro mansionibus apud Peterfium legitur mansis, et apud Sambucum mendose mensis. Designantur villae seu praedia rustica. Non satis patet quid velint illa verba peracta una quadragesima. Suspicor tamen designari poenam servi per quadraginta dies continuandam, sive jejunium fuerit, seu aliud supplicium pro arbitrio domini. Non additur poena: opinor, quia illa infligi poterat a domino pro arbitrio. Graviora pro furto servorum et liberorum supplicia deinde statuit S. Ladislaus lib. II, cap. 12, et sequentibus, et locis aliis. Lex haec, cujus sane poena levior est, quam pro simili crimine passim infligitur, non exacte exponitur in titulo ad marginem dato. Titulus ad marginem positus non satis explicat finem hujus legis, quin potius est poena mentientium aut calumniantium. Ad hanc et sequentes leges refertur caput 33, ex quo intelligimus, hasce verisimiliter prius esse compositas. In editione Sambuci poena sic habetur: « Homicidii compositum solvat, » omissa voce medium. Ad haec editor: « Quod officiales dominorum et nobilium in ferendo testimonio nobilibus aequiparentur, hinc manavit. » In titulo ad marginem pro et reginam legeretur rectius et regnum, uti patet ex ipsa lege, et consentit editio Sambuci. Vox Uduornic apud Sambucum scribitur Udwornyck. Pro interpretatione ad marginem notatur, libertinus nobilis praedialis. Hisce tandem additur: Explicit Decretum sancti Stephani regis, promulgatum Strigonii (al., Tulnae ) anno 1035. Verum de anno promulgationis non certo constare jam ante monui.

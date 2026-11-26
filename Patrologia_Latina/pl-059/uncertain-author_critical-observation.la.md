@@ -1,17 +1,17 @@
 ---
-id: pl.059.1657
-sigla: pl.59.critical-observation
+id: pl.059.1657.la
+work: pl.059.1657
 title: "Critical observation"
-work: "Critical observation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 59"
+authority-type: father
+edition: "PL 59"
 columns: "59"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1657.xml)"
 status: current
-anchors: "sigla.reference — {#pl.59.colN}"
+anchors: "migne-column — {#pl.59.colN}"
 ---
 
 # Critical observation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.59.colN}"
 **Author**: Uncertain author  
 **Series**: PL 59  
 **Columns**: 59  
-
 [59] {#pl.59.59}
 Observatio critica
 OBSERVATIO CRITICA.

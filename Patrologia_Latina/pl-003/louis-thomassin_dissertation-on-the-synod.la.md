@@ -1,17 +1,17 @@
 ---
-id: pl.003.8587
-sigla: pl.3.dissertation-on-the-synod
+id: pl.003.8587.la
+work: pl.003.8587
 title: "Dissertation on the Synod"
-work: "Dissertation on the Synod"
 creator: "Louis Thomassin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1248A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8587.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Dissertation on the Synod
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Louis Thomassin  
 **Series**: PL 3  
 **Columns**: 3–1248A  
-
 [3] {#pl.3.3}
 Dissertatio ad synodus
 L. THOMASSINI DISSERTATIO AD SYNODOS SUB STEPHANO PAPA IN CAUSA BAPTISMI HAERETICORUM COLLECTAS CARTHAGINE, ROMAE ET ALIBI ANNIS, CHRISTI 256, 257, ETC.

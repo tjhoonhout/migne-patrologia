@@ -1,17 +1,17 @@
 ---
-id: pl.166.3835
-sigla: pl.166.on-the-creation-and-redemption-of-the-first-man
+id: pl.166.3835.la
+work: pl.166.3835
 title: "On the Creation and Redemption of the First Man"
-work: "On the Creation and Redemption of the First Man"
 creator: "Cardinal Drogo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1550A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3835.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # On the Creation and Redemption of the First Man
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Cardinal Drogo  
 **Series**: PL 166  
 **Columns**: 166–1550A  
-
 [166] {#pl.166.166}
 De creatione et redemptione primi hominis
 DROGONIS CARDINALIS LIBER DE CREATIONE ET REDEMPTIONE PRIMI HOMINIS.( Biblioth. Patr. ibid., p. 341.)

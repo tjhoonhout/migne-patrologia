@@ -1,17 +1,17 @@
 ---
-id: pl.137.8181
-sigla: pl.137.historical-notice-on-adalbero-of-reims
+id: pl.137.8181.la
+work: pl.137.8181
 title: "Historical notice on Adalbero of Reims"
-work: "Historical notice on Adalbero of Reims"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8181.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Historical notice on Adalbero of Reims
@@ -19,26 +19,25 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Notitia historica
 NOTITIA HISTORICA.(Ex Galliae Christianae tomo IX.)
 Honestate morum conspicuus Adalbero et ecclesiasticis disciplinis institutus, ad pontificalem cathedram favore et providentia Lotharii regis assumptus est anno 969 ex appendice ad Flodoard., pag. 178. Sed quod praetermisit auctor appendicis illius, educatus fuerat in Gorziensi coenobio cum sancto Rothado Cameracensi episcopo, ex Chronico Cameracensi, lib I, cap. 101. Filius erat Godefridi senioris Arduennae comitis, fratres vero habuit Godefridum alterum, ex quo prodiere duces inferioris Lotharingiae, et Henricum. Statim ut inauguratus est, Remensis Ecclesiae religionem nimis tepefactam in meliorem reparavit statum; et ut quod mente volvebat diuturnius esset (verbis hic utor Chronici Mosomagensis), canonicos, ad simul convivendum, et ut claustri ambitu horum habitacula coercerentur vehementer hortatus est. Hinc idem Chronicon de Adalberone alibi disserens, refert canonicos Remenses ex pauperibus divites, ex rusticis ornatos, et ex separatim in casis habitantibus religiosos et convictores tandem effecisse; quod ex situ Remensis claustri, et ex communi mensa suo praesertim saeculo vigente probare nititur, quamvis « prae magnitudine, inquit, et nobilitate illius aevi pauca rigidi moris tunc vestigia superessent. » Quae burgo sancti Remigii damna intulerat Odalricus, resarcivit Adalbero, concessa insuper monachis Remigianis in usum hospitum suorum abbatia sancti Timothei; qua de re lege Bollandianos. Aug. tom. IV, pag. 576. Praeterea reparavit aut amplificavit basilicam sancti Dionysii Remensis; scholas etiam Remenses in pristinum splendorem restituit, quibus redux ab urbe Roma, ubi commorabatur anno 970, Gerbertum sui saeculi oraculum praefecit. Hujus autem opera in pluribus usus est, maxime vero in texendis epistolis, cujus nomine multae inscribuntur ad reges et principes, et ad cleri Gallicani primarios. « Nec mirum, inquit Marlotus. Cum enim summi cancellariatus dignitate sub Lothario fulserit, resque variae et difficiles turbido regni statu emerserint; quo insigniori scriptore et amanuensi uti potuisset, qui acriori suo stylo et dicendi peritia mentes quo vellet flectere noverat? » Anno 971 monachos ex archimonasterio sancti Remigii assumptos canonicis substituit in monasterio Mosomagensi, translato in eumdem locum corpore sancti Arnulfi martyris; quam ordinationem ratam habuere Joannes XIII summus pontifex eodem anno, et synodus coacta apud Montem sanctae Mariae in pago Tardanensi, cui praesedit anno 972, mense Maio. Anno sequenti, mense Decembri, aliam synodum coegit in eodem monte 1 . Anno 974 monachos similiter restituit in monasterio sancti Theoderici, cujus corpus e veteri sepulcro transtulit anno sequenti in thecam argenteam, praesente Lothario rege. Eodem anno 975 basilicam Blandinensem consecravit, conciliumque celebravit Durocortori, in quo Theobaldus, Ambianensis Ecclesiae usurpator, excommunicatus est. Anno 976 vel sequenti Rothadum Cameracensem episcopum consecravit. (Chron. Camer. lib. I, c. 102.)
 
 
-[0504B] {#pl.137.0504b}
+[504B] {#pl.137.504b}
 Dici non potest quantum insudarit Adalbero pro pace regnorum Franciae et Germaniae promovenda; partibus tamen Ottonis III cum impense faveret, infidelitatis insimulatus est, sed eo se crimine purgavit apud regem Lotharium. Nihilo tamen secius in offensionem Ludovici V, filii Lotharii, incurrit, qui eum non solum aut jurejurando fidem renovare jussit, aut urbe regnoque excedere, verum etiam in publico Francorum conventu de proditione postulare meditabatur. Sed eo vivis exempto, regnum transiit ad Hugonem Capetum, quem Adalbero unxit in regem Noviomi V Non. Jul. anno 987, firmantemque eodem anno privilegia monasterii Corbeiensis sua et ipse manu imitatus est. Interim Carolus, Ludovici V patruus et Lotharingiae dux, irae impatiens quod Hugo sibi in regno praelatus esset, Laudunum capit, ex quo vicinas urbes, agros, praedia rapinis incendiisque hostiliter devastat; tunc litteris ad archiepiscopum Remensem semel et iterum per legatos missis conqueritur de eo quasi incentor fuerit omnium malorum quae sibi acciderant. Ad haec Adalbero: « Quis eram, inquit, ut solus regem imponerem Francis! publica sunt haec negotia, non privata. Odisse me putatis genus regium; testor Redemptorem meum quia non odi. Quid potissimum vobis sit faciendum quaeritis. Hoc quam difficile dictu sit, nec satis scio, nec si sciam dicere ausim. Amicitiam meam exposcitis; utinam adsit ea dies, qua honeste liceat vestris adesse obsequiis; quamvis enim sanctuarium Domini pervaseritis, reginam, cui quae novimus jurastis, comprehenderitis, episcopum Laudunensem carceri mancipaveritis, episcoporum anathema neglexeritis (taceo de seniore meo contra quem ultra vires negotium suscepistis), tamen beneficii quo erga me usi estis cum telis hostium quae subduxistis immemor esse non possum, » etc.
 
 
-[0505B] {#pl.137.0505b}
+[505B] {#pl.137.505b}
 Post haec non diu vixit Adalbero. Hugoni Capeto in obsidenda urbe suppetias ierat anno 987, mense Octobri cum aliis regni optimatibus; at labore obsidionis ac vi febrium graviter exagitatus se apud Remos reducendum curavit, ut ibi tantisper recrearet animum in lectione sacrae Scripturae et Boetii. Sed ingravescente morbo tandem exhalavit animam eodem anno, seu X Kal. Februar. ex Chronico Mosomagensi, seu Non. Januar. ex antiquo ejus epitaphio (qui dies cadit in annum 988), cum Remensem dioecesim per undeviginti annos viriliter gubernasset. Alii dicunt obiisse Lauduni quo relegatus fuerat a duce Carolo. Corpus ejus in majori ecclesia Remensi sub altari Dominicae crucis sepultum est eum epitaphio aeri inciso, quod ante prioris ecclesiae restaurationem adhuc exstabat hoc modo: Contulerat natura parens quae summa putavit Ad meriti cumulum, tibi, praesul Adalbero, cum te Praestantem cunctis mortalibus abstulit orbi Quinta dies fundentis aquas cum pondere rerum.
 
 
-[0506A] {#pl.137.0506a}
+[506A] {#pl.137.506a}
 Nunc haec verba in brevi lapillo ad gradus sanctuarii, vel juxta aquilam leguntur:
 ADALBERO ARCHIEPISCOPUS.
 Addit auctor appendicis ad Flodoardum, « quod omni anno dies defunctionis ejus venerabiliter recolitur, et eleemosyna panis et vini copiosa pauperibus distribuitur; quae etiam eleemosyna Mandatum Adalberonis nuncupatur. Sciendum quoque est quomodo istius eleemosynae sumptus praeparetur: videlicet de domo quae vocatur hospitale pauperum annonae sextarii IV, de camera frumenti IV, de horreo indominicato annonae modius unus; et vinum quod sufficiat. »
 
 
-[137] {#pl.137.137}
+[137] {#pl.137.137.2}
 Duplicis synodi apud Montem sanctae Mariae in dioecesi Suessionensi, Basilicas inter et Fines, coactae meminit Mabillonius Annal. Bened. tom. III, pag. 622, ubi diserte probat priorem anno 972, mense Maio celebratam esse, posteriorem anno 973, sin minus celebratam, saltem convocatam. Ad priorem quod spectat, nil dubii est quin monachorum institutionem ab Adalberone archipraesule in coenobio Mosomagensi recens factam confirmaverit. Sed codex Igniacensis apud Colvenerium in appendice ad Flodoardum, pag. 180, et Acherius Spicil. tom. VII, praefat. pag. XIX, illam revocant ad annum 983; codex vero Mosomagensis, apud Marlotum tom. II, pag. 11, ad annum 976; ita male uterque ut Marlotus crediderit, anno 976 codicis Mosomagensis substituendum esse annum 977; alii vero, anno 983 codicis Igniacensis substituendum annum 973. Huc accedit quod subscriptiones concilii hujus, quas habes apud Mabillonium et Acherium sup. pag. 657, apud Marlotum pag. 12, et apud Labbeum Collect. Concil. tom. IX, pag. 709, neque anno 972, neque anno 973; neque anno 976, neque anno 977, neque demum anno 983 convenire possint; his enim annis subscribentium aliqui vel nondum episcopi aut abbates facti erant, vel jam decesserant, aut erant exauctorati. Existimat Marlotus, quod satis verisimile est, episcopos et abbates saepius apud Montem sanctae Mariae ad synodum convenisse; eorumque nomina qui diversis temporibus illic adfuerunt, in unum eumdemque catalogum ab aliquo amanuensi fuisse congesta. Fieri etiam potest eorum subscriptionibus qui interfuerunt concilio anni 972, alios seu abbates, seu episcopos subsequentibus temporibus nomina sua in confirmationem rerum ante actarum addidisse.

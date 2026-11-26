@@ -1,17 +1,17 @@
 ---
-id: pl.043.2830
-sigla: pl.43.notice-from-book-ii-of-the-retractations-on-the-summary-of-t
+id: pl.043.2830.la
+work: pl.043.2830
 title: "Notice from Book II of the Retractations on the Summary of the Conference"
-work: "Notice from Book II of the Retractations on the Summary of the Conference"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 43"
+authority-type: father
+edition: "PL 43"
 columns: "43"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2830.xml)"
 status: current
-anchors: "sigla.reference — {#pl.43.colN}"
+anchors: "migne-column — {#pl.43.colN}"
 ---
 
 # Notice from Book II of the Retractations on the Summary of the Conference
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.43.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 43  
 **Columns**: 43  
-
 [43] {#pl.43.43}
 Notitia ex libro II Retractationum
 DE SUBSEQUENTE OPERE, LIB. II RETRACTATIONUM CAPUT XXXIX.

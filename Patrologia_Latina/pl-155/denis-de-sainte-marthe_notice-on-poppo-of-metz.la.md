@@ -1,17 +1,17 @@
 ---
-id: pl.155.8123
-sigla: pl.155.notice-on-poppo-of-metz
+id: pl.155.8123.la
+work: pl.155.8123
 title: "Notice on Poppo of Metz"
-work: "Notice on Poppo of Metz"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8123.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Notice on Poppo of Metz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Notitia
 NOTITIA( Gall. Christ. nov. t. XIII, col. 734)

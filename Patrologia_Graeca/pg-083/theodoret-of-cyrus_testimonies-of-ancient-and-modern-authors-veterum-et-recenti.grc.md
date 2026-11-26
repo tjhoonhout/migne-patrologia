@@ -1,17 +1,17 @@
 ---
-id: pg.083.1873
-sigla: pg.83.testimonies-of-ancient-and-modern-authors-veterum-et-recenti
+id: pg.083.1873.grc
+work: pg.083.1873
 title: "Testimonies of Ancient and Modern Authors (Veterum et recentiorum testimonia)"
-work: "Testimonies of Ancient and Modern Authors (Veterum et recentiorum testimonia)"
 creator: "Theodoret of Cyrus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 83"
+authority-type: father
+edition: "PG 83"
 columns: "13–23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1873.xml)"
 status: current
-anchors: "sigla.reference — {#pg.83.colN}"
+anchors: "migne-column — {#pg.83.colN}"
 ---
 
 # Testimonies of Ancient and Modern Authors (Veterum et recentiorum testimonia)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.83.colN}"
 **Author**: Theodoret of Cyrus  
 **Series**: PG 83  
 **Columns**: 13–23  
-
 [13] {#pg.83.13}
 
 

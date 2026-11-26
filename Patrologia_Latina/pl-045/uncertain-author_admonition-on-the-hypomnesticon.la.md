@@ -1,17 +1,17 @@
 ---
-id: pl.045.727
-sigla: pl.45.admonition-on-the-hypomnesticon
+id: pl.045.727.la
+work: pl.045.727
 title: "Admonition on the Hypomnesticon"
-work: "Admonition on the Hypomnesticon"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/727.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Admonition on the Hypomnesticon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Uncertain author  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 Admonitio in Hypomnesticon
 ADMONITIO IN HYPOMNESTICON.
@@ -32,5 +31,5 @@ Hincmarum Remigius archiepiscopus et Ecclesia Lugdunensis in libro de tribus Epi
 Joannes Garnerius ad Mercatoris opuscula, dissertatione sexta, de scriptis adversus haeresim Pelagianam, conjectando pronuntiat, Sixtum presbyterum Romanum, qui Coelestino in Sedem apostolicam successit, verum auctorem esse librorum Hypognosticon. Ipsi Mercatori facilius adjudicabit, quisquis non modo cum Garnerio animadverterit, suis Mercatorem opusculis insignioribus contra Pelagianos titulum eumdem fecisse, alteri scilicet Subnotationum libro, alteri autem Commonitorio nuncupato; sed illud etiam observarit, quod in Epistola centesima nonagesima tertia (tum a Garnerio, cum de auctore Hypognosticon quaereret, nondum visa) rescribit Augustinus ad Mercatorem, capite primo, se nimirum cum ejus litteris accepisse et alium ipsius adversus novos haereticos Pelagianos librum, refertum sanctarum testimoniis Scripturarum. Istum tamen Mercatoris librum ab Augustino laudatum, quo minus continuo pronuntiemus asseveranter ipsum esse Hypomnesticon, moram injicit stilus, et dicendi ratio, quam in Hypomnestico non eamdem plane atque in aliis Mercatoris indubitatis opusculis deprehendimus.
 
 
-[45] {#pl.45.45}
+[45] {#pl.45.45.2}
 Comparavimus eas omnes editiones initio Retr. et Confess., tom. 1, memoratas. M. Possidius. De libro sexto loquitur, vel opus non negat carere omni praefatione, sed tali, qua significet Augustinus retractandum a se esse quod de praedestinatione reproborum dixisset.

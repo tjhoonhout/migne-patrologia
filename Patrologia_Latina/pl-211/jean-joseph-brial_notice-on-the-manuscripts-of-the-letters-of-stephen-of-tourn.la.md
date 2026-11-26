@@ -1,17 +1,17 @@
 ---
-id: pl.211.3360
-sigla: pl.211.notice-on-the-manuscripts-of-the-letters-of-stephen-of-tourn
+id: pl.211.3360.la
+work: pl.211.3360
 title: "Notice on the Manuscripts of the Letters of Stephen of Tournai"
-work: "Notice on the Manuscripts of the Letters of Stephen of Tournai"
 creator: "Jean-Joseph Brial"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 211"
+authority-type: father
+edition: "PL 211"
 columns: "211"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3360.xml)"
 status: current
-anchors: "sigla.reference — {#pl.211.colN}"
+anchors: "migne-column — {#pl.211.colN}"
 ---
 
 # Notice on the Manuscripts of the Letters of Stephen of Tournai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.211.colN}"
 **Author**: Jean-Joseph Brial  
 **Series**: PL 211  
 **Columns**: 211  
-
 [211] {#pl.211.211}
 Notice des manuscrits
 NOTICE DES MANUSCRITS LATINS DE LA BIBLIOTHÈQUE DU ROI, No 8630 A, 8566 A, 2923, Contenant les lettres d' Etienne, successivement abbé de Saint-Euverte d' Orleans, et de Sainte-Geneviève à Paris, puis évêque de Tournai. PAR M. J. J. BRIAL.
@@ -30,7 +29,7 @@ I
 2o Le numéro 8566 A, appartenant originairement à la bibliothèque de l' abbaye de Saint-Martin, de Tournai, avait passé dans celle de Charles-Maurice Letellier, archevêque de Reims, et de là dans l' ancien fonds de la Bibliothèque Royale, no 4083, 2. C' est un in 4o sur vélin, d' une belle écriture du XIIIe siècle, composé de cent vingt-cinq feuillets ou deux cent cinquante pages: il ne contient que deux cent seize lettres arrangées dans un ordre tout différent de celui qu' elles occupent dans le manuscrit précédent. Ce n' est proprement qu' un choix de lettres, dont on a retranché les suscriptions ou adresses, pour y substituer des sommaires explicatifs des matières contenues dans chacune; mais on y en trouve plusieurs de celles qui manquent au manuscrit déjà cité. C' est à l' aide de ce manuscrit et de l' édition de Jean Masson, corrigée de la main d' Etienne Baluze, que Charles du Molinet, chanoine régulier de la congrégation de France, entreprit une nouvelle édition des lettres d' Etienne de Tournai, avec des notes, qu' il mit an jour in-8o, Paris, Billaine, 1679, contenant deux cent quatre-vingt-six lettres.
 
 
-[0307] {#pl.211.0307}
+[307] {#pl.211.307}
 On trouve à la fin de ce manuscrit un traité de Guibert, surnommé de Tournai, frère mineur, ayant pour titre De reformatione pacis; mais ce n' est pas de quoi nous voulons nous occuper.
 3o Le manuscrit 2923, après avoir appartenu à François Pétrarque, se trouve coté dans différents fonds de la Bibliothèque, 1702, 4353. C' est un volume in-4o de cent soixante neuf feuillets, sur vélin, écriture du XIVe siècle: Il contient, 1o les lettres de Pierre Abélard, 2o l' apologie du même par Béranger de Poitiers; 3o les lettres de Cassiodore; 4o les lettres d' Etienne de Tournai, depuis le folio 94 jusqu' à 169. Notre Notice n' aura pour objet que ces dernières.
 Ce manuscrit est en tout conforme au no 8630 A, mais il est sain et entier, et peut servir à remplir les lacunes qui existent dans le premier: il contient trois cents lettres ayant toutes les suscriptions ou adresses qui manquent dans le numéro 8566 A.
@@ -45,5 +44,5 @@ II.
 Etienne Baluze ayant eu communication d' un manuscrit du chancelier Séguier, contenant les lettres, ou une partie des lettres d' Etienne de Tournai, en a extrait douze qui n' ont pas encore vu le jour. Ce ne sera pas nous écarter de l' objet que nous nous sommes proposé dans cette Notice, de les publier â la suite de celles qui n' ont pas encore été rendues publiques, et que nous venons de recueillir. La plupart de ces lettres étant sans adresse, nous avons tâché de découvrir par des conjectures le nom des personnes auxquelles l' auteur écrivait. Si l' on trouve qu' elles ne sont pas rangées dans l' ordre chronologique, c' est que nous n' avons voulu rien changer à celui qu' elles occupaient dans le manuscrit. Nous eussions désiré le retrouver, ce manuscrit, qui, de la bibliothèque du chancelier Séguier, aurait pu passer dans celle de Saint-Germain-des-Prés, et de là dans la Bibliothèque du Roi; mais nos recherches à cet égard ont été vaines.
 
 
-[211] {#pl.211.211}
+[211] {#pl.211.211.2}
 Notices des manuscrits de la Bibliothèque Royale, tom. X, partie II, p. 66. Loca quae ex mss. codicibus restituit D. Brial inter uncos in editione nostra posuimus.[EDIT. PATR.]

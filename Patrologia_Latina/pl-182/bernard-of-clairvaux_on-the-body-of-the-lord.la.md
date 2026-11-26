@@ -1,17 +1,17 @@
 ---
-id: pl.182.3130
-sigla: pl.182.on-the-body-of-the-lord
+id: pl.182.3130.la
+work: pl.182.3130
 title: "On the Body of the Lord"
-work: "On the Body of the Lord"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182–1150C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3130.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # On the Body of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182–1150C  
-
 [182] {#pl.182.182}
 De corpore Domini
 DE CORPORE DOMINI.

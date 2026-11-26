@@ -1,17 +1,17 @@
 ---
-id: pl.124.1629
-sigla: pl.124.historical-notice-on-isaac-of-langres
+id: pl.124.1629.la
+work: pl.124.1629
 title: "Historical notice on Isaac of Langres"
-work: "Historical notice on Isaac of Langres"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124–1075A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1629.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Historical notice on Isaac of Langres
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Uncertain author  
 **Series**: PL 124  
 **Columns**: 124–1075A  
-
 [124] {#pl.124.124}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana, tom. IV.)

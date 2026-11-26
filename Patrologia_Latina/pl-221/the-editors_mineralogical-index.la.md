@@ -1,25 +1,24 @@
 ---
-id: pl.221.4132
-sigla: pl.221.mineralogical-index
+id: pl.221.4132.la
+work: pl.221.4132
 title: "Mineralogical index"
-work: "Mineralogical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0482"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–482"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4132.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Mineralogical index
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0482  
-
+**Columns**: 221–482  
 [221] {#pl.221.221}
 Index mineralogiae
 CCXIII. INDEX MINERALOGIAE, ORDINE RERUM ALPHABETICO PROPONENS QUIDQUID CIRCA MINERALIA COMPLECTITUR PATROLOGIAE CURSUS.
@@ -32,7 +31,7 @@ Alabandinae gemmae.--Anastas. Biblioth., CXXVIII, 1515, 1281.
 Alamandina.--Marbod., CLXXI, 1777 .
 
 
-[0480] {#pl.221.0480}
+[480] {#pl.221.480}
 Albae gemmae.--Anastas. Biblioth., CXXVIII, 1213, 1285, 1319, 1327, 1365, 1569, 1401.
 Allectorium.--Marbod., CLXXI, 1776 .
 Amethystus lapis.--Hildef. XCVI, 308 ; Marbod., CLXXI, 1775 , 1777 .
@@ -40,7 +39,7 @@ Androdragma.--Marbod., CLXXI, 1778 .
 Argentum.--Aurum et argentum unde, Tertull., I, 1309; II, 803 .--Auri et argenti pretium unde proveniat, id., I, 1310 .--Non veritate bona sunt sed raritate, ibid., 1328 .--Aurum et argentum vernaculum et copiosum apud quosdam barbaros, ibid., 1309 , 1311 .--Aurum et argentum principes materiae, cultus saecularis, ibid. --Ferrum et aes majori in usu sunt apud homines quam aurum et argentum, ibid., 1310 .--Argentum livor terrae, S. August., XXXVIII, 136 .--De argento, S. Isidor., LXXXII, 585 ; Raban. Maur., CXI, 476 ; S. Hildegard., CXCVII, 1347 .
 
 
-[0481] {#pl.221.0481}
+[481] {#pl.221.481}
 Asbeston.--S. Eugen., Tolet. episc., LXXXVII, 392 . Vide Abeston.
 Aureae gemmae.--S. Isidor., LXXXII, 580 .
 Aurum.--Tertull., I, 1309, 1310, 1311, 1328; II, 803 . ( Vide Argentum.)--Aurum, pallor terrae, S. August., XXXVIII, 136 .--Terra fulgens, id., XXXIX, 1655 .--De auro, S. Isidor., LXXXII, 583 ; Raban. Maur., CXI, 475 ; Adam., canon. Bremens., CXLVI, 619; S. Hildegard., CXCVII, 1347 .
@@ -91,7 +90,7 @@ Hyacinthum.--Marbod., CLXXI, 1777 .
 Hyena.--Marbod., CLXXI, 1778 .
 
 
-[0482] {#pl.221.0482}
+[482] {#pl.221.482}
 Ignitae gemmae.,--S. Isidor., LXXXII, 578 .
 Iris--Marbod., CLXXI, 1778 .
 Jacinthum.--Marbod., CLXXI, 1774 .

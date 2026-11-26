@@ -1,17 +1,17 @@
 ---
-id: pl.182.3126
-sigla: pl.182.on-baptism
+id: pl.182.3126.la
+work: pl.182.3126
 title: "On Baptism"
-work: "On Baptism"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3126.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # On Baptism
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 De baptismo
 S. BERNARDI ABBATIS AD HUGONEM DE SANCTO VICTORE EPISTOLA SEU TRACTATUS, DE BAPTISMO ALIISQUE QUAESTIONIBUS AB IPSO PROPOSITIS.
@@ -146,5 +145,5 @@ CAPUT V. Sententiam quamdam suam male acceptam a calumnia vindicat, nempe, Quod 
 22. Videsne, in quantis, salva fide et veritate Scripturarum, divinum Angeli consilium poterant ignorasse, praesertim ut horum revelandorum praerogativa matri Virgini servaretur? Primum equidem est tempus, secundum locus, tertium modus, quartum electio personae virginalis. Hoc responde fratribus, qui me reprehendunt quod dixerim ad laudem Virginis, ideo positum esse a Deo, ne cui forte vel beatorum Angelorum suum consilium Deus priusquam Virgini, revelasse putetur, excepto duntaxat archangelo Gabriele. Suum consilium dixi, non de opere, sed de operis tempore, de loco, de modo, de personae quoque electione. Vale.
 
 
-[182] {#pl.182.182}
+[182] {#pl.182.182.2}
 Compendiensis codex addit, qui fidem gentibus praedicant. Ita scripti omnes cum editis primis: posteriores, augere. Mira est hac in re Abaelardi impudentia, qui cum sentiret, catechumenos solo Baptismi vice martyrio salvari posse, ut in Epistola ad Romanos, pag. 564, et in epistola 7 ad Heloissam, pag. 129, Ambrosium ait contraria fidei hac in re scripsisse, ad dolorem Valentiniani sororum de eius morte leniendum. Nempe Evangelium Lucae, 1, Missus est, et quidem in homilia 1, infra, tomo III.

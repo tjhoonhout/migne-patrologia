@@ -1,17 +1,17 @@
 ---
-id: pl.155.1019
-sigla: pl.155.on-the-origins-and-founding-of-the-sacred-order-of-jerusalem
+id: pl.155.1019.la
+work: pl.155.1019
 title: "On the Origins and Founding of the Sacred Order of Jerusalem"
-work: "On the Origins and Founding of the Sacred Order of Jerusalem"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1104C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1019.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # On the Origins and Founding of the Sacred Order of Jerusalem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Uncertain author  
 **Series**: PL 155  
 **Columns**: 155–1104C  
-
 [155] {#pl.155.155}
 De primordiis et inventione sacrae religionis Hierosolymorum
 DE PRIMORDIIS ET INVENTIONE SACRAE RELIGIONIS JEROSOLYMORUM.( Monasticon Anglic., t. II, p. 489, ex veteri ms. penes Gilbertum North, armigerum, an. 1652.)

@@ -1,17 +1,17 @@
 ---
-id: pl.119.5004
-sigla: pl.119.historical-notice-on-florus-of-lyon
+id: pl.119.5004.la
+work: pl.119.5004
 title: "Historical notice on Florus of Lyon"
-work: "Historical notice on Florus of Lyon"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 119"
+authority-type: father
+edition: "PL 119"
 columns: "119"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5004.xml)"
 status: current
-anchors: "sigla.reference — {#pl.119.colN}"
+anchors: "migne-column — {#pl.119.colN}"
 ---
 
 # Historical notice on Florus of Lyon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.119.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 119  
 **Columns**: 119  
-
 [119] {#pl.119.119}
 Notitia historica
 NOTITIA HISTORICA.(Apud Galland., Bibliotheca veterum Patrum, tom. XIII.)

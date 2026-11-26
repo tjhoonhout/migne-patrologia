@@ -1,17 +1,17 @@
 ---
-id: pl.163.8218
-sigla: pl.163.historical-notice-on-william-of-champeaux
+id: pl.163.8218.la
+work: pl.163.8218
 title: "Historical notice on William of Champeaux"
-work: "Historical notice on William of Champeaux"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8218.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Historical notice on William of Champeaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Notitia historica
 NOTITIA HISTORICA( Gall. Christ. nov. t. IX. p. 877)

@@ -1,25 +1,24 @@
 ---
-id: pl.051.8344
-sigla: pl.51.admonition-on-the-authorities-of-past-bishops-of-the-apostol
+id: pl.051.8344.la
+work: pl.051.8344
 title: "Admonition on the Authorities of Past Bishops of the Apostolic See"
-work: "Admonition on the Authorities of Past Bishops of the Apostolic See"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0205"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–205"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8344.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on the Authorities of Past Bishops of the Apostolic See
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0205  
-
+**Columns**: 51–205  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN LIBRUM CUI TITULUS, PRAETERITORUM SEDIS APOSTOLICAE EPISCOPORUM AUCTORITATES De Gratia et Libero voluntatis Arbitrio.
@@ -31,7 +30,7 @@ His omnibus testimoniis abunde probatum videbatur hocce opusculum Coelestini ess
 7o Erroris occasionem dedit Dionysius Exiguus, cum epistolae Coelestini annexuit capitula. Ex ipso enim Cresconius, Petrus Diaconus, omnesque noni saeculi scriptores qui pro Christi gratia decertarunt. At si inspiciatur curiosius Codex Dionysii, nihil deprehendetur ex quo statuere liceat, Capitula ista partem esse epistolae S. Coelestini: e contra vero hoc fuisse Dionysii consilium, ut unum ab altero discerneret, clamant ipsius codicis series, et affectatae discriminis notae, quae in, eo conspiciuntur. Quoties enim unius pontificis scripta ab alterius scriptis secernere vult, hunc semper titulum initio primi decreti seu epistolae praeponit, Incipiunt Decreta N. papae, quem non repetit initio subsequentium ejusdem pontificis decretorum, seu epistolarum. 1o Hanc porro distinctionis notam legere est in fronte Auctoritatum de gratia: Incipiunt Praeteritorum sedis apostolicae episcoporum Auctoritates de gratia Dei. 2o Initio cujusque ejusdem pontificis epistolae auctoris nomen numquam omittitur: Coelestini autem nomen in capite Sententiarum de gratia non apparet: ex quo conjicitur auctoris nomen vel ignorasse Dionysium, vel ex consilio omisisse. 3o Majorem etiam discriminis notam huic scripto apposuit, quam aliis diversorum Pontificum epistolis. Legimus enim in fine capitulorum hanc clausulam: Expliciunt auctoritates, etc., omisso ubique Coelestini nomine. Quae clausula similisve, nec in fine totius Codicis reperitur: ut videatur omnem erroris viam circa sententias illas praecludere voluisse: nec aliam ob causam commonitorium istud epistolae Coelestini annexuisse, quam quia noverat occasione hujus epistolae fuisse exaratum, simulque Prospero traditum.
 
 
-[0203] {#pl.51.0203}
+[203] {#pl.51.203}
 8o Codex Romanus antiquus, cum omnes seu dogmaticas seu decretales Pontificum Romanorum Epistolas, et inter alias quae Coelestini papae sunt, collegerit, epistolam ad Gallos omisit, non alia certe ratione, nisi quia nihil dogmatis continebat: continuisset autem plurimum, si pars epistolae essent Capitula. Non igitur pro Coelestini decreto agnita est haec collectio Leonis tempore, a quo praedecessorum suorum decreta codici inserta probabile.
 Haec autem momenta antea allatorum pro Coelestini partibus efficaciam in dubium adducunt. Unde factum est, ut alium ab illo Pontifice auctorem investigare nisi fuerint quidam critici; cumque nemini probabilius tribui posse hoc opus judicarent, quam S. Prospero, ei assignare non dubitaverint, deficientibus licet cum antiquorum suffragiis, tum manuscriptorum testimoniis. In hanc vero opinionem adducti videntur, 1o Ex quaestionum quae a Prospero, et ab auctore Capitulorum ventilantur affinitate, atque ex ipso etiam tractandi modo. 2o Adducitur in testem Hincmarus, qui in libro quem scripsit, de non Trina Deitate, allegat Decreta Coelestini papae, ex cujus delegatione beatus Prosper hinc exortam haeresim per auctoritatem Scripturarum et doctrinam beati Augustini revicit et compressit in Galliis. Unde hujus suspicionis auctor discrimen excogitavit, inter opera quae privato zelo ipsemet Prosper aggressus est, et quae ex delegatione summi pontificis exaravit. In illis videlicet abstrusiores quaestiones fusius expendisse, in his perpauca, eaque omnibus obvia vix attigisse, ne ab ea brevitate, quae fidei professionem decet maxime, longius discederet.
 Verum etsi in confesso esset (ut opinantur nonnulli) Prosperum a sede apostolica delegatum esse ad propugnandam Ecclesiae catholicae de gratia Christi doctrinam; nimis tamen constringetur ista delegatio, si ad pauca haec brevissimaque capitula fuerit coarctata; ita ut in ea opinione pene certum sit, quidquid scriptorum de gratia evulgavit sanctus Prosper, saltem post Romanam profectionem, id omne ex Romanorum pontificum praescripto ab ipso editum esse, et quasi fidei portionem assertas ab eo esse propositiones illas, quas libris suis adversus Semipelagianos defendit: ad quod probandum adducitur locus Prosperi in responsionibus ad objectiones Vincentianas, ubi sic ait: Propositis sigillatim sedecim capitulis, sub unoquoque eorum sensus nostri, et FIDEI QUAM CONTRA PELAGIANOS EX APOSTOLICAE SEDIS AUCTORITATE DEFENDIMUS ( Praefat. Resp. ad Object. Vincentianos). Ex quibus evanescit discrimen supra invectum. Qua de re consuli potest admonitio praevia supradictis objectionum Vincentianarum responsionibus.
@@ -41,5 +40,5 @@ Hanc eamdem collectionem denique Quesnellius, quam nec Coelestino nec Prospero c
 Jam vero quo tempore et qua occasione conscripta fuerint haec Capitula, unde Coelestino tributa, ejusque annexa epistolae, sic conjectare fas est. Cum post S. Augustini mortem, quae anno Christi 430 mense Augusto contigit. Gallicanorum presbyterorum nonnulli, episcopis suis conniventibus, adversus sanctissimi gratiae doctoris scripta vehementius insurrexissent; Prosper et Hilarius Romam se contulerunt, sedis apostolicae opem auctoritatemque imploraturi. Romae sedebat Coelestinus, cui Leo archidiaconus egregiam in administrandis rebus ecclesiasticis navabat operam. Exposita Prosper profectionis suae causa, litteras accepit a Coelestino ad episcopos Gallicanos deferendas, quibus mirum in modum commendantur S. Augustini memoria et doctrina, atque ab adversariorum calumniis vindicantur. Porro Gallicani illi presbyteri ex eo maxime S. Augustini doctrinam impetebant, quod Romanae sedis doctrinae adversaretur. Haec causa Prospero fuerat Romam petendi, ut satis ipsae pontificis litterae innuunt. Ille autem hoc unum agit in epistola, ut Gallos doceat nihil esse in Augustini scriptis, quod ab apostolicae sedis doctrina discrepet; immo eum a Romanae sedis episcopis semper inter optimos Ecclesiae doctores habitum. Quin et scrinia sedis apostolicae diligenter investigari jussit Coelestinus, ut inde quidquid ad repellendam Gallorum proterviam poterat inservire depromeretur, tradereturque Prospero Romam ea de causa profecto. Leoni forte tum Diacono, hanc provinciam cessisse ex multis probatur. Ex his memorialem indiculum contexvit Leo, quem ei Prospero, cum aliis ejusmodi scriptis tradidit, ut illi ad refellendas Massiliensium objectiones usui esset.
 
 
-[0205] {#pl.51.0205}
+[205] {#pl.51.205}
 Ex his omnibus verosimilius nobis videtur hoc commonitorium ex Coelestini imperio a Leone forte concinnatum, et Prosperi usibus contraditum: eodem ergo tempore cum epistola superiori, id est anno Christi 431.

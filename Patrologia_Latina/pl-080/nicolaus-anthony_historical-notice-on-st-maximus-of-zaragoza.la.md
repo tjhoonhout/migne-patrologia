@@ -1,17 +1,17 @@
 ---
-id: pl.080.495
-sigla: pl.80.historical-notice-on-st-maximus-of-zaragoza
+id: pl.080.495.la
+work: pl.080.495
 title: "Historical notice on St. Maximus of Zaragoza"
-work: "Historical notice on St. Maximus of Zaragoza"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/495.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Historical notice on St. Maximus of Zaragoza
@@ -19,104 +19,103 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Notitia historica
 NOTITIA HISTORICA IN S. MAXIMUM.(Nic. Antonio, Bibliotheca Hisp. vet. t. I.)
 Ad Maximum Caesaraugustanum praesulem deventum est, cui praeparamus quamdam prolixiorem lucubrationem, unde praecipienda sunt nobis aliqua pro rei necessitate, ut producto in medium vero Maximo, abjiciamus caetera quae ei superinducta sunt, confictitia omnino et fabrefacta in eorum cerebro qui vera aut falsa sive adulatoria dicere ac scribere, sinceritate lectorum abutetes, pariter habent.
 
 
-[0609A] {#pl.80.0609a}
+[609A] {#pl.80.609a}
 Verus ergo Maximus ille est quem commendavit posteris S. Isidorus in fine libelli sui de Scriptoribus ecclesiasticis adhuc superstitem. Maximus (ait) Caesaraugustanae civitatis episcopus, multa versu prosaque componere dicitur. Scripsit et brevi stylo historiam de his quae temporibus Gothorum in Hispaniis acta sunt, historico et composito sermone. Sed et multa alia scribere dicitur quae nondum legi. Haec Isidorus. Habentur Maximi subscriptiones in conciliis Barcinonensi anno 599, Toletano Gundemari anno 610, Egarensi 614 celebratis. Nec diu postea vixit; nam Joannes ejus successor duodecim annis eidem Ecclesiae praefuit Sisebuti ac Svinthilae regum tempore, qui Sisebutus anno 612 regnare coepit. Braulio autem Joannis frater et successor anno 633 concilio Toletano IV interfuit episcopus.
 
 
-[0609B] {#pl.80.0609b}
+[609B] {#pl.80.609b}
 Periit omne id quod versu prosaque scribere Maximum docuit nos Isidorus, et, quod aliis desiderandum magis esset, Historia Gothorum ab eo conscripta: nisi quod fragmento Chronici, Dextro (uti cum de eo ageretur monuimus) in Codice Adami Centurionis Estepani marchionis ascripto, integrum ac nulla ex parte mutilum, idemque Maximo Caesaraugustano tributum, aliud Chronicon sive continuatio prioris subjicitur. Quod quidem ab anno Christi 430, sive aera 468 usque ad annum 606, hoc est aeram 644, annuatim historiam omnem duorum fere saeculorum prosequitur. Priora autem ejus usque ad annum 456 ex Prosperi Tironis Chronico, paucissimis exceptis, desumpta sunt.
 
 
-[0609C] {#pl.80.0609c}
+[609C] {#pl.80.609c}
 Id tamen quale est, quode nos alibi, fundus utique sive area est, cui Pseudo-Dextri vulgaris Chronici formator, eodem temeritatis ac petulantiae filo in manus sumpto, vulgare etiam nomine Maximi signatum Chronicon superstruxit. Oculis subjectum opus quod in fragmento nostro legitur in calce hujus voluminis, et cum vulgari collatum, ipsum se cuicunque prodet quamvis pertinacissime reluctanti, embryon esse olim conceptum, quod additis seu mutatis faciei ac totius corporis lineamentis, abortivum adhuc vereque monstrosum enixa est tandem audacissima fallendi ac de rebus etiam sacris ludendi cupiditas. Non tamen hic est locus singula quaeque mendaciorum capita coarguendi, aut quatenus alterum alteri contrarium sive ab illo diversum sit exponendi. Id enim majoris molis opus tempore alio indiget ad sui absolutionem 1 . Nec tamen generalia quaedam capita refutationis, quod velut specimen et fundus integrae ac solidae sit, a lectoribus desiderari hunc in locum venientibus permittemus.
 
 
-[0610A] {#pl.80.0610a}
+[610A] {#pl.80.610a}
 Tria vero in primis circa Maximum ipsum, hujus argumenti quod Bibliotheca tractat prorsus germana, necessario admonenda sunt, ne hic desiderentur. Primum est, Maximum Caesaraugustanum episcopum Benedictinum non fuisse monachum, qualis Pseudo-Maximus Toletanus saeculo nostro apparuit. Secundum, neque appellatum fuisse Marcum Maximum. Tertium, diversum consequenter ab nostro esse Marcum, S. Benedicti discipulum, qui carmine quodam virtutes almi parentis exposuit
 
 
-[0610B] {#pl.80.0610b}
+[610B] {#pl.80.610b}
 In primis non fuisse monachum satis innuit S. Isidorus de monachatu tacens, quod in caeteris quos laudat monachis nunquam commisisse legitur, ut videre est in Martino Dumiensi, Leandro fratre, Joanne Biclarensi, Eutropioque. Quod quidem S. Ildephonsus exemplum secutus, idem de Donato, Joanne Caesaraugustano Maximi fratre ac decessore, Helladio, Justo, duobusque Eugeniis Toletanis, Nonnitoque Gerundensi, episcopis, adnotare non omisit. Praeterea Joannes Trithemius, qui libris IV de Viris illustribus ordinis S. Benedicti, eorumque secundo de doctoribus et scriptoribus egit; et Arnoldus Uvion qui Ligno vitae suo eumdem lapidem volvit; et Antonius de Iepes, qui in chronico Benedictini ordinis locupletissimo Hispana lingua scripto Benedictinorum omnium virorum illustrium res gestas et commendatione dignas diligenter collegit nullam hujus fecere mentionem. Quamvis enim alicubi Trithemius fateatur, se non omnes laudasse propter ingentem eorum multitudinem: vix tamen praetermittere eum potuisse dicas, quem in celeberrimo Isidoriano Scriptorum catalogo non potuit non sub oculis habere.
 
 
-[0611A] {#pl.80.0611a}
+[611A] {#pl.80.611a}
 Ad haec qui laudant omnes, antequam fermentum Toletanum massam totam corrumperet, episcopatus dignitatem, nullus autem ei monachi professionem attribuit 2 . Quibus omnibus eum seipsum [ Leg. omnibus ipsum] Hieronymum Romanum de la Higuera Toletanum, quem multiplicis ac multicipitis hujus fabulae auctorem vulgaris fama fert, jure optimo praeferimus. Hic enim primus inventor Chronicorum Dextri et Maximi, cum in eo se jactat et Maximi meminit, altum de monachatu silet. Exstat quippe ejus Historia adhuc inedita Toletanae urbis et regni vernaculo sermone concepta, ac pluribus voluminibus comprehensa, de qua dum illustraremus Dextri res notitiam dedimus: unde nobis in rei testimonium verba quaedam huc transferre non parvum operae pretium duximus, quibus de concilio III Toletano agens, eos omnes qui post episcoporum ordinem ei interfuerunt, memoriae advertit. Interfuerunt quoque (ait) concilio rex et regina, atque ii qui subjiciuntur abbates: Eutropius Servitanus ordinis, ut jam dictum fuit, Augustiniani, Exsuperius Agaliensis, Aurasius SS. Cosmae et Damiani, sive (ut alii legunt) S. Crucis: qui duo abbates postea exstiterunt praesules Toletani, MAXIMUS abbas Caesaraugustanus sanctarum Massarum, Emila S. Eulaliae Barcinonensis postea ejusdem urbis episcopus, Theochristus abbas S. Eulaliae Toleti. Omnes hi abbates erant Benedictini. Artuagus cognomento Gothus, prior Cistae Toleti, ordinis S. Augustini, qui valde opus hoc juvit suis sermonibus. Fulgentius item, et MAXIMUS is qui Chronicon scripsit, archidiaconus Caesaraugustanus, Eugenius diaconus Ecclesiae Toletanae, Isidorus diaconus Ecclesiae Hispalensis, Joannes monachus Benedictinus monasterii Agaliensis, postea abbas Biclarensis.
 
 
-[0611C] {#pl.80.0611c}
+[611C] {#pl.80.611c}
 Haec totidem Hispanis verbis (quae vernacula e regione dedimus) Historiae Toletanae auctor, qui Chronicon istud primus e Germania accepit et inter nos publicavit. Quibus disertissimam fecit distinctionem inter duos Maximos, alterum Caesaraugustae abbatem sanctarum Massarum ordinis Benedictini, alterumque archidiaconum ejusdem Ecclesiae Caesaraugustanae, qui Chronicon scripsit. Unde autem hanc inter utrumque differentiam integramque concilii relationem auctor didicit, scire aves? Non aliunde nisi a Maximi Chronico, quem et Joannem Biclarensem paulo post laudat his verbis: Totum hoc debetur diligentiae qua usi sunt in scribendo Biclarensis et Maximus Caesaraugustanus. Quisnam autem Maximus? Non ille quidem vulgaris quem viritim terit publicus usus; sed ille quem reservavit nobis Codex Estepani marchionis, vix dixerim germanus, aut sincerus, propriave loquens verba, sed tamen is quo Higuera tunc temporis uti vero Maximo utebatur. Utriusque nos producemus hic testimonium, ut statim dignoscatur cuinam duorum Toletanae Historiae auctor notitiam Toletani concilii Patrum acceptam referat; quinamque duorum eum instruxerit, aut ab eo instructus sit.
 
 
-[0612A] {#pl.80.0612a}
+[612A] {#pl.80.612a}
 MAXIMUS. Ex codice Estepano.
 Item interfuerunt rex Reccaredus, et regina Badda, et abbates Eutropius Servitanus, Exsuperantius [Exsuperius] Agaliensis, Aurantius [Aurasius] sancti Cosmae et Damiani, qui postea fuerunt episcopi Toletani, MAXIMUS abbas Caesaraugustanus sanctarum Massatum, Emila S. Eulaliae Barcinonensis qui postea fuit ejusdem urbis episcopus, Elias abbas S. Leocadiae Toleti, postea episcopus Salmanticensis, Terechristus abbas S. Eulaliae Toleti. Omnes isti ex ordine S. Benedicti. Item Fulgentius presbyter, MAXIMUS Caesaraugustanus archidiaconus, Eugenius diaconus Toletanus, Isidorus diaconus Hispalensis, Joannes monachus Agaliensis, postea Biclarensis. Ex Palatinis vero Helladius, etc.
 
 
-[0612B] {#pl.80.0612b}
+[612B] {#pl.80.612b}
 Ex vulgari editione.
 Item interfuerunt eidem gloriosus Reccaredus rex, et Badda gloriosa regina, et abbates, videlicet Eutropius Servitanus, Exsuperius Agaliensis, Aurasius SS. Cosmae et Damiani, M. MAXIMUS abbas prius Benedictinus sanctarum Massarum Caesaraugustae, nunc archidiaconus Caesaraugustanus, Stephanus abbas Reatensis, Emila S. Eulaliae Barcinonensis, qui fuit postea ejusdem civitatis episcopus. Omnes isti ex ordine S. Benedicti. Elias abbas S. Leocadiae Toletanae. Item Fulgentius presbyter, Eugenius diaconus Toletanus, Isidorus diaconus Hispalensis, Joannes monachus Agaliensis, abbas postea Biclarensis et episcopus.
 Jam vides, lector, incorporationem duorum in unicum archidiaconum, eumdemque abbatem, Maximum; prioremque, auctorem Chronici ab Higuera existimatum, repente factum Benedictinum monachum. Inde natum oportuit discrimen inter epistolam Luitprandi Estepani Codicis, fragmenti sui sive continuationis ad Maximi Chronicon praeambulam, atque eam quae edita fuit. In hac enim laudatur Maximus monachus Benedictinus postea episcopus Caesaraugustanus; in illa vero antiquioris creationis Maximus tantum episcopus Caesaraugustanus. Pariter ad annum 596, Estepanus Codex habet: Simplicio Caesaraugustano successit qui hoc Chronicon scripsit. Quod quidem testimonium de anno consecrationis Maximi in editis deest.
 
 
-[0612C] {#pl.80.0612c}
+[612C] {#pl.80.612c}
 Nec dicas Luitprandum hunc Ticinensem in continuatione hujusmet Maximi Chronici, quae habetur in fragmento paulo ante dicto nostro, sive Estepano Codice, ad annum 624 haec habere: Maximus ex monacho Caesaraugustanus episcopus habetur clarus; et ad annum 624: Maximus episcopus Caesaraugustanus moritur, haec enim hujus caeterorumque ficulneorum auctorum, quos eadem gallina eduxit, enuntiata retorquemus optimo jure nos ad redarguenda in gemellis eorum vitia et convincenda mendacia; non autem eos in veritatis auctoramentum admittere sane possumus. Imo ex eodem hoc de Maximi obitu testimonio iterum apparebit prioris et ejus qui e nova futura posterius prodiit diversitas. In Codice enim seu fragmento nostro divisa est, ut vidimus, memoria vitae seu celebritatis mortisque Maximi inter duos annos. At vero in vulgato Luitprando semel haec nec parum diverse concepta verba, aliud prorsus valdeque diversum opus clamant. Ad annum nempe 622, Marcus Maximus (ait) monachus prius Benedictinus, et post episcopus Caesaraugustanus, celebris post mortem habetur: ille ipse nimirum, qui alterius Luitprandi fide post biennium, nec antea, obiit.
 
 
-[0613A] {#pl.80.0613a}
+[613A] {#pl.80.613a}
 Aeque falsum est appellatum fuisse Marcum. Quod iisdem argumentis persuademus iis qui praejudicio occupati ad partes non abierint. Maximus in primis, nec aliter audit in conciliis subscriptus laudatusve ab Isidoro, Ildephonso, et Honorio caeterisque supra adductis incorruptae adhuc historiae, etiam Benedictinae, scriptoribus, atque aliis innumeris. Hieronymus item Higuera in Toletana Historia non alio passim quam hoc unico Maximi appellat nomine, ut e verbis ejus antea relatis, consultoque opere ipso, ab iis quibus copia ejus ab exemplorum possessoribus facta erit, omnibus fere paginis constare poterit. Consonat Estepanus Codex in Chronici nempe ipsa nuncupatione, quae ita habet: Epistola Maximi Caesaraugustani episcopi ad Argebatum episcopum Portugalensem pro suo Chronico. Sancto et venerabili fratri episcopo Argebato Maximus. Chronicon Maximi episcopi Caesaraugustani ab anno 630. Nec aliter ipse vocat utrumque Maximum in mentione eorum qui Toletanis Patribus adfuerunt, sicuti nec Luitprandus in additamenti seu continuationis paulo ante laudatis testimoniis. Tandem nusquam dictum auditumve fuit hominis hoc nomen, seu praenomen potius, usque dum Toletano-Fuldensis nomenclator auribus id recentiorum insufflavit.
 
 
-[0613C] {#pl.80.0613c}
+[613C] {#pl.80.613c}
 Cuinam autem, dices, antiquitatis monumento innixus Marcum sic repente apparere fecit eum qui nudo tantum Maximi nomine, ex quo floruit aevo ad nos usque signatus venit? Incredibili equidem atque insana temeritate imposuit emissariis suis, ut Marcum quemdam S. Benedicti discipulum, qui brevi poematio almi parentis laudes paulo post ejus obitum comprehendit, Maximumque Caesaraugustanum episcopum, Chronici de quo loquimur auctorem in unum eumdemque hominem a se coagmentatum bonis ac doli securis aevi sui mortalibus ostentarent, a quibus ad eorum posteros infelix eadem securitas propagaretur. Quod tertium fuit nostrae oppositionis caput. Interrogabuntur hic sigillatim testes ab impostore subornati pro re hacce historiae albo ascribenda. Pseudo-Maximus ipse in epistola nuncupatoria ad Argebatum: Vitam S. Patris nostri Benedicti versibus heroicis expolitam primo quoque ad beatitudinem tuam (ait) transmittam. Et ad annum 612, num. 15; Euphemium ego quoque monachus Benedictinus, et in mea pueritia S. P. Benedicto charus, archiepiscopum Toletanum de facie novi. Nihil horum in fragmento nostro.
 
 
-[0613D] {#pl.80.0613d}
+[613D] {#pl.80.613d}
 Braulioni etiam, qui et ipse fuit Caesaraugustanus praesul, tributum carmen de eodem Maximo. 3 . Maximus hic situs est, dictus cognomine Marcus, Nobilis historicus, praeco, poeta, vigil. Qui Benedictinae soboles clarissima gentis, Caesaris hic fulgens praesul in urbe fuit. Ambitione procul, meritis et grandibus auctus, Suscipit invitus pontificale decus. Vita gravis, mores nivei, praestantia vultus Dignum fecerunt praesulis officio. Larga manus, doctrina decens, et lingua diserta Ingenium praestans, eloquiumque grave. Confectus senio superas revocatur ad arces, Cujus membra tenet dicta Columna domus. In qua pontificis praeclari munere functus, Judicii extrema luce resurget ovans
 
 
-[0614A] {#pl.80.0614a}
+[614A] {#pl.80.614a}
 HIC REQUIESCIT IN PACE FAMULUS DEI M. MAXIMVS CAESARAUG. EPISCOPUS, OBIIT XIV KAL. OCTOB. AERA DCLIV, ANNO V GLORIOSIS. SISEBUTI REGIS. VIXIT ANNIS CIRCITER LXXII.
 
 
-[0614B] {#pl.80.0614b}
+[614B] {#pl.80.614b}
 Alterum quoque, Helecae ejusdem sedis episcopo ascriptum, pro sepulcro ejusdem Maximi, quae ex Joannis Tamaii Hispani martyrologi 4 similium frequenti mercatu fallax et adulterina merx est prodens ipsa sui auctoris stribiliginem. In tumulo jaces hoc, Marce, sed Maxime vatum Hesperiae nostrae nomine et epitheto. Caesaris Augustae qui natus, lumen eremi Occidui quaeris, munia sancta capis. Tu Benedicti patris . . . . . charus, ejus ab ore Suxisti regulam quam das et ipse tuis. Tu monachus, diacon, abbas, et praesul, ubique Carmine prosaque notus, in astra cluis. Heleca te rogat antistes successor ut urbem Nostram protegere, nec sine fine sinas.
 Auxiliares huic tuendo mendacio subrogavere copias Luitprandus et Julianus ejusdem farinae historici. Prior in epistola ad Tractamentum Pseudo-Chronici sui nuncupatoria (non tamen Codicis Estepani) qui ait: Ut quaeram tibi Chronicon Dextri, quod M. Maximus monachus Benedictinus postea episcopus Caesaraugustanus, prosecutus est. Idemque ad annum 616 in Chronico ipso: M. Maximus Caesaraugustanus epicopus ex monacho S. Benedicti, scriptor Chronicorum, eximius concionator, vir pius et doctus, qui vitam S. Benedicti scripsit carmine, et multa prosa et versu, sancte moritur. Idem Advers. 33, alias 32, Marcum Maximum vocat Benedictum monachum, sapientissimum poetam, et episcopum Caesaraugustanum. Posterior Julianus, in Chronico, num. 304 et 306, quibus locis Marci nomen bis tribuit Maximo, gemelli omnes in id intenti ut semel sibi ipsis dictam a parente eorum communi fallendi legem observarent, Maximumque transformandi propositum enixe prosequerentur. Sed, bone Deus, quod simul umbrae unico veritatis lumine ictae cadent et in tenebras suas propellentur!
 
 
-[0614D] {#pl.80.0614d}
+[614D] {#pl.80.614d}
 Marci monachi Casinensis S. Benedicti discipuli omnes fere qui de sancti Patris rebus gestis olim in litteras aliquid retulere, mentionem faciunt, carmen ab eo conscriptum laudantes, quo Gregorianae ejusdem sancti Patriarchae historiae quaedam adjunxit. Idque carmen jam saepius typis vulgatum fuit 5 . Nullus tamen eorum agnomen Maximi, aut Caesaraugustana abbatis, archidiaconi episcopive munera, usquam unquam ei ascripsit. Consulantur Paulus diaconus, lib. I, De gestis Longobardorum, cap. 26, cujus verbis Adrevaldus utitur lib. I De miraculis S. Benedicti, cap. 4; 6 Petrus diaconus libello De viris illust. Casinensibus, cap. 3; 7 Leo Marsicanus sive Ostiensis, lib. III Hist. Casinensis, cap. 21 8 . Qui quidem utpote ejusdem monasterii alumni, multoque magis hic postremus Ostiensis, viris ejus illustribus laudandis addictus, ignorare haud potuere, nec dissimulare debuere, hunc tam charum parenti discipulum atque ejus encomiasten celeb rrimum, in Hispaniam se contulisse ibique tam praeclaris fuisse honoribus parem existimatum: cum vere, si ita res contigisset, primus agnoscendus esset e Benedictina familia desumptus episcopus, quod in laudem hominis et ordinis oppido illustrem cederet.
 
 
-[0615B] {#pl.80.0615b}
+[615B] {#pl.80.615b}
 Adjunge similiter, de Marco Casinensi tantum monacho loquentes Aimoinum Floriacensem in sermone quodam de S. Benedicto 9 cui carmen ejus intexuit, et in prooemio lib. II de Miraculis ejusdem sancti Patris Benedicti 10 ; S. Petrum Damianum, serm. 8, de S. Benedicto; Sigebertum Gemblacensem de Script. Eccles., cap. 33; recentiorumque saeculorum Joannem Trithemium, qui quidem in opere de Scriptoribus Ecclesiasticis, Marci monachi et Maximi Caesaraugustani episcopi seorsum meminit, in altero autem opere de Viris illustribus ordinis sancti Benedicti, nec Marci, nec Maximi: prioris quidem forsan quod paucorum versuum poeta vix annumerari dignus ei visus inter scriptores fuerit quos in librum secundum conjecit; nec inter episcopos, quorum catalogum quartus continet, potuit eum laudare, cujus episcopatum Caesaraugustanum cum omnibus aliis familiae suae ac superiorum temporum scriptoribus ignorabat; posterioris vero Maximi, quia nondum ex ficulnea lege dictum fuerat, ut qui nusquam talis auditus fuisset, Maximus Caesaraugustanus episcopus, monachus esset. Arnoldus item Uvion 11 Benedictinos monachos, Lilius Gyraldus poetas laudans, Baronius cardinalis 12 , Joannes Gerardus Vossius 13 , Antonius Possevinus 14 (et quis non?) aut de uno Marco, aut de utroque distincte loquuntur.
 
 
-[0615C] {#pl.80.0615c}
+[615C] {#pl.80.615c}
 Anne ergo tot saeculorum, non silentio solum sed et clarissimae significationi denegabimus fidem, ut paucis heri et nudiustertius Toleti natis pseudonymis scriptoribus, qui omnes eadem arant vitula et ex uno disci omnes possunt viliter mancipemus? Tacent veteres, ais, non negant. Imo negant dum tacent. Ea enim vis est silentii cum debuit res non sileri, ut infectam jure dicamus. Quid enim si scriptor Vitae aut encomiastes SS. Gregorii Magni, Athanasii, Basilii, Leandri, aliorum, laudatis eorum tirociniis contentus, gesta ab iis praetermisisset munera Ecclesiae maxima? Quid si sodalis sodalem ejusdem fere temporis ob paucorum versuum confectionem posteris commendaret, de aliis autem taceret virtutibus quarum is merito nixus ad illustre quoddam dignitatis fastigium ascendisset? Siccine hominis, cujus carmen aureis litteris in vestibulo Casinensis maximae domus attestante Leone Ostiensi fuit inscriptum, decoxit statim apud Casinenses ipsos memoria, ut non de eo aliter quam de uno ex monachis eo loco demortuis sint locuti? quem ita conspicuum, ita celebrem longissimae aetatis beneficio, gestis honoribus, praesentia in conciliis, lucubrationibus historicis, magnisque virtutibus, historiae nostrae lucumones depinxere? Insani simus si ita nos ludificari ac duci tanquam bubalos, fune naso inserta, permittimus.
 
 
-[0616B] {#pl.80.0616b}
+[616B] {#pl.80.616b}
 Omnino et argumentis uti affirmantibus possumus. Marcus post S. Gregorium de S. Benedicti rebus scripsit. Ita nos censere debemus, si antiquioribus credimus. Sigebertus ait 15 Vitam a Gregorio descriptam eum deflorasse heroico breviloquio, et pauca superaddidisse. Aimoinus itidem aperte docet principem hujus argumenti Gregorium fuisse, et post eum aliqua exarasse versibus Marcum et Paulum Casinenses. Sanctus autem Gregorius Vitam S. Benedicti, hoc est secundum Dialogorum librum qui eam continet, jam pontifex scribebat, circa annum sui muneris quartum, Christi 593, quod ex libri 4 cap. 36, 47 et 55 liquidum est. Scripsit ergo et Marcus, si Maximus fuit, de Benedicto carmen non adhuc Casini, sed cum ex monacho et abbate archidiaconus Caesaraugustanae Ecclesiae, forsanque jam episcopus, in conspectu esset universae Hispaniae. Namque anno 599, hoc est sex annis post scriptam a S. Gregorio papa S. Benedicti Vitam, erat jam praesul Caesaraugustae Maximus: quod ex concilii Barcinonensis prius laudata subscriptione constat. Quod quam male convenit cum celebrato a Casinensibus tam sicce jejuneque Marco monacho auctore carminis, omnes vident.
 
 
-[0616C] {#pl.80.0616c}
+[616C] {#pl.80.616c}
 Praeterea Marcus levita S. Benedicti aud tab eodem Aimoino, diaconus scilicet: qualem eumdem fuisse Benedictum parentem clarissimis documentis demum ostendit vir in paucis doctus ac prudens, mihique semper colendus, dominus Angelus de Nuce, ex Casinensi abbate Rosanensis hodie archiepiscopus, in eruditissimis suis ad historiam Leonis Ostiensis Casinensem notis 16 . Verba Aimoini 17 : Dehinc Marcus quidam poeta ad eumdem venerabilem Benedictum veniens, ejusque magisterio se committens, aliqua in ejus laude, levita ipsius, versibus exaravit. Levitae autem munus maxime distat ab episcopali dignitate Maximi. Tandem id faciunt Hispanarum rerum hi buccinatores, Marcum confundentes cum Maximo, ut de natalibus hujus Hispanis dubitari possit. Qui enim disciplinae se dedit almi parentis Casinum habitantis et in ea domo mansit, Italus credendus est potiori jure quam nostras. Benedictinis scilicet monachis talium cupidis (viros semper excipio hujus familiae, quos continuo creat, subacto atque purgato judicio utentes) objecit quidem mendacissimae historiae architectus hanc, ut cum Virgilio parum loquar mutato, Melle soporatam et medicatis fraudibus offam Caesaraugustani praesulis Maximi, tum Marci, tum monachi hujusce ordinis; ne virorum intra claustra ejus degentium passim doctissimorum ea, quae obtrudendo aliorum palpo simul dicta sunt, palato non saperent.
 
 
-[0617B] {#pl.80.0617b}
+[617B] {#pl.80.617b}
 Qui autem de re plura, commentarium adire duplex ac forsan triplex poterit amici olim dum ante paucos annos viveret nostri D. Josephi Pellizerii Jacobaei equitis, regii chronographi, De duobus inter se diversis Marco et Maximo 18 : ex quo pauca haec decerpsisse fas et aequum fuit, ex vernaculis nempe latina ut vulgaria magis fierent, satisque nos proposito faceremus nostro. Adversus quem nescio quis larvatus olim insurrexit 19 , eorum secutus morem, qui, ut Seneca eleganter ait, personam quam faciem malunt, scriptoque libello sannarum magis quam rationum pleno, arguti atque dicacis potius quam docti hominis laudem aliquam reportavit. Eruditi enim opusculi ante alia propositum naso suspendens, quasi huic tantum distinctioni Marci atque Maximi stabiliendae accinctus araverit littus arenarum cultor, ut ait Ausonius 20 , hoc est rem inutilem vanamque sit sectatus, risui se totum derisuique omnium dedit. Haec nempe latenti, seque prodere erubescenti Aristarcho res inutilis et vana est occursu primo conficere monstrum falsitatis; et ementiti quod praefert nominis redargutione, dicta ejus omnia et fidem evertere, qui pro vero maximo sese venditans novam quasi, non solum profanarum, sed et sacrarum quoque Hispaniae totius rerum historiam, ipsamque mendaciis scaturientem, nobis nuper ingessit. Operam et oleum Pellizerius ludit, gigantem hunc uno et altero ictu lapidis prosternens; magnum autem operae pretium facit is, qui fabulosarum quarumdam originum detectarum invidia ferox, lapidem quo ictus fuit veluti canis mordet.
 
 
-[0618B] {#pl.80.0618b}
+[618B] {#pl.80.618b}
 Huic deinde suo Maximo attribuit Pseudo-Juliani ore ficulneus transformator, quod auctor fuerit Officii S. Jacobi Apostoli. In Collectione scilicet variorum carminum ita habet 21 : Officium S. Jacobi apostoli est compositum a Maximo Caesaraugustano episcopo. Praefatio est S. Isidori et hymnus. Quam hic inculcari dignum est mendacem memorem esse oportere! Idem enim ipse auctor in Chronico, num. 17, missam S. Jacobi a B. Isidoro ait expurgatam, a Melantio editam, et a Serrano Asturio episcopis Toletanis auctam fuisse. Sed jam nos ad alia. Hic aliis capitibus examinandus est Maximus.
 
 
-[80] {#pl.80.80}
+[80] {#pl.80.80.2}
 Prodiit, ut alibi notavimus, Valentiae nostrae sub titulo: Censura de Historias fabulosas, curante cl. Gregorio Mayansio Siscario vernacule fol. 1742. Matamorus, Apologetico; Morales, lib. XII, c. 7; Genebrardus in Chronic., ann. 607; ant. Augustinus ad Blancam epist., tom. III Illust.; Loaisa, nobis ad con. Barcin. pag. 247. In edit. Opp. Maximi Bivariana, in additionibus, pag. 8. Tom. V, die 18 Septembris. In Biblioth. Floriae. Joan. a Bosco, pag. 281; in edit. Carm. Prosperi Martinengi, tom. III, Romae 1590, in Comment. franc. Bivarii ad Maximum, pag. 89; in Comment. ad Leonis Ostiensis Casin. Chron. Angeli a Nuce, append. pag. 3. In Biblioth. Floriac., pag. 18. Editus Romae cum notis Joan. Bapt. Mari, 1655. Parisiis tandem editus cum notis Angeli a Nuce 1668. In ejusdem Biblioth. Floriac. pag. 281 et 283. Ibid., pag. 80. In Ligno vitae, lib. II, cap. 72. Notis ad Martyrolog., 21 Martii. De Hist. Lat., lib. II, cap. 24. In Apparatu. Cap. 33. Ad Vitam S. Bened. a Gregorio Magno scriptam. 24, p. 45. Ubi supra, scil. serm. de S. Bened., in Biblioth. Floriac. Libri II spanae linguae vernaculi haec est inscriptio: Maximo obispo de Zaragoza distinguido de Marco levita y monge del Casino. Matriti 1671, 4. Eamdem diversitatem comprobat in praefat. ad lib. I de Las Antiguedades de España D. Laurentii de Padilla. Didacus hic fuit Antonius de Barrientos Augustinianus assumpto nomine Ludovici Josephi Aguilar de Losada. Vernaculum autem nomen Frai Diego Antonio de Barrientos, tegitur Latino anagrammate: Do tibi fontes ire: onera grana odi. Opusculum inscribitur: Censura á las distinciones entre Marco y Maximo, et Beroso de Caldea y Viterbo; y á la poblacion y lengua primitiva de España publicada por Don Joseph Pellicer de Tovar y Ossau, Toledo, año de 1674, in-fol. Ad Theonem. Pag. 156.

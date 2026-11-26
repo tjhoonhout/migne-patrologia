@@ -1,17 +1,17 @@
 ---
-id: pl.196.5348
-sigla: pl.196.letters-of-abbot-guarin
+id: pl.196.5348.la
+work: pl.196.5348
 title: "Letters of Abbot Guarin"
-work: "Letters of Abbot Guarin"
 creator: "Garin of Saint-Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5348.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Abbot Guarin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Garin of Saint-Victor  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Epistolae Guarini abbatis
 EPISTOLAE GUARINI ABBATIS.
@@ -168,5 +167,5 @@ Illustrissimo, Dei gratia, Francorum regi PHILIPPO GUARINUS, divina dignatione, 
 Cum de personae vestrae celsitudine fideli narratione cognoscimus ea quae ad animae vestrae profectum coram Deo, et ad honorem coram hominibus pertinere noscuntur, gratum nobis plurimum esse noveritis et acceptum. Inde est quod non mediocriter gratulamur in Domino, quia super pauperibus clericis Grandimontensibus virtus Spiritus sancti vestrum cor tetigit, et ad compassionem inclinavit affectum, qui ad confusionem sanctae matris Ecclesiae et totius religionis opprobrium, miserabile omnibus Deum timentibus coacti sunt exsilium sustinere. Excellentiae vestrae nobilitas caeterorumque principum servientium Deo, coelestium sacramentorum ministros, quibus traditae sunt regni coelorum claves a Domino, reverenter honorat. Sed eos Grandimontenses conversi qui in religione fratres esse debuerant, inhoneste 11 tractando, turpiter inhonorant! qui tamen a vobis caeterisque magnis personis tanto studio desiderant honorari. Obedientiam et humilitatem ministris Ecclesiae praedicant, nescientes Scripturas, neque virtutem Dei; sed ut eis ab Ecclesiae ministris obediatur, non ut ipsi ministris obediant, qui magis inobedientes et rebelles existunt; ipsi etiam Deo, quod gravius, quia vicariis Dei. Mirantur viri virtutum, qui absque omni haesitatione Dei spiritum habent: sapientum quoque et religiosorum multitudo tam maxima, quae dinumerari vix possit, quomodo ministri Dei tam diuturno tempore, tam intolerabilia potuerunt sustinere, nisi quia eorum statu sepulto, lux necdum lucebat in tenebris, et tenebrae eam non comprehenderant. Ordinante vero, ut credimus, Dei clementia, vestris temporibus est reservata correctio, ut tantum tamque excellens Dei opus vos Regis aeterni ministrum in bono et cooperatorem fidenter habeat. Celsitudini igitur vestrae supplicamus attentius, ut illam recti consilii, quam a principio divina vobis ut praediximus, pietas inspiravit, felici exitu consummare velitis 12 , malignantium linguas magnae cautela sollicitudinis declinando, quae sub boni specie, diabolicae nequitiae venena proponunt, et fructuosam sanctae religionis correctionem, quam vestris diebus Spiritus sanctus reservare disposuit, maligni hostis arte nituntur destruere. Conservet vos Deus ad honorem sanctae Ecclesiae per tempora longa incolumem.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Hinc colliger licet Guarinum illustri fuisse genere ortum. Fons Joannis monasterium est ordinis Cisterciensis in dioecesi Senonensi, a dynastis de Curtenaio anno 1124 fundatum, in quo monasticam olim professionem emisit S. Guillelmus postea archiepiscopus Bituricensis. Hic est celeberrimus ille Hugo, ex abbate Radingensi creatus archiepiscopus Rothomagensis, cujus libros VII Dialogorum edidimus tom. V Anecdotorum. Aroasia, dicta etiam Aridagamantia, insignis est abbatia in dioecesi Atrebatensi, caput ordinis seu congregationis Aroasiensis, cujus elogium habes apud Jacobum de Vitriaco in Hist. Occid. Is anno 1173 ab Alexandro III creatus diaconus cardinalis, apostolicae sedis in Gallia, Anglia et Scotia legatus fuit. Is fuerat canonicus Lateranensis, creatus ab Eugenio III cardinalis titulo S. Clementis, translatus ab Adriano IV ad Portuensem et S. Rufinae episcopatum. Is fuerat canonicus regularis S. Victoris Parisiensis, ut scribit Ciaconius, creatus cardinalis ab Adriano IV, qui et ipse fuerat S. Rufi canonicus regularis. Hunc Theodinum vocat Ciaconius, superius Theodericus dicitur. Hinc apparet Ervisium dignitati abbatiali cedentem, non omni fuisse regimine exutum, sed aliqua ei administranda reservata. Creatus est summus pontifex 12 Aprilis 1191. Quousque progressa fuerit conversorum illorum insolentia videsis in epistola Grandimontensium quam tom. I Anecdotorum edidimus pag. 846. Anno 1177 Philippus Augustus de baronum suorum consilio, quosdam edidit articulos a nobis editos tom. I Anecdot., pag. 847, ad conciliandam pacem inter clericos et conversos Grandimontenses, quibus non videntur acquievisse conversi, ut colligitur ex egregia epistola Innocentis papae III scripta anno 1215 ad Robertum de Corchon legatum suum, qui plus aequo favebat conversis.

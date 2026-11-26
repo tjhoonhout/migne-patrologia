@@ -1,17 +1,17 @@
 ---
-id: pl.016.663
-sigla: pl.16.admonition-on-the-oration-on-the-death-of-theodosius
+id: pl.016.663.la
+work: pl.016.663
 title: "Admonition on the Oration on the Death of Theodosius"
-work: "Admonition on the Oration on the Death of Theodosius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16–1383"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/663.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Admonition on the Oration on the Death of Theodosius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Uncertain author  
 **Series**: PL 16  
 **Columns**: 16–1383  
-
 [16] {#pl.16.16}
 Admonitio
 IN ORAT. DE OBITU THEODOSII IMP. ADMONITIO.

@@ -1,17 +1,17 @@
 ---
-id: pl.045.4180
-sigla: pl.45.index-of-things
+id: pl.045.4180.la
+work: pl.045.4180
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45–1912"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4180.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: The Editors  
 **Series**: PL 45  
 **Columns**: 45–1912  
-
 [45] {#pl.45.45}
 Index rerum
 INDEX RERUM QUAE IN HOC DECIMO VOLUMINE CONTINENTUR.

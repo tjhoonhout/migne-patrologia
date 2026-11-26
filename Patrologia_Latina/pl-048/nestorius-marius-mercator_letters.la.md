@@ -1,25 +1,24 @@
 ---
-id: pl.048.7094
-sigla: pl.48.letters
+id: pl.048.7094.la
+work: pl.048.7094
 title: "Letters"
-work: "Letters"
 creator: "Nestorius; Marius Mercator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
-columns: "48–0182D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 48"
+columns: "48–182D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7094.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Letters
 
 **Author**: Nestorius; Marius Mercator  
 **Series**: PL 48  
-**Columns**: 48–0182D  
-
+**Columns**: 48–182D  
 [48] {#pl.48.48}
 Epistolae
 I. NESTORII EPISTOLAE TRES.
@@ -33,7 +32,7 @@ Cyrillus ad Joannem Anticchenum de Nestorio loquens (Ibid., cap. 21) : Consuluer
 Cassianus (Lib. I de Incarn. cap. 3) : Hinc enim illud est quod intercessionibus suis Pelagianistarum querelas fovet, et scriptis suis causas illorum adjuvat. Et alio in loco (Lib. II cap. 2) : Dicis itaque quisquis es ille, haeretice, qui Deum ex virgine natum negas, Mariam matrem Domini nostri Jesu Christi Θεοτόκον, id est, matrem Dei appellari non posse, sed Χριστοτόκον id est, Christi tantum matrem, non Dei. « Nemo enim, inquis, antiquiorem se parit (Epist. 1 part. 5) . » Et alio iterum loco (Lib. VII cap. 7) : Secunda autem perversitatis tuae, vel calumnia blasphematrix, vel blasphemia calumniatrix est, quia ais, « ὁμούσιος Parienti debet esse nativitas, » non dissimilis superiori. Verbis enim magis quam re et genere diversa est: cum enim de nativitate Dei agatur, idem dicis, « potentiorem ex Maria non potuisse nasci, » quod superius (Epist. 1 part. IV) , « anteriorem non potuisse generari » .
 
 
-[0173] {#pl.48.0173}
+[173] {#pl.48.173}
 Certum est tertiam epistolam a Mario Mercatore Latinitate donatam; quaestio ad solas priores duas pertinere potest, an Cassianum interpretem habuerint, an Dionysium Exiguum, an alium quemcumque.
 Pro Mario facit magna similitudo Latinitatis inter has epistolas duas et tertiam: facit etiam, quod ea sententia, Deitatem Unigeniti commortificant carni, etc., reperiatur iisdem verbis in litteris Cyrilli ad clericos Constantinopoli existentes, quas Marius interpretatus est; facit denique quod in iis usurpentur voces alioquin Mario familiares, praedicatio, praedicatissimus, etc.
 At pro Cassiano est quod easdem epistolas a S. Leone tunc archidiacono missas legerit; et eo quidem tempore, quo S Coelestinus scribit interpretatas; quod item ex eis referat fragmenta, non aliis expressa verbis quam quae nunc leguntur.
@@ -46,32 +45,32 @@ Neque etiam a Mercatore versas puto, siquidem tunc cum verterentur. Constantinop
 2 EPISTOLA I NESTORII AD COELESTINUM PAPAM URBIS ROMAE.
 
 
-[0173A] {#pl.48.0173a}
+[173A] {#pl.48.173a}
 1. 3 Fraternas nobis invicem debemus collocutiones, velut (vera inter nos, secundum Scripturas, obtinente concordia) pugnaturi in diabolum pacis inimicum. Quorsum hoc antiloquium? Julianus quidam 4 , et Florus, et Orontius, et Fabius dicentes se Occidentalium partium episcopos, saepe et piissimum et praedicatissimum imperatorem adierunt, ac suas causas defleverunt, 5 tamquam orthodoxi orthodoxis temporibus persecutionem passi. Saepe eadem et apud nos lamentantes, ac saepe rejecti, eadem facere non desierunt, sed insistunt per dies singulos, implentes aures omnium vocibus lacrymosis.
 
 
-[0175A] {#pl.48.0175a}
+[175A] {#pl.48.175a}
 2. His quidem ad eos sermonibus quibus oportuit asi sumus, cum negotii eorum veram fidem nesciremus; sed quoniam apertiore nobis de causis eorum notitia opus est, ne piissimus et christianissimus imperator noster molestiam saepe ab his sustineat, ne nos, ignorantes eorum causas, circa negotii defensionem dividamur, 6 dignare nobis de his notitiam largiri; ne vel quidam, ignorando justitiam veritatis, importuna commiseratione conturbentur, vel 7 canonicam indignationem beatitudinis tuae, quae contra eos pro sectis religionis forte probata est, aliud quiddam quam hoc aestiment. Nam sectarum novitas nullam meretur defensionem a veris pastoribus.
 
 
-[0176A] {#pl.48.0176a}
+[176A] {#pl.48.176a}
 3. Unde et nos non modicam corruptionem orthodoxiae apud quosdam hic reperientes, 8 et ira et lenitate circa aegros quotidie utimur. Est enim aegritudo non parva, sed affinis putredinis Apollinaris et Arii. Dominicam enim in homine unionem ad cujusdam contemperationis confusionem passim commiscent: adeo ut et quidam apud nos clerici, quorum alii ex imperitia, alii ex haeretica fraude in se olim celata (qualia plurima et apostolorum temporibus contigerunt) tamquam haeretici aegrotent, et 9 aperte blasphement, Deum Verbum Patri ὁμούσιον, tamquam originis initium de Χριστοτόκω Virgine sumpsisset, cum templo suo aedificatum esse, et carni consepultum; eamdem carnem dicunt post resurrectionem non mansisse, sed in naturam transiisse Deitatis. Ut in compendio dicam, Deitatem Unigeniti, et ad originem conjunctae carnis referunt, et commortificant carni; carnem vero conjunctam Deitati ad Deitatem transiisse blasphemant, 10 usi ipso verbo Deificationis, quod nihil est aliud nisi utrumque corrumpere.
 
 
-[0177A] {#pl.48.0177a}
+[177A] {#pl.48.177a}
 4. 11 Sed et Virginem Κριστοτόκον ausi sunt modo quidam dicere; hanc vero Θεοτόκον vocantes 12 non perhorrescunt, quando sancti illi et supra omnem praedicationem Patres per Nicaeam nihil amplius de sancta Virgine dixisse leguntur, nisi quia Dominus noster Jesus Christus incarnatus est ex Spiritu sancto et Maria virgine: et taceo Scripturas, quae ubique Virginem matrem Christi, non Dei Verbi, et per angelos, et per apostolos praedicarunt.
 5. Propter quae quanta certamina sustinuerimus, aestimo famam praecedentem docuisse beatitudinem tuam, hoc quoque attendentem quod non frustra certaverimus, sed emendati sint gratia Domini 13 multi ex his qui perversi erant, discentes a nobis quia debet esse parienti ὁμούσιος nativitas; quia Dei Verbi commixtura nulla est cum homine, sed unio creaturae et humanitatis Dominicae Deo conjunctae ex Virgine per Spiritum.
 
 
-[0177B] {#pl.48.0177b}
+[177B] {#pl.48.177b}
 6. Si quis autem hoc nomen Θεοτοκον, propter natam humanitatem conjunctam Deo Verbo, non propter parientem proponat, dicimus quidem hoc vocabulum in eam quae peperit non esse conveniens. Oportet enim veram matrem de eadem esse essentia qua est ex se natum; ferri tamen posse propter ipsam considerationem, et quod solum nominetur de Virgine hoc verbum propter inseparabile templum Dei Verbi ex ipsa, non quia ipsa sit mater Dei Verbi; 14 nemo enim antiquiorem se parit.
 
 
-[0178A] {#pl.48.0178a}
+[178A] {#pl.48.178a}
 7. Haec quidem existimo praecedentem famam significasse; 15 exponimus vero etiam nos quae contigerunt, et rebus ostendimus quia fraterno animo negotium eorum quos praediximus nosse cupimus, non desiderio curiositatis importunae, cum et nostra narremus, tamquam fratres fratribus, novitatem sectarum nobis invicem publicantes, ut sit mihi principium litterarum verissimum: dixi enim, cum has litteras inciperem, quia fraternas invicem debemus collocutiones.
 
 
-[0178B] {#pl.48.0178b}
+[178B] {#pl.48.178b}
 Omnem quae tecum est in Christo fraternitatem ego et qui mecum sunt salutamus.
 
 ### EPISTOLA II NESTORII AD COELESTINUM PAPAM.
@@ -79,20 +78,20 @@ Omnem quae tecum est in Christo fraternitatem ego et qui mecum sunt salutamus.
 1. Saepe scripsi beatitudini tuae propter Julianum, Orontium, et caeteros, qui sibi usurpant episcopalem dignitatem, et creberrimam aditionem apud piissimum et praedicatissimum imperatorem faciunt, nosque concidunt frequentibus lamentationibus, tamquam temporibus orthodoxis de Occidente projecti. At huc usque scripta de his a tua veneratione non suscepimus: quae si haberem, possem eis respondere, daremque compendiosum responsum vocibus eorum. 17 Nunc enim ab incertis dictis eorum, non habet quis ad quod se convertat: aliis haereticos eos vocantibus, et ideo de Occidentalibus partibus projectos esse dicentibus: ipsis vero jurantibus, calumniam se sustinuisse, et periculum pro orthodoxa fide ex subreptione perpessos. Quorum utrum certum sit, nobis gravis est ignorantia: nam condolere eis, si vere haeretici sunt, crimen est; et iterum non condolere, si calumniam sustinent, durum et impium est.
 
 
-[0179B] {#pl.48.0179b}
+[179B] {#pl.48.179b}
 2. Dignetur igitur amantissima Dei anima tua informare nos, qui ad utrumque momentum huc usque dividimur, id est, et ad odium et ad miserationem eorum; doceri autem volumus, quam de his sententiam teneamus. 18 Differimus enim eosdem viros per dies singulos dissimulantes, spe et exspectatione beatitudinis tuae.
 3. Non est enim, o venerandissime, sicut nosti res vilis discussio piae sectae: nec parva est probatio eorum, qui hoc agunt. Multus enim etiam nobis labor hic celebratur, dum elaboramus eruere sordidissimam impietatem pessimae opinionis Apollinaris et Arii de Ecclesia Dei: 19 nescio enim quemadmodum quidam de ecclesiasticis, quamdam contemperationis imaginem ex deitate et humanitate Unigeniti concipientes, aegrotent aegritudine praedictorum haereticorum: dum et corporis passiones audent superfundere deitati Unigeniti, et immutabilitatem deitatis ad naturam corporis transiisse confingunt, et utramque naturam (quae per conjunctionem summam et inconfusam 20 in una persona Unigeniti adoratur) contemperationis mutabilitate confundunt.
 
 
-[0180A] {#pl.48.0180a}
+[180A] {#pl.48.180a}
 4. Caeci, qui nec sanctorum illorum Patrum expositionem meminerunt, nec vident aperte adversus eos reclamantes: Credimus in unum Dominum Jesum Christum filium Dei incarnatum ex Spiritu sancto et Maria virgine. 21 Haec enim vox, in Dominum, significat utramque naturam; etenim Christus est deitati Patris ὁμούσιος: humanitas vero posterioribus temporibus nata ex sancta Virgine, propter conjunctionem deitatis ab angelis et hominibus simul colitur.
 
 
-[0180B] {#pl.48.0180b}
+[180B] {#pl.48.180b}
 5. Eum ergo, qui hic propter sectarum pravitatem tot laboribus fatigatur, considera, quid iterum pati necesse est, si negotium praedictorum virorum nesciat, timeatque nimis, ne additamentum haereticorum per ignorantiam hic positus faciat. Unde rogo, ut undique studiosum sit sanctae animae tuae, donare notitiam praedictorum virorum: maxime cum litterarum sequester fidelissimus 22 Valerius cubicularius possit beatitudini tuae per se exponere molestias eorum.
 
 
-[0181A] {#pl.48.0181a}
+[181A] {#pl.48.181a}
 Omnem in Christo fraternitatem, quae tecum est, ego et qui mecum sunt, plurimum salutamus.
 
 ### EPISTOLA III NESTORII AD COELESTIUM RESCRIBENTIS.
@@ -101,80 +100,80 @@ Honorabili et religiosissimo presbytero COELESTIO NESTORIUS in Domino salutem.
 1. Noli aegre ferre, venerabilis, 25 perferens ab his qui ea quae inferuntur facere debent, et praesertim asserentibus veritatem, et refugientibus 26 pollutorum vel contaminatorum communionem: quia et sanctis, qui ante nostram aetatem exstiterunt, gratae fuerunt aerumnae; et ipsae quidem temporales erant, veritas autem aeterna. Sic Joannes Baptista de peccato arguens Herodem, et quidem regem existentem, capite condemnatus est; sed non formidavit, Christum enim habebat caput quod non posset abscindi. Sic Paulus hoc modo quoque et Petrus sunt interfecti. Et quid amplius dici opus est? 27 Ita actum est semper, per diversas tentationes pietate currente.
 
 
-[0182A] {#pl.48.0182a}
+[182A] {#pl.48.182a}
 2. Noli igitur a veritate deficiens eam prodere (siquidem 28 epistolae missae episcopis a concilio Occidentis, et ab Alexandrino, multis rescriptis manifestam nobis nostram fecere sententiam), 29 prudentibus scilicet ejusdem 30 orthodoxae professionis: forsitan enim utile aliquid Ecclesiis rectae fidei proveniet, Domino cooperante.
 
 
-[0183A] {#pl.48.0183a}
+[183A] {#pl.48.183a}
 31 Omnem fraternitatem salutamus.
 
 
-[0184A] {#pl.48.0184a}
+[184A] {#pl.48.184a}
 Et alia manu: Incolumis et forti animo, et plurimum orans pro nobis, doneris nobis, religiosissime frater.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 Praetermittit has epistolas Baluzius. [EDIT.]
 
 
-[0173A] {#pl.48.0173a}
+[173A] {#pl.48.173a.2}
 Duas ipsius partes fecit Nestorius: alteram de Pelagianorum episcoporum causa, alteram de sua. Utrique respondit Coelestinus, sed secundae prolixius, quia rem ipsam continebat propter quam tota epistola conscripta fuit; causam enim Pelagianorum occasioni fuisse tantum Cyrillus non obscure docet.
 Cyrillus prolixam dixit, cum scriberet ad Joannem Antiochenum, metiens, opinor, non tam verborum numero quam argumenti magnitudine, siquidem brevi compendio continet totum omnino Nestorianae impietatis virus. Scripsit quoque cum ipsa missos ad summum pontificem expositionum suarum quaterniones, quasi quosdam epistolae commentarios. Adjunxit denique, lectis Romae his litteris, cum nullus, ob subscriptionem apertam, calumniae locus relinqueretur, a sancta Romana synodo disertam in Nestorium latam sententiam.
 Hanc ipsam Cassianus idcirco calumniam blasphematricem vel blasphemiam calumniatricem appellat, quia Nestorius simul et catholicis calumniam instruit, quasi cum Apollinari et Ario de Dominica Incarnatione sentirent, et blasphemiam evomit in sanctissimam Virginem, quam negat Θεοτόκον.
 
 
-[0173B] {#pl.48.0173b}
+[173B] {#pl.48.173b}
 Quo tempore data sit, ex eo colligitur, quod Nestorius cum hanc mitteret, multis jam sermonibus doctrinae suae venenum palam fidelibus praebuerat, multaque eam ob causam, ut loquitur, sustinuerat certamina; immo et plures tum de clero, tum de monachis, qua vi, qua promissis, coegerat sibi consentire, et rerum Constantinopoli gestarum fama late per orbem sparsa erat. Haec vero contingere non potuerunt ante finem primi anni, quo sedit, vel initium sequentis, qui fuit 429. Tunc igitur epistola data est circa festa paschalia, et per Antiochum illustrem virum S. Coelestino cum quaternionibus expositionum tradita.
 
 
-[0174A] {#pl.48.0174a}
+[174A] {#pl.48.174a}
 Cum in hunc usque diem corruptissima prodierit, non sine labore collatis variorum auctorum et Cassiani praesertim locis eo pertinentibus, correcta est, sin minus exquisite, quod forte non licuit, deficientibus Graecis codicibus, saltem ita tolerabiliter, ut possit intelligi, quod hactenus nemo praestiterat. Corruptissimus erat locus hic in editione vulgata: Fraternas nobis invicem debemus collocutiones, ut una inter nos secundum obtinente concordia pugnaturi diabolum pacis inimicum. Nonnulli emendare conati posuerant in margine: Unanimiter nobiscum obtinente concordia impugnaturi, etc. Nostra lectio longe meliorem sensum facit: Fraternas nobis invicem debemus collocutiones, id est, relationes sinceras de his quae apud singulos geruntur, velut vera inter nos secundum Scripturas (Proverb. XVIII, 19) obtinente, id est, dominante, κρατούσης, concordia, pugnaturi in diabolum pacis inimicum.
 
 
-[0175B] {#pl.48.0175b}
+[175B] {#pl.48.175b}
 Episcopi ex Italia ejecti, quod detrectarent subscribere damnationi Coelestii et Pelagii, ut tradunt Coelestinus, M. Mercator et Patres Ephesini (Part. II conc. Ephes. act. 5) . Fuerunt vero primum octodecim numero, quorum nomine Julianus scripsit epistolam ad Rufum Thessalonicensem, et libellum fidei ad Zosimum papam. Epistolam Augustinus refellit tribus libris posterioribus ad Bonifacium; libellum primi vulgamus.
 
 
-[0175C] {#pl.48.0175c}
+[175C] {#pl.48.175c}
 Ex iis episcopis Turbantius ad Ecclesiam rediit; credibile quod et quidam alii, si Possidium et Mercatorem audimus. A Patribus Ephesinis, praeter quatuor memoratos, Persidius et Marcellinus nominatim appellantur ( In epist. synod. ad Coelestin. ).
 Quam Ecclesiam Julianus rexerit constat satis, quas alii, incertum, praeter quam quod aut omnes aut magnam partem Siculi fuerunt. Turbantio Julianus quatuor priores in Augustinum libros dicavit; octo posteriores Floro, quemadmodum Orontio Annianus homilias Chrysostomi in Matthaeum a se Latinitate donatas. Vetus illa fuit omnium fere haereticorum querela, quam refert et simul refutat Augustinus (Lib. I contra Julianum) . Hunc locum egregie illustrat responsio sancti Coelestini (Part. I conc. Ephes. cap. 18) : Aliquantis, inquit, diebus vitae nostrae, post nefandum et saepe damnatum dogma Pelagii atque Coelestii, catholica fides quietem habuit, quando eos cum suae opinionis sequacibus telis unitae sententiae Oriens Occidensque percussit, etc. Et sub finem: Hos quoque haereticos, de quibus nos, velut eorum quae gesta sunt nescius, consulere voluisti, sedibus suis injusta dicentes expulit justa damnatio. Et postea: Cur et quae in hos tunc sunt acta quaeruntur, cum certum sit illinc ad nos a catholico tunc antistite Attico gesta directa? cur non sanctae memoriae Sisinnius ista quaesivit? quia utique sub decessore suo probaverat eos jure damnatos. Defleant infelices spe se hominum fuisse deceptos, quibus jam potuit propter communionem sola poenitentia subvenire. Scire de his incipis, si qua ante nescivisti. Inde conficimus ( In dissert. de synodis ), homines istos damnatos fuisse, primum a Zosimo, tum deinde a Bonifacio, denique a Coelestino, quod postremum aperte demonstrant verba synodicae PP. Ephesinorum ad Coelestinum (Part. II act. 5) : Perlectis in sancta synodo commentariis actorum in depositione impiorum Pelagianorum et Coelestianorum, etc., quae a pietate tua de ipsis decreta et constituta sunt, etc. Nestorius certe in presbyteros et monachos laicosque sibi adversantes non ira usus est quae modum teneret, sed immani furore, quem Basilius archimandrita aliique sancti monachi in supplicatione ad Theodosium suo pene sanguine descripserunt (Conc. Ephes. part. I c. 30) , Iis quae ab illo perpessi sumus multi fortasse fidem non habebunt; etenim quo perfecte edoceremur verane ea essent an falsa quae de eo acceperamus, in episcopale palatium illius jussu hortatuque conscendimus; semel autem atque iterum in aliud tempus rejecti, vix tandem prodiens, quae, inquit, vultis, ea paucis exponite. Posteaquam vero ex nobis audivit quae docuerat, ea rectae fidei consentanea non esse, statim nos capi jussit; inde caedente nos turba satellitum ad tribunal adducimur, ibidemque veluti nequam scelerati denudamur, denudatique et vincti indignis modis ad palum et strati vapulamus, calcibusque impetimur. Denique ejusmodi nos in ecclesia injuste ab injusto illo perpessi sumus, quae, non dico clerici et monachi, et archimandritae, sed ne infimae quidem sortis homines experiuntur in foro civili. Caeterum diu multumque ibi divexati, fameque tabescentes, sub custodia non modico tempore fuimus asservati; neque illius furiae iis contentae conquieverunt, verum per quamdam imposturam, civitatis praefecto traditi sumus, ferroque onusti ad carcerem abstrahimur: hinc iterum extracti, catenisque, ut ante, impediti, praetorio sistimur; cumque ibidem nullus plane qui nos accusaret praesto foret, rursum ad reorum locum a satellitibus reducimur, hucque reducti denuo ab illo in faciem caedimur; denique composita oratione per fraudem assensus est, ut postea patuit, de naturali Dei Filio, quod natus sit de sancta Maria Deipara, addens quoniam est etiam alius filius. Atque in hunc modum tandem nos dimisit. Corruptissimus erat ille locus in codicibus vulgatis, nec ullus poterat extundi, nisi magno labore, sensus. Sic enim legebatur, vel in ipsa eruditi Labbei editione: Aperte blasphement Deum Verbum Patri ὁμούσιον tamquam originis initium de Χριστοτόκω virgine sumpsisse, et cum templo suo aedificatus esset et carni consepultus, eamdem dicunt post resurrectionem commiscuisse carnem, sed in naturam transiisse Deitatis. Ut in compendio dicam, et Deitatem Unigeniti, et ad originem conjunctae carnis referunt, et commortificant carni: carnem vero conjunctam Deitati ad Deitatem transiisse blasphemant, in ipso verbo Deificationis.
 
 
-[0177B] {#pl.48.0177b}
+[177B] {#pl.48.177b.2}
 Docet hic locus, quam vere Socrates scripserit (Lib. VII, cap. 32) Nestorium fuisse admodum imperitum, tantaeque imperitiae causam exstitisse, quod veterum scripta perdiscere neglexisset. Patres enim numquam abhorruerunt a verbo Deificationis et similibus. Atque ut eos solos commemorem quos Antiocheno presbytero et Constantinopolitano episcopo ignorare non licuit, Patres Antiocheni concilii ann. 266 habiti, cum scriberent Paulo Samosateno:διόπερ καὶ τὸ ἐκ τῆς Παρθένου σῶμα, χωρῆσαν πᾶν τὸ πλήρωμα τῆς θεότητος σωματικῶς, τῆ θεότητι ἀτρέπτως ἥνωται καί τεθεοποίηται : Qua de causa corpus ex Virgine, cum accepisset omnem plenitudinem divinitatis corporaliter, divinitati inconvertibiliter unitum est atque deificatum.
 
 
-[0177C] {#pl.48.0177c}
+[177C] {#pl.48.177c}
 Gregorius Nazianzenus (Orat. 51, quae est prior epist. ad Cledonium) : τὰ γὰρ ἀμφότερα ἐν τῆ συγκράσει, Θεοῦ μὲν ἐνανθρωπήσαντος, ἀνθρώπου δὲ θεωθέντος, ἢ ὅπως ἄν τις ὸνωμάσειε. Quae Rusticus diaconus ita vertit: Haec enim ambo unum commixtione, Deo quidem inhumanato, homine deitato vel quomodolibet quis nominet. Idem Gregorius (Orat. 58 et 42) : προελθὼν δὲ Θεὸς μετὰ τῆς προσλήψεως ἓν ἐκ δύο τῶν ἐναντίων, σαρκὸς καὶ πνεύματος, ὧν τὸ μὲν ἐθέωσε, τὸ δὲ ἐθεώθη: Procedens Deus cum eo quod assumpsit, unum ex duobus contrariis, carne ac spiritu, quorum alterum deificavit, alterum deificatum est. Et alibi ( In Carm. iambico ): οὕτω τὸ θεῶσαν καὶ θεῶθεν εἷς Θεός, sic deificans et deificatum unus Deus.
 
 
-[0177D] {#pl.48.0177d}
+[177D] {#pl.48.177d}
 Joannes Chrysostomus (Tom. V, homil. 162) :ἀλλ αὐτοῦ πρὸς ἡμᾶς ἐλθόντος, καὶἡμῶν φύσιν ἀναλαβόντος, καὶ θεώσαντος τὸ πρόσλημμα, etc. Sed cum ipse ad nos venisset, et nostram naturam assumpsisset, et deificasset quod assumpserat, etc. Erat iste quoque corruptus locus: quem enim sensum habent haec verba? Sed et Virginem Χριστοτόκον ausi, cum modo quodam Θεοτόκον dicere: hanc enim Θεοτόκον vocantes non perhorrescunt, quod sancti illi et supra omnem praedicationem Patres per Nicaeam, nihil amplius de sancta Virgine dixisse leguntur, nisi quia Dominus noster Jesus Christus incarnatus est ex Spiritu sancto et Maria virgine. Hanc epistolae particulam Cyrillus refert, scribens ad Joannem Antiochenum, ut antea dictum est. Neque ullum admittebat sensum hic locus. Quis enim idoneus inde possit exprimi? Multi ex his, qui perversi erant, discedentes a nobis quia propria, et pariunt ὁμούσιος nativitas, cui vivere commissa est: illa in homine unio creaturae est humanitatis Dominicae ideo conjunctae ex Virgine per Spiritum. Emendationem juvit Cassianus, cum in hanc epistolam respiciens: Sed magno, inquit (Lib. VI de Incarn. cap. 13, et lib. VII C. 3) , perfidiae atque impietatis argumento ad negandum et persequendum Dominum Deum uteris dicens, ὁμούσιος parienti debet esse nativitas. Cassianus hanc sententiam refert et confutat in haec verba (Lib. VII cap. 2) : Ait ergo ad destruendam sacrae nativitatis fidem, sibilans in Dei Ecclesia novus coluber: Nemo anteriorem se parit. Primum ergo te non solum quid dicas, sed etiam unde dicas, nescire arbitror: si enim scires aut intelligeres, unde diceres, nequaquam Unigeniti Dei nativitatem mortalis opiniunculae oratione censeres; neque ei, qui extra conceptum humanae originis natus est, humanis definitiunculis praejudicare tentares. Vide reliqua ad finem usque capitis. Obscurum erat in vulgata editione, quid significarent hae voces: Exponimus vero etiam nos, quae contigerunt, rebus ostendimus, quia fraterno animo, etc.
 
 
-[0178D] {#pl.48.0178d}
+[178D] {#pl.48.178d}
 Nestorius hac in epistola, perinde atque in prima, partim Pelagianorum causam agit apud summum pontificem, partim suam: queritur vero datas saepius a se super ea re litteras, nec tamen aliquid responsi acceptum: qua ex querela, si modo vera sit, concludere licet non binas tantum, quas habemus, sed plures epistolas a Nestorio ad Coelestinum missas, importune nimirum flagitantibus Pelagianis, suumque negotium irrequieto molimine perurgentibus.
 Tempus, quo data est, facile deprehenditur ex adjunctis: nam plures hanc postremam praecesserunt, omniumque prima ann. 429 circa festa paschalia scripta est. Necesse est igitur hanc pertinere ad finem ejusdem anni: neque enim ultra differri potest, cum Mercatoris Commonitorium, Dionysio et Florentio coss., id est, ann. 429 oblatum, contineat totam Coelestii, Pelagii, et Juliani, reliquorumque episcoporum causam. Qui enim, post Commonitorium Theodosio oblatum publicatumque Constantinopoli, Nestorius ignorare potuisset Pelagianorum causam? Aut quid fuisset, cur procul ab urbe Roma notitiam expeteret, quam idoneis instrumentis comprobatam apud se haberet?
 
 
-[0179C] {#pl.48.0179c}
+[179C] {#pl.48.179c}
 Inde autem conjicere licet causam, cur Mercator Commonitorium scripserit, ut nimirum et imperatorem doceret de negotio Juliani et Coelestii, quod celatum volebat Nestorius; et omnibus demonstraret, quam funesto errori inimicus catholicae fidei opem praestaret.
 Reddita est per Valerium cubicularium, sicut et prima per Antiochum, viros ex aula praestantes, quorum fidem et Nestorius pecuniis pauperum redemerat, et Pelagiani suis artibus corruperant. Antiochus autem ille, quem virum illustrem appellat Coelestinus, hunc ipsum esse conjicio, qui ann. 430 Praefecturam praetorii, consequente consulatum cum Basso gessit. Conjicio pariter Valerium, qui tunc cubicularius erat, cum litteras Nestorii deferret, consulatum gessisse cum Actio ann. 432. Conjiciendi ratio haec est, quod hac tempestate oportuit inter Theodosium Constantinopoli existentem, et Placidiam Valentiniani tertii vix decennis matrem Ravennae commorantem, consilia communicati, non scripto tantum, sed maxime per illustres viros arcanorum conscios, et rerum gerendarum peritos, Barbaris miserabiliter Romanum imperium dilacerantibus: nam Franci et Gothi Gallias, Hispanias Visigothi, Vandali Africam populabantur; dubiaque erat Aetii utriusque militiae magistri fides, aperta Comitis Bonifacii defectio, suspecta multorum potentum de tyrannide cogitantium voluntas.
 
 
-[0179D] {#pl.48.0179d}
+[179D] {#pl.48.179d}
 Neque mirum videri debet, si viri tam illustres suam operam commodaverint Nestorio, in deferendis litteris, sermonumque quaternionibus, et Pelagianorum querelis: vafer enim ille haereticus, priusquam proderet in apertum impietatem, potentum animos corruperat, et quasi fascino vanae sanctitatis illuserat; ut quorum favore auctoritatem docendi cum sede acceperat, eorumdem potentia sanctorum adversantium sibi conatus opprimeret: aula, ut fit, eligente cognitam impietatem defendere potius quam suum in eligendo errorem fateri. Dignus notatu locus, cum saepe magno possit esse documento; siquidem, ut tradit Mercator (Subnot. cap. 6, num. 5) , omnium haeresium, omnibus temporibus, omnibusque locis, unus est idemque spiritus. Editionis vulgatae textus habebat, defecimus, omnino mendose. Appositum est in margine conciliorum editionis Labbeanae, detinemus, neque adhuc recte. Differre porro verbum est, et accommodatum loco, et melioris Latinitatis auctoribus probatum. Egebat emendatione textus, cum nullum fere sensum pateretur editio vulgata: Nescio enim quemadmodum quidem de ecclesiasticis quamdam contemperationis imaginem deitate et humanitate Unigeniti accipientes aegrotant aegritudine praedictorum haereticorum, etc. Notandus diligenter hic etiam locus, et annumerandus reliquis, quos in notis ad secundum sermonem Nestorii attulimus: simul enim ostendit, et hominis, perplexa vocum catholicarum ambiguitate, ut solent haeretici, errorem suum tegentis subdolam malignamque mentem: et admonet catholicas mentes, temere credendum non esse verbis haereticorum, sed ad certam confessionis formulam, quam Ecclesia proponat, fidem ipsorum examinari et exigi debere. Nullum sensum admittebat ista periodus vulgatae editionis: Haec enim vox in nomine quod significat utramque naturam, id est, Christus est deitati Patris ὁμούσιος. Humanitas vero posterioribus temporibus nata est ex sancta Virgine, quae propter conjunctionem deitatis ab angelis et hominibus simul colitur. Cubicularii nomen, si quando a probatis auctoribus simpliciter ponitur, significat praepositum sacri cubiculi, cujusmodi sunt, quos Gallice dicimus, les premiers gentilshommes de la chambre. Porro cum cubicularii ante Theodosium fuissent quidem inter primas dignitates, sed tamen post praefectos Urbi et praetorio, equitumque magistros, et comites consistorianos, id est, comites sacrarum largitionum et rerum privatarum, quaestorem, et magistrum officiorum, comitibus praepositi sunt, tribusque prioribus exaequati, in gratiam Macrobii, ut habetur in lege data Constantinopoli a Theodosio ad Florentium P. U. VIII idus Novembris, Honorio XIII et Theodosio X AA. CC. Is est annus Christi 422 Par est credere, scripsisse Nestorium Coelestio, non tamquam uni amicorum, sed velut duci totius factionis, quae cum multos haberet episcopos, poterat augere numerum Orientalium, ex quibus Joannes Antiochenus coacturus erat pro Nestorio conciliabulum. Scripsisse conjicio post Coelestium imperiali edicto Constantinopoli ejectum: ejectus vero est ann. 429, ut vidimus in Commonitorio. Igitur oportuit litteras prius a Coelestio ad Nestorium dari, quibus significaret, quam aegre ferret suam ex urbe regia expulsionem; et quereretur, ut opinor, se vana spe absolutionis cum reliquis sociis lactatum hactenus a Nestorio; immo flagitaret procurari sibi tutum receptui locum. Dicta sunt ista haereticorum more, quo solent conqueri se ab aliis pati mala, quae ipsi per summam improbitatem catholicis inferunt (I part. conc. Ephes. cap. 30) . Vide super ea re supplicationem Basilii, Thalassii, et aliorum sanctissimorum monachorum ad imperatorem Theodosium, ex qua cognosces, quam immaniter furens haeresiarcha in catholicos Dei servos, aulicorum magistratuumque potentia abusus sit. Miretur forte lector, qui Nestorius, cum recte sentiret de peccato originali, quod constat tum ex epistola Coelestini ad Nestorium, tum ex Nestorii sermonibus, quos ante recensuimus, pollutos dicat, qui a communione Coelestii peccatum originale impugnantis se abstinerent. An alludit ad eam solam Pelagianismi partem, qua gratia Dei unicuique ex meritis, ipsi etiam Christo dari asserebatur? Putant enim docti quidam, in eo exstitisse tantam cognationem haereseon duarum, ut Nestoriana credi potuerit, quasi quidam Pelagianae ramus aut infelix stolo. An quia Coelestius cum adhaereret Nestorio veluti patrono, eorum societatem vitabat, quos vel Arii, vel Apollinaris impietate pollutos Nestorius jactaret? An potius Coelestius cum Nestorio, pari impietate, licet dispari causa, negabat beatam Virginem esse Θεοτόκον? Id consequentia verba, prudentibus ejusdem orthodoxae professionis haeretico sensu scripta a Nestorio, confirmant. Locum egregie tractat S. Coelestinus sub medium epistolae ad clericos Constantinopolitanos, qui maximam partem ejecti fuerant Ecclesia, immo et conjecti in carceres, propter fidem catholicam generose defensam.
 
 
-[0182B] {#pl.48.0182b}
+[182B] {#pl.48.182b}
 Locus procul dubio obscurus coegit, ut praeter morem verba quaedam insereremus ad faciendam lucem.
 Inserendorum ratio ex his facile constat. A Coelestino in Occidente coacta est Romae synodus, ex qua summus pontifex litteras dedit ad diversos antistites; et ad Nestorium quidem comminatorias depositionis, nisi post decimum diem revocaret errores; ad Cyrillum vero procuratorias, ut contumacem rite deponeret; ad Joannem Antiochenum, et Juvenalem Hierosolymorum alias, quibus de re tota monerentur. Acceptis litteris, Cyrillus coegit quoque Alexandriae synodum, unde et Joanni, et Juvenali, et ipsi etiam Nestorio per litteras denuntiavit apostolicae sedis sententiam, sed duobus aliis episcopis, priusquam Nestorio: unde Joannes monendum confestim putavit Nestorium, ut sibi provideret, et spontanea retractatione Coelestini sententiam praeveniret; sed monentis amici superbus animus consilium sprevit: igitur nomine concilii Occidentis intelligitur Romanum, cui praesedit Coelestinus: nomine Alexandrini Cyrillus, cum sua synodo; nomine tandem scriptorum, litterae Cyrilli ad Joannem, et Joannis ad Nestorium. Haec accipient lucem, partim ex sententia Coelestini, partim ex verbis Joannis.
 
 
-[0182C] {#pl.48.0182c}
+[182C] {#pl.48.182c}
 Aperte igitur cognosce, inquit Coelestinus Nestorium alloquens, hanc nostram esse sententiam, ut nisi de Christo Deo nostro ea praedices, quae et Romana, et Alexandrina, et omnis catholica sentit Ecclesia, sicut etiam sancta Constantinopolitana Ecclesia, ad te usque, optime tenuit, juxta expositam in synodo Nicaena fidem; ac nisi hanc perfidam novitatem, qua hoc, quod venerabilis scriptura conjungit, niteris separare, intra decimam diem a primo innotescentis tibi hujus conventionis die numerandam, deposueris, atque aperta et scripta confessione damnaveris; noveris te ab universalis Ecclesiae catholicae communione dejectum, et ad omnia quaecumque sacerdotalis auctoritatis sunt, minime idoneum.
 Quia peccata nostra, inquit Joannes, perturbationibus ecclesiasticis ingens ostium patefecerunt, ideo ea charitati tuae explanare cogor, quae nuperrime ex Romana et Alexandrina urbe ad me perscripta sunt: etenim clerici Alexandrini diversas de tua pietate litteras magno ad nos studio pertulerunt; unas quidem piissimi episcopi Coelestini, reliquas omnes sanctissimi episcopi Cyrilli. Harum autem exempla mittens, charitatem tuam obnixe cupio, ut ita eas legat, ne qua hinc animi perturbatio consurgat, ex qua contentiones seditionesque admodum noxiae saepenumero exoriuntur, etc.
 
 
-[0182D] {#pl.48.0182d}
+[182D] {#pl.48.182d}
 Ex his constat Nestorium scripsisse Coelestio circa finem Octobris, aut initium Novembris ann. 430: scripsit enim postquam Joannis litteras accepisset, et antequam a Coelestino acciperet: accepit vero a Coelestino deferentibus quatuor episcopis VI id. Decemb., nec a Joanne potuit accipere ante memoratum tempus; quandoquidem nec Joannes Coelestini litteras ad se datas, et per Possidonium diaconum Alexandriam primum delatas, et hinc deinde Antiochiam cum epistola Cyrilli missas accipere potuit, nisi post tres saltem aut quatuor menses. Id est, studiosis seu peritis, phrasi usitata apud auctores illius temporis: unde S. Innocentius imprudentes dixit pro imperitis: Tunc enim, inquit, melius haec exempla ponuntur, quando cum iis, quos horum constat imprudentes esse, tractamus. Hoc nomine appellat impietatem, quae negat beatam Virginem esse Deiparam. Fratres vocat episcopos, aliosque Coelestii fautores, qui nihil non moliebantur Constantinopoli, ut Orientis favore adversus Occidentis judicium se tuerentur. Pergit autem Nestorius miserum exsulem adhuc nonnulla spe decipere.

@@ -1,17 +1,17 @@
 ---
-id: pl.005.1390
-sigla: pl.5.index-of-words
+id: pl.005.1390.la
+work: pl.005.1390
 title: "Index of words"
-work: "Index of words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5–1320"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1390.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Index of words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Uncertain author  
 **Series**: PL 5  
 **Columns**: 5–1320  
-
 [5] {#pl.5.5}
 Index vocum
 INDEX III VOCUM AC LOCUTIONUM PRAECIPUARUM.

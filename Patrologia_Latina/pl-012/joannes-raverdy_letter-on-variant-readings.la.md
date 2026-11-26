@@ -1,17 +1,17 @@
 ---
-id: pl.012.7905
-sigla: pl.12.letter-on-variant-readings
+id: pl.012.7905.la
+work: pl.012.7905
 title: "Letter on Variant Readings"
-work: "Letter on Variant Readings"
 creator: "Joannes Raverdy"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7905.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Letter on Variant Readings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Joannes Raverdy  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Epistola de variantibus lectionibus
 EPISTOLA JOANNIS RAVERDY, VARIANTES LECTIONES CODICIS MS. SANGERMANENSIS EM. CARD. QUIRINO TRANSMITTENTIS.
@@ -30,5 +29,5 @@ Aussitôt que j' ai sçu que Votre Eminence avoit besoin des Variantes Leçons d
 Monseigneur, de Votre Eminence Le très humble, etc. De S. Germain des prez, le 14 février 1737.
 
 
-[12] {#pl.12.12}
+[12] {#pl.12.12.2}
 Hic codex idem ille Corbeiensis monasterii Codex est, cujus meminit Fabricius in Praefat. ad Philastrium edit. Hamb., ubi eum Corbeiensem vocat, de quo fusius supra in Praefatione hujus editionis. Membraneus est, nono saeculo eleganter scriptus, signatus numero 717, alias 625.

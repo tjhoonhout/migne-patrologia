@@ -1,17 +1,17 @@
 ---
-id: pl.142.7206
-sigla: pl.142.sermon-on-the-feast-of-st-narcissus
+id: pl.142.7206.la
+work: pl.142.7206
 title: "Sermon on the feast of St. Narcissus"
-work: "Sermon on the feast of St. Narcissus"
 creator: "Oliba of Vic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7206.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Sermon on the feast of St. Narcissus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Oliba of Vic  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Sermo in natali S. Narcissi
 I. SERMO IN NATALI SANCTI NARCISSI EPISCOPI CONFESSORIS ET MARTYRIS CHRISTI.

@@ -1,17 +1,17 @@
 ---
-id: pl.155.4904
-sigla: pl.155.book-of-the-holy-places-of-the-land-of-jerusalem
+id: pl.155.4904.la
+work: pl.155.4904
 title: "Book of the Holy Places of the Land of Jerusalem"
-work: "Book of the Holy Places of the Land of Jerusalem"
 creator: "Fretellus the Archdeacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1054A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4904.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Book of the Holy Places of the Land of Jerusalem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Fretellus the Archdeacon  
 **Series**: PL 155  
 **Columns**: 155–1054A  
-
 [155] {#pl.155.155}
 Liber locorum sanctorum terrae Jerusalem
 FRETELLI ARCHIDIACONI LIBER LOCORUM SANCTORUM TERRAE JERUSALEM.(BALUZ, Miscell. edit. Mansi, I, 434.)
@@ -53,7 +52,7 @@ Cum ad Orientalem Ecclesiam causa tuorum peccatorum confugisti, et in terra prom
 ENARRATIO LOCORUM TERRAE SANCTAE.
 
 
-[1039] {#pl.155.1039}
+[1039] {#pl.155.1039.2}
 Modo autem, reverende mi domine, quoniam a parvitate mea locorum sacrorum terrae promissionis, scilicet Israeliticae regionis, notitiam quaerere dignatus es, prout sanius potero, sublimitati tuae diligenter elucidare non dedignabor. Vertam ergo stylum sumens initium a Cheron, id est Hebron. Olim fuit metropolis civitas Philisthinorum et gigantum in tribu Juda, civitas sacerdotalis, et fugitivorum. Hebron sita est in illo agro in quo summus Dispositor patrem nostrum plasmavit Adam, et inspiravit in eo spiraculum vitae. Hebron autem Anatarbe dicitur, quod Sarracenice sonat civitates. Quatuor illi reverendi patres in spelunca duplici in ea consepulti fuerunt, primus Adam, Abraham, Isaac, et Jacob, et eorum uxores quatuor; Eva mater nostra, Sara, Rebecca et Lia; est autem Hebron juxta vallem Lacrymarum sita. Vallis Lacrymarum dicta est, eo quod centum annis in ea luxit Adam filium suum Abel, in qua postea monitus ab angelo cognovit uxorem suam Evam ex qua genuit filium suum Seth, de tribu cujus erat Christus oriundus.
 
 
@@ -61,7 +60,7 @@ Modo autem, reverende mi domine, quoniam a parvitate mea locorum sacrorum terrae
 Secundo milliario ab Hebron est sepulcrum Lot, nepotis Abrahae. In Hebron habetur ager quidam, cujus gleba rubea, quae ab incolis effoditur et comeditur, et Aegyptum venalis asportatur, et quasi pro specie emitur charissime. Praedictus ager, inquantum alte et profunde effossus, intantum Dei dispositione, anno finito reddita gleba, gratus aperitur.
 
 
-[1040B] {#pl.155.1040b}
+[1040B] {#pl.155.1040b.2}
 Juxta Hebron mons Mambre, ad radicem cujus est illa terebinthus, quae dirps vocatur, id est ilex, vel quercus, secus quam permultum temporis mansit Abraham, sub qua quidem tres angelos vidit, et unum adoravit, hospitioque susceptos, prout dignius potuit, fovit et pavit. Unde prima via credendi dictus est ilex praedicta. Ex tunc usque ad tempus Theodosii imperatoris, testante Hieronymo, suum esse dilatavit, et ex ipsa scissa perhibetur, quae a possidentibus cahra tenetur, quae licet sit arida medicabilis perhibetur in hoc, quod quandiu equitans quis secum detulerit animal suum non offendet. In Hebron primum applicuerunt causa terrae promissionis explorandae Caleph et Josue, eorumque socii decem. In Hebron regnavit David annis septem, et dimidio.
 
 
@@ -146,7 +145,7 @@ Sequuntur nomina episcoporum qui fuerunt in Jerusalem antequam esset patriarchat
 Episcopi Jerosolymitani Jacobus frater Domini, Simon Justus, Zaccharias, Thobias, Benjamin, Joannes, Mathatias, Philippus, Seneca, Justus, Levi Effren, Jesse, Judas. Isti quindecim circumcisi fuerunt. Cassianus, Publius, Maximus, Julianus, Gamus. Iste prius celebravit quadragesimam, et Pascha more Christianorum. Symachus, Cajus, Germanus, Julianus, Capito, Maximus, Antonius, Valens, Laycianus, Narcissus pius, Tordius Narcissus, Alexander, Maxalemus Nihirmentus, Taldis, Hermon, Macharius. In tempore cujus Crux Domini ab Elena Regina fuit inventa. Quiriacus, Maximus, Cirillus. Iste construxit locum Dominici Sepulchri, et Calvariae, et Montis Oliveti, et Vallis Josaphat, et Bethlehem.
 
 
-[1052D] {#pl.155.1052d}
+[1052D] {#pl.155.1052d.2}
 Sequuntur Nomina Patriarcharum Jerusalem postquam fuit Patriarchatus, quae fuerunt XXVII.
 
 

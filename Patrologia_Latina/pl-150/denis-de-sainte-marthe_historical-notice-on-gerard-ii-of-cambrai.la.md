@@ -1,17 +1,17 @@
 ---
-id: pl.150.8210
-sigla: pl.150.historical-notice-on-gerard-ii-of-cambrai
+id: pl.150.8210.la
+work: pl.150.8210
 title: "Historical notice on Gerard II of Cambrai"
-work: "Historical notice on Gerard II of Cambrai"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8210.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Gerard II of Cambrai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA IN GERARDUM II.( Gall. Christ. III, 21.)
@@ -30,5 +29,5 @@ Gerardus in territorio Alostensi ortus, monachus et praepositus apud S. Vedastum
 Anno 1089, sui episcopatus decimo quarto, aliquot ex propriis bonis allodia Cameracensi cessit Ecclesiae. Ad coelum praemissis multis hujusmodi piis operibus migravit die XI Augusti an. 1092 3 ; sepulcroque donatus est in majori B. Mariae ecclesia. Illo sedente Cameraci contigit quod Gregorius VII, l. IV, ep. 20, ad Gofredum episcopum Parisiensem scribit: « Item relatum nobis est Cameracenses hominem quemdam flammis tradidisse, eo quod Simoniacos et presbyteros fornicatores missas non debere celebrare, et quod illorum officium minime suscipiendum foret, dicere ausus fuerit. Quod quia nobis valde terribile, et si verum est omni rigore canonicae severitati vindicandum esse videtur, fraternitatem tuam sollicite hujus rei veritatem inquirere admonemus: et si eos ad tantam crudelitatem impias manus suas extendisse cognoveris, ab introitu et omni communione ecclesiae auctores pariter et complices separare non differas, et nobis hujus rei certitudinem indicare stude. » Mense Martio anni 1077 hic episcopus quaedam statuta pro monachis S. Gisleni edidit.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Epistola Gregorii qua praecipit ut dato sacramento Gerardus affirmaret in episcoporum coetu se ignorasse decretum papae, quo laicorum investituras prohibebat, data est IV idus Maii indict. XV, id est an. 1077: unde conjici potest tempus electionis Gerardi. In chartario S. Sepulcri legitur donasse Walterio abbati S. Sepulcri altare de Lewes, an. 1079, sui episcopatus an. II; ubi videtur primum ejus episcopatus annum non computari ab electione, sed a tempore quo Hugo Gregorii septimi summi pontificis legatus de ipso judicium tulit. Pridie Kal. Aug. ex notis mss. Baluzii ad Gall. Chr. 3 Jul. ex Raissio.

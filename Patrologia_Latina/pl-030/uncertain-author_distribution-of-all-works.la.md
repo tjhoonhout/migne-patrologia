@@ -1,17 +1,17 @@
 ---
-id: pl.030.1081
-sigla: pl.30.distribution-of-all-works
+id: pl.030.1081.la
+work: pl.030.1081
 title: "Distribution of All Works"
-work: "Distribution of All Works"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 30"
+authority-type: father
+edition: "PL 30"
 columns: "30"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1081.xml)"
 status: current
-anchors: "sigla.reference — {#pl.30.colN}"
+anchors: "migne-column — {#pl.30.colN}"
 ---
 
 # Distribution of All Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.30.colN}"
 **Author**: Uncertain author  
 **Series**: PL 30  
 **Columns**: 30  
-
 [30] {#pl.30.30}
 Distributio omnium operum
 OMNIUM OPERUM S. HIERONYMI DISTRIBUTIO IN DECEM TOMOS COMPARATA CUM DISTRIBUTIONE EDITIONUM ANTIQUARUM ET BENEDICTINA.
@@ -53,20 +52,20 @@ DIVINAE BIBEIOTHECAE PARS SECUNDA, Continens libros S. Scripturae extra Canonem 
 APPENDIX EX VULGATA. ORDO Veterum editionum. ORDO HUJUS EDITIONIS. ORDO Benedictinae editionis. Desiderantur. Liber Tobiae ex Chaldaico Originali, 23 Tomo I, parte secunda et tertia. Desiderantur. Liber Judith ex eodem, 41 Desiderantur. Liber Job cum obelis et asteriscis ex Graeco, 61 Desiderantur. Psalterium ex Graeco duplex, alterum quod Romanum dicitur, cursim emendatum, alterum Gallicanum cum obelis et aster., 119 Desiderantur. Praefatio in libros Paralipomenon juxta Graecum. 401 Desiderantur. Praefatio in libros Salomonis juxta eumdem textum. 403 Liber Sapientiae. 405 Non habentur.
 
 
-[0909] {#pl.30.0909}
+[909] {#pl.30.909}
 DIVINAE BIBLIOTHECAE PARS TERTIA, Continens novum Testamentum.
 APPENDIX. Liber Ecclesiastici. 423 Duo libri Machabaeorum, 469 Quatuor Evangelia, praefixa Graece et Latine ad Carpianum Epistola, et Canonibus Eusebianis, 525 Epist. ad Carpianum desideratur. Liber Actuum, 687 Epistolae XIV S. Pauli, 725 Epistolae VII Canonicae cum Prologo, 821 Apocalypsis Joannis, 879 Singulis tomis annotationes editionis Benedictinae, ut ne quid deesse videretur, subjunctae sunt. Abbreviatio Chronicae. Variantes Lectiones codicum Div. Bibliothecae. (Ex archiviis palaeographicis illustrissimi Jos Blanchini. Neque Benedictina, neque Vallarsiana, neque alia editio habet.
 TOMO UNDECIMO VEL OPERUM S. HIERONYMI MANTISSA.
 
 
-[30] {#pl.30.30}
+[30] {#pl.30.30.2}
 PARS PRIMA.--EPISTOLAE. ORDO HUJUS EDITIONIS. ORDO Benedictinae Editionis. Non Hieronymi quidem, sed quae illi attributa vulgo sunt, neque alibi locum commode habent, Scripta recensentur, indicatis subinde veris auctoribus. In antiquis editionibus IV tomum occupant: in Benedictina in V sive ultimum ablegata omnia sunt. Quae asterisco praenotantur partim in illis, partim etiam in Benedictina editione, desiderabantur. EPIST. I. Ad Demetriadem Virginem, 15 Est Pelagii. II. Ad Geruntii filias, 45 Eutropii presbyteri. III. Ad Marcellam, ut adversa toleret, 50 f. Philippi presbyteri. IV. Ad Virginem in exsilium missam, 55 f. ejusdem. V. Ad Amicum aegrotum, 61 S. Maximi Taurinensis. VI. Ad Amicum aegrotum de Viro Perfecto, 75 Ejusdem S. Maximi. VII. Ad Amicum de scientia divinae Legis, 105 f. Fausti Rhegiensis. VIII. De tribus virtutibus Homelia, 116 IX. Ad Paulam et Eustochium de Assumptione B. M. V., 122 X. De Assumptione B. M. V. Sermo, 143 f. Fulberti Carnot. XI. De honorandis Parentibus, 145 XII. De septem Ordinibus Ecclesiae, 148 XIII. Virginitatis laus, 163 XIV. De his, quae Deo in Scripturis sanctis attribuuntur, 176 f. Pauli Pannonii presb. XV. Damasi Symbolum, ibid. XVI. Symboli Explanatio ad Damasum, ibid. f. Gregorii Baetici. XVII. Explanatio Fidei ad Cyrillum, ibid. Pelagii. XVIII. Ad Praesidium de Cereo Paschali, 182 XIX. De vera Circumcisione, 188 f. S. Hieronymi ex parte. XX. Ad Susannam lapsam, 210 f. Tertulliani. ÷ In Evagrium objurgatio, Niceae Episc. Romatiani. ÷ Ad Militem saeculi, ut Christo militet, f. S. Paulini. XXI. Explanatio in psalm. XLI, 210 S. ejusdem Paulini. XXII. Explanatio in psalm. CXVII, 211 XXIII. Ad Dardanum de diversis generibus musicorum, 213 XXIV. De Resurrectione Domini, 215 f. Fausti Rhegiensis. XXV. De Nativitate Domini, 220 Videntur unius ejusdemque auctoris. XXVI. De Epiphania Domini, 221 Videntur unius ejusdemque auctoris. XXVII. De Quadragesima, 223 Videntur unius ejusdemque auctoris. XXVIII. De esu Agni, 224 Videntur unius ejusdemque auctoris. XXIX. De Resurrectione Domini, ibid. Videntur unius ejusdemque auctoris. XXX. Ad Eustochium de Vinculis B. Petri, 226 XXXI. De Observatione Vigiliarum, 232 Nicetii Treviensis episc. XXXII. Ad Pammachium et Oceanum exhortatoria, 239 XXXIII. Ad quemdam, qui in saeculo poenitebat, 242 XXXIV. De diversis generibus Leprarum, 245 XXXV. De duobus Filiis, frugi et luxurioso, 248 XXXVI. Valerius Rufino, ne ducat uxorem, 254 XXXVII. Dialogus Hieronymi et Augustini de origine animarum, 261 XXXVIII. De Corpore et Sanguine Christi, 271 XXXIX. Super Evangelium Matthaei, 276 XL. Ad Tyrasium super morte filiae, 278 f. Fausti Rhegiensis. XLI. Ad Oceanum de ferendis opprobriis, 282 f. ejusdem. XLII. Ad Oceanum de vita Clericorum, 288 XLIII. Ad Damasum de Oblationibus Altaris, 292 XLIV. * Hieronymi ad Damasum de gestis Pontificum, 293 XLV. * Damasi ad Hieronymum de gestis Pontificum, 293 XLVI. Damasus Hieronymo de Psalmorum emendatione, 294 XLVII. Hieronymus Damaso de Psalmorum emendatione, 294 XLVIII. Chromatii et Heliodori ad Hieronymum de Nat. B. M. V., 297 XLIX. Hieronymi ad Chromatium et Heliodorum de Nat. B. M. V., 297 L. Item de Nativitate B. M. V., ibid. LI. Ad Paulam et Eustochium de virtute Psalmorum, 305 LII. Ad Augustinum, alias Anonymi, 306 LIII. Guigonis ad Fratres Barbonenses de Scriptis Hieronymi, 307
 
 
-[0911] {#pl.30.0911}
+[911] {#pl.30.911}
 PARS SECUNDA.--SCRIPTA VARII GENERIS.
 PARS TERTIA.--COMMENTARII IN NOVUM TESTAMENTUM. * Hieronymus de formis Hebraicar. litterar., 307 Catalogus quorumdam Operum Hieronymo attributor., 309 S. Hieronymi ad Monachos, 311 Ejusdem Regula Monachorum: tum et Monacharum, 319 * Canones Poenitentiales secundum Hieronymum, 425 * Martyrologium Hieronymianum, praefixis Epistolis Chromatii et Heliodori ad Hieronymum, et Hieronymi ad eosdem, 435 Liber Comitis, praefixa Epistola ad Constantium, 488 * Expositio Evangeliorum de brevi Proverbio edita, 531 * In Matthaeum, 534 * In Marcum, 560 * In Lucam, 567 * In Joannem, 577 Commentarii in Evangelium secundum Marcum, 589 Praefatio Commentarii in Evangelium secundum Lucam, 643 Commentarii in Epistolam ad Romanos, 645 Sunt Pelagii. Commentarii in Epistolam primam ad Corinthios, 717 Sunt Pelagii. Commentarii in Epistolam secundam ad Corinthios, 771 Sunt Pelagii. Commentarii in Epistolam ad Galatas, 805 Sunt Pelagii. Commentarii in Epistolam ad Ephesios, 823 Sunt Pelagii. Commentarii in Epistolam ad Philippenses, 841 Sunt Pelagii. Commentarii in Epistolam ad Colossenses, 853 Sunt Pelagii. Commentarii in primam Epistolam ad Thessalonicenses, 861 Sunt Pelagii. Commentarii in secundam Epistolam ad Thessalonicenses, 869 Sunt Pelagii. Commentarii in primam Epistolam ad Timotheum, 875 Sunt Pelagii. Commentarii in secundam Epistolam ad Timotheum, 887 Sunt Pelagii. Commentarii in Epistolam ad Titum, 895 Sunt Pelagii. Commentarii in Epistolam ad Philemonem, 899 Sunt Pelagii. Conspectus totius Editionis nostrae in X tomos distributae, et ad Benedictinam et vetustiores Editiones comparatae. Index generalis in omnia Opera S. Hieronymi. Index generalis locorum S. Scripturae, quae in S. Hieronymi Operibus explicantur.
 
 
-[30] {#pl.30.30}
+[30] {#pl.30.30.3}
 Distributio haec est integre Vallarsiana: cum autem Italicus auctor in suam recensionem complendam plura S. Doctori extranea attulerit, et nos alinnde, generalius opus conficientes, cuique sua auctori adjudicare statuerimus: sciat lector ea quibus in hoc conspectu obelos praefiximus consulto omissa deesse, et proprio loco restitutum iri. [EDIT.]

@@ -1,17 +1,17 @@
 ---
-id: pl.040.2067
-sigla: pl.40.on-the-antichrist
+id: pl.040.2067.la
+work: pl.040.2067
 title: "On the Antichrist"
-work: "On the Antichrist"
 creator: "Uncertain author (Adso of Montier-en-Der?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2067.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Antichrist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (Adso of Montier-en-Der?)  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De Antichristo
 DE ANTICHRISTO LIBER UNUS.
@@ -47,5 +46,5 @@ Ante ejus exortum duo prophetae mittentur in mundum, Enoch scilicet et Elias, qu
 Sed quia de principio ejus diximus, quem finem habebit dicamus. Hic itaque Antichristus diaboli filius, totius malitiae artifex pessimus, cum per tres annos et dimidium, sicut praedictum est, magna persecutione totum mundum vexaverit, et omnem populum Dei variis poenis cruciaverit, postquam Eliam et Enoch interfecerit, et caeteros in fide permanentes martyrio coronaverit; ad ultimum veniet ira Dei super illum, sicut beatus Paulus scripsit, dicens 33 : Quem Dominus Jesus Christus interficiet spiritu oris sui (II Thess. II, 8) ; 34 sive Dominus Jesus potentia suae visionis illum, sive archangelus Michael per virtutem Domini nostri Jesu Christi occidet 35 , non per virtutem cujuslibet angeli vel archangeli. Tradunt autem doctores, quod in monte Oliveti occidetur Antichristus, unde Dominus ascendit ad coelos 36 . Debetis autem scire quia postquam fuerit Antichristus occisus, non statim erit dies judicii, nec statim veniet Dominus ad judicium; sed exspectabit Dominus quosdam, sicut ex libro Danielis intelleximus, qui seducti sunt, ut ad poenitentiam revertantur. Postquam vero poenitentiam expleverint 37 ; quantum temporis sit quousque Dominus veniat, nemo est qui sciat, sed in dispositione Dei manet: quia ea hora saeculum judicabit, qua ante saecula judicandum esse praefixit.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Abest, erigere, a Ms. Regio. Alias, renovabit. Ms. Regius, gloriam propriam quaeret, Omnipotentem se nominabit. Adsonis exemplar, gloriam propriam quaerens, et omisso, Deum. Adsonis exemplar, multos habet suae malignitatis ministros. Legitur alias, ordinis sui gloriam impugnat. Adsonis exemplar non habet, authenticis. In eodem codice mox exstat, de tribu scilicet Dan. Ms. Regius, prophetiam. Idem Ms., ambulaverint. Ibid., ut quidam fabulantur. Ms. Regius, generationis suae primordio. In eodem Ms. hic inseritur locus Gregorii, ex lib. 32 Moral., cap. 12. Hic additur in Adsonis Ms., totum malum. Hoc, urbs Gentilium, non habet Ms. Reg. Alias, improperat. In B. omissum erat, et circumcidet se. [M.] Ms. Regius hic addit, et praesides. Adsonis Ms. faciet quoque signa multa, miracula magna et inaudita; faciet ignem mirabiliter de coelo venire, arbores subito florere . . . . . naturas in diversis figuris mutari, aquae cursus et ordinem converti, aera ventis et multimodis commotionibus agitari. Et mox, mortuos etiam in conspectu hominum. Pauca hic omissa repete ex Alcuino. Adsonis Ms. non habet: Haec autem omnia . . . . videbuntur esse vera. Ms. Regius addit, tempore enim suo census et thesauri absconditi revelabuntur. Apud Rabanum additur, manebit in toto mundo et dimidium. Ms. Regius omittit etiam, in toto. Adsonis Ms., manebit in toto mundo et dimidio. Mss., demonstrat dicens, Nisi venerit, etc. In Ms. Regio, incipiet; et mox, erit . . . habebit . . . subjacebunt . . . servient. Addit Ms. Regius, non per naturam, sed per imitationem. Cum Regio Ms. consentit Adsonis codex qui mox habet, adimplebit diaboli voluntatem, quia plenitudo diabolicae potestatis et totius maligni corporaliter habitabit in illo. Aliam repete ex Alcuino explicationem. Adsonis Ms., super omnes deos Gentium, Herculem videlicet, Apollinem, Jovem, Mercurium, quos Pagani deos esse aestimabant, super omnes istos deos extolletur Antichristus. Adsonis Ms., omnes Christianos faciens martyres. Al. Rabanus: Sed ne subito et improvise Antichristus veniat, et totum simul humanum genus suo errore decipiat et perdat; ante ejus exortum, etc. Consentit cum Rabano Adsonis codex, nisi quod habet, ante ejus exordium. Mss., contra impetum Antichristi. Ita codex Adsonis, qui paulo post habet, tribus annis et dimidio. Haec a verbo, docentes, usque ad verbum, reddent, absunt a Ms. Reg. et Alcuino. Adsonis Ms., reliqui salvi fient; et paulo post, mox incipiet excandescere Antichristi persecutio. Adsonis Ms., bestia quae ascendet de abysso, faciet adversus eos bellum, et vincet eos et occidet illos. Adsonis Ms. veniet judicium Dei super eum, sicut beatus Paulus apostolus scribit, dicens. Quae sequuntur, ex Rabano supplemus. Adsonis Ms.: Sive Dominus Jesus interfecerit illum potentia virtutis suae, sive archangelus Michael interfecerit illum; per virtutem Domini nostri Jesu Christi occidetur, non per, etc. Adsonis Ms., occidetur in papilione et in folio suo, in illo loco contra quem ascendit Dominus ad coelum. Adsonis Ms., sed sicut in libro Danielis intelligimus, quadraginta dies Dominus concedet electis ut agant poenitentiam propterea quod seducti sunt ab Antichristo. Postea vero quam hanc poenitentiam expleverint.

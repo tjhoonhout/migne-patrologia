@@ -1,17 +1,17 @@
 ---
-id: pl.127.5263
-sigla: pl.127.register
+id: pl.127.5263.la
+work: pl.127.5263
 title: "Register"
-work: "Register"
 creator: "Gregory of Catino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5263.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Register
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Gregory of Catino  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Regestum
 REGESTUM GREGORII CATINENSIS SIVE Chronicon, a Gregorio Catinensi, monacho ejusdem sacri coenobii Farfensis, collectum ex diplomatibus pontificum Romanorum, imperatorum, regum Lungobardorum, ducum, comitum aliisque publicis tabulis, ibi asservatis ex anno Christi 661 ad annum 1098, in quo apparet series pontificum Romanorum, imperatorum, regum, ducum, etc., necnon ejusdem coenobii abbatum, per singulos annos aerae Christi distinctum, cum notis indictionum. (Ex codice archivi Farfensis, scripto circa fin. saec. XI.)

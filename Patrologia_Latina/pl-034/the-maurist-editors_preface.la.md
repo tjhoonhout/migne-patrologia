@@ -1,25 +1,24 @@
 ---
-id: pl.034.6978
-sigla: pl.34.preface
+id: pl.034.6978.la
+work: pl.034.6978
 title: "Preface"
-work: "Preface"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 34"
-columns: "34–0013"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 34"
+columns: "34–13"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6978.xml)"
 status: current
-anchors: "sigla.reference — {#pl.34.colN}"
+anchors: "migne-column — {#pl.34.colN}"
 ---
 
 # Preface
 
 **Author**: The Maurist Editors  
 **Series**: PL 34  
-**Columns**: 34–0013  
-
+**Columns**: 34–13  
 [34] {#pl.34.34}
 Praefatio
 IN TERTIUM TOMUM Praefatio.
@@ -30,12 +29,12 @@ Has autem sancti Doctoris in exponendis Scripturis dotes ita suspexere non modo 
 Ad eam vero sacrorum Librorum intelligentiam pervenerat Vir sanctissimus imprimis vitae integritate ac puritate. Unde Paulinus ad ipsum: Lucere non dubito sanctae animae tuae, quae de interioris oculi puritate meruit illuminationem Spiritus sancti, per quem scrutari et inspicere possit alta Dei. (Epist. inter Aug. 121, n. 18) . Deinde quae ipsius erat in sacram Scripturam religio et reverentia, tantum ejus animo venerationis incusserat, ut perpetuo miraretur profunditatem eloquiorum divinorum, et ipsi horror esset intendere in eam (Confess. lib. 12, c. 14) . Unde, quemadmodum temerarius Scripturarum scrutator opprimitur a gloria (Prov. XXV, 27) ; sic e contrario ejus splendore ipse religiosus admirator totus illustrabatur. His accessit fervens et indefessum Augustini in easdem Scripturas studium, adeo ut totus inardesceret meditari in lege Dei, nolletque in aliud horas diffluere, quas a vitae necessitatibus liberas inveniebat (Confess. lib. 2, c. 2) . Ideo cum ad extremam vitae periodum pervenisset, successorem sibi substitui curavit, quo pastoralibus curis expeditus, totus in eam meditationem intenderet animum (Epist. 213, n. 4) ; quasi non aliam, universae Ecclesiae magis utilem necessariamque operam navare posset.
 
 
-[0011] {#pl.34.0011}
+[11] {#pl.34.11}
 Sed huic intelligentiae cumulum imposuisse videntur ejus charitas et modestia. Modestia quippe modo imperitiam atque inscitiam suam profitetur, modo expositiones suas timide pro conjecturis proponit: tum alios ad meliores inveniendas hortatur; et si quid ipse profecerit, non suae ipsius industriae, sed aliorum meritis et orationibus ascribit. Denique charitas efficit, ut in varias sese formas componat, et ad res minutissimas demittat, qualis est numerorum expositio, ut saeculi sui genio ac studiis sese accommodet. Quae res tantum abest ut minorem de ejus commentariis opinionem generare, quin ex adverso majorem eis gratiam conciliare debeat; quo magis accedit ad illam sapientiae divinae formam, quae rudium et imperitorum hominum causa quodammodo puerascere non erubuit. Non ergo audiendi sunt quidam minus religiosi censores, qui in sacris Libris nonnisi grammaticalia fere elementa pensitantes, in sanctissimo Doctore carpere ausi sunt humilem interpretandi modum, qui ad regulas artis divinae totus compositus est, non ad humanae illius, quam isti tam studiose consectantur, humanae eloquentiae pompam.
 Neque quemquam offendere debent allegoriae, quibus aliquando Vir sanctus usus est in explanando praecipue Veteri Testamento. Hac enim religione in ejusmodi rebus agere solebat, ut illum caeteris expositorem praeferret, qui omnia quae dicta sunt, secundum litteram acciperet, dummodo posset evitare blasphemias (De Genesi contra Manich. lib. 2, c. 2) ; id est indignum Deo sensum. Sin minus, ad allegoricum sensum confugiendum esse docebat exemplo Apostolorum, qui eo sensu non semel usi sunt. Et certe quoniam Scriptura vetus rationem habet historiae, prophetiae atque legis; pro triplici ista ratione triplex sensus a sacris interpretibus merito usurpatus est; litteralis qui historiae, allegoricus qui prophetiae, moralis qui legi respondet. Itaque, etsi sensus ille mysticus ad finienda et stabilienda Ecclesiae dogmata solus non sufficiat, nisi in sacris Litteris contineatur; utilissimus tamen est, ubi promovendae legis perfectioni inservit, scilicet charitati; et ubi ducit ad Christum, qui finis est legis ac charitatis Duplicem hunc scopum, ceu duplicem regulam, sibi proponit Augustinus in commentariis suis: unde fit ut nihil spirare videantur, nisi Christum; nihil inspirare, nisi charitatem. Accedit quod prudenter admodum hunc sensum inducit, eumque plurimum elicit ex litterali; nec ad eum facilius confugit, etiam in illis libris quos edidit adversus Manichaeos (praeterquam in primo suo super Genesim opere), tametsi opportuna ejus scopo haec ratio videretur ad explicanda quaedam veterum Patrum facta, quibus haeretici illi abutebantur. Sicubi vero Doctor sapientissimus unicum profert allegoricum sensum; id facit vel quia litteralem sibi obscurum ignetumve confitetur; vel quia litteralis ipse per sese ita dilucidus est, ut explicatione non egeat; vel denique quod aliis in locis eum exposuerit. Hoc enim pertinet ad prudentiam catholici Doctoris, ut non quavis occasione litteralem, ne vilescat, inculcet; sed aliquando praeferat mysticum ac spiritualem, ubi auditorum studia et affectus id postulare videbuntur; imo etiam ipsa res, cum sensus allegoricus litteralis gerit vicem.
 Hic fortasse occurrendum esset censurae quorumdam hominum levis auctoritatis, qui verbis inverecundis Augustino exprobrare ausi sunt imperitiam linguarum, ex quarum ignoratione lapsus sit aliquando, ut mollius reddamus cujusdam neoterici dictum, quod atroci et impudenti vocabulo expressit. Sed ejusmodi convicia in auctorem ipsum recidunt, constatque apud aequos rerum aestimateres, Augustinum ad intelligentiam Novi Testamenti subsidio graecae linguae, ad quam omnes latinae editiones conditae sunt, satis instructum fuisse, ut probant variae Lectiones ex graecis fontibus deductae, quas Vir sanctus in locis dubiis aut mendosis adhibuit. Fatetur quidem in Confessionibus suis Vir modestissimus se, cum puerulus latinas litteras adamaret, graecas odisse (Confess. lib. 1, c. 13) ; sed jam episcopus, jam senex, ait Erasmus, ad puero sibi fastiditas graecas litteras reversus est. Qua in re egregium dedit specimen suae in sacras Scripturas sedulitatis et reverentiae, qui jam senex tot negotiis distractus, ad elementa graeca descendere non gravatus est, ut ad sacrarum Litterarum intelligendum textum esset instructior.
 Quod attinet ad Vetus Testamentum, in eo exponendo Vir sanctus prae oculis habuit versionem Septuaginta interpretum, quae sola tunc in auctoritate erat jam inde ab Apostolorum temporibus: sed eam ita secutus est, ut in nullum inductus sit grave erratum; tametsi uberiores fortasse et locupletiores fuissent ipsius commentarii, si in hebraicas litteras penetrasset. Porro graecus contextus Septuaginta ab eo receptus, ille ipse est quem recensuit Nobilius; cujus pleraeque variantes ex Augustino lectiones oriuntur ex editionum vitiis, quae subsidio veteram librorum in hac editione sustulimus. Eam autem interpretationem credimus illam esse, quam ipso Usitatem appellat (De Consensu Evang. lib. 2, c. 66) , Hieronymus Veterem et Vulgatam (Lib. de Optimo genere interpret. et in Eccle. I, 7, ssq.) , eamdem fortasse quam caeteris praefert Augustinus, nempe Italam, ab ipso laudatam in libro secundo de Doctrina Christiana, capite decimo quinto, tanquam verborum tenaciorem cum perspicuitate sententiae: si tamen Italica haec aliud complectebatur quam Novum Testamentum; quod ex Augustini verbis non penitus exploratum est. Caeterum in libris Locutionum et Quaestionum in Heptateuchum, quos composuit jam senex, versionem ex hebraeis fontibus proxime derivatam consulere solet, vulgari nostrae convenientem; forsan quae auctore Hieronymo prodierat, quam versione Septuaginta tandem accuratiorem agnoscit in libro quarto de Doctrina Christiana (Cap. 7, n. 13) , scripto per id tempus, quo retractandis opusculis suis incumbebat. Paulo post, id est, sub finem vitae suae, hanc versionem adhibuit in condendo Speculo, quod ex Scripturae centonibus ad usum vulgi tum meditabatur: sicque factum est ut haec in manus populi ab Augustino tradita, evaserit vulgaris ac receptissima, versione Septuaginta interim quamdam retinente auctoritatem etiam in Ecclesia Romana, ut sancti Gregorii ad Leandrum Hispalensem super Jobi expositionem epistola contestatur.
 
 
-[0013] {#pl.34.0013}
+[13] {#pl.34.13}
 Denique si nostram in recensendis istis Augustini libris operam commemorare juvat; summa cum ubique cura et fide, tum maxime ubi in sacro textu mutandum aliquid vel tantillum fuit, agendum esse duximus. Quapropter cum in nonnullis Scripturae testimoniis varietatem apud Augustinum nostrum deprehendet lector, atque unam eamdemque sententiam non constanter a nobis in integrum ubique, sed certis quibusdam in locis restitutam; id minime tribuet negligentiae aut temeritati, sed religioni et sincerae fidei nostrae. Nam ea in re secuti sumus veterum codicum fidem, sicubi quid vel castigandum erat, vel retinendum: ne si pro arbitrio unam eamdemque sententiam, quam aliquando corrigendam esse docebant melioris notae codices, in aliis locis divers in absque suffragio codicum similiter emendaremus; excideret non levis, qui ex variis Augustini scriptis percipitur fructus, nempe ut ex variantibus ejus lectionibus argumenta deducantur tum ad restituendam Bibliorum quae modo in Ecclesia leguntur integritatem, tum ad eorum auctoritatem stabiliendam.

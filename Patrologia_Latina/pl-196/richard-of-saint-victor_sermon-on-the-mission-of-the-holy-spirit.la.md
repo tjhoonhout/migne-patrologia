@@ -1,17 +1,17 @@
 ---
-id: pl.196.7989
-sigla: pl.196.sermon-on-the-mission-of-the-holy-spirit
+id: pl.196.7989.la
+work: pl.196.7989
 title: "Sermon on the Mission of the Holy Spirit"
-work: "Sermon on the Mission of the Holy Spirit"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1028D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7989.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Sermon on the Mission of the Holy Spirit
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1028D  
-
 [196] {#pl.196.196}
 Sermo de missione Spiritus Sancti
 DE MISSIONE SPIRITUS SANCTI SERMO.

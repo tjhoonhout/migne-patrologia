@@ -1,17 +1,17 @@
 ---
-id: pl.154.4501
-sigla: pl.154.jerusalemite
+id: pl.154.4501.la
+work: pl.154.4501
 title: "Jerusalemite"
-work: "Jerusalemite"
 creator: "Ekkehard of Aura"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4501.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # Jerusalemite
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Ekkehard of Aura  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Hierosolimita
 HIEROSOLIMITA. IN CHRISTI NOMINE INCIPIT LIBELLUS QUI DICITUR HIEROSOLIMITA Oppressione, liberatione ac restauratione sanctae Hierosolimitanae Aecclesiae.
@@ -48,5 +47,5 @@ Non multo post cum jam post absconsam parumper faciem suam Dominus respexisset S
 EXPLICIT 13 .
 
 
-[154] {#pl.154.154}
+[154] {#pl.154.154.2}
 Iherosolita corr. Iherosolimita H1. Hierosolitane H1. D. hanc narrationem his incipit quae in chronico a. 1096. leguntur. Welfo--Franciam ducti sunt, postea vero cum chronico a. 1099. pergit: Hic de militiae etc. Erkembertum abbatem Corbeiensem alloquitur. excitati--replicemus desunt hoc loco D., sed pleraque --ducti sunt jam supraleguntur. (cf. n. i.) Haec desunt II., leguntur h. l. in D. rutgeri D1. chunradi D1. V supra Chron. a. 1099. ut p. desunt H. Haec desunt H. deest D. deest. E1. 2.

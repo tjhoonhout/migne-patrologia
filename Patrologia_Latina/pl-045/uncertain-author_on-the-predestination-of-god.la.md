@@ -1,17 +1,17 @@
 ---
-id: pl.045.1014
-sigla: pl.45.on-the-predestination-of-god
+id: pl.045.1014.la
+work: pl.045.1014
 title: "On the Predestination of God"
-work: "On the Predestination of God"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45–1680"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1014.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # On the Predestination of God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Uncertain author  
 **Series**: PL 45  
 **Columns**: 45–1680  
-
 [45] {#pl.45.45}
 De praedestinatione Dei
 DE PRAEDESTINATIONE DEI, LIBELLUS IGNOTI AUCTORIS.

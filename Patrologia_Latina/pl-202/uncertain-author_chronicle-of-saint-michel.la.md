@@ -1,17 +1,17 @@
 ---
-id: pl.202.895
-sigla: pl.202.chronicle-of-saint-michel
+id: pl.202.895.la
+work: pl.202.895
 title: "Chronicle of Saint-Michel"
-work: "Chronicle of Saint-Michel"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/895.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Chronicle of Saint-Michel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Uncertain author  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Chronicon S. Michaelis
 CHRONICON S. MICHAELIS IN PERICULO MARIS. In qua multa ad Minorem Britanniam et Andegavensem provinciam spectantia (LABBE, Nova Bibliotheca librorum mss., t. I, 347.)
@@ -97,5 +96,5 @@ Anno ab Incarnatione Domini 506 1 , facta est revelatio B. Michaelis in Monte Ga
 1154. Mense Maio, VI Kal. Junii, feria quinta infra octavas Pentecostes, electus est Robertus de Torinneio, prior claustralis Becci, ad regimen ecclesiae S. Michaelis ab omni conventu. Eodem anno obiit Stephanus rex Anglorum. Successit ei Henricus II, dux Normannorum.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 Arbitror legendum esse annum 494, aut aliquem ex proximis.

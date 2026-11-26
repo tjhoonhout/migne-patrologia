@@ -1,17 +1,17 @@
 ---
-id: pl.021.7413
-sigla: pl.21.letter-to-saint-augustine
+id: pl.021.7413.la
+work: pl.021.7413
 title: "Letter to Saint Augustine"
-work: "Letter to Saint Augustine"
 creator: "Pelagius haeresiarcha"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7413.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Letter to Saint Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Pelagius haeresiarcha  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Epistola ad Sanctum Augustinum
 EPISTOLA AD SANCTUM AUGUSTINUM, POST ADVENTUM PELAGII IN PALAESTINAM SCRIPTA.

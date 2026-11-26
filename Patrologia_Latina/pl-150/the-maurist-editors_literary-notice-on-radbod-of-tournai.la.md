@@ -1,17 +1,17 @@
 ---
-id: pl.150.6968
-sigla: pl.150.literary-notice-on-radbod-of-tournai
+id: pl.150.6968.la
+work: pl.150.6968
 title: "Literary notice on Radbod of Tournai"
-work: "Literary notice on Radbod of Tournai"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6968.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Literary notice on Radbod of Tournai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia litteraria
 NOTITIA LITTERARIA.( Histoire littéraire de la France, tom VIII, pag. 457.)
@@ -62,5 +61,5 @@ Il fit aussi un Office, ou partie d' Office, pour sainte Godeberte, que l' on ch
 5o Enfin, on a de notre prélat une lettre écrite à Lambert, nouvel évêque d' Arras. Elle fait la vingt-troisième entre celles de ce dernier et les autres qui lui sont adressées (BAL. Mis. t. II) . L' auteur lui expose les vexations que souffrait l' abbaye de Saint-Amand de la part d' un seigneur de son diocèse nommé Anselme, et le prie, par de pressants motifs, d' y remédier, même par la voie d' excommunication. Il lui demande en même temps la permission de la prononcer lui-même de son côté contre le coupable, s' il ne venait à résipiscence. Il est aisé de juger de l' extrémité du mal par la violence du remède.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Il y a lieu de soupçonner que Sanderus a écrit ici le mot de conception pour quelque autre, car cette fête n' a été établie dans l' Eglise que fort longtemps après l' évêque Radbod.

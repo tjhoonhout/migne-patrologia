@@ -1,17 +1,17 @@
 ---
-id: pl.114.8767
-sigla: pl.114.on-the-individual-festivals-of-the-year
+id: pl.114.8767.la
+work: pl.114.8767
 title: "On the Individual Festivals of the Year"
-work: "On the Individual Festivals of the Year"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8767.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # On the Individual Festivals of the Year
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 De singulis festivitatibus anni
 DE SINGULIS FESTIVITATIBUS ANNI.
@@ -119,5 +118,5 @@ In natale sancti Martini episcopi.
 Iste Dei sanctus doctor venerabilis orbi Vitae exempla dedit, adjuvat et precibus. Haec quicunque legas, veniam deposcere Strabo Sis memor, et cunctos hos voca in auxilium.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Nunc, Hanck, not. ms.

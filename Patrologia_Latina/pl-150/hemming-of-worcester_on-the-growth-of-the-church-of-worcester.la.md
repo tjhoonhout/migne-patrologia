@@ -1,17 +1,17 @@
 ---
-id: pl.150.5496
-sigla: pl.150.on-the-growth-of-the-church-of-worcester
+id: pl.150.5496.la
+work: pl.150.5496
 title: "On the Growth of the Church of Worcester"
-work: "On the Growth of the Church of Worcester"
 creator: "Hemming of Worcester"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5496.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # On the Growth of the Church of Worcester
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Hemming of Worcester  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 De ecclesiae Wigorniensis incrementis
 HEMMINGI LIBER DE ECCLESIAE WIGORNIENSIS INCREMENTIS.( Monasticon Anglic. I, 134.)

@@ -1,25 +1,24 @@
 ---
-id: pl.008.2589
-sigla: pl.8.historical-notice-on-pope-saint-julius-i
+id: pl.008.2589.la
+work: pl.008.2589
 title: "Historical notice on Pope Saint Julius I"
-work: "Historical notice on Pope Saint Julius I"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
-columns: "8–0858B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 8"
+columns: "8–858B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2589.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Historical notice on Pope Saint Julius I
 
 **Author**: Various authors  
 **Series**: PL 8  
-**Columns**: 8–0858B  
-
+**Columns**: 8–858B  
 [8] {#pl.8.8}
 Notitia historica
 NOTITIA HISTORICA, CRITICA ET LITTERARIA IN SANCTUM JULIUM PAPAM.
@@ -28,23 +27,23 @@ NOTITIA HISTORICA, CRITICA ET LITTERARIA IN SANCTUM JULIUM PAPAM.
 § I.--DE VITA JULII PAPAE I. Ex libro pontificali Damasi papae.
 
 
-[0857B] {#pl.8.0857b}
+[857B] {#pl.8.857b}
 Julius 1 , natione Romanus, ex patre rustico, sedit annos quindecim, menses duos, dies 18 2 . Fuit autem temporibus Constantii haeretici, filii Constantini, a consulatu Feliciani et Maximini. Hic post multas tribulationes in exilio fuit mensibus decem 3 , et post Constantii mortem, cum gloria reversus ad sedem beati Petri apostoli, fecit basilicas duas, unam juxta forum, et aliam via Flamina; et coemeteria tria, unum via Flaminia, aliud via Aurelia, et aliud via Portuensi. Hic constitutum fecit, ut nullus clericus causam quamlibet in publico ageret, nisi in ecclesia, et ut notitia quae omnibus fidem facit, per notarios colligeretur, et ut omnium monimentorum in ecclesia confectio per primicerium notariorum celebraretur, sive quod cautiones, vel instrumenta, vel donationes, vel commutationes, vel traditiones, aut testamenta, vel colligationes, aut manumissiones clericorum in ecclesia per scrinium (scrutinium) sanctum celebrentur. Hic fecit ordinationes tres in urbe Roma per mensem decembrem, presbyteros octodecim, diaconos tres, episcopos per diversa loca novem. Qui etiam sepultus est via Aurelia in coemeterio Calepodii, pridie Idus Aprilis (Augusti). Et cessavit episcopatus dies viginti quinque.
 
 ### II.--QUANDO ET QUAMDIU SEDERIT.( Ex D. Coustant. )
 
 
-[0859A] {#pl.8.0859a}
+[859A] {#pl.8.859a}
 § II.--QUANDO ET QUAMDIU SEDERIT.( Ex D. Coustant. )
 
 
-[0859B] {#pl.8.0859b}
+[859B] {#pl.8.859b}
 In veteri codice Corbeiensi sedisse dicitur annos 25, menses 2, dies 8, in libro autem pontificali, annos 25, menses 2, dies 6. Ex quo libro corrigendum videtur quod in Bucheriano catalogo legimus, Julius annos 25, mensem 1, dies 11, maxime cum hanc correctionem postulent ista quae in eodem catalogo subsequuntur: Fuit a temporibus Constantini (qui quarto post ordinationem illius mense obiit), a consulatu Feliciani et Tiliani ex die 8 idus februarii in diem pridie idus aprilis Constantio V, et Constantio Caesare consulibus. Quippe a die 8 idus februarii in diem pridie idus aprilis, non unus mensis ac dies 11, sed menses 2, ac dies 6 interjiciuntur. Unde conficitur Julium anno 337, februarii die sexta, quae Dominica erat, fuisse ordinatum, atque anno 352, die duodecima Aprilis, qua et colitur, ad superos migrasse.
 
 ### III.--DE EPISTOLIS, QUAE AD JULIUM PAPAM ATTINENT.( Ex D. Coustant. )
 
 
-[0859C] {#pl.8.0859c}
+[859C] {#pl.8.859c}
 § III.--DE EPISTOLIS, QUAE AD JULIUM PAPAM ATTINENT.( Ex D. Coustant. )
 
 ### I.
@@ -52,56 +51,56 @@ I.
 1. Eusebianorum litterae ad Julium. --Anno 339 contigisse jam observavimus, ut Eusebiani Pistum Alexandriae episcopum constituerent. Quo facto, Macarium presbyterum, necnon Martyrium et Hesychium diaconos, cum litteris ad Julium papam destinare non distulerunt. Eusebio uni, qui se Beryto Nicomediam, et inde Constantinopolim contra legem ac regulam, ut loquitur Alexandrina synodus, transtulerat, litteras illas Athanasius apolog. cont. Arian. n. 1, adscribit Ε ὐσεβίον γράψαντος. Qua in re cum eo consentiunt Socrates, lib. II, cap. I, ac Sozomenus, lib. III, c. 7. Ipsi etiam suffragari videtur Julius epist. 1, n. 4, ubi Macarium cum Martyrio ab Eusebio ((παρὰ Ε ὐσεβίου)) missum scribit. Idem tamen Julius, ibid., n. 8, immo etiam Athanasius tum apolog. cont. Arian. n. 20, tum epist. ad Solit. num. 9, necnon Theodoretus, lib. II, cap. 4, de illis sic loquuntur, ut quae non ab Eusebio uno, sed etiam a sociis ipsius conscriptae fuerint. Ideo igitur Eusebio, quia partium dux et antesignanus erat, interdum sociis non memoratis, tribuuntur, licet eas ille non sine factionis suae sociis miserit. Sardicensis synodus apud Hilarium fragm. II, n. 2, Julio Romano pontifici olim missas esse memorat litteras scribentibus Eusebio, Mario, Theodoro, Theognito, Ursacio et Valente, quibus apud Theodoretum lib. II, cap. 8, Menophantus et Stephanus adjiciuntur.
 
 
-[0860A] {#pl.8.0860a}
+[860A] {#pl.8.860a}
 2. Quid iis contineretur. --Scriptae erant illae litterae, uti Sardicensis synodus apud Hilarium frag. II, n. 2, testatur, adversus Athanasium et Marcellum, necnon secundum ejusdem synodi epistolam, qualis ab Athanasio apolog. cont. Ar. num. 49, ac Theodoreto, lib. II, c. 8, exhibetur, adversus Asclepam Gazae episcopum. Iisdem litteris, uti Athanasius loco mox citato n. 49, habet, rogabant Eusebiani, ut synodus cogeretur, et ipse Julius, si vellet, judex foret. Quod quidem Sozomenus, lib. III, c. 7, ita enuntiat: Eusebius scripsit ad Julium, ut ipse judex esset eorum quae contra Athanasium decreta erant Tyri. Ubi certe in exprimendis Athanasii verbis desideratur scriptoris hujus fides. Si tamen Julii verbis epist. 1, n. 2, haereamus, non Eusebius, non Eusebiani ipsi, sed eorum legati Martyrius et Hesychius synodum a Julio cogi petierunt. Hoc igitur illi non per seipsos, sed tantum per legatos suos postularunt. Sane mox laudatus Julii locus exigere videbatur, ut istud, si litteris suis rogassent ipsi, ab hoc pontifice non taceretur. At facilius largiemur Eusebianos praedictis litteris in id maxime incubuisse, ut Pisto a se recens ordinato communicatorias a Julio litteras obtinerent.
 
 
-[0860B] {#pl.8.0860b}
+[860B] {#pl.8.860b}
 3. Instrumenta a legatis allata. --Praeterea inquisitionum monimenta, quae in Mareote adversus Athanasium adornata fuerant, a Martyrio et Hesychio allata fuisse Julius epist. 1, n. 10, memorat. Unde et alia gestorum similium documenta iisdem simul credita suspicamur.
 
 ### II.
 
 
-[0860C] {#pl.8.0860c}
+[860C] {#pl.8.860c}
 II.
 4. Aegyptiorum ad Julium litterae. --Anno 340, non longe postquam Eusebianorum legati Romam advenissent, eodem accesserunt et Athanasii presbyteri. Nec ullus dubitaverit, quin et ipsi secum in praesulis sui gratiam litteras attulerint. Saltem Alexandrinae synodi ex Aegypto, Thebaide, Libya et Pentapoli novissime congregatae epistolam, quae Athanasio teste apolog. cont. Arian. num. 20, ad omnes episcopos et ad Julium episcopum Romanum inscripta erat, Julio per hos presbyteros redditam esse prope est indubitatum. Et hanc quidem epistolam notare videtur Julius, epist. 1, n. 9 et 11, ubi a se acceptas esse memorat omnium episcoporum Aegypti et aliarum provinciarum pro Athanasio litteras. Neque de litteris aliis Hilarium fragm. 4, n. 2, loqui existimamus ubi ait: « Quales litterae ex Aegypto omni atque Alexandria ad Julium pridem de reddenda exsulanti Athanasio communione, tales nunc ad Liberium . . . datae sunt de tuenda. » Ipse Liberius epist. 4, n. 2, octoginta episcoporum Aegyptiorum litteras in Athanasii gratiam sibi scriptas memorat. Unde sequitur, ut si eis similes omnino fuerint quae ad Julium antea missae fuerant, hae pariter ab octoginta episcopis conscriptae sint. Certe non a pauciori episcoporum numero scriptae intelliguntur, quas ab omnibus Aegypti episcopis sibi missas Julius narrat. Ut ut est, certum est Aegypti aliarumque provinciarum episcopos ad Julium pro Athanasio scripsisse, ac Julio epistolam eorum ante fuisse traditam, quam Eusebianos aliosve Orientales ad synodum vocaret. Sed cum valde probabile sit, epistolam illam non aliam esse ac epistola Alexandrinae synodi, quam Athanasius Apologiae suae contra Arianos initio totam inseruit, nihil est cur aliam quaeramus. Quamvis autem, Athanasio teste, nominatim Julio inscripta sit; quia tamen nihil, quod huic pontifici peculiare sit, habet, eam hic referre supersedemus.
 
 ### III.
 
 
-[0861A] {#pl.8.0861a}
+[861A] {#pl.8.861a}
 III.
 5. Julii ad Athanasium atque Eusebianos litterae. --Martyrius et Hesychius ab Eusebio et sociis ad Julium missi, cum Athanasii presbyteris obsistere non valuissent, a Julio postularunt, ut indiceretur synodus, ac litterae ad Athanasium Alexandriam, necnon ad Eusebianos mitterentur, ut justum coram omnibus judicium posset proferri. His legatorum postulatis annuens Julius, ad Athanasium simul et ad Eusebianos circa anni 340 exitum litteras misit, quibus, ut loquitur Athanasius epist. ad Solitar. num. 9, indicavit quo vellemus loco cogendam esse synodum, ut accusationes illi suas veras comprobarent, sibi vero illatas cum fiducia depellerent. Ipse Julius quas tunc ad Athanasium litteras scripsit, epist. 1, num. 13, notat his verbis: « Non enim (Athanasius) suo motu, sed accersitus ac litteris nostris acceptis huc accessit, quemadmodum et vobis litteris nostris indicavimus. » Cum autem Athanasius anno 341, paulo post festum Paschae, quod in 19 Aprilis diem incidebat, Alexandria Romam contendere coeperit, inde sequitur ut hae Julii litterae saltem ejusdem anni mensi Aprili redditae illi fuerint. Neque ambigendum, quin eodem tempore similes acceperint et Eusebiani. Immo Theodoretus, lib. II hist. eccl., cap. 4, istud diserte docet, ubi ait: Julius ecclesiasticam legem secutus, et ipsos Eusebianos Romam venire jussit, et Athanasium ad causam dicendam evocavit. Et Athanasius quidem citationi obtemperans statim iter arripuit. » A quibusnam perlatae sint illae litterae, nemo indicavit: conjectura tamen est, Julii ad Eusebium ac socios litteras Martyrio et Hesychio eorum legatis in Orientem redeuntibus, necnon eas quae ad Athanasium aliosve Catholicos attinebant, ipsius Athanasii presbyteris fuisse traditas.
 
 ### IV.
 
 
-[0861D] {#pl.8.0861d}
+[861D] {#pl.8.861d}
 IV.
 6. Aliae Julii ad eosdem Eusebianos litterae et legatio. --Cum igitur Athanasius Romam evocatus advenisset, nec Eusebii nomine quisquam compareret, novas eidem Eusebio ac sociis litteras Julius per Elpidium ac Philoxenum presbyteros suos misit. Hae quidem cum prioribus confundi vulgo solent: sed utrasque Athanasius, si non fallimur, in epistola ad Solitarios aperte distinguit. Nam, num. 9, habet: « Romanus episcopus Julius litteris suis indicavit, quo vellemus loco synodum cogendam esse. » Tum, num. 10, Gregorii in Alexandrinam sedem intrusi adventum atque impia facinora enarrat. Ac demum, num. 11, narrationem sic prosequitur: « Athanasius porro, his nondum actis, ad primum rei auditum Romam navigavit, quod haereticorum furorem probe perspectum haberet: ut etiam, prout statutum fuerat, synodus ibi celebraretur. Julius autem presbyteros Elpidium et Philoxenum cum litteris misit, tempusque illis praestituit, ut intra illud Romam se conferrent, aut scirent se in omnibus suspectos haberi. » Unde manifestum est Elpidii et Philoxeni ad Orientales legationem Athanasii in urbem adventu esse posteriorem; adeoque litteras, quas legati illi secum deferebant, ab iis distinguendas esse, quibus antea cum Athanasius, tum Eusebiani simul ad synodum fuerant vocati. Inde quoque colligere est, Julium prioribus litteris nec tempus, nec locum, quo synodus haberetur, praestituisse, sed quo convenire ipsis placeret, liberum permisisse; utrumque vero posterioribus ab eo fuisse definitum. Nisi forte dicamus, quod minus veri videtur simile, Julium postquam Eusebianorum legati ad Athanasium simul et ad Orientales scribi petiissent, primum Athanasio scripsisse soli, locum quo congregari synodum vellet, ipsius arbitrio permisisse, et postquam ille Romam advenisset, cum eo synodi locum ac tempus praefiniisse, idque missa in Orientem legatione, iis qui sibi prius adversus Athanasium scripserant, litteris significasse. Istud certum, Elpidium ac Philoxenum circa mensem junium anni 341, in Orientem profectos, Julii secum detulisse litteras, quibus is praesul Athanasium scriptis ipsius acceptis Romam venisse indicabat; eosque praestituto die ad synodum ibi habendam vocans, huic si deessent, in omnibus, de quibus accusarant Athanasium, suspectos fore denuntiabat.
 
 ### V.
 
 
-[0862C] {#pl.8.0862c}
+[862C] {#pl.8.862c}
 V.
 7. Orientalium ad Julium litterae querelarum ac minarum plenae. --Eusebius ac socii, cum Julii presbyteros Elpidium et Philoxenum ultra condictum diem, quo Romae synodus habenda erat, hoc est usque ad mensem januarium anni 342 detinuissent, Antiochia, ubi in annum cum aliis nonnullis convenerant, vicissim ad Julium scripserunt epistolam, eamque praedictis ipsius presbyteris perferendam tradiderunt. Hanc Sozomenus in Sabini episcopi Macedoniani collectione vidisse merito videatur. Quare licet praevio in primam Julii epistolam Monito non pauca ab ipsomet Julio memorata jam ex ea legerimus, etiam hic quae de eadem praedictus scriptor, lib. III, c. 8, summatim expressit, exhibere non abs re fuerit. Primo quidem notat epistolam illam « exquisita verborum elegantia et oratorio more fuisse compositam, plenam tamen cavillationis, nec expertem gravissimarum minarum. » Tum de illa haec subdit. « Fatebantur Romanorum quidem Ecclesiam apud omnes magnificam esse, quippe quae jam inde ab initio Apostolorum sedes(φροντιστήριον) et pietatis magistra ac metropolis exstiterit, licet fidei doctores ad eam ex Oriente advenissent. Non tamen aequum censebant idcirco se inferiore loco haberi, quod magnitudine Ecclesiae et multitudine superarentur: quippe qui virtute et animi proposito superiores essent. Deinde criminis loco objicientes Julio, quod cum Athanasio communicasset, indignabantur perinde ac si ipsorum synodus (Tyri scil. habita) contumelia affecta esset et sententia abrogata: idque facinus velut injustum et ecclesiasticis legibus absonum reprehendebant. His de rebus ita conquesti, pacem quidem et communionem Julio polliciti sunt, si dispositionem eorum qui ab ipsis fuerant expulsi, et ordinationem illorum qui priorum in locum substituti fuerant, admittere voluisset: sin autem decretis ipsorum resisteret, contraria denuntiabant. Nam et episcopos Orientis neutiquam contradixisse affirmabant tum, cum Novatianus Ecclesia Romana ejectus est. » Quibus addit Sozomenus: « De iis autem quae gesserant contra decreta synodi Nicaenae, nihil ei rescripserunt, multas quidem se habere causas significantes, easque necessarias, quibus factum suum defenderent in praesentiarum vero superfluum arbitrantes earum rerum defensionem instituere, cum generaliter in omnibus injuste se gessisse arguerentur. » Hanc autem epistolam anno 342 ineunte scriptam esse, ex verbis Julii, epist. 1, n. 6, conficitur.
 
 ### VI.
 
 
-[0863B] {#pl.8.0863b}
+[863B] {#pl.8.863b}
 VI.
 8. An Julius in gratiam episcoporum ab Eusebianis ejectorum litteras scripserit quae non exstent. --Si Socrati, lib. II, c. 15, et Sozomeno, lib. III, c. 8, habenda fides, Athanasius, Marcellus, Paulus, Asclepas et Lucius episcopi, cum Julio causam exposuissent suam, obtinuerunt ab eo litteras, quarum auctoritate freti ecclesias suas occuparunt. Verum Athanasius nullam memorat epistolam in gratiam sui aut praedictorum episcoporum tunc a Julio scriptam, nisi quam pontifex iste iis, qui Antiochiae convenerant, rescripsit. Si etiam propius inspiciatur atque expendatur tota Socratis et Sozomeni narratio, ei quidem nonnulla intermiscuisse deprehendentur a rerum gestarum veritate aliena, sed eos non aliam a mox dicta Julii epistola ejusdem quarta prae oculis habuisse non latebit. Certe Athanasius non post Romanam synodum, anno 342 habitam, sed post Sardicensem, anno 347 celebratam, ad ecclesiam suam rediit. Idem et de aliis episcopis superius memoratis Sardicensis concilii gesta nos docent. Tunc vero Julius ad Alexandrinos epistolam, quam etiamnum habemus, in Athanasii gratiam scripsit. Sed idem ab ipso in aliorum episcoporum gratiam praestitum esse, nullo monimento compertum habemus. Neque vero par ei pro ipsis scribendi causa et occasio fuit. Socrates igitur ac Sozomenus tempora, quibus epistolae Julii prima et quarta scriptae sunt, non satis distinguentes, et ex eo quod idem pontifex in gratiam Athanasii ad ecclesiam illius scripsit, idipsum et in aliorum episcoporum gratiam simul praestitum esse arbitrati, narrationem contexuerunt, quam prorsus admittere veritas non permittit.
 
 ### VII.
 
 
-[0863D] {#pl.8.0863d}
+[863D] {#pl.8.863d}
 VII.
 
 
-[0864A] {#pl.8.0864a}
+[864A] {#pl.8.864a}
 9. Julii ad Sardicensem synodum epistola. --Anno 347, Sardicam mittens Julius legatos, ad episcopos ibi congregatos epistolam scripsit, qua se corpore licet disjunctum, concordi tamen cum iis mente ac voluntate adesse testificabatur: simulque absentiam inde excusabat suam, quod status ecclesiae suae, cui ab haereticis, schismaticis ac blasphemis seu infidelibus periculum imminebat, longius recedere non patiebatur. Hanc epistolam ipsa Sardicensis synodus laudat.
 
 ### VIII.
@@ -111,7 +110,7 @@ VIII.
 ### IX.
 
 
-[0864B] {#pl.8.0864b}
+[864B] {#pl.8.864b}
 IX.
 11. Ab Isidoro Mercatore. --Isidorum quoque merces suas Julii nomine vendere non puduit. Ex ejus nempe officina prodierunt Romanae synodi sub Julio gesta, hujus papae ad Orientales epistola, Orientalium ad eumdem litterae, Julii demum ad ipsos Orientales rescriptum, in quo quatuor ac viginti canones Nicaeni, praeter viginti vulgatos, laudantur. Sed alii tomo ista servamus.
 
@@ -120,104 +119,104 @@ IX.
 I.--1. Quid turpe lucrum. --In editionibus conciliorum ex Gratiani et Ivonis compilationibus collecta sunt et alia decreta, quae eidem papae attribuuntur. Horum primum, quo quidem definitur eum turpe lucrum sectari, qui minus emit, ut plus vendat, etsi a Gratiano XIV, quaest. IV, c. 9, Julio adscribatur, et ab Ivone, p. 6, cap. 201, post Burchardum, lib. II, c. 127, velut ex decretis Julii papae usurariis missis, cap. 131, citetur: ab ipso tamen Ivone, p. 13, cap. 21, secundum Reginonem, lib. I, cap. 125, laudatur ut ex libro I Capitularium, c. 125, ubi reipsa exstat exscriptum ex Capitulari Noviomagensi, anno 806 habito, cap. 18.
 
 
-[0864C] {#pl.8.0864c}
+[864C] {#pl.8.864c}
 II.--2. Ne poenitentia morientibus denegetur. --Alterum nomine Julii a Gratiano XXVI, quaest. VI, c. 12, ut et ab Ivone, p. 15 c. 43, et Buchardo, lib. XVIII, c. 21, ita refertur: « Si presbyter poenitentiam morientibus abnegaverit, reus erit animarum: quia Dominus dicit: Quacumque die conversus fuerit peccator, vita vivet, et non morietur. Vera enim confessio (seu conversio) in ultimo esse potest; quia Dominus non solum temporis, sed etiam cordis inspector; sicut latro unius momenti poenitentia meruit esse in paradiso in hora ultimae confessionis. »
 
 
-[0864D] {#pl.8.0864d}
+[864D] {#pl.8.864d}
 3. Verum obscurum non est, rudem haec haberi et inelegantem quamdam summam eorum, quae concinniori stylo Coelestinus papa, epist. 4, n. 3, scripsit in hunc modum: « Salutem ergo homini adimit, quis mortis praetereat tempore poenitentiam denegare: et desperavit de clementia Dei, qui eum ad subveniendum morienti sufficere vel momento posse non credidit. Perdidisset latro praemium in cruce ad dexteram Christi pendens, si illum unius horae poenitentia non juvisset. Cum esset in poena, poenituit, et per unius sermonis professionem habitaculum paradisi Deo promittente promeruit. Vera ergo ad Deum conversio in ultimis positorum mente potius est aestimanda, non tempore, Propheta hoc taliter asserente: « Cum conversus ingemueris, tum salvus eris. Cum ergo sit Dominus cordis inspector, quovis tempore non est deneganda poenitentia postulanti. »
 
 
-[0865A] {#pl.8.0865a}
+[865A] {#pl.8.865a}
 III.--4. Ne frater defuncti fratris desponsatam uxorem ducat. --Tertium a Gratiano 27, quaest. II, cap. 15, laudatur hoc pacto « Julius papa. Si quis desponsaverit uxorem, vel subarrhaverit, et sive praeveniente die mortis, sive irruentibus aliis causis, minime eam cognoverit, neque ejus superstes frater, neque ullus de consanguinitate ejus eamdem sibi tollat in uxorem ullo unquam tempore. » Cui omnino simile est istud alterum, quod idem Gratianus proxime huic sub Gregorii nomine praemittit. « Si quis uxorem desponsaverit, vel eam subarrhaverit, quamquam postmodum praeveniente die mortis ejus nequiverit eam ducere in uxorem, tamen nulli de consanguinitate ejus licet accipere eam in conjugio. Quod si inventum fuerit factum, separetur omnino. » Tertio idem decretum ita ibid. c. 11 citatur: « Item in Canonibus invenitur: Si quis desponsaverit sibi aliquam, et praeveniente mortis articulo eam cognoscere non potuerit, frater ejus non potest eam ducere in uxorem. » Ipsa autem verba superiora, quae Gratianus Julio adscribit, novissimi ejus editores notant apud Polycarpum ut ex concilio Triburiensi a Julio confirmato proferri: ubi mendum esse recte observant. Nam Julio longe recentiora sunt Triburiensia concilia. Huc spectat quod in Anselmi Lucensis compilatione, lib. II, cap. 92, legere est: « Capitula B. Gregorii doctoris de linea consanguinitatis, edita Mauritio imperatore ob delatum quemdam Comitem, qui nepotis sui mortui desponsatam virginem duxit uxorem. Qui desponsatam proximi sui acceperit in conjugium, anathema sit. » Quamvis autem haec cum iis adjunctis sint enuntiata, quibus credibilia videantur, aetatem tamen Gregorii II, potius quam primi redolent. Quaestionem ac decisionem hanc de desponsata fratris defuncti haud immerito posteriorem censeamus decreto, cujusmodi legimus in concilio Aurelianensi I, can. 18. « Ne superstes frater torum defuncti fratris ascendat, neve se quisquam amissae uxoris sorori audeat sociare. Quod si fecerint, ecclesiastica districtione feriantur. » Nam postquam hoc de uxore definitum est, inde de desponsata quaestio facile oborta est.
 
 
-[0865D] {#pl.8.0865d}
+[865D] {#pl.8.865d}
 IV.--5. Legitimum esse conjugium viri, qui ancillam libertate donatam uxorem duxerit. --Quartum, quod Gratianus 29, quaest. II, c. 1 et 3, in duo dividit, ac praepostere refert, apud Ivonem p. 8, c. 156, et Burchardum, lib. IX, c. 18, ita copulatum velut ex decretis Julii, c. 4, exhibetur: « Si quis ancillam suam libertate donaverit, et in matrimonio sibi sociaverit, dubitabatur apud quosdam, utrum hujusmodi nuptiae legitimae esse videantur, an non. Nos itaque vetustam ambiguitatem decidentes, talia connubia legitima esse censemus. Si enim ex affectu fiunt omnes nuptiae, et nihil impium et legibus contrarium in tali copulatione fieri potest, quare praedictas nuptias inhibendas existimaverimus? »
 
 
-[0866A] {#pl.8.0866a}
+[866A] {#pl.8.866a}
 « Omnibus nobis unus est pater in coelis, et unusquisque dives et pauper, liber et servus aequaliter pro se et pro animabus eorum rationem daturi sunt. Quapropter omnes, cujuscumque conditionis sint, unam legem, quantum ad Deum, habere non dubitamus. » His apud Gratianum additur: « Si autem omnes unam legem habent, ergo sicut ingenuus dimitti non potest, sic nec servus simul conjugio copulatus ulterius dimitti potest. »
 
 
-[0866B] {#pl.8.0866b}
+[866B] {#pl.8.866b}
 Decreti hujus prima ac potior pars a verbis, si quis ancillam, ad haec, omnibus vobis unus est pater, ex Cod. Justiniani lib. V, tit. 4, de nuptiis, lege 26, descripta est: adeoque et quae subjiciuntur additamenta, Julii aevo longe sunt posteriora.
 V.--6. Ne quis ex propinquitate sanguinis sui vel uxoris ad septimum gradum ducat uxorem. --Quintum ex Gratiano XXXV, quaest. II, c. 7, sic profertur. « Nul lum in utroque sexu permittimus ex propinquitate sui sanguinis vel uxoris usque in septimum generis gradum uxorem ducere, vel incesti macula copulari. »
 « Praeterea quoque illud adjecimus, quoniam sicut non licet cuiquam Christiano de sua consanguinitate, sic etiam nec licet de consanguinitate uxoris suae conjugem ducere propter carnis unitatem. »
 
 
-[0866C] {#pl.8.0866c}
+[866C] {#pl.8.866c}
 7. Cujus decreti item duplex pars distinguenda. Et primam quidem ea ratione, qua illam proxime a postrema separavimus, Burchardus, lib. VII, cap. 14, et Ivo, p. 9, c. 49, concilio Aurelianensi, cap. 10, adscribunt. Sed licet concilii Aurelianensis III, canon 10, adversus incestas copulationes sanciatur; ibi tamen exstat longe aliis verbis. Posterior vero ejusdem decreti pars ab ipso Gratiano XXVII, quaest. II, c. 12, § 2, Gregorio attribuitur, suffragante Anselmo Lucensi, lib. XI, c. 92.
 8. Totum autem decretum explicatiorem quamdam esse liquet interpretationem hujus, quod rursum Burchardus, lib. VII, c. 7, et Ivo, p. 9, c. 43, ut ex decretis Julii papae laudant. « Aequaliter vir non conjungitur in matrimonio consanguineis suis et consanguineis uxoris suae: » hoc est, sicut viro non licet copulari consanguineis suis, ita nec consanguineis uxoris suae. Atqui hoc decretum sic pressius relatum est Theodori Cantuariensis in Poenitentiali, cap. 11, apud Petitum, t. I, pag. 12. Neque igitur fere dubium est, quin fusior ejus explicatio post ipsius tempora adjecta sit.
 
 
-[0866D] {#pl.8.0866d}
+[866D] {#pl.8.866d}
 9. Conjugia inter filios et filias fratrum ad exitum IV saeculi licita. --Certe ut fusius illud decretum Julio papae adscribatur, non permittit sententia Theologorum, qui quatuor prioribus Ecclesiae saeculis matrimonia inter consobrinas, seu inter filios et filias fratrum aut sororum valuisse ac licita fuisse asserunt, quoad Theodosii senioris constitutione fuerunt prohibita. Disertum est ea de re testimonium Augustini in libro XV de Civitate Dei, c. 16, n. 2, dicentis: « Experti autem sumus in connubiis consobrinarum etiam nostris temporibus, propter gradum propinquitatis fraterno gradui proximum, quam raro per mores fiebat, quod fieri per leges licebat; quia id nec divina prohibuit, et nondum prohibuerat lex humana. Verumtamen factum etiam licitum propter vicinitatem horrebatur illiciti; et quod habet cum consobrina, pene cum sorore fieri censebatur. » Eamdem Theologorum sententiam confirmant exempla ex familia Constantini magni repetita.
 
 
-[0867B] {#pl.8.0867b}
+[867B] {#pl.8.867b}
 10. De mox dicta Theodosii senioris lege Ambrosii epist. 60, ad Paternum, n. 8, ita scribit: « Theodosius imperator etiam patrueles, fratres et consobrinos vetuit inter se conjugii convenire nomine, et severissimam poenam statuit, si quis temerare ausus esset fratrum pia pignora. » Ad eamdem et Augustinus respicit tum loco citato, tum in capite sequenti, n. 2, ubi ait: « Quis dubitet honestius hoc tempore etiam consobrinorum prohibita esse conjugia? » Eam quoque ob legem laudatur ab Aurelio Victore Theodosius, utpote tantum pudori tribuens et continentiae, ut consobrinorum nuptias vetuerit tamquam sororum. Verum longe minor fuisset Theodosii laus, si jam ea de re praecessisset apostolicae sedis decretum, quod non modo inter consobrinos, sed et inter cognatos inferioris gradus connubia prohiberet. Taceo Arcadium imperatorem anno 396, non alios cognationum gradus a matrimoniis arcere, quam quibus antea Diocletianus connubia conjungere prohibuerat: immo ab eo superiorem Theodosii legem altera anno 405 data, et Codici Justiniani, lib. V, tit. 4, leg. 19, inserta abrogari.
 
 
-[0867C] {#pl.8.0867c}
+[867C] {#pl.8.867c}
 11. At illud certum, Theodosium ea etiam lege, qua consobrinorum interdixit conjugia, inferiorum graduum intacta reliquisse connubia, eaque non secus atque antea permisisse. Frustra igitur Julii papae venditantur decreta, quibus conjugia ad septimum cognationis gradum prohibentur. Ea de re in Poenitentiali Theodori, cap. 11, pag. 11, id praecipitur: « In tertia propinquitate carnis licet nubere secundum Graecos, sicut in lege scriptum est, in quinta secundum Romanos, tamen in tertia non solvitur si post factum 4 fuerit. Ergo in quinta conjungantur. In quarta si inventum fuerit, non separantur. In tertia tamen non licet uxorem alterius accipere post obitum ejus. Aequaliter vir conjungitur in matrimonio his qui sibi consanguinei sunt, et uxoris suae consanguineis post mortem uxoris. » In quae Theodori verba ista est Rabani epist. ad Humbertum observatio (Regin. lib. II, c. 200) : « Hunc autem Theodorum Tharso Ciliciae natum Vitalianus papa Romae (ubi anno 656 sedere coepit) episcopum ordinans ad Britanniam misit. Unde tam Orientalium quam Occidentalium ecclesiarum consuetudinibus pleniter instructus fuerat. Nec eum aliqua latere potuerunt, quae in observationibus legitimis Graeci vel Romani eo tempore habuerunt, maxime cum in utraque lingua perfecte instructus esset. Quod autem proximis temporibus Romanorum pontificum scripta continent, usque ad sextam vel septimam generationem conjugii usum differendum, magis ex consuetudine humana, quam ex lege divina, hoc eos praecepisse credendum est. »
 
 
-[0868A] {#pl.8.0868a}
+[868A] {#pl.8.868a}
 12. Addit Rabanus, « Isidorum in Etymologiis suis (Isid. Orig. lib. IX, c. 7, lege locum) usque ad sextam generationem consanguinitatis abstinendum, et sic legitimo connubio conjungendum asseruisse. » Ipse vero de quaestione illa quid opinetur, in epistolae clausula aperit his verbis: « Igitur quia a mea parvitate voluisti quid sentirem de hac re tibi rescribi, propter fragilitatem praesentis temporis reor hoc, quod Theodorus episcopus inter Gregorium et Isidorum medius incedens in suis capitulis definivit, magis sequendum, ut quinta generatione jam licitum connubium fiat: quia non lex divina huic contradicit, nec etiam sanctorum patrum dicta hoc prohibent. » Ubi Gregorii nomine intelligit haud dubie Gregorii magni ad interrogationes Augustini epistolam, in qua sic legimus: « Quaedam lex in Romana republica permittit, ut sive frater et soror, vel duarum sororum filius et filia misceantur. Sicut experimento didicimus ex tali conjugio sobolem non posse succrescere: unde necesse est ut jam quarta vel quinta generatio fidelium licenter subjungantur. »
 
 
-[0868C] {#pl.8.0868c}
+[868C] {#pl.8.868c}
 13. Hinc Isidori Mercatoris officinam sapit epistola Gregorii magni nomen prae se ferens ad Felicem Messanae episcopum, cui istud rescribere fingitur: « Quod scripsi Augustino Anglorum gentis episcopo, alumno videlicet ut recorderis tuo, de consanguinitatis conjunctione, ipsi et Anglorum genti, quae nuper ad fidem venerat, ne a bono quod coeperat metuendo austeriora recederet, specialiter, et non generaliter certissime scripsisse me cognoscas. Unde ut mihi omnis Romana civitas testis exsistit, nec ea intentione haec illis scripsi mandata, ut postquam firma radice in fide fuerint solidati, si infra propriam consanguinitatem non inventi fuerint, non separentur, aut infra affinitatis lineam, id est usque ad septimam generationem jungantur. » Sane si ea tum fuisset Gregorii mens, aut is jampridem obtinuisset mos, ut in septima tantum generatione connubia jungerentur, prudens ille pontifex exceptionem aliquam in ipsa ad Augustinum epistola addere non omisisset. Sed morem illum aut exceptionem ullam ignorarunt Isidorus Hispalensis et Theodorus Cantuariensis superius a Rabano laudati, ignoravit Rabanus ipse, ignoravit et Gregorius II, qui paulo ante Rabani tempora a Bonifacio Moguntino rogatus in quota progenie propinquorum matrimonia copulantur, anno 726, eidem praesuli rescripsit: « Dicimus quod oportuerat quidem, quamdiu se agnoscunt affinitate propinquos, ad hujus copulae non accedere societatem. Sed quia temperantia magis, et praesertim in tam barbara gente plus placet, quam districtio censurae, concedendum est ut post quartam generationem jungantur. »
 
 
-[0869A] {#pl.8.0869a}
+[869A] {#pl.8.869a}
 14. Ex dictis discimus, connubia propinquorum quatuor primis Ecclesiae saeculis quarto gradu ac deinceps fuisse licita; quarto saeculo desinente quartum gradum a Theodosio seniore fuisse vetitum, ac paulo post rursus ab Arcadio permissum; exinde ad exitum saeculi sexti perseverasse hunc morem, ut in quarta vel quinta generatione connubia copularentur; post medium autem saeculum septimum a Theodoro Cantuariensi praeceptum esse, ut in quinta conjungerentur, sed facta in quarta non solverentur, et Gregorium II, ante medium saeculum VIII, ejusdem fuisse sententiae, eique Rabanum saeculo eodem paulo provectiore haerendum censuisse: « Quia non lex divina huic contradicit, nec sanctorum Patrum » (adeoque nec Julii) « dicta hoc prohibent. » Notat quidem Rabanus quorumdam « Romanorum pontificum scripta, quae usque ad sextam vel septimam generationem conjugii usum differendum continent: » sed pontifices illos nonnisi proximis temporibus haec scripsisse simul docet. Et vero valde proxima fuerint necesse est tempora illa, cum Gregorii II aevo recentiora fuisse perspicuum sit. Inde Isidorum Mercatorem, qui Gregorium magnum propinquorum conjugia ad septimam generationem prohibentem inducit, et impostorem et Rabano haud multo antiquiorem esse conficitur. In hac porro disciplinae mutatione constans in Ecclesia apparet horror matrimoniorum inter proximos jungendorum, eamque paulatim obtinuisse legem, ut ad septimam generationem, in qua affinitatis recordatio excidere solet, differentur.
 
 
-[0869C] {#pl.8.0869c}
+[869C] {#pl.8.869c}
 15. Quod sexto loco e Gratiano de consecr. dist. 1, c. XXIV, in medium affertur, de fabrica vero cujuslibet ecclesiae si diruta fuerit instauranda, etc., minime ad Julium pertinet, sed ad Vigilium papam, cujus verba ex epistola ad profuturum sunt descripta.
 16. Septimum, cum omne crimen, etc., quod Gratianus, de Consecr. dist. 2, c. VII, post Ivonem, p. 2, c. XI, et Burchardum, lib. V, c. I, ut ex decretis Julii episcopis per Aegyptum missis citant, est concilii Bracarensis IV, anno 675, habiti canon 2.
 
 
-[0869D] {#pl.8.0869d}
+[869D] {#pl.8.869d}
 17. Octavum, Ecclesia graecum nomen est, etc., ut ex Ivonis decreto desumptum notatur. Illud re ipsa Ivo, p. 3, c. III, secundum Burchardum, lib. III, c. 1, velut ex decretis Julii papae, cap. V, laudat. Ex Isidoro tamen Hispalensi, lib. VIII Orig. cap. I, excerptum est.
 18. Nonum ita enuntiatur: « Si quis Ecclesiam comburit, quindecim annos poeniteat, et eam sedule restituat, et pretium pauperibus distribuat. » Descriptum est ex Ivone, apud quem, par. III, c. 127, ut apud Buchardum, lib. III, c. 204, ex decretis Julii papae praenotatur, Anselmo Lucensi, lib. V, c. 18, suffragante. At apud Gratianum, XVII, quaest. IV, c. 4, Hygino attribuitur. Nihilo magis Hygini, quam Julii tempora sapit. Vide quae ad calcem decretorum Hygino adscriptorum in istud observavimus.
 
 
-[0870A] {#pl.8.0870a}
+[870A] {#pl.8.870a}
 19. Postremum, si quis ancillam, etc., ex Ivone, p. 8, c. 156, repetitum, ipsa est quarti prima pars, quam supra, n. 5, Justiniani imperatoris esse observavimus. Irrepsit forsitan apud Ivonem Julii nomen loco Juliani antecessoris, ex cujus interpretatione decerptum est decretum.
 20. Praeterea Julius in vulgato pontificali libro constituisse dicitur: « Ut nullus clericus causam quamlibet in publico ageret, nisi in Ecclesia: et ut notitia, quae omnibus fidem facit, per notarios colligeretur; et ut omnium monimentorum in Ecclesia confectio per primicerium notariorum celebraretur, sive quod cautiones, vel instrumenta, vel donationes, vel commutationes, vel traditiones aut testamenta, vel colligationes aut manumissiones clericorum in Ecclesia per scrinium sanctum celebrentur. »
 
 
-[0870B] {#pl.8.0870b}
+[870B] {#pl.8.870b}
 21. At primo in vetusto hujus libri exemplari, quod Bollandi continuatores Justiniani imperatoris temporibus exaratum censent, sicut nec in Fossatensi, nihil hujusmodi legitur Julius constituisse, deinde in confesso esse debet, romanum pontificem, nisi ex consensu principum, ne quivis clericus quamlibet causam in publico ageret, prohibere non potuisse. Tertio certum est id a principibus generaliter concessum non fuisse. Postea quidem Valentinianus II, et Theodosius I, sanxerunt, « nomen episcoporum vel eorum qui Ecclesiae necessitati serviunt, ne ad judicia sive ordinariorum sive extraordinariorum judicum pertrahatur; » censueruntque suos ipsis esse judices, « nec quidquam his publicis commune cum legibus; » sed privilegio huic clausulam et exceptionem istam proxime adjiciunt; « quantum ad causas tamen ecclesiasticas pertinet, quas decet episcopali auctoritate decidi. Quare, » inquiunt paulo post ad Optatum praefectum, cui inscripta est haec constitutio, « laudabilis auctoritas tua, arbitrio temperato, quidquid negotiorum aliunde incidet, terminabit. » Si quas igitur clerici etiam tum causas civiles habuissent, earum cognitio ad judicem publicum pertinebat, nisi forte ex partium consensu ad episcopale judicium deferrentur. Tunc enim episcopo, more arbitri, ut imperatores Arcadius et Honorius cod. Justin., lib. I, tit. IV, leg. 7, loquuntur, de iis dicere sententiam licebat. Ad haec, de dotandis ecclesiis, oratoriis aut monasteriis frequens Gregorio I sermo est; sed ut donationes illae gestis municipalibus alligentur, cavere solet, nusquam vero ut per scrinium sanctum celebrentur, praecipit.
 
 ### V.-- De scriptis Julii papae (ex Schoenemann).
 
 
-[0870D] {#pl.8.0870d}
+[870D] {#pl.8.870d}
 § V.-- De scriptis Julii papae (ex Schoenemann).
 Episcopus Romanus in locum Marci anno 337, die VI Febr. suffectus. Quo tempore Arianae factionis in Athanasium irae denuo sufflatae erant, quod ei a Caesaribus Constantino, Constantio et Constante h. a. concessum esset Treviris, ubi in exilio vixerat, Alexandriam reverti; ubi recens (339) in locum ejus Pistum quemdam Episcopum ordinaverant. Igitur non solum Caesarum animos ab eo abalienare, sed et Julio Episcopo recens constituto invisum reddere nituntur, datis ad eum per Maximum presbyterum et Martyrium Hesychiumque diaconum litteris de Athanasio, necnon de Marcello Ancyrae episcopo, quem pariter abrogaverant et Asclepa Gazae episcopo criminosissimis, simul ut cum Pisto communicare vellet sollicitantes. Quorum malevola consilia ut everteret, ipse quoque Athanasius ad Julium presbyteros quosdam misit, qui coram Julio maledicentes illorum linguas adeo retuderunt, ut hi, ne protinus calumniam ferrent, ad Concilium a Julio cogendum provocarent. Captus hac ambitiosa postulatione Julius Athanasium Romam accivit et ad Eusebianos de Concilio Romae mense Junio 341 habendo litteras dedit. Illi eludere episcopi Romani invitationem. Ipsi concilio Antiochiae coacto Athanasium abrogant et alium episcopum Gregorium nomine in locum ejus designant, eumque militari manu stipatum Alexandriam mittunt, mox graviter Julium de affectata in re jam disceptata judicis auctoritate, per litteras increpantes, a communione sua exclusuros eum minati sunt. Interea Romae concilio habito Athanasius, causa recognita, absolutus et ab omni adversariorum criminatione liberatus est. Julius autem acerbis Eusebianorum litteris aliquamdiu occultatis, quod per legatos mitiorem sententiam expectaret, tandem spe frustratus in Concilio praelegi jussit et hortante jubenteque coetu ad respondendum se dedit verbis quidem lenissimis et argumentatione solida. Cum nihil obtinuisset, Constantis Augusti opem cum aliis episcopis imploravit, quo intercedente a Constantio permissum est, ut Sardicae (in Dacia Illyrica) anno 347 Concilium oecumenicum conscriberetur. Quoniam autem Episcopi orientales Athanasium et alios damnatos suis decretis episcopos in consessum admittendos negarent, nec obtinerent tamen, adversante Occidentalium factione, illico ad sedes suas reversi sunt. Reliqui Occidentales Athanasium, et, qui in causa ejus sedibus suis depulsi erant, episcopos, comprobarunt et sedibus restituendos declaraverunt, damnatis et a communione Ecclesiae procul habitis, qui sedes interim ab Arianis occupare jussi essent, Concilii hujus decretis ab inimicis Arianae factionis Episcopis nimium partium suarum studiosis, plus aequo pontifici Romano auctoritatis indultum nonnullis videtur, utpote qui hoc observantiae erga Petri apostoli sedem deberi censent, ut ad eum de singulis quibusque provinciis Domini sacerdotes referant, ipsiusque curae permittunt, ut per scripta ejus, qui in Sardinia, Sicilia et Italia sint fratres, quae acta et definita essent, cognoscerent 5 . Interea Athanasius in sedem Alexandrinam redire ausus non est, antequam Constantius, minis fratris exterritus, plenam pacem Athanasio et reliquis, qui cum eo facerent, episcopis concessisset. Abeunti Julius ad presbyteros, diaconos et plebem Alexandriae litteras commendatitias dedit. Paulo post Ursacius Singiduni et Valens Mursi episcopus, qui maxime etiam Athanasio infensi fuerant, recantatis coram Concilio Mediolanensi formulis suis Romam migrarunt, et quo speciosius fraus lateret, coram Julio eadem confirmarunt. Non multo postea anno 352, die XII April., Julius diem supremum obiit, postquam annos XV, menses II, dies VI. sedem Episcopalem tenuerat.
 
 
-[0872A] {#pl.8.0872a}
+[872A] {#pl.8.872a}
 Graece extant duae ejus Epistolae, quarum una Antiochensibus respondit mense Septembri anno 342, ex Constantii sententia; altera Alexandrinis Athananasium Roma abeuntem commendat, anno 349 scripta.
 
 
-[0872B] {#pl.8.0872b}
+[872B] {#pl.8.872b}
 Inter deperditas numerandae litterae ad Athanasium et Eusebianos anno 340 perscriptae, quibus Romam utrosque evocavit; item quas deinde per legatos ad Eusebianos anno fere 341, cum frustra Athanasius Romae eos expectasset, dedit, necnon ejus ad Sardicensem synodum epistola.
 Supposititiae sunt Epistolae ad Dionysium Alexandrinum, et Prosdocium ab Apollinaristis scriptae, fragmenta deinde varia, ex sermone de homousio, et Epistola ad Cyrillum Alexandrinum die Natali Domini, hujusque et Juvenalis Hierosolymit. ad Julium; aliaque non pauca ex Isidori Mercatoris officina, nec non Decreta, quae ei tribuuntur.
 
 
-[0872C] {#pl.8.0872c}
+[872C] {#pl.8.872c}
 Editae sunt duae Julii Epistolae cum Athanasio, qui eas servavit in Apologia contra Arianos n. 21--35, edit. Montfauconianae (Paris. 1698) t. I, part. I, p. 141, 154, et n. 52, 53, 171, 172. Altera etiam extat in Socratis H. E. II, 23, p. 108, et apud Nicephorum IX, 22, ac latine in Tripartita IV, 29. Inde receptae sunt inter Epistolas Pontif. a Petro Coustantio p. 350--387, et 399--405, additis argumentis et annotationibus doctis. Inseruit pro more Coustantius varia ad res inter Julium, Athanasium et Arianos gestas pertinentia, veluti epistolam Marcelli Ancyrani p. 388, ex Epiphanii Haer. 72, 2, Synodi Sardicensis p. 395, Valentis et Ursacii ex Athanasii apologia n. 58, t. II, p. 176. Disputat deinde a p. 406 sqq. de aliis ad Julium spectantibus epistolis et a p. 411 sqq. de Decretis ei attributis. In appendice denique p. 69 supposititia, quae supra notavimus, exhibet.
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 Julius. Vigesima sexta die Octobris, anno Domini 336, qui est Constantini imperatoris ultimus, Julius, civis Romanus, pontificatum Ecclesiae adeptus est. Cujus initio Constantinus imperator catholicae et orthodoxae fidei confessor e vita discedens, tres filios hosce, Constantinum, Constantium ac Constantem imperii sui haeredes reliquit; hoc iis moriturus praecipiens, ut Athanasium, quem non tam relegasset, quam sanguinolentorum hostium oculis ad tempus subtraxisset, tuto in pristinum locum ac dignitatem restituerent. Quam voluntatem patris Constantinus junior, Constantii permissu, executus fuit, ipsumque Athanasium cum reliquis exulantibus episcopis ac presbyteris sedibus suis et ecclesiis restituit. Quo facto, cum Ariani et Eusebiani haeresim suam succumbere viderent, non modo Athanasium novis calumniis onerarunt, verum etiam ipsam Nicaenae fidei formulam, omisso Consubstantialis nomine immutare, Ariique haeresim in ecclesiam introducere elaborarunt. Quod ut facilius expedirent, presbyteri alicujus Ariani, penes quem Constantinus magnus suasu sororis Constantiae testamenti tabulas Constantio revertenti tradendas deposuerat, auxilio freti, principis ambitiosi gratiam et favorem impetrarunt, ac deinde catholicis episcopis, maxime vero Athanasio Alexandrinae, Eustathio Antiochenae, Paulo Constantinopolitanae eccelesiae episcopis bello atrocissimo indicto, cruenta tela et jacula in eos immittunt, calumnias novas comminiscuntur, habitisque desuper malignantium conventiculis, innocentes episcopos condemnatos sedibus suis exturbarunt, ac tandem vel exilio vel morte truculenta eosdem interemerunt, et, quod foedissimum est, Nicaenae fidei symbolum, Consubstantialis nomine expuncto, malitiose vitiarunt. Ad hanc injuriam a capite divini numinis et sponsae illius Ecclesiae propulsandam, Julius pontifex se talem exhibuit, ut omnis ejus pontificatus in fide Nicaena tuenda, et catholicis episcopis, maxime autem Athanasio, defendendis, consumptus fuerit. Quod patebit infra ex notis ad epistolas et concilia sub Julio habita.
 
 
-[0858B] {#pl.8.0858b}
+[858B] {#pl.8.858b}
 Sedit annos 15, menses 2, dies 18. Qui anno Christi 352, pridie Idus Aprilis ex hac vita ad Dominum migravit, reperitur sedisse annis 15, mensibus 5, diebus 17. Ita Baronius, Vaticanos indices secutus, hic num. I.
 Quod Hieronymi chronic. Liberii ingressum referat in hunc annum, confirmat ea quae paulo ante de Julii obitu diximus. Hic post multas tribulationes in exilio fuit mensibus decem. Julium pontificem pro exulibus episcopis, Athanasio, Marcello, aliisque pluribus restituendis, multos labores impendisse infra multis in locis patebit; ipsum vero aliquo tempore exilium sustinuisse, praeter Platinam, errorem libri pontificalis sequentem, nemo, quod sciam hactenus, asseruit. Quod ait post obitum Constantii ab exilio liberatum fuisse, nequaquam sustineri potest: omnes enim, quotquot sunt scriptores Christiani, sicut ex et gentilibus Ammianus, aperte scribunt, vivente adhuc et imperante Constantio, Liberium Romanae Ecclesiae curam egisse, ac post multas exagitationes ab eodem in exilium relegatum fuisse. Quod si verum est, imprudens compilator advertat quomodo se ex hoc laqueo exerat. Ad annum Christi 350, magnus Ecclesiae catholicae et sanctorum praesulum patronus, terribilis Arianorum hostis, princeps integerrimae fidei, exulantium ex Oriente episcoporum vindex, Constans imperator Occidentis imperium tenebat, non video qua ratione, hoc defensore adhuc superstite, Julius pontifex relegari potuerit. Post occisum Constantem imperatorem, Magnentius tyrannus cum Urbe toto occidentali imperio potiebatur; vel igitur auctore Magnentio Julium relegatum fuisse oportuit, quod nemo hactenus scripsisse legitur; vel concedendum est eumdem Constantii imperio nequaquam ab Urbe extractum, in regiones exteras amandatum fuisse. Vide Baron., anno 352, num. 2 et 3. (1) Forte, postquam factum. Legisse videtur Raban, si ante ab inscientibus factum. (1) Extat hujus Concilii Ep. ad Julium latine in fragm. Hilarii II, n. 9; sed qui animo ab omni affectu libero interpretandi modo rationes callens et tenori totius insistens legit, sentiat necesse est, priorem locum a verbis Hoc enim optimum et valde congruentissimum videbitur, si ad caput, id est ad Petri apostoli sedem de singulis quibusque pr. D. s. referant, ab aliena manu esse insutum.

@@ -1,17 +1,17 @@
 ---
-id: pl.218.4159
-sigla: pl.218.index-of-pagan-poets
+id: pl.218.4159.la
+work: pl.218.4159
 title: "Index of pagan poets"
-work: "Index of pagan poets"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1279"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4159.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Index of pagan poets
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1279  
-
 [218] {#pl.218.218}
 Index poetarum gentilium
 XXVI. INDEX POETARUM GENTILIUM. TAM LATINORUM QUAM GRAECORUM, QUORUM SCRIPTA A PATRIBUS CITANTUR, ORDINE DIGESTUS ALPHABETICO.

@@ -1,25 +1,24 @@
 ---
-id: pl.087.2677
-sigla: pl.87.testimonies-of-the-ancients
+id: pl.087.2677.la
+work: pl.087.2677
 title: "Testimonies of the ancients"
-work: "Testimonies of the ancients"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
-columns: "87–0273A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 87"
+columns: "87–273A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2677.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Testimonies of the ancients
 
 **Author**: Various authors  
 **Series**: PL 87  
-**Columns**: 87–0273A  
-
+**Columns**: 87–273A  
 [87] {#pl.87.87}
 Testimonia veterum
 DE SANCTO DONATO VESONTIONENSI EJUSQUE REGULA. VETERUM TESTIMONIA.
@@ -28,7 +27,7 @@ DE SANCTO DONATO VESONTIONENSI EJUSQUE REGULA. VETERUM TESTIMONIA.
 Tabulae et Martyrologia Ecclesiae Vesont. (Apud Chiffletium, Ferrarium et Sausseium, die VII Id. August.)
 
 
-[0271A] {#pl.87.0271a}
+[271A] {#pl.87.271a}
 Vesontione, depositio sancti Donati episcopi.
 
 ### Jonas monachus. (In Vita sancti Columbani, c. 13 tom. III Oper. Ven. Bedae.)
@@ -38,10 +37,10 @@ Jonas monachus. (In Vita sancti Columbani, c. 13 tom. III Oper. Ven. Bedae.)
 ### Membranae antiquae Vesontinae. (Apud Joan. Jac. Chiffletium, lib. II Antiq. Vesont., cap. 25.)
 
 
-[0272A] {#pl.87.0272a}
+[272A] {#pl.87.272a}
 Membranae antiquae Vesontinae. (Apud Joan. Jac. Chiffletium, lib. II Antiq. Vesont., cap. 25.)
 « Apicem tantae dignitatis (episcopalis) adeptus nullo modo est a suo proposito alteratus; sed idem permanens ipse omnibus proficere cupiens in Christo, non desistebat a coepto officio. Inter canonicos denique commorans, monachali schema indutus, sic erat inter illos, quasi monachus unus, canonici implens officium, monachi non amittens propositum. » Et mox: « Praeterea monasterium infra urbis moenia condidit, et in honorem beati Pauli apostoli sacravit, possessionibus ditavit, privilegio munivit: atque inibi fideles viros sub beati Benedicti, et beati Columbani Luxoviensi regula victuros instituit. Suo denique tempore, matre ejus Flavia cooperante, ex propria haereditate aliud in eadem urbe nobile sanctarum monialium in honorem beatae Mariae est aedificatum coenobium, in quo requiescit eadem Flavia in pace, et Sirudis ejus filia, virgo sacratissima, ejusque loci abbatissa.
 
 
-[0273A] {#pl.87.0273a}
+[273A] {#pl.87.273a}
 Sanctus Benedictus Anianae appas, in Concordia regularum, passim citat hanc regulam a Donato collectam.

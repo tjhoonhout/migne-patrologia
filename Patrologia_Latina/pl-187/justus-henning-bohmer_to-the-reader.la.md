@@ -1,0 +1,72 @@
+---
+id: pl.187.3293.la
+work: pl.187.3293
+title: "To the reader"
+creator: "Justus Henning Böhmer"
+language: la
+original-language: yes
+authority-type: father
+edition: "PL 187"
+columns: "187"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3293.xml)"
+status: current
+anchors: "migne-column — {#pl.187.colN}"
+---
+
+# To the reader
+
+**Author**: Justus Henning Böhmer  
+**Series**: PL 187  
+**Columns**: 187  
+[187] {#pl.187.187}
+Ad lectorem
+AD LECTOREM.
+Ea, de quibus lectorem principio visum est admonere, haec sunt.
+In Ecclesia Romana, omnium Ecclesiarum magistra, solitos esse asservari conciliorum canones et Pontificum decreta, ac ceteris Ecclesiis communicari plane compertum est.
+
+
+[13A] {#pl.187.13a}
+Atque in usu praecipue videtur fuisse collectio illa, quam Nicolaus Pupa in c. si Romanorum, dist. 19. Codicem canonum nominat, in quo continebantur canones et regulae illae, quae recensentur a Leone IV, cap. De libellis, dist. 20. Hujus codicis tria manuscripta exemplaria Romae habentur in Vaticana Bibliotheca. Exstat etiam impressus Maguntiae anno salutis M. D. XXV. Repertus est autem in vetustissimo Cardinalis Vercellensis codice Cresconii ad Episcopum Liberinum quidam quasi nomocanon, in quo, quum pluribus causarum titulis propositis exponatur deinde, quibus synodorum ac decretalium epistolarum locis causae illae tractentur, capita capitibus Maguntini codicis et numeri numeris optime respondent. Quae quidem a Cresconio adhibita diligentia satis indicat frequentissimum fuisse hujus collectionis usum: et haec ea est, quae in notationibus quae nunc eduntur, absolute Codex canonum vocatur.
+
+
+[13B] {#pl.187.13b}
+Ceterum inter privatos collectores, qui multo plura congerere studuerunt, perantiquus est Isidorus, cujus collectio protenditur a canonibus apostolorum usque ad concilium Hispalense secundum, habeturque in duobus codicibus Vaticanae bibliothecae, et uno monasterii Dominicani Sanctae Mariae supra Minervam; exstat autem impressa in editionibus conciliorum, in antiquioribus quidem purior, in recentioribus autem multis aliis conciliis scriptisque admista. Isidorum hunc Igmarus archiepiscopus Remensis in libro De synodis celeberrimum illum Hispalensem fuisse affirmat, a quo testatur etiam Tritemius librum decretorum esse conscriptum; ac certe multa verba, quae in praefatione hujus collectionis leguntur, sunt in libro quinto Etymologiarum. In codice autem Dominicanae bibliothecae initio praefationis ita legitur: Isidorus mercator servus Christi lectori conservo suo, etc. nec multo secus in Vaticanis, quo loco in impressis est: Isidorus peccator servus Christi, etc.
+
+
+[13C] {#pl.187.13c}
+Secutus deinde est (ut de iis primum, quorum opera typis excusa sunt, loquamur) Burchardus, Wormaciensis episcopus, Othonis III et Henrici II Bavari imperatorum aetate, qui non ordinem temporum et provinciarum, ut Isidorus, sed rerum et causarum sibi sequendum putavit.
+Iisdem vestigiis institit non ita multo post Ivo, Carnotensis episcopus, sed exorta interim Berengarii haeresi multa ad illam confutandam pertinentia addidit, ac multa etiam praeterea ex Pandectis et codice, dum de laicorum quoque officiis sibi agendum putat, quod Burchardo minus necessarium visum fuerat.
+Exstant autem duo volumina, Ivonis nomine inscripta eamdemque habentia praefationem, quorum unum, quod Pannormia, alterius, quod absolute Decretum inscribitur, quasi epitome quaedam est. Verum in hoc eodem campo alii etiam gravissimi viri (quorum libri partim in publicis, partim in privatis bibliothecis manuscripti habentur) Cresconius, Anselmus, Deusdedit Cardinalis, Gregorius Presbyter, qui volumen suum Polycarpus inscripsit aliique nonnulli praeclare se exercuerunt suamque operam probaverunt. Novissimus istorum omnium, praeter auctorem Pannormiae (nam is recentior fortasse est) Gratianus, monachus Benedictinus, non tantum decretis colligendis (quod superiores fecerant) operam dedit, sed Ivonis fortasse praefatione excitatus eo potissimum incubuit, ut certis quaestionibus propositis, quid in utramque partem ex canonibus, qui inter se nonnunquam pugnare videbantur dici posset, ipse et afferret et explicaret, omninoque eorum varietatem, quae speciem dissensionis habebat, ad concordiam revocaret. Ceterum in longo ac perdifficili opere multa a parum aequis hominibus exagitabantur, nonnulla pii etiam et verecundi interdum desiderabant.
+
+
+[14A] {#pl.187.14a}
+Quamobrem ne hujusce utilissimi et gravissimi codicis vacillaret auctoritas, placuit primum Pio IV, ac subinde Pio V et Gregorio XIII (apud quem etiam hujus perfecti Operis, quemadmodum et aliarum maximarum rerum laus fuit) ut illi corrigendo summa opera daretur, menda librariorum tollerentur, si qua etiam in re Gratianus ut homo minus vidisset, modeste notaretur, ipsaque omnino capita suis auctoribus quam diligentissime restituerentur. Itaque et Romae Vaticana Bibliotheca et monasterii Dominicani supra Minervam aliaeque non paucae excussae sunt, et ex aliis urbibus atque regionibus invitati doctissimi homines, qui idem facerent, et si quid invenissent, quod ad hanc rem pertineret, pro sua pietate libenter communicarent atque ad pontificem mitterent. Qua diligentia illud factum est, ut quum jam magnam partem suum unicuique tributum sit, ac propterea intelligi plerumque possit, quae synodorum generalium, quae summorum pontificum, quae provincialium conciliorum, quae Patrum decreta ac sententiae, atque inter haec, quae sanctae Romanae sedi probata sint, quae minime, vix quisquam errare, atque incerta pro certis sequi, certa vero pro incertis suspecta habere posthac queat.
+
+
+[14B] {#pl.187.14b}
+De citationibus. --Quod ad citationes auctorum pertinet, ubi error evidens erat, aut nonnulla Gratiani exemplaria cum veriore atque ab aliis collectoribus allata citatione consentiebant, sublatis falsis inscriptionibus verae sunt restitutae; ubi vero, quamvis caput apud alium auctorem esset inventum, fieri tamen poterat, ut illius quoque esset quem Gratianus citaret (sunt enim haud raro decreta tralatitia et sententiae similes in bonis auctoribus), retenta. Gratiani citatione, satis visum est locum ubi hodie habeatur indicare. Et quoniam interdum aut capitis aliqua quidem pars illius auctoris est qui citatur, aliqua vero minime, aut verba valde sunt mutata, id quoque est indicatum ascriptumque praeterea in margine, quo loco idem caput in glossa Bibliorum ordinaria, in libris Sententiarum et apud ceteros collectores habeatur, eos praesertim, qui in hujus Operis emendatione magno usui fuerunt. Animadversum vero est multa olim fuisse (quorum nonnulla hodie etiam habentur) homiliarum ex variis auctoribus collectarum volumina, quibus homiliis nomen auctoris aut non esset praepositum aut etiam mutatum, quod decretorum collectoribus, qui fontes adire in illa librorum penuria plerumque non poterant, errandi interdum dederit occasionem. Saepe etiam Gratianus multas Patrum sententias simul colligit atque in unum caput concludit (quamvis in vulgatis codicibus plerumque in diversa capita sint distractae, sed fere sine rubrica), idque, quum facit, non ipsa prorsus auctorum verba affert, sed arbitratu suo mutat, addit, imminuit, summatim complectitur, quod etiam Burchardus et Ivo faciunt, quum citant hoc modo: ex dictis Augustini, ex dictis Hieronymi.
+
+
+[15A] {#pl.187.15a}
+De emendationibus. --In emendando textu primum initia capitum ob usitatas doctorum citationes non sunt mutata, sed ubi ab originali discrepabant, in margine aut in notatione est indicata germana lectio. Deinde haec glossae ipsius habita ratio est, ut nihil in textu sit mutatum, ubi mutatio ipsa impeditura erat, quo minus quid sibi auctor glossae voluisset animadverti posset; sed eodem modo aut in margine, aut in notatione mendum est indicatum. Ubi vero haec non obstabant, haec fere servata corrigendi ratio est, ut, si videretur voluisse Gratianus auctorum quos citaret ipsa prorsus verba referre, ea ex ipso originali emendarentur, et interdum etiam, non levi proposita utilitate, aliqua adderentur; nisi sicubi vulgata lectio visa est melior: nam tunc illa retenta notatum est quomodo originale ipsum habeat. Sin autem Gratianus non eadem prorsus verba afferre voluerat, sed aut in summam quamdam ipse redigere, aut ab aliis redacta, ut ab auctore glossae ordinariae, ab Ivone et aliis collectoribus referre, tunc nihil fere emendatum vel additum est, nisi forte Patris illius, unde collector acceperat, restituta lectio magnam afferre visa esset utilitatem, multisque locis id notatum est, et verba ipsius originalis allata, ut lector identidem in memoriam hujus adhibitae cautionis revocaretur, et labore ad originalia adeundi levaretur. Quod si idem caput ex pluribus vicinis alicujus Patris locis confectum est (nam quae multum distabant, satis plerumque fuit in margine indicare), adjectae sunt in textu particulae illae et supra et infra, scilicet ubi seriem et nexum collectionis impediturae non erant; ubi vero Gratianus ipse loquitur, ex manuscriptis hujus libri exemplaribus pura germanaque lectio est restituta.
+
+
+[15B] {#pl.187.15b}
+De versionibus. --In Codice canonum capita, quae ex Graecis synodis recitantur, sunt a Dionysio Exiguo in linguam Latinam conversa, cujus praefatio manuscriptis ipsius codicis exemplaribus praeposita legitur. Isidorus autem partim hac ipsa Dionysii versione, quanquam raro, partim fortasse prisca illa, cujus mentionem in praefatione sua Dionysius facit, usus est aut integris, aut aliquantulum immutatis; partim etiam aliis, quae tunc, ut ipsemet Isidorus testatur, exstabant, hodie praeterquam apud istos decretorum collectores non exstant. Quocirca mirandum magnopere non est, si ceteri collectores et omnium fere postremus Gratianus, qui et codicem illum canonum et Isidori collectionem et alias etiam habebant, eundem canonem non semper ex eadem versione recitent. Qua de re saepe in notationibus lector est admonitus, et ubi necessarium visum est, Graeca canonis verba cum versione nova sunt allata, idemque in ceteris Patrum graecorum sententiis factum est.
+
+
+[15C] {#pl.187.15c}
+De paleis. --De nomine Paleae sunt variae doctorum hominum sententiae. Multi ea capita, in quibus res inanes ac leves continerentur, hoc nomine appellari censuerunt; alii quasi τὰ παλαιά, id est antiqua; alii quasi additiones quasdam, derivata aut potius depravata voce ab adverbio πάλιν, id est rursum quo scriptores etiam latini tempore Gratiani uterentur. Verum Joannes Andreae in additionibus ad Speculatorem, titulo de Disputationibus et allegationibus prope finem (quem Imola in rubrica de verborum obligationibus, Alexandrinus in prooemio decretalium, Iason in rubrica tituli De actionibus, et alii sunt secuti) putat, quendam Protopaleam, quem Iason addit Cardinalem fuisse, collectioni Gratiani capita haec adjunxisse. Atque, ut in re tam incerta aliquid elici conjectura possit, exponetur quid in collatis exemplaribus observatum fuerit In tribus, quae sunt antiquissima et videntur scripta paulo post Gratiani aetatem, paucissima ex hujusmodi capitibus habentur. In uno valde emendato sunt apposita in margine sine ulla nota, sed non omnia, quae in impressis, quamvis vicissim in illo additiones aliquae sint, quae in his non habentur. In alio, literis per antiquis descripto, Paleae ipsae recentiori scriptura toti volumini praeponuntur. In ceteris habentur aut omnes, aut pleraeque, et partim quidem cum Paleae nomine, partim vero sine ullo a ceteris capitibus discrimine. Ex qua observatione illud videtur posse colligi, has Paleas esse additiones, non eodem tempore factas, ad primam collectionem Gratiani in margine primum adscriptas, ac nonnullas fortasse ab ipsomet Gratiano ut fit inter componendum aut relegendum, quas deinde librariorum quidam omiserint, quidam in contextu posuerint, interdum conjuncte cum prioribus capitibus, interdum cum aliquo discrimine. Falsam vero esse illorum opinionem, qui eas contemnendas putant, ex eo constat quod multae et in Decretalibus, et apud vetustiores Gratiani collectores habentur, quod suis locis indicabitur.
+
+
+[16B] {#pl.187.16b}
+De titulo. --In plerisque vetustis hujus collectionis exemplaribus haec tanquam inscriptio rubris literis posita est: Concordantia discordantium canonum, addita in quibusdam dictione, Incipit, sine ulla Gratiani mentione. Verum in Vaticano illo vetustissimo, cui voluminis ipsius initio recentiori scriptura Paleas esse praepositas dictum est, ante ipsas Paleas est hic titulus: Decretum Gratiani Monachi Sancti Felicis Bononiensis, ordinis sancti Benedicti, compilatum in dicto monasterio Anno Domini millesimo centesimo quinquagesimo primo, tempore Eugenii Papae tertii; in aliis vero duobus codicibus in extremo est: Explicit Decretum compilatum a Gratiano Monacho monasterii sancti Felicis de Bononia. In Chronico, quod inscribitur Pomoerium Ecclesiae Ravennatis, qui liber in Bibliotheca Vaticana servatur, haec de Gratiano leguntur: Anno Christi millesimo centesimo quinquagesimo primo Gratianus monachus, de Classa 1 civitate Tusciae natus, Decretum composuit apud Bononiam in monasterio sancti Felicis. Idem testatur Hugutio, vetustissimus hujus codicis interpres, secunda, quaestione sexta, cap. post appellationem; --et Vincentius in libro Historiarum bis, semel libro vigesimo tertio, capit. trigesimo primo, loquens de Isidoro, et iterum libro vigesimo quinto, cap octuagesimo quarto, agens de Ivone, et aliis decretorum collectoribus;--et sanctus Antoninus part. tertia hist. tit. decimo octavo, cap. sexto. Trithemius vero in libro de Scriptorib. ecclesiasticis Gratianum agnoscit hujus collectionis auctorem, itemque in libro secundo de Viris illustribus ordinis sancti Benedicti: quo tamen loco addit (ipsam fortasse Operis inceptionem spectans) fuisse ab eo compositum anno Domini millesimo contesimo vigesimo septimo. Hanc collectionem Innocentius tertius in epistola ad Archiepiscopum Compostellanum vocat corpus decretorum. Ob has igitur auctoritates et receptam apud omnes opinionem in prima hujus voluminis pagina praepositus est titulus nomine Gratiani.
+
+
+[16D] {#pl.187.16d}
+De notationibus in Glossa. --Quod ad glossas pertinet, quae pios et catholicos auctores habuerunt, quae in illis errata paulo majoris ponderis pro humani ingenii infirmitate obrepserunt, ea in margine sunt notata, et quid catholice sentiendum sit ostensum est. Hae autem notae, quibus asteriscus affixus est, necessario posthac in omnibus impressionibus apponendae erunt.
+
+
+[187] {#pl.187.187.2}
+al. Clusio; al. Ginsa.

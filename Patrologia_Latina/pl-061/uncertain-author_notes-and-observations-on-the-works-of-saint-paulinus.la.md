@@ -1,25 +1,24 @@
 ---
-id: pl.061.1530
-sigla: pl.61.notes-and-observations-on-the-works-of-saint-paulinus
+id: pl.061.1530.la
+work: pl.061.1530
 title: "Notes and Observations on the Works of Saint Paulinus"
-work: "Notes and Observations on the Works of Saint Paulinus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
-columns: "61–0936C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 61"
+columns: "61–936C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1530.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Notes and Observations on the Works of Saint Paulinus
 
 **Author**: Uncertain author  
 **Series**: PL 61  
-**Columns**: 61–0936C  
-
+**Columns**: 61–936C  
 [61] {#pl.61.61}
 Notae et observationes in S. Paulini opera
 NOTAE ET OBSERVATIONES IN S. PAULINI OPERA.
@@ -27,30 +26,30 @@ NOTAE ET OBSERVATIONES IN S. PAULINI OPERA.
 ### IN EPISTOLAM PRIMAM.
 
 
-[0835] {#pl.61.0835}
+[835] {#pl.61.835}
 IN EPISTOLAM PRIMAM.
 869 Not. 1. Severo.--Severus hoc cognomento Sulpicius dicitur Gennadio lib. de Scriptoribus ecclesiasticis, cap. 29, nec aliter eum indigitat Gregorius Turonensis lib. I de Miraculis S. Martini, cap. 1, et libro X Histor. Francor., cap. 31. Alii malunt Sulpicium Severum dictum; atque ita praefert vulgata inscriptio epistolae ejus ad Aurelium diaconum, itemque ad Bassulam socrum. Etsi Paulino simpliciter semper Severus nominetur, quod et apud Turonensem fere obtinet, seipsum tamen in dialogis singulariter Sulpicii nomine inducit. Quare cum eadem aetate nunc Severus nunc Sulpicius, ἁπλῶς, nominetur, apparet non semper autores, cum solitarium aliquod cujusquam nomen ponerent, proprium posuisse, posteaquam unum cuique tantum proprium nomen fuerit. Videsis Francisci Sylvii Progymnasmatum centuriam secundam, cap. 41, ubi docet saepe cognomen nomini praepositum.
 
 
-[0835B] {#pl.61.0835b}
+[835B] {#pl.61.835b}
 Fuit domo Aquitanus, ut ipse fatetur dialogo 1, cap. 20, et Gennadius. Et quidem e Nitiobrigibus, cum libro II sacrae Historiae Phoebadium (qui Agenni Galliarum episcopus fuit, teste Hieronymo de Script. eccles., cap. 108) suum vocet episcopum. Notum autem Agennum esse in Nitiobrigibus.
 Vixit maxime Elusone, ut habet Paulinus epist. 6, vel Primuliaci, ut idem habet epistola 11 et 12, quae quo loco sita sint ibidem vide. Tolosae quoque eum habitasse, colligere est ex epistola Severi ad socrum Bassulam.
 
 
-[0835C] {#pl.61.0835c}
+[835C] {#pl.61.835c}
 Non fuit Bituricensis episcopus, quod multis viris doctis visum, sed pre byter tantum, uti testatur Gennadius, nunc Primuliaci nunc Elusone degens, ut praeferunt Paulini epistolae jam citatae. ROSVEYDUS.
 Not. 2. Insultante Zabulo. --Id est diabolo. Ita fere semper Paulinus, antiquiores se Patres secutus, qui ita extulere. Cyprianus ad Demetrianum, cap. 6: Quidin ruinam zabuli per ipsum et cum ipso cadis? Ita ibi vetustissimi libri: quae 870 scriptio et aliis locis apud Cyprianum in veteribus editionibus fuit, ubi nunc diabolus obtinet. Apud eumdem, autor libri de Aleatoribus, cap. 3: Deorbati zabuli caligine invicem sibi manus inserunt; et aliquoties eodem libro, Hilarius in Matthaei caput XXIV, canone 26: Furem enim esse ostendit zabulum, ad detrahenda ex nobis spolia pervigilem. Idem in cap. XII Matth., can. 12: Contusam a se in tentatione prima omnem zabuli indicat potestatem. Ambrosius lib. V, cap. 1, de Fide ad Gratianum: Feralem illum cetum, zabulum scilicet, ultimis temporibus venerabili sui corporis passione prostratum perculit. Hymnus ecclesiasticus de S. Michaele: Michaelem in virtute conterentem zabulum. Glossae Claromarescanae mss., Zabulus diabolus. Glossae Aquicinctinae mss., Zabulus, Satanas, contrarius. Item, zabulum habitaculum pulcritudinis: ubi prius Graecum, alterum Hebraicum est vocabulum zabulon, quod apud D. Hieronymum, de Nominibus Hebraicis, dicitur habitaculum fortitudinis, vel fluxus noctis. Verissima est zabuli originatio, quam viri docti jam suggessere, a διαβάλλω, Aeolice ζαβάλλω; et ut inde diabolus, ita hinc zabolus. ROSVEYDUS.
 
 
-[0835D] {#pl.61.0835d}
+[835D] {#pl.61.835d}
 Not. 3. In sacerdotium tantum Domini non etiam in locum ecclesiae dedicatus. --Qui non ad certum titulum hujus vel illius ecclesiae presbyter ordinabatur,ἀπολελυμένως, vel ἀπολύτως χειροτονεῖσθαι, absolute ordinari dicebatur; idque vetitum est postea canone 6 conc. Chalcedonensis: Μηδένα ἀπολελυμένως χειροτονεῖσθαι μήτε πρεστβύτερον, μήτε διάκονον, εἰ μὴ εἰδικῶς ἐν ἐκκλησία πόλεως ἢ κώμης, τοὺς δὲ ἀπολύτως χειροτονουμένους ὥρισεν ἁγία σύνοδος ἄκυρον ἔχειν τὴν τοιαύτην χειροθεσίαν. Neminem absolute ordinari, nec presbyterum, nec diaconum, nisi specialiter in ecclesia civitatis vel pagi: eos autem qui absolute ordinantur, decrevit sancta synodus irritam habere ejusmodi manuum impositionem. In quem locum scribens Zonaras ait olim cum presbyteri ordinarentur expressum fuisse nomen tituli vel ecclesiae ad quam ordinabantur. Καὶ ὥσπερ νῦν ἕκαστον τῶν ἀρχιερέων τής δε τῆς πόλεως ἐπίσκοπον ὁ 871 χειροτονῶν αὐτὸν προβληθῆναι λέγει· οὕτως τὸ παλαι ὸν πᾶς χειροτονούμενος τας δε τῆς ἐκκλησίας ἱερεὺς ἢ διάκονος ἁπλῶς ὠνομαζετο. Quin ut hoc tempore unumquemque pontificum hujus civitatis episcopum creari dicit ordinator: sic olim quicumque sacerdos vel diaconus ordinabatur, hujus ecclesiae nuncupabatur. Sic ad verbum interpretationem effero, ut constet ab ipso ordinatore titulum prolatum fuisse, quamvis in desuetudinem id abiisse Zonaras idem de presbyteris et diaconis testetur. Vide Photii Nomocan. tit. 1, cap. 33, ubi emenda can. Chalcedon., proc. 26. DUC. Vide Glossar. Lat. C. Cangii ad vocem TITULUS, tom. III, p. 1134.
 
 
-[0836C] {#pl.61.0836c}
+[836C] {#pl.61.836c}
 Not. 4. De Elusone. --Versabatur in civitate Barcinonensi Paulinus: eo pervenerat octava luce de Elusone profectus hic nuntius, et Pyrenaeum transcenderat, qui Narbonensis Galliae ad Hispanias est agger; indicat igitur autor Elusonem urbem fuisse Galliae Narbonensis. Hoc ipsum confirmat Itinerarium Burdegalense, a P. Pithoeo editum, quod Elusionem vocat: Civitas Tolosa L. 7, Elusone M. 9, vicus Ebromago M. 10, civitas Narbone M. 15. Itaque Elusonem collocat inter Tolosam et Narbonam in Gallia Narbonensi, Elusam autem inter Burdigalam et Tolosam in Aquitania, et Novempopulis: proinde distinguenda est Elusa ab Elusione urbe; nec assentiendum Abrha. Ortelio aliisque recentioribus geographis, qui corrupte apud Paulinum legi putant de Elusone pro de Etusa; et apud Ammianum Marcellinum legunt lib. XV: In Narbonensi Elusa est, Narbona et Tolosa; sed contra ex Paulino corrigendus est Marcellinus, cum Elusa non sit in Gallia Narbonensi, vel certe nihil in Marcellino mutandum. DUC.
 
 
-[0836D] {#pl.61.0836d}
+[836D] {#pl.61.836d}
 Josephus Scaliger prolegomenis ad emendationem Temporum scribit Elusonem oppidum esse cum arce veteri in finibus Nitiobrigum, qua amne Draguto a Petrogoriis dividuntur, vulgo Lausun. ROSVEYDUS.
 
 ### IN EPIST. II.
@@ -61,111 +60,111 @@ Not. 5. Deservimus altario Dei, et mensis salutaribus ministramus, jam nomine of
 IN EPIST. III.
 
 
-[0837A] {#pl.61.0837a}
+[837A] {#pl.61.837a}
 Not. 6. Ad venerabilem socium coronae tuae patrem nostrum Aurelium.--Corona, dignitas clericalis, sacerdotalis, episcopalis, pontificalis: quia corona est insigne praecipuum clericatus et sacerdotii. S. Augustinus, epist. 147 ad Proculianum: Per coronam nostram nos adjurant vestri, per coronam vestram vos adjurant nostri. Hac etiam voce ut illustri honoris titulo compellabantur summi pontifices et episcopi. Ennodius, lib. IV, epist. 22 ad Symmachum papam: Erigat parvulos inplorata coronae vestrae miseratio. Tarraconenses episcopi epist. 2 ad Hilarium papam: Provinciali litterario sermone debita coronae vestrae obsequia deferentes. Anastasius in S. Cornelio PP.: Cornelius respondit: Ego de corona domini (Cypriani episcopi) litteras accepi, non contra rempublicam. Marculfus lib. I, form. 26, quae inscribitur, Indiculus commonitorius ad episcopum: Praesentem indiculum ad coronam beatitudinis vestrae direximus. Ita passim utuntur S. Hieronymus epist. 81, Paschasinus Lilyb. in epist. ad Leon., Florianus in epist. ad Nicetium, Quodvultdeus diaconus in epist. ad S. Augustinum, tom. VI operum ejusdem Augustini, Sidonius lib. VI, epist. 4, Paulinus Nolanus epist. 18 ad Delphinum, Braulio Caesaraugust. in epistola ad Isidorum Hispalensem, Fortunatus in epistola praefixa libris de Vita S. Martini, et lib. V, in epist. ad Martinum Gallic. episcopum, S. Bernardus epist. 205 ad episc. Roffens., etc. CANGIUS, tom. I Glossar. Lat. p. 1225.
 
 
-[0837B] {#pl.61.0837b}
+[837B] {#pl.61.837b}
 Not. 7. Panem unum . . . in quo etiam trinitatis soliditas continetur. --An panis hic trifidus fuit, ut Trinitatem repraesentaret? In tribus panibus Trinitatem agnoscit Augustinus de Tempore serm. 171 in illud Lucae XI: Quis vestrum habebit amicum, etc., et ita commentatur: Non sine sacramento tres petit panes, quia unus hospes erat gratia pietatis, sed substantia Trinitatis. Nonne unus hospes erat in tribus qui venit ad patrem Abraham? Hospes et amicus, pransor et mansor; et omnia illi in Trinitate 872 sunt exhibita humanitatis obsequia, quia Trinitatis gloria refulget. Trinum attulit vitulum pater, tres mensuras similaginis conspersit futura mater, paritura filium, pro qua pater mactavit agnum, et ipsa corpus Christi in Trinitate jam fecerat sacramentum. Idem serm. 29 de Verbis Domini, cap. 3: Cum autem perveneris ad tres panes, hoc est ad cibum et intelligentiam Trinitatis, habes et unde vivas et unde pascas, etc. Panis est, et panis est, et panis est: Deus Pater, Deus Filius, Deus Spiritus sanctus. ROSVEYDUS.
 
 ### IN EPIST. IV.
 
 
-[0837C] {#pl.61.0837c}
+[837C] {#pl.61.837c}
 IN EPIST. IV.
 Not. 8. Panem unum quem unanimitatis indicio misimus. --Ita in more erat positum apud sanctiores Patres ut panem sibi invicem in unitatis et unanimitatis symbolum eulogiae quoque invicem mitterent. Paulinus epist. 1 ad Severum: Panem Campanum de cellula nostra tibi pro eulogia misimus. Idem epistola 45 ad Alypium: Panem unum sanctitati tuae unitatis gratia misimus, in quo etiam Trinitatis soliditas continetur. Hunc panem eulogiam esse tu facies dignatione sumendi. Idem epistola 46 ad Romanianum: Ne vacuum fraternae humanitatis officium videretur, de bucellato Christianae expeditionis, in cujus procinctu quotidie ad frugalitatis annonam militamus, panes quinque tibi pariter et filio nostro Licentio misimus. Augustinus epistola 34 ad Paulinum: Panis quem misimus, uberior benedictio fiet dilectione accipientis vestrae benignitatis. Hinc Christus Eucharistiam in pane instituit, uti ad 6 epistolam dicetur. ROSVEYDUS.
 
 ### IN EPIST. V.
 
 
-[0837D] {#pl.61.0837d}
+[837D] {#pl.61.837d}
 IN EPIST. V.
 Not. 9. Socrum sanctam. --Bassulam intelligit, Severi socrum, de qua infra et hac eadem epistola: Sanctam parentem nostram, matrem in Christo, coheredem tuam, veneratione qua digna est, salutari peto; et epistola 11 ad Severum loquens de segmento S. crucis, quod Therasia Paulini uxor Bassulae miserat: Hoc specialiter sorori nostrae venerabili Bassulae misit conserva comunis. Inter Severi epistolas tertia est ad Bassulam socrum. ROSVEYDUS.
 Not. 10. O vere israelita. --Sic epist. 36 (nunc 49) ut Christum videret sicut Israel. Alludit nimirum ad etymologiam nominis Israel, quam tradunt Eusebius apud Hieronymum de Nominibus Hebraicis: Nazianzenus orat. 2 de Theologia, Hilarius in psal. XIII, Philo in lib. de Profugis et de Abraham, Basilius in I Isaiae: Ἰσραὴλ, ὃς ἑρμηνεύεται, Ὁρῶν Θεόν, Israel, qui vertitur, Videns Deum; et rursus Hieronymus in Amos IV, in Oseae VIII et in XXXI Jeremiae. Sed idem tamen in Quaestionibus in Genesim hanc etymologiam non tam veram quam violentam existimat, licet omnium sermone detritam, seque angeli potius autoritate duci profitetur, qui rationem hanc affert: Contra Deum fortis fuisti. Quare interpretatur Aquila,Ὅτι ἦρξας μετὰ Θεοῦ; Quoniam dominatus es cum Deo. LXX et Theodotio: Ὅτι ἐνίσχυσας μετὰ Θεοῦ; Quoniam invaluisti cum Deo. Sarich enim, vel Sar, a quo vocabulo Israel derivatur, principem sonat. Ita locum hunc corrigit doctissimus Delrius noster, qui et Hieronymum censet non tam ex sua quam ex aliorum sententia hic locutum: cui tamen non assentior, cum constet eum potius commentarios suos in prophetas e Graecorum Patrum voluminibus expressisse, non discussis eorum sententiis; in Quaestionibus autem Hebraicis doctiores Hebraeos secutum esse, quibus et recentiores in hac Israelis etymologia potius assentiuntur, ut Pagninus et alii, qui admonent, si dicamus, ex veterum sententia, Israel, quasi sit, Is roch el, Vir videns Deum, tum necesse esse scribi per schim, hoc est cum puncto in cornu dextro, cum contra in omnibus libris per sim scribatur, hoc est cum puncto in cornu sinistro. Melius igitur deducitur a verbo quod sonat dominari et invalescere. DUC.
 
 
-[0838B] {#pl.61.0838b}
+[838B] {#pl.61.838b}
 Not. 11. Per septena Domini candelabra. --Apocalypsis I, 12: Et conversus vidi septem candelabra aurea, et in medio similem Filio hominis. Recte autem ex Badii et Gravii editionibus scriptum est septena pro septem. DUC.
 Not. 12. Fumigante lino. --Ita recte scriptum pro ligno, quod habuit editio Parisiensis. Sic enim Isai. XLII, 3: Αίνον καπνιζόμενον οὐ σβέσει; Linum fumigans non exstinguet. DUC.
 
 
-[0838C] {#pl.61.0838c}
+[838C] {#pl.61.838c}
 Not. 13. Impie qui valebat. --Ante erat impari aequivalebat, e quo Romanus amicus faciebat ire par ei qui valebat, plausibili omnino conjectura, quod et sensum habeat commodissimum, nec a Paulini discrepet stilo, et ex vulgata 873 lectione sponte nascatur, et nullum denique afferat incommodum. Praeferenda tamen videtur lectio quam dedit ex mss. B et P, ita enim melius respondent sibi membra periodi, et redditio sui cuique adverbii, et sonus ipse compositionis, quae omnia Paulini os sapiunt, Vigilantius aeger temere, catechumenus valens impie festinabat, videlicet nondum Christianae pietatis viscera habens, nec compati doctus infirmis, quia nondum erat corporis (inquit Paulinus) nostri membrum. ROSVEYDUS.
 Not. 14. Romae zelotyporum incendia clericorum. -- Baronius, tomo IV Annalium ecclesiasticorum anno Christi 394, Sirici papae X ita in hunc locum, et eum qui mox sequitur de Urbico papa, commentatur: « Jam, puto, sentis quem Paulinus per Urbicum papam intelligat: non alium quidem quam qui tunc Romanae praeerat Ecclesiae pontifex, ipsum Siricium, quem infensum absque causa aliqua, ut ait, pati coactus fuerit. Accidit plane sanctum Paulinum juste conqueri de Siricio papa, atque aliis nonnullis Romanae Ecclesiae clericis, de quibus etiam conquestum vidimus sanctum Hieronymum, quod saepe superius diximus, ut plane acciderit hac ex parte male audire Siricium, quod adversus adeo insignes sanctitate et doctrina viros ubique spectatos fuerit commotus.
 
 
-[0838D] {#pl.61.0838d}
+[838D] {#pl.61.838d}
 « Sed quanam causa? Num quod non receperit ipsum inter clericos in Ecclesia, quem ab alio ordinatum esse sciebat: idque sit quod idem Paulinus ait: Urbici papae superba discretio?
 « Vel fortasse ideo Siricius illi succensuit, quod ordinatus statim fuerit ex laico presbyter: quod ne fieret a quovis episcopo, idem Siricius data epistola ad orthodoxos, adhibita contestatione, admonuisset? At si hoc crimen fuit, in episcopum Barcinonensem Lampium culpa rejicienda fuit. Paulinus enim, ut ipse saepe testatur, vim passus est. Sed et in tanto viro veniale hoc, sicut in Ambrosio et aliis, qui non ad presbyteratum tantum, verum etiam ad episcopatum ex laicis catechumenis inviti provecti sunt.
 
 
-[0839A] {#pl.61.0839a}
+[839A] {#pl.61.839a}
 « Verum cum haec omnia quae passus est Romae Paulinus, idem ipse livori tantum adscribat et invidiae, illud opinandi haud levem affert occasionem, nimirum, quod adveniente ipso Paulino Romam post tam longum spatium temporis, omnium oculi in ipsum conversi fuerint, obstupescentium prae miraculo, cum viderent consularem virum presbyterum factum, mox in monachum transformandum, celebri concursu tum civium, tum etiam exterorum frequentatum officiis. Etenim ejus fama illis veluti quodam classico excitatis, factus est ad eum invisendum frequens undique concursus, non Romanorum dumtaxat civium, sed et peregrinorum antistitum, ex partibus etiam transmarinis properantium; nec privato tantum munere, sed etiam publicarum functione legationum. Haec, inquam, tot tantaque nonnullorum moverunt invidiam, ut ait, livorem induxerunt, excitarunt et iram: cum ille pacis filius sic male affectis animis nullo opportuniori remedio, ut ipse addit, occurrendum putavit, quam maturata ab urbe discessione. Quod et faciendum Severo proposuit, qui tunc in patria iisdem invidiae ictibus vexabatur. » ROSVEYDUS.
 
 
-[0839B] {#pl.61.0839b}
+[839B] {#pl.61.839b}
 Not. 15. Afri quoque ad nos episcopi. --Paulinus infra, epistola 46 ad Romanianum, meminit Africanorum episcoporum, a quibus litteras acceperat: Inde epistolas receperamus, id est Aurelii, Alypii, Augustini, Profuturi, Severi, jam omnium pariter episcoporum. ROSVEYDUS.
 Not. 16. Patroni Dominaedii mei Felicis. --Idem epist. 13, panegyrico 3 in Felicem, Et celebrare diem datur, et spectare Patroni Praemia . . . . . Et Natal. VII, saepe. Item Nat. VIII.
 
 
-[0839C] {#pl.61.0839c}
+[839C] {#pl.61.839c}
 Patroni dicti veteribus Christianis sancti praecipue tutelares, S. Augustino, lib. de Cura pro mortuis, cap. 4, 18; S. Ambrosio, lib. X in Lucam, c. 21; Prudentio, hymn. 1 et 2 peristeph.; S. Eulogio in Apologet., etc. CANGIUS in Glossar. Lat., tom. III, pag. 205.
 Not. 17. Dominaedii mei Felicis. --Felicem Nolanum vocat Dominaedium, quasi Dominum aedis seu basilicae Nolanae. Sic epist. 9: Natalitium de mea solemni ad Dominaedium meum cantilena; et epistola 10: In quo personis puerorum ac virginum choris vicini Dominaedii nostri Felicis culmina resultabant; et epist. 12: Basilica igitur illa, quae ad Dominaedium nostrum communem patronum, in nomine Domini Christi jam dedicata celebratur; et epist. 28, quae est ad Victricium: Quem Dominus experiri voluit potentiam apud se sancti sui confessoris, dilectissimi Felicis Dominaedii nostri. Item Natali 7: Quam quod mihi tectis Ipse meis quibus est, idem Dominaedius egit. Quod non monerem, nisi viderem Ambrosium Leonem lib. II de Nola, cap. 11, hic lapsum, qui existimavit 874 tempore Paulini Deum a Nolanis dictum Dominaedium, quod verbum, inquit, in ore jurantium ac invocantium Deum usque ad nostra tempora servatum audimus. Non recte Parisina editio hic Domini ac Ducis, loco Dominaedii, exhibet. ROSVEYDUS.
 
 
-[0839D] {#pl.61.0839d}
+[839D] {#pl.61.839d}
 Not. 18. Panem Campanum de cellula nostra tibi pro eulogia misimus.--Eulogiae privatim quas episcopi ac presbyteri ultro citroque dabant et accipiebant, ab ipsis a quibus mittebantur benedictione consecratae, et ut plurimum panes benedicti ab iis appellantur. Mittebantur etiam cum litteris salutatoriis, quarum formulam exhibet Marculfus lib. II, form. 42, 43, 44. De hujusmodi eulogiis ac panibus benedictione consecratis agunt S. Basilius in Regula, c. 133; Paulinus Nolanus in epistola ad Alypium et in epist. ad Romanianum: S. Fructuosus in Regula, c. 23; Regula S. Columbani, c. 10; Regula Magistri, cap. 76; Gregorius Turon., lib. IV hist., cap. 16, lib. V, c. 14, lib. VI, cap. 5, lib. VIII, c. 2, 20, lib. X, c. 16, de Gloria confessorum, c. 31; Fortunatus lib. XI, poem. 8, 11; Hincmarus Remensis in Capitul. ad presbyteros parochiae ( id est dioecesis) suae, cap. 7, 16, et alii quamplures.
 
 
-[0840A] {#pl.61.0840a}
+[840A] {#pl.61.840a}
 Eulogiae vocabulo etiam donati panes qui in ecclesia offerebantur ad sacrificium et benedicebantur, ex quibus pars aliqua seligebatur ad Christi corpus conficiendum. Distribuebantur autem eulogiae istae iis qui ob impedimentum quodpiam diebus festis et Dominicis communicare non erant parati, ex decreto Pii PP. apud Burchardum, lib. V, c. 27, et concilio Nannetensi, c. 9, atque adeo ipsis catechumenis, qui jus sumendae Eucharistiae non habebant: quibus id erat loco sacramenti, vel etiam sacramentum quoddam, uti appellat S. Augustinus lib. II de peccat. Remiss., cap. 26, laxiore videlicet notione, quia precibus sanctificabatur. Hinc panis benedictus fieri vetatur in die Paschae et in festivitatibus quibus solent et debent corpus Christi recipere Christiani; in praeceptis synodalibus Petri de Collemedio archiepisc. Rotomag. (quod etiamnum observatur die Paschae in illa dioecesi) Distribuebatur (inquam) post missam per sacerdotem cunctis praesentibus paulo ante dimissionem. Leo IV PP. de Cura pastorali: Eulogias post missas in diebus festis plebi distribuite. Et summa cum animi submissione et cultu ex manu sacerdotis oris osculo prius salutata recipiebatur, ut testatur Cabasilas. Quippe, ait S. Augustinus lib. II de peccatorum Remissione, cap. 26: Hic panis, quamvis non sit corpus Christi, sanctus est tamen, et sanctior cibis quibus alimur. Unde θεῖος ἄρτος, divinus panis, dicitur Pachymeri lib. V Hist., cap. 8. Atque inde, quemadmodum sacra Eucharistia a jejunis manducabatur; et si quis jejunus non esset, et si acciperet, vicino porrigebat ad manducandum: quod etiamnum observari in Ecclesia Graeca tradunt Allatius lib. III de Eccles. Occid. et Orient. Consensu, cap. 9, § 1, et Goarus ad Euchologium. De eulogiis post missam distributis agit etiam Pius Papa et martyr lib. II quinque libror., c. 117, et ex eo Hincmarus in Capitulis presbyteris suae parochiae datis anno 752, cap. 7: Ut de oblatis quae offeruntur a populo, et consecrationi supersunt, vel de panibus quos deferunt fideles ad ecclesiam, vel certe de suis, presbyter convenientes partes incisas habeat in vase nitido et convenienti, ut post missarum solemnia, qui communicare non fuerunt parati, eulogias omni die dominico et in diebus festis exinde accipiant; et illa unde eulogias presbyter daturus est ante in haec verba benedicat, et sic accepturis distribuat, etc. Eadem habent concilium Nannetense an. 895, c. 9, et Regino de Vita et Conversatione presbyterorum, c. 61.
 
 
-[0840C] {#pl.61.0840c}
+[840C] {#pl.61.840c}
 Eulogiarum primam institutionem synodo Antiochenae sub Constantio celebratae videtur adscribere Balsamon ad can. 2; sed illas antea in usu fuisse ex scriptoribus constat. Vide S. Augustinum, lib. III contra Petilianum, cap. 16. Atque haec quidem eulogias publicas spectant, quae scilicet populo post peractam sacram liturgiam distribuebantur. CANGIUS in Glossar. Lat., pag. 290 et 291, tom. II, n. 2. Qui de variis eulogiis plura scire voluerit consulat idem Glossarium, pagg. iisdem et seqq.
 
 
-[0840D] {#pl.61.0840d}
+[840D] {#pl.61.840d}
 Not. 19. Apophoretum. --Ita olim scriptum apophoretum, ἀποφόρητον. Nota, apophoreta pro muneribus a convivio referri solitis Suetonio in Caligula, cap. 55; in Vespasiano, cap. 29; Martiali, inscriptione libri ultimi; Lampridio in Heliogabalo; veteri Scholiaste Juvenalis ad mustacea, sat. 6. Item pro donis datis in munerum editione et dignitatum votis, Symmacho lib. XI, epist. 81, libro V, epist. 56, libro IX, epist. 59. Quam vocem veteres Patres in spiritalibus suis conviviis et sacris muneribus usurparunt.
 De conviviis Ambrosius Exhortatione ad Virgines: Qui ad convivium magnum invitantur, apophoreta secum referre consueverunt. Ergo ad Bononiense invitatus convivium, 875 ubi sancti martyris (Agricolae) celebrata translatio est, apophoreta vobis plena sanctitatis et gratiae reservavi: quae repetit epistola 55 cum reliquias clavorum, sanguinis et crucis martyrum Vitalis et Agricolae Bononia redux Mediolanum secum detulisset. Idem in caput I epistolae D. Pauli ad Romanos: Ad Evangelium omnes invitati apophoreta duplicia consequuntur. Remissam enim peccatorum accipiunt, et filii Dei fiunt. Zeno quoque Veronensis sermone 1 ad Neophytos post baptisma, agens de convivio spiritali, ad quod Veteris Novique Testamenti viri sancti symbolam conferunt, ultimam Zachaei symbolam pro apophoretis habet: Zachaeus sine mora quadruplicia expungit apophoreta.
 
 
-[0841A] {#pl.61.0841a}
+[841A] {#pl.61.841a}
 De triumphis principum et magnis votis, Ambrosius Exhortatione ad Virgines de S. Agricolae translatione: Apophoreta autem solent habere triumphi principum; et haec apophoreta triumphalia sunt. Christi enim nostri triumphi sunt martyrum palmae. Idem in caput III epistolae S. Pauli ad Ephesios: Sicut in magnis votis maximo dantur apophoreta; ita et magnifico manifestato (Christi) mysterio, gaudii et laetitiae causa tam egregio munere donati sunt homines, quod illis satis sit ad copiam salutarem. Augustinus epistola 179: Velationis apophoretum laetissime accepimus, intelligens munus sibi a Proba et Juliana transmissum in gratiam solemnitatis, cum velum virginitatis Demetriadi fuit traditum.
 
 
-[0841B] {#pl.61.0841b}
+[841B] {#pl.61.841b}
 Quia hic Paulinus scutellam buxeam Severo pro apophoreto mittebat, non abs re, quod notat Isidorus, lib. XX Originum, cap. 4, de vasis escariis: Apophoreta a Graecis a ferendo poma vel aliquid nominata: est enim plana. ROSWEYDUS.
 Not. 20. Nigellatum. --Petrus Danesius (monente Frontone nostro), professor olim Parisiensis, ad oram sui libri ita annotarat: « Signinum nigellatum arbitror ab eo dici ea vasa fictilia, quae ab Italis porcellana vulgo vocantur. Fiunt autem ex testis contusis addita calce: quae cum sint foris candida, aeri claro apposita figuras intus nigellas quasi transparentia intuenti ostendunt. » Ita ille. Quae interpretatio si admittatur, et nigellatum et ea vascula de eodem capi debent, per quae alia quaedam, quae pueris suis demandaverat, mitti optarit. At vero alicui videatur Paulinum expetere ad se mitti nigellatum per ea vascula quae pueris demandaverat, id est per vasa fictilia, ut mox explicat. Quare si quis per nigellatum vel vinum nigellum, vel oleum, vel liquamen aliquod intelligat, non ille fors a mente Paulini aberrabit. Certe haec talia vasis quoque fictilibus condi solita, nimis quam notum. Nec infrequens sibi mutuo nunc oleum, nunc muriam mittere, ut patet Ausonii epistola 21 ad Paulinum. Olei frequens apud monachos usus. Paulinus epist. 3 ad Severum: Parcimoniae curam gerens, facilem nos victum cibo simplici capere, coctis in gutta olei et aquae copia pultibus, docuit. Nonnemo fors per nigellatum intellexerit olus atrum, quod condi et condiri solet in ollis fictilibus. Columella lib. XII, cap. 56. Propius vero, nigellatum esse oleum ex nigella, quae μελάνθιον, unde oleum melanthinum, Actuario lib. VI, cap. 10 de Methodo medendi. Paulinus autem variis subditus infirmitatibus oleo medico opus habuit; unde epistola 3 ad Severum laudat obsequium Victoris, quod membris ejus unctor fuerit. ROSWEYDUS.
 
 ### IN EPIST. VI.
 
 
-[0841D] {#pl.61.0841d}
+[841D] {#pl.61.841d}
 IN EPIST. VI.
 Not. 21. Uno pane vivamus. --De Eucharistia intelligit, quam Christus in pane et vino in unitatis symbolum instituit. Cyprianus, epistola 63 ad Caecilium, cap. 6: Quemadmodum grana multa in unum collecta, et commolita, et commixta, panem unum faciunt; sic in Christo, qui est panis coelestis, unum sciamus esse corpus, cui conjunctus sit noster numerus et adunatius. Idem, epistola 76 ad Magnum, cap. 2: Quando Dominus corpus suum panem vocat de multo rum granorum adunatione congestum, populum nostrum, quem portabat, indicat adunatum: et quando sanguinem suum vinum appellat, de botris atque acinis plurimis expressum atque in unum coactum, gregem item nostrum significat, commixtione adunatae multitudinis copulatum.
 
 
-[0842A] {#pl.61.0842a}
+[842A] {#pl.61.842a}
 Praeclare S. Chrysostomus, homilia 24 in caput X ad Corinthios I: Τί γὰρ λέγω κοινωνίαν, φησί; αὐτό ἐσμεν ἐκεῖνο τὸ σῶμα. Τί γάρ ἐστιν ὁ ἄρτος; σῶμα Χριστοῦ. Τί δὲ γίνονται οἱ μεταλαμβάνοντες; σῶμα Χριστοῦ, οὐχὶ σώματα πολλὰ, ἀλλὰ σῶμα ἕν. Καθάπερ γὰρ ὁ ἄρτος ἐκ πολλῶν συγκείμενος κόκκων ἥνωται, ὡς μηδαμοῦ φαίνεσθαι τοὺς κόκκους, ἀλλ εἶναι μὲν αὐτοὺς, ἄδηλον δὲ αὐτῶν εἶναι τὴν διαφορὰν τῆ συναφεία· οὕτω καὶ ἀλλήλοις καὶ τῶ Χριστῶ συναπτόμεθα. Οὐ γὰρ ἐξ ἑτέρου μὲν σώματος σὺ, ἐξ ἑτέρου δὲ 876 ἐκεῖνος τρέφεται, ἀλλ ἐκ τοῦ αὐτοῦ πάντες. Quid enim, inquit, dico communicationem? Sumus ipsum illud corpus. Quid enim est panis? Corpus Christi. Quid autem fiunt, qui sumunt? Corpus Christi; non corpora multa, sed unum corpus. Quomodo enim panis ex multis granis compositus est unitus, ut nusquam appareant grana, sed sint quidem ipsa, non manifesta autem sit eorum differentia propter conjunctionem: ita etiam inter nos et Christo conjungimur. Non enim ex alio quidem corpore tu; ex alio autem ille nutritur, sed ex eodem omnes.
 
 
-[0842B] {#pl.61.0842b}
+[842B] {#pl.61.842b}
 Augustinus, feria 2 Paschae de Sacramentis fidelium, apud Gratianum de Consecratione dist. 3, cap. 36: Panis iste indicat unitatem. Sic et vinum in multis racemis fuit, et modo unum est, unum est in suavitate calicis post pressuram torcularis. Idem tract. 26 in Johan.: Propterea quippe, sicut etiam ante nos intellexerunt homines Dei, Dominus noster Jesus Christus corpus et sanguinem suum in iis rebus commendavit, quae ad unum aliquid rediguntur ex multis. Namque aliud in unum ex multis granis conficitur, aliud in unum ex multis acinis confluit. Ibidem ante: Non potest vivere corpus Christi nisi de spiritu Christi. Inde est quod exponens nobis apostolus Paulus hunc panem, Unus panis, inquit, unum corpus multi sumus (I Cor. X, 17) . O sacramentum pietatis, o signum unitatis, o vinculum caritatis! Et mox: Litigabant utique ad invicem Judaei, quoniam panem concordiae non intelligebant, nec sumere volebant. Nam qui manducant talem panem, non litigant ad invicem; quoniam unus panis, unum corpus multi sumus. Idem epistola 59 ad Paulinum: Voventur autem omnia quae offeruntur Deo, maxime sancti altaris oblatio; quo sacramento praedicatur nostrum aliud votum maximum, quo nos vovimus in Christo esse mansuros, utique in compage corporis Christi. Cujus rei sacramentum est, quod unus panis, unum corpus multi sumus. Idem in psalmum CXLVII: Unus panis, unum corpus multi sumus. Ipse dicit. Ergo si unus panis totum corpus Christi, membra Christi frusta panis sunt. Hinc olim sibi invicem panem in unitatis et unanimitatis symbolum mittebant, ut ad epistolam (quartam docui. ROSWEYDUS.
 
 ### IN EPIST. VII.
 
 
-[0842C] {#pl.61.0842c}
+[842C] {#pl.61.842c}
 IN EPIST. VII.
 
 
-[0842D] {#pl.61.0842d}
+[842D] {#pl.61.842d}
 Not. 22. Profuturi. --Ad hunc exstat epistola Augustini 149, quem fratrem vocat, indicans episcopum esse. Narrat defunctum Megalium, cujus primatus successorem disponebat Profuturum. ROSWEYDUS.
 Not. 23. Severi. --Paulinus et Therasia Romaniano epist. 46: Sanctorum et carissimorum virorum inde (ex Africa) epistolas receperamus, id est Aurelii, Alypii, Augustini, Profuturi, Severi, jam omnium pariter episcoporum. Severus hic est episcopus Milevitanus, cujus meminit Augustinus epist. 34, scribens ad Paulinum et Therasiam: Beatissimus frater Severus de condisciplinatu nostro Milevitanae antistes Ecclesiae, bene apud eamdem civitatem cognitus, debito nobiscum officio sanctitatem vestram salutat. Ipse Severus, epistola 37, se Augustini discipulum fuisse profitetur: Deo gratias, frater Augustine, cujus donum est, quidquid in nobis bonorum gaudiorum est Cui respondet Augustinus epist. 133. Meminit ejusdem Severi tamquam Milevitani episcopi epist. 129 ad Olympium, et epistola 110 (quae potius Acta sunt designando sibi Eradio successore) meminit Severi jam mortui, cui successorem, quem ipse Severus designaverat, dedit. ROSWEYDUS.
 
 
-[0843A] {#pl.61.0843a}
+[843A] {#pl.61.843a}
 Not. 24. Coepiscopus Augustinus est. --Vox coepiscopus accipitur pro eo episcopo quem coadjutorem vocamus, ut et apud S. Augustinum epist. 34. Vide quid de chorepiscopis scribat Carolus Cangius in Glossario Lat., tom. I, p. 969.
 Not. 25. Aeschino enim dicitur, quod audit Mitio. --Proverbiali forma dictum ex Adelphis Terentii, ubi Aeschinus adoptatus est a Mitione patruo. ROSWEYDUS.
 
@@ -176,126 +175,126 @@ Not. 26. Ut attingas Christum. --Scriptum est Ephes. V, 14: Ἔγειραι ὁ 
 ### IN EPIST. X.
 
 
-[0843C] {#pl.61.0843c}
+[843C] {#pl.61.843c}
 IN EPIST. X.
 Not. 27. Quasi rhamnus. --Ita legendum, non ramus, uti habebat prima editio. Locus est psalmi LVII, V. 10. Gregorius Nyssenus in eum psalmum: Τὸ χαλεπώτερον ἐν ταῖς ἀκάνθαις εἶδος ἡ ῥάμνος, ἧς ὀξεῖαι μὲν αἱ ἀκμαὶ, συνεχεῖς δὲ αἱ προβολαὶ, βλαπτικαὶ δὲ τῶν προσεγγιζόντων, καὶ ἰώδεις αἱ ἀμυχαί. Species inter spinas omnium difficillima est rhamnus, cujus acutae sunt cuspides, continuae vero prominentiae, et eos qui accedunt propius laedentes; venenosae autem lacerationes. Augustinus ibidem: Quid est rhamnus? Spinarum genus est. Densissimae quaedam spinae esse dicuntur. D. Hieronymus in Habacuc III: Rhamnus plena sentibus, et hericio similis. Et in Aggaei II: Rhamnus spinosus frutex, et arbuscula sentibus uncinisque contexta, quae teneat quidquid attigerit, et retentum vulneret, et vulneratorum sanguine delectetur. ROSWEYDUS.
 
 ### IN EPIST. XI.
 
 
-[0843D] {#pl.61.0843d}
+[843D] {#pl.61.843d}
 IN EPIST. XI.
 Not. 28. Vel ΔΙΩΡΥΧ.--Annotarat in EDIT. Parisiensi nescio quis post finem epist. Διωρυχὴ. forte melius διορυγὴ, cum dictio haec fossam et fossatum significet, διωρυχὴ vero parietum perfossionem. Hoc enim loco, ni fallor, imitatur S. Paulinus locum illum ex Gen. II, cap. de fluvio illo, qui de paradiso egressus dividebatur in quatuor capita. Et negandum quidem non est,διορυγὴν significare fossam, id quod inter alios docet Plutarchus initio vitae Fabii Maximi: Οὕτω γὰρ μέχρι νῦν αἱ διορυγαὶ φόσσαι· sed in veteribus Plutarchi codicibusδιόρυγες scribitur: Sic enim ad hoc usque tempus διόρυγες fossae dicuntur: quae verba omissa sunt ab utroque Latino interprete, Guarino et Cruserio, non a Gallico Amyoto. Sed et διώρυξ dicitur fossa ducta a flumine, quam lectionem hic exhibet ms. P. in quo erat, Israel dioraχy. Ecclesiastici XXIV, 41:Κἀγὼ ὡς διώρυξ ἀπὸ ποταμοῦ, καὶ ὡς ὑδραγωγὸς ἐξῆλθον εἰς παράδεισον. Et ego sicut fossa de flumine, et sicut aquaeductus exivi in paradisum. Vulgata Lat.: Ego quasi fluvii dioryx, et sicut aquaeductus exivi de paradiso. Ubi notandum, licet cum Graecis quae nunc exstant, ἐξῆλθον εἰς παράδεισον minus conveniant quae profert Paulinus a paradiso fluit, convenire tamen cum Vulgata, exivi de paradiso, fortasse quod ejus autor legerit ἐξῆλθον ἐκ παραδείσου. DUC.
 
 
-[0844A] {#pl.61.0844a}
+[844A] {#pl.61.844a}
 Not. 29 Humeris suis. --Parabola haec pastoris, ovem humeris suis ad ovile reportantis, erat olim expressa in sacris calicibus Tertullianus libro de Pudicitia, cap. 6: Procedant ipsae picturae calicum vestrorum, si vel in illis perlucebit interpretatio pecudis illius, utrumne Christiano an ethnico peccatori de restitutione colliniet. Ibidem, cap. 10: Cui ille, si forte, patrocinabitur pastor, quem in calice depingis, etc., de quo nihil libentius bibas quam ovem poenitentiae secundae. Hac specie Christus in hagioglyptis Romanis saepius occurrit. Expressit olim Philippus Winghius, curiosus omnis antiquitatis indagator, cujus ectypon par fratrum antiquitatem ecclesiasticam aeque admirantium et amantium, Antonius et Hieronymus Winghii, ille abbas Laetiensis, hic canonicus Tornacensis, ad me misere
 
 
-[0844B] {#pl.61.0844b}
+[844B] {#pl.61.844b}
 Ad exemplum Christi humeris ovem deferentis, jam olim hodieque quidam episcopi, quibus id pontifex indulget, pallium ex ovis lana confectum humeris deferunt. Cujus mysterium egregie explicat Isidorus Pelusiota lib. I, epistola 136 ad Herminum comitem:Τὸ δὲ τοῦ Ἐπισκόπου ὠμοφόριον ἐξ ἐρίου ὂν, ἀλλ οὐ λίνου, τὴν 878 τοῦ προβάτου δορὰν σημαίνει, ὅπερ πλανηθὲνζητήσας ὁ Κύριος, ἐπὶ τῶν οἰκείων ὤμων ἀνέλαβεν. Ὁ γὰρ Ἐπίσκοπος, εἰς τύπον ὢν τοῦ Χριστοῦ, τὸ ἔργον ἐκείνου πληροῖ· καὶ δείκνυσι πᾶσι διὰ τοῦ σχήματος, ὅτι μιμητής ἐστι τοῦ ἀγαθοῦ καὶ μεγάλου ποιμὲνος, ὁ τὰς ἀσθενείας φέρειν τοῦ ποιμνίου προβεβλημὲνος. Καὶ πρόσχες ἀκριβῶς· ἡνίκα γὰρ αὐτὸς ὁ ἀληθινὸς ποιμὴν παραγίνεται διὰ τῆς τῶν Ε ὐαγγελίων τῶν προσκυνητῶν ἀναπτύξεως, καὶ ἐπανίσταται καὶ ἀποτίθεται τὸ σχῆμα τῆς μιμήσεως ὁ Ἐπίσκοπος, αὐτὸν δηλῶν παρεῖναι τὸν Κύριον, τὸν τῆς ποιμαντικῆς ἡγεμόνα, καὶ Θεὸν καὶ δεσπὸτην. Id autem amiculum, quod episcopus humeris gestat, atque ex lana, non ex lino, contextum est, ovis illius quam Dominus aberrantem quaesivit, inventamque humeris suis sustulit, pellem designat. Episcopus enim qui Christi typum gerit, ipsius munere fungitur, atque ipso etiam habitu illud omnibus ostendit, se boni illius ac magni pastoris imitatorem esse, qui gregis infirmitates sibi ferendas proposuit Ac diligenter animum attende. Nam cum ipse verus pastor per adorandorum Evangeliorum apertionem accedit, tum demum episcopus assurgit, atque imitationis habitum deponit; hinc nimirum, Dominum ipsum pastoralis artis ducem, ac Deum et herum adesse significans.
 
 
-[0844C] {#pl.61.0844c}
+[844C] {#pl.61.844c}
 Simili modo Germanus C. P. patriarcha in rerum ecclesiasticarum Theoria: Τὸ δὲ ὡμοφόριον ὃ περιβέβληται ὁ Ἐπίσκοπος, δηλοῖ τὴν τοῦ προβάτου δορὰν, ὅπερ πλανώμενον εὑρὼν ὁ Κύριος, ἐπὶ τῶν ὤμων αὐτοῦ ἀνέλαβε, καὶ σὺν τοῖς μὴ πεπλανημήνοις ἢρίθμησεν. Humerale autem quo episcopus circumdatur, significat ovis pellem, quam errantem cum Dominus invenisset, super suis humeris assumsit, et cum iis quae non erraverant recensuit.
 
 
-[0844D] {#pl.61.0844d}
+[844D] {#pl.61.844d}
 Qui praeterea addit, cur crucibus pallium hoc insignitum sit. Ἔχει δὲ καὶ σταυροὺς, διά τὸ καὶ τὸν Χριστὸν ἐπὶ τοῦ ὤμου βαστάσαι τὸν σταυρὸν αὐτοῦ, ἔτι δὲ καὶ οἱ θέλοντες κατὰ Χριστὸν ζῆν, ἐπὶ τῶν ὤμων αἴρουσι τὸν σταυρὸν αὐτοῦ, ὅ ἐστιν ἡ κακοπάθεια· σύμβολον γὰρ κακοπαθείας ὁ σταυρός Habet autem et cruces, quia Christus super humero ipse quoque gestavit crucem suam. Praeterea etiam qui volunt secundum Christum vivere, super humeris tollunt crucem suam, id est afflictionem: symbolum enim afflictionis crux est. Plura de pallio archiepiscopali videsis apud sacrorum Rituum Scriptores. ROSWEYDUS.
 
 
-[0845A] {#pl.61.0845a}
+[845A] {#pl.61.845a}
 Not. 30. Ebromagum. --Meminit hujus Ebromagi Ausonius civis noster epist. 22 ad Paulinum: Is nunc adusque vectus Ebromagum tuam; hanc quippe lectionem ceteris praeferendam censeo, quarum mentionem facit doctiss. Elias Vinetus, sive Ebromagum, sive Hebromagum, sive Ebromagus legas, quod multa ejusmodi oppida urbesque occurrant in Aquitania et tota Gallia, quae in vocem magus desinunt, ut Argantomagus, Cassinomagus, Carantomagus, ut constat ex Antonini Itinerario et Tabula Peutingeriana, in qua putat Ortelius, Thesaurum suum geographicum conscribens, hanc urbem Ebromagum vocari Eburomagum: sed cum inter Lactoram et Carcassionem collocet Eburomagum illa Tabula, et Iter Jerosolymitanum cum Antonino editum inter Elusionem et Carcassonem, plane diversa videtur esse civitas ab hac Ebromago. Jos. Scaliger, lib. II, cap. 9 Ausonianarum lect., oppidum fuisse vult ad confluentes Duranii et Garumnae, quod quia in modum castrorum horreis publicis et turribus amplificatum fuit ab uno ex posteris Paulini, Pontio Leontio, Burgus vocatum fuit. Sed cum nullo tibicine conjecturam suam fulciat, assentiendum potius videtur Eliae Vineto, qui veteris appellationis vestigiis insistens, infra Burgum et infra Braviam in ripa Garumnae situm vicum nomine Embrau, veterem Ebromagum esse suspicatur.
 
 
-[0845B] {#pl.61.0845b}
+[845B] {#pl.61.845b}
 Neuter tamen Lucaniaci villae Ausonianae verum situm inquirens, admonuit nomen etiamnum retinere pagum ad sinistram Duranii in Oceanum delabentis ripam collocatum, vulgo Lugagnac, quem scimus in ditione esse illustrissimi domini Barraldii, qui vice amiralii Aquitaniae dum θαλασσοκρατεῖ, nuper insignem de piratis, qui totum illum tractum Aquitanicum infestum habebant, victoriam reportavit.
 Lucaniacum Ausonii male collocat in finibus Medulorum Jos. Scaliger popularis noster, quasi Boiis finitimum, cum adversetur ejus epistola 6 in qua non longe a portu Condate constituitur, ac proinde in ripa Duranii, vicinus urbi quam nunc Liburniam vocant: idem colligitur ex epist. 22 ad Theonem. Atqui nec Meduli nec Boii ultra Garumnam aut ad Duranium extenduntur, nec satis sibi constat idem Scaliger, cum, cap. 9 lib. II Ausonian. Lectionum. Lucaniacum ad ripam Duranii, cap. 14, situm fuisse vult, non procul a ripa Garumnae. DUC.
 
 ### IN EPIST. XII.
 
 
-[0845C] {#pl.61.0845c}
+[845C] {#pl.61.845c}
 IN EPIST. XII.
 879 Not. 31. Dulcibus ac speciosis abutitur. --Nove utitur, ne dicam abutitur, vocabulo hoc abuti, Paulinus. Abuti enim hic est non uti. Ita infra, epistola 27, laudat S. Paulum quod esset abutens licito, id est abstinens a mercede Evangelii, quam licite recipere poterat. Ita et Victricium ibidem extollit a licitorum abstinentia: Tua sanctitas non solum de abusione licitorum et abstinentia commodorum visibilium Christianae paupertatis divitem gloriam tenet. Idem epistola 36: Tamen et simplici sensu secundum litteram, cum res postulat, non abutendum est. Hoc loco non abuti est uti, ut ante abuti erat non uti. Hac significatione etiam usurpavit Augustinus epistola 59 ad Paulinum, atque ita explicat locum D. Pauli ad Col. II, 22: Quae sunt omnia in corruptionem per abusionem; ita enim ille: Omnia haec, inquit, magis ad corruptionem valent, cum superstitiose ab eis abstinetur, ut eis homo abutatur, id est non eis utatur secundum praecepta et doctrinas hominum. Graece apud D. Paulum est: Ἅ ἐστι πάντα εἰς φθορὰν τῆ ἀποχρήσει. Vulgatus interpres: Quae sunt omnia in interitum ipso usu, ut videatur legisse χρήσει, quamquam ἀπόχρησις seu abusus significare etiam potest consumtionem usu, ut apud Plautum, Asinaria, act. I, sc. 3: Ubi illa quae dedi ante? abusa sunt. Ita Nonius Marcellus explicat. Boetius quoque in VIII Topic. Ciceronis: Utimur iis quae nobis utentibus permanent, iis vero abutimur, quae nobis utentibus pereunt. Autor incertus de Limitibus ex libro Frontini secundo: Plurimis deinde locis terminos sacrificales non in fine ponunt, sed ubi illos sacrificii potius opportunitas suadet poni, hoc est loci commoditas, in quo sacrificium abuti commode possit. Ubi amicissimus Rigaltius in Glossis suis Agrimensoriis abuti interpretatur, igne consumere. ROSWEYDUS.
 
 ### IN EPIST. XIII.
 
 
-[0846A] {#pl.61.0846a}
+[846A] {#pl.61.846a}
 IN EPIST. XIII.
 Not. 32. Pammachio. --Palladius cap. 122: Ad eum (Pinianum ascetam agentem in Campaniae et Siciliae agris) accessit vir proconsularis, nomine Pammachius: qui cum mundo renuntiasset, vitam egit optimam, et suas opes partim quidem vivus dispersit, partim autem moriens reliquit pauperibus. Hieronymus praefatione in Danielem: Obsecro vos, Pammachi φιλομαθέστατε, et Marcella, unicum Romanae sanctitatis exemplum. Augustinus lib. II contra Pelagium, cap. 3: Sanctus presbyter Ruffinus, Romae qui mansit cum S. Pammachio. Baronius, tomo V, anno Christi 410, Innocentii papae 9, Honorii 16, Theodosii III impp., cum ab Alarico Gothorum rege urbs capta est, ponit Pammachii obitum ex Hieron. praefatione in librum I Comment. in Ezechielem: Ecce subito mors mihi Pammachii atque Marcellae, Romanae urbis obsidio, multorumque fratrum et sororum dormitio nuntiata est. Memoria ejus exstat in Martyrologio III kal. Septembris. ROSWEYDUS.
 
 
-[0846B] {#pl.61.0846b}
+[846B] {#pl.61.846b}
 Not. 33. Amaritudinem luctus. --Quod est in Vulgata Latina Ecclesiastici XXXVIII, 17: Propter delaturam autem amare fer luctum illius uno die. LXX dixerunt: Πίκρανον κλαυθμὸν καὶ ποίησον τὸ πένθος κατὰ τὴν ἀξίαν αὐτοῦ ἡμέραν μίαν. Amarum fac ploratum, et fac luctum secundum dignitatem ejus uno die; et vers. 19: Ἀπὸ λύπης γὰρ ἐκβαίνει θάνατος, καὶ λύπη καρδίας κάμψει. A tristitia enim provenit mors, et tristitia cordis flectet virtutem. Vulgata Latina: A tristitia enim festinat mors, et cooperuit virtutem. Convenit cum textu Paulini, quasi esset καλύψει, nonκάμψει· quod argumento est, eum in Graeco textu Ecclesiastici ita plane legisse, ut autor Vulgatae legit: ideoque non continuo Latinas versio es Scripturae emendandas, vel mutandas ex edito Graeco textu, cum alio antiquiori forte Graeco libro usi fuerint versionum illarum autores. DUC.
 
 
-[0846C] {#pl.61.0846c}
+[846C] {#pl.61.846c}
 Not. 34. Per illam venerabilem regiam. --Intelligit portam primariam basilicae apostolicae D. Petri. Ita regia olim absolute usurpata pro regia seu primaria porta templi, monasterii, triclinii, uti in Onomastico ad Vitas Patrum docui ex Vita Mariae Aegyptiacae, Ennodio, Gregorio Turonensi, Anastasio Bibliothecario. Quibus nunc haec addo. Eusebius lib. VIII Hist. eccles., cap. 4, mediam portam βασιλίδα vocat. Fors huc quoque respicit Isidorus in Glossis: Tullia, media, regia, ut portam mediam, seu regiam designet. Regula magistri ms. cap. 30: Mox clausis ab ostiariis regiis in suis et ipsi jacentes stratis, per horarum silentium et noctis appetant somnum; cap. 47: Ne 880 cum in sola lingua Deum laudamus, in sola regia oris nostri Deum admittamus; cap. 67: Ut videantur de ingressu limine forensi exterioris regiae monasterii in petenda oratione regulam adimplere; cap. 95: Duobus fratribus aetate decrepitis cella intra regias monasterii prope constituatur. Ibidem, Regia monasterii a foris circellum habeat ferreum in fimella, quo ab adveniente concusso, cujuslibet supervenientis intus indicetur adventus. Ita videtur quoque explicandus Anastasius Bibliothecarius in Leone III: In ingressu basilicae supra regias majores fecit imagines ex argento. Item: Fecit in basilica Dei Genitricis ad praesepe in ingressu praesepii regias vestitas ex argento purissimo, pensantes simul libras centum viginti et septem; et super ipsas regias velum modicum fundatum, habentem in circuitu listam de chrysoclavo. Nec non et alia vela Tyria super ipsas regias majores tria in ingressu basilicae cum periclysi de fundato. Bulengerus noster lib. II de Donariis pontificum, cap. 57, priore loco apud Anastasium per regias intelligit structuras quasdam superbias prominentes, in quibus imagines et statuae collocari poterant; posteriore, ornamenta ex auro e argento. Sed cum tot citati autores regias usurpent pro portis primariis, autoritatem quis alterius significationis requirat. Sane vela supra regias seu portas appensa, uti hic meminit Anastasius, videre est in monumentis quibusdam Romanis, quae vetustas reliqua fecit, quorum ectypa quaedam penes me habeo. ROSWEYDUS.
 
 
-[0847A] {#pl.61.0847a}
+[847A] {#pl.61.847a}
 Medio aevo, regiam absque adjuncto, dici solitam primariam portam ostendit ex Ennodio, Gregorio Turon., Anastasio Bibliothecario, altisque scriptoribus Rosweydus in hunc locum, et in Onomastico ad Vitas Patrum. At praecipuam portam basilicae Vaticanae, reginam aliquando nuncupatam fuisse affirmare non ausim sine alio exemplo; quamvis eam lectionem antiquiores editiones praeferant, et Puteanus codex bonae notae ac pervetustus (nunc Regius). Alioquin, utut sit de usu vulgi, potuit Paulinus jure eodem portam illam primariam aut reginam absque adjuncto nuncupare, aut reginam portarum, quo Appiam dixit Statius, reginam viarum, in Surrentino Pollii. CHIFFLETIUS, in Paulino illustrato, pag. 42 et 43.
 
 
-[0847B] {#pl.61.0847b}
+[847B] {#pl.61.847b}
 Not. 35. Per accubitus. --Colligimus vocabulo hoc innui mensas. Notum autem accubita et accubitus Latinis esse quod Graecis ἀνακλιντήρια seu reclinatoria, uti vocantur a Wilramo abbate in Cantica Cantic. cap. II. Ab accumbendo ut hic satis innuitur nota vox. Hinc accubitus et accubita dicta ipsa prandia apud Isidorum, lib. XX Origin., cap. 1, et Papiam, pag. 135. Antiquus est istorum accubitorum usus. Nam cum veteres Christiani communes epulas ut mutuae caritatis indices ac illices, quas ideo ἀγάπας vocabant, in praecipuis anni solemnitatibus invicem, atque ideo in ipsis ecclesiis celebrare solerent, id postea quoad epularum locum improbatum est. Vetitum enim fuit crebris conciliorum canonibus in ipsis sacris aedibusσυνεσθίειν καὶ . . . . . . . . . . aut τὰς ἀγάπας ποιεῖν uti observare est ex synodo Laodic., can. 28, et Trull. can. 74, concilio Antisiodor., cap. 9, Aquisgranensi, cap. 80, S. Bonifacio archiep. Mogunt. in Capit. cap. 21, Attone episc. Basil. in Capit., cap. 22, quod haec paganismum quodammodo saperent, cum paganis solemne esset in festivitatibus suis in templis ipsis publica agere convivia, ut docent Ammianus lib. XXII, et Tertullianus lib. de Conviviis. Epulae porro istae solennes non jam amplius in ecclesiis, sed in adjunctis ad hunc usum aedibus, quas accubitorum nomine donarunt, celebrari coepere. Cujus quidem moris post modum inducti meminit prae ceteris Anastasius Bibliothecarius in Leone IV papa, pag 178, ubi potissimum ejusmodi epulas in Christi natalitiis celebratas perinde observat. Ejusmodi accubitorum ecclesiis adjunctorum meminit idem Anastasius in Gregorio III, pag. 74, et in Leone III, pag. 129, et ibid., pag. 178. CANGIUS, Constantinop. Sacr., pag. 130.
 
 
-[0847C] {#pl.61.0847c}
+[847C] {#pl.61.847c}
 Not. 36. Aquae vivae piscis Christus. --Tertullianus lib. de Baptismo, cap. 1: Sed nos pisciculi secundum ἰχθὺς nostrum Jesum Christum in aqua nascimur. Optatus lib. III adversus Parmenianum de Christo: Hic est piscis, qui in baptismate per invocationem fontalibus undis inseritur, ut quae aqua fuerat, a pisce etiam piscina vocitetur. Cujus piscis nomen, secundum appellationem Graecam, in uno nomine per singulas litteras turbam sanctorum nominum continet, ἰχθύς enim Latine est Jesus Christus, Dei Filius, Salvator. Augustinus, lib. XVIII de Civit. Dei, cap. 23, refert haec ad Sibyllae Erithraeae vel Cumanae vaticinium: Horum Graecorum quinque verborum, quae sunt Ἰησοῦς Χριστὸς Θεοῦ Υἱὸς Σωτήρ, quod est Latine, Jesus Christus Dei filius Salvator, si primas litteras jungas, erit ἰχθὺς, id est piscis: in quo nomine mystice intelligitur Christus, eo quod in hujus mortalitatis abysso, velut in aquarum profunditate 881 vivus, hoc est, sine peccato esse potuerit. Versus Graecos, quibus ἀκροστίχῶς haec a Sibylla repraesentantur, habes apud Eusebium in Oratione Constantini, cap. 18. Beda in Lucae caput XXIV: Quid signare credimus piscem assum, nisi ipsum mediatorem Dei et hominum, hominem passum? Ipse enim latere dignatus in aquis generis humani, capi voluit laqueo mortis nostrae, et quasi tribulatione assatus est tempore passionis suae. Idem in cap. XX: Johannis: Piscis assus, Christus est passus. Quomodo homo spiritualis sit piscis assus, vide apud Athanasium, ut circumfertur, quaest. 79. In memoriam Christi vel baptismi monebat olim Christianos Clemens Alexandrinus lib. III Paedag., cap. 11, ut annulis suis piscem insculperent. ROSWEYDUS.
 
 
-[0848A] {#pl.61.0848a}
+[848A] {#pl.61.848a}
 Not. 37. Spectaculum sacer editor exhibebas. --Dabitur, spero, mihi venia, si hic obiter (quia editoris spectaculorum hic mentio est) suggeram locum e libro II Machabaeorum, cap. IV, vers. 19, ubi de quinquennali agone Tyri agitur. Ἀπέστειλεν Ἰάσων ὁ μιαρὸς θεωροὺς, ὡς ἀπὁ Ἱεροσολύμων Ἀντιοχέας, παρακομίζοντας ἀργυρίου δραχμὰς τριακοσίας εἰς τὴν τοῦ Ἡρακλέους θυσίαν. Misit Jason facinorosus ab Hierosolymis viros peccatores portantes argenti didrachmas trecentas in sacrificium Herculis. Valde vereor ne quid vitii in peccatores lateat. Suspicor interpretem scripsisse spectatores, atque ita reddere voluisse Graecum θεωροὺς, quod a θεᾶν spectare deduxerit. Nec aliter habent vetustissima mss. et editiones. Sixtina editio per Caraffam cardinalem procurata θεωροὺς vertit ministros; plenius editio Plantiniana, sacrorum procuratores. Θεωροὶ et spectatores sunt, et spectaculorum editores, seu sacrorum curatores. Posterior significatio huic loco quadrat. Hesychius: Θεωροὶ, οἱ θεοπρόποι, καὶ οἳ θεώμενοι καὶ οἱ φροντίζοντες περὶ τὰ θεῖα Theori, consulentes oracula, spectatores et curatores sacrorum. Idem Θεωροὺς, θεωρητὰς, ἐπόπτας. Theoros, spectatores, inspectatores. Suidas: Θεωροὶ, οἱ εἰς θυσίαν πεμπόμενοι καὶ τὰς ἑορτὰς. Theori, qui ad sacrificia et festa mittebantur. Idem: Θεωροὶ μέν τοι λέγονται οὐ μόνον οἱ θεαταὶ, ἀλλὰ καὶ οἱ εἰς Θεὸν πεμπόμενοι, καὶ ὅλως, τὰ θεῖα φυλάττοντες, ἢ φροντίζοντας οὕτως ὠνόμαζον· ὤρην γὰρ ἔλεγον τὴν φροντίδα. Theori tamen vocantur non solum ipsi spectatores, sed etiam qui ad Deum mittebantur (sive ad ludos edendos, sive ad consulenda oracula). Denique sic vocabant rerum divinarum custodes aut curatores; ὤρην enim ipsam curam dicebant. Pollux lib. I, cap. 1, § 18: Ἰδίως δὲ τὸ ἐκ Δελφῶν καλεῖται Πυθόχρηστον, καὶ οἱ χρώμενοι, θεωροί. Proprie autem Delphicum oraculum, Pythium, et hoc consulentes, θεωροί nominantur. Idem lib. II, cap. 4, § 7: Οἱ γὰρ Πυθῶδε, θεωροὶ καὶ θεωρικὴ ὁδὸς, καὶ θεωρὶς ναῦς, ἀπὸ τοῦ πρὸς Θεὸν ὀρούειν ἢ ὁρμᾶν, ἢ ὁδεύειν λέλεκται. Nam qui ad Pythium Apollinem sunt, θεωροὶ, id est spectatores, seu potius consultores oraculorum, spectatrix via, et navis theoris dicta est, quod ad Deum impellatur, festinet aut proficiscatur.
 
 
-[0848C] {#pl.61.0848c}
+[848C] {#pl.61.848c}
 Atque hanc conjecturam meam cum Serario nostro olim proposuissem, statim damnavit suam, qua precatores legendum suggesserat. Sed morte praeventus emendare non potuit. ROSWEYDUS.
 Not. 38. De hac tua, ut dici solet, pera. --Proverbii specie dictum, cum suo sumtu quis quidpiam facit. ROSWEYDUS.
 Not. 39. Et apostolico eminus solio coruscans. --Cave intelligas hic per solium, sedem seu cathedram apostolicam. Intelligit locum, quo conduntur apostolorum corpora. Ita Paulinus Natali 9, pag. 609: Qui sua fulgentis solii pro limine Felix. Et in fragmento Nat. 9, de Felicis Nolani humiliore tumulo: Et magni solium breve confessoris adorat Jugiter e variis congesta frequentia terris. Et in carmine quod ex suburbana S. Felicis ecclesia exscripsit P. Sirmondus ad Sidonii lib. IV, epist. 18: Sic et dilecti solium Felicis honorans. Quod sublime solum est Ambrosio, in Monumentis Christianis apud Gruterum de Nazarii solio: Et sublime solum martyris exuviis. Qui locus et confessio dictus. Martyrologium Romanum prid. non. Julii: Cum ad confessionem B. Pauli die octavarum apostolorum oraret. Cassiodorus Variarum lib. X, epist. 2: Tenemus aliquid apostolorum proprium, si peccatis dividentibus non reddatur alienum: quando confessiones illas, quas videre universitas appetit, Roma felicior in suis finibus habere promeruit. Ejus vocis frequens usus in Anastasio bibliothecario, uti in Hilaro papa, Sixto, etc.
 
 
-[0849A] {#pl.61.0849a}
+[849A] {#pl.61.849a}
 In absida erat hic locus. Evodius lib. I, cap. 3 de Miraculis B. Stephani: Cum in loco absidae supra cathedram velatam essent reliquiae constitutae. Gregorius Turonensis de Gloria confessorum, cap. 96: Ante vitream absidam, qua sancta (Albini) concluduntur membra sedebat. Idem in libro de Vitis Patrum in Gregorio Lingoniensi episcopo, 882 cujus reliquias Tetricus episcopus transferre volebat: Ante altare basilicae fundamenta jacit, erectaque absida miro opere construit et transvolvit.
 Nec procul erat ab altari: quia ex vetere usu martyrum corpora sub altari condebantur, secundum illud Apocalypsis cap. VI: Vidi subtus altare animas interfectorum propter verbum Dei, et propter testimonium quod habebant. Unde confessio altari jungitur ab Anastasio Bibliothecario in Sixto III: Fecit confessionem B. Laurentii martyris cum columnis porphyreticis, et ornavit transendam, et altare, et confessionem sancti martyris Laurentii de argento purissimo. ROSWEYDUS
 
 
-[0849B] {#pl.61.0849b}
+[849B] {#pl.61.849b}
 Vide not. 304.
 Not. 40. Quare praetento nitens atrio. --Fuit hic porticus marmorea, nunc magna ex parte diruta, quadrangularis formae quam Domino I tanta magnificentia ornavit, ut paradisus appellaretur. De quo loco ita Paulus diaconus lib. V, cap. 31: Domnio pontifex Romanae ecclesiae locum, qui paradisus dicitur, ante basilicam B. Petri, candidis lapidibus marmoreis mirifice stravit. Ita Attilius Serranus de 7 Urbis Ecclesiis, cap. 1, agens de ecclesia S. Petri in Vaticano. An locus ille a tempore Domnionis seu Doni papae ob eam causam paradisus dictus sit, equidem nescio. Paria Diacono habet Anastasius in Dono I: Hic atrium B. Petri apostoli superius, quod paradisus dicitur, estque ante ecclesiam in quadriporticum, magnis marmoribus stravit: quae totidem verbis repetit Aimoinus lib. IV, cap. 35. Paradisi ante ecclesiam D. Petri meminit quoque Leo Marsicanus lib. II, cap. 9 Chronici Cassinensis, agens de loco sepulturae Othonis II imp.: Romam rediens eodem tempore defunctus est, atque in labro porphyretico sepultus, in atrio ecclesiae beati Petri apostoli, introeuntibus in ecclesia ipsius paradisum ad laevam. Ad Vaticanae ecclesiae atrium seu paradisum referendum epigramma, quod habes in inscriptionibus Gruteri, paginae 1173, hoc titulo: In parad. beati Petri; quod paradisum explicate lege: Quamvis clara fides multum de luminis aula Plusque loci meritis nobilitetur opus, Est tamen his pulcris specialis gratia rebus, Spectantumque oculos ars pretiosa rapit: Johannes hoc comsit opus, quem rite coronat Urbis Romanae pontificalis apex. Sic in ecclesia Laterana ibidem titulo. In paradis. habes quatuor diversa epigrammata, in quibus porticuum et fontium mentio.
 
 
-[0849D] {#pl.61.0849d}
+[849D] {#pl.61.849d}
 Ad Romanam consuetudinem etiam alibi extra Romam, atrium ante ecclesiam ita vocabatur. Leo Marsicanus lib. III, cap. 26 Chronici Cassinensis de ecclesia Cassinensi a Desiderio abbate refecta vel potius exstructa: Fecit et atrium ante ecclesiam, quod nos Romana consuetudine paradisum dicimus. Idem lib. IV, cap. 8, agens de Elgaita Roberti ducis uxore, quae hic sepeliri optavit: In ecclesiae, inquit, paradiso ante basilicam Petri apostoli tumulari oravit. Sic area illa ampla (ut ad Aimoinum notatur a Jacobo de Bruel ) quae est Lutetiae ante primariam aedem B. Mariae, et vulgo le parvis dicitur, in antiquis dicti loci chartis paradisus appellatur. ROSWEYDUS.
 Not. 41. Cantharum ministra manibus et oribus. --Josephus Vicecomes lib. I de Antiquis baptismi Ritibus, cap. 6, locum hunc pro baptisterio ecclesiae Vaticanae adducit, quod a Paulino dicatur in atrio seu vestibulo esse, quo loco olim baptisteria erigebantur, sed cum usum aquae hujus ipse Paulinus exprimat, manibus videlicet oribusque lavandis, apparet alium fontem a baptisterio fuisse. Quare Baronius tomo IV Annalium, anno Christi 384, Damasi papae 18, Valentiniani 9, et Theodosii 6 impp., quod baptismalem Vaticanae ecclesiae fontem ad sepulcrum D. Petri existimaret se ex Prudentio elicuisse (de quo ad eum autorem proxime, Deo dante, inquiremus), alium quoque hic fontem diversum a baptismali agnoscit, quem ipse quoque Damasi operi tribuit. Pari modo labitur Josephus, dum Sidonii hunc locum lib. II, ep. 2 ad Domitium, Huic basilicae appendix piscina forinsecus, seu, si graecari mavis, baptisterium ab Oriente complectitur, ad sacrum baptisterium trahit. Profana haec sunt villae ornamenta. Imposuit illi nomen basilicae, quod hic non ecclesiam, sed profanam augustam domum signat.
 
 
-[0850A] {#pl.61.0850a}
+[850A] {#pl.61.850a}
 Frequens usus apud veteres Christianos fontium seu cantharorum ante ecclesiam, manibus, oribusque lavandis. Eusebius lib. X, cap. 4: Ἱερῶν δ ἐνταῦθα καθαρσίων ἐτίθει σύμβολα, κρήνας ἄντικρυς πρόσωπον ἐπισκευάζων τοῦ νεὼ, πολλῶ τῶ χεύματι τοῦ νάματος, τοῖς περιβόλων ἱερῶν ἐπὶ τὰ ἔσω προϊοῦσι τὴν ἀπόῤῥυψιν παρεχομένας. Fontes ex adversa fronte templi profluentes aqua redundantes positi, quibus omnes, qui in sacros templi ambitus introeunt, sordes corporum 883 abluant: qui fontes sacrosancta baptismatis lavacra repraesentant. Ita Leo ante Ostiensem D. Pauli basilicam, fontem cum cantharo huic usui condidit, de quo hoc octastichum ad Ennodium suum vulgavit primus Sirmondus noster: Unda lavat carnis maculas, sed crimina purgat Purificatque animas mundior amne fides. Quisque suis meritis veneranda sacraria Pauli Ingrederis, supplex ablue fonte manus. Perdiderat laticum longaeva incuria cursus. Quos tibi nunc pleno cantharus ore vomit: Provida pastoris per totum cura Leonis Haec ovibus Christi larga fluenta dedit. De simili fonte intelligendus Ennodius carmine 149, quod inscribitur, De fonte baptisterii S. Stephani, et aqua, quae per columnas venit. Comparata enim haec erant in templi atriis ad usum ingredientium. Paulinus supra epistola 12: Sancta nitens amulis interluit atria lymphis Cantharus, intrantumque manus lavat amne ministro Plebs.
 
 
-[0850C] {#pl.61.0850c}
+[850C] {#pl.61.850c}
 Nempe lavabant olim Christiani manus ante fores templi, ut internae puritatis admonerentur. Insinuat Tertullianus lib. de Oratione, cap. 11: Quae ratio est, manibus quidem ablutis, sed spiritu sordidato orare?
 Sic olim apud ethnicos delubra erant templa cum talibus fontibus. Isidorus lib. XV, cap. 4: Delubra veteres dicebant templa fontes habentia, quibus ante ingressum diluebantur, et appellari delubra a diluendo. Quae expressa ex Servio in II Aen.: Alii dicunt, delubrum esse locum ante templum, ubi aqua currit, a diluendo. Item in IV Aen.: Delubrum dictum propter lacum, in quo manus abluuntur. De hoc ethnicorum ritu pleni poetarum libri.
 
 
-[0850D] {#pl.61.0850d}
+[850D] {#pl.61.850d}
 Fontibus ante templum positis successit apud Christianos vas aquae lustralis, levium peccatorum expiatricis, ad vestibulum templi poni solitum, qua fideles faciem aspergebant. Tale labrum videtur, quod Constantinopoli nuper erutum exhibetur in Inscriptionibus Gruteri, pag. 1046, n. 9, cum hac inscriptione: ΝΙΨΟΝ ΑΝΟΜΗ ΜΑΤΑ, ΜΗ ΜΟΝΑΝ ΟΨΙΝ. Lava peccata, non solum faciem: quod desumtum ex libro VI, cap. 13 Anthologiae veterum epigrammatum, uti monuit doctissimus Rigaltius. Habetur ibi inter cancrinos versus metricos mira dexteritate compositos per repedationem, quos retrograde eosdem relegere est non motis litteris, quos Sidonius lib. IX, epistola 14, recurrentes vocat. Scriptum erat hoc carmen ad Diomedis sepulcrum, quem ego S. Diomedem medicum, quia aegritudinis ibi fit mentio, existimo, qui Nicaeae tempore Diocletiani martyrium subiit, cujus celebris exstat memoria in Menologio Graecorum 16 Augusti, et ex eo in Martyrologio Romano. Cedrenus in Basilio meminit templi, quod Constantinopoli Diomedi martyri erectum erat, quod ille splendidissimis donariis ornavit. ROSWEYDUS.
 
 
-[0851A] {#pl.61.0851a}
+[851A] {#pl.61.851a}
 Vide not. 304.
 Not. 42. Quatuor columnis. --Ita quidem cantharus hic Paulini tempore quatuor columnis ambiebatur: sed post Symmachus octo porphyreticis columnis ornavit, uti nunc conspicitur. Ita Attilius Serranus loco citato. Anastasius in Symmacho tantum haec habet: Cantharum B. Petri cum quadriporticu marmoribus ornavit. Anastasius ms. Bertinianus in Stephano, ubi et liber ille desinit, in fine post consummans, haec addit nondum edita: Interea renovavit in atrio ante fores beati Petri apostoli, qui quadriporticus dicitur, columnas marmoreas octo mirae pulchritudinis sculptas, quae desuper quadris composuit, et aereum desuper collocavit tegumen. ROSWEYDUS.
 
 
-[0851B] {#pl.61.0851b}
+[851B] {#pl.61.851b}
 Not. 43. Superans sanctitate pietatem. --In editionibus Badii et Gravii, civitate pietatem: sed in Parisiensi emendatum fuit, typographico forte correctore, pietate civitatem. Doctissimus Cauchius conjiciebat legendum ipsam superans pietate pietatem. Vera lectio manuscripti P., sanctitate pietatem, ut nimirum paulo ante dixit, quod pietati domesticae praetulerit justitiam caritatis. Maluit scilicet pudicitiae suorum hospitum, quam filiarum suarum consulere, ut pietas paterna suadebat. DUC.
 Not. 44. Labores fructuum. --Vertit, ut est apud Hilarium, Augustinum, Prosperum, Cassiodorum, et vetus Psalterium. Oritur diversitas ex aequivoco nomineκαρπῶν, quod juncturam manus eum cubito significat, et simul fructum. Hieronymus epist. 141: Cum Latini interpretes Graeci verbi ambiguitate decepti, καρποὺς fructus magis quam manus interpretati sint; at in Gallico Psalterio et Vulgata Latina: Τοὺς πόνους τῶν καρπῶν σου φάγεσαι, vertitur, Labores manuum tuarum manducabis; nec aliter Hieronymus ex Hebraeo. DUC.
 
 
-[0851C] {#pl.61.0851c}
+[851C] {#pl.61.851c}
 Not. 45. Consignatus est. --Sapientiae II, 5: Σκιᾶς γὰρ πάροδος ὁ καιρὸς ἡμῶν, καὶ οὐκ ἔστιν ἀναποδισμὸς τῆς τελευτῆς ἡμῶν, ὅτι κατεσφραγίσθη, καὶ οὐδεὶς ἀναστρέφει. Umbrae enim transitus est tempus nostrum, et non est reversio finis nostri, quoniam consignata est, et nemo revertitur. Ita Vulgata 884 Latina, et verbumἐσφραγίσθη retulit ad ἀναποδισμὸν, quod reversionem sonat, non impedimentum, ut in Bibliis Basiliensibus editum est: Paulinus autem retulit ad τελευτὴν, finem, quem consignatum esse dixit, metaphora ducta, ut ait Vatablus, ab iis quae ut rata et firma sint obsignantur. Itaque obsignatus dicitur finis, quod immutari non possit; et reversio occlusa, quoniam, ut ait poeta, inde negant redire quemquam, nec datur ab obitu mortis pedem referre DUC.
 
 ### IN EPIST. XV.
@@ -308,16 +307,16 @@ IN EPIST. XVI.
 Not. 48. Clarorum in ducibus aut philosophis virorum. --ROSWEYD., indicibus: Non capio. Stephanus Claverius ad Claudianum hic per indices nihil aliud signari putat, quam titulos et stemmata nobilitatis. Tibullus: Quid quaque index sub imagine signet.
 
 
-[0852A] {#pl.61.0852a}
+[852A] {#pl.61.852a}
 Quid si totum locum ita legamus? Quibus egregiae clarorum in ducibus aut philosophis virorum virtutes ad nobilem famam, non nisi per labores et pericula emicuisse memorantur. Nempe philosophi per labores, duces per pericula emicuere ROSWEYDUS.
 Not. 49. Extremas veritatis lineas. --ROSWEYD., extremae. An extremas? Terentius Eunucho act. IV, sc. 2: Certe extrema linea Amare haud nihil est. Nannius lib. I Miscellan., cap. 20, id est extremo gradu, seu ordine. Est autem, inquit, ea pars theatri, ubi spectatores sedent, primum divisa in cuneos, postea in lineas, quasi in quaedam intersepta, ne compressio alicubi orta in totum theatrum inundet, et universos spectatores affligat. Unde illud quoque Ovidii ad puellam vitabundam alterius concessus, ait: Cogit nos linea jungi. Hinc ultima linea, pro ultimo ordine; unde et illud, Mors ultima linea rerum. Aliter Erasmus aliique qui de circo scribunt, qui consulendi, si quos haec noscendi lubentia tenet. ROSWEYDUS.
 
 
-[0852B] {#pl.61.0852b}
+[852B] {#pl.61.852b}
 Not. 50. Quasi truncis sensibus. --EDIT. Rosweyd., carens sensibus. Ita ms. Vat. et Fabricii editio. Ante vulgatum quasi truncis sensibus: quod etiam rectum. Claudianus de Bello Getico: Scilicet Arctois concessa gentibus urbe Concidet regnum Rhodano, capitique superstes Truncus erit. Curtius lib. VII: Capite decisso truncum humari jussit.
 
 
-[0852C] {#pl.61.0852c}
+[852C] {#pl.61.852c}
 Not. 51. Patior ex copia. --Graece ἐκ περιουσίας, ex abundanti. Nec opus Claverii lectione, Patior esse copiam. Sic Clemens Alexandrinus lib. I Pedagogi, cap. 6: Ἔξεστι δὲ ἡμῖν ἐκ περιουσίας πρὸς τοὺς φιλεγκλήμονας ἐπαποδύσασθαι. Licet autem nobis velut ex quadam redundanti copia eos aggredi, qui in reprehendendis aliis delectantur. ROSWEYDUS.
 
 ### IN EPIST. XVII.
@@ -325,36 +324,36 @@ IN EPIST. XVII.
 Not. 52. In sede ac sinu domni . . . . . Felicis. --Apud scriptores aevi medii venerationem praecipuam habere appellationem domni, apice uno ex Domini voce rejecto, observarunt pridem viri docti, et tribui vulgo ecclesiastica dignitate fungentibus ac vitae sanctitate insignibus. Ita passim episcopis hanc tribuunt Gregorius M., Paulinus Nolanus, Evodius, Fortunatus, Nicetius Trevir., Avitus Viennensis, Gregorius Turon., Ennodius, Ivo Carnotensis et alii. CANGIUS, in Glossar. tom. II, p. 161, n. 1.
 
 
-[0852D] {#pl.61.0852d}
+[852D] {#pl.61.852d}
 Not. 53. In omni loco dum. --Apud Isaiam prophetam LVIII, 9, haec tantum legimus apud LXX: Ἔτι λαλοῦντός σου ἐρεῖ, Ἰδοὺ πάρειμι. Adhuc loquente te dicet, Ecce adsum. Chrysostom. hom. de Diversis Novi Testamenti Locis, 28, Quales ducendae sint uxores, paulo aliter citat, quasi esset, λαλοῦντός σου ἐρῶ, loquente te dicam, Homiliae item in psalm. IV et Hom. 79 inter eas quae sequuntur homilias ad Antiochenos, in eamdem sententiam hunc prophetae locum profert, ut ostendat in omni loco Deum preces exaudire; 885 licet illa verba, in omni loco, tamquam ex textu Scripturae non addat: Numquid enim est homo, ut locum petas? Deus semper prope est. Adhuc enim loquente te dicam, Ecce adsum. Licet in foro sis, sire in via, sive sis ubicumque, Deo poteris invocato petitionem obtinere. Ita citatur et ab Augustino de Verbis Apost. serm. 3, DUC.
 
 ### IN EPIST. XVIII.
 IN EPIST. XVIII.
 
 
-[0853A] {#pl.61.0853a}
+[853A] {#pl.61.853a}
 Not. 54. Victricio. --Fuit hic octavus inter Rotomagenses episcopos, cujus celebris exstat memoria in Fastis Romanis 7 Augusti: Rotomagii S. Victricii episcopi, qui adhuc miles sub eodem Juliano pro Christo abjiciens cingulum, a tribuno multis tormentis afficitur, et capitis damnatur: sed carnifice, qui ad eum caedendum missus fuerat, caecitate percusso, ipse vinculis solutis liber evasit: postea episcopus factus, Morinorum et Nerviorum gentes indomitas verbi praedicatione ad fidem Christi perduxit, et demum confessor in pace quievit: quae adumbrata sunt ex Paulini ad Victricium epistola 18. Ad hunc exstat epistola 2 decretalis Innocentii papae. ROSWEYDUS.
 Not. 55. Pare Paschasio. --DUC.: Rectius ms. P., pare Paschasio, id est socio et contubernali, sicut dixit idem Paulinus epist. 12 ad Severum: Quosque suo Deus Ambrosio post longa revelat Secula, Protasium cum pare Gervasio.
 ROSWEYD.: Retineri potest patre. Nam vere Paschasius Ursi spiritalis pater fuit. Paulo ante: Per hujus enim ipsius manus genitus, in lectulo baptizatus redit Ita Paulinus Delphinum, qui illi baptismum contulerat, patrem quoque vocat.
 
 
-[0853B] {#pl.61.0853b}
+[853B] {#pl.61.853b}
 Not. 56. Tychicus tuus. --Ita mss. Vat. et Vien. DUC: ms. P., Tyticus tuus: quo fit ut legendum suspicer Tychicus, ut apud Apostolum Ephes. VI, V. 21: Omnia vobis nota faciet Tychicus, carissimus frater, et fidelis minister in Domino. DUC.
 Not. 57. In terra Morinorum. --Huc videtur respicere Augustinus epistola 80 ad Hesychium: Ad Oceani etiam littora in occidentalibus partibus Ecclesiam pervenisse jam novimus. ROSWEYDUS.
 Not. 58. Nervici Littoris. --Retinenda ea lectio conspirantibus libris. Sic Nervicanus tractus et limes Notitiae imperii: qui non mutandus in Ebruicanus, quod Scaligero visum fuit Ausonianarum Lectionum lib. II, cap. 6 et 14, et ex eo Brouvero nostro ad Fortunatum lib. III, carm. 8. Ut Paulini vulgata lectio Notitiae, ita Paulino Notitia lucem praefert. Citat quoque Brouverus noster ex Actis SS. Quintini, Crispiniani et Macrae, Rictium Varum Nervici limitis praefectum. Ortelius quoque in Thesauro geographico Nervicum littus Ebruicano praefert, uti et Velserus explicatione prioris schedae Peutingerianae, cap. 5. Video quoque Scaligerum posteriore Ausonianarum Lectionum editione totum illud de Ebruicano littore omisisse cap. 6, etsi retinuerit cap. 14. ROSWEYDUS.
 
 
-[0853C] {#pl.61.0853c}
+[853C] {#pl.61.853c}
 Not. 59. Et illico antiqui serpentis invidia concitato in furias Tribuno. --Sic. Apoc. c. XX, 2: serpentem antiquum, qui est diabolus et Satanas. Hae voces antiquus et vetustus saepe occurrunt in libris veterum theologorum Christianorum cum de diabolo est sermo. Idem Paulinus Nolanus de eodem loquens ea voce utitur epist. 1, n. 8, caput draconis antiqui; epist. 13 ad Pammachium, n. 15, draconis antiqui cruenta saevitia. Natal. 4 S. Felicis, v. 157, serpens antique; et Nat. 7, v. 83, vetustior hostis. Paulinus alter Petricordias lib. III de Vita et Mira ulis sancti Martini: Ille ait antiquo, serpens distente . . . . . Et lib. VI: Anguis ut antiqui dicum rapuere venenum. Eadem voce utuntur SS. Patres, S. Leo M. serm. 3 de Quadrag.: Non desinit nobis hostis antiquus laqueos peccati ubique tendere; et in epist. ad Demetriadem (alias S. Prosper), antiquus hostis malignius fremit. Hieronymus epist. ad Theophilum, Nequaquam amplius antiquus serpens sibilat. Augustinus in psalm. XXX. Alium habemus inimicum, diabolum, serpentem antiquum. Gregorius M. homil. 27 in Evang., Nec curat antiquus hostis haec faciens, ut terrena tollat, sed ut caritatem in nobis feriat; ita et paulo ante. Item homil. 34 in Evang. ante med., Ille antiquus hostis qui Deo esse per superbiam similis concupivit; et sic in Moralibus saepissime. Bernardus serm. I in die sancto Paschae sub initio: Non meministi, serpens antique, quam confusus abscesseris olim cum dicere praesumsisses, Mitte te deorsum.
 
 
-[0854A] {#pl.61.0854a}
+[854A] {#pl.61.854a}
 Not. 60. Floridas confessorum purpuras. --Vox confessor vario significatu solet accipi saepe eos denotat 886 qui Christum palam coram tyrannis confessi, quolibet poenae genere affecti, superstites tranquillam mortem obierant; interdum cantores et psalmistas, qui sant in inferiori clericorum gradu in can. 11 concil. Carthag. et in Sacramentario S. Gregorii M. Quandoque etiam monachos qui pro expiandis delictis confessionem, seu poenitentiam, abdicata seculari vita, monasticam ineunt; nonnunquam pro confessario usurpatur apud quem peccata deponuntur. Sed hic potissimum dicti confessores qui martyrio vitam pro Christo, quem palam confessi et contestati sunt, finierunt. Praeter Johannem Antiochenum et synodum Orientalem in epist. ad Cyrillum apud Facundum Hermianensem lib. VIII, S. Ambrosius lib. II ad imperatorem Gratianum: Jam satis, omnipotens Deus, nostro exitio, nostroque sanguine, confessorum neces, exsilia sacerdotum, et nefas tantae impietatis eluimus.
 
 ### IN EPIST. XIX.
 
 
-[0854B] {#pl.61.0854b}
+[854B] {#pl.61.854b}
 IN EPIST. XIX.
 Not. 61. Urani. --Baronius tom. V, an. Christi 431, Uranium hunc existimat eum esse qui Paulini discipulus obitum ejus scriptorum monumentis posteritati commendavit, qui tractatus exstat apud Surium tomo III de Vitis sanctorum, 22 Junii. ROSWEYDUS.
 Vide hunc tractatum post elogia immediate ante Vitam S. Paulini.
@@ -364,173 +363,173 @@ IN EPIST. XX.
 Not. 62. Anastasium amantissimum esse humilitatis nostrae. --Baronius tom. V, anno Christi 398, Anastasii papae 1, Arcadii et Honorii impp. 4. Inter haec autem, ait, Anastasius papa, hoc ipso suae sedis exordio, quae tempore praedecessoris perperam facta scisset, magna sollicitudine emendare quamprimum curavit. Quod enim (ut suo loco dictum est) non ignoraret, paulo illiberaliter cum S. Paulino viro clarissimo, qui una cum Therasia conjuge monasticam amplexus vitam in Nolanum agrum secessit, Siricium, cui successit, egisse; ipse simul ac in thronum pontificium evectus est, officiosissimas litteras ad episcopos pro ipso Paulino dedit; quem et omni officiorum genere postea frequentandi nullam penitus occasionem praetermisit. ROSWEYDUS.
 
 
-[0854C] {#pl.61.0854c}
+[854C] {#pl.61.854c}
 Not. 63. Ad natalem suum. --Uti olim imperatores imperii sui ortum seu natalem celebrabant, ita Romani pontifices cathedrae seu episcopatus sui natalem celebrare sunt soliti. Sixtus pontifex ad Cyrillum episc. Alexandrinum anno Christi 430: Ad beatum apostolum Petrum fraternitas universa convenit: ecce auditorium congruens, auditoribus conveniens audiendis. Habuerunt coepiscopi nostri illum gratulationis testem, quem habemus honoris exordium. Sanctae namque et venerabili synodo, quam natalis mihi dies favente Domino congregarat, quia sic credendum est, ipse praesedit. Idem epistola ad Johannem episcopum Antiochenum: Audivit universa fraternitas, quae ad natalis mei convenerat diem, qualiter bono humani generis apostolicae sedis me praeside gratulentur. Hilarius papa in epistola ad episcopos Tarraconensis provinciae: Lectis ergo in conventu fratrum, quos natalis mei festivitas congregarat litteris vestris.
 
 
-[0854D] {#pl.61.0854d}
+[854D] {#pl.61.854d}
 Ea festivitas inter solemnia connumerabatur, veluti illa indicant, quae profert Anastasius Bibliothecarius in Vita Hadriani I: Denique ejus beatitudo fecit et pharum majorem in eadem B. Petri ecclesia in typum crucis, qui pendet ante presbyterium, habentem candelas mille trecentas et septuaginta. Et constituit ut quatuor vicibus in anno ipsum pharum accenderent, id est in Nativitate Domini, in Pascha, in natali apostolorum, et in natali pontificis.
 Primo natalis cathedrae die sermones ab episcopis ipsis habiti. Ita Gregorius Nazianzenus orat. 7; item Nyssenus tomo II operum, Chrysostomus tomo V operum, Ennodius 5 Sacra Dictione. Aliquando aliorum panegyricis laudati: ita Petrus episcopus a Chrysologo sermone 107, Laurentius Mediolanensis episcopus ab Ennodio 1 Sacra Dictione. Quin et anniversario cathedrae die concionem habebant episcopi. Augustinus homilia 24 et 25 ex libro I Homiliarum; Leo sermone 1, 2 et 3. Sic. 30 anno natali sacerdotii seu episcopatus Epiphanii dictio 9 dicta apud Ennodium lib. I Carminum. Vide Ferrarium lib. II de Ritu sacrarum concionum, cap. 35.
 
 
-[0855A] {#pl.61.0855a}
+[855A] {#pl.61.855a}
 Utut natales privatorum episcoporum apud suos celebrati fuerint, unius tantum Petri natalis seu cathedra apud omnes in cultu fuit. Augustinus serm. 15 de 887 Sanctis in festo Cathedrae S. Petri: Institutio solemnitatis hodiernae a senioribus nostris cathedrae nomen accepit, ideo quod primus apostolorum Petrus hodie episcopatus cathedram suscepisse referatur. Recte ergo ecclesiae natalem sedis illius colunt, quam Apostolus pro Ecclesiarum salute suscepit. ROSWEYDUS.
 
 
-[0855B] {#pl.61.0855b}
+[855B] {#pl.61.855b}
 Not. 64. Si Dominus commeatum donaverit.--Commeatus est spatium ac tempus, ut apud eumdem Paulinum epist. 10 ad Delphinum, n. 3, sterilis ficulneae commeatum a Domino vineae deprecatus est. Est etiam licentia seu facultas alicujus rei peragendae; interdum etiam pro abeundi licentia, ut epist. 49 ad Macarium, n. 1, quandoque pro refectione usurpatur. Sed scriptoribus Christianis saepissime est vitae prorogatio, seu facultas vitam producendi a Deo impetrata. Postremo hoc significatu accipiendus est hic locus, sicut et epist. 50 ad Augustinum, n. 14, praestante mihi ac tibi commeatum dierum Christo, et clarissime epist. 13 ad Pammachium, n. 8: Quia spirantis adhuc filii commeatum poterat impetrare. Eodem sensu Paulinus alter in Vita S. Ambrosii. Marius Mercator lib. Subnotat., cap. 7: Si autem Deus vitae commeatum dederit, et ad retractandos hos optimos libros tuos . . . . . tempus indulserit. S. Fulgentius epist. 1 de Conjugali Debito: Sic sum repentina corporis aegritudine correptus, ut febrium violenta nimictas commeatum mihi vitae praesentis auferret, nisi, etc.
 
 
-[0855C] {#pl.61.0855c}
+[855C] {#pl.61.855c}
 Not. 65. Alingonensi Ecclesiae. --Emendandus est ex hoc loco alter epistolae 21 ad Amandum, unum de Alingonensibus dignamini mittere: dicitur enim portus Alingonis, de quo Sidonius Apollinaris epist. 12 lib. VIII ad Trigetium: Post haec portum Alingonis tam piger calcas, ac si tibi nunc esset ad limitem Danubinum contra incursaces Massagetas proficiscendum. Hodie Lengonem vocant urbem, ad sinistram ripam properantis in Oceanum Garumnae sitam, quae septem leucis a Burdigala distat, et nunc ad dioecesim pertinet episcopi Vasatensis, non archiepiscopi Burdigalensis; ad ditionem autem comitis Benangaei et Candalae, postquam hereditario jure successionis vel emtionis ad illum, ab Arnaldo Gartia milite translatum est. Scribit enim Gabriel Lurbaeus in Chronico Burdigalensi, jam ab anno Christi 1170 Lengonem oppidum jure beneficiario cessisse collegium canonicorum, ad fanum S. Severini in suburbio Burdigalae aedificatum, eidem Gratiae et ejus posteris, ea conditione, ut duodecim lampetras die designato quotannis eidem collegio pendant. Sic oppidum istud licet S. Amandi successoribus archiepiscopis sit ereptum, et ecclesiasticae ipsorum jurisdictioni subtractum, rediit tamen ad S. Paulini successores, quorum politicae ditioni subjectum est, quando iidem comites Candalae domini sunt illius feudi ac domicilii, quod fuit olim Paulinorum, quodque Podium Paulini etiamnum vocatur Burdigalae, atque eo nomine primum inter cives Burdegalenses locum obtinent. Nihil ad hunc locum pertinet Alinganiensis ille vicus, quem ex Gregorio Turonensi profert Ortelius; ille enim in territorio urbis Turonicae, non circa Garumnam collocatur cap. 16 Miracul. DUC.
 
 ### IN EPIST. XXII.
 
 
-[0855D] {#pl.61.0855d}
+[855D] {#pl.61.855d}
 IN EPIST. XXII.
 
 
-[0856A] {#pl.61.0856a}
+[856A] {#pl.61.856a}
 Not. 66. Sibi ergo habeat armilausam suam. --Illud genus locutionis, sibi ergo habeat armilausam, usurpavit etiam alibi Paulinus, ut epist. 4: Sibi ergo habeant arrogantiam, sibi divitias, sibi nobilitatem et justitiam suam sola carne Judaei: nobis ad salutem satis est Christus; et epist. 6: Sibi habeant sapientiam, sibi felicitatem suam: nobis inopiam nostram, ut putant, et stultitiam nostram relinquant; et epist. 29: Sibi habeant litteras suas oratores, sibi sapientiam suam philosophi, sibi divitias suas divites, sibi regna sua reges: nobis gloria et possessio et regnum Christus est. Imitatur Plautum, apud quem in Curculione Phaedromus adolescens ait: Sibi sua habeant regna reges, sibi divitias divites: sibi honores, sibi virtutes, sibi pugnas, sibi praelia, dum mihi abstineant invidere. Apud eumdem prologum agit in Aulularia Lar familiaris, cujus hic mentio fit in fine epistolae; at ex Virgilio III Aeneidos illa sunt Aeneae Heleno vale dicentis: Vivite felices, quibus est fortuna peracta Jam sua. DUC.
 
 
-[0856B] {#pl.61.0856b}
+[856B] {#pl.61.856b}
 Not 67. Armilausam suam. --Usus est hac eadem voce epist. 13: Cum praeterea facie non minus quam armilausa ruberet. Numerat inter genera vestium Isidorus lib. XIX Originum, cap. 22: Armelausa vulgo vocata: quod ante et retro divisa atque aperta est, in armos tantum clausa quasi 888 armiclausa, c littera ablata. Vetus interpres Juvenalis sat. 5, vers. 143: Viridem thoraca, armilausam prasinam. Mauritii locum profert ex strategicis doctissimus Rigaltius, ex quo genus fuisse militaris vestis brevioris colligimus, unde et caligas militares minimeque monachales huic tabellario tribuit Paulinus. Sic ergo Mauritius: Ποῖα δεῖ φορεῖν ἱμάτια τοὺς πεζοὺς, εἴτε ζωστήρια Γοτθικὰ, εἴτε ἀρμελαύσια ἔχουσι . . . . μέχρι τῶν γονάτων. . . . Suidas in Etymologico: Ἀρμελαύσιον παρὰ τὸ ἄρμα τὸ ἐπάνω τῶν ὅπλων. Constat ergo non ultra genua fuisse productam vestem hanc, et similem ei quam equites armis superjectam gestant suis insignibus distinctam, quam et tunicam armorum vulgo appellant. cotte d' armes. DUC.
 
 
-[0856C] {#pl.61.0856c}
+[856C] {#pl.61.856c}
 Armilausam.--Armilausa est sagum militare quod thoraci superinduitur; sed vestem militarem hic facit etiam Paulinus, et epist. 13: Cum praeterea facie non minus quam armilausa ruberet. Passio S. Bonifacii martyris edita ab Holstenio: Vir est quadratus . . . . coccinea armelausia indutus. Anastasius Bibliothecarius in Gregor. II, pag. 70, de Luithprando rege Longobard.: Atque sic ad tantam compunctionem piis monitis flexus est, ut quae fuerat indutus exueret, et ante corpus Apostoli poneret, mantum, armilaisiam, balteum, spatam, atque ensem deauratam. Almuciis canonicorum etiam armilausiorum nomen inditum a quibusdam. CANGIUS, in Glossar. Lat., tom. I, pag. 336.
 Not. 68. Nec chlamayde curtalini. --Chlamydem propriam esse militum vestem, docet Nonius, cum paludamentum eam vocari scribit; et Herodianus, cum lib. VII: Πορφυρᾶ χλαμίδι περιβαλεῖν, purpureo paludamento induisse imperatorem milites dixit. Plautus quoque in Pseudolo chlamydatum militem introducit. Ergo curtalinos istos militiam obiisse colligimus, ut indicant etiam jurisconsulti, dum citant legem 14 de Privilegiis eorum qui in sacro palatio, ubi mentio fit militiae cohortalinorum, et Leg. 26, de Cohortalibus principum, et leg. 3 de Officialibus rectorum provinciarum. Nam cohortalini dicebantur apparitores et officiales magistratuum qui provinciis praeerant. Citat et vetus Glossarium Brissonius: Cohortalinus εὐτελὴς θυρωρὸς τοῦ πραιτωρίου, hoc est vilis janitor praetorii. Cujacius etiam praestantissimus J. C. scribens in lib. X codicis, tit. 23, cohortales ait esse perpetuos praesidum apparitores, tum profert locum ex libro XLV Basilicorum, tit. 1, ubi Thalelaeus ex Patricio definit cohortalinos, beneficiarios habentes curam mansionum equorum. Ὁ δὲ μακαρίτης Πατρίκιος τοὺς κορταλίνους καλεῖ μὲν beneficiaros,λέγει δὲ φροντίζειν αὐτοὺς τῶν ἀλλαγῶν τῶν ἵππων, cortalini sunt igitur iidem qui in codice cohortalini dicuntur, quandoquidem quam antiquiores Latini autores cohortem dixerunt vel chortem, locum nimirum in villa tectis circumdatum, quod circa eum pecus coerceatur, id posterioris aevi scriptores curtem vocarunt, hoc est villae partem, vel ipsam villam. Sic in libris Feudorum curtem vel alodem dicuntur vendere, qui villam vendunt; sic Godefridus monachus in Annalibus loquitur: In quadam curte monachorum de Evera latens. In legibus Bajoariorum, cap. 14: Si quis in curtem alicujus intraverit; et in legib. Aleman., tit. 10 Helmodus citatus a Fr. Hotomano in librum de Feudis, in Historia Slavorum lib. I, c. 14: Habuit praeter alia curtes duas nobiles; et cap. 32: Rex consistebat in curte regia Hilgelestein. Abbas item Urspergensis in Frederico I. Et ut annotat idem Hotomanus, curtis pro villa sumitur, ut saepe res ex potiore parte appellantur; deinde magnificae domus rusticae, curtes etiam dictae; et regiae curtes, palatia principum in villis et in urbibus; unde factum ut apud Graecos etiam historicos posterioris aevi, et apud jurisconsultos κόρτη et κούρτη diceretur aula principis. Codinus de Officiis Constantinop.:Ὑπηρετοῦσι δὲ οἱ κορτινάριοι εἰς τὴν τοῦ βασιλέως σκηνὴν ἥτις κόρτη ὀνομάζεται. Ministrant vero cortinarii ad imperatoris tabernaculum, quae appellatur corte. Ut igitur cohortem et curtem confundunt autores, ita hic eosdem cohortalinos, et curtalinos, principum vel praesidum officiales et apparitores Paulinum appellasse probabile est. DUC.
 
 ### IN EPIST. XXIII.
 
 
-[0857B] {#pl.61.0857b}
+[857B] {#pl.61.857b}
 IN EPIST. XXIII.
 Not. 69. Ex abundatia. --Prior locus est Matth. XII, 34, posterior Ecclesiastici XIII, 19, ex duobus Scripturae versiculis conflatus ab Autore:Πᾶν ζῶον ἀγαπᾶ τὸ ὅμοιον αὐτοῦ καὶ τῶ ὁμοίω αὐτοῦ προσκολληθήσεται ἀνήρ. Omne animal diligit simile sibi, et simili sibi copulabitur vir. Proverbium hoc apud gentiles invaluit. 889 Aristoteles Ethicor. 8: Ὅμοιον ὁμοίου ἐφίεται; et Agatho apud Platonem in Convivio:Ὅμοιον ὁμοίω ἀεὶ πελάζει, Simile simili semper adhaeret. DUC.
 
 
-[0857C] {#pl.61.0857c}
+[857C] {#pl.61.857c}
 Not. 70. Deum foeneras. -- ¶ Paulinus noster cum quarto casu dicit, foenerare; cum alii dicant, foenerare alicui, quod est foenori dare. Idem Paulinus epist. 32, n. 19: Amplius est Dominum quam hominem foenerare. Item in serm. de Gazophylacio 34 inter epist., n. 2, Deum foenerat. Et mox, Qui enim foenerat pauperes Domini. Et n. 5, Faeneremus igitur Dominum de donis Domini. Item Cyprianus de Habitu virginum: Patrimonio tuo Deum foenera, Christum ciba; sic enim habent mss. codices, ut adnotat J. F. Gronov. in Observat. Ecclesiast., c. 1. Idem Cyprianus de Orat. dominica: Quando quis miseretur pauperis, Deum foenerat. Et Augustinus serm. 65: Sufficit ad gloriam dantis . . . quod misericordia foeneret Deum, quod pascat in paupere Christum. Et serm. 1 in psalm. XLVIII, n. 9: Foeneres Christum, accipiat in terra parva, ut reddat tibi in coelo multa. Sic verbum istud cum accusativo jungit Martialis lib. I, epigram. 77: Haec omnes foenerat una deos.
 
 
-[0857D] {#pl.61.0857d}
+[857D] {#pl.61.857d}
 Not. 71. Servilium praereptor operum. --Omnino legendum existimo praereptor vel praecerptor. Nempe sedulitate sua omne serviendi officium Paulino praeripiebat, et praecerpebat Victor. Sic epist. 4 ad Severum: Contendam praeripere hospitis gratiam. Et epistola 36 ad Macarium: Stupens laborem sibi sine labore praecerpi. In ms. B. erat praereptor. Sic Ambrosio lib. VI in Lucam, c. 7, praeripere hospitis gratiam. ROSWEYDUS.
 Not. 72. Ex libro enim tuo. --Intelligit librum Severi de Vita S. Martini, ubi, capite 26, narrat humile Martini erga se obsequium: Aquam, inquit, manibus nostris ipse obtulit; quod Paulinus erga Victorem aemulatus est. ROSWEYDUS.
 
 
-[0858A] {#pl.61.0858a}
+[858A] {#pl.61.858a}
 Not. 73. Ad orexim monachorum.--Orexis est cibi appetentia, aviditas, ex Graeco ὄρεξις. Johannes Sarisberiensis lib. VIII Policrat., c. 6: Et quos magis onerare voluerint majoribus oneratos minoribus poculis ingurgitant, et distendunt; et donec rapidam (forte leg. rabidam, ut apud Juvenal.) orexin excutiant, aliquid amicitiae aut festivitati credunt esse subtractum. CANGIUS in Glossar. Lat., tom. III, p. 63.
 Not. 74. Miscuisset in crumilum. --In veteri codice scriptum offendit doctiss. Cauchius in crumilum, in altero etiam Put. legebatur in crubilum: quam ob causam suspicatur idem corrigendum in cumerum, allatis Festi et Horatii locis: cui tamen nequaquam assentior, sed receptam lectionem sic intelligo, ut velit Paulinus spiritualem hunc coquum facile additurum fuisse fabae ac milio reliquas frugum vel seminum species, quarum fit mentio apud Ezechielem, nimirum lentem, et hordeum, et viciam in cumulum, hoc est, ut pultes illae ex faba et milio augerentur hoc cumulo, et ita panes Ezechielis aequarent. Ita locutus est Cicero 2 in Rullum: Accesserint in cumulum manubia nostrorum imperatorum. Porro Ezechielis locus est cap. IV, 9: Λάβε σεαυτῶ πυροὺς, καὶ κριθὰς, καὶ κύαμον, καὶ φακὸν, καὶ κέγχρον, καὶ ὄλυραν, καὶ ἐμβαλεῖς αὐτὰ εἰς ἄγγος ἓν ὀστράκινον, καὶ ποιήσεις αὐτὰ σεαυτῶ εἰς ἄρτον. Sume tibi triticum, et hordeum, et fabam, et lentem, et milium, et siliginem, et immittes ea in vas unum fictile, et facies tibi ex eis panes. Viciam hic vertit Paulinus ὀλύραν de qua Hieronymus: Quam nos viciam interpretati sumus, LXX Theodotioque posuerunt ὀλύραν, quam alii avenam, alii sigalam putant. Vide etiam Isaiae XXVIII, 25, correxit idem Cauchius in illis verbis, sed farina confecit aut milio; quod aptius judicavit, sed panico confecit aut milio; et mox: Fabam introivit panico. Ego vero receptam lectionem in voce panicio nequaquam rejicio, quod eam tueatur Isidorus lib. XVII Originum, cap 3: Panicium dictum, quod in multis regionibus ex eo panis vice homines sustententur, quasi panis vicium. Veriorem tamen etymologiam profert Plinius lib. XVIII, cap. VII: Panicum a paniculis dictum. DUC.
 
 
-[0858C] {#pl.61.0858c}
+[858C] {#pl.61.858c}
 Not. 75. Crumilum -- ¶ Sic reposuimus ex duobus mss. codicibus Belgic. et Vien. Eadem voce usus est Gregorius Turon. de Glor. confess., cap. 98. Adserens, inquit, eum intra Augustidunensem terminum commoratum fuisse, et saepius in hoc vasculo vel olus, vel crumelum coctum cum illo sumsisse. Quid sit autem crumilus seu crumelus, non satis perspectum habeo. Forte legendum, grumulum. A voce enim grumus factum diminutivum grumulus pro qualibet acervatione et strue. A grumus facta gallica vox, grumeau. Vide Dacereum ad Festum in voce grumus, p. 170. Ante erat in editione Rosw. in cumulum.
 Not. 76. Frumentationem. --Desumtum hoc ex psalmo LXXVII, v. 25, ubi Vulgatus habet cibaria: sed Psalter. Rom. et Gallic. et Cassiodorus cum Paulino, frumentationem, Graece est ἐπισιτισμός. Hesychius, ἐπισιτισμὸν, ἐφοδιασμόν. ROSWEYDUS.
 
 
-[0858D] {#pl.61.0858d}
+[858D] {#pl.61.858d}
 Not. 77. In misericordia pingui donec, etc.--Scriptum ergo 890 invenit in textu LXX Paulinus, vel autor illius Latinae versionis, quam sequebatur ἐν ἐλέω πίονι, unde vetus Psalterium et Augustinus habent psal. XCI, 2: In misericordia pingui. Vulgata Lat.: In misericordia uberi. In aliis libris Graecis estἐν ἐλαίω πίονι, in oleo pingui: quod convenit cum Hebraeo, ex quo Hieronymus in oleo uberi. Theodoretus ex Symmacho: Ἡ παλαίωσίς μου ὡς ἐλαία εὐθαλής; Vetustas mea sicut oliva germinans. Idem Paulinus infra epist. 24: Cujus senectus in misericordia uberi requiescat. DUC.
 Not. 78. In protoplastis. --Ita primos parentes Adamum et Evam Graeci Patres appellant a Deo ipso creatos, Clemens Alexandr. III Strom.: Οἷς κατηκολούθησαν οἱ πρωτόπλαστοι τοῦ Θεοῦ. Quas consecuti sunt, qui a Deo primi formati fuere. S. Jo. Chrysostomus lib. I de Providentia: Διὰ τοῦτο καὶ τοῦ παραδείσου τὴν ἀρχὴν ἐξέβαλε τὸν πρωτόπλαστον. Quocirca primum hominem quoque a principio e paradiso expulit; et lib. II: Ἐπὶ τὸν τοῦ πρωτοπλάστου ἔλθωμεν παῖδα. Primi parentis inspiciamus filium; Cyprianus de Habitu virg.: In Scripturis fere omnibus ad protoplastum Deus loquitur. DUC.
 
 
-[0859A] {#pl.61.0859a}
+[859A] {#pl.61.859a}
 Not. 79. Obsutus. --Pro oculos mentis obsitus, quod erat in Paris. EDIT. emendavimus ex mss. et veteribus editionibus, oculos mentis obsutus, quod ita loqui amet Paulinus: κατὰ τοὺς ὀφθαλμοὺς συνεῤῥαμμένος, ut Graeci dicunt ἀποῤῥάπτειν στόμα os obstruere. Sic epistola 6: Pyrenaeus agger nomen magis quam jugum horrendus interjacet; et epist. 7: capillum ad cutem caesi. Virgil. lib. I Aeneid.: Tristior et lacrymis oculos suffusa nitentes. DUC.
 Not. 80. Peccator de anima sua currit. --Ubi scriptum hoc esset, post multum laborem tandem invenimus, nimirum Proverb. VII, 23: Οὐκ εἰδὼς ὅτι περὶ ψυχῆς τρέχει. Nesciens quod pro anima currit. Vulgata Lat.: Et nescit, quod de periculo animae illius agitur. Convenit cum locutione Graecorum, apud quos proverbialiter dicitur, τρέχειν τὴν ἐσχάτην, qui extremum periculum incurrit, et τρέχειν περὶ ψυχῆς. scilicetκίνδυνον, vel δρόμον, vel ἀγῶνα. Profert Budaeus ex Gregorio Nazianz. contra Julianum: Ἤσθετο πολλῶν τῶν περὶ ψυχῆς τρεχόντων. Animadvertit multos animae periculum incurrere. Dionysius Halicarnass. lib. III Antiquit.: Ὁ δὲ ἕτερον νῦν τὸν ὑπὲρ τῆς ψυχῆς ἀγῶνα τρέχει. Nunc non aliam ob causam currit pro capite, hoc est in capitis discrimen adducitur. DUC.
 
 
-[0859B] {#pl.61.0859b}
+[859B] {#pl.61.859b}
 Not. 81. Et homo est, et quis cognoscet eum? -- Locus est Jeremiae, XVII, 9: Βαθεῖα ἡ καρδία παρὰ πάντα, καὶ ἄνθρωπός ἐστι, καὶ τίς γνώσεται αὐτόν; Profundum est cor super omnia, et homo est, et quis cognoscet eum? Hieronymus ex Symmacho, Inscrutabile cor omnium; vir autem quis est qui inveniat illud? Theodoretus in Commentario: Ἀνθρώποις μὲν, φησὶν, ἀκατάληπτα τὰ τοῦ πέλας βουλεύματα, κέκρυπται γὰρ τὰ τῆς καρδίας κινήματα. Ab hominibus quidem comprehendi nequeunt consilia proximi: quia sunt occulti motus cordis. Licet autem de quovis homine plerique intelligant, de Christo tamen exponunt (qui cum homo sit, propter occultam Divinitatem non cognoscatur) una cum Paulino Tertullianus adversus Judaeos cap. 14, et III in Marcion., cap. 7; Cyprianus lib. II, cap. 10 advers. Judaeos; Epiphanius haeresi 30; Ambrosius de Institutione virgin., cap. 16; Augustinus III contra Faustum, cap. 11; Lactantius lib. IV, cap. 13. DUC.
 
 
-[0859C] {#pl.61.0859c}
+[859C] {#pl.61.859c}
 Not. 82. Quia non habitabat. --Sapient. I, 4: Ε ἰς κακότεχνον ψυχὴν οὐκ εἰσελεύσεται σοφία, οὐδὲ κατοικήσει ἐν σώματι κατάχρεω ἁμαρτίας. In maleficam animam non introibit sapientia, neque habitabit in corpore subdito peccato. Reposuerant hoc loco typographici correctores, non habitabit, quod in Scriptura sit κατοικῆσει restituimus ex Bad. et Grav. habitabat. DUC.
 Not. 83. Indicata testatur. --Veteres editiones mendose habebant, judicata testatur pro indicata; sic enim scriptum est, quod narrat Paulinus, licet fallente memoria paululum ab eo discedat, quod de pondere capillorum additur; II Reg. 14, 26: Ὡς ἂν ἐκείρετο, ὅτι κατεβάρυνεν ἐπ αὐτὸν, καὶ ἔστησε τὴν τρίχα τῆς κεφαλῆς αὐτοῦ διακοσίους σίκλους, ἐν τῶ σίκλῶ τῶ βασιλικῶ. Quando tondebatur, quoniam aggravabat in eum, et ponderavit capillum capitis sui ducentos siclos in siclo regio. Vulgata Latina nihil discrepat, ducentis siclis pondere publico: ut via regia dicitur, ἡ λεωφόρος. DUC.
 
 
-[0859D] {#pl.61.0859d}
+[859D] {#pl.61.859d}
 Not. 84. Superposuerunt iniquitates meae caput meum. --In illo versu 5 psalmi XXXVII: Ὅτι αἱ ἀνομίαι ὑπερῆραν τὴν κεφαλήν μου. Vertit etiam Ambrosius. Iniquitates meae superposuerunt super caput meum; et explicat: Supertransierunt caput meum, et supereminent mihi, ut sensus meos deprimant; et S. Augustinus, Sustulerunt caput meum. Vulgata, Supergressae sunt caput meum: quamobrem corrigendae sunt omnes editiones priores quae hic apud Paulinum habent, iniquitates meas. DUC.
 Not. 85. Ros enim. --Locus est Isaiae cap. XXVI, v. 19: Ἡ γὰρ δρόσος παρὰ σοῦ ἴαμα αὐτοῖς ἐστι. Ros qui a te, sanitas 891 ipsis est. Ubi Vulgata: Quia ros lucis, ros tuus. Pagninus et Vatablus: Ut ros olerum, ros tuus. Quae diversitas accidit ex Hebraeo oroth in plurali, quod et lumina et olera vertere potes. Elegans similitudo verbo hoc ambiguo clauditur, quasi dicat: Sicut ros lucis seu antelucanus oleribus et herbis agrestibus gratissimus est, eaque reviviscere facit, ita ros tuus cadens super ossa arida, ea viviscere faciet. Vide ibi Gasparem nostrum Sanctium. Utitur Paulinus et infra epistola 17, 26 et 31, quo posteriore loco Frontonem nostrum consule. ROSVEYDUS.
 
 
-[0860A] {#pl.61.0860a}
+[860A] {#pl.61.860a}
 Not. 86. Ad confusionem malorum --Id est daemonum, quos hic vocat angelos ad seductionem paratos. Atque ita Malum apud Matthaeum cap. VI, v. 13; Sed libera nos a malo, ἀπὸ τοῦ πονηροῦ, multi Patres intelligunt, uti et cap. V Matthaei, v. 37: Quod autem bis abundantius est, a malo est, ἐκ τοῦ πονηροῦ; et cap. XIII, v. 19: Venit malus, ὁ πυνηρός. Tertullianus de Fuga in persecutione cap. 2: Sed erue nos a maligno, id est ne nos induxeris in tentationem, permittendo nos maligno. Hoc lib. de Oratione, cap. 8, dixerat, Sed evehe nos a malo. Ita quoque Chrysostomus, Euthymius, et Theophylactus in cap. VI Matth. Rursus Tertullianus lib. de Poenitentia, cap. 5: Ut denuo malus recuperata praeda adversus Dominum suum gaudeat. Idem libro de Patientia, cap. 11: Certemus igitur quae a malo infliguntur sustinere; et cap. 14: Dissecabatur malus cum Job immundam ulceris sui redundantiam magna aequanimitate distringeret: saepius ita utitur eo libro. Idem de Culto feminarum, cap. 5: Christianus a malo illo adjuvabitur? Idem lib. II ad uxorem, cap. 6: Omnia extranea, omnia inimica, omnia damnata adhaerendae saluti a malo immissa; saepius eodem libro. Cyprianus de Oratione dominica, cap. 10: Quando in tentationibus nostris nihil malo liceat, nisi potestas inde tribuatur; atque ita aliquoties ibidem usurpat. ROSWEYDUS.
 
 
-[0860C] {#pl.61.0860c}
+[860C] {#pl.61.860c}
 Not. 87. Ut aurum cephas. --Sic reposuimus ex ms. P. et editione Badii cum in Paris. et Graviana esset aurum paz, fortasse quod Hebraice legatur Canticor, v, 2: roscho ketem paz. Caput ejus aurum obrizum, ut vertit Pagninus; vel ut Montanus, massa auri obrizi; nam et ita Aquila Graece extulit,λιθέα χρυσίου, lapidea vel massa auri, Theodotio vero,ἐπίσημοι ἐν χρυσίω Insignes in auro. Male Kircherus in suo Indice Hebraico, χρυσίον κεφαλή, aurum caput. nam LXX scripserunt χρυσίον κεφάζ, aurum cephas, ut constat ex Gregorio Nysseno in Canticum homil. 13, qui κεφάζ exponit ἀνόθευτον καὶ πάσης ἐπιμιξίας ἀλλότριον, εἰλικρινὲς καὶ καθαρόν, purum et quod omni mixtura careat, et sincerum. Ambrosius in psalmum CXVIII, octonario 15: Caput ejus aurum cephas. Unde et Aquila petram aurum dixit: Symmachus, lapidem aurum, quod significat stabilem eminentemque sapientiam. Deceptus est fortasse vir sanctissimus, existimans Hebraico in textu fuisse vocem Cephas, quae petram significat, unde nomen S. Petro apostolo: sed sola vox kethem grumam seu massam significat auri, vel frustum auri puri, quale est Indicum, ideoque conjungitur cum voce pas, quae aurum item obrizum sonat. Sunt ergo qui putent ex duabus dictionibus kethem et pas, sive phas ut veteres Hebraei legebant, conflatam fuisse vocem κεφάζ. Alii vero, inter quos Delrius noster, existimant LXX scripsisseχρυσίον ἐκ φάζ, aurum ex Phas, id est ex illa regione advectum, et degenerasse illam dictionem in κεφάζ, sicut Danielis X, 5, Ophas nomen loci esse putat Pagninus, quod scriptum sit Jerem. X. 9: Argentum de Tharsis et aurum de Ophas. LXX dixerunt:Ἀπὸ Θαρσὶς ἥξει χρυσίον Μωφάζ. Ex Tharsis veniet aurum Mophas. Symmachus Proverb. VIII: Κρείσσων καρπός μου χρυσίου Ὠφάζ· Melior fructus meus auro Ophaz. Alii deducunt a radice quod est roborare et confirmare; nam aurum purius redditum est solidius. Vera igitur lectio est cephas, cum Latinam Scripturae editionem sequatur Paulinus e Graeco textu LXX expressam. DUC.
 
 
-[0861A] {#pl.61.0861a}
+[861A] {#pl.61.861a}
 Aurum cephas. -- ¶ Ms. codex Vien., aurum ophaz. Sic Da ielis cap. X, v. 5, apud LXX: Et lumbi ejus praecincti auro ophaz. Sed hic codex Vaticanus LXX et ms. Reg. cum editis tribus habent cephas. Ambrosius de obitu Valent. et serm. 15 in psalm. CXVIII, v. 1, cephas habet ab Aquila petram, a Symmacho lapidem aurum interpretatum, et lib. II de Spiritu sancto in prologo. Vera igitur et optima lectio, aurum cephas.
 Not. 88. Sed hoc ut tu magis intelligis, emendetur. --Ita mss. Vaticanus et Belgicus: ante erat, uti et ms. habet Puteanus, sed hoc, ut tu mavis intelligi, semen detur. Frontoni nostro ὕπουλος videbatur locus et Paulinum forte de semine humano tamquam coagulo verba facere: certe Columella ubi de caseo agit, semen quoddam pro coagulo usurpari scribit. Ita ille. Quia Paulinus hic mentionem facit lactis et vini, item primae nascentium mulctrae, constatque ex antiquis autoribus, olim 892 pueris recens natis et baptizatis lac et vinum datum, videatur fortasse alicui Paulinum alludere ad eum morem, qui in Gallia etiamnum aetate Hugonis Victorini durabat, quo pueris recens natis sub vini specie eucharistia administrabatur. Immo ait suo quoque tempore purum vinum non consecratum loco sanguinis datum, quam consuetudinem sublatam optabat. Ita enim ille lib. I de Caeremoniis, Sacramentis et Observationibus ecclesiasticis, cap. 20, agens de recens baptizato: Si ejus valetudinis est, sacramenta unitatis, id est, corpus et sanguinem Christi accipere debet. Pueris recens natis idem sacramentum in specie sanguinis est ministrandum digito sacerdotis, quia tales naturaliter sugere possunt. Augustinus ad Bonifacium contra haeresim Pelagianorum (Contra duas ep. Pelag. lib. I, cap. 22): In Ecclesia Salvatoris per alios parvuli credunt, sicut ex aliis, quae in baptismo dimittuntur, peccata traxerunt. Nec illud cogitetis eos vitam habere posse, qui sunt expertes corporis et sanguinis Christi, dicente ipso Domino: Nisi manducaveritis carnem Filii hominis, et biberitis ejus sanguinem (Johan. VI) , etc. Ergo (si sine periculo fieri potest) juxta primariam Ecclesiae institutionem sacramentum eucharistiae in specie sanguinis est tradendum pueris. Unde ignorantia adhuc formam retinens, sed non rem, dat eis loco sanguinis vinum; quod penitus supervacaneum arbitrarer, si sine scandalo simplicium dimitti posset. Si autem in reservando sanguinem Christi vel ministrando pueris immineat periculum, potius supersedendum videtur. Nec terreant vos praemissa Augustini verba. Ipse enim alibi (Serm. de infantib.), quasi ea determinans dicit: Nulli est aliquatenus ambigendum tunc unumquemque fidelium corporis sanguinisque Domini participem fieri, quando in baptismo membrum corporis Christi efficitur; nec alienari ab illius panis consortio, etiamsi antequam illum panem comedat et calicem bibat, de hoc seculo in unitate corporis Christi constitutus abscedat. Si hic ritus Paulini aetate etiam in Galliis viguit, et eum emendari voluit, aliqua fortasse lux loco huic obscuro affulgebit.
 
 
-[0861D] {#pl.61.0861d}
+[861D] {#pl.61.861d}
 Quod id in Gallia olim obtinuit, ut vinum recens baptizatis traderetur, etiam hac nostra aetate duravit in ecclesia Dordracensi, uti refert Wilhelmus Lindanus lib. IV Panop., cap. 25.
 Quod si jam data interpretatio minus satisfaciat, quod in ea vini tantum mentio fiat, non etiam lactis; quodque hic apud Paulinum duarum specierum videatur fieri commixtio (petit enim hoc emendari, quo prima nascentium mulctra coalescit: fecit autem lactis et vini mentionem; et vinum Veteri Testamento, lac Novo deputat); quod si, inquam, praedicta interpretatio minus satisfaciat, videri possit Paulinus allusisse ad eam consuetudinem qua olim post baptismum vinum lacte mixtum baptizatis praebebatur. Ejus meminit S. Hieronymus in caput LV Isaiae, illud comma, quo invitamur cinere vinum et lac, explicans. Quod vinum miscuit et Sapientia in cratere suo, omnes stultos seculi mundique sapientiam non habentes provocans ad bibendum: et ut non solum vinum emamus, sed et lac, quod significat innocentiam parvulorum: qui mos ac typus in Occidentis Ecclesiis hodie usque servatur, ut renatis in Christo, vinum lacque tribuatur. De quo lacte dicebat et Paulus: Lac vobis potum dedi, non solidum cibum (I Cor. III) . Et Petrus: Quasi modo nati parvuli, rationale lac desiderate (I Petr. II) . Unde et Moyses vinum et lac in Christi intelligens passione, mystico sermone testatur: Gratiosi oculi ejus a vino, et candidi dentes ejus a lacte. Quia igitur hac epistola Paulinus lac impense commendat, et gratiae in Ecclesia ubera bona super vinum legis depraedicat, miratus forte fuit lac vino mixtum baptizatis praeberi, eumque ritum optaverit ex mente quoque Severi emendari.
 
 
-[0862A] {#pl.61.0862a}
+[862A] {#pl.61.862a}
 Nec temere dictum videtur ab Hieronymo, eum morem in Occidentis Ecclesiis observatum. Nam in Orientis Ecclesiis usurpatum non facile legas. Quod enim Josephus Vicecomes lib. V de Baptismo, cap. 44, asserit, eum morem Clementi Alexandrino lib. 1 Paedagogi, cap. 6, notum notatumque vereor ut labatur. Varia quidem de lacte narrat ad explicationem loci Pauliniani I Cor. III contra Gnosticos quosdam, qui per lac imperfectum quid designari pertendebant; non tamen ea quae narrat ait usurpata in Ecclesia. Ibidem ait lac cum aqua misceri: quis autem dixerit eum apud Graecos baptismi ritum fuisse.
 
 
-[0862B] {#pl.61.0862b}
+[862B] {#pl.61.862b}
 Quia Clementis locus illustris est, et servire possit ad mysterium ritus, qui olim in Occidentis Ecclesia fuit observatus, cujus hic Paulinus videtur meminisse, eum subjiciam. Ναὶ μὴν ἐπιμίγνυται τὸ γάλα καὶ οἴνω τῶ γλυκεῖ· ἐπωφελὴς δὲ ἡ μίξις καθάπερ ἀνακιρναμένου τοῦ πάθους εἰς ἀφθαρσίαν· ἐξοῤῥοῦται γὰρ ὑπὸ τοῦ οἴνου τὸ γάλα καὶ σχίζεται, καὶ ὅ τί περ αὐτοῦ νόθον, τοῦτ ἀποχετεύεται· κατὰ τὰ αὐτὰ δὲ τῆς πίστεως ἡ κοινωνία ἡ πνευματικὴ πρὸς τὸν παθητὸν ἄνθρωπον, τὰς σαρκικὰς ἐπιθυμίας ἐξοῤῥοῦσα, εἰς ἀΐδιότητα συστέλλει τὸν ἄνθ ρωπον, τοῖς θείοις ἀπαθανατίζουσα (Clem. Alex. lib. I Paedag., cap. 6) . Porro autem miscetur 893 quoque lac vino dulci: est autem utilis mixtio, veluti contemperata affectione ad incorruptionem. Lac enim a vino serescit et scinditur, et quidquid ejus est adulterinum, id tamquam per aquaeductum educitur. Eodem autem modo se habet spiritualis fidei societas in hominem patibilem. Serescere enim faciens carnales concupiscentias, hominem ad aeternitatem contrahit, divinis immortalem efficiens. ROSWEYDUS.
 
 
-[0862C] {#pl.61.0862c}
+[862C] {#pl.61.862c}
 Not. 88 bis. Crines ejus abietes nigrae. --Canticorum V, 11: Comae ejus, sicut elatae palmarum, nigrae sicut corvus. LXX vero dixerunt Βόστρυχοι αὐτοῦ ὲλάται, μέλανες ὡς κόραξ. Cincinni ejus elatae; nigri tamquam corvus. Alii vertunt, Comae ejus palmae fructus, nigrae sicut corvus. Animadvertendum est enim, et in Latina Vulgata, et in ea quae de Graeca versa est, vocem elatae palmae fructum significare, non genus palmae prae aliis procerae, ut quidam censent. Namἐλάτη Galeno est τὸ ἁπαλὸν ἐκβλάστημα τῆς φοίνικος, tenerum palmae germen. Dioscorides lib. I, cap. 124: Φοίνιξ, ἢν ἔνιοι ἐλάτην ἢ σπάθην καλοῦσι, περικάλυμμά ἐστι τοῦ καρποῦ τῶν φοινίκων ἀ κμην ἀνθούντων. Palma, quam alii elaten aut spathen appellant, fructus palmarum adhuc florentium involucrum est et calix. Marcellus vocat horticosum palmae adhuc florentis operimentum. Hujus autem elatae cortex niger est, et aliquantum subfulvus. Plinius lib. XII, c. 24: Est praeterea arbor, ad eadem unguenta pertinens, quam alii elaten vocant, quod nos abietem, alii palmam, alii spathen. Andreas Mathiolus scribens in Dioscoridem, admonet Plinium eo loco palmae adhuc florentis fructus involucrum cum abiete arbore confudisse, vocabulorum propinquitate deceptum: atque inde colligit Delrius noster, deceptos fuisse a Plinio sanctissimos viros Ambrosium lib. II de Spiritu sancto, et in Oct. 15 in psalm. CXVIII, et Paulinum, et in causa fuisse ut hoc loco verterent abietes, cum in exemplaria Graeca incidissent, quibus vox palmarum deerat. Ego tamen illi non assentior, sed utrumque ab errore vindicandum censeo, cum optimorum autorum testimonio constet Graecam vocem ἐλάτην duo significare, et abietem, et palmae fructum, sed non arborem ipsam palmam, ut Plinius videtur existimasse. Genes. XXI, 15: Ἔῤῥιψε τὸ παιδίον ὑποκάτω ἐλάτης: Projecit puerum sub abiete. Ezechielis XXXI, 8: Καὶ ἐλάται οὐκ ἐγένοντο ὅμοιοι κλάδοις αὐτοῦ. Et abietes non fuerunt similes ramis ejus. Isaiae XLI, 19: Στήσω ἐν ἐρήμω ἐλάτην. Statuam indeserto abietem. Pagninus ex Hebraeo vertit, Cincinni ejus crispi, nigri tamquam corvus: cum autem e Graeco LXX vertit, Comae ejus ductiles, meo judicio errat, tum quod omnes libri habeant ἐλάται, non ἐλαταὶ· ut Numeror. XVI, 38: Ποίησον λεπίδας ἐλατὰς, Fac laminas ductiles; tum quod dictio βόστρυχοι, crines, cum ista ἐλαταί jungi non possit, cum alterius sit generis; quo etiam vitio laborat Latina versio, qua Paulinus est usus. Crines abietes nigrae, cum Graece sit Βόστρυχοι ἐλάται μέλανες ὡς κόραξ. Ergo crines nigri dici possunt, non abietes: sed receptam versionem examinandam non censuit, ut neque Ambrosius. DUC.
 
 
-[0863A] {#pl.61.0863a}
+[863A] {#pl.61.863a}
 Not. 89. Dispositi a seculis. --Ita codex P. Suffragatur huic lectioni locus Apostoli non absimilis Eph. III, 9: Οἰκονομία τοῦ μυστηρίου τοῦ ὑποκεκρυμμένου ἀπὸ αἰώνων ἐν τῶ Θεῶ. Dispensatio sacramenti absconditi a seculis in Deo. DUC.
 
 
-[0863B] {#pl.61.0863b}
+[863B] {#pl.61.863b}
 Not. 90. Formam peccatricis. --Videtur ex Ambrosio expressum lib. VI in Lucam, cap. 7: Quae (Ecclesia) merito speciem accipit peccatricis, quia Christus quoque formam peccatoris accepit. Quae deinde in Paulino sequuntur de multimodis florum odorumque suavitatibus, paria iis habet idem Ambrosius loco citato. ROSWEYDUS.
 Not. 91. Fidelium operatio. --Id est misericordia. Verbo enim operari et inde derivatis proprie sancti Patres utebantur de operibus misericordiae. Mox Paulinus: Operibus enim pietatis et misericordiae. Epist. 10 de Melania pascente in Aegypto quinque monachorum millia: Nec volens gloria operationis agnosci, tamen operis magnitudine prodebatur. Epistola 12: Operando praeceptis ipsius, videbis eum in omni paupere. Tertullianus lib. de Idololatria cap. 23, agens de eo qui juratus per ethnicos deos scripto cavit mutuanti: Dominum oremus, ne qua nos ejusmodi contractus necessitas circumsistat. Et si ita evenerit, det fratribus operandi copiam, vel nobis omnis abrumpendae necessitatis constantiam. Vult peccatum hoc operatione seu eleemosyna redimendum. Idem lib. IV contra Marcionem, cap. 16: Nam etsi major est bonitas quae operatur in extraneos. Cyprianus magistri insistens vestigiis libro de Lapsis, c. 13: Incunctanter et largiter fiat operatio; census omnis in medelam vulneris erogetur; opibus et facultatibus nostris, qui de nobis judicaturus est, Dominus foeneretur: et mox: Poenitenti, operanti, roganti potest clementerignoscere. Idem libro de Unitate Ecclesiae, cap. 1: In nobis vero sic unanimitas diminuta est, ut et largitas operationis infracta est. Idem epist. 52, cap. 9: Pro abluendo et purgando 894 delicto tuo largiter et frequenter operare. Qui et peculiarem librum de Opere et Eleemosynis inscripsit, uti et tertii Testimoniorum libri ad Quirinum caput primum a Bono operis et misericordiae auspicatur, et secundum ab Opere et Eleemosynis. Pontius in Vita Cypriani: Fiebat itaque exuberantium operum largitate, quod bonum est ad omnes. Optatus lib. III contra Parmenianum, agens de legatis a Constante imp. missis in Africam ad sublevandam egestatem plebis et concordiam conciliandam, Operarios unitatis vocat. Prudentius quoque in Psychomachia Avaritiae opponit Operationem seu Eleemosynam et Miserationem: Cum subito in medium frendens Operatio campum Prosilit. Ubi non recte Aldus, Antonius Nebrissensis et Georgius Fabricius, Miseratio reposuere contra fidem omnium mss.
 
 
-[0863D] {#pl.61.0863d}
+[863D] {#pl.61.863d}
 Non abs re Pamelius ad Cyprianum suspicatur Misericordiae nomen Operationis inditum, quod inter opera bona praecipua sit eleemosyna. An profectum ex eo cum eleemosynae mentio fieret apud Matthaeum XXVI, 10; Marci XIV, 6: Bonum opus operata est in me? ROSWEYDUS.
 
 
-[0864A] {#pl.61.0864a}
+[864A] {#pl.61.864a}
 Not. 92. Foeneratur et pascitur Christus. --Ita constanter legunt veteres editiones Bad. et Grav. cum Paris. Et serenari dicuntur non modo apud poetas tempestates, sed et apud Plinium (Lib. II, c. 6) animi humani nubila: magis tamen familiaris est locutio ista Paulini cum de eleemosyna et liberalitate in pauperes agitur, quam exhibet ms. P. foeneratur; epist. 34: Vult foenerari ex iis quae ipse largitus est, id est mutuum accipere. Idem ibidem: Qui miseretur pauperi, Deum foenerat, id est, Deo mutuum dat; quod Ambrosius sic extulit in lib. de Basilicis non tradendis, Qui largitur pauperi, Deo foenerat, et ita Vulgata Lat. Proverb. XIX, 17. Cum utroque enim casu jungitur etiam apud probos Latinitatis autores. Martialis lib. I, epigram. 77: Haec sapit, haec omnes foenerat una deos.
 In quem locum Chalderinus: Haec adeo dives est, ut possit dare nummos in foenus omnibus diis. Sed non semper tamen foenerari est dare in foenus vel ad usuram, licet Festo foenus sit nummorum foetus; ut neque Graecis δανείζεσθαι aliud sonat saepe quam simpliciter mutuum accipere, δανείζειν mutuum dare. Sic apud Plutarchum Περὶ τοῦ μὴ δεῖν δανείζεσθαι, liber de vitando aere alieno, sive in foenus sumatur, sive simplex mutuum. Deuteron. XXVIII, 12: Καὶ δανειεῖς ἔθνεσι πολλοῖς, σὺ δὲ οὐ δανειῆ. Foenerabis gentibus multis, et ipse a nullo mutuum accipies, ut habet editio Lat. Sixti V, quasi dicat, Nulla premeris necessitate, cum omnibus rebus sis abundaturus: neque verbum lavah, ad usuram dare, sed mutuum dare significat: ne causentur Judaei permissas sibi fuisse usuras. Sic psal. III, 5, idem verbum Graece vertiturκιχρᾶν. Χρηστὸς ἀνήρ ὁ οἰκτείρων καὶ κιχρῶν. Jucundus homo, qui miseretur et commodat. Paulinus epistola 12: Commodemus in pauperibus suis Christo; sed ibidem praeferenda videtur lectio manuscripti, quanto amplius est Dominum quam hominem foenerari, illi Vulgatae, et Domino quam homini: alioqui etiam foenerare est quovis modo largiri, ut Plinius ait lib. II, cap. 6: Solem ceteris sideribus lumen suum foenerare. DUC.
 
 
-[0864C] {#pl.61.0864c}
+[864C] {#pl.61.864c}
 Not. 93. Fidei misericordiam praetulisset. --Ambrosius lib. VI in Lucam, cap. 7: Misericordiae fidem praetulit, quae tunc habet meritum, si fide praecedente conferatur. ROSWEYDUS.
 Not. 94. Qui magno emit, non vendit. --Ambrosius ibidem: Tam vili auctione vult aestimari Christus, ut ab omnibus ematur, ne quis pauper deterreatur, etc. Ipse nos pretioso sanguine emit, non vendidit. Vide eumdem lib. III de Spiritu sancto, cap. 18, non longe a fine. ROSWEYDUS.
 Not. 95. Non amanti divitias. --Ambrosius supra: Non amanti divitias, non amanti honores seculi, non amanti quae sua sunt, sed quae Jesu Christi; non amanti quae videntur, sed quae non videntur; non cupido vitae, sed ei qui festinat dissolvi, et cum Christo crucifixus esse mundo. ROSVEYDUS.
 
 
-[0864D] {#pl.61.0864d}
+[864D] {#pl.61.864d}
 Not. 96. Sapientis limina, ut jussum est, exterentes. --Jubet hoc Sapiens Ecclesiastici VI, 36: Ἐὰν ἴδης συνετὸν. ὄρθριζε πρὸς αὐτὸν, καὶ βαθμοὺς θυρῶν αὐτοῦ ἐκτριβέτω ποῦς σου. Si videris prudentem, mane surge ad eum, et gradus ostiorum ejus exterat pes tuus. Augustinus quoque tractatu 7 in Joannem. βαθμοὺς θυρῶν vertit, limen ostiorum illius. DUC.
 Not 97. In lege. --Conjiciebamus legisse Paulinumδιὰ τοῦ νόμου, I Corinth. XIV, 19, pro διὰ τοῦ νοός μου, nisi forte receptam Graecam lectionem ut exprimeret, scripsit ex intelligentia mea, non in lege, quasi esset ἐν νόμω. DUC.
 Not. 98. Quocumque vel in domum indigni. --Locus est expressus ex Ambrosio lib. VI in Lucam, cap. 7: Quocumque vel in domum immundi, vel in domum Pharizaei audieris justum venisse, contende praeripere hospitis gratiam, praeripere regnum coelorum. Unde et reliqua, 895 quae hic subjungit, Paulinus desumsit. Ita enim Ambrosius: Ubicumque audieris Christi nomen, accurre; in cujuscumque interiorem domum Christum intrasse cognoveris, et ipse festina. Cum repereris sapientiam, cum repereris justitiam in alicujus penetralibus recumbentem, accurre ad pedes, hoc est, vel extremam partem quaere sapientiae. Noli fastidire pedes. Fimbriam illa tetigit, et sanata est. ROSWEYDUS.
 
 
-[0865A] {#pl.61.0865a}
+[865A] {#pl.61.865a}
 Not. 99. Expandamus illi capillos. --Ambrosius ibidem: Expande capillos, sterne ante eum omnes tui corporis dignitates. Non mediocres capilli sunt, qui possunt tergere pedes Christi. Testatur hoc ille, qui quamdiu capillos habuit, vinci nequivit (Judic. XVI) . Denique et mulierem decalvatam orare non decet (I Cor. II) . Habeat sane capillos, quibus Christi circumvolvat vestigia, quibus suae criniculis pulchritudinis et decoris, sapientiae pedes tergat: ut extremo saltem rore divinae virtutis humescant, figat justitiae pedibus oscula sua. ROSWEYDUS.
 Not. 100. Fortasse enim ideo, etc. --Ambrosius loco citato: Et fortasse ideo non lavit pedes suos Christus, ut eos lacrymis nos lavemus. Bonae lacrymae, quae non solum nostrum possunt lavare delictum, sed etiam Verbi coelestis rigare vestigium, ut gressus in nobis ejus exuberent. ROSWEYDUS.
 
 
-[0865B] {#pl.61.0865b}
+[865B] {#pl.61.865b}
 Not. 101. Vulnerata caritatis. --Manuscr. P., Vulnerata caritatis, e Graeco ad verbum Τετρωμένη ἀγάπης ἐγώ εἰμι· quod Ambrosius item Apologia David posteriori sic effert, cap. 10: Vulnerata caritatis ego sum: alii, Vulnerata caritate, ut in Basiliensi editione, et apud eumdem Ambrosium in Psalm. CXVIII, octonario 15. DUC.
 Not. 102. Sola sancta tergere. --Hoc est, vestigia plantarum: pars enim inferior pedis designatur, quam alii soleam vocant. Ambrosius serm. 74: Via vitae ubi Dominus resurrexit nota facta solo attrita est plurimorum. Cicero Tuscul., V: Mihi calceamentum solorum callum, cubile terra. Lucretius lib. IV: Avia Pieridum peragro loca nullius ante Trita solo. DUC.
 
 
-[0865C] {#pl.61.0865c}
+[865C] {#pl.61.865c}
 Not. 103. Si unguentum meum vile sit. --Ambrosius supra: Misi in Domini corpus unguentum? Spirare incipit, quod mortuum putabatur. Ideo unusquisque adoriatur emere labore suo nisuque virtutum alabastrum unguenti; non vile aliquod atque commune, sed pretiosum unguentum alabastri, et unguentum pisticum. Si enim quis fidei congreget flores, et praedicet Jesum Christum crucifixum, in omnem Ecclesiam, quae Christi corpus est, mundo mortua, requiescens Deo fidei suae transfundit unguentum: olere incipit tota domus Domini passionem. ROSWEYDUS.
 Not. 104. Nomina sua. --Ambrosius libro VI in Lucam, cap. 9: Magna Christi gratia, qui omnia prope vocabula discipulis ipsis donavit. ROSWEYDUS.
 Not. 105. Omnem veram. --Vaticanus codex: Omnem veram: atque ita Jeremiae II, v. 21, apud LXX est, Ἄμπελον καρποφόρον πᾶσαν ἀληθινήν: vitem fructuosam, omnem veram. Ita quoque Ambrosius lib. VI in Lucam, cap. 9, legit ex quo hic pleraque Paulinus expressit. Et quod de petra mox dicitur, etiam discipulo suo hujus vocabuli gratiam non negavit, ad verbum desumtum est ex Ambrosii loco jam citato. ROSWEYDUS.
 
 
-[0865D] {#pl.61.0865d}
+[865D] {#pl.61.865d}
 Not. 106. Quid pro suscepta carne? --Adumbratum ex Ambrosio lib. VI in Lucam, cap. 7: Quid enim referamus pro susceptae carnis injuria, quid pro verberibus, quid pro cruce, obitu, sepultura? et quae sequuntur reliqua hac pagina in Paulino, ad verbum pene ex Ambrosio sunt. ROSWEYDUS.
 
 ### IN EPIST. XXIV.
@@ -538,86 +537,86 @@ IN EPIST. XXIV.
 Not. 107. Si recte diligas, non recte dividas, peccasti. --Utitur illo Genes. loco IV, 7, per accommodationem quam vocant. Sic enim LXX: Οὐκ ἐὰν ὀπθῶς προσενέγκης, ὀρθῶς δὲ μὴ διέλης, ἥμαρτες; ἡσύχασον. Nonne si recte obtuleris, recte autem non diviseris, peccasti? quiesce. Vulgata: Nonne si bene egeris, recipies? Haec Caino dicuntur, quod in recta divisione prima secundis, coelestia terrenis, praeferenda sint. Ambrosius lib. II de Cain et Abel, cap. 6: Ut prima secundis, non primis secunda praecurrunt; et coelestia terrenis, non terrena coelestibus praeferuntur. S. Johan. Chrysostomus homil. 18 in Genes.:Προσήνεγκε τὰ τυχόντα, οὐδεμίαν σπουδὴν οὐδὲ ἀκρίβειαν ἒπιδειξάμενος, ἐχρῆν δὲ τὰ τιμιώτερα προσάγειν. Obtulit qualiacumque obveniebant, nulla ad delectum adhibita diligentia, cum debuisset pretiosissima offere. DUC.
 
 
-[0866A] {#pl.61.0866a}
+[866A] {#pl.61.866a}
 Not. 108. Ecclesia te serviente possideat. --Quod hic de Severo scribit Paulinus, quomodo non sibi, sed Ecclesiae possessiones servarit, idem de Paulino et Hilario Arelatensi episcopo scribit Prosper (leg. Jul. Pomerius ) lib. II de Vita contemplat., c. 9: S. Paulinus ingentia praedia, quae fuerunt sua, vendita pauperibus erogavit: sed cum postea factus esset episcopus, 896 non contemsit Ecclesiae facultates, sed fidelissime dispensavit. Quo facto satis ostendit, et propria debere propter perfectionem contemni, et sine impedimento perfectionis posse quae sunt communia Ecclesiae possideri. Quid sanctus Hilarius? Nonne et ipse omnia bona sua aut parentibus reliquit, aut vendita pauperibus erogavit? Is tamen cum merito perfectionis suae fieret ecclesiae Arelatensis episcopus, quod illa tunc habebat ecclesia, non solum possedit, sed etiam acceptis fidelium numerosis hereditatibus ampliavit. ROSWEYDUS.
 
 
-[0866B] {#pl.61.0866b}
+[866B] {#pl.61.866b}
 Not. 109. Nec habitas in dormientium sepulcris. --Provocari se dicit Deus Isaiae LXV, 3, ab iis qui habitant in sepulcris, et in delubris idolorum dormiunt. LXX dixerunt: Καὶ ἐν τοῖς μνήμασι καὶ ἐν τοῖς σπηλαίοις κοιμῶνται διὰ ἐνύπνια. Et in sepulcris et in specubus dormiunt propter somnia; quod S. Cyrillus Alexand. explicat: In somnis et spectris decepti, et notitiam rerum futurarum indagantes. Procopius dixit: Ἐν μνήμασι διὰ τὰς νεκυομαντείας. In sepulcris propter divinationem per mortuos. Sumsisse videtur ex Theodoreto, cujus haec verba sunt in Catena Regia ms.: Ταῖς καθ ὕπνους γενομέναις φαντασίαις ἀκολουθοῦσι, καὶ τούτου χάριν καὶ παρὰ τοὺς τάφους καθεύδειν ἀνέχονται. Spectra et visa quae in somniis apparent sectantur, et hac de causa juxta sepulcra dormire contenti sunt. Hieronymus addit: In delubris idolorum, ubi stratis pellibus hostiarum incubare soliti erant, ut somniis futura cognoscerent, quod in fano Aesculapii usque hodie error celebrat ethnicorum. Quod autem, ait Plinius, in dormientium projectorum sepulcris, haustum videtur ex Romano Psalterio, ubi Psalmus LXXXVII, 6: Sicut vulnerati projecti dormientes in sepulcro: quod sic effertur in Graeca editione Romana: Ὡσεὶ τραυματίαι ἐῤῥιμμένοι καθεύδοντες ἐν τάφω. Ambrosius item agnoscit illud projecti et Apollinaris: Οἷάπερ οὐτηθέντες ἀκήδεστοι περὶ τύμβους εὔδουσι Quemadmodum vulnerati projecti et incurati circa sepulcra dormiunt. DUC.
 
 
-[0866C] {#pl.61.0866c}
+[866C] {#pl.61.866c}
 Not. 110. Carnales athletae. --De continentia athletarum Clemens Alexand. III Stromatum: Φασί δὲ καὶ ἀθλητὰς οὐκ ὀλίγους ἀφροδισίων ἀπέχεσθαι δι ἄσκησιν σωματικὴν ἐγκρατευομένους. Aiunt quoque athletas non paucos abstinere a venere, propter exercitationem corporis continentes. Tertullianus ad Martyres cap. 3: Nempe enim et athletae segregantur ad strictiorem disciplinam, ut robori aedificando vacent: continentur a luxuria, a cibis laetioribus, a potu jucundiore, coguntur, cruciantur, fatigantur. Vide etiam Basilium homil. Non adhaerendum rebus secularibus; Johan. Chrysostomum homil. 23 in I Corinth. et in epist. ad Timoth. I, homil. 8. DUC.
 
 
-[0866D] {#pl.61.0866d}
+[866D] {#pl.61.866d}
 Not. 111. In Adam solam nobis imaginem remansisse. --Paulinus more multorum Patrum distinguit imaginem a similitudine; hanc peccato Adami vult perditam, illam remansisse. Hinc epistola 2 ad Severum: Ut vere ad primordialem dignitatem, hoc est, Dei similitudinem reformemur. ROSWEYDUS.
 Not. 112. Lividum faciens corpus suum. --Exprimuntur his verbis illa Pauli I Cor. IX, 27: Ὑπωπιάζω τὸ σώμα, καὶ δουλαγωγῶ; quasi diceret: Lividum facio corpus meum, et in servitutem redigo: quo pacto etiam in codice Claromontano Latine editum fuisse testatur Beza, Lividum reddo: et interpres Irenaei lib. IV, cap. 72: Lividum facio corpus: atque ipse Paulinus rursum epist. 43 ad Augustinum, quae inter Augustinianas est 58, Hesychius et Suidas: Ὑπώπια, τὰ ὑπὸ τοὺς ὀφθαλμοὺς οἰδήματα. Ὑπώπια dicuntur tumores, qui sub oculis oriuntur. Jul. Pollux: Τὰ ὑπὸ τοὺς ὦπας τῶν πληγῶν ἴχνη. Quae sub oculis apparent plagarum vestigia. In veteri Glossario, Ὑπώπια, Suggillata, id est partes circa oculos percussionibus contusae et lividae. Inde ὑπωπιάζειν proprium athletarum verbum, quod est suggillare eam partem quae est sub oculis, vel aliam quamvis corporis partem, ut solebant pugiles pugnis et caestibus. Atque ita scribitur apud Chrysost. homil. 22 in I Corinth. qui exponit: Καταστέλλω καὶ ὑποτάττω μετὰ πολλῶν ἱδρώτων: Coerceo et cum sudoribus multis subjicio: itemque apud Theophylactum et Oecumenium. Apud alios legitur ὑποπιέζω, hoc est deprimo, elido, vexo, dejectum opprimo, quod luctatorum est: et hanc lectionem exhibent Clemens Alexand. III Stromat., Gregorius Nazianz. adversus Eunomianos, Basilius et Commentarius Theodoreti. In regiis mss., ὑποπιάζω, quod Doricum est. Utraque similitudine pugilum et luctatorum usus est Apostolus, et utrumque verbum exprimunt Cyprianus de Singularit. cleric. cum vertit, Affligo, et autor Latinae Vulgatae, Castigo. DUC.
 
 
-[0867B] {#pl.61.0867b}
+[867B] {#pl.61.867b}
 Not. 113. Ut apprehendatis. --Apud Paulum, hoc tantum est: Οὕτω τρέχετε, ἵνα καταλάβητε. Sic currite, ut comprehendatis; nec additur ἅπαντες omnes, I Cor. IX, 24. Eamdem tamen sententiam ex hoc loco eruunt quidam tractatores, ut Theodoretus: Ἐκεῖ πολλῶν ἀγωνιζομένων, εἶς ἀνακηρύττεται μόνος, ἐνταῦθα δὲ τῶν καλῶς ἀγωνιζομένων ἕκαστος ἀξιοῦται τῆς ἀναῤῥήσεως. Illic cum multi certant, unus 897 solus a praecone victor renuntiatur, hic autem eorum qui recte certant, unusquisque renuntiationem assequitur. Hieronymus epist. 28: Non est invidus agonotheta noster, nec alterius palma alteri parat ignominiam, omnes athletas suos desiderat coronari. Quod autem sequitur: scissura in corpore esse non potest, aliunde depromtum esse non potest, nisi ex illis I Cor. XII, 25: Ἵνα μὴ ἦ σχίσμα ἐν τῶ σώματι. Ut non sit schisma in corpore, vel scissura, vel dissidium. Loquitur illic de corpore humano, sed additur v. 27, vos autem estis corpus Christi. DUC.
 
 
-[0867C] {#pl.61.0867c}
+[867C] {#pl.61.867c}
 Not. 114. In terra Cham. --Alias, Chanaan. Emendandum, in terra Cham, ex psalmo CV, 22:Θαυμάσια ἐν γῆ Χάμ Mirabilia in terra Cham, id est in Aegypto; in psal. CIV, 23: Jacob accola fuit in terra Cham: at terra Chanaan Palaestina. Levitici XIV, 34: Cum ingressi fueritis terram Chanaan, quam ego dabo vobis. Nisi forte hoc fuit autoris μνημονικὸν ἁμάρτημα, ut pro Cham scripserit Chanaan. Paulo post profligatis dixit patrimoniis, hoc est venditione distractis, ut Cyprianus in lib. de Opere et Eleemosynis citans illa Matth. XIII, 44, dixit: Negotiatorem coelestis gratiae distractis omnibus rebus suis pretiosam margaritam de quantitate patrimonii sui debere mercari. DUC.
 
 
-[0867D] {#pl.61.0867d}
+[867D] {#pl.61.867d}
 Not. 115. Destruat inimicum et defensorem. --Vulgatus noster pro defensorem habet ultorem, Graeceτιμωροῦντα (leg. ἐκδικητάν). Sed defensor obtinebat aetate Paulini, uti constat ex Severo Sulpicio lib. de Vita S. Martini, cap. 7, cum admirabile illud Martino ex sacris Litteris ad episcopatum Turonensem suffragium accessit, quo Defensor quidam eo nomine episcopus qui Martini electioni praecipue resistebat, confusus est. Nam cum fortuito lector, inquit Severus, cui legendi eo die officium erat, interclusus a populo defuisset, turbatis ministris, dum exspectatur qui non aderat, unus e circumstantibus sumto Psalterio, quem primum versum invenit, arripuit. Psalmus autem hic erat: Ex ore infantium et lactentium perfecisti laudem propter inimicos tuos, ut destruas inimicum et defensorem (Psal. VIII, 3) . Quo lecto, clamor populi tollitur, pars diversa confunditur.
 
 
-[0868A] {#pl.61.0868a}
+[868A] {#pl.61.868a}
 Quae quidem divinam voluntatem investigandi ratio a pluribus olim usurpata. Ita Clodoveus, primus Galliarum rex Christianus, cum expeditionem contra Arianos pararet, nuntios misit ad B. Martini basilicam, ut inde aliquod victoriae auspicium acciperet (Gregor. Tur. lib. II, cap. 37 Hist. Franc.) . Accepit; nam intrantibus nuntiis hi versus decantati sunt: Praecinxisti me, Domine, virtute ad bellum: supplantasti insurgentes in me subtus me, et inimicorum meorum dedisti mihi dorsum, et odientes me disperdidisti (Psal. XVII) .
 Ita ad D. Martini sepulcrum Meroveus rex Francorum curavit tres codices poni, Psalterii, Regum et Evangeliorum (Idem. lib. V, cap. 14) . Ex Psalterio versus exiit: Verumtamen propter dolositatem posuisti eis mala (Psal. LXXII) , etc. Ex libris Regum: Pro eo quod dereliquistis Dominum Deum vestrum (II Paral. VII) , etc. Ex Evangeliis: Scitis quia post biduum Pascha fiet, et Filius hominis tradetur (Matth. XXVI) , etc.
 
 
-[0868B] {#pl.61.0868b}
+[868B] {#pl.61.868b}
 Ita Gregorius ipse Turonensis (Idem, lib. V, cap. 49) , cum videret Platonem archidiaconum et Gallienum per vim abripi a Leudaste, Psalterium aperuit, legitque: Eduxit eos in spe, et non timuerunt: et inimicos eorum operuit mare (Psal. LXXVII) : et Leudastis navis demersa est, altera superstite.
 Heraclius triduo exercitum lustrat, apertisque postea inviolatis Dei Evangeliis invenit sibi mandari, ut in Albania hiemet. Cedrenus anno 13 Heraclii, et ex eo Baronius tom. VIII anno 622. An occurrit illud I Cor. XVI: Vel etiam hiemabo? an ad Tit. III: Ibi enim statui hiemare?
 Quomodo autem diabolus inimicus et defensor sit, explicat ipse Paulinus epistola 4: Ut destruat inimicum boni et defensorem mali. ROSWEYDUS.
 Not. 116. Sicut Abrahae dedit. --Videsis haec expressa ex Paulino apud Eucherium (quisquis ille Eucherius sit; certe famoso illo Lugdunensi episcopo posterior est, cum Gregorium Magnum citet), lib. II Commentariorum in Genesim, cap. 17: Sed quid haec victoria Abrahae de quinque regibus indicabat, quos ille fidei pater mysterio superavit, nisi quod fides nostra si confirmata sit in spiritu principali, totidem corporis nostri sensus Dei verbo subigat. Quae totidem verbis et Isidorus repraesentat, Commentariorum in Genesim, cap. 11, qui pro mysterio legit in praelio. Rectius Paulinus, et magis ad sensum sacrarum Litterarum hic victoriam Abrahami de quatuor regibus habet, et ad quatuor corporis elementa refert. Vere enim Abraham quatuor reges, qui Lot captivum ceperant, expugnavit. ROSWEYDUS.
 
 
-[0868C] {#pl.61.0868c}
+[868C] {#pl.61.868c}
 Not. 117. Et sicut ille pro fratre quinque in regibus victo victor. --Lectio haec est ab amico Romano ingeniose ad rem praesentem et ex vestigiis veteris lectionis excogitata. Ante tantum erat: Pro propinquo in regibus victor; quae tolerari poterat, ut apparet ex Eucherio 898 et Isidoro, qui ita loco jam citato exhibent: Nam sicut ille de proximo in regibus victor exstitit; ita et fides pro anima victrix de exteriore homine triumphabit. ROSWEYDUS.
 
 
-[0868D] {#pl.61.0868d}
+[868D] {#pl.61.868d}
 Not. 118. Per litteram Graecam T. --Etiam haec Eucherius et Isidorus in Commentaria sua transtulere, ubi Eucherius etiam numerum 18, quem Paulinus hic praeterit (nisi membrum hoc omissum fuerit a librariis ob difficultatem Graeci numeri, ι et η, quod nominis Jesu compendium est), explicat: Quod vero ille non in multitudine, nec virtute legionum, sed tantum in trecentis decem et octo comitantibus adversarios principes debellavit, jam tunc in sacrae crucis figuram [quae per T litteram Graecam et JESU nomen, qui per ι et η Graecis characteribus scribitur, qui Salvator interpretatur, in numero trecentorum decem et octo exprimitur] imaginabatur; quod nos Christi passio liberaret a dominatu quinque carnalium sensuum, qui nos antea variis vitiis captivatos exsuperaverant. Restitui apud Eucherium imaginabatur ex Isidoro, quod illi ad integrandum sensum deerat.
 Uti Eucherius et Isidorus sua ex Paulino sublegere, ita Paulinus ex amicissimo sibi Ambrosio quaedam adumbravit. Ambrosius prologo libri de fide ad Gratianum: Petis a me fidei libellum, sancte imperator, profecturus ad praelium. Nosti enim, fide magis imperatoris quam virtute militum quaeri solere victoriam. Nam et Abraham trecentos decem et octo duxit ad bellum, et ex innumeris trophaea hostibus reportavit, signoque dominicae crucis et nominis, quinque regum victriciumque turmarum subacto robore et ultus est proximum, et filium meruit et triumphum. Idem libro I de Abraham, cap. 3: Numeravit, inquit, trecentos decem et octo, ut scias non quantitatem numeri, sed meritum electionis expressum. Eos enim adsciscit, quos dignos numero fidelium judicavit, qui in Domini nostri JESU Christi passionem crederent. Trecentos enim T Graeca littera significat, decem et octo autem summam ι η (id est JESUS) exprimit nomen. Fidei ergo merito, etc. Ita legendus iste locus. Faustus quoque Rhegiensis de Spiritu sancto: Sacer numerus, dicimus, quia trecenti in aera sive supputatione signum crucis (T scilicet), decem et octo vero JESU (scilicet ι η) adorandum nomen ostendunt.
 
 
-[0869B] {#pl.61.0869b}
+[869B] {#pl.61.869b}
 Simili ratione Tertullianus lib. III adversus Marcionem, cap. 4, trecentos Gedeonis socios ad crucis mysterium refert, Hoc etenim signo praedonum stravit acervos Congressus populo Christi sine milite multo, Tercenteno equite (numerus Tau littera Graeca).
 Sic et Augustinus sermone 108 de Tempore: Gedeon elegit trecentos viros ad praelium, ut ostenderet non in numero multitudinis, sed in sacramento crucis mundum ab incursu gravium hostium liberandum. Trecenti enim in Graeca T similitudinem crucis ostendunt. Et paulo post: Gedeon typum gessit Domini Salvatoris. Et quia trecenti secundum Graecum computum (T litteram innuit) crucem faciunt, ita tunc Gedeon in trecentis viris Judaeorum populum de crudelissimis gentibus eripuit, quomodo postea Christus per mysterium crucis totum genus humanum de potestate diaboli liberavit. Item Gregorius Magnus lib. XXX Moral., cap. 17. Tricenarius numerus in Tau littera continetur, quae crucis speciem tenet. Cui si super transversam lineam id quod in cruce eminet adderetur, non crucis species, sed ipsa crux esset. Quia ergo iste trecentorum numerus in Tau littera continetur, et per Tau litteram, sicut diximus, species crucis ostenditur, non immerito in his trecentis Gedeonem sequentibus illi designati sunt, quibus dictum est: Si quis vult post me venire, abneget semetipsum, et tollat crucem suam, et sequatur me (Luc. IX) : quae totidem verbis repetit Isidorus in caput VII Judicum.
 
 
-[0869C] {#pl.61.0869c}
+[869C] {#pl.61.869c}
 Eodem mysterio Ambrosius in Lucam lib. VI, cap. 7, explicat illud Johannis XII: Potuit enim venumdari trecentis denariis. Ait: Trecenta autem aera crucis insigne declarant. ROWSEYDUS.
 Not. 119. Cujus mysterii virtute trecentis . . . cubitis. --Idem mysterium in trecentis cubitis Arcae recognoscit Isidorus cap. 7 in Genesim: Potest quidem et in his trecentis cubitis signum ligni passionis ostendi. Ipsius enim litterae T numerus crucis demonstrat signum, per quod socii Christi passionis effecti per baptismum, longitudinem vitae aeternae percipimus. Quae totidem verbis Beda repetit QQ. super Genesim, ubi loco per quod rectius quo habet. Supplenda tamen apud eum littera T, quae textui ejus deest. ROSWEYDUS.
 
 ### IN EPIST. XXV.
 
 
-[0869D] {#pl.61.0869d}
+[869D] {#pl.61.869d}
 IN EPIST. XXV.
 Not. 120. Exterminati sunt. --Locus est apud Sophoniam proph. I, 2: Καὶ ἐξωλοθρεύθησαν πάντες οἱ ἐπηρμένοι ἀργυρίω. Et exterminati sunt omnes, qui erecti sunt argento. Vulgata Latina: Disperierunt omnes involuti argento. Similis sententia est Ecclesiastici XXXI, 5: 899 Ὁ ἀγαπῶν χρυσὸν, οὐ δικαιωθήσεται, καὶ ὁ διώκων διαφθορὰν, αὐτῆς πληθήσεται. Qui aurum diligit, non justificabitur; et qui insequitur corruptionem, ipsa replebitur. Vulgata: replebitur ex ea. DUC.
 Sic Baruch. III, vers. 18 et 19: Qui argentum thesaurizant, et aurum, in quo confidunt homines, et exterminati sunt. ROSWEYDUS.
 
 
-[0870A] {#pl.61.0870a}
+[870A] {#pl.61.870a}
 Not. 121. Satis felicior est. --Ita subinde amant loqui autores, nunc magis, nunc satis comparativo gradui jungendo. Magis fortior. Arnobio lib. I et saepius apud Plautum. Satis hic valet valde, ut Cypriano epist. 20 litterae satis sobriae. Julio Capitolino in Marco Antonio, satis nobilis. Aelio Spartiano in Severo studiis satis deditus. Ruffino ad Gaudentium: Ne a sermonibus quidem satis elocutionibusque discedere. ROSWEYDUS.
 Not. 122. Ut protectores efficiamini. --Suidas:Προτέκτωρ εἶδος ἀξιώματος Ῥωμαικοῦ. Protector, Romanae dignitatis genus. Glossae Basilicorum: Πριμοσκουτάριοι, ὑπερασπισταὶ οἱ νῦν λεγόμενοι Προτέκτορες. Primoscutarii, propugnatores, qui nunc dicuntur Protectores. Menander de Legat. Προτέκτωρ δηλοῖ παρὰ Ῥωμαίοις τὸν εἰς τοῦτο καταλεγόμενον ἀξίας, τὸν βασίλειον προσκεπαστήν Protector significat apud Romanos regium propugnatorem, ad id genus dignitatis electum. Instituti sunt a Gordiano Juniore. Cedrenus:Μετὰ δὲ τοῦτον ἐβασίλευσεν Ἰουνίωρ μῆνας τρεῖς, ὃς πρῶτος ἐποίησε κανδιδάτον καὶ προτέκτορας. Post hunc regnavit Gordianus Junior mensibus tribus, qui primus instituit candidatum et protectores. Frequens protectorum mentio apud Ammianum, domestici lib. XIV, XV, XVIII, XXI, XXVI, ducis Mesopotamiae lib. XVIII. ROSWEYDUS.
 
 
-[0870B] {#pl.61.0870b}
+[870B] {#pl.61.870b}
 Protectores. --Corporis imperatoris custodes, qui principis latus protegebant, ut est in lib. IX cod. Theod. de Protectoribus. Horum scholam instituisse Cordianum auctor est Cedrenus, quae longe dignioris ordinis ceteris Palatinis scholis habita est: adeo ut Constantius, Constantini M. pater, protector, deinde tribunus fuerit, ad idque muneris militantes fere omnes adspirarent. Jul. Firmicus lib. III Matth. cap. XIV: Faciet scutarios, vel imperatorum protectores, vel qui proprio excubitu salutem principibus servent. CANGIUS, in Glossar. Lat., tom. III, pag. 448.
 
 ### IN EPIST. XXVI.
 
 
-[0870C] {#pl.61.0870c}
+[870C] {#pl.61.870c}
 IN EPIST. XXVI.
 Not. 123. Sebastiano.--Sebastianus hic fortassis est cujus meminit Severus, dialogo 3, cap. 1: Haec me loquente, Gallo jam ad narrandum parato, irruit turba monachorum, Evagrius presbyter, Aper, Sebastianus, Agricola. ROSWEYDUS.
 
@@ -630,7 +629,7 @@ IN EPIST. XXVIII.
 Not. 125. Endelechium. --Notat Sirmondus noster ad Sidonium epistola 8 libri IV. Endelechii hujus, qui Romae rhetor cathedram tenuit, mentio exstat in veteri annotatione codicis Apuleiani in bibliotheca Vaticana: Ego Salustius legi et emendavi Romae feliciter, Olybrio et Probino coss. in foro Martis controversiam declamans oratori Endelechio. Rursus Constantinopoli recognovi Caesario et Attico coss. Fuit hic Severus sanctus Endelechius, orator et poeta Christianus, cujus exstat breve carmen de mortibus boum. ROSWEYDUS.
 
 
-[0870D] {#pl.61.0870d}
+[870D] {#pl.61.870d}
 Not. 126. Theodosio. --Meminit Hieronymus epistola 13 ad Paulinum libri pro Theodosio ab eodem compositi, quem ait prudenter ornateque compositum. Meminit ejusdem Cassiodorus lib. I Sacrar. Lection., cap. 21; item Gennadius in Catalogo virorum illustrium, cap. 48, qui Panegyricum super victoria tyrannorum vocat. ROSWEYDUS.
 
 ### IN EPIST. XXIX.
@@ -638,368 +637,368 @@ IN EPIST. XXIX.
 900 Not. 127. Dum asperitate setarum compungimur. -- « Olim monachi confectas ex camelorum pilis vestes deferebant, ut inde liquet, et ex Sulpicio de Vita S. Martini, c. 7, in descriptione ordinis monastici a S. Martino instituti: Plerique, inquit, camelorum setis vestiebantur, mollior ibi habitus pro crimine erat. Paulinus Petricordias lib. II Vitae ejusdem S. Martini: Multis vestis erat setis contexta cameli, Quae levibus stimulis vigiles compungeret artus, Excludens tenuem compuncta carne soporem, Mollia ne fluxum nutrirent mollia corpus, Lascivae et tenui vestis fluctaret amictu.
 
 
-[0871A] {#pl.61.0871a}
+[871A] {#pl.61.871a}
 Inde suspicor monachorum cilicia et almucias canonicorum traxisse originem, quod et ipsi vestes e pellibus carni proximas olim induerint, exemplo S. Johannis Baptistae pilis camelorum vestiti et zona pellicea circa lumbos praecincti, ut testantur Matthaeus c. III, et Marcus c. I; sed et epist. 49 ad Macarium Paulinus pellibus sutis vestitum Vagium, praevii Johannis habitum veste setigera imitantem, dicit n. 12.
 
 
-[0871B] {#pl.61.0871b}
+[871B] {#pl.61.871b}
 Not. 128. Natalium sancti, dictionem fecisse meritorum. --In codice P. (nunc Regio) legebatur natalium sanctis dictionem, quemadmodum et in eo ms. cujus meminit Cauchius, ideoque conjicit emendandum, sanctis adjectionem fecisse meritorum: sed minori immutatione libens substituerem, sanctis auctionem fecisse meritorum. Favet huic suspicioni nostrae quod sequitur: Auxit meritum sacerdotis commemorata nobilitate conjugii. DUC.
 Sed et Paulinus hic non minus lectioni Cauchii fa et. Nam praecedit: adjiciens nomen ex infulis. Retineo tamen vulgatam lectionem, capioque dictionem uti apud Ennodium; quam dictionem praeclare Sirmondus noster Sidonio restituit lib. VIII, epistola 11: Hic ut arreptum suaserat opus, ethicam dictionem pro personae, temporis et loci qualitate variabat: ubi male ante, et hic additionem: cedro digna correctio. ROSWEYDUS.
 Not. 129. Marcellino consule avo. --EDIT. Grin. in marg.: Marcellinus et Probinus coss. anno Christi 342, temporibus Constantini et Constantii. Schot. EDIT. in marg.: Hieronymus hanc putat filiam Marcellini: verum Ruffinus, in secunda Invectivarum ad Hieronymum, neptem ipsius dicit.
 
 
-[0871C] {#pl.61.0871c}
+[871C] {#pl.61.871c}
 Not. 130. Viliore asellis burico. --Non fuit causa cur in margine adderent quidam: Alii, burdico. Vox est non illius solum aevi scriptoribus, sed etiam antiquioribus nota, quae non burrhum, aut pyrrichum, vel aliquod indumenti genus rufum significat, ut quidam in suis in S. Hieronymi epistolas notis scripserunt; neque a Buris Achaiae urbe deductum est nomen, ut putat Erasmus, unde mitterentur burici: sed veteres interpretes Horatii in oden 27, lib. I, docent mannos dici, equos, parvos burdos, seu buridos: et in Epod. IV: Manni equi sunt, quos vulgo burdones sive burichos nominamus: et epist. 7 lib. I: Mannis, parvis equis burichis. Glossarium vetus, Mannis, βουρίχοις. Id in causa fuit, ut duobus in locis apud S. Hieronymum, ubi de mannis fit mentio, quidam addiderint in margine buricis, quae vox postea in textum irrepsit, ut in Commentario in cap. X Ecclesiasticae: Subita a diabolo dignitate perflati vias publicas mannis terunt, quos vulgo lubricos vocant. Ita vetus editio Frobeniana; sed recentiores, quos vulgo buricos vocant: at in editione Mariani Victorii illud glossema sublatum est, et epistola 26 idem Hieronymus: Ubi videris fumare patinas, ubi argenti pondus, ubi ferventes buricos mannos, comatulos pueros, pretiosas vestes. Sed abesse a quibusdam libris mss. vocem buricos testatur Erasmus, quae in optimo libro V. C. Nicolai Fabri τοῦ μακαρίτου nusquam comparet, et videtur assuta, ut indicetur quid vocet mannos, hoc est, parvos et admodum viles equos conductitios. Retinuit Hanc vocem Aquitanica nostra et Gallica dialectus, sed ad asellos tantum indicandos, quos bourriques et ocurriquets appellant. DUC.
 
 
-[0871D] {#pl.61.0871d}
+[871D] {#pl.61.871d}
 Not. 131. Filia Babylonis. --Baronius, tomo IV, anno Christi 397. Quam, inquit, urbem cum sic nominet filiam Babylonis, ut tamen in pluribus dicat eam prae se ferre filiam Sion, facile puto intelligis, ea nominis unius urbis varietate discriminatos esse gentiles a Christianis; nimirum ut ea ex parte Roma Babylon dicatur, ubi adhuc in ea gentilitia vigeret impietas: Sion autem in pluribus, utpote quae Christianis abundaret, 901 in quibus cultus religionis verae micaret.
 
 
-[0872A] {#pl.61.0872a}
+[872A] {#pl.61.872a}
 Existimo potius Romam hoc tempore dictam Paulino Babylonem, uti et Hieronymo, ratione turbarum et illecebrarum, quarum Romae magna erat copia, cum Hierosolymis quies esset, ut clare hic Paulinus. Ita Hieronymus epistola 17 ad Marcellam, quam nomine Paulae et Eustochii conscripsit, ut eam Roma Hierosolymam evocaret, proponit ei tumultus Urbis. Idem facit epistola 18, quam suo nomine ad eamdem Marcellam scribit. Vide haec fuse explicata contra haereticorum calumnias in Anti-Capello meo, cap. 5. ROSWEYDUS.
 Not. 132. Martinum . . . recitavi. --Primum fuisse Paulinum, qui Romanae urbi Martini Vitam notam fecerit, testatur Phostumianus apud Severum dialog. 1, cap. 16: Primus eum Romanae urbi vir studiosissimus tui Paulinus invexit. ROSWEYDUS.
 
 
-[0872B] {#pl.61.0872b}
+[872B] {#pl.61.872b}
 Not. 133. Nicetae qui ex Dacia . . . advenerat. -- Baronius tomo V, anno Christi 397, primum Nicetae Romam adventum ex numero Natalium S. Felicis a Paulino editorum ita deducit. Cum Paulinus, inquit, scribens (Epist. 28) ad Severum testetur quolibet anno se statuisse conscribere versibus ejusdem Felicis Natalitium, plane ex numero eorumdem annos quoque licebit suo ordine adnumerare. Sed cum in nono a Paulino edito Natalitio mentio habeatur de posteriori ejusdem Nicetae adventu Nolam, eumque contigisse dicat anno quarto a priori ipsius adventu, affirmare opus est ipsum ejus priorem adventum, tempore quo Natalitium quintum elaboravit, accidisse. De ejus enim posteriore adventu, quo meminit de priore isti sunt versus (Natal. 7) : Venisti tandem quarto mihi redditus anno: Sed grates Christo, quia te vel sero revexit.
 
 
-[0872C] {#pl.61.0872c}
+[872C] {#pl.61.872c}
 Cum igitur hac ratione priorem ejus adventum contigisse oportuerit tempore quinti editi Natalitii; in quem Domini annum illud potissimum inciderit, hoc exquirendum est.
 Numeranda quidem esse Natalitia illa Paulini ab ultimo anno, quo adhuc detentus in Hispania Romam parabat adventum, ex ipso satis intelligi potest. Fuit ille annus Domini 393. Sequenti autem, cum jam ad natalem diem sancti Felicis Nolam se contulisset, secundum ordine edidit Natalitium. Cum vero, ut ejus testificatione liquet, jam annum apud eumdem Felicem egisset in ipso agro Nolano, quando et legationem ab episcopis Africanis suscepit, qui fuit annus Domini 395, tertium ab eo scriptum est Natalitium; sequenti vero anno, nempe superiori, quartum. Unde hoc ipso anno 397 ipsum quintum elucubratum fuisse Natalitium, necessario dicendum est: quo tempore et Nicetae adventum contigisse, aeque opus est affirmare; cum a quinto Natalitio usque ad nonum numerus ille perficiatur annorum quatuor, quo Nicetas reditum in Italiam prorogavit. ROSWEYDUS.
 
 ### IN EPIST. XXX.
 
 
-[0872D] {#pl.61.0872d}
+[872D] {#pl.61.872d}
 IN EPIST. XXX.
 Not. 134. Sed pauper ego. --Hinc usque ad ut qui naturali, citat Augustinus epistola 106 ad Paulinum, quae in quibusdam libris male inscripta est Bonifacio; ejus enim tamquam ad Paulinum missae meminit ipse Augustinus libro de Dono perseverantiae, cap. 21: Ipsam epistolam, quam jam contra Pelagianos ad sanctum Paulinum Nolanum episcopum feci, cui epistolae contradicere modo coeperunt, nonne ante annos plurimos edidi? Eam quoque inspiciant, quam dedi ad Sixtum Romanae Ecclesiae presbyterum, quando adversus Pelagianos acerrima conflictatione certavimus, et talem reperient, qualis est illa ad Paulinum. Meminit ejusdem et Prosper c. 43 contra Collatorem: Ut itaque omittamus ea volumina, in quibus ab exordio episcopatus sui, multo prius quam impugnatores gratiae exsurgerent, pro gratia disputavit, legantur tres ad Marcellinum ipsius libri, ad sanctum Paulinum Nolanum episcopum epistola retractetur. ROSVEYDUS.
 
 
-[0873A] {#pl.61.0873a}
+[873A] {#pl.61.873a}
 Not. 135. Ad nihilum redigat. --Verba sunt psalmi LXXII, 20: Ὡσεὶ ἐνύπνιον ἐγειρομένου, Κύριε, ἐν τῆ πόλει σου τὴν εἰκόνα αὐτῶν ἐξουδενώσεις. Velut somnium exsurgentis, Domine, in civitate tua imaginem ipsorum ad nihilum rediges. Illud autem, in civitate circumstantiae, ex psalmo desumtum est XXX, 22:Ὅτι ἐθαυμάστωσε τὸ ἔλεος αὐτοῦ ἐν πὸλει περιοχῆς. Mirificavit misericordiam suam in civitate munita. Ad verbum, in civitate munitionis, et ita Felix Pratensis ex Hebraeo vertit ut psal. LIX, 2: Τίς ἐπάξειμε εἰς πόλιν περιοχῆς; Quis deducet me in civitatem munitam? IV Reg. XXIV, 10: Ἦλθεν ἡ πόλις ἐν περιοχῆ, Civitas circumdata est munitionibus. Vox Hebraea vertitur ὀχύρωμα, propugnaculum, munitio, Zachariae IX, 3. Hoc loco psalmi XXX Theodoretus profert ex Symmacho: Ὡς ἐν πόλει 902 περιπεφραγμένη. tamquam in civitate circummunita. Apud Augustinum et in veteri Psalterioπεριοχῆς vertitur circumstantiae, quemadmodum et ab autore Vulgatae Latinae psalmo CXL, 3: Καὶ θύραν περιοχῆς περὶ τὰ χείλη μου. Et ostium circumstantiae labiis meis. DUC.
 
 
-[0873B] {#pl.61.0873b}
+[873B] {#pl.61.873b}
 Not. 136. Neque ceris liquentibus. --Basilius hom. contra Sabellianos, pag. 805: Χύλα καὶ κηρὸς, καὶ ζωγράφου τήχνη τὴν εἰκόνα ποιεῖ φθαρτὴν φθαρτοῦ μὶμημα. Et pingendi artificium facit imaginem corruptibilem hominis corruptibilis figuram. Solebant enim ceris pingere, et picturam inurere, ut docet Plinius lib. XXXV, cap. 11, et lib. XXI, cap. 14, scribit ceram varios in colores pigmentis trahi, unde κηρογραφία, ejusmodi artificium, et κηροχυτεῖν, ceram fundere et liquare: quam ob causam Patres Graeci, cum de picturis agitur, cerae quoque meminerunt. Chrysostomus homil. Quod unus est Veteris et Novi Testamenti legislator: Ἐγὼ καὶ τὴν κηρόχυτον ἢγάπησα γραφὴν εὐσεβείας πεπληρωμένην. Ego et cera perfusam dilexi picturam pietate repletam; et homil. Ε ίς τὸν νιπτῆρα in pelvim seu lotionem feriae 5: Οὐ σανίδα τιμῶσιν οὐδὲ τὴν κηρόχυτον γραφὴν ἀλλὰ τὸν χαρακτῆρα τοῦ βασιλέως. Non tabulam honorant, neque perfusam cera picturam, sed figuram imperatoris. Citatur locus uterque in synodo VII oecumenica, act. 4, ubi altera interpres melius forte κηρόχυτον vertit ex cera fusilem imaginem, vel ex cera fusili constantem. DUC.
 
 ### IN EPIST. XXXI.
 
 
-[0873C] {#pl.61.0873c}
+[873C] {#pl.61.873c}
 IN EPIST. XXXI.
 Not. 137. Primuliacum. --Ejusdem meminit epist. 12 ad Severum: Aliam apud Primuliacum nostrum, et priore majorem basilicam praeparasse cognovimus. Fuerit non longe ab Elusone in Nitiobrigibus, ubi Severus maxime degebat.
 Apud Gregorium Turonensem de Gloria confessorum, cap. 50 et 51, mentio est Severi cujusdam, qui in territorio Burdegalensi infra terminum Beorretanae urbis in vico Sexciacensi presbyter fuit, nobili stirpe progenitus, ubi duas ecclesias aedificavit in sessione ruris sui. Severus quoque noster Paulini duas basilicas diversis locis aedificavit: unam, cujus meminit Paulinus epist. 12 ad Severum, sed locum non exprimit; alteram priore majorem apud Primuliacum, cujus ibidem meminit. Si loca quadrare possent, omnino unus idemque Severus statuendus esset. ROSVEYDUS.
 
 
-[0873D] {#pl.61.0873d}
+[873D] {#pl.61.873d}
 Not. 138. Benedicta Melanius. -- Sic ms. Viennensis codex, et sic legendum. Ob praeclaras enim animi dotes et eximias virtutes illustris haec mulier masculino nomine fuit a Paulino donata, ita ut eam nec femina dici vellet: Ad quam tandem, inquit epist. 29, n. 6, feminam? si feminam dici licet tam viriliter Christianam. Hac igitur de causa idem Paulinus in epist. 28 ad eumdem Severum, n. 5, dicit sanctae Melani, juxta lectionem ms. codicis Regii. Item in epistola 29 ejusdem ad eumdem, n. 5, editio Schotti habet Melanii; in epistola 32 ad eumdem, n. 11, v. 5, ex mss. codicibus Reg. et Vien. et EDIT. Schot. legimus Melani sanctae; et in epistola 45 ad Augustinum, n. 3, legitur de beata hujus filii matre . . . Melanio. Non ingratum erit, ut opinor, lectori, si ad correctionem nostram stabiliendam hic aliquid inseratur ex Henrici Norisii Augustiniani Adventoria P. Francisco Macedo. « Cum (inquit pag. 4 et 5 lib. I Histor. Pelagianae, cap. 15) expenderem inscriptionem librorum S. Augustini de Gratia Christi, et de Peccato originali, nempe: Sincerissimi fratres, dilecti a Deo Albine, Piniane et Melania, non admisi correctionem Baronii qui, an. 409, pro Albine putavit Albina reponendum; nisi, addit ibidem, praeter Albinam matrem fuerit illic Albinus filius. Etenim ea aetate feminarum nomina non semper feminina terminatione efferebantur. Paulae filia neutrae terminationis cognomen habuit, nempe Eustochium. Immo mulierum nomina a SS. Patribus cum terminatione masculina id temporis exprimi solita affirmavi. Ita Albinam junioris Melaniae matrem passim Albinus in recto casu vocatam indicavi. Augustinus praeter inscriptionem libri de Gratia Christi, hunc titulum epistolae 227 dedit: Albino, Piniano et Meliano; ubi certum est legendum esse Melanio. Hieronymus epist. 79 ait: Albinus, Pinianus, Melania salutant vos. Possidius Calamensis in indice Librorum S. Doctoris Hipponensis scribit libros de Gratia Christi et Peccato originali missos ad Pinianum, Albinum et Melaniam. Ita Patres qui anno 400 florebant Albinae nobilissimae feminae nomen scripsere. » Qui plura volet consulat eumdem doctissimum Henricum Noris Augustinianum, in Adventoria P. Francisco Macedo, in qua fuse disputat de inscriptione libri S. Augustini de Gratia Christi, Albine, Piniane et Melania. De Melania autem vide 903 Palladium Lausiac., c. 117 usque ad 214. Vide not. 194.
 
 
-[0874B] {#pl.61.0874b}
+[874B] {#pl.61.874b}
 Not. 139. Discussis. --Ea verior lectio, ut intelligatur de Judaeis, qui discussis et resignatis suis signaculis (Judaei enim munierunt sepulcrum, signantes lapidem cum custodibus Matth. XXVII), repererunt sepulcrum vacuum, nec tamen resurrectioni fidem habuerunt. Ita Gretzerus noster tom. II de Cruce, ad epistolam hanc Paulini. Bignaeus in Parisiensi editione monet reponendum indiscussis, ut referatur ad Christum clauso et non resignato sepulcro resurgentem. ROSVEYDUS.
 
 
-[0874C] {#pl.61.0874c}
+[874C] {#pl.61.874c}
 Not. 140. Simulacrum Jovis. --Praeter Ruffinum, Socratem, Theodoretum et Sozomenum, quos in margine addidit nescio quis in editione Parisiensi, testatur omnibus illis antiquior Eusebius lib. III, c. 25 de Vita Constantini, Veneris non Jovis simulacrum in loco passionis et sepulturae Domini erectum fuisse:Δεινὸν ὡς ἀληθῶς ταφεῶνα ψυχῶν κατασκευάζουσι νεκρῶν εἰδώλων, σκότιον. Ἀφροδίτης ἀκολάστω δαίμονι μυχὸν οἰκοδομησάμενοι. Nefandum revera et exsecrabile bustum animarum construxere, et recessum lascivo Veneris daemoni aedificarunt. Omisit Interpres vocemσκότιον, quam si referas ad μυχόν, tenebricosum et obscurum recessum fuisse intelliges; vel potius proσκότιον legendum, ut apud Sozomenum lib. II, c. 11,ζώδιον, vel certe, ut fert alia lectio Christophorsoni,ζόανον ἱδρύσαντο, simulacrum defixèrunt. Itaque sic emendabitur Eusebii locus: Νεκρὸν εἰδώλου ζόανον Ἀφροδίτης ἀκολάστω δαίμονι, καὶ μυχόν οἰκοδομησάμενοι. Bustum animarum construxere, ac mortuum idoli simulacrum lascivo daemoni Veneris, et recessum aedificarunt. Atque ita convenient haec cum illis Paulini quae sequuntur, stabat simulacrum daemonis, et ara simulacri pecudum busto fumabat (sic enim potius emendandum videtur quam, cum Cauchio, busta fumabant ), et Dei nomen deferebatur statuis mortuorum. Vide etiam Nicephorum l. VIII, c. 28. Conveniunt et cum Veneris simulacro illi planctus quibus ait postea Paulinus Veneris amasium mixtas semiviris planxisse meretrices; nam et horum mentio fit apud Ezechielem, cap. VIII, v. 14: Et ecce ibi mulieres sedebant plangentes Adonidem. LXX dixerunt: Καὶ ἰδου ἐκεῖ γυναῖκες καθήμεναι θρηνοῦσαι τὸν Θαμμούς. Et ecce illic mulieres plangentes Thammus. Theodoretus: Ὁ Θαμμαοὺς ὁ Ἄδῶνις ἐστι κατὰ τὴν Ἐλλάδα φωνήν. Thammus, secundum linguam Graecam, Adonis est. Hieronymus in Commentario: Quia juxta gentilem fabulam in mense Junio amasius Veneris et pulcherrimus juvenis occisus, eumdem Junium mensem eodem appellant nomine, et anniversariam ei celebrant solemnitatem, in qua plangitur a mulieribus quasi mortuus, et postea reviviscens canitur atque laudatur. Plutarchus in Alcibiade:Ἀδωνίον γὰρ εἰς τας ἡμερας ἐκείνας καθηκόντων εἴδωλα πολλαχοῦ νεκροῖς ἐκκομιζομένοις ὅμοια προὔκειντο ταῖς γυναιξι, καὶ ταφὰς ἐμιμοῦντο κοπτόμεναι, καὶ θρήνους ἦδον. Incurrentibus enim in dies illos Adoniis, simulacra passim mortuis qui efferuntur similia exponebant feminae, et exsequias planctibus repraesentabant cantilenisque lugubribus. DUC.
 
 
-[0875A] {#pl.61.0875a}
+[875A] {#pl.61.875a}
 Videatur μνημονικὸν ἁμάντημα Paulini, nisi passionis locum late capias, ut comprehendat etiam locum resurrectionis. In eo enim statua Jovis posita fuit, in loco vero passionis statua Veneris. Hieronymus epistola 13 ad Paulinum de Institutione monachi: Ab Hadriani temporibus usque ad imperium Constantini, per annos circiter centum octoginta, in loco resurrectionis simulacrum Jovis, in crucis rupe statua ex marmore Veneris a gentibus posita colebatur; existimantibus persecutionis autoribus, quod tolerent nobis fidem resurrectionis et crucis, si loca sancta per idola polluissent. Bethleem nunc nostram, et augustissimum orbis locum, de quo Psalmista canit: Veritas de terra orta est (Psal. XLVIII, vide Hier. in cap. VIII Ezech.) , lucus inumbrabat Thamuz, id est Adonidis; et in specu ubi quondam Christus parvulus vagiit Veneris amasius plangebatur. Veneris statuam in loco passionis collocatam testatur etiam Alexander monachus homilia de Inventione S. crucis et Georgius Hamartolus in Chronico. Unde ab hac Veneris statua Calvariae mons appellatus videtur Venerarium. Ambrosius in psalmum XLVII: Dominus secundum coeli tractum in Venerario passus est, qui erat locus in latere Aquilonis. Mons autem Calvariae ad latus est aquilonis. Vide Gretzerum nostrum de Cruce lib. I, cap. 62. ROSVEYDUS.
 
 
-[0875C] {#pl.61.0875c}
+[875C] {#pl.61.875c}
 Not. 141. Conregnabat. --Doctissimus Cauchius corrigebat, filium rogabat, ut sibi: nos suspicabamur minori immutatione scribendum, Dominum rogabat; sed facessant oportet conjecturae, cum manifestum sit Sulpicii Severi vestigiis insistere Paulinum, cujus Annalium vel historiae fecit ante mentionem, Ut quae de annalibus non unius gentis, sed generis humani fugerint; nisi forte ex alterius cujuspiam historici monumentis narrationem uterque hausit. Sic ergo Sulpicius lib. II Histor. sacrae: Nam Helena mater principis Constantini, quae Augusta cum filio conregnabat, 904 cum Hierosolymam agnoscere concupisceret, reperta ibi idola ac templa protrivit. Restituendus ergo videtur locus hoc pacto: Cum Hierosolymam agnosceret, filium rogabat, cum quo Augustae nomine conregnabat, ut sibi facultatem daret. Unde et paulo post subjicit Paulinus, prompto filii imperatoris adsensu mater Augusta. Voluit igitur ut Augusta diceretur mater Helena Constantinus, ideoque regnasse cum filio illa dicitur, cum Hierosolymam agnosceret, hoc est, cum loca sancta reviseret, ut loquitur Ambrosius in concione de obitu Theodosii, qui veritatem etiam istius historiae autoritate sua corrobat. DUC.
 
 
-[0875D] {#pl.61.0875d}
+[875D] {#pl.61.875d}
 Not. 142. Numquam tegi marmore. --Id miraculum ad hanc usque aetatem perseverare testatus nobis est R. P. Franciscus Canillacius nostri ordinis presbyter, cum Constantinopolim pergens sancta illa loca peregrinus voti solvendi causa inviseret. Sed et aliud de iisdem vestigiis miraculum narrat Sulpicius Severus, quod omittendum a nobis non est, cum simile de cruce Christi subjiciat Paulinus. Ut cum quotidie, inquit Sulpicius, confluentium fides certatim Domini calcata diripiat, damnum tamen arena non sentiat. Paulinus infra: Quae quidem crux innumeris quotidie hominum votis lignum suum commodat, ut detrimenta non sentiat, et quasi intacta permaneat, quotidie dividuam sumentibus et semper totam (leg. dividua . . . tota ) venerantibus. DUC.
 
 
-[0876A] {#pl.61.0876a}
+[876A] {#pl.61.876a}
 Hieronymus libro de Locis Hebraicis: Ad orientem Hierosolymae, torrente Cedron interfluente, ubi ultima vestigia Domini humo impressa hodieque monstrantur, cumque terra eadem quotidie a credentibus hauriatur, nihilominus tamen eadem sancta vestigia pristinum statum continuo recipiunt. Severus lib. II sacrae Historiae: Illud mirum quod locus ille, in quo postremum institerant divina vestigia, cum in coelum Dominus nube sublatus est, continuari pavimento cum reliqua stratorum parte non potuit. Paulinus lib. V de Vita S. Martini: Aut hinc jam reducis gavisa ad sidera Christi, Postrema excepit felix vestigia tellus, Quae tam sanctifici conservans munera tactus, Quidquid ad ornatum commentum dextra paravit Dedignata suis longe discussit arenis.
 Beda lib. de Locis sanctis, cap. 7: Ultima Domini vestigia, coelo desuper patente, ubi adscendit, visuntur; quae cum quotidie a credentibus terra tollatur, nihilominus manent, et eamdem adhuc speciem sui, velut impressis signata vestigiis, servant. Quod equidem eo mirabilius censeri debet, cum in obsidione Hierosolymae mons hic ab exercitu Romano insessus sit, quis dubitet multa tunc ibi subversa et effossa? Locus tamen hic tanto post tempore illaesus mansit. ROSVEYDUS.
 
 
-[0876B] {#pl.61.0876b}
+[876B] {#pl.61.876b}
 Not. 143. Ut detrimenta non sentiat. --Cyrillus, cathec. 10, ex hac crucis multiplicatione et dispersione, quae tamen semper integra manet, colligit Christi Divinitatem. Τὸ ξύλον τὸ ἅγιον τοῦ σταυροῦ μαρτυρεῖ, μέχρι σημερον παρ ἡμῖν φαινομενον, καὶ διὰ τῶν κατὰ πίστιν ἐξ αὐτοῦ λαμβανόντῶν, ἐντεῦθεν τὴν οἰκουμένην πᾶσαν σχεδὸν ἤδη ἐπλήρωσαν. Lignum crucis Christum testatur, ad hodiernam diem apud nos apparens, et apud eos qui secundum fidem ex illo hinc capientes universum orbem fere jam repleverunt. ROSVEYDUS.
 
 ### IN EPIST. XXXII.
 IN EPIST. XXXII.
 
 
-[0876C] {#pl.61.0876c}
+[876C] {#pl.61.876c}
 Not. 144. Infantes niveos . . . habitu. --Idem Paulinus in epistola 49 ad Macarium, n. 14, de recens baptizato Valgio, quem ad unanimitatem tuam, de rudi matris Ecclesiae foetu immaculatum candente lanitio, pastor exigui gregis, sed magni pignoris munerator, ut xenium spiritale transmisi. Hic denotatur alba, seu vestis candida quam induebant recens baptizati in puritatis et innocentiae quam profitebantur symbolum. Statim enim atque de fonte nudi egrediebantur, stola alba induebantur. Albis autem vestibus ideo post baptismum indutos Christianos opinantur passim viri doctiores, quod (ut ait S. Paulus ad Ephesios, c. V) antea tenebrae erant, nunc autem lux in Domino; quae est sententia Clementis Alexandrini lib. I Paedag., cap. 6. Unde nova baptismatis lux baptismus dicitur in cod Theod., Graecis φώτισμα. Vide Theodulfum Aurelianensem de Ordine baptismi cap. 14. S. Zeno Veron. ep. Invit. 2 ad fontem: In fontem quidem nudi demergitis, sed aetherea veste vestiti mox inde surgetis. Lactantius carm. de Resurrectione: Candidus egreditur nitidis exercitus undis.
 
 
-[0876D] {#pl.61.0876d}
+[876D] {#pl.61.876d}
 Ordo Romanus: Et deportantur ipsi infantes (baptizati) ante eum (episcopum), et dat singulis stolam candidam, et chrismale, et decem siliquas, dicens: Accipe vestem candidam et immaculatam, quam perferas ante tribunal D. N. Jesu Christi in vicem aeternam. Concilium Rotomagense anno 1050, can. 19: Ut baptizati, in eadem ecclesia 905 in qua regenerationis gratiam acceperunt, et in qua parochiani exsistunt, per octonos dies in albis repraesententur cum cereis ardentibus. Conradus Uspergensis anno 1124: Infantes suos in sabbato sancto Paschae et Pentecostes cum candelis et cappa quae dicitur vestis candida, et patrinis comitantibus ad baptismum deferant, eosque veste innocentiae indutos per singulos dies usque in octavum diem ejusdem sabbati ad ecclesiam deferant et celebrationi divini officii interesse satagant. Ubi cappam appellat quod alii chrismale. Dabantur albae sumtu Ecclesiae, ut innuit Greg. M. lib. VII, indict. 1, ep. 2. Ejusmodi porro vestis albae baptizatorum mentio est passim apud scriptores, Dionysium, de Hierarch. eccl. cap. 1, 2, 5; S. Cyrillum, cathec. 4; Jobium apud Photium, n. 223; Johan. Moschum, cap. 207; Socratem, lib. VII, c. 17; S. Augustinum, ep. 168, serm. 137 de Tempore; S. Ambrosium, lib. de His qui mysteriis initiantur; Prudentium, lib. I adversus Symmachum; Gregorium M., lib. VII, indict. 2, epist. 5; Fortunatum, lib. V, poem. 4; Gregorium Turonensem, lib. V, cap. 11 de Vitis Patrum cap. 1; Lambertum in Vita S. Heriberti archiepisc. Coloniensis, n. 21; Alcuinum de Officiis divinis; Rabanum Maurum, de Institut. cleric. lib. I, cap. 29, Amalarium, lib. de Ecclesiast. Officiis, c. 29, 33; Honorium Augustod., lib. I, cap. 243; Durandum, lib. VI Ration., cap. 82; in concilio Insulano an. 1288, c. 17, etc. Quod vero de baptizandorum et baptizatorum nuditate tradunt scriptores, quidam in dubium vocant de sequiori sexu. Verum id etiam de iis desertim refertur a Chrysostomo in epistola ad Innocentium, Johanne Moscho cap. 3, Cypriano, seu autore libri de Singularitate clericorum, et in concilio IV sub Menna, act. 5, p. 751 EDIT. Colon. 1618. CANGIUS in Glossar. Lat., tom. I, pag. 121.
 
 
-[0877B] {#pl.61.0877b}
+[877B] {#pl.61.877b}
 Not. 145. Ut sacros cineres. --Dedicatio templorum fieri non poterat sine reliquiis sanctorum. Synodus VII, canone 7: Ἐπίσκοπος χωρὶς ἁγίων λειψάνων καθιερῶν ναὸν καθαιρεὶσθω ὡς παραβεβηκὼς τὰς Ἐκκλησιαστικὰς παραδόσεις. Episcopus absque lipsanis consecrans templum deponatur, ut ille qui ecclesiasticas traditiones transgreditur.
 Balsamon, lib. I, respons. 38: Διαφορὰ μεγάλη ἐστὶν Ἐκκλησιῶν καθιερωθεισῶν δι ἐγκαινίων ἀνοίξεων, καὶ ἐνθρονιασμοῦ, χρίσματός τε ἁγίου μύρου, καὶ ἀποθέσεως λειψάνων ἁγίων μαρτυρικῶν, καὶ τῶν μὴ οὕτως ἁγιασθεισῶν. Magna differentia est inter ecclesias consecratas per encaenia, apertiones, embroniasmum, sacri unguenti unctionem, et collocationem sanctarum reliquiarum martyrum, et eas quae sic sanctificatae non sunt.
 
 
-[0877C] {#pl.61.0877c}
+[877C] {#pl.61.877c}
 Ambrosius epist. 85 ad sororem suam Marcellinam de reliquiis Gervasii et Protasii: Cum basilicam dedicassem, multi tamquam uno ore interpellare coeperunt, dicentes: Sicut in Romana basilicam dedices. Respondi: Faciam, si martyrum reliquias invenero.
 Metaphrastes 19 Junii apud Surium de Theodosio, qui assumtis partibus Gervasii et Protasii Constantinopolim profectus erat: Ante hanc magnam itaque civitatem eis excitat pulchrum et elegans templum, et in ea sacras martyrum reliquias deponit, tamquam thesaurum super millia (divinus dicit David [Psalm. CXVIII] ) auri et argenti.
 Paulus Diaconus in Justiniano: Facta sunt encaenia sanctorum apud Constantinopolim, et recondita sunt λείψανα Andreae et Lucae apostolorum, et transiit Menas episcopus cum sanctis λειψάνοις, sedent in carruca aurea imperatoria lapidibus insignita, tenens tres thecas sanctorum apostolorum in genibus suis, et ita encaenia celebravit. ROSVEYDUS.
 
 
-[0877D] {#pl.61.0877d}
+[877D] {#pl.61.877d}
 Not. 146. Crux, corpus, sanguis, martyris ipse Deus. --Brouverus noster ad librum III Fortunati, carmine 25, capit hoc de corpore Christi in altari olim sub cruce composito, cujus ritus meminit synodus Turonensis II anno Christi 570 celebrata, tempore Johannis papae III, et 6 Chariberti regis, canone 3, cum decernit, Ut corpus Domini in altari non in imaginario ordine, sed sub crucis titulo componatur. Hinc idem Fortunatus loco jam adsignato laudat Felicem episcopum Bituricensem, qui corpori Domini hiero thecam seu turrim sacram fecerat: Quam bene juncta decent, sacrati ut corporis Agni Margaritum ingens aurea dona ferant. Cedant chrysolithis Salomonia vasa metallis: Ista placere magis ars facit atque fides. Quae data, Christe, tibi Felicis munera sic sunt, Qualia tunc tribuit de grege pastor Abel. Et cujus tu corda vides, pietate coaequas Saraptae merito, quae dedit aera duo.
 
 
-[0878A] {#pl.61.0878a}
+[878A] {#pl.61.878a}
 Similis turris, in qua ministerium dominici corporis habebatur, meminit Gregorius Turonensis lib. I de Gloria martyrum, cap. 86, ubi narrat miraculum, quomodo turris ex impuri diaconi manibus elapsa, se sponte per aera ad altare receperit. ROSVEYDUS.
 Not. 147. Cum apostolis et marturibus, quorum venerandus cinis subjiciatur altaribus. --Non super altaria olim, sed sub 906 altaribus et intra altaria recondebantur sanctorum reliquiae, ut videre est apud Augustinum serm. 32 de Diversis, cap. 3, Gregorium Turon. lib. X Histor., cap. 31, lib. I de Mirac., cap. 63, et apud Paulinum nostrum saepe saepius in hac eadem epistola, et Natal. 9 S. Felic., v. 401 et 402. Spectant de superis altaria tota fenestris, Sub quibus intus habent sanctorum corpora sedem.
 Et appendebantur circum altare vela, ne pulvis sanctarum reliquiarum capsulis inhaereret, unde hodie paramenta altaris. Hujusmodi velum pro paramento ante mensam majoris altaris appensum vidi nuper in ecclesia urbis Galardonis quatuor leucas a Carnuto distantis.
 
 
-[0878B] {#pl.61.0878b}
+[878B] {#pl.61.878b}
 Not. 148. Caccabata. --Id est denigrata. Sentit Paulinus versibus suis obfuscari potius templi parietes, quam illustrari. In convicium hoc vocabuli abiit. In Vitis Patrum, lib. VI, libello 15 Pelagii, num. 29 Bene tibi fecerunt cinerente et caccabate. Agitur de Moyse eremita Aethiope. Et num. 25 de Macario fornicationis accusato, etsi falso: Et appenderunt in collum meum caccabatas ollas, et ansas vasorum. Hinc Zenoni Veronensi, sermone 6 ad Neophytos post baptismum, panes caccabacei dicuntur panes nigri: Non illos aura corrupit, non fumus amarus infecit, non frigus elisit; quod plus est, sine fermento levati sunt. Certe caccabacii non sunt; non vetusti, non usti, non crudi, non mucidi: lacteus illis color est, lacteus sapor est. Tertullianus adversus Hermogenem, cap. 41, caccabaceum materiae motum vocat ex mente Hermogenis, quod esset turbulentus instar ollae ebullientis. Johannes Filesacus, lib. I Selectorum, cap. 3 et 14, aκακκαβίζειν voce perdicum caccabata deducit, pro garrulis et nugacibus. Sed clare Paulinus splendori novorum et recens incrustatorum parietum nigrorem, seu obscuritatem, versuum suorum opponit, et Zeno lacteum colorem caccabacio seu nigro. ROSVEYDUS.
 
 
-[0878C] {#pl.61.0878c}
+[878C] {#pl.61.878c}
 Not. 149. Intra Apsidem. --Majorem altaris concham, quae Graecis scriptoribus unde κόγχη dicitur, Latini inferioris aetatis passim absidam, seu absidem appellavere. Diserte enim Paulinus epist. 12 (nunc 32) absidam cum concha confundit. Nec abludit Walafridus Strabo, lib. de Rebus eccles., cap. 6, dum ait absidam esse exedram separatam a templo, et Graece κύκλον vocari. Verum si res stricte accipiatur, aliud fuit concha, aliud absida. Nam absida proprie est semicirculus ἡμίκυκλος qui ab inferiore θυσιαστηρίου parte in altum assurgit, et in apsidem, seu arcum, aut semicirculum sinuatur: concha vero ipsius apsidis pars interior in conchae speciem superne camerata, curvata et sinuata. Unde recte Paulinus apsidem a camera, interiori scilicet, distinguit: Apsidem solo et parietibus marmoratam camera musivo illusa clarificat. Apsidam porro et absidem dici vulgo idem annotat Paulinus. Si quando autem plura essent altaria in templo aut aede sacra, unumquodque absidam suam habebat. Leo Ostiensis, lib. III, cap. 28: Unicuique altari sua absida.
 
 
-[0878D] {#pl.61.0878d}
+[878D] {#pl.61.878d}
 Notandum quoque ut plurimum absidam dici a scriptoribus ipsam concham, vel ipsam sacram mensam, seu altare: verbi gratia cum in absidis repositas sanctorum reliquias scribunt, quas sub altaribus et intra altaria recondi solitas notum est. CANGIUS, in Constantinop. Christ. lib. III, p. 45 et 46.
 Not. 150. Trichora sub altaria. --Rarius verbum trichorum, nec unius certae constitutaeque significationis. Spartianus in Pescennio Nigro: Domus ejus hodie Romae visitur in campo Jovis, quae appellatur Pescenniana, in qua simulacrum ejus in trichoro constituit. Ad quem locum ita Isaacus Casaubonus: In trichoro, id est, in uno e trichoris. Magnatum aedes et palatia tribus distinctis partibus constare solent: quarum una ingredienti adversa occurrit, duae sunt ad latera: has tripartitas domos architecti vocabant trichora, τρίχωρα. Statius Papinius in Tiburtino Manlii Vopisci. Quid nunc ingentia mirer, Aut quid partitis distantia tecta trichoris?
 
 
-[0879A] {#pl.61.0879a}
+[879A] {#pl.61.879a}
 Architecti nostri vocant hodie papiliones: quia harum partium (aedificii corpora vulgo dicimus) diversa tecta sic consurgunt, ut in metatura castrorum separata totidem papilionum fastigia. Ita Casaubonus, non omnino male
 Aliter Claudius Salmasius ad eumdem locum: In trichoro domus, inquit, id est in fastigio. Nam in fastigio domorum augustarum statuae collocari solitae, ut et in fastigiis templorum. Vopiscus in Vita Floriani: Imago Apollinis, quae ab his colebatur, ex summo fastigio in lectulo posita sine cujuspiam manu deprehensa est. Fastigium autem trichorum dictum a forma triangulari: nam τρίκωρον et τρίγωνον, idem. Galenus in Lexico Hippocratis: Ἀήτωμα τὸ εἰς ὕφος ἀνατεταμένον τῆς ὀροψῆς ὥσπερ τρίγωνον. Omnia enim aedificiorum tecta apud veteres aut erant plana, aut fastigiata. Sed minus recte Claudius.
 
 
-[0879B] {#pl.61.0879b}
+[879B] {#pl.61.879b}
 Quid trichorum sit, non aliunde melius disces quam 907 ex hoc loco Paulini: Reliquiis apostolorum et martyrum intra absidem trichora sub altaria sacratis. Vult intra majorem absidem duas alias absidas fuisse, sub quibus singulis singula erant altaria, vel potius unum altare in medio trichori positum, sive inter tres absidas, id est in medio majoris absidis, ita tamen ut et duas alias laterales absides respiceret. Atque ita quoque Spartianus videtur intelligendus, ut statua Pescennini Nigri collocata sit in trichoro, id est in medio trichori. Nam totus locus tribus constans absidibus vel partibus dicebatur trichorus, vel trichorum.
 
 
-[0879C] {#pl.61.0879c}
+[879C] {#pl.61.879c}
 Dixi unum altare, quia primoribus Ecclesiae temporibus unicum plerumque altare in templis erat, uti constat ex templo Tyri a Paulino ejusdem urbis episcopo aedificato; de quo Eusebius lib. X, cap. 4: Ἐφ ἅπασί τε τὸ τῶν ἁγίων ἅγιον θυσιαστὴριον ἐν μεσω θείς. Altarique denique tamquam sancto sanctorum in medio sanctuarii sito. Idem postea mystice explicans:Σεμνοὸν δὲ καὶ μέγα καὶ μονογενὲς θυσιαστήριον ποῖον ὂν εἴη ἢ τῆς τοῦ κοινοῦ πάντων ἱερέως τῆς ψυχῆς τὸ εἰλικρινὲς καὶ ἁγιων ἅγιον; Augustum porro ingens et unum altare quid aliud significat, quam purum sanctum sanctorum animi, qui est communis omnium sacerdos. Nec movere debet quod hic habeas altaria numero multitudinis; nam ita et mox habes in carmine: Sancta Deo geminum velant altaria honorem, cum tamen praecedat: Hic titulus indicat deposita sub altari sancta sanctorum.
 
 
-[0879D] {#pl.61.0879d}
+[879D] {#pl.61.879d}
 Uti hic in templo a Paulino exstructo habes tres absides, totidem vel etiam plures olim in aliis templis fuere. Anastasius Bibliothecarius in Hadriano: Tres absidas in Cosmedin constituit. Idem in Leone III: Fecit in triclinio majori mirae pulcritudinis decoratam absidam, de musivo ornatam, et absidas duas dextra laevaque super marmore et pictura splendentes. Idem in eodem: Cum absida de musivo; sed et alias absidas decem dextra laevaque diversis historiis depictas. Absidas has videtur et conchas vocare Paulinus hac eadem epistola, n. 13: Cum duabus dextra laevaque conchulis intra spatiosum sui ambitum absis sinuata laxetur: et jam ante, n. 12, concham agnovit, quae ipsa absis est. Facit forte huc et locus Paulini Natali 10: Est etiam interiore sinu majoris in aulae Insita cella procul, quasi filia culminis ejus, Stellato speciosa tholo, trinoque recessu Dispositis sinuata locis.
 
 
-[0880A] {#pl.61.0880a}
+[880A] {#pl.61.880a}
 Lucem quoque dabit trichoro nostro Dioscorides libro I, cap. 133 de Acacia: Τῶ δὲ φθινπώρω φέρει σπέρμα ἐν θυλάκοις συνεζευγμένοις, τριχώροις ἢ τετραχώροις Autumno semen profert lenticula minus, in folliculis annexis, ternum quaternumve capacibus. Idem lib. IV, cap. 167, de Lathyride: Καρπὸν δὲ ἔχει επ ἄκρων τῶν κλάδων τρίχωρον, περιφορῆ, ὥσπερ κάππαριν, ἐν ὧ τρία σπερμάτια διειργόμενα ἐλύτροις ἀπ ἀλλήλων, περιφερῆ, μείζονα ὀρόβων. In summis autem surculis fructum gerit triplici loculamento distinctum, rotundum ceu capparim, in quo tria sunt minuta semina incursantibus tuniculis inter se discreta, eruis majora. Vides hic conceptacula triloca vocari τρίχωρα. Veteres quoque Glossographi, etsi alias saepe barbari, hunc Paulini locum videntur prae oculis habuisse, et rite explicasse. Glossarium Camberonense ms.: Tricora, tres camerae dicuntur, vel absidae. Glossae Aquicinctinae mss.: Tricora, tres cameras, vel tres absidas. Glossarium Ultrajectense monasterii S. Jerusalem ms.: Tricorium locus juxta ignem causa prandii concameratus. Papias Vocabularista: Tricora, tres cameras sive absidas. Idem: Tricorum est locus, ubi pranditur juxta ignem, rupis alta. Catholicon Johannis a Janua: Trichorum, tris componitur cum chorus; et dicitur hoc trichorum, ri, et hoc trichorium, rii, id est locus juxta ignem, causa prandii, habens tres cameras vel absidas; et corripit illam syllabam cho. Vocabularium Gerardi a Schueren: Trichorum, ri, et Trichorium, rii: Een eetstede by den viere, drije verlait hebbende. Τρικωρον scribendum, non τρίκορον ut vult Januensis. Nam τριχορον correpto cho aliud est, unde τριχορία? Coflatus vocabulorum typographiae ortu impressus, trichorium in tritorium vertit. Tritorium dicitur locus juxta ignem causa prandii, habens cameras tres vel absidas, teste Hugucione. Potius tamen tritorium videtur dici triclinium vel camera, in qua sunt tres lecti: et componitur a tris et torus hoc rium, rii. Vides ut barbari vocabularistae divinent, rem tamen aliquo modo attingant.
 
 
-[0880C] {#pl.61.0880c}
+[880C] {#pl.61.880c}
 Uti dixere trichorum de loco ubi tres camerae erant seu recessus, ita et octochorum templum, quod octo recessus seu diversa loca habet. Inter monumenta Christiana in Thesauro inscriptionum apud Gruterum, pag. 1166, n. 8, habes carmen Ambrosii Mediolani in templo S. Theclae ad Fontem: Octochorum sanctos templum surrexit in usus, Octogonus fons est munere dignus eo. 908 Hoc numero decuit sacri baptismatis aulam Surgere, quo populis vera salus rediit Luce resurgentis Christi, qui claustra resolvit Mortis, et e tumulis suscitat exanimes.
 Ubi vides in mysterium octavi diei, videlicet resurrectionis, Christo et templum octochorum et fontem octogonum excitatum. Ne turbet cho et go breviata, cum Graece per ω scribantur. Solemne sacris scriptoribus accentum magis quam quantitatem respicere. ROSVEYDUS.
 Not. 151. Camera musivo illusa. --Quod Paulino hic musivo illudere, id aliis musivo depingere. Spartianus in Pescennino Nigro: Hunc in Commodianis hortis, in porticu curva, pictum de musivo, inter Commodi amicissimos videmus. Gregorius Turonensis lib. V Histor., cap. 45: Ecclesiam fabricavit, quam columnis fulcivit, variavit marmore, musivo depinxit. Ita ibi emendandum ex Aimoino, lib. III de Gestis Francorum, cap. 42. Frequens haec musivi pictura occurrit in vitis pontificum apud Anastasium. Hinc musivarii leg. 1 cod. de Excusationib. artific., quemadmodum illic legendum esse docet leg. 2, eodem tit. cod. Theod. a musivo opere. ROSVEYDUS.
 
 
-[0880D] {#pl.61.0880d}
+[880D] {#pl.61.880d}
 Not. 152. Stat Christus agno. --Mox idem Paulinus: Sub cruce sanguinea niveo stat Christus in agno.
 Agni figura olim Christus saepissime expressus, quod cum Johannes Baptista ita indigitarit, Johannis I, cui anno 692 synodus Constantinopolitana quinisexta (cujus cujus fidei illa sit), canone 82, veram Christi effigiem praetulit. Et ut vetuerit agnum pingi, contrarius tamen semper usus in Occidentali Ecclesia obtinuit, quem sacra Scriptura ad exprimendam Christi humilitatem et mansuetudinem per agnum adumbrare solet. Saepius in Vitis Pontificum per Anastasium Bibliothecarium occurrit Christus agni specie effictus. Agnus sub cruce stat in lapide altaris Vesontione, cujus figuram vide apud Chiffletium, pag. 208. Item agnus sub cruce rupi insistens exstat apud Jacobum Bosium, lib. VI de Cruce triumphante, cap. 12, ubi quinque fontes emittit, unum ex pectore, et singulos ex singulis pedibus, quibus quinque Christi vulnera designantur.
 
 
-[0881A] {#pl.61.0881a}
+[881A] {#pl.61.881a}
 Duo agni sub cruce se e regione aspicientes sunt Narniae in templo S. Januarii, ubi et S. Cassius sepultus est: citat Baronius ad Martyrologium 29 Junii. Quamquam per duos agnos existimo potius fideles designatos vel recens baptizatos. Sic Paulino hac eadem epistola: Circumdansque rudes festis altaribus agnos.
 
 
-[0881B] {#pl.61.0881b}
+[881B] {#pl.61.881b}
 Nisi forte Cassius ipse, qui sibi sepulcrum et epitaphium existimatur condidisse, se suamque conjugem per duos agnos signat. Nam epitaphium apud Baronium ad Martyrologium Romanum 29 Junii, quod exstat Narniae in ecclesia cathedrali supra januam cryptae sancti Juvenalis, ubi et corpus S. Cassii requiescere creditur, meminit Faustae conjugis ejus ibidem sepultae. ROSVEYDUS.
 Not. 153. Vox Patris coelo tonat. --Mox idem Paulinus: Deum revelat vox paterna.
 Josephus Scaliger, explicatione ad numisma Constantini imp. Byzantini, existimavit Deum Patrem in picturis his designatum per haec verba e rutila nube erumpentia: HIC EST FILIUS MEUS DILECTUS. Sed Johannes Macarius, ὁ μακαρίτης, qui Romae varia sacrae antiquitatis monumenta lustravit, autor mihi est Deum Patrem expressum per manum e nube prodeuntem, et Filium velut designantem. Sane manus e nube saepius veterum monumentis non absimili occasione reperitur. Mox, n. 17, ubi Pater Filium Agni specie expressum coronat e nube, puto tantum manum e nube protensam cum corona fuisse. Sub cruce sanguinea niveo stat Christus in agno, Alite quem placida sanctus perfundit hiantem Spiritus, et Genitor rutila de nube coronat.
 
 
-[0881C] {#pl.61.0881c}
+[881C] {#pl.61.881c}
 Huc facit crux in abside ecclesiae S. Clementis, ubi supra crucem manus cum corona. Locum Agni Christus crucifixus est, quem existimo Agni loco positum, quod synodus Constantinopolitana quinisexta [quaequae illa sit] decrevisset Agni loco Christum posthac statuendum; si quidem ea absis a Nicolao I ornata est, uti nominis indicia prae se ferunt, qui non diu post synodum illam vixit.
 Saepius manus extensa e coelo in numis et monumentis veterum occurrit. Numus Constantini Magni apud Eusebium lib. IV de Vita Constantini, cap. 73:Ἤδη δὲ καὶ νομίσμασιν ἐνεχαράττοντο τύποι, πρόσθεν μὲν ἐκτυποῦντες τὸν μακάριον, ἐγκεκαλυμμένον τὴν κεφαλὴν σχήματι, θατέρου δὲ μέρους ἐφ ἅρματι τεθρίππω ἡνιόχου τρόπον, ὑπὸ δεξιᾶς ἄνωθεν ἐκτεινομένης αὐτῶ χειρὸς ἀναλαμβανόμενον. Jam vero in ipsis numis exculptae formae, quae una parte beatum hunc nostrum obvoluto capite repraesentabant, altera parte quadrigis instar aurigae insidentem, demissa illi coelitus manu dextra exceptum. Cujus ectypoma habes apud Baronium tomo III, anno Annalium Christi 337, n. 468. Manus e coelo cum corona supra caput Arcadii repraesentantur in numo ejusdem apud 909 Baronium tomo V, anno Christi 395, et Gretzerum nostrum de Cruce lib. I, cap. 15; item supra caput Eudoxiae et Placidiae apud eumdem Gretzerum, ibidem, cap. 16. In Vesontione Johannis Jacobi Chiffletii, parte 2, cap. 12, exstat monumentum Warnarii comitis, qui Palmae quiescit, ubi palma seu manus e coelo protenditur, in indicium ut monasterium Palmense ante destructum restitueret, quod illi visum volunt olim obtigisse. In Thesauro Inscriptionum Gruteri, pag. 1158, n. 8, exhibetur onyx, cum his litteris, GERBA. PROTA., quae designant SS. Gervasium et Protasium, qui adstant templo vel altari, ubi manus e coelo porrigitur, forte index revelationis reliquiarum quae Ambrosio obtigit. Nihil hic in Indice rei Christianae Scaliger, vel non intelligens mysterium, vel osor reliquiarum. ROSVEYDUS.
 
 
-[0882A] {#pl.61.0882a}
+[882A] {#pl.61.882a}
 Not. 154. Et per columbam. --Spiritum sanctum olim columbae specie expressum fuisse, docet concilium Constantinopolitanum anno 536 sub Menna habitum, ubi, actione 5, habes in epistola clericorum Antiochiae de Severi Sacrilegio: Τὰς εἰς τύπον τοῦ ἁγίου Πνεύματος χρυσᾶς τε καὶ ἀργυρᾶς περιστερὰς κρεμαμένας ὑπεράνω τῶν θείων κολυμβηθρῶν καὶ θυσιαστηρίων μετὰ τῶν ἄλλων ἐσφετερίσατο λέγων οὐ χρῆναι ἐν εἴδει περιστερᾶς ὀνομάζεσθαι τὸ ἅγιον Πνεῦμα. Columbas aureas et argenteas in formam Spiritus sancti super divina lavacra et altaria appensas una cum aliis sibi appropriavit, dicens non oportere in specie columbae Spiritum sanctum nominare.
 
 
-[0882B] {#pl.61.0882b}
+[882B] {#pl.61.882b}
 Jure merito columba super sancta lavacra suspenditur, quod Spiritus sanctus columbae specie super Christum baptizatum apparuerit, Matthaei III, et quia Spiritus sanctus aquas fecundat, unde Paulinus hic: Sanctus in hunc coelo descendit Spiritus amnem, Coelestique sacras fonte maritat aquas.
 Quod super altaria quoque columbas suspensas fuisse refert concilium, id jam olim Basilio Magno fuit usitatum, qui Eucharistiam columbae aureae inclusit, et super altare suspendit, uti habetur cap. 6 Vitae ejus per Amphilochium, qui mos in pluribus ecclesiis etiamnum in templis nostris durat.
 Et quia hic crux sequitur, suspicor Spiritum sanctum columbae specie cruci insedisse. Plane ex antiquo Ecclesiae ritu columbae crucibus insidebant, vel eas supervolabant. Columba crucem supervolat in abside Lateranensis ecclesiae, quam exhibet Jacobus Bosius, lib. VI de Cruce triumphante, cap. 12. Columba super crucem apparet in lapide altaris apud Chiffletium in Vesontione, pag. 208. Vetustissima columbae effigies in fastigio crucis inventa Malipore sive civitate S. Thomae, uti memoriae prodidit Hieronymus Osorius de Rebus gestis Emmanuelis lib. III; Maffaeus Histor. Indicae lib. I et XII; Ciaccon. lib. de Signis crucis, cap. 35; Baronius tomo I, anno 57.
 
 
-[0882C] {#pl.61.0882c}
+[882C] {#pl.61.882c}
 Inter crucis hujus adorationem D. Thomas fuit occisus: ne quis suspicetur crucem hanc, quam columba superstat, D. Thomae sepulcro impositam, sicut Longobardi perticas cum columbis sepulcris eorum qui peregre obierant imponebant, uti memorat Paulus diaconus lib. V Histor. Longob., cap. 54: Ad perticas autem locus ipse dicitur, quia ibi olim perticae, id est trabes erectae steterant, quae ob hanc causam juxta morem Longobardorum poni solebant. Si quis enim in aliquam partem, aut in bello aut quomodocumque exstinctus fuisset, consanguinei ejus intra sepulcra sua perticam figebant, in cujus summitate columbam ex ligno factam ponebant, quae illuc versa esset, ubi eorum dilectus obiisset, scilicet ut sciri posset in quam partem is qui defunctus fuerat quiesceret. Refert quoque Nicetas, lib. V Juris Graeco Latini, Responsor. lib. I, gentiles quosdam columbas ad sepulcra mortuorum immolasse.
 
 
-[0882D] {#pl.61.0882d}
+[882D] {#pl.61.882d}
 Cave hic mendacissimum Josephi Scaligeri commentum, qui in commentatione ad numisma argenteum Constantini imp. Byzantini, a Marquardo Frehero illi propositum, haec habet post explicatam vetustissimam Trinitatis picturam per verba, agnum columbam, quod ex Paulino hausit, etsi eum non nominet. Haec erant, inquit, symbola simplicissima illorum temporum, cum formas rerum aut animalium, non autem humanas auderent pingere. Nam anchoram, navem, piscem, columbam sculpebant aut pingebant, hominem non item. Οὐὺ γὰρ, inquit Clemens, εἰδώλων πρώσωπα ἐναποτυπωτέον οἷς καὶ τὸ προσέχειν ἀπείρηται. Fallitur et fallit Scaliger. Clemens ibi non de imaginibus sacris agit, sed de palae in annulo sculptura, quam non vult esse inter Christianos alicujus idoli (v. g. Neptuni, etc.), sed potius rei alicujus aut animalis, quae rem aliquam bonam insinuare possit. Locus est lib. III Paedagog., cap. 11: Αἱ δὲ σφραγίδες ἡμῖν ἔστων πέλεια, ἢ ἰχθὺς, ἢ ναῦς οὐριοδρομοῦσα, ἢ λύρα μουσικὴ, ἧ κέχρηται Πολυκράτης, ἢ ἄγκυρα ναυτικὴ, ἣν Σέλευκος ἐνεχαράττετο τῆ γλυφῆ. κἂν ἁλιεύων τις ἦ, Ἀποστόλου μεμνήσεται, καὶ τῶν ἐξ ὕδατος ἀνασπωμένων παιδίων· οὐ γὰρ εἰδώλων πρόσωπα ἐναποτυπωτέον, οἷς καὶ τὸ 910 προσέχειν ἀπείρηται· οὐδὲ μὴν ξίφος, ἢ τόξον, τοῖς εἰρήνην διώκουσιν, ἢ κύπελλα τοῖς σωφρονοῦσιν· πολλοὶ δὲ τῶν ἀκολάστων, γεγυμνωμένους ἔχουσι τοὺς ἐρωμένους, ἢ τὰς ἑταίρας, ὡς μηδὲ ἐθελήσασιν αὐτοῖς, ληθην ποτὲ ἐγγενέσθαι δυνηθῆναι των ἐρωτικῶν παθηματων, διὰ τὴν ἐνδελεχῆ τῆς ἀκολασίας ὑπόμνησιν. Sint autem nobis signacula, columba, vel piscis, vel navis quae cursu celeri a vento fertur, vel lyra musica qua usus est Polycrates; vel anchora nautica. quam insculpebat Seleucus. Rationem autem addit cur haec signacula probet: Et si sit piscans aliquis, meminerit apostoli et puerorum qui ex aqua extrahuntur. Neque enim idolorum sunt imprimendae facies, quibus vel solum attendere est prohibitum. Immo, inquit, non omnia inanimata vel animata convenit sculpi. Sed nec ensis, vel arcus, iis qui pacem sectantur; nec pocula iis qui sunt moderati et temperantes. Multi autem libidinosi nudatos eos habent quos amant, vel amicas; ut ne si velint quidem, possint affectionis amoris oblivisci, quod libido et intemperantia eis perpetuo in mentem revocetur. Loco perspecto perlectoque claret quam perverse Scaliger quae de idolis dicuntur ad sanctorum imagines transferat. Si, inquit Clemens, symbola aliqua sculpere in palis annulorum delectet, ea insculpite, quae sensum aliquem mysticum insinuent, ut sunt columba, piscis, navis, quo videlicet meminerimus Petri apost., qui factus est piscator hominum, et puerorum qui e fonte baptismatis levantur.
 
 
-[0883C] {#pl.61.0883c}
+[883C] {#pl.61.883c}
 Forte columbae meminit et ad baptismum refert, tum quia olim super baptisteria suspendi solita, uti jam probavimus; tum quia columba e diluvio ramum oleae ad aream retulit in baptismi mysterium. Ambrosius lib. de iis qui mysteriis initiantur, cap. 3: Dimisit Noe columbam, quae cum ramo olivae legitur revertisse. Vides aquam? vides lignum? Columbam aspicis, et dubitas de mysterio. Aqua est ergo qua caro mergitur, ut abluatur peccatum. Sepelitur illic omne vitium. Lignum est, in quo suspensus est Dominus Jesus, cum pateretur pro nobis. Columba est, in cujus specie descendit Spiritus sanctus, sicut didicisti in Novo Testamento, qui tibi pacem animae, tranquillitatemque mentis inspirat. Cyrillus Catechesi illuminatoria 17:Ταύτης ἔφερε τύπον μερικῶς κατά τινας ἡ ἐπί Νῶε περιστερά· ὥσπερ γὰρ ἐπ ἐκείνου, διὰ ξύλου καὶ ὕδατος αὐτοῖς μενον ἐγένετο ἡ σωτῆρία, καινῆς δὲ γενέσεως ἀρχὴ καὶ ἡ περιστερὰ ἀνέστρεψε πρὸς αὐτὸν τὸ πρὸς ἑσπέραν, ἔχουσα φύλλον ἐλαίας· οὕτω φασὶ καὶ τὸ Πνεῦμα τὸ ἅγιον κατῆλθεν ἐπὶ τον ἀληθινὸν Νῶε, τὸν τῆς δευτέρας γενέσεως ποιητήν. Hujus aliqua ex parte ferebat typum secundum quosdam columba illa Noe. Nam sicut per illius lignum et aquam facta est ipsis quidem salus, nobis autem initium novae generationis, et columba reversa est ad eum sub vesperam, habens virgam oleae, sic, inquiunt, et Spiritus sanctus descendit super verum Noe, alterius generationis factorem.
 
 
-[0883D] {#pl.61.0883d}
+[883D] {#pl.61.883d}
 Polycratis annulus etiam piscationis memoriam refricat, quem constat in mare projectum, rursum a piscatoribus in pisce extractum. In eo autem lyram sculptam fuisse, ex hoc Clementis loco discimus. Fors et lyra in memoriam revocat lyram Davidis, qua Deum laudavit.
 Per navim in memoriam revocari potest Ecclesia, cujus arca typum gessit, testante Prospero, de Vocatione Gentium cap. 4. Sed et navicula piscatoria, Matth. V, et crucis Ecclesiae figuram gessit. Augustinus serm. 22 de Diversis: Opus est ergo ut in navi simus, hoc est, ut ligno portemur, ut mare hoc transire valeamus. Hoc autem lignum, quo infirmitas nostra portatur, crux est Domini in qua signamur, ut ab hujus mundi submersionibus vindicemur. Idem ibidem inferius: Fecerunt Judaei Domino quanta voluerunt, quia factus est obediens usque ad mortem, mortem autem crucis. Postea vero surrexit a mortuis, ut pro discipulis in Ecclesia tamquam in navi constitutis, et fide crucis suae tamquam in ligno portatis, et tentationibus hujus seculi tamquam fluctibus maris periclitantibus, solus oraret. Memini me in gemmis veterum navim expressam vidisse. Clementis hunc locum Hervetus verterat, navis quae vento per aera fertur; et in Graeco Florentino erat, οὐροδρομοῦσα· unde Sylburgius legendum putat οὐριοδρομοῦσα, id est, quae vento secundo fertur: sed οὐρανοδρομοῦσα est in ms. Palatino, et in ms. exemplari unde Florentina editio emanavit, scriptum fors fuerit, οὐροδρομοῦσα, quod valet οὐρανοδρομοῦσα. Et sic de Argo navi per coelum lata quis forte capit.
 
 
-[0884B] {#pl.61.0884b}
+[884B] {#pl.61.884b}
 Quam vero inepte dicat Scaliger, tempore Paulini, cujus versus de cruce, agno et columba affert, non fuisse ausos Christianos pingere humanas formas, vel ipse Paulinus prodit, et eum redarguit, qui hac ipsa epistola 12, ex qua sua Scaliger depromsit, meminit S. Martini a Severo in templo picti una cum Paulini imagine. Adstat Martinus perfectae regula vitae, Paulinus veniam quo mereare docet. Hunc peccatores, illum spectare beati, Exemplar sanctis ille sit, iste reis.
 911 Idem Natali 10 S. Felicis meminit martyrum utriusque sexus, qui supra regias seu medias fores picti erant; item aliorum sanctorum Veteris Testamenti, Job, Tobiae, Judith, Esther, qui supra laterales fores seu arcus depicti erant. Pudet pigetque ineptiarum Scaligeri, qui tamen criticorum deus est. Omni seculo ante Paulinum humanas sanctorum formas effigiatas fuisse, fuse probat Bellarminus lib. II de Imaginibus, cap. 9 et 10. Vide Gretzerum tom. III, de cruce lib. I, cap. 26. ROSVEYDUS.
 
 
-[0884C] {#pl.61.0884c}
+[884C] {#pl.61.884c}
 Ex epistola 12 (nunc 32) Paulini ad Severum, corpus Dominicum sub cruce, vel sub crucis figura in ciborio reponebatur, quod confirmatur ex concilio Turon. II, can. 3, quo statuitur: Ut corpus Domini in altari, non in imaginario ordine, sed sub crucis titulo componatur, id est sub ipso ciborio, non vero in tabernaculo, uti appellamus, quod imaginarius ordo dicitur, seu in auro argentove elaborato, variisque figuris ac imaginibus adornato opere. Unde conficitur sacrosanctam eucharistiam ad viaticum sub ipso ciborio jam olim asservatam in pyxide, pependisse sub cruce, quod etiamnum in plerisque nostratibus, praesertim cathedralibus ecclesiis, observatur. Pendebat autem sacra pyxis ex columba, qua Spiritum sanctum apud Christianos adumbrari constat. Ejusmodi vero aurearum et argentearum columbarum altaribus, seu sacris mensis, et ipsis etiam baptisteriorum fontibus imminentium meminit synodus V Constantinopolit., act. 5, in qua continentur expostulationes cleri adversus Severum qui columbas altaris et baptisterii abstulerat. Columbas altaribus impendisse ex Latinis scriptoribus potissimum colligitur, ex Paulino, loco supra citato, ubi totum altaris apparatum describit, praeterea ex testamento Perpetui episcopi Turon., tom. V Spicilegii Acheriani. Hunc praeterea morem adstruit Udalricus lib. II Consuetud. Cluniac., cap. 30. Praedictam autem pyxidem diaconus cum columba jungiter pendente super altare . . . abstrahit. Et lib. I, cap. 9: Ipsae autem hostiae cum fuerint consecratae, mutantur quatuor cum illis quae in pyxide et aurea columba super altare pendente jugiter servantur, maxime propter infirmos, ut quidquid de eis eveniat, viaticum sit in promptu. Meminit denique Anastasius in Hilario et S. Innocentio PP. ejusmodi columbarum altaribus impendentium. Ex quibus eum invaluisse in Ecclesia Orientali et Occidentali morem abunde colligitur. CANGIUS, in Constantinop. Christ. lib. III, pagg. 55, 56.
 
 
-[0885A] {#pl.61.0885a}
+[885A] {#pl.61.885a}
 Not. 155. Crucem corona. --Duplex apud Paulinum crucis coronatae species. Primam hic exhibet, cum lucidus circulus crucem ambit: Crucem corona lucido cingit globo.
 Talis crux lucido velut iride circumscripta globo anno Christi 363 Judaeis apparuit, cum autore Juliano Apostata templum Hierosolymis restituere aggrederentur: de qua ita Gregorius Nazianzenus oratione 2 in Julianum: Ὃ δὲ ἔτι παραδοξότερον καὶ περιφανέστερον, ἔστη φῶς ἐν τῶ οὐρανῶ τὸν σταυρὸν περιγράφον, καὶ τὸ πρότερον ἐπὶ γῆς ἀτιμαζόμενον τοῖς ἀθέοις καὶ σχῆμα καὶ ὄνομα, νῦν ἐν οὐρανῶ δείκνυται πᾶσιν ἐπίσης, καὶ γίνεται τρόπαιον τῶ Θεῶ τῆς κατὰ τῶν ἀσεβῶν νίκης, τροπαίου παντὸς ὑψηλότερον. Quod autem hoc etiam mirabilius clariusque fuit, lux in coelo stetit, crucem in orbem describens: at nomen illud et figura, quae in terra prius impiis contemtui fuerat, in coelo nunc omnibus ex aequo ostenditur, Deoque victoriae adversus impios obtentae trophaeum efficitur, trophaeo omni sublimius et praestantius. Quo referas cruces quae circulo dicuntur inclusae. Talis crux coronata, teste Maffeio nostro (lib. XII Hist. Ind.) , fuit Thomae apostoli, Insculpta quadrato lapidi, sanguineis et in speciem recentibus conspersa guttis, lapideo item circulo inclusa. Talis Juliano Apostatae nefariis sacris operanti apparuit, asserente Gregorio Nazianzeno (Orat. 1 in Julian.) ; quod infaustum aruspicibus omen visum, licet ipse eludere conatus sit. Τὸ δ οὖν λεγόμενον, ὅτι θυομένω τὰ σπλάγχνα τὸν σταυρὸν ἀναδείκνυσι στεφανούμενον. ὃ τοῖς μὲν ἄλλοις φρίκην παρέσχε καὶ ἀγωνίαν, καὶ τοῦ ἡμετέρου κράτους συναίσθησιν, τῶ δὲ διδασκάλω τῆς ἀσεβείας καὶ θάρσος δῆθεν, ὡς περιγεγραμμὴνων ἡμῶν καὶ συνειργμένων· οὕτω γὰρ τὸν σταυρὸν καὶ τὸν κύκλον παρεσχεδίασε. Ferunt, cum Julianus sacrificaret, victimarum exta coronatam crucem ostendisse. Quae res alios quidem horrore atque anxietate perfudit; effecitque ut potentiam nostram agnoscerent: at impietatis magistro animum videlicet addidit, tamquam circumscripti atque undique conclusi essemus. Sic enim crucem et circulum ex tempore interpretatus est. Tales quoque cruces spectantur in numis impp. Christianorum, corona plerumque quercea vel florea circumdatae. Talis in numo Zenonis et Valentiniani impp. apud Lipsium l. III de Cruce, cap. 16; Eudoxiae et Valentiniani III apud Gretzerum nostrum tom. III, de Cruce lib., cap. 16; Pulcheriae et Majoriani, cap. 17; Julii nepotis et Zenonis, cap. 18. Tales cruces miniatae corona seu circulo circumdatae pingi solent in parietibus ecclesiarum consecrandarum, 912 quo Pamelius Liturgicorum tom. I, pag. 502, allusum vult a Paulino, cum ait: Dextra laevaque crucibus minio superpictis: quamquam apud Paulinum corona non circumdat crucem, sed potius vertici ejus imponitur, ut mox sequitur.
 
 
-[0885C] {#pl.61.0885c}
+[885C] {#pl.61.885c}
 Mirum jam olim apud Aegyptios cruces circulo circumdatas, quales exhibet Tabula Isiaca Bembi apud Jacobum Bosium, lib. V de Cruce triumphante, cap. 6, qui et cap. 10 crucem decussatam circulo inclusam ex obelisco Augusti et Constantii repraesentat, et circulum aeternitatis symbolum esse docet.
 
 
-[0885D] {#pl.61.0885d}
+[885D] {#pl.61.885d}
 Alteram crucis coronatae speciem, cum ipsi crucis vertici corona imponitur, Paulinus his versibus prodit: Ardua floriferae crux cingitur orbe coronae. Item: Sanctorum labor et merces sibi rite cohaerent, Ardua crux, pretiumque crucis sublime, corona.
 Ejusmodi fuit in Constantini labaro, teste Eusebio (Lib. Vitae Constant. c. 25) : Ὑψηλὸν δόρυ χρυσῶκατημφιεσμένον, κέρας εἶχεν ἐγκάρσιον, σταυροῦ σχήματι πεποιημένον, ἄνω δὲ πρὸς ἄκρω τοῦ παντὸς στέφανος ἐκ λίθων πολυτελῶν καὶ χρυσοῦ συμπεπλεγμένος κατεσετήρικτο. Hastile oblongum erectumque, auro undique obductum fuit: quod cornu habuit transversum ad formam crucis constructum. Supra in fastigio ipsius operis corona affixa, lapidibus pretiosis et auro polite circumtexta. ROSVEYDUS
 
 
-[0886A] {#pl.61.0886a}
+[886A] {#pl.61.886a}
 Coronas a principibus et magnatibus templis olim oblatas, et supra sacram mensam appensas legimus apud autores ecclesiasticos. CANGIUS, in Constantinop. Christ., p. 38.
 Not. 156. Quorum figura est in columbarum choro. --In Paulini cruce crucis coronam columbae circumdabant, et coronam ipsam quasi coronabant: erantque numero 12, ut apostolorum numerum exprimerent. Contra in cruce quae exstat in curvitate absidis ecclesiae S. Clementis, 12 columbae cruci insistunt, et corona eas circumdat: cujus ectypon habes apud Jacobum Bosium de Cruce triumphante lib. VI, cap. 11, quae eadem videtur fuisse quam ad Gretzerum nostrum illustrissimus cardinalis Borromaeus misit: certe columbae ita alternatim apud Bosium stant, uti Gretzerus describit tomo III de Cruce lib. I, cap. 33. ROSVEYDUS.
 
 
-[0886B] {#pl.61.0886b}
+[886B] {#pl.61.886b}
 Not. 157. Petram superstat. --Quae hic habes de Christo, petra, quatuor fontibus, item de palma priore versu habes expressa in sarcophago marmoreo Romae, qui erutus fuit ex solo basilicae S. Petri anno 1590, itemque alio ibidem, quae manu sua delineavit Philippus Winghius, quorum delineatio penes me est. Similem historiam Paulinus in camera absidis in templo S. Felicis musivo pingi curaverat. ROSVEYDUS.
 Not. 158. De qua sonori quatuor fontes meant. -- Apud Bosium lib. VI, cap. 12, de Cruce triumphante, habes ectypon ex abside ecclesiae Lateranensis, ubi crux rupi insistit, ex qua oriuntur quatuor flumina paradisi. Item eodem capite Christus cum cruce gemmata insistit petrae, unde quatuor fluvii profluunt: quod monumentum olim fuit Sexti Petronii Probi post antiquae D. Petri basilicae tribunam situm, nunc in navim novae basilicae translatum. Vide Baronium tomo IV Annalium, anno Christi 395, ubi et aliud monumentum habes simile, etsi neutribi fluvii bene expressi sint: bene expressit Bosius. ROSVEYDUS.
 
 
-[0886C] {#pl.61.0886c}
+[886C] {#pl.61.886c}
 Not. 159. Totum vero extra concham basilicae spatium. --Idem mox: Cum duabus dextra laevaque conchulis intra spatiosum sui ambitum apsis sinuata laxetur. Vides utrobique concham ad apsidem pertinuisse. Inter monumenta Christiana in Thesauro Inscriptionum, pag. 1168, n. 4, carmen hoc de simili concha capio: Perdiderat proprium, sacrae quae praeminet arae, Tecta vetustatis syrmate, concha diem.
 Erat pars templi ubi sacrificium offerebatur. Evagrius, lib. IV Histor. eccles., cap. 30, de templo S. Sophiae Constantinopoli: Ἔστι μὲν οὖν τὸ μῆκος ἐκ τῆς καταντικρὺ θύρας τῆς ἱερᾶς κόγχης, ἔνθα τὰ τῆς ἀναιμάκτου καλλιερεῖται θυσὶας, μέχρις αὐτῆς, ποδῶν ρλ. Longitudo a porta quae e regione sacrae conchae, in qua incruentum offertur sacrificium, sita est, ad ipsam concham usque, pedes continet 190. Hinc in Glossario ms. Bertiniano: Absida, sacrarium. Mysterium conchae seu absidis in templis veterum explicat Germanus Constantinopolitanus archiepiscopus in Historia sua ecclesiastica et mystica Theoria: Ἡ κόγχη ἐστι, κατὰ τὸ ἐν Βηθλεὲμ σπήλαιου, ὅπου ἐγεννήθη ὁ Χριστὸς, κατὰ τὸ σπήλαιον ὅπου ἐτάφη. Quae ita olim vertit Anastasius Bibliothecarius ineditus: Concha est in similitudinem speluncae, quae fuit in Bethlehem, in qua natus est Christus, et in similitudinem speluncae, in qua sepultus est. ROSVEYDUS.
 
 
-[0886D] {#pl.61.0886d}
+[886D] {#pl.61.886d}
 Vide not. 320 in Nat. 10 S. Felic., V, 181 et 182.
 Not. 160. Cubicula intra porticus quaterna longis basilicae lateribus inserta, secretis orantium, vel in lege Domini meditantium, praeterea memoriis religiosorum ac familiarium accommodatos ad pacis aeternae requiem locos praebent. --Ejusmodi cubicula erant oratoria in quae secedebant privatim orantes, a quibus cubiculis seu oratoriis capellarum 913 nostrarum quae cingunt utrumque ecclesiae latus (uti nunc appellantur) origo desumta. In hisce oratoriis privatis seu cubiculis jam Paulini tempore humabantur religiosorum hominum corpora. Anastasius Bibliothecarius in Marcellino: Hic sepultus est in coemeterio Priscillae, in cubiculo claro. In Sergio: Hic tectum et cubicula quae circumquaque ejusdem (S. Petri) basilicae sunt . . . studiosius innovavit ac reparavit. Ejusmodi cubiculorum non semel alibi meminit idem Anastasius. Exinde in subsequentibus seculis videtur manasse pessima consuetudo indiscussim inhumandi in ecclesiis quorumcumque corpora, modo pro jure sepulturae certum quoddam solverint pretium; ita ut quod dabatur olim merito, nunc concedatur auro, quod SS. Patribus unum et idem est ac si venderentur Ecclesiae sacramenta.
 
 
-[0887A] {#pl.61.0887a}
+[887A] {#pl.61.887a}
 Not. 161. Quos inserere his litteris nolui. --Et alii versus exstant hodieque in suburbana S. Felicis basilica, quos exscripsit Sirmondus noster ad Sidonium lib. IV, epistola 18, omnis rei antiquariae solertissimus scrutator, quos Paulinus non misit ad Severum, quod ejus ecclesiae non quadrarent, qui novam exstruebat ecclesiam, ubi ante vetus non fuerat. Sunt autem hi versus: Parvus erat locus ante, sacris angustus agendis, Supplicibusque negans pandere posse manus: Nunc populo spatiosa sacris altaria praebet Officiis medii martyris in gremio. Cuncta Deo renovata placent, novat omnia semper Christus, et in cumulum luminis amplificat. Sic et dilecti solium Felicis honorans, Et splendore simul protulit et spatio. ROSVEYDUS.
 
 
-[0887B] {#pl.61.0887b}
+[887B] {#pl.61.887b}
 Not 162. Duabus dextera laevaque conchulis. --Ut hic δίκογχος vel potius τρίκογχος, si majorem concham simul comprehendas, absis templi a S. Paulino aedificati, a fornice concharum specie, ita τρίκογχον in Chronico Alexandrino anno 39 Theodosii, cum ob terrae motum solemnis memoria agiturτῆς λιτανίας ἐν τῶ τρικόγχω πρὸ ή Ἰδῶν Νοεμβρίων. Litaniarum in trichoncho VIII idus Novembris. Sic ἑπτάκογχον triclinium, septem fornicibus concharum specie suffultum, in Palatio Justiniani imp. quod Hormisdae dicebatur, uti habet collatio Constantinopoli habita cum Severianis tempore Johannis II papae. Conchulas in absida agnoscit etiam Glossarium ms. Bertinianum: Absidas, latiores conchulas. ROSVEYDUS.
 
 
-[0887C] {#pl.61.0887c}
+[887C] {#pl.61.887c}
 Not. 163. Una earum immolanti hostias jubilationis patet. --Haec Paulinus de binis conchis minoribus verba faciens. Ubi pro patet, legendum parat censuerim; quippe in hac concha hostias non immolat antistes, sed in media et majori concha: prothesis vero hostias jubilationis immolanti, seu potius immolaturo antistiti parat, vel praeparat. Cum enim in utraque concha quae ad sacram liturgiam peragendam necessaria sunt, atque adeo in prothesi hostia et vinum, in diaconico vestes et libri, et vasa ac ministeria ecclesiastica parentur, inde binae paratoria nuncupantur in ordine Romano: Calicem autem subdiaconus accipit sequens, et dat acolytho, et ille revocat in paratorium, nempe in prothesin, ubi calices et cetera vasa ad sacrificii usum reponebantur, quod ex sacris liturgiis abunde probari potest. CANGIUS, in Constantinop. Christ. lib. III, pag. 59 et 60.
 
 
-[0887D] {#pl.61.0887d}
+[887D] {#pl.61.887d}
 Not. 164. Altera post sacrificium capaci sinu receptat orantes. --Peracto enim sacrificio eo secedebant sacerdotes et diaconi, et sacrorum librorum lectioni operam dabant. Certe in ea concha factas ejusmodi lectiones docet satis superque Codinus lib. de Offic., c. 15, n. 4, dum ait imperatorem in aedem Sophianam secedere, ibique magni Basilii precationes a patriarcha praelectas exaudire πλησίον τοῦ διακονικοῦ, hoc est juxta concham, quae διακονικόν vocabatur; nam haud procul exstabat sedes imperatoris cum sacrorum librorum lectionem auditu excipiebat. Diaconicum igitur haec concha appellata est quod esset quodammodo appendix majoris diaconici seu secretarii, in quo et ecclesiasticae vestes et sacra (uti appellantur passim) ministeria asservabantur, ex quo quae ad sacram liturgiam peragendam necessaria erant promebantur, et in hanc concham deferebantur, quae inde diaconicum appellata est; nam in ea vestes sacras induebant, et sacerdos sacra facturus, et diaconi ei ministraturi. Unde cum scevophylacii appellatione donaretur, perinde majus diaconicum, inde etiam diaconicum minus, seu concha diaconici, scevophylacium interdum vocatur: adeo ut quae in liturgiis S. Marci et S. Jacobi, ἐν διακονικῶ peragi preces exacto sacrificio dicuntur, ea in liturgia Chrysostomi ἐν σκευοφυλακίω fieri scribantur.
 
 
-[0888A] {#pl.61.0888a}
+[888A] {#pl.61.888a}
 Metatorii denique appellationem habuit eadem concha, quemadmodum majus diaconicum. Sed et non desunt qui totum bematis, extra altaris vela atque adeo extra majorem concham, spatium diaconicum appellatum 914 volunt, quod cum intra vela, seuπαραπετάσματα de quibus mox agemus, solis sacerdotibus consistere liceret, quae bematis pars inde ἱερατεῖον proprie dicta est, reliqua diaconis permissa esset, ut qui ad utramque concham, prothesin scilicet et diaconicum, pro officii ratione peragendi, in iis consistendi necesse haberent. Nam Symeon. Thess., lib. de Templo, ait nulli licere in sacro synthrono sedere praeterquam sacerdotibus, ac ne ipsis quidem diaconis, quibus alius attributus est locus, diaconicum, locus sic dictus, in quo considere licitum sit. Videtur enim διακονικὸν appellari etiam velum altaris, quasi totum bematis spatium quod extra vela altaris patet diaconicum sit, et quia in eo et consistere et progredi pro functionis suae ratione, non autem sacrarium ingredi illis liceret, quemadmodum subdiaconis eadem bematis spatia, cum subdiaconi et lectores in solea extra bematis cancellos consisterent, ut docet idem Thessalonicensis. Atque inde colligitur quid statuat canon 21 synodi Laodic. dum ait non licere subdiaconis intra bematis cancellos consistere: οὐ δεῖ ὑπηρέτας χώραν ἔχειν ἐν τῶ διακονικῶ, id enim solis diaconis licebat. Ita porro hunc canonem capiendum par est credere, etsi Balsamon et Zonaras diaconicum de munere diaconi interpretati sint. Priori sane sententiae favet Isidorus Mercator, qui διακονικὸν secretarium vertit: Secretarium, inquit, quod Graeci διακονικὸν vocant, quae totidem verbis habentur in concilio Arelatensi, can. 66, ita ut per secretarium concham intellexerit quam Graeci διακονικὸν nuncupant quae a diaconis in ea ministrantibus nomen sumsit, uti observavimus. Nam vix est simile vero diaconicum pro exedra extra aedem ita nuncupata sumi debere, cum et in ea quibusvis ecclesiae ministris consistere fas esset, et ex ea clerici omnes ad altare procederent. Jam vero quod in concilio Arelatensi II sub Siricio PP., can. 15, diaconi sedere inter presbyteros in secretario vetantur, id videtur intelligi aut de majori diaconico, secretario, vel vestiario, in quo sacerdotes, vel antistites, de rebus ecclesiasticis deliberaturi secedebant; et ut verbis utar Sulpicii Severi, cum vel salutationibus vacantes, vel audiendis negationibus (forte negotiationibus) occupati in eo considebant; vel potius de minori diaconico, id est, concha quam διακονικὸν vocant. In hoc enim diaconico, quando sacerdotes sacra facturi in eo sacras vestes induunt, aut alia quae ad sacram liturgiam spectant exsequuntur, cum iis, ob reverentiam quam sacerdotali characteri debent, sedere prohibentur. CANGIUS, in Constantinop. Christ. lib. III, pag. 60 et 61. Vide Glossarium Latinum ejusdem, tom. III, pag. 770.
 
 
-[0888D] {#pl.61.0888d}
+[888D] {#pl.61.888d}
 Not. 165. Perlucente transenna. --Transennae in basilicis mentio quoque apud Anastasium Bibliothecarium in Sixto III: Fecit Confessionem B. Laurentii martyris cum columnis porphyreticis, et ornavit transennam et altare et confessionem S. martyris Laurentii de argento purissimo. Bulengerus noster, lib. III, de Temp is, cap. 14, per transennam intelligit pergulam extra templum porrectam, qua transitur superposito tecto. Est, inquit, quasi quaedam superior ambulatio inter utramque basilicam interjecta. Ita quoque Nicolaus Perottus episcopus Sipontinus in Cornucopia sua ad epigramma 41 Martialis de Regno transennam capit. Hoc loco Paulini videtur mihi transenna cancellatum aliquod opus fuisse. Quid autem transenna sit, non aliunde melius disces quam ex eo quod habet Eusebius lib. X, cap. 4, de templo Tyri aedificato a Paulino ibidem episcopo, dum de atrio loquitur: Ε ἰς τετράγωνόν τι σχῆμα περιφράξας τὸν τόπον (ἁγίων) κίοσιν πανταχόθεν ἐπαιρομέναις ὧν τὰ μέσα διαφράγμασι τοῖς ἀπὸ ξύλου δικτυωτοῖς ἐς τὸ σύμμετρον ἥκουσι μήκους περικλείσας. Locus autem atrii seu vestibuli (male Christophorsonus sanctuarii) in speciem quadrati columnis sublimibus est undique circumseptus: quarum media intervalla sunt interstitiis, ligno instar retis aut transennae cancellatis, in mediocrem et aequabilem longitudinem porrectis, circumclusa. Et post de loco sanctuarii: Αὖθις καὶ τάδε, ὡς ἂν εἴη τοῖς πολλοῖς ἄβατα, τοῖς ἀπὸ ξύλου περιέφραττε δικτύοις, εἰς ἄκρον ἐντέχνου λεπτουργίας ἐξησκημένοις, ὡς θαυμάσιον τοῖς ὁρῶσι παρέχει τὴν θέαν. Ista rursus ut a plebe et multitudine eo non posset accedi, cancellis ex ligno fabricatis circumdedit: qui adeo artificiosa solertia ad summum elaborati sunt, ut mirabile spectaculum intuenti exhibeant. Idem, lib. IV de Vita Constantini, cap. 59, agens de templo Apostolorum Constantinopoli a Constantino Magno condito: Δικτυωτὰ δὲ πέριξ ἐκύκλου τὸ δωμάτιον ἀνάγλυφα χαλκῶ χρυσῶ κατειργασμένα. Interiorem aedis partem undique in ambitum circumductam reticulato opere ex aere et auro affabre facto convestivit. Ut hic tres arcus habes cum transenna, sic Natali 10 tria ostia cum cancellis: Trinaque cancellis currentibus ostia pandunt.
 
 
-[0889B] {#pl.61.0889b}
+[889B] {#pl.61.889b}
 Onomasticon Latino Graecum Argentorati olim editum anno 1536, Transenna, κιγκλίς, quod significat portam cancellatam, seu valvas cancellatas. Sic Polluci 915 libro VIII, cap. 10, et Aristophanis interpreti,κιγκλίδες, αἱ των δικαστηρίων θύραι, a Romanisκαγγελλωταὶ seu καγκελωταὶ dictae.
 Ut transenna hic ad arcum seu ostium, sic in circo transenna ad carceres. Veteres Glossae Graeco-Latinae:Βρόχος ἐν ἀφετηρίαις τεταμένος, transenna: nempe funis ab uno extremo ad alterum in carceribus seu repagulis protensus. Veteres Glossae Latino-Graecae: Transenna, ὕσπληξ, παλλαγημαπαρίου σημεῖον. Bulengerus noster, de Circo cap. 11, legit ἀπαλλαγὴ, id est missio equorum: et μαππαρίου σημεῖον, signum mappae: non quidem quod mappa et transenna idem esset, sed quod mappa missa linea statim extenderetur: carceres circi cancellati quoque erant. Callisthenes in Vita Alexandri Magni: Ἢνοίγησαν δὲ ἀφετῆρες των καγκέλλων, aperti sunt carceres cancellorum. ROSVEYDUS.
 
 
-[0889C] {#pl.61.0889c}
+[889C] {#pl.61.889c}
 Not. 166. Quasi diatritam speciem ab utraque in utramque spectantibus praebet. --Quid diatrita species sit, satis apparet ex descriptione Paulini. Sic Vitruvio, lib. IX, cap. 4, species usurpatur, cum res aliquam in partem conversa spectat. Aliud διάτριτος apud medicos, vel pro tridui inedia, vel pro tertiana febri. ROSVEYDUS.
 
 
-[0889D] {#pl.61.0889d}
+[889D] {#pl.61.889d}
 Diatritam pro diatretam. Diatretus, perforatus, caelatus, ex Graeco διάτρητος. Hic species est quod face de batiment dicimus, uti a Vitruvio, lib. IX, cap. 4, vox haec usurpatur. Species diatrita, nostris, face à jour percée de fenêtres et de portes. CANGIUS, in Glossario Lat., tom. II, pag. 86, n. 1.
 Not. 167. Alma domus triplici patet ingredientibus arcu. --Idem Paulinus infra, Ter geminis geminae patuerunt arcubus aulae.
 Ante occidentales porticus praecipuarum ecclesia rum prostat quadrata ingens area, seu atrium, quod vestibulorum ecclesiarum praecipuum est ornamentum. Eadem porro αὐλῆς appellatione donantur ejusmodi areae ante aedes sacras a nonnullis. Impluvia Paulinus noster Natali 10, V. 8, ea atria appellat: Istic porticibus late circumdata longis Vestibula impluvio tectis reserantur aperto, Et simul astra oculis, ingressibus atria pandunt.
 Semitae vero multiplices erant, quae portis elegantibus claudebantur, quod videre est etiamnum in ecclesiis cathedralibus, de quibus Paulinus Natal. 10, v. 37 et seqq.: Basilicis haec juncta tribus, patet area cunctis, Diversosque aditus ex uno pandit ad omnes, Atque itidem gremio diversos excipit uno A tribus egressos, medio spatiosa pavito.
 
 
-[0890A] {#pl.61.0890a}
+[890A] {#pl.61.890a}
 In arcu ecclesiae (ut vocat Paulinus) manus iis imponebantur quorum crimina publica erant, ibique consistebant poenitentes publici, ut videre est apud divinorum officiorum expositores; quam consuetudinem plures etiamnum tenent feria quinta in Coena Domini ecclesiae cathedrales in reconciliatione publice poenitentium, inter quas metropolitana et primatialis ecclesia Rotomagensis, cathedrales ecclesiae Ebroicensis, Carnotensis, Useticensis, et S. Pontii Thomeriarum. Partim ex CANGIO, in Constantinop. Christ., pag. 20.
 Not. 168. Simplicibus produnt. --Tertullianus lib. adversus Valentinianos, cap. 3: Nostrae columbae domus simplex, etiam in editis semper et apertis et ad lucem. Cyprianus lib. de Unitate Ecclesiae, cap. 6: Simplex animal et laetum est columba, non felle amarum, non morsibus saevum, non unguium laceratione violentum; hospitia humana diligere, unius domus consortia nosse; cum generant, simul filios edere; cum commeant, volantibus simul cohaerere, communi conversatione vitam suam degere, oris osculo concordiam pacis agnoscere, legem circa omnia unanimitatis implere. Haec est in Ecclesia noscenda simplicitas, haec caritas obtinenda, ut columbas dilectio fraternitatis imitetur, ut mansuetudo et lenitas agnis et ovibus adaequetur.
 
 
-[0890B] {#pl.61.0890b}
+[890B] {#pl.61.890b}
 Cyrillus Catechesi Illuminat. 17: Κατῆλθεν δὲ ἴσως ἐν εἴδει περιστερας, ὥς φασί τινες, τῆς καθαρᾶς, ὡς ἀκεραίου, καὶ ταῖς ὑπὲρ γεννωμένων τέκνων καὶ συγχωρήσεως ἁμαρτιῶν εὐχαῖς συνεργούσης. Descendit autem forte in specie columbae mundae, ut aliqui dicunt tamquam simplicis, propter puros et innocentes et pueros parvulos, qui nascuntur ex Spiritu sancto, et propter remissionem peccatorum orationibus consequendam. Quod in aenigmate praedictum vult idem Canticorum V, 12: Oculi tui sicut columbae super plenitudines aquarum. Idem Catechesi Illuminatoria 18, in illud Isaiae cap. LXVI, v. 8: Qui sunt isti? Νεφέλαι διὰ τὸ πνευματικὸν, καὶ περιστεραὶ διὰ τὸ ἀκέραιον. Nubes propter spirituale, columbae propter simplicitatem.
 
 
-[0890C] {#pl.61.0890c}
+[890C] {#pl.61.890c}
 Augustinus libro II adversum Faustum Manichaeum, cap. 45: Disciplina Catholica propterea simplici fide prius nutriri oportere docet mentem Christianam, ut eam capacem faciat ad intelligenda suprema et aeterna. Idem contra 916 Epistolam Fundamenti, cap. 4: In catholica enim Ecclesia, ut omittam sincerissimam sapientiam, ad cujus cognitionem pauci spirituales in hac vita perveniunt, ut eam ex minima quidem parte, quia homines sunt, sed tamen sine dubitatione cognoscant, ceteram quippe turbam non intelligendi vivacitas, sed credendi simplicitas tutissimam facit. Vide Tertullianum, lib. de Baptismo, cap. 2, ubi duas assignat rationes cur quidam non simpliciter credant, scilicet, simplicitatem divinorum operum, et magnificentiam quae in effectu repromittitur. Quod declarat simplici apparatu baptismi, unde tamen consequitur aeternitas. ROSVEYDUS.
 
 
-[0890D] {#pl.61.0890d}
+[890D] {#pl.61.890d}
 Not. 169. Amne ministro. --Cur in ingressu templorum canthari et luteres aqua pleni vel etiam fontes apud Christianos collocarentur, disces etiam ex S. J. Chrysostomi serm. 25 de Verbis Apostoli: Habentes autem eumdem spiritum, in eo tomo in quem conjecimus Homilias de diversis Novi Testamenti locis, pag. 369: Καθάπερ γὰρ κρήνας εἶναι ἐν ταῖς αὐλαῖς τῶν εὐκτηρίων οἴκων νενόμισται, ἵνα οἱ μέλλοντες εὔχεσ θαι τῶ Θεῶ, πρότερον ἀπονιψάμενοι τὰς χεῖρας οὕτως αὐτὰς εἰς εὐχὴν ἀνατείνωσιν· οὕτω καὶ τοὺς πένητας ἀντὶ πηγῶν, καὶ κρηνῶν ἔστησαν οἱ πατέρες πρὸ τῶν θυρῶν, ἵν ὥσπερ ὕδατι τὰς χεῖρας ἀπονίπτομεν, οὔτω φιλανθρωπία τὴν ψυχὴν ἀποσμήχοντες πρότερον, οὕτως εὐχώμεθα. Quemadmodum enim solemne est ut fontes praesto sint in atriis templorum, ut qui preces fusuri sunt ad Deum, manus prius lotas inter precandum attollant; ita pauperes fontium vice ante fores collocaverunt majores nostri, ut non aliter ac manus abluimus aqua, prius per beneficentiam abstersa anima, tum demum preces nostras offeramus. DUC.
 
 
-[0891A] {#pl.61.0891a}
+[891A] {#pl.61.891a}
 In medio areae seu atrii Sophianae aedis Constantinopol. phialam instituit Justinianus. Sic labrum seu fontem appellabant ubi perennes aquae saliebant, e quibus plebs lavaretur: quia, inquit Eusebius lib. X Histor. ecclesiast., cap. 4, non licebat ἀνάγνοις καὶ ἀνίπτοις ποσὶ τῶν ἔνδον ἐπιβαίνειν ἁγίων. In hac Sophiana phiala erant fontes alii, seu putei, qui aquam populis aedem ingressuris ad lavationem suppeditabant. Porro ante aedium sacratum vestibula balnea et lavacra publica collocata docet inprimis Eusebius loco citato, in descriptione aedis Tyrensis, et Paulinus epist. 12 et 31, ut et Natali 9 et 10, apud quem cantharus appellatur, fastigiatoque interdum solido aere tholo tectus describitur. Sunt enim canthari aquarum receptacula, unde aquae erumpunt. Idem Paulinus Natali 10: Interior variis ornatibus area ridet.
 
 
-[0891B] {#pl.61.0891b}
+[891B] {#pl.61.891b}
 Vide seqq. Quippe fideles priusquam aedem ingrederentur, aquis istis, quae a sacerdote benedicebantur, facies et manus lavabant. Hinc Paulinus ad Severum: Sancta nitens famulis interluit atria lymphis Cantharus, intrantumque manus lavat amne ministro.
 Atque hae fontium aquae quotannis in pervigilio sacrorum Theophaniorum, interdum in ipso festo die, consecrabantur et benedicebantur, quarum benedictionis ordo habetur in Euchologio Graecorum. Harum loco successere apud Latinos, quae in templorum valvis exponi solent, lustrales undae, uti qui de ritibus ecclesiasticis scripsere pridem docuerunt. CANGIUS, in Constantinopoli Christiana, lib. III, cap. 22, pag. 21 et 22.
 
 
-[0891C] {#pl.61.0891c}
+[891C] {#pl.61.891c}
 Hanc, ut opinor, lotionem intellexit Johannes Abrincensis, deinde Rotomagensis archiepiscopus in lib. de Divinis Officiis, in nocte Natalis Domini, pag. 34, ubi peractis nocturnis, antequam agat de officio missae ad galli cantum, dicit: Clerus et populus lavatum exeant. Hinc, opinor, fontes juxta cathedrales et praecipuas ecclesias. Vide not. 41.
 Not. 170. Paulus apostolico. --Videtur hic Paulus episcopatui praefuisse Nolano, cum Paulinus haec scriberet; quem ut hic sacerdotem, mox vocat antistitem: quod aetate Paulini idem erat. Amicus Romanus suggerebat per Paulum hic forte intelligi Paulinum. Sed hoc tempore videtur Paulinus nondum fuisse episcopus, quod colligere est ex epistola 16, ubi Anastasius vocaverat ad natalem suum consacerdotes, id est episcopos Campaniae: et notat se praeter morem fuisse invitatum, cum ea invitatio consacerdotibus tantum deferri soleret. Jam vero epistola hac 12 describit Nolanam ecclesiam a se aedificatam, cujus aedificationis meminit etiam Natali 9, in secundo adventu Nicetae: atqui primus adventus Nicetae contigit antequam Anastasius esset pontifex, siquidem Baronius recte calculum subducit tomo V Annalium 397, secundus vero quadriennio post, et basilica illa jam ante secundum Nicetae adventum perfecta erat, ad quam illum Paulinus Natali 9 lustrandam duxit, nisi forte secundo vel tertio Anastasii anno Paulinus creatus fuerit episcopus: quod plane non liquet. ROSVEYDUS.
 
 
-[0891D] {#pl.61.0891d}
+[891D] {#pl.61.891d}
 Not. 171. Hic locus est veneranda penus qua conditur, et qua 917 promitur alma sacri pompa ministerii. -- In bemate, ubi stabat sacra mensa seu altare, concha major erat duas minores adjunctas habens, alteram ad dextram et septentrionem, alteram ad sinistram et ad meridiem altaris. Harum concharum alteram quae ad dextram seu septentrionem statuitur, πρόθεσιν Graeci appellant, quasi dicas propositionem, seu propositionis mensam, a caeremonia quae in ea peragitur nomen habentem. « In ea namque (ait Allatius) sacerdos ante missam, et una cum eo ministrantes, res omnes ad sacrum complendum necessarias, ut panem, vinum et alia praeparant, quibus finitis secedunt ad sacram mensam ubi sacra liturgia inchoatur. » Utramque concham secretarium vocat Paulinus, priorisque seu prothesis usum sic describit: Hic locus, etc., ut supra. Et epistola 12 ad Severum (nunc 32) de binis istis conchis verba faciens: Una earum (inquit) immolanti hostias jubilationis patet. Ubi pro patet, legendum, parat, censuerim. CANGIUS, in Constantinop. Christ., p. 59.
 
 
-[0892A] {#pl.61.0892a}
+[892A] {#pl.61.892a}
 Not. 172. Si quem sancta tenet meditanda in lege voluntas, Hic poterit residens sacris intendere libris. -- Conchas majori adjunctas secretaria appellasse Paulinum supra observatum est. Proinde idem est paratorium quod secretarium. Repositos autem fuisse libros ecclesiasticos in hac concha docet idem Paulinus, dum illius usum sic describit: Si quem sancta tenet, etc., ut supra, in ea enim concha sacrae lectiones fiebant, sacrique libri finita liturgia publice praelegebantur. Id, ni fallor, satis innuit ipse Paulinus; nam cum dixisset unam earum concharum immolanti hostias jubilationis antistiti parare, haec subdit: Altera post sacrificium capaci sinu receptat orantes. CANGIUS, in Constantinop. Christ., lib. III, pag. 60.
 
 
-[0892B] {#pl.61.0892b}
+[892B] {#pl.61.892b}
 Not. 173. Geminatus est titulus. --Scilicet unus titulus picturam, alter reliquias spectat; quare epigraphen suam singulis feci, quae ante deerat. ROSVEYDUS.
 Not. 174. Alite quem placida. --Haec pars sacrae picturae, qua hiantem agnum S. Spiritus specie columbae perfundit, exstabat etiamnum Romae in sarcophago in aedibus Bernardi Bisciae prope Sapientiam, anno 1591, cum eam Philippus Winghius expressit, cujus ectypon Winghii fratres supra nominati servant. ROSVEYDUS.
 Not. 175. Et magno nomine Lucas martyr. --Baronius ad Martyrologium Romanum 18 Octobris, conjunctim legit Lucas martyr, existimatque Paulinum in ea fuisse sententia, ut Lucam martyrio affectum crediderit; quod et Servius noster in Apparatu suo evangelico sequitur, qui addit Paulinum etiam Natali 9 Lucam martyrem vocare. Sed neuter locus plane evincit Lucam martyrio functum fuisse. Nam priore loco martyr referri potest ad Nazarium, uti impressimus ex veteribus editionibus: posteriore nulla mentio martyrii in carminibus quae Lucam spectant. Nisi martyrem velis, quia ibi martyribus interjungitur. Sed et martyr dici potuit, quia multa passus est pro Christi nomine, uti habet Martyrologium Romanum; quo modo Paulinus Felicem quoque Nolanum martyrem vocat Natali 9: Hoc etiam micare domus quo martyris alta.
 
 
-[0892C] {#pl.61.0892c}
+[892C] {#pl.61.892c}
 Lucam tamen vere martyrem fuisse aliqui veteres prodiderunt, quod tempore et loco alibi opportunius discutiendum. Videri posset Paulinus, dum Lucam magno nomine vocat, respexisse ad id quod Luca seu Lucanus in Italia pro magno olim usurpabatur, eo quod in Lucania erant armenta maxima uti testatur Lucilius: Quem neque Lucanis oriundi in montibu' tauri Ducere protelo validis cervicibu' possent.
 
 
-[0892D] {#pl.61.0892d}
+[892D] {#pl.61.892d}
 Unde apud Ennium, citante Varrone, lib. VI de Lingua Latina, Luca bos, id est magnus bos, seu elephas. Eodem modo usurpavit Lucretius lib. V, et Silius lib. VI. Vide eumdem Varronem dicto loco, ubi triplicem rationem adfert cur elephas dictus sit bos Luca. Prae ceteris placet illa Verginii, quod maxima quadrupes in Italia esset bos, et quia in Lucania Pyrrhi bello primum visi elephanti, inde vocarunt Lucam seu Lucanum bovem. Aberravit a mente Var ronis Baronius tomo I, anno Christi 58, n. 34, dum ratione S. Lucae, cui bos tribuitur, adducit Varronem quasi asserentem bovem in Italia vocari Lucam. Nec enim bos vocatur Luca, sed elephas vocatur Luca bos. ROSVEYDUS.
 
 ### IN EPIST. XXXIII.
 IN EPIST. XXXIII.
 
 
-[0893A] {#pl.61.0893a}
+[893A] {#pl.61.893a}
 Not. 176. Alethio. --Nescio an hic ille sit qui tempore Paulini fuit episcopus Cadurcensis, cujus Paulinus (si tamen noster sit) meminit in epistola, cujus fragmentum tantum exstat apud Gregorium Turon., lib. II Histor. Franc., cap. 13: Qualis autem, inquit, fuerit hic (Venerandus) pontifex, testatur presbyter Paulinus, 918 dicens: Si enim hos videas dignos Domino sacerdotes, vel Exsuperium Tolosae, vel Simplicium Viennae, vel Amandum Burdegalae, vel Diogenianum Albigae, vel Dynamium Engolismae, vel Venerandum Arvernis, vel Alithium Cadurcis, vel nunc Pegasium Petragoriis, utcumque se habent seculi mala, videbis profecto dignissimos totius fidei religionisque custodes. Etsi enim tempore Paulini Cadurci sederit Florentius episcopus, uti patet ex epistola praecedente, Alethius post eidem successit. Et prima Paulini editio hic inscribit, Alethium episcopum fratrem suprascripti. ROSVEYDUS. Vide Vitam S. Paulini, cap. 48, n. 3.
 
 ### IN XXXIV. SERM. DE GAZOPHYLACIO.
 IN XXXIV. SERM. DE GAZOPHYLACIO.
 
 
-[0893B] {#pl.61.0893b}
+[893B] {#pl.61.893b}
 Not. 177. De gazophylacio. --Erat olim in templis locus qui gazophylacium dicebatur quo recondebantur eleemosynae in pauperes erogandae. Frequens ejus mentio in sacris Litteris. Chrysostomus tomo de diversis Novi Testamenti locis, homilia 22 de Eleemosyna et Collatione in sanctos, postquam populum Antiochenum (non Constantinopolitanum, uti putavit Franciscus Bernardinus Ferrarius, lib. II, cap. 10, de Antiquo ecclesiast. epistol. Genere, et lib. I de Ritu sacrarum concionum, cap. 26; nam Antiochiae habitam constat ex fine epistolae, ubi ait Hierosolymam eleemosynis sublevatam a civitate ista, quod habetur Act. II) monuit ut privatim quaedam pro pauperibus seponerent. Γενέθω τοίνυν ἐκκλησία τῶ τρόπω τούτω ἡ ἑκάστου οἰκία, χρημάτων ἱερῶν ἔνδον ἀποκειμένων. Καὶ γὰρ τὰ γαζοφυλάκια τὰ ἐνταῦθα κείμενα τούτων ἐστὶ σύμβολον. Hoc itaque modo uniuscujusque domus Ecclesia fiat, sacratas opes inter se conservans. Enimvero gazophylacia quae in templis sunt, illarum symbolum gerunt. Augustinus in psalmum LXIII: Quid est gazophylacium? Arca Dei, ubi colligebantur ea quae ad indigentiam servorum Dei mittebantur. Possidius in Vita S. Augustini, cap. 24: De neglecto a fidelibus gazophylacio et secretario, unde altari necessaria inferuntur, aliquando in ecclesia loquens admonebat, quod etiam beatissimum Ambrosium se praesente in ecclesia tractavisse nobis aliquando retulerit. Concilium Carthaginense IV, canone 93: Oblationes dissidentium fratrum, neque in sacrario, neque in gazophylacio recipiantur.
 
 
-[0893C] {#pl.61.0893c}
+[893C] {#pl.61.893c}
 Gazophylacium hoc Paulinus hic mensam quoque vocat. Tertulliano arca dicitur Apologet. cap. 39: Etiam si quod arcae genus est, non de ordinaria summa, quasi redemtae religionis congregatur, uti et Augustino loco citato; Cypriano corbona lib. de Opere et Eleem., cap. 5: Dominicum celebrare te credis, quae corbonam non respicis? ubi etiam gazophylacium vocat. ROSVEYDUS.
 
 
-[0893D] {#pl.61.0893d}
+[893D] {#pl.61.893d}
 Not. 178. Suspenso tibi, immo munito calcandae vestigio. --Ita correxi ex conjectura. Ante erat suspenso tibi in monumento calcandae vestigio, nullo sensu. Romanus amicus corrigebat in momento. Veram conjecturam meam esse vel ipse Paulinus dicet, qui epistola 2, pag. 29, lin. 22, habet munito pede tutus ingrediar. ROSVEYDUS.
 
 ### IN EPIST. XXXVI.
@@ -1009,12 +1008,12 @@ Not. 179. Eum spirituum trium consensus invitet. --Sensus est: Christus, quo pra
 ### IN EPIST. XXXVIII.
 
 
-[0894A] {#pl.61.0894a}
+[894A] {#pl.61.894a}
 IN EPIST. XXXVIII.
 Not. 180. Secretum taciti ruris. --Haec erant religiosae vitae praeludia, quibus simile quid narrat de S. Gregorio Nazianzeno praeceptore suo Hieronymus in Catalogo script. ecclesiast., cap. 117: Episcopum in loco suo ordinans, ruri monachi vitam exercuit. Sophronius dixit: Ἐν ἀγρῶ μοναδικὸν βίον ἀπηνέγκατο. Gregorius in ejus Vita: Ἔρχεται εἰς Ἀριανζὸν χωρίον Καππαδοκίας, ὅπερ ἔκτησεν ἐκ πατρικοῦ κλήρου. Arianzum parvenit Cappadociae pagum, quem ex paterna hereditate ad se devolutum possidebat. Possidius, cap. 3 Vitae S. Augustini: Placuit 919 ei, percepta baptismi gratia, ad Africam et propriam domum agrosque remeare, in quibus constitutus triennio, a se jam alienatis secularibus curis, cum iis qui eidem adhaerebant, Deo vivebat, jejuniis, orationibus, bonis operibus, in lege Domini meditans die ac nocte. DUC.
 
 
-[0894B] {#pl.61.0894b}
+[894B] {#pl.61.894b}
 Vide de hoc secessu ad meditandum elegantem et accuratum tractatum P. nostri Julii Nigronii, qui 6 est inter asceticos. ROSVEYDUS.
 
 ### IN EPIST. XXXIX.
@@ -1023,7 +1022,7 @@ Not. 181. Si vasta quasi dumis sordeat, neque propheticis aut apostolicis nubibu
 Not. 182. Ultra betam semicoctam. --Ubi nos legimus in Vulgata Isaiae LI, 20. Filii tui dormierunt in capite omnium viarum, sicut oryx illaqueatus, Graece est apud LXX, Οἱ υἱοί σου καθεύδοντες ἐπ ἄκρου πάσης ἐξόδου, ὡς σευτλίον ἡμίεφθον, οἱ πλήρεις θυμοῦ Κυρίου. Filii tui dormientes in capite omnis viae sicut beta semicocta, pleni furoris domini. S. Hieronymus in Isaiam: Pro beta semicocta reliqui interpretes orygem captum et illaqueatum transtulerunt, qui Hebraice appellatur , quod genus bestiae nascentis in eremo inter munda animalia in Deuteronomio (Cap. XIV) ponitur, pro quo LXX Syra lingua opinati sunt thoreth, quae dicitur beta. Qui inter vitia et virtutes medius fluctuat, et duplici corde accedit ad servitutem Dei, hic vocatur beta semicocta. Cyrillus: Οἱ παρειμένοι τὰς φρένας, καὶ ἐκλελυμενοι τὸν νοῦν ὡς σευτλίον ἡμίεφθον. Qui remissi animis sunt, et mente soluti, sunt similes betae semicoctae. Porro insipidae sunt betae, nisi pipere condiantur: Martialis lib. XIII, 13: Ut sapiant fatuae stultorum prandia betae, O quam saepe petet vina piperque coquus!
 
 
-[0894D] {#pl.61.0894d}
+[894D] {#pl.61.894d}
 Suetonius in Augusto cap. 87: Octavius Augustus ponit assidue betissare pro languere, quod vulgo lachanissare dicitur. Λάχανον Atticis beta est, λαχανίζειν, languere. Glossar. λαχανίζουσι, vacillant. DUC.
 
 ### IN EPIST. XL.
@@ -1034,14 +1033,14 @@ Not. 183. Potionati . . . . a vino unguentorum de calice salutaris Domini. -- Po
 IN EPIST. XLII.
 
 
-[0895A] {#pl.61.0895a}
+[895A] {#pl.61.895a}
 Not. 184. Florentio --Hic Florentius fuit Cadurcensis episcopus, ut colligitur ex omnibus titulis codicum mss. et editorum ad hanc epistolam. Ms. Reg.: Incipit ad Florentium episcopum de civitate Cadurcensium. Ms. Vien.: Ad Florentium episcopum Cadurcensem. Ed. Bad. ut ms. Reg., sed addit epistola. Grav. item, Divi Paulini . . . . epistola, sicut et Schot. Sancti, etc. In omnibus legitur de civitate Cadurcensium; sed in editione Grin., Patri Florentio Cadurcensium episcopo, Paulinus.
 Pamelius tom. I Liturg., pagg. 507, seculo V, citat hanc Paulini epistolam cum inscriptione ad Florentium Tiburtinensem episcopum, pro Cadurcensem; quod unde habeat nescio. Sed cum ibidem ponat Innocentium papam ad hanc Florentium Tiburtinensem episcopum scripsisse epistolam suam octavam, facile apparet Pamelium ex eo vulgatam Paulini inscriptionem mutasse; quo accedit quod Innocentius etiam litteras dederit ad Victricium Rotomagensem episcopum, cujus quoque meminit Paulinus. Haec occasio fuerit Pamelio inscriptionem mutandi. ROSVEYDUS.
 
 ### IN EPIST. XLIII.
 
 
-[0895B] {#pl.61.0895b}
+[895B] {#pl.61.895b}
 IN EPIST. XLIII.
 920 Not. 185. Desiderio. --Hic ille est Desiderius cui Severus Vitam D. Martini inscripsit. ROSVEYDUS.
 Not. 186. Dissicit paleas. -- Ita Mss. codices Reg. et Vienn. In editis, disjicit, sed dissicit paleas, id est separat paleas a tritico. Dissicere enim, removere, separare, dicitur Johanni de Janua; aliquando etiam dispergere, dissipare. Prudentius Cathemerin. hymn. I: Tu Christe somnum dissice, et lib. Peristeph. in hymno S. Laurentii archilevitae, v. 209: Cum membra morbus dissicit.
@@ -1050,42 +1049,42 @@ Sic enim legitur in vetustissimis codicibus mss., ut testatur N. Heinsius in not
 ### IN EPIST. XLIV.
 
 
-[0895C] {#pl.61.0895c}
+[895C] {#pl.61.895c}
 IN EPIST. XLIV.
 Not. 187. Ad mensam potentis --Ecclesiastici XIII, 12, tale quid occurrit: Προσκαλεσαμένου σε δυνάστου, ὑποχωρῶν γίνου. Si advocaverit te potentior, fac ut recedas; et cap. XXXI, 13: Ἐπὶ τραπέζης μεγάλης ἐκάθισας; μὴ ἀνοίξης ἐπ αὐτῆς φάρυγγά σου. Ad mensam magnam sedisti, non aperias super illam faucem tuam; et v. 16: Οὗ ἐὰν ἐπιβλέψη, μὴ ἐκτείνης χεῖρα.. Quocumque aspexeris, ne extendas manum; et v. 20:Καὶ εἰ ἀναμέσον πλειόνων ἐκάθισας, πρότερον αὐτῶν μὴ ἐκτείνης τὴν χεῖρά σου. Et si inter plures sedisti, ne extendas manum tuam prior. Ex his fortasse locis conflatam sententiam istam protulit Autor noster, quantum ex indicio nobis librorum constituit. DUC.
 Not. 188. Conjux. --Hic de Apri presbyteri conjuge Amanda presbyterissa agit Paulinus. Presbyterae, presbyterissae, erant presbyterorum uxores, eorum nempe qui abdicato ex consensu mutuo matrimonii usu, divino cultui se mancipabant, sacerdotes effecti vel episcopi. Otto Vercellensis episcopus epist. 8: Possumus quoque presbyteras vel diaconas illas existimare, quae presbyteris vel diaconis ante ordinationem conjugio copulatae sunt, quas postea caste regere debent, etc. Gregorius M. lib. IV Dialog., cap. 11: Illic presbyter quidam commissam sibi cum magno timore Domini regebat ecclesiam: qui ex tempore ordinationis acceptae presbyteram suam ut sororem diligens, sed quasi hostem cavens, ad se propius accedere nunquam sinebat. Ubi observandum ejusmodi presbyteras in eadem aede qua mariti vitam caste exegisse; idque Ecclesiae canonibus sancitum tradit idem Gregorius lib. VII, indict. 2, epist. 39, ubi cum episcopos una cum mulieribus habitare vetasset, haec subdit: Hoc tantummodo adjecto, ut hi, sicut canonica decrevit autoritas, uxores, quas caste debent regere, non derelinquant. Quibus consonat lex 43 cod. Theod. de Catholic. et Concil. Turon. II, c. 19, sed periculosam fuisse interdum ejusmodi conversationem docet exemplum a Flodoardo allatum lib. I Histor. Remensis, cap. 14, unde in concilio Toletano III, c. 5, satius esse dicitur ut in alia domo presbyterae habitent. In hanc sententiam autor libri de singularitate clericorum inter opera S. Cypriani: Cum videam de Christianis plerosque maritos pariter et uxores continentiam destinantes domicilia singularia magis eligere, ut consensu communium votorum sine irritatione praesentiae, et corcordante secessu, valeant obtinere. Vide Gregorium Turon. lib. I Histor., cap. 39. In concilio Arelatensi II, cap. 3, ejusmodi presbyterae conversae uxores dicuntur, quibus concessum erat in domibus clericorum habitare, quemadmodum matribus, aviis et sororibus: ita tamen ut a conjugibus suis ii abstinerent, ut est in concilio Turonensi I, cap. 2; Arvernensi, c. 13; Aurelianensi IV, c. 17; et Autisiodorensi, c. 21; sed et nec communem lectum et cellam haberent, ut est in iisdem conciliis Aurelian. et Autisiodor. locis citatis, et in Turon. II, c. 19. Jubebantur praeterea vivere ut sorores, in concilio Arvernensi, c. 19, et Matisconensi I, c. 11. Ita tamen in eadem domo cum uxore habitare licebat presbyteris, dummodo alterius clerici testimonio uterentur, quo eorum vita clarior appareret. Vide concilium Gerundense sub Hormisda PP., c. 7; Braccarense III, c. 1, 4; et concil. Turon. II, c. 12, 19. Sed hunc cohabitationis usum et morem exagitant S. Gregorius Nazianzenus, S. Chrysostomus et S. Basilius.
 
 
-[0896B] {#pl.61.0896b}
+[896B] {#pl.61.896b}
 Denique si maritis presbyteris vita excedere contingeret, alteri nubere vetabantur. Ita concilium Aurelianense I, c. 13; Epaonense, c. 2; fragmentum concilii Ilerdensis allatum a Surio post concilium Ilerdense; concilium 921 Romanum sub Zacharia PP., c. 5; Vermeriense anno 752, c. 3, etc. Atque inde forte presbyterae dictae generalius omnes viduae seniores quae sacris in Ecclesia exercitiis vacabant. Glossae mss. ad concilium Laodic., c. 11: Presbyterae, id est viduae seniores. Ubi Isidorus Mercator et Ferrandus diaconus, c. 221: Mulieres quae apud Graecos presbyterae appellantur, apud nos autem viduae seniores, conversae et matriculariae. Atque hae quidem presbyterae seu presbyterissae, uti vocantur in ordine Romano, vestitu longe modestiori quam ceterae feminae utebantur, ut docet idem Gregorius M. lib. VII, indict. 2, epist. 7. De earum ministeriis haec attigit Atto Vercellensis episcopus epist. 8: Sicut enim hae quae presbyterae dicebantur, praedicandi, jubendi vel edocendi; ita sane diaconae ministrandi, vel baptizandi officium sumserant: quod nunc jam minime expedit. De presbyterissis vel presbyterorum uxoribus agunt praeterea synodus Trullana, can. 12, 13, et Leo VII PP. in epist. ad Gerhardum Lauriacensem archiepiscopum, pag. 11. CANGIUS, in Glossar. Lat., tom. III, pagg. 408, 409, 410. Vide idem Glossarium in voce SORORES, tom. III, p. 903.
 
 
-[0896C] {#pl.61.0896c}
+[896C] {#pl.61.896c}
 Not. 189. In opera. --Ea lectio melior quam in opere. Exprimit enim textum LXX Paulinus Proverbior. XXXI, 17: Ἤρεισε τοὺς βραχίονας αὐτῆς εἰς ἔργον. Firmavit brachia sua ad opus; et v. 19: Τοὺς πήχεις αὐτῆς ἐντείνει εἰς τὰ συμφέροντα, τὰς δὲ χεῖρας αὐτῆς ἐρείδει εἰς ἄτρακτον. Cubitos suos extendit ad utilia, manus autem suas firmat ad fusum; et v. 27: Σῖτα δὲ ὀκνηρὰ οὐκ ἔφαγε. Cibos autem pigros non comedit. In quem locum annotat Flam. Nobilius scholium: Ἄρτον ὀκνηρίας, panem socordiae. Paulinus dixit, escas pigritiae. Vulgata Latina, Panem otiosa non comedit. DUC.
 
 
-[0896D] {#pl.61.0896d}
+[896D] {#pl.61.896d}
 Not. 190. Misericordia . . . . suscitabit filios, etc.-- Non aliunde videntur ista depromta, nisi ex eodem libro et capite Proverbiorum, quod viduae liberalis et munificae laudes complectitur, cap. XXXI, 28:Ἐλεημοσύνη δὲ αὐτῆς ἀνέστησε τὰ τέκνα αὐτῆς, καὶ ἐπλούτησαν. Eleemosyna autem ejus suscitabit filios ejus, et ditati sunt; ita Romana editio, cum qua Paulinus consentit, non Complutensis, ἀνέστησαν τὰ τέκνα αὐτῆς, sed cum Vulgata Latina, Surrexerunt filii ejus. Paulo post, ubi de filiis prophetarum agit, historiam attingit quam leges IV Reg. IV, 38, et cap. VI, 4: Cumque venissent ad Jordanem, caedebant ligna. Accidit autem ut cum unus materiam succidisset, etc. Sed apud Paulinum corrigendum fortasse, ad componendam pace silentii animam, non pacem silentii. Sic enim dixit epist. 1 ad Aprum: Ecclesiarum tumultus et concilia inquieta declinans. DUC.
 
 
-[0897A] {#pl.61.0897a}
+[897A] {#pl.61.897a}
 Not. 191. Ros enim qui ab illo est, sanitas. --Locus est Isaiae XXVI, 19: Ἡ γὰρ δρόσος παρὰ σοῦ, ἴαμα ψυχῆς. Ros enim qui a te, sanitas animae. Vulgata Latina: Quia ros lucis, ros tuus. Sic Prov. XVI, 24:Γλύκασμα δὲ αὐτῶν, ἴασις ψυχῆς. Dulcedo vero eorum, sanitas animae. Citavit eumdem Isaiae locum antea epist. 17 ad Delphinum, ubi eodem modo legit: Ros enim qui ab illo est. DUC.
 Not. 192. Pinguescent fines deserti. --Psalmo LXIV, 13, profertur illud, Pinguescent fines deserti, ubi videtur interpres quem sequitur Paulinus legisseΠ ανθήσονται ὅροι τῆς ἐρήμου, quemadmodum et apud Hilarium, Augustinum, Cassiodorum et Arnobium, Ambrosium item de Institutione virginis, cap. 15, et in Romano Psalterio editum est: at in Gallico Psalterio, quod est in Vulgata, τὰ ὡραῖα τῆς ἐρήμου, speciosa deserti. Romana ex Vaticano codice LXX: τὰ ὄρη τῆς ἐρήμου, montes deserti, quemadmodum et Apollinaris, οὔρεα πίον ἐρήμου, Montes pingues deserti. S. Hieronymus ex Hebraeo, pascua deserti; Aquila et Symmachus νομαὶ, pascua. DUC.
 
 ### IN EPIST. XLV.
 
 
-[0897B] {#pl.61.0897b}
+[897B] {#pl.61.897b}
 IN EPIST. XLV.
 Not. 193. Quintus diaconus. --Meminit hujus Augustinus epistola 59 ad Paulinum: Quod de perventione tam prospera fratris et compresbyteri nostri Quinti, et qui cum eo navigaverunt, cito nos Dominus exhilaravit. Fuerat hic portitor litterarum Augustini ad Paulinum, qui et responsum a Paulino ad Augustinum retulit. ROSVEYDUS.
 Not. 194. Melanio. --Intelligit ipsam Melaniam, quae nunc Melania, nunc Melanius, nunc Melanium dicta. Sic et supra epist. 12. Mss. praeferebant, Hoc Melani sanctae delatum munere Nolam.
 
 
-[0897C] {#pl.61.0897c}
+[897C] {#pl.61.897c}
 Vide Praeludia mea ad VIII librum de Vitis Patrum, num. 6. Ita videtur capiendus Augustinus epistola 227: Carissimis fratribus Albino, Piniano et Melanio: ita lego pro Meliano. Intelligit Albinam et Melaniam, cum apud Alypium episcopum Thagastae in Africa versarentur. 922 An feminae hae, Melania, Albina, dictae Melanius et Albinus a virili fortitudine qua affectus omnes mundumque superarunt, qua forma Phryges ob effeminationem Phrygiae dictae? Confirmari posset ex Vita Eugeniae, cap. 7, ubi cum Eugenia tegendi sexus causa dixisset se vocari Eugenium, dixit D. Helenus: Recte te Eugenium vocas: viriliter enim agis, et confortetur cor tuum pro fide Christi. Ergo recte vocaris Eugenius. Ita S. Franciscus D. Jacobam insignem matronam Romanam, non D. Jacobam, sed fratrem Jacobum, propter vitae probitatem et sanctimoniam, vocabat, uti refert Bartholomaeus Pisanus lib. III conformit. 4, parte 2. ROSVEYDUS.
 
 
-[0897D] {#pl.61.0897d}
+[897D] {#pl.61.897d}
 Vide not. 138.
 
 ### IN EPIST. XLVI.
@@ -1093,74 +1092,74 @@ IN EPIST. XLVI.
 Not. 195. In translatione S. Clementis. --An Romani, an Alexandrini? Intelligo potius Clementem Romanum pontificem, qui decem libros scripsit Recognitionum, quos forte Paulinus rogatu Ruffini interpretandos susceperat. Certe ea interpretatio videtur ad Ruffinum pervenisse; quam cum Ruffinus deprehenderet minus commode praestitam, eumdem Paulinum adhortatus est ut attentius studium in Graecis litteris poneret. Fatetur haec ipse Paulinus hac ipsa epistola. Unde post apparet Ruffinum vel Paulini interpretationem interpolasse, vel de novo Clementinos illos libros vertisse. Certe ex Ruffini interpretatione hodie circumferuntur hi libri inscripti Gaudentio episcopo, an Brixiano an Novariensi, dubites, quia uterque Ruffini seculo clarus in Italia. Suscepit Ruffinus hanc interpretationem rogatu Silviae virginis, quam eam esse existimo quae Palladio Lausiacae Historiae cap. 142 Silvania, Heraclii in Paradiso cap. 42, et Paulino epist. 11 ad Severum Silvia dicitur. Gennadius quoque in Catalogo scriptorum ecclesiasticorum fatetur Clementem a Ruffino Latinitate donatum. Ipse Ruffinus epistola ad Macarium de adulteratione librorum Origenis, meminit librorum qui appellantur Ἀναγνωρισμός, id est Recognitio, quos Clemens Romanus scripsit, licet ab haereticis depravatos fateatur. Ἀναγνώσεων libros vocat in praefatione ad eos. ROSVEYDUS.
 
 
-[0898A] {#pl.61.0898a}
+[898A] {#pl.61.898a}
 Not. 196. Sensu potius apprehenso. --Fatetur Paulinus, cum verba plene intelligere vel exprimere non posset, se sensum conatum opinione sua adumbrare. Ruffinus vero etiam verba conatus est exprimere, uti fatetur epistola dedicatoria ad Gaudentium: In caeteris autem, quantum potuimus, operam dedimus, non solum a sententiis, sed ne a sermonibus quidem satis elocutionibusque discedere. Unde forte colligas novam a Ruffino interpretationem susceptam. ROSVEYDUS.
 
 ### IN EPIST. XLIX.
 
 
-[0898B] {#pl.61.0898b}
+[898B] {#pl.61.898b}
 IN EPIST. XLIX.
 Not. 197. Macario. --Existimo hunc Macarium esse cujus meminit Palladius cap. 123, enumerans eos qui ad Pinianum, nunc in Campaniae, nunc in Siciliae agris agentem, asceseos sacrae causa accesserunt: Similiter etiam quidam nomine Macarius ex vicaria. Intelligit eum vicaria praefectura Romae functum fuisse. Unde merito sollicitat eum Paulinus ut Secundiniano naufragam navem cum mercibus repostulanti a procuratore Posthumiani senatoris, qui eam in Brutiorum littore ad heri sui possessionem adlapsam occupaverat, auxilio sit. Procurator ille conventus a judice provinciali primo vi rebellarat, inde Romam confugerat. Huic Macario Ruffinus inscribit apologiam suam pro Origene, quem virum desideriorum et fidelissimum vocat. De ejus scriptis Gennadius Catalogo illustrium Ecclesiae scriptorum, cap. 28: Macarius scripsit in urbe Romana adversus Mathematicos librum, in quo labore Orientalium quaesivit solatia litterarum. Quo alludit Hieronymus apologia 2 contra Ruffinum: Ergo nisi de Oriente venisset, eruditissimus vir haereret adhuc inter mathematicos; intelligens nimirum Macarium Romanum, quem Ruffinus sibi perfamiliarem habuit, quemque a Mathematicis abstraxit. Diversus hic est Macarius a Macario Romano, cujus Vita exstat in Vitis Patrum quos Baronius ad Martyrologium Romanum 2 die Januarii confuderat, uti docui ad librum I Vitarum Patrum. ROSVEYDUS.
 
 
-[0898C] {#pl.61.0898c}
+[898C] {#pl.61.898c}
 Not. 198. Soliti commeatus. --Sardiniensis hic commeatus navium frugibus in Italiam importandis. Sic commeatus Alexandrinus. Suetonio Neronis, cap. 20: Captus modulatis Alexandrinorum laudationibus qui de novo commeatu 923 Neapolim confluxerant. ROSVEYDUS. Vide not. 64.
 Not. 199. Variis, ut marina jactatio et navalis instructio poscit, officiis. --Occasione senis hujus qui omnia nautica explevit officia, ut e naufragio evaderet, juvat hic adscribere quae habet Augustinus de Cantico novo, et reditu ad coelestem patriam, ac vitae periculis cap. 2, tom. IX, ubi eleganter sub navalium apparatuum et instrumentorum metaphora nos hortatur ut prompti navem conscendamus, qua ad coelestem patriam enavigemus. Praeparemus sitarcias, apprehendamus et ascendamus navem fidei simul et crucem; nec desit anchora spes nostrae salutis; extendamus funes, diversas virtutes; vela caritatis colligamus, invocemus ventum prosperum verbum Dei; exhauriamus sentinam a peccatis, per eleemosynas mundetur conscientia. Non impediatur hujus nostri cursus navigii, operemur manibus ut possumus. Manibus suis sentinam exhauriebat qui dicebat: Manibus meis coram eo nocte, et non sum deceptus (Psal. LXXVI) . Non negligamus nostra peccata: minuta sunt, sed multa sunt. Fluctus unus validus irruens obruit navem, minaturque naufragium; humor autem per rimas influens, et in sentinam veniens, nisi subinde siccetur, hoc idem facit. Ergo exhauriatur sentina, non negligatur misericordia; quia eleemosyna a morte liberat, et ipsa purgat peccata. Adsit nostra tutela Christi gratia, celeuma nostrum dulce cantemus Alleluia, ut laeti ac securi ingrediamur sempiternam ac felicissimam patriam. Non metuat anima mare hoc magnum, seculum scilicet, cujus fluctus ac turbines sentimus inimicas seculi potestates. In Deo sperantes multi jam sancti hos fluctus spreverunt, multi calcaverunt, multi super ejus aquas ambulantes, securi ad patriam pervenerunt: sed exsurgit ventus validus, et magna tempestas sua cujusque cupiditas. Titubat fides in mari? Clamet in te Petrus, Domine, pereo: dabit manum mergenti; nec sinet perire ille, qui propter nos dignatus est super aquas ambulare. ROSVEYDUS.
 
 
-[0899A] {#pl.61.0899a}
+[899A] {#pl.61.899a}
 Not. 200. Supparum stabat, vela navis faciebat. Aqua, etc.--Ita εὐστόχως Romanus amicus legebat, cum ante esset: Si parum stabat, vel navis vela faciebat, aqua. Ita in Isidori Regula 20, ubi de custode sacrarii agitur, foeda labes ex simili inhaeret. Nam ubi habes, vel vestes suere, scribendum ex ms. Coloniensi, qui variorum Patrum regulas continet, vela vestesque sacrae. ROSVEYDUS.
 
 
-[0899B] {#pl.61.0899b}
+[899B] {#pl.61.899b}
 Not. 201. Haustum humore destricto. --Ita idem amicus suggerebat, cum ante ore tantum esset loco humore. Nempe umore olim scribebant pro humore, cujus duae initiales litterae omissae a librariis, ob similem terminationem vocis praecedentis, uti iidem alias geminare eamdem erant soliti, terminationem vocis praecedentis repetendo et adjungendo initio sequentis vocis. Centies notata haec antiquariis. Ut hic in Paulino omissa syllaba initialis ratione similis terminationis in praecedenti voce, ita apud Sidonium videntur duae syllabae omissae lib. IX, epist. 15: Limans faceta quaeque sic poemata, Venetam lacessat ut favore Mantuam, Homericaeque paret ipse gloriae.
 Quid hic paret? Silet Savaro. Sirmondus noster impressit, par et. Sed ita que in Homericaeque redundabit. Legerim: Homericaeque aequiparet ipse gloriae.
 
 
-[0899C] {#pl.61.0899c}
+[899C] {#pl.61.899c}
 Aequiparet, id est par sit, ut Plauto, Trin. act., v. 2. Vides manifeste aequi omissum in aequiparet, quod aeque praecederet in Homericaeque. Simile mendum omissione unius litterae contigit Lampridio in Alexandro Severo, ubi Casaubonus et Salmasius frustra laborant: Rerum memoria singularis, quam nemo nisi Acholius ferebat adjutam. Ms. Palatinus, item vetus editio Mediolanensis, necnon Veneta: Quam nemo nicoa holius ferebat adjutam. Initiale m vocis mnemonici omissum ob finale simile praecedentis vocis quam. ROSVEYDUS.
 Not. 202. Quod quotidie nobis in manu et apostolorum et martyrum. --Ita prima editio et mss. Gravius: Nobis Immanuel apostolorum. Romanus amicus suggerebat: bonus Emmanuel apostolorum, etc. Sed vulgata lectio certissima et verissima Manus, id est potestas. Ita saepissime usurpat Paulinus. Carmine 27, Natali 9: Felicisque manu nobis operata revolvam. Eodem Natali: Sed quacumque pit est pars corporis, et manus exstat: Idem fragmento Natalis 11. Quam divina manus medica virtute per omnes Est illic operata vias.
 
 
-[0899D] {#pl.61.0899d}
+[899D] {#pl.61.899d}
 Ita Actorem cap. XIX, v. 2: Virtutesque non quaslibet faciebat Deus per manum Pauli, videlicet tanquam per instrumentalem causam. Recte manus pro potentia ponitur, quia manus est organum organorum, ut ait Aristoteles, de Partibus animalium lib. IV, cap. 10: Ἔστι γὰρ ὡσπερεὶ ὄργανον πρὸ ὀργάνων. ROSVEYDUS.
 Not. 203. Sicut nycticorax. --Locus est ex psalmo CI, 7. Ἐγενήθην ὡς νυκτικόραξ ἐν οἰκοπέδω. Factus sum sicut 924 nycticorax in domicilio. In ms. legebatur nocticorax, mendose; quemadmodum et vitiose doctissimus ille vir nycticora scribendum contendebat, cujus meminit epistola illa quae nunc primum editur ex codice Nolano; quaeque licet alioqui minime videatur a stilo Paulini discedere, hoc nomine posset in suspicionem ψευδεπιγραφίας venire. Citatur ab Ant. Agellio in Commentario in psalmos. Certum est communi omnium autorum consensu νυκτικόρακα dici quasi nocturnum corvum, et κόρακα non a κόρη, quae pupillam significat, sed a κόρος, quae vox nigrum sonat, nomen habuisse. Aristoteles de Histor. animal. lib. VIII, cap. 3: Τῶν νυκτερινῶν ἔνιοι γαμψώνυχές εἰσιν, οἷον νυκτικόραξ, γλαὺξ, βύας. Nocturnarum etiam nonnullae aduncis unguibus sunt, ut cicuma, noctua, bubo. Ita vertit Gaza νυκτικόρακα, cicumam, idemque apud Aristotelem lib. IX, cap. 34, in oti avis descriptione pro nycticorace vertit ululam. Ulysses Aldrovandus neutro modo recte verti a Gaza putat lib. VIII Ornithologiae, cap. 6, et otum potius esse. Immerito tamen suspicatur fictam a Gaza fuisse vocem cicuma, cujus Festus et Isidorus meminere in Glossis. Noctuam alii volunt orientalem quamdam esse avem. Hieronymus, epist. 135, testatur Symmachum vertisse vocem Hebraeam upupam: et verosimile sit aliquam speciem earum avium esse quae generatim aliquando noctuae appellantur, et noctu vagantur et incedunt. Apollinaris, &sbEEgvgr; νυκτὸς κόρακα ψιλῶν δαπέδων ναετῆρα. Aut noctis corvum nudorum pavimentorum incolam. DUC.
 
 
-[0900B] {#pl.61.0900b}
+[900B] {#pl.61.900b}
 Not. 204. Dei fugitivum prophetam ultor et custos cetus excepit. -- ¶ Sic ms. Reg. cum edd. Bad. et Grav. Haec eadem reperiuntur in carmine 21 ad Cytherium de naufragio Martiniani, v. 195, 217 et seqq., et carm. 19 ad Jovium, v. 105 et 113.
 Scite dictum. Succurrit et illud S. Gregorii Moral. lib. VI, 14: Fugitivum Dei tempestas invenit, sors ligat, mare suscipit, bellua includit; et quia autori suo obedire renititur, ad locum quo missus fuerat, suo reus carcere portatur. SACCHINUS
 Not. 205. In tabernaculis viri. --Psalmo CXLVI, 10: Οὐκ ἐν δυναστεία ἵππου θελήσει, οὐδὲ ἐν κνήμαις τοῦ ἀνδρὸς εὐδοκεῖ. Non in potentia equi voluntatem habebit, neque in tibiis viri beneplacitum est ei. Ita quoque ex Hebraeo Hieronymus: Non in fortitudine equi voluntas ejus, neque in tibiis viri placetur ei. At Romanum et vetus Psalterium, Hilarius et Augustinus cum Paulino vertunt in tabernaculis viri, quasi legerint apud LXX non ἐν κνήμαις, sed ἐν σκηναῖς ἀνδρός. Ambrosius in Psalterio habet in tibialibus viri beneplacebit ei: unde etiam Hieronymus in Commentario: Videtur non vocare tibias, sed περικνημίδας. quia bellatorem virum descripserat, et quodcumque tibias texerit. Sed fallitur tamen Hieronymus hic ὁ νομιζόμενος, neque Chrysostomus aut Euthymius aliter legerunt; ac nunc est apud LXX κνήμαις, non περικνημίδας, sive ocreas quibus tibiae crurave armantur. Nam nec in textu Graeco apud Chrysostomum aliud occurrit quam ἐν κνέμαις; et Euthymius tibiarum ipsarum haberi rationem ait: Ὤσπερ γὰρ ἐν τοῖς βραχίοσι τῶν χειρῶν, ούτω καὶ ἐν ταῖς κνήμαις τῶν ποδῶν ἡ περιουσία δυνάμεως Sicut enim in brachiis vires manuum potissimum consistunt, ita in tibiis vires pedum. DUC.
 
 
-[0900D] {#pl.61.0900d}
+[900D] {#pl.61.900d}
 Tabernaculis viri, pro tibiis viri, irrepsit. Facilis enim librariis fuit error ex notarum ambiguitate, quibus plurimum utebantur, existimantibus compendia quae non erant. SACCHINUS. Minus bene, varietas enim orta videtur ex varia lectione Graeca κνὴμαις et σκηναῖς.
 Not. 206. Eliae meloten. --Ita III Reg. cap. IX, 13, et IV Regum cap. II, 8, 13, 14, pallium Eliae Septuaginta μηλωτὴν vocant. Eucherius lib. II, cap. 10, Instructionum ad Salonium: Melotae in Regum libro pellis simplex, qua monachi Aegyptii etiam nunc utuntur, ex uno latere dependens. Hieronymus epistola 28: Elias igneo curru raptus ad coelum, melotem reliquit in terris. Athanasius in Vita Antonii, interprete Evagrio, cap. 58: Melotem et pallium tritum, cui superjaceo, Athanasio episcopo dato. Glossarium Claromarescanum ms.: Melotes, pellis ovina simplex, qua monachi utuntur, ex uno latere dependens. Eadem dicta et pera. Cassianus lib. II, cap. 8, de Institutis coenobiorum: Ultimus est habitus eorum pellis caprina, quae melotis vel pera appellatur et baculus. Ubi Fronto noster Ducaeus, tomo I, in Chrysostomum, pag. 12, suspicatur scribendum diphthera pro pera; quia Sozomenus de Aegypti monachis habet: Διφθέραι δὲ ἀμφιέννυσθαι κατὰ μίμησιν Ἡλίου τοῦ Θεσβίτου. Isti ad exemplum Eliae Thesbitae pellibus se induebant. Alardus vero Gazaeus accuratus Cassiani commentator pro pera substituendum censet penula. Verum cum rursus Cassianus, collatione 11, cap. 3, peram et baculum jungat, Sumpto itaque baculo et pera; et Isidorus, lib. XIX Originum, cap. 24, diserte 925 habeat, Melotes, quae etiam pera vocatur, et ita vetustissimi mss. libri tum Cassiani tum Isidori praeferant, retinenda videtur pera, quia melote loco perae quoque serviebat. Glossarium Camberonense: Melota, lanuta et pera vocatur. Est autem pellis caprina a collo pendens usque ad lumbos praecincta. Mirum quid alia Glossaria mss. suggerunt. Glossarium Claromarescanum: Melota vestis est de pilis camelorum. Melus animal quod est taxus, cujus pellis mellota dicitur. Glossarium Stewechii: Melos genus bestiae, unde melotes antiqui Patres faciebant. ROSVEYDUS.
 
 
-[0901B] {#pl.61.0901b}
+[901B] {#pl.61.901b}
 Not. 207. Xenium. --Franciscus Juretus, notis ad librum I Paulini de Vita S. Martini, legit ut encaenium, secutus vestigia Badianae editionis, in qua enxenium. Vult autem encaenii nomine indicari hunc senem (qui paganus ante fuerat) nunc recenter renatum fidei Christianae, et Deo dedicatum. Sed xenium probum mihi videtur, pro quo librarii saepissime exenium scribebant. Vide quae notavi in Vitis Patrum ad Vitam S. Antonii, et ibidem in Onomastico. Uti hic Victor in xenium mittitur, ita Christus dicitur a Ruffino in symbolo alternatim Pilato Herodique in xenium missus: Velut reconciliationis suae xenium, justum sibi invicem mittebant Jesum. Quod figuratum vult Oseae X, 6: Καὶ αὐτὸν εἰς Ἀσσυρίους δήσαντες ἀπήνεγκαν ξένια τῶ βασιλεῖ Ἰαρείμ; quod vertit: Et alligantes adduxerunt eum xenium regi Iarim; ubi vulgatus habet: Siquidem et ipse delatus est munus regi ultori. ROSVEYDUS.
 
 
-[0901C] {#pl.61.0901c}
+[901C] {#pl.61.901c}
 Not. 208. Quamquam et altior et hic intellectus habeatur. --Non immerito quis dubitet, num pro et hic scribendum sit ethicus, ut intelligat sensum moralem; nam mox sequitur de sensu secundum litteram. Sic apud Hieronymum epist. 151, quaest. 10: Psalmi qui litteris praenotantur, per ethica nos ducunt ad theologica, et ab elementis occidentis litterae, quae destruitur, transire faciunt ad spiritum vivificantem. Sic supra ad epistolam 9 monui felicissime Sidonio a Sirmondo nostro restitutum ethica pro et hic. ROSVEYDUS.
 Not. 209. De ipsis locis exiguum pulverem. -- Theodorus Studites in Dogmatico de Honorandis Imaginibus, tomo III Bibliothecae SS. Patrum: Loca in quibus natus est Christus, sancta sunt, et habenda venerationi: et si quis illinc acceperit sive pulvisculum seu lapidem, eum adornat atque complectitur, quasi peculiarem thesaurum aut sacras quasdam reliquias. ROSVEYDUS.
 
 
-[0901D] {#pl.61.0901d}
+[901D] {#pl.61.901d}
 Not. 210. De ipso crucis ligno sumere et habere benedictio est. --Benedictionis et magnificentiae loco aestimabant olim viri ac mulieres vel minimam ligni crucis particulam e collo gestasse Chrysostomus Demonstratione contra gentiles Quod Christus sit Deus: Αὐτὸ δὲ τὸ ξύλον ἐκεῖνο, ἔνθα τὸ ἅγιον ἐτάθη σῶμα καὶ ἀνεσκολοπίσθη, πῶς ἐστι περιμάχητον ἅπασι; καὶ μικρόν τι λαμβάνοντες ἐξ ἐκείνου πολλοί, καὶ χρυσῶ κατακλείοντες, καὶ ἄνδρες, καὶ γυναῖκες τῶν τραχήλων ἐξαρτῶσι τῶν ἑαυτῶν καλλωπιζόμενοι. Ipsum ergo lignum, in quo positum sanctum corpus Domini, et crucifixum, quare nam habere totus orbis ita contendit, ut qui parvum quiddam ex illo habent, hoc auro includant tam viri quam mulieres, et cervicibus suis aptant, hinc valde honestati et magnifici, muniti et protecti. Sic Macrina virgo, Gregorii Nysseni soror, ferreum crucis signum et annulum particula S. crucis munitum e collo gestabat, referente ipso Gregorio in encomio Macrinae. Sic et magnus confessor cruciculam S. cruce insignitam de collo suspendebat, uti habetur lib. II, cap. 9, Vitae ejus per Theodorum eremitam. ROSVEYDUS.
 
 
-[0902A] {#pl.61.0902a}
+[902A] {#pl.61.902a}
 Not. 211. Et sine myoparone. --Ante erat et sene meo parone. Jacobus Billius V. C., lib. I, cap. 6, Observationum sacrarum, affuturam huic loco lucem arbitratur, si sic legamus, et sine myoparone piraticam in terra agens, etc., additque, in insulis Rupellae vicinis, omnibusque illis oris maritimis vigere crudelem consuetudinem, ut si gravior tempestas navem aliquam in littus ejecerit, naufragos hostium loco habeant ii ad quos illa delata est, et omnia confestim diripiant, quae fluctuum rabies illis dereliquerit. Et hoc jus melioribus seculis usurpatum fuisse colligit ex hoc loco procuratoris Posthumiani senatoris. In editione appendicis Bibliothecae Patrum annotatum erat sub finem hujus epistolae Paulini: Melius, sine myoparone. Est autem myoparo navigii genus, Gellius lib. X, cap. 25; a piratis sic dictum, Isidor. Orig. lib. XIX, cap. 1; vel a Paro insula, Turnebus lib. III, cap. 1 Advers., qui ait myoparones piraticos esse lembos; et Nonius Marcellus: Myoparo est navicula piratarum. Ita Gallica nostra dialectus expeditum navigii quoddam genus brigantinum, quasi piraticum lembum, vocat.
 
 
-[0902B] {#pl.61.0902b}
+[902B] {#pl.61.902b}
 Isti vero qui res naufragorum diripiunt, piraticam exercent, licet in mari lembo vecti non vagentur. Cujacius 926 in lib. I cod. Justinian., tit. 6: Res fisci est ubicumque natat. In Anglia quoque, Sicilia et Italia, ad fiscum pertinere dicuntur res naufragorum. Imperator Antoninus, lib. I, mitiorem legem in naufragos sancit: Si quando naufragio navis expulsa fuerit ad littus, ad dominos pertineat; fiscus meus se non interponat. Quod enim jus habet fiscus in aliena calamitate, ut de re tam luctuosa compendium sectetur? et lib. V: Si quisquam de submersis navibus aliquid accipisse detegitur, judex, conquerentibus his qui nudantur, mulctandi et proscribendi habeat potestatem. Rursus in codice Theodos., lib. XIII, tit. 8, Valentinianus imper.: Si quis navicularius naufragium se sustinuisse affirmat, provinciae judicem adire festinet, ac probet apud eum testibus eventum. In codice denique Henriciano regum nostrorum, lib. XX, cap. 14, art. 6, decernitur ut si intra annum mercator res naufragio amissas repetierit, sumptus tantum refundat quos alii fecerint cum res illas e naufragio eriperent; et multis curiae supremae Parisiensis senatusconsultis furtum declaratur direptio naufragorum, cujus etiam jurisdictioni Rupella et vicinae illi insulae sunt subjectae. DUC.
 
 
-[0902C] {#pl.61.0902c}
+[902C] {#pl.61.902c}
 Variam de naufragis pro cujusque gentis indole sententiam videsis apud doctissimum Fridericum Lindebrochium Glossario ad codicem legum antiquarum. ROSVEYDUS.
 
 ### IN EPIST. L.
@@ -1168,45 +1167,45 @@ IN EPIST. L.
 Not. 212. Saturati sunt porcina. --Quam hic duplicem lectionem affert Paulinus ex psalmo XVI, 14: Saturati sunt porcina, vel (ut alia Psalteria habent) saturati sunt filiis, ejus varietatis originem aperit Augustinus Enarratione in eum psalmum: Ex ambiguo, inquit, Graeco interpretatio duplex evenit. Vere enim apud Graecos olim duplex scriptio fuit. Alii enim legebant ὑιῶν, id est filiis, alii ὑῶν vel ὑείων, id est porcis vel porcinis, uti etiam testatur Euthymius.
 
 
-[0902D] {#pl.61.0902d}
+[902D] {#pl.61.902d}
 Utrumque explicat Augustinus supra: Saturati sunt porcina, id est, immunditia, conculcantes margaritas sermonum Dei. Scholium Graecum LXX interpretibus hoc loco ad vocem ὑῶν, porcorum, appositum explicatἀντὶ τοῦ ἀκαθαρσίας, pro immunditia, aliud habetπαρανομίας id est, iniquitatis. Psalterium quoque Romanum porcinam habet, uti et Arnobius et Cassiodorus, qui etiam de immunditia interpretantur. Hieronymus, vel quisquis eo posterior concinnator Commentariorum in psalmos est, utrumque Graecum illud scholium videtur olim legisse: Nam ait: Dimiserunt reliquias, immunditiam et iniquitatem, conculcantes margaritas sermonum tuorum; quae postrema verba vides Augustinum quoque usurpasse, vel ab alio ex eo usurpata.
 
 
-[0903A] {#pl.61.0903a}
+[903A] {#pl.61.903a}
 Quod si filios legas, idem Augustinus supra per filios intelligit opera mala, quod fusius idem deducit epistola 59, qua Paulini quaestionibus respondet.
 Nec desunt qui porcinam ad litteram de porcina carne intelligant, ut dicat Judaeos a vetitis cibis non abstenturos. Ita Apollinarius in Metaphrasi: Πλησθέντες σιάλων λίπον ὑιέσι λείψανα δαιτός. Impleti porcis liquere superflua natis. Nam cum δαιτὸς convivii superflua dicat, de cibis videtur intellexisse, quem sequitur Mariana noster. ROSVEYDUS.
 Porcina, ὑῶν, suibus, vel ὑιῶν, filiis. Hieronymus ex Hebraeo vertit filiis. Nobilius in hunc locum: ὑείων, liber Vaticanus. Quod autem in antiquioribus libris scriptum esset, sine accentu, et librariis usitatum esset ad ι, litteram adjungere ε, vicissimque ad ε adjungere ι, inde videtur duplex scriptura fluxisse (quod etiam innuit S. Augustinus) ut in Graecis codicibus partim sit ὑιῶν quod significat filiis, partim ὑείων etὑῶν, quae significant porcinis et porcis. In scholio quidem ad marginem Vaticani codicis apposito haec ad verbum ὑῶν leguntur, pro ἀκαθαρσίας, immunditia: non solum enim ipsi immundi fuerunt, sed etiam filiis suis immunditiam communicaverunt. In aliis etiam commentariis est ὑῶν, atque ad eum locum sic legiturἐχορτάσθησαν τῶν παρανομούντων, impleti sunt iniquis. Et aliter. Omni, inquit, transgressione repleti sunt et ad filios suos transmiserunt. Apollinarius in Metaphrasi, impleti porcellis, reliquerunt filiis reliquias convivii. In Psalteriis Romano et Arabico, et apud Arnobium et Eucherium est porcina. Paulinus in epistola ultima ad sanctum Augustinum utramque lectionem agnoscit. Saturati sunt porcina, vel sicut in quibusdam Psalteriis scriptum audio, saturati sunt filiis. Eamdem varietatem notat sanctus Augustinus 927 in epistola qua respondet Paulino, et in hunc psalmum affert haec: Sane illo versu ubi dictum est, saturati sunt porcina, nonnulla exemplaria, saturati sunt filiis, habent, ex ambiguo enim Graeco interpretatio duplex venit. Omnino in Graecis codicibus lectioὑιῶν frequentior est. In codicibus Theodoreti partim est ὑῶν, partim ὑιῶν, partim etiam ὑιοὶ, filii, quam etiam habet Theodorus Antiochenus. Ac Theodoretus quidem continuo subjungit huic lectioni valde similem interpretationem Symmachi, quam etiam refert Eusebius.
 
 
-[0903C] {#pl.61.0903c}
+[903C] {#pl.61.903c}
 Not. 213. Carthagini hiemares. --Recte mss. quindecim habent exhiemarem. Alii cum editis, hiemarem. Sed credimus legendum hiemares. Quippe ad hanc Paulini petitionem respondens Augustinus in epist. 149, n. 2, scribit: Simul etiam miseram, sicuti jusseras, et illius epistolae exemplum, quam tuae caritati apud Carthaginem de corporum resurrectione rescripseram, ubi de usu membrorum exorta erat quaestio, quibus verbis designare videtur epistolam 95, in qua, n. 7, de membrorum officiis post resurrectionem disserit, quae epistola ad Paulinum in Italia commorantem scripta est circiter finem anni 408. Haec RR. PP. Benedictini ad novam editionem Epistolarum S. Augustini.
 
 
-[0903D] {#pl.61.0903d}
+[903D] {#pl.61.903d}
 Not. 214. Quia subsecuturae admirationis fidem in oculis posita passionis poena caecabat. --Bene explicat S. Paulinus quomodo gladius potuerit pertransire animam Deiparae, scilicet non avertente ipsa cogitationem ad ea quae poterant dolorem lenire. Haud enim dubie si voluisset vehementius cogitare de resurrectione, aut mentem figere in aequissimo et mirabili consilio redemptionis humanae, et fructu passionis Christi, magnopere potuisset dolorem lenire: sed quia id tempori aptum non erat, neque decorum, ut, tam acerbos ultro subeunte cruciatus filio, ipsa refugeret societatem doloris, ea potius considerabat quae dolorem exacerbare possent, ut esse filium suum eam observantem ac pium, tam graviter tamque inique cruciatum. Atque eo pacto in oculis posita passionis poena caecabat fidem subsecuturae admirationis; id est occultabat admirationem et gaudium ex resurrectionis gloria et majestate. Ubi eleganter dicitur nihil sibi praesumens de ipsius resurrectione; tamquam iniquum putaret praesumere, praegustare, et quodammodo praeflorare laetitiam triumphi, dum ille cruentus totus ac moriens adhuc pugnat. SACCHINUS.
 
 ### IN PASS. S. GENESII ARELAT.
 
 
-[0904A] {#pl.61.0904a}
+[904A] {#pl.61.904a}
 IN PASS. S. GENESII ARELAT.
 Not. 215. Genesium. --Celebris hujus memoria exstat in Tabulis ecclesiasticis 25 Augusti, apud Prudentium hymno 4 Περὶ στεφ.; Fortunatum lib. VIII, carmine 4. Functus hic est exceptoris officio. Paulino Nolano vulgo haec homilia in Genesium tribuitur. Dubito sane. Fors Paulini Biterrensis episcopi est, qui Paulino nostro aliquanto anterior. Video Papyrium Massonum in descriptione fluminum Galliae eam tribuere Patienti Lugdunensi episcopo. Exstat Hilarii Arelatensis episcopi relatio de miraculo per merita S. Genesii praestito suo tempore, cum pons super Rhodanum concideret. Item sermo Fausti Rhegiensis episcopi vel Eusebii Gallicani, qui male tribuitur Eusebio Emisseno. Meminit et miraculorum quorumdam Gregorius Turonens. lib. I de Gloria martyrum, cap. 68 et 69. Alius est Genesius mimus, Thymelicae artis magister, cujus eodem quoque die Martyrologia meminere, quem non rite Savaro, lib. I de Eccles. Claremont., cap. 17, cum priore confundit. Nam thymelicus Romae fuit, exceptor ille Arelate. Alius item Genesius martyr, qui notus Martyrologio Romano 11 Octobris, cum Anastasio presbytero, et Placido, aliisque sociis. Sunt et alii duo Genesii extra Romanas Tabulas, in suis tamen ecclesiis in Arvernia celebres. Prior est Genesius martyr juxta castellum Tigernense, qui in albis positus per martyrium ad coelum migravit, de quo Gregor. Turon. lib. I de Gloria martyrum, cap. 67, cujus festum, teste Savarone supra, V kal. Novembris celebratur. Posterior fuit episcopus Claremontensis 25, et celebris ejus memoria 3 Junii. De quo videsis eruditissimum Savaronem in Originibus Claremontanis. ROSVEYDUS.
 
 ### IN POEMA II.
 
 
-[0904C] {#pl.61.0904c}
+[904C] {#pl.61.904c}
 IN POEMA II.
 928 Not. 216. Sphondylus. --Antea erat funditus, loco sphondylus seu spondylus. Genus est ostreorum in deliciis habitum. Seneca epist. 95: Memini fuisse quondam in sermone nobilem patinam, in quam quidquid apud lautos solet diem ducere, properans in damnum suum popina congesserat: veneriae sphondylique, et ostrea eatenus circumcisa, qua eduntur, intervenientibus distinguebantur echinis, torti districtique sine ullis ossibus mulli constraverant. Ibidem mox: Pariter sunt, quae disponi solent, jure uno perfusa; nihil intersit ostrea echinis, sphondyli perturbati mullis concoctique ponantur. Plinius libro XXXII, cap. 11, in Nomenclatore piscium, ordine alphabetico ponit sphondylus. Idem eodem libro capite 10: Tertianis mederi dicitur sphondylus per se adalligatus. Macrobius lib. II Saturnalium, cap. 11, ex indice quarto Metelli pontificis maximi inter lautitias numerat in coena pontificia: Ante coenam echinos, ostreas crudas, quantum vellent, peloridas, sphondylos, etc., iterum sphondylos, glycomeridas. Galenus I. III de Alimentis, cap. 33: Τὰ δὲ σμικρὰ χήμια, καὶ οἱ σφόνδυλοι, καί οἱ σωλῆνες, καὶ αἱ πορφύραι, καὶ οἱ κήρυκες, ὅσα τ ἄλλα τοιαῦτ ἐστι, σκληρὰν σάρκα ἔχουσι. Parvae hiatulae, sphondyli, ungues, purpurae, buccinae, omniaque hujusmodi duram carnem habent. Galenus lib. II aphorism. 18: Βραδύτατα δέ καὶ κατὰ βραχὺ βόειον κρέας τρέφει, καὶ κοχλίαι, καὶ σφόνδυλοι θαλάττιοι. Tardius et paulatim alit caro bubula, et cochleae, et sphondyli marini. Ita mavult el. Nonius in aureolo suo de Ichthyophagia lib. retineri vocem Graecam, quam quod priore loco vertit Martinus Gregorius vertebras, posteriore Nicolaus Leoniceus verticillos. Columella lib. VIII, cap. 16: Limosa regio maxime idonea est conchyliis, muricibus et ostreis, purpurarumque tum concharum pectunculis, balanis vel sphondylis.
 
 
-[0904D] {#pl.61.0904d}
+[904D] {#pl.61.904d}
 Qui aliis sphondyli, eos Athenaeo volunt trachelos esse. Posidippus apud eum in Locris: Πίννας, τραχήλους, μῦας. Pinna, trachelos musculos. Ita capit Dalechampius, Rondeletius libro XI de Testaceis, cap. 34, et Robertus Constantinus in Lexico. Hesychio, tracheli sunt purpurae. Τραχήλους, τὰς πορφύρας, ἔνιοι τοὺς σπονδύλους τῶν κογχυλίων. Tracheli, purpurae, quidam interpretantur de vertebris conchyliorum: Vertebrae hic sunt cervices sive callus et caro interior ostreorum. Vide Hesychium in Ταραντίναι, ubi ait eas partes ad cibum expetitas. Petronius: Mox cibis validioribus pastus, id est bulbis cochlearumque sine jure cervicibus hausi parcius merum. Sic spondylus apud Plinium lib. XXXII, cap. 11, ubi de perna agit, capiendus, Intus pro spondylo grandis caro est. Idem, ibidem, cap. 6: Ostrea crassitudine potius spectanda quam latitudine. Neque in luto capta neque in arenosis, sed solido vado, spondylo brevi atque non carnoso, nec fibris lacinioso, ac tota in alvo. ROSVEYDUS.
 
 ### IN POEMA III.
 
 
-[0905B] {#pl.61.0905b}
+[905B] {#pl.61.905b}
 IN POEMA III.
 Not. 217. Libyam. --Id est Africam. Sallustius in Jugurtino: In divisione orbis terrae, plerique in parte tertia Africam posuere; pauci tantummodo Asiam et Europam esse, sed Africam in Europa. ROSVEYDUS.
 
@@ -1215,17 +1214,17 @@ IN POEMA V.
 Not. 218. Omnipotens quem mente colo. --Precatio haec matutina edita est Ausonii nomine in principe ejus editione Mediolanensi 1490, ubi versus novem sequentes post septem primos videlicet ab Ipse opifex deerant: quos Mariangelus Accursus in Diatribis suis in Ausonium, Solinum, et Ovidii Metamorphosim, monuit inserendos ex vetustis Hieronymi Aleandri membranis, in quibus et Paulino haec precatio inscribitur, et primus versus ita concipitur: Omnipotens solo mentis mihi cognite cultu. Quae precatio post et Ausonii et Paulini editiones pariter occupavit. ROSVEYDUS.
 
 
-[0905C] {#pl.61.0905c}
+[905C] {#pl.61.905c}
 929 Not. 219. Deceptumque adjunxit Adam. -- Paulini haec locutio, Adam videlicet fuisse deceptum, communis ei est cum multis Patribus, qui et ante et post eum vixere. Vide eruditissimos commentarios Benedicti nostri Justiniani in I ad Timotheum cap. II, v. 14, quomodo hic loquendi modus conveniat cum illo Apostoli: Vir non est seductus. Breviter conciliat Augustinus lib. XI de Genesi ad litteram, cap. ultimo: Ergo alio quodam modo etiam ipse deceptus est: sed dolo illo serpentino, quo mulier seducta est, nullo modo illum arbitror potuisse seduci in illo modo, quo illa potuit. Hanc autem proprie seductionem appellavit Apostolus, quia id quod suadebatur cum falsum esset, verum esse putatum est. Eva igitur vere decepta et in errorem inducta arte daemonis, Evae autem Adam acquievit non errore, sed (ut ibidem Augustinus dicit) amicabili quadam benevolentia, ne suas, quibus deperibat atque diffluebat, mortiferas delicias contristaret. ROSVEYDUS.
 
 
-[0905D] {#pl.61.0905d}
+[905D] {#pl.61.905d}
 Not. 220. Raptus quadrijugo penetrat super aethera curru Elias. --Beda, in libros Regum quaest. 27, auguratur poetarum fabulam de quadriga Solis ex Eliae historia ortum sumsisse; immo et nomen Ἥλιος ab Ἡλία apud Graecos dictum. Ut autem eidem currus et equos tribuant, de miraculo sumtum Eliae prophetae, qui curru igneo et equis igneis est raptus ad coelum, Johannes Constantinopolitanus episcopus aestimat. Quod etiam Graece Ἥλιος dicitur Sol ( sicut etiam Sedulius, cum de Eliae adscensu caneret, ostendit, dicens: Quam bene fulminei praelucens semita coeli Convenit Eliae, merito qui et nomine fulgens Hac ope dignus erat. Nam si sermonis Achivi Una per accentum mutetur littera, Sol est.) audientes Graeci, etc. Vide Chrys. hom. de Ad censione Eliae. ROSVEYDUS.
 
 ### IN POEMA VI.
 
 
-[0906A] {#pl.61.0906a}
+[906A] {#pl.61.906a}
 IN POEMA VI.
 Not. 221. In opprobrio Matrum. --Notandum etiam matrem matronam signare non tantum quae pepererit, sed etiam improlem, ut pro nutrice accipi notat Nomius. Barthius, Adversar. Commentar. lib. XXXII, c. 3.
 Not. 222. Praestet et hunc genitus. --Ante erat Praestitit hunc genitus. Vota Elisabethae in adventuτῆς Θεοτόκου sic nuncupat Paulinus. At etiam tum natus non erat adorandus ille foetus: nedum ut esset, quod jam praestitisse genitum sancta matrona diceret. Neque ob natales ab aeterno et ante rerum principia vocat genitum, quia beneficium ab eo cum maxime datum, licet antequam genitus fuerit, agnoscit. Res est voti et futuri, non facti. Scribe Praestet et hunc genitus. Sic sit propitius, postquam natus erit, ut fuit antequam nasceretur, dignatus has adire sedes in matre. JO. FED. GRONOVIUS, in Observat. ecclesiast. scriptor. c. 10.
@@ -1233,7 +1232,7 @@ Not. 222. Praestet et hunc genitus. --Ante erat Praestitit hunc genitus. Vota El
 ### IN POEMA IX.
 
 
-[0906B] {#pl.61.0906b}
+[906B] {#pl.61.906b}
 IN POEMA IX.
 Not. 223. Hierusalen habitabit. -- Ibidem ter quaterve Hierusalem occurrit duabus prioribus syllabis correptis, productis tribus posterioribus, ut et alibi apud eumdem, idque ad exemplum Graecorum. Certe in Metaphrasi, psalmorum Apollinaris passim pari modo Ἱερουσαλὴμ, Ἱερουσαλὴς, Ἱερουσαλὴν, et in vocativo casu, Ἱερουσαλή. Vide illum psalmis CXXXVI et CXLVII.
 
@@ -1242,22 +1241,22 @@ IN POEMA X.
 Not. 224. Ab nomine. --Docent grammatici corroborari syllabam adspiratione: inde S. Paulinus videtur ea pro consonante uti; sic infra ad Cytherium, Exsul soli et hospes sali. Et alibi. SACCHINUS.
 
 
-[0906C] {#pl.61.0906c}
+[906C] {#pl.61.906c}
 Aldhelmus similiter adspiratione pro consonante utitur, de Sylvestro: Plurima virtutum hic fecit signa sacerdos. De Agnete: Inclyta haec fuerat flagrans virtute pudoris.
 Not. 225. Mortis pabula vivens. -- Sic mortem vivere dixit Tertullianus de Pallio: Hactenus Sodoma, et nulla Gomorrha, et cinis omnia, et propinquitas maris juxta cum solo mortem vivit. Apud Prudentium hymn. 13, v. 32: Vivere justitiam Christi; quod est, legem divinam vita moribusque exprimere.
 Not. 226. Ninguida Pyrenaei. -- Id est montes Pyrenaeos nivibus obsitos. Ninguidus idem quod nivosus; veteres enim ninguis pro nix dixere. Ninguidi saltus apud Ennodium 930 in Vita S. Epiphanii. Prudentius Peristeph. hymno 2, v. 54: Pyrenas ninguidos. Ibidem hymno 5, v. 97: Tunc quoque ninguidus. Apud Ausonium ep: 23: Juga ninguida Pyrenaei; et epist. 25: Ninguida Pyrenaei hospitia. Et in veteri epitaphio apud Gruterum 1169, 6: Nunguidi montium colles.
 
 
-[0906D] {#pl.61.0906d}
+[906D] {#pl.61.906d}
 Not. 227. Tua prodigis otia. --Quod Paulinus Ausonio otium objicit, hoc sibi ipse in senio optabat Ausonius Mosella: Tempus erit, cum me studiis ignobilis oli Mulcentem curas, seniique aprica foventem Materiae commendet honos. Idem epigram. 33: Huic ego, quod nobis superest ignobilis oti Deputo, sive legat quae dabo, sive legat. ROSVEYDUS.
 Not. 228. Pellitis bigerris. --Notitia provinciarum. Bigorra, castrum Turbensis territorii, provinciae Novempopulanae. Bigerra civitas. Gregor. Turon. lib. IX, cap. 20 Hist.: Beorretana urbs; lib. I de Mirac., cap. 74, et de Glor. confessor., cap. 49. Unde Bigerrones Caesari Aquitaniae populi. Et Bigerricus turbo Sidonio libro VIII, epistola 12, id est ventus flans a Bigerronibus. Frigidus ventus ille Bigerricus, quia ninguidae Pyreni adjacet Bigerra, unde Bigerrones mastrucis et villosis vestibus amiciuntur, qui et hujusmodi vestibus nomen dederunt; nam dictae sunt Bigerricae. Sulpicius Severus, dial. 1, cap. 1: A proximis tabernis Bigerricam vestem, brevemque atque hispidam quinque comparatam argenteis rapis. Fortunatus libro III, cap. 1, de S. Martino: Induitur sanctus hirsuta Bigerrica palla. Glossarium vetus ms. Bigerra, vestis grussa, id est vellata. Indigenae vulgo marlotas vocant ex Graeco, id est villosas vestes, vel hirtas vellere. Ita erudite Savaro ad Sidonium deducit. An marlotae, quasi μαλλωταί? Glossae Isidori: Bigera, vestis gufa vel villata. Lege Bigerra, vestis grossa. ROSVEYDUS.
 
 
-[0907A] {#pl.61.0907a}
+[907A] {#pl.61.907a}
 Paulinus hic Bigerros pellibus seu villosis vestibus amiciri consuevisse annotat. Unde Bigerra, apud Papiam, vestis ruffa, id est valva, quae et bilis dicitur. Bilis dicitur pro vilis. Ugutio: Bigerra est vestis villosa, etc. CANGIUS, in Glossar. Lat. tom. I, p. 554.
 
 
-[0907B] {#pl.61.0907b}
+[907B] {#pl.61.907b}
 Not. 229. Arenosos vasatas. --Unde Sidonius lib. VIII, epist. 12 ad Trigetium: Tantumne te Vasatium civitas; non cespiti imposita, sed pulveri; tantum Syrticus ager, ac vagum solum, et volatiles ventis altercantibus arenae sibi possident? ROSVEYDUS.
 Not. 230. Rauranum. --Mss. codices Reg., Voss., et vetus Lugdunensis codex a Vineto collatus, ac tres editi in margg., Raraunum. (VINET.: Certe Rauranum esse potest: et Rauranum, translata in primam syllabam diphthongo, legitur in Itinerario illo Antonini, inter Mediolanum, Santonum, et Biturigum Cuborum Argantomagum, cum iter ex Aquitania in Gallias describitur. VINET.
 Not. 231. Curules. --Ms. Voss. secures. Non male. Secures enim inter insignia dignitatum senatorum seu consulum apud Prudentium reperiuntur hymn. 10 de Passione S. Romani martyris, v. 143: Nonne cursim transeunt Fasces, secures, sella, praetexta et toga, Lictor, tribunal . . .
@@ -1265,7 +1264,7 @@ Not. 231. Curules. --Ms. Voss. secures. Non male. Secures enim inter insignia di
 ### IN POEMA XI.
 
 
-[0907C] {#pl.61.0907c}
+[907C] {#pl.61.907c}
 IN POEMA XI.
 Not. 232. Parrae. --Videtur respexisse, dum haec scriberet Paulinus, Theocriti carmen ex Eidyllio 5, quo Comatas caprarius Laconis pastoris disparem provocationem deridet, simillimamque ostendit, si vel philomelam pica, vel epopa cygnum provocet: Οὐ θεμιτὸν, Λάκων, ποτ ἀηδόνα κίσσας ἐρίσδεν, Οὐδ ἔποπας κύκνοισι. Paulinus quidem antithetis usus dictionibus, non minus apte fulicas, utpote nigras, cygnis opposuit, philomelae parram, dissimillimam cantu alitem. Est enim feralis et inauspicatae garrulitatis. Ita Mariangelus, Diatriba in Ausonium. ROSVEYDUS.
 
@@ -1274,166 +1273,166 @@ IN POEMA XIV.
 Not. 233. Pectora liminibus sterni. --Magna olim veneratione fideles, dum templo appropinquarent, sternebant se ante templorum limina. Paulinus infra Natali 6: Sternitur ante fores, et postibus oscula figit, Et lacrymis rigat omne solum, pro limine sancto Fusus humi. Sidonius lib. I, ep. 5 ad Heronium: Triumphalibus apostolorum 931 liminibus affusus, omnem protinus sensi membris male, fortibus explosum esse languorem. Evodius lib. II de Miraculis S. Stephani, cap. 2: Ante limina gloriosi martyris prostrata, effusos sui cordis dolores expressit. MOX: Ante sacra ejus limina prostratae noctu diuque flentes: ROSVEYDUS.
 
 
-[0907D] {#pl.61.0907d}
+[907D] {#pl.61.907d}
 Not. 234. Ornantur limina velis. --Solemne olim fuit vela liminum foribus appendere. Paulinus supra Natali 6: Qui pulchra tegendis Vela ferant foribus Immo tota templi facies cum portis ornata erat. Machabaeorum I cap. IV: Καὶ κατεκόσμησαν τὸ κατὰ πρόσωπον τοῦ ναοῦ στεφάνοις χρυσοῖς, καὶ ἀσπιδίσκοις, καὶ ἐνεκαίνισαν τὰς πύλας καὶ τὰ παστοφόρια, καὶ ἐθύρωσαν αὐτά. Et ornaverunt faciem templi coronis aureis, et scutulis, et dedicaverunt portas, et pastophoria, et imposuerunt eis januas. Crebra velorum ante regias seu majores templi portas mentio apud Anastasium Bibliothecarium in Leone III de templo S. Petri: Fecit vela alba holoserica majora tria, quae pendent ante regias in introitu. Idem ibid. de templo S. Mariae ad praesepe: Fecit velum aliud majus album, quod pendet ante regias majores in introitu. Ibidem de templo B. Mariae: Fecit super ipsas regias velum modicum fundatum, etc., et alia vela Tyria super regias majores in ingressu basilicae cum peryclisi de fundato. Item: Velum rubeum, quod pendet ante regias majores.
 
 
-[0908A] {#pl.61.0908a}
+[908A] {#pl.61.908a}
 Non in limine tantum erant vela, sed et ante sacrarium. Sic olim in templo Salomonis erat velum ante sancta sanctorum, II Paralipom. III. Josephus I. VIII Antiq., cap. 2, καταπέτασμα τοῦ ἀδύτου, velum adyti; de quo Paulinus carmine 15: Tunc et discusso nudata altaria velo Amisere sacri relligionem adyti. Clemens, si forte, epist. 2 ad Jacobum: Cura sit ost ariis, ne quis negligens aut ignarus ad velum januae domus Domini manus incondite tergat, quia velum atrii domus Domini sanctum est. Hieronymus epist. 3 ad Heliodorum: Nepotianus erat sollicitus, si niteret altare, si parietes absque fuligine, si janitor creber in porta, vela semper in ostiis, si vasa luculenta. De velis ante sacrarium capiendus Chrysostomus Homilia 3 in Epistolam ad Ephesios: Ὅταν ἴδης ἀνελκόμενα τὰ ἀμφίθυρα, τότε νόμισον διαστέλλεσθαι τὸν οὐρανὸν ἄνωθεν, καὶ κατιέναι τοὺς ἀγγέλους. Quando videris trahi, quae in ostiis sunt vela, tunc existima coelum superne diduci, et descendere angelos. Ita hic capiendum ἀμφίθυρον, pro velo ostii, seu velothyro: quae postrema vox saepe usurpatur in Vitis pontificum per Anastasium et Guillelmum bibliothecarios, et βηλόθυρα nota Codino lib. de Officiis aulae Constantinopolitanae, et Scholiastae Aristophanis ad Ranas. Ita forte explicandum quoque ἀμφίθυρον apud Evagrium, lib. VI, cap. 20, de dono Chosroe S. Sergio martyri misso:Ἀμφίθυρον Οὐνικὸν κεκοσμημένον χρυσίω. Et velum Hunnicum tegendis ostiis auro collustratum. Christophorsonus vertit: Unicum utrimque apertum auro collustratum, qui videtur referre ad θυμιαματήριον, thuribulum, quod praecEDIT. Musculus vertit: Et unicon utrimque apertum, auro ornatum; et in margine notat:Οὐνικόν genus vestis est. Vide Suidam. Dum Suidam adeo, nihil de genere vestis invenio. Ipse inοὐνικόν remittit ad vocem ἀπόνοια; ubi verba citat Procopii, quae referunt genus tonsurae Massagetis usitatum, item Venetis, quod οὔννιον (an οὐννικόν?) dicebant: credo quod Hunnis ea tonsura usitata esset. Paria cum Evagrio verba habet Theophylactus Simocatta Historiae Mauricianae lib. V, cap. 14, ubi Pontanus noster vertit: Hunnicum, quod utrimque aperiretur, auro ornatum. Gretzerus noster, tomo II de Cruce, ubi historiam de cruce a Chosroe missa ex Simocatta exprimit, legit, ἀμφὶθυρον οὐρανικὸν, quae eadem verba in versione Latina servat. Sane non semel existimavi οὐνικόν abbreviate Graecis scriptum proοὐρανικόν. Et color huic lectioni esse posset ex Chrysostomi loco ante citato, ubi cum ἀμφίθυρον velum seu cortina trahitur, dicitur οὐρανὸν coelum superne diduci. Apud Nicephorum, lib. XVIII, cap. 22, ubi eadem de Chosroe historia habetur, Johannes Langus interpres vertit: Et amphithyrum Hunnicum, auro ornatum; et scholion hoc apponit: Amphithyrum Hunnicum, judicio meo, carceres sive cancelli sunt, sacratiorem arae mensam vel circumdantes, vel populum ab ea arcentes, in quorum parte utraque janua sit, et aditus ad eam ferens, operis Hunnici. De opere Hunnico seu Unnico assentior Lango: sic enim a gentis artificio varia dicta; et ut non abeam a re sacra, apud Gregorium Turonensem in Vitis Patrum, cap. 17, in Nicetio, coopertorium calicis Sarmaticum, id est a Sarmatis artificiose factum; et apud Gregorium M. lib. XII Registri, epistola 7 ad Adulowaldum: Evangelium theca Persica inclusum. Recte quoque videatur ἀμφίθυρον οὐνικόν appellari posse diptychum sacrum in altaribus tempore sacrificii poni solitum, uti alias monui in Onomastico ad Vitas Patrum. Non recta Johannes Meursius in 932 Glossario Graeco-barbaro de tabulis biforibus capit; quales hodie in altaribus, inquit, collocantur, intelligens videlicet tabulam altaris.
 
 
-[0909A] {#pl.61.0909a}
+[909A] {#pl.61.909a}
 In altaribus quoque vela erant et pallae. Mach. I, cap. IV, v. 51: Καὶ ἐπέθηκαν ἐπὶ τὴν τράπεζαν ἄρτους, καὶ ἐξεπέτασαν τὰ καταπετάσματα. Et posuerunt super mensam seu altare panes, et appenderunt velamina. Clemens Romanus, uti vulgo praefertur, epistola 2 ad Jacobum: Pallae altaris solae in ea pelvi laventur. Theodoretus lib. I Histor., cap. 31: Διεκοσμεῖτο δὲ καὶ τὸ θεῖον θυσιαστήριον βασιλικοῖς τε παραπετάσμασι, καὶ κειμηλίοις λιθοκολλήτοις χρυσοῖς. Ornabatur autem et divinum altare regiis velis, et donariis aureis gemmatis. Fortunatus lib. II, carm. 3, de oratorio crucis apud Turones per Gregorium Turonensem excitato: Denique sancta cruci haec templa Gregorius offert, Dum pallas coperit signa gerendo crusis; id est, dum pallas cruce insignitas cooperit, quod ex mente ejus est, dum altare pallis cruce insignitis cooperit, quas pallas mox vela vocat, Atque dicata cruci condita vela placent. Anastasius in Stephano IV: Super altare in ecclesia S. Laurentii coopertorium fecit, et inter columnas altaris dextra laevaque vela alba. Item: In circuitu altaris fecit tetravela octo, quatuor ex albis, quatuor ex coccino. Concilium Toletanum XIII, cap. 7: Qui insana temeritate abrepti altaria nudantes, sacratis vestibus exuunt.
 
 
-[0909B] {#pl.61.0909b}
+[909B] {#pl.61.909b}
 Vela templorum saepius sanctorum imaginibus erant insignita, maxime eorum quibus offerebantur. Evodius lib. II, cap. 4 de Miraculis S. Stephani, meminit veli divinitus oblati cum imagine. S. Stephani crucem gestantis, et draconem pede calcantis, quod ad memoriam S. Stephani suspensum est. Venantius paulo ante profert pallas seu vela crucibus distincta. ROSVEYDUS.
 
 
-[0909C] {#pl.61.0909c}
+[909C] {#pl.61.909c}
 Not. 235. Lumina ceratis adolentur odora papyris. --Idem Natal. 7: Quam fumosa dabat ceratis cella papyris. Papyrum in lucernis et cereis adhibitam non semel observare est vice ellychnii: Johannes de Janua: Dicitur papyrus, quasi parans pyr, id est ignem, eo quod in cereis et lampadibus ponitur ad ardendum. Idem: Dicuntur funalia licinii a funibus, inter ceram quos ante usum papyri cera circumdatos habuere majores. Gregorius Turon. de Vitis Patrum, c. 8: In quo (cincindeli) nec papyrus addita, nec olei gutta stillantis adjecta, etc. Drepanius de cereo paschali: Aequoream cohibet formatrix cera papyrum. Gregorius M. lib. I Dialog., c. 5: Omnes lampades ecclesiae implevit aqua, atque ex more in medio papyrum posuit. Fortunatus lib. II Vitae S. Hilarii, sub finem: Quantum fuit cerei longitudo, cera jacens inventa est papyro consumta, etc. Papyrus autem est planta nascens in palustribus Aegypti, aut quiescentibus Nili aquis, ex cujus libro ( forte leg. fibro) texebantur, vela, vestes ac funes, ut docent Theophrastus lib. IV Hist. plant., c. 9, et Plin. lib. XIII, c. 11. Hinc non semel storeas monachorum, et mattas ex papyro confectas legimus. CANGIUS, in Glossar. Lat., tom. III, pag. 132 et 133.
 
 
-[0909D] {#pl.61.0909d}
+[909D] {#pl.61.909d}
 Not. 236. Nocte dieque micant. --Religionis causa luminaria accensa constat ex sacris Litteris de candelabro aureo. Josephus quoque libro XVIII Antiq., cap. 6, testatur quotidie lucernam accensam ante stolam pontificiam, cum in turri Antonia servaretur. Luminaria etiam de die accensa, uti hic habet Paulinus. Hieronymus adversus Vigilantium cap. 3: Et obsque martyrum reliquiis, per totas Orientis ecclesias, quando legendum est evangelium, accendunt luminaria jam sole rutilante; non utique ad fugandas tenebras, sed ad signum laetitiae demonstrandum. Ipse Vigilantius ibidem apud Hieronymum, cap. 2 de Usu ecclesiarum variarum: Prope ritum gentilium videmus sub praetextu religionis introductum in ecclesias, sole adhuc fulgente, moles cereorum accendi. Epiphanius epistola ad Johannem Hierosolymitanum: Cum venissem in villam, quae dicitur Anablatha, vidissemque praeteriens ibi lucernam ardentem, interrogassemque quis locus esset, didicissemque esse ecclesiam. Consule Baronium, tomo I, anno Christi 58. ROSVEYDUS.
 
 
-[0910A] {#pl.61.0910a}
+[910A] {#pl.61.910a}
 Not. 237. Spargite flore solum, praetexite limina sertis. --Solemne fuit tumulos sanctorum liminaque ecclesiarum floribus adornari. D. Augustinus, lib. XXII de Civitate Dei, cap. 8, narrat duo miracula per flores edita, qui reliquiis S. Stephani oblati et admoti fuerant. Hieronymus epitaphio Nepotiani: Martyrum conciliabula diversis floribus et arborum comis, vitiumque pampinis obumbravit. Gregorius Turonensis de Gloria confessorum, capite 50 de S. Severo: Solitus erat flores liliorum tempore quo nascuntur colligere, ac per parietes hujus aedis appendere. Fortunatus lib. VIII, epigramma 9: Texistis variis altaria festa coronis, Pingitur ut filis floribus ara novis. 933 Etiam ethnicis natura duce is honos innotuit, qui ita deos suos falsos exornare et exorare soliti: qui ritus apud autores profanos passim occurit. ROSVEYDUS.
 
 ### IN POEMA XV.
 
 
-[0910B] {#pl.61.0910b}
+[910B] {#pl.61.910b}
 IN POEMA XV.
 Not. 238. Primis lector servivit in annis. --Hic observo Felicem plures annos in officio Lectoris Ecclesiae serviisse, indeque ad ministerium exorcistatus evectum. Olim in officio ostiariatus per plures annos probati ad ministerium lectoratus promovebantur, et sic ad alios ordines, prout Ecclesiae necessitas postulabat. Nec video quare in plerisque dioecesibus jam nunc minores quatuor ordines una eodemque die conferantur. Hodie clericos pudet annos tres duosve in hisce inferioribus ordinibus Ecclesiae servire, qui ubi vigesimum quintum aetatis annum attigerint, statim ad sacerdotia convolant tum honoris tum quaestus gratia. Olim, et Cypriani aevo, ut videre est in illius epistolis 33 et 34 et nonnullis aliis, solis provectae aetatis hominibus meritis et doctrina insignibus lectoris munus demandabatur, quin etiam et confessoribus qui publice coram tyrannis et tortoribus Christum fuerant confessi. At postmodum ad illud admissi impuberes et infantuli.
 
 
-[0910C] {#pl.61.0910c}
+[910C] {#pl.61.910c}
 Not. 239. Quateretur eclesia bello. --Ita mss. Mutarant correctores, quateretur regula. Versum in Epithalamio Juliani et lae Cauchius similem legit: Grande sacramentum, quo nubit Eclesia Christo. Tertullianus lib. II adversus Marcionem: Sic et apostolico decurrit Eclesia verbo. Nec ullam habent rationem Graecae orthographiae poetae sacri in ejusmodi vocibus. Fortunatus ad Felicem lib. III: Nupsisti Ecclesiae, felicia vota jugasti. Idem rursus de Vita S. Martini: At super hac petra fundata Ecclesia regnat Nec religioni ducunt in ejusmodi nominibus Graecis vel Hebraeis variam usurpare syllabarum quantitatem, unde et Tertullianus in Genesi dixit: Hic positus custos Adamus cum conjuge fida. Et rursus ibidem: Ergo ubi conjugio sese jam fidus Adamus DUC.
 
 
-[0910D] {#pl.61.0910d}
+[910D] {#pl.61.910d}
 Quateretur Eclesia bello. --Ita legendum; sic enim in duobus mss. codicibus Germ. reperitur scriptum. Quidam non intelligentes locum depravarunt, et contra fidem mss. codicum substituerunt, quateretur regula bello. Sed et Paulinus noster elisa altera c saepe primam syllabam in voce Eclesia corripit, epist. 32 ad Severum, n. 5, v. 13 et 14. Aula duplex tectis ut Eclesia Testamentis. Laeta novos geminis ut mater Eclesia partus. Et carm. ad Cytherium, v. 766: Et Eclesiae navem reget. In Epithalamio Juliani et Iae, v. 167 et v. 196: Grande sacramentum quo nubit Eclesia Christo. Et Natal. 9 cum omnibus mss. codicibus legendum: Hic vos nectat amor quo stringit Eclesia Christum, Conceptosque Deo notat intus Eclesia foetus. Utitur eadem licentia Tertullianus lib. III adversus Marcionem: Esse caput Christum, sunt cujus Eclesia membra. Licuit igitur veteribus poetis Christianis primam syllabam facere brevem in Eclesia. Ac ego non dubito quin haec vox a malis criticis immutata fuerit in aliis veterum versibus, quod ex collatione mss. codicum deprehendi potest. His autem locis Eclesia cum simplici c scribi debet.
 
 
-[0911B] {#pl.61.0911b}
+[911B] {#pl.61.911b}
 Not. 240. Fovebat heredem. --Ita doctissimus Cauchius pro vovebat; sed retineri potest vulgata lectio, cum usurpari soleat, ubi de heredibus agitur. Ut: Ad bona parentum liberos admittit naturae simul et parentum commune votum. L. Scripto. D. Unde liberi. Vovebat igitur, hoc est, votis dari optabat heredem. DUC.
 Not. 241. Nervoque rigescunt. --Ordinem quemdam similem in suppliciis Christianorum exponit Eusebius lib. V, cap. 1 Histor. eccles. Sigonius lib. III, cap. 15 de Judiciis, eum cruciatum equulei fuisse vult, quo fidiculis membra distendebantur. Beda quoque in Vita S. Felicis hunc locum sic expressit: Mittitur in carcerem tenebrarum, manus simul et collum ferrea vincula stringunt, nervo pedes arctantur, fragmenta quoque testarum subter eum sternebantur. Hinc ergo corrigendum est Usuardi Martyrologium 14 Januarii, scribendumque, post tormenta in carcerem mitteretur, et cochleis ac testulis suppositis vinctus jaceret; nam et ita res narratur apud Adonem: 934 Non mediocribus vinculis adstrictus, cochleis ac testulis suppositis extenditur. Pari cruciatu affectus est Eustratius in Nicephoro, lib. VII, cap. 14. DUC.
 
 ### IN POEMA XVI.
 
 
-[0911C] {#pl.61.0911c}
+[911C] {#pl.61.911c}
 IN POEMA XVI.
 Not. 242. Cubili. -- Cubile, hic idem est quod cubiculum. Eodem sensu Hieronymus, epist. 22, hanc vocem usurpat: Et quia nocte extra orationes publicas in suo cubili unusquisque vigilat, etc. Et Cassianus lib. IV, c. 12: Considentes intra cubilia sua, et operi ac meditationi studium impendentes. Vide Cassiodorum lib. VI, epist. 13, et Leonem Ostiensem lib. III Chronic. Casin., cap. 26.
 
 ### IN POEMA XVII.
 
 
-[0911D] {#pl.61.0911d}
+[911D] {#pl.61.911d}
 IN POEMA XVII.
 Not. 243. Nicetae. -- Nicetas hic (quem Latine Vincentium seu Victorem dicas, ut hoc carmine Paulinus: Niceta, bene nominatus corporis victor ) Dacorum fuit episcopus, cujus celebris est memoria in Tabulis ecclesiasticis 7 Januarii: In Dacia S. Nicetae episcopi, qui feras et barbaras gentes Evangelii praedicatione mites reddidit ac mansuetas. Doctissimus fuit, et Romanis admirandus, uti scribit Paulinus epist. 10 ad Severum. Hujus quoque meminit Paulinus Nalali 9.
 Diversus hic est Nicetas confessor ab alio Niceta martyre, qui tempore Gratiani imperatoris ab Athanarico morte affectus est, cujus meminit Martyrologium Romanum 15 Septembris, Metaphrastes eodem die, Suidas in Athanarico, et Nicephorus lib. II, cap. 48. ROSVEYDUS.
 Not. 244. Merra. -- Sic emendatum ex ms. codice Germ. Ante erat myrrha.
 
 
-[0912A] {#pl.61.0912a}
+[912A] {#pl.61.912a}
 Emendandum est merrha liquores, alludit enim ad historiam Exodi XV, 23: Καὶ οὐκ ἢδύναντο πιεῖν ὕδατα ἐκ Μεῤῥᾶς. Et non potuerunt bibere aquam de merrha. Origenis interpres homil. 7 in Exodum: Non poterant aquam bibere de merrha. Sic ergo scribendum et apud Augustinum quaest. 56 in Exodum. Vulgata Latina edidit mara. Hieronymus ep. 127: Marah ex amaritudine nomen accepit. Marah, intellige aquas occidentis litterae, quibus si immittatur confessio crucis, et passionis dominicae sacramenta jungantur, omne quod importabile et triste videbatur ac rigidum, vertitur in dulcedinem. Ambrosius de Institutione virginis: Fons mara per lignum dulcoratus. Tertullianus adv. Judaeos XIII: Hoc enim lignum tunc in sacramento erat, quo Moyses aquam amaram indulcavit, et nos ligno passionis Christi aquam baptismatis potantes, fide quae est in Christum, reviximus. Simili dictione usus est Paulinus ipse Nat. 8: Divisor pelagi, et dulcator fontis amari et eamdem figuram passionis agnoscit Theodoretus quaestione 26 in Exodum.
 
 
-[0912B] {#pl.61.0912b}
+[912B] {#pl.61.912b}
 Hanc ipsam historiam attigit et epist. 27 autor noster. Quasi merrham illam (sic enim legendum, non myrrham ) in manu Moysi per lignum mysterii, ita beatitudinis tuae sanctus et dulcis affatus, in dulcedinem laetitiae spiritali suavitate mutavit. DUC.
 Not. 245. Et rate armata titulo salutis. --Gretzerus noster de Cruce lib. II, cap. 26, et ex eo Jacobus Bosius lib. VI de Cruce triumphante, cap. 9, interpretatur de cruce loco tutelae in navi posita, quod existimant innuere Chrysostomum Demonstr. advers. gentil. Quod Christus sit Deus: Σταυρὸν πανταχοῦ χορεύεσθαι εἴδοι ἐν θαλάττη, καὶ πλοίοις καὶ νήσοις. Crucem ubique celebrari videre licet in mari, in navigiis, in insulis. Item Ephraem serm. de Cruce: Crux navigantium gubernatio. Item Ambrosium in psalm. XLVII: Bene navigant qui in navibus Christi crucem sicut arborem praeferunt. Atque inde explorant flabra ventorum, ut corpora sua dirigant ad sancti Spiritus gratiam, in ligno Domini tuti atque securi.
 
 
-[0912C] {#pl.61.0912c}
+[912C] {#pl.61.912c}
 Quamquam Ephraem potius de gubernaculo navis videtur capiendus, ut mox sequetur, et Chrysostomus cum Ambrosio de malo et antenna, ut hic de antenna Paulinus habet, et alii Patres. Justinus, apologia 2 pro Christianis: Θάλασσα μὲν γὰρ οὐ τέμνεται ἢν μὴ τοῦτο τὸ τρόπαιον, ὃ καλεῖται ἱστίον, ἐν τῆ νηὶ σῶον μείνη. Mare non scinditur, nisi trophaeum hoc, quod malus vocatur, salvum in navi maneat. Origenes, homilia 8 de Diversis, vel quis alius apud Hieronymum tomo IX: Antennae navium, velorum cornua, sub figura nostrae crucis volitant. M. Minutius Felix in Octavio: Signum sane crucis naturaliter visimus in navi, cum velis tumentibus vehitur, cum expansis palmulis labitur, et cum erigitur jugum: crucis signum est. Ambrosius, seu Maximus Taurinensis, serm. 56, tom. IX: 935 Cum a nautis scinditur mare, prius ab ipsis arbor erigitur, velum distenditur, ut cruce Domini facta, aquarum fluenta rumpantur, et hoc dominico securi signo portum salutis petunt, periculum mortis evadunt. Figura enim sacramenti quaedam est velum suspensum in arbore, quasi Christus sit exaltatus in cruce. Atque ideo, confidentia de mysterio veniente, homines ventorum procellas negligunt, peregrinationis vota suscipiunt: sicut autem ecclesia sine cruce stare non potest, ita et sine arbore navis infirma est. Statim enim diabolus inquietat, et illam ventus allidit: at ubi signum crucis erigitur, statim et diaboli iniquitas repellitur, et ventorum procella sopitur. Hieronymus, vel quis alius in Marcum XV: Navis per maria antenna cruci assimilata sufflatur. Varia numismata navium, ubi malus et antenna crucem praeferunt, vide apud Jacobum Bosium lib. V de Cruce triumphante, cap. 12. ROSVEYDUS.
 
 
-[0912D] {#pl.61.0912d}
+[912D] {#pl.61.912d}
 Not. 246. Antemna crucis ibis undis. --Est figura, nam cruce antennae (seu antemnae ) scribendum erat Paulino. Antenna est lignum in navibus cui vela adfiguntur, quod malo transversum alligatum formam crucis efficit. Cyprianus in ligno vitae: Arboris haec species uno de stipite surgit, Et mox in geminos extendit brachia ramos: Sicut plena graves antennae carbasa tendunt. BARTHIUS. Advers. Comment. lib. XXXIII, cap. 3.
 
 
-[0913A] {#pl.61.0913a}
+[913A] {#pl.61.913a}
 Not. 247. Celeusma.--Celeusma, seu celeuma, clamor est nautarum symphoniace expressus. Sidonius lib. VIII, epist. 12: Hic tuas laudes modificato celeumate, simul inter transtra remiges, gubernatores inter aplustria canent. Idem libro II, epistola 10: Curvorum hinc chorus helciariorum Responsantibus Alleluia ripis Ad Christum levat amnicum celeuma. Maxime id insonabant nautae, cum portui jam proximi essent. Hieronymus epistola 1 ad Heliodorum: Laetantium more nautarum epilogi celeuma cantandum est. Fortunatus lib. IV de Vita Martini: Atque petens portum, vada complet nauta celeuma, ubi celeuma, ae, habes. Etiam calcantes in torculari celeumate usi. Hieronymus in cap. XXV Jeremiae: Instar calcantium in torculari celeuma cantabitur. ROSVEYDUS.
 
 
-[0913B] {#pl.61.0913b}
+[913B] {#pl.61.913b}
 Not. 248. Gubernaclo crucis. --Gubernaculum navis, crucis formam refert. Hinc Chrysostomo sermone de Cruce: Σταυρὸς πλεόντων κυβέρνησις. Crux navigantium gubernatio; quod et apud Ephraemum habes sermone de Cruce. Exstant varia numismata Fortunae cum gubernaculo, ubi crucis speciem videre est. Videsis Jacobum Bosium de Cruce triumphante lib. V, cap. 12, ubi ectypon habes ex numo Trajani et corneola quadam. ROSVEYDUS.
 Not. 249. Ibis et scupos. --Apud Ptolemaeum lib. III Geographiae, cap. 9, habes in Mysia superiore inter Dardaniae civitates Σκοῦποι; item apud Trebellium Pollionem in Regilliano Scupi, et in codice lib. VIII, Titulo 45, Scuppi. Alii, ut puto, sunt Σκόποι Stephano, quam ait Thaciae esse urbem, cujus meminit Lepidus in octavo libro historicae epitomes, quae Zonarae tomo III dicitur in Basilio Porphyrogenitoπόλις Σκοπίων, item Nicetae Choniatae, Nicephoro Gregorae πολίχνιον σκοπίων, oppidulum Scopiorum, quod ibidem Triballorum esse dicit. ROSVEYDUS.
 
 
-[0913C] {#pl.61.0913c}
+[913C] {#pl.61.913c}
 Not. 250. Pilleatus. -- Sic emendatum ex ms. codice Germanensi. Ante erat in editis pelleatus. ROSVEYDUS. Hieronymus mox citandus Bessis pellitos populos jungit. Vetustissimus is habitus primorum Patrum. Prudentius Psychomachia: Pellitosque habitus sumsit venerabilis Adam. Propertius lib. IV, elegia 1: Curia, praetexto quae nunc nitet alta senatu, Pellitos habuit rustica corda patres, Prudentius lib. II contra Symmachum: Aut pelle Lybistidis ursae Compositam chlamydem villoso corpore gestent. Cicero pro M. Scauro, citante Asconio: Sordidissimae levissimaeque genti, ac prope dicam pellitis testibus condonetur. Ovidius lib. IV de Ponto, eleg. 8: Littora pellitis nimium subjecta Corallis. ROSVEYDUS.
 
 
-[0913D] {#pl.61.0913d}
+[913D] {#pl.61.913d}
 Not. 251. Pilleatus.--Pilleati, seu pileati, apud Gothos dicti potissimum qui inter eos generosi exstabant, ex quibus eis et reges et sacerdotes ordinabantur, ut ait Jornandes de Rebus Geticis, cap. 5 et 11. Atque eo quidem verbo usus hic videtur Paulinus noster ad designandos praecipuos ex Getis aut Dacis. CANGIUS, in Glossar. Latin., tom. III, pag. 278.
 Not. 252. Et Bessos. -- Sic emendatum ex duobus mss. codicibus Germ. et Reg. Ante erat, versos. DUC. Corrigendum ex ms. P. et Bessos imitare in ipsis. Bessos enim legulos auri converti dicit in aurum: de quibus antea dixit: 936 Et sua Bessi nive duriores Nunc oves facti. Strabo lib. VII: Βεσσοὶ δὲ ὑπὲρ τὸ πλέον τοῦ ὄρους νέμονται τοῦ Αἰμου καὶ ὑπὸ τῶν ληστειῶν λησταὶ καλυβῖταί τινες καὶ λυπρόβιοι. Bessi majorem Aemi montis partem tenent, et propter latrocinia latrones appellantur, vitamque degentes duram. Solino quoque post Herodotum Thraciae populi sunt. Latinus Pacatus quaesitores auri eos vocat, ut hic Paulinus auri legulos. In Panegyrico Theodosii: Parum ille pretiosum putabat aurum, quod de montium venis, aut fluminum glareis quaesitor Bessus, scrutator Callaicus eruisset: illud purius splendidiusque credebat, quod dedissent dolentes, quod hominum lacrymae non amnium aquae abluissent. DUC.
 
 
-[0914A] {#pl.61.0914a}
+[914A] {#pl.61.914a}
 Proba videtur vulgata lectio, versos, maxime cum alii mss. cum ea conspirent, et belle sibi respondent, vertis et versos. Sic ante: versos monachis latrones. Legulorum auri Bessorum meminit quoque Claudianus in Consulatu Manlii Theodori: Quidquid luce procul venas rimata sequaces Abdita pallentis fodit sollertia Bessi. De Bessis monachis mentio habetur in Vita S. Theodosii Coenobiarchae in Cappadocia, 11 Januarii. Hieronymus epistola 3 ad Heliodorum de Bessis ad fidei conversis: Bessorum feritas, et pellitorum turba populorum, qui mortuorum quondam inferiis homines immolabant, stridorem in dulce Christi fregerunt melos. Inter epigrammata Christiana apud Gruterum in Inscriptionibus, pag. 1169, habetur epitaphium S. Marcellini presbyteri Bessis oriundi. ROSVEYDUS.
 
 ### IN POEMA XVIII.
 
 
-[0914B] {#pl.61.0914b}
+[914B] {#pl.61.914b}
 IN POEMA XVIII.
 Not. 253. Vela ferant foribus. --Portae sanctae cum cancellatae essent, velis ut plurimum obducebantur, ne quae peragebantur sacra in altaribus a quibusvis conspicerentur. Epiphanius epist. ad Johannem Hierosol.: Inveni ibi velum pendens in foribus ecclesiae. Denique in concilio Narbonensi 589, can. 13: Juniores clerici jubentur senioribus vela ad ostia sublevare. Ejusmodi ad aedium sacrarum introitus, ac regias portas, velorum non semel mentio occurrit apud scriptores, quorum locos aliquot collegit Rosveydus ad Paulinum ( Not. 234). CANGIUS, in Constantinop. Christ., lib. III, pag. 63.
 
 
-[0914C] {#pl.61.0914c}
+[914C] {#pl.61.914c}
 Not. 254. Ceris. --Bedae tempore lectum fuit cereis, uti patet ex ejus libro de Metris, cap. de Episynalepha sive Diaeresi, ubi ait in hoc carmine apud Paulinum e et i juncta esse. ROSVEYDUS.
 Not. 255. Animam sponsantes dotibus.--Desponsare est certa sponsione conjungere; sponsare non est sane usitatum, quod hic usurpat Paulinus. Idem tamen reperitur in bono illo Onomastico Argentoratensi, sponso, sponsas, μνηστεύω. Et apud Tertullianum de Velandis Virginibus cap. 11: Quanto magis tempus illas velabit sine quo sponsari non possunt, et quo urgente sine sponsalibus virgines desinunt esse. BARTHIUS, Adversar. Commentar. lib. XLII, cap. 21.
 Not. 256. Pervilibus. --Male hactenus in editis, servilibus. Viduae minuta vocat pervilia. Vox nota Livio lib. I Belli Macedon.: Annona quoque eo anno pervilis fuit. ROSVEYDUS.
 
 
-[0914D] {#pl.61.0914d}
+[914D] {#pl.61.914d}
 Not. 257. Postibus oscula figit. --Religiose olim templorum limina salutabantur et osculis adorabantur. Prudentius in S. Laurentium hymno 2 Περὶ στεφάνων· Ipsa et senatus lumina Quondam luperci et flamines, Apostolorum et martyrum Exosculantur limina. Idem hymno 11 Περὶ στεφάνων de S. Hippolyto: Oscula perspicuo figunt impressa metallo. Vel quod portae aereae essent, vel laminis aereis aut argenteis obductae. Arator lib. II Histor. apostolicae: Tota concurritur urbe, Qui primus nova tecta petat, quive oscula figat Postibus, et tacta sacretur parte cylindri. Chrysostomus homil. 39 in Epistolam II ad Corinth..Ναός ἐσμεν τοῦ Χριστοῦ· τὰ τοίνυν πρόθυρα φιλοῦμεν τοῦ ναοῦ καὶ τὴν ἔσοδον, ἀλλήλους φιλοῦντες. Ἦ οὐχ ὁρᾶτε ὅσοι καὶ τὰ πρόθυρα τούτου φιλοῦσιν, οἱ μὲν κύψαντες, οἱ δὲ τῆ χειρὶ κατέχοντες, καὶ τῶ στόματι τὴν χεῖρα προσάγοντες; καὶ διὰ τούτων τῶν πυλῶν, καὶ τῶν θυρῶν, καὶ εἰσῆλθε, καὶ εἰσέρχεται. πρὸς ἡμᾶς ὁ Χριστὸς, ἡνίκα ἂν κοινωνῶμεν. Templum Christi sumus. Itaque templi vestibula et aditum osculamur, cum alii alios osculamur. An non cernitis quotnam homines etiam hujusce templi vestibulis osculum figunt, partim inclinato capite, partim manu tenentes, atque ori manum admoventes? Ac per has portas et januas 937 ingressus est Christus, et ad nos ingreditur cum communicamus. Gregorius Turonensis lib. IV Miracul. S. Martini, cap. 14: Ut basilicae S. Martini limina oscularentur. Fortunatus lib. IV de Vita S. Martini, de basilica S. Appollinaris Ravennae: Rursus Apollinaris pretiosi limina lambe Fusus humi supplex. Hinc limina ornata velis. Vide ante. Hinc phraseos usus obtinuit, proficisci ad limina Apostolorum, id est, ad basilicas SS. Apostolorum. Claudianus, vel quisquis est, ad Jacobum magistrum equitum: Per cineres Pauli, per cani limina Petri. Acta Alexandri pontificis: Tu si ad limina S. Petri duxisses eum. ROSVEYDUS.
 
 ### IN POEMA XXII.
 
 
-[0915B] {#pl.61.0915b}
+[915B] {#pl.61.915b}
 IN POEMA XXII.
 Not. 258. Vasta eructavit ab alvo. --Ut dixit in Propemtico Nicetae: Ut mersum caperet, deinde redderet haustum. Tertullianus de Resurrect. carnis, capite 58: Quod Jonas devoratus a bellua maris, in cujus alvo naufragia digerebantur, triduo post incolumis exspuitur. Jo. Chrysostomus homil. 5 in Epist. ad Colossens. Πῶς τὸ θηρίον τὸν Ἰωνᾶν εἶχεν ἐν τῆ γαστρὶ, καὶ οὐκ ἀπώλετο; πῶς δὲ αὐτὸν καὶ ἤμεσεν ἀσινῆ. Quomodo bellua Jonam habebat in ventre, et non peribat? quomodo autem eum evomuit illaesum? Et homil. 56 de diversis Novi Test. Locis: Καθάπερ γὰρ ἐκεῖνον μετὰ τρεῖς ἡμέρας κῆτος ἤμεσεν, οὐχ εὑρὼν ἐν αὐτῶ τὴν οἰκείαν τροφήν. Ut enim illum post tres dies cetus evomuit, cum in eo proprium et conveniens non reperisset alimentum. DUC.
 
 
-[0915C] {#pl.61.0915c}
+[915C] {#pl.61.915c}
 Not. 259. Tria fata. --Locus erat Romae ad TRIA FATA, cujus meminit Procopius Belli Gothici lib. I, circa finem. Anastasius in Honorio: Fecit ecclesiam B. Hadriano martyri in TRIBUS FATIS, quam et dedicavit, et dona multa obtulit. Idem in Hadriano: In ecclesia vero B. B. Cosmae et Damiani in TRIBUS FATIS vestem de stauracin fecit. Item: Basilicam SS. Cosmae et Damiani sitam in TRIBUS FATIS restauravit. Unde Fridericus Lindebrochius humanissimis ad me litteris suggerebat, in Cypriano epist. 21 pro usque ad Trian facta, legendum usque ad TRIA FATA. Probissima conjectura, si modo constaret epistolam illam Romae scriptam esse. Non desunt rationes, quibus ex Africa Romam missa videatur, et sic vulgata lectio retineri posset. Barbara ibi multa locorum nomina. ROSVEYDUS.
 Tria fata. -- Ita Romani Parcas nominare consueverant: iisque locus erat Romae consecratus. Vide Procop. loco supra cit.
 
 ### IN POEMA XXIII.
 
 
-[0915D] {#pl.61.0915d}
+[915D] {#pl.61.915d}
 IN POEMA XXIII.
 Not. 260. Clamosos verberat hostes. -- Sic emendatum ex ms. codice Germ. et ed. Schot. in marg. Edd. quinque, cum nosset, mendose. EDIT. Rosveyd., communes.
 Suspicatur legendum doctissimus Cauchius damnosos, vel certe clamosos verberat: sed receptae lectionis vestigiis insistendo scribere posset quis, cunctantes verberat hostes, pro cum nosset. Indicat nimirum daemones urgeri poenis, cum exire differunt et cunctantur. Ita Johan. Chrysostomus homil. 26 in II ad Corinth.: Οὐδενὸς ὁρωμένου, οὐδενὸς ἐπικειμένου ταῖς πλευραῖς τοῦ δαίμονος, φωναὶ καὶ σπαραγμοὶ, μάστιγες, βάσανοι, γλῶσσαι ἐμπιπράμεναι, τοῦ δαίμονος οὐ φέροντος τὴν θαυμαστὴν δύναμιν ἐκείνην. Cum nemo cernatur, nemo daemonis lateri incumbat, voces et dilacerationes, verbera et cruciatus, linguae conflagrantes audiuntur, daemone videlicet eximiam et admirabilem illam potentiam non ferente. DUC.
 
 
-[0916A] {#pl.61.0916a}
+[916A] {#pl.61.916a}
 Not. 261. Sacrum est, nec in ora relapsis. --Ita veterem lectionem repraesentavit ex ms. doctissimus Cauchius, cum ante esset, nefas est ignorare; quam confirmat Severus Sulpicius dialogo 3 de Vita S. Martini: Si quando exorcizandorum daemonum curam S. Martinus reciperet, solitum accidere, ut plures sublatis in sublime pedibus penderent, nec defluerent tamen vestes super faciem, ne verecundiam faceret nudata pars corporum. Paulo post idem Cauchius corrigit, cum tegmina membris, pro tegmine: recte sane, cum vestes corporis sint tegmina, sicque vocentur a Theodulpho in versibus, quos antiquiora Missalia exhibebant dominica in Ramis palmarum, sed ex codice ms. sic emendanda: Tegmina sic animae sternamus corpora nostra, Quo per nos semper sit via tuta tibi. 938 Vestes animarum ait esse corpora, quod membris animae tegantur ac veluti obvelentur. DUC.
 
 
-[0916B] {#pl.61.0916b}
+[916B] {#pl.61.916b}
 Versus ille varie interpolatus erat in excusis libris: cum Rosveydo emendavimus ex mss. codicibus Belg. et Germ. sacrum est, nec in ora relapsis. Quo quid apertius? dicit vestes in ora non relapsas; quod et Sulpicius Severus lib. III Dialog., art. 6, innuit his verbis: Cerneres miseros sublatis in sublime pedibus quasi de nube pendere, nec tamen vestes defluere super faciem, ne faceret verecundiam nudata pars corporum. Legimus sane de energumenis factitari saepius solitum ad memorias et tumulos martyrum et confessorum ut exorcizandi daemones corpora vexatorum in altum raperent pedibus sursum versis, ita tamen ut vestes pudenda membrorum tegentes non relaberentur, sicut Paulinus noster id se spectasse refert.
 Not. 262. Lychnum. -- Sic emendavimus ex ms. Germ. codice. Ante erat lignum, mendose.
 Dubium non est quin emendandum sit lychnum pro lignum. Ita paulo post: Sed puer, exstincto abstulerat qui lumine lychnum. Et alibi: Et vice suspensus lychni pendebat aperto. Solent enim lucernae funibus vel catenis adstrictae pendere, ut apud Virgilium I Aeneid.: dependent lychni laquearibus aureis. Lucretius lib. V: Lumina pendentes lychni claraeque coruscis. Et hic noster rursus: Pendentes lychni spiris retinentur ahenis. DUC.
 
 
-[0916C] {#pl.61.0916c}
+[916C] {#pl.61.916c}
 Not. 263. Ut status hujus erat.--Status pro statura. Gregorius Turonensis lib. IV Histor., cap. 24: Celsum patriciatus honore donavit, virum procerum statu, in scapulis validum, lacerto robustum, etc. Lex Bajvv., tit. 1, c. 11, § 1: Fiat tunica plumbea secundum statum ejus, quod ipsa pensaverit, auri tantum donet qui eum occidit. CANGIUS, in Glossar. Lat., tom. III, p. 953.
 
 
-[0916D] {#pl.61.0916d}
+[916D] {#pl.61.916d}
 Status, pro statura. Sic jactus pro jactura; jactum ferre, pro jacturam ferre apud Paulinum, carm. 21 ad Cytherium de naufragio Martiniani, v. 339. Sic statum pro statura dixisse S. Cyprianum lib. de Mortalitate, statu celsus, ex membranis adnotat J. F. Gronovius in Observat. ecclesiast., c. 3. Sic apud Statium, brevis status pumilionum. Apud Columellam de Gallis, status altior quaeritur. Ambrosius serm. 10 in psalm. CXVIII: Est enim homo statu celsus, vultu, decorus.
 Not. 264. Contigero similis juveni. --Perbelle observavit P. Scriverius v. 150, veterum θαυματοποιοῖς fuisse genus ludicri, adeo ut in extremo ligno stantes pueri luctarentur: quod nutantia pondera fronte per ticata ferre dixit Martialis; fronte quippe, non humeris ut bajulorum genus palangarii, memorati Nonio qui fustibus onera portabant, ut hodieque faciunt. Sed istos θαυματοποιοὺς contigeros dixisse Paulinum eruditae illius observationi addimus, Natali 7 Felicis. J. F. GRONOVIUS, in Observat. ecclesiast., cap. 10.
 
 
-[0917A] {#pl.61.0917a}
+[917A] {#pl.61.917a}
 Not. 265. Tactis hoc sospite fratre medullis. --Correctio haec ab amico Romano. Ante erat Tectis hoc hospite fratre medullis. Ita et ms. Consideratione forte dignum, an sit legendum Tectis Medullis, ut hic, qui a Felice curatus est, hospes fuerit Paulini, e Medullis Galliae populo? quos cur Tectos vocet, non video, nisi alludat ad Tectosages illis vicinos. ROSVEYDUS.
 
 ### IN POEMA XXIV.
@@ -1441,87 +1440,87 @@ IN POEMA XXIV.
 Not. 266. Dextras damus.--Dextras dare est poedus inire. Claudianus in Ruf. lib. I: sociat perituro foedere dextras. Et lib. II: Tradisne tuas, dux optime, dextras. Veteres manum (ut Germani hodie solemus) dedisse invicem salutantes clarum ex hoc loco Paulini. Abeuntes nos solemus: faciebant itidem antiqui. Vide Xenophon Cyri Paed. lib. V: Cum inimus amicitias. Idem priscorum mos. Valerius Flaccus lib. II: Ut videt, ipse ultro primus procurrit ad undas, Miraturque viros, dextraque amplexus et haerens Incipit. BARTHIUS, Adversar. Commentar. lib. XXV, c. 8, et ib. XLVIII, cap. 18:
 
 
-[0917B] {#pl.61.0917b}
+[917B] {#pl.61.917b}
 Not 267. Labente blandis classe securus vadis. -- Sic ms. Regius codex cum ed. Rosv. Ita emendavimus olim ex conjectura. Ante erat lambente. Sumsit ex Virgilio VIII Aeneid.: 939 Lab tur uncta vadis abies, mirantur et undae. Et lib. 10: Labitur alta secans fluctuque aestu que secundo. Ex eodem est usitata poetis locutio, Iter secabat; ut VI Aeneid. Ille viam secat ad naves. DUC.
 
 
-[0917C] {#pl.61.0917c}
+[917C] {#pl.61.917c}
 Not. 268. Ut mox salubri barca. --Isidorus lib. XIX Originum, cap. 1: Barca est quae cuncta navis commercia ad littus portat. Hanc navis in pelago propter nimias undas suo suscipit gremio. Sic emendandum ex codice ms. Collegii nostri Parisiensis. Glossae veteres: Ἀκάτιον, ἡ βάρκα, τὸ λ έμβος; est ergo parvi navigii genus, quod antea scapham appellavit. Barcariorum classis mentio fit in Notitia utriusque Imperii. DUC.
 Not. 269. Virtute cassa mors fuit. --Sic Virgilius: Cum victis certamen et aethere cassis, XI Aeneid. Non minus tamen Latina σύνταξις altera vocis hujus, quam exhibet ms. P., Mors cassa virtutis fuit. Sic enim Statius IX Thebaid., v. 629: Hei mihi cur penitus simque augur cassa futuri. DUC.
 
 
-[0917D] {#pl.61.0917d}
+[917D] {#pl.61.917d}
 Not. 270. Somnos anhelabat graves.-- Anhelare cum quarto casu, Paulino commune cum veteribus poetis. Prudentius Apotheos. v. 685: Nec fluctum semper anhelat. Ibid., v. 923: Fundit opus natura suum, quod parvula anhelent Vascula. Et ejusdem Apotheos. v. 843: Nunc flatum tepidum calor exhalatus anhelat. Statio Theb. XI: Juppiter Phlegrae lassatus anhelat praelia. Et Catilina Ciceroni dictus anhelare scelus. Idem Cicero in Arateis de Capricorno: Tum gelidum valido de pectore frigus anhelans.
 
 
-[0918A] {#pl.61.0918a}
+[918A] {#pl.61.918a}
 Not. 271. Intra mare, et exter maris. -- Paulinus noster Jonam exterum maris intra mare eleganter dicit, eamdemque vocem usurpat in eodem carmine ad Cytherium v. 507: Nunc iste vobis exter, et vester manet Ibidem, v. 816: Fuit exter Aegypti solo. Et Natal. 8 S. Fel.: Sed moribus exter. Item epist. 11 ad Severum, n. 3: Exter fratribus meis. Eadem plane vox reperitur apud Tertullianum carmine de Jona et Ninive; sic enim de Jona loquitur: Neque tinctus aquis, maris intimus exter. Vel, ut placet Philippo Roberto, Maris inter et exter.
 
 
-[0918B] {#pl.61.0918b}
+[918B] {#pl.61.918b}
 Not. 272. Fraternitas. --Fraternitatem hic intellige non unius, ut epist. 35, Obsecro fraternitatem tuam; sed plurium, hoc est fratrum coetum, ut epist. 3, Fraternitatemque monacham soluto farre distendat. Hieronymus ad Theophylum epist. 31, Te universa fraternitas suppliciter salutat. Idem est quod in calce epistolae 32, Fratres qui nobiscum in monasterio sunt, te salutant. DUC.
 Not. 273. Exigua largus. --Hic quoque locus emendationem ex conjectura admisit, cum ante esset largos, ut et sententia sit concinnior, et lex carminis sanctius observetur. Sensus est, si forte munus sit exiguum, affectus largitate compensatur ejus exilitas. Simile illud de vidua, Natali 6: Quam Deus e pretio mentis non munere cernens. DUC.
 Not. 274. Avara mendicabula. --Gyrovagos monachos egregie hic depingit Paulinus, qui monasteriis suis relictis, per diversas cellas, nescio qua pietatis vana specie, vagabantur, de quibus ita Regula S. Benedicti, cap. 1: Quartum genus est monachorum, quod nominatur gyrovagum: qui tota vita sua per diversorum cellas hospitantur, semper vagi, et numquam stabiles, etc. Agunt de ejusmodi gyrovagis praeterea Regula Magistri, c. 1; Petrus Damian. lib. V, epist. 9; S. Bernardus ep. 68; Odo Cluniac. lib. I Collat., cap. 23; Statuta Hugonis Cluniac., pag. 1465, etc. CAROLUS CANGIUS, in Glossar. Lat., tom. II, pag. 683, n. 1.
 
 
-[0918C] {#pl.61.0918c}
+[918C] {#pl.61.918c}
 Not. 275. Centumcellas. --Ita ms. codex P. cum ante esset Centumcellis. --Correctores fortasse typographici casum mutarunt, quod ignorarent usitatam autoribus illius aevi locutionem, qui nonnumquam per quartum, nonnumquam per sextum casum nomina urbium indeclinabilia enuntiabant, ut viri docti nuper observarunt. Sic apud Frontinum Colonia Veros, Colonia Graviscos, Cassinos et Agninos; et apud Vopiscum in Vita Probi: Copto praeterea et Ptolemaide urbes, ereptas barbarico servitio; et apud Frontinum rursus: Puteolis colonia, Fundis oppidum. DUC.
 
 
-[0918D] {#pl.61.0918d}
+[918D] {#pl.61.918d}
 940 Not. 276. Pares in unum. --Allusit ad illud II Cor. IV, 14: Quae societas luci ad tenebras? et Ecclesiastici XIII, 21. Τί κοινωνήσει λύκος ἀμνῶ? οὕτως ἁμαρτωλὸς τῶ εὐσεβεῖ. Quid communicabit lupus cum agno? sic peccator ad pium. Quibus gemina sunt illa apud gentiles: Horat. Epod. IV: Lupis et agnis quanta sortito obtigit, Tecum mihi discordia est. Homerus Iliad. χ Οὐδὲ λύκοι τε καὶ ἄρνες ὁμόφρονα θυμὸν ἔχουσιν. Neque lupi et agni concordem animum habent. et, Πρίν κεν λύκος οἶν ὑμεναιοῖ. Ante lupus sibi junget ovem. Aristophanes in Pace. Sed istud de alitibus in unum convolantibus est ex eodem Ecclesiastici lib. XXVII, 9: Πετεινὰ πρὸς τὰ ὅμοια αὐτοῖς καταλύσει. Volatilia ad similia sibi divertent DUC.
 
 
-[0919A] {#pl.61.0919a}
+[919A] {#pl.61.919a}
 Not. 277. Pastis adornet crinibus. --Ante erat passis, id est expansis. Sed rectius pastis crinibus Nazaraeus adornare verticem dici potest. Sic enim epistola ad Severum 4: Vitamque nostram quasi Nazaraeum crinem pascentes Deo in castitate et parcimonia consecremus. Sic et apud profanos autores dicebantur diis pascere crinem, qui comam nutriebant in honorem deorum. Virgil. VII Aeneid.: sacrum tibi pascere crinem. Euripidi in Bacchis, hoc est, πλόκαμον τρέφειν, et HomeroἸλιάδ. ψ, χαιτην τρέφειν. Pausaniae in Arcadicis,τρέφειν κόμην. Solebant Graeci veteres comam alicui deo consecrare. Nutrire comas, dixit Valerius Flaccus Argonaut. VI. Alere capillum, Plinius lib. IV, cap. 15. I Cor. XI, 14: Vir si comam nutriat, ἀνὴρ ἐαν κομᾶ. Horatius simili locutione dixit lib. II, sat. 3: sapientem pascere barbam. DUC. Vide not. 290.
 
 
-[0919B] {#pl.61.0919b}
+[919B] {#pl.61.919b}
 Not. 278. Postea fiat hostium. --Emendandum videtur, praeda fiat hostium; captus enim est Dalilae dolis irretitus, unde idem Paulinus epist. 4 de Samsone: Utinam tam prudens ad cavendam mulierem, quam fortis ad strangulandum leonem! Sed carnali victus illecebra, cum praevaluisset forti, ab infirmitate superatus est. Et paulo post: Optemus hujus leonis praeda fieri, ne simus praeda leonis inimici. DUC.
 Not. 279. Sit fortis anima mortificans asinum suum. --Asinum vocat suum corpus ad libidines suopte impetu pronum, ut apud S. Hieronymum Hilarion in ejus Vita: Ego, inquit, aselte, faciam ut non calcitres, nec te hordeo alam, sed paleis; fame te conficiam et siti; gravi onerabo pondere, per aestus indagabo et frigora, ut cibum potius quam lasciviam cogites. Gregorius Nazianzenus Κατὰ σαρκός: Θὴρ ἀδάμαθ ὕλης ἔκγονε μαρναμένης. Bellua pugnaci prodita materia. DUC.
 
 
-[0919C] {#pl.61.0919c}
+[919C] {#pl.61.919c}
 Not. 280. Consumat ignes criminum. --Ita legit codex P. non igne criminum: quam lectionem ut vulgatae praeferamus, suadet idem Gregorius simili locutione utens, ubi de castigatione carnis agit: Ὄφρα καταψύξειας ἐμὴν φλόγα, καὶ μυδόεσσαν Ῥύψειας παθέων τηκεδόν ἀργαλέων. Ut sedare meum ardorem, atque abstergere pos is Sordes, affectus quos vehit iste ferox Idem hic noster Natali 7: Bellorum temperet ignes. DUC.
 Not. 281. Ferrumque damni. --Ni fallor, amota rectius metalepsi legetur, Ferrique damnum nesciat. Haud aliter epistola 4 de Samsone ipse verba faciens, dixit: Ne illa inimica novacula in caput nostrum ascendat, nosque gratia spirituali tamquam illo Nazaraeo crine dispoliet, qui quanto servantibus bono maneat, et exitio decerpatur incautis. DUC.
 
 
-[0919D] {#pl.61.0919d}
+[919D] {#pl.61.919d}
 Not. 282. Costa fortis haec tibi. --Costam appellat uxorem Cytherii μετωνυμικῶς, eo quod primi hominis uxor ex ipsius costa procreata sit. Ita pro uxore costam dixit Gregorius Nazianz. poemate 1 Περὶ τῶν καθ ἑαυτόν· Καὶ μοναχοῦ βιότοιο, βίου μέλλοντος ἀπαρχῆς, Πλευρᾶς οὐ χατέοντος ἑὸν δέμας ἀμφαγαπώσης. Coelestis vitaeque hujus, quae conjugis expers Ducitur, aeterni referens praeludia secli. Nec costam quaerit. DUC.
 Not. 283. Agitator Israel. --Deum vocat Israelis agitatorem, ut loquitur Elisaeus, in coelum rapto Elia, IV Regum II 12: Pater, mi, currus Israel et aurige ejus, et IV Regum XIII, 14, Joas rex Israel, mortuo Elisaeo. Graece est, Ἄρμα Ἰσραἢλ καὶ ἱππεὺς αὐτοῦ. Currus Israel et eques ejus. Ambrosius tamen lib. de Nabuthe, cap. 15, sic extulit: Pater agitator Israel, et eques ejus, hoc est, qui populum Domini bono ductu regebas. Agitatores enim dicebantur aurigae qui in ludis circensibus cursus regebant, et quadrigas agitabant. Leg. ult. cod. de Maleficis: Si quisquam ex agitatoribus, id est aurigis, contra 941 hoc editum venire tentaverit. Glossarium: Agitator, ἡνίοχος, ἐλάτης. Cicero IV Academ.: Agitator callidus equos sustinebo. Plinius lib. XXXIV, cap. 5: Cujus quadrigam cum agitatore operuit musca. In nomocanone, tit. 13 de Laicis, cap. 21: Οὐκ ἔστι δὲ παιγνικὴ τέχνη ἢ ἀτιμοποιὸς ἡ τῶν ἀθλητῶν, καὶ τῶν ἡνιόχων. Non est autem ars ludicra ars athletica, nec irrogat infamiam, nec ars agitatorum. Interpres hoc ultimum omisit. Concil. Arelatense I, can. 4: De agitatoribus qui fideles sunt, placuit eos, quamdiu agitant, a communione separari. DUC.
 
 
-[0920B] {#pl.61.0920b}
+[920B] {#pl.61.920b}
 Not. 284. Partis senectam panibus. --Conjiciebat legendum Partim doctissimus Cauchius: sed minori mutatione correxerim lubens, Patris senectam panibus; sic enim dixit paulo ante, Patris altor et fratrum foret. Exemplum aquilae, quod subjicit, rem confirmat. Idem enim de aquilis, quod de ciconiis alii scriptores tradunt, refert Gesnerus ex Johanne Tzetze in Chiliadibus: Pulli aquilarum, inquit, et ciconiarum adulti parentes suos alunt, et volatum ipsorum promovent. Johan. Tzetzes in Chiliad. Hoc ipsum ex Athenaeo narrat Aldrovandus lib. I Ornithologiae: sed deceptus est ab antiquiori interprete, qui perperam locum illum expressit lib. XIII, c. 10: Ubi senecta mox gravis compresserit, Juvenes volantes quaeritant actae fame. Graece enim est: Ὅταν δὲ γηράσκωσιν, ἤδη δὴ τότε Ἐπὶ τοὺς νεὼς ἵζουσι πεινῶντες κακῶς. Rectius interpres recentior Dalechampius: Delubrorum fastigiis insident esurientes miserae. De ciconiis adi Plinium l. X, cap. 23, et Aelianum libro III, cap. 24. DUC.
 
 
-[0920C] {#pl.61.0920c}
+[920C] {#pl.61.920c}
 Not. 285. Coelitis. --Recte conjecit legendum Cauchius coelitis pro coelestis: similem enim amat locutionem usurpare Paulinus, ut pro coelesti regno, coelite regno dicat. In hoc ipso poemate paulo ante: Ut corde puro coelitis prudentiae Potum pudicus hauriat. Et infra Natali. 9: Qui colitis sacros paradisi coelitis hortos. Item: Namque et apostolici cineres sub coelite mensa. Tale illud Ovidii I Fastor.: Coelitibus regnis a Jove pulsus eras. Coelestes vice versa pro coelitibus dixit Q. Catulus apud Ciceronem, I de Natura deorum, Pace mihi liceat coelestes dicere vestra DUC.
 
 
-[0920D] {#pl.61.0920d}
+[920D] {#pl.61.920d}
 Not. 286. Explicant instar crucis. --Quod hic ait Paulinus, alites instar Crucis explicare suspensa pennis corpora, expressit etiam autor Commentar. in Marcum apud Hieronymum, cap. 11: Aves quando volant ad aethera, formam crucis assumunt. Minutius Felix in Octavio: Signum crucis visimus in navi, cum velis tumentibus vehitur. Idem de Cruce Tertullianus Apologet. cap. 16, Justinus in Dialogo cum Tryphone. DUC.
 Not. 287. Sic iste pullus. --Proverbior. V, 18: Cerva carissima, et gratissimus hinnulus. Graecus textus, quem exprimit Paulinus, sic habet: Ἔλαφος φιλίας. καὶ πῶλος σῶν χαρίτων, ὁμιλείτω σοι. Cerva amicitiae, et pullus gratiarum tuarum conversetur tecum. Ambrosius III Officior., cap. 1, et Hieronymus Homil. 3 in Cantic. apud Origenem: Cervus amicitiae, et pullus gratiarum confabuletur tecum. Illud σῶν omittitur, ut hoc loco, in editione Romana. Vatablus: Cerva amorum, et caprea gratiae, hoc est, uxor, quae est velut cerva gratissima. Ambrosius rursus lib. I de Jacob et Vita beata, c. 7: Praestantissimo autem inhaereat, sicut scriptum est: Cervus amicitiae, et pullus equi gratiarum conversetur tecum. Glossarium: Πῶλος equuleus, pullus. At dictio quidem Graeca πῶλος, asini, equi, vel elephantis pullum significat, et aliorum quadrupedum; sed si Hebraeae linguae sequamur proprietatem, et istius loci sententiam, pullus caprae designari videtur, non equi. Dictio quoque Latina pullus, quamvis et de aquilis et aliis avibus usurpetur, hoc tamen in Proverbiorum loco de pullis avium non potest intelligi, cum Graeca vox πῶλος, quam exprimit Latinus interpres, avibus non conveniat, ut Latina quadrupedibus et avibus. DUC.
 
 ### IN POEMA XXV.
 
 
-[0921A] {#pl.61.0921a}
+[921A] {#pl.61.921a}
 IN POEMA XXV.
 942 Not. 288. Juliani. --Hic ille est Julianus Memoris filius, cujus tunc diaconi meminit Augustinus epistola 131 ad Memorium patrem ejus, ex qua apparet eum Augustino fuisse carissimum. Hic post episcopus Campanus (id est in Campania) ut habent meliores libri, non Capuanus (ut in vulgato Gennadio [In pervetusto ms. codice Germ. 1000 annor., nec Campanus, nec Capuanus episcopus dicitur] de Scriptor. ecclesiast., cap. 45, habetur) fuit: qui etiam Pelagiano errore fuit infectus, et acer Augustini demum impugnator, cui variis libris respondit Augustinus. In Campania vixisse testatur etiam Prosper carmine in obtrectatorem Augustini: Aut hunc fruge sua aequorei pavere Britanni, Aut huic Campano gramine corda tument. Vulgatus Prosper in Chronico, Theodosio XVIII, et Festo coss. eum Atellanensem facit. Est autem Atella Campanorum in Italia oppidum. Vetustissimi tamen libri mss. ibi habent Eclanensis seu Heclanensis. Notus Eclanensis ager libro de Limitibus in Calabria sive Apulia. Beda in Cantica vocat eum Celanensem episcopum in Campania. Apud Virgilium VII Aeneid. Celena vel Celenna est locus Campaniae, Junoni sacer, teste Servio. Scripsit varia opuscula, de quibus Beda in Cantica, et Gennadius supra. ROSVEYDUS.
 
 
-[0921C] {#pl.61.0921c}
+[921C] {#pl.61.921c}
 Not. 289. Iae. --Proprium feminae nomen Iae. Arnobius lib. V de Ia Atis sponsa: Virgo sponsa quae fuerat; quam Valerius pontifex Iam nomine fuisse conscribit, exanimati pectus lanis mollioribus velat, dat lacrymas cum Agdesti, interficitque seipsam: purpurantes in violas cruor vertitur interemtae. Martyrologium Romanum 4 Augusti: In Perside sanctorum martyrum Iae et sociarum, quae cum novem millibus Christianis captivis sub Sapore diversis poenis afflictae martyrium subierunt. Hujus nomine templum vetustate pene collapsum restituit Justinianus. Procop. lib. I Aedif. Justiniani. Remansit hoc nomen apud nostrates, Ida, Iye, Iyken. Fridericus Lindebrochius varie doctus ad Adelphos Terentii pro Iam citat Titiam, nescio an ex ms. Schottus noster Aetiam divinabat. ROSVEYDUS.
 
 
-[0921D] {#pl.61.0921d}
+[921D] {#pl.61.921d}
 Not. 290. Pastis cumulatum crinibus. -- Sic editio Schot. ex ms. codice. Ed. ROSV., passis; mendose. Non accumulant caput passi, hoc est soluti et passim dati, crines. Scribendum autem pastis ex Virgilio, ut annotavit Ducaeus ad illud 13 (nunc XXI, v. 536) : Sanctumque Christo Nazaraeus verticem Pastis adornet crinibus. Ubi pariter inoleverat passis. Ambrosius de Jejunio, cap. 7: Ita ut eorum nullus capillus capitis exureretur, quia illam quoque comam paverant. Et in Hegesippo lib. IV: Fluxu corporis sexum dissolvere, pascere comam, vultum dealbare. Prudentius Peristeph. 1: Jugibus longum catenis an capillum paverint. J. F. GRONOVIUS, in Observat. ecclesiast. scriptor, c. 10.
 Vide Not. 277.
 Not. 291. Memor. --Nunc Memor, nunc Memorius, dicitur. Ad Memorium episcopum exstat epistola 131 Augustini, ubi et Juliani meminit. Ejusdem etiam mentionem facit lib. I contra Julianum, cap. 4: Ego certe beatae memoriae Memoris patris tui non immemor, qui mecum non parvam inierat amicitiam colloquio litterarum, teque ipsum mihi carissimum fecerat. ROSVEYDUS.
 
 
-[0922A] {#pl.61.0922a}
+[922A] {#pl.61.922a}
 Not. 292. Aemilius. --Meminit hisce temporibus Aemilii episcopi Palladius in Dialogo, agens de legatione ex Romano concilio Constantinopolim: Acceptis sancti viri Aemilius et Gaudentius episcopi, una cum Valentiniano Bonifacioque presbyteris, imperatoris Honorii, et Papae Innocentii, et Italiae episcoporum Chromatii Aquileiensis, et Venerii Mediolanensis, ac reliquorum episcoporum epistolis, una et commonitorio concilii totius Occidentis, conditionibus publicis Constantinopolim concessere. Metaphrastes Aemilium hunc vocat Beneventanum episcopum. Vide Baronium tomo V, anno Christi 405. ROSVEYDUS.
 
 ### IN POEMA XXVI.
@@ -1529,14 +1528,14 @@ IN POEMA XXVI.
 943 Not 293. Roscidus. --Roscidum spiritum hic appellat, quod Danielis III, 50, dicitur πνεῦμα δρόσου διασυρίζον, ventus roris susurrans, a Gregoris Nazianzeno δροσερὸν νέφος in Poemate 1.
 
 
-[0922B] {#pl.61.0922b}
+[922B] {#pl.61.922b}
 Ἐν φλογὶ δ Ἀσσυρίη δροσερὸν νέφος ἀμφεκάλυψε Θαρσαλέους τρεῖς παῖδας, ἐπεὶ χέρας ἐξεπέτασσαν.
 Roscidaque egregios juvenis nubecula texit Assyria in flamina tendentes brachia sursum. In Paraphrasi psalmi CXXXVI clarum insedisse etiam ultimae Coloniensi editioni mendum foedissimum: Illic Assyriae mediis in moenibus urbes. pro urbis: ipsam enim Babylonem Assyriam urbem vocat. DUC.
 Not. 294. In quibus iste feras. --Potuit hic quoque Gregorium imitatus videri, cujus haec germana sunt, in poemate Περὶ τῶν καθ ἑαυτὸν, ubi suas ita comparat calamitates cum veterum illorum Danielis et Jonae periculis, ac deinde subjicit:
 Καὶ γὰρ δὴ θῆρές τε καὶ ἄγριον οἶδμα θαλάσσης Καὶ δῆρις στονόεσσα, καὶ αἰθομένου πυρὸς ὁρμὴ, Πάντα κακοὶ τελέθουσι βίου δηλήμονες ἄνδρες.
 
 
-[0922C] {#pl.61.0922c}
+[922C] {#pl.61.922c}
 Namque et fluctus atrox, et lamentabile bellum, Crudelesque ferae, furibundus et impetus ignis, Sunt scelerati hominis vitae certissima pestis. DUC
 
 ### IN POEMA XXVII
@@ -1544,157 +1543,157 @@ IN POEMA XXVII
 Not. 295. Sic aeque divina. --Baronius tomo I, anno Christi 58, num. 42, postquam egisset de tribus festis Christi, Nativitatis, Epiphaniorum, et Ascensionis, quae creduntur ab apostolis instituta, quod ejus institutionis nulla reperiatur memoria, sicut aliorum festorum, citat Paulini carmina, quibus videtur insinuare haec divinitus instituta; quod in hunc sensum accipiendum docet Baronius: Deus qui in decalogo legem praescriptam dedit, qua festos dies juberet coli, eosque illos esse postea declaravit, quibus maxima quaedam ipse contulisset in Hebraeum populum beneficia; quae ne memoria exciderent, mille aliis monumentis in mentibus voluit esse fixa: cum vero postea longe majora per Filium suum in hunc mundum missum, universo humano generi elargitus est dona, et immensa addidit beneficia; cur non videretur ab eo pariter esse statutum, ut eorum memoria aeque solemniter celebritate anniversaria coleretur? Neminem enim haec adeo perspicua negaturum putamus, nisi qui omnis prorsus a Deo inditae homini rationis est expers: cum praesertim, ut pluribus dictum est, illa priora, horum quae postea contigerunt, typum gererent; sicque ea etiam ratione, illa fore legitima sempiterna, praedicta essent; quod licet typice aliquando et ad tempus illa, postea vero secundum veritatem forent ab omnibus perpetuo celebranda. ROSVEYDUS.
 
 
-[0922D] {#pl.61.0922d}
+[922D] {#pl.61.922d}
 Not. 296. Grande sacramentum. -- Sacramentum dupliciter dicitur (inquit Hugo a S. Victore lib. II Speculi eccl., c. 12) ; aliquando enim sacramentum dicitur sacrae rei signum, velut in baptismo exterior ablutio, quae interiorem significat emundationem. Aliquando dicitur sacramentum, quasi sacrum secretum, vel sacramentum Incarnationis, et hujusmodi. Postremo sensu collation. I Carthagin., c. 5: Incarnationis dominicae sacramentum. Concilium Carthaginense an. 595: Intimamus resurrectionis dominicae sacramentum VII iduum Aprilium adfuturum fore. Sic crucis, resurrectionis et ascensionis sacramenta dixit S. Hieronymus epist. 48 ad Sabinianum diaconum: Sacramentum symboli, sacramentum resurrectionis ex mortuis. Ruffinus lib. I in eumdem Hieronymum, et in praefatione ad Origenem Περὶ ἀρχῶν: Sacramentum natalis Domini. S. Gregorius M. in Sacramentario, p. 6. Vide S. Augustinum epist. 118 ad Januarium. CANGIUS, in Glossar. Lat., tom. III, pag. 659 et 663.
 
 
-[0923A] {#pl.61.0923a}
+[923A] {#pl.61.923a}
 Not. 297. Verba suis aliena loquens. --Insinuat unum eumdemque loquentem uno idiomate, a diversis intellectum, atque si singulorum idiomate loqueretur; de qua re varia Patrum sententia. Vide Baronium tomo I, anno Christi 34, num. 242. ROSVEYDUS.
 
 
-[0923B] {#pl.61.0923b}
+[923B] {#pl.61.923b}
 944 Not. 298. Sic Deus omnisonae modulator et arbiter unus harmoniae. --Ita Augustinus quoque, epist. 28, in hujus mundi gubernatione quasi perpetuum Dei canticum agnoscit: Si homo carminis artifex novit quas quibus moras vocibus tribuat, ut illud quod canitur, decedentibus ac succedentibus sonis pulcherrime currat ac transeat: quanto magis Deus nulla in naturis nascentibus et occidentibus temporum spatia, quae tamquam syllabae ac verba ad particulas hujus seculi pertinent, in hoc labentium rerum quasi mirabili cantico, vel brevius vel productius quam modulatio praecognita et praefinita deposcit, praeterire permittit. ROSVEYDUS.
 Not. 299. Adorat. --Id est honorat. Sic infra: Et magni solium breve confessoris adorat. Vide Dungalum, pag. 884, ubi ex Genesi, Josue et Psalmis ostendit adorari in sacris Litteris saepe accipi pro honorari. Unde Hieronymus in illud, Adorate scabellum pedum ejus, tractat: Adorare in Scripturis dupliciter dicitur: dicitur enim adoratio quasi in Deum, et dicitur adorare quasi honorare. ROSVEYDUS.
 
 
-[0923C] {#pl.61.0923c}
+[923C] {#pl.61.923c}
 Not. 300. Unctus adest Domini. --Hic quoque proclive fuit, emendare, Unctus adest Domini, hoc est christus Domini, quemadmodum et docte corrigit Cauchius, cum subjicit, christus comitatus amicis, episcopus nimirum Daciae Nicetes aliis sacerdotibus comitatus. Χριστός enim Graecis, unctus Latinis. Tertullianus adversus Praxeam, cap. 28: Si tamen nomen est Christus, et non appellatio potius; unctus enim significatur; et de Baptismo, cap. 7: Aaron a Moyse unctus est, unde christus dicitur a chrismate. Hieronymus in cap. XII Oseae: Oleo unctionis ungebantur prophetae, sacerdotes, ac reges. DUC.
 Not. 301. O mihi fulminea Cherubim. --Isaiae VI, V. 6, habetur seraphim. Quare videtur μνημονικὸν ἁμάρτημα. ROSVEYDUS.
 Not. 302. Conceptosque Deo notat intus Ecclesia fetus. --Intelligit sacramentum confirmationis, cum exterius frons signatur, et intus anima notatur. Quod cape de charactere confirmationis; jam enim praecesserat de baptismate, cum ait: Sic animas steriles in nomine gratia trino Innovat. Sic et Prudentius Hymno ante somnum: Cultor Dei, memento Te fontis et lavacri Rorem subisse sanctum, Te chrismate innotatum. Theodoretus in cap. I Cant.: Qui initiantur baptismo, post satanae abnegationem et confessionem fidei, veluti signo ac nota regia, spiritualis unguenti chrismate inuncti, sub ea visibili unguenti specie, invisibilem sanctissimi Spiritus gratiam percipiunt. ROSVEYDUS.
 
 
-[0923D] {#pl.61.0923d}
+[923D] {#pl.61.923d}
 Not. 303. Hinc sterilis peperit septem. --Desumtum ex I Reg. II, v. 5, ubi Vulgatus plurimos habet, Hebraei et LXX, septem. ROSVEYDUS.
 Not. 304. Fulgentis solii pro limine. -- Solium, limen: maxime limen confessionis, ad quod subsistebant qui pietatis ergo sanctorum sepulcra visitabant, quod σολέα Graecis nuperis: nam ipsa sacraria solis presbyteris patebant. Sidonius lib. IV, epist. 18: Sic et dilecti solium Felicis honorans. CANGIUS, Glossar. Lat. tom. III, pag. 895. Vide not. 319.
 
 
-[0924A] {#pl.61.0924a}
+[924A] {#pl.61.924a}
 Not. 305. Ecce vides quantus splendor. --Luminarium et cereorum usus in Ecclesia sat antiquus est. Lampades quoque ac lychnuchi orbiculares, et in modum coronae effecti circuli complures a laquearibus pendebant, gradatimque sibiipsis impositi, ita ut infimus major esset medio, et medius supremo, singulique lampadibus vitreis adornati, cujusmodi eleganter describuntur a Paulino Natal. 7. CANGIUS, in Constantinop. Christ., pag. 39.
 Not. 306. Camera crispante lacunar. --Sidonius lib. II, epist. 10 de Ecclesia Lugduni aedificata a Patiente episcopo: Intus lux micat, atque bracteatum Sol sic sollicitatur ad lacunar, Fulvo ut concolor erret in metallo: Distinctum vario nitore marmor Percurrit cameram, solum, fenestras, Ac sub versicoloribus figuris Vernans herbida crusta sapphiratos Flectit per prasinum vitrum lapillos. Hinc est porticus. ROSVEYDUS.
 
 
-[0924B] {#pl.61.0924b}
+[924B] {#pl.61.924b}
 Not. 307. Metallo. --Id est columnis marmoreis Metallum dicitur quaevis materia quae effoditur ex terrae visceribus. Sic lapis altaris metallum dicitur. Pontificale ms. Bertinianum in ordine consecrandi templa, ubi 945 de tabula seu lapide altaris haec Oratio est: Supplices tibi Domine Deus Pater preces effundimus, ut metalli hujus expolitam materiam, supernis sacrificiis imbuendam, ipse tuae dotare sanctificationis ubertate digneris, qui quondam scripsisti lapideis legem in tabulis. Alia: Deus omnipotens, universarum rerum rationalis artifex, qui creaturas formans lapideum metallum ad obsequium tui sacrificii condidisti, ut legis libationi pararetur altare: annue dignanter, ut quidquid hic oblatum consecratumque fuerit nomini tuo, assurgat religioni, proficiat spei, innitatur fidei, sit honori. Sic metallum miniarum. Plinio lib. XXXIII, cap. 7. Idem lib. XXXVII, cap. 7 de Sarda gemma: Primum Sardibus reperta; sed laudatissima circa Babyloniam, cum lapicidinae quaedam aperirentur, haerens in saxi corde. Hocque modo metallum apud Persas defecisse traditur. Sic Silio lib. VIII, nivea metalla de marmore: Tunc quos a niveis exegit Luna metallis, quod Straboni lib. V est μέταλλα δὲ λίθου λευκοῦ. Fortunatus lib. III, carmine 25, de turre eucharistica Fe licis: Cedant chrysoli his Salomonia templa metallis. Anastasius Bibliothecarius in Silvestro: Obtulit scyphum singularem ex metallo corallo. Ibidem, metallum Porphyreticum. ROSVEYDUS.
 
 
-[0924D] {#pl.61.0924d}
+[924D] {#pl.61.924d}
 Not. 308. Didymus cognomine. --Cognomen proprie dicitur praenomini vel proprio nomini additum nomen familiae vel gentis: at hic nomen solum significat, quasi diceret duplex nomen habuisse Apostolum, cum tamen, quantum ex Scriptura quidem constat, Hebraice diceretur Thomas, quae vox apud Graecos vertitur Δίδυμος utraque autem geminum sonat, ut Genes. XXV, 24: Καὶ τῆδε ἦν δίδυμα ἐν τῆ κοιλία, Et huic erant gemini in utero ejus et Genes. XXXVIII, 27. Theophylactus in cap. XX Johannis, V. 24, interpretationem esse nominis Thomas docet cum dicitur, Ε ἶπεν οὖν Θωμᾶς ὁ λεγόμενος Δίδυμος. Dixit ergo Thomas, qui dicitur Didymus. Ut enim Cephas interpretamur Petrum, sic et Thomas dicitur, hoc est, si interpreteris, sonat Didymus. Leontius observat evangelistam nullius nomen apostoli interpretatum esse nisi Thomae, Euthymius appellatum eum fuisse Thomam, quod cum fratre altero natus esset. Id tamen necesse non esse recte admonet Maldonatus noster, cum potuerit esse usitatum in ejus familia, ut cognomen Gemini in gentibus Romanis Rubellia et Fusia; quo pacto etiam Spurii et Fusci apud eosdem Romanos dicebantur, licet nec colore fusci, neque natalibus spurii essent. Ita demum Johan. V, 2: Piscina quae cognominatur Bethesda. Κολυμβήθρα ἡ ἐπιλεγομένη βηθεσδά; hoc est, quae vocatur Bethesda; et Roman. XI, 17: Σὺ Ἰουδαῖος ἐπονομάζη.. Tu Judaeus cognominaris. Vertit interpres Vulgatae, Judaeus appellaris. DUC.
 
 
-[0925A] {#pl.61.0925a}
+[925A] {#pl.61.925a}
 Not. 309. Chalcidicis. -- Chalcidicum, hic est Chalcedonium, ne quid erres. Chalcedone enim in Bithynia passa Euphemia, non Chalcide in Eubaea. Testatur quidem Stephanus a Chalcide apud Graecos formari Chalcidium, uti a Chalcedone Chalcedonium; Paulinus tamen a Chalcide fluvio, qui Chalcedoni nomen fecit, teste eodem Stephano, formavit Chalcidicum. Ita et Sidonius, carmine 2 in Panegyrico Anthemii, agens de Byzantio, cui Eurus a proxima Chalcedone spirat: Proxima Chalcidici sensim tuba temperat Euri. Ita et alii Latini scriptores, uti Hieronymus interpres Eusebii in Chronico, et Cassiodorus in Fastis Apollonium Stoicum vocat Chalcidicum, quem Capitolinus in Marco et Eutropius lib. VIII vocant Chalcedonium.
 
 
-[0925B] {#pl.61.0925b}
+[925B] {#pl.61.925b}
 Sirmondus noster ad Sidonii Panegyricum monet scribendum Calchidicum, non Chalcidicum; idque firmari vult ex vetustissimis exemplaribus synodi oecumenicae, in quibus non Chalcedonensis, sed Chalchedonensis nuncupatur; item ex veteribus nummis, qui numquam aliter repraesentent. Sed receptam hactenus scriptionem tuentur omnes scriptores antiqui, et diserte Stephanus in Καρχηδών. Nec movere multum debent vetusta exemplaria, cum certo constat, pleraque nomina, quae h adjunctum habent, diversimode scribi, et h saepe transponi. Sic invenias etiam in vetustissimis exemplaribus Chartago pro Carthago, item Phyton pro Python, sic et Cherintus pro Cerinthus, itidem cheruci pro ceruchi. A nummis quoque nullum certum argumentum hic sumi potest, cum et in iis variatum sit. In Thesauro rei antiquariae Huberti Goltzii, in nummo Sabinae Tranquillianae habes ΧΑΛΚΗ ΔΩΝΙΩΝ; in alio nummo, ΧΑΛΚΕ ΔΩΝΩΝ; in nummo Anniae Faustinae, ΚΑΛΚΗ ΔΩΝΩΝ. In Graecia ejusdem Goltzii exstat in duobus numismatibus, ΧΑΛΚΗ ΔΟΝΩΝ; ROSVEYDUS.
 
 
-[0925C] {#pl.61.0925c}
+[925C] {#pl.61.925c}
 Not. 310. Corpora transfixos trabalibus inclita clavis. -- 946 Trabale, lignum quod transit per rotas. Ita clavo trabali figere, dixit Cicero 5 in Verrem. Vita SS. Ferreoli et Ferrutii: Capitibus beatorum martyrum trabales clavi . . . . malleis ferreis affixi. CANGIUS, in Glossar. Lat., tom. III, pag. 1158.
 Not. 311. Mare. -- Mare sanctae mensae, nihil aliud est, quam aquarum receptaculi, seu cavus mensae recessus ad instar Θαλάσσης, quod circa altaria ad abluendas victimas apud Judaeos exstrui solebat, ut est lib. III Reg. cap. XVIII, et lib. II Paralip. cap. IV, v. 6. CANGIUS, in Constantinop. Christ. lib. III.
 
 
-[0925D] {#pl.61.0925d}
+[925D] {#pl.61.925d}
 Not. 312. Liminibus. --Hac voce utuntur passim scriptores dum de aedibus sacris loquuntur, aut de iis quae ad ipsas sacras aedes voti causa proficiscuntur. Paulinus infra, Cede sacratis Liminibus serpens. Hinc familiaris loquendi formula, ad limina sanctorum proficisci, aut ea visitare, cum de iis qui ad eorum sepulcra seu memorias peregrinationes instituunt, verba faciunt scriptores. Nam cum sanctorum reliquiae ac corpora intra absidas, vel bemata, in confessionibus, id est, sub ipsis altaribus recondita essent, bemaque ingredi solis liceret presbyteris, unde presbyterium Latini appellarunt; fideles in liminibus, seu in soleis bematis, consistebant, ibique preces suas ac vota exsolvebant. Nicolaus PP. I epist. 8: Tanta hominum millia protectioni atque intercessioni beatorum apostolorum principis Petri ex omnibus finibus terrae properantium, sese quotidie conterunt, et usque in finem vitae suae apud ejus limina semet mansura proponunt, etc. Ita passim apud Victorem III lib. III Dialog., Leonem Ostiensem lib. III, c. 49, et alios: quibus in locis vox limina pro ipsa aede sacra sumitur, id est, pars pro toto. Quamquam non desunt qui limina pro ipsa prima aedis porticu, atque adeo ipsis foribus, intelligi debere contendunt, in quibus subsistebant peregrinantes, cum eo prosequerentur cultu ipsos martyres, ut et ipsam aedem sacram subire vererentur, et se indignos censerent. Paulinus Natal. 6, v. 442 et 444. Mediis in liminibus stans Vota refert. Sed et interdum ipsos postes osculabantur: unde apud Chrysostomum homil. in epist. ad Corinth, πρὸθυρα τοῦ ναοῦ φιλεῖν; Aratorem lib. II Histor. sacr.; et Paulinum Nat. 6, oscula figere postibus; Prudentium hymn. 2 et 11, apostolorum et martyrum exosculari limina; denique apud Gregorium Turon. lib. IV de Mirac. S. Martini, cap 14, limina S. Martini osculari. Paulinus loco laudato: Sternitur ante fores Fusus humi. CANGIUS, in Constantinop. Christ., lib. III, pag. 64 et 65.
 
 
-[0926B] {#pl.61.0926b}
+[926B] {#pl.61.926b}
 Not. 313. Mensa Petri recipit, quod Petri dogma refutat? --Ita conjiciebat legendum Cauchius. Ante erat Mensque Petri. Intelligit per mensam altare, ut et sequenti versu: Unus ubique calix Domini, et cibus unus, et una Mensa, domusque Dei. Dionysius Areopagita Hierarch. eccl. cap. 2: Τὴν ἱερὰν ἀσπασάμενος τράπεζαν, Post deosculationem sacrae mensae, id est altaris. Solebant enim olim altaria martyrum corporibus imponi vel apponi. Prudentius hymno 11 Περὶ στεφάνων,, de sepulcro et altari S. Hippolyti: Talibus Hippolyti corpus mandatur opertis, Propter ubi apposita est arca dicata Deo. Illa sacramenti donatrix mensa, eademque Custos fida sui martyris apposita. Hieronymus adversus Vigilantium cap. 3: Male facit ergo Romanus episcopus, qui super mortuorum hominum Petri et Pauli, secundum nos ossa veneranda, secundum te vilem pulvisculum, offert Domino sacrificia, et tumulos eorum Christi arbitratur altaria? Quamquam Mensque Petri retineri poterat, ut intelligat mentem seu animam Petri non recipere seu admittere has comessationes, quas doctrina sua damnavit. ROSVEYDUS.
 
 
-[0926C] {#pl.61.0926c}
+[926C] {#pl.61.926c}
 De eodem abusu Augustinus presbyter Alypio Thagastensi episcopo scripsit anno 395 epistolam, quae in nova S. Augustini editione primum prodiit n. 29, narrans quibus adhortationibus demum obtinuerit ut Hipponenses catholici abhorrerent a luxuriosis conviviis, quae in sanctorum natalitiis apud Africanas Ecclesias celebrare mos erat. Exstat Hipponensis concilii anno 393 celebrati canon concilio III Carthaginensi insertus, Ut nulli episcopi vel clerici in ecclesia conviventur . . . . . Populi etiam ab hujusmodi conviviis, quantum fieri potest, prohibeantur: qui canon, procurante haud dubie Augustino tunc presbytero, editus fuit. Quippe Aurelium Carthaginensem paulo ante contestatus erat in epistola 22 ut viis omnibus occurreret huic malo per totam Africam dudum 947 grassanti; idque ipsi nisi concilii autoritate tolli non posse insinuarat. PP. Benedictini in epist. 29 S. Augustini.
 
 
-[0926D] {#pl.61.0926d}
+[926D] {#pl.61.926d}
 Unde autem haec in Ecclesia exorta fuerint, ibidem exponit Augustinus n. 9: Scilicet post persecutiones tam multas tamque vehementes, cum, facta pace, turbae gentilium in Christianum nomen venire cupientes hoc impedirentur, quod dies festos cum idolis suis solerent in abundantia epularum et ebrietate consumere, nec facile ab his perniciosissimis et tam vetustissimis voluptatibus se possent abstinere, visum fuisse majoribus nostris, ut huic infirmitatis parti interim parceretur; diesque festos post eos quos relinquebant, alios in honorem sanctorum martyrum vel non simili sacrilegio, quamvis simili luxu, celebrarent: jam Christi nomine conligatis, et tantae autoritatis jugo subditis salutaria sobrietatis praecepta traderentur, quibus jam propter praecipientis honorem ac timorem resistere non valerent; quocirca jam tempus esse, ut qui non se audent negare Christianos, secundum Christi voluntatem vivere incipiant, ut ea quae ut essent Christiani concessa sunt, cum Christiani sunt, respuantur.
 
 
-[0927A] {#pl.61.0927a}
+[927A] {#pl.61.927a}
 Hanc ipsam ob causam Gregorius Thaumaturgus, teste vitae ipsius scriptore Gregorio Nysseno, institutis in honorem sanctorum martyrum diebus festis, indulsit ut sese in iis fideles exhilararant. Eodem consilio adductus est Gregorius I. PP. ut haec in lib. IX Regist., epist. 71, Mellito abbati Brittaniam pergenti commendaret: Et quia boves solent in sacrificio daemonum multos occidere, debet eis etiam hac de re solennitas immutari, ut die dedicationis, vel natalitiis sanctorum martyrum . . . religiosis conviviis solennitatem celebrent . . . ut dum eis aliqua exterius gaudia reservantur, ad interiora gaudia consentire facilius valeant. Sed Augustinus S. Ambrosium laudat in lib. VI Confessionum, c. 2, quod Mediolani cibos ad sanctorum memorias afferri vetuerit, ut ne ulla occasio se ingurgitandi daretur ebriosis, et quia illa quasi parentalia superstitioni gentilium essent simillima. RR. PP. Benedictini.
 
 
-[0927B] {#pl.61.0927b}
+[927B] {#pl.61.927b}
 Vide Ambrosium de Elia et Jejunio, c. 17, et Augustinum serm. de Diversis 5 et 101.
 Not. 314. Aquae caecator Amalec. --Attingit historiam, quae narratur Genes. XXVI, 14: Invidentes Palaestini, omnes puteos, quos foderant servi patris illius Abraham illo tempore, obstruxerunt, implentes humo. LXX dixerunt ἐνέφραξαν φρέατα. Excaecandi verbo usus est Paulinus, ut apud Graecos dicitur τυφλὴ πίδαξ, fons non apparens; τυφλούμεναι πηγαί, quae fiuntτυφλαὶ, et obscurantur, seu inarescunt, vel alios sub terra meatus quaerunt. Ovidius IV de Pont., eleg. 2: Scilicet ut limus venas excaecat in undis. Sed ejusmodi passum esse injuriam Isaac, dicit Scriptura, cum diversaretur apud Abimelech regem Palaestinorum in Geraris, non ab Amalecitis vexatum, qui procul a Philisthaeorum finibus habitabant. Nam ut autor est Josephus lib. III Antiq., cap. 2: Οἱ τὴν Γοβολίτην καὶ τὴν Πέτραν κατοικοῦντες καλοῦνται Ἀμαληκῖται. Qui Gobolitidem regionem et urbem Petram incolunt, vocantur Amalecitae. Itaque Arabiae Petraeae sive Idumaeae inferioris incolae erant Amalecitae. Unde Hieron. in Tradit. Hebraic. II Reg.: Amalecites et Idumaeus unum est. DUC.
 
 ### IN POEMA XXVIII.
 
 
-[0927C] {#pl.61.0927c}
+[927C] {#pl.61.927c}
 IN POEMA XXVIII.
 Not. 315. Istic porticibus late circumdata longis. --Harum porticuum intercolumnia ut plurimum cancellis ac pluteis munita erant, quibus incumbere licebat, et in atrium prospicere. Paulinus Sed circumjectis in porticibus spatiari. Romani vero ejusmodi atria paradisos vocabant, Galli parvis. Ita passim scriptores vocem hanc usurpant a Graeco παράδεισος desumtam, estque locus septus porticibus in quibus deambulationes fiunt. CANGIUS, in Constantinop. Christ., pag. 20.
 
 
-[0927D] {#pl.61.0927d}
+[927D] {#pl.61.927d}
 Not. 316. Impluvio. --Ita reposuerat Cauchius in margine sui libri, nescio an ex conjectura, an ex libro impresso. Ante erat in clivo, quod malim retinere, donec quid certius constet fide mss. ROSVEYDUS.
 Vide not. 167.
 Not. 317. Trinaque cancellis currentibus ostia pandat. --A nao in bema aditus patebat per tres portas quae in cancellis aperiebantur, mediam ingentem vel majorem, alias minoris magnitudinis ad utrumque latus. Ejusmodi bematis portas ἁγίας θύρας scriptores Graeci passim 948 vocant. CANGIUS, in Constantinop. Christ., lib. III, 3, pag. 63.
 Not. 318. Agmina concharum. -- Concha, vas equis capiendis aptum. Eucherius in librum Regum: Lutres, conchae, vel canthari aquarii. Martyrium quatuor coronatorum: Caeperunt in nomine Christi cavare conchas, et pegas, et lectos, cum sigillis et cantharis, cum magna tenuitate artis. Anastasius in Leone III, de Patriarchio Lateranensi: In quo loco et accubita collocavit, et in medio concham porphyreticam aquam fundentem, ubi per accubita intelligo cancellos et repagula circumquaque structa, quibus incumbebant uti hic Paulinus: Sed circumjectis in porticibus spatiari. Copia larga subest, interpositisque columnas Cancellis fessos incumbere, et inde fluentes Aspectare jocos. ROSVEYDUS. Vide not. 320.
 
 
-[0928A] {#pl.61.0928a}
+[928A] {#pl.61.928a}
 Not. 319. Vicit brevis astula flammam. --Saepius haec vox Paulino usurpata. Epistola 11: Et in segmento pene atomo astulae brevis. Epistola 12: Brevis astula pignus. Scribunt plerique hastula, quasi diminutivum ab hasta esset: sed scribendum astula. Isidorus l. XVII Originum, c. 6: Astula a tollendo nuncupata, quasi abstula. Fomes est astula, quae ab arboribus excutitur recisione, aut astulae ambustae, aut ligno cavata, a fungis nomine accepto, quod ita capiat ignem. De quo Virgilius: Rapuitque in fomite flammam, quae fere desumta ex Servio Danielis ad I Aen. et cum eo comparanda. Idem lib. XIX Originum, cap. 19: Ascia ab astulis dicta, quas a ligno eximit. Hispani hodie astillas vocant quae Graeci κάρφη. Aliis autoribus dicitur assula, forte ab absiliendo, dum materia caeditur. Plinius. lib. XVI, cap. 11: Flos crudus resinae, cum multa assula tenui brevique avulsus, conciditur ad cribri minuta. Idem lib. XXIX, cap. 2: Alii succidam, assulis taedae subjectis, et subinde interstratis, oleo aspersam accendunt. Vitruvius lib. VII, cap. 6: Caementa marmorea sive assulae dicuntur, quae marmorarii ex operibus dejiciunt. Festus: Fomites sunt assulae, ex arboribus, dum coeduntur, excussae: quae pene exscribit Isidorus supra: unde apparet olim apud Festum astulae lectum pro assulae. Ab assula Plinio lib. XXII, cap. 22, assulose formatur: Calamus melior, qui minus fragilis, et qui assulose potius quam raphani modo frangitur. Plautus Captivis et Menaechmis assulatim; item Naevio. Vide Nonium. ROSVEYDUS.
 
 
-[0928C] {#pl.61.0928c}
+[928C] {#pl.61.928c}
 Not. 320. Insita cella procul, etc. --Quid fuerit concha inter eruditos omnino non constat. Concha bematis, seu partis illius templi in qua sacra peraguntur pars praecipua fuit. Ex ichnographis aliquot a Goaro exhibitis pag. 13, 26, 27, videre est in ea parte in qua stat, vel statuitur altare, recessus aliquot in modum hemicylindri superne (ut par est credere) in conchae speciem clausi. Concha autem plerisque in ecclesiis ita porro efficta erat, ut etsi unica superne appareret, trinos tamen recessus operiret, ac proinde triplicem concham efficeret, ut observat Silentiarius part. 1, versu 272, ubi satis ostendit inferne, seu sub conchae volutatione tres conchas contineri quae unica sphaerae quarta parte continentur ac conteguntur. Trinos istos recessus belle descripsit Paulinus Natal. 10: Est etiam . . . . . et epist. 32 ad Severum: Prospectus vero basilicae . . . receptat orantes. Triplicem igitur recessum habet concha sub eadem concameratione, majorem et medium, in quo erat sacra mensa, et sacerdotum sedes, seu synthronus: Duos praeterea alios minores, alterum ad dextram seu septentrionem, quem prothesin vocabant; alterum ad sinistram seu meridiem, diaconicum appellatum. Enimvero ab hac triplici concha trichoram apsidem apud Paulinum dictam vult Salmasius. CANGIUS, in Constantinop. Christ., lib. III, pag. 44.
 
 
-[0928D] {#pl.61.0928d}
+[928D] {#pl.61.928d}
 Vide not. 150 et 159.
 Not. 321. Stellato speciosa tholo.--Tholus est te studo orbiculata, in sphaerae modum compacta. Hanc vulgo θόλον vocant Graeci scriptores. Est autem θόλος apud Isidorum et Papiam, eminens rotunditas et fastigium templi. Ugutioni autem proprie tholus, est velut sculum breve, quod in medio tecti est, in quo trabes coeunt. A quibusdam etiam vocatur trullus. CANGIUS, in Constantinop. Christ., pag. 29.
 
 
-[0929A] {#pl.61.0929a}
+[929A] {#pl.61.929a}
 Not. 322. Tunc quoque cum dabitur, etc. --Egregie Paulinus materialem templi structuram incipit transferre ad spiritalis templi structuram et ornatum; quo illi praeiverat Panegyristes quidam oratione sua, quam habuit in dedicatione templi Tyri, a Paulino ejus urbis episcopo 949 non tam renovati, quam ampliore forma recens exstructi: ex qua intelligere est, monente Baronio, tomo III, anno Christi 314 ecclesiarum structuras haud perfunctorie absque spiritali intelligentia, sed summo religionis studio consuevisse a majoribus erigi; nempe ut quaelibet structurae pars quid mysticum praesignaret; usque adeo ut ipsi etiam throni atque subsellia, ipsaeque templi fenestrae, divinum aliquid repraesentarent, locis in eis pro cujusque dignitate dispositis, et egregie concinnatis. Sane qui templa haec duo comparaverit Nolanum et Tyrium, magnam inter utrumque similitudinem inveniet, et utrumque ad aemulationem Salomonii templi fuisse. ROSVEYDUS.
 
 
-[0929B] {#pl.61.0929b}
+[929B] {#pl.61.929b}
 Not. 323. Qui vorat Aethiopem. --Hic quoque nonnihil a Scripturae sententia discedit autor, cum dicat draconem Aethiopas devorare, cum apud Davidem psalmo LXXIII, 14, legamus contra, Tu confregisti capita draconis, dedisti eum escam populis Aethiopum; quo loco nonnulli ad litteram intelligunt ejecta fuisse cadavera Aegyptiorum in Aethiopicum littus Africae una cum principe ipsorum Pharaone. Pharao igitur est ille draco datus in escam Aethiopibus. At hic noster ait draconem vorare populos Aethiopum spiritualium, hoc est, eorum qui vitiorum aestibus exusti et inobscurati sunt. Utramque tamen sententiam involvit in suo commentario in cap. VIII Oseae Cyrillus Alexandr.: Οἱ γὰρ μελάντατον ἔχοντες ἔν γε δή σφισιν αὐτοῖς καὶ ἀφεγγῆ τὸν νοῦν, Αἰθίοπες εἰκότως καὶ νοοῖντ ἂν καὶ λέγοιντο πρός τε ἡμῶν αὐτῶν καὶ παρὰ Θεοῦ Οὗτοι τρέφουσι τὸν πολυκέφαλον δράκοντα, καὶ αὐτοὶ αὐτὸν σιτοῦνται πάλιν. Qui enim nigerrimam et lucis expertem in seipsis mentem habent, jure Aethiopes et intelligi et dici a nobis ipsis et a Deo possunt. Hi multicipitem draconem pascunt, ipsique vicissim ab eo pascuntur. DUC.
 
 ### IN POEMA XXX.
 
 
-[0929C] {#pl.61.0929c}
+[929C] {#pl.61.929c}
 IN POEMA XXX.
 Not. 324. Antiochia et Ostia Lucam. --Mirum a Paulino asseri Lucae reliquias servari Antiochiae et Ostiae, cum Martyrologium Romanum 9 Maii dicat ejus reliquias translatas ex Achaia Constantinopolim, quod et aliunde sequenti notatione docetur. et 18 Octobris in eodem Martyrologio ossa S. Lucae dicantur Constantinopoli translata Patavium. Nisi tantum velit Antiochiam et Ostiam, Lucam Evangelii proseminatorem habuisse egregium: fors et reliquias aliquas ejus aliunde expetierint. Gregorius quoque papa, cum diaconus Constantinopoli legatum ageret, impetravit a Tiberio imp. brachium S. Lucae. Baron. an. 586. ROSVEYDUS.
 
 
-[0929D] {#pl.61.0929d}
+[929D] {#pl.61.929d}
 Not. 325. Nam Constantinus, etc. --Quod hic Paulinus habet de reliquiis Andreae et Timothei Constantinopolim translatis a Constantino, habes etiam apud Hieronymum adversus Vigilantium, et ubi Lucam jungit: Sacrilegus fuit Constantinus imperator, qui sanctas reliquias Andreae et Lucae et Timothei transtulit Constantinopolim? Mirum tamen et Hieronymum ipsum et alios omnes autores translationem harum reliquiarum Constantio assignare. Hieronymus additione ad Chronicon Eusebii anno 19 Constantii: Reliquiae apostoli Timothei Constantinopolim invectae. Idem anno 20 ejusdem imp., Constantio Romam ingresso, ossa Andreae apostoli, et Lucae evangelistae a Constantinopolitanis miro favore suscepta. Eo anno ponunt hanc translationem vetustissimi mss. etiam Amandinus, litteris capitalibus scriptus, non 21, uti expressit Scaliger. Ita idem Hieronymus de Scriptoribus ecclesiasticis in Luca: Sepultus est Constantinopoli, ad quam urbem vigesimo Constantini anno ossa ejus cum reliquiis Andreae apostoli translata sunt de Achaia. Ado in libello Festivitatum apostolorum, 24 Januarii, postquam de Timothei natali egit: Cujus corpus cum reliquiis B. Andreae et Lucae, 20 Constantii anno Constantinopolim translatum est. Ad Constantium quoque horum translationem referunt Meneaea 30 Novembris in Andrea, et 18 Octobris in Luca. An Constantinus animo destinarat facere, quod postea filius ejus Constantius perfecit? Certe in eum finem apostolorum ecclesiam aedificarat. Socrates lib. I, cap. 26: Ἀποτεθεὶς ἐν τῆ ἐκκλησία τῆ ἐπωνύμω τῶν Ἀποστόλων, ἣν δι αὐτὸ τοῦτο πεποιήκει, ὅπως ἂν οἱ βασιλεῖς τε καὶ ἱερεῖς, τῶν Ἀποστολικῶν λειψάνων μὴ ἀπολιμπάνοιντο. In ecclesia Apostolorum reponitur Constantinus: quam quidem ecclesiam ob eam ipsam causam Constantinus aedificaverat, ne imperatores et sacerdotes apostolorum reliquiis aliquando destituerentur. Vide Baronium ad Martyrologium Romanum 9 Maii. ROSVEYDUS.
 
 
-[0930B] {#pl.61.0930b}
+[930B] {#pl.61.930b}
 950 Not. 326. Alpha itidem mihi Christus et Ω.-- Apocalypsis c. I, v. 8: Ego sum α et ω, principium et finis, dicit Dominus. Et cap. XXII, v. 13: Ego sum α et ω, primus et novissimus, principium et finis. Clemens Alexandrinus lib. I Paedagog., cap. 6: Ε ἰκότως γάλα αὖθις ὑπισχνεῖται τοῖς δικαίοις ὁ Κύριος, ἵνα δὴ σαφῶς ὁ Λόγος ἄμφω δειχθῆ, Α καὶ Ω, ἀρχὴ καὶ τέλος. Jure justis lac Dominus pollicetur, ut aperte Verbum esse utrumque ostendatur, α et ω, principium et finem. Tertullianus lib. de Monogamia, cap. 5: Duas Graeciae litteras summam et ultimam sibi induit Dominus, initii et finis concurrentium in se figuras; uti quemadmodum α ad ω usque volvitur, et rursus ω ad α replicatur, ita ut ostenderet in se esse et initii decursum ad finem, et finis recursum ad initium: ui omnis dispositio in eum desinens, per quem coepta est, per Sermonem scilicet Dei, qui caro factas est, proinde desinat quemadmodum et coepit. Quae exscribit Isidorus l. I Etymol., c. 3. Epiphanius in Ancorato inde geminam Christi naturam colligit. Item Origenes tom. I in Johan. Prudentius hym. 9 Cathemerinon: Corde natus ex parentis ante mundi exordium, Alpha et ω cognominatus, ipse fons et clausula Omnium, quae sunt, fuerunt, quae post futura sunt.
 
 
-[0930C] {#pl.61.0930c}
+[930C] {#pl.61.930c}
 Reperiuntur varii nummi imperatorum cum α et ω inscripti. Vide apud nostrum Gretzerum, tom. III, de Cruce lib. I, cap. 9: Constantii; c. 10: Magnentii et Decentii; c. 11: Joviani. Item apud Lipsium lib. III de Cruce, cap. 15: Decentii. Vide et Gretzerum nostrum tomo III, de Cruce lib. I, cap. 30.
 Occasione harum litterarum Marcus et Colarbasus haeretici haeresim suam struxerunt in alphabeto Graeco. Tertullianus de Praescript. cap. 50: Non defuerunt post hos Marcus quidam et Colarbasus, novam haeresim ex Graecorum alphabeto componentes. Negant enim veritatem sine istis posse litteris inveniri; immo totam plenitudinem et perfectionem veritatis in istis litteris esse dispositam; propter hanc enim causam Christum dixisse, Ego sum α et ω. Hinc in nummo Basdidianorum apud ducem Arschoianum, Alphaeto, quod est α et ω.. Nam ω olim Ionice etiam per ο scriptum; ut patet apud Scal., p. 102 Animadv. in Graeca Eusebiani Chronici. ROSVEYDUS.
 
 
-[0930D] {#pl.61.0930d}
+[930D] {#pl.61.930d}
 Not. 327. Vexillumque crucis super omnia sidera fixit. --Mirum quomodo vexillum crucis super omnia sidera fixum sit. Appariturum in coelo signum crucis in die judicii, asserunt plerique Patres ex Matth. XXIV: Tunc parebit signum filii hominis in coelo. Sed hoc signum an ex aere formandum sit, an vero sit ipsa crux futura in qua Christus pependit, dubium est. Pro posteriore sententia videtur S. Paulinus facere, cui consonat Chrysostomus homilia de Cruce et Latrone: Βούλει μαθεῖν πῶς καὶ βασιλείας σύμβολον ὁ σταυρὸς, καὶ πῶς σεμνὸν τὸ πρᾶγμά ἐστιν; οὐκ ἀφῆκεν αὐτὸν μόνον ἐπὶ τῆς γῆς, ἀλλ ἀνήγαγεν αὐτὸν εἰς τὸν οὐρανόν. Πόθεν δῆλον τοῦτο; μετ αὐτοῦ μέλλει ἔρχεσθαι ἐν τῆ δευτέρα αὐτοῦ καὶ ἐνδόξω παρουσία.. Vis discere quomodo crux sit regni nota et symbolum, et quam inclita res sit? Non reliquit solam in terra, sed duxit eam in coelum. Unde hoc liquet? Cum ipso ventura est in secundo ejus et glorioso adventu. Gretserus noster libro I de Cruce, cap. 92, censet Chrysostomum, quod aliquando futurum est, tamquam ad jam factum respexisse. Sane cum Chrysostomus et Paulinus aliis locis crucis in terra existentis meminerint, omnino dicendum, ex ejus Paulinique sententia factum dici, quod jam ab aeterno destinatum erat; vel certe novo miraculo replicatio crucis admittenda esset. Apparituram in coelo, ut duxi, in die judicii, crucem ipsam Christi testantur multi. Sibylla l. VI Oraculorum:
 
 
-[0931A] {#pl.61.0931a}
+[931A] {#pl.61.931a}
 Ὦ ξύλον, ὦ μακαριστὸν, ἐφ ὧ Θεὸς ἐξετανύσθη, Οὐ ἕξει σε χθὼν. ἀλλ οὐρανὸν οἶκον ἐσόψει, Ἡνίκα ἀστράψη τὸ νέον Θεοῦ ἔμπυρον ὄμμα.
 O lignum felix, in quo Deus ipse pependit, Nec te terra capit, sed coeli tecta videbis, Cum renovata Dei facies ignita micabit. Ephraem serm. de Cruce: Αὐτὸς (σταυρὸς) πάλιν ἐν τῆ δευτέρα παρουσία τοῦ Χριστοῦ πρῶτος μέλλει ἀναφαίνεσθαι, ὡς τίμιον καὶ σεβάσμιον, καὶ ἅγιον σκῆπτρον τοῦ βασιλέως Χριστοῦ κατὰ τὸν λόγον τοῦ Δεσπότου εἰπόντος, Ὅτι πανήσεται τὸ σημεῖον τοῦ Υἱοῦ τοῦ ἀνθρώπου ἐν τῶ οὐρανῶ Haec crux rursus in secundo adventu Domini prima in coelo apparebit, tamquam pretiosum, et venerabile, et sanctum Regis Christi sceptrum, secundum verbum Domini dicentis: Et apparebit signum Filii hominis in coelo. Cyrillus Hierosolymitanus, catech. 13, videtur ejusdem sententiae. Nam cum Hierosolymis catechesim suam haberet in praesentia crucis seu trophaei Jesu salutaris, ait: Τοῦτο μετὰ τοῦ Ἰησοῦ φαίνεσθαι μέλλει πάλιν ἐξ οὐρανοῦ· προηγήσεται γὰρ τοῦ βασιλέως τὸ τρόπαιον. Hoc cum Jesu apparebit rursus in coelo: praecedet enim Regis trophaeum. Cujus sententiae ob locum Chrysostomi 951 jam citatum fuit Thomas Waldensis tomo III, de Sacramentalibus tit. 20, cap. 158, qui existimavit eo respicere Isaiam cap. LXV, v. 22: Secundum dies ligni erunt dies populi mei, quasi colligendi sint electi, cum lignum crucis levatum fuerit in coelum: sed alium sensum illi loco tribuunt interpretes.
 
 
-[0931C] {#pl.61.0931c}
+[931C] {#pl.61.931c}
 Franciscus noster Soarezius in 3 partem D. Thomae, quaest. 59, art. 6, disput. 57, sect. 2, refert quosdam esse, qui praeter hoc privilegium, quo crux ipsa Christi in coelo apparitura est in die judicii, addunt perpetuo in coelis conservatam et incorruptione donatam iri, instar corporum gloriosorum, eo quod peculiari quadam ratione fuerit redemtionis nostrae instrumentum, et altare in quo Christus seipsum sacrificavit. ROSVEYDUS.
 Not. 328. Ad te veneranda Dei crux. --Immerito displicet haereticis veteris Ecclesiae ritus, salutandi, alloquendi, adorandi crucem. Graeci Latinique Patres similes formulas passim usurparunt. Ambrosius Orat. in funere Theodosii: Helena accedit ad Golgotham, et ait: Ecce locus pugnae, ubi est victoria? quaero vexillum salu is, et non invenio. Ego, inquit, in regnis, et crux Domini in pulvere. Ego in aulis, et in ruinis Christi triumphus ille adhuc latet, et latet palma vitae aeternae? Quomodo me redemtam arbitror, si redemtio ipsa non cernitur? aperiatur humus, ut salus fulgeat. Habes in Menologio Graecorum 13 Septembris in profesto Exaltationis S. crucis, praeclara crucis elogia, ubi crux salutatur, adoratur: Χαίροις, ὁ ζωηφόρος σταυρὸς, τῆς εὐσεβείας τὸ ἀήττητον τρόπαιον, ἡ θύρα τοῦ παραδεισου, ὁ τῶν πιστῶν στηριγμός. Salve crux vitam ferens, pietatis insuperabile trophaeum, janua paradisi, fidelium fulcrum. Quomodo autem hae locutiones accipiendae sint, docet Augustinus tract. 1 in Johan.: Dicimus quidem lignum vitam, sed secundum intellectum lignum crucis unde accepimus vitam. Tropice nimirum vel relative haec intelligenda monent scholastici. ROSVEYDUS.
 
 ### IN POEMA XXXI.
 
 
-[0931D] {#pl.61.0931d}
+[931D] {#pl.61.931d}
 IN POEMA XXXI.
 
 
-[0932A] {#pl.61.0932a}
+[932A] {#pl.61.932a}
 Not. 329. De Gothorum, etc. --Dungalus hunc natalem cum ea inscriptione citat. Contigit haec coelitus immissa victoria anno Christi 406, Innocentii papae 5, Arcadii et Honorii impp. 12, cum Rhadagaisus Gothorum rex cum ducentis millibus suorum totam Italiam inundavit, uti habet Marcellinus in Chronico. Sed divinitus territus, sine praelio victus vinctusque est, ita ut vilissimarum pecudum modo captivi Gothi venderentur, uti refert Orosius lib. VII, cap. 37. Meminit ejusdem victoriae Augustinus de Civit. Dei lib. V, c. 23, et serm. 29 in Lucam. ROSVEYDUS.
 
 ### IN POEMA XXXV.
@@ -1702,48 +1701,48 @@ IN POEMA XXXV.
 Not. 330. Ut rudis ille annis, et novus iret aquis. -- Ire ex eruditione seculari mori significat. Papinius Silvarum lib. I, 2 Epiced. Glauciae, et Statius, Ibimus omnes. Ibimus; immensis urnam quatit Aeacus umbris. BARTHIUS, Adversar. Commentar. lib. XIII, c. 14, et lib. XLIII, c. 3.
 
 
-[0932B] {#pl.61.0932b}
+[932B] {#pl.61.932b}
 Not. 331. Laetor obisse . . . seclo. --Seclum Christianis non certum semper annorum numerum, sed vitae alicujus etiam spatium, designat. Omnia vero eximia sunt, et poterat locus sic distingui: Laetor obisse, brevi functum mortalia, seclo.
 Seclo obiise laetor, quia vivat jam in coelo. BARTHIUS, Adversar. Commentar. lib. XIII, cap. 14.
 Not. 332. Fungi mortalia, et perfrui. --Cum casu non vulgari. Prius Lucretianum est, mala fungi lib. III: Et mala multa animus contagine fungitur ejus. Alterum in Lucani fragmento a Lutacio citato: Thebais Alcmenae quam cum frueretur Olympi Rector. BARTHIUS, Adversar. Commentar. lib. XIII, c. 14.
 Not. 333. Cuncta gerens hominem. --Est Graecimus, et Virgilio debitus, cuncta, quo ad cuncta. Ipse Paulinus noster, v. 83 hujus panegyrici: Paruit ille libens, Deus OMNIA cum Patre concors. 952 Cuncta ergo est per cuncta sola distinctio constituenda; cujus in hac interpretatione ordinem nemo non videt. BARTHIUS, Adversar. Commentar., lib. XIII, cap. 14.
 
 
-[0932C] {#pl.61.0932c}
+[932C] {#pl.61.932c}
 Not. 334. Sine lege fidei. --Ita vetus codex (ante erat sine lege fideli, ut alibi passim), secunda longa, non brevi, ut perperam hactenus editum est infra: Aut illum gremio fidei pater excipit almo; siquidem, ut testatur Cauchius, aliter exhibet illum versum vetus liber: Aut illum gremio exceptum fovet Abrameo. Vel Abramio, ut antea: Quem tu Abramiae caritatis aemulus. Sic etiam corrigendum post: Finis enim legis Christus, quia lege fidei Praedictus. Et rursus: Prescribens veteri finem legemque fidei. Et Natali 5: Discutiebat ovans galea scutoque fidei. Et carm. 5 de S. Johanne: Auscultat nato genitrix, vis tanta fidei. Qui versus nimis sedulas correctorum manus effugit. DUC.
 Sine lege fidei. -- Hanc genuinam lectionem corruperunt cum reposuerunt Badius, Gravius, Grinaeus, Poelmannus et Schottus, Et genus humanum passim sine lege fideli. In eodem Panegyrico, v. 351, pro Praescribens veteri finem legemque fidei reposuerunt, Praescribens veteri fidei legemque modumque. Familiare est Paulino et vetustissimis Christianis poetis fidei mediam producere. Id quidam non intelligentes saepe locos immutarunt temere, et corruperunt contra fidem mss. codicum: quod inter opera Paulini nostri quamplurimis in locis factum est; nam in ode ad Nicetam ubi in optimis exemplaribus mss. Reg. et Germ. est v. 50: Orbe cum sanctae pia pars fidei; in quibusdam editis repositum: Orbe cum felix fidei piae pars. Natal. 4 S. Felicis, v. 67, in mss. duobus codicibus Germ. et in EDIT. ROSV. legitur: Prodidit, ut nobis esset pia vena fidei; pro quo Badius, Gravius, Grinaeus et Poelmannus reposuerunt, Prodidit, ut fidei nobis esset pia vena; Et versu, 127: Fidei quoque solus, pro solusque fidei, ut praeferunt mss. duo codices Germ. et ed. ROSV.
 
 
-[0933B] {#pl.61.0933b}
+[933B] {#pl.61.933b}
 Item, v. 129, pro Tantum quia causa fidei, reposuerunt, Fidei tantum quia causa. Natal. 5, v. 45: Firmabat amore fidei, in mss. 2 Germ. et ed. ROSV., pro quo Badius et Gravius substituerunt Fidei firmabat amore. Simile exemplum citat Beda ex eodem Paulino: Discutiebat ovans galea scutoque fidei. (Vers. 125.) Qui versus sic legitur Natal. 5 S. Felicis in mss. duobus codd. Germ. et in edd. ROSV. et Schot. in marg. In aliis corruptus est, ubi sic habetur: Discutiebat ovans galea fidei quoque scuto. Item Natal. 8 S. Fel., v. 106 Virtute fidei Fortior Ezechias. Sic enim legitur in ms. Germ. codice et editis Grin., ROSV. et Schot. in marg. Alii immutarunt, Fideique vigore Fortior Ezechias. Et versu 285 pro Simul atque fidei, Badius, Gravius et Schottus reposuere Fideique probatae. Sed et in carmine 6 de laudibus S. Johannis Baptistae, v. 143, mediam syllabam producit Paulinus in voce fidei: Auscultat nato genitrix, vis tanta fidei. Certe tot exempla ostendunt ipsis poetis hoc fuisse peculiare; quod etiam obiter attigit Fabricius in Commentario suo ad poetas Christianos.
 
 
-[0933D] {#pl.61.0933d}
+[933D] {#pl.61.933d}
 Not. 335. Cernite nulla suis emergere semina campis Ni prius intereant tabe soluta putri. -- 953 Restaurationem mortuorum ex seminum putrefactione ex exinde surgentibus novis granis probabant prisci Christiani philosophi, ut vides apud Aeneam Gazaeum in Theophrasto. Eo spectant hi versus Tertulliani lib. II in Marcion. In grano latet arbor, at hoc nisi terra sepultum Putrescat, non dat decoratos arbore fructus. Ubi Barthius emendandum censet: Putris edat, non dat decoraturos bene fructus. Idem Tertullianus libro de Judicio Domini: Arida sic vacuis redduntur semina terris, Et penitus fixis putrescunt mortua sulcis. Nonne animatur et hinc reparatis culmus aristis? BARTHIUS, Adversar. Commentar. lib. XXXV, c. 18.
 De resurrectione mortuorum, comparatione ex seminibus terrae sumta, agit Prudentius lib. II contra Symmachum, v. 306 et seqq.
 
 
-[0934A] {#pl.61.0934a}
+[934A] {#pl.61.934a}
 Not. 336. Nuda seris, vestita legis, jacis arida grana. -- Vestitus ager dicitur cui fructus insunt, et abso opponitur seu inculto. Charta Conradi regis an. 967 apud Jo. Columbum lib. II de Episc. Sistaric., n. 3: Omnia in omnibus cultis et incultis, vestitis et desertis, quaesitis et quaerendis, etc. Alia ejusdem anni in Tabulario abbatiae Belliloci in Lemovicibus, n. 68: Hoc est, villam nostram, quae vocatur Candidas, videlicet cum mansis vestitis, advestiendis, campis, pratis, etc. Alia an. 1298 in Hist. Guinensi, p. 128: Terram scilicet quamdam nemore vestitam in loco qui dicitur, etc. CANGIUS in Glossar. Lat., tom. III, pag. 1291.
 Not. 337. Pauper in Abraham. --Ita veram lectionem repraesentat vetus liber, cum ante esset Abrahamo. Haud aliter Natali 9: Quos pius Abraham, sacer Isac, lenis Iacob. Et Natali 4: Sic pater Abraham Domini praecepta secutus. Sidonius Apollin. lib. VII, epistol. 7: Abraham, sanctis merito sociande patronis. Et rursus: Abraham jam te comperegrinus habet. DUC.
 
 
-[0934B] {#pl.61.0934b}
+[934B] {#pl.61.934b}
 Not. 338. Et erit vermibus esca suis. --Vermium in inferno futurorum mentio Isaiae LXVI, v. 24: Vermis eorum non morietur, et ignis eorum non exstinguetur. Ecclesiastici VII, v. 19: Vindicta carnis impii, ignis et vermis. Judith cap. XVI, v. 21: Dabit enim ignem et vermes in carnes eorum, ut urantur, et sentiant usque in sempiternum. Marci IX, v. 43: Ubi vermis eorum non moritur, et ignis non exstinguitur. Quibus locis ignem proprie, vermem tropice pro conscientiae excarnificatione accipiunt plerique interpretes. Sed quid vetat utrumque proprie sumi, et veros vermes in inferno esse? Basilius in psalmum XXXIII, v. 12, agens de poenis in barathro futuris: Ε ἶτα σκωλήκων τι γένος ἰοβόλον καὶ σαρκοφάγον, ἀπλήστως ἐσθ ίον καὶ μηδέ ποτε κορεννύμενον. Inde vermium innumerabilium genus venenosum ac carnivorum, esitans quidem semper, nec tamen se exsatians. Augustinus lib. XXI de Civitate Dei, cap. 9: Legitur in veteribus Scripturis: Vindicta carnis impii, ignis et vermis. Potuit brevius dici, Vindicta impii. Cur ergo dictum est, carnis impii, nisi quia utrumque, id est, et ignis et vermis, poena erit carnis? Prosper lib. III de Vita contemplativa, cap. 12, pro hac sententia citatur a P. Cornelio in Isaiam, quia apud eum est, edacissimis in aeternum dilaniari vermibus, nec finiri; sed de conscientiae verme intelligendus ille videtur, quia praemisit: et consumentis conscientiae vermis immortaliter rodit. Ribera in Apocalypsis cap. XIX, cum saepius mentio sulphuris fiat in Scripturis, et aeterno igni jungatur, existimat aeque sulphur proprie ac ignem intelligendum. ROSVEYDUS.
 
 
-[0934C] {#pl.61.0934c}
+[934C] {#pl.61.934c}
 Not. 339. Propinquis conjunctum tumuli foedere martyribus. --Intelligit Justum et Pastorem martyres, quorum memoria Compluti, ubi filiolum suum terrae mandaverat, celebris est; de quibus Prudentius hymno 4 Περὶ στεφάνων: Sanguinem Justi, cui Pastor haeret, Ferculum duplex, geminumque donum, Ferre Complutum gremio juvabit Membra duorum. Etiam duobus milliaribus infra Terranum Lusitaniae illis 954 templum erectum erat, cujus inscriptionem videre est inter Monumenta Christiana apud Gruterum, pag. 1053, num. 2. Natalis eorum dies assignatur in Tabulis ecclesiasticis 6 Augusti. ROSVEYDUS.
 
 
-[0934D] {#pl.61.0934d}
+[934D] {#pl.61.934d}
 Not. 340. Ut de vicino sanctorum sanguine. --Fuit ea veterum religio captandi sepulturae locum apud memorias martyrum, ut eorum patrocinio juvarentur. Augustinus lib. de Cura pro mortuis, cap. 4: Non video quod sit adjumentum mortuorum, provisus sepeliendis corporibus apud memoriam sanctorum locus, nisi ad hoc, ut dum recolunt ubi sint reposita eorum quos diligunt corpora, iisdem sanctis illos tamquam patronis susceptos apud Dominum adjuvandos orando commendent. Constantinus in templo Apostolorum, quod Constantinopoli exstruxerat, inter duodecim apostolorum thecas sepeliri voluit: Τῆς τῶν Ἀποστόλων προσρήσεως κοινωνὸν τὸ ἑαυτοῦ σκῆνος μετὰ θάνατον, προνοῶν ὑπερβαλλούση πίστεως προθυμία γεγενῆσθαι, ὡς ἃν καὶ μετὰ τελευτὴν ἀξιῶτο τῶν ἐνταυθοῖ μελλουσῶν ἐπὶ τιμῆῶ τῶν Ἀποστόλων συντελεῖσθαι εὐχῶν. Incredibili fidei propensione providens, cum jam corpus suum communem cum apostolis appellationem post mortem participaret, fore ut defunctus quoque precationum, quae ibidem essent ad apostolorum gloriam offerendae, particeps efficeretur, addit: Ὠφέλειαν ψυχῆς ὀνησιφόρον τὴν τῶνδε μνήμην ποιεῖσθαι αὐτῶ πιστεύων. Quamplurimum utilitatis illorum memoriam animae suae conciliaturam existimans. Non dubium thecas illas reliquiis apostolorum nobilitatas. Narrat enim Socrates lib. I, cap. ultimo, templum hoc apostolis a Constantino aedificatum, ne apostolorum reliquiis imperatores destituerentur. Sequentes reges magnae gratiae deputabant, si vel ante fores templi apostolorum sepelirentur. Chrysostomus homilia Quod Christus sit Deus: Καὶ ἐν τῆ Κωνσταντινουπόλει δὲ, οὐδὲ πρὸς τοὺς Ἀποστόλους ἐγγὺς, ἀλλὰ παρ αὐτὰ τὰ πρόθυρα ἔξω ἀγαπητὸν εἶναι ἐνόμιζον οἱ τὰ διαδήματα περικείμενοι τὰ σώματα αὐτῶν κατορύττεσθαι, καὶ γεγόνασι θυρωροὶ λοιπὸν τῶν ἁλιέων οἱ βασιλεῖς. Et Constantinopoli reges nostri magnam gratiam putant, non si prope apostolos, sed si vel extra eorum vestibula corpora sua sepeliantur, fiantque piscatorum ostiarii reges. Jacobus Maronis discipulus, apud Theodoretum in Philotheo cap. 21, collegit varias sanctorum martyrum reliquias, ut apud eas sepeliretur, tamquam in extrema paupertate peregrinus apud divites mercatores. Apud Gruterum in inscriptionibus inter Christiana epigrammata, maxime urbis Romae, pag. 1167, num. 2, est epitaphium Satyri in ecclesia S. Nazarii ad martyris latus sepulti, ab Ambrosio fratre compositum: Uranio Satyro supremum frater honorem Martyris ad laevam detulit Ambrosius. Haec meriti merces, ut sacri sanguinis humor Finitimas penetrans adluat exuvias. Apud eumdem in Monumentis Christianis, p. 1055, n. 6, exhibetur epitaphium Marcellinae, quod habetur Mediolani in templo D. Ambrosii: Marcellina, tuos cum vita resolveret artus, Sprevisti patriis corpus sociare sepulcris, Dum pia fraterni speras consortia somni, Sanctorumque cupis cara requiescere terra. Et pag. 1170, num. 2, inter epigrammata sacra, maxime urbis Romae, epitaphium Silvii presbyteri in civitate Jureiae: Martyribus Domini animam corpusque tuendo Gratia commendans tumulo requiescit in isto Silvius. Item pag. 1167, num. 4, epitaphium Marinae Sanctorum exuviis penitus confine sepulcrum Promeruit sacro digna Marina solo. Pag. 1169, num. 7, epitaphium Sarmatae presbyteri in civitate Vercellensi: Discite qui legitis, divino munere reddi Mercedem meritis, sedes cui proxima sanctis Martyribus concessa Deo est, gratumque cubile. Sarmata quod meruit venerando presbyter acto Septies hic quinos transegit corporis annos, In Christo vivens auxiliante loco. Nazarius namque pariter Victorque beati Lateribus tutum reddunt, meritisque coronant. O felix, gemino meruit qui martyre duci Ad Dominum meliore via, requiemque mereri. 955 Quae omnia eo lubentius produxi, ut heterodoxis nostris appareat, quis fuerit sensus veterum Christianorum de sanctorum meritis. ROSVEYDUS.
 
 
-[0936B] {#pl.61.0936b}
+[936B] {#pl.61.936b}
 Not. 341. Infantes castis vincite suffragiis. -- Suffragium secunda correpta etiam alibi occurrit. In Epigrammatis sacris urbis Romae apud Gruterum, pag. 1166, num. 2, in epitaphio Bonifacii papae, Ista beatorum sunt pia suffragia. Paulinus carm. 13, v. 293: Haec nunc per ejus suffragata litteras. ROSVEYDUS.
 Not. 342. Poterimus vivere celso. --Edd., possimus. Antiquam lectionem exhibet Cauchius ex ms., poterimus vivere celso, quam confirmat et alterius loci correctio sub finem Propemptici Nicetae: Quoque contendas comites erimus. 956 et rursus: Jam vias illas licet oderimus, pro licet execremur. Tertullianus eodem more modoque lib. II adversus Marcionem: Sic verum quid sit poteritis Pascha videre. Catullus ad Lesbiam ἀρχαϊκῶς: Dein cum millia multa fecerimus. Ennius apud Ciceronem de Officiis: Nec mi aurum posco, nec mi pretium dederitis.
 
 
-[0936C] {#pl.61.0936c}
+[936C] {#pl.61.936c}
 DUC.--Adde noverimus tertia longa apud Prudentium in praefatione ad Psychomach., v. 58.

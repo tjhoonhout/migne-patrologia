@@ -1,0 +1,73 @@
+---
+id: pg.004.46.la
+work: pg.004.46
+title: "Maximus the Confessor's Scholia on Dionysius"
+creator: "Maximus Confessor"
+language: la
+original-language: no
+translation-of: pg.004.46.grc
+authority-type: father
+edition: "PG 4"
+columns: "14–28"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/46.xml)"
+status: current
+anchors: "migne-column — {#pg.4.colN}"
+---
+
+# Maximus the Confessor's Scholia on Dionysius
+
+**Author**: Maximus Confessor  
+**Series**: PG 4  
+**Columns**: 14–28  
+[14] {#pg.4.14}
+
+### SANCTI MAXIMI SCHOLIA IN EOS BEATI DIONYSII LIBROS QUI EXSTANT Interprete Petro Lansselio, Gravelingano, Societatis Jesu presbytero.
+
+### GEORGII PACHYMERÆ PARAPHRASIS IN SANCTI DIONYSII EPISTOLAS Ab eodem Petro Lansselio recognita. ACCEDUNT EJUSDEM S. MAXIMI IN NONNULLAS S. DIONYSII EPISTOLAS SCHOLIA Cum interpretatione Latina Balth. Corderii.
+
+### PETRUS LANSSELIUS LECTORI SALUTEM.
+Redeo iterum ad te, bone lector, et pauca moneo. In sanctissimi Dionysii Opera lucubrationes sunt Græcorum duorum sane eruditæ, quæ propter eorum hominum sapientiam et auctoritatem, merito suo maximi fiunt, et leguntur. Eorum altero comitatiorem nostrum esse Dionysium volui, ut in hoc quasi novo in Galliam reditu, non a suis modo Parisiensibus, verum etiam ab omnibus qui humanitate non careant, jucundius excipiatur. Porro Maximum longe anteferendum Pachymeræ putavi, nam et antiquior est, quod Pachymeres ipse agnoscit, qui cum Maximi locum unum protulisset, φησί τις, inquit, τῶν παλαιῶν. Præterea celebrior est editis libris et doctissimis Commentariis, quibus doctrinæ catholicæ veritatem illustravit, quorum indicem Photius, Baronius, et alii suppeditant: item ad fores triumphantis Ecclesiæ martyrii lauream, atque palmas in æternum virescentes posuit; unde titulum sanctitatis est consecutus, quare de illo memorans Pachymeres in cap. 11 De cœl. hierar. quasi ad genua illi accidens ita veneratur, τοῦτό ἐστιν ἐκ τῶν τοῦ ἁγίου καὶ μεγάλου Μαξίμου. Denique Pachymeres in sua Paraphrasi nihil habet, quod in scholiis hujus magni Maximi non contineatur, quod facile ex ejus Paraphrasi in epistolas, quam damus, potes intelligere; et si tibi id otii est, ut ad notas oculos adjicias, in Pachymeræ plus verborum esse videbis, minus rerum: quod si tamen desiderari totum senserimus, jamque typis mandari cœptus erat Dionysius, cum precibus aliquorum fui compulsus, qui utilissimam rem esse aiebant futuram, ut tumultuariam hunc versionem aggrederer. Eo sum ingenio et voluntate, ut laborem penitus nullum, communium utilitatum causa, defugiendum existimem: itaque, dum operis typographicis invigilo, quæ in opere Dionysiano laborabant, dum errata corrigo, dum quatuor manuscripta confero, nata est mihi S. Maximi interpretatio. Nihil hic dicam, quam sit Maximi opus spissum et operosum, quam stylus sit implicatus, obscurus, et, ut ita dicam, λοξίας, quam res subtilis atque e media scholastica theologia et metaphyisica haud raro petita. Photio summi judicii viro credi potius, quam mihi cupio, cujus hoc est de Maximo testimonium: Ἔστι δὲ τὴν φράσιν σχοινοτενής τε ταῖς περιόδοις, καὶ χαίρων ὑπερβάτοις, ἐνακμάζων τε ταῖς περιβολαῖς, καὶ κυριολογεῖν οὐκ ἐσπουδασμένος. Ἐξ ὧν αὐτοῦ τῇ συγγραφῇ καὶ τὸ ἀσαφὲς καὶ δυσεπίκτητον διατρέχει· τῷ τραχεῖ δὲ τοῦ ὄγκου, ὅσα περὶ συνθήκην καὶ ἀναπαύσεις, τὸν λόγον ὑποβάλλων, οὐδ᾽ ἡδὺς εἶναι σπουδάζει τῇ ἀκοῇ, etc. Hoc est: Oratio ejus comprehensionibus continenter producitur, gaudetque hyperbatis, circumductionibus quoque invalescens: et ne proprie quidem loqui satagit. Ex quibus perscriptum hoc ejus, et obscuritas, et difficultas illud comprehendendi passim decurrit. Asperitatem denique tumidioris dictionis, quantum ad compositionem et respirationum intervalla, sua in oratione sectatus, ne auditu quidem esse jucundus studet. Hæc ille. Quæ lectorem eruditum apud se reputantem, mihi æquiorem futurum spero, si uspiam in clivo tam arduo titubanter incessero. Cæterum stylum adhibui non exquisitum, pictum, et politum, sed quem fido interpreti convenire putavi, familiarem et apertum, et κατὰ πόδα· ne si fucum et purpurissam, odoratosque illos rhetorum imbres fuissem sectatus, gravissimo auctori nubem obscuritatis inducerem, qui lucemem potius afferre debuissem. Placuit enim mihi semper dictum illud sapiens eruditi Synesii: Φιλοσοφίᾳ οὐ διενεκτέον ὑπὲρ τῶν ὀνομάτων, ὑπηρεσίαν τῇ διανοίᾳ ζητούσῃ κἂν χαμόθεν αὐτὴν ἐς τὰ πράγματα συμπορίζηται τρανήν τε καὶ ἐφαρμόζουσαν. Hoc est: Philosophiæ non multum de hominibus pugnandum; quæ administram animi sensibus operam requirit, vel si eam ex ima fæce populi ad res explicandas dilucidam ac consentaneam corrogare necesse sit.
+
+
+[16] {#pg.4.16}
+
+### SANCTI MAXIMI PROLOGUS IN OPERA SANCTI DIONYSII
+
+### Interprete Petro Lansselio.
+Nobilitatem magni Dionysii atque in divitiis splendorem, solus ipse Atheniensium senatus, in quo ut consilium daret electus est, repræsentat: siquidem Areopagitarum unus hic erat, sicut divinus declaravit Lucas, dum sancta sanctorum apostolorum gesta enarrat; cum enim dixisset sanctissimum apostolum Paulum Athenis agentem, ac verbis cum quibusdam philosophis Epicureis, nec non Stoicis confligentem, atque fidem in Dominum nostrum Jesum Christum, mortuorum resurrectionem, et judicium universale annuntiantem, a philosophiæ expertibus (nec enim revera erant philosophi) comprehensum, atque ad Areopagum deductum fuisse, ac concionatum e vestigio quosdam cepisse, atque ad veritatis lumen transposuisse, addit: Sic Paulus exivit de medio eorum; quidam vero viri, adhærentes ei, crediderunt: in quibus et Dionysius Areopagita, et mulier nomine Damaris, et alii cum eis (a).
+Ego sane non frustra audio, inter omnes qui tum temporis per divinum Paulum crediderunt, solum præstantissimum Dionysium opposita etiam ipsius dignitate a deifero conscriptore nominatum esse; ait enim Areopagita, adjicio autem amplius, nimirum propter sapientiæ copiam et excellentiam irreprehensibilis inter Athenienses vitæ instituti, ejus cum familia mentionem factam esse. Sciendum enim est, sicut antea monui, non cujusvis hominis fuisse, in Areopagi senatu dignitatem obire; sed eorum qui apud Athenienses, genere, divitiis ac vitæ probitate primas tenebant; et qui in hoc illustres censebantur, sententiam in Areopago ferebant; siquidem ex novem qui Athenis archontes constituti erant, Areopagitas (sicut
+
+
+[18] {#pg.4.18}
+Androtion in secunda τῶν Ἀτθίδων ait) constare oportebat; postea pluribus concessus fuit Areopagi senatus, id est ex viris illustrioribus quinquaginta et uni, sed nobilibus tamen, ut diximus, ac divitiis vitæque modestia excellentibus, sicut Philochorus in tertia τῶν Ἀτθίδων earumdem narrat. Porro extra civitatem erat Areopagitarum tribunal, sic nominatum (prout fabulantur Athenienses) propter eamdem excellentiam ex judicio quod inter Neptunum et Martem in civitatis monte constitutum fuit: Neptunus enim (secundum antiquas Atheniensium fabulas) in hoc loco contra Martem causam dixit, asserens filium suum Halirrhothium a Marte occisum, et inde collis ille ex Marte Ἄρειος seu Martius vocatus est. Judicabant igitur Areopagitæ fere de omnibus peccatis et iniquitatibus, sicut Androtion in prima, et Philochorus in secunda et tertia τῶν Ἀτθίδων aiunt.
+Propterea divinum Paulum veluti novorum dæmoniorum annuntiatorem (sicut amans veri Lucas narravit) (b) stultæ apud Deum sapientiæ amatores, ad Areopagitarum judicium trahunt, verum inter Areopagitas tum temporis, ut constantissimus judex, maximus Dionysius, calculum nullo munere corruptum veritati pro spiritifero Paulo tradidit, atque insipienti Areopagitarum gravitati ac severitati multum valedicens, verum ac omnium inspectorem judicem Jesum Christum unigenitum Dei et Patris Filium, quem Paulus prædicabat, animo concipiens, statim lumini adhæsit; etsi enim Romani tunc dominarentur, tamen Athenas et Lacedæmoniam propriis uti legibus sinebant; unde adhuc apud Athenienses magistratus Areopagitarum munere suo fungebantur: ac omnibus quidem salutis dogmatibus a præstantissimo Paulo initiatur; magistri autem more Dionysius a maximo Hierotheo instituitur, sicut ipse ait; postea Dionysius (prout habetur in septimo libro Apostolicarum constitutionum) constituitur a christifero Paulo Atheniensium fidelium episcopus.
+Meminit vero etiam Areopagitæ Dionysius antiquus Corinthiorum episcopus, et Polycarpus in sua ad Athenienses epistola. Porro sancti hujus Dionysii vitæ probitatem ac scientiæ copiam mirari licet, et eum qui vere per multarum irreprehensibilium Ecclesiæ traditionum cognitionem deductus fuit, ac intueri adulterina ethnicorum philosophorum decreta ad veritatem traducta; decet enim potius misereri ac condolere, ob segnitiem paucos esse bonæ doctrinæ examinatores, quod sua inscitia reliquorum etiam hominum scientiæ cupidam commetiantur animi ac ingenii promptitudinem. Tales quidem
+
+
+[20] {#pg.4.20}
+in quorumdam scripta incidentes, ac forte minime eorum quæ dicuntur sensum assequi valentes, mox ad indiscretam scriptoris cavillationem efferuntur; atqui cum prorsus nequeant ea quæ acerbe reprehendunt, corrigere aut arguere, oportet, ut in se iram convertant, et potius molestia afficiantur, quod sua desidia ignorent etiam ipsi ea quæ ad cognitionem perducta sunt, aut revera, quod minime apud idoneos cum desiderio addiscendi conversantes, suis dubiis liberentur. Sed audent aliqui divino Dionysio convicii loco hæreses objicere, cum prorsus errores hæreticorum ignorent; profecto enim, si ex unoquoque eorum quæ in hæreticis condemnata sunt, hujus decreta dijudicarent, multo magis distare ab improbis illis cognovissent, quam verum lumen a tenebris. Quid enim dixerint in iis quæ de sola adoranda Trinitate ab ipso divine exponuntur? Quid de uno beatissimæ hujus Trinitatis Jesu Christo unigenito Dei verbo, qui perfecte humana indui natura voluit; nunquid animam mente præditam, ac corpus sicut nostrum terrestre, et reliqua quæ a rectis constituta magistris explicavit? Quid autem de intelligibilibus aut mente præditis atque sensilibus quis merito reprehendat; aut de universali nostra cum corpore nostro et anima nostra futura resurrectione, et de judiciis, quæ tum fient justorum et injustorum? nam salus nostra adversus hæc collectim dicere intendit quæ pluribus explicare nefas, cum expositio in scholiis cuncta opportune declaret.
+Ita est, inquiunt. Sed neque Eusebius Pamphili, quin nec Origenes hujus libros scriptis mandarunt.
+Adversus quos dicendum Eusebium quam plurima omisisse quæ ad ejus manus non pervenerunt; etenim nec prorsus omnia collegisse ait, imo magis fatetur libros qui ad ipsum non devenerunt esse numero superiores, et sane multorum meminisse possem quos minime habuit, et hos quidem suæ regionis, ut Hymenæi et Narcissi, qui sacerdotes Hierosolymis fuere; ego sane in aliquos Hymenæi libros incidi. Item neque Pantæni opera descripsit, neque Clementis Romani, nisi duarum tantum Epistolarum, sed neque plurimorum aliorum. Origenes enim, nescio an omnium, vix autem quatuor meminit. Diaconus vero quidam Romanus, nomine Petrus, narravit mihi, omnia divini Dionysii opera, Romæ in sacrorum scriptorum bibliotheca reposita servari.
+Scribit autem plurima ad beatissimum Timotheum, sancti Pauli apostoli discipulum, Ephesiorum episcopum, a primariis Ionicæ philosophiæ sectatoribus Ephesi versantibus molestias, ut videtur, sustinentem, ac interrogantem velut profanæ philosophiæ peritum, ut magis certaret: nihilque
+
+
+[22] {#pg.4.22}
+a probabilitate alienum, quandoquidem amicus Dei Paulus apostolus, sententiis gentilium usus fuerit, cum forte eas a familiaribus suis Græcæ philosophiæ peritis audivisset. Porro illud etiam confirmat, hæc vere Dionysii scripta constitui; eum nempe sine ulla affectatione meminisse sententiarum virorum qui cum ipso floruerunt, quorum divina apostolorum Acta mentionem faciunt, et utilissimæ Pauli Dei amantissimi Epistolæ scriptorum integritatem declarant, maxime vero omnium certissima doctrina.
+Quoniam vero aliqui dicunt hoc scriptum minime sancto tribuendum, sed cuidam posteriorum, necesse, ipsos et desperatæ quemdam salutis, ac absurdum hunc existimare, talia de seipso mentientem, quod apostolis convixerit ac litteras miserit, quibus nunquam adfuit neque scripsit.
+Porro etiam vaticinium fingere ad Joannem apostolum in exsilio versantem, quod iterum in Asianam terram revertetur, et consueta docebit, hoc est, præstigiatoris hominis et prophetæ opinionem insane venantis.
+Ipsum autem dicere se tempore salutaris passionis Heliopoli cum Apollophane agentem, speculatum ac simul philosophatum de solari eclipsi, quod non secundum naturam neque secundum consuetudinem tum accidisset; dicere autem se una cum apostolis interfuisse cum divinum corpus sanctæ Deiparæ Mariæ gestaretur, ac sententias proprii magistri Hierothei ex ejus funebribus ad ipsam sermonibus proferre, fingere etiam epistolas et verba tanquam ab apostolorum discipulis pronuntiata, quantæ absurditatis, et condemnationis cuivis etiam e plebe homini, ne dicam viro adeo moribus et scientia elevato, et cuncta sensilia superanti, ac pulchritudinibus mente præditis conjuncto, atque per eas quantum licet Deo!
+Commentariis quidem amplissimis ad interpretationem copiosæ adeo scientiæ opus erat; tamen brevius, quantum margo libri capiebat, Dei fretus auxilio, ea quæ mihi visa sunt scholiis in sequentes libros, quos ad meas hactenus pervenire manus contigit apposui.
+
+### Ex scholiis diligentissimi cujusdam viri.
+Sciendum aliquos profanorum philosophorum, et maxime Proclum, sæpe usum speculationibus beati Dionysii; imo ipsis etiam nudis dictionibus; unde ex hoc suspicari licet, antiquiores Athenis philosophos, hujus opera sibi vindicantes, sicut in præsenti libro admonet, occultasse, ut ipsi divinorum ejus librorum auctores ac patres viderentur; et Dei dispensatione nunc præsens opus demonstratum est, ad ipsorum vanitatem et nequitiam redarguendam. Familiare autem ipsis
+
+
+[24] {#pg.4.24}
+fuisse nostra usurpare, divinus docet Basilius, in illud: In principio erat Verbum, ita super ea dictione disserens: Novi multos eorum qui extra veritatis sermonem ob mundanam sapientiam vehementer superbiunt, admiratos hæc fuisse suisque operibus ingerere ausos. Diabolus enim fur est, ac nostra suis interpretibus divulgat. Et hic quidem sic. Numenio autem Pythagorico aperte dicente: «Quid enim est Plato, nisi Moyses Attice loquens?» nullus negare potest, cum noster minime sit, sed adversariorum, sicut testatur etiam Eusebius Cæsareæ Palæstinæ episcopus, quod non tantum modo, sed etiam ante Christi adventum pro more habuerint profani sapientes, nostra furari.
+
+
+[26] {#pg.4.26}
+
+
+[28] {#pg.4.28}

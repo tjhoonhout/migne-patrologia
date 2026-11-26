@@ -1,17 +1,17 @@
 ---
-id: pl.100.225
-sigla: pl.100.commentary-on-the-apocalypse
+id: pl.100.225.la
+work: pl.100.225
 title: "Commentary on the Apocalypse"
-work: "Commentary on the Apocalypse"
 creator: "Alcuin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 100"
+authority-type: father
+edition: "PL 100"
 columns: "100"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/225.xml)"
 status: current
-anchors: "sigla.reference — {#pl.100.colN}"
+anchors: "migne-column — {#pl.100.colN}"
 ---
 
 # Commentary on the Apocalypse
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.100.colN}"
 **Author**: Alcuin  
 **Series**: PL 100  
 **Columns**: 100  
-
 [100] {#pl.100.100}
 Commentaria in Apocalypsin
 BEATI ALCUINI COMMENTARIORUM IN APOCALYPSIN LIBRI QUINQUE. ( Non habentur in edit. Frobenii haec Commentaria, quae excerpsimus ex Maii Collectione Vaticana. )
@@ -544,5 +543,5 @@ VERS. 9.-- Et projectus est draco ille magnus serpens antiquus, qui vocatur diab
 ( Reliquorum capitum expositio deest in codice, sive eam scripserit Alcuinus, sive secus; quanquam reapse hoc cap., v. 3, plura se scripturum promittit. )
 
 
-[100] {#pl.100.100}
+[100] {#pl.100.100.2}
 Hos versus sequenti Commentario (quod, licet haud incompertum, reperire non potuit) praefigendos indicat Frobenius inter Addenda et Supplenda, ad calcem Operum beati Alcuini, ex codice pervetusto, de quo sic vir doctissimus: « Paulo antequam hoc opus integre typis absolveretur, forte fortuito ad manus meas delatus est codex ms. pervetustus, nemini adhuc memoratus, conservatus vero in hujus urbis nostrae Ratisponensis celebri collegio seu episcopali gymnasio S. Pauli. Scriptus is est, prout versus primae paginae inscripti testantur, jussu Liuphrammi archiepiscopi Salisburgensis; qui versus ita sonant Scribere hunc librum fecit jam archisacerdos Liuphrammus rector, sit cui vita salus. Tenuit Liuphrammus illam sedem metropoliticam ab anno 836 usque ad annum 859; cui tempori scriptura codicis apprime convenit. Porro in hoc codice plurima Alcuini nostri carmina deprehendi, partim jam inter edita comprehensa, partim ibi mutila, partim vero omnino inedita; » etc. Hanc et sequentes urbicorum nominum interpretationes quis eruditus probet?

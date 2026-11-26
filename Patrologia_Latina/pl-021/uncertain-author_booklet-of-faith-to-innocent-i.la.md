@@ -1,17 +1,17 @@
 ---
-id: pl.021.1419
-sigla: pl.21.booklet-of-faith-to-innocent-i
+id: pl.021.1419.la
+work: pl.021.1419
 title: "Booklet of Faith to Innocent I"
-work: "Booklet of Faith to Innocent I"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1419.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Booklet of Faith to Innocent I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Libellus fidei ad Innocentium I
 LIBELLUS FIDEI AD INNOCENTIUM 1.

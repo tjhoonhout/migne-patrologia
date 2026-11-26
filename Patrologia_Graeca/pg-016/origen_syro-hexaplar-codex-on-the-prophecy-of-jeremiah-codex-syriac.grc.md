@@ -1,17 +1,17 @@
 ---
-id: pg.016.2873
-sigla: pg.16.syro-hexaplar-codex-on-the-prophecy-of-jeremiah-codex-syriac
+id: pg.016.2873.grc
+work: pg.016.2873
 title: "Syro-Hexaplar Codex: On the Prophecy of Jeremiah (Codex Syriaco-Hexaplaris: In Jeremiae Prophetiam)"
-work: "Syro-Hexaplar Codex: On the Prophecy of Jeremiah (Codex Syriaco-Hexaplaris: In Jeremiae Prophetiam)"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 16"
+authority-type: father
+edition: "PG 16"
 columns: "2299–2399"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2873.xml)"
 status: current
-anchors: "sigla.reference — {#pg.16.colN}"
+anchors: "migne-column — {#pg.16.colN}"
 ---
 
 # Syro-Hexaplar Codex: On the Prophecy of Jeremiah (Codex Syriaco-Hexaplaris: In Jeremiae Prophetiam)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.16.colN}"
 **Author**: Origen  
 **Series**: PG 16  
 **Columns**: 2299–2399  
-
 [2299] {#pg.16.2299}
 
 
@@ -173,26 +172,10 @@ anchors: "sigla.reference — {#pg.16.colN}"
 
 ### EZECHIELIS CAPUT PRIMUM.
 
-### ΤΟ ΕΒΡΑΙΚΟΝ.
-Ελληνικοῖς γράμμασι.
-1.
-3.
-4.
-6.
-7.
-8, 9.
-11.
-12.
+### ΤΟ ΕΒΡΑΙΚΟΝ. Ελληνικοῖς γράμμασι. 1. 3. 4. 6. 7. 8, 9. 11. 12.
 
 ### ΑΚΥΛΑΣ.
-1.
-3.
-4. (῎Ανεμος λαίλαπος,)
-6. 𝝶 Αὐτοῖς.
-7. Τὸ δὲ ἴχνος τῶν ποδῶν αὐτῶν ὡς ἴχνος στρόγγυλον. *
-8, 9. 𝝶 Καὶ αἱ πτέρυγες αὐτῶν τῶν τεσσάρων ἐχόμεναι ἑτέρα τῆς ἑτέρας, καὶ αἱ πτέρυγες αὐτῶν οὐκ ἐπεστρέφοντο.
-11.
-12.
+1. 3. 4. (῎Ανεμος λαίλαπος,) 6. 𝝶 Αὐτοῖς. 7. Τὸ δὲ ἴχνος τῶν ποδῶν αὐτῶν ὡς ἴχνος στρόγγυλον. * 8, 9. 𝝶 Καὶ αἱ πτέρυγες αὐτῶν τῶν τεσσάρων ἐχόμεναι ἑτέρα τῆς ἑτέρας, καὶ αἱ πτέρυγες αὐτῶν οὐκ ἐπεστρέφοντο. 11. 12.
 
 ### VULGATA LATINA.
 

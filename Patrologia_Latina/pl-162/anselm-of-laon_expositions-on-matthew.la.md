@@ -1,17 +1,17 @@
 ---
-id: pl.162.471
-sigla: pl.162.expositions-on-matthew
+id: pl.162.471.la
+work: pl.162.471
 title: "Expositions on Matthew"
-work: "Expositions on Matthew"
 creator: "Anselm of Laon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/471.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Expositions on Matthew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Anselm of Laon  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Ennarrationes in Matthaeum
 ENARRATIONES IN EVANGELIUM MATTHAEI.
@@ -2676,5 +2675,5 @@ Quid quaeritis viventem cum mortuis? etc. Post haec conversa est Maria retro, et
 Avete. Et illae accesserunt et tenuerunt pedes ejus. Sic colligimus et angelorum collocutionem bis eas habuisse, viventes ad monumentum. Et ipsius Dei semel, quando Maria hortulanum putavit, et nunc iterum cum eis occurrit, ut eas ipsa repentio confirmaret. Venit ergo Maria Magdalena, nuntians discipulis, et aliae quae cum ea fuerant, quas Lucas commemorat. Plures quidem fuerunt apparitiones, quod innuit Paulus dicens: Visus est Jacobo, deinde visus est plusquam quingentis fratribus simul (I Cor. XV) . Sed decem legimus in Evangeliis, quinque in ipso die resurrectionis. Primo apparuit Mariae Magdalenae flenti ad monumentum. Postea eidem Mariae et alii Mariae, regredientibus nuntiare apostolis. Tertio Simoni. Quarto Cleophae et socio ejus. Quinto illis reversis et narrantibus quomodo cognoverunt eum in fractione panis, apparuit januis clausis, ubi Thomas aberat. Sexto post dies octo, quando cum eis erat Thomas. Septimo piscantibus ad mare Tyberiadis. Octavo in monte Galilaeae qui longe erat ab Jerusalem. Nono recumbentibus undecim quo die ascendit. Decimo viderunt eum jam non in terra positum, sed elevatum in aera, coelosque petentem, dicentibus angelis: Sic veniet, quemadmodum vidistis eum euntem in coelum (Act. I) .
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 S. Hieron. Comment. in Matth. lib. I, c. I, vers 12 seq., edit. Migne.

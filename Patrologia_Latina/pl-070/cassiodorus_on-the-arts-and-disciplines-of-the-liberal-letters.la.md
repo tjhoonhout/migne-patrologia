@@ -1,17 +1,17 @@
 ---
-id: pl.070.3503
-sigla: pl.70.on-the-arts-and-disciplines-of-the-liberal-letters
+id: pl.070.3503.la
+work: pl.070.3503
 title: "On the Arts and Disciplines of the Liberal Letters"
-work: "On the Arts and Disciplines of the Liberal Letters"
 creator: "Cassiodorus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3503.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # On the Arts and Disciplines of the Liberal Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Cassiodorus  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 De artibus et disciplinis liberalium litterarum
 M. AURELII CASSIODORI DE ARTIBUS AC DISCIPLINIS LIBERALIUM LITTERARUM.
@@ -424,7 +423,7 @@ Epichirema est, quod superius diximus, descendens de ratiocinatione latior excur
 Tripertitus epichirematicus syllogismus est qui constat membris tribus, id est propositione, assumptione, conclusione.
 
 
-[1165C] {#pl.70.1165c}
+[1165C] {#pl.70.1165c.2}
 Quadripertitus est qui constat membris quatuor: propositione, assumptione et una propositionis sive assumptionis conjuncta probatione et conclusione.
 Quinquepertitus est qui constat membris quinque, id est propositione, et probatione, assumptione, et ejus probatione et conclusione. Hunc Cicero ita facit in Arte rhetorica: Si deliberatio et demonstratio genera sunt causarum, non possunt recte partes alicujus generis causae putari. Eadem enim res, alii genus, alii pars esse potest: idem genus et pars esse non potest, vel caetera, quousque syllogismi hujus membra claudantur. Sed videro quantum in aliis partibus lector suum exercere possit ingenium.
 
@@ -1445,5 +1444,5 @@ Caetera vero, quae se ad cognitionem siderum conjungunt, id est ad notitiam fato
 Mundi quoque figuram curiosissimus Varro longae rotunditati in Geometriae volumine comparavit, formam ipsius ad ovi similitudinem trahens, quod in latitudine quidem rotundum, sed in longitudine probatur oblongum. Sed nobis sufficit, quantum in Scripturis sacris legitur, tantum de hac arte sentire; [ Haec desunt in mss. ] quia nimis indecorum est hinc humanam sequi sententiam, unde, quantum nobis expedit, divinam noscimur habere doctrinam.
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Hae sunt quaestiones an huic, an cum hoc, an hoc tempore, an hac lege, an apud ipsum. Quidquid praeter istas quinque partes in oratione dicitur, egressio est. Haec παρέκβασις, quoniam a recto dicendi itinere deflectitur quaelibet inserendo. Ubi adversariis omnia conceduntur, et per solas lacrymas supplices defenditur reus. Et si juncta erit, considerandum erit utrum ex pluribus quaestionibus juncta sit, an ex aliqua comparatione. Argumentum est argutae mentis indicium quod per indagationes probabiles rei dubiae perficit fidem, per exempla confirmans, ut est: Noli aemulari in malignantibus, quoniam tanquam fenum, etc.

@@ -1,17 +1,17 @@
 ---
-id: pl.150.4946
-sigla: pl.150.epistle-to-alexander-ii
+id: pl.150.4946.la
+work: pl.150.4946
 title: "Epistle to Alexander II"
-work: "Epistle to Alexander II"
 creator: "Fulk of Corbie"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1432B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4946.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Epistle to Alexander II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Fulk of Corbie  
 **Series**: PL 150  
 **Columns**: 150–1432B  
-
 [150] {#pl.150.150}
 Epistola ad Alexandrum II
 FULCONIS EPISTOLA AD ALEXANDRUM II PAPAM De Corbeiae libertate ab episcopo Ambianensi vexata (MABILL., Annal. Bened., IV, 622)

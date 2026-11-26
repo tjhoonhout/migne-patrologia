@@ -1,17 +1,17 @@
 ---
-id: pl.163.548
-sigla: pl.163.letters
+id: pl.163.548.la
+work: pl.163.548
 title: "Letters"
-work: "Letters"
 creator: "Arnaldus of Saint-Pierre-le-Vif, Sens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1476B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/548.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Arnaldus of Saint-Pierre-le-Vif, Sens  
 **Series**: PL 163  
 **Columns**: 163–1476B  
-
 [163] {#pl.163.163}
 Epistolae
 ARNALDI ABBATIS EPISTOLAE.

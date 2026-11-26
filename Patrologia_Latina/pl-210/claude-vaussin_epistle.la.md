@@ -1,17 +1,17 @@
 ---
-id: pl.210.8682
-sigla: pl.210.epistle
+id: pl.210.8682.la
+work: pl.210.8682
 title: "Epistle"
-work: "Epistle"
 creator: "Claude Vaussin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
+authority-type: father
+edition: "PL 210"
 columns: "210"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8682.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.210.colN}"
 **Author**: Claude Vaussin  
 **Series**: PL 210  
 **Columns**: 210  
-
 [210] {#pl.210.210}
 Epistola
 EPISTOLA PERILLUSTRIS, REVERENDISSIMI ET EXIMII DOMINI D. CLAUDII VAUSSIN S. theologiae doctoris, abbatis Cistercii et universi ordinis Cisterciensis generalis upremi. Qua post approbationem Bibliothecae Scriptorum sacri Cisterciensis ordinis, anno 1649 publicatae, ejusdem auctorem hortatur ad aliorum operum suorum editionem, specialiter autem ad recognitionem Operum B. Alani, Cisterciensis conversi.

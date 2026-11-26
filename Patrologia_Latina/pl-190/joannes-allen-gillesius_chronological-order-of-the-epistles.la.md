@@ -1,17 +1,17 @@
 ---
-id: pl.190.5186
-sigla: pl.190.chronological-order-of-the-epistles
+id: pl.190.5186.la
+work: pl.190.5186
 title: "Chronological Order of the Epistles"
-work: "Chronological Order of the Epistles"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1508"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5186.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Chronological Order of the Epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 190  
 **Columns**: 190–1508  
-
 [190] {#pl.190.190}
 Ordo chronologicus epistolarum
 ORDO CHRONOLOGICUS EPISTOLARUM S. THOMAE, GILBERTI FOLIOT, ET ALIORUM.

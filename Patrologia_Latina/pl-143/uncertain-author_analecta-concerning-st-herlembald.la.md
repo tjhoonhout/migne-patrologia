@@ -1,17 +1,17 @@
 ---
-id: pl.143.754
-sigla: pl.143.analecta-concerning-st-herlembald
+id: pl.143.754.la
+work: pl.143.754
 title: "Analecta concerning St. Herlembald"
-work: "Analecta concerning St. Herlembald"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1504A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/754.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Analecta concerning St. Herlembald
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Uncertain author  
 **Series**: PL 143  
 **Columns**: 143–1504A  
-
 [143] {#pl.143.143}
 Analecta de S. Herlembaldo
 ANALECTA DE S. HERLEMBALDO Ex antiquis chronologis apud Puricellum.

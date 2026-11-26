@@ -1,17 +1,17 @@
 ---
-id: pl.199.5369
-sigla: pl.199.ancient-statutes-of-the-church-of-lyon
+id: pl.199.5369.la
+work: pl.199.5369
 title: "Ancient statutes of the Church of Lyon"
-work: "Ancient statutes of the Church of Lyon"
 creator: "Guichard of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5369.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Ancient statutes of the Church of Lyon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Guichard of Lyon  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Antiqua statuta ecclesiae Lugdunensis
 ANTIQUA STATUTA ECCLESIAE LUGDUNENSIS A GUICHARDO ARCHIEPISCOPO RENOVATA.(D. Edm. MARTEN., De antiquis Ecclesiae ritibus, III, 223, ex ms. domini de Montevert dapiferi Ecclesiae Lugdunensis.)
@@ -591,5 +590,5 @@ Aliae auctoritates.
 Exemplum ostendo vobis. Meministis, filii et socii, quemdam tunicum corpore non mente, cum sedulis se videretur commendare officiis, hoc solo tamen in clero a me non receptum, quod passim gestus plurimum dedecerent; alterum quoque cum in clero recepissem, jubere me nunquam mihi praeiret, quia velut quidam insolentis incessus verbere meos oculos feriret, idque dixi dum redderetur post offensam muneri: Hoc solum excepi. Hoc solum excepi, nec fefellit sententia, utique enim ab ecclesia recessit, ut qualis incessu prodebatur, talis perfidia animi demonstraretur. Nam alter Arianae infestationis tempore fidem deseruit, alter pecuniae studio ne judicium subiret sacerdotale, se esse nostrum negavit. Lugebat in illo incessu imago levitatis, species quaedam scurrarum percursantium. Sunt etiam aliqui qui sensim ambulando imitantur histrionicos gressus, et quasi quaedam fercula pomparum et statuarum status imitantium, ut quotiescunque gradum transierint modulos quosdam servare videantur. Nec cursum ambulare honestum arbitror, nisi cum causa exigit alicujus periculi vel justa necessitas; omnes enim servientes in Ecclesia Lugdunensi debent gressus suos probabiles ostendere, in quibus etiam spiritus maturitatis, gravitatis, auctoritatisque pondus, tranquillitatisque vestigium, humile debet in cunctis apparere. Et si clerici deservientes in Ecclesia Lugdunensi studere neglexerint in gressibus ordinationis Ecclesiae Lugdunensis, quomodo addiscant ordinem et dignanter deserviant ecclesiam quam digne et laudabiliter deservire tenentur, dum praesentes in claustro permanserint, Deum et sanctos offendunt, et statuta sanctorum Patrum vilipendunt, et peccatum inobedientiae incurrunt, et sententiam primi parentis cui dictum est: Morte morieris (Gen. II) , quia obediens mandatis meis non fuisti, sine dubio poterunt non immerito formidare. Et propter hoc praedicta sancta statuta et ordinationes a sanctis Patribus editas inviolabiliter observare tenentur, tanquam boni et veri filii obedientiae.
 
 
-[199] {#pl.199.199}
+[199] {#pl.199.199.2}
 Id est invitatoriis.

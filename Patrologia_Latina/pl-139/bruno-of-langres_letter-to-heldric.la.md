@@ -1,17 +1,17 @@
 ---
-id: pl.139.3400
-sigla: pl.139.letter-to-heldric
+id: pl.139.3400.la
+work: pl.139.3400
 title: "Letter to Heldric"
-work: "Letter to Heldric"
 creator: "Bruno of Langres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1533A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3400.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Letter to Heldric
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Bruno of Langres  
 **Series**: PL 139  
 **Columns**: 139–1533A  
-
 [139] {#pl.139.139}
 Epistola ad Heldricum
 BRUNONIS LINGONENSIS EPISTOLA AD HELDRICUM SEU HILDRICUM ABBATEM S. GERMANI ANTISSIODORENSIS. Fragmentum.(Edidit D. MARTENE, Thes. Anecd. I, 107, ex ms. Oratorii Trecensis.)

@@ -1,17 +1,17 @@
 ---
-id: pl.143.6385
-sigla: pl.143.charters
+id: pl.143.6385.la
+work: pl.143.6385
 title: "Charters"
-work: "Charters"
 creator: "Leodegar of Vienne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6385.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Leodegar of Vienne  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Chartae
 LEODEGARII CHARTAE.
@@ -67,5 +66,5 @@ Notitia Viennensis monetae, quae facta est inter Leodegarium Viennensum archiepi
 Data per manus Bosonis ad vicem domni cancellarii et primiscrinii II Kal. Decembris, luna XVI, feria IV, Heinrico secundo rege, nondum imperatore, Caesaris et imperatoris filio, hujus domnae marchionissae genero. Recepta per manus domni archiepiscopi Leodegarii.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Insignis abbatia in urbe Viennensi, quae tandem ad canonicos saeculares transiit. Pontius aut Romanensis aut S. Theuderii abbas exstitisse videtur. Dothmarus praefuit monasterio S. Andreae inferiori. Notandus hic locus de patre Leodegarii archiepiscopi, cujus nomen hactenus ignorabamus, ut et fratris ejus Willelmi, quos, cum ante Humbertum comitem subscripserint, magnae nobilitatis fuisse conjicimus. Vulgo Athanacensis monasterii, qui abbas desideratur in vulgatis indicibus valde imperfectis. Hodricus seu Udricus fuit abbas insulae Barbarae, vel Odericus abbas Jurensis S. Claudii. Hunc Eugenium suspicor fuisse abbatem Savigniensis S. Martini monasterii. Id est ecclesiae cathedralis quae S. Mauricio sacra est.

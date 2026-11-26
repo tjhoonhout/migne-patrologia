@@ -1,0 +1,63 @@
+---
+id: pg.093.3968.la
+work: pg.093.3968
+title: "Notice on Hesychius of Jerusalem"
+creator: "PG 93 (anthology)"
+language: la
+original-language: yes
+authority-type: father
+edition: "PG 93"
+columns: "782–788"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3968.xml)"
+status: current
+anchors: "migne-column — {#pg.93.colN}"
+---
+
+# Notice on Hesychius of Jerusalem
+
+**Author**: PG 93 (anthology)  
+**Series**: PG 93  
+**Columns**: 782–788  
+[782] {#pg.93.782}
+
+### HESYCHIUS HIEROSOLYMITANUS PRESBYTER
+
+### NOTITIA.
+
+### I. (Ex FABRIC. Biblioth. Græca, t. VII, p. 548 edit. Harless.)
+Hesychius, presbyter Hierosol. (a), quem Theophanes, pag. 71, ad annum Theodosii Jun. VII, scribit διδασκαλίας sive Litterarum sacrarum doctrina floruisse, ejusque obitum refert, pag. 79, ad annum Theodosii XXVI, Christi 433. Eumdem Græci in Menologio 28 Martii scribunt exhausisse fontes omnes scientiæ et sapientiæ, et omnem Scripturam interpretatum esse ac perspicue explicasse, atque ad multorum utilitatem proposuisse. Ejusdem meminit Cyrillus in Vita S. Euthymii. Confer Henschenium tom. III, ad 28 Martii, pag. 713. De Hesychii Hierosol. scriptis non repetam quæ erudite Labbeus Caveusque. Tantum notabo I.) στιχηρὸν ejus sive κεφάλαια in XII prophetas minores cum Latina versione sua edidisse Conradum Rittershusium in Asse fatidico, sive XII prophetis, metaphrasi Latina donatis, Ambergæ, 1604, 8. Confer de illis κεφαλαίοις Richardi Simonis Epistolas criticas, Gallice excusas, Basileæ, pag. 75 seq. Laudantur et ejus Scholia in Ezechielem ac Jobum, atque Conradus Clauserus Præf. ad Procopium Gazæum in Pentateuchum : Utinam, inquit, haberemus Hesychii Scholia in Ezechielem atque adeo omnes prophetas. Incredibile dictu est quantum lucis accessurum esset propheticæ lectioni. Minores prophetas cum commentariis Theodoreti et Hesychii exstare in codice regis Paris. 1892 testatur Montfauconus, pag. 316 Palæographiæ Græcæ. II ) Hesychium Hierosol. in Psalmos e ms. Veneto edere promisit Anselmus Bandurius, et codicis illius initio mutili, meminit laudatus Montfauconus in Diario Italico, pag 46. Habeo et ipse Homilias quasdam Græcas mss. in Psalmos (b), quas alii codices Chrysostomo, alii rectius He-
+
+
+[784] {#pg.93.784}
+sychio tribuunt. Proœmium Hesychii in Psalmos fuit apud Jac. Sadoletum, qui de eo ita in epist. ad Erasmum: De Hesychio quod quæris, habueram psalmorum Græcorum librum, vetustate insignem: in eo proœmium Hesychii luculente scriptum in eam sententiam, ut probare conaretur omnes psalmos Davidis esse. Is liber mihi cum cæteris omnibus periit. Reliqua sunt apud me Græca Collectanea in Psalmos, incerto auctore, scripta non tam copiose quam eleganter, quibus præcipue utor: in iisdem interdum citatur Hesychius (c). III.) Libri VII explanationum allegoricarum in Leviticum (d) ad diaconum Eutychianum Latine quidem tantum exstant, laudati pridem Amalario, Rabano, Strabo, aliisque, et editi Basil. 1527, fol. Paris. 1581, 8, et in Bibliothecis Patrum: sed videntur utique scriptoris esse Græci, Hesychii nempe, ut titulus habet, Hierosolymitani (e) presbyteri, versi Latine ab interprete, nescio quo, Hesychius enim Salonitanus ut is fuerit, nihil est necesse, qui verba S. Scripturæ ex Hieronymi versione ascripsit. Confer Richardum Simonem in censura Bibliothecæ divinæ Hieronymianæ, Gallice edita pag. 35 seq., 40 seq. et in Epistolis criticis, pag. 69 seq., et tom. IV Bibl. criticæ, pag. 55; Salmasium De transsubstantiatione, pag 57; Edm. Albertinum, De Eucharistia, pag. 847; Labbeum, De scriptoribus ecclesiasticis, tom. I, pag. 633 seq. et Antonium Arnaldum in scripto Gallico: Tradition de l’Eglise touchant l’Eucharistie, tom. IV de la Perpétuité de la foi, pag. 21 seq. IV.) Sermo de resurrectione, in codice Regio Paris. (f) fertur sub titulo Ἡσυχίου τοῦ Θεολόγου, uti Trithemius et Sixtus Senensis, nescio quo auctore, Hesychium presb. Hierosol. tradunt Gregorii Nazianzeni, qui Theologi nomine communiter venit, fuisse discipulum. Eadem secunda de Paschate legitur inter Homilias Greg. Nysseni, sed stylo (g), ut observat Combefisius, prorsus abhorrente, qui illam cum altera (h) De hora, qua crucifixus est Dominus, Latine ex versione sua dedit etiam in Bibl. concionatoria. In eadem et in Supplemento Bibliothecæ Patrum Paris. tom. I, pag. 821 et tom. XII, Lugd. pag. 190, exstat Latine Carolo Fabiano interprete, Oratio in S. Andream apostolum, de qua Photius cod. 269 (i), licet Thomas ibi pro Andreæ nomine legatur. Græce habuit Allatius, incipit: Σάλπιγξ ἡμᾶς ἀποστολικὴ πρὸς πανήγυριν ἤθροισε. V.) Hesychii, presb. Hierosol. Historia ecclesiastica (k), respicitur in Chron. Alex. pag. 371, ubi Hesychius citatur cum Sozomeno et Theodoreto, ubi de rebus Theodori Mopsuesteni sermo est. VI.) Vita Longini centurionis et duorum sociorum martyrum, quæ ex ms. Vaticano 1190, p. 117, exhibetur ab Henschenio tom. II, ad 15 Martii; Græce,
+
+
+[786] {#pg.93.786}
+pag. 736, et Latine, pag. 386, non videtur, ut editor voluit, Hesychii, presbyteri Hierosol., illius qui sub Theodosio Juniore vixit, sed longe junioris scriptoris. Confer Tillemontium Memor. hist. eccl. tom. I, pag. 254 (l). VII.) Allatius sub Hesychii Hierosol. nomine habuit Homiliam Hesychii, Hierosol. presb., Εἰς τὴν ὑπαπαντὴν incipit: Ἡ μὲν ἑορτὴ λέγεται καθαράτων. [Exstat in cod. Paris. bibl. publ. 1185 A, et 1504, n. 3, in cod. Augustano. Vid. Reiseri Cat. codd. pag. 9. HARL.]
+In SS. Apostolos Petrum et Paulum, incipit: Καλὸν μὲν τὸ ῥόδον τῆς ἐαρινῆς. [Vid. infra in vol. VIII, p. 134. vet. ed.]
+In S. Procopium martyrem; incipit: Προκοπίῳ τὴν θυσίαν ὁ Χριστὸς ἐστεφάνωσεν ταῦρον αὐτὸν ἰδών. [Vid. infra, vol. VII, p. 138, vet. ed.]
+In S. Lazarum quadriduanum; incipit: Δεῖπνον ἡμῖν πολυτελὲς Λάζαρος αὖθις. FABR. — Exstat in cod. Ambros. Mediolan. teste Montfauc. Bibl. biblioth. mss. tom. I, pag. 498 A. — In cod. Paris. — In cod. Cæsar. Vindob. cod. 32, n. 20. V. Lambec. Comm. tom. VIII, pag. 745. HARL.
+VIII.) De fragmento Homiliæ in Natalem Christi dictum, supra, cap. 4, pag. 145 ed. vet. [452], n. de append. chronici Cangian. Ex illo Hesychii sermone pars in cod. Paris. 854, n. 7. — In cod. Medic. 6, n. 6, plut. 4 (Bandin. Cat. cod. Gr. 1, pag. 525). — In cod. Colbert. Vid. Montfauc. Bibl. bibliothecar. mss. II, pag. 1150 B, C. Præter ea citantur:
+Serm. in Jacobum, Jesu fratrem, et in Davidem θεοπάτορα a Photio, cod. 275. Vid. infra, vol. IX, pag. 502.
+In Conceptionem Prodromi, ms. initio mutila, in Montfauc. Bibl. Coislin. p. 196.
+B. Mariæ Laudatio, in cod. bibl. publ. Paris. 1173, n. 5. Duæ illius laudationes editæ sunt a Ducæo et in Bibl. Patrum Paris. Vide infra inter Elogia sanctorum, vol. IX, pag. 111, in Salutationem ab angelo factam Sermo.
+De æneo serpente libri IV, ap. Photium cod. 51. Vid. infra, vol. IX, p. 390.
+Sermo in Bethleem et in pastores ac magos, ipsumque incarnatum J. Chr., ineditus, in cod. Taurinensi 135, n. 46. Vid. Catal. codd. Gr. Taur. pag. 231.
+De vita J. Chrysostomi, in cod. Taurin. 320, fol. 50. Vid. Cat. cit. p. 399.
+Opusculum De inferno et pœnis inferorum. In cod. bibl. publ. Paris. 1140, n. 7.
+De adventu Dom. J. Chr. doctrina apostolica, ex Eusebio, Hesychio, etc., in cod. Th. Gale, n. 5940, Cat. codd. Angl., etc. II, pag. 188; et ibid. vol. I, p. 43.
+Hesychii homiliæ aliquot De tranquillitate animi, De puritate et custodia ejus, inter codd. Oliv. Cromwelli, 289, n. 32. HARL. (m).
+
+### II. (EX COMBEFIS. Bibliotheca concionatoria, Tom. I, p. 17.)
+Longam disputationem texit R. P. Labbe de Isicio, quem Hesychium malit, occasione librorum in Leviticum, qui illius nomine prænotantur; mihi paucioribus agendum est, brevique aperiendum, quid rebus sic obscuris, de horum quos produco Hesychii nomine Sermonum ac Tractatuum auctore, vero similius. Eruditum magnique nominis Hesychium Græcis habitum denotat cognomen τοῦ Θεολόγου, quod in Regio codice illi tribuitur (secundo puto post Gregorium Theologum) Oratione illa de resurrectione, quam ex illo ejus nomine produco; cum esset secunda inter orationes Gregorii Nysseni de Paschate, etsi stylo prorsus abhorrente. Magni habitum virum etiam suadet quod Theophanes tam studiose ejus tum promotionem, tum obitum Annalibus suis consignanda putaverit; ipsamque adeo doctrinæ claritatem, Theodosii anno viet xxvi, quodque item Cyrillus in Vita Euthymii, Hesychium presbyterum Hierosolymitanum virum divinum, Euthymio familiarem fuisse tradit: obiit autem ille anno 472, sive 473; ex quibus conficitur non esse Hesychium hunc presbyterum, illum ipsum, qui sancti Gregorii Papæ ætate Hierosolymorum episcopus fuit. Cum itaque codices non episcopum, sed presbyterum ubique prænotatum habeant, errore labuntur qui et confundunt, et episcopo Hierosolymitano ejusmodi orationes contra codicum fidem assignant. Num satis stylo conveniat, inter illam de resurrectione ac reliquas in sanctam Virginem inque Andream apostolum, ejus Orationes, aliorum esto judicium. Illa de sancto Andrea obscurior ab interprete, ac quod Latine solum prodiit. Observaveram hanc ipsam in Andream Orationem, eam esse, quæ apud Photium tmem. 269 errore librarii in B. Thomam apostolum inscribitur: quod ipsum postea legi R. P. Labbe observasse: nam ante non legeram, cum longa pro marginis angustiis notatione seu scholio, interpretis, qui non observaverat, suffixi oscitantiam. In Jacobum fratrem Domini et Davidem Christi patrem, Photii tmem. 275. In Leonis Allatii syntagmate, notatur Hesychii presbyteri Hierosolymitani Oratio εἰς τὴν ὑπαπαντὴν, cujus
+
+
+[788] {#pg.93.788}
+exordium, Ἡ μὲν ἑορτὴ λέγεται Καθαρσίων, Festum Purificationis dicitur. Item, in sanctos apostolos Petrum et Paulum, cujus initium, Καλὸν μὲν τὸ ῥόδον τῆς ἐαρινῆς. In sanctum Procopium martyrem, etc. Ad hæc meminit Photius cod. 51, et Hesychii presbyteri Constantinopolitani, qui de serpente æneo Sermones quatuor seu libros spisso volumine scripserit, dramatica scilicet oratione, ac quæ dialogismis conferta sit; quod genus dicendi Græcis cum antiquis tum recentioribus paulo frequentius; quo tamen graviores in eis auctores parcius, aut nunquam utantur (n).
+
+### III. (Ex GALLAND. Vet. Patrum Biblioth. t. XI, p. VII.)
+Hesychius, Hierosolymitanus præsbyter, ut habet Menologium Græcorum (o), πᾶσαν Γραφὴν εἰς ἄκρον ἐκμελετήσας, ἐπλούτησε γνῶσιν εἰς Θεόν · Scripturam omnem commentando perfecte assecutus, divina scientia dives fuit. Paucisque interjectis : Ἤντλει πηγὰς γνώσεως καὶ σοφίας · ὅθεν καὶ πᾶσαν Γραφὴν ἡρμήνευσέ τε καὶ διεσάφησε, καὶ εἰς πολλῶν προὔθηκεν ὠφέλειαν. Ἐντεῦθεν γενόμενος τοῖς πᾶσι περιβόητος καὶ θαυμαστὸς, καὶ τὸν Θεὸν παντοίως θεραπεύσας, πρὸς αὐτὸν ἀνέδραμεν χαίρων. Id est : Fontes hausit scientiæ et sapientiæ : unde et omnem Scripturam interpretationibus dilucidis explanavit, quas et ad multorum utilitatem edidit. Quamobrem celeberrimus apud omnes atque admirabilis effectus, ubi per omnia Deo serviisset, lætus ad eum convolavit. In eamdem sententiam de sacra Hesychii eruditione accipiendus Theophanes, dum ait ad annum Theodosii Junioris VII, Christi 414 (p) : Τῷ δ' αὐτῷ ἔτει ἤνθει ταῖς διδασκαλίαις Ἡσύχιος, πρεσβύτερος Ἱεροσολύμων. Hoc eodem anno Hesychius Hierosolymorum presbyter, sacrarum litterarum doctrina florebat. Porro idem auctor supremum Hesychii diem refert ad annum ipsius Theodosii Junioris XXIV, Christi 433, quo etiam Valentinianum duxisse uxorem Eudoxiam scribit (q) : Τῷ δ' αὐτῷ ἔτει Ἡσύχιος πρεσβύτερος Ἱεροσολύμων ἐτελεύτησε. Eo ipso anno Hesychius, presbyter Hierosolymitanus, e vivis excessit. Socrates tamen Valentiniani nuptias cum Eudoxia celebratas fuisse tradit Isidoro et Senatore consulibus (r), anno scilicet Christi 436. Ad hunc Socratis locum Valesium consulas velim, cujus sententiam Pagius minus recte accepisse videtur (s). Cæterum de Hesychio erudite, ut assolet, pluribus edisserit cl. Mazochius (t).
+
+### IV. (Ex COTELERII Eccles. Græc. Monum. tom. III, 521.)
+Hierosolymorum presbyter Hesychius, vir doctrina et eloquentia pollens, Pater quinti Ecclesiæ sæculi, plurima scripsit, exegetica, homiliatica, moralia et ascetica, necnon Historiam ecclesiasticam, quæ citatur Collatione 5 synodi quintæ, Pelagii II, epist. 7, n. 13; in Edicto Justiniani de fide orthodoxa, sub finem. Ex illius operibus multa edita sunt, etiam in Catenis, multa inedita, quæ inter memorantur ab Usserio Hypotheses in libros sacros, a Possino Commentarius in duodecim prophetas, ab aliis alia. Nos quoque non pauca e variis mss. collegimus, eaque in lucem emissuros polliceremur, nisi jam longioris vitæ spes decollasset. Quare volentibus lampada tradere cogimur. Cæterum Hesychianæ evangelicæ consonantiæ fragmentum habes t. I Auctarii Combefisiani, col. 773, et alterum inferius.

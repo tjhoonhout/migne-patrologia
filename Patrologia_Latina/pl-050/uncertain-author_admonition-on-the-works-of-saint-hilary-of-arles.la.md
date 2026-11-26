@@ -1,17 +1,17 @@
 ---
-id: pl.050.705
-sigla: pl.50.admonition-on-the-works-of-saint-hilary-of-arles
+id: pl.050.705.la
+work: pl.050.705
 title: "Admonition on the Works of Saint Hilary of Arles"
-work: "Admonition on the Works of Saint Hilary of Arles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50–1248D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/705.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Admonition on the Works of Saint Hilary of Arles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Uncertain author  
 **Series**: PL 50  
 **Columns**: 50–1248D  
-
 [50] {#pl.50.50}
 Admonitio
 ADMONITIO IN S. HILARII ARELATENSIS OPUSCULA.

@@ -1,17 +1,17 @@
 ---
-id: pl.040.118
-sigla: pl.40.on-friendship
+id: pl.040.118.la
+work: pl.040.118
 title: "On Friendship"
-work: "On Friendship"
 creator: "Aelred of Rievaulx"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/118.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Friendship
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Aelred of Rievaulx  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De amicitia
 DE AMICITIA LIBER UNUS.
@@ -28,7 +27,7 @@ DE AMICITIA LIBER UNUS.
 CAPUT PRIMUM. Libri hujus scribendi occasio.
 
 
-[0831] {#pl.40.0831}
+[831] {#pl.40.831}
 Cum essem adhuc puer in scholis, et sociorum meorum me gratia plurimum delectaret, inter mores et vitia quibus illa aetas periclitari solet, tota se mens mea dedit affectui, et devovit amori: ita ut nihil mihi dulcius, nihil jucundius, nihil utilius, quam amari et amare videretur. Itaque inter diversos amores et amicitias fluctuans, rapiebatur animus huc atque illuc; et verae amicitiae legem ignorans, ejus saepe similitudine fallebatur. Tandem venit mihi in manus liber quem de Amicitia Tullius scripsit, qui statim mihi et sententiarum gravitate utilis, et eloquentiae suavitate dulcis apparebat. Et licet nec ad illud amicitiae genus me videbam idoneum, gratulabar tamen quamdam me amicitiae formulam reperisse, ad quam animi mei 1 et affectionum valerem revocare discursus. Cum vero placuit bono Domino meo corrigere devium, elisum erigere, salubri contactu mundare leprosum, relicta spe saeculi, ingressus sum monasterium: et statim legendis sacris Litteris operam dedi, ubi mellifluum Christi nomen meum sibi totum vindicavit affectum 2 : ita quod nihil aliud potest mihi sapidum esse vel lucidum.
 
 ### CAPUT II. Inter quos sit amicitia vera.
@@ -38,12 +37,12 @@ Constat mihi, Tullium verae amicitiae ignorasse virtutem, cum ejus principium fi
 ### CAPUT III. Amicitia triplex: carnalis, mundialis, spiritualis et vera.
 
 
-[0833] {#pl.40.0833}
+[833] {#pl.40.833}
 CAPUT III. Amicitia triplex: carnalis, mundialis, spiritualis et vera.
 Amicitia itaque alia carnalis, alia mundialis, alia spiritualis. Carnalem creat vitiorum consensus, mundialem spes quaestus accendit: spiritualem inter bonos vitae, morum, studiorumque similitudo conglutinat. Exordium carnalis amicitiae ab affectione procedit, quae instar meretricis divaricat pedes suos omni transeunti, sequens aures et oculos suos per varia fornicantes: per quorum aditus usque ad ipsam mentem pulchrorum corporum vel rerum voluptuosarum infertur imago, quibus ad libitum frui, putat esse beatum; sed sine socio, minus existimat esse jucundum. Tunc motu, nutu, verbis, obsequiis animus ab animo captivatur; et accenditur unus ab altero, et conterminantur 7 in unum, ut inito foedere miserabili, quidquid sceleris, quidquid sacrilegii est, alter agat et patiatur pro altero: nihilque hac amicitia dulcius arbitrantur, vel judicant justius, idem velle et idem nolle sibi existimantes amicitiae legibus imperari. Haec amicitia nec deliberatione suscipitur, nec judicio probatur, nec regitur ratione; sed secundum impetum affectionis per diversa raptatur: non modum servans, non honesta procurans, non commoda incommodave prospiciens; sed ad omnia inconsiderate, indiscrete, leviter immoderateque progrediens. Idcirco quibus agitata furiis a semetipsa consumitur, eadem levitate resolvitur, qua contrahitur. Amicitia mundialis, quae rerum vel bonorum temporalium cupidine parturitur, semper est plena fraudis atque fallaciae; nihil in ea certum, nihil constans, nihil securum: semper cum fortuna mutatur, et sequitur marsupium. Unde Salomon dicit: Est amicus secundum tempus, et non permanebit in tempore tribulationis (Eccli. VI, 8) . Tolle spem quaestus, et statim desinet esse amicus. Unde quidam: Non est personae, sed prosperitatis amicus Quem fortuna tenet dulcis, acerba fugat.
 
 
-[0834] {#pl.40.0834}
+[834] {#pl.40.834}
 Amicitia spiritualis, quam veram dicimus, non utilitatis cujusque mundialis intuitu, non qualibet extra nascente causa, sed ex propriae naturae dignitate, et humani pectoris sensu desideratur; ita ut fructus ejus praemiumque non sit aliud quam ipsa. Unde Dominus in Evangelio, Posui vos, inquit, ut eatis, et fructum afferatis (Joan. XV, 16) ; id est, ut invicem diligatis. In ipsa namque vera amicitia itur proficiendo, et fructus capitur perfectionis illius dulcedinem sentiendo. Vera charitas amicitia nuncupatur, ut omne vitium excludatur. Cum benevolentia dicitur, ipse consensus 8 amandi, qui cum quadam dulcedine movetur, interius exprimitur. Ubi talis est amicitia, ibi idem velle, et idem nolle; tanto dulcius, quanto sincerius; tanto suavius, quanto sacratius; ubi sic amantes nihil possunt velle quod dedeceat, nihil quod expediat nolle. Hanc amicitiam prudentia dirigit, justitia regit, fortitudo custodit, temperantia moderatur.
 
 ### CAPUT IV. Amicitiae origo et progressus.
@@ -57,14 +56,14 @@ CAPUT V. De amicitiae fructibus.
 ### CAPUT VI. Osculum corporale quando adhibendum. Osculum spirituale.
 
 
-[0835] {#pl.40.0835}
+[835] {#pl.40.835}
 CAPUT VI. Osculum corporale quando adhibendum. Osculum spirituale.
 Est osculum corporale, quod impressione fit labiorum, quod non est ostendendum, nisi certis et honestis causis: ut in signum reconciliationis, quando fiunt amici qui fuerunt inimici; in signum pacis, sicut communicaturi in ecclesia interiorem pacem exteriori osculo demonstrant. In signum dilectionis inter sponsum et sponsam fieri permittitur, vel sicut ab amicis post diuturnam absentiam et porrigitur et suscipitur. In signum catholicae unitatis, sicut fit cum hospes suscipitur. Sed sicut plerique aqua, igne, ferro, cibo et aere, quae naturaliter bona sunt, in suae crudelitatis vel voluptatis satellitium abutuntur; ita perversi et turpes, et hoc bono sua quodam modo flagitia condire nituntur, ipsum osculum tanta turpitudine foedantes, ut sic osculari nihil sit aliud quam adulterari. Porro osculum spirituale proprie amicorum est, qui sub una lege amicitiae tenentur. Non enim fit oris attactu, sed mentis affectu; non conjunctione labiorum, sed commixtione spirituum, castificante omnia Dei spiritu, et ex sui participatione coelestem immittente saporem. Nam ipse hunc sacratissimum inspirat affectum, ut videatur alteri quasi unam animam habere in diversis corporibus. Psalmista: Ecce quam bonum et quam jucundum habitare fratres in unum (Psal. CXXXII, 1) . Anima sic affecta ad osculum intellectuale suspirat, et cum maximo desiderio clamans, Osculetur me osculo oris sui: ut jam terrenis affectibus mitigatis, et omnibus quae de mundo sunt cogitationibus desideriisque sopitis, in solius Christi delectetur osculo, et quiescat amplexu, exsultans et dicens, Laeva ejus sub capite meo (Cant. II, 6) .
 
 ### CAPUT VII. Amicitia quid.
 
 
-[0836] {#pl.40.0836}
+[836] {#pl.40.836}
 CAPUT VII. Amicitia quid.
 Ego amicitiam nihil aliud credo 18 , quam inter duos tantam voluntatum societatem, ut nihil velit unus, quod alter nolit; sed tanta sit inter utrosque in bonis malisque consensio, ut non species, non census, non honor, non quidquam quod alterius sit, alteri denegetur ad fruendum pro voluntate, et ad utendum 19 : ut unusquisque sicut erga se ipsum, sic afficiatur erga proximum, in omni officio et obsequio quod rependant vicem, et fugiantur honores. Inter bonos oriri potest amicitia, inter meliores proficere, consummari autem inter perfectos. Quamdiu enim quemquam in 20 studio malum delectat, et inhonesta honestis praeponit, et ei voluptas gratior est puritate, temeritas moderatione, adulatio correptione; quomodo ad amicitiam eum fas est aspirare, cum ortus ejus ex virtutis opinione procedit? Foedus est amor, nec amicitiae nomine dignus, quo turpe aliquid ab amico exigitur: quod necesse est eum facere, qui necdum vitiis aut sopitis aut depressis, ad quaelibet illicita vel illicitur, vel compellitur. Nulla peccati est excusatio, si amici causa peccaveris. Jonadab quoque amicus Ammon salubrius prohibuisset incestum, quam quod 21 potiretur optato, praebuisset consilium (II Reg. XIII, 5) . Nos bonum hominem dicimus, qui sobrie et juste et pie vivit in hoc saeculo, nihil a quolibet inhonestum petit, nec rogatus praestat: inter tales oriri potest et conservari amicitia.
 
@@ -79,7 +78,7 @@ Est amicitia puerilis, quam vagus et lasciviens creat affectus, sine ratione, si
 ### CAPUT X. Amicitia spiritualis. Vera. Amicitiae fons. Amoris origo.
 
 
-[0837] {#pl.40.0837}
+[837] {#pl.40.837}
 CAPUT X. Amicitia spiritualis. Vera. Amicitiae fons. Amoris origo.
 Primordia amicitiae spiritualis primum intentionis habeant puritatem, rationis magisterium, temperantiae frenum: et sic suavissimus accedens affectus, ita profecto sentietur dulcis, ut esse nunquam desinat ordinatus. Quid sit vera amicitia, nondum novit, qui aliam vult esse mercedem quam ipsam. Nam cum multas et magnas utilitates pariat amicitia fida bonorum, non illam tamen ab istis, sed ab illa istas procedere non ambigimus. Cum in bonis semper praecedat amicitia, sequatur utilitas: profecto non tam 26 parta per amicum, quam amici amor ipse delectat. Nihil est negandum amico; omnia pro eo sustinenda sunt: et vita corporis ponenda est pro amico, ut sanxit divina auctoritas (Joan. XV, 13) .
 27 Fons et origo amicitiae amor est: nam amor sine amicitia esse potest, amicitia sine amore nunquam. Amor vero ex natura, aut ex officio, vel ratione sola, vel solo affectu, nonnunquam ex utroque simul procedit. Ex natura, sicut mater diligit filium. Ex officio, quando ex ratione dati et accepti, quodam speciali affectu conjunguntur. Ex sola ratione, sicut inimicos, non ex spontanea mentis inclinatione, sed ex praecepti necessitate diligimus (Matth. V, 44) . Ex solo affectu, quando aliquis ob ea sola, quae corporis sunt, verbi gratia, pulchritudinem, fortitudinem, facundiam, sibi quorumdam inclinat affectum. Ex ratione simul et affectu, quando is quem ob virtutis meritum ratio suadet amandum, morum suavitate, et vitae laudandae dulcedine in alterius influit animum: et sic ratio jungitur affectui, ut amor ex ratione castus sit, dulcis ex affectu.
@@ -95,7 +94,7 @@ Nec omnes tamen quos diligimus, in amicitiam sunt recipiendi; quia nec omnes sun
 ### CAPUT XIII. De causis dissolvendae amicitiae.--Qui conviciatur autem amico, dissolvit amicitiam. Ad amicum si produxerit gladium, non desperes; si protulerit os triste, non timeas. Est enim reversio ad amicum. Excepto convicio, et improperio, et superbia, et mysterii revelatione, et plaga dolosa; in his omnibus effugiet amicus (Eccli. XXII, 25-27) .
 
 
-[0838] {#pl.40.0838}
+[838] {#pl.40.838}
 CAPUT XIII. De causis dissolvendae amicitiae.--Qui conviciatur autem amico, dissolvit amicitiam. Ad amicum si produxerit 30 gladium, non desperes; si protulerit os triste, non timeas. Est enim reversio ad amicum. Excepto convicio, et improperio, et superbia, et mysterii revelatione, et plaga dolosa; in his omnibus effugiet amicus (Eccli. XXII, 25-27) .
 Convicium quippe laedit famam, charitatem exstinguit. Tanta est enim hominum malitia, ut quidquid ira instigante ab amico jaculatum fuerit in amicum, quasi a secretorum suorum 31 conscio, si non credatur, verum tamen esse clametur: multi enim sicut propriis laudibus, ita in aliorum vituperationibus delectantur. Quid scelestius improperio? quod etiam falsa objectione innocentis faciem miserando rubore perfundit. At superbia quid minus ferendum? quae solum id quod fractae 32 amicitiae subveniendum fuerat, humilitatis et confessionis excludit remedium, reddens hominem audacem ad injuriam, tumidum ad correptionem. Secretorum revelatio, qua nihil est turpius, nihil exsecrabilius, nihil amoris vel gratiae relinquens inter amicos, sed omnia replens amaritudine, et indignationis, et odii, atque doloris felle cuncta aspergens. Salomon: Qui denudat arcana amici, perdit fidem 33 . Quid enim infelicius illo qui perdit fidem, et desperatione languescit? Unde denudare amici arcana, desperatio est animae infelicis (Id. XXVII, 17, 24) . Plaga dolosa est occulta detractio; plaga serpentis est et aspidis mortifera. Salomon: Si mordeat serpens in silentio, nihil eo minus habet qui occulte detrahit (Eccle. X, 11) . Quemcumque in his vitiis assiduum inveneris, cavendus tibi est ille. nec, donec sanetur, eligendus est. Abjuremus convicia, quorum ultor est Deus. Semei David conviciis impetens, a Salomone occisus est (III Reg. I, 44-46) . Infelix Nabal carmelus David servitutem et fugam improperans, a Domino percuti meruit et occidi (I Reg. XXV, 38) . Vitemus et superbiam, et amici gratiam humilitatis beneficio praeveniamus 34 . Ob hanc causam populum, et urbes filiorum Ammon. gladius David et ignis consumpsit (II Reg. X) . Amicorum revelare secreta, sacrilegium est, quo fides amittitur et animae captivatae desperatio importatur: ut patet in Achitophel proditore (Id. XVI, 23) . Detrahere amico, venenum amicitiae putemus, quod Mariae sororis Moysi corpus lepra foedavit, et ejecta est extra castra sex diebus (Num. XII) .
 
@@ -106,7 +105,7 @@ Cavendi sunt etiam instabiles et suspiciosi; quia cum fructus amicitiae sit secu
 ### CAPUT XV. Qui idonei. Amicitia dissuenda, non rumpenda.
 
 
-[0839] {#pl.40.0839}
+[839] {#pl.40.839}
 CAPUT XV. Qui idonei. Amicitia dissuenda, non rumpenda.
 Hic ergo tibi eligendus est in amicum, quem non iracundiae furor inquietet, non instabilitas dividat, non conterat suspicio, non verbositas a debita gravitate dissolvat. Praecipue utile est ut eum eligas, qui tuis conveniat moribus, tuae congruat qualitati. Nam inter dispares mores firma non potest esse amicitia 36 : et ideo sibi convenire debet utriusque gratia. Multi sunt qui his passionibus moventur, sed superiores inveniuntur: quia iracundiam patientia comprimunt, levitatem servata gravitate cohibent, suspiciones dilectionis contemplatione compellunt. Quos in amicitiam quasi extractos 37 assumendos dixerim, qui vitia virtute vincentes, tanto securiuspossidentur, quanto fortius etiam tentantibus vitiisresistere consuerunt. Cavendum est in ipsa electione vel dilectione, ne nimis cito diligamus, maxime indignos. Digni sunt amicitia, quibus inest causa cur diligantur.
 Sed in his qui probati dignique putantur, erumpunt saepe vitia, tam in ipsos amicos, quam in alienos; quorum cum ad amicos redundat infamia, talibus est adhibenda diligentia, ut sanentur. Et si impossibile est, non statim rumpenda est amicitia, sed dissuenda: ut ait quidam, « Dissuendae sunt amicitiae, non rumpendae omnino » (Cicero de Amicitia, n. 76) . Amicitia aeterna est: unde, Omni tempore diligit, qui amicus est (Prov. XVII, 17) . Si te laeserit ille quem diligis, tu tamen dilige. Si talis fuerit ut amicitia retrahatur, nunquam tamen subtrahatur dilectio. Consule quantum potes saluti, 38 prospice famae: nec unquam amicitiae ejus prodas secreta, quamvis ipse tua prodiderit.
@@ -126,7 +125,7 @@ Quatuor probanda sunt in amico: fides, intentio, discretio, patientia. Fides, ut
 ### CAPUT XIX. Fides amicitiae.
 
 
-[0840] {#pl.40.0840}
+[840] {#pl.40.840}
 CAPUT XIX. Fides amicitiae.
 Nihil in amicitia fide praestantius, quae ipsius nutrix videtur et custos. Ipsa se in omnibus adversis et prosperis, laetis et tristibus, jucundis et amaris praebet aequalem: eodem intuens oculo humilem et sublimem, pauperem et divitem, fortem et debilem. Fidelis proprie amicus nihil in amico, quod extra ejus animum, intuetur: virtutem in propria sede complectens, caetera omnia quasi extra eum posita, nec multum probans si adsint, nec cum absint requirens. Ipsa tamen fides in prosperis latet, sed eminet in adversis. In necessitate probatur amicus. Amici divitis multi (Prov. XIV, 20) : sed utrum veri amici sint, interveniens adversitas probat. Salomon: Omni tempore diligit qui amicus est, et frater in angustiis comprobatur (Id. XVII, 17) . Et arguens infidelem, dicit: Dens putridus, et pes lapsus, qui sperat super infideli in die angustiae (Id. XXV, 19) .
 
@@ -146,7 +145,7 @@ Non quandoque in amicis eligendis taedeat esse sollicitum, cum hujus laboris fru
 ### CAPUT XXIII. Non pariter admittendi omnes.
 
 
-[0841] {#pl.40.0841}
+[841] {#pl.40.841}
 CAPUT XXIII. Non pariter admittendi omnes.
 Plerosque omni affectu amplectimur, quos tamen ad amicitiae secreta non admittimus, nec ad consiliorum revelationem. In Evangelio Christus de discipulis suis, quos de servis amicos fecit, ait: Jam non dicam vos servos, sed amicos (Joan. XV, 15) . Ambrosius 40 : Dedit formam amicitiae quam sequamur, ut amici faciamus voluntatem, et aperiamus secreta nostra illi quaecumque in pectore habemus, et illius arcana non ignoremus (De Offic. lib. 3, cap. 21) . Nihil enim occultat amicus: si verus est, effundit animum suum, sicut effundebat mysteria Patris sui Dominus noster Jesus Christus.
 
@@ -161,7 +160,7 @@ Haec est igitur lex in amicitia, ut ab amicis honesta petamus, et pro eis honest
 ### CAPUT XXVI. Quid sibi impendere debeant amici.
 
 
-[0842] {#pl.40.0842}
+[842] {#pl.40.842}
 CAPUT XXVI. Quid sibi impendere debeant amici.
 Sunt in amicitia aliqua in quibus sibi adesse possunt amici. Primum ut solliciti sint pro invicem, orent pro invicem, erubescant alter pro altero, alter gaudeat pro altero, alterius lapsum ut suum doleat. 43 [Suo dilecto suus ille qui diligitur. Inter variabiles fortunae casus et in varietate mutabilium, nihil utique a sapientibus potius, benignius, suavius ac honestius aestimatur, quam veram amicitiam invenire. Quod tenere diligimus, id videndi desiderio aestuamus. Ea namque est vis amoris, ut oculus mentis offerat, quod ardentius mens desiderat. Occurrunt enim notae tuae, verba tua melle condita. Occurrit felicium noctium jucunditas, quae me mihi furantur, et studio, et labori. In media namque lectione te somnio, in somnis amplector te, in amplexibus te amitto, et te et somnio cum sua fallacia discedente. Medere ergo desideriis, medere absentiae; diligentem te dilige, sitque remedium id nostri furoris, ut sciant qui te diligunt me amare. Minus enim amor habet amoris, ubi se sentit qui diligit non amari. Amicorum enim est, invicem sua negotia agnoscere, et suis opportunitatibus mutuam vicissitudinem impendere. Non est amicus, qui amico non subvenit; nec etiam bonus socius, qui socii adversum parum lugeat, alterius profectum non suum aestimet.] Quibus modis impendi 44 potest, erigat pusillanimem, suscipiat infirmum, consoletur tristem, iratum sustineat. Sic oculos vereatur amici, ut nihil quod inhonestum sit agere, nihil quod dedeceat loqui praesumat. Nam quidquid ipse deliquerit, in amicum redundat.
 
@@ -174,5 +173,5 @@ CAPUT XXVIII. Epilogus.
 Praestemus amico quidquid amoris est, quidquid gratiae, quidquid dulcedinis, quidquid charitatis. Subtiles honores 48 et onera illis quos praescripserit ratio, imponamus: scientes quia nunquam vere diligit, cui amicus ipse non sufficit, nisi haec vilia et contemptibilia abjecerit 49 . Cavendum est ne tenerior affectus majores utilitates impediat, dum eos quos ampliori charitate complectimur, si magna spes fructus uberioris elucet, nec absentare, volumus, nec onerare. Haec est enim amicitia ordinata, ut ratio regat affectum, nec tam quid illorum suavitas, quam quid multorum petat utilitas, attendamus. Qui semetipsum non amat, alium amare non potest. Se autem non diligit, qui turpe aliquid vel inhonestum, vel a se exigit, vel sibi impertit. Primum ergo est, ut semetipsum quisque castificet, nihil sibimet indulgens quod indecens sit, nihil subtrahens quod utile sit. Sed quia hic amor multos diligit 50 , ex ipsis eligat quem ad amicitiae secreta lege familiari admittat, in quem copiose suum infundat affectum, denudans pectus suum usque ad inspectionem viscerum, medullarum, cogitatuum et intentionum cordis. Non eligatur secundum affectionis, lasciviam, sed secundum perspicaciam rationis similitudinem morum, et contemplationem virtutum. Sic se impendat amico, ut levitas omnis absit, jucunditas adsit, nec ordinata desint benevolentiae et charitatis obsequia vel officia. Probetur fides ejus, honestas et patientia. Accedat amicorum consiliorum communio, assiduitas parium studiorum, et quaedam conformatio vultuum. Ita electus et probatus nihil velit quod dedeceat, vel petere ab amico, vel praestare rogatus. Amicitiam virtutem putare 51 , non quaestum; adulationem fugere, detestari assentationem; 52 liber in discretione, patiens in correptione, firmus et stabilis in dilectione: utile tunc dolere pro invicem, laborare, onera sua portare, pro altero semetipsum negligere, alterius voluntatem suae praeferre, illius necessitati magis quam suae occurrere, adversis semetipsum opponere et exponere; dulce 53 ad invicem conferre, studia sua mutuo patefacere. Accedit pro invicem oratio, quae in amici memoria tanto efficacius, quanto affectuosius admittitur, profluentibus lacrymis, quas vel timor excutit, vel affectus elicit vel dolor educit. Ita pro amico orans Christum, ipsum desideranter et diligenter intendit: cum subito transiens affectus in affectum, et ipsius Christi dulcedinem tangens, incipit gustare quam dulcis est, et sentire quam suavis. Ita a sancto illo amore, quo amplectitur amicum, ad illum conscendens quo amplectitur Christum, spiritualem amicitiae fructum capit.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Apud Aelredum, amorum meorum. Huc usque ex prologo Aelredi; deinceps usque ad cap. 5, ex primo ejus libro. Apud Aelredum, curet et toleret. Apud Aelredum, et omnia sua esse sentiat quae. Apud Aelredum, qua ipsi animi copulantur et efficiuntur unum de pluribus. Aelredus: Magnarum rerum, ait quidam, etiam. Aelredus, conflantur. Aelredus, sensus. Apud Aelredum, interior mox sensus. Ex Aelredi libro secundo. Aelredus, luminosum. Apud Aelredum, animo. Apud Aelredum, onera sua invicem tollerent, nisi quod unusquisque propriam levius, quam amici portat. Apud Aelredum, gloria. Apud Aelredum, cognitione. Ex Aelredo additae voces, veritas, et, affectus. Aelredus, amoris gradus ad Aliter sentit ac credit Aelredus. Aelredus, abutendum. Aelredus, ex. Aelredus quo. Aelredus addit, tutius; nec habet, cum Tullio. Adde ex Aelredo, aliorum. Aelredus, praeveniat. Adde ex Aelredo, talis ut. Adde hic cum Aelredo, utilitas. Reliqua decerpta sunt ex Aelredi libro tertio. Alias, vel se ab amico impugnari. Alias, soliti. Aelredus, etiamsi produxerit. Supple ex Aelredo, prolatum. Aelredus, quo tactae. Addenda hic et mutanda quaedam ex Aelredo. Alias, repetamus Alias, qua. Ambros. lib. 3 de Off., cap. 21. Apud Aelredum, exercitatiores Adde, ejus. Apud Aelredum interlocutor: Quae sunt, rogo, illa vitia pro quibus amicitiam paulatim dicis esse solvendam? Cui Aelredus: Quinque illa quae ante descripsimus, maxime autem revelatio secretorum, et occulti morsus, etc. Apud Aelredum: De his verbis, ut sanctus ait Ambrosius, dedit, etc. Legendum: Si durum tibi videtur ut dominum praeferre. Vid. Ambros. lib. 3 de Offic., cap. 21. Additamentum collectoris. Abundat verbum, impendi, nec est in Aelredo. Aelr., monendi. Aelr., congruit. Locus corruptus. Aelr., futiles. Aelredus, adjecerit. Alias, colligit. Leg., cum constiterit amicitium eum virtutem putare. Adde, inventusque. Aelr., quam dulce habent.

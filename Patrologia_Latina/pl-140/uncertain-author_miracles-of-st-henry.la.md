@@ -1,124 +1,123 @@
 ---
-id: pl.140.1447
-sigla: pl.140.miracles-of-st-henry
+id: pl.140.1447.la
+work: pl.140.1447
 title: "Miracles of St. Henry"
-work: "Miracles of St. Henry"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
-columns: "140–0139A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 140"
+columns: "140–139A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1447.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Miracles of St. Henry
 
 **Author**: Uncertain author  
 **Series**: PL 140  
-**Columns**: 140–0139A  
-
+**Columns**: 140–139A  
 [140] {#pl.140.140}
 Miracula S. Henrici
 MIRACULORUM S. HENRICI PARS PRIMA.
 1. Anno Dominicae incarnationis MXXV, ab Urbe condita millesimo septingentesimo septuagesimo sexto Chunradus ex regni primoribus unus, sed regno antea per rebellionem adversus, Principibus pro ejus electione discordantibus, Aribone autem Moguntino Archiepiscopo, et Eberhardo Babenbergensi Praesule sibi faventibus, octogesimo quinto loco ab Augusto regnum suscepit et annis XV regnavit. Sublimatus autem in regni sede, consilio Brunonis Augustensis Episcopi, fratris Henrici imperatoris, qui semper, ut supra dictum est, felicibus ejus invidebat actibus, Babenbergensem episcopatum meditabatur destruere. Quia idem Bruno Episcopus promisit reginae Gisilae, omnia praedia hereditario jure ad se pertinentia, filio ejus Heinrico contradere. Locus igitur et tempus conventui statuitur, ubi haec res ad exitum perducatur. Nocte vero, quae diem praecesserat, in qua haec ventilanda erant, Eberhardus episcopus ad tentorium praedicti Brunonis clam accessit, lectoque ejus assidens, multa super hac re monendo, obsecrando, memoriam fratris animo inculcando cum codem solicitus egit. Quia vero jam multa noctis hora transacta recesserat, et Episcopum pro auditis sollicitatum somnus oppresserat, visus est ei frater suus Imperator Heinricus lecto suo adstare, faciemque suam barba ex una parte depilata turpatam objectare. Cum super hac re stupido et admiranti, ac quis tam temerarios ausus in eum praesumeret, interroganti: Tu, ait, haec fecisti: qui me, et sanctos Dei, quos rebus mihi a Deo concessis dotavi, despoliare disposuisti. Cave jam ulterius super hac temeritate, ne incepta luas magna infelicitate. Ad haec ille expergefactus, ac de visione non parum perterritus, membrorum quoque horrore ac timore non leviter est attactus. Mane autem facto, cum diu exspectatus ad conventum procerum non veniret, regina pro filio solicita, nuntiis missis, obnixe rogabat, ut adveniens promissa perficeret. Ille vero affirmabat se tanta infirmitate gravari, ut nec de lecto surgere, nec pedem posset quoquam movere. Cum rogaretur ut se in lecto ad conventum deportari putaretur, quo vel sic promissio perficeretur, omnino abdicavit, seque in Deum et Sanctos ejus peccasse, libera tandem voce proclamavit. Sic itaque divina pietas per merita famuli sui, ne spe quam in se posuit fraudaretur, omnia illa pravae conspirationis machinamenta repressit: idque, quod ab eo bene coeptum est, confirmando, semper exinde ad meliora provexit.
 
 
-[0130A] {#pl.140.0130a}
+[130A] {#pl.140.130a}
 2. Sed jam nunc ad miracula, quae post felicem illius transitum Dominus, ad declaranda meritorum illius insignia, circa gloriosi corporis ejus sepulturam operatus est, veniamus: pauca ex his ad posterorum notitiam transferentes; quae aut veraci aut indubitata majorum relatione ad nos delata sunt, aut ipsi modernis temporibus gesta probavimus, et vidimus. Mulier quaedam contracta in ipsa civitate manebat, adeo incurvata, ut ad gradiendum erigi nullatenus potuisset, sed reptaret potius manibus quam pedibus ambularet. Huic orationibus frequenter incumbenti divinitus inspiratum est, ut ad memoriam beatissimi viri accederet, atque omnipotentis Dei misericordiam obnixius imploraret. Accidit autem ut dies anniversarius praefati Patris Domini nostri congrua observatione celebrari deberet. Populo ergo, more solito, ad ecclesiam confluente, et clero vigilias vespertinas celebrante, mulier quoque illa incurvata et contracta advenit, et plena fide ac devotione usque ad locum sepulcri accessit, dicens cum Propheta: Vota mea Domino reddam in conspectu omnis populi ejus, in atriis domus Domini. Ibidem ergo pernoctans in oratione, universum quod habebat, id est cor contritum et humiliatum Domino obtulit, et in fide Christi lacrymis rigavit pedes ejus, et capillis capitis sui tergebat, et unguento ungebat. Et quoniam multum valet deprecatio justi assidua, cum indefessa usque in diem talibus sacrificiis insisteret; circa horam diei tertiam inter ipsa Missarum solemnia, dum in secunda Missa Alleluia canitur, Laus Dei in hominibus, ipso operis effectu adimpletur. Subito enim, cernentibus cunctis qui aderant, mulier quasi in ecstasi facta est, ac deinde sensim nervi, qui diriguerant, dissolvi, et universa corporis membra concrepantia coeperunt extendi; ac sic ordine suo tota incurvati corporis deformitas in suam pulchritudinem reformata est, ut mulier erecta, et usum ambulandi, et reliqua membrorum officia cum omni integritate reciperet. Id autem certissima fide cognitum est, referentibus boni testimonii fratribus, qui praesentes huic miraculo se interfuisse et vidisse testati sunt.
 
 
-[0130C] {#pl.140.0130c}
+[130C] {#pl.140.130c}
 3. Neque hoc negligendum aut silentio praetereundum videtur, quod antiquitas tradidit, et.veridica relatione multorum memoriae commendavit. Quidam aedituus in ordine laico ad custodiam ecclesiae deputatus, furtis coepit consuescere, et in ipsa ecclesia, quaecumque poterat, clanculo decrustabat. Sed quemadmodum bonis Dei male utendo, mali ipsa bona Dei, quantum in se est, quodammodo convertunt imo pervertunt in malum; ita e contrario summus artifex mala malorum quandoque etiam in bonum convertit ipsorum. Ut enim ad propositum redeamus, ille praedictus ecclesiasticae custodiae deputatus, cum jam inolita vitiorum consuetudine ipsam consuetudinem peccandi sibi quasi legem fecisset, misericorditer a Domino visitatus atque correptus est, juxta illud: Si justitias meas profanaverint, et mandata mea non custodierint, visitabo in virga iniquitates eorum, et in verberibus peccata eorum. Nocte igitur quadam, dum in ipsa ecclesia sumnum caperet, servus Dei aspectu terribilis illi apparuit, qui et aspere invectus in eum dixit: Species decipit te, et concupiscentia subvertit cor tuum. Quare hoc et hoc fecisti? Scito quia rem iniquam operatus es. Hoc dicto, illum de stratu suo protraxit, et multis verberibus caesum, cruentatum dereliquit. Haec quidem somnians pertulit, sed expergefactus signa plagarum evidentia demonstravit, et verba verberum argumentis comprobavit. Taliter ab immani praecipitio retractus, idem ipse postmodum in suo ministerio usque ad provectiorem aetatem in ecclesia permansit, et in ejus correctione multi correcti sunt, glorificantes Deum, qui per servum suum jam coronatum in coelis talia operatur adhuc in terris.
 
 
-[0131C] {#pl.140.0131c}
+[131C] {#pl.140.131c}
 4. Quadam vice incerto casu cuidam accidit, ut dissociatis ab invicem naturalibus instrumentis, mandibula loco suo dimota, et oris impediret officium, et naturalem humani decoris compositionem deformaret. Doloris, et deformitatis accedebat molestia, quam perpendere in alio commode valebimus, si ad nostri corporis infirmitatem animo recurramus. Talibus circumventus incommodis clamavit ad Dominum, et divinae pietatis obnoxius imploravit auxilium. Ut ergo opera Dei manifestarentur in illo, multis assistentibus et videntibus, ad tumbam Beati accessit, et capite superimposito, tam diu precibus institit, quoadusque per merita servi Dei sanitatem, quam desiderabat, accepit. Quid enim? Necessarium enim est ut, qui Domino universae creaturae obediunt, illis creatura omnis certis legibus rationis per omnipotentis Dei virtutem obediat.
 
 
-[0131D] {#pl.140.0131d}
+[131D] {#pl.140.131d}
 5. Item in alio tempore contigisse in veritate audivimus, ut quidam a paralysi usque adeo vexaretur, ut exinde usum brachii perdidisset: nutu divino admonitus est ut ad sepulturam Sancti corporis accederet, et prostratus in oratione, Dei omnipotentis misericordiam per beatissimi viri ibidem requiescentis merita invocaret. Toto itaque corpore prostratus orationibus incubuit. Quid ergo? Christus Filius Dei, qui super terram gradiens manum aridam habentem sanavit; idem nunc sedens ad dexteram Patris, codem invocato miraculo, per merita dilecti sui, supplicem istum liberavit. Sanus equidem ab oratione surrexit, et Deum propitiatorem in commemoratione Sancti sui glorificavit. Clamor ad caelum attolitur et cum debita gratiarum actione hymnus gloriae omnipotenti Deo ab universis assistentibus decantatur.
 
 
-[0132A] {#pl.140.0132a}
+[132A] {#pl.140.132a}
 6. Hoc quoque successoribus nostris indicare curavimus, quod in diebus Rogationum ad sepulcrum praedicti Confessoris contigisse veraciter cognovimus. Quidam enim sacerdos cum populo suae procurationi commisso in diebus Rogationum crucem cum hymnis et canticis ad monasterium scilicet sancti Petri et S. Georgii deferebat: cum quo quidam caecus, alterius manu ductus, veniebat. Is cum ad sepulcrum Confessoris Christi venisset, ex toto corde suo rogavit sanctum Heinricum, ut per ejus interventum, restitueretur ei lumen oculorum. Cumque diu precibus et lacrymis pulsaret ad ostium pii Confessoris, cunctis videntibus et in laudem Dei acclamantibus, redditus est ei visus per gratiam Omnipotentis. Et mirum in modum, qui alterius manu ductus crucem Domini secutus fuerat caecus, modo propriis manibus crucem ferens cum laudibus Christi, populo domum redeunti ductum praebuit illuminatus.
 
 
-[0132B] {#pl.140.0132b}
+[132B] {#pl.140.132b}
 7. Aliud quoque divinae virtutis miraculum celebri commemoratione et certa fide cognitum est. Erat quidam languidus ipsa in civitate omnibus cognitus, cujus inferiora omnia a lumbis et infra omnino praemortua fuerunt, adeo ut nec pedibus solo niti valeret, sed instrumento cuidam rotulis quatuor coaptato pendulus inhaerebat, suique corporis molem manibus propriis pro possibilitate artificis volutabat. Idem loculum sanctissimi corporis frequentius visitare solebat: et per Dei misericordiam, ad celebranda servi sui merita, tantam gratiam est consecutus, ut membra praemortua vivificarentur, ac deinde baculis utroque humero suppositis, pedibus terram tangeret et erectus incederet.
 
 
-[0132C] {#pl.140.0132c}
+[132C] {#pl.140.132c}
 8. Modernis etiam temporibus quidam contractus, quia adhuc in carne superest, in eodem loco sanatus est, et naturalem usum ambulandi recepit. Praeter haec multa alia sanctitatis argumenta et experimenta frequenter in eodem loco visa sunt: debiles curati, caeci illuminati; daemones ex obsessis corporibus visibiliter fugati: multi ex diversis infirmitatibus ibidem frequentissime liberati sunt, Domino testificante, quanta Sanctorum gloria in caelis sit, quos tantis miraculorum virtutibus in terris coruscare concedit: ne apud homines loco humili teneantur, qui apud Deum meritis excelsi esse comprobantur.
 
 
-[0132D] {#pl.140.0132d}
+[132D] {#pl.140.132d}
 9. Cum etenim miraculorum attestationibus sanctitatem Confessoris sui Dominus declararet, Babenbergensis Ecclesiae Praelati crebrescentibus signis, cum mandatis et litteris Chunradi Regis ac Principum Romam abierunt, et quam magna mirabilia Deus per Confessorem suum operetur, Domino Papae Eugenio, et Romanae curiae nuntiaverunt. At illi gaudentes, et pro tantae famae dulcedine Deum glorificantes, de canonizatione sancti Regis Henrici coeperunt sollicite ac diligenter ad invicem conferre, quatenus in Catalogo conscriberetur Sanctorum, qui virtutibus et signis probaretur assumptus esse in regnum caelorum. Cui canonizationi quidam Cardinalis, Joannes nomine, coepit vehementer obsistere, et projecto timore Dei, in quibuscumque potuit, non verecundatus est praedicto Confessori detrahere. Sed divina ultio detrahentem caelesti verbere repente coercuit, et dum famam beati viri laceraret, potestas Dei lumine oculorum eum privavit. At ille adeo percussus et humiliatus caecitatis molestia et reatus sui conscientia coepit torqueri; et quomodo hanc plagam in Confessorem Christi peccando meruisset, publica voce confiteri, et mirum in modum, quem prius dentibus detractionis lacerabat, hunc modo laudibus et praeconiis usque ad sidera extollebat. Conversus itaque ad poenitentiam, celerem consecutus est indulgentiam, et per intercessionem Confessoris Christi denuo est illuminatus, ob cujus ultionem justo judicio Dei fuerat excaecatus.
 
 
-[0133B] {#pl.140.0133b}
+[133B] {#pl.140.133b}
 10. Simili modo cum in loco Babenbergensi, ubi praedictus Confessor tumulatus fuerat, de canonizatione ejus celebris fama haberetur, vir quidam religiosus de signis, quae per eum fiebant, coepit dubitare, et de permutatione exequiarum, quae in anniversario ejus celebriter fiebant, intra semetipsum dolere: qui mox oculorum caligine adeo est plagatus, ut postea per Confessorem Christi sanatus, quantum sanctitas ejus apud Deum posset, in curatione ipsius experiretur. Et mirandum est valde, quod de sanctitate tanti viri aliquis dubitare potuerit, cum conversationis sanctitatem, castitatis integritatem, eleemosynarum largitatem, humilitatis custodiam, et omnia opera justitiae usque in finem vitae suae cum devotione summa servaverit. Sed, sicut scriptum est: Nemo propheta acceptus est in patria sua. Vir ergo praedictus, defectu luminis gravatus, confugit ad patrocinia Sanctorum, deprecans ut per eorum suffragia sanitas sibi restituatur oculorum. Et cum ex dolore et labore assidua venarum incurvatione fatigatus fuisset, lassatum corpus somno reparavit. Cui dormienti S. Wolffgangus, eo quod eum familiarem in orationibus suis habuerit, apparuit, et ait ei: Ora Confessorem Christi Heinricum, et liberabit te, quia, quod ejus sanctitati derogasti, idcirco haec plaga caecitatis venit super te. Post hanc visionem expergefactus ex conscientia delicti sui contremuit, et ad tumbam Christi Confessoris concito gradu et devota mente properavit. Et procumbens terrae, a Confessore Christi lacrymis et precibus, suis excessibus veniam postulavit. Qui statim exauditus, et pristinae sanitati restitutus, gratiarum actiones Deo et sancto Heinrico retulit; et magnalia Dei, quae circa ipsum Deus fecerat, religiosis viris, qui nobis retulere, ipse narravit. Caveant igitur habitatores saeculi domesticis Dei et civibus Sanctorum detrahere; quia necesse est eos hic et in aeternum perire, qui Sanctorum bonis operibus solent obloqui et invidere. Quamvis ergo nunc tempora miraculorum non sint, signa enim debentur non fidelibus, sed infidelibus: tamen cum aliqua nobis praeter solitum cursum ordinemque naturae eveniunt, omni veneratione amplectenda sunt: quatenus et ipse, qui in Sanctis suis mirabilis est, honoretur, et tarditas nostra ad meliora quaequtantis virtutibus accendatur; praestante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat Deus per omnia saecula saeculorum. Amen.
 
 ### PARS ALTERA.
 
 
-[0134C] {#pl.140.0134c}
+[134C] {#pl.140.134c}
 PARS ALTERA.
 
 
-[0133] {#pl.140.0133}
+[133] {#pl.140.133}
 11. Tempore illo, quo venerabilis abbas Merseburgensis Ecclesiae Volcmarus, reliquias beati Heinrici Confessoris Saxonicae terrae invexit, sexus utriusque turba, fama divulgata, obviam venit: ex quibus quosdam recuperandae sospitatis causa, quosdam vero fervens studium, quod ab antiquo circa ejusdem Regis nomen habuerant, attraxit: eo quod terrae suae statum frequenti paganorum incursu quassatum, illum reformasse, priorum relatione didicerant. Sed meritorum ejus praeconia coeperunt in ipso itineris processu evidentibus miraculorum indiciis declarari: in quo diversis morborum generibus oppressi, saluti pristinae [quot] fuerint restituti, referre per singula, taedium scribenti et fastidium forsitan generaret legenti. Tamen hoc non silendum, quod in plerisque curationum locis, in testimonium divinitus ostensae virtutis, cumuli haud grandes, vulgi studio, congesti excrevere: ut his visis posteritas illi reverentiam exhiberet, cujus meritis tot genti suae beneficia collata videret. Verumtamen his interim omissis, ea referenda sunt, quae in memoria hodieque tenentur a multis.
 
 
-[0134D] {#pl.140.0134d}
+[134D] {#pl.140.134d}
 12. Inter aegros, quorum multitudo salutem petens comitabatur, adolescens quidam irrefragabili membrorum contractu globatus, a parentibus portabatur [sella] gestatoria. Qui, nil in via consecutus, ad ecclesiae limen usque perducitur. Procedit obviam reliquiis digno cultu chorus monachorum ac clericorum, non tam ejus loci quam ex aliis ecclesiis confluentium. Deinde, ut moris est, concentu vulgi et cleri mixtim concrepante, regreditur. Missarum quoque solennitas ritu festiviore de ipso beato Heinrico inchoatur. At claudus ille inter agmina constipantium vix ecclesiae illatus, juxta altare, ubi reliquiae fuerant collocatae, deponitur. Videres in eo illud Isaiae compleri: Saliet sicut cervus claudus, et clara erit lingua mutorum. Coeperunt enim nervorum ejus vincula solvi, pedes, cruraque extendi: illeque in oculis omnium prosiliens, quanto potuit vocis conamine, virtutem in se factam protestari. Sicque officium gressus, quod usus ab ipso nativitatis ejus exordio negaverat, gratia Christi per merita beati Heinrici reparabat. Vox in laude Dei utriusque sexus attollitur in altum: sanatus ante altare communicaturus sistitur; sicque ad propria cum parentibus regreditur.
 
 
-[0135A] {#pl.140.0135a}
+[135A] {#pl.140.135a}
 13. Daemoniaci tres, unus masculus et duae feminae in eodem loco curati sunt: qui nomen Heinrici blasphemando ingeminantes frequenter, tandem cum stridore horrifico, sedes, quas tenuerant, reliquerunt. Unus eorum pertinacior ceteris, diu sancti nominis invocationi renitens, cum ad se reliquias deferri cognosceret; modo, cum per se Heinricus venit, non subsistam, inquit: statimque cum clamore magno hominem possessum deseruit. Haec ipsa die adventus reliquiarum infra Missam gesta sunt.
 
 
-[0135B] {#pl.140.0135b}
+[135B] {#pl.140.135b}
 14. Erat in territorio Merseburgensi mulier diu caeca, quae, familiaribus gressus suos regentibus, in occursum reliquiis ultra possibilitatem, spe recuperandi visus, properabat, nihilque salutis in via se recepisse, peccatorum suorum obstaculo adscribens, triduo pervigil et indefessa prece, Christi misericordiae januam pulsavit: tandemque lucis optatae suffragium per merita beati Heinrici obtinuit. Haec in eadem, qua prius, villa, diu vixit: tamque clarens omni terrae illi ejusmodi miraculum fuit, ut nulli fere, maxime horum, qui tunc temporis fuere, incognitum esse possit.
 
 
-[0135C] {#pl.140.0135c}
+[135C] {#pl.140.135c}
 15. Item inter occursantes a remotioribus terrae illius partibus, mulier quaedam non solum incessu privata, sed et totius corporis miserabili specie deformis et distorta a conviatibus vehiculo [1. viae sociis] trahebatur. Quae, de beati Heinrici patrocinio confidens, propter ubique jam vulgata virtutum ejus insignia, nomen illius assidua invocatione, cum oculorum manuumque extensione memorabat. Ideoque quod totis animi votis quaesivit, in itinere adhuc invenire meruit. Laxatis siquidem fibris, ac gibbi modo reflexo, totoque corpore in habilem redintegrato formam, vocem in se virtutis ostensae praeconam fudit; versisque in stuporem commeantibus, vehiculum deserit, et laetantes de Dei magnalibus, laetior ipsa praecedens ad ecclesiam venit: ac vota [quae] pro recipienda sospitate factura venerat, jam ea potita, triduo illic morata solvebat.
 
 
-[0135D] {#pl.140.0135d}
+[135D] {#pl.140.135d}
 16. In civitate Hallensi, quae duobus a Merseburgensi loco milliaribus distat, fuit matrona quaedam non ignobilis; quae, jugi fere dentium dolore vexabatur, adeo ut paulatim robore dentium absumpto, spem salutis assiduitas negaret doloris. Cumque noctis cujusdam initio vehementius acerbitate morbi stimularetur, cum gravi suspirio hanc prorupit in vocem: O beate Heinrice, qui omnium te quaerentium necessitati succurris, me peccatricem plena fide te invocantem, ne despice; sed fac, ut vel unius noctis per tuum patrocinium perfruar quiete. His dictis, prae taedio, caput ad modicum reclinanti somnus obrepsit: statimque omnis, quo diu laboraverat, dolor funditus abscessit.
 
 
-[0136A] {#pl.140.0136a}
+[136A] {#pl.140.136a}
 17. In Monasterio beati Petri, quod Merseburgensi civitati contiguum est, res talis accidit, cujus fere omnis congregatio meminit; ipseque frater, de quo sermo est, adhuc superstes inquisitus, cum gemitu referre consuevit. Cum festum beati Heinrici, pari voto, longe lateque, omnes terrae illius ecclesiae, ritu festiviore colendum exciperent; eadem, quanto vicinior, tanto in laude illius prompta, pro suo posse, coepit esse ornatior. Sed quia impossibile est ut, in prosperis quis, quamvis justus, quamvis sanctus, livorem effugiat, frater quidam, invidiae stimulis actus, ejus sanctitati non timuit derogare, et modis omnibus, ejus, quantum in ipso fuit, reniti gloriae, in tantum, ut ea die cultiora quaeque (quia tunc custodis officio fungebatur), occultaret, et signorum grandium consonantiam praepediret. Sed non diu frater ille impune Dei, et beati Heinrici tulit offensam. Nam coepit subito toto corpore fere quinque sensuum officio privari: deinde animi rigore laxato, palam omnibus Dei judicium in se protestari, sicque necdum ad perfectum sanatus, aliquantulum in melius reparari.
 
 
-[0136B] {#pl.140.0136b}
+[136B] {#pl.140.136b}
 18. Hoc, quod subjungam, ipso, de quo dicturus sum, Episcopo referente, Deo teste, cognovi. Cum Polonia jugum imperii, utpote gens rebellis et effera, et magis saltuum et paludum inviis quam virium robore confisa, de cervice sua niteretur excutere: ad reprimendam ejus contumaciam gloriosus imperator Fridericus animum intendit. Cumque indicta generali expeditione, copiosus a diversis regni partibus contractus esset exercitus, Principes terrae illius, et omnis populus timore correpti, quippe qui regni vires contra se moveri; se autem impares et inexpertos peritiae belli videbant, ad placandam regis iram legatos mittentes, iterata subjectione prioris dissidii errorem corrigere omnimodis promittebant. Ad hoc ergo reverendae personae, miraeque prudentiae episcopum Plocensis ecclesiae Wernherum elegerunt, eumque cum donis regiam magnificentiam decentibus, ad Imperatorem Aquisgrani morantem, et ossa Caroli Magni levata in thecis auro gemmisque confectis recondentem direxerunt. A quo diu repulsus, tandem interventu Principum in gratiam admissus, legatione ad votum peracta, cum reliquiis S. Henrici, aliisque donis ab Imperatore perceptis redit: et in nemore quod Xurbiae ac Poloniae terminis interjacet, mediante jam die, tentoria figi praecepit. Cumque post refectionem fessos ex itinere artus quieti dedisset, quidam in somno, regia veste circumamictus, et dextra sceptrum gerens illi adstitit, hisque verbis eum allocutus ait: Quid in hac vasta solitudine somno deprimeris? Quae tecum nesciens geris? Et dum ille perterritus, quisnam esset interrogaret: Ego sum, ait, Heinricus, Babenbergensis ecclesiae fundator qui in temporalis vitae cursu, immortalitatis compendium a Domino promerui. In eo ergo, quo jaces, loco, ecclesiam nomini meo, prout tempus permittit, construe, sciens, procul dubio, processu temporis, divinum in eo servitium augmentari. Surgit igitur Episcopus statimque per famulantium ei manus certatim ruentibus lignis, in modum habilem fecit ecclesiam; sed de lapidum penuria, qui ibidem audiri, non videri consueverant, dum anxius circuiret Episcopus, casu baculum, quem ferebat, in aggestum terrae cumulum figens, lapidum copiam in similitudinum quadratorum reperit; sicque altare componens, Dei et beati Heinrici, sanctique Sigismundi Regis nomini dedicavit. Ubi nunc, multis adstipulantibus, major ecclesia construitur, ac monachicae professionis Ordo inchoatur; quodque ille praedixerat, jam impleri videtur. Hac igitur occasione nomen beati Heinrici apud illas nationes in veneratione coepit haberi.
 
 
-[0137B] {#pl.140.0137b}
+[137B] {#pl.140.137b}
 19. Quodam tempore cum non modica multitudo pauperum, variis languoribus oppressa, in ecclesia Merseburgensi non solum sanitatem corporis, sed et stipem importune petens confluxisset, populus, qui orationis causa advenerat, prout facultas permittebat, unicuique misericordiae manum porrigebat. Ubi rusticus quidam e proxima villa, cupiditate sordens, nervorum contractionem simulavit, et recurvato pede in medio languentium consedit. Quem, dum rei domesticae cura regredi compulisset, jamque, baculo innisus, ficto gressu extra limen ecclesiae processisset, locum quaerit opportunum, ut, pede reflexo, expeditius, quo tendebat, perveniret. Sed Deo et beato Heinrico dignam ejus meritis poenam ingerente, miseriam quam ante simulaverat, jam dolore irrefragabili pede nati cohaerente, sentiebat. Quid ageret? Pudor dolorque conflictu pari in ejus mente decertabant. Pudor propalare rem gestam prohibebat; dolor confiteri cogebat. Vicit tamen timor. Et omnes, haec audientes, grandis apprehendit timor. Hoc itaque indicio cunctis claruit Dei famulum non solum votis pie quaerentium adesse, verum etiam talia praesumentibus districtum obesse; sicque deinceps perfidorum praesumptio talis cessavit.
 
 
-[0137C] {#pl.140.0137c}
+[137C] {#pl.140.137c}
 20. Est ecclesia parochialis ecclesiae B. Petri in veteri Castro contigua, juxta quam residens caecus quidam, audivit concentum popularium in reparatione cujusdam aegri devotissime congratulantium. Erat autem hic de terra et de gente Sclavorum: quibus simplicitas vel irrationabilitas, pravitate quadam ingenii, naturalis est adeo, ut vix vel tenuem fidei videantur habere scintillam. Quaerit ergo causam talis concentus. Cui, cum pro sanatione languentis haec fieri indicatum esset, ait: Iste Heinricus Teutonicus cum sit, solis Teutonicis gratiae suae praestat subsidium: mihi vero gentisque meae hominibus nihil unquam beneficii contulit. In risum ergo, qui aderant, excitantur. Quidam vero sanioris animi, ut ecclesiam petat pro salute sua rogaturus, adhortantur. Ductus itaque, ubi reliquiae beati Confessoris servabantur, humi prosternitur: et paulo post pietatem Teutonici, Sclavus ipse, quam negari sibi querebatur, experitur. Coeperunt enim ab oculis ejus albedines in modum squamarum avelli, optatumque lucis suffragium in eo redintegrari. Unde gens illa, quae, ut dixi, rustica simplicitate et fidei pusillanimitate se sperni arbitrabatur, hoc beneficio fiducia speque resumpta, ultra omnes beatum Heinricum studio devotiori venerabatur.
 
 
-[0138A] {#pl.140.0138a}
+[138A] {#pl.140.138a}
 21. Hujus rei, quam dicturus sum, tot fere testes habentur, quot fratres, qui tunc temporis fuere, apud praefatam B. Petri ecclesiam inveniuntur; qui eam tanto fidelius, quanto verius agnovisse contigit, attestantur. In quadam eorum villa, civitati proxima, rusticus quidam, gravi tactus infirmitate, officium pedis unius amiserat, adeoque arentibus nervis ac carne praemortua emarcuerat, ut humana solertia vel studio in eo recuperari sanitatem, tam ipsi quam omnibus eum intuentibus, impossibile videretur. Unde, quod ab homine fieri desperabat, ab eo cui nihil est difficile sed solus restaurat universa, per beati Heinrici patrocinium, fide firma, spe solida, quaerens, ejus misericordiae januam fletibus assiduis, jejuniis crebris pulsavit, et tandem in formam pristini gressus restitui meruit.
 
 
-[0138B] {#pl.140.0138b}
+[138B] {#pl.140.138b}
 22. In pago quodam, milliari uno a Merseburgensi castro distante, mulier surda et muta ab exordio nativitatis suae, a propinquis et civibus, misericordiae sinu fovebatur. A quibus, ad ecclesiam perducta, nutibus et signis, quibus erga eam uti possibile fuit, ante beati Confessoris reliquias prona sterni jubebatur. Sed illa, jumento insipienti similis, pro se nil rogare noverat; vel quod essent reliquiae, aut quid gereretur, penitus nesciebat: cui tamen fidelium pro salute ejus in commune supplicantium oratio fidesque subveniebat; et per beati Heinrici suffragia, ut ipsa postea testabatur, in utroque corporis officio reformari meruit ex integro.
 
 
-[0138C] {#pl.140.0138c}
+[138C] {#pl.140.138c}
 23. Cum excubiae sacrae a fidelibus circa thesaurum incomparabilem sine intermissione fierent, ita ut, aliis recedentibus, aliis venientibus, die noctuque fores ecclesiae non clauderentur, custos ecclesiae, inter oves lupos sub vellere ovium latentes non facile agnosci considerans, auferri furtim reliquias metuebat. Ad quod praecavendum, ex quadris lapidibus facto satis habili reconditorio, eas in illo locavit. Cui etiam ostiolum ex pino, quod causa poscente claudi et aperiri posset, imposuit. Nocte ergo quadam, infra cursum matutinum lumen incautius eidem apponens, chorum, quem studiosius aliis frequentabat, ingreditur: sed paulo post fumum sentiens, et quid acciderit, animo praesago concipiens, ad locum festinus revertitur: invenitque ostiolum a flamma tangi et fumum dare, sed non laedi. Cujus haec meritis, nisi ejus cujus illic reliquiae servabantur, possunt adscribi? Poterant quidem, absque ligni et lapidis repositione, a raptu alieno, ipso mediante, servari: sed pius confessor Dei, laborem et studium devote sibi obsequentium, noluit incassum deperire, ne vel in parvo detrimento januae viderentur contristari, ideoque in ligno, foci usui apto, vim virtutis suae ignem a Deo obtinuit oblivisci.
 
 
-[0139A] {#pl.140.0139a}
+[139A] {#pl.140.139a}
 24. Mulier arreptitia de restibus connexa manus coram praedicto reconditorio, licet multum renitens, sistitur. Quae, daemone mugitum in aera dante seque ab Heinrico torqueri vociferante, satis ipsa torta liberatur. Visum est illi, ut praesentibus referebat, quemdam capite cano, barba prolixa, veste amietum regia, ex eodem loco processisse, et a se spiritum nequam pugnis, et minis extorsisse. Verum si cuncta sigillatim, quae diebus singulis facta sunt, miracula persequi voluero, tempus me prius quam materia deseret: praesertim cum numero possibilitatem excedente, custos ipse ecclesiae, qui omnibus fere intererat, pauca de multis memoriae tradere se potuisse perhibebat. Hoc solum hic omittendum non est, quod de calice aureo, de quo supra dictum est, quem ob speciale devotionis suae indicium idem Imperator beato Laurentio confici jusserat, febricitantes aquae, vel alterius liquoris haustu curantur: praestante Domino nostro Jesu Christo, qui cum Deo Patre et Spiritu sancto vivit et regnat Deus per infinita saecula saeculorum. Amen.

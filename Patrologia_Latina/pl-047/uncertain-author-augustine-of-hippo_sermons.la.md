@@ -1,17 +1,17 @@
 ---
-id: pl.047.2117
-sigla: pl.47.sermons
+id: pl.047.2117.la
+work: pl.047.2117
 title: "Sermons"
-work: "Sermons"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 47"
+authority-type: father
+edition: "PL 47"
 columns: "47"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2117.xml)"
 status: current
-anchors: "sigla.reference — {#pl.47.colN}"
+anchors: "migne-column — {#pl.47.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.47.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 47  
 **Columns**: 47  
-
 [47] {#pl.47.47}
 Sermones
 SERMONES QUATUOR SANCTO AUGUSTINO ATTRIBUTI.
@@ -69,5 +68,5 @@ IV. Sermo inlustrissimi doctoris sancti Augustini, de resurrectione Domini nostr
 Salve, dies aeternis frequentande conventibus. Te oriente, vita resurgit; te radiante, lumen redit, et in natales tuos, inferni exclusa caligine, sol justitiae reviviscit. Non equidem moritur Deus, nec aeternitas fine taxatur, aut lumen majestatis extinguitur; sed cum a Deo mors appetitur, per hominem homini subvenitur. Post triumphos igitur crucis, post vexilla victricia Christus ovans inferos petit debellaturus et mortem, qui mortis captivaverat auctorem. O mirabile, fratres, praelium, et facies nova recuperatae victoriae! De ligno Christus vicit, unde diabolus ante vicerat; et suis armis prostratus est qui prostraverat; ipsaque illi facta est poena quae fuerat ante victoria. Pugnavit igitur pro mundo Deus, et celata paululum majestate, ut daret hosti fiduciam, virtutem simulavit infirmam. Agebatur enim causa saeculi per sapientiam Dei. Tenebatur ut vinctus, audiebatur ut reus, verberabatur et conspuebatur ut ignobilis et captivus. Ille vero suas vires ad hoc occultando premebat, donec mortuus vinceret quem parabat. Refrenabat potentiam, ut totam impleret in conflictu justitiam, et plenam in resurgendo victoriam. Hinc ad arborem venit, unde jura mortis exierant. Ubi vero ascendit arcem sceleris, ibi subjecit fastigium inimici virtutis. Illa quondam mater et origo poenarum nescia suscepit justum, figit, affligit; non est culpa, et saevit poena. O crudelissime justicida! amisisti causae tuae subsidia. Reclamat contra te crux ipsa, mortis et vulneris officina repulsat. Non agnosco, inquit, reum esse quem punio; non sunt ista mei germinis poma, nichil hic caput meam; falleris quia fetum mihi conseris alienum. Nil iste habet ex meo; quare pendit me? Similitudinem speciei video, nam virus in eo vernaculum non agnosco. Tunc ille fortis in praelio, justus in patibulo, innocens in alieno tormento, cornua peccati manibus mundis obtrivit, et dum se totum in ligno figit, aculeum mortis obtundit, et peccatum quod arbor generabat occidit. Sanguis mox fusus a latere diluit, quicquid ante crimen infecit, et ex pollutis ramusculis crux candida radiavit. Cucurrit cruor innocuus per poenales ligni noxias fibras, et medicante pariunt deinceps sacramenta salutis, quae praebuerant mortis alimenta victuris. Adhuc tamen diabolus nescius vicisse gloriatur, et victum videt crucifixum, videt mortuum, insuper et percussum, et quasi de opima cede letus, nihil est ultra sollicitus. En, inquit, ille qui se Dei sobolem praeferre solebat, qui sibi fidem miraculis conciliaverat, qui socios et participes meos de corporibus animisque humanis dejecerat, qui me insuper praelio temptare est ausus. Mundum, quem ab origine teneo certaminis lege et victoriae jure captivum, meis manibus eximere gestiebat. Modo, si fortis est, vincat; modo, si praevalet, surgat; modo, si Deus est, reviviscat. O diabole! ignare exitus tui, fallit te ista victoria; gaudia tua non erunt leta sed tristia. In perniciem tuam Judeorum linguas armasti; te illis jaculis peremisti. Illud quidem quod passus est voluit, nobisque consuluit. Nam tum cum justum occidisti, reos quos tenueras amisisti. Sed paululum patere; noli insolentius nec imprudentius exultare. Ecce enim inferi contremiscunt vivum, quem tu gaudebas occisum. Jam ille antiquos carceres fregit, jam praedas tuas diripuit, et cruentos ministros tuae ferocitatis afflixit. Hoccine est vicisse, an vitam ad mortuos transmisisse? Pone hic, sceleratissime, rationem; penset justicia magistra judicium. Mortificasti a principio mundum quem ipse feceras reum; commissam noxam justa ultio sequebatur. Hunc autem nec sua nec aliena culpa devinxerat. Cur ingessisti mortem, ubi non inveneras crimen? Cur supplicium intulisti, ubi delictum invenire non potuisti? Injuste ergo justum pro injusto punisti; juste injustum pro quo justum necaveras amisisti. Mutet jam reus condicionem, quia causa nostra partem tenuit meliorem. Orta est in servitute libertas, facta est in dominatione captivitas. Sublatum est jugum condicionis antiquae; nunc indulgentia regnat pietatis et gratiae. Christus enim surgens a mortuis de sepulchro, nobis hodie radiavit; nec anima tardavit in inferno, nec caro remansit in tumulo, sicut scriptum est: Quia non derelinques animam meam in inferno, neque dabis sanctum tuum videre corruptionem. Ecce nunc Christus mox ut voluit resurrexit. Ubi est mors quam inimicus ingessit? Magnum est, fratres, pietatis indicium, quod sic moriendo Christus vivificavit saeculum, ut eum non teneret mors ipsa captivum. Ergo et causam nostram misericordi bonitate peregit, et suae potentiae nihil ademit, quia, statim ut ei placuit, et revixit, qui vivit et regnat Deus per omnia saecula saeculorum. Amen.
 
 
-[47] {#pl.47.47}
+[47] {#pl.47.47.2}
 Ex his quatuor sermonibus duos priores, in loca S. Pauli adornatos, titulo autem ex nomine carentes, suppeditavit doctissimus bibliothecae Abrincensis praefectus, qui eos, nobis rogantibus, ex manuscripto IX vel X saeculi no 2904, non sine ingenti labore exscribere dignatus est. In fronte hujus manuscripti, manu, ut peritis videtur, Mabillonii, scriptum est: Quod lectiones in Pauli epistolas Augustini sint. Duos posteriores ex altero ejusdem bibliothecae manuscripto excerpsit M. Felix Ravaisson, opusculoque inseruit cui titulus; Rapports sur les bibliothèques des départements de l' Ouest. Paris 1841. [EDIT.] Redundare videtur vox letitiam. [EDIT.]

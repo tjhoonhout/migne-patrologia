@@ -1,17 +1,17 @@
 ---
-id: pl.147.4880
-sigla: pl.147.life-of-saint-bertin
+id: pl.147.4880.la
+work: pl.147.4880
 title: "Life of Saint Bertin"
-work: "Life of Saint Bertin"
 creator: "Folcard of Saint-Bertin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4880.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life of Saint Bertin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Folcard of Saint-Bertin  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Vita S. Bertini
 VITA S. BERTINI ABBATIS SITHIVENSIS IN MORINIS Auctore FOLCARDO.(Apud MABILL., Acta SS. ord. S. Bened. Saec. III, parte II, pag. 104)
@@ -86,13 +85,13 @@ PROLOGUS AUCTORIS.( Ex antiquiori anonymo. )
 ### INCIPIT VITA.
 
 
-[1090B] {#pl.147.1090b}
+[1090B] {#pl.147.1090b.2}
 INCIPIT VITA.
 
 ### CAP. I. In qua provincia natus est B. Bertinus, et quod in pueritia monachus factus est.
 
 
-[1089] {#pl.147.1089}
+[1089] {#pl.147.1089.2}
 CAP. I. In qua provincia natus est B. Bertinus, et quod in pueritia monachus factus est.
 
 
@@ -196,5 +195,5 @@ CAP. XII. De transitu B. Bertini.
 16. Condigna sancti viri laboribus Christus rependere praemia volens, vocatum ad se transire fecit plenum dierum perfectorumque meritorum. Quem praefatus abbas Erlefridus omnisque coetus monachorum cum honore maximo, ut tantum decebat Patrem, conditum sepelierunt in coenobio proprio, quod constructum erat in honore sancti praesulis Christi Martini. Transiit autem idem Dei athleta nona Septembris, anno incarnati Verbi sexcentesimo 21 nonagesimo octavo, aetatis vero centesimo duodecimo, Childeberti vero Francorum regis quintodecimo, anno ex quo eumdem locum construere coepit quinquagesimo nono. Eodem autem tempore venerabilis rex Childebertus cum regnasset annis sexdecim, migravit ad Dominum, regnavitque Dagobertus puer filius ejus post cum annis quinque. Sub cujus tempore praedictus abbas Erlefridus basilicam S. Martini supra S. P. Bertini cumulum ampliori opere reaedificare coepit, constructa venerationis ara ad caput tumuli, ubi plurima per beati viri merita Dominus peregit miracula, e quorum numerositate, Domino favente, paucissima promemus.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Cisterciense exemplar sic habet: Morinensium fines pervenit, quibus tunc ejus compatriola et (ut fertur) consanguineus, egregius Christi praesul Audomarus larga divinorum dogmatum fluenta propinabat. Consanguinitatem istam probat Joannes Iperius cap. 1, parte I et V, ubi Audomarum et Bertinum ex S. Arnulfi prosapia descendisse affirmat. Lege hac de re, si tanti est, Malbrancum lib. III, de Morin., cap. 1. De verbo ex antiquiori Anonymo. Folquinus in Chron., lib. I, cap. 2, scribit anno 11 Ludovici, Christi 645, rectius anno 648, aut insequenti, cui Chlodovei annus undecimus illigatur. Hujusce rei diploma ab Adroaldo confectum exstat apud Miraeum cap. 3; Donat. et apud Joannem Iperium in Chronico, uti in Vita S. Audomari ad ann. 657 observavimus. Ex antiquiori Anonymo. Non Achario, sed B. Eligio in sedem Noviomagensem successit Mummolinus, ut in Vita S. Audomari adnotatum. Annorum numerum haud exprimit auctor primus; haec vero addit: Ut enim situm ejus loci loquamur nescientibus, hinc idem locus in humili colle situs fluvium Agnionam cum aquis palustribus, illinc silvam longis supereminentem habet tractibus. S. Thomas Cantuariensis archiepiscopus patrium solum vertere coactus, dicitur venisse ad Vetus monasterium, eremitorium quondam gloriosi confessoris Bertini, ubi per tres dies latuerit; et die quarto in Sithivensem abbatiam se recepisse, apud Iperium cap. 44, parte II. Nunc vicus S. Mummoleni, vulgo Saint-Mummolin appellatur, uno miliari ab Audomaropoli. Exemplar Cistertianum habet ducentos fratres. Deest hoc capitulum in antiquo Anonymo. Worimholt dicitur in Vita S. Winnoci infra ad ann. 717. Verbatim ex antiquo Anonymo. Confessarium vocant: quo de munere seu officio lege praefationem huic saeculo praefixam. Id est, vase vinaceo. Hinc inferunt nonnulli Walbertum hunc non alium esse quam S. Walbertum abbatem Luxoviensem: quod rejecimus in hujus Elogio Saeculo II ad ann. 664. Deest in antiquo Anonymo. Rectius Iperius: Actum Viromandis, quando fecit Februarius dies 8, undecimo regni domini nostri Theodorici gloriosissimi regis, id est anno Christi 684. Addit Iperius cap. I, parte XIV: Quod Amalfridus regali privilegio confirmari fecit, quod sic incipit: Quoties recta postulatio, etc. Datum Kalend. April. anno XIV regni nostri, Barisiaco palatio. Deinde Amalfrido Aurianaque defunctis, moniales ibi succedere, S. Bertini successores inhibuerunt, et monachos ibi statuerunt. Quomodo vero sit alienata, et ab hac obedientia nostra recesserit, scripta nostra non continent. Lege Vitam S. Austrebertae ad ann. 704. De verbo ex antiquo Anonymo. Id est ecclesiam S. Martini quae nunc parochialis est. Sic S. Petri monasterium, id est basilica, infra num. 14: quae basilica amplius non exstat. Ex praecepto regulae S. Benedicti cap. 35 id officii ministri mensae aliis praestabant. Istius interdicti usus perseverabat adhuc sub finem saeculi tertii decimi, ut patet ex Iperio, cap. 52, parte IV. Confer. lib. II Mirac., cap. 12. Ex antiquo Anonymo. Annus quintus decimus Childeberti regis convenit cum anno Christi 709, cum jam elapsi essent anni novem supra quinquaginta ab origine monasterii Sithivensis. Quanquam Folquinus Bertino annos regiminis duntaxat 54 tribuit in Chron., lib. I, cap. 21, an librarii errore.

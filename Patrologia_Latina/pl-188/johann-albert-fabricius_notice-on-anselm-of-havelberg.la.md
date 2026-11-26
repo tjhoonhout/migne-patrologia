@@ -1,17 +1,17 @@
 ---
-id: pl.188.4660
-sigla: pl.188.notice-on-anselm-of-havelberg
+id: pl.188.4660.la
+work: pl.188.4660
 title: "Notice on Anselm of Havelberg"
-work: "Notice on Anselm of Havelberg"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4660.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Notice on Anselm of Havelberg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Notitia
 NOTITIA(FABRIC., Bibl. med. et inf. Lat., I, 114)

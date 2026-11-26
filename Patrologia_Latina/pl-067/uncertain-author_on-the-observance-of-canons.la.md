@@ -1,17 +1,17 @@
 ---
-id: pl.067.951
-sigla: pl.67.on-the-observance-of-canons
+id: pl.067.951.la
+work: pl.067.951
 title: "On the Observance of Canons"
-work: "On the Observance of Canons"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67–1090D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/951.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # On the Observance of Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Uncertain author  
 **Series**: PL 67  
 **Columns**: 67–1090D  
-
 [67] {#pl.67.67}
 De canonibus observandis
 DE CANONIBUS OBSERVANDIS. CONSTITUTIO SANCTORUM EPISCOPORUM QUI IN CIVITATE ARELATENSI CONVENERUNT.

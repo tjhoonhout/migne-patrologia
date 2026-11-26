@@ -1,17 +1,17 @@
 ---
-id: pl.004.6320
-sigla: pl.4.dissertation
+id: pl.004.6320.la
+work: pl.004.6320
 title: "Dissertation"
-work: "Dissertation"
 creator: "Le Nourry, Nicolas"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4–1026B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6320.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Dissertation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: Le Nourry, Nicolas  
 **Series**: PL 4  
 **Columns**: 4–1026B  
-
 [4] {#pl.4.4}
 Dissertatio
 DISSERTATIO DE CYPRIANI LIBRIS AD DEMETRIANUM, ET DE IDOLORUM VANITATE. AUCTORE D. NICOL. LE NOURRY. O. S. B.
@@ -30,174 +29,174 @@ CAPUT PRIMUM. De libro ad Demetrianum.
 ### ARTICULUS PRIMUS. Analysis hujus libri.
 
 
-[0973B] {#pl.4.0973b}
+[973B] {#pl.4.973b}
 ARTICULUS PRIMUS. Analysis hujus libri.
 Demetrianus impio falsorum deorum cultui addictissimus, Cyprianum saepius convenerat, ut cum eo non inquirendae umquam veritatis, sed suae tantum religionis tutandae causa disputaret (pag. 185) . Quamobrem Cyprianus indocilem, litigiosum ac pertinacissimum hominem aspernabatur, illumque silentio atque patientia potius, quam verbis, sicuti sacrae nostrae Scripturae docent, revincendum esse censebat. Sed cum dirissimis belli, famis, et pestis calamitatibus tunc mundus vexaretur, insanus ille homo majori clamore coepit obstrepere, palamque vociferari plurimos secum jure merito conqueri Christianos illarum ideo esse causam, quia caeterarum gentium deos non venerabantur. Cyprianus itaque, ne silentio suo id fateri videretur, ad has quantumvis insulsas et contemnendas criminationes, publico scripto refellendas tandem aggressus est (pag. 186) .
 
 
-[0973C] {#pl.4.0973c}
+[973C] {#pl.4.973c}
 Variis autem rationum momentis eas funditus evertit. Primum enim hae ipsae, inquit, maximae calamitates ostendebant mundum senescere, ac viribus defici. Tanta siquidem hiberno tempore non erat imbrium copia, non tanta veris temperies, non tantus aestate ardor Solis, nec tanta autumno frugum fructuumque ubertas. Decrescebant praeterea in visceribus terrae metalla, imminuebatur agricolarum, nautarum, militum numerus: deerat innocentia in foro, inter amicos concordia, peritia in artibus, in moribus disciplina. Non ergo senescentis mundi calamitates Christianis magis attribuendae erant, quam quod aetate confectus homo senectutis morbis urgeatur et opprimatur (pag. 187) .
 
 
-[0973D] {#pl.4.0973d}
+[973D] {#pl.4.973d}
 Planum deinde auctor noster facit minime quidem Christianos harumce calamitatum esse auctores, sed ipsosmet gentiles, qui Deum, plane penitusque derelictum, scelesto falsorum deorum cultu, variis superstitionibus, et sceleribus innumeris offenderant. Eam enimvero ob causam, et ut ad saniorem mentem redirent, aequissimus ille Deus permisit mundum funestissimis illis, quas sacri ejus Vates, a Cypriano ibi citati, praedixerant, cladibus concuti ac pene obrui. Verum haec erat impiorum et sceleratorum gentilium caecitas, ut tot tantisque plagis minime commoti, quam novis semper criminibus provocabant, iram Dei non vererentur. Quis ergo eos non condemnet, qui tametsi debitam sibi a servis suis exigerent servitutem, ac jussis suis non obedientes flagris, fame, siti, nuditate, ferro, carcere mulctarent, nolebant tamen Omnipotenti Domino morem gerere, ac servire (pag. 188) . Tot itaque ac tantis, sed iis, quas meruerant, minoribus plagis non emendatos, nihil aliud manebat, quam carcer aeternus, ac perpetuum ignis supplicium.
 
 
-[0974C] {#pl.4.0974c}
+[974C] {#pl.4.974c}
 Demetriani vero conscientiam ibi judicem appellat, petitque quo jure ipse avaritiae, livoris, libidinis, ac cujuslibet criminis reus, possit de vindicta divina conqueri (pag. 189) . Quae enim justa illius, aliorumque gentilium de bellis tum poterat esse querimonia, cum nulla inter togas pax esset? Quae de sterilitate et fame conquestio, quam illorum rapacitas majorem faciebat? Quae de peste querela, cum ipsa lue saevior esset ipsorum in morientes et mortuos, atque ad rapienda illorum bona crudelitas? Nonne etiam tum falsarii, venefici, sicarii, et iniquissimi judices impune grassabantur? Deus ergo in tot scelerum ultionem jure meritissimo sinebat mundum maximis, quas tamen prohibere poterat, calamitatibus vexari (pag. 190) .
 
 
-[0974D] {#pl.4.0974d}
+[974D] {#pl.4.974d}
 Aequissimam praeterea ejus iram commovebat insatiabilis ethnicorum rabies, qua Christianos contra omnia aequitatis jura, propter solum suum nomen quibuslibet atrocissimis suppliciis excarnificabant et trucidabant. Si Christiani enim illorum deos laeserant, cur hi injurias suas tranquille et impune patiebantur, aut relinquebant ab iisdem ethnicis tamquam potentioribus propulsandas? Sed hi dii adeo imbecilles erant, ut hominum indigerent tutela, et a Christianis adjurati, ipsorum verbis, non secus ac flagris, et verberibus caesi, cogerentur ab obsessis exire corporibus (pag. 191) . Quin etiam adigebantur palam, et in omnium etiam ethnicorum ore, et oculis suas praestigias prodere, ac venturum judicium confiteri. At quid insulsius et absurdius, quam hos falsos deos impio cultu, ac prostrato corpore coli ab homine, quem status sublimis, et erectus in coelum vultus, Verum et Omnipotentem Deum agnoscere et honorare admonebat (pag. 192) ?
 
 
-[0975A] {#pl.4.0975a}
+[975A] {#pl.4.975a}
 Demetrianum ergo aliosque gentiles hortatur, ut se ad verum Deum convertant, credant Christo, ac desinant ejus laedere servos, quos patientes faciebat de futura ultione securitas. Deus quippe manifestissimum ultionis suae, et illorum defensionis documentum paulo antea dederat, « ruinis Regum, jacturis opum, dispendio militum, diminutione castrorum. » Quapropter inde auctor noster concludit publicas calamitates accidisse, non in Christianorum, sed gentilium poenam et ultionem.
 
 
-[0975B] {#pl.4.0975b}
+[975B] {#pl.4.975b}
 Neque sinit sibi objici iniquum fore Deum, qui patitur illos, sicut gentiles, tantis cladibus involvi et opprimi. Soli enimvero gentiles eas moerebant, minime vero Christiani, qui de futuris bonis certiores facti, ac spiritu magis quam carne viventes, magna animi firmitate vincebant corporis infirmitatem (pag. 193) . Noverant insuper se adversis probari et corroborari, ac quamvis communis sit omnium in hoc mundo, quemadmodum in eadem domo manentium conditio, fore tamen ut ab ethnicis post hanc vitam separati, aeterna felicitate potiantur. Publicis igitur non commovebantur calamitatibus. Nam deposita nativitate terrena, et spiritu renati, non mundo utique vivebant, sed Deo, quem pro auferendis aut temperandis calamitatibus, pro hostibus arcendis, pro impetrandis imbribus, immo etiam pro ipsorummet ethnicorum pace ac salute, « diebus ac noctibus jugiter atque instanter » precabantur.
 
 
-[0975C] {#pl.4.0975c}
+[975C] {#pl.4.975c}
 Gentiles itaque non poterant sibi idcirco blandiri, quod in publicis calamitatibus communis, saltem quoad corpus, esset ipsorum, atque Christianorum conditio. Non enim propter Christianos, sed propter eorumdem ipsorum gentilium scelera, et in eorum vindictam, sicuti a sacris Vatibus praedictum fuerat, mundus premebatur (pag. 194) .
 
 
-[0975D] {#pl.4.0975d}
+[975D] {#pl.4.975d}
 Praeterea improbi gentiles crudelioribus adhuc post proxime futurum ultimi judicii diem poenis cruciabuntur, quae similiter ab iisdem Prophetis praenuntiatae sunt. Nam sicut olim ex Aegypto salvi evaserunt Israelitae, qui domorum suarum limina, sanguine agni insperserant: ita ii soli aeternos cruciatus declinabunt, qui signum sanguinis Christi prae se ferent.
 Ethnicos itaque auctor noster iterum hortatur, ut resipiscant, ac vel sero tandem agnoscant Deum, in quo, ut Prophetae et Christus docent, est vita. Credendum quippe Christo, qui numquam fallit, qui haec omnia futura praedixit, qui dabit vitae aeternae praemium, qui perfidos et incredulos post extremum judicium vivacibus ignis aeterni flammis exuri praecipiet (pag. 195) . Tantis vero tormentis cruciati spectabuntur impii illi homines, qui horrendo quidem, sed brevi cruciatuum, Christianis inflictorum, spectaculo crudeles oculos paverant. Tum autem hi ipsi, uti ait Propheta, mirabuntur insperatam illorum salutem, eosque errorum, scelerumque tardius poenitebit.
 
 
-[0976A] {#pl.4.0976a}
+[976A] {#pl.4.976a}
 Christiani porro, qui nullum odisse, et bonum pro malo reddere didicerant, ethnicis pro odio rependebant benevolentiam, ac pro tormentis ac suppliciis monstrabant salutis aeternae iter. Omnes autem, quamdiu aliquid de hoc saeculo superest, eam consequi possunt, modo suscepta vera religione, Deo satisfaciant. Manenti etenim in hoc mundo nulla poenitentia sera est, sed venia confitenti datur, et credenti indulgentia, quam Christus sanguinis sui pretio impertit. Quapropter cunctos Cyprianus rursus cohortatur, ut illum, si fieri potest, ducem ita sequantur, ut post mortem aeterna cum illo fruantur felicitate (pag. 196) .
 
 ### ARTICULUS II. Ostenditur Cyprianum Carthaginis Episcopum et martyrem esse verum hujus libri parentem; quis ille, et utrum primus in Africa martyr fuerit.
 
 
-[0976B] {#pl.4.0976b}
+[976B] {#pl.4.976b}
 ARTICULUS II. Ostenditur Cyprianum Carthaginis Episcopum et martyrem esse verum hujus libri parentem; quis ille, et utrum primus in Africa martyr fuerit.
 De hujus commentationis auctore nulla umquam fuit, nec jam esse potest quaestio. Omnes etenim uno ore, illam a Thascio Caecilio Cypriano, Carthaginensi episcopo, scriptam fuisse semper confessi sunt, et adhuc fatentur. Nihil igitur necesse est rem certam, confessam, et omnibus, nullo repugnante, probatam, variorum cujuslibet aetatis, et codicum et auctorum. omni fide majorum, testimoniis iterum probari. Duos tamen omnino praetermittere non possumus, sua eruditione et auctoritate praestantes viros Lactantium, et Hieronymum, quorum primus hanc, quam procul dubio legerat, « ad Demetrianum » commentationem nominatim citat (Lactant. lib. V Inst. cap. 4, pag. 471) , secundus vero illam « adversus Demetrianum » editam fuisse testificatur (Hieronym. Epist. LXXXIII, ad Magn. pag. 655; Dissertat. in Lactant. cap. 3, art. 2) . Utriusque autem verba in tertia nostra de Lacantii Operibus dissertatione retulimus. Nonne etiam hic unus ex illis tractatibus est, quem Cyprianus adversus ethnicos composuerat, quorum Pontius ejus diaconus hanc quidem, sed generalem tantum mentionem fecit? « Per quem (Cyprianum) gentiles blasphemi repercussis iis, quae nobis ingerunt, vincerentur » ( Pont. in Vit. Cypr. pag. 4). Quamvis enim hunc tractatum nomine, tituloque suo non appellet, vix sane poterat eum, ut ex jam dictis et adhuc dicendis patebit, clarioribus verbis indicare.
 
 
-[0976D] {#pl.4.0976d}
+[976D] {#pl.4.976d}
 Nemini porro quantumvis parum erudito incompertum esse putamus quis fuerit sanctissimus ille vir, qui Ecclesiam non solum vitae sanctimonia et effuso sanguine, sed suis etiam scriptis mirum plane in modum illustravit. Is autem origine Afer, et Carthagine, uti verisimilius videtur, natus, impias ethnicorum superstitiones cum lacte suxerat. Eas vero adhuc sequebatur, quando « Rhetoricam, sicut ait Hieronymus (Hieronymus, Catalog. Script. Eccles., § 67, pag. 119) , gloriose docuit. » Sed postea Christianam Religionem amplexatus est, suadente presbytero Caecilio, cujus idcirco accepit cognomentum. Ubi primum autem illam suscepit, tanto perfectionis ejus assequendae desiderio incensus fuit, ut adhuc catechumenus decreverit servare continentiam, et pauperibus omnia erogaverit bona sua, quibus exutus, pauperem Christum abundantius imitaretur. Nec multo post propter eximias suas virtutes factus est presbyter, ac deinde episcopus Carthaginensis, quamvis utrumque illud onus, quoad ejus fieri potuit, ab se deprecaretur. Quanta vero pietate, prudentia, charitate, sanctimonia, aliisque episcopalibus virtutibus floruerit, nemo certe ignorare potest, nisi in Ecclesiastica Historia omnino peregrinus. Quin etiam mirandas hasce ejus virtutes spirant « luce clariora, » uti loquitur Hieronymus (Idem, ibid.) , « ejus Opera. » Tam sanctae porro vitae curriculum absolvit invictissima Christi confessione, propter quam capite plexus, meruit martyrio coronari.
 
 
-[0977B] {#pl.4.0977b}
+[977B] {#pl.4.977b}
 At eo certe major fuit ejus triumphus, « quod prior, inquit Pontius, in provincia, » Africae martyrii « primitias dedicavit; » et paulo post: « Sacerdotales coronas in Africa primus imbuit (Pont. in Vit. S. Cypr. pag. 10) . » Sed huic opinioni adversari videtur ipsemet Cyprianus, qui Papiniano, ne secum communicaret, scrupulum quemdam, sed ridiculis dumtaxat calumniis nixum, opponenti sic respondet: « Quare in hunc scrupulum non inciderunt tot coepiscopi collegae mei, qui vel cum de medio recederent proscripti sunt, vel apprehensi in carcere et in catenis fuerunt, aut qui in exsilium relegati, illustri itinere ad Dominum profecti sunt, aut qui in quibusdam locis animadversi, coelestes coronas de Domini clarificatione sumpserunt (Cyprian. Epist. LXVI, ad Papin. pag. 166 seqq.) ? » Plures autem ibi commemorat episcopos, collegas suos, qui in Africa procul dubio martyrio vitam finierant. Cur eos namque collegas suos vocat, nisi quia episcopalem in sua provincia revera obtinuerant dignitatem? Quocirca peritiores quidam critici ut illum Pontio, ac discipulo magistrum reconcilient, citata hujus Pontii non de tota, sed minori Africa intelligenda esse arbitrantur. Quid vero, si dicamus illum non omnino accurate loqui, ac generali Africae nomine nihil aliud designare, quam totius Africae caput Carthaginem? Nam paucissima post verba sic prosequitur: « Ex quo enim Carthagini episcopatus ordo numeratur, numquam aliquis ex bonis et sacerdotibus ad passionem venisse memoratur . . . . . ut in civitate ipsa, in qua taliter ille vixerat, et in qua prior fecerat multa praeclara, prior etiam sacerdotii coelestis insignia glorioso cruore decoraret (Pontius, pag. 10) . » Sensus itaque Pontii esse videtur, Cyprianum fuisse primum Carthaginis in Africa episcopum, qui sanguine effuso martyrii palmam adeptus est. Quidam porro putant his verbis solam notari excitatam a Valeriano et Galieno persecutionem, ac Cyprianum primum omnium in Africa fuisse, qui sub his principibus, ut ait Hieronymus, « passus est (Hieronym. Catalog. Script. Eccles. § 67, pag. 119) . » Neque huic opinioni multum repugnabimus, si sat validis rationum momentis stabiliatur.
 
 ### ARTICULUS III. De hujus libri titulo, et utrum contra solum Demetrianum scriptus sit.
 
 
-[0978A] {#pl.4.0978a}
+[978A] {#pl.4.978a}
 ARTICULUS III. De hujus libri titulo, et utrum contra solum Demetrianum scriptus sit.
 
 
-[0978B] {#pl.4.0978b}
+[978B] {#pl.4.978b}
 Liber hic « ad Demetrianum, » uti ait Lactantius, vel « adversus Demetrianum, » sicut Hieronymus dixit, scriptus est ( Cit. super. loc. ). Utraque enim inscriptio in nostris ineditis codicibus praefixa legitur; ac primum quidem in antiquissimo codice Colbertino: « Incipit ejusdem (Cypriani) ad Demetrianum; » in Tarniensi: « Incipit liber Caecilii Cypriani contra Demetrianum. » In antiquis vero editionibus: « Divi Caecilii Cypriani episcopi Carthaginensis tractatus contra Demetrianum, » et in caeteris longe pluribus simpliciter « ad Demetrianum, » At quocumque modo scriptus fuerit hic titulus, certum est hanc lucubrationem non epistolam esse, sed tractatum, quem Cyprianus publicam in lucem emittere coactus est adversus Demetrianum, qui nefarios gentilium errores totis ingenii viribus tueri conabatur.
 
 
-[0978C] {#pl.4.0978c}
+[978C] {#pl.4.978c}
 Quamvis autem hujus libri inscriptio solum Demetriani nomen praeferat; constat tamen non illum tantummodo, sed omnes etiam ethnicos in eo confutari. Quemadmodum enim illum nominatim, ita sane hos compellat. In tota siquidem hujus libri conclusione, quae certe non minima est, quoslibet gentiles alloquitur, hortaturque ut resipiscant, ac rejecto nefario deorum cultu, Christianorum amplectantur religionem. Quid vero, quod ipsius Demetriani nomine non minus omnes ethnicos, quam illum increpare hisce verbis videtur: « Aut superbia inflatus es, aut vinolentia temulentus, aut livore invidus, aut libidine incestus, aut crudelitate violentus? » (Cyprian. pag. 189.) Numquid enim Demetrianus horum omnium criminum reus erat? At certe cum Cyprianus continenter adjecerit: « Et miraris in poenas generis humani iram Dei crescere, cum crescat quotidie, quod puniatur (Ibid.) , » non obscure significat non ob sola Demetriani, sed omnium gentilium scelera iram Dei concitatam fuisse, ac mundum publicis concussum calamitatibus. Huc accedit, quod universos gentiles sic paulo post adfatur: « Ecce idipsum quale est, unde nobiscum maxime sermo est, quod nos infestastis innoxios, quod in contumeliam Dei impugnatis, atque opprimitis Dei servos. Parum est quod furentium varietate vitiorum, quod iniquitate feralium criminum, quod cruentarum compendio rapinarum vita vestra maculatur, quod superstitionibus falsis religio vera subvertitur, quod Deus omnino nec quaeritur, nec timetur. Adhuc insuper Dei servos, majestati ac nomini ejus dicatos, injustis persecutionibus agitatis (Ibid. pag. 190) . » In codice Regio primo et Tarniensi, « flagitatis. » Ita etiam in codice Colbertino antiquiore, nisi quod secunda manu, sed eodem charactere scriptum « flagellatis. » Quae lectio in codice Regio tertio exhibetur, et in secundo « fatigatis. »
 
 
-[0979A] {#pl.4.0979a}
+[979A] {#pl.4.979a}
 Non ergo adversus solum Demetrianum hic liber a Cypriano editus est, sed contra omnes quoque ethnicos, et ut in cunctorum veniret manus. Longiori porro sermone ad id probandum opus non est, quod ille his disertissimis sane verbis declarat: « Respondeo et tibi, Demetriane, pariter et caeteris, quos forsitan concitasti. » Neque tamen minus certum est illi in primis directum fuisse; quandoquidem Cyprianus impudentibus, de quibus paulo post agendum, ejus calumniis saepius lacessitus, ad manum huic scriptioni admovendam tandem compulsus est.
 
 ### ARTICULUS IV. Quis fuerit Demetrianus, ad quem hic liber directus fuit, an proconsul aut inferioris ordinis judex?
 
 
-[0979B] {#pl.4.0979b}
+[979B] {#pl.4.979b}
 ARTICULUS IV. Quis fuerit Demetrianus, ad quem hic liber directus fuit, an proconsul aut inferioris ordinis judex?
 Quis fuerit Demetrianus non potest aliunde melius, quam ex hoc ipso, de quo agimus, libro cognosci. At inde evidentissime colligitur illum gentilem fuisse, qui Cyprianum, tum Carthaginensem episcopum, saepe saepius convenerat. Non tam facilis autem huic Demetriano in illius domum aditus patuisset, nisi aliqua antiqua, cum Cypriano, adhuc fortasse ethnico, familiaritate fuisset conjunctus. Verum quanta hic pietate suum christianae religioni nomen dedit, tanta ille impietate ac pertinacia, nefasto falsorum deorum cultui mancipatus erat. Ad Cyprianum enimvero saepius quidem, sed numquam investigandae veritatis, aut aliquid discendi causa venerat, verum « unico, » ut ait Cyprianus, « studio (Cyprian. pag. 185) » contradicendi, id est, ut impium dumtaxat falsorum deorum cultum, et absurdas gentilium suorum superstitiones mira plane impudentia propugnaret. At quia « clamosis » tantum « vocibus, » indomita prorsus obstinatione, ac nulla vel minimi momenti ratione errores suos defendere nitebatur, illum Cyprianus adversus verum Deum ore sacrilego oblatrantem, et verbis impiis obstrepentem, tamquam imperitum, caecum, surdum, brutum, indocilem, impudentem, insanum, impium, furentem ac rabidum aspernatus est. Tot quippe totidemque sunt elogia, quibus illum exornat.
 
 
-[0979D] {#pl.4.0979d}
+[979D] {#pl.4.979d}
 Tum ergo Carthagine furibundus ille homo, sicut Cyprianus, degebat, eumque ibi aliqua judicis dignitate auctum fuisse omnes ex hac ipsa commentatione confici posse haud quidem immerito arbitrantur. Quae autem sit ea dignitas, non minima sane est inter illos dissensio. Plurimi enim opinati sunt illum fuisse Africae proconsulem, cujus summa erat in hac provincia auctoritas. Alii vero minoris ordinis judicem, ac fortassis quemdam ipsiusmet proconsulis adsessorem fuisse existimant. Non verisimile siquidem his videtur Demetrianum, si totius Africae proconsul fuisset, tanta facilitate, tamque frequenter adiisse Cyprianum, ut rabularum more falsam religionem suam « clamosis » dumtaxat « vocibus » invito homini obtruderet. Praetera cur Cyprianus, qui Christianorum persecutores censuit esse declinandos, tam facile se commisisset furentis proconsulis fidei, illumque tam frequenter domum suam recepisset? Cur illum, quem caeteris timere magis debebat, tanto habuit despicatui; ut in tot colloquiis, domi suae habitis, illi tanto ardore non de re quidem minima, sed de religione disputanti, nec uno quidem verbo respondere dignatus sit? Nonne proconsul tantum ob contemptum ira et innato furore excandescens, poenas ab illo, prout poterat, protinus repetivisset? Cur vir furiosus, et actus in rabiem, Cyprianum a quo sic spernebatur, non statim conjecit in vincula, aut misit in exsilium, aut capite damnavit? Qua tandem ratione vir ille, tam ardenti et caeco religionis suae studio succensus, soli pepercisset Cypriano, qui summam illius in Christianos crudelitatem his verbis explicat: « Innoxios, justos, Deo charos, domo privas, patrimonio spolias, catenis premis, carcere includis, bestiis, gladio, ignibus punis. Nec saltem contentus es dolorum nostrorum compendio et simplici, ac veloci brevitate poenarum; admoves laniandis corporibus longa tormenta, multiplicas lacerandis visceribus numerosa supplicia, nec feritas atque immanitas tua usitatis potest esse contenta tormentis: excogitat novas poenas ingeniosa crudelitas (Cyprian. p. 190) . » Ecquis ergo sibi persuadebit tantae potestatis, quantae inhumanitatis proconsulem pepercisse Cypriano, Christianorum episcopo, et antesignano, in quem quotidie et facile manus injicere poterat? Nonne illius nece tam sibi, quam caeteris omnibus ethnicis, implacibilibus eorum hostibus satisfecisset?
 
 
-[0980C] {#pl.4.0980c}
+[980C] {#pl.4.980c}
 Quidni autem Cyprianum occidendo tentavisset illos sibi demereri, qui quidem, quo in Christianos ardebat odio, nullum non movebat lapidem, ut omnium in illos iram commoveret, suasque traheret in partes? Nam hoc Cyprianus illi palam, hisque exprobravit verbis: « Respondeo tibi, Demetriane, pariter et caeteris, quos tu forsitan concitasti, adversum nos odia tuis maledicis vocibus seminando, complures radicis atque originis tuae pullulatione fecisti (Ibid. p. 186) . » Numquid et istud, oro te, proconsulis Africae officium fuit alios, si fieri posset, ad falsorum deorum cultum adducere, excitato impudentibus calumniis in Christianos odio? Nonne hos atrocissimis potius suppliciis torquendo et necando, illud facilius promptiusque consequi poterat? Numquid tandem Cyprianus publico in scripto tam duris et asperis verbis proconsulem perstrinxisset?
 
 
-[0980D] {#pl.4.0980d}
+[980D] {#pl.4.980d}
 Alii tamen urgent citatis paulo ante illius ad hunc Demetrianum verbis, non obscure indicari illum revera fuisse Africae proconsulem. Quis enim Christianos tot tantisque et ordinariis et extraordinariis cruciatibus torquere et interficere potuit, nisi proconsulis dignitate fuisset praeditus? Deinde vero Cyprianus illum judicem esse agnoscit, quem hunc compellat in modum: « Qui alios judicas, aliquando esto tui judex (Ibid. p. 189) . » Atqui si judex fuit, proconsul procul dubio esse debebat. Nam postea illum ita adhuc alloquitur: « Laedere servos Dei et Christi persecutionibus tuis desine, quos laesos ultio divina defendit (Ibid. p. 192) . » Christianos ergo summa inhumanitate persequebatur, et in potestate ejus situm erat hanc sedare persecutionem. Cujus autem erat haec potestas, nisi proconsulis?
 
 
-[0981A] {#pl.4.0981a}
+[981A] {#pl.4.981a}
 Verum alii fatentur his verbis confici posse Demetrianum fuisse quemdam Carthaginis judicem, ac forte proconsulis assessorem, sed non idcirco proconsulem, quemadmodum superioribus argumentis satis probatum esse opinantur. Nam hi tametsi inferioris subsellii judices, non minori, quam proconsules crudelitate jubebant Christianos torqueri ac necari. At quamvis res ita esset, arguent alii, hos Cyprianus non minus quam proconsulem timere debebat. In eorum enim potestate situm erat manus in illum injicere, torquere et trucidare, aut saltem ad tribunal pertrahere proconsulis. Verum quia longe major erat hujus dignitas et potentia, parum probabile videtur illum a Cypriano tanta indignitate, tamque duris verbis potuisse excipi. At cujuslibet ordinis judex fuerit, constat sane illum indomito prorsus in falsos deos suos ardore ita fuisse inflammatum; ut clamosa tantum voce, nec ulla umquam minimi ponderis ratione allata, contra Christianos saepius disputaverit, ut eos ad nefarium horumce deorum cultum adduceret, aut in renuentes gentilium augeret furorem.
 
 ### ARTICULUS V. Quibus rationibus Cyprianus ad hunc librum scribendum et divulgandum compulsus sit.
 
 
-[0981C] {#pl.4.0981c}
+[981C] {#pl.4.981c}
 ARTICULUS V. Quibus rationibus Cyprianus ad hunc librum scribendum et divulgandum compulsus sit.
 Tametsi Cyprianus primum censuisset nihil Demetriano, in Christianam religionem latranti, eique impiis dumtaxat verbis obstrepenti respondendum esse; silentium nihilominus suum rumpere postea coactus est. Tunc enim exitialia bella Romanum imperium concutiebant, ac dirissima fames, et horrenda pestis urbes, vicos, ac singulas domos miserabiliter vastabant et depopulabantur. Data autem hac occasione Demetrianus, accitis suae impietatis et contumaciae sociis, palam conclamare coepit plurimos conqueri non aliam tantarum calamitatum esse causam, nisi Christianorum, falsos deos colere nolentium, pertinaciam et impietatem. Quapropter Cyprianus, ne gentiles more solito, quod ipse tamdiu tacuerat, respondendi diffidentiae et impotentiae tribuerent, ad vanas futilesque illorum calumnias hoc libro repellendas aggressus est; « Tacere, inquit, ultra non oportet, ne jam non verecundiae, sed diffidentiae esse incipiat, quod tacemus; et dum criminationes falsas contemnimus refutare, videamur crimen agnoscere (Cyprian. p. 186) .
 
 
-[0982A] {#pl.4.0982a}
+[982A] {#pl.4.982a}
 Itaque mirum nulli esse debet quod tam insulsas criminationes, ab aliis nostrae religionis defensoribus saepius, ut diximus, repulsas, rursus diluat. Ethnici siquidem et frequentius et audacius his acerbis casibus abutebantur, et inde fucum imperitis deorum cultoribus eo facilius faciebant, quo majores erant, majusque toti mundo inferebant detrimentum (Dissertat. in Arnob. cap. 4, art. 1 seqq.; in Tertull. cap. 1 seqq.) . At quam saevis et exitialibus bellis Romanum imperium tunc arserit, hinc conjice, quod Decius post suam a Philippo imperatore defectionem, et bellum civile, vix tertium imperii sui annum inceperat, quando a Gothis, ut alibi dicemus, ingenti praelio victus, miserandum in modum cum tribus filiis suis Decio, Etrusco, et Trajano interfectus est. Gallus vero successor ejus decimo octavo regni sui mense contra Aemilianum, qui in imperium invaserat, pugnaturus, a militibus cum collega suo occiditur (Dissert. in Cecil. libr. de Mort. Persecut. cap. 7, art. 1) . Nec diu Aemilianus criminis sui potitus fructu, post tres menses simili morte vitam finivit. Plura de his bellis Zosimus, aliique Romanae historiae scriptores litteris mandaverunt (Zosim. lib. I Hist. p. 643 seqq.; Oros. lib. VII Hist. cap. 20 seqq.; Eutrop. lib. IX Brev. pag. 123) .
 
 
-[0982B] {#pl.4.0982b}
+[982B] {#pl.4.982b}
 Eutropius vero narrat nihil memorabile ab his imperatoribus gestum, eorumque regnum non aliunde hominibus cognitum fuisse, quam « pestilentia, variisque morbis. » Quod quidem et ab Orosio confirmatum legimus (Oros. loc. cit. cap. 21) . De utraque illa publica calamitate haec paulo ante citatus a nobis Zosimus memoriae prodidit: Οὐκ ἧττον δὲ, τοῦ πανταχόθεν ἐπιβρύσαντος πολέμου, καὶ ὁ λοιμὸς πόλεσί τε καὶ κώμαις ἐπιγενόμενος, εἴ τι λελειμένον ἦν ἀθρώπειον γένος, διέφθειρεν, οὓπω πρότερον ἐν τοῖς φθάσασι χρόνοις τοσαύτην ἀνθρώπων ἀπώλειαν ἐργασάμενος (Zosim. loc. cit. p. 644) : « Nec minus bello, quod undique scaturiendo velut emerserat, lues etiam pestilens in oppidis atque vicis subsecuta, quidquid erat humani generis reliquum absumpsit, et numquam certo superioribus ea saeculis tantam hominum stragem ediderat. »
 
 
-[0982C] {#pl.4.0982c}
+[982C] {#pl.4.982c}
 Quam autem haec vera sint, ac quam late propagata fuerit funesta illa pestis, testes habemus omni profecto fide majores, Dionysium Alexandrinum, Pontium Cypriani nostri diaconum, et ipsummet Cyprianum. Primus enim in collectis ab Eusebio epistolarum ejus fragmentis haec de peste, quae Galieno proxime post Gallum imperante, contigit, narrasse perhibetur (Euseb. lib. VII Histor. Ecclesiast. cap. 22, p. 268 seqq.) . Lues, inquit, omnium formidolosissima, et calamitosissima, inaudito hactenus modo plurimum in gentiles grassata est. Omnia quippe lamentationum plena erant, lugebant cuncti, et ob mortuorum ac quotidie morientium hominum multitudinem tota urbs circumsonabat. Nulla plane domus erat, in qua unum ad minus funus non fuerit.
 
 
-[0982D] {#pl.4.0982d}
+[982D] {#pl.4.982d}
 Pontius vero oculatus testis hanc pestem, ac terribiles ejus effectus in ejusdem Cypriani Vita sic describit: « Erupit post modum luesdira, et detestabilis vastitas nimia, innumeros per diem populos a sua quemque sede abrupto impetu rapiens, continuatas per ordinem domos vulgi trementis invasit. Horrere omnes, fugere, vitare contagium, exponere suos impie quasi cum illo peste morituro, etiam mortem ipsam aliquis posset excludere. Jacebant interim tota civitate non jam corpora, sed cadavera plurimorum (Pont. in Vita Cyp. p. 5) . »
 
 
-[0983A] {#pl.4.0983a}
+[983A] {#pl.4.983a}
 Ipse autem Cyprianus in eo libro, quem ad consolandos hac in calamitate Christianos scripsit, horrendam illius vim, et intolerandos aegrotantium dolores hisce depinxit verbis: « Hoc quod nunc corporis vires solutus in fluxum venter eviscerat, quod in faucium vulnera conceptus medullitus ignis exaestuat, quod assiduo vomitu intestina quatiuntur, quod oculi vi sanguinis inardescunt, quod quorumdam vel pedes, vel aliquae membrorum partes contagio morbidae putredinis amputantur, quod per jacturas et damna corporum prorumpente languore, vel debilitatur incessus, vel auditus obstruitur, vel caecatur adspectus, ad documentum proficit fidei (Cypr. lib. de Mortalit. p. 162) . » Non immerito igitur jure Eusebiani chronici auctor (Chron. Euseb. ad annum Christi 253), et Jornandes, ad hunc Cypriani librum (Jornand. de Reb. Getic. cap. 19) , atque ad citatam Dionysii Alexandrini epistolam nos mittunt, ut discamus, quam dira, et horrenda pestis illa fuerit. In hoc autem Cypriani, de quo disputamus, libro de illa, et aliis calamitatibus tum obortis: « Crebrius, inquit, bella continuant, sterilitas et fames sollicitudinem cumulant, saevientibus morbis valetudo frangitur, humanum genus luis populatione vastatur (Ibidem, lib. ad Demet. p. 187) . » Paulo autem superius dixerat: « Deficit in agris (manuscriptus codex Colbertinus antiquior, ( in arvis ) agricola, in mari nauta, miles in castris (Ibid. p. 186) . »
 
 
-[0983C] {#pl.4.0983c}
+[983C] {#pl.4.983c}
 Cum mundus igitur tantis cladibus, tantaque hominum pene omnium strage vastaretur, Demetrianus, aliique quos sibi adjunxerat, altius ac plenis buccis conclamarunt mundum ea hactenus inaudita peste, aliisque famis et belli calamitatibus ideo affligi, ac pene totum opprimi; quia Christiani falsos illorum deos colere detrectabant. Cyprianus, itaque, ut os impurum Demetriano, caeterisque ethnicis tandem occluderet, atque ad saniorem, si fieri poterat, mentem revocaret, illorum querelas, quantumvis absurdas, hoc publico, de quo agimus, libro, reprimendas necessarium esse existimavit.
 
 ### CAPUT II. De hujus libri argumento, aetate, codicibus manuscriptis, editionibus, et quorumdam notis.
 
 
-[0983D] {#pl.4.0983d}
+[983D] {#pl.4.983d}
 CAPUT II. De hujus libri argumento, aetate, codicibus manuscriptis, editionibus, et quorumdam notis.
 
 ### ARTICULUS PRIMUS. De hujus lucubrationis argumento, et utrum Cyprianus suscepto vindicis Christianae religionis officio non plene, sicut contendit Lactantius, satisfecerit.
 ARTICULUS PRIMUS. De hujus lucubrationis argumento, et utrum Cyprianus suscepto vindicis Christianae religionis officio non plene, sicut contendit Lactantius, satisfecerit.
 
 
-[0984A] {#pl.4.0984a}
+[984A] {#pl.4.984a}
 Quae de hujus libri scribendi occasione et necessitate mox diximus, haec palam omnibus faciunt quodnam sit illius argumentum. Contra falsas siquidem ac publicas Demetriani, aliorumque ethnicorum criminationes Cyprianus in illo demonstrandum suscepit nequaquam Christianos, verum et unicum Deum colentes, vitamque agentes piam, castam, et criminum expertem, sed ipsos gentiles falsorum deorum cultores, ac quorumlibet gravissimorum criminum reos, publicarum cladium revera esse causam. Variis autem id probat rationum momentis, ac pluribus sacrorum Vatum nostrorum oraculis, qui divino Spiritu afflati, illas non solum praedixerant, sed fore etiam ut Deus Omnipotens, et aequissimus scelerum vindex, de improbis et impiis illis hominibus debitas aliquando poenas sumeret.
 
 
-[0984B] {#pl.4.0984b}
+[984B] {#pl.4.984b}
 At Lactantius sicuti suo loco animadvertimus (Dissertat. in Lactant. cap. 3, art. 2; Lactant. lib. V Div. Instit. cap. 1, pag. 459 et cap. 5, pag. 471) , non modo libere, sed satis aspere Cyprianum propterea redarguit, quod Demetrianum, his tantum refellat et oppugnet testimoniis sacrae Scripturae, quam gentilis ille homo « vanam, fictam, commentitiamque putabat. » Quamobrem haud dubitanter asserit illum in « ea » , sicut loquitur, « oratione » nec plane, nec rite susceptum explevisse defensoris christianae religionis munus. Non aliter igitur illum excusari posse opinatur, nisi quia « raptus eximia eruditione divinarum Litterarum, ut iis solis contentus esset, quibus fides constat. »
 
 
-[0984C] {#pl.4.0984c}
+[984C] {#pl.4.984c}
 Verum tametsi Demetrianus nefandis gentilium superstitionibus addictissimus fuerit, sacraeque Scripturae nostrae rejecerit auctoritatem; non temere tamen Cyprianus noster vera ejus testimonia ad propulsandas iniquas illius criminationes adhibet. Quaedam enim hujus libri initio, ex Proverbiorum, et Matthaei libris citat praecepta, quibus insano homini et insulse latranti responderi prohibetur. At quid, quaeso, impedit quominus haec, quae rectae rationi plane consentanea sunt, et ab omnibus sanae mentis hominibus observata, contra quemlibet etiam pertinacissimum gentilem proferri possint? Alia etiam longe plura retulit testimonia, quibus publicae illae, de quibus ethnici conquerebantur, clades, a sacris nostris Vatibus, quemadmodum diximus, praenuntiatae fuerant. Sed cum perspicue demonstret hasce praedictiones suum sortitas esse effectum, nonne ex iis non infirmum profecto duxit contra ethnicos argumentum?
 
 
-[0984D] {#pl.4.0984d}
+[984D] {#pl.4.984d}
 Ad haec vero, Demetrianus saepius Cyprianum, sicuti ipse fatetur, et jam annotavimus, convenerat; ut cum eo de sua ac christiana religione disputaret. Quamvis autem illum ut pote ineptissimum nugatorem, ac Christianos omnium publicarum calamitatum auctores esse tam pertinaciter, quam falso clamitantem prudenti silentio spreverit; non tacuit tamen semper. Nam « haec, inquit, considerans saepe conticui (Cyprian. ad Demetr. p. 185) . » Audis quidem eum dicentem saepe, sed non semper conticui. Si ergo illi aliquando respondit, nonne tum demonstrare potuit quanta sit Veteris nostri Testamenti auctoritas, quod a Judaeis, tametsi infensissimis nostris hostibus, accuratissime semper custoditum accepimus?
 
 
-[0985A] {#pl.4.0985a}
+[985A] {#pl.4.985a}
 Sed cur, inquies, illud in publico non probavit scripto, quo non solum Demetrianum, sed alios etiam gentiles « ad bonum, » ut ipse ait, « veritate cogente, » adducere volebat? Verum quid, tunc, obsecro te, hac probatione opus erat, si id in privatis cum Demetriano colloquiis, et alio in libro, antea divulgato, demonstraverit? Atqui hoc plurimi, ut infra dicemus, in libro de Idolorum Vanitate, ab ipso factum putant.
 
 
-[0985B] {#pl.4.0985b}
+[985B] {#pl.4.985b}
 Quid etiam, quod ille in isto ad Demetrianum libro praecipua christianae religionis de unico et vero Deo, ac Christo Domino documenta quibusdam probat asseritque petitis a ratione sola argumentis, quibus non penitus obcaecati gentiles poterant facillime convinci? Nam utrumque plane ostendit confessione publica daemonum, quos Christiani solo magistri sui Christi nomine adjuratos, ex obsessis ipsorummet gentilium corporibus ejiciebant (Ibid. pag. 192) . Nihil autem, ut alibi nec semel vidimus, potuit hac probatione certius, clariusque proferri (Dissert. in Minut. cap. 2, art. 3; et in Lactant. cap. 9, art. 2; et in Tertull. cap. 10, art. 7) .
 Denique Demetrianum, qui Christianos publicarum calamitatum causam esse garriebat, hinc etiam refellit; quia hae in sceleratorum hominum poenam infliguntur. Atqui hoc ille in libro manifestissimum cuilibet fecit tam corruptos fuisse gentilium, quam castos, sanctosque Christianorum mores. Recte igitur inde concludit non ab his quidem Christianis, sed ab ipsismet gentilibus has in mundum concitari calamitates, quibus Deus improbos homines pro merito castigat, bonorum vero probat virtutem. At tria haec capita nec plura in hoc libro agenda sibi proposuerat. Suscepto igitur christianae religionis ab objectis a Demetriano et aliis gentilibus calumniis vindicandae officio recte functus est. De hac porro Lactantii, qua non modo Cyprianum, verum etiam Tertullianum, et Minutium Felicem vexavit censura, plenius in superioribus dissertationibus nostris disputavimus (Dissertat. in Tertull. cap. 2, art. 4; et in Minut. cap. 2, art. 2.) .
 
 
-[0985D] {#pl.4.0985d}
+[985D] {#pl.4.985d}
 Caeterum Lactantius meritis laudibus non fraudavit Cyprianum, cujus ingenium et eloquentiam hisce verbis praedicat « Unus praecipuus et clarus exstitit Cyprianus, quoniam et magnam sibi gloriam ex artis oratoriae professione quaesierat, et admodum multa conscripsit in suo genere; erat enim ingenio facili, copioso, suavi, et quae sermonis maxima est virtus, aperto; ut discernere nequeas utrumne ornatior in eloquendo, an facilior in explicando, an potentior in persuadendo fuerit (Lactant. lib. V Inst. cap. 1, pag. 459) . »
 
 
-[0986A] {#pl.4.0986a}
+[986A] {#pl.4.986a}
 Plurima alia ejus praeconia, quae omnis aetatis, nec dubiae fidei, scriptores sacratissimo martyri tribuerunt, hic accumulare facillimum esset. Sed quia plerisque omnibus operum illius editionibus praemissa sunt, actum agendum esse non duximus.
 
 ### ARTICULUS II. De libri hujus aetate.
@@ -205,78 +204,78 @@ ARTICULUS II. De libri hujus aetate.
 Neminem profecto esse putamus, qui his, quae paulo antea de horrenda pestis in Africa vexatione retulimus, auditis, ultro non fateatur hunc librum a Cypriano compositum fuisse, cum illa dirius in homines grassaretur. At exorta est anno Christi 250, ac Decio jam imperante. Per decem autem ut minus annos illa durasse narratur, ita tamen ut interdum videretur imminui ac relaxari. Quamobrem non inde certo colligi potest quo potissimum tempore hic liber publicam in lucem exierit, nisi majorem illius violentiam cum aliis rebus ab eodem Cypriano gestis et pronuntiatis componamus. Constat vero tum ab illo divulgatum fuisse, postquam Demetrianum saepe saepius domi suae audivisset, de pestis aliisque publicis cladibus conquerentem. Carthagine ergo morabatur, ubi Demetrianum in suam admisit domum, minusque timebat tyrannorum in Christianos furorem et persecutionem. Cum autem Decius sub finem anni 249, imperator factus, novam in eos concitavisset, Cyprianus Carthagine secessit, illucque anno subsequente circa mensem Aprilem rediit, quo eadem persecutio sedata esse perhibetur. Et vero quae ibi habuit concilia, hunc primum ejus reditum satis aperte probant. Ibi vero remansit ad annum usque 258, quo aliam iterum declinavit commotam a Valeriano imperatore persecutionem, ac paulo post illustri martyrio vitam finivit. Librum itaque hunc scripsit intra annum 252 et 258. Jam autem vidimus tantam, regnante Gallo, fuisse pestis morborumque vim, ut scriptores testificentur inde dumtaxat, uti diximus, notum esse illius imperium. Atqui Gallus post Decii imperatoris mortem ab anni 251 fine usque ad 253 Romanis imperavit. Circa ergo hoc tempus hic ad Demetrianum liber a Cypriano scriptus haud immerito videtur.
 
 
-[0986D] {#pl.4.0986d}
+[986D] {#pl.4.986d}
 Quamdiu vero Gallus regnavit, illum exaratum, aut certe promulgatum non fuisse inde colligi potest, quod ipse auctor noster asseverat Deum, aequissimum scelerum vindicem, numquam dimisisse impunitam tyrannorum in Christianos crudelitatem. « Nam, ut memorias, inquit, taceamus antiquas, et ultiones pro cultoribus Dei saepe repetitas, nullo vocis praeconio revolvamus, documentum recentis rei satis est, quod sic celeriter, quodque in tanta celeritate sic granditer nuper secuta defensio est ruinis regum, jacturis opum, dispendio militum, diminutione castrorum (Cyprian. ad Demet. pag. 192) . » Quidam vero existimant his verbis indicari funestum Decii, filiorumque ejus, qui ad internecionem deleti, spoliatisque eorum castris, et raptis opibus, miserabiliter interierunt. Neque id quidem negamus, sed arbitramur aliquid amplius designari. Quando enim Cyprianus haec scribebat, lues non saevius umquam grassata est, nec majorem depopulationem hominibus intulit. At illud, regnante Gallo, ejusdem Decii successore, contigisse ostendimus. Is autem post decimum octavum regni sui mensem, et Volusianus ejus filius, quem Caesarem creaverat, a suis militibus interfecti sunt. Similem quoque Aemilianus, imperator tum renuntiatus, post tres menses sortem habuit. Valerianus porro in ejus locum circiter Augustum mensem anni 253 suffectus, imperii sui initio Christianos singulari amicitia et charitate complexus est, donec sub finem anni 256, aut incunte anno subsequente, novam concitavit in illos persecutionem. Cyprianus itaque illud tempus adeo opportunum nactus, librum hunc adversus Demetrianum et alios gentiles, aut mense Septembri ejusdem anni 253, aut paulo post divulgasse verisimilius videri potest. Tum siquidem potiori jure, quam ante Galli et Volusiani mortem, dicere ei licuit illatas contra jus omne Christianis injurias a supremo et justissimo Deo ruinis regum vindicatas fuisse. Si quis tamen adhuc contendat haec de Decii tantum morte intelligenda esse, ac validioribus argumentis id probaverit, cedemus illico et illius opinioni subscribemus.
 
 ### ARTICULUS III. De hujus libri manuscriptis codicibus.
 
 
-[0987B] {#pl.4.0987b}
+[987B] {#pl.4.987b}
 ARTICULUS III. De hujus libri manuscriptis codicibus.
 
 
-[0987C] {#pl.4.0987c}
+[987C] {#pl.4.987c}
 Plures ex Regia et Colbertina bibliotheca habuimus hujus libri manuscriptos codices, vario tempore et a variis librariis exaratos quos hunc eumdem librum examinando, cum editis contulimus. Nobis autem primos, jubente illustrissimo abbate Tellerio de Louvois, suppeditavit alter ejusdem Regiae bibliothecae custos, Johannes Boivin, non solum graeca, sed latina etiam eruditione celeberrimus. Alios vero nobiscum communicavit vir cl. D. Carolus Duchesne solito nec satis umquam laudando illustrissimi abbatis Colberti favore. Unum praeterea nobis subministravit Dominus de Targni doctor Sorbonicus, et alium nostra Sangermanensis monasterii bibliotheca.
 Alii adhuc plurimi in aliis exstant bibliothecis, ex quibus unum supra viginti Stephanus Baluzius, et scriptis et eruditione omnibus notissimus, undique collectos ad concinnandam, jamdudum susceptam omnium Cypriani Operum editionem recensuit, et eorum catalogum nobiscum communicare dignatus est. In illis autem et aliis designandis sequemur ordinem aetatis, qua singuli quique scripti fuisse peritioribus et ipsi Baluzio videntur.
 
 
-[0987D] {#pl.4.0987d}
+[987D] {#pl.4.987d}
 Primus autem omnium nominandus est Seguierianus, qui olim fuit bibliothecae illustrissimi Galliarum Cancellarii Seguierii, nunc vero illustrissimi du Cambout de Coislin, Metensis ecclesiae episcopi, Franciae Ducis et Paris, ac Imperii principis, qui quidem codex ante mille annos scriptus esse asseritur.
 
 
-[0988A] {#pl.4.0988a}
+[988A] {#pl.4.988a}
 Quinque alii ab annis octingentis exarati dicuntur, quorum primus est Pithaeanus, secundus Colbertinus, tertius in nostro sancti Albini Andegavensis monasterio, quartus olim in abbatia sancti Mauri Fossatensis, nunc in clarissimi viri Stephani Baluzii, quintus in sancti Martini Turonensis bibliothecis habentur.
 Tres alii anaorum 700 vel 600 aetatem praeferunt, et primus quidem Regius, alter Baluzianus, et tertius Tarniensis. Duo annorum 500; alter quidem sancti Petri le Moustier, et alter beatae Mariae de Laetitia. Quinque annorum 400 primus sancti Remigii Remensis, secundus Sorbonae, tertius et quartus sancti Victoris Parisiensis, quintus clarissimi Domini Bohier Divionensis senatus Praesidis, sextus Baluzianus. Quinque tandem annorum aut 300, aut 250: et duo quidem Regis nostri Christianissimi, tertius sancti Dionysii Remensis, quartus Gratianopolitanus, quintus clarissimi Domini de la Molgnon, senatus Parisiensis Praesidis infulati.
 
 ### ARTICULUS IV. De hujus libri editionibus.
 
 
-[0988B] {#pl.4.0988b}
+[988B] {#pl.4.988b}
 ARTICULUS IV. De hujus libri editionibus.
 Quam magna fuit Cypriani ob vitae sanctitatem ac doctrinam famae celebritas tam multiplicatae sunt Operum ejus editiones. Pluribus autem ea videtur antiquior, quae sine ullo vel aetatis, vel loci, vel typographi nomine, atque, uti quidam putant, statim post inventam typographicam artem excusa est. Altera Spirae divulgata fuit anno 1471, sed mendis passim foedata, tum dehinc alia anno 1483 Venetiis, ex Lucae Veneti typographia prodivit. Posthaec Parisiis anno 1512, alia quibusdam seu veris, seu spuriis Cypriani Operibus aucta, Remboldi typographi et aliorum labore concinnata est. Haec autem recognita fuit ab Erasmo, qui ei praemisit praefationem, ac nonnullas annotationes, quae ex Frobenii officina annis 1520, 1525, 1528, in vulgus exierunt.
 
 
-[0988C] {#pl.4.0988c}
+[988C] {#pl.4.988c}
 Tum dehinc eadem Cypriani Opera anno 1541 apud Hervagium, et eodem anno Antuerpiae apud Johannem Crinitum, ac Parisiis apud Langelierum excusa sunt. Posthaec Basileae edita fuerunt anno 1544 in Quenteliana officina Henrici Gavii studio, et apud jam laudatum Frobenium anno 1549, rursusque apud Hervagium anno 1550.
 
 
-[0988D] {#pl.4.0988d}
+[988D] {#pl.4.988d}
 At sicut memorata Antuerpiensis editio in octavo uti loqui amant, publicata est, ita et Lugdunensis annis 1537, 1549 et 1556, Venetiana anno 1547, et Frobeniana 1603. Sed has et superiores editiones nec perfectas, nec accuratas esse plerique opinantur.
 Postea vero eae D. Cypriani lucubrationes ad manuscriptos codices cura ac labore Guillelmi Morellii castigatae elegantique charactere cusae, in publicam lucem Romae anno 1563, emissae sunt; atque subsequenti Parisiis recusae, sed auctae et emendatiores. Eodem autem anno 1564, soli Tractatus Cyprianici post Leonis Magni Opera Parisiis, apud Claudium Fremi editi fuerunt.
 
 
-[0989A] {#pl.4.0989a}
+[989A] {#pl.4.989a}
 Pamelius vero novam ex antiquis manuscriptis et editis codicibus emendatam adornavit omnium Cypriani Operum editionem, quae primum Antuerpiae anno 1568, typis mandata est, ac postea ibidem anno 1589, et Parisiis 1574. Dehinc autem anno 1593, Simon Goulartius Calvinianae sectae assecla novam adornavit Operum Cypriani editionem, a Johanne le Preux typis mandatam, quae adhuc Parisiis divulgata annis 1532, 1603 et 1644. Sed prius anno videlicet 1616, Parisiis ex Michaelis Chapelet typographia prodivit, eamque Pauli Manucii et Guillelmi Morellii editionum, ac plurium manuscriptorum ope emendatam testificantur.
 Novis deinceps curis aliam publici juris fecit Rigaltius (Rigalt. observat. pag. 170) , quam quidem a se recognitam asserit variis lectionibus, a Marcello II papa, et Antonio Augustino episcopo collectis ex optimis, uti ait, Veronensi et Beneventano exemplaribus. Monitos autem nos esse voluit has variantes lectiones a se decerptas fuisse ex Cypriani volumine, in quo illas Carolus de Montchal, Tolosatum archiepiscopus, propria manu descripserat, sed novem tantummodo in hunc librum exhibet, ex illo Veronensi decerptas. Primum vero haec editio Parisiis anno 1646, et iterum anno 1666 cum quibusdam Pamelii observationibus, ex viduae Mathurini Dupuis officina publico usui donata est.
 
 
-[0989B] {#pl.4.0989b}
+[989B] {#pl.4.989b}
 Ultimam Cyprianicorum Operum editionem, Oxonii anno 1682 divulgatam, debemus illustri viro Johanni Fell, Oxoniensi episcopo, qui illam ad decem et octo Anglicanos codices, diversis manibus exaratos, et varias lectiones sibi ex Anglia et Gallia missas non sine magno, et ab omnibus laudando labore recognovit et illustravit. Nec minore laude dignam aestimamus bonam doctissimi scriptoris fidem, qui palam professus est se ab iis procul remotum fuisse, qui non absque insigni religionis damno, suam in ostendendis veterum Patrum naevis operam collocant. Utrum autem ubique et semper promissis steterit, certiores nos faciet clarissimus vir Stephanus Baluzius, qui collectis undique Cyprianicarum lucubrationum manuscriptis codicibus, novam illarum editionem jam a longo tempore meditatur. Quo vero eam caeteris accuratiorem fore magis confidimus, eo certius illius de aliis omnibus, hactenus vulgatis, editionibus judicium exspectamus.
 
 ### ARTICULUS V. De variis in hunc librum annotationibus.
 
 
-[0989D] {#pl.4.0989d}
+[989D] {#pl.4.989d}
 ARTICULUS V. De variis in hunc librum annotationibus.
 Variae sunt doctorum hominum in hunc, de quo disputamus, librum notae et observationes. Duas autem tantum Erasmus in illum reliquit, ac prima quidem demiratur quemdam maluisse hunc tractatum potius appellare, quam epistolam. Ibi vero adjecit Cyprianum videri sensisse mundum hunc senio reddi deteriorem. Sed quae de hujus scriptionis titulo annotavimus, satis ostendunt quo jure tractatus nomine inscribatur. Non solus porro auctor noster, sicuti infra videbimus, arbitratus est mundum senescere, et senio fieri deteriorem, seu potius illum non secus atque hominem, vexari senectutis infirmitatibus.
 
 
-[0990A] {#pl.4.0990a}
+[990A] {#pl.4.990a}
 Plures sane, sed brevissimas in hunc librum Guillelmus Morellius edidit observationes, quibus nihil aliud egit, quam ut patefaceret quomodo Cypriani textus ex antiquis codicibus, aut sacrorum Bibliorum libris corrigendus sit. Unum vero dumtaxat animadvertit, videlicet Cyprianum ibi de Exorcistis facere sermonem, ubi de daemonibus, quos Christiani ex obsessorum corporibus ejiciebant, contra ethnicos disputavit. Sed nobis ille, sicuti infra dicendum, non de solis Exorcistis, sed omnibus plane Christianis loqui videtur.
 
 
-[0990B] {#pl.4.0990b}
+[990B] {#pl.4.990b}
 Novem quoque supra quinquaginta Pamelius composuit in hunc librum notas: sed eae pleraeque omnes spectant illius textus corruptionem, aliis vero paucioribus dicta Cypriani aliorum veterum Scriptorum auctoritate, aut enucleare, aut confirmare nititur. Sed quia catholicae Ecclesiae documenta iis illustrare conatus est, non omnes Goulartio placuerunt. Eas itaque tentavit ad Calvinianae suae sectae placita reducere. Praeterea omnes ipsasmet Pamelii in hunc librum observationes recudi curavit, quibus paucas adjecit hac nota § Distinctas. Plerisque autem omnibus indicat varias quasdam unius manuscripti codicis, secum a Bovaeo communicati lectiones. Quinque enim dumtaxat iis adjecit, quarum prima nos monet in corruptione praesertim morum consistere mundi senectutem. Secunda vero observat longaevam priscorum hominum vitam confirmari diluvii generalis historia. Tertio dehinc animadvertit antiquas Christianorum preces ad Deum dirigi per Christum sine sanctorum invocatione. Sed ostendere debebat utrum eam Cyprianus alicubi saltem negaverit. Quarto fatetur veteres Christianos usos fuisse externo crucis Christi signo, sed sine superstitione, et ulla doctrinae de Christi merito imminutione. Bene quidem est, quod hujus venerandi signi usum comprobet. At quis umquam superstitiosum illius abusum probavit, aut doctrinam de Christi merito infirmari impune passus est? Denique variis antiquorum Ecclesiae Patrum testimoniis probat nullum post hanc vitam dari poenitentiae locum. Sed ibi pro genuina citat spuriam Justini martyris commentationem.
 
 
-[0990D] {#pl.4.0990d}
+[990D] {#pl.4.990d}
 Paucas postea in hunc librum notas Rigaltius concinnavit, quae in ejus editione anno 1664, ab aliis in Orationem Dominicam non distinguuntur. Non plures quippe sunt, quam novemdecim. At novem ex illis exhibet Veronensis, uti diximus, codicis lectiones; aliis vero, quae, una excepta, brevissimae sunt, quaedam Cypriani verba explicare, aut confirmare conatur.
 Duplex in Oxoniensi editione notarum, satis commodo ordine digestarum, genus est. Prioribus autem minori charactere excusis proferuntur variae codicum quidem manuscriptorum, sed neutiquam antiquarum editionum lectiones. Cur autem hae omissae sint, exploratum non habemus. Secundi vero generis notae ad explicandum et stabiliendum Cypriani textum conducunt. In his porro doctus ille vir laudandae procul dubio brevitati consuluit. Longiores caeteris sunt duae priores, quarum altera opinionem illorum refellit, qui opinantur Demetrianum fuisse Africae proconsulem. Altera vero respondet Lactantio, qui Cyprianum, ut supra diximus, ideo corripit, quia sacrae Scripturae auctoritate pugnavit adversus ethnicum hominem, qui illam plane penitusque rejiciebat, et aspernabatur, Dissimulare porro non possumus nonnullas minus quidem probandas esse quasdam eruditi sane editoris observationes, atque in primis penultimam, qua contendit rejectos a Cypriano purgatorios ignes, de quibus nihil prorsus in mente habebat. Sed de his infra suo loco agendum.
 
 ### CAPUT III. NOVAE IN HUNC LIBRUM OBSERVATIONES.
 
 
-[0991B] {#pl.4.0991b}
+[991B] {#pl.4.991b}
 CAPUT III. NOVAE IN HUNC LIBRUM OBSERVATIONES.
 
 ### ARTICULUS PRIMUS. De sacrae Scripturae auctoritate, et quibusdam illius locis.
@@ -284,103 +283,103 @@ ARTICULUS PRIMUS. De sacrae Scripturae auctoritate, et quibusdam illius locis.
 Lubenti certe animo fatebimur verum illud esse, quod Lactantius asseruit Cyprianum eximia raptum fuisse divinarum Litterarum eruditione (Lactant. lib. V Inst. cap. 4, pag. 471) . Quomodo enim illarum doctrina rapi non potuisset, quibus divini magisterii et nominis tribuit auctoritatem (Cyprian. lib. ad Demetr. pag. 185) ? In antiquis autem editionibus ac pluribus manuscriptis exemplaribus absunt haec duo verba et nominis (Ibid. pag. 187 et 188) : sed leguntur in quinque aliis, nec ibi addita temere videntur. Supremam autem sacrarum nostrarum Scripturarum auctoritatem ideo tam asseveranter praedicat (Ibid. pag. 187, 188, 190, 192, 193, 194 et 195) ; quia persuasum omnino habuit ipsummet Deum, ac Spiritum sanctum in illis locutos, easque compositas fuisse a Prophetis et scriptoribus, qui codem Spiritu sancto pleni erant. Constans vero semper fuit haec Cypriani sententia, quam in hac commentatione et plerisque omnibus scriptis suis, ac potissimum in tribus adversus Judaeos libris, tamquam certam et minime dubiam ponit et sequitur. Nihil itaque opus est illud a nobis fusius probari.
 
 
-[0991D] {#pl.4.0991d}
+[991D] {#pl.4.991d}
 At operae forsitan alicujus pretium erit observasse quaedam Ezechielis verba alio modo in hoc citari ad Demetrianum, quam in secundo illius adversus Judaeos libro. Nam ea eidem Demetriano (Ibid. pag. 194) , aliisque gentilibus sic objicit: « Vadite, et caedite, et nolite parcere oculis vestris. Nolite misereri senioris, aut juvenis, aut virginis; et parvulos et mulieres interficite, ut perdeleantur. Omnem autem super quem signum scriptum est, ne tetigeritis. Quod autem sit hoc signum, et qua in parte corporis positum sit manifestat alio in loco Deus dicens: Transi per mediam Hierusalem, et notabis signum super frontes virorum, qui ingemunt et moerent ob iniquitates, quae fiunt in medio ipsorum (Ezech. cap. IX, 4) . » In secundo autem adversus Judaeos libro: « Transi per mediam Hierusalem, et notabis signum super frontes virorum, qui ingemunt et moerent ob iniquitates quae fiunt in medio ipsorum. « Item illic Vadite et caedite, et nolite parcere oculis vestris . . . . . Omnem autem super quem signum scriptum est, ne tetigeritis (Idem, lib. II adv. Judae. § 22, pag. 47) . » Hoc autem secundo loco sequitur sacrorum Bibliorum ordinem, quem cernis priori inversum. Sed nemo umquam negabit id licitum fuisse Cypriano, qui voluit hac ratione seriem sermonis sui aptiori transitione connectere. Nonnullis itaque mirum fortasse magis videbitur cur in hoc posteriore loco dixerit. « Item illic, in priore autem: Manifestat alio in loco. » Nam haec in eodem scripta sunt. Numquid ergo in auctoris nostri textu describendo erraverunt oscitantes librarii, qui illo, et non alio in loco scribere debebant? Num vero ad alium aliquem, quod vix credimus, locum respexit?
 
 
-[0992B] {#pl.4.0992b}
+[992B] {#pl.4.992b}
 Caeterum ibi, sicut alibi (Idem ad Demetr. pag. 94) sequitur Septuaginta duorum interpretationem, atque ubi etiam haec retulit verba: « Quaerite Deum, et vivet anima vestra (Psal. LXVIII, 33) ; » quae quidem non ex propheta Amos, in Oxoniensi editione citato, sed ex Psalmo LXIX, juxta eamdem Seniorum interpretationem desumpta sunt.
 Majorem fortasse admirationem aliquibus movebunt citata ab illo adversus ethnicum hominem quaedam Novi Testamenti verba: sed haec paucissima, et ipsiusmet Christi sunt. Duas autem cur ea protulerit nobis reddit rationes. Primo quidem, quia Christus neminem umquam fefellit. Secundo, quia plura praedixit quemadmodum revera evenerunt. Quamobrem ethnicos, adhibita hac cautione, sic alloquitur: « Credite illi, qui omnino non fallit; credite illi, qui haec omnia futura praedixit (Cypr. ibid. pag. 195) . » Jure autem potiori testimonia Veteris Testamenti urget adversus illos, qui nescire poterant ea Christianos accepisse ab infensissimis suis hostibus Judaeis, a quibus illud integrum et sanum servatum fuerat (Dissertat. super. cap. 5, art. 3 seqq.) .
 
 ### ARTICULUS II. Quomodo Cyprianus Deum exsistere demonstret ex recta humani corporis statura, ex solis et aliarum rerum creatione, atque ex publica daemonum, a Christianis ex obsessis corporibus ejectorum confessione.
 
 
-[0992C] {#pl.4.0992c}
+[992C] {#pl.4.992c}
 ARTICULUS II. Quomodo Cyprianus Deum exsistere demonstret ex recta humani corporis statura, ex solis et aliarum rerum creatione, atque ex publica daemonum, a Christianis ex obsessis corporibus ejectorum confessione.
 
 
-[0992D] {#pl.4.0992d}
+[992D] {#pl.4.992d}
 Quamquam Cyprianus in hoc ad Demetrianum libro pro certo, et jam a se alibi probato, sumat unum dumtaxat esse Deum; quibusdam tamen, nec minimi quidem momenti, argumentis illud tam clare, quam breviter demonstrat. Primum autem illud est, quo in ethnicum hominem sic pugnat: « Rectum te Deus fecit . . . . . tibi sublimis status, et ad coelos atque ad Deum sursum (meliores codices suum ) vultus erectus est. Illuc intuere, illuc oculos tuos erige, et in supernis Deum quaere . . . . . cum statu oris et corporis animum tuum statue. Ut cognoscere Deum possis, te ante cognosce. (Cyprian. ad Demetr. pag. 192) . » Deum itaque revera exsistere, ac esse unicum, inde luculenter conficit, quod homo si se ipsum, et animum suum cognoscat, si ad statum suum sublimem attendat, si vultum ad coelos erectum serio consideret, tum cogetur fateri se a Deo conditum, ac coelos et omnia creata ab illo fuisse. Nos vero hanc argumentationem in nostra de Lactantii libris dissertatione excussimus et explanavimus. Quin etiam sol ipse solus omnibus evidentissime patefacit clarissimum (Dissertat. in Lactant. cap. 7, art. 3, et cap. 11, art. 2) . ut ait idem Lactantius, et nos alibi annotavimus, lumen suum esse in argumentum divinae, et unicae majestatis (Ibid. cap. 12, art. 1) , id est, exsistere Deum verum et unicum, a quo creatus est. Solis autem et coeli exemplum prae caeteris omnibus creaturis uterque selegit, quia cunctis hominibus supremam Omnipotentis Dei, et ipsius solis, et coeli creatio majestatem et potentiam demonstrat.
 
 
-[0993B] {#pl.4.0993b}
+[993B] {#pl.4.993b}
 Recte ergo Cyprianus inde concludit relinquenda esse idola, sive falsos gentilium deos quos error humanus invenerat, et agnoscendum ac colendum illum verum et unicum Deum, qui opem ejus implorantibus subvenire tam facile potest, quam frustra falsi dii precibus hominum invocantur.
 Deinde vero Deum exsistere probat alio invictissimo sane argumento, quod ducit ex publica confessione daemonum, quos ethnici deos esse arbitrabantur. Nam ii a Christianis adjurati, non solum ipsorum verbis, tamquam spiritualibus flagris et tormentis, ex obsessorum ejiciebantur corporibus, sed palam quoque fateri compellebantur se deos non esse, suisque praestigiis ac fallaciis illudere hominibus, ac unum dumtaxat, quem iidem Christiani colebant, esse Deum. Animadvertere autem juvat quanta confidentia hanc adversus ethnicos urgeat argumentationem. Demetrianum enim, caeterosque omnes ethnicos his compellat verbis; « O si audire velles (Mss. nostri codices velis ) et videre, quando a nobis adjurantur, et torquentur spiritalibus flagris, et verborum tormentis de obsessis corporibus ejiciuntur, quando ejulantes et gementes, voce humana, et potestate divina flagella et verbera sentientes, venturum judicium confitentur. (Cyprian. ad Demetr. pag. 191.) » Instat adhuc acrius, et illos ad experimentum tantae potestatis, ac illius publicae daemonum confessionis faciendum sic provocat: « Veni et cognosce vera esse quae diximus (Idem lib. de Idolor. Vanit. pag. 14) . » Neque id semel dixit, sed duobus aliis repetit in libris (lib. ad Donat. pag. 4) . Jam vero observavimus (Dissertat. sup. cap. 10, art. 6 et 79) eosdem gentiles non minus audacter a Tertulliano provocari, nec illud ab ullo umquam homine, si sani capitis sit, revocari posse in dubium.
 
 
-[0993D] {#pl.4.0993d}
+[993D] {#pl.4.993d}
 Certo igitur certius est tum daemones a Christianis expulsos fuisse ex obsessorum corporibus. At si id mirum sit, mirabilius profecto qua ratione fugabantur. Non voce, quidem, humana, sed divina potestate cogebantur ex corporibus, quolibet tempore obsessis, exire, ejulantes, ait auctor noster, et gementes, ac Christianorum, eos adjurantium, verbis non secus atque spiritalibus flagris, verberibus, ac tormentis caesi et excarnificati. Quapropter ille ad Donatum scribebat datam Christianis facultatem, qua poterant hos immundos et erraticos spiritus, « ad confessionem minis increpantibus cogere, ut recedant duris verberibus urgere; conflictantes, ejulantes, gementes incremento poenae propagantis extendere, flagris caedere, igne torrere. Res illic agitur, nec videtur, occulta plaga, et poena manifesta. (Cypr. lib. ad Donat. pag. 4) . » Rursus autem alio in libro: « Videas illos nostra voce et operatione majestatis occultae flagris caedi, igne torreri, incremento poenae propagantis extendi, ejulare, gemere, et deprecari (Idem lib. de Idotor. Vanit. pag. 14) . » Quocirca cuilibet Gentili fidenter dicebat: « Videbis nos rogari ab eis quos tu rogas; timeri ab iis quos tu times, quos tu adoras. Videbis sub manu nostra stare vinctos, et tremere captivos quos tu suspicis, et veneraris ut dominos. (Idem ad Demetr. pag. 191) . »
 
 
-[0994B] {#pl.4.0994b}
+[994B] {#pl.4.994b}
 Tum itaque daemones non solum a Christianis torquebantur et ejiciebantur, sed ex obsessis etiam hominum corporibus quantumlibet inviti exeuntes, adigebantur palam declarare quibus praestigiis homines fallerent, se vero non esse deos, sed unicum dumtaxat esse Christianorum Deum. At nihil certe hac publica illorum confessione erat verius, certius et manifestius. Meritissimo igitur jure Cyprianus hanc adversus ethnicos elicit conclusionem: « Certe vel sic confundi in istis erroribus tuis poteris, quando conspexeris deos tuos quid sint interrogatione nostra statim prodere, et praesentibus licet vobis, praestigias illas et fallacias suas non posse celare. (Ibid.) » Aut sicut in alio libro dixerat: « Unde veniant et quando discedant, ipsis etiam, qui se colunt, audientibus confiteri. (Idem lib. de Idolor. Van. pag. 14) . » In aliis porro dissertationibus nostris totam hanc argumentationem enucleavimus, planumque cuilibet fecimus tanti illam esse roboris; ut inde invictissime demonstretur tam falsos esse gentilium deos, quam unicum esse Deum, atque idcirco tam falsam esse eorumdem gentilium quam veram Christianorum religionem (Dissertat. in Minut. cap. 20, art. 3, et in Lactant. cap. 10, art. 2, et in Tertul. cap. 10, art. 6 et 7) .
 
 
-[0994C] {#pl.4.0994c}
+[994C] {#pl.4.994c}
 Morellius porro in suis ad hunc librum observationibus animadvertit Cyprianum ibi sermonem fecisse de Exorcistis Christianis, qui daemonia ex obsessorum corporibus ejiciebant. At certe si Cyprianum de iis tantum, qui Exorcistarum ordine initiati erant, locutum esse existimat, plane fallitur. Nam Cyprianus in jam citato libro ad Donatum diserte asserit cuivis Christiano concessam fuisse daemonia ejiciendi potestatem. Nos quoque in superiori nostra dissertatione ostendimus tum a quibuslibet Christianis, quemadmodum ab Exorcistis, ejectos fugatosque daemones (Dissertat. in Tertul. loc. cit.) .
 
 ### ARTICULUS III. Credendum Christo, qui sanguinis sui pretio hominem sacro Baptismate regenerat, de duplici mortis illius signo; de poenitentia, ac quo sensu nemini, hanc vitam agenti, sera esse dicatur.
 
 
-[0994D] {#pl.4.0994d}
+[994D] {#pl.4.994d}
 ARTICULUS III. Credendum Christo, qui sanguinis sui pretio hominem sacro Baptismate regenerat, de duplici mortis illius signo; de poenitentia, ac quo sensu nemini, hanc vitam agenti, sera esse dicatur.
 
 
-[0995A] {#pl.4.0995a}
+[995A] {#pl.4.995a}
 Satis homini non est Deum cognoscere, sed illi etiam debet credere, ac Christo, qui ab ipso Patre suo aeterno missus, « redemit credentem pretio sanguinis sui, reconciliando hominem Deo Patri, vivificando mortalem regeneratione coelesti ( Cyprian. ad Demetr. ) » At quaenam est illa coelestis regeneratio, nisi sacri Baptismatis sacramentum, quo, ut ait Apostolus consepulti sumus cum Christo « in mortem, ut quomodo surrexit a mortuis per gloriam Patris, ita et nos in novitate vitae ambulemus? (S. Paul. Epist. ad Roman. cap. VI, 4.) » Quamobrem Cyprianus paulo antea scripserat: « Qui exposita nativitate terrena, spiritu recreati, ac renati sumus, non jam mundo, sed Deo vivimus (Cypr. ibid. pag. 193.) » Dixit autem exposita, id est deposita et abjecta nativitate terrena; quo sensu Tertullianus et Lactantius, quemadmodum in superioribus dissertationibus observavimus, hoc verbo utuntur. Nec semel quidem illud auctor noster adhibet, sed alibi quoque, et in suo imprimis ad Donatum tractatu, ubi admirabiles Baptismi effectus totis eloquentiae suae viribus describit, ac praedicat (Idem ad Donat. pag. 3) .
 
 
-[0995B] {#pl.4.0995b}
+[995B] {#pl.4.995b}
 At sicut recte docet Baptismatis gratiam esse sanguinis Christi pretium, ita etiam asseverat ad eumdem ejus sanguinem, et crucis tormentum pertinere signum, quo quisquis invenietur insignitus, salvus et incolumis reservabitur (Ibid. pag. 194) . Quod quidem probat supra citato Ezechielis testimonio, et his insuper Moysis in Exodo verbis: Et erit sanguis in signo vobis super domos, in quibus vos eritis; et videbo sanguinem, et protegam vos, et non erit plaga diminutionis cum percutiam terram Aegypti (Exod. cap. XII, 13) . Quodnam autem sit illud signum, ipse nobis indicat in vicesimo secundo secundi adversus Judaeos libri capite, ubi, utrumque illud Ezechielis et Moysis testimonium retulit (Cypr. lib. II adv. Judae. cap. 22, pag. 46) . Hujus quippe capitis titulus est: « Quod in hoc signo crucis salus sit omnibus, qui in frontibus notentur. » Nos vero alibi post Augustinum annotavimus hanc aliasque capitum inscriptiones, ab ipsomet Cypriano esse profectas. Eodem porro modo citata Exodi verba, in hoc libro scripta sunt, atque in nostris tractatus ad Demetrianum codicibus. At in illius editionibus pro In quibus eritis, legimus: In quibus vos eritis.
 
 
-[0995D] {#pl.4.0995d}
+[995D] {#pl.4.995d}
 Addit ille agnum Paschalem fuisse hujus signi umbram et imaginem, cujus veritas in Christo moriente impleta est. Rationem vero hanc statim reddit: « Et illic percussa Aegypto, Judaicus populus evadere non nisi signo et sanguine agni potuit, ita et cum vastari coeperit mundus et percuti, quisquis in sanguine et signo Christi inventus fuerit, solus evadet. (Idem ad Demetr. pag. 194) . » Hac autem comparatione et argumentatione rursus probat neminem in fine mundi salvandum, nisi signum crucis Christi praetulerit, quemadmodum nullus ex Aegypto salvus et incolumis evasit, nisi agni signo et sanguine notatus.
 
 
-[0996A] {#pl.4.0996a}
+[996A] {#pl.4.996a}
 Nemo tamen in animum inducat Cyprianum existimavisse quemlibet eo solo crucis signo, fronti suae praefixo, salvum fieri. Ad aeternam enim felicitatem comparandam bona insuper opera requiruntur. Neque alio sensu dixit: « Credite illi, qui credentibus credentibus praemium vitae aeternae dabit (Ibid. pag. 195) . » Nam ille in suis passim, ac plenis etiam scriptis, uti in libro de Opere et Eleemosynis, et libro tertio adversus Judaeos plane ostendit praeter fidem et crucis Christi signum necessaria esse bona opera, quorum merito possimus sempiternam beatitudinem consequi.
 Plura autem recenset et praedicat bona Christianorum opera, de quibus postea agendum. At nemo sane negabit unum ex iis esse, quo hominem, et impii falsorum deorum cultus, et pristinorum delictorum poenitet. Etenim si vera et sincera sit poenitentia: « Venia, inquit, confitenti datur, et credenti indulgentia salutaris de divina pietate conceditur (Ibid. pag. 196) » Neque ullus difficultatem illius obtinendae excusare ullo modo potest. Nam patet, ait ille, « ad indulgentiam Dei aditus, et quaerentibus, atque intelligentibus veritatem facilis » accessus est (Ibid.) Quin etiam nullum vult aut infirma, aut provectiori aetate retardari, quominus acta poenitentia salutem adipiscatur; quia « in isto adhuc mundo, inquit, nulla sera est (Ibid.) » Tantum siquidem est sanguinis Christi pretium, ut « sub ipso, ait adhuc ille, licet exitu, et vitae temporalis occasu, venia confitenti detur, et credenti indulgentia concedatur; » et ita, « ad immortalitatem sub ipsa morte transitur. » Verum ibi doctus Oxoniensis, tametsi ecclesiae Anglicanae episcopus, scite observat haec ad ethnicum hominem, nec sacris baptismi undis adhuc renatum, facta esse verba; quandoquidem improbis et sero resipiscentibus Christianis non potest tam facilis venia promitti. Et certe id saepius probat Cyprianus, ac praecipue toto suo de Lapsis tractatu, ex quo haec transcripsisse nunc sufficiat: « Quam magna deliquimus, tam granditer defleamus. Alto vulneri diligens et longa medicina non desit: poenitentia crimine minor non sit (Lib. de Lapsis, pag. 137) . »
 
 ### ARTICULUS IV. Utrum Cyprianus ignes purgatorios negaverit, quam diserte asserat aeternas fore poenas damnatorum, quorum brevis oculorum fructus perpetua visione pensabitur, ac quam variis et horrendis cruciatibus Christiani ab his excarnificati fuerint.
 
 
-[0996C] {#pl.4.0996c}
+[996C] {#pl.4.996c}
 ARTICULUS IV. Utrum Cyprianus ignes purgatorios negaverit, quam diserte asserat aeternas fore poenas damnatorum, quorum brevis oculorum fructus perpetua visione pensabitur, ac quam variis et horrendis cruciatibus Christiani ab his excarnificati fuerint.
 
 
-[0996D] {#pl.4.0996d}
+[996D] {#pl.4.996d}
 Post hanc vitam nullus, inquit, Cyprianus, poenitentiae et satisfactionis locus est, sed « hic vita aut amittitur aut tenetur. (Cyprian. ad Demetr. pag. 197) . » At quo magis clara, et certa sunt haec posteriora verba, eo minus probabilis nobis videtur haec Oxoniensis episcopi animadversio: « De Purgatoriis ignibus, ait ille, non est quod quis sibi blandiatur, et vitae postliminium speret ab inferis? » Numquid enim Cyprianus ibi purgatorios negavit ignes, quorum nullam ibi fecit mentionem? Numquid illos ibi notare necessario debuit? Minime gentium. Nam fatente eodem Oxoniensi episcopo, ibi ille contra gentiles disputat, qui quidem si in impio falsorum deorum cultu ad mortem usque perseveraverint, aeternis cruciabuntur inferni poenis et ignibus: si vero morte imminente, credant, convertantur, « et regeneratione coelesti, » sive baptismo regenerati, ex hac vita discedant, beatam immortalitatem statim consequentur. Quis autem non videt nihil inde contra purgatorios ignes posse concludi?
 
 
-[0997A] {#pl.4.0997a}
+[997A] {#pl.4.997a}
 Postquam autem auctor noster plane pronuntiavit fore ut infidelium et improborum hominum animae cum corporibus torqueantur aeternis doloribus, ac suppliciis, continenter adjecit: « Spectabitur illic a nobis semper, qui hic nos spectavit ad tempus, et in persecutionibus factis oculorum crudelium brevis fructus perpetua visione pensabitur (Ibid. pag. 195) . » At rursum observat episcopus Oxoniensis his verbis exagitari evanida et saeva theatrorum gaudia, quae gentilium et christianae religionis persecutorum pascebant oculos. Sed docti viri venia nobis dicere liceat Cyprianum ibi non loqui, immo nec cogitasse quidem de publicis theatrorum gaudiis, sed de crudelissimo spectaculo gentilium, qui Christianos dirissimis cruciatibus excarnificari et necari avidissime spectabant. Sensus itaque illius est crudelium oculorum, quibus Christianos in persecutionibus immani feritate cruciatos et occisos ethnici non magno sine gaudio spectaverunt, brevis fructus « perpetua visione pensabitur, » sive considerabitur et aestimabitur: « secundum Scripturae sanctae, » sicuti ille ibidem ait: « fidem dicentis: Vermis eorum non morietur, et ignis eorum non exstinguetur, et erunt ad visionem universae carni (Isai. cap. LXVI, 24) . »
 
 
-[0997C] {#pl.4.0997c}
+[997C] {#pl.4.997c}
 Quamvis autem dixerit brevem esse fructum gentilium, qui crudeles oculos horrendo Christianorum trucidatorum spectaculo oblectabant; hi tamen ipsimet Christiani tam longis, quam horrendis cruciatibus saepissime interficiebantur. Varia autem illorum genera Cyprianus sic depinxit: « Innoxios domo privas, patrimonio spolias, catenis premis, carcere includis, bestiis, gladio, ignibus punis. Nec saltem contentus es dolorum nostrorum compendio, et simplici, ac veloci brevitate poenarum, admoves laniandis corporibus longa tormenta, multiplicas lacerandis visceribus numerosa supplicia, nec feritas atque immanitas tua usitatis potest contenta esse tormentis, excogitat novas poenas ingeniosa crudelitas (Cyprian. Ibid. p. 190) . » Palam itaque facit suppliciorum, quibus sanctissimi martyres nostri torquebantur, duplex fuisse genus. Alia enimvero erant ordinaria, videlicet exsilium, spoliatio bonorum; catenae, quibus premi; carcer, quo includi; bestiae, a quibus devorari; gladius, quo plecti capite; ignes, quibus exuri solebant. Alia vero extraordinaria, nimirum longiora, multiplicata, et ea omnia, quae ingeniosa crudelitas, et quemadmodum ille adhuc ait: « Insatiabilis carnificinae rabies, et inexplicabilis libido saevitiae (Ibid.) » excogitare umquam potuit. Sed de iis in superioribus nostris dissertationibus actum abunde a nobis fuit, et in sequenti adhuc agetur (Dissertat. in Lactant cap. 10, art. 2, et in Tertull. cap. 16, art. 1 et in Luc. Caecil. cap. 8, cap. 12) .
 
 ### ARTICULUS V. Quanta iniquitate ethnici condemnaverint Christianos, nec defensos, nec auditos; quam mirabilis fuerit eorum, quorum numerus semper augebatur, patientia, et quos Deus ultus est ruinis Regum, jacturis opum, dispendio militum, ac diminutione castrorum.
 
 
-[0998A] {#pl.4.0998a}
+[998A] {#pl.4.998a}
 ARTICULUS V. Quanta iniquitate ethnici condemnaverint Christianos, nec defensos, nec auditos; quam mirabilis fuerit eorum, quorum numerus semper augebatur, patientia, et quos Deus ultus est ruinis Regum, jacturis opum, dispendio militum, ac diminutione castrorum.
 Quanto major ethnicorum in excarnificandis et interimendis Christianis crudelitas, tanto major erat in iis condemnandis injustitia. Nam contra praescriptas naturalis, divini et humani juris leges eos nec defensos, nec auditos torquebant, condemnabant, ac quibuslibet necabant hactenus inauditis poenarum generibus. Quamobrem Cyprianus iniquissimos illos homines hoc argumento profligat et revincit: « Christianum esse aut est crimen, aut non est (Cyprian. ad Demetr. pag. 191) . » Si crimen non est, innocens certe absolvi debuit. Si vero crimen est, qui se Christianum esse inficiabatur, is caeterorum reorum more quaestione torqueri debebat, donec crimen suum fateretur. Nam ideo legibus constituta est de reis quaestio, ut corporis dolore exprimatur an verum sit accusati crimen. Verum ethnici, spretis hisce aequissimis legibus, Christianum se esse sponte et saepius confitentem, in ipso foro, et audientibus magistratibus ac praesidibus clamantem, ac falsos gentilium deos evertentem, quaestione crudelissima cogere nitebantur, ut se Christianum, id est, quod putabant, crimen negaret. Cyprianus itaque ethnicos his insectatur verbis: « Cum sponte confitear, et clamem, et crebris ac repetitis identidem vocibus Christianum me esse contester, quid tormenta admoves confitenti? . . . Dum me Christianum celebri loco, et populo circumstante, pronuntio, et vos et deos vestros clara et publica praedicatione confundo, quid te ad infirmitatem corporis vertis? Quid cum carnis imbecillitate contendis? (Ibid.) » Quis autem diffitebitur nihil iniquius, et omni humano, civili et divino juri magis contrarium fieri umquam posse, quam hominem dirissimis tormentis compellere, ut crimen, cujus accusatur, etiam mendacio fallente, deneget, et ita negantem absolvere? Totam porro hanc argumentationem exposuimus et examinavimus in superioribus nostris dissertationibus de Minucii Felicis, et Tertulliani libris, ex quibus Cyprianus eam delibasse haud prorsus immerito videtur (Dissertat. in Minuc. cap. 8, art. 2, et in Tertullian. cap. 17, art. 2) .
 
 
-[0998D] {#pl.4.0998d}
+[998D] {#pl.4.998d}
 Sed urget adhuc ille, ac recte docet Christianum ad rejiciendam aut negandam religionem suam nec vi, nec tormentis cogendum, sed vincendum ratione, ac validis argumentis fidem ejus destruendam. Quapropter ethnicum hominem sic compellat: « Cum animi vigore congredere, virtutem mentis infringe, fidem destrue, disceptatione si potes, vince, vince ratione. (Cyprian. ibid.) » Eadem sicuti ostendimus, est Tertulliani ac Lactantii argumentatio, quam iste hunc exprimit in modum: « Religio cogi non potest. Verbis potius, quam verberibus res agenda est, ut sit voluntas. » De his autem plura, ac nisi fallimur, satis abundanter in superioribus dissertationibus nostris disputavimus (Lactant. lib. V Institut. cap. 19, pag. 518. Dissertat. in Lactant. cap. 10, art. 3, et in Tertull. cap. 19, art. 1) .
 
 
-[0999A] {#pl.4.0999a}
+[999A] {#pl.4.999a}
 Quamvis autem Christiani cernerent se summa omnium iniquitate ac propter suum solum nomen ab ethnicis condemnari et trucidari; horribiles tamen cruciatus, sine ulla in persecutores suos malevolentia, sed tanta profecto patientia, quanta animi fortitudine perferebant. Sibi enim a Deo praeceptum esse noverant, ne odio haberent ullum umquam hominem, ac ipsos etiam inimicos suos diligerent (Cyprian. ad Demetr. pag. 197) . Quapropter nullam reddebant pro injuria vicem, sed pro odiis benevolentiam, ac pro inflictis sibi suppliciis monstrabant salutis iter (Ibid. pag. 172) . Nemo itaque a tyrannis apprehensus reluctabatur, immo excarnificatus, gloriabatur, et gratias agebat. Quae quidem in superiori nostra dissertatione explicata sunt (Dissertat. in Tertull. cap. 21, art. 1) .
 
 
-[0999B] {#pl.4.0999b}
+[999B] {#pl.4.999b}
 Neque tamen illud infirmitati aut impotentiae adscribendum: Nimius, quippe, ut ait Cyprianus, et copiosus erat illorum numerus (Cyprian. loc. cit. ). Et certe vidimus quanta esset Tertulliani tempore illorum multitudo, qui cum quotidie multiplicarentur, longe plures, dum auctor haec scribebat, procul dubio esse debebant (Dissertat. in Tertull. loc. cit.) Non id itaque probandum esse censuit, quod omnibus notissimum erat, et gentiles molestissime ferebant. Sua igitur multitudine Christiani facile poterant gentilium ulcisci crudelitatem, quemadmodum a nobis adhuc in superiori dissertatione demonstratum est. (Ibid. cap. 22, art. 1) .
 
 
-[0999C] {#pl.4.0999c}
+[999C] {#pl.4.999c}
 Praeterea certo sciebant horrendam gentilium immanitatem non impunitam ab aequissimo judice Deo dimitti: « Patientes, » idcirco eos, inquit Cyprianus, « faciebat de secutura ultione securitas (Cyp. ibid. pag. 192) . » At unde, inquiet aliquis, securitas tanta? Primum quidem, quia omnipotens ipse Deus, id futurum esse disertis solemnibusque verbis promiserat. Deinde vero illum revera promissis stetisse hinc auctor noster conficit; quod « numquam, inquit, impiorum scelere in nostrum nomen exsurgitur, ut non statim divinitus vindicta comitetur. (Ibid.) » Nec id probatu difficile sibi esse asseruit, quod ex rerum praeteritarum historiis omnibus erat compertum. Satis itaque sibi sufficere existimavit recentis memoriae proferre exemplum, quo Deus gravissimas de Christianorum persecutoribus repetivit poenas, « ruinis regum, jacturis opum, dispendio militum, diminutione castrorum. » Jam vero vidimus his ejus verbis denotari funestissimam Decii imperatoris et filiorum ejus Decii, Trajani et Etrusci cladem et mortem. Quam evidens autem et insigne fuerit illud divinae ultionis, ut loquitur auctor noster, documentum, ostendemus in subsequenti dissertatione in librum Lucii Caecilii de Mortibus Persecutorum; quo quidem aliisque pluribus exemplis palam omnibus fecit quales quantasque Decius aliique immanissimi Christianorum tyranni poenas Deo dederint. In aliis quoque dissertationibus nostris manifeste expendimus quam validum et invictum ex iis ad vindicandam christianae religionis veritatem argumentum ducatur (Dissert. in Luc. Caecil. cap. 7, art. 1) .
 
 ### CAPUT IV. Expenduntur Cypriani argumenta, quibus Demetrianum aliosque gentiles refellit, qui Christianos publicarum belli, famis, et pestis calamitatum causam esse criminabantur.

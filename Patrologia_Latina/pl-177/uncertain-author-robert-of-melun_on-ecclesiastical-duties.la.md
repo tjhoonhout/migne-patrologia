@@ -1,25 +1,24 @@
 ---
-id: pl.177.2370
-sigla: pl.177.on-ecclesiastical-duties
+id: pl.177.2370.la
+work: pl.177.2370
 title: "On Ecclesiastical Duties"
-work: "On Ecclesiastical Duties"
 creator: "Uncertain author (Robert of Melun?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 177"
-columns: "177–0456A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 177"
+columns: "177–456A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2370.xml)"
 status: current
-anchors: "sigla.reference — {#pl.177.colN}"
+anchors: "migne-column — {#pl.177.colN}"
 ---
 
 # On Ecclesiastical Duties
 
 **Author**: Uncertain author (Robert of Melun?)  
 **Series**: PL 177  
-**Columns**: 177–0456A  
-
+**Columns**: 177–456A  
 [177] {#pl.177.177}
 De officiis ecclesiasticis
 DE CAEREMONIIS, SACRAMENTIS, OFFICIIS ET OBSERVATIONIBUS ECCLESIASTICIS, AUCTORE, UT VIDETUR, ROBERTO PAULULO.
@@ -34,26 +33,26 @@ LIBER PRIMUS. DE CONSECRATIONE ECCLESIAE ET DE SACRAMENTIS ECCLESIASTICIS.
 ### INCIPIUNT CAPITULA.
 
 
-[0381] {#pl.177.0381}
+[381] {#pl.177.381}
 INCIPIUNT CAPITULA.
 CAP. I.--De trina circuitione episcopi cum aqua benedicta, et de luminaribus interim in ecclesia accensis. CAP. II.--De trino accessu episcopi ad ostium basilicae, et percussione superliminaris, et apertione ostii in tertia percussione. CAP. III.--De scriptura duplicis alphabeti in pavimento. CAP. IV.--Quid ingressus in basilicam episcopus primo faciat vel dicat. CAP. V.--De aqua intra basilicam sanctificata et de admistione salis et cineris et vini. CAP. VI.--De crucibus, actis, et de aqua sancti ficata in altari et in cornibus ejus. CAP. VII.--De septenaria circuitione episcopi circa altare. CAP. VIII.--De residuo moltae ad basim altaris. CAP. IX.--De extersione altaris lineo pauno facta. CAP. X.--De unctione altaris. CAP. XI.--Quid significent altaris velamina. CAP. XII.--De sacramentis ecclesiasticis quae et quibus conveniant. CAP. XIII.--De baptismo et forma ejus et efficacia. CAP. XIV.--Quare in aqua tantum baptizetur. CAP. XV.--De responsione patrinorum pro parvulo. CAP. XVI.--Quid dimittatur in baptismo. CAP. XVII.--De die scrutinii. CAP. XVIII.--De antecedentibus ante baptismum. CAP. XIX.--De trina immersione et unctione chrismatis. CAP. XX.--De veste alba et communicatione parvulorum. CAP. XXI.--Quod parvuli in aetate congrua patrinorum promissione tenentur. CAP. XXII.--De confirmatione. CAP. XXIII.--De poenitentia. CAP. XXIV.--Quare poenitentia solemnis non iteretur. CAP. XXV.--Qualiter sacerdos peccata dimittat. CAP. XXVI.--De injuste excommunicato utrum ligatus sit. CAP. XXVII.--De unctione infirmorum. CAP. XXVIII.--De conjugio. CAP. XXIX.--De bonis conjugii. CAP. XXX.--Quid facit conjugium. CAP. XXXI. Quid impediant conjugium. CAP. XXXII.--De ordinibus. CAP. XXXIII.--De ostiaris. CAP. XXXIV.--De lectoribus. CAP. XXXV.--De exorcistiis. CAP. XXXVI.--De acolythis. CAP. XXXVII.--De subdiaconibus. CAP. XXXVIII.--De diaconibus. CAP. XXXIX.--De presbyteris. CAP. XL.--De episcopis. CAP. XLI.--De archiepiscopis. CAP. XLII.--De partriarchis et sedibus eorum. CAP. XLIII.--De summo pontifice. CAP. XLIV.--Quare episcopi die Dominica onsecrentur. CAP. XLV.--De veste sacerdotali. CAP. XLVI.--De alba. CAP. XLVII.--De cingulo. CAP. XLVIII.--De stola. CAP. XLIX.--De subcingulo, CAP. L--De casula. CAP. LI.--De favone. CAP. LII.--De veste episcopali. CAP. LIII.--De dalmatica. CAP. LIV.--De sandaliis. CAP. LV.--De mitra. CAP. LVI.--De chirothecis. CAP. LVII.--De pallio archiepiscopi.
 
 ### PROLOGUS.
 
 
-[0383C] {#pl.177.0383c}
+[383C] {#pl.177.383c}
 PROLOGUS.
 Inter omnes quaerentium faciem Dei Jacob occupationes, nil aeque memoria pariter et usu dignum arbitror, ut ecclesiastica sacramenta simul et officia. Illa enim de fide et moribus recte considerata docent et instruunt, haec rerum auctori pro donis quotidianis vectigalia rependunt, ut ampliora promereantur divinae largitatis beneficia. Propter utraque, quae de Scripturarum silvis elicere congrua potuimus, in unum colligere studuit parvitas nostra et primo de consecratione ecclesiae materialis, quae sacramentorum nostrorum praefert figuram, succinctis agere verbis.
 
 ### CAP. I. De dedicatione
 
 
-[0383D] {#pl.177.0383d}
+[383D] {#pl.177.383d}
 CAP. I. De dedicatione
 Dedicatio sive consecratio ecclesiarum episcopali dignitati reservata est, sicut et consecratio virginum et ordinatio clericorum. In primis episcopus ad consecrandam accedens ecclesiam aquam benedicit, cui et salem benedictum admiscet. Inde ecclesiam ter gyrando exterius aspergit. In quo et baptismi, et poenitentiae comitantis baptismum, figura praetenditur. Sic enim homo cum baptizatur, propter tres personas, quarum muneris est peccatorum remissio, ter in aquam mergitur. Per poenitentiam autem dimittit Deus quidquid humana perversitas cogitatione, locutione, vel actione committit. Quod bene in aqua et sale figuratur, quia et a sordibus emundat, et a vitiorum putredine mentem conservat. Interim in ecclesia locis duodecim luminaria sunt accensa: quibus significatur ardens et lucens apostolica doctrina, quae et in ecclesia materiali praedicatur, et in templo non manufacto per Spiritum sanctum accenditur. Sic quoque cum tabernaculum a Moyse Domino jubente constructum fuisset dedicatum, duodecim duces eadem munera obtulerunt, sed diebus diversis (Num. VII) , hoc significante Spiritu sancto quod apostolica doctrina, quocunque tempore praedicata, in Ecclesia concors esset et indivisa.
 
 
-[0384B] {#pl.177.0384b}
+[384B] {#pl.177.384b}
 Et notandum quod ecclesia, antequam pontifex eam ingrediatur, populi, ignorantis Deum et perfidiae tenebris inclusi, typum gerit. Quam ter circuit pontifex aqua benedicta admisto sale aspergendo, sicut dictum est, subsequente clero et populo, quia sicut leo rugiens diabolus circuit, quaerens quem devoret (I Petr. V) , sic praelatus Ecclesiae circuire debet quaerens quem a faucibus leonis illius eripiat, ad poenitentiam adducens et baptizans. Unde et Petrus ait: Poenitentiam agite, et baptizetur unusquisque vestrum (Act. II) .
 
 ### CAP. II. De trino accessu episcopi ad ostium basilicae.
@@ -63,91 +62,91 @@ Ut autem ostendat pontifex sibi concessam potestatem liberandi et utiliter capti
 ### CAP. III. De scriptura duplicis alphabeti in pavimento.
 
 
-[0385A] {#pl.177.0385a}
+[385A] {#pl.177.385a}
 CAP. III. De scriptura duplicis alphabeti in pavimento.
 His itaque completis, incipit pontifex de sinistro angulo orientali in dextrum occidentalem pavimenti alphabetum scribere, et de dextro orientali in occidentalem sinistrum. Alphabetum rudimenta doctrinae ecclesiasticae significat. Unde graece scribitur et latine, quia hae duae linguae in doctrina Christiana concordant, et uterque populus ad rudimenta fidei vocatus est. Quod autem ab angulo in angulum cancellatis lineis scribitur, duplici figurae alludit. Quarum prior est ut (quia tali forma crux figuratur) doctrinae evangelicae qua simplices imbuendi sunt, mors Christi principaliter inseratur. Unde Paulus Corinthiis adhuc rudibus dicit: Non judicavi me aliquid scire inter vos, nisi Jesum Christum et hunc crucifixum (I Cor. II) . Secunda est, ut quia scriptura alphabeti a sinistro angulo transit ad dexrum et ediverso, intelligamus per doctrinam evangelicam et crucem factam quod populus dignior factus est indignior, et econtrario. Quod et in benedictione Jacob figuratum est, quando cancellatis manibus dextram posuit super caput junioris filii Joseph, scilicet Ephraim, et sinistram super caput majoris, scilicet Manasse.
 
 ### CAP. IV. Quid ingressus basilicam episcopus primo dicat vel faciat.
 
 
-[0385C] {#pl.177.0385c}
+[385C] {#pl.177.385c}
 CAP. IV. Quid ingressus basilicam episcopus primo dicat vel faciat.
 Per ea quae hactenus nostra explicavit oratio, ecclesia dedicanda ad hoc praeparata est, ut dedicari possit et debeat, id est consecrari. Pontifex ergo ad altare accedens, et quasi incipiens dicit: Deus, in adjutorium meum intende (Psal. LXIX) etc., absque alleluia. Est enim versus ille laborantium in hac vita, et contra hostes visibiles et invisibiles colluctantium, et ideo in suum adjutorium Deum invocantium. Alleluia autem laus angelorum est, ad homines per Joannem in Apocalypsi delata, ubi se perhibet vocem angelorum audisse dicentium alleluia (Apoc. XIX) . Est autem vox laetitiae spiritualis. Unde in tempore luctus, scilicet a Septuagesima usque ad Pascha, in Ecclesia non cantatur. Pontifex ergo, qui cum subditorum imperitia adhuc certat, et adhuc in figura non fidelem Ecclesiam ad fidem vocat, vel lapsos ad poenitentiam, adjutorium quidem Dei postulat, sed alleluia pro eis non decantat de quorum salute nondum plene sperat.
 
 ### CAP. V. De aqua et sale et cinere commistis.
 
 
-[0385D] {#pl.177.0385d}
+[385D] {#pl.177.385d}
 CAP. V. De aqua et sale et cinere commistis.
 
 
-[0386A] {#pl.177.0386a}
+[386A] {#pl.177.386a}
 Post haec benedicitur aqua, cui admiscentur sal et cinis, et ad ultimum vinum. Aqua expiationem significat, quia per aquam coinquinata emundari et ablui solent. Expiatio autem peccatorum recte fit, si adhibeatur sal sapientiae, qui corruptibilia a corruptione servat. Unde in lege praecipitur: In omni sacrificio offeres sal; nec auferes sal foederis Domini Dei tui de sacrificio ejus (Levit. II) . Quod est: Nihil Deo temere offeras. Illa enim opera placent illi quae sale sapientiae sunt condita. Cinis vero significat reliquias, id est memoriam Dominicae passionis; quam etiam significabat cinis vitulae aspersus ad expiationem populi, sicut in Deuteronomio legitur. Non est autem expiatio a peccatis sine fide Dominicae passionis. Vel cinis, qui de carbonibus efficitur exstinctis, mortificationem vitiorum significat et exstinctionem. Vinum spiritualem dulcedinem significat, quia ab ubertate domus Dei mentes sobriae inebriantur, ad quam per praedicta venitur, sicut promittitur in figura, cum vinum post caetera omnia infunditur. Potest etiam dici quod aqua et vinum duas in Christo significant naturas, quarum fides emundat a peccatis.
 
 ### CAP. VI. De crucibus aquae in altari.
 
 
-[0386B] {#pl.177.0386b}
+[386B] {#pl.177.386b}
 CAP. VI. De crucibus aquae in altari.
 In hac aqua tingit pontifex pollicem suum, et facit crucem in altari quae attingit totam ejus longitudinem et latitudinem; deinde facit crucem per quatuor cornua altaris. Altare enim Christi figuram praefert; quod per quatuor cornua distenditur, quia Christus in membris suis per quatuor mundi cardines dilatatur. Dilataberis, inquit, usque ad orientem, et occidentem, et septentrionem et meridiem (Genes. XXVIII) . Bene autem crux de aqua fit, et in toto et in partibus, ut ostendatur et universam Ecclesiam Christi et singulas Ecclesias per lavacrum aquae et fidem passionis a peccatorum sordibus esse mundatas.
 
 ### CAP. VII. De septenaria circuitione episcopi circa altare.
 
 
-[0386C] {#pl.177.0386c}
+[386C] {#pl.177.386c}
 CAP. VII. De septenaria circuitione episcopi circa altare.
 Inde circuit altare septem vicibus et aspergit. Quo numero significatur plenitudo Spiritus sancti, id est spiritus sapientiae et intellectus, spiritus consilii et fortitudinis, spiritus scientiae et pietatis et spiritus timoris Domini (Isai. XI) . Huic enim spiritui septiformi cedit quidquid contra Deum se erigit. Sicut et in circuitu septimo muri Jericho corruisse leguntur. Aspergitur autem aqua hyssopo, quae est herba humilis, purgans pectus et duritiam saxorum radicibus penetrans. Significat autem humilitatem Christi, qui superbiae nostrae tumores humiliando se usque ad mortem curavit et duritiam cordium nostrorum suae humilitatis intuitu emollivit. Dehinc circuitu totam ecclesiam intus ter, et aqua parietes aspergit. Quae aspersio templi non manufacti emundationem significat interiorem quae quotidie fit per veram poenitentiam. Sicut enim aspersio aquae exterior significat baptismi ablutionem, id est illam quae in baptismo fit peccatorum emundationem, sic interior eam quae fit per veram poenitentiam. Ideo autem ter, quia per poenitentiam dimittitur quidquid prava locutione, cogitatione, vel opere committitur, sicut supra dictum est. Canitur autem psalmus: Exsurgat Deus (Psal. LXVII) , cum Antiphona, ut viribus destituantur hostes huic emundationi resistentes. Canitur et Antiphona: Qui habitat in adjutorio Altissimi (Psal. XC) , innuens nullum a Deo protegi, nisi eum qui, de suis viribus non praesumens, Dei adjutorium imploraverit. His peractis, pontifex ad orationem se confert, petens ut omnes qui eamdem domum intraverint exauditos se esse gaudeant.
 
 ### CAP. VIII. De residuo moltae seu molae ad basim altaris condendo.
 
 
-[0387A] {#pl.177.0387a}
+[387A] {#pl.177.387a}
 CAP. VIII. De residuo moltae seu molae ad basim altaris condendo.
 Completa oratione, convertit se pontifex ad altare incipiens Antiphonam cum psalmo: Introibo ad altare Dei (Psal. XLII) . Et quod remanet de molta qua conditae sunt sanctorum reliquiae, fundit ad basim altaris, quia quod ipse nequit, humiliter Deo committit, et purgationem scilicet subditorum per aquam intelligunt, et honorificationem sanctorum. Hinc est quod in sacrificiis Veteris Testamenti de sanguine hostiarum digito sacerdotis aspergebatur contra Deum; vel in cornibus altaris ponebatur juxta sacrificiorum diversitatem, et quod reliquum erat, ad basim altaris fundebatur, quia sacerdotum est quidquid possunt ad utilitatem gregis sibi commissi facere; quod autem vires suas excedit, Domino devotissime commendare. Quam formam summus Pastor caeteris reliquit, cum passioni appropinquans Patri dixit: Pater, serva eos quos dedisti mihi (Joan. XVII) . Quam Magistri formam secutus Paulus in supremo articulo vitae praesentis, dicebat discipulis suis: Et nunc commendo vos Domino, et verbo gratiae ejus (Act. XX) . Hoc autem innuit Antiphona. Dicit enim se introiturum ad altare Dei, videlicet ad illud quod significatur per istud visibile, ad quod non penetrat oculus carnis, sed pura et devota intentio mentis. Et hoc est quod sequitur: Ad Deum qui laetificat juventutem meam (Psal. XLII) .
 
 ### CAP. IX. De extersione altaris cum lineo panno.
 
 
-[0387C] {#pl.177.0387c}
+[387C] {#pl.177.387c}
 CAP. IX. De extersione altaris cum lineo panno.
 Postea altare linteo extergitur. Linum enim de terra ortum, cum magno labore perducitur ad candorem. Ergo quasi linteo altare non manufactum extergimus, quando Christum per angustias passionis intrasse praedicamus in gloriam, et eos qui de corpore ipsius sunt, quod est Ecclesia, ad ejus imitationem invitamus. Deinde offertur incensum, quod significat orationes sanctorum, quia pro eis debent orare praelati, quos ad tolerantiam passionum invitant.
 
 ### CAP. X. Quid significetur in unctione altaris.
 
 
-[0387D] {#pl.177.0387d}
+[387D] {#pl.177.387d}
 CAP. X. Quid significetur in unctione altaris.
 His expletis, pontifex crucem facit de chrismate in medio altaris; deinde per quatuor ipsius cornua, sicut prius fecerat de aqua consecrata. Et est ordo congruus, ut post emundationem per aquam et post alia quae dicta sunt, oleum adhibeatur, quia et sancta Ecclesia prius in aqua mundatur baptismatis, et sic unctione chrismatis insignitur per manus pontificis. In qua unctione datur Spiritus sanctus ad diligendum Deum et proximum, sicut in ea unctione quae fit in baptismo datur idem Spiritus ad remissionem peccatorum. Ungitur ergo altare et cantatur Antiphona: Unxit te Dominus oleo laetitiae prae consortibus tuis (Psal. XLIV) . Ut in hac unctione intelligamus gratiae plenitudinem quae praecessit in capite, et misso Spiritu sancto die Pentecostes refulsit in apostolis. De qua etiam plenitudine, teste Joanne, omnes accepimus (Joan. I) . Unde consecrato altari cruces undique chrismantur in parietibus.
 
 ### CAP. XI. Quid sit quod altare velaminibus albis cooperitur?
 
 
-[0388A] {#pl.177.0388a}
+[388A] {#pl.177.388a}
 CAP. XI. Quid sit quod altare velaminibus albis cooperitur?
 Peracta denique consecratione, altare velaminibus albis cooperitur, quibus et sacramentum novitatis intelligitur in baptizatis, et praenuntiatur gloria futurae incorruptionis, quae erit in dedicatione illa gloriosa quae jam completa in capite, in membris exspectatur adimplenda.
 
 ### CAP. XII. De sacramentis ecclesiasticis.
 
 
-[0388B] {#pl.177.0388b}
+[388B] {#pl.177.388b}
 CAP. XII. De sacramentis ecclesiasticis.
 Quoniam de ecclesiae consecratione, prout brevitatis ratio poscebat, egimus, sub eadem compendii regula de eis quae in Ecclesia geruntur, aliquid dicamus. Septem sunt principalia sacramenta quae in ecclesia ministrantur, quorum quinque generalia sunt, quia ab eis neuter sexus, nulla aetas, conditio nulla excluditur, videlicet baptismus, confirmatio, Eucharistia, poenitentia, unctio infirmorum. Duo particularia sunt, eo quod non tribuantur omnibus, sed quibusdam hominum, ordines scilicet et conjugium. De his omnibus scribere necessarium duxi, ut memoriter teneam quid in his acceperim, sive ministrem, si quando aliquod eorum manibus meis ministrari contingat. Alioquin ad usus aliorum panes porto, nec gusto, divina tamen gratia sua non deserente sacramenta. Notandum igitur quod praedicta quinque sacramenta generalia remedia sunt contra peccata, et originalia, et actualia. Et est baptismus intrantium Ecclesiam: confirmatio stantium quasi in pugna, poenitentia lapsorum sed resurgentium, eucharistia manentium in Ecclesia, unctio exeuntium ab hac vita. Quae quidem remedia ante legem fiebant per sacrificia: sub lege, et per circumcisionem et per sacrificia. Sacramentum duobus modis dicitur. Aliquando enim sacramentum dicitur sacrae rei signum, velut in baptismo exterior ablutio, quae interiorem significat emundationem. Aliquando dicitur sacramentum quasi sacrum secretum, velut sacramentum incarnationis et hujusmodi. Sacramentum autem in tribus consistit, videlicet in factis, in dictis, in rebus. In rebus, ut est aqua et oleum, in dictis, ut est invocatio Trinitatis; in factis, ut est submersio in aquam et insufflatio.
 
 ### CAP. XIII. De baptismo.
 
 
-[0388D] {#pl.177.0388d}
+[388D] {#pl.177.388d}
 CAP. XIII. De baptismo.
 Primum sacramentum est baptismus. Est enim quasi janua omnibus atria Ecclesiae introeuntibus. Est autem baptismus immersio hominis in aquam, facta in nomine Trinitatis. Baptismus interpretatur ablutio. Circa sacramentum baptismi, haec inquisitione digna videntur: Quae sit ejus forma, a quo sit ministrandum, quae ejus efficacia, et unde, et quando incoepit. In baptismo haec forma servanda est, ut in nomine Patris et Filii et Spiritus sancti baptizetur. Sic enim Magister summus docuit discipulos dicens: Ite, docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus sancti (Matt. XXVIII) . Legitur tamen in Actibus apostolorum apostolos baptizasse in nomine Christi. (Act. X) . In quo, ut Ambrosius ait, Pater intelligitur a quo unctus est, et Filius qui unctus est, et Spiritus sanctus quo unctus est. Administratio autem baptismi sacerdotum est ex institutione. Necessitate tamen instante, baptizare possunt alii altaris ministri ordine servato dignitatis, ut praesente diacono subdiaconus baptizare non praesumat; sic in caeteris. Absentibus altaris ministris, et clericis omnibus, et urgente necessitate, laicus baptizare potest. Si nec laicus praesto fuerit, mulier baptizet. Si nulla alia reperiri potuerit, mater ipsa baptizet. Nec propter haec a viro suo separabitur, quia per necessitatem excusatur. Virtutem autem et efficaciam dat baptismo, et baptismus Christi, et sanguis Christi. Ipse enim ad baptismum Joannis accedens, vim regenerativam contulit aquis, ut efficaciam remissionis haberent, non tamen ex seipsis, sed ex gratia operante per sanguinem fusum pro peccatis. In cujus figura quoniam sacrificiorum sanguis fundebatur sub lege, etiam ex ipso remissionis efficaciam habuisse creditur. Tempus baptismi incoepit quando dictum est: Ite, docete omnes gentes, baptizantes eos in nomine Patris, et Filii et Spiritus sancti. Qui tamen priusquam praedicationem apostolorum audire possent sine baptismo decesserunt, non ideo perierunt, postquam autem in omnem terram sonus praedicationis eorum exivit (Psal. XVIII) , non salvatur non solum qui baptizatus non fuerit, ut ait Augustinus, sed qui nec esse potuerit. De illis tamen qui ad baptismum properant et interim decedunt quaeritur utrum salventur. Quod inde videtur quia in contritione cordis et proposito confessionis dimittuntur peccata, juxta illud: Dixi: Confitebor adversus me injustitiam meam Domino (Psal. XXXI) , etc. Verbi gratia: Aliquis contritus est corde, et confessus iniquitatem suam coram sacerdote, habet etiam dilectionem Dei et proximi, ut Cornelius: cur igitur non intraret ad nuptias cum vocatus sit et habeat vestem nuptialem? Aliquibus tamen visum est talem non posse salvari, quoniam scriptum est: Nisi quis renatus fuerit ex aqua et Spiritu sancto, non intrabit in regnum Dei (Joan. III) . Hanc autem litem dirimit Augustinus, dicens: Quantum valeat sine visibili etiam sacramento baptismi, quod ait Apostolus: Corde creditur ad injustitiam, ore autem confessio fit ad salutem (Rom. X) , in illo latrone declaratum est. Sed tunc impletur invisibiliter cum mysterium baptismi non contemptus religionis, sed articulus necessitatis excludit. Quibus verbis solvit Augustinus quod ab adversa parte objectum est: Nisi quis renatus. Quod sic intelligendum docent ipsa Augustini verba: Qui renasci contempserit ex aqua et Spiritu, non intrabit in regnum coelorum. Quod autem martyrium locum baptismi suppleat, nulli est dubium. Qui baptizati fuerunt baptismo Joannis, rebaptizati leguntur. Non enim erant renati ex aqua et Spiritu sancto. Baptizati autem etiam ab haereticis in forma a Christo tradita, scilicet cum invocatione Trinitatis, non rebaptizantur. Si praeter formam illam, rebaptizantur, imo vere baptizantur: quia prius baptizati non fuerant.
 
 ### CAP. XIV. De verbis rustice prolatis, et quare in aqua tantum fiat baptismus.
 
 
-[0390A] {#pl.177.0390a}
+[390A] {#pl.177.390a}
 CAP. XIV. De verbis rustice prolatis, et quare in aqua tantum fiat baptismus.
 
 
-[0390B] {#pl.177.0390b}
+[390B] {#pl.177.390b}
 Si sacerdos sive alius in baptizando corrupte proferat verba, ut in nomine patria et filia et spiritu sancta, non tamen errorem aut haeresim intendens, sed ex ignorantia, non est rebaptizandus. Ideo non in vino vel oleo sed in aqua tantum institutum est baptismum celebrari, ut sacramentum cum re sacramenti convenientiam haberet, et per visibile sacramentum res invisibilis possit intelligi. Ablutio enim exterior emundationem significat interiorem. Ab abluendum autem nil accommodatius aqua potest inveniri.
 
 ### CAP. XV. De responsione patrinorum pro puero.
@@ -157,57 +156,57 @@ In persona pueri respondent patrini Credo, id est sacramentum fidei accipio, qui
 ### CAP. XVI. Quid in baptismo dimittatur.
 
 
-[0390D] {#pl.177.0390d}
+[390D] {#pl.177.390d}
 CAP. XVI. Quid in baptismo dimittatur.
 Per baptismum reatus dimittitur, Poena autem pro peccato inflicta non tollitur: illa scilicet poena temporalis quam quotidie in frigore et aestu et fame et siti hujusmodi sentimus, quae in nobis manet, ut vita aeterna ardentius quaeratur a nobis. Illa quae praecedunt baptismum, ut exorcismus, id est abjuratio, et catechismus, id est instructio minuunt diaboli potestatem, non conferunt peccatorum remissionem. Quaedam etiam ibi sunt ad honorem sacramenti.
 
 ### CAP. XVII. De die scrutinii.
 
 
-[0391A] {#pl.177.0391a}
+[391A] {#pl.177.391a}
 CAP. XVII. De die scrutinii.
 Notandum etiam quod baptizandi in sabbato paschali, quarta feria quartae hebdomodae Christianae militiae, id est quadragesimae, deferuntur ad ecclesiam ut exorcizentur et catechizentur. Ideo autem quarta feria quartae hebdomadae hic officio deputata est, ut qui baptizandi sunt, ipso numero intelligant se non ad otium, sed ad Christianam vocari militiam; ac si quarta aetate, scilicet juventute quae pugnae est apta, ad militiam eligantur. Et quia praedicta quarta feria de fide inquiruntur et instruuntur, ideo dies illa dies scrutinii, et, officium illud scrutinium, appellatur. Vocantur autem praedicta die per lectionem quae praecedit epistolam quae et ipsa de aquis baptismi est, sicut et ordinandi propter similem causam quarta feria Quatuor Temporum ante Epistolam vocantur per lectionem quae pertinet ad Spiritum sanctum, per quam scilicet consecrandi sunt. Unde et ea die veniunt de iis quae ad officium suum pertinent requirendi et examinandi.
 
 ### CAP. XVIII. De antecedentibus ante baptismum.
 
 
-[0391B] {#pl.177.0391b}
+[391B] {#pl.177.391b}
 CAP. XVIII. De antecedentibus ante baptismum.
 Sunt et alia quaedam circa baptizandos consideranda. Signantur enim primum in fronte, in pectore, inter humeros, in auribus, in ore, crucis signaculo, cujus virtute et omnia sacramenta complentur, et omnia diaboli figmenta frustrantur. Sic cum occiderentur primogeniti Aegypti, populus Hebraeorum, signatis postibus domorum sanguine agni paschalis in typo Dominicae passionis, salvatus est. Sic etiam apud Ezechielem ab imminenti clade Jerusalem liberandi praenuntiantur qui litteram Thau (quae figuram crucis exprimit) in frontibus haberent insignitam. Postea datur sal benedictus in os baptizandi, ut sale sapientiae sit conditus. Exsufflatur non quidem creatura Dei in ipso, sed diabolus in cujus regno propter peccatum natus est, exsufflatur ab ipso, id est, per Spiritum sanctum cujus signum est flatus exterior, amovetur, dum per ea quae ibi dolet agi, potestas ejus minoratur, nondum omnino tollitur. Nondum enim per baptismum renatus est, sed tantum per crucis signum et caetera quae circa eum acta sunt in utero matris Ecclesiae conceptus et nutritus, ut tandem per aquam salutis Christo renascatur. Deinde tanguntur aures et nares cum saliva; quae, quoniam a capite descendit, supernam signat sapientiam. Cujus tactu et aures cordis aperiuntur ad intelligendum verbum Dei, et nares cordis ut sentiant fragrantiam unguentorum Christi, et dicat cor, eam sentiens: In odore unguentorum tuorum currimus (Cant. I) . Hanc formam Christus Ecclesiae tradidit, quando, muti et surdi os et aures tangens, dixit: Ephpheta: quod est adaperire (Marc. VII) .
 
 ### CAP. XIX De trina immersione et unctione chrismatis.
 
 
-[0391D] {#pl.177.0391d}
+[391D] {#pl.177.391d}
 CAP. XIX De trina immersione et unctione chrismatis.
 
 
-[0392A] {#pl.177.0392a}
+[392A] {#pl.177.392a}
 His peractis, benedicuntur fontes, et traditur novae vitae iter aggredientibus fidei Symbolum; quod a duodecim apostolis ordinatum est et totidem sententiis comprehensum. Postea interrogatur si abrenuntiet Satanae, etc. Et post trinam responsionem immersione trina baptizatur, quia ibi Trinitatis virtute et gratia mundatur a peccatis. Dehinc sacro chrismate ungitur in vertice, ut intelligat se promoveri in regem et sacerdotem, non ministerio quidem sed dignitate sanctitatis, secundum illud: Vos estis genus electum, regale sacerdotium, gens sancta, populus acquisitionis. (I Petr. II) . Et ut a Christi consortio vocetur Christianus, et aeterni regis sit cohaeres, huic sacramento post aquam baptismi Spiritus sanctus infunditur, ut sit renatus ex aqua et Spiritu sancto, imo infusus ostenditur. Si quidem Spiritus sanctus in ipsa trina immersione remissionem confert peccatorum. Sed non simul cum immersione poterat exhiberi ejus sacramentum.
 
 ### CAP. XX. De veste alba et communicatione parvulorum.
 
 
-[0392B] {#pl.177.0392b}
+[392B] {#pl.177.392b}
 CAP. XX. De veste alba et communicatione parvulorum.
 Exinde datur baptizato vestis candida, quae innocentiam significat; et stolam jucunditatis perpetuae, si innocentiam servaverit, ei pronuntiat. Ad ultimum datur cereus accensus in manu ejus, quatenus illud Evangelii implere doceatur: Luceat lux vestra coram hominibus, ut videant opera vestra bona et glorificent, non vos, sed Patrem vestrum qui in coelis est (Matth. V.) Ominibus his novus homo in utero matris Ecclesiae inchoatur, provehitur, consummatur, et universitati Ecclesiae aggregatur, hoc est corporis Christi membrum efficitur. Unde si ejus valetudinis est, sacramenta unitatis, id est corpus et sanguinem Christi, accipere debet. Pueris recens natis idem sacramentum in specie sanguinis est ministrandum digito sacerdotis, quia tales naturaliter sugere possunt. Augustinus ad Bonifacium contra haeresim Pelagianorum : In Ecclesia Salvatoris per alios parvuli credunt sicut ex aliis quae in baptismo dimittuntur peccata traxerunt. Nec illud cogitetis eos vitam habere posse qui sunt expertes corporis et sanguinis Christi, dicente ipso Domino: Nisi manducaveritis carnem Filii hominis, et biberitis ejus sanguinem (Joan. VI) , etc., ergo si sine periculo fieri potest, juxta primariam Ecclesiae institutionem sacramentum eucharistiae in specie sanguinis est tradendum pueris. Unde ignorantia presbyterorum, adhuc formam retinens, sed non rem, dat eis loco sanguinis vinum, quod penitus supervacuum arbitrarer si sine scandalo simplicium dimitti posset. Si autem in reservando sanguinem Christi, vel in ministrando, pueri immineat periculum, potius supersedendum videtur. Nec terreant vos praemissa Augustini verba. Ipse enim alibi, quasi ea determinans, dicit: Nulli est aliquatenus ambigendum, tunc unumquemque fidelium corporis sanguinisque Domini participem fieri, quando in baptismo membrum corporis Christi efficitur, nec alienari ab illius panis consortio, etiamsi antequam illum panem comedat et calicem bibat, de hoc saeculo in unitate corporis Christi constitutus abscedat.
 
 ### CAP. XXI. Quod parvuli in aetate congrua patrinorum promissione tenentur.
 
 
-[0393A] {#pl.177.0393a}
+[393A] {#pl.177.393a}
 CAP. XXI. Quod parvuli in aetate congrua patrinorum promissione tenentur.
 Cum vero ad intelligibiles annos pervenerit, monendus est a presbyteris et ab iis per quorum vocem Satanae abrenuntiavit et fidei Symbolum accepit, quatenus quod per aliorum ora promisit jam studeat corde credere, et ore proprio confiteri, et opere imitari. Unde Augustinus in sermone habito Dominica prima post Pascha: Vos ante omnia tam viros quam feminas moneo qui filiolos in baptismo suscepistis, ut cognoscatis vos fidejussores exstitisse apud Deum pro illis. Ideo semper illos monete ut castitatem custodiant, justitiam diligant, charitatem teneant, hoc omnibus faciant quod sibi fieri volunt. Ante omnia Symbolum et Dominicam orationem et vos ipsi tenete, et illis quos excepistis ostendite, et paterno affectu eos in Domino diligite.
 
 ### CAP. XXII. De confirmatione.
 
 
-[0393B] {#pl.177.0393b}
+[393B] {#pl.177.393b}
 CAP. XXII. De confirmatione.
 Cum in baptismo plena sit facta peccatorum remissio, quid confert confirmatio? In baptismo datur Spiritus ad remissionem, hic vero ad robur. Per hanc enim contra hostes invisibiles armamur. Sine hoc sacramento potest homo salvari, si non ex contemptu dimiserit. Est autem adeo necessarium et efficax ut episcopali dignitati ministratio ejus reservata sit, et ut ab alio traditum, habeatur irritum.
 
 
-[0393C] {#pl.177.0393c}
+[393C] {#pl.177.393c}
 De eucharistia in sequentibus dicemus ubi de missa tractatus habebitur.
 
 ### CAP. XXIII. De poenitentia.
@@ -217,11 +216,11 @@ Poenitentia est commissa flere, et flenda nolle committere. Et: Est, ut dicit Hi
 ### CAP. XXIV. Quare poenitentia solemnis non iteretur.
 
 
-[0393D] {#pl.177.0393d}
+[393D] {#pl.177.393d}
 CAP. XXIV. Quare poenitentia solemnis non iteretur.
 
 
-[0394A] {#pl.177.0394a}
+[394A] {#pl.177.394a}
 Solemnis poenitentia, quae scilicet in publico extra ecclesiam agitur, non iteratur, licet iterentur crimina propter quae suscipitur, imo iteranti crimina, aliud consilium datur. Quod ideo in Ecclesia videtur constitutum, ut iteratio peccatorum post poenitentiam amplius timeatur; quae adeo detestabilis est, quod auctorem suum etiam poenitentia conveniente reddit indignum. Inconsulto episcopo non debet presbyter excommunicatos vel publice poenitentes reconciliare, nisi ultima cogat necessitas.
 
 ### CAP. XXV. Qualiter sacerdos peccata dimittit.
@@ -231,66 +230,66 @@ Solus Deus peccata dimittit. Habent tamen auctoritates quod sacerdotes peccata d
 ### CAP. XXVI. De injuste excommunicato utrum ligatus sit.
 
 
-[0394C] {#pl.177.0394c}
+[394C] {#pl.177.394c}
 CAP. XXVI. De injuste excommunicato utrum ligatus sit.
 De injuste excommunicato quaeritur utrum apud Deum ligatus sit. Si enim non est, quid est quod in typo Ecclesiae dictum est Petro: Quodcunque ligaveris super terram, erit ligatum et in coelis? (Matth. XVI.) Sed forte solutionem mendicans dices: Quodcunque ligaveris juste super terram, erit ligatum et in coelis. At quomodo dicetur injuste dedisse sententiam, qui rei veritatem scire non praevalens secundum audita recte judicavit? Item beatus Gregorius ait: Sententia pastoris sive justa sive injusta timenda est. Ad quid ergo timenda est si non tenet? Econtrario videtur quod sententia injuste lata in irritum cedat. Dicit enim decretum, causa 11: Si lata fuerit in te sententia, depone errorem et evacuata est sententia. Errorem dicit culpam propter quam datur sententia. Si ergo deposito peccato propter quod data est sententia, ipsa evacuatur, multo magis vacua est ab initio, quae non propter peccatum ejus qui in causam ductus fuerat, sed ex odio sacerdotis est pronuntiata, vel sine ordine canonico vel ex causa injusta. Haec tria namque in sententia excommunicationis pensanda sunt: animus judicis, ordo et causa. Quorum si unum pervertatur, dicitur injusta, modo ex animo, modo ex ordine, modo ex causa. Cum autem praedicta tria ad sententiae justitiam exigantur, videlicet ut animo correctionis detur non odii, et ordine canonico, et pro causa talem promerente sententiam, causa prae omnibus judicium obtinere videtur ut si causa non praecesserit, excommunicatio vera non sit, nec apud Deum teneatur ligatus, qui sine culpa sua fuerit excommunicatus. Quomodo enim sine culpa potest quis ligatus esse apud Deum, qui merita causarum sine fallacia solus examinat? Nam et apud homines injustum habetur, ut quis sine merito puniatur. Denique excommunicationis et absolutionis idem est (quantum ad hoc) judicium. De absolutione autem sic loquitur beatus Gregorius: Tunc vera est absolutio praesidentis, cum interni arbitrium sequitur judicis. Quod bene quatriduani Lazari illa resurrectio designat, qua mortuum Dominus vocavit et vivificavit, dicens: Lazare, veni foras (Joan. XI) , et postmodum is qui vivens fuerat egressus, a discipulis est solutus. Ex qua consideratione nobis intuendum est quod illos nos debemus per pastoralem auctoritatem solvere, quos auctorem nostrum intelligimus per suscitantem gratiam vivificare. Ex his verbis videtur nec excommunicationem nec absolutionem veram esse, quae non sequitur summi pastoris sententiam, quae merita causarum exanimat nec aliquem immeritum damnat. Augustinus in psalmum XXVIII: Praevalebit in te falsum testimonium, sed apud homines. Nunquid apud Deum valet, ubi causa tua dicenda est? Quando Deus erit judex, alius testis quam conscientia tua non erit. Inter justum judicem et conscientiam tuam, noli timere nisi causam tuam. Ut hanc quasi contrariarum litem rationum dissolvere possis, vide quando dictum est Petro in typo Ecclesiae: Quodcunque ligaveris super terram, erit ligatum et in coelis (Matth. XVI) . Invenies hoc dictum esse in datione clavium regni coelorum. Ac si diceret Dominus: His clavibus utere, et quidquid secundum eas ligaveris vel solveris, ligatum erit vel solutum erit apud me. Quod est: Ratum erit apud me quidquid secundum has quas tibi do claves feceris. Hae claves, potestas et discretio intelliguntur. Discretio autem datur ut clavis, quando usus ejus conceditur, sicut pennas avi dare dicitur qui solvit ligatas. Discretio autem quaedam est in re, quaedam in operatione. Discretio est in re, qua sine fallacia verum a falso discernitur. Discretio in operatione, qua ordine judiciario proceditur in causa, et secundum audita recte judicatur. Quod et sine fallacia et cum fallacia fieri contingit. Discretio autem quae hic clavis dicitur, utrumque complectitur. Si quis ergo potestatem excommunicandi habens, ea discrete utatur, ut ordine judiciario procedat, et diligentiam quam potest adhibeat, verum etiam a falso sine fallaciae nubilo discernat, ipse ex potestate sibi tradita ligat, et qui sic ab eo ligatus est apud homines, etiam apud Deum ligatus est, id est ratum habet Deus quod potestate sua discrete utendo fecit minister ejus. Et sicut in terra ligatus est, id est, ab Ecclesia militante separatus, ita etiam a curia coelesti, ut sicut nullus hominum cum eo habet colloquium, ita nullus angelorum ei credatur praestare auxilium. De eo qui ordine judiciario ligatus est pro causa tamen injusta, dicimus quod non est ligatus apud Deum, nisi contumax inveniatur, salva tamen Evangelii veritate dicentis: Quodcunque ligaveris super terram, erit ligatum et in coelis. Coelorum enim nomine praesens Ecclesia designatur. In qua excommunicatus habetur et evitatur ut excommunicatus, et si apud homines teneat sententia, apud Deum non tenet, et ideo irritari meretur. Si post appellationem ad majorem audientiam fuerit excommunicatum, non tenet sententia, sed ipso jure habetur irrita.
 
 ### CAP. XXVII. De unctione infirmorum.
 
 
-[0396B] {#pl.177.0396b}
+[396B] {#pl.177.396b}
 CAP. XXVII. De unctione infirmorum.
 Unctio infirmorum ab apostolis est instituta. Unde Jacobus: Infirmatur quis in vobis? inducat presbyteros Ecclesiae et ungant eum oleo sacro, et alleviabit Dominus infirmum; et si in peccatis fuerit, dimittentur ei (Jac. V) . Hic sacramentum est unctio, res sacramenti peccatorum remissio. Hoc sacramentum contemnere, damnabile est. Sine contemptu absque eo decedere, damnabile non est. Hoc sacramentum saepius iterari potest, sicut et quod majus est eucharistiae sacramentum. Augustinus tamen dicit sacramentum non esse iterandum. Sed hoc de sacramentis baptismi et confirmationis, de quibus tunc sermo erat, intelligendum est; vel forte non dicitur iteratio sacramenti, etsi pro parte iteretur. Licet enim iteratio fiat quantum ad personam quae iterum suscipit sacramentum, tamen non est iteratio quantum ad hostiam vel oleum.
 
 ### CAP. XXVIII. De conjugio.
 
 
-[0396C] {#pl.177.0396c}
+[396C] {#pl.177.396c}
 CAP. XXVIII. De conjugio.
 Expeditis his quae de quinque sacramentis generalibus nullatenus oportet ignorare, ad duo particularia accedamus. In quibus licet sacramentum ordinationis dignius sit, de conjugio tamen prius nos volumus expedire. In conjugio quoddam Trinitatis vestigium invenitur. Est enim vir principium, unde mulier. De quibus procedit tertium, id est proles. Institutio conjugii in paradiso facta est ante peccatum propter humani generis propagationem, dicente Domino: Crescite et multiplicamini (Gen. I) . Eadem conjugii causa manet et in Novo Testamento. Sed est et altera, scilicet fornicationis evitatio, dicente Paulo: Propter fornicationem unusquisque habeat uxorem (I Cor. VII) . Ubi subintelligendum est, qui legitime uxorem habere potest. Non enim sub hac universitate includendi sunt qui sacros ordines susceperunt, vel continentiae aliter votum fecerunt. Et sciendum quod cum in Veteri Testamento unusquisque praeciperetur de tribu sua ducere uxorem, ut unicuique tribui sua portio terrae promissionis absque confusione servaretur, in Novo tamen Testamento institutum est ut quilibet de aliena tribu ducat uxorem, propter amplificationem charitatis, ut amor qui non erat per cognationem nasceretur per affinitatem. Unde qui ex eisdem majoribus processerunt post septimum gradum, possunt conjugio copulari, quia ex tunc deficit amor cognationis, et notitia personarum cessante et propinquitatis fama. Isidorus tamen sex tantum gradus ponit, quia gradum primum, scilicet duos fratres, non gradum appellat, sed truncum.
 
 ### CAP. XXIX. De bonis conjugii.
 
 
-[0397A] {#pl.177.0397a}
+[397A] {#pl.177.397a}
 CAP. XXIX. De bonis conjugii.
 Tria sunt bona conjugii: Fides, sacramentum, proles. In fide hic intelligitur fides tori; in prole, grata prolis susceptio, et religiosa educatio; in sacramento, ut qui maritali copula juncti sunt, ad spiritualem Christi copulam aspirent, et qui per carnalem copulam sunt una caro, adhaerendo Christo per charitatem sint unus spiritus. Est enim maritalis copula, conjunctionis Christi et Ecclesiae sacramentum, sive cujuslibet fidelis et devotae animae cum Christo.
 
 ### CAP. XXX. Quid faciat matrimonium.
 
 
-[0397B] {#pl.177.0397b}
+[397B] {#pl.177.397b}
 CAP. XXX. Quid faciat matrimonium.
 Conjugium autem facit consensus legitimarum personarum de maritali copula per verba praesentis temporis expressus. Unde post hujusmodi consensum neutri divertere licet, sive ad alterius conjugium transcundo, sive claustrum intrando, sive votum continentiae faciendo, nisi ex consensu alterius similiter continentiae voto sese astringentis. Ad alias vero transire nuptias omnino illicitum est. Quod aliqui sancti, cum jam ad carnalem copulam accedendum esset, sponsas suas et torum nuptialem fugisse leguntur, hoc post desponsationem, in qua est pactio de futuro, factum esse intelligendum est, non post praedictum consensum, qui forte tunc de consuetudine non fiebat, aut non praecesserat. Legitimae autem personae sunt ad contrahendum, quarum neutrum impedit ordo, aut votum aut conditio, aut impossibilitas reddendi debitum, aut cognatio, aut affinitas, aut spiritualis proximitas. Ordo impedit conjugium faciendum et dirimit contractum, quia votum continentiae sacris ordinibus est adnexum, ut licet verbis non fiat, nihilominus tamen in ipsa susceptione factum intelligatur. Subdiaconatus etiam inter sacros ordines computatur, quod non fiebat antiquitus. Votum quoque verbis expressum impedit conjugium vel dirimit, non tamen quantum ad judicium Ecclesiae, nisi fuerit publicum, quia Ecclesia de occultis non judicat. Conditio quidem impedit quia si liber duxerit ancillam, et se hoc ignorasse probaverit, separabitur. Si vero scienter hoc fecerit, non separabitur. Impossibilitas reddendi debitum, modo ex frigiditate naturali, modo ex maleficio contingit. In frigiditate naturali potest ordine canonico dissolvi matrimonium. Sed frigidus ad alias nuptias non transibit. Si frigiditatem allegaverit in divortio, et ad alterius torum transierit, reddetur copulae priori. Si autem maleficium allegaverit et facto divortio ad alia vota transierit, juxta decretum Hincmari Remorum archiepiscopi remanebit in secunda copula, nec ad priorem redire cogetur, sicut qui frigiditatem naturalem in causa divortii allegavit. Ille enim si facto divortio ad alia vota transierit, reddetur copulae priori. Quare? quia per opus sequens judicatur eum in causa divortii mentium fuisse, dicendo se naturaliter frigidum esse; et Ecclesiam, quantum ad veritatis cognitionem, fuisse deceptam. Non enim in eo erat impossibilitas reddendi debitum ex frigiditate proveniens. Ut enim aiunt physici, calor naturalis semel amissus nunquam redit. In eo autem divortio quod propter maleficium impetratum est, per opus sequens conjugii falsitas deprehendi non potest. Potest enim fieri per maleficium ut alicui auferatur possibilitas cognoscendi istam, manente in eo possibilitate cognoscendi aliam. Ideoque Ecclesia quod de priori conjugio rationabiliter factum est, non rescindit. Dicunt tamen quidam in divortio naturalis frigiditatis et in divertio maleficii eamdem regulam esse tenendam, videlicet ut qui postea vivente compari ad alia vota transierit, ad priorem cogatur redire copulam, decretumque praedicti Remorum archiepiscopi Hincmari non recipiunt. In utraque tamen causa, tam frigiditatis quam maleficii, non passim admittendum est divortium, sed ordine canonico faciendum ut in causa frigiditatis naturalis tam vir quam mulier septima propinquorum manu juret quod se non cognoverunt carnaliter nec cognoscere potuerunt. Si autem maleficium in causa divortii fuerit allegatum, prius admonendi sunt ut orationibus et eleemosynis insistant, et benefaciendo gratia Dei praeeunte maleficii vires evacuent. Quod si sic liberari non potuerint, septima manu propinquorum fidem facere debent, quod maleficio impediente nec se cognoverunt carnali copula nec cognoscere potuerunt, et sic poterunt separari. In hujusmodi autem divortiis non est faciendum juramentum quod fit in divortio consanguinitatis, quod scilicet carnali copula non sint sese deinceps cognituri. Potest enim aliquis ab aliqua causa maleficii separari, et reddita sibi coeundi cum ea possibilitate, cessante maleficio eidem reddi. Usque ad quem propagationis gradum cognatio conjugium impediat ne possit fieri, vel factum dirimat. Et quare? Superius dictum est.
 
 ### CAP. XXXI. Quae impediant conjugium.
 
 
-[0398C] {#pl.177.0398c}
+[398C] {#pl.177.398c}
 CAP. XXXI. Quae impediant conjugium.
 
 
-[0398D] {#pl.177.0398d}
+[398D] {#pl.177.398d}
 Affinitas etiam matrimonium contrahendum impedit, et dirimit contractum. Sunt autem affinitatis tria genera. Primum genus per primas contrahitur nuptias, id est per nuptias quas nullae inter eosdem affinitatem procreantes praecedunt. Quod autem de nuptiis, honestioris gratia exempli dico, de qualibet carnali copula est intelligendum. Et haec primi generis affinitas paribus passibus cum cognatione procedit, et ad eumdem modum usque ad septimum protenditur gradum. In hoc autem differunt quod cognatio totum percurrit; affinitas autem personam per quam ipsa est non excedit. Verbi gratia: Tu vinculo consanguinitatis impediente non potes ducere in conjugem sororem tuam, nec filius tuus filiam ejus, nec nepos tuus neptam ejus, et sic usque ad septimum gradum. In affinitate non sic. Tu enim omnibus uxoris tuae consanguineis es affinis, sed filius tuus, sive nepos, sive etiam frater, nulli eorum propter hoc erit affinis. Sicut autem tota cognatio uxoris tuae tibi est affinis, sic tota cognatio tua uxori tuae affinis erit, sed non ejus cognatione, quia, ut dictum est, affinitas personam non excedit. Secundum genus affinitatis est quod per secundas contrahitur nuptias, ejus scilicet qui jam primi generis affinitate tenebatur affinis. Et haec affinitas usque ad quartum protenditur gradum. Tertium genus affinitatis contrahitur per carnalem copulam ejus qui jam in secundo genere erat affinis. Et hoc usque ad secundum solummodo gradum procedit. Haec tria tribus declaremus exemplis: Uxoris tuae filius de alio marito tibi est affinis affinitate primi generis; uxor illius affinitate secundi generis; secundus maritus uxoris filii tuae uxoris tibi tenetur affinitate tertii generis. Haec autem si quis plenius nosse desiderat, in libro Decretorum Gratiani, causa 35, q. 3 et 4 requirat. Proximitas spiritualis quae compaternitas dicitur, similiter matrimonium et impedit et dirimit. Est autem compaternitas quaedam directa, sive principalis, quaedam emergens sive accessoria. Directa, inter eos quorum alter alterius filium aut filiam de sacro fonte suscepit. Accessoria, per carnalem contrahitur copulam cum altera talium personarum. Verbi gratia: Uxor tua suscepit sine te de sacro fonte filium alterius mulieris. Ecce uxor tua directa commater est illius cujus filium levavit. Tu vero quia una caro es cum uxore tua, mediante ea factus es ejusdem mulieris compater, et ideo indirecta sive emergenti sive accessoria compaternitate compater ejus es, nec mortua uxore tua poteris eam uxorem habere. Sicut autem spiritualis proximitas contrahitur, filium cujuslibet de baptismate suscipiendo, sic etiam efficitur, ante episcopum ad confirmandum tenendo, et post consignationem chrismatis ligando.
 
 ### CAP. XXXII. De ordinibus.
 
 
-[0399C] {#pl.177.0399c}
+[399C] {#pl.177.399c}
 CAP. XXXII. De ordinibus.
 Post caetera Ecclesiae sacramenta de ordinibus restat agendum. Septem igitur sunt ordines ministrantium in Ecclesia, videlicet ostiarii, lectores, exorcistae, acolythi, subdiacones, diacones, presbyteri. Nos ergo, frater charissime, qui universos ordines suscepimus, omnium eorum ministerium et significantiam scire, et eis vitam et mores nostros coaptare debemus, ut vita concordet cum nomine, et professio appareat in opere. Primum enim clerici dicimur a Graeco cleros, quod haereditas sive sors interpretatur, quia de sorte esse Domini et solum Deum in haereditatem accipere elegimus. Unde nos tales ei exhibere debemus, ut de nobis dicere possimus: Funes ceciderunt mihi in praeclaris (Psal. XV) . Videamus igitur ne sanctitatis signa inaniter gestemus, scilicet tonsuram, coronam, ornamenta etiam nostris officiis deputata; sed eis quae exterius apparent, interiora digne respondeant. Capillos siquidem ante praecidimus, et ab eis sensuum instrumenta liberamus, ut hoc signo curarum illecebras frequenter redeuntes et cogitationes supervacuas a cordibus nostris resecare discamus. Summitatem capitis in modum coronae radimus, ut mentem quae nostrum superius est, ad superna contemplanda et desideranda liberam habere doceamur. Qui sic affecti sunt et moribus esse student quales se debere esse exterius ostendunt, ad clericalis militiae officia promovendi sunt. Quae septem sunt sicut dictum est. Quorum primum est ostiariorum. Sciendum autem quod haec omnia de legali ritu sumpta sunt, et ad Ecclesiam cum quadam imitatione translata.
 
 ### CAP. XXXIII. De ostiariis.
 
 
-[0400A] {#pl.177.0400a}
+[400A] {#pl.177.400a}
 CAP. XXXIII. De ostiariis.
 Qui enim in synagoga janitores vel aeditui dicebantur, in Ecclesia ostiarii nuncupantur. Illorum officium erat in lege quod templum aperiebant et claudebant, mundos recipiebant, et immundos excludebant. In Ecclesia autem ostiarii hoc habent officium, ut catechumenos baptizandos in ecclesiam introducant, et poenitentes per episcopum reconciliatos in ecclesiam recipiant.
 
 ### CAP. XXXIV. De lectoribus.
 
 
-[0400B] {#pl.177.0400b}
+[400B] {#pl.177.400b}
 CAP. XXXIV. De lectoribus.
 Qui in templo dicebantur cantores, in Ecclesia lectores dicuntur. Eorum officium erat hymnos et cantica ante arcam Domini resonare. In ecclesia autem id officii habent, ut divinas Scripturas recitent, et ad laudem Dei Gradualia, Alleluia, et hujusmodi cantent.
 
@@ -298,7 +297,7 @@ Qui in templo dicebantur cantores, in Ecclesia lectores dicuntur. Eorum officium
 CAP. XXXV. De exorcistis.
 
 
-[0400C] {#pl.177.0400c}
+[400C] {#pl.177.400c}
 Exorcistae dicuntur quasi adjuratores. Hi per carmina quaedam, quae Salomon composuisse dicitur, daemones adjurabant, et de obsessis corporibus ejiciebant. Exorcistae autem nostri catechizandos exorcizant officio, et daemones ejiciunt, vel eis infantium corpora interdicunt.
 
 ### CAP. XXXVI. De acolythis.
@@ -309,7 +308,7 @@ Acolythi quasi ceroferarii dicuntur. Eorum officium est in ecclesia, sicut et in
 CAP. XXXVII. De subdiaconibus.
 
 
-[0400D] {#pl.177.0400d}
+[400D] {#pl.177.400d}
 Quia apud Hebraeos nathinnei, id est in humilitate servientes dicebantur, a Graecis hypodiacones, a nobis subdiacones, id est ministri dicuntur. Eorum erat oblata a populo sacrificia recipere, et aquam vel quaelibet necessaria ad ministeria templi deferre. In ecclesia hoc habent officium ut Epistolam legant, calicem et patenam cum corporali diacono ad altare offerant.
 
 ### CAP. XXXVIII. De diaconibus.
@@ -319,23 +318,23 @@ A Levi filio Jacob, Levitae, id est assumpti denominantur: per quos cuncta sacri
 ### CAP. XXXIX. De presbyteris.
 
 
-[0401A] {#pl.177.0401a}
+[401A] {#pl.177.401a}
 CAP. XXXIX. De presbyteris.
 Presbyter dicitur senior; quod non ad aetatem, sed ad sensum referendum est, quia senectus venerabilis est, non diuturna, nec numero dierum computata. Cani sunt autem sensus hominis. Per hos populi legalia offerebant sacrificia. Eorum in Ecclesia est officium missas celebrare, corpus Domini dispensare, praedicare, baptizare, poenitentes absolvere, mortuos sepelire, et omnia Ecclesiae sacramenta episcopis non reservata administrare. Quaedam enim episcopali dignitati reservata non omnibus sunt presbyteris concessa.
 
 ### CAP. XL. De episcopis.
 
 
-[0401B] {#pl.177.0401b}
+[401B] {#pl.177.401b}
 CAP. XL. De episcopis.
 Episcoporum ordo in tria dividitur: in episcopos, archiepiscopos, patriarchas. Episcopus dicitur quasi superintendens, quia tanquam vineae Domini in specula custos residens instructioni et correctioni subditorum intendit. Hic quoque, quia dignitate praesidet aliis, praesul vocatur. Hic etiam antistes, quasi ante stans, vel quasi contra stans dicitur. Anti enim dicitur contra, quia haereticis tanquam lupis pro defensione gregis resistere debet. Idem dicitur pontifex quasi pons factus, vel pontem faciens, doctrinae scilicet pontem quo itur ad atria vitae. Quod pontifex in consecratione oleo ungitur, ex lege sumptum est, in qua rex et sacerdos vel propheta oleo ungebantur. Quod autem benedictio per manus impositionem datur, inde exortum creditur quod Isaac manus imposuit Jacob, dum eum benedixit, et Jacob moriens duobus filiis Joseph, et Moyses Josue manus imposuit, dum eum ducem populo fecit, et apostoli manus illis imponebant, quibus Spiritum sanctum dabant. Huic dum regimen Ecclesiae committitur, baculus quasi pastori traditur. In quo tria notantur quae significatione non carent. Haec sunt recurvitas, virga, cuspis. Quorum significationem breviter aperit egregius ille versificator episcopus Cenomanensis versibus his: Collige, sustenta, stimula: vaga, morbida, tenta. Hoc est pastoris: hoc virga figurat honoris.
 
 
-[0401C] {#pl.177.0401c}
+[401C] {#pl.177.401c}
 Et iterum quidam dicit: Attraho peccantes, justos rego, pungo vagantes. Officio triplici servio pontifici.
 
 
-[0401D] {#pl.177.0401d}
+[401D] {#pl.177.401d}
 Annulus ei tanquam sponsae Christi in typo Ecclesiae, cujus ipse est caput, traditur, et mitra tanquam sponso et magistro juxta illud: Sicut sponso alligavit mihi mitram. Hujus officium est ministros Ecclesiae ordinare, virgines velare, baptizatos confirmare, chrisma et oleum consecrare, ecclesias dedicare, vasa et vestes ecclesiae benedictione sanctificare, rebelles excommunicare, poenitentes reconciliare.
 
 ### CAP. XLI. De archiepiscopis.
@@ -345,35 +344,35 @@ Archiepiscopus quasi princeps episcoporum dicitur. Idem metropolitanus nuncupatu
 ### CAP. XLII. De patriarchis et eorum locis.
 
 
-[0402A] {#pl.177.0402a}
+[402A] {#pl.177.402a}
 CAP. XLII. De patriarchis et eorum locis.
 Patriarcha dicitur quasi patrum vel patriae princeps. Patriarchae tantum tres fuisse leguntur, quorum figuram Abraham, Isaac et Jacob praetulerunt. Horum unus in Asia Antiochiae praesedit; alter in Africa primatum Alexandriae tenuit; tertius in Europa Romani apicis jura possedit. Has tres sedes ideo principales Ecclesia constituit, quia eas princeps apostolorum sua possessione consecravit. Duabus quippe ipse beatus Petrus praesedit, scilicet Antiochenae et Romanae; tertiam, scilicet Alexandrinam, Marcus evangelista nomini ejus dedicavit. Postquam vero Nicaena synodus Romano pontifici hoc contulit privilegium, ut sicut Augustus prae regibus, ita ipse prae omnibus episcopis haberetur, et papa et Pater Patrum vocaretur, jus Romani patriarchatus ad Constantinopolim transivit. Quod aliae duae sedes sunt mutatae, causa est quod loca illa, meritis exigentibus, in manus paganorum tradita sunt. Unde Antiochenus patriarchatus est ad Jerosolymam translatus; Alexandrinus vero ad Aquileiam, quia huic civitati primum Marcus evangelista praesedit, qui postea Alexandriae praefuit. Horum officium est archiepiscopos consecrare, concilia episcoporum congregare, decreta canonum instaurare.
 
 ### CAP. XLIII. De summo pontifice et officio ejus.
 
 
-[0402C] {#pl.177.0402c}
+[402C] {#pl.177.402c}
 CAP. XLIII. De summo pontifice et officio ejus.
 Papa dicitur, quia Pater Patrum. Hic universalis dicitur, quia universae praeest Ecclesiae. Hic quoque apostolicus appellatur, quia principis apostolorum vice fungitur. Hic etiam summus pontifex nuncupatur, quia caput est omnium episcoporum. Hujus nomen in ordinatione mutatur, quia Petri nomen in praelatione Ecclesiae a Christo mutatum est. Huic etiam claves traduntur, sicut Petro a Domino claves regni coelorum traditae sunt, ut se janitorem regni coelorum esse cognoscat. Ejus officium est missas et divina officia ordinare, canones etiam pro tempore ad utilitatem Ecclesiae promulgare vel immutare, Augustum consecrare, pallia archiepiscopis, privilegia Ecclesiis dare, totam Ecclesiam vice Christi gubernare. Itaque papa vicem et locum Christi tenet, episcopi apostolorum, presbyteri septuaginta duorum discipulorum, reliqui ministri diaconorum ab apostolis constitutorum.
 
 ### CAP. XLIV. Quare episcopi die Dominica consecrentur.
 
 
-[0402D] {#pl.177.0402d}
+[402D] {#pl.177.402d}
 CAP. XLIV. Quare episcopi die Dominica consecrentur.
 Papa et omnes episcopi ideo die Dominica consecrantur, quia apostoli, quorum successores sunt et vicarii, Dominica die Spiritum sanctum, qui oleo unctionis designatur, acceperunt. Oleum quippe lumen ministrat et vulnera sanat, ita et Spiritus sanctus lumen scientiae dat, et vulnera peccatorum curat. Ideo etiam die Dominica consecrantur, ut se cum Christo resurrexisse et in novitate vitae ambulare debere admoneantur. Presbyteri autem et caeteri ministri Ecclesiae ideo in Sabbato ordinantur, ut se ab omni opere servili debere quiescere et Dei servitio vacare intelligant. Sabbatum enim requies interpretatur. Virgines ideo in natalitiis apostolorum velantur, quia apostoli morem virginitatis primum Ecclesiae servandum tradiderunt, et virgines apostolis quasi paranymphis Christo sponso immortali consecrantur.
 
 ### CAP. XLV. De veste sacerdotali, et primo de humerali seu amictu.
 
 
-[0403A] {#pl.177.0403a}
+[403A] {#pl.177.403a}
 CAP. XLV. De veste sacerdotali, et primo de humerali seu amictu.
 Haec strictim de ministris Ecclesiae sunt relata, nunc de sacris vestibus pauca subjicienda sunt. In habitu enim sacerdotali nihil esse quod vacet ratione apud veteres quoque constat, sicut beatus Hieronymus ad Fabiolam testis est: Apud nos ergo quanto sacerdotium Christi veteri sacerdotio dignius est, canto in habitu sacerdotali causas probamus haberi digniores. Illi enim sacras vestes secundum colorem, materiam, positionemque cujusque ad quatuor elementa mundi, ad duo hemisphaeria coeli partesque zodiaci referentes, hoc significare volebant quod omnia ejus subsunt arbitrio, cujus personam gerit eis indutus sacerdos. Licet nostri et beatus Hieronymus in illis quoque spiritualis intelligentiae vela pandere velint, quoniam ergo nec vetera caruerunt ratione, nos exemplaria supergressi coelestium, ipsa potius in vero sacerdotio coelestia contemplemur. Vestes sacras a veteri lege sumpsit Ecclesia. Humerale quod in lege ephod a nobis amictus dicitur, caput et colum atque humeros (unde et humerale vocatur) cooperit, et vittis duabus pectus stringit. In humerali igitur spes aeternorum intelligitur; de qua Apostolus: Et galeam salutis, inquit, assumite (Ephes. VI) . Caput amictu cooperimus, ut omnibus sensibus quorum plenitudo in capite est, pro spe aeternorum Deo serviamus. Collum per quod vox transit eo circumdamus, ut spe aeternorum ori nostro ponamus custodiam, et nil nisi quod laudem Dei sonet proferamus. Humeros quibus onera portantur eo velamus, ut jugum Domini patienter ferre doceamur. Vittis humeralis pectus stringimus, ut in pectore nostro cogitationes iniquas et inutiles reprimamus.
 
 ### CAP. XLVI. De alba.
 
 
-[0403D] {#pl.177.0403d}
+[403D] {#pl.177.403d}
 CAP. XLVI. De alba.
 Alba, quae in lege tunica linea vel talaris, et a Graecis poderis dicitur, munditiam vitae designat. Haec descendit usque ad talos, ut qui ea se induunt, usque in finem vitae suae munditiam carnis servare admoneantur. Alba et amictus non nisi de lino fiunt, quod multiplici labore in candorem vertitur, quia quae per haec duo signantur, magno labore acquiruntur et acquisita custodiuntur.
 
@@ -384,14 +383,14 @@ Per cingulum, quod in lege baltheus, a Graecis zona dicitur, continentia intelli
 ### CAP. XLVIII. De stola.
 
 
-[0404A] {#pl.177.0404a}
+[404A] {#pl.177.404a}
 CAP. XLVIII. De stola.
 Stola quae et orarium dicitur, collum circumdat, per quam Evangelii obedientia signatur. Evangelium quippe est suave jugum Domini; obedientia vero lorum. Sacerdos igitur quasi ad jugum Domini lore ligatur, dum collum ejus stola circumdatur. Haec primitus sinistro humero in ordine diaconatus scilicet suscipitur. In ordine vero presbyteratus non remota a sinistro etiam dextro humero applicatur, quia obedientia Evangelii primum in eis quae ad activam pertinent vitam suscipitur, quae significatur per humerum sinistrum, ac deinde per dilectionem in dextrum contemplative porrigitur. Et notandum quod apud antiquos non orarium dicebatur stola; sed alba, quam vitae munditiam signare diximus, stola vocabatur. Unde: Qui laverunt stolas suas in sanguine Agni (Apoc. XXII) . Et illud: Habemus stolam primam in lavacro, et annulum fidei signaculum. Utrobique enim nomine stolae vitae munditia significabatur, quae in baptismo per effusionem sanguinis Christi confertur.
 
 ### CAP. XLIX. De subcingulo.
 
 
-[0404B] {#pl.177.0404b}
+[404B] {#pl.177.404b}
 CAP. XLIX. De subcingulo.
 Per subcingulum quod perizoma vel cinctorium dicitur, eleemosynarium studium significatur. Hoc duplicatum suspenditur, quia primum animae suae misereri peccata evitando, deinde proximo necessaria impendendo cuilibet praecipitur.
 
@@ -402,14 +401,14 @@ Casula, quae et planeta dicitur, omnibus indumentis superponitur, per quam chari
 ### CAP. LI. De favone.
 
 
-[0404C] {#pl.177.0404c}
+[404C] {#pl.177.404c}
 CAP. LI. De favone.
 Ad extremum sacerdos favonem in sinistro brachio ponit, quem et manipulum et sudarium veteres appellaverunt, per quem olim sudor et narium sordes extergebantur. Per hoc poenitentia intelligitur qua quotidiani excessus extergendi sunt. In sinistro brachio portatur, quia in praesenti vita quae per sinistrum significatur, poenitentia necessaria est. His omnibus ornamentis sacerdos decoratur.
 
 ### CAP LII. De veste episcopali.
 
 
-[0404D] {#pl.177.0404d}
+[404D] {#pl.177.404d}
 CAP LII. De veste episcopali.
 Episcopus autem et his et aliis quibusdam exornatur, scilicet tunica, dalmatica, sandaliis, mitra, chirotecis, annulo, baculo. Et quoniam superius de duobus ultimis, scilicet annulo et baculo, dictum est in ordine episcoporum, de caeteris dicamus. Tunica quae strictas habet manicas, et non usque ad talos sicut alba, sed usque ad medium crus porrigitur; militem Christi vult esse liberum et ad bona opera expeditum.
 
@@ -420,14 +419,14 @@ Dalmatica a Dalmatia provincia dicitur, in qua primum est inventa. Hac pro colob
 ### CAP. LIV. De sandaliis.
 
 
-[0405A] {#pl.177.0405a}
+[405A] {#pl.177.405a}
 CAP. LIV. De sandaliis.
 Sandaliis utuntur episcopi, quae subtus integra aperturas habent superius, ut per hoc designetur quod praelatorum affectus, qui pedum nomine in Scripturis designantur, a terrenis removendi sunt et ad coelestia dirigendi.
 
 ### CAP. LV. De mitra.
 
 
-[0405B] {#pl.177.0405b}
+[405B] {#pl.177.405b}
 CAP. LV. De mitra.
 Mitra pontificalis est assumpta ex usu legis. Haec Graece tiara et mitra, Latine vero infula et pileum appellatur. Mitra quae caput tegit et velat, in quo est sensuum plenitudo, custodia est sensuum ab illecebris mundanorum. Duo ejus cornua duorum Testamentorum munimenta significant, quibus episcopi et se et alios contra mundi illecebras munire debent et hostes Christi ventilare.
 
@@ -435,7 +434,7 @@ Mitra pontificalis est assumpta ex usu legis. Haec Graece tiara et mitra, Latine
 CAP. LVI. De chirothecis.
 
 
-[0406A] {#pl.177.0406a}
+[406A] {#pl.177.406a}
 Chirothecarum usus ab apostolis traditus est. Per manus operationes, per chirotecas earum occultationes signantur. Sicut enim aliquando manus chirothecis velantur, aliquando extractis illis denudantur. Sic bona opera interdum propter arrogantiam declinandam celantur; interdum propter aedificationem proximis manifestantur. Chirothecae induuntur, cum hoc impletur: Cavete ne justitiam vestram faciatis coram hominibus, ut videamini ab eis (Matth. VI) . Rursus extrahuntur, cum hoc impletur: Luceat lux vestra coram hominibus, ut videant opera vestra bona et glorificent Patrem vestrum qui in coelis est (Matth. V) .
 
 ### CAP. LVII. De pallio archiepiscopi.
@@ -445,86 +444,86 @@ His omnibus insignibus fulget archiepiscopus; insuper et pallio, quo a caeteris 
 ### LIBER SECUNDUS. DE ECCLESIASTICIS OFFICIIS.
 
 
-[0406B] {#pl.177.0406b}
+[406B] {#pl.177.406b}
 LIBER SECUNDUS. DE ECCLESIASTICIS OFFICIIS.
 CAP. I. De Hora Prima. CAP. II. Qualiter et ad quid preces fiant. CAP. III. De Tertia, et Sexta et Nona. CAP. IV. Quando preces dicantur ad Horas, et quando taceantur. CAP. V. De officio vespertino. CAP. VI. Unde coepit Antiphonarum usus. CAP. VII. De Completorio. CAP. VIII. De officio nocturnali. CAP. IX. Quare hoc officium tres habet distinctiones. CAP. X. De laudibus matutinis. CAP. XI. De missa unde sumpsit exordium et unde augmentum. CAP. XII. Quod missa tribus linguis celebratur et quare. CAP. XIII. Quae ratio modulizandi in celebratione missae. CAP. XIV. De Introitu missae et processione ministrorum. CAP. XV. De cantico Gloria in excelsis Deo. CAP. XVI. De Oratione; quare Collecta dicatur. CAP. XVII. De Epistola et causa nominis hujus. CAP. XVIII. De Graduali sive Responsorio, et causa utriusque nominis. CAP. XIX. De Alleluia et Pneumatum significatione. CAP. XX. De missione diaconi ad legendum Evangelium. CAP. XXI. De Symbolo apostolorum, quando et quare cantandum sit. CAP. XXII. De Offerenda et significatione Versuum. CAP. XXIII. De oratione Secreta, et quare in fine ejus vox elevetur, et de patena, qualiter et a quibus feratur. CAP. XXIV. De Praefatione. CAP. XXV. Summa sententiae totius Canonis. CAP. XXVI. De significatione altaris exterioris. CAP. XXVII. De significatione altaris interioris. CAP. XXVIII. De propitiatorio mystico. CAP. XXIX. De actione prima in missa. CAP. XXX. De mystico rationali. CAP. XXXI. Quid petat Oratio primae actionis CAP. XXXII. De actione secunda. CAP. XXXIII. Quid petat Oratio secundae actionis. CAP. XXXIV. De actione tertia. CAP. XXXV. De Oratione pro defunctis. CAP. XXXVI. De mystico superhumerali. CAP. XXXVII. Quod signa crucis ultima a praemissis omnibus differunt in causa. CAP. XXXVIII. Quid significet elevatio sacramenti. CAP. XXXIX. De Oratione Dominica, quae est Oratio tertiae actionis. CAP. XL. Quare pax datur ante Communionem. CAP. XLI. De Communione.
 
 ### CAP. I. De Hora Prima.
 
 
-[0406D] {#pl.177.0406d}
+[406D] {#pl.177.406d}
 CAP. I. De Hora Prima.
 
 
-[0407A] {#pl.177.0407a}
+[407A] {#pl.177.407a}
 Exsecutis principalibus Ecclesiae sacramentis, de ecclesiasticis officiis addere propositi ratio deposcit, et primo de Horis Canonicis. Horae Canonicae dicuntur officia constitutis horis regulariter in Ecclesia celebranda.
 Hae siquidem Creatori nostro debitae laudes et pro certis et magnis ejus beneficiis quasi vectigales sunt gratiarum actiones. Inter Canonicas autem Horas ea quae dicitur Prima, primum teneat locum. Ab illa namque hora incipiendum videtur, qua paterfamilias operarios in vineam suam conduxit. Siquidem vinea Domini est Ecclesia, ministri sunt operarii. Hi vineam fodiunt, quando naturae nostrae humilitatem ad memoriam sibi et aliis reducunt, et humiliari faciunt et se et alios sub potenti manu Dei. Ipsi enim operarii de vinea sunt. Stercorant autem vineam, quando propter ampliorem fructificationem peccata ad memoriam reducunt. Hi ad imitationem David qui dicit: Septies in die laudem dixi tibi (Psal. CXVIII) . Septies in die ad confitendum Domino conveniunt, Hora scilicet Prima, Tertia, Sexta, Nona, ad Vesperas, ad Completorium, et nocte ad Matutinas, pro eo quod scriptum est: Media nocte surgebam ad confitendum tibi (Psal. CXVIII) . His adjunguntur Laudes Matutinae, quae tamen inter Horas diurnas computantur. Septies itaque in die conveniunt ad confitendum Domino, semel in nocte. Conveniunt autem praedictis horis ad laudandum Deum in psalmis et hymnis: et ut aures divinis lectionibus accommodent. In omnibus enim etiam divinis Horis Lectiones recitantur, quas nos in Horis divinis Capitella vocamus. Capitella ideo dicuntur, quia distinctionis officiorum post psalmodiam capita sunt, id est principia. Verbi gratia: In omni die Hora Tertia eadem manet psalmodia et hymnus idem. Post psalmodiam vero aliud sequitur in Dominicis diebus, aliud in ferialibus, aliud in festis martyrum, aliud in festis confessorum. Cujus varietatis capitellum principium tenet.
 
 
-[0407C] {#pl.177.0407c}
+[407C] {#pl.177.407c}
 Sed notandum quod in Prima et Completorio nulla post psalmodiam est pro diversitate dierum sive festorum varietas, ut per hoc insinuetur quod principium et finem operum nostrorum firmiter et inconcusse soli Deo attribuere debemus.
 
 
-[0407D] {#pl.177.0407d}
+[407D] {#pl.177.407d}
 Sed ad id unde coepimus revertamur. Mane congregatis ad pascua vitae Christi ovibus, opilio noster, timens lupum qui rapit et dispergit oves, ut habemus in Evangelio (Joan. X) , et non minus leonem qui circuit quaerens quem devoret (I Petr. V) , sic incipit: Deus, in adjutorium meum intende: Domine, ad adjuvandum me festina (Psal. XXXVII) . Et quoniam sine recta fide aliquid Deo placere impossibile est (Hebr. XI) , subjungit ipse pastor cum grege suo: Gloria Patri, et Filio, et Spiritui sancto. Quod est: Una et eadem credatur esse gloria Patris, et Filii et Spiritus sancti, et nunc et semper, id est omni tempore, in saecula saeculorum, id est post omnia tempora aeternaliter. Quod dicitur saecula saeculorum, circumlocutio aeternitatis est.
 
 
-[0408A] {#pl.177.0408a}
+[408A] {#pl.177.408a}
 Sicut enim saeculum annorum dicitur quod constat ex centum annis, ita saeculum saeculorum convenienter diceretur saeculum constans ex centum saeculis. Sed quoniam totum praesens saeculum non tanto tempore creditur duraturum, in eo quod dicitur per omnia saecula saeculorum, nihil aliud quam aeternitatis durabilitas interminabilis intelligitur. Sicut erat in principio. Unde: Clarifica me, Pater, claritate quam habui priusquam mundus fieret apud te (Joan. XVII) .
 Deinde sequitur psalmus quem cantavit David, quando Ziphaei voluerunt eum capere et tradere in manus Saul. Ziphaei interpretantur florentes; per quos diabolus et sui intelliguntur. Diabolus enim florem mundo promittit. Qui autem ejus sunt florem suum et delectationem suam in mundanis constituunt. Contra hujusmodi Ziphaeos precamur nobis adesse tuitionem divinam per omnes horas diei, ut neque diabolus suggerendo, neque membra ejus aperte persequendo, sive occulte, nobis praevaleant. Postea sequuntur duo octonarii psalmi: Beati immaculati (Psal. CXVIII) , cum uno Gloria tanquam psalmus unus; et duo alii cum uno Gloria tanquam unus. Psalmus enim praedictus scilicet Beati immaculati (ibid.) plenus est morum instructionibus. Oportet autem ut quos Deus liberaverit de vinculis et carcere inimicorum, moribus bonis et piis ei assistant. Isti quasi tres psalmi obsequium nostrum Domino praesentant per tres Horas, Primam scilicet, Secundam et Tertiam, ut in his tribus a Domino custodiamur. Singulis repetitionibus subjungitur Gloria Patri, ne propter psalmos, qui de Veteri Testamento sunt, officium nostrum ad Novum Testamentum non putetur pertinere. Et hoc semel dictum, ubique intelligatur. His addidit fidelium devotio: Quicunque vult salvus esse, ut articulorum fidei qui sunt necessarii ad salutem, nulla diei hora obliviscamur.
 
 
-[0408C] {#pl.177.0408c}
+[408C] {#pl.177.408c}
 Postea juxta Ecclesiae nostrae consuetudinem sequitur Lectio ex Isaia sumpta: Domine, miserere nostri, te enim (Isai. XXXIII) , etc., servata videlicet illa antiqui populi consuetudine, quae in libro Esdrae scripta est. Ait enim: Convenerunt filii Israel in jejunio et saccis, et humus super eos, et separatum est semen filiorum Israel ab omni filio alienigena; et steterunt et confitebantur peccata sua et iniquitates patrum suorum, et consurrexerunt ad standum; et legerunt in volumine legis Domini Dei sui (Nehem. IX) . Unde Beda super memoratum librum: Quorum exemplo reor in Ecclesia morem inolevisse pulcherrimum, ut per singulas divinae psalmodiae Horas, Lectio una de Veteri sive de Novo Testamento cunctis audientibus dicatur: et sic apostolicis sive propheticis confirmati verbis ad instantiam orationis genu flectant, Usus tamen multarum est Ecclesiarum ut ad Primam non legatur Lectio, sed usque ad Capitulum post Primam reservetur. Lectionem sequitur Responsorium, sicut in omnibus fere Horis, Christe, fili Dei vivi, etc.
 
 
-[0409A] {#pl.177.0409a}
+[409A] {#pl.177.409a}
 Deinde Versus Exsurge, Domine (Psal. XXXIII) , etc. In aliis tamen Ecclesiis sine Lectione et Responsorio psalmodiam sequitur Versus. Versus a reversione nomen accepit. Legitur enim in libro Numerorum quod, dum arca Domini, quae significabat Ecclesiam, poneretur in tabernaculis, dicebatur: Revertere, Domine, ad multitudinem filiorum Israel (Num. X) . Reversio Domini ad Israel non est aliud quam ut reverti faciat Israel toto corde ad se. Deus enim non habet a quo revertatur, cui totum praesens est. Juxta morem hunc statutum est a sanctis Patribus ut Versus diceretur in unoquoque officio, ut, si mentes nostrae cogitando illicita pro nimio opere psalmorum deviaverunt, Versu excitatae ad Deum revertantur.
 
 ### CAP. II. Qualiter et ad quid preces fiant.
 
 
-[0409B] {#pl.177.0409b}
+[409B] {#pl.177.409b}
 CAP. II. Qualiter et ad quid preces fiant.
 His rite peractis, inchoamus implorare Dei misericordiam, dicendo Kyrie eleison. Ter invocamus Patrem, ter Filium, ter Spiritum sanctum, ut nostri misereatur exaudiendo preces quae sequuntur. Unamquamque trium personarum ter invocamus, quia uniuscujusque trium misericordia trium misericordia est, sicut tribus est honor unus et una majestas. Preces ex persona eorum dicuntur qui quotidie cadunt, et nituntur resurgere per poenitentiam. Unde post Dominicam Orationem sequitur: Vivet anima mea et laudabit te (Psal. CXVIII) . Quasi sit: Mortua fuit anima pro erratibus meis; at deinceps vivet per conversionem. Et judicia tua adjuvabunt me (ibid.) . Quia dixisti: Nolo mortem peccatoris, sed magis ut convertatur et vivat (Ezech. XVIII) ; et melius judicas parcere poenitenti quam conterere peccantem. Hoc officium, sicut quodlibet aliud, praeter Nocturnum, Oratione concluditur: Domine Deus Pater, qui nos ad principium, etc. Et haec omnia in Dominicis et caeteris festivis diebus stando dicuntur, propter memoriam Dominicae resurrectionis, cum quo omnes sancti spe resurrexerunt. In aliis autem diebus genua in terram fixa tenemus, dum dicuntur preces quae dicuntur propter levia peccata, et dum dicitur poenitentialis psalmus: Miserere mei, Deus (Psal. L) , qui propter gravia peccata frequentatur. Ideo autem hoc officium et omne aliud praeter nocturnum Oratione concluditur, quia dum sumus in praesenti saeculo, maxime quando ad extrinseca negotia eximus, necesse est nobis ut orationibus sanctorum muniamur, sive quia mos est ut quando familiare colloquium habemus cum servis Dei, amorem religionis antequam separemur ab illis, in ultimo benedictionem petamus. In Nocturno autem non ita fit, quia ibi non est separatio, sed Matutinum conjunctim cum eo canitur. Post finem hujus officii additur in veneratione omnium sanctorum: Pretiosa est in conspectu Domini (Psal. CXV) , etc. Finitaque Oratione sequitur familiare obsequium pro nobismetipsis et pro familiaribus nostris. Unde quia nos plus caeteris peccasse reputamus ut auxilio Dei praeterita et praesentia peccata diluere, et in posterum vitare possimus, ideo dicimus: Deus in adjutorium meum (Psal. LXXIII) . Et finita Oratione Dominica additur: Respice, Domine, in servos tuos et in opera tua (Psal. LXXXIX) . Quod ideo fit quia nos sumus et servi Dei, et opera ipsius. Et dirige filios eorum (ibid.) , filios dicit cogitationes quae nascuntur ex mente.
 
 ### CAP. III. De Tertia, Sexta et Nona.
 
 
-[0410A] {#pl.177.0410a}
+[410A] {#pl.177.410a}
 CAP. III. De Tertia, Sexta et Nona.
 Hora Tertia in qua tuitionem divinam rogavimus, congregati hora prima, hora, inquam, tertia, iterum in ecclesia congregamur ad confitendum Domino, et per tres repetitiones psalmi supradicti nos famulatui Dei per tres sequentes Horas praesentamus et offerimus, per quartam et quintam et sextam. In sexta iterum congregamur ad psallendum Domino, et per tres repetitiones psalmi supradicti nos divinae tuitioni per tres sequentes horas commendamus, scilicet per septimam horam, octavam et nonam. Iterum hora nona convenimus, et tribus repetitionibus ejusdem psalmi, nos in Dei famulatu per tres sequentes horas statuimus, sive munimus nos ab insidiis inimici, scilicet per decimam horam, et undecimam et duodecimam. Unumquodque horum officium suam habet Lectionem; quae, sicut supra diximus, Capitellum appellatur. Quaeritur cur in diurnis Lectionibus benedictio non postuletur, sicut in Nocturnis. Quod ideo fit quia major eas recitat, cujus est dare benedictionem; in Nocturnis autem petitur, quoniam a minoribus leguntur. Sed non minor quaestio occurrit, cur scilicet diurnae Lectiones legantur a majoribus, cum Nocturnae legi soleant a minoribus. Quod ideo fit, quia in diurnis officiis non pro diversitate temporum sive festorum, variantur ea quae Lectionem praecedunt, sed semper eadem manent. In Lectione autem incipit pro varietate temporum et solemnitatum officium variari. Quam officiorum variationem, majores, quia certius noverunt quam minores, Lectionem legere consueverunt. In Nocturno autem officio, et Invitatorium, et Hymnus et psalmi ipsi hanc faciunt distinctionem. Iterum quaeritur cum in Lectionibus diurnis et quandoque in Nocturnis non pronuntiatur auctor sicut in his quae ad missam leguntur. Quod ideo fit, quia bubulci et subulci et omnes fere operarii ad missam conveniunt; ad caeteras autem horas clerici et domestici ecclesiae, qui ex verbis auctorum, propter frequentem consuetudinem audiendi satis auctores cognoscunt. Illi autem propter raritatem audiendi, qui sunt auctores Lectionum nesciunt nisi nomina eorum proponantur. Quaeritur etiam quare officia diurna accipiunt nomen a Prima, et Tertia, et Sexta, et Nona, et non ab aliis. Quod ideo fit, quia his horis convenimus ad Dei servitium, per quas Evangelium narrat operarios introductos in vineam, quae significat Ecclesiam.
 
 ### CAP. IV. Quando preces dicantur ad horas, et quando taceantur, et quare.
 
 
-[0410D] {#pl.177.0410d}
+[410D] {#pl.177.410d}
 CAP. IV. Quando preces dicantur ad horas, et quando taceantur, et quare.
 In omnibus officiis, excepto nocturno, nisi in festivitatibus, dicuntur Preces et Miserere mei, Deus. Preces propter levia et quotidiana peccata; Miserere mei, Deus (Psal. L) , propter gravia. Et notandum quod preces retinent modos orandi quos enumerat Paulus dicens: Obsecro primum fieri obsecrationes, orationes, postulationes, gratiarum actiones, pro omnibus hominibus, et pro iis qui in sublimitate sunt constituti, ut quietam et tranquillam vitam agamus in omni pietate et castitate (Tim. II; Psal. XL) . Obsecratio est cum solutionem malorum petimus, ut illud: Ego dixi: Domine, miserere mei (Psal. XL) , etc. Oratio est cum postulamus bona nobis a Deo dari ut illud: Ostende nobis, Domine, misericordiam tuam (Psal. LXXXIV) . Postulatio est cum precamur ut omnia quae sunt contraria bonis nostris, ut est subreptio daemonum, sive molestiae passionis, minuantur et superentur. Unde illud: Convertere, Domine, usquequo et deprecaberis (Psal. LXXXIX) . Gratiarum vero actio est ut illud: Confiteantur tibi, Domine, omnia opera tua (Psal. CXLIV) . Pro his qui in sublimitate sunt precamur, ut illud: Domine, salvum fac regem (Psal. XIX) ; et: Oremus pro pontifice nostro. Dum Preces dicuntur, sacerdos, quia peccator est, cum peccatoribus prostratus est. Sed quia vicem tenet Christi, stando dicit Orationem, ut resurrectionem recolat ejus cujus vicem tenet. In Dominicis et festivis diebus non fiunt hujusmodi Preces per Horas, ut ad memoriam reducamus, quia in futura resurrectione, ubi erit vera libertas et vera sanctorum cum angelis societas, nulla deprecatio pro miseriis erit necessaria. Salutatio praecedit et subsequitur Orationem, propter duplicem Domini ad discipulos salutationem dicentis: Pax vobis (Joan. XX) . Post Orationem autem sequitur Benedicamus Domino, et Deo gratias, quia sicut Dominus, postquam salutavit discipulos, iterum benedixit eis, et illi gratias referendo adoraverunt eum, ita presbyter qui vicarius ejus est, post iterum factam salutationem confratribus dicit: Benedicamus Domino, scilicet subaudiendo cujus membra sumus in quo benedicimur omnes. Et confratres gratias referunt dicentes: Deo gratias.
 
 ### CAP. V. De officio vespertino.
 
 
-[0411C] {#pl.177.0411c}
+[411C] {#pl.177.411c}
 CAP. V. De officio vespertino.
 In noctis initio, sole videlicet occidente, vespertinum Deo offerimus sacrificium, quando ad confitendum Domino convenimus. Dicit Isidorus in libro Etymologiarum: Vespertinum officium est in noctis initio vocatum a stella vespera, quae surgit oriente nocte. Et Augustinus in psalmo XXIX: Vespera fit quando sol occidit. Hinc possumus conjicere, quando festos et a servili opere feriatos dies observamus, quod eos observare debemus a vespera usque ad vesperam, id est ex quo sol occidit usque ad alium solis occasum. Quotidianus usus noster tenet ut quinque psalmos cantemus in officio vespertino. Quis enim nescit, quanquam per quatuor horas diei nos Deo commendavimus, sicut supradictum est, quanta impedimenta et quot tristitiae seu laetitiae inanes occupent mentem justi etiam per diem? Oculi enim adducunt ad eam illices formas. Per aures intrant verba detractionis aut luxus. Nares quoque non sunt alienae ab hoc pestifero internuntio. Per os quoque mens polluitur, quando criminosa seu etiam otiosa loquitur verba. Manus procul dubio et pedes id tangunt; unde anima fit deterior per cogitationem. Atque in istis quinque sensibus quotidiano tundimur assultu. Unde in noctis initio quando ad dormitionem accedimus, quae quasi quaedam imago mortis est, et cui multa assistunt pericula, pro delictis quinque sensuum veniam deprecando quinque psalmos cantamus.
 
 ### CAP. VI. Unde coepit Antiphonarum usus
 
 
-[0412A] {#pl.177.0412a}
+[412A] {#pl.177.412a}
 CAP. VI. Unde coepit Antiphonarum usus
 Hos quinque psalmos Antiphonarum solemus cantare. Usus antiphonarum in Ecclesiis ab Ignatio episcopo Antiochiae ut Tripartita narrat historia coepit actitari. Ita enim narrat. Dicendum est tamen unde coepit initium ut in Ecclesia Antiphonae decantentur. Ignatius, Antiochiae Syriae tertius post apostolum Petrum episcopus, qui etiam cum ipsis degebat apostolis, vidit angelorum visionem, quomodo per Antiphonas sanctae Trinitati dicebant Hymnos. Isque modum visionis Antiochenae tradidisse probatur Ecclesiae; et ex hoc ad cunctas transivit Ecclesias. Antiphona autem dicitur eo quod juxta ejus modulationem altera pars chori contra alteram sonet, dum duae chori partes psalmum alternatim decantant. Post haec sequitur Lectio a pastore prolata, deinde psalmus. Et quoniam in eo suavis et beneplacita est modulatio, ne cor sui oblitum per superbiam, quae ex dulci modulatione nasci solet evanueris, sequitur versus per quem mens ad se revocatur et excitatur, ut melius attendat sequentia, hymnum scilicet beatae Mariae, qui ad expellendas diurnas illecebras in initio noctis decantatur. Quem enim superbia in die rapit extra se, audiens: Dispersit superbos (Luc. I) , revertatur ad se. Si quem temporalium rerum appetitus delectat, Divites dimisit inanes (ibid.) , eum ad se retrahat. Si quem specialis afflictio conturbat, recogitet quia Dominus exaltat humiles (ibid.) . Si cui obrepit potentia hujus saeculi, supprimat eam Deposuit potentes (ibid.) . De Oratione, et quando preces faciendae sint, vel non, et quare, superius dictum est
 
 ### CAP. VII. De Completorio.
 
 
-[0412D] {#pl.177.0412d}
+[412D] {#pl.177.412d}
 CAP. VII. De Completorio.
 Completorium ideo dicitur, quia in eo complentur quae usque ad dormitionis quietem facienda sunt. Unde et apud monachos tenetur ex Regula beati Benedicti ut ab ejus officio claustra oris muniant, et et aliena faciant a communi colloquio usque dum iterum ad opera redeant. In eo officio quatuor psalmi recoluntur usque ad Versum. In quatuor psalmis, quatuor elementa nostri corporis Deo commendamus. Quod ostendunt ipsa psalmorum verba. In primo dicitur: In pace in idipsum dormiam et requiescam (Psal. IV) . Quod licet Propheta de dormitione mortis intellexerit, tamen institutor officii ad somni dormitionem haec retulit: quia somnus quaedam imago mortis est, sicut praediximus. In secundo dicitur: In manus tuas commendo spiritum meum (Luc. XXIII) . Quem versum Christus ante mortem protulit ultimum. Unde et nos de eodem psalmo nil amplius dicimus. In tertio psalmo dicitur: Qui habitat in adjutorio Altissimi (Psal. XC) , etc.; quae fere omnia oratione sunt plena, licet affirmative proferantur. Quarto, ut haec omnia nobis a Deo concedantur, monemur Deum benedicere et laudare. Similiter et Hymnus corpora nostra Deo commendat, quod patet ex ipsis Hymnorum verbis. In Hymno quotidiano sic habes: Procul recedant somnia Et noxia phantasmata, Hostemque nostrum comprime Ne polluantur corpora.
 
 
-[0413B] {#pl.177.0413b}
+[413B] {#pl.177.413b}
 In alio Hymno sic Fessa labore corpora Noctis quiete recrea.
 Et in alio sic. Precamur, sancte Domine, Defende nos in hac nocte, Sit nobis in te requies, Quietam noctem tribue, etc.
 Hoc etiam Versus aperte dilucidat, dicens:
@@ -533,39 +532,39 @@ Custodi nos, Domine, ut pupillam oculi; sub umbra alarum tuarum protege nos (Psa
 ### CAP. VIII. De officio nocturnali.
 
 
-[0413C] {#pl.177.0413c}
+[413C] {#pl.177.413c}
 CAP. VIII. De officio nocturnali.
 In nocturnali officio dicimus primo: Domine, labia mea aperies (Psal. L) , etc. Quod ideo fit quia in Completorio nos Deo commendamus, et conclusimus ora. singuli quodammodo in singulis sepulcris quievimus, Deo soli astantes cui non sunt verba necessaria, quia cogitationes omnes novit. At nunc quia iterum convenimus ad confitendum Domino, precamur eum ut sua directione labia nostra aperiat. Deinde per Invitatorium omnes circumquaque ad confitendum Domino vocantur. Juxta quod ipsius Invitatorii Versus secundus sonat: Praeoccupemus faciem ejus in confessione et in psalmis jubilemus ei (Psal. XCIV) . Invitatorium sequitur Hymnus, quo corda adhuc torpentia ad laudes Dei excitantur. Sed quaeritur cur in hoc officio et in quibusdam aliis, scilicet Prima, Tertia, Sexta, Nona, Hymnus praeponitur ponitur psalmodiae, in Vesperis autem et Completorio et Laudibus Matutinis sequitur psalmodiam. Ad quod dicendum videtur quod in Matutinis sicut dictum est, Hymnus statim in principio ponitur ut excitet sua modulatione corda torpentia. In Prima autem et caeteris Horis diurnis, ut ad divini amoris dulcedinem retrahat corda curis quotidianis occupata. In Vesperis autem ideo post psalmos ponitur Hymnus, ut corda excitet ad canticum Simeonis quod de Evangelio sumptum, statim sequitur post Hymnum, praeposito tamen eidem versiculo. Eadem causa potest non inconvenienter assignari et in Vesperis et in Laudibus Matutinis. In Vesperis autem modulatione Hymni excitamur ad intelligendum Canticum Mariae virginis: Magnificat anima mea Dominum (Luc. I) . In Matutinis Laudibus ad Canticum Zachariae praeparamur: Benedictus Dominus Deus Israel (ibid.) .
 
 ### CAP. IX. Quare hoc officium tres habeat distinctiones.
 
 
-[0414B] {#pl.177.0414b}
+[414B] {#pl.177.414b}
 CAP. IX. Quare hoc officium tres habeat distinctiones.
 Psalmi et Lectiones et Responsoria diebus festis sub tribus distinctionibus cantantur. Quartam faciunt laudes Matutinae; Tres priores Nocturni, sive vigiliae, more Romano nuncupantur. Siquidem nox in quatuor vigilias antiquo more dividitur. Quarum prima conticinium dicitur, secunda intempestum, tertia gallicinium, quarta antelucanum. Unaquaeque autem tribus horis contenta est. Unde et trium nocturnorum singulum tres habet psalmos quibus nos totidem horis noctis Dei servitio praesentamus. Juxta numerum psalmorum Lectiones recitantur, quia in singulis Horis praesertim noctis contra spirituales nequitias muniendi sumus. In festis minoribus retento numero psalmorum propter idem, minuitur numerus lectionum ad tollendum fastidium, quod in eis rebus praecipue vitandum est in quibus solum acceptatur desiderium. In diebus profestis, quando videlicet nulla sanctorum occurrit festivitas, psalmi combinantur, et quasi sex psalmi per Gloria Patri distinguuntur, ut et psalterii lectio in singulis perficiatur hebdomadibus et numeri mysterium conservetur. Sex enim psalmi, imo sex psalmorum combinationes, ad sex aetates mundi, sive ad sex vitae nostrae dies referuntur, quibus anima et corpore propter Sabbatum VII aetate et VII die designatum, in Dei servitio laborandum est. Quidam aliud assignant mysterium ubi sub tribus distinctionibus nocturnum celebratur officium. Nox enim ad quam pertinet hujusmodi officium, huic saeculo tenebris ignorantiae pleno comparatur. Secundum autem hoc est spatium, quod cum mundo incoepit, et usque ad communem resurrectionem durabit, tria complectitur tempora, videlicet tempus ante legem, tempus sub lege, tempus gratiae. Haec tria tempora triplici Nocturno exprimuntur. Qui enim ante legem, et qui sub lege fuerunt, nondum vera redemptione inventa, diversa Deo sacrificia pro expiatione peccatorum offerebant sicut Levitici liber ostendit. Haec diversa sacrificia Deo oblata exprimimus, dummodo psalmos, modo Lectiones, modo Responsoria cantamus. Quorum psalmus quilibet a pluribus cantatur, lectio ab uno tantum, Responsorium modo ab uno, modo a pluribus. Quia et sacrificia quaedam populi multitudo offerebat, quaedam vero solus sacerdos, quaedam sacerdos cum populo. Tertium Nocturnum exprimit tempus primitivae Ecclesiae, in quo et Judaei et gentiles in Christum credentes, quia veram hostiam nesciebant, diversa adhuc sacrificia offerebant, vel offerenda mente judicabant. In quorum persona sicut et priorum dicit Psalmista: Quandiu ponam concilia in anima mea? (Psal. XII.) Siquidem diversa concilia quaerebant, quia unicum non invenerant. Postea vero Ecclesia per vicos et plateas civitatis quaerens quem diligit anima ejus, invenit unicum consilium, unicam vitae viam, Christum (Cant. III) . Quod nos post tertium Nocturnum exprimimus exclamando Te Deum laudamus, etc. Hoc officium secundum usum monachorum. Oratione sicut caetera terminatur. In quo primariam servare videntur institutionem. Nostra autem consuetudo humanae infirmitati parcens et labori, officio praedicto laudes Matutinas continuat, et Oratione una duo claudit officia.
 
 ### CAP. X. De laudibus Matutinis.
 
 
-[0415B] {#pl.177.0415b}
+[415B] {#pl.177.415b}
 CAP. X. De laudibus Matutinis.
 Laudes Matutinae noctis partem sibi vindicant ultimam, quartam videlicet vigiliam, quae usque ad solis ortum protenditur. In hoc officio quasi reperta salutis via unica, Domino laudes multipliciter decantamus. Nec jam tres tantum psalmos, sicut in tribus praedictis nocturnis, et in diurnis officiis, nos tribus quae restabant horis Dei servitio praesentamus et offerimus, sed coram ipso corda nostra effundentes, Redemptori nostro undique laudes colligimus. Primo ei decantamus psalmum Dominus regnavit (Psal. XCII) . In quo Christus miranda brevitate multipliciter laudatur. Primo loco a pulchritudine, secundo a fortitudine, tertio ab operibus, quarto a ptante [ f., potestate]; quinto a laudibus universitatis, sexto a veritate dictorum, septimo a sanctitate propriae domus. Quae omnia diligens lector in eodem psalmo notare poterit, et in expositionibus sanctorum invenire. Sequitur psalmus Jubilate Domino, omnis terra (Psal. XCIX) . Qui non jam angulum terrae invitat ad laudem, sed sicut ubique seminata est benedictio, ita undique exigit jubilationem. Unde et titulus ejus habet: Psalmus in confessione. Tertius psalmus est Deus, Deus meus (Psal., LXII) ad laudem resurrectionis pertinens. Ubi dicitur, ad te de luce vigilo, ipso scilicet diluculo quando Christus surrexit. Tunc enim enixius orandum est, quando Christus resurgens spem resurgendi mortalibus dedit. In fine dicitur: Obstructum est os loquentium iniqua (ibid.) . Quod maxime in resurrectione factum est, quia tunc omnis ambiguitas calcata est. Sed quia resurrectio Christi credere eam nolentibus inutilis est, consequenter adjungitur psalmus Deus misereatur nostri (Psal. LXVI) ; in quo oramus ut collata nobis beneficia per Christum cognoscamus. Nec minus idem psalmus ad laudem invitat ibi. Confiteamur tibi populi, Deus, et repetit, Confiteantur tibi populi omnes (ibid.) . Continuantur autem hic psalmi duo et postea tres, videlicet Laudate Dominum de coelis (Psal. CXLVIII) , et duo sequentes, non interponendo, Gloria Patri, ut juxta sensuum nostrorum numerum quasi quinque psalmi computentur in hoc officio, ut qui eos Domino decantaverunt, seipsos in omnibus sensibus suis Deo offerre significentur. Quod hymnus Zachariae, Benedictus Dominus Deus Israel (Luc. I) , etc., ad hoc officium in quo de redemptione nostra exsultatur spiritualiter pertineat, ipsius hymni continentia declarat. In diebus profestis loco psalmi in hoc officio primi cantatur poenitentialis psalmus Miserere mei, Deus (Psal. L) , quia dies illi dies poenitentiae sunt, festivitates sanctorum, dies laetitiae. Loco cantici trium puerorum ponitur aliud canticum juxta varietatem dierum. Illud enim instinctu laetitiae omnia elementa et universas creaturas vocat ad laudem; hoc beneficia Dei miserentis reducit ad memoriam ut poenitentes non desperent.
 
 ### CAP. XI. De missa unde initium sumpsit et unde augmentum.
 
 
-[0416B] {#pl.177.0416b}
+[416B] {#pl.177.416b}
 CAP. XI. De missa unde initium sumpsit et unde augmentum.
 Sed jam decursis officiis quae sanctorum Patrum institutio docuit ad illud veniamus, quod ipse Dominus Jesus sacerdos secundum ordinem Melchisedech instituit et suis praecepit haec in sui celebrare memoriam. Primo igitur dicendum videtur unde missa initium sumpserit, et unde augmentum. Dominus et Salvator noster Jesus missam celebrari instituit, quando panem et vinum in corpus et sanguinem sunm commutans suis praecepit haec in sui facere commemorationem. Apostoli missam auxerunt, dum super panem et vinum verba quae Dominus dixerat, et Orationem Dominicam dixerunt. Deinde successores eorum Epistolas et Evangelia legi statuerunt. Alii cantum addiderunt, et alii alia. Porro Coelestinus papa psalmos ad Introitum missae cantari instituit: de quibus Gregorius papa postea Antiphonas ad Introitum modulandas composuit. Unde adhuc aliquis versus illius psalmi ad Introitum cantatur, qui olim totus ad Introitum cantabatur. Gloria Patri Nicaena synodus composuit, sed Damasus papa ad missam cantari instituit. Kyrie eleison Sylvester papa de Graeco sumpsit; quod Gregorius papa statuit ad missam cantari. Gloria in excelsis Deo, angelorum chorus primum cecinit, sed Hilarius Pictaviensis, ab illo loco Laudamus te, usque in finem composuit. Telephorus autem papa ad missam cantari instituit; Symmachus vero papa in festis tantum diebus cantari censuit. Dominus vobiscum de Veteri Testamento, scilicet de libro Ruth est sumptum: Pax vobis, De evangelio; et cum spiritu tuo, de Epistolis Pauli; Amen, de Apocalypsi. Haec Anacletus papa dici statuit. Epistolam et Evangelium Alexander papa ad missam legi decrevit. Hieronymus presbyter Lectionarium ut hodie habet Ecclesia collegit, sed Damasus papa ut nunc moris est legi instituit. Qui etiam in festivis diebus Pneuma quod Jubilum dicitur, cantare statuit. Sed abbas Notherus de Sancto Gallo Sequentias pro Pneumis composuisse legitur; quas Nicolaus papa ad missam cantari concessit. Anastasius papa decrevit ut dum Evangelium legitur nullus sedeat. Credo in unum Deum Constantinopolitana synodus invenitur composuisse; sed Damasus papa ad missam cantari instituit. Offertorium Gregorius composuit, et ad missam cantari instituit. Apostoli et eorum primi successores in quotidianis vestibus et ligneis calicibus missas celebraverunt, sed Clemens tradente Petro apostolo usum sacrarum vestium ex lege sumpsit, et Stephanus papa in sacris vestibus missam celebrari instituit. Zepherinus papa vitreis; Urbanus autem papa aureis vel argenteis calicibus et patenis offerri statuit. Sylvester papa corporale lineum addidit, eo quod Joseph corpus Dominicum involvit in sindone munda. Orate pro me Leo papa statuit dici; qui etiam praefationes composuit. Dionysius tamen Areopagita primus Praefationem composuisse putatur; sed Gelasius papa ad missam cantari instituit. Sursum corda de Jeremia; Gratias agamus Domino Deo nostro, de Apostolo est sumptum. Sanctus, sanctus, sanctus, Sixtus papa dimidium de Evangelio, dimidium de Isaia composuit, et ad missam cantari statuit. Canonem Gelasius papa composuit; sed Gregorius papa Capitulum interposuit, quod sic incipit Diesque nostros. Leo papa sanctum sacrificium et immaculatam hostiam apposuit. Pater noster Dominus quidem docuit, sed Matthaeus composuit; Gregorius vero papa ad missam cantari censuit. Ipse et praecedens Capitulum Oremus: Praeceptis, et sequens Libera nos, quaesumus, Domine, addidit. Benedictionem episcopalem Martialis episcopus apostolorum discipulus ex magisterio apostolorum tradidit; quam probabile studium Deo servientium auxit; isque mos ex eo usquequaque invaluit. Ambrosius dicere coepit, Pax Domini sit semper vobiscum. Innocentius papa dici et pacem dari constituit. Agnus Dei Sergius papa composuit, et ad missam cantari instituit. Julius papa intinctionem corporis Domini in sanguinem prohibuit, et Gelasius papa illum excommunicavit qui corpus Domini acceperit, et sanguinem non sumpserit, id est sumere contempserit. Sic enim verba decreti intelligenda sunt: alioquin anathema essent qui in die Parasceves communicant, quia tunc corpus Christi sumitur sine sanguine Christi in specie vini. Consecratur quidem vinum per tactum corporis Christi, sed in sanguinem non mutatur, cum verba ad hoc instituta non dicantur. Communionem Gregorius papa composuit, et ad missam cantari statuit. Benedicamus Domino de Psalterio sumptum est; Deo gratias de Apostolo: sed haec dici Leo papa constituit. Ex his omnibus Gregorius papa missam ordinasse dicitur ut hodie in Ecclesia cantatur.
 
 ### CAP. XII. Quod missa tribus linguis celebratur et quare.
 
 
-[0417D] {#pl.177.0417d}
+[417D] {#pl.177.417d}
 CAP. XII. Quod missa tribus linguis celebratur et quare.
 
 
-[0418A] {#pl.177.0418a}
+[418A] {#pl.177.418a}
 Notandum quod tribus linguis, Hebraica, Graeca et Latina missa celebratur, quia his titulus passionis Domini nostri Jesu Christi, cujus repraesentatio missa est, scriptus fuisse legitur. Hebraicum quippe est Alleluia, Hosanna, et Amen. Graecum vero Kyrie eleison; Latinum reliquum officium.
 
 ### CAP. XIII. Quae ratio cantandi in celebratione missae.
@@ -575,113 +574,113 @@ Jam nunc ad thesaurum summi sacramenti, scilicet ad missae sacrarium, accedendum
 ### CAP. XIV. De introitu et processione ministrorum.
 
 
-[0419C] {#pl.177.0419c}
+[419C] {#pl.177.419c}
 CAP. XIV. De introitu et processione ministrorum.
 Sacerdote ad altare ingressuro debet tota praesens Ecclesia dilatare animam suam, et amplioris fidei sinu memoriam incarnationis tenere, et sanctorum qui eum ab initio mundi exspectaverunt, et ejus adventum suspiriis, laudibus atque precibus expetierunt memor esse, et eorum contemplatione in voces erumpere praecinendo Antiphonam quae dicitur Ad introitum. Nam sicut Introitus sacerdotis, ingressum Filii Dei in mundum hunc, sic Antiphona quae dicitur Ad introitum, voces et exspectationem praefert patriarcharum et prophetarum. In Processione quae significatae rei aptissime congruit, praecedunt flammantes cerei, in signum et memoriam quod per adventum Christi sedentibus in regione umbrae mortis lux orta est eis (Isai. II) . Praeveniunt sacerdotem ministri duo, non pariter neque a latere incessum coaequantes, sed ante subdiaconus. Significant hi duo Vetus et Novum Testamentum, sive utriusque praedicatores, quorum lex prior est tempore, dignitate vero posterior. Evangelium autem tempore posterius, prius est dignitate. Isti sunt duo pedes angeli qui descendit de coelo amictus nube, et posuit pedem suum dextrum super mare, sinistrum autem super terram (Apoc. X) . Legalis autem moralitas tranquillius audita est. Evangelicam vero dignitatem, ut est: Ego et Pater unum sumus (Joan. X) ; et: Antequam Abraham fieret ego sum (Joan. VIII) ; et: Diligite inimicos vestros (Luc. VI) . Velut mirabiles elationes maris, fluxa et falsa corda timuerunt. Subdiaconus praefert Evangelii textum clausum, quia lex testimonia Christi continet, sed sub umbra figurarum, quia antequam Agnus aperuisset sigilla septem, clausum erat in libro legis passionis ejus sacramentum. Thuribulum haec omnia praecedit, sed adhuc vacuum, et significat corda ad audiendum verbum Domini parata, et carbones verbi Domini ad incendendum thymiama orationum et laudum desiderantia. In quibusdam tamen Ecclesiis sacerdos ad altare accedens, statim thurificat. Nam praedictus angelus, sicut in Apocalypsi legimus, stetit juxta aram templi, tenens thuribulum aureum (Apoc. VIII) in manu sua, dum in conspectu Ecclesiae se ostendit Filius Dei habens corpus ab omni labe purissimum; quod implevit de igne, quia corporaliter in ipso septiformis Spiritus sancti gratia requievit. Interim chorus cantat Kyrie eleison; quod significavit universalis Ecclesiae preces, quae sunt incensa vera, de quibus ibidem dicitur: Data sunt ei incensa multa, ut daret de orationibus sanctorum omnium super altare aureum, quod est ante thronum (ibid.) . Acolythi usque ad Kyrie eleison luminaria tenent: quia doctores, illuminatores Ecclesiae, verbo et exemplo lumen fidelibus praebere debent, quoadusque ipsi Deum moribus imitari incipiant, et Christum veram lucem omnem animam illuminare cognoscant.
 
 ### CAP. XV. De hymno Angelico
 
 
-[0420B] {#pl.177.0420b}
+[420B] {#pl.177.420b}
 CAP. XV. De hymno Angelico
 
 
-[0420C] {#pl.177.0420c}
+[420C] {#pl.177.420c}
 Sequitur Gloria in excelsis Deo (Luc. II) , sacerdote incipiente, et choro prosequente. Hic enim hymnus et angelorum est et hominum. Primo angelorum congratulantium quod nato Domino accensa jam esset lucerna clarissima, per quam perditam drachmam inventura esset Dei sapientia. Inde est quod jam praeoccupantes angeli dicunt: Et in terra pax hominibus bonae voluntatis (ibid.) , eo quod pacem, quam nemo hominum, qui sunt in coelo, vel qui super terram, vel qui subtus terram, facere poterat inter Deum et homines, hic factor omnium Deus propter homines homo factus jam facturus esset soluto pariete inimicitiarum. Deinde sacerdos salutatione praemissa dicit Oremus, ubi oraturus, alios hortatur ut secum orent. Tunc ejus pro nobis maxime suscipitur oratio, si nostra ei jungatur devotio. Alioqui apud terrenum etiam judicem si quis pro, suo reatu intercederet; tu vero in praesentia ejusdem judicis nugis et risui intenderes; nonne iram ejus incenderes amplius, et intercessoris tui preces ne tibi prodessent efficeres? Oportet ergo ut et in missa et in caeteris officiis, cor nostrum jungamus cum voce sacerdotis. Quod autem oraturus alios ad idem admonet a Christo habet; qui et ipse oravit, et discipulos orare monuit: Vigilate, inquit, et orate (Matth. XIII) . Respondet chorus, Et cum spiritu tuo, ut ei etiam spiritu orare donetur. Si quidem ore tantum orat qui verba tantum pronuntiat. Ore et spiritu orat qui intelligit orando quae dicit. Ore et spiritu et mente orat qui, per verba quae ore dicit et spiritu discernit, etiam aliquid morale vel allegoricum seu anagogicum intelligit. Unde Apostolus: Psallam spiritu, psallam et mente (I Cor. XIV) .
 
 ### CAP. XVI. De Collecta et causa nominis hujus.
 
 
-[0421A] {#pl.177.0421a}
+[421A] {#pl.177.421a}
 CAP. XVI. De Collecta et causa nominis hujus.
 Sequitur Oratio, quam Collectam vocant, eo quod sacerdos qui legatione fungitur ad Deum, colligat atque offerat petitiones omnium. In Romana Ecclesia una tantum dicitur Collecta, nisi alicujus sanctorum interveniat solemnitas cujus memoria fiat. Alii pro diversis usibus Ecclesiarum in celebrationibus publicis missarum multiplicant Orationes, et pro voluntate propria in privatis. In his omnibus sacerdos veri et summi sacerdotis personam gerit, qui, sicut ait Apostolus, in diebus carnis suae preces supplicationesque ad eum qui salvum illum facere poterat a morte, cum clamore valido et lacrymis offerens exauditus est pro sua reverentia (Heb. V) . In fine Orationis subjungitur, Per Dominum nostrum, quia praeclara Dei beneficia per ipsum ad nos decurrunt. Per ipsum petimus et impetramus, sicut per mediantem crystalli lapidem coelestem in subjectam escam a longinquo sole mutuamus ignem. Hucusque tractatum est missae principium quod dicitur Introitus, commemorans nobis introitum Salvatoris in hunc mundum, scilicet a nativitate ejus usque ad praedicationem Joannis, quando baptizatus est ipse et orans quadraginta dierum jejunium consecravit.
 
 ### CAP. XVII. De Epistola et causa hujus nominis.
 
 
-[0421B] {#pl.177.0421b}
+[421B] {#pl.177.421b}
 CAP. XVII. De Epistola et causa hujus nominis.
 
 
-[0421C] {#pl.177.0421c}
+[421C] {#pl.177.421c}
 Epistola, personam legis gerens et prophetarum, praecursoris debitum ait officium ante Evangelium. Quae quamvis persaepe de apostolicis sumatur litteris, tamen in eo gradu est ac si semper de lege sit et prophetis. Semper enim moralitatem vitamque activam magis quam contemplativam, quae in Evangelio radiat, apostolica quoque lectio instruit et dispensat. Epistola Graece, supramissio vel supererogatio dicitur Latine. Supramissio eo quod supra narrationis ejus seriem et scribentis et ejus cui scribitur nomen praemittitur, Supererogationis autem nomen bene congruit litteris apostolicis, quia videlicet Evangelio Christi supererogatae sunt. Quod et supramissionem non inconvenienter intelligi potest. Qui enim supererogat, super debitum mittit aliquid. Ordo siquidem apostolicus, stabularius ille est, cui noster Samaritanus, id est custos Dominus Jesus Christus, hominem illum quem a latronibus despoliatum invenerat commisit, conferens duos denarios, id est legem et Evangelium, dicensque ei: Curam illius habe, et quodcunque supererogaveris, ego, cum rediero, reddam tibi (Luc. X) . Igitur Epistola tantum differt ab Evangelio, quantum servus a domino, praeco a judice, legatus ab eo qui misit illum. Quapropter cum legitur Epistola, non injuria sedemus. Cum autem Evangelium audimus, dimissis reverenter aspectibus sicut Domino nostro assistimus. In eo quod praecedit Evangelium Epistola, Joannis imitatur officium, qui praevicatores legis corripiens et mores eorum evangelicae fidei suscipiendae praeparans, implebat quod de illo praedixerat angelus: ipse praeibit Dominum in spiritu et virtute Eliae (Luc. I) . Et in Malachia: Ecce mitto angelum meum ante faciem tuam, qui praeparabit viam tuam ante te (Malach. III) .
 
 ### CAP. XVIII. De Graduali sive Responsorio, et causa utriusque nominis.
 
 
-[0422A] {#pl.177.0422a}
+[422A] {#pl.177.422a}
 CAP. XVIII. De Graduali sive Responsorio, et causa utriusque nominis.
 Sequens Responsorium, quod et Graduale dicitur, monstrat auditores praedicationi praemissae praebuisse assensum; quod quoniam alternatim cantatur, unde et nominatur Responsorium, gravemque et asperum habet cantum, adeo ut illud excellentibus efferre vocibus nec usus nec decus sit; vitam significat activam, in qua Ecclesia se mutuo cohortatur ad laudem Dei et bona opera. Unde diebus Pentecostes de officio tollitur, quia videlicet dies illi futurum in regno Dei felicem Ecclesiae significant statum. Graduale autem dicitur quia in gradibus ante altare cantari solebat, vel quia per ipsum praedicationi praemissae in Epistola dando consensum et alternatim cohortando nos quasi de virtute in virtutem gradatim ad alteriora velle conscendere significamus. Versus autem inde dicitur, quia in eo multorum modulatio quodammodo ad unum rever itur.
 
 ### CAP. XIX. De Alleluia et Pneumatum significatione.
 
 
-[0422B] {#pl.177.0422b}
+[422B] {#pl.177.422b}
 CAP. XIX. De Alleluia et Pneumatum significatione.
 Alleluia sequens aeternam gloriam vel vitam contemplativam significat, quam activa promeretur, sed in hac vita non assequitur. Illa enim gloria quid est nisi aeternum angelorum beatorumque spirituum convivium, quod est semper laudare Deum. Ad hoc vitae praesentis inopia nullatenus valet contingere. Scire autem ubi sit et praegustare illud gaudio spei, sitire et esurire quod gustaveris; haec est illa quae dicitur sanctorum in hac vita perfectio. Quapropter ininterpretatum hoc Hebraicum verbum remansit, ut peregrinum ab hac vita gaudium, peregrinum signaret magis quam exprimeret vocabulum. Quoniam ergo futurae beatitudinis quasi proprium est vocabulum, utpote de coeli stillicidiis in ora apostolorum delapsum, jure eo tempore magis frequentatur quo resurgens Dominus ejusdem beatitudinis spem nobis propinavit, et promissum apostolis Spiritum sanctum misit. Notandum autem quod Pneumata quae in Alleluia et caeteris cantibus in paucitate verborum fiunt jubilum significant, qui fit, cum mens aliquando sic in Deum afficitur et dulcedine quadam ineffabili liquescit, ut quod sentit plene effari non possit. Affectus enim hoc habet proprium, ut quanto intus ferventior fuerit, tanto minus extra explicari possit. Beatus populus qui scit jubilationem (Psal. LXXXVIII) , id est qui saepe experitur et praegustat hanc dulcedinem, et sic interius movetur, ut quod praesentit nec dicere sufficiat, nec possit tacere. Tractus a trahendo dicitur, quia tractim cantatur. Exprimit enim laborem epulantium, et incolantium diuturnitatem quasi deplorat. Sequentia dicitur quia per cantus amoenitatem ad sequentia praeparat.
 
 ### CAP. XX. De missione diaconi ad legendum Evangelium.
 
 
-[0422D] {#pl.177.0422d}
+[422D] {#pl.177.422d}
 CAP. XX. De missione diaconi ad legendum Evangelium.
 
 
-[0423A] {#pl.177.0423a}
+[423A] {#pl.177.423a}
 Hactenus seorsum sedebat sacerdos et sedenti famulabantur altaris ministri, oblationem panis et vini praeparando, scabellum pedibus si opus erat supponendo; et in aliis omnibus quae necessaria videbantur ministrando; in memoriam Domini Jesu, cui victo tentatore in deserto ministrabant angeli, sicut scriptum est: Reliquit eum tentator, et accesserunt angeli et ministrabant ei (Matth IV) . Surgit tandem ad altare accedens, ut nobis in mentem veniat quod Dominus Jesus praeparata per Joannem via ad homines de deserto rediens venit, et discipulos ad praedicandum misit. Mittit namque sacerdos diaconum ad legendum Evangelium, petitam dando benedictionem; quod subdiacono prius lecturo non fecerat. Legem enim et prophetas invisibilis invisibiliter misit. Apostolos autem et evangelistas quorum diaconus personam gerit, visibilis factus, et osculo oris sui dilectam suam osculans, scilicet Ecclesiam, visibiliter docuit et misit. Diaconus in sinistra fert Evangelii textum sustentante dextera, quia in hac vita quae per sinistrum datur intelligi, oportet Evangelium praedicari. Cujus tamen praedicatio caderet et deficeret, nisi spes aeternae vitae, quam dextera significat, eam sustentaret. Ascendit diaconus lectricium, ut sublimitatem doctrinae evangelicae significet, secundum illud Isaiae: Super montem excelsum ascende, tu qui evangelizas Sion (Isa. XL) . Incensum, quod est bonae opinionis signum, locum aspergit in quo legendum est Evangelium, quia qui hic bonum nuntium portant, confidenter dicunt: Christi bonus odor sumus in omni loco (II Cor. II) . Subdiaconus pulvinum quem ante pectus suum deferebat Evangelii libro supponit; quod signat Evangelii verba corde humili et suavi suscipienda. Lecturus Evangelium diaconus se vertit ad aquilonem, per quem populus gentium designatur. Unde, Deus ab austro veniet (Habac. III) . Quibus idem Evangelium primo praedicatum est et in fine saeculi praedicabitur. Quod etiam in officio missae commemoratur, dum sacerdos primo ad austrum stat, deinde ad aquilonem, tertio iterum ad austrum. Diaconus igitur astantes ad audiendum erigit dicens, Dominus vobiscum. In quo attentionem captat et benevolentiam. Unde illi tanquam attenti et benevoli respondent, Et cum spiritu tuo. Dociles reddit dicendo: Sequentia sancti Evangelii, vel initium sancti Evangelii. Quod enim agit rhetorum doctrina in captationibus, perficit summae natura scientiae in theologicis sermonibus. Respondent, Gloria tibi, Domine, glorificantes Deum quod nobis missum est salutis verbum, juxta illud: Et glorificaverunt Deum dicentes: Ergo et gentibus Deus poenitentiam ad vitam dedit (Act. XI) . Signant etiam se in fronte ubi sedes est verecundiae, ut se de verbis crucifixi non erubescere significent, vel ne occulta diaboli suggestio corda eorum ab auditu Evangelii avertat. Signum enim crucis diabolo valde formidolosum est. Discooperta habent capita ut se audire paratos ipso habitu corporis insinuent.
 
 ### CAP. XXI. De Symbolo apostolorum quando et quare cantandum sit.
 
 
-[0424A] {#pl.177.0424a}
+[424A] {#pl.177.424a}
 CAP. XXI. De Symbolo apostolorum quando et quare cantandum sit.
 Sicut post praedicationem Domini majora quam ante charismatum dona, gratia largiente effusa sunt, sic post Evangelii lectionem majora sacramenta ordinata. Tunc si sit dies Dominica vel paschalis sive Pentecostes solemnitas, cantatur fidei Symbolum, quod est Credo in unum Deum, etc. Maxime enim Resurrectionis vel Pentecostes sacramentum respicit hoc fidei tripudium, quando nova proles Ecclesiae vitalis fontis ingressura lavacrum, vel de novo ingressa, reddit ejus quam catechizata didicit, Christianae fidei Symbolum. Cantatur et in festis Apostolorum, quia ab ipsis est compositum; necnon et in festivitate qualibet beatae Mariae virginis, quia et ipsa ibi commemoratur ubi dicitur, Natus ex Maria virgine, et apostoli eam in opere habuerunt adjutricem; multa enim per eam didicerunt; ipsa enim attentius, ut mater, conservaverat omnia verba, conferens ea in corde suo (Luc. II) . Interim subdiaconus circumfert Evangelium omnibus religioso osculo salutandum, quia Evangelium Judaeis et gentibus propter diversitatem observantiarum dissidentibus pacem attulit temporalem et nuntiavit aeternam, utriusque scilicet populi cum Deo et angelis ejus. Deinde liber ad altare refertur et in loco suo reponitur, ut ad imitationem apostolorum ministri quidquid actum est non sibi, sed Domino ascribendum esse insinuent.
 
 ### CAP. XXII. De Offerenda et significatione Versuum ejus.
 
 
-[0424C] {#pl.177.0424c}
+[424C] {#pl.177.424c}
 CAP. XXII. De Offerenda et significatione Versuum ejus.
 Sequitur Offerenda, nomen habens ab offerendo, eo quod canitur quando Creatori nostro laudis offerimus sacrificium. Hic magis et magis aperiendum fidei ostium et animae triclinia pandenda sunt, ut quidquid angelus ille clamavit magno clamore Evangelii, credat mulier illa, magna scilicet Ecclesia, quae in Apocalypsi (Apoc. XII) visa est amicta sole, scilicet quem induit in baptismate lunam habens sub pedibus, videlicet omnia mutabilia calcans. Luna enim mutabilis est, et ideo mutabilem mundum significat. Et in capite suo gestans coronam duodecim stellarum, id est chorum duodecim apostolorum, et in utero habens, et clamabat parturiens, et cruciabatur ut pareret. Hujus in utero habentis clamantis et parturientis salubrem cruciatum Offerendae gravis et grandisonus imitatur cantus, qua Pneumatibus distenta frequentibus, et suis fecunda Versibus, quantumvis longa jubilatione non valet satis exprimere quod significat. Quidni obnixius corde clamet ad Dominum, qui per evangelica verba excitatus est, et suae salutis mysterium parari videt? Cum concentu namque memorato praeparata sacra panis et vini oblatio sic ad sanctum altare pervenit, ut subdiaconus ad diaconum, diaconus ad manum perferat sacerdotis. Lex enim, quam per subdiaconum significari diximus, sacrificium nostrae salutis tantum praefiguravit in Melchisedech; sed per evangelicam traditionem ad altare, id est ad solemnem ritum Ecclesiae pervenit.
 
 ### CAP. XXIII. De oratione Secreta, et patena ferenda.
 
 
-[0425A] {#pl.177.0425a}
+[425A] {#pl.177.425a}
 CAP. XXIII. De oratione Secreta, et patena ferenda.
 Sacerdos in silentio stans super oblata dicit Orationem, in cujus fine levat vocem, dicens: Per omnia saecula saeculorum, ut a choro respondeatur Amen. Quod est confirmatio praecedentium. Dignum est enim ut in tanto mysterio omnes astantes orent, sicut sacerdos primo ad eos conversus exhortatur. Orant autem quodammodo quando orationem sacerdotis hac confirmatione prosequuntur. Interim diaconus patenam subdiacono porrigit subdiaconus eamdem involutam porrigit acolytho. Hoc autem de lege veteri sumptum videtur: ubi praecipitur ut filii Caath vasa sanctuarii a filiis Aaron prius involuta accipiant, et non tangant ea nuda ne moriantur, quia mysteria non omnibus quidem sunt revelanda; ab eis tamen quibus revelanda non sunt quodammodo sunt portanda, id est cum reverentia et veneratione eo amplius quia latent sunt observanda.
 
 ### CAP. XXIV. De praefatione.
 
 
-[0425B] {#pl.177.0425b}
+[425B] {#pl.177.425b}
 CAP. XXIV. De praefatione.
 Sacerdos rem attentione dignam dicturus praemittit salutationem, optans nos tales esse, ut tanti sacramenti perceptione digni simus. Unde et dicit: Sursum corda, habeatis scilicet. Non enim coelesti cibo digna sunt corda terrenis dedita. Chorus autem, ne possit ei dici: Cantavimus vobis et non saltastis (Luc. VII) , respondet: Habemus ad Dominum, corda scilicet. Deinde sacerdos gratias Deo agendas dicit de redemptione scilicet humani generis per Christum, cujus repraesentatio praesto est in altari. Unde de Christo loquens subjungit: Per quem majestatem tuam laudant angeli, etc. Siquidem angeli de reparatione nostra laudant Deum Patrem, quae ipsius dispositione facta est per Filium. Ob eamdem causam adorant eum dominationes (qui est alius ordo angelorum), quia de redemptis per Christum adimpletur numerus eorum. Considerantes autem quoque tam alti consilii profunditatem tremunt potestates. Deinde cum laudibus angelorum rogat laudes admitti servulorum. Supplici confessione, id est supplici laudatione dicentes: Sanctus, Sanctus, Sanctus, propter personarum Trinitatem. Dominus Deus singulariter et semel, propter naturae unitatem. Hosanna, id est salva obsecro in excelsis, quasi dicat non ea salute hic salvari peto qua homines et jumenta salvabis, Domine (Psal. XXXV) , sed in excelsis salute aeterna. Hunc hymnum sacerdos cum choro dicere debet, qui et suas et aliorum preces admitti deprecatus est in Praefatione praecedenti.
 
 ### CAP. XXV. Summa sententiae totius Canonis.
 
 
-[0425D] {#pl.177.0425d}
+[425D] {#pl.177.425d}
 CAP. XXV. Summa sententiae totius Canonis.
 Sed jam de ipso Canone tractantes brevitatem propter memoriam prout in tanta re fieri poterit observare curabimus. Totam sequentem seriem usque ad ultimam Orationem Romano more Canonem appellamus propter regularem sacramentorum confectionem. Hunc multipliciter exposuisse invenitur diligentia Patrum. Consulens vero infirmitati nostrae divina gratia, antiqua Capitula sensuum novitate saepe perfundit, ut quos majores in eis sentire nequiverunt, inspirante Dei sapientia sentiant minores. Sensus itaque novi cum subito effulserint supra omnem humanum modum, miramur ubi nunc usque latuerint, unde tam inopinate et absque studio emerserint. Ex ipsa vero admiratione et inopina exsultatione dilatatur, cor, sicut scriptum est: Mirabitur et dilatabitur cor tuum (Isa. L) . Et ob ipsam dilatationem adimpletur devotione, dilectione, delectatione, juxta illud: Dilata os tuum, et implebo illud (Psal. LXXX) . Nonnunquam vero luce clarius visu, et super mel et favum dulcius gustatu, dum per eadem transimus, absconduntur, juxta illud: Quam magna multitudo dulcedinis tuae, Domine, quam abscondisti timentibus te! (Psal. XXX.) Ipsa enim absconsio timorem gignit horribilem, horror dolorem, dolor gemitus, suspiria, et inter nos animi questus inenarrabiles, ita ut nil minus lugeamus nos amisisse vetera, quam gaudeamus invenisse nova. Sicque utraque vicissitudine, gaudii scilicet de revelatione occultorum et moeroris de occultatione, ac si inter duas molas confracti, comminuti et permoliti, in similaginem sacrificii Dei transimus. Quibus ista desunt, saltem inter molas timoris et spei exagitantur. Memores enim, quia in multis deliquimus omnes (Jac. III) , et scientes quoniam qui indigne suscipit, ad quod se praeparat sacramentum, judicium sibi manducat et bibit (I Cor. XI) ; accedere metuunt. De misericordia vero Dei confitentes, qui de indignis facit dignos, et de peccatoribus justos, et in memoria illud tenentes: Qui manducat me, vivit propter me, ipse manet in me, et ego in eo (Joan. VI) , spe trahente timore retrahente, cum corde contrito et humiliato ad sacrum mysterium accedunt, et hac quasi duarum molarum collisione sese similam sacrificio Dei aptam efficiunt. Ipsamque utroque genere lacrymarum, id est compunctionis et devotionis commiscentes, et in clibano cordis igne doloris vel charitatis et desiderii fervore succensi coquentes, seipsos panes propositionis Deo offerunt. Seipsos etiam cum Christo intus coram domino Deo crucifigunt, sicut et extra in manuum extensione formam crucis in se ostendunt. Felices qui sic saepius afficiuntur, qui sic desuper visitantur. Verum quoniam nos nobisipsis minime constamus; sed Spiritus ubi vult spirat, et nescimus unde veniat aut quo vadat (Joan. III) , et non potest homo a seipso accipere quidquam nec pro voto ab alio, sed sicut datum fuerit desuper, invenit artificium coeleste quomodo et nos et nostra simul Domino offeramus: et ut columna basi innixa fortius staret et aptius, voluit coelestis artifex ut de veteri sacrificiorum ritu et materia sacrificii sumeretur et forma. Duo quippe sacrifices praecipui sub legem fuisse feruntur, Melchisedech et Aaron. A Melchisedech sacerdotio, docente Domino, didicit Ecclesia quid offerret. Ille enim de quo dictum est: Tu es sacerdos in aeternum secundum ordinem Melchisedech (Psal. CIX) , panem et vinum quae ante Melchisedech in figura obtulerat, in corpus et sanguinem suum consecravit in coena, et in Ecclesia idem fieri praecepit. A sacerdotio autem Aaron, formam sacerdotii sumpsit Ecclesia. Tabernaculum enim Dei cum hominibus sic compositum est in deserto, ut in atrio exterius altare haberet aeneum, ubi animalium carnes cremabantur. Intus autem in tabernaculo aliud erat aureum, quod dicebatur altare thymiamatis, ubi thura cremabantur; et alia quae odoriferum facerent fumum. Post quod intimo et supremo loco positum erat propitiatorium, qui Sancta sanctorum dicebatur. Inter propitiatorium et altare aureum oppandebatur velum, quod in passione Domini scissum est, ut pateret propitiatorium. Inter altare aureum et aeneum velum quidem in eremo, sed murus dividebat in templo; de quo peccator per poenitentiam tendens ad justitiam mystice sic loquitur: Et in Deo meo transgrediar murum (Psal. XVII) . In his tribus locis Aaron sacrificia singulis debita offerebat. Super altare aeneum in atrio sacrificia animalium comburebantur; post quod sacrificium sacerdos de igne altaris ejusdem sumens carbones ferebat in sancta, et super altare aureum thymiama incendebat. Deinde de carbonibus ejusdem altaris ponens in thuribulo, fumum thuris abundantissimum deferebat ultra velum in sancta sanctorum, adeo ut obstante fumo clare videre non posset propitiatorium aut duo cherubim quae super illud stabant, et alis expansis illud obumbrabant. Ad illud propitiatorium summus pontifex solus semel in anno cum sanguine intrabat. Sic dispositum et ad hoc erat in deserto tabernaculum, juxta quam dispositionem factum est templum.
 
 ### CAP. XXVI. De significatione altaris exterioris.
 
 
-[0427C] {#pl.177.0427c}
+[427C] {#pl.177.427c}
 CAP. XXVI. De significatione altaris exterioris.
 Sed quoniam, secundum Apostolum, haec omnia umbram praetendebant futurorum, primum et aeneum altare cor contritum et humiliatum significare intelligimus. In quo, dum quod jumentum viximus et irrationabiles actus per poenitentiam mactamus, quod nisi diversorum generum animalia Deo sacrificamus? Talia etenim animalia Deo in conversione peccatoris qui per peccatum quidem foris est, et nisi per condignam poenitentiam non intrat ad justitiam, mactat cordi compunctio, excoriat oris confessio, in frusta dividit dijudicatio, comburit condigna afflictio. Aeneum quidem est, obscurum videlicet et sonorum, quia collocatur poenitens in semetipso in obscuris, dum anxiatus in eo spiritus ejus, et in eo turbatum est cor ejus, et de profundis fortiter clamet opus est ut vox ejus audiatur in excelsis. Hanc horum animalium super hoc altare oblationem Deo invisibiliter faciendam significamus, et quodammodo visibiliter facimus, cum, praemissis quibusdam orationibus seu quibusdam postulationibus cum incenso arietum, id est suffragiis apostolorum ac martyrum, super visibile altare visibiles hostias panis et vini offerimus. Et haec omnia quasi adhuc foris aguntur, dum quae fiunt et quomodo fiunt foris conspiciuntur. Unde et ad servum qui non manet in domo in aeternum (Joan. VIII) pertinere noscuntur, quamobrem et servitutis oblatio dicuntur, sicut dicitur: Hanc oblationem servitutis nostrae. Oblationem servitutis recte nominamus panem et vinum; nam cum homo de terra sumptus per naturam, super terram dominus esset constitutus per gratiam, ab auctore naturae et datore gratiae recedens per culpam, infra terram damnatus est per justitiam. Unde cui terra famularetur gratis fertilis ad suavitatem, nunc multis et miris obsequiis delinita et plurimis exculta laboribus, vix largitur ad necessitatem, sicut scriptum est: In sudore vultus tui vesceris pane tuo (Gen. III) .
 
 
-[0428A] {#pl.177.0428a}
+[428A] {#pl.177.428a}
 Quoniam ergo in victualibus sine quibus vita animalis non transigitur, principalia sunt panis et vinum, haec servus offerens quod animaliter vivit occidit; vitam enim occidit qui victum sibi subtrahit. Hinc est quod a Sapiente dicitur: Ad mensam magnam sedisti; diligenter attende quae tibi apponuntur (Eccli. XXXI) . Fige cultrum in gutture tuo, sciens quod talia te oportet praeparare (Prov. XXIII) . Mensa magna altare Domini est. Ille nobis apponitur ad refectionem, qui corpus et animam suam posuit pro nobis ad redemptionem. Attendendum est quod talia oportet etiam illi praeparare, id est pro illo nostrum simul et similiter corpus et animam ponere. Sic enim per spiritum consilii ipsi respondet Propheta: Quid retribuam Domino pro omnibus quae retribuit mihi? Calicem salutaris accipiam (Psal. CXV) .
 
 
-[0428B] {#pl.177.0428b}
+[428B] {#pl.177.428b}
 Formam vero attende quam subtiliter et eleganter expressit, dicens: Fige cultrum in gutture tuo. Cultrum quippe abstinentiae et inediae quasi in gutture figimus, dum qui victum nostrum Deo obtulimus, de eo postmodum parce et timide quasi de altari Dei ad necessitatem sumimus. Nam qui altari deserviunt ordinavit Deus de altari vivere (I Cor. IX) .
 
 
-[0428C] {#pl.177.0428c}
+[428C] {#pl.177.428c}
 Alioquin si post oblationem talem iterum deliciose et luxuriose quasi de nostro assumimus, totum quod offerimus auferimus, et de rapina jam pejus vivimus. Habemus igitur quod et qualiter super primum altare offeramus.
 
 ### CAP. XXVII. De significatione altaris interioris.
@@ -691,31 +690,31 @@ Secundum altare quod et intus erat et aureum, altare fidei significat in corde p
 ### CAP. XXVIII. De propitiatorio mystice.
 
 
-[0429B] {#pl.177.0429b}
+[429B] {#pl.177.429b}
 CAP. XXVIII. De propitiatorio mystice.
 Tertius locus, qui dicebatur Sancta sanctorum, velo quodam erat a sanctis divisus. Ultra velum erat arca testamenti, et super eam propitiatorium, mensa scilicet aurea ejusdem mensurae cujus et arca; sic dicta, quia ibi Dominus apparens Moysi propitiabatur populo suo. Arca humanitatem Christi significat, quae est ultra velum, quia Christus ultra coelum ascendit, et sedet ad dexteram Patris, id est in potioribus ejus bonis. Propitiatorium super arcam propitiatio Dei est super Christum. Unde Apostolus: Quem proposuit Deus propitiatorem per fidem in sanguine ejus (Rom. III) . Vel propitiatorium est Dei misericordia per quam populo suo propitiatur. Quae bene dicitur esse super hominem Christum, quia misericordia Dei ipsa est divinitas. Ad hanc arcam, ad hoc propitiatorium. novus sacerdos post sacrificium animalium in altari primo, post oblationem carnis et sanguinis Christi in secundo, accedere satagit cum thuribulo igne altaris pleno, id est cum corde alto, sicut scriptum est: Accedet homo ad cor altum (Psal. LXIII) , et igne Spiritus sancti accenso cum thymiamate orationum abundantissimo, adeo ut quae ultra velum sunt clare videri non possint, quia quanto devotiori affectu ad Deum tendimus, tanto magis eum non posse comprehendi intelligimus. Unde: Oculi tui avolare me fecerunt (Cant. VI) ; et Accedet homo ad cor altum, et exaltabitur Deus (Psal. LXIII) . Sacerdos igitur illuc mente tendens, sed insufficientiam suam recognoscens, videns cordis oculis angelos, super propitiatorium stantes, utpote ad auxiliandum paratos, rogat sacrificium suum eo provehi ut ipse Deo jungatur et uniatur, et spiritui adhaerens unus spiritus cum eo efficiatur. Supplices te rogamus. Sed jam verbis Canonis insistamus, et qualiter praedicta tria ibi adaptantur explicare curemus.
 
 ### CAP. XXIX. Canonis expositio.
 
 
-[0430A] {#pl.177.0430a}
+[430A] {#pl.177.430a}
 CAP. XXIX. Canonis expositio.
 Sacrum Canonem, quem alii multiplici ratione multipliciter diviserunt in tres partimur actiones. Primae initium est, Te igitur usque Qui pridie quam pateretur. In hac principalia victus nostri panem, scilicet qui cor hominis confirmat et vinum, quod laetificat cor hominis (Psal. CIII; Eccli. XL) offerimus Domino in sacrificium.
 Haec triplici vocabulo nuncupamus. Dona dicimus quia nobis a Deo sunt donata: munera, quia a nobis illi oblata. Donum enim est quod a superiore datur; munus, quod ab inferiore. Quod autem additur haec sacrificia, determinatio est qualiter Deus inde muneretur. Super illa fit crucis signum in memoriam Dominicae passionis, cujus nos participes facimus, dum vitae nostrae sustentamenta nobis subtrahendo Deo offerimus.
 
 
-[0430B] {#pl.177.0430b}
+[430B] {#pl.177.430b}
 Ter autem signamus ea, quia virtute Trinitatis omnis consecratio perficitur. In hac prima actione oratio fit pro omnibus quorum idem est sacrificium, quique illi vera similitudine conveniunt, in eo videlicet quod, cum sint multi, sic, per unam fidem et unum spiritum, in unum corpus Ecclesiae sunt conjuncti quomodo panis ille de multis confectus est granis, et vinum ex multis confluxit acinis.
 Deinde ad cultores Ecclesiae specialis decurrit Oratio. Cultores autem Ecclesiae dicuntur qui sarculo correctionis et sanctis documentis eam excolunt. In sequenti Orationis tono dicitur: Qui tibi offerunt pro se suisque omnibus. Ubi licet praepositio pro eodem modo quo in caeteris clausulis possit accipi, hoc tamen sensu non inconvenienter accipitur, ut haec, scilicet panem et vinum quae in victu vitae animalis principalia sunt, offerendo seipsos et sua omnia, id est totum victum suum offerre dicantur. Praecipua quippe illius portio sunt, et totum figurant. Sequitur: Communicantes et memoriam venerantes. Ubi licet scriptores quasi Capituli initium faciant, eo quod in quibusdam solemnitatibus haec diversitas quaedam invenitur, jungitur tamen praemissis hoc modo: Offerunt pro se suisque, ipsi dico communicantes, in Ecclesiae communione per fidem manentes.
 
 ### CAP. XXX. De mystico rationali.
 
 
-[0430C] {#pl.177.0430c}
+[430C] {#pl.177.430c}
 CAP. XXX. De mystico rationali.
 
 
-[0430D] {#pl.177.0430d}
+[430D] {#pl.177.430d}
 Deinde sanctorum nomina recensentur, ut cum suffragiis eorum, quasi cum incenso arietum, oblata acceptentur nostra sacrificia. In hujus rei significationem Aaron in rationali, quod erat ei in pectore, duodecim patriarcharum nomina ascripta ferebat. Et haec autem commemoratio sanctorum, et illa nominum inscriptio, hoc intendit, ut quicunque ad mensam Domini accedis, sanctorum Patrum puritatem mente imiteris.
 
 ### CAP. XXXI. Quod petat Actionis primae oratio
@@ -723,168 +722,168 @@ CAP. XXXI. Quod petat Actionis primae oratio
 Hanc igitur oblationem. Haec omnia tanquam ad servum pertinentia adhuc quasi foris aguntur unde et munera praemissa oblatio servitutis hic dicuntur, et Oratio circa ea versatur in quibus afficitur servus, videlicet ut pax ei temporalis conferatur, et aeterna possit evadere supplicia. Non adhuc ad haereditatem suspirat tanquam filius, sed verbera metuit ut servus. Sequitur: Quam oblationem. Praeparatio est ad secundam Actionem. Quasi dicat servus: Altioris opus est consilii, totum quod potui feci, sed in toto non satisfeci. Non possum amplius aliquid, occidere me possum, vivificare non possum.
 
 
-[0431A] {#pl.177.0431a}
+[431A] {#pl.177.431a}
 Itaque oratione me erigam ad eum qui omnia potest. Dicam itaque ei, dicam: Domine, feci quod potui, oblationem nostram fieri jubeas Benedictam in melius promovendo, ut quae cibus est corporis, fiat animae cibus salutaris; Ascriptam, id est in Filii persona divinitati appropriatam; Ratam, ut quod nostro geritur ministerio ratum habeas, ac si sine nobis manibus tuis idem ageretur.
 
 
-[0431B] {#pl.177.0431b}
+[431B] {#pl.177.431b}
 Haec tria verba dicendo, super duo oblata simul ter signum crucis facimus; quod in omnibus consecrationibus familiare est et domesticum. Per virtutem enim crucis Domini multa credimus operari. Ideo ter, quia per virtutem crucis pariter Trinitas operatur. Sequitur: Rationabilem, id est rationabiliter oblatam, ut qui recte offerimus, recte etiam dividamus. Deinde quid sub illis tribus verbis imploraverit sacerdos, manifestius ostendit. Cum dicit: Ut nobis corpus, etc., subaudias haec oblatio. Sensus, de hac oblatione panis et vini fiat nobis, id est ad profectum nostrum caro et sanguis Christi.
 Haec dicendo semel fit crucis signum super panem, et semel super calicem, ut per virtutem crucis una intelligatur, in utroque operatio Trinitatis cujus memoria facta fuerat in tribus signis praemissis. Nonnulli tamen quinque signa referunt ad quinque Christi vulnera. Hac igitur oratione praemissa, sacerdos in fide nil haesitans accedit ad Actionem secundam.
 
 ### CAP. XXXII. De Actione secunda.
 
 
-[0431C] {#pl.177.0431c}
+[431C] {#pl.177.431c}
 CAP. XXXII. De Actione secunda.
 Qui pridie quam pateretur, etc. Ad haec verba potentia et efficacia, sicut scriptum est: Ecce dabit voci suae vocem virtutis (Psal. CLXVII) . Ad haec, inquam, verba, Hoc est corpus meum, fit super omnem humanam rationem divina virtute, humana sollicitudine, de cibo corporis, esca spiritualis; et descendente super panem et vinum immensae majestatis virtute, tam veram divinitatem et humanitatem Christi in coelo regnantis accipimus, quam veram substantiam ignis a sole supposita crystalli sphaera exigua mutuare possumus. Solae manus Christi tornatiles, aureae, plenae hyacynthis (Cant. V) , ejus qui dicit: Sine me nihil potestis facere (Joan. XV) . Haec operantur per manus sacerdotis, quae manibus suis conformatae sunt maximae, quia ut haec operari cum ipso et per ipsum et cum ipso possint, oleo sacro consignatae sunt. Tam sacram igitur hostiam super invisibile fidei altare offerens sacerdos, non jam ut prius timide loquitur, neque hostiam nominat servitutis, sed cum exsultatione et laetitia spirituali dicit: Praeclarae majestati tuae offerimus de tuis donis quae videlicet nobis dedisti ad corporis sustentationem, ac datis, quae scilicet tibi sacrificando dedimus. Haec enim virtute tua in corpus et sanguinem Filii tui consecramus, Hostiam puram et purificantem, sanctam, et sanctificantem, immaculatam et immaculatos efficientem, id est panem sanctae vitae, non temporalis, non animalis, sed spiritualis et aeternae, et calicem qui in perpetuum salvare et satiare potest, et ideo salutis aeternae. Notandum quod consignatio facta super panem et calicem ante consecrationem quasi oratio est ut consecratio compleatur; post consecrationem vero iterata consignatio, consecrationis jam adimpletae quaedam est testificatio. Illud quoque praetermittendum non est quod in hoc Capitulo sancta Ecclesia misericordiae Domini tria proponit insignia, scilicet beatam passionem, ab inferis resurrectionem; et in coelos gloriosam ascensionem. Primum vulnerat Ecclesiam charitate, alterum confortat fide, tertium laetificat spe. Primo conformari nos oportet in Actione prima; secundo in Actione secunda, mysterium fidei cum devotione precum offerendo; tertio in tertia, Christum Dominum in dextera Patris gloria et honore coronatum contemplando. Dicit enim: Hoc facite in meam commemorationem (Luc. XXII) .
 
 ### CAP. XXXIII. Quid petat oratio Actionis secundae.
 
 
-[0432B] {#pl.177.0432b}
+[432B] {#pl.177.432b}
 CAP. XXXIII. Quid petat oratio Actionis secundae.
 Sequitur: Supra quae propitio. Post oblationem veri et summi sacrificii super idem altare fidei offert sacrificium orationis, et altius adhuc aliquid expetit, cui donec per corpus Christi in coelis Deo uniatur et per humanitatem divinitati conjungatur, nil sufficit. Quippe qui scalam sibi erexit, ascendere satagit. Unde et post tantam oblationem accingit se adhuc ad orationem, dicens: Supra quae propitio, etc. Et quasi per gradus ipsius scalae ascendens commemorat munus Abel pueri, sacrificium Abrahae patriarchae, oblationem Melchisedech sacerdotis, qui in pane et vino speciem veri sacrificii eleganter expressit, sicut Abraham veritatem in filio, et Abel innocentiae munus in agno. Quod dicit: Sicut accepta habere dignatus es munera, etc., non optat similiter acceptari oblationes (haec enim multo est acceptabilior), sed offerentes. Hac itaque oratione fretus cum fiducia accedit ad Actionem tertiam.
 
 ### CAP. XXXIV. De Actione tertia.
 
 
-[0432D] {#pl.177.0432d}
+[432D] {#pl.177.432d}
 CAP. XXXIV. De Actione tertia.
 Sed quoniam ad illud summum et sublime altare propitiatorium invisibile, videlicet in conspectu divinae majestatis, ubi summus et perpetuus Sacerdos assistit vultui Dei Patris, nondum ut vult valet ascendere, sicut ipse ante altare visibile se inclinans significat, rogat per manus angeli, sui videlicet custodis, suum eo sacrificium perferri, ut virtuti sacramenti ipsius communicet, ut per corpus Christi quod in coelo est, et de altari visibili in terra suscipitur, ad summam propitiationem Dei perveniat, et ei uniri mereatur. Haec est enim illa perfecta benedictio, de qua dicit: Omni benedictione coelesti et gratia repleamur. Sacrificium per manus angeli perferri nil aliud intelligimus quam ipsum cooperari nostrae devotioni. Cooperatur autem nobiscum pro nobis orando, modoque mirabili et invisibili bona mentibus nostris suggerendo. Vel forte singulare posuit pro plurali, angeli pro angelorum. Dicit enim beatus Gregorius, libro Dialogorum IV, quod in ipsa immolationis hora ad vocem sacerdotis aperiuntur coeli, adsunt angelorum chori, summis ima sociantur, terrena coelestibus junguntur, et fit unum ex visibilibus et invisibilibus.
 
 ### CAP. XXXV. De Oratione pro defunctis.
 
 
-[0433A] {#pl.177.0433a}
+[433A] {#pl.177.433a}
 CAP. XXXV. De Oratione pro defunctis.
 Sequitur Memento etiam, Domine, etc. Sicut in prima Actione, ubi vitae animalis sustentamenta offerebat, rogabat pro vivis: ita in hac tertia, ubi posteriorum oblitus et in anteriora se extendens uniri Deo quaerit, rogat pro defunctis qui eodem indigent cibo, ut merito charitatis dum aliis orat quod sibi, impetret et sibi et aliis. Sciens autem quosdam salvandorum (pro solis enim salvandis orat) post decessum suum poenis purgatoriis detineri, primo eis locum refrigerii rogat concedi, deinde lucem, ut Deum sicut est videant; ad ultimum pacem de qua dictum est: Pacem meam do vobis, pacem relinquo vobis (Joan. XIV) , pacem scilicet super pacem, quam etiam paulo post in tertia repetitione Agnus Dei, Ecclesia sibi donari postulat dicens: Dona nobis pacem. Haec pax in unitate capitis et membrorum consistit.
 
 ### CAP. XXXVI. De mystico superhumerali.
 
 
-[0433B] {#pl.177.0433b}
+[433B] {#pl.177.433b}
 CAP. XXXVI. De mystico superhumerali.
 
 
-[0433C] {#pl.177.0433c}
+[433C] {#pl.177.433c}
 Sequens Capitulum nobis quoque commemorat nomina sanctorum, quorum interventu sacerdos vult impetrare quod postulat. Et videtur hoc quoque de legali sacerdotio sumptuum. Sicut enim in rationali sacerdos legalis ferebat in pectore XII lapides pretiosos duodecim nominibus filiorum Israel insculptos, sicut supra dictum est, ita in superhumerali ferebat super humeros duos lapides onichynos auro inclusos et eisdem nominibus insignitos. Sex quippe nomina in uno erant, et sex in altero. Noster vero sacerdos, sicut supra diximus, nomina sanctorum, quos memorat verbis, tunc portat in rationali pectoris, cum eos imitatur sanctitate et puritate mentis; tunc autem in superhumerali super utrumque humerum, cum in dextera prosperitatis et in sinistra adversitatis imitatur eos prout potest in perfectione operum. Sequitur: Per quem haec omnia, Domine, semper bona creas. Scriptum est: Qui vivit in aeternum creavit omnia simul (Eccli. XVIII) . Quomodo igitur semper creat? Sed omnia corpora creavit simul, quantum ad materiam; quotidie autem creat, id est facit, singulis tribuendo speciem propriam, secundum illud: Pater meus usquemodo operatur et ego operor (Joan. V) . In eo autem quod dixit, haec omnia id est hujusmodi omnia (neque enim de duobus secundum speciem, neque de uno secundum rei veritatem diceret omnia ). Vide ordinem: prime Deus panem et vinum creat per naturam. Eadem in altari oblata sanctificat per gratiam, per verba Actionis primae. Jam tunc enim ante sanctificationem sanctificata sunt et a communibus usibus separata. Deinde per sacra verba secundae Actionis sanctificata promovendo vivificat, dum ea in corpus et sanguinem Christi transubstantiat, et benedicit, dum eis summae benedictionis effectum tribuit, quae est in unitate capitis et membrorum, de qua tertia Actio meminit. Signa tria crucis quae hic fiunt operatione Trinitatis per virtutem crucis, ostendunt facta esse quae praemissa sunt. Signa enim facta hucusque post consecrationem non consecrationem operantur, sed ejus faciunt commemorationem sive testificationem, sicut supra diximus.
 
 ### CAP. XXXVII. De signis ultimis quid a reliquis differunt in causa.
 
 
-[0434A] {#pl.177.0434a}
+[434A] {#pl.177.434a}
 CAP. XXXVII. De signis ultimis quid a reliquis differunt in causa.
 
 
-[0434B] {#pl.177.0434b}
+[434B] {#pl.177.434b}
 Per ipsum et cum ipso. Signa crucis quae hic ultimo fiunt, alia causa fieri dignoscuntur quam omnia superius posita. Siquidem ista nec propter consecrationem fiunt, nec propter jam factae consecrationis testificationem sive memoriam. Quare ergo fiant, et quare quinquies, et quare ter in calice et bis extra calicem fiant, breviter aperiendum est. Ipsa capituli verba plane indicant, ad quid haec signa crucis fiant. Quoniam enim Judaeis crux quidem est scandalum, gentibus autem stultitia (I Cor. I) , ne toties iterata consignatio et in memoriam Trinitatis triplicata ignominiam potius parere videretur quam laudem, ideo signum crucis ter repetens in calice propter Christum, cujus sanguis ibi est, et bis extra calicem propter Patrem et Spiritum sanctum, asserit crucem ad totius Trinitatis pertinere gloriam et honorem. Per ipsum, inquit, Christum scilicet per quem gloria Patris innotuit, et cum ipso. Neque enim ipse Christus alienus esse potest a gloria Patris cum quo ipse est unus Deus, et in ipso. In ipso namque est plenitudo divinitatis. Unde gloria est Deo Patri qui talem genuit Filium, et Spiritui sancto cujus operatione in utero Virginis est conceptus.
 
 
-[0434C] {#pl.177.0434c}
+[434C] {#pl.177.434c}
 Sed cum unum tantum signum fiat nominando Patrem, et unum tantum nominando Spiritum sanctum, quid sibi volunt tria signa pro nominando Christum in calice facta? Propter trinam prolationem pronominis Christum designantis triplicatur etiam signum crucis. Cum enim pronomen, ut ait grammaticus, ad omne pertineat suppositum, si in prima prolatione pronominis fieret signum, et in aliis non fieret, ad aliam sive alias videretur referendum esse personas. Notandum etiam quod cum alia signa sola manu sacerdotis fiant, ista fiunt de corpore Christi. Hic enim ipsa Christi crucifixio repraesentatur, quasi Christus quem praesentem credimus, sic pro nobis in ligno crucis est extensus. In fine Capituli hujus elevat vocem sacerdos, ut ejus continentia ab omnibus confirmetur dum respondent. Amen.
 
 ### CAP. XXXVIII. De elevatione sacramenti; quid significet.
 
 
-[0434D] {#pl.177.0434d}
+[434D] {#pl.177.434d}
 CAP. XXXVIII. De elevatione sacramenti; quid significet.
 
 
-[0435A] {#pl.177.0435a}
+[435A] {#pl.177.435a}
 Et ut ostendat sacerdos qualiter per Christum gloria Trinitati sit acquisita in mentibus fidelium, quantum potest exprimit passionis mysterium. Post signa crucis utraque manu elevat sacramentum corporis et sanguinis Christi, et paulo post deponit; quod significat elevationem corporis Jesu Christi in cruce, et ejusdem in sepulcrum depositionem. Unde et calicem corporali palla tegit, quod significat sindonis involutionem. Cum igitur calix hucusque pro cautela coopertus fuerit hoc pro mysterio cooperitur. Interdum sacerdos ad Dominicam Orationem accedens, ut praesente magistro petitiones quas ipse facere docuit, meliorem sortiatur effectum praemittit, Divina institutione formati quia Matthaeo et Luca testantibus, sic orare Christus instituit. Competenter autem subjungit Audemus dicere. Nisi enim Christus instituisset qualiter homo, terram et lutum se esse cognoscens, Deum Patrem suum nominare auderet? Notandum quod in Oratione Dominica VII sunt petitiones omnia quae petenda sunt continentes. In cujus expositione multa a sanctis Patribus dicta leguntur; sed quia mens orantis tot ea hora capere non potest, nos de singulis petitionibus pauca dicere volumus, ut qui orat intelligere possit quid petat, et intelligens devotior fiat. Ad hoc enim orando verba proferimus, ut nobis affectum devotionis excitemus non ut Deum qui omnia novit quod nostra postulet mens doceamus.
 
 ### CAP. XXXIX. De Oratione Dominica; quae est oratio Actionis tertiae.
 
 
-[0435B] {#pl.177.0435b}
+[435B] {#pl.177.435b}
 CAP. XXXIX. De Oratione Dominica; quae est oratio Actionis tertiae.
 
 
-[0435C] {#pl.177.0435c}
+[435C] {#pl.177.435c}
 Pater noster, qui es in coelis (Matth. VI) Hoc totum quasi prologus est et captatio postulantis. In quo etiam magna impetrandi datur fiducia. Quid enim negabit filiis, quibus jam dedit ut Pater sit? Sed qui Deum Patrem vocamus, cavendum nobis a sordibus, ne tanto Patre indigni simus. In coelis, id est in sanctis. Cum Deus in omnibus creaturis sit per essentiam in solis bonis est per inhabitantem gratiam. Prima petitio est quae sequitur. Sanctificetur nomen tuum in nobis ut de bona et spirituali conversatione filiorum glorificetur Pater noster. Vel nomen Patris in ipso sanctum ab aeterno, tunc in nobis sanctum et venerabile habetur, cum bonum Patrem tanquam boni filii non timore sed amore offendere cavemus. Qualiter in nobis impletur secunda petitio quae dicit, Adveniat regnum tuum? Istud siquidem non solum de futuro regno cum ei plene subjiciemur, sed et de praesenti potest accipi quia tunc regnum Dei efficietur in nobis cum ei soli et devote serviemus, jam scilicet liberati a regno peccati et dominio diaboli. Sequitur: Fiat voluntas tua, non nostra; Sicut in coelo, id est, sicut in angelis, ita et in terra, id est in nobis hominibus. Haec non assequimur hic nisi ex parte, in futuro autem plene. Haec enim tria quae in praemissis postulamus, in sanctis hic inchoantur et quotidie augentur, in futuro autem plene consummabuntur. Quatuor vero quae sequuntur praesentis tantum vitae sunt. Ibi enim nemo indigebit pasci, nulli debita dimittentur, nemo tentabitur, nulla ibi mala a quibus aliquis liberetur. Quarta petitio est: Panem nostrum quotidianum da nobis hodie. Panis quo quotidie egemus ne in hac via peregrinationis nostrae deficiamus, spiritualis est animae cibus, affectus videlicet ex dulcedine Dei, et sapor quidam suavissimus, quo anima in oratione interdum reficitur. De hoc pane dicitur: Gustate et videte quoniam suavis est Dominus (Psal. XXXIII) . Hoc manna verus Israel per desertum hujus saeculi interius pascitur, donec terram promissionis ingressus de ipsa suavitatis Dei facie satietur. Ibi igitur panis iste non quotidianus, sicut hic petitur, sed unus erit, id est non sicut hic, modo aberit modo aderit, sed uno et eodem modo sufficienter et indesinenter in aeternum satiabit. Notandum autem quod dum panem petis, omnia comprehendis quaecunque necessaria et ad sustentationem corporis et animae tanquam viaticum tuae peregrinationis a Creatore exigis. Et nota quod dicit hodie, quasi hoc die praesentis scilicet vitae, id est quandiu in hac vita sumus. Quinta petitio est, Et dimitte nobis debita nostra, id est poenas pro peccatis debitas Sicut et nos dimittimus debitoribus nostris. Si enim non dimiserimus peccantibus in nos nec Deus dimittet nobis peccata nostra. Sexta petitio Et ne nos inducas, id est ne permittas nos induci et cadere in tentationem. Non est malum tentari, sed est bonis victoriae occasio. Hic igitur solum orandum est ne inducamur in tentationem, id est ne vincamur. Septima petitio est id quod sequitur: Sed libera nos a malo. Quasi dicat: Non solum non sinas induci, sed etiam ab his tentationibus libera nos in quas jam sumus inducti. Hoc septimum chorus succinit in quo se orasse cum sacerdote ostendit. Ad hoc enim fuerat invitatus: cum sacerdos ante Orationem Dominicam diceret, Oremus. Deinde subjungit sacerdos, Amen, ad petitionem omnium praemissarum confirmationem. Dum dicit sacerdos, Da propitius pacem in diebus nostris, Patenam, quam diaconus usque ad Panem nostrum tenuerat, de manu diaconi suscipit, et in altari ut fractionem super eam faciat deponit. Nos tamen hanc fractionem ad cautelam facimus super calicem. Tertia pars, quae in calice ponitur, propitiatio est pro vivis, opusque sanguinis et carnis expiat illa caro sanguini admista. Reliquarum altera est propitiatio pro fidelibus defunctis qui nostris orationibus indigent quia adhuc in poenis detinentur: Altera est pro jam triumphantibus gratiarum actio. Sergius tamen Papa aliter super his loquitur. Vult enim significari per corporis et sanguinis commistionem, corporis et animae Christi in resurrectione factam conjunctionem. Ait enim ita: Pars oblatae in calicem missa, corpus Christi quod jam resurrexit monstrat; pars comesta, ambulantem super terras; pars in altari usque ad finem missae reposita membra Christi, id est, sanctorum corpora usque ad finem saeculi in sepulcris quiescentia.
 
 ### CAP. XL. Quare pax datur ante communionem.
 
 
-[0436D] {#pl.177.0436d}
+[436D] {#pl.177.436d}
 CAP. XL. Quare pax datur ante communionem.
 
 
-[0437A] {#pl.177.0437a}
+[437A] {#pl.177.437a}
 Congrue autem pax datur ante communionem, quia quicunque prius fratri non reconciliatus communicare praesumpserit, judicium sibi manducat et et bibit (I Cor. XI) . Agnus Dei ter cantatur, ut verus Agnus cujus carnem et sanguinem sumimus nobis propitietur. Primo rogamus ut nobis misereatur, peccata relaxando; secundo ut nobis misereatur, devotos sibi faciendo; tertio, ut nobis pacem donare dignetur: quae hic initium habet in sanctis et in beata vita perficietur. Haec tria tres praemissae postulant Actiones. In hujus pacis signum sacerdos prius osculum porrigit diacono, et diaconus subdiacono: et ille caeteris. Quia Christus pacem mundo attulit, quam primo majoribus, scilicet apostolis, deinde per eos minoribus nuntiavit. Unde Suscipiant montes pacem populo (Psal. LXXI) .
 
 ### CAP. XLI. De communione.
 
 
-[0437B] {#pl.177.0437b}
+[437B] {#pl.177.437b}
 CAP. XLI. De communione.
 Cantus Communionis quem post cibum salutarem canimus, gratiarum actio est, juxta illud: Edent pauperes et saturabuntur et laudabunt Dominum (Psal. XXI) . Oratio in fine missae dicitur ut recessuri ad propria orationibus muniantur Ecclesiae ne illecebris saeculi capiantur. Diaconus dicens Benedicamus Domino, ad gratiarum actionem populum invitat. In festis tamen diebus in quibus praeclara Christi misericordiae insignia recoluntur, et Gloria in excelsis Deo canitur, dicit diaconus Ite, missa est, solemni vocis pronuntiatione rei exprimens dignitatem. Sensus: Ite, quasi revertimini ad propria; sed ne sicut a laboribus terrenis, ita ab honestis cogitationibus vacetis, missa est quam audistis. Sedistis ad mensam divitis, mementote ei similia praeparare (Eccli. XXXI) . Ab hac missione, id est dimissione missam dicunt appellari vel a missione, id est legatione, quia in ea legatio Christi repraesentatur, vel quia sacerdos in ea pro nobis ad Deum legatione fungitur. Vel ideo a missione quia in ea catechumeni et qui sacramentis interesse non debent, foras mittuntur.
 
 ### LIBER TERTIUS. DE SPECIALIBUS MISSARUM OBSERVATIONIBUS JUXTA TEMPORUM VARIETATEM ET CAUSARUM.
 
 
-[0438B] {#pl.177.0438b}
+[438B] {#pl.177.438b}
 LIBER TERTIUS. DE SPECIALIBUS MISSARUM OBSERVATIONIBUS JUXTA TEMPORUM VARIETATEM ET CAUSARUM.
 
 ### INCIPIUNT CAPITULA.
 
 
-[0437] {#pl.177.0437}
+[437] {#pl.177.437}
 INCIPIUNT CAPITULA.
 CAP. IX.--Quare in Adventu Domini et Quadragesima CAP. I.--De officio missae in jejuniis Quatuor Temporum. CAP. II.--Quare Lectiones duae legantur feria quarta; una, feria sexta, et quatuor in Sabbato Quatuor Temporum. CAP. III.--De Oratione super populum quadragesimali tempore. CAP. IV.--Quare in Adventu Domini cantica laetitiae taceantur. CAP. V.--Quare in Natali Domini ternae missae celebrantur. CAP. VI.--Quare in festo B. Joannis Bap. duae missae. CAP. VII.--De repetitione verborum in versibus Offerendae, « Vir erat. » CAP. VIII.--Quare cantica laetitiae in festo Innocentium taceantur. ministri altaris casula utantur et non propriis indumentis. CAP. X.--De Septuagesima. CAP. XI.--De Sexagesima. CAP. XII.--De Quinquagesima. CAP. XIII.--De Quadragesima. CAP. XIV.--De Capite jejunii quadragesimalis. CAP. XV.--Quare scrutinium quarta hebdomada celebretur et feria quarta. CAP. XVI.--De officio Sabbati quod intitulatur Sabbato vacat. CAP. XVII.--De officio missae in quarta feria post Dominicam palmarum. CAP. XVIII.--De officio feriae quintae ante Parascevem. CAP. XIX.--Quare altaria ipsa die denudentur. CAP. XX.--De officio feriae sextae, et unde dicatur Parasceve et quare ea die altaria vino et aqua laventur. CAP. XXI.--Quid significet cereus in sancto Sabbato erectus. CAP. XXII.--De officio missae in nocte paschali. CAP. XXIII.--Quid significet novus ignis in cereo. CAP. XXIV.--Quare in principiis lectionum hac die tituli taceantur. CAP. XXV.--Quare hac die tripliciter fiant litaniae. CAP. XXVI.--Quod parvuli in fide Ecclesiae salventur. CAP. XXVII.--Quare paschali hebdomade in albis celebretur. CAP. XXVIII.--Quare Introitus non cantatur ad missam Sabbato sancto. CAP XXIX.--Quare post Alleluia cantetur Tractus. CAP. XXX.--Quare ante Evangelium cerei non ferantur. CAP. XXXI.--Quare in eadem missa Agnus Dei non cantetur. CAP. XXXII.--De officio sancti Paschae. CAP. XXXIII.--Quare a Pascha usque ad Pentecosten non cantetur Responsorium. CAP. XXXIV.--Quare in diebus jejunii Alleluia non cantetur ad missam. CAP. XXXV.--Quare in die Pentecostes baptismus celebretur. CAP. XXXVI.--De officio missarum intra hebdomadam Pentecostes. CAP. XXXVII.--De officio missae pro defunctis.
 
 ### CAP. I. De officio in jejuniis Quatuor Temporum.
 
 
-[0438D] {#pl.177.0438d}
+[438D] {#pl.177.438d}
 CAP. I. De officio in jejuniis Quatuor Temporum.
 De officio missae servata, prout potuimus, brevitate locuti, ad speciales observationes quae pro temporum varietate fiunt in missa, stylum vertimus. Sciendum est igitur quod per Quatuor anni Tempora, scilicet ver, aestatem, autumnum, et hiemem, in quibus in multis deliquimus omnes, constituit primitiva Ecclesia quatuor celebrari jejunia; quibus pro quantitate criminum alii plus alii minus abstinentes, peccata sua deflerent. Fit autem unum quodque horum jejunorium spatio XL dierum. Ratio horum quatuor jejuniorum et XL dierum in singulis tum ex Evangelio tum ex lege colligitur. Ex Evangelio, quia Dominus XL dies jejunavit; ex lege, quia Moyses bis ab omni cibo XL diebus abstinuit. Similiter Elias XL diebus jejunus permansit. Ecce quatuor jejunia et unumquodque XL dierum. Unde et Ecclesia in singulis Quatuor Temporum spatio XL dierum celebrat jejunia, quae specialiter jejunia Quatuor Temporum dicuntur. Pro ordinandis celebrare consuevit Ecclesia. Unde in ipsis diebus Pentecostes quando septiformis Spiritus et neophytorum celebratur festivitas, jejunia fiunt. De quibus Beda in Homilia sua dicit: Quod vero inter haec jejuniorum castigatio repetitur, de ipsorum apostolorum exemplo sumptum credere debemus; qui, accepto Spiritu, quo perfectius nova coelestium bonorum suavitate fruebantur, eo altius mentem a memoria deliciarum abstulere terrestrium. Jam enim advenerat tempus illud de quo Dominus praedixit quaerentibus cur discipuli ejus non jejunarent: Venient, inquit, dies cum auferetur sponsus ab eis, et tunc jejunabunt (Matth. IX) . Singula autem jejunia Quatuor Temporum tres habent dies, propter singulorum Quatuor Temporum anni tres menses. Pro singulis igitur mensibus singuli dies jejunio deputantur, scilicet feria IV, VI et VII. Quarta, quia eo die fecerunt consilium Judaei ut occiderent Christum; sexta cum eum occiderunt; septima Romano more jejunio concluditur propter tristitiam apostolorum de morte Domini, ut Innocentius narrat in Decretalibus: Sabbatum, inquit, jejunandum esse ratio evidentissima demonstrat; nam si diem Dominicum ob venerabilem resurrectionem Domini nostri Jesu Christi non solum in Pascha celebramus verum etiam per singulos circulos hebdomadarum ipsius diei imaginem frequentamus, tametipsi sexta feria propter passionem Domini jejunamus Sabbatum praetermittere non debemus, quod inter tristitiam atque laetitiam temporis illius videtur inclusum.
 
 ### CAP. II. Quare duae Lectiones legantur ad missam feria quarta; una feria sexta, et quatuor in Sabbato Quatuor Temporum.
 
 
-[0439C] {#pl.177.0439c}
+[439C] {#pl.177.439c}
 CAP. II. Quare duae Lectiones legantur ad missam feria quarta; una feria sexta, et quatuor in Sabbato Quatuor Temporum.
 Quarta feria leguntur duae Lectiones ad missam, quia quarta aetate mundi, scilicet a David usque ad transmigrationem Babylonis, et lex et prophetia viguerunt; et eos qui ordinandi sunt admoneri oportet ut habeant scientiam legis et prophetarum. Sexta feria una legitur, quia lex et prophetia in uno Evangelio recapitulantur: quod legitur in sexta aetate mundi. In Sabbato vero, quando ordines fiunt, Lectiones quatuor leguntur, quia quatuor ordines sunt benedicentium Deum, quos Psalmista numerat, dicens: Domus Israel, benedicite Domino; Domus Aaron, benedicite Domino; Domus Levi, benedicite Domino; qui timetis Dominum, benedicite Domino (Psal. CXXXIV) . Has benedictiones ita explanat Augustinus in libro super Psalterium. Benedicite, populi Dominum; haec est domus Israel generaliter. Benedicite, praepositi; haec est, domus Aaron, Benedicite ministri; haec est domus Levi. Qui de caeteris nationibus timetis Dominum, benedicite Domino. Omnes ergo una voce dicamus quod sequitur: Benedictus Dominus ex Sion qui habitat in Jerusalem (Ibid.) . In istis ergo quatuor Lectionibus invitantur ordinandi ad imitanda vestigia antiquorum Patrum, qui praedictis quatuor ordinibus distinguuntur si quatuor debent dici; quorum primus omnes inclusit, et reliqui in partes dividunt. Post illas quatuor, de camino ignis legitur proximo loco ante ordinationem, quia nec potest rite accedere ad consecrationem qui prius non transierit per fornacem. Vasa figuli probat fornax, et homines justos tentatio tribulationis (Eccl. XXVII) . Gravitatem et humilitatem quas ordinatus debet servare, Tractus ostendit. Tractus enim, quia humilitatis tempore solet celebrari, semper in causa humilitatis ponitur. Sequitur Epistola quae est quasi sexta Lectio. Hae sex Lectiones apud antiquos Romanos quia nec omnes Latinam nec omnes Graecam noverant linguam, et Graece et Latine legebantur. Unde secundum numerum lectorum duodecim Lectiones agere dicebantur.
 
 ### CAP. III. De Oratione super populum in quadragesimali tempore.
 
 
-[0440B] {#pl.177.0440b}
+[440B] {#pl.177.440b}
 CAP. III. De Oratione super populum in quadragesimali tempore.
 In tempore quadragesimali praeter illa quae aliis temporibus in officio missae inseruntur, superadditur ultima benedictio, quae Oratio super populum intitulatur, quia si omni tempore necesse est paratum esse contra adversarium, quanto magis in procinctu? Quadragesimali tempore scitadversarius noster contra se ab Ecclesia parari conflictum, ac ideo instat fortius ad rapiendum, si forte aliquem negligentem invenerit. Sacerdos autem, ut sapiens agonista, quanto in majore periculo videt Christi milites fore, tanto eos ampliori protegit benedictione. Et quia quanto major est devotio, tanto magis prodest benedictio, diaconus clamat ut humiliemus capita nostra Deo, et tunc sacerdos benedictionem apponit. In quadragesimali tempore non cantatur Alleluia; quod semper laetitiam sonat, sicut Versus sequentes Pneuma evidenter ostendunt, sed loco Alleluia Tractus cantatur. Tractus et in ipsa littera et in cantu tribulationem exprimit et laborem, ut: De profundis; ut: Commovisti; ut: Qui habitat; ut: Ad te levavi, etc. Tamen quia in resurrectione cum sanctis gaudebimus, si nunc per confessionem et poenitentiam nos praeparaverimus, post duos Tractus moeroris sequitur tertius Tractus laetitiam sonans. Vel hoc ideo fit, quia duobus temporibus, scilicet ante legem et sub lege, genus humanum in moerore fuit, tertio sub gratia in laetitia in Christum respiravit, De profundis et Commovisti, tribulationem: Jubilate vero sonat laetitiam: item Qui habitat, et Ad te levavi tristitiam; Qui confidunt, praefert laetitiae canorem. Similiter Saepe expugnaverunt me, et Deus, Deus meus, tristitiam: Laudate vero hymnizat laetitiam.
 
 ### CAP. IV. Quare in Adventu Domini cantica laetitiae taceantur.
 
 
-[0440D] {#pl.177.0440d}
+[440D] {#pl.177.440d}
 CAP. IV. Quare in Adventu Domini cantica laetitiae taceantur.
 
 
-[0441A] {#pl.177.0441a}
+[441A] {#pl.177.441a}
 Cum celebratur Adventus Domini et in tempore quadragesimali, Gloria in excelsis Deo et Te Deum non cantamus in ecclesia, dalmatica et vestis subdiaconalis non portantur. Haec enim omnia praetendunt laetitiam. Tempus autem Adventus ad memoriam reducit tempus illud quo Messias exspectabatur, et de tanta adventus ejus dilatione vivi conquerebantur et mortui qui in inferno tenebantur. Tempus vero Quadragesimae ab ipsa Septuagesima nostram commemorat captivitatem, qua genus humanum a paradiso expulsum sub diabolo principe exsulabat, donec per Jesum sacerdotem magnum in hujus redemptionis nostrae figura reductus est in Jerusalem. Quia ergo utrumque tempus moeroris est, in utroque ab eis quae laetitiam praeferunt abstinemus; non tamen aequaliter, quia in Quadragesima prorsus Alleluia tacetur, quod non fit tempore Adventus. Denique haec cuncta praedictis temporibus ideo intermittuntur, ut in Nativitate Domini et die Resurrectionis festivius amplectantur, et ut Novi Testamenti gratia praestantior Veteri cognoscatur. Quoties non dicitur ad missam Gloria in excelsis, toties tacetur Ite missa est, quia tempore luctus et poenitentiae magis oportet in Ecclesia miserias commemorare, peccata deflere et Deum gratiae auctorem benedicere. Unde et in fine missae dicitur Benedicamus Domino, quasi per quem a praesenti miseria speramus liberari.
 
 ### CAP. V. Quare in Natali Domini ternae missae celebrentur.
 
 
-[0441B] {#pl.177.0441b}
+[441B] {#pl.177.441b}
 CAP. V. Quare in Natali Domini ternae missae celebrentur.
 
 
-[0441C] {#pl.177.0441c}
+[441C] {#pl.177.441c}
 Ante legem et sub lege Christus in figura jam immolabatur, sicut de eo scriptum est in Apocalypsi: Agnus qui occisus est ab origine mundi (Apoc. XIII) . Tempore autem gratiae vere pro salute mundi est oblatus. Unde ut per commemorationem figurarum veritas probabilior existat, quia sicut scriptum est: In hoc verbum verum est, quoniam alius est qui seminat, alius qui metit (Joan. IV) . Semel in anno, scilicet in nativitate Domini constituit Ecclesia intra Natalis diei spatium ter missam celebrari: Primo in nocte, secundo sub auroram, tertio in die. Tempus ante legem, quasi nox fuit, nec lege nec prophetiis, nec alia praedicationis luce illustrata. Tempus sub lege quasi aurora fuit, nec penitus carens luce, nec plenam eam habens. Tempus gratiae diei pleno comparatur. Prima missa tempus ante legem, secunda tempus sub lege commemorat, quia in utroque Christi immolatio in figura praecessit. In tertia missa vera lux advenisse monstratur, cum dicitur, Puer natus est nobis (Isa. IX) , etc. In aliis temporibus tantum semel in die missa celebrari praecipitur, quia cessantibus figuris veritas manet. Figurae autem imo figurarum tempore propter ipsas. Ideo in Navitate Domini non in alio tempore missarum solemnitates commemorantur, quia temporis gratiae nativitatis Dominicae tempus fuit exordium. Unde in ipso temporis gratiae principio praecedentia tempora quae Christi figuras et signa praetulerant. ad memoriam reducenda sunt.
 
 ### CAP. VI. Quare in festo beati Joannis Baptistae missae duae in quibusdam Ecclesiis celebrentur.
 
 
-[0442A] {#pl.177.0442a}
+[442A] {#pl.177.442a}
 CAP. VI. Quare in festo beati Joannis Baptistae missae duae in quibusdam Ecclesiis celebrentur.
 Beatus Joannes Baptista legitur in Evangelio Lucae repletus esse Spiritu sancto ex utero matris suae (Luc. I) . Quapropter in exordio lucis diei quasi in exordio Nativitatis sacrificium Deo offertur in honorem ejus ad laudem Creatoris qui illum honorare dignatus est ex utero matris. Beatus Joannes Baptista tribus insignibus triumphis excellenter refulsit. Ad hoc enim venit ut viam Domino praepararet exemplo suae conversationis, qui triumphus celebratur in vigilia. Per baptismi ministerium claruit insignis. Hujus ministerii triumphus recolitur in prima missa, Nazereus vero permansit ex utero matris. Hoc donum recolitur in missa secunda in die.
 
 ### CAP. VII. De repetitione verborum in Versibus Offerendae, « Vir erat. »
 
 
-[0442B] {#pl.177.0442b}
+[442B] {#pl.177.442b}
 CAP. VII. De repetitione verborum in Versibus Offerendae, « Vir erat. »
 In Offertorio Vir erat in terra (Job I) , non est repetitio verborum. In Versibus vero est. Verba historici continentur in Offertorio, verba Job aegroti et dolentis continentur in Versibus. Unde officii auctor ut affectuose nobis ad memoriam reduceretur aegrotans Job, in Versibus more aegrotantium verba repetivit.
 
@@ -895,80 +894,80 @@ In solemnitate Innocentium ad missam non cantamus Gloria in excelsis Deo, nec Al
 ### CAP. IX. Quare in Adventu et Quadragesima ministri altaris utantur casulis.
 
 
-[0442C] {#pl.177.0442c}
+[442C] {#pl.177.442c}
 CAP. IX. Quare in Adventu et Quadragesima ministri altaris utantur casulis.
 In diebus autem Adventus Domini et Quadragesimae ministri non utuntur hujusmodi vestibus sed casulis. Tamen quando proprium officium assumunt, casulis se exuunt, quia in proprio officio, id est legendo Epistolam vel Evangelium, eos qui ad praedicandum a Domino missi sunt repraesentant. Casula autem talia significat opera quae in itinere observari non possunt. Significat enim per latitudinem suam charitatis amplitudinem. Haec autem exigitur et in loquenda, propter quod collo circumdatur, et in operando, quia super utrumque brachium replicatur, et in cogitando quoniam pectus inde tegitur, et in portando aliorum onera, eo quod humeri inde ambiuntur. Haec autem in itinere observari non possunt. Unde Beda in Tractatu super Lucam: At vero sitim, famem, vigilias, nuditatem, lectionem, psalmodiam, orationem, laborem operandi, doctrinam, silentium, etc., hujusmodi si quis semper exsequenda putaverit, non modo se eorum fructu privabit, sed et notam indiscretae obstinationis imo stultitiae pervicacis incurret: casulis itaque exuti sua peragunt subdiaconus et diaconus officia. Primo subdiaconus in memoriam illorum septuaginta duorum quos misit Jesus in omnem civitatem et locum quo erat ipse venturus (Luc. X) ; postea diaconus in memoriam apostolorum qui ad praedicandum Evangelium missi sunt. Unde ad majorem perfectionis notam cum subdiaconus sine casula suum peragat officium, diaconus casulam super sinistrum humerum portat plicatam; ut in hac vita quae per sinistram significatur, se ad fratrum onera portanda significet esse paratum, nec ab operibus quae per casulam significantur, etiam in itinere penitus vacuum. Sed quoniam de specialibus missarum observationibus agere proposuimus, de temporum quoque observationibus quibus ecclesiastica congruunt, aliquid duximus inserendum.
 
 ### CAP. X. De Septuagesima.
 
 
-[0443B] {#pl.177.0443b}
+[443B] {#pl.177.443b}
 CAP. X. De Septuagesima.
 Septuagesima computatur novem hebdomadibus ante Pascha Domini, et finitur post Pascha die Sabbati. Dies Dominica habet initium et in Sabbato finem. Populi enim Dei captivitatem significat qui peccando recessit a Deo, et per misericordiam ejus revertitur ad requiem. Populus Dei detentus est in Babylonia captivus sub numero annorum septuagenario? Quo expleto reversus est in Jerusalem. Unde Jeremias: Servient omnes gentes istae regi Babylonis septuaginta annis. Cumque impleti fuerint anni septuaginta, visitabo super regem Babylonis (Jer. XXVII) , etc. Haec autem populi Israelitici captivitas humani generis communem designat captivitatem, quae in paradiso tanquam die Dominica incepit, et in requie aeterna quae nomine Sabbati intelligitur, habebit finem. Quia ergo in Septuagesima et Israelitici populi et nostra captivitas, quae toto mundi tempore per septenariam dierum revolutionem duratura est, significatur, nos cum Israelitico populo vocem gaudii et laetitiae intermittimus quasi cum eis in salicibus suspendentes organa nostra, et a deliciis abstinentes ostendimus qualiter Christiano vivendum sit per totum tempus saeculi. Per LXX namque sicut et per septem, totum tempus saeculi intelligitur, quod septenario dierum volvitur. Omnis enim numerus idem significat ei a quo denominatur, ut quinquaginta idem est quod quinque, septuaginta idem est quod septem. Notandum autem quod in LXX annis Judaicae captivitatis tempus reversionis intelligitur. Unde circa finem Septuagesimae, scilicet in festo Resurrectionis, per quam revertimur ad coelestem patriam, Alleluia cantamus nec Graduale intermittimus, quia adhuc in via sumus, nec in patriam et adhuc gradimur. In Sabbato autem sequente duplex Alleluia cantamus, quasi jam in patria existentes et de duplici corporis et animae stola gaudentes. Officiorum institutor in his diebus nos vult esse sollicitos tribulatione, non laetitia dissolutos: Dicit enim in Introitu: Circumdederunt me gemitus mortis, dolores inferni invenerunt me (Psal. CIV) . Augustinus in Psalmo: In his qui me circumdederunt ut perderent, erant dolores invidentiae, qui mortem operantur, perducuntque ad infernum. Propter hos dolores nos possumus laetari et saecuri esse, sed praeparare nos debemus ad bellum. Unde Apostolus: Omnis, inquit, qui in agone contendit, ab omnibus se abstinet (I Cor. IX) . In prima autem oratione missae sic habetur: Ut qui juste pro peccatis nostris affligimur, etc.
 
 ### CAP. XI. De Sexagesima.
 
 
-[0444A] {#pl.177.0444a}
+[444A] {#pl.177.444a}
 CAP. XI. De Sexagesima.
 Sexagesima percurrit intra Septuagesimam ad quartam feriam paschalis hebdomadae. Haec quarta feria quartam aetatem reducit ad memoriam, in qua David et Salomon regnaverunt. In illa aetate gens illa fide inclyta, regno David et Salomonis gloriosa, templi etiam altitudine et decore formosa, regnum Christi praesignavit futurum, in quo vivi lapides in hac quasi valle latomorum expoliti in uno Domini templo collocabuntur. Unde et feria quarta paschalis hebdomadae in hujus rei significationem habet Officium: Venite, benedicti Patris mei (Matth. XXV) , etc. Ad illud regnum per sexagesimam tendendum est, id est per operum perfectionem quae per senarium designatur. Senarius enim numerus, qui perfectus est numerus, eo quod ex omnibus partibus suis aggregatis consistit, significat perfectionem. Et quia Dominus hoc dierum numero opera sua perfecit, dat etiam intelligere operationem. Itaque senarius sive Sexagesima significat perfectam operationem per quam ad patriam tendere debemus. Sed quia ex nobis impotentes sumus, utpote a principio Septuagesimae nostrae venundati sub peccato, Introitu missae rogamus Dominum ut per eum a praesenti exsilio liberemur: Exsurge, quare obdormis, Domine, (Psal. XLIII) etc. Cui congruit sequens oratio: Deus, qui conspicis quia ex nulla nostra virtute subsistimus, etc. Apostolus in Epistola sua nos confortat ne malis cedamus, Libenter suffertis insipientes, etc. (II Cor. XI) , Tractus Commovisti ostendit terram commotam conscientia peccatorum. Post terram commotam semen inducitur in Evangelio: Exiit qui seminat etc. (Luc. VIII.) in Septuagesima increpati sumus quia otiosi stetimus; in Sexagesima semen jacimus.
 
 ### CAP. XII. De Quinquagesima
 
 
-[0444C] {#pl.177.0444c}
+[444C] {#pl.177.444c}
 CAP. XII. De Quinquagesima
 Sequitur Quinquagesima, quae ipso die Paschae finitur quia per quinque sensuum opera tendendum est ad resurrectionis gloriam. Quoniam ergo diversis mundi illecebris et delectationibus sensus nostri facile capi possunt, et ipsa sensuum instrumenta quasi fenestrae sunt, quibus mors intrat ad animam, nisi custodia apponatur, ideo in Quinquagesima tanquam in expeditione solliciti dicimus in Introitu missae, Esto mihi in Deum protectorem et in locum refugii, etc. (Psal. XXX) . Ipsum precamur ducem militiae nostrae dicendo: Et propter nomen tuum dux mihi eris et enutries me (ibid.) . Apostolus in Epistola nos docet qualiter nos amari debeamus, et dicit: Nunc autem manent fides, spes, charitas, etc. (I Cor. XIII) . Triumphator militiae nostrae Deus est, cui dicimus in Responsorio: Tu es Deus, qui facis mirabilia (Psal. LXXVI) . Et iterum: Liberasti in brachio tuo populum tuum (ibid.) . Tractus praecipit ut Deo serviamus, non ei cui nosipsos vendidimus. In Sexagesima seminavimus, in Quinquagesima fructum colligimus in Evangelio. Nos enim sumus caecus ille qui quod devote postulavit a Domino accepit. Tres itaque gradus notandi sunt in his tribus Dominicis. Prima Dominica planctum continet captivorum sub dominio vitiorum esse nolentium. Secunda voluntatem fugae demonstrat, dum Dominum dormitare putant nondum de ejus auxilio securi et dicunt: Exsurge, quare obdormis, Domine? (Psal. XLIII.) Quasi: Nisi exsurgens affueris nobis, fugiemus. Tertia Dominica consilium agit quomodo se muniant; in qua Dominum non jam tanquam dormientem alloquuntur dicentes, Esto mihi in Deum protectorem (Psal. XXX) .
 
 ### CAP. XIII. De Quadragesima.
 
 
-[0445B] {#pl.177.0445b}
+[445B] {#pl.177.445b}
 CAP. XIII. De Quadragesima.
 Quadragesima, quae sequente Dominica incipit, finitur feria quarta ante Pascha, quae vocatur coena Domini. His XL diebus si duos sequentes addideris, erunt usque ad solemne baptisma dies XLII. Tot enim mansionibus filii Israel pervenerunt ad terram promissionis. Tot etiam generationum computatione in Evangelio Matthaei pervenitur ad Christum, Jechonia bis computato. In Quadragesima viriliter pugnantibus de Dei adjutorio praesumendum est. Unde dicit nobis quem in Quinquagesima protectorem invocavimus: Invocavit me et ego exaudiam eum, etc. Epistola prima: Tempore accepto exaudivi te, et in die salutis adjuvi te (II Cor. VI) . In Responsorio: Angeli Domini, custodiant nos. In Tractu: Scuto veritatis circumdati sumus. In Evangelio ad triumphum tendimus ut dicamus inimico: Vade retro, Satana. Significat autem quadragenarius numerus totum tempus vitae nostrae, propter quatuor anni tempora quibus vivimus, vel propter quatuor elementa, quorum in nobis concordia vivimus. Quaeritur autem cur Dominus cito post baptismum jejunium suum inchoaverit, cur nos quadragesimale jejunium quod in illius commemorationem celebramus, usque ad tempus Passioni Christi contiguum differamus? Hoc autem ideo fit ut per Quadragesimae observationem magis efficiamur idonei ad paschalis Agni comestionem; quem qui indigne suscipit, secundum Apostolum, judicium damnationis sibi manducat et bibit (I Cor. II) .
 
 ### CAP. XIV. De Capite jejunii quadragesimalis.
 
 
-[0445D] {#pl.177.0445d}
+[445D] {#pl.177.445d}
 CAP. XIV. De Capite jejunii quadragesimalis.
 Quarta feria inter Quinquagesimam et Quadragesimam, jejunium, quod protenditur usque in Pascha Domini, inchoamus. Usque ad istum diem in exspectatione fuimus. Hac die pugnam committimus. Hoc ostendit prima Collecta missae dicens: Concede nobis, Domine, praesidia christianae militiae sanctis inchoare jejuniis. Quibus armis pugnare debeamus. Johel ostendit: In jejunio et fletu, et planctu, etc. (Joel. VI) . Et Evangelium: Tu autem cum jejunas unge caput tuum, et faciem tuam lava, etc. (Matth. VI) . In hac die non est alia varietas, nisi quia usque ad hanc diem missa celebratur hora tertia; in hac et deinceps usque ad Pascha, exceptis Dominicis diebus, hora nona. Opinio est aliquorum propterea hac die inchoari quadragesimale jejunium, quia subtractis diebus Dominicis, XL tantum dies sunt a memorata feria usque ad Sabbatum. Est autem alia ratio et fortasse validior. Siquidem jejunando laboramus, ut nosipsos templum Domino ad inhabitandum praeparemus. Unde eo dierum numero a consuetis ciborum delectationibus abstinemus, quo annorum numero templum in Jerusalem aedificatum est, scilicet XLVI. Coepta est enim aedificatio templi primo Cyri regis, et sexto Darii anno consummata. Qui sunt anni juxta fidem Chronicorum XLV; siquidem Cyrus regnavit annos XXX. Post quem Cambyses filius ejus annos VIII. Post quem Magi qui eum interfecerunt, anno uno. Post quos Darius usque ad consummationem templi annos sex qui sunt, ut diximus, XLV anni. In Evangelio autem invenitur Judaeis dicentibus: Quadraginta et sex annis aedificatum est templum hoc (Joan. II) , cum non amplius quam XLV reperiantur. Sed si historiam Josephi sequamur, in qua post consummationem templi tres adhuc annos addit, in quibus peribolus, id est circum posita templo munitionum constructio, et quaedam alia quae remanserant perfecta sunt, videbimus quod recte in aedificatione templi XLVI annorum poterit summa computari in quibus eminentiora aedificia fuerunt completa. Nulla in officio missae est varietas a die praefata usque ad quartae septimanae feriam quartam.
 
 ### CAP. XV. Quare scrutinium quarta hebdomada celebretur et feria quarta.
 
 
-[0446C] {#pl.177.0446c}
+[446C] {#pl.177.446c}
 CAP. XV. Quare scrutinium quarta hebdomada celebretur et feria quarta.
 In quarta feria quartae hebdomadae quadragesimae solemne scrutinium celebratur quod est iter ad baptismum. In hac baptizandi catechizantur. Catechismus autem duplicem continet instructionem, scilicet de fide et de moribus. Unde in missa prima Lectione, quae secundum Ezechielem legitur, monstratur quomodo catechumenos congreget. Deus ad compagem corporis Christi, eripiens a priore vita, et faciens credere in Christum. Sic enim legitur ibi: Tollam vos de gentibus et congregabo vos de universis terris, et adducam vos in terram vestram, et effundam super vos aquam mundam, et mundabimini ab omnibus inquinamentis vestris, et ab universis idolis vestris mundabo vos; et dabo vobis cor novum, etc. (Ezech. XXXVI) . Quod Hieronymus sic super eumdem Ezechielem exponit: Creator enim omnium sum, peperci eis et sanctificavi illos, et gloriae pristinae restitui, ita ut super credentes et ab errore conversos effunderem aquam mundam baptismi salutaris et mundarem eos ab omnibus abominationibus suis, et ab universis erroribus suis quibus fuerant occupati, et darem eis cor novum ut crederent in Filium Dei. Sic igitur prima Lectio de fide agit. Cui concordat Responsorium: Venite, filii, audite me (Psal. XXXIII) . At secunda Lectio de moribus disputat, in qua dicitur: Quiescite agere perverse, discite benefacere, quaerite judicium, subvenite oppresso (Isa. I) . Et in conclusione ita: Et venite et arguite me, dicit Dominus (Ibid.) . Quod est, si ita feceritis et non reddidero vobis mercedem, merito me arguetis. Sequens Responsorium demonstrat catechumenos ad nomen Christianum debere transire. Beata gens, cujus est Dominus Deus ejus, populus quem elegit in haereditatem sibi (Psal. XXXII) . Versus bonos mores electorum demonstrat. Verbo Domini coeli facti sunt, et spiritu oris ejus omnis virtus eorum (ibid.) . Evangelium non dissonat ab hoc officio, dicente Augustino super Joannem: Lavit ergo caecus oculos in ea piscina quae interpretatur missus; baptizatus est in Christo. Si ergo quando cum in seipso quodammodo baptizavit tunc illuminavit, quando inunxit oculos fortasse catechumenum fecit. Hoc autem officium quarta feria quartae hebdomadae ideo celebratur, ut quarta saeculi aetas ad memoriam revocetur. Quarta saeculi aetas, sicut Beda in Chronica sua testatur fuit a David usque ad transmigrationem. Illa aetas regno David et Salomonis inclyta nostram in Christo gloriam praefiguravit. In illa etiam nostrae gloriae promissio facta est, dicente Domino ad David: De fructu ventris tui ponam super sedem tuam (Psal. CXXXI) . In illa constructio templi de marmore et de lapidibus pretiosis constitutionem praesignavit Ecclesiae de universis gentibus per Christum congregatae. Merito etiam quarta feria quartae hebdomadae celebratur scrutinium, et de fide et de moribus instruuntur baptizandi in sancto Sabbato Paschae, quia et quarta aetas hominis laboribus apta est. Eos autem qui ad servitium Dei accedere volunt laboribus insistere oportet. Unde Salomon: Fili, accedens ad servitutem Dei, sta in timore, et praepara animam tuam ad tentationem (Eccli. II) . A die praenominata usque ad Sabbatum ante ramos Palmarum, nulla est ostendenda varietas.
 
 ### CAP. XVI. De officio Sabbati cui titulus. « Sabbato vacat. »
 
 
-[0447C] {#pl.177.0447c}
+[447C] {#pl.177.447c}
 CAP. XVI. De officio Sabbati cui titulus. « Sabbato vacat. »
 De Sabbato autem ante ramos Palmarum, cui titulus in antiquis antiphonariis invenitur: Sabbato vacat, dominus papa et eleemosynam dat; nostrae aetatis autem libri causa brevitatis sic habent: Sabbato vacat. Ecclesiastici institutor officii nullum huic diei proprium aptavit officium ut se hac die eleemosynis vacasse ostenderet et ad idem invitasse posteros. Hac autem die potissimum vir apostolicus et se et nos largitioni eleemosynarum vacare voluit in memoriam devotissimae mulieris, ut quod ipsa in hac die fecit capiti, nos membris exhibere studeamus. Ait Evangelista Joannes: Ante sex dies Paschae venit Dominus Jesus in Bethaniam ubi fuerat Lazarus mortuus, quem suscitavit. Fecerunt autem ei coenam ibi (Joan. XII) . Et post pauca: Maria ergo accepit libram unguenti nardi pistici pretiosi, et unxit pedes Jesu, et extersit capillis suis pedes ejus; et domus impleta est ex odore unguenti (ibid.) . Et cum indignaretur Judas proditor, juxta Matthaeum ita Dominus approbavit opus mulieris: Quid molesti estis huic mulieri? Opus enim bonum operata est in me Nam semper pauperes habetis vobiscum, me autem non semper habebitis (Matth. XXVI) . Et nos ergo pedes Domini ungamus, id est pauperibus Christi per compassionem solatia demus. Siquidem pauperes Domini pedes dicuntur, quia membra ipsius sunt loco adhuc inferiora, per unguentum autem solatia quae animos demulcent non absurde intelligi possunt. Sic et Domini pedes capillis tergere est de eis quae nobis superfluunt pauperibus subvenire. Capilli enim superflua corporis videntur.
 
 ### CAP. XVII. De officio missae in quarta feria post Dominicam Palmarum.
 
 
-[0448A] {#pl.177.0448a}
+[448A] {#pl.177.448a}
 CAP. XVII. De officio missae in quarta feria post Dominicam Palmarum.
 In quarta feria post Dominicam Palmarum varietas est in missae officio ex adjectione Lectionis unius et Responsorii unius cum quinque Versibus, quia eadem die fecerunt consilium Judaei ut Jesum occiderent. Unde sicut in sexta feria actus eorum, sic et in quarta feria consilium eorum ad memoriam reducitur. Leguntur itaque in hac feria, sicut et in sexta, duae Lectiones, quia Christus simpla morte sua nostram duplam destruxit, scilicet corporis et animae. Introitus est: In nomine Domini omne genu flectatur coelestium, terrestrium, et infernorum (Philipp. II) . Quod est: Omnis creatura rationalis Christo se subesse cognoscat: Quia Dominus factus est obediens, etc. (ibid.) , id est quia Christus per obedientiam et humilitatem meruit eamdem cum Patre habere gloriam; non eam tanquam sine meritis sibi indebitam accipiens, sed opus tanta remuneratione dignum perficiens. Quod autem dicit: In nomine Domini, in veneratione nominis intelligendum est, id est rei designatae per nomen. Similiter habetur in Psalmo: Confitebor in saeculum quia fecisti, et exspectabo nomen tuum, quoniam bonum est, etc. (Psal. LI) . Quod autem per nomen res nominis detur intelligi, testatur Ambrosius in Epistola ad Philippenses. Ait enim: Nomen evidens est quod non vocabulum, sed rem quamdam dicit acquisitam ei, sicut illud quod scriptum est. Et cognoscant, quia nomen tibi Dominus (Psal. LXXXII) , hoc est quod tu es Dominus. In Oratione passio Domini memoratur, quoniam ea die Judaei de ejus morte consilium fecerunt. Lectio sequens aperte passionem Domini praedicat, dicens: Oblatus est quia ipse voluit, et non aperuit os suum (Isa. LIII) . Et paulo post: Si posuerit pro peccato animam suam videbit semen longaevum (ibid.) . De hoc semine dicit Isaias: Nisi Dominus exercituum reliquisset nobis semen, sicut Sodoma essemus (Isa. I) . Semen enim sunt apostoli et apostolici viri, quibus quasi jacto semine seges Ecclesiae multiplicatur. Hoc semen longaevum esse dicitur per successiones, vel in seipso, quia justi in perpetuum vivent. Responsorium est: Ne avertas faciem tuam a puero tuo (Psal. LXVIII) . Verba Christi ad Patrem. Puerum dicit Psalmista Christum propter simplicitatem et innocentiam. Versus ita sonat: Salvum me fac, Deus, quoniam intraverunt aquae usque ad animam meam, infixus sum in limo profundi, et non est substantia (ibid.) . Populi multitudinem, nomine aquarum significat, sicut et in Apocalypsi: Aquae quas vides, populi sunt et gentes (Apoc. XVII) . Hae aquae intraverunt usque ad animam Christi tollendam voluntate ipsius Christi, dum eum occiderunt. Eosdem vocat limum profundi, in quo dicit Christus se infixum esse, servata limi metaphora, id est corpore detentum esse. Secunda Lectio sicut et prima de passione Domini agit. Responsorium sequens non Tractus dici debet, sicut nonnulli putant, sed Responsorium, quia post singulos versus a choro respondetur. Habet autem Versus ut innuatur quod peccata veteris Adae per quinque sensus perpetrata passione novi Adae sunt deleta. Vox enim veteris Adae est quae in Versibus illis sonat.
 
 ### CAP. XVIII. De officio feriae quintae ante Parascevem.
 
 
-[0449A] {#pl.177.0449a}
+[449A] {#pl.177.449a}
 CAP. XVIII. De officio feriae quintae ante Parascevem.
 
 
-[0449B] {#pl.177.0449b}
+[449B] {#pl.177.449b}
 Quinta feria ante Parascevem varietas plurima est, non ex officio missae sed in officio. In ea namque oleum tripliciter consecratur. In ea reservatur corpus Domini usque in crastinum. Oleum pro infirmis consecratur in ipso officio consecrationis corporis et sanguinis Domini. Infirmitates namque pro peccatis infliguntur. Unde in Evangelio Dominus roganti sanitatem sic ait: Dimittuntur tibi peccata tua (Marc. II) . Dimissis enim peccatis et quod pro peccatis inflictum erat expellitur. Sacramentum Dominici corporis peccata, oleum vero consecratum infirmitates expellit, id est, divina gratia per olei unctionem. Hinc enim Jacobus ait: Infirmatur quis in vobis, inducat presbyteros Ecclesiae et orent super eum ungentes eum oleo in nomine Domini; et oratio salvabit infirmum, et alleviabit eum Dominus, et si in peccatis sit, dimittentur ei (Jac. V) . Et in ipsa consecratione sic habes: Ad evacuandos omnes dolores omnesque infirmitates et omnem aegritudinem corporis. Merito igitur eorum consecratio similis fit quorum in multis conjungitur effectus. Utrumque tamen, id est et sacramentum Dominici corporis et oleum consecratum, utrumque habent effectum quamvis propter sacramentorum species diversas verba dividamus. Carnis enim et sanguinis erat in veteri lege pro peccatis offerri, oleri autem est fessis et aegris mederi artubus. Sed et Apostolus de Christo loquens ait: Mortuus est propter peccata nostra, et resurrexit propter justificationem nostram (I Cor. XV) . Sic enim divisit singulis sacramentis reddendo quod figurant cum utrumque propter utrumque fecerit Christus. Fit itaque olei infirmorum consecratio in ipso officio consecrationis Dominici corporis ante Canonis verba: Per quem haec omnia, Domine, semper bona creas, et haec ipsa verba sunt illius consecrationis conclusio. Unde intelligimus embolem esse supradicti officii post Agnus Dei, quando pacis signum dari solet; quod hac die propter Judae proditoris osculum non fit. Consecratur chrismale oleum, et postea consequentur oleum catechumenorum quia per haec duo homo ad pacem et concordiam angelorum revocatur. Exorcismus namque olei facit diabolum a catechu meno recedere; unctio vero chrismatis eum sanctificat et ei gratias dat, vel habitas augmentat. Ideo autem quinta feria olei consecratio celebratur, quia quidquid quinque sensibus committitur, scilicet visu, auditu, gustu, odoratu, et tactu, per gratiam Dei in olei unctione deletur.
 
 ### CAP. XIX. Quare eadem die altaria denudentur.
 
 
-[0450A] {#pl.177.0450a}
+[450A] {#pl.177.450a}
 CAP. XIX. Quare eadem die altaria denudentur.
 Die eadem altaria denudantur et sic relinquuntur usque ad vesperum, quod, nisi fallor, fugam apostolorum significat. Altare namque Christum significat. Apostoli vero sive alii discipuli vestes sunt Christi, de quibus scriptum est: Et relicto eo omnes fugerunt (Matth. XXVI) .
 
@@ -977,31 +976,31 @@ CAP. XX. De officio feriae sextae, et quare dicatur Parasceve, et quare altaria 
 Parasceve, ut Beda ait, preparatio interpretatur. Quo nomine Judaei qui inter Graecos conversabantur sextam Sabbati appeltabant, quod eo die quae necessaria erant Sabbato, praepararent. Haec sexta feria sextae diei creationis coaptatur. Aptum quippe erat ut qua die Deus hominem creavit, ea perditum recrearet, atque redimeret. Hac die leguntur Lectiones ad immolationem Agni pertinentes. Hac die namque passionem Christi recolimus, et nostram quam ei debemus imitationem exhibemus dum pro hominibus hominum generibus oramus, sicut ille pro suis crucifixoribus. Et notandum quod sicut corpus Domini Jesu, quod de Virgine assumpsit, per agnum sine macula significatum est, ita et corpus ejus, quod nos sumus, per haedum. Utrumque Lectio commemorat. Agnus in cruce immolatus est haedus quotidie in mortificatione vitiorum immolatur. Tractus, Qui habitat in adjutorio Altissimi (Psal. XC) , longus est, quia quod nobis praemittit praecedens Lectio Oseae tenere debemus in spe, sed longe est ut habeamus in re. Verba Lectionis haec sunt: Visitabit nos post duos dies; in die tertia suscitabit nos et vivemus in conspectu ejus (Ose. VI) . Ipsa resurrectio in fine Tractus memoratur: Longitudine dierum adimplebo eum et ostendam illi salutare meum (Psal. XC) .
 
 
-[0450C] {#pl.177.0450c}
+[450C] {#pl.177.450c}
 Quaeritur quare hac die missa non cantetur, sed corpus Christi reservatum die praecedenti sumatur. Ad quod dicitur, ex decreto Innocentii papae, missa hoc biduo non celebrari, ut in pastoribus Ecclesiae status temporis illius apud apostolos ostendatur, qui sicut propheta praedixerat, percusso pastore dispersi erant (Zach. XIII) . Inde est etiam quod nec Dominus vobiscum, nec Deus in adjutorium his diebus dicitur nec aliquid eorum quae pertinent ad presbyterorum officium. Quaeritur iterum quare hac die non sumatur sanguis Christi, sicut et caro Christi. Ad quod dico quod utrumque sub utraque specie sumitur. Sed qui species vini labilis non potest tuto reservari, sine ea corpus Christi reservari constitutum est, vel quia Dominus in coena dixit: Non bibam amodo de hoc genimine vitis usque in diem illum cum illud bibam novum vobiscum in regno meo (Matth. XXVI) . Ecclesia a die coenae usque ad diem Paschae (quae in vespere incipit; unde in cerei benedictione dicitur: Haec nox est quae peccatorum, etc.) de hoc genimine vitis bibere non consuevit. Porro de sanguine suo quem discipulis porrigebat loquebatur Christus, quem quantum ad speciem genimen appellabat, hoc post resurrectionem suam in regno suo, id est in regia claritate bibit ipse cum discipulis suis novum, quia in resurrectione totus Christus quantum ad corporalem substantiam innovatus est. Hoc autem dixit cum discipulis se bibiturum, non quia post resurrectionem corporaliter illud bibit, sed quia discipulorum oblatione delectatus est, quando corpus ejus et sanguinem in ipsius commemorationem, sicut praeceperat, participaverunt. Potest tamen et de vino simpliciter dictum intelligi quod ait: Non bibam de hoc genimine vitis, etc. (Marc. XIV) , ut demonstrativum pronomen non hoc demonstret quod tenebat Christus, sed speciem. Quasi: Non bibam de tali genimine vitis, tali secundum speciem. Unde alius evangelista sine pronomine demonstrativo dixit: Non bibam de generatione vitis donec regnum Dei veniat, etc. (Luc. XXII) . Post resurrectionem enim et manducasse eum legimus cum discipulis et bibisse. Unde Petrus: Qui manducavimus et bibimu scum eo, postquam resurrexit a mortuis (Act. X) . Notandum quod hac die in orationibus quas ad limitationem Christi facit Ecclesia per singulas genua flectimus, ad ostendendam, imo ad augmentandam mentis humilitatem, nisi quando pro perfidis Judaeis oramus qui hoc ante Dominum illudendo fecerunt: quibus per omnia quae hac die erga Christum fecerunt dissimiles esse volumus cum eorum mentionem facimus. Hac die vino et aqua lavatur altare, quia de latere suo Christus hac die aquam emisit et sanguinem.
 
 ### CAP. XXI. Quid significet cereus nocte paschali ante baptismum erectus.
 
 
-[0451C] {#pl.177.0451c}
+[451C] {#pl.177.451c}
 CAP. XXI. Quid significet cereus nocte paschali ante baptismum erectus.
 In principio officii ad noctem Paschae pertinentis in qua Christus resurrexisse creditur, benedicitur cereus. Cereus namque ad memoriam nobis reducit columnam populo Israelitico datam a Deo in deserto quae erat eis nubes ab aestu protegens in die, et columna ignis lucem praebens in nocte (Exod. XIII) . Columna autem illa et cereus iste Christi figurae sunt, qui et ab aestu vitiorum protegit et lucem sapientiae infundit. Hoc autem Christi beneficium et baptizandis promittitur, et baptizatis dum sunt in via non subtrahitur. Unde columna illa populo data est Rubrum mare in figura baptismi transituro; et cereus noster erigitur in Ecclesia et accenditur priusquam catechumeni baptizentur. Nec hoc praetereundum est quod sicut columna praedicta populo data est in tertia mansione ab exitu Aegypti, sic cereus nobis accenditur die tertia liberationis nostrae quae facta est in morte Christi. Quoniam, sicut diximus, vespera illa ad diem sequentem pertinet et vere antiqui jam fere transacto die Sabbati, officium hoc celebrabant. Sed modernorum debilitas ad epulas festinans, tempus praevenit constitutum. Nobis ergo ab Aegypto spirituali exeuntibus, prima dies passio Christi, secunda qua descendit in infernum, tertia resurrectionis est dies.
 
 ### CAP. XXII. De officio missae in nocte paschali.
 
 
-[0452A] {#pl.177.0452a}
+[452A] {#pl.177.452a}
 CAP. XXII. De officio missae in nocte paschali.
 Nocte praefata Lectiones quatuor leguntur ad missam. Catechumeni namque ad mensam Domini vocantur, id est, ad sanctam Scripturam, quae per mensam quatuor pedum in tabernaculo Domini positam significata est. Siquidem quatuor mensae pedes sunt quatuor expositiones sacrae Scripturae, scilicet historica, allegorica, moralis, anagogica. In quatuor hujus noctis Lectionibus haec quatuor, si subtiliter inspexeris, poteris invenire. Prima secundum historiam nostrae recolit creationis dignitatem. A qua quoniam peccando cecidimus, non sequitur canticum. Secunda lectio secundum allegoriam agit de liberatione nostra ab exsilio in quod per peccatum devenimus. Agit namque de liberatione populi Israel ab Aegypto, in qua nostra liberatio a spirituali Aegypto praesignata est. Tertia Lectio moralis est: Apprehendent septem mulieres virum unum in die illa, etc. (Isai. IV) . Septem enim mulieres, septem gratiae sunt quae spiritualiter dicuntur dona Spiritus sancti. Unde et septiformis Spiritus appellatur. De ablutione etiam sordium agit eadem Lectio, quod totum ad mores pertinet. Et est rectus ordo ut postquam instructi fuerint de purgatione baptismi, instruantur de moribus. Quarta Lectio dicit: Audite audientes me, et comedite bonum, et delectabitur in crassitudine anima vestra (Isa. IV) . Quod ita Hieronymus super Isaiam exponit. Sermo divinus non carnis bona, sed animae pollicetur. Haec igitur Lectio anagogen sapit, quia sub nominibus carnalium promittit bona coelestia. Unde Beda: Anagoge est sensus ad superiora ducens, id est locutio quae de praemiis futuris et ea quae in coelis est vita futura sive mysticis sive apertis sermonibus disputat. Audiamus quid dicant catechumeni post admonitionem doctoris. Sicut servus desiderat, etc. (Psal. XLI) . Unde Augustinus: Et quidem non male intelligitur vocem eorum esse qui cum sint catechumeni ad gratiam sancti lavacri festinant.
 
 ### CAP. XXIII. Qui significet novus ignis in cereo.
 
 
-[0452C] {#pl.177.0452c}
+[452C] {#pl.177.452c}
 CAP. XXIII. Qui significet novus ignis in cereo.
 
 
-[0452D] {#pl.177.0452d}
+[452D] {#pl.177.452d}
 Cereus vero novo lumine accenditur, ut designet doctrinam Christi novam quae est in Novo Testamento, sive novam gratiam qua illustrata est nox singulariter Dominica, videlicet Christi resurrectionem.
 
 ### CAP. XXIV. Quare tituli Lectionum hac die taceantur.
@@ -1015,28 +1014,28 @@ Litaniae quae fiunt circa baptisterii consecrationem sunt intercessiones sanctor
 ### CAP. XXVI. Quod parvuli in fide Ecclesiae salvantur.
 
 
-[0453A] {#pl.177.0453a}
+[453A] {#pl.177.453a}
 CAP. XXVI. Quod parvuli in fide Ecclesiae salvantur.
 Si ejus aetatis fuerint qui baptizentur ut rationis usum habeant et loqui sciant, ipse fidem suam profiteri debent, et in fide propria salvantur; si autem parvuli fuerint, in fide et confessione offerentium eos ad baptismum sive in fide generali Ecclesiae salvari creduntur, sicut et Syrophenissae mulieris filia in fide et humili confessione matris legitur a daemonio liberata dicente Domino: O mulier, magna est fides tua, fiat tibi sicut vis (Mar. VII) . Et sanata est, ut ait Matthaeus, filia ejus ex illa hora (Matth. XV) .
 
 ### CAP. XXVII. Quare paschalis hebdomada in albis celebretur.
 
 
-[0453B] {#pl.177.0453b}
+[453B] {#pl.177.453b}
 CAP. XXVII. Quare paschalis hebdomada in albis celebretur.
 A Sabbato isto usque ad sequens Sabbatum per octo scilicet dies portantur albae vestes, ut ostendatur qualia corpora recepturi sumus in octava resurrectionis, et quales esse debeamus in Novo Testamento. Sicut enim septem dies pertinent ad Vetus Testamentum, propter Sabbatum, ita octo ad Novum propter octavum diem resurrectionis. Unde Salomon: Da partes septem necnon et octo (Eccle. XII) . Jam enim docebat populum suum ut non semper inhaereret Veteri Testamento, sed transiret aliquando ad Novum.
 
 ### CAP. XXVIII. Quare Introitus non cantatur ad missam Sabbato sancto.
 
 
-[0453C] {#pl.177.0453c}
+[453C] {#pl.177.453c}
 CAP. XXVIII. Quare Introitus non cantatur ad missam Sabbato sancto.
 Introitus non cantatur ad missam die hac, quia Lectiones et caetera quae praemissa sunt locum tenent Introitus, imo plus sunt quam Introitus. Gloria in excelsis Deo (Luc. II) cantatur propter gaudium resurrectionis Dominicae. Notandum quod omnia usque ad Evangelium ad neophytos pertinent. In Oratione dicit sacerdos: Conserva in nova familiae tuae progenie Spiritum quem dedisti. Epistola: Sic consurrexistis cum Christo, quae sursum sunt quaerite, ubi Christus est in dextera Dei sedens (Coloss. III) .
 
 ### CAP. XXIX. Quare post « Alleluia » cantetur Tractus.
 
 
-[0453D] {#pl.177.0453d}
+[453D] {#pl.177.453d}
 CAP. XXIX. Quare post « Alleluia » cantetur Tractus.
 In eadem missa prius cantatur Alleluia pro gaudio Dominicae resurrectionis in qua nobis resurgendi spes data est. Sed quia nostra resurrectio, quam habemus in spe, longe est adhuc in re, et ad eam per difficultates tendendum est, sequitur tractus.
 
@@ -1047,7 +1046,7 @@ In ipsa nocte non defertur lumem ante Evangelium, quia mulieres occulte sine lum
 ### CAP. XXXI. Quare in eadem missa « Agnus Dei » non cantetur.
 
 
-[0454A] {#pl.177.0454a}
+[454A] {#pl.177.454a}
 CAP. XXXI. Quare in eadem missa « Agnus Dei » non cantetur.
 In eadem nocte non cantatur Agnus Dei propter incredulitatem illarum mulierum commemorandum, quia quem non credebant esse Deum, nec credebant posse tollere peccata mundi. Presbyter tamen suum interim peragit officium, quia mulieribus et ipsis discipulis de resurrectione dubitantibus Christus et resurrexit et manifestum se fecit.
 
@@ -1058,32 +1057,32 @@ Die sancti Paschae in Introitu per ora prophetarum praesentat se Christus ex res
 ### CAP. XXXIII. Quare a Pascha usque ad Pentecosten non cantatur Responsorium.
 
 
-[0454C] {#pl.177.0454c}
+[454C] {#pl.177.454c}
 CAP. XXXIII. Quare a Pascha usque ad Pentecosten non cantatur Responsorium.
 Ab octavis Pentecostes usque ad Septuagesimam in Dominicis et festis diebus Responsorium et Alleluia actionem eorum et laetitiam sive laudem sive gratiarum actiones significant qui perseverant in sanctitate, quam in baptismo receperunt. Ita enim in spe jam habent regnum futurum ut inter laboriosa opera Deo gratias agant. Sive ut alii dicunt, per Responsorium activam intelligimus per Alleluia contemplativam. Instruendi sunt homines de bonis activae, quae sunt eleemosyna, lectio, visitatio infirmorum, et hujusmodi. Instruendi sunt etiam de bonis contemplativis, quae sunt consideratio aeternorum, laus Dei. In illis autem diebus, qui sunt a Sabbato paschali usque ad octavas Pentecostes, non canitur Responsorium quia tempus illud nostram praefigurat resurrectionem, quando omnes erunt docibiles Dei, et omnia activae vitae opera cessabunt; sed tantum Alleluia cantabitur, id est laetitia animarum de percepta immortalitate et receptione corporum agetur. Eamdem laetitiam numerus quinquagenarius significat, qui apud Haebraeos Jubileus appellatur.
 
 ### CAP. XXXIV. Quare in diebus jejunii « Alleluia » non cantetur ad missam.
 
 
-[0454D] {#pl.177.0454d}
+[454D] {#pl.177.454d}
 CAP. XXXIV. Quare in diebus jejunii « Alleluia » non cantetur ad missam.
 Dies poenitentiales et vigiliae apostolorum et caeterae in quibus confiteri peccata et humiliari et jejunare debemus ut ad gaudium quod in sequenti solemnitate celebratur pervenire mereamur, sine Alleluia transfiguntur quia non est speciosa laus in ore peccatoris (Eccli. XV) .
 
 ### CAP. XXXV. Quare in vigilia Pentecostes baptismus celebretur.
 
 
-[0455A] {#pl.177.0455a}
+[455A] {#pl.177.455a}
 CAP. XXXV. Quare in vigilia Pentecostes baptismus celebretur.
 In vigilia Pentecostes celebratur baptismus eo quod Dominus ascensurus in coelum promisit discipulis suis dicens: Baptizamini Spiritu sancto non post multos hos dies (Act. I) , scilicet post decem; quod et factum est. Hac de causa celebrat Ecclesia baptismum decima die post ascensionem, ut cathecumeni nostri baptizentur Spiritu sancto, sicut et ipsi apostoli. Incipiunt autem dies Pentecostes ab ipso die Paschae, et terminantur die quinquagesimo, qui vulgo dies Pentecostes appellatur. Unde ipso die canitur Antiphona ad Vesperas: Hodie completi sunt dies Pentecostes, Alleluia, etc. In hujus diei vigilia propter catechumenos Lectiones quatuor leguntur. Prima ad historiam pertinet, proponens ad exemplum obedientiam Abrahae. Secunda Lectic est: Scripsit Moyses canticum. De quo autem cantico hic dicat, cantor illico demonstrat, scilicet Attende, coelum. Tam Lectio quam canticum allegorice de Christo et Ecclesia exponendum est. Tertia Lectio moralis, in qua septem dona Spiritus sancti faciunt de obedientibus virum unum de quo dicebat Paulus: Donec occurramus omnes in virum perfectum (Ephes. IV) . Quarta Lectio anagogen sapit, quae ad coelestia tantum invitat. Ecce quatuor pedes mensae Domini ad quam catechumeni vocantur. De laetaniis circa baptismum dictum est supra. Alleluia cantatur pro gaudio emundationis quam neophyti recipiunt in baptismo. Sed quia plena emundatio, a poena videlicet et culpa ad quam per hanc tenditur, longe est, et non nisi per difficultates nimias ad eam pervenietur, sequitur Tractus.
 
 ### CAP. XXXVI. De officio missarum infra hebdomadam Pentecostes.
 
 
-[0455C] {#pl.177.0455c}
+[455C] {#pl.177.455c}
 CAP. XXXVI. De officio missarum infra hebdomadam Pentecostes.
 
 
-[0456A] {#pl.177.0456a}
+[456A] {#pl.177.456a}
 Quid in tota septimana quae die Pentecostes incipit agere debeamus Beda in Homilia sua manifestat dicens: Verum hoc quoque quod nos statim peracta die quinquagesima non genua ad orandum curvamus, sed et illa; adhuc septimana stantes Domino supplicamus, et quamvis intermissa repetamus jejunia, tamen alleluia quotidie personamus; nemo absque discretione apta et congrua ratione mysterii putet actitari. Quia enim Spiritus sancti septiformis est gratia, jure solemnitas adventus ejus per VII dies laude hymnorum debita simul et missarum celebratione recolitur.
 
 ### CAP. XXXVII. De officio missae pro mortuis.

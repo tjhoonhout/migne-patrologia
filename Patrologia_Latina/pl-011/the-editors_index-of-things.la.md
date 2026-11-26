@@ -1,17 +1,17 @@
 ---
-id: pl.011.4166
-sigla: pl.11.index-of-things
+id: pl.011.4166.la
+work: pl.011.4166
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11–1556"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4166.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: The Editors  
 **Series**: PL 11  
 **Columns**: 11–1556  
-
 [11] {#pl.11.11}
 Index rerum
 INDEX RERUM QUAE IN HOC TOMO CONTINENTUR.

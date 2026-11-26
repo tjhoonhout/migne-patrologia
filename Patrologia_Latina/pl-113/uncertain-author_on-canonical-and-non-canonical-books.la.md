@@ -1,17 +1,17 @@
 ---
-id: pl.113.952
-sigla: pl.113.on-canonical-and-non-canonical-books
+id: pl.113.952.la
+work: pl.113.952
 title: "On Canonical and Non-Canonical Books"
-work: "On Canonical and Non-Canonical Books"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/952.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # On Canonical and Non-Canonical Books
@@ -19,45 +19,44 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Uncertain author  
 **Series**: PL 113  
 **Columns**: 113  
-
 [113] {#pl.113.113}
 De canonicis et non canonicis libris
 DE CANONICIS ET NON CANONICIS LIBRIS
 Quoniam plerique eo quod non multam operam dant sacrae Scripturae, existimant omnes libros qui in Bibliis continentur, pari veneratione esse reverendos atque adorandos, nescientes distinguere inter libros canonicos, et non canonicos, quos Hebraei a canone separant, et Graeci inter apocrypha computant; unde saepe coram doctis ridiculi videntur, et perturbantur, scandalizanturque cum audiunt aliquem non pari cum caeteris omnibus veneratione prosequi aliquid quod in Bibliis legatur: idcirco hic distinximus, et distincte numeravimus primo libros canonicos, et postea non canonicos, inter quos tantum distat quantum inter certum et dubium. Nam canonici sunt confecti Spiritus sancto dictante non canonici autem sive apocryphi, nescitur quo tempore quibusve auctoribus autoribus sint editi; quia tamen valde boni et utiles sunt, nihilque in eis quod canonicis obviet, invenitur, ideo Ecclesia eos legit, et permittit, ut ad devotionem, et ad morum informationem a fidelibus legantur. Eorum tamen auctoritas ad probandum ea quae veniunt in dubium, aut in contentionem, et ad confirmandam ecclesiasticorum dogmatum auctoritatem, non reputatur idonea, ut ait beatus Hieronymus in prologis super Judith et super libris Salomonis. At libri canonici tantae sunt auctoritatis, ut quidquid ibi continetur, verum teneat firmiter et indiscusse: et per consequens illud quod ex hoc concluditur manifeste; nam sicut in philosophia veritas cognoscitur per reductionem ad prima principia per se nota: ita et in Scripturis a sanctis doctoribus traditis veritas cognoscitur, quantum ad ea quae sunt fide tenenda, per reductionem ad Scripturas canonicas, quae sunt habita divina revelatione cui nullo modo potest falsum subesse. Unde de his dicit Augustinus ad Hieronymum: « Ego solis eis scriptoribus qui canonici appellantur, didici hunc timorem honoremque deferre, ut nullum eorum scribendo errasse firmissime teneam; ac si aliquid in eis offendero quod videatur contrarium veritati, nihil aliud existimem quam mendosum esse codicem, vel non esse assecutum interpretem quod dictum est, vel me minime intellexisse, non ambigam. Alios autem ita lego, ut quantalibet sanctitate doctrinave polleant, non ideo verum putem quia ipsi ita senserunt, sed quia mihi per illos auctores canonicos vel probabiles rationes, quod a vero non abhorreat, persuadere potuerunt. »
 
 
-[0021A] {#pl.113.0021a}
+[21A] {#pl.113.21a}
 Sunt igitur libri canonici Veteris Testamenti viginti duo, ad numerum viginti duarum litterarum Hebraeorum, ut scribere Origenem super primum psalmum refert Eusebius libro sexto Ecclesiasticae Historiae, et copiosius distinctiusque dicit beatus Hieronymus in prologo galeato super librum Regum, quod omnes in tres partes ab Hebraeis dividuntur: In Legem, id est quinque libros Moysi; in prophetas octo, et hagiographa novem; ut statim clarius patebit, quamvis nonnulli librum Ruth separent a libro Judicum, et Lamentationes Jeremiae a Jeremia, et inter Hagiographa computent, ut sint viginti quatuor libri 1 ad numerum viginti quatuor seniorum quos Apocalypsis inducit adorantes Agnum (Apoc. V) .
 
 
-[0021B] {#pl.113.0021b}
+[21B] {#pl.113.21b}
 Isti sunt libri qui sunt in canone, ut latius scribit beatus Hieronymus in prologo galeato qui est super libros Regum. Et primo quinque libri Moysi, qui appellantur lex, quorum primus est Genesis, secundus Exodus, tertius Leviticus, quartus Numeri, quintus Deuteronomium. Secundo sequuntur octo libri prophetales, quorum primus est Josue, secundus liber Judicum cum Ruth, tertius Samuel, id est, primus et secundus Regum, quartus Malachim, id est, tertius et quartus Regum; quintus Isaias, sextus Jeremias cum Lamentationibus, septimus Ezechiel, octavus liber duodecim prophetarum: quorum primus est Osee, secundus Joel, tertius Amos, quartus Abdias, quintus Jonas, sextus Michaeas, septimus Nahum, octavus Habacuc, nonus Sophonias, decimus Aggaeus, undecimus Zacharias, duodecimus Malachias. Tertio sequuntur Hagiographa novem, quorum primus est Job, secundus Psalterium, tertius Salomonis Proverbia, quartus ejusdem Ecclesiastes, quintus ejusdem Canticorum, sextus Daniel, septimus Paralipomenon, qui apud Hebraeos est unus liber, non duo; octavus Esdras cum Nehemia (est enim totus unus liber), nonus Esther. Quidquid autem extra hos est (de Veteri Testamento loquor) ut dicit Hieronymus, inter apocrypha est ponendum.
 
 
-[0021D] {#pl.113.0021d}
+[21D] {#pl.113.21d}
 Isti sunt libri qui non sunt in canone, quos tamen Ecclesia ut bonos et utiles libros admittit, non ut canonicos, inter quos sunt aliqui majoris auctoritatis, aliqui minoris. Nam Tobias, Judith, et Machabaeorum libri, Sapientiae quoque liber atque Ecclesiasticus, valde ab omnibus probantur; ita quod Augustinus libro de doctrina Christiana (lib. II, cap. 3) tres superiores numerat inter canonicos, et de Sapientia atque Ecclesiastico dicit, meruisse illos recipi in auctoritatem, et inter propheticos debere numerari. Et de libris Machabaeorum libro decimo octavo (Cap. 31) de Civitate Dei loquens, et de Esdrae libris dicit quod quamvis Hebraei non habeant eos pro canonicis, tamen Ecclesia habet illos pro canonicis propter quorumdam martyrum passiones vehementes atque mirabiles. Minoris autem auctoritatis sunt Baruch, et tertius et quartus Esdrae: nam Augustinus in loco supradicto nullam de his facit mentionem, cum tamen, ut dixi, alios apocryphos canonicis annumerat. Rufinus quoque in expositione Symboli, et Isidorus in libro sexto Etymologiarum, ubi hanc Hieronymi divisionem referunt, horum nihil meminerunt. Et ut numeres eos eo ordine quo sunt in Bibliis, quamvis alio ordine fuerint editi, primo sunt tertius et quartus libri Esdrae, qui dicuntur tertius et quartus; quia ante Hieronymum Graeci et Latini librum Esdrae canonicum secabant in duos libros, sermones Nehemiae, secundum librum appellantes. Isti autem tertius et quartus inter omnes, non canonicos minoris, ut dixi, sunt auctoritatis. Unde Hieronymus in prologo Esdrae eos appellat somnia, et in paucissimis Bibliis manuscriptis inveniuntur, et in multis impressis invenitur solum tertius. Secundus est Tobias, liber valde devotus et utilis. Tertius est Judith, quem dicit Hieronymus in prologo fuisse a Nicaena synodo computatum in numero sanctarum Scripturarum. Quartus liber Sapientiae, quem scripsisse Philonem Alexandrinum Judaeum doctissimum, fere omnes tenent. Quintus est liber Jesu filii Sirach, qui Ecclesiasticus dicitur: Sextus est Baruch, ut dicit Hieronymus in prologo Jeremiae. Septimus est Machabaeorum liber, in primum et secundum divisus.
 
 
-[0022B] {#pl.113.0022b}
+[22B] {#pl.113.22b}
 Neque aliquem moveat quod in Judith et Tobiae prologis dicitur quod apud Hebraeos inter hagiographa leguntur, quia manifestus error est 2 , et apocrypha, non hagiographa, est legendum: qui error in omnibus quos viderim codicibus invenitur: et inolevit, ut puto, ex pietate et devotione scribentium, qui devotissimas historias horrebant annumerare inter apocrypha. Nam quod hic error multis retro annis codices occupaverit, ostendit magister in historia Judith, ubi dicit: Hic liber apud Chaldaeos inter historias computatur, et apud Hebraeos inter apocrypha, quod dicit Hieronymus in prologo, qui sic incipit: « Viginti et duas litteras. » Si ergo alicubi in prologo super Judith legitur inter hagiographa, vitium scriptoris est, quod in ipso titulo deprehendi potest. Ex quo miror quod dictus magister non adverterit eumdem esse errorem in prologo Tobiae, ubi ipse dicit: « Hanc historiam Hebraei ponunt inter apocrypha. » Hieronymus tamen in prologo suo dicit inter hagiographa: Glossa quoque super dicto prologo Tobiae dicit potius et verius dixisset inter apocrypha: vel large accipit hagiographa, quasi sanctorum scripta, et ita non est de numero illorum novem quae proprie dicuntur hagiographa, quae sunt de catalogo, id est, de numero viginti duorum librorum Biblicorum. Nam cum Hieronymus in prologo Galeato, post enumerationem canonicorum librorum, dicat: « Hic prologus Scripturarum quasi galeatum principium, omnibus libris quos de Hebraeo vertimus in Latinum convenire potest, ut scire valeamus quidquid extra hos est, inter apocrypha esse ponendum. Igitur Sapientia, quae vulgo Salomonis inscribitur, et Jesu filii Sirach liber, et Judith, et Tobias, et Pastor, non sunt in canone: » quomodo credendum est, illum postea in illis prologis scripsisse eos inter hagiographa, et sibi ipsi contradicere? Si quis praeterea liberatiori examine Hieronymi verba in dictis prologis perpenderit, animadvertet illum scripsisse apocrypha, non hagiographa. Dicit enim in prologo Tobiae: « Exigitis ut librum Chaldaeo sermone conscriptum ad Latinum stylum traham, librum utique Tobiae, quem Hebraei de catalogo divinarum Scripturarum secantes, his quae apocrypha memorant, manciparunt. » In Judith autem ait: « Apud Hebraeos liber Judith inter apocrypha legitur, cujus auctoritas ad roboranda illa quae in contentionem veniunt, minus idonea judicatur. » Cum itaque dicat Hebraeos secare Tobiam de catalogo divinarum Scripturarum, et Judith auctoritatem minus idoneam judicari, si inter Hagiographa numeraret, et non inter apocrypha, contraria videretur in eodem loco scripsisse. Sed, ut dixi, scriptores hoc nomen apocrypha horrentes, devotione ac pietate quadam rejecto apocrypha, hagiographa scripserunt.
 
 
-[0023A] {#pl.113.0023a}
+[23A] {#pl.113.23a}
 Rufinus vero ubi supra, enumeratis libris canonicis, in quibus cum Hieronymo concordat, infert: « Haec sunt quae patres intra canonem concluserunt, ex quibus fidei nostrae assertiones constare voluerunt. Sciendum tamen est quod et alii libri sunt qui non canonici, sed ecclesiastici a majoribus appellati sunt, ut Sapientia quae dicitur Salomonis, et alia Sapientia quae dicitur filii Sirach. » Et infra: « ejusdem ordinis est libellus Tobiae, et Judith, et Machabaeorum libri: quae omnia legi quidem in ecclesiis voluerunt, non tamen proferri ad auctoritatem ex his confirmandam. Caeteras vero scripturas apocryphas nominaverunt, quas in ecclesiis legi noluerunt. »
 
 
-[0023B] {#pl.113.0023b}
+[23B] {#pl.113.23b}
 Praeterea est sciendum quod in libro Esther illa duntaxat sunt in canone quae scribuntur usque ad eum locum ubi posuimus: « Finit liber Esther, prout est in Hebraeo, quae postea sequuntur non sunt in canone. » Similiter in Daniele, illa tantum sunt in canone quae sunt usque ad eum locum ubi posuimus: « Finit Daniel propheta: quae post ea sequuntur non sunt in canone. »
 Quamvis autem David, id est, Psalterium apud Hebraeos non ponatur inter prophetas, sed inter hagiographa, tamen ere omnes Latini eum non solum prophetam sed summum prophetarum, vel secundum vocant. Danielem quoque inter prophetas numerant.
 
 
-[0023C] {#pl.113.0023c}
+[23C] {#pl.113.23c}
 Aliter quoque aliqui Latini diviserunt Vetus et Novum Testamentum, scilicet in libros legales, historiales, sapientiales et prophetales. Legales appellant quinque libros Moysi in Veteri Testamento: quibus in Novo faciunt respondere quatuor Evangelia. Historiales, Josue, Judicum, libros Regum, Paralipomenon, Esdra, Esther et Job: quibus in Novo correspondent Acta apostolorum. Sapientiales tres libros Salomonis, scilicet: Proverbia, Ecclesiasten, et Canticum canticorum: quibus in Novo correspondent Epistolae Pauli, et quae canonicae dicuntur. Prophetales faciunt David, id est, Psalterium, Isaiam, Jeremiam, Ezechielem, et duodecim prophetas et Danielem: quibus in Novo respondet liber Apocalypsis.
 
 
-[0024A] {#pl.113.0024a}
+[24A] {#pl.113.24a}
 Novi autem Testamenti omnes qui in Bibliis ponuntur libri, sunt in canone, testibus Hieronymo, Augustino et Isidoro, in locis supradictis. Hi sunt quatuor sacrosancta Evangelia, scilicet, Matthaeus, Marcus, Lucas, Joannes; Pauli apostoli Epistolae quatuordecim: quarum una est ad Romanos, ad Corinthios duae, ad Galatas una, ad Ephesios una, ad Philippenses una, ad Thessalonicenses duae, ad Colossenses una, ad Timotheum duae, ad Titum una, ad Philemonem una, ad Hebraeos una. Item Acta apostolorum. Item Epistolae septem, quae canonicae appellantur, quarum una est Jacobi, duae Petri apostolorum principis, Joannis apostoli et evangelistae tres. Judae, qui alias Taddaeus dicitur, una; demum liber Apocalypsis. Hi omnes libri pro canonicis habentur, quamvis ante Hieronymum a multis de Epistola ad Hebraeos dubitaretur, quam dubitationem ipse multis rationibus sustulit. Itidem de Epistola Judae, ac de secunda et tertia Joannis, in Ecclesia primitiva a multis, an deberent in canonem recipi, valde dubitatum est: de quarum prima sic dicit Hieronymus in libro de Viris illustribus: « Judas frater Jacobi parvam quidem quae de septem canonicis est, Epistolam reliquit: et quia de libro Enoch, qui apocryphus est, in ea assumit testimonium, a plerisque rejicitur, tamen auctoritatem vetustate jam et usu meruit, et inter sanctas Scripturas computatur. » De aliis autem duabus quae incipiunt, Senior, dicit Hieronymus in dicto libro in capitulis, Joannes et Papias, quod asserebantur esse Joannis presbyteri discipuli Joannis evangelistae, qui dicebatur senior Joannes, sed tamen omium approbatione jam sunt receptae, et citra cujusquam refragationem pro canonicis habentur.
 
 
-[113] {#pl.113.113}
+[113] {#pl.113.113.2}
 Hanc divisionem probant Hebraei qui Biblia sua ob id appellant , id est, viginti quatuor. Nunc tamen post concilium Tridentinum, sess. 5, decr. de canonicis Scripturis, non licet negare hos libros esse canonicos, excepto tertio et quarto Esdrae.

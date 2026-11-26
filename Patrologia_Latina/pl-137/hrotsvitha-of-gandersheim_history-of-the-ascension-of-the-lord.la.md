@@ -1,17 +1,17 @@
 ---
-id: pl.137.5863
-sigla: pl.137.history-of-the-ascension-of-the-lord
+id: pl.137.5863.la
+work: pl.137.5863
 title: "History of the Ascension of the Lord"
-work: "History of the Ascension of the Lord"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5863.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # History of the Ascension of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Historia ascensionis Domini
 HISTORIA ASCENSIONIS DOMINI.

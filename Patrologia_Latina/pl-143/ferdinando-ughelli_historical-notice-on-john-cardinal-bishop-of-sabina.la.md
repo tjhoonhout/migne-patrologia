@@ -1,17 +1,17 @@
 ---
-id: pl.143.8632
-sigla: pl.143.historical-notice-on-john-cardinal-bishop-of-sabina
+id: pl.143.8632.la
+work: pl.143.8632
 title: "Historical notice on John, Cardinal Bishop of Sabina"
-work: "Historical notice on John, Cardinal Bishop of Sabina"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8632.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on John, Cardinal Bishop of Sabina
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia historica
 NOTITIA HISTORICA.(UGHELLI, Italia sacra, I, 159.)

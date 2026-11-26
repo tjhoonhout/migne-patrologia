@@ -1,17 +1,17 @@
 ---
-id: pl.087.3446
-sigla: pl.87.admonition-on-the-letters-of-desiderius-of-cahors
+id: pl.087.3446.la
+work: pl.087.3446
 title: "Admonition on the Letters of Desiderius of Cahors"
-work: "Admonition on the Letters of Desiderius of Cahors"
 creator: "Heinrich Canisius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3446.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Admonition on the Letters of Desiderius of Cahors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Heinrich Canisius  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Monitum
 In sequentes Desiderii Epistolas Canisii monitum.

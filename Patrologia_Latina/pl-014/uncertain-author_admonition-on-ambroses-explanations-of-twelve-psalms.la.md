@@ -1,41 +1,40 @@
 ---
-id: pl.014.645
-sigla: pl.14.admonition-on-ambroses-explanations-of-twelve-psalms
+id: pl.014.645.la
+work: pl.014.645
 title: "Admonition on Ambrose's Explanations of Twelve Psalms"
-work: "Admonition on Ambrose's Explanations of Twelve Psalms"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 14"
-columns: "14–0919"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 14"
+columns: "14–919"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/645.xml)"
 status: current
-anchors: "sigla.reference — {#pl.14.colN}"
+anchors: "migne-column — {#pl.14.colN}"
 ---
 
 # Admonition on Ambrose's Explanations of Twelve Psalms
 
 **Author**: Uncertain author  
 **Series**: PL 14  
-**Columns**: 14–0919  
-
+**Columns**: 14–919  
 [14] {#pl.14.14}
 Admonitio
 IN XII PSALMORUM ENARRATIONES ADMONITIO.
 
 
-[0915] {#pl.14.0915}
+[915] {#pl.14.915}
 Divum Ambrosium superioribus libris expositiones psalmorum aliquot inseruisse jam ante non semel indicavimus (Admonit. in lib. de Tobia, Lib. de Interpell. et Apolog. David) , ac praeterea etiam in subsequenti volumine animadvertemus (Orat. de Obit. Theodos.) . Tantae scilicet utilitatis, immo vero et necessitatis esse ducebat hujusmodi enarrationibus populum suum instituere! Non alia quoque haud dubie causa inductus ad hosce XII psalmos edisserendos appulit mentem. Illos temporibus occasionibusque diversis partim concionando, partim dictando, cum nimirum jam publice verba facere sibi per valetudinem non liceret, explanavit. Isthic autem Psalterii seriem secutus non est, quandoquidem ultimo loco elucubravit psalmi XLIII commentationem. Unde intelligas hanc XII psalmorum collectionem quam secundum ordinem mss. nostrorum exhibemus, Ambrosii esse non posse. Fortassis illam concinnaverit quispiam e discipulis ejus, atque adeo Paulinus ipse; quippe qui ultimam ejusdem enarrationem illo dictante exceperit. Utrum vero quidquid S. Praesul in idem argumentum unquam edidit, ea collectione contineatur, incertum est. Siquidem apud antiquissimos auctores (Hieron. Epist. 89, in edit. nova August. 75; Cassiod. lib. de div. Litt. cap. 4) qui de hoc aliquid scripsere, quot psalmos ille exposuerit, nusquam reperimus.
 
 
-[0917] {#pl.14.0917}
+[917] {#pl.14.917}
 Arbitrati sunt nonnulli ex ea praefatione quae primo psalmo praemittitur, recte colligi Doctorem nostrum de illustrando commentationibus omni Psalterio suscepisse consilium. Verum cum illa praefatio tantummodo Basilii, de quo nihil tale memoratur, imitationem contineat, ac sermone uno ad populum habito constet; quo quidem ille psalmorum in genere laudes amplificat, sed praeterea nihil recipit se praestiturum: non multum urgere nobis videtur ea ratio. Hinc paulo validiorem duci posse existimamus tum quod psalmum XXXVI enucleans enarrationem LVII polliceatur (Num. 32) , quam non reliquit: tum quod XLIII integrum explanare non valuerit, ultimi sui morbi conflictatione praepeditus. Pulcherrimae autem illi praefationi Vir sanctus primi psalmi expositionem continua serie conjunxit; ut ex transitione qua inter se illae copulantur, intelligimus. Sed illud quoque istic animadvertimus ipsum in Ecclesia sua et post consuetos psalmorum cantus sermonem habuisse; nec non una cum aliis auditoribus interfuisse catechumenos. Quod forte non male arguit eumdem per Quadragesimam esse pronuntiatum. Cujus annum etsi certo non deprehendamus, tamen ad illius cognitionem accedere utcumque possumus. Etenim eam concionem non tantum libris de obitu fratris Satyri ac de Fide resurrectionis qui in eadem citantur, constat posteriorem esse; verum etiam post popularem cantum in Ecclesia Mediolanensi institutum habitam. Coepisse enim populi cantum priusquam hic psalmus ab Ambrosio explicaretur, ipse satis declarat; cum post memoratam mulierum, virginum, senum, infantium, regum, militum psalmodiam ita subjungit: cum psalmus legitur, ipse sibi effector est silentii. Omnes loquuntur, et nemo obstrepit (Praefat. num. 9) . Quae sane haud obscure designant studia recentis instituti adhuc ferventia; unde fit ut eamdem opellam ultra annum CCCXC rejiciendam non putemus.
 Psalmi XXXV et aliorum quinque sequentium enarrationes eumdem orationis characterem prae se ferunt. Extra controversiam est eas omnes ad populum fuisse pronuntiatas; hoc enim Scripturae quae in Ecclesia eodem die lecta fuerat priusquam diceret Ambrosius, frequens mentio satis ostendit (In Psalm. XXXV, n. 20; In psalm. XXXVI, num. 2 et alibi) . Cum autem pius pastor unice gregis sui profectum in concionibus spectaret suis; idcirco in his praecipua quadam cura moralem sensum vestigat et prosequitur. Sicubi tamen mystici evolvendi occurrat locus, eum sibi minime omittendum putat. Verumtamen quae sua modestia est, dum in utroque sensu aliorum placitis suam quoque adjicit sententiam, auditorum judicio quidnam praestare videatur, numquam non permittit. Hinc praeclara illa: Nostrum est enim quaerere veritatem, tuum est eligere quid sequaris (In psalm. XXXVIII, n. 22) . At vero illic non solum mores ad virtutem informandi studium elucet; summa insuper adhibetur diligentia, ut mentes orthodoxae fidei dogmatis imbuantur. Ea de causa varios haereticos, ut puta Novati, Apollinaris, ac potissimum Arii sectatores impugnat. Ibidem etiam non modo Trinitatis atque Incarnationis mysteria enodat et confirmat singulari perspicuitate: sed et geminam Christi voluntatem atque operationem ita explicat (In psalm. XXXIX, num. 16, et alibi) , ut vix praestantius quidquam post exortos Monothelitas exspectares. Facit autem haec mysteriorum tam sublimium expositio, ut ei solos interfuisse baptizatos existimemus; maxime cum isthic nihil observetur, quod apte ad catechumenos queat referri. Caeterum nec ibi pro nata occasione praetermittit tritas quasdam retundere idololatrarum criminationes.
 Quisquis easdem commentationes, imprimis autem ipsarum exordia inter se non perfunctorie comparaverit, tantam in eis cohaerentiam cognationemque deprehendet; ut detecto quotus annus uni cuipiam inscribi debeat, crediturus sit aetatem omnium sibi esse exploratissimam. Itaque illas non nisi post VIII idus Sept. anni 393 lucubratas aut peroratas fuisse haud magno negotio cognoscemus; cum evidentissimum sit mentionem in psalmo XXXVI fieri victoriae (Enarr. in psal. XXXVI, num. 19) quam eo die ope divina de Eugenio tyranno reportavit Theodosius. Et hanc temporis definitionem confirmant bene multa. Primum enim Sanctus hic noster de Sarmationis ac Barbatiani defectione a monastico instituto quasi de re minime recenti loquitur: Dudum, inquit (Enarr. in psal. XXXVI, num. 49) , de monasteriis exierunt. Horum autem Apostatarum fugam ad annum 389 refert accuratior supputatio. Deinde ubi dicit: Exstiterunt Ariani regali subnixi potentia, qui templum Domini putarent sibi esse tradendum, persecutionum acerba minitantes (Enarr. in psalm. XXXVII, num. 19 et num. 43) ; nequaquam obscurum est persecutionem Justinae designari. Tertio nonne Theodosium ob Thessalonicensium caedem admonere videtur illis verbis: Imitamini, imperatores, exemplum divinum, etc. (In psalm. XL, num. 38) ? Sed neque nobis absurdi notam merito quisquam inusserit, si dixerimus ibidem esse nonnulla, quae scite in ejusdem principis numquam satis laudatam poenitentiam cadant. Haec autem omnia ante annum 389 evenisse in confesso est. Postremo commentaria sua in Lucam citat quasi non ita pridem composita (In psalm. XXXVIII, num. 1) ; quandoquidem memorati loci expositionem repetit, ut quam auditorum animis desperet adhuc esse praesentem.
 
 
-[0919] {#pl.14.0919}
+[919] {#pl.14.919}
 Quae cum sic habeant, existimamus fore neminem qui easdem enarrationes ad Justinae persecutionem obstinatius referendas esse contendat. Non ignoramus tamen Ripamontium Histor. Mediol. a se beati Caroli jussu editarum decade I, affirmare sub idem tempus praelia quaedam inter orthodoxos et Arianos esse commissa, in quibus multa in priorum gratiam miracula his quae in psalmo XXXVI describuntur, plane similia contigerint. Verum hujus auctoris cum non nisi veteribus quibusdam iconibus, inscriptionibus, aut denique certorum locorum appellationibus nitatur, auctoritas non est tanti, ut scriptorum omnium soli bello in Eugenium tyrannum gesto eadem prodigia tribuentium consensui anteponatur. Nam quod sanctus Vir petitionem Arianorum quae aliquot ante annos facta fuerat, commemoret; id certe non magis mirum videri debet, quam quod librorum de Poenitentia multo antiquiorum (In psal. XL, n. 24) , immo et eventus cujusdam quem puer adhuc ipse conspexerat, mentionem neutiquam praetermiserit.
 Nunc veniamus ad explicationem psalmi XLIII, quod ex operibus Doctoris nostri ultimum est. Eam ille Paulino diacono suo atque amanuensi paucis antequam fato fungeretur, diebus dictavit, jam Deo quo prope diem potiturus erat, plenus; ut clypeo igneo, quem capiti ejus idem Paulinus impendentem vidit, portendebatur. In hac profecto lucubratione singularia quaedam virtutum specimina consignavit (Paulin. in vita Ambrosii) ; nec enim tantum modestiam maximam prodit cum in explicandis Scripturis ingenio suo se diffidere profitetur: verum etiam summum studium erga fidem catholicam cujus gratia adversus haereticos, maxime autem Arianos ad extremum usque spiritum decertavit; praeterea vero eximiam charitatem in gregem suum, cujus demum instituendi laboribus immortuus est. Colligimus etiam ex eodem Paulino (Ibid.) postremam hanc scriptionem Ambrosii festis paschalibus anni 397 ascribendam esse; quandoquidem eo tempore, ut fert probabilior opinio, in vivis agitare desiit. Qua de re alibi dicetur uberius.
 Ultimae quatuor Enarrationes quarum una citatur ab Augustino, perinde ac aliae sermonibus constant, quod et styli ratio, et citati Scripturae per eosdem dies in Ecclesia recitatae loci satis indicant (In Psalm. XLV, num. 15 et alibi) . Sed valde quoque credibile est earum singulis singulos sermones contineri, cum psalmorum versiculi raptim percurrantur, et ultimorum expositio quam priorum multo sit brevior; ne scilicet ob moram longiusculam taedio afficerentur auditores. Harum porro character minime diversus est: nec jam in ipsis sicut in superioribus versiones Aquilae, Theodotionis, aut Symmachi referuntur, excepta ultima cujus semel tantum et quasi obiter fit mentio. Et hinc forte non absurde colligas eamdem quae unius, etiam aliarum aetatem esse. Quapropter cum psalmi LXI explanationem manifestum sit habitam fuisse proxime post Gratiani caedem, alteram Ambrosii legationem ad Maximum, et Theodosii de hoc tyranno victoriam, sequitur eas omnes anno 390 cui plures hujusmodi Ambrosianas lucubrationes tribuunt historici, vix posse dici posteriores.

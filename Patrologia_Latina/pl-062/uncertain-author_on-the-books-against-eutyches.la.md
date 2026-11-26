@@ -1,25 +1,24 @@
 ---
-id: pl.062.1232
-sigla: pl.62.on-the-books-against-eutyches
+id: pl.062.1232.la
+work: pl.062.1232
 title: "On the books against Eutyches"
-work: "On the books against Eutyches"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
-columns: "62–0502B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 62"
+columns: "62–502B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1232.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # On the books against Eutyches
 
 **Author**: Uncertain author  
 **Series**: PL 62  
-**Columns**: 62–0502B  
-
+**Columns**: 62–502B  
 [62] {#pl.62.62}
 In libros contra Eutychem
 IN LIBROS CONTRA EUTYCHEM.
@@ -27,14 +26,14 @@ IN LIBROS CONTRA EUTYCHEM.
 ### Lib. I, pag. 1, Religiosorum principum severis sanctionibus.
 
 
-[0499] {#pl.62.0499}
+[499] {#pl.62.499}
 Lib. I, pag. 1, Religiosorum principum severis sanctionibus.
 De imperatoribus loquitur Marciano et Leone. Ad haec, de Zenone prudentiore facto, cum Theclae martyris beneficio regnare iterum coepisset, ut refert Evagrius lib. III, cap. 8 et 9. De Justino item seniore, ejusque successore Justiniano, si ad eorum imperia (ut verisimile est) vitam produxit Vigilius, qui anno Christi 484 Byzacenorum omnium episcoporum ultimus erat, ac fortasse tracenario non major. Nam ab his omnibus principibus adversus haeresim Eutychianam editas esse sanctiones sacra historia docet.
 
 ### Pag. 12. Civitatis Constantinopolitanae.
 
 
-[0499B] {#pl.62.0499b}
+[499B] {#pl.62.499b}
 Pag. 12. Civitatis Constantinopolitanae.
 79 Sic omnia quae vidimus exemplaria, uno excepto Jurensi, in quo habetur civitatis Constantinae: quam lectionem alteri putarem praeferendam, nisi dum tautologiae speciem vitat, incurreret in aequivocum. Nam civitas Constantina proprie est Cirta, Numidiae metropolis. Victor Schotti, de Caesaribus, in Constantino: Tum per Africam sacerdotium decretum Flaviae genti: Cirtaeque oppido, quod obsidione Alexandri ceciderat, reposito, exornatoque nomen Constantina inditum.
 
@@ -45,7 +44,7 @@ Huic operi significat Vigilius se adjunxisse de duarum in Christo naturarum dist
 ### Pag. 13. Transferendi in Graecum.
 
 
-[0499C] {#pl.62.0499c}
+[499C] {#pl.62.499c}
 Pag. 13. Transferendi in Graecum.
 Scribebat enim inter Graecos, et quidem Constantinopoli. Aeneas Parisiensis episcopus, in opere contra Graecos, cap. 74, fere ex Theodulfi Collectaneis, Vigilius, inquit, Africanus episcopus Spiritum sanctum a Patre Filioque procedere, his verbis demonstrat, in libris quos scripsit Constantinopoli, in defensionem tomi Leonis papae contra Eutychianistas. Subdit locum ex Vigilii lib. I, cap. 10, quem descripsimus in Vindiciis, pag. 29.
 
@@ -56,7 +55,7 @@ Hoc loco Epistolae Pauli ad Hebraeos cap. II versu 9, ubi habet vulgata editio: 
 ### Pag. 22. Dum voce depromi calcatur.
 
 
-[0500B] {#pl.62.0500b}
+[500B] {#pl.62.500b}
 Pag. 22. Dum voce depromi calcatur.
 Sic habet codex Jurensis pervetustus et optimae notae, cum sit in vulgatis palpatur, obscuro aut verius nullo sensu. Calcatur autem idem est quod negligitur.
 
@@ -67,24 +66,24 @@ Vides censeri a Vigilio Eusebium inter Latini sermonis apostolicos viros, cum Hi
 ### Lib. III, pag. 24. Paternae divinitatis extorrem.
 
 
-[0500D] {#pl.62.0500d}
+[500D] {#pl.62.500d}
 Lib. III, pag. 24. Paternae divinitatis extorrem.
 Ita mss. codices, non (ut in vulgatis) exortem. Idem Vigilius lib. XI de Trinitate, ab arcanis Patris extorrem; et post 82 pauca, nec sit extorris a Patre. Extorris, ex etymo, quasi extra terram; sicut exsul, qui extra solum. Hic extorris Vigilio, pro alieno, sejuncto, extraneo. Antiquorum Christianorum usu, extorres diversi erant a professoribus et confessoribus; imo et ab exsulibus et a relegatis. Professor erat qui ultro et non interpellatus fidem Christi profitebatur. Confessor, qui tantum interpellatus; cui si pro fide pati aliquid contingeret, etiamsi non usque ad mortem, martyr dicebatur: quam tamen appellationem solis ad mortem usque vexatis attribuit posterior aetas. Extorris, qui sponte patrio solo excesserat, sive tormentorum metu, sive alia ex causa. Exsul, qui patria ejectus fuerat. Relegatus, qui certum in locum amandatus. Plura in rem hanc Baronius 2 Januarii, littera II; Ludovicus de la Cerda in Adversariis sacris, cap. 72, num. 6.
 
 ### Pag. 25. Secundum quam, propter unionem personae, cum sit Deus, servus factus est Patris.
 
 
-[0501A] {#pl.62.0501a}
+[501A] {#pl.62.501a}
 Pag. 25. Secundum quam, propter unionem personae, cum sit Deus, servus factus est Patris.
 Ita omnes quos vidimus codices mss. Corrupte, ut videtur, in vulgatis: eaque secundum naturae suae veritatem, divinitati in eamdem personam unita est: propter quam unionem personae, cum sit Deus, servus factus est Patris.
 
 ### Lib. IV, pag. 34. Defensio epistolae S. Leonis.
 
 
-[0501B] {#pl.62.0501b}
+[501B] {#pl.62.501b}
 Lib. IV, pag. 34. Defensio epistolae S. Leonis.
 Haec est beati Leonis papae I Epistola ad Flavianum episcopum Constantinopolitanum, quae duodecima censetur inter ejus decretales Romae editas anno 1591, in aliis fere editionibus decima: pro qua hoc libro IV pugnat ex professo Vigilius noster adversus Eutychianum incerti nominis, a quo liber exierat adversus epistolam hanc S. Leonis, et synodi Chalcedonensis decreta: quem et cap. 15 impiissimum appellat, et Eutychianae haereseos veneno infectum. Quam bonae 83 autem causae patrocinetur Vigilius, intelliget qui meminerit quibus verbis ea epistola a concilii Chalcedonensis Patribus commendata sit, quantoque omnium Ecclesiarum consensu et applausu ab orthodoxis accepta: de cujus textu quispiam (inquit Gelasius, sive Hormisdas in Decreto de Scripturis) si usque ad unum iota disputaverit, et non eam in omnibus venerabiliter receperit, anathema sit. Antiquus auctor Vitae S. Amati, ex monacho primum Agannensi, deinde Luxoviensi, Habendensis abbatis: Mox itaque, ait, cum ad finem venisset, cuidam fratri praecepit: Affer, inquit, epistolam papae Leonis ad sanctum Flavianum datam; quae coram me legatur, quoniam in ea plenissima ratio fidei catholicae continetur. Allata itaque epistola coram eo legebatur. Cumque recenseretur, vir sanctus dicebat: Sic credo (Trinitas ineffabilis): ita confiteor, Deus omnipotens: ita de te sentio, Fili Dei, Jesu Christe, qui pro nostra salute dignatus es in hunc mundum venire: sic de te intelligo, Spiritus sancte, procedens ab utroque, Patre et Filio. Unum Deum in Trinitate, et Trinitatem in unitate confiteor. Ita edoctus de tua sentio Incarnatione, piissime Christe. Quid plura? per universas sententias suam semper aptabat confessionem; ut scilicet vir sanctus se in omnibus orthodoxum comprobaret. Sic habent mss. codices, Romaricensis, et S. Maximini Trevirensis, ac fere eadem Surius 13 Septembris. Sed et hanc epistolam in Occidentalibus Ecclesiis per Adventum olim legi solitam refert Baronius anno Christi 449, num. 42, ex codice Sanctae Mariae ad Martyres: nosque eam descriptam vidimus in pervetusto codice S. Benigni Divionensis, inter lectiones proxima hebdomada ante Natalem Domini recitari consuetas. Non commemoro quod ex ore Gregorii Magni acceptum narrat Joannes Moschus, seu Sophronius in Prato, cap. 147, hanc ipsam epistolam a S. Leone, cum eam scripsisset, principis apostolorum Petri tumulo impositam, et beati ipsius Petri manu emendatam. Quo mihi superflua videtur de hujus epistolae auctore contentio; objicientium Marcellinum comitem, qui Viviano et Felice coss. de Prospero agens: Epistolae quoque, inquit, papae Leonis adversus Eutychem de 84 vera Christi incarnatione datae, ab isto dictatae creduntur: quod iisdem verbis refert in Prospero Gennadius; tametsi in Leone easdem ipsas epistolas Leoni diserte ascribat. Sane scriba qui principi aut pontifici est ab epistolis, sive a commentaris, manus quodammodo ejus est: perspecta enim domini mente quoad argumenti summam, rescripto formam addere, suoque illud stylo exarare solet. Ita scriptum idem et principi et scribae imputari potest; ut in Theodorici Wisigotthi edictis videre est, quae et Cassiodoro tribuuntur. Singularis quaestio est de hac epistola ad Flavianum adversus Eutychianam haeresim conscripta, an de Prosperi, an de Leonis papae ingenio extusa sit; cum utrumque et disertissimum, et fidei dogmatum apprime callentem fuisse constet. In quo difficile est quidquam certi statuere. Si conjectura agendum est, existimaverim illam et Leonis et Prosperi opus fuisse, qui ambo communicatis inter sese et cum Deo consiliis, eam omni ex parte perfecerint. Haud certe aliena est ab indubitatis aliis operibus magni Leonis: et quamvis aliquid in eam contulisset Prosper, Leoni tamen in primis tribuenda est, ut qui eam recensuerit, emendandam Petro apostolo detulerit, auctoritate sua firmarit, ac per omnes Orientis Occidentisque Ecclesias sparserit; adeo ut ab eo velut catholicae Ecclesiae summo capite vim traxerit ad fidem stabiliendam.
 
 
-[0502B] {#pl.62.0502b}
+[502B] {#pl.62.502b}
 Caeterum quanto studio allaboratum sit vel inde a prima sacri hujus opusculi editione, ut quale ab auctore suo prodierat, ne apice quidem immutato intactum illibatumque servaretur; praeter Gelasii decretum (de quo supra) probant Galliarum episcopi, Ceretius, Salonius et Veranus, dum ad Leonem de hac ipsa epistola sic scribunt: Magna praeterea et ineffabili quadam nos peculiares tui gratulatione succrescimus, quod illa specialis doctrinae vestrae pagina ita per omnium Ecclesiarum conventicula celebratur, ut vere consona omnium sententia declaretur, merito illic principatum sedis apostolicae constitutum, unde adhuc apostolici spiritus oracula reserentur. Idcirco, si dignanter admittitis, deprecamur ut opus et praesentibus et futuris temporibus 85 profuturum, quod nos asservandi studio foliis mandare curavimus, sanctitas vestra percurrere, et si quid librarii errore defuerit, emendare dignetur. Vel si salutarem lecturis omnibus paginam aliquo studii vestri accumulatis augmento, id ipsum addi libello huic sollicita pietate jubeatis: ut non solum plures sancti episcopi fratres nostri per Gallias, verum etiam multi ex laicis filii vestri, qui epistolam istam magnopere pro veritatis manifestatione desiderant, remissam ad nos, et sancta manu vestra emendatam transcribere, legere, et tenere mereantur. Dolemus tamen, tanti momenti paginam non typis Italicis, non Gallicis, non Germanicis prodiisse adeo illimem ut omni prorsus mendo careat. Quo nobis injecta mens est, ut ei expurgandae adniteremur: ope nimirum Graecae versionis, Chalcedonensis concilii actis illigatae, nec non trium codicum mss. probae notae et adorandae vetustatis. Primus est, actorum concilii Chalcedonensis, collectore Rustico diacono, ex bibliotheca Joannis Bouhierii Divionensis, viri senatorii. Alter ex libro sacrarum Lectionum S. Benigni. Tertius noster, qui fidei dogmata ex Ambrosio, Augustino, Fulgentio, variisque pontificum et conciliorum decretis excerpta continet. Igitur ex his recensitam a nobis hanc epistolam damus: cui et scholia subjiciemus, in quibus primus codex littera A, secundus littera B, tertius littera C designabitur.

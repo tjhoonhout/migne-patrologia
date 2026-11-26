@@ -1,17 +1,17 @@
 ---
-id: pl.003.2384
-sigla: pl.3.decretal-letters
+id: pl.003.2384.la
+work: pl.003.2384
 title: "Decretal letters"
-work: "Decretal letters"
 creator: "Uncertain author (Stephen I?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1003D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2384.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Decretal letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Uncertain author (Stephen I?)  
 **Series**: PL 3  
 **Columns**: 3–1003D  
-
 [3] {#pl.3.3}
 Epistolae decretales
 APPENDIX. EPISTOLAE DECRETALES S. STEPHANO ADSCRIPTAE.
@@ -28,16 +27,16 @@ APPENDIX. EPISTOLAE DECRETALES S. STEPHANO ADSCRIPTAE.
 1 EPISTOLA I STEPHANI PAPAE I AD HILARIUM EPISCOPUM.
 
 
-[0997B] {#pl.3.0997b}
+[997B] {#pl.3.997b}
 ARGUMENTUM.-- Qui sint infames, et qui ad gradus ecclesiasticos vel ad accusationem non sint admittendi; et de vestimentis ministrorum, ut sacrata sint. I. Qui sint infames, vel qui ad gradus ecclesiasticos, sive ad accusationem non sunt admittendi. II. De reverentia praepositis exhibenda. III. De vestimentis ecclesiasticis.
 
 
-[0997C] {#pl.3.0997c}
+[997C] {#pl.3.997c}
 DILECTISSIMO FRATRI ATQUE FAMILIARI AMICO HILARIO, STEPHANUS EPISCOPUS, INTIMAE CHARITATIS SALUTEM.
 Quamquam sperem (S. Leo, epist. 46) dilectionem tuam ad omne opus bonum esse devotam, tamen pro familiaritate, qua nobis conjunctus esse cognosceris, ut tua efficacior fiat industria, congruum nobis visum est has fraternitatis litteras tuae dilectioni debere dirigere. Monemus te, frater charissime, semper in bonis manere, et a malis cavere; cum bonis et rectae fidei ac sanctae conversationis hominibus assidue esse, et a perversis, ac fratrum insidiatoribus, nisi ut eos convertas, et ad concordiam reducas, separari; quoniam, ut ait Apostolus, corrumpunt bonos mores colloquia mala (I Cor. XV) . Et ipsa per se Veritas dicit: Si oculus tuus scandalizaverit te, erue eum et projice abs te. Et si manus tua scandalizaverit te, abscinde eam et projice abs te. Similiter et de pede agendum est, quia melius est tibi, luscum aut claudum intrare in regnum coelorum, quam duos oculos, aut duas manus, aut duos pedes habentem mitti in gehennam ignis (Matth. XVIII; Marc., IX) . Et in Ecclesiastico invenitur libro: In bonis viri inimici illius: In tristitia vero et in malitia illius amicus agnitus est. In labiis suis indulcat inimicus, et in corde suo insidiatur, ut subvertat te in foveam. Et qui tetigerit picem, inquinabitur ab ea. Et qui communicaverit superbo, 2 induetur superbia. Pondus super se tollit, qui honestiori se communicat. Ditiori te ne fueris socius. Quid communicabit cacabus ad ollam? Quando se colliserint, confringetur. Dives injuste aget et fremet, pauper autem laesus tacebit. Si largitus fueris, assumet te; et si non habueris, derelinquet te. Si habes, convivet tecum, et evacuabit te, et ipse non dolebit super te; si necessarius illi fueris, supplantabit te, et subridens spem dabit, narrans tibi bona, et dicet: Quid opus est tibi? Et confundet te in cibis suis, donec te exinaniat bis et ter; et in novissimo deridebit te. Postea videns, derelinquet te, et caput suum movebit ad te. Humiliare Deo. et expecta manus ejus. Attende, ne seductus 3 in stultitia humilieris. Noli esse humilis in sapientia tua, ne, humiliatus, in stultitiam seducaris. Advocatus a potentiore, discede: ex hoc enim magis te advocabit. Ne improbus sis, ne impingaris, et ne longe sis ab eo, 4 et eas in oblivionem. Ne retineas ex 5 aequo loqui cum illo, et ne credas multis verbis illius. Ex multa enim loquela tentabit te, et subridens interrogabit te de absconditis tuis. Immitis animus illius conservabit verba tua, et non parcet de malitia et de vinculis. Cave tibi, et attende diligenter auditui tuo, quoniam cum subversione tua ambulas. Audiens vero illa quasi in somnis, vide et vigilabis. Omni vita tua dilige Deum, et invoca illum in salute tua. Omne animal diligit simile sibi, sic et omnis homo proximum sibi. Omnis caro ad similem sibi 6 conjungitur, et omnis homo simili sibi 7 sociatur. 8 Si communicabit lupus agno aliquando, sic peccator justo. Quae communicatio sancto homini ad carnem? Aut quae pax bona diviti ad pauperem? Venatio leonis, onager in eremo; sic pascua divitum sunt pauperes. Et sicut abominatio est superbo humilitas, sic execratio diviti pauper. Dives commotus confirmatur ab amicis; humilis autem cum ceciderit, expelletur et a notis. Diviti decepto multi recuperatores; locutus est superba, et justificaverunt illum: humilis deceptus est, insuper et arguitur. Locutus est sensate, et non est datus ei locus. Dives locutus est, et omnes tacuerunt, et verbum illius usque ad nubes perducent. Pauper locutus est, et dicunt: Quis est hic? Et si offenderit, subvertent illum. Bona est substantia cui non est peccatum in conscientia, et nequissima paupertas in ore impii. Cor hominis immutat faciem illius, sive in bona, sive in mala. Vestigium boni cordis et faciem bonam difficile invenies, et cum labore (Eccli., XII, XIII) . Hoc, frater, cave tibi, et post concupiscentias tuas non vadas (Eccli., XXIII, 30) .
 
 
-[0999B] {#pl.3.0999b}
+[999B] {#pl.3.999b}
 9 I. Quod vero consuluisti Sedem apostolicam, qui sunt infames, aut qui ad gradus ecclesiasticos non sunt admittendi, et nosse te credimus, et pro auctoritate Sedis apostolicae te informare non denegamus. Infames autem esse eas personas dicimus quae pro aliqua culpa notantur infamia (6, q. 1; et in Decret. Ivo. lib. IV) , id est omnes qui christianae legis normam abjiciunt, et statuta ecclesiastica contemnunt; similiter fures, sacrilegos, et omnes capitalibus criminibus irretitos; sepulchrorum quoque violatores, et Apostolorum atque successorum eorum, reliquorumque patrum statuta libenter violantes, et omnes qui adversus patres (Anianus in sent. Pauli libri I, tit. II, const. II, tit. XXXIX. Cod. Theod.) armantur, qui in omni mundo infamia notantur. Similiter et incestuosos, homicidas perjuros, raptores (Proclus ad Domnum Hadr. coll. cap. XVII) , maleficos, veneficos, adulteros, de bellis fugientes, et qui indigna sibi petunt loca tenere, aut facultates Ecclesiae abstrahunt injuste, et qui (Anianus in const. VIII, tit. XXXIX, libri IX. Cod. Theod.) fratres calumniantur aut accusant, et non probant; vel qui contra innocentes principum animos ad iracundiam (Cod. Theod. lib. IX, tit. I, cap. XI. Hadr. coll. XLVIII) provocant; et omnes anathematizatos, vel pro suis sceleribus ab Ecclesia pulsos, et omnes quos ecclesiasticae (Anianus, const. III, tit. XXXIX, libri IX, Cod. Theod.) vel saeculi leges infames pronuntiant. Hos vero non (Hadr. coll. CXIX) ad sacros Ordines licet promovere, nec servos 10 ante legitimam libertatem, nec poenitentes, nec bigamos, nec eos qui curiae deserviunt, vel qui non sunt integri corpore, aut sanam non habent mentem vel intellectum, aut inobedientes sanctorum decretis existunt, aut furiosi manifestantur: hi omnes nec ad sacros gradus debent provehi nec isti, nec liberti, neque suspecti; nec rectam fidem vel dignam conversationem non habentes, summos sacerdotes possunt accusare.
 
 
@@ -111,15 +110,15 @@ XII. Criminationes (Hadr. coll. 67) adversus doctorem nemo suspiciat, quia magis
 Data nonis aprilis, Valeriano et Gallieno, viris clarissimis, consulibus ( Anno Christi 255).
 
 
-[0997] {#pl.3.0997}
+[997] {#pl.3.997}
 EPISTOLA. Haec et sequens, non secus ac praecedentes, adulterinae viris cruditis censentur. Al. induet superbiam. Al. stultitiam. Al. ne. Fort. aequo, ut in vulgata vers. Al. conjungetu Al. sociabitur. Al. sicut.
 
 
-[0999C] {#pl.3.0999c}
+[999C] {#pl.3.999c}
 I.-- Quod vero consuluisti Sedem. Qui hic a Stephano ob infamiam, bigamiam, defectum corporis aut animi, irregulares esse declarantur, hos ad suscipiendos ordines sacros inhabiles et incapaces esse debere, Apostolorum Constitutionibus et Canonibus, jam diu ante hunc Pontificem constitutum fuit, ut patet Canonibus Apostolorum XVII et quibusdam sequentibus. Vide quae ibi diximus. [SEVER BIN.] Alias non ordines nec servos.
 
 
-[0999D] {#pl.3.0999d}
+[999D] {#pl.3.999d}
 III.-- Vestimenta . . . sacrata esse debent. Circa vestimenta quibus utuntur ministri sacri, plura constituuntur. Primum, ut vestes quibus sacerdotes, diaconi, reliquique Ecclesiae ministri sacri in ministeriis sacris utuntur, ab illis quibus communiter induuntur, sint distinctae. Alterum, ne quis iisdem extra sacrum ministerium utatur vel induatur. Tertium, ut ordinarie per episcopalem, vel saltem sacerdotis alicujus super hac re privilegium habentis, benedictionem sint consecratae juxta ritum ab Ecclesia praescriptum. Quartum, ne a laicis hominibus contingantur. Horum quaedam ab antecessoribus pontificibus constituta, hoc decreto dumtaxat confirmantur. Nam Anacletus papa, Clementis successor, prima decretali epistola haec ait: Episcopus ministros secum habeat sacris indutos vestimentis. Soter, ne a laicis, etiamsi sacratae virgines sint, contingantur, constituit. Vide quae diximus in notis ad Vitam Sixti et Soteris. Haec autem bene et recte constituta esse probatur exemplo Veteris Testamenti, in quo Deus propria et sancta vestimenta instituit, quibus sacerdotes et ministri Dei in templo et sacrificiis Domini uterentur, ut constat Exodi cap. XXVIII. Multo magis igitur, ut recte colligit Ivo Carnotensis, epist. CXXIV, in lege nova sacerdotes ad divinum cultum ac ministerium recte peragendum, et praesertim ad corpus et sanguinem Domini consecrandum sacris vestibus uti oportuit. Quae vero primorum saeculorum Pontificibus auctoribus recte constituta sunt, non modo posterioribus hisce, sed etiam anterioribus saeculis, recepta fuisse testatur Hieronymus in capite LIV Ezech., ubi dicit: Religio divina alterum habitum habet in ministerio, alterum in usu vitaque communi. Item epistola III ad Heliodorum, referi Nepotianum, morti vicinum, avunculo dixisse: Hanc tunicam, qua utebar in ministerio Christi, mitte dilectissimo mihi aetate patri, fratri, collegae, etc., ubi Marian. Victorius vestem illam casulam vel planetam fuisse interpretatur. Similiter Chrysostomus, homil. LXXXIII in Matth., vestium sacrarum mentionem facit; et in liturgia ponit orationes, quas dicit sacerdos cum sacras vestes induit. Joannes Diaconus, lib. II Vitae Gregorii, cap. 57, refert Gregorium papam, inter alia dona, misisse in Angliam vestimenta sacerdotalia et clericalia. Theodoretus, lib. II Hist., cap. 27, meminit cujusdam vestis sacrae quam Constantinus Macario episcopo misit. Adde quod, libro I contra Pelagium, scribit Hieronymus, episcopos, presbyteros atque omnem clerum in sacrificii administratione candidis vestibus uti solitos fuisse: Itaque hoc de sacris vestimentis Stephani decretum, non tantum ab ipso ipsiusque quibusdam antecessoribus bene ac convenienter promulgatum est, sed etiam toto pene terrarum orbe omnibus saeculis receptum fuit, ac proinde eorumdem usus, quasi qui indifferens sit non nisi ab haereticis rejicitur, vel plane negligitur. [SEVERIN. BIN.]
 
 

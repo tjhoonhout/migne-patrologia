@@ -1,58 +1,57 @@
 ---
-id: pl.142.4485
-sigla: pl.142.historical-notice-on-pope-gregory-vi
+id: pl.142.4485.la
+work: pl.142.4485
 title: "Historical notice on Pope Gregory VI"
-work: "Historical notice on Pope Gregory VI"
 creator: "Georg Joseph Eggsius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
-columns: "142–0572B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 142"
+columns: "142–572B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4485.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Pope Gregory VI
 
 **Author**: Georg Joseph Eggsius  
 **Series**: PL 142  
-**Columns**: 142–0572B  
-
+**Columns**: 142–572B  
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA.(Apud Eggs, Pontificium doctum, pag. 310 seqq.)
 Gregorius VI Romanus, Gratianus antea vocatus, monachus Benedictinus, Petri Leonis eximiae nobilitatis viri filius, sanctae Romanae Ecclesiae archipresbyter, cardinalis S. Joannis ante portam Latinam, exactis tribus sacri throni usurpatoribus, ut supra diximus, cleri ac populi Romani suffragiis acclamatus est summus pontifex ipsis Kalendis Maii anno salutis 1045.
 
 
-[0569A] {#pl.142.0569a}
+[569A] {#pl.142.569a}
 Hic vere germanus ac legitimus pontifex a sanctissimis iisque doctissimis ejus temporis viris habitus est, nempe ab Hildebrando, postea Gregorio VII, et a Petro Damiani, aliisque his similibus viris, simoniacorum hostibus implacabilibus. Non enim Gregorius ambitione, sed zelo pietatis (mediante licet pecunia) persuasit pseudopontificibus ut a sancta sede recederent: quare Romani cives ac praesertim clerus illum, tanquam Ecclesiae Dei liberatorem, praestiti beneficii memores, in summum pontificem elegerunt. Et Gregorius ipse VII, in concilio Romano, anno redemptionis nostrae 1080 celebrato, agnoscit Gregorium hunc legitimum pontificem: imo et Glaber, ejus plane temporis auctor (quippe qui ad ipsius Gregorii electionem stylo pervenit), summopere Gregorium VI laudat, atque haec post Benedictum ejectum dicit: Tunc cum consensu totius Romani populi, atque ex praecepto imperatoris ejectus est a sede Benedictus, et loco ejus subrogatus est vir religiosissimus ac sanctitate perspicuus Gregorius, natione Romanus, cujus videlicet bona fama, quidquid prior foedaverat, in melius reformavit. Ipse quidem Petrus Damiani, mox ut audivit Gregorii exaltationem, et quidem canonicam, ad ipsum scribens, eidem congratulatur quod Ecclesia Dei per ejus electionem sordibus expurgatis primum decorem sit consecuta. Ut proinde nullum legitimi ejus ingressus sit dubium.
 
 
-[0569B] {#pl.142.0569b}
+[569B] {#pl.142.569b}
 Sed quaenam Gregorius creatus omnium consensu pontifex egerit videamus. De ipso Guillelmus Malmesburiensis, qui paulo post floruit ac scripsit, haec habet, etiam ab aliis coaetaneis scriptoribus contestata: Erat papa Gregorius VI, antea dictus Gratianus, magnae religionis et severitatis: is ita Romani apostolatus statum per incuriam antecessorum suorum diminutum invenit, ut, praeter pauca oppida Urbi vicina, et oblationes fidelium, pene nihil haberet quo se sustentaret. Civitates et possessiones in longinquo positae, quae ad jus Ecclesiae pertinebant, a praedonibus ablatae; tramites publici et strata viarum per totam Italiam a latronibus stipabantur, ut nullus peregrinus nisi cum majori manu impune transiret: fervebant totis semitis insidiatorum examina, nec inveniebat viator quo colludio evaderet, ita in vacuum sicut in pecuniosum furebatur; nec supplex habere gratiam, nec resistens pati poterat violentiam. Cessatum est ab omni provincia Romam iter aggredi, quod mallet quilibet per domesticas ecclesias nummos suos dividere, quam latrunculos propriis laboribus pascere. Quid in Urbe, unico olim sanctitatis habitaculo? ibi in medio foro sicarii vagabantur, genus hom num infidum et versutum: si quis semitarum observatores aliquo transisset artificio, capitis scilicet periculo apostoli ecclesiam videre cupiens, in sicarios incidens, nullo modo sine substantiae vel salutis dispendio domum revertebatur. Super ipsa corpora sanctorum apostolorum et martyrum, supra sacra altaria gladii nudabantur, et oblationes accedentium, vixdum appositae, de manibus abripiebantur, abreptae in comessationes et scortorum abusiones consumebantur. Tantorum malorum heu! turbo Gregorii papatum offendit. Quid igitur? Ille primo leniter, magis amore quam terrore, cum subjectis agere, delinquentes verbis plusquam verberibus premere: urbani a peregrinorum infestatione, a rapina suorum cessarent: alterum esse contra naturam, ut ille qui communi vesceretur aere, non communi frueretur pace; Christiano inter Christianos libere, quo liberet, progrediendum, dum omnes sint ex uno famulitio, omnes unius sanguinis conjuncti coagulo, redempti pretio; alterum contra Dei mundatum, quod praecepit ut qui altari deserviunt, de altari vivant: praeterea domum Dei decere esse domum orationis, non speluncam latronum, non gladiatorum conventiculum: permitterent oblationes transire in usus sacerdotum vel in expensas pauperum; provisurum se illis paterne, quos egestas ad rapinas compelleret, ut aliquo honesto officio stipem haberent: quos cupiditas exagitabat, ipsi sibi pro Dei timore et saeculi honestate modum ponerent. Invasores ecclesiastici patrimonii mandatis et episto is invitavit ut aut indebita redderent, aut se jure illa tenere in senatu Romano probarent; si neutrum facerent, Ecclesiae membra se non esse cognoscerent, qui capiti Ecclesiae, beato Petro et ejus vicario insultarent.
 
 
-[0570B] {#pl.142.0570b}
+[570B] {#pl.142.570b}
 Talia frequenter concionatus Gregorius, cum parum aut nihil apud obstinatos animos proficeret, severioribus remediis inveterato morbo occurrere statuit; cauterio itaque excommunicationis omnes ab Ecclesiae corpore removit, vel qui talia facerent ipsi, vel qui facientibus non contrairent, cum possent, vel denique qui taliter agentibus convivio vel etiam alloquio participarent. Haec ille pro suo officio satis habebat, sed pene in perniciem versa sedulitas: maligni illi levi admonitione perstricti, contra furere, minis auras territare, muros Urbis armis circumsonare, adeo ut pene papam interimerent. Itaque ferro abscissionis utendum judicans, arma undecunque et equos conquisivit, milites conscripsit, equites adornavit, ac ante omnia basilicam Vaticanam praeoccupans, raptores oblationum vel exstinxit, vel effugavit; inde fortunam sibi aspirare, propitio Deo, videns, longius progreditur, tisque qui resisterent occisis, praedia omnia, castella et oppida multis temporibus amissa, sed recuperata, in antiquum jus reformavit. Quo factum ut pax et publica tranquillitus, per multorum segnitiem exsulans, auctore Gregorio in patriam revocata sit: tum securi peregrini insuetas viarum terebant orbitas, laeti per Urbem antiquis oculos pascebant miraculis, cantitantes donis factis repatriabant. Quirites interea rapto vivere assueti, sanguinarium vocant illum, et indignum esse qui Deo offerret sacrificium, tot caedium conscius. Et, ut fieri amat quod morbus obloquii serpat in omnes, ipsi etiam cardinales argumenta probabant. Haec Malmesburiensis, et cum eo alii qui illo aevo floruere scriptores.
 
 
-[0571A] {#pl.142.0571a}
+[571A] {#pl.142.571a}
 Cum igitur Gregorius, zelo justitiae commotus, graves de latronibus, sicariis et viarum grassatoribus poenas sumeret, Romani, qui hujus sacrilegae rapinae participes erant, offensi, Henricum III cognomento Nigrum, falsis querelis circumventum, ut in Italiam adversus Gregorium, specie exstirpandae simoniae, qua thronum apostolicum occupasse accusabatur, descenderet, nuntiis, litteris, precibus sollicitarunt. Res quomodo se habuerint, Leo Ostiensis, monachus Benedictinus, gravis auctor (lib. II, cap. 78) , diserte narrat his verbis: Jam duobus annis et mensibus octo praedictus archipresbyter (cui Gregorii nomen in papatu est inditum) apostolicae sedi praesederat, cum Henricus imperator, Conradi filius, tot de Romana et apostolica sede perturbationibus auditis, caelitus inspiratus, anno Domini 1047, Italiam ingrediens. Romam accelerat. Qui de tanta haeresi sedem apostolicam desiderans expurgare, Sutrii perstitit, et, super tanto negotio deliberaturus, universale ibi episcoporum concilium fieri procuravit. Misit ergo ad omnes, et magna inibi episcoporum, abbatum ac religiosorum virorum multitudine congregata, Romanum quoque pontificem, qui eidem concilio praesideret, decenter invitat. Quid multa? Concilio habito, synodicis canonicisque sententiis convictus Gregorius Simoniacus, sponte sua e sede desiliens, pontificalibus se infulis exuit, et, terrae prostratus usurpati, honoris indulgentiam sibi concedi humiliter petiit. Leoni consonant abbas Desiderius Cassinensis (lib. III Dialog.) , Hermannus Contractus, et Sigebertus ( in Chronicis ).
 
 
-[0571B] {#pl.142.0571b}
+[571B] {#pl.142.571b}
 Haec vero an legitime et canonice acta, dubium. Stant undique patroni: Henrico Caesari, homini laico, nullum jus fuisse causam summi pontificis cognoscendi certum est: nec sane ipse Henricus cognoscere aut judicare tentavit, sed coacta synodo Patribus cognoscendam remisit. Unde Gregorium ad se venientem honorifice excepit, ut testantur Hermannus Contractus, Otho Frisingensis, ipseque Leo. Gemina tamen intercessisse videtur simonia: prima, quod media pecunia controversia ecclesiastica sit decisa; secunda, quod sacrae facultates, et Petri patrimonium cum scandalo totius orbis fuerit profusum pseudopontificibus, sen invasoribus ab homine privato, Gratiano scilicet, qui nullo potiebatur jure. Excusat tamen salvatque Gregorium, omnia haec zelo pacis, religionis, et unionis amore fuisse perpetrata; et, quod caput est, populus plauserit Romanus, qui bonum opus religioso laudavit elogio, Gregorium extollendo ac salutando ut liberatorem Ecclesiae e manibus trium tyrannorum. Accedit quod Gregorius in illa synodo non fuerit judicatus neque depositus, sed ipse, zelo suo non deficiens, se sponte abdicaverit, cum videret non aliter pacem, quam unice exoptaverat, Ecclesiae posse restitui; nam Benedictus usurpato throno exactus, nova semper cum complicibus moliendo, occasionem captabat iterum rapiendi pontificatum, ut videbimus in Vita Damasi II.
 
 
-[0571D] {#pl.142.0571d}
+[571D] {#pl.142.571d}
 Sponte vero, non coacte, pontificatu cessisse Gregorium, testis est Otho Frisingensis (lib. VI, cap. 32) , cujus verba haec sunt: Quem rex primo, ut decuit, honorifice, suscepit, postmodum autem, collecto episcoporum conventu, a pontificatu per nota Simoniae cedere persuasit. Idem asserit Hermannus Contractus in Chronico: Henrico Regi in Italiam venienti Gratianus papa, quem Romani expulsis prioribus statuerant, Placentiae obvians, honorifice suscipitur; qui tamen postmodum apud Sutrium in synodo non invitus pastorale officium deposuit. Idipsum sentiunt Baronius, Ciaconius, Oldoinus ac Monumenta Sanblasiana mihi liberaliter communicata in haec fere verba: Porro Gregorius VI, stabilito utcunque pontificatu, ut Romanae Ecclesiae pacem diu concupitam conciliaret, utque aliis tribus, qui sanctam sedem invaserant, memorabili exemplo praeiret, Sutrium ad preces Henrici profectus, in pleno concilio ibidem celebrato, se ipsum sponte pontificatu, quem annis duobus ac mensibus octo laudabiliter rexerat, abdicavit. Factum id esse anno salutis 1047 scribit Palatius in Vita: alii etiam diem addunt trigesimum Decembris.
 
 
-[0572A] {#pl.142.0572a}
+[572A] {#pl.142.572a}
 De obitu Gregorii et loco ubi is contigerit, major nascitur difficultas propter historicorum variationem. Certum est post ejus abdicationem et electionem Clementis II Henricum Caesarem in patriam remeantem duxisse secum Clementum pontificem, timens ne in hominem Germanum Romani aliquid molirentur. Duxit etiam secum Gregorium exauctoratum, ne, ipso praesente, Romae quid sinistri tentaretur aut innovaretur, teste Frisingensi (lib. VI, cap. 32) , ubi clare dicit Gregorium ab Henrico trans Alpes in Germaniam abductum, eumque honoris gratia secutum esse Hiltprandum, qui postea Gregorius VII emersit. Idem testatur ipse Gregorius VII in concilio sub annum 1080 Romae celebrato, in quo sic locutus memoratur: Vos enim scitis quia non libenter ad sacrum ordinem accessi, et invitus ultra montes cum domino papa Gregorio abii, etc. Certum igitur est Gregorium Roma abductum fuisse; an vero redierit? quomodo? aut quando? incertum.
 
 
-[0572B] {#pl.142.0572b}
+[572B] {#pl.142.572b}
 Unus Willelmus Malmesburiensis, quem sequitur Platina, scribit Romae morbo consumptum decessisse, postquam Ecclesiam ferro et igne a latronibus purgasset. Et cum a vulgo eapropter homicida et sanguinarius vocitaretur, ipsique cardinalos argumenta populi non improbare viderentur, hos ad se vocatos gravibus verbis castigasse, ac inter alia haec ad eos dixisse: Ut scire possitis, rectene an perperam fecerim purgando a latronibus Ecclesiam, ponite, ubi decessero, exanime corpus meum ante fores ecclesiae vectibus obseratae: si divino nutu Ecclesia patuerit, judicabitis me Christiana dignum sepultura; sin secus acciderit, projicite me quorsum libueri, damnatumque putate. Fecere mandata cardinales, suspensa mente rei exitum opperientes: cum ecce repentini turbinis vi obserata ecclesiae ostia patuere, ipsumque corpus stupentibus cunctis in medium templi introlatum est. Haec quidem auctor Anglus, quae tamen peritis non admodum probantur. Credunt enim non infimae notae scriptores, veterum traditionibus inhaerentes, Gregorium vel Cluniaci, quo se cum Hiltprando receperat, vitae reliquum transegisse, ibique sancte mortuum sepultum fuisse; vel certe exsulem in ipsa Germania, quo a Caesare, ne Clementi electo negotium facesseret, abducium diximus, defunctum esse. Audi Baronium haec ipsa ad annum 1044, n. 15, non sine scrupulo ponderantem: Quae circumferuntur de Gregorii obitu, miraculoque ad januas S. Petri sponte reclusus ad suscipiendum ejus cadaver facto haud apud omnes sibi fidem conciliant, quod scilicet non Romae, sed in Germania, ubi exsul agebat, defunctus esse dicatur. Sed nec nos adeo constanter ea de miraculo suadendo proponimus: fides sit penes auctorem. Nutant igitur omnia hac in parte, nec quem facile sequaris habes. Sed nec illa quae Ciaconius Platinam secutus subjungit, majorem fidem merentur. Scribit is Gregorium (quem nunquam Roma abductum putat) post Henrici reditum, collecto parvo exercitu, Clementem II Urbe expulisse, jura et praedia recuperasse, cum Caesare bellum gessisse, nec ab eo superatum esse. Confirmat sua dicta auctoritate Leonis Ostiensis, et constanter Romae mortuum, ac, facto ante fores miraculo, in Vaticano sepultum scribit. Sed, pace tanti viri, haec in Ostiensi minime leguntur, falsoque citantur, ut lustranti liquido constabit.

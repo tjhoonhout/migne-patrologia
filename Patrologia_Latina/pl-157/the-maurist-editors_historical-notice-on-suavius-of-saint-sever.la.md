@@ -1,17 +1,17 @@
 ---
-id: pl.157.6953
-sigla: pl.157.historical-notice-on-suavius-of-saint-sever
+id: pl.157.6953.la
+work: pl.157.6953
 title: "Historical notice on Suavius of Saint-Sever"
-work: "Historical notice on Suavius of Saint-Sever"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6953.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Historical notice on Suavius of Saint-Sever
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Notitia historica
 NOTITIA HISTORICA.( Histoire littéraire de la France, t. IX, 328.)

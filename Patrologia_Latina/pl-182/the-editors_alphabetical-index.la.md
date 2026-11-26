@@ -1,17 +1,17 @@
 ---
-id: pl.182.3935
-sigla: pl.182.alphabetical-index
+id: pl.182.3935.la
+work: pl.182.3935
 title: "Alphabetical index"
-work: "Alphabetical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3935.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Alphabetical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: The Editors  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 Index alphabeticus
 INDEX ALPHABETICUS EPISTOLARUM S. BERNARDI.
@@ -59,5 +58,5 @@ Y
 DIVERSORUM EPISTOLAE AD BERNARDUM ET ALIOS. Romanis, sive senatui populoque Romano, 243. Rorgoni de Abbatis-Villa, 409. Rualeno abbati Sancti-Anastasii, 260. Saeculari cuidam, 292. Sanctae sorori imperatoris Hispaniae, 301. Sanctimoniali cuidam, 114. Sanctimoniali de monasterio Sanctae-Mariae Trecensis, 115. Senonensi clero, 202. Simoni abbati S. Nicolai de Saltu, 83, 84, 406 Simoni duci Lotharingiae, 119. Simoni filio Castellani Cameracensis, 186. Sophiae virgini, 113. Spirensi populo, 363. Stephano abbati Sancti-Joannis Carnotensis, 82. Stephano cardinali episcopo Praenestino, 219, 224, 230-232, 331. Stephano episcopo Metensi, 29. Sugerio abbati, 78, 222, 266, 369-371, 376-381. T. adolescenti, qui vitam monasticam voverat, 412. Theobaldo archiepiscopo Cantuariensi, 361. Theobaldo comiti Campaniae, 37-41, 271. Thomae de Sancto-Audomaro, 108. Thomae praeposito de Beverla, 107, 411. Tolosanis civibus, 242. Trecensi clero, 203. Trecensi episcopo, 427. Trium-Fontium monachis, 71. Trunci-Berengarii abbati, 417. Turstino archiepiscopo Eboracensi, 95, 319. Ulgerio episcopo Andegavensi 200. Vallis cuidam Priori, 441. Wilenco episcopo Lingonensi, 59, 60. Willelmo abbati de Rievalle, 353, 360 Willelmo abbati Trecensi, 408. Willelmo comiti Antissiodorensi, 464. Willelmi monachi Clarae-Vallensis fratri, 103. Willelmo patriarchae Jerosolymorum, 175, 393. Ymaro seu Igmaro cardinali episcopo Tusculano, 219, 230-232. Yvoni seu Ivoni cardinali, 193. A. cujusdam abbati Reatinensi, epist. 482. Abbatis Spinae ad S. Bernardum, epist. 373. Adriano IV papae capituli generalis nigrorum monachorum, epist. 480. Alexandro III papae capituli generalis nigrorum monachorum, epist. 481. Bartholomaei episcopi Laudunensis, ad Samsonem Remensem, epist. 476. Bernardi abbatis Itali ad Innocentium, epist. 343. Bernardi ejusdem ad S. Bernardum, epist. 354, 466. Britanniae comiti et baronibus, Nicolai Clarae-Vallensis, in persona Bernardi, epist. 461. Coelestino II Clarae-Vallensium, epist. 359. Capituli generalis nigrorum monachorum ad Adrianum IV, epist. 480. Capituli ejusdem ad Alexandrum III, epist. 481. Capitulo Cisterciensi Eugenii epistola, praemissa epist. 273. Capitulo eidem Hugonis episc. Ostiensis, epist. 475. Clarae-Vallensium ad Coelestinum II, epist. 359. Episcopis apud Senones congregatis Innocentii, II papae rescriptum, epist. 194. Eugenii III papae ad capitulum Cisterciense epistola, praemissa epist. 273. Fastredi abbatis Clarae-Vallensis ad quemdam ordinis sui abbatem, epist. 478. G. ad S. Bernardum, epist. 472. Gaufridi episcopi Carnotensis ad Stephanum episcopum Parisiensem, epist. 427. Guillelmi abbatis Sancti-Theoderici ad Gaufridum Carnotensem et Bernardum, epist. 326. Henrici episcopi Trecensis ad S. Bernardum, epist. 474. Hildeberti archiepiscopi Turonensis ad S. Bernardum, epist. 122. Haimonis archidiaconi Catalaunensis ad S. Bernardum, epist. 470, 471. Hugonis episcopi Ostiensis ad capitulum Cisterciense, epist. 437. Hugonis Metelli ad S. Bernardum, epist. 467-469. Hugonis Metelli in persona abbatis sui ad Guillelmum abbatem, epist. 469. Innocentii II papae rescriptum ad episcopos Senonis congregatos, epist. 194. Innocentii II papae privilegium S. Bernardo concessum, epist. 352. Innocentio II papae Bernardi abbatis Itali, epist. 343. Joannis abbatis Casae-Marii ad S. Bernardum, epist. 386. Lucano episcopo Nicolai Clarae-Vallensis, epist. 463. Manueli Comneno imperatori Constantinopolitano Nicolai Clarae-Vallensis, epist. 462. Nicolai Clarae-Vallensis ad comitem et barones Britanniae, in persona Bernardi, epist. 461. Nicolai Clarae-Vallensis ad Manuelem Comnenum imperatorem Constantinopolitanum epist. 462. Nicolai Clarae-Vallensis ad Lucanum episcopum, epist. 463. Noviomensi praeposito C. Petri de Roya, epist. 479. Petri Venerabilis, abbatis Cluniacensis, ad S. Bernardum, epistt. 229, 264, 388. Petri de Roya novitii Clarae Vallensis ad C. praepositum Noviomensem, epist. 479. Reatinensi abbati cujusdam A. epist. 482. Samsonis archiepiscopi Remensis ad S. Bernardum, epist. 473. Stephano episcopo Parisiensi Gaufridi episcopi Carnotensis, epist. 465. Turstini archiepiscopi Eboracensis ad Willelmum Cantuariensem pontificem, epist. 477. Willelmo Cantuariensi pontifici Turstini archiepiscopi Eboracensis, epist. 477.
 
 
-[182] {#pl.182.182}
+[182] {#pl.182.182.2}
 Notae numerales epistolam designant

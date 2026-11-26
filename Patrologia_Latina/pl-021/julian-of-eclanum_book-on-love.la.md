@@ -1,17 +1,17 @@
 ---
-id: pl.021.6235
-sigla: pl.21.book-on-love
+id: pl.021.6235.la
+work: pl.021.6235
 title: "Book on love"
-work: "Book on love"
 creator: "Julian of Eclanum"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6235.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Book on love
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Julian of Eclanum  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Liber de amore
 LIBER DE AMORE.

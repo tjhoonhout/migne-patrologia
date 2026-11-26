@@ -1,17 +1,17 @@
 ---
-id: pl.040.2128
-sigla: pl.40.on-the-knowledge-of-the-true-life
+id: pl.040.2128.la
+work: pl.040.2128
 title: "On the Knowledge of the True Life"
-work: "On the Knowledge of the True Life"
 creator: "Uncertain author (Augustine of Hippo?); Uncertain author ("
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2128.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Knowledge of the True Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (Augustine of Hippo?); Uncertain author (  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De cognitione verae vitae
 COGNITIO VITAE, SEU DE COGNITIONE VERAE VITAE LIBER UNUS.
@@ -361,5 +360,5 @@ Concluditur itaque, quod sancti non de sensibilibus rebus delicientur, sed se in
 DISC. Verae vitae et omnium beate viventium faciat te Deus participem, qui nos omnes ad summum bonum perducat. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Sic Ms. Audoenensis. At Medardensis, construendum. Editi, confodiendum. Editi, retorquendo. Sic Bad. et Audoenensis Ms. At alii libri addunt, verae. In editis desideratur vox, Patre. Editi, transgressus, minus bene. In Mss., quantitate . . . . . qualitate . . . . colore susceptibilis. Mss. duo, recolligit. Mss. duo, refutat. Vid. Anselmi Monolog. cap. 4. Vid ibid., cap. 28. Editi addunt, increatam. Mss. non habent haec verba: Unde dicitur . . . . . a Patre luminum. Abest a Mss., in coelis, id est. Ms. unus, lucem entem. Ab his incipit versio graeca. Vid. Elucidarium, lib. 1, cap. 1. Graeci legunt, splendorem. Ex Anselmi Monolog. cap. 42. Anselmi Monolog. cap. 39. Ibid. cap. 10. Sic Mss. At editi, creavit. Er. Lugd. Ven. Lov.: Quare dicitur, Omne quod factum est, in ipso vita erat? [M.] Ibid. cap. 34-36. Sic Mss. At editi, quam ars ejus, et ars ejus nihil aliud est quam ipsa vita. Editi, profundum mysterium et occultum. Hic desinit versio graeca. Editi, per corpus sibi inseparabiliter unitum ad, etc. Fortasse, separabiliter unitum. Editi hinc addunt, quam aliarum virtutum. Ita Elucidar. lib. 1, cap. 16. Editi, arce manifesti erroris. Mss., existente. Vid. Anselmi Monolog. capp. 9, 11. Vid. Elucidar. lib. 1, cap. 5. Absunt haec a Mss., ut cor . . . . . pars ejus essentiae. Ms. unus, claram. Vid. Anselmi Monolog. cap. 20. Vid. Anselmi lib. de Fide Trinit. cap. 4; et Monolog. cap. 21. Vid. Anselmi Monolog. cap. 20. Er. Lugd. Ven. Lov.: Igitur nihil ei fuit praeteritum, nec futurum recipit. [M.] In B., sed est simplex naturae, et immortalis essentia. Er. Lugd. Ven. et Lov. secuti sumus, quos et ipsa secuta est PP. Benedictinorum Antuerpiana editio. [M.] Vid. Anselmi Monolog. capp. 59, 69, 72; vid. Elucidar. lib. 1, capp. 11, 31. Er. Lugd. Ven Lov. sic legunt hunc locum: Omnes animas unius constat esse naturae, et si (Lov. sic) quaedam animae immortales sunt: igitur omnes animae Deum visurae semper erunt beatae, et eum non visurae miserae. [M.] In Ms. non est, habilem; nec infra, habiles. Ms. Audoen., discunt. Idem Ms., discuntur. Editi, sicut visibilia. Ms. Audoen. hic et mox, insensibili. Editi, substantiale. Alias, quae. Ita Elucidar. lib. 3, cap. 16.

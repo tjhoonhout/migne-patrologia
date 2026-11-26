@@ -1,17 +1,17 @@
 ---
-id: pl.100.1259
-sigla: pl.100.analytical-index
+id: pl.100.1259.la
+work: pl.100.1259
 title: "Analytical index"
-work: "Analytical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 100"
+authority-type: father
+edition: "PL 100"
 columns: "100"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1259.xml)"
 status: current
-anchors: "sigla.reference — {#pl.100.colN}"
+anchors: "migne-column — {#pl.100.colN}"
 ---
 
 # Analytical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.100.colN}"
 **Author**: Uncertain author  
 **Series**: PL 100  
 **Columns**: 100  
-
 [100] {#pl.100.100}
 Index analyticus
 INDEX ANALYTICUS RERUM QUAE IN COMMENTARIIS ALCUINI IN APOCALYPSIN CONTINENTUR.
@@ -70,5 +69,5 @@ V Vae unum emittitur, 1141, 26 sqq--Secundum, 1150, 44 sqq.--Tertium, Terraemotu
 Z ibid., 57 sqq. Velamenta sordibus non intingere, mortale crimen est non admittere, 1110, 29 sqq. Venti quatuor quos tenent angeli principalia sunt regna terrae, 1129, 12. Verba Filii Spiritus verba sunt, 1103, 4 sqq. Veritas manifestata ad fidem provocat, 1123, 27 sqq. Victoria Christi prae omnibus victoriis celebratur, 1122, 40 sqq. Vigilantia est a peccati somno per poenitentiae fletum ad justitiam exsurgere, 1110, 19 sqq. Viginti quatuor. Vide Seniores. Virga ferrea regimen praedicatorum significat, 1108, 57 sqq. Virgo Maria et ejus gloria describitur, 1152, sqq. Visio cur signata dicitur, 1090, 52 sqq.--Joannis tum spiritalis, tum intellectualis asseritur, 1099, 53 sqq. Voluntas Dei Ecclesia est et per Ephesum designatur, 1096, 29 sqq.--Ad charitatem pertinet, ibid., 32 sqq. Vox ad Joannem facta spiritalis fuit, 1096, 2 sqq.--Allegorice de lege et prophetis quorum vocem audit Ecclesia dicitur, ibid., 13 sqq.--Magna dicitur, quia de summis mysteriis loquitur, 1096, 16 sqq.--Aquarum multarum charitatem figurat, 1098, 58 sqq.--Tubae comparatur, quia ad bellum provocat spiritale, 1116, 16 sqq. Zabulon, id est habitaculum fortitudinis, 1131, 57 sqq.
 
 
-[100] {#pl.100.100}
+[100] {#pl.100.100.2}
 NOTA 1o quod primus numerus columnam, secundus vero lineam indicat. NOTA 2o quod ante quasque ejusdem articuli particulas, inter se per lineolam (--) separatas, vocabulum a fronte positum prius subaudiendum est.

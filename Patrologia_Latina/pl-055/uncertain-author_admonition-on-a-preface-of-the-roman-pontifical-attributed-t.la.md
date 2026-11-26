@@ -1,17 +1,17 @@
 ---
-id: pl.055.1473
-sigla: pl.55.admonition-on-a-preface-of-the-roman-pontifical-attributed-t
+id: pl.055.1473.la
+work: pl.055.1473
 title: "Admonition on a Preface of the Roman Pontifical Attributed to St. Leo"
-work: "Admonition on a Preface of the Roman Pontifical Attributed to St. Leo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1473.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # Admonition on a Preface of the Roman Pontifical Attributed to St. Leo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Uncertain author  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 Monitum
 MONITUM.

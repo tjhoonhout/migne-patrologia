@@ -1,17 +1,17 @@
 ---
-id: pl.023.6789
-sigla: pl.23.on-the-origenian-lexicon-of-hebrew-names
+id: pl.023.6789.la
+work: pl.023.6789
 title: "On the Origenian Lexicon of Hebrew Names"
-work: "On the Origenian Lexicon of Hebrew Names"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1201"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6789.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # On the Origenian Lexicon of Hebrew Names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23–1201  
-
 [23] {#pl.23.23}
 De Origeniano lexico nominum hebraicorum
 DE ORIGENIANO LEXICO NOMINUM HEBRAICORUM D. JOANNIS MARTIANAEI PRAEFATIO.

@@ -1,17 +1,17 @@
 ---
-id: pl.217.7035
-sigla: pl.217.profession-of-faith-of-the-editor
+id: pl.217.7035.la
+work: pl.217.7035
 title: "Profession of Faith of the Editor"
-work: "Profession of Faith of the Editor"
 creator: "Jacques-Paul Migne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217–1211"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7035.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Profession of Faith of the Editor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: Jacques-Paul Migne  
 **Series**: PL 217  
 **Columns**: 217–1211  
-
 [217] {#pl.217.217}
 Professio fidei editoris
 EDITORIS PROFESSIO FIDEI.

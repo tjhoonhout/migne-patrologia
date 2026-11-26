@@ -1,61 +1,60 @@
 ---
-id: pl.205.7299
-sigla: pl.205.historical-and-literary-notice
+id: pl.205.7299.la
+work: pl.205.7299
 title: "Historical and literary notice"
-work: "Historical and literary notice"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 205"
-columns: "205–0014D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 205"
+columns: "205–14D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7299.xml)"
 status: current
-anchors: "sigla.reference — {#pl.205.colN}"
+anchors: "migne-column — {#pl.205.colN}"
 ---
 
 # Historical and literary notice
 
 **Author**: Casimir Oudin  
 **Series**: PL 205  
-**Columns**: 205–0014D  
-
+**Columns**: 205–14D  
 [205] {#pl.205.205}
 Notitia historico-litteraria
 NOTITIA HISTORICO LITTERARIA.(OUDIN, Script. eccl. II, 1661.)
 Petrus Beatae Mariae Parisiensis canonicus et cantor, theologicae scholae per annos plures rector, magnam sibi doctrinae famam per haec tempora in Galliis comparavit, cui Cantoris cognomen vulgo adhaesit in mss. codicibus, ex ea dignitate quam primaria hac in Ecclesia habuit. Illius porro verum cognomen nescimus, sed tantum fuisse natione Gallum, patria Parisiensem, cujus meminit Aegidius Pariseinsis in suo Carolino his verbis:
 
 
-[0009C] {#pl.205.0009c}
+[9C] {#pl.205.9c}
 Et quem intepuisse dolemus, Petrum in divinis, verbotenus alta sequentem
 Fallitur enim Gabriel Naudaeus in additione ad Historiam Ludovici XI dicens hic intelligendum esse Petrum Abaelardum. Aegidius quippe commemorat solummodo professores Parisinos, ad amovendum opprobrium, quod vulgo jactitabant alii, raros esse professores ex Parisiensi urbe ordiundos, alicujus nominis. Abaelardus autem Nannetensis erat, et natione Armoricus. Nostrum autem Petrum Cantorem neutiquam hic substituisset Aegidius mendacii facile convincendus, nisi vere ortu Parisiensis fuisset. Inquit autem illic Petrum in divinis intepuisse Aegidius, forsitan quod theologiae altercatrici totum se donans, minus vel nullatenus praedicationi divini verbi incumberet. Joannes autem Trithemius in opere suo De scriptoribus ecclesiasticis hunc ait fuisse virum in divinis Scripturis eruditissimum, et in saeculari philosophia nobiliter doctum, theologicaeque scholae Parisiensi multis annis gloriose praefuisse, et discipulos multos egregie erudivisse. Cum ita in Galliis floreret, anno 1191 Tornacensis ecclesiae episcopus electus est, cujus electione in controversiam vocata, Stephanus, Sanctae Genovefae Parisiensis abbas, Guillelmum Remensem archiepiscopum, tunc supremum regni administrum, per litteras oravit ut electo faveret. Verba describam illius, quibus eximia Petri Cantoris merita commendantur; sic itaque epistola 173: « Domino Remensi pro Petro cantore Parisiensi in Tornacensem episcopum electo. Commune refugium patens omnibus mansuetudo vestra, sic extendatur ad singulos, ut colligat universos. Veniunt ab Oriente et Occidente, et recumbunt in sinum vestrum. Nec facile semel admissus emittitur, nisi contigerit ab eo committi, quod non mereatur remitti. Haec sunt quae mihi pluribusque aliis fiduciam praestant, ut pro devoto filio vestro magistro Petro cantore Parisiensi pandatur nobis aditus supplicandi. Ne vobis procuret indignationem, qui sibi non advocat dignitatem; ne cui meritum sufficit proprium, factum officiat alienum. Vir est, cujus per omnes Ecclesias famae suavis diffunditur opinio, qui gemina scientia efficacissime clarens, et doctrinam monitis ornat, et moribus disciplinam. Origeni parem in aliquo, sic eum docere credimus, ut vivere; sic vivere, ut docere. Tales in candelabro vestro lucernas, tales in diademate capitis Aaron lapides, tales in sancta Remensi Ecclesia suffraganeos esse decet ut vicinae provinciae sancta aemulatione moveantur ad promotionem consimilium: et sollicitudo vobis commissa, facilius et frequentius juvetur per religionem et prudentiam ipsorum. Si quid minus ordinate in electione ipsius a Tornacensibus clericis factum est, nec absentis ignorantiam tangere, nec innocentiam justi laedere debet, cum facillime si vobis placet, possit emendari, si quid perperam factum est, commissa vobis a Deo et potestate corrigendi errores, et scientia corrigendi. Ut enim salva gratia vestra sine praejudicio sequar, concurrunt in electione illa quatuor quae a Leone primo dicta sunt: Vota civium, testimonia populorum, honoratorum arbitrium, electio clericorum. His accedit integritas personae, hilaritas famae, necessitas simul et utilitas Ecclesiae viduatae. Sed et hoc frequenter et solemniter dicitur, quia dominus rex, quem Deus servet ac nobis restituat, personam istam nominatim expressit, nominatim pro ea rogavit, nominatim Ecclesiae Tornacensi praeesse voluit et intendit. Si aliter actum fuerit, verendum est et forte verum, ne indignationem et iram, et immissiones per angelos malos concipiat, et adversus eos qui promotionem tantae personae impedierint, regalem et juvenilem iracundiam accendat. In his omnibus, Pater sancte, providete honori vestro, consulite sano opinionis vestrae testimonio, deferte regio mandato, et correcto prius sicut decuit errore eligentium, confirmata electione, paterno sinu suscipite electum et dilectum vestrum. »
 
 
-[0011C] {#pl.205.0011c}
+[11C] {#pl.205.11c}
 Omnium scriptorum qui Petri Cantoris meminerunt, elogia transcendit Jacobus de Vitriaco in Historia occidentali, qui eum apprime noscere potuit, et eo adhuc vivente et docente Parisiis studebat. Tali Petrum Cantorem ornat elogio: Velut, inquit, lilium inter spinas, et rosa inter urticas, quasi angelus Pergami ubi sedes est Satanae, quasi thus redolens in diebus aestatis, quasi vas auri solidum ornatum omni lapide pretioso, quasi oliva pullulans et cypressus in altitudinem se extollens, quasi coelestis tuba et Domini citharista, erat tunc temporis magister Petrus, venerabilis cantor Parisiensis, vir potens opere et sermone, aurum suum et argentum similiter conflans, et verbis suis stateram faciens, morum honestate pondus et gravitatem conferens suae doctrinae. Coepit enim facere et docere, velut lucerna ardens et lucens, et civitas supra montem posita, et candelabrum aureum in domo Domini: de cujus fonte limpidissimo beatissimus vir Fulco perpotabat. Plura possent colligi in laudem Petri Cantoris ex variis aetatis ejusdem scriptoribus, quae compendii causa omittuntur, ut ad scripta tam edita quam mss. veniamus.
 
 
-[0011D] {#pl.205.0011d}
+[11D] {#pl.205.11d}
 Scripsit itaque Summam quae dicitur Verbum abbreviatum, eo quod ab his verbis incipiat: Verbum abbreviatum faciet Dominus super terram, etc. (Rom. IX, 28) , solam ex omnibus Petri Cantoris operibus impressam Montibus Hannoniae, anno 1639, in 4o, apud Franciscum Vandreum, cum notis Georgii Galopini, monachi Sancti Gisleni, ordinis divi Benedicti. Quae exstat etiam ms. in bibliotheca Sanctae Genovefae Parisiensis, et Cantabrigiae in collegio Sancti Benedicti, cod. 223, et in coenobio Longipontis ordinis Cisterciensis, in dioecesi Suessionensi. Summa dicta Verbum abbreviatum, Bunderio teste in Catalogo mss. Belgicorum, vocatur in multis mss. codicibus Summa de sugillatione vitiorum et commendatione virtutum. Hoc autem in genere animadvertendum est nihil esse frequentius in bibliothecis quam ut unum idemque opus Petri Cantoris variis ac parum conformibus gaudeat titulis, unde incauti facillime opinentur tot hujus scriptoris esse diversa opera quot diversos titulos in manuscriptis invenerint. Porro ut certa operum distinctio agnoscatur, ex initiis seu primis operum periodis judicandum est, neutiquam ex variis inscriptionibus, ut statim dicemus. Istud autem Verbum abbreviatum est maxime obvium in mss. bibliothecis, ac scio me illud vidisse ter in bibliotheca Sancti Victoris ad Muros Parisienses, litteris MM. 13, PP. 6, QQ. 17. Sed in bibliotheca Colbertina, codicibus 1345, 1414, 2069, 3609, 4448, in regia cod. 4827, et alibi.
 
 
-[0012B] {#pl.205.0012b}
+[12B] {#pl.205.12b}
 Idem scripsit Summam quae dicitur Abel, eo quod procedens per ordinem alphabeticum, a nomine Abel incipiat, quam vidi mss. in coenobio Longipontis citato, et in bibliotheca Branensi ordinis Praemonstratensis, quod utrumque in episcopatu Suessionensi est et ms. Cantabrigiae in collegio domus Sancti Petri, cod. 97. Hoc idem opus saepe in mss. codicibus bibliothecarum inscribitur simpliciter: Distinctiones Cantoris Parisiensis. Abel dicitur principium Ecclesiae, etc. Vel etiam, Distinctiones secundum ordinem alphabeti, M. Petri Cantoris Parisiensis. Habetur manuscriptum ita inscriptum in multis Angliae bibliothecis, et in Belgio bibliothecis Dunensi et Alnensi, quae ambae ordinis Cisterciensis sunt. Inscribitur tamen frequenter, Summa quae dicitur Abel, ut distinguatur ab aliis summis alio modo incipientibus, quas idem Petrus Cantor composuit. Eaedem hae Distinctiones cantoris Parisiensis mss. Cantabrigiae in collegio Sancti Benedicti, cod. 219 et cod. 371, et in collegio domus Sancti Petri, codd. 72 et 78; Oxonii in bibliotheca collegii Mertonensis, cod. 164; in bibliotheca Conchensi, ordinis divi Benedicti, in Normannia, littera T. 2.
 
 
-[0012C] {#pl.205.0012c}
+[12C] {#pl.205.12c}
 Idem scripsit Magnam Summam de sacramentis, quae incipit: Quaeritur de legalibus quae data sunt in signum perfectorum, et jugum superborum, et pedagogum infirmorum, etc., partim desumptam ex sanctis Patribus, quam vidi ms. in coenobiis Longipontis dioecesis Suessionensis, Vallis clarae Laudunensis, et Claraevallis Lingonensis, omnibus ejusdem ordinis Cisterciensis. Istud opus De sacramentis, aliquando inscribitur Summa de sacramentis et animae consiliis; imo nonnunquam mendose sub nomine Petri Remensis, ut in ms. Victorino littera GG. 13, fol. 149, Summa magistri Petri Remensis, de sacramentis et animae consiliis. Initium: Quaeritur de sacramentis legalibus, quae data sunt in signum perfectorum, et jugum superborum, et pedagogum infirmorum, etc. Et hoc ipsum opus cui ex ms. codice lucem promittebat Philippus Labbeus. In bibliotheca Dunensi inscribitur Liber sententiarum. Quaeritur de sacramentis legalibus, etc. At certum illam Summam pertinere ad Petrum Cantorem Parisiensem, non Remensem, cum Petrus Cantor Remensis cognomento de Riga, ultra artem poeticam in scribendo processerit. Carolus Vischius in Bibliotheca scriptorum ordinis Cisterciensis, pag. 263, attribuit dicto Petro Cantori Parisiensi De sacramentis libros tres, mss., inquit, apud Villarium et Alnam, ambas abbatias celeberrimas ordinis Cisterciensis in Belgio, quorum initium: Circuibat populus, etc., de quibus dicendum ego nihil habeo, cum non viderim. Vix tamen mihi persuadere possum semel atque iterum Petrum Cantorem de eodem argumento scripsisse. Habentur in celeberrima bibliotheca Parisiensi Colbertina codices duo manuscripti, numeris 2208 et 1419, sub titulo Consiliarium magistri Petri Cantoris, vel Summa de sacramentis et animae, consiliis; sed ex ipsa operis quantacunque lectione, ubi auctor in nonnullis capitibus citat et confutat Petrum ipsum Cantorem, constat illam ad Petrum Cantorem non spectare, comperique postea Summam illam certissime pertinere ad Robertum de Chorseone, doctissimum theologum, ipso Petro de quo loquimur aliquanto posteriorem. Hoc idem opus falso sub nomine Petri Cantoris habetur ms. in bibliotheca Longipontis ordinis Cisterciensis littera D. 6, cum Poenitentialibus Bartholomaei Oxoniensis et Roberti de Flamesburia. Denique in bibliotheca Vallis Lucensis ejusdem ordinis, pulpito 16, littera Z. Vix igitur opus aliquod Petri Cantoris manuscriptum in bibliothecis quod non habeat plures titulo set inscriptiones.
 
 
-[0013B] {#pl.205.0013b}
+[13B] {#pl.205.13b}
 Idem De contrarietatibus theologiae opusculum, quod incipit: Videmus nunc per speculum et in aenigmate, etc., ms. in bibliotheca Navarrica Parisiensi codice in 4, et Cantabrigiae in collegio Sancti Benedicti cod. 371, sed anonymum et insciptum: Tractatus de contrarietate Scripturae. Idem in ms. codice Villaris ordinis Cisterciensis in Brabantia inscriptum: De contrarietatibus theologicis, eo quod sub operis initium de apparentibus sacrae Scripturae contrarietatibus loquatur, unde scribae toti operi nomen indiderunt, pro more scribarum veterum, nomina libris ex argumento primis capitibus contento, imponentium. Idem in multis aliis bibliothecis inscriptum: Grammatica theologorum: Videmus nunc per speculum et in aenigmate, etc., ut in bibliothecis Afflighemii et Ninovae abbatiarum in Flandria. De hoc opere ita loquitur Henricus Gandavensis in libro suo De scriptoribus ecclesiasticis, cap. 15: Scripsit et alium librum quem vocavit Grammaticam theologorum, ad sacrae Scripturae intellectum, in multis locis satis utilem. Idem opus inscriptum Magistri Petri Cantoris Remensis, De tropis loquendi ms. in celebri bibliotheca Sancti Victoris ad muros Parisienses, littera GG. 13, fol. 270: Videmus per speculum et in aenigmate, etc., post Summam ipsius Cantoris De sacramentis et animae consiliis, ibidem fol. 149, de qua supra egimus. Idem opus in eadem bibliotheca, littera B. 6, fol. 162, inscriptum: Tractatus M. Petri Cantoris De tropis loquendi, litteris rubris cujus initium: Videmus nunc per speculum et in aenigmate, etc. In eodem autem codice, ejusdem Opusculum De monacho proprietario, fol. 189, quod incipit, Judas quia fur erat et loculos habens, ea quae in communibus loculis ponebantur, asportabat, etc. Denique idem opus etiam De contrarietatum solutionibus inscribitur, aliquando De tropis theologicis, aliquando Tropi et phrases sacrae Scripturae, ut quot manuscripti codices, tot fere tituli et variae inscriptiones legantur in bibliothecis.
 
 
-[0013D] {#pl.205.0013d}
+[13D] {#pl.205.13d}
 Vidimus etiam Parisiis in manibus Jacobi Hommey Augustiniani eremitae, Allegorias Petri Cantoris in Scripturas, seu sacros libros Veteris et Novi Testamenti, mutuatas ab ipso ex bibliotheca Parisiensi Navarrica, quarum hoc est initium: In principio creavit Deus coelum et terram, etc., quae etiam mss. Cantabrigiae in bibliotheca aulae Pembrochianae cod. 76 cum sermonibus Petri Comestoris, cui perperam attributae sunt. Saepius enim Opera Petri Cantoris et Petri Comestoris in mss. codd. confusa sunt, ratione solius primae litterae scilicet initialis scriptae: quae cum in mss. legatur melioris notae, alii recentiores pro libitu vel conjectura addiderunt, nunc Petri Cantoris, nunc Petri Comestoris inscriptionem. Exstant Petri Cantoris Commentarii in Genesim, Exodum, Leviticum, Numeros et Deuteronomium mss. in bibliotheca Aureae Vallis ordinis ejusdem Cisterciensis, codicibus 9 et 10, quos tenuimus. Ejusdem Commentarii in libros Numerorum, Deuteronomii, Josue, Judicum, Ruth, Oxonii mss. in bibliotheca Balliolana, cod. 22. Item in Psalmos ibidem cod. 30. Petri Cantoris Commentarius in Psalterium, ms. in bibliotheca Sancti Michaelis in periculo maris, littera E. 28. Incipit: Flebat Joannes quia nemo erat qui aperiret librum, etc., et in psalmum primum incipit: Esdras reportator bibliothecae in Babylonica captivitate, etc. Vidi ego idem opus ms. in clarissima bibliotheca Sancti Victoris Parisiensis Canonicorum Regularium, littera D. 2, inscriptum: Notulae Petri Remensis super Psalterium, quomodo pleraque Petri Cantoris Parisiensis sub nomine Petri Remensis, supra jam diximus, in bibliothecis reperiuntur. Ejusdem Glossa in Evangelia, ms. Oxonii in bibliotheca collegii Mertonensis, cod. 144, itemque in bibliotheca Cluniacensi, Petrus Cantor in quatuor Evangelia, littera G. 2. Ejusdem Glossa in Novum Testamentum, ms. Cantabrigiae in aula Pembrochiana, cod. 179, sed paulo latius hujus scriptoris speciales in Scripturam sacram labores explicemus.
 
 
-[0014B] {#pl.205.0014b}
+[14B] {#pl.205.14b}
 Sixtus Senensis ordinis Fratrum Praedicatorum in Bibliotheca sancta testatur se vidisse sequentia in bibliotheca Fratrum Praedicatorum Lugdunensium:
 In Psalterium librum unum, cujus initium: Flebat Joannes, et non erat qui librum aperiret, etc.
 In Proverbia lib. 1, cujus initium: Parabolae Salomonis secundum Hebraicam veritatem, etc.
@@ -64,7 +63,7 @@ In Sapientiam lib. 1: Summi Regis palatium, etc
 In Ezechielem lib. 2: Et factum est in tertio anno, etc
 
 
-[0014C] {#pl.205.0014c}
+[14C] {#pl.205.14c}
 In Actus apostolorum lib. 1: Lique facta est terra, etc
 In Epistolas canonicas lib. 1: Os meum loqueti sapientiam, etc.
 In Apocalypsim lib. 1: Haec sola inter libros Novi Testamenti vocatur prophetia, etc.
@@ -74,7 +73,7 @@ Commentaria in Genesim quae taliter incipiunt: Principium verborum primum aetern
 Super Exodum: Fecit Moyses primum operimentum, etc.
 
 
-[0014D] {#pl.205.0014d}
+[14D] {#pl.205.14d}
 Super Leviticum Ezechiel: Parietem perfodit, etc.
 Super Psalterium: Flebat Joannes, et non erat qui librum aperiret, etc., apud Clarum Mariscum, Baudelum, et in S. Martino Lovanii.
 Super Epistolas Pauli: Ab increpatione tua fugient, etc. In Claro Marisco, apud Sanctum Martinum Lovanii, apud Minores Brugis et Valencenis.

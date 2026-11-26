@@ -1,17 +1,17 @@
 ---
-id: pl.020.2226
-sigla: pl.20.letters
+id: pl.020.2226.la
+work: pl.020.2226
 title: "Letters"
-work: "Letters"
 creator: "Uncertain author (Chromatius of Aquileia?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2226.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Uncertain author (Chromatius of Aquileia?)  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Epistolae
 99 SCRIPTA S. CHROMATIO FALSO ATTRIBUTA.
@@ -37,56 +36,56 @@ Dilectissimo fratri HIERONYMO presbytero, CHROMATIUS et HELIODORUS episcopi salu
 ### EPISTOLA II. HIERONYMI, CHROMATIO ET HELIODORO EPISCOPIS.
 
 
-[0371A] {#pl.20.0371a}
+[371A] {#pl.20.371a}
 EPISTOLA II. HIERONYMI, CHROMATIO ET HELIODORO EPISCOPIS.
 Dominis sanctis et beatissimis, CHROMATIO et HELIODORO episcopis, HIERONYMUS exiguus Christi servus in Domino salutem.
 Qui terram auri consciam fodit, non illico arripit quidquid fossa profuderit lacerata, sed priusquam fulgens pondus vibrantis jactus ferri suspendat, interim vertendis suspendendisque cespitibus immoratur, et specialiter qui nondum lucris augetur. Arduum opus injungitur, cum hoc fuerit mihi a vestra beatitudine imperatum, quod nec ipse sanctus Matthaeus Apostolus et Evangelista voluit in aperto conscribi. Si enim hoc secretum non esset, Evangelio utique ipsius, quod edidit, addidisset: sed fecit hunc libellum Hebraicis litteris obsignatum; 101 quem usque adeo edidit, ut et manu ipsius liber scriptus Hebraicis litteris a viris religiosissimis habeatur, qui etiam a suis prioribus per successus temporum susceperunt. Hunc autem ipsum librum numquam alicui transferendum tradiderunt: textum ejus aliter atque aliter narraverunt.
 
 
-[0371B] {#pl.20.0371b}
+[371B] {#pl.20.371b}
 Sed factum est, ut a Manichaei discipulo, nomine Seleuco, qui etiam Apostolorum gesta falso sermone conscripsit, hic liber editus, non aedificationi, sed destructioni materiam exhibuerit; et quod talis probaretur in synodo, cui merito aures Ecclesiae non paterent. Cessent nunc oblatrantium morsus: non istum libellum canonicis nos superaddidimus Scripturis, sed ad delegendum haereseos fallaciam, apostoli, atque Evangelistae scripta transferimus: in quo opere non tam piis jubentibus episcopis obtemperamus, quam impiis haereticis obviamus. Amor igitur est Christi, cui satisfacimus, credentes quod nos suis orationibus adjuvent, qui ad Salvatoris nostri infantiam sanctam per nostram potuerint obedientiam pervenire.
 
 ### EPISTOLA III. EJUSDEM PSEUDO-HIERONYMI AD EOSDEM. In alia epistola, versioni libri de Nativitate Mariae praemissa.
 
 
-[0372A] {#pl.20.0372a}
+[372A] {#pl.20.372a}
 EPISTOLA III. EJUSDEM PSEUDO-HIERONYMI AD EOSDEM. In alia epistola, versioni libri de Nativitate Mariae praemissa.
 Petitis a me, ut vobis rescribam, quid mihi de quodam libello videatur, qui de nativitate sanctae Mariae a nonnullis habetur. Et ideo scire vos volo, multa in eo falsa inveniri. Quidam namque Seleucus, qui passiones apostolorum conscripsit, hunc libellum composuit. Sed sicut de virtutibus eorum et miraculis per eos factis vera dixit, de doctrina vero eorum plura mentitus est; ita et hic multa non vera de corde suo confinxit. Proinde ut in Hebraeo 1 habetur, verbum ex verbo transferre curabo. Si quidem sanctum Evangelistam Matthaeum eumdem libellum liquet 2 composuisse, et in capite Evangelii sui Hebraicis litteris obsignatum apposuisse: quod an verum sit, auctori praefationis, et fidei scriptoris committo. Ipse enim, ut haec dubia esse pronuntio, 102 ita liquido falsa non affirmo. Illud autem libere dico, quod fidelium neminem negaturum puto, sive haec vera sint, sive ab aliquo conficta, sacrosanctam sanctae Mariae nativitatem magna miracula praecessisse, maxima consecuta fuisse: et idcirco salva fide ab his qui Deum ista facere posse credunt sine periculo animae suae credi et legi posse. Denique in quantum recordari possum, sensum non verba scriptoris sequens, et nunc eadem semita non eisdem vestigiis incedens, nunc quibusdam diverticulis ad eamdem viam recurrens, sic narrationis stylum tentabo 3 ; et non alia dicam, quam quae aut scripta sunt ibi, aut consequenter scribi potuerunt.
 
 ### MONITUM DE SEQUENTIBUS EPISTOLIS,Ex Tractatione cardinalis Baronii De Martyrologio Romano, cap. VII.
 
 
-[0372C] {#pl.20.0372c}
+[372C] {#pl.20.372c}
 MONITUM DE SEQUENTIBUS EPISTOLIS,Ex Tractatione cardinalis Baronii De Martyrologio Romano, cap. VII.
 
 
-[0371] {#pl.20.0371}
+[371] {#pl.20.371}
 Quod pertinet ad epistolam, Chromatii et Heliodori episcoporum nomine, ad Hieronymum scriptam, in primis ex ejusdem inscriptione imposturam facile deteges, si illorum temporum loquendi generis habueris rationem: dum in ea praedicti episcopi, immo ipsa synodus (synodi enim, quam praetexunt, nomine scribere profitentur) ipsum Hieronymum presbyterum appellant Patrem; cujus nomenclaturae nullum prorsus penes illorum temporum scriptores exemplum invenies, ut in scriptione litterarum episcopi, vel ipsa synodus presbyterum cujusvis meriti dicant Patrem, cum alioqui et amplissimarum sedium episcopos et patriarchas, nonnisi fratres 103 consueverunt appellare. Habetur mentio in eadem epistola de quodam concilio ex totius Italiae episcopis Mediolani, Theodosio imperatore praesente, coacto. Verum istud commentum esse non dubites: qui enim fieri potuit, ut tam celebris synodus sic e scriptorum monumentis exciderit, sic silentio fuerit obvoluta, ut nullus illorum temporum scriptorum quorum sane haud exiguus fuit numerus, nec nomine tenus ejus meminerit? Sed haec manifestiora reddentur, si lucubrationum Hieronymi temporis exacta ratio habeatur. Quando, rogo, volunt illam synodum coram Theodosio Mediolani congregatam? Num cum primum, adversus Maximum tyrannum pugnaturus, Constantinopoli anno decimo sui imperii in Italiam venit? Certe id dici non posse, quae sanctus Hieronymus scribit, vehementer repugnant: dum enim in libro de Scriptoribus Ecclesiasticis, ad calcem, cunctas quas hactenus usque ad annum decimum quartum ejusdem Theodosii imperatoris elaborasset lucubrationes, recenset, nec verbum quidem de conscripto, vel a se translato libro de Martyribus habet, quem statim post illam synodum scriptum esse, illae ipsae recitatae epistolae indicant: ex quibus satis apparet, dictam synodum commentitiam ad primum Theodosii Mediolanum adventum non posse referri. Quod si ad secundum adventum ejus (bis tantum post adeptum imperium in Italiam venisse, certum est), quando iterum ad expugnandum Eugenium tyrannum ex Oriente in Italiam descendit, eamdem synodum Mediolani celebratam esse dixerint: certe ratio temporum contradicit. Descendit Theodosius in Italiam cum exercitu anno decimosexto, eademque ultimo sui imperii, decernensque cum Eugenio, sexta die septembris illum obtinuit, inde Mediolanum se contulit: quae autem tunc ab eo illic sunt facta usque ad diem 17 Januarii, qua ex hac vita migravit, Ambrosius ea Oratione quam habuit in ejus funere, et alii illorum temporum scriptores exacte describunt; adeo ut nullum ejusmodi cogendi concilii reliquum esse tempus appareat. Ex his itaque totum illud commentum de litteris ex praedicta synodo datis, aliisque rebus quae iisdem continentur epistolis, plane clara luce detegitur: ut quod in illis habetur de Gregorio episcopo Cordubensi matutinas ac vespertinas Missas agente: Augustinus etenim qui iisdem temporibus vixit, id tantum quinta feria majoris hebdomadae in Coena Domini in Ecclesia catholica fieri 104 consuevisse, testari videtur, scribens ad Januarium epistola 118, cap. 5. Licet sciamus olim temporibus Cypriani, matutinum ac vespertinum sacrificium in Africa offerri, in usu fuisse, ut idem Cyprianus testatur ad Caecilium scribens epistola 63 editionis Pamelii, quem morem apud Aegyptios tantum perseverasse, auctor est Sozomenus Historiae libro VII, cap. 19. Quamvis etiam sciamus in concilio Agathensi secundum recentiorum lectionem haberi mentionem de Missis matutinis et vespertinis, et ex eo c. 13, dist. 15. Sed in haec non obnitimur, cum sciamus ecclesiasticorum rituum diversam fuisse diversorum consuetudinem. Deprehenditur et in eo de Gregorio impostura, dum dicitur ipsum etiam jejunii tempore celebrasse natalitia Martyrum: diversam quippe ab his fuisse Ecclesiae consuetudinem, testantur antiqui canones, ut concil. Laodic. c. 51, apud Mart. collect. c. 48, et 33, q. 1, Non licet in Quadrag. Quod insuper tam in dicta episcoporum epistola, quam in ea quae ad eosdem Hieronymi nomine reddita habetur, Eusebius episcopus Caesareae sanctitatis elogio commendatur, pro monstro quidem habetur. Etenim etsi olim sanctitatis titulus communior esse videretur, ut non solum (ut hodie) illis tribueretur christianis, qui vita functi in coelo regnant cum Christo, sed in quibuscumque laudabilioris vitae fidelibus: datum tamen aliquando homini haeretico, nemo dicere jure poterit. At vero quibus titulis idem Hieronymus Eusebium ipsum nominare consueverit, ab ipso audiamus: qui ad Pammachium scribens epist. 65 haec de eo: Impietatis Arii apertissimus propugnator est, etc. In fine etiam plura habet in eamdem sententiam. In Apologia adversus Rufinum lib. I haec de eodem: Eusebius episcopus Caesariensis, Arianae quondam signifer factionis. Et lib. II eumdem principem Arianorum appellat. Idem ad Ctesiphontem, agens de scriptis ipsius: Eum, inquit, fuisse Arianum, nemo est qui nesciat. Et ad Minerium epist. 152 ipsum errasse in dogmatum veritate, aperte testatur. Ecce tibi quibus titulis, et quam diversis a praeconio sanctitatis Eusebius a Hieronymo nuncupetur: ut ex his saltem liquido cognoscas, alium longe diversum a Hieronymo fuisse epistolae illius auctorem: quem (etsi aliud non esset, ac caetera de eodem consentirent) ab eo esse longe diversum, ex dicendi stylo, non est qui eam epistolam legens, facillime non cognoscat. Haec de verbis. Quod si res ipsas in ea conscriptas 105 disquiras, magis magisque imposturam intelliges. Si enim vera sunt, quae inter Constantinum Augustum et Eusebium acta idem auctor enarrat; quae tanta modestia in Eusebio, qui suarum laudum egregius praedicator semper est visus, ut illa silentio praeterierit, cum eadem saepius repetendi, quoties agit de libro a se de Martyribus scripto, opportuna se daret occasio? Consuevit enim ipse res a se cum Constantino gestas narrare, extollere, easdemque saepius inculcare, ut de Vita Constantini libro II, cap. 44 et 45; libro III, cap. 57, 58, 59 et 60, et libro IV, c. 33, 34, 35. Quod demum auctor (quisquis ille fuerit) in eadem epistola excipit de kalendis Januarii, quasi ea die nullus passus sit martyr; quam mendax ac frivola ea sit de kalendis exceptio, consule quae inferius notantur die 1 Januarii B. Haec jam satis (etsi alia quoque superessent) ad coarguendam praedictarum epistolarum falsitatem sufficere existimamus.
 
 ### EPISTOLA IV. Itidem sub sanctorum Chromatii et Heliodori nomine, ad eumdem sanctum Hieronymum, de Natalitiis sanctorum, seu de opere Martyrologii colligendo: cui pariter accedit Pseudo-Hieronymi responsio: (Ex Tractatione cardinalis Baronii De Martyrologio Romano; atque ex tomo XI Operum Sancti Hieronymi, editionis Veronensis Dominici Vallarsii, col. 473 et seq.)
 
 
-[0373] {#pl.20.0373}
+[373] {#pl.20.373}
 EPISTOLA IV. Itidem sub sanctorum Chromatii et Heliodori nomine, ad eumdem sanctum Hieronymum, de Natalitiis sanctorum, seu de opere Martyrologii colligendo: cui pariter accedit Pseudo-Hieronymi responsio: (Ex Tractatione cardinalis Baronii De Martyrologio Romano; atque ex tomo XI Operum Sancti Hieronymi, editionis Veronensis Dominici Vallarsii, col. 473 et seq.)
 
 ### EPISTOLA V. CHROMATII et HELIODORI EPISCOPORUM AD BEATUM HIERONYMUM, De opere Martyrologii colligendo.
 
 
-[0373A] {#pl.20.0373a}
+[373A] {#pl.20.373a}
 EPISTOLA V. CHROMATII et HELIODORI EPISCOPORUM AD BEATUM HIERONYMUM, De opere Martyrologii colligendo.
 Domino sancto Patri HIERONYMO, CHROMATIUS et HELIODORUS episcopi, in Domino salutem.
 Cum religiosissimus Augustus Theodosius Mediolani urbem esset ingressus, universosque Italiae episcopos ad se invitasset, et ob causam aliquantulorum episcoporum, qui ex Ariana faece suas animas inquinassent, inquireret: contigit et nostram parvitatem in eodem adesse concilio. In quo cum dicenda dicta essent, et definienda definita, coepit christianissimus Princeps S. Gregorium Cordubensis Ecclesiae in eo praeferre antistitem, quod omni die, sive non jejunans, matutinas; sive jejunans, vespertinas explicans Missas, eorum martyrum, quorum natalitia essent, plurimorum nomina memoraret. Factumque est, ut omnes statueremus ad tuam scribere charitatem, ut famosissimos feriales de archivio S. Eusebii Caesareae Palaestinae episcopi inquirens, martyrum ad nos dirigas festa: ut possimus hoc officium per tuam sanctam industriam melius perfectiusque ad honorem Dei martyribus exhibere.
 
 
-[0374A] {#pl.20.0374a}
+[374A] {#pl.20.374a}
 106
 EPISTOLA VI. BEATI HIERONYMI AD EOSDEM, Super eo ipso Responsio.
 CHROMATIO et HELIODORO sanctis episcopis, HIERONYMUS presbyter.
 
 
-[0374B] {#pl.20.0374b}
+[374B] {#pl.20.374b}
 Constat, Dominum nostrum Jesum Christum omni die martyrum suorum triumphos excipere, quorum passiones a sancto Eusebio Caesariensi episcopo scriptas reperimus. Nam Constantinus Augustus cum Caesaream fuisset ingressus, et diceret memorato antistiti, ut peteret aliqua beneficia Caesariensi Ecclesiae profutura, legitur, respondisse Eusebium: Opibus suis Ecclesiam ditatam, nulla petendi beneficia necessitate compelli: sibi tamen desiderium immobile exstitisse, ut quidquid in republica Romana gestum sit erga sanctos Dei judices judicibus succedentes in universo orbe Romano, sollicita perscrutatione, monumenta publica discutiendo, perquirerent; et qui martyrum, a quo judice, in qua provincia vel civitate, qua die, quave perseverantia passionis suae obtinuerunt palmam, de ipsis archivis sublata, ipsi Eusebio, regio jussu, dirigerent. Unde factum est, ut idoneus relator existens, et ecclesiasticam historiam retexeret, et omnium pene martyrum, provinciarum omnium Romanarum tropaea diligens historiographus declararet: quatenus omni die sacrificium Deo offerentes, eorum nomina meminissent: studentes, qui die ipso, quo sacrificium offeretur, victores diaboli exstitissent, et martyrii sui triumpho pollentes, atque ovantes ad Regem suum pervenissent Christum. Hac de causa singulorum mensium, singulorumque dierum festa conscripsimus, ut jubere dignabamini, perennem nostrae parvitatis memoriam fore credentes cum diebus omnibus per tot annorum spatia sancta Sanctorum nomina fuerint festive celebrata. Et quoniam per singulos dies, diversarum provinciarum, diversarumque urbium plusquam octingentorum, et nongentorum martyrum sunt nomina nominata: ut nullus dies sit, qui non intra quingentorum numerum reperiri possit ascriptus, exempto die kalendarum Januariarum; considerans inter innumerabiles turbas lectoris animum intra unum mensem posse lassescere: ne id eveniat, breviter et succincte eorum, qui sunt in amplissima festivitate in suis locis tantum prae omnibus memoratus sum, ut, amputato fastidio, unus de omnibus sufficiat libellus ascriptus. Sane in prima parte libelli, omnium beatorum Apostolorum festa conscripsimus, ut dies varii non videantur dividere, quos una dignitas apostolatus in coelesti gloria fecit esse sublimes.
 
 
-[20] {#pl.20.20}
+[20] {#pl.20.20.2}
 Seleuchi librum videtur affirmare se ex Hebraico translaturum; sed rectius duo haec distinguit, et Seleuchi librum rejici tamquam impiis additamentis refertum, et alterum Hebraicum tamquam nihil exitiosi habentem probari, licet non ut canonicum, et Matthaei genuinum. Ex edit. Hieronymiana Vallarsii. Si praefationi nempe, ut mox additur, fidem habere velis. Ibid. Fort., temperabo. Ibid.

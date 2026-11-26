@@ -1,25 +1,24 @@
 ---
-id: pl.178.7462
-sigla: pl.178.exposition-of-the-lords-prayer
+id: pl.178.7462.la
+work: pl.178.7462
 title: "Exposition of the Lord's Prayer"
-work: "Exposition of the Lord's Prayer"
 creator: "Peter Abelard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
-columns: "178–0618A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 178"
+columns: "178–618A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7462.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Exposition of the Lord's Prayer
 
 **Author**: Peter Abelard  
 **Series**: PL 178  
-**Columns**: 178–0618A  
-
+**Columns**: 178–618A  
 [178] {#pl.178.178}
 Expositio orationis dominicae
 PETRI ABAELARDI EXPOSITIO ORATIONIS DOMINICAE. (Edit. Opp. ann. 1616).
@@ -28,69 +27,69 @@ Inter omnia quae fragilitas humana facere potest, unde placere Conditori, vel eu
 ### PRIMA PETITIO.
 
 
-[0611B] {#pl.178.0611b}
+[611B] {#pl.178.611b}
 PRIMA PETITIO.
 
 
-[0611C] {#pl.178.0611c}
+[611C] {#pl.178.611c}
 Pater noster, qui es in coelis, etc. Ecce, charissimi, singulis fere diebus clerus et populus, viri et mulieres, sed, praecipue diebus solemnibus gregatim ad basilicas evolant, vestibus melioribus coram aspectibus hominum singuli pro posse suo se adornant, domum Dei sancti quasi filii Dei communiter intrant, genua flectunt, pectora tundunt, manus expandunt, ora aperiunt, preces fundunt, dicentes: Pater noster, sed, quod sine gravi moerore dicendum non est, quam multi domum Dei, Dominum deprecaturi ingrediuntur, et quam pauci exaudiuntur! Quam multi Dominum vocant in hac oratione: Pater noster, qui non sunt ejus filii, sed illius patris de quo scriptum est: Vos ex patre diabolo estis! (Joan. VIII, 44.) Dei non sunt filii, qui jam diu perdiderunt gratiam; diaboli sunt filii, quia per superbiam eos genuit, et nutrit per culpam. Filii sunt diaboli omnes immundi, concubinarii, ad ultimum avari, maledici, foeneratores, et aliis quibuscunque damnabilibus peccatis depravati qui dicunt fratri suo, fatue, qui vident mulierem ad concupiscendum eam. Et quicunque, etsi non perverso opere, perversa tamen a Deo separati sunt voluntate, et (quod multo gravius est, quod magis flendum est) non solum vulgares et indocti laici, verum etiam et innumerabiles nostri temporis sacerdotes, qui sacro peruncti sunt oleo, qui quotidie sacris ornantur vestibus, sacris assistunt altaribus, qui sacramentum Dominici corporis et sanguinis tractare mundissimis manibus debent, Dominum pro se sibique commissis placare devotis precibus, ipsi, inquam, sordibus vitiorum involvuntur, ipsi maculis peccatorum polluuntur, sed et (quod scelestius est), non solum talibus qualibus multi laici foedantur sceleribus, sed multo gravioribus, et non in aedificationem, sed in scandalum et in ruinam populorum jam positi, omnibus proverbium, risus et contemptus facti sunt. Sciant etiam tales sacerdotes quod quotidie, quando primam horam Deo decantant, vel semetipsos maledicunt, vel testimonium divinae maledictionis adversum se dicunt, dum proferunt: Maledicti qui declinant a mandatis tuis (Psal. CXVIII, 21) .
 
 
-[0612B] {#pl.178.0612b}
+[612B] {#pl.178.612b}
 Quicunque igitur, fratres, Deum in Oratione Dominica Patrem vocat, quicunque ab eo exaudiri desiderat, taliter vivat, ut Deus eum suum filium recognoscat esse per gratiam, qui omnium Pater est per naturam. Alioquin, cum judicabitur, exibit condemnatus, et oratio hujus fiet in peccatum (Psal. CVIII, 7) : Pater noster, qui es in coelis. Qui dicit, Pater, captat benevolentiam; qui dicit noster, excludit superbiam. Qui dicit, qui es in coelis, exhibet reverentiam. Qui dicit, Pater, captat benevolentiam, quia pium clamat. Qui dicit, noster, excludit superbiam, quia non sibi arroganter proprium, aut specialem; sed et aliis etiam communem denuntiat. Qui dicit, qui es in coelis, exhibet reverentiam, quia non solum infimis, sed et summis eum praesidere praedicat.
 
 
-[0612C] {#pl.178.0612c}
+[612C] {#pl.178.612c}
 Sanctificetur nomen tuum. Multa sunt nomina divina. Quod ergo nomen petimus sanctificari, cum dicimus, sanctificetur nomen tuum? Nomen Dei fides est Dei, per quam credentibus innotescit. Sanctificetur nomen tuum, sanctificetur fides tua, quae est notitia tui. Sed nunquid nomen Domini non est sanctificatum et sanctum? Omnes Scripturae clamant, omnes resonant: Sanctum nomen tuum. Nomen quidem Domini, fratres, sanctum est, sed adhuc in cordibus quorumdam amplius sanctificari potest. Potest namque sanctificari in cordibus paganorum, in quibus nondum sanctificatum est per fidem; in cordibus Judaeorum, in quibus nondum sanctificatum est per fidei consummationem; in cordibus falsorum Christianorum, in quibus non est sanctificatum per dilectionem. Potest quoque amplius sanctificari in cordibus electorum per majorem fidei confirmationem, et majorem Dei et proximorum dilectionem. Quanto etenim quisque perfectius Deum credit et diligit, tanto amplius nomen Patris in se sanctificat et sanctificatum demonstrat. Pater noster, qui es in coelis, sanctificetur nomen tuum.--Sanctificetur nomen tuum in cordibus paganorum, sanctificetur in cordibus Judaeorum, ut et illi in te credant, et isti perfectius credant, et utrique diligant. Sanctificetur in cordibus falsorum Christianorum, ut sicut habent per fidem tui cognitionem, sic quoque habeant per affectum et dilectionem. Sanctificetur adhuc in cordibus electorum per majorem claritatem cognitionis, et majorem suavitatem dilectionis: Pater noster, qui es in coelis, sanctificetur nomen tuum.
 
 ### PETITIO SECUNDA.
 
 
-[0613B] {#pl.178.0613b}
+[613B] {#pl.178.613b}
 PETITIO SECUNDA.
 Adveniat regnum tuum. Quid est quod petimus dum dicimus: Adveniat regnum tuum? Nunquid non habet regnum Deus? nunquid non est rex Deus? Si Deus non est rex, aut si non habet regnum, quid est quod Psalmista ait: Quoniam rex omnis terrae Deus, psallite supienter? (Psal. XLIV, 8.) Ergo rex est Deus, et regnum habet Deus. Quare ergo petimus ut adveniat regnum ejus? Quando petimus ut adveniat regnum ejus, non petimus ut adveniat in hoc quod jam est, sed in hoc quod nondum est, vel potius manifestetur in eo quod nondum manifestum est. Ad haec et nascituri sunt multi, qui ad regnum ejus sunt praedestinati; et qui praedestinati necdum sunt de regno ipsius esse, omnibus manifestat. Adveniat ergo regnum tuum, o Pater coelestis, ut per naturam carnis generentur ad regnum tuum praedestinati, et per gratiam baptismi regenerentur, et fiant justi, et per claritatem justitiae omnibus manifestentur esse filii regni tui. Adveniat ergo regnum tuum, ut in fine saeculi, in die judicii, in resurrectione generali, separentur grana a paleis, agni ab haedis, frumentum a zizaniis, et Ecclesia tua quae est regnum tuum, de pressura saeculi praesentis te vocante transeat in gloriam patriae coelestis. Item: Adveniat regnum tuum, ut sicut regnas in justificatis, ita cito regnes in justificandis, et sicut regnas in illis qui jam sunt boni, sic expulsa potestate daemonum, regnes et in illis, qui adhuc sunt mali: Adveniat regnum tuum.
 
 ### PETITIO TERTIA.
 
 
-[0613D] {#pl.178.0613d}
+[613D] {#pl.178.613d}
 PETITIO TERTIA.
 
 
-[0614A] {#pl.178.0614a}
+[614A] {#pl.178.614a}
 Fiat voluntas tua sicut in coelo et in terra. Scimus quod in coelo nemo sanctorum vel angelorum a voluntate Dei deviat, nemo illi contradicit. Quando ergo fieri poterit, ut non voluntas Dei ita in terra sicut in coelo fiat, ut videlicet in terra nemo vel per ignorantiam, vel per fragilitatem humanam delinquat: cum infans unius diei non sit sine peccato super terram (Job XIV, 4 juxt. LXX) , et in multis offendamus omnes (Jac. III, 2) . Sed sciendum quod, sicut, non est quantitatis, sed qualitatis, et similitudinem insinuat, non aequalitatem. Si quis aedificaret domum parvam secundum formam et dispositionem domus majoris, non diceremus de parva domo: Tanta est ista quanta illa major; sed diceremus: Talis est ista qualis illa, talis similitudine, non tanta quantitate. Fiat ergo, o Pater, voluntas tua sicut in coelo per angelos, et per sanctos per primam stolam jam glorificatos, ita in terra per homines justificandos et glorificandos, ut sicut illi faciunt voluntatem tuam in coelo, ita eam faciant isti in terra, etsi non secundum aequalitatem, tamen secundum similitudinem: si non secundum illorum perfectionem, tamen secundum perfectionis illorum imitationem. Fiat voluntas tua, non solum in electis per bonorum operum exhibitionem, verum et in reprobis per malorum dispositionem. Quamvis vero malorum dispositor, et quamvis sub potestate tua multa sunt mala, nulla tamen relinquis inordinata; et sic fit in omnibus voluntas tua.
 
 ### PETITIO QUARTA.
 
 
-[0614C] {#pl.178.0614c}
+[614C] {#pl.178.614c}
 PETITIO QUARTA.
 Panem nostrum quotidianum da nobis hodie. Fecit Deus hominem ex substantia duplici, corporea scilicet et spirituali. Quia igitur homo compositus est ex duabus substantiis, necessarius est ei duplex panis, corporalis et spiritualis. Corporalis reficit corpus, spiritualis animam satiat. Corporalem petimus, quia nisi Deus fecerit terram germinare, non poterit fructus suos ministrare. Spiritualem panem a Deo postulamus, quia nec ipsum nisi ipse dederit percipimus. Hunc habent nobis dispensare sacerdotes. Hic jam quaeritur inter dispensatores, ut fidelis quis inveniatur (I Cor. IV, 2) . Quis vero est nostris temporibus fidelis servus et prudens, quem constituit Dominus super familiam suam, ut det illis cibum in tempore fideliter et prudenter? (Luc. XII, 42.) Fideliter quantum ad Deum, ut videlicet cum tanta fide, tanto timore, tanta similitudine, tanta instantia, tanta diligentia, quemadmodum praecipit Dominus, verbum Dei dispenset. Prudenter, quantum ad homines, ut secundum capacitatem singulorum singulos erudiat. Sed, quod sine gravi luctu dicendum non est, mundus sacerdotibus plenus est, et tamen si sit qui bonum audiat, non est qui dicat, juxta illud: Parvuli petierunt panem, et non est qui porrigat eis (Thren. IV, 4) . Quid dicturi sunt quidam moderni sacerdotes in die judicii, qui ordinem sacerdotalem susceperunt, sed inordinate vivere non erubescunt? Quidam vero in conviviis et potationibus cum vulgo prorsus indocto, pravis moribus corrupto, tota die sedent, fabulantur, et quae dicenda non sunt turpiter operantur. Lanis gregis Dominici superbe vestiuntur, lacte pascuntur, et oves fame et penuria verbi Dei moriuntur. Transeunt festa, transit integer annus, quod nec unum verbum de ore ipsorum egreditur, quo plebs sibi commissa erudiatur, de malo corrigatur, ad bonum revocetur, et in bono confirmetur. Quotidie tamen se Deo praestare obsequium arbitrantes, verba divinae laudis jubilant, imo sibilant, et audientes et intendentes sono vocis, gestu corporis scandalizant, non aedificant. Cogitare deberent hujusmodi sacerdotes animadversiones propheticas adversum se esse prolatas, quibus dicitur: Erit sicut populus, sic sacerdos (Ose. IV, 9) . Et item: Sacerdotes non dixerunt: Ubi est Dominus? et tenentes legem nescierunt me (Jer. III, 8) . Et illud: Canes muti non valentes latrare (Isa. LVI, 18) . Et: Canes impudentissimi nescierunt saturitatem (ibid., 11) . Nemo itaque ab istis sacerdotibus exspectet sibi dari panem sacrae doctrinae, quia vel nesciunt docere, vel contemnunt. Considerent potius illis in locis doctos et dignos sacerdotes, bonae vitae et famae; illos adeant et audiant, ab eis doceri suppliciter requirant. Sunt autem quidam praedicatores, qui sicut zizania in agro Domini a diabolo sunt seminati, qui totum mundum cum suis phylacteriis peragrant, et indoctum vulgus et peccatis oneratum verbis mendacibus beatificant, dicentes: Pax, pax, cum non sit pax (Jer. VIII, 11) . Unde Isaias: Popule meus, qui te beatificant ipsi te seducunt, et viam gressuum tuorum dissipant (Isa. III, 12) . Et iterum: Erunt qui beatificant, et qui beatificantur praecipitati (Isa. IX, 16) . Panem nostrum, Pater, da nobis hodie; pasce, Domine, pasce, tu ipse, oves tuas; unctio tua doceat eas de omnibus, ut Spiritus tuus per internam aspirationem vel doctrinam infundat quam talium sacerdotum os mutum non dispensat. Panem itaque nostrum quotidianum da nobis hodie, panem scilicet corporalem et panem spiritualem, panem corporalem, ut facias terram germinare, et fructus suos temporibus suis reddere, panem spiritualem, ut inspires praelatis et doctoribus Ecclesiae tuae doctrinam tuam sibi traditam studeant feliciter nobis et prudenter dispensare. Et si illi non curant panem istum nobis frangere, tu ipse nos pasce per occultam Spiritus tui aspirationem, ut intus per te capiamus panem, quo foris fraudamur per illorum taciturnitatem. Panem nostrum quotidianum da nobis hodie.
 
 ### PETITIO QUINTA.
 
 
-[0615D] {#pl.178.0615d}
+[615D] {#pl.178.615d}
 PETITIO QUINTA.
 Dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. Quam multis timenda, quam multis perniciosa est, fratres, ista oratio! Multis etenim plus confert detrimenti quam augmenti, plus damni quam lucri. Sunt namque quidam, qui per magnam vel longam malignitatis vel odiorum malitiam [ al. militiam] obdurati, illos qui per aliquam injuriam facti sunt illis debitores, manibus suis laedere vel jugulare concupiscunt; nec pro timore Dei, sed precibus hominum satisfactionem recipere, vel concordiam facere volunt. De talibus scriptum est: Uva eorum, uva fellis, et botrus amarissimus. Fel draconum vinea eorum, et venenum aspidum insanabile (Deut. XXXII, 32) . Qui, cum tales sint, secrete tamen ad ecclesiam confluunt, et coram Deo et altari ejus orantes dicunt: Pater noster, dimitte nobis debita nostra, etc. Sed, o misera insipientia! o infelix praesumptio iram Dei adversum se precibus provocare! Homo homini reservat iram, et a Deo quaerit misericordiam? Sunt autem quidam imperfecti, quorum imperfectioni, sicut dicit beatus Augustinus, divina miseratio condescendens, concedit ut saltem tunc debitoribus suis debita dimittant, cum ipsi debitores indulgentiam ab eis sibi dari postulaverint. Sicut Dominus servo suo nequam fecisse legitur, quemadmodum scriptum est: Serve nequam, omne debitum dimisi tibi quia rogasti me. (Matth. XVIII, 32.) Quicunque autem rogatus a debitore debitum cujuslibet injuriae dimittere contemnit, in vanum sibi a Domino dimitti debitum peccati sui petit. Quinimo magis illud iram judicis aggravat quam alleviat. Quamvis vero imperfectis concedatur sua posse requirere, satisfactionem de sibi illata injuria recipere, et a debitoribus rogari de indulgentia; si tamen nihil horum fieri contingat, debent omnino proprii cordis iram refrenare, et tenebras odiorum a se pellere, memores illius Jacobi apostoli: Ira enim viri justitiam Dei non operatur. (Jac. I, 20.) Et: Qui odit fratrem suum, hoc est, omnis homicida, non habet partem in regno Dei. (I Joan. III, 15.) Perfectorum autem est omnibus omnia corde puro, vultu jucundo, sine restauratione rerum, sine satisfactione injuriarum, et sine precibus, suis debitoribus indulgere, insuper et sua tribuere, et obsequia charitatis exhibere. Provideat igitur unusquisque sibi in oratione ista: Dimitte nobis, Pater, debita nostra, sicut et nos dimittimus debitoribus nostris, et si pro aliqua fragilitate vel etiam pernicie nos videas non dimittere sicut debemus, da nobis gratiam ut secundum voluntatem tuam dimittamus, et sic tuam indulgentiam consequamur. Da ut sic diligamus homines, ut eorum non diligamus errores, ut sic in eis diligamus naturam, ut non diligamus culpam; ut sic diligamus quod sunt, ut non diligamus quod male faciunt. Dimitte nobis debita nostra.
 
 ### PETITIO SEXTA.
 
 
-[0616D] {#pl.178.0616d}
+[616D] {#pl.178.616d}
 PETITIO SEXTA.
 Et ne nos inducas in tentationem. Cum scriptum sit: Deus intentator malorum est, ipse neminem tentat: unusquisque autem tentatur a concupiscentia sua abstractus et illectus (Jac. I, 13, 14) , quid est quod petimus cum dicimus: Et ne nos inducas in tentationem? Est igitur sensus: Ne nos inducas in tentationem, non ut nunquam permittas tentari, sed ut nunquam permittas a tentatione superari; et da ut per tentationes probemur, non reprobemur. Multum enim prosunt tentationes electis, quia per tentationum victoriam pertingunt ad coronam. Unde Jacobus apostolus: Beatus vir qui suffert tertationem, etc. (Jac. I, 12) . Item: Omne gaudium existimate, fratres, cum in varias tentationes incideritis, scientes quod probatio fidei vestrae, quae, subaudis, per tentationes fit, patientiam operatur (ibid., 3) . Unde, In patientia vestra possidebitis animas vestras (Luc., XXI, 19) . Tentationum quatuor species sunt: alia enim levis et occulta, alia levis et manifesta; alia gravis et occulta, alia gravis et manifesta. Tria autem sunt quae nos tentant, caro, mundus, diabolus. Caro nos tentat per gulam et luxuriam, mundus per prospera et adversa: per prospera ut decipiat, per adversa ut frangat. Diabolus omnibus modis nos aggreditur et ad omnem nequitiam nos perducere conatur. Pater, ne nos inducas in tentationem, ne nos permittas tentari supra id quod possumus, sed fac etiam cum tentatione provectum, ut possimus sustinere (I Cor. X, 13) . Ne nos inducas in tentationem.
 
 ### PETITIO SEPTIMA.
 
 
-[0617B] {#pl.178.0617b}
+[617B] {#pl.178.617b}
 PETITIO SEPTIMA.
 Sed libera nos a malo. Multa sunt mala, quibus humana conditio subjacet, et quorum pressuram per se minime evadere valet; quae generaliter considerata sex modis distinguere possumus. Malum enim aliud est corporis, aliud animae. Item aliud est malum, quod est culpa, aliud quod est poena. Item aliud praesentis saeculi, et aliud futuri. Ab omnibus istis, et ab aliis, quae per ista comprehenduntur, petimus liberari. Et sub istis continentur, quando oramus dicentes: Libera nos ab omni malo, quia nisi tu liberes nos, non poterimus sine te liberari. Libera ergo nos tu, Pater, a malo.
 
 ### CONCLUSIO HARUM PETITIONUM.
 
 
-[0618A] {#pl.178.0618a}
+[618A] {#pl.178.618a}
 CONCLUSIO HARUM PETITIONUM.
 Amen. Interpretatur vere, et concludit omnes praecedentis orationis petitiones. Amen, quasi dicamus: O Pater noster, qui es in coelis, vere sanctificetur nomen tuum, vere adveniat regnum tuum, vere fiat voluntas tua sicut in coelo et in terra, vere panem nostrum quotidianum des nobis hodie, vere dimittas nobis debita nostra, sicut et nos dimittimus debitoribus nostris, vere ne nos inducas in tentationem, vere liberes nos a malo. Ista est, fratres, jugiter meditanda, ista est jugiter dicenda oratio, utpote quam ipse Salvator docuit, et qua nobis Patrem orare praecepit. Nulla est enim ista sublimior, nulla utilior. Sunt quidam qui, sicut ethnici, gloriantur multa verba fundere, multa psalteria legere, diversas horas decantare, prolixas orationes continuare: et cum ore Domino loquuntur, nonnunquam in finibus terrae vagantur. Meminerint tales Scripturae qua dicitur: Populus hic labiis me honorat, cor autem eorum longe est a me (Matth. XV, 8) . Neque ista dicentes, sanctae orationis solertiam et perseverantem devotionem culpamus, quam multum laudamus, dum prolixitatem orationis comitatur fervor maximus devotionis.

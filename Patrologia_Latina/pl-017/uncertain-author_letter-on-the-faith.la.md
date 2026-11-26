@@ -1,17 +1,17 @@
 ---
-id: pl.017.1114
-sigla: pl.17.letter-on-the-faith
+id: pl.017.1114.la
+work: pl.017.1114
 title: "Letter on the Faith"
-work: "Letter on the Faith"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1114.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Letter on the Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 Epistola de fide
 EPISTOLA DE FIDE AD BEATUM HIERONYMUM PRESBYTERUM.
@@ -47,5 +46,5 @@ Apud te est declarata ab angelis, adorata a magis, post multorum infantium ab He
 Ut autem repararet omnium vitam, recepit omnium causam: et vim veteris chirographi, quod solus inter omnes non debuit, pro omnibus solvendo vacuavit: ut sicut per unius reatum omnes facti fuerant peccatores, ita per unius innocentiam omnes fierent innocentes: inde in homine manente justitia, ubi est suscepta humana natura. Nulla enim ratione extra nostri corporis veritatem. Nam quia captivitatis nostrae originalia vincula solvi non poterant, nisi exsisteret homo nostri generis nostraeque naturae, quem primi praejudicia non tenerent, et qui immaculato sanguine suo chirographum lethale dilueret, sicut erat ab initio divinitus praeordinatum; ita est in plenitudine praefiniti temporis factum, ut multis modis significata promissio diu exspectato veniret effectu; nec posset esse ambiguum quod continuis significationibus semper fuerat nuntiatum. In magno autem sacrilegio diversa haereticorum impietas manifestatur, cum specie deitatis honorandae, humanae carnis in Christo derogant veritatem; et religiose aestimant credi, si dicatur in Salvatore nostro verum non esse quod salvat; cum ita secundum promissionem omnia saecula praecurrentem mundus sit Deo reconciliatus in Christo, ut nisi Verbum dignaretur caro fieri, nulla caro posset salvari. Enucleatius autem declarare fidei sacramentum, et confundere haereticam pravitatem tuum est, pater optime Hieronyme. Hoc unum oro et deprecor, mei ut memor sis frequentius, invictissime miles Christi. Amen.
 
 
-[17] {#pl.17.17}
+[17] {#pl.17.17.2}
 Rectissime Ambrosius personam, non naturam dicit. Nam si contra una hominis natura dicitur, ut plerique loqui solent, hoc exemplo mire abutuntur Monophysitae, ut unam Christi naturam affirment. Re autem vera duae sunt in homine naturae seu substantiae; spiritalis, anima; materialis, caro. Legatur de hoc exemplo praeclara Athanasii doctrina, ed. Maur. t. I, p. 1279.

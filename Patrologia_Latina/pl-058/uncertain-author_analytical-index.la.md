@@ -1,17 +1,17 @@
 ---
-id: pl.058.1258
-sigla: pl.58.analytical-index
+id: pl.058.1258.la
+work: pl.058.1258
 title: "Analytical index"
-work: "Analytical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1258.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Analytical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Index analyticus
 INDEX HISTORIAE PERSECUTIONIS VANDALICAE. ( Quem quisquis consuluerit, in hujus Operis paginarum enumerationem, decem numeros irrepsisse duplicatos advertat; hique sunt 55, 56, 57, 58, 59, 60, 61, 62, 63, 64.)
@@ -103,5 +102,5 @@ Y
 Z Vindemialis mart., 248. Vindemialis episc. Afer in Italia, 245. Vindemialis Capsensis episc., 55, 58, 96, 153, 244, 245. Vindemius Altuburitanus episc., 56, 113. Vindemius Lemfoctensis episc., 60, 174, 181. Vindensis episc. Reparatus, 175. Vindicianus episc. exsul, 279. Vindicianus Marazianensis episc., 57, 150. Vindonius conf. Afer, 262. Vinensis episc. Victor, Fructuosus, 175. Vide Binensis. Vinitor Talaptulensis episc., 58, 160. Virensis episc. Vitalis, 107, 108. Virgimum monasterium, 8. Virgines sacrae, 8. Graviter tortae, 16, 74. Virgines Dei, 195. Viricitanus episc. Mansuetus, 63. Viromanduorum Augusta, 196. Visalta urbs, 177. Visicensis episc. Valentinianus, 165. Visigilitana plebs, 129. Visiones ante persecutionem, 15. Visitensis episc. Felix, 165. Vistalsensis episc. Saturninus, 59, 177. Vita sempiterna, pro justitia mori, 252. Vitalianus Bocconiensis episc., 56, 70, 121. Vitalianus Vazaritanus episc., 56, 125. Vitalis Assafensis episc., 60, 182. Vitalis Castranobensis episc., 59, 173. Vitalis episc. Masculitanus, 136. Vitalis Sulcitanus episc., 60, 189. Vitalis episc. Ucrensis, 107. Vitalis episc. Verensium, 108. Vitarit notarius, 13, 20. Vitensis episc. Victor, 57, 148. Vitulus episc. Larensis, 74. Voconius Catellanus episc. 214. Ejus opera, 173. Vodena urbs, 68. Vol urbs, 108. Episc. Crispulus, Quodvultdeus, ibid. Muranus, ibid. Volitani martyres, 108. Voli Maur. Tingit. populi, ibid. Volateranus episc. Justus, 280. Volubilis urbs, 121. Volusianus imp., 187. Voncarienses episc. Donatus, 59, 171. Felix, 171. Voncarianensis episc. Victor, 59, 176. Vosetanus. Vide Bosetanus. Uracitanus. Vide Urcitanus. Vullensis episc. Porphyrius, 140. X in SS mutatur, 148. Xantippus episc Tagorae, seu Thagosae, seu Tagonae non Thagastae, nec Constantinae, 123. Yppone Zarestum, 101. Z et D indifferenter sumuntur, 102, 143, 163. Zabes regio, 184. Zabensis episc. Lucius, 132. Zabensis in Numidia episc. Cresconius, 56, 132. Zabensis in Sitif. episc. Possessor, 60, 184. Felix Diabensis, 184. Zabuniorum a Medianis episc. Donatus, 145. Zactarae episc. Januarius, 127, 128. Felix, 128, 287. Zacynthi Saevit Gensericus, 232. Zailarensis. Vide Zattara, Zalapa urbs, 181. Zallatensis episc. Argen ius, ibid. Zama urbs regia, 132. Zammarus conf. Afer, 258, 263. Zaradtansis episc. Adeodatus, 57, 141. Seu Zaraitenses Cresconius Rogatus, 141. Zarat urbs, 184. Seu Zaratha, 141. Zattarae seu Zatterae episc. Januarius, 33, 81, 127, 128. Licentius, Cresconius, 128. Zela urbs alia a Tela, 105. Ejus episc. Natalicus, Donatianus, ibid. Synodus Zellensis, ibid. Zellenses episc. Donatianus, Natalicus, 151. Zenon imp. cum Genserico foedus renovat, 232. Obtinet episc. Carthag., 13. Ecclesiam ibidem pro catholicis, ibid. Zentensis episc. Florentius, 178. Zephirinus papa, 67. Zertenses episc. Gaudentius, Salustius, 178. Zertense concilium, ibid. Zeugitana provincia, 5, 8, 9, 106, 223. Seu Proconsularis, 100. Zicenses, 163. Episc. Donatus, 112. Ziggenses episc. Vincentius, 55, 112. An Donatus? 112, 113. Ziquensis mons, 16, 45, 74. Civitas, 74, 88. Zozimus episc. a Tharassa, 128. Zubedi fundus, 84. Zuchabari, seu Zucabiaritanus Stephanus, 58, 166. Zugabbaritani episc. Maximianus, 166, 167. Germanus, 166. Zummensis episc. Silvanus, 177. Zurensis episc. Paulinus, 75. Zurinatia, seu Zurinata, urbs 17, 75.
 
 
-[58] {#pl.58.58}
+[58] {#pl.58.58.2}
 In hoc indice revocatur lector ad numeros crassiori charactere expressos: De quibus legere velit quae monuimus 1o pag. 179-180 ante Prologum, 2o col. 275 not. a. [EDIT]. In this index, Arabic numbers refer to column numbers printed in the text in bold type.

@@ -1,17 +1,17 @@
 ---
-id: pg.082.1869
-sigla: pg.82.annotations-of-henri-de-valois-annotationes-henrici-valesii
+id: pg.082.1869.grc
+work: pg.082.1869
 title: "Annotations of Henri de Valois (Annotationes Henrici Valesii)"
-work: "Annotations of Henri de Valois (Annotationes Henrici Valesii)"
 creator: "Theodoret of Cyrus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 82"
+authority-type: father
+edition: "PG 82"
 columns: "1545–1599"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1869.xml)"
 status: current
-anchors: "sigla.reference — {#pg.82.colN}"
+anchors: "migne-column — {#pg.82.colN}"
 ---
 
 # Annotations of Henri de Valois (Annotationes Henrici Valesii)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.82.colN}"
 **Author**: Theodoret of Cyrus  
 **Series**: PG 82  
 **Columns**: 1545–1599  
-
 [1545] {#pg.82.1545}
 
 
@@ -55,7 +54,7 @@ Pᴀɂ. 134. Τοῦτον ἤρεντό τινες. Totam hanc historiam desump
 ### In caput XVII.
 
 ### In caput XII.
-Ἰουλιανῷ δὲ τῆς ἑώας ὑπάρχῳ. Male Epiphanius et reliqui interpretes præfectum Orientis verterunt. Quin et Sirmondus, ut rem apertius exponeret, præfectum prætorio Orientis interpretatus est. Atqui Julianus avunculus imperatoris Juliani, non præfectus prætorio, sed tantum comes erat Orientis, ut docet Ammianus Marcellinus in lib. ʙʙɪɪɪ, initio, ubi de ejus obitu scribit. Ἐλπίδιος δέ. De hoc Elpidio loquitur Libanius in Oratione pro Aristophane Corinthio, pag. 218, ubi amicos et suffragatores Aristophanis enumerat, præcipuos amicorum Juliani. Ac primo quidem Maximum et Priscum philosophos : deinde vero Elpidium ac Felicem. Ac de Elpidio quidem ita dicit : ᾿Αλλ᾽ οὐδ᾽ Ἐλπίδιος, ὃν κατὸ σοφίαν μὲν λείπεσθαι συμβαίνει τοῖν ἀνδροῖν. Τῇ δὲ περὶ τὸ θεῖον σπουδῇ καὶ τῷ περὶ σὲ φίλτρῳ μάλιστα αὐτοῖν ἐοικέναι, etc. Id est : Sed neque Elpidius, qui quantum quidem ad sapientiam pertinet, inferior est Maximo et Prisco : studio vero erga deos et amore erga te, illis est simillimus, etc. Κόμητα πριβάτων. Scribendum est πριβάτων ut legitur in mss. codice Savilii et in edit. Basil.
+Ἰουλιανῷ δὲ τῆς ἑώας ὑπάρχῳ. Male Epiphanius et reliqui interpretes præfectum Orientis verterunt. Quin et Sirmondus, ut rem apertius exponeret, præfectum prætorio Orientis interpretatus est. Atqui Julianus avunculus imperatoris Juliani, non præfectus prætorio, sed tantum comes erat Orientis, ut docet Ammianus Marcellinus in lib. ʙʙɪɪɪ, initio, ubi de ejus obitu scribit. Ἐλπίδιος δέ. De hoc Elpidio loquitur Libanius in Oratione pro Aristophane Corinthio, pag. 218, ubi amicos et suffragatores Aristophanis enumerat, præcipuos amicorum Juliani. Ac primo quidem Maximum et Priscum philosophos : deinde vero Elpidium ac Felicem. Ac de Elpidio quidem ita dicit : ᾿Αλλ᾽ οὐδ᾽ Ἐλπίδιος, ὃν κατὸ σοφίαν μὲν λείπεσθαι συμβαίνει τοῖν ἀνδροῖν. Τῇ δὲ περὶ τὸ θεῖον σπουδῇ καὶ τῷ περὶ σὲ φίλτρῳ μάλιστα αὐτοῖν ἐοικέναι, etc. Id est : Sed neque Elpidius, qui quantum quidem ad sapientiam pertinet, inferior est Maximo et Prisco : studio vero erga deos et amore erga te, illis est simillimus, etc. Κόμητα πριβάτων. Scribendum est πριβάτων ut legitur in mss. codice Savilii et in edit. Basil.
 
 ### In caput XIX.
 

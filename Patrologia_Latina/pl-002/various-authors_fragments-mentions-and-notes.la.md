@@ -1,17 +1,17 @@
 ---
-id: pl.002.2571
-sigla: pl.2.fragments-mentions-and-notes
+id: pl.002.2571.la
+work: pl.002.2571
 title: "Fragments, mentions, and notes"
-work: "Fragments, mentions, and notes"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2–1136A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2571.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Fragments, mentions, and notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Various authors  
 **Series**: PL 2  
 **Columns**: 2–1136A  
-
 [2] {#pl.2.2}
 Fragmenta, mentio et notulae
 OPERUM Q. S. F. TERTULLIANI QUAE DESIDERANTUR, FRAGMENTA, MENTIO ET NOTULAE.
@@ -60,7 +59,7 @@ Hactenus auctor, cujus cum nullum exstet opus, ubi de quatuor illis tractet, mih
 III. DE MUNDIS ET IMMUNDIS ANIMALIBUS QUAESTIONUM CITATIO EX B. HIERONYMI EPIST. 125, AD DAMASUM.
 
 
-[1123] {#pl.2.1123}
+[1123] {#pl.2.1123.2}
 Quaerit Damasus inter caeteras quaestiones, quaest. III: « Si omnia Deus fecit bona valde (Gen., I) , quare Noe de mundis et immundis animalibus praecepit (Gen., VIII) , cum immundum nihil bonum esse possit. Et in Novo Testamento post visionem quae Petro fuerat ostensa, dicenti: Absit, Domine, a me, quoniam commune et immundum numquam introivit in os meum; vox de coelo respondit: Quod Deus mundavit, tu ne commune dixeris (Act., X) . » Respondere B. Hieron. se scribit, duabus tantum quaestiunculis praetermissis (nempe hac et ea de qua in sequenti fragmento): « Non, inquit, quo non potuerim et ad illas aliquid respondere, sed quod ab eloquentissimis viris, Tertulliano nostro et Novatiano latino sermone sunt editae; et si nova voluerimus adferre, sit latius disputandum, etc. Nam et Origenes de mundis et immundis animalibus in Levitico plura disseruit. »
 
 ### NOTA.
@@ -74,7 +73,7 @@ An istud referatur ad peculiarem aliquem librum ejus tituli, quod magis tamen pr
 IV. DE CIRCUMCISIONE QUAESTIONUM CITATIO, EODEM B. HIERON. LOCO.
 
 
-[1123] {#pl.2.1123}
+[1123] {#pl.2.1123.3}
 Ad quaestionem Damasi penultimam: « Cur Abraham fidei suae signum in circumcisione suscepit (Gen., XVII) , respondet B. Hieron. verbis jam citatis altera praecedenti se illam praetermittere, quod a Tertulliano nostro et Novatiano latino sermone sint editae. Addens etiam Origenem in IV ad Rom. ἐξηγήσεων Τόμω de Circumcisione magnifice disputasse.
 
 ### NOTA.
@@ -88,7 +87,7 @@ An peculiariter scripserit Tertullianus librum de Circumcisione, non tam constat
 V. DE VESTIBUS AARON LIBRI MENTIO EX B. HIER. EPIST. 128, AD FABIOLAM, DE VESTE SACERDOTALI.
 
 
-[1123] {#pl.2.1123}
+[1123] {#pl.2.1123.4}
 Fertur in indice Septimii Tertulliani liber de vestibus Aaron, qui interim usque ad hanc diem a me non est repertus. Si a vobis propter celebritatem Urbis fuerit inventus, quaeso ne meam stillam illius fluminis comparetis. Non enim magnorum virorum ingeniis, sed meis sum viribus aestimandus.
 
 ### NOTA.
@@ -108,7 +107,7 @@ Scripsit, inquit B. Hieron. Catal. Script. Eccles., Novatianus de Trinitate gran
 ### NOTA.
 
 
-[1126A] {#pl.2.1126a}
+[1126A] {#pl.2.1126a.2}
 NOTA.
 An Tertullianus praeter librum adversus Praxean, alium de Trinitate scripserit, merito dubitationem injiciunt haec B. Hieronymi verba: cum enim ἐπιτομὴ grandioris sit operis compendium, et Novatiani de Trinitate liber, utpote grande volumen, vel ipso teste, prolixius multo sit lib. adv. Praxean; oportebit, si mendosi non sint B. Hier. codices, alium de Trinitate librum a Tertulliano conscriptum confiteri. Sin vero legamus (quod lectum forte ab illo fuit) ἐπίτασιν, censebitur Novatiani liber, dilatio argumenti a Tertulliano tractati lib. adv. Praxean. Idipsum censendum erit, si legamus μίμησιν, id est imitationem, cum Tertullianum aliquoties imitetur. Nos itaque, quia non libenter absque MS. codicibus lectionem veterum immutamus, maluimus etiam librum de Trinitate inter ea quae desiderantur Tertulliani opera collocare: maxime, cum, etsi idem argumentum latius tractet Novatianus de Patre Deo et Deo Filio; tamen vicissim latius tractetur a Tertulliano adv. Praxean et Monarchianos, de Filio alio a Patre, quem illi eumdem faciebant; sicuti postea et Sabellius, contra quem paucioribus agit Novatianus. Deinde latius ibi tractatur et verius de Spiritu sancto, utpote de quo Novatianus unicum caput habeat. Usque adeo ut, si proprie loquamur, neque ἐπιτομὴ, quia grandius est opus, nec ἐπίτασις, quia in quibusdam succinctius; necμίμησις. quia non per omnia imitatur, dici possit operis Tertulliani liber Novatiani.
 
@@ -119,7 +118,7 @@ An Tertullianus praeter librum adversus Praxean, alium de Trinitate scripserit, 
 VII. DE CENSU ANIMAE LIBRI ADVERSUS HERMOGENEM ARGUMENTUM ET FRAGMENTA, ex libro de Anima, cap. 1, 3, 22 et 24.
 
 
-[1125] {#pl.2.1125}
+[1125] {#pl.2.1125.2}
 De solo Censu animae, inquit Tertullianus, congressus Hermogeni, quatenus et istum ex materiae potius suggestu, quam ex Dei flatu constitisse praesumpsit; nunc ad reliquas conversus quaestiones, plurimum videbor cum philosophis dimicaturus.
 
 
@@ -164,7 +163,7 @@ Quia vero promisimus integram nos historiam hic edituros de Apelle et ejus haere
 X. LIBRI DE PARADISO ARGUMENTUM, EX LIB. DE ANIMA (cap. 55) .
 
 
-[1127] {#pl.2.1127}
+[1127] {#pl.2.1127.2}
 Sed in aethere habitatio nostra, etc. Imo, inquis, in paradiso, quo jam tunc et patriarchae et prophetae, appendices Dominicae resurrectionis, ab inferis migraverint. Et quomodo Joanni in spiritu, paradisi regio revelata, quae subjicitur altari, nullas alias animas apud se praeter martyrum ostendit? quomodo Perpetua, fortissima martyr, sub die passionis, in revelatione paradisi solos illic commartyras suos vidit? nisi quia nullis romphaea paradisi janitrix cedit, nisi qui in Christo decesserint? Nos in Adam nova mors pro Deo, extraordinaria pro Christo, alio et privato excipitur hospitio? Agnosce itaque differentiam ethnici et fidelis in morte. Si pro Deo occumbas, etc., non in mollibus febribus et in lectulis, sed in martyriis; si crucem tuam tollas, et sequaris Dominum, ut ipse praecepit; tota paradisi clavis tuus sanguis est. Habes etiam De Paradiso a nobis libellum, quo constituimus omnem animam apud inferos sequestrari in diem Domini.
 
 ### NOTA.
@@ -215,7 +214,7 @@ LIBRORUM SEX DE ECSTASI MENTIO, EX B. HIER. CATAL. SCRIPT. ECCLES. et Nicephoro,
 Hic, inquit B. Hieron. de Tertulliano, et ipsis iisdem verbis Nicephorus, cum usque ad mediam aetatem presbyter Ecclesiae permansisset, invidia postea et contumeliis clericorum romanae Ecclesiae, ad Montani dogma delapsus, in multis libris novae prophetiae meminit; specialiter autem adversus Ecclesiam texuit volumina, de Pudicitia, de Fuga in persecutione, de Jejuniis, de Monogamia, DE ECSTASI libros sex.
 
 
-[1132C] {#pl.2.1132c}
+[1132C] {#pl.2.1132c.2}
 Tertullianus, inquit idem, sex voluminibus adversus Ecclesiam editis, quae scripsit περὶ Ἐκστάσεως, etc.
 Melitonis, inquit idem in Melitone, elegans et declamatorium ingenium, laudans Tertullianus in Libris VII adversus Ecclesiam pro Montano, dicit eum a plerisque nostrorum prophetam putari.
 
@@ -259,11 +258,11 @@ Porro cum asserat B. Hieron. Tertullianum omnia quae Apollonius arguit, conatum 
 OPERUM PLURIUM QUAE DESIDERANTUR MENTIO, EX IISDEM B. HIERONYMI ET NICEPHORI LOCIS, AC VINCENTIO.
 
 
-[1133] {#pl.2.1133}
+[1133] {#pl.2.1133.2}
 Fertur, inquit de Tertulliano B. Hieron., vixisse usque ad decrepitam aetatem, et multa quae non exstant, opuscula condidisse.
 
 
-[1133D] {#pl.2.1133d}
+[1133D] {#pl.2.1133d.2}
 Sed et alii plures, inquit Nicephorus, christiano plane animo pro fide nostra decertarunt, et adversus haereseis depugnarunt; Ecclesiaeque statu ac moribus receptis, aliisque quae vel scriptis vel sine scriptis a majoribus accepissent, in literas relatis, libros plurimos posteritati reliquerunt. Quibus Caius et Tertullianus merito sunt adnumerandi, qui plurima certe et pulcherrima ediderunt scripta, quae sigillatim recensere praesentis instituti non est. Scripsit autem de Pudicitia, etc., et plures alios.
 
 ### NOTA.

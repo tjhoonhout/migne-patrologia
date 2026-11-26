@@ -1,17 +1,17 @@
 ---
-id: pl.061.2887
-sigla: pl.61.epistle-to-arbogast
+id: pl.061.2887.la
+work: pl.061.2887
 title: "Epistle to Arbogast"
-work: "Epistle to Arbogast"
 creator: "Auspicius of Toul"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2887.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Epistle to Arbogast
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Auspicius of Toul  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 Epistola ad Arbogastem
 EPISTOLA. AUSPICII EPISCOPI ECCLESIAE TULLENSIS AD ARBOGASTEM COMITEM TREVIRORUM.

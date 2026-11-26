@@ -1,17 +1,17 @@
 ---
-id: pl.126.5468
-sigla: pl.126.inscriptions
+id: pl.126.5468.la
+work: pl.126.5468
 title: "Inscriptions"
-work: "Inscriptions"
 creator: "Harmotus of Saint Gall"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5468.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Inscriptions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Harmotus of Saint Gall  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 Inscriptiones
 INSCRIPTIONES IN TEMPLO SANCTI OTHMARI.(Apud Canisium lect. antiq.)

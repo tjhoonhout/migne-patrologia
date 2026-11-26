@@ -1,17 +1,17 @@
 ---
-id: pl.054.978
-sigla: pl.54.on-lost-letters
+id: pl.054.978.la
+work: pl.054.978
 title: "On Lost Letters"
-work: "On Lost Letters"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/978.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # On Lost Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: Uncertain author  
 **Series**: PL 54  
 **Columns**: 54  
-
 [54] {#pl.54.54}
 De epistolis deperditis
 DE EPISTOLIS DEPERDITIS Tum S. Leonis ad alios, tum aliorum ad S. Leonem, ac de aliis monumentis ad epistolas pertinentibus, dispositis ordine chronologico,
@@ -383,5 +382,5 @@ III. Hic etiam constituit, et addidit super sepulcrum apostolorum ex clero Roman
 Decreta apud Gratianum Leonis nomine inscripta, quae ex epistolis nostri pontificis excerpta fuere, Quesnellus suis locis indicavit in margine: nos ea annotavimus, quae ex ejusdem sermonibus sumpta fuerunt. Reliqua vero, quae nostri Auctoris non sunt, cum ex simplici inscriptione Leo papa colligi nequeat ea Leoni nostro potius quam alii ejusdem nominis 1462 pontifici fuisse attributa, inter decreta Leoni I certo ascripta recensenda non fuere. Sex ex hujusmodi decretis nullo apud Gratianum citato sermone, epistola nulla, alios quidem habent auctores. Nam canon 1, dist. 72, est canon 18 concilii Romani sub Eugenio II habiti, et Leone IV confirmati; can. 16, caus. 3, quaest. 9, Leoni III vel IV ascribendus videtur; can. 4, caus. 16, Leoni IV maxime congruit; can. 4, caus. 30, quaest. 5, est canon 8 concilii Troslejani an. 909; can. 1, caus. 31, quaest. 1, pertinet ad concilium Triburiense an. 895, can. 51; tandem canon 101 de Consecr. dist. 4, forte referendus ad concilium Suessionense anni 853. De his plura disseret Carolus Sebastianus Berardus in praeclaro opere inscripto: Gratiani Canones genuini ab apocryphis discreti, part. II, tom. I. Duo alia pariter decreta ex duabus epistolis sumpta apud eumdem Gratianum leguntur, quae Leonis nostri non sunt: primum dist 68, can. 4, ex epistola ad episcopos Germaniae e Galliae, quam in appendice recensebimus epist. 2; alterum caus. 33, quaest. 2, can. 13, ex epist. ad Gallerium episcopum Tripolitanum, quam Pithoeus in suo codice Leoni IV ascriptam invenit, Leoni quidem nostro non convenire vel ex stylo colligere licet. Haec autem indicasse sufficiat.
 
 
-[54] {#pl.54.54}
+[54] {#pl.54.54.2}
 Vid. admonit. in epist. 35, n. 4. Vide annot. 4 (Col. 1126, n. f) in epist. 155, et annot. 2 (Col. 1133, n. d) in epist. 158. In epist. 162, melius, vitandum. In epist. 162, melius, nec in aliquam disceptationem pie et plene.

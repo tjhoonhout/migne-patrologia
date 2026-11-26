@@ -1,17 +1,17 @@
 ---
-id: pl.126.4334
-sigla: pl.126.order-of-things
+id: pl.126.4334.la
+work: pl.126.4334
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126–1100"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4334.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: The Editors  
 **Series**: PL 126  
 **Columns**: 126–1100  
-
 [126] {#pl.126.126}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

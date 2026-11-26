@@ -1,17 +1,17 @@
 ---
-id: pl.061.3833
-sigla: pl.61.psalms-and-hymns
+id: pl.061.3833.la
+work: pl.061.3833
 title: "Psalms and Hymns"
-work: "Psalms and Hymns"
 creator: "Florus of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1090B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3833.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Psalms and Hymns
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Florus of Lyon  
 **Series**: PL 61  
 **Columns**: 61–1090B  
-
 [61] {#pl.61.61}
 Psalmi et hymni
 DREPANII FLORI PSALMI ET HYMNI.

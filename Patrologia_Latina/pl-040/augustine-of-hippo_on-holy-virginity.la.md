@@ -1,17 +1,17 @@
 ---
-id: pl.040.2798
-sigla: pl.40.on-holy-virginity
+id: pl.040.2798.la
+work: pl.040.2798
 title: "On Holy Virginity"
-work: "On Holy Virginity"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2798.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Holy Virginity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De sancta virginitate
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE SANCTA VIRGINITATE LIBER UNUS .
@@ -28,7 +27,7 @@ Dicit primum de praestantia sacrae ac Deo dicatae virginitatis, cui fecunditatem
 ### CAPUT PRIMUM.
 
 
-[0397] {#pl.40.0397}
+[397] {#pl.40.397}
 CAPUT PRIMUM.
 1. Virgines conjugatos sanctos patres non contemnant. Librum de Bono Conjugali nuper edidimus, in quo etiam Christi virgines admonuimus atque monemus, ne propter excellentiam muneris amplioris quod divinitus acceperunt, contemnant in sui comparatione patres et matres populi Dei; hominesque illos quos tanquam olivam commendat Apostolus, ne superbiat insertus oleaster (Rom. XI, 17, 18) , qui venturo Christo etiam filiorum propagatione serviebant, ideo meriti inferioris esse arbitrentur, quia jure divino continentia connubio, et nuptiis pia virginitas anteponitur. In illis quippe parabantur et parturiebantur futura, quae nunc impleri mirabiliter et efficaciter cernimus, quorum etiam vita conjugalis prophetica fuit: unde non consuetudine humanorum votorum atque gaudiorum, sed valde profundo consilio Dei, in quibusdam eorum fecunditas honorari, in quibusdam etiam fecundari sterilitas meruit. Hoc vero tempore quibus dictum est, Si se non continent, nubant (I Cor. VII, 9) ; non adhibenda est exhortatio, sed consolatio. Quibus autem dictum est, Qui potest capere capiat (Matth. XIX, 12) ; exhortandi sunt ne terreantur, et terrendi ne extollantur. Non solum ergo praedicanda est virginitas, ut ametur; verum etiam monenda, ne infletur.
 
@@ -43,7 +42,7 @@ CAPUT III.
 ### CAPUT IV.
 
 
-[0398] {#pl.40.0398}
+[398] {#pl.40.398}
 CAPUT IV.
 4. Virginitas Mariae voto dicata Deo antequam de concipiendo Christo audisset. Ipsa quoque virginitas ejus ideo gratior et acceptior, quia non eam conceptus Christus viro violaturo quam conservaret ipse praeripuit, sed priusquam conciperetur jam Deo dicatam de qua nasceretur elegit. Hoc indicant verba quae sibi fetum annuntianti angelo Maria reddidit. Quomodo, inquit, fiet istud, quoniam virum non cognosco (Luc. I, 34) ? Quod profecto non diceret, nisi Deo virginem se ante vovisset. Sed quia hoc Israelitarum mores adhuc recusabant, desponsata est viro justo, non violenter ablaturo, sed potius contra violentos custodituro quod illa jam voverat. Quanquam etiamsi hoc solum dixisset, Quomodo fiet istud? nec addidisset, quoniam virum non cognosco; non quaesisset utique, promissum sibi filium quomodo femina paritura esset, si concubitura nupsisset. Poterat et juberi virgo permanere, in qua Dei Filius formam servi congruenti miraculo acciperet: sed exemplo sanctis futura virginibus, ne putaretur sola virgo esse debuisse, quae prolem etiam sine concubitu concipere meruisset, virginitatem Deo dicavit, cum adhuc quid esset conceptura nesciret, ut in terreno mortalique corpore coelestis vitae imitatio voto fieret, non praecepto; amore eligendi, non necessitate serviendi. Ita Christus nascendo de virgine, quae antequam sciret quis de illa fuerat nasciturus, virgo statuerat permanere, virginitatem sanctam approbare maluit, quam imperare. Ac sic etiam in ipsa femina in qua formam servi accepit, virginitatem esse liberam voluit.
 
@@ -54,7 +53,7 @@ CAPUT V.
 ### CAPUT VI.
 
 
-[0399] {#pl.40.0399}
+[399] {#pl.40.399}
 CAPUT VI.
 6. Sola Maria corpore ac spiritu simul virgo et mater. Ac per hoc illa una femina, non solum spiritu, verum etiam corpore, et mater est et virgo. Et mater quidem spiritu, non capitis nostri, quod est ipse Salvator, ex quo magis illa spiritualiter nata est; quia omnes qui in eum crediderint, in quibus et ipsa est, recte filii sponsi appellantur (Matth. IX, 15) : sed plane mater membrorum ejus, quod nos sumus; quia cooperata est charitate, ut fideles in Ecclesia nascerentur, quae illius capitis membra sunt: corpore vero ipsius capitis mater. Oportebat enim caput nostrum propter insigne miraculum secundum carnem nasci de virgine, quo significaret membra sua de virgine Ecclesia secundum spiritum nascitura. Sola ergo Maria et spiritu et corpore mater et virgo; et mater Christi, et virgo Christi: Ecclesia vero in sanctis regnum Dei possessuris, spiritu quidem tota mater Christi est, tota virgo Christi; corpore autem non tota, sed in quibusdam virgo Christi, in quibusdam mater, sed non Christi. Et conjugatae quippe fideles feminae et virgines Deo dicatae, sanctis moribus et charitate de corde puro et conscientia bona et fide non ficta (I Tim. I, 5) , quia voluntatem Patris faciunt, Christi spiritualiter matres sunt. Quae autem conjugali vita corporaliter pariunt, non Christum, sed Adam pariunt, et ideo currunt 5 ut Sacramentis imbuti Christi membra fiant partus earum, quoniam quid pepererint norunt.
 
@@ -65,7 +64,7 @@ CAPUT VII.
 ### CAPUT VIII.
 
 
-[0400] {#pl.40.0400}
+[400] {#pl.40.400}
 CAPUT VIII.
 8. Virginitas inde honorata, quia Deo dicata. Nulla ergo carnis fecunditas sanctae virginitati etiam carnis comparari potest. Neque enim et ipsa quia virginitas est, sed quia Deo dicata est honoratur, quae licet in carne servetur, spiritus tamen religione ac devotione servatur. Ac per hoc spiritualis est etiam virginitas corporis, quam vovet 8 et servat continentia pietatis. Sicut enim nemo impudice utitur corpore, nisi spiritu prius concepta nequitia; ita nemo pudicitiam servat in corpore, nisi spiritu prius insita castitate. Porro autem si pudicitia conjugalis, quamvis custodiatur in carne, animo tamen, non carni tribuitur, quo praeside atque rectore, nulli praeter proprium conjugium caro ipsa miscetur; quanto magis quantoque honoratius in animi bonis illa continentia numeranda est, qua integritas carnis ipsi Creatori animae et carnis vovetur, consecratur, servatur?
 
@@ -76,7 +75,7 @@ CAPUT IX.
 ### CAPUT X.
 
 
-[0401] {#pl.40.0401}
+[401] {#pl.40.401}
 CAPUT X.
 Nec virginitati conferendum conjugium quia virgines parit. Quod si stultissime dicitur, habeant fideles nuptae bonum suum, de quo in alio volumine quantum visum est disseruimus; et honorent amplius sicut rectissime consueverunt, in sacris virginibus melius earum, de quo isto sermone disserimus.
 10. Nam ne illo quidem debent continentium meritis se conferre conjugia, quod ex eis virgines procreantur: hoc enim non conjugii bonum est, sed naturae; quae sic divinitus instituta est, ut ex quolibet humano utriusque sexus concubitu, sive ordinato et honesto, sive turpi et illicito, nulla femina nisi virgo nascatur, nulla tamen sacra virgo nascitur: ita fit ut virgo nascatur etiam de stupro, sacra autem virgo nec de conjugio.
@@ -95,7 +94,7 @@ CAPUT XIII.
 In eos qui putant continentiam non prodesse nisi ad praesentem vitam. Haec tamen omnia humani officii sunt munera: virginalis autem integritas, et per piam continentiam ab omni concubitu immunitas angelica portio est, et in carne corruptibili incorruptionis perpetuae meditatio. Cedat huic omnis fecunditas carnis, omnis pudicitia conjugalis: illa non est in potestate, illa non est in aeternitate: fecunditatem carnalem non habet liberum arbitrium, pudicitiam conjugalem non habet coelum. Profecto habebunt magnum aliquid praeter caeteros in illa communi immortalitate, qui habent aliquid jam non carnis in carne.
 
 
-[0402] {#pl.40.0402}
+[402] {#pl.40.402}
 13. Unde mirabiliter desipiunt, qui putant hujus continentiae bonum non esse necessarium propter regnum coelorum, sed propter praesens saeculum; quod scilicet conjugia terrenis curis pluribus atque arctioribus distenduntur, qua molestia virgines et continentes carent: quasi ob hoc tantum melius sit non conjugari, ut hujus temporis relaxentur angustiae, non quod in futurum saeculum aliquid prosit. Hanc vanam sententiam ne cordis proprii 9 vanitate protulisse videantur, adhibent ex Apostolo testimonium ubi ait: De virginibus autem praeceptum Domini non habeo, consilium autem do, tanquam misericordiam consecutus a Deo, ut fidelis essem. Existimo itaque hoc bonum esse propter praesentem necessitatem, quia bonum est homini sic esse (I Cor. VII, 25, 26) . Ecce, inquiunt, ubi manifestat Apostolus hoc propter praesentem necessitatem bonum esse, non propter futuram aeternitatem. Quasi praesentis necessitatis rationem haberet Apostolus, nisi providens 10 et consulens in futurum; cum omnis ejus dispensatio non nisi ad vitam aeternam vocet.
 
 ### CAPUT XIV.
@@ -105,7 +104,7 @@ CAPUT XIV.
 ### CAPUT XV.
 
 
-[0403] {#pl.40.0403}
+[403] {#pl.40.403}
 CAPUT XV.
 15. Consilium datur non nubendi, non praeceptum. Deinde adjungit idem apostolus et dicit: Alligatus es uxori, ne quaesieris solutionem; solutus es ab uxore, ne quaesieris uxorem. Horum duorum quod prius posuit, ad praeceptum pertinet, contra quod non licet facere. Non enim licet dimittere uxorem, nisi ex causa fornicationis, sicut in Evangelio ipse Dominus dicit (Matth. XIX, 9) . Illud autem quod addidit, Solutus es ab uxore, ne quaesieris uxorem, consilii sententia est, non praecepti: licet itaque facere, sed melius est non facere. Denique continuo subjecit: Et si acceperis uxorem, non peccasti; et si nupserit virgo, non peccat. Illud autem prius cum dixisset, Alligatus es uxori; ne quaesieris solutionem; numquid addidit, Et si solveris, non peccasti? Jam enim supra dixerat, His autem qui sunt in conjugio praecipio, non ego, sed Dominus, uxorem a viro non discedere; quod si discesserit, manere innuptam, aut viro suo reconciliari: fieri enim potest ut non sua culpa, sed mariti discedat. Deinde ait, Et vir uxorem ne dimittat (I Cor. VII, 27, 28, 10, 11) ; quod nihilominus ex praecepto Domini posuit, nec ibi addidit, Et si dimiserit, non peccat. Praeceptum est enim hoc, cui non obedire peccatum est; non consilium, quo si uti nolueris, minus boni adipisceris, non mali aliquid perpetrabis. Propterea cum dixisset, Solutus es ab uxore, ne quaesieris uxorem; quia non praecipiebat ne malum fieret, sed consulebat ut melius fieret; continuo subjunxit, Et si acceperis uxorem, non peccasti; et si nupserit virgo, non peccat.
 
@@ -116,7 +115,7 @@ CAPUT XVI.
 ### CAPUT XVII.
 
 
-[0404] {#pl.40.0404}
+[404] {#pl.40.404}
 CAPUT XVII.
 17. In eos qui ab Apostolo damnatas ibi nuptias putant. Scripturae aliquod mendacium tribuere quam perniciosum. Tantum per hoc quod breviter posui, cautum fieri lectorem oportuit adversus eos qui in hoc quod scriptum est, Tribulationem autem carnis habebunt hujusmodi, ego autem vobis parco, nuptiis calumniantur, quod eas ex obliquo sententia ista damnaverit; velut ipsam damnationem noluerit dicere, cum ait, Ego autem vobis parco: ut videlicet cum istis parcit, animae suae non pepercerit, si mentiendo dixit, Et si acceperis uxorem, non peccasti; et si nupserit virgo, non peccat. Quod qui de sancta Scriptura credunt vel credi volunt, tanquam viam sibi muniunt ad mentiendi licentiam, vel ad defensionem suae perversae opinionis, ubicumque aliud sentiunt quam sana doctrina postulat. Si quid enim manifestum de divinis Libris prolatum fuerit, quo eorum confutentur errores, hoc ad manum habent velut scutum, quo se adversus veritatem quasi tuentes nudent a diabolo vulnerandos, ut dicant hoc auctorem libri non verum dixisse, alias ut infirmis parceret, alias ut contemptores terreret; sicut occurrerit causa, qua eorum perversa sententia defendatur: atque ita dum ea quae opinantur, defendere quam corrigere malunt, Scripturae sanctae auctoritatem frangere conantur, qua una omnes cervices superbae duraeque franguntur.
 
@@ -127,7 +126,7 @@ CAPUT XVIII.
 ### CAPUT XIX.
 
 
-[0405] {#pl.40.0405}
+[405] {#pl.40.405}
 CAPUT XIX.
 19. Errores duo contrarii de virginitate et conjugio. Ne quis autem putaret duorum operum boni atque melioris aequalia fore praemia, propterea contra eos disserendum fuit, qui quod ait Apostolus, Existimo autem hoc bonum esse propter praesentem necessitatem, ita interpretati sunt, ut non propter regnum coelorum, sed propter saeculum praesens virginitatem utilem dicerent; tanquam in illa vita aeterna nihil caeteris amplius habituri essent, qui hoc melius elegissent. In qua disputatione cum ad illud veniremus quod idem apostolus ait, Tribulationem autem carnis habebunt hujusmodi, ego autem vobis parco; in alios litigatores incurrimus, qui non aequales perpetuae continentiae nuptias facerent, sed eas omnino damnarent. Nam cum error uterque sit, vel aequare sanctae virginitati nuptias, vel damnare: nimis invicem fugiendo 12 , duo isti errores adversa fronte confligunt, quia veritatis medium tenere noluerunt; quo et certa ratione, et sanctarum Scripturarum auctoritate, nec peccatum esse nuptias invenimus, nec eas bono vel virginalis continentiae, vel etiam vidualis aequamus.
 
@@ -139,21 +138,21 @@ Apostoli dictum, Ego autem vobis parco, perperam trahi ad nuptiarum damnationem.
 ### CAPUT XXI.
 
 
-[0406] {#pl.40.0406}
+[406] {#pl.40.406}
 CAPUT XXI.
 21. Virginitatis laudem et meritum esse majus, cum nuptiae non tanquam malae devitantur. Hic dicet aliquis: quid hoc pertinet ad sacram virginitatem, vel perpetuam continentiam, cujus praedicatio isto sermone suscepta est? Cui respondeo primo, quod superius commemoravi, ex hoc gloriam majoris illius boni esse majorem, quod ejus adipiscendae causa bonum conjugale transcenditur, non peccatum conjugii devitatur. Alioquin perpetuae continentiae 13 non praecipue laudari, sed tantum non vituperari sufficeret; si propterea teneretur, quoniam nubere crimen esset. Deinde quia non humana sententia, sed divinae Scripturae auctoritate ad tam excellens donum homines exhortandi sunt, non mediocriter neque praetereunter agendum est, ne cuiquam ipsa divina Scriptura in aliquo mentita videatur. Dehortantur enim potius quam exhortantur virgines sacras, qui eas sic permanere nuptiarum damnatione compellunt. Unde enim confidant verum esse quod scriptum est, Et qui non dat nuptum, melius facit; si falsum putant esse quod juxta superius nihilominus scriptum est, Et qui dat virginem suam, bene facit? Si autem loquenti Scripturae de nuptiarum bono indubitanter crediderint, eadem coelestis eloquii veracissima auctoritate firmatae ad melius suum ferventi ac fidenti alacritate transcurrent. Unde jam satis pro suscepto negotio diximus, et quantum potuimus demonstravimus, nec illud quod ait Apostolus, Existimo autem hoc bonum esse propter praesentem necessitatem, sic esse accipiendum, tanquam in hoc saeculo meliores sint sacrae virgines fidelibus conjugatis, in regno autem coelorum atque in futuro saeculo pares sint: nec illud ubi ait de nubentibus, Tribulationem autem carnis habebunt hujusmodi, ego autem vobis parco (I Cor. VII, 38, 26, 28) , ita intelligendum, tanquam nuptiarum peccatum et damnationem maluerit tacere quam dicere. Harum quippe duarum sententiarum singulas, duo errores sibimet contrarii non eas intelligendo tenuerunt. Illam enim de praesenti necessitate illi pro se interpretantur, qui nubentes non nubentibus aequare contendunt: hanc vero ubi dictum est, Ego autem vobis parco, illi qui nubentes damnare praesumunt. Nos autem secundum Scripturarum sanctarum fidem sanamque doctrinam, nec peccatum esse dicimus nuptias, et earum tamen bonum non solum infra virginalem, verum etiam infra vidualem continentiam constituimus; praesentemque necessitatem conjugatorum, non quidem ad vitam aeternam, verumtamen ad excellentem gloriam et honorem qui perpetuae continentiae reservatur, impedire eorum meritum dicimus; neque hoc tempore nisi eis qui se non continent nuptias expedire, tribulationemque carnis ex affectu carnali venientem, sine quo nuptiae incontinentium esse non possunt, nec tacere voluisse Apostolum vera praemonentem, nec plenius explicare hominum infirmitati parcentem.
 
 ### CAPUT XXII.
 
 
-[0407] {#pl.40.0407}
+[407] {#pl.40.407}
 CAPUT XXII.
 22. Virginitas non propter hanc vitam, sed propter futuram diligenda ostenditur ex Apostolo. Nunc jam Scripturarum divinarum evidentissimis testimoniis, quae pro nostrae memoriae modulo recordari valuerimus, clarius appareat non propter praesentem hujus saeculi vitam, sed propter futuram quae in regno coelorum promittitur, perpetuam continentiam diligendam 14 . Quis autem hoc non advertat in eo quod paulo post idem apostolus ait: Qui sine uxore est, cogitat ea quae sunt Domini, quomodo placeat Domino; qui autem matrimonio junctus est, cogitat ea quae sunt mundi, quomodo placeat uxori. Et divisa est mulier innupta et virgo: quae innupta est 15 , sollicita est quae sunt Domini, ut sit sancta et corpore et spiritu; quae autem nupta est, sollicita est quae sunt mundi, quomodo placeat viro (I Cor. VII, 32-34) ? Non utique ait, Cogitat ea quae securitatis sunt in hoc saeculo, ut sine gravioribus molestiis tempus transigat; neque ad hoc divisam dicit innuptam et virginem ab ea quae nupta est, id est distinctam atque discretam, ut innupta in hac vita secura sit propter temporales molestias evitandas, quibus nupta non caret: sed, Cogitat, inquit, quae sunt Domini, quomodo placeat Domino, et sollicita est quae sunt Domini 16 , ut sit sancta et corpore et spiritu. Nisi forte usque adeo quisque insipienter contentiosus est, ut conetur asserere, non propter regnum coelorum, sed propter praesens saeculum Domino placere nos velle, aut propter vitam istam, non propter aeternam esse sanctas et corpore et spiritu. Hoc credere, quid est aliud, nisi miserabiliorem esse omnibus hominibus? Sic enim Apostolus ait: Si in hac vita tantum in Christo sperantes sumus, miserabiliores sumus omnibus hominibus (I Cor. XV, 19) . An vero qui frangit panem suum esurienti, si tantum propter hanc vitam facit, stultus est; et ille erit prudens, qui castigat corpus suum usque ad continentiam, qua nec conjugio misceatur, si ei nihil proderit in regno coelorum?
 
 ### CAPUT XXIII.
 
 
-[0408] {#pl.40.0408}
+[408] {#pl.40.408}
 CAPUT XXIII.
 23. Idipsum probatur ex verbis Domini. Postremo ipsum Dominum audiamus evidentissimam hanc sententiam proferentem. Nam cum de conjugibus non separandis nisi causa fornicationis divine ac terribiliter loqueretur, dixerunt ei discipuli: Si talis est causa cum uxore, non expedit nubere. Quibus ille: Non omnes, inquit, capiunt verbum hoc. Sunt enim spadones qui ita nati sunt; sunt autem alii qui ab hominibus facti sunt; et sunt spadones qui se ipsos castraverunt propter regnum coelorum: qui potest capere, capiat (Matth. XIX, 10-12) . Quid veracius, quid lucidius dici potuit? Christus dicit, Veritas dicit, Virtus et Sapientia Dei dicit, eos qui pio proposito ab uxore ducenda se continuerint, castrare se ipsos propter regnum coelorum; et contra humana vanitas impia temeritate contendit, eos qui hoc faciunt, praesentem tantummodo necessitatem molestiarum conjugalium devitare, in regno autem coelorum amplius quidquam caeteris non habere?
 
@@ -164,14 +163,14 @@ CAPUT XXIV.
 ### CAPUT XXV.
 
 
-[0409] {#pl.40.0409}
+[409] {#pl.40.409}
 CAPUT XXV.
 25. Isaiam loqui de aeterno praemio spadonibus promisso. Nec sane Spiritus sanctus tacuit quod contra istos impudentissime ac dementissime pervicaces apertum atque inconcussum valeret, eorumque belluinum impetum ab ovili suo inexpugnabili munitione repelleret. Cum enim dixisset de spadonibus, Dabo eis in domo mea et in muro meo locum nominatum, meliorem multo quam filiorum atque filiarum; ne quis nimium carnalis existimaret aliquid in his verbis temporale sperandum, continuo subjecit, Nomen aeternum dabo eis, nec unquam deerit (Isai. LVI, 4, 5) : tanquam diceret, Quid tergiversaris impia caecitas? quid tergiversaris? Quid serenitati veritatis nebulas tuae perversitatis offundis? quid in tanta Scripturarum luce tenebras unde insidieris inquiris? Quid temporalem tantummodo utilitatem promittis continentibus sanctis? Nomen aeternum dabo eis. Quid ab omni concubitu immunes, et eo quoque ipso quo hinc sese abstinent, ea quae sunt Domini cogitantes, quomodo placeant Domino, ad terrenam commoditatem referre conaris? Nomen aeternum dabo eis. Quid regnum coelorum, propter quod se ipsos castraverunt sancti spadones, in hac tantum vita intelligendum esse contendis? Nomen aeternum dabo eis. Et si forte hic ipsum aeternum pro diuturno conaris accipere, addo, accumulo, inculco, Nec unquam deerit. Quid quaeris amplius? quid dicis amplius? Aeternum hoc nomen, quidquid illud est, spadonibus Dei, quod utique gloriam quamdam propriam excellentemque significat, non erit commune cum multis, quamvis in eodem regno et in eadem domo constitutis. Nam ideo fortassis et nomen dictum est, quod eos quibus datur, distinguit a caeteris.
 
 ### CAPUT XXVI.
 
 
-[0410] {#pl.40.0410}
+[410] {#pl.40.410}
 CAPUT XXVI.
 26. Objectio de denario omnibus reddendo, contra diversitatem praemiorum. Quid sibi ergo vult, inquiunt, ille denarius, qui opere vineae terminato aequaliter omnibus redditur; sive iis qui ex prima hora, sive iis qui una hora operati sunt (Matth. XX, 9) ? Quid utique, nisi aliquid significat, quod omnes communiter habebunt, sicuti est ipsa vita aeterna, ipsum regnum coelorum, ubi erunt omnes quos Deus praedestinavit, vocavit, justificavit, glorificavit? Oportet enim corruptibile hoc induere incorruptionem, et mortale hoc induere immortalitatem: hic est ille denarius, merces omnium. Stella tamen ab stella differt in gloria; sic et resurrectio mortuorum: haec sunt merita diversa sanctorum. Si enim coelum significaretur illo denario, nonne in coelo esse omnibus est commune sideribus? Et tamen alia est gloria solis, alia gloria lunae, alia stellarum (I Cor. XV, 53, 41, 42) . Si denarius ille pro sanitate corporis poneretur, nonne cum recte valemus, omnibus membris communis est sanitas, et ipsa si usque ad mortem permaneat, pariter et aequaliter omnibus inest? Et tamen posuit Deus membra, singulum quodque eorum in corpore prout voluit (Id. XII, 18) , ut nec totum sit oculus, nec totum auditus, nec totum odoratus; et quidquid est aliud, habet suam proprietatem, quamvis aequaliter habeat cum omnibus sanitatem. Ita quia ipsa vita aeterna pariter erit omnibus sanctis, aequalis denarius omnibus attributus est; quia vero in ipsa vita aeterna distincte fulgebunt lumina meritorum, multae mansiones sunt apud Patrem (Joan. XIV, 2) : ac per hoc in denario quidem non impari, non vivit alius alio prolixius; in multis autem mansionibus honoratur alius alio clarius.
 
@@ -182,7 +181,7 @@ CAPUT XXVII.
 ### CAPUT XXVIII.
 
 
-[0411] {#pl.40.0411}
+[411] {#pl.40.411}
 CAPUT XXVIII.
 28. Quousque sequi Agnum omnes possunt. Sequantur itaque Agnum caeteri fideles qui virginitatem corporis amiserunt, non quocumque ille ierit, sed quousque ipsi potuerint. Possunt autem ubique, praeter cum in decore virginitatis incedit. Beati pauperes spiritu; imitamini eum, qui propter vos pauper factus est, cum dives esset (II Cor. VIII, 9) . Beati mites; imitamini eum qui dixit, Discite a me quoniam mitis sum et humilis corde (Matth. XI, 29) . Beati lugentes; imitamini eum qui flevit super Jerusalem (Luc. XIX, 41) . Beati qui esuriunt et sitiunt justitiam; imitamini eum qui dixit, Meus cibus est ut faciam voluntatem ejus qui misit me (Joan. IV, 34) . Beati misericordes; imitamini eum qui vulnerato a latronibus et in via jacenti semivivo desperatoque subvenit (Luc. X, 30-35) . Beati mundicordes; imitamini eum qui peccatum non fecit, nec inventus est dolus in ore ejus (I Petr. II, 22) . Beati pacifici; imitamini eum qui pro suis persecutoribus dixit, Pater, ignosce illis, quia nesciunt quid faciunt (Luc. XXIII, 34) . Beati qui persecutionem patiuntur propter justitiam (Matth. V, 3-10) ; imitamini eum qui pro vobis passus est, relinquens vobis exemplum, ut sequamini vestigia ejus (I Petr. II, 21) . Haec qui imitantur, in his Agnum sequuntur. Sed certe etiam conjugati possunt ire per ista vestigia, etsi non perfecte in eadem forma ponentes pedem, verumtamen in eisdem semitis gradientes.
 
@@ -193,7 +192,7 @@ CAPUT XXIX.
 ### CAPUT XXX.
 
 
-[0412] {#pl.40.0412}
+[412] {#pl.40.412}
 CAPUT XXX.
 30. Hortatur ad virginitatem ut ad opus supererogationis, non praecepti. Vos etiam qui hoc nondum vovistis, qui potestis capere, capite (Matth. XIX, 12) ; perseveranter currite, ut comprehendatis (I Cor. IX, 24) . Tollite hostias quisque suas, et introite in atria Domini (Psal. XCV, 8) , non ex necessitate, potestatem habentes vestrae voluntatis. Neque enim sicut, Non moechaberis, Non occides (Exod. XX, 13, 14) , ita dici potest, Non nubes. Illa exiguntur, ista offeruntur. Si fiant ista, laudantur: nisi fiant illa, damnantur. In illis Dominus debitum imperat vobis: in his autem si quid amplius supererogaveritis, in redeundo reddet vobis (Luc. X, 35) . Cogitate, quidquid illud est, in muro ejus locum nominatum meliorem multo quam filiorum atque filiarum. Cogitate illic nomen aeternum (Isai. LVI, 5) . Quis explicat quale nomen erit? Quidquid tamen erit, aeternum erit. Hoc credendo et sperando et amando, potuistis conjugia non devitare prohibita, sed transvolare concessa.
 
@@ -204,19 +203,19 @@ CAPUT XXXI.
 ### CAPUT XXXII.
 
 
-[0413] {#pl.40.0413}
+[413] {#pl.40.413}
 CAPUT XXXII.
 32. De humilitate praecepta Domini et exempla. Proinde pauca testimonia, quae Dominus in mentem dare dignatur, ex doctrina Christi de humilitate commemoro, quae ad id quod intendi fortasse sufficiant. Sermo ejus, quem primum prolixiorem ad discipulos habuit, inde coepit, Beati pauperes spiritu, quoniam ipsorum est regnum coelorum (Matth. V, 3) : quos sine ulla controversia humiles intelligimus. Fidem Centurionis illius ideo praecipue laudavit, nec se invenisse in Israel dixit tantam fidem, quia ille tam humiliter credidit, ut diceret, Non sum dignus ut sub tectum meum intres (Id. VIII, 5-10) . Unde nec Matthaeus ob aliud eum dixit accessisse ad Jesum, cum apertissime Lucas insinuet quod non ad eum ipse venerit, sed amicos suos miserit (Luc. VII, 6, 7) , nisi quia fidelissima humilitate magis ipse accessit, quam illi quos misit. Unde et illud propheticum est, Excelsus est Dominus, et humilia respicit; excelsa autem a longe cognoscit (Psal. CXXXVII, 6) : utique tanquam non accedentia. Hinc et illi mulieri Chananaeae dicit, O mulier, magna est fides tua! fiat tibi sicut vis: quam superius canem appellaverat, nec ei panem filiorum projiciendum esse responderat. Quod illa humiliter accipiens dixerat, Ita, Domine; nam et canes edunt de micis quae cadunt de mensa dominorum suorum. Ac sic quod assiduo clamore non impetrabat, humili confessione promeruit (Matth. XV, 22-28) . Hinc et illi duo proponuntur orantes in templo, unus pharisaeus, et alter publicanus, propter eos qui sibi justi videntur, et spernunt caeteros, et enumerationi meritorum praefertur confessio peccatorum. Et utique Deo gratias agebat pharisaeus ex his in quibus sibi multum placebat: Gratias, inquit, tibi ago, quia non sum sicut caeteri homines, injusti, raptores, adulteri, sicut et publicanus iste. Jejuno bis in sabbato, decimas do omnium quaecumque possideo. Publicanus autem de longinquo stabat, nec oculos ad coelum audebat levare, sed percutiebat pectus suum, dicens: Deus, propitius esto mihi peccatori. Sequitur autem divina sententia: Amen dico vobis, descendit justificatus de templo publicanus magis quam ille pharisaeus. Deinde causa ostenditur, cur hoc justum sit: Quoniam is qui se exaltat humiliabitur, et qui se humiliat exaltabitur (Luc. XVIII, 10-14) . Fieri ergo potest ut quisque et mala vera devitet, et vera bona in se consideret, et de his Patri luminum gratias agat, a quo descendit omne datum optimum, et omne donum perfectum (Jacobi I, 17) ; et tamen elationis vitio reprobetur, si aliis peccatoribus maximeque peccata in oratione confitentibus, vel sola cogitatione quae coram Deo est, superbus insultet, quibus non exprobatio cum inflatione, sed miseratio sine desperatione debetur. Quid illud quod quaerentibus inter se discipulis quisnam eorum major esset, puerum parvulum constituit ante oculos eorum, dicens: Nisi fueritis sicut puer iste, non intrabitis in regnum coelorum (Matth. XVIII, 1-3) ? nonne humilitatem maxime commendavit, et in ea meritum magnitudinis posuit? Vel cum filiis Zebedaei latera ejus in sedium sublimitate concupiscentibus, ita respondit, ut passionis ejus calicem bibendum potius cogitarent (Id. XX, 21, 22) , in quo se humiliavit usque ad mortem, mortem autem crucis (Philipp. II, 8) , quam superbo appetitu praeferri caeteris postularent; quid ostendit, nisi eis se futurum altitudinis largitorem, qui eum doctorem humilitatis antea sequerentur? Jam vero quod exiturus ad passionem lavit pedes discipulis, monuitque apertissime ut hoc facerent condiscipulis atque conservis, quod eis fecisset Magister et Dominus (Joan. XIII, 1-17) ; quantum commendavit humilitatem? Cui commendandae etiam tempus illud elegit, quo eum proxime moriturum cum magno desiderio contuebantur; hoc utique praecipue memoria retenturi, quod Magister imitandus ultimum demonstrasset. At ille hoc fecit illo tempore, quod utique potuit et aliis ante diebus, quibus cum eis fuerat conversatus: quando si fieret, hoc ipsum quidem traderetur, sed utique non sic acciperetur.
 
 ### CAPUT XXXIII.
 
 
-[0414] {#pl.40.0414}
+[414] {#pl.40.414}
 CAPUT XXXIII.
 33. Humilitas Christianis, sed maxime virginibus custodienda. Cum ergo Christianis omnibus custodienda sit humilitas, quandoquidem a Christo Christiani appellantur, cujus Evangelium nemo diligenter intuetur, qui non eum doctorem humilitatis inveniat; tum maxime virtutis hujus sectatores et conservatores eos esse convenit, qui magno aliquo bono caeteris eminent, ut magnopere curent illud quod primitus posui: Quanto magnus es, tanto humilia te in omnibus, et coram Deo invenies gratiam (Eccli. III, 20) . Proinde quia perpetua continentia, maximeque virginitas, magnum bonum est in sanctis Dei, vigilantissime cavendum est ne superbia corrumpatur.
 
 
-[0415] {#pl.40.0415}
+[415] {#pl.40.415}
 34. Curiosas et verbosas malas innuptas Paulus apostolus notat, et hoc vitium venire dicit ex otio. Simul autem, inquit, et otiosae discunt circumire domos 24 ; non solum autem otiosae, verum etiam curiosae et verbosae, loquentes quae non oportet. De his superius dixerat, Juniores autem viduas evita. Cum enim in deliciis egerint, in Christo nubere volunt; habentes damnationem, quoniam primam fidem irritam fecerunt: id est, in eo quod primo voverant, non steterunt.
 
 ### CAPUT XXXIV.
@@ -226,7 +225,7 @@ Innuptas viventes contra propositum non spectat praesens adhortatio ad humilitat
 ### CAPUT XXXV.
 
 
-[0416] {#pl.40.0416}
+[416] {#pl.40.416}
 CAPUT XXXV.
 35. Humilitatem Christus a se disci jubet. Certe praecipuum magisterium et virginalis integritatis exemplum in ipso Christo contuendum est. Quid ergo amplius continentibus de humilitate praecipiam, quam quod ille qui omnibus dicit, Discite a me quoniam mitis sum et humilis corde? cum magnitudinem suam supra commemorasset; et idipsum volens ostendere 29 , quantus propter nos quantillus effectus est: Confiteor, inquit, tibi, Pater 30 , Domine coeli et terrae, quoniam abscondisti haec a sapientibus et prudentibus, et revelasti ea parvulis. Ita, Pater, quoniam sic placitum est coram te. Omnia mihi tradita sunt a Patre meo, et nemo cognoscit Filium, nisi Pater; et nemo cognoscit Patrem, nisi Filius, et cui voluerit Filius revelare. Venite ad me, omnes qui laboratis et onerati estis, et ego vos reficiam. Tollite jugum meum super vos, et discite a me quoniam mitis sum et humilis corde (Matth. XI, 25-29) . Ille, ille cui omnia tradidit Pater, et quem nemo agnoscit nisi Pater, et qui Patrem solus agnoscit, et cui voluerit revelare, non dicit, Discite a me mundum fabricare, aut mortuos suscitare; sed, quia mitis sum et humilis corde. O doctrinam salutarem! o Magistrum Dominumque mortalium, quibus mors poculo superbiae propinata atque transfusa est! Noluit docere quod ipse non esset, noluit jubere quod ipse non faceret. Video te, bone Jesu, oculis fidei, quos aperuisti mihi tanquam in concione generis humani clamantem ac dicentem, Venite ad me, et discite a me. Quid, obsecro te, per quem facta sunt omnia, Fili Dei, et idem qui factus es inter omnia, Fili hominis; quid ut discamus a te, venimus ad te? Quoniam mitis sum, inquit, et humilis corde. Huccine redacti sunt omnes thesauri sapientiae et scientiae absconditi in te (Coloss. II, 3) , ut hoc pro magno discamus a te, quoniam mitis es et humilis corde? Itane magnum est esse parvum, ut nisi a te qui tam magnus es fieret, disci omnino non posset? Ita plane. Non enim aliter invenitur requies animae, nisi inquieto tumore digesto, quo magna sibi erat, quando tibi sana non erat.
 
@@ -235,7 +234,7 @@ CAPUT XXXVI.
 36. Humilitatis doctrina facile audita a peccatoribus. Virginibus multo magis audienda. Audiant te, et veniant ad te, et mites atque humiles esse discant a te, qui misericordiam et veritatem tuam requirunt, tibi vivendo, tibi, non sibi. Audiat hoc laborans et oneratus, qui sarcina premitur, ut oculos ad coelum levare non audeat, percutiens pectus ille peccator et propinquans de longinquo (Luc. XVIII, 13) . Audiat Centurio, non dignus cujus tectum subires (Matth. VIII, 8) . Audiat Zachaeus major publicanorum, quadrupla restituens lucra damnabilium peccatorum (Luc. XIX, 2, 8) . Audiat mulier in civitate peccatrix, tanto lacrymosior pedibus tuis, quanto fuerat alienior a vestigiis tuis (Luc. VII, 37, 38) . Audiant meretrices et publicani, qui Scribas et Pharisaeos praecedunt in regnum coelorum (Matth. XXI, 31) . Audiat omne genus aegrorum, cum quibus tibi pro crimine sunt objecta convivia, videlicet quasi a sanis qui medicum non quaerebant, cum tu non venires vocare justos, sed peccatores in poenitentiam (Id. IX, 11-13) . Hi omnes cum convertuntur ad te, facile mitescunt et humiliantur coram te, memores iniquissimae vitae suae, et indulgentissimae misericordiae tuae; quia ubi abundavit peccatum, superabundavit gratia (Rom. V, 20) .
 
 
-[0417] {#pl.40.0417}
+[417] {#pl.40.417}
 37. Sed respice agmina virginum, puerorum puellarumque sanctarum: in Ecclesia tua eruditum est hoc genus; illic tibi a maternis uberibus pullulavit, in 31 nomen tuum ad loquendum linguam solvit, nomen tuum velut lac infantiae suae suxit infusum. Non potest quisquam ex hoc numero dicere, Qui prius fui blasphemus et persecutor et injuriosus, sed misericordiam consecutus sum, quia ignorans feci in incredulitate (I Tim. I, 13) : imo etiam quod non jussisti, sed tantummodo volentibus arripiendum proposuisti, dicens, Qui potest capere, capiat, arripuerunt, voverunt; et propter regnum coelorum se ipsos, non quia minatus es, sed quia hortatus es, castraverunt (Matth. XIX, 12) .
 
 ### CAPUT XXXVII.
@@ -246,14 +245,14 @@ Humilitatis exemplum in ipso Domino propositum virginibus. His inclama, hi te au
 ### CAPUT XXXVIII.
 
 
-[0418] {#pl.40.0418}
+[418] {#pl.40.418}
 CAPUT XXXVIII.
 39. Timor ipsis virginibus necessarius, non timor saecularis aut servilis, sed timor Dei castus. Metuo, inquam, tibi vehementer, ne cum te Agnum quocumque ierit secuturam esse gloriaris, eum prae tumore superbiae sequi per angusta non possis. Bonum est tibi, o anima virginalis, ut sic quomodo virgo es, sic omnino servans in corde quod renata es, servans in carne quod nata es, concipias tamen a timore Domini et parturias spiritum salutis (Isai. XXVI, 18) . Timor quidem non est in charitate, sed perfecta, sicut scriptum est, charitas foras mittit timorem (I Joan. IV, 18) : sed timorem hominum, non Dei; timorem temporalium malorum, non divini in fine judicii. Noli altum sapere, sed time (Rom. XI, 20) . Ama Dei bonitatem, time severitatem: utrumque te superbam esse non sinit. Amando enim times, ne amatum et amantem graviter offendas. Nam quae gravior offensio, quam ut superbia 33 illi displiceas, qui propter te superbis displicuit? Et ubi magis esse debet timor ille castus permanens in saeculum saeculi (Psal. XVIII, 10) , quam in te, quae non cogitas quae sunt mundi, quomodo placeas conjugi; sed quae sunt Domini, quomodo placeas Domino (I Cor. VII, 32) ? Ille alius timor non est in charitate: iste autem castus non recedit a charitate. Si non amas, time ne pereas: si amas, time ne displiceas. Illum timorem charitas foras mittit: cum isto intro currit. Dicit apostolus etiam Paulus: Non enim accepimus spiritum servitutis iterum in timorem 34 ; sed accepimus Spiritum adoptionis filiorum, in quo clamamus, Abba, Pater (Rom. VIII, 15) . Illum eum timorem credo dicere, qui datus erat in Vetere Testamento, ne amitterentur temporalia bona, quae Deus promiserat nondum sub gratia filiis, sed sub Lege adhuc servis. Est etiam timor ignis aeterni, propter quem devitandum Deo servire, nondum est utique perfectae charitatis. Aliud est enim desiderium praemii, aliud formido supplicii. Aliae voces sunt, Quo abibo ab spiritu tuo, et a facie tua quo fugiam (Psal. CXXXVIII, 7) ? et aliae voces sunt, Unam petii a Domino, hanc requiram; ut inhabitem in domo Domini per omnes dies vitae meae, ut contempler delectationem Domini, et protegar templum ejus 35 : et, Ne avertas faciem tuam a me (Psal. XXVI, 4, 9) ; et, Desiderat et deficit anima mea in atria Domini (Psal. LXXXIII, 3) . Illas voces habuerit 36 , qui oculos non audebat levare in coelum; et quae rigabat lacrymis pedes ad impetrandam veniam gravium peccatorum: has autem tu habeto, quae sollicita es ea quae sunt Domini, ut sis sancta et corpore et spiritu. Illis vocibus comitatur timor qui tormentum habet, quem perfecta charitas foras mittit: his autem vocibus comitatur timor Domini castus permanens in saeculum saeculi. Et utrique generi dicendum est, Noli altum sapere, sed time; ut homo nec de peccatorum suorum defensione, nec de justitiae praesumptione se extollat. Nam et ipse Paulus, qui dicit, Non enim accepistis spiritum servitutis iterum in timorem: tamen timore comite charitatis ait, Cum timore et tremore multo fui ad vos (I Cor. II, 3) ; et ea sententia quam commemoravi, ne adversus fractos oleae ramos insertus superbiret oleaster, ipse usus est, dicens, Noli altum sapere, sed time: ipse omnia membra Christi generaliter admonens, ait, Cum timore et tremore vestram ipsorum salutem operamini; Deus est enim qui operatur in vobis et velle et operari, pro bona voluntate (Philipp. II, 12, 13) ; ne ad Vetus Testamentum videatur pertinere quod scriptum est, Servite Domino in timore, et exsultate ei cum tremore (Psal. II, 11) .
 
 ### CAPUT XXXIX.
 
 
-[0419] {#pl.40.0419}
+[419] {#pl.40.419}
 CAPUT XXXIX.
 40. Spiritus sancti locus cor humiliatum. Justis ex cadendi periculo ratio sese humiliandi. Et quae magis membra corporis sancti, quod est Ecclesia, curare debent, ut super ea requiescat Spiritus sanctus, quam virginalem profitentia sanctitatem? Quomodo autem requiescit ubi non invenit locum suum? quid aliud quam cor humiliatum quod impleat, non unde resiliat; quod erigat, non quod deprimat? cum apertissime dictum sit, Super quem requiescet Spiritus meus? Super humilem et quietum et trementem verba mea (Isai. LXVI, 2) . Jam juste vivis, jam pie vivis, pudice, sancte, virginali castitate vivis: adhuc tamen hic vivis, et non humiliaris audiendo, Numquid non tentatio est vita humana super terram (Job VII, 1) ? Non te a praefidenti elatione reverberat, Vae mundo ab scandalis (Matth. XVIII, 7) ? Non contremiscis, ne deputeris in multis quorum refrigescit charitas, quoniam abundat iniquitas (Id. XXIV, 12) ? Non percutis pectus cum audis, Quapropter, qui se putat stare, videat 37 ne cadat (I Cor. X, 12) ? Inter haec divina monita et humana pericula, itane adhuc virginibus sanctis humilitatem persuadere laboramus?
 
@@ -261,7 +260,7 @@ CAPUT XXXIX.
 CAPUT XL.
 
 
-[0420] {#pl.40.0420}
+[420] {#pl.40.420}
 41. Justis miscentur casuri, ut ex horum casu timor augeatur. Justus non putet modicum sibi dimissum, ut modicum diligat. Dimissum deputet quidquid mali a se non est commissum. An vero propter aliud credendum est, permittere Deum ut misceantur numero professionis vestrae multi et multae casuri et casurae, nisi ut his cadentibus timor vester augeatur, quo superbia comprimatur; quam sic odit Deus, ut contra hanc unam se tantum humiliaret Altissimus? Nisi forte revera ideo minus timebis, magisque inflaberis, ut modicum diligas eum qui te tantum dilexit, ut traderet semetipsum pro te (Galat. II, 20) , quia modicum tibi dimisit, viventi videlicet a pueritia religiose, pudice, pia castitate 38 , illibata virginitate. Quasi vero non tu multo ardentius diligere debeas eum, qui flagitiosis ad se conversis quaecumque dimisit, in ea te cadere non permisit? Aut vero ille pharisaeus, qui propterea modicum diligebat, quia modicum sibi dimitti existimabat (Luc. VII, 36-47) , ob aliud hoc errore caecabatur, nisi quia ignorans Dei justitiam, et suam quaerens constituere, justitiae Dei subjectus non erat (Rom. X, 3) ? Vos autem genus electum, et in electis electius, virginei chori sequentes Agnum, etiam vos gratia salvi facti estis per fidem: et hoc non ex vobis, sed Dei donum est; non ex operibus, ne forte quis extollatur. Ipsius enim sumus figmentum, creati in Christo Jesu in operibus bonis, quae praeparavit Deus ut in illis ambulemus (Ephes. II, 8-10) . Ergone hunc quanto ejus donis ornatiores estis, tanto minus amabitis? Averterit tam horrendam ipse dementiam! Proinde quoniam verum Veritas dixit, quod ille cui modicum dimittitur, modicum diligit; vos ut ardentissime diligatis, cui diligendo a conjugiorum nexibus liberi vacatis, deputate vobis tanquam omnino dimissum, quidquid mali a vobis non est illo regente commissum. Oculi enim vestri semper ad Dominum, quoniam ipse evellet de laqueo pedes vestros (Psal. XXIV, 15) : et, Nisi Dominus custodierit civitatem, in vanum vigilavit qui custodit eam (Psal. CXXVI, 1) . Et de ipsa continentia loquens Apostolus ait: Volo autem omnes homines esse sicut me ipsum: sed unusquisque proprium donum habet a Deo; alius sic, alius autem sic (I Cor. VII, 7) . Quis ergo donat ista? quis distribuit propria unicuique sicut vult (Id. XII, 11) ? Nempe Deus, apud quem non est iniquitas (Rom. IX, 14) . Ac per hoc qua aequitate ille faciat alios sic, alios autem sic, homini nosse aut impossibile, aut omnino difficile est: quin tamen aequitate faciat, dubitare fas non est. Quid itaque habes quod non accepisti (I Cor. IV, 7) ? aut qua perversitate minus diligis, a quo amplius accepisti?
 
 ### CAPUT XLI.
@@ -269,7 +268,7 @@ CAPUT XLI.
 42. Prima humilitatis cogitatio, virginitatem haberi ex Dei dono. Praecepta non fieri nisi eo dante qui praecipit. Obedientia et poenitentia pariter dona Dei. Quapropter haec prima sit induendae humilitatis cogitatio, ne a se sibi putet esse Dei virgo quod talis est, ac non potius hoc donum optimum desuper descendere a Patre luminum, apud quem non est transmutatio, nec momenti obumbratio (Jacobi I, 17) . Ita enim non putabit modicum sibi esse dimissum, ut modicum diligat, et ignorans Dei justitiam, ac suam volens constituere, justitiae Dei non subjiciatur. In quo vitio erat Simon ille, quem superavit mulier cui dimissa sunt peccata multa, quoniam dilexit multum. Sed cautius et verius cogitabit, omnia peccata sic habenda tanquam dimittantur, a quibus Deus custodit ne committantur. Testes sunt voces piarum deprecationum in Scripturis sanctis, quibus ostenditur, ea ipsa quae praecipiuntur a Deo, non fieri nisi dante atque adjuvante qui praecipit. Mendaciter enim petuntur, si ea non adjuvante ejus gratia facere possemus. Quid tam generaliter maximeque praecipitur, quam obedientia qua custodiuntur mandata Dei? Et tamen hanc invenimus optari: Tu, inquit, praecepisti mandata tua custodiri nimis. Deinde sequitur: Utinam dirigantur viae meae, ad custodiendas justificationes tuas: tunc non confundar, dum inspicio in omnia mandata tua (Psal. CXVIII, 4-6) . Quod Deum praecepisse supra posuit, hoc ut a se impleretur 39 optavit. Hoc fit utique ne peccetur: quod si peccatum fuerit, praecipitur ut poeniteat; ne defensione et excusatione peccati pereat superbiendo qui fecit, dum non vult poenitendo perire quod fecit. Etiam hoc a Deo petitur, ut intelligatur non fieri, nisi eo praestante a quo petitur. Pone, inquit, Domine, custodiam ori meo, et ostium continentiae circum labia mea: ne declines cor meum in verba maligna, ad excusandum excusationes in peccatis, cum hominibus operantibus iniquitatem (Psal. CXL, 3, 4) . Si ergo et obedientia qua ejus mandata servamus, et poenitentia qua peccata nostra non excusamus, sed accusamus, optatur et petitur; manifestum est quia cum fit, illo dante habetur, illo adjuvante completur. Apertius etiam dicitur propter obedientiam, A Domino gressus hominis diriguntur, et viam ejus volet (Psal. XXXVI, 23) : et de poenitentia dicit Apostolus, Ne forte det illis Deus poenitentiam (II Tim. II, 25) .
 
 
-[0421] {#pl.40.0421}
+[421] {#pl.40.421}
 43. De ipsa etiam continentia nonne apertissime dictum est: Et cum scirem quia nemo potest esse continens nisi Deus det, et hoc ipsum erat sapientiae, scire cujus esset hoc donum (Sap. VIII, 21) ?
 
 ### CAPUT XLII.
@@ -279,7 +278,7 @@ Continentia item et sapientia nonnisi a Deo praestantur. Sed forte continentia d
 ### CAPUT XLIII.
 
 
-[0422] {#pl.40.0422}
+[422] {#pl.40.422}
 CAPUT XLIII.
 44. De ipso Dei dono ne se extollant virgines. Deinde jam sciens homo, gratia Dei se esse quod est, non incidat in alium superbiae laqueum, ut de ipsa Dei gratia se extollendo spernat caeteros. Quo vitio alius 40 ille pharisaeus, et de bonis quae habebat Deo gratias agebat, et tamen se super publicanum peccata confitentem extollebat (Luc. XVIII, 10-14) . Quid igitur faciat virgo, quid cogitet, ne se extollat super eos vel eas quae hoc tam magno dono carent? Neque enim simulare debet humilitatem, sed exhibere: nam simulatio humilitatis major superbia est. Idcirco Scriptura volens ostendere veracem humilitatem esse oportere, cum dixisset, Quanto magnus es, tanto humilia te in omnibus; mox quoque subdidit, et coram Deo invenies gratiam (Eccli. III, 20) : utique ubi se fallaciter humiliare non posset.
 
@@ -291,7 +290,7 @@ CAPUT XLIV.
 CAPUT XLV.
 
 
-[0423] {#pl.40.0423}
+[423] {#pl.40.423}
 Fructus centenus, sexagenus et tricenus varie intellectus. Certe nisi adsit tentatio, nulla doni hujus fit demonstratio.
 46. Hoc autem tam magnum est, ut eum fructum centenum quidam intelligant 43 . Perhibet enim praeclarissimum testimonium ecclesiastica auctoritas, in qua fidelibus notum est, quo loco martyres, et quo defunctae sanctimoniales ad altaris sacramenta recitentur 44 . Sed quid significet fecunditatis illa diversitas, viderint qui haec melius quam nos intelligunt; sive virginalis vita in centeno fructu sit, in sexageno vidualis, in triceno autem conjugalis: sive centena fertilitas martyrio potius imputetur, sexagena continentiae, tricena connubio; sive virginitas accedente martyrio centenum fructum impleat, sola vero in sexageno sit, conjugati autem tricenum ferentes ad sexagenum perveniant si martyres fuerint: sive quod probabilius mihi videtur, quoniam divinae gratiae multa sunt munera, et est aliud alio majus ac melius, unde dicit Apostolus, Aemulamini 45 autem dona meliora (I Cor. XII, 31) ; intelligendum est plura esse, quam ut in tres differentias distribui possint. Primum, ne continentiam vidualem aut in nullo fructu constituamus, aut ad conjugalis pudicitiae meritum deponamus, aut virginali gloriae coaequemus; aut coronam martyrii vel in habitu animi, etiamsi desit tentationis examen, vel in ipsa passionis experientia constitutam, cuilibet illarum trium castitati sine ullo incremento fertilitatis accedere existimemus. Deinde, ubi ponimus quod multi ac multae ita custodiunt continentiam virginalem, ut tamen non faciant quae Dominus ait, Si vis esse perfectus, vade, vende omnia quae habes, et da pauperibus, et habebis thesaurum in coelo; et veni, sequere me (Matth. XIX, 21) ; nec audeant eorum cohabitationi sociari, in quibus nemo dicit aliquid proprium, sed sunt eis omnia communia (Act. II, 44, et IV, 32) : nihilne putamus fructificationis accedere virginibus Dei, cum hoc faciunt? aut sine ullo fructu esse virgines Dei, etiamsi hoc non faciunt?
 
@@ -300,7 +299,7 @@ CAPUT XLVI.
 Vita communis sanctimonialium excellentior. Multa ergo sunt dona, et aliis alia clariora ac superiora, singulis singula. Et aliquando alter fructuosus est donis paucioribus, sed potioribus; alter inferioribus, sed pluribus. Et quemadmodum inter se vel coaequentur vel distinguantur in accipiendis aeternis honoribus, quis hominum audeat judicare? dum tamen constet et multa esse ista diversa, et non ad praesens tempus, sed in aeternum prodesse meliora. Sed Dominum tres arbitror voluisse fructificationis commemorare differentias (Matth. XIII, 8) , caeteras intelligentibus reliquisse. Nam et alius evangelista solum commemoravit centuplum (Luc. VIII, 8) : numquid ideo putandus est alia duo vel improbasse vel ignorasse, ac non potius intelligenda reliquisse?
 
 
-[0424] {#pl.40.0424}
+[424] {#pl.40.424}
 47. Sed ut dicere coeperam, sive centenus fructus sit Deo devota virginitas, sive alio aliquo modo, vel quem commemoravimus, vel quem non commemoravimus, sit illa fertilitatis intelligenda distantia; nemo tamen, quantum puto, ausus fuerit virginitatem praeferre martyrio, ac nemo dubitaverit hoc donum occultum esse, si examinatrix desit tentatio.
 
 ### CAPUT XLVII.
@@ -314,7 +313,7 @@ CAPUT XLVIII.
 ### CAPUT XLIX.
 
 
-[0425] {#pl.40.0425}
+[425] {#pl.40.425}
 CAPUT XLIX.
 49. Virgines irreprehensibiles purgatione peccatorum et humili confessione. Mortifera securitas peccandi spe veniae confitentibus promissae. Proinde etiam virgines Dei irreprehensibiles quidem sequuntur Agnum quocumque ierit, et peccatorum purgatione perfecta, et virginitate servata, quae non rediret amissa: sed quia eadem ipsa Apocalypsis, ubi tales tali revelati sunt, etiam hinc eos laudat, quod in ore eorum non sit inventum mendacium (Apoc. XIV, 4, 5) ; meminerint etiam in hoc esse veraces, ne se audeant dicere non habere peccatum. Idem quippe Joannes qui illud vidit, hoc dixit: Si dixerimus quia peccatum non habemus, nos ipsos decipimus, et veritas in nobis non est. Quod si confessi fuerimus delicta nostra, fidelis est et justus, ut dimittat nobis peccata nostra, et purget nos ab omni iniquitate. Quod si dixerimus quoniam non peccavimus, mendacem faciemus eum, et verbum ejus non erit in nobis. Hoc certe non illis aut illis, sed Christianis omnibus dicitur, ubi et virgines se debent agnoscere. Sic enim erunt sine mendacio, quales in Apocalypsi apparuerunt. Ac per hoc quamdiu nondum est in coelesti sublimitate perfectio, invituperabiles facit in humilitate confessio.
 50. Sed rursus, ne per occasionem hujus sententiae quisquam cum mortifera securitate peccaret, seque trahendum permitteret, tanquam mox delendis facili confessione peccatis, continuo subjecit, Filioli mei, haec scripsi vobis, ut non peccetis: et si quis peccaverit, advocatum habemus ad Patrem Jesum Christum justum; et ipse propitiator est peccatorum nostrorum (I Joan. I, 8-11, 2) . Nemo itaque a peccato tanquam rediturus abscedat, nec se hujusmodi quasi societatis pacto cum iniquitate constringat, ut eam confiteri quam cavere delectet.
@@ -324,7 +323,7 @@ CAPUT L.
 Peccata parva quae subrepunt vigilantibus, superbia crescunt, humilitate perimuntur. Si quis forte hic sine peccato, quanto magnus est, tanto magis humiliat se. Sed quoniam etiam satagentibus vigilantibusque ne peccent, subrepunt quodam modo ex humana fragilitate peccata, quamvis parva, quamvis pauca, non tamen nulla; eadem ipsa fiunt magna et gravia, si eis superbia incrementum et pondus adjecerit: a sacerdote autem quem habemus in coelis, si pia humilitate perimantur, tota facilitate purgantur.
 
 
-[0426] {#pl.40.0426}
+[426] {#pl.40.426}
 51. Sed non contendo cum eis qui asserunt hominem posse in hac vita sine ullo peccato vivere: non contendo, non contradico. Fortassis enim ex nostra miseria magnos metimur, et comparantes nosmetipsos nobismetipsis (II Cor. X, 12) , non intelligimus. Unum scio, quod isti magni, quales non sumus, quales nondum experti sumus, quanto magni sunt, tanto humiliant se in omnibus, ut coram Deo inveniant gratiam. Quamlibet enim magni sint, non est servus major domino suo, vel discipulus magistro suo (Joan. XIII, 16) . Et utique ille est Dominus qui dicit, Omnia mihi tradita sunt a Patre meo: et ille est Magister qui dicit, Venite ad me, omnes qui laboratis, et discite a me. Et tamen quid discimus? Quoniam mitis sum, inquit, et humilis corde (Matth. XI, 27-29) .
 
 ### CAPUT LI.
@@ -338,7 +337,7 @@ CAPUT LII.
 ### CAPUT LIII.
 
 
-[0427] {#pl.40.0427}
+[427] {#pl.40.427}
 CAPUT LIII.
 54. Virgines quanto sanctiores, tanto sint humiliores. Ecce jam tales estis, ut professae atque servatae virginitati caeteris etiam moribus congruatis. Ecce jam non solum homicidiis, sacrificiis diabolicis et abominationibus, furtis, rapinis, fraudibus, perjuriis, ebriositatibus, omnique luxuria et avaritia, simulationibus, aemulationibus, impietatibus, crudelitatibus abstinetis: verum etiam illa quae leviora vel sunt vel putantur, non inveniuntur nec oriuntur in vobis; non improbus vultus, non vagi oculi, non infrenis lingua, non petulans risus, non scurrilis jocus, non indecens habitus, non tumidus aut fluxus incessus: jam non redditis malum pro malo, nec maledictum pro maledicto (I Petr. III, 9) ; jam postremo illam mensuram dilectionis impletis, ut ponatis animas pro fratribus vestris (I Joan. III, 16) . Ecce jam tales estis, quia et tales esse debetis. Haec addita virginitati, angelicam vitam hominibus, et coeli mores exhibent terris. Sed quanto magni estis, quicumque ita magni estis, tanto humiliate vos in omnibus, ut coram Deo inveniatis gratiam, ne superbis resistat, ne se exaltantes humiliet, ne inflatos per angusta 49 non trajiciat: quanquam superflua sit sollicitudo, ne ubi fervet charitas, desit humilitas.
 
@@ -349,7 +348,7 @@ CAPUT LIV.
 ### CAPUT LV.
 
 
-[0428] {#pl.40.0428}
+[428] {#pl.40.428}
 CAPUT LV.
 Quanta felicitate ac securitate amatur sponsus. Haec quanti valeant cogitate, haec in statera charitatis appendite; et quidquid amoris in nuptias vestras 50 impendendum habebatis, illi rependite.
 56. Bene quod interiorem vestram pulchritudinem quaerit, ubi vobis dedit potestatem filias Dei fieri (Joan. I, 12) : non quaerit a vobis pulchram carnem, sed pulchros mores, quibus frenetis et carnem. Non est cui de vobis quisquam mentiatur, et faciat saevire zelantem. Videte cum quanta securitate ametis, cui displicere falsis suspicionibus non timetis. Vir et uxor amant se, quoniam vident se; et quod non vident, timent in se: nec certi gaudent ex eo quod in manifesto est, dum in occulto suspicantur plerumque quod non est. Vos in isto quem oculis non videtis, et fide conspicitis, nec habetis verum quod reprehendatis, nec eum metuitis ne de falso forsitan offendatis. Si ergo magnum amorem conjugibus deberetis, eum propter quem conjuges habere noluistis, quantum amare debetis? Toto vobis figatur in corde, qui pro vobis est fixus in cruce: totum teneat in animo vestro, quidquid noluistis occupari connubio. Parum vobis amare non licet, propter quem non amastis et quod liceret. Sic amantibus mitem et humilem corde nullam vobis superbiam pertimesco.
@@ -359,5 +358,5 @@ CAPUT LVI.
 57. Conclusio operis. Pro modulo itaque nostro et de sanctitate qua Sanctimoniales proprie dicimini, et de humilitate qua conservatur quidquid magnum dicimini, satis locuti sumus. Dignius autem illi tres pueri, quibus refrigerium in igne praebebat, quem corde ferventissimo diligebant, vos de hoc opusculo nostro, verborum quidem numero longe brevius, sed pondere auctoritatis multo grandius, in hymno quo ab eis Deus honoratur, admoneant. Nam sanctitati humilitatem in Dei laudatoribus conjungentes, apertissime docuerunt ut tanto quisque caveat ne superbia decipiatur, quanto sanctius aliquid profitetur. Proinde vos quoque laudate eum qui vobis praestat ut in ardore medio saeculi hujus, quamvis conjugio non copulemini, non tamen uramini; et orantes etiam pro nobis, Benedicite, sancti et humiles corde, Dominum; hymnum dicite, et superexaltate eum in saecula (Dan. III, 87) .
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 In subsequentem librum de Sancta Virginitate, vide lib. 2, cap. 23, Retractationum, tom. 1, col. 640, a verbis, Posteaquam scripsi, usque ad verba, Nuper edidimus. M. Hujus libri meminit praeterea sanctus Augustinus in proxime secuturo libro de Bono Viduitatis, capp. 15 et 23; necnon in libro 1 de peccatorum Meritis et Remissione, cap. 29. Scriptus circiter annum 401. Librum de Sancta Virginitate emendavimus ad Colbertinos veteres codices duos, ad Corbeiensem vetustissimum, ad Bigotianum, Pratellensem, Michaelinum, Cisterciensem, ad Ms. Remensis Ecclesiae, ad alium Ecclesiae Laudunensis, ad Vaticanos quatuor; ad lectiones variantes Lovaniensium ex tribus Belgicis Mss., et demum ad editiones Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess. t. 1, memoratas. M. Nonnulli Mss., curant. Editi, desit. At Mss., defit: quo verbo saepe utitur Augustinus. Melius forte, Matres Christi sunt; expuncta particula, que. Sola editio Lov., fovet. Sic aliquot Mss. Editi vero, propria. Editi, non providens. At Mss., nisi providens. Sola editio Lov., confidant, quae non damnari si nuberent timuerunt, sed honoratius coronari, quia non nubere concupierunt. Editio Lovaniensium omittit, nimis: et loco, fugiendo, habet cum Er., fugiendi. Emendatur ex Mss. Editi, continentiae bonum. Abest, bonum, a Mss. Sic editi. At Mss., diligendam. Er., Et divisa est mulier nupta, et virgo quae innupta est: sollicita est quae sunt Domini. Multo mendosius editio Lov. post, placeat uxori, prosequitur sic: et divisus est. Mulier etiam innupta sollicita est quae sunt Domini. Redintegratur locus ope vetustissimorum codicum, hic et supra, in libro de Bono Conjugali, cap. 10. In Mss. omittitur, quomodo placeat Domino, et sollicita est quae sunt Domini. In Mss., quam conjugati. Sola editio Lov., et nuptae. Duo Vaticani Mss. addunt, hoc est in cordibus dicatus laudibus. Vaticanus alius, hoc est in cordibus vestris. Sola editio Lov., et biberat et eructabat. Editio Lov. pro, gramina, habet, grandia: refragantibus Mss. et Er. Editi, bonum unum. Abest, bonum, a Mss. Sic Mss. At Er., superbia et invidentia diabolus praeest. Lov., superbiae et invidentiae diabolus praeest. Mss., curiosae esse discunt, circumire domos. Sic plures Mss. At editi, in ipsa concupiscentia. Aliquot Mss. omittunt, quam emendationi. Mss., quolibet damnabili morbi genere. Editi ita teneris utuntur. Abest, utuntur, a Mss. Nonnulli Mss., commemorasset, idipsum volens ostendere: omissa particula, et. In Mss. deest vox, Pater; et paulo post omittitur, et prudentibus. Sola editio Lov. omittit particulam, in. Er. et nonnulli Mss. justificant impium. Forte, superba. Editi, in timore. Veteres autem libri, in timorem: juxta graecum, eis phobon; cui concordat Vulgata in antiquis Bibliis Corbeiensibus. Editi, protegar a templo ejus. At Mss. hic et in Enarratione Psalmi 26, templum ejus: et loco, protegar; plerique habent, protegi. Editi, non habuerat. Castigantur a Mss. In Mss., caveat. Sola editio Lov., pie, caste. Sic Mss. At editi, ut in se impleretur. Nonnulli Mss., altus Editi, quae nonnisi interrogatione tentationis etiam semetipsum unicuique declarant. Castigantur ex Mss. Thecla virgo percelebris, quae sub Nerone ignes pro Christo ac bestias vicit. Crispina vero mulier Thagarensis Hanc sententiam refert Hieronymus, sed aliam ipse in lib. 1 contra Jovinianum, et in Matth. cap. 13 eligit, quae videlicet centesimum fructum virginibus, sexagesimum viduis, et trigesimum castis conjugatis deputat. Huc pertinet illud in sermone 159, n. 1: « Martyres eo loco recitantur ad altare Dei, ubi non pro ipsis oretur: pro caeteris autem commemoratis defunctis oratur. » Omnes Mss., Imitamini. (sic ejus Acta in Theodericensi Ms. forte pro Thagastensis, vel Thagurensis ) gladio percussa est Thebestae in Africa sub Diocletiano et Maximiano, Anulino proconsule. Inde rursum in sermone 354, ad Continentes, n. 5: « Cogitate, ait, persecutionis tempore non solum Agnen fuisse coronatam virginem, sed et Crispinam mulierem: et forte, quod non dubitatur, aliqui tunc de continentibus defecerunt, et multi de conjugatis pugnaverunt atque vicerunt. » Er. et aliquot mss., tentata panduntur, experta propalantur. Sola editio Lov.: Cum vero jam baptizati orant. Editi, futuram. Emendantur ex Mss. Sola editio Lov., per angustam portam. Sic Mss. At editi, nuptiis vestris; omisso, in.

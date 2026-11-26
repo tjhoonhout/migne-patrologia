@@ -1,17 +1,17 @@
 ---
-id: pl.101.4507
-sigla: pl.101.epistle
+id: pl.101.4507.la
+work: pl.101.4507
 title: "Epistle"
-work: "Epistle"
 creator: "Elipandus of Toledo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4507.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Elipandus of Toledo  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Epistola
 EPISTOLA ELIPANDI AD FELICEM NUPER CONVERSUM.

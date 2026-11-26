@@ -1,17 +1,17 @@
 ---
-id: pg.112.2174
-sigla: pg.112.leichian-notes-on-the-writings-of-constantine-porphyrogenitu
+id: pg.112.2174.grc
+work: pg.112.2174
 title: "Leichian Notes on the Writings of Constantine Porphyrogenitus (Ex adversariis Leichianis, de scriptis Constantini Porphyrogeniti)"
-work: "Leichian Notes on the Writings of Constantine Porphyrogenitus (Ex adversariis Leichianis, de scriptis Constantini Porphyrogeniti)"
 creator: "Johann Heinrich Leich"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 112"
+authority-type: father
+edition: "PG 112"
 columns: "71–74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2174.xml)"
 status: current
-anchors: "sigla.reference — {#pg.112.colN}"
+anchors: "migne-column — {#pg.112.colN}"
 ---
 
 # Leichian Notes on the Writings of Constantine Porphyrogenitus (Ex adversariis Leichianis, de scriptis Constantini Porphyrogeniti)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.112.colN}"
 **Author**: Johann Heinrich Leich  
 **Series**: PG 112  
 **Columns**: 71–74  
-
 [71] {#pg.112.71}
 EX ADVERSARIIS LEICHIANIS.
 EXCERPTUM
@@ -37,6 +36,4 @@ JOAN. JAC. REISKII COMMENTARIUS.
 
 
 [74] {#pg.112.74}
-"Αλλοις μέν τισιν ἴσως ἔδοξεν ἂν τουτὶ τὸ ἐγχεί
-ρημα περιττόν, οἷς οὐ τοσαύτη τῶν ἀναγκαίων φρον
-τις, ἡμῖν δὲ καὶ λίαν φίλον περισπούδαστον καὶ
+"Αλλοις μέν τισιν ἴσως ἔδοξεν ἂν τουτὶ τὸ ἐγχεί ρημα περιττόν, οἷς οὐ τοσαύτη τῶν ἀναγκαίων φρον τις, ἡμῖν δὲ καὶ λίαν φίλον περισπούδαστον καὶ

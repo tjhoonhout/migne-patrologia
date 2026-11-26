@@ -1,17 +1,17 @@
 ---
-id: pl.185.4821
-sigla: pl.185.on-the-feast-of-st-bernard
+id: pl.185.4821.la
+work: pl.185.4821
 title: "On the Feast of St. Bernard"
-work: "On the Feast of St. Bernard"
 creator: "J.G. Fatati"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185–1548D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4821.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # On the Feast of St. Bernard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: J.G. Fatati  
 **Series**: PL 185  
 **Columns**: 185–1548D  
-
 [185] {#pl.185.185}
 In festo S. Bernardi
 IN FESTO S. BERNARDI ABBATIS ET DOCTORIS.

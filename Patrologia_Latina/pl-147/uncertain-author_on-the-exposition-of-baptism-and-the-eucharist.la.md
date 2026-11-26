@@ -1,17 +1,17 @@
 ---
-id: pl.147.981
-sigla: pl.147.on-the-exposition-of-baptism-and-the-eucharist
+id: pl.147.981.la
+work: pl.147.981
 title: "On the Exposition of Baptism and the Eucharist"
-work: "On the Exposition of Baptism and the Eucharist"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/981.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # On the Exposition of Baptism and the Eucharist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Uncertain author  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 De expositione baptismatis et eucharistae
 DE EXPOSITIONE BAPTISMATIS ET EUCHARISTIAE.

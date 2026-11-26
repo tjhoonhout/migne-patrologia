@@ -1,17 +1,17 @@
 ---
-id: pl.176.4384
-sigla: pl.176.order-of-things
+id: pl.176.4384.la
+work: pl.176.4384
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176–1248"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4384.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: The Editors  
 **Series**: PL 176  
 **Columns**: 176–1248  
-
 [176] {#pl.176.176}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CENTESIMO SEPTUAGESIMO SEXTO CONTINENTUR.

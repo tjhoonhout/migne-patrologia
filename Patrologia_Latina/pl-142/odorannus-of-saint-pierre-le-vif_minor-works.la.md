@@ -1,17 +1,17 @@
 ---
-id: pl.142.7196
-sigla: pl.142.minor-works
+id: pl.142.7196.la
+work: pl.142.7196
 title: "Minor Works"
-work: "Minor Works"
 creator: "Odorannus of Saint-Pierre-le-Vif"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7196.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Minor Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Odorannus of Saint-Pierre-le-Vif  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Opuscula
 ODORANNI OPUSCULA.( Mai, ubi supra, pag. 58.)
@@ -29,7 +28,7 @@ PROLOGUS.
 . . . locusta frequenter inpinguat, kapparis dissipatur 1 . Ante quam recurrat vitta aurea 2 , et ad vocem columbae consurgatur, et rota super cisternam 3 conteratur, et pulvis ad terram suam unde erat revertatur, et spiritus redeat ad Deum qui dedit illum, meminisse debemus, karissime, tenebrosi temporis, et summo studio animadvertere futurum judicium districti judicis; et non solum bonorum actuum exhibitione, verum etiam scriptis et dictis, proximis nostris, ad bene agendum exemplum praebere. Unde ex multis, quae diversis temporibus peregi, paternitati vestrae 4 pauca curavi tradere opuscula, non solum vobis utilia, verum etiam absque scrupulo invidiae, ea legentibus, Deo a quo bona cuncta procedunt auctore, profutura. Igitur in primis de domnae Theudechildis origine et fine, et loci nostri fundamine, ea quae, Rotberto piissimo rege adhortante, et domno Leutherico archiepiscopo 5 commonente, brevi calamo comprehendi, ponere disposui. Deinde per annos Domini demonstrare volens quibus temporibus et a quibus personis sit sanctorum pignoribus idem locus ditatus, intentione humillima perstrinxi; inter cetera, ea quae in translatione sancti Saviniani vidi fieri miracula. Cetera suis capitulis adnexa manifesta pandunt lectoribus examina.
 
 
-[0800B] {#pl.142.0800b}
+[800B] {#pl.142.800b}
 EXPLICIT PROLOGUS.
 
 ### INCIPIUNT CAPITULA SEU TITULI OPUSCULORUM ODORANNI.
@@ -37,7 +36,7 @@ INCIPIUNT CAPITULA SEU TITULI OPUSCULORUM ODORANNI.
 CAP. I. Origo, actus, et finis domnae Theudechildis reginae, et constructio monasterii sancti Petri. II. Demonstratio per annos Domini, quibus temporibus vel a quibus personis monasterium sancti Petri praeceptis regalibus, seu privilegiis episcopalibus, nec non pignoribus sanctorum dotatus sit; et quod episcopus Sennensis primatum Galliae et Germaniae habeat, et secundus papa appelletur; et ostensio miraculorum sancti Saviniani. III. Ad Willelmum abbatem sub charitatis laude gratiarum actio. Et de accusatoribus et accusatis, seu de falsis testibus. De conspirationibus quoque vel inscriptionibus adtitulatio. Et de reparatione sacerdotis scripta Gregorii et Isidori. IV. Ad Eurardum monachum de tribus quaestionibus. VII. Ad Arembertum monachum de responsorio Aspictens a longe, contra Amalarium et dramatis V. Ad Rotbertum monachum de tonis musicae. VI. De divisione monochordi ad monachos sancti Germani Antissiodorensis, qui apud sanctum Leodegarium morabantur. resolutio, mysticaque Sunamitidis interpretatio. VIII. Electio episcopalis ab Odoranno edita. IX. Sermo ejusdem in ordinatione episcopi vulgariter pronuntiandus. X. De injuriis sacerdotum et excommunicatione episcoporum. XI. Exhortatio Odoranni Masciacensibus monachis, ab Ingone abbate directa. XII. Testamentum fraternae unanimitatis ab Odoranno editum. XIII. Odoranni epistola ad Ayrfredum didascalum sanctae Aurelianensis Ecclesiae, et monasterii sancti Aviti archimandritae, et Hugoni sanctae matris ecclesiae Senonensis archidiacono. Convalescens aliquantulum a diutino et gravissimo pedum incommodo Odorannus, incarnationis Dominicae anno MXLV, aetatis vero suae fere LX, ne forte invidorum astu praesentia opuscula deperirent, ea in uno corpore collegit, et amore charitatis studiosis fratribus, ut in eis exercitarentur, reliquit.
 
 
-[0802B] {#pl.142.0802b}
+[802B] {#pl.142.802b}
 EXPLICIT ARGUMENTUM.
 
 ### IN CHRISTI NOMINE INCIPIT LIBER OPUSCULORUM ODORANNI MONACHI.
@@ -46,12 +45,12 @@ IN CHRISTI NOMINE INCIPIT LIBER OPUSCULORUM ODORANNI MONACHI.
 ### OPUSCULUM PRIMUM.
 
 
-[0801] {#pl.142.0801}
+[801] {#pl.142.801}
 OPUSCULUM PRIMUM.
 Postquam a Valentiniano imperatore Franci a Sicambria expulsi, in extremis partibus Rheni fluminis habitare coeperunt, communi consilio elegerunt sibi regem Faramundum nomine, filium Marchomiris, qui fuit de stirpe Priami Trojanorum regis. Mortuo vero Faramundo, Clodionem filium ejus regem sibi fecerunt; quo defuncto, Meroveus filius ejus in regno sublimatus est. Illo quoque obeunte, filius ejus Childericus regnum suscepit. Post cujus discessum, filium illius Chlodoveum ingenio callidum, armis bellatorem strenuum, et consilio prudentem, Franci sibi regem statuunt. Hic adhuc paganus duxit uxorem Christianam, nomine Chrochildem, filiam Chilperici regis Burgundionum, fratris Gundebodi ducis, quorum pater Gundoveus rex Burgundionum fuit. Postquam vero Chlodoveus rex, uxore sua exhortante, et sancto Remigio Remensium episcopo praedicante, sub sanctae Trinitatis nomine baptizatus est, eo jubente, Chrochildis regina ad meridianam plagam urbis Parisiacae, interposito Sequana flumine, in honore sanctorum apostolorum Petri et Pauli monasterium mirifico opere construxit. Debellatis autem Chlodoveus multis et magnis regibus, mortuus est in pace, et sepultus est in jam dicta basilica sancti Petri, ubi et beata Genovefa consepulta manet. Mortuus est autem anno quinto postquam Alaricum regem Gothorum interfecit, anno trigesimo regni sui. A transitu vero sancti Martini usque ad transitum Chlodovei regis, fuerunt anni CXII. Post mortem quoque ejus, quatuor filii ipsius, Theodoricus videlicet, et Chlodomiris, Childebertus, et Chlotarius, regnum ejus inter se diviserunt. Adhuc autem Chlotario juniore, tribus fratribus defunctis superstite, soror ejus Theudechildis nomine, eo favente, in conspectu Sennensis urbis, ad instar illius quod genitores ejus Parisiis construxerant, in honore supradictorum apostolorum monasterium aedificavit; et ut sub sancta religione et abbatis imperio ibidem monachi Deo cunctis diebus deservirent, instituit; corpusque suum ibidem sepulturae tradere mandavit. Quicquid vero citra Ligerim, id est in Francia, vel ultra Ligerim, id est in Aquitania, sive de possesso seu de adquisito habere potuit, eidem casae Dei sub titulo testamenti condidit. Quod si quis ad plenum nosse cupit, si ipsius monasterii, ut sunt, reserata illi archiva fuerint, pro certo nosse poterit. Tunc temporis pene per universam Galliam Fortunatus presbyter, natione Italus, vir disertissimus, clarus habebatur. Hic postquam Chlotarius rex hominem exuit, ejusque filius Sigebertus regnum suscepit, quaedam quae apud nos habentur, in ipsius Sigeberti laude et Brunechildis reginae opuscula edidit 6 . Domna vero Theudechildis regina, quanto pietatis fonte redundaverit, quamque laudabilem vitam duxerit, idem Fortunatus scribens ad illam, luculenter versibus exsequitur.
 
 
-[0804A] {#pl.142.0804a}
+[804A] {#pl.142.804a}
 Inclyta progenies, etc., ut in Fortunati editionibus. Item epitaphium Theudechildis. Quamvis auratis, etc., ut in edd.
 ( Postea sequitur in codice aliud epigramma de Theudechilde, quod non inveniebam inter Fortunati carmina. Sic autem se habet: ) Hunc regina locum monachis construxit ab imo Theuchildis rebus nobilitando suis. Cujus nunc licet hoc corpus claudatur in antro, Spiritus astrigero vivit in axe Deo. Implorans rectis pastoribus euge beatum. Det rapientibus hinc heu mala digna Deus!
 
@@ -59,7 +58,7 @@ Inclyta progenies, etc., ut in Fortunati editionibus. Item epitaphium Theudechil
 OPUSCULUM II.
 
 
-[0803] {#pl.142.0803}
+[803] {#pl.142.803}
 Continetur secundo opusculo Chronicon Odoranni, quod ex hoc ipso codice edidit Chesnius inter scriptores rerum Francicarum, tom. II, ideoque a nobis praetermittitur.
 
 ### OPUSCULUM III.
@@ -68,237 +67,237 @@ Domino sacro-sancto et pie semper in Christi visceribus recolendo, monasterii sa
 Cum omnium Veteris et Novi Testamenti Scripturarum series, fide, spe, et charitate colendum Deum insinuet, atque majorem horum esse charitatem Apostolus aperte demonstret, dilectione Dei et proximi ipsa charitas adimpleri evidenter dinoscitur, si secundum praeceptionem divini eloquii Deum toto corde, tota anima, tota virtute, et proximum tamquam nos ipsos amamus. Nam quamvis hoc quod ait apostolus Jacobus, si quis totam legem servaverit, offendat autem in uno, factus est omnium reus, minus studiosos lateat, tamen hoc unum de charitate, quae Deus est, illum dixisse, pervigili lectori patebit, si Pauli apostoli ad Romanos scribentis subtilissimo mentis oculo verba prospexerit, ubi ait: Nemini quicquam debeatis nisi ut invicem diligatis: qui enim diligit proximum, legem implevit. Nam non adulterabis, non occides, non furaberis, non falsum testimonium dices, non concupisces rem proximi tui, et si quod est aliud mandatum, in hoc solo instauratur, Diliges proximum tuum sicut te ipsum. Cujus charitatis ardore succensus in tantum, reverentissime Pater, fervere dinosceris, ut non solum benivolis, verum etiam propriae saluti contrariis, admirabilis videaris. Praelationis quoque honore inter domesticos suffultus, nequaquam extolleris, sed sic inter eos quasi unus ex ipsis; et moerentibus atque in amaritudine positis, haud segniter compatiendo, similis cum Apostolo effici non vereris. Quod erga parvitatem meam te fecisse non ambigit quicumque me facie novit. Nam cum invidorum astutia universus paene orbis contra me conspirasset in tantum ut, cupiditate praevalente, audientia mihi denegaretur, mox ut limina almi Dionysii adtingere merui, honorabiliter ultra quam pusillitatem meam decebat suscipere, et in ipsa congregatione una cum voluntate omnium fratrum me non ut inquilinum et hospitem, sed ut civem et domesticum dignatus es deputare. Postquam vero a domno Ingone abbate, divinitate propitia, arcessiri merui, muneratum me diversis donis, cum maximo honore propriis locis reddidisti.
 
 
-[0804B] {#pl.142.0804b}
+[804B] {#pl.142.804b}
 Unde quid digne tibi retribuam non invenio; quia si omnes capilli mei verterentur in linguas, non valerem verbis explicare tibi debitas gratias. Sed ne ingratus examussim inveniar, unum quiddam cujus homo ignorat pretium tibi impendo, dum frequenter calicem salutaris accipiens, et nomen Domini invocans, pro salute tua hostiam salutarem supernae majestati offero. Praeterea quia negligentia sacerdotum et cupiditate rei publicae curam gerentium, curiosa sectantes quos Apostolus denotat, et delatores quos mundanae leges omnino excludunt, impune saeviunt, et ob hoc frequentes conspirationes et perjuria circumquaque, et quod sine maximo cordis maerore dici non potest, in ordine ecclesiastico ebulliunt, huic errori contraria de regulis ecclesiasticis sumpta, dignum putavi tibi mittere pauca. De reparatione quoque sacerdotis mihi huic operi certum quiddam addere placuit, quatinus si hujus rei quaestio forte ab eruditis ventilata fuerit, quid super hoc sanctitati tuae decernendum sit, noverit. Vale.
 
 
-[0804C] {#pl.142.0804c}
+[804C] {#pl.142.804c}
 ( Sequuntur heic in codice contra crimen calumniae 1. ex decretis Innocentii; 2. ex concilio Carthaginiensi; 3. ex Capitularibus Caroli Magni; 4. ex concilio Chalcedonensi; 5. ex libro IX legis Romanae 7 . Quintum hoc tantummodo testimonium recitabimus: )
 
 
-[0805A] {#pl.142.0805a}
+[805A] {#pl.142.805a}
 « Si quis iratus crimen aliquod temere cuilibet objecerit, convicium non est pro accusatione habendum; sed praemisso tractandi spatio, id quod iratus dixit, per scripturam se probaturum esse fateatur. Quod si fortasse resipiscens, post iracundiam quod dixit iterare aut scribere fortasse noluerit, non ut reus criminis teneatur. » Item. « Nisi inscriptione celebrata, reum quemquam non fieri, nec ad judicium exhiberi; quia sicut convictum poena constringit, ita et accusatorem, si non probaverit quod objecit. » Item. « Non credendum est eorum confessioni contra alios, qui in criminibus accusantur, nisi se prius probaverint innocentes; quia periculosa est et admitti non debet rei adversus quempiam confessio. » Item. « Ante inscriptionem nemo vocetur criminosus. Nam inscriptione per ordinem facta, tunc a judice suscipiendus est reus; ea tamen ratione ut tam accusati quam accusatoris dignitas aestimetur; et unumquemque ante discussionem ita judex faciat custodiri, ut eorum natales aut dignitas patiuntur. Sane his qui crimina sua in quaestione confessi sunt, de aliis si dicere voluerint, a judice non credatur; quia jure legibus constitutum est, ut spontanea professione reus reum non faciat; neque illi de altero credatur, qui se criminosum esse confessus est. » Item. « Servus dominum accusans, non solum audiendus non est, verum etiam puniendus, nisi forte dominum de crimine majestatis tractasse probaverit. » Item. « Si servus dominum aut amicus vel domesticus sive libertus patronum accusaverit, vel detulerit cujuslibet reum, statim in ipso initio accusationis, gladio puniatur; quia nos vocem talem exstingui volumus, non audiri; nisi forte dominum aut patronum de crimine majestatis tractasse probaverit. »
 
 
-[0806A] {#pl.142.0806a}
+[806A] {#pl.142.806a}
 (6. Ex concilio Agathensi; 7. ex decretis Silvestri papae; 8. ex concilio Carthaginiensi, quae omnia omittimus; 9. Haec demum habentur quae ascribimus. )
 De accusationibus vel inscriptionibus constitutum est ab imperatoribus Theodosio et Constantino, Arcadio, et Honorio, vel ceteris, contra improbos accusatores, ut in falsis criminibus eos accusare non delectet. Igitur ego ille adversum te in rationibus publicis adsisto. Si injuste interpellavero, et victus exinde apparuero, eadem poena, quam in te vindicare pulsavi, me constringo atque conscribo partibus tuis esse damnandum atque subiturum. Et pro rei totius firmitate manu propria firmo, et bonorum virorum judicio roborandum trado.
 
 
-[0806B] {#pl.142.0806b}
+[806B] {#pl.142.806b}
 (10. Ex Gregorio papa ad Secundinum; 11. Ex epistola Isidori episcopi ad Massonem episcopum, quae incipit: veniente ad nos famulo vestro; 12. Ex concilio Ancyrano. Denique concluditur Odoranni epistola his versiculis. ) Hic monachis longos tribuas pia vota per annos Et maneas pastor ne lacerentur oves.
 
 ### OPUSCULUM IV.
 OPUSCULUM IV.
 
 
-[0805] {#pl.142.0805}
+[805] {#pl.142.805}
 Domino fratri et consacerdoti EURARDO syncellitarum infimus frater ODORANNUS quicquid sibi.
 Quod omnis medicina aut ex similibus aut ex contrariis fiat, ut comperi, tua fraternitas non ignorat. Quod vero qualiter ex similibus et dissimilibus, deque nec ex toto similibus, neque ex toto dissimilibus omnis harmonia jungatur, licet aetate et merito me praecedas, a me doceri cupis. Ne aegre feras, reverende Pater, si differo; quia quod petis, nisi fallor, non est tuae aetatis neque valitudinis. Sufficiat tibi in quantum facultas suppetit, regularium modorum initia et fines, ascensiones, nec non et descensiones in monochordi plana superficie nosse, et gravium acutorumque sonorum demulceri dulci modulamine. Ceterum quaestionum tuarum non immemor, quid de praevaricatione Salomonis Augustinus doctor egregius senserit, quidque interpres et expositor divinae legis Hieronymus de ejus paenitentia scripserit, vel ubi illum catholicae fidei defensor Ambrosius sanctum appellaverit paucis intimabo.
 
 
-[0805D] {#pl.142.0805d}
+[805D] {#pl.142.805d}
 In expositione libri Genesis ad litteram, libro X Augustinus de eo: « Salomon, inquit, vir tantae sapientiae, numquidnam credendum est quod in simulacrorum cultu credidit esse aliquid utilitatis? Non; sed mulierum amori ad hoc malum trahenti resistere non valuit, faciens quod sciebat non esse faciendum; ne suas quibus deperibat atque defluebat delicias contristaret. » Item Hieronymus in libro explanationum super Ezechihel XIII: « Domui, inquit, Israhel eorum qui animo conspiciunt Deum, ostenditur domus, hoc est templum, quod Ezechihol situm in monte conspexit. Et non solum in monte, sed, sicut nunc dicitur, in summitate montis. Quam nequaquam illam putemus, quae a Salomone constructa narratur in Regum et Paralipomenon libris; illa enim alterius ordinis atque mensurae est, et in singulis magnam habens diversitatem; tantumque inferior templo quod nunc ostenditur Ezechiheli, ut non solum cultores ejus vel aeditui, sed et ipse fabricator ejus Salomon peccaverit, et offenderit Deum, licet postea egerit paenitentiam, scribens Proverbia in quibus ait: Novissime ergo egi paenitentiam, et respexi ut eligerem disciplinam. » Ambrosius quoque in libro Hexameron mentionem ipsius faciens « quoniam, inquit, et elephantos vides tibi subditos, et leones subjectos, nosce te ipsum, o homo, quia non ut ferunt Apollinis Pythii, sed Salomonis sancti est, qui ait: Nisi scias te, formosa inter mulieres. »
 
 
-[0807A] {#pl.142.0807a}
+[807A] {#pl.142.807a}
 De abortivis vero foetibus, postquam in uteris matrum vivere coeperint, quod originalis peccati poena teneantur obnoxii, sanctus Augustinus in libro quem De fide ad Petrum diaconem scribit, inter cetera sic ait: « Firmissime tene, et nullatenus dubites, non solum homines jam ratione utentes, verum etiam parvulos, qui sive in uteris matrum vivere incipiant, sive jam de matribus nati, sine sacramento sancti baptismatis, quod datur in nomine Patris et Filii et Spiritus sancti, de hoc saeculo transeunt, ignis aeterni sempiterno supplicio puniendos; quia etsi peccatum propriae actionis nullum habuerunt, originalis tamen peccati damnationem carnali conceptione et nativitate traxerunt. » In libro quoque Enchiridion idem doctor scribens ad Laurentium, de hac quaestione plenissime disputat.
 
 
-[0807B] {#pl.142.0807b}
+[807B] {#pl.142.807b}
 His ita explicitis, restat de origine ammarum solutio quaestionis. Quam ne modum epistolae excedens, aemulis qui dum mihi detrahunt, semetipsos illudunt, susurrandi occasionem praebeam, praescriptis auctorum nominibus, separatim subnectam. Illud vero beati Gregorii papae universalis, quod ad Secundinum reclusum scribit inquiens: « De origine animae inter sanctos Patres requisitio non parva facta est; sed utrum ipsa ab Adam descenderit, aut certe singulis detur, incertum remansit, eamque insolubilem professi sunt esse quaestionem. Si venerit in manus tuas dulcissimam mihi charitatem tuam non moveat; quia, ut verbis ipsius qui habitaculum extitit Spiritus sancti loquar, nos affirmare nolumus, quod apertis testimoniis non approbamus. » Cassiodori etiam librum De natura animae, et primum Sententiarum librum Isidori legere ne pigriteris. Sed ne diutius diversorum opiniones librando, in his moras videar innectere, quid Isidorus in libro De definitionibus ecclesiasticorum dogmatum senserit; quidque de hujusmodi quaestione disertissimus versificator Prudentius scriptum reliquerit, articulus demonstrabit. Vale in Christo, monachorum gemma fulgida, et ora pro me.
 
 
-[0808A] {#pl.142.0808a}
+[808A] {#pl.142.808a}
 Sequitur Isidori de origine animae: Nihil incorporeum et invisibile usque humana substantia. Deinde versus Prudentii: Occurrit dubitans hic dissertator, et illud; usque: Numen non liceat, plenum sibi semper et in se.
 Deinde pergit Odorannus. Huc usque finis quaestionis tertiae de origine animae. Caeterum propagationem humani corporis tradunt naturalium scriptores rerum quadraginta et sex dierum numero perfici; quia videlicet sex a conceptione diebus lactis habeat similitudinem, sequentibus novem convertatur in sanguinem, deinde duodecim solidetur, reliquis decem et octo formetur usque ad perfecta liniamenta omnium membrorum; et hinc jam reliquo tempore usque ad tempus partus magnitudine augeatur. Sex autem, et novem, et duodecim, et decem et octo, quadraginta quinque faciunt: quibus si unum adjecerimus, id est ipsum diem conceptionis, XLVI inveniemus. Id ipsum et nomen Adam, qui quatuor litteris scribitur, significat. Nam ἄρκτος, quod est septemtrion, ab alpha incipit; et δύσις quod est occidens, a delta incipit; et ἀνατολή, quod est oriens, ab alpha incipit; et μεσεμβρία, quod est meridies, a mi incipit; quae sunt quatuor partes orbis ab his quatuor litteris incipientes; quae litterae, si in computo Graeco considerentur, XLVI faciunt; nam alpha unum, delta quatuor, iterum alpha unum, mi quadraginta, qui simul ducti XLVI reddunt. Haec quoque qui legitis, rogo, reddite verba salutis, Nam mihi charta levis, pondus amoris erit.
 
 ### OPUSCULUM V.
 
 
-[0808C] {#pl.142.0808c}
+[808C] {#pl.142.808c}
 OPUSCULUM V.
 
 
-[0807] {#pl.142.0807}
+[807] {#pl.142.807}
 Dimidiae parti animae suae, fratri et consacerdoti ROTBERTO, peccatis maximis obvolutus frater ODORANNUS quicquid amico amicus.
 Quod vere amicitia sit animorum societas, testatur, reverende frater, dulcior mihi melle dulcissimo, perfectissima tui animi charitas, quae me in tribulatione nuper posito non solum non erubuit, verum etiam ex pii cordis intimo lacrymas saepe fundendo, et frequenter supernae majestati hostiam laudis immolando, semper tremendum judicem, ut spero, mihi placatum reddidit. Nunc vero quia in retributione tanti beneficii nequaquam ignava opum pondera, quibus ad facinus nihil instructius cum habendi sitis incanduit, ad meritum nihil vilius cum ea sibi victor animus calcata subjecit; neque axiomata philosophorum, Stoicorumque sophismatum cavillationes, sed, quod his melius aestimas, recte modulandi notitiam a me tibi demonstrari postulas, pandam tibi evidenter in quantum dederit superna pietas. Et primo musicarum chordarum nomina alphabeto continuo insignita praefigam: et sic demum regularium modorum nomina cum formulis subnectam. Nomina vero chordarum idcirco tibi designo, ut si forte, auxiliante superna gratia, notitiam modulandi in regulari monochordo obtinere valueris, quot intervallis toni inter se differant, dinoscere possis.
 
 
-[0808D] {#pl.142.0808d}
+[808D] {#pl.142.808d}
 Sequitur mediocre opusculum de tonis musicae, cum musicis notis, etc., quam ego lucubationem peritis ejus artis, cujusmodi medio aevo erat, vulgandam aut illustrandam relinquo. Sic autem concludit Odorannus.
 Ecce tibi, bone vir, protelata sed ut spero non inutili parenthesi, recte modulandi formulis levius quam potui traditis; restat ut si ad altiorem scientiam artis musicae pervenire non potueris, saltem totum monochordum quinque tetrachordis in tribus generibus, diatonico videlicet, chromatico, et enharmonico, constare noveris; quorum primum dicitur hypaton, secundum meson, tertium synemmenon, quartum diazeugmenon, quintum hyperboleon. Symphoniis vero non, ut aliqui volunt, sex, sed quinque. Harum prima est diatesseron, constans epitrita proportione, id est sesquitertia, ut est ·IIII· ad ·III· Secunda diapente, constans hemiolia, id est sesquialtera, ut est ·III· ad ·II· Tertia diapason, constans dupla, ut est ·IIII· ad ·II· Quarta diapason et diapente, constans tripla, ut est ·VI· ad ·II· Quinta bis diapason, constans quadrupla, ut est ·VIII· ad ·II· Epogdous vero, id est tonus, vicem obtinens puncti, constat sesquioctava, ut est ·VIIII· ad ·VIII· Fit autem diatesseron consonantia in duobus tonis, et minori semitonio. Diapente in tribus tonis, et semitonio minori. Diapason in tonis quinque, et duobus semitoniis minoribus. Ac per hoc diatesseron quattuor, diapente quinque, et diapason continet chordas octo. Ante omnia autem cavendum est cantori in praescriptis modorum formulis, ut omnis cantilena aut cum sua differentia incipiat, aut epogdoo, id est tono, vel pleno enharmonio, id est duobus tonis, seu diatesseron vel diapente ab ea differat. Si vero vis nosse quid sit differentia: differentia est similium rerum quaedam dissimilitudo; vel, differentia est sufficiens discretio ad id quod susceperis discernendum.
 
 
-[0810A] {#pl.142.0810a}
+[810A] {#pl.142.810a}
 Habes igitur, o mi dulce solamen laborum Rotberte, recte modulandi notitiam brevi schedula comprehensam, et utilitati multorum, si in ea non segniter studuerint, aliquantulum profuturam. Quae si in aemulorum manus devenerit, et eam, occulte lectitantes, publice subsannaverint, sua sibi componentes, si valuerint, illud beati Augustini dictum meminerint: Necesse est a pluribus plures fieri libros, diverso stylo sed non diversa fide. Commoneo autem te et hortor ut orationum tuarum pennis me subleves, quatinus vincula criminum meorum, quibus, accusante propria conscientia, miserabiliter constringor, absolvi merear, Deo miserante, et aliquid memoria dignum posteris relinquere. Vale in Christo, custos mei animi, ut credo.
 
 ### OPUSCULUM VI.
 
 
-[0810B] {#pl.142.0810b}
+[810B] {#pl.142.810b}
 OPUSCULUM VI 8 .
 
 
-[0809] {#pl.142.0809}
+[809] {#pl.142.809}
 Perfectae caritatis vinculo sibi conexis fratribus in monasterio sancti Leodegarii, oboedientiae pede magistram regulam sequentibus, Valcherio atque Rotberto, misericordia Dei indigens frater Odorannus quidquid sibi.
 Arduam et paene difficillimam rem, quam a me extorquere vultis, nequaquam ad praesens elimare praesumerem, nisi, fisus de Dei auxilio, vestris orationibus, ad id quod petitis, me extendi sperarem. Praesertim cum intra flumen Ararim, in castello qui Malliacus dicitur, cum Gilduino archiepiscopo 9 , quem ad erudiendum suscepi, maneam, et liberalium artium libris et instrumentis caream. Sed quia, ut olim legimus, nil tam difficile est quin facile fiat quod volens quisque faciat, repetita memoria voluntati vestrae pro posse satis faciam.
 
 
-[0809C] {#pl.142.0809c}
+[809C] {#pl.142.809c}
 Dimensionem monochordi regularis, dulcissimi fratres, qua vos instrui postulatis, salva auctoritate Patris patriae domni Boethii, taliter agere potestis. Quia nervus dividi vel commensurari in sua natura non valet, adhibeatur lignum quadratum, et pleniter ad hoc opus usque ad unguem expolitum, cujus longitudo sit plus minus duorum manualium pedum, et crassitudo illius plus minusve unum possideat palmum. Ad cujus ligni capita, assumpta geometricali regula, id est circino, duae circumducantur sphaerulae, quae sint unius mensurae. Deinde adhibeatur regula diligenter perpolita, quae, a centro primae sphaerae usque ad centrum secundae cum omni cautela deducta, rectum diametrum ipsorum circulorum reddat. Iterum adhibeatur circinus, et, inferiori sive eminentiori parte circulorum aptatus, ita ultimos fines priorum diametrorum tangat, ut iterum alia diametra per crassitudinem illius ligni efficiat. Ab his deducatur recta linea, quae primae lineae diametrorum priorum matris sit par; tali cum cautela, ut inter se et alteram spatium mensurae unguis digiti auricularis efficiat. Quae plana superficies vim lineae continens, taliter ut commensuretur, necesse est. Adhibita cum circino regula, dividatur in duas aequas partes. Iterum eaedem duae partes dividantur in alias duas, ita ut ipsa plana superficies tota dividatur a diametro usque ad diametrum in quatuor aequas partes. Nete hyperboleon 10 igitur nervus obtineat finem dimensionis tertiae, et usque ad diametrum in octo partes dividatur, eique sua octava pars ut novenarium impleat numerum superaddatur; sicque tonus in sesquioctava proportione inter nete hyperboleon et paranete hyperboleon constituatur. Simili modo ut trite hyperboleon perficiatur, sesquioctavae proportionis a paranete hyperboleon usque ad destinatum sibi punctum regula servetur. Semitonium vero quod restat ad diatesseron consonantiam perficiendam, sive ad tetrachordum hyperboleon implendum, investigatione hujusmodi est agendum. Dividatur cum circino hyperboleon chorda in tres aequas partes, et ipsa ejus tertia pars illi ut sesquitertiam proportionem efficiat superaddatur; sicque totus nervus nete diazeugmenon appellabitur.
 
 
-[0810D] {#pl.142.0810d}
+[810D] {#pl.142.810d}
 Ad instar itaque hujus primi tetrachordi, quattuor quae sequuntur tetrachorda in genere diatonico agere expedit. Adhibeatur iterum circinus ad diazeugmenon tetrachordum componendum, et nete diazeugmenon locum semitonii obtinens in octo partes dividatur; et sesquioctava ei sua pars obtinens toni spatium ad paranete diazeugmenon componendam addatur. Quod si quis levius et absque maximo labore agere voluerit, nete hyperboleon in duas aequas partes dividat, et medietatem ejus eidem addat, ut diapente consonantiam constantem tonis tribus et semitonio minore reddat. Idque de paranete hyperboleon faciat, ut trite diazeugmenon ad eam diapente consonantiam facientem obtineat. Quae ratio in reliquis tonis componendis servetur, eo tenore ut in diapente consonantia, quae sesquialtera proportione constat, tres toni cum semitono minore, ut diximus, habeantur. Hujus siquidem diazeugmenon tetrachordi quae sit finalis videatur. Dividatur ad instar prioris tetrachordi nete diazeugmenon circino in tres aequas partes, et tertia pars ei superaddatur; sicque tota residua chorda paramese vocabitur.
 
 
-[0811B] {#pl.142.0811b}
+[811B] {#pl.142.811b}
 Tetrachordum vero synemmenon taliter est metiendum. Spatiolum illud quod constat inter duas lineas, quae altrinsecus singula diametra possident, partiatur aequa dimensione in longitudinem, ut inferiorem partem diazeugmenon, et superiorem sortiatur tetrachordum synemmenon; et eum locum, quem retinet paranete diazeugmenon ad nete diazeugmenon, habeat nete synemmenon, toni scilicet distantiam; qui tonus conjungat hyperboleon tetrachordum cum diazeugmenon tetrachordo, et disjungat synemmenon ab hyperboleon, et paene una eademque sit paranete diazeugmenon, et nete synemmenon. Simili modo trite diazeugmenon obtinens distantiam toni, et paranete synemmenon paene una habeatur. Ut vero trite synemmenon per consonantiam sumatur, trite hyperboleon in duas partes dividatur, et sesquialtera proportio aptetur. Hanc sequitur mese, potestate et nomine media, conjunctarum et mediarum tetrachorda conectens. Huic proxima lychanos meson sesquioctava constituatur, proportione sumpta a paranete diazeugmenon per consonantiam diapente. Ad hanc moduletur tonus parhypate meson, sesquialteram modulationem servans ad trite diazeugmenon. Finis vero hujus meson tetrachordi semitonium demonstrans ut inveniatur, meson nervus tripertiatur, et sui tertia pars ut consonantiam diatesseron efficiat illi addatur. Lychanos quoque hypaton dudum continens quartam partem totius lineae, quae ab hypate meson sesquioctava proportione distare videtur, ad meson sesquialteretur. Ad instar vero hujus, ad lychanos meson diapente consonantiam servans, et ab eo tono differens, per hypate hypaton constituatur. Hypate autem meson tripertiatur, ut hypate hypaton semitonium continentem, sesquitertia proportione operetur. Ad hanc proslambanomenos, quae et sinistrae sphaerulae diametrum possideat, tonum et ad meson diapason.
 
 
-[0811D] {#pl.142.0811d}
+[811D] {#pl.142.811d}
 Hactenus de diatonico genere, quod est naturalius et durius. Ceterum duo genera reliqua tali ratione sunt metienda. Dividatur cum circino spatium continens tonum, quod est nete hyperboleon et paranete hyperboleon, aequaliter, et sui medietas illi addatur; et ubi circinus pedem fixerit, paranete hyperboleon chromatica constituatur. Trite vero diatonica, eadem sit et chromatica. Et in enharmonico genere sit paranete hyperboleon enharmonica, quae trite hyperboleon diatonica. Semitonium vero diatonici generis dividatur in enharmonico genere per diesin et diesin; et haec sit trite hyperboleon enharmonica. Illud quoque sciendum, quod omnis nete et paramese et mese et hypate et proslambanomenae in tribus generibus sint immobiles, et initia et fines tetrachordorum operentur; et quod diatonicon genus constet duobus tonis et semitonio, et chromaticum genus tribus semitoniis incompositis, et majore et minore compositis, enharmonicum duobus tonis incompositis, et diesi et diesi.
 
 
-[0812B] {#pl.142.0812b}
+[812B] {#pl.142.812b}
 His ita dispositis, humili mente deposco sanctitatem vestram, amantissimi fratres, ut mei miserendo orationum vestrarum remigiis me in salo hujus labentis aevi laborantem sustentetis, quatinus pervenire merear, auctore Deo, ad portum aeternae salutis. Si quis vero initia et fines, nec non ascensiones et descensiones, differentiasque tonorum ad plenum nosse desiderat, epistolam fratri et consacerdoti nostro Rotberto a me scriptam studiose sibi legat. Subjectas descriptiones cordis oculo contemplantes, valete felices.
 
 
-[0812C] {#pl.142.0812c}
+[812C] {#pl.142.812c}
 Deinde superpositis notis musicis habentur hi versiculi: His poterit sollers signatum discere cantum Schematibus super adscriptis sine voce magistra, Si magada 11 chordam discriminet in monochordo. Haec etenim repetit vocis reflexio grata Symphoniis pariterque tonis diaschismate bino.
 Postea Salutatio apostolorum, ut inscribitur, pariter cum notis musicis: Avete, mundi lumina, Petre, Paule, sanctissima; Quorum alter patibulo crucis Conjunctus magistro, alterque Ensis jugulo locatus caeli solio Mundi gubernat machinam Jam paene fini proximam. Poscite nobis miseris, quos gravat Moles criminis, ut vobiscum Perpetua perfruamur laetitia.
 Sequuntur diagrammata varia musica. Postremo prosequitur auctor. Omnium consonantiarum ratio.
 
 
-[0812D] {#pl.142.0812d}
+[812D] {#pl.142.812d}
 Sciendum est quia proportio, id est comparatio numerorum, quae appellatur in arithmetica sesquitertia, id est altera tertia, sescus enim dicitur alter, appellatur in musicis diatesseron, ex duobus et quattuor, quia, duobus in medio consistentibus, duo extremi sibi invicem copulantur, ut est octonarius ad senarium: octonarius enim habet in se totum senarium, et ejus tertiam partem, id est binarium. Similiter quae in arithmeticis hemiolia sive sesquialtera, id est altera dimidia, appellatur in musicis diapente, ut est novenarius ad senarium. Habet enim novenarius totum senarium, et ejus medietatem, id est ternarium. Et quae in arithmeticis dupla, in musicis appellatur diapason, ut est duodenarius ad senarium; habet enim duodenarius totum senarium duplo. Et qui epogdous, id est vicem obtinens puncti vel unitatis in arithmeticis, appellatur tonus in musicis, ut est novenarius ad octonarium; habet enim novenarius totum octonarium et ejus octavam partem, id est unitatem. Tripla vero proportio in arithmeticis, appellatur diapason et diapente in musicis, ut est ·XVIII· ad senarium; habet enim ·XVIII· senarium triplo, bis autem duplum. Item quadruplum in arithmeticis, dicitur bis diapason in musicis, ut est ·XXIIII· ad senarium, habet enim ·XXIIII· totum duodenarium duplo, et senarium quadruplo, ut subjecta formula demonstrat. Sequitur in codice diagramma.
 
 ### OPUSCULUM VII.
 
 
-[0814A] {#pl.142.0814a}
+[814A] {#pl.142.814a}
 OPUSCULUM VII.
 
 
-[0813] {#pl.142.0813}
+[813] {#pl.142.813}
 Aremberto fratri Odoramnus plura salutis.
 Delectabilium quaestionum tuarum stimulatus affatibus, haec tibi pauca reddo devotus. Amalarius Lugdunensis Ecclesiae sacerdos, in suis opusculis responsorium beati Gregorii, cujus est initium « Aspiciens a longe » reprehendens, miratur quod in ullo prophetarum verba ipsius responsorii continua, ut sunt, minime repperiantur. Qui si subtilem mentis oculum adhibuisset, profecto non solum in nocturnis, verum etiam in diurnis officiis ejusmodi ratione composita nonnulla pervidisset, ut est « dicit Dominus, sermones mei. » Sed licet vas electionis et habitaculum Spiritus sancti domnus Gregorius defensione nostra non egeat, nos tamen minus studiosis, quid super hoc sentiamus, paucis elucidamus. Aspiciens a longe (subaudis ego Gregorius ), id est, contemplatus post multa tempora adventum Christi, ecce video Dei potentiam venientem, id est, oculo verae fidei intueor impletum illud quod ait Psalmista: « Excita, Domine, potentiam tuam, et veni, ut salvos facias nos. » Et ut ait Esaias propheta: « Ecce nomen Domini venit de longinquo. » Et nebulam totam terram tegentem (subaudis video ), id est gloriam Domini totum mundum implentem; quemadmodum sapientia Dei Patris in laude sui fatetur: « Ego feci in caelis ut oriretur lumen indeficiens, et quasi nebula texi omnem terram. Ite obviam ei (subaudis cuncti fideles ), id est, praevenite cum Psalmista faciem ejus in confessione; et dicite, id est, corde credite et ore confitemini, cantantes et psallentes in cordibus vestris Domino. Nuncia nobis si tu es ipse qui regnaturus es in populo Israhel, id est, demonstra nobis per prophetas tuos nativitatem tuam sive judicium futurum, ostendendo nobis misericordiam tuam, ut salvi simus; vel, salutare tuum nobis notum faciendo, qui regis Israhel, id est viros videntes Deum. Illud vero, carissime frater, sollerter intuendum est, quod in psalmis vel prophetis futurum tempus pro praeterito, et praeteritum pro futuro, praesens quoque pro praeterito vel futuro, praeteritumque et futurum pro praesenti ponitur. Si cui displicent ista, perquirat sibi utiliora.
 
 
-[0813D] {#pl.142.0813d}
+[813D] {#pl.142.813d}
 Praeterea, solvendo quaestionem dramatis, festinemus ad mysticam interpretationem Sunamitidis. Drachma, mae, primae declinationis, genus est ponderis, et est octava pars unciae, et appenditur scripulis tribus. Drama, tis, tertiae declinationis, latine dicitur fabula. Inde modulatur antiphona in honore hujus virginis: Frequentate nobis dulcia cantica dramatis; quam nos Canticum canticorum dicimus Salomonis, in quo, post multa sub persona Ecclesiae, sanctae Dei Genitrici congrua reciprocando, in ejus admiratione taliter proclamat synagoga: « Revertere, Sunamitis, revertere, revertere, ut intueamur te. » Frequens proclamatio insinuat quod nimius ardor videndi eam versetur in uniuscujusque fidelis animo. Per Sunamitidem ergo, quae, ut in Regum libro legitur, in universa terra Israhel ad serviendum regi David perquisita, inventa est pulcra nimis, in cujus etiam sinu rex quievisse dicitur, beata et semper Virgo Maria figuratur, in cujus sinu Rex caelorum quievisse creditur; et ex cujus immaculato utero, homo factus pro salute nostra, idem, Deus et homo, quasi rex de cubiculo suo processisse praedicatur. Recte autem de Sunamitide legitur: « Rex vero non cognovit eam, » quia beata Virgo Maria, virgo ante partum, virgo post partum, et virgo in partu, absque commixtione virili Deum et hominem nobis ineffabiliter protulit.
 
 
-[0814C] {#pl.142.0814c}
+[814C] {#pl.142.814c}
 Alioquin, ea quae de Sunamitide figuraliter protulimus, restat ut de sancta Dei Ecclesia non habente maculam neque rugam mystice intelligamus. Dum enim de divinis Scripturis intellectum alicujus mysticae significationis exsculpere Deo donante nitimur, una cum Christi discipulis spicas manibus confricamus. Sunam, juxta veram Hebraicorum nominum interpretationem, altitudo interpretatur; unde Abisag, inter filias Hierusalem speciosa, quae voluntatis ignorantia interpretatur, orta fuisse describitur; quam David rex, qui fortis manu interpretatur, suo lateri sociasse, sed eam minime cognovisse legitur. Adonias vero qui senior dicitur, per manum Bethsabe, quae domus septem, sive domus abbatizantium interpretatur, eam suo conjugio postulasse dinoscitur. Hic per manum Banaiae, qui instructor sive aedificator dicitur, Joiadae filii, qui sapiens interpretatur, interfectus esse scribitur. His paululum intermissis, Deo ducente, secundum capacitatem ingenioli nostri, redeamus ad solutionem mysticae propositionis.
 
 
-[0814D] {#pl.142.0814d}
+[814D] {#pl.142.814d}
 Per Sunam, quae altitudo interpretatur, aeterna Dei sapientia, id est Verbum Patris, per quod facta sunt omnia, recte intelligitur; de quo per Psalmistam dicitur: « Verbo Domini coeli firmati sunt; » et: « Omnia in sapientia fecisti; » de quo et per Salomonem dicitur: « Omnis sapientia a Domino Deo est, et cum illo fuit semper, et est ante aevum. » Cujus etiam excellentia Apostolus, usque ad tertium coelum raptus, mente contemplatus, proclamat: « O altitudo divitiarum sapientiae et scientiae Dei! quam incomprehensibilia sunt judicia ejus, et investigabiles viae ejus! Quis enim cognovit sensum Domini, aut quis consiliarius ejus fuit, aut quis prior dedit illi et retribuetur ei? quoniam per ipsum, et cum ipso, et in ipso sunt omnia; ipsi gloria et imperium in saecula saeculorum. » Per Abisag vero, quae voluntatis ignorantia interpretatur, sancta electorum Ecclesia designatur, de qua per Salomonem dicitur: « Felix sterilis, et inconquinata! quae nescivit torum in delicto, habebit fructum in respectione animarum sanctarum. » De qua etiam Anna mater sancti Samuhelis, foecunditatem synagogae, et sterilitatem ejus ad tempus; demum vero futuram Ecclesiae foecunditatem, et synagogae sterilitatem adtendens, prophetando intulit dicens: « Sterilis peperit plurimos, et quae multos habebat filios infirmata est. » Quia revera, caerimoniis et animalium victimis veteris legis cessantibus, mater nostra sancta et immaculata Dei Ecclesia per fidem credentium et sacri baptismatis regenerationem Deo cottidie filios gignere non desinit. Porro per David regem, qui fortis manu interpretatur, Dei Filius, qui vicit diabolum et mundum, recte intelligitur; de quo per Danihelem dicitur: « Aspiciebam in visu noctis, et ecce in nubibus caeli quasi Filius hominis veniebat: et datum illi regnum et honor; et omnis populus, tribus, et linguae illi servient: potestas ejus potestas aeterna, quae non auferetur; et regnum ejus, quod non corrumpetur. » Hominem etiam paradiso restituit, ut Psalmista ait: « Tu es, Domine, qui restitues hereditatem meam mihi. » Specialiter vero hereditas nostra dicitur Christus, ut idem Psalmista canit: « Dominus pars hereditatis meae; » et: « Beata gens, cujus est Dominus Deus ejus. » Qui ut nos hereditatem Dei esse ostenderet, subjunxit: « Beatus populus quem elegit Dominus in hereditatem sibi! » His itaque dictis, vertamus stilum ad ordinem narrationis.
 
 
-[0815D] {#pl.142.0815d}
+[815D] {#pl.142.815d}
 Per senectutem regis David bene intelligitur ultima pars praesentis saeculi, in qua Deus pro nobis homo dignatus est fieri. Per mortem vero ejus significatur vera mors Christi pro nostra redemptione in cruce pendentis. Porro per Sunamitidem, quae in omnibus finibus Israhel perquisita inventa est nimis pulcra, quae etiam regio lateri admixta eum fovisse, et in cujus sinu rex quievisse scribitur, sancta universalis Ecclesia, ut jam diximus, figuratur; quae, de omnibus gentibus congregata, per unitatem fidei Christo vero Regi creditur conjuncta, ut ait Psalmista: « Adstitit regina a dextris tuis in vestitu deaurato, circumdata varietate. » In vestitus deauratione, cruor per quem redempti sumus sanguinis Christi, seu unctio chrismatis sacri; et in circumdatione varietatis, signatur varia distributio donorum Spiritus sancti. In sinu vero Ecclesiae Christus quiescit, dum post resurrectionem suam, ascensurus in caelum, apostolis dicit: « Si quis diligit me, sermonem meum servabit, et Pater meus diliget eum, et ad eum veniemus, et mansionem apud eum faciemus. » Unde et Johannes ait: « Si diligimus invicem, Deus in nobis manet, et caritas ejus in nobis perfecta est. » Alioquin Adonias, qui senior interpretatur, antiquum Hebraeorum populum designat; qui, postquam Christum Dominum in cruce suspendens morientem vidit, occasione veteris legis accepta, ecclesiam fidelium sibi subjugare voluit. Qui Sunamitidem per Bethsabe sibi dari postulat, dum carnalibus templi sacrificiis, neomeniis quoque et sabbatis, fideles Christi sibi subicere volens, a Hierosolymis fugat. Quem adgressus filius Joiadae, qui sapiens dicitur, Banaias, qui instructor sive aedificator interpretatur, interficit; dum sapiens architectus Ecclesiae, et instructor morum nostrorum vas electionis Paulus apostolus, scuto fidei armatus, galea salutis protectus, et gladio Spiritus sancti corroboratus, Judaeos increpans ait: « Vobis oportebat primum loqui verbum Dei; sed quoniam reppulistis illud, et indignos vos judicastis aeternae vitae, ecce convertimur ad gentes. » Qui et Corinthiis scribens ait: « Circumcisus aliquis vocatus est? non adducat praeputium. In praeputio aliquis vocatus est? Non circumcidatur. » Et ad Galatas inquit: « Ego Paulus dico vobis quoniam, si circumcidamini, Christus vobis nihil prodest; quia in Christo Jesu neque circumcisio aliquid valet neque praeputium, sed fides quae per caritatem operatur. Et quicumque hanc regulam servaverint, pax super illos et misericordia Dei. » Simon quoque Petrus et Jacobus et ceteri apostoli his qui ad fidem Christi ex gentibus per baptismum conversi fuerant, ne circumcisioni et caerimoniis veteris legis subicerentur, istiusmodi scripta per manum Barnabae et Pauli in Actibus apostolorum misisse leguntur: « Visum est Spiritui sancto et nobis, fratres, nihil ultra imponere vobis oneris, quam haec necessaria, ut abstineatis vos ab immundiciis simulacrorum, et sanguine, et suffocatis, et fornicatione. »
 
 
-[0816D] {#pl.142.0816d}
+[816D] {#pl.142.816d}
 Alioquin denuntio ego 12 omnibus qui nomine Christiano censentur, et hanc legem sibi a Spiritu sancto et a Christi discipulis datam non custodiunt, quia, nisi paenituerint, Christiani non sunt. Quod si Christiani non sunt, profecto, ut Johannes testatur, Antichristi, id est contra Christum stantes, appellari possunt; de quibus alibi legitur: « A nobis exierunt, sed non erant ex nobis; quod si fuissent ex nobis, permansissent utique nobiscum. » Sectatores vero hujusmodi vocantur haeretici, id est a Deo alieni Ceterum rex Salomon, qui pacificus interpretatur, cujus, ut Regum historia refert, omnis terra desiderabat faciem videre, cujus etiam nutu Adonias interfectus est, pacificus Rex noster Jesus Christus Filius Dei vivi, « in quem, » ut apostolus ait, « desiderant angeli prospicere, » qui pacificavit per suum sanguinem quae in caelis sunt et quae in terra, allegorice intelligi potest; qui antiquum hostem expugnat, dum habitaculum nequitiae ejus Antichristum perditionis filium, qui elevatur et extollitur supra omne quod dicitur Deus aut quod colitur, exterminat, ut Apostolus manifestat: « Quem Dominus Jesus, inquit, interficiet spiritu oris sui, et destruet illustratione adventus sui. »
 
 
-[0817A] {#pl.142.0817a}
+[817A] {#pl.142.817a}
 Amplius [ marg. dicam]. Expeditis his quae ad mysticam interpretationem Sunamitidis pertinere videbantur, operae pretium duximus moralitati convenientia huic opusculo addere pauca. In jam dictis canticorum Canticis, sub persona Sunamitidis sic se habent verba sapientis de Christo et Ecclesia prophetantis. « Si ignoras te, inquit, o pulcra inter mulieres, egredere et abi post vestigia gregum, et pasce haedos tuos, » quos alia translatio appellat agnos. Ecclesia Graece, Latine congregatio justorum dicitur, quae ignorare se dicitur, dum, originalis peccati pompis abnegatis, et idololatriae cultibus postpositis, praeterita cum Apostolo relinquens, in futuris sese extendere nititur. Pulcra inter mulieres appellatur, dum conventiculis synagogae comparata, mundior per baptismum invenitur. Egreditur cum Abraham anima justi de terra et de cognatione sua, dum proprii corporis illecebras, voluptates, et carnalium sensuum transiliens desideria, humili mente festinat ad supera. Incedit post vestigia gregum, quando praecedentium prophetarum et apostolorum vestigia sequens, spiritalium doctorum dictis et factis inhaerere desiderat. Pascit agnos suos, dum, de virtute in virtutem conscendens, sibi et suis pabula divini verbi lectionibus inhaerendo subministrat. Quibus, pascua divini verbi decerpere gestientibus, ait Apostolus: « Tanquam parvulis in Christo lac vobis potum dedi, non escam. » Et Psalmista: « Gustate, et videte quoniam suavis est Dominus. »
 
 
-[0818A] {#pl.142.0818a}
+[818A] {#pl.142.818a}
 Talibus et his similibus anima virtutibus decorata, filia Dei meretur appellari; ut Spiritus sanctus per os David ei suggerendo intulit: « Audi, filia, et vide, et inclina aurem, et obliviscere populum tuum, » idololatriae sive titillationibus carnis reluctando; « et domum patris tui, » naevum originalis peccati, seu delectationes corporis, ne ad consensum usque perveniant, fugiendo. Et tunc digna eris audire vocem sponsi in die ultimo: « Tota pulcra es, amica mea, et macula non est in te: veni de libano, veni. » Quaestionum caritativa solutio, spe firma sit in Christo unius fidei nostrae valitudo.
 
 ### OPUSCULUM VIII.
 
 
-[0818B] {#pl.142.0818b}
+[818B] {#pl.142.818b}
 OPUSCULUM VIII.
 
 
-[0817] {#pl.142.0817}
+[817] {#pl.142.817}
 Quod omnis inaequalitas ab aequalitate progressa, qualiter ad aequalitatem redeat, inter doctos aliquando sit dubitabile, puriore mentis ratione vigentis est disserere. Vulgum vero quod dubitatio ipsa praetereat, Pater patriae 13 evidenter declarat. Proportione igitur inmortalitatis, Omnipotentis providentia hominem in principio creavit aequalem angelis, qui, inobedientia mandatorum Dei, ex inmortali mortalis factus, proh dolor! in hujus aevi quam patimur aerumnam est expulsus. Sed creator illius nolens eum pati sempiternaliter, mittendo Verbum suum non solum ad aequalitatem supernorum civium illum revexit misericorditer, verum etiam super omnia creata extulit, ut ait Propheta, mirabiliter: « Omnia subjecisti sub pedibus ejus. » Illud vero licet de homine Christo Jesu specialiter sit praedictum, tamen illud evangelicum adtenta mente de illius membris est recolendum. « Quodcumque, » dixit idem Dominus, « ligaveritis in terra, erit ligatum in caelis; et quodcumque solveritis in terra, erit solutum in caelis. » Hujusmodi potestas, Spiritu sancto cooperante, apostolis per intervalla temporum eorumque successoribus tradita, a fidelibus corde credendum et ore confitendum est quod maneat inconvulsa.
 
 
-[0817D] {#pl.142.0817d}
+[817D] {#pl.142.817d}
 Cujus vigore nobiliter pollens sancta Senonensis mater Ecclesia, Christi Jesu morte redempta, et almi martyris Saviniani Galliarum primatis verbis edocta, beati etiam protomartyris Stephani sanguine dedicata, ad praesens una cum consensu et voluntate illius 14 regis inclyti Francorum, conprovincialiumque episcoporum et procerum abbatumque et clericorum, nec non utriusque sexus fidelium, proclamat sibi domnum illum 15 fieri pontificem summum; de cujus bonis actibus gaudens effecta, ad hoc opus dignum et idoneum, in quantum humana fragilitas nosse permittit, eum fore denunciat. Sub illius igitur praevidentia, explosa omni controversia, in summi opificis servitio militare deliberantes, qui per inoboedientiam ad ima ruimus, oboediendo aequales angelis fieri obtamus, quatinus, digito discretionis tacti, et plectro piae admonitionis repercussi, una cum illo in abstinentiae tympano et unanimitatis choro mereamur gratulari. Sicque conjuncti quattuor principalium virtutum harmonia, valeamus semper istiusmodi laudare Deum consonantia: « Omnis spiritus laudet Dominum. (Si de abbate agitur, conveniens ratio loci et personarum honeste immutetur 16
 
 ### OPUSCULUM IX.
 
 
-[0818D] {#pl.142.0818d}
+[818D] {#pl.142.818d}
 OPUSCULUM IX.
 
 
-[0819] {#pl.142.0819}
+[819] {#pl.142.819}
 Seniores et fratres, audire debetis quare hic estis congregati. Deus omnipotens quando primum hominem creavit, liberum illi arbitrium contulit. Ipse vero libero arbitrio male usus, esu pomi vetiti, deliciarum sede, manente libero arbitrio, est privatus. Cujus sequaces per multa tempora a via veritatis oberrantes, et idolis servientes, auctorem suum penitus ignorabant: quoad usque omnipotens Deus, oboedientia famuli sui Abrahae placatus, circumcidi illum voluit. Et postmodum per sanctum Moysen amicum suum semen ejus de servitute Aegyptia liberans, et eundem ipsum praeesse populo suo volens, per manum illius ei legem tradidit. De cujus spiritu postquam Aaron et filios ejus ad pontificatus honorem elegit, Dei providentia sumens septuaginta viros qui una cum illo populo praeessent, replevit. Quorum posteritas dum per successiones temporum usque ad Samuhelem prophetam perduraret, David regem de quo dicit Deus: « Inveni David secundum cor meum, » eidem genti contulit. De cujus stirpe Dominus Jesus per voluntatem Patris, cooperante sancto Spiritu, inmaculatam carnem ex inmaculata Virgine sumens, duodecim apostolos elegit, et appellari ab eis Dominus et Magister voluit. Quibus ab eo sancta mater Ecclesia ejusdem Domini Jesu sponsa commissa, et ligandi atque solvendi potestas collata, quamdiu mundi hujus orbita volvitur, in eorum successoribus, eis scilicet qui episcopi vocantur, manet stabilis et firma.
 
 
-[0819B] {#pl.142.0819b}
+[819B] {#pl.142.819b}
 Animadvertite igitur, fratres karissimi, qua ratione, qua pietate, qua misericordia, qua moderatione erga humanum genus Deus omnipotens utitur, dum non hominibus angelos, archangelos, sed homines sibi natura consimiles praeponere dignatur. Expedit ergo vobis ut exhibitione bonorum operum Deo placeatis, quatinus sacerdotes et principes Deo dignos, qui vobis verbo et exemplo ad caeleste regnum praebeant pergendi ducatum, habere possitis. Praeterea noverit fraternitas vestra sanctam Trecasinensem Ecclesiam, morte sui praesulis viduatam, expetisse domni Gilduini archiepiscopi nostri 17 praesentiam, juxta sanctorum canonum censuram, quatinus illi concedat sponsum et pastorem congruum. Cujus petitioni libentissime annuens, una cum consensu et voluntate domni nostri Hainrici 18 Francorum regis, et suffraganeorum suorum, Carnotensis scilicet episcopi, Aurelianensis, Parisiensis, Meldensis, Nevernensis, Antissiodorensis, nec non et procerum Francorum, totiusque cleri et populi adplausu, dat ei quem praesentem cernitis domnum Mainardum, hujus sanctae matris Ecclesiae sancti Stephani archiclavum 19 , pastorem, et sponsum, nobili stirpe progenitum, et bonis moribus ornatum. Unde postulamus caritatem vestram, karissimi fratres, ut in excelso voces extollentes, quid super hoc vobis placeat proclametis. Hunc versiculum repetitum tertio, prosequatur decentissima cleri electio, deinde metropolitani et omnium conprovincialium, si fieri potest: sed non minus quam trium episcoporum, metropolitano praesente, benedictio.
 
 ### OPUSCULUM X.
 
 
-[0820B] {#pl.142.0820b}
+[820B] {#pl.142.820b}
 OPUSCULUM X.
 
 
-[0819] {#pl.142.0819}
+[819] {#pl.142.819.2}
 Sanctae matris Ecclesiae Senonum archiepiscopo Gilduino, maxima corporis invalitudine detentus Odorannus syncellita, aemulari meliora charismata.
 Quod studio lectionum divinarum obtinere valeamus, unde nova et vetera proferre queamus, ad id faciendum provocant nos beatae memoriae praedecessoris vestri Leutherici archiepiscopi mirifici actus, qui semper juxta Apostolum in oratione assiduus, et in meditatione legis Dei permansit indefessus; cujus praesentia corporali si ad praesens dignum fuisset perfrui saeculum, nequaquam pullulasset nova haeresis Burgundionum 20 , qui, ut mihi innotuistis, asserunt se rebelli mente nil debere suis episcopis, si ab illis ad emendationem ut veniant, canonice vocati, venire distulerint pro suis flagitiis. Quibus, ne remaneant in tanto errore, proferendum est antidotum ex divinarum legum auctoritate. Inter cetera sanctae exhortationis affamina, Domini Jesu cum apostolis loquentis sic se habuerunt verba: « Qui vos spernit, me spernit. » Quorum vicem sacerdotes Ecclesiae tenentes, majori injuria non possunt lacessiri, quam si, verbum divinum subministrantes, spernantur a subditis. Quibus, ne vilipendatur vigor ecclesiasticus, e diverso occurrunt leges mundanae a Christianis imperatoribus Spiritu sancto inspirante promulgatae, quibus praecipitur ut triplo componantur omnes sacerdotum injuriae. Gloriosi quoque imperatoris Karoli luce clariora extant capitula, in quibus continentur hujusmodi scripta: « De vocationibus, quas faciunt episcopi, praecipimus ut, qui eas neglexerit, tripliciter componat. Quod si excommunicatus ad satisfactionem venerit, canonice suscipiatur. »
 
 
-[0821A] {#pl.142.0821a}
+[821A] {#pl.142.821a}
 His ita expensis, si vultis nosse qualiter tripla fiat compositio, paucis intimabo. Omnis injuria cujuscumque senioris vel advocati, sive despectus seu contemptus, excepto regis et sacerdotum, ·LX· solidis, id est pretio trium librarum multatur. Multiplicatus igitur ternarius per ternarium excrescit in novenarium. Haec est lex primae vocationis episcopi, si spreta fuerit. Novenarius vero ductus per trigonum, reddit vicesimum et septimum numerum. Consequenter ergo haec est lex secundae injuriae. Vicesimus quoque et septimus numerus, per trigonum auctus si fuerit, in octogenarium et unum numerum exsurgit. Et haec est lex injuriae sacerdotalis tertiae. Si quis vero, quod absit! jugo diaboli mancipatus, culpis suis exigentibus, secundum mandatum Domini nostri ut ethnicus et publicanus ab ecclesia fuerit ejectus, et juxta Apostolum, Sathanae, ut spiritus salvus sit in die Domini, in interitu carnis traditus, ad Ecclesiam catholicam reverti voluerit: in primis, ut dictum est, sacerdoti satisfaciat; et sic demum paenitendo reconciliationem, ut mos est ecclesiasticus, obtineat. Valete.
 
 ### OPUSCULUM XI.
 
 
-[0822A] {#pl.142.0822a}
+[822A] {#pl.142.822a}
 OPUSCULUM XI.
 
 
-[0821] {#pl.142.0821}
+[821] {#pl.142.821}
 Desiderabilibus maximaque veneratione suscipiendis Masciacensis coenobii fratribus, gratia Dei non suis meritis, abba Ingo 21 donum perfectae caritatis, et bravium aeternae remunerationis.
 Variis hujus saeculi perturbationibus, karissimi fratres, commoti et diversis malis afflicti, causam eorumdum malorum debemus agnoscere, et cognitam auxiliante Dei misericordia evitare. Causam prosperitatis et adversitatis Spiritus sanctus demonstrat his verbis: « Justitia elevat gentem, miseros facit populos peccatum. » Peccatum, quo miseri efficimur, hoc esse credibile est, quod, cum fide simus Christiani, destruimus proh dolor! factis aliquando professionem monachi. Et quia beatitudini sempiternae felicitatem praeponimus temporalem, et illam nisi resipiscamus perdimus, et hanc quae quantulacumque posset esse, si recti esse vellemus, non adprehendimus. Quia ergo vindicta Dei et in hac vita temporaliter incipit, et usque ad alteram, quae finem non habet, nisi conversio subveniat, pertendit, sive praelati sive subjecti omnem deponamus excusationem. Et cum sibi unusquisque nostrum sit conscius in quibus maxime Deum offendit, communiter eum et oboedienter audiamus monentem: « Redite, praevaricatores, ad cor. Itemque: Lavamini, mundi estote, auferte malum cogitationum vestrarum ab oculis meis; quiescite agere perverse, discite bene facere, » ut per paenitentiae salubrem cursum perveniatis ad indulgentiae tutissimum portum. Ita valebimus non solum effugere mala praesentia, verum etiam bona sperare ventura. Dediscamus sola carnalia appetere, de consequendis spiritalibus aliquando cogitemus.
 
 
-[0821C] {#pl.142.0821c}
+[821C] {#pl.142.821c}
 Et ut nostrae cupiditates temperentur, et modum aliquem teneant, veniat nobis in memoriam celer eorum transitus, quos in dignitatibus hujus saeculi admodum florentes vidimus, nec obliviscamur quod eos cottidie sequimur. Ad mortem enim sine intermissione properamus. Repetamus mores quibus hactenus ordo monasticus crevit et viguit. Nullae sint fictiones, nullae conspirationes inter nos qui patrem invocamus Deum; quibus dicunt pontifices: Pax vobis; et pro quibus omnes concorditer orant sacerdotes: Da propitius pacem in diebus nostris, et: Pax Domini sit semper vobiscum; et quibus polliceri Deus dignatur: « Beati pacifici, quoniam filii Dei vocabuntur. » Illa comminatio ejus non videatur nobis contemptibilis: « Vae illi, per quem scandalum venit! » ne forte, quod ipse avertat, sola vexatio, ut ait Esaias, det aliquando intellectum auditui, ut, infelici experimento, quod nunc non credimus, aut nos nescire fingimus, in tormentis positi sentiamus.
 
 
-[0822B] {#pl.142.0822b}
+[822B] {#pl.142.822b}
 Illud autem neminem nostrum fugiat, a doctissimis viris usque ad nostram aetatem probatum et creditum, quia per concordiam parvae res crescunt, per discordiam vero maximae dilabuntur; ne forte, dum cupimus nostra securius tenere, vel ad transitoria capienda felicius conscendere, justo Dei judicio ruina nos labentis saeculi, quam nostris discisionibus praeparamus, involvat, et in perniciem animae et corporis pertrahat. Haec nostrae humilitatis quantulacumque admonitiuncula, praesenti tempori congrua, dum ad vos, dulcissimi patres vel fratres, pervenerit, volo ut in conventu fratrum recitetur, ut per illam cunctis fratribus parvitas nostra ad memoriam revocetur. Spero enim, omni dubitatione submota, peractis diebus festis Dominicae resurrectionis, si Deus vitam concesserit, me apud vos futurum, ac penes vos aliquandiu moraturum. Valete.
 
 ### OPUSCULUM XII.
 
 
-[0822D] {#pl.142.0822d}
+[822D] {#pl.142.822d}
 OPUSCULUM XII.
 
 
-[0823] {#pl.142.0823}
+[823] {#pl.142.823}
 Quod omnis homo ad amandum et colendum Deum creatus sit, testatur his verbis Ecclesiastes in fine sui sermonis: « Deum time, et mandata ejus observa, hoc est omnis homo; » id est, ad hoc creatus est omnis homo, ut Deum timeat et mandata ejus observet. Verus quoque concionator noster Dominus Jesus, inter cetera melle dulcissimo dulciora, talia suis discipulis profert affamina: « Quod vobis dico, omnibus dico, vigilate; » et: « Timete eum qui potest animam et corpus perdere in gehennam. » Qui etiam adpropinquans passioni, unanimitatis patientiam servare eos sic docuit: « Mandatum novum do vobis ut diligatis invicem, sicut dilexi vos. » Et ascendens in coelum, orando Patrem, intulit dicens: « Non pro his rogo tantum, sed pro eisqui credituri sunt per verbum eorum in me, ut et ipsi in nobis unum sint. » De sectatoribus quoque hujusmodi Lucas in Actibus apostolorum dicens, taliter intonuit: « Multitudinis autem credentium erat cor unum et anima una, et erant illis omnia communia. » Igitur dum per multa annorum curricula istis et his similibus sancta electorum Ecclesia ab apostolis fundata polleret virtutibus, omnium bonorum invidus diabolus, malignum virus adinventionis suae in haereticorum mentes fundens, discidia inter fideles ebullire fecit, et unanimitatis virtutem in quantum potuit perturbavit. Sed sancta Ecclesia supra firmam petram, id est Christum, bene fundata, nullis haereticorum perturbationibus concuti potuit, quae, Spiritu sancto doctorum spiritalium pectora perlustrante, inmobilis permansit.
 
 
-[0823B] {#pl.142.0823b}
+[823B] {#pl.142.823b}
 E quibus legislator Benedictus, unanimes congregare studens in Dei domo, scripsit monachorum regulam, discretione praecipuam, sermone luculentam, in qua evidenter ostenditur quanta sit unanimitatis virtus. Quia vero, ut Apostolus ait, non omnium est fides, tamen omnium beneficium est in fratres. Licet sancta universalis Ecclesia diversis in ordinibus distributa sit, tamen unius caritatis visceribus enutritur et gubernatur. Cujus amore succensa humilis congregatio sanctorum apostolorum Petri et Pauli, sanctorum quoque apostolorum Saviniani et Potentiani 22 sociorumque eorum Senonensis vici, desiderat fraternitati suae conprovinciales presbyteros, seu quoslibet fideles, ad hoc opus suscipiendum idoneos sibi conecti vinculo caritatis, non solum corporaliter verum etiam spiritaliter; eo videlicet tenore ut, si aliquis ex illis in infirmitatem deciderit, ab abbate vel a fratribus, more ecclesiastico, seu a ceteris conpresbyteris visitetur; et, si defunctus fuerit, ab unoquoque monacho sacerdote, seu a ceteris presbyteris pro salute animae ejus septem missae canantur; in conventu vero fratrum post primam horam diei, ante quam litania agatur, psalterium ex integro decantetur.
 
 
-[0824A] {#pl.142.0824a}
+[824A] {#pl.142.824a}
 Pro talione vero hujusce rationis, id quod praescriptum est fieri pro presbyteris, similiter fiat pro monachis ab ipsis presbyteris vel monachis. Et per singulos annos, sicut in festivitate omnium sanctorum jejunium neglectum, sive festivitas neglecta fuerit, persolvitur; sic in prima subsequenti die commemoratio omnium fidelium defunctorum, causa karitatis Dei, in eodem monasterio ab abbate vel a fratribus conprovincialibus sollempniter agatur, eleemosyna publica in pauperes, et refectione karitatis corporaliter subsequente. Et ut haec exhortatio perpete ( ita cod. ) vigeat, praesentium fratrum nomina adnotamus; et ut deinceps defunctorum fratrum nomina designentur, obnixe precamur. Ea ratione firma, ut more ecclesiastico postquam exhortatio orationis post offertorium missae a presbytero facta fuerit, subdiaconus retro altare stans virorum familiarium nomina et mortuorum loco opportuno recitet.
 
 
-[0824B] {#pl.142.0824b}
+[824B] {#pl.142.824b}
 Praeterea sciendum est quod si difficultas, aut loci aut temporis, aut cujuslibet rei, visendi infirmum venerit, unusquisque in suo loco, sicut supra dictum est, solatium fraternae karitatis illi persolvat; et si obierit, similiter faciat. Et si monachos taeduerit cantare psalterium, agant missam pro mortuo in conventu fratrum. Ipsa die qua testamentum istud in capitulo sancti Petri per textum sancti Evangelii alternatim confirmatum est, sancitum est ut a duodecim presbyteris ex his qui foris sunt singulae missae in unaquaque hebdomada per singulos apostolos decantentur; et in conventu monachorum in omnium apostolorum veneratione semel in hebdomada missa agatur. Ceteri vero presbyteri vel fratres per unamquamque hebdomadam pro animabus omnium defunctorum fidelium unam missam cantent singuli, quatinus illis a Deo requies donetur, et nobis pacis tranquillitas, et terrae fertilitas, apostolorum interventione, et vitae felicitas conferatur.
 
 
-[0825A] {#pl.142.0825a}
+[825A] {#pl.142.825a}
 Qualiter ea, quae praedicta sunt, agenda sint.
 Convenientibus fratribus in unum, finita lectione, dicatur ab abbate: Flectamus genua. Et finita oratione dicatur: Levate. Deinde adstantibus omnibus dicat abbas, praemissa salutatione, id est Dominus vobiscum, hanc orationem:
 Deus qui corda fidelium sancti Spiritus illustratione, etc., ut in hodierna liturgia. Item aliam: Deus, cui proprium est misereri semper et parcere, etc., ut in h. l. Denique aliam: Praesta, quaesumus, omnipotens et misericors Deus, cunctis fidelibus defunctis veniam, viventibus indulgentiam; ut, te largiente, pariter ad vitam pervenire mereamur aeternam. Per etc.
@@ -306,20 +305,20 @@ Deus qui corda fidelium sancti Spiritus illustratione, etc., ut in hodierna litu
 ### OPUSCULUM XIII.
 
 
-[0826A] {#pl.142.0826a}
+[826A] {#pl.142.826a}
 OPUSCULUM XIII.
 
 
-[0825] {#pl.142.0825}
+[825] {#pl.142.825}
 Didascalo sanctae Aurelianensis Ecclesiae, et monasterii sancti Aviti archimandritae Ayrfredo, nec non Hugoni sanctae matris Ecclesiae Senonensis archidiacono, misericordia Dei indignus frater Odorannus orationum fidelium munus.
 Si, cum gyrovagis diversorum cellas circuiens, gulae illecebris et propriis voluptatibus deservirem, aut cum bubulcis durissimo vomere glebas vallium gelu urente et aestu verterem, fortassis nemo invideret. Quia vero, in coenobio residens, subtilium rerum quae sunt, et quae inmutabilem sui essentiam sortiuntur, investigare diligenter veritatem cupio, maledicta et obprobria ab aemulis sustineo, erecta quasi ex quodam praecipiti mente profundo, eorum respondere detractioni compellor. Quorum quia, ut in lamentatione mea scripsisse me recolo, magis elegi reprobis reticere quam respondere, nequaquam responsum darem, nisi, arcuato ictu me confodere nitentes, sibi ipsis miseri venenata lingua mortiferum anthropomorphitarum virus inferrent. Itaque dum mihi, invidia stimulante, a veritate desipientes, quod, de Deo male sentiens, manibus detruncatum vel quibuslibet membris debilitatum, quod absit! illum dixerim obiciunt, in jam dictam haeresim, Deum corporalibus liniamentis conpactum esse asserentes, praecipites corruunt. Quibus e diverso occurrit beatus Augustinus ferendo catholicae fidei antidotum, De Deo, inquiens, nihil corporaliter effigiatum credendum est 23 .
 
 
-[0826B] {#pl.142.0826b}
+[826B] {#pl.142.826b}
 Sequitur in codice hymnus prosaicus, sive ut Graeci loquuntur canon, cum tonis musicis in laudem SS. Saviniani, Potentiani atque sociorum, cujus auctor videtur ipse Odorannus, quandoquidem nomen suum ipse deinde apponit in codice, ut infra videbimus. Pretiosam arcam S. Saviniano fecisse Odorannum, jussu et impensis regis Roberti et reginae Constantiae, narratur in Annalibus Bened. ad an. 1016, 1025, 1028, ob solemnem reliquiarum ejus translationem, quo tempore tunc etiam hymnum ab eo scriptum fuisse opinor. Caeteroqui universum illum honorem sanctis martyribus impensum, ductamque supplicationem, nemo luculentius scripsit quam ipsemet Odorannus in Chronico ad an. 1031.
 
 
-[0825] {#pl.142.0825}
+[825] {#pl.142.825.2}
 IN SANCTUM SAVINIANUM SOCIOSQUE EJUS.
 
 ### HYMNUS.
@@ -327,29 +326,29 @@ HYMNUS.
 Sancte Saviniane, martyr Christi pretiose, una cum tuis sociis, quaesumus, ora pro nobis. Evovae. O mirum tirocinium Senonensis Ecclesiae praesulum, quo ovile daemoniis mancipatum pastorem recognovit pastorum! O decus pontificum, et honor certantium, nobis famulantibus non denegetis vestrum subsidium! Gratuletur temporaliter fidelium turba sanctorum, Saviniani ac Potentiani celebrando sollemnia Hierusalem aeternalis, pro quorum tripudio Christum laudans exultat. Regem regum omnium collaudemus Dominum, qui sibi Savinianum praeelegit sanctissimum, atque Potentianum coheredem fecit suum. Savinianus pontifex Hebraeus fuit genere, et ex Christi discipulis, quos binos jussit progredi. Hic priscae legis edoctus erat valde dogmatibus. Ab ore quoque Domini verba salutis didicit. Conexit huic caritas, sociavitque probitas viros praeclari meriti rectae fautores fidei; qui, Christi facti praevii, miraculis et praeclui, cum ceteris discipulis pacem ferebant populis. Evovae. Christus ut astra petiit, apostolorum principi probi viri sunt additi, parentes ejus monitis. Adepta sede cathedrae urbis Petrus Romuleae, Savinianum convocat, hortans ut Gallos adeat 24 . Evovae. Gloriosis martyribus Christi Saviniano atque Potentiano sollemnia celebremus, qui Galliam Senonis ab errore revocantes, dato proprio sanguine, caelestia meruerunt. Regi regum Christo Domino munus acceptabile perditi populi reportantes, caelestia, etc. Sanctus princeps Ecclesiae Petrus hos admonuit in Gallia divini verbi semina spargere, cujus imperio hanc arcu fidei expetierunt. Famosam urbem Senonum diaboli abstrahunt a cultura, et pro vera ac catholica fide, hanc arcu, etc Dum devotus archipraesul Savinianus oppidum Senonum adisset armis spiritalibus undique munitus, infidelium animos ad amorem sui convertit, eorumque cervicibus jugum Christi suave et onus leve indidit. Nefanda siquidem paganorum conamina contrivit, et de hostibus feliciter triumphavit. Superni quippe pneumatis insignitus praesagio, summus antistes adiit Senonensem mox metropolim. Evovae.
 
 
-[0827A] {#pl.142.0827a}
+[827A] {#pl.142.827a}
 Virtutis cujus specimen electi Christi milites praeclarus Potentianus Altinusque prosequuntur. Evovae. Insistunt porro conatu magnanimo gentilibus, destruentes phanatica, firmantesque Christi jura. Evovae. Miratur cohors profana inauditum Christi dogma, atque venisse celebres sapientiae proceres. Evovae. Hinc fulgente praeconio miraculorum plurimo, certatim petunt populi baptisma Christi consequi. Evovae. Horum antiquis triumphis se dolens hostis opprimi, saevis improborum dolis athletas Christi perimit. Evovae. Pauper spiritu Savinianus, et locuples pinguedine terrae Senonum populus, dum in via hujus peregrinationis sibimet obviantes concordarent, utrisque cooperatus est Dominus; illi instruendae veritatis et fidei constantiam, huic credendi et obsecundandi conferens efficaciam. Utrisque, etc. Inclytum Potentianum praesulem, piumque Altinum Dei verbi comministrum mittit Roma aurea. Hi simul pro Deo exquisita perferunt supplicia, exemplum patientiae et virtutis in summo pontifice cernentes. Hi simul, etc. Laudabilis Potentianus genera tormentorum ultro currens, fide tandem roboratus in Christo, cervicem praebet, animam sanguine laureatus Domino reddens. Corpus ejus, bestiis et avibus expositum, sola Dei providentia permansit intactum. Animam, etc. Gloriosus athleta Domini Savinianus pontifex, feliciter pro Christo multos agones perpessus, tandem paganorum mucrone, ut diu optaverat, jugulari non differens, rebus humanis exemptus ad laborum praemia demigravit. Accitus namque in eorum pestilenti concilio, ac capitali sententia dampnatus pro Christo, rebus, etc.
 
 
-[0827D] {#pl.142.0827d}
+[827D] {#pl.142.827d}
 O felix et digna laude sanctorum momentanea passio, facta fidelibus populis salutis reparatio! Evovae. Beato Saviniano gratulante in milibus populi ad baptisma pervolantibus, anguis veternus ministros erroris sui in sanctum antistitem excitavit. Dum cernit cultus simulacrorum et laqueos sui machinamenti denodare hostis antiquus, ministros, etc. Egregius Savinianus, in agone decertans, novissima diro impiorum mucrone pro Domino subiit egregie tradito capite, illico caelos scandens praemia laborum consequi meruit. Funus ejusdem fidelium discipulorum manibus infertur mausoleo. Praemia, etc. Hodie beatus Savinianus cum collegio fratrum cucurrit mundi certamina; hodie fuso sanguine sumpsit palmam gloriae; hodie carne solutus in caelum sequitur Agnum Dei Filium. Mirabile et beatum decus sanctorum, in caelis coronabile, et in terris venerabile! Hodie carne solutus, etc.
 
 
-[0828A] {#pl.142.0828a}
+[828A] {#pl.142.828a}
 Athletam Domini Savinianum per iter martyrii gradientem sequitur grata amicorum clientela, sanctus videlicet Potentianus, aeque nobilis Altinus, inclytus Eodaldus, et sanctus Serotinus. Mortis namque ab impiis discrimine multati, martyrii gloriam assequi meruerunt. Sanctus, etc. Gloria Patri et Filio et Spiritui sancto. Messis cultores Domini, Savinianus et Potentianus inclyti, reportarunt semina a Christo data duplicia. Evovae. Hi karitatis geminae resplendentes munere, Dei amore et proximi enituerunt plenissime. Evovae. In medio luporum agni positi a Domino sancti martyres Christi, sacculum et peram ceteraque xenia spreverunt pro Christo mente promptissima. Evovae. Rutilantes miraculis reversi sunt iidem sancti discipuli congaudentes ac dicentes Domino: Ecce nobis subjiciuntur daemonia in virtutis tuae potentia. Evovae. Nolite, inquit Christus, gaudere quod dominamini spiritibus, sed gaudete quia nomina vestra scripta sunt in caelis. Evovae. O clarissima martyrum gemma, Saviniane, veniam nobis obtine tua sancta intercessione, et subveni in angustiis et afflictione. Da nobis, martyr pie, auxilium de quacumque tribulatione, et subveni. Gloria Patri et Filio et Spitui sancto. Hodie athleta Domini gloriosus, Savinianus pontifex, grata amicorum clientela prosecutus, ad laborum suorum praemia demigravit; cujus apud Deum pia intercessio absolvat nos ab omni periculo! Evovae.
 
 
-[0828C] {#pl.142.0828c}
+[828C] {#pl.142.828c}
 Celebri laudum jubilo persolvamus odas Christo, recensentes gloriosum Saviniani trophaeum, ejusdem quoque clientum triumphale tripudium; horum precatu, caelico quo fruamur subsidio. Egregius triumphator Savinianus cum caterva sociorum tormentis insequitur, capite plectitur; quibus superatis, exultant sine fine in conspectu Dei.
 
 
-[0828D] {#pl.142.0828d}
+[828D] {#pl.142.828d}
 FINIS HUJUS OPERIS ET ADMONITIO LECTORI.
 
 
-[0827] {#pl.142.0827}
+[827] {#pl.142.827}
 Auctore et gubernatore Deo, hunc, licet vigente ingenio, tamen jam caligante oculo et frigescente articulo, librum Odorannus paene sexagenarius exaravit monachus. Vos qui legitis, orate pro eo.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Acephalus est prologus in codice. Ut autem haec prima verba intelligamus ascribo glossam superpositam: humore subcutaneo tumescunt, sive incrassantur pedes, capilli capitis fluunt, vel venerius calor tepescit. Glossa: deficiat spiraculum cordis. Glossa: volubilitas intestinorum, stomachus. Loquitur cum abbate. Nimirum utrique erat familiaris Odorannus. V. Mabillon. Annal. Bened. ad. ann. 1028. Erat autem Leuthericus archiep. Senon. Exstant haec in Fortunati editionibus. Sequens legis Romanae tractus non exstat in ejusdem legis editione apud Cancianum tom. IV, ubi liber IX legitur p. 490-494. Similia tamen his dicuntur in Cod. Theodos. IX, 1, 19. Ob hoc Odoranni opusculum intelligendum, nihil magis proderit quam conferre, praeter Boethium, Euclidis introductionem harmonicam, inter auctores music. antiq. a Meibomio editos. Nempe Ecclesiae Senonensis, ab anno 1032. Haec et sequentia vocabula recitantur etiam ab Euclide, p. 3, nec non a Boethio. lib. I, cap. 20 usque 25. Glossa in codice: Magadam, quam nos sesquisphaerium, id est quartam partem sphaerae, dicimus, nominant. In margine scilicet Odorannus. Supra, col. 809, Patrem patriae dixit Boethium. Pronomen generale ponitur pro nomine speciali, ut fit in formulis. Item ut in praecedenti. Animadvertimus in hoc et sequente opusculo morem ac formulam tunc in Gallia vigentem episcopos proclamandi. Diversam aliam dat Acherius Spicileg. ed. nov. t. III, p. 379. De Gilduino archiep. Senon in Annal. Bened. ad an. 1032 et seqq. Hinc videmus hujus scripti aetatem, nempe regnum Henrici I, qui patri Roberto, de quo Odorannus in prologo, successit anno 1031. Quasi summum clavigerum. Sed malim arciclavum, arcae claves habentem. Hic enim Mainardus thesaurarius erat Ecclesiae Senonensis. Vide Annal. cit. ad an. 1032. De hac Burgundionum haeresi diligentius disquiri velim. De hoc Mabillonius Annal. Bened. ad an. 1014: Ingo, vir magnae nobilitatis in saeculo, Rotberti regis in schola Gerberti collega, quem abbatia S. Martini Masciacensis remuneratum, post abbatia S. Germani Parisiacensis inclytum saeculo reddidit, ut decebat tantum virum, inquit Helgaldus in epitome vitae Rotberti regis. Non tamen monachorum suorum mores ita componere valuit, quin post ejus obitum emendatione indiguerint. In Chronico Clarii monachi Ingo regis consanguineus dicitur, factus abbas S. Petri Vivi anno insequenti. » En occasio qua Odorannus, qui monachus erat S. Petri Vivi, scripsit hanc epistolarem adhortationem nomine Ingonis, qui male moratos monachos regendos susceperat. Recole pontificum Rom. Vitas. Quoniam vero Vitarum harum mentio hic incidit, placet nunc locum quemdam in Soteris PP. Vita aliquantum illustrare. Dicitur ibi: Hic papa constituit ne uxor habeatur legitima, nisi per sacerdotem benedicatur. Undenam haec tam prisca auctoritas sumpta fuit a biographo? Certe in Isidorianis Soteris epistolis deest, sed tamen adest in prima Isidoriana Evaristi. Puto nostrum biographum sumpsisse a Burchardo, lib. IX, cap. 7, qui reapse Soterem pro Evaristo citat. Auctor quidem vetus Vitarum pontificum, quem vulgo dicimus Anastasium, sententiam illam seu legem Soteris non recitat. Quia tamen apud ipsum Anastasium in S. Silvestri Vita jubetur fieri episcopus, qui sit unius uxoris vir a sacerdote benedictae; hinc merito licet arguere canonem Silvestro vetustiorem exstitisse de nuptiis Christiano more copulandis, quo fretus idem Silvester legem suam tulerit de episcopo nonnisi ex hujusmodi nato nuptiis assumendo, quasi non essent eae piae et Christianae, nisi a sacerdote benedictae fuissent. Sic cessat in codice hoc opusculum. Et quidem hoc ipsum unice scriptum ex toto Odoranno, sic pariter mutilum, ediderat Mabillonius in Annal. Bened. ad an. 1022, lib. LV, n. 4; quod ego nihilominus retinui, ne mea Odoranni editio hoc qualicunque frusto careret. Missos a divo Petro apostolo ex urbe Romana in Gallias ad Christum praedicandum Savinianum, Potentianum et Altinum, quibus se adjunxerunt Serotinus et Odaldus sive Eodaldus, narrat auctor Vitarum pontificum a nobis editus in hoc Spicilegio, tom. VI, p. 6. Quae autem ibi adnotavimus de Gallicanae Ecclesiae ortu ex Romana, confirmantur hoc etiam hymno, aetate Roberti regis scripto, quo praedicti viri apostolici nominatim ob eam rem celebrantur.

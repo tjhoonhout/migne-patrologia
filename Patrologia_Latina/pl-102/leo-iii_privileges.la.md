@@ -1,17 +1,17 @@
 ---
-id: pl.102.6364
-sigla: pl.102.privileges
+id: pl.102.6364.la
+work: pl.102.6364
 title: "Privileges"
-work: "Privileges"
 creator: "Leo III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102–1072B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6364.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Leo III  
 **Series**: PL 102  
 **Columns**: 102–1072B  
-
 [102] {#pl.102.102}
 Privilegia
 SANCTI LEONIS PRIVILEGIA.

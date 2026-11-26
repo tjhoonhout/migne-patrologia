@@ -1,17 +1,17 @@
 ---
-id: pl.115.4590
-sigla: pl.115.letters
+id: pl.115.4590.la
+work: pl.115.4590
 title: "Letters"
-work: "Letters"
 creator: "Eulogius of Toledo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4590.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Eulogius of Toledo  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Epistolae
 SANCTI EULOGII EPISTOLAE
@@ -27,23 +26,23 @@ SANCTI EULOGII EPISTOLAE
 ### EPISTOLA PRIMA AD ALVARUM. Martyrium duarum virginum Florae et Mariae celebrat.
 
 
-[0841] {#pl.115.0841}
+[841] {#pl.115.841}
 EPISTOLA PRIMA AD ALVARUM. Martyrium duarum virginum Florae et Mariae celebrat.
 Charissimo in Domino Jesu Christo fratri meo ALVARO EULOGIUS.
 1. Magnificavit Dominus misericordiam suam nobiscum, mi frater, et facti sumus laetantes (Psal. CXXV, 3) . Quia quibus verbum vitae in lacrymis seminavimus, in gaudio victoriae fructum metisse videmus. Videmus enim virgines nostras, debellato principe tenebrarum, conculcatis mundialium oblectamentis affectionum, accensis 2 adorearum lampadibus, obviam prosiliisse sponso ac regi coelorum. Et, quia semper se hostiam vivam, sanctam, Deo placentem praeparaverunt, ideo coelestis aulae limina adeuntes intraverunt, invitante Christo ad nuptias, cantantes canticum novum, atque dicentes: Dignus es, Domine Deus noster, accipere gloriam et honorem, quoniam redemisti nos de potestate tenebrarum, et fecisti nos condignas sortis sanctorum tuorum, et transtulisti in regnum tuum aeternum (Apoc. V, 9, 10) . Et, cum hoc gaudium universalis Ecclesia de illarum victoriis habeat, praecipue tamen ego prae caeteris quodam tripudio jucunditatis extollor, quoniam non in vacuum eis, jam pene quorumdam exprobratione 3 a gradu suo labentibus, Documentum illud martyriale porrexisse conspicio. Quia, licet ab initio mundi et vocatio et sanctificatio earum a Deo Patre nimirum processerit, habet tamen intentio nostra in earum instructione suam coram Domino mercedem repositam, qui largitionem algentis calicis remunerari promisit in nomine suo impensam (Marc. IX, 40) . Nam decimo et amplius die priusquam ad martyrium ducerentur, solam dominam meam Floram, instinctu fratris sui, judex ille iniquitatis auditioni suae advocans, post agnitam ejus invictissimam professionem, qua ipsum judicem Christi ancilla denotans, adversarium fidei intrepida responsione dejecit, in carcerem eam jussit reverti. Quapropter claustra, quibus detinebantur, ego appropinquans, quae judicis ad eam interrogatio fuerit, vel quae ad judicem responsio ejus exstiterit, dominam meam humiliter sciscitatus sum.
 
 
-[0843B] {#pl.115.0843b}
+[843B] {#pl.115.843b}
 2. Illa vero, ut erat angelico decorata aspectu (1) , supernae claritatis gratia fulgens, hilari vultu, ore pudico, jam quasi quibusdam coelestis patriae gaudiis vegetata, subridens retulit mihi: « Dum hodie judici praesentarer, praeceptor, astante haud procule contra fratre meo, illo adversario fidei nostrae, cujus persecutione in hunc lacum decidi, exquisita sum utrum eum agnoscerem. Quem ego fratrem meum esse carnalem proferens: Quare, inquit judex, iste cultor fidei nostrae probatissimus manet, et tu Christum profiteris? Respondi: Ante octennium, o judex, et ego tenebris ignorantiae occupata, paternis legibus serviens, gentilitio famulabar errori. Sed, illuminante me pietatis auctore, elegi fidem Christianorum, propter quam certare disposui usque ad obitum. Et quae est, inquit judex, hodie sententia tua, in illud quod dudum coram me professa es? Exprobrationem videlicet sui vatis abstrusis interrogationibus exprimens, qua ipsum auctorem sectae perversitatis olim amota formidine detestata sum, cum iterum e latibulis meis ad passionem regrediens, forum petii, ac judicem adii. Identidem aio, judex, quae et primo me exponentem audisti; et, si me adhuc disquisieris, ingentiora prioribus de eo referam tibi. Tunc, inflatis buccis, turgenti gutture stridentibus lingua sermonibus de interitu me comminans, in ergastulum jussit reverti. »
 
 
-[0843D] {#pl.115.0843d}
+[843D] {#pl.115.843d}
 3. Haec postquam melliflua oris sui relatione mihi domina mea retulit, verbis eam, quibus potui, confortavi, de spe promerendae coronae admonui, ejusque angelicum obtutum reclinis cervicibus adoravi; deinde precibus ejus et felicibus meritis me commendans, reverentissimis illius colloquiis recreatus, latibula carceris mei revisi. Unde, quaeso fraternitatem tuam, charissime domine, ut ad posterorum memoriam gesta passionis earum brevi tantummodo ordinare digneris stylo, ita semper illarum protegi merearis suffragio. Ipso autem die quo gloriosarum nobis relatus est sub confessione nominis Christi interitus, omnes ad orationum arma currentes, horam nonam in Dei laude persolvimus. Ac deinceps auctis tripudiis vespertinum (2) , matutinum, et missale sacrificium consequenter ad honorem et gloriam nostrarum virginum celebravimus, cunctique nos illarum patrocinio tutandos fovendosque commisimus. Et quia universorum spes non perfunctorie in earum meritis collocata est, ideo, sicuti cernitis, favens Christus earumdem victoriis et interventibus gloriosis, post sextum diem quo illae coronatae sunt, nos vinculis absolvit, et carcerali claustro exemit. Nam et quibusdam familiaribus hoc, antequam paterentur, condixerunt sororibus, ut mox, postquam Christo coronatori suo assisterent, pro nostra liberatione intervenirent. Et sic quidem illae octavo Kalendas Decembris explentes martyrium, nos tertio earumdem Kalendarum sole dimittimur: magnificantes et benedicentes nomen Dei nostri, qui confortavit in certamine sanctas virgines suas Floram et Mariam, et vicerunt; nosque per digna illarum merita liberavit in pace, qui est benedictus in saecula saeculorum. Amen.
 
 ### EPISTOLA II. AD BALDEGOTHONEM. Narrat Baldegothoni Florae sororis martyrium, cingulumque ejus ei transmittit .
 
 
-[0844C] {#pl.115.0844c}
+[844C] {#pl.115.844c}
 EPISTOLA II. AD BALDEGOTHONEM. Narrat Baldegothoni Florae sororis martyrium, cingulumque ejus ei transmittit 4 .
 EULOGIUS servus Christi charissimae in Domino Jesu Christo sorori nostrae BALDEGOTHONI salutem.
 Notum tibi sit, domina soror, quia consummavit martyrium suum in pace domina et sanctissima patrona nostra soror tua Flora octavo Kalendas Decembris, die tertia feria, hora nona, una pariter cum consocia sua beata Maria Cuteclarensi religiosa (quae inter illos priores martyres fratrem in coelum praemisit Walabonsum diaconum), perseverantes in sancta professione usque ad mortem. Inde, charissima soror, jubemus te tanta consolationis ope suffultam manere, quanta sine dubio credimus illas inter coelicolas et beatarum virginum choros collocatas manere, tenentes victoriae palmas, quotidie ante thronum agni, canticum novum cantantes, atque dicentes: Dignus es, Domine Deus noster, accipere gloriam et honorem, quia redemisti nos de potestate tenebrarum, et per gloriosum martyrii tropaeum transtulisti nos in regnum tuum (Apoc. V, 9 et 10) . Tu vero, dilectissima, stude vitam tuam dignis et Deo placitis moribus exornare, quibus in aeternum valeas cum Christo regnare, et beatarum virginum consortiis inhaerere. De caetero direximus tibi pro memoria venerabilis sororis tuae Florae cingulum, quo illa in carcere usa est. Vale in Domino, et ora pro nobis, charissima soror.
@@ -51,73 +50,73 @@ Notum tibi sit, domina soror, quia consummavit martyrium suum in pace domina et 
 ### EPISTOLA III. AD WILIESINDUM EPISCOPUM PAMPILONENSEM. Cum in Galliam iter divus Eulogius faceret, apud hunc Antistitem fuerat diversatus, qui beati Zoyli martyris Cordubensis ab eo reliquias petierat. Ejus suae peregrinationis historiam hic retexens, reliquias Zoyli et Aciscli etiam transmittit, calamitates, quas Cordubensis perpetitur Ecclesia, multorumque martyria recensens .
 
 
-[0845A] {#pl.115.0845a}
+[845A] {#pl.115.845a}
 EPISTOLA III. AD WILIESINDUM EPISCOPUM PAMPILONENSEM. Cum in Galliam iter divus Eulogius faceret, apud hunc Antistitem fuerat diversatus, qui beati Zoyli martyris Cordubensis ab eo reliquias petierat. Ejus suae peregrinationis historiam hic retexens, reliquias Zoyli et Aciscli etiam transmittit, calamitates, quas Cordubensis perpetitur Ecclesia, multorumque martyria recensens 5 .
 Reverentissimo et sanctissimo Dei ministro, domino et Patri meo WILIESINDO (1) , Pampilonensis sedis Episcopo, EULOGIUS presbyter salutem.
 
 
-[0845B] {#pl.115.0845b}
+[845B] {#pl.115.845b}
 1. Olim, (2) beatissime papa, cum dira saeculi fortuna, quae fratres meos Alvarum et Isidorum a genitali solo abducens, pene in ulteriores Togatae Galliae 6 partes apud (3) Hludovicum regem Bajoariae exsulare fecit; cum me etiam propter eos diversas adire regiones, et ignota atque laboriosa itinera subire compelleret (quoniam stipata praedonibus via, (4) et funeroso quondam Wilihelmi tota Gothia perturbata erat incursu, qui adversum Carolum regem Francorum eo tempore auxilio fretus Habdarraghmanis regis Arabum, tyrannidem agens, invia et inadibilia cuncta reddiderat) ad partes Pampilonenses diversus, putaveram me inde cito migraturum. (5) Sed ipsa iterum, quae Pampilonem et Seburicos limitat Gallia Comata, in excidium praedicti Caroli contumaciores cervices (6) factionibus comitis Sancii Sancionis erigens, contra jus praefati principis veniens, totum illud obsidens iter, immane periculum commeantibus ingerebat. Eo tempore magnam mihi consolationem Beatitudo Tua in ipsa peregrinatione exhibuit. Et vere summi magistri typum gerens, et in veritate ejus praeceptis obediens, non distulisti hospitio recreare, quem tibi vera charitas Jesu Christi commendaverat, dicentis: Hospes eram, et collegistis me (Matth. XXV, 35) . Ita thesauros meritorum apud patrem in coelis collocare studens, praebes necessaria destitutis, foves omnia, universa tutaris; adeo ut in illo exsilio meo nihil praeter affectuosam peregrinorum fratrum et destitutae familiae praesentiam suspirarem. Lugebam ego saepe, sed tu, pater, assidue consolabaris moerentem; flebam multum, sed tu pia compassione relevabas prostratum. Quandoquidem juxta Apostolum mecum infirmabaris, mecum tristabaris, plangebasque ubertim, cum ego plorarem (Rom. XII, 15, et II Cor. XI, 29) . Cumque me uno residere loco multiplex dolor non sineret, libuit mihi loca visitare sanctorum, quo dejectum summis moeroribus animum relevarem.
 
 
-[0846A] {#pl.115.0846a}
+[846A] {#pl.115.846a}
 2. Et maxime libuit adire beati Zachariae ascysterium, 7 quod situm ad radices montium Pyrenaeorum in praefatae Galliae portariis (7) , quibus Aragus flumen oriens, rapido cursu Seburim et Pampilonam irrigans, amni Cantabro infunditur; quod famosissimis in exercitatione regularis disciplinae studiis decoratum, toto refulgebat occiduo. Sed tu, pater, juvas anhelantem, et salutari consultu instruis abeuntem, pioque fratrum comitatu foves pergentem. Prius autem quam ad eumdem locum accederem, plures apud (8) Legerense monasterium commorans dies, praecipuos in Dei timore viros ibidem manere cognovi. Deinde alia atque alia loca peragrans, tandem divino munere ad illud quod saepius desiderabam perveni coenobium. Praeerat quippe ei tunc Odoarius abbas 8 , summae sanctitatis magnaeque scientiae vir, qui, ultra quam referri potest, nos digne suscipiens, omnem erga nos humanitatem exhibuit
 
 
-[0846B] {#pl.115.0846b}
+[846B] {#pl.115.846b}
 3. In illo etenim beatae congregationis collegio, quod 9 pene centenarium numerum excedebat, veluti sidera coeli, alii quidem sic, caeteri vero sic, diversis meritorum virtutibus emicabant. Florebat in nonnullis perfecta charitas Christi, quae foris mittit timorem; plerosque alto culmine extollebat humilitas, qua sese unusquisque juniore inferior reputans, imitatores praeceptorum Dei fieri contendebant. Multi etiam, cum essent corpore imbecilles, virtute tamen magnanimitatis subnixi, alacrioribus animis injunctum exercebant obsequium. Sic quoque in aliquos principatum suum obedientia (quae omnium virtutum magistra est) vindicans, suos non patiebatur exsecutores degenerare; sed supra vires grandia exercere compellebat, quoscunque suo munere illustraverat. Operabantur omnes certatim; alter alterum invitans, contendebat praecellere. Augebatur invicem ardor placendi Deo et fratribus, et unusquisque propriae artis industriam ad communem profectum exercitabat. Exercebant alii peregrinorum et hospitum diligentius curam, et, quasi declinanti Christo ad hospitia eorum, omnibus adventantibus obsecundabant. Cum vero tot essent, nullus murmurans, nemo arrogans intererat. Studebant cuncti silentio, totamque per noctem furtivis precibus incumbentes, nocturnum chaos pervigili meditatione vincebant; magna se circumspectione vallantes, ne Psalmistae denotarentur oraculis, qui ait: Dormierunt somnum suum, et nihil invenerunt (Psal. LXXV, 6) .
 
 
-[0847A] {#pl.115.0847a}
+[847A] {#pl.115.847a}
 4. Sed quid referre de sanctorum virtutibus lingua potest mortalis, qui in terris positi angelice degunt? et qui, licet inter homines conversentur, propositum vero gerunt coeleste? Cum quibus paululum commorans, cum ab eis vellem discedere, omnes solo proruunt, pro se exorare deposcunt, et cur tam cito a me desererentur, supplici prece conquerebantur. Praestabat quippe tunc mihi charissimus filius 10 meus Theodemundus diaconus comitatum, qui ab exordio itineris mei usque in ultimum inconvulsibiliter contubernio meo cohaerens, mecum totius discrimina illius peregrinationis confecit. Regredientibus ergo nobis praebent sodalitatem abbas ille venerabilis Odoarius, et Joannes praepositus 11 , per totum usque in vesperum diem colloquium de divinis Scripturis gerentes. Sic quoque ab invicem datis osculis discedentes, ad te, apostole Dei, e vestigio repedavimus, cujus informatione tanta honoris venerabilitate ab illis patribus excipi meruimus.
 
 
-[0847B] {#pl.115.0847b}
+[847B] {#pl.115.847b}
 5. Igitur cum proprium revisere arvum, piae matris Elisabeth seu sororum duarum Niolae et Anullonis, juniorisque fratris Joseph urgerer affectu; cogis ut adhuc remaneam, nec sinis abire moerentem. Sed utroque vulnere percussum cor meum tu jam mederi non poteras, cui et peregrinatio fratrum et desolatio domesticorum quotidianum afferebant lamentum. Ita de nostra charitate confusus, rogas ut, Corduham repetens, ipse (9) reliquias tibi sancti martyris Zoyli dirigerem, et hoc munere Pampilonenses populos illustrarem. Illico me satisfacere petitioni tuae respondi; et hujus rei debitorem me vobis esse in veritate promisi.
 
 
-[0847C] {#pl.115.0847c}
+[847C] {#pl.115.847c}
 6. Cumque a vobis egrederer, festinus (10) Caesaraugustam perveni causa fratrum meorum, quos vulgi opinio negotiatorum cohortibus interesse nuper ab ulterioris Franciae 12 gremio ibidem descendentibus jactitabat. Deinde, urbi appropinquans, negotiantes quidem reperi, peregrinos autem meos eorum relatione apud Maguntiam nobilissimam Bajoariae civitatem exsulasse cognovi. Et verum fuisse hoc negotiatorum nuntium, regredientibus Deo fautore succedenti tempore ab interiori Gallia fratribus nostris, didicimus.
 
 
-[0847D] {#pl.115.0847d}
+[847D] {#pl.115.847d}
 7. Aliquandiu vero apud Seniorem Pontificem, qui tunc rectis vitae moribus eamdem urbem regebat, demorans, postea (11) Complutum descendi, raptim per Segontiam transiens civitatem, in qua tunc praesulatum gerebat vir prudentissimus Sisemundus. Et, cum ab antistite Complutensi Venerio digne susciperer, (12) post quintum diem Toletum reverti, ubi adhuc vigentem sanctissimum senem nostrum, faculam Spiritus sancti, et lucernam totius Hispaniae (13) Wistremirum episcopum 13 comperi, cujus vitae sanctitas, totum orbem illustrans, hactenus honestate morum celsisque meritis catholicum gregem refovet. Multis apud eum diebus degimus, ejusque angelico contubernio haesimus.
 
 
-[0848A] {#pl.115.0848a}
+[848A] {#pl.115.848a}
 8. Cumque in domum me revocassem, cuncta incolumia reperi, genitricem scilicet binasque sorores, et ultimum nostrorum omnium aetate Joseph, (14) quem saeva tyranni indignatio eo tempore a principatu dejecerat. Suscipit peregrinum suum destituta familia, et quasi e sepulcro suscitatum laetantibus animis gaudet revisisse post longum tempus Dominum. Ego vero semper in omni colloquio meo te patrem 14 extollens, semper inter familiares sermocinationes tuam beneficentiam recolens, semper tuae charitatis affectum corde gestans, mentis ulnis amplector.
 
 
-[0848B] {#pl.115.0848b}
+[848B] {#pl.115.848b}
 9. Et quia, intercedente terrarum prolixa capedine, multis ab invicem disparamur spatiis, obstante quoque alio chaos immane, quo ego Cordubae positus sub impio Arabum gemam imperio, vos autem Pampilona locati, (15) Christicolae principis tueri meremini dominio, qui semper inter se utrique gravi conflictu certantes, liberum commeantibus transitum negant; inde est, vel quod non debitum vestrae bonitati dependimus famulatum, vel quod non pio desiderio vestro satisfecimus in transmissione reliquiarum, seu quia non quibuscunque tales tantasque opes committere duximus ratum. Nunc autem, quia, Deo dispensante, 15 Donus (16) Galindo Enniconis ad propria remeans, suos revisere fines exoptat, per ipsum vobis praefati martyris reliquias destinavimus. Sed et sancti Aciscli, quas a nobis non postulastis, transmisimus, ut vos sponsionis vestrae votum feliciter adimplentes, (17) eorum beatae memoriae construendo basilicam, nobis Deo fautore propter hanc obedientiam patrocinium illorum occurrat ad veniam, Christo vobis omnia repensante atque donante, quae in nobis egistis, et quae erga nos operati estis; quem vestrum in nos olim exhibitum non latet obsequium, et pia remuneratione centuplicatum vobis valet rependere commodum, qui dixit: Qui vos recipit, me recipit; et qui vos spernit, me spernit; et qui recipit prophetam in nomine prophetae, mercedem prophetae accipiet; et qui recipit justum in nomine justi, mercedem justi accipiet (Matth. X, 40, 41) . Cuncta tibi, Pater, reposita sunt coram Domino. Omnia apud illum, quae piis laboribus tuis debentur, salva et incolumia perseverant, recipienda ab eo tempore necessario cum justus judex advenerit, unicuique reddere pro qualitate laborum, aut praemium aut supplicium.
 
 
-[0849A] {#pl.115.0849a}
+[849A] {#pl.115.849a}
 10. 16 Denique, beatissime Pater, nolumus vos ignorare tribulationem nostram, quam his diebus nostro praepediente 17 deliquio sustinemus, ut solito nos propensius orationum clypeo defendentes, vestrae intercessionis irrepudiabili merito, quod multum apud Dominum valere confidimus, e profundo taediorum labyrintho erui mereamur. Etenim anno praesenti, qui est aera octingentesima octuagesima nona, exardescens saevus adversus Dei Ecclesiam furor tyrannicus omnia subvertit, cuncta vastavit, universa dispersit, retrudens carcere episcopos, presbyteros, abbates, Levitas, et omnem clerum, et quoscunque illa tempestate capere potuit, ferro devinctos, quasi mortuos saeculi subterraneis specubus immersit. Inter quos ego ille peccator amabilis vester devinctus sum, et una pariter omnes horridos ergastulorum luimus squalores. Viduavit Ecclesiam sacro ministerio, privavit oraculo, alienavit officio, et non est in hoc tempore nobis oblatio, neque sacrificium, neque incensum, neque locus primitiarum, quo possimus placare Dominum nostrum; sed in anima contrita et in spiritu humilitatis reddimus Christo vota laudationis, ita ut a conventu desinente psalmodiae cantu, resonent penetralia carceris murmure sancto hymnorum. Quae omnia prudenti relatione domnus Galindo vobis enucleatim poterit enarrare; quia nos partim moerore depressi, partim fastidium impolitae orationis vitantes, suis limitibus schedulam coarctavimus, ne in modum commentarii brevitas transiret epistolaris.
 
 
-[0849C] {#pl.115.0849c}
+[849C] {#pl.115.849c}
 11. Propter futurarum autem generationum saecula illustranda, et ut expertes nostrarum tribulationum et aerumnarum non fierent, saltim vel pauca e plurimis perstringamus. Quidam enim presbyterorum, diaconorum, monachorum, virginum, et laicorum repentino zelo divinitatis armati, in forum descendentes, hostem fidei repulerunt, detestantes atque maledicentes nefandum et scelerosum ipsorum vatem Mahomat; et hoc modo contra eum animosum spiritum erigentes, testimonium protulerunt: « Virum hunc, quem vos summa veneratione excolitis, et cujus sectam praestigiosam, instinctu daemoniorum elicitam tanto honore suscipitis, magum, adulterum, et mendacem esse cognovimus, ejusque credulos aeternae perditionis laqueis mancipandos confitemur. Quare ergo vos, cum sitis homines prudentissimi, talibus sacrilegiis communicatis, et non potius Evangelicam veritatem intenditis? »
 
 
-[0850A] {#pl.115.0850a}
+[850A] {#pl.115.850a}
 12. Haec et his similia, prout Spiritus dabat eloqui eis, in conspectu regum et principum confitentes, omnes gladio vindice interempti sunt. Quorum decisa corpora stipitibus suspendentes post aliquot dies igne cremarunt, eorumque cineres fluvialibus aquis perdendos merserunt, pleraque vero inhumata prae foribus palatii relinquentes, volucribus canibusque devoranda exposuerunt, adhibitis custodiis militum, ne quis Christianorum, intuitu humanitatis, carnibus nudata cadavera sepeliret, sicut scriptum est: Posuerunt mortalia servorum tuorum escas volatilibus coeli, carnes sanctorum tuorum bestiis terrae; effuderunt sanguinem eorum velut aquam in circuitu Hierusalem, et non erat qui sepeliret (Psal. LXXVIII, 2, 3) . Quorum nomina diesque allisionum in fine epistolae digeremus. Hujus rei causa nos devincti manemus, propter hoc compediti existimus: nostro deputantes instinctui, nostraeque informationi ascribentes quidquid illi divinitus illustrati egerunt. Unde, quaesumus ut suffragia orationum vestrarum in defensionem nostram adhibeatis, nostrumque carcerem omnibus monasteriis vestris innotescere faciatis, et ut proni pia exoratione invigilent jubeatis; ita post peractum luctamen mundi de aeterno praemio exsultetis.
 
 
-[0850C] {#pl.115.0850c}
+[850C] {#pl.115.850c}
 13. Sane salutationum officia, quae dudum, alias 18 proferendo, omisimus, nunc cernua mente persolvimus vosque feliciori serie temporum vigere exposcimus. Petentes ut, salva honoris vestri reverentia, non dedignemini nobis salutare amabiles et charissimos patres nostros, id est Fortunium Legerensis monasterii abbatem, cum omni collegio suo, Athilium Cellensis monasterii abbatem, cum omni collegio suo, Odoarium 19 Serasiensis monasterii abbatem, cum toto agmine suo, Scemenum Igalensis monasterii abbatem, cum omni collegio suo, Dadilanem 20 Hurdaspalensis monasterii abbatem, cum omni collegio suo. Salutamus etiam caeteros patres, quos in peregrinatione nostra tutores et consolatores habuimus, omnemque scholam dominicam in osculo sancto.
 
 
-[0851A] {#pl.115.0851a}
+[851A] {#pl.115.851a}
 In nomine Domini, regnante in perpetuum Domino Jesu Christo, anno Incarnationis ejus octingentesimo quinquagesimo, aera octingentesima octuagesima octava, decimo quarto Kalendas Maias, Per fectus presbyter occubuit.
 Sequenti vero anno, qui nunc est, aera octingentesima octuagesima nona, tertio Nonas Junias, Isaac monachus decidit, post quem Sancio Laycus de oppido Albensi, Nonas Junias, in hac ipsa aera, martyriali obitu triumphavit.
 
 
-[0851B] {#pl.115.0851b}
+[851B] {#pl.115.851b}
 Deinde Petrus presbyter, Walabonsus diaconus, Sabinianus, Wistremundus, Habentius, et Jeremias monachi, uno die unaque hora, septimo Idus Junias, in aera supradicta interempti sunt.
 
 
-[0852A] {#pl.115.0852a}
+[852A] {#pl.115.852a}
 Sisenandus vero diaconus decimo septimo Kalendas Augustas eadem aera prostratus est.
 Paulus diaconus decimo tertio Kalendas Augustas, aera qua supra, allisus est.
 Theodemirus monachus, octavo Kalendas Augustas, eadem aera, occisus est.
@@ -125,5 +124,5 @@ Isti sunt qui tradiderunt corpora sua in morte propter testimonium veritatis, ut
 Data decimo septimo Kalendas Decembris per Galindum Enniconis virum illustrem, aera octingentesima octuagesima nona 21 .
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 Nonnullas tantum S. Eulogii epistolas hic repraesentamus, cum caeteras suis propriis locis ediderimus, illis opusculis praefixas quorum occasione scriptae sunt. Hoc est, palmarum et gloriae triumphalis. Diximus de hac voce in ipso martyriali Docum. (Schol. num. 2) Manifestum autem est, quam Servatoris nostri parabolam respiciat. [MORAL.] Hoc nimirum est, quod retro jam in ipso ad has virgines opere (Schol. num. 4) adnotavimus. [MORAL.] Cum jam omnia fusius et narrata sint, libro secundo (id est lib. II Memor. cap. 8, quod nunc sigillatim editum est sub hoc titulo: Vita et Passio SS. Florae et Mariae ) et Epistola superiore, atque utrobique, quae necessaria visa sunt, adnotata; nihil hic reliquum fuit quod scholiis indigeret. [MORAL.] Titulos in hac et in caeteris epistolis, quemadmodum in veteri codice fuerunt, reliquimus. Et hic ille Wiliesindus episcopus est cujus multam mentionem facit Inigui Aristae regis diploma, quod in Navarrorum Historia Garibayus apposuit; de quo in Nunilone et Alodia jam diximus. [MORAL.] Cisalpina Galliae pars quae Italiae conjuncta fuit, Togata ideo dicebatur, quod togis incolae, quemadmodum Romani, uterentur. Plin. lib. III, cap. 14. [MORAL.] Diximus de hoc vocabulo schol. in Praefat., lib. I Memor., n. 2. [MORAL.] Sunt qui dicant hujus abbatis se quaedam opuscula excusa vidisse. Certe Trithemius ejus inter scriptores ecclesiasticos non meminit. [ID.] [SCHOT.], bene. Spiritaliter filium nominat, quem in Christo, ut D. Paulus inquit, genuerat; erudiens, instituens, et ad eum usque dignitatis in Ecclesia gradum provehens.[MORAL.] Nostri temporis monasteria Benedictina et Cisterciensia praeter abbatem, Priorem etiam (ita appellant) ex prisco suo instituto habent. Hunc nimirum praepositum vocat D. Eulogius. [ID.] Bojariam seu Bajoariam Germaniae superioris partem recte ulteriorem Franciam nominat; nam Francorum tunc et regnum et nomen ad Germaniam usque ultimam protendebatur. Est autem Maguntia notissima in Germania superiori civitas. [ID.] Perperam Baron., Wistremonium. Annal. ad ann. 844, num. 22. [SCHOT.], excolens. Ita recte Morales, quin opus sit corrigere cum Schotto, dominus. Nam doni seu domni appellationem pro domini frequenter usurpatam nemo ignorat. Aliunde strictissime loquendo vox Dominus Deo tantum, domnus vero sanctis vel clarissimis viris ac mulieribus tribuitur, abbatibus simul et monachis, ut videre est apud Glossarium Cangeanum. Quae sequuntur omnia de Ecclesiae nostratis calamitatibus sanctorumque martyrio, retro lib. I et II, leguntur, atque ibi, si quid opus fuit, adnotavimus. Repetit vero hic eisdem verbis quaedam D. Eulogius, quae in Documento Martyriali posuit.[MORAL.] Fors., delicto. Apparet aliam ante epistolam sine salutationibus Eulogium ad hunc eumdem Wiliesindum scripsisse. Hoc credo intelligit. Ego verba haec, ut erant in exemplari, reliqui. [MORAL.] Sub sancti Zachariae nomine et tutela coenobium hoc fuit conditum. Hoc alterum nomen Serasiense, quo nunc utitur, loci fuit aut regionis. [ID.] Eamdem sententiam amplectitur Yepesius, contra quam Ludovicus Bultellus Benedictinus e Congregatione S. Mauri distinguendum putat sancti Zachariae monasterium a Serasiensi, hoc potissimum adductus argumento, quod prioris patronus erat S. Zacharias, posterioris S. Petrus, ut ex duobus vetustis instrumentis probatur (Blanca, Hist. Aragon., ad annum 969) . Praefuerat quidem S. Zachariae monasterio Odoarius abbas, summae sanctitatis magnaeque scientiae vir; sed longe ante quam hanc epistolam scriberet Eulogius, in qua eum uti mortuum laudat, et in fine epistolae Odoarium Serasiensis monasterii abbatem cum omni collegio suo salutat. Quod argumento est eum superstitem fuisse, non alterum Odoarium, quem unum eumdemque fuisse, adeoque unicum monasterium esse opinati sunt Morales et Yepesius. Haec omnia Mabillonius in Annalib. Ord. S. Benedicti anno 851, num. 26 in fine. Non dubito, quin id coenobium intelligat, quod nunc de Urdax appellamus. Situm est trans Pyrenaeos Galliam versus non admodum longe ab urbe Baiona dissitum. Et cum Eulogii tempore ordinis D. Benedicti fuerit, nunc est Praemonstratensis.[MORAL.] Sic fuit in exemplari. [IDEM.]

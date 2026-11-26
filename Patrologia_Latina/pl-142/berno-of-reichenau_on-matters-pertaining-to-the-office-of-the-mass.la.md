@@ -1,17 +1,17 @@
 ---
-id: pl.142.3205
-sigla: pl.142.on-matters-pertaining-to-the-office-of-the-mass
+id: pl.142.3205.la
+work: pl.142.3205
 title: "On Matters Pertaining to the Office of the Mass"
-work: "On Matters Pertaining to the Office of the Mass"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1073C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3205.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # On Matters Pertaining to the Office of the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142–1073C  
-
 [142] {#pl.142.142}
 De rebus pertinentibus ad missae officium
 BERNONIS LIBELLUS DE QUIBUSDAM REBUS AD MISSAE OFFICIUM PERTINENTIBUS. Biblioth. vet. Patr. tom. XVIII, pag. 56.

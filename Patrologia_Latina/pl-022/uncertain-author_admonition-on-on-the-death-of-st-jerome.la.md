@@ -1,17 +1,17 @@
 ---
-id: pl.022.678
-sigla: pl.22.admonition-on-on-the-death-of-st-jerome
+id: pl.022.678.la
+work: pl.022.678
 title: "Admonition on On the Death of St. Jerome"
-work: "Admonition on On the Death of St. Jerome"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/678.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Admonition on On the Death of St. Jerome
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Uncertain author  
 **Series**: PL 22  
 **Columns**: 22  
-
 [22] {#pl.22.22}
 Admonitio
 ADMONITIO DE SUBSEQUENTE OPUSCULO.

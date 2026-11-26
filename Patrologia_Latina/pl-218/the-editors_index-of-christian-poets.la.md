@@ -1,17 +1,17 @@
 ---
-id: pl.218.4158
-sigla: pl.218.index-of-christian-poets
+id: pl.218.4158.la
+work: pl.218.4158
 title: "Index of Christian poets"
-work: "Index of Christian poets"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1282"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4158.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Index of Christian poets
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1282  
-
 [218] {#pl.218.218}
 Index poetarum Christianarum
 XXVII. INDEX ALPHABETICUS POETARUM CHRISTIANORUM QUORUM DICTA IN HUJUSCE PATROLOGIAE DECURSU REFERUNTUR.

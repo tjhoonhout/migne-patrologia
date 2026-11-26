@@ -1,17 +1,17 @@
 ---
-id: pl.217.4235
-sigla: pl.217.notice-to-all-the-catholic-clergy
+id: pl.217.4235.la
+work: pl.217.4235
 title: "Notice to All the Catholic Clergy"
-work: "Notice to All the Catholic Clergy"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4235.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Notice to All the Catholic Clergy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: The Editors  
 **Series**: PL 217  
 **Columns**: 217  
-
 [217] {#pl.217.217}
 Monitum maximi momenti ad omnem clerum Catholicum
 MONITUM MAXIMI MOMENTI AD OMNEM CLERUM CATHOLICUM.

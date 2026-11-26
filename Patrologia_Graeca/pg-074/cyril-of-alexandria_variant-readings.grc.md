@@ -1,17 +1,17 @@
 ---
-id: pg.074.1730
-sigla: pg.74.variant-readings
+id: pg.074.1730.grc
+work: pg.074.1730
 title: "Variant Readings"
-work: "Variant Readings"
 creator: "Cyril of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 74"
+authority-type: father
+edition: "PG 74"
 columns: "1025–1037"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1730.xml)"
 status: current
-anchors: "sigla.reference — {#pg.74.colN}"
+anchors: "migne-column — {#pg.74.colN}"
 ---
 
 # Variant Readings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.74.colN}"
 **Author**: Cyril of Alexandria  
 **Series**: PG 74  
 **Columns**: 1025–1037  
-
 [1025] {#pg.74.1025}
 
 

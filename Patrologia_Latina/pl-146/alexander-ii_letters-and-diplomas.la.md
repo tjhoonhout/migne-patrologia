@@ -1,17 +1,17 @@
 ---
-id: pl.146.273
-sigla: pl.146.letters-and-diplomas
+id: pl.146.273.la
+work: pl.146.273
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Alexander II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1398C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/273.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Alexander II  
 **Series**: PL 146  
 **Columns**: 146–1398C  
-
 [146] {#pl.146.146}
 Epistolae et diplomata
 ALEXANDRI II PONTIFICIS ROMANI EPISTOLAE ET DIPLOMATA.
@@ -879,7 +878,7 @@ Sollicitudo dilectionis tuae studuit consulere utrum portitor istarum litterarum
 EX M. S. COD. PISTOR.
 
 
-[1350B] {#pl.146.1350b}
+[1350B] {#pl.146.1350b.2}
 Alexander papa II.
 De quodam sacerdote mal ordinato.
 Quidam in clericalibus officiis educatus subdiaconatus gradum suscipere neglexit, et diaconatus ac presbyteratus honorem, non quidem ambitiose, sed negligenter conscendit. In quo praeceptum canonicum non nos invenisse meminimus; consilium autem ex praerogativa auctoritatis apostolicae damus. Ab utriusque itaque, id est sacerdotalis et leviticae, quos inordinate suscepit, officio suspendatur, donec congruo tempore intersit ejus qui est ad subdiaconi benedicendum honorem; et cum eis subdiaconatus suscipiat benedictionem. Prius tamen discutiendum si ejus vita digna officio habeatur; et sic, si vitae canones non obviaverit, in priore ordinatione diaconus et presbyter teneatur.
@@ -1789,7 +1788,7 @@ CXLVIII. Alexandri papae II, privilegium pro monasterio S. Salvatoris et S. Juli
 ALEXANDER episcopus, servus servorum Dei, charissimae in Christo filiae ALDAE, abbatissae monasterii Domini Salvatoris, et sanctae Juliae virginis et martyris, quod Novum dicitur, et in civitate Brixia situm est, ejusque sororibus, tam praesentibus quam futuris in perpetuum.
 
 
-[1420A] {#pl.146.1420a}
+[1420A] {#pl.146.1420a.2}
 Convenit apostolico moderamini pia religione pollentibus, benevola compassione succurrere, et poscentium animis alacri devotione impertiri assensum. Poposcit quidem a nobis veneratio tua, religiosa Alda abbatissa, quatenus monasterium Domini Salvatoris, et sanctae Juliae virginis et martyris, caeteraque monasteria, cum universis basilicis ad se pertinentibus, quod a piissimae Ansae reginae jure constructum esse noscitur, nostrae auctoritatis privilegiis et sicuti ab antecessoribus nostris, decoretur. Quapropter, piis desideriis vestris annuentes, hac nostra auctoritate id, quod recte exposcitur, effectui mancipamus. Per praesentis igitur scripti paginam constituimus, ut idem monasterium sub apostolicae sedis protectione, et regia defensione submissum, nullius unquam alterius jurisdictionibus submittatur, adeo ut quisquam sacerdotum, nisi ab ipsius loci abbatissa fuerit invitatus, nec missarum ibi solemnia celebrare praesumat. Possessiones autem ipsius loci, quae ab aliis fidelibus legaliter concessae sunt, tibi, tuisque sororibus, et his quae post vos in eadem religione susceperint, confirmamus: scilicet curtes, villas, castella, cum omnibus basilicis, in terris jam dicto monasterio pertinentibus constructis, et omnia eidem monasterio pertinentia. Quaecunque praeterea in futurum, largiente Deo, juste atque canonice poteritis adipisci, firma tibi tuisque successatricibus, et eidem monasterio, illibata que permaneant. Decernimus ergo ut nullus episcopus, dux, marchio, comes, vicecomes, vel aliqua magna, parvaque persona, idem monasterium temere audeat perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, vel temerariis vexationibus fatigare; aut ullum districtum in aliquibus locis ipsius monasterii judicare: seu aliquod placitum, absque licentia abattissae habere praesumat; aut aliquas res ejusdem monasterii quovis modo alienare, vel ibi molestiam inferre; aut fodrum, vel mansionaticum, seu ripaticum, aut paratas, sive aliquas audeat functiones exigere; sed omnia integra conserventur earum, pro quarum sustentatione et gubernatione concessa sunt, usibus omnibus profutura. Decimas praeterea, et primitias laborum vestrorum, et districtum servorum, et laboratorum ad vestrum coenobium pertinentium, confirmamus. Sane abbatissa ipsius loci licentiam habeat ad honorem Dei ecclesias construendi, mercatum, et castella in terris ad praefatum monasterium pertinentibus, ubicunque voluerit, pro utilitate monasterii construendi. Obeunte te, vel aliqua ipsius monasterii abbatissa, nulla ibi qualibet subreptionis astutia praeponatur, nisi quam sorores communi consensu, vel sororum pars consilii sanioris, secundum Dei timorem et beati Benedicti regulam elegerint. Chrisma quoque, oleum sanctum consecrationis altarium atque basilicarum ordinationis abbatissae, vel monachorum sive clericorum, qui ad sacros fuerint ordines promovendi, seu quidquid ad sacrum mysterium pertinet, a quibuscunque catholicis praesulibus malueris postulare, gratis concedimus, et absque reprehensione tribuenda, sicut Anselperga prima abbatissa ejusdem monasterii a Paulo beatae memoriae apostolicae sedis pontifice, pro fragilitate feminei exus, obtinuit. Si qua igitur in futurum ecclesiastica saecularisve persona, temerario ausu, quod non optamus, contra hoc nostrum privilegium temere venire tentaverit, secundo tertiove commonita, si non satisfactione congrua emendaverit, potestatis, honorisque sui dignitate careat, reamque se divino judicio existere de commissa iniquitate cognoscat, atque a sacratissimo Dei et Domini redemptoris nostri Jesu Christi corpore et sanguine aliena fiat, ac in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco jura sua servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum Judicem praemia aeternae pacis inveniant. Amen.
 
 
@@ -1873,7 +1872,7 @@ Salutaris noster. Adjuva nos, Deus.
 Datum Anagniae per manum Alberti sanctae Romanae Ecclesiae presbyteri cardinalis et cancellarii, VI Kal. Januarii, indictione XV, Incarnationis Dominicae anno 1062, pontificatus vero domni Alexandri papae II anno secundo.
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Adde ex Dolensi chronico: Hoc anno in Romano concilio definitum est ab Alexandro II, quod episcopus Nannetensis abbati Raimundo et monachis Dolensis coenobii prius redintegret damnum omne quod eis violenter intulit, quam judicium inter eos celebretur. Haec de his quae in concilio sunt statuta summatim Alexander universae Ecclesiae. Quod autem spectat ad quartum canonem, quo decernitur ut clerici simul manducent et dormiant, bonaque in communi possideant, scias id factum suggestione Petri Damiani, scriptis suis Alexandrum pontificem ad haec sancienda rogantis. Exstant adhuc ipsae litterae quibus iste praeponitur titulus: Ut canonicis, a quibus in congregatione vivitur, proprietatis habendae licentia denegetur. Deinde: Domino Alexandro beatissimo papae Petrus peccator monachus servitutem. Quantum ad nostrae intelligentiae modulum, nullum in humano genere malum perniciosioris est criminis, quam defensio proprietatis, etc. Prolixior est disputatio in saepius citato codice bibliothecae Sancti Petri in Vaticano. Non de monachis, sed de clericis hujusmodi est sancitus canon; at nec de omnibus clericis, sed his qui collegiatis servirent ecclesiis, quos frequentiore usu canonicos appellare consuevimus, ob id scilicet quod hisce tenerentur canonibus obligati, ad quorum praescriptum vitam ducerent clericalem in omnibus regularem, nihil sibi proprium vindicantem. Ad finem vero prolixioris disputationis, adversus proprietarios clericos institutae, Petrus ita perorat, dicens: Verumtamen ut haec apud inobedientiam clericorum, imo nummicolarum rebellionem efficaciter valeant, sancti apostolatus vestri vigor impellat. Quod dicti superius canonis sanctione factum audisti. In hoc eodem concilio canon ille de celebratione missarum ab eodem Alexandro sancitus esse putatur, qui recitatur a Gratiano verbis istis: Sufficit sacerdoti unam missam in die uno celebrare, etc. Cogendae synodi occasionem praebuit Petrus Florentinus episcopus, qui a clero populoque Florentino per litteras, quas recitat Baronius, de Simonia et haeresi accusatus, episcopali honore privatus est. Haec ex actis sancti Joannis Gualberti apud Surium Baronius anno praedicto. Confusa clausulae verba sic disponenda sunt: « Dat. Romae XV Kal. April. p. m. Petri canc. v. dom. Annonis Colon. archiep., anno VI pont. D. Alexandri papae II, ind. XII. » Ind. XII manifesto falsa est, quippe quae in Alexandri pontificatum omnino non inciderit. [JAFFÉ.] Locus obscurus Si aggiugne al solito appiè della bolla da una parte il monogramma di Bene Valete, dall' altra una croce in mezzo a due circoli concentrici. Fra essi si legono le parole, Deus nostrum refugium et virtus. Ne quatro spazj della croce si legge: Magnus Dominus noster, et magna virtus ejus. Non sono questi i soliti motti delle bolle di Alessandro II, e potrebbe anche muovere qualche dubbio il non veder quì le sottoscrizioni consuete del papa et de' cardinali Ma i dotti Maurini autori del nuovo Trattao di diplomatica (t. V, p. 234, not. 3) accennano un' altra bolla di questo pontefice a questa nostra perfettamenteconforme e ne' motti e nella mancanza delle sotto scrizioni. Alessandro II, dovette in questo tempo trovarsi in Lucca all' occasione di trasportarsi al concilio tenuto quest' anno in Mantova, a cui egli intervenne. The following divisions are printed in parallel in Migne. Signa chronologica sunt corrupta. [JAFFÉ.] Vineis. Si Lovanium excipias, vix alibi apud Belgas nostros vineae, saltem ad vini copiam habendam, hodie excoluntur. Ex isto tamen diplomate et aliis supra recitatis liquet, olim Harlebecae, Maricolis, et alibi a majoribus nostris vineas studiose cultas fuisse. Nota quod subscriptio Raimbaldi, sedis apostolicae legati, non videtur eodem tempore exarata quo aliae subscriptiones, unde et ultimo ponitur.
 
 

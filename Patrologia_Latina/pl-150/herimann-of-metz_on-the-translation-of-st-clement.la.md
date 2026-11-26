@@ -1,17 +1,17 @@
 ---
-id: pl.150.5551
-sigla: pl.150.on-the-translation-of-st-clement
+id: pl.150.5551.la
+work: pl.150.5551
 title: "On the Translation of St. Clement"
-work: "On the Translation of St. Clement"
 creator: "Herimann of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1182B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5551.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # On the Translation of St. Clement
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Herimann of Metz  
 **Series**: PL 150  
 **Columns**: 150–1182B  
-
 [150] {#pl.150.150}
 De translatione S. Clementis
 DE TRANSLATIONE S. CLEMENTIS SIVE Charta pro abbatia S. Clementis, data die translationis corporis ejusdem, anno 1090, tertia die Maii.(MEURISSE, Histoire des évêques de Metz, p. 377.)

@@ -1,17 +1,17 @@
 ---
-id: pl.158.432
-sigla: pl.158.poem-on-the-contempt-of-the-world
+id: pl.158.432.la
+work: pl.158.432
 title: "Poem on the Contempt of the World"
-work: "Poem on the Contempt of the World"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/432.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Poem on the Contempt of the World
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Carmen de contemptu mundi
 SANCTI ANSELMI CARMEN DE CONTEMPTU MUNDI.

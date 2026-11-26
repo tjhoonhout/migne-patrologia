@@ -1,17 +1,17 @@
 ---
-id: pl.058.2026
-sigla: pl.58.life-of-st-hilarus
+id: pl.058.2026.la
+work: pl.058.2026
 title: "Life of St. Hilarus"
-work: "Life of St. Hilarus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2026.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Life of St. Hilarus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Vita S. Hilari
 VITA HILARI PAPAE.(Ex libro Pontificali.)

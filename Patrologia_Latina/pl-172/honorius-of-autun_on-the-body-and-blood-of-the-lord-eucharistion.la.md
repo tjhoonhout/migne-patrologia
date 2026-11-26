@@ -1,17 +1,17 @@
 ---
-id: pl.172.5831
-sigla: pl.172.on-the-body-and-blood-of-the-lord-eucharistion
+id: pl.172.5831.la
+work: pl.172.5831
 title: "On the Body and Blood of the Lord (Eucharistion)"
-work: "On the Body and Blood of the Lord (Eucharistion)"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5831.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # On the Body and Blood of the Lord (Eucharistion)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Eucharistion
 EUCHARISTION, SEU LIBER DE CORPORE ET SANGUINE DOMINI.Ex cod. ms. exempti monasterii Mellicensis eruit venerabilis D. P. Sebastianus Treger, inclytae carthusiae Gemnicensis presbyter, edidit R. P. PEZIUS, Thes. Anecdot. t. II, p. I, col. 347.)
@@ -33,7 +32,7 @@ In multa messe Domini ardenter desudanti finito 2 labore frui requiei renumerati
 SEQUUNTUR CAPITULA.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 CAP. I. Quod tribus modis corpus Domini intelligatur. CAP. II. Cur Deus incarnatus sit, et quomodo ejus corpus minui non possit? CAP. III. Verum hoc comedatur, quod Maria genuit? CAP. IV. Quod homo per hunc cibum Christo incorporetur. CAP. V. Quod non aliud, quam substantivum sumatur Christi corpus. CAP. VI. Quod tam mali quam boni sacerdotes Christi corpus conficiant, sed soli justi hoc accipiant. CAP. VII. Quod mali non corpus Christi, sed judicium sumant, et quid sit judicium sumere? CAP. VIII. Quod species, et non virtus sacramenti a malis accipiatur, et cur sacramentum dicitur, vel utrum veritas, an figura credatur? CAP. IX. Utrum corpus Domini aliud sit in ore bonorum, aliud in ore malorum. CAP. X. Quid inde sentiendum sit, quod vetustas; vel quodlibet animal consumpserit? CAP. XI. Utrum Judaei corpus Domini comederint, qui manna manducaverunt? CAP. XII. Cur de pane, et vino, et aqua fiat.
 
 ### CAP. I. Quod tribus modis corpus Domini intelligatur.
@@ -131,5 +130,5 @@ Nunc autem intuendum, cur hoc sacramentum magis de pane quam de carne, et magis 
 Explicit Eucharistion, quod interpretatur bona gratia.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.3}
 Praecedit in codice titulus: « Incipit Eucharistion, quod interpretatur bona gratia. Tractatus Honorii. » In cod. monasterii S. Crucis in Austria, ord. Cisterc., sic habetur, desudanti H. finitio, etc.

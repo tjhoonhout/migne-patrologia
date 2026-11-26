@@ -1,17 +1,17 @@
 ---
-id: pl.165.7145
-sigla: pl.165.exposition-on-the-psalms
+id: pl.165.7145.la
+work: pl.165.7145
 title: "Exposition on the Psalms"
-work: "Exposition on the Psalms"
 creator: "Odo of Asti"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 165"
+authority-type: father
+edition: "PL 165"
 columns: "165–1297A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7145.xml)"
 status: current
-anchors: "sigla.reference — {#pl.165.colN}"
+anchors: "migne-column — {#pl.165.colN}"
 ---
 
 # Exposition on the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.165.colN}"
 **Author**: Odo of Asti  
 **Series**: PL 165  
 **Columns**: 165–1297A  
-
 [165] {#pl.165.165}
 Expositio in Psalmos
 IN PSALMOS EXPOSITIO Per contemplationem exarata AD BRUNONEM EPISCOPUM SIGNINUM(Opp. S. Brunonis edit. Venet. 1651. cur. D. Mauro MARCHESIO)
@@ -988,7 +987,7 @@ Et quoniam « in petra exaltavit me, » id est, in Christo et per Christum a ter
 EXPOSITIO PSALMI XXVII.
 
 
-[1204B] {#pl.165.1204b}
+[1204B] {#pl.165.1204b.2}
 « Ad te, Domine, clamabo, Deus meus. » Vox Christi, vel Ecclesiae. Clamavit Christus in cruce, quando dixit: « Eloi, Eloi (Matth. XXVII) . » Clamat et Ecclesia, quia non cessat quotidie laudare nomen Domini. « Ne sileas a me, » id est non tacebis a me, quia semper laudabo te. Vel, ne sileas a me, id est, responde mihi, et exaudi orationem meam. « Ne quando taceas a me, » confirmatio est. « Et assimilabor descendentibus in lacum. » Si, inquit Ecclesia, non laudavero te, similis ero impiis et peccatoribus, qui in lacum et in infernum descendent. Christus autem: Si me, inquit, non exaudieris, inter impios et morti deditos computabor. Quod ne fiat. « Exaudi vocem deprecationis meae, dum oro ad te, » pro universali totius mundi salute. « Dum extollo manus meas ad templum sanctum tuum, » id est, manus in cruce exalto, ut tuum sanctum templum, quod est Ecclesia, aedificem. Ecclesia autem Dominus exorans manus suas ad templum Dei elevat, quia bona opera sua ad Dominum mittit, vel. quia seipsam gradibus virtutum usque ad templum Dei exaltat; vel, quia elevatis manibus Dominum deprecatur.
 
 

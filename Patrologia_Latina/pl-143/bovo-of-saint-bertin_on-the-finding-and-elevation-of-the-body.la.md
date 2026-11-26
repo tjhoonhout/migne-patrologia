@@ -1,17 +1,17 @@
 ---
-id: pl.143.3347
-sigla: pl.143.on-the-finding-and-elevation-of-the-body
+id: pl.143.3347.la
+work: pl.143.3347
 title: "On the Finding and Elevation of the Body"
-work: "On the Finding and Elevation of the Body"
 creator: "Bovo of Saint-Bertin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3347.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # On the Finding and Elevation of the Body
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Bovo of Saint-Bertin  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 De inventione et elevatione corporis
 DE INVENTIONE ET ELEVATIONE CORPORIS S. BERTINI ABBATIS.

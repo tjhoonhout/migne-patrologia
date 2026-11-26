@@ -1,17 +1,17 @@
 ---
-id: pl.202.5311
-sigla: pl.202.letters-and-privileges
+id: pl.202.5311.la
+work: pl.202.5311
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Gregory VIII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5311.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Gregory VIII  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Epistolae et privilegia
 GREGORII VIII PAPAE EPISTOLAE ET PRIVILEGIA.
@@ -400,5 +399,5 @@ Justis petentium desideriis dignum est nos facilem praebere consensum, et vota, 
 Datum Pisis, XVII Kal. Januarii, indictione VI.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 Nempe Rohes, sive Edessa. H Licet in apographo documento nulla legatur chronica anni nota, attamen certum est datum fuisse anno 1187; siquidem Gregorius VIII electus die 21 Octobris ejusdem anni expletis nondum in pontificatu duobus mensibus, obiit die XVI Decembris. Marcus Nicola.

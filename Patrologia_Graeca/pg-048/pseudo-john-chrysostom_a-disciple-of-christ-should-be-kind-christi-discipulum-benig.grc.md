@@ -1,17 +1,17 @@
 ---
-id: pg.048.3334
-sigla: pg.48.a-disciple-of-christ-should-be-kind-christi-discipulum-benig
+id: pg.048.3334.grc
+work: pg.048.3334
 title: "A Disciple of Christ Should Be Kind (Christi discipulum benignum esse debere)"
-work: "A Disciple of Christ Should Be Kind (Christi discipulum benignum esse debere)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 48"
+authority-type: father
+edition: "PG 48"
 columns: "1069–1071"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3334.xml)"
 status: current
-anchors: "sigla.reference — {#pg.48.colN}"
+anchors: "migne-column — {#pg.48.colN}"
 ---
 
 # A Disciple of Christ Should Be Kind (Christi discipulum benignum esse debere)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.48.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 48  
 **Columns**: 1069–1071  
-
 [1069] {#pg.48.1069}
 
 ### [816] ΤΟΥ ΑΥΤΟΥ ΛΟΓΟΣ

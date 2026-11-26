@@ -1,17 +1,17 @@
 ---
-id: pl.051.8354
-sigla: pl.51.admonition-on-the-canons-of-the-second-council-of-orange
+id: pl.051.8354.la
+work: pl.051.8354
 title: "Admonition on the Canons of the Second Council of Orange"
-work: "Admonition on the Canons of the Second Council of Orange"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8354.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on the Canons of the Second Council of Orange
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN CONCILII ARAUSICANI II CANONES DE GRATIA ET LIBERO ARBITRIO.

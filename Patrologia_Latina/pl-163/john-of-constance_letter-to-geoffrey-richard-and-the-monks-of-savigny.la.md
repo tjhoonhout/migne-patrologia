@@ -1,17 +1,17 @@
 ---
-id: pl.163.6111
-sigla: pl.163.letter-to-geoffrey-richard-and-the-monks-of-savigny
+id: pl.163.6111.la
+work: pl.163.6111
 title: "Letter to Geoffrey, Richard, and the monks of Savigny"
-work: "Letter to Geoffrey, Richard, and the monks of Savigny"
 creator: "John of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1479C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6111.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Letter to Geoffrey, Richard, and the monks of Savigny
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: John of Constance  
 **Series**: PL 163  
 **Columns**: 163–1479C  
-
 [163] {#pl.163.163}
 Epistola ad Gaufridum, Richardum, et monachos Savignienses
 EPISTOLA Ad Gaufridum abbatem Richardum priorem et monachos Savigniensis monasterii SIVE IN LIBRUM DE COMPUTO ECCLESIASTICO PRAEFATIO(MARTÈNE, Anecdot. t. I, col. 362, ex ms. Savigniensi)

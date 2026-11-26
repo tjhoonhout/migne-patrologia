@@ -1,17 +1,17 @@
 ---
-id: pg.013.233
-sigla: pg.13.editorial-notice-on-homilies-on-ezekiel
+id: pg.013.233.grc
+work: pg.013.233
 title: "Editorial Notice on Homilies on Ezekiel"
-work: "Editorial Notice on Homilies on Ezekiel"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 13"
+authority-type: father
+edition: "PG 13"
 columns: "661–663"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/233.xml)"
 status: current
-anchors: "sigla.reference — {#pg.13.colN}"
+anchors: "migne-column — {#pg.13.colN}"
 ---
 
 # Editorial Notice on Homilies on Ezekiel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.13.colN}"
 **Author**: Origen  
 **Series**: PG 13  
 **Columns**: 661–663  
-
 [661] {#pg.13.661}
 νέκρωσις τῆς σαρκὸς, ὑπερέκχυσις δὲ, καὶ τὸ νεκρῶσαι ταύτης τὸ φρόνημα.
 ᾿Εξέλιπεν ἡ ἀνομία σου, θύγατερ Σιών· οὐ προσθήσει τοῦ ἀποικίσαι σε. ῾Ικανὴν ἐξέτισας δίκην, ἐν ᾗ ᾿Εδὼμ διαδέξεται. Τὸ δὲ τὸ, οὐ προσθήσει τοῦ ἀποικίσαι σε, ἢ πρὸς τὴν ἀνάκλησίν φησιν, (οὐ γὰρ ἐπιμενεῖς τῇ αἰχμαλωσίᾳ τὸ τέλειον μέτρον πληρώσασα· μειοῖ γὰρ τὴν δίκην ὁ Θεὸς, οὐ προστίθησιν·) ἢ γοῦν εἰ πρὸς δευτέραν ὡς μὴ γενησομένην ἅλωσιν εἴρηται, πῶς ἡ μετ' ἐκείνην ὑπὸ ῾Ρωμαίων ἐγένετο; Μήποτε τοίνυν περὶ τῆς ἐσχάτης ὁ λόγος τῆς γεγονυίας διὰ Χριστὸν, μεθ' ἣν οὐ γέγονεν ἑτέρα· καὶ πᾶς Ἰσραὴλ σωθήσεται, μετὰ τὸ πλήρωμα τῶν ἐθνῶν τὴν ἀνομίαν ἀπολιπών· μεθ' ὃ λοιπὸν ἡ συντέλεια, καὶ τῶν γηΐνων ἡ κόλασις ἐκδεχομένης τῆς κρίσεως. Ῥηθείη δ' ἂν καὶ πρὸς τὴν Ἐκκλησίαν ὁ λόγος, ἥτις ἐστὶ θυγάτηρ τῆς πάλαι συναγωγῆς· ᾿Αμεταμέλητα γὰρ τὰ χαρίσματα τοῦ Θεοῦ. Ἐξέλιπε δὲ ταύτης ἡ ἀνομία διὰ τοῦ θείου βαπτίσματος· ἣν οὐκέτι τοῖς ἐχθροῖς παραδίδωσιν ὁ φήσας· Ὧδε κατοικήσω, ὅτι ᾑρετισάμην αὐτήν· καὶ τὸ, Ἰδοὺ ἐγὼ μεθ' ὑμῶν εἰμι πάσας τὰς ἡμέρας ἕως τῆς συντελείας τοῦ αἰῶνος, ὅτε καὶ τὴν ἀσέβειαν ἐστηλίτευσε τῶν φρονούντων τὰ γήϊνα.

@@ -1,17 +1,17 @@
 ---
-id: pl.011.1282
-sigla: pl.11.index-of-bishoprics-under-other-names
+id: pl.011.1282.la
+work: pl.011.1282
 title: "Index of bishoprics under other names"
-work: "Index of bishoprics under other names"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1282.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Index of bishoprics under other names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Uncertain author  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Index episcopatuum sub aliis nominibus
 43 INDEX EPISCOPATUUM QUI SUB ALIIS NOMINIBUS IN NOTITIA REPERIUNTUR. QUONIAM PLURES EPISCOPATUS EX SUPRA SCRIPTIS APUD VARIOS DIVERSA HABENT NOMINA VEL DIVERSIMODE SCRIPTA, VISUM EST IN FINE HUJUS NOTITIAE EA ORDINE ALPHABETICO APPONERE QUAE IN SERIE EPISCOPATUUM DESCRIPTA NON SUNT, UBI PAULO INSIGNIOR DIVERSITAS OCCURRIT, ET SIMUL INDICARE SUB QUO NOMINE IN NOTITIA NOSTRA ET QUA IN PROVINCIA REPERIRI POSSINT.

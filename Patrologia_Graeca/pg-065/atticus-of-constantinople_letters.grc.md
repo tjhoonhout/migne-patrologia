@@ -1,17 +1,17 @@
 ---
-id: pg.065.1624
-sigla: pg.65.letters
+id: pg.065.1624.grc
+work: pg.065.1624
 title: "Letters"
-work: "Letters"
 creator: "Atticus of Constantinople"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 65"
+authority-type: father
+edition: "PG 65"
 columns: "649–659"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1624.xml)"
 status: current
-anchors: "sigla.reference — {#pg.65.colN}"
+anchors: "migne-column — {#pg.65.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.65.colN}"
 **Author**: Atticus of Constantinople  
 **Series**: PG 65  
 **Columns**: 649–659  
-
 [649] {#pg.65.649}
 
 
@@ -46,8 +45,7 @@ anchors: "sigla.reference — {#pg.65.colN}"
 [659] {#pg.65.659}
 Πρόκλος, ἀνὴρ εὐσεβὴς, καὶ τοῖς τὰ ὀρθὰ διαστρέφουσιν ἀνταποδύεσθαι μεμελετηκὼς, ὅτι καὶ νικᾷν ἔθος αὐτῷ πρεσβεύοντι τὴν ἀλήθειαν.
 
-### II.
-Socrates Hist. eccl. lib. vii, cap. 26.
+### II. Socrates Hist. eccl. lib. vii, cap. 26.
 Ἐγένετο δὲ μετὰ τὴν τελευτὴν Ἀττικοῦ πολλὴ φιλονεικία περὶ χειροτονίας ἐπισκόπου, ἄλλων ἄλλον ζητούντων· τινὲς μὲν γὰρ, φησὶ, Φίλιππον τὸν πρεσβύτερον ἐζήτουν, τινὲς δὲ Πρόκλον· καὶ οὗτος δὲ πρεσβύτερος ἦν. Κοινῇ δὲ πᾶς ὁ λαὸς ἐπόθει γίνεσθαι Σισίννιον.
 
 ### Idem ibid., cap. 28.

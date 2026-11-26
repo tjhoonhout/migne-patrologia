@@ -1,17 +1,17 @@
 ---
-id: pl.150.8070
-sigla: pl.150.on-the-good-of-peace
+id: pl.150.8070.la
+work: pl.150.8070
 title: "On the Good of Peace"
-work: "On the Good of Peace"
 creator: "Rufinus the Bishop"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8070.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # On the Good of Peace
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Rufinus the Bishop  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 De bono pacis
 AB ANNO MLVI RUFINI INCERTAE SEDIS EPISCOPI DE BONO PACIS LIBRI DUO(R. P. Bernardi PEZII Bibliotheca ascetica, tom. IX, Ratisbonae, 1726, in-12, pag. 3.)
@@ -343,7 +342,7 @@ CAP. III.-- Quod pacem istam maxime superbia aedificet.
 Hanc nefastam pacem, licet diversis ex causis diversa mala facere consueverunt, principaliter tamen eam superbiam efficere, gigantum tibi monstrat excessus, qui profecti ab Oriente invenerunt campum in terra Sennaar, habitaveruntque in eo, et dixerunt: « Venite, faciamus nobis civitatem et turrim, cujus culmen pertingat usque ad coelum, et celebremus nomen nostrum, antequam dividamur in universas terras. » Civitatem hanc vere conventum malorum putabis, si locum, ubi aedificatur, advertas. Non enim in montis arduo fundatur haec civitas sicut civitas Dei, cujus fundamenta sunt in montibus sanctis, sed in campo gramineo, hoc est latitudine et virore corporeae voluptatis. Gigantea autem proceritas quid aliud quam tumentis superbiae nuntiat celsitatem? De quo et Psalmographus meminit: « Vidi impium superexaltatum sicut cedros Libani. »
 
 
-[1612A] {#pl.150.1612a}
+[1612A] {#pl.150.1612a.2}
 Gigantes ergo ab Oriente moti in unum campum conveniunt, dum mali ab eo, qui « Oriens ab alto » est, per typum [ al. typhum] superbiae discedentes, in unum carnalis vitae sodalitium combinantur. Quanquam ipsa superbia, quae hujus pacis concordiam innodat, eam postea violet et disjungat, utpote quae singularitatis privilegium appetens, esse communia, quae diligit, aspernatur. Unde Salomonis attestatur Proverbium, quia inter superbos jurgia sunt, dum videlicet singuli prae caeteris id sibi conantur ascribere quod nequaquam in singulis emineret.
 
 
@@ -807,5 +806,5 @@ Hunc etiam pacis statum recte notat Evangelium, quod post resurrectionem Domini 
 Haec de bono pacis non pro rei magnitudine, sed ingenii facultate digessimus. Propositi ergo tractatus cursum his finibus compescentes, jam et stylo signaculum, et ori silentium imprimamus.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Cod. Tegern. delevit. Sequentia omnia usque ad ea verba, de crudeli servo dixit, etc., desunt in cod. Bam. Ita plures veteres scribunt pro psalmus et psalterium.

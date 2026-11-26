@@ -1,17 +1,17 @@
 ---
-id: pl.176.2307
-sigla: pl.176.on-the-manner-of-speaking-and-meditating
+id: pl.176.2307.la
+work: pl.176.2307
 title: "On the Manner of Speaking and Meditating"
-work: "On the Manner of Speaking and Meditating"
 creator: "Uncertain author (Hugh of Saint-Victor?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2307.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # On the Manner of Speaking and Meditating
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: Uncertain author (Hugh of Saint-Victor?)  
 **Series**: PL 176  
 **Columns**: 176  
-
 [176] {#pl.176.176}
 De modo dicendi et meditandi
 DE MODO DICENDI ET MEDITANDI LIBELLUS.(Ex ms. S. Audoeni Rothomagensis edidit dom MARTENE Thesauri anecdot. tom. V, col. 883.)
@@ -32,55 +31,55 @@ Hunc libellum exhibuit nobis ms. codex monasterii S. Audoeni Rothomagensis ante 
 HUGO PARISIENSIS DE MODO DICENDI ET MEDITANDI
 
 
-[0877] {#pl.176.0877}
+[877] {#pl.176.877}
 1. Humilitas discere volenti necessaria. --Principium discendi humilitas est, cujus cum multa sunt documenta, haec tria praecipue ad lectorem pertinent. Primum ut nullam scientiam, nullam scripturam vilem teneat. Secundum ut a nemine discere erubescat. Tertium ut cum scientiam adeptus fuerit, caeteros non spernat. Multos hoc decepit quod ante tempus sapientes videri volunt, et ideo ab aliis quod nesciunt discere erubescunt. Tu vero, fili, ab omnibus libenter disce quod nescis. Sapientior omnibus eris, si ab omnibus discere volueris. Qui ab omnibus accipiunt, omnibus ditiores sunt. Nullam denique scientiam vilem teneas, quia omnis scientia bona est. Nullam, si vacat, Scripturam vel saltem legem contemnas. Si nihil lucraris, nec perdis aliquid. Apostolus enim ait: « Omnia legentes, quae bona sunt tenentes (I Thess. V) . » Bonus lector humilis debet esse et mansuetus, a curis saecularibus et voluptatum illecebris prorsus alienus, et sedulus ut ab omnibus libenter discat. Nunquam de scientia sua praesumat, non videri doctus, sed esse quaerat, dicta sapientium quaerat, et semper coram oculis mentis quasi speculum vultus sui tenere ardenter studeat.
 
 
-[0877B] {#pl.176.0877b}
+[877B] {#pl.176.877b}
 2. Studendi tria necessaria. --Tria sunt studentibus necessaria, natura, exercitium, disciplina. In natura consideratur ut facile audita percipiat, et percepta firmiter retineat. In exercitio, ut labore et sedulitate naturalem sensum excolat. In disciplina, ut laudabiliter vivens mores cum scientia componat.
 3. Ingenio et memoria polleat --Qui doctrinae operam dant, ingenio simul et memoria pollere debent. Quae duo in omni studio ita sibi cohaerent, ut si alterum desit, neminem alterum ad perfectionem ducere possit, sicut nulla prodesse possunt lucra, ubi deest custodia; et incassum receptacula munit, qui quod recondat non habuit.
 
 
-[0877C] {#pl.176.0877c}
+[877C] {#pl.176.877c}
 4. Ingenium est vis quaedam naturaliter animo insita per se valens. Memoria est rerum et verborum et sententiarum ac sensuum firmissima animi vel mentis perceptio. Ingenium invenit, memoria custodit. Ingenium a natura proficiscitur, usu juvatur, immoderato labore retunditur, et temperato acuitur exercitio. Memoria per exercitium retinendi et assidue meditandi maxime juvatur et viget. Duo sunt quae ingenium exercent, lectio et meditatio. Lectio est cum ex his quae scripta sunt, regulis et praeceptis informamur. Item lectio est per subjectam 1 sensus investigatio. Trimodum est genus lectionis, docentis, discentis, vel per se inspicientis. Dicimus enim, lego librum illi, et lego librum ab illo, et lego librum
 
 
-[0878A] {#pl.176.0878a}
+[878A] {#pl.176.878a}
 5. De meditatione. --Meditatio est frequens cogitatio cum consilio, quae causam et originem, modum et utilitatem uniuscujusque rei prudenter investigat. Meditatio principium sumit a lectione, nullis tamen struitur regulis aut praeceptis lectionis. Delectatur enim quodam aperto discurrere spatio, ubi liberam contemplandae veritati aciem affigat; et nunc has, nunc illas rerum causas perstringere, nunc autem profunda quaeque penetrare, nihil anceps, nihil obscurum relinquere. Principium ergo doctrinae est in lectione, consummatio in meditatione. Quam si quis familiarius amare didicerit, eique saepius vacare voluerit, jucundam valde reddit vitam, et maximam in tribulatione praestat consolationem. Ea enim maxime est quae animam a terrenorum actuum strepitu segregat, et in hac vita etiam aeternae quietis dulcedine, quodammodo praegustare facit. Cumque jam per ea quae facta sunt, eum qui fecit quaerere didicerit et intelligere, tunc animam pariter et scientia erudit et laetitia profundit: unde fit ut maximum in meditatione sit oblectamentum.
 
 
-[0878B] {#pl.176.0878b}
+[878B] {#pl.176.878b}
 6. Meditationis tria genera. Tria sunt genera meditationis. Unum constat in circumspectione morum, aliud in scrutatione mandatorum, tertium in investigatione divinorum operum. Mores sunt in vitiis et virtutibus. Mandatum divinum aliud praecipiens, aliud promittens, aliud terrens. Opus Dei est et quod creat potentia, et quod moderatur sapientia, et quod cooperatur gratia. Quae omnia quanta sint admiratione digna tanto magis quisque novit, quanto attentius Dei mirabilia meditari consuevit.
 
 
-[0878C] {#pl.176.0878c}
+[878C] {#pl.176.878c}
 7. Memoriae commendanda quae sumus edocti. --Memoria colligendo custodit ea quae ingenium investigat et invenit. Oportet enim ut quae discendo divisimus, commendanda memoriae colligamus. Colligere est ea de quibus prolixius vel scriptum vel disputatum est ad brevem quamdam et compendiosam summam redigere; quae a majoribus epilogus, id est brevis recapitulatio supradictorum appellata est. Memoria enim hominis brevitate gaudet, et si in multa dividitur fit minor in singulis. Debemus ergo in omni studio vel doctrina breve aliquid et certum colligere, quod in arcula memoriae recondatur, unde postmodum cum res exigit aliqua deriventur. Haec etiam saepe replicare et de ventre memoriae ad palatum revocare necesse est, ne longa intermissione obsoleat.
 
 
-[0878D] {#pl.176.0878d}
+[878D] {#pl.176.878d}
 8. Animae rationali tres visiones. Meditationis et contemplationis discrimen. --Tres sunt animae rationalis visiones. Cogitatio, meditatio et contemplatio. Cogitatio est cum mens notione rerum transitorie tangitur, cum ipsa res sua imagine animo subito praesentatur, vel per sensum ingrediens, vel a memoria exsurgens. Meditatio est assidua ac sagax retractatio cogitationis, aliquid obscurum explicare nitens, vel scrutans penetrare occultum. Contemplatio est perspicax et liber animi intuitus in res perspiciendas usquequaque diffusas. Inter meditationem et contemplationem hoc interesse videtur, quod meditatio semper est de rebus a nostra intelligentia occultis; contemplatio vero de rebus vel secundum suam naturam vel secundum capacitatem nostram manifestis; et quod meditatio semper circa unum aliquid rimandum occupatur; contemplatio autem ad multa vel etiam ad universa comprehendenda diffunditur. Meditatio itaque est vis quaedam mentis curiosa ac sagax obscura investigare et perplexa evolvere. Contemplatio est vivacitas illa intelligentiae, quae cuncta in palam habens manifesta visione comprehendit, et ita quodammodo id quod meditatio quaerit, contemplatio possidet.
 
 
-[0879B] {#pl.176.0879b}
+[879B] {#pl.176.879b}
 9. Contemplationis duo genera. --Contemplationis autem duo genera sunt, unum quod et primum est et incipientium in creaturarum consideratione, aliud quod ultimum et perfectorum est in contemplatione Creatoris. In Proverbiis Salomon quasi meditando incessit, in Ecclesiaste ad primum gradum contemplationis ascendit, in Canticis canticorum ad supremum se transtulit. Ut igitur tria his propriis vocabulis distinguamus, prima est meditatio, secunda est speculatio, tertia est contemplatio. In meditatione mentem pia devotione succensam perturbatio carnalium passionum importune exsurgens obnubilat; in speculatione novitas insolitae visionis in admiratione sublevat; in contemplatione mirae dulcedinis gustus totam in gaudium et jucunditatem commutat. Igitur in meditatione est sollicitudo, in speculatione admiratio, in contemplatione dulcedo.
 
 
-[0879C] {#pl.176.0879c}
+[879C] {#pl.176.879c}
 10. Tria in expositione. Expositio tria continet, litteram, sensum, sententiam. Littera est congrua ordinatio dictionum, quam etiam constructionem vocamus. Sensus est facilis quaedam et apta figuratio, quam littera prima fronte praefert. Sententia est profundior intelligentia, quae nisi expositione vel interpretatione non invenitur. In his ordo ut primum littera, deinde sensus, postea sententia requiratur: quo facto, perfecta est expositio.
 
 
-[0879D] {#pl.176.0879d}
+[879D] {#pl.176.879d}
 11. Vanitatum tria genera. Tria sunt genera vanitatum, prima est vanitas mutabilitatis quae omnibus rebus caducis inest per conditionem. Secunda est vanitas curiositatis vel cupiditatis, quae mentibus hominum inest per rerum transientium et vanarum inordinatam dilectionem. Tertia est vanitas mortalitatis, quae corporibus humanis inest per poenalitatem.
 
 
-[0880A] {#pl.176.0880a}
+[880A] {#pl.176.880a}
 12. Eloquentiae munia. Dixit quidam eloquens et verum dixit, ita dicere debere eloquentem, ut doceat, ut delectet, ut flectat (S. AUGUST. lib. IV De doct. Christ., cap. 14) . Demum addidit: Docere necessitatis est, delectare suavitatis, flectere victoriae. Horum trium quod primo loco positum est, hoc est docendi necessitas in rebus est constituta quas dicimus, reliqua duo in modo quo dicimus. Qui ergo dicendo nititur persuadere quod bonum est, nihil horum spernens, ut scilicet doceat, ut delectet, ut flectat; oret atque agat ut intelligenter, ut libenter, ut obedienter audiatur. Quod cum apte et convenienter fit non immerito eloquens dici potest, etsi non eum sequatur auditoris assensus. Ad haec tria, id est ut doceat, ut delectet, ut flectat, etiam tria illa videtur pertinere voluisse idem ipse Romani auctor eloquii, cum itidem dicit: Is igitur erit eloquens, qui poterit parva submisse, modica temperate, magna granditer dicere. Discat quidem omnia quae docenda sunt qui et nosse vult, et docere, facultatemque dicendi ut decet virum ecclesiasticum comparet. Qui vero dicit cum docere vult, quandiu non intelligitur; nondum se existimet dixisse quod vult, ei quem vult docere; quia, etsi dixit quod ipse intelligit, nondum ipsi dixisse putandus est a quo intellectus non est. Si vero intellectus est, quocunque modo dixerit, dixit. Divinarum igitur debet Scripturarum doctor et defensor rectae fidei, et debellator erroris, et bona docere, atque in hoc opere sermonis conciliare aversos, remissos erigere, nescientibus quid agitur, quid exspectare debeant intimare. Ubi autem benivolos, intentos, dociles aut invenerit, aut ipse fecerit, caetera peragenda sunt, sicut causa postulat. Si docendi sunt qui audiunt, narratione faciendum est; si tamen indigeat ut res de qua agitur innotescat. Ut autem quae dubia sunt certa fiant; documentis adhibitis ratiocinandum est.
 
 
-[0880C] {#pl.176.0880c}
+[880C] {#pl.176.880c}
 ALCUINUS.
 Et Marcus Tullius ait: Thesaurus est omnium rerum memoria, quae nisi custos cogitatis inventisque rebus et verbis adhibeatur; intelligimus omnia, etiamsi praeclare fuerint, in oratore peritura. Non habemus alia ejus praecepta nisi discendi exercitationem et scribendi usum et cogitandi studium et de ebrietate cavenda, quae omnibus bonis studiis nocet et menti adimit integritatem.
 
 
-[176] {#pl.176.176}
+[176] {#pl.176.176.2}
 Deest hic aliquod verbum.

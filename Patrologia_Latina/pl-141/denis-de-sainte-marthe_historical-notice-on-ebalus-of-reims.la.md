@@ -1,17 +1,17 @@
 ---
-id: pl.141.8188
-sigla: pl.141.historical-notice-on-ebalus-of-reims
+id: pl.141.8188.la
+work: pl.141.8188
 title: "Historical notice on Ebalus of Reims"
-work: "Historical notice on Ebalus of Reims"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1111A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8188.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Historical notice on Ebalus of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 141  
 **Columns**: 141–1111A  
-
 [141] {#pl.141.141}
 Notitia historica
 NOTITIA HISTORICA.( Gallia Christiana nova, tom. IX, pag. 64.)

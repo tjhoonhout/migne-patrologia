@@ -1,17 +1,17 @@
 ---
-id: pl.101.2069
-sigla: pl.101.poems
+id: pl.101.2069.la
+work: pl.101.2069
 title: "Poems"
-work: "Poems"
 creator: "Uncertain author (Alcuin?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2069.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Uncertain author (Alcuin?)  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Carmina
 CARMINA B. ALCUINO SUPPOSITA.
@@ -119,5 +118,5 @@ CARMEN XVII. INTERCESSIO PRO MAURO.
 Vide inter Opera Rabani Mauri, infra.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Hoc Elogium vide infra in Append. [EDIT.] Hoc carmen tertium est inter alia a Quercetano edita, sed Alcuino suppositum: verus siquidem auctor se vixisse et scripsisse testatur, dum In, seu Ina regnum Saxonum Occidentalium gubernabat, qui circa annum 727 regnum abdicasse memoratur. Vide Mabill., tom. II Annal., libr. XX, pag. 79, n. 79; Alfordum, Annal. Anglo-Saxon., tom. II, ad an. Christi 725. Buggae. Mabillonio videtur hanc eamdem esse cujus exstat epistola ad Bonifacium adhucdum presbyterum, inter Bonifacianas 35 (Patrologiae tomo LXXXIX, col. 690, epist. ex ordine novo tertia) , qua ei de fausto ejus itinere Romano gratulatur, ubi nondum se dicit abbatissam, sed vilem vernaculam; quam tamen sanctus Bonifacius in alia ad eamdem epistola abbatissae titulo honorat. Mabill., tom. II Annal., lib. XIX, pag. 13, et lib. XXIII, pag. 190, num. 42. Eutuuini. Qui fuit Saxonum Occidentalium princeps, unus forte ex illis subregulis qui post Cenwalchium annis circiter decem regnum gentis inter sese divisum tenuerunt: non alius forte quam Esewinus, de quo apud Wilhelmum Malmesburiensem. Mabill., cit. lib. XIX, pag. 9, num. 16. Locus corruptus. Rex Ceadualla. Obiit Romae post acceptum baptismum anno 689, XII Kal. Maias. De eo vide Alfordum, Annal. eccles. Anglo-Saxon, ad annos 688 et 89. Post albas. Nimirum post baptismum. « Baptizatus enim rex, » inquit Alfordus l. cit., pag. 397, n. 5, « veste candida induitur, quam inde nunquam exuit. . . . . cum enim necdum virginem vestem posuisset, languore corripitur, etc. Et in ejusdem epitaphio apud Ven. Bedam libro V, cap. 7, legitur: Fonte renascentis quem Christi gratia purgans Protinus albatum vexit in arce poli. Hisce poeta insinuare videtur quod alia quaedam scripserit de Eutwino et Ceadwala regibus Saxonum Occidentalium. In. Ina rex successor Eadwalae, qui et ipse relicto regno Romam abiit anno 728. Vide Alfordum ad annos 689 et seqq. Locus corruptus. Hoc carmen apud Quercetanum est 116; compositum videtur post obitum Angilberti abbatis Centulensis, qui contigit anno 814, quia poeta illi precari cupit requiem sempiternam. Igitur Alcuino, qui ante Angilbertum e vita migravit, suppositum fuit. Vide Vitam S. Angilberti apud Mabill., Act. SS. saec. IV, parte I, pag. 91 seqq. Apud Quercet. n. 117. Fardulfus abbas fuit S. Dionysii prope Parisios anno 793, regnante Carolo Magno, quem comitatus est in expeditione adversus Saxones anno 795. Obiit vero anno 806 aut sequenti, id est, tribus annis post Alcuinum. Vide Mabill., Annal. tom. II, pag. 306. Non es! ergo Alcuini ob versum: Da cui perpetuam, etc., qui Fardulfum jam obiisse supponit. Apud Quercet. pag. 1759, ex libro VI antiq. Lectionum Canisii, pag. 411. Albinus. Non auctor carminis, sed intercessor apud Deum. An hoc nomen de Alcuino jam mortuo et in coelos recepto intelligendum sit, an de alio Albino, qui tempore Lotharii imperatoris et Hirmingardis uxoris ejus, circa annum 824 vixerit, ignotum; quod eruendum foret ex initio carminis, si quando detegatur. Ermengardis. Seu Irmengardis, quae Lothario filio Ludovici pii imp. nupsit anno 821, et tres filios genuit, Ludovicum, Lotharium et Carolum. Obiit anno 951. Annal. Metens. Nectat dilectio fratres. Quippe inter illos diuturnae inimicitiae exarserunt; sed pax inita est anno 849.

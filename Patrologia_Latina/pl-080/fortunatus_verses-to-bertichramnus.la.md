@@ -1,25 +1,24 @@
 ---
-id: pl.080.4888
-sigla: pl.80.verses-to-bertichramnus
+id: pl.080.4888.la
+work: pl.080.4888
 title: "Verses to Bertichramnus"
-work: "Verses to Bertichramnus"
 creator: "Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
-columns: "80–0387C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 80"
+columns: "80–387C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4888.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Verses to Bertichramnus
 
 **Author**: Fortunatus  
 **Series**: PL 80  
-**Columns**: 80–0387C  
-
+**Columns**: 80–387C  
 [80] {#pl.80.80}
 Versus ad Bertichramnum
 FORTUNATI VERSUS AD BERTICHRAMNUM.(Carminum lib., III, n. 22, 23.)
@@ -31,6 +30,6 @@ Curriculi genus est, memorat quod Gallia rhedam, Molliter incedens orbita sulcat
 ### II. Ad eumdem de opusculis suis (ejus ).
 
 
-[0387C] {#pl.80.0387c}
+[387C] {#pl.80.387c}
 II. Ad eumdem de opusculis suis (ejus ).
 Ardua suscepi missis epigrammata chartis, Atque cothurnato verba rotata Sapho. Percurrens tumido spumantia carmina versu, Credidi in undoso me dare vela freto. Plana procellosos ructavit pagina fluctus, Et velut Oceanus ( Oceanas ) fonte refudit aquas. Vix modo tam nitido pomposa poemata cultu, Audit Trajano Roma verenda foro. Quid si tale decus recitasset in aure senatus? Stravissent blandis aurea fila tuis. Per loca, per populos, per compita cuncta videres Currere versiculos, plebe favente, tuos. Sed tamen in vestro quaedam sermone notavi, Carmine de veteri furta novella loqui. Ex quibus in paucis superaddita syllaba fregit, Ex pede laesa suo musica clauda jacet. Nunc, venerande Pater, prece, voto, voce saluto, Commendans animum supplice corde meum. Sit tua vita diu, cujus modulante camaena, Cogimur optatis reddere verba jocis.

@@ -1,17 +1,17 @@
 ---
-id: pg.066.1659
-sigla: pg.66.saint-arsenius-the-hermit-s-arsenius-eremita
+id: pg.066.1659.grc
+work: pg.066.1659
 title: "Saint Arsenius the Hermit (S. Arsenius Eremita)"
-work: "Saint Arsenius the Hermit (S. Arsenius Eremita)"
 creator: "Arsenius the Great"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 66"
+authority-type: father
+edition: "PG 66"
 columns: "1615–1617"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1659.xml)"
 status: current
-anchors: "sigla.reference — {#pg.66.colN}"
+anchors: "migne-column — {#pg.66.colN}"
 ---
 
 # Saint Arsenius the Hermit (S. Arsenius Eremita)
@@ -19,45 +19,15 @@ anchors: "sigla.reference — {#pg.66.colN}"
 **Author**: Arsenius the Great  
 **Series**: PG 66  
 **Columns**: 1615–1617  
-
 [1615] {#pg.66.1615}
-Ἔνθ' οὔτε βαθύῤῥοος
-Ἀκαμαντοπόδας χρόνος
-Χθονὸς ἔκγονα σύρων,
-Οὐ κῆρες ἀναιδέες
-Βαθυκύμονος ὕλας.
-Ἀλλ' αὐτὸς ἀγήραος
-Αἰὼν ὁ παλαιγενὴς,
-Νέος ὢν ἅμα καὶ γέρων
-Τᾶς ἀεννάω μονᾶς
-60 Ταμίας πέλεται θεοῖς.
+Ἔνθ' οὔτε βαθύῤῥοος Ἀκαμαντοπόδας χρόνος Χθονὸς ἔκγονα σύρων, Οὐ κῆρες ἀναιδέες Βαθυκύμονος ὕλας. Ἀλλ' αὐτὸς ἀγήραος Αἰὼν ὁ παλαιγενὴς, Νέος ὢν ἅμα καὶ γέρων Τᾶς ἀεννάω μονᾶς 60 Ταμίας πέλεται θεοῖς.
 
 ### HYMNUS DECIMUS.
 
 ### ὝΜΝΟΣ ΔΕΚΑΤΟΣ.
-Μνώεο, Χριστὲ,
-Υἱὲ Θεοῖο
-Ὑψιμέδοντος,
-Οἰκέτεω σέο,
-5 Κῆρ' ἀλιτροῖο,
-Γράψαντος τάδε.
-Καί μοι ὄπασσον
-Λύσιν παθέων
-Κηριτρεφέων,
-10 Τά μοι ἐμφυῆ
-Ψυχᾷ ῥυπαρᾷ.
-Δὸς δὲ ἰδέσθαι,
-Σῶτερ Ἰησοῦ,
-Ζαθέαν αἴγλαν
-15 Σάν· ἔνθα φανεὶς
-Μέλψω ἀοιδὰν
-Ψυχᾶν παίονι,
-Παίονι γυίων,
-Πατρὶ σὺν μεγάλῳ,
-20 Πνεύματί θ' ἁγνῷ.
+Μνώεο, Χριστὲ, Υἱὲ Θεοῖο Ὑψιμέδοντος, Οἰκέτεω σέο, 5 Κῆρ' ἀλιτροῖο, Γράψαντος τάδε. Καί μοι ὄπασσον Λύσιν παθέων Κηριτρεφέων, 10 Τά μοι ἐμφυῆ Ψυχᾷ ῥυπαρᾷ. Δὸς δὲ ἰδέσθαι, Σῶτερ Ἰησοῦ, Ζαθέαν αἴγλαν 15 Σάν· ἔνθα φανεὶς Μέλψω ἀοιδὰν Ψυχᾶν παίονι, Παίονι γυίων, Πατρὶ σὺν μεγάλῳ, 20 Πνεύματί θ' ἁγνῷ.
 
-### NOTITIA.
-(GALLAND., Veterum Patrum Biblioth., tom. VII, Proleg. p. xiI.)
+### NOTITIA. (GALLAND., Veterum Patrum Biblioth., tom. VII, Proleg. p. xiI.)
 
 ### ANNO DOMINI CCCXCIV-CDXLIX.
 

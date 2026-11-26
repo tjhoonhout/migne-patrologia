@@ -1,17 +1,17 @@
 ---
-id: pl.029.5673
-sigla: pl.29.preface-to-the-gospels
+id: pl.029.5673.la
+work: pl.029.5673
 title: "Preface to the Gospels"
-work: "Preface to the Gospels"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 29"
+authority-type: father
+edition: "PL 29"
 columns: "29"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5673.xml)"
 status: current
-anchors: "sigla.reference — {#pl.29.colN}"
+anchors: "migne-column — {#pl.29.colN}"
 ---
 
 # Preface to the Gospels
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.29.colN}"
 **Author**: Jerome  
 **Series**: PL 29  
 **Columns**: 29  
-
 [29] {#pl.29.29}
 Praefatio in Evangelia
 PRAEFATIO HIERONYMI IN QUATUOR EVANGELIA.

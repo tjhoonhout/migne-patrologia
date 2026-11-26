@@ -1,0 +1,34 @@
+---
+id: pl.199.8044.la
+work: pl.199.8044
+title: "Revelation"
+creator: "Roger of Saint-Euverte d'Orléans"
+language: la
+original-language: yes
+authority-type: father
+edition: "PL 199"
+columns: "199"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8044.xml)"
+status: current
+anchors: "migne-column — {#pl.199.colN}"
+---
+
+# Revelation
+
+**Author**: Roger of Saint-Euverte d'Orléans  
+**Series**: PL 199  
+**Columns**: 199  
+[199] {#pl.199.199}
+Revelatio
+REVELATIO Quam transmisit domnus Rogerus abbas ecclesiae B. Evurtii Aurelianensis ad monachos Sancti Audoeni Rothomagi de inventione ejusdem sanctissimi pontificis Evurtii. (Circa an. 1150.)MARTEN., Anecdot., I, 413, ex ms. S. Audoeni Rothomagensis.
+REVELATIO Quam transmisit domnus Rogerus abbas ecclesiae B. Evurtii Aurelianensis ad monachos Sancti Audoeni Rothomagi de inventione ejusdem sanctissimi pontificis Evurtii. (Circa an. 1150.)[MARTEN., Anecdot., I, 413, ex ms. S. Audoeni Rothomagensis.]
+Dilectis in Christo dominis et amicis F. 1 abbati Beati Audoeni, omnique sanctae illi congregationi, frater ROGERUS 2 coenobii Beati Evurtii dictus abbas, totusque pauperum ejusdem loci conventus, salutem et dilectionem.
+
+
+[1125A] {#pl.199.1125a}
+Quod beatum et gloriosum Patrem et patronum nostrum Evurtium debito venerationis affectu honoratis, nos quidem gratias vobis pro nostra possibilitate agimus: ipse autem pius Dei famulus devotioni vestrae praemia condigna pro sua benignitate impetrabit. Nunc quia de ejus sacratissima inventione nobis congaudetis, modumque ejus, et diem studiose a nobis requiritis, brevitate congrua paucis accipite. Praedecessores nostri saeculares canonici, qui ferme ante hoc quinquennium in sancta beati confessoris ecclesia serviebant, hoc saepenumero in proposito suo habuerunt, ut angustum adhuc aedificium ecclesiae dilatarent, qui etiam in hoc rei progressi sunt, ut etiam rogum facerent de cujus calce parietes sacros construerent, quam ipsam calcem apud nos habemus. Repente autem Dei nutu mutaverunt consilium, timentes scilicet ne, si forte sanctum illum thesaurum in agro suo invenirent, ab ecclesia pellerentur, et locus ipse monachis vel regularibus canonicis, qui devotiorem cultum tanto Patri impenderent, traderetur. Cum autem placuit divinae misericordiae nos famulos suos sub regulari habitu degentes in sancta illa Ecclesia ponere, continuo non acquievimus carni et sanguini, non timentes scilicet ubi non erat timor, sed de Dei misericordia confidentes, hoc crebro et diu habuimus in precibus nostris, hoc in desideriis nostris, hoc in jejuniis et nostris afflictionibus, ut benigna Dei pietas gloriosum corpus pii Patris Evurtii famulis suis revelaret his temporibus nostris. Misertus est nostri Dominus, et desiderium pauperum suorum exaudivit. Nam quod petebamus accepimus, quod quaerebamus invenimus, apertum est nobis ubi pulsabamus. Saepe quidem domini et Patres nostri quicunque pene tam episcopi quam abbates orandi gratia, seu nos visendi, ut assolet, ad nos divertebant, submonebant et incitabant pravitatem nostram, ut sine cunctatione illud singulare gaudium nostrum quaereremus. Sed et dominus Sugerius abbas Sancti Dionysii, vir alti consilii et prudentiae excellentis, cum die quadam Aurelianis venisset, ductus est a nobis in secretarium quoddam ecclesiae nostrae, quod post altare gloriosi Patris Evurtii quadam parietis interclusione ab accessu publico erat seclusum, Ostendimus ei thecam quamdam magnam ligneam, quae deinceps super ipsius sancti venerabile sepulcrum ab antiquo sita est, in cujus fundo longus quidam et subniger lapis, quem achlesiam ( sic ) vocant, qui ad nihil aliud quam ad clausuram sepulcri videtur praeparatus, magnum magni thesauri absconditi indicium praestabat intuenti. Tum ille, hic est, inquit, hic quaerite, quia hic invenietis. Et adjecit: Nolite differre; exaltate Deum, et exaltatus exaltabit vos (Psal. XCVIII) . Collegimus audaciam non solum de tanti Patris oraculo, sed et de revelationibus ad fratres nostros factis, necnon et de miraculis aperte in conspectu nostro patratis; et ad sacrae pausationis locum, praemisso jejunio et oratione generali, feria sexta hebdomadae tertiae adventus Domini, nocte imminente, cum paucis fratribus accessimus; dehinc fodientes, duos sarcofagos non longo a se intervallo alterum super alterum invenimus, qui et ipsi erant intra quatuor parietes altrinsecus sibi oppositos, pulcherrimos quidem, et ex laterculis pictis compositos caemento optimo plano et rubeo litos. Primo sarcophagorum vigilia natalis Domini post missam secrete aperto, nihil prorsus in eo invenimus. In inferiori autem die natalis Innocentium, post matutinas, quod quaerebatur inventum est. Porro a religiosis personis id sani consilii accepimus, ut celebris illa tam sancti corporis exaltatio, seu de loco in locum translatio usque ad adventum domini regis differretur.
+
+
+[199] {#pl.199.199.2}
+Freherius qui ab anno circiter 1142 ad 1157 abbatiam Sancti Audoeni administravit. Quem Sanmarthani anno 1163 primum S. Evurtii abbatem institutum fuisse tradunt, ad quem etiam annum regularis vitae primordia in monasterio S. Evurtii referunt. Verum Froherius ad quem Rogerius scribit anno 1157 abbatialem dimiserat dignitatem. Imo Sugerius abbas Sancti Dionysii cujus hic fit mentio anno 1151, jam obierat.

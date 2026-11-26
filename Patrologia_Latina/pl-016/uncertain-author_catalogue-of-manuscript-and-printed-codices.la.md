@@ -1,17 +1,17 @@
 ---
-id: pl.016.1095
-sigla: pl.16.catalogue-of-manuscript-and-printed-codices
+id: pl.016.1095.la
+work: pl.016.1095
 title: "Catalogue of Manuscript and Printed Codices"
-work: "Catalogue of Manuscript and Printed Codices"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1095.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Catalogue of Manuscript and Printed Codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Uncertain author  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 Elenchus manuscriptorum atque editorum codicum
 ELENCHUS MANUSCRIPTORUM ATQUE EDITORUM CODICUM AD QUOS EXACTA ET EMENDATA SUNT SANCTI AMBROSII OPERA, QUAE IN HOC SECUNDO VOLUMINE CONTINENTUR.
@@ -30,7 +29,7 @@ Castigata sunt Opera hujusce voluminis prope omnia ad variantes lectiones e codi
 LIBRI TRES DE OFFICIIS. Recensiti sunt ad mss.:
 
 
-[16] {#pl.16.16}
+[16] {#pl.16.16.2}
 Thuaneum unum nunc Colbert. annorum 1000. Vaticanos tres optimae notae. Benignianum unum annorum 800. I audunenses duos, alterum ann. 700, alterum 500. Crespiensem unum annorum 700. Bigotinum unum annorum 700. Tellerianum unum annorum 600. Fuliensium unum annorum 600. Compendiensem unum annorum circ. 600. Sorbonicos duos alterum ann. 600, alterum circiter 400. Regios duos alterum ann. 600, alterum 400. Victorinos tres annorum 600, 500 et 400. Colbertinos quatuor annorum 600, 500, 400 et 300. Carnutensem unum annorum circ. 500. Dionysianum unum ejusdem propemodum aetatis. Theodoricensem unum annorum 500. Sagiensem unum annorum 500. Vallis lucentis unum annorum 500. Germanensem unum ejusdem aetatis. Pratellensem unum ejusdem etiam aetatis. Corbeiensem unum annorum 400. Lyrensem unum annorum 300. Laudinum unum annorum 300. Gemeticensem unum non multo recentiorem.
 LIBRI TRES DE VIRGINIBUS. Castigati sunt ad mss.:
 Remensem unum ab Hincmaro Ecclesiae suae datum, annorum 800. Gemeticenses duos, alterum annorum 800, alterum mutilum, annorum 700. Pratellensem unum annorum 700. Fiscanensem unum, sed mutilum annorum 700. Sagiensem, et hunc mutilum ann. 600. Albinianum unum annorum 600. Tellerianum unum annorum 600. Colbertinos duos, alterum annorum 600, alterum annorum 400. Regium unum annorum 500. Carnutensem unum, ex Abbatia sancti Petri in Valle, sed mutilum, annorum 500. Floriacensem unum annorum 500. Theodoricensem unum annorum 500. Vallis-clarae unum annorum 500. Vallis-lucentis unum ejusdem aetatis. Sorbonicum unum annorum 400.

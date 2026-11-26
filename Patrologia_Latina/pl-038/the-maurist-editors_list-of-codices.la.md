@@ -1,25 +1,24 @@
 ---
-id: pl.038.6991
-sigla: pl.38.list-of-codices
+id: pl.038.6991.la
+work: pl.038.6991
 title: "List of Codices"
-work: "List of Codices"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 38"
-columns: "38–0023"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 38"
+columns: "38–23"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6991.xml)"
 status: current
-anchors: "sigla.reference — {#pl.38.colN}"
+anchors: "migne-column — {#pl.38.colN}"
 ---
 
 # List of Codices
 
 **Author**: The Maurist Editors  
 **Series**: PL 38  
-**Columns**: 38–0023  
-
+**Columns**: 38–23  
 [38] {#pl.38.38}
 Syllabus codicum
 SYLLABUS CODICUM AD QUOS RECOGNITI SUNT SERMONES TOMI HUJUS QUINTI, ET NOTAE QUIBUS CODICES INDICANTUR.
@@ -29,5 +28,5 @@ EDITI CODICES.
 Volumen Sermonum de Diversis Joannis Ulimmerii Sermonum Augustinianorum libri per Joannem de Amerbach excusi Basileae, an. 1494 et 1495. Libri a Desiderio Erasmo recensiti et apud Basileam rursum editi Frobenianis typis, an. 1529. Am. cura publicatum Lovanii, an. 1564. Er.Parisiensis editio nonnullis sermonibus aucta an. 1571. Ulim.Editio Lovaniensium Theologorum opera longe auctior et castigatior e prelo Plantiniano profecta, an. 1576. Par.Codex Sermonum additorum a Jacobo Sirmondo, an. 1631. Lov.Supplementum a Hieronymo Vignerio procuratum et altera vice castigatius paulo excusum, an. 1655.
 
 
-[0023] {#pl.38.0023}
+[23] {#pl.38.23}
 Comparavimus praeterea eas omnes editiones initio Retract. et Confess. t. 1, memoratas. [M.]

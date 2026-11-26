@@ -1,17 +1,17 @@
 ---
-id: pg.055.1348
-sigla: pg.55.psalm-84-psalmus-lxxxiv
+id: pg.055.1348.grc
+work: pg.055.1348
 title: "Psalm 84 (Psalmus LXXXIV)"
-work: "Psalm 84 (Psalmus LXXXIV)"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 55"
+authority-type: father
+edition: "PG 55"
 columns: "737–739"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1348.xml)"
 status: current
-anchors: "sigla.reference — {#pg.55.colN}"
+anchors: "migne-column — {#pg.55.colN}"
 ---
 
 # Psalm 84 (Psalmus LXXXIV)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.55.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 55  
 **Columns**: 737–739  
-
 [737] {#pg.55.737}
 
 ### Εἰς τὸ τέλος, τοῖς υἱοῖς Κορέ, ψαλμὸς πδ'.

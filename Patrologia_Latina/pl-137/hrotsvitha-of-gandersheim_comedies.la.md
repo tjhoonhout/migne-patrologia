@@ -1,17 +1,17 @@
 ---
-id: pl.137.5861
-sigla: pl.137.comedies
+id: pl.137.5861.la
+work: pl.137.5861
 title: "Comedies"
-work: "Comedies"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5861.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Comedies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Comoediae
 COMOEDIAE SEX HROTSUITHAE.
@@ -40,7 +39,7 @@ ACTUS PRIMUS. INTERLOCUTORES: CONSTANTINUS, GALLICANUS, CONSTANTIA, ARTEMIA, ATT
 SCENA I.
 
 
-[0975A] {#pl.137.0975a}
+[975A] {#pl.137.975a}
 CONSTANTINUS.
 Taedet me, Gallicane, morarum, quia gentem, quam scis Scytharum Romanae solam resistere paci nostrisque temere praeceptis reluctari, bello protrahis lacessere, cum pro tui strenuitate id tibimet exercitii ad defensionem non ignores patriae servari.
 GALLICANUS.
@@ -49,7 +48,7 @@ CONSTANTINUS.
 Si opus est monitu? nam memoriae fixum teneo. Unde monui hortando potius quam arguendo, morem ut geras.
 
 
-[0975B] {#pl.137.0975b}
+[975B] {#pl.137.975b}
 GALLICANUS.
 Idipsum etiam studebo nunc.
 CONSTANTINUS.
@@ -61,7 +60,7 @@ Placet, tuique in me benevolentiam laudo.
 GALLICANUS.
 
 
-[0976A] {#pl.137.0976a}
+[976A] {#pl.137.976a}
 Sed summa implendae intentio servitutis summam expetit recompensationem mercedis.
 CONSTANTINUS.
 Nec injuria.
@@ -74,7 +73,7 @@ Unde ineundi praemium periculi mihi, quaeso, proponas in praesenti, quo impigre 
 CONSTANTINUS.
 
 
-[0976B] {#pl.137.0976b}
+[976B] {#pl.137.976b}
 Quod dignissimum omnique videbatur senatui gravissimum [ leg. gratissimum], nunquam tibi negabam aut negabo praemium, scilicet nostrae adeptionem familiaritatis, praecipuaeque inter palatinos dignitatis.
 GALLICANUS.
 Fateor, sed id nunc haud molior.
@@ -83,7 +82,7 @@ Si aliud expetas, oportet proferas.
 GALLICANUS.
 
 
-[0977A] {#pl.137.0977a}
+[977A] {#pl.137.977a}
 Imo aliud.
 CONSTANTINUS.
 Quid?
@@ -101,7 +100,7 @@ CONSTANTINUS.
 Non.
 
 
-[0977B] {#pl.137.0977b}
+[977B] {#pl.137.977b}
 GALLICANUS.
 Moveberis indignatione.
 CONSTANTINUS.
@@ -117,7 +116,7 @@ Non interrumpo.
 GALLICANUS.
 
 
-[0977C] {#pl.137.0977c}
+[977C] {#pl.137.977c}
 Ipsamque, si tua annuerit pietas, desponsare gestio.
 CONSTANTINUS.
 Non leve appetit praemium, sed summum vobisque, o principes, ante insolitum.
@@ -129,7 +128,7 @@ CONSTANTINUS.
 Non abnuo quantum ad me; sed subtili primum inquisitione reor investigandum, an filia praebeat assensum.
 
 
-[0977D] {#pl.137.0977d}
+[977D] {#pl.137.977d}
 PRINCIPES.
 Consequens est.
 CONSTANTINUS.
@@ -146,7 +145,7 @@ Huc ades, o filia Constantia, paucis te volo.
 CONSTANTIA.
 
 
-[0978A] {#pl.137.0978a}
+[978A] {#pl.137.978a}
 Adsum, domine mi; jube, quid velis.
 CONSTANTINUS.
 Anxietate cordis fatigor, gravique tristitia afficior.
@@ -163,7 +162,7 @@ Expaveo; quid est, domine mi?
 CONSTANTINUS.
 
 
-[0978B] {#pl.137.0978b}
+[978B] {#pl.137.978b}
 Piget dicere, ne contristeris.
 CONSTANTIA.
 Multo magis contristor, si non dixeris.
@@ -178,7 +177,7 @@ Me?
 CONSTANTINUS
 
 
-[0978C] {#pl.137.0978c}
+[978C] {#pl.137.978c}
 Te.
 CONSTANTIA.
 Mallem mori.
@@ -194,7 +193,7 @@ CONSTANTINUS.
 Convenit. Sed hinc coarctor nimium, quia si, quod debet fieri paterno more, te in proposito permansum ire consensero, haud leve damnum patiar in publica re. Si autem, quod absit, renitor, aeternis cruciandus poenis subjacebo.
 
 
-[0978D] {#pl.137.0978d}
+[978D] {#pl.137.978d}
 CONSTANTIA.
 Si enim divinum desperarem adesse auxilium, mihi quam maxime, mihi potissimum esset dolendum.
 CONSTANTINUS.
@@ -204,7 +203,7 @@ Nunc autem nullus relinquitur locus moestitiae, praesumenti 7 de Domini pietate.
 CONSTANTINUS.
 
 
-[0979A] {#pl.137.0979a}
+[979A] {#pl.137.979a}
 Quam bene dicis, mea Constantia!
 CONSTANTIA.
 Si meum digneris captare consilium, praemonstrabo qualiter utrumque evadere possis damnum.
@@ -215,7 +214,7 @@ Simula, prudenter peracta expeditione, ipsius votis te satisfacturum esse; et ut
 CONSTANTINUS.
 
 
-[0979B] {#pl.137.0979b}
+[979B] {#pl.137.979b}
 Et quid, si victor reverteretur, mihi erit agendum?
 CONSTANTIA.
 Reor Omnipatrem prius esse invocandum, quo ab hujusmodi intentione Gallicani revocet animum.
@@ -228,7 +227,7 @@ Eam et Gallicanum laeta promissione circumveniam.
 CONSTANTIA.
 
 
-[0979C] {#pl.137.0979c}
+[979C] {#pl.137.979c}
 Vade in pace, mi domine.
 
 ### SCENA III.
@@ -245,7 +244,7 @@ GALLICANUS.
 Silete, quiescite, Augustus revertitur, non ut abiit obscuro, sed vultu admodum sereno.
 
 
-[0979D] {#pl.137.0979d}
+[979D] {#pl.137.979d}
 PRINCIPES.
 Bona fortuna.
 GALLICANUS.
@@ -262,7 +261,7 @@ Quid dixit?
 PRINCIPES.
 
 
-[0980A] {#pl.137.0980a}
+[980A] {#pl.137.980a}
 Procede, procede, vocat te.
 GALLICANUS.
 Dii propitii, favete!
@@ -279,7 +278,7 @@ Quid unum?
 GALLICANUS.
 
 
-[0980B] {#pl.137.0980b}
+[980B] {#pl.137.980b}
 Ejus responsum.
 CONSTANTINUS.
 Filiae?
@@ -295,7 +294,7 @@ GALLICANUS.
 Exopto.
 
 
-[0980C] {#pl.137.0980c}
+[980C] {#pl.137.980c}
 CONSTANTINUS.
 Sui primicerios Joannem et Paulum tecum commoratum iri decrevit, usque in diem nuptiarum.
 GALLICANUS.
@@ -308,7 +307,7 @@ CONSTANTINUS.
 Scilicet tui filias secum versa vice desiderat interim mansum ire, quatenus illarum per sodalitatem tibi fiat morigera.
 
 
-[0980D] {#pl.137.0980d}
+[980D] {#pl.137.980d}
 GALLICANUS.
 Euax, Euax! Omnia meis respondent votis.
 CONSTANTINUS.
@@ -323,11 +322,11 @@ Adsunt illustres Gallicani natae, tuae familiaritati, hera Constantia, pro sui p
 CONSTANTIA.
 
 
-[0981A] {#pl.137.0981a}
+[981A] {#pl.137.981a}
 Placet. (Introducantur honorifice.) Amator virginitatis et inspirator castitatis, Christe, qui me precibus martyris tuae Agnetis a lepra pariter corporis et ab errore eripiens gentilitatis, invitasti ad virgineum tui genitricis thalamum, in quo tu manifestus es verus Deus, retro exordium natus a Deo Patre, idemque verus homo ex matre natus in tempore, te veram et coaeternam Patri sapientiam, per quam facta sunt omnia et cujus dispositione consistunt et moderantur universa, suppliciter exoro ut Gallicanum, qui tui in me amorem subripiendo conatur exstinguere, post te trahendo ab injusta intentione revocare, suique filias digneris tibi assignare sponsas, et instilla cogitationibus earum tui amoris dulcedinem, quatenus exsecrantes carnale consortium pervenire mereantur ad sacrarum societatem virginum.
 
 
-[0981B] {#pl.137.0981b}
+[981B] {#pl.137.981b}
 ARTEMIA.
 Ave, Constantia, imperialis hera.
 CONSTANTIA.
@@ -338,7 +337,7 @@ CONSTANTIA.
 Unum Dominum habemus in coelis, cui debetur devotio nostrae servitutis, in cujus fide et dilectione condecet nos servata corporis integritate unanimiter perseverare, ut mereamur aulam coelestis patriae cum palma virginitatis introire.
 
 
-[0981C] {#pl.137.0981c}
+[981C] {#pl.137.981c}
 ARTEMIA.
 In nullo reluctamur, sed testes in omnibus praeceptis parere nitimur, 9 praecipue in agnitione veritatis et servandae proposito virginitatis.
 CONSTANTIA.
@@ -361,7 +360,7 @@ Ite citi ad Gallicanum, et inhaerentes ejus lateri suadete illi paulatim mysteri
 PAULUS.
 
 
-[0982A] {#pl.137.0982a}
+[982A] {#pl.137.982a}
 Deus det proventum! Nos adhibemus frequentationes hortamentorum.
 
 ### SCENA VII.
@@ -376,7 +375,7 @@ PAULUS.
 Non immerito, nam vulgo dicitur: Qui dilectis obsequitur, et ipse sit dilectus.
 
 
-[0982B] {#pl.137.0982b}
+[982B] {#pl.137.982b}
 GALLICANUS.
 Verum.
 JOANNES.
@@ -389,7 +388,7 @@ GALLICANUS.
 Capitolium et templa primum nobis intranda, numinaque deorum placanda sunt ritu sacrificiorum, quo prosperentur exitus pugnae.
 
 
-[0982C] {#pl.137.0982c}
+[982C] {#pl.137.982c}
 TRIBUNI.
 Necesse.
 JOANNES.
@@ -419,7 +418,7 @@ Hercle hostes!
 GALLICANUS.
 
 
-[0983A] {#pl.137.0983a}
+[983A] {#pl.137.983a}
 Resistamus fortiter et congrediamur viriliter.
 TRIBUNI.
 Si est utilis nostri congressio cum tantis?
@@ -435,7 +434,7 @@ GALLICANUS.
 Eh heu! quid erit, cum tribuni me spernunt, se tradunt?
 
 
-[0983B] {#pl.137.0983b}
+[983B] {#pl.137.983b}
 JOANNES.
 Fac votum Deo coeli te Christianum fieri, et vinces.
 GALLICANUS.
@@ -447,7 +446,7 @@ Quid dicam ignoro; ipsa quam toleratis me urget passio. Restat ut nos duci trada
 HOSTES.
 
 
-[0983C] {#pl.137.0983c}
+[983C] {#pl.137.983c}
 Alias non evademus.
 BRADAN.
 Dux Gallicane, noli in nostri perniciem saevire, sed parce et utere ut libet nostra servitute.
@@ -459,7 +458,7 @@ GALLICANUS.
 Solvite procinctum, mei milites; nemo laedatur, nemo perimatur; amplectamur foederatos, quos publicos insectabamur inimicos.
 
 
-[0983D] {#pl.137.0983d}
+[983D] {#pl.137.983d}
 JOANNES.
 Quanto magis valet intenta precatio, quam humana praesumptio!
 GALLICANUS.
@@ -473,7 +472,7 @@ Sed quod vovetur in perturbatione, solvendum est in tranquillitate.
 GALLICANUS.
 
 
-[0984A] {#pl.137.0984a}
+[984A] {#pl.137.984a}
 Assentio; unde quantocius baptizari gestio, ac reliquum vitae in Dei obsequio vacare.
 PAULUS.
 Justum.
@@ -490,7 +489,7 @@ PAULUS.
 Nullo modo, sed vero Deo.
 
 
-[0984B] {#pl.137.0984b}
+[984B] {#pl.137.984b}
 GALLICANUS.
 Unde templa arbitror transeunda.
 JOANNES.
@@ -506,7 +505,7 @@ CONSTANTINUS
 Admiror, o milites, cur Gallicanus tandiu se subtrahat nostris conspectibus
 
 
-[0984C] {#pl.137.0984c}
+[984C] {#pl.137.984c}
 MILITES.
 Ut urbem intravit, gressum ad domum sancti Petri concite tetendit, terratenusque prostratus pro recepta victoria grater impendit Altithrono. 11
 CONSTANTINUS.
@@ -524,7 +523,7 @@ CONSTANTINUS.
 Diu te, Gallicane, sustinui, ut modum exitumque experirer praelii.
 
 
-[0984D] {#pl.137.0984d}
+[984D] {#pl.137.984d}
 GALLICANUS.
 Dicam digestim.
 CONSTANTINUS.
@@ -538,7 +537,7 @@ Rogas?
 CONSTANTINUS.
 
 
-[0985A] {#pl.137.0985a}
+[985A] {#pl.137.985a}
 Curiose.
 GALLICANUS.
 Expono.
@@ -555,7 +554,7 @@ Pessima.
 GALLICANUS.
 
 
-[0985B] {#pl.137.0985b}
+[985B] {#pl.137.985b}
 Quo pacto tribuni cum suis legionibus advenere, meque euntem undiquesecus sepsere.
 CONSTANTINUS.
 Pomposo admodum apparatu egrediebaris.
@@ -571,7 +570,7 @@ GALLICANUS.
 Ego quidem nefanda sacrificia iteravi, nec aderant qui adjuvarent dii; sed invalescente congressione plurimi ex nostris interiere.
 
 
-[0985C] {#pl.137.0985c}
+[985C] {#pl.137.985c}
 CONSTANTINUS.
 Confundor audiendo.
 GALLICANUS.
@@ -586,7 +585,7 @@ GALLICANUS.
 Quid possem facere, nisi fugam captare?
 
 
-[0985D] {#pl.137.0985d}
+[985D] {#pl.137.985d}
 CONSTANTINUS.
 Non.
 GALLICANUS.
@@ -602,7 +601,7 @@ Mei familiares socii Joannes et Paulus suaserunt mihi votum fecisse Creatori.
 CONSTANTINUS.
 
 
-[0986A] {#pl.137.0986a}
+[986A] {#pl.137.986a}
 Salubre.
 GALLICANUS.
 Experiebar. Ut os ad vovendum aperui, coeleste juvamen sensi.
@@ -616,7 +615,7 @@ GALLICANUS.
 Comprobavi; nec mora, astiterunt mihi a dextra laevaque milites armati, quorum vultum minime agnovi, promittentes auxilium sui.
 
 
-[0986B] {#pl.137.0986b}
+[986B] {#pl.137.986b}
 CONSTANTINUS.
 Coelestis militia.
 GALLICANUS.
@@ -625,7 +624,7 @@ CONSTANTINUS.
 Grates prosperitatis auctori, qui in se sperantes non patitur confundi.
 
 
-[0986C] {#pl.137.0986c}
+[986C] {#pl.137.986c}
 GALLICANUS.
 Experimento didici.
 CONSTANTINUS.
@@ -641,7 +640,7 @@ Et qui?
 GALLICANUS.
 
 
-[0986D] {#pl.137.0986d}
+[986D] {#pl.137.986d}
 Proposui promerendae gratiae pretium.
 CONSTANTINUS.
 Quale?
@@ -653,7 +652,7 @@ GALLICANUS.
 Ego quidem, baptismate imbutus, totum me Deo subjugavi, in tantum, ut tuae quam prae omnibus dilexi abrenunciarem filiae, quo abstinens conjugii placerem Virginis proli.
 
 
-[0987A] {#pl.137.0987a}
+[987A] {#pl.137.987a}
 CONSTANTINUS.
 Accede propius, ut irruam in tuos amplexus. Nunc quidem, nunc cogor tibi detegere quod ad tempus studebam velare.
 GALLICANUS.
@@ -666,7 +665,7 @@ CONSTANTINUS.
 Tantoque servandae virginitatis flagrant amore, ut nec minis nec blandimentis revocari possint ab intentione.
 
 
-[0987B] {#pl.137.0987b}
+[987B] {#pl.137.987b}
 GALLICANUS.
 Perseverent, exopto.
 CONSTANTINUS.
@@ -681,7 +680,7 @@ SCENA XIII.
 GALLICANUS.
 
 
-[0987C] {#pl.137.0987c}
+[987C] {#pl.137.987c}
 Vivite feliciter, o sanctae virgines, perseverantes in Dei timore, decusque virginitatis inviolatum servate, quo dignae inveniamini amplexibus Regis aeterni.
 CONSTANTIA.
 Eo liberius servabimus, quo te non contra luctari sentimus.
@@ -693,13 +692,13 @@ GALLICANUS.
 Si in melius mutatus non essem, tuae promissioni 13 assensum non praeberem.
 
 
-[0987D] {#pl.137.0987d}
+[987D] {#pl.137.987d}
 CONSTANTIA.
 Amicus pudicitiae virginalis et fautor totius bonae voluntatis, qui te ab injusta intentione revocavit, meamque virginitatem sibi signavit, dignetur nos pro corporali discidio quandoque associatum ire in aeterno gaudio.
 GALLICANUS.
 
 
-[0988A] {#pl.137.0988a}
+[988A] {#pl.137.988a}
 Fiat, fiat!
 CONSTANTINUS.
 Cum vinculum Christi amoris in unius nos societate conjungat religionis, decet ut, quasi gener Augustorum, honorifice nobiscum habites intra palatium.
@@ -711,7 +710,7 @@ GALLICANUS.
 Unde non expedit me frequentius virginem intueri, quam prae parentibus, prae vita, prae anima, a me scis amari.
 
 
-[0988B] {#pl.137.0988b}
+[988B] {#pl.137.988b}
 CONSTANTINUS.
 Ut libet.
 GALLICANUS.
@@ -723,7 +722,7 @@ Sed illi potissimum, quis in necessitate largius praestat auxilium.
 CONSTANTINUS.
 
 
-[0988C] {#pl.137.0988c}
+[988C] {#pl.137.988c}
 Ut asseris.
 GALLICANUS.
 Partem possessionis, quae ad filias pertinet, excipio, partemque ad susceptionem peregrinorum mihi reservo. De reliquo proprios servos libertate donatos ditari, pauperumque necessitates volo sustentari.
@@ -733,7 +732,7 @@ GALLICANUS.
 Me ipsum etiam sancto viro Hilariano in urbe ostendi 1 individuum sodalem ardeo associatum iri quo ibidem reliquum vitae in Dei laude pauperumque vacem susceptione.
 
 
-[0988D] {#pl.137.0988d}
+[988D] {#pl.137.988d}
 CONSTANTINUS.
 Simplex Esse, cui semper est posse, sinat tui esse prosperis successionibus juxta sui velle vigere, et perducat te ad gaudia aeternitatis, qui regnat et gloriatur in unitate Trinitatis.
 GALLICANUS.
@@ -745,11 +744,11 @@ ACTUS SECUNDUS. INTERLOCUTORES: JULIANUS IMPERATOR, CONSULES, MILITES, TERENTIAN
 ### SCENA I.
 
 
-[0989] {#pl.137.0989}
+[989] {#pl.137.989}
 SCENA I.
 
 
-[0989A] {#pl.137.0989a}
+[989A] {#pl.137.989a}
 JULIANUS.
 14 Incommodum satis nostro probatur esse imperio, quod christiani libero utuntur arbitrio, et jactant se leges debere sequi, quas accipiebant temporibus Constantini.
 CONSULES.
@@ -762,7 +761,7 @@ JULIANUS.
 O milites, accingimini, et nudate christicolas possessionibus propriis, objiciendo sententiam Christi dicentis: Qui non renuntiaverit omnibus quae possidet, N. P. T. M. V. E. S. P. T.
 
 
-[0989B] {#pl.137.0989b}
+[989B] {#pl.137.989b}
 MILITES.
 In nobis non erit mora.
 
@@ -780,7 +779,7 @@ MILITES.
 Dicemus: Castella, quae Gallicanus sibi retinuit, decrevimus intrasse, tuaeque servituti usurpasse; sed, si quis ex nostris pedem admovit, leprosus seu energumenus est factus.
 
 
-[0989C] {#pl.137.0989c}
+[989C] {#pl.137.989c}
 JULIANUS.
 Revertimini, ipsumque compellite vel patriam deserere, vel idolis sacrificare.
 
@@ -794,14 +793,14 @@ SCENA IV.
 MILITES.
 
 
-[0989D] {#pl.137.0989d}
+[989D] {#pl.137.989d}
 Gallicanus, ut jussisti, patria expulsus Alexandriam petiit, ibique a Rauciano comite tentus gladio est peremptus.
 JULIANUS.
 O bene factum!
 MILITES.
 
 
-[0990A] {#pl.137.0990a}
+[990A] {#pl.137.990a}
 Sed Joannes et Paulus te fastidiunt.
 JULIANUS.
 Quid agunt?
@@ -820,7 +819,7 @@ JOANNES.
 Fuimus.
 
 
-[0990B] {#pl.137.0990b}
+[990B] {#pl.137.990b}
 JULIANUS.
 Unde decet ut meo inhaerentes lateri serviatis in palatio, in quo nutriti estis a puero.
 PAULUS.
@@ -837,7 +836,7 @@ JULIANUS.
 In quo?
 
 
-[0990C] {#pl.137.0990c}
+[990C] {#pl.137.990c}
 JOANNES.
 Religione et merito.
 JULIANUS.
@@ -850,7 +849,7 @@ PAULUS.
 Deteriora imitaris. Qui ecclesias frequentabant, et excusso diademate 15 prostrati Jesum Christum adorabant.
 
 
-[0990D] {#pl.137.0990d}
+[990D] {#pl.137.990d}
 JULIANUS.
 Ad haec me non cogitis.
 JOANNES.
@@ -858,7 +857,7 @@ Ideo illis es dissimilis.
 PAULUS.
 
 
-[0991A] {#pl.137.0991a}
+[991A] {#pl.137.991a}
 Nam quia adolebantur Creatori, Augustalis apicem dignitatis ornabant et beatificabant insignibus suae probitatis et sanctitatis, prosperisque ad vota successionibus pollebant.
 JULIANUS.
 Certe ego.
@@ -870,7 +869,7 @@ JOANNES.
 Placetne tibi, o Paule, clericus?
 
 
-[0991B] {#pl.137.0991b}
+[991B] {#pl.137.991b}
 PAULUS.
 Diaboli capellanus.
 JULIANUS.
@@ -883,7 +882,7 @@ PAULUS.
 Nihil; sed subjungendum est quod ad te. Postquam enim mundus eis non erat dignus habendis, suscepti sunt inter angelos, tibique infelix respublica relinquebatur regenda.
 
 
-[0991C] {#pl.137.0991c}
+[991C] {#pl.137.991c}
 JULIANUS.
 Cur infelix juxta id temporis?
 JOANNES.
@@ -894,7 +893,7 @@ JULIANUS.
 Licet satis multis a vobis dehonestatus sim, adhuc tamen parcens audaciae cupio vos inter primos in palatio extollere.
 
 
-[0991D] {#pl.137.0991d}
+[991D] {#pl.137.991d}
 JOANNES.
 Ne fatiga te, quia nec minis, nec blandimentis cogimur cedere.
 JULIANUS.
@@ -906,7 +905,7 @@ Abite, discedite, quae monui perpetrate.
 JOANNES.
 
 
-[0992A] {#pl.137.0992a}
+[992A] {#pl.137.992a}
 Acceptas non flocci faciamus inducias, sed facultates coelo permittamus, nosque jejuniis et obsecrationibus Deo interim commendemus.
 PAULUS.
 Consequens est.
@@ -922,7 +921,7 @@ TERENTIANUS.
 Imperator Julianus cui servio misit vobis, Joannes et Paule, pro sui clementia aureum simulacrum Jovis, cui thura gratis imponere debetis. Quod si nolueritis, capitalem sententiam subibitis.
 
 
-[0992B] {#pl.137.0992b}
+[992B] {#pl.137.992b}
 JOANNES.
 Si Julianus sit tuus dominus, habeto pacem cum illo, et utere ejus gratia. Nobis non est alius nisi Dominus noster Jesus Christus, pro cujus amore desideramus mori, quo mereamur aeternis gaudiis perfrui.
 TERENTIANUS.
@@ -930,7 +929,7 @@ Quid tardatis, milites? stringite ferrum, et interficite imperatoris deorumque r
 MILITES.
 
 
-[0992C] {#pl.137.0992c}
+[992C] {#pl.137.992c}
 Et quid dicemus rogati?
 TERENTIANUS.
 Simulate quasi exsilio sint destinati.
@@ -945,7 +944,7 @@ CHRISTICOLAE.
 Stridet dentibus, sputa jacit, torquet insana lumina; nam plenus est daemoniis.
 
 
-[0992D] {#pl.137.0992d}
+[992D] {#pl.137.992d}
 TERENTIANUS.
 Vae patri! ubi agitatur.
 CHRISTICOLAE.
@@ -957,7 +956,7 @@ Si te hortante deliquit, te compatiente poenas luit.
 TERENTIANUS.
 
 
-[0993A] {#pl.137.0993a}
+[993A] {#pl.137.993a}
 Ego quidem parui jussis impiissimi imperatoris Juliani.
 CHRISTICOLAE.
 Ideo namque ipse divina perculsus est ultione.
@@ -969,7 +968,7 @@ TERENTIANUS.
 Quid si curram et poenitens sceleris sacris provolvar tumulis?
 
 
-[0993B] {#pl.137.0993b}
+[993B] {#pl.137.993b}
 CHRISTICOLAE.
 Veniam mereberis, si tamen baptismate mundaberis.
 
@@ -977,7 +976,7 @@ Veniam mereberis, si tamen baptismate mundaberis.
 SCENA IX.
 
 
-[0994A] {#pl.137.0994a}
+[994A] {#pl.137.994a}
 TERENTIANUS.
 Gloriosi testes Christi, Joannes et Paule, imitamini exemplum magistri eadem jubentis, et orate pro persecutorum delictis. Este compatientes orbati patris angustiis et misereamini furientis nati miseriis, quo ambo tincti fonte baptismatis perseveremus in fide sanctae Trinitatis.
 CHRISTICOLAE.
@@ -988,13 +987,13 @@ Gratias Regis aeternitatis, qui suis militibus tantum praestitit honoris, ut non
 ### II. DULCITIUS.
 
 
-[0994B] {#pl.137.0994b}
+[994B] {#pl.137.994b}
 II. DULCITIUS.
 
 ### ARGUMENTUM IN DULCITIUM.
 
 
-[0993] {#pl.137.0993}
+[993] {#pl.137.993}
 ARGUMENTUM IN DULCITIUM.
 Passio sanctarum virgiuum Agapes, Chioniae et Irenae, quas sub nocturno silentio Dulcitius praeses clam adiit, cupiens earum amplexibus saturari. Sed mox ut intravit, mente captus ollas et sartagines pro virginibus amplectendo osculabatur, donec facies et vestes horribili nigredine inficiebantur. Deinde Sisinnio comiti jussu perpuniendas [ leg. j. imperatoris pun.] virgines cessit, qui etiam miris modis illusus tandem Agapen et Chioniam concremari et Irenam jussit perfodi.
 
@@ -1005,7 +1004,7 @@ INTERLOCUTORES: DIOCLETIANUS, AGAPE, CHIONIA, IRENA, DULCITIUS, MILITES.
 SCENA I.
 
 
-[0993C] {#pl.137.0993c}
+[993C] {#pl.137.993c}
 DIOCLETIANUS.
 Parentelae claritas, ingenuitas, vestrumque serenitas pulchritudinis exigit vos nuptiali lege primis in palatio copulari, quod nostri jussio annuerit fieri, si Christum negare nostrisque diis sacrificia velitis ferre.
 AGAPE.
@@ -1016,11 +1015,11 @@ AGAPE.
 Quod signum fatuitatis nobis inesse deprehendis?
 
 
-[0993D] {#pl.137.0993d}
+[993D] {#pl.137.993d}
 18 DIOCLETIANUS.
 
 
-[0994C] {#pl.137.0994c}
+[994C] {#pl.137.994c}
 Evidens magnumque.
 AGAPE.
 In quo?
@@ -1035,12 +1034,12 @@ Tui reique publicae quam gubernas.
 DIOCLETIANUS.
 
 
-[0994D] {#pl.137.0994d}
+[994D] {#pl.137.994d}
 Ista insanit. Amoveatur.
 CHIONIA.
 
 
-[0995A] {#pl.137.0995a}
+[995A] {#pl.137.995a}
 Mea germana non insanit, sed tui stultitiam juste reprehendit.
 DIOCLETIANUS.
 Ista inclementius bacchatur, unde nostris conspectibus aeque subtrahatur, et tertia discutiatur.
@@ -1054,7 +1053,7 @@ DIOCLETIANUS.
 Flecte cervicem diis, et esto sororibus exemplum correctionis et causa liberationis.
 
 
-[0995B] {#pl.137.0995b}
+[995B] {#pl.137.995b}
 IRENA.
 Conquiniscant idolis, qui velint incurrere iram Celsitonantis, ego quidem caput regali unguento delibutum non dehonestabo, pedibus simulacrorum submittendo.
 DIOCLETIANUS.
@@ -1066,7 +1065,7 @@ Non suadeo tibi venerari servos, sed dominorum principumque deos.
 IRENA.
 
 
-[0995C] {#pl.137.0995c}
+[995C] {#pl.137.995c}
 Nonne is est cujusvis servus, qui ab artifice pretio comparatur, ut emptitius?
 DIOCLETIANUS.
 Hujus praesumptio verbositatis tollenda est suppliciis.
@@ -1080,7 +1079,7 @@ SCENA II.
 DULCITIUS.
 
 
-[0995D] {#pl.137.0995d}
+[995D] {#pl.137.995d}
 Producite, milites, producite quas tenetis in carcere.
 MILITES.
 Ecce quas vocasti.
@@ -1095,7 +1094,7 @@ Credibile.
 DULCITIUS.
 
 
-[0996A] {#pl.137.0996a}
+[996A] {#pl.137.996a}
 Exaestuo illas ad mei amorem trahere.
 MILITES.
 Diffidimus te praevalere.
@@ -1113,7 +1112,7 @@ MILITES.
 Parvi pendunt.
 
 
-[0996B] {#pl.137.0996b}
+[996B] {#pl.137.996b}
 DULCITIUS.
 Et quid fiet?
 MILITES.
@@ -1132,7 +1131,7 @@ SCENA III.
 DULCITIUS.
 
 
-[0996C] {#pl.137.0996c}
+[996C] {#pl.137.996c}
 Quid agunt captivae sub hoc noctis tempore?
 MILITES.
 Vacant hymnis.
@@ -1150,7 +1149,7 @@ SCENA IV.
 AGAPE.
 
 
-[0996D] {#pl.137.0996d}
+[996D] {#pl.137.996d}
 Quid strepit prae foribus?
 IRENA.
 Infelix Dulcitius ingreditur.
@@ -1165,7 +1164,7 @@ Lustrabo. Accedite, quaeso, per rimulas perspicite.
 AGAPE.
 
 
-[0997A] {#pl.137.0997a}
+[997A] {#pl.137.997a}
 Quid est?
 IRENA.
 Ecce, iste stultus mente alienatus aestimat se nostris uti amplexibus.
@@ -1179,7 +1178,7 @@ IRENA.
 Nam facies, manus ac vestimenta, adeo sordida, adeo coinquinata, ut nigredo quae inhaesit similitudinem Aethiopis exprimat.
 
 
-[0997B] {#pl.137.0997b}
+[997B] {#pl.137.997b}
 AGAPE.
 Decet, ut talis appareat corpore, qualis a diabolo possidetur in mente.
 IRENA.
@@ -1195,7 +1194,7 @@ MILITES.
 Vox senioris nostri, sed imago diaboli. Non subsistamus, sed fugam maturemus; phantasma vult nos pessumdare.
 
 
-[0997C] {#pl.137.0997c}
+[997C] {#pl.137.997c}
 DULCITIUS.
 Ad palatium ibo, et quam abjectionem patior principibus vulgabo
 
@@ -1208,7 +1207,7 @@ Quid hoc vile ac detestabile monstrum, scissis et nigellis panniculis obsitum? P
 DULCITIUS.
 
 
-[0997D] {#pl.137.0997d}
+[997D] {#pl.137.997d}
 Vae, vae! Quid contigit? Nonne splendidissimis vestibus indutus, totoque corpore videor nitidus, et quicunque me aspicit velut horribile monstrum fastidit? Ad conjugem revertar, quo ab illa quid erga me actum sit experiar. 20 En, solutis crinibus egreditur, omnisque domus lacrymis prosequitur.
 
 ### SCENA VII.
@@ -1220,7 +1219,7 @@ Nunc tandem sentio me illusum illarum maleficiis.
 CONJUX.
 
 
-[0998A] {#pl.137.0998a}
+[998A] {#pl.137.998a}
 Hoc me vehementer confudit, hoc praecipue contristavit, quod quid patiebaris ignorasti.
 DULCITIUS.
 Mando ut lascivae praesententur puellae, et abstractis vestibus publice denudentur, quo versa vice quid nostra possint ludibria experiantur.
@@ -1234,7 +1233,7 @@ Frustra sudamus, in vanum laboramus. Ecce, vestimenta virgineis corporibus inhae
 SCENA IX.
 
 
-[0998B] {#pl.137.0998b}
+[998B] {#pl.137.998b}
 DIOCLETIANUS.
 Dolet nimium quod praesidem Dulcitium audio adeo illusum, adeo exprobratum, adeo calumniatum. Sed, ne viles mulierculae jactent se impune nostris diis deorumque cultoribus illudere, Sisinnium comitem dirigam ad ultionem exercendam.
 
@@ -1248,7 +1247,7 @@ SISINNIUS.
 Irenam reservate et reliquas producite.
 
 
-[0998C] {#pl.137.0998c}
+[998C] {#pl.137.998c}
 MILITES.
 Cur unam excipis?
 SISINNIUS.
@@ -1266,7 +1265,7 @@ AGAPE.
 Si praebebimus?
 
 
-[0998D] {#pl.137.0998d}
+[998D] {#pl.137.998d}
 SISINNIUS.
 Ferte libamina diis
 CHIONIA.
@@ -1279,7 +1278,7 @@ SISINNIUS.
 Deponite duritiam cordis, et sacrificate. Sin autem, faciam vos interfectum iri, juxta praeceptum imperatoris Diocletiani.
 
 
-[0999A] {#pl.137.0999a}
+[999A] {#pl.137.999a}
 CHIONIA.
 Decet ut in nostri necem obtemperes jussis tui imperatoris, cujus nos decreta contemnere noscis. Si autem parcendo moram feceris, aequum est ut tu interficiaris.
 SISINNIUS.
@@ -1290,7 +1289,7 @@ AGAPE.
 Non tibi, Domine, non tibi haec potentia insolita, ut ignis vim virtutis suae obliviscatur, tibi obtemperando. Sed taedet nos morarum. Ideo rogamus solvi retinacula animarum, quo exstinctis corporibus tecum plaudent in aethere nostri spiritus.
 
 
-[0999B] {#pl.137.0999b}
+[999B] {#pl.137.999b}
 MILITES.
 O novum, o stupendum miraculum! Ecce, animae egressae sunt corpore, et nulla laesionis reperiuntur vestigia; sed nec capilli, nec vestimenta ab igne sunt ambusta, quo minus corpora.
 SISINNIUS.
@@ -1303,7 +1302,7 @@ SCENA XII.
 SISINNIUS.
 
 
-[0999C] {#pl.137.0999c}
+[999C] {#pl.137.999c}
 Pertimesce, Irena, necem sororum, et cave perire exemplo illarum.
 IRENA.
 Opto exemplum earum moriendo sequi, quo merear cum his aeternaliter laetari.
@@ -1318,7 +1317,7 @@ Quanto acrius torqueor, tanto gloriosius exaltabor.
 SISINNIUS.
 
 
-[0999D] {#pl.137.0999d}
+[999D] {#pl.137.999d}
 Supplicia non metuis; admovebo quod horresces.
 IRENA.
 Quidquid irrogabis adversi, evadam juvamine Christi.
@@ -4512,5 +4511,5 @@ MATRONAE.
 Suscipe. Domine. Amen.
 
 
-[137] {#pl.137.137}
+[137] {#pl.137.137.2}
 Novissimus Comoediarum Hrotsuithae editor Q. Magnin, hic legendum monet Ostiensi loco ostendi. [EDIT. PATROL.] Hunc locum sic restituit D. Magnin: Jucundor audiendo, praecordialique laetor gaudimonio.

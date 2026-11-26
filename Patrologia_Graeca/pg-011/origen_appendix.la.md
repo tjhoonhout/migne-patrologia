@@ -1,0 +1,35 @@
+---
+id: pg.011.201.la
+work: pg.011.201
+title: "Appendix"
+creator: "Origen"
+language: la
+original-language: no
+translation-of: pg.011.201.grc
+authority-type: father
+edition: "PG 11"
+columns: "1712–1714"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/201.xml)"
+status: current
+anchors: "migne-column — {#pg.11.colN}"
+---
+
+# Appendix
+
+**Author**: Origen  
+**Series**: PG 11  
+**Columns**: 1712–1714  
+[1712] {#pg.11.1712}
+
+### DIALOGUS DE RECTA IN DEUM FIDE.
+
+### ADMONITIO.
+Cardinalis Baronius ad annum Christi 220, § 8, ait hæreticos quosdam, audita Ambrosii ad catholicam fidem conversione, malo animo consilioque impulsos disputandi causa ad Origenem accessisse, delectoque sermonis sui judice philosopho, qui a Christiana religione abhorrebat, initium fecisse disputandi: ad extremum penes universam Ecclesiam catholicam fuisse victoriam: quo factum est ut multi gentiles et hæretici etiam cum Eutropio judice religionem Christianam amplexi sint. Hæc quidem hauserat vir doctissimus e præfatione præfixa libello De recta in Deum fide, qui et Dialogus contra Marcionistas inscribi solet. Verum præfatio isthæc deest in Pici codice, in aliis variat. Certe quam Latine exhibet Basileensis operum Origenis editio ann. 1571, et textus Græcus a Wetstenio in lucem editus ann. 1674, ea longe discrepat ab illa quam refert Baronius et quam infra habes nota prima. Quod argumento est neutram ab auctore hujus Dialogi proficisci, sed addititium esse pannum fronti operis a recentioribus pro arbitrio præfixum. Etsi vero eadem ubique exstaret, non propterea magni foret momenti, cum opus ejusmodi nostro Origeni falso ascribi longeque post ejus obitum elucubratum esse multa probent. 1° Sectione prima cum Megethius hæreticus e crebris adversus Christianos persecutionibus colligeret nos alterius Dei esse et a Deo creationis alienos, respondet Adamantius: Ταῦτα μὲν εἰ πρὸ τούτων τῶν χρόνων ἐσοφίζου, ὅπως ποτὲ εἶχε λόγον· εἶχε δὲ καὶ εὐχερῆ τὴν ἐπίλυσιν· οἴομαι δὲ ἀναρμόστως καὶ ἀνεπιτηδείως τοῦ καιροῦ σὲ προηγορηκέναι τοῦτο τὸ κεφάλαιον· νῦν δὲ, τοῦ βασιλέως ὄντος θεοσεβοῦς, τί φής; ἕτερον τὸν ἐν τοῖς πρὸ τούτου κατέχοντα τὰς καρδίας ἐκείνων, καὶ διώκοντα, καὶ ἕτερον θεὸν τὸν κατέχοντα τὴν καρδίαν τούτου; Κρεῖττον γὰρ καὶ τοὐναντίον τῶν βασιλέων ἐκείνων αὐτὸς βασιλεύει. Ἃ γὰρ ἐκεῖνοι καθεῖλον, αὐτὸς ἀνῳκοδόμησεν· οὓς ἐκεῖνοι ἐμίσησαν, οὗτος ἠγάπησεν· οὓς ἐκεῖνοι ἐτίμων ναούς τε καὶ εἴδωλα, αὐτὸς καθεῖλε. « Si quidem has argutias antegressis temporibus continxisses, utcumque probabiles fuissent: habuissent tamen et facilem solutionem. Ego autem arbitror istud argumentum te inepte adduxisse et ad tempus parum accommodate. Nunc vero cum est pius imperator, quid? Ain tu ante hujus ætatem alterum quempiam Deum præcedentium imperatorum corda tenuisse, et persecutorem fuisse; alterum autem Deum hujus cor moderari? Melius enim et contra quam illi imperatores, hic imperat. Nam quæ dissiparunt illi, iste restaurat; quos oderant illi, iste diligit; quæ illi fana et idola in honore habuerunt, hæc iste subvertit. » Quis porro Origenis ætate imperator ejusmodi floruit? Nullus certe. Frustra Wetstenius obtrudere conatur imperatorem Philippum. Num esto, Christianus fuerit: quod tamen gravissimis non caret difficultatibus: at certe constat illum eo nunquam zelo pietatis adductum fuisse ut deorum templa et idola dirueret. Nec obstat quod in Actis sancti Pontii martyris apud Bollandum 14 Maii, pag. 274, legitur: « Initio autem templum quod magnum vocabant, ex jussione imperatorum (utriusque Philippi patris et filii) arripientes sanctus Fabianus et beatissimus Pontius ac confringentes, omnia ejus sculptilia simul cum templo funditus everterunt, ita ut omnis populus ad notitiam Domini nostri Jesu Christi cum alacritate et gaudio concurreret, et baptismatis unda perfusi, Domino benedicerent: nam ubi dæmonum templa destruebantur, ibi illico ecclesiæ consurgebant. » His enim Actis omnem prorsus auctoritatem adimit Tillemontius tom. III Hist. imperatorum, not. 7, ad Valeriani persecutionem: et speciatim ridiculam fabulam appellat hunc locum Petavius libro undecimo De doctrina temporum, cap. 25, pag. 558. Vide et Baronium ad annum Christi 246, pag. 399. Denique ipsemet Wetstenius, postquam omnia coacervavit veterum testimonia quibus imperatoris Philippi Christianismus utcumque adstruitur, ingenue tamen fatetur dubitare se an loco e Dialogo contra Marcionistas petito hæc satisfaciant. Nec aliam, inquit, evadendi viam cerno quam si dicamus verba illa postrema, ἃ γὰρ ἐκεῖνοι καθεῖλον, αὐτὸς ἀνῳκοδόμησεν, ab interpolatore textui fuisse illata. Sed merum hoc est viri causa cadentis effugium. 2° Post concilium generale primum Nicænum scriptum esse hunc Dialogum argumento est confessio fidei quam profert Adamantius paulo post initium sectionis primæ, his verbis: Ἕνα Θεὸν καὶ κτίστην καὶ δημιουργὸν τῶν ἁπάντων εἶναι πεπίστευκα, καὶ τὸν ἐξ αὐτοῦ Θεὸν Λόγον, ὁμοούσιον, ἀεὶ ὄντα, καὶ ἐπ’ ἐσχάτων καιρῶν ἄνθρωπον ἐκ Μαρίας ἀναλαβόντα, καὶ τοῦτον σταυρωθέντα, καὶ ἀναστάντα ἐκ νεκρῶν. Πιστεύω δὲ καὶ τῷ ἁγίῳ Πνεύματι, τῷ ἀεὶ ὄντι. Credo unum Deum omnium conditorem esse et opificem, et qui ab illo est Deum Verbum, consubstantialem, semper existentem, qui extremis temporibus hominem ex Maria assumpsit, et in crucem actus est, et excitatus a mortuis. Credo et Spiritui sancto qui semper exstitit. Huc adde quod sub finem sectionis quintæ sanctissimam Trinitatem bis vocat ὁμοούσιον, et semel ἀχώριστον καὶ ὁμοούσιον. Quis porro ante concilium Nicænum apud ecclesiasticos scriptores, reperit fidei professionem quæ dogma catholicum tam disertis verbis asserat? Certe si Origenis hæc erant verba, cur ea Pamphilus martyr in illius Apologia prætermisit? Cur Athanasius in libro De synodis, ubi tria Origenis testimonia de æternitate Verbi adversus Arianos profert, hæc e Dialogo contra Marcionistas petita non adhibuit? Procul dubio cæteris longe erant luculentiora, quippe quæ ὁμοουσίου, vocem usurpabant, quam Ariani ferre non poterant. 3° Nullus veterum, ne ipse quidem Eusebius, qui nihil præterit quod ad Origenis laudem spectet, uspiam meminit hujusce disputationis. Hanc tamen oportuit esse celeberrimam, si unquam fuit ab Origene suscepta: nam Eutropio ethnico homine ab utraque parte electo judice, disputante Origene, Ecclesia catholica insignem de Megethio, Marco aliisque hæreticis victoriam dicitur reportasse, ut liquet e postremis sectionis quintæ verbis. Sed, inquit Wetstenius, vix hæc assertio subsistit, cum expresse illius disputationis mentionem faciant PHILOCALIÆ auctores Basilius Magnus et Gregorius Theologus, in fine capitis 23, alias 24: Ταῦτα ὑπὸ τοῦ ζ' λόγου τοῦ Εὐσεβίου τοῦ Παμφίλου Εὐαγγελικῆς παρασκευῆς παρεκβέβληται· Μαξίμου δέ εἰσιν, ὥς φησιν ὁ αὐτὸς Εὐσέβιος, οὐκ ἀσήμου ἐν τοῖς Χριστιανοῖς συγγραφέως. Αὐτολεξεὶ δ’ εὕρηται ταῦτα κείμενα καὶ ἐν τῷ Ὠριγένους πρὸς Μαρκιωνιστὰς καὶ ἄλλους αἱρετικοὺς διαλόγῳ, Εὐτροπίου δικάζοντος, Μεγεθίου δὲ ἀντιλέγοντος.
+
+
+[1714] {#pg.11.1714}
+
+### ADAMANTII DIALOGUS DE RECTA IN DEUM FIDE.
+
+### Adamantii, qui et Origenes est, De recta in Deum fide disputatio contra Megethium, Marcum, Drose-

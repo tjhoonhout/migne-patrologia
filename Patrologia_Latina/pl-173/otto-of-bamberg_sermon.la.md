@@ -1,17 +1,17 @@
 ---
-id: pl.173.7255
-sigla: pl.173.sermon
+id: pl.173.7255.la
+work: pl.173.7255
 title: "Sermon"
-work: "Sermon"
 creator: "Otto of Bamberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7255.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Sermon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Otto of Bamberg  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Sermo
 SERMO Quem habuit S. Otto ad primitivam suam ecclesiam anno 1124 fundatam, habitus Pirissae in Pomerania, cum ab ea prima vice Bambergam rediret.
@@ -60,5 +59,5 @@ Septimum itaque sacramentum est ordinatio sive consecratio clericorum, quod et i
 Ista igitur septem sacramenta, quae iterum vestri causa enumerare libet, id est baptismum, confirmationem, infirmorum unctionem, eucharistiam, lapsorum reconciliationem, conjugium et ordines per nos humiles suos paranymphos coelestis sponsus in arrham verae dilectionis vobis, Ecclesiae ac sponsae suae transmittere dignatus est. Quapropter omni honore ac reverentia eadem sacramenta servate, diligite et veneramini; docete ea filios vestros, ut memoriter teneant, et diligenter observent in omnes generationes. Ecce habetis ecclesiam, habetis sacerdotem, de his omnibus, et quaecunque sunt necessaria vobis, abundantius vos instruere scientem. Ipsum ergo, sicut me audietis, honorantes et amantes eum, et quaecunque vobis dixerit, facientes. Et nunc ego vado, iterum cito reversurus ad vos. Valete in Domino.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Hunc sermonem S. Ottonis ad nascentem suam in Pomerania Ecclesiam habitum ponit Andreas Biographus, editus a Gretsero tomo X novae editionis pag. 620, post inchoatam primam conversionem circa 1124-1125; sed quo anno praecise sit habitus nil interest: hoc interest ut Catholici sciant quam fidem praedicaverit Otto in Pomeraniam invitatus a duce, et missus a papa Calixto II praedicaverit neophytis Pomeranis, nempe Catholicam prorsus, qualem hoc saeculo XVIII, Catholici profitemur. Uspergensis praeter haec dogmata a S. Ottone annuntiata, narrat leges disciplinae et morum nostris conformes, praescriptas neophytis, desumptas ex disciplina Germanicae Ecclesiae. Secundo. Ideo hanc doctrinam habitam in Pomerania apud conventum neophytorum, sive Pirissae, sive Damini, sive Uzedomi ascripsi, ut pateat orbi honorato impudentia et calumnia tum Danielis Crameri in dem grossen Domerschen Kirchen -Chronico a Gretsero pro merito castigata ac confutata tomo X novae editionis, qui ausus est scribere a S. Ottone non fuisse Christum Pomeranis praedicatum, sed papisticas superstitiones: tum aliorum acatholicorum, qui non cessant etiam hoc saeculo eleganti scurrilibus calumniis sanctissimi apostoli vitam et praedicationem lacerare, non obstantibus clarissimis coaevorum testimoniis a Gretsero et Bollandistis ad diem II Julii collectis.

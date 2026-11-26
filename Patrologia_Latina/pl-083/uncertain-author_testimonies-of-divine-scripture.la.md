@@ -1,17 +1,17 @@
 ---
-id: pl.083.1956
-sigla: pl.83.testimonies-of-divine-scripture
+id: pl.083.1956.la
+work: pl.083.1956
 title: "Testimonies of Divine Scripture"
-work: "Testimonies of Divine Scripture"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1956.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Testimonies of Divine Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83  
-
 [83] {#pl.83.83}
 Testimonia divinae Scripturae
 APPENDIX XI. TESTIMONIA DIVINAE SCRIPTURAE, ET PATRUM.
@@ -266,5 +265,5 @@ CAP. XXXV.-- De libro Sententiarum.
 1. Innocentia vera est, quae nec sibi, nec alteri nocet, et nemo prius in se quam in alium peccat. Sic diligendi sunt homines, ut eorum non diligantur errores, quia aliud est amare, quod facti sunt, aliud odisse quod faciunt. Vera est confessio benedicentis, cum idem sonus est et oris, et cordis; bene autem loqui, et male vivere, nihil est aliud quam se sua voce damnare. Bonum intellectum habet, qui quod faciendum recte intelligit, qualis sine timore sapientiae ( sic ). Mala mors putanda non est, quam bona vita praecesserit. Justis quidquid malorum ab iniquis Dominus irrogatur, non poena est criminis, sed virtutis examen; nam bonus, etiam si regnet, servus est. Diabolus superbus hominem superbientem perduxit ad mortem, Christus humilis hominem obedientem reduxit 307 ad vitam. Quia sicut ille elatus cecidit, et jecit ob et consentientem; sic iste humiliatus surrexit credentem ( sic ). Perfectum odium est, quod nec justitia, nec scientia caret, id est, ut nec propter vitia homines oderis, nec vitia propter homines diligas. In magna egestate sunt, qui in iniquitate sunt, justitiae opus et sapientiae thesauros non habentes; qui autem serviunt Domino, ea bona acquirunt quae perire non possunt. Bona est peccati confessio, si et curatio consequatur. Nam quid prodest detegere plagam, et non adhibere medicinam. Prima mors animam dolentem tenet in corpore, ab utraque parte communiter habetur, ut quod non vult anima, de suo corpore patiatur. Cum bonum operaris, hilaris operare; nam si quid boni tristis facis, fit deterior magis quam facis. Melior est enim in malis factis humilis confessio, quam in bonis superba gloriatio. Nemo injustus benefacit, etiam si bonum est quod facit, quia nihil prodest spiritus timoris, ubi non est spiritus charitatis. Melior est animi aequitas quam corporis sanitas. Finis enim legis Christus est, in quo lex justitiae non sumitur, sed impletur. Sicut terra de coelo exspectat pluviam, et lucem, sic homo de Deo exspectare debet misericordiam, et veritatem. Prima salus est declinare peccatum, secunda est non desperare de venia; nam ipse in aeternum perit, qui apud misericordem judicem ad poenitentiae remedium non recurrit. Virgo fidei Christianae tribus temporibus incitatur, vespere, mane, et meridie; vespere enim Dominus in cruce, mane in resurrectione, meridie in ascensione. Unum ad patientiam occisi, aliud ad vitam resuscitati, tertium ad gloriam pertinet majestatis in Patris dextera considentis. Ad hoc exagitant homines tribulationes, ut vasa electionis evacuentur nequitia, et impleantur gratia. Melior est tristitia iniqua poenitentis, quam laetitia iniqua facientis. Bonum est a veritate vinci, ad correptionem superet veritas voluptatem. Nam et invitum ipsa superat. Sic sunt qui colunt idola, quomodo qui in somniis vident vana. Si autem vigilent animae ipsorum, intelligit, quando facta est, et non colit quod ipse fecit. Qui Deo sitiunt, tota sua debent sitire substantia, id est, et anima, et carne; quia et animae Deus dat panem suum, id est, verbum veritatis; et carnis necessaria Deus praebet, quia utraque ipse pascit, quia utraque ipse fecit. Duas in toto mundo civitates faciunt duo amores: Jerusalem facit amorem Dei; Babylonia amorem saeculi. Interroget se ergo unusquisque, et inveniet unde sit civis. Non est in carendo difficultas, nisi cum est in habendo cupiditas, et ideo id solum recte diligitur, quod nunquam bene admittitur. In primo homine patuit, quod hominis arbitrium valeret ad mortem, in secundo autem, quod Dei adjutorium valeret ad vitam. Primus enim homo non is homo; secundus vero Deus et homo; peccatum vero factum est relicto Deo, justitia non fit sine Deo. Dominus ait: Ego sum via, et veritas, et vita, hoc est, per me venitur ad me, in me pervenitur, permanetur in me. Odor bonus fama bona est, quam quisque bonae vitae operibus habuerit, dum Christi vestigia sequitur: pedes quodammodo ejus pretiosi unguenti odore perfundit. Labor piorum 308 exercitatio est, non damnatio. Justi ex Deo, non ex hominibus nascuntur, quoniam nascendo, non ascendendo fit justus, unde etiam regenerati filii Dei dicuntur. Aliud est migrare corpore, aliud migrare corde; migrare corpore, quomodo corpus mutat locum; migrare corde, quomodo tu cordis mutas affectum. Si aliud amas, aliud amabas, non es ibi ubi eras.
 
 
-[83] {#pl.83.83}
+[83] {#pl.83.83.2}
 Non in Levitico, sed in Ecclesiastico. Caeterum in hac appendice non semel vapulant syntaxis etἀκρίβεια . [EDIT.]

@@ -1,17 +1,17 @@
 ---
-id: pl.011.1459
-sigla: pl.11.admonition-on-the-following-annotations
+id: pl.011.1459.la
+work: pl.011.1459
 title: "Admonition on the Following Annotations"
-work: "Admonition on the Following Annotations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1459.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Admonition on the Following Annotations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Uncertain author  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Monitum
 111 DE SEQUENTIBUS ANNOTATIONIBUS MONITUM.

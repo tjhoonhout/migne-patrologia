@@ -1,17 +1,17 @@
 ---
-id: pl.219.4001
-sigla: pl.219.index-on-ecclesiastical-computation
+id: pl.219.4001.la
+work: pl.219.4001
 title: "Index on ecclesiastical computation"
-work: "Index on ecclesiastical computation"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4001.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on ecclesiastical computation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index de computo ecclesiastico
 CXII. INDEX DE COMPUTO ECCLESIASTICO SEU DE VARIIS KALENDARIIS, DE CYCLO PASCHALI, ET DE VARIIS ANNI ECCLESIASTICI SUPPUTATIONIBUS, Ordine digestus rerum alphabetico.

@@ -1,25 +1,24 @@
 ---
-id: pl.079.717
-sigla: pl.79.admonition-on-the-exposition-on-the-song-of-songs
+id: pl.079.717.la
+work: pl.079.717
 title: "Admonition on the Exposition on the Song of Songs"
-work: "Admonition on the Exposition on the Song of Songs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 79"
-columns: "79–0471"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 79"
+columns: "79–471"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/717.xml)"
 status: current
-anchors: "sigla.reference — {#pl.79.colN}"
+anchors: "migne-column — {#pl.79.colN}"
 ---
 
 # Admonition on the Exposition on the Song of Songs
 
 **Author**: Uncertain author  
 **Series**: PL 79  
-**Columns**: 79–0471  
-
+**Columns**: 79–471  
 [79] {#pl.79.79}
 Admonitio
 ADMONITIO IN SUBSEQUENTEM CANTICORUM EXPOSITIONEM.
@@ -30,7 +29,7 @@ III. Egregiam quidem hanc expositionem Gregorio nostro abjudicare conatus est, q
 IV. Sane inficiari nemo potest Gregorium de Canticis Canticorum disseruisse, et Homilias habuisse, quae ab ejus discipulo Claudio postea abbate descriptae sunt, id enim docet ipse epist. 24 libri XII, indict. V, Joanni subdiacono, jam laudata in Praefatione ad Commentarium in librum primum Regum.
 
 
-[0469] {#pl.79.0469}
+[469] {#pl.79.469}
 Praeterea non negat ipse Gussanvillaeus Ildefonsum Toletanum episcopum, opus morale in Cantica Canticorum Gregorio nostro tribuere. Neque vero tanti viri auctoritatem elevare absque negotio est, ut putat Gussanvillaeus. Sexaginta solum annis Gregorio junior fuit Ildefonsus; floruitque Hispanica in Ecclesia, quae prima fere libris eximii hujus pontificis potita est, nempe missis ad S. Leandrum Hispalensem episcopum ejus amicissimum.
 Libenter tamen assentimur Gussanvillaeo respondenti, unius Paterii hac in causa auctoritatem, multis praeponderare. At pro nobis militat ipse Paterius, non quidem spurius, qualem Gussanvillaeus edidit, alios prius errantes secutus, sed genuinus et sincerus, quem ex plurimis indubitatae fidei Mss. mox in lucem sumus emissuri. Nimirum in Explanatione Evangelii secundum Lucam cap. XVII, ad illa verba: Et erat pernoctans in oratione Dei, legitur in Paterio nostro: Item de eodem, 394 in Expositione Cantici Canticorum lib. I: Compunctio quae per charitatem fit, quae ex desiderio accenditur, quasi quoddam osculum est. Toties enim anima osculatur Deum, quoties in amore ejus compungitur, etc., ut leges lib. I, num. 5, pene integro; scilicet usque ad haec verba: nulla necessitas est (vel nequaquam necesse est) ut solemnem diem Domino de nostra lamentatione faciamus. Haec in omnibus veri Paterii codicibus quos consulere nobis licuit exstant; nimirum in Vaticano, in Belvacensi S. Petri, in Beccensi, in Val. Cl. et in Michaelino; quae diu casso labore in expositione Cantici Canticorum Gregorii nomine in vulgatis munita inquisivimus. At in omnibus Mss. quos mox recensebimus, loco jam indicato, totidem verbis leguntur. Ergo Paterius Gregorii discipulus et notarius pro legitimo sancti Patris foetu habuit expositionem in Cantica Canticorum, pro qua hic decertamus. Si cui vero scrupulus superesset de nostri Paterii sinceritate, legat quae ad eum praefati sumus; ubi non solum indubitatis testimoniis, Paterio restituimus ipsius Collectanea e tenebris eruta, verum etiam Alulfo longe sequioris aevi monacho vindicamus excerptiones, quae pro Paterianis hucusque venditatae sunt. Nunc vero mss. codicum Expositionis in Cantica fides statuenda est ac sinceritas; ex qua dirimendae hujus controversiae ratio aliqua ex parte pendet.
 V. In primis magnam antiquitatem redolet codex Divionensis S. Benigni, ubi legitur: In nomine Domini, etc. Incipit Expositio in Cantica Canticorum Beati Gregorii papae urbis Romae. Postquam a Paradisi gaudiis, etc. In homilia prima continetur insignis locus a Paterio prolatus. In his verbis desinit homilia prior, tunc enim post currimus, quando et amando et timendo divina judicia non praevenimus. Post haec verba quae legesis lib. I, n. 11, in fine, sequitur: Explicit Hom. 1. Incipit 2. Introduxit me rex, etc. Ecclesia Dei quasi quaedam domus regis est. Et ista domus, etc.
@@ -42,7 +41,7 @@ Ex codicis hujus antiquitate facile conficitur prologum in eo descriptum: Postqu
 Ad hanc aetatem accedit Uticensis seu monasterii S. Ebrulphi codex. Hic quidem (ne quidquam dissimulare videamur quod causae nostrae officiat) S. Gregorii, vel alterius auctoris nomen non habet, aut in exordio, aut in fine; sed simpliciter legitur: Incipit Prologus, etc. Verum cum in ipso, sicut in caeteris Mss. legatur insignis sententia de Compunctione, quam Paterius Collectioni suae inserendam judicavit, dubitare non licet, quin assutus Expositioni Gregorianae prologus, his verbis continuo et consequenter scriptis: Explicit Prologus. Incipit Expositio super Cantica Canticorum, pro Gregoriano tunc habitus sit. Verum qui codicem hunc descripserunt, et in eo multa ex diversis Patribus opuscula complexi sunt, non solent ipsis auctorum nomina praefigere. Liber hic accuratissime est exaratus, ita ut in ipso vix unum mendum notaverimus. Non dividitur in libros, aut in homilias, imo nec in capitula; sed eadem serie scriptura decurrit absque ulla linearum interruptione, etiam ubi absoluta unius versus explicatione, alius profertur explanandus, si septem duntaxat versus excipias, qui lineam incipiunt, scilicet: Filii matris meae pugnaverunt adversus me. Pulchrae sunt genae tuae sicut turturis. Egredimini, filiae Sion. Duo ubera tua sicut duo hinnuli. Revertere, revertere Sunamitis. Quae est ista quae ascendit de deserto deliciis affluens? Vinea fuit pacifico. Alii tamen versus plurimi littera grandiori rubra inchoantur, at non interrumpitur idcirco scripturae series.
 
 
-[0471] {#pl.79.0471}
+[471] {#pl.79.471}
 Ultimo loco commemorandi veniunt duo alii codices, unus ex Bibliotheca Remigiana apud Remos, alter ex Theodericensi monasterio, non longe ab eadem urbe. Uterque codex CCCC annorum aetatem non superat, sed Theodericensis ex longe antiquiori ejusdem monasterii, qui nunc desideratur, descriptus est.
 VI. Tot Mss. inspectione, testimonioque praesertim Paterii confirmati, non dubitavimus quin Gregorio lucubratio haec, tanto sane doctore digna, restituenda foret. Accessit Magistri Sententiarum auctoritas, lib. I, dist. 37, num. 1, ubi legitur: Beatus Gregorius super Cantica Cantic. inquit, LICET Deus communi modo omnibus rebus insit, praesentia, potentia, substantia, etc., quem locum laudat etiam S. Thomas. Etsi vero uterque in hac sententia laudanda, videatur hallucinatus (abest enim ab expositione in Cantica), inde tamen probatur Petri Lombardi temporibus, qui floruit duodecimo saeculo, Richardique Victorini coaevus fuit, ac postea, dubium non fuisse S. Gregorium exposuisse Cantica; cujus opus tunc in omnium manibus versabatur.
 VII. Neque vero quis suspicetur, pro Gregoriano potius opere habendum, quod jam typis mandatum est, cujus Prologus ita incipit: Quia si caeco, si longe a Deo posito. Exstant sane nonnulli codices mss. in quibus ita legitur Prologus, quem sequitur Expositio ab his verbis incipiens: Os sponsi inspiratio Christi, etc., ut in vulgatis. Tres invenimus Parisiis in Bibliotheca Victorina, in quibus auctoris nomen tacetur, nisi quod in uno recentior manus S. Gregorium inscripsit, cum alterius nominis erasi supersint vestigia. His aut similibus codicibus usi sunt, qui priorem expositionis Gregorii in Cantica editionem curarunt Parisiis apud Remboldum ann. 1498, quam videre nobis non licuit; at usi sumus alia Parisiensi anni 1518, Gilotiana 1571, Vaticana, etc. Et facile deprehendimus Prologum hunc nihil aliud esse quam nostri compendium, quod cuilibet legenti et conferenti statim patebit.

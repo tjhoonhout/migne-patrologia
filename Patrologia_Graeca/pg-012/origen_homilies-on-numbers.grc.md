@@ -1,17 +1,17 @@
 ---
-id: pg.012.213
-sigla: pg.12.homilies-on-numbers
+id: pg.012.213.grc
+work: pg.012.213
 title: "Homilies on Numbers"
-work: "Homilies on Numbers"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 12"
+authority-type: father
+edition: "PG 12"
 columns: "583–801"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/213.xml)"
 status: current
-anchors: "sigla.reference — {#pg.12.colN}"
+anchors: "migne-column — {#pg.12.colN}"
 ---
 
 # Homilies on Numbers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.12.colN}"
 **Author**: Origen  
 **Series**: PG 12  
 **Columns**: 583–801  
-
 [583] {#pg.12.583}
 νοητῶς ὁ Χριστὸς κατὰ τὸ συμβεβηκός· ἐξ οὗ μονόκεροι πολλοί. Ἀπὸ γὰρ ἑνὸς Ἰησοῦ Χριστοῦ πολλοὶ μετέσχον εἶναι χριστοί. Τινές φασι καὶ τὸν ἔλαφον μονόκερον εἶναι.
 Ἔδεται ἔθνη τῶν ἐχθρῶν αὐτοῦ. Περὶ τοῦ Χριστοῦ· ἐχθρῶν αὐτοῦ ἔθνη ἦμέν ποτε ἡμεῖς. Ἔδεται οὖν ἡμᾶς ὁ Χριστὸς, ἡ οὐσιώδης ἀρετὴ νεμομένη ἡμᾶς, καθὰ λέγει· « Ἐμὸν βρῶμά ἐστι τοῦ ποιῆσαι τὸ θέλημα τοῦ πέμψαντός με. »

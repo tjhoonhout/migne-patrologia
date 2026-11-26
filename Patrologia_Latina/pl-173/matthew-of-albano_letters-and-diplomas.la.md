@@ -1,17 +1,17 @@
 ---
-id: pl.173.6836
-sigla: pl.173.letters-and-diplomas
+id: pl.173.6836.la
+work: pl.173.6836
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Matthew of Albano"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6836.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Matthew of Albano  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Epistolae et diplomata
 MATTHAEI CARDINALIS EPISCOPI ALBANENSIS EPISTOLAE ET DIPLOMATA.
@@ -98,5 +97,5 @@ MATTHAEUS, Dei gratia Albanensis, episcopus, et apostolicae sedis legatus univer
 Quod in conventu Atrebatensi, sancto Spiritu cooperante a venerabilibus fratribus Raynaldo Remensi archiepiscopo, Bartholomaeo Laudunensi, Gisleno Suessionensi, caeterisque illius dioecesis episcopis et abbatibus, aliisque religiosis personis de expulsione monialium, in ecclesia S. Mariae Sanctique Joannis Laudunensis minus honeste viventium, et de substitutione abbatis, et monachorum ibidem Deo religiose servientium, constitutum est, Ludovico rege Francorum praesente, annuente, et suo praecepto firmante, nos in Remensi conventu, consilio et petitione venerabilium fratrum, Remensis et Senonensis archiepiscoporum, atque abbatum plurimorum, aliarumque religiosarum personarum comprobavimus, et sedis apostolicae auctoritate, et munimine in perpetuum confirmamus.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Quae sequuntur deprompta sunt ex parvo chartulario, fo 46, vo. In alio ejusdem concordiae apographo, ibid., fo 47, legitur: « Interfuerunt etiam hi testes, domnus T. prior Sancti Victoris, R. archidiaconus Cameracensis, A. cancellarius, T. archidiaconus Meldensis, T. monachus, Hugo monachus Resbaci. Albertus Stampensis. »

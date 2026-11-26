@@ -1,17 +1,17 @@
 ---
-id: pl.148.3112
-sigla: pl.148.letter-on-the-purchase-of-churches
+id: pl.148.3112.la
+work: pl.148.3112
 title: "Letter on the Purchase of Churches"
-work: "Letter on the Purchase of Churches"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3112.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Letter on the Purchase of Churches
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Epistola de emptione ecclesiarum
 BERNALDI DE EMPTIONE ECCLESIARUM AD PAULINUM CLERICUM METENSEM.
@@ -57,5 +56,5 @@ V. Beatus quoque Alexander papa I in decretis suis (LABB. t. I, p. 553) Simoniac
 VI. Haec tibi, frater charissime, ad praesens, ut potui, satis festinanter collegi. Tu autem quid tibi de his omnibus videatur, mihi rescribas; sed et tu, si quid forte de praedicta quaestione certius inveneris, mecum communicare non graveris. Dominum Metensem episcopum tuum 5 , imo nostrum, ex mea parte humiliter saluta, ipsumque ut de hac tua quaestione, si ista non sufficiunt, cogitet, invita. Omnipotentis Dei misericordia semper vos incolumes, nostrique memores in suo sancto servitio custodiat, domini et Patres in Christo amantissimi.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Quodnam fuerit Paulini adductum ex Augustino testimonium, haud invenio; nec enim quidquam contra Simoniacos scripsit S. doctor: unde etiam Bernaldus perplexus haerebat, qui nihil tale in suo exemplari reperit. In canone Gelasii caus. 1, q. 1, c. 6 nulla ostiarii, etc., fit mentio. Est hic ille Petrus, cognomento Igneus, Vallis Umbrosae tunc monachus, de quo Mabillonius in Vita S. Joannis Gualberti (Act. SS. Saec. VI. p. II, p. 283 et Annal. Bened., t. V, p. 1) . Factum hoc etiam refert Bertholdus in Chron. ad ann, 1067 ex codicum nostrorum fide. Factus is deinceps banensis episcopus. De quo idem ad ann. 1079. Triburiensi scilicet, quod Hermannus Contractus in Chronico et Pagius ad ann. 1035 refert, cujus tamen decreta interciderunt. Hermannum videlicet. Vid. in monito.

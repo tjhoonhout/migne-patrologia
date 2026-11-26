@@ -1,17 +1,17 @@
 ---
-id: pl.139.5124
-sigla: pl.139.profession-of-faith
+id: pl.139.5124.la
+work: pl.139.5124
 title: "Profession of Faith"
-work: "Profession of Faith"
 creator: "Gerbert of Aurillac"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5124.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Profession of Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Gerbert of Aurillac  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Profession de foi
 PROFESSION DE FOI DE GERBERT

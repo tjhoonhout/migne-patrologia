@@ -1,17 +1,17 @@
 ---
-id: pl.045.7056
-sigla: pl.45.admonition-on-on-the-gift-of-perseverance
+id: pl.045.7056.la
+work: pl.045.7056
 title: "Admonition on “On the Gift of Perseverance”"
-work: "Admonition on “On the Gift of Perseverance”"
 creator: "Monks of the Order of Saint Benedict"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7056.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Admonition on “On the Gift of Perseverance”
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Monks of the Order of Saint Benedict  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 Admonitio in De dono perseverantiae
 ADMONITIO IN LIBRUM DE DONO PERSEVERANTIAE.

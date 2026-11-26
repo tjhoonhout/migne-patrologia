@@ -1,17 +1,17 @@
 ---
-id: pl.090.2051
-sigla: pl.90.another-life-of-bede
+id: pl.090.2051.la
+work: pl.090.2051
 title: "Another Life of Bede"
-work: "Another Life of Bede"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2051.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Another Life of Bede
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author  
 **Series**: PL 90  
 **Columns**: 90  
-
 [90] {#pl.90.90}
 Vita alia Bedae
 VENERABILIS BEDAE VITA ANONYMO AUCTORE.(Ex Gil. edit.)

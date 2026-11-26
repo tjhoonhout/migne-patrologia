@@ -1,17 +1,17 @@
 ---
-id: pl.137.7287
-sigla: pl.137.historical-notice-on-adso-of-montier-en-der
+id: pl.137.7287.la
+work: pl.137.7287
 title: "Historical notice on Adso of Montier-en-Der"
-work: "Historical notice on Adso of Montier-en-Der"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7287.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Historical notice on Adso of Montier-en-Der
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Notitia historica
 NOTITIA HISTORICA.(Apud Oudinum, Supplementum de Scriptoribus ecclesiasticis, p. 308.)

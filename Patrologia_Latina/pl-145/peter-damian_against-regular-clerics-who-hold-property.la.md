@@ -1,25 +1,24 @@
 ---
-id: pl.145.7534
-sigla: pl.145.against-regular-clerics-who-hold-property
+id: pl.145.7534.la
+work: pl.145.7534
 title: "Against Regular Clerics Who Hold Property"
-work: "Against Regular Clerics Who Hold Property"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
-columns: "145–0490D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 145"
+columns: "145–490D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7534.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # Against Regular Clerics Who Hold Property
 
 **Author**: Peter Damian  
 **Series**: PL 145  
-**Columns**: 145–0490D  
-
+**Columns**: 145–490D  
 [145] {#pl.145.145}
 Contra clericos regulares proprietarios
 483-484 OPUSCULUM VICESIMUM QUARTUM. CONTRA CLERICOS REGULARES PROPRIETARIOS.
@@ -31,13 +30,13 @@ Detestatur prius pertinaciae vitium, quo nihil aut Deo magis invisum, aut rebus 
 Domno ALEXANDRO beatissimo papae, PETRUS peccator monachus servitutem.
 
 
-[0479C] {#pl.145.0479c}
+[479C] {#pl.145.479c}
 Quantum ad nostrae intelligentiae modulum, venerabilis pater, nullum in humano genere malum perniciosioris est criminis, quam defensio pravitatis. Unde David ait: « Non declines cor meum in verba mala, ad excusandas excusationes in peccatis (Psal. CXL) . » Offensio quippe Dei meretur iram, excusatio provocat ad vindictam. Hoc plane vitium, sicut ex radice humani generis prodiit, quotidie pullulat, et tanquam per erumpentes arboris ramos germinare non cessat. Consultus enim Adam, cur ex interdicto pomo comederit: « Mulier, inquit, quam dedisti mihi sociam, dedit mihi de ligno, et comedi (Gen. III) . » Mulier etiam, cur hoc fecerit inquisita, « Serpens, ait, decepit me, et comedi (Ibid.) . » Ac si uterque in Conditorem oblique crimen intorqueat; eumque, a quo redarguuntur, incessat, dicentes: Non nobis, sed tibi procul dubio debet hic reatus ascribi, qui et conjugem viro junxisti, et serpentem in paradiso inter homines vivere decrevisti. Quorum utriusque tanquam primischolus ille discipulus erat, qui de Abel Domino requirenti respondit: « Nunquid custos fratris mei sum ego? » (Gen. IV.) Hoc sane praecavebat David vitium, cum dicebat: « Non me demergat tempestas aquae, neque absorbeat me profundum, neque urgeat super me puteus os suum (Psal. LXVIII) . » Nam cum peccat homo, quasi in puteum labitur; cum vero peccata defendit, os putei super eum ne pateat egressus, urgetur. Corruit ergo in puteum homo cum peccat, claudit vero sibimet os putei dum excusat. Ex hac porro defensione, vel excusatione criminis haeresis nascitur. Haeresis enim interpretatur electio. Et dum quod eligit, quis defendere nititur, relicto veritatis tramite, quia per abrupta perversi dogmatis rapitur, in haeresim necesse est prolabatur. Hoc autem inter peccatorem et haereticum distat: quia peccator est qui delinquit, haereticus autem qui peccatum per pravum dogma defendit. Nos autem, quia magistros habemus sanctos apostolos, et apostolicos viros, non debemus quod nobis videtur eligere; neque quod semel electum est obstinate et pervicaciter defensare; sed his duntaxat, quae a probatis Ecclesiae doctoribus definita sunt, fidem irretractabiliter ad hibere.
 
 ### CONTRA CLERICOS REGULARES PROPRIETARIOS.
 
 
-[0481C] {#pl.145.0481c}
+[481C] {#pl.145.481c}
 CONTRA CLERICOS REGULARES PROPRIETARIOS.
 
 ### CAPUT PRIMUM. Oppugnat verbis sancti Augustini pertinaciam clericorum.
@@ -45,26 +44,26 @@ CAPUT PRIMUM. Oppugnat verbis sancti Augustini pertinaciam clericorum.
 Haec idcirco praemisimus, quia dolemus nonnullos sanctos fratres, canonici videlicet ordinis, in tam effraenis prorupisse libertatis audaciam, ut non modo sibi jus habendae pecuniae vindicent, sed et hanc sibimet ex regulari auctoritate competere pertinaciter 485 asseverent. Ad quos probabiliter revincendos, possemus quidem plurima Scripturarum et Veteris et Novi Testamenti exempla congerere; si priores nostri Patres ac doctores Ecclesiae super hoc themate funditus siluissent. Sed superfluum est nos vilibus sarculis illic glebas effringere, ubi tam strenui cultores terrae viventium acutissimo linguae suae vomere reperiuntur arva sulcasse. Prior igitur Augustinus accedat in testimonium, et utrum Canonicus habere proprium debeat, evidentissima sui examinis auctoritate decernat. Ait enim in sermone, qui titulatur De moribus clericorum: « Me, inquit, hoc noverit charitas vestra dixisse fratribus meis, qui mecum manent, ut quicunque habet aliquid, aut vendat, et eroget pauperibus, aut donet, aut commune illud faciat. Ecclesiam habeat, per quam nos Deus pascit. Et dedi dilationem usque ad Epiphaniam propter eos, qui vel cum fratribus suis non diviserunt, vel diviserunt quidem quae habent apud fratres suos, sed nondum de rebus suis aliqua id egerunt; quia exspectabatur aetas legitima. Faciant inde quod volunt, dum tamen sint pauperes mecum, simul exspectemus misericordiam Dei. Si autem nolunt, qui forte nolunt, certe ego sum qui statueram, sicut nostis, nullum ordinare clericum, nisi qui mecum velit manere; ut si vellet desciscere a proposito, recte illi tollerem clericatum, quia desereret sanctae societatis promissum, certumque consortium. Ecce in conspectu Dei, et vestro, muto consilium; qui volunt habere aliquid proprium, quibus non sufficit Deus et Ecclesia ejus, maneant ubi volunt et ubi possunt; non eis aufero clericatum, sed nolo habere hypocritas. Malum quippe est talem fore, malum est cadere a proposito, sed pejus est simulare propositum. Ecce dico cadit, qui societatem communis vitae jam susceptam, quae laudatur in apostolorum Actibus (Act. IV) deserit; bono suo cadit, a professione sancta cadit. Observet Judicem, sed Deum, non me. » Et paulo post: « Qui mecum manere vult, si paratus est pasci a Deo per Ecclesiam ipsius, non habere aliquid proprium; sed aut erogare pauperibus, aut in commune mittere, maneat mecum: qui hoc non vult, habeat libertatem: sed videat utrum habere possit felicitatis aeternitatem. »
 
 
-[0482C] {#pl.145.0482c}
+[482C] {#pl.145.482c}
 In secundo quoque ejusdem operis sermone sic ait: « Quisquis cum hypocrisi vixerit, quisquis inventus fuerit habens proprium, non illi permitto, ut inde faciat testamentum, sed delebo de tabula clericorum. Interpellet contra me mille concilia, naviget contra me quo voluerit, sit certe ubi potuerit. Adjuvabit me Dominus; ut ubi ego episcopus sum, ille clericus esse non possit. »
 Nimius fortasse fuerim in protelando beati hujus doctoris exemplo. Sed utinam vel ipsi praebeatur fides, dum nostris verbis omnino subtrahitur. In quibus profecto sancti viri verbis evidenter ostenditur: Quia clericus, qui pecuniam possidet, ipse Christi possessio, vel haereditas esse, vel Deum haereditate possidere non potest. Quod tamen non de clericis omnibus dicimus, sed de his specialiter, qui canonico 486 censentur nomine, et vivunt in congregatione. Ipsis enim, quia Deus offertur, terrena possessio prohibetur. Sicut ipse Dominus ad Aaron in Numero loquitur, dicens: « In terra eorum nihil possidebitis nec habebitis partem inter eos. Ego pars, et haereditas tua in medio filiorum Israel (Num. XVIII) . »
 
 ### CAPUT II. Idem facit verbis D. Hieronymi
 
 
-[0482D] {#pl.145.0482d}
+[482D] {#pl.145.482d}
 CAPUT II. Idem facit verbis D. Hieronymi
 
 
-[0483A] {#pl.145.0483a}
+[483A] {#pl.145.483a}
 Sed si cui ad tollendam pecuniam de clericis sola tanti doctoris auctoritas, necdum fortasse sufficiat, quid etiam beatus inveniatur super hoc decrevisse Hieronymus, non negligenter attendat. Ad Heliodorum namque episcopum inter caetera sic ait: « Animadverte, frater, non licet tibi quidquam de tuis habere rebus. « Omnis, inquit Dominus, qui non renuntiaverit omnibus quae possidet, non potest meus esse discipulus (Luc. XIV) . » Cur timido animo Christianus es? respice cum Petro relictum rete (Matth. IV) , respice surgentem de telonio publicanum statim apostolum (Matth. IX) . « Filius hominis non habet ubi caput reclinet (Matth. VIII; Luc. LVIII) ; » et tu amplos porticus, et ingentia tectorum spatia metiris? Haereditatem exspectas saeculi? Cohaeres Christi esse non potes. Et non longe post Dominum ausculta dicentem: « Si vis perfectus esse, vade, et vende omnia tua, et da pauperibus, et veni, sequere me (Matth. XIX) . » Tu autem perfectum te esse pollicitus es. Nam cum derelicta mundi militia te castrasti propter regna coelorum, quid aliud, quam perfectam sectatus es vitam? Perfectus autem servus Christi, nihil praeter Christum habet: aut si praeter Christum habet quid, perfectus non est: et si perfectus non est, cum se perfectus fore Deo pollicitus sit ante, mentitus est. « Omnis autem, qui mentitur, occidit animam (Sap. I) . »
 
 
-[0483B] {#pl.145.0483b}
+[483B] {#pl.145.483b}
 « Igitur ut concludam, si perfectus es, cur bona paterna desideras? Si perfectus non es, Deum fellisti. Divinis Evangelium vocibus intonat: « Non potestis duobus dominis servire (Matth. VI) ; » et audet quisquam Christum mendacem facere, Mammonae et Domino serviendo? Vociferatur ille saepe: « Si quis vult post me venire, abneget semetipsum sibi, et tollat crucem suam, et sequatur me (Matth. XVI) ; » et ego onustus auro arbitror me Christum sequi? » Ad Nepotianum quoque presbyterum post multa subinfert: « Igitur clericus, qui Christi servit Ecclesiae, interpretetur primo vocabulum suum; et nominis definitione praelata, nitatur esse quod dicitur. Si enim κλήρος Graece, Latine sors appellatur, propterea vocantur clerici, quia de sorte sunt Domini: vel quia ipse Dominus sors, id est, pars clericorum est. Et quia vel ipse pars Domini est, vel Dominum partem habet, talem se exhibere debet, ut et ipse possideat Dominum, et ipse possideatur a Domino. Qui Dominum possidet, et cum Propheta dicit: « Pars mea Dominus (Psal. LXXII) , » nihil extra Dominum habere potest. Quod si quidpiam aliud habuerit praeter Dominum, pars ejus non erit Dominus. Verbi gratia: Si aurum, si argentum, si possessiones, si variam supellectilem, cum istis partibus Dominus pars ejus fieri non dignatur. Si autem 487 ego pars Domini sum, et funiculus haereditatis ejus, nec accipio partes in caeteras tribus, sed quasi levita, et sacerdos vivo de decimis, et altari serviens, altaris oblatione sustentor, habens victum et vestitum, his contentus ero, et nudam crucem nudus sequar. »
 
 
-[0484A] {#pl.145.0484a}
+[484A] {#pl.145.484a}
 Beatus etiam Prosper cum proprietatem pecuniae clericis prohiberet, sententiam deprompsit, dicens: « Quia non potest ibi esse unitas voluntatum, ubi fuerit diversitas facultatum. » Ecce ad condemnandam, et funditus abolendam canonicorum pecuniam, tres non qualescunque, sed inexpugnabiles in testimonium doctores adduximus: ut in ore duorum, vel trium testium stet omne verbum (Matth. XVIII) .
 
 ### CAPUT III. Canonicorum defensio quam frivola.
@@ -72,71 +71,71 @@ CAPUT III. Canonicorum defensio quam frivola.
 Sed cum haec illis objicimus, ipsi regulae suae librum nobis protinus offerunt; ad regulae suae auctoritatem redeunt: eaque sibi proprietatis peculium concedente, pati se praejudicium conqueruntur. Quam nimirum regulam nos nec funditus improbamus, nec autoritatem illi omnino tribuimus. Probamus enim in quantum sanctis Ecclesiae doctoribus consonat: abjicimus autem, atque conspuimus, in quantum authenticis eorum institutionibus non concordat.
 
 
-[0484B] {#pl.145.0484b}
+[484B] {#pl.145.484b}
 Sed jam ipsa illorum regula deducatur ad medium, et utrum indifferenter tota, an caute, atque suspecte ex parte duntaxat suscipi debeat, in una saltem paginula discernamus. Hoc plane in quadam ejus periocha reperitur: « Sanctorum, inquit, Patrum sententia docet clericos non divitiarum sectatores esse, nec res Ecclesiarum inofficiose accipere debere. Qui enim Ecclesiae serviunt, et ea, quibus opus est, non habent; aut libenter accipiunt, aut exigunt, nimis carnaliter sapiunt. Indignum quippe est, si fidelis, et operosa devotio clericorum, propter stipendium saeculare praemia sempiterna contemnat; ut quod accipiat, inde rationem reddat, et peccatis alienis sua multiplicet peccata. Unde necesse est, imo utile clericis, in ecclesiasticis accipiendis sumptibus, suum vitare periculum. Proinde tam de suis quam de Ecclesiae facultatibus non plus accipiant aut exigant quam oportet, id est, accipiant cibum, et potum, et vestimentum, et his contenti sint: ne, plus accipientes, pauperes gravare videantur non sine grandi peccato: et non accipiant unde pauper victurus erat. » Ecce in his verbis haec regula, ubi scilicet clericos cibo et potu, ac veste contentos esse debere promulgat, et nobiscum, et cum totius Ecclesiae auctoritate concordat. Quod autem illico sequitur, prorsus absurdum, ineptum videtur, ac frivolum: « Ii vero, inquit, qui nec suis rebus abundant, nec Ecclesiae habent possessiones, et magnam utilitatem Ecclesiae conferunt, accipiant in canonica congregatione victum, et vestimentum, et eleemosynarum partes. » Quia de talibus in libro Prosperi dicitur: « Clerici, quos voluntas, aut nativitas pauperes fecit, in congregatione viventes necessaria 488 vitae accipiant. » Prius itaque dat victum et vestimentum, deinde divisores constituit eleemosynarum. Illud scilicet ad necessarium vitae subsidium; hoc ad infarciendam congeriem saeculorum. Illud ut corporaliter vivant, hoc ut aeternae morti pabulum nutriant.
 
 
-[0485A] {#pl.145.0485a}
+[485A] {#pl.145.485a}
 Consideranda sunt etiam ipsa reptantium portenta verborum, et ignominiosae atque confusae locutionis opprobrium. Nam cum praemisisset, ut clerici susciperent cum victu et vestitu etiam partes eleemosynarum; quasi reddit causam quare hoc: quia de talibus, inquit, in libro Prosperi dicitur: « Clerici, quos voluntas aut nativitas pauperes fecit, in congregatione viventes, necessaria vitae accipiant. »
 Dic, Tullianae reformator eloquentiae, dic, nove Demosthenes, quia dicit Prosper, ut clerici necessaria vitae percipiant, idcirco praecipit ut praeter victus et vestimenta, per singulas etiam personas eleemosynas dividant? Ut juxta tuam interpretationem, necessaria vitae suscipere, hoc sit, victu vesteque perceptis, eleemosynas dispertire? Quam bene faciunt clerici, qui te praeconiis offerunt, qui tam gravia atque importabilia tuae legis edicta laetis visceribus amplectuntur! Et revera satis gravia sunt et importabilia, quae promulgas, cum a maximo usque ad minimum; id est, etiam si duorum vel trium sit annorum in clero puerulus; quinque sibi libras vini et quatuor panis, ut non ad vomitum, sed ad exenterationem repleatur accumulas. Et ut plena discretionis tuae virtus appareat, hoc praecipis, ut etiam si semel in die reficitur, haec panis et vini mensura nullatenus minuatur; ut si juxta sobrietatis tuae metam refectionis frena laxentur, non jam ructare, sed crepare venter, et ilia compellantur. Plane praeter nonnullas sanctorum Patrum sententias, quae in eodem libello reperiuntur, apposite de caetero sicut in litteris stylus horret incultus, sic in plerisque sententiis devius corrigendus est intellectus. Nescivit enim invenire quod scriberet, nescivit scribere si quas etiam ineptias invenisset. Istos amant flores eloquentiae, qui spinosis moribus adversantur ecclesiasticae disciplinae.
 
 ### CAPUT IV. Convincit rationibus.
 
 
-[0485C] {#pl.145.0485c}
+[485C] {#pl.145.485c}
 CAPUT IV. Convincit rationibus.
 Enimvero cum sancti Patres in clericalis peculii condemnatione non dissonent, sed in districte prohibenda ac funditus auferenda clericis pecunia uno spiritu, uno simul ore concordent; unde tamen haec hauserint, accedamus ad fontem, et profluentis rivi principalem repetamus originem. Et quanquam nefas sit de tantorum virorum disputare sententia, non vereamur tamen eorum, hoc est, magistrorum nostrorum adire doctores, ut ab illis etiam nos mereamur instrui, a quibus et nostri sunt doctores instructi, quatenus dum fons patuerit unde puritatis rivus oboritur, foedantis et obloquentis audaciae temeritas refellatur. Constat itaque, et perspicuum est, quod canonicorum regula ab apostolicae vitae norma prodierit; et dum spiritualis quisque conventus rectam sui 489 tenet ordinis disciplinam, teneram quodammodo lactantis Ecclesiae imitatur infantiam.
 
 
-[0485D] {#pl.145.0485d}
+[485D] {#pl.145.485d}
 Audiamus ergo quam conversationem, quem vivendi ordinem sub apostolis noviter ad fidem veniens tenebat Ecclesia: « Multitudinis, ut Lucas ait (Act. IV) , credentium erat cor unum, et anima una, nec quisquam eorum, quae possidebat aliquid, suum esse dicebat: sed erant illis omnia communia. » Ecce ubi non erat diversitas rerum, vigebat unitas voluntatum. Nimirum ubi non est divisio census, in unionem charitatis plurimarum mentium conflatur affectus. Illic enim mens a mente dividitur, ubi facultatum communio non tenetur: et ubi possessionum diversa proprietas, ubi mens possidentium non est una. At ubi circumstantia quaelibet communiter possidentur, diversorum mentes in una voluntate concurrunt: quia unde invicem litigare debent non inveniunt. Quisquis ergo clericus proprietatis conatur habere peculium, non valet apostolorum tenere vestigia: quia non erit illi cum fratribus cor unum et anima una. Cum Juda siquidem loculos, atque pecuniam habere potest, unanimitatem vero puramque concordiam cum Apostolis habere non potest (Joan. XII) . De quorum videlicet regula in eorum Actibus legitur: Quia, « quotquot possessores agrorum, aut domorum erant, vendentes afferebant pretia eorum, quae vendebant et ponebant ante pedes apostolorum (Act. IV) : » ubi mox additur: « Dividebatur autem singulis, prout cuique opus erat (Ibid.) . »
 
 
-[0486B] {#pl.145.0486b}
+[486B] {#pl.145.486b}
 Sed age jam, clerice, qui recondendae tibi pecuniae licentiam vindicas, qui jus habendae proprietatis usurpas, responde, quaeso, cujus sunt facultates ex quibus tibi licet habere peculium? Tuae videlicet sunt, an Ecclesiae? Sed si tuas tibi licet usurpare pecunias, quomodo posuisti eas ad pedes apostolorum? Si Ecclesiae bona sunt, quae recondis, cur propria contempsisti? Porro si quid tibi de propriis reservasti, audi Apostolum terribiliter objurgantem: « Cur, inquit, tentavit Satanas cor tuum, mentiri te Spiritui sancto, ut fraudares de pretio agri? Nonne manens tibi manebat, et venumdatum in tua erat potestate? Quare posuisti in corde tuo hanc rem? Non es mentitus hominibus, sed Deo (Ibid.) . » Quod si non propria possidere, sed Ecclesiae conaris bona dividere, quae scilicet communis est tibi cum fratribus; dic ergo, Jesu magister, dic fratri meo ut dividat mecum haereditatem.
 
 
-[0486C] {#pl.145.0486c}
+[486C] {#pl.145.486c}
 Et notandum, quod evangelista praemiserat: « Ait quidam ei de turba (Luc. XII) . » Tu itaque non ut levita, vel clericus, sed ut de turba vulgaris, et laicus, roga Jesum, ut tibi cum fratre tuo jubeat haereditatem dividi. Cui protinus ille respondeat: « Homo, quis me constituit judicem, aut divisorem super vos? (Ibid.) » Moxque subjungat: « Videte, et cavete ab omni avaritia, quia non in abundantia cujusquam vita ejus est ex his quae possidet (Luc.) . » Vis ergo dividere? Non habebis Jesum judicem, aut divisorem, sed schismaticae potius divisionis ultorem. « Qui non est, inquit, mecum, adversus me est: et qui non colligit mecum, dispergit (Ibid. XI) . » Porro autem si tibi licet habere pecuniam, nullam melius, quam tuam. Quod si quae tua fuerant, possides, quid ergo ad religionis ordinem veniens 490 reliquisti? Imo reversus ad vomitum (Prov. XXVI; II Pet. II) , et aratrum deserens, dum in terga reflectis intuitum, ultra non eris idoneus regno coelorum (Luc. IX) . Sin autem ecclesiastica tibi liceat bona recondere, videris auxisse divitias, non sprevisse; ut magis pecuniae quaestum, quam religionis ambias institutum; et non tam sanctitatis culmen voluisse conscendere, quam acervos pecuniae cumulare. An praerogabitur clericis, quod non permisit Christus apostolis? Nam cum eos ad praedicandum mitteret, sicut Marcus ait, praecepit eis, ne quid tollerent in via, nisi virgam tantum, non peram, non panem, neque in zonis aes (Marc. VI) ; tibi vero ad aeris, hoc est pecuniae receptaculum, non dicam zona, sed utinam arca sufficiat. Et cum Apostolus avaritiam idolorum nominet servitutem (Col. III) ; quomodo tu Christum colis, qui idolum in pecunia veneraris? Quae est enim participatio justitiae cum iniquitate? aut quae societas luci ad tenebras? Quae autem conventio Christi ad Belial? Aut quae pars fidelis cum infideli? (II Cor. VI.) Quis autem consensus templo Dei cum idolis?
 
 
-[0487B] {#pl.145.0487b}
+[487B] {#pl.145.487b}
 Plane cum tu contra tui ordinis institutum recondis in arca pecuniam, et confidis in incerto divitiarum, qui in solo Deo spem tuam ponere debuisti (ubi enim thesaurus tuus, ibi est procul dubio et cor tuum (Matth. VI) , non jam jure Christicola dicendus es, sed nummicola. Et cum de Levitis Dominus dicat: « Ego sum haereditas eorum (Num. XVIII Deut. 18) : » et tu psallendo respondeas: « Portio mea Dominus (Psal. LXXII) . » Ecce si ordinem tuum teneas, si abominanda pecuniae lucra contemnas, et tu haereditas Dei, et Deus est haereditas tua. Sed totum hoc sacramentum in adulterium vertitur, dum infelix clericus pecuniae servus efficitur, cui nimirum tanquam Deo per sedulitatem custodiae famulatur. Ipse enim ab ea, quam, possidet, pecunia possidetur; dum in ea cor figere, eique pervigili deservire custodia, avaritia dominante, compellitur. Projiciam ergo Christum de arca pectoris mei, et loco ejus pecuniam constipabo? Certe tam nobilis pecunia Christus est, ut consortium aspernetur omnino peculii, nec cum sorde pecuniae se patiatur includi. Ut ergo Christus pectoris tui loculum impleat, aereus ab eo nummus abscedat; ut Christus animae tuae suum characterem imprimat, vile didrachma Caesaris imaginem praeferens evanescat.
 
 ### CAPUT V. Quae mala ex peculio oriantur inter canonicos.
 
 
-[0487D] {#pl.145.0487d}
+[487D] {#pl.145.487d}
 CAPUT V. Quae mala ex peculio oriantur inter canonicos.
 Peculii denique proprietas facit, ut clerici sui pontificis dedignentur imperium; ut disciplinae, vel obedientiae veram libertatem deserant, et turpi foedissimae deditionis opprobrio saecularibus colla submittant. Cum Dominus Moysi dicat: « Applica tribum Levi, et fac stare in conspectu Aaron sacerdotis, ut ministrent ei, et excubent, et observent quidquid ad cultum pertinet multitudinis, coram tabernaculo testimonii, et custodiant vasa tabernaculi servientes in ministerium ejus: dabisque dono levitas Aaron, et filiis ejus, quibus 491 traditi sunt a filiis Israel (Num. III) . » Aaron quippe, et filios ejus, quis ambigat jus habuisse pontificum? Tribum vero Levi quis nesciat praetulisse ordinem clericorum? Levitae ergo Aaron, et filiis ejus a filiis Israel dono traduntur, cum ex omni Christiano populo clericalis ordo in excubias ecclesiastici cultus assumitur: et ut assistant, atque ministrent suis pontificibus, offeruntur. Sed quisquis servus est mammonae, ritus abhorret ecclesiasticae disciplinae.
 
 
-[0488A] {#pl.145.0488a}
+[488A] {#pl.145.488a}
 Nec praetereundum est, quod illic praesto subjungitur: « Ego, ait Dominus, tuli Levitas a filiis Israel, pro omni primogenito, qui aperit vulvam in filiis Israel, eruntque levitae mei (Ibid.) ; » ut liquido pateat, clericorum ordinem Dei omnipotentis esse peculium, sicut et ipse Deus specialis est haereditas clericorum. Et quantae vecordiae, quantaeque vesaniae est, si ab eo, cui Deus offertur, eo contempto terrenae facultatis commodum requiratur? Cui Deus in haereditate non sufficit, quid eum satiare possit, ignorat; quia mentis ejus oculum furiosa cupiditas caecat.
 
 
-[0488B] {#pl.145.0488b}
+[488B] {#pl.145.488b}
 Et certe qui talis est, quoniam pro amore pecuniae suum violat ordinem, indignus est procul dubio ut ecclesiasticam obtineat dignitatem. Unde et Salomon ait: « Sicut qui mittit lapidem in acervum Mercurii, ita qui tribuit insipienti honorem (Prov. XXVI) . » Nam quia apud gentiles Mercurius deus sacelli [ f. Lucelli], sive pecuniae dicebatur, acervus Mercurii cumulus atque congeries est nummorum. Et quia nummo regula monetalis imprimitur; quid per nummorum designatur acervum, nisi regularium, ac verae sanctitatis imaginem praeferentium concio clericorum? Quid vero per lapidem, nisi duram, stolidam, et insensibilem illius mentem accipimus, qui dum Deum esse indubitata fide non credit, spem suam in terrena qualibet possessione constituit? De quo per Prophetam dicitur: « Dixit insipiens in corde suo: Non est Deus (Psal. XIII) . » Huic autem insipienti tunc honor tribuitur, cum ad ecclesiastici gradus apicem quispiam non Deo, sed pecuniae deditus promovetur. Sed sicut nummorum dissipatur acervus, si desuper lapis immittitur; ita per indigni sive lapidei pastoris accessum quasi constipatus ordo destruitur regulariter gradientium, et in charitate obedientium clericorum. Gravatur enim mali pastoris umbraculo, et tanquam nummorum coelestium cumulus, tartarei lapidis mole diruitur.
 
 
-[0488D] {#pl.145.0488d}
+[488D] {#pl.145.488d}
 Stulto igitur, et insipienti denegandus est honor ecclesiasticus, ne sanctorum clericorum tanquam nummorum spiritualium mergatur acervus. De quo videlicet stulto paulo superius idem Salomon ait: « Claudus pedibus, et iniquitatem bibens, qui mittit verba per nuntium stultum (Prov. XXVI) . » Quibus nimirum verbis quid aliud videtur expressum, nisi ut carnaliter sapienti, ac per hoc stulto cuilibet non committatur praedicationis officium? De sanctis enim praedicatoribus dicitur: « Quam speciosi pedes evangelizantium pacem, evangelizantium bona! » (Isai. LII; Rom. X.) Itaque quilibet ordinator Ecclesiae si dignos et idoneos in dignitate constituit, quasi pedibus rectis incedit. Per eos enim verbum spargendo 492 circumquaque discurrit: et quod per semetipsum non valet agere, per illos satagit efficaciter adimplere. Sin autem carnales quosque ac reprobos ordinare praesumat, hic claudus pedibus ambulat. Qui etiam iniquitatem bibere dicitur; quia dum verba sanctae praedicationis per stultum nuntium mittit, et contra Apostolum, cito manus imponit (I Tim. V) , peccatis communicat alienis. Nam et si prudenter quisque loquatur, si tamen non agit ipse quod loquitur, in spirituali claudus itinere non immerito judicatur. Unde et illic apte subjungitur: « Quomodo pulchras frustra habet claudus tibias, sic indecens est in ore stultorum parabola (Prov. XXVI) . » Pulchris plane innititur tibiis, qui luculenti nitet claritate sermonis. Sed dum sine bonis operibus accuratum deprimit eloquium, velut sine gressu promovet recta crura verborum. Quasi pulchras ergo habet tibias ad videndum, sed non utiles ad gradiendum, qui podagricis vitiorum laqueis innodatus, ipse quidem turpiter claudicat, dum alios, ut agiliter gradiantur, invitat. In istorum ergo stultorum ore indecens est parabola; quia dum spiritualiter sonant, et carnaliter victitant, eorum vita cum labiis non concordat. Quos nimirum honesta loquentes, sed inhoneste viventes praedicatio recta non liberat, sed mordax conscientia vehementer accusat. Unde illic non incongrue subditur: « Quomodo si spina nascatur in manu temulenti, sic parabola in ore stultorum (Ibid.) . » Spina quippe in manu temulenti nascitur cum illi, qui hujus vitae amore est ebrius, reprehensionis in mente aculeus generatur. In ore itaque stultorum parabola quasi spina est; quia dum aliud loquuntur, aliud agunt, mens eorum in semetipsa aliquando redarguitur, et quodam quasi spinae pungentis aculeo perforatur. Velut spina certe male viventis et bene dicentis conscientia pungit, dum in eo, quod extrinsecus loquitur, quodam pudoris atque formidinis stimulo intrinsecus sauclatur.
 
 ### CAPUT VI. Ad praedicationis officium qui sint idonei.
 
 
-[0489D] {#pl.145.0489d}
+[489D] {#pl.145.489d}
 CAPUT VI. Ad praedicationis officium qui sint idonei.
 Ut ergo ad eos, a quibus coeperat, sermo recurrat, clericus, qui captus est amore pecuniae, nequaquam idoneus est ad ministranda verba doctrinae. Quod etiam in eo, quod superius proposuimus, apostolico declaratur exemplo. Nam cum Scriptura praemittat: « Multitudinis credentium erat cor unum, et anima una; » moxque subjunxit: « Nec quisquam eorum, quae possidebat, aliquid suum esse dicebat; sed erant illis omnia communia; » protinus addidit: « Et virtute magna reddebant apostoli testimonium resurrectionis Jesu Christi Domini nostri, et gratia magna erat in omnibus illis; » deinde subinfert: « Nec enim quisquam egens erat inter illos (Act. IV) . »
 
 
-[0490A] {#pl.145.0490a}
+[490A] {#pl.145.490a}
 Quid autem sibi vult, quod hujus sacrae scriptor historiae, dum de continentia loquitur apostolica et communi vita, repente quasi materiam interrumpit, et ad enarrandam praedicationis constantiam tanquam mutato stylo prosilit, dicens: Et virtute magna reddebant apostoli 493 testimonium resurrectionis? Cur uni materiae aliam interpolat, qui coeptam persequi et continuare debuerat; nisi, ut patenter ostendat, quia illi duntaxat idonei sunt ad praedicationis officium, qui nullum terrenae facultatis possident lucrum: et dum aliquid singulare non habeat, communiter omnia possident? Nihil scilicet habentes, et omnia possidentes (II Cor.) . Ii nimirum, dum nullis terrenarum rerum praepediuntur obstaculis, expediti stant pro Dominicis castris in campo certaminis; et quia rebus exuti, solis virtutum armis accincti, gladio spiritus, adversus vitiorum dimicant acies, idonei bellatores sunt obluctantium hostium obtruncare cervices. Cui nimirum bello impares sunt, 494 et enerviter cedunt, qui communibus non contenti, peculii singularis ambiunt proprietate gravari. Hinc est, quod in Deuteronomio gradientibus ad praelium dicitur: « Quisquis est homo, qui plantavit vineam, et necdum fecit eam esse communem, et de qua vesci omnibus liceat, vadat et revertatur in domum suam, ne forte moriatur in bello, et alius homo ejus fungatur officio (Deut. XX) . »
 
 
-[0490C] {#pl.145.0490c}
+[490C] {#pl.145.490c}
 Sed jam, venerabilis pater, incultae disputationis protraxisse sermonem hucusque sufficiat: verumtamen ut haec apud inobedientium clericorum, imo nummicolarum rebellionem efficaciter valeant, sanctus apostolatus vestri vigor impellat.
 
 
-[0490D] {#pl.145.0490d}
+[490D] {#pl.145.490d}
 Sit nomen Domini benedictum.

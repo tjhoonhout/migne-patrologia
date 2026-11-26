@@ -1,17 +1,17 @@
 ---
-id: pl.143.6841
-sigla: pl.143.profession-of-faith
+id: pl.143.6841.la
+work: pl.143.6841
 title: "Profession of Faith"
-work: "Profession of Faith"
 creator: "Maurilius of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6841.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Profession of Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Maurilius of Rouen  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Professio fidei
 MAURILII PROFESSIO FIDEI DE SACRAMENTO CORPORIS ET SANGUINIS CHRISTI

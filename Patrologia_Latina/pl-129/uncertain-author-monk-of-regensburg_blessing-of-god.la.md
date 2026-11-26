@@ -1,17 +1,17 @@
 ---
-id: pl.129.2345
-sigla: pl.129.blessing-of-god
+id: pl.129.2345.la
+work: pl.129.2345
 title: "Blessing of God"
-work: "Blessing of God"
 creator: "Uncertain author (Monk of Regensburg?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2345.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Blessing of God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author (Monk of Regensburg?)  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Benedictio Dei
 BENEDICTIO DEI, HOC EST COMMENTARIOLUS QUOMODO DEUS PRAECIPUE PER PSALMOS BENEDICENDUS ATQUE LAUDANDUS SIT. Ex Cassiodoro et Isidoro magna ex parte contextus ab anonymo quodam, sed, ut videtur, monacho Ratisbonensi, ad Bathuricum episcopum Ratisbonensem, qui sedem illam obtinuit anno Redemptoris 814. In lucem primum editus studio Petri Stevartii Leodii, SS. theologiae doctoris et professoris, etc. (Bibliot. veterum Patrum Lugdun. tom. XXVII, Supplem.)
@@ -617,5 +616,5 @@ Mementote, quomodo S. Samuel propheta, etiam in Veteri Testamento docuit, dicens
 Videte qualiter mandat hymnum trium puerorum decantare, et omnes creaturas per intervalla ad Deum laudandum provocare: non sicut vos canitis, confuse, nullam differentiam facientes, sed currendo, et non separando verba, quod necesse est ut emendetis.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Ita ms. et impressus quoque Cassiodorus ait a lampade, quasi sermo lucidus illuminans. Nyctages Nystatae. Isid. lib. Etym. III, c. 3. Ex Reg. S. Bened. c. 16. Ibid., cap. 19.

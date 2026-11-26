@@ -1,17 +1,17 @@
 ---
-id: pl.096.4708
-sigla: pl.96.historical-notice-on-quiricius-of-barcelona
+id: pl.096.4708.la
+work: pl.096.4708
 title: "Historical notice on Quiricius of Barcelona"
-work: "Historical notice on Quiricius of Barcelona"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4708.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Historical notice on Quiricius of Barcelona
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Notitia historica
 NOTITIA HISTORICA IN CYRICIUM.(Ex Fabricio Biblioth. mediae et inf. Lat.)

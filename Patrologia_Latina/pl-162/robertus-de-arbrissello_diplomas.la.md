@@ -1,17 +1,17 @@
 ---
-id: pl.162.8013
-sigla: pl.162.diplomas
+id: pl.162.8013.la
+work: pl.162.8013
 title: "Diplomas"
-work: "Diplomas"
 creator: "Robertus de Arbrissello"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1088C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8013.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Robertus de Arbrissello  
 **Series**: PL 162  
 **Columns**: 162–1088C  
-
 [162] {#pl.162.162}
 Diplomata
 B. ROBERTI DE ARBRISSELLO DIPLOMATA.(Joannes DE LA MAINFERME, Clypeus Fontebraldensis, Salmurii, tom. I 1684; II, 1688, III, 1691, 8o, tom. I, pag. 119, 150.)

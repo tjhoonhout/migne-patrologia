@@ -1,17 +1,17 @@
 ---
-id: pl.170.7124
-sigla: pl.170.sermons
+id: pl.170.7124.la
+work: pl.170.7124
 title: "Sermons"
-work: "Sermons"
 creator: "Norbert of Magdeburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170–1358B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7124.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Norbert of Magdeburg  
 **Series**: PL 170  
 **Columns**: 170–1358B  
-
 [170] {#pl.170.170}
 Sermones
 SANCTI NORBERTI MAGDEBURGENSIS ARCHIEPISCOPI SERMONES DUO AD POPULUM.

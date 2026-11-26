@@ -1,17 +1,17 @@
 ---
-id: pl.064.5156
-sigla: pl.64.analyses
+id: pl.064.5156.la
+work: pl.064.5156
 title: "Analyses"
-work: "Analyses"
 creator: "Nicolas Gervaise"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5156.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # Analyses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Nicolas Gervaise  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Analyses
 ANALYSES DES OUVRAGES DE BOECE.
@@ -141,7 +140,7 @@ Or, quoique Boëce soutienne que la Trinité ne peut être substantiellement aff
 (33) ANALYSE DU TRAITÉ DE LA SAINTE TRINITÉ, A SYMMAQUE: Comment la Trinité est un seul Dieu, et non pas trois Dieux.
 
 
-[1517] {#pl.64.1517}
+[1517] {#pl.64.1517.2}
 Boëce reconnaît d' abord que plusieurs sectes ont usurpé le nom de chrétien sur l' Eglise catholique, (34) à qui seule il appartient proprement; que cette Eglise, ou cette foi, comme il l' appelle, est nommée catholique, parce qu' elle est répandue partout et jusqu' aux extrémités du monde, et que ses dogmes et ses lois s' étendent généralement à tous les hommes; que la foi de cette Eglise est de reconnaître et d' adorer un Père Dieu, un Fils Dieu et un Saint-Esprit Dieu, et qu' elle en tire cette conséquence, bien différente de celle qu' en tiraient les ariens: Donc le Père, le Fils et le Saint-Esprit sont un seul Dieu, et non pas trois Dieux.
 
 
@@ -575,7 +574,7 @@ DISSERTATION SUR L' ANNÉE DE LA MORT DE BOECE.
 (167) Il y a presque autant de sentiments différents sur l' année de la mort de Boëce que d' écrivains qui en ont traité. Bellarmin prétend qu' il est mort en 521; M. Fleury et M. Dupin en 524; Baronius en 526; et M. Baillet en 524 ou en 525. Cependant rien ne paraît mieux marqué dans l' histoire. Pour l' établir il faut poser une époque dont tous ces auteurs conviennent, et je ne crois pas en pouvoir trouver de plus sûre que celle de l' élection et de la mort du pape Jean premier. Ils tombent tous d' accord qu' il succéda au pape Hormisdas au mois d' août de ' année 523, et qu' il mourut dans le mois de (168) mai de l' année 526, en sorte qu' il ne tint le saint-siége que deux ans et neuf mois environ. M. Fleury en convient dans son Histoire ecclésiastique, M. Dupin dans sa Nouvelle Bibliothèque, M. Baillet dans ses Vies des Saints au 27 mai, Baronius au septième tome de ses Annales. Ils conviennent encore tous que Boëce est mort sous le pontificat de ce pape.
 
 
-[1556C] {#pl.64.1556c}
+[1556C] {#pl.64.1556c.2}
 Bellarmin s' est donc évidemment trompé quand il a dit que Boëce était mort en 521, puisque le pape Jean ne fut élu qu' en 523. D' ailleurs les Fastes de l' Eglise font foi que Boëce est mort le 23 octobre, et tous les auteurs de son temps et ceux qui ont écrit peu après disent expressément que Théodoric le fit mourir après le départ du pape Jean pour Constantinople: donc Bellarmin n' a pas eu raison de dire qu' il est mort en 521.
 
 
@@ -849,7 +848,7 @@ Il faut que vous me répondiez précisément si vous recevez ou si vous rejetez 
 (235) FAUSTI EPISTOLA AD LUCIDUM PRESBYTERUM.
 
 
-[1576C] {#pl.64.1576c}
+[1576C] {#pl.64.1576c.2}
 Domino devinctissimo et mihi speciali affectu venerando ac suscipiendo fratri Lucido presbytero Faustus.
 Grandis caritas est parum cauti fratris errorem, per Dei adjutorium et gratiam magis velle curare, quam, sicut summi antistites meditantur, a bonitate suspendere. Quid possum de hoc sensu; sicut vis cum unanimitate tua per litteras loqui, cum te praesens multa et blanda et humili collocutione nunquam potuerim ad viam veritatis attrahere. Loquentes ergo de gratia Dei et obedientia hominis, id omnimodo statuere debemus, ut neque proni in sinistram, neque importuni in dexteram, regiam magis gradiamur viam.
 
@@ -883,7 +882,7 @@ Faustus exemplar epistolae meae relegi et subs.
 (244) Paulus episcopus in Christi nomine, relegi et subs.
 
 
-[1580A] {#pl.64.1580a}
+[1580A] {#pl.64.1580a.2}
 Eutropius in nomine Christi episc., rel. et subs.
 Pragmatius in Christi signo episc., rel. et subs.
 Patiens in Christo episc., rel. et subs.
@@ -961,7 +960,7 @@ Et quia in tantis rebus conscientiae satisfaciendum, memini me ante dixisse quod
 Assero etiam pro ratione et ordine saeculorum alios lege naturae, quam Deus in omnium cordibus scripsit, in spe adventus Christi fuisse salvatos.
 
 
-[1582B] {#pl.64.1582b}
+[1582B] {#pl.64.1582b.2}
 Nullos tamen ex initio mundi ab originali nexu, nisi intercessione sacri (251) sanguinis absolutos.
 Profiteor etiam aeternos ignes, et infernales flammas factis capitalibus praeparatas: quia perseverantes in finem, humanas culpas merito sequitur divina sententia: quam juste incurrunt, qui haec non toto corde crediderunt.
 Orate pro me, Domini sancti et apostolici patres.
@@ -1118,5 +1117,5 @@ Z
 TABLE DE LA SECONDE PARTIE. par leurs caresses et par leurs présents, 157. Sa chute et sa déposition, ibid. Voluzien, sénateur romain, commissaire contre les magiciens, 96. Wallin. Son édition des Opuscules de Boëce en 1656, 188. Zénon, empereur, succède à Léon, 110, 111. Faiblesse de son règne, ibid. Est chassé par Basilisque, 149. Il appelle les Ostrogoths à son secours, qui le servent utilement sous la conduite de Théodoric, 10. Il envoie Théodoric en Italie. ibid. Il est rétabli sur le trôue, 151. Analyse du traité Des deux natures et d' une personne en Jésus-Christ, contre Eutyches et Nestorius, à Jean, diacre de l' Eglise de Rome, 8. Analyse du traité intitulé, Si le Père, le Fils et le Saint-Esprit peuvent être affirmés substantiellement de la Divinité, à Jean, diacre de l' Eglise de Rome; et quelques éclaircissements sur cette difficulté, 27. Analyse du traité de la sainte Trinité à Symmaque: Comment la Trinité es un seul Dieu et non pas trois Dieux, 33. Analyse des cinq livres de la Consolation de la Philosophie de Boëce, 45. Analyse du premier livre, 46. Analyse du second livre, 57. Analyse du troisième livre, 67. Analyse du quatrième et du cinquiême livre, où il traite du hasard, du destin, de la fortune, de la divine providence, de la prescience de Dieu, et de la liberté de l' homme et de l' éternité, 73 et suiv., jusqu' à la page 116. Analyse des Mathématiques de Boëce, 122. Analyse du premier livre de l' Arithmétique, 123. Analyse du second livre de l' Arithmétique, 131. Analyse des cinq livres de Musique de Boëce, 137. Analyse des deux livres de Géométrie de Boëce, 150. Analyse de la suite des ouvrages de Boëce, 154. Dissertation sur l' année de la mort de Boëce, 167. Dissertation théologique sur ces paroles de Gondebaud, roi de Bourgogne, à saint Avit, évêque de Vienne: Donnez-moi en particulier l' onction du chrême, 178. Eclaircissements sur Fauste, évêque de Riez, et sur sa doctrine, 228. Eclaircissements sur le sentiment d' Anastase le Biblothécaire, et sur celui de M. Dupin, touchant la conduite du pape Jean avec le roi Théodoric, dans l' ambassade dont il fut chargé de sa part vers l' empereur Justin, 273. Eloges de Boëce, 164 et suiv. Examen du se timent de Glareanus sur l' auteur des livres de la Consolation de la Philosophie de Boëce, 117.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 Ces traités ont été faits en 417, et l' autorité de saint Augustin a été citée par saint Léon même et par Théodoret (Th. Dial. 2, p. 108; S. Léon, p. 134) . Trinitas quidem in personarum pluralitate consistit, unitas vero in simplicitate substantiae. Quod si personae divisae sunt, substantia vero indivisa, necesse est vocabulum quod ex personis originem capit, id ad substantiam non pertinere. At trinitatem personarum diversitas facit; trinitas igitur non pertinet ad substantiam. Quo fit ut neque Pater, neque Filius, neque Spiritus sanctus, nec Trinitas, de Deo substantialiter praedicentur. Boet. Supra, col. 1362. Quand il dit que toutes les formes accidentelles sont reçues dans la matière, cela doit s' entendre per distributionem accommodam, c' est-à-dire que les accidents corporels sont reçus dans la matière corporelle, et les accidents spirituels dans la matière métaphysique, appelée autrement potentialité. Boëce se sert du terme de procession, pour exprimer la génération du Verbe et la spiration du Saint-Esprit. Processisse quidem ex Deo Patre Filium Deum, et ex utrisque Spiritum sanctum. Boet. supra, col. 1254. Le II exprime la philosophie pratique, le Θ la théorétique ou spéculative. Il semble que Boëce, se servant de ces termes, en parlant des âmes, cum dilabuntur ad corpora, ait cru leur préexistence, comme les platoniciens. Cependant on peut les expliquer des affections sensibles et terrestres des âmes unies aux corps; mais si cette explication ne paraît pas assez naturelle, on peut dire que cette opinion ne lui a pas été particulière, et qu' elle a été celle de plusieurs philosophes chrétiens, et que le contraire n' a été clairement défini que par le concile de Latran sous Innocent III, en décidant comme un article de foi, que Dieu crée les âmes en les unissant à nos corps, et qu' il les unit en les créant. Aeternitas est interminabilis tae tota simul et perfecta possessio. In montibus Aureliae. Les anciens appelaient Aurelia cette contrée d' Italie qui s' étend vers l' Apennin, le long des côtes de la Méditerranée, depuis la voie Aurélienne, en sortant de Rome, jusqu' aux Alpes maritimes, et le chemin qui y conduit de Provence s' appelle encore lou Camin Aurelian. Lexicon ferr. Dict. Baud. Ces deux traités sont dédiés à Symmaque. Quam disertus fuerit in litteris saecularibus quamque fuerit catholicus, ex ejus comprobatur codicibus . . . ejusdem de Sanctae Trinitatis Consubstantialitate liber liquido ostendit quam eximius suo, si licuisset, tempore sanctae Ecclesiae colonus exstitisset. Aimoin De Gest. Franc. I, II, cap. 1. Boetium gravissimum sanctissimumque virum et omnium scientiarum peritissimum ac praestantissimum, veritatis inquisitorem et inventorem. Ang. Pol. C' est de l' Italie que saint Grégoire parle; car il est certain par le tèmoignage de saint Grégoire de Tours, son contemporain, que les ariens étaient réconciliés en France par l' imposition des mains et par l' onction du chrême. Avec quelle apparence de justice les ennemis de Fauste peuvent-ils l' accuser de n' avoir pas instruit les personnes qui étaient sous sa direction, de la nécessité, ni des avantages de la prière chrétienne, puisqu' ils reconnaissent eux-mêmes que saint Sidoine de Clermont, son contemporain, lui rend témoignage que la prière a été l' exercice le plus ordinaire et le plus continuel de sa vie, et qu' il en a fait passer l' usage du monastère de Lérins à l' Eglise de Riez? Un homme qui prie continuellement, et qui inspire à son peuple le désir d' une prière continuelle, est bien éloigné d' attribuer le salut aux forces du libre arbitre, et de mépriser la grâce de Jésus-Christ. Un peu moins de passion dans ces écrivains, et ils se seraient aperçus de la contradiction manifeste où ils tombaient. M. Dupin, dans son cinquième Siècle, page 596, traite de chimère l' hérésie des prédestinatiens; ce n' est pas ce qu' on en a cru à Rome jusqu' à présent, ni ce qu' en a dit au Père Mabillon un savant cardinal. Voyez le Voyage d' Italie du Père Mabillon, pag. 135, et le Père Sirmond en son Histoire des Prédestinatiens. The Latin and French versions of the following letter are printed in parallel in Migne. The Latin and French versions of the following letter are printed in parallel in Migne. Remarquez l' ancien usage des évêques et des Eglises particulières, d' avoir recours au saint-siége quand il s' agit d' une doctrine qui intéresse l' Eglise en général, et de lui en déférer la décision. Ceux qui nous ont donné depuis peu dans la grande Bibliothèque des Pères l' écrit de l' abbé Maxence, nous assurent que tout y est plein de mensonges, d' impiétés, de blasphèmes et de calomnies. Not. in resp. Max. tom. IX Bibl. P. P. nov. edit., Lugd. p. 539. Cui papa Joannes ita respondit: Quod facturus es Rex, facito citius, hoc tibi ego non promitto me facturum. P. 186, num. 5. Alios quoque, qui cum (Joanne papa) fuerunt, partim igne cremavit, partim variis poenis interfecit. (Aismoin. de Gest. Franc. l. II, cap. 1. Greg. Tur. ibid.) . M. Fleury avoue que Théodoric fit arrêter le pape Jean, parce qu' il le crut complice de Boece. Hist. tom. VII, p. 286. In hoc indice revocatur lector ad numeros intra parentheses in textu opusculi praecedentis inclusos. [EDIT.] In this index, Arabic numbers refer to numbers in parentheses in the preceding text.

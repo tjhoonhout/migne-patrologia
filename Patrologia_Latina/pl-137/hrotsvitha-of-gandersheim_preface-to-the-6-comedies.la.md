@@ -1,17 +1,17 @@
 ---
-id: pl.137.5872
-sigla: pl.137.preface-to-the-6-comedies
+id: pl.137.5872.la
+work: pl.137.5872
 title: "Preface to the 6 Comedies"
-work: "Preface to the 6 Comedies"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5872.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Preface to the 6 Comedies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Praefatio in VI comoedias
 HROTSUITHAE IN SEX COMOEDIAS SUAS PRAEFATIO.

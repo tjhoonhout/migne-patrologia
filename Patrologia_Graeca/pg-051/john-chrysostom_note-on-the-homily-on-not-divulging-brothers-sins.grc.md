@@ -1,17 +1,17 @@
 ---
-id: pg.051.2837
-sigla: pg.51.note-on-the-homily-on-not-divulging-brothers-sins
+id: pg.051.2837.grc
+work: pg.051.2837
 title: "Note on the Homily on Not Divulging Brothers' Sins"
-work: "Note on the Homily on Not Divulging Brothers' Sins"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 51"
+authority-type: father
+edition: "PG 51"
 columns: "353"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2837.xml)"
 status: current
-anchors: "sigla.reference — {#pg.51.colN}"
+anchors: "migne-column — {#pg.51.colN}"
 ---
 
 # Note on the Homily on Not Divulging Brothers' Sins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.51.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 51  
 **Columns**: 353  
-
 [353] {#pg.51.353}
 
 ### MONITUM AD HOMILIAM DE NON EVULGANDIS FRATRUM PECCATIS,

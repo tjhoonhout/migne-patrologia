@@ -1,17 +1,17 @@
 ---
-id: pl.171.5747
-sigla: pl.171.physiologus
+id: pl.171.5747.la
+work: pl.171.5747
 title: "Physiologus"
-work: "Physiologus"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5747.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Physiologus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Physiologus
 INCIPIT HILDEBERTI CENOMANENSIS EPISCOPI PHYSIOLOGUS.( E ms. Regio 274, olim Elnonensi. Nondum editus. )
@@ -126,5 +125,5 @@ DE PANTHERE.
 Est quadrupes panther, quo nunquam pulchrior alter, Qui niger ex albo conspargitur orbiculato. Diversis pastus venatibus et satiatus, Se recipit, dormitque cavo prostratus in antro. Post vero surgit triduum, tunc denique rugit. Exit odor talis de gutture, tamque suavis, Ut virtute sua superet vel aromata cuncta. Ad quem mox tendit quae vocem bellua sentit, Atque secuta illum flatum dulcedine plenum. Sic faciunt omnes; soli panthera dracones Cum sonat, aut fugiunt, aut segnes corpore fiunt, In caveisque latent, nec in ipso tempore parent. Est autem dictus panther allegorice Christus, Qui super est homines forma collatus ad omnes: At satur ille fuit, quia quot vult, tot sibi sumit, Et somnum cepit, cum nos moriendo redemit: Rugitum misit postquam de morte revixit. Coelos ascendens, ubi regnat cum Patre praesens, Quem gentes cunctae sic sunt credendo secutae. Aut fugit atque latet, nec in ipso tempore paret, Serpens antiquus qui nobis est inimicus. Namque palam, nullos licet, audet fallere multos. Nos hinc defendat qui saecla per omnia regnat. Carmine finito, sit laus et gloria Christo. Cui si non alii placeant haec metra, Tibaldi.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Nota baptismum per immersionem. Imo odit. Luc. XIII. + Hic quaedam corrigenda, ex nota in tom. XI nova edit. Histor. litter. Legendum humano, loco in humano, et turpibus, loco opibus. Minus recte dicitur homocentauris, loco onocentauris, Gallice l' onocentaure. Ista verborum restitutio dubia non erit cuicunque attenderit ad textum S. Hieronymi in Isaiam VI, 13, 22: « Porro, ait, onocentauri nomen ex asinis centaurisque compositum, etc. » Ipse propheta de onocentauro loquitur cap. XXXIV, vers. 14. Item nominatur onocentaurus ab Aeliano, De nat. animal. XVII, 9; ab Isidoro, Etym. XI, 3; a Man. Phile, De animal. propriet., cap. 40.

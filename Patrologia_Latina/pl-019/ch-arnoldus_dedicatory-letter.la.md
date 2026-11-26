@@ -1,17 +1,17 @@
 ---
-id: pl.019.558
-sigla: pl.19.dedicatory-letter
+id: pl.019.558.la
+work: pl.019.558
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Ch. Arnoldus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 19"
+authority-type: father
+edition: "PL 19"
 columns: "19"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/558.xml)"
 status: current
-anchors: "sigla.reference — {#pl.19.colN}"
+anchors: "migne-column — {#pl.19.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.19.colN}"
 **Author**: Ch. Arnoldus  
 **Series**: PL 19  
 **Columns**: 19  
-
 [19] {#pl.19.19}
 Epistola nuncupatoria
 EPISTOLA NUNCUPATORIA.

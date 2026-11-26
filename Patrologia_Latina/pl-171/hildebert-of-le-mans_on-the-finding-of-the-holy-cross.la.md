@@ -1,17 +1,17 @@
 ---
-id: pl.171.5730
-sigla: pl.171.on-the-finding-of-the-holy-cross
+id: pl.171.5730.la
+work: pl.171.5730
 title: "On the Finding of the Holy Cross"
-work: "On the Finding of the Holy Cross"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5730.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Finding of the Holy Cross
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De inventione S. Crucis
 DE INVENTIONE SANCTAE CRUCIS.(Nusquam editum. Ex praefato manuscripto Sancti Mariani Antissiodorensis, in quo uno hoc poema reperimus.)

@@ -1,17 +1,17 @@
 ---
-id: pl.172.5076
-sigla: pl.172.life-of-blessed-bernard
+id: pl.172.5076.la
+work: pl.172.5076
 title: "Life of Blessed Bernard"
-work: "Life of Blessed Bernard"
 creator: "Geoffrey Grossus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1371C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5076.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Life of Blessed Bernard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Geoffrey Grossus  
 **Series**: PL 172  
 **Columns**: 172–1371C  
-
 [172] {#pl.172.172}
 Vita B. Bernardi
 VITA BEATI BERNARDI FUNDATORIS CONGREGATIONIS DE TIRONIO IN GALLIA AUCTORE GAUFRIDO GROSSO.( Acta sanctorum Bolland., Aprilis t. II, die 14. pag. 220, ex pluribus mss. et editione Soucheti.)
@@ -678,7 +677,7 @@ CAPUT XIV. Analectae de variis in Vita gestis.
 142. Lectioni etiam haec inseramus, quod tacendum minime duximus. Servus in obsequio viri Dei fratrumque quidam famulabatur, qui ut comederet, sicut ab hujusmodi saepe solet fieri, victualia furabatur. Quo fratres comperto, victum sub sera, ponebant: sed cum sera non valeret famuli manus rapaces arcere, Patri sanctissimo a fratribus indicatum est. Quibus valde vir Dei iratus ait: « Quid est, non fratres, sed fratricidae, quid egistis? Cur eum, quem vos ut vosmetipsos diligere oportuit, in hujus ruinae foveam homicidae immisericordes impulistis? Vos, inquam, vos hoc fecistis: vos fratrem esurientem ad furtum coegistis, qui panem ne sumeret sub sera inclusistis, cui Christus panis vitae nunquam se denegavit. Vos nocentes atque rei, hujus noxae culpa tenemini, nisi cito resipiscamini. » Quo fratres audito, paventes atque territi, solo prostrati, veniam postulantes, quid agere deberent, virum sanctissimum obsecrantes interrogabant. Qui, pro ipsis primum precibus ad Dominum fusis: « Ite, inquit, serisque omnibus remotis, fratrum sibi victum sumere licenter permittite; quantum voluerit ut sumat persuadete: hoc vestri illiusque mali; charitate subveniente, solum video remedium. » O sapientia non humana, sed divina; non terrestris, sed coelestis; non ab homine, sed a Deo; non de mundo sed de coelo 105 .
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Vita S. Pauli primi eremitae illustrata a nobis est 10 Januarii, et Vita SS. Malchi et Hilarionis dandae erunt ad diem 21 Octobris. Ex Actis sanctorum ab his Patribus vulgatis dedimus Vitam S. Antonii Magni per S. Athanasium 17 Januarii, S. Sebastiani et S. Agnetis virg. et martyris per S. Ambrosium 20 et 21 Januarii, S. Marcellini martyris Carthagine et Massylitanorum martyrum per S. Augustinum 6 et 9 Aprilis. S. Benedicti abbatis Casinensis 21 Martii et aliorum plurimorum per S. Gregorium papam. In utroque ms. nostro, aereis imaginibus. At Souchetus cereis, et late de iis ex antiquis scriptoribus agit. Haec distributio nusquam indicatur. Primum volumen censet Souchetus septem primis capitibus comprehendi, juxta distinctionem capitum a nobis factam; secundum continere reliquam vitam cum obitu; et tertium esse analecta, quae ultimo capite proponimus. Sequitur Vita divisa in plurima capitula et capitulis singulis praefigitur eorum argumentum, hexametro versu expressum. Haec divisio tam est imperfecta, ut non dubitemus quin numerus capitulorum triplo aut quadruplo amplior designatus fuerit, ab eo qui primus istam fecit: sed quia multis locis non erant ascripti versus, quos vena non semper aeque facili usus poeta postea addere voluerit, ideo arbitramur in ecgraphis multa fuisse conjuncta, quae divisim in codice membraneo scripta legebantur. Cum igitur novam divisionem faciendam censuerimus, ne istis versibus identidem intercursuris historiae series interrumpatur, ipsos e contextu exemimus; et rursum, ne qualecunque Vitae compendium, iisdem expressum, lector curiosus praetermissum queratur, hic in unum collectos exhibemus notatis ex altera parte numeris, ad quos singuli spectant. Idque facimus eo liberius, quod suspicemur eosdem versus nec integros esse, nec compositos a Gaufredo; sed additos a Joanne Pignore de Valleia, Vitam hanc transcribente, eo quod sint ejusdem styli, cujus sunt et versus, quorum ad calcem additorum supra meminimus in commentario praevio, longeque diversi ab eo, quo scripti sunt alii, quos ipsi contextui admiscuisse Gaufridum num. 13 et alibi apparet.
 
 

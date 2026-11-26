@@ -1,17 +1,17 @@
 ---
-id: pl.078.2859
-sigla: pl.78.epistle
+id: pl.078.2859.la
+work: pl.078.2859
 title: "Epistle"
-work: "Epistle"
 creator: "Augustinus Picolomineus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2859.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Augustinus Picolomineus  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Epistola
 IV. AUGUSTINI PATRICII PICOLOMINEI, EPISCOPI PIENTINI, EPISTOLA AD INNOCENTIUM VIII. In librum sacrarum Caeremoniarum, quibus Romani pontifices uti consueverunt.
@@ -34,5 +33,5 @@ Majores vero nostri, duces et doctores christiani populi, ab initio nascentis Ec
 Totum opus in tres libros divisimus. Primus et major ea continebit quae ad summum pontificem et sacrum senatum pertinent extra ordinem divini officii, ut puta electionem, et consecrationem Romani pontificis, Caesaris coronationem, canonizationes sanctorum, creationes cardinalium, et caetera hujusmodi. Secundus ordinem et ritum celebrandi sacras solemnitates per totum anni circulum complectetur, et quae ad divinum officium spectant tam in Vesperis quam in Missis et aliis horis. Et in hoc quidem libro secundo, quoniam minutiora multa insunt, quibus sine continua exercitatione nemo facile meminisse posset, adhibuimus nobis adjutorem Joannem Burcardum Argentinensem, praepositum Haselatensem, et sacrarum caeremoniarum ministrum, cujus solerti opera etiam usi sumus in emendatione libri pontificalis; qui omnia quam diligentissime collegit, et accuratissime annotavit, ut parvo labore in digerendo libro opus fuerit. Tertium librum addidimus generalia quaedam, normas atque cujusque officii summarias instructiones continentem, praeposuimusque cuique libro capita rerum quae in eo continentur, ut facilius quid quisque desiderat invenire queat. Admirabuntur fortasse complures diserti et Latinae linguae censores quod vim proprietatemque verborum Latinorum non usquequaque servaverimus, quodque plura admiscuerimus nova vocabuli quae latinius dici potuissent. Quibus ingenue fatebimur ignorantiam nostram. Et tamen multa ibi esse affirmabimus quae, si aliter dicerentur, non facile ab omnibus intelligerentur. Secuti sumus in his terminos a superioribus harum rerum scriptoribus usurpatos, et qui hodie etiam sunt in usu apud sacrorum ministros, arbitrati sanctitatem tuam, et sacrum senatum non tam verborum lenocinia quam rerum ordinem et explicationem a nobis exacturos. Quibus si satisfecerimus, Deo optimo maximo bonorum omnium largiteri, qui unde satisfacere possemus clementissime tribuit, gratias agimus immortales; sin minus, ut imbecillitati ruditatique nostrae ignoscas, et obtemperandi studium benigne suscipias, etiam atque etiam supplices exoramus. Vale. Romae Kal. Martiis, anno salutis 1488.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Vide commentarium, col. 999.

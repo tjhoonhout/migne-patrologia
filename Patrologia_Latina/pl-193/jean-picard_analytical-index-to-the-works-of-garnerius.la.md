@@ -1,17 +1,17 @@
 ---
-id: pl.193.7698
-sigla: pl.193.analytical-index-to-the-works-of-garnerius
+id: pl.193.7698.la
+work: pl.193.7698
 title: "Analytical index to the works of Garnerius"
-work: "Analytical index to the works of Garnerius"
 creator: "Jean Picard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 193"
+authority-type: father
+edition: "PL 193"
 columns: "193–1840"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7698.xml)"
 status: current
-anchors: "sigla.reference — {#pl.193.colN}"
+anchors: "migne-column — {#pl.193.colN}"
 ---
 
 # Analytical index to the works of Garnerius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.193.colN}"
 **Author**: Jean Picard  
 **Series**: PL 193  
 **Columns**: 193–1840  
-
 [193] {#pl.193.193}
 Index analyticus in opera Garnerii
 INDEX ANALYTICUS IN GARNERII GREGORIANUM Revocatur Lector ad numeros crassiori charactere textui insertos.

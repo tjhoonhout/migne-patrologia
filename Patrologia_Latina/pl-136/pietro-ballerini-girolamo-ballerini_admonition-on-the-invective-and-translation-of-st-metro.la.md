@@ -1,25 +1,24 @@
 ---
-id: pl.136.2935
-sigla: pl.136.admonition-on-the-invective-and-translation-of-st-metro
+id: pl.136.2935.la
+work: pl.136.2935
 title: "Admonition on the Invective and Translation of St. Metro"
-work: "Admonition on the Invective and Translation of St. Metro"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
-columns: "136–0451"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 136"
+columns: "136–451"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2935.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Admonition on the Invective and Translation of St. Metro
 
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
-**Columns**: 136–0451  
-
+**Columns**: 136–451  
 [136] {#pl.136.136}
 Admonitio
 ADMONITIO IN INVECTIVAM SEQUENTEM.
@@ -28,5 +27,5 @@ II. Sperabamus aliquid certius et integrius eliciendum ex ms. libro Frisingensi,
 III. Ad tempus constituendum conferunt illa num. 3, quibus furtum corporis S. Metronis evenisse traditur nuper, hoc est tempore, quo . . . . . Otto imperator Augustus Italiam feliciter intraverat triumphaturus. Otto bis Italiam triumphaturus intravit, primum anno 951, quo Berengarium secundum ita edomuit, ut, licet anno sequenti regnum ei restituerit, ipsum tamen certis praefinitis conditionibus sibi veluti vassallum subesse coegerit; secundo anno 961, quo eumdem Berengarium praestitutos terminos transgressum 299-300 acrius impetivit, ac tandem plane devicit. Num priori, an alteri ingressui furtum corporis S. Metronis ascribendum sit, dubitari potest. Imperatoris Augusti titulus, quo Ottonem Ratherius donat, secundo tantum ingressui convenit; cum imperator Augustus fuerit nuncupatus die 2 Februarii anni 962. Etsi vero hic titulus idcirco usurpari potuit a Ratherio, quod ille imperator esset, dum hoc opusculum scripsit, licet furti tempore nondum eo titulo gauderet; cum tamen ipsum furtum Ratherio Veronensi sedi jam restituto contigisse ex ipso opusculo colligi probabilius credamus; restitutus autem ille fuerit non post primum Ottonis ingressum in Italiam, sed post secundum, ut in Vita ostendimus; illud furtum non primo, sed secundo Ottonis ingressui assignandum nihil ambigimus. Verba quidem numeri tertii, culpa illius, qui tunc inibi indignissime praeerat, ad Milonem referenda videri possunt, quem Ratherius tanquam suae sedis invasorem indignissime praefuisse affirmaverit. Hic autem Veronensem sedem obtinebat jam inde ab anno 951, cum Otto in Italiam primo ingressus est. Verum cum Ratherius se quoque indignissimum alibi appellat, tum vero ea verba ad Ratherium eidem sedi restitutum pertinere, totumque factum ad tempora, quibus ipse Veronae praeerat, referendum arbitramur. Cum enim haec Invectiva eo spectet, ut episcopum, contra quem nonnulli ejus furti eodem praesente patrati causa obloquebantur, defendat, vel excuset; sui potius causam agere videtur quam Milonis, quem uti invasorem et competitorem suum, non defendere, sed accusare consuevit. Nunquam certe hunc episcopum appellare voluit; unde in secundo decreto de Clericis ab eodem invasore ordinatis ait: Invasorem officii mei non ausus dicere praesulem, ne me propria ipse voce condemnem. Hoc autem in opusculo eum, quem defendit et praesulem et episcopum vocat. Consenserit, inquit num. 4, sane, ut criminari contendis, altiori forte consilio . . . . . tuus episcopus. Et post pauca num. 5: Cum quidam praesulem . . . . . tuum interrogasset. Adde tandem num. 13, ubi hoc furtum suae quoque culpae aliquatenus tribuens, se jam episcopatum tenente accidisse explorate significat. Contigerit hoc tibi sane nostra (quod nobis non convenit diffiteri) culpa a que neglecto. Igitur hoc furtum ad Ratherii tempus pertinere dicendum est, cum scilicet is post alterum Ottonis ingressum in Italiam Milone excluso suae sedi restitutus fuisset. Post primum enim illius ingressum, etsi studuit restitui, non tamen potuit. Haec porro asportatio quae contigit sextis exeunte Jano Kalendis; ex verbis Jano exeunte diei 27 Januarii assignanda est. Cum vero hoc furtum nuper peractum dicatur tempore quo Otto Italiam feliciter intraverat triumphaturus (Vide Vit. auct., § 13, n. 79) ; primo Januario post secundum Ottonis ingressum procul dubio ascribendum est, id est Januario anni 962; ante finem siquidem anni praecedentis Otto Italiam secundo ingressus est. Hoc autem furto a Veronensibus detecto, multi contra episcopum oblatrabant, ac si eo negligente, vel conscio sacrum corpus ereptum fuisset. Quapropter hae episcopi vindiciae Invectivae titulo inscriptae, eo quod oblocutores perstringant, eodem anno 962 a Ratherio scriptae videntur, cum jam Otto ad imperium promotus ineunte Februario, Augustus et imperator in hoc opere vocari potuit.
 
 
-[0451] {#pl.136.0451}
+[451] {#pl.136.451}
 IV. Unum quoad historiam animadvertendum est. Illa nimirum tituli verba de sacri corporis furto, Factum namque sit necne, temporalium nulli cognitum bene fuerit, licet verisimile tunc temporis, cum actum est, creditur certe, dubitationem videntur injicere, num idem sanctum corpus ereptum vere fuerit necne. Licet autem in ipso opusculo ereptum et asportatum auctor praesumat; hanc tamen praesumptionem soli vulgari famae et opinioni innixam indicat num. 14, ubi idem sacrum corpus alio allatum, cineres autem solos Veronae relictos commemorans, verbis utitur diceris et crederis: In cultu, inquit, et veneratione tuorum, sancte, ubi latus diceris, artuum, et, ubi relictus crederis, cinerum: quae nihil sibi certum, sed solam et incertam aliorum opinionem ac famam designant. Nesciebatur quidem num sacrum corpus a quopiam pretio venditum, et num quis Veronensis hujus furti conscius fuerit. Quidquid autem id est, certe, si illud Ratherii aetate subreptum, subinde recuperatum fuit: cum ex immemorabili traditione, quam antiqui testes, et solemnis etiam ejusdem corporis recognitio atque translatio confirmarunt, in sancti Vitalis templo custodiatur, omnesque hac in re nobiscum consentiant: nullum enim invenies, qui illud sibi vindicarit aut vindicet. Confer quae hac de re fusius agit P. Joannes Franciscus Manzonius Veronensis oratorii presbyter in libello Notizie intorno a S. Metrone.

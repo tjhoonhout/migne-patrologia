@@ -1,17 +1,17 @@
 ---
-id: pl.067.4987
-sigla: pl.67.notice-on-rusticus-the-deacon
+id: pl.067.4987.la
+work: pl.067.4987
 title: "Notice on Rusticus the Deacon"
-work: "Notice on Rusticus the Deacon"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4987.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Notice on Rusticus the Deacon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Notitia
 NOTITIA (ex Gallandio).
@@ -42,5 +41,5 @@ IV. Scriptorem luculentissimum vocat Rusticum magnus Baronius 11 , qui et illud 
 V. Existimat idem Annalium ecclesiasticorum parens 15 , Disputationem illam Rusticum inscripsisse Sebastiano diacono, suomet collegae in schismate, cujus nomen eamdem ob causam fuerit forte subtractum. Hac autem ducitur conjectura ex his verbis in praefatione operis positis: Memento, ait, Christianum te esse atque diaconum, et hoc summae totius universitatis Ecclesiae, nempe Romanae. Verum, inquit Baluzius 16 , si quis ad verba Rustici attendat, is intelliget ad ipsummet Rusticum ilia referri. Fingit enim se decrevisse manere in silentio, sed rationem sibi econtrario suggessisse, ut talenta non occultaret quae ei commissa erant. Inter haec ergo ratio quam loquentem inducit, ait: Memento Christianum te esse atque diaconum. At vero quominus Baluzii sententiae accedam, ejusdem Rustici verba obstant in ea ipsa praefatione paulo ante sic loquentis: Solum mihi reliquum est de tuis orationibus sperare. Iterumque post locum antea relatum: Tuae de reliquo erit orationis, si bona fuerit dictio hominis, qui vix de rectitudine fidei sola praesumat. Quibus sane verbis alium a seipso Rusticum alloqui compertum videtur, ut propterea Baronii conjectura de Sebastiano diacono mihi una probetur. Caeterum eidem Baluzio assentior existimanti Rusticum nempe de quo agimus, unum eumdemque cum illo fuisse qui priorem versionem Latinam concilii Chalcedonensis cum antiquis codicibus contulerit. Uterque enim Acephalorum hostis ac trium Capitulorum defensor ex locis allatis fuisse comperitur.
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Concil. tom. VI, pag. 183, edit. 1 Ven. Labb. Baron. ad ann. 550 §§ 15 seqq. Noris. Dissert. hist. de syn. V, cap. 4. Pagi. ad ann. 548, §§ 5 seqq. Baron. ad ann. 550, § 16. Pagi. ad ann. 550, § § 4 et 5. Baron. ad ann. 550, § 2. Garn. Dissert. de V synod. cap. 5, § 9, et in Auctar. Theodor. pag. 521, num. 111. Noris. l. c., tom. I, pag. 598. Sirm. in notis ad Facund. lib. contra Mocian., sub init. Baron. ad ann. 518, § 37. Id. ad ann. 548, § 4. Hic, infra col. 1232. Baron. ad ann. 548, § 5. Id. ibid., § 4. Baluz praefat. ad tom. I Nov. Collect. Conc., § 25 et pag. 1228.

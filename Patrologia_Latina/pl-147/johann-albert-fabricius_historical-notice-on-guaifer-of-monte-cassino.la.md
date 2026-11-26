@@ -1,17 +1,17 @@
 ---
-id: pl.147.4769
-sigla: pl.147.historical-notice-on-guaifer-of-monte-cassino
+id: pl.147.4769.la
+work: pl.147.4769
 title: "Historical notice on Guaifer of Monte Cassino"
-work: "Historical notice on Guaifer of Monte Cassino"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4769.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Historical notice on Guaifer of Monte Cassino
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Notitia historica
 NOTITIA HISTORICA IN GUAIFERIUM(FABRIC., Biblioth. mediae et infimae Latinitatis, III, 25.)

@@ -1,0 +1,25 @@
+---
+id: pg.002.12.la
+work: pg.002.12
+title: "Title Page"
+creator: "PG 2 (anthology)"
+language: la
+original-language: no
+translation-of: pg.002.12.grc
+authority-type: father
+edition: "PG 2"
+columns: "6"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/12.xml)"
+status: current
+anchors: "migne-column — {#pg.2.colN}"
+---
+
+# Title Page
+
+**Author**: PG 2 (anthology)  
+**Series**: PG 2  
+**Columns**: 6  
+[6] {#pg.2.6}
+
+### S. CLEMENTIS I, PONTIFICIS ROMANI, OPERA OMNIA GENUINA, TUM DUBIA ET ALIENA, QUÆ GRÆCE IN PROPRIO IDIOMATE, VEL, DEPERDITO TEXTU GRÆCO, SYRIACE ET LATINE TRANSLATA TANTUM EXSTANT ET EJUS NOMINE CIRCUMFERUNTUR; ACCEDUNT S. BARNABÆ APOSTOLI EPISTOLA CATHOLICA, S. HERMÆ PASTOR, ET ALIÆ ÆVI APOSTOLICI RELIQUIÆ. ACCURANTE J.-P. MIGNE, BIBLIOTHECÆ CLERI UNIVERSÆ SIVE CURSUUM COMPLETORUM IN SINGULOS SCIENTIÆ ECCLESIASTICÆ RAMOS EDITORE TOMUS SECUNDUS. EXCUDEBATUR ET VENIT APUD J.-P. MIGNE EDITOREM, IN VIA DICTA D'AMBOISE, OLIM PROPE PORTAM LUTETIÆ PARISIORUM VULGO D'ENFER NOMINATAM, SEU PETIT-MONTROUGE, NUNC VERO INTRA MŒNIA PARISINA. 1886

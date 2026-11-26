@@ -1,17 +1,17 @@
 ---
-id: pl.171.1496
-sigla: pl.171.admonition-on-hildebert-of-le-manss-poem-on-the-mystery-of-t
+id: pl.171.1496.la
+work: pl.171.1496
 title: "Admonition on Hildebert of Le Mans's Poem On the Mystery of the Mass"
-work: "Admonition on Hildebert of Le Mans's Poem On the Mystery of the Mass"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1496.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Admonition on Hildebert of Le Mans's Poem On the Mystery of the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Monitum
 IN SEQUENS POEMA BREVE MONITUM.
@@ -39,5 +38,5 @@ APOLOGIA.
 Cum te veter, lector, cum te novus implicet error, Obsecro, dans veniam scriptori, collige causam. Tollere quae potui, mendacia plura reliqui. Dum studeo sterilem, cursum [ f. cursim] transire laborem, Pagina nulla capit quot sint mala quae manus auxit, Dum loquor, aut nugis oculus vacat, aut patet auris. Proderit ad veniam forsan cognoscere culpam. Excedunt numerum, latuit correctio quorum Et nunc usque latent, quamvis quaesita fuissent. Unde precor, misero scriptori parce coacto, Ut meliora volens faceret tam perdita nolens. Talibus auditis, si condescendere non vis, Incertusque mihi benedicere, primitus audi. Denique, Davus ego, tu, si potes, Oedipus esto.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Is erat Petrus Paillardi monachus Majoris Monasterii, suppar Hildeberti.

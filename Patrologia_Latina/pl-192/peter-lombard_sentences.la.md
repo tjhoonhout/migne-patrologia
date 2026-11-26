@@ -1,17 +1,17 @@
 ---
-id: pl.192.7607
-sigla: pl.192.sentences
+id: pl.192.7607.la
+work: pl.192.7607
 title: "Sentences"
-work: "Sentences"
 creator: "Peter Lombard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7607.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Peter Lombard  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Sententiae
 PETRI LOMBARDI NOVARIENSIS COGNOMINE MAGISTRI SENTENTIARUM, EPISCOPI PARISIENSIS, SENTENTIARUM LIBRI QUATUOR, Per Joannem ALEAUME, Parisiensis theologiae professorem, pristino suo nitori vere restituti.
@@ -31,30 +30,30 @@ Sententiarum libros quatuor typis mandamus juxta novissimam maximeque accuratam 
 ### PETRI LOMBARDI IN LIBROS SENTENTIARUM PROLOGUS.
 
 
-[0520C] {#pl.192.0520c}
+[520C] {#pl.192.520c}
 PETRI LOMBARDI IN LIBROS SENTENTIARUM PROLOGUS.
 
 
-[0521] {#pl.192.0521}
+[521] {#pl.192.521}
 Cupientes aliquid de penuria ac tenuitate nostra cum paupercula in gazophylacium Domini mittere, ardua scandere, opus ultra vires nostras agere praesumpsimus; consummationis fiduciam, laborisque mercedem in Samaritano statuentes, qui, prolatis in curationem semivivi duobus denariis, supereroganti cuncta reddere professus est. Delectat nos veritas pollicentis; sed terret immensitas laboris. Desiderium hortatur proficiendi, sed dehortatur infirmitas deficiendi (ex Aug., 3 libro de Trin., in prooemio), quam vincit zelus domus Dei. Quo inardescentes, fidem nostram adversus errores carnalium atque animalium hominum, Davidicae turris clypeis munire, vel potius munitam ostendere, ac theologicarum inquisitionum abdita aperire, necnon et Sacramentorum ecclesiasticorum pro modulo intelligentiae nostrae notitiam tradere studuimus (ex eodem Aug. loco citato; ex Hilario, in principio, 10 de Trin.). Non valentes studiosorum fratrum votis jure resistere, eorum in Christo laudabilibus studiis, lingua ac stylo nos servire flagitantium: quas bigas in nobis agitat Christi charitas. Quamvis non ambigamus omnem humani eloquii sermonem calumniae atque contradictioni aemulorum semper fuisse obnoxium; quia dissentientibus voluntatum motibus, dissentiens quoque sit animorum sensus: ut cum omne dictum veri ratione perfectum sit, tamen dum aliud aliis aut videtur, aut complacet, veritati vel non intellectae, vel offendenti, et impietatis error obnitatur, ac voluntatis invidia resultet; quam Deus seculi hujus operatur in illis diffidentiae filiis, qui non rationi voluntatem subjiciunt, nec doctrinae studium impendunt, sed his quae somniarunt sapientiae verba coaptare nituntur, non veri, sed placiti rationem sectantes, quos iniqua voluntas non ad intelligentiam veritatis, sed ad defensionem placentium incitat; non desiderantes doceri veritatem, sed ab ea ad fabulas convertentes auditum. Quorum professio est magis placita quam docenda conquirere; nec docenda desiderare, sed desideratis doctrinam coaptare; habent rationem sapientiae in superficie. Quia fidei defectionem sequitur hypocrisis mendax, ut sit in verbis pietas, quam amiserit conscientia, ipsamque simulatam pietatem, omni verborum mendacio impiam reddunt; falsae doctrinae institutis fidei sanctitatem corrumpere molientes, auriumque pruriginem, sub novello sui desiderii dogmate aliis ingerentes, qui contentioni studentes, contra veritatem sine foedere bellant. Inter veri namque assertionem et placiti defensionem pertinax pugna est, dum se et veritas tenet, et se voluntas erroris tuetur. Horum igitur et Deo odibilem ecclesiam evertere, atque ora opilare (ne virus nequitiae in alios effundere queant), et lucernam veritatis in candelabro exaltare volentes, in labore multo ac sudore, hoc volumen, Deo praestante, compegimus, ex testimoniis veritatis in aeternum fundatis, in quatuor libris distinctum. In quo majorum exempla doctrinamque reperies; in quo, per dominicae fidei sinceram professionem, vipereae doctrinae fraudulentiam prodidimus, aditum demonstrandae veritatis complexi, nec periculo impiae professionis incerti, temperato inter utrumque moderamine utentes (ex August., in prooem., 3 de Trin.). Sicubi vero Patrum vox nostra insonuit, non a paternis discessit limitibus. Non igitur debet hic labor cuiquam pigro vel multum docto videri superfluus, cum multis impigris multisque indoctis, inter quos etiam et mihi, sit necessarius; brevi volumine complicans Patrum sententias, appositis eorum testimoniis, ut non sit necesse quaerenti librorum numerositatem evolvere, cui brevitas quod quaeritur offert sine labore (ex eodem loco supra citato). In hoc autem tractatu, non solum pium lectorem, sed etiam liberum correctorem desidero, maxime ubi profunda versatur veritatis quaestio, quae utinam tot haberet inventores quot habet contradictores! Ut autem quod quaeritur facilius occurrat, titulos quibus singulorum librorum capitula distinguuntur praemisimus.
 
 ### LIBER PRIMUS. DE MYSTERIO TRINITATIS.
 
 
-[0522] {#pl.192.0522}
+[522] {#pl.192.522}
 LIBER PRIMUS. DE MYSTERIO TRINITATIS.
 
 ### DISTINCTIO PRIMA.
 
 
-[0521] {#pl.192.0521}
+[521] {#pl.192.521.2}
 DISTINCTIO PRIMA.
 1. Veteris ac novae legis continentiam, diligenti indagine, etiam atque etiam considerantibus nobis, praevia Dei gratia, innotuit sacrae paginae tractatu circa res, vel signa praecipue versari; ut enim egregius doctor Aug. ait in libro de Doct. christ., omnis doctrina vel rerum est vel signorum; sed res etiam per signa discuntur. Proprie autem hic res appellantur, quae non ad significandum aliquid adhibentur; signa vero, quorum usus est in significando. Eorum autem aliqua sunt, quorum omnis usus est in significando, non in justificando; quibus non utimur nisi aliquid significandi gratia, ut aliqua sacramenta legalia. Alia quae non solum significant, sed conferunt quod intus adjuvet, sicut evangelica sacramenta. Ex quo aperte intelligitur quae hic appellentur signa, res illae videlicet quae ad significandum aliquid adhibentur. Omne igitur signum etiam res aliqua est. Quod enim nulla res est, ut in eodem Aug. ait (lib. et loc. citatis), omnino nihil est. Non autem e diverso omnis res signum est, quia non adhibetur ad significandum aliquid. Cumque his intenderit theogolorum speculatio studiosa atque modesta, divinam Scripturam, formam praescriptam in doctrina tenere advertet. De his ergo nobis aditum ad res divinas aliquatenus intelligendas. Deo duce, aperire volentibus disserendum est: et primum de rebus, postea de signis disseremus.
 
 ### De rebus communiter agit.
 
 
-[0523] {#pl.192.0523}
+[523] {#pl.192.523}
 De rebus communiter agit.
 2. Id ergo in rebus considerandum est, ut in eodem Aug. ait (lib. 1, c. 3) , quod res aliae sunt quibus fruendum est, aliae quibus utendum est, aliae quae fruuntur et utuntur. Illae quibus fruendum est, nos beatos faciunt. Istis quibus utendum est, tendentes ad beatitudinem adjuvamur, et quasi adminiculamur, ut ad illas res, quae nos beatos faciunt, pervenire, eisque inhaerere possimus. Res vero quae fruuntur et utuntur nos sumus; quasi inter utrasque constituti et angeli, et sancti. Frui autem est amore alicui rei inhaerere propter seipsam. Uti vero, id quod in usum venerit referre ad obtinendum illud quo fruendum est; alias abuti est, non uti: nam usus illicitus, abusus vel abusio nominari debet.
 Res igitur quibus fruendum est, sunt Pater et Filius, et Spiritus sanctus. Eadem tamen Trinitas quaedam summa res est, communisque omnibus fruentibus, ea si tamen res dici debet, et non rerum omnium causa; si tamen et causa. Non enim facile potest inveniri nomen quod tantae excellentiae conveniat, nisi quod melius dicitur Trinitas haec unus Deus. Res autem quibus utendum est, mundus est, et in eo creata. Unde Aug. in eodem, lib. 1, c. 5: Utendum est hoc mundo, non fruendum, ut invisibilia Dei per ea quae facta sunt intellecta conspiciantur (Rom. 2, 22) , id est ut de temporalibus aeterna capiantur. Item in eodem, c. 4: In omnibus rebus illae tantum sunt quibus fruendum est, quae aeternae et incommutabiles sunt; caeteris autem utendum est, ut ad illarum perfruitionem perveniatur. Idem Aug. in lib. 10 de Trin., c. 10: Fruimur cognitis in quibus ipsis propter se voluntas delectata conquiescit: utimur vero eis quae ad aliud referimus, quo fruendum est.
@@ -74,7 +73,7 @@ Alia determinatio.
 ### Utrum hominibus sit utendum, vel fruendum.
 
 
-[0524] {#pl.192.0524}
+[524] {#pl.192.524}
 Utrum hominibus sit utendum, vel fruendum.
 6. Cum autem homines qui fruuntur et utuntur aliis rebus, res aliquae sint, quaeritur utrum se frui debeant, an uti, an utrumque? Ad quod sic respondet Aug. in lib. de Doct. christ., c. 22: Si propter se homo diligendus est, fruimur eo; si propter aliud, utimur eo (Hier. 17). Videtur autem mihi propter aliud diligendus. Quod enim propter se diligendum est, in eo constituitur beata vita, cujus etiam spes hoc tempore nos consolatur. In homine autem spes ponenda non est, quia maledictus est qui hoc facit (cap. unico). Ergo si liquide advertas, nec seipso quisquam frui debet, quia diligere se propter se non debet, sed propter illud quo fruendum est. Huic autem contrarium videri non debet quod Apost. ad Philemonem loquens ait: Ita, frater, ego te fruar in Domino. Quod ita determinat Aug. in lib. 1 de Doct. christ., c. 33: Si dixisset tantum te fruar, et non addidisset in Domino, videretur finem dilectionis ac spem constituisse in eo; sed quia illud addidit in Domino se finem posuisse, eodemque frui significavit. Cum enim (ut idem August. ait ibidem) homine in Deo frueris, Deo potius quam homine frueris.
 
@@ -89,7 +88,7 @@ Utrum utendum, an fruendum sit virtutibus.
 ### Epilogus.
 
 
-[0525] {#pl.192.0525}
+[525] {#pl.192.525}
 Epilogus.
 9. Omnium igitur quae dicta sunt, ex quo de rebus specialiter tractavimus, haec summa est: Quod aliae sunt quibus fruendum est, aliae quibus utendum est, aliae quae fruuntur et utuntur, et inter eas quibus utendum est, etiam quaedam sunt per quas fruimur, ut virtutes et potentiae animi, quae sunt naturalia bona. De quibus omnibus antequam de signis tractemus, agendum est: ac primum de rebus quibus fruendum est, scilicet de sancta atque individua Trinitate.
 
@@ -100,7 +99,7 @@ DISTINCTIO II. DE MYSTERIO TRINITATIS ET UNITATIS.
 ### Quae fuerit intentio scribentium de Trinitate.
 
 
-[0526] {#pl.192.0526}
+[526] {#pl.192.526}
 Quae fuerit intentio scribentium de Trinitate.
 2. Omnes autem catholici tractatores, ut in eodem primo lib. de Trin., c. 4, Aug. ait, qui de Trinitate, quae Deus est, scripserunt, hoc intenderunt, secundum Scripturas docere quod Pater, et Filius, et Spiritus sanctus, unius sint substantiae et inseparabili aequalitate unus sint Deus: ut sit unitas in essentia, et pluralitas in personis, ideoque non sunt tres dii, sed unus Deus, licet Pater Filium genuerit, et ideo Filius non sit qui Pater est; Filiusque a Patre sit genitus, et ideo Pater non sit qui Filius est; et Spiritus sanctus nec Pater sit nec Filius, sed tantum Patris et Filii Spiritus, utrique coaequalis, et ad Trinitatis pertinens unitatem. Teneamus ergo Patrem, et Filium, et Spiritum sanctum unum esse naturaliter Deum, ut ait August. in lib. de Fide ad Petrum, neque tamen ipsum Patrem esse, qui Filius est; nec Filium ipsum esse, qui Pater est; nec Spiritum sanctum ipsum esse, qui Pater est aut Filius. Una est enim Patris et Filii et Spiritus sancti essentia, quam Graeci ὀμουσίαν vocant: id qua non est aliud Pater, aliud Filius, aliud Spiritus sanctus: quamvis sit personaliter alius Pater, alius Filius, alius Spiritus sanctus.
 
@@ -115,7 +114,7 @@ Testimonia sanctorum de Trinitate.
 ### Aperte ostendit quod nec solitudo, nec diversitas, nec singularitas ibi est, sed similitudo.
 
 
-[0527] {#pl.192.0527}
+[527] {#pl.192.527}
 Aperte ostendit quod nec solitudo, nec diversitas, nec singularitas ibi est, sed similitudo.
 5. Hilarius quoque, in lib. 3 de Trin., dicit his verbis significari quod in Trinitate nec diversitas est, nec singularitas vel solitudo; sed similitudo, et pluralitas sive distinctio; ait enim sic: Qui dixit: Faciamus hominem ad imaginem et similitudinem nostram, invicem esse sui similes, in eo quod dicit imaginem et similitudinem nostram, ostendit. Imago enim sola non est, et similitudo sibi non est; neque diversitatem duobus admisceri ad alterius alterum similitudo permittit. Item idem in lib. 4, circa finem: Absolutius voluit intelligi significationem hanc non ad se esse referendam tantum, dicendo: Faciamus hominem ad imaginem et similitudinem nostram; professio enim consortii sustulit intelligentiam singularitatis, quia consortium aliquod nec potest esse sibi ipsi solitario (circa medium), neque rursum solitudo solitarii recipit faciamus; neque quisquam alieno a se loquitur nostram; uterque ergo sermo scilicet faciamus et nostram, ut solitarium eumdemque non patitur, ita neque diversum a se, alienumque significat; solitario convenit faciam et meam; non solitario vero convenit dicere faciamus et nostram; uterque sermo ut non solitarium tantum, ita neque differentem esse, vel diversum esse significat. Nobis quoque nec solitarius nec diversus est confitendus; ita ergo Deus ad communem sibi cum Deo imaginem, eamdemque similitudinem reperitur operari, ut nec significatio efficientis admittat intelligentiam solitudinis, nec operatio constituta ad eamdem imaginem vel similitudinem patiatur diversitatem divinitatis. In his verbis Hilar. pluralitatem personarum voluit intelligi nomine consortii, atque significavit nomine consortii vel pluralitatis non poni aliquid, sed removeri. Pluralitas enim vel consortium personarum cum dicitur, solitudo vel singularitas negatur; cum dicimus plures esse personas, significamus quod non est una sola. Ideo Hilarius volens ista subtiliter et sane intelligi, ait: Professio consortii sustulit intelligentiam singularitatis; non dicit: Posuit aliquid. Ita etiam cum dicimus tres personas, singularitatem et solitudinem tollimus; et quod Pater non est solus, nec Filius est solus, nec Spiritus sanctus est solus, significamus; et quod nec Pater tantum est et Filius, nec Pater tantum et Spiritus sanctus, nec Filius tantum et Spiritus sanctus. De hoc autem in sequenti plenius agetur (distinct. 19), ubi etiam secundum quid similes dicantur tres personae, et utrum aliquo modo sit ibi diversitas vel differentia ostendetur.
 
@@ -126,7 +125,7 @@ Ad idem quod coeperat redit, ut alias auctoritates supponat.
 ### Specialia testimonia de Spiritu sancto.
 
 
-[0528] {#pl.192.0528}
+[528] {#pl.192.528}
 Specialia testimonia de Spiritu sancto.
 7. De Spiritu sancto etiam expressa documenta in veteri Testamento habemus. In Gen. enim legitur (c. 1): Spiritus Domini ferebatur super aquas Et David dicit psal. 138: Quo ibo a Spiritu tuo? In lib. Sap. dicitur, cap. 1: Spiritus sanctus disciplinae effugiet fictum; benignus est enim Spiritus sapientiae. Isaias quoque ait cap. 61: Spiritus Domini super me.
 
@@ -137,7 +136,7 @@ De testimoniis novi Testamenti.
 ### DISTINCTIO III. INCIPIT OSTENDERE QUOMODO PER CREATURAM POTUERIT COGNOSCI CREATOR.
 
 
-[0529] {#pl.192.0529}
+[529] {#pl.192.529}
 DISTINCTIO III. INCIPIT OSTENDERE QUOMODO PER CREATURAM POTUERIT COGNOSCI CREATOR.
 1. Apostolus namque ait, Rom. 1, quod invisibilia Dei a creatura mundi, per ea quae facta sunt intellecta conspicuuntur; sempiterna quoque virtus ejus et divinitas. Per creaturam mundi intelligitur homo, propter excellentiam qua excellit inter alias creaturas; vel propter convenientiam quam habet cum omni creatura. Homo ergo invisibilia Dei intellectu mentis conspicere potuit, vel etiam conspexit, per ea quae facta sunt, id est, per creaturas visibiles vel invisibiles. A duobus enim juvabatur: scilicet a natura, quae rationalis erat; et ab operibus a Deo factis, ut manifestaretur homini veritas. Ideoque Apostolus dixit: Quia Deus revelavit illis, scilicet, dum fecit opera, in quibus artificis aliquatenus relucet indicium.
 
@@ -160,7 +159,7 @@ Quartus modus vel ratio.
 ### Quomodo in creaturis apparet vestigium Trinitatis.
 
 
-[0530] {#pl.192.0530}
+[530] {#pl.192.530}
 Quomodo in creaturis apparet vestigium Trinitatis.
 6. Nunc restat ostendere utrum per ea quae facta sunt aliquod Trinitatis indicium vel exiguum haberi potuerit. De hoc Aug. in lib. 6, cap. 6, de Trin., ait: Oportet ut Creatorem per ea quae facta sunt, intellectu conspicientes, Trinitatem intelligamus. Hujus enim Trinitatis vestigium in creaturis apparet. Haec enim quae arte divina facta sunt, et unitatem quamdam in se ostendunt, et speciem et ordinem. Nam quodque horum creatorum, et unum aliquid est, sicut sunt naturae corporum et ingenia animarum; et aliqua specie formatur, sicut sunt figurae vel qualitates corporum, ac doctrinae vel artes animarum; et ordinem aliquem petit aut tenet, sicut sunt pondera vel collocationes corporum, et amores vel delectationes animarum, et ita in creaturis praelucet vestigium Trinitatis. In illa enim Trinitate summa origo est omnium rerum, et perfectissima pulchritudo, et beatissima delectatio. Summa autem origo, ut Aug. ostendit in lib. de vera Religione, intelligitur Deus Pater, a quo sunt omnia; a quo Filius et Spiritus sanctus; perfectissima pulchritudo intelligitur Filius, scilicet veritas Patris, nulla ex parte ei dissimilis; quem cum ipso, et in ipso Patre veneramur; quae forma est omnium quae ab initio facta sunt, et ad unum referuntur, quae tamen omnia nec fierent a Patre per Filium, neque suis finibus salva essent, nisi Deus summe bonus esset; qui et nulli naturae quae ab illo bona esset, invidit; et ut in bono ipso maneret, alia quantum vellet, alia quantum posset dedit, quae bonitas intelligitur Spiritus sanctus, qui est donum Patris et Filii; quare ipsum donum Dei cum Patre et Filio aeque incommutabile, colere et tenere nos convenit. Per considerationem itaque creaturarum unius substantiae, Trinitatem intelligimus, scilicet unum Deum Patrem, a quo sumus; et Filium, per quem sumus; et Spiritum sanctum, in quo sumus, scilicet principium ad quod recurrimus, et formam quam sequimur, et gratiam qua reconciliamur: unum scilicet quo auctore conditi sumus; et similitudinem ejus, per quam ad unitatem reformamur, et pacem, qua unitati adhaeremus: scilicet Deum qui dixit, Genes. 1: Fiat lux, et Verbum, per quod factum est omne quod substantialiter et naturaliter est, et donum benignitatis ejus; qua placuit quod ab eo per Verbum factum est, et reconciliatum est auctori ut non interiret. Ecce ostensum est qualiter in creaturis aliquatenus imago Trinitatis indicatur; non enim per creaturarum contemplationem sufficiens notitia Trinitatis potest haberi vel potuit, sine doctrinae vel interioris inspirationis revelatione. Unde illi antiqui philosophi quasi per umbram et de longinquo viderunt veritatem, deficientes in contuitu Trinitatis, ut magi Pharaonis in tertio signo. Exod. 8. Adjuvamur tamen in fide invisibilium, per ea quae facta sunt.
 
@@ -171,7 +170,7 @@ Quomodo in anima sit imago Trinitatis.
 ### Quomodo aequalia sint, quia capiuntur a singulis omnia et tota. (Ex August., lib. 10 de Trin., cap. 11.)
 
 
-[0531] {#pl.192.0531}
+[531] {#pl.192.531}
 Quomodo aequalia sint, quia capiuntur a singulis omnia et tota. (Ex August., lib. 10 de Trin., cap. 11.)
 8. Aequalia etiam sunt non solum singula singulis, sed etiam singula omnibus; alioquin non se invicem caperent; se autem invicem capiunt. Capiuntur enim et a singulis singula, et a singulis omnia. Memini enim me habere memoriam, et intelligentiam, et voluntatem; et intelligo me intelligere, et velle, atque meminisse; et volo me velle, et meminisse, et intelligere.
 
@@ -198,7 +197,7 @@ Quod etiam ad se invicem dicuntur relative.
 ### Hic aperitur quod supra quaerebatur, scilicet quomodo haec tria dicantur unum.
 
 
-[0532] {#pl.192.0532}
+[532] {#pl.192.532}
 Hic aperitur quod supra quaerebatur, scilicet quomodo haec tria dicantur unum.
 14. Sed jam videndum est quomodo haec tria dicantur una substantia. Ideo quia scilicet in ipsa anima vel mente substantialiter existunt, non sicut accidentia in subjectis, quae possunt adesse vel abesse; unde Aug. in lib. 9 de Trin., c. 5, ait: Admonemur, si utcumque videre possumus, haec in animo existere substantialiter, non tanquam in subjecto, ut color in corpore; quia etsi relative dicuntur ad invicem, singula tamen substantialiter sunt in substantia sua. Ecce ex quo sensu illa tria dicantur esse unum vel una substantia. Quae tria, ut Aug. ait in lib. 15 de Trin., c. 4, in mente naturaliter divinitus instituta quisquis vivaciter perspicit, et quam magnum fit in ea, unde potest etiam sempiterna immutabilisque natura recoli, conspici, concupisci, reminiscitur enim per memoriam, intuetur per intelligentiam, amplectitur per dilectionem, profecto reperit illius summae Trinitatis imaginem.
 
@@ -219,7 +218,7 @@ Alia assignatio trinitatis in anima, scilicet mens, notitia, amor.
 18. Potest etiam alio modo aliisque nominibus distingui trinitas in anima, quae est imago illius summae et ineffabilis Trinitatis; ut enim ait Aug. in lib. 11 de Trin., cap. 4, mens, et notitia ejus, et amor, tria quaedam sunt. Mens enim novit se, et amat se; nec amare se potest, nisi etiam noverit se. Duo quaedam sunt mens et notitia ejus, ut habetur lib. 15 de Trin., c. 7. Item duo quaedam sunt mens et amor ejus. Cum ergo se novit mens et amat se, manet trinitas, scilicet mens, amor, et notitia. Mens autem hic accipitur non pro anima, sed pro eo quod in anima excellentius est.
 
 
-[0533] {#pl.192.0533}
+[533] {#pl.192.533}
 Haec autem tria cum sint distincta a se invicem, dicuntur tamen esse unum, quia in anima substantialiter existunt.
 
 ### Quia mens vice Patris, notitia. Filii, amor, Spiritus sancti accipitur. (Ex Aug., lib. 9 de Trin., c. 12.)
@@ -249,7 +248,7 @@ DISTINCTIO IV. HIC QUAERITUR UTRUM CONCEDENDUM SIT QUOD DEUS SE GENUERIT.
 ### Alia quaestio de eodem.
 
 
-[0534] {#pl.192.0534}
+[534] {#pl.192.534}
 Alia quaestio de eodem.
 2. Sed adhuc componunt garruli ratiocinatores dicentes: Si Deus Pater genuit Deum, aut genuit Deum qui est Pater, aut Deum qui non est Deus Pater. Si genuit Deum qui non est Pater, ergo Deus est qui non est Deus Pater. Non ergo unus tantum Deus est. Si vero genuit Deum qui est Deus Pater, ergo genuit seipsum. Ad quod respondemus determinantes istam propositionem, quam sic proponunt: Si Deus Pater genuit Deum, aut Deum qui est Deus Pater, aut Deum qui non est Deus Pater. Hoc enim sane et prave intelligi potest; et ideo respondendum est ita: Deus Pater genuit Deum qui est ipse Pater. Hoc dicimus esse falsum, et concedimus alteram, scilicet genuit Deum qui non est Pater; nec tamen genuit alterum Deum, nec ille qui genitus est, est alius Deus quam Pater, sed unus Deus cum Patre. Si vero additur: Genuit Deum qui non est Deus Pater; hic distinguimus, quia dupliciter potest intelligi. Genuit Deum qui non est Deus Pater, scilicet Deum Filium, qui Filius non est Pater, qui Deus est; hic sensus verus est. Si vero intelligatur sic: Genuit Deum qui non est Deus Pater, id est qui non est Deus qui Pater est, hic sensus falsus est. Unus enim et idem Deus est Pater, et Filius, et Spiritus sanctus; et, e diverso, Pater, et Filius, et Spiritus sanctus unus est Deus.
 
@@ -260,7 +259,7 @@ Opinio quorumdam dicentium tres personas esse unum Deum, unam substantiam; sed n
 ### Redit ad praemissam quaestionem, scilicet an Deus Pater se Deum, an alium deum genuerit.
 
 
-[0535] {#pl.192.0535}
+[535] {#pl.192.535}
 Redit ad praemissam quaestionem, scilicet an Deus Pater se Deum, an alium deum genuerit.
 4. Nunc ad praemissam quaestionem revertamur; ubi quaerebatur an Deus Pater genuerit se Deum, an alium deum. Ad quod dicimus, neutrum fore concedendum. Dicit tamen Aug. in epistola 66 ad Maximum medicum, quod Deus Pater se alterum genuit, his verbis: Pater ut haberet Filium de ipso, non minuit seipsum, sed ita genuit de se alterum se, ut totus maneret in se, et esset in Filio tantus, quantus et solus. Quod ita intelligi potest, id est, de se alterum a se genuit; non utique alterum deum, sed alteram personam: vel genuit se aiterum, id est, genuit alterum qui hoc est quod ipse. Nam etsi alius sit Pater quam Filius, non est tamen aliud quam Filius, sed unum.
 
@@ -279,7 +278,7 @@ Tertia ratio et potior.
 ### Huic adversari videtur Augustinus.
 
 
-[0536] {#pl.192.0536}
+[536] {#pl.192.536}
 Huic adversari videtur Augustinus.
 4. Huic autem videtur contrarium quod Aug. ait in lib. unico de Fide et Symbolo, cap. 3. Deus cum Verbum genuit, id quod ipse est genuit; nec de nihilo, nec de aliqua jam facta conditaque materia, sed de seipso id quod ipse est. Item, Deus Pater, qui verissime se indicare animis cognituris et voluit et potuit, hoc ad seipsum indicandum genuit, quod est ipse qui genuit. Ecce aperte dicit his verbis Deum Patrem genuisse illud quod ipse est. Illud autem quod ipse est, non est nisi divina essentia, videtur ergo divinam essentiam genuisse. Ad quod respondemus illa verba sic intelligenda esse, dicentes: Pater de seipso genuit illud quod ipse est, id est Filium, qui est illud quod Pater est. Nam quod Pater est, et Filius hoc est; sed non qui Pater est, et Filius hic est.
 
@@ -295,7 +294,7 @@ Quae videantur praedictis esse contraria.
 Quod videtur praedictae expositioni contrarium.
 
 
-[0537] {#pl.192.0537}
+[537] {#pl.192.537}
 7. Huic vero etiam id contrarium videtur, quod Hilarius ait in. lib. 4 de Trin., non longe a principio. Nihil, inquit, nisi natum habet Filius; et geniti honoris admiratio in honore generantis est. Cum ergo Filius essentiam habeat (tota enim in eo est divina essentia), videtur quod ipsa divina essentia nata sit. Item in lib. 5, circa finem, ait: Nativitas Dei non potest eam ex qua provecta est non tenere naturam, nec enim aliud quam Deus subsistit, quod non aliunde quam de Deo subsistit. Ecce hic dicit nativitatem Dei provectam ex natura; et ita videtur ex his verbis atque praedictis natura Dei et genita, et genuisse. Quod apertius dicit in lib. 9 de Trin. Nos, inquit, unigenitum Deum in forma Dei manentem, in natura hominis mansisse profitemur; nec unitatem formae servilis in naturam divinae unitatis refundimus, nec rursum corporali insinuatione Patrem in Filio praedicamus, sed ex eo ejusdem generis genitam naturam, naturaliter in se gignentem habuisse naturam, quae in forma naturae se gignentis manens, formam naturae et infirmitatis corporalis accepit. Non enim defecerat Dei natura ne esset, sed in se humilitatem terrenae nativitatis manens sibi Dei naturam susceperat, generis sui potestatem in habitu assumptae humanitatis exercens. Ecce hic aperte dicit, et naturam genuisse, et naturam genitam, et naturam assumpsisse naturam, quod a plerisque negatur. Item in eodem: Numquid unigenito Deo contumelia est, Patrem sibi innascibilem Deum esse, cum ex innascibili Deo nativitas unigenita in naturam unigenitam subsistat. Ecce et hic dicit unigenitam naturam.
 
 ### Quomodo sint intelligenda praemissa verba Hilarii.
@@ -309,14 +308,14 @@ Quod legitur Pater de sua substantia genuisse Filium, et Filium substantiae Patr
 ### Colligens summam praedictorum, aperit ex quo sensu accipienda sint.
 
 
-[0538] {#pl.192.0538}
+[538] {#pl.192.538}
 Colligens summam praedictorum, aperit ex quo sensu accipienda sint.
 10. His verbis praemissis innui videtur quod divina substantia Filium genuerit, et quod Filius sit genitus de substantia Patris, et quod de Deo est natura coaeterna, et quod Pater id quod ipse est genuit. Id autem quod ipse est, divina essentia est; et ita putari potest divinam essentiam genuisse. Vehementer movent nos haec verba, quae quomodo intelligenda sint, mallem ab aliis audire, quam ipse tradere. Ut tamen sine praejudicio atque temeritate loquar, ex hoc sensu dicta possunt accipi: Natura coaeterna de Deo est, id est, Filius coaeternus Patri de Patre est, itaque est eadem cum eo natura, vel ejusdem naturae. Quem sensum confirmat Aug. ibidem subjiciens, et quod dixerat quasi explanans. Dicto enim: Natura coaeterna est de Deo, addit: Non est aliud Filius quam illud de quo est, id est, unius ejusdemque substantiae est. Deinde apertius talem intellectum ex praedictis verbis fore habendum aperit in eodem libro contra Maximinum dicens: Trinitas haec unius ejusdemque substantiae est; quia non de aliqua materia vel de nihilo est Filius, sed de quo est genitus; item Spiritus sanctus non de aliqua materia vel de nihilo est, sed inde est unde procedit. His utique verbis aperte ostendit ea ratione dici Filium esse de substantia Patris, quia est de Patre genitus, ita quod est ejusdem substantiae cum eo; et Spiritum sanctum esse de substantia Patris et Filii, quia ab utroque procedit, ita quod est ejusdem substantiae.
 
 ### Quod nec Filius, nec Spiritus sanctus est de nihilo, sed de aliquo, non tamen de materia.
 
 
-[0539] {#pl.192.0539}
+[539] {#pl.192.539}
 Quod nec Filius, nec Spiritus sanctus est de nihilo, sed de aliquo, non tamen de materia.
 11. Ostenditur quoque ex illis verbis Filium et Spiritum sanctum non esse de nihilo, sed de aliquo; nec tamen de aliqua materia. Unde etiam Hilarius in lib. 12 de Trin., non longe a medio, ait: Unigenitus, Deus cum natus sit, Patrem testatur auctorem; cum ex manente natus est, non est natus ex nihilo; et cum ante tempus natus est, omnem sensum praevenit nascendo. Hic aperte dicitur quod Filius non est natus ex nihilo. Similiter et Spiritus sanctus non est dicendus esse vel procedere ex nihilo, quia Filius de substantia Patris natus est, id est a Patre est, cum quo ejusdem substantiae est, et eadem substantia. Ex quo sensu etiam accipiendum est illud: Pater genuit id quod ipse est, id est Filium, qui est hoc quod Pater. Et hoc ita debere intelligi Aug. aperit dicens in lib. 1 contra Maximinum, circa medium: Hoc genuit Pater quod est; alioquin non est verus Filius, si quod est Pater, non est Filius. Item substantia Dei genuit Filium, id est Pater substantia genuit Filium, qui est eadem substantia et ejusdem substantiae. Quod sic esse intelligendum Aug. ostendit, dicens ad Maximinum: Sicut dicis: Spiritus Spiritum genuit, ita dic: Spiritus ejusdem naturae vel substantiae Spiritum genuit. Item sicut dicis: Deus Deum genuit, ita dic: Deus ejusdem naturae vel substantiae Deum genuit. Hoc si credideris et dixeris, nihil de hac re ulterius accusaberis. His enim verbis aperit quomodo praedicta debeant intelligi. Similiter Filius natus est de substantia Patris, vel Pater genuit Filium de sua natura sive essentia, id est de sua natura et essentia genuit Filium ejusdem substantiae ac naturae, et qui est eadem essentia ac natura. Similiter expone illud: Filius substantiae Patris, et Filius Patris substantiae, id est qui est substantia, cum quo et Filius eadem substantia est, quia consubstantialis est Patri Filius. Et hic sensus adjuvatur ex his verbis Aug., qui in lib. 5 de Trin., c. 12, ait: Tres personas ejusdem essentiae, vel tres personas unam essentiam dicimus. Tres autem personas ex eadem essentia non dicimus, quasi aliud ibi sit quod essentia est, aliud quod persona. His verbis ostenditur non esse dicendum personam esse ex essentia, nisi ex sensu praedicto. Qui sensus confirmatur etiam ex eo quod in lib. 15 de Trin. idem ait: Sicut nostra scientia scientiae Dei, sic et nostrum verbum quod nascitur de nostra scientia, dissimile est illi Verbo Dei, quod natum est de Patris essentia. Tale est autem ac si dicerem: De Patris scientia, de Patris sapientia; vel, quod est expressius, de Patre essentia, de Patre scientia, de Patre sapientia. Ex hoc itaque intellectu, Verbum Dei Patris unigenitus Filius, per omnia Patri similis et aequalis, recte dicitur Deus de Deo, lumen de lumine, sapientia de sapientia, essentia de essentia; quia hoc est omnino quod Pater, non tamen Pater; quia iste Filius, ille Pater.
 
@@ -331,7 +330,7 @@ DISTINCTIO VI. UTRUM PATER VOLUNTATE GENUIT FILIUM, AN NECESSITATE; ET AN VOLENS
 ### Oppositio contra praedicta.
 
 
-[0540] {#pl.192.0540}
+[540] {#pl.192.540}
 Oppositio contra praedicta.
 2. Sed contra hoc opponitur sic: Voluntas Dei est natura sive essentia Dei, quia non est aliud Deo esse, aliud velle; et ideo sicut una est essentia trium personarum, ita et una voluntas. Si ergo Deus, natura Deus est, et voluntate Deus est, et si Verbum Dei, natura Filius Dei est, et voluntate Filius Dei est. Hoc autem facile est refellere, nam et praescientia Dei, sive scientia qua scit vel praescit bona et mala, divina natura sive essentia est; et praedestinatio sive voluntas ejus, eadem divina essentia est, nec est aliud Deo scire et velle, quam esse, et cum sit unum et idem scientia Dei vel voluntas, non tamen dicitur de voluntate quicquid dicitur de scientia, et e converso, nec omnia illa sua voluntate Deus vult, quae sua scientia scit, cum sua scientia noverit tam bona quam mala, voluntate autem non velit nisi bona. Scientia quippe Dei et praescientia de bonis est et malis; voluntas vero et praedestinatio de bonis est tantum, et tamen unum et idem in Deo est scientia et voluntas, et praescientia et praedestinatio; ita cum unum sit natura Dei et voluntas, dicitur tamen Pater genuisse Filium natura, non voluntate; et esse Deus natura, non voluntate.
 
@@ -343,7 +342,7 @@ Qualiter intelligenda sint illa verba: Pater nec nolens nec volens Deus est, nec
 DISTINCTIO VII. HIC QUAERITUR AN PATER POTUERIT VEL VOLUERIT GIGNERE FILIUM.
 
 
-[0541] {#pl.192.0541}
+[541] {#pl.192.541}
 1. Hic solet quaeri a quibusdam utrum Pater potuerit vel voluerit generare Filium. Si enim, inquiunt, potuit vel voluit generare Filium, ergo potuit aliquid et voluit, quod nec voluit nec potuit Filius; nam Filius nec potuit nec voluit generare Filium. Cui versutiae facile respondemus dicentes: Posse vel velle generare Filium, non est aliquid posse vel velle subjectum potentiae vel voluntati. Est tamen aliqua potentia vel voluntas, scilicet posse vel velle gignere Filium, et ideo distinguenda est intelligentia propositi verbi posse vel velle gignere Filium, et posse vel velle aliquid; neque enim generatio Filii aliquid eorum est quae subjecta sunt divinae potentiae et voluntati: nec est aliquid inter omnia vel de omnibus, sed super omnia et ante omnia. Non enim ante voluit vel potuit, quam genuit: sicut nec ante fuit quam genuit; quia ab aeterno fuit, et ab aeterno genuit. Ex simili quoque hoc videre possumus. Pater enim potest esse Pater, et vult esse Pater: Filius autem non potest nec vult esse Pater; ergo Pater potest vel vult esse aliquid, quod non potest vel vult esse Filius, non sequitur, quia esse Patrem non est esse aliquid, sed potest esse ad aliquid, ut in sequenti ostendetur.
 
 ### Ponit quaedam verba Aug. unde potest moveri auditor.
@@ -365,7 +364,7 @@ Hic aperitur ex quo sensu recipienda sint.
 ### Utrum Pater natura sit potens gignere Filium: et an hoc sit aliqua potentia quae sit in Filio?
 
 
-[0542] {#pl.192.0542}
+[542] {#pl.192.542}
 Utrum Pater natura sit potens gignere Filium: et an hoc sit aliqua potentia quae sit in Filio?
 6. Item quaeritur a quibusdam: Si Pater potens sit natura gignere Filium, et an hoc sit aliqua potentia quae sit in Filio? Ad quod dicimus quia Pater non est potens nisi natura; ejus enim potentia natura est vel essentia. At, inquiunt illi, si potens est gignere, habet ergo potentiam gignendi. Filius autem non habet potentiam gignendi, si non potest gignere; habet ergo aliquam potentiam Pater quam non habet Filius. Non sequitur; eamdem enim potentiam habet penitus Filius, quam et Pater, qua Pater potuit gignere, et Filius gigni potuit. Eadem enim potentia est in Filio, qua potuit gigni, quae est in Patre, qua potuit gignere. Sed contra hoc opponitur: Aliud est posse gignere, aliud est posse gigni, quia aliud est gignere, et aliud gigni. Hic distinguendum est: Si enim cum dicitur: Aliud est posse gignere, aliud posse gigni, aliam significas potentiam, qua Pater potens est gignere, et aliam, qua Filius potens est gigni, falsus est intellectus. Si autem dicas Patrem posse habere aliam proprietatem sive notionem, qua genitor est; et Filium aliam, qua genitus est, verus est intellectus. Aliam enim habet Pater proprietatem, qua Pater est, aliam Filius, qua Filius est.
 
@@ -380,7 +379,7 @@ DISTINCTIO VIII. DE VERITATE, ET PROPRIETATE, ET INCOMMUTABILITATE, ET SIMPLICIT
 ### Qualiter intelligenda sint verba Hieronymi, quaerendum est.
 
 
-[0543] {#pl.192.0543}
+[543] {#pl.192.543}
 Qualiter intelligenda sint verba Hieronymi, quaerendum est.
 2. Hic diligenter advertendum est quomodo intelligi debeant illa verba Hieronymi, scilicet: Deus tantum est, et non novit fuisse vel futurum esse; tanquam non possit dici de Deo, fuit vel erit, sed tantum est, cum de eo scriptum frequenter reperiamus: Fuit ab aeterno; fuit semper et erit in secula, et hujusmodi; unde videtur quia non est tantum dicendum de Deo, fuit, vel est, vel erit. Si enim diceretur tantum fuit, putaretur quod desierit esse; si diceretur tantum est, putaretur quod non semper fuerit, sed esse coeperit; si tantum diceretur erit, putaretur non esse modo. Dicatur ergo quia semper fuit, est et erit, ut intelligatur quia nec coepit, nec desiit, nec desinet esse. De hoc Aug. super Joannem ita ait: Cum de sempiterna re proprie dicatur est, secundum nos bene dicitur fuit et erit; fuit, quia nunquam desiit; erit, quia nunquam deerit; est, quia semper est; non praeteriit, quasi quod non maneat; non erit, quasi quod non erat. Cum ergo nostra locutio per tempora varietur, de eo vere dicuntur verba cujuslibet temporis, qui nullo tempore defuit, vel deest, vel deerit: et ideo non est mirum si de Spiritu veritatis Veritas loquens dixit per futurum, Joan. 16: Quaecumque audiet, loquetur; audiet scilicet ab eo a quo procedit. Audire illius est scire, idem etiam esse. A quo ergo est illi essentia, ab illo audientia, id est, scientia, quae non est aliud quam essentia. Audiet ergo dixit de eo quod audivit: et audit, id est, quod semper scivit, scit et sciet. Ecce hic dicit Aug. verba cujuslibet temporis dici de Deo; sed tamen proprie est. Illud ergo quod Hieronymus dicit ita intelligendum est: Non novit fuisse vel futurum esse, sed tantum esse; id est, cum dicitur de Deo quod fuit vel erit, non est intelligendum quod praeteriit vel futurus sit, sed quod existat simpliciter sine aliquo temporali motu. Licet enim verba substantiva diversorum temporum de Deo dicantur (ut fuit, erit, est, erat ), non tamen temporales motus esse distinguunt, scilicet praeteritum, vel futurum, vel praeteritum imperfectum, vel praeteritum perfectum, vel praeteritum plus quam perfectum; vel essentiam sive existentiam suae divinitatis simpliciter insinuant. Deus ergo solus proprie dicitur essentia vel esse. Unde Hilar. in lib. 7 de Trin. ait: Esse non est accidens Deo, sed subsistens veritas, et manens causa, et naturalis generis proprietas.
 
@@ -391,7 +390,7 @@ Hic de incommutabilitate.
 ### Hic de simplicitate.
 
 
-[0544] {#pl.192.0544}
+[544] {#pl.192.544}
 Hic de simplicitate.
 4. Eademque sola proprie ac vere simplex est, ubi nec partium, nec accidentium, nec quarumlibet formarum ulla est diversitas sive variatio vel multitudo. Ut autem scias quomodo simplex sit illa substantia, te docet Aug. in lib. 6 de Trin., cap. 6: Animadverte primo, quare omnis creatura sit multiplex, et nullo modo vere simplex; et primum de corporali, postea de spirituali creatura. Corporalis utique creatura ex partibus constat, ita ut sit ibi aliqua pars minor, alia major, et majus sit totum quam quaelibet pars; et in unoquoque corpore aliud est magnitudo, aliud color, aliud est figura. Potest enim imminuta magnitudine manere idem color et eadem figura; et colore mutato manere eadem figura et eadem magnitudo, ac per hoc multiplex esse convincitur natura corporis; simplex autem, nullo modo.
 
@@ -403,7 +402,7 @@ Hic de spirituali creatura ostendit quomodo sit multiplex, et non simplex. (Ex e
 Qualiter Deus, cum sit simplex, multiplex tamen dicatur.
 
 
-[0545] {#pl.192.0545}
+[545] {#pl.192.545}
 6. Hic diligenter notandum est, cum dicat Aug., solum Deum vere simplicem esse, cur dicat eumdem multipliciter dici? Sed hoc non propter diversitatem accidentium vel partium dicit, sed propter diversitatem ac multitudinem nominum quae de Deo dicuntur, quae licet multiplicia sint, unum tamen significant, scilicet divinam naturam. Haec enim non ita accipiuntur cum de illa incommutabili aeternaque substantia incomparabiliter simpliciore quam est humanus animus, dicuntur, quemadmodum cum de creaturis dicuntur. Unde Aug. in lib. 6 de Trin., cap. 4: Deo, inquit, est hoc esse, quod est fortem esse, vel sapientem esse, vel justum esse, et si quid de illa simplici multiplicitate, vel multiplici simplicitate dixeris, quo substantia ejus significetur. Humano autem animo non est hoc esse, quod est fortem esse, aut prudentem, aut justum; potest enim esse animus, et nullam istarum habere virtutum.
 
 ### Tanta est Dei simplicitas, quod nulli praedicamentorum subjicitur.
@@ -421,7 +420,7 @@ Quod non est aliquid in Deo quod non sit Deus.
 ### DISTINCTIO IX. DE DISTINCTIONE TRIUM PERSONARUM.
 
 
-[0546] {#pl.192.0546}
+[546] {#pl.192.546}
 DISTINCTIO IX. DE DISTINCTIONE TRIUM PERSONARUM.
 1. Nunc ad distinctionem trium personarum accedamus. Teneamus ergo, ut docet Aug. in lib. de Fide ad Petrum, Patrem et Filium et Spiritum sanctum unum esse Deum naturaliter; nec tamen ipsum Patrem esse qui Filius est, nec Filium esse ipsum qui Pater est, nec Spiritum sanctum esse ipsum qui Pater est aut Filius. Una enim est essentia Patris et Filii et Spiritus sancti; in qua non est aliud Pater, aliud Filius, aliud Spiritus sanctus, quamvis personaliter alius sit Pater, alius Filius, alius Spiritus sanctus.
 
@@ -448,7 +447,7 @@ Responsio Ambrosii ad idem, auctoritate fulta.
 ### Invectio Ambrosii contra haereticum (lib. et cap. cit.).
 
 
-[0547] {#pl.192.0547}
+[547] {#pl.192.547}
 Invectio Ambrosii contra haereticum (lib. et cap. cit.).
 7. Item dic, inquam, mihi, haeretice, fuitne quando omnipotens Deus Pater non erat, et Deus erat? Nam si Pater esse coepit, Deus ergo primo erat, et postea Pater factus est. Quomodo ergo immutabilis Deus est? Si enim ante Deus, postea Pater fuit, utique generationis accessione mutatus est; sed avertat Deus hanc amentiam.
 
@@ -467,7 +466,7 @@ Utrum debeat dici, semper gignitur, vel semper genitus est Filius?
 ### Origenes videtur dicere contrarium; ait enim quod semper generatur Filius a Patre.
 
 
-[0548] {#pl.192.0548}
+[548] {#pl.192.548}
 Origenes videtur dicere contrarium; ait enim quod semper generatur Filius a Patre.
 11. Origenes vero super Jeremiam dicit quod Filius semper generatur a Patre, his verbis: Salvator noster est sapientia Dei; sapientia vero est splendor aeternae lucis; Salvator ergo noster splendor est claritatis. Splendor autem non semel nascitur et desinit, sed quoties ortum fuerit lumen ex quo splendor oritur, toties oritur etiam splendor claritatis; sic ergo Salvator semper nascitur. Unde ait in lib. Sapientiae: Ante omnes colles generat me Dominus; non ut quidam male legunt, generavit. His verbis aperte ostendit Origenes sane dici posse et debere: Filius semper nascitur; quod videtur contrarium illi verbo Gregorii praemisso, scilicet: Non possumus dicere: Semper nascitur.
 
@@ -482,7 +481,7 @@ Quod Filius semper generatur, confirmatur ex dictis Hilarii.
 ### Breviter docet quid de hoc concedendum sit.
 
 
-[0549] {#pl.192.0549}
+[549] {#pl.192.549}
 Breviter docet quid de hoc concedendum sit.
 14 Dicamus ergo Filium natum de Patre ante tempora, et semper nasci de Patre, sed congruentius semper natum, et eumdem fateamur ab aeterno esse et Patri coaeternum, id est, auctori. Pater enim generatione auctor Filii est, ut in sequenti ostendetur. Ut ergo Pater est aeternus, ita et Filius aeternus est; sed Pater sine auctore, Filius vero non, quia Pater innascibilis, Filius natus. Et, ut ait Hilar. in lib. 6 de Trin., aliud est sine auctore semper esse aeternum, aliud Patri, id est, auctori, esse coaeternum. Ubi autem Pater auctor est, ibi et nativitas est, quia sicut nativitas ab auctore est, ita et ab aeterno auctore aeterna est nativitas. Omne autem quod semper est, etiam aeternum est; sed tamen non omne quod aeternum est etiam innatum est; quia quod ab aeterno nascitur, habet aeternum esse quod natum est. Quod autem non natum est, id cum aeternitate non natum est; quod vero ex aeterno natum est, id si non aeternum natum est, jam non erit et Pater auctor aeternus. Si quid ergo ei qui ab aeterno Patre natus est ex aeternitate defuerit, id ipsum non est auctori ambiguum defuisse; quia si gignenti est infinitum gignere, et nascenti etiam infinitum nasci est. Medium enim quid inter nativitatem Dei Filii et generationem Dei Patris, nec sensus admittit; quia et generatione nativitatis est, et in nativitate generatio est; quia sine utroque neutrum est; utrumque ergo sine intervallo sui est.
 
@@ -501,7 +500,7 @@ Quod Spiritus sanctus proprie dilectio dicatur, et tamen Trinitas sit dilectio.
 ### Sicut Verbum Dei proprie dicitur sapientia, et tamen tota Trinitas dicitur sapientia; ita et Spiritus sanctus proprie dicitur charitas, et tamen Pater, et Filius, et Spiritus sanctus dicitur charitas. (Ex eodem lib. et cap., sed paulo inferius.)
 
 
-[0550] {#pl.192.0550}
+[550] {#pl.192.550}
 Sicut Verbum Dei proprie dicitur sapientia, et tamen tota Trinitas dicitur sapientia; ita et Spiritus sanctus proprie dicitur charitas, et tamen Pater, et Filius, et Spiritus sanctus dicitur charitas. (Ex eodem lib. et cap., sed paulo inferius.)
 3. Si ergo proprie aliquis horum trium charitas nuncupari debet, quis aptius quam Spiritus sanctus? ut scilicet in illa summa simplicique natura non sit aliud substantia, et aliud charitas; sed substantia ipsa sit charitas, et charitas ipsa sit substantia, sive in Patre, sive in Filio, sive in Spiritu sancto; et tamen Spiritus sanctus proprie charitas nuncupatur. Ecce his verbis aperte dicit Aug. quod in Trinitate charitas aliquando refertur ad substantiam, quae communis est trium personarum et tota in singulis; aliquando specialiter ad personam Spiritus sancti, sicut sapientia Dei aliquando pro substantia divina, aliquando pro Filio proprie accipiatur, et hoc in multis fieri reperitur.
 
@@ -517,7 +516,7 @@ Auctoritatem ponit, quod Filius proprie dicitur sapientia.
 Redit ostendere quod proposuerat, scilicet quod Spiritus sanctus sit amor, quo Pater a Filio et Filius a Patre diligitur.
 
 
-[0551] {#pl.192.0551}
+[551] {#pl.192.551}
 6. Nunc vero quod incoepimus ostendere, curemus, scilicet Spiritum sanctum dilectionem esse sive amo rem Patris et Filii; quo scilicet Pater diligit Filium, et Filius Patrem. De hoc Hieron. super. psal. 17, ait: Spiritus sanctus nec Pater est nec Filius, sed dilectio quam habet Pater in Filium, et Filius in Patrem. Aug. quoque in lib. 6 de Trin., in fine, c. 4, ait: In omnibus aequalis est Patri Filius, et est unius ejusdemque substantiae. Quapropter etiam Spiritus sanctus in eadem unitate substantiae et aequalitate consistit.
 
 ### Quid sit Spiritus sanctus hic aperitur.
@@ -535,7 +534,7 @@ DISTINCTIO XI. QUOD SPIRITUS SANCTUS PROCEDIT A PATRE ET FILIO.
 ### Quod Graeci non concedunt Spiritum sanctum procedere a Filio.
 
 
-[0552] {#pl.192.0552}
+[552] {#pl.192.552}
 Quod Graeci non concedunt Spiritum sanctum procedere a Filio.
 2. Graeci tamen dicunt Spiritum sanctum procedere tantum a Patre, et non a Filio. Quod ideo dicunt, quia veritas, in Evangelio fidem integram continente, de processione Spiritus loquens solum Patrem commemorat dicens: Spiritus qui a Patre procedit. Et etiam ideo quia in principalibus conciliis, quae apud eos celebrata sunt, ita symbola eorum subjunctis anathematibus sancita sunt, ut nulli de Trinitatis fide aliud docere vel aliter praedicare quam ibi continetur, liceat. In quibus quidem symbolis cum Spiritus sanctus commemoretur procedere a Patre, et non a Filio, quicumque, inquiunt a Filio eum procedere addunt, anathema incurrunt; unde et nos arguunt anathematis reos. Addunt etiam ad assertionem suae opinionis et in testimonium nostrae damnationis, de Symbolo fidei, quod, secundum traditionem praedictorum conciliorum, Leo III Romae transcriptum in tabula argentea post altare beati Pauli posita posteris reliquit pro amore (ut ipse ait) et cautela fidei orthodoxae. In quo quidem symbolo, in processione Spiritus solus commemoratur Pater, his verbis: Et in Spiritus sanctum Dominum, et vivificatorem, ex Patre procedentem, cum Patre et Filio coadorandum et glorificandum, etc. Illud est symbolum quod in missa cantatur, editum in Nicaeno concilio, in fine cujus subjunctum est: Qui aliud docuerit, vel aliter praedicaverit, anathema sit. Ideoque Graeci nos anathematizatos dicunt, quia dicimus Spiritum sanctum a Filio procedere, quod ibi non continetur. Quod enim secundum nos ibi dicitur: Qui a Patre Filioque procedit, alterum a Latinis est additum, scilicet Filioque.
 
@@ -554,7 +553,7 @@ Auctoritatibus Graecorum ostendit Spiritum sanctum procedere etiam a Filio.
 ### DISTINCTIO XII. UTRUM SPIRITUS SANCTUS PRIUS VEL PLENIUS PROCEDAT A PATRE QUAM A FILIO.
 
 
-[0553] {#pl.192.0553}
+[553] {#pl.192.553}
 DISTINCTIO XII. UTRUM SPIRITUS SANCTUS PRIUS VEL PLENIUS PROCEDAT A PATRE QUAM A FILIO.
 1. Item quaeritur cum Spiritus sanctus a Patre procedat et a Filio, utrum prius vel magis processerit a Patre quam a Filio, quod nititur haereticus ostendere, ita dicens: Si processit Spiritus sanctus a Patre, processit utique aut nato jam Filio, aut non nato Filio. Si vero jam nato Filio processit, ante natus est Filius quam processerit Spiritus sanctus; praecessit ergo nativitas Filii processionem Spiritus sancti. Si autem processit a Patre, non genito Filio; ante processit quam Filius genitus fuerit.
 
@@ -569,7 +568,7 @@ Hic agitur de eo quod secundo quaerebatur, scilicet an plenius vel magis process
 ### Ex eodem sensu etiam dicitur Spiritus sanctus proprie procedere a Patre.
 
 
-[0554] {#pl.192.0554}
+[554] {#pl.192.554}
 Ex eodem sensu etiam dicitur Spiritus sanctus proprie procedere a Patre.
 4. Ex eodem sensu etiam dicitur procedere proprie de Patre, unde Hieron., in Expositione catholicae fidei Nicaenique Symboli ait: Credimus in Spiritum sanctum, qui de Patre procedit proprie. Item: Spiritum sanctum verum Deum invenimus in Scriptura, et de Patre esse proprie. Et item: De Patre Filius et Spiritus sanctus proprie et vere de Patre procedit. Ecce aperte dicit Spiritum sanctum proprie esse de Patre, et proprie procedere a Patre. Quod non est ita intelligendum, tanquam prius vel plenius a Patre procedat quam a Filio, sed quia hoc habet Pater a se non ab alio, ut de ipso sit et procedat Spiritus sanctus. Filius autem non a se, sed a Patre hoc habet, ut de ipso sit et procedat Spiritus sanctus.
 
@@ -580,7 +579,7 @@ Ex eodem sensu dicitur Spiritus sanctus esse, et mitti a Patre per Filium.
 ### DISTINCTIO XIII. QUARE SPIRITUS SANCTUS CUM SIT DE SUBSTANTIA PATRIS, NON DICATUR GENITUS VEL FILIUS, SED TANTUM PROCEDENS.
 
 
-[0555] {#pl.192.0555}
+[555] {#pl.192.555}
 DISTINCTIO XIII. QUARE SPIRITUS SANCTUS CUM SIT DE SUBSTANTIA PATRIS, NON DICATUR GENITUS VEL FILIUS, SED TANTUM PROCEDENS.
 1. Post haec considerandum est, quantum a talibus quales nos sumus intelligi potest, cum Spiritus sanctus procedat de Patre, et sit de substantia Patris, cur non dicatur esse natus, sed potius procedere; et cur non dicatur Filius. Quare autem Spiritus sanctus non dicatur vel sit natus, et ideo non sit Filius, Aug. ostendit in lib. 15 de Trin., dicens: Si Spiritus sanctus Filius diceretur, amborum utique Filius diceretur: quod absurdissimum est. Filius quippe nullus est duorum, nisi patris et matris. Absit autem ut inter Deum Patrem et Deum Filium tale aliquid suspicemur. Absurdissime ergo Filius diceretur amborum, id est. Patris et Filii. Amborum enim Filius diceretur, si eum ambo genuissent, quod abhorret omnium sanorum sensus. Non ergo ab utroque est genitus, sed procedit ab utroque amborum Spiritus. His verbis ostenditur cur Spiritus sanctus cum sit de Patre, non tamen dicatur genitus vel filius.
 
@@ -599,7 +598,7 @@ Hic dicit quod non valet inter illa duo distinguere.
 ### An Spiritus sanctus debeat dici ingenitus.
 
 
-[0556] {#pl.192.0556}
+[556] {#pl.192.556}
 An Spiritus sanctus debeat dici ingenitus.
 5. Nunc considerandum est, cum Spiritus sanctus non sit genitus, utrum debeat dici ingenitus. Ad quod dicimus Spiritum sanctum nec genitum, nec ingenitum debere dici. Unde Aug. ad Orosium ait: Spiritum sanctum nec genitum, nec ingenitum fides certa declarat, quia si dixerimus ingenitum, duos patres videbimur affirmare; si autem genitum, duos credere Filios culpamur. Sicut enim solus Filius dicitur genitus, ita et solus Pater dicitur ingenitus, eo quod ab alio non sit; unde Aug., in lib. 15 de Trin., cap. 25: Pater, inquit, solus non est de alio. Ideo solus appellatur ingenitus, non quidem in Scripturis, sed in consuetudine disputantium, et de re tanta sermonem qualem valuerint proferentium. Filius autem de Patre natus est; et Spiritus sanctus de Patre principaliter et communiter de utroque procedit. Ideoque cum Spiritum sanctum genitum non dicamus, dicere tamen ingenitum non audemus, ne in hoc vocabulo vel duos patres in illa Trinitate, vel duos qui non sunt de alio quispiam suspicetur. Ecce his verbis aperte ostendit Spiritum sanctum nec genitum nec ingenitum debere dici.
 
@@ -618,7 +617,7 @@ Ex verbis Hieronymi ostenditur ex quo sensu dixit Spiritum sanctum ingenitum.
 ### DISTINCTIO XIV. QUOD GEMINA EST PROCESSIO SPIRITUS SANCTI.
 
 
-[0557] {#pl.192.0557}
+[557] {#pl.192.557}
 DISTINCTIO XIV. QUOD GEMINA EST PROCESSIO SPIRITUS SANCTI.
 1. Praeterea diligenter adnotandum est quod gemina est processio Spiritus sancti: aeterna videlicet, quae ineffabilis est, qua a Patre et Filio aeternaliter et sine tempore processit; et temporalis, qua a Patre et Filio ad sanctificandam creaturam procedit. Et sicut ab aeterno communiter ac simul procedit a Patre et Filio, ita et in tempore communiter et simul ab utroque procedit ad creaturam, non divisim a Patre in Filium, et a Filio ad creaturam. Unde Aug., in lib. 15 de Trin. ait: Spiritus sanctus non de Patre procedit in Filium, et de Filio procedit ad sanctificandam creaturam; sed simul de utroque procedit, quamvis hoc Filio Pater dederit, ut sicut de se, ita etiam de illo procedat.
 
@@ -633,7 +632,7 @@ Quod aliqui dicunt ipsum Spiritum sanctum non dari, sed dona ejus.
 ### An viri sancti et Ecclesiae praelati dent, vel dare possint Spiritum sanctum. Quod non dant hic ostendit.
 
 
-[0558] {#pl.192.0558}
+[558] {#pl.192.558}
 An viri sancti et Ecclesiae praelati dent, vel dare possint Spiritum sanctum. Quod non dant hic ostendit.
 4. Hic quaeritur utrum et viri sancti dent vel possint dare aliis Spiritum sanctum. Quem si aliis dant, cum ejus donatio supra sit dicta processio, videtur ab eis procedere Spiritus sanctus vel mitti, sed creator a creatura non mittitur vel procedit. Restat ergo ut Spiritum sanctum ipsi non dent nec possint dare. Unde Aug. in lib. 15 de Trin.: Non aliquis discipulorum Christi dedit Spiritum sanctum. Orabant quippe ut veniret in eos quibus manum imponebant, non ipsi eum dabant. Quem morem in suis praepositis etiam nunc servat Ecclesia. Denique et Simon magus, offerens apostolis pecuniam, cap. 26 Actorum, c. 8, non ait: Date mihi et hanc potestatem, ut dem Spiritum sanctum: sed: Cuicumque, inquit, imposuero manus, accipiat Spiritum sanctum; quia nec Scriptura superius dixerat: Videns autem Simon quia apostoli darent Spiritum sanctum; sed dixerat: Videns autem Simon quia per impositionem manuum apostolorum daretur Spiritus sanctus. Ecce his verbis ostendit Aug. nec apostolos, nec alios Ecclesiae praelatos dedisse vel dare Spiritum sanctum.
 
@@ -644,7 +643,7 @@ Quod non possunt dare Spiritum sanctum hic docet.
 ### Quod videtur contrarium.
 
 
-[0559] {#pl.192.0559}
+[559] {#pl.192.559}
 Quod videtur contrarium.
 6. Sed huic videtur contrarium quod Apostolus ad Gal., c. 3, de se loquens ait: Qui tribuit vobis Spiritum, et operatur virtutes in vobis. Ecce evidenter dicit se tribuisse Spiritum. Sed intelligendum est hoc dixisse Apostolum, non quia haberet potestatem et auctoritatem dandi Spiritum sanctum, sed quia ministerium habuerit in quo dabatur a Deo Spiritus sanctus, ut enim ait Aug., super eumdem locum, t. 4, exponens illud Apostoli verbum. Ab Apostolo praedicata est eis fides; in qua praedicatione adventum et praesentiam Spiritus sancti senserant, sicut illo tempore in novitate invitationis ad fidem, etiam sensibilibus miraculis praesentia Spiritus sancti apparebat, ut in Actibus apostolorum legitur. Aperte hic ostendit quomodo illis Spiritum sanctum Apostolus tribuerit; non utique ipsum mittendo in eos, sed praedicando eis fidem Christi; quam illis recipientibus, quod Spiritus sanctus in eis esset, aliquibus signis visibilibus monstrabatur. Non ergo homines, quantumcumque sancti, dare possunt Spiritum sanctum.
 
@@ -659,7 +658,7 @@ Non est mirum si Spiritus sanctus dicatur mitti vel procedere a se, cum etiam Fi
 ### Quomodo intelligenda sit missio utriusque.
 
 
-[0560] {#pl.192.0560}
+[560] {#pl.192.560}
 Quomodo intelligenda sit missio utriusque.
 3. Quocirca quaerendum est quomodo intelligatur missio Filii vel Spiritus sancti. Pater enim solus, inquit Aug., in eodem libro, cap. 5, nusquam legitur missus, sed Filius, et Spiritus sanctus. Et de Filio primo videamus quomodo missum eum Apostolus dicat, Galat. 4: Misit Deus Filium suum, factum ex muliere; ubi satis ostendit eo ipso missum Filium, quo factum ex muliere. Proinde mitti a Patre sine Spiritu sancto non potuit, quia Pater intelligitur misisse eum cum fecit ex femina; quod utique non fecit sine Spiritu sancto. Ecce hic dicit Filium missum a Patre et Spiritu sancto.
 
@@ -678,7 +677,7 @@ Quod Filius sit missus a se.
 ### Summatim colligit quae ex praedictis astruuntur.
 
 
-[0561] {#pl.192.0561}
+[561] {#pl.192.561}
 Summatim colligit quae ex praedictis astruuntur.
 7. Ex praedictis aperte monstratur quod Filius missus est a Patre et Spiritu sancto, et a seipso; et quae sit ipsa missio, scilicet incarnatio, id est quod factus est homo, per quod visibilis apparuit; quod est opus commune Patris, et Filii, et Spiritus sancti
 
@@ -705,7 +704,7 @@ Quod secundum alterum modum dicitur missus in mundum, secundum alterum non.
 ### Cur Pater non dicitur missus, cum ab aliquo cognoscitur, ut Filius?
 
 
-[0562] {#pl.192.0562}
+[562] {#pl.192.562}
 Cur Pater non dicitur missus, cum ab aliquo cognoscitur, ut Filius?
 13. Hic quaeritur cur Pater non dicitur missus, cum ex tempore a quoquam cognoscitur, sicut Filius. Ad quod dicimus quia in eo est principii auctoritas, quae non habet de quo sit, a quo Filius et Spiritus sanctus. Pater enim est, ut ait Aug. in eisdem lib. et cap., principium totius divinitatis, vel, si melius dicitur, deitatis, quia principium est Filii et Spiritus sancti. Nam, ut ait Aug. in eodem, in fine c. 21: Si voluisset etiam Deus Pater, per subjectam creaturam visibiliter appareret; absurdissime tamen aut a Filio quem genuit, aut a Spiritu sancto qui de illo procedit, missus diceretur. Congruenter autem ille missus dicitur, qui in carne apparuit; misisse autem ille, qui in ea non apparuit.
 
@@ -724,7 +723,7 @@ Prius de illo modo missionis qui fit visibiliter, agit.
 ### Cum Filius sit minor Patre secundum formam creatam, in qua apparuit, cur non et Spiritus sanctus similiter?
 
 
-[0563] {#pl.192.0563}
+[563] {#pl.192.563}
 Cum Filius sit minor Patre secundum formam creatam, in qua apparuit, cur non et Spiritus sanctus similiter?
 3. Sed prius quaerendum est, cum Filius dicatur minor Patre secundum missionem qua in forma creata apparuit, cur et Spiritus sanctus non dicatur similiter minor Patre, cum in forma creata apparuit? Nam de Filio quod minor sit Patre, secundum formam qua missus apparuit, aperte ostendit Aug., in lib. 4 de Trin., dicens, cap. 19. Misit Deus Filium suum, factum ex muliere, factum sub lege, Gal. 4; usque adeo parvum, ut factum; eo itaque missum, quo factum. Fateamur ergo factum, minorem; et in tantum minorem, in quantum factum: et in tantum factum, in quantum missum. Ecce habes, quia Filius in quantum est missus, id est, factus, minor est Patre. Cur ergo Spiritus sanctus non dicatur Patre minor, cum et ipse creaturam assumpserit in qua apparuit? quia aliter Spiritus assumpsit creaturam in qua apparuit, aliter Filius. Nam Filius accepit per unionem personae, Spiritus vero non. Filius enim accepit hominem, ita ut fieret homo. Spiritus vero sanctus non ita accepit columbam, ut fieret columba. De hoc Aug., in lib. 2. de Trin., ait, cap. 6: Ideo nusquam scriptum est quod Deus Pater major sit Spiritu sancto, vel Spiritus sanctus minor Patre, quia non sic est assumpta creatura in qua appareret Spiritus sanctus, sicut assumptus est Filius hominis in qua forma ipsius Dei Verbi persona praesentaretur, non ut haberet Verbum Dei sicut alii sancti sapientes, sed quod ipsum Verbum erat. Aliud est enim Verbum in carne, aliud Verbum caro, id est, aliud est Verbum in homine, aliud Verbum est homo. Caro enim pro homine posita est in eo quod ait, Joan. 1: Verbum caro factum est. Non ergo sic assumpta est creatura in qua apparuit Spiritus sanctus, sicut assumpta est caro illa et humana forma ex Virgine Maria. Non enim columbam, vel illum flatum, vel illum ignem beatificavit sibique in unitatem personae conjunxit in aeternum. Ex praedictis aperte ostensum est secundum quid Filius dicatur minor Patre, et quare Filius dicatur minor Patre, et non Spiritus sanctus.
 
@@ -735,7 +734,7 @@ Quod Filius secundum quod homo factus est, non modo Patre, sed Spiritu sancto, e
 ### Hilarius aliter dicit, scilicet quod Pater sit major, nec Filius tamen minor.
 
 
-[0564] {#pl.192.0564}
+[564] {#pl.192.564}
 Hilarius aliter dicit, scilicet quod Pater sit major, nec Filius tamen minor.
 5. Hilarius autem dicere videtur quod Pater major sit Filio, nec tamen Filius minor Patre. Pater enim dicitur major propter auctoritatem, quia in eo est auctoritas generationis; secundum quam dicit, Joan. 14: Pater major me est. Et Apostolus, Philipp. 2: Donavit ei nomen quod est super omne nomen. Cum ergo ait: Pater major me est, hoc est ac si diceret, donavit mihi nomen. Si ergo, inquit Hilarius in. lib. 9 de Trin., donantis auctoritate Pater major est, numquid per doni confessionem Filius minor est? Major itaque donans est, sed minor jam non est cui unum esse donatur, ait enim, Joan. 1: Ego et Pater unum sumus. Si non hoc donatur Jesu ut confitendus sit in gloria Dei Patris, minor Patre est; si autem in ea gloria ei donatur esse qua Pater est, habes et in donantis auctoritate quia major est, et in donati confessione quia unum sunt. Major itaque Pater Filio est, et plane major: cui tantum donat esse, quantus est ipse, cui innascibilitatis esse imaginem sacramento nativitatis impartit, quem ex se in forma sua generat. Audisti, lector, quid super hoc dicat Hilar., cujus verba ubicumque occurrerint diligenter nota, pieque intellige.
 
@@ -754,7 +753,7 @@ Auctoritatibus ita esse confirmat.
 ### Quod fraterna dilectio cum sit Deus, non est Pater, vel Filius, sed tantum Spiritus sanctus.
 
 
-[0565] {#pl.192.0565}
+[565] {#pl.192.565}
 Quod fraterna dilectio cum sit Deus, non est Pater, vel Filius, sed tantum Spiritus sanctus.
 4. Cum autem fraterna dilectio sit Deus, nec Pater est, nec Filius, sed tantum Spiritus sanctus, qui proprie in Trinitate dilectio vel charitas dicitur. Unde Aug., in lib. 15 de Trin., cap. 19: Si in donis Dei nihil est majus charitate, et nullum est majus donum Dei quam Spiritus sanctus, quid consequentius est, quam ut ipse sit charitas, quae dicitur et Deus et ex Deo? Ita enim ait 1 Joan. 4: Dilectio ex Deo est. Et paulo post: Deus dilectio est. Ubi manifestat eam se dilectionem dixisse Deum, quam dixit ex Deo; Deus ergo ex Deo est dilectio. Item in eodem cap., Joannes volens de hac re apertius loqui: In hoc, inquit, cognoscimus, quia in ipso manemus, et ipse in nobis, quia de Spiritu suo dedit nobis. Spiritus itaque sanctus, de quo dedit nobis, facit nos in Deo manere, et ipsum in nobis; hoc autem facit dilectio. Ipse est ergo Deus dilectio. Ipse igitur significatur ubi legitur: Deus dilectio est. Ex his ergo apparet quod Spiritus sanctus charitas est.
 
@@ -765,7 +764,7 @@ Quod non est dictum per causam illud: Deus charitas est; sicut illud: Tu es pati
 ### Quomodo Spiritus sanctus mittatur, vel detur nobis.
 
 
-[0566] {#pl.192.0566}
+[566] {#pl.192.566}
 Quomodo Spiritus sanctus mittatur, vel detur nobis.
 6. Tunc enim mitti vel dari dicitur, cum ita in nobis est, ut faciat nos diligere Deum et proximum, quod manemus in Deo, et Deus in nobis. Unde Aug., hunc missionis modum insinuans, in lib. 15 de Trin., c. 70, ait: Deus Spiritus sanctus, qui procedit ex Deo, cum datus fuerit homini, accendit eum ad diligendum Deum et proximum, et ipse dilectio est. Non enim habet homo unde diligat Deum, nisi ex Deo. Ecce quomodo datur vel mittitur nobis Spiritus sanctus secundum quod dicitur datum, sive donum. Quod donum commendat Aug., explanans apertius quomodo detur, in eodem libro. Dilectio, inquit, Dei diffusa est in cordibus nostris, ut ait Apostolus, Rom. 5, per Spiritum sanctum qui datus est nobis. Nullum est isto dono Dei excellentius. Solum est quod dividit inter filios regni et filios perditionis. Dantur et alia per Spiritum munera, sed sine charitate nihil prosunt. Nisi ergo tantum impartiatur cuiquam Spiritus sanctus, ut eum Dei et proximi faciat amatorem, a sinistra non transfertur ad dexteram. Neque Spiritus sanctus proprie dicitur donum, nisi propter dilectionem; quam qui non habuerit, et si loquatur omnibus linguis, et habuerit prophetiam, et omnem scientiam, et omnem fidem, et distribuerit omnem substantiam suam, et tradiderit corpus suum ita ut ardeat, non ei prodest (3 Cor., 13) . Quantum ergo bonum est sine quo ad aeternam vitam neminem tanta bona perducunt! Ipsa vero dilectio vel charitas (nam unius rei nomen est utrumque) perducit ad regnum. Dilectio ergo, quae Deus est, et proprie ex Deo est, Spiritus sanctus est, per quem diffunditur in cordibus nostris Deus charitas, per quam nos tota inhabitat Trinitas. Quocirca rectissime Spiritus sanctus, cum sit Deus, vocatur etiam donum Dei. Quod donum proprie quid nisi charitas intelligendum est; quae perducit ad Deum, et sine qua quodlibet aliud Dei donum non perducit ad Deum. Ecce hic aperitur quod supra dictum erat, scilicet quod charitas sit Spiritus sanctus, et donum excellentius; et quomodo hoc donum, id est Spiritus sanctus detur nobis, scilicet cum ita impartitur alicui, id est, ita habet esse in aliquo, ut eum faciat Dei et proximi amatorem. Quod cum facit, tunc dari dicitur sive mitti alicui; et tunc ille dicitur proprie habere Spiritum sanctum.
 
@@ -777,7 +776,7 @@ Utrum concedendum sit quod Spiritus sanctus augeatur in homine, vel magis vel mi
 Responsio ad primam quaestionem.
 
 
-[0567] {#pl.192.0567}
+[567] {#pl.192.567}
 8. His itaque respondemus, dicentes quod Spiritus sanctus sive charitas penitus immutabilis est, nec in se augetur vel minuitur, nec in se recipit magis vel minus; sed in homine vel potius homini augetur et minuitur et magis vel minus datur vel habetur, sicut Deus dicitur magnificari et exaltari in nobis, qui tamen in se nec magnificatur nec exaltatur. Unde Propheta psal. 63: Accedat homo ad cor altum, et exaltabitur Deus. Super quem locum ait auctoritas 1 : Deus non in se, sed in corde hominis grandescit. Sic ergo Spiritus sanctus homini datur, et datus amplius datur, id est, augetur, et magis et minus habetur; et tamen immutabilis existit.
 
 ### Responsio ad secundam.
@@ -795,7 +794,7 @@ Quod aliqui dicunt Spiritum sanctum non esse charitatem qua diligimus Deum et pr
 ### Responsio ad praedicta determinans auctoritates.
 
 
-[0568] {#pl.192.0568}
+[568] {#pl.192.568}
 Responsio ad praedicta determinans auctoritates.
 12. His respondemus praedictarum auctoritatum verba determinantes hoc modo: Charitas Dei dicta est diffundi in cordibus nostris, non qua ipse nos diligit; sed qua nos diligere facit, etc. His verbis non dividitur nec diversa ostenditur charitas qua Deus nos diligit, ab ea qua nos diligimus; sed potius cum sit una eadem charitas, et dicatur ipsa Dei charitas, et diversis de causis et rationibus Dei charitas appellari in Scriptura ostenditur. Dicitur enim Dei charitas, vel quia Deus ea diligit nos, vel quia nos ea suos dilectores facit.
 
@@ -822,7 +821,7 @@ Quod charitas est motus vel affectio animi.
 ### Responsio determinans auctoritates.
 
 
-[0569] {#pl.192.0569}
+[569] {#pl.192.569}
 Responsio determinans auctoritates.
 18. Ad quod dicimus hoc ita dictum esse sicut dicitur: Deus est spes nostra et patientia nostra, quia facit nos sperare et pati; ita charitas dicitur esse motus sive affectio animi, quia per eam movetur et afficicitur animus ad diligendum Deum. Non autem mireris si charitas, cum sit Spiritus sanctus, dicatur motus mentis; cum etiam in lib. Sap., c. 8, dicatur de Spiritu sapientiae: Qui attingit a fine usque ad finem, qui est actus mobilis, certus, incoinquinatus. Quod non ideo dicitur, quod sapientia sit mobile aliquid vel actus aliquis, sed quia sui immobilitate omnia attingit, non locali motu, sed ut ubique semper sit, et nusquam inclusa teneatur. Sic ergo charitas dicitur motus animi, non quod ipsa sit motus, vel affectio, vel virtus animi, sed quia per eam, quasi esset virtus, afficitur mens et movetur. Sed si charitas Spiritus sanctus est, qui operatur in singulis prout vult; cum per eum mens hominis afficiatur et moveatur ad credendum vel sperandum et hujusmodi, sicut ad diligendum, quare non sic dicitur charitas motus vel affectio mentis ad credendum vel sperandum, sicut ad diligendum? Ad quod sane dici potest quia alios actus atque motus virtutum operatur charitas, id est, Spiritus sanctus, mediantibus virtutibus quarum actus sunt, utpote actum fidei, id est, credere fide media, ut actum spei, id est, sperare media spe. Per fidem enim et spem praedictos operatur actus. Diligendi vero actum per se tantum, sine alicujus virtutis medio operatur, id est, diligere. Aliter ergo hunc actum operatur quam alios virtutum actus. Ideoque differenter de hoc et de aliis loquitur Scriptura, quae istum specialiter charitati tribuit. Est ergo charitas vere Spiritus sanctus; unde Aug., praemissum verbum Apostoli tractans in eodem lib., charitatem dicit esse bonum, quo nil melius est; et per hoc ipsam esse Deum significat, dicens, tom. 9, tract. 14: Si nulla res ab ejus charitate nos separat, quid esse non solum melius, sed etiam certius hoc bono potest? Ecce dicit quia charitate nihil melius est. Charitas ergo Spiritus sanctus est, qui Deus est, et donum Dei, sive datum; qui dividit singulis fidelibus dona, nec ipse dividitur, sed indivisus singulis datur. Unde Aug., ubi Joannes dicit non ad mensuram Christo dari Spiritum, ait: Caeteris vero dividitur, non quidem ipse Spiritus, sed dona ejus.
 
@@ -838,7 +837,7 @@ DISTINCTIO XVIII. UTRUM EADEM RATIONE SPIRITUS SANCTUS DICATUR DONUM ET DATUM SI
 Quare ita esse videtur.
 
 
-[0570] {#pl.192.0570}
+[570] {#pl.192.570}
 2. Cum enim idem sit Spiritum sanctum dari, Spiritum sanctum donari, ex eadem ratione videtur Spiritus sanctus dici datum et donum. Hoc etiam videtur Aug. significare in lib. 15 de Trin., c. 19, cum ait: Spiritus sanctus in tantum donum Dei est, in quantum datur eis quibus datur; apud se autem Deus est, etsi nemini datur. Ecce aperte dicit Spiritum sanctum donum appellari, quia datur. Si autem ex eo tantum appellatur donum, quia datur, non ab aeterno fuit donum, quia non datur nisi ex tempore.
 
 ### Respondetur quare datum sive donatum dicatur Spiritus sanctus.
@@ -856,7 +855,7 @@ Quaeritur cui donabilis.
 ### Quod sicut Filius nascendo accepit non tantum ut esset Filius, sed etiam essentia; ita et Spiritus sanctus procedendo accepit non tantum ut esset donum, sed etiam ut esset essentia.
 
 
-[0571] {#pl.192.0571}
+[571] {#pl.192.571}
 Quod sicut Filius nascendo accepit non tantum ut esset Filius, sed etiam essentia; ita et Spiritus sanctus procedendo accepit non tantum ut esset donum, sed etiam ut esset essentia.
 6. Et notandum quod sicut Filius nascendo accepit non tantum ut Filius sit, sed omnino ut sit, et ut ipsa substantia sit, ita et Spiritus sanctus a Patre et Filio procedendo, accepit non tantum ut Spiritus sanctus sit vel donum, sed etiam ut omnino sit, et ut substantia sit, quod utique non accepit ex eo quod datur; nam cum non detur nisi ex tempore, si hoc haberet ex eo quod datur, accepisset ergo ex tempore ut esset. Unde Aug. in l. 5 de Trin., c. 15: Filius non hoc tantum habet nascendo, ut sit Filius, sed omnino ut sit. Quaeritur ergo utrum Spiritus sanctus eo quod datur, habeat non tantum ut donum sit, sed omnino ut sit. Quod si non nisi quia datur, id est, si non habet esse nisi eo quod datur, sicut Filius nascendo habet non tantum ut sit Filius, quod relative dicitur, sed omnino ut sit ipsa substantia: quomodo jam Spiritus sanctus erat ipsa substantia, cum non prius daretur quam esset cui daretur? Non ergo eo quod datur, sed procedendo, habet ut sit donum, et ut sit essentia; sicut Filius non eo quod datus est, sed nascendo accepit non tantum ut sit Filius, sed ut essentia. Unde Aug. in lib. 15 de Trin., cap. 26, ait: Sicut Filio praestat essentiam sine initio temporis, sine mutabilitate naturae, de Patre generatio, ita Spiritui sancto praestat essentiam sine ullo initio temporis, sine ulla mutabilitate naturae, de utroque processio.
 
@@ -871,7 +870,7 @@ Exponit verba Hilarii.
 ### Quod Spiritus sanctus dicitur donum et donatum secundum duos praedictos modos processionis.
 
 
-[0572] {#pl.192.0572}
+[572] {#pl.192.572}
 Quod Spiritus sanctus dicitur donum et donatum secundum duos praedictos modos processionis.
 9. Ex praedictis patet quod Spiritus sanctus sempiterne donum est, et temporaliter datum vel donatum. Ex quo apparet illa distinctio geminae processionis, de qua supra egimus. Nam secundum alteram processionem dicitur donatum vel datum, secundum alteram vero dicitur donum.
 
@@ -890,7 +889,7 @@ Utrum Spiritus sanctus ad seipsum referatur.
 ### DISTINCTIO XIX. HIC DE AEQUALITATE TRIUM PERSONARUM.
 
 
-[0573] {#pl.192.0573}
+[573] {#pl.192.573}
 DISTINCTIO XIX. HIC DE AEQUALITATE TRIUM PERSONARUM.
 1. Nunc postquam coaeternitatem trium personarum pro modulo facultatis nostrae insinuavimus, jam de earumdem aequalitate aliquid eloqui superest. Fides enim catholica sicut coaeternas, ita et coaequales tres personas asserit. Aequalis est enim in omnibus Patri Filius, et Patri et Filio Spiritus sanctus. Quia (ut Aug. in lib. de Fide ad Petrum, breviter aperiens quomodo intelligatur aequalitas, docet) nullus horum alium aut praecedit aeternitate, aut excedit magnitudine, aut superat potestate; quia nec Filio, nec Spiritu sancto (quantum ad naturae divinae unitatem pertinet) aut anterior, aut major est Pater, nec Filius Spiritu sancto. Aeternum quippe et sine initio est, quod Spiritus sanctus de natura Patris Filiique procedit. Ob hoc ergo tres unum recte credimus, et dicimus Deum, quia una prorsus aeternitas, una immensitas, una naturaliter est trium personarum divinitas. Ecce breviter assignavit Aug. in quo trium personarum consistat aequalitas, scilicet quia alia aliam non excellit, aut aeternitate, aut magnitudine, aut potestate.
 
@@ -913,7 +912,7 @@ Quomodo dicitur esse Deus Pater in Filio, et Filius in Patre, et Spiritus sanctu
 ### Ad id quod coeperat redit, scilicet ut ostendat quod magnitudine alius alium non superat.
 
 
-[0574] {#pl.192.0574}
+[574] {#pl.192.574}
 Ad id quod coeperat redit, scilicet ut ostendat quod magnitudine alius alium non superat.
 6. Sed jam nunc ad propositum redeamus coeptoquo insistamus, ostendentes quod magnitudine nulla trium personarum aliam superat, quia nulla major aliis, nec majus aliquid sunt duae quam una, nec tres quam duae, nec major Deus quam singuli horum, quia singulus horum perfectus est, nec est quo crescat illa perfectio.
 
@@ -921,7 +920,7 @@ Ad id quod coeperat redit, scilicet ut ostendat quod magnitudine alius alium non
 Quod nulla personarum pars est in Trinitate.
 
 
-[0575] {#pl.192.0575}
+[575] {#pl.192.575}
 7. Nec est aliqua trium personarum pars Dei vel divinae essentiae, quia singula harum verus et plenus Deus est, et tota et plena divina essentia est; et ideo nulla istarum in Trinitate pars est. Unde Aug. in lib. 3 contra Maximinum haereticum sic ait, cap. 10: Putas Deum Patrem cum Filio et Spiritu sancto unum Deum esse non posse, times enim ne Pater sit pars unius Dei, qui constet ex tribus; noli hoc timere, nulla enim fit partium in deitatis unitate divisio; unus est Deus Pater, et Filius, et Spiritus sanctus, id est, ipsa Trinitas unus est Deus. Ergo, inquis, Deus Pater est pars Dei; absit. Tres enim personae sunt Pater, et Filius, et Spiritus sanctus, et hi tres, quia unius substantiae sunt, unum sunt, et summe unum sunt; ubi nulla naturarum, nulla est diversitas voluntatum. Si enim natura unum essent, et consensione unum non essent, non summe unum essent. Si vero natura dispares essent, non summe unum essent. Hi ergo tres, quia unum sunt propter ineffabilem conjunctionem deitatis qua ineffabiliter copulantur, unus Deus est. Pars ergo Trinitatis esse non potest, quicumque unus est in tribus. In Trinitate ergo quae Deus est, et Pater Deus est, et Filius Deus est, et Spiritus sanctus Deus est; simul hi tres, unus Deus. Nec hujus Trinitatis tertia pars est unus, nec majus aliquid duo quam unus est ibi, nec majus aliquid sunt omnes quam singuli, quia spiritalis, non corporalis est magnitudo. Qui potest capere capiat, Matth. 19; qui autem non potest, credat, et oret ut quod credit intelligat. Verum est enim quod per prophetam Isaiam dicitur, c. 7: Nisi credideritis, non intelligetis. His verbis aperte ostendit indifferentem magnitudinem trium personarum. Item in eodem: Tu nempe dixisti unum Deum non ex partibus esse compositum, et hoc de Patre tantum vis intelligi. Ille, inquis, virtus est ingenita, simplex; et tamen in hac simplici virtute multa videris commemorare, cum dicis: Deus Deum genuit, bonus bonum genuit, sapiens sapientem, clemens clementem, potens potentem. Numquid ergo bonitas, et sapientia, et clementia, et potentia tres partes sunt unius virtutis, quam simplicem esse dixisti? Si dixeris, partes sunt, simplex ergo virtus ex partibus constat. Et simplex ista virtus, te definiente, unus est Deus; ergo Deum ex partibus compositum esse dicis. Non dico, inquis, non sunt partes. Si ergo in una persona Patris, et illa invenis quae plura videntur, et partes non inveneris, quia una virtus simplex est, quanto magis Pater, et Filius, et Spiritus sanctus, et propter individuam deitatem unus Deus est, et propter uniuscujusque proprietatem tres personae sunt, et propter singulorum perfectionem partes unius Dei non sunt? Virtus est Pater, virtus est Filius, virtus est Spiritus sanctus. Hoc verum dicis; sed quod virtutem de virtute genitam, et virtutem de virtute procedentem non vis eamdem habere naturam, hoc falsum dicis, hoc contra fidem rectam et catholicam dicis. His verbis aperte docetur quod tres personae illae non sunt partes Dei vel divinae essentiae. Nullaque illarum Trinitatis pars dicenda est, nec una alias ulla major aliis.
 
 ### Cum dicimus tres personas esse unam essentiam, nec ut genus de speciebus, nec ut speciem de individuis praedicamus; quia non est essentia genus, et persona species, vel essentia species, et persona individuum.
@@ -931,7 +930,7 @@ Cum dicimus tres personas esse unam essentiam, nec ut genus de speciebus, nec ut
 ### Hic probat quod non dicitur ut species de individuis.
 
 
-[0576] {#pl.192.0576}
+[576] {#pl.192.576}
 Hic probat quod non dicitur ut species de individuis.
 9. Si vero dicunt nomine personae non speciem significari, sed aliquid singulare atque individuum, et nomine essentiae speciem intelligi, ut persona non dicatur sicut homo, sed quomodo dicitur: Hic homo, vel ut Abraham, Isaac, Jacob, vel quis alius qui etiam digito praesens demonstrari possit; sic quoque illos eadem ratio confutabit. Sicut enim dicuntur Abraham, Isaac, Jacob tria individua, ita tres homines, et tria animalia. Cur ergo Pater et Filius et Spiritus sanctus, si secundum genus et speciem et individuum ista disserimus, non ita dicuntur tres essentiae, ut tres personae?
 
@@ -954,7 +953,7 @@ Quae videntur adversari praedictis.
 ### Quod sane possunt intelligi quae Joannes dicit, et quomodo, ostendit.
 
 
-[0577] {#pl.192.0577}
+[577] {#pl.192.577}
 Quod sane possunt intelligi quae Joannes dicit, et quomodo, ostendit.
 14. Haec autem quae hic dicuntur, licet in sermonis superficie aliquid a fide alienum resonare videantur, sane tamen intelligi queunt, quod substantia Dei sit species vel universale, et personae individua, piumque lectorem atque intellectorem plurimum efflagitant. In quorum explanatione mallem silens alios audire quam loquendo malevolis detrahendi occasionem praestare. Videtur tamen mihi ita posse accipi, cum ait: Substantia est commune, et hypostasis est particulare. Non ita haec accipit cum de Deo dicantur, ut accipiuntur in philosophica disciplina, sed per similitudinem eorum quae a philosophis dicuntur, locutus est; ut sicut ibi commune vel universale dicitur quod praedicatur de pluribus, particulare vero vel individuum quod de uno solo, ita haec essentia divina dicta est universale, quia de omnibus personis simul, et de singulis separatim dicitur. Particulare vero singula quaelibet personarum, quia nec de aliis communiter, nec de aliqua aliarum singulariter praedicatur. Propter similitudinem ergo praedicationis substantiam Dei dixit universale, et personas particularia vel individua, propter hoc idem etiam, eamdem divinam essentiam dixit esse speciem communem, et circumplectivam similium specie personarum; quia sicut haec species homo de suis praedicatur individuis, velut de Petro et Paulo et aliis, nec ista specie differunt, sed conveniunt per omnia; ita Deus de tribus praedicatur personis, quae in divinitate non differunt, sed per omnia conveniunt. Hanc ergo similitudinem inter res sempiternas et res temporales perpendens Joannes, universalitatis et particularitatis nomina, quae rebus temporalibus proprie conveniunt, ad res aeternas transtulit, Aug. vero majorem videns dissimilitudinem quam similitudinem inter res praedictas, ab excellentia Trinitatis praedicta nomina removit.
 
@@ -969,7 +968,7 @@ Quibus modis dicantur differre numero, et secundum quem modum possit convenire p
 ### Quod una persona non est major alia, nec tres simul quam una; et hoc ratione ostendit catholica.
 
 
-[0578] {#pl.192.0578}
+[578] {#pl.192.578}
 Quod una persona non est major alia, nec tres simul quam una; et hoc ratione ostendit catholica.
 17. Sciendum est ergo tantam aequalitatem esse in Trinitate, ut ait Aug., in lib. 8 de Trin., c. 1, ut non solum Pater non sit major quam Filius, sed nec Pater et Filius simul majus aliquid sunt quam Spiritus sanctus, quaelibet persona minus aliquid sit quam ipsa Trinitas. Quod autem ita sit, aliquo modo, si fieri potest, demonstrandum est. Quantum ergo Creator ipse adjuvat, attendamus, inquit Aug., in eodem lib., c. 2, quomodo in hac Trinitate duae vel tres personae non sunt majus aliquid quam una earum.
 
@@ -988,7 +987,7 @@ Quod non est ita in rebus corporeis, ut in Trinitate.
 ### DISTINCTIO XX. OSTENSO QUOD ALIQUA PERSONARUM ALIAM NON SUPERAT MAGNITUDINE, NUNC OSTENDIT QUOD ALIA NON EXCELLIT ALIAM POTENTIA.
 
 
-[0579] {#pl.192.0579}
+[579] {#pl.192.579}
 DISTINCTIO XX. OSTENSO QUOD ALIQUA PERSONARUM ALIAM NON SUPERAT MAGNITUDINE, NUNC OSTENDIT QUOD ALIA NON EXCELLIT ALIAM POTENTIA.
 1. Nunc ostendere restat quomodo aliqua harum personarum aliam non excellat potentia: ut sicut una et indifferens est magnitudo trium, ita una et indifferens monstretur potentia trium. Sciendum est ergo quia non est potentior Pater Filio, nec Filius vel Pater Spiritu sancto, nec majorem potentiam habent duo vel tres simul quam singulus eorum, quia nec plus potest Pater et Filius simul quam solus Spiritus sanctus. Nec hi tres simul plus possunt quam singulus eorum, quia omnipotentiam quam habet Pater, et Filius accepit nascendo, et Spiritus sanctus procedendo, quod Aug. rationibus et auctoritatibus probabiliter astruit in lib. 3 contra Maximinum, qui dicebat Patrem meliorem ac potentiorem Filio.
 
@@ -1015,7 +1014,7 @@ Per simile ostendit quod non minorem Pater Filium genuit.
 ### Opinionem haeretici ponit, ut destruat. (Ex eodem, l. 3, c. 18.)
 
 
-[0580] {#pl.192.0580}
+[580] {#pl.192.580}
 Opinionem haeretici ponit, ut destruat. (Ex eodem, l. 3, c. 18.)
 7. Sed forte dicis: Eo ipso Pater est major Filio, quia de nullo genitus, genuit tamen aequalem. Ad quod cito respondebo: Imo ideo non est Pater major Filio, quia aequalem sibi genuit. Originis enim quaestio ista est, quis de quo sit, aequalitatis autem, qualis aut quantus sit, quod est dicere: Ad originem pertinet quaestio qua quaeritur quis de quo sit; ad aequalitatem vero illa qua quaeritur quis aut quantus quis sit. Nec cum dicitur Filius a Patre genitus, ostenditur inaequalitas substantiae, sed ordo naturae, non quo alter prior esset altero, sed quo alter est ex altero. Non ergo secundum hoc quod Pater genuit, et Filius genitus est, vel Spiritus sanctus ab utroque procedit, aequalitas vel inaequalitas ibi existit, quia non secundum hoc alia persona alii aequalis vel inaequalis dicitur. Ecce aequalitas Trinitatis et una eademque substantia, quantum breviter potuimus, demonstrata est in superioribus; qualiter scilicet aliqua trium personarum quamlibet aliam nec aeternitate, nec magnitudine, nec potentia excellat.
 
@@ -1030,7 +1029,7 @@ Utrum possit dici: Solus Pater est Deus, solus Filius est Deus, vel solus Spirit
 ### Quomodo dicitur Trinitas solus Deus, cum ipsa sit cum spiritibus et animabus sanctis.
 
 
-[0581] {#pl.192.0581}
+[581] {#pl.192.581}
 Quomodo dicitur Trinitas solus Deus, cum ipsa sit cum spiritibus et animabus sanctis.
 3. Sed iterum quaeritur quomodo ipsam Trinitatem dicimus solum Deum, cum sit cum spiritibus et animabus sanctis. Ad quod respondet Aug., in lib. 6 de Trin., dicens, c. 7: Trinitatem dicimus Deum solum, quamvis semper sit cum spiritibus et animabus sanctis; sed solum dicimus, quia non aliud quam ipsa Trinitas Deus est. Non enim illi cum illa Deus sunt, vel aliqua alia; sed ipsa Trinitas tantum, non illi vel alia Deus est.
 
@@ -1045,7 +1044,7 @@ DISTINCTIO XXII. DE NOMINUM DIFFERENTIA QUIBUS UTIMUR LOQUENTES DE DEO.
 ### Praemissis addit, quaedam esse nomina quae temporaliter Deo conveniunt, et relative dicuntur.
 
 
-[0582] {#pl.192.0582}
+[582] {#pl.192.582}
 Praemissis addit, quaedam esse nomina quae temporaliter Deo conveniunt, et relative dicuntur.
 2. His adjiciendum est, quaedam esse nomina, ut Aug. ait in lib. 5 de Trin., quae ex tempore Deo conveniunt, et relative ad creaturam dicuntur; quorum quaedam de omnibus dicuntur personis, ut Dominus, Creator, refugium; quaedam autem non de omnibus, ut donatus, datus, missus.
 
@@ -1068,7 +1067,7 @@ Quod Deus magnus est ea magnitudine qua Deus est; sic de bonitate, et de omnibus
 ### DISTINCTIO XXIII. DE HOC NOMINE QUOD EST PERSONA, QUOD CUM SECUNDUM SUBSTANTIAM DICATUR, TAMEN PLURALITER, NON SINGULARITER, IN SUMMA ACCIPITUR.
 
 
-[0583] {#pl.192.0583}
+[583] {#pl.192.583}
 DISTINCTIO XXIII. DE HOC NOMINE QUOD EST PERSONA, QUOD CUM SECUNDUM SUBSTANTIAM DICATUR, TAMEN PLURALITER, NON SINGULARITER, IN SUMMA ACCIPITUR.
 1. Praedictis adjiciendum est quod cum omnia nomina quae secundum substantiam de Deo dicuntur, singulariter et non pluraliter de omnibus in summa dicantur personis, ut supra ostensum est: est tamen unum nomen, scilicet persona, quod secundum substantiam dicitur de singulis personis, et pluraliter, non singulariter, in summa accipitur. Dicimus enim: Pater est persona, Filius est persona, Spiritus sanctus est persona, et hoc secundum substantiam dicitur. Nec tamen dicitur: Pater, et Filius, et Spiritus sanctus sunt una persona, sed tres personae. Hoc ergo nomen excipitur a praedicta regula nominum, quae secundum substantiam de Deo dicuntur; quia cum hoc ad se dicatur, et secundum substantiam, pluraliter tamen, non singulariter, in summa accipitur.
 
@@ -1083,7 +1082,7 @@ Cur Pater et Filius et Spiritus sanctus non dicantur una persona, ut una substan
 ### Qua necessitate dictum sit tres personae a Latinis, et a Graecis tres hypostases vel substantiae.
 
 
-[0584] {#pl.192.0584}
+[584] {#pl.192.584}
 Qua necessitate dictum sit tres personae a Latinis, et a Graecis tres hypostases vel substantiae.
 4. Qua necessitate non solum Latinus sermo, sed etiam Graecus eadem pene super hac re laborans nominum penuria coarctatur. Unde Aug. quid a Graecis vel Latinis necessitate de ineffabili Trinitate dictum sit aperiens, in lib. 7 de Trin. ait, c. 4: Loquendi causa de ineffabilibus, ut fari aliquo modo possemus, dictum est a Graecis, una essentia, tres substantiae, id est, una usia, tres hypostases. Aliter enim Graeci accipiunt substantiam quam Latini. A Latinis autem dictum est, una essentia vel substantia, tres personae, quia non aliter in sermone nostro, id est, Latino, essentia quam substantia solet intelligi. Et ut intelligatur saltem in aenigmate, placuit ita dici, ut cum quaereretur quid tria sunt, aliquid diceretur; quae tria, tria esse fides vera pronuntiat, cum et Patrem non dicit esse Filium, et Spiritum sanctum, scilicet donum Dei, nec Patrem dicit esse nec Filium. Cum ergo quaeritur quid tria vel quid tres, conferimus nos ad inveniendum aliquod nomen, quo complectamur haec tria. Neque occurrit animo, quia supereminentia divinitatis, usitati eloquii facultatem excedit. Verius enim cogitatur Deus quam dicitur; et verius est quam cogitatur.
 
@@ -1098,7 +1097,7 @@ Quare non dicimus tres Deos esse, Patrem, et Filium, et Spiritum sanctum, ut dic
 ### Alia quaestio, cur non dicimus tres essentias, ut tres personas, cum Scriptura non contradicat.
 
 
-[0585] {#pl.192.0585}
+[585] {#pl.192.585}
 Alia quaestio, cur non dicimus tres essentias, ut tres personas, cum Scriptura non contradicat.
 7. Verum et hic alia emergit quaestio, quam August. consequenter annectit dicens, lib. et cap. eisdem: Cur et tres essentias non licet dicere, quod similiter Scriptura sicut non dicit, ita non contradicit? At si dicis quod propter unitatem Trinitatis non dicuntur tres essentiae, sed una essentia, quaero cur non propter eamdem unitatem Trinitatis dicantur una persona, et non tres personae. Ut enim est illis commune nomen essentiae, ita ut singulus quisque dicatur essentia, sic illis commune est personae vocabulum. Quid igitur restat, nisi ut fateamur loquendi necessitate a Graecis et Latinis parta haec vocabula adversus insidias vel errores haereticorum? Cumque conaretur humana inopia loquendo proferre ad hominum sensus quod in secretario mentis de Deo tenet, sive per piam fidem, sive per qualemcumque intelligentiam, timuit dicere tres essentias, ne intelligeretur in illa summa aequalitate ulla diversitas. Rursum non poterat dicere non esse tria quaedam, quod quia dixit Sabellius, in haeresim lapsus est. Quaesivit ergo quid tria diceret, et dixit tres personas, sive tres substantias secundum Graecos.
 
@@ -1113,7 +1112,7 @@ Quod in Trinitate non est diversitas, nec singularitas, vel solitudo; sed unitas
 ### Quod non debet dici Deus multiplex.
 
 
-[0586] {#pl.192.0586}
+[586] {#pl.192.586}
 Quod non debet dici Deus multiplex.
 10. Et sicut in Trinitate non est diversitas, ita nec multiplicitas: et ideo non est dicendus Deus multiplex, sed Trinus et simplex. Unde Ambros., in lib. 1 de Fide, ait, cap. 2: Est in Patre et Filio non discrepans, sed una divinitas; nec confusum quod unum est, nec multiplex esse potest quod indifferens est. Multiplex itaque Deus non est.
 
@@ -1136,7 +1135,7 @@ Quo sensu dicitur: Unus est Pater, vel unus est Filius.
 ### Quid per ternarium significetur cum dicitur tres personae.
 
 
-[0587] {#pl.192.0587}
+[587] {#pl.192.587}
 Quid per ternarium significetur cum dicitur tres personae.
 5. Ita etiam cum dicimus tres personas, nomine ternarii non quantitatem numeri in Deo ponimus, vel aliquam diversitatem, sed intelligentiam non ad alium nisi ad Patrem et Filium et Spiritum sanctum dirigendam significamus, ut sit hujus dicti intelligentia: Tres personae sunt, vel tres sunt, Pater, et Filius, et Spiritus sanctus; id est, nec tantum Pater, nec tantum Filius; nec tantum Pater et Filius in deitate sunt, sed etiam Spiritus sanctus, et non alius ab his. Similiter, non tantum est ibi haec persona, vel illa, vel haec et illa, sed haec et illa, et illa, et non alia. Et hoc forte ita intelligendum August. satis ostendit, ubi dicit quod illo nomine non diversitatem intelligi voluit, sed singularitatem noluit.
 
@@ -1167,7 +1166,7 @@ DISTINCTIO XXV. QUID SIGNIFICATUR CUM DICITUR PLURALITER, TRES PERSONAE, VEL DUA
 ### Quod videtur secundum essentiam dici: Alia est persona Patris, alia Filii, sive tres personae, ut cum dicitur: Pater est persona, Filius est persona.
 
 
-[0588] {#pl.192.0588}
+[588] {#pl.192.588}
 Quod videtur secundum essentiam dici: Alia est persona Patris, alia Filii, sive tres personae, ut cum dicitur: Pater est persona, Filius est persona.
 2. Persona enim, ut supra ait Aug., ad se dicitur, et idem est Deo esse personam quod esse, sicut idem est ei esse, quod Deum esse. Unde manifeste colligitur quod essentiam divinam praedicamus dicentes: Pater est persona, Filius est persona, Spiritus sanctus est persona, id est, essentia divina: et omnino unum et idem significatur nomine personae, id est, essentia divina, cum dicitur: Pater est persona, et Filius est persona, quod significatur nomine Dei, cum dicitur: Pater est Deus, Filius est Deus. Ita etiam idem significatur cum dicitur: Deus est Deus, et Deus est persona. Utroque enim nomine essentia divina intelligitur, quia utrumque secundum substantiam dicitur. Cum vero dicitur: Pater et Filius et Spiritus sanctus sunt tres personae, quid nomine personae significamus? an essentiam? hoc enim videtur, si supra posita verba Aug. diligenter scrutemur. Supra enim dixit quod ideo tres personas dicimus, quia id quod persona est commune est tribus; et item, quia Pater est persona, et Filius est persona, et Spiritus sanctus est persona, ideo tres personae dicuntur. Videtur ergo eamdem tenere significationem hoc nomen persona, cum dicitur: Tres personae, quam habet cum dicitur: Pater est persona, Filius est persona, Spiritus sanctus est persona, quia, ut ostendit Aug., hoc dicitur, tres personae, propter illud, quia id quod persona est, commune est eis. Id ergo quod commune est eis, id est, Patri, et Filio, et Spiritui sancto, videtur significari nomine personae, cum dicitur, tres personae.
 
@@ -1182,7 +1181,7 @@ Opinio quorumdam qui putant essentiam significari nomine personae, cum dicimus t
 ### Quod hoc nomen persona tripliciter in Trinitate accipitur; et haec est utilis et catholica doctrina de persona et personis.
 
 
-[0589] {#pl.192.0589}
+[589] {#pl.192.589}
 Quod hoc nomen persona tripliciter in Trinitate accipitur; et haec est utilis et catholica doctrina de persona et personis.
 5. Sciendum est igitur quod hoc nomen persona multiplicem intelligentiam facit, non unam tantum. Et ut Hilar. ait, in lib. 4 de Trin., in medio: Intelligentia dictorum ex causis est assumenda dicendi, quia non sermoni res, sed rei sermo subjectus est. Discernentes ergo dicendi causas hujus nominis, scilicet persona, significationem distinguimus, dicentes quod hoc nomen, scilicet persona, proprie secundum substantiam dicitur, et essentiam significat, sicut supra ostendit Aug., cum dicitur in dist. 23: Deus est persona, Pater est persona. Quadam tamen necessitate, ut supra dixit Aug., translatum est hoc nomen, ut pluraliter diceretur tres personae, cum quaereretur, quid tres, vel quid tria; ubi non significat essentiam, id est, naturam divinam quae communis est tribus personis, sed substantias vel hypostases secundum Graecos. Graeci quippe, ut supra dicit Aug. (ibidem, est lib. 7 de Trin. c. 4) , aliter accipiunt substantiam, id est, hypostasim, aliter nos. Nos enim substantiam dicimus essentiam sive naturam. Personas autem dicimus sicut illi dicunt substantias, id est, hypostases. Sic ergo nos ita accipimus personas, ut illi accipiunt substantias, vel hypostases; at illi aliter accipiunt hypostases, quam nos substantiam; aliter ergo nos accipimus personas quam substantiam. Cum ergo dicimus tres personas, non ibi personae nomine essentiam significamus. Quid ergo tres personas dicimus? Dicimus, quia tres personae sunt, id est, tres substantiae, scilicet tres entes; pro quo Graeci dicunt tres hypostases.
 
@@ -1197,7 +1196,7 @@ Objectioni illorum hic respondet, qua nituntur probare personas secundum essenti
 ### Quid tres res, et quid una res hic dicitur.
 
 
-[0590] {#pl.192.0590}
+[590] {#pl.192.590}
 Quid tres res, et quid una res hic dicitur.
 8. Non autem te moveat quod dicimus tres res. Non enim hoc dicentes diversarum rerum numerum ponimus in Trinitate, sed ita tres res dicimus, ut easdem esse unam quamdam summam rem confiteamur. Unde Aug., in lib. 1 de Doctr. Christ., cap. 3, in tom. 3, sic ait: Res quibus fruendum est, nos beatos faciunt, res ergo quibus fruendum est sunt Pater et Filius et Spiritus sanctus. Eademque Trinitas una quaedam summa res est, communisque fruentibus ea, si tamen res et non rerum omnium causa sit. Non enim facile potest inveniri nomen quod tantae excellentiae conveniat: nisi quod melius dicitur Trinitas haec unus Deus. Sicut ergo tres res dicuntur, et hae sunt una res, ita tres subsistentiae dicuntur, et hae sunt una essentia. Ecce ostensum est quae sit intelligentia hujus nominis persona, cum dicimus tres personas.
 
@@ -1220,7 +1219,7 @@ Auctoritatibus sanctorum ostendit quod dixit.
 ### DISTINCTIO XXVI. DE PROPRIETATIBUS PERSONARUM, SED PRIUS DE HOC NOMINE HYPOSTASIS.
 
 
-[0591] {#pl.192.0591}
+[591] {#pl.192.591}
 DISTINCTIO XXVI. DE PROPRIETATIBUS PERSONARUM, SED PRIUS DE HOC NOMINE HYPOSTASIS.
 1. Nunc de proprietatibus personarum, quas frequenter in hoc tractatu commemoravimus, aliquid loqui nos oportet. Sed primum audiamus quid de hoc nomine hypostasis Hieron. dicit: ait enim sub hoc nomine venenum latere; sed hoc dicit secundum quod haeretici eo utebantur ut simplices seducerent, scilicet pro persona et pro essentia, ut sive diceretur una tantum hypostasis, sive tres, minus peritos ad inconveniens deducerent, cum non erat hoc nomen ita apud Catholicos vulgatum, nec ita ejus significatio determinata ut modo. Et ideo Hieron. dicit hoc nomine non utendum fore sine distinctione vel expositione, tunc scilicet quando cum haereticis contendebatur, ita scribens de fide catholica ad Damasum papam: Ab Arianorum praesule, hypostasion novellum nomen a me homine Romano exigitur; interrogamus quid tres hypostases arbitrentur intelligi? tres personas subsistentes aiunt. Respondemus nos ita credere. Non sufficit eis sensus; ipsum nomen efflagitant, quia nescio quid veneni in syllabis latet. Clamamus: Si quis tres hypostases, id est, tres subsistentes personas non confitetur, anathema sit. Si quis autem hypostasim usiam intelligens, non tribus personis unam hypostasim indicit, alienus a Christo est; qui scilicet tres hypostases dicens, sub nomine pietatis tres naturas conatur asserere. Sufficiat nobis dicere unam substantiam et tres personas perfectas aequales; taceamus hypostases, si placet. Nomen hoc non bonae suspicionis est, cum in eodem verbo sensus dissentiunt. Aut si rectum putatis, tres hypostases cum interpretationibus suis debere nos dicere, non negamus. Sed mihi credite, venenum sub melle latet. Transfigurat enim se angelus Satanae in Angelum lucis; 2 ad Corinth. 11. His verbis non negat utendum esse nomine hypostasis, sed haereticos eo prave usos ostendit; contra quos cautela opus erat in distinctione significationis; alioquin sibi contradiceret, qui supra tres hypostases confitetur.
 
@@ -1231,7 +1230,7 @@ De proprietatibus personarum, et de nominibus earum relativis.
 ### Quod non omnia quae de Deo dicuntur, secundum substantiam dicuntur; quaedam enim secundum relationem dicuntur, nihil tamen secundum accidens.
 
 
-[0592] {#pl.192.0592}
+[592] {#pl.192.592}
 Quod non omnia quae de Deo dicuntur, secundum substantiam dicuntur; quaedam enim secundum relationem dicuntur, nihil tamen secundum accidens.
 3. Quocirca sciendum est non omne quod dicitur de Deo, dici secundum substantiam, quia quaedam dicuntur secundum relationem, quae non est accidens, quia non est mutabilis. Unde August., in lib. 5 de Trin., ait, c. 5: Nihil in Deo secundum accidens dicitur, quia nihil ei accidit. Nec tamen omne quod dicitur, secundum substantiam de Deo dicitur. Et lib. eod., cap. 4: In rebus creatis atque mutabilibus quod non secundum substantiam dicitur, restat ut secundum accidens dicatur. In Deo autem nihil quidem secundum accidens dicitur, quia nihil in eo mutabile est aut amissibile, nec tamen omne quod dicitur de Deo, secundum substantiam dicitur; dicitur enim ad aliquid, sicut Pater ad Filium, et Filius ad Patrem, quod non est accidens; quia et ille semper est Pater, et ille semper est Filius, et ita semper, quia semper natus est Filius, nec coepit unquam esse Filius. Quod si aliquando esse coepisset, aut aliquando desineret esse Filius, secundum accidens diceretur. Et quia Pater non dicitur Pater nisi ex eo quod est ei Filius, et Filius non dicitur Filius, nisi ex eo quod habet Patrem, non secundum substantiam haec dicuntur, sed ad invicem ista dicuntur; neque tamen secundum accidens, quia et quod dicitur Pater, et quod dicitur Filius, et aeternum atque incommutabile est eis. Ecce aperte his verbis ostenditur quaedam dici de Deo secundum substantiam, quaedam secundum relationem, nihil tamen secundum accidens. Ostenditur etiam proprietas Patris esse quod habet Filium, et proprietas Filii, quod habet Patrem. Ideoque cum dixerit aeternum et incommutabile esse quod Pater dicitur, et quod Filius dicitur, ita intelligi voluit, id est: proprietas qua Pater est Pater, et proprietas qua Filius est Filius, aeterna est et incommutabilis, quia et Pater semper Pater, et Filius semper Filius. Unde et Hilarius, proprietates personarum assignans, in lib. 12 de Trin., ait in medio libri: Si semper Patri proprium est quod semper est Pater, necesse est semper Filio proprium esse quod semper est Filius. Ubi enim semper Pater est, semper et Filius est; ergo qui non semper Pater est, non semper genuit. Item in eodem, paulo ante medium: Nato Deo manifestum est proprium esse quod Filius est.
 
@@ -1242,7 +1241,7 @@ Quare dicatur esse proprium unigeniti quod Filius est Dei, cum etiam homines sin
 ### Quod homo dicitur filius Trinitatis, et Trinitas potest dici pater hominum.
 
 
-[0593] {#pl.192.0593}
+[593] {#pl.192.593}
 Quod homo dicitur filius Trinitatis, et Trinitas potest dici pater hominum.
 5. Homo vero, qui filius Dei est factura, non tantum Patris, sed Filii, et Spiritus sancti Filius est, id est, totius Trinitatis; et Trinitas ipsa Pater ejus dici potest. Unde Aug., in lib. 5 de Trin., cap. 11, dicit: Non potest dici Trinitas Pater, nisi forte translative ad creaturam, propter adoptionem filiorum. Quod enim scriptum est, Deut. 6: Audi, Israel, Dominus Deus tuus, Deus unus est, non utique excepto Filio aut Spiritu sancto oportet intelligi; quem unum Dominum Deum nostrum recte dicimus, etiam Patrem nostrum, per gratiam suam nos regenerantem. De hoc etiam Hilarius, in lib. 6 de Trin., paulo post medium, ait: Omnibus per fidem Deus Pater est, quibus est Pater per eam fidem qua Jesum Christum Dei Filium confitemur. Ecce ostensum est quare proprium dicatur esse Dei nati, quod Filius est, quia scilicet ipse solus natus proprie dicitur. Unde Hilar., in lib. 3 de Trin., non longe a principio, ait: Dominus dicens, Joan. 17: Clarifica Filium tuum, non solo nomine contestans est se esse Filium, sed et proprietate. Nos filii Dei sumus, sed non talis hic Filius. Hic enim verus et proprius est Filius origine, non adoptione; veritate, non nuncupatione; nativitate, non creatione.
 
@@ -1253,7 +1252,7 @@ Quod Spiritus sanctus dicitur proprie donum Dei, quia proprietate est donum, ut 
 ### An Pater, vel Filius, vel Trinitas ipsa possit dici Spiritus sanctus.
 
 
-[0594] {#pl.192.0594}
+[594] {#pl.192.594}
 An Pater, vel Filius, vel Trinitas ipsa possit dici Spiritus sanctus.
 7. Hic quaeri potest utrum Pater vel Filius etiam ipsa Trinitas possit dici Spiritus sanctus, sicut disjunctim dicitur et spiritus et sanctus. De hoc Aug., lib. 5 de Trin., cap. 11, sic ait: Trinitas nullo modo potest dici Filius; Spiritus vero sanctus potest quidem universaliter dici, secundum id quod scriptum est, Joan. c. 4: Quoniam Deus spiritus est. Itaque Pater et Filius et Spiritus sanctus, quoniam unus Deus est, et utique Deus sanctus est, et Deus spiritus est, potest appellari Trinitas et Spiritus sanctus. Sed tamen tunc Spiritus sanctus relative non dicitur secundum essentiam, quia proprie Spiritus sanctus, qui non est Trinitas, sed in Trinitate, dicitur relative.
 
@@ -1268,7 +1267,7 @@ DISTINCTIO XXVII. AN EASDEM PROPRIETATES ASSIGNENT AUGUSTINUS ET HILARIUS; ET AN
 ### Responsio, ubi ostendit easdem esse proprietates.
 
 
-[0595] {#pl.192.0595}
+[595] {#pl.192.595}
 Responsio, ubi ostendit easdem esse proprietates.
 2. Ad quod sine praejudicio aliorum dicimus quod easdem proprietates notavit uterque, licet diversis verbis. Quod enim Hilar. ait, ita intelligi debet: Proprium Patris est quod semper Pater est, id est, proprietas Patris est, qua semper Pater est; semper vero Pater est, quia semper genuit Filium. Ita et proprium Filii est, quod semper Filius est, id est, proprietas Filii est, qua semper Filius est. Filius vero semper est, quia semper genitus est; ergo proprietas qua Pater est, est quia semper genuit, et haec eadem dicitur paternitas, vel generatio. Et proprietas qua Filius semper est Filius, est quia semper genitus est a Patre; et haec eadem dicitur filiatio, vel genitura, vel nativitas, vel nascibilitas. Sic et proprietas qua Spiritus sanctus est Spiritus sanctus vel donum, quia procedit ab utroque; et haec eadem dicitur processio. In praemissis ergo locutionibus eaedem significatae sunt proprietates.
 
@@ -1283,7 +1282,7 @@ Quod proprietates determinant hypostases, non substantiam, id est, naturam.
 ### Quod sunt alia nomina personarum easdem proprietates notantia, scilicet, genitus, genitor, verbum, imago.
 
 
-[0596] {#pl.192.0596}
+[596] {#pl.192.596}
 Quod sunt alia nomina personarum easdem proprietates notantia, scilicet, genitus, genitor, verbum, imago.
 5. Hic non est praetermittendum quod sicut Pater et Filius et Spiritus sanctus nomina personarum sunt, et proprietates personales designant, ita etiam sunt et alia nomina personarum, id est, quae ipsas personas significant, et earum proprietates denotant, et easdem quas et nomina praedicta: unde et relative dicuntur, scilicet, genitor, genitus, verbum, imago. Unde Aug., in lib. 5, de Trin., cap. 6, ait: Videndum est hoc significari cum dicitur genitus, quod significatur cum dicitur Filius. Ideo enim Filius, quia genitus; et quia Filius, utique genitus. Sicut autem Filius ad Patrem, sic genitus ad genitorem refertur; et sicut Pater ad Filium, ita genitor ad genitum. Idem, in lib. 6 de Trin., cap. 2: Verbum quidem solus Filius accipitur, non simul Pater et Filius, tanquam ambo sint unum Verbum. Sic enim Verbum dicitur, quomodo imago, non autem Pater et Filius simul ambo imago, sed Filius solus est imago Patris, quemadmodum et Filius. Idem, in lib. 7 de Trin., c. 2: Verbum, secundum quod sapientia est et essentia, hoc est quod Pater; secundum quod Verbum, non hoc est Pater, quia Verbum non est Pater, et Verbum relative dicitur, sicut Filius. Item, in eodem: Sicut Filius ad Patrem refertur, ita et Verbum ad eum cujus est Verbum refertur, cum dicitur Verbum. Et propterea non eo Verbum quo Sapientia dicitur, quia Verbum non ad se dicitur, sed tantum relative dicitur ad eum cujus est Verbum, sicut Filius ad Patrem. Eo quippe est Filius quo Verbum; et eo est Verbum quo Filius; Sapientia vero quo essentia et una sapientia. Item, in eodem: Non est Pater ipse Verbum, sicut nec Filius, nec imago. Quid autem absurdius quam imaginem ad se dici? Idem, in lib. 5, cap. 1: Dicitur relative Filius, relative dicitur Verbum, et imago; et in omnibus his vocabulis ad Patrem refertur, nihil autem horum Pater dicitur.
 
@@ -1302,7 +1301,7 @@ An secundum substantiam dicatur Deus et de Deo, et hujusmodi.
 ### Quod tantum secundum nomen substantiae dicitur illud de illo, non secundum nomina personarum.
 
 
-[0597] {#pl.192.0597}
+[597] {#pl.192.597}
 Quod tantum secundum nomen substantiae dicitur illud de illo, non secundum nomina personarum.
 9. Et est sciendum quod secundum nomina substantiae tantum dicitur illud de illo, licet ibi illa nomina substantiam non significent. Secundum vero eadem nomina personarum, nunquam dicitur illud de illo, sicut Verbum de Verbo, vel Filius de Filio, quia hujusmodi nomina diversis personis convenire non possent. Quod Aug., licet obscure, in eodem lib. ita dicit: Hoc solum de eis dici non potest illud de illo, quod simul ambo non sunt, id est, illo solo nomine non possumus uti ad ostendendum unum de uno, quod simul ambobus non convenit; sicut Verbum de Verbo dici non potest, quia non simul ambo Verbum; nec imago de imagine, nec Filius de Filio, quia non simul ambo Filius vel imago. Et sicut nomina substantiae aliquando intelligentiam personarum distincte faciunt, ita etiam interdum totius Trinitatis simul. Unde Aug., in eodem libro, ait: In Patris nomine, ipse Pater per se pronuntiatur; in Dei vero nomine, et ipse Pater, et Filius, et Spiritus sanctus; ut cum dicitur: nemo bonus nisi solus Deus, quia Trinitas est unus solus Deus.
 
@@ -1313,7 +1312,7 @@ DISTINCTIO XXVIII. QUOD NON TANTUM TRES PRAEDICTAE PROPRIETATES SUNT IN PERSONIS
 ### An sicut solus Pater dicitur ingenitus, dici debeat non genitus vel non filius.
 
 
-[0598] {#pl.192.0598}
+[598] {#pl.192.598}
 An sicut solus Pater dicitur ingenitus, dici debeat non genitus vel non filius.
 2. Ideo solet quaeri utrum sicut solus Pater dicitur ingenitus, ita ipse solus debeat dici non genitus, vel non Filius; ut nec etiam Spiritus sanctus possit dici non Filius, vel non genitus. Quibusdam videtur quod Pater solus debeat dici non genitus vel non Filius; Spiritus vero sanctus sicut non dicitur ingenitus, ita, inquiunt, non est dicendus non genitus vel non Filius. Debet quidem dici et credi Spiritus sanctus non esse genitus vel non esse Filius, sed non debet dici non genitus vel non Filius. Aliis autem videtur, quod cum Spiritus sanctus non possit dici ingenitus, potest tamen dici non genitus vel non Filius. Quod autem Aug. supra ait, tantum valere cum dicitur ingenitus, quantum cum dicitur non genitus vel non Filius, etymologiam nominis ostendendo eum hoc dixisse dicunt, non ratione praedicationis.
 
@@ -1328,7 +1327,7 @@ Ariani nitebantur probare alterius substantiae Patrem, alterius Filium, quia ill
 ### An diversum sit esse Patrem et esse Filium.
 
 
-[0599] {#pl.192.0599}
+[599] {#pl.192.599}
 An diversum sit esse Patrem et esse Filium.
 5. Praeterea quaeri solet, cum supra dictum sit quia aliud est dicere ingenitum, aliud Patrem, et quod diversum sit genitus et ingenitus, utrum similiter diversum sit esse Patrem et esse Filium, an idem. Ad quod dicimus quia ex eodem sensu quo dicitur diversum genitus et ingenitus, et quo dicitur non esse idem dicere genitum et ingenitum, potest dici non esse idem, sed diversum, esse Patrem et esse Filium, vel esse Spiritum sanctum; quia non ea notione Pater est Pater, qua Filius est Filius, vel qua Spiritus sanctus est Spiritus sanctus. Ideo ex hoc sensu concedimus quod aliud est esse Patrem, et aliud est esse Filium; quia alia notio est, qua Pater est Pater, alia qua Filius est Filius. Sed si transponas, ut dicas: Aliud est Patrem esse, aliud Filium esse, variatur intelligentia; et ideo non conceditur. Est enim sensus talis ac si dicatur: Aliud est quo Pater est, non quidem Pater, sed est; aliud quo Filius est, non quidem Filius, sed est; quod penitus falsum est. Eo enim Pater est, quo Pater Deus est, id est, per essentiam vel naturam; at Filius eo Deus est, quo Pater Deus est. Eo ergo Filius est quo Pater est, et ita idem est Patrem esse quod Filium esse; sed non est idem esse Patrem, et esse Filium. Unde Aug., in lib. 5 de Trin., ait: Quamvis diversum sit esse Patrem et esse Filium, non est tamen diversa substantia, quia non hoc secundum substantiam dicitur, sed secundum relativum; quod tamen relativum non est accidens, quia non est mutabile. Ecce diversum esse dicit esse Patrem et esse Filium, quod juxta rationem praedictam accipi oportet, quia scilicet alia notio est qua est Pater, alia qua est Filius. Non enim secundum essentiam Pater dicitur Pater, vel Filius, sed secundum relationem.
 
@@ -1339,7 +1338,7 @@ Quomodo dicatur Sapientia genita vel nata; an secundum relationem, vel substanti
 ### Quod imago aliquando dicitur secundum essentiam.
 
 
-[0600] {#pl.192.0600}
+[600] {#pl.192.600}
 Quod imago aliquando dicitur secundum essentiam.
 7. Illud etiam sciri oportet, quia cum supra dictum sit imaginem relative dici de Filio, sicut Verbum vel Filius, interdum tamen reperitur secundum substantiam dici, unde Aug., in lib de Fide ad Petrum, c. 1, dicit quod una est sanctae Trinitatis essentialiter divinitas et imago, ad quam factus est homo. Hilar. etiam, in lib. 5 de Trin., non longe a principio, ait: Homo fit ad communem imaginem; nomen non discrepat, natura non differt. Una est enim ad quam homo creatus est species. Ex his verbis ostenditur quod imago aliquando essentiae intelligentiam facit; et tunc ad se dicitur, et non relative.
 
@@ -1354,14 +1353,14 @@ Quod ab aeterno Pater est principium, et Filius, sed Spiritus sanctus non; imo c
 ### Hic ostendit quomodo Pater sit principium Filii, et ipse et Filius principium Spiritus sancti.
 
 
-[0601] {#pl.192.0601}
+[601] {#pl.192.601}
 Hic ostendit quomodo Pater sit principium Filii, et ipse et Filius principium Spiritus sancti.
 3. Deinde in eodem libro continue ostendit quomodo Pater dicatur principium ad Filium, et ad Spiritum sanctum ipse et Filius, dicens, ideo esse Patrem principium Filii, quia genuit eum; et Patrem et Filium esse principium Spiritus sancti, quia Spiritus sanctus procedit vel datur ab utroque; ait enim ita: Si gignens ad id quod gignitur principium est, Pater ad Filium principium est, quia genuit eum. Utrum autem et ad Spiritum sanctum principium sit Pater, quia dictum est: De Patre procedit, non parva quaestio est. Quod si ita est, non ejus tantum erit rei quam gignit vel facit, sed et ejus quam dat, et procedit ab ipso. Si ergo quod datur vel quod procedit, principium habet a quo datur vel procedit, fatendum est Patrem vel Filium principium esse Spiritus sancti, non duo principia; sed sicut Pater et Filius ad creaturam relative unus Creator et unus Dominus dicitur, sic relative ad Spiritum sanctum unum principium. Ad creaturam vero Pater et Filius et Spiritus sanctus unum principium sunt, sicut unus Creator et unus Dominus. Ecce habes quod Pater principium Filii dicitur, quia genuit eum; qua ergo notione est Pater, ea principium Filii dicitur, id est, generatione secundum quam etiam dicitur auctor Filii. Unde Hilarius in lib. 4 de Trin. ita ait: Ipso quo Pater dicitur, ejus quem genuit auctor ostenditur; id nomen habens, quod neque ex alio profectum intelligatur, et ex quo is qui genitus est substitisse doceatur. Novit Ecclesia unum innascibilem Deum; novit unigenitum Dei Filium. Confitetur Patrem ab origine liberum; confitetur et Filii originem ab initio, sed ab initiabili: non per seipsum, sed ab eo qui a nemine est, natum ab aeterno, nativitatem scilicet ex paterna aeternitate sumentem. Edita est hic fidei professio, sed professionis ratio nondum exposita est; et ideo quaerenda, scilicet quomodo intelligendum sit quod ait, Filii originem esse ab initio, et non ipsum esse ab initio, sed ab initiabili. Hoc utique subdens determinavit quomodo acceperit initium, inquiens originem Filii esse ab initio, ac si diceret: Non ita intelligas originem Filii esse ab initio, quasi ipse Filius habeat initium; sed quia ipse est ab initiabili, id est, a Patre a quo sunt omnia. Nam licet Filius sit principium de principio, non est tamen concedendum quod Filius habeat principium. Cumque Filius sit principium de principio, et Pater principium non de principio, non est principium de principio principium sine principio; sicut Filius non est Pater, neque tamen duo principia, sed unum; sicut Pater et Filius non duo creatores, sed unus Creator.
 
 ### Cum Pater et Filius sint unum principium Spiritus sancti, quaeritur an eadem notione.
 
 
-[0602] {#pl.192.0602}
+[602] {#pl.192.602}
 Cum Pater et Filius sint unum principium Spiritus sancti, quaeritur an eadem notione.
 4. Unum autem principium sunt Pater et Filius, non tantum creaturarum, ut dictum est supra, sed etiam Spiritus sancti; ideo quaeri solet utrum eadem notione Pater sit principium Spiritus sancti, et Filius, an sit alia notio qua Pater dicatur principium Spiritus sancti, et alia qua Filius. Ad quod dicimus, cum Pater dicatur principium Spiritus sancti, et Filius, quia Spiritus sanctus procedit vel datur ab utroque, nec aliter procedit vel datur a Patre quam a Filio, sane intelligi potest Patrem et Filium eadem relatione vel notione principium dici Spiritus sancti. Si vero quaeritur quae sit illa notio quam ibi notat principium, nomen ejus non habemus; sed non est ipsa paternitas vel filiatio: imo notio quaedam quae Patris est et Filii, juxta quam ab aeterno Pater et Filius unum principium est Spiritus sancti. Donator autem (ut praedictum est) dicitur Pater vel Filius ex tempore, sicut Spiritus sanctus datum vel donatum.
 
@@ -1376,7 +1375,7 @@ Oppositio; quod non ex tempore sit Dominus temporis, quod non est ex tempore.
 ### Hic solvitur quaestio qua quaerebatur utrum Spiritus sanctus dicatur datum relatione ad se, cum ipse det se.
 
 
-[0603] {#pl.192.0603}
+[603] {#pl.192.603}
 Hic solvitur quaestio qua quaerebatur utrum Spiritus sanctus dicatur datum relatione ad se, cum ipse det se.
 3. Hic potest solvi quaestio superius proposita, ubi quaerebatur, cum Spiritus sanctus datum dicatur vel donatum (quod autem datur refertur et ad eum qui dat, et ad illum cui datur), et cum Spiritus sanctus det seipsum, utrum ad seipsum relative dicatur, cum dicitur dari vel donari. Cui quaestioni respondentes, dicimus Spiritum sanctum dici datum vel donatum relative, et ad dantem, et ad illum cui datur. Dans autem sive donator, est Pater cum Filio et Spiritu sancto. Nec tamen dicimus Spiritum sanctum referri ad se, sed appellatio dati vel donati refertur et ad dantem et ad recipientem, quia non potest aliquid dici datum, nisi ab aliquo et alicui detur. Cum autem Spiritus sanctus dari a se vel datus a se dicitur, relative quidem dicitur ad illum cui datur, et est appellatio relativa; et in illo cui datur mutatio fit, non in dante.
 
@@ -1387,7 +1386,7 @@ DISTINCTIO XXXI. QUOMODO DICATUR FILIUS AEQUALIS PATRI: AN SECUNDUM SUBSTANTIAM,
 ### Hic quaeritur quomodo dicatur similis, et quid sit similitudo.
 
 
-[0604] {#pl.192.0604}
+[604] {#pl.192.604}
 Hic quaeritur quomodo dicatur similis, et quid sit similitudo.
 2. Hoc idem etiam dicimus de simili et similitudine. Cum enim dicitur Filius similis Patri, relative quidem dicitur; sed similis est Patri propter unitatem essentiae. Est ergo appellatio tantum relativa, similitudo vero indifferens essentia. Unde quibusdam non indocte videtur nomine aequalitatis vel similitudinis non aliquid poni, sed removeri ut ea ratione dicatur Filius aequalis Patri, quia nec major est eo, nec minor, et hoc propter unitatem essentiae. Ita et similis dicitur, quia nec diversus, nec alienus, nec in aliquo dissimilis, et hoc propter essentiae simplicitatem. Non ergo secundum quod Filius est genitus a Patre, aequalis vel inaequalis est Patri, nec similis vel dissimilis; sed aequalis et similis secundum substantiam.
 
@@ -1402,7 +1401,7 @@ Hic de Spiritu sancto quare usus dicatur. (Aug., lib. de Trin. 6, cap. 10.)
 ### Quod secundum hanc expositionem non distinguuntur ibi proprietates personarum tres. (Aug., ibid.)
 
 
-[0605] {#pl.192.0605}
+[605] {#pl.192.605}
 Quod secundum hanc expositionem non distinguuntur ibi proprietates personarum tres. (Aug., ibid.)
 5. Non enim secundum praemissam expositionem distinguuntur hic tres illae proprietates superius assignatae, sed ipsae hypostases distinctae ab invicem monstrantur; aeternitatis tamen nomine eadem videtur designata proprietas, quam notat hoc nomen ingenitus. Sed videamus quid sit quod ait. Imago si perfecte implet, cujus imago est, ipsa coaequatur ei, non illud suae imagini. Videtur enim dicere quod Filius qui est imago Patris, Patri coaequatur, non Pater Filio, cum et Filius dicatur aequalis Patri in Scriptura, et Pater Filio, sed Filius hoc habet a Patre ut sit ei aequalis, Pater autem non habet a Filio; et tamen Filius plene ac perfecte aequalis est Patri, id est, imago ei cujus est imago.
 
@@ -1421,7 +1420,7 @@ Quare Patri attribuatur unitas, et Filio aequalitas.
 ### Quare Pater et Filius dicantur esse unum vel unus Deus, sed non unus: quia res ejusdem naturae recte possunt dici unum simpliciter esse, et cum adjectione; res vero diversae naturae non possunt dici unum, nisi dicatur quid unum.
 
 
-[0606] {#pl.192.0606}
+[606] {#pl.192.606}
 Quare Pater et Filius dicantur esse unum vel unus Deus, sed non unus: quia res ejusdem naturae recte possunt dici unum simpliciter esse, et cum adjectione; res vero diversae naturae non possunt dici unum, nisi dicatur quid unum.
 9. Hic dici oportet quod Pater et Filius et Spiritus sanctus recte dicuntur esse unum et unus Deus, sed non unus. Res enim duae vel plures recte possunt dici unum esse, si sint unius essentiae, et earum una sit natura. Unus autem vel una non potest dici de diversis rebus, nisi addatur quid unus vel una, quo addito, recte potest dici de rebus et unius et diversae substantiae. Unde Aug., in lib. 6, de Trin., c. 3, sic ait: Nescio utrum inveniatur in Scripturis dictum: Unum sunt, quorum est diversa natura. Si autem et aliqua plura sunt ejusdem naturae et diversa sentiunt, non sunt unum in quantum diversa sentiunt. Cum ergo sic dicitur unum, ut non addatur quid unum, et plura unum dicuntur, eadem natura atque essentia, non dissidens neque dissentiens significatur. Unde Paulus et Apollo, 1 Cor. 3, qui et ambo homines erant et idem sentiebant, unum esse dicuntur cum dicitur: Et qui plantat et qui rigat unum sunt. Cum vero additur quid unum, potest significari aliquid ex pluribus unum factum, quamvis diversa natura; sicut anima et corpus non possunt utique dici unum (quid enim tam diversum?) nisi addatur vel sub intelligatur quid unum, scilicet unus homo. Unde Apostolus: Qui adhaeret, inquit, 1 Cor. 6, Domino, spiritus unus est, non dixit: Unus est vel unum sunt, sed addit Spiritus. Diversi sunt enim natura spiritus hominis et Spiritus Dei; sed inhaerendo fit spiritus hominis unus spiritus cum Deo, quia particeps fit veritatis et beatitudinis illius. Si ergo de his quae diversae substantiae sunt, recte dicitur quod sint unus spiritus, quanto magis qui unius substantiae sunt, recte dicuntur unus Deus esse? Pater ergo et Filius unum sunt utique secundum unitatem essentiae, et unus Deus, in quo et Ariana haeresis damnatur, quae Patrem, et Filium, et Spiritum sanctum, ut ait Aug. in lib. de Haeresibus, non vult esse unius ejusdemque substantiae atque naturae, vel, ut expressius dicatur, essentiae, quae Graece dicitur usia; sed Filium esse creaturam; necnon et Sabelliana, quae, ut ait Aug. in eodem libro, dicebat Christum eumdem ipsum et Patrem et Spiritum sanctum esse; ut esset Trinitas nominum sine substantia personarum. Utramque pestem, ut ait Aug. super Joannem, elidit Veritas dicens: Ego et Pater unum sumus. Utrumque audi et adverte, et unum, et sumus: et a Charybdi et a Scylla liberaberis. Quod enim dixit unum, liberat te ab Ario; quod dixit sumus, liberat a Sabellio. Si unum, ergo non diversum; si sumus, ergo Pater et Filius. Sumus enim non diceret de uno, nec unum de diverso. Erubescant ergo Sabelliani, qui dicunt ipsum esse Patrem qui est Filius, confundentes personas; qui et dicti sunt Patripassiani, quia dicunt Patrem sui se passum. Ariani vero dicunt aliud Patrem esse, aliud Filium; non unam substantiam, sed duas: Patrem majorem, Filium minorem. Noli hoc dicere tu, catholice. In medio ergo naviga, utrumque periculosum latus devita: et dic: Pater Pater est, Filius Filius est; alius Pater, alius Filius, sed non aliud, imo hoc ipsum, quia unus Deus. Ecce ostensum est quare unitas in Patre esse dicatur, cum tres illi unum sint.
 
@@ -1429,7 +1428,7 @@ Quare Pater et Filius dicantur esse unum vel unus Deus, sed non unus: quia res e
 Quare dicatur esse aequalitas in Filio, cum sit una aequalitas trium.
 
 
-[0607] {#pl.192.0607}
+[607] {#pl.192.607}
 10. Nunc videamus quare aequalitas dicatur esse in Filio, cum una et summa aequalitas sit trium. Hoc ideo forte dictum est, quia Filius genitus est a Patre aequalis gignenti, et dono quod ab utroque procedit; et ideo illa tria dicuntur esse aequalia propter Filium. Filius enim habet a Patre ut sit ei aequalis et Spiritui sancto; et Spiritus sanctus ab utroque habet ut sit aequalis utrique. Hoc autem sine assertionis supercilio et majoris intelligentiae praejudicio dicimus, malentes in apertione tam clausorum sermonum peritiores audire, quam aliquid aliis influere.
 
 ### Quare in Spiritu sancto dicatur esse utriusque concordia vel connexio.
@@ -1451,7 +1450,7 @@ Utrum Pater sit sapiens Sapientia quam genuit, sicut diligit amore qui ab ipso p
 ### Utrum Filius sit sapiens Sapientia genita vel ingenita.
 
 
-[0608] {#pl.192.0608}
+[608] {#pl.192.608}
 Utrum Filius sit sapiens Sapientia genita vel ingenita.
 4. Post haec quaeri solet a quibusdam, utrum Filius sit sapiens Sapientia genita, vel ingenita. Si enim non est sapiens Sapientia genita, nec seipso sapiens est; si vero Sapientia genita sapiens est, non videtur sapiens esse Sapientia ingenita, et ita non videtur esse sapiens a Patre, cum a Patre habeat omnia. Ad quod dicimus quod una est Sapientia Patris et Filii et Spiritus sancti, sicut una essentia, quia Sapientia in illius naturae simplicitate est essentia; et tamen Filius tantum est Sapientia genita, et Pater tantum est Sapientia ingenita; et Sapientia genita est de Sapientia ingenita, vel a Sapientia ingenita. Et cum idem sit ibi esse quod sapientem esse, relinquitur ut Sapientia genita sit sapiens de Sapientia ingenita. Non ergo Filius dicitur Sapientia Dei, tanquam ipse solus intelligens sit vel sapiens sibi et Patri et Spiritui sancto; quia, ut ait Aug., in lib. 15 de Trin., c. 7: Si solus ibi Filius intelligit et sibi et Patri et Spiritui sancto, ad illam reditur absurditatem, ut Pater non sit sapiens de seipso, sed de Filio: nec Sapientia Sapientiam genuerit, sed ea Sapientia Pater dicatur sapiens esse quam genuit. Ubi enim non est intelligentia, nec Sapientia potest esse. Ideoque si Pater non intelligit ipse sibi, sed Filius intelligit Patri, profecto Filius Patrem sapientem facit. Et si hoc est Deo esse quod sapere, et ea illi est essentia quae Sapientia, non Filius a Patre, quod verum est, sed a Filio potius Pater habet essentiam, quod absurdissimum atque falsissimum est. Est ergo Deus Pater sapiens ea, quae ipse est, sua Sapientia; et Filius, Sapientia Patris, est sapiens de Sapientia quae est Pater, de quo est genitus Filius. Ita et Pater est intelligens ea, quae ipse est, sua Intelligentia. Non enim esset sapiens, qui non esset intelligens. Filius autem, Intelligentia Patris, de Intelligentia genitus est, quae est Pater; de qua et intelligens est. Proinde Pater est Sapientia, et Filius Sapientia, et uterque una est Sapientia; et tamen solus Pater est ingenita Sapientia, et Filius solus genita Sapientia; nec tamen alia Sapientia Pater, alia Sapientia Filius, sed una eademque est; sicut Pater est Deus ingenitus, et Filius est Deus genitus; neque Deus genitus est Deus ingenitus; non ideo tamen alius Deus est Pater, alius Deus Filius, sed unus Deus uterque, non autem unus. Alius est enim genitus, alius ingenitus, sed non alius Deus; imo uterque unum, sive unus Deus. Ita non est Sapientia genita Sapientia ingenita, sed alia est Sapientia genita, alia ingenita; non tamen est alia Sapientia, sed una eademque.
 
@@ -1462,7 +1461,7 @@ An Filius sit sapiens seipso vel per seipsum.
 ### An una tantum sit Sapientia Patris.
 
 
-[0609] {#pl.192.0609}
+[609] {#pl.192.609}
 An una tantum sit Sapientia Patris.
 6. Post haec a quibusdam solet quaeri utrum una tantum sit Sapientia Patris. Quod non esse nituntur probare hoc modo: Filius, inquiunt, est Sapientia Patris genita, qua Pater sapiens non est. Est igitur aliqua Sapientia Patris, qua sapiens non est. Est autem et Sapientia Patris ingenita, et ea Pater sapiens est. Est ergo quaedam Sapientia Patris, qua sapiens est; et ipsa non est illa Sapientia Patris qua Pater sapiens non est, non est ergo una tantum Sapientia Patris. Item Sapientia ingenita est Sapientia Patris, et Sapientia genita est Sapientia Patris; non est autem Sapientia ingenita Sapientia genita; non est igitur una tantum Patris Sapientia. Haec et his similia, tanquam sophistica et a veritate longinqua, cunctisque in theologia peritis patentia abjicimus, responso indigna advertentes; id tamen adjicientes, quia una tantum Sapientia Patris, sed non uno modo dicitur. Nam Sapientia Patris dicitur illa quam genuit, et Sapientia Patris dicitur ea qua sapiens est. Diversa est ergo ratio dicti. Illa enim dicitur Patris, qui eam genuit; et ea dicitur Sapientia Patris, quia ea sapit. Una est tamen Sapientia Patris, quia Sapientia genita est eadem Sapientia, et ea qua sapiens est; sive ea qua sapiens est intelligatur persona Patris, sive essentia Patris, quia persona Patris quae intelligitur cum dicitur Sapientia ingenita, et persona Filii quae significatur cum dicitur Sapientia genita, una eademque Sapientia est; quae essentia divina intelligitur communis tribus personis.
 
@@ -1477,7 +1476,7 @@ Qua ratione Pater non dicitur sapiens ea Sapientia quam genuit, eadem videtur de
 ### Quod et haec quaestio inexplicabilis est, quae excellit infirmitatem hominis.
 
 
-[0610] {#pl.192.0610}
+[610] {#pl.192.610}
 Quod et haec quaestio inexplicabilis est, quae excellit infirmitatem hominis.
 9. Difficilem mihi fateor hanc quaestionem, praecipue cum ex praedictis oriatur quae similem videntur habere rationem; quod meae intelligentiae attendens infirmitas turbatur, cupiens magis ex dictis sanctorum referre, quam afferre. Optimus enim lector est, inquit Hilar. in medio lib. 1 de Trin., qui dictorum intelligentiam expectat ex dictis potius quam imponat; et retulerit magis quam attulerit; neque cogat id videri dictis contineri, quod ante lectionem praesumpserit intelligendum. Cum ergo de rebus Dei sermo est, concedamus Deo sui cognitionem, dictisque ejus pia veneratione famulemur. Investiget ergo diligenter pius lector rationem dictorum, si forte dictorum aliquam valeat reperire causam; qua nota, ipsa praemissa quaestio aliquatenus explicari valeat. Ego autem hanc quaestionem non absolvens, sed errorem excludens, profiteor non esse dictum Patrem diligere Filium, vel Filium Patrem, ea dilectione quae ab utroque procedit; quae non est aliquis eorum, sed tantum Spiritus sanctus; tanquam ea dilectione Pater sit vel Filius. Sed sic ea Pater diligit Filium et Filius Patrem, ut etiam Pater per se ea quae ipse est dilectione diligat, sic et Filius; non autem sic ut Pater per se non diligat, et Filius, sed per eam tantum. Quis haec in illa Trinitate, inquit Aug., opinari vel affirmare praesumat? Eam tamen quaestionem lectorum diligentiae plenius dijudicandam atque absolvendam relinquimus, ad hoc minus sufficientes.
 
@@ -1488,7 +1487,7 @@ DISTINCTIO XXXIII. UTRUM PROPRIETATES PERSONARUM SINT IPSAE PERSONAE VEL DEUS, I
 ### Quod proprietates sint divina essentia.
 
 
-[0611] {#pl.192.0611}
+[611] {#pl.192.611}
 Quod proprietates sint divina essentia.
 2. Cumque de simplicitate deitatis supra dissereremus, auctoritatibus sanctorum, scilicet Aug., Hil., Isidor. necnon et Boetii, evidenter monstravimus Deum hoc esse omnino quod in se habet, excepto quod Pater habet Filium, nec est Filius, et Filius habet Patrem, nec est Pater; et sic esse in natura trium, ut qui habet, hoc sit quod habet: et totum quod ibi est, unum esse, unam vitam esse, quae modo non iteramus, ne fastidium lectori ingeramus. Si ergo proprietates ibi sunt, singula earum est id in quo est, et unum eademque vita singulae sunt. Fateamur ergo et proprietates esse in tribus personis, et ipsas esse personas atque divinam essentiam.
 
@@ -1511,7 +1510,7 @@ Quomodo improbi haeretici insistant alia addentes.
 ### Responsio contra hanc eorum oppositionem, ubi traditur proprietates non penitus ita esse in Dei essentia, sicut in hypostasibus dicuntur.
 
 
-[0612] {#pl.192.0612}
+[612] {#pl.192.612}
 Responsio contra hanc eorum oppositionem, ubi traditur proprietates non penitus ita esse in Dei essentia, sicut in hypostasibus dicuntur.
 7. Quorum audaciae resistentes atque ignorantiae providentes, audebimus aliquid super hoc loqui. Paternitas et filiatio non ita esse omnino in divina substantia dicuntur, sicut in ipsis hypostasibus; in quibus ita sunt, quod eas determinant, ut ait Joan. Damas., lib. 3 de orthodoxa Fide, c. 6. Characteristica idiomata sunt, id est, determinativae proprietates hypostaseos et non naturae; etenim hypostasim determinant et non naturam. Ideoque licet paternitas et filiatio sint in divina essentia, cum eam non determinent, non ideo potest dici quod divina essentia et generet et generetur; vel quod eadem res sit sibi Pater et Filius. Ita enim proprietas determinat personam, ut hac proprietate hypostasis sit generans, et illa alia hypostasis sit genita; et ita non idem generat et generatur, sed alter alterum.
 
@@ -1526,7 +1525,7 @@ Quibus auctoritatibus opinionem suam, scilicet, quod proprietas Patris vel Filii
 ### Aliis etiam verbis Aug. utuntur ut asserant quod dicunt, scilicet proprietates personarum non esse Dei substantiam.
 
 
-[0613] {#pl.192.0613}
+[613] {#pl.192.613}
 Aliis etiam verbis Aug. utuntur ut asserant quod dicunt, scilicet proprietates personarum non esse Dei substantiam.
 10. Item illis verbis Aug. vehementer insistunt superius positis, scilicet quod Verbum secundum quod sapientia est et essentia, hoc est quod Pater: secundum quod Verbum, non hoc est quod Pater. Si, inquiunt, Verbum non est hoc quod Pater, secundum hoc quod est Verbum; id ergo quo Verbum est non est illud quo Pater est; proprietas ergo qua Verbum est, non est quod Pater est, non est igitur divina essentia. Ad quod dicimus quia licet secundum quod Verbum, non sit hoc quod Pater est, ea tamen proprietas qua Verbum est, est id quod Pater est, id est, divina essentia, sed non hoc est hypostasis Patris.
 
@@ -1537,7 +1536,7 @@ DISTINCTIO XXXIV. OPINIO QUORUMDAM NON IDEM ESSE PERSONAM ET ESSENTIAM VEL NATUR
 ### Hic docet quomodo eis obviat ipsius Scripturae circumstantia, et qualiter praedicta intelligi debeant; et quod Spiritus sanctus est res unius naturae Patris et Filii, et est ipsa natura.
 
 
-[0614] {#pl.192.0614}
+[614] {#pl.192.614}
 Hic docet quomodo eis obviat ipsius Scripturae circumstantia, et qualiter praedicta intelligi debeant; et quod Spiritus sanctus est res unius naturae Patris et Filii, et est ipsa natura.
 2. Hoc quidam dicunt, non intelligentes pia diligentia Scripturae circumstantiam; qua considerata percipi potest quomodo praemissa dixerit Hilarius. Subsequenter enim in eadem serie ostendit in Spiritu Dei aliquando significari Patrem, ut cum dicitur: Spiritus Domini super me; aliquando significari Filium, ut cum dicitur: In Spiritu Dei ejicio daemonia, naturae suae potestate se daemones ejicere demonstrans; aliquando Spiritum sanctum; ut ibi: Effundam de Spiritu meo super omnem carnem. Quod dicit consummatum fuisse, cum Apostoli Spiritu sancto misso omnibus linguis locuti sunt. Deinde quare hanc distinctionem fecerit, et quod in superioribus per verba Apostoli idem Spiritus sanctus significatus sit, et quod ipse sit res unius naturae Patris et Filii, aperte ostendit inquiens ita: Haec idcirco sunt demonstrata, ut quacumque parte haeretica falsitas se contulisset, finibus veritatis concluderetur. Habitat enim in nobis Christus, quo habitante habitat Deus; et cum habitat in nobis Spiritus Christi, non aliud habitat quam Spiritus Dei. Quod si per Spiritum sanctum Christus in nobis intelligitur esse, hunc tamen ita Spiritum Dei ut Spiritum Christi esse noscendum est; et cum per naturam Dei natura ipsa habitat in nobis, indifferens natura Filii creditur esse a Patre, cum Spiritus sanctus qui est Spiritus Christi et Spiritus Dei, res naturae demonstretur unius. Quaero nunc ergo quomodo non ex natura unum sunt? A Patre procedit Spiritus veritatis, a Filio mittitur, et a Filio accipit. Sed omnia quae habet Pater, Filii sunt. Idcirco qui ab eo accipit, Dei Spiritus est, et idem Spiritus Christi est. Res naturae Filii est, sed et eadem res et naturae Patris est, et Dei excitantis Christum a mortuis Spiritus est; et idem Spiritus Christi est a mortuis excitati. In aliquo differt Christi et Dei natura, ne eadem sit, si praestari potest ut Spiritus qui Dei est, non sit etiam Christi. Est ergo in nobis Spiritus Dei, et est in nobis Spiritus Christi; et cum Spiritus Christi inest, inest Spiritus Dei. Ita cum quod Dei est, et Christi est, et quod Christi est Dei est, non potest aliud diversum Christus esse quam Deus est. Deus igitur Christus est unus cum Deo Spiritus, secundum illud Joan. 10: Ego et Pater unum sumus, in quo docet Veritas unitatem esse naturae, non solitudinem unionis. Ecce si haec verba diligenter attendas, invenis Spiritum sanctum rem naturae dici Patris et Filii; et eumdem dici esse naturam Dei, ubi dicitur: Per naturam Dei natura ipsa habitat in nobis, si per Spiritum sanctum Christus est in nobis. Itaque in Trinitate non ita distinguendum est inter naturam et rem naturae, sicut in rebus creatis, quia, ut ait Hilarius, lib. 1 de Trinit., in medio, comparatio terrenorum ad Deum nulla est; et si qua comparationum exempla interdum afferuntur, nemo ea existimet absolute in se rationis perfectionem continere. Non enim humano sensu de Deo loquendum est.
 
@@ -1545,7 +1544,7 @@ Hic docet quomodo eis obviat ipsius Scripturae circumstantia, et qualiter praedi
 Quod propter res creatas illud dixerit: Non idem est natura et res naturae.
 
 
-[0615] {#pl.192.0615}
+[615] {#pl.192.615}
 3. Ad naturam ergo rerum creatarum respiciens, inquit: Non idem est natura quod res naturae, subjiciens exempla de ipsis creaturis. Inde ostendens erroris esse sub mensura creaturarum metiri Creatorem, addit: Et secundum hoc non idem est Deus et quod Dei est; ac si diceret: Si ad instar creaturarum de Creatore sentis, cogeris fateri quia non idem est Deus et quod Dei est; quod dicere impium est, cum Spiritus Dei Deus sit, et Dei Filius sit Deus.
 
 ### Quod non aliud est Deus et quae sua sunt, ita ut insint; alia enim sunt quae insunt, alia quae non insunt.
@@ -1559,7 +1558,7 @@ Utrum ita possit dici, unus Deus trium personarum vel tres personae unius Dei, u
 ### Quod licet potentia, sapientia, bonitas de Deo secundum substantiam dicantur in Scriptura, tamen solent haec nomina distincte ad personas interdum referri.
 
 
-[0616] {#pl.192.0616}
+[616] {#pl.192.616}
 Quod licet potentia, sapientia, bonitas de Deo secundum substantiam dicantur in Scriptura, tamen solent haec nomina distincte ad personas interdum referri.
 6. Ex praedictis constat quod sicut essentia, ita potentia, sapientia, bonitas de Deo dicuntur secundum substantiam. Quae autem secundum substantiam de Deo dicuntur, tribus personis pariter conveniunt. Una est ergo potentia, sapientia, bonitas Patris, et Filii, et Spiritus sancti; et hi tres eadem potentia eadem sapientia, eadem bonitas. Unde aperitur in Trinitate summa esse perfectio. Si enim ibi deesset potentia, vel sapientia, vel bonitas, non esset summum bonum. Sed quia ibi est perfecta potentia, infinita sapientia, incomprehensibilis bonitas, recte dicitur et creditur summum bonum. Cumque unum et idem penitus sit in Deo potentia, sapientia, bonitas, in sacra tamen Scriptura frequenter solent haec nomina distincte ad personas referri, ut Patri potentia, Filio sapientia, Spiritui sancto bonitas attribuatur, quod quare fiat, non est otiosum inquirere.
 
@@ -1578,7 +1577,7 @@ De hoc nomine homousion, ubi in auctoritatem receptum sit et quid significet.
 ### De nominibus quae translative et per similitudinem de Deo dicuntur.
 
 
-[0617] {#pl.192.0617}
+[617] {#pl.192.617}
 De nominibus quae translative et per similitudinem de Deo dicuntur.
 10. Praeterea sciendum est quod in assignatione distinctionis nominum, inter alia quae supra diligenter executi sumus, quaedam diximus translative et per similitudinem de Deo dici; ut speculum, splendor, character, figura, et hujusmodi; de quibus pio lectori breviter trado quod sentio, ut si ratione similitudinis considerata ex causis dicendi dictorum intelligentiam assumat, sed catholicam.
 
@@ -1597,7 +1596,7 @@ Utrum scientia, vel praescientia, vel dispositio, vel praedestinatio potuerit es
 ### Responsio, quod praescientia, et dispositio et praedestinatio quasi relative dicuntur ad futuras res vel ad faciendas.
 
 
-[0618] {#pl.192.0618}
+[618] {#pl.192.618}
 Responsio, quod praescientia, et dispositio et praedestinatio quasi relative dicuntur ad futuras res vel ad faciendas.
 3. Ad hoc juxta modulum nostrae intelligentiae ita dicimus. Praescientia vel dispositio vel praedestinatio ad aliquid dici videntur. Sicut enim Creator ad creaturam relative dicitur, ita praescientia vel praescius ad futura referri videtur, et dispositio ad facienda, ac praedestinatio ad salvanda. Verumtamen Creator ita relative dicitur, ut essentiam non significet. Praescientia vero vel praescius et in respectu futurorum dicitur, et essentiam designat; ita etiam dispositio, et praedestinatio. Ideoque cum dicitur: Si nulla essent futura, non esset in Deo praescientia, vel non esset Deus praescius, quia varia est ibi causa dicendi, distingui oportet rationem dicti. Cum ergo dicis: Si nulla essent futura, non esset in Deo praescientia vel non esset praescius; si in dicendo hanc causam attendis, scilicet, quia nulla essent subjecta ejus praescientiae, unde ipsa possit dici praescientia vel ipse praescius, quod utrumque dicitur propter futura, verus est intellectus; sin autem ea ratione id dicis, quod non sit in eo scientia qua praescit futura, vel quod ipse non sit Deus qui est futurorum praescius, falsa est intelligentia. Similiter et illae locutiones determinandae sunt. Potuit non esse praescientia Dei, vel potuit non esse praescius, et potuit Deus non praescire aliqua, id est, potuit esse quod nulla futura subjecta essent ejus scientiae, et ita non posset dici praescius vel praescire, vel scientia ejus vel praescientia; non tamen eo minus ipse esset, vel ejus scientia. Sed non posset dici praescius vel praescire vel praescientia, si ejus scientiae futura nulla forent subjecta. Similiter de dispositione et praedestinatione vel providentia. Haec enim, ut dictum est, ad temporalia referuntur, et de temporalibus tantum sunt.
 
@@ -1612,7 +1611,7 @@ Quare omnia dicantur esse in Deo, et quod factum habet vitam in eo.
 ### Quod eadem ratione dicuntur omnia ei praesentia.
 
 
-[0619] {#pl.192.0619}
+[619] {#pl.192.619}
 Quod eadem ratione dicuntur omnia ei praesentia.
 6. Inde est etiam quod omnia dicuntur ei praesentia esse, non solum ea quae sunt, sed etiam ea quae praeterierunt, et ea quae futura sunt: secundum illud Rom. c. 4: Qui vocat ea quae non sunt, tanquam ea quae sunt. Quia, ut ait Ambr. in lib. de Trin., ita cognoscit ea quae non sunt, ut ea quae sunt. Et hac ratione omnia dicuntur esse in eo, vel apud eum, sive ei praesentia. Unde Aug., lib. 5, cap. 8, tom. 8, super illum locum psal. 49: Et pulchritudo agri mecum est: Ideo, inquit, mecum est, quia apud Deum nihil praeteriit, nihil futurum est. Cum illo sunt omnia futura, et ei non detrahuntur jam praeterita, cum illo sunt omnia cognitione quadam ineffabili sapientiae Dei. Ecce hic aperit August. ex qua intelligentia accipienda sunt hujusmodi verba: Omnia sunt Deo praesentia, in Deo sunt omnia vel cum Deo, vel apud Deum, vel in eo, vita; quia ineffabilis omnium cognitio in eo est.
 
@@ -1627,7 +1626,7 @@ Utrum mala debeant dici esse in Deo, ubi sunt omnia bona, cum utraque sint in ej
 ### Hic aperit quare bona tantum dicantur esse in Deo, et non mala.
 
 
-[0620] {#pl.192.0620}
+[620] {#pl.192.620}
 Hic aperit quare bona tantum dicantur esse in Deo, et non mala.
 3. Et inde est quod bona tantum dicuntur esse in Deo, non mala, et illa prope, haec longe; quia licet in Deo aliqua dicantur esse propter cognitionis praesentiam, et Deus bona et mala cognoscat, mala tamen non cognoscit nisi per notitiam, bona vero non solum per scientiam, sed per approbationem et beneplacitum. Et ob talem cognitionem aliqua dicuntur esse in Deo, scilicet quia ita ea scit, ut etiam approbet et placeant, id est, ita scit, ut eorum sit auctor.
 
@@ -1638,7 +1637,7 @@ Quod idem est omnia esse ex Deo, et per ipsum, et in ipso.
 ### Quod omnia ex Patre, et per Patrem et in Patre sunt; ita et ae Filio, et de Spiritu sancto est dicendum, licet propter personas fiat distinctio.
 
 
-[0621] {#pl.192.0621}
+[621] {#pl.192.621}
 Quod omnia ex Patre, et per Patrem et in Patre sunt; ita et ae Filio, et de Spiritu sancto est dicendum, licet propter personas fiat distinctio.
 5. Praeterea sciendum est quod licet ibi indicetur distinctio personarum, cum dicitur, ex ipso, et per ipsum, et in ipso, omnia tamen ex Patre, et per Patrem, et in Patre sunt. Similiter de Filio et de Spiritu sancto accipiendum est. Unde Aug. in lib. 1 de Trin. c. 10: Non confuse, inquit, accipiendum est quod ait Apostolus: Ex ipso, et per ipsum, et in ipso. Ex ipso dicens, propter Patrem; per ipsum, propter Filium; in ipso, propter Spiritum sanctum. Vigilanter autem attende, ne quia Patrem volens intelligi dixit ex ipso, sic intelligas omnia esse a Patre, ut neges omnia esse ex Filio, vel ex Spiritu sancto, cum ex Patre, et per Patrem, et in Patre omnia esse sane dici possunt; similiter et de Filio et de Spiritu sancto dicendum est.
 
@@ -1657,7 +1656,7 @@ DISTINCTIO XXXVII. QUIBUS MODIS DICATUR DEUS ESSE IN REBUS.
 ### Quod in sanctis non modo est, sed etiam habitat, qui non ubicumque est habitat.
 
 
-[0622] {#pl.192.0622}
+[622] {#pl.192.622}
 Quod in sanctis non modo est, sed etiam habitat, qui non ubicumque est habitat.
 2. In sanctis vero etiam habitat, in quibus est per gratiam; non enim ubicumque est, ibi habitat; ubi vero habitat, ibi est. In solis bonis habitat, qui sunt templum ejus, et sedes ejus. Unde per Isaiam 66, 2, Dominus ait: Coelum mihi sedes est, terra autem scabellum pedum meorum, quia in electis qui sunt coelum, habitat Deus et regnat, qui ejus voluntati devoti obtemperant; malos vero qui sunt terra, judicii districtione calcat. Unde in lib. Sap. dicitur thronus sapientiae anima justi, quia in justis specialius est quam in aliis rebus; in quibus tamen omnibus totus est, quemadmodum anima, ait Aug., tom. 2, in epistola 28, ad Hieronymum, de Origine animae, per omnes particulas corporis tota adest simul, nec minor in minoribus, nec major in majoribus; sed tamen in aliis intensius, et in aliis remissius operatur, cum in singulis particulis corporis essentialiter tota sit. Ita et Deus cum sit in omnibus essentialiter ac totus, in illis tamen plenius esse dicitur quos inhabitat, id est, in quibus ita est, ut faciat eos templum suum; et ibi tales cum eo sunt jam ex parte, sed in beatitudine perfecte. Mali vero, etsi ibi sint ubi ipse est, qui nusquam deest, non tamen sunt cum eo. Unde Aug., tom. 9, tract. 111, super Joan. 17: Non satis fuit dicere: Ubi ego sum, et illi sint; sed addidit mecum, quia et ibi miseri possunt esse ubi et ille est, qui nusquam deest. Sed beati sunt cum illo, quia non sunt beati nisi ex eo quod cum illo sunt, qui fruuntur eo, et vident illum sicut est. Mali vero non sunt cum illo, et caeci in luce non sunt cum luce; nec boni ita nunc sunt cum eo ut videant per speciem, etsi sunt aliquo modo cum eo per fidem. Quomodo autem Deus habitet in bonis, ex illis aliquatenus intelligere valebis quae supra dicta sunt, cum de Spiritus sancti processione temporali ageretur; ubi, licet ex parte, exponitur ( ex parte enim cognoscimus, et ex parte prophetamus ) quomodo Spiritus sanctus, inhabitet in nobis, qui non sine Patre et Filio inhabitat.
 
@@ -1669,7 +1668,7 @@ Ubi erat vel habitabat Deus antequam esset creatura.
 Multa hic breviter docet quae confirmant praedicta.
 
 
-[0623] {#pl.192.0623}
+[623] {#pl.192.623}
 4. Sciendum est etiam quia, ut ait Aug., in lib. ad Dardanum, tom. 2, epist. 57, dici nisi stultissime nequit Spiritum sanctum non habere locum in nostro corpore, quod totum anima nostra impleverit. Stultius dicitur etiam angustis alicubi impediri Trinitatem, ut Pater et Filius et Spiritus sanctus alicubi simul esse non possint. Verum illud est multo mirabilius, quod cum Deus ibique sit totus, non tamen in omnibus habitat. Quis porro audeat opinari, nisi inseparabilitatem Trinitatis penitus ignoret, quod in aliquo possit habitare Pater et Filius, in quo non habitet Spiritus sanctus, aut in aliquo Spiritus sanctus, in quo non habitet Pater et Filius? Fatendum est ergo ubique esse Deum per divinitatis praesentiam, sed non ubique per inhabitationis gratiam. Propter hanc enim inhabitationem gratiae non dicimus: Pater noster qui es ubique, cum et hoc verum sit, sed: Qui es in coelis, Matth. 6, id est, in sanctis, in quibus est quodam excellentiori modo.
 
 ### Quod Deus inhabitator est quorumdam nondum cognoscentium Deum, et non quorumdam cognoscentium.
@@ -1691,14 +1690,14 @@ Quod Deus cum sit in omnibus rebus, non tamen sordibus rerum inquinatur.
 ### Quod Deus ubique sit, et in omni tempore, non tamen localis est, non circumscriptibilis, nec loco nec tempore movetur.
 
 
-[0624] {#pl.192.0624}
+[624] {#pl.192.624}
 Quod Deus ubique sit, et in omni tempore, non tamen localis est, non circumscriptibilis, nec loco nec tempore movetur.
 9. Cumque divina natura veraciter et essentialiter sit in omni loco et in omni tempore, non tamen movetur per loca vel per tempora, nec localis nec temporalis est. Localis non est, quia penitus non circumscribitur loco, quia nec ita est in uno loco, quod non sit in alio. Neque dimensionem habet, sicut corpus, cui secundum locum assignatur principium, medium et finis, et ante et retro, dextera et sinistra, sursum et deorsum; quod sui interpositione facit distantiam, circumstantiam. Duobus namque his modis dicitur in Scriptura aliquid locale, sive circumscriptibile, et e converso, scilicet, vel quia dimensionem capiens longitudinis et latitudinis, distantiam facit in loco, ut corpus; vel quia loco definitur ac determinatur, quoniam cum sit alicubi, non ubique invenitur; quod non solum corpori, sed etiam omni creato spiritui congruit. Omne ergo corpus omni modo locale est. Spiritus vero creatus quodammodo est localis, et quodammodo non est localis. Localis quidem dicitur, quia definitione loci terminatur, quoniam, cum alicubi praesens sit totus, alibi non invenitur. Non autem ita localis est, ut dimensionem capiens distantiam in loco faciat. Divina ergo sola essentia omnino illocalis et incircumscriptibilis est, quae nec locis movetur aliquo modo, scilicet vel determinatione finita, vel dimensione suscepta: nec temporibus, sed affectu et cognitione movetur. His enim duobus modis, scilicet loco vel tempore, fit mutatio creaturae, quae longe est a Creatore. Unde August. super Genes.: Deus, inquit, omnipotens incommutabili aeternitate, voluntate, veritate semper idem, movet per tempus creaturam spiritualem; movet etiam per tempus et locum creaturam corporalem, ut eo motu naturas quas condidit administret. Cum ergo tale aliquid agit, non debemus opinari ejus substantiam qua Deus est, temporibus locisque mutabilem, sive per tempora et loca mobilem, cum sit ipse et interior omni re, quia in ipso sunt omnia: et exterior omni re, quia ipse est super omnia; et antiquior omnibus, quia ipse est ante omnia; et novior omnibus, quia ipse idem post omnia, scilicet post omnium initia. Ecce hic aperte ostenditur, quod nec locis nec temporibus mutatur vel movetur Deus. Spiritualis autem creatura per tempus movetur, corporalis vero etiam per tempus et locum.
 
 ### Quid sit mutari secundum tempus.
 
 
-[0625] {#pl.192.0625}
+[625] {#pl.192.625}
 Quid sit mutari secundum tempus.
 10. Mutari autem per tempus est variari secundum qualitates interiores vel exteriores, quae sunt in ipsa re quae mutatur: ut quando suscipit vicissitudinem, gaudii, doloris, scientiae, oblivionis: vel variationem formae, sive alicujus qualitatis exterioris. Haec enim mutatio quae fit secundum tempus, variatio est qualitatum, quae fit in corporali vel spirituali creatura; et ideo vocatur tempus.
 
@@ -1721,7 +1720,7 @@ Cum repetitione superiorum confirmat auctoritatibus Deum esse ubique sine locali
 ### Oppositio qua videtur probari quod Deus mutetur loco.
 
 
-[0626] {#pl.192.0626}
+[626] {#pl.192.626}
 Oppositio qua videtur probari quod Deus mutetur loco.
 15. Ad hoc autem solet opponi sic quotidie: Fiunt creaturae quae ante non erant, et in eis Deus est, cum ante non esset in eis; est ergo ubi non erat, ideoque mutabilis esse videtur. Sed licet quotidie incipiat esse in creaturis, in quibus ante non erat, quia illae non erant, hoc tamen fit sine sui mutatione, qualiter in mundo coepit esse quem fecit, tamen sine sui mutabilitate, et similiter desinit esse in quibus ante erat sine sui mutatione; nec tamen ipse deserit locum, sed locus desinit esse.
 
@@ -1736,7 +1735,7 @@ DISTINCTIO XXXVIII. HIC REDIT AD PROPOSITUM, REPETENS SUPERIUS DICTA UT ADDAT AL
 ### Inconvenientia ostendit quae sequerentur, si diceretur scientia vel praescientia causa omnium rerum quae ei subsunt.
 
 
-[0627] {#pl.192.0627}
+[627] {#pl.192.627}
 Inconvenientia ostendit quae sequerentur, si diceretur scientia vel praescientia causa omnium rerum quae ei subsunt.
 2. Quod si ita est, est ergo causa omnium malorum, cum omnia mala sciantur et praesciantur a Deo; quod longe est a veritate. Si enim Dei scientia vel praescientia causa esset malorum, esset utique Deus auctor malorum, quod penitus falsum est; non ergo scientia et praescientia Dei causa est omnium quae ei subsunt.
 
@@ -1751,14 +1750,14 @@ Quid ex praedictis tenendum sit, cum determinatione auctoritatum.
 ### Contra hoc dictum est, praescientiam Dei non posse falli, oppositio.
 
 
-[0628] {#pl.192.0628}
+[628] {#pl.192.628}
 Contra hoc dictum est, praescientiam Dei non posse falli, oppositio.
 5. Ad hoc autem quod supra dictum est, scilicet praescientiam Dei falli non posse, solet a quibusdam ita opponi: Deus praescivit hunc lecturum vel aliquid hujusmodi: sed potest esse ut iste non legat; ergo potest aliter esse quam Deus praescivit: ergo potest falli Dei praescientia, quod omnino falsum est. Potest equidem non fieri aliquid, et illud tamen praescitum est fieri, non ideo tamen potest falli Dei praescientia; quia si illud non fieret, nec a Deo praescitum esset fieri. Sed adhuc urgent quaestionem dicentes: Aut aliter potest fieri quam Deus praescivit, aut non aliter: si non aliter; ergo necessario cuncta eveniunt; si vero aliter, potest ergo Dei praescientia falli vel mutari. Sed potest aliter fieri, quia potest aliter fieri quam fiat, ita autem fit ut praescitum est; aliter ergo potest fieri quam praescitum est. Ad quod dicimus illam locutionem multiplicem facere intelligentiam, scilicet; Aliter potest fieri quam Deus praescivit, et hujusmodi; ut: Potest non esse quod Deus praescivit; et: Impossibile est non esse quod Deus praescivit; et: Impossibile est non esse praescita omnia quae fiunt et hujusmodi. Possunt enim haec conjunctim intelligi, ut conditio sit implicita, et disjunctim. Si enim ita intelligas: Non potest aliter fieri quam Deus praescivit, id est: Non potest utrumque simul esse, scilicet, quod Deus ita praesciverit fieri et aliter fiat, verum intelligis; si autem per disjunctionem intelligas, ut dicas hoc aliter non posse evenire quam evenit, et quomodo futurum Deus praescivit, falsum est. Hoc enim aliter potest evenire quam evenit, et tamen Deus hoc modo futurum praescivit. Similiter et alia determinatio, scilicet: Impossibile est illud non evenire quod Deus praescivit vel dum Deus praescierit, si conjunctim intelligas, verum dicis; si disjunctim, falsum. Ita etiam et illud: Impossibile est non esse praescitum omne quod fit, id est: Non potest esse utrumque, scilicet, ut fiat et non sit praescitum, hic sensus verus est. Si vero dicis Deum non potuisse non praescire omne quod fit, falsum est. Potuit enim facere ut non fieret, et ita non esse praescitum.
 
 ### DISTINCTIO XXXIX. UTRUM SCIENTIA DEI POSSIT AUGERI VEL MINUI, VEL ALIQUO MODO MUTARI; UTRUMQUE ENIM VIDETUR POSSE PROBARI.
 
 
-[0629] {#pl.192.0629}
+[629] {#pl.192.629}
 DISTINCTIO XXXIX. UTRUM SCIENTIA DEI POSSIT AUGERI VEL MINUI, VEL ALIQUO MODO MUTARI; UTRUMQUE ENIM VIDETUR POSSE PROBARI.
 1. Praeterea quaeri solet utrum scientia Dei possit augeri vel minui, utrumque enim videtur posse probari. Quod enim divina scientia possit augeri vel mutari, hoc modo probatur: quia potest Deus scire quod nunquam scit. Est enim aliquis qui non est lecturus hodie, et tamen potest esse ut legat hodie: potest enim hodie legere. Nihil autem potest fieri, quod non possit a Deo sciri. Potest ergo Deus scire hunc lecturum hodie; potest ergo aliquid scire quod non scit, ergo potest ejus scientia augeri vel mutari, eademque videtur posse minui; est enim aliquis hodie lecturus quem Deus scit lecturum. At potest esse ut non legat; ergo potest Deus non scire hunc lecturum; potest ergo non scire aliquid quod scit; ergo potest minui ejus scientia vel mutari. Ad quod dicimus quia Dei scientia omnino immutabilis est, nec augeri potest vel minui. Nam, ut ait August. in lib. 15 de Trin., c. 13, 14, scientia Dei est ipsa Sapientia, et Sapientia est ipsa essentia sive substantia Dei, quia in illius naturae simplicitate mirabili, non est aliud sapere, et aliud esse, sed quod est sapere, hoc est et esse. Ideoque novit omnia Verbum, quae novit Pater; sed ei nosse de Patre est, sicut esse; nosse enim et esse ibi unum est. Et ideo Patri sicut esse non est a Filio, ita nec nosse. Proinde tanquam seipsum dicens Pater genuit Verbum sibi coaequale per omnia. Non enim seipsum integre perfecteque dixisset, si aliud minus aut amplius esset in ejus Verbo quam in seipso. Hoc est ergo omnino Verbum quod Pater, non tamen est Pater, quia iste Filius, ille Pater. Sciunt ergo invicem Pater et Filius, sed ille gignendo, iste nascendo. Et omnia quae sunt in eorum scientia, in eorum sapientia, in eorum essentia, unusquisque eorum simul videt, non particulatim aut sigillatim velut alternante conspectu hinc illinc, et inde huc, et rursum inde vel inde aliud atque aliud, ut aliqua videre non possit, nisi non videns alia; sed omnia simul videt, quorum nullum est quod non semper videat et sciat. Ejus itaque scientia inamissibilis et invariabilis est. Nostra vero scientia, et amissibilis, et variabilis, et receptibilis est, quia non hoc est nobis esse, quod sapere vel scire. Propter hoc sicut nostra scientia illi scientiae Dei dissimilis est, sic nostrum verbum quod nascitur de scientia nostra, dissimile est illi Verbo quod natum est de Patre scientia. Ex hac auctoritate clare ostenditur scientiam Dei omnino invariabilem esse, sicut ipsa essentia Dei omnino invariabilis est; et quod Pater et Filius cum Spiritu sancto simul omnia sciunt et vident. Sicut ergo non potest augeri vel minui divina essentia, ita nec divina scientia; et tamen conceditur posse scire quod non scit, et posse non scire quod scit; quia posset aliquid esse subjectum ejus scientiae, quod non est, et posset non esse subjectum aliquid quod est, sine permutatione ipsius scientiae.
 
@@ -1769,7 +1768,7 @@ Oppositio, an Deus possit noviter vel ex tempore scire vel praescire aliquid.
 ### Utrum Deus possit scire plura quam scit.
 
 
-[0630] {#pl.192.0630}
+[630] {#pl.192.630}
 Utrum Deus possit scire plura quam scit.
 3. Item a quibusdam dicitur Deus posse plura scire quam sciat, quia potest omnia scire quae scit, et potest aliqua facere quae nunquam erunt, et illa potest scire, non enim aliqua incognita facere potest. Si vero omnia essent quae modo sunt, et alia quaedam faceret quae non sunt nec erunt, et illa omnia sciret pro certo, plura sciret quam modo sciat; nec tamen ejus scientia augeri potest, quia hoc totum fieri posset sine mutabilitate scientiae. Constat ergo Dei scientiam omnino esse immutabilem, nec augeri posse vel minui, sed ei subjecta.
 
@@ -1785,7 +1784,7 @@ Brevis summa praedictorum, cum additione quorumdam.
 DISTINCTIO XL. QUID SIT PRAEDESTINATIO, ET IN QUO DIFFERAT A PRAESCIENTIA.
 
 
-[0631] {#pl.192.0631}
+[631] {#pl.192.631}
 1. Praedestinatio vero, de bonis salutaribus est, et de hominibus salvandis; ut enim ait Aug. in lib. de Praedestinatione sanctorum, c. 10, praedestinatio est gratiae praeparatio, quae sine praescientia esse non potest. Potest autem sine praedestinatione esse praescientia. Praedestinatione quippe Deus ea praescivit, quae fuerat ipse facturus; sed praescivit Deus etiam quae non ipse facturus, id est, omnia mala. Praedestinavit eos quos elegit, reliquos vero reprobavit, id est, de morte aeterna praescivit peccaturos.
 
 ### An aliquis praedestinatorum possit damnari, vel reproborum salvari.
@@ -1800,14 +1799,14 @@ Quomodo adhuc instant quaestioni.
 ### Quid reprobatio Dei, et in quibus consideretur, et quis sit praedestinationis effectus.
 
 
-[0632] {#pl.192.0632}
+[632] {#pl.192.632}
 Quid reprobatio Dei, et in quibus consideretur, et quis sit praedestinationis effectus.
 4. Cumque praedestinatio sit gratiae praeparatio, id est, divina electio qua elegit quos voluit ante mundi constitutionem, ut ait Apostolus, Eph. 1, 8, reprobatio, e converso, intelligenda est praescientia iniquitatis quorumdam, et praeparatio damnationis eorumdem. Sicut enim praedestinationis effectus illa gratia est qua in praesenti justificamur, atque ad recte vivendum et in bono perseverandum adjuvamur, et illa qua in futuro beatificamur; ita reprobatio Dei, qua ab aeterno non eligendo quosdam reprobavit, secundum duo consideratur; quorum alterum praescit et non praeparat, id est, iniquitatem; alterum praescit et praeparat, scilicet, aeternam poenam. Unde Aug. ad Prosperum et Hilarium. Haec, inquit, regula inconcusse tenenda est: peccatores in peccatis praescitos esse, non praeparatos, poenam autem esse praeparatam. Praeparavit enim Deus, ut ait Aug., in lib. de Bono perseverantiae, in praescientia sua, quibus voluit bona sua, et quibuscumque donat, procul dubio se donaturum esse praescivit. Praeparavit etiam Deus, ut ait Fulgentius, malis ignem aeternum; illis utique, quos juste praeparavit ad luenda supplicia, nec tamen praeparavit ad facienda peccata. Praeparavit enim Deus quod divina aequitas redderet, non quod humana iniquitas admitteret. Non enim sicut praeparavit sanctos ad justitiam percipiendam, sic praeparavit iniquos ad justitiam amittendam; quia pravitatis praeparator nunquam fuit. Sicut ergo praedestinatio Dei proprie est praescientia et praeparatio beneficiorum Dei, quibus certissime liberantur quicumque liberantur; ita reprobatio Dei est praescientia malitiae in quibusdam non finiendae, et praeparatio poenae non terminandae. Et sicut praedestinationis effectus est gratiae appositio, ita reprobationis aeternae quodammodo effectus esse videtur obduratio. Nec obdurat Deus, ut ait Aug., tom. 4, epist. 15, ad Sixtum, impartiendo malitiam, sed non impartiendo gratiam, sicut nec digni sunt. Quibus enim non impartitur, nec digni sunt, nec merentur; potius ut non impartiatur, hoc digni sunt, hoc merentur. Unde Apostolus ait, Rom. 9: Cujus vult miseretur Deus, et quem vult indurat; misericordiam appellans praedestinationem, et praecipue praedestinationis effectum, id est, gratiae appositionem; obdurationem vero, gratiae privationem. Non enim, ut ait Aug., lib. 1, tom. 4, ad Simplicianum, intelligendum est quod Deus ita induret, quasi quemquam peccare cogat; sed tamen quibusdam peccatoribus misericordiam justificationis suae non largitur, ob hoc eos indurare dicitur, quia non eorum miseretur, non quia impellit ut peccent. Eorum autem non miseretur, quibus gratiam non praebendam esse aequitate occultissima, et ab humanis sensibus remotissima judicat; quam non aperit, sed miratur Apostolus dicens, Rom. 11: O altitudo divitiarum sapientiae et scientiae Dei.
 
 ### DISTINCTIO XLI. UTRUM ALIQUOD SIT MERITUM OBDURATIONIS ET MISERICORDIAE.
 
 
-[0633] {#pl.192.0633}
+[633] {#pl.192.633}
 DISTINCTIO XLI. UTRUM ALIQUOD SIT MERITUM OBDURATIONIS ET MISERICORDIAE.
 1. Si autem quaerimus meritum obdurationis et misericordiae, obdurationis meritum invenimus, misericordiae autem meritum non invenimus; quia nullum est misericordiae meritum, ne gratia evacuetur si non gratis donetur, sed meritis redditur. Miseretur itaque secundum gratiam, quae gratis datur. Obdurat autem secundum judicium, quod meritis redditur. Unde datur intelligi, ut sicut reprobatio Dei est nolle misereri, ita obduratio Dei sit non misereri; ut non ab illo irrogetur aliquid quo sit homo deterior, sed tantum quo sit melior non erogetur. Ex his aperte ostenditur quid per misericordiam, quid per obdurationem intellexerit Apostolus, et quia misericordia nullum advocat meritum, obduratio vero non est sine merito. Et misericordiae verbo hic accipitur praedestinatio, et praecipue praedestinationis effectus; obdurationis vero non ipsa Dei aeterna reprobatio, quia ejus nullum est meritum, sed gratiae privatio sive subtractio, quae quodam modo est reprobationis effectus. Accipitur tamen aliquando reprobatio pro obduratione, sicut et praedestinatio pro suo effectu, cui est gratia apposita. Gratia enim quae apponitur effectum est praedestinationis. Cum ergo gratiae quae apponitur homini ad justificationem, nulla sint merita, multo minus et ipsius praedestinationis, qua ab aeterno elegit Deus quos voluit, aliqua possunt existere merita. Ita nec reprobationis, qua ab aeterno quosdam praescivit futuros malos et damnandos, sicut elegit Jacob et reprobavit Esau, quod non fuit pro meritis eorum quae tunc habebant, quia nulla habebant, quoniam nec ipsi existebant; nec propter futura merita quae praevideret, vel illum elegit, vel illum reprobavit.
 
@@ -1818,7 +1817,7 @@ Opinio quorumdam, in qua fuit aliquando Augustinus, sed postea retractavit.
 ### His videtur contrarium quod alibi ait Augustinus.
 
 
-[0634] {#pl.192.0634}
+[634] {#pl.192.634}
 His videtur contrarium quod alibi ait Augustinus.
 3. His tamen adversari videtur quod dicit August. lib. 33 Quaest., q. 98: Cui vult, inquit, miseretur Deus, et quem vult indurat: sed haec voluntas Dei injusta esse non potest, venit enim de occultissimis meritis: quia et ipsi peccatores cum propter generale peccatum unam massam fecerunt, tamen nonnulla inter eos est diversitas. Praecedit ergo aliquid in peccatoribus, quo quamvis nondum sint justificati, digni efficiantur justificatione. Et item praecedit in aliis peccatoribus, quo digni sunt obtusione. Ecce hic videtur Aug. dicere quod et ipsa Dei voluntas qua alios eligit, alios reprobat, ex meritis proveniat, sed occultissimis, id est, quod pro meritis alios voluerit eligere, alios reprobare; et quod pro meritis aliis apponitur gratia justificationis, aliis non, unde obtunduntur. Sed quid intelligere voluerit, ignoratur; nisi forte hoc dicatur intellexisse, quod supra diximus eum retractasse. Nam ibidem quaedam alia continue subdit, quae in lib. 1 Retract., c. 23, aperte tractat; quod utrumque legenti patebit. Unde verisimile est in praemissis etiam hoc retractasse. Quidam tamen ex eo sensu accipiunt fore dictum, non quia aliquis praedestinetur pro meritis, vel justificationis gratiam mereatur, sed quia aliqui non adeo mali sunt, ut mereantur sibi gratiam non impartiri. Nullus enim Dei gratiam mereri potest, per quam justificatur; potest tamen mereri ut non apponatur, ut penitus abjiciatur. Et quidem aliqui in tantum profundum iniquitatis devenerunt, ut hoc mereantur, ut hoc digni sint; alii vero ita vivunt, ut etsi non mereantur gratiam justificationis, non tamen merentur omnino repelli, et gratiam sibi subtrahi. Ideoque dixit in quibusdam peccatoribus praecedere quo digni sint justificatione, et in aliis quo digni sint obtusione; sed hoc frivolum est.
 
@@ -1833,7 +1832,7 @@ Quaestio.
 ### An ea quae semel scit Deus vel praescit, semper sciat et praesciat, et semper scierit vel praescierit.
 
 
-[0635] {#pl.192.0635}
+[635] {#pl.192.635}
 An ea quae semel scit Deus vel praescit, semper sciat et praesciat, et semper scierit vel praescierit.
 6. Praeterea considerari oportet utrum ea omnia quae semel scit vel praescit Deus semper scit et scierit, ac praesciat et praescierit, an olim scierit vel praescierit quod modo non scit vel praescit. De praescientia primo respondemus, dicentes multa eum praescisse quae modo non praescit, cum enim ejus praescientia non sit nisi de futuris, ex quo illa quae futura erant praesentia fiunt vel praetereunt, sub Dei praescientia esse desinunt, sub scientia vero semper sunt. Praescivit ergo Deus omnia ab aeterno quae futura erant, neque praescire desinit, nisi cum futura esse desinunt. Neque cum praescire desinit aliqua quae ante praesciebat, minus ea noscit quam ante cognoscebat. Non enim dicitur ex defectu scientiae Dei quod aliqua praescierit aliquando quae modo non praesciat, sed ex ratione verbi quod est praescientia. Praescire enim est ante scire aliquid quam fiat. Ideoque non potest dici Deus praescire, nisi ea quae futura sunt.
 
@@ -1852,7 +1851,7 @@ Quomodo dicatur Deus omnia posse, cum nos multa possimus quae ipse non potest.
 ### De aliis objicitur.
 
 
-[0636] {#pl.192.0636}
+[636] {#pl.192.636}
 De aliis objicitur.
 3. Sed sunt alia quaedam quae Deus nullatenus facere potest, ut peccata, non enim potest mentiri, non potest peccare. Sed non ideo omnipotentiae Dei in aliquo detrahitur vel derogatur, si peccare non posse dicitur, quia non esset hoc potentiae sed infirmitatis. Si enim hoc posset, omnipotens non esset, non ergo impotentiae, sed potentiae imputandum est, quod ista non potest, unde Aug., in lib. 15 de Trin.: Magna, inquit, Dei potentia est non posse mentiri. Sunt enim quaedam quae in aliis rebus potentiae deputanda sunt, in aliis vero minime; et quae in aliis laudabilia sunt, in aliis vero reprehensibilia sunt. Non ergo ideo Deus minus potens est, quia peccare non potest, cum omnipotens nullatenus possit esse qui hoc potest.
 
@@ -1872,7 +1871,7 @@ Quibusdam auctoritatibus traditur quod ideo dicitur omnipotens quia potest quicq
 Determinatio praemissarum auctoritatum.
 
 
-[0637] {#pl.192.0637}
+[637] {#pl.192.637}
 7. Sed ad hoc potest dici quod Aug., ubi dicit: Omnipotens non dicitur quod omnia possit, etc., tam ample et generaliter accepit omnia, ut etiam mala includeret, quae Deus non potest, nec vult; non ergo negavit eum posse omnia quae convenit ei posse. Similiter cum dicit - Non ob aliud veraciter dicitur omnipotens, nisi quoniam quicquid vult potest; non negat eum posse etiam ea quae non vult, sed, adversus illos qui dicebant Deum multa velle quae non poterat, affirmat eum posse quicquid vult, et ex eo vere dici omnipotentem, non ob aliud, quam quia potest quicquid vult. Sed cave quomodo intelligas: potest quicquid vult se posse, an quicquid vult facere, an quicquid vult fieri? Si enim dicas ideo omnipotentem vocari, quia potest quicquid vult se posse; ergo et Petrus similiter omnipotens dici potest, vel quilibet sanctorum beatorum, quia potest quicquid vult se posse, et potest facere quicquid vult facere. Non enim vult facere nisi quod facit, nec posse nisi quod potest, sed non potest facere quidquid vult fieri. Vult enim salvos fieri qui salvandi sunt, verumtamen eos salvare non valet. Deus autem quicquid vult fieri, potest facere. Si enim vult aliquid fieri per se, potest illud facere per se, et per se facit; sicut coelum et terram per se fecit, quia voluit. Si autem vult fieri per creaturam, et per eam operatur; sicut per homines facit domus, et hujusmodi artificia. Et Deus quidem ex se, et per se potest; homo autem vel angelus, quantumque beatus est, non est potens ex se vel per se.
 
 ### Oppositio.
@@ -1890,7 +1889,7 @@ Secunda ratio.
 ### Responsio ad prius dictum.
 
 
-[0638] {#pl.192.0638}
+[638] {#pl.192.638}
 Responsio ad prius dictum.
 3. His autem respondemus duplicem verborum intelligentiam aperientes, et ab eis involuta evolventes sic: Non potest facere Deus nisi quod bonum est et justum, id est, non potest facere nisi illud quod si faceret bonum et justum esset, verum est; sed multa potest facere quae non bona sunt nec justa, quia nec sunt, nec erunt, nec bene fiunt, nec fient quia nunquam fient. Item quod secundo oppositum fuit. Non potest facere nisi quod justitia sua exigit; et, non potest id facere quod justitia sua exigit ut non fiat. Dicimus quia exactionis verbum de Deo congrue non dicitur, nec proprie accipitur, et in illis locutionibus duplex est sensus; si enim intelligas: Non potest facere nisi quod sua justitia exigit, id est, nisi quod voluntas sua justa vult, falsum dicis. Justitia enim ipsius Dei aequissima voluntas accipitur: qualiter accipit Aug. illa verba Domini in Gen. loquentis ad Loth, Genes. 19: Non possum quidquam facere donec illuc introeas, exponens: Non posse, inquit, se dixit, quod sine dubio poterat per potentiam, sed non poterat per justitiam; quasi poterat quidem, sed non volebat, et illa voluntas justa erat. Si vero per haec verba intelligis eum non posse facere nisi illud quod si fieret, justitiae ejus conveniret, verum dicis. Similiter distingue illud: Non potest facere quod sua justitia exigit ut non faciat, id est, non potest facere id quod ipse, qui est summa justitia, non vult facere, falsum est. Si autem his verbis intelligas eum non posse facere id quod justitiae ejus convenire non potest, verum dicis.
 
@@ -1901,14 +1900,14 @@ Tertia illorum ratio.
 ### Auctoritatibus utuntur in assertionem suae opinionis.
 
 
-[0639] {#pl.192.0639}
+[639] {#pl.192.639}
 Auctoritatibus utuntur in assertionem suae opinionis.
 5. His autem illi scrutatores qui defecerunt scrutantes scrutinia, sanctorum annectunt testimonia. Dicit enim Aug. in lib. 1 de Symbolo, c. 1: Hoc solum non potest Deus quod non vult, per quod videtur non posse facere aliquid nisi quod vult; sed non vult nisi quod facit, et ita videtur non posse nisi quod facit. Illud autem ita intelligendum est: Id solum non potest Deus quod non vult, scilicet se posse. Idem in lib. 7 Confess., c. 4, ad Deum loquens ait: Nec cogeris invitus ad aliquid, quia voluntas tua non est major quam potentia; esset autem major, si teipso tu ipse major esses. Ex hoc videtur quod Deus non possit plura quam vult, sicut non vult plura quam potest. Sicut enim voluntas non est major potentia, ita nec potentia major est voluntate. Ideoque sicut plura non vult quam potest, ita eum non plura posse quam velle dicunt. Sed ad hoc dicimus quia nec voluntas potentia, nec potentia voluntate major est, quia una et eadem res est potentia et voluntas, scilicet ipse Deus, qui esset major seipso, si voluntas major esset potentia vel potentia voluntate. Nec hac auctoritate negatur Deum plura posse quam velle, quia plura sunt subjecta ejus potentiae quam voluntati. Fateamur itaque Deum plura posse facere quae non vult, et posse dimittere quae facit. Quod ut certius firmiusque teneatur, Scripturae testimoniis asseramus Deum plura posse facere quam facit. Veritas ipsa secundum Matth., c. 26, ait: An putas quia non possum rogare Patrem meum, et exhibebit mihi modo plus quam duodecim legiones angelorum? Ex quibus verbis patenter innuitur quia et Filius poterat rogare quod non rogabat, et Pater exhibere quod non exhibebat. Uterque ergo poterat facere quod non faciebat. Aug. etiam in Enchirid. ait, cap. 95: Omnipotentis voluntas multa potest facere quae non vult, nec facit; potuit enim facere ut duodecim legiones angelorum pugnarent contra illos qui Christum ceperunt. Item in eodem: Cur apud quosdam non factae sunt virtutes, quae si factae fuissent, egissent illi homines poenitentiam; et factae sunt apud eos qui non erant credituri; tunc non latebit quod nunc latet. Nec utique injuste Deus noluit salvos fieri, cum possent salvi esse si vellet. Tunc in clarissima sapientiae luce videbitur, quod nunc piorum fides habet, antequam manifesta cognitione videatur quam certa et immutabilis et efficacissima sit voluntas Dei: quae multa possit et non velit, nihil autem quod non possit velit. Idem in lib. de Natura et Gratia, c. 7: Dominus Lazarum suscitavit in corpore. Numquid dicendum est: Non potuit Judam suscitare in mente? Potuit quidem, sed noluit. His auctoritatibus aliisque multis aperte docetur quod Deus multa possit facere quae non vult; quod etiam ratione probari potest: non enim vult Deus omnes homines justificare, et tamen quis dubitat eum posse? Potest ergo Deus aliud facere quam facit; et tamen si aliud faceret, alius ipse non esset. Et potest aliud velle quam vult; et tamen ejus voluntas nec alia, nec nova, nec mutabilis aliquo modo potest esse. Quod etsi possit velle quod nunquam voluit, non tamen noviter, nec nova voluntate, sed sempiterna tantum voluntate velle potest; potest enim velle quod ab aeterno potest voluisse; habet enim potentiam volendi et nunc et ab aeterno, quod tamen nec modo vult, nec ab aeterno voluit.
 
 ### DISTINCTIO XLIV. AN DEUS POSSIT FACERE ALIQUID MELIUS QUAM FACIT.
 
 
-[0640] {#pl.192.0640}
+[640] {#pl.192.640}
 DISTINCTIO XLIV. AN DEUS POSSIT FACERE ALIQUID MELIUS QUAM FACIT.
 1. Nunc illud restat discutiendum, utrum melius aliquid possit facere quam facit? Solent enim illi scrutatores dicere quod ea quae facit Deus, non potest meliora facere, quia si posset facere, et non faceret, invidus esset, et non summe bonus. Et hoc ex simili astruere conantur; ait enim Aug. in lib. 83 Quaest., q. 50: Deus quem genuit, quoniam meliorem se generare non potuit (nihil enim Deo melius), debuit aequalem. Si enim voluit et non potuit, infirmus est; si potuit et noluit, invidus. Ex quo confirmatur aequalem genuisse Filium. A simili volunt dicere quod si potest Deus rem meliorem facere quam facit, invidus est. Sed non valet hujus similitudinis inductio, quia Filium genuit de substantia sua. Ideoque si posset gignere aequalem et non gigneret, invidus esset; alia vero quae non de substantia sua facit, meliora facere potest.
 
@@ -1924,7 +1923,7 @@ Utrum alio vel meliori modo possit facere quam facit.
 Utrum Deus semper possit omne quod olim potuit.
 
 
-[0641] {#pl.192.0641}
+[641] {#pl.192.641}
 4. Praeterea quaeri solet utrum Deus semper possit omne quod olim potuit. Quod quibusdam videtur dicentibus: Potuit Deus incarnari, et potuit mori, et resurgere, et alia hujusmodi, quae modo non potest. Potuit ergo quae modo non potest, et ita habuit potentiam quam modo non habet, unde videtur potentia ejus imminuta. Ad quod dicimus, quia sicut omnia semper scit quae aliquando scivit, et semper vult quae aliquando voluit, nec unquam aliquam scientiam amittit, vel voluntatem mutat quam habuit; ita omnia semper potest quae aliquando potuit, nec unquam aliqua potentia sua privatur. Non est ergo privatus potentia incarnandi vel resurgendi, licet non possit modo incarnari vel resurgere. Sicut enim potuit olim incarnari, ita et potest modo incarnatus esse; in quo ejusdem rei potentia monstratur. Ut enim olim scivit se resurrecturum, et modo scit se resurrexisse. Nec est alia scientia illud olim scivisse, et hoc modo scire, sed eadem omnino. Et sicut voluit olim resurgere, et modo resurrexisse, in quo unius rei voluntas exprimitur; ita potuit olim nasci et resurgere, et modo ipse potest natus fuisse et resurrexisse, et est ejusdem rei potentia. Si enim posset modo nasci et resurgere, non esset idem posse. Verba enim diversorum temporum diversis prolata temporibus, et diversis adjuncta adverbiis, eumdem faciunt sensum, ut modo loquentes dicimus: Iste potest legere hodie, cras autem dicemus: Iste potest legisse, vel: Potuit legere heri; ubique unius rei monstratur potentia. Si autem diversis temporibus loquentes, ejusdem temporis verbis et adverbiis utamur, dicentes hodie: Iste potest legere hodie, et dicentes cras: Iste potest hodie legere, non idem sed diversa dicimus eum posse. Fateamur ergo Deum semper posse quidquid semel potuit, id est, habere omnem illam potentiam quam semel habuit, et illius omnis rei potentiam cujus semel habuit; sed non semper posse facere omne illud quod aliquando potuit facere 3 : potest quidem facere aut fecisse quod aliquando potuit. Similiter quidquid voluit et vult, id est, omnem quam habuit voluntatem, et modo habet, non tamen vult esse vel fieri. Omne quod aliquando voluit esse vel fieri, sed vult fuisse vel factum esse. Ita et de scientia Dei dicendum est.
 
 ### DISTINCTIO XLV. DE VOLUNTATE DEI, QUAE ESSENTIA DEI EST UNA ET AETERNA, ET DE SIGNIS EJUS.
@@ -1938,7 +1937,7 @@ Quod licet idem sit Deo velle quod esse, non tamen potest dici Deus esse omnia q
 ### Quis sit sensus horum verborum: Deus scit vel Deus vult; item: Deus scit omnia, vel vult aliquid; et quid de Deo in his praedicetur.
 
 
-[0642] {#pl.192.0642}
+[642] {#pl.192.642}
 Quis sit sensus horum verborum: Deus scit vel Deus vult; item: Deus scit omnia, vel vult aliquid; et quid de Deo in his praedicetur.
 3. Et ubicumque Deus dicitur scire vel sciens, vel velle vel volens, haec de eo secundum essentiam dicuntur. Cum enim dicitur, Deus scit, vel Deus vult, sive Deus est sciens vel volens, essentia divina praedicatur, et Deus esse enuntiatur. Cum autem additur omnia, vel aliquid, vel aliqua, et dicitur: Deus scit omnia, vel vult aliquid, vel aliqua, essentia quidem divina praedicatur non simpliciter et absolute, sed ita ut scientiae quae ipse est, omnia subjecta monstrentur, et voluntati quae ipse eadem est, aliquid vel aliqua subjecta esse dicantur; ut talis fiat sensus: Deus scit omnia, id est: Deus est cujus scientiae quae ipsius essentia est, omnia subjecta sunt. Similiter: Deus vult haec, vel illa; id est: Deus est cujus voluntati quae ipse est, haec sive illa subjecta sunt. Volens ergo sive velle dicitur Deus secundum essentiam cujus voluntas essentia est sempiterna et immutabilis (licet ea varientur et transeant, quae ei subjecta sunt), quae non potest esse injusta vel mala, quia Deus est.
 
@@ -1957,7 +1956,7 @@ Quibus modis accipitur Dei voluntas.
 ### Quod secundum figuram dicitur voluntas Dei praeceptio, prohibitio, consilium, permissio, operatio; et ideo pluraliter dicit Scriptura voluntates.
 
 
-[0643] {#pl.192.0643}
+[643] {#pl.192.643}
 Quod secundum figuram dicitur voluntas Dei praeceptio, prohibitio, consilium, permissio, operatio; et ideo pluraliter dicit Scriptura voluntates.
 7. Aliquando vero secundum quamdam figuram dicendi voluntas Dei vocatur, quod secundum proprietatem non est voluntas ejus: ut praeceptio, prohibitio, consilium, nec non praemissio et operatio. Ideoque pluraliter aliquando Scriptura voluntates Dei pronuntiat. Unde Propheta, psal. 110: Magna opera Domini, exquisita in omnes voluntates ejus; cum non sit nisi una voluntas Dei quae ipse est, pluraliter tamen dicit voluntates, quia voluntas Dei variis modis ac pro diversis accipitur, ut dictum est. Ita etiam idem propheta propter multos effectus misericordiae et justitiae pluraliter dicit, psal. 88: Misericordias Domini in aeternum cantabo. Et psal. 18: Justitiae Domini rectae, laetificantes corda; cum tamen in Deo una sit misericordia, una justitia, et una eademque sit misericordia quae justitia, scilicet divina usia.
 
@@ -1980,7 +1979,7 @@ De permissione et operatione, ubi dicantur Dei voluntas.
 ### Quinque supra sunt proposita quae dicuntur secundum tropum, et ideo distinguat lector ubique pro quo eorum accipitur voluntas.
 
 
-[0644] {#pl.192.0644}
+[644] {#pl.192.644}
 Quinque supra sunt proposita quae dicuntur secundum tropum, et ideo distinguat lector ubique pro quo eorum accipitur voluntas.
 12. Quinque ergo supra posita sunt quae dicuntur secundum tropum Dei voluntas, quia signa sunt divinae voluntatis, quae una est et immutabilis, scilicet Dei beneplacitum. Ideoque diligenter distinguat lector ubi de voluntate Dei Scriptura commemorat, juxta quem modum accipi oporteat, utrum pro beneplacito Dei an pro aliquo signorum ejus. Magna enim est adhibenda discretio in cognitione divinae voluntatis, quia et beneplacitum Dei est voluntas ejus, et signum beneplaciti ejus dicitur voluntas ejus. Sed beneplacitum ejus aeternum est, signum vero beneplaciti ejus non, et consonat rerum effectibus beneplacitum ipsius, et ipsi effectus rerum ab illo non discordant. Fit enim omne quod beneplacito vult fieri; et omne quod non vult fieri, nequaquam fit. Non ita autem est de signis, quia praecepit Deus multis ea quae non faciunt, et prohibet quae non cavent, et consulit quae non implent.
 
@@ -1999,7 +1998,7 @@ Quomodo intelligendum sit illud: Qui vult omnes homines salvos fieri.
 ### Utrum mala Dei voluntate fiant, an eo nolente.
 
 
-[0645] {#pl.192.0645}
+[645] {#pl.192.645}
 Utrum mala Dei voluntate fiant, an eo nolente.
 4. Ideoque, cum constet omnia bona quae fiunt ejus fieri voluntate, quae si fieri nollet nullatenus fierent, recte quaeri solet utrum et mala omnia quae fiunt, id est, peccata, Dei fiant voluntate, an nolente eo fiant. Super hoc diversi varia sentientes sibi contradicere inveniuntur. Alii enim dicunt quod Deus vult mala esse vel fieri, non tamen vult mala. Alii vero quod nec vult mala esse nec fieri. In hoc tamen conveniunt et hi et illi, quod utique fatentur Deum mala non velle. Utrique vero rationibus et auctoritatibus innituntur ad muniendam suam assertionem.
 
@@ -2010,7 +2009,7 @@ Quare dicunt quidam Deum velle mala esse vel fieri.
 ### Hic ponit rationes illorum qui dicunt Dei voluntate non fieri mala vel non esse.
 
 
-[0646] {#pl.192.0646}
+[646] {#pl.192.646}
 Hic ponit rationes illorum qui dicunt Dei voluntate non fieri mala vel non esse.
 6. Illi vero qui dicunt Dei voluntate mala non fieri vel non esse, inductionibus praemissis ita respondent, dicentes Deum nec velle mala fieri, nec velle non fieri; vel nolle fieri, sed tantum non velle fieri. Si enim vellet ea fieri vel esse, faceret utique ea fieri vel esse; et ita esset auctor malorum: non est autem auctor malorum, ut sanctorum protestantur auctoritates; non ergo ejus voluntate fiunt mala. Item, si nollet mala fieri, vel vellet non fieri, et tamen fierent, omnipotens non esset, cum ejus voluntas humanae voluntatis effectu impediretur. Ideoque non concedunt Deum velle mala fieri, ne malorum auctor intelligatur; nec concedunt eum velle mala non fieri, ne impotens esse videatur; sed tantum dicunt eum non velle mala fieri, ut non auctor, sed permissor malorum monstretur. Unde et Evangelista, Joan. 1, ubi ostendit Deum auctorem esse omnium bonorum dicens: Omnia per ipsum facta sunt, consequenter malorum auctorum esse negat dicens: Et sine ipso factum est nihil, id est, peccatum. Non dixit per cum factum esse, vel eo nolente et invito, sed tantum sine eo, id est, sine ejus voluntate, quia non ejus voluntate fit peccatum. Non ergo Deo volente vel nolente, sed non volente, fiunt mala; quia non subest Dei voluntati ut malum fiat vel non fiat, sed ut fieri sinat, quia bonum est sinere mala fieri: et utique volens sinit non volens mala, sed volens sinere sinti ut ipsa fiant, quia nec mala sunt bona, nec ea fieri vel esse bonum est.
 
@@ -2025,7 +2024,7 @@ Quadripartita boni acceptio.
 ### Quod mala universitati valent, et facientibus sua propria, vel patientibus aliena prosunt, electis tamen.
 
 
-[0647] {#pl.192.0647}
+[647] {#pl.192.647}
 Quod mala universitati valent, et facientibus sua propria, vel patientibus aliena prosunt, electis tamen.
 9. Hinc patet quod ex malis quae fiunt aliquod provenit bonum, dum bona magis placent et laudabiliora existunt. Ipsis etiam facientibus, ex malis quae faciunt interdum bona proveniunt, si secundum propositum vocati sunt sancti. Talibus enim, ut ait Aug., tom. 7, in lib. de Correctione et Gratia, c. 9, usque adeo Deus omnia cooperatur in bonum, ut si qui horum deviant et exorbitant, etiam hoc ipsum eis faciat proficere in bonum; quia humiliores redeunt, atque doctiores, ut Petrus. Illa etiam mala quae ab iniquis fideles pie perferunt, ut ait Aug., in lib. de Trin., ipsis utique prosunt, vel ad delenda peccata, vel ad exercendam probandamque justitiam, vel ad demonstrandam hujus vitae miseriam. Ideoque et Job Dei manum, et Apostolus Satanae stimulum sensit; et uterque bene profecit, quia malum bene portavit.
 
@@ -2044,7 +2043,7 @@ Aliter probat quod Deo auctore non fiunt mala.
 ### Objectio quorumdam sophistica, qua probare nituntur ex Deo esse quod mala fiant.
 
 
-[0648] {#pl.192.0648}
+[648] {#pl.192.648}
 Objectio quorumdam sophistica, qua probare nituntur ex Deo esse quod mala fiant.
 13. Jam sufficienter ostensum est quod Deo auctore non fiunt mala. Quidam tamen sophistice incedentes, et ideo Deo odibiles, probare conantur ex Deo auctore esse quod mala fiunt, hoc modo: Quod mala fiunt, verum est: omne autem verum quod est, a veritate est, quae Deus est; a Deo ergo est quod mala fiunt. Quod autem omne verum a Deo sit, confirmant auctoritate Aug., in lib. 83 Quaest., q. 1, ita dicentis: Omne verum a veritate verum est: est autem veritas Deus; Deum ergo habet auctorem omne verum. Est autem verum quod mala fiunt vel sunt, Deo ergo auctore est quod sunt vel fiunt mala.
 
@@ -2063,14 +2062,14 @@ DISTINCTIO XLVII. QUOD VOLUNTAS DEI SEMPER IMPLETUR DE HOMINE, QUOCUMQUE SE VERT
 ### Hic aperit, dicens diversis modis supra accipi Dei voluntatem.
 
 
-[0649] {#pl.192.0649}
+[649] {#pl.192.649}
 Hic aperit, dicens diversis modis supra accipi Dei voluntatem.
 2. Verum, ut supra diximus, voluntas Dei diversis modis accipitur; quae diversitas in praedictis verbis si diligenter notetur, nihil ibi contradictionis reperitur. Ubi enim dicit non fieri praeter ejus voluntatem etiam quod fit contra ejus voluntatem, quae Deus est et sempiterna est, ejus signa praedictis verbis intelligi voluit, id est, prohibitionem et permissionem. Multa enim fiunt contra Dei praeceptum vel prohibitionem, quae tamen non fiunt praeter ejus permissionem. Ipsius namque permissione omnia fiunt mala, quae tamen praeter ejus voluntatem sempiternam fiunt, sicut Aug., tom. 8, dicit super illum locum psal. 16: Ut non loquatur os meum opera hominum. Opera enim hominum dicit ea quae mala sunt, quae praeter Dei voluntatem fiunt, quae ipse est; sed non praeter ejus permissionem, quae ipse non est. Appellatur tamen ipsa Dei voluntas, quia Deus volens sinit mala fieri. Fiunt et contra ejus praeceptionem vel prohibitionem, sed non contra ejus voluntatem, quae ipse est; nisi dicantur contra eam fieri quae praeter eam fiunt. Contra eam quippe nihil ita fit, ut velit fieri quod non fiat, vel nolit et fiat; quod evidenter ibi Aug. notavit, ubi ait: Quantum ad ipsos attinet, quod Deus noluit fecerunt; quantum vero ad omnipotentiam Dei, nullo modo id facere valuerunt. Ac si diceret: Fecerunt contra Dei praeceptum quod appellatur voluntas, sed non fecerunt contra Dei voluntatem omnipotentem; quia hoc non valuerunt, illud valuerunt: et ita per hoc quod fecerunt contra Dei voluntatem, id est, praeceptum, de ipsis facta est voluntas ejus, id est, impleta est voluntas ejus sempiterna, qua eos damnari volebat. Unde Gregorius, super Genes: Multi voluntatem Dei peragunt, unde mutare contendunt, et consilio ejus resitentes obsequuntur; quia hoc ejus dispositioni militant, quae per humanum studium resultat. Hic aperte ostenditur, quia dum mali consilio ac praecepto Dei resistunt, quod voluntas Dei appellatur, ea faciunt unde voluntas ejus, quae ipse est, impletur, quae dispositio vel beneplacitum vocatur. Nam, ut ait Aug., tom. 3, cap. 102, in Ench.: Quantaelibet sint voluntates angelorum et hominum bonorum vel malorum, vel illud quod Deus, vel aliud volentium quam Deus, omnipotentis voluntas semper invicta est, quae mala esse nunquam potest, sive etiam dum mala irrogat justa est; et profecto quae justa est, mala non est. Deus ergo omnipotens sive per misericordiam cujus vult miseretur, sive per judicium quem vult obdurat, nec inique aliquid facit, nec nisi volens quidquam facit, et omnia quaecumque vult facit.
 
 ### Summatim perstringit sententiam praedictorum, addens quare Deus praecepit omnibus bona facere et mala vitare, cum non velit hoc ab omnibus impleri.
 
 
-[0650] {#pl.192.0650}
+[650] {#pl.192.650}
 Summatim perstringit sententiam praedictorum, addens quare Deus praecepit omnibus bona facere et mala vitare, cum non velit hoc ab omnibus impleri.
 3. Ex praedictis liquet quod voluntas Dei, quae ipse est, semper invicta est, nec in aliquo cassatur, sed per omnia impletur. Consilium vero ejus et praeceptio, sive prohibitio, non ab omnibus implentur quibus proposita et data sunt. Neque ideo praecepit omnibus bona, vel prohibuit mala, vel consuluit optima, quod vellet ab omnibus bona quae praecepit fieri, vel mala quae prohibuit vitari (si enim vellet, utique et fierent, quia in nullo potest ab homine superari vel impediri ejus voluntas), sed ut justitiam suam hominibus ostenderet, et mali essent inexcusabiles; denique ut boni ex obedientia gloriam, mali ex inobedientia poenam sortirentur, sicut utrisque ab aeterno praeparavit. Ea ergo quae omnibus praecepit vel prohibuit, a quibusdam voluit fieri vel vitari, sed non ab omnibus; et quaedam personaliter praecepit, et in veteri, et in nova lege, quae ab eis quibus praecepit fieri noluit; ut Abrahae de immolatione filii, et in Evangelio quibusdam curatis quibus praecepit ne cui dicerent.
 
@@ -2086,7 +2085,7 @@ Quod bona Dei voluntas mala hominum voluntate impletur, ut in passione Christi c
 Oppositio.
 
 
-[0651] {#pl.192.0651}
+[651] {#pl.192.651}
 3. Sed ad hoc opponitur sic: Si voluit Deus ut Christus pateretur, voluit utique ut pateretur a Judaeis, vel non. Si voluit ut non pateretur a Judaeis, cum passus sit, factum est itaque quod voluit Deus non fieri. Si autem voluit eum pati a Judaeis, ergo voluit eum occidi a Judaeis: voluit itaque ut Judaei occiderent eum. Ad quod respondentes, dicimus simpliciter concedendum esse quod Deus voluit Christum pati et mori; quia ejus passio bonum fuit, et causa nostrae salutis. Cum autem dicitur: Volebat eum pati vel occidi a Judaeis, hic distinguendum est: Si enim intelligitur sic: Volebat eum sustinere passionem sive crucifixionem a Judaeis illatam, verus est sensus; si vero intelligitur sic: Volebat ut Judaei occiderent eum, falsum est. Non enim volebat Deus actionem Judaeorum quae mala erat, sed volebat passionem bonam; et haec voluntas per malas Judaeorum voluntates impleta est, unde Augustinus in Enchiridio, c. 101: Deus quasdam voluntates suas utique bonas implet per malorum hominum voluntates malas: sicut per malevolos Judaeos bona voluntate Patris Christus pro nobis occisus est; quod tantum bonum fuit, ut apostolus Petrus, quando id fieri nolebat, Satanas ab ipso qui occisus est diceretur. Ecce manifeste habes magnum bonum fuisse quod Christus occisus est; et hoc bonum quia Petrus nolebat, ideo redargutus est.
 
 ### Utrum placuerit viris bonis quod Christus pateretur; placuit quidem intuitu nostrae redemptionis, sed non ipsius cruciatus.
@@ -2096,7 +2095,7 @@ Utrum placuerit viris bonis quod Christus pateretur; placuit quidem intuitu nost
 ### Quomodo sentiendum sit de passionibus sanctorum, an velle an nolle debeamus.
 
 
-[0652] {#pl.192.0652}
+[652] {#pl.192.652}
 Quomodo sentiendum sit de passionibus sanctorum, an velle an nolle debeamus.
 5. Si vero quaeritur utrum eodem modo sentiendum sit de passionibus et martyriis sanctorum, dicimus aliquam esse differentiam inter passionem capitis et membrorum. Christi namque passio causa est nostrae salutis, quod non est passio alicujus sancti. Nullius enim passione redempti sumus nisi Christi. Profuerunt quidem non modo eis qui passi sunt, verum etiam aliis fidelibus ipsorum passiones, verumtamen nostra redemptio non sunt; hoc enim passio illius sola potuit qui Deus est et homo. Illius ergo passionem credentium piae mentes voluerunt et optaverunt fieri sicut futurum credebant; passionem vero sanctorum possumus velle et nolle, et utrumque bona voluntate si rectos nobis proponamus fines. Cui enim placuit Pauli passio eo fine, quia praemium ejus per hoc auctum et paratum cernebat, bonam videtur habuisse voluntatem, quae voluntati ejus congruebat, quia cupiebat dissolvi et esse cum Christo. Qui autem voluit eum declinare passionem et effugere manus iniquorum compassione pietatis, et ille habuit bonam voluntatem; unde August. in Ench., c. 101: Bonae apparebant voluntates piorum fidelium qui nolebant apostolum Paulum Hierusalem pergere, ne ibi pateretur mala quae Agabus praedixerat; et tamen hoc illum Deus pati volebat pro annuntianda fide Christi, exercens martyrem Christi: neque ipse bonam voluntatem suam implevit per Christianorum voluntates bonas, sed per Judaeorum malas; et ad eum potius pertinebant qui nolebant quod volebat, quam illi per quos volentes factum est quod volebat, quia idipsum mala voluntate fecerunt quod Deus bona voluntate voluit. Ita et in passione Christi factum est, quod enim Deus voluit, hoc idem Judaei et diabolus; sed illi mala voluntate, Deus vero bona voluntate, scilicet, ut Christus moreretur. Verumtamen illi actum voluerunt, quem Deus non voluit.
 
@@ -2106,7 +2105,7 @@ LIBER SECUNDUS. DE RERUM CORPORALIUM ET SPIRITUALIUM CREATIONE ET FORMATIONE, AL
 ### DISTINCTIO PRIMA. UNUM ESSE RERUM PRINCIPIUM OSTENDIT; NON PLURA, UT QUIDAM PUTAVERUNT.
 
 
-[0651] {#pl.192.0651}
+[651] {#pl.192.651.2}
 DISTINCTIO PRIMA. UNUM ESSE RERUM PRINCIPIUM OSTENDIT; NON PLURA, UT QUIDAM PUTAVERUNT.
 1. Creationem rerum insinuans Scriptura, Deum esse creatorem initiumque temporis atque omnium visibilium vel invisibilium creaturarum in primordio sui ostendit, dicens, Gen. 1: In principio creavit Deus coelum et terram. His etenim verbis Moyses Spiritu Dei afflatus, in uno principio a Deo creatore mundum factum refert, elidens errorem quorumdam plura sine principio fuisse principia opinantium. Plato namque tria initia existimavit, Deum scilicet, exemplar, et materiam, et ipsam increatam sine principio, et Deum quasi artificem non creatorem. Creator enim est qui de nihilo aliquid facit. Et creare proprie est de nihilo aliquid facere; facere vero non modo de nihilo aliquid operari, sed etiam de materia. Unde et homo et angelus dicitur aliqua facere, sed non creare; vocaturque factor sive artifex, sed non creator. Hoc enim nomen soli Deo proprie congruit, qui de nihilo quaedam, et de aliquo aliqua facit. Ipse est ergo creator et opifex et factor, sed creationis nomen sibi proprie retinuit, alia vero etiam creaturis communicavit. In Scriptura tamen saepe creator accipitur tanquam factor, et creare tanquam facere sine distinctione significationis.
 
@@ -2114,13 +2113,13 @@ DISTINCTIO PRIMA. UNUM ESSE RERUM PRINCIPIUM OSTENDIT; NON PLURA, UT QUIDAM PUTA
 Quod haec verba, scilicet, agere et facere, et hujusmodi, non dicuntur de Deo secundum eam rationem qua dicuntur de creaturis.
 
 
-[0652] {#pl.192.0652}
+[652] {#pl.192.652.2}
 2. Verumtamen sciendum est haec verba, scilicet, creare, facere, agere, et alia hujusmodi, de Deo non posse dici secundum eam rationem qua dicuntur de creaturis. Quippe cum dicimus eum aliquid facere, non aliquem in operando motum illi inesse intelligimus, vel aliquam in laborando passionem, sicut nobis solet accidere; sed ejus sempiternae voluntatis novum aliquem significamus effectum, id est, aeterna ejus voluntate aliquid noviter existere. Cum ergo aliquid dicitur facere, tale est ac si dicatur juxta ejus voluntatem, vel per ejus voluntatem, aliquid noviter contingere vel esse; ut in ipso nihil novi contingat, sed novum aliquid, sicut in ejus aeterna voluntate fuerat, fiat sine aliqua motione vel sui mutatione. Nos vero operando mutari dicimur, quia movemur; non enim sine motu aliquid facimus. Deus ergo aliquid agere vel facere dicitur, quia causa est rerum noviter existentium, dum ejus voluntate res novae esse incipiunt, quae ante non erant, absque ipsius agitatione; ut actus proprie dici non queat, cum videlicet actus omnis in motu consistat, in Deo autem motus nullus est. Sicut ergo ex calore solis aliqua fieri contingit, nulla tamen in ipso vel in ejus calore facta motione vel mutatione: ita ex Dei voluntate nova habent esse sine mutatione auctoris, qui est unum, et solum, et omnium principium. Aristoteles vero posuit principia, scilicet materiam et speciem, et tertium operatorium dictum; mundum quoque semper esse et fuisse.
 
 ### Quod catholicum est docet.
 
 
-[0653] {#pl.192.0653}
+[653] {#pl.192.653}
 Quod catholicum est docet.
 3. Horum ergo et similium errorem Spiritus sanctus evacuans, veritatisque disciplinam tradens, Deum in principio temporum mundum creasse, et ante tempora aeternaliter extitisse significat, ipsius aeternitatem et omnipotentiam commendans, cui voluisse, facere est; quia, ut praediximus, ex ejus voluntate et bonitate res novae existunt. Credamus ergo rerum creatarum coelestium, terrestrium, visibilium vel invisibilium causam non esse nisi bonitatem Creatoris, qui est Deus unus et verus. Cujus tanta est bonitas, ut summe bonus beatitudinis suae qua aeternaliter beatus est, alios velit esse participes, quam videt et communicari posse, et minui omnino non posse. Illud ergo bonum quod ipse erat, et quo beatus erat, sola bonitate, non necessitate, aliis communicari voluit, quia summe boni erat prodesse velle, et omnipotentissimi nocere non posse.
 
@@ -2147,7 +2146,7 @@ Sicut factus est homo ut serviret Deo, sic mundus ut serviret homini.
 ### Quomodo dicitur aliquando in Scriptura: Homo factus est propter reparationem angelici casus.
 
 
-[0654] {#pl.192.0654}
+[654] {#pl.192.654}
 Quomodo dicitur aliquando in Scriptura: Homo factus est propter reparationem angelici casus.
 9. De homine quoque in Scriptura interdum reperitur quod factus sit propter reparationem angelica ruinae, quod non ita est intelligendum quasi non fuisset homo factus si non peccasset angelus, sed quia inter alias causas, scilicet, praecipuas, haec etiam nonnulla causa extitit. Nostra ergo sunt superiora et aequalia. Nostra etiam sunt inferiora, quia ad serviendum nobis facta.
 
@@ -2162,7 +2161,7 @@ Post sacramentum Trinitatis de creatura tripartita agendum est, et de digniori, 
 ### DISTINCTIO II. QUAE CONSIDERANDA SUNT DE ANGELICA NATURA.
 
 
-[0655] {#pl.192.0655}
+[655] {#pl.192.655}
 DISTINCTIO II. QUAE CONSIDERANDA SUNT DE ANGELICA NATURA.
 1. De angelica itaque natura haec primo consideranda sunt: quando creata fuerit, et ubi, et qualis facta sit dum primum conderetur. Deinde qualis effecta aversione quorumdam et conversione quorumdam. De excellentia quoque, et ordinibus, et donorum differentia, et de officiis ac nominibus, aliisque pluribus aliqua dicenda sunt.
 
@@ -2185,7 +2184,7 @@ Quod simul cum tempore et cum mundo coepit corporalis et spiritualis creatura.
 ### Ubi angeli mox creati fuerint; in empyreo scilicet, quod statim factum repletum est angelis.
 
 
-[0656] {#pl.192.0656}
+[656] {#pl.192.656}
 Ubi angeli mox creati fuerint; in empyreo scilicet, quod statim factum repletum est angelis.
 6. Jam est ostensum quando creata fuerit angelica natura; nunc autem attendendum est ubi facta fuerit. Testimoniis quarumdam auctoritatum evidenter monstratur angelos ante casum fuisse in coelo, et inde corruisse quosdam propter superbiam; alios vero qui non peccaverunt illic perstitisse. Unde Dominus in Evangelio ait, Luc. 10: Videbam Satanam tanquam fulgur de coelo cadentem; nec appellatur hoc coelum firmamentum quod secunda die factum est, sed coelum splendidum quod dicitur empyreum, id est, igneum a splendore, non a calore; quod statim factum angelis est repletum, quod est supra firmamentum: et illud empyreum quidam expositorum sacrae Scripturae nomine coeli intelligi volunt, ubi Scriptura dicit: In principio creavit Deus coelum et terram. Coelum, inquit Strabus, non visibile firmamentum hic appellat, sed empyreum, id est, igneum vel intellectuale; quod non ab ardore, sed a splendore dicitur, quod statim factum repletum est angelis. Unde Job 38: Ubi eras, cum me laudabant astra matutina? etc. De hoc quoque Beda ita ait: Hoc superius coelum quod a volubilitate mundi secretum est, mox ut creatum est, sanctis angelis impletum est, quos in principio cum coelo et terra conditos testatur Dominus dicens: Ubi eras, cum me laudabant astra matutina, et jubilarent omnes filii Dei. Astra matutina et filios Dei eosdem angelos Dei vocat. Coelum enim in quo posita luminaria, non in principio, sed secunda die factum est. Ex his liquet quod in empyreo omnes angeli fuerunt ante quorumdam ruinam, simulque creati sunt angeli cum coelo empyreo, et cum informi materia omnium corporalium.
 
@@ -2200,7 +2199,7 @@ Quomodo dicat Lucifer secundum Isaiam: Ascendam in coelum, et ero similis Altiss
 ### DISTINCTIO III. QUALES FACTI FUERINT ANGELI, ET QUOD QUATUOR EIS ATTRIBUTA SUNT IN IPSO INITIO SUAE CONDITIONIS.
 
 
-[0657] {#pl.192.0657}
+[657] {#pl.192.657}
 DISTINCTIO III. QUALES FACTI FUERINT ANGELI, ET QUOD QUATUOR EIS ATTRIBUTA SUNT IN IPSO INITIO SUAE CONDITIONIS.
 1. Ecce ostensum est ubi angeli fuerint mox ut creati sunt. Nunc consequens est investigare quales facti fuerunt in ipso primordio suae conditionis; et quatuor quidem angelis videntur esse attributa in initio subsistentiae suae, scilicet, essentia simplex, id est, indivisibilis et immaterialis, et discretio personalis, et per rationem naturaliter insitam intelligentia, memoria et voluntas sive dilectio, liberum quoque arbitrium, id est, libera inclinandae voluntatis sive ad bonum, sive ad malum facultas. Poterant enim per liberum arbitrium sine violentia et coactione ad utrumlibet propria voluntate deflecti.
 
@@ -2220,7 +2219,7 @@ An boni vel mali, justi vel injusti creati sint angeli, et an aliqua mora fuerit
 Opinio quorumdam dicentium angelos in malitia creatos, et sine omni mora ruisse.
 
 
-[0658] {#pl.192.0658}
+[658] {#pl.192.658}
 5. Putaverunt enim quidam angelos qui ceciderunt creatos esse malos, et non libero arbitrio in malitiam declinasse, sed etiam in malitia a Deo factos esse; nec aliquam fuisse moram inter creationem et lapsum, sed ab initio apostatasse; alios vero creatos fuisse plene beatos. Qui opinionem suam muniunt auctoritate Aug., lib. 1, c. 16, super Genes., ita dicentis: Non frustra potest putari ab initio temporis diabolum cecidisse, nec cum sanctis angelis pacatum aliquando vixisse et beatum, sed mox apostatasse; unde Dominus ait Joan. 1: Ille homicida erat ab initio, et in veritate non stetit; ut intelligamus quia in veritate non stetit ex quo creatus est, qui staret si stare voluisset. Item in eodem, lib. 1, c. 19 in fine, et initio 20: Non frustra, inquit, putandum est ab ipso initio temporis vel conditionis suae diabolum cecidisse, et nunquam in veritate stetisse; unde quidam in hanc malitiam libero arbitrio non esse flexum, sed in hac a Deo putant esse creatum, secundum illud beati Job, 40: Hoc est initium figmenti Dei quod fecit Deus, ut illudatur ab angelis ejus 4 . Et Propheta ait, ps. 103: Draco iste quem formasti ad illudendum ei. Tanquam primo factus sit malus invidus et diabolus, nec voluntate depravatus. His aliisque testimoniis utuntur qui dicunt angelos qui ceciderunt creatos fuisse malos, et sine mora corruisse; eos vero qui perstiterunt, perfectos et beatos fuisse creatos astruunt auctoritate Augustini, qui super Genes., dicit per coelum significari creaturam spiritualem, quae ab exordio quo facta est beata est semper.
 
 ### Aliorum sententia probabilis, qui dicunt omnes angelos creatos esse bonos, et aliquam morulam fuisse inter creationem et lapsum.
@@ -2234,7 +2233,7 @@ Probationem Augustini contra illos inducit qui dicunt angelos factos malos; verb
 ### Quomodo intelligenda sint verba praemissa Domini disserit, evidenter tradens angelos esse creatos bonos, et post creationem cecidisse.
 
 
-[0659] {#pl.192.0659}
+[659] {#pl.192.659}
 Quomodo intelligenda sint verba praemissa Domini disserit, evidenter tradens angelos esse creatos bonos, et post creationem cecidisse.
 8. Deinde qualiter verba Domini quae supra posuit accipienda sint Aug. aperit, ubi etiam sua quae praedixit verba determinat, evidenter dicens angelos bonos fuisse creatos, et post creationem, interposita aliqua morula, cecidisse, ita inquiens, lib. 11, c. 23: Quod putatur diabolus nunquam in veritate stetisse, nunquam beatam vitam duxisse, sed ab initio cecidisse: non sic accipiendum est, ut malus a bono Deo creatus esse putetur, quasi ab initio non cecidisse diceretur. Non enim cecidit, si talis, scilicet, malus factus est; a quo enim caderet? Factus ergo prius, statim a veritate se avertit, propria potestate delectatus, beataeque vitae dulcedinem non gustavit, quam acceptam non fastidivit, sed nolendo accipere amisit. Sui ergo casus praescius esse non potuit, quia sapientia fructus est pietatis. Continuo autem ut factus est cecidit; non ab eo quod accepit, sed ab eo quod acciperet si Deo subdi voluisset. Ecce hic aperte declarat angelos bonos creatos fuisse, et post creationem cecidisse; et fuit ibi aliqua morula, licet brevissima. Quod Origenes confirmat super Ezech., dicens, tom. 2, hom. 1: Serpens hostis contrarius veritati, non tamen a principio, nec statim supra pectus et ventrem suum ambulavit: sicut Adam et Eva non statim peccaverunt, ita et serpens aliqnando fuit non serpens cum in paradiso deliciarum moraretur; Deus enim malitiam non fecit. Ecce aperte dicit post creationem, interposita morula, cecidisse. Ideoque illa verba sic accipienda videntur: Homicida erat ab initio vel mendax, id est, statim post initium, quando sibi aequalitatem Dei promisit, et seipsum occidit, qui homo dicitur in Evangelio; nec in veritate stetit, quia in ea non fuit, sed ab initio temporis, id est, statim post initium temporis apostatavit. Potest etiam et sic accipi illud: Ab initio homicida fuit vel mendax, id est, ex quo homo fuit conditus, quem per invidiam in mortem praecipitavit et fallaciter seduxit. Ex praedictis ergo liquet angelos bonos omnes esse creatos, et post creationem quosdam cecidisse a bono quod habuissent si perstitissent.
 
@@ -2245,7 +2244,7 @@ Quod triplex fuit sapientia in angelis ante casum vel confirmationem.
 ### An aliquam Dei habuerint dilectionem vel sui invicem.
 
 
-[0660] {#pl.192.0660}
+[660] {#pl.192.660}
 An aliquam Dei habuerint dilectionem vel sui invicem.
 10. Solet etiam quaeri utrum aliquam Dei vel sui dilectionem invicem habuerint, ut memoriam, intellectum et ingenium, qua Deum et se aliquatenus diligebant, per quam tamen non merebantur.
 
@@ -2268,7 +2267,7 @@ Responsio ad id quod quaerebatur an angeli essent creati perfecti aut imperfecti
 ### Quod tribus modis dicitur perfectum, secundum tempus, secundum naturam, et universaliter perfectum.
 
 
-[0661] {#pl.192.0661}
+[661] {#pl.192.661}
 Quod tribus modis dicitur perfectum, secundum tempus, secundum naturam, et universaliter perfectum.
 5. Dicitur namque perfectum tribus modis: est enim perfectum secundum tempus, et perfectum secundum naturam, et est universaliter perfectum. Secundum tempus perfectum est quod habet quidquid tempus requirit, et convenit secundum tempus haberi, et hoc modo angeli erant perfecti ante confirmationem vel lapsum. Secundum naturam perfectum est quod habet quidquid debitum est vel expedit naturae suae ad glorificationem, et hoc modo perfecti fuerunt angeli post confirmationem, et erunt sancti post resurrectionem. Universaliter et summe perfectum est, cui nihil unquam deest, et a quo universa proveniunt bona, quod est solius Dei. Prima ergo perfectio est naturae conditae, secunda naturae glorificatae, tertia naturae increatae.
 
@@ -2292,7 +2291,7 @@ Qua gratia indigebat angelus, et qua non.
 ### An sit imputandum illis qui aversi sunt.
 
 
-[0662] {#pl.192.0662}
+[662] {#pl.192.662}
 An sit imputandum illis qui aversi sunt.
 5. Ideoque a quibusdam dici solet non esse imputandum illis qui aversi sunt et non conversi, quia sine gratia converti non poterant; sed illa non est eis data, nec culpa illorum fuit quod non est data, quia in eis nulla culpa adhuc praecesserat. Ad hoc dici potest quoniam quibus apposita est gratia non fuit ex meritis eorum, alioquin jam non esset gratia, si ex merito quod esset ante gratiam daretur.
 
@@ -2311,7 +2310,7 @@ DISTINCTIO VI. QUOD DE MAJORIBUS ET MINORIBUS QUIDAM CECIDERUNT, INTER QUOS UNUS
 ### Unde et quo dejectus fuerit merito suae superbiae.
 
 
-[0663] {#pl.192.0663}
+[663] {#pl.192.663}
 Unde et quo dejectus fuerit merito suae superbiae.
 2. Et tantae superbiae merito de coelo, id est, de empyreo, in quo cum aliis fuerat, dejectus est in istum caliginosum aerem cum omnibus suae pravitatis consortibus. Nam, ut Joannes ait in Apocalypsi, c. 12, draco de coelo cadens secum traxit tertiam partem stellarum, quia Lucifer ille aliis major non solus cecidit, sed cum eo alii multi qui ei in malitia consenserunt, eosque cadentes hujus caliginosi aeris habitaculum excepit. Et hoc ad nostram probationem factum est, ut sit nobis exercitationis causa, unde Apostolus, Eph. 6: Colluctatio est nobis adversus principes et potestates mundi hujus, et adversus rectores harum tenebrarum, contra spiritualia nequitiae in coelestibus, quia daemones, qui sunt spirituales et nequam, in hoc turbulento aere nobis propinquo, quod coelum appellatur, habitant. Unde et diabolus princeps aeris (alias mundi ) dicitur, Joan. 14.
 
@@ -2334,7 +2333,7 @@ Quidam putant Luciferum esse in inferno relegatum ex quo tentavit Christum et vi
 ### Quod Lucifer non habet potestatem quam habebit in tempore Antichristi.
 
 
-[0664] {#pl.192.0664}
+[664] {#pl.192.664}
 Quod Lucifer non habet potestatem quam habebit in tempore Antichristi.
 7. Sed sive in infernum demersus sit sive non, credibile est eum non habere potestatem accedendi ad nos, quam habebit in tempore Antichristi; in quo fraudulenter ac violenter operabitur, et ideo forte dicitur tunc solvendus, quia tunc dabitur ei potestas a Deo tentandi homines, quam modo non habet.
 
@@ -2357,7 +2356,7 @@ Quod boni post confirmationem liberius arbitrium habent quam ante.
 ### Quod post confirmationem angeli non possint ex natura peccare sicut ante; non quod debilitatum sit eorum liberum arbitrium, sed confirmatum.
 
 
-[0665] {#pl.192.0665}
+[665] {#pl.192.665}
 Quod post confirmationem angeli non possint ex natura peccare sicut ante; non quod debilitatum sit eorum liberum arbitrium, sed confirmatum.
 4. Non ergo post confirmationem angeli de natura sicut ante peccare potuerunt; non quod liberum arbitrium eorum debilitatum sit per gratiam, sed ita potius confirmatum, ut jam per illud non possit bonus angelus peccare; quod utique non est ex libero arbitrio, sed ex gratia Dei. Quod ergo Hieronymus ait: Caetera cum sint liberi arbitrii possunt flecti in utramque partem, accipi oportet secundum statum in quo creata sunt. Talis enim et homo et angelus creatus est, qui ad utrumque flecti poterat; sed postea boni angeli ita per gratiam sunt confirmati, ut peccare non possint; et mali ita in vitio obdurati, ut bene vivere nequeant. Similiter etiam illud Isid. intelligendum est: Angeli mutabiles sunt natura, immutabiles sunt gratia; quia ex natura in primordio suae conditionis mutari potuerunt ad bonum sive ad malum, sed post per gratiam ita bono addicti sunt, ut inde mutari nequeant. Ad hoc enim repugnat gratia, non natura.
 
@@ -2372,7 +2371,7 @@ Quod magicae artes virtute et scientia diaboli valent; quae virtus et scientia e
 ### Quod transgressoribus angelis non servit ad nutum materia rerum visibilium.
 
 
-[0666] {#pl.192.0666}
+[666] {#pl.192.666}
 Quod transgressoribus angelis non servit ad nutum materia rerum visibilium.
 7. Nec putandum est istis transgressoribus angelis ad nutum servire hanc visibilium rerum materiam: sed Deo potius, a quo haec potestas datur quantum incommutabilis judicat.
 
@@ -2395,14 +2394,14 @@ Quod angeli mali multa possunt per naturae vigorem, quae non possunt propter Dei
 ### DISTINCTIO VIII. UTRUM ANGELI OMNES CORPOREI SINT, QUOD QUIBUSDAM VISUM EST. QUIBUS AUGUSTINUS CONSENTIRE VIDETUR, DICENS ANGELOS OMNES ANTE CASUM HABUISSE CORPORA TENUIA ET SPIRITUALIA: SED IN CASU MUTATA IN DETERIUS MALORUM CORPORA, UT IN EIS POSSENT PATI.
 
 
-[0667] {#pl.192.0667}
+[667] {#pl.192.667}
 DISTINCTIO VIII. UTRUM ANGELI OMNES CORPOREI SINT, QUOD QUIBUSDAM VISUM EST. QUIBUS AUGUSTINUS CONSENTIRE VIDETUR, DICENS ANGELOS OMNES ANTE CASUM HABUISSE CORPORA TENUIA ET SPIRITUALIA: SED IN CASU MUTATA IN DETERIUS MALORUM CORPORA, UT IN EIS POSSENT PATI.
 1. Solet etiam in quaestione versari apud doctos utrum angeli omnes, boni scilicet ac mali, corporei sint, id est, corpora habeant sibi unita. Quod aliqui putant, innitentes verbis Augustini, qui dicere videtur quod angeli omnes ante confirmationem vel lapsum corpora aerea habuerint de puriori ac superiore parte formata, ad faciendum habilia, non ad patiendum: et angelis bonis qui perstiterunt, talia sunt observata corpora, ut in eis possint facere, et non pati, quae tantae sunt tenuitatis, ut a mortalibus videri non valeant, nisi supervestita aliqua grossiori forma; qua assumpta videntur, depositaque videri desinunt. Angelis vero malis mutata sunt in casu corpora in deteriorem qualitatem spissioris aeris. Sicut enim a loco digniori in inferiorem locum, id est, caliginosum aerem, dejecti sunt, ita illi corpora tenuia mutata sunt et transformata in deteriora corpora et spissiora in quibus pati possint a superiori elemento, id est, ab igne. Et hoc Augustinus sensisse videtur super. Gen. ita dicens: Daemones dicuntur aerea animalia, qui corporum aereorum natura vigent; nec per mortem dissolvuntur, quia praevalet in eis elementum aptius ad faciendum quam ad patiendum. Ad patiendum enim humor et humus; ad faciendum, aer et ignis aptitudinem praebent. Transgressores vero angeli cum principe suo nunc diabolo, tunc archangelo, non mirum si post peccatum in hanc caliginem detrusi sunt. Neque etiam hoc mirum est si conversi sunt ex poena in aeream qualitatem qua possunt ab igne pati. Caliginosa tamen aeris tenere tantum permissi sunt, qui eis carcer sit usque ad tempus judicii. Ecce his verbis videtur Augustinus ita tradere quod quidam opinantur de corporibus angelorum. Hoc autem eum alii dixisse astruunt non ita sentiendo, sed opinionem aliorum referendo, quod ex ipsius verbis dijudicare volunt; quibus ait, Daemones dicuntur aerea animalia; non ait sunt; ita enim: Quidam dicebant. De habitatione vero caliginosi aeris in quem detrusi sunt non opinando, sed rei veritatem asserendo eum tradidisse dicunt, quod ipsius locutionis distinctio ostendit. Dicunt quoque plurimos catholicos tractatores in hoc convenisse atque id concorditer docuisse, quod angeli incorporei sint, nec corpora habeant sibi unita, assumant autem aliquando corpora, Deo praeparante. ad impletionem ministerii sui sibi a Deo injuncti, cademque post expletionem deponunt; in quibus corporibus hominibus apparuerunt atque locuti sunt. Et aliquando quidem locuti sunt ex persona Dei sine distinctione alicujus personae, aliquando ex persona Patris, vel Filii, sive Spiritus sancti.
 
 ### Quod Deus in corporalibus illis antiquis formis apparuit.
 
 
-[0668] {#pl.192.0668}
+[668] {#pl.192.668}
 Quod Deus in corporalibus illis antiquis formis apparuit.
 2. Nec dubitandum est Deum in corporalibus formis apparuisse hominibus, sicut Augustinus in lib. 2 de Trinitate ostendit, conferens diversa Scripturae testimonia ex quibus Deum in corporeis figuris hominibus apparuisse probat; et aliquando ex persona Dei sine distinctione, aliquando sub distinctione personarum sermonem ab eis factum esse.
 
@@ -2417,7 +2416,7 @@ Quod Deus in specie qua est Deus nunquam mortalibus apparuit.
 ### Utrum daemones intrent in corpora hominum substantialiter, an illabantur mentibus hominum.
 
 
-[0669] {#pl.192.0669}
+[669] {#pl.192.669}
 Utrum daemones intrent in corpora hominum substantialiter, an illabantur mentibus hominum.
 5. Illud etiam consideratione dignissimum videtur, utrum daemones, sive corporei sive incorporei sint, hominum substantialiter intrent corpora, eorumque animabus illabantur; an ideo intrare dicantur, quia malitiae suae ibi effectum exercent Dei permissione opprimendo atque vexando eas, vel in peccatum pro voluntate sua trahendo. Quod in homines introeant atque ab eis expulsi exeant Evangelium aperte declarat, commemorans daemonia in quosdam ingressa, et per Christum ejecta; sed utrum secundum substantiam fuerint ingressa, an propter mali effectum dicantur ingressa, non adeo perspicuum est. De hoc autem Aug., in lib. de ecclesiasticis Dogmatibus, c. 83, ait: Daemones per energicam operationem non credimus substantialiter illabi animae, sed applicatione et oppressione uniri. Illabi autem menti, illi soli possibile est qui creavit, qui natura subsistens incorporeus capabilis est suae facturae. Ecce hic videtur insinuari quod substantialiter non illabantur daemones vel introeant corda hominum. Beda quoque super illum locum Act. apostolorum, c. 5, ubi Petrus ait Ananiae: Cur tentavit Satanas cor tuum? dicit notandum quod mentem hominis juxta substantiam nihil implere possit, nisi creatrix Trinitas, quia tantummodo secundum operationem et voluntatis instinctum anima de his quae sunt creata impletur. Implet vero Satanas cor alicujus, non quidem ingrediens in eum et in sensum ejus, neque introiens aditum cordis (siquidem potestas hoc solius Dei est), sed callida et fraudulenta deceptione animam in effectum malitiae trahens per cogitationes et incentiva vitiorum quibus plenus est. Implevit ergo Satanas cor Ananiae, non intrando, sed malitiae suae virus inserendo. Idem spiritus immundus flamma virtutum de cordibus fidelium expulsus, doctoribus veritatis luctantibus venenum persecutionis infundit. His auctoritatibus ostenditur quod daemones non substantialiter intrant corda hominum, sed propter malitiae effectum; de quibus pelli dicuntur, cum nocere non sinuntur.
 
@@ -2432,7 +2431,7 @@ Quid appelletur ordo, et quae sit ratio nominis cujusque.
 ### Quod haec nomina non propter se, sed propter nos eis data sunt, quae sumpta sunt a donis gratiae quae non habent singulariter, sed excellenter, et a praecipuis nominantur.
 
 
-[0670] {#pl.192.0670}
+[670] {#pl.192.670}
 Quod haec nomina non propter se, sed propter nos eis data sunt, quae sumpta sunt a donis gratiae quae non habent singulariter, sed excellenter, et a praecipuis nominantur.
 3. Haec nomina illis non propter se, sed propter nos eis data sunt. Qui enim sibi noti sunt contemplatione, nobis innotescunt cognominatione. Et nominantur singuli ordines a donis gratiarum quae non singulariter, sed excellenter data sunt in participatione. In illa enim coelesti curia, ubi plenitudo boni est, licet quaedam data sint excellenter, nihil tamen possidetur singulariter. Omnia enim in omnibus sunt, non quidem aequaliter; quia alii aliis sublimius possident, quae tamen omnes habent. Cumque omnia dona gratiarum superiores ordines sublimius et perfectius perceperint, tamen ex praecipuis sortiti sunt vocabula, inferioribus caetera relinquentes ordinibus ad cognominationem; ut seraphin, qui ordo excellentissimus aestimatur, tam dilectionem quam cognitionem divinitatis, et caetera virtutum dona caeteris omnibus sublimius et perfectius percepit, et tamen ab excellentiori dono, id est, a charitate nomen accepit ille superior ordo. Majus enim donum est ipsa charitas, quam scientia. Item, majus est scire quam judicare; scientia namque informat judicium. Ideoque secundus ordo a secundo dono, id est, cognitione veritatis, appellatus est, scilicet cherubin: ita et de aliis intelligendum est. Assignatur ergo excellentia ordinum secundum excellentiam donorum, et tamen, sicut Gregorius, hom. 34 Evang., ait: Illa dona omnibus sunt communia. Omnes enim ardent charitate, et scientia pleni sunt: sic et de aliis. Sed superiores aliis excellentius, ut jam dictum est, ipsa acceperunt, a quibus et nominantur; unde Gregorius: In illa summa civitate quisque ordo ejus rei censetur nomine, quam plenius accepit in munere.
 
@@ -2447,7 +2446,7 @@ Utrum ordines ab initio creationis ita distincti fuerint.
 ### Utrum omnes angeli ejusdem ordinis sint aequales.
 
 
-[0671] {#pl.192.0671}
+[671] {#pl.192.671}
 Utrum omnes angeli ejusdem ordinis sint aequales.
 6. Praeterea considerari oportet utrum omnes angeli ejusdem ordinis aequales sint. Ita esse quibusdam placuit; sed non est hoc probabile, nec assertione dignum; quia Lucifer qui fuit de collegio superiorum, ipsis etiam dignior extitit, qui aliis excellentiores creati fuerant. Ex quo percipitur quod si perstitisset, in ordine superiori fuisset, et aliis ejusdem ordinis dignior extitisset. Sicut enim unus est ordo apostolorum, et alter martyrum, et tamen in apostolis alii sunt digniores, similiter et in martyribus alii aliis sunt superiores; ita et in ordinibus angelorum recte creditur esse.
 
@@ -2466,7 +2465,7 @@ Quidam dicunt secundum numerum lapsorum angelorum homines reparandos.
 ### DISTINCTIO X. AN OMNES SPIRITUS COELESTES MITTANTUR; ET PONIT DUAS OPINIONES, ET AUCTORITATES QUIBUS INNITUNTUR.
 
 
-[0672] {#pl.192.0672}
+[672] {#pl.192.672}
 DISTINCTIO X. AN OMNES SPIRITUS COELESTES MITTANTUR; ET PONIT DUAS OPINIONES, ET AUCTORITATES QUIBUS INNITUNTUR.
 1. Hoc etiam investigandum est utrum omnes illi coelestes spiritus ad exteriora nuntianda mittantur. Quidam putant aliquos in illa multitudine esse qui foras pro officio exeunt, alios qui intus semper assistunt; sicut scriptum est in Dan., c. 7: Millia millium ministrabant ei, et decies centena millia assistebant ei. Item Dion., in Hierarchia, quae sacer principatus dicitur, de praelatione spirituum ait: Superiora illa agmina ab intimis nunquam recedunt, quoniam ea quae praeeminent usum exterioris officii nunquam habent. His auctoritatibus innituntur qui angelos mitti, nisi inferiores, inficiantur.
 
@@ -2485,7 +2484,7 @@ Putant quidam Michael, Gabriel, Raphael de superiori ordine fuisse; et sunt nomi
 ### Quomodo determinent praedictas auctoritates quae videntur adversari, qui dicunt omnes angelos mitti.
 
 
-[0673] {#pl.192.0673}
+[673] {#pl.192.673}
 Quomodo determinent praedictas auctoritates quae videntur adversari, qui dicunt omnes angelos mitti.
 5. Qui autem omnes angelos mitti asserunt, praedictas auctoritates, Danielis scilicet et Dionysii, ita determinant. Dicuntur superiora agmina Deo assistere, et ab intimis nunquam recedere; non quin aliquando mittantur, sed quia rarissime ad exteriora prodeunt; neque tunc ab intimis recedunt, sed Dei praesentiae et contemplationi semper assistunt, quod etiam faciunt qui frequenter mittuntur.
 
@@ -2508,7 +2507,7 @@ Confirmat unum angelum pluribus hominibus deputari, sive simul, sive temporibus 
 ### Utrum angeli proficiant in merito vel in praemio usque ad judicium.
 
 
-[0674] {#pl.192.0674}
+[674] {#pl.192.674}
 Utrum angeli proficiant in merito vel in praemio usque ad judicium.
 4. Praeterea illud considerari oportet, utrum angeli boni in praemio vel in merito proficiant usque ad judicium. Quod in meritis proficiant atque quotidie magis ac magis mereantur, quibusdam videtur, ex eo quia quotidie hominum utilitatibus inserviunt, eorumque profectibus student. Quibus etiam nihilominus videtur, quod et in praemio proficiant, scilicet, in cognitione et dilectione Dei. Licet enim, ut aiunt, in confirmatione beatitudinem acceperint aeternam atque perfectam, augetur tamen quotidie eorum beatitudo, quia magis ac magis diligunt atque cognoscunt; et est eorum charitas, qua Deum et nos diligunt, et meritum et praemium meritorum, quia per eam et obsequia ex ea nobis impensa merentur, et in beatitudine proficiunt; et ipsa eadem est praemium, quia ea beati sunt.
 
@@ -2523,7 +2522,7 @@ Quod in hac sententia videtur Augustinus adversari Hieron.
 ### Aliorum opinio qui dicunt angelos in quibusdam praedictorum non profecisse.
 
 
-[0675] {#pl.192.0675}
+[675] {#pl.192.675}
 Aliorum opinio qui dicunt angelos in quibusdam praedictorum non profecisse.
 7. Alii autem dicunt angelos in confirmatione tanta deitatis dilectione atque notitia fuisse praeditos, ut in his ulterius non profecerint nec profecturi sint. Profecerunt tamen in scientia rerum exteriorum, sicut in cognitione sacramenti Incarnationis et hujusmodi, sed non in contemplatione deitatis, quia Trinitatem in unitate, atque unitatem in Trinitate non plenius intelligunt sive intellecturi sunt quam ab ipsa confirmatione perceperunt. Ita etiam dicunt eos in charitate non profecisse post confirmationem, quia eorum charitas postea non est aucta; et sic dicunt eos non profecisse in meritis, sed hoc quantum ad vim merendi, non quantum ad numerum meritorum. Plura enim bona fecerunt postea, quae tunc non fecerant; sed eorum charitas ex qua illa processerunt non est aucta, ex qua tantum meruerunt antequam ista adderentur, quantum postea his adjectis. Illud vero quod alii superius dicunt probabilius videtur, scilicet, quod angeli usque ad judicium in scientia et aliis proficiant.
 
@@ -2543,7 +2542,7 @@ Quod sancti tractatores videntur super hoc quasi adversa tradidisse, aliis dicen
 Quomodo per intervalla temporis res corporales conditae sint.
 
 
-[0676] {#pl.192.0676}
+[676] {#pl.192.676}
 3. Secundum hanc itaque traditionem, ordinem atque modum creationis formationisque rerum inspiciamus. Sicut supra memoratum est, in principio creavit Deus coelum, id est, angelicam naturam, sed adhuc informem ut quibusdam placet, et terram, id est, illam confusam, materiam quatuor elementorum, quam nomine terrae, ut Aug., tom. 1, lib. 1, de Gen. contra Manich., c. 7, ait, ideo appellavit Moyses, quia terra inter omnia elementa minus est speciosa, et illa inanis erat, et incomposita propter omnium elementorum commixtionem; eamdem etiam vocat abyssum, dicens: Et tenebrae erant super faciem abyssi, etc., quia confusa erat et commixta, specie distincta carens. Eadem etiam materia informis dicta est aqua super quam ferebatur Spiritus Domini, sicut superfertur fabricandis rebus voluntas artificis, quia subjacebat bonae voluntati Creatoris quod formandum perficiendumque inchoaverat; qui, sicut Dominus et conditor, praeerat fluitanti et confusae materiae, ut distingueret per species varias quando vellet, et sicut vellet. Haec ergo ideo dicta est aqua, quia omnia quae in terra nascuntur sive animalia, sive arbores, vel herbae et similia, ab humore incipiunt formari atque nutriri. His omnibus vocabulis vocata est illa informis materia, ut res ignota notis vocabulis insinuaretur imperitioribus, et non uno tantum; nam si uno tantum significaretur vocabulo, hoc esse putaretur quod consueverant homines in illo vocabulo intelligere. Sub his ergo nominibus significata est materia illa confusa et informis, quae nulla specie cerni ac tractari poterat, id est, nominibus visibilium rerum quae inde futurae erant, propter infirmitatem parvulorum, qui minus idonei sunt invisibilia comprehendere: et tunc erant tenebrae, id est, lucis absentia. Non enim tenebrae aliquid sunt, sed ipsa lucis absentia; sicut silentium non aliqua res est, sed ubi sonus non est silentium dicitur. Et nuditas non aliqua res est, sed in corpore ubi tegumentum non est nuditas dicitur; sicut et inanitas non est aliquid, sed inanis dicitur locus esse ubi non est corpus, et inanitas absentia corporis.
 
 ### Quo sensu tenebrae dicantur non esse aliquid, et quo dicantur esse aliquid.
@@ -2557,7 +2556,7 @@ Duo hic consideranda sunt: quare illa materia confusa sit dicta informis, et ubi
 ### Hic ad id quod secundo quaerebatur, respondet.
 
 
-[0677] {#pl.192.0677}
+[677] {#pl.192.677}
 Hic ad id quod secundo quaerebatur, respondet.
 6. Nunc superest quod secundo proponebatur explicare, ubi scilicet illa materia substiterit, et quantum in altitudine porrigebatur. Ad quod nihil temere asserentes, dicimus quod illa prima rerum omnium moles quando creata est, ibidem ad esse videtur prodiisse, ubi nunc formata subsistit. Eratque terreum hoc elementum in uno loco, eodemque medio, subsistens caeteris tribus in una confusione permixtis; eisdemque circumquaque in modo cujusdam nebulae oppansis, ita obvolutum erat, ut apparere non posset quod fuit. Illa vero tria in una permixtione confusa circumquaque suspensa, eousque in altum porrigebantur, quousque nunc summitas corporeae naturae pertingit. Et sicut quibusdam videtur, ultra locum firmamenti extendebatur illa moles, quae in inferiori parte spissior atque grossior erat, in superiori vero, rarior ac lenior atque subtilior existebat; de qua rariori substantia putant quidam fuisse aquas, quae super firmamentum esse dicuntur. Talis fuit mundi facies in principio, priusquam reciperet formam vel dispositionem.
 
@@ -2580,7 +2579,7 @@ Qualis fuerit lux illa, corporalis an spiritualis.
 ### Quod lux illa facta est ubi sol apparet, quae in aquis lucere poterat.
 
 
-[0678] {#pl.192.0678}
+[678] {#pl.192.678}
 Quod lux illa facta est ubi sol apparet, quae in aquis lucere poterat.
 3. Si autem quaeritur ubi est facta lux illa, cum abyssus omnem terrae altitudinem tegeret, dici potest in illis partibus facta quas nunc illustrat solis diurna lux. Nec mirum lucem in aquis posse lucere, cum etiam nautarum operatione saepius illustrentur, qui in profundum mersi, misso ex ore oleo aquas sibi illustrant, quae multo rariores fuerunt in principio quam modo sunt, quia nondum congregatae fuerant in uno loco. Facta est ergo lux illa quae vicem et locum solis tenebat, quae motu suo circumagitata noctem diemque discernebat. Ibi ergo primum lucem apparuisse verisimile est, ubi sol quotidiano cursu circumvectus apparet, ut eodem tramite lux circumcurrens, ac primo ad occasum descendens, vesperam faceret; deinde revocata ad ortum, auroram, id est, mane illustraret; et ita divisit Deus lucem et tenebras, et appellavit lucem diem, et tenebras noctem.
 
@@ -2599,7 +2598,7 @@ Cur sol factus est, si lux illa sufficiebat.
 ### Quomodo accipiendum sit illud: Dixit Deus, an sono vocis id Deus dixerit, an aliter.
 
 
-[0679] {#pl.192.0679}
+[679] {#pl.192.679}
 Quomodo accipiendum sit illud: Dixit Deus, an sono vocis id Deus dixerit, an aliter.
 7. Praeterea investigandum est quomodo accipiendum sit quod ait: Dixit Deus, utrum temporaliter, vel sono vocis illud dixerit, an alio modo. Augustinus, super Genes., lib. 1, c. 2, tradit nec temporaliter, nec sono vocis Deum locutum fuisse; quia si temporaliter, et mutabiliter. Et si corporaliter dicatur sonuisse vox Dei, nec lingua erat qua loqueretur, nec erat quem oportet et audire et intelligere. Bene ergo vox Dei, ad naturam Verbi, per quod omnia facta sunt, refertur. Dixit ergo Deus: Fiat, etc., non temporaliter, non sono vocis, sed in Verbo sibi coaeterno, id est, Verbum genuit intemporaliter in quo erat, et disposuit ab aeterno, ut fieret in tempore, et in eo factum est.
 
@@ -2619,7 +2618,7 @@ Alia praedictorum expositio.
 DISTINCTIO XIV. DE OPERE SECUNDAE DIEI, IN QUA FACTUM EST FIRMAMENTUM.
 
 
-[0680] {#pl.192.0680}
+[680] {#pl.192.680}
 1. Dixit quoque Deus: Fiat firmamentum in medio aquarum, et dividat aquas ab aquis. Divisitque aquas quae erant sub firmamento, ab his quae erant super firmamentum. Sciendum est quod illius coeli describitur hic creatio, sicut ait Beda, super Genes., in quo fixa sunt sidera; cui suppositae sunt aquae in aere et in terra, et suppositae aliae, de quibus dicitur: Qui tegis aquis superiora ejus. In medio ergo firmamentum est, id est, sidereum coelum, quod de aquis factum esse credi potest. Chrystallinus enim lapis cui magna est firmitas et perspicuitas, de aquis factus est. Si quem vero movet quomodo aquae naturae fluidae et in ima labiles super coelum possint consistere, de Deo scriptum esse meminerit: Qui ligat aquas in nubibus suis. Qui enim infra coelum ligat aquas ad tempus vaporibus nubium retentas, potest etiam super coeli sphaeram non vaporali tenuitate, sed glaciali soliditate aquas suspendere, ne labantur. Quales autem et ad quid conditae sunt, ipse novit qui condidit. Ecce ostensum est his verbis quod coelum factum sit, scilicet illud in quo sunt fixa sidera, id est, quod excedit aerem; et de qua materia, scilicet de aquis, et quales sunt aquae quae super illud coelum, scilicet ut glacies soliditate.
 
 ### Alii putant coelum illud esse igneae naturae, quibus consentit Augustinus.
@@ -2641,7 +2640,7 @@ De opere tertiae diei, quando aquae congregatae sunt in unum locum.
 ### De opere quartae diei, quando facta sunt luminaria.
 
 
-[0681] {#pl.192.0681}
+[681] {#pl.192.681}
 De opere quartae diei, quando facta sunt luminaria.
 6. Sequitur: Dixit Deus: Fiant luminaria in firmamento coeli, et dividant diem ac noctem. In praecedenti triduo disposita est universitatis hujus mundi machina, et partibus suis distributa. Formata enim luce prima die quae universa illustraret, duo sequentes dies attributi sunt supremae et infimae parti mundi, firmamento scilicet, aeri, terrae, et aquae. Nam secunda die firmamentum desuper expansum est. Tertia vero equarum molibus intra receptacula sua collectis, terra est revelata atque aer serenatus. Quatuor ergo mundi elementa illis diebus, suis locis distincta sunt et ordinata. Tribus autem sequentibus diebus ornata sunt illa quatuor elementa. Quarta enim die ornatum est firmamentum sole, et luna, et stellis. Quinta aer in volatilibus, et aquae in piscibus ornamenta acceperunt. Sexta accepit terra jumenta et reptilia et bestias, postque omnia factus est homo de terra et in terra; non tamen ad terram, nec propter terram, sed ad coelum et propter coelum.
 
@@ -2661,7 +2660,7 @@ De opere sextae diei, quando creata sunt animalia et reptilia terrae.
 Utrum post peccatum venenosa animalia noxia facta fuerint an propter peccatum nocere coeperint, prius facta innoxia.
 
 
-[0682] {#pl.192.0682}
+[682] {#pl.192.682}
 3. Quaeri solet de venenosis et perniciosis animantibus, utrum post peccatum hominibus ad vindictam creata sint, an potius creata innoxia peccatoribus nocere coeperint. Sane dici potest quod creata nihil homini nocuissent, si non peccasset; puniendorum namque vitiorum et terrendorum, vel probandae vel perficiendae virtutis causa nocere coeperunt. Fuerunt ergo creata innoxia, sed propter peccatum facta sunt noxia. Aug., lib. de Gen. ad litteram 3, cap. 15.
 
 ### Utrum minuta animalia tunc creata fuerint.
@@ -2679,7 +2678,7 @@ Quomodo intelligendum sit Deum requievisse ab omni opere suo.
 ### Qualiter accipiendum sit quod dicitur Deus complesse opus suum septimo die, cum tunc requievit ab omni opere suo. (Aug., Gen. 1; in Enchiridio, cap. 10, et 11) .
 
 
-[0683] {#pl.192.0683}
+[683] {#pl.192.683}
 Qualiter accipiendum sit quod dicitur Deus complesse opus suum septimo die, cum tunc requievit ab omni opere suo. (Aug., Gen. 1; in Enchiridio, cap. 10, et 11) .
 7. Sed quaeritur quomodo septimo die dicatur Deus complesse opus suum, cum ab omni opere illo die requieverit, nec aliquod genus novum rerum fecerit. Alia translatio habet: Consummavit Deus die sexto opera sua; quae nihil quaestionis affert quia manifesta sunt quae in eo facta sunt, et omnium consummatio eo die perfecta est, sicut Scriptura ostendit cum ait: Vidit Deus cuncta quae fecerat, et erant valde bona. Omnia quidem naturaliter bona erant, nihilque in sui natura vitii habentia; et sunt bona quae condidit Deus etiam singula. Simul vero universa valde bona, quia ex omnibus consistit universitatis admirabilis pulchritudo: in qua etiam illud quod malum dicitur, bene ordinatum, et loco suo positum, eminentius commendat bona, ut magis placeant, et laudabilia sint, dum comparantur malis. Sexto ergo die facta est, operum consummatio. Ideo praemissa oritur quaestio, quomodo dicatur Deus die septimo opus suum complesse, quod Hebraica veritas habet; in quo tamen nihil novum creasse dicitur, nisi forte dicatur die septimo complevisse opus suum, quia ipsum benedixit et sanctificavit; sicut subjicit Scriptura: Benedixit diei septimo, et sanctificavit illum. Opus enim est benedictio et sanctificatio; sicut Salomon aliquid operis fecit, cum templum dedicavit.
 
@@ -2694,7 +2693,7 @@ DISTINCTIO XVI. DE HOMINIS CREATIONE, UBI CONSIDERANDUM EST QUARE CREATUS HOMO, 
 ### Quod imago et similitudo hic a diversis accipitur varie; a quibusdam increata, et ab aliis creata, et increata, vel essentia Trinitatis, vel Filius et Spiritus sanctus.
 
 
-[0684] {#pl.192.0684}
+[684] {#pl.192.684}
 Quod imago et similitudo hic a diversis accipitur varie; a quibusdam increata, et ab aliis creata, et increata, vel essentia Trinitatis, vel Filius et Spiritus sanctus.
 2. Imago autem et similitudo in hoc loco vel increata intelligitur, id est, Trinitatis essentia, ad quam factus est homo; vel creata, in qua factus est homo, et ipsa homini concreata. Increatam imaginem quae Deus est, intellexisse videtur Beda cum dicit non esse unam imaginem Dei et angelorum, sed trium personarum; et ideo de personis non angelis fit ibi sermo. Improprie tamen imago dicitur, quia imago relative ad aliud dicitur cujus similitudinem gerit, et ad quod repraesentandum facta est, sicut imago Caesaris quae ipsius similitudinem praeferebat, ipsumque quodammodo repraesentabat proprie autem imago dicitur id ad quod aliud fit, sicut exemplum proprie dicitur quod sumitur ex aliquo, et exemplar ex quo sumitur aliquid. Ponitur tamen et aliquando abusive alterum pro altero; ita et minus proprie accipitur imago essentia Trinitatis, si tamen ea nomine imaginis in hoc loco intelligitur. (Beda, super Genesim.)
 
@@ -2709,7 +2708,7 @@ Nec horum sententiam approbat, sed imaginem et similitudinem Dei in homine quaer
 ### Quod homo dicitur imago, et ad imaginem; Filius vero imago, non ad imaginem.
 
 
-[0685] {#pl.192.0685}
+[685] {#pl.192.685}
 Quod homo dicitur imago, et ad imaginem; Filius vero imago, non ad imaginem.
 5. Quocirca homo et imago dicitur, et ad imagiginem; Filius autem imago, non ad imaginem, quia natus et non creatus, aequalis et in nullo dissimilis: homo creatus est a Deo, non genitus; non parilitate aequalis, sed quadam similitudine accedens ei, unde August. in lib. 7 de Trin., c. 6, in fine: In Genes. legitur: Faciamus hominem ad imaginem et similitudinem nostram. Faciamus et nostram pluraliter dixit; et nisi ex relativis accipi non oportet, ut facere intelligantur Pater et Filius et Spiritus sanctus ad imaginem Patris et Filii et Spiritus sancti, ut subsisteret homo imago Dei. Sed quia non omnino aequalis fiebat illa imago, tanquam non ab illo nata, sed ab eo creata, ideo ita imago dicitur quod et ad imaginem; quia non aequatur parilitate, sed accedit quadam similitudine. Filius autem est imago, sed non ad imaginem, quia aequalis Patri; dictus est ergo homo ad imaginem, propter imparem similitudinem. Et ideo nostram, ut imago Trinitatis esse homo intelligatur, non Trinitati aequalis sicut Filius Patri. Ecce ostensum est secundum quid sit homo similis Deo, scilicet secundum animam. Sed in corpore quamdam proprietatem habet quae hoc indicat, quia est erecta statura, secundum quam corpus animae rationali congruit, quia in coelum erectum est. Aug., libro de Gen. ad litteram. 6, cap. 12, et lib. de Gen. contra Manichaeos 1, c. 17, in fine tomi primi.
 
@@ -2724,7 +2723,7 @@ Opinio quorumdam haereticorum, qui putaverunt animam esse de substantia Dei. (Au
 ### Quando facta sit anima, an ante corpus aut in corpore. (Aug. lib. 7, c. 25 et 27.)
 
 
-[0686] {#pl.192.0686}
+[686] {#pl.192.686}
 Quando facta sit anima, an ante corpus aut in corpore. (Aug. lib. 7, c. 25 et 27.)
 3. Sed utrum ante corpus, vel in corpore, vel extra corpus, etiam inter doctos scrupulosa quaestio est. Aug. enim, super Gen., tradit animam cum angelis sine corpore fuisse creatam, postea vero ad corpus accessisse; neque compulsa est incorporari, sed naturaliter illud voluit, id est, sic creata fuit, ut vellet, sicut naturale nobis est velle vivere. Male autem velle vivere, non naturae, sed voluntatis est perversae. Alii vero dicunt animam primi hominis in corpore fuisse creatam, ita exponentes verba illa: Inspiravit in faciem ejus spiraculum vitae, id est, animam in corpore creavit, quae totum corpus animaret; faciem tamen specialiter expressit, quia haec pars sensibus ornata est ad intuenda superiora. Sed quidquid de anima primi hominis aestimetur, de aliis certissime sentiendum est quod in corpore creentur; creando enim infundit eas Deus, et infundendo creat. Dicendum est etiam animam illam non sic esse creatam, ut praescia esset operis futuri justi vel injusti. (Ibidem, c. 26.)
 
@@ -2740,7 +2739,7 @@ Quod homo extra paradisum creatus, in paradiso sit positus; et quare ita factum 
 De lignis paradisi, inter quae erat lignum vitae et lignum scientiae boni et mali.
 
 
-[0687] {#pl.192.0687}
+[687] {#pl.192.687}
 6. In hoc autem paradiso erant ligna diversi generis; inter quae unum erat quod vocatum est lignum vitae; alterum vero, lignum scientiae boni et mali. Lignum autem vitae dictum est, sicut docet Beda et Strabus quia divinitus accepit hanc vim, ut qui ex ejus fructu comederet, corpus ejus stabili sanitate et perpetua soliditate firmaretur; nec ulla infirmitate, vel aetatis imbecillitate in deterius vel in occasum laberetur. Lignum autem scientiae boni et mali, non a natura hoc nomen accepit, sed ab occasione rei postea secutae. Arbor enim illa non erat mala, sed scientiae boni et mali ideo dicta est, quia post prohibitionem erat in illa transgressio futura; qua homo experiendo disceret quid esset inter obedientiae bonum, et inobedientiae malum. Non ergo de fructu qui nasceretur inde positum est illud nomen, sed de re transgressionem secuta. Cognovit enim homo, priusquam tangeret hoc lignum, bonum et malum; sed bonum per prudentiam et experientiam, malum vero per prudentiam tantum. Quod etiam per experientiam novit usurpato ligno vetito, quia per experientiam mali didicit quid sit inter bonum obedientiae et malum inobedientiae. Si vero primi parentes obedientes essent, nec contra praeceptum peccassent, non ideo tamen minus diceretur lignum scientiae boni et mali, quia hoc ex ejus tactu accideret si usurparetur. A ligno ergo prohibitus est quod malum non erat, ut ipsa praecepti conservatio bonum illi esset, transgressio malum. Nec melius consideratur quantum malum sit inobedientia, quam hoc modo; cum scilicet ideo reus factus esset homo intelligitur, quia prohibitus rem tetigit, quam si non prohibitus tetigisset, nec peccasset, nec poenam sensisset. Si vero venenosam herbam prohibitus tetigeris, poena sequitur; et si nemo prohibuisset, similiter sequeretur. Sic etiam prohibitur res tangi, quae non tangenti tantum, sed prohibenti obest, sicut aliena pecunia; ideo prohibitum est peccatum, quia prohibenti est damnosum. Cum vero tangitur quod nec tangenti obest si non prohibetur, nec cuilibet si tangatur; et ideo prohibetur, ut per se bonum obedientiae et malum inobedientiae monstretur. Sicut primus homo a re bona prohibitus poenam incurrit; ut non ex re mala, sed ex inobedientia poena esse monstretur, sicut ex obedientia palma. (Aug., lib 8 de Gen. c. 6, in fine; et eodem lib. c. 3.)
 
 ### DISTINCTIO XVIII. DE FORMATIONE MULIERIS.
@@ -2758,7 +2757,7 @@ Quare de latere viri, non de alia corporis parte formata sit.
 ### Quare dormienti et non vigilanti costa subtracta est.
 
 
-[0688] {#pl.192.0688}
+[688] {#pl.192.688}
 Quare dormienti et non vigilanti costa subtracta est.
 4. Non sine causa dormienti quoque viro potius quam vigilanti detracta est costa, de qua mulier in adjutorium generationis viro est formata; scilicet, ut nullam in eo sensisse poenam monstraretur, et divinae simul potentiae opus mirabile ostenderetur, quae hominis dormientis latus aperuit, nec eum tamen a quiete soporis excitavit. In quo etiam opere sacramentum Christi et Ecclesiae figuratum est, ad Eph. 5. Quia sicut mulier de latere viri dormientis formata est, ita Ecclesia ex sacramentis quae de latere Christi in cruce dormiente profluxerunt, scilicet, sanguine et aqua, quibus redimimur a poenis atque abluimur a culpis.
 
@@ -2773,7 +2772,7 @@ Utrum secundum superiores, an secundum inferiores causas ita facta sit mulier; i
 ### Distinctio causarum rerum perutilis, scilicet quod quaedam in Deo et in creaturis, quaedam in Deo tantum sunt.
 
 
-[0689] {#pl.192.0689}
+[689] {#pl.192.689}
 Distinctio causarum rerum perutilis, scilicet quod quaedam in Deo et in creaturis, quaedam in Deo tantum sunt.
 7. Omnium rerum causae in Deo sunt; sed quarumdam causae et in Deo sunt, et in creaturis, quarumdam vero causae in Deo tantum sunt: et illarum rerum causae dicuntur absconditae in Deo, quia ita est in divina dispositione ut hoc vel illud fiat, quod non est in seminali creaturae ratione. Et illa quidem quae secundum causam seminalem fiunt, dicuntur naturaliter fieri, quia ita cursus naturae hominibus innotuit. Alia vero praeter naturam, quorum causae tantum sunt in Deo. Haec autem dicit Aug. super Gen. l. 9, c. 18, in fine, esse illa quae per gratiam fiunt, vel ad ea significanda non naturaliter sed mirabiliter fiunt. Inter quae mulieris facturam de costa viri ponit, ita dicens, lib. eod., c. 1: Ut mulierem ita fieri necesse foret, non in rebus conditum sed in Deo absconditum erat. Omnis creaturae cursus habet naturales leges: super hunc naturalem cursum Creator habet apud se posse de omnibus facere aliud, quam eorum naturalis ratio habet; ut, scilicet, virga arida repente floreat, et fructum gignat, et in juventute sterilis femina, in senectute pariat, ut asina loquatur, et hujusmodi. Dedit autem naturis, ut ex his etiam haec fieri possent, non ut in naturali motu haberent. Habet ergo Deus in se absconditas quorumdam futurorum causas, quas rebus conditis non inseruit, easque implet non opere providentiae, quo naturae subsistunt ut sint; sed quo illas administrat ut voluerit, quas ut voluit condidit (Aug., lib. eod., c. 18) . Omnium ergo quae ad gratiam significandam non naturali motu rerum, sed mirabiliter facta sunt, absconditae causae in Deo fuerunt; quorum unum erat, quod mulier facta est de latere viri dormientis. Non habuit prima rerum conditio ut femina sic fieret, sed ut fieri posset; ne contra causas quas Deus voluntarie instituit, mutabili voluntate aliquid facere putaretur
 
@@ -2788,14 +2787,14 @@ DISTINCTIO XIX. DE PRIMO HOMINIS STATU ANTE PECCATUM, SCILICET QUALIS FUERIT SEC
 ### Utrum immortalitas quam habuit ante peccatum esset de conditione naturae, an gratiae beneficio.
 
 
-[0690] {#pl.192.0690}
+[690] {#pl.192.690}
 Utrum immortalitas quam habuit ante peccatum esset de conditione naturae, an gratiae beneficio.
 2. Solet hic quaeri, cum homo primus mortale et immortale corpus habuerit, utrum ex conditione naturae ipsius corporis habuerit utrumque; an alterum beneficium esset gratiae, scilicet, immortalitas, id est, posse non mori. Ad quod dici potest quia alterum habebat in natura corporis, id est, posse mori; alterum vero, scilicet, posse non mori, erat ei ex ligno vitae, scilicet ex dono gratiae. Unde August., lib. 6, c. 25, super Genes: Quodammodo creatus est homo immortalis, quod erat ei de ligno vitae, non conditione naturae. Mortalis erat de conditione corporis animalis, immortalis beneficio Conditoris. Non enim immortale erat quod omnino mori non posset, quod non erit nisi cum fuerit spirituale. Aperte dicit quod non ex natura, sed ex ligno vitae habebat posse non mori. Propter hoc aliqui dicunt quod nisi illo ligno vitae uteretur, non semper viveret, quia peccaret. Peccaret enim si illo ligno non uteretur, quia praeceptum erat ei ut comederet de omni ligno paradisi, nisi de ligno scientiae boni et mali. Sicut ergo peccavit comedendo quod erat prohibitum, ita etiam peccaret si non commederet quod erat jussum.
 
 ### Si non foret praeceptum ut de illo ligno comederet, et aliis et non illo uteretur, an posset non mori.
 
 
-[0691] {#pl.192.0691}
+[691] {#pl.192.691}
 Si non foret praeceptum ut de illo ligno comederet, et aliis et non illo uteretur, an posset non mori.
 3. Sed adhuc quaeritur si non esset praeceptum ut de ligno vitae ederet, et aliis, et non illo vesceretur, numquid posset non mori. Si semper viveret non utens illo ligno, non erat ei ex illo ligno posse non mori. Si vero non posset semper vivere, id erat ei ex illo ligno. Aliqui dicunt quod si non fuisset ei praeceptum vesci illo ligno, et aliis, et non illo vesceretur, viveret semper; sic determinantes illud quod supra dixit August.: Erat ei de ligno vitae, non de conditione naturae tantum, scilicet quasi non ex conditione naturae solummodo erat ei, sed etiam ex illo ligno. Aliis autem videtur quod ex ligno vitae erat ei posse non mori, non ex natura. Ideo enim dicitur posse non mori, quia poterat uti illo ligno, de quo edens non moreretur.
 
@@ -2814,7 +2813,7 @@ Quod ex praedictis consequi videtur hominem de naturae suae conditione quodammod
 ### DISTINCTIO XX. DE MODO PROCREATIONIS FILIORUM SI NON PECCASSENT PRIMI PARENTES, ET QUALES NASCERENTUR FILII.
 
 
-[0692] {#pl.192.0692}
+[692] {#pl.192.692}
 DISTINCTIO XX. DE MODO PROCREATIONIS FILIORUM SI NON PECCASSENT PRIMI PARENTES, ET QUALES NASCERENTUR FILII.
 1. Post haec videndum est qualiter primi parentes, si non peccassent, filios procreassent, et quales ipsi filii nascerentur. Quidam putant ad gignendos filios primos homines in paradiso misceri non potuisse, nisi post peccatum; dicentes concubitum sine corruptione vel macula non posse fieri. Sed ante peccatum nec corruptio, nec macula in homine esse poterat, quoniam ex peccato haec consecuta sunt. Ad quod dicendum est quod si non peccassent primi homines, sine omni peccato et macula in paradiso carnali copula convenissent, et esset ibi thorus immaculatus, et commixtio sine concupiscentia; atque genitalibus membris sicut caeteris imperarent, ut ibi nullum motum illicitum sentirent, et sicut alia membra corporis aliis admovemus, ut manum ori, sine ardore libidinis; ita genitalibus uterentur membris sine aliquo pruritu carnis. Haec enim lethalis aegritudo, membris humanis ex peccato inhaesit. Genuissent itaque filios in paradiso per coitum immaculatum, et sine corruptione; unde Augustinus, lib. 3, c. 10, super Gen.; et eod. lib., c. 3: Cur non credamus primos homines ante peccatum genitalibus membris ad procreationem imperare potuisse, sicut caeteris in quolibet opere sine voluptatis pruritu utimur. Incredibile enim non est Deum talia fecisse illa corpora ut si non peccassent, illis membris sicut pedibus imperarent, nec cum ardore seminarent, vel cum dolore parerent: sed post peccatum motum illum meruerunt, quem nuptiae ordinant, continentia cohibet. Infirmitas enim prona in ruinam turpitudinis, excipitur honestate nuptiali: et quod sanis est officium, aegrotis est remedium. Emissi quidem de paradiso convenerunt, et genuerunt; sed potuerunt in paradiso eis esse nuptiae honorabiles et thorus immaculatus sine ardore libidinis, sine labore pariendi.
 
@@ -2829,7 +2828,7 @@ De termino illius inferioris vitae; utrum, natis filiis, per successiones, an si
 ### Quales procrearent filios; utrum perfectionem staturae et usum membrorum habentes, qualis homo primus fuit conditus.
 
 
-[0693] {#pl.192.0693}
+[693] {#pl.192.693}
 Quales procrearent filios; utrum perfectionem staturae et usum membrorum habentes, qualis homo primus fuit conditus.
 4. Si vero quaeritur quales, si non peccasset, homo filios genuisset; utrum videlicet sicut ipse primus homo secundum naturam corporis et usum membrorum perfectus mox conditus extitit, ita etiam ejus filii in ipso nativitatis exordio perfecti existerent, qui ambulare et loqui, et cuncta facere possent, responderi potest quod filios parvulos nasci oportebat, propter materni uteri necessitatem; sed utrum mox nati perfectionem staturae et membrorum usum haberent, an parvuli et in minore aetate constituti uti possent membrorum officiis, an per intervalla temporum eo modo quo nunc fit perfectionem staturae et usum membrorum recepturi essent, de auctoritatibus definitum non habemus.
 
@@ -2848,7 +2847,7 @@ Oppositio quorumdam volentium probare eos posse vivere sine alimonia.
 ### Utrum sicut statura corporis, ita etiam sensu mentis parvuli nascerentur, et per accessum temporis proficerent in sensu et notitia veritatis, scilicet an mox nati, in his essent perfecti.
 
 
-[0694] {#pl.192.0694}
+[694] {#pl.192.694}
 Utrum sicut statura corporis, ita etiam sensu mentis parvuli nascerentur, et per accessum temporis proficerent in sensu et notitia veritatis, scilicet an mox nati, in his essent perfecti.
 8. Et cum de corpore humano non sit absurdum vel inconveniens hoc existimare, quaeri solet utrum de sensu animae et cognitione veritatis eodem modo sentiendum sit, ut, scilicet hi qui sine peccato nascerentur, sensu et intelligentia mentis imperfecti existerent, et per accessum temporis in his proficerent usque ad perfectionem; an mox conditi perfectionem sensus et cognitionis perciperent. Illi qui sentiunt parvulos natos in statura corporis et usu membrorum per accessum temporis profecturos, non diffitentur eosdem in exordio nativitatis sensu imperfectos existere, et per intervallum temporis in sensu et cognitione proficere usque ad perfectum.
 
@@ -2867,7 +2866,7 @@ DISTINCTIO XXI. DE INVIDIA DIABOLI QUA AD HOMINEM TENTANDUM ACCESSIT
 ### Quare in aliena forma venit.
 
 
-[0695] {#pl.192.0695}
+[695] {#pl.192.695}
 Quare in aliena forma venit.
 2. Sed quia illi per violentiam nocere non poterat, ad fraudem se convertit, ut dolo hominem supplantaret, quem virtute superare nequiret. Ne autem fraus illius nimis manifestaretur, in sua specie non venit, ne aperte cognosceretur, et ita repelleretur: iterum ne nimis occulta foret fraus ejus quae caveri non posset, et homo simul videretur injuriam pati, si taliter circumveniri permitteret eum Deus ut praecavere non posset, in aliena quidem forma venire permissus est diabolus, sed in tali in qua ejus malitia posset deprehendi. Ut ergo in propria forma non veniret, voluntate sua propria factum est; ut autem in forma suae malitiae congruenti veniret, divinitus factum est. Venit ergo ad hominem in serpente, qui forte, si permitteretur, in columbae specie venire maluisset. Sed non erat dignum ut spiritus malignus illam formam homini odiosam faceret, in qua Spiritus sanctus appariturus erat. Non ergo nisi per serpentem tentare permissus fuit diabolus, ut per illud quod foris erat astutiam tentantis animadvertere femina quiret, diabolus enim per serpentem tentabat, in quo loquebatur. Ideoque serpens dictus est esse callidior cunctis animantibus terrae; quia, ut ait Aug., lib. 11, c. 2, super Gen., mali angeli, licet superbia dejecti, natura tamen sunt excellentiores omnibus bestiis propter eminentiam rationis; quamvis serpens non rationali anima, sed spiritu diabolico possit sapientissimus dici. Non ergo mirum si diabolus spiritu suo implens serpentem, sicut vates implebat, sapientissimum reddiderat omnium bestiarum; quem tamen ad tentandum non elegit diabolus, sed per quod animal permissus fuit, tentavit. Unde Aug., lib. 11, c. 1, super Genes.: Non est putandum quod diabolus serpentem per quem tentaret elegerit, sed cum decipere cuperet, non potuit, nisi per quod animal posse permissus est. Nocendi enim voluntas inest cuique a se, sed potestas a Deo. Sic autem loquebatur diabolus per serpentem ignorantem, sicut per energumenos vel fanaticos loquitur. Serpente enim velut organo est usus, movens naturam ejus ad exprimendum sonos verborum et signa, quibus suam monstraret voluntatem. Serpens ergo nec verba intelligebat, nec rationalis est factus; callidissimus tamen est dictus, propter astutiam diaboli. Locutus est autem sicut asina Balaam; sed hoc diabolicum, illud angelicum fuit, boni enim et mali angeli similiter operantur. Hic quaeri solet quare mulier non horruit serpentem. Quia cum noverit creatum esse, ipsum etiam officium loquendi a Deo accepisse putavit. (Eod. lib. c. 27 et 29.)
 
@@ -2882,7 +2881,7 @@ De versutia diaboli, qui, ad facilius persuadendum, malum removit, et bonum in p
 ### De duplici tentationis specie.
 
 
-[0696] {#pl.192.0696}
+[696] {#pl.192.696}
 De duplici tentationis specie.
 5. Porro sciendum est duas esse species tentationis, interiorem, scilicet, et exteriorem. Exterior tentatio est quando nobis extrinsecus malum visibiliter suggeritur verbo vel signo aliquo, ut ille cui fit ad consensum peccati declinet, et talis tentatio tantum fit ab adversario. Interior vero tentatio est quando invisibiliter malum nobis intrinsecus suggeritur, et haec tentatio aliquando fit ab hoste, aliquando a carne. Nam et diabolus invisibiliter mala suggerit, et ex carnis corruptione suboritur motus illicitus et titillatio parva. Ideoque tentatio quae ex carne est non fit sine peccato; quae autem est ab hoste, nisi ei consentiatur, non habet peccatum, sed est materia exercendae virtutis. Tentatio enim carnis interior difficilius vincitur, quia interius oppugnans de nostro contra nos roboratur. Homo ergo qui sola exteriore tentatione pulsatus cecidit, tanto gravius plectendus erat, quanto leviori impulsu fuerat prostratus. Et tamen quia aliquam, licet modicam, cadendi occasionem habuit, idcirco per gratiam juvari potuit ad veniam, ut quod per alium ceciderat, per alium erigeretur. Qui ergo incitatorem habuit ad malum, non injuste reparatorem habuit ad bonum. Diabolus vero quia sine alicujus tentatione peccavit, per alium ut surgeret juvari non debuit, nec per se potuit; et ideo irremediabile peccatum ejus extitit. Peccatum vero hominis sicut per alium habuit initium, ita per alium non incongrue habuit remedium.
 
@@ -2897,7 +2896,7 @@ Quod non soli viro praeceptum fuit datum. (Aug. super Gen., lib. 8, cap. 16.)
 ### DINSTINCTIO XXII. DE ORIGINE ILLIUS PECCATI.
 
 
-[0697] {#pl.192.0697}
+[697] {#pl.192.697}
 DINSTINCTIO XXII. DE ORIGINE ILLIUS PECCATI.
 1. Hic videtur diligenter investigandum esse quae fuerit origo et radix illius peccati. Quidam putant quamdam elationem in animo hominis praecessisse ex qua diaboli suggestioni consensit. Quod videtur Aug. innuere, lib. 11, c. 5, super Genes., ita inquiens: Non est putandum quod homo dejiceretur, nisi praecessis set in eo quaedam elatio comprimenda; ut per humilitatem peccati sciret quam falso de se praesumpserit, et quod non bene se habet natura si a faciente recesserit. Item in eodem, lib. 11, c. 30: Quomodo verba tentatoris crederet mulier, dum se a re bona et utili prohibuisset, nisi inesset ejus menti amor ille propriae potestatis, et de se superba praesumptio, quae per tentationem fuerat convincenda, aut perimenda. Denique non contenta suasione serpentis aspexit lignum bonum esu, decorum aspectu; nec credens se inde posse mori, forte putavit Deum alicujus causa significationis illa dixisse; ideo manducavit, et dedit viro suo fortassis cum aliqua suasione, quam Scriptura intelligendam reliquit. Vel forte non fuit suaderi necesse, cum eam mortuam esse illo cibo non videret vir. Sicut ergo non est permissus diabolus tentare feminam, nisi per serpentem; ita nec virum, nisi per feminam; ut sicut praeceptum Dei per virum venit ad mulierem, ita diaboli tentatio per mulierem transiret ad virum. In muliere vero quae rationalis erat, non est ipse locutus ut in serpente, sed persuasio ejus, quamvis instinctu adjuvaret interius, quod per serpentem gerebat exterius (Aug., l. 1, dicto 2, c. 27) . Ex praedictis tentationis modus atque progressus insinuatur; necnon etiam quod praediximus innui videtur, scilicet, quod tentationem praecesserat aliqua elatio, et praesumptio in mente hominis.
 
@@ -2916,7 +2915,7 @@ Quae fuit elatio viri, an crediderit et voluerit quod mulier.
 ### Quis plus peccavit, Adam vel Eva.
 
 
-[0698] {#pl.192.0698}
+[698] {#pl.192.698}
 Quis plus peccavit, Adam vel Eva.
 5. Ex quo manifeste animadverti potest quis eorum plus peccaverit, Adam vel Eva. Plus enim videtur peccasse mulier, quae voluit usurpare divinitatis aequalitatem, et nimia praesumptione elata crediderit ita esse futurum. Adam vero nec illud credidit, et de poenitentia et Dei misericordia cogitavit, dum uxori morem gerens, ejus persuasioni consensit, nolens eam contristare, et a se alienatam relinquere, ne periret; arbitrans illud esse veniale non mortale delictum. Unde August., lib. et cap. eisdem: Apostolus ait: Adam non est seductus. Quod utique ita accipi potest, ut intelligatur non esse seductus prior, scilicet, vel in eo in quo mulier, ut scilicet crederet illud esse verum: Eritis sicut dii; sed putavit utrumque posse fieri, ut et uxori morem gereret, et per poenitentiam veniam haberet. Minus ergo peccavit, qui de poenitentia et Dei misericordia cogitavit. Postquam enim mulier seducta manducavit, eique dedit ut simul ederent, noluit eam contristare, quam credebat sine suo solatio contabescere, et a se alienatam omnino interire; non quidem carnali victus concupiscentia, quam nondum senserat, sed amicabili quadam benevolentia, qua plerumque fit ut offendatur Deus ne offendatur amicus, quod eum facere non debuisse divinae sententiae justus exitus indicavit. Ergo alio quodam modo ipse etiam deceptus est. Inexpertus enim divinae severitatis, in eo falli potuit, ut veniale crederet esse commissum; sed dolo illo serpentino quo mulier seducta est, nullo modo arbitror illum potuisse seduci. Ex his datur intelligi quod mulier plus peccavit, in qua majoris tumoris praesumptio fuit, quae etiam in se, et in proximum, et in Deum peccavit; vir autem tantum in se, et in Deum. Inde etiam colligitur quod mulier plus peccaverit, quia gravius punita est; cui dictum fuit: In dolore paries filios, Gen. 3, etc.
 
@@ -2927,7 +2926,7 @@ Quid praedictae sententiae adversari videtur.
 ### Quorumdam sententia, quod Adam ambierit esse ut Deus, sed non crediderit possibile.
 
 
-[0699] {#pl.192.0699}
+[699] {#pl.192.699}
 Quorumdam sententia, quod Adam ambierit esse ut Deus, sed non crediderit possibile.
 7. Ideo quibusdam videtur quod etiam Adam ambierit esse sicut Deus, non tamen crediderit id fieri posse; et ideo falsum esse quod diabolus promittebat cognovit. Et licet divinitatis aequalitatem concupierit, non tamen adeo exarsit, nec tanta est affectus ambitione sicut mulier, quae illud fieri posse putavit, et ideo magis illud ambiendo superbivit. Virum autem aliqua forte ambitionis surreptio movit; sed non ita, ut illud verum vel possibile fore putaret. Aliis autem videtur ideo dictum esse quod Adam illud voluerit, quia mulier de eo sumpta illud voluit: sicut si, inquiunt, peccatum dicitur per unum hominem intrasse in mundum, id est, humanam naturam, cum tamen mulier ante virum peccaverit, quia per mulierem intraverit de viro factam. Vel potius ideo per hominem dicitur intrasse, quia etiam peccante muliere si vir non peccasset, humanum genus minime peccatis corruptum periret. Minus ergo peccavit vir quam mulier.
 
@@ -2946,7 +2945,7 @@ De triplici ignorantia, quae excusat, et quae non.
 ### Unde processerit consensus illius peccati, cum natura hominis esset incorrupta.
 
 
-[0700] {#pl.192.0700}
+[700] {#pl.192.700}
 Unde processerit consensus illius peccati, cum natura hominis esset incorrupta.
 11. Solet etiam quaeri, cum sine vitio esset natura hominis, unde consensus mali processerit. Ad quod responderi potest quia ex libero arbitrio propriae voluntatis fuit. In ipso enim et in alio causa extitit ut fieret deterior. In alio, quia in diabolo qui suasit; in ipso, quia voluntate liberi arbitrii consensit, et cum liberum arbitrium sit bonum, ex re utique bona malus ille consensus provenit, et ita ex bono malum manavit. De hoc autem in sequenti plenius tractabimus, cum origo mali, et in qua re coalescat, investigabitur.
 
@@ -2969,7 +2968,7 @@ Quod triplicem habuit homo ante lapsum cognitionem scilicet rerum propter se fac
 ### De cognitione Creatoris.
 
 
-[0701] {#pl.192.0701}
+[701] {#pl.192.701}
 De cognitione Creatoris.
 4. Cognitionem quoque Creatoris primus homo habuisse creditur. Cognovit enim a quo creatus fuerat; non eo modo cognoscendi quo ex auditu solo percipitur, quo modo a credentibus absens quaeritur, sed quadam interiori aspiratione qua Dei praesentiam contemplabatur; non tamen ita excellenter sicut post hanc vitam sancti visuri sunt, neque ita in aenigmate qualiter in hac vita videmus.
 
@@ -2985,7 +2984,7 @@ DISTINCTIO XXIV. DE GRATIA HOMINIS, ET DE POTENTIA ANTE CASUM.
 ### Qualis fuerit illa rectitudo et bonitas voluntatis in qua creatus est.
 
 
-[0702] {#pl.192.0702}
+[702] {#pl.192.702}
 Qualis fuerit illa rectitudo et bonitas voluntatis in qua creatus est.
 2. Sed quomodo rectam et bonam voluntatem habuit homo, si per eam nec mereri vitam valuit? Quia nec aliquid mali ea tunc volebat, et ad tempus stare voluit, sed non perseveranter, et ideo recta et bona fuit tunc voluntas hominis.
 
@@ -3008,14 +3007,14 @@ De sensualitate.
 ### Quod talis est ordo peccandi vel cadendi in nobis qualis fuit in primis hominibus.
 
 
-[0703] {#pl.192.0703}
+[703] {#pl.192.703}
 Quod talis est ordo peccandi vel cadendi in nobis qualis fuit in primis hominibus.
 7. Illud quoque praetermittendum non est, quod talis nunc in uno homine tentationis est ordo et progressio, qualis tunc in primis praecessit parentibus. Ut enim tunc serpens malum suasit mulieri, ipsaque consensit; deinde viro suo dedit, sicque consummatum est peccatum; ita et nunc in nobis pro serpente est sensualis motus animae, pro muliere inferior portio rationis, pro viro superior rationis portio. Et hic est vir qui secundum Apostolum, 1 Cor. 11, dicitur imago et gloria Dei; et illa est mulier quae secundum eumdem dicitur gloria viri. Atque inter hunc virum et hanc mulierem est velut quoddam spirituale conjugium naturalisque contractus, quo superior rationis portio, quasi vir, debet praeesse et dominari; inferior vero, quasi mulier, debet subesse et obedire. Ideo vir secundum Apostolum non debet habere velamen, sed mulier. Et sicut in cunctis animantibus non est repertum homini adjutorium simile sibi, sed de illo sumptum quod ei formaretur in conjugium; ita et in partibus animae quas cum pecoribus habemus communes, nullum menti nostrae simile est adjutorium, unde Aug., lib. 12 de Trin., c. 3: Illud nostrum quod in actione temporalium tractandorum ita versatur, ut non sit in nobis commune cum pecore, rationale est quidem, sed ex illa rationali mente qua subhaeremus intelligibili et incommutabili Veritati, tanquam ductum, et inferioribus tractandis gubernandisque deputatum est. Sicut enim in omnibus pecoribus non est inventum viro adjutorium simile sibi, nisi de illo detractum in conjugium formaretur; ita menti nostrae qua supernam consulimus Veritatem, nullum est ad usum rerum temporalium, quantum naturae hominis satis est, simile adjutorium ex animae partibus quas communes cum pecoribus habemus (lib. et cap. eisdem). Ideoque rationale nostrum non ad unitatis divortium separatum, sed in auxilium societatis quasi derivatum, in suo dispartitur officio. Et sicut una caro est duorum in masculo et in femina; sic intellectum nostrum et actionem sive rationem et appetitum rationalem vel si aliquo modo significantius dici possunt, una mentis natura complectitur: ut sicut de illis dictum est, Gen. 2: Erunt duo in carne una, sic et de his dici possit: Duo in mente una. Ecce ex his verbis aperte intelligi potest qualiter in anima hominis existat imago illius conjugii, et qualiter in singulis nostrum spiritualiter sint illa tria, scilicet, vir, mulier, serpens.
 
 ### Qualiter per illa tria in nobis consummetur tentatio.
 
 
-[0704] {#pl.192.0704}
+[704] {#pl.192.704}
 Qualiter per illa tria in nobis consummetur tentatio.
 8. Nunc superest ostendere quomodo per haec tria in nobis consummetur peccatum; ubi agnosci poterit, si diligenter intendatur, quid sit in anima mortale vel veniale peccatum. Ut enim ibi serpens suasit mulieri, et mulier viro; ita et in nobis sensualis motus, cum illecebram peccati conceperit, quasi serpens suggerit mulieri, scilicet, inferiori parti rationis, id est, rationi scientiae; quae si consenserit illecebrae, mulier edit cibum vetitum, post de eodem dat viro, cum superiori parti rationis, id est, rationi sapientiae eamdem illecebram suggerit; quae si consentit, tunc vir etiam cum femina cibum vetitum gustat. Si ergo in motu sensuali tantum peccati illecebra teneatur, veniale ac levissimum est peccatum. Si vero inferior pars rationis consenserit, ita ut sola cogitationis delectatione sine voluntate perficiendi teneatur, mulier sola manducavit, non vir, cujus auctoritate cohibetur voluntas, ne ad opus usque perveniat. Si vero adsit plena voluntas perficiendi, ut, si adsit facultas, ad effectum perducatur, vir quoque manducat, quia superior pars rationis illecebrae consensit, et tunc est damnabile et grave peccatum. Quando autem mulier sine viro gustat, aliquando est mortale, aliquando veniale peccatum. Ut enim dictum est, tunc mulier sine viro gustat, cum ita delectatione cogitationis peccatum tenetur, ut faciendum non decernatur; vel cum quidam terminus et mensura a peccato adhibetur a viro, ut non liceat mulieri effrenata libertate in peccatum progredi. Si ergo peccatum non diu teneatur delectatione cogitationis, sed statim ut mulierem tetigit, viri auctoritate repellatur, veniale est. Si vero diu in delectatione cogitationis teneatur, etsi voluntas perficiendi desit, mortale est; et pro eo damnabitur simul vir et mulier, id est, totus homo, quia et tunc vir sicut debuit, mulierem non cohibuit; unde potest dici consensisse.
 
@@ -3026,7 +3025,7 @@ Repetitio summam perstringens.
 ### Quare haec de animae partibus dixit.
 
 
-[0705] {#pl.192.0705}
+[705] {#pl.192.705}
 Quare haec de animae partibus dixit.
 10. Haec de animae partibus interseruimus, ut ipsius animae natura plenius cognosceretur, et secundum quam sui portionem in ea sit liberum arbitrium intelligatur: scilicet secundum rationem, qua omne peccatum mortale geritur, sed non omne veniale, illud, scilicet, quod in solo motu sensualitatis existit.
 
@@ -3037,7 +3036,7 @@ Quod sensualitas saepe in Scriptura aliter quam supra accipitur, scilicet, ut et
 ### DISTINCTIO XXV. REDIT AD LIBERI ARBITRII CONSIDERATIONEM.
 
 
-[0706] {#pl.192.0706}
+[706] {#pl.192.706}
 DISTINCTIO XXV. REDIT AD LIBERI ARBITRII CONSIDERATIONEM.
 1. Jam vero ad propositum redeamus, scilicet, ad liberi arbitrii tractatum, quod philosophi definientes dixerunt liberum de voluntante judicium, quia potestas ipsa et habilitas voluntatis et rationis, quam supra diximus esse liberum arbitrium, libera est ad utrumlibet, quia libere potest moveri ad hoc, vel ad illud. Liberum ergo dicitur arbitrium, quantum ad voluntatem, quia voluntarie moveri, et spontaneo appetitu ferri potest ad ea quae bona vel mala judicat, vel judicare valet.
 
@@ -3060,7 +3059,7 @@ Quod angeli et sancti qui jam beati sunt, habent liberum arbitrium.
 ### De libertatis arbitrii differentia secundum diversa tempora.
 
 
-[0707] {#pl.192.0707}
+[707] {#pl.192.707}
 De libertatis arbitrii differentia secundum diversa tempora.
 6. Ex praedictis perspicuum fit quod major fuit libertas arbitrii prima quam secunda, et tertia multo major quam secunda vel prima. Prima enim libertas arbitrii fuit in qua poterat peccare. Ultima vero erit in qua poterit non peccare, et non poterit peccare. Media vero, in qua potest peccare, et non potest non peccare; ante reparationem etiam mortaliter, post reparationem vero saltem venialiter.
 
@@ -3075,7 +3074,7 @@ De corruptione liberi arbitrii per peccatum.
 ### De tribus modis libertatis arbitrii.
 
 
-[0708] {#pl.192.0708}
+[708] {#pl.192.708}
 De tribus modis libertatis arbitrii.
 9. Est namque libertas triplex, scilicet a necessitate, a peccato, a miseria. A necessitate, et ante peccatum et post aeque liberum est arbitrium. Sicut enim tunc cogi non poterat, ita nec modo. Ideoque voluntas merito apud Deum judicatur, quae semper a necessitate libera est, et nunquam cogi potest. Ubi necessitas, ibi non est libertas; ubi non est libertas, nec voluntas, et ideo nec meritum. Haec libertas in omnibus est, tam in malis quam in bonis. Est et alia libertas, a peccato, scilicet, de qua dicit Apostolus, 2 Cor. 3: Ubi Spiritus Domini, ibi libertas. Et Veritas in Evangelio, Joan. 8: Si Filius vos liberaverit, vere liberi eritis. Haec libertas a servitute peccati liberat, et servos justitiae facit; sicut e converso servitus peccati liberos justitiae facit, unde Apostolus, Rom. 6: Liberati a peccato, servi facti estis justitiae. Et idem: Cum servi essetis peccati, liberi fuistis justitiae. Hanc libertatem peccando homo amisit. Ideoque Aug., in Ench., c. 30, dicit quod homo male utens libero arbitrio, et se perdidit, et ipsum; quia perdita est per peccatum libertas, non a necessitate, sed a peccato. Qui enim facit peccatum, servus est peccati (Joan. 8) .
 
@@ -3094,7 +3093,7 @@ Quaestio alia de libertate ad bonum, an ipsa sit libertas arbitrii, an non.
 ### Certa determinatio utriusque quaestionis, qua dicitur libertas ad bonum et ad malum esse libertas arbitrii.
 
 
-[0709] {#pl.192.0709}
+[709] {#pl.192.709}
 Certa determinatio utriusque quaestionis, qua dicitur libertas ad bonum et ad malum esse libertas arbitrii.
 13. Verum nobis magis placet ut ipsa libertas arbitrii sit, et illa qua quis liber est ad malum, et alia qua quis liber est ad bonum faciendum. Ex causis enim variis sortitur diversa vocabula. Dicitur enim libertas ad malum faciendum, antequam per gratiam sit reparata; sed cum per gratiam fuerit reparata, dicitur libertas ad bonum faciendum, quia ante gratiam libera est voluntas ad malum, per gratiam vero libera fit ad bonum. Semper ergo voluntas hominis aliquo modo libera est, sed non semper bona est. Non enim est bona, nisi a peccato liberata; est tamen a necessitate libera. Unde Aug., ad Valentinum, cap. 15, in tom. 7, in lib. de Gratia et libero Arbitrio: Semper in nobis voluntas libera est, sed non semper bona est. Aut enim libera est justitiae, quando servit peccato, et tunc est mala; aut a peccato libera est quando servit justitiae, et tunc est bona.
 
@@ -3117,7 +3116,7 @@ DISTINCTIO XXVI. DE GRATIA OPERANTE ET COOPERANTE.
 ### Quid sit voluntas.
 
 
-[0710] {#pl.192.0710}
+[710] {#pl.192.710}
 Quid sit voluntas.
 2. Voluntatem ipsam August., tom. 6, in lib. de duabus Animabus, cap. 10, ita definit: Voluntas est animi motus, cogente nullo, ad aliquid non admittendum, vel adipiscendum. Haec autem ut non admittat malum, et adipiscatur bonum, praevenitur et praeparatur Dei gratia. Unde Apostolus gratiam praevenientem et subsequentem commendans, Rom. 9, id est, operantem et cooperantem, vigilanter dixit: Non est volentis neque currentis, sed Dei miserentis; et non e converso: Non est miserentis Dei, sed volentis et currentis (Aug., in Ench., c. 32) . Nam si (ut quibusdam placuit) quod dictum est ita accipiatur: Non est volentis, neque currentis, sed miserentis Dei; tanquam diceretur: Non sufficit sola voluntas hominis, si non sit etiam misericordia Dei; contra dicitur: Non sufficit etiam misericordia Dei, si non sit etiam voluntas hominis. Ac per hoc si recte dictum est illud, quia id voluntas hominis sola non implet; cur non etiam a contrario recte dicitur: Non miserentis est Dei, sed volentis est hominis, cum id misericordia Dei sola non impleat? Homo enim credere vel sperare non poterit, nisi velit; nec pervenire ad palmam, nisi voluntate currat. Restat ergo ut ideo ita recte dictum intelligatur, ut totum detur Deo qui hominis voluntatem bonam praevenit, et praeparat adjuvandam, et adjuvat praeparatam: nolentem praevenit ut velit, volentem subsequitur ne frustra velit 10 . Ecce his verbis et aliis praemissis evidenter traditur, quia voluntas hominis praeparatur et praevenitur gratia Dei ut velit bonum, et adjuvatur ne frustra velit.
 
@@ -3128,7 +3127,7 @@ Quod bona voluntas comitatur gratiam.
 ### Quae sit gratia voluntatem praeveniens, scilicet, fides cum dilectione.
 
 
-[0711] {#pl.192.0711}
+[711] {#pl.192.711}
 Quae sit gratia voluntatem praeveniens, scilicet, fides cum dilectione.
 4. Et si diligenter intendas, nihilominus tibi monstratur quae sit ipsa gratia voluntatem praeveniens et praeparans, scilicet, fides cum dilectione. Ideoque August., epist. eadem, tractans quomodo justificati sumus ex fide, et tamen gratis (utrumque enim dicit Apostolus, Rom. 5, qui dicit: Justificati ex fide, et Rom. 3: Justificati gratis per gratiam ): Hoc enim ideo dixit, ne fides ipsa superba sit, ne dicat sibi: Si ex fide justificati, quomodo gratis? Quod enim fides meretur, cur non potius redditur quam donatur? Non dicat homo ista fidelis, quia cum dixerit: Habeo fidem ut merear justificationem, respondetur ei: Quid habes, quod non accepisti (I Cor. 4) Fides enim qua justificatus es, gratis tibi data est. Hic aperte ostenditur quod fides est causa justificationis, et ipsa est gratia et beneficium quo hominis praevenitur voluntas et praeparatur. Unde August., in libro Retract., c. 9, in medio: Voluntas est qua et peccatur, et recte vivitur. Voluntas vero ipsa nisi Dei gratia liberetur a servitute qua peccati serva est, et ut vitia superet adjuvetur, recte pieque vivi a mortalibus non potest: et hoc beneficium quo liberatur nisi eam praeveniret, jam meritis daretur et non gratia, quae utique gratis datur. Praevenitur ergo bona hominis voluntas illo gratiae beneficio, quo liberatur, et praeparatur. Et illud beneficium fides Christi recte intelligitur; sicut August., in Ench., cap. 106, evidenter ostendit dicens: Ipsum arbitrium liberandum est post illam ruinam a servitute peccati. Nec omnino per seipsum, sed per solam Dei gratiam, quae in fide Christi posita est, liberatur ut voluntas praeparetur. Ecce aperte dicit gratiam, per quam liberatur arbitrium et praeparatur voluntas, sitam esse in fide Christi. Fides enim Christi, ut cap. 117 ait, impetrat quod lex imperat.
 
@@ -3143,7 +3142,7 @@ Quae praedictis videantur adversari, scilicet quod videatur dici fidem esse ex v
 ### Quaedam adhuc addit quae graviorem faciunt quaestionem, scilicet quod cogitatio boni praecedit fidem.
 
 
-[0712] {#pl.192.0712}
+[712] {#pl.192.712}
 Quaedam adhuc addit quae graviorem faciunt quaestionem, scilicet quod cogitatio boni praecedit fidem.
 7. Caeterum hanc quaestionem magis acuunt et urgent verba Aug., quibus in libro de Praedestinatione sanctorum, cap. 2, in tomo 7, utitur, pertractans illud verbum Apostoli, 2 Cor. 3: Non quod sufficientes simus cogitare aliquid quasi ex nobis. Attendant, inquit, hic, et verba ista perpendant, qui putant ex nobis esse fidei coeptum, et ex Deo esse fidei supplementum. Commendans enim istam gratiam quae non datur secundum aliqua merita, sed efficit omnia bona merita, inquit, non quod sufficientes simus cogitare aliquid boni, scilicet ex nobis. Quis autem non videat prius esse cogitare quam credere? Nullus quippe credit aliquid, nisi prius cogitaverit esse credendum. Si ergo cogitare bonum non est ex nobis, ut hic Apostolus tradit, nec credere; quanquam et ipsum credere nihil est aliud, quam cum assensione mentis cogitare. Hic videtur insinuare quod cogitatio bona praecedat fidem, et ita bona voluntas praeveniat fidem, non praeveniatur; quod praedictis adversari videtur. Ad hoc autem dicimus, quod aliquando cegitatio bona sive voluntas praevenit fidem; sed non est illa bona voluntas vel cogitatio qua recte vivitur. Illa enim sine fide et charitate non est. Nam, ut ait Aug. ad Anastasium, epist. 144, in tom. 2, sine spiritu non est voluntas hominis libera, Gal. 5, cum cupiditatibus vincatur; non est libera ad bonum, nisi liberata fuerit. Non autem liberatur, nisi per Spiritum sanctum diffundatur charitas in cordibus, Rom. 5. Non est libera voluntas, nisi eam liberet gratia per legem fidei, id est, non est libera, sine fide operante per dilectionem; et illa sufficienter et vere bona est. Non est enim fructus bonus, qui de charitatis radice non surgit. Si vero adsit fides operans per dilectionem, fit delectatio boni.
 
@@ -3154,7 +3153,7 @@ De illa cogitatione boni quae praecedit fidem, plene disseritur.
 ### Utrum una eademque sit gratia quae dicitur operans, et cooperans?
 
 
-[0713] {#pl.192.0713}
+[713] {#pl.192.713}
 Utrum una eademque sit gratia quae dicitur operans, et cooperans?
 9. Hic considerandum est, cum praedictum sit per gratiam operantem et praevenientem voluntatem hominis liberari ac praeparari ut bonum velit; et per gratiam cooperantem et subsequentem adjuvari, ne frustra velit; utrum una et eadem sit gratia, id est, unum munus gratis datum, quod operetur et cooperetur; an diversa, alterum operans, et alterum cooperans? Quibusdam non irrationabiliter videtur quod una et eadem sit gratia, idem donum, eadem virtus, quae operatur et cooperatur: sed propter diversos ejus effectus, et dicitur operans, et cooperans. Operans enim dicitur, in quantum liberat, et praeparat voluntatem hominis ut bonum velit; cooperans, in quantum eamdem adjuvat ne frustrat velit, scilicet ut opus faciat bonum. Ipsa enim gratia non est otiosa, sed meretur augeri, ut aucta mereatur perfici.
 
@@ -3169,7 +3168,7 @@ In quibus bonis sit liberum arbitrium?
 ### DISTINCTIO XXVII. DE VIRTUTE QUID SIT, ET QUID SIT ACTUS EJUS.
 
 
-[0714] {#pl.192.0714}
+[714] {#pl.192.714}
 DISTINCTIO XXVII. DE VIRTUTE QUID SIT, ET QUID SIT ACTUS EJUS.
 1. Hic videndum est quid sit virtus, et quid sit actus vel opus ejus. Virtus est, ut ait Aug., bona qualitas mentis qua recte vivitur, et qua nullus male utitur; quam Deus solus in homine operatur. Ideoque opus Dei tantum est, sicut de virtute justitiae August. docet super illum locum psalmi 118: Feci judicium et justitiam, ita dicens, in tom. 8, concione 26 ejusdem psal.: Justitia magna virtus animi est, quam non facit in homine nisi Deus. Ideoque cum ait propheta ex persona Ecclesiae, feci justitiam, non ipsam virtutem, quam non facit homo, sed opus ejus intelligi voluit. Ecce aperte insinuatur hic quod justitia in homine non est opus hominis, sed Dei; quod et de aliis virtutibus itidem intelligendum est.
 
@@ -3184,7 +3183,7 @@ De gratia quae liberat voluntatem; quae si virtus est, virtus non est ex libero 
 ### Ex quo sensu dicuntur ex gratia incipere bona merita, et de qua gratia hoc intelligatur.
 
 
-[0715] {#pl.192.0715}
+[715] {#pl.192.715}
 Ex quo sensu dicuntur ex gratia incipere bona merita, et de qua gratia hoc intelligatur.
 4. Cum ergo ex gratia dicuntur esse bona merita et incipere, aut intelligitur gratia gratis dans, id est, Deus, vel potius gratia gratis data, quae voluntatem hominis praevenit. Non enim esset magnum si haec a Deo dicerentur esse, a quo sunt omnia; sed potius ejus gratia gratis data intelligitur, ex qua incipiunt bona merita; quae cum ex sola gratia esse dicantur, non excluditur liberum arbitrium, quia nullum meritum est in homine quod non sit per liberum arbitrium. Sed in bonis merendis causae principalitas gratiae attribuitur, quia principalis causa bonorum meritorum est ipsa gratia, qua excitatur liberum arbitrium et sanatur, atque juvatur voluntas hominis ut sit bona.
 
@@ -3207,7 +3206,7 @@ Epilogat ut alia addat.
 ### Quod idem usus est virtutis, et liberi arbitrii; sed virtutis principaliter.
 
 
-[0716] {#pl.192.0716}
+[716] {#pl.192.716}
 Quod idem usus est virtutis, et liberi arbitrii; sed virtutis principaliter.
 9. Idem nempe usus bonus ex virtute est, et ex libero arbitrio; sed ex virtute principaliter. Et bonus ille usus in magnis bonis annumerandus est. Illa autem gratia praeveniens, quae et virtus est, non usus liberi arbitrii est, sed ex ea potius est bonus usus liberi arbitrii, quae nobis est a Deo, non a nobis. Usus vero bonus arbitrii, et ex Deo est, et ex nobis; et ideo bonum meritum est. Ibi enim solus Deus operatur hic, Deus et homo. Hoc meritum ex illa purissima gratia provenit: quod Apostolus notavit dicens, 1 Cor. 15: Gratia Dei sum id quod sum; et: Gratia ejus in me vacua non fuit. Super quem locum Aug., de Gratia et libero Arbit., cap. 5 et 6, in tom. 7, ita ait: Recte gratiam nominat, primum enim solam gratiam dat Deus, et nonnisi gratiam, cum non praecedant nisi mala merita: sed post per gratiam incipiunt bona merita. Et ut ostenderet etiam liberum arbitrium, addit: Et gratia ejus in me vacua non fuit. Et ne ipsa voluntas sine gratia Dei putetur aliquid boni posse, subdit: Non autem ego solus, scilicet, sine gratia; sed gratia Dei mecum, id est, cum libero arbitrio. Plane cum data fuerit gratia, incipiunt esse nostra merita bona; per illam tamen, quia si illa defuerit, cadit homo.
 
@@ -3222,7 +3221,7 @@ Quibus auctoritatibus muniunt quod virtutes sint motus mentis.
 ### DISTINCTIO XXVIII. PRAEDICTA REPETIT UT ALIA ADDAT, DEFINITAM ASSIGNATIONEM PONENS DE GRATIA ET LIBERO ARBITRIO CONTRA PELAGIANOS.
 
 
-[0717] {#pl.192.0717}
+[717] {#pl.192.717}
 DISTINCTIO XXVIII. PRAEDICTA REPETIT UT ALIA ADDAT, DEFINITAM ASSIGNATIONEM PONENS DE GRATIA ET LIBERO ARBITRIO CONTRA PELAGIANOS.
 1. Id vero inconcusse et incunctanter teneamus, liberum arbitrium sine gratia praeveniente et adjuvante non sufficere ad salutem et justitiam obtinendam; nec meritis praecedentibus gratiam Dei advocari, sicut Pelagiana haeresis tradidit. Nam, ut ait Aug. lib. 1 Retract.: Novi haeretici Pelagiani liberum sic asserunt voluntatis arbitrium, ut gratiae Dei nonrelinquant locum, quam secundum merita nostra dari asserunt. Pelagianorum haeresis, omnium recentissima a Pelagio monacho exorta est. Hi Dei gratiae qua praedestinati sumus, et qua meruimus de potestate tenebrarum erui, in tantum inimici sunt, ut sine hac credant hominem posse facere omnia divina mandata. Denique Pelagius a fratribus increpatus, quod nihil tribueret adjutorio gratiae Dei, ad ejus mandata facienda, non eam libero arbitrio praeponebat, sed infideli calliditate supponebat dicens ad hoc eam dari hominibus, ut quae facere per liberum arbitrium jubentur, facilius possint implere per gratiam. Dicendo utique facilius possint, voluit credi, etsi difficilius, tamen posse homines sine gratia facere jussa divina. Illam vero gratiam Dei, sine qua nihil boni possumus facere, non esse dicunt nisi in libero arbitrio, quod nullis suis praecedentibus meritis ab illo accepit nostra natura, ipso ad hoc tantum juvante nos per suam legem atque doctrinam, ut discamus quae facere et quae sperare debeamus; non autem ad hoc per donum Spiritus sancti, ut quae didicerimus esse facienda, faciamus. Ac per hoc divinitus nobis dari scientiam confitentur, qua ignorantia pellitur; charitatem autem negant divinitus dari, qua pie vivitur; ut, scilicet, sit donum Dei scientia, quae sine charitate inflat; et non sit donum Dei ipsa charitas, quae ut scientia non inflet, aedificat. Destruunt etiam orationes quas facit Ecclesia sive pro infidelibus et doctrinae Dei resistentibus, ut convertantur ad Deum; sive pro fidelibus, ut augeatur Dei fides, et perseverent in ea. Haec quippe non ab ipso accipere, sed a seipsis homines habere contendunt; gratiam Dei, qua liberamur ab impietate, dicentes secundum merita nostra dari. Parvulos etiam sine ullo peccati originalis vinculo asserunt nasci.
 
@@ -3233,7 +3232,7 @@ Hic ponit ea quibus suum confirmant errorem, verbis Augustini contra ipsum utent
 ### Aliud testimonium Augustinus ponit quo Pelagius pro se utebatur.
 
 
-[0718] {#pl.192.0718}
+[718] {#pl.192.718}
 Aliud testimonium Augustinus ponit quo Pelagius pro se utebatur.
 3. Similiter et innitebatur Pelagius verbis Augustini contra gratiam, qui in libro de duabus Animabus dicit, cap. 12, et Retract., c. 15: Peccati reum tenere quemquam, quia non fecit quod facere non potuit, summae iniquitatis et insaniae est. His auditis exiliit Pelagius, dicens: Cur ergo parvuli et illi qui non habent gratiam, sine qua non possunt facere mandata divina, rei tenentur? Hoc autem qua occasione dixerit, in libro Retract. Pelagio respondens aperit. Id enim contra Manichaeos dixit; qui in homine duas naturas esse contendunt, unam bonam ex Deo, alteram malam ex gente tenebrarum, quae nunquam bona fuit, nec bonum velle potest; quod si esset, non videretur ei imputandum esse si bonum non faceret.
 
@@ -3260,7 +3259,7 @@ Testimonio Hieronymi astruit quid teneudum sit de gratia et libero arbitrio; ubi
 ### DISTINCTIO XXIX. UTRUM HOMO ANTE PECCATUM EGUERIT GRATIA OPERANTE ET COOPERANTE.
 
 
-[0719] {#pl.192.0719}
+[719] {#pl.192.719}
 DISTINCTIO XXIX. UTRUM HOMO ANTE PECCATUM EGUERIT GRATIA OPERANTE ET COOPERANTE.
 1. Post haec considerandum est utrum homo ante peccatum eguerit gratia operante et cooperante? Ad quod breviter dicimus, quia non cooperante tantum, sed etiam operante gratia indigebat: non quidem secundum omnem operandi modum operantis gratiae, operatur enim liberando et praeparando voluntatem hominis ad bonum. Egebat itaque homo ea, non ut liberaret voluntatem suam, quae peccati serva non fuerat; sed ut praepararet ad volendum efficaciter bonum, quod per se non poterat. Non enim poterat bonum mereri sine gratia, ut August. in Ench., c. 106, in tom. 3, evidenter tradit. Illam, inquit, immortalitatem in qua poterat non mori natura humana, perdidit per liberum arbitrium. Hanc vero in qua non poterat mori acceptura est per gratiam, quam fuerat, si non peccasset, acceptura per meritum, quamvis sine gratia nec tunc ullum meritum esse potuisset, quia etsi peccatum in solo erat arbitrio constitutum, non tamen justitiae habendae vel retinendae sufficiebat liberum arbitrium, nisi divinum praeberetur adjutorium. Ecce his verbis satis ostenditur quod ante peccatum homo indigebat gratia operante et cooperante. Non enim habebat quo pedem movere posset sine gratiae operantis et cooperantis auxilio; habuit tamen quo poterat stare.
 
@@ -3279,7 +3278,7 @@ Quomodo intelligendum sit illud: Ne sumat de ligno vitae, et comedat, et vivat i
 ### De flammeo gladio ante paradisum posito. (Aug., super Gen., lib. 11, c. 40.)
 
 
-[0720] {#pl.192.0720}
+[720] {#pl.192.720}
 De flammeo gladio ante paradisum posito. (Aug., super Gen., lib. 11, c. 40.)
 5. Ne vero ad illud posset accedere, collocavit Deus ante paradisum cherubin, et flammeum gladium atque versatilem, ad custodiendam viam ligni vitae. Quod juxta litteram potest hoc modo accipi, quia per ministerium angelorum ignea custodia ibi constituta fuit. Hoc enim per coelestes potestates in paradiso visibili factum esse credendum est, ut per angelicum ministerium ibi esset quaedam ignea custodia; non tamen frustra, sed quia aliquid significat de paradiso spirituali. Cherubin enim interpretatur plenitudo scientiae: haec est charitas, quia plenitudo legis est dilectio (Rom. 13) . Gladius autem flammeus poenae temporales sunt, quae versatiles sunt, quia tempora volubilia sunt. Illa ergo ad custodiam ligni vitae ideo posita sunt ante paradisum, quia ad vitam non reditur nisi per cherubin, scilicet, plenitudinem scientiae, id est, charitatem; et per gladium versatilem, id est, tolerantiam passionum temporalium.
 
@@ -3302,7 +3301,7 @@ Utrum illud peccatum fuerit originale, vel actuale.
 ### Quomodo intrasse in mundum dicunt.
 
 
-[0721] {#pl.192.0721}
+[721] {#pl.192.721}
 Quomodo intrasse in mundum dicunt.
 3. Hoc autem dicunt intrasse in mundum, non traductione originis, sed similitudine praevaricationis; omnesque in illo uno peccasse dicunt, quia omnibus ille unus peccandi exemplum extitit. Hoc male senserunt quidam haeretici, qui dicti sunt Pelagiani; de quibus Aug., in libro de Baptismo parvulorum, commemorat dicens: Sciendum est, inquit, haereticos quosdam qui nominati sunt Pelagiani, dixisse peccatum primae transgressionis in alios homines non propagatione, sed imitatione transisse. Unde etiam in parvulis nolunt credere per baptismum solvi originale peccatum, quod in nascentibus nullum esse omnino contendunt. Sed eis dicitur, quia si Apostolus peccatum imitationis, non propagationis, intelligi voluisset, ejus principem non Adam, sed diabolum diceret, de quo in libro Sap. 2 dicitur: Invidia diaboli mors intravit in orbem terrarum. Et quia non vult intelligi hoc esse factum propagatione, sed imitatione, continuo subjunxit Scriptura: Imitantur autem eum, qui sunt ex parte ipsius. Imitantur quidem Adam, quotquot per inobedientiam transgrediuntur mandatum Dei. Sed aliud est quod exemplum est voluntate peccantibus, aliud quod origo est cum peccato nascentibus. Non est igitur accipiendum peccatum Adae transisse in omnes imitationis tantum exemplo, sed propagationis et originis vitio.
 
@@ -3321,7 +3320,7 @@ Quod originale peccatum sit culpa, auctoritatibus probat.
 ### Quid sit quod dicitur peccatum originale, scilicet fomes peccati, id est, concupiscentia.
 
 
-[0722] {#pl.192.0722}
+[722] {#pl.192.722}
 Quid sit quod dicitur peccatum originale, scilicet fomes peccati, id est, concupiscentia.
 7. Nunc superest videre quid sit ipsum originale peccatum; quod cum non sit actuale, non est actus sive motus animae vel corporis. Si enim actus est animae vel corporis, actuale utique peccatum est; sed actuale non est, non est ergo actus vel motus. Quid ergo originale peccatum dicitur? Fomes peccati, scilicet concupiscentia vel concupiscibilitas, quae dicitur lex membrorum, sive languor naturae, sive tyrannus qui est in membris nostris, sive lex carnis; unde August., in lib. de Baptismo parvulorum, tom. 7: Est in nobis concupiscentia, quae non est permittenda regnare. Sunt et ejus desideria, quae sunt actuales concupiscentiae, quae sunt arma diaboli, quae veniunt ex languore naturae. Languor autem iste, tyrannus est, qui movet mala desideria. Si ergo vis esse victor tyranni, atque inermem inimicum invenire, non obedias concupiscentiae malae. His verbis satis ostenditur fomitem peccati esse concupiscentiam.
 
@@ -3333,7 +3332,7 @@ Quod nomine concupiscentiae intelligatur fomes peccati, et quae dicitur fomes pe
 Quid sit peccatum in quo omnes peccaverunt, scilicet, originale, quod ex inobedientia processit.
 
 
-[0723] {#pl.192.0723}
+[723] {#pl.192.723}
 9. Hoc est originale peccatum, quo peccatores nascuntur omnes concupiscentialiter geniti; quod ex Adam, sive ex ejus inobedientia emanavit, et in posteros demigravit. Unde Apostolus consequenter per inobedientiam unius hominis multos dicit constitutos esse peccatores, quae est actuale peccatum. Cum autem dixerit per unum hominem peccatum intrasse in mundum, et in eo omnes peccasse, de originali dictum esse oportet accipi.
 
 ### Ex quo sensu dictum est: Per inobedientiam unius multi sunt constituti peccatores.
@@ -3355,7 +3354,7 @@ Responsio, ubi aperitur qualiter fuerunt in Adam secundum rationem seminalem, et
 ### Auctoritate et ratione probatur, nihil extrinsecum converti in humanam substantiam quae ab Adam est.
 
 
-[0724] {#pl.192.0724}
+[724] {#pl.192.724}
 Auctoritate et ratione probatur, nihil extrinsecum converti in humanam substantiam quae ab Adam est.
 14. Quod vero nihil extrinsecum in humani corporis naturam transeat, Veritas in Evangelio significat dicens, Matth. 35: Omne quod intrat in os, in ventrem vadit, et in secessum emittitur. Quod etiam ratione ostendi potest hoc modo: Puer qui statim post ortum moritur, in illa statura resurget quam habiturus erat si viveret usque ad aetatem triginta annorum, nullo vitio corporis impeditus. Unde ergo illa substantia quae adeo parva fuit mortua, in resurrectione tam magna erit, nisi sui in se multiplicatione? Unde apparet quod etiam si viveret, non aliunde, sed in se augmentaretur illa substantia. Sicut costa de qua facta est mulier, et sicut panes evangelici. Non inficiamur tamen quin cibi et humores in carnem et sanguinem transeant; sed non in veritate humanae naturae, quae a primis descendit parentibus, quae sola in resurrectione erit; reliqua vero caro in quam cibi transeunt, tanquam superflua in resurrectione deponetur, quae tamen ciborum aliarumque rerum fomentis coalescit.
 
@@ -3378,7 +3377,7 @@ Quod propter corruptionem carnis quae est causa peccati, dicitur peccatum esse i
 ### De causa originalis peccati, quae est in carne, utrum sit culpa, an poena.
 
 
-[0725] {#pl.192.0725}
+[725] {#pl.192.725}
 De causa originalis peccati, quae est in carne, utrum sit culpa, an poena.
 5. Hic quaeri solet utrum causa peccati originalis quae dicta est esse in carne, culpa sit, vel poena, sive aliquid aliud. Culpa esse non potest, quia culpa non est in irrationali. Si enim culpa esset in carne ante infusionem animae, actualis esset, vel originalis. Sed actualis ibi non est; nec originalis culpa est, quia ipsa causa est originalis peccati. Si autem poena est, quae est illa? Passibilitas, vel mortalitas, vel alia corruptio; hos enim defectus carni inesse constat.
 
@@ -3397,7 +3396,7 @@ Quare dicatur originale hic dicitur cum epilogo.
 ### Objectio quorumdam nitentium probare peccatum non traduci ex lege coitus.
 
 
-[0726] {#pl.192.0726}
+[726] {#pl.192.726}
 Objectio quorumdam nitentium probare peccatum non traduci ex lege coitus.
 9. Sed ad hoc opponitur hoc modo: In ipso conceptu ubi dicitur transmitti peccatum, propagatur caro, nec tamen infunditur anima secundum physicen; sed jam effigiatis corporibus, quod etiam Moyses, in Exod. c. 21, aperte significat, ubi ait de percussura mulieris praegnantis: Si quis, inquit, percusserit mulierem praegnantem et abortum fecerit, si adhuc informe fuerit puerperium, mulctabitur pecunia; si autem formatum fuerit, reddat animam pro anima. Formatum vero intelligitur, propria anima animatum; et informe, quod nondum habet animam. In ipso ergo conceptu cum caro propagatur, nondum infunditur anima. Quomodo ergo ibi peccatum transmittitur, cum peccatum non possit esse ubi anima non est? Ad quod dici potest, quia in illo conceptu dicitur peccatum transmitti, non quia peccatum originale ibi sit, sed quia caro ibi contrahit id ex quo peccatum fit in anima cum infunditur. Et utrumque vocatur conceptus, scilicet cum et caro propagatur formamque corporis humani recipit, et cum anima infunditur, quod aliquando etiam dicitur nativitas. Unde dicitur: Quod natum est in ea. Proprie autem nativitas dicitur in lucem editio.
 
@@ -3412,14 +3411,14 @@ Quod originale peccatum duobus modis dimittitur, scilicet, extenuatione sui, et 
 ### De foeditate quam caro ex libidine coitus contrahit, utrum in baptismo diluatur.
 
 
-[0727] {#pl.192.0727}
+[727] {#pl.192.727}
 De foeditate quam caro ex libidine coitus contrahit, utrum in baptismo diluatur.
 3. Solet autem hic quaeri utrum et ipsa caro in baptismo ab illa foeditate purgetur quam in conceptione ex concupiscentia libidinosa contraxit. Quibusdam videtur quod sicut anima a reatu purificatur, ita et caro ab illa pollutione purgatur: ut sicut duobus completur mysterium baptismi, scilicet, aqua et Spiritu, ita ibi duo purgentur, anima, scilicet, a reatu, et caro ab illa contagione; quod idem probabile est. Alii vero putant tantum animam ibi mundari, carnem vero non ab illa foeditate purgari. Si vero remanet illa foeditas usque ad procreationem filiorum, quae fit concupiscentia carnis, videtur natura carnis magis ac magis corrumpi; et magis corrupta videtur caro prolis quam parentis, quia carne pollutionem quam habuit a conceptu retinente, trahitur polluta, et in concupiscentia concipitur, unde et polluitur; et ita ex duplici causa contaminatur. Unde et major videtur pollutio carnis in prole quam fuerit in parente. Ad quod illi dicunt quia licet caro prolis ex carne foeda seminetur, et in concupiscentia seminis concipiatur, non tamen majorem foeditatem trahit quam caro unde seminatur habuit. Quamvis etiam si foedior atque immundior sit caro prolis, et ideo magis corrupta quam caro parentis, non tamen inde, ut aiunt, fit praejudicium veritati; quia nec absurdum esse dicunt, si carnis natura magis in posterioribus corrupta trahatur, neque ex ipsa magis corrupta anima amplius inficiatur.
 
 ### Ex quo auctore sit illa concupiscentia, Deo scilicet vel alio.
 
 
-[0728] {#pl.192.0728}
+[728] {#pl.192.728}
 Ex quo auctore sit illa concupiscentia, Deo scilicet vel alio.
 4. Praeterea quaeri solet utrum concupiscentia quae post baptismum remanet, et tantum poenalitas est, ante baptismum vero poena erat et culpa, ex Deo auctore sit, vel ex alio. Ad quod breviter respondentes, dicimus quia in quantum poena est, Deum habet auctorem; in quantum vero culpa est, diabolum sive hominem habet auctorem.
 
@@ -3442,7 +3441,7 @@ An anima sit talis ante baptismum qualis a Deo creatur.
 ### An animae ex creatione sint aequales in donis naturalibus.
 
 
-[0729] {#pl.192.0729}
+[729] {#pl.192.729}
 An animae ex creatione sint aequales in donis naturalibus.
 9. Illud quoque non incongrue quaeri solet, utrum omnes animae ex creatione aequales sint, an aliae aliis excellentiores. Pluribus non irrationabiliter videtur quod ex ipsa creatione aliae aliis excellant in naturalibus donis, ut in essentia alia aliis sit subtilior, et ad intelligendum memorandumque habilior, utpote acutiori ingenio et perspicaciori intellectu praedita. Quod non improbabiliter dicitur, cum in angelis ita fuisse constet. Et licet naturalibus donis aliae prae aliis polleant, tamen ante baptismum a corpore discedentes, parem poenam, et post baptismum statim aequalem coronam sortiuntur, quia ingenii acumen vel tarditas, praemium vel poenam in futuro non collocat.
 
@@ -3465,7 +3464,7 @@ Quod in illo uno primo peccato plura reperiuntur.
 ### Ostendit Augustinum sibi fore contrarium, si id sentiret.
 
 
-[0730] {#pl.192.0730}
+[730] {#pl.192.730}
 Ostendit Augustinum sibi fore contrarium, si id sentiret.
 5. Alioquin sibi ipsi contradicere ostenderetur, qui in eodem lib., c. 93, omnium mitissimam dicit esse poenam parvulorum, qui originali tantum tenentur peccato, his verbis: Mitissima sane poena eorum erit, qui praeter peccatum quod originale contraxerunt, nullum insuper addiderunt; et in caeteris qui addiderunt, tanto quisque ibi tolerabiliorem habebit damnationem, quanto minorem habuerit iniquitatem. Ecce hic aperte dicit parvulorum poenam omnium aliarum poenarum esse levissimam. Quod si est, non ergo peccatis patrum praecedentium obligantur, nisi Adae. Si enim pro peccatis parentum actualibus aeternaliter punirentur et pro suo originali, non jam minus, sed forte magis quam ipsorum parentes punirentur. Non ergo pro peccatis parentum actualibus, nec etiam pro actualibus primi parentis, sed pro originali quod a parentibus trahitur, parvuli damnabuntur; pro eo nullam aliam ignis materialis vel conscientiae vermis poenam sensuri, nisi quod Dei visione carebunt in perpetuum. Uno ergo, et non pluribus peccatis, parvuli obligati sunt. Unde etiam ea quibus illa opinio muniri videtur, scilicet, quod peccata et iniquitates in parvulis aliquando Scriptura esse significat, utens plurali numero, ita determinat August. in eodem lib., c. 44: Quia in Scriptura per singularem numerum pluralis numerus saepe significari solet, ut Num. 21: Ora ergo ad Deum, ut auferat a nobis serpentem, non ait serpentes, quos patiebatur populus; et e converso per pluralem significatur singularis numerus, ut in Evangelio, Matth. 2: Mortui sunt enim qui quaerebant animam pueri, non ait mortuus est, cum loqueretur de Herode. Et in Exodo, c. 32: Fecerunt deos aureos, cum unum fecerint vitulum; de quo dixerunt: Isti sunt dii tui, Israel. Ita et illud originale unum plurali numero significatur, cum diximus parvulos in peccatorum remissionem baptizari, et in peccatis vel iniquitatibus concipi.
 
@@ -3476,7 +3475,7 @@ An actuale peccatum Adae sit gravius caeteris.
 ### Responsio contra illos, ubi alia peccata ostenduntur illo majora.
 
 
-[0731] {#pl.192.0731}
+[731] {#pl.192.731}
 Responsio contra illos, ubi alia peccata ostenduntur illo majora.
 7. Ad quod dici potest quia, licet illud peccatum humanam naturam mutaverit in necessitatem mortis, et in totum genus humanum reatum diffuderit, non est tamen putandum gravius fuisse peccato in Spiritum sanctum, quod neque hic, neque in futuro, ut Veritas ait, Matth. c. 12, dimittitur. Quod vero totam humanam naturam corrupit, non ideo est quia gravius fuerit cunctis aliis peccatis; sed quia ab homine commissum est, quando in uno homine tota humana natura consistebat, et ideo tota in eo corrupta est; majoremque effectum mali intulit quantum ad multiplices defectus qui ex eo manaverunt, sed non quantum ad poenam aeternam, quam graviorem non meruit, quam plures postea meruerunt per alia peccata; imo alios graviorem promeruisse credimus iram, quam Adam meruerit.
 
@@ -3495,7 +3494,7 @@ Determinatio praemissarum auctoritatum convenientiam ostendens.
 ### Tuare dixerit in tertiam et quartam generationem, et quare patres tantum commemoravit.
 
 
-[0732] {#pl.192.0732}
+[732] {#pl.192.732}
 Tuare dixerit in tertiam et quartam generationem, et quare patres tantum commemoravit.
 11. Verumtamen si de imitatoribus malorum illud accipitur, quare tertiam et quartam generationem tantum commemoravit, cum in qualibet generatione rei teneantur qui peccata patrum imitantur? Et quare patres commemoravit, cum et illi omnes mali sint, qui quorumlibet malorum peccata imitantur? Sed ideo patres specialiter nominavit, quia maxime patres filii imitari solent, quos praecipue diligunt. Et tertiam et quartam generationem ideo commemoravit, quia solent parentes interdum tamdiu vivere, donec filios tertios et quartos habeant; qui patrum iniquitates videntes, eorum impietatis haeredes per imitationem efficiuntur. Secundum hunc modum recte intelligitur ad litteram quod in Exodo dicitur.
 
@@ -3518,7 +3517,7 @@ Quae fuit origo et causa peccati prima.
 ### Quod mala voluntas secundaria causa fuit malorum.
 
 
-[0733] {#pl.192.0733}
+[733] {#pl.192.733}
 Quod mala voluntas secundaria causa fuit malorum.
 3. Mala autem voluntas illa angeli et hominis, causa est etiam malorum subsequentium, scilicet, malorum operum et malarum voluntatum; unde Aug., in Ench., c. 23, t. 3: Nequaquam dubitare debemus rerum bonarum quae ad nos pertinent, causam non esse nisi bonitatem Dei; malarum vero, ab immutabili bono deficientem boni mutabilis voluntatem, prius angeli, postea hominis; hoc primum est creaturae rationalis malum, id est, prima privatio boni. Ecce habes primam voluntatem boni mutabilis, id est, angeli et hominis, deficientem ab immutabili bono, id est, a Deo, causam esse malarum rerum ad nos pertinentium, quia causa est tam peccatorum, quam poenarum quibus premitur humana natura. Prima ergo origo et causa peccati, bonum fuit; et secunda, malum quod ortum est ex bono.
 
@@ -3533,7 +3532,7 @@ Quod ex praemissis sequitur, scilicet quod cum dicitur malus homo, dicitur malum
 ### Quod regula dialecticorum de contrariis fallit in his, scilicet bono et malo.
 
 
-[0734] {#pl.192.0734}
+[734] {#pl.192.734}
 Quod regula dialecticorum de contrariis fallit in his, scilicet bono et malo.
 6. Ideoque in his contrariis quae mala et bona vocantur, illa dialecticorum regula deficit, qua dicunt, nulli rei duo simul inesse contraria. Nullus enim potus aut cibus simul dulcis est, et amarus. Nullum simul corpus ubi album, ibi et nigrum; et hoc in multis ac pene in omnibus reperitur contrariis, ut in una re simul esse non possint. Cum autem bona et mala nullus ambigat esse contraria, non solum simul esse possunt, sed mala omnino sine bonis et nisi in bonis esse non possunt. Et haec duo contraria ita simul sunt, ut si bonum non esset in quo esset malum, prorsus nec malum esse potuisset: quia non modo ubi consisteret, sed unde oriretur corruptio non haberet, nisi esset quod corrumperetur, quoniam nihil est aliud corruptio quam boni exterminatio. Ex bonis ergo mala orta sunt, et nisi in bonis non sunt; nec fuit prorsus unde oritur ulla mali natura, nisi ex angeli et hominis natura bona, unde primitus orta est voluntas mala. (Ibid. c. 15.)
 
@@ -3552,7 +3551,7 @@ DISTINCTIO XXXV. QUID SIT PECCATUM. (Contra Faust., tom. 6, lib. 22, c. 27.)
 ### Diversorum sententias de peccato ponit.
 
 
-[0735] {#pl.192.0735}
+[735] {#pl.192.735}
 Diversorum sententias de peccato ponit.
 2. Quocirca diversitatis hujus verborum occasione, de peccato plurimi diversa senserunt. Alii enim dicunt voluntatem malam tantum esse peccatum, et non actus exteriores; alii, voluntatem et actus; alii neutrum dicentes, omnes actus esse bonos et a Deo et ex Deo auctore esse, malum autem nihil esse, ut ait August. super Joan. 16 : Omnia per ipsum facta sunt, et sine ipso factum est nihil, id est, peccatum quod nihil est, et nihil fiunt homines, cum peccant. Supra etiam dixit August. quod malum est privatio boni, vel corruptio boni; qui etiam, in lib. 83 Quaest., q. 36, ait: Summum malum nullum modum habet; caret enim omni bono. At modus aliquid boni est; non igitur est, quia nulla specie continetur, totumque hoc nomen mali de speciei privatione repertum est. Item, tom. 3, in Dogmatibus ecclesiasticis, c. 56, dicitur malum vel malitiam non esse a Deo creatam, sed a diabolo inventam, qui et ipse bonus creatus est. Idem etiam, tom. 6, in lib. contra Manichaeos, c. 8, quid sit peccatum ostendit, dicens: Peccare quid aliud est, nisi in veritatis praeceptis vel in ipsa veritate errare? Quod si non voluntate faciunt, peccatores injuste judicantur. Quid ergo in hac tanta varietate tenendum, quidve dicendum?
 
@@ -3571,7 +3570,7 @@ Auctoritatibus probant voluntates et actus omnes esse bona in quantum sunt.
 ### Quid ex praedictis colligitur.
 
 
-[0736] {#pl.192.0736}
+[736] {#pl.192.736}
 Quid ex praedictis colligitur.
 6. Ex praedictis colligitur atque infertur quia si mala voluntas, et mala actio est; in quantum est, bona est. Sed quis est qui diffitetur malam voluntatem esse, et malam actionem? Mala ergo voluntas sive actio, in quantum est, bonum est, et in quantum voluntas est vel actio, bonum similiter est; sed ex vitio mala est, quod vitium a Deo non est, neque aliquid est. Quod August., tom. 4, notasse videtur in lib. 83 Quaest., q. 3, dicens: Vitium est voluntas quo est homo deterior, quod vitium longe abest a voluntate Dei, ut ratio docet. Ex hoc loco probant voluntatem, in quantum vitiosa est, non esse a Deo; in quantum vitiosa est, peccatum est, ut aiunt, in quantum non habet ordinem nec finem debitum. Ita et actio, in quantum ex malo procedit, et ordinem non habet, et ad malum tendit.
 
@@ -3590,7 +3589,7 @@ Alia illorum oppositio contra eosdem.
 ### Utrum malus actus, in quantum peccatum est, sit privatio vel corruptio boni.
 
 
-[0737] {#pl.192.0737}
+[737] {#pl.192.737}
 Utrum malus actus, in quantum peccatum est, sit privatio vel corruptio boni.
 10. Potest etiam quaeri ab eisdem, cum peccatum sit, ut supra dictum est, privatio vel corruptio boni, et omnis actus malus sit peccatum; utrum sit privatio vel corruptio boni in quantum peccatum est; vel non. Si enim in quantum peccatum est, corruptio boni est, cum corruptio vel privatio boni poena sit homini; in quantum ergo peccatum est, poena est. Quod si est, tunc in quantum peccatum est, bonum esse videtur, et a Deo esse. Si autem non in quantum peccatum est, corruptio est, quaeritur ergo secundum quid corruptio sit. Si enim corruptio est, et non in quantum peccatum est, cum non sit bonum, praeterquam in eo quod peccatum est; ergo in quantum bonum est, corruptio vel privatio boni est. §. Ad quod etiam ipsi dicunt actum malum non in quantum est, neque in quantum bonum est, esse privationem vel corruptionem boni, sed in quantum peccatum est; non tamen in quantum peccatum est, poena est, vel aliquid quod a Deo sit. Ut enim ex verbis praemissis Aug. colligitur, peccatum dicitur corruptio vel privatio active, non passive. Nam ideo malum vel peccatum dicitur corruptio boni, quia naturam bonam qualicumque privat bono. Nam si non privat aliquo bono, non nocet, ut supra Aug. ait. Nocet autem; adimit ergo bonum. Non autem nocet, nisi in quantum peccatum est; ergo in quantum peccatum est, privat bono. Itaque in quantum peccatum est, privatio est vel corruptio boni.
 
@@ -3609,7 +3608,7 @@ Qualiter homo se elongat a Deo, scilicet per dissimilitudinem quam facit, hoc es
 ### An poena sit privatio boni?
 
 
-[0738] {#pl.192.0738}
+[738] {#pl.192.738}
 An poena sit privatio boni?
 14. Quaeri autem solet utrum et poena sit privatio vel corruptio boni. Ad quod facile responderi potest, si praedicta ad memoriam revocentur. Diximus enim supra, privationem vel corruptionem boni accipi active vel passive, id est, secundum efficientiam vel effectum. Ideoque privatio vel corruptio boni dicitur peccatum, et poena; sed peccatum secundum efficientiam, quia privat vel corrumpit bonum; poena autem secundum effectum, id est, secundum passionem, quae est effectus peccati. Aliud est enim culpa, aliud poena; alterum est Dei, id est, poena, alterum, diaboli vel hominis, id est, culpa.
 
@@ -3624,7 +3623,7 @@ Ex praedictis quaestio oritur, scilicet an in quantum peccatum est, sit poena pe
 ### Quod cum omne peccatum possit dici poena, non tamen omne est poena peccati.
 
 
-[0739] {#pl.192.0739}
+[739] {#pl.192.739}
 Quod cum omne peccatum possit dici poena, non tamen omne est poena peccati.
 3. Et licet ex hoc sensu omne peccatum mortale possit dici poena, non tamen omne potest dici poena peccati. Poena enim peccati, ut praedictum est, est illud cujus causa est aliud praecedens peccatum. Nam peccatum sic dicitur poena peccati respectu praecedentis, sicut dicitur causa peccati respectu sequentis. Quo fit ut idem peccatum et causa sit, et poena peccati; sed alterius peccati poena, et alterius causa; ut enim Gregorius, in Moral., ait: Peccatum quod poenitentia non diluitur, suo pondere mox ad aliud trahit. Unde fit ut non solum peccatum sit, sed et causa peccati; ex illa quippe culpa subsequens oritur. Peccatum vero quod ex peccato oritur, non solum peccatum, sed poena peccati est, quia justo judicio Deus cor peccantis obnubilat, ut praecedentis peccati merito etiam in alia cadat; quem enim liberare noluit, deserendo percussit. Proinde, ut Aug., tom. 7, lib. 5, contra Julianum, c. 3, ait: Praecedentis est haec poena peccati, et tamen etiam ipsa peccatum est. Judicio enim justissimi Dei traditi sunt, ut ait Apostolus de quibusdam, sive deserendo, sive alio modo explicabili, sive inexplicabili, in passione ignominiae, ut crimina criminibus vindicarentur, et supplicia peccantium non tantum sint tormenta, sed et vitiorum incrementa. Illa ergo peccata quae enumerat Apostolus, quia de superbia sunt, non solum peccata, sed etiam supplicia sunt. Ecce ex his jam fit perspicuum quaedam peccata etiam poenas et causas peccati esse; et illud peccatum esse poenam peccati, quod causam praecedentem habet peccatum; atque illud peccatum esse causam peccati, quod est meritum sequentis culpae.
 
@@ -3643,7 +3642,7 @@ Aperte ostendit peccata quaedam esse poenam peccati, et poenam ipsam justam esse
 ### De quibusdam quae sine dubio peccata sunt et poenae, ut ira, invidia.
 
 
-[0740] {#pl.192.0740}
+[740] {#pl.192.740}
 De quibusdam quae sine dubio peccata sunt et poenae, ut ira, invidia.
 7. Praeterea nullatenus ambigendum est quaedam peccata absque ullo scrupulo poenas esse, ut invidia, quae est dolor alieni boni, et ira; quae etiam non in quantum poenae sunt, peccata sunt; ita etiam de cupiditate et timore, et aliis hujusmodi, sentiendum est. Unde Aug., in lib. 83 Quaestionum, quaest. 77, tom. 4, ait: Omnis perturbatio, passio; omnis cupiditas, perturbatio. Omnis ergo cupiditas, passio. Omnis vero passio cum est in nobis, ipsa passione patimur. Omnis ergo cupiditas cum est in nobis, ipsa cupiditate patimur; et in quantum cupiditas est, patimur ea. Omnis autem passio in quantum ipsa patimur, non est peccatum; ita et de timore. Non enim consequens est ut si patimur timorem, ideo non sit peccatum, quia multa sunt peccata quae patimur, sed non in quantum patimur eis.
 
@@ -3658,7 +3657,7 @@ Determinatio contrarietatem submovens de sanctorum medio.
 ### Epilogum facit ad alia transiturus.
 
 
-[0741] {#pl.192.0741}
+[741] {#pl.192.741}
 Epilogum facit ad alia transiturus.
 10. Satis diligenter eorum posuimus sententiam, qui dicunt omnes actus naturas bonas esse, et in quantum sunt bonos esse. In quo tractatu quaedam interseruimus, quae non ex eorum tantum persona accipienda sunt, quia ab omnibus catholice sapientibus absque haesitatione tenentur; atque auctoritatum testimoniis et rationibus eorumdem traditionem munivimus, qui dicunt omnes actus essentia sui, id est, in quantum sunt, esse bonos, quosdam vero in quantum inordinate fiunt, peccata esse. Addunt quoque quosdam non tantum essentia, sed etiam genere, bonos esse, ut reficere esurientem, qui actus est de genere operum misericordiae; quosdam vero actus absolute ac perfecte bonos dicunt, quos non solum essentia vel genus, sed etiam causa et finis, commendat: ut sunt illi qui ex bona voluntate proveniunt, et bonum finem metiuntur.
 
@@ -3673,7 +3672,7 @@ Qualiter determinent verba Augustini praemissa, quibus ait: Omne quod est, in qu
 ### Secundum hoc res aliquae sunt quae a Deo non sunt, quibus homines mali sunt.
 
 
-[0742] {#pl.192.0742}
+[742] {#pl.192.742}
 Secundum hoc res aliquae sunt quae a Deo non sunt, quibus homines mali sunt.
 3. Ex quo colligitur res aliquas esse quae a Deo non sunt, eisque homines mali sunt. Quod nihilominus et ipsi concedunt, innitentes verbis Augustini superius positis, qui in Ench., cap. 19, determinans illa verba prophetae, Isai. c. 5: Vae his qui dicunt bonum malum! dicit de ipsis rebus quibus homines mali sunt, non de hominibus hoc esse intelligendum. Sunt ergo aliquae res quibus homines mali sunt. Id autem, quo homo fit deterior, a Deo non est; quia, ut ait Augustinus in t. 4, libro 83 Quaest., q. 3: Deo auctore non fit homo deterior. Non est ergo Deus auctor rerum quibus homo deterior fit. At sunt aliquae res, ut dictum est, quibus homines mali fiunt, quia peccata ipsae sunt. Ideoque Scriptura in pluribus contestatur locis, Deum non esse auctorem malorum, id est, eorum quae peccata sunt.
 
@@ -3688,7 +3687,7 @@ Quod de peccato non de poena intelligitur, cum dicitur: Deus non est auctor mali
 ### DISTINCTIO XXXVIII. DE VOLUNTATE ET EJUS FINE, EX QUO ET IPSA JUDICATUR.
 
 
-[0743] {#pl.192.0743}
+[743] {#pl.192.743}
 DISTINCTIO XXXVIII. DE VOLUNTATE ET EJUS FINE, EX QUO ET IPSA JUDICATUR.
 1. Post praedicta, de voluntate ejusque fine disserendum est. Sciendum ergo est quod ex fine suo, ut ait Aug., voluntas cognoscitur utrum recta an prava sit. Finis autem bonae voluntatis beatitudo est, vita aeterna, ipse Deus. Malae vero finis est aliud, scilicet mala delectatio, vel aliquid aliud in quo non debet voluntas quiescere. Finem vero bonum insinuat Propheta dicens: Omnis consummationis vidi finem, etc. Charitas ergo cujus latum mandatum est, finis omnis consummationis est, id est, omnis bonae voluntatis et actionis, ad quam omne praeceptum referendum est. Unde Aug., in Ench., lib. 11, de Trin., c. 6, t. 3: Omnia praecepta divina referuntur ad charitatem. De qua dicit Apostolus, 1 Tim. 1: Finis praecepti est charitas de corde puro, et conscientia bona, et fide non ficta. Omnis itaque praecepti finis charitas est, id est, ad charitatem refertur omne praeceptum. Quod vero ita fit vel timore poenae, vel aliqua intentione carnali, ut non referatur ad charitatem quae est dilectio Dei et proximi, nondum fit quemadmodum oportet fieri, quamvis fieri videatur. Tunc enim recte fiunt quae mandat Deus, et quae consilio monet, cum referuntur ad dilectionem Dei et proximi. His verbis aperte insinuatur quis sit rectus finis voluntatis sive actionis bonae, scilicet charitas, quae et Deus est, ut supra ostendimus.
 
@@ -3703,7 +3702,7 @@ Quod omnes bonae voluntates unum habent finem; et tamen quaedam bonae diversos f
 ### Quaedam huic sententiae videntur adversari.
 
 
-[0744] {#pl.192.0744}
+[744] {#pl.192.744}
 Quaedam huic sententiae videntur adversari.
 4. Verumtamen huic sententiae, qua dictum est fidelium quasdam rectas voluntates diversos fines sortiri, et tamen ad unum referri, videtur obviare quod alibi August. admonet, ne scilicet nobis duos fines constituamus, ita inquiens in lib. de Sermone Domini in monte, tom. 4, c. 24: Non debemus ideo evangelizare ut manducemus, sed ideo manducare ut evangelizemus; ut cibus non sit bonum quod appetitur, sed necessarium quod adjicitur ut illud impleatur. Quaerite primum regnum Dei, et haec omnia adjicientur vobis, Matth. 6. Non dixit: Primum quaerite regnum Dei, et deinde quaerite ista, quamvis sint necessaria; sed ait: Haec omnia adjicientur vobis, id est, haec consequentur si illa quaeratis, ne cum ista quaeritis, illinc avertamini; aut ne duos fines constituatis, ut et regnum propter se appetatis, et ista necessaria propter illud, ergo propter regnum Dei tantum debemus operari omnia, non solam vel cum regno Dei mercedem corporalem meditari. Ecce hic aperte dicit ne duos fines nobis constituamus, sed unum tantum, id est, regnum Dei, cum supra dixerit bonas voluntates alias et alias proprios habere fines.
 
@@ -3714,7 +3713,7 @@ Hic ostenditur quomodo, licet videantur, non repugnent praedicta.
 ### De differentia voluntatis, intentionis, et finis.
 
 
-[0745] {#pl.192.0745}
+[745] {#pl.192.745}
 De differentia voluntatis, intentionis, et finis.
 6. Solet etiam quaeri quid distet inter voluntatem, et intentionem, ac finem. Ad quod dici potest inter voluntatem et finem certo atque evidenti modo distingui, quia voluntas est qua volumus aliquid; finis vero voluntatis est, vel illud quod volumus, per quod impletur ipsa voluntas; vel potius aliud propter quod illud volumus. Intentio vero interdum pro voluntate, interdum pro fine voluntatis accipitur; quae diligens ac pius lector in Scriptura ubi haec occurrunt, discernere studeat. Finis vero voluntatis est delectatio bona vel mala, ad quam nititur quisque pervenire. Unde August. super illum locum psal.: Scrutans corda et renes, sic ait: Deus solus scrutatur corda, id est, quid quisque cogitet; et renes, id est, quid quemque delectet; quia finis curae et cogitationis est delectatio, ad quam cura et cogitatione nititur quisque pervenire. Et paulo post: Opera nostra quae sunt in dictis et factis, possunt homines videre; sed quo animo fiant, et quo venire cupiant, solus Deus videt, qui cum videt cor esse in coelo, et non delectari nos in carne, sed in Domino, id est, cum bonae sunt cogitationes et earum fines, dirigit justum. Idem super alterius psal. locum illum, scilicet: In laqueo isto quem absconderunt, comprehensus est pes eorum, dicit: Pes animae amor est, quia si pravus est, dicitur cupiditas vel libido; si rectus, dicitur charitas. Eo movetur anima quasi ad locum quo tendit, id est, ad delectationem bonam vel malam, quo se pervenisse per amorem laetatur. Finis ergo voluntatis, ut praemissum est, dicitur et illud quod volumus, et illud propter quod volumus; et intentio ad illud respicit propter quod volumus, et voluntas ad illud quod volumus; ut, verbi gratia, si velim esurientem reficere ut habeam vitam aeternam, voluntas est qua volo reficere esurientem, cujus finis est refectio esurientis; intentio vero est, qua sic ad vitam pervenire volo. Finis vero supremus est ipsa vita, ad quam et alius finis refertur.
 
@@ -3729,7 +3728,7 @@ DISTINCTIO XXXIX. CUM VOLUNTAS SIT DE HIS QUAE HOMO NATURALITER HABET, QUARE PEC
 ### Quare actus voluntatis sit peccatum, si actus aliarum potentiarum non sint peccata.
 
 
-[0746] {#pl.192.0746}
+[746] {#pl.192.746}
 Quare actus voluntatis sit peccatum, si actus aliarum potentiarum non sint peccata.
 2. Sed adhuc quaeritur quare hujus naturalis potentiae actus peccatum sit, si aliarum potentiarum actus peccata non sunt, scilicet, potentiae memorandi, cujus actus est memorare, et potentiae intelligendi, cujus actus est intelligere. Ad quod et ipsi dicunt quia alterius generis est actus ille voluntatis, quam actus memoriae vel intellectus. Hic enim actus est ad aliquid adipiscendum vel non admittendum, qui non potest esse ex malis, quin sit malus. Velle enim mala malum est, sed intelligere vel memorare mala malum non est. Quamvis eorum quidam etiam hos actus malos esse interdum non improbe asserant. Memorat enim interdum quis malum ut faciat, et quaerit intelligere verum ut sciat impugnare. Ecce qualiter solvitur praemissa quaestio ab his qui tradunt omnia esse bona in quantum sunt. Qui vero dicunt voluntates malas peccata esse, et nullo modo bona, brevius respondent, dicentes actum voluntatis non esse de naturalibus; sed vim ipsam et potentiam volendi, quae semper bonum est, et in omnibus est, etiam in parvulis, in quibus nondum est ejus actus.
 
@@ -3740,7 +3739,7 @@ Quomodo intelligendum sit illud: Et homo etiam qui servus est peccati, naturalit
 ### DISTINCTIO XL. AN EX FINE OMNES ACTUS PENSARI DEBEANT, UT SIMPLICITER BONI VEL MALI DICANTUR.
 
 
-[0747] {#pl.192.0747}
+[747] {#pl.192.747}
 DISTINCTIO XL. AN EX FINE OMNES ACTUS PENSARI DEBEANT, UT SIMPLICITER BONI VEL MALI DICANTUR.
 1. Post haec de actibus adjiciendum videtur utrum et ipsi ex fine, sicut voluntas, pensari debeant boni vel mali. Licet enim secundum quosdam omnes boni sint, in quantum naturaliter sunt; non tamen absolute dicendi sunt omnes boni, nec omnes remunerabiles, sed quidam simpliciter mali dicuntur, sicut et alii boni. Nam simpliciter ac vere sunt boni illi actus, qui bonam causam et intentionem, id est, qui voluntatem bonam comitantur, et ad bonum finem tendunt; mali vero simpliciter dici debent qui perversam habent causam et intentionem. Unde Ambros. ait: Affectus tuus operi tuo nomen imponit. Et August. 19 super psal. 31: Nemo computet bona opera sua ante fidem. Ita enim videntur mihi esse ut magnae vires, et cursus celerrimus praeter viam; quia ubi ipsa fides non erat, bonum opus non erat. Bonum enim opus intentio facit, intentionem fides dirigit. Non valde attendas quid homo faciat, sed quid cum facit attendat, quo lacertos optimae gubernationis dirigat. His testimoniis insinuari videtur ex affectu et fine opera bona esse vel mala. Quibus consonat quod Veritas in Evangelio, Matth. 7, ait: Non potest arbor bona fructus malos facere, neque arbor mala fructus bonos facere. Nomine arboris non natura humanae mentis, sed voluntas intelligitur; quae si mala fuerit, non bona, sed mala opera facit; si vero bona fuerit, bona, non mala opera facit.
 
@@ -3751,14 +3750,14 @@ Utrum omnia opera hominis ex affectu et fine sint bona vel mala.
 ### Aliter Augustinus sentire videtur, qui dicit opera hominis esse bona vel mala ex intentione et causa, praeter quaedam quae per se peccata sunt.
 
 
-[0748] {#pl.192.0748}
+[748] {#pl.192.748}
 Aliter Augustinus sentire videtur, qui dicit opera hominis esse bona vel mala ex intentione et causa, praeter quaedam quae per se peccata sunt.
 3. Sed Augustinus evidentissime docet in libro contra mendacium, cap. 7, in tom. 4, omnes actus secundum intentionem et causam judicandos bonos vel malos, praeter quosdam, qui ita sunt mali, ut nunquam possint esse boni etiamsi bonam videantur habere causam. Interest, inquit, plurimum qua causa, quo fine, qua intentione quid fiat. Sed ea quae constat esse peccata, nullo bonae causae obtentu, nullo quasi bono fine, nulla velut bona intentione facienda sunt. Et quippe opera hominum, si causas habuerint bonas vel malas, nunc sunt bona, nunc mala, quae non sunt per seipsa peccata: sicut victum praebere pauperibus bonum est, si fit causa misericordiae cum recta fide: et concubitus conjugalis quando fit causa generandi, si ea fide fiat, ut gignantur regenerandi. Haec rursus mala sunt, si malas habeant causas: velut si jactantiae causa pascitur pauper, aut lasciviae causa cum uxore concumbitur, aut filii generentur non ut Deo, sed ut diabolo nutriantur. Cum vero opera ipsa per se peccata sunt, ut furta, stupra, blasphemiae, quis dicat causis bonis esse facienda, vel peccata non esse; vel, quod est absurdius, justa peccata esse? Quis dicat: Furemur divitibus, ut habeamus quid demus pauperibus; aut: Falsa testimonia proferamus, non ut inde innocentes laedantur, sed potius salventur? Duo enim bona hic sunt: ut inops alatur, et innocens non puniatur. Aut quis dicat adulterium esse faciendum, ut per illam cum qua fit, homo de morte liberetur? Testamenta etiam vera cur non supprimimus, et falsa supponimus, ne haereditates habeant qui nihil boni agunt, sed hi potius quilindigentes adjuvant? Cur non fiant illa mala propter haec bona, si propter haec bona nec illa sunt mala? Cur non ab immundis meretricibus quas ditant stupratores, rapiat divitias vir bonus, ut indigentibus eas largiatur, cum nullum malum malum sit si pro bono fiat? Quis hoc dicat, nisi qui res humanas moresque conatur et leges subvertere? Quod enim facinus non dicatur recte fieri posse, nec impune tantum, verum etiam gloriose, ut in eo non timeatur supplicium, sed speretur et praemium; si semel consenserimus in malis actibus, non quid fiat, sed quare fiat esse quaerendum, ut quaecumque pro bonis fiant causis, nec ipsa mala esse judicentur? At justitia merito punit eum qui dicit se subtraxisse superflua diviti, ut praeberet pauperi; et falsarium qui alienum corrumpit testamentum, ut is esset haeres qui faceret eleemosynas largas, non ille qui nullas; et eum qui se fecisse adulterium ostendit, ut per illam cum qua fecit, hominem de morte liberaret. Sed dicet aliquis: Ergo aequandus est fur cuilibet furi qui voluntate misericordiae furatur? Quis hoc dixerit? Sed horum duorum non ideo quisquam est bonus, quia pejor est unus. Pejor enim est qui concupiscendo, quam qui miserando furatur. Sed si furtum omne peccatum est ab omni furto abstinendum est. Quis enim dicat esse peccandum, etiamsi aliud sit gravius, aliud levius peccatum? (Lib. eod., c. 8.) Nunc autem quaerimus quis actus peccatum sit vel non; non quid gravius sit vel levius. Intende, lector, propositis verbis tota mentis consideratione, quae non inutilem habent exercitationem; et dignosces quis actus sit peccatum, qui, scilicet, malam habeat causam; nec ille tantum, quia sunt nonnulli actus qui etsi bonam habeant causam, tamen peccata sunt, ut supra positum est. Ex quo consequi videtur quia non semper ex fine judicatur voluntas sive actio mala, sicut in illis quae per se peccata sunt. Illa enim cum quis gesserit pro aliqua bona causa, bonum videtur habere finem; nec ex fine voluntas est mala, nec ex voluntate actio fit mala, sed ex actione voluntas fit prava. In quibus aliqui ponunt actum Judaeorum, qui crucifigendo Christum arbitrabantur se obsequium praestare Deo, quia bonum finem dicunt eos sibi posuisse, scilicet Dei obsequium; et tamen voluntatem eorum et actionem perversam fore asserunt. De bonis autem nulla fit exceptio in praemissis verbis August. quin omnis voluntas bona ex fine sit bona; et ex fine et voluntate omnis actio bona, bona est. Sed non omnis mala voluntas ex fine mala est, nec omnis mala actio ex fine et voluntate mala est; et omnis quae habet malam causam mala est, sed non omnis quae bonam causam habet bona est. Ideoque cum ex affectu dicitur nomen imponi operi, in bonis operibus generaliter vera est haec regula; sed in malis excipiuntur illa quae per se mala sunt. Omnia ergo hominis opera secundum intentionem et causam judicantur bona vel mala, exceptis his quae per se mala sunt, id est, quae sine praevaricatione fieri nequeunt.
 
 ### Quidam dicunt praedicta non posse fieri bono fine.
 
 
-[0749] {#pl.192.0749}
+[749] {#pl.192.749}
 Quidam dicunt praedicta non posse fieri bono fine.
 4. Quae tamen quidam contendunt nunquam habere bonam causam. Qui enim aliena furatur ut pauperibus tribuat, non pro bono, ut aiunt, furatur. Non enim bonum est aliena pauperibus erogare. Qui enim de rapina sacrificium Deo offert, idem facit, ut ait auctoritas, Eccl. 34, ac si filium in conspectu patris victimet, vel sacrificium carnis Deo offerat. Abominabilis nempe Deo est impiorum oblatio. Ita etiam et hominem per adulterium a morte liberare, malum esse dicunt. Etsi enim bonum sit hominem a morte liberare, tamen sic hominem liberare, malum esse asserunt. Ideoque Aug. in superioribus dicunt temperasse sermonem cauteque locutum, ubi ait ea quae constat esse peccata, nullo quasi bono fine, nulla velut bona intentione facienda. Non enim simpliciter dixit bono fine et bona intentione, sed addidit quasi et velut; quia talia non fiunt bono fine et bona intentione, sed intentione quae videtur bona, et fine qui putatur bonus, sed non est. Nec ideo accepit August. ista, ut aiunt, quin causas habeant malas; sed quia causas habent quae videntur bonae, sunt tamen malae.
 
@@ -3769,7 +3768,7 @@ DISTINCTIO XLI. AN OMNIS INTENTIO VEL ACTIO EORUM QUI CARENT FIDE SIT MALA.
 ### Quae praemissae sententiae objiciuntur ex verbis Augustini.
 
 
-[0750] {#pl.192.0750}
+[750] {#pl.192.750}
 Quae praemissae sententiae objiciuntur ex verbis Augustini.
 2. His autem objicitur quod supra dixit Aug., scilicet quod in servili timore, etsi bonum fiat, non tamen bene. Nemo enim invitus bene facit, etiam si bonum est quod facit. Hic enim dicit bonum fieri, sed non bene, ab illo qui charitatem non habet. Qui enim serviliter timet, charitate vacuus est; de quo tamen hic dicit, quia bonum facit, sed non bene. Qui etiam super illum locum psal. 83: Turtur invenit nidum sibi, ubi ponat pullos suos, lib. Confes., n. 1, c. 12, dicit quod Judaei, haeretici, et pagani opera bona faciunt, quia vestiunt nudos, et pascunt pauperes, et hujusmodi; sed non in nido Ecclesiae, id est, in fide; et ideo conculcantur pulli eorum. Quibus illi respondent, dicentes bona opera appellari hujusmodi quae sine charitate fiunt, non quia bona sint quando sic fiunt, quod evidenter supra August. docuit; sed quia bona essent, si aliter fierent; quae in suo genere sunt bona, sed ex affectu sunt mala.
 
@@ -3784,7 +3783,7 @@ Hic ponuntur quaedam August. capitula, quae retractavit, non quasi prave dicta, 
 ### Aliud capitulum.
 
 
-[0751] {#pl.192.0751}
+[751] {#pl.192.751}
 Aliud capitulum.
 5. Illius etiam intelligentia perquirenda est, quod, tom. 6, in lib. de duabus Animabus, c. 10, edidit, inquiens: Nusquam nisi in voluntate peccatum est. Quod etiam in lib. Retract., l. 1, c. 15, plane determinat dicens: Potest putari ista falsa esse sententia qua diximus, nusquam nisi in voluntate esse peccatum, cum Apostolus dicat, Rom. 7: Quod nolo, hoc facio, etc. Sed peccatum quod nusquam est nisi in voluntate, illud praecipue intelligendum est quod justa damnatio consecuta est, id est, primum hominis peccatum. In eodem quoque lib. de duabus Animabus, cap. 10, aliud tradidit consideratione dignum; ait enim: Non nisi voluntate peccatur; ipsamque voluntatem definit dicens: Voluntas est animi motus, cogente nullo, ad aliquid vel non admittendum, vel adipiscendum. Hujus dicti causam aperiens, et intelligentiam pandens, in lib. Retract., lib. 1, c. 15, ait: Hoc propterea dictum est, ut hac definitione volens a nolente discerneretur, et sic ad illos referretur intentio, qui in paradiso fecerunt originem mali, nullo cogente, peccando, id est, libera voluntate; quia et scientes contra praeceptum fecerunt, et ille tentator suasit ut hoc fieret, non coegit. Nam qui nesciens peccavit, non incongruenter nolens peccasse dici potest; quamvis et ipse quidem nesciens fecit, volens tamen fecit. Ita nec tale peccatum sine voluntate esse potuit; sed voluntas facti ibi fuit, non peccati voluntas, quod tamen factum fuit peccatum; hoc enim factum est quod fieri non debuit. Quisquis autem sciens peccat, si potest cogenti ad peccatum sine peccato resistere, nec tamen facit, utique volens peccat; quia qui potest resistere, non cogitur cedere, quapropter peccatum sine voluntate esse non posse verissimum est. Ex his liquet qualiter superiora accipienda sint.
 
@@ -3799,7 +3798,7 @@ DISTINCTIO XLII. AN VOLUNTAS ET ACTIO MALA IN EODEM HOMINE ET CIRCA EAMDEM REM S
 ### Alia contra eosdem oppositio.
 
 
-[0752] {#pl.192.0752}
+[752] {#pl.192.752}
 Alia contra eosdem oppositio.
 2. Sed adhuc eisdem objicitur: Si unum tantum illa duo peccatum sunt, cum quis voluntate mala prius concepta deinde opus patraverit, non pro aliquo reus est, nisi pro quo ante opus reus erat, cum adhuc in sola voluntate peccatum consistebat; nullus enim reus est aeternae mortis, nisi pro peccato; sed peccatum aliud non est admissum actione, quam prius admissum erat voluntate. Non ergo pro aliquo alio iste fit damnabilis actu peccando, quam ante fuerat, cum sola voluntate delinquebat. Ad hoc etiam et illi respondent, dicentes propter peccatum quidem tantum illum furem reum constitui, et quamvis ejus voluntas et actio unum sint peccatum, pro alio tamen reus factus est actu peccando, quam prius erat sola voluntate delinquendo, quia pro actu, qui est aliud quam voluntas, licet non aliud peccatum.
 
@@ -3822,7 +3821,7 @@ De modis peccatorum qui multipliciter assignantur.
 ### Quomodo differant delictum et peccatum.
 
 
-[0753] {#pl.192.0753}
+[753] {#pl.192.753}
 Quomodo differant delictum et peccatum.
 7. Variam quoque appellationem habet. Dicitur enim peccatum etiam delictum. Et delictum fortasse est (ut ait August. in Quaestionibus Levitici) declinare a bono; peccatum est, facere malum. Aliud est enim declicare a bono, aliud est facere malum. Peccatum ergo est perpetratio mali, delictum desertio boni, quod et ipsum ostendit nomen. Quid enim aliud sonat delictum, nisi derelictum? et qui derelinquit, quid derelinquit nisi bonum? Vel delictum est quod ignoranter fit, peccatum quod scienter committitur. Indifferenter tamen et peccatum nomine delicti, et delictum nomine peccati appellitur.
 
@@ -3841,7 +3840,7 @@ Quo sensu utrumque radix dicatur omnium malorum, scilicet et superbia, et cupidi
 ### DISTINCTIO XLIII. DE PECCATO IN SPIRITUM SANCTUM, QUOD DICITUR ETIAM PECCATUM AD MORTEM.
 
 
-[0754] {#pl.192.0754}
+[754] {#pl.192.754}
 DISTINCTIO XLIII. DE PECCATO IN SPIRITUM SANCTUM, QUOD DICITUR ETIAM PECCATUM AD MORTEM.
 1. Est praeterea quoddam peccati genus, caeteris gravius et abominabilius, quod dicitur peccatum in Spiritum sanctum, et de quo in Evangelio Veritas ait, Luc. 12: Qui peccaverit in Spiritum sanctum, non remittetur ei neque hic, neque in futuro. Et Joan. et Epistola 1 canonica, est peccatum ad mortem, non pro eo dico ut quis oret. Qui enim peccat in Patrem, remittetur ei; et qui peccat in Filium, remittetur ei: qui autem blasphemaverit in Spiritum sanctum, non remittetur ei neque hic, neque in futuro. Sed quaeritur quid sit illud peccatum in Spiritum sanctum vel ad mortem? Quidam dicunt illud peccatum esse desperationis vel obstinationis. Obstinatio est induratae mentis in malitia pertinacia, per quam homo fit impoenitens. Desperatio est, qua quis diffidit penitus de bonitate Dei, aestimans suam malitiam divinae bonitatis magnitudinem excedere; sicut Cain qui dixit, Gen. 4: Major est iniquitas mea, quam ut veniam merear. Utrumque vero dicitur peccatum in Spiritum sanctum, quia Spiritus sanctus est amor Patris et Filii, et benignitas qua se invicem et nos diligunt; quae tanta est, cujus finis non est. Recte ergo in Spiritum sanctum delinquere dicuntur, qui sua malitia Dei bonitatem superare putant, et ideo poenitentiam non assumunt; et qui iniquitati tam pertinaci mente inhaerent, ut eam nunquam relinquere proponant, et ad bonitatem Spiritus sancti nunquam redire, patientia Dei abutentes, et de misericordia Dei nimis praesumentes; quibus placet malitia propter se, sicut piis bonitas. Isti nimia pertinacia et praesumptione peccant, aestimantes Deum non esse justum. Illi desperatione, Deum non bonum existimant, tollentes in hoc turbulentissimo iniquitatum mari portum divinae indulgentiae, quo se recipiant fluctuantes. Atque ipsa desperatione addunt peccata peccatis, dicentes misericordiam nullam esse, et quod super peccatores necessaria damnatio debetur.
 
@@ -3852,7 +3851,7 @@ Utrum omnis obstinatio sit peccatum in Spiritum sanctum?
 ### Quod aliter accipitur peccatum in Spiritum sanctum.
 
 
-[0755] {#pl.192.0755}
+[755] {#pl.192.755}
 Quod aliter accipitur peccatum in Spiritum sanctum.
 3. Est etiam alia hujus peccati assignatio. Hoc enim peccatum August. definiens in lib. de Sermone Domini in monte, ait: Peccatum ad mortem est, cum post agnitionem Dei per gratiam Christi oppugnat aliquis fraternitatem, et adversus ipsam gratiam qua reconciliatus est Deo, invidiae facibus agitatur, quod fortasse est peccare in Spiritum sanctum, quod peccatum dicitur non remitti; non quia non sit ignoscendum peccanti si poeniteat, sed quia tanta est labes peccati illius, ut deprecandi humilitatem subire non possit, etiam si peccatum suum mala conscientia agnoscere et renuntiare cogatur: ut Judas, cum dixit peccavi, facilius desperans cucurrit ad laqueum quam humilitate veniam peteret; quod propter magnitudinem peccati jam ex damnatione peccati tales habere credendum est. Ecce quaedam assignatio peccati in Spiritum sanctum, vel ad mortem, hic posita est, qua illud peccatum esse traditur, oppugnatio fraternitatis post agnitionem, et invidentia gratiae post reconciliationem, quod species quaedam obstinationis intelligi potest. Illam tamen definitionem Augustinus in lib. Retract., l. 1, c. 9, rememorans, aliquid adjiciendum ibi fore, nec asserendo se dixisse, aperit, ita dicens: Quod quidem confirmavi, quoniam hoc putare me dixi. Sed tamen addendum fuit si in hac scelerata mentis perversitate finierit hanc vitam, quoniam de quocumque pessimo in hac vita constituto non est desperandum, nec pro illo imprudenter oratur de quo non desperatur. His verbis insinuatur peccatum praemissa definitione descriptum, tunc solum debere dici ad mortem vel in Spiritum sanctum, cum non habet comitem poenitentiam; nec de aliquo peccatore desperandum est in hac vita, et ideo pro omni esse orandum. Unde illud Joan. 5: Non pro eo dico ut quis oret, sic accipiendum videtur, ut pro aliquo peccante ad mortem vel in Spiritum sanctum, postquam finierit hanc vitam, non oremus. Dum autem in hac vita est, nec peccatum illius judicare, nec de illo desperare, sed pro illo orare debemus. Unde Augustinus, de Verbis Domini, de impoenitentia quae est blasphemia in Spiritum sanctum sic ait, tom. 10, serm. 11, post medium: Ista impoenitentia vel cor impoenitens, quamdiu quisque in hac carne vivit, non potest judicari. De nullo enim desperandum est, quamdiu ad poenitentiam patientia Dei adducit: paganus est hodie; judaeus infidelis est hodie; haereticus est hodie: schismaticus est hodie; quid si cras amplectatur catholicam fidem, et sequatur catholicam veritatem? Quid si isti quos in quocumque genere erroris notas, et tanquam desperatissimos damnas, antequam finiant istam vitam agant poenitentiam, et inveniant veram requiem et vitam in futuro? Nolite ergo ante tempus judicare quemquam (1 Cor. 4) . Ex his ostenditur pro singulis peccatoribus in hac vita esse orandum; nec de aliquo esse diffidendum, quia converti potest dum in hac vita est; quia non potest sciri de aliquo utrum peccaverit ad mortem vel in Spiritum sanctum, nisi cum ab hac vita discesserit, nisi forte alicui per Spiritum sanctum mirabiliter revelatum fuerit. Ex praedictis aliquatenus capi potest quomodo accipiatur peccatum in Spiritum sanctum, scilicet, invidentia gratiae fraternitatem impoenitentis oppugnans; quae utique obstinatio esse videtur, et omnis impoenitentis obstinatio atque desperatio. Notandum vero est quod non omnis qui non poenitet impoenitens dici potest, quia impoenitentia proprie obstinati est, et, ut quidam volunt etiam desperati.
 
@@ -3863,7 +3862,7 @@ Alia assignatio peccati in Spiritum sanctum.
 ### DISTINCTIO XLIV. DE POTENTIA PECCANDI; AN SIT HOMINI VEL A SE, VEL A DIABOLO, VEL A DEO.
 
 
-[0756] {#pl.192.0756}
+[756] {#pl.192.756}
 DISTINCTIO XLIV. DE POTENTIA PECCANDI; AN SIT HOMINI VEL A SE, VEL A DIABOLO, VEL A DEO.
 1. Post praedicta consideratione dignum occurrit utrum peccandi potentia sit nobis a Deo, vel a nobis. Putant quidam potentiam recte agendi nobis esse a Deo; potentiam vero peccandi non a Deo, sed a nobis vel a diabolo esse; sicut mala voluntas non a Deo nobis est, sed a nobis et a diabolo, bona autem a Deo tantum nobis est. Bonae namque voluntatis et cogitationis initium non homini ex seipso nasci, sed divinitus parari et tribui in eo Deus evidenter ostendit, quia nec diabolus, nec aliquis angelorum ejus, ex quo in hanc caliginem sunt detrusi, bonam potuit vel poterit resumere voluntatem; quia si possibile foret, ut humana natura postquam a Deo aversa bonitatem perdidit voluntatis, ex seipsa rursus eam habere potuisset, multo possibilius hoc natura haberet angelica, quae quanto minus gravatur terreni corporis pondere, tanto magis hac esset praedita facultate. Non ergo homo vel angelus a se voluntatem bonam habere potest, sed malam. Similiter et de potentia inquiunt, per similitudinem voluntatis de potentia boni vel mali disserentes, quod illa sit a Deo, non ista.
 
@@ -3874,20 +3873,20 @@ Auctoritatibus astruit potentiam peccandi esse a Deo.
 ### An aliquando resistendum sit potestati?
 
 
-[0757] {#pl.192.0757}
+[757] {#pl.192.757}
 An aliquando resistendum sit potestati?
 3. Hic oritur quaestio, non transilienda silentio. Dictum est supra quod potestas peccandi vel nocendi non est homini vel diabolo, nisi a Deo. Apostolus autem dicit, Rom. 13, quod qui potestati resistit, Dei ordinationi resistit. Cum ergo diabolo sit potestas mali Dei ordinatione, ejus potestati non esse resistendum videtur. Sed sciendum est Apostolum ibi loqui de seculari potestate, scilicet rege, et principe, et hujusmodi; quibus non est resistendum in his quae jubet Deus eis exhiberi, scilicet in tributis, et hujusmodi. Si vero princeps aliquis, vel diabolus, aliquid jusserit vel suaserit contra Deum, tunc resistendum est. Unde August., determinans quando resistendum sit potestati, in lib. de Natura boni ait: Si aliquid jubeat potestas quod non debeas facere, hic sane contemne potestatem, timendo majorem potestatem. Ipsos humanarum rerum gradus adverte. Si quid jusserit procurator, numquid faciendum est, si contra proconsulem jubeat? Rursus si quid ipse proconsul jubeat, et aliud jubeat imperator, numquid dubitatur illo contempto illi esse serviendum? Ergo si aliud imperator, aliud jubeat Deus, contempto illo obtemperandum est Deo. Potestati ergo diaboli vel hominis tunc resistamus, cum aliquid contra Deum suggesserit; in quo Dei ordinationi non resistimus sed obtemperamus. Deus enim praecepit, ut in malis nulli potestati obediamus. Jam nunc his intelligendis atque pertractandis, quae ad Verbi incarnati mysterium pertinent, integra mentis consideratione intendamus, ut de ineffabilibus vel modicum aliquid fari, Deo revelante, valeamus.
 
 ### LIBER TERTIUS. DE INCARNATIONE VERBI.
 
 
-[0758] {#pl.192.0758}
+[758] {#pl.192.758}
 LIBER TERTIUS. DE INCARNATIONE VERBI.
 
 ### DISTINCTIO PRIMA. DE INCARNATIONE VERBI, ALIISQUE AD HOC SPECTANTIBUS.
 
 
-[0757] {#pl.192.0757}
+[757] {#pl.192.757.2}
 DISTINCTIO PRIMA. DE INCARNATIONE VERBI, ALIISQUE AD HOC SPECTANTIBUS.
 1. Cum venit igitur plenitudo temporis, ut ait Apostolus, Galat. 4, misit Deus Filium suum, factum de muliere, factum sub lege, ut eos qui sub lege erant redimeret, ut in adoptionem filiorum Dei reciperemur. Tempus autem plenitudinis dicitur tempus gratiae, quod ab adventu Salvatoris exordium sumpsit. Hoc est tempus miserendi, et annus benignitatis; in quo gratia et veritas per Jesum Christum facta est, Joan. 1. Gratia, quia per charitatem impletur quod in lege praecipiebatur. Veritas, quia per Christi adventum exhibetur atque perficitur humanae redemptionis sponsio facta ab antiquo. Filii ergo missio est ipsa Incarnatio. Eo enim missus est, quod in forma hominis mundo visibilis apparuit, de quo supra sufficienter dictum est.
 
@@ -3898,7 +3897,7 @@ Quare Filius carnem assumpsit, non Pater, vel Spiritus sanctus.
 ### Utrum Pater vel Spiritus sanctus potuerit incarnari, vel possit.
 
 
-[0758] {#pl.192.0758}
+[758] {#pl.192.758.2}
 Utrum Pater vel Spiritus sanctus potuerit incarnari, vel possit.
 3. Si vero quaeritur utrum Pater vel Spiritus sanctus incarnari potuerit, vel etiam modo possit, sane responderi potest, et potuisse olim et posse nunc carnem sumere et hominem fieri, tam Patrem quam Spiritum sanctum. Sicut enim Filius homo factus est, ita Pater vel Spiritus sanctus potuit et potest.
 
@@ -3909,7 +3908,7 @@ An Filius, qui tantium carnem accepit, aliquid fecerit quod non Pater vel Spirit
 ### DISTINCTIO II. QUARE TOTAM HUMANAM NATURAM ACCEPIT, ET QUID NOMINE HUMANITATIS VEL HUMANAE NATURAE INTELLIGENDUM SIT.
 
 
-[0759] {#pl.192.0759}
+[759] {#pl.192.759}
 DISTINCTIO II. QUARE TOTAM HUMANAM NATURAM ACCEPIT, ET QUID NOMINE HUMANITATIS VEL HUMANAE NATURAE INTELLIGENDUM SIT.
 1. Et quia in homine tota humana natura vitio corrupta erat, totam assumpsit, id est, animam et carnem, ut totam curaret et sanctificaret. Quod autem humanae naturae sive humanitatis vocabulo anima et caro intelligi debeant, aperte docet Hieronymus in Expositione catholicae fidei, dicens ad Damasum papam: Sic confitemur in Christo unam Filii esse personam, ut dicamus duas perfectas et integras esse substantias, id est, deitatis et humanitatis, quae ex anima continetur et corpore. Ecce aperte ostendit humanitatis nomine animam et corpus intelligi, quae duo assumpsisse Dei Filius intelligitur, ubi hominem sive humanitatem vel humanam naturam accepisse legitur. Errant ergo qui nomine humanitatis non substantiam, sed proprietatem quamdam a qua homo nominatur, significari contendunt ubicumque humanitas Christi memoratur. Ait enim Joannes Damasc.: Sciendum quidem est quod deitatis et humanitatis nomen substantiarum et naturarum est repraesentativum. Natura enim non sic accipitur in Christo, ut cum dicitur una natura esse omnium hominum; quod evidenter idem Joannes ostendit, differentem rationem dicti assignans, cum natura humana in Christo nominatur, et cum una dicitur natura omnium hominum. Ait enim, cum unam hominum naturam dicimus, sciendum est quod non considerantes ad animae et corporis rationem hoc dicimus. Impossibile enim est unius naturae dicere Domini corpus et animam, ad invicem comparata. Sed quia plurimae personae hominum sunt, omnes autem eamdem suscipiunt rationem naturae (omnes enim ex anima et corpore compositi sunt, et omnes naturam animae participant, et substantiam corporis possident), communem speciem plurimarum et differentium personarum, unam naturam dicimus, uniuscujusque scilicet personae duas naturas habentis, et in duabus perfecte naturis, animae scilicet et corporis existentis. In Domino autem Jesu Christo non est communem speciem accipere; neque enim factus est, nec est, nec aliquando fiet alius. Sed Christus ex deitate et humanitate est, in deitateque et humanitate Deus factus est, idem et homo perfectus. Totam ergo hominis naturam, id est, animam et carnem, et horum proprietates sive accidentia assumpsit Deus, non carnem sine anima, nec animam sine ratione, ut haeretici voluerunt; sed et carnem, et animam cum sensibus suis. Unde Joannes Damasc. ait, lib. 3 de orthodoxa Fide, cap. 60: Omnia quae in natura nostra plantavit Deus, Verbum assumpsit, scilicet corpus et animam intellectualem, et horum idiomata. Totus enim totum assumpsit me, ut toti mihi salutem gratificaret. Quod enim inassumptibile est, incurabile est.
 
@@ -3917,7 +3916,7 @@ DISTINCTIO II. QUARE TOTAM HUMANAM NATURAM ACCEPIT, ET QUID NOMINE HUMANITATIS V
 De unione Verbi et carnis mediante anima. (Aug., lib. de Agone christiano, cap. 18.)
 
 
-[0760] {#pl.192.0760}
+[760] {#pl.192.760}
 2. Assumpsit ergo Dei Filius carnem et animam, sed carnem mediante anima; unitum est carni per medium intellectum Verbum Dei. Tantae enim subtilitatis atque simplicitatis est divina essentia, ut corpori de limo terrae formato uniri non congruerit, nisi mediante rationali essentia. Illa autem unio inexplicabilis est adeo, ut etiam Joannes ab utero sanctificatus, se non esse dignum fateatur solvere corrigiam calceamenti Jesu, quia illius unionis modum investigare, aliisque explicare non erat sufficiens. Non sunt ergo audiendi qui non verum hominem Filium Dei suscepisse dicunt, neque natum de femina: sed falsam carnem, et imaginem corporis simulatam ostendisse videntibus. In quem errorem prorumpunt, quia timent quod fieri non possit, scilicet ne humana carne veritas et substantia Dei inquinetur; et tamen praedicant istum visibilem solem radios suos per omnes faeces et sordes corporum spargere, et eos mundos et sinceros servare. Si ergo visibilia munda visibilibus immundis contingi possunt et non coinquinari, quanto magis incommutabilis et invisibilis Veritas per spiritum animam, et per animam corpus suscipiens, totum hominem sine sui commutatione assumpsit, et ab omnibus infirmitatibus liberavit! Ecce hic dicit Dei Sapientiam per spiritum assumpsisse animam, et per animam corpus. Spiritus enim sanctus pars animae superior, et majori similitudine Deo propinquat quam anima, scilicet ipsa eadem secundum inferiorem partem, et anima magis quam corpus, et ideo non incongrue anima dicitur assumpta per spiritum, et corpus per animam.
 
 ### Quod Verbum simul assumpsit carnem et animam; neque caro prius est concepta quam assumpta.
@@ -3931,7 +3930,7 @@ DISTINCTIO III. DE CARNE QUAM VERBUM ASSUMPSIT, QUALIS ANTE FUERIT, ET QUALIS AS
 ### Auctoritate firmat ex tunc fuisse Virginem immunem a peccato.
 
 
-[0761] {#pl.192.0761}
+[761] {#pl.192.761}
 Auctoritate firmat ex tunc fuisse Virginem immunem a peccato.
 2. Quod autem sacra Virgo ex tunc ab omni peccato immunis extiterit, Augustinus evidenter ostendit in libro de Natura et Gratia, cap. 26, inquiens: Excepta sancta virgine Maria, de qua propter honorem Domini, nullam prorsus, cum de peccatis agitur, haberi volo quaestionem. Inde enim scimus quod ei plus sit gratiae collatum ad vincendum ex omni parte peccatum, quod concipere ac parere meruit quem constat nullum habuisse peccatum. Hac ergo Virgine excepta, si omnes sancti et sanctae congregari possent, et quaereretur ab eis an peccatum haberent, quid responderetur nisi quod Joannes ait, c. 1: Si dixerimus quia peccatum non habemus, nos ipsos seducimus? Illa autem Virgo singulari gratia praeventa est atque repleta, ut ipsum haberet ventris sui fructum, quem ex initio habuit universitas Dominum; ut illud quod nascebatur ex propagine primi hominis, tantummodo generis, non criminis originem duceret.
 
@@ -3942,7 +3941,7 @@ Quare non fuit Christus decimatus in Abraham, sicut Levi, cum caro quam accepit 
 ### Qua ratione caro Christi dicta est in Scriptura non fuisse peccatrix, sed similis; quo aperitur quare obligata peccato non fuit in Christo.
 
 
-[0762] {#pl.192.0762}
+[762] {#pl.192.762}
 Qua ratione caro Christi dicta est in Scriptura non fuisse peccatrix, sed similis; quo aperitur quare obligata peccato non fuit in Christo.
 4. Quocirca primitias nostrae massae recte assumpsisse dicitur Christus, quia non carnem peccati, sed similitudinem carnis peccati accepit. Misit enim Deus Filium suum, ut Apostolus ait ad Rom. 8, in similitudinem carnis peccati. Assumpsit enim Verbum carnem peccatrici similem in poena, et non in culpa, et ideo non peccatricem. Caetera vero hominum omnis caro peccati est. Sola illius non est caro peccati, quia non eum mater concupiscentia, sed gratia concepit; habet tamen similitudinem carnis peccati per passibilitatem et mortalitatem, quia esuriit, sitiit, et hujusmodi. Licet ergo eadem caro sit ejus quae est nostra, non tamen ita facta est in utero sicut nostra. Est enim sanctificata in utero, et nata sine peccato, et nec ipse in illa unquam peccavit. In poena ergo similis est nostrae, non in qualitate peccati; quia pollutionem quae ex concupiscentiae motu concepta est, omnino non habuit, nec ex carnali delectatione nata est. Venit ergo ad corpus immaculatum, quod praeter libidinis concupiscentiam fuit conceptum; nec illud in se habuit vitium, quod in aliis est causa peccati, nec in eo peccavit. Ideoque vere dicitur Verbi caro non fuisse in Christo obligata peccato.
 
@@ -3953,7 +3952,7 @@ Quidam videntur adversari illi sententiae qua dictum est carnem Christi non priu
 ### DISTINCTIO IV. QUARE IN SCRIPTURA SAEPIUS TRIBUATUR INCARNATIO QUAE OPUS EST TRINITATIS, SPIRITUI SANCTO, ET DE IPSO CHRISTUS ETIAM CONCEPTUS ET NATUS DICATUR.
 
 
-[0763] {#pl.192.0763}
+[763] {#pl.192.763}
 DISTINCTIO IV. QUARE IN SCRIPTURA SAEPIUS TRIBUATUR INCARNATIO QUAE OPUS EST TRINITATIS, SPIRITUI SANCTO, ET DE IPSO CHRISTUS ETIAM CONCEPTUS ET NATUS DICATUR.
 1. Cum vero Incarnatio Verbi, sicut in superioribus tractatum est, operatio vere sit Patris et Filii, et Spiritus sancti, investigatione dignum nobis videtur, quare in Scriptura Spiritui sancto hoc opus saepius tribuatur, et de ipso Christus conceptus et natus memoretur. Non enim ideo operatio Incarnationis Spiritui sancto saepius tribuitur, quod eam ipse solus sine Patre ac Filio fecerit; sed quia Spiritus sanctus est charitas et donum Patris et Filii; et ineffabili Dei charitate Verbum caro factum est, et ineffabili Dei dono Filius Dei sibi univit formam servi. Non ergo frequens denominatio. Spiritus sancti, ab illo opere Patrem vel Filium secludit; sed potius uno nominato tres intelliguntur, sicut fit saepe in aliis operibus. Unde August., super hoc movens quaestionem, in hunc modum eamdem determinat in Enchir., ita inquiens, c. 38: Cum illam creaturam quam Virgo concepit et peperit, quamvis ad solam personam Filii pertinentem, tota Trinitas fecerit (neque enim separabilia sunt opera Trinitatis), cur in ea facienda Spiritus sanctus solus nominatus est? An etiam quando unus trium in aliquo opere nominatur, universa operari Trinitas intelligitur? ita vere est, et exemplis doceri potest. Audisti propositam quaestionem, ejusdemque solutionem vel expositionem.
 
@@ -3964,7 +3963,7 @@ Quo sensu dicatur Christus conceptus et natus de Spiritu sancto.
 ### Alia ratio, qua dicatur natus de Spiritu sancto.
 
 
-[0764] {#pl.192.0764}
+[764] {#pl.192.764}
 Alia ratio, qua dicatur natus de Spiritu sancto.
 3. Potest etiam dici Christus secundum hominem ideo natus de Spiritu sancto, quia eum fecit. In quantum enim homo est, et ipse factus est, ut ait Apostolus, Galat. 4. Conceptus ergo et natus de Spiritu sancto esse dicitur, non quod Spiritus sanctus fuerit Virgini pro semine; non enim de substantia Spiritus sancti semen partus accepit, sed quia per gratiam Dei et operationem Spiritus sancti de carne Virginis est assumptum, quod Verbo est unitum. Et in Evangelio, Matt. 1, secundum hanc intelligentiam legitur de Maria quod inventa est in utero habens de Spiritu sancto. Cujus dicti rationem Amb., t. 2, insinuans in lib. 2 de Spiritu sancto, c. 5, ait: Quod ex aliquo est, aut ex substantia, aut ex potestate ejus est. Ex substantia, sicut Filius, qui a Patre vel ex Patre; et Spiritus sanctus, qui a Patre et Filio procedit. Ex potestate autem, sicut ex Deo omnia. Quomodo ergo in utero habuit Maria ex Spiritu sancto? Si quasi ex substantia, ergo spiritus in carnem et ossa conversus est. Non utique. Si vero quasi ex operatione et potestate ejus Virgo concepit, quis neget Spiritum sanctum dominicae incarnationis auctorem?
 
@@ -3979,7 +3978,7 @@ DISTINCTIO V. SI PERSONA VEL NATURA PERSONAM VEL NATURAM ASSUMPSIT, ET SI NATURA
 ### Quid de hoc tenendum sit.
 
 
-[0766] {#pl.192.0766}
+[766] {#pl.192.766}
 Quid de hoc tenendum sit.
 2. Nos autem omnis mendacii et contradictionis notam a sacris Paginis secludere cupientes, orthodoxis Patribus atque catholicis doctoribus nulla pravae intelligentiae suspicione notatis, consentimus dicentes, et personam Filii assumpsisse naturam humanam, et naturam divinam humanae naturae in Filio unitam, eamque sibi unisse vel assumpsisse. Unde et vere incarnata dicitur. Quod vero dicitur solus Filius formam servi accepisse, per hoc non excluditur divina natura ab acceptione servilis formae; sed aliae duae personae, Pater scilicet et Spiritus sanctus. Item et illud aliud, scilicet, id quod est proprium Filii, non quod commune est Trinitati, hominem accepit, sic oportet intelligi, id est, proprie in hypostasi Filii, non in tribus communiter personis, divina natura humanam naturam sibi univit. Qui sensus ex verbis Joan. Damasc., in lib. 3 de orthodoxa Fide, cap. 6, confirmatur, qui totam divinam naturam in una hypostaseon incarnatam esse evidenter asserit, dicens: In humanatione Dei Verbi aimus omnem et perfectam naturam deitatis in una hypostaseon incarnatam esse, id est, unitam humanae naturae, et non partem parti. Omni enim humanae naturae aimus esse unitam omnem deitatis naturam vel substantiam. Item eadem est natura in singula hypostaseon, id est, personarum; et quando dicimus naturam Verbi incarnatam esse, secundum beatos, scilicet secundum Athanasium et Cyrillum, deitatem dicimus esse unitam carni, et unam naturam Dei Verbi incarnatam confitemur. Verbum autem et quod commune est substantiae possidet, et quod proprietatis est habens hypostaseos, id est, personae. Et ex his manifeste ostenditur quod natura divina incarnata est. Unde et eadem vere dicitur suscepisse humanam naturam.
 
@@ -3990,7 +3989,7 @@ An divina natura debeat dici caro facta.
 ### Quare non accepit personam hominis, cum hominem acceperit.
 
 
-[0767] {#pl.192.0767}
+[767] {#pl.192.767}
 Quare non accepit personam hominis, cum hominem acceperit.
 4. Ideo vero non personam hominis assumpsit, quia caro illa et anima illa non erant unita in unam personam, quam assumpserit; quia non ex illa constabat persona, quando illis unitum Verbum est. Nam sibi invicem unita sunt simul cum Verbo. Altera tamen unione invicem unita sunt illa duo, scilicet anima et caro; alia unione Verbo unita sunt. Quia alia est unio animae illius ad carnem, et alia est unio Verbi ad animam illam, et ad carnem. Non ergo accepit Verbum Dei personam hominis, sed naturam; quia non erat ex carne illa et anima illa una composita persona quam Verbum accepit, sed accipiendo univit, et uniendo accepit.
 
@@ -4005,7 +4004,7 @@ DISTINCTIO VI. DE INTELLIGENTIA HARUM LOCUTIONUM: DEUS FACTUS EST HOMO, DEUS EST
 ### Quorumdam sententiam refert.
 
 
-[0768] {#pl.192.0768}
+[768] {#pl.192.768}
 Quorumdam sententiam refert.
 2. Alii enim dicunt in ipsa Verbi Incarnatione hominem quemdam ex anima rationali et humana carne constitutum; ex quibus omnis verus homo constituitur, et ille homo coepit esse Deus, non quidem natura Dei, sed persona Verbi; et Deus coepit esse homo ille. Concedunt etiam hominem illum assumptum a Verbo et unitum Verbo, et tamen esse Vere bum: et ea ratione tradunt dictum esse Deum factum hominem, vel esse hominem, quia Deus factus est, id est, coepit esse quaedam substantia ex anima rationali et humana carne subsistens; et illa substantia facta est, id est, coepit esse Deus, non tamen demigratione naturae in naturam, sed utriusque naturae servata proprietate factum est, ut Deus esset illa substantia, et illa substantia esset Deus. Unde vere dicitur: Deus factus est homo, et: Homo factus est Deus, et: Deus est homo, et: Homo Deus, et: Filius Dei, filius hominis, et e converso. Cumque dicant illum hominem ex anima rationali et humana carne subsistere, non tamen fatentur ex duabus naturis esse compositum, divina, scilicet, et humana; nec illius partes esse duas naturas, sed animam tantum et carnem.
 
@@ -4016,7 +4015,7 @@ Auctoritates ponit quibus muniunt suam sententiam.
 ### Aliorum sententia.
 
 
-[0769] {#pl.192.0769}
+[769] {#pl.192.769}
 Aliorum sententia.
 4. Sunt autem et alii qui istis in parte consentiunt, sed dicunt hominem illum non ex anima rationali et carne tantum, sed ex humana et divina natura, id est, ex tribus substantiis, divinitate, carne et anima, constare; et hunc Jesum Christum fatentur, et unam personam tantum esse; ante incarnationem vero solummodo simplicem, sed in incarnatione factam compositam ex divinitate et humanitate. Nec est ideo alia persona quam prius, sed cum prius esset Dei tantum persona, in incarnatione facta est etiam hominis persona; non ut duae essent personae, sed ut una et eadem esset persona Dei et hominis. Persona ergo quae prius erat simplex, et in una tantum natura existens, in duabus et ex duabus subsistit naturis; et persona quae tantum Deus erat, facta est etiam verus homo subsistens non tantum ex anima et carne, sed etiam ex divinitate; nec tamen persona illa debet dici facta persona, quamvis dicatur facta persona hominis. Facta est igitur illa persona (ut quibusdam placet) quiddam subsistens ex anima et carne; sed non est facta persona vel substantia, vel natura, et in quantum est illa subsistens, composita est; in quantum autem Verbum est, simplex est.
 
@@ -4027,7 +4026,7 @@ Auctoritates etiam ponit, quae hanc probant sententiam.
 ### Tertia aliorum sententia.
 
 
-[0770] {#pl.192.0770}
+[770] {#pl.192.770}
 Tertia aliorum sententia.
 6. Sunt etiam alii, qui in Incarnatione Verbi non solum personam ex naturis compositam negant, verum etiam hominem aliquem sive etiam aliquam substantiam ibi ex anima et carne compositam vel factam diffitentur. Sed sic illa duo, scilicet animam et carnem, Verbi personae vel naturae unita esse aiunt, ut non ex illis duobus, vel ex his tribus aliqua natura vel persona fieret sive componeretur, sed illis duobus velut indumento Verbum Dei vestiretur, ut mortalium oculis congruenter appareret. Qui ideo dicitur vere factus homo, quia veritatem carnis et animae accepit. Quae duo etiam in singularitatem vel unitatem suae personae accepisse legitur, non quia illa duo, vel aliqua res ex illis composita sit una persona cum Verbo, vel sit Verbum, sed quia illis duobus accedentibus Verbo, non est personarum numerus auctus, ut fieret quaternitas in Trinitate; et quia ipsa persona Verbi quae prius erat sine indumento, assumptione indumenti non est divisa vel mutata, sed una eademque immutata permansit. Qui secundum habitum, Deum hominem factum dicunt. Accipiendo enim hominem dictus est Deus, factus est homo; et propter acceptum hominem, dicitur Deus vere esse homo: et propter assumentem Deum, dicitur homo esse Deus. Nam si essentialiter, inquiunt illi, Deus esse homo, vel homo esse Deus intelligeretur, tunc si Deus assumpsisset hominem in sexu muliebri, et mulier essentialiter Deus esset, et e converso. At potuit Deus assumpsisse hominem in sexu muliebri, potuit ergo mulier esse Deus, et e converso. (Greg. super Ezechielem.)
 
@@ -4038,7 +4037,7 @@ Auctoritates inducit quibus haec sententia roboratur.
 ### DISTINCTIO VII. POSITIS SENTENTIIS PROLATISQUE TESTIMONIIS, INTELLIGENTIAS PROPOSITARUM LOCUTIONUM EXEQUITUR SECUNDUM SINGULAS SENTENTIAS, ET PRIUS SECUNDUM PRIMAM.
 
 
-[0772] {#pl.192.0772}
+[772] {#pl.192.772}
 DISTINCTIO VII. POSITIS SENTENTIIS PROLATISQUE TESTIMONIIS, INTELLIGENTIAS PROPOSITARUM LOCUTIONUM EXEQUITUR SECUNDUM SINGULAS SENTENTIAS, ET PRIUS SECUNDUM PRIMAM.
 1. Secundum primam vero dicitur Deus factus homo, et homo factus Deus, quia Deus coepit esse quaedam substantia rationalis, quae ante non fuerat: et illa substantia coepit esse Deus, et hoc gratia, non natura vel meritis habuit. Unde recte dicitur Christus, in quantum homo, praedestinatus esse Filius Dei. Huic autem sententiae opponitur: Si illa substantia coepit esse Deus, et Deus illa, quaedam ergo substantia est Deus, quae non semper fuit Deus; et quaedam substantia est Deus, quae non est divina substantia; et Deus est aliquid, quod non semper fuit. Quod et illi concedunt, Origenis testimonio innitentes, qui ait: Factus est sine dubio id quod prius non erat: sed addidit, secundum carnem. Secundum Deum vero erat prius, et non erat quando non erat. Aliis quoque pluribus modis illi sententiae potest opponi: quibus supersedemus, exercitationis studium lectori relinquentes, et ad alia properantes.
 
@@ -4061,7 +4060,7 @@ Quaedam ponit quae praemissis videntur adversari.
 ### Qualiter his respondeant.
 
 
-[0773] {#pl.192.0773}
+[773] {#pl.192.773}
 Qualiter his respondeant.
 6. Haec autem in hunc modum determinant, quia cum dicitur: aliud Verbum Dei, aliud homo, sive alia substantia Deus, alia homo; alterius naturae significatur Christus esse, in quantum est homo, et alterius, in quantum est Deus: et aliud natura qua est homo, aliud natura qua est Deus. Ut enim ait Joan. Damasc., lib. de orthodoxa Fide 3, in initio capitis: Inconverse et inalterabiliter unitae sunt ad invicem naturae: neque divina distante a propria simplicitate, neque humana aut conversa in deitatis naturam, aut in non existentiam divisa, neque ex duabus una facta composita natura. Composita enim natura neutri earum ex quibus componitur naturis, homousia, id est, consubstantialis esse potest, ex alteris perficiens alteram; ut corpus ex quatuor elementis compositum, nec ignis nominatur, nec aer, nec terra, nec aqua, nec horum alicui homousion dicitur. Si ergo secundum haereticos Christus unius compositae naturae post unionem extitit, ex simplici natura conversus est in compositam; et neque Patri simplicis naturae existenti, neque matri est homousios; et neque Deus neque homo denominabitur, sed Christus solum; et erit hoc nomen, scilicet Christus, non personae ipsius natura, sed unius secundum ipsos compositae naturae; nos autem Christum non unius compositae naturae dogmatizamus, et hoc nomen, scilicet, Christus, personae dicimus non monotropon, id est, uno modo dictum, sed duarum naturarum esse significativum, scilicet, deitatis et humanitatis. Ex deitate autem et humanitate Deum perfectum, et hominem perfectum eumdem et esse et dici, ex duabus et in duabus naturis confitemur. Sic ergo dicitur aliud esse Filius Dei, aliud filius hominis, quia alterius est substantiae vel naturae in quantum est Filius Dei, et alterius in quantum est filius hominis: non quod ipse Filius Dei et hominis sit duo illa diversa, id est, duae diversae naturae.
 
@@ -4077,7 +4076,7 @@ Alia etiam verba auctoritatum adnotat ut determinet.
 Hic quamdam ponit auctoritatem, quae multum videtur huic sententiae opposita.
 
 
-[0774] {#pl.192.0774}
+[774] {#pl.192.774}
 9. Est autem et aliud quod huic sententiae plurimum videtur obviare. Ait enim August., in lib. 1 contra Maximinum: Christus una persona est geminae substantiae, quia et Deus est et homo est; nec tamen Deus vel homo, pars hujus substantiae dici potest, alioquin Filius Dei Deus, antequam susciperet formam servi, non erat totus, et crevit cum homo divinitati ejus accessit. Ecce Deum dicit non esse partem illius personae. Unde videtur illa persona non constare Deo et homine. Ad quod etiam illi dicunt illam personam non ita constare ex Deo et homine, quasi totum ex partibus. Ita enim partes alicujus totius conveniunt, ut ex illis quod non erat constituatur. Non autem sic humana et divina natura in Christo uniuntur. Inexplicabilis enim est istius unionis, quae non est partium, ratio. Quidam tamen nomine Dei ibi personam significari putant, quia de tribus agebat personis, quarum nullam Trinitatis partem esse dicebat, sicut pars istius personae non est Deus. Quod si de persona intelligatur, manifestum est quia persona non est pars personae. Posita est diligenter sententia secunda, et ejus explanatio: cui in nullo vel in modico obviant auctoritates in tertia sententia inductae, quae jam consideranda est.
 
 ### Tertia sententia, quae sit praemissarum propositionum intelligentia.
@@ -4095,7 +4094,7 @@ Quod non debet dici homo dominicus.
 ### Quod praedicta non sufficiunt ad cognoscendam hanc quaestionem.
 
 
-[0775] {#pl.192.0775}
+[775] {#pl.192.775}
 Quod praedicta non sufficiunt ad cognoscendam hanc quaestionem.
 13. Satis diligenter juxta diversorum sententiam supra positam absque assertione et praejudicio tractavimus quaestionem. Verumtamen nolo in tanta re, tamque ad cognoscendum difficili, putare lectorem istam sibi nostram debere sufficere disputationem: sed legat et alia forte melius considerata atque tractata, et ea quae hic movere possunt, vigilantiore atque intelligentiore, si potest, mente discutiat; hoc firmiter tenens, quod Deus hominem assumpsit, homo in Deum transivit, non naturae versibilitate, sed Dei dignatione; ut nec Deus mutaretur in humanam substantiam assumendo hominem, nec homo in divinam glorificatus in Deum, quia mutatio vel versibilitas naturae diminutionem et abolitionem substantiae facit.
 
@@ -4114,14 +4113,14 @@ DISTINCTIO IX. LE ADORATIONE HUMANITATIS CHRISTI; AN EADEM SIT ADORATIO HUMANITA
 ### Aliorum sententia qui unam adorationem utrique exhibendam tradunt.
 
 
-[0776] {#pl.192.0776}
+[776] {#pl.192.776}
 Aliorum sententia qui unam adorationem utrique exhibendam tradunt.
 2. Aliis autem placet Christi humanitatem una adoratione cum Verbo esse adorandam, non propter se, sed propter illum cujus scabellum est, cui est unita. Neque ipsa humanitas sola vel nuda, sed cum Verbo cui est unita, nec propter se, sed propter illum cui est unita, est adoranda. Nec qui hoc facit idololatriae reus judicari potest, quia nec soli creaturae, nec propter ipsam, sed Creatori cum humanitate et in humanitate sua servit. De hoc, Joan. Damas., lib. de orthodoxa Fide 3, cap. 8, ita ait: Duae sunt naturae Christi, ratione et modo differentes, unitae vero secundum hypostasim. Unus ergo Christus est Deus perfectus, et homo perfectus; quem adoramus cum Patre et Spiritu una adoratione cum incontaminata carne ejus, non inadorabilem carnem dicentes. Adoratur enim in una Verbi hypostasi, quae hypostasis generata est, non creaturae venerationem praebentes. Non ergo ut nudam carnem adoramus, sed ut unitam deitati in unam hypostasim Dei Verbi duabus reductis naturis. Timeo carbonem tangere propter ligno copulatum ignem. Adoro Christi Dei mei simul utramque naturam, propter carni unitam deitatem. Non enim quartam appono personam in Trinitate, sed unam personam confiteor Verbi et carnis ejus. His verbis insinuari videtur Christi humanitatem una adoratione cum Verbo esse adorandam. De hoc etiam August. ait, ex Serm. Domini, ubi dicit: Non turbetur cor vestrum, Joan. 14, ita dicit: Dicunt haeretici Filium non natura esse Deum, sed creatum. Quibus respondendum est quia si Filius non est Deus natura, sed creatura; nec colendus est omnino nec ut Deus adorandus, dicente Apostolo, Rom. 1: Coluerunt et servierunt potius creaturae quam Creatori. Sed illi ad hoc replicabunt et dicent: Quid est quod carnem ejus quam creaturam esse non negas, simul cum divinitate adoras, et ei non minus quam divinitati deservis? Ego dominicam carnem, imo perfectam in Christo humanitatem, ideo adoro, quod a divinitate suscepta et deitati unita est; ut non alium et alium, sed unum eumdemque Deum et hominem Filium Dei esse confitear. Denique si hominem separaveris a Deo, illi nunquam credo nec servio; velut si quis purpuram vel diadema regale jacens inveniat, numquid ea conabitur adorare? Cum vero eis rex fuerit indutus, periculum mortis incurrit, si ea cum rege adorare quis contempserit. Ita et in Christo Domino humanitatem non solam vel nudam, sed divinitati unitam, scilicet unum Filium Deum verum et hominem verum si quis adorare contempserit, aeternaliter morietur. Idem super psalm. 98, ubi dicitur: Adorate scabellum pedum ejus, quoniam sanctum est: Sciendum quia in Christo terra est, id est, caro, quae sine impietate adoratur. Suscepit enim de terra terram, quia caro de terra est, et de carne Mariae carnem accepit; haec sine impietate a Verbo Dei assumpta adoratur a nobis, quia nemo carnem ejus manducat nisi prius adoret; sed qui adorat, non terram intuetur, sed illum potius cujus scabellum est, propter quem adorat. His auctoritatibus praemissae investigationis absolutio explicatur.
 
 ### DISTINCTIO X. AN CHRISTUS SECUNDUM QUOD HOMO, SIT PERSONA VEL ALIQUID.
 
 
-[0777] {#pl.192.0777}
+[777] {#pl.192.777}
 DISTINCTIO X. AN CHRISTUS SECUNDUM QUOD HOMO, SIT PERSONA VEL ALIQUID.
 1. Solet etiam a quibusdam inquiri utrum Christus secundum quod homo, sit persona vel etiam sit aliquid. Ex utraque parte hujus quaestionis argumenta concurrunt. Quod enim persona sit, his edisserunt rationibus: Si secundum quod homo aliquid est, vel persona, vel substantia, vel aliud est. Sed aliud, non ergo persona vel substantia; si substantia est, vel rationalis, vel irrationalis; sed non est irrationalis substantia, ergo rationalis. Si vero secundum quod homo, est rationalis substantia, ergo persona, quia haec est definitio personae, substantia rationalis individuae naturae. Si ergo secundum quod homo est aliquid, et secundum quod homo persona est. Sed e converso, si secundum quod homo persona est, vel tertia in Trinitate, vel alia; sed alia non, ergo tertia in Trinitate persona. At si secundum quod homo persona est tertia in Trinitate, ergo Deus. Propter haec inconvenientia et alia, quidam dicunt Christum secundum hominem non esse personam, nec aliquid, nisi forte secundum sit expressivum unitatis personae. Secundum enim habet multiplicem rationem. Aliquando enim exprimit conditionem vel proprietatem divinae naturae vel humanae; aliquando unitatem personae, aliquando notat habitum, aliquando causam. Cujus distinctionis rationem diligenter lector animadvertat, atque in sinu memoriae recondat, ne ejus confundantur sensus, cum de Christo sermo occurrerit.
 
@@ -4140,7 +4139,7 @@ An Christus sit adoptivus Filius secundum quod homo, vel alio modo.
 ### Oppositio, quod sit adoptivus filius.
 
 
-[0778] {#pl.192.0778}
+[778] {#pl.192.778}
 Oppositio, quod sit adoptivus filius.
 5. Sed ad hoc opponitur sic: Christus filius hominis est, id est, Virginis, aut gratia, aut natura, vel utroque modo. Si vero natura, aut divina, aut humana: sed divina non; ergo aut humana natura, aut non natura est filius hominis. Si non natura, ergo gratia tantum; et si etiam natura humana, non ideo minus per gratiam. Si ergo gratia filius hominis est, adoptivus filius esse videtur; ut idem sit naturalis Filius Patris, et adoptivus filius Virginis. Ad quod dici potest Christum filium virginis esse et natura, vel naturaliter, et gratia, nec tamen adoptivus filius Virginis est, quia non per adoptionem, sed per unionem filius Virginis esse dicitur. Filius enim Virginis dicitur, eo quod in Virgine hominem accepit in unitatem personae; et hoc fuit gratiae, et non naturae. Unde August., super Joan., cap. 2, non longe a medio, ait: Quod Unigenitus est aequalis Patri, non est gratiae sed naturae. Quod autem in unitate personae Unigeniti assumptus est homo, gratiae est non naturae; Christus ergo nec Dei nec hominis est adoptivus filius, sed Dei naturaliter, et hominis naturaliter, et gratia est Filius. Quod vero naturaliter sit hominis filius, Aug. ostendit, in lib. de fide ad Petrum: Ille scilicet Deus factus est naturaliter hominis filius qui est naturaliter Filius unigenitus Dei Patris. Quod autem non sit adoptivus filius, et tamen gratia sit Filius, ex subditis probatur testimoniis. Hieron. 22 ait: De Christo Jesu scriptum est quia semper cum Patre fuit, et nunquam eum ut esset voluntas paterna praecessit; et ille quidem natura Filius est, nos vero adoptione. Ille nunquam non fuit Filius; nos antequam essemus, praedestinati sumus, et tunc spiritum adoptionis accepimus quando credidimus in Filium Dei. Hilarius quoque in lib. 3 de Trin. ait: Dominus dicens: Clarifica Filium tuum, non solo nomine contestatus est se esse Filium Dei, sed etiam proprietate. Nos sumus filii Dei, sed non talis hic Filius. Hic enim verus et proprius est Filius origine, non adoptione; veritate, non nuncupatione; nativitate, non creatione. August. etiam, super Joan., ait: Nos sumus filii gratia, non natura; Unigenitus autem natura, non gratia, an hoc etiam in ipso Filio ad hominem referendum est? Ita sane. Amb. quoque, in lib. 1, de Fide, cap. 9 et ult., ait: Christus Filius est non per adoptionem, sed per naturam: per adoptionem nos filii dicimur, ille per veritatem naturae est. Ex his evidenter ostenditur quod Christus non sit Filius gratia adoptionis. Illa enim gratia intelligitur, cum August. eum non esse gratia Filium asserit; gratia enim sed non adoptionis, imo unionis Filius Dei est filius hominis, et e converso.
 
@@ -4155,14 +4154,14 @@ DISTINCTIO XI. UTRUM CHRISTUS SIT CREATURA, VEL CREATUS, VEL FACTUS.
 ### De perfidia et poena Arii.
 
 
-[0779] {#pl.192.0779}
+[779] {#pl.192.779}
 De perfidia et poena Arii.
 2. Arii haec fuisse perfidia legitur, ut Christum creaturam faceret. Ideo effusa sunt Arii viscera, atque crepuit medius, prostratus in faciem ea quibus Christum negaverat foeda ora pollutus. His aliisque pluribus testimoniis instruimur non debere fateri simpliciter Christum esse factum vel creaturam; sed addita determinatione recte dici potest, ut sic dicatur factus secundum carnem vel secundum hominem, ut factura humanitati, non Deo, attribuatur. Ut enim ait Ambr., in libro 1 de Fide, c. 9, non Deus factus est, sed Deus Dei Filius natus est; postea vero secundum carnem homo factus ex Maria est. Misit enim Deus Filium suum factum ex muliere, factum sub lege, Galat. 4; Filium inquit suum, scilicet non unum de multis. Cum dicit suum, generationis aeternae proprietatem signavit. Postea factum ex muliere asseruit, ut factura non divinitati, sed assumptioni corporis ascriberetur. Factum ergo ex muliere dicit, propter carnis susceptionem; sub lege, propter observantiam legis. Generatio generationi non praejudicat, nec caro divinitati. Deus enim aeternus incarnationis sacramentum suscepit, non dividuus, sed unus, et in utroque unus, scilicet divinitate et corpore. Non enim alter ex virgine; sed idem aliter ex Patre, aliter ex virgine; sed qui factus est secundum nostrae susceptionem naturae, non secundum aeternae substantiam vitae, quem legimus primogenitum. Primogenitum, quia nemo ante ipsum; unigenitum quia nemo post ipsum. Ex his evidenter traditur qua intelligentia accipiendum sit, cum dicitur Christus factus vel simpliciter, vel cum additamento, ut factura, scilicet, creatura non ad assumentem Deum, sed ad assumptum hominem referatur. In Deo enim creatura esse non potest, ut Ambros. ait, lib. 1 de Fide, c. 7. Numquid dicto factus est Christus? Numquid mandato creatus est Christus? Quomodo autem creatura esse in Deo potest? Etenim Deus naturae simplicis est, non conjunctae atque compositae, cui nihil accidat, sed solum quod divinum est in natura habeat sua. Etsi ergo Christus secundum hominem dicitur creatura, non tamen simpliter praedicandus est creatura. Nec ex eo quod Christus secundum hominem dicitur esse creatura, potest quis progredi sic argumentando: Si secundum quod homo Christus est creatura, vel rationalis, vel non; vel quae est Deus, vel non; nitens per hoc probare Christum esse aliquid non divinum, quia quod ipse est, secundum hominem ipse est. Et ideo si secundum hominem est aliqua substantia non divina, est utique aliquid non divinum. Sed ex tropicis locutionibus non est recta argumentationis processio. Illa autem locutio tropica est qua Christus dicitur creatura, vel simpliciter, vel cum adjunctione.
 
 ### DISTINCTIO XII. AN HOMO ILLE SEMPER FUERIT VEL COEPERIT ESSE.
 
 
-[0780] {#pl.192.0780}
+[780] {#pl.192.780}
 DISTINCTIO XII. AN HOMO ILLE SEMPER FUERIT VEL COEPERIT ESSE.
 1. Post praedicta, quaeritur utrum homo ille coeperit esse vel semper fuerit; sicut simpliciter enuntiamus Christum vel Dei Filium semper fuisse, nec coepisse. De hoc August. ita inquit super Joan.: Habuit aliquando Dei Filius quod non habuit idem ipse homo Dei Filius, quia nondum erat homo. Item idem in eodem: Priusquam mundus esset nec nos eramus, nec ipse mediator Dei et hominum homo Christus Jesus. Idem super ps.: Christus noster etsi forte homo recens est, tamen est aeternus Deus. Alibi vero legitur quod puer ille creavit stellas. Et Christus dicit se esse principium, et esse ante Abraham. His ergo aliisque auctoritatibus in nullo resultantes, dicimus hominem illum in quantum homo est, coepisse; in quantum Verbum est, semper fuisse. Hic enim absque distinctione non est referenda responsio. Nam et ipse Aug. hujusmodi utitur distinctione in pluribus locis, dicens per Christum omnia esse facta in quantum Verbum est; secundum illud vero quod homo est, ipsum esse factum et glorificatum. Si ergo ad personam respicias, confidenter dic hominem illum semper fuisse; si vero ad naturam hominis, concede eum coepisse.
 
@@ -4177,7 +4176,7 @@ Si homo ille potuit peccare, vel non esse Deus.
 ### Quorumdam oppositio, quod potuerit etiam unita peccare.
 
 
-[0781] {#pl.192.0781}
+[781] {#pl.192.781}
 Quorumdam oppositio, quod potuerit etiam unita peccare.
 4. Quidam tamen probare conantur etiam eam unitam Verbo posse peccare, quia liberum arbitrium habet, et ita potest flecti in utramque partem, quod frivolum est; cum et angeli liberum arbitrium habeant, et tamen gratia a Deo sunt confirmati ut peccare nequeant; quanto magis ergo ille homo, cui Spiritus est datus sine mensura. Inducunt quoque auctoritatem ad probandum idem. Scriptum est enim in libro Sapien.: Qui potuit transgredi, et non est transgressus; facere malum, et non fecit. Sed hoc accipiendum est secundum membra, vel partim de capite, partim de membris. De capite, non est transgressus, et non fecit malum. De membris, potuit transgredi, et facere malum.
 
@@ -4196,7 +4195,7 @@ Auctoritatem ponit quae videtur obviare.
 ### Praedictis videtur adversari quod Ambrosius ait.
 
 
-[0782] {#pl.192.0782}
+[782] {#pl.192.782}
 Praedictis videtur adversari quod Ambrosius ait.
 3. Alibi tamen scriptum reperitur quod secundum sensum hominis profecerit sicut aetate hominis profecit. Ait enim Ambros., in lib. de Incarnationis dominicae Sacramento, sic: Deus perfectionem naturae suscepit humanae. Suscepit sensum hominis; sed non sensu carnis fuit inflatus. Sensu hominis animam dixit conturbatam, sensu hominis esurivit et rogavit; sensu hominis profecit sicut scriptum est Lucae 2: « Jesus proficiebat aetate et sapientia et gratia. » Quomodo proficiebat sapientia Dei? Profectus aetatis et profectus sapientiae, non divinae, sed humanae naturae est. Ideo aetatem commemoravit, ut secundum hominem crederes dictum. Aetas enim non divinitatis, sed corporis est. Ergo si proficiebat aetate hominis, proficiebat sapientia hominis. Sensus autem hominis profecit, et quia sensus, ideo sapientia. Quis sensus proficiebat? Si humanus, ergo ipse per incrementum susceptus est; si divinus, ergo mutabilis per profectum; quod enim proficit, mutatur in melius; sed quod divinum est, non mutatur. Quod ergo mutatur, non est divinum. Sensus ergo proficiebat humanus. Sensum ergo suscepit humanum. Nec poterat confortari virtus Dei nec crescere Deus, nec altitudo sapientiae Dei impleri. Quae ergo implebatur, erat non Dei, sed nostra sapientia, nam quomodo implebatur, qui ut omnia impleret descendit? Per quem autem sensum dixit Isaias, c. 8, quod patrem nesciebat puer aut matrem? Scriptum est enim: Priusquam sciat puer vocare patrem aut matrem, accipiet spolia Samariae, Sapientiam enim Dei futura et occulta non fallunt. Expers autem agnitionis infantia, per humanam utique imprudentiam, quod adhuc non didicit, ignorat. Sed verendum est, inquam, ne si duos principales sensus aut geminam sapientiam Christo tribuamus, Christum dividamus. Numquid cum et divinitatem ejus et carnem adoramus, Christum dividimus? Numquid cum in eo imaginem Dei crucemque veneramur, dividimus eum? Apostolus certe, qui de eo dixit, 2 Cor. 13: Quoniam etsi crucifixus est ex infirmitate nostra, vivit tamen ex virtute Dei, ipse dixit, 1 Cor. 1, quia non divisus est Christus. Numquid etiam cum dicimus, quia animam rationalem et intellectus nostri susceperit capacem, dividimus eum? Non enim ipse Deus Verbum pro anima rationali et intellectus capaci in carne sua fuit; sed animam rationalem et intellectus nostri capacem, et ipsam humanam et ejusdem substantiae cujus nostrae sunt animae, et carnem nostrae similem, ejusdemque cujus caro est nostra, substantiae suscipiens, perfectus etiam homo fuit.
 
@@ -4207,7 +4206,7 @@ De intelligentia praemissorum verborum.
 ### Quomodo intelligendum illud: Sensus proficiebat humanus.
 
 
-[0783] {#pl.192.0783}
+[783] {#pl.192.783}
 Quomodo intelligendum illud: Sensus proficiebat humanus.
 5. Sed ex qua causa illius dicti intelligentia, scilicet, sensus proficiebat humanus, assumenda est? Aperte enim videtur Ambros. innuere quod secundum humanum sensum Christus profecerit, et quod infantia ejus expers cognitionis fuerit, et patrem et matrem ignoraverit; quod nec Ecclesia recipit, nec praemissae auctoritates patiuntur sic intelligi. Sed ita sane potest accipi, ut quantum ad visum hominum et sui sensus ostensionem, Christus profecisse dicatur. Proficiebat ergo humanus sensus in eo secundum ostensionem, et aliorum hominum opinionem. Ita etiam patrem et matrem dicitur ignorasse in infantia, quia ita se habebat et gerebat ac si agnitionis expers esset.
 
@@ -4222,7 +4221,7 @@ Responsio, quaestionis definitivam continens sententiam.
 ### Quare Deus non dedit ei potentiam omnium, ut scientiam.
 
 
-[0784] {#pl.192.0784}
+[784] {#pl.192.784}
 Quare Deus non dedit ei potentiam omnium, ut scientiam.
 3. Si vero quaeritur quare Deus non dederit ei potentiam faciendi omnia, ut scientiam, responderi potest: Quia naturaliter capax est scientiae, et ideo id congrue ei datum est sine mensura, cujus ipsa naturaliter capax est. Non est autem ei datum posse omnia facere quae Deus facit, ne omnipotens, et per hoc Deus putaretur. Verumtamen forte nec potentiam faciendi omnia ei Deus praestare potuit, etsi potentiam faciendi aliqua ei dederit quae non facere potest. Sic ergo anima Christi omnia quae Deus scit in Verbo Dei, quod liquidius et praesentius omni creatura contemplatur, ut ei unita, in quo etiam angeli et quae Dei sunt, et quae futura sunt cognoscunt.
 
@@ -4234,7 +4233,7 @@ Quomodo intelligenda sint quaedam verba Ambrosii super Lucam.
 DISTINCTIO XV. DE HOMINIS DEFECTIBUS QUOS ASSUMPSIT CHRISTUS IN HUMANA NATURA.
 
 
-[0785] {#pl.192.0785}
+[785] {#pl.192.785}
 1. Illud quoque praetermittendum non est, quod Dei Filius naturam hominis accepit passibilem, animam passibilem et carnem passibilem et mortalem .Ut enim probaretur verum corpus habere, suscepit defectus corporis, famem, sitim et hujusmodi. Et ut veram animam probaretur habere, suscepit defectus animae, scilicet tristitiam, timorem, dolorem et hujusmodi. Omnis autem sensus, animae est. Non enim caro sentit, sed anima, utens corpore velut instrumento. Unde August., super Genes. in lib. 12, c. 24, t. 3: Non corpus sentit, sed anima per corpus, quo velut nuntio utitur ad confirmandum in seipsa quod extrinsecus nuntiatur. Sicut ergo anima quod foris est per corpus tanquam per instrumentum videt vel audit, ita etiam per corpus quaedam sentit mala quae sine corpore non sentiret, ut famem, et sitim et hujusmodi. Unde non immerito defectus corporis dicuntur. Quaedam autem non per corpus, imo etiam sine corpore, sentit: ut est timor, et hujusmodi. Sentit ergo anima dolores, sed quosdam per instrumentum corporis, quosdam vero non. Suscepit autem Christus sicut veram naturam hominis, ita et veros defectus hominis, sed non omnes. Assumpsit enim defectus poenae, sed non culpae, nec tamen omnes defectus poenae, sed eos omnes quos homini eum assumere expediebat, et suae dignitati non derogabat. Sicut enim propter hominem homo factus est, ita propter cum hominis defectus suscepit. Suscepit autem de nostro, ut de suo nobis tribueret, ut nostrum tolleret defectum. Suscepit enim nostram vetustatem, ut suam nobis infunderet novitatem. Simplam ille accepit vetustatem, id est, poenae, ut nostram duplam consumeret, id est, poenae et culpae.
 
 ### Qualiter accipiendum sit illud quod ait Leo papa.
@@ -4248,14 +4247,14 @@ Quod ignorantia talis et difficultas non sit peccatum.
 ### Auctoritatibus probat Christum secundum hominem vere dolores sensisse et timuisse, contra quosdam hoc negantes.
 
 
-[0786] {#pl.192.0786}
+[786] {#pl.192.786}
 Auctoritatibus probat Christum secundum hominem vere dolores sensisse et timuisse, contra quosdam hoc negantes.
 4. Sed quia nonnulli de sensu in passione humanitatis Christi male sensisse inveniuntur, asserentes similitudinem atque imaginem passionis et doloris Christum hominem pertulisse, sed nullum omnino dolorem vel passionem sensisse; auctoritatum testimoniis eos convincentes, indubitabile faciamus quod supra diximus. Propheta Isaias dicit, c. 53: Vere languores nostros ipse tulit, et dolores nostros ipse portavit. Et Veritas ipsa in Evangelio, Matth. 26, ait: Tristis est anima mea usque ad mortem; ubi etiam legitur, Marc. 14: Coepit Jesus pavere et taedere. Propheta etiam ex persona Christi ait, ps. 87: Repleta est malis anima mea. Quod exponens August. inquit, in tom. 8, enarratione ad eumdem versum: Non vitiis et peccatis, sed humanis malis, id est, doloribus repleta fuit anima Christi, quibus ipsa compatitur carni. Non enim dolor corporis potest esse sine anima. Dolere autem anima, etiam non dolente corpore, potest. Hos autem humanae infirmitatis affectus, sicut ipsam carnem ac mortem, non humanae conditionis necessitate, sed miserationis voluntate suscepit. Ambr. etiam, tom. 2, in lib. 2 de Fide, c. 3, ait: Scriptum est, Matth. 26: Pater, si possibile est, transeat a me calix iste. Timet ergo Christus; et dum Petrus non timet, Christus timet. Petrus dixit, Joan. 13: Animam meam ponam pro te; Christus dicit, Joan. 12: Anima mea turbatur; utrumque verum est et rationis plenum, quod et ille qui est inferior non timet, et ille qui superior est gerit timentis affectum. Idem in eodem, cap. 5, in fine: Ut homo turbatur, ut homo flet, ut homo crucifigitur, per naturam hominis et taediavit et resurrexit. Non turbatur ejus virtus, non turbatur ejus divinitas, sed turbatur anima, secundum humanae fragilitatis assumptionem. Nam qui suscepit animam, suscepit etiam animae passionem. Non enim eo quod Deus erat, aut turbari aut mori posset. Idem in eodem, cap. 3, paulo superius: Suscepit tristitiam meam; et confidenter tristitiam nomino, qui crucem praedico. Ut homo habuit tristitiam, quam meo suscepit affectu, mihi compatitur, mihi tristis est, mihi dolet. Ergo pro me et in me doluit, qui pro se nihil habuit quod doleret. Doles igitur, Domine Jesu, vulnera mea, non tua, quia non tu pro te, sed pro me doles. Hieron. quoque, ad Damasc., tom. 4, in Explanatione fidei, ait: Nos ita dicimus hominem passibilem a Dei Filio susceptum, ut deitas impassibilis permaneret, Passus est enim Filius Dei non putative, sed vere, omnia quae de illo Scriptura testatur, sed secundum illud quod pati poterat, scilicet, secundum substantiam assumptam. Licet ergo persona Filii susceperit passibilem hominem, ita tamen ejus habitatione secundum substantiam suam nil passa est, ut tota Trinitas, quam impassibilem necesse est confiteri. His aliisque auctoritatibus perspicuum fit Christum vere passibilem assumpsisse hominem, atque in eo defectus et affectus nostrae infirmitatis suscepisse; sed voluntate, non necessitatis conditione.
 
 ### Hic ponit quae praedictis adversari videntur.
 
 
-[0787] {#pl.192.0787}
+[787] {#pl.192.787}
 Hic ponit quae praedictis adversari videntur.
 5. Quaedam tamen reperiuntur in sanctorum tranctatibus, quae praemissis adversari videntur. Nam super illum locum psal. 21: Clamabo et non exaudies, August., tom. 8, exposit. 2, tradere videtur Christum nec vere timuisse, nec vere tristatum esse, dicens sic: Quomodo hoc dicit, qui peccatum non fecit, nec inventus est dolus in ore ejus (Isai., 35) ; sed nobis de corpore suo hoc dicit. Corporis enim sui, id est, Ecclesiae gerebat personam; sicut et alibi, Matt. 26, cum dixit: Transeat a me calix iste, pro nobis loquitur, nisi forte putetur timuisse mori; sed non vere timebat Dominus pati, tertia die resurrecturus, cum arderet Paulus dissolvi, et esse cum Christo (Philipp. 1) . Non etiam fortior est miles quam imperator. Miles enim coronandus gaudet mori, et Dominus coronaturus timet mortem? Sed infirmitatem nostram repraesentans, pro suis infirmis qui timent mori, haec dixit: Vox illorum erat, non capitis. Hieronymus etiam ait: Erubescant qui putant Salvatorem timuisse mortem, et passionis pavore dixisse: Transeat a me calix iste. (Super Evangelium Matthaei, in initio Commentarii ad caput 26, in tomo 8.)
 
@@ -4266,21 +4265,21 @@ Determinatio auctoritatum.
 ### De quibusdam Hilarii capitulis valde obscuris, quae videntur communi sententiae obviare.
 
 
-[0788] {#pl.192.0788}
+[788] {#pl.192.788}
 De quibusdam Hilarii capitulis valde obscuris, quae videntur communi sententiae obviare.
 7. Verumtamen magis movent ac difficiliorem afferunt quaestionem verba Hilarii, quibus videtur tradere ictus, et vulnera et hujusmodi, sic in Christum incidisse, ut passionis dolorem non incuterent: sicut telum tractum per aquam, vel ignem, vel aera, ea facit quae et cum trahitur per corpora animata, quia perforat et compungit; non tamen dolorem ingerit, quia non sunt illae res doloris capaces. Ita et corpus Christi sine sensu poenae, vim poenae excepisse dicit, quia sicut corpus nostrum non habet talem naturam, ut valeat calcare undas, ita corpus Christi dicit non habuisse naturam nostri doloris, quia non habuit naturam ad dolendum. Ait enim sic in lib. 10 de Trin.: Unigenitus Deus hominem verum secundum similitudinem nostri hominis, non deficiens a se Deo, assumpsit. In quo quamvis aut ictus incideret, aut vulnus descenderet, aut nodi concurrerent, aut suspensio elevaret, afferrent quidem haec impetum passionis, non tamen passionis dolorem inferrent; ut telum aliquod aquam perforans, vel ignem compungens, vel aera vulnerans, omnes quidem has passiones naturae suae infert ut perforet, ut compungat, ut vulneret; sed naturam suam in haec passio illata non retinet, dum in natura non est, vel aquam forari, vel pungi ignem, vel aera vulnerari, quamvis natura teli sit et vulnerare, et compungere, et forare. Passus quidem Christus est dum caeditur, dum suspenditur, dum moritur; sed in corpus irruens passio, nec non fuit passio, non tamen naturam passionis exercuit, dum et poenali ministerio poena desaeviit, et virtus corporis sine sensu poenae vim poenae in se desaevientis excepit. Habuit sane illud dominicum corpus doloris nostri naturam, si corpus nostrum id naturae habet, ut calcet undas et fluctus desuper eat, nec clausae domus obstaculis arceatur. Atvero si dominici corporis solum ista natura sit, ut feratur in humidis, et sistat in liquidis, et structa transcurrat, quid per naturam humani corporis carnem ex Spiritu sancto conceptam judicamus? Caro illa de coelis est, et homo ille de Deo est, habens ad patiendum corpus; et passus est, sed naturam non habens ad dolendum. Idem in eodem: Videamus an ille passionis ordo infirmitatem in Domino doloris permittat intelligi; dilatis enim causis ex quibus metum Domino haeresis ascribit, res ipsas ut gestae sunt conferamus. Nec enim fieri potest ut timor ejus significetur in verbis, cujus fiducia continuatur in factis. Timuisse ergo haeretico passionem videtur. Sed ob ignorantiae hujus errorem, Petrus, et Satanas et scandalum est. An ne timuit mori, qui armatis obvius prodiit, et in corpore ejus infirmitas fuit, ad cujus occursum consternata persequentium agmina supinatis corporibus conciderunt? Quam ergo infirmitatem dominatam hujus corporis credis, cujus tantam habuit natura virtutem? Sed forte dolorem vulnerum timuit. Quem, rogo, o tu dominicae infirmitatis assertor, penetrantis carnem clavi habuit terrorem, qui excisam aurem solo restituit attactu? Producens haec autem manus, clavum dolet, et sentit vulnus, qui alteri dolorem vulneris non reliquit? Pungendae carnis metu tristis est, cujus in attactu caro post caedem sanatur? Idem eod. lib. 10: Collatis ergo dictorum gestorumque virtutibus demonstrari non est ambiguum in natura corporis ejus infirmitatem corporeae naturae non fuisse, et passionem illam, licet corpori illata sit, non tamen naturam dolendi corpori intulisse; quia, licet forma corporis nostri esset in Domino, non tamen vitiosae infirmitatis nostrae forma erat in corpore quod ex conceptu Spiritus sancti virgo progenuit. Audisti, lector, verba Hilarii, quibus dolorem excludere videtur. Sed si, excussa sensus et impietatis habitudine, praemissis diligenter intendas, atque ipsius Scripturae circumstantiam inspicias, dictorum rationem atque virtutem percipere utcumque poteris, et intelligentiam arguere non attentabis. Intelligitur enim ea ratione dixisse dolorem passionis in Christum non incidisse, et virtutem corporis Christi sibi excepisse vim poenae sine sensu poenae, quia doloris causam et meritum in se non habuit. Quod videtur notasse ubi ait: Non habens naturam ad dolendum. Et ideo non judicanda est caro illius secundum naturam nostri corporis; nec in eo etiam dominium habuit passio; ita etiam non habuit naturam ad timendum vel tristandum, quia non habuit talem naturam in qua esset causa timoris vel tristitiae. Ita necessitas timendi non fuit in eo, sicut est in nobis. Nec natura doloris fuit in eo, sicut est in nobis. Tristitiam tamen in eo fuisse consequenter asserit, sed causam ejus extitisse non suam mortem, sed defectum Petri et aliorum apostolorum. Dicit enim Christum non propter mortem, sed usque ad mortem tristem fuisse: his verbis, interrogo quid sit Christum tristem esse usque ad mortem, et tristem esse propter mortem? non enim ejusdem significationis est, tristem esse propter mortem, et usque ad mortem. Quia ubi propter mortem tristitia est, illic mors causa tristitiae est; ubi vero tristitia usque ad mortem est, mors non tristitiae est causa, sed finis. A Deo autem non propter mortem suscepta est tristitia, ut sit destituta per mortem. Non ergo sibi tristis est, sed illis qui in scandalo per infirmitatem carnis erant futuri, quos monet orare, ne inducantur in tentationem, qui ante polliciti erant se non scandalizari. (Ibid., paulo inferius.)
 
 ### DISTINCTIO XVI. AN IN CHRISTO FUERIT NECESSITAS PATIENDI ET MORIENDI, QUAE EST DEFECTUS GENERALIS.
 
 
-[0789] {#pl.192.0789}
+[789] {#pl.192.789}
 DISTINCTIO XVI. AN IN CHRISTO FUERIT NECESSITAS PATIENDI ET MORIENDI, QUAE EST DEFECTUS GENERALIS.
 1. Hic oritur quaestio ex praedictis ducens originem; dictum est enim supra quod Christus in se nostros defectus suscepit, praeter peccatum. Est autem hominis quidam generalis defectus, qui peccatum non est, scilicet, necessitas patiendi vel moriendi. Unde corpus nostrum non tantum mortale, sed etiam mortuum dicitur, quia non tantum aptitudinem moriendi, sed etiam necessitatem habet. Ideo quaeritur utrum necessitas talis in Christi carne fuerit. De aptitudine enim moriendi, quod in eo fuerit, ambiguum non est, quae etiam ante peccatum in homine fuit, quando aliquis in eo non fuit defectus; nec ergo mortalitas illa tunc in eo fuit defectus, quia natura ei erat. Unde etiam quidam talem mortalitatem in nobis non esse defectum non improbe tradunt, sed necessitatem moriendi vel patiendi, quae etiam mortalitas dicitur vel passibilitas. Dicitur enim homo nunc passibilis vel mortalis, non modo propter aptitudinem, sed etiam propter necessitatem. Sed numquid hic defectus fuit in Christi carne? Anima quoque ejus cum passibilis extiterit ante mortem, numquid necessitatem patiendi habuit? Si enim necessitas patiendi vel moriendi fuit in Christo, non videtur sola voluntate miserationis defectus nostros accepisse. Ad quod dici potest Christum voluntate, non necessitate suae naturae, hos defectus sicut alios suscepisse, scilicet, necessitatem patiendi in anima, simul autem patiendi et moriendi in carne. Verum hanc necessitatem non habuit ex necessitate suae conditionis, quia a peccato immunis, sed ex sola voluntate accipit, de nostra infirmitate ponens tabernaculum suum in sole, scilicet, sub temporali mutabilitate et labore. Unde auctoritas, Glossa super cap. 9 Epist. ad Hebr., dicit quod sicut hominibus aliis et jure et lege naturae statutum est semel mori, ita et Christus eadem necessitate et jure naturae semel oblatus est, et non saepe. Nec ideo dicit jure naturae, quod ex natura suae conditionis hunc defectum traxerit, qui etiam non provenit nobis ex natura secundum quod prius est instituta, sed ex ea peccato vitiata; et ideo dicitur hic defectus naturalis, quia quasi pro natura inolevit in omnibus diffusus.
 
 ### De statibus hominis, et quid de singulis Christus accepit.
 
 
-[0790] {#pl.192.0790}
+[790] {#pl.192.790}
 De statibus hominis, et quid de singulis Christus accepit.
 2. Et est hic notandum Christum de omni statu hominis aliquid accepisse, qui omnes venit salvare. Sunt enim quatuor status hominis: primus ante peccatum; secundus post peccatum, et ante gratiam; tertius sub gratia; quartus in gloria. De primo statu accepit immunitatem peccati. Unde August. illud c. 3 Joannis evangelistae exponens: Qui desursum venit, super omnes est, dicit Christum venisse desursum, id est, de altitudine humanae naturae ante peccatum, quia de illa altitudine sumpsit Verbum Dei humanam naturam, dum non assumpsit ipsam culpam cujus assumpsit poenam. Sed poenam assumpsit de statu secundo, et alios defectus. De tertio vero gratiae plenitudinem. De quarto non posse peccare, et Dei perfectam contemplationem. Habuit enim simul bona vitae quaedam, et bona patriae, sicut et quaedam mala vitae.
 
@@ -4295,14 +4294,14 @@ De voluntatibus Christi secundum duas naturas.
 ### Auctoritatibus probat diversas in Christo voluntates.
 
 
-[0791] {#pl.192.0791}
+[791] {#pl.192.791}
 Auctoritatibus probat diversas in Christo voluntates.
 3. Ex affectu ergo humano quem de Virgine traxit, volebat non mori, et calicem transire orabat. Unde Beda: Orat transire calicem, quia homo erat, dicens: Pater transeat a me calix iste. Ecce habes voluntatem humanam expressam. Vide jam rectum cor: Sed non quod ego volo, sed quod tu vis. Unde alibi, Joan. 6: Non veni facere voluntatem meam, quam, scilicet, temporaliter sumpsi ex Virgine, sed voluntatem ejus qui misit me, quam, scilicet, aeternus habui cum Patre, Hic aperte dicit duas in Christo fuisse voluntates, secundum quas diversa voluit. Hieron. quoque super illum locum Marc. 14: Spiritus promptus est, caro autem infirma; dans intelligi hic duas voluntates exprimi, ita ait: Hoc contra Eutychianos, qui dicunt in Christo unam tantum voluntatem. Hic autem ostendit humanam, quae propter infirmitatem carnis recusat passionem; et divinam, quae prompta est perficere dispensationem. Augustinus etiam 23 duas in Christo asserit voluntates dicens: Quantum distat Deus ab homine, tantum a voluntate hominis. Unde hominem Christus gerens ostendit privatam voluntatem quamdam hominis, in qua et suam et nostram figuravit, qui caput nostrum est, et ad eum sicut membra pertinemus. Pater, inquit, si fieri potest, transeat a me calix iste. Haec humana voluntas erat, proprium aliquid, et tanquam privatum volens. Sed quia rectum vult esse hominem, et ad Deum dirigi, subdit: Non quod ego volo, sed quod tu vis. Ac si diceret: Vide te in me, quia potes aliquid proprium velle, ut Deus aliud velit. Conceditur hoc humanae fragilitati. Idem alibi, super psalm. 93, post medium: Christus in passione duas expressit voluntates in se secundum duas naturas. Ait enim: Pater, si fieri potest, transeat a me calix iste. Ecce habes hominis voluntatem, quam ad divinam continuo dirigens ait: Verumtamen non sicut ego volo, sed sicut tu. Ambrosius ita etiam, in libro 12 de Fide: Scriptum est: Pater si fieri potest, transfer a me calicem hunc. Verba Christi sunt, sed quomodo et in qua forma dicantur adverte. Hominis substantiam gerit, hominis assumpsit affectum. Non ergo quasi Deus, sed quasi homo loquitur. Suscepit quidem voluntatem meam. Mea est voluntas, quam suam dixit cum ait: Non sicut ego volo, sed sicut tu vis. Cum autem dixit, Joan. 16 et 17: Omnia quae habet Pater, mea sunt, quia nihil excipitur, sine dubio quam Pater habet, eamdem et Filius habet voluntatem. Eadem est Christi voluntas, quae paterna. Una ergo voluntas est Patris et Filii. Sed alia est voluntas hominis, alia Dei; ut scias vitam in voluntate esse hominis, passionem autem Christi in voluntate divina, ut pateretur pro nobis. His testimoniis evidenter docetur in Christo duas esse voluntates, quod quia negavit Macharius archiepiscopus in Constantinopolitana synodo, condemnatus est. Et ex affectu humano sensualitatis quidem, non rationis, illud voluit et petiit, quod non impetravit. Nec ideo petiit ut impetraret, quia sciebat Deum non esse facturum illud; nec illud fieri volebat affectu rationis vel voluntate divinitatis. Ad quid ergo petiit? Ut membris formam praeberet imminente turbatione clamandi ad Dominum, et subjiciendi voluntatem suam divinae voluntati; ut si pulsante molestia tristentur, pro ejusdem amotione orent. Sed si nequeunt vitare, dicant quod ipse Christus. Non ergo ad insipientiam fuit, quod Christus clamans non exauditur ad salutem corporalem. Bonum quidem petiit, scilicet, ut non moreretur; sed melius erat ut moreretur, quod et factum est.
 
 ### De eo quod Ambrosius dicit, Christum dubitasse affectu humano.
 
 
-[0792] {#pl.192.0792}
+[792] {#pl.192.792}
 De eo quod Ambrosius dicit, Christum dubitasse affectu humano.
 4. Caeterum non parum nos movent verba Ambrosii, quibus significare videtur Christum secundum humanum affectum de Patris potentia dubitasse, sic dicens in lib. 2 de Fide: De quo dubitat, de se, an de Patre? De eo utique cui dicit transfer, dubitat hominis affectu. Nam Deus non de Patre dubitat, nec de morte formidat. Propheta etiam non dubitat, qui nihil Deo esse impossibile asserit, psal. 134: Omnia quaecumque voluit fecit. Num infra homines constitues Deum? Propheta non dubitat, et Filium dubitare tu credis? Ut homo ergo dubitat, ut homo locutus est. His verbis innui videtur quod Christus non in quantum Deus est vel Dei Filius, sed in quantum homo dubitaverit affectu humano. Quod ea ratione dictum accipi potest, non quia ipse dubitaverit, sed quia modum gessit dubitantis, et hominibus dubitare videbatur.
 
@@ -4317,7 +4316,7 @@ DISTINCTIO XVIII. SI CHRISTUS MERUIT SIBI ET NOBIS, ET QUID SIBI ET QUID NOBIS.
 ### Quod a conceptu meruit sibi Christus hoc quod per passionem.
 
 
-[0793] {#pl.192.0793}
+[793] {#pl.192.793}
 Quod a conceptu meruit sibi Christus hoc quod per passionem.
 2. Nec solum hoc meruit Christus quando Patri obediens crucem subiit, sed etiam ab ipsa conceptione ex quo homo factus est, per charitatem et justitiam et alias virtutes, in quarum plenitudine fuit secundum hominem conditus, sibi tantum meruit, quantum post per martyrii tolerantiam. Tanta enim plenitudo spiritualium charismatum in eo fuit, quod in eis proficere non potuit; et ideo melior ipsius anima fieri non potuit quam ab initio suae conditionis extitit, quia proficere in meritis non valuit. Unde Gregorius, super cap. 25 Exodi, ait: Non habuit omnino Christus juxta animae meritum quo potuisset proficere; in membris autem quae nos sumus, quotidie proficit. Non ergo plus meruit sibi per crucis patibulum, quam a conceptione meruit per gratiam virtutum. Non ergo profecit secundum animae meritum, quantum ad virtutem meriti; profecit tamen, quantum ad numerum meritorum. Plura enim habuit merita in passione quam in conceptione; sed majoris virtutis non extiterunt in merendo plura, quam ante fuerant pauciora. Meruit ergo a conceptione non modo gloriam impassibilitatis et immortalitatis corporis, sed etiam impassibilitatis animae. Per quid? Per obedientiam et voluntatem perfectam, quam non tunc primo habuit, nec majorem cum pati coepit et mori. Obediens enim, perfectus, et bonus extitit secundum hominem, ex quo fuit homo. Habuit ergo anima illa aliquod bonum in se post mortem, quod non habuit ante. Num ergo beatior vel melior fuit quam ante? Absit quod melior fuerit, quia nec sanctior, nec gratia cumulatior. Nec etiam beatior fuit in Dei contemplatione, in quo praecipue beatitudo consistit. Potest tamen dici in hoc beatior fuisse, quia ab omni miseria immunis. Ex quo nequit inferri simpliciter quod beatior fuerit.
 
@@ -4328,7 +4327,7 @@ De eo quod scriptum est ad Philip. 2: Donavit illi nomen quod est super omne nom
 ### Si Christus sine omni merito illa habere potuit.
 
 
-[0794] {#pl.192.0794}
+[794] {#pl.192.794}
 Si Christus sine omni merito illa habere potuit.
 4. Si vero quaeritur utrum Christus illam immortalitatis et impassibilitatis gloriam, et nominis Dei manifestationem, sine omni merito habere potuerit, sane dici potest quia humanam naturam ita gloriosam suscipere potuit, sicut in resurrectione extitit. Nomenque suum etiam aliter hominibus manifestare potuit; sed homo passibilis esse non potuit sicut fuit, et ad illam gloriam sine merito pervenire. Potuit quidem pervenire ad illam sine merito passionis, quia potuit consumpta mortalitate immortalitatis gloria vestiri, sed non sine merito justitiae et charitatis, aliarumque virtutum. Non enim Christus homo esse potuit, in quo plenitudo virtutum et gratiae non fuerit. Nec virtutes ei inesse potuerunt cilicio mortalitatis induto, quin per eas mereretur. Habens ergo has virtutes secundum hominem passibilem ac mortalem non potuit non mereri gloriam immortalitatis. Non ergo potuit factus mortalis sine merito gloriam impassibilitatis et immortalitatis ac manifestationem Dei nominis consequi. Potuit tamen hoc assequi sine merito passionis, quia per passionem nil sibi meruit, quod non ante per virtutes meruerit.
 
@@ -4339,14 +4338,14 @@ De causa mortis et passionis Christi.
 ### DISTINCTIO XIX. HIC QUALITER A DIABOLO ET A PECCATO NOS REDEMIT PER MORTEM.
 
 
-[0795] {#pl.192.0795}
+[795] {#pl.192.795}
 DISTINCTIO XIX. HIC QUALITER A DIABOLO ET A PECCATO NOS REDEMIT PER MORTEM.
 1. Nunc ergo quaeramus quomodo per mortem ipsius a diabolo, et a peccato, et poena redempti sumus. A diabolo ergo et a peccato per Christi mortem liberati sumus, quia, ut ait Apostolus, Rom. 5, in sanguine ipsius justificati sumus; et in eo quod sumus justificati, id est, a peccato soluti, a diabolo sumus liberati, qui nos vinculis peccatorum tenebat. Sed quomodo a peccatis per ejus mortem soluti sumus? Quia per ejus mortem, ut ait Apostolus, Rom. 8, commendatur nobis charitas Dei, id est, apparet eximia et commendabilis charitas Dei erga nos in hoc quod Filium suum tradidit in mortem pro nobis peccatoribus. Exhibita autem tantae erga nos dilectionis arrha, et nos movemur accendimurque ad diligendum Deum, qui pro nobis tanta fecit; et per hoc justificamur, id est, soluti a peccatis justi efficimur. Mors ergo Christi nos justificat, dum per eam charitas excitatur in cordibus nostris. Dicimur quoque et aliter per mortem Christi justificari, quia per fidem mortis ejus a peccatis mundamur. Unde Apostolus, Rom. 3: Justitia Dei est per fidem Jesu Christi. Et item, ibidem: Quem Deus proposuit propitiatorem per fidem in sanguine ipsius, id est, per fidem passionis; ut olim aspicientes in serpentem aeneum in ligno erectum, a morsibus serpentum sanabantur, Num. 2. Si ergo recte fidei intuitu in illum respicimus, qui pro nobis pependit in ligno, a vinculis diaboli solvimur, id est, a peccatis: et ita a diabolo liberamur, ut nec post hanc vitam in nobis inveniat quod puniat. Morte quippe sua, uno verissimo sacrificio, quidquid culparum erat unde nos diabolus ad luenda supplicia detinebat, Christus extinxit, ut in hac vita nos tentando non praevaleat. Licet enim nos tentet, post Christi mortem, quibus modis ante tentabat, non tamen vincere potest, sicut ante vincebat. Nam Petrus, qui ante Christi mortem voce ancillae territus negavit, Lucae 22, post mortem ante reges et praesides ductus non cessit. Quare? quia fortior, id est, Christus, veniens in domum fortis, Lucae 11, id est, in corda nostra, ubi diabolus habitabat, alligavit fortem, id est, a seductione compescuit fidelium, ut tentationem quae ei adhuc permittitur, non sequatur seductio. Itaque in Christi sanguine, qui solvit quae non rapuit, psal. 68, redempti sumus a peccato, et per hoc a diabolo. Nam, ut ait August. in lib. de Agone christiano, cap. 2, tom. 3, in ipso vincuntur inimicae nobis invisibiles potestates, ubi vincuntur invisibiles cupiditates. Fuso enim sanguine sine culpa, omnium culparum chirographa deleta sunt, quibus debitores qui in eum credunt, a diabolo ante tenebantur. Unde: Qui pro multis effundetur. Per illum ergo redempti sumus, in quo princeps mundi nihil invenit. Unde August., lib. 2 de Baptismo parvulorum, qui alias dicitur de peccatorum Meritis et Remissione, cap. 30, tom. 7, causam et modum nostrae redemptionis insinuans, ait: Nihil invenit diabolus in Christo ut moreretur; sed pro voluntate Patris mori Christus voluit, non habens mortis causam de peccato., sed de obedientia et justitia mortem gustavit, per quam nos redemit a servitute diaboli. Incideramus enim in principem hujus seculi, qui seduxit Adam, et servum fecit, coepitque nos quasi vernaculos possidere; sed venit Redemptor, et victus est deceptor. Et quid fecit Redemptor captivatori nostro? Tetendit ei muscipulam crucem suam; posuit ibi quasi escam, sanguinem suum. Ille autem sanguinem suum fudit, non debitoris, per quod recessit a debitoribus. Ille quippe ad hoc sanguinem suum fudit, ut peccata nostra deleret. Unde ergo nos diabolus tenebat, deletum est sanguine Redemptoris. Non enim tenebat nos, nisi vinculis peccatorum nostrorum; istae erant catenae captivorum. Venit ille, alligavit fortem vinculis passionis suae; intravit in domum ejus, id est, in corda eorum ubi ipse habitabat, et vasa ejus, scilicet nos eripuit, quae ille impleverat amaritudine sua. Deus autem noster vasa ejus eripiens et sua faciens, fudit amaritudinem, et implevit dulcedine, per mortem suam a peccatis redimens, et adoptionem gloriae filiorum largiens, Rom. 8.
 
 ### Cur Deus homo et mortuus.
 
 
-[0796] {#pl.192.0796}
+[796] {#pl.192.796}
 Cur Deus homo et mortuus.
 2. Factus est ergo homo mortalis, ut moriendo diabolum vinceret. Nisi enim homo esset qui diabolum vinceret, non juste, sed violenter homo ei tolli videretur, qui se illi sponte subjecit. Sed si eum homo vicit, jure manifesto hominem perdidit; et ut homo vincat, necesse est ut Deus in eo sit; qui eum a peccatis immunem faciat. Si enim per se homo esset, ve angelus in homine, facile peccaret, cum utramque naturam per se constet cecidisse. Ideo Dei Filius hominem passibilem sumpsit, in quo et mortem gustavit, quo coelum nobis aperuit et a servitute diaboli, id est, a peccato (servitus enim diaboli peccatum est) et a poena redemit.
 
@@ -4358,7 +4357,7 @@ Quomodo et a qua poena Christus nos redemit per mortem.
 Quomodo nostram poenam portavit, Petri 2.
 
 
-[0797] {#pl.192.0797}
+[797] {#pl.192.797}
 4. Peccata quoque nostra, id est, poenam peccatorum nostrorum dicitur in corpore suo super lignum portasse; quia per ipsius poenam quam in cruce tulit, omnis poena temporalis, quae pro peccato conversis debetur, in baptismo penitus relaxatur, ut nulla a baptizato exigatur, et in poenitentia minoratur. Non enim sufficeret illa poena qua poenitentes ligat Ecclesia, nisi poena Christi cooperaretur, qui pro nobis solvit. Unde peccata justorum, qui fuerunt ante adventum, in sustentatione Dei fuisse usque ad Christi mortem dicit Apostolus, ad ostensionem justitiae ejus in hoc tempore. Ecce aperte expositum est quomodo et quid Christus per mortem nobis meruit et impetravit.
 
 ### Si solus Christus debet dici Redemptor, ut solus dicitur Mediator.
@@ -4376,14 +4375,14 @@ Secundum quam naturam sit Mediator.
 ### DISTINCTIO XX. QUOD ALIO MODO POTUIT LIBERARE HOMINEM, ET QUARE POTIUS ISTO.
 
 
-[0798] {#pl.192.0798}
+[798] {#pl.192.798}
 DISTINCTIO XX. QUOD ALIO MODO POTUIT LIBERARE HOMINEM, ET QUARE POTIUS ISTO.
 1. Si vero quaeritur utrum alio modo posset Deus hominem liberare quam per mortem Christi, dicimus et alium modum fuisse possibilem Deo, cujus potestati cuncta subjacent; sed nostrae miseriae sanandae convenientiorem modum alium non fuisse, nec esse oportuisse. Quid enim mentes nostras tantum erigit et ab immortalitatis desperatione liberat, quam quod tanti nos fecit Deus, ut Dei Filius immutabiliter bonus, in se manens quod erat, et a nobis accipiens quod non erat, dignatusque nostrum inire consortium, mala nostra moriendo perferret? Est et alia ratio, quare isto potius modo quam alio liberare voluit: quia sic justitia superatur diabolus, non potentia. Et quomodo id factum sit explicabo ut potero. Quadam justitia Dei in potestatem diaboli traditum est genus humanum, peccato primi hominis in omnes originaliter transeunte, et illius debito omnes obligante. Unde omnes homines ab origine sunt sub principe diabolo. Unde Apostolus, Ephes. 2: Eramus natura filii irae, natura scilicet ut est depravata peccato, non ut est recta creata ab initio. Modus autem ille quo traditus est homo in diaboli potestatem, non ita debet intelligi tanquam Deus hoc fecerit aut fieri jusserit, sed quod tantum permiserit, juste tamen. Illo enim deserente peccantem, peccati auctor illico invasit; nec tamen Deus continuit in ira sua miserationes suas, nec hominem a lege suae potestatis amisit, cum in diaboli potestate esse permisit; quia nec diabolus a potestate Dei est alienus. sicut nec a bonitate. Nam qualicumque vita diabolus vel homo non subsisteret, nisi per eum qui vivificat omnia. Non ergo Deus hominem deseruit, ut non se illi exhiberet Deum; sed inter mala poenalia etiam malis multa praestitit bona, et tandem hominem quem commissio peccatorum diabolo subdidit, remissio peccatorum per sanguinem Christi data a diabolo eruit, ut sic justitia vinceretur diabolus, non potentia. Sed qua justitia? Jesu Christi. Et quomodo victus est ea? Quia in eo nihil dignum morte inveniens, occidit eum tamen. Et utique justum est ut debitores quos tenebat, liberi dimittantur, in eum credentes quem sine ullo debito occidit. Ideo autem potentia vincere noluit, quia diabolus vitio perversitatis suae amator est potentiae, et desertor oppugnatorque justitiae, in quo homines magis eum imitantur, qui neglecta vel etiam perosa justitia, potentiae magis student, ejusque vel adeptione laetantur, vel cupiditate inflammantur. Ideoque placuit Deo non potentia, sed justitia, vincere, hominem eruere, in quo homo eum imitari disceret. Post vero in resurrectione secuta est potentia, quia revixit mortuus, nunquam postea moriturus. Sed nonne jure aequissimo vinceretur diabolus, si potentia tantum Christus cum illo agere voluisset? Utique, sed postposuit Christus quod potuit, ut prius ageret quod oportuit. Justitia ergo humilitatis hominem liberavit, quem sola potentia aequissime liberare potuit.
 
 ### De causa inter Deum, et hominem, et diabolum.
 
 
-[0799] {#pl.192.0799}
+[799] {#pl.192.799}
 De causa inter Deum, et hominem, et diabolum.
 2. Si enim tres illi in causam venirent, scilicet Deus, diabolus et homo, diabolus et homo quid adversus Deum dicerent non haberent. Diabolus enim de injuria Dei convinceretur, quia servum ejus, scilicet hominem, et fraudulenter abduxit, et violenter tenuit. Homo etiam injurius Deo convinceretur, quia praecepta ejus contempsit, et se alieno dominio mancipavit. De hominis injuria convinceretur diabolus, quia et illum prius fallaci promissione decepit, et post mala inferendo laesit. Injuste ergo diabolus, quantum ad se, tenebat hominem, sed homo juste tenebatur, quia diabolus nunquam meruit potestatem habere super hominem, sed homo meruit per culpam pati diaboli tyrannidem. Si ergo Deus, qui utrique praeerat, potentia hominem liberare vellet, sola jussionis virtute hominem potuit rectissime liberare; sed ob causam praemissam justitiae humilitatis uti voluit. Qui dum in carne mortali crucifixus est, justificati sumus, id est, per remissionem peccatorum eruti de potestate diaboli; et ita a Christi justitia diabolus victus est, non potentia. Quomodo autem in ejus sanguine nobis peccata sint dimissa, supra expositum est. (Aug. in lib. 13 de Trin., c. 14.)
 
@@ -4394,7 +4393,7 @@ De traditione Christi quae facta dicitur a Patre et a Filio, a Juda et a Judaeis
 ### Quod Christi passio dicitur opus Dei et Judaeorum, et quomodo.
 
 
-[0800] {#pl.192.0800}
+[800] {#pl.192.800}
 Quod Christi passio dicitur opus Dei et Judaeorum, et quomodo.
 4. Passio ergo Christi et opus dicitur Judaeorum, quia ex actibus eorum provenit, et opus Dei, quia eo auctore, id est, volente fuit. Unde August. 28 : Nemo aufert animam Christi ab eo, quia potestatem habet ponendi et sumendi eam, Joan. 10: ecce habes auctorem operis; ponet animam: ecce habes opus auctoris. Et ut generaliter concludam, quoties in carne Christus aliquid patitur, opus auctoris est; quia enim sua voluntate, non alio cogente perpatitur, ipse auctor est operis. Cum autem passio Christi opus Dei sit, et ideo bonum, eamque operati sint Judas et Judaei, quaeritur an concedendum sit eos operatos ibi esse bonum. Hic distinguendum est. Potest enim dici quod operati sunt bonum, quia ex actibus eorum bonum provenit, id est, passio Christi; et item quod operati non sunt bonum, sed malum, quia actio eorum non fuit bona, sed mala.
 
@@ -4405,7 +4404,7 @@ DISTINCTIO XXI. SI IN CHRISTO DIVISIO IN MORTE FUIT ANIMAE VEL CARNIS A VERBO.
 ### Aliam ad idem inducunt auctoritatem.
 
 
-[0801] {#pl.192.0801}
+[801] {#pl.192.801}
 Aliam ad idem inducunt auctoritatem.
 Alii quoque auctoritati innituntur, qui asserunt divinitatem in morte recessisse ab homine secundum carnem. Ait enim Athanasius 31 : Maledictus qui totum hominem quem assumpsit Dei Filius, denuo assumptum, tertia die a mortuis resurrexisse non confitetur. Fiat, fiat. Si, inquiunt, denuo assumptus est homo in resurrectione, quem assumpserat in incarnatione; deposuit ergo eum in morte; separata ergo fuit divinitas in morte ab humanitate. Quibus respondemus quod si in his verbis assumptio talis intelligatur quae fit secundum unionem, non carnem tantum, sed totum hominem, id est, animam et carnem denuo sibi univit in resurrectione; quia non simpliciter hominem, sed totum hominem assumptum dicit. Totum ergo hominem in morte deposuit, id est, animam et carnem. Sed quis, nisi hostis veritatis, dicat animam a Verbo depositam? Et tamen nisi hoc fateantur, quod totus homo sit assumptus, non pro eis facit illa auctoritas, quae totum dicit assumptum. Sciendum est ergo Athanasium id dixisse contra illorum perfidiam, qui resurrectionem Christi negabant, putantes morte detineri eum qui solus inter mortuos liber est. Ideo illum maledicit, qui non confitetur totum hominem denuo assumptum resurrexisse, id est, Christum animam denuo corpori conjunxisse; et illis duobus denuo conjunctis in resurrectione, vere secundum hominem vixisse sicut ante mortem. Nam in morte separata est anima a carne: unde vero dicitur Christus mortuus, sed neutrum separatum est a Verbo Dei.
 
@@ -4416,7 +4415,7 @@ Auctoritatibus astruit, a Verbo carnem in morte non esse divisam.
 ### Qua ratione Christus dicitur mortuus et passus.
 
 
-[0802] {#pl.192.0802}
+[802] {#pl.192.802}
 Qua ratione Christus dicitur mortuus et passus.
 4. Recedente vero anima mortua est Christi caro; et quia caro mortua est, mortuus est Christus. Sicut enim mortuus dicitur Deus, quando mortuus est homo; ita mortuus homo dicitur, quando mortua est caro. Separatio animae mors carnis fuit. Propter carnem ergo unitam Verbo, quae mortua est, dicitur Deus mortuus, et propter carnem et animam quae utraque dolorem sensit, dicitur Deus passus, cum divinitas omnis doloris exors existeret. Unde August.: Verbum caro factum est, ut per carnem panis coelestis ad infantes transiret; et secundum hoc ipsum Verbum crucifixum est, sed non est mutatum in hominem; homo in illo mutatus est, ut melior fieret quam erat. Per illud ergo quod homo erat, mortuus est Deus, et per illud quod Deus erat, homo excitatus est et resurrexit. Quidquid passus est homo, non potest dici non passus Deus, quoniam Deus erat homo. Quomodo non potes dicere te non passum injuriam, si vestis tua conscindatur, quamvis vestis tua non sit tu? Multo magis ergo quidquid patitur caro unita Verbo, debet dici Deus pati, licet Verbum nec mori, nec corrumpi, nec mutari potuerit. Sed quidquid horum passus est, in carne passus est. De hoc etiam Amb., in lib de incarnationis dominicae Sacramento, ait: Quod Verbi caro patiebatur, manens in carne Verbum in se pro corporis assumptione referebat, ut pati diceretur, quia caro patiebatur; sicut scriptum est, 1 Petri 4: Christo in carne passo. Hic docetur qua ratione Deus vel Dei Filius passus vel mortuus dicitur: non quia mortem senserit in quantum Deus est, sed quia caro ei unita mortua est. Secundum quam rationem dicit August., in sermone de Fide: Si quis dixerit atque crediderit Filium Dei Deum passum, anathema sit. Cujus dicti causam ex qua intelligentia sumenda sit, aperiens in eodem subdit: Si quis dixerit quod in passione dolorem sentiebat Filius Dei Deus, et non caro tantum cum anima quam sibi acceperat, anathema sit. Sane ergo dici potest quod mortuus est Deus, et non mortuus; passus est Dei Filius, et non passus; passa est tertia persona, et non passa; crucifixum est Verbum et non crucifixum; sed secundum alteram naturam passus est, secundum alteram impassibilis. Unde Ambrosius, in lib. 3 de Spiritu sancto: Generalis ista est fides, quia Christus est Dei Filius, et natus ex virgine; quem quasi gigantem Propheta describit, psalm. 18, eo quod biformis geminaeque naturae unus sit, consors divinitatis et corporis. Idem ergo patiebatur, et non patiebatur; moriebatur, et non moriebatur; sepeliebatur, et non sepeliebatur; resurgebat, et non resurgebat. Resurgebat secundum carnem, quae mortua fuerat, non secundum Verbum, quod apud Deum semper manebat.
 
@@ -4427,14 +4426,14 @@ DISTINCTIO XXII. SI CHRISTUS IN MORTE FUIT HOMO.
 ### Si Christus in morte erat homo alicubi, et si ubicumque sit, homo sit.
 
 
-[0803] {#pl.192.0803}
+[803] {#pl.192.803}
 Si Christus in morte erat homo alicubi, et si ubicumque sit, homo sit.
 2. Hic quaeritur, si Christus in morte alicubi erat homo, et si ubicumque est, homo sit. Ad quod dicimus, quia non ubicumque erat, homo erat; nec modo ubicumque est, homo est: quia ubique est secundum deitatem, nec ubique homo, quia non ubique homini unitus; sed ubicumque est secundum hominem, ibi homo est. Tempore autem mortis et ubique erat secundum Deum, et in sepulcro secundum hominem, et in inferno secundum hominem; sed in inferno secundum animam tantum, et in sepulcro secundum carnem tantum. In sepulcro ergo erat homo, quia humanitati unitus erat etsi non toti, quia carni tantum; et in inferno erat homo, quia humanitati unitus, sed non toti, quia animae tantum. Sed si in inferno animae tantum, et in sepulcro carni tantum unitus erat: ergo nec in inferno unitus erat animae et carni, nec in sepulcro. Quomodo ergo ibi vel hic homo esse dicitur? Quae est ratio dicti? Quia una eademque unione unitus erat animae in inferno, et carni in sepulcro. Et sic erat illis duobus tunc separatis unitus, sicut ante separationem, id est, ante mortem. Ad hoc autem opponitur. Si Christus animam tantum vel carnem tantum assumpsisset, non fuisset verus homo, sed propter utriusque assumptionem verus homo fuit. Sic ergo ubi carnem et animam sibi unitam non habebat, verus homo ibi non erat. Sed tempore mortis nusquam illa duo vere unita habebat, quia nec in sepulcro, nec in inferno, nec alibi; nusquam ergo erat homo. Ad quod dicimus, quia Christus utique verus homo non fuisset, si carnem et animam non assumpsisset. Sed tamen quia ex quo assumpsisset, neutrum deposuit, sed cum utroque eamdem unionem indesinenter tenuit, quam assumendo contraxit; ideo non incongrue ubicumque animae vel carni, vel utrique unitus est, ibi homo esse dicitur, quia ibi humanatus est. Ergo et in sepulcro erat homo, et in inferno erat homo, quia utrobique humanatus erat Christus, et unam eamdemque cum anima et carne, licet separatis, habebat unionem: et uno eodemque tempore in sepulcro jacuit Christus, et ad infernum descendit; sed in sepulcro jacuit secundum solam carnem, et in infernum descendit secundum solam animam. Unde August., lib. de Fide ad Petrum, cap. 2 super Joan., tractatu. 78, in fine. Quis non est derelictus in inferno? Christus, sed in anima sola. Quis jacuit in sepulcro? Christus, sed in carne sola; quia in his singulis Christus est. Christum in his omnibus confitemur et in singulis. Ex his evidenter ostenditur, quod carni jacenti in sepulcro unitus erat Christus, sicut animae in inferno. Alioquin si carni mortuae non esset unitus, non in ea diceretur jacuisse in sepulcro. Anima ergo ad infernum descendit, caro in sepulcro jacuit, sapientia cum utroque permansit, quae in inferno positis, ut ait Ambros. in lib. de Incarnationis dominicae Sacramento, cap. 5, lumen vitae fundebat aeternae. Radiabat illic lux vera sapientiae, illuminabat infernum, sed in inferno non claudebatur. Quis enim locus est Sapientiae? de qua scriptum est, Job. 28: Nescit homo vias ejus nec inventa est inter homines. De qua abyssus dicit: Non est in me; mare dicit: Non est mecum; ergo nec in tempore, nec in loco sapientia est, cui nec mors tribuenda est. In ligno enim caro, non illa operatrix omnium substantia divina pendebat. Confitemur tamen Christum pependisse in ligno et jacuisse in sepulcro, sed in carne sola, et fuisse in inferno, sed in anima sola.
 
 ### Quod Christus ubique totus est, sed non totum; ut totus est homo vel Deus, sed non totum.
 
 
-[0804] {#pl.192.0804}
+[804] {#pl.192.804}
 Quod Christus ubique totus est, sed non totum; ut totus est homo vel Deus, sed non totum.
 3. Et utique totus eodem tempore erat in inferno, in coelo totus, ubique totus; persona enim illa aeterna non major erat, ubi carnem et animum simul unitam sibi habebat, quam ubi alterum tantum; nec major erat ubi utrumque simul vel alterum tantum unitum habebat, quam ubi erat neutrum habens unitum. Totus ergo Christus et perfectus ubique erat. Unde August., contra Felicianum, de Unitate Trinitatis, ad Optatum, cap. 14: Non dimisit Patrem Christus cum venit in Virginem, ubique totus, ubique perfectus. Uno ergo eodemque tempore totus erat in inferno, totus in coelo. Erat apud inferos resurrectio mortuorum, erat super coelos vita viventium; vere mortuus, vere vivus; in quo et mortem susceptio mortalitatis excepit, et vitam divinitas non perdidit. Mortem ergo Dei Filius et in anima non pertulit, et in majestate non sensit; sed tamen participatione infirmitatis Rex gloriae crucifixus est. Ex his apparet quod Christus eodem tempore totus erat in sepulcro, totus in inferno, totus ubique; sicut et modo totus est ubicumque est, sed non totum. Nec in sepulcro, nec in inferno totum erat, etsi totus, sicut Christus totus est Deus, totus homo, sed non totum; quia non solum est Deus vel homo, sed et Deus et homo. Totum enim ad naturam refertur, totus autem ad hypostasim; sicut aliud et aliquid ad naturam, alius vero et aliquis ad personam referuntur. Unde Joan. Damasc., lib. de Fide, cap. 7, in fine: Totus Christus est Deus perfectus, non autem totum Deus est. Non enim solum Deus est, sed et homo, et totus homo perfectus. Non autem totum homo; non solum enim homo, sed et Deus. Totum enim naturae est repraesentativum. Totus autem, hypostaseos; sicut aliud quidem est naturae, alius hypostaseos, sic et hujusmodi.
 
@@ -4445,7 +4444,7 @@ Si ea quae dicuntur de Deo vel Filio Dei possunt dici de homine illo vel de fili
 ### DISTINCTIO XXIII. SI CHRISTUS HABUERIT FIDEM ET SPEM UT CHARITATEM.
 
 
-[0805] {#pl.192.0805}
+[805] {#pl.192.805}
 DISTINCTIO XXIII. SI CHRISTUS HABUERIT FIDEM ET SPEM UT CHARITATEM.
 1. Cum vero supra perhibitum sit Christum plenum gratia fuisse, non est supervacuum inquirere utrum fidem et spem sicut charitatem habuerit. Si enim his caruit, non videtur plenitudinem gratiarum habuisse. Ut autem haec quaestio valeat apertius explicari, de his singulis aliqua in medium proferenda sunt, et primum de fide, secundum mensuram cujus praecepit Apostolus unicuique sapere.
 
@@ -4468,7 +4467,7 @@ An illa informis qualitas mentis quae in malo christiano est, fiat virtus cum fi
 ### Ex quo sensu una dicatur fides.
 
 
-[0806] {#pl.192.0806}
+[806] {#pl.192.806}
 Ex quo sensu una dicatur fides.
 6. Cumque diversis modis dicatur fides, fatendum est tamen unam fidem, ut ait Apostolus, Eph. 4: Unus Dominus, una fides. Sive enim fides accipiatur pro eo quod creditur, sive pro eo quo creditur, recte dicitur fides una. Si enim pro eo quod creditur accipiatur, ex hac intelligentia dicitur una fides, quia idem jubemur credere, et unum idemque est quod creditur a cunctis fidelibus. Unde fides catholica dicitur, id est, universalis. Si vero accipiatur fides pro eo quo creditur, ea ratione una dicitur esse fides, non quia sit una numero in omnibus, sed genere, id est, similitudine. Unde August., in lib. 13 de Trin., cap. 2: Fides (quam qui habent, fideles vocantur, et qui non habent, infideles) communis est omnibus fidelibus; sicut pluribus hominibus facies communis esse dicitur, cum tamen singuli suas habeant. Non enim fides numero est una, sed genere; quae cum sit in uno, est et in aliis, non ipsa, sed similis; et propter similitudinem magis unam dicimus esse, quam multas. Sicut idem volentium dicitur una voluntas, cum tamen cuique sit sua voluntas; et duorum simillimorum dicitur facies una.
 
@@ -4483,7 +4482,7 @@ Descriptio fidei.
 ### Si illa descriptio spei conveniat.
 
 
-[0807] {#pl.192.0807}
+[807] {#pl.192.807}
 Si illa descriptio spei conveniat.
 9. Si vero quaeritur an haec descriptio spei conveniat, sane concedi potest utrumlibet. Si autem dicatur convenire, sunt et alia plura quibus differunt fides et spes; sed non improbe dici potest soli fidei convenire, non spei, quia fides sola fundamentum dicitur, non quia fides virtus possit esse sine spe et charitate. Unde August., in Ench., cap. 8: Fides operans per dilectionem utique sine spe esse non potest, nec amor sine spe, nec sine amore spes, nec utrumque sine fide; et fides sine amore nihil prodest; potest tamen credi aliquid, quod non speratur; nihil autem potest sperari, quod non creditur. Ideoque credere, quod est actus fidei, naturaliter praecedit sperare, quod est actus spei; quia nisi aliquid credatur, non potest sperari. Creditur enim aliquid quod non speratur. Inde est quod in Scriptura plerumque reperitur quod fides praecedit spem, et spes sequitur fidem; non quod virtus fidei praecedat virtutem spei virtute vel causa, sed quia actus fidei naturaliter praecedit actum spei; quod etiam quidam concedunt de ipsa virtute fidei, ut naturaliter praecedat spem, non tempore. Unde et recte ea sola dicitur fundamentum omnium virtutum et bonorum operum, non autem fundamentum est charitatis, quia non ipsa charitatis, sed charitas ipsius virtutis fidei causa est. Charitas enim causa est et mater omnium virtutum; quae si desit, frustra habentur caetera; si autem adsit, habentur omnia. Charitas enim Spiritus sanctus est, ut in superioribus, lib. 1 Sententiarum, distinct. 17, praetaxatum est. Ipsa est ergo causa omnium virtutum, non ipsius aliqua virtutum causa est, quia omnia munera excellit. Unde August., in tractatu de Laudibus charitatis: Respice ad munera Ecclesiae, et universis excellentius charitatis munus cognosces; quae, ut oleum, non potest premi in imo, sed superexilit. Non ergo ejus causa vel fundamentum fides est. Gregorius tamen, super Ezech., dicit quia nisi prius fides teneatur, nullatenus ad spiritualem amorem attingitur. Non enim charitas fidem, sed fides charitatem praecedit, quia nemo potest amare quod non crediderit, sicut nec sperare. Sed hoc accipi potest dictum de fide, quae virtus non est: Ipsa enim spem et charitatem frequenter praecedit; vel de actu fidei, qui forte naturaliter actum charitatis praecedit, sicut actum spei, quod verba praemissa diligenter notata innuunt, et ea etiam quae addit dicens: Nisi ea, inquit, quae audis credideris, ad amandum ea quae audis non inflammaberis; quae tantum de non visis est, ut ante diximus. Unde Chrysost.: Fides in anima nostra facit subsistere ea quae non videntur; de quibus proprie fides est, de visis enim non est fides, sed agnitio. Super Epist. ad Hebraeos, homilia 21, in fine.
 
@@ -4494,7 +4493,7 @@ DISTINCTIO XXIV. QUOMODO INTELLIGITUR QUOD SCRIPTUM EST: UT CUM FACTUM FUERIT, C
 ### Si Petrus habuit fidem passionis, quando vidit hominem illum pati?
 
 
-[0808] {#pl.192.0808}
+[808] {#pl.192.808}
 Si Petrus habuit fidem passionis, quando vidit hominem illum pati?
 2. Si vero quaeritur utrum Petrus fidem passionis habuerit, cum hominem Christum oculis pati cernebat, dicimus eum fidem passionis habuisse, non in eo quod credebat hominem pati, quia hoc videbat; sed in eo quod credebat Deum esse, qui patiebatur. Non enim virtus fidei erat, quod credebatur homo pati et mori, quod Judaeus cernens credebat; sed quod credebatur Deus esse, qui patiebatur. Unde Augustinus, super illum psalmi 101 locum: Respondit ei in via virtutis suae: Laus fidei est, non quia credit hominem illum mortuum, quod et paganus credit, sed quia credit eum glorificatum, et verum Deum. Credit ergo fides Deum hominem, et hominem glorificatum. Non ergo fuit Petro fides credere hominem illum mori, quod oculis cernebat; sed credere Deum esse, qui moriebatur. Nec nobis etiam fides in hoc meretur, quod credimus hominem illum mortuum, quod et Judaeus credit; sed quia credimus hominem Deum mortuum esse.
 
@@ -4505,7 +4504,7 @@ Si aliqua sciuntur quae non creduntur?
 ### DISTINCTIO XXV. DE FIDE ANTIQUORUM.
 
 
-[0809] {#pl.192.0809}
+[809] {#pl.192.809}
 DISTINCTIO XXV. DE FIDE ANTIQUORUM.
 1. Praedictis adjiciendum est de sufficientia fidei ad salutem. Illis enim qui praecesserunt adventum Christi, et qui sequuntur, videtur profecisse fides secundum temporis processum, sicut profecit cognitio. Fides quippe magna dicitur, cognitione, et articulorum quantitate, vel constantia, et devotione. Est autem quaedam fidei mensura, sine qua nunquam potuit esse salus. Unde Apostolus, Hebr. 11: Oportet accedentem ad Deum credere quia est, et quod remunerator est sperantium in se. Sed quaeritur utrum hoc credere ante adventum et ante legem, ad salutem suffecerit. Nam tempore gratiae constat certissime hoc non sufficere; oportet enim universa credi quae in symbolis continentur. Sed nec ante adventum, nec ante legem videtur hoc suffecisse, quia sine fide Mediatoris nullum hominem, vel ante, vel post, fuisse salvum sanctorum auctoritates contestantur. Unde August., tom. 2, epist. 157, ad Optatum: Illa fides sana est, qua credimus nullum hominem, sive majoris sive minoris aetatis, liberari a contagione mortis et obligatione peccati, quod prima nativitate contraxit, nisi per unum mediatorem Dei et hominem Jesum Christum, 1 ad Tim. 2: cujus hominis ejusdemque Dei saluberrima fide etiam illi justi salvi facti sunt, qui priusquam veniret in carne, crediderunt in carnem venturum. Eadem enim fides est et illorum, et nostra. Proinde cum omnes justi, sive ante incarnationem sive post, nec vixerint nec vivant, nisi ex fide incarnationis Christi, profecto quod scriptum est, Actuum 4, non esse aliud nomen sub coelo, in quo oporteat salvari nos, ex illo tempore valet ad salvandum genus humanum, ex quo in Adam vitiatum est. Idem, tom. 7, lib. de Corrept. et Grat., c. 7: Nemo liberatur a damnatione quae per Adam facta est, nisi per fidem Jesu Christi. Idem, lib. de Nupt. et Concup.: Eadem fides Mediatoris quae nos salvat, salvos justos faciebat antiquos, pusillos cum magnis, quia sicut credimus Christum in carne venisse, ita illi venturum; et sicut nos mortuum, ita illi moriturum; et sicut nos resurrexisse, ita illi resurrecturum; et nos et illi ad judicium vivorum et mortuorum venturum. Gregor., super Ezech.: Et qui praeibant, et qui sequebantur, clamabant dicentes: Hosanna filio David, quia omnes electi qui in Judaea esse potuerunt, sive qui nunc in Ecclesia sunt, in Mediatorem Dei et hominum crediderunt et credunt. His aliisque pluribus testimoniis perspicue docetur nulli unquam salutem esse factam, nisi per fidem Mediatoris. Oportet ergo accedentem credere, quae supra dixit Apostolus; sed non sufficit.
 
@@ -4516,7 +4515,7 @@ De fide simplicium.
 ### Quae ante adventum Christi de Mediatore credere sufficiebat.
 
 
-[0810] {#pl.192.0810}
+[810] {#pl.192.810}
 Quae ante adventum Christi de Mediatore credere sufficiebat.
 3. Sed quaeritur, cum sine fide Mediatoris antiquis non fuerit salus, sicut nec modernis, utrum oportuerit illos credere omnia illa de Mediatore quae nunc credimus. Quibusdam videtur quod suffecerit illis quatuor tantum credere: scilicet, nativitatem, mortem, resurrectionem, adventum ad judicium, quod ex praemissis verbis August. colligunt, ubi ista quatuor posuit. Aliis autem videtur habita fide Trinitatis, id de mysterio Incarnationis fidei suffecisse, ut Dei Filius crederetur nasciturus de homine, et judicaturus, qui de Joanne Baptista documentum hujus rei assumunt, qui de morte Christi et descensu ad inferos in Evangelio dubitasse videtur, secundum expositionem Greg., hom. 6, quando interrogavit per discipulos, Matth. 11: Tu es qui venturus es, an alium expectamus? Quasi diceret: Es tu per teipsum descensurus ad infernum, an alium ad haec sacramenta missurus es? Quidam tamen dicunt eum non dubitasse de ignorantia, sed de pietate, id est, dubitare se ostendisse; non quia ignoraverit, sed pietatis affectu compassum esse Christum, et ejus humilitatem admirando insinuasse.
 
@@ -4531,7 +4530,7 @@ De aequalitate fidei, spei, charitatis et operis, quae secundum aliquid sunt aeq
 ### DISTINCTIO XXVI. DE SPE, QUID SIT.
 
 
-[0811] {#pl.192.0811}
+[811] {#pl.192.811}
 DISTINCTIO XXVI. DE SPE, QUID SIT.
 1. Est autem spes virtus qua spiritualia et aeterna bona sperantur, id est, cum fiducia expectantur. Est enim spes certa expectatio futurae beatitudinis, veniens ex Dei gratia et meritis praecedentibus, vel ipsam spem, quam natura praeit charitas, vel rem speratam, id est, beatitudinem aeternam. Sine meritis enim aliquid sperare, non spes, sed praesumptio dici potest.
 
@@ -4546,7 +4545,7 @@ Redit ad praemissam quaestionem, scilicet an fides et spes in Christo fuerint?
 ### DISTINCTIO XXVII. DE CHARITATE QUA DEUS DILIGITUR ET PROXIMUS, QUAE IN CHRISTO ET IN NOBIS EST.
 
 
-[0812] {#pl.192.0812}
+[812] {#pl.192.812}
 DISTINCTIO XXVII. DE CHARITATE QUA DEUS DILIGITUR ET PROXIMUS, QUAE IN CHRISTO ET IN NOBIS EST.
 1. Cum autem Christus fidem et spem non habuerit, dilectionem tamen habuit in quantum homo, tantam quae major esse non valet, qui ex charitate eximia animam posuit pro amicis et inimicis. Habuit enim in corde charitatem quam opere nobis exhibuit, ut exhibitionis forma nos ad diligendum instrueret. Hic aliquid dicendum est de charitate, et modo, et ordine diligendi Deum et proximum.
 
@@ -4561,7 +4560,7 @@ Si eadem charitate diligitur Deus et proximus.
 ### De modo diligendi.
 
 
-[0813] {#pl.192.0813}
+[813] {#pl.192.813}
 De modo diligendi.
 4. Consequenter modum utriusque dilectionis advertamus. Haec regula, ut ait Aug., in lib. de Doct. christ., cap. 25, dilectionis divinitus constituta est, ut Deum propter se ex toto corde, et proximum diligas sicut teipsum, id est, ad quod, et propter quod teipsum diligere debes. In bono enim et propter Deum teipsum diligere debes, in bono ergo diligendus est proximus, non in malo et propter Deum. Proximum vero, omnem hominem oportet intelligi, quia nemo est cum quo sit operandum male. Qui ergo amat homines vel quia justi sunt, vel ut justi sint, amare debet: hoc est, in Deo vel propter Deum. Sic enim et seipsum amare debet, scilicet in Deo vel propter Deum, id est, quia justus est, vel ut justus sit. Qui enim aliter se diligit, injuste se diligit, quia ad hoc se diligit, ut sit injustus; ad hoc ergo ut sit malus, non ergo jam se diligit. Qui enim diligit iniquitatem, odit animam suam. Modus ergo diligendi praecipiendus est homini, id est, quomodo se diligat, ut prosit sibi. Quin autem se diligat, et prodesse sibi velit, dubitare dementis est. Modus autem praecipitur cum ait, sicut teipsum, ut proximum diligas ad quod teipsum. Si ergo te non propter te diligere debes, sed propter illum ubi dilectionis tuae rectissimus finis est, non succenseat alius aliquis homo, si et ipsum propter Deum diligis. Hujus dilectionis modum Veritas innuit dicens: Mandatum novum do vobis, ut diligatis invicem sicut dilexi vos, id est, ad quod dilexi vos, scilicet, ut filii sitis, ut vitam habeatis. (Aug., homil. 65, super Joan., ante medium.)
 
@@ -4580,7 +4579,7 @@ Quaestio de praecepti ratione.
 ### Quod alterum mandatum in altero est. (Aug., lib. 8 de Trin., c. 7.)
 
 
-[0814] {#pl.192.0814}
+[814] {#pl.192.814}
 Quod alterum mandatum in altero est. (Aug., lib. 8 de Trin., c. 7.)
 8. Cum autem duo sunt praecepta charitatis, pro utroque saepe unum ponitur; nec immerito quia nec Deus sine proximo, nec proximus sine Deo diligi potest. Unde Apostolus, omne mandatum legis dicit instaurari, id est, contineri et impleri in hoc verbo: Diliges proximum tuum sicut teipsum. Et Christus dilectionem proximi specialius commemorat dicens, Joan. 13: Mandatum novum do vobis, ut diligatis invicem sicut dilexi vos, ubi illud majus mandatum dilectionis Dei videtur praetermissum; sed bene intelligentibus utrumque invenitur in singulis, quia qui diligit Deum, non potest eum contemnere quem Deus praecepit diligi; et qui diligit proximum, quid in eo diligit nisi Deum? Ipsa est dilectio ab omni mundana dilectione discreta, quam distinguens Dominus ait: Sicut dilexi vos. Quid enim nisi Deum dilexit in nobis non quem habebamus, sed ut haberemus, sicut medicus aegrotos? et quid in eis diligit nisi salutem, quam cupit revocare, non morbum quem venit expellere? Sic et nos invicem diligamus, ut quantum possumus invicem ad habendum in nobis Deum ex dilectione attrahamus. (Aug., tom. 9, tract. 65, super illud Joan. 13: Mandatum novum, etc.)
 
@@ -4595,7 +4594,7 @@ DISTINCTIO XXVIII. SI ILLO PRAECEPTO JUBEMUR DILIGERE TOTUM PROXIMUM ET NOS TOTO
 ### Si in illo praecepto contineatur dilectio angelorum.
 
 
-[0815] {#pl.192.0815}
+[815] {#pl.192.815}
 Si in illo praecepto contineatur dilectio angelorum.
 2. Oritur autem hic de angelis quaestio, utrum ad illud praeceptum dilectionis proximi, etiam dilectio pertineat angelorum. Nam quod nullum hominem exceperit qui praecepit proximum diligere, Dominus in parabola semivivi relicti ostendit, eum dicens proximum, qui erga illum extitit misericors. Deinde subdit: Vade, et tu fac similiter. Et eum proximum intelligamus, cui vel exhibendum est officium misericordiae si indiget, vel exhibendum esset si indigeret. Nullum vero exceptum esse cui misericordiae negandum sit officium, quis non videat, cum usque ad inimicos etiam porrectum sit Domino dicente: Diligite inimicos vestros, et benefacite his qui oderunt vos? Manifestum est ergo omnem hominem proximum esse reputandum. Proximi vero nomen ad aliquid est; nec quisquam esse proximus, nisi proximo potest. Unde consequens est, et cui praebendum, et a quo praebendum est officium misericordiae, recte proximum dici. Manifestum est ergo praecepto dilectionis et proximi etiam sanctos angelos contineri; a quibus tanta nobis misericordiae impenduntur officia. Ex quo et Dominus proximum se nostrum dici voluit, ut in parabola saucii ostendit; et in Propheta, psal. 34: Quasi proximum, et quasi fratrem nostrum sic complacebam. Sed quia excellentior ac supra nostram naturam est divina substantia, praeceptum dilectionis Dei a proximi dilectione distinctum est. Ideoque licet nobis Deus omnia impendat beneficia, non tamen nomine proximi includitur in illo praecepto; quem non sicut nos diligere debemus; sed plus quam nos, toto corde et anima. Christum vero in quantum homo est, sicut nos diligere debemus, ejusque secundum hominem dilectio illo continetur mandato; quem et secundum hominem, magis quam nos, sed non quantum Deum debemus diligere, quia in quantum est homo, minor est Deo.
 
@@ -4607,7 +4606,7 @@ Quibus modis dicitur proximus.
 DISTINCTIO XXIX. DE ORDINE DILIGENDI, QUID PRIUS, QUID POSTERIUS.
 
 
-[0816] {#pl.192.0816}
+[816] {#pl.192.816}
 1. Post praedicta de ordine charitatis agendum est, quia dicit sponsa, Cant. 2: Introduxit me rex in cellam vinariam, et ordinavit in me charitatem. Videamus ergo ordinem, quid prius, quid posterius esse debeat; peccat enim qui praepostere agit. Nam scire quid facias, et nescire ordinem faciendi, non est perfectae cognitionis. Ordinis namque ignorantia conturbat meritorum formam. Ordinem autem diligendi August. insinuat, dicens, in lib. de Doctrina christ. 1, cap. 27: Ipse est qui ordinatam habet dilectionem, ne aut diligat quod non est diligendum, aut non diligat quod diligendum est; aut aeque diligat quod minus vel amplius diligendum est, aut minus vel amplius quod aeque diligendum est. Omnis peccator in quantum peccator est, non est diligendus; et omnis homo in quantum est homo, diligendus est propter Deum, Deus vero propter seipsum; et Deus propter se omni homini amplius diligendus est, et amplius quisque debet Deum diligere quam seipsum. Item amplius alius homo diligendus est, quam corpus nostrum, quia propter Deum omnia ista diligenda sunt, et potest nobiscum Deo homo perfrui, quod non potest corpus nostrum, quia corpus per animam vivit, qua fruimur Deo. Audisti aliqua de ordine charitatis; ubi expressum est nos amplius debere diligere Deum quam omnes homines vel nos ipsos, et amplius animam alicujus hominis quam corpus nostrum? In enumeratione etiam quatuor diligendorum superius posita, prius ponitur quod supra nos est; secundo, quod nos sumus; tertio, quod juxta nos est; quarto, quod infra nos est; ubi ordo diligendi insinuari videtur ea ratione enumerationis. Non est autem apertum utrum omnes homines pariter diligere debeamus, et tantum quantum nos, vel minus.
 
 ### An omnes homines pariter diligendi sunt?
@@ -4621,7 +4620,7 @@ Quae his repugnare videntur.
 ### Quod aliqui eorumdem tantum proximos quantum nos debere diligere tradunt.
 
 
-[0817] {#pl.192.0817}
+[817] {#pl.192.817}
 Quod aliqui eorumdem tantum proximos quantum nos debere diligere tradunt.
 4. Quorum etiam nonnulli tradunt, affectu charitatis tantum proximos esse diligendos, quantum nosipsos diligimus; quod confirmant auctoritate Augustini, qui ait, in lib. 8 de Trin., c. 8, in fine: Nec illa jam quaestio moveat, quantum charitatis fratri debeamus impendere, quantum Deo. Incomparabiliter plus Deo quam nobis, fratri vero quantum nobis. Nos autem tanto magis diligimus, quanto magis diligimus Deum. Ex hoc et praemissis testimoniis August. asserunt omnes homines pariter esse diligendos a nobis, et tantum quantum nos, Deum autem plus quam nos, corpus vero nostrum, minus quam nos vel proximos. Nec in enumeratione praemissa diligendorum, ordinem diligendi assignari dicunt, sed tantum quae sunt diligenda.
 
@@ -4636,7 +4635,7 @@ Quaestio de parentibus bonis et malis, quomodo diligendi sunt.
 ### Quaestio Augustini in libro Retractationum. (1, c. 10, in medio.)
 
 
-[0818] {#pl.192.0818}
+[818] {#pl.192.818}
 Quaestio Augustini in libro Retractationum. (1, c. 10, in medio.)
 7. Quaeri etiam solet cur Dominus praeceperit diligere inimicos, cum alibi praecipiat odio habere parentes et filios, Luc. 14. Ad quod dicendum est duo esse diligenda in homine, naturam et virtutem; vitium vero et peccatum odiendum. Et parentes ergo in quantum mali sunt, odiendi sunt: et inimici diligendi, in quantum homines. Diligamus ergo inimicos lucrandos regno Dei, et odiamus propinquos si impediunt nos a regno Dei; et in omnibus communiter naturam diligamus, quam Deus fecit.
 
@@ -4651,21 +4650,21 @@ DISTINCTIO XXX. SI MELIUS EST DILIGERE AMICOS QUAM INIMICOS, VEL E CONVERSO.
 ### DISTINCTIO XXXI. SI CHARITAS SEMEL HABITA AMITTATUR.
 
 
-[0819] {#pl.192.0819}
+[819] {#pl.192.819}
 DISTINCTIO XXXI. SI CHARITAS SEMEL HABITA AMITTATUR.
 1. Illud quoque non praetereundum, quod quidam asserunt charitatem semel habitam ab aliquo non posse excidere, nullumque damnandum hanc aliquando habere; qui hanc traditionem subditis muniunt testimoniis. Apostolus ait, 1 Cor. 13: Charitas nunquam excidit. August. etiam inquit 33 : Charitas quae deseri potest, nunquam vera fuit. Item: Charitas est fons proprius et singularis bonorum, cui non communicat alienus. Alieni sunt omnes qui audituri sunt: Non novi vos (Matth. 7) . De hoc fonte Scriptura ait, Prov. 5: Fons aquae vivae sit tibi proprius, et nemo alienus communicet tibi. Si autem alieni sunt qui audituri sunt illam vocem, non ergo huic fonti communicant damnandi. Item August. 34 : Radicata est charitas, securus esto; nihil mali procedere potest. Item, Gregor. in Moralibus: Valida est ut mors dilectio, virtuti enim mortis dilectio comparatur, quia nimirum mentem quam semel ceperit, a dilectione mundi funditus occidit. Item Aug., tom. 9, super Epistolam Joannis, tract. 1, in fine: Unctio invisibilis charitas est, quae in quocumque fuerit, radix illi erit; quae ardente sole arescere non potest; nutritur calore solis, non arescit. Item, Beda super Joannem, c. 1: Quaerendum est quomodo speciale Filii Dei agnoscendi signum fuerit, quod super eum descenderit et manserit Spiritus. Quid magni est Filio Dei quod in ipso manere Spiritus astruatur? Notandum quod semper in Domino manserit Spiritus; in sanctis vero, quamdiu mortale corpus gestaverint, partim semper maneat, partim rediturus secedat. Manet autem apud eos, ut bonis insistant actibus; recedit vero ad tempus, ne semper infirmos curandi, mortuos suscitandi, daemones ejiciendi, vel etiam prophetizandi habeant facultatem. Manet ergo semper, ut possint habere virtutes, ut mirabiliter ipsi vivant; venit ad tempus, ut etiam aliis per miraculorum signa quales sint intus, effulgeant. Item Gregor., hom. 5, super Ezechiel.: In sanctorum cordibus secundum quasdam virtutes semper manet Spiritus, secundum quasdam recessurus venit, et venturus recedit. In his virtutibus sine quibus ad vitam non pervenitur, in electorum suorum cordibus permanet. In his vero per quas sanctitatis virtus ostenditur, ut in exhibitione miraculorum, aliquando adest, aliquando se subtrahit. Item Ambros. in Moralibus, super Epistolam ad Romanos: Ficta charitas est, quae in adversitate deserit. Haec innuere videntur quod charitas semel habita non amittatur. Ideo quidam in praetaxatam prosilierunt audaciam, dicentes charitatem a damnandis non haberi, nec a quoquam habitam posse amitti; quos ratio vincit et auctoritas. Quidam enim ad tempus sunt boni, qui postea fiunt maliet e converso. Unde quorumdam nomina Christus dicit scripta in libro vitae, qui tamen postea abierunt retro. Sed scripta dicit non secundum praescientiam, sed secundum praesentem justitiam, cui deserviebant, quia digni erant tunc illo bono quod habituri sunt praescripti secundum praescientiam. Unde Ambros. 35 : Quibusdam gratia data est in usum, ut Sauli et Judae, et illis discipulis quibus Dominus dixit, Luc. 10: Ecce nomina vestra scripta sunt in coelis; et post abierunt retro. Sed hoc dixit propter justitiam cui deserviebant, quia boni erant. Frequenter enim ante sunt mali, qui futuri sunt boni; et aliquoties prius sunt boni, qui futuri sunt et permansuri mali, propter quod dicuntur scribi in libro vitae et deleri.
 
 ### Determinatio auctoritatum praedictarum.
 
 
-[0820] {#pl.192.0820}
+[820] {#pl.192.820}
 Determinatio auctoritatum praedictarum.
 2. Quod vero Apostolus ait: Charitas nunquam excidit, nullatenus pro illis facit. Dignitatem enim charitatis ostendens, dicit eam non excidere, quia hic et in futuro erit; sed fides et spes evacuabuntur, et scientia. Item quod dicitur charitas nunquam fuisse vera quae deseri potest, non ad essentiam charitatis refertur, sed ad efficientiam, quia non efficit charitas quae deseritur, hominem vere beatum, nec perducit ad verum bonum. Huic etiam fonti alieni, id est, damandi non communicant, scilicet in fine, quia non perseverant. Potest tamen hoc et caetera quae de charitate dicta sunt, de perfecta intelligi, quam soli perfecti habent, quae semel habita non amittitur. Exordia vero charitatis aliquando crescunt, aliquando deficiunt; sunt enim virtutis exordia, et profectus, et provectio; quos gradus ille discernit, qui parabolam illam intelligit, Marc. 4: Sic est regnum Dei, quemadmodum si jactet homo semen in terra et dormiat, et exurgat semen et germinet, et crescat, etc. Si ergo perfecta charitas sic radicata est, ut amitti nequeat, incipiens tamen et provecta amitti potest, et saepe amittitur; sed dum habetur, non sinit habentem criminaliter peccare. Quod Augustinus ostendit inquiens: Quia radix omnium malorum est cupiditas, et radix omnium bonorum est charitas, 1 Tim. 6, simul ambae esse non possunt; nisi una radicitus evulsa fuerit, alia plantari non potest. Sine causa conatur aliquis ramos incidere, si radicem non contendit evellere.
 
 ### Quare fides et spes et scientia dicuntur evacuari, et non charitas, cum et ea ex parte sit.
 
 
-[0821] {#pl.192.0821}
+[821] {#pl.192.821}
 Quare fides et spes et scientia dicuntur evacuari, et non charitas, cum et ea ex parte sit.
 3. Advertendum etiam est quomodo fides, spes et scientia dicantur evacuari quia ex parte sunt, et non charitas, cum et ipsa ex parte sit. Ex parte enim, id est, imperfecte, diligimus, sicut ex parte scimus, ut ait Hesychius super Leviticum. Cum ergo omne quod ex parte est, evacuetur, cur charitas excipitur, quae dicitur nunquam excidere? Charitas quidem etiam ex parte est, ut saepe sancti docent, quia ex parte diligimus nunc; et ideo ipsa evacuabitur in quantum ex parte est, quia tolletur imperfectio et addetur perfectio. Remanebitque ipsa aucta, et actus ejus, et modus diligendi, ut diligas Deum propter se ex toto corde, et proximum tuum sicut teipsum; sed imperfectionis modus eliminabitur. Fides vero, et spes penitus evacuabuntur. Scientia vero secundum actum et modum suum, qui nunc est, non secundum sui essentiam tolletur. Ipsa enim virtus scientiae remanebit, sed alium tenebit usum et modum.
 
@@ -4681,7 +4680,7 @@ DISTINCTIO XXXII. DE CHARITATE DEI.
 Ex qua intelligentia dicitur magis vel minus diligere haec vel illa.
 
 
-[0822] {#pl.192.0822}
+[822] {#pl.192.822}
 2. Cum autem dilectio Dei immutabilis sit, et ideo non intenditur, vel remittitur, si quaeritur quae sit ratio dicti cum dicitur magis vel minus diligere hoc quam illud, et cum dicitur Deus omnia diligere, dicimus dilectionem Dei sicut pacem exsuperare omnem sensum humanum, ut ad tantae altitudinis intelligentiam vix aliquatenus aspiret humanus sensus. Potest tamen intelligi, ea ratione dici omnia diligi a Deo quae fecit, quia omnia approbat in quantum opera ejus sunt, nec tunc vel prius vel amplius placuerunt ei cum facta sunt, scilicet antequam fierent, imo ab aeterno omnia placuerunt ei, non minus quam postquam esse coeperunt. Quod vero rationales creaturas, id est, homines vel angelos, alios magis, alios minus diligere dicitur, non mutabilitatem charitatis ejus significat, sed quod alios ad majora bona, alios ad minora dilexit; alios ad meliores usus, alios ad minus bonos. Omnia enim bona nostra ex ejus dilectione nobis proveniunt. Electorum ergo alios magis, alios minus dilexit ab aeterno, et diligit etiam nunc, quia aliis majora, aliis minora ex dilectione sua praeparavit bona; aliisque majora, et aliis minora bona confert ex tempore. Unde magis vel minus dicitur hos vel illos diligere.
 
 ### Quod duobus modis inspicienda est dilectio Dei.
@@ -4703,14 +4702,14 @@ DISTINCTIO XXXIII. DE QUATUOR VIRTUTIBUS PRINCIPALIBUS.
 ### DISTINCTIO XXXIV. DE SEPTEM DONIS SPIRITUS SANCTI.
 
 
-[0823] {#pl.192.0823}
+[823] {#pl.192.823}
 DISTINCTIO XXXIV. DE SEPTEM DONIS SPIRITUS SANCTI.
 1. Nunc de septem donis Spiritus sancti agendum est; ubi prius considerandum est an haec dona virtutes sint; secundo, an in futuro desitura sint, vel omnia, vel horum aliqua; deinde, an in Christo fuerint cuncta haec dona. Haec dona virtutes esse, nec in futuro desitura Ambrosius ostendit, ea septem fore virtutes dicens, et in angelis abundantissime esse, sic lib. 1 de Spiritu sancto, cap. 20 et ultimo, in principio capitis: Civitas Dei illa Hierusalem coelestis, non meatu alicujus fluvii terrestris abluitur; sed ex vitae fonte procedens Spiritus sancti, cujus nos brevi satiamur haustu, in illis coelestibus spiritibus redundantius videtur effluere, pleno septem virtutum spiritualium fervens meatu. Si enim fluvius riparum crepidinibus editis superfusus exundat, quanto magis Spiritus sanctus supereminens creaturam, cum nostrae mentis arcana tanquam inferiora perstringat, coelestem illam angelorum naturam effusiore quadam sanctificationum ubertate laetificat! Deinde sanctificationem exponens subdit, paulo inferius: His autem sanctificationibus significatur plenitudo septem spiritualium virtutum, quas enumerat Isaias dicens, c. 11: Spiritus sapientiae et intellectus, Spiritus consilii et fortitudinis, Spiritus scientiae et pietatis, et Spiritus timoris Domini. Unum est ergo flumen Spiritus sancti, sed multi spiritualium donorum meatus. Quamvis ergo multi dicuntur spiritus, ut spiritus sapientiae et intellectus, etc., unus tamen est Dei Spiritus, 1 Cor. 12, suae libertatis arbiter, omnia pro auctoritate voluntatis dividens singulis. Hic expresse traditum est septem dona et virtutes esse sanctificationesque fidelium mentium, et in futuro non desitura, cum sint et in angelis.
 
 ### Quod in Christo fuerunt illa septem dona.
 
 
-[0824] {#pl.192.0824}
+[824] {#pl.192.824}
 Quod in Christo fuerunt illa septem dona.
 2. In Christo etiam haec eadem fuisse Isaias ostendit dicens c. 11: Egredietur virga de radice Jesse, et flos de radice ejus ascendet, et requiescet super eum Spiritus Domini, Spiritus sapientiae et intellectus, Spiritus consilii et fortitudinis, Spiritus scientiae et pietatis; et replebit eum Spiritus timoris Domini.
 
@@ -4725,7 +4724,7 @@ Plena timorum distinctio.
 ### Collectio praedictorum.
 
 
-[0825] {#pl.192.0825}
+[825] {#pl.192.825}
 Collectio praedictorum.
 5. Et attende quod quatuor hic distinguntur timores, cum supra Beda duos dixerit esse. Sed Beda humanum timorem praetermisit, et nomine servilis duos quos hic distinximus complexus fuit, scilicet servilem et initialem. Amicabilem vero, castum dixit. Aug. quoque servilem et castum timorem aperte discernit, dum Epistolae ad Romanos illum locum exponit, c. 8: Non enim accepistis spiritum servitutis iterum in timore, sed accepistis spiritum adoptionis filiorum Dei; ita dicens: Duo timores insinuantur hic: unus qui est in perfecta charitate, scilicet timor castus; alter qui non est in charitate, scilicet servilis; in quo quamvis Deo credatur, non tamen in Deum; etsi bonum fiat, non tamen bene. Nemo enim invitus bene facit, etiamsi bonum est quod facit.
 
@@ -4740,7 +4739,7 @@ Quod videtur praedictis adversari.
 ### Quomodo distant duo timores, per similitudinem duarum mulierum ostendit.
 
 
-[0826] {#pl.192.0826}
+[826] {#pl.192.826}
 Quomodo distant duo timores, per similitudinem duarum mulierum ostendit.
 8. Non potes melius explanare quid intersit inter duos istos timores, quam si ponas duas mulieres maritatas; quarum unam constituas volentem facere adulterium, sed timet ne damnetur a marito. Timet maritum, quia adhuc amat nequitiam: huic non grata est, sed onerosa mariti praesentia; et si forte vivit nequiter, timet maritum ne veniat. Tales sunt qui timent diem judicii. Fac alteram amare virum, et debere illi castos amplexus, nulla se adulterina immunditia maculare velle: ista optat praesentiam viri. Illa timet et ista timet. Jam ergo interrogentur quare timeant. Illa dicet: Timeo virum ne veniat; ista dicet: Timeo virum ne discedat. Illa dicet: Timeo virum ne damnet; ista dicet: Timeo virum ne deserat. Pone haec in animo, et invenies timorem quem foras mittit charitas; et alium timorem castum permanentem in seculum seculi. Illum timorem perfecta charitas foras mittit, quia ille timor tormentum habet; torquetur conscientia peccatorum, nondum facta est justificatio. Est ibi quod titillet mentem, quod pungat, quod stimulet. Stimulat ille timor, sed intrat charitas quae sanat quod vulnerat timor. Timor castus facit securitatem in animo. Audivimus duas tibias, scilicet, Joannem et David consonantes; illa de timore Dei dicit, quo timet anima ne damnetur; ista de timore quo timet anima ne deseratur. Ille est timor quem charitas excludit, ille est timor qui permanet in seculum seculi 36 . Ecce in his verbis praedictis aperte ostendit August. quis sit timor castus, et quis servilis, et qualiter differant. In quibus etiam initialem timorem significavit; qui nec ex toto est servilis, nec ex toto castus, sed tanquam medius aliquid de servili, et aliquid de casto timore habet; facit enim servire partim timore poenae, partim amore justitiae per quem timemus puniri, et timemus offendere. Iste timor est in inchoata charitate, non in perfecta: et quantum crescit charitas, tantum decrescit iste timor, quantum ad metum poenae, id est, quantum ad id quod facit timere poenam, et quantum ad tormentum conscientiae. Nam quanto magis diligimus, tanto minus timemus. Iste timor notatur in illis verbis August., ubi non negat timorem esse in charitate inchoata, sed perfecta; quod non posset dici de servili, quia, ut ipse supra dixit, servilis timor non remanet veniente charitate, nec intrat charitas nisi prius ille timor exeat; nec in illo timore aliquis credit in Deum, etsi credat Deo; nec bene facit, etiamsi bonum est quod facit. Non est ergo timor ille in charitate etiam inchoata, quia omnis qui charitatem habet, licet non perfectam, et in Deum credit, et bona opera facit. Quare servilis non est timor ille, quem in charitate inchoata fore concessit, et quem crescente charitate decrescere dixit; sed ille est timor initialis, quem non negat esse in charitate, nisi perfecta sit.
 
@@ -4751,7 +4750,7 @@ Quod timor servilis et initialis dicitur initium sapientiae, sed differenter.
 ### De hoc quod Augustin. dicit, castum timorem esse aeternum.
 
 
-[0827] {#pl.192.0827}
+[827] {#pl.192.827}
 De hoc quod Augustin. dicit, castum timorem esse aeternum.
 10. Illud quoque diligenter est notandum, quod in superioribus Augustin. dicit, castum timorem esse aeternum, per quod confirmatur praemissa sententia, scilicet quod spiritus timoris erit in futuro, sicut et alia dona Spiritus sancti, sed non habebit omnem illum usum quem modo habet. Faciet enim tunc nos revereri Deum, non timere separari vel carere. Fuit ergo et in Christo timor ille, sed juxta usum illum quem habebit in futuro in sanctis. Non enim timuit Christus separari vel offendere Deum, sed Deum prae omnibus reveritus est.
 
@@ -4766,7 +4765,7 @@ DISTINCTIO XXXV. QUOMODO DIFFERANT SAPIENTIA ET SCIENTIA.
 ### In quo differat sapientia ab intellectu
 
 
-[0828] {#pl.192.0828}
+[828] {#pl.192.828}
 In quo differat sapientia ab intellectu
 2. Ostensa differentia inter scientiam et sapientiam, quid distet inter sapientiam et intellectum videamus. In hoc differunt illa duo, quia sapientia proprie est de aeternis, quae Veritati aeternae contemplandae intendit. Intelligentia vero non modo de aeternis est, sed etiam de rebus invisibilibus et spiritualibus temporaliter exortis. Per eam enim et natura summa quae fecit omnes naturas, id est, divina, consideratur, et quae post ipsam sunt spirituales et invisibiles naturae, ut angeli et omnes animae bonae affectiones conspiciuntur. In hoc ergo differentia est quia sapientia Creator tantum conspicitur, intellectu vero et Creator et creatura quaedam. Item intellectu intelligibilia capimus tantum; sapientia vero non modo capimus superiora, sed etiam incognitis delectamur. Sic ergo distingui potest inter illa tria, scilicet intellectum, scientiam et sapientiam. Scientia valet ad rerum temporalium rectam administrationem et ad bonam inter malos conversationem. Intelligentia vero ad Creatoris et creaturarum invisibilium speculationem. Sapientia vero ad solius aeternae Veritatis contemplationem et delectationem.
 
@@ -4782,7 +4781,7 @@ Quod sapientia ista Dei est, nec est illa quae Deus est.
 DISTINCTIO XXXVI. DE CONNEXIONE VIRTUTUM QUAE NON SEPARANTUR.
 
 
-[0829] {#pl.192.0829}
+[829] {#pl.192.829}
 1. Solet etiam quaeri utrum virtutes ita sint sibi conjunctae, ut separatim non possint possideri ab aliquo; sed qui unam habet omnes habeat. De hoc etiam Hieron. ait, comment. in cap. 56 Isaiae: Omnes virtutes sibi haerent, ut qui una caruerit, omnibus careat. Qui ergo unam habet, omnes habet. Quod quidem probabile est. Cum enim charitas mater sit omnium virtutum, in quocumque mater ipsa est, scilicet charitas est, et cuncti filii ejus, id est, virtutes recte fore creduntur. Unde August. tract. 83 super Joan.: Ubi charitas est, quid est quod possit deesse? Ubi autem non est, quid est quod possit prodesse? Cur ergo non dicimus: Qui hanc virtutem habet, omnes habet, cum plenitudo legis sit charitas? quae quanto magis est in homine, tanto magis est virtute praeditus; quanto vero minus, tanto minus inest virtus; et quanto minus inest virtus, tanto magis inest vitium.
 
 ### Si cunctae virtutes pariter sint in quocumque sunt.
@@ -4792,7 +4791,7 @@ Si cunctae virtutes pariter sint in quocumque sunt.
 ### Repetit de charitate, ut addat quomodo tota lex ex ea pendeat.
 
 
-[0830] {#pl.192.0830}
+[830] {#pl.192.830}
 Repetit de charitate, ut addat quomodo tota lex ex ea pendeat.
 3. Cum duo sint praecepta charitatis, in quibus, ut praetaxatum est, tota lex pendet et prophetae, Matth. 22, advertendum est quomodo hoc fit, cum in lege et in prophetis multa fuerint caeremonialia mandata, quae si ad charitatis sanctificationem pertinuissent, viderentur nondum debuisse cessare. Quia vero non justificationis gratia, quam facit charitas, instituta sunt, sed in figura futuri, et in onus imposita, ideo clarescente veritate cessaverunt sicut umbra. Verumtamen et ipsa caeremonialia secundum spiritualem intellectum, quem continent, et omnia moralia ad charitatem referuntur. Pertinent enim omnia ad decem mandata in tabulis scripta, ubi omnium summa perstringitur, ex quibus caetera emanant; sicut in sermone Domini octo virtutes praemittuntur, ad quas caetera referuntur. Et sicut ad decem mandata Decalogi caetera referuntur, ita et ipsa decem ad duo mandata charitatis pertinent. Omnia ergo ad duo mandata charitatis pertinent, quia per charitatem implentur, et ad charitatem tanquam ad finem referri debent. Unde Aug., in Ench., cap. ult.: Totam magnitudinem et amplitudinem divinorum eloquiorum possidet charitas, qua Deum proximumque diligimus; quae radix est omnium bonorum. Unde Veritas ait, Matth. 22: In his duobus mandatis universa lex pendet, et prophetae. Si ergo non vacat omnes paginas sanctas perscrutari, omnia involucra sermonum evolvere, tene charitatem ubi pendent omnia, quia perfectio est et finis omnium. Tunc enim et praecepta et consilia recte fiunt, cum referuntur ad diligendum Deum, et proximum propter Deum. Quod vero timore poenae vel aliqua intentione carnali fit, ut non referatur ad charitatem, nondum fit sicut fieri oportet, quamvis fieri videatur. Inimicus enim justitiae est, qui poenae timore non peccat. Amicus vero justitiae, qui ejus amore non peccat. Omnium ergo haec summa est, ut intelligatur legis et omnium divinarum Scripturarum plenitudo esse dilectio Dei et proximi. (Aug. ad Anastasium, epi. 144. Idem, lib. 1 de Doc. chr., cap. 35.)
 
@@ -4803,21 +4802,21 @@ DISTINCTIO XXXVII. DE DECEM PRAECEPTIS, QUOMODO CONTINEANTUR IN DUOBUS MANDATIS 
 ### De primo praecepto.
 
 
-[0831] {#pl.192.0831}
+[831] {#pl.192.831}
 De primo praecepto.
 2. Primum, in prima tabula est: Non habebis Deos alienos; non facies tibi sculptile, neque omnem similitudinem, etc. Haec Origenes dicit duo mandata; sed August. (de decem Chordis, lib. unico, cap. 5) , unum; hoc enim ipsum quod dixerat, Non habebis Deos alienos, perfectius explicat cum prohibet coli figmenta, scilicet, idolum vel similitudinem alicujus rei; quae duo Origenes ita dicit distare, ut idolum sit quod nihil habet simile sui; similitudo vero, quod habet speciem alicujus rei; ut, verbi gratia, si quis in auro vel in ligno vel alia re faciat speciem serpentis vel avis vel alterius rei, et statuat ad adorandum, non idolum sed similitudinem fecit. Qui vero facit speciem quam non vidit oculus, sed animus sibi finxit; ut si quis humanis membris caput canis, vel arietis formet, vel in uno habitu hominis duas facies, non similitudinem, sed idolum facit, quia facit quod non habet aliquid simile sui. Ideo dicit Apostolus, 1 Cor. 8: Quia idolum nihil est in mundo. Non enim aliqua ex rebus constantibus assumitur species, sed quod mens otiosa et curiosa reperit. Similitudo vero est, cum aliquid ex his quae sunt vel in coelo, vel in terra, vel aquis formatur. August. vero ita exponit illud: Idolum nihil est in mundo, id est, inter creaturas mundi non est forma idoli, materiam enim formavit Deus, sed stultitia hominum formam dedit. Quaecumque facta sunt, naturaliter facta sunt per Verbum, sed forma hominis in idolo non est facta per Verbum, sicut peccatum non est factum per Verbum, sed est nihil, et nihil fiunt homines cum peccant. Sed quaeritur quomodo hic dicatur forma idoli non esse facta per Verbum, cum alibi legatur: Omnis forma, omnis compago, omnis concordia partium facta est per Verbum. Hoc autem a diversis varie solvitur. Quidam enim dicunt omnem formam, et quidquid est, a Deo esse in quantum est, et formam idoli in quantum est vel in quantum forma est, a Deo esse, sed non in quantum idoli est, id est, posita ad adorandum. In hoc enim non est creatura, sed perversio creaturae. Sicut illud quod peccatum est, in quantum peccatum est, nihil est; et homines cum peccant, nihil fiunt, quia ab illo qui vere est, separantur. Unde Hieron.: Quod ex Deo non est, qui solus vere est, non esse dicitur. Ideoque peccatum quod nos a vero esse abducit, nihil esse vel non esse dicitur. Alii vero dicunt omnem formam, quae scilicet naturaliter est, et omne quod naturaliter est, esse a Deo; sed forma idoli non est naturaliter, quia naturae justitiae non servit. Id enim naturaliter esse dicitur, quod simplici naturae justitiae quae Deus est, militat, non resultat, et naturam creatam non vitiat. Secundum praeceptum est, Exod. 20: Non assumes nomen Dei tui in vanum, quod est dicere, secundum litteram, non jurabis pro nihilo nomen Dei. Allegorice vero praecipitur, ut non putes creaturam esse Christum Dei Filium, quia omnis creatura vanitati subjecta; sed aequalem Patri. Tertium vero praeceptum: Memento ut diem sabbati sanctifices, ubi secundum litteram praecipitur sabbati observantia. Allegorice vero, ut requiem et hic a vitiis, et in futuro in Dei contemplatione expectes ex Spiritu sancto, id est, ex charitate et dono Dei, non quod Spiritus sanctus sine Patre et Filio hoc operetur. Accepit utique Ecclesia hoc donum, ut in Spiritu sancto fiat remissio peccatorum. Quam remissionem cum Trinitas faciat, proprie tamen ad Spiritum sanctum dicitur pertinere, quia ipse est Spiritus adoptionis filiorum. Ipse Patris et Filii amor et connexio vel communitas. Ideoque justificatio nostra et requies ei attribuitur saepius. Haec sunt tria mandata primae tabulae, ad Deum pertinentia. Et primum quidem, quod est de uno Deo colendo, pertinet ad Patrem, in quo est unitas vel auctoritas; secundum ad Filium, in quo coaequalitas; tertium ad Spiritum sanctum, in quo est utriusque communitas.
 
 ### De mandatis secundae tabulae.
 
 
-[0832] {#pl.192.0832}
+[832] {#pl.192.832}
 De mandatis secundae tabulae.
 3. In secunda vero tabula erant septem mandata, ad dilectionem proximi pertinentia, quorum primum ad patrem carnalem refertur, sicut primum primae tabulae ad Patrem coelestem. Quod est Deut. 5: Honora patrem tuum et matrem tuam, ut sis longaevus super terram, scilicet viventium. Parentes vero sic sunt honorandi, ut eis debita reverentia exhibeatur, et necessaria ministrentur. Secundum est: Non occides, ubi secundum litteram actus homicidii prohibetur, secundum spiritum vero etiam voluntas occidendi. Unde huic mandato secundum litteram fit superadditio in Evangelio, quia littera Evangelii exprimitur, quod legis littera non exprimebatur. Evangelii littera exprimit intelligentiam spiritualem, id est, quam spirituales habent, et secundum quam spiritualiter vivitur; littera legis sensum carnalem, id est, quem carnales habent, et secundum quem carnaliter vivitur; cui facta est superadditio. Tertium est: Non moechaberis; id est, ne cuilibet miscearis, excepto foedere matrimonii, a parte enim totum intelligitur. Nomine ergo moechiae omnis concubitus illicitus, illorum quoque membrorum non legitimus usus prohibitus debet intelligi. Quartum est: Non furtum facies, ubi sacrilegium et rapina omnis prohibetur. Non enim rapinam permisit, ait August., q. 71 super Exod., qui furtum prohibuit; sed furti nomine bene intelligi voluit omnem illicitam usurpationem rei alienae. Sacrilegium tribus modis committitur, quando scilicet vel sacrum de sacro, vel non sacrum de sacro, vel sacrum de non sacro aufertur. Sacrum vero dicitur, quidquid mancipatum est cultui divino, ut ecclesia vel res ecclesiae. Hic etiam usura prohibetur, quae sub rapina continetur. Unde Hieron. in epist. super psal. 54: Usuras quaerere, vel fraudare, aut rapere nihil interest. Commoda fratri tuo, et accipe quod dedisti, et nihil superfluum quaeras; quia superabundantia usura computatur. Est enim usura, ut ait Augustinus, cum quis plus exigit in injuria vel qualibet re, quam acceperit. Item Hieron. quaest. 3, in cap. 14 Ezechielis: Putant aliqui usuram tantum esse in pecunia; sed intelligant usuram vocari superabundantiam, scilicet quidquid est si ab eo quod dederit plus est; ut si in hyeme demus decem modios, et in messe quindecim recipiamus. Si vero quaeritur de filiis Israel, qui Domino jubente ab Aegyptiis mutuaverunt vasa aurea et argentea et vestes pretiosas, et asportaverunt, utrum furtum commiserint, dicimus eos qui ut parerent, Deo jubente, illud fecerunt, non fecisse furtum, nec omnino peccasse. Unde Augustinus: Israelitae non furtum fecerunt, sed Deo jubente ministerium praebuerunt. Hoc enim Deus jussit, qui legem dedit. Sicut minister judicis sine peccato occidit quem lex praecipit occidi; sed si id sponte facit, homicida est, etiamsi eum occidat quem scit a judice occidendum. Infirmi autem qui ex cupiditate Aegyptios deceperunt, magis permissi sunt hoc facere illis qui jure talia passi sunt, quam jussi. Hic opponitur, quod etiam boni in isto opere peccaverunt, quia naturalem legem cui concordat Evangelium et lex moralis praeceptionis, transgressi sunt, quae est: Quod tibi non vis fieri, alii ne feceris. Quam Veritas scripsit in corde hominis; et quia non legebatur in corde, iteravit in tabulis, ut voce forinsecus admota rediret ad cor, et ibi inveniret quod extra legeret. Hanc ergo illi praevaricari videntur in illo facto, aliis facientes quod nolebant sibi fieri. Sed ibi intelligendum est injuste, ut non alii, scilicet, injuste, facias quod tibi non vis fieri; alioquin hujus praevaricator est judex, dum punit reum nolens aliquid tale sibi fieri. Ita etiam et illud Domini verbum Matth. 7: Omnia quaecumque vultis ut faciant vobis homines, etc., de bonis recipiendum est, quae nobis invicem exhibere debemus 37 Quintum praeceptum est, Luc. 6: Non loqueris contra proximum tuum falsum testimonium; ubi crimen mendacii et perjurii prohibetur. Solet etiam quaeri utrum prohibitum sit omne mendacium. Quidam dicunt illud tantum prohiberi quod obest et non prodest ei cui dicitur. Tale enim non est adversus proximum; ut ideo videatur hoc addidisse Scriptura. Sed de mendacio magna quaestio est, quae nec cito explicari potest. (Aug., t. 5, super Exod., q. 72, in fine.)
 
 ### DISTINCTIO XXXVIII. DE TRIPLICI GENERE MENDACII.
 
 
-[0833] {#pl.192.0833}
+[833] {#pl.192.833}
 DISTINCTIO XXXVIII. DE TRIPLICI GENERE MENDACII.
 1. Sciendum tamen tria esse genera mendaciorum. Sunt enim mendacia quaedam pro salute vel commodo alicujus, non malitia, sed benignitate dicta: qualiter obstetrices mentitae sunt et Raab. Est et aliud mendacii genus quod fit joco, quod non fallit. Scit enim cui dicitur, causa joci dici; et haec duo genera mendaciorum non sunt sine culpa, sed non cum magna. Perfectis vero non convenit mentiri, nec etiam pro temporali vita alicujus, ne pro corpore alterius animam suam occidant. Licet autem eis verum tacere, sed non falsum dicere: ut si quis non vult hominem ad mortem prodere, verum taceat, sed non falsum dicat. Tertium vero genus mendacii est quod ex malignitate et duplicitate procedit, cunctis valde cavendum 38 . His videtur innui mendacia illa quae fiunt joco vel pro salute alicujus, imperfectis esse venialia peccata, perfectis vero illud quod pro commodo alterius dicitur esse damnabile, quod etiam de mendacio jocoso putari potest, praecipue si iteretur. De mendacio autem obstetricum et Raab, quod fuerit veniale August. tradit, in Enchirid., c. 22, dicens: Forsitan obstetrices non remuneratae sunt quia mentitae sunt, sed quia infantes liberaverunt, et propter hanc misericordiam veniale fuit peccatum, non tamen nullum: sic Raab liberata est propter liberationem exploratorum, pro qua fuit veniale peccatum. Sed ne putet quisque in caeteris peccatis, si propter liberationem hominum fiant, ita posse concedi veniam, multa enim mala detestanda talem sequuntur errorem. Possumus enim et furando alicui prodesse, si pauper cui datur sentit commodum, et dives cui tollitur non sentit incommodum. Ita et adulterando possumus prodesse, si aliqua, nisi ad hoc ei consentiatur, appareat amando moritura, et si vixerit poenitendo purganda; nec ideo peccatum grave negabitur tale adulterium. Sciendum est etiam octo esse genera mendacii, ut August., tom. 4, in lib. de Mendacio, c. 14, tradit; quae diligenter notanda sunt, ut appareat quod mendacium sit veniale, et quod damnabile. Primum capitale est mendacium longeque fugiendum, quod fit in doctrina religionis, ad quod nulla causa quisquam debet adduci; secundum, quod tale est ut nulli prosit, sed obsit alicui; tertium, quod ita prodest alteri ut alteri obsit; quartum, sola mentiendi fallendique libidine, quod maximum mendacium est; quintum, quod fit placendi cupiditate de suaviloquio. His omnibus evitatis, sequitur sextum genus, quod et nihil obest, et prodest alicui: ut si quis pecuniam alicujus injuste esse tollendam sciens, ubi sit nescire se mentiatur; septimum, quod et nulli obest, et prodest alicui: ut si quis nolens hominem ad mortem quaesitum prodere, mentiatur; octavum, quod nulli obest, et ad hoc prodest, ut ab immunditia corporis aliquem tueatur. In his autem tanto minus peccat quisque dum mentitur, quanto magis a primo recedit. Quisquis vero aliquod genus esse mendacii quod peccatum non sit putaverit, decipit seipsum turpiter, cum honestum esse deceptorem aliorum arbitretur. Omne ergo genus mendacii summopere fuge, quia omne mendacium non est a Deo.
 
@@ -4828,7 +4827,7 @@ Quid sit mendacium.
 ### Quid sit mentiri.
 
 
-[0834] {#pl.192.0834}
+[834] {#pl.192.834}
 Quid sit mentiri.
 3. Mentiri vero est loqui contra hoc quod animo sentit quis, sive illud verum sit, sive non. Omnis ergo qui loquitur mendacium mentitur, quia loquitur contra quod animo sentit, id est, voluntate fallendi; sed non omnis qui mentitur mendacium dicit, quia quod verum est loquitur aliquando mentiendo, sicut e converso falsum dicendo aliquando verax est. Unde ait Augustinus, in Ench., cap. 18: Nemo sane mentiens judicandus est, qui dicit falsum quod putat verum; quia quantum in ipso est, non fallit ipse, sed fallitur. Non ergo mendacii arguendus est qui falsa incautus credit ac pro veris habet. Potiusque, e contrario, ille mentitur qui dicit verum quod putat falsum. Quantum enim ad animum ejus attinet, non verum dicit; quia non quod sentit dicit, quamvis verum inveniatur esse quod dicit. Nec ille liber est a mendacio, qui ore nesciens loquitur verum, sciens autem voluntate mentitur. Hic quaeri solet, si Judaeus dicat Christum esse Deum, cum non ita sentiat animo, utrum loquatur mendacium. Non est mendacium quod dicit, quia, licet aliter teneat animo, verum tamen est quod dicit, et ideo non est mendacium; mentitur tamen, illud quod verum est dicens. Quod vero omne mendacium sit peccatum August. insinuat. Mihi, inquit in Enchir., c. 18, videtur omne mendacium esse peccatum: sed multum interest quo animo et de quibus rebus quisque mentiatur. Non enim sic peccat qui consulendi, ut qui nocendi voluntate mentitur; nec tantum nocet qui viatorem mentiendo in diverso itinere mittit, quantum qui viam vitae mentiendo depravat. Porro omne mendacium ideo dicendum est esse peccatum, quia hoc debet loqui homo quod animo gerit, sive illud verum sit, sive putetur et non sit. Verba enim ideo sunt instituta, non ut per ea homines invicem fallant, sed per ea in alterius notitiam suas cogitationes ferant. Verbis ergo uti ad fallaciam, non ad quod sunt instituta, peccatum est. Nec ideo etiam ullum mendacium putandum est non esse peccatum, quia possumus alicui aliquando prodesse mentiendo; possumus enim, ut praedictum est, et furando et adulterando prodesse. Mendacium quoque non tunc tantum esse possumus dicere, quando aliquis laeditur. Cum enim a sciente dicitur falsum, mendacium est sive quis, sive nemo laedatur. Ecce ex his constat omne mendacium esse peccatum: non tamen de omni mendacio accipiendum est illud psal. 5: Perdes omnes qui loquuntur mendacium. Nec illud Sapient. 1: Os quod mentitur occidit animam. Nec omne mendacium isto praecepto prohiberi videtur, nec praemissa descriptione mendacium joci includi.
 
@@ -4839,7 +4838,7 @@ Ubi cum periculo erratur, vel non.
 ### DISTINCTIO XXXIX. DE PERJURIO.
 
 
-[0835] {#pl.192.0835}
+[835] {#pl.192.835}
 DISTINCTIO XXXIX. DE PERJURIO.
 1. Nunc de perjurio videamus. Perjurium est mendacium juramento firmatum. Hic quaeritur utrum sit perjurium, ubi non est mendacium; quod quibusdam videtur ex auctoritate Hieronymi dicentis, super Jerem., in commentario ad c. 4, in principio: Advertendum est quod jusjurandum tres habet comites, veritatem, judicium et justitiam, si ista defuerint, non erit juramentum, sed perjurium. Ubi autem falsum juratur, veritas deest. Si ergo falsum juretur, etsi non sit ibi intentio fallendi, videtur esse perjurium, quia deest veritas. Quibusdam placet non esse perjurium, ubi non est mendacium; et sicut dicitur aliquando falsum sine mendacio, ita juratur falsum sine perjurio. Falsum forte dixit Apostolus, cum se venturum ad Corinthios promisit, 1 Cor. ult.; nec tamen sicut ei imponebatur, culpam mendacii contraxit, quia sic animo sentiebat; etiamsi juramento illud firmasset, non perjurium incurrisset, quia quantum in ipso fuit, verum dixit, et si jurationem addidisset, quantum in se foret, verum jurasset, etsi aliter evenerit quam dixit. Ideo sicut quis non est mendax, nisi aliter sentiat animo quam dicit, sive ita sit, sive non, ita videtur quibusdam neminem perjurum constitui, nisi aliter sentiat animo quam loquitur, sive ita sit, sive non.
 
@@ -4850,7 +4849,7 @@ De triplici modo perjurii.
 ### An juratio sit malum.
 
 
-[0836] {#pl.192.0836}
+[836] {#pl.192.836}
 An juratio sit malum.
 3. Si autem quaeritur utrum jurare sit malum, dicimus aliquando malum esse, aliquando non. Sponte enim et sine necessitate jurare, vel falsum jurare, peccatum grande est. Ex necessitate autem jurare, scilicet, vel ad asserendam innocentiam, vel ad foedera pacis confirmanda, vel ad persuadendum auditoribus quod est eis utile, malum non est, quia necessarium eis est. Unde August., de Sermone Domini in monte. lib. 1, et in Expositione Epist. ad Galat.: Juramentum faciendum est in necessariis, cum pigri sint homines credere quod eis est utile. Juratio non est bona; non tamen mala enim necessaria, id est, non est appetenda sicut bona, nec tamen fugienda tanquam mala, cum est necessaria. Non est enim contra praeceptum. Dei juratio. Sed ita intelligitur Dominus prohibuisse a juramento, ut quantum in ipso est quisque non juret. Quod multi faciunt, in ore habentes jurationem tanquam magnum atque suave aliquid. Apostolus enim novit praeceptum Domini, et tamen juravit. Prohibemur enim jurare vel cupiditate, vel delectatione jurandi. Quod ergo Christus ait in Evangelio: Ego dico vobis, non jurare omnino, ita intelligitur praecepisse ne quisquam sicut bonum appetat juramentum, et assiduitate jurandi labatur in perjurium. Quod vero addidit, Matth. 5: Sit sermo vester, est, est, non, non, bonum est et appetendum. Quod autem amplius est, a malo est: id est, si jurare cogeris, scias de necessitate venire infirmitatis eorum quibus aliquid suades; quae infirmitas utique malum est. Unde nos quotidie liberari precamur dicentes, libera nos a malo. Ideoque non dixit, quod amplius est, malum est. Tu enim non facis malum, qui bene uteris juratione; sed a malo est illius qui aliter non credit, id est, ab infirmitate, quae aliquando poena est, aliquando poena et culpa. Ibi ergo Dominus prohibuit malum, suasit bonum, indulsit necessarium.
 
@@ -4862,7 +4861,7 @@ De juramento quod per creaturas fit.
 Quae juratio magis teneatur, an quae fit per Deum, an quae fit per Evangelium vel per creaturas.
 
 
-[0837] {#pl.192.0837}
+[837] {#pl.192.837}
 5. Si autem quaeritur quis magis teneatur, an qui per Deum, an qui per Evangelium vel per creaturas jurat, dicimus, qui per Deum, quia per Deum haec sancta facta sunt. Unde Chrysost.: Si qua causa fuerit, modicum videtur facere qui jurat per Deum; qui vero per Evangelium, majus aliquid fecisse videtur. Quibus dicendum est: Stulti, Scripturae sanctae propter Deum factae sunt, non Deus propter Scripturas; ita et creaturae factae sunt propter Deum.
 
 ### Quid est dicere, per Deum juro.
@@ -4880,7 +4879,7 @@ Quod juramentum quo incaute juratur, non est observandum, nec votum, nec promiss
 ### Si est perjurus qui non facit quod incaute juravit.
 
 
-[0838] {#pl.192.0838}
+[838] {#pl.192.838}
 Si est perjurus qui non facit quod incaute juravit.
 9. Qui vero mutat, utrum perjurus debeat dici, solet quaeri. Beda, supra, tale juramentum vocavit perjurium. Joannes etiam apocripharius orientalium sedium dixit: Sermo Patris nostri Sophronii significat quod melius est jurantem pejerare, quam servare sacramentum in fractione sanctarum imaginum. Sed perjurium dicitur tale juramentum non observatum; et pejerare dicitur qui non implet quod falsum jurat, non quia inde reus sit quod non observat, sed quia juravit injustum, ex quo reus est, sicut ille qui pejerat.
 
@@ -4904,19 +4903,19 @@ DISTINCTIO XL. DE SEXTO ET SEPTIMO PRAECEPTO SECUNDAE TABULAE.
 Quid sit littera occidens.
 
 
-[0839] {#pl.192.0839}
+[839] {#pl.192.839}
 2. Si vero quaeritur quam dicat Apostolus litteram occidentem, 2 Cor. 3, ea certe est Decalogus, qui non dicitur littera occidens eo quod mala sit lex, sed quia prohibens peccatum auget concupiscentiam, et addit praevaricationem nisi liberet gratia, quae gratia non sic abundat in lege ut in Evangelio. Vel secundum eorum carnalem intelligentiam: Lex ergo bona est, et tamen occidit sine gratia, cum sit virtus peccati quae jubet quod sine gratia impleri non potest. Gratia autem deerat, et ideo littera occidens erat. Distat autem Evangelii littera, a legis littera, quia diversa sunt promissa; ibi terrena, hic coelestia promittuntur. Diversa etiam sacramenta, quia illa tantum significabant, haec conferunt gratiam. Praecepta etiam diversa, quantum ad caeremonialia. Nam quantum ad moralia sunt eadem, sed plenius in Evangelio continentur. Audistis decem chordas Psalterii utrique sexui impositas, quae charitate tangendae sunt, ut vitiorum ferae occidantur.
 
 ### LIBER QUARTUS.
 
 
-[0840] {#pl.192.0840}
+[840] {#pl.192.840}
 LIBER QUARTUS.
 
 ### DISTINCTIO PRIMA. DE SACRAMENTIS ET SIGNIS SACRAMENTALIBUS.
 
 
-[0839] {#pl.192.0839}
+[839] {#pl.192.839.2}
 DISTINCTIO PRIMA. DE SACRAMENTIS ET SIGNIS SACRAMENTALIBUS.
 1. Samaritanus enim vulnerato approprians, curationi ejus sacramentorum alligamenta adhibuit, quia contra originalis peccati et actualis vulnera, sacramentorum remedia Deus instituit. De quibus, quatuor primo consideranda occurrunt, quid sit sacramentum, quare institutum, in quibus consistat et conficiatur, et quae sit distantia inter sacramenta veteris et novae legis.
 
@@ -4931,7 +4930,7 @@ De causa institutionis sacramentorum.
 ### De triplici genere exercitationis.
 
 
-[0840] {#pl.192.0840}
+[840] {#pl.192.840.2}
 De triplici genere exercitationis.
 4. Sunt autem exercitationum tres species. Una ad aedificationem animae pertinet; alia ad corporis fomentum; alia ad utriusque subversionem. Cum igitur absque sacramentis (quibus non alligavit potentiam suam Deus) homini gratiam donare posset, praedictis de causis sacramenta instituit. Duo autem sunt in quibus sacramentum consistit, scilicet verba et res; verba, ut invocatio Trinitatis; res, ut aqua, oleum et hujusmodi.
 
@@ -4950,7 +4949,7 @@ De viris qui fuerunt ante circumcisionem, et de feminis quae fuerunt ante et pos
 ### De institutione et causa circumcisionis.
 
 
-[0841] {#pl.192.0841}
+[841] {#pl.192.841}
 De institutione et causa circumcisionis.
 8. Hic dicendum est in quo instituta fuerit circumcisio, et quare, et cur mutata per Baptismum. Abraham primus mandatum circumcisionis habuit, ad probationem obedientiae; nec ei soli praecepta fuit circumcisio, sed et semini ejus, id est, omnibus Hebraeis; quae fiebat secundum legem octava die lapideo cultro in carne praeputii. Data autem fuit circumcisio pluribus de causis: scilicet, ut per obedientiam mandati Abraham placeret Deo, cui per praevaricationem Adam displicuerat: data etiam fuit in signum magnae fidei Abrahae, qui credidit se habiturum filium in quo fieret benedictio omnium. Deinde, ut hoc signo a caeteris nationibus discerneretur populus ille. In carne vero praeputii ideo jussa est fieri circumcisio, quia in remedium instituta est originalis peccati, quod a parentibus trahimus per concupiscentiam carnis, quae in parte illa magis dominatur, et quia in parte illa culpam inobedientiae primus homo sensit, decuit ut ibi signum obedientiae acciperet.
 
@@ -4973,7 +4972,7 @@ DISTINCTIO II. DE SACRAMENTIS NOVAE LEGIS.
 ### Quare mox post hominis casum non fuerint instituta.
 
 
-[0842] {#pl.192.0842}
+[842] {#pl.192.842}
 Quare mox post hominis casum non fuerint instituta.
 2. Si vero quaeritur quare non fuerint haec sacramenta instituta mox post hominis lapsum, cum in his sit justitia et salus, dicimus non ante adventum Christi, qui gratiam attulit, gratiae sacramenta fuisse danda; quae ex ipsius morte et passione virtutem sortita sunt. Christus autem venire noluit, antequam homo de lege naturali et scripta convinceretur, quod neutra juvari posset. (Hugo. lib. 1, parte 2, cap. 8.)
 
@@ -4996,7 +4995,7 @@ De forma baptismi Joannis, et de baptizatis ab eo.
 ### DISTINCTIO III. QUID SIT BAPTISMUS.
 
 
-[0843] {#pl.192.0843}
+[843] {#pl.192.843}
 DISTINCTIO III. QUID SIT BAPTISMUS.
 1. Post haec videndum est quid sit Baptismus, et quae sit forma, et quando institutus, et causa institutionis. Baptismus dicitur intinctio, id est, ablutio corporis exterior, facta sub forma verborum praescripta. Si enim ablutio fiat sine verbo, non est ibi sacramentum; sed accedente verbo ad elementum, fit sacramentum, non utique ipsum elementum fit sacramentum, sed ablutio facta in elemento. Unde Aug. tom. 9, tract. 80, super Joan.: Verbo Baptisma consecratur, detrahe verbum, et quid est aqua, nisi aqua? Accedit verbum ad elementum, et fit sacramentum. Unde est haec tanta virtus aquae, ut corpus tangat et cor abluat, nisi faciente verbo, non quia dicitur, sed quia creditur? Nam et in ipso verbo aliud est sonus transiens, aliud est virtus intus manens. In duobus ergo consistit sacramentum Baptismi, scilicet, in verbo, et elemento. Ergo etsi alia desint quae ad decorem sacramenti instituta sunt, non ideo minus est verum sacramentum et sanctum, si verbum sit ibi et elementum. Nam et in hoc sacramento et in aliis quaedam solent fieri ad decorem et honestatem sacramenti, quaedam ad substantiam et causam sacramenti pertinentia. De substantia hujus sacramenti sunt verbum et elementum, caetera ad solemnitatem ejus pertinent.
 
@@ -5011,7 +5010,7 @@ Si in nomine Patris tantum vel Spiritus sancti possit tradi Baptismus.
 ### Quaestio Ambrosii.
 
 
-[0844] {#pl.192.0844}
+[844] {#pl.192.844}
 Quaestio Ambrosii.
 4. Nunc consideremus utrum sicut in Christi nomine legimus Baptismi plenum esse sacramentum, ita etiam Spiritu sancto tantum nuncupato nihil desit ad mysterii plenitudinem. Rationem sequamur: Qui unum dixerit, Trinitatem signavit. Si Christum dicas, et Patrem a quo unctus est Filius, et ipsum qui unctus est, scilicet, Filium, et Spiritum sanctum quo unctus est designasti. Scriptum est enim, Act. 10, hunc esse Jesum a Nazareth, quem unxit Deus Spiritu sancto. Et si Patrem dicas, Filium ejus et Spiritum oris ejus pariter indicas, si tamen id etiam corde comprehendas. Et si Spiritum sanctum dicas, Deum Patrem a quo procedit et Filium ejus cujus est Spiritus, nuncupasti. Unde, ut rationi copuletur auctoritas, Dominus dicit, Act. 1: Vos autem baptizabimini in Spiritu sancto, ex quo indicat nos recte posse baptizari in Spiritu sancto.
 
@@ -5030,7 +5029,7 @@ De forma in qua baptizaverunt apostoli ante passionem Christi.
 ### Quare in aqua tantum fiat.
 
 
-[0845] {#pl.192.0845}
+[845] {#pl.192.845}
 Quare in aqua tantum fiat.
 8. Celebratur autem hoc sacramentum tantum in aqua, non in alio liquore, ut ait Christus: Nisi quis renatus, etc. Ideoque uniformiter id fieri in aqua praecipitur, ut intelligatur quod sicut aqua sordes corporis ac vestis abluit, ita Baptismus maculas animae, sordesque vitiorum emundando abstergit. Vel ideo, ut nullum inopia excusaret, quod posset fieri, si in vino vel oleo fieret, et ut communis materia baptizandi inveniretur apud omnes; quod aqua signavit quae de latere Christi manavit, sicut sanguis alterius sacramenti signum fuit. Non ergo in alio liquore potest consecrari Baptismus nisi in aqua.
 
@@ -5045,7 +5044,7 @@ Quando circumcisio amisit vim suam.
 ### De causa institutionis.
 
 
-[0846] {#pl.192.0846}
+[846] {#pl.192.846}
 De causa institutionis.
 11. Causa vero institutionis Baptismi est innovatio mentis: ut homo qui per peccatum vetus fuerat, per gratiam Baptismi renovetur, quod fit depositione vitiorum et collatione virtutum. Sic enim fit quisque novus homo, cum abolitis peccatis ornatur virtutibus. Abolitio peccatorum pellit foeditatem: appositio virtutum affert decorem, et haec est res hujus sacramenti, scilicet, interior munditia.
 
@@ -5064,7 +5063,7 @@ De ficte accedentibus.
 ### Quomodo intelligatur illud: Quotquot in Christo baptizati estis, Christum induistis.
 
 
-[0847] {#pl.192.0847}
+[847] {#pl.192.847}
 Quomodo intelligatur illud: Quotquot in Christo baptizati estis, Christum induistis.
 3. Quaeritur ergo quomodo illud accipiatur: Quotquot in Christo baptizati estis, Christum induistis. Potest dici quod qui in Christo, id est, in Christi conformitate baptizantur, sicut moriuntur vetustati peccati, sicut Christus vetustati poenae, induunt Christum, quem per gratiam in habitantem habent. Potest et aliter solvi. Duobus enim modis Christum induere dicimur: vel assumptione sacramenti, vel rei perceptione. Unde Aug., lib. 5 de Bapt. contra Donat., c. 24: Induunt homines Christum aliquando usque ad sacramenti perceptionem, aliquando usque ad vitae sanctificationem; atque illud primum bonis et malis potest esse commune, hoc autem est proprium bonorum et piorum. Omnes ergo qui in Christi nomine baptizantur, Christum induunt vel secundum sacramenti perceptionem, vel secundum vitae sanctificationem.
 
@@ -5075,21 +5074,21 @@ De illis qui suscipiunt rem et non sacramentum.
 ### Quae videntur obviare praedictis.
 
 
-[0848] {#pl.192.0848}
+[848] {#pl.192.848}
 Quae videntur obviare praedictis.
 5. His autem videtur obviare quod Dominus dicit, Joan. 3: Nisi quis renatus fuerit ex aqua et Spiritu sancto, non potest intrare in regnum coelorum, quod si generaliter verum est, non videntur esse vera superius posita. Sed illud intelligendum est de illis qui possunt et contemnunt baptizari. Vel ita intelligendum est, nisi quis renatus fuerit ex aqua et Spiritu sancto, id est, ex ea regeneratione quae fit per aquam et Spiritum sanctum, non salvabitur. Illa autem regeneratio fit non tantum per baptismum, sed etiam per poenitentiam et sanguinem. Unde auctoritas dicit, ideo Apostolum pluraliter dixisse fundamentum baptismatum, quia est baptismus in aqua, in sanguine, in poenitentia. Hoc autem non ideo dicit, quod sacramentum Baptismi fiat nisi in aqua, sed quia ipsius virtus, id est, sanctificatio, datur non modo per aquam, sed per sanguinem vel poenitentiam interius. Ratio etiam id suadet. Si enim non valentibus credere parvulis sufficit Baptismus, multo magis sufficit fides adultis volentibus, sed non valentibus baptizari; unde Aug.: Quaeris quid sit majus, fides an aqua? non dubito quin respondeam, fides. Si ergo quod minus est sanctificare potest, nonne quod majus est, id est, fides, de qua Christus ait: Qui crediderit in me, etiam si mortuus fuerit, vivet. Sed dicunt aliqui, nullum adultum in Christum credere vel charitatem habere sine baptismo, nisi sanguinem fundat pro Domino, subdita introducentes testimonia. Aug., lib. de Fide ad Petrum, c. 3, ait: Ex illo tempore quo Salvator dixit: Nisi quis renatus fuerit, etc., absque sacramento Baptismi, praeter ejus qui in Ecclesia sanguinem fundunt, aliquis vitam aeternam accipere non potest. Item: Nullum catechumenum quamvis in bonis operibus defunctum, vitam aeternam habere credimus, excepto martyrio, ubi tota sacramenta Baptismi complentur. Item, de Dogm. eccles., c. 4: Baptizatis iter tantum salutis esse credimus. Sed quod in his minus dixit, in aliis capitulis supra positis supplevit. Et ideo haec sic intelligenda sunt, ut illi soli habentes tempus baptizandi excipiantur; si enim aliquis habens fidem et charitatem voluerit baptizari, et non valet necessitate praeventus, supplet Omnipotentis benignitas quod sacramento defuerat. Dum enim solvere potest, nisi solvat, tenetur, sed quod jam non potest et tamen vult, non imputat ei Deus, qui suam potentiam sacramentis non alligavit. Quod vero invisibilis sanctificatio sine visibili sacramento quibusdam insit, aperte Aug. tradit super Levit., dicens invisibilem sanctificationem quibusdam affuisse et profuisse sine visibilibus sacramentis. Visibilem vero sanctificationem, quae fit sacramento visibili sine invisibili, posse adesse, non posse prodesse, nec tamen visibile sacramentum ideo contemnendum est, quia contemptor ejus invisibiliter sanctificari non potest. Hinc Cornelius et qui cum eo erant, jam Spiritu sanctificati baptizati sunt. Nec superflua judicanda est sanctificatio visibilis, quia invisibilis praecessit. Sine visibili ergo invisibilis sanctificatio esse potest et prodesse: visibilis autem quae fit sacramento tenus, sine invisibili prodesse non potest, cum ita sit omnis illius utilitas. Simoni Mago visibilis baptismus non profuit, act. 8, quia invisibilis non affuit; sed quibus invisibilis affuit, profuit; nec tantum valet fides aliena parvulo, quantum propria adulto. Parvulis enim non sufficit fides Ecclesiae sine sacramento, quia, si absque baptismo fuerint defuncti, etiam cum deferuntur ad baptismum, damnabuntur, sicut multis sanctorum auctoritatibus comprobatur. Ad quod hoc unum sufficiat. Aug. ait, lib. de Fide ad Petrum, c. 7: Firmissime tene parvulos qui vel in uteris matrum vivere incipiunt et ibi moriuntur, vel de matribus nati sine sacramento Baptismi de hoc seculo transeunt, aeterno supplicio puniendos, quia etsi propriae actionis peccata non habuerunt, originale peccatum tamen traxerunt carnali concupiscentiae conceptione. Et sicut parvuli qui sine baptismo moriuntur, infidelium ascribuntur numero, ita qui baptizantur, fideles dicuntur, qui a fidelium consortio non separantur, cum orat Ecclesia pro fidelibus defunctis. Fideles ergo sunt non propter virtutem, sed fidei sacramentum. Unde Aug.: Parvulorum etsi nondum fides illa quae etiam in credentium voluntate consistit, jam tamen ipsius fidei sacramentum, id est, Baptismus, fidem facit: sicut credere respondetur, ita etiam fidelis vocatur; non rem ipsam mente annuendo, sed ipsius rei percipiendo sacramentum. (Aug., tom. 2, epist. ad Bonif., q. 22.)
 
 ### Quid prosit Baptismus his qui cum fide accedunt.
 
 
-[0849] {#pl.192.0849}
+[849] {#pl.192.849}
 Quid prosit Baptismus his qui cum fide accedunt.
 6. Solet etiam quaeri de illis qui jam sanctificati Spiritu cum fide et charitate ad Baptismum accedunt, quid eis conferat Baptismus. Nihil enim eis videtur praestare, cum per fidem et contritionem jam remissis peccatis justificati sunt. Ad quod sane dici potest eos quidem per fidem et contritionem justificatos, id est, a macula peccati purgatos, et a debito aeternae poenae absolutos; tamen adhuc teneri satisfactione temporali, qua poenitentes ligantur in Ecclesia. Cum autem Baptismum percipiunt, et a peccatis, si quae interim post conversionem contraxerunt, mundantur, et ab exteriori satisfactione absolvuntur; et adjutrix gratia omnisque virtus in eo augetur, ut vere novus homo tunc dici possit. Fomes quoque peccati in eo amplius debilitatur. Ideo Hier. dicit quod fides quae fideles facit, in aquis Baptismi datur vel nutritur: quia non habenti aliquando ibi datur, et jam habenti ut plenius habeat datur, sic et de aliis intelligendum est. Qui ergo mundus accedit, ibi fit mundior, et omni habenti ibi amplius datur. Quod vero omnis exterior satisfactio ibi relaxetur, Ambros. ostendit super illum locum, Rom. 11: Sine poenitentia sunt dona Dei et vocatio, dicens 45 : Gratia Dei in Baptismo non requirit gemitum vel planctum, vel aliquod opus; sed et omnia gratis condonat. Quod quidem de exteriori gemitu vel planctu accipiendum est. Nam sine interiore nemo adultus renovatur; sed exteriores satisfactiones et afflictiones, scilicet, sordes poenitentium, ibi dimittuntur. Multum ergo confert Baptismus, etiam jam per fidem justificato; quia accedens ad Baptismum, quasi ramus a columba portatur in arcam; qui ante intus erat judicio Dei, sed nunc etiam judicio Ecclesiae intus est. Cum vero in Baptismo peccatum deleatur, et satisfactio exterior non imputetur, quaeritur cur poenalitas cui pro peccato addicti sumus non tollatur. Hoc ideo tradunt fieri sancti, quia si a poena homines per Baptismum liberarentur, ipsam putarent Baptismi pretium, non aeternum regnum. Ideo soluto reatu peccati, temporalis poena tamen manet, ut illa vita studiosius quaeratur, quae erit a poenis omnibus aliena. Ideo etiam manet, ut sit fideli et certandi materia, et vincendi occasio, qui non vinceret si non pugnaret, nec pugnaret si in Baptismo fieret immortalis. (Ibid., lib. 1 de summo Bono, c. 24.)
 
 ### Cujus rei Baptismus, qui datur jam justo, sit sacramentum.
 
 
-[0850] {#pl.192.0850}
+[850] {#pl.192.850}
 Cujus rei Baptismus, qui datur jam justo, sit sacramentum.
 7. Si quaeritur cujus rei Baptismus ille sit sacramentum, qui datur jam justo, dicimus sacramentum esse et rei quae praecessit, id est, remissionis ante per fidem datae, et remissionis temporalis poenae sive peccati si habetur, si quod interim committitur, et novitatis ac omnis gratiae ibi praestitae. Omnis etenim rei signum est, cujus causa est. Nec mireris rem aliquando praecedere sacramentum, cum aliquando etiam longe post sequatur, ut in illis qui ficte accedunt, quibus, cum postea poenituerint, incipiet Baptismus prodesse; in quibus fuit Baptismus sacramentum hujus sanctificationis quam poenitendo habent. Sed si nunquam poeniterent, nec a figmento recederent, cujus rei sacramentum esse Baptismus ab illis susceptus? Potest dici: Rei quae ibi fieret, si non eorum enormitas impediret.
 
@@ -5104,7 +5103,7 @@ DISTINCTIO. V. QUOD BAPTISMUS AEQUE SANCTUS EST A BONO ET A MALO DATUS BONO VEL 
 ### De potestate Baptismi et ministerio.
 
 
-[0851] {#pl.192.0851}
+[851] {#pl.192.851}
 De potestate Baptismi et ministerio.
 2. Quia ministerium tantum habent, non potestatem Baptismi. Potestatem enim sibi retinuit. Quod novit Joannes cum vidit columbam descendentem super Christum; unde August., de Cons., dist. 4, tract. sup. primum cap. Joan.: Quid noverat Joannes Baptista? Dominum. Quid non noverat? potestatem dominici Baptismi in nullum hominem a Domino transituram, sed ministerium plane transiturum; potestatem a Domino in neminem, sed ministerium in bonos et malos. Non exhorreat columba ministerium malorum; respiciat potestatem Domini. Quid facit ibi minister malus, ubi bonus est Dominus? Neque qui plantat, est aliquid, neque qui rigat; sed qui incrementum dat, Deus, 1 Cor. 3. Si superbus fuerit minister, cum diabolo computatur, sed non contaminatur donum Christi; quod per illum fluit, purum est. Per lapideum canalem transit aqua ad areolas; in canali lapideo nil generatur, sed hortus fructus plurimos affert. Aug., tractatu 5 sup. Joan., post medium tractatus 1. Habent ergo non modo boni, sed etiam mali, ministerium baptizandi, sed neuter potestatem Baptismi. Ministerium enim dedit Christus servis, sed potestatem sibi retinuit, quam si vellet poterat servis dare, ut servus daret Baptismum suum tanquam vice sua. Et potestatem suam constituere poterat in aliquo vel in aliquibus servis, ut tanta vis esset in Baptismo servi quanta est in Baptismo Domini; sed noluit, ne servus in servo spem poneret. Baptizat servus ut minister, baptizat Dominus tanquam potestatem habens; quam si daret servis, ut scilicet ipsorum esset quod Domini erat, tot essent Baptismi quot servi; ut sicut dictus est baptismus Joannis, sic diceretur baptismus Petri vel Pauli. Quod ne fieret, retinuit sibi Dominus potestatem Baptismi, servis autem ministerium dedit. Si ergo servus dicit se baptizare, recte dicit, sed tanquam minister baptizat, et ideo non differt sive bonus sive malus baptizet. Inde etiam nemo dicit, baptismus meus, cum tamen dicat Evangelium meum, prudentia mea, licet sint haec a Deo in quibus differentia est. Alius enim alio melius operatur in evangelizando, et alius alio prudentior est. Alius autem alio magis minusve baptizatus sive ab inferiori sive a majori baptizetur, dici non potest.
 
@@ -5112,7 +5111,7 @@ De potestate Baptismi et ministerio.
 Quae fuit potestas Baptismi quam potuit Christus dare servis.
 
 
-[0852] {#pl.192.0852}
+[852] {#pl.192.852}
 3. Hic quaeritur quae sit illa potestas Baptismi quam Christus sibi retinuit, et potuit dare servis. Haec est, ut plurimi volunt, potestas dimittendi peccata in Baptismo: sed potestas dimittendi peccata quae in Deo est, Deus est. Ideo alii dicunt hanc potestatem non potuisse dare alicui servorum, quia nulli potuit dare ut esset quod ipse est, vel ut haberet essentiam quam ipse habet, cui hoc est esse quod posse. Dicunt enim: Si hanc potentiam alicui dare potuit, potuit ei dare creaturas creare, quia non est hoc majoris potentiae quam illud. Ad quod dici potest quia potuit eis dare potentiam dimittendi peccata, non tamen ipsam eamdem qua ipse potens est, sed potentiam creatam qua servus posset dimittere peccata 46 ; non tamen ut auctor remissionis, sed ut minister, nec tamen sine Deo auctore; ut sicut in ministerio habet exterius sanctificare, ita in ministerio haberet interius mundare; et sicut illud facit Deo auctore, qui cum eo operatur illud exterius, ita interius mundaret Deo auctore, qui ejus verbo velut quodam ministerio uteretur. Item etiam posset Deus per aliquem creare aliqua, non per eum tanquam auctorem, sed ministrum cum quo et in quo operaretur, sicut in bonis operibus nostris ipse operatur et nos; nec ipse tantum nec nos tantum, sed ipse nobiscum et in nobis; et tamen in illis agendis ministri ejus sumus, non auctores. Ita ergo potuit dare servo potestatem dimittendi peccata in Baptismo, id est, ut in mundatione interiori servus cum Domino operaretur, non servus sine Domino; nec Dominus sine servo, sed Dominus cum servo et in servo; sicut in exteriori ministerio Dominus operatur cum servo. Unde et Dominus dicitur sanctificare et servus; sed Dominus invisibili gratia, servus visibili sacramento, unde Aug. super Levit.: Dominus ait: Ego Dominus qui sanctifico. Et de Moyse etiam dictum est Exod. 19: Et sanctificabis eum. Sed Moyses sanctificat visibilibus sacramentis, per ministerium; Dominus autem invisibili gratia, per Spiritum, ubi est totus fructus visibilium sacramentorum. Sine hac sanctificatione visibilia sacramenta nil prosunt. Si quis hoc melius aperire poterit, non invideo.
 
 ### DISTINCTIO VI. QUIBUS LICEAT BAPTIZARE.
@@ -5122,7 +5121,7 @@ DISTINCTIO VI. QUIBUS LICEAT BAPTIZARE.
 ### Quod nullus in materno utero baptizetur.
 
 
-[0853] {#pl.192.0853}
+[853] {#pl.192.853}
 Quod nullus in materno utero baptizetur.
 2. Hoc etiam sciendum est, quod licet ter immergatur propter mysterium Trinitatis, tamen unum baptisma reputatur. Illud etiam ignorandum non est, quod in materno utero nullus baptizari potest, etiamsi mater baptizetur, unde Isid., lib. de summo Bono, c. 24. Qui in maternis uteris sunt, ideo baptizari non possunt, quia qui natus adhuc secundum Adam non est, secundum Christum non potest renasci; neque regeneratio in eum dici potest, quem generatio non praecessit. Item Aug. ad Dardanum: Non potest quisquam renasci antequam natus sit. Si vero opponitur de Jeremia et de Joanne Baptista, qui ab utero sanctificati leguntur, quod etiam de Jacob quidam putant, dicimus, si sanctificatio ibi accipitur interior emundatio, in miraculis divinae potentiae esse habendum, ut Aug. ait, ambigue super hoc loquens. Si usque adeo, inquit, in illo puero acceleratus est usus rationis et voluntatis, ut intra materna viscera jam posset agnoscere et credere, quod in aliis parvulis expectat aetas ut possint, in miraculis habendum esse divinae potentiae, non ad humanae trahendum exemplum naturae. Nam quando voluit Deus, etiam jumentum locutum est. Idem: De Jeremia legitur: Priusquam exires de ventre, sanctificavi te; illa tamen sanctificatio qua efficimur templum Dei, non nisi renatorum est. Nisi enim quis renatus fuerit ex aqua et Spiritu sancto, non potest intrare in regnum Dei. Nemo autem renascitur, nisi prius nascatur. Unde illa sanctificatio potest secundum praedestinationem accipi. Ecce videtur dubitanter loqui, qui etiam dicit: Non dictum est quia credidit infans in utero, sed exultavit; nec Elisabeth dicit: Exultavit in fide, sed: Exultavit in utero meo. Et potuit esse haec sanctificatio, tantae rei a majori cognoscendae indicium, non a parvulo cognitae. Absque assertione de hac sanctificatione loquitur, non definiens qualiter intelligenda sit illa sanctificatio, an sit signum futurae rei, an veritas justificationis per Spiritum factae. Sed melius est ut dicamus illos praeter communem legem in uteris justificatos, et gratia praeventos dimissis omnibus peccatis; quod etiam multis sanctorum testimoniis edocetur.
 
@@ -5134,7 +5133,7 @@ Si Baptismus sit verbis corrupte prolatis.
 Leo Papa.
 
 
-[0854] {#pl.192.0854}
+[854] {#pl.192.854}
 4. Praeterea sciendum est quod illi de quibus nulla extant indicia inter propinquos vel domesticos vel vicinos a quibus baptizati fuisse doceantur, agendum est ut renascantur ne pereant; in quibus quod non ostenditur gestum, ratio sinit ut videatur iteratum. Conferendum eis videtur, quod collatum esse nescitur. quia non temeritas intervenit praesumptionis, ubi est diligentia pietatis.
 
 ### De illo qui pro ludo immergitur.
@@ -5152,7 +5151,7 @@ De responsione patrinorum.
 ### De catechismo et exorcismo.
 
 
-[0855] {#pl.192.0855}
+[855] {#pl.192.855}
 De catechismo et exorcismo.
 8. Illa autem interrogatio et responsio fidei fit in catechismo, cui additur exorcismus. Ante Baptismum enim fit catechismus et exorcismus, post catechismum sequitur exorcismus, ut ab eo qui jam fide instructus est, adversaria virtus pellatur. Exorcismus de Graeco dicitur in Latinum adjuratio; catechismus, instructio: catechizare est instruere, ut de Symbolo ac rudimentis fidei. Exorcizare est adjurare, ut: Exi ab eo, spiritus immunde. Symbolum est signum vel collatio. Signum, quia eo fideles ab infidelibus discernuntur; collatio, quia ibi totius fidei sufficientia et integritas est collata. Catechismus et exorcismus neophytorum sunt, magisque sacramentalia quam sacramenta dici debent. Neophytus novitius interpretatur vel rudis; et dicitur neophytus nuper ad fidem conversus, vel in disciplina religiosae conversationis rudis. Haec ergo praecedunt Baptismum, non quod sine istis non possit esse baptismus verus, sed ut baptizandus de fide instituatur, et sciat cui debitor fiat deinceps, et diaboli potestas in eo minuatur. Unde Rabanus: Ante Baptismum, catechizandi debet in homine praevenire officium; ut fidei catechumenus accipiat rudimentum, et sciat cui debitor fiat deinceps. Item Augustinus: Parvuli exsufflantur et exorcizantur, ut ab eis pellatur potestas diaboli, ne jam contendat eos subvertere, ne Baptismum consequantur. Non ergo ab infantibus creatura Dei efflatur vel exorcizatur, sed diabolus ut recedat ab homine.
 
@@ -5167,7 +5166,7 @@ Melchiades in Epist. ad Hisp. episcopos.
 ### DISTINCTIO VIII. DE SACRAMENTO ALTARIS ET EUCHARISTIAE.
 
 
-[0856] {#pl.192.0856}
+[856] {#pl.192.856}
 DISTINCTIO VIII. DE SACRAMENTO ALTARIS ET EUCHARISTIAE.
 1. Post sacramentum Baptismi et Confirmationis sequitur Eucharistiae sacramentum. Per Baptismum mundamur, per Eucharistiam in bono consummamur. Baptismus aestus vitiorum extinguit, Eucharistia spiritualiter reficit. Unde excellenter Eucharistia dicitur, id est, bona gratia; quia in hoc sacramento non modo est argumentum virtutis et gratiae, sed ille totus sumitur, qui est fons et origo totius gratiae. Cujus figura praecessit, quando manna pluit Deus patribus in deserto, qui quotidiano coeli pascebantur alimento. Unde: Panem angelorum manducavit homo, Joan. 6. Sed tunc qui panem illum manducaverunt, mortui sunt. Iste vero panis vivus, qui de coelo descendit, vitam mundo tribuit. Manna illud de coelo; hoc super coelum. Illud scatebat vermibus in diem alterum reservatum, hoc ab omni corruptione alienum. Quicumque religiose gustaverit, corruptionem non videbit. Illud datum fuit antiquis post transitum maris Rubri, ubi submersis Aegyptiis liberati sunt Hebraei, Exod. 16. Ita hoc coeleste manna, non nisi renatis praestari debet. Panis ille corporalis populum antiquum ad terram promissionis per desertum eduxit. Haec esca coelestis fideles hujus seculi per desertum transeuntes in coelum subvehit. Unde recte viaticum appellatur, quia in via nos reficiens, usque in patriam deducit. Sicut ergo in mari Rubro figura Baptismi praecessit, ita in manna significatio dominici corporis. Haec duo sacramenta demonstrata sunt ubi de latere Christi sanguis et aqua profluxerunt, quia Christus per sanguinem redemptionis, et aquam ablutionis nos redimere venit a diabolo et a peccato; sicut Israelitas per sanguinem agni paschalis ab exterminatore, et per aquam maris Rubri ab Aegyptiis liberavit. Hujus etiam sacramenti ritum Melchisedech ostendit, ubi panem et vinum Abrahae obtulit. Unde, ut ait Ambros., de Sacramentis, lib. 4, cap. 3, intelligi datur anteriora esse sacramenta Christianorum quam Judaeorum.
 
@@ -5182,14 +5181,14 @@ De forma.
 ### De sacramento et re.
 
 
-[0857] {#pl.192.0857}
+[857] {#pl.192.857}
 De sacramento et re.
 4. Nunc quid ibi sacramentum sit, et quid res, videamus. Sacramentum est invisibilis gratiae visibilis forma. Forma ergo panis et vini quae ibi videtur, est sacramentum, id est, signum sacrae rei; quia praeter speciem quam ingerit sensibus, aliquid aliud facit in cognitionem venire. Tenent ergo species vocabula rerum quae ante fuerunt, scilicet, panis et vini. Hujus autem sacramenti gemina est res: una, scilicet, contenta et significata; altera significata et non contenta. Res contenta et significata est caro Christi, quam de Virgine traxit, et sanguis quem pro nobis fudit. Res autem significata et non contenta est unitas Ecclesiae in praedestinatis, vocatis, justificatis, et glorificatis. Haec est duplex, caro Christi, et sanguis. Unde Hieron., comment. ad cap. 1 Epist. ad Ephes.: Dupliciter, inquit, intelligitur caro Christi et sanguis ejus: vel illa quae crucifixa est et sepulta, et sanguis qui militis lancea effusus est; vel illa spiritualis ac divina, de qua ipse ait, Joan. 6: Caro mea vere est cibus, et sanguis meus vere est potus, et: Nisi manducaveritis carnem meam, et biberitis meum sanguinem, non habebitis vitam in vobis. Sunt ergo hic tria distinguenda: unum, quod tantum est sacramentum; alterum, quod est sacramentum et res; et tertium, quod est res et non sacramentum. Sacramentum et non res, est species visibilis panis et vini; sacramentum et res, caro Christi propria et sanguis; res et non sacramentum, mystica ejus caro. Porro illa species visibilis, sacramentum est geminae rei; quia utramque rem significat, et utriusque rei similitudinem gerit expressam. Nam sicut panis prae caeteris cibis corpus reficit et sustentat, et vinum hominem laetificat atque inebriat, sic caro Christi interiorem hominem plus caeteris gratiis spiritualiter reficit et saginat. Unde, ps. 22: Calix meus inebrians, quam praeclarus est! Habet etiam similitudinem cum re mystica, quae est unitas fidelium: quia sicut et multis granis conficitur unus panis, et ex pluribus acinis vinum in unum confluit, sic ex multis fidelium personis unitas ecclesiastica constat. Unde Apostolus, 1 Cor. 10: Unus panis et unum corpus multi sumus, etc. Unde Aug., de Blasph. Spiritus sancti: Unus panis et unum corpus Ecclesia dicitur, pro eo quod sicut unus panis ex multis granis, et unum corpus ex multis membris componitur, sic Ecclesia ex multis fidelibus charitate copulante connectitur. Hoc mysterium pacis et unitatis nostrae Christus in sua mensa consecravit: qui accipit hoc mysterium unitatis, et non tenet vinculum pacis, non accipit hoc mysterium pro se, sed contra se. Cujus etiam sacramentum est corpus Christi proprium de Virgine sumptum; quia ut corpus Christi ex multis membris purissimis et immaculatis constat, ita societas ecclesiastica ex multis personis a criminali macula liberis consistit. In cujus rei typo facta est arca Domini de lignis sethim, quae sunt imputribilia, et albae spinae similia.
 
 ### DISTINCTIO IX. DE DUOBUS MODIS MANDUCANDI.
 
 
-[0858] {#pl.192.0858}
+[858] {#pl.192.858}
 DISTINCTIO IX. DE DUOBUS MODIS MANDUCANDI.
 1. Et sicut duae sunt res illius sacramenti, etiam duo modi manducandi: unus sacramentalis scilicet, quo boni et mali edunt; alter spiritualis, quo soli boni manducant. Unde Aug., de Verbis Domini, et de Consec., dist. 2, c. Quid est Christum: Quid est Christum manducare? Non est hoc solum in sacramento corpus ejus accipere: multi enim indigne accipiunt; sed in ipso manere, et habere ipsum in se manentem. Spiritualiter enim manducat, qui in unitate Christi et Ecclesiae quam sacramentum significat, manet. Nam qui discordat a Christo, nec carnem Christi manducat, nec sanguinem bibit, etsi tantae rei sacramentum ad judicium sui quotidie accipiat. Spiritualem manducationem Aug., tract. 25 super Joan., distinguens a sacramentali, ait: Ut quid paras ventrem et dentem? crede, et manducasti. Credere enim in eum, hoc est comedere panem et vinum. Qui credit in eum, manducat eum. Item, tract. 26 super Joan., et lib. de Remedio Poenitentiae; de Consec., dist. 2, cap. Quomodo: Quomodo manducatus est Christus? Quomodo ipse dicit, Joan. 6: Qui manducat carnem meam, et bibit sanguinem meum, in me manet, et ego in eo. Si in me manet, et ego in eo, tunc bibit; qui vero non in me manet, nec ego in illo; et si accipit sacramentum, acquirit magnum tormentum. Item, de Consec., dist. 2: Nulli ambigendum est tunc quemquam corporis et sanguinis Domini participem fieri, quando Christi membrum efficitur; nec alienari ab illius panis calicisque consortio, etiamsi antequam illum panem edat et calicem bibat, de hoc seculo in unitate corporis Christi constitutus abscedat, quia illius sacramenti beneficio non privatur, quando ille habere hoc quod illud sacramentum signat invenitur. In illo enim sacramento corpus et sanguinem suum nobis commendavit, quod et fecit nosipsos. Nam et nos corpus ipsius facti sumus. Item, de Sacramentis fidelium: Qui discordat a Christo non manducat carnem ejus, nec sanguinem bibit, etsi tantae rei sacramentum ad judicium sibi quotidie accipit.
 
@@ -5200,7 +5199,7 @@ De errore quorumdam qui dicunt a bonis tantum corpus Christi sumi.
 ### De intelligentia quorumdam verborum ambiguorum.
 
 
-[0859] {#pl.192.0859}
+[859] {#pl.192.859}
 De intelligentia quorumdam verborum ambiguorum.
 3. Secundum hos duos modos sumendi, intelligentia quorumdam verborum ambigue dictorum distinguenda est. Ait enim Augustinus, tractatu super Joan. 6, post medium: Bonus accipit sacramentum et rem sacramenti, malus vero sacramentum, et non rem. Sacramentum hic dicit corpus Christi proprium, de virgine natum; rem vero, spiritualem Christi carnem. Bonus ergo utramque Christi carnem accipit; malus vero tantum sacramentum, id est, corpus Christi sub sacramento, et non rem spiritualem. Item, lib. de Baptismo contra Donatistas 5, cap. 8: Non manducans manducat, et manducans non manducat, quia non manducans sacramentaliter, aliquando manducat spiritualiter, et e converso. Et qui manducant spiritualiter, veritatem carnis et sanguinis dicuntur sumere, quia ipsam efficientiam habent, id est, remissionem peccatorum, pro qua videtur orari cum dicitur: Perficiant in nobis, Domine, quaesumus, tua sacramenta quod continent, ut quod nunc specie gerimus, rerum veritate capiamus. Rerum veritatem dicit ipsam efficientiam, quasi dicat: Per haec sacramenta praesta ut sicut sacramentaliter carnem Christi sumimus, ita spiritualiter sumamus. Vel petit sacerdos ut Christus qui nunc vere sub specie panis et vini sumitur, manifesta visione, sicut in essentia divinitatis est, quandoque accipiatur. Constat ergo a bonis et a malis sumi corpus Christi; sed a bonis ad salutem, a malis ad perniciem. (Gregorius in homilia paschali.)
 
@@ -5211,7 +5210,7 @@ DISTINCTIO X. DE HAERESI ALIORUM QUI DICUNT CORPUS CHRISTI NON ESSE IN ALTARI NI
 ### Determinatio praemissorum.
 
 
-[0860] {#pl.192.0860}
+[860] {#pl.192.860}
 Determinatio praemissorum.
 2. Quae ex eadem ratione omnia accipienda sunt, non enim verbis his negatur verum corpus Christi a fidelibus sumi vel in altari esse, sed his Veritas apostolos, et in eis nos instruxit, quod ipsius corpus non per partes discerptum, ut putaverunt illi discipuli qui retroierunt, sed integrum, nec visibiliter in forma humana, sed invisibiliter sub forma panis et vini corpus et sanguinem nobis traderet, quem sensum August. confirmat dicens, in epistola ad Irenaeum: Ipsum quidem, et non ipsum corpus quod videbatur, manducatur; ipsum quidem, invisibiliter; non ipsum, visibiliter. Item: Et si necesse est illud celebrari, necesse est tamen invisibiliter intelligi. Ita etiam intelligendum est corpus Christi esse in uno loco, scilicet, visibiliter in forma humana, Veritas etenim ejus, id est, Divinitas, ubique est; Veritas etiam ejus, id est, verum corpus in omni altari est, ubicumque celebratur. Sic etiam illud intelligendum est: Pauperes semper habetis vobiscum, me autem non semper habebitis, secundum corporalem praesentiam, scilicet, qua cum eis conversabatur. Similiter per id quod homo est, in coelo, scilicet, visibiliter: invisibiliter autem est in altari, quia non in forma humana apparet, sed forma panis et vini operitur. Unde et invisibilis caro ejus dicitur, quae vere est in altari. Sed quia in specie sua non apparet, invisibilis dicitur; ait enim Aug., in lib. Sententiarum Prosperi: Hoc est quod dicimus, quod modis omnibus approbare contendimus, sacrificium Ecclesiae duobus confici, duobus constare; visibili elementorum specie, et invisibili Domini nostri Jesu Christi carne et sanguine; sacramento, et re sacramenti, id est, corpore Christi; sicut et Christi persona constat et conficitur ex Deo et homine, cum Christus sit verus Deus et homo, quia omnis res illarum rerum naturam et veritatem in se continet, ex quibus conficitur. Conficitur autem sacrificium Ecclesiae duobus, sacramento, et re sacramenti, id est, corpore Christi. Est ergo sacramentum, et res sacramenti, idem corpus Christi. Ecce invisibilem dixit carnem Christi, quia forma panis operta sumitur et tractatur. idemque, ibidem, corpus Christi dixit esse sacramentum et rem; ex quo confirmatur quod supra diximus. Deinde addit quod magis movet lectorem: Caro, inquit, ejus est, quam sub forma panis opertam, in sacramento accipimus; et sanguis ejus, quem sub vini specie ac sapore potamus, caro videlicet carnis, et sanguis sacramentum est sanguinis, carne et sanguine, utroque invisibili, intelligibili, et spirituali significatur corpus Christi visibile et palpabile, plenum gratia et divina majestate.
 
@@ -5222,7 +5221,7 @@ Quae sit intelligentia praemissorum.
 ### Auctoritatibus probat verum corpus Christi esse in altari et in id panem converti.
 
 
-[0861] {#pl.192.0861}
+[861] {#pl.192.861}
 Auctoritatibus probat verum corpus Christi esse in altari et in id panem converti.
 4. Haec et his similia objiciunt illi, in divino mysterio legem naturae sectantes; quorum perfidiam subdita convincunt testimonia. Ait enim Veritas, Matth. 26: Accipite, hoc est corpus meum; item Ambros., lib. de His qui mysteriis initiantur, cap. 9: Si tantum valuit sermo Eliae, ut ignem de coelo deponeret; non valebit tantum sermo Christi, ut substantias mutet? De totius mundi operibus legitur quia ipse dixit, et facta sunt, etc. Sermo igitur, id est, Filius, qui potuit ex nihilo facere quod non erat, non potest ea quae sunt in id mutare quod non erant? Non enim minus est creare quam mutare novas naturas rerum. Item, ibid.: Si ordinem quaerimus, viro mixta femina generare consueverat; liquet ergo quod praeter naturae ordinem Virgo generavit, et hoc quod conficimus corpus ex Virgine est. Quid ergo hic quaeris naturae ordinem in Christi corpore, cum praeter naturam sit ipse partus ex Virgine? Item, ibid.: Ante benedictionem, alia species nominatur, post consecrationem corpus significatur. Ante consecrationem aliud dicitur, post consecrationem sanguis nuncupatur. Tu dicis: Amen, id est: Verum est. Quod sermo sonat, affectus sentiat. Item Aug., in lib. Sentent. Prosperi: In specie panis et vini quam videmus, res invisibiles, id est, carnem et sanguinem, honoramus; nec similiter pendimus has duas species, sicut ante consecrationem pendebamus, cum fideliter fateamur ante consecrationem panem esse et vinum, quod natura formavit; post consecrationem vero carnem Christi et sanguinem, quod benedictio consecravit. Item Ambr., lib. de Sacram., c. 4: Panis est in altari usitatus, ante verba sacra; ubi accessit consecratio, de pane fit Christi caro. Quomodo autem potest quod panis est, esse corpus Christi? Consecratione, quae fit sermone Christi. Item, in sermone quodam de Verbis evang.: Si tanta vis est in sermone Domini, ut incipiant esse quae non erant; quanto magis operatorius est ut sint quae erant, et in aliud commutentur? Et sic quod erat panis ante consecrationem, jam corpus Christi est post consecrationem, quia sermo Christi creaturam mutat, et sic ex pane fit corpus Christi, et vinum cum aqua in calicem missum fit sanguis, consecratione verbi coelestis. Item Aug.: Sicut per Spiritum sanctum vera Christi caro sine coitu creatur, ita per eumdem ex substantia panis et vini idem corpus Christi et sanguis consecratur. Corpus Christi et veritas est, et figura. Veritas, dum corpus Christi et sanguis virtute Spiritus sancti ex panis vinique substantia efficitur; figura vero est id quod exterius sentitur. Item Eusebius Emisenus: Invisibilis sacerdos visibiles creaturas in substantiam corporis et sanguinis sui, verbo suo, secreta potestate, commutat. Ex his aliisque pluribus constat verum corpus Christi et sanguinem in altari esse; imo integrum Christum ibi sub utraque specie, et substantiam panis in corpus, vinique substantiam in sanguinem converti.
 
@@ -5233,7 +5232,7 @@ DISTINCTIO XI. DE MODIS CONVERSIONIS.
 ### Oppositio.
 
 
-[0862] {#pl.192.0862}
+[862] {#pl.192.862}
 Oppositio.
 2. Sed huic sententiae sic opponitur ab aliis: Si substantia panis, inquiunt, vel vini convertitur substantialiter in corpus vel sanguinem Christi. quotidie fit aliqua substantia corpus vel sanguis Christi, quae ante non erat corpus; et hodie est aliquid corpus Christi, quod heri non erat: et quotidie augetur corpus Christi atque formatur de materia, de qua conceptione non fuit factum. Quibus hoc modo responderi potest: quia non ea ratione dicitur corpus Christi confici verbo coelesti, quod ipsum corpus in conceptu Virginis formatum deinceps formetur, sed quia substantia panis vel vini, quae ante non fuerat corpus Christi vel sanguis, verbo coelesti fit corpus et sanguis. Et ideo sacerdotes dicuntur conficere corpus Christi et sanguinem, quia eorum ministerio substantia panis fit caro, et substantia vini fit sanguis Christi; nec tamen aliquid additur corpori vel sanguini, nec augetur corpus Christi vel sanguis.
 
@@ -5248,7 +5247,7 @@ Asserunt quidam dictum panem transire in corpus Christi.
 ### Quare sub alia specie.
 
 
-[0863] {#pl.192.0863}
+[863] {#pl.192.863}
 Quare sub alia specie.
 5. Sub alia autem specie tribus de causis carnem et sanguinem tradidit Christus, et deinceps sumendum instituit, ut fides, scilicet, haberet meritum, quae est de his quae non videntur, quia fides non habet meritum, ubi humana ratio praebet experimentum. Et ideo etiam, ne abhorreret animus quod cerneret oculus, quia non habemus in usu carnem crudam comedere, et sanguinem bibere. Quia ergo Christum vorari dentibus fas non est, in mysterio carnem et sanguinem nobis commendavit. Et etiam ideo, ne ab incredulis religioni christianae insultaretur. Unde August. de Cons., dist. 2, c. Sub figura: Nihil rationabilius, quam ut sanguinis similitudinem sumamus; ut et ita veritas non desit, et ridiculum nullum fiat a paganis, quod cruorem occisi hominis bibamus. Ne ergo hoc fieret, et ne veluti quidam horror etiam cruoris nobis esset, in similitudinem accipimus sacramentum. Ex praemissis jam liquet, quare sub alia specie, et quare sub ista hoc sacramentum Dominus celebraverit, et celebrari a nobis instituerit.
 
@@ -5259,7 +5258,7 @@ Quare sub duplici specie.
 ### Quare aqua admisceatur.
 
 
-[0864] {#pl.192.0864}
+[864] {#pl.192.864}
 Quare aqua admisceatur.
 7. Aqua vero admiscenda est vino, quia aqua populum signat, qui per Christi passionem redemptus est. Calix ergo dominicus, juxta canonum praeceptum, aqua in vino mixtus debet offerri, quia videmus in aqua populum intelligi, in vino ostendi sanguinem Christi. Cum ergo in calice vino aqua miscetur, Christo populus adunatur, et credentium plebs ei in quem credit copulatur, quae copulatio aquae et vini sic miscetur in calice Christi, ut mixtio illa non possit separari. Nam si vinum quis tantum offerat, sanguis Christi incipit esse sine nobis.
 
@@ -5278,7 +5277,7 @@ De fractione et partitione.
 ### Aliorum opinio.
 
 
-[0865] {#pl.192.0865}
+[865] {#pl.192.865}
 Aliorum opinio.
 3. Alii vero dicunt quod sicut ibi species panis est, et non est ibi res cujus vel in qua sit illa species; ita est ibi fractio quae non fit in aliqua re, quia nihil ibi frangitur; quod mirabiliter Dei potentia fieri dicunt, ut ibi sit fractio, ubi nihil frangitur.
 
@@ -5293,7 +5292,7 @@ Sententia probabilior.
 ### Quid illae partes significent.
 
 
-[0866] {#pl.192.0866}
+[866] {#pl.192.866}
 Quid illae partes significent.
 6. Quid autem partes illae significent, Sergius papa tradit, inquiens, de Consecr., dist. 2, c. Triforme: Triforme est corpus Christi. Pars oblata, in calicem missa, corpus Christi quod jam surrexit, monstrat; pars comesta, ambulantem adhuc super terram; pars in altari usque ad finem missae remanens, corpus jacens in sepulcro significat, quia usque in finem seculi corpora sanctorum in sepulcris erunt. Et sicut partes illae mysticam tenent significationem, ita etiam et fractio, passionis Christi et mortis est repraesentatio, unde ipse ait, Luc. 22: Hoc facite in meam commemorationem, id est, in memoriam passionis et mortis meae. Nam, ut ait Ambros., de Consecr., dist. 2, c. Non iste, quia in morte Christi liberati sumus, hujus in edendo et bibendo carnem et sanguinem, memores esse debemus. Sed caveat quisque ne indigne percipiat, quia judicium sibi manducat. Non enim est iste panis qui vadit in corpus, sed panis vitae aeternae, qui animae nostrae substantiam fulcit. Sic ergo vive, ut quotidie merearis accipere, nec accedas indignus. Indignus est, qui aliter celebrat mysterium quam Christus tradidit, vel qui habens mortale peccatum accedit. Ergo etsi sint peccata quotidiana, ut non sint mortifera, antequam accedas dimitte debitoribus tuis. Si dimittis, dimittetur tibi; et sic securus accede. Panis enim salutaris est, non venenum. Si ita accedis, spiritualiter manducas. Spiritualiter enim manducat, qui innocentiam ad altare portat.
 
@@ -5304,7 +5303,7 @@ Si illud sit sacrificium, et si saepius immoletur Christus.
 ### De causa institutionis.
 
 
-[0867] {#pl.192.0867}
+[867] {#pl.192.867}
 De causa institutionis.
 8. Institutum est enim hoc sacramentum duabus de causis. In augmentum virtutis, scilicet, charitatis, et in medicinam quotidianae infirmitatis; unde Ambros., lib. de Sacram., l. 4, c. 6: Si quoties effunditur sanguis Christi, in remissionem peccatorum effunditur, debeo semper accipere, qui semper pecco, debeo semper habere medicinam. Item August., ad Januar., ibid.: Iteratur quotidie haec oblatio, licet Christus semel sit passus, quia quotidie peccamus peccatis, sine quibus mortalis infirmitas vivere non potest. Et quia quotidie labimur, quotidie Christus mystice immolatur pro nobis. Dedit enim nobis hoc sacramentum salutis, ut quia nos quotidie peccamus, et ille jam mori non potest, per hoc sacramentum remissionem consequamur. Quotidie comeditur ipse et bibitur in veritate, sed integer et vivus manet. Item: Mysterium fidei dicitur, quia credere debes quod ibi salus nostra consistat. Si autem quaeratur utrum quotidie communicandum sit, audi quid inde tradit August., lib. de ecclesiasticis Dogmatibus, c. 53: Quotidie, inquit, Eucharistiam accipere, nec laudo, nec vitupero; omnibus tamen dominicis diebus communicandum hortor. Si tamen mens in affectu peccandi est, gravari magis dico Eucharistiae perceptione, quam purificari. Et licet quis peccato mordeatur, si peccandi tamen de caetero non habeat voluntatem, et satisfaciat lacrymis et orationibus, accedat securus: sed hoc de illo dico quem mortalia peccata non gravant. Si non frequentius, saltem ter in anno homines communicent, nisi forte quis criminalibus impediatur: in Pascha, scilicet, et Pentecoste, et in Natali. Omnes ergo communicent, qui noluerint carere ecclesiasticis liminibus. (Fabianus papa, de Consecr., dist. 2, c. Si non.)
 
@@ -5315,7 +5314,7 @@ DISTINCTIO XIII. SI HAERETICI ET EXCOMMUNICATI HOC SACRAMENTUM CONFICIANT.
 ### Quid faciat haereticum, et quid sit haereticus.
 
 
-[0868] {#pl.192.0868}
+[868] {#pl.192.868}
 Quid faciat haereticum, et quid sit haereticus.
 2. Ne autem ignores quid faciat haereticum, vel quid sit haereticus, audi breviter quid inde sancti doctores tradant. Hilar. ait: Extiterunt plures qui coelestium verborum simplicitatem, non veritatis ipsius absolutionem susceperunt, aliter interpretantes quam dictorum virtus postularet. De intelligentia enim haeresis non de Scriptura est; et sensus, non sermo, fit crimen. Idem in lib. 8: Intelligentiae sensus in crimine est. Hieron. dicit quod ex verbis inordinate prolatis incurritur haeresis. Augustinus definiens quid sit haereticus, ait: Haereticus est qui alicujus temporali; commodi, et maxime gloriae principatusque sui gratia falsas ac novas opiniones gignit vel sequitur.
 
@@ -5326,14 +5325,14 @@ DISTINCTIO XIV. DE POENITENTIA.
 ### Determinatio intelligentiae dictorum.
 
 
-[0870] {#pl.192.0870}
+[870] {#pl.192.870}
 Determinatio intelligentiae dictorum.
 2. De poenitentia perfectorum vel ad salutem sufficienti, intelligendum est quod supra dixi, scilicet poenitentia est vindicta semper puniens quod commisit; et alia hujusmodi. Illud vero, si poenitentia finitur, nihil de venia relinquitur, dupliciter accipi potest. Si enim juxta quorumdam intelligentiam peccata dimissa redeunt, facile est intelligere nihil de venia relinqui, quia peccata dimissa iterum replicantur. Sicut enim ille qui ex servitute in libertatem manumittitur, interim vere liber est, et tamen propter offensam in servitutem postea revocatur; sic et poenitentia peccata vere dimittuntur, et tamen propter offensam quae replicatur, iterum redeunt. Si vero non redire dicantur, sane potest dici etiam sic nihil de venia relinqui; non quod dimissa peccata iterum imputentur, sed quia propter ingratitudinem ita reus et immundus constituitur. ac si illa redirent.
 
 ### De solemni et unica Poenitentia.
 
 
-[0871] {#pl.192.0871}
+[871] {#pl.192.871}
 De solemni et unica Poenitentia.
 3. Illud autem quod Ambros. ait, de Poen. dist. 3, cap. Reperiuntur: Reperiuntur, etc.; et: Sicut unum Baptisma, ita et una Poenitentia; non secundum generalem, sed secundum specialem morem Ecclesiae de solemni poenitentia dictum intelligitur, quae apud quosdam semel celebrata non iteratur. Item illud aliud Ambrosii, de Poen. dist. 3, cap. finali, § Poenitentia ergo: Poenitentia semel usurpata nec vere celebrata, et fructum prioris aufert, et usum sequentis amittit, de solemni intelligitur. Solemnis ergo poenitentia, ut Ambros. in eodem ait, est quae fit extra ecclesiam in manifesto, in cinere et cilicio; quae pro gravioribus horrendisque ac manifestis delictis tantum imponitur. Et illa non est iteranda pro reverentia sacramenti, ut non vilescat et contemptibilis fiat hominibus. Unde Aug., ad Macedonium, epist. 54: Quamvis caute et salubriter provisum sit ut locus illius humillimae poenitentiae semel in Ecclesia concedatur, ne medicina vilis vel minus utilis esset aegrotis, quae tanto magis salubris est, quanto minus contemptibilis fuerit; quis tamen audeat Deo dicere: Quare huic homini qui post poenitentiam primam rursus se laqueis iniquitatis obstringit, adhuc iterum parcis? Origenes quoque de hac solemni poenitentia, quae pro gravioribus criminibus injungitur, ait: Si nos aliqua culpa mortalis invenerit, quae non in crimine mortali, vel in blasphemia fidei, sed in sermonis vel in morum vitio consistat; haec culpa semper reparari potest, nec interdicitur aliquando de hujusmodi poenitentiam agere; sed non ita de gravioribus criminibus. In gravioribus enim criminibus semel tantum poenitentiae conceditur locus. Communia quae frequenter incurrimus, semper poenitentiam recipiunt, et semper redimuntur. Communia dicit venialia peccata, et forte mortalia quaedam aliis minus gravia, quae sicut saepe committuntur, ita frequenter per poenitentiam redimuntur. Sed de gravioribus criminibus semel tantum agitur poenitentia, scilicet, solemnis. Nam et de illis, si iterentur, iteratur poenitentia, sed non solemnis, quod tamen in quibusdam Ecclesiis non servatur.
 
@@ -5344,14 +5343,14 @@ Auctoritatibus probat quod non semel tantum, sed frequenter peccata dimittantur 
 ### DISTINCTIO XV. QUOD PLURIBUS IRRETITUS PECCATIS NON POTEST POENITERE DE UNO VERE, NISI DE OMNIBUS POENITEAT.
 
 
-[0872] {#pl.192.0872}
+[872] {#pl.192.872}
 DISTINCTIO XV. QUOD PLURIBUS IRRETITUS PECCATIS NON POTEST POENITERE DE UNO VERE, NISI DE OMNIBUS POENITEAT.
 1. Et sicut praedictis auctoritatibus illorum error convincitur, qui poenitentiam saepius agendam non putant, et per eam a lapsu peccantes frequenter surgere diffitentur, ita eisdem illorum oppositio eliditur, qui pluribus irretitum peccatis asserunt de uno vere poenitere, ejusdemque veniam a Domino consequi posse sine alterius poenitentia. Quod etiam auctoritatibus astruere conantur. Ait enim propheta Nahum, c. 1: Non judicabit Deus bis in idipsum; vel, ut alii transtulerunt: Non consurget duplex tribulatio. Si ergo, inquiunt illi, aliquis sacerdoti fuerit confessus unum de duobus vel pluribus peccatis, et de illo injunctam sibi poenitentiam a sacerdote in satisfactionem expleverit, caeteris tacitis, non pro illo peccato amplius judicandus est, de quo satisfecit ad arbitrium sacerdotis qui vicem Christi in Ecclesia gerit. Ideoque si de eo iterum judicetur, bis in idipsum judicat Deus, et consurget duplex tribulatio. Sed de his oportet illud tantum intelligi, qui praesentibus suppliciis commutantur in bonum, et sic perseverant, super quos non consurget duplex tribulatio. Qui vero inter flagella duriores et deteriores fiunt, ut Pharao, praesentibus aeterna connectunt, ut temporale supplicium sit eis aeternae poenae initium. Unde August.: Ignis succensus est, etc., id est: Vindicta Dei hic incipiet, et ardebit usque ad extremam damnationem. Hoc contra illos notandum est, qui dicunt illud, scilicet: Non judicabit Deus bis in idipsum, ad omnia pertinere flagella, quia quidam hic flagellis emendantur, alii hic et in aeternum puniuntur. Quinque enim modis flagella contingunt, vel ut justis per patientiam merita augeantur, ut Job; vel ad custodiam virtutum, ne superbia tentet, ut Paulo; vel ad corrigenda peccata, ut Mariae lepra; vel ad gloriam Dei, ut de caeco nato; vel ad judicium poenae, ut Herodi, quatenus hic videatur quid in inferno sequatur, secundum illud: Duplici contritione contere eos, Domine. Illa ergo auctoritas Nahum non cogit nos sentire omnia quae temporaliter puniuntur non ulterius a Deo punienda: nam etsi super eumdem locum Hieronymus dicat Aegyptios et Israelitas a Deo temporaliter punitos ne in aeternum punirentur, non est tamen de omnibus generaliter intelligendum. Ait enim: Quod genus humanum diluvio, Sodomitas igne, Aegyptios mari, et Israelitas in eremo perdidit, scitote ideo temporaliter pro peccatis punisse, ne in aeternum puniret, quia non judicabit Deus bis in idipsum. Qui ergo puniti sunt, postea non punientur; alioquin mentitur Scriptura, quod nefas est dicere.
 
 ### Qua sit intelligentia praemissorum.
 
 
-[0873] {#pl.192.0873}
+[873] {#pl.192.873}
 Qua sit intelligentia praemissorum.
 2. Attende, lector, his verbis, et cave ne de omnibus generaliter intelligas; sed de his tantum, qui inter ipsa flagella poenitentiam egerunt, credentes in Deum Hebraeorum, quam etsi brevem et momentaneam, tamen non respuit Deus. Quod autem qui per temporale flagellum non corriguntur, post aeternaliter puniantur, ibidem ostendit, agens de fideli deprehenso in adulterio, qui decollatur. Ubi ostendit levia peccata brevi et temporali supplicio purgari, magna vero diuturnis aeternisque suppliciis reservari, ita inquiens: Quaerat hic aliquis, si fidelis deprehensus in adulterio decolletur, quid de eo postea fiat. Aut enim punietur, et falsum est quod dicitur: Non judicabit Deus bis in idipsum; aut non punietur, et optandum est adulteris ut hic brevi poena puniantur, ut frustrentur in cruciatus aeternos. Ad quod respondemus, Deum ut omnium rerum, ita suppliciorum quoque scire mensuras; et non praeveniri sententia judicis, nec illi in peccatorem exercendae dehinc poenae auferri potestatem, et magnum peccatum magnis diuturnisque lui cruciatibus; si quis vero punitus sit temporaliter, ut ille qui. Israelitae maledixerat, et qui in sabbato ligna collegerat, tales postea non puniri, quia culpa levis praesenti supplicio compensata sit. Levis enim culpa levi supplicio compensatur. His satis innuit Hieron. gravia peccata et hic puniri gravi supplicio, et in futuro punienda aeternaliter, de quibus poenitentia non agitur inter flagella; levia vero quae hic puniuntur, levi poena compensationem recipere, quod in bonis fieri non ambigimus, et in malis forte etiam fit ita. Satis jam apparet quod illi de prophetia induxerunt, non facere pro eis qui dicunt ei qui crimen sibi reservat, de alio veniam praestari per poenitentiam. Alias quoque auctoritates inducunt. Ait enim Greg.: Pluit Dominus super unam civitatem, et super alteram non pluit; et eamdem civitatem ex parte compluit, et ex parte aridam relinquit. Cum ille qui proximum odit, ab aliis vitiis se corrigit, una eademque civitas ex parte compluitur, et ex parte arida remanet; quia sunt quidam qui cum quaedam vitia resecent, in aliis graviter perdurant. Item Ambros., hom. 10: Prima consolatio est, quia non obliviscitur misereri Deus; secunda, per punitionem, ubi etsi fides desit, poena satisfacit et relevat. Ratione quoque utuntur dicentes: Si is qui unum peccatum confitetur, altero tacito, satisfactionem a sacerdote injunctam expleverit; numquid et si conversus peccatum tacitum fuerit confessus, pro utroque ei poenitentia imponetur? Longe hoc videtur a ratione, et Ecclesiae consuetudine, quae pro eodem peccato, nisi reiteretur, nulli bis poenitentiam imponit. Fuit ergo illa peccati condigna satisfactio, unde et peccatum deletum videtur.
 
@@ -5362,14 +5361,14 @@ Quomodo accipienda sunt praemissa.
 ### Secundum quosdam fuit satisfactio.
 
 
-[0875] {#pl.192.0875}
+[875] {#pl.192.875}
 Secundum quosdam fuit satisfactio.
 4. Quibusdam tamen videtur fuisse satisfactio, sed infructuosa, dum in peccato altero persistit; percipietur tamen fructus ejus, incipietque proficere, cum peccati alterius poenituerit. Tunc enim utrumque dimittitur peccatum, et satisfactio praecedens vivificatur, quae fuerat mortua; sicut Baptismus illi qui ficte accedit tunc primum valet, cum fictio a mente recedit per poenitentiam. Et in hujus opinionis munimentum auctoritates inducunt. Ait enim Aug., lib. de vera et falsa Poen., cap. 14, in fine: Pium est credere, et nostra fides expostulat ut cum gratia Christi in homine destruxerit mala priora, etiam remuneret bona; et cum destruxerit quod suum non invenit, diligat bonum quod in peccante plantavit. Item Hieron., commentario ad illud Aggaei primo: Seminastis multum, etc.: Si quando videris inter multa peccata quemquam facere aliqua justa opera, non est tam injustus Deus, ut propter multa mala obliviscatur paucorum bonorum; sed faciet ea metere et in horrea congregare, quae in terra bona seminavit. Sed haec dicta intelligimus de illo qui in charitate quodam tempore bona facit et bonus est, alio vero tempore malus est et multa peccata facit. Non ergo intelligendum est eum inter multa peccata, justa opera fecisse, quasi simul eodemque tempore peccata fecerit et justa opera; sed diversis temporibus utraque fecisse. Nisi enim bonus foret quando bona fecit, non seminasse diceretur in terra bona. Destructis ergo malis post opera bona commissis, priora bona, in charitate, scilicet facta, quae sequentia mala mortificaverunt, poenitentia de illis malis habita vivificantur et remunerantur. Unde Apostolus, Hebr. 6: Jacientes fundamentum poenitentiae ab operibus mortuis; opera mortua nominans, priora bona significat, quae per sequens peccatum erant mortua, quia hi peccando priora bona irrita fecerunt. Haec sicut peccando fiunt irrita, ita per poenitentiam reviviscunt, et ad meritum aeternitatis prodesse incipiunt. Similiter et illud bonum amat Deus quod plantavit in peccante, in illo scilicet qui post illud bonum peccavit; non simul peccans et bonum operans extitit; quia talis hominis opus non diligeret Deus ad remunerationem. Potest etiam accipi de bonis operibus quae ab aliquo fiunt dum malus est, et in peccato mortali persistit vel ad tempus, vel usque in finem; quae dicuntur a Deo remunerari et non dari oblivioni, non quia proficiant ad vitam aeternam, sed ad tolerabilius extremi judicii supplicium sentiendum; sicut de fide et caeteris quae sine charitate habentur Aug. ait, de Poen., dist. 3, Quid ergo, parag. Potest etiam, lib. de Patientia: Si quis non habens charitatem quae pertinet ad unitatem spiritus et vinculum pacis quo Ecclesia connectitur, in aliquo schismate constitutus, ne Christum neget patitur tribulationes, famem, persecutionem, vel flammas, vel bestias, vel ipsam crucem, timore gehennae, nullo modo ista culpanda sunt, imo et haec laudanda est patientia. Non enim dicere poterimus melius ei fuisse ut Christum negando nihil horum pateretur, quae passus est confitendo; sed aestimandum fortasse tolerabilius ei esse futurum judicium, quam si Christum negando nihil horum pateretur, ut illud quod ait Apostolus, 1 Cor. 13: Si tradidero corpus meum ita ut ardeam, charitatem autem non habuero, nihil mihi prodest; nihil prodesse intelligatur ad regnum obtinendum, nisi ad extremi judicii tolerabilius subeundum supplicium. Et infra: Haec propter charitatem dicta sunt, sine qua in nobis non potest esse vera poenitentia; quoniam in bonis charitas Dei est quae tolerat omnia.
 
 ### Perstringit dictorum summam, ut alia addat.
 
 
-[0876] {#pl.192.0876}
+[876] {#pl.192.876}
 Perstringit dictorum summam, ut alia addat.
 5. Ex his ostenditur bona quae sine charitate fiunt prodesse quidem ad tolerabiliorem poenam sentiendam, sed non ad vitam obtinendam. Illa enim quae in charitate quis facit, si postea prolapsus fuerit, nec exsurrexerit, non esse in memoria Dei Ezechiel dicit, c. 33: Si averterit se justus a justitia et fecerit iniquitatem, numquid vivet? omnes justitiae ejus quas fecerat, non recordabuntur; in peccato suo morietur; et non erunt in memoria justitiae quas fecit. In cujus loci expositione Greg., lib. 1, hom. 11, ait: Hoc nobis maxime considerandum est, quia cum mala committimus, sine causa ad memoriam transacta bona revocamus; quoniam in perpetratione malorum nulla debet esse fiducia bonorum praeteritorum. Intelligendum est hoc, ad vitam percipiendam bona praeterita non dare fiduciam, etsi ad mitiorem poenam; alioquin praemissae auctoritati Augustini obviaret. Et bona ergo sine charitate facta, quae concomitatur mortalis culpa, quam non delet sequens poenitentia, ad sensum mitioris poenae proficiunt, non ad vitae fructum.
 
@@ -5380,7 +5379,7 @@ Auctoritates alias inducit contra eos qui dicunt de une peccato poenitentiam agi
 ### Repetit de vera poenitentia, ut addat.
 
 
-[0877] {#pl.192.0877}
+[877] {#pl.192.877}
 Repetit de vera poenitentia, ut addat.
 7. Ex praemissis perspicua fit notitia verae poenitentiae vel satisfactionis. Illa enim vera est poenitentia, quae peccatum abolet; quod illa sola facit, quae scelus corrigit, quae odium commissi criminis et committendi cum desiderio satisfaciendi affert. Judas enim poenituisse legitur, sine assecutione veniae, quia tali poenitentia non correxit crimen; unde Hieron., comment. ad illud, Matth. 27: Quid ad nos: Nihil Judae profuit sera poenitentia, per quam scelus corrigere non potuit. Sic quando frater peccat in fratrem, ut emendare non valeat quod peccavit, potest ei dimitti; sin autem permanent opera, frustra voce assumitur poenitentia. Hoc est, quod de eo infelicissimo dicitur, ps. 108: Et oratio ejus fiat in peccatum, ut non solum emendare nequiverit proditionis nefas, sed proprii homicidii scelus addiderit. Cave qualiter intelligas illud: Ut emendare valeat quod peccavit, etc. Non enim emendatio hic intelligenda est, rei demptae recompensatio, sed delicti exprobratio et abominatio, cum satisfactionis desiderio. Demit enim injuste quis alicui quod restituere non valet, ut oculum, vel vitam et hujusmodi; et tamen si poenituerit peccati, cum amore condignae satisfactionis, veniam habet. Nec ideo quisquam putet, qui rem alienam injuste abstulerit quam reddere potest, de illo peccato poenitere ac veniam consequi, nisi restituat ablatum. Quamdiu enim res propter quam peccatum est, non redditur si reddi potest, non agitur poenitentia, sed fingitur. (August., epist. 2, ad Maced.)
 
@@ -5391,14 +5390,14 @@ DISTINCTIO XVI. DE TRIBUS QUAE IN POENITENTIA CONSIDERANDA SUNT.
 ### Quae sit falsa satisfactio.
 
 
-[0878] {#pl.192.0878}
+[878] {#pl.192.878}
 Quae sit falsa satisfactio.
 2. Et sicut sunt digni fructus poenitentiae, ac vera satisfactio, ita et indigni fructus, et falsa satisfactio, id est, falsa poenitentia; unde Gregor. de Poen. dist. 5, c. Falsas: Falsas poenitentias dicimus, quae non secundum auctoritates sanctorum pro qualitate criminum imponuntur. Ideoque miles, vel negotiator, vel alicui officio deditus, quod sine peccato exercere non possit, si culpis gravioribus irretitus ad poenitentiam venerit, vel qui bona alterius injuste detinet, vel qui odium in corde gerit, recognoscat se veram poenitentiam non posse peragere, nisi negotium relinquat, vel officium deserat, et odium ex corde dimittat, et bona quae injuste abstulit, restituat. Nec tamen desperet: interim quidquid boni facere potest, hortamur ut faciat, ut Deus cor ejus illustret ad poenitentiam. Cum sit poenitentia interior et exterior, de utraque per praemissa satis apparet quae sit vera, et quae sit falsa.
 
 ### De tribus actionibus poenitentiae.
 
 
-[0879] {#pl.192.0879}
+[879] {#pl.192.879}
 De tribus actionibus poenitentiae.
 3. Praedictis vero adjiciendum est quod tribus modis agitur poenitentia: ante Baptismum, scilicet, de prioribus peccatis; post Baptismum, de gravioribus quae post committuntur. Est etiam poenitentia venialium quotidiana, quae etiam humilium est, et perfectorum; unde Aug. hom. 50, de Utilit. et Necess. Poenit.; et lib. de Medicina poenit., c. 2: Tres sunt actiones poenitentiae, quas mecum eruditio vestra recognoscit. Una est quae novum hominem parturit, donec per Baptismum omnium praeteritorum ablutio fiat peccatorum; quia nullus suae voluntatis arbiter, nisi poeniteat eum veteris vitae, novam inchoare potest; a qua parvuli sunt immunes cum baptizantur, quia nondum possunt uti libero arbitrio, quibus tamen ad remissionem originalis peccati prodest eorum fides a quibus offeruntur. Altera est actio poenitentiae post Baptismum, quae fit pro illis peccatis quae legis Decalogus continet. Agunt ergo homines poenitentiam ante Baptismum de peccatis prioribus, ita tamen ut etiam baptizentur; sicut Petrus ait, Act. 2: Agite poenitentiam, et baptizetur unusquisque vestrum in nomine Domini, etc. Agunt etiam poenitentiam, si post Baptismum ita peccaverunt, ut excommunicari et reconciliari postea mereantur. Est etiam poenitentia bonorum et humilium fidelium poena quotidiana, in qua pectora tundimus dicentes, Matth. 6: Dimitte nobis debita nostra, etc. Neque ea nobis dimitti volumus quae dimissa nobis in Baptismo non dubitamus, sed illa quae humanae fragilitati, quamvis parva, tamen crebra subrepunt; quae si collecta contra nos fuerint, ita nos gravabunt et oppriment, sicut unum aliquod grande peccatum. Quid enim inter est ad naufragium an uno grandi fluctu navis operiatur et obruatur, an paulatim subrepens aqua in sentinam per negligentium culpam impleat navem, et submergatur? Ideo jejunium, et eleemosyna, et orationes invigilent, in quibus cum dicimus: Dimitte nobis debita nostra, etc., manifestamus nos habere quod nobis dimittatur; et his verbis humiliantes animas nostras, quotidianam agere poenitentiam non cessamus.
 
@@ -5410,13 +5409,13 @@ De satisfactione venialium.
 DISTINCTIO XVII. TRIA PROPONUNTUR QUAERENDA, PRIMUM AN SINE CONFESSIONE DIMITTATUR PECCATUM.
 
 
-[0880] {#pl.192.0880}
+[880] {#pl.192.880}
 1. Hic oritur quaestio multiplex. Primo enim quaeritur utrum absque satisfactione et oris confessione, per solam cordis contritionem peccatum alicui dimittatur; secundo an alicui sufficiat confiteri Deo sine sacerdote; tertio, an laico fideli facta valeat confessio. In his etiam docti diversa sentire inveniuntur, quia super his varia ac pene adversa tradidisse videntur doctores. Dicunt enim quidam, sine confessione oris et satisfactione operis neminem a peccato mundari. si tempus illa faciendi habuerit. Alii vero dicunt, ante oris confessionem et satisfactionem, in cordis contritione peccatum dimitti a Deo, si tamen votum confitendi habeat. Unde propheta, ps. 31: Dixi: Confitebor adversum me injustitiam meam Domino; et tu remisisti impietatem peccati mei. Quod exponens Cassiodorus, ait, in Glossa ordinaria: Dixi, id est, deliberavi apud me quod confitebor, et tu remisisti. Magna pietas Dei, qui ad solam promissionem peccatum dimiserit! Votum enim pro operatione judicatur. Item Aug.: Nondum pronuntiat, promittit se pronuntiaturum, et Deus dimittit; quia hoc ipsum dicere, quoddam pronuntiare est corde. Nondum est vox in ore ut homo audiat confessionem, et Deus audit. Item: Sacrificium Deo spiritus contribulatus; cor contritum, etc. Alibi etiam legitur, ps. 31: Quacumque hora peccator conversus fuerit et ingemuerit, vita vivet, et non morietur. Non dicitur ore confessus fuerit, sed conversus ingemuerit. Unde datur intelligi quod etiam ore tacente veniam interdum consequimur. Hinc etiam leprosi illi quibus Dominus praecepit ut ostenderent se sacerdotibus, in itinere, antequam ad sacerdotes venirent, mundati sunt. Ex quo insinuatur quod antequam ora nostra sacerdotibus aperiamus, id est, peccata confiteamur, a lepra peccati mundamur. Lazarus etiam non prius de monumento est eductus, et post a Domino suscitatus; sed intus suscitatus, prodiit foras vivus, ut ostenderetur suscitatio animae praecedere confessionem. Nemo enim potest confiteri, nisi suscitatus, quia a mortuo, velut qui non est, perit confessio. Nullus ergo confitetur, nisi resuscitatus. Nemo autem suscitatur, nisi qui a peccato solvitur, quia peccatum mors animae est, quae ut est vita corporis, ita ejus vita Deus est. His aliisque pluribus auctoritatibus probatur ante confessionem vel satisfactionem sola compunctione peccatum dimitti; quod qui negant, eas determinare laborant; nec non in hujus sententiae depressionem, et ad suae opinionis assertionem auctorum testimonia inducunt. Ait enim Dominus per Isaiam: Dic tu iniquitates tuas ut justificeris. Item Ambr.: Non potest quisquam justificari a peccato, nisi peccatum ipsum antea fuerit confessus. Idem dicit: Confessio a morte animam liberat, confessio aperit paradisum, confessio spem salutis tribuit, quia non meretur justificari, qui in vita sua non vult peccatum confiteri. Illa confessio nos liberat, quae fit cum poenitentia. Poenitentia vera est dolor cordis, et amaritudo animae pro malis quae quisque commisit. Item Joan.: Non potest quisquam gratiam Dei accipere, nisi purgatus fuerit ab omni peccato per Poenitentiae confessionem et per Baptismum. Item Aug.: Agite poenitentiam qualis agitur in Ecclesia. Nemo dicat sibi: Occulte ago, quia apud Deum ago, novit Deus qui mihi ignoscit, quia in corde ago. Ergo sine causa dictum est: Quae solveritis super terram, soluta erunt in coelis? Ergo sine causa claves datae sunt? Frustramus ergo verbum Christi. Job dicit: Si erubui in conspectu populi peccata mea confiteri. Item Ambr.: Venialis est culpa, quam sequitur confessio delictorum. Item August., super illum locum ps. 68: Non absorbeat me profundum, neque urgeat super me puteus os suum: Puteus est profunditas iniquitatis, in quam si cecideris, non claudet super te os suum, si tu non claudis os tuum; confitere ergo et dic: De profundis clamavi ad te, Domine, etc., et evades. Claudit super illum, qui in profundo contemnit; a quo mortuo, velut qui non sit, perit confessio. Item, nullus debitae gravioris poenae accipit veniam, nisi qualemcumque, etsi longe minorem quam debeat, solverit poenam. Ita enim impartitur a Deo largitas misericordiae, ut non relinquatur justitia disciplinae. Item Hieron.: Qui peccator est, plangat delicta propria vel populi, et ingrediatur ecclesiam, de qua propter peccata fuerat egressus; et dormiat in sacco, ut praeteritas delicias per quas Deum offenderat, vitae austeritate compenset. His aliisque auctoritatibus nituntur asserere sine confessione vocis et aliqua solutione poenae neminem a peccato mundari.
 
 ### Cui sententiae potius consentiendum sit.
 
 
-[0881] {#pl.192.0881}
+[881] {#pl.192.881}
 Cui sententiae potius consentiendum sit.
 2. Quid ergo super his sentiendum sit, quid tenendum? Sane dici potest quod sine confessione oris et solutione poenae exterioris peccata delentur per contritionem et humilitatem cordis. Ex quo enim aliquis proponit mente compuncta se confessurum, Deus dimittit, quia ibi est confessio cordis, etsi non oris, per quam anima interius mundatur a macula et contagio peccati commissi, et debitum aeternae mortis relaxatur. Illa ergo quae superius dicta sunt de confessione et poenitentia, vel ad confessionem cordis, vel ad exteriorem poenam referenda sunt. Sicut illud Aug.: Quod nullus dicitur veniam consequi, nisi prius quantulamcumque peccati solverit poenam, vel de exteriori poena accipiendum est, et ad contemnentes vel negligentes referendum, sicut illud: Nemo dicat: Occulte ago, etc. Nonnulli enim in vita peccata confiteri negligunt vel erubescunt, et ideo non merentur justificari. Sicut enim praecepta est nobis interior poenitentia, ita et oris confessio, et exterior satisfactio, si adsit facultas. Unde nec vere poenitens est, qui confessionis votum non habet. Et sicut peccati remissio munus Dei est, ita poenitentia et confessio per quam peccatum deletur, non potest esse nisi a Deo, ut August. ait. Jam, inquit, donum Spiritus sancti habet qui confitetur et poenitet, quia non potest esse confessio peccati et compunctio in homine ex seipso. Cum enim irascitur sibi quisque et displicet, sine dono Spiritus sancti non est. Oportet ergo poenitentem confiteri peccata, si tempus habeat; et tamen antequam sit confessio in ore, si votum sit in corde, praestatur ei remissio.
 
@@ -5427,28 +5426,28 @@ Si sufficit soli Deo confiteri.
 ### Quod non sufficit soli Deo confiteri si tempus adsit, si tamen homini possit.
 
 
-[0882] {#pl.192.0882}
+[882] {#pl.192.882}
 Quod non sufficit soli Deo confiteri si tempus adsit, si tamen homini possit.
 4. Sed quod sacerdotibus confiteri oporteat, non solum illa auctoritate Jacobi, c. 5: Confitemini alterutrum peccata vestra, etc., sed etiam aliorum pluribus testimoniis comprobatur. Ait enim Aug., in hom. 50, de Utilit. ac Necess. Poenit.: Judicet seipsum homo voluntarie dum potest, et mores convertat in melius, ne cum jam non poterit, praeter voluntatem a Domino judicetur; et cum in se protulerit severissimae medicinae, sed tamen utilissimae, sententiam, veniat ad antistites per quos illi claves ministrantur Ecclesiae. Tanquam bonus jam incipiens esse filius, maternorum membrorum ordine custodito, a praepositis sacrorum accipiat satisfactionis suae modum, in offerendo sacrificio contriti cordis devotus et supplex. Id tamen agat, quod non solum sibi prosit ad salutem, sed etiam ad exemplum caeteris: ut si peccatum ejus non modo in gravi ejus malo, sed etiam in tanto scandalo aliorum est, atque hoc expedire utilitati Ecclesiae videtur antistiti, in notitiam multorum vel totius plebis agere poenitentiam non recuset, ne lethali plagae per pudorem addat tumorem. Cum tanta est plaga peccati et impetus morbi, ut medicamenta corporis et sanguinis Domini differenda sint, auctoritate antistitis, debet se quisque removere ab altari ad agendam poenitentiam, et eadem auctoritate reconciliari. Item Leo papa, de Poen., dist. 1, c. Multiplex: Multiplex misericordia Dei ita lapsibus subvenit humanis, ut non modo per Baptismum, sed etiam per poenitentiam spes vitae reparetur; sic divinae voluntatis praesidiis ordinatis, ut indulgentiam Dei nisi supplicationibus sacerdotum nequeant obtinere. Christus enim hanc praepositis Ecclesiae tradidit potestatem, ut confitentibus poenitentiae satisfactionem darent, et eosdem salubri satisfactione purgatos, ad communionem sacramentorum per januam reconciliationis admitterent. Item Aug., lib. de vera et falsa Poenitentia, cap. 10: Quem poenitet, omnino poeniteat, et dolorem lacrymis ostendat; repraesentet vitam suam Deo per sacerdotem, praeveniat judicium Dei per confessionem. Praecepit enim Dominus mundandis, ut ostenderent ora sacerdotibus; docens corporali praesentia confitenda peccata, non per scripta manifestanda. Dixit enim: Ora monstrate et omnes; non unus pro omnibus, non alium statuatis nuntium qui pro vobis offerat munus Deo a Moyse statutum; sed qui per vos peccastis, per vos erubescatis. Erubescentia enim ipsa partem habet remissionis. Ex misericordia enim hoc praecepit Dominus, ut nemo poeniteret in occulto. In hoc enim quod per seipsum dicit sacerdoti, et erubescentiam vincit, timore Dei offensi fit venia criminis. Fit enim veniale per confessionem quod criminale erat in operatione, et si non statim purgatur, fit tamen veniale quod commiserat mortale. Multum enim satisfactionis obtulit, qui crubescentiae dominans, nihil eorum quae commisit, nuntio Dei negavit. Deus enim qui misericors et justus est, sicut servat misericordiam in justitia, ita et justitiam in misericordia. Opus enim misericordiae est peccanti peccata dimittere; sed oportet ut justus misereatur juste. Considerat enim si dignus est, non dico justitia, sed et misericordia. Justitia enim sola damnat, sed dignus est misericordia qui spirituali labore quaerit gratiam. Laborat enim mens patiendo erubescentiam. Et quoniam verecundia magna est poena, qui erubescit pro Christo fit dignus misericordia. Unde patet quia quanto pluribus confitebitur in spe veniae turpitudinem criminis, tanto facilius consequetur gratiam remissionis. Ipsi enim sacerdotes plus possunt proficere, plus confitentibus parcere. Item Leo papa, de Poen., dist. 1: Quamvis plenitudo fidei videatur esse laudabilis, quae propter Dei timorem apud homines erubescere non veretur; tamen quia non omnium sunt hujuscemodi peccata, ut ea qui poenitentiam poscunt, non timeant publicari, removeatur improbabilis consuetudo, ne multi a poenitentiae remediis arceantur, dum aut erubescunt, aut timent inimicis sua facta reserare, quibus possunt legum percelli constitutione. Sufficit enim confessio, quae primum Deo offertur, et tunc etiam sacerdoti, qui pro delictis poenitentium precator accedit. Tunc enim plures ad poenitentiam poterunt provocari, si populi auribus non publicetur conscientia confitentis. Ex his aliisque pluribus indubitanter ostenditur oportere Deo primum, et deinde sacerdoti offerri confessionem; nec aliter posse perveniri ad ingressum paradisi, si adsit facultas.
 
 ### De tertio articulo, sicilicet, an sufficiat confiteri laico.
 
 
-[0883] {#pl.192.0883}
+[883] {#pl.192.883}
 De tertio articulo, sicilicet, an sufficiat confiteri laico.
 5. Nunc priusquam praemissis auctoritatibus quae his contradicere videntur respondeamus, tertiam quaestionem intueamur. Quod enim secunda quaestio continebat, scilicet, an sine confessione et judicio sacerdotis soli Deo confiteri sufficeret, expeditum est; et certificatum praemissis testimoniis, quod non sufficit confiteri Deo sine sacerdote, nec est vere humilis et poenitens, si non desiderat et requirit sacerdotis judicium. Sed numquid aeque valet alicui confiteri socio vel proximo suo, saltem cum deest sacerdos? Sane ad hoc potest dici quod sacerdotis examen requirendum est studiose, quia sacerdotibus concessit Deus potestatem ligandi atque solvendi; et ideo quibus ipsi dimittunt, et Deus dimittit. Si tamen defuerit sacerdos, proximo vel socio est facienda confessio. Sed curet quisque sacerdotem quaerere, qui sciat ligare et solvere. Talem enim esse oportet, qui aliorum crimina dijudicat. Unde Aug., lib. de vera et falsa Poenitentia, cap. 10: Qui vult confiteri peccata ut inveniat gratiam, quaerat sacerdotem qui sciat ligare et solvere, ne cum negligens circa se extiterit, negligatur ab eo, qui eum misericorditer monet et petit; ne ambo in foveam cadant, quam stultus evitare noluit. Tanta itaque vis confessionis est, ut si deest sacerdos, confiteatur proximo. Saepe enim contingit quod poenitens non potest verecundari coram sacerdote, quem desideranti nec tempus, nec locus offert. Etsi ille cui confitebitur potestatem non habeat solvendi, fit tamen dignus venia ex sacerdotis desiderio, qui crimen confitetur socio. Mundati enim sunt leprosi, dum ibant ora vel se ostendere sacerdotibus, antequam ad eos pervenirent. Unde patet Deum ad cor inspicere, dum ex necessitate prohibetur ad sacerdotes pervenire. Unde Aug., ibidem: Saepe quidem quaerunt eos sani et laeti; sed dum quaerunt, antequam perveniant, moriuntur. Sed misericordia Dei ubique est, qui et justis parcere novit, etsi non tam cito, sicut si solverentur a sacerdote. Ibid. cap. 11: Qui ergo confitetur sacerdoti, omnino meliori quam potest confiteatur; et si peccatum occultum est, sufficiat referre in notitiam sacerdotis. Nam in resurrectione filiae archisynagogi puellae, pauci interfuerunt qui viderunt; nondum enim erat sepulta, nondum extra portam delata, nondum extra domum in notitiam portata. Intus resuscitavit quam intus invenit, relictis solis Petro et Jacobo et Joanne, et patre et matre puellae, in quibus figuraliter continentur sacerdotes Ecclesiae. Quos autem extra invenit, advertendum est quomodo suscitavit. Flebat enim turba post filium viduae; flevit Martha et Maria supplicantes pro fratre; flebat et turba Mariam secuta. In quo docemur, publice peccantibus non proprium, sed Ecclesiae sufficere meritum. Aug., ibid., cap. 12: Laboret ergo poenitens in Ecclesia esse et ad Ecclesiae unitatem tendere. Nisi enim unitas Ecclesiae succurrat, nisi quod deest peccatori sua oratione compleat, de manibus inimici non eripietur anima mortui. Credendum est enim quod omnes orationes et eleemosynae Ecclesiae et opera justitiae et misericordiae succurrant recognoscenti mortem suam ad conversionem. Ideoque nemo digne poenitere potest, quem non sustineat unitas Ecclesiae. Ideoque nemo petat sacerdotes per aliquam culpam ab unitate Ecclesiae divisos. Ex his satis aperitur et absolvitur praemissae quaestionis articulus. Quaerendus est sacerdos sapiens et discretus, qui cum potestate simul habeat judicium, qui si forte defuerit, confiteri debet socio. Beda vero, super Epist. Jacobi 5, inter confessionem venialium et mortalium distinguit super illum locum: Confitemini alterutrum peccata vestra. Ait enim: Coaequalibus quotidiana et levia, graviora vero sacerdoti pandamus, et quanto jusserit tempore purgare curemus, quia sine confessione emendationis, peccata nequeunt dimitti. Sed et graviora coaequalibus pandenda sunt, cum deest sacerdos, et urget periculum. Venialia vero, etiam sacerdotum oblata copia, licet confiteri coaequali, et sufficit, ut quibusdam placet, si tamen ex contemptu non praetermittatur sacerdos. Tutius est tamen et perfectius utriusque generis peccata sacerdotibus pandere, et consilium medicinae ab eis quaerere, quibus concessa est potestas ligandi et solvendi.
 
 ### Hic aperit qualiter supradictae auctoritates intelligendae sunt.
 
 
-[0884] {#pl.192.0884}
+[884] {#pl.192.884}
 Hic aperit qualiter supradictae auctoritates intelligendae sunt.
 6. Cum ergo ex his aliisque pluribus testimoniis perspicuum fiat et indubitabiliter constet peccata primum Deo, deinde sacerdoti esse confitenda, et, si ipse defuerit, etiam socio, illud Joan. Chrys. superius positum, de Poen., dist. 1, c. Quos aliquando, ad finem, non est ita intelligendum, ut liceat alicui, si tempus habeat, sacerdoti non confiteri; sed quia sufficit ubi crimen occultum est, soli Deo per sacerdotem dicere, et semel. Nec oportet publicari coram multis, quod occultum est. Quod notavit dicens: Non tibi dico ut te prodas in publicum. Sicut enim publica noxa publico eget remedio, ita et occulta secreta confessione et occulta satisfactione purgatur. Nec necesse est ut quod sacerdoti semel confessi sumus, iterum confiteamur; sed lingua cordis, non carnis, apud verum judicem id jugiter confiteri debemus. Unde idem Joan., ibid., c. Nunc autem, ait: Nunc autem si recorderis peccatorum tuorum, et frequenter ea in conspectu Dei pronunties, et pro eis depreceris, citius illa delebis. Si vero obliviscaris, tunc eorum recordaberis nolens, quando publicabuntur, et in conspectu omnium amicorum et inimicorum, sanctorumque angelorum proferentur. Ita etiam illud Ambrosii, de Poen., dist. 1, c. Lacrymae: Lacrymae lavant delictum quod voce pudor est confiteri, ad publicam poenitentiam referendum est. Ibi enim virtutem lacrymarum et confessionis ostendens, significare voluit quod lacrymae occultae et confessio secreta, sicut quae fit soli sacerdoti, lavant delictum quod pudet aliquem publice confiteri. Quod vero dicit se lacrymas Petri legisse, non satisfactionem vel confessionem, per hoc non excludit illa: multa enim facta sunt, quae scripta non sunt; et forte nondum facta erat institutio confessionis, quae modo Similiter et illud Prosperi: Si sui judices fiant, mutabunt aeterna supplicia; et illud: Facilius Deum placabunt sibi, qui aut propriis confessionibus crimen produnt, aut nescientibus aliis in se sententiam excommunicationis ferunt, ad publicam confessionem et satisfactionem referri oportet. Non enim solis sacerdotibus jus ligandi atque solvendi datum est, si cuique suo arbitrio se poena vel excommunicationis sententia ligare, et absque sacerdotali judicio seipsum Deo vel altari reconciliare licet, quod ecclesiasticae institutioni et consuetudini penitus repugnat. Potius ergo si publice peccasti, publice confitere te reum, et emenda. Si vero occulte deliquisti, etiam sic non taceas, nec tamen dico ut publices. Taciturnitas enim peccati ex superbia nascitur cordis. Ideo enim peccatum suum quis celat, ne reputetur foris qualem se jam divino conspectui exhibuit, quod ex fonte superbiae nascitur. Species enim superbiae est se velle justum videri qui peccator est; atque hypocrita convincitur qui instar primorum parentum vel tergiversatione verborum peccata sua levigare contendit, vel sicut Cain peccata sua reticendo supprimere quaerit. Ubi ergo superbia regnat et hypocrisis, humilitas locum non habet. Sine humilitate vero alicui veniam sperare non licet. Ubi est ergo taciturnitas confessionis, non est speranda venia criminis. Jam certissime liquet quam sit detestabile peccati silentium, et e converso quam sit necessaria confessio. Est enim confessio testimonium conscientiae Deum timentis. Qui enim timet judicium Dei, peccatum non erubescit confiteri. Perfectus timor solvit omnem pudorem; confessio peccati pudorem habet, et ipsa erubescentia est gravis poena. Ideoque jubemur confiteri peccata, ut erubescentiam patiamur pro poena, nam hoc ipsum pars est divini judicii. Si ergo quaeritur an confessio sit necessaria, cum in contritione jam deletum sit peccatum, dicimus quia quaedam punitio peccati est, sicut satisfactio operis. Per confessionem etiam intelligit sacerdos qualiter debeat judicare de crimine. Per eam quoque peccator fit humilior et cautior.
 
 ### DISTINCTIO XVIII. DE REMISSIONE SACERDOTIS.
 
 
-[0885] {#pl.192.0885}
+[885] {#pl.192.885}
 DISTINCTIO XVIII. DE REMISSIONE SACERDOTIS.
 1. Hic quaeri solet si peccatum omnino dimissum est a Deo per cordis contritionem, ex quo poenitens votum habuit confitendi, quid postea dimittatur ei a sacerdote. Video enim quo vinculo eum ligat, scilicet, temporalis poenae, sed non a quo eum absolvat. Et ideo quaero. Ante poenitudinem quippe cordis, anima rei maculam habet et foetorem peccati, atque aeternae ultionis vinculo ligata existit. Si vero ante confessionem per cordis contritionem Deus per seipsum sine ministerio sacerdotis et debitum omnino relaxat, et animam interius purgat a contagione et foetore peccati; quid ergo mundat, quid dimittit sacerdos? ubi sunt claves illae quas Dominus tradidit Petro et successoribus ejus, dicens, Matth. 16: Tibi dabo claves regni coelorum, etc. Quaecumque ligaveris super terram, erunt ligata et in coelo; et quaecumque solveris super terram, erunt soluta, etc. Luc. 5? Ut autem praemissa quaestio plenius explicari valeat, quasi altius ducto rete, de his clavibus et usu earum disseramus.
 
@@ -5460,7 +5459,7 @@ De clavibus.
 De usu clavium.
 
 
-[0886] {#pl.192.0886}
+[886] {#pl.192.886}
 3. Usus vero harum clavium multiplex est: discernere, scilicet, ligandos et solvendos, ac deinde ligare vel solvere. Qui enim, ut ait Gregor., indignos ligat vel solvit, propria potestate se privat, id est, dignum privatione se facit.
 
 ### Si sacerdos potest dimittere vel retinere peccata.
@@ -5470,7 +5469,7 @@ Si sacerdos potest dimittere vel retinere peccata.
 ### Quod sacerdotes etiam dimittunt, et tenent peccata, suo modo.
 
 
-[0887] {#pl.192.0887}
+[887] {#pl.192.887}
 Quod sacerdotes etiam dimittunt, et tenent peccata, suo modo.
 5. Nec ideo tamen negamus sacerdotibus concessam potestatem dimittendi et retinendi peccata, cum hoc Veritas in Evangelio aperte doceat Hinc August. ait, lib. de vera et falsa Poen., c. 10: Ecclesiae charitas, quae per Spiritum sanctum diffunditur in cordibus eorum qui participes sui sunt, peccata dimittit; eorum qui non sunt, tenet. Idem: Sacerdotes possunt confitentibus parcere: quibus enim remittunt remittit Deus. Lazarum enim de monumento suscitatum obtulit discipulis solvendum, per hoc ostendens potestatem solvendi concessam sacerdotibus. Dixit enim, Matth. 16: Quodcumque solveritis super terram, erit solutum et in coelo, etc.; hoc est: Ego Deus, et omnis coelestis curiae ordines, et omnes sancti in gloria mea laudant vobiscum et confirmant quos ligatis et solvitis. Non dixit quos putatis ligare et solvere; sed in quos exercetis opus justitiae vel misericordiae. Aliter autem, vel alia opera vestra in peccatores non cognosco. Idem, lib. de Bapt. parvul., l. 6: Cum veraciter ad Deum converso peccata dimittuntur, ab eis dimittuntur, quibus ipse veraci conversione conjungitur. Spiritus sanctus ea dimittit, qui datus est omnibus sanctis sibi charitate cohaerentibus, sive se noverint corporaliter, sive non. Similiter cum alicujus tenentur peccata, ab eis tenentur a quibus ille cordis pravitate disjungitur, sive notis corporaliter, sive ignotis. Omnes enim mali spiritualiter a bonis sejuncti sunt. Ecce, hic dicit peccata dimitti, vel teneri a sanctis viris, et tamen Spiritum sanctum ea dimittere dicit. Et quod majori consideratione dignum est, idem etiam dicit quod Deus per se vel per sanctos tantum dimittit peccata. Ait enim sic: Sacramentum gratiae dat Deus etiam per malos; ipsam vero gratiam non nisi per seipsum, vel per per sanctos suos. Et ideo remissionem peccatorum vel seipsum facit, vel per ipsius columbae membra, quibus ait: Si cui dimiseritis, dimittetur. Ecce quam varia a doctoribus traduntur super his; et in hac tanta varietate quid tenendum? Hoc sane dicere ac sentire possumus, quod solus Deus dimittit peccata et retinet; et tamen Ecclesiae contulit potestatem ligandi et solvendi, sed aliter ipse solvit vel ligat, aliter Ecclesia. Ipse enim per se tantum dimittit peccatum, qui et animam mundat ab interiori macula, et a debito aeternae mortis solvit.
 
@@ -5479,7 +5478,7 @@ Quomodo sacerdotes ligant vel solvunt a peccatis.
 6. Non autem hoc sacerdotibus concessit, quibus tamen tribuit potestatem solvendi et ligandi, id est, ostendendi homines ligatos vel solutos. Unde Dominus leprosum sanitati prius per se restituit, deinde ad sacerdotes misit, quorum judicio ostenderetur mundatus. Ita etiam Lazarum jam vivificatum obtulit discipulis solvendum. Quia etsi aliquis apud Deum sit solutus, non tamen in facie Ecclesiae solutus habetur, nisi per judicium sacerdotis. In solvendis ergo culpis vel retinendis, ita operatur sacerdos evangelicus et judicat, sicut olim legalis in illis qui contaminati erant lepra, quae peccatum signat. Unde Hieron. Comment. ad cap. 16 Matth., ubi Dominus ait Petro: Tibi dabo claves regni coelorum, et quodcumque ligaveris super terram, erit ligatum et in coelis; et quodcumque solveris super terram, erit solutum et in coelis: Hunc, inquit, locum quidam non intelligentes, aliquid sumunt de supercilio Pharisaeorum, ut damnare innoxios, vel solvere se putent noxios, cum apud Deum non sententia sacerdotum, sed reorum vita quaeratur. In Levitico se ostendere sacerdotibus jubentur leprosi, quos illi non faciunt leprosos vel mundos, sed discernunt qui mundi vel immundi sunt. Ita et hic aperte ostenditur quod non semper sequitur Deus Ecclesiae judicium, quae per surreptionem et ignorantiam interdum judicat, Deus autem semper judicat secundum veritatem. Et in remittendis vel in retinendis culpis id juris et officii habent evangelici sacerdotes, quod olim habebant sub lege legales in curandis leprosis. Hi ergo peccata dimittunt vel retinent, dum dimissa a Deo vel retenta judicant et ostendunt. Ponunt enim sacerdotes nomen Domini super filios Israel, sed ipse benedicit, ut legitur in Numeris. Hunc modum ligandi et solvendi Hieronymus supra notavit.
 
 
-[0888] {#pl.192.0888}
+[888] {#pl.192.888}
 7. Ligant quoque sacerdotes, dum satisfactionem Poenitentiae confitentibus imponunt. Solvunt, cum de ea aliquid dimittunt, vel per eam purgatos ad sacramentorum communionem admittunt, quem modum superius Leo papa notavit. Secundum hunc modum dicuntur etiam sacerdotes dimittere peccata vel retinere. Unde superius Aug., libro de vera et falsa Poen., cap. 10, dixit: Quibus remittunt, et remittit Deus, etc. Opus enim justitiae exercent in peccatores, cum eos justa poena ligant; opus misericordiae, dum de ea aliquid relaxant, vel sacramentorum communioni conciliant; alia opera in peccatores exercere nequeunt. Et notandum est quia quos satisfactione poenitentiae ligant, eo ipso a peccatis solutos ostendunt, quia non imponitur alicui satisfactio poenitentialis, nisi quem sacerdos vere poenitentem arbitratur. Aliis vero non imponunt; et eo ipso peccatum retineri a Deo judicant. Quod autem hoc ad claves pertineat August. ostendit dicens, in libro de Poenitentia: Frustrat claves Ecclesiae, qui sine arbitrio sacerdotis poenitentiam agit, si sine oris confessione criminis indulgentiam imprecatur. Est et alius modus ligandi et solvendi, qui per excommunicationem geritur, dum aliquis secundum canonicam disciplinam tertio vocatus ad emendationem manifesti delicti, et satisfacere vilipendens, sententia Ecclesiae a loco orationis, et sacramentorum communione, et fidelium consortio praescinditur, ut erubescat, et pudore sceleris conversus poeniteat, ut sic spiritus ejus salvus sit, 1 Cor. 5. Quod si poenitentiam profitens resipuerit, negatae communioni admittitur, et Ecclesiae reconciliatur. Haec est autem Ecclesiae anathematizatio; hanc poenam illis qui digne percelluntur, infligit, quia gratia Dei et protectio illius amplius subtrahitur, ac sibi ipsis relinquuntur, ut sit eis liberum ruere in interitum peccati, in quos etiam major diabolo saeviendi datur potestas. Orationes quoque Ecclesiae, et benedictionum ac meritorum suffragia, eis nequaquam suffragari putantur.
 
 ### Quomodo secundum hos modos intelligendum sit illud: Quodcumque solveritis, etc.
@@ -5489,7 +5488,7 @@ Quomodo secundum hos modos intelligendum sit illud: Quodcumque solveritis, etc.
 ### Quae sint interiores tenebrae et interior macula.
 
 
-[0889] {#pl.192.0889}
+[889] {#pl.192.889}
 Quae sint interiores tenebrae et interior macula.
 9. Hic quaeritur quae sit illa macula et quae sint illae tenebrae interiores a quibus Deus interius animam purgat, cum veram poenitentiam immittit. De tenebris et interiori caligine satis facile est et intelligere, et respondere. Cum enim quis mortaliter delinquit, et gratia virtutis privatur, si qua praecessit, et naturalium bonorum elisionem patitur. Unde et intellectus obtunditur, et totus homo interior obtenebratur; et ita quasi caligine quadam mens obvolvitur, quae caligo peccati poena est. Hanc vero Deus pellit, cum poenitentiam immittit, per quam perdita bona restituit, et vitiata reparat. Unde Propheta, psal. 147: Nebulam sicut cinerem spargit. Sed quae est macula peccati, a qua animam lavat? Ecce enim quis voluit facere homicidium, et patravit; quo patrato desinit tam velle, quam facere; nondum tamen vere et humiliter poenitet, nec confiteri proponit. Quae ergo remansit in anima illius macula? Mala voluntas quidem fuit macula illius animae; sed illa transiit. Macula etiam est, si poenitere contemnit; sed hoc est peccatum aliud a praecedenti. Quae ergo macula remansit, a qua ipse in Poenitentia purgatur? Polluta quidem est anima, quousque poeniteat, sicut erat, dum in ea prava erat voluntas. Sicut enim qui tangit morticinium vel aliud immundum, ita pollutus est post tactum quousque lavatur, sicut fuit dum tangeret; sic post actum peccati ita polluta remanet anima, sicut fuit in ipso actu peccati, quia ita est longe a Deo per dissimilitudinem, qui est vita et munditia mentis, sicut fuit dum peccatum ageret. Ipsa ergo dissimilitudo quae inest animae ex peccato, et est a Deo elongatio, animae macula intelligitur, a qua purgatur in Poenitentia. Hoc autem solus Deus facit, qui solus suscitat animam et illuminat; quod sacerdotes nequeunt, qui tamen medici sunt animarum. Unde Propheta, psal. 87: Numquid medici suscitabunt, et confitebuntur tibi? quod exponens Aug. ait: Boni doctores recte medici dicuntur, qui viventes curare ministerio possunt, sed non mortuos suscitare. Sola enim Dei gratia mortui reviviscunt.
 
@@ -5504,14 +5503,14 @@ Si alteram clavem omnes sacerdotes habeant, scilicet, potentiam ligandi et solve
 ### Aliorum sententia verior.
 
 
-[0890] {#pl.192.0890}
+[890] {#pl.192.890}
 Aliorum sententia verior.
 3. Aliis autem videtur, quod et mihi placere fateor, cunctis sacerdotibus hanc clavem dari, scilicet, ligandi et solvendi; sed non eam recte ac digne habent, nisi qui vitam et doctrinam apostolicam servant. Nec praemissae auctoritates malos sacerdotes hanc potestatem negant habere; sed illos solos digne ac recte hac potestate uti significant, qui praediti sunt vita et doctrina apostolica, quia soli ipsorum apostolorum imitatores digne recteque possunt ligare et solvere. Et per Dominum tantum vel per sanctos in quibus habitat Spiritus sanctus, digne et recte fit remissio vel retentio peccatorum. Fit tamen et per illos qui sancti non sunt, sed non digne vel recte. Dat enim Deus benedictionem digne poscenti, etiam per indignum ministrum. Quod vero hanc potestatem habeant omnes sacerdotes, Hieronym. testatur super illum locum Evangelii ubi Dominus dixit Petro, Matth. 16: Tibi dabo claves regni coelorum. Habent enim, inquit, eamdem judiciariam potestatem alii apostoli; habet et omnis Ecclesia in episcopis et presbyteris Sed ideo Petrus eam specialiter accepit, ut omnes intelligant quod quicumque ab unitate fidei et societate Ecclesiae se separaverit, nec a peccatis solvi, nec coelum potest ingredi. Item quod sacerdos, etiam si malus sit, gratiam tamen transfundit pro suae dignitatis officio, August. ostendit dicens, in lib. Quaest. de veteri Testam.: Dictum est a Domino in Numeris, cap. 6, ad Moysen et Aaron sacerdotes: Vos ponite nomen meum super filios Israel, et ego Dominus benedicam eos; ut gratiam traditam per ministerium ordinati transfundat hominibus, nec voluntas sacerdotum obesse vel prodesse possit, sed meritum benedictionem poscentis. Quanta autem sit dignitas sacerdotalis officii et ordinis, hinc advertamus. Dictum est, Joan. 11, de nequissimo Caipha inter caetera: Hoc autem a semetipso non dixit; sed cum esset pontifex anni illius, prophetavit; per quod ostenditur Spiritum gratiarum non personam sequi digni vel indigni, sed ordinem traditionis: ut quamvis aliquis boni meriti sit, non tamen possit benedicere nisi fuerit ordinatus, ut officii ministerium exhibeat. Dei autem est effectum tribuere benedictionis. Hinc evidenter ostenditur ordinem non privari potestate tribuendi gratiam ob ministri indignitatem. Huic tamen August. sententiae videtur obviare quod ait Esychius, super Levit. cap. 9, lib. 2. Sacerdotes, inquit, non propria virtute benedicunt; sed quia figuram Christi gerunt, et propter eum qui in ipsis est, plenitudinem benedictionis tribuunt; nec solum is qui sacerdotium sortitus est, sed quicumque Christum in seipso habet, et ejus figuram gerit, per conversationem bonam, sicut Moyses, idoneus est ut benedictionem praestet. Ecce hic habes, quod non solum sacerdos, sed omnis in quo Christus habitat, benedictionem praestat. Sed alia est benedictio quae solis sacerdotibus congruit, alia quae ab omnibus bonis communiter exhibetur. Denique illi sacerdotes, in quibus Christus habitat, benedictionis plenitudinem tribuere dicuntur, non quia soli illi transfundant gratiam, sed quia illi soli licite et digne id agunt. Nec subditos mala vita sacerdotis laedit, si bona faciunt quae ille dicit. Unde Gregorius: Multi, dum plus vitam sacerdotum quam suam discutiunt, in erroris foveam dilabuntur, minus considerantes quod non eos vita sacerdotum laederet, si humiliter bonis sacerdotum admonitionibus aurem accommodarent.
 
 ### De hoc quod scriptum est in Malachia: Maledicam benedictionibus vestris.
 
 
-[0891] {#pl.192.0891}
+[891] {#pl.192.891}
 De hoc quod scriptum est in Malachia: Maledicam benedictionibus vestris.
 4. Praemissae vero sententiae qua dicitur etiam per mali sacerdotis ministerium transfundi gratiam benedictionis videtur obviare quod Dominus per Malachiam prophetam, c. 2, malis sacerdotibus comminatur: Maledicam benedictionibus vestris. Et alibi, Ezech. 13: Vae his qui vivificant animas quae non vivunt, et mortificant animas quae non moriuntur! Si enim maledicit Dominus benedictionibus eorum, et si animae quas vivificant non vivunt, quomodo per eos gratia benedictionis transfunditur? Sed illud capitulum, Maledicam, etc., quidam referunt ad haereticos, qui ab Ecclesia praecisi sunt, et ad excommunicatos, quorum benedictiones fiunt maledictiones his qui eorum sequuntur errores. Illud vero alterum, scilicet, vivificant, etc., super omnes illos sacerdotes exponunt, qui absque clave scientiae et forma bonae vitae praesumunt ligare vel solvere. Sed nullus officio sacerdotis uti debet, nisi immunis sit ab illis quae in aliis judicat; alioquin seipsum condemnat.
 
@@ -5522,14 +5521,14 @@ Qualis esse debet judex ecclesiasticus.
 ### DISTINCTIO XX. DE HIS QUI IN FINE POENITENT.
 
 
-[0892] {#pl.192.0892}
+[892] {#pl.192.892}
 DISTINCTIO XX. DE HIS QUI IN FINE POENITENT.
 1. Sciendum est etiam quod tempus poenitentiae est usque ad extremum articulum vitae; unde Leo papa, de Poen., dist. 7: Nemo est desperandus, dum in hoc corpore constitutus est: quia nonnunquam quod diffidentia aetatis differtur, consilio maturiore perficitur. Aug. tamen de poenitentiam differentibus ita scribit: Si quis positus in ultima necessitate voluerit accipere Poenitentiam, et si accipit et mox reconciliatur, et hinc vadit, fateor vobis, non illi negamus quod petit; sed non praesumimus quia bene hinc exit. Si securus hinc exierit, ego nescio. Poenitentiam dare possumus, securitatem non. Numquid dico, damnabitur? Sed nec dico liberabitur. Vis ergo dubio liberari? age poenitentiam dum sanus es. Si sic agis, dico tibi quia securus es, quia poenitentiam egisti eo tempore quo peccare potuisti. Si vis agere poenitentiam quando jam peccare non potes, peccata te dimiserunt, non tu illa. Item: Duae res sunt: aut ignoscitur tibi, aut non ignoscitur; quid horum tibi sit futurum nescio. Ergo tene certum, et dimitte incertum. Sed quare hoc dixit Aug., cum poenitentia quae in fine agitur, in psalmo 140 appelletur sacrificium vespertinum, quod erat acceptabilius in lege; et cum in quacumque die invocetur Deus, adsit; et quacumque hora ingemuerit, et conversus fuerit peccator, vita vivet, et non morietur? Sed illa dixit Aug., propter illos qui poenitentiam usque in finem vitae protrahunt; et tunc non ex Dei amore videntur poenitere, sed timore mortis, quasi ex necessitate. Unde idem, lib. de Poenit. vera et falsa, cap. 17, quasi aperiens quare superiora dixerit, ait: Nullus expectet quando peccare non potest. Arbitrii enim libertatem quaerit Deus, ut deleri possint commissa; non necessitatem, sed charitatem; non tantum timorem, quia non in solo timore vivit homo. Quem ergo sero poenitet, oportet non solum timere judicem, sed diligere; quia sine charitate nemo salvus esse potest. Non ergo tantum timeat poenam, qui poenitet, sed anxietur pro gloria. Quae conversio si contigerit alicui etiam in fine, desperandum non est de ejus remissione. Sed quoniam vix vel raro est tam justa conversio, timendum est de poenitente sero, maxime cum filii quos illicite dilexit, sint praesentes, uxor et mundus ad se vocet. Multos solet serotina poenitentia decipere. Sed quoniam Deus semper potens est, semper etiam in morte juvare valet, quibus placet. Cum ergo opus sit non hominis, sed Dei, fructifera poenitentia, inspirare eam potest quandoque vult sua misericordia, et remunerare ex misericordia, quos damnare potest ex justitia. Sed quoniam multa sunt quae impediunt, et languentem retrahunt, periculosum est, et interitui vicinum, ad mortem protrahere poenitentiae remedium. Sed magnum est, cui Deus tunc inspirat (si quis est) veram poenitentiam. Sed si etiam sic conversus vita vivat, et non moriatur, non promittimus quod evadat omnem poenam. Nam prius purgandus est igne purgationis, qui in aliud seculum distulit fructum conversionis, juxta August., ibidem, cap. 18. Hic autem ignis, etsi aeternus non sit, miro tamen modo gravis est; excellit enim omnem poenam, quam unquam passus sit aliquis in hac vita. Nunquam in carne tanta inventa est poena, licet mirabilia martyres passi sint tormenta, et multi nequiter tanta saepe sustinuerunt supplicia. Ex his satis ostenditur quam periculosum sit differre poenitentiam usque in finem vitae. Si tamen etiam tunc vera habeatur poenitentia, hominem liberat, et vitam mortuo impetrat; non sic tamen ut nullam sentiat poenam, nisi forte tanta sit vehementia gemitus et contritionis, quae sufficiat ad delicti punitionem. Licet ergo sit difficile ut tunc sit vera poenitentia quae tam sera venit, quando cruciatus membra ligat et dolor sensum opprimit, ut vix homo aliquid cogitare valeat, melior est tamen sera quam nulla. Poenitentia enim etsi in extremo vitae hiatu advenit, sanat et liberat. Multum sera fuit latronis poenitentia; sed non fuit sera indulgentia. Sed licet latro veniam meruisset in fine de omni crimine, non tamen dedit baptizatis peccandi et perseverandi auctoritatem.
 
 ### De his qui hic poenitentiam non complent.
 
 
-[0893] {#pl.192.0893}
+[893] {#pl.192.893}
 De his qui hic poenitentiam non complent.
 2. Si vero quaeritur de illis qui in hac vita poenitentiam non complent, utrum transituri sint per ignem purgatorii, ut ibi compleant quod hic minus fecerunt, idem dicimus de istis esse sentiendum, et de his qui in extremis poenitent. Si enim tanta fuerit cordis contritio et delicti exprobratio, ut sufficiat ad puniendum peccatum, liberi ab aliis poenis transeunt ad vitam, etsi inexpleta fuerat poenitentia, quia perfecte poenituerunt, et ingemuerunt corde. Qui vero non adeo conteruntur corde et ingemiscunt pro peccato, si ante expletionem poenitentiae discesserint, ignem purgatorium sentient, et gravius punientur quam si hic implessent poenitentiam. Horrendum est enim incidere in manus Dei viventis, Hebr 10. Deus enim cum sit misericors et justus, ex misericordia poenitenti ignoscit, non reservans peccatum ad poenam aeternam. Ex justitia vero impunitum non dimittit delictum. Aut enim punit homo, aut Deus. Homo autem punit poenitendo, Deus autem poenam exigendo. Et est poenitentia interior, et exterior. Si ergo interior poenitudo fuerit tanta ut sit sufficiens ultio peccati, Deus qui hoc novit, ab illo qui taliter poenitet, ulterius poenam non exigit. Si vero interior poenitudo non sufficit in vindictam peccati, nec exterior poenitentia impletur, Deus qui modos et mensuras peccatorum et poenarum novit, addit poenam sufficientem. Studeat ergo quisque sic delicta corrigere, ut post mortem non oporteat poenam tolerare. Aug., de vera et falsa Poenitentia, cap. 18: Quaedam enim peccata mortalia, in poenitentia sunt venalia; non tamen mox sanantur. Saepe enim infirmus moreretur, si non medicaretur; non tamen statim medicatus sanatur. Languet post victurus, qui prius erat moriturus. Qui autem impoenitens moritur, omnino moritur, et aeternaliter cruciatur. Si enim semper viveret, semper peccaret.
 
@@ -5540,7 +5539,7 @@ De illo cui sacerdos indiscretus injungit parvam poenitentiam.
 ### Quod morientibus non sit imponenda satisfactio, sed innotescenda.
 
 
-[0894] {#pl.192.0894}
+[894] {#pl.192.894}
 Quod morientibus non sit imponenda satisfactio, sed innotescenda.
 4. Solet etiam quaeri utrum satisfactionis lex morituris sit imponenda. De quo Theodorus Cantuariens. episcopus in Poenitentiali suo sic ait, 26, q. 7: Ab infirmis in periculo mortis positis, pura inquirenda est confessio peccatorum; non tamen est illis imponenda quantitas poenitentiae, sed innotescenda, et cum amicorum orationibus, et eleemosynarum largitionibus, pondus poenitentiae sublevandum, si forte migraverint. Si vero convaluerint, poenitentiae modum a sacerdote impositum diligenter observent. Aliis vero, pro qualitate peccati, poenitentia decernenda est praesidentium arbitrio. Unde Leo papa, 26, q. 7: Tempora poenitudinis habita moderatione constituenda sunt tuo judicio, prout conversorum animos perspexeris esse devotos. Pariter etiam habere debes aetatis senilis intuitum, et respicere periculorum quorumcumque, vel aegritudinum necessitates.
 
@@ -5555,7 +5554,7 @@ Quod presbyter non reconciliet inconsulto episcopo, nisi necessitate cogente.
 ### An oblatio ejus sit recipienda, qui currens ad poenitentiam praevenitur morte.
 
 
-[0895] {#pl.192.0895}
+[895] {#pl.192.895}
 An oblatio ejus sit recipienda, qui currens ad poenitentiam praevenitur morte.
 7. Si autem quaeritur de illo qui ad poenitentiam festinans sacerdotem invenire non potuit, et ita decessit; utrum oblatio ejus sit recipienda, dicimus quia est. Unde in Apanensi concilio, 26, q. 6: Si aliquis fuerit mortuus qui non sit confessus, et testimonium habet bonum, et non poterat venire ad sacerdotem, sed praeoccupavit eum mors in domo vel in via, faciant pro eo parentes ejus oblationem ad altare, et dent redemptionem pro captivis.
 
@@ -5570,7 +5569,7 @@ Quod alii citius, alii tardius purgantur in igne.
 ### Oppositio.
 
 
-[0896] {#pl.192.0896}
+[896] {#pl.192.896}
 Oppositio.
 3. Hic objici potest: Si per lignum, foenum, stipulam, venialia intelliguntur peccata, et nullus adeo perfectus est qui venialiter non peccet, ergo qui aedificant aurum, argentum et lapidem pretiosum, aedificant etiam lignum, foenum, stipulam; ergo per ignem transibunt. Ad quod dicimus, quia non omnis qui venialiter peccat, lignum, foenum, stipulam aedificat; sicut e converso non omnis qui contemplatur Deum, et diligit proximum, et opera bona facit, aedificat aurum, argentum, lapidem pretiosum. Et tamen in auro intelligitur contemplatio Dei, in argento dilectio proximi, in lapide pretioso bona opera. Sed illi qui aedificant lignum, foenum, stipulam, Deum contemplantur, et proximum diligunt, et opera bona faciunt; nec tamen aedificant aurum, argentum, et lapidem pretiosum. Haec enim aedificat, qui sic illa tria facit, ut cogitet quae sunt Dei, et quomodo placeat Deo, non mundo. Lignum vero, et foenum, et stipula, accipi possunt secularium rerum, quamvis licite concessarum, tales cupiditates, ut amitti sine animi dolore non possint. Haec ergo aedificat is qui cogitat quae mundi sunt, quomodo placeat mundo; qui circa divitias suas quodam carnali affectu tenetur, et tamen ex eis multa beneficia facit, nec pro eis aliquid fraudis vel rapinae molitur. Ex his ergo patet quod non idem homo simul haec et illa aedificat. Illa enim aedificatio perfectorum tantum est, qui non cogitant placere mundo, sed tantum Deo; qui etsi venialiter aliquando peccant, fervore charitatis ita absumitur in eis peccatum, sicut gutta aquae in camino ignis; et ideo nunquam secum portant cremabilia. Haec autem inferior aedificatio minorum est, qui non tantum Deo, sed etiam mundo, placere cogitant, Deum tamen praeponunt. Si vero mundum praeponerent, non superaedificarent, sed destruerent fundamentum. Affectiones ergo carnales quibus dediti sunt domibus, conjugibus, possessionibus, ita ut nihil praeponant Christo, illis tribus significantur; quae in mentes perfectorum non cadunt, etsi alia venialia admittant. In cordibus vero minorum interdum durant usque in finem, qui cum talibus aedificiis transeunt, sed dissolvuntur in igne. Ipsi vero merito fundamenti salvi erunt, gravissimam tamen poenam sentient. Ex quo apparet quantam hic misericordiam exhibet Deus, et quantam ibi exerceat severitatem, cum pro eodem peccato multo gravius ibi puniat, quam hic. (Aug. in Enchir. Idem de Fide et Operibus, cap. 16.)
 
@@ -5581,7 +5580,7 @@ Opinio quorumdam cum objectione.
 ### De generali confessione, quid prosit.
 
 
-[0897] {#pl.192.0897}
+[897] {#pl.192.897}
 De generali confessione, quid prosit.
 5. Post haec considerandum est quid prosit confessio illa, ubi singula peccata quae quisque fecit, non exprimuntur. Sane dici potest quod omnia criminalia semel saltem oportet in confessione exprimi, nisi aliqua a mente exciderint. Sed quia nemo delicta intelligit omnia, generaliter saltem ea confitere, quorum memoriam non habes, et sic nihil celasti de sceleribus tuis. Venialia vero, ut ait August. in resp. 5, contra Pelag., quia innumerabilia sunt, sufficit generaliter confiteri, nisi aliqua sint frequenter iterata; perfectius est tamen etiam illa exprimere si vales. Ideoque quotidie generaliter fit confessio in Ecclesia, pro venialibus, scilicet, peccatis, quae quotidie admittimus, et pro illis mortiferis quorum notitiam non habemus. Unde August.: Veritatem dicit Deo poenitens, quando nihil illi de commissis sceleribus scelat; non quod et si voluntate celaverit, Deus, ignoret, sed veritatem sibi dici vult ab eo, ut veniam consequatur. Si vero mente aliqua exciderint, confitetur veritatem Deo, cum generaliter dixerit: Deus, qui nosti occulta cordis, et opera mea et delicta a te non sunt abscondita, quibus veniam largiaris precor; et haec est veritas confitentis, quam diligit Deus. Unde psalm. 50: Ecce enim veritatem dilexisti, hic insinuatur quod generalis confessio etiam mortalia delet, quorum intelligentia non habetur.
 
@@ -5600,7 +5599,7 @@ DISTINCTIO XXII. SI PECCATA DIMISSA REDEANT.
 ### Aliorum sententia.
 
 
-[0898] {#pl.192.0898}
+[898] {#pl.192.898}
 Aliorum sententia.
 2. Sed quia absonum videtur ut peccata dimissa iterum imputentur, placet quibusdam neminem pro peccatis semel dimissis iterum a Deo puniri; sed ideo dicuntur dimissa redire et imputari, quia propter ingratitudinem ita reus et peccator constituitur, ut ante fuerat. Sic enim quod dimissum fuerat dicitur exigi, quia remissionis perceptae ingratus, ita reus fit ut ante fuerat. Utrique parti quaestionis probati favent doctores. Ideoque alicui parti non praejudicans, studioso lectori judicium relinquo, addens mihi tutum fore ac saluti propinquum, sub mensa dominorum micas edere.
 
@@ -5611,7 +5610,7 @@ Quid sit hic sacramentum et res.
 ### DISTINCTIO XXIII. DE SACRAMENTO UNCTIONIS EXTREMAE.
 
 
-[0899] {#pl.192.0899}
+[899] {#pl.192.899}
 DISTINCTIO XXIII. DE SACRAMENTO UNCTIONIS EXTREMAE.
 1. Praeter praemissa, est etiam aliud sacramentum, scilicet, Unctio infirmorum, quae fit in extremis, oleo per episcopum consecrato. Et sunt tria genera unctionis: est enim unctio quae fit chrismate, quae dicitur principalis unctio, quia in ea principaliter Paracletus datur. Unde et propter abundantiam gratiae duos liquores mixtos habet, oleum scilicet et balsamum, oleum conscientiae, balsamum bonae famae. Chrisma vero Graece, unctio Latine dicitur. Nec tamen omne oleum ad Unctionem sanctificatum chrisma vocatur, sed illud solum quod miscetur cum balsamo, quo capita regum et pontificum unguntur, quo etiam baptizatos sacerdos ungit in vertice, et Pontifex per impositionem manus confirmandos ungit in fronte. Est et alia unctio qua catechumeni et neophyti unguntur in pectore et inter scapulas, in perceptione Baptismi. Tertia vero unctio est quae dicitur oleum infirmorum; de qua nunc agitur.
 
@@ -5626,7 +5625,7 @@ De iteratione hujus sacramenti.
 ### DISTINCTIO XXIV. DE ORDINIBUS ECCLESIASTICIS.
 
 
-[0900] {#pl.192.0900}
+[900] {#pl.192.900}
 DISTINCTIO XXIV. DE ORDINIBUS ECCLESIASTICIS.
 1. Nunc ad considerationem sacrae ordinationis accedamus. Septem sunt spiritualium officiorum gradus sive ordines, sicut ex sanctorum Patrum dictis aperte traditur, et capitis nostri, scilicet, Jesu Christi exemplo monstratur, qui omnium officia in semetipso exhibuit, et corpori suo quod est Ecclesia, eosdem ordines observandos reliquit. Septem autem sunt, propter septiformem gratiam sancti Spiritus, cujus qui non sunt participes ad gradus ecclesiasticos indigne accedunt. Illi vero in quorum mentibus diffusa est septiformis gratia Spiritus sancti, cum ad ecclesiasticos ordines accedunt, in ipsa spiritualis gradus promotione ampliorem gratiam percipere creduntur. (Hugo, lib. 2, c. 3, 4.)
 
@@ -5637,7 +5636,7 @@ Quales assumendi sunt ad clerum.
 ### De ostiariis.
 
 
-[0901] {#pl.192.0901}
+[901] {#pl.192.901}
 De ostiariis.
 3. Ostiarii iidem et janitores sunt, qui in veteri Testamento electi sunt ad custodiam templi, ut non ingrederetur in illud immundus. Dicti autem ostiarii, eo quod praesint ostiis templi. Ipsi enim tenentes clavem, omnia intus et extra custodiunt, atque inter bonos et malos habentes judicium, dignos recipiunt, indignos respuunt. Unde et eis, cum ordinantur, claves Ecclesiae dantur ab episcopo, et dicitur eis, de Cons., dist. 23, cap. Ostiarius: Sic agite tanquam rationem Deo reddituri pro rebus quae clavibus istis recluduntur. Hoc officium Dominus in sua persona suscepit, quando, flagello de funiculis facto, vendentes et ementes ejecit de templo. Ipse enim se ostiarium significans dicit, Joan. 10: Ego sum ostium; per me si quis introierit, salvabitur, et ingredietur, et egredietur, et pascua inveniet.
 
@@ -5648,7 +5647,7 @@ De lectoribus.
 ### De exorcistis.
 
 
-[0902] {#pl.192.0902}
+[902] {#pl.192.902}
 De exorcistis.
 5. Tertius est ordo exorcistarum. Exorcistae autem ex Graeco in Latinum adjurantes vel increpantes vocantur. Invocant enim super catechumenos, et super eos qui habent spiritum immundum, nomen Domini, adjurantes per eum ut egrediatur ab eis. Ad exorcistam pertinet exorcismos memoriter retinere, manusque super energumenos et catechumenos in exorcizando imponere. Debet autem habere spiritum mundum, qui spiritibus immundis imperat; et malignum expellere de corde suo, quem expellit de corpore alieno; ne medicina quam alii facit, sibi non prosit, et dicatur ei: Medice, cura teipsum, Luc. 4. Hi, cum ordinantur, accipiunt de manu episcopi librum exorcismorum; et dicitur eis, dist. 13, c. Exorcista: Accipite, et habetote potestatem imponendi manus super energumenos, vel catechumenos. Hoc officio usus est Dominus, quando saliva sua tetigit aures et linguam surdi et muti, dicens, Marc. 7: Ephphetha, quod est, adaperire; per hoc docens nos spiritualiter debere aperire aures praecordiorum hominum ad intelligendum, et ora ad confitendum, ut, pulso daemone, Spiritus sanctum vas suum recipiat. Hoc etiam officio usus est Christus, cum daemoniacos multos sanavit. Hic ordo a Salomone videtur descendisse, qui quemdam modum exorcizandi invenit, quo daemones adjurati ex obsessis corporibus pellebantur. Huic officio mancipati exorcistae vocati sunt. De quibus Christus in Evangelio, Matth. 12: Si ego in Beelzebub ejicio daemonia, filii vestri, scilicet exorcistae, in quo ejiciunt? (Isid., dist. 21, c. Cleros. Dist. 25, c. Perlectis.)
 
@@ -5663,7 +5662,7 @@ De subdiaconis. (Isid., ibid.)
 ### De diaconis.
 
 
-[0903] {#pl.192.0903}
+[903] {#pl.192.903}
 De diaconis.
 8. Diaconorum ordo sextum tenet locum, propter senarii perfectionem. Hic ordo in veteri Testamento a tribu Levi nomen accepit vel traxit. Dicuntur enim et levitae. Praecipit quippe Dominus Moysi ut post ordinationem Aaron et filiorum ejus, prorsus tribus Levi ad divini cultus ministeria ordinaretur et consecraretur Domino; et serviret pro Israel coram Aaron et filiis ejus in tabernaculo; ipsique gestarent arcam et tabernaculum, et omnia vasa ejus; et in circuitu tabernaculi excubarent, et in transportando tabernaculo ipsi deponerent, rursumque componerent (Hug. ibid., c. 15) . A viginti quoque annis et supra jussi sunt servire in tabernaculo, quam regulam in novo Testamento sancti Patres constituerunt, quia haec aetas ad onera ferenda est robusta. Levitae ergo ex nomine auctoris vocati sunt. De Levi enim Levitae exorti sunt, a quibus in templo mystici sacramenti mysteria explebantur. Hi Graece diacones, Latine ministri dicuntur, quia sicut in sacerdote consecratio, ita et in diacono ministerii dispensatio habetur. Ad diaconum pertinet assistere sacerdotibus, et ministrare in omnibus quae aguntur in sacramentis Christi, scilicet, in Baptismo, in Chrismate, in patena, et calice, oblationes quoque inferre et disponere in altari; componere etiam mensam Domini, et vestire; crucem ferre, et praedicare Evangelium et Epistolam ad populum. Nam sicut lectoribus vetus Testamentum, ita diaconibus novum praedicare praeceptum est. Ad ipsum etiam pertinet officium precum, et recitatio catechumenorum nominum. Ipse praemonet aures habere ad Dominum; ipse donat pacem et ipse annuntiat. Quod autem huic ordini a Moyse statutum est, hoc etiam in novo Testamento repraesentatur, cum diacono super laevum humerum stola ponitur, et casula in diebus jejunii complicatur; quia quidquid laboris et sustinentiae in hac vita toleratur, quasi in laeva portatur, donec in dextera, id est, in aeternitate, requies habeatur (Isid., 7 Etym., dist. 21, c. Cleros; dist. 25, c. Perlectis) . Hic ordo ab apostolis celebratus est, quando, ut legitur in Actibus apostolorum, septem viros plenos Spiritu sancto ad hoc officium elegerunt, et oratione praemissa manus eis imposuerunt. Unde et consuetudo inolevit, ut in omni matrice ecclesia septem diacones circa Christi aram, quasi septem columnae, assistant. II sunt septem angeli tuba canentes in Apocalypsi, qui quales esse debeant Apostolus docet Timotheo scribens. Hi cum ordinantur, solus episcopus eis manum imponit, quia ad ministerium applicantur. Ponit eis orarium, id est stolam, super laevum humerum, ut per hoc intelligant se accepisse jugum Domini suave; quo ad sinistram pertinentia, divino timori subjiciant. accipiunt et textum Evangelii, ut intelligant se esse praecones Evangelii Christi. Hi autem antequam ordinentur, probentur, ut docet Apostolus, et sic ministrent, nullum crimen habentes. Hoc officio usus est Christus, quando post coenam sacramentum carnis et sanguinis discipulis dispensavit, et quando apostolos dormientes ad rationem excitavit dicens, Matth. 26: Vigilate et orate, ut non intretis in tentationem. (Isid., ibid., dist. 21.)
 
@@ -5671,7 +5670,7 @@ De diaconis.
 De presbyteris.
 
 
-[0904] {#pl.192.0904}
+[904] {#pl.192.904}
 9. Septimus est ordo presbyterorum. Presbyter Graece, senior interpretatur Latine. Non modo pro aetate vel decrepita senectute, sed propter honorem et dignitatem quam acceperunt, presbyteri nominantur; qui morum prudentia et maturitate conversationis praecellere debent in populo. Unde scriptum est: Senectus venerabilis est, non diuturna, nec annorum numero computata. Cani enim sunt sensus hominis, et aetas senectutis vita immaculata. Ideo autem etiam presbyteri sacerdotes vocantur, quia sacrum dant; qui, licet sint sacerdotes, tamen pontificatus apicem non habent sicut episcopi, quia ipsi nec chrismate frontem signant, nec Paracletum dant, quod solis deberi episcopis lectio Actuum apostolorum demonstrat. Unde et apud veteres iidem episcopi et presbyteri fuerunt, quia illud est nomen dignitatis, non aetatis. Sacerdos nomen habet compositum ex Graeco et Latino, quod est sacrum dans, sive sacer dux. Sicut enim rex a regendo, ita sacerdos a sacrando dictus est; consecrat enim et sanctificat. Antistes vero sacerdos dictus est ab eo quod ante stat, primus enim est in ordine Ecclesiae. Ad presbyterum autem pertinet sacramentum corporis et sanguinis Domini in altari Dei conficere, orationes dicere, et dona Dei benedicere; qui cum ordinantur, inunguntur eis manus, ut intelligant se accepisse gratiam consecrandi, et charitatis opera debere extendere ad omnes: accipiunt et stolam, quae utrumque tenet latus, quia debent esse muniti armis justitiae contra adversa et prospera. Accipiunt etiam calicem cum vino, et patenam cum hostiis, ut per hoc sciant se accepisse potestatem placabiles Deo hostias offerendi (Isid., ibid.) . Hic ordo a filiis Aaron sumpsit initium. Summos enim pontifices et minores sacerdotes instituit Deus per Moysen, qui ex praecepto Dei, Aaron in summum pontificem, filios vero ejus unxit in minores sacerdotes. Christus quoque duodecim elegit discipulos prius, quos et apostolos vocavit, quorum vicem gerunt in Ecclesia majores pontifices. Deinde alios septuaginta et duos discipulos designavit, quorum vicem in Ecclesia tenent presbyteri. Unus autem inter apostolos princeps extitit Petrus, cujus vicarius et successor est Pontifex summus, unde dicitur apostolicus, qui et papa vocatur, scilicet, pater patrum. Qualis autem eligi debeat presbyter, Apostolus scribens Timotheo ostendit, ubi nomine episcopi presbyterum significat. Hoc autem officio usus est Christus, cum seipsum in ara crucis obtulit, idem sacerdos et hostia, et quando post coenam panem et vinum in corpus suum et sanguinem commutavit. Ecce de septem Ecclesiae gradibus breviter elocuti, quid ad quemquam pertineat insinuavimus. Cumque omnes spirituales sint et sacri, excellenter tamen canones duos tantum sacros ordines appellari censent, diaconatus, scilicet, et presbyteratus; quia hos solos primitiva Ecclesia legitur habuisse, et de his solis praeceptum Apostoli habemus. Apostoli enim in singulis civitatibus episcopos et presbyteros ordinaverunt. Levitas etiam ab apostolis ordinatos legimus, quorum maximus fuit beatus Stephanus. Subdiaconos vero et acolytos procedente tempore Ecclesia sibi constituit.
 
 ### Quid sit quod hic dicitur ordo.
@@ -5685,7 +5684,7 @@ De nominibus dignitatum vel officii.
 ### De quadripartito ordine episcoporum.
 
 
-[0905] {#pl.192.0905}
+[905] {#pl.192.905}
 De quadripartito ordine episcoporum.
 12. Ordo autem episcoporum quadripartitus est, scilicet, in patriarchis, archiepiscopis, metropolitanis, et episcopis. Patriarcha Graece summus patrum interpretatur, quia primum, id est, apostolicum tenet locum, ut Romanus, Antiochenus, Alexandrinus, sed omnium summus est Romanus. Archiepiscopus, princeps episcoporum, archos enim Graece, Latine princeps dicitur, metropolitani autem a mensura civitatum dicuntur. Singulis enim provinciis et civitatibus praeeminent, quorum auctoritati et doctrinae caeteri sacerdotes subjecti sunt. Sollicitudo enim totius provinciae ipsis episcopis commissa est. Omnes autem superius designati ordines episcopi nuncupantur. Nota quod archiepiscoporum nomine, primates superius significasse videtur, et metropolitanorum, quos nunc archiepiscopos dicimus. Horum autem discretio a gentilibus introducta videtur, qui suos flamines, alios simpliciter flamines, alios archiflamines, alios protoflamines appellabant. Sacerdotes enim gentilium flamines dicebantur, qui habebant in capite pileum, in quo erat brevis virga, desuper habens aliquid lanae, quod cum per aestum ferre non possent, filum tantum in capite ligare coeperunt. Nudis enim capitibus eis insidere nefas erat. Unde a filo quo utebantur flamines dicti sunt, quasi filamines. Sed festis diebus filo deposito pileum imponebant pro sacerdotii eminentia. Vates a vi mentis appellati sunt, cujus significatio multiplex est. Modo enim sacerdotem, modo prophetam, modo poetam significat. Cantor vero vocatur, qui vocem modulatur in cantu. Hujus sunt duo genera: praecentor, et succentor. Praecentor qui vocem praemittit in cantu, succentor qui subsequenter canendo respondet. Concentor autem dicitur, quia consonat. Qui autem non consonat nec concinit, concentor non erit. His breviter tractatis admonendi sunt Christi ministri, quatenus sicut excellunt ordinis dignitate, ita praecellant vitae sanctitate, ut plebs eis commissa, eorumque disciplinis edocta, gratanter eis obediat, et eorum imitatione de die in diem proficiat, a quibus divina sacramenta percipiunt, et missarum solemnia audiunt. Missa autem dicitur, vel quia missa est hostia, cujus commemoratio fit in illo officio: unde dicitur: Ite missa est, id est: Sequimini hostiam quae missa est ad coelestia, tendentes post eam; vel quia missus coelestis venit ad consecrandum dominicum corpus, per quem ad altare coeleste defertur hostia. Unde et dicitur: Missa est.
 
@@ -5696,14 +5695,14 @@ DISTINCTIO XXV. DE ORDINATIS AB HAERETICIS.
 ### Auctoritates ponit quae videntur praemissis obviare.
 
 
-[0906] {#pl.192.0906}
+[906] {#pl.192.906}
 Auctoritates ponit quae videntur praemissis obviare.
 2. Contra autem alii sentire videntur quod ab haereticis etiam praecisis sacri ordines, sicut et Baptismus, tradi valeant; nec ab haereticis redeuntes, qui illic ordinati sunt et baptizati, iterum ordinandi sunt, sicut nec baptizandi. Unde Augustinus: De haereticis etiam damnatis quod quidam dicunt, Baptisma quod accepit non amittit, qui recedit ab Ecclesia, jus dandi quod accepit amittit, multis modis apparet inaniter dici: primo, quia nulla ostenditur causa cur ille qui illud Baptisma amittere non potest, jus dandi possit amittere. Utrumque enim sacramentum est, et quadam consecratione utrumque homini datur: illud cum baptizatur, et illud cum ordinatur. Ideo non licet in catholica Ecclesia utrumque iterari. Nam quando ex ipsa parte venientes, etiam praepositi, pro bono pacis correcto schismatis errore suscepti sunt, etsi visum est opus esse ut eadem officio gererent quae agebant, non sunt rursus ordinandi. Sed sicut Baptismus in eis, ita mansit Ordinatio integra, quia in praecisione fuerat vitium, quod in unitate pacis est correctum; non in sacramentis, quae ubicumque sunt. Et cum ipsi expedire videtur Ecclesiae, ut praepositi eorum venientes ad catholicam societatem, honores suos ibi non administrent, non eis tamen ipsa Ordinationis sacramenta detrahuntur, sed super eos manent. Ideoque non eis manus imponitur, ne non homini, sed ipsi sacramento, fiat Injuria. Sicut autem in Baptismo est jus, quod per eos dari possit, sic in Ordinatione jus dandi est: utrumque quidem ad perniciem suam. Sed aliud est non habere, aliud perniciose habere, aliud salubriter habere. Idem: De his qui ab Ecclesiae unitate separati sunt, nulla jam quaestio est quin habeant et dare possint; sed perniciose habent, pernicioseque dant, quia extra vinculum pacis sunt. Neutri sacramento facienda est injuria. Sicut non recte habet qui ab unitate recedit, sed tamen habet, et ideo redeunti non redditur, sic etiam non recte dat qui ab unitate recedit, et tamen dat; et ideo qui ab eo accipit, venienti ad unitatem non iteratur. Idem: Aliud est non habere aliquid, aliud est non jure habere, vel illicite usurpare. Non ergo ideo non sunt sacramenta Christi et Ecclesiae, quia eis illicite utantur non modo haeretici, sed etiam omnes impii; sed illi corrigendi sunt et puniendi, illa autem sunt agnoscenda et veneranda. Item Gregor.: Quod dicitis ut qui ordinatus est iterum ordinetur, valde ridiculosum est: ut enim baptizatus semel, iterum baptizari non debet, ita qui consecratus est semel, in eodem ordine non valet iterum consecrari. His aliisque auctoritatibus videtur asseri in omnibus impiis, etiam in haereticis praecisis et damnatis, Christi sacramenta permanere cum jure dandi. Possunt enim dare, sed perniciose; et quibus dederint, non sunt iterum ordinandi; quae praemissis ex opposito obviare videntur.
 
 ### Determinatio praemissae contradictionis auctoritatum.
 
 
-[0907] {#pl.192.0907}
+[907] {#pl.192.907}
 Determinatio praemissae contradictionis auctoritatum.
 3. Haec autem quidam ita determinant: dicunt enim haereticos accepta sacerdotali vel episcopali unctione ab Ecclesia recedentes, Baptismi quidem dandi jus retinere, sed non habere facultatem tribuendi sacros Ordines, consecrandi dominicum corpus, postquam praecisi et damnati sunt ab Ecclesia, sicut degradatus episcopus non habet potestatem largiendi sacros Ordines; facultatem tamen baptizandi non amisit. Quod vero August. ait, intelligunt dictum de haereticis, qui non sententia Ecclesiae, sed pravitate sensus sui a fidei veritate ac doctrinae unitate divisi sunt; qui licet tales sint, jus tamen ordinandi et consecrandi habent. Et qui ab eis ordinantur ante manifestam praecisionem, etiamsi cum eis aperte exierint, et sententia Ecclesiae damnati fuerint; tamen si redierint, iterum ordinandi non sunt. Et ubicumque legitur de ordinatis ab haereticis, quod servatis ordinibus ministrare valeant, vel iterum ordinandi non sint, de hujusmodi accipiendum dicunt. Nam postquam praecisi fuerint et damnati judicio Ecclesiae, jus ordinandi et consecrandi eis detractum asserunt, ut degradatis, vel excommunicatis. Alii vero dicunt sacramenta ab haereticis et praecisis secundum formam Ecclesiae celebrata, vera esse et rata, quia recedentes ab Ecclesia jus ordinandi et consecrandi non perdiderunt, et qui sic ab haereticis ordinantur, cum redeunt, iterum ordinandi non sunt. Quae vero ab haereticis aliter quam in Ecclesia fiunt, falsa sunt et inania; et qui a talibus ordinari videntur, non munus, sed vulnus accipiunt. Et secundum hanc differentiam varie de his loquuntur doctores. Quidam vero dicunt eadem sacramenta ab haereticis praecisis posse celebrari, quae a catholicis, si ab illis forma Ecclesiae servetur; et ab eis celebrata vera esse et rata, quantum ad se; quantum vero ad effectum falsa esse et inania, et in his qui male tractant, et in his qui male suscipiunt, ideo irrita et falsa, quia quod promittunt et conferre creduntur non tribuunt. Damnanda etiam dicuntur quia illicite dantibus vel accipientibus sunt in judicium. Polluta etiam dicuntur, non quantum ad se, sed propter indignam haereticorum tractationem. Ideo Gregor. communionem Arii vocat execrationem; et Innocentius Bonosii ordinationem, damnationem; non quod ita in se sint, sed quia male dantes vel accipientes tales facit. Sicut etiam Hieronym. sacrificia eorum panem luctus vocat; non quantum ad se, sed quantum ad effectum. Nonnulli vero tradunt illos haereticos qui in Ecclesia ordinati sunt, jus ordinandi et consecrandi, etiam cum separati fuerint, habere. Qui vero in schismate vel haeresi positi ab eis ordinati et inuncti fuerint, illo jure carent. Ideoque cum ordinare volunt, vulnus potius infligunt quam gratiam conferunt.
 
@@ -5718,7 +5717,7 @@ De his qui scienter a simoniacis ordinantur.
 ### De his qui dicunt se emere corporalia, non spiritualia.
 
 
-[0908] {#pl.192.0908}
+[908] {#pl.192.908}
 De his qui dicunt se emere corporalia, non spiritualia.
 6. Si vero aliqui objecerint, se non consecrationes emere, sed res ipsas quae ex consecratione proveniunt, penitus desipere probantur. Nam quisquis horum alterum vendit, sine quo alterum non habetur, neutrum vendere derelinquit. (Pascal., q. 3, cap. Si quis objecerit. )
 
@@ -5745,7 +5744,7 @@ De duplici institutione conjugii.
 ### Quando secundum praeceptum, et quando secundum indulgentiam, contractum sit conjugium.
 
 
-[0909] {#pl.192.0909}
+[909] {#pl.192.909}
 Quando secundum praeceptum, et quando secundum indulgentiam, contractum sit conjugium.
 3. Prima institutio habuit praeceptum, secunda indulgentiam. Didicimus enim ab Apostolo, humano generi propter vitandam fornicationem indultum esse conjugium. Indulgentia vero quia meliora non eligit, remedium habet, non praemium; a quo si quis declinaverit meretur exitiale judicium. Quod secundum indulgentiam conceditur, voluntarium est, non necessarium; alioquin transgressor esset, qui illud non faceret. Et potest sane intelligi illud sub praecepto dictum hominibus primis ante peccatum: Crescite et multiplicamini. Quo etiam post peccatum tenebantur, usquequo est facta multiplicatio; post quam secundum indulgentiam matrimonii contractus fuit. Ita enim post diluvium, quo universum pene humanum genus deletum est, secundum praeceptum dictum est filiis Noe: Crescite et multiplicamini. Multiplicato vero homine, secundum indulgentiam contractum est, non secundum imperium.
 
@@ -5764,7 +5763,7 @@ Cujus rei sacramentum sit conjugium.
 ### Qualiter intelligendum sit illud: Mulier illa non pertinet ad matrimonium, cum qua non est commixtic sexuum.
 
 
-[0910] {#pl.192.0910}
+[910] {#pl.192.910}
 Qualiter intelligendum sit illud: Mulier illa non pertinet ad matrimonium, cum qua non est commixtic sexuum.
 7. Inde est quod quidam doctorum dixerunt illam mulierem non pertinere ad matrimonium, quae non experitur carnalem copulam. Ait enim August., 27, q. 2, cap. Non est: Non dubium est illam mulierem non pertinere ad matrimonium, cum qua docetur non fuisse commixtio sexus. Item Leo papa, ibidem, cap. Cum societas: Cum societas nuptiarum ita a principio sit instituta, ut praeter commixtionem sexuum non habeat in se Christi et Ecclesiae sacramentum, non dubium est illam mulierem non pertinere ad matrimonium, in qua docetur non fuisse nuptiale mysterium. Item Augustinus: Non est perfectum conjugium sine commixtione sexuum. Hoc si secundum superficiem verborum acceperit, inducitur in errorem tantum, ut dicat sine carnali copula non posse contrahi matrimonium; et inter Mariam et Joseph non fuisse conjugium, vel non fuisse perfectum; quod nefas est sentire. Tanto enim sanctius fuit atque perfectius, quanto a carnali opere immunius. Sed superius posita, ea ratione dicta intelligendum est, non quin pertineat mulier illa ad matrimonium, cum qua non est permixtio sexuum; sed non pertinet ad matrimonium quod expressam et plenam tenet figuram conjunctionis Christi et Ecclesiae. Figurat enim illam unionem Christi et Ecclesiae, quae est in charitate, sed non illam quae est in naturae conformitate. Est ergo et in illo matrimonio typus conjunctionis Christi et Ecclesiae; sed illius tantum qua Ecclesia Christo charitate unitur; non illius qua per susceptionem carnis, capiti membra uniuntur. Nec ideo tamen minus sanctum est conjugium, quia, ut ait August., in lib de Bono conjugali, cap. 18, in nuptiis plus valet sanctitas sacramenti, quam fecunditas ventris. Est etiam conjugium signum spiritualis conjunctionis et dilectionis animorum, qua inter se conjuges uniri debent. Unde Apostolus ait, Ephes. 5: Viri, diligite uxores vestras ut corpora vestra.
 
@@ -5783,7 +5782,7 @@ De consensu qui efficit Conjugium.
 ### Auctoritatibus probat quod solus consensus facit Matrimonium.
 
 
-[0911] {#pl.192.0911}
+[911] {#pl.192.911}
 Auctoritatibus probat quod solus consensus facit Matrimonium.
 4. Quod autem consensus Matrimonium faciat, subditis probatur testimoniis. Ait enim Isidorus: Consensus facit Matrimonium. Item Nicolaus papa: Sufficiat solus secundum leges eorum consensus, de quorum conjunctionibus agitur; qui solus si forte in nuptiis defuerit, caetera etiam cum ipso coitu celebrata frustrantur. Item Joan. Chrysost., homilia 32 ad cap. 19 Matth.: Matrimonium quidem non facit coitus, sed voluntas; et ideo non solvit illud separatio corporis. Item Ambrosius, in expositione 2 in Matth: Non defloratio virginitatis facit Conjugium, sed pactio conjugalis. Ex his apparet quod consensus, id est, pactio conjugalis, Matrimonium faciat; et ex tunc Conjugium est, etiam si non praecessit vel secuta est copula carnalis.
 
@@ -5803,7 +5802,7 @@ Qua ratione nituntur.
 Quod conjugatus vel conjugata nequeant continentiam profiteri sine alterius consensu.
 
 
-[0912] {#pl.192.0912}
+[912] {#pl.192.912}
 8. Hoc autem conjugatis nullatenus licet. Non enim potest vir melioris vitae propositum sumere sine uxoris consensu, et e converso, unde Greg., 2, q. 2, cap. Sunt qui, scribens Theotistae patritiae: Sunt qui dicunt religionis gratia conjugia debere solvi. Verum sciendum est quia etsi hoc lex. humana concessit, tamen lex divina prohibuit. Si vero utrisque conveniat continentem vitam ducere, hoc quis audeat accusare? Sic enim multos sanctorum novimus cum suis conjugibus et prius continentem vitam duxisse, et post ad sanctae Ecclesiae regimina migrasse. Si vero continentiam quam vir appetit, mulier non sequitur, aut quam uxor appetit, vir recusat, conjugium dividi non potest, quia scriptum est, 1 Cor. 7: Mulier potestatem suae carnis non habet, sed vir. Similiter et vir potestatem suae carnis non habet, sed mulier. Idem, 27, q. 2, cap. Agathosa, et quatuor cap. sequentibus: Agathosa, latrix praesentium, questa est virum suum contra voluntatem suam in monasterium esse conversum. Quapropter experientiae tuae praecipimus ut diligenti inquisitione discutias, ne forte ejus voluntate conversus sit, vel ipsa mutare se promiserit. Et si hoc repereris, et illum in monasterio permanere provideas, et hanc sicut promisit, mutare vitam compellas. Si vero nihil horum est, nec quondam fornicationis crimen (propter quod licet uxorem dimittere) praedictam mulierem commisisse cognoveris; ne illius conversio uxoris relictae in seculo fieri possit perditionis occasio, volumus ut maritum suum illi, etiamsi jam tonsuratus est, reddere debeas, omni excusatione cessante, quia nisi fornicationis causa virum uxorem dimittere nulla ratio concedit. Postquam enim copulatione conjugii viri et mulieris unum corpus efficitur, non potest ex parte converti, et ex parte remanere in seculo. Item ex 80 synodo, 27, q. 2, cap. Si quis: Si quis conjugatus converti ad monasterium velit, non est recipiendus, nisi prius a conjuge castimoniam profitente fuerit absolutus. Tales ergo tunc sine culpa sequuntur Christum relicto seculo, si habent ex pari voluntate castitatis consensum. Item, si vir et uxor divertere pro sola religiosa inter se consenserint vita, nullatenus sine consensu episcopi fiat, ut ab eo singulariter proviso constituantur loco. Nam uxore nolente, vel altero illorum, etiam tali re matrimonium non solvitur. Item August., de adulterinis Conjugiis: Si abstines sine uxoris voluntate, tribuis ei fornicandi licentiam; et peccatum illius tuae imputabitur abstinentiae. Item Nicolaus papa, supra: Scripsit nobis Taberga regina, regia se velle dignitate vel maritali copula exui, et sola vita privata esse contentam desiderare. Cui scripsimus non hoc aliter fieri posse, nisi eamdem vitam vir ejus Lotharius elegerit. Ex his patet quod conjugati sine communi consensu monasterium eligere, continentiam profiteri, vel habitum religionis sumere non valent; et si fecerint, revocari debent. Sponsi vero possunt sine communi consensu monasterium eligere. Unde videtur inter sponsum et sponsam conjugium non esse. Ideoque asserunt a prima fide desponsationis conjuges appellari, non re praesentium, sed spe futurorum, quia ex fide quam ex desponsatione sibi invicem debent, postea efficiuntur conjuges. Praemissas autem auctoritates, quibus asseritur quod consensus matrimonium facit, ita intelligi volunt, ut consensus vel pactio conjugalis non ante coitum faciat matrimonium, sed in coitu. Sicut enim defloratio virginitatis non facit matrimonium, nisi praecedat pactio conjugalis, ita nec pactio conjugalis, antequam adsit copula carnalis. Ex pactione ergo conjugali sponsi et sponsae fiunt ante coitum; in coitu vere efficiuntur conjuges. Facit enim pactio conjugalis ut quae prius erat sponsa, in coitu fiat conjux.
 
 ### Responsio ad praedicta cum determinatione superiorum.
@@ -5813,7 +5812,7 @@ Responsio ad praedicta cum determinatione superiorum.
 ### Quomodo accipiatur sponsa in subditis capitulis.
 
 
-[0913] {#pl.192.0913}
+[913] {#pl.192.913}
 Quomodo accipiatur sponsa in subditis capitulis.
 10. Aliquando enim sponsas vocant, quae talem habuerunt desponsationem, ubi fuit pactio conjugalis de praesenti; et illae vere conjuges sunt. Unde Greg., 27, quaest. 2, cap. Si quis uxorem: Si quis uxorem desponsaverit vel subarrhaverit, quanquam postmodum praeveniente die mortis ejus nequiverit eam ducere in uxorem, tamen nulli de consanguinitate ejus licet accipere eam in conjugio; et si inventum fuerit factum, separetur omnino. Item Julius papa, ubi supra, cap. Si quis desponsaverit: Si quis desponsaverit uxorem vel subarrhaverit, et vel praeveniente die mortis, vel irruentibus quibusdam causis, eam non cognoverit; nec frater ejus, nec ullus de consanguinitate ejus eamdem sibi tollat in uxorem ullo unquam tempore. Item Greg., ibid., cap. Qui desponsatam: Qui desponsatam proximi sui puellam ceperit in conjugium, anathema sit ipse, et omnes consentientes ei, quia secundum legem Dei mori decernitur. Nam divinae legis non est sponsas appellare conjuges, ut in Evang., Matth. 1: Accipe Mariam conjugem tuam. Et in Deut.: Si quis alterius sponsam in agro vel quolibet loco oppresserit, vel adduxerit in domum suam, moriatur; quia uxorem proximi sui violavit; non quae jam uxor erat, sed quae a parentibus uxor fieri debebat. Ex his colligitur quod sponsae quaedam conjuges sunt ante commixtionem sexuum. Sed forte illud movet quod in fine capituli dicitur: Non quae jam uxor erat, sed quae uxor fieri debebat. Quod non ita intelligi debet, quasi uxor vere non fuerit, ex quo pacto conjugalis intercessit; sed quia nondum traducta fuerat, nec res uxoria intercesserat, scilicet concubitus conjugalis.
 
@@ -5824,7 +5823,7 @@ Quod aliter accipitur in his aliis capitulis sponsa.
 ### Quare non statim tradantur sponsae.
 
 
-[0914] {#pl.192.0914}
+[914] {#pl.192.914}
 Quare non statim tradantur sponsae.
 12. De nuptialibus pactis, ubi est tantum sponsio futuri ait Augustinus, ibidem, 2: Institutum est ut jam pactae sponsae non statim tradantur, ne vilem habeat maritus datam, quam suspiravit sponsus dilatam.
 
@@ -5845,14 +5844,14 @@ Quae videntur obviare praemissis.
 2. Praemissae autem sententiae videtur obviare illud quod leges tradunt: Si quis tactis divinis Scripturis juraverit mulieri se eam legitimam uxorem habiturum, vel etiam si in oratorio tale sacramentum dederit, sit illi legitima uxor, quamvis nulla dos, nulla alia scriptura interposita sit. Sed hic ostenditur quid fieri vel esse debeat, non quid tunc fiat. Non enim per illud juramentum tunc fit uxor, sed fieri debet, quia juratum est. Potest et de illo juramento hoc dictum intelligi, ubi de praesenti consentiunt, ac se invicem suscipiunt. Illi etiam sententiae qua dictum est, solum consensum facere conjugium, videtur obviare quod Evaristus papa ait: Aliter legitimum non fit conjugium, nisi ab his qui super feminam dominationem habere videntur, et a quibus custoditur. Uxor petatur, et a parentibus sponsetur, et legibus dotetur, et a sacerdote (ut mos est) benedicatur, et a paranymphis custodiatur ac solemniter accipiatur. Allegat. 30, q. 4, c. Si quis, determinat. 30, q. 5, c. Aliter. Item, 30, q. 5: Ita legitima scitote esse connubia; aliter vero praesumpta, non conjugia, sed adulteria vel fornicationes sunt, nisi volontas propria suffragata fuerit, et vota succurrerint legitima. Hoc autem non ita intelligendum est, tanquam sine enumeratis non possit esse legitimum conjugium, sed quia sine illis non habet decorem et honestatem debitam. In hujus enim sacramenti celebratione, sicut in aliis, quaedam sunt pertinentia ad substantiam sacramenti, ut consensus de praesenti, qui solus sufficit ad contrahendum matrimonium; quaedam vero pertinentia ad decorem et solemnitatem sacramenti, ut parentum traditio, sacerdotum benedictio, et hujusmodi; sine quibus legitime fit conjugium, quantum ad virtutem, non quantum ad honestatem sacramenti. Sine his ergo non quasi legitimi conjuges, sed quasi adulteri vel fornicatores conveniunt, ut illi qui clanculo nubunt; et utique fornicatores essent, nisi eis suffragaretur voluntas verbis expressa de praesenti, quae legitimum inter eos facit matrimonium. Nam et consensus occultus de praesenti per verba expressus, conjugium facit, licet non sit ibi honestus contractus; sed matrimonium non sanxit consensus qui in occulto fuit. Si enim alter alterum dimiserit, non cogitur judicio Ecclesiae redire et commanere quasi cum conjuge, quia non potest probari testibus contractus, qui in occulto est factus. Quod si ipsi qui in occulto sibi consenserunt, eumdem consensum voluntate in manifesto profiteantur, tunc utique propria voluntas suffragatur, et legitima vota succurrunt ad sanciendum conjugium, quod prius occulte fuerat contractum. Voluntas ergo verbis expressa in occulto ad hoc suffragatur, ut fiat conjugium; manifeste vero expressa suffragatur ut sanciat et roboret, ac liberum sit Ecclesiae de hoc judicare si expedierit.
 
 
-[0915] {#pl.192.0915}
+[915] {#pl.192.915}
 De qua re sit consensus ille: An de carnali copula, an de cohabitatione, an de alio. (27, q. 2, c. Subjiciat, § Cum ergo inter istos. Aug., lib. de sancta Virginitate, c. 5.)
 3. Hic quaeritur, cum consensus de praesenti matrimonium faciat, cujus rei consensus sit ille, an carnalis copulae, an cohabitationis, an utriusque. Si cohabitationis consensus matrimonium facit, tunc frater cum sorore, pater cum filia potest contrahere matrimonium. Si carnalis copulae, tunc inter Mariam et Joseph non fuit conjugium. Proposuerat enim Maria in virginitate manere, nisi Deus aliter facere juberet: secundum quod videtur angelo dixisse: Quomodo fiet istud, quoniam virum non cognosco, id est, me non cognituram proposui. Neque enim quia virum tunc non cognoscebat, necesse erat inquiri quomodo posset habere filium; sed quia se nunquam cognituram proposuerat. Dicit enim Beda, ad c. 1 Lucae, quod in virginitate manere disposuerat; si ergo contra suum propositum post consensit in carnalem copulam, videtur facta voti rea, mente, etsi non opere violata. Dicamus ergo quod consensus cohabitationis vel carnalis copulae non facit conjugium; sed consensus conjugalis societatis, verbis secundum praesens tempus expressus: ut cum vir dicit: Ego accipio te in meam, non dominam, non ancillam, sed conjugem. Quia enim non ancilla vel domina datur, ideo nec de summo, nec de imo a principio formata est, sed de latere viri, ob conjugalem societatem. Si de summa fieret, ut de capite, videretur ad dominationem creata; si vero de imo, ut de pedibus, videretur ad servitutem subjicienda. Sed quia nec in dominam, nec in ancillam assumitur, facta est de medio, id est, de latere, quia ad conjugalem societatem assumitur. Cum ergo sic conveniunt ut dicat vir: Accipio te in meam conjugem; et dicat mulier: Accipio te in meum virum, his verbis vel aliis idem significantibus exprimitur consensus, non copulae carnalis vel cohabitationis corporalis, sed conjugalis societatis; ex qua oportet eos cohabitare, nisi forte causa religionis pari voto corporaliter separentur, vel ad tempus, vel usque in finem.
 
 ### DISTINCTIO XXIX. COACTIO EXCLUDIT CONSENSUM CONJUGALEM.
 
 
-[0916] {#pl.192.0916}
+[916] {#pl.192.916}
 DISTINCTIO XXIX. COACTIO EXCLUDIT CONSENSUM CONJUGALEM.
 1. Oportet autem consensum conjugalem liberum esse a coactione. Coactus enim consensus, qui nec consensus appellari debet, Conjugium non facit, sicut testatur Urbanus papa 31, q. 2, cap. De neptis, scribens sancto regi Arragonum in haec verba: De neptis tuae conjugio, quam te cuidam militi daturum necessitatis instante articulo sub fidei pollicitatione confirmasti, hoc aequitate dictante decrevimus: Ut si illa virum illum omnino (ut dicitur) renuit, et in eadem voluntate persistit ut viro illi se prorsus deneget nupturam, nequaquam eam invitam ac renitentem ejusdem viri cogas conjugio copulari. Idem, ibid., cap. Si verum: Si verum esse constiterit, quod nobis legati Jordanis principis retulerunt, scilicet, quod ipse coactus et dolens filiam suam nolentem, flentem, et pro viribus renitentem, Raynaldo desponsaverit; quoniam legum et canonum auctoritas talia sponsalia non approbat, ne ignorantibus leges et canones nimis durum videatur, ita sententiam temperamus, ut si princeps cum assensu filiae id quod coeptum est perficere voluerit, concedamus. Sin autem, legatus noster utrasque partes audiat; et si nihil fuerit ex parte Raynaldi quod amplius impediat, ab ipso Jordane sacramentum, quo constent haec quae dicta sunt, accipiat. Et nos canonum et legum scripta sequentes, deinceps non prohibemus quin alii viro, si voluerit, praedicta ejus filia tantum in Domino nubat. Ex his apparet conjugium fieri inter consentientes et spontaneos, non inter renitentes et invitos. Verumtamen qui inviti et coacte conjuncti sunt, si postea ab aliquo tempore sine contradictione et querimonia cohabitaverint facultate discedendi vel reclamandi habita, consentire videntur; et consensus ille consequens supplet quod praecedens coactio tulerat.
 
@@ -5867,7 +5866,7 @@ DICTINCTIO XXX. DE ERRORE QUI EVACUAT CONSENSUM
 ### De conjugio Mariae et Joseph.
 
 
-[0917] {#pl.192.0917}
+[917] {#pl.192.917}
 De conjugio Mariae et Joseph.
 2. Praemissis aliquid addendum est de modo illius consensus qui inter Mariam et Joseph intercessit. Sane credi potest non solum Mariam, sed etiam Joseph apud se disposuisse virginitatem servare velle, nisi Deus aliter juberet, eosque sic consensisse in conjugalem societatem, ut uterque de altero, revelante Spiritu sancto, intelligeret quod virginitatem servare vellet nisi Deus aliter inspiraret; sed illam voluntatem verbis non expresserant, postea vero expresserunt, et in virginitate permanserunt (Aug., lib. 24, contra Faustum Manichaeum, c. 8 et 9) . Consensit ergo Maria in maritalem societatem, sed non in carnalem copulam, nisi de eodem specialiter Deus praeciperet, cujus etiam consilio in maritalem consensit copulam, quia virginitatem servare volebat; et ideo non aliter consensisset in conjugalem societatem, nisi familiare Dei consilium habuisset, de qua Augustinus sic ait, in lib. de Nuptiis et Concup.: Beata Maria proposuit se servaturam votum virginitatis in corde, sed ipsum votum non expressit in ore. Subjecit se divinae dispositioni; proposuit se perseveraturam virginem, nisi Deus aliter ei revelaret. Committens ergo virginitatem suam divinae dispositioni, consensit in carnalem copulam, non illam appetendo, sed divinae inspirationi in utroque obediendo; postea vero simul cum viro labiis expressit, et uterque in virginitate permansit.
 
@@ -5878,7 +5877,7 @@ Quod perfectum inter eos fuit conjugium.
 ### De causa finali conjugii.
 
 
-[0918] {#pl.192.0918}
+[918] {#pl.192.918}
 De causa finali conjugii.
 4. Exposito quae sit efficiens causa matrimonii, consequens est ostendere ob quam causam soleat vel debeat contrahi matrimonium. Est igitur finalis causa matrimonii contrahendi principalis procreatio prolis, propter hoc enim instituit Deus conjugium inter primos parentes, quibus dixit, Gen. 1, Crescite et multiplicamini, etc. Secunda est, post peccatum Adae, vitatio fornicationis, unde Apostolus, 1 Cor. 7: Propter fornicationem unusquisque habeat uxorem suam, et unaquaeque habeat virum suum. Sunt et aliae causae honestae, ut inimicorum reconciliatio, et pacis redintegratio. Sunt enim et aliae causae minus honestae, propter quas aliquando contrahitur, ut viri mulierisque pulchritudo, quae animos amore inflammatos saepe impellit inire conjugium, ut valeant suum explere desiderium. Quaestus quoque et divitiarum possessio frequenter est conjugii causa, et alia multa quae cuique diligentiam adhibenti facile est discernere. Nec est assentiendum illis qui dicunt non esse conjugium quod propter has causas minus honestas contrahitur. Constat enim ex praemissis conjugium fieri ex communi consensu verbis de praesenti expresso, quamvis amor ad hoc attraxerit. Cujus rei documentum praestat Jacob, qui Rachel decoram facie et venusto aspectu amavit, eamque multum diligens ait: Serviam tibi pro Rachel septem annis. In Deuteronomio etiam legitur: Si videris in medio captivorum mulierem pulchram, et adamaveris eam voluerisque uxorem habere, introduces eam in domum tuam, etc.
 
@@ -5897,7 +5896,7 @@ De duplici separatione
 ### Haec tria non adsunt omni conjugio
 
 
-[0919] {#pl.192.0919}
+[919] {#pl.192.919}
 Haec tria non adsunt omni conjugio
 3. Et est sciendum ab aliquibus contrahi conjugium, ubi haec tria bona non comitantur. Deest enim fides, ubi vir cum alia, vel mulier cum alio coit. Hoc ergo bonum ita conjugio adhaeret, ut ex eo, si adsit, amplius commendetur conjugium, si non adsit, non inde annihiletur. Quae enim adultera est, non ideo conjux non est; imo si conjux non esset, adultera non foret. Quod cum fit, culpa committitur, sacramentum vero non cassatur. Bonum quoque prolis non omnibus adest conjugibus. Quidam enim pari voto continentiam servant. Alii pro aetatis defectu vel alterius rei causa generare non valent. Nec omnes illi etiam qui prolem recipiunt, bonum prolis habent. Nam bonum prolis dicitur non ipsa proles, vel prolis spes quae ad religionem non refertur, imo ad haereditariam successionem (ut cum quis haeredes terrenae possessionis habere desiderat), sed spes ac desiderium quo proles ad hoc quaeritur, ut religione informetur. Multi ergo prolem habent, qui tamen bono prolis carent, nec ideo tamen conjugium esse desinit. Sacramentum vero ita inseparabiliter conjugio haeret legitimarum personarum, ut sine illo conjugium non esse videatur, quia semper manet inter viventes vinculum conjugale, ut etiam interveniente divortio fornicationis causa, conjugalis vinculi firmitas non solvatur (Hug., de Sacram., part. 11, c. 8) . Ubi vero non inter legitimas personas contrahitur conjugium, non adest illud bonum quod dicitur sacramentum, quia potest solvi talium copula, de quibus post dicetur. Quod vero conjugium sit inter eos qui conjugali affectu non tamen gratia prolis, sed explendae libidinis causa conveniunt, nec fornicarii, sed conjuges appellentur, ostendit Augustinus inquiens, in lib. de Bono conjugii, cap. 5: Solet quaeri cum masculus et femina, nec ille maritus, nec illa uxor alterius, sibimet non filiorum procreandorum, sed pro incontinentia, solius concubitus causa copulantur, ea fide media, ut nec illa cum altero, nec ille cum altera faciat id, utrum nuptiae sint vocandae. Et potest fortasse non absurde hoc appellari connubium, si usque ad mortem alicujus eorum id inter eos placuerit, et prolis generationem, quamvis non ea causa conjuncti sunt, non tamen vitaverint, ut vel nolint sibi nasci filios, vel etiam opere malo aliquo agant ne nascantur. Caeterum si vel utrumque, vel unum horum desit, non invenio quomodo has nuptias appellare possimus. Etenim si aliquam sibi ad tempus adhibuerit, donec aliquam dignam honoribus aut suis facultatibus inveniat, quam in conjugio adducat, animo ipso adulter est; nec cum illa quam cupit invenire, sed cum ista cum qua sic cubat, ut cum ea non habeat maritale consortium. Ecce conjuges dicuntur, qui solius concubitus causa conveniunt, si tamen prolis generationem aliquo malo dolo non vitent.
 
@@ -5908,7 +5907,7 @@ De his qui procurant venena sterilitatis.
 ### Quando sunt homicidae qui procurant abortum.
 
 
-[0920] {#pl.192.0920}
+[920] {#pl.192.920}
 Quando sunt homicidae qui procurant abortum.
 5. Hic quaeri solet de his qui abortum procurant, quando judicentur homicidae vel non. Tunc puerperium ad homicidium pertinet, quando formatum est, et animam habet, ut Augustinus super Exod. asserit, 32, q. 2, c. Quod vero: Informe autem puerperium, ubi non est anima viva, lex ad homicidium pertinere noluit. Dicit etiam Augustinus, in lib. Quaest. nov. et vet. Test., c. 32, quod informe puerperium non habet animam; ideoque mulctatur pecunia, non redditur anima pro anima. Sed jam formato corpori anima datur, non in conceptu corporis nascitur cum semine derivata. Nam si cum semine et anima existit de anima, tunc et multae animae quotidie pereunt, cum semen fluxu non proficit nativitati. Primum oportet domum compaginari et sic habitatorem induci. Cum ergo lineamenta compacta non fuerint, ubi erit anima? Item Hieron. ad Algasiam, epistolarum in quaestionibus, q. 4: Semina paulatim formantur in utero; et tamdiu non reputatur homicidium, donec elementa confecta suas imagines membraque suscipiant. Hic apparet tunc eos homicidas esse, qui abortum procurant cum formatum est et animatum puerperium.
 
@@ -5923,14 +5922,14 @@ De indulgentia Apostoli, quomodo sit accipienda.
 ### Quod non omnis delectatio carnis peccatum est.
 
 
-[0921] {#pl.192.0921}
+[921] {#pl.192.921}
 Quod non omnis delectatio carnis peccatum est.
 8. Sed forte aliquis dicet omnem carnis concupiscentiam et delectationem, quae est in coitu, malam esse et peccatum, quia ex peccato est et inordinata. Et nos dicimus illam concupiscentiam semper malam esse, quia foeda est, et poena peccati; sed non semper peccatum est. Saepe enim delectatur vir sanctus secundum carnem in aliqua re, ut requiescendo post laborem, edendo post esuriem; nec tamen talis delectatio est peccatum, nisi sit immoderata. Sic et delectatio quae fit in coitu conjugali, cui adsunt illa tria bona, a peccato defenditur. (Hug., ibid.) Videtur tamen beatus Gregorius aliter sentire, scilicet, quod sine peccato non possit fieri carnalis commixtio, dicens, 33, q. 4: Vir cum propria conjuge dormiens, nisi lotus aqua ecclesiam intrare non debet. Quamvis diversae hominum nationes de hac re diversa sentiant, et alia custodire videantur; Romanorum tamen semper ab antiquioribus usus fuit, post admixtionem propriae conjugis, et lavacri purificationem quaerere, et ab ingressu ecclesiae paululum temperare. Nec hoc dicentes culpam deputamus esse conjugium: sed quia ipsa licita admixtio conjugis sine voluptate carnis fieri non potest, a sacri loci ingressu est abstinendum, quia voluptas ipsa sine culpa nullatenus esse potest.
 
 ### Determinat auctoritatem.
 
 
-[0922] {#pl.192.0922}
+[922] {#pl.192.922}
 Determinat auctoritatem.
 9. Hoc autem ne praedictis obviet, intelligendum est in illis qui non gratia prolis conveniunt, quorum voluptas non est sine peccato. Et vix aliqui reperiri possunt adhuc amplexus carnales experientes, qui non interdum conveniant praeter intentionem procreandae prolis. Hoc autem quoties fit, ab ingressu ecclesiae abstinendum est. Et quod ita intelligendum sit, Gregorius consequenter ostendit, ibidem: Si quis vero ita sua conjuge, non cupidine voluptatis raptus, sed tantum creandorum liberorum gratia, utitur, iste profecto, sive de ingressu ecclesiae, sive de sumendo corporis dominici mysterio, suo est judicio relinquendus, quia prohiberi a nobis non debet accipere, qui in igne positus nescit ardere. Cum vero non amor procreandae sobolis, sed voluptas dominatur in opere commixtionis, habeant conjuges etiam de commixtione sua quod defleant. Tunc autem vir qui post admixtionem conjugis lotus aqua fuerit, etiam sacram communionem valeat accipere, cum ei secundum praefinitam sententiam ecclesiam licuerit intrare.
 
@@ -5945,7 +5944,7 @@ Quod neuter continere valeat, nisi excommuni consensu.
 ### Quibus temporibus cessandum sit a coitu.
 
 
-[0923] {#pl.192.0923}
+[923] {#pl.192.923}
 Quibus temporibus cessandum sit a coitu.
 3. Et licet debitum poscenti semper sit solvendum, non licet tamen qualibet die poscere. Unde August., in lib. de Quaest. novi et vet. Test., c. 127: Christiano cum uxore sua aliquando licet convenire, aliquando non. Propter processionis enim dies, et jejuniorum aliquando non licet convenire; quia etiam a licitis abstinendum est, ut facilius impetrari possit quod postulatur. Idem: Quoties enim vel dies Nativitatis, vel reliquae festivitates advenerint, non solum a concubinarum consortio, sed etiam a propriis uxoribus abstinete. Item Ambrosius: Si causa procreandorum filiorum ducitur uxor, non multum tempus concessum, videtur ad ipsum usum, quia et dies festi, et dies processionis, et ipsa ratio conceptus et partus juxta legem cessare usum carnis debere temporibus demonstrant.
 
@@ -5956,7 +5955,7 @@ Hieronymus videtur dissentire a praemissis.
 ### Quibus temporibus non sunt celebrandae nuptiae.
 
 
-[0924] {#pl.192.0924}
+[924] {#pl.192.924}
 Quibus temporibus non sunt celebrandae nuptiae.
 5. Non solum in opere carnali observanda sunt tempora, sed etiam in celebrandis nuptiis; secundum illud, 38, q. 4, c. Non oportet: Non oportet a Septuagesima usque in octavam Paschae, et tribus hebdomadis ante festum S. Joannis, et ab Adventu Domini usque post Epiphaniam celebrare nuptias. Quod si factum fuerit, separentur. Item Nicolaus papa, ad consultat. Bulgarorum, 33, q. 4, c. Nec uxorem: Nec uxorem ducere, nec conjugia facere quadragesimali tempore convenire posse ullo modo arbitror.
 
@@ -5967,7 +5966,7 @@ DISTINCTIO XXXIII. DE DIVERSIS CONJUGII LEGIBUS.
 ### Non praefertur virginitas Joannis castitati Abrahae.
 
 
-[0925] {#pl.192.0925}
+[925] {#pl.192.925}
 Non praefertur virginitas Joannis castitati Abrahae.
 2. Quod vero castitas virginalis non praeferatur in merito conjugali castitati Abrahae, August. ostendit inquiens, in lib. de Bono conjug., c. 31: Sicut non est impar meritum patientiae in Petro qui passus est, et in Joanne qui passus non est: sic non est impar meritum continentiae in Joanne, qui nullas expertus est nuptias, et in Abraham, qui filios genuit. Nam illius caelibatus et istius connubium pro temporum distributione Christo militaverunt; sed continentiam Joannes in opere, Abraham in solo habebat habitu. Melior est autem castitas caelibum quam nuptiarum; quarum unam Abraham habebat in usu, ambas in habitu. Caste enim et conjugaliter vixit. Esse autem castus sine conjugio potuit, sed tunc non oportuit. Item Hieron. 32, q. 4, c. Quis ignoret: Quis ignoret sub alta dispensatione Dei omnes retro sanctos ejusdem fuisse meriti, cujus nunc christiani sunt? Quomodo Abraham ante placuit in conjugio, sic nunc virgines placent in castitate. Servivit ille legi et tempori suo; serviamus et nos legi et tempori nostro, in quos fines seculorum devenerunt. Ex his apparet quod sancti Patres ante legem sine peccato plures habuerunt uxores vel concubinas. Eas enim nunc uxores appellat Scriptura, nunc concubinas. Rachel tamen et Lia ambae uxores fuerunt, non concubinae.
 
@@ -5978,7 +5977,7 @@ Oppositio.
 ### Cui licebat plures habere, vel non.
 
 
-[0926] {#pl.192.0926}
+[926] {#pl.192.926}
 Cui licebat plures habere, vel non.
 4. Sed numquid sub lege licebat habere plures uxores? Audi quid scriptum est in Deuteronomio, c. 17 Non habebit rex uxores plurimas quae alliciant animam ejus. Super quem locum ait August., lib. 5 in Deuter., c. 27: Manifestum est Salomonem hoc praeceptum transisse. David autem plures habuit, nec praeceptum praeteriit. Permissum est enim regi plures habere, non plurimas, quae alliciant animam, multiplicare? Cum tamen additur: Ut non elevetur cor ejus, alienigenas prohibitum esse videtur. Verumtamen multiplicatio uxorum generaliter prohibita est. Permissum est autem regi plures habere, sed non multiplicare. Veniente autem plenitudinis tempore, quo Christi gratia ubique est dilatata, reducta est lex nuptiarum ad priorem honestioremque institutionem, ut unus uni in figura Christi et Ecclesiae conjungatur. Nec quaeritur electio muneris in successione generis, sed in perfectione vitae et sinceritate scientiae, et virginitas fecunditati praefertur, et sacerdotibus continentia indicitur.
 
@@ -5997,7 +5996,7 @@ De frigidis separandis.
 ### De his qui maleficiis impediti coire non possunt.
 
 
-[0927] {#pl.192.0927}
+[927] {#pl.192.927}
 De his qui maleficiis impediti coire non possunt.
 3. De maleficii autem impedimento hoc tenendum decernitur: quod si per sortiarias et maleficas concubitus non sequitur, hortandi sunt quibus illa eveniunt, ut spiritu contrito et humiliato Deo et sacerdoti de omnibus peccatis confessionem faciant, et lacrymis, orationibus, et jejuniis Domino satisfaciant, et per exorcismos ac caetera ecclesiasticae disciplinae munimina ministri Ecclesiae tales sanare procurent. Quod si non potuerint, separari valebunt. Sed postquam alias nuptias expetierint illis viventibus quibus post junctae fuerint, prioribus quos reliquerant, etiam si possibilitas concumbendi eis reddita fuerit, reconciliari nequibunt (Hismari, Remensis archiep., 33, q. 3) . Quod in fine hujus capituli continetur, ex rigore magis dictum intelligendum est, quam ex canonica aequitate. Vel intelligendum est non posse reconciliari prioribus, nisi judicio Ecclesiae, quo divisio facta fuerat.
 
@@ -6012,7 +6011,7 @@ De his qui cum duabus sororibus dormiunt.
 ### Non est dimittenda uxor pro aliqua macula seu deformitate corporis.
 
 
-[0928] {#pl.192.0928}
+[928] {#pl.192.928}
 Non est dimittenda uxor pro aliqua macula seu deformitate corporis.
 6. Illud etiam sciendum est, quod pro aliqua infirmitate vel macula corporali, non licet viro uxorem dimittere, et e converso; sed debet alter alteri subsidia providere. Unde Aug.: Si uxorem quis habeat sterilem, sive deformem corpore, vel debilem membris, vel caecam, vel claudam, vel surdam, vel si quid aliud, sive morbis, vel laboribus doloribusque confectam, et quidquid, excepta fornicatione, excogitari potest vehementer horribile, pro societate fideque sustineat.
 
@@ -6031,7 +6030,7 @@ Quod possunt reconciliari qui separantur causa fornicationis.
 ### Quae praedictis videntur obviare.
 
 
-[0929] {#pl.192.0929}
+[929] {#pl.192.929}
 Quae praedictis videntur obviare.
 4. Dicit tamen Joannes Chrysost. 32, q. 1: Sicut crudelis et iniquus est, qui castam dimittit, sic fatuus est et iniquus qui retinet meretricem. Patronus autem turpitudinis est, qui celat crimen uxoris. Item Hieron., ibid., c. Dixit Dominus: Cum mulier unam carnem in aliam diviserit, et se fornicatione a marito separaverit, non debet teneri, ne virum quoque sub maledicto faciat, dicente Scriptura, Prov. 18: Qui tenet adulteram, stultus est et insipiens. Idem, ad Amandum presbyterum scribens de quadam, quae viro suo vivente alii nupserat, sic ait, 34, q. 2: Rem novam loquor; imo non novam, sed veterem, quae veteris Testamenti auctoritate confirmatur. Si reliquerit secundum virum mulier, et reconciliari voluerit priori, non potest.
 
@@ -6046,7 +6045,7 @@ De illis qui se ante polluerunt per adulterium.
 ### Determinatio.
 
 
-[0930] {#pl.192.0930}
+[930] {#pl.192.930}
 Determinatio.
 7. Sed haec ultima auctoritas de concubinis loquitur, perhibens concubinas posse transire ad honestum placitum nuptiarum, si castitatem et fidem servare velint. Prima vero auctoritas Augustini de illis agit qui de peccato poenituerunt, et nihil in mortem viri machinatae sunt, nec vivente viro fidem adulterae dedit moechus, quod eam in conjugio duceret si superviveret. Qui vero haec faciunt, aliis praemissis auctoritatibus prohibentur copulari.
 
@@ -6065,7 +6064,7 @@ De viro qui se facit servum ut dimittatur ab uxore.
 ### De aetate contrahentium.
 
 
-[0931] {#pl.192.0931}
+[931] {#pl.192.931}
 De aetate contrahentium.
 4. Hoc etiam sciendum est quod pueri ante 14 annos et puellae ante 12 annos secundum leges matrimonium inire nequeunt. Quod si ante praedicta tempora copulam inierint, separari possunt, quamvis voluntate et assensu parentum juncti fuerint. Qui vero in pueritia copulati post annos pubertatis nolunt se delinquere, sed in conjunctione permanere, jam ex hoc efficiuntur conjuges, et deinceps nequeunt separari. Item, 30, q. 2 parag. Sponsalia: Sponsalia ante septennium contrahi non possunt; solo enim consensu contrahuntur, qui intervenire non potest nisi ab alterutra parte intelligatur quod inter eos agitur. Duo illa executi sumus cum aliorum quorumdam adjectione quibus conjugium solvi potest; nec tamen solvi semper necesse est. Nunc de illis qui personas illegitimas penitus faciunt, addendum est, et primum de Ordine.
 
@@ -6080,7 +6079,7 @@ De interfectoribus suarum conjugum.
 ### DISTINCTIO XXXVIII. DE VOTO.
 
 
-[0932] {#pl.192.0932}
+[932] {#pl.192.932}
 DISTINCTIO XXXVIII. DE VOTO.
 1. Nunc de voto inspiciamus. Votum est testificatio quaedam promissionis spontaneae, quae Deo, et de his quae Dei sunt, proprie fieri debet. Sunt tamen et vota stultorum, quae frangenda sunt.
 
@@ -6095,7 +6094,7 @@ De virginibus non velatis.
 ### Quod grande malum sit adulterium.
 
 
-[0933] {#pl.192.0933}
+[933] {#pl.192.933}
 Quod grande malum sit adulterium.
 4. Cum vir et mulier legitime conjuncti sunt, constat alterum altero vivente ad aliam non posse transire copulam; alioquin adulterium committitur: De quo Clemens papa ait, 32, q. 6, c. Quid in omnibus: Quid in omnibus peccatis adulterio est gravius? Secundum namque in poenis tenet locum, quem primum illi habent qui aberrant a Deo. Gravissime ergo peccant adulteri, graviter fornicarii, sed cunctis his gravius incestuosi; quos omnes transcendunt contra naturam delinquentes. Unde Angustinus, de adult. Conjugiis: Adulterii malum vincit fornicationem, vincitur ab incestu. Pejus enim est cum matre, quam cum aliena uxore dormire; sed horum omnium pessimum est quod contra naturam fit; ut si vir membro mulieris non ad hoc concesso utatur; hoc execrabiliter fit in meretrice, sed execrabilius fit in uxore.
 
@@ -6106,7 +6105,7 @@ De illis qui post longam captivitatem redeunt.
 ### DISTINCTIO XXXIX. DE DISPARI CULTU.
 
 
-[0934] {#pl.192.0934}
+[934] {#pl.192.934}
 DISTINCTIO XXXIX. DE DISPARI CULTU.
 1. Post haec, de dispari cultu videndum est; haec est enim una de causis quibus personae illegitimae fiunt ad contrahendum matrimonium. Non enim licet Christiano cum gentili vel Judaea inire conjugium; quia etiam in veteri Testamento prohibitum est fideles viros infideles ducere uxores, Domino dicente, Exod. 34: Non accipias uxores de filiabus alienigenarum filiis tuis, ne traducant eos post deos suos. Juxta hoc Domini praeceptum Judaeorum conjugia cum alienis inita Esdras separavit. Hoc idem etiam in novo Testamento servatur. Unde Aug., lib. de adul. Conjug., c. 21: Ne nubat femina, nisi suae religionis viro; vel ne vir talem ducat uxorem. Id enim, ut dicis, jubet Dominus, docet Apostolus, utrumque praecipit Testamentum. Item Ambr., in lib. de Patriarchis: Cave, Christiane, gentili vel Judaeo filiam tuam tradere; cave ne gentilem vel Judaeam vel alienigenam, id est, haereticam, et omnem alienam a fide tua, uxorem accersas tibi. Item ex conc. Urbanensi: Si quis Judaeae, sive Christiana Judaeo, sive Judaea Christiano carnali consortio misceatur, quicumque tantum nefas admiserit, a christiano coetu protinus segregetur. Ex his aliisque pluribus testimoniis apparet non posse contrahi conjugium ab his qui sunt diversae religionis et fidei.
 
@@ -6117,7 +6116,7 @@ De conjugio fidelis et infidelis et duorum infidelium.
 ### De fornicatione spirituali, ob quam potest dimitti conjux.
 
 
-[0935] {#pl.192.0935}
+[935] {#pl.192.935}
 De fornicatione spirituali, ob quam potest dimitti conjux.
 3. Potest tamen licite dimittere, quia in infideli est fornicatio, si non corporis, tamen mentis. Causam enim fornicationis Dominus excepit. Fornicationem vero generalem et universalem intelligere cogimur, non modo scilicet corporalem, sed et spiritualem, de qua Aug., in Glos. 1, ait: Idololatria et quaelibet noxia superstitio, fornicatio est. Dominus autem permisit et causa fornicationis uxorem dimitti, sed non jussit; et sic dedit Apostolo locum monendi, ut qui voluerit non dimittat: potest tamen licite dimittere. Si enim fornicatio carnis detestanda est in conjuge, quanto magis fornicatio mentis, id est, infidelitas!
 
@@ -6128,7 +6127,7 @@ Pro quibus vitiis possit dimitti.
 ### Si fideli liceat aliam ducere infideli discedente vel dimissa.
 
 
-[0936] {#pl.192.0936}
+[936] {#pl.192.936}
 Si fideli liceat aliam ducere infideli discedente vel dimissa.
 5. Hic quaeritur si fidelis dimittat infidelem, vel infidelis a fideli discedat, an liceat fideli aliam ducere. Videtur auctoritas testari quod illa vivente alteram ducere non valeat. Ambros. enim verba Apostoli exponens ait, 28, q. 5: Alioquin si disceditis ab invicem, et volentes cohabitare dimittitis, et aliis vos copulatis, adulteri estis; et filii vestri qui de copula nascuntur, immundi, id est, spurii sunt. Item, 28, q. 2: Si quis habuerit uxorem virginem ante Baptismum, vivente illa post Baptismum alteram habere non potest. Crimina enim in Baptismo solvuntur, non conjugia.
 
@@ -6151,7 +6150,7 @@ Quod legitimum sit conjugium infidelium, sed non ratum, et quare.
 ### DISTINCTIO XL. DE COGNATIONE CARNALI ET SPIRITUALI; ET PRIUS DE CARNALI.
 
 
-[0937] {#pl.192.0937}
+[937] {#pl.192.937}
 DISTINCTIO XL. DE COGNATIONE CARNALI ET SPIRITUALI; ET PRIUS DE CARNALI.
 1. Nunc superest de cognatione aliquid dicere. Est autem cognatio alia carnalis, alia spiritualis. Primum de carnali cognatione et affinitate inspiciamus. Cognati ergo vel affines in septimo gradu, vel infra, copulari non debent; unde Greg., 35, q. 3: Progeniem suam unumquemque usque ad septimam observare decernimus generationem; et quamdiu se cognoscunt affinitate propinquos vel cognatos, ad conjugalem copulam accedere denegamus: quod si fecerint, separentur. Item Nicolaus papa, ibid.: De consanguinitate sua nullus uxorem ducat usque post generationem septimam, vel quousque parentela cognosci potest. Item, ex conc. Lugdunens.: Nulli ex propinquitate sui sanguinis usque ad septimum gradum uxores ducant. His auctoritatibus aliisque pluribus, consanguineorum conjunctiones prohibentur usque ad septimum gradum.
 
@@ -6166,7 +6165,7 @@ Quare sex gradus computantur.
 ### DISTINCTIO XLI. DE GRADIBUS AFFINITATIS.
 
 
-[0938] {#pl.192.0938}
+[938] {#pl.192.938}
 DISTINCTIO XLI. DE GRADIBUS AFFINITATIS.
 1. Nunc de affinitate videndum est; de qua Greg. ait, 35, q. 5: Porro, de affinitate, quam dicitis parentelam esse, quae ad virum ex parte uxoris, seu quae ex parte viri ad uxorem pertinet, manifesta ratio est: quia si secundum divinam sententiam ego et uxor mea sumus una caro, profecto mihi et illi mea suaque parentela propinquitas una efficitur. Quocirca ego et soror uxoris meae, in uno et primo gradu erimus; filius vero ejus, secundo gradu erit a me; neptis vero, in tertio. Idque utrinque in caeteris agendum est successionibus. Uxorem vero propinqui cujuscumque gradus sit, ita me oportet attendere, quemadmodum ipsius quoque gradus aliqua femina propriae propinquitatis sit. Quod nimirum uxori meae de propinquitate viri sui in cunctis cognationis gradibus convenit observare. Qui vero aliorsum sentiunt, antichristi sunt. Item Julius papa, 35, q. 3, c. Aequaliter: Aequaliter vir conjugatur consanguineis propriis et consanguineis uxoris. Item Isidorus, Ibid., cap. Sane consanguinitas: Sane consanguinitas quae in proprio viro conservanda est, etiam in uxoris parentela de lege nuptiarum custodienda est, quia constat eos duos fuisse in carne una. Ideoque communis est illis utraque parentela. Item Julius papa, ibid., cap. Nullum: Nullum in utroque sexu permittimus ex propinquitate sui sanguinis vel uxoris, usque in septimum generationis gradum, uxorem ducere, vel incesti macula copulari: quia sicut non licet cuiquam christiano de sua consanguinitate, sic nec de consanguinitate uxoris conjugem ducere, propter carnis unitatem. Item Gregor., ibid., cap. De affinitate: De affinitate consanguinitatis per gradus cognationis placuit usque ad septimam generationem observare. Nam et haereditas rerum per legales instrumentorum definitiones sancita, usque ad septimum gradum haeredum protendit successionem. Non enim eis succederent, nisi de propagine cognationis deberetur. His auctoritatibus insinuatur, et quae sit affinitas, et usque ad quem gradum sit observanda, scilicet usque ad septimum.
 
@@ -6177,14 +6176,14 @@ Variae traditiones de affinitate.
 ### Si conjugium sit inter eos qui nota consanguinitate dividuntur.
 
 
-[0939] {#pl.192.0939}
+[939] {#pl.192.939}
 Si conjugium sit inter eos qui nota consanguinitate dividuntur.
 3. Et est sciendum quod Ecclesia infra praedictos gradus consanguinitatis conjunctos separat. Si autem ignoranter conjuncti fuerint in conspectu Ecclesiae, et postmodum probata consanguinitate ejusdem judicio separati, quaeritur utrum copula illa conjugium fuerit. Quibusdam videtur non fuisse conjugium, quia non erant legitimae personae; sed tamen de crimine excusantur per ignorantiam, et quasi conjugium reputatur, quia bona fide et per manum Ecclesiae convenerunt. Unde et filii eorum legitimi habentur. Alii vero dicunt fuisse conjugium, licet non essent legitimae personae, quia talium conjunctiones vocant canones conjugia, ubi de personis agitur, quarum testimonio consanguineorum sit dirimenda conjunctio. Unde Urbanus papa, 35, q. 6, c. Si duo viri: Si duo viri vel tres consanguinitatem jurejurando firmaverint, vel ipsi forte confessi fuerint, conjugia dissolvantur. Si vero neutrum contigerit, episcopi eos per fidem Christi obtestentur, quatenus palam fateantur, si se recognoscunt consanguineos. Si se judicio episcoporum segregaverint, alta matrimonia non prohibeantur contrahere. Idem, Richardo Januen. episcop., ubi sup. c. Notificamus: Notificamus tibi ut cum tres vel duo ex propinquioribus ejus qui accusatur, hanc propinquitatem juramento firmaverint; vel si duo vel tres ex antiquioribus Januensibus quibus haec propinquitas est nota, qui bonae famae et veracis testimonii sunt, remoto amore, timore, pretio et omni malo studio, praedicta firmaverint, sine mora conjugia dissolvantur. Consanguineos vero extraneorum nullus accuset, vel consanguinitatem in synodo computet; sed propinqui ad quorum notitiam pertinet. Si autem progenies tota defecerit, ab antiquioribus et veracioribus, quibus propinquitas tota nota sit, episcopus canonice perquirat; et si inventa fuerit, separentur. Ecce quibus accusantibus vel testificantibus dirimenda sit consanguineorum conjunctio, quae conjugium vocatur. (Fabianus papa, ibid., c. Consanguinitatis. )
 
 ### Distinctio utilis, quid sit fornicatio, stuprum, adulterium, incestus et raptus.
 
 
-[0940] {#pl.192.0940}
+[940] {#pl.192.940}
 Distinctio utilis, quid sit fornicatio, stuprum, adulterium, incestus et raptus.
 4. Hic dicendum est quod aliud est fornicatio, aliud stuprum, aliud adulterium, aliud incestus, aliud raptus. Fornicatio, licet sit genus omnis illiciti coitus qui fit extra uxorem, tamen specialiter intelligitur in usu viduarum, vel meretricum, vel concubinarum. Stuprum proprie est virginum illicita defloratio. Adulterium est alieni thori violatio, unde adulterium dicitur quasi alterius thori accessio. Incestus est consanguineorum, vel affinium abusus. Unde incestuosi dicuntur, qui consanguineis vel affinibus suis abutuntur. Raptus admittitur, cum puella violenter a domo patris educitur, ut corrupta in uxorem habeatur. Sive puellae, sive parentibus vis illata constiterit, hic morte mulctatur; sed si ad Ecclesiam cum rapta confugerit, privilegio Ecclesiae mortis impunitatem meretur. Addendum est etiam illud Alexandri, qui ait: Quod frater sororve uxoris tuae cognati dicuntur, aequivocationis jure fit, et necessitate vulgaris appellationis potius, quam ulla cognationis causa. Uxor enim fratris, fratrissa potius quam cognata vocatur. Mariti frater, levir dicitur. Duorum fratrum uxores, janitrices vocantur, quasi eamdem januam intrantes. Viri soror, glos appellatur. Sororis autem vir non habet speciale nomen, nec uxoris frater. (36, q. 1, c. Lex praeteritorum, parag. Sed non omnis. 35, q. 5, c. Quod autem frater.)
 
@@ -6199,14 +6198,14 @@ Qui sint filii spirituales.
 ### Quid praemissis obviat.
 
 
-[0941] {#pl.192.0941}
+[941] {#pl.192.941}
 Quid praemissis obviat.
 3. His autem obviare videtur quod idem papa ait, ibid.: Pervenit ad nos diaconus sanctitatis vestrae epistolam deferens, quod quidam viri et mulieres praeterito sabbato paschali, pro magno populi incursu nescientes filios suos suscepissent de lavacro. Cupis ergo scire an propter hoc debeant viri ac mulieres ad proprium usum thori redire, vel non. Nos vero hac re moesti, priorum inquisivimus dicta; et invenimus in archivis, id est, in armariis Apostolicae Sedis, jam talia contigisse in pluribus ecclesiis; quarum episcopis ab hac Apostolica Sede volentibus scire utrum viri ac mulieres redirent ad proprium thorum, beatae memoriae sancti patres Julius papa, Innoc. et Coelestinus cum episcoporum plurimorum consensu in Apostolorum principis Ecclesia praesidentes, talia rescripserunt et confirmaverunt: ut nullo modo se in conjugio reciperent viri ac mulieres, quicumque hac ratione susceperunt natos, sed separarent se, ne suadente diabolo tale vitium invalescat. Item: Si quis filiastrum vel filiastram suam ante episcopum tenuerit ad Confirmationem, separetur ab uxore sua, et aliam nunquam accipiat. Haec autem vel ad terrorem dicta sunt, non quod ita esset faciendum, sed ne illud fieret summopere cavendum; vel de illis est intelligendum, qui prius filios suos vicissim de fonte susceperunt quam fierent conjuges. Praemissis autem auctoritatibus omnino censentiendum est; ut sive proprium, sive tantum viri filium mulier de fonte susceperit, non ideo a viro separetur, quod et de viro similiter oportet intelligi.
 
 ### De copula spiritualium, vel adoptivorum, vel naturalium filiorum.
 
 
-[0942] {#pl.192.0942}
+[942] {#pl.192.942}
 De copula spiritualium, vel adoptivorum, vel naturalium filiorum.
 4. Quod autem spirituales vel adoptivi filii naturalibus copulari nequeant, Nicolaus papa testatur ita inquiens, ad consulta Bulgarorum 35, q. 5: Ita diligere debet homo eum qui se suscepit de sacro fonte, sicut patrem. Inter fratres et filios spirituales gratuita et sancta communio est, quae dicenda non est consanguinitas, sed habenda spiritualis proximitas. Unde inter eos arbitror non posse fieri legale conjugium, quia nec inter eos qui natura et eos qui adoptione filii sunt venerandae leges matrimonia contrahi permittunt. Item: Si inter eos non contrahitur matrimonium quos adoptio jungit, quanto potius a carnali inter se contubernio cessare oportet, quos per coeleste sacramentum regeneratio sancti Spiritus vincit!
 
@@ -6225,7 +6224,7 @@ Si quis ducere possit duas commatres unam post alteram.
 ### Si vir et uxor possint simul tenere puerum.
 
 
-[0943] {#pl.192.0943}
+[943] {#pl.192.943}
 Si vir et uxor possint simul tenere puerum.
 8. Solet etiam quaeri si uxor cum viro simul debeat in Baptismo suscipere puerum. De hoc Urbanus ait, ibid.: Quod uxor cum marito in Baptismo simul non debeat suscipere puerum, nulla auctoritate videtur vel reperitur prohibitum; sed ut ipsa puritas spiritualis paternitatis ab omni labe et infamia conservetur immunis, decrevimus ut utrique simul ad hoc aspirare non praesumant. Quia vero piaculare flagitium commisit, qui duabus commatribus vel sororibus nupsit, magna poenitentia debet ei injungi.
 
@@ -6241,7 +6240,7 @@ DISTINCTIO XLIII. DE RESURRECTIONIS ET JUDICII CONDITIONE.
 De voce tubae.
 
 
-[0944] {#pl.192.0944}
+[944] {#pl.192.944}
 2. Causa enim resurrectionis mortuorum erit vox tubae, quae in adventu judicis ab omnibus audietur; et cujus virtute excitabuntur mortui, et de monumentis resurgent. Unde Propheta, psal. 67: Dabit voci suo vocem virtutis, id est, effectum resuscitandi mortuos. Et Joan. evangelista ait, c. 5: Venit hora in qua omnes qui in monumentis sunt, audient vocem Filii Dei, et procedent qui bona fecerunt in resurrectionem vitae; qui vero mala egerunt, in resurrectionem judicii. Si vero quaeritur cujus vel qualis erit vox illa, Apostolus dixit quod erit Archangeli, id est, ipsius Christi, qui est princeps archangelorum. Vel vox erit alicujus, vel plurium angelorum. Eademque dicitur tuba, quia erit manifesta et novissima, quia post eam non erit alia. Haec tuba, ut ait August., de Gratia novi et veteris Testam., est clamor de quo dicitur in Evangelio, Matth. 25: Media nocte clamor factus est, ecce sponsus venit, exite obviam ei. Tubae nomine aliquod evidens et praeclarum signum intelligitur. Quod vox Archangeli et tuba Dei ab Apostolo dicitur, in Evangelio vox Filii Dei et clamor appellatur; quod signum mortui audient, et resurgent.
 
 ### De media nocte.
@@ -6255,7 +6254,7 @@ De memoria electorum, si tunc praecedentia mala teneat.
 ### De his qui vivi reperientur.
 
 
-[0945] {#pl.192.0945}
+[945] {#pl.192.945}
 De his qui vivi reperientur.
 5. Quaeri solet utrum illi quos vivos inveniet Christus, nunquam omnino morituri sint, an ipso temporis puncto quo rapientur obviam Christo, ad immortalitatem mira celeritate sint transituri. Non enim dicendum est fieri non posse ut dum per aera in sublime portentur, in illo spatio et moriantur et reviviscant. Ad hunc autem sensum, quo existimemus illos in parvo spatio et passuros mortem, et accepturos immortalitatem, Apostolus nos urgere videtur, ubi dicit, 1 Cor. 15: Omnes in Christo vivificabimur. Et alibi (ibidem) : Quod seminas non vivificatur, nisi prius moriatur. Cur autem nobis incredibile videatur illam multitudinem corporum in aere quodammodo seminari, atque ibi protinus immortaliter et incorruptibiliter reviviscere, cum credamus in ictu oculi futuram resurrectionem, et in membra sine fine victura tanta velocitate rediturum antiquissimorum cadaverum pulverem? Sed vellem de his potius audire doctores. Si ergo sanctos qui reperientur Christo veniente viventes, eique obviam rapientur, crediderimus in eodem raptu de mortalibus corporibus exituros et ad eadem mox immortalia redituros; nullas in verbis Apostoli patiemur angustias, generaliter accipientes illud quod dictum est, 1 Cor. 15: Omnes quidem resurgemus, scilicet, tam boni quam mali; sed non omnes immutabimur, scilicet, in solemnitatem resurrectionis. De hoc etiam Ambrosius ait, super illud: Quoniam ipse Dominus: In ipso raptu eorum qui vivi reperientur, mors erit et resurrectio, ut anima quasi per soporem egressa de corpore, eidem in momento reddatur. Contra vero, scribens ad Marcellam, Hieron. testari videtur, dicens, Epist. c. 4, quosdam in fine seculi adveniente Christo non esse morituros, sed vivos repertos in immortalitatem repente mutandos; horum autem quid verius sit, non est humani judicii definire.
 
@@ -6274,7 +6273,7 @@ DISTINCTIO XLIV. DE AETATE ET STATURA RESURGENTIUM.
 ### Quod resurget quidquid fuit de substantia et natura corporis, et in eadem parte corporis.
 
 
-[0946] {#pl.192.0946}
+[946] {#pl.192.946}
 Quod resurget quidquid fuit de substantia et natura corporis, et in eadem parte corporis.
 2. Non enim perit Deo terrena materies, de qua mortalium creatur caro; sed in quemlibet pulverem cineremve solvatur, in quoslibet halitus aurasque diffugiat, et in quamcumque aliorum corporum substantiam, vel in ipsa elementa vertatur; in quorumcumque etiam animalium vel hominum cibum carnemque mutetur, illi animae in puncto temporis redibit, quae illam carnem primitus ut homo fieret, cresceret, viveret, animavit. Ipsa ergo terrena materies quae discedente anima fit cadaver, non ita in resurrectione reparabitur, ut ea quae dilabuntur et in alias atque alias rerum species vertuntur, quamvis ad corpus redeant unde dilapsa sunt, ad easdem quoque corporis partes ubi fuerunt, redire necesse sit. Alioquin si capillus redit, quem tam crebra tonsura detraxit; si unguibus, quos toties depressit exsectio, immoderata et indecens cogitantibus resurrectionem carnis, et ideo non credentibus, occurrit infirmitas. Sed quemadmodum si statua cujuslibet solubilis metalli igne liquesceret, vel contereretur in pulverem, vel confunderetur in massam, et eam vellet artifex rursum ex illius materia et quantitate reparare, nihil interesset ad ejus integritatem, quae particula materiae cui membro statuae redderetur; dum tamen totum ex quo constituta fuerat, restituta resumeret; ita Deus, mirabiliter atque ineffabiliter artifex, de toto quo caro nostra extiterat eam mirabili celeritate restituet, nec aliquid attinebit ad ejus redintegrationem, utrum capilli ad capillos redeant, et ungues ad ungues; an quidquid eorum perierat, mutetur in carnem, et in partes alias corporis revocetur; curante artificis providentia ne quid indecens fiat. Indecorum quippe aliquid ibi non erit; sed quidquid ibi futurum est, hoc decebit, quia nec futurum est, si non decebit. (Aug., in Enchir., cap. 88. Hugo, lib. 2 de Sacramentis, parte 1, cap. 19. Idem Aug., in Ench. c. 90.)
 
@@ -6289,7 +6288,7 @@ Si mali tunc habeant quas hic habuerunt deformitates.
 ### Quod non consumentur corpora quae tunc ardebunt.
 
 
-[0947] {#pl.192.0947}
+[947] {#pl.192.947}
 Quod non consumentur corpora quae tunc ardebunt.
 5. Si vero quaeritur de corporibus malorum, quomodo in igne ardeant et non consumantur, August., de Civit. Dei, lib. 21, cap. 1 et 3, variis exemplis astruit, et sempiternis ignibus ea ardere, et non consumi illa combustione, sicut anima cujus praesentia corpus vivit, et dolorem pati potest, mori autem non potest. Hoc enim erit tunc in corporibus damnatorum, quod tunc esse scimus in animis omnium.
 
@@ -6308,7 +6307,7 @@ De abortivis foetibus et monstris.
 ### DISTINCTIO XLV. DE DIVERSIS ANIMARUM RECEPTACULIS.
 
 
-[0948] {#pl.192.0948}
+[948] {#pl.192.948}
 DISTINCTIO XLV. DE DIVERSIS ANIMARUM RECEPTACULIS.
 1. Praeterea sciendum est quod omnes animae, ut ait August., super Joan., tract. 49, cum de hoc seculo exierint, diversas habent receptiones: bonae habent gaudium, malae vero tormenta. Sed cum facta fuerit resurrectio, et bonorum gaudium amplius erit, et malorum tormenta graviora, quando cum corpore torquebuntur. Ex his ostenditur quod majus erit gaudium sanctorum in resurrectione et post, quam fuerit ante; et quod diversa receptacula habebunt animae sanctorum. De quibus idem August. ait, de Verb. Apost.: Tempus quod inter hominis mortem et ultimam resurrectionem interpositum est, animas abditis receptaculis continet, sicut unaquaeque digna est vel requie, vel aerumna, pro eo quod sortita est in carne dum viveret.
 
@@ -6319,7 +6318,7 @@ De suffragiis defunctorum.
 ### De officiis sepulturae.
 
 
-[0949] {#pl.192.0949}
+[949] {#pl.192.949}
 De officiis sepulturae.
 3. De pompis vero exequiarum, idem August. ita dicit: Pompa funeris, agmina exequiarum, sumptuosa diligentia sepulturae, vivorum sunt qualiacumque solatia, non adjutoria mortuorum. Quia si aliquid prodest impio sepultura pretiosa, oberit pio vilis, vel nulla. Praeclaras exequias in conspectu hominum purpurato illi diviti exhibuit turba famulorum; sed multo clariores in conspectu Domini, ulceroso illi pauperi ministerium exhibuit angelorum, qui eum extulerunt non in marmoreum tumulum, sed in Abrahae gremium. Sit tamen cura mortuos sepeliendi, et sepulcra construendi, quia haec in Scripturis sanctis inter bona opera deputata sunt; nec solum in corporibus patriarcharum aliorumque sanctorum, sed etiam in ipsius Domini corpore qui ista fecerunt, laudati sunt. Impleant igitur homines erga suos officia postremi muneris, et sui humani lenimenta moeroris. Verum illa quae adjuvant spiritus defunctorum, scilicet, oblationes, orationes, multo observantius procurent. (In sermone de Verbis Apost., et de Civ. Dei, lib. 1, c. 12; et in lib. de Cura pro mort. gerenda, cap. 2.)
 
@@ -6334,7 +6333,7 @@ Quibus suffragiis juvabuntur mediocriter boni, qui in fine invenientur.
 ### Quomodo sancti glorificati audiunt preces supplicantium; et quomodo intercedunt pro nobis ad Dominum.
 
 
-[0950] {#pl.192.0950}
+[950] {#pl.192.950}
 Quomodo sancti glorificati audiunt preces supplicantium; et quomodo intercedunt pro nobis ad Dominum.
 6. Sed forte quaeris numquid preces supplicantium sancti audiunt, et vota postulantium in eorum notitiam perveniunt. Non est incredibile animas sanctorum, quae in abscondito faciei Dei veri luminis illustratione laetantur, in ipsius contemplatione ea quae foris aguntur intelligere, quantum vel illis ad gaudium, vel nobis ad auxilium pertinet. Sicut enim angelis, ita et sanctis qui Deo assistunt, petitiones nostrae innotescunt in Verbo Dei, quod contemplantur. Unde et dicuntur angeli orationes et vota nostra offerre Deo; non quia eum doceant, sed quia ejus voluntatem super eis consulunt. (Hug., de Sacram., lib. 2, part. 16, c. ult.) Unde Aug., in lib. de Orando ad Deum; Angelis, qui sunt apud Deum, innotescunt petitiones nostrae, ut quodammodo offerant Deo, et de his consuiant; et quod Deo jubente implendum esse cognoverint, hoc nobis evidenter vel latenter reportent. Unde et angelus hominibus ait, Tobiae 12: Cum oraretis, orationem vestram obtuli Deo. Ad omnia quidem scienda sufficit Deo sua perfectio; habet tamen nuntios, id est, angelos, non qui ei quae nescit annuntient (non enim sunt ulla quae nesciat), sed bonum eorum est de operibus suis ejus consulere veritatem; et hoc est quod ei dicuntur nonnulla nuntiare, non ut ipse ab eis discat, sed ut ab eo ipsi per Verbum ejus sine corporali sono nuntient etiam quod voluerit, ab eo missi ad quos voluerit, totum ab illo per illud Verbum ejus audientes, id est, in ejus veritate invenientes, quid sibi faciendum, quibus et quando nuntiandum sit (in lib. 15 de Trin., c. 13) . Nam et nos orantes eum, non eum docemus, quia novit (ut ait Verbum ejus) Pater vester quid vobis necessarium sit priusquam petatis ab eo. Nec ista ex parte cognovit; sed futura omnia temporalia, atque in eis etiam quid et quando ab illo petituri fueramus; et quos et de quibus rebus vel exauditurus, vel non exauditurus esset, sine initio ante praescivit. Non ergo dicitur angelus orationes nostras offerre Deo, quasi Deus tunc noverit quid velimus et quo indigeamus; quae omnia antequam fiant, sicut et postquam facta sunt, novit; sed quia necesse habet rationalis creatura temporales causas ad aeternam Veritatem referre, sive petendo quid erga se fiat, sive consulendo quid faciat. (Aug., ibid. continue, et in lib. de Gratia novi et veteris Test., et super illud. Phil. c. Gaudete. )
 
@@ -6345,7 +6344,7 @@ Quod dictum est de angelis attribuit sanctis animabus.
 ### DISTINCTIO XLVI. SI VALDE MALIS DETUR MITIGATIO POENAE.
 
 
-[0951] {#pl.192.0951}
+[951] {#pl.192.951}
 DISTINCTIO XLVI. SI VALDE MALIS DETUR MITIGATIO POENAE.
 1. Sed quaeritur hic de valde malis, utrum et ipsi in aliqua poenarum mitigatione Dei misericordiam sentiant, ut minus quam meruerint puniantur. Quidam autumant eos nullam relevationem poenae habituros; quod confirmant Jacobi auctoritate dicentis, c. 2: Judicium sine misericordia fiet illi qui non fecit misericordiam. Aug. etiam, super octonarium, 19 Matth. 5, ait: Misericordia hic, judicium in futuro. Idem distinguens quomodo omnes viae Domini sint misericordia et veritas, ait: Erga sanctos, omnes viae Dei misericordia; erga iniquos, omnes veritas: quia et in judicando subvenit, et ita non deest misericordia; et in miserando id exhibet quod promisit, ne desit veritas. Erga omnes autem quos liberat et condemnat, omnes viae sunt misericordia et veritas; quia ubi non miseretur, vindictae veritas datur. Dicens ubi non miseretur, dat intelligi aliquid a Deo fieri, ubi ipse non miseretur. Sed his occurrit quod ait Cassiod. super psal. 50, loquens de misericordia et pietate Dei: Hae duae, inquit, res judicio Dei semper adjunctae sunt. Ergo et in punitione malorum non est justitia sine misericordia. Idem, super psal. 100, de judicio et misericordia ait: Haec duo mutua societate sibi junguntur. In his breviter omnia opera Dei includit. August. quoque, in Ench., respondens illis qui reproborum supplicia finem habitura contendunt, ita illorum repellit opinionem, asserens reprobos perpetuo puniendos, ut eorum supplicia mitigari aliquatenus non neget. Frustra, inquit, nonnulli aeternam damnandorum poenam et cruciatus sine intermissione perpetuos humano miserantur affectu, atque ita futurum esse non credunt; non quidem Scripturis adversando divinis, sed pro suo motu dura quaeque molliendo, et leviorem flectendo sententiam; quae putant in eis terribilius esse dicta quam verius. Non enim (inquiunt) obliviscetur misereri Deus, aut continebit in ira sua misericordias suas, psal. 76. Hoc quidem in psalmo legitur; sed de his intelligitur qui sunt vasa misericordiae, Rom. 9, quia et ipsi non pro meritis suis, sed Deo miserante de miseria liberantur. Aut si hoc ad omnes existimant pertinere, non ideo necesse est ut damnationem opinentur finiri posse eorum de quibus dictum est, Matth. 25: Ibunt hi in supplicium aeternum; ne hoc modo putetur habitura finem felicitas eorum de quibus e contrario dictum est: Justi autem in vitam aeternam. Sed poenas damnatorum certis temporibus existiment (si hoc his placet) aliquatenus mitigari. Et sic quippe intelligi potest manere ira Dei in illis, id est, ipsa damnatio. Haec enim vocatur ira Dei, non divini animi perturbatio, ut in ira sua, id est, manente ira sua, non contineat miserationes suas, non aeterno supplicio finem dando, sed levamen adhibendo vel interponendo cruciatibus; quia nec psalmus ait ad finiendam iram suam, vel post iram suam, sed in ira sua. Quae si sola esset, alienari a regno Dei, et carere magna multitudine dulcedinis Dei, tam grandis tamen est poena, ut ei possint nulla tormenta quae novimus comparari; si illa sit aeterna, ista autem sit quamlibet multis seculis longa. Manebit ergo sine fine mors perpetua damnatorum; et ipsa omnibus erit communis, sicut manebit communiter omnium vita aeterna sanctorum. Ecce ita asserit hic poenas reproborum non esse finiendas, quod non improbat, si dicatur eorum supplicio aliquod levamen adhiberi. Unde non incongrue dici potest Deum, etsi juste id possit, non omnino tantum punire malos in futurum quantum meruerunt; sed eis aliquid, quantumcumque mali sint, de poena relaxare.
 
@@ -6356,14 +6355,14 @@ Determinat praemissas auctoritates.
 ### De justitia et misericordia Dei.
 
 
-[0952] {#pl.192.0952}
+[952] {#pl.192.952}
 De justitia et misericordia Dei.
 3. Sed quomodo justitiam Dei et pietatem, id est, misericordiam, supra Cassiodorus duas esse res dixit, quae semper adjunctae sunt judicio Dei? Justitia enim Dei et misericordia non duae res sunt, sed una res, id est, una divina essentia est, sicut supra pluribus auctoritatibus ostensum est; quia non est Deo aliud esse misericordem quam misericordiam; nec justum quam justitiam; sed idem prorsus. Nec aliud est ei esse misericordem quam justum, vel misericordiam quam justitiam; sed omnino idem, quia non denominative, sed essentialiter haec de Deo dicuntur. Cur ergo dicit Scriptura de operibus Dei, quaedam esse misericordiae, quaedam justitiae? Si enim justitia Dei, misericordia est, quaecumque sunt opera misericordiae, esse videntur justitiae, et e converso. His responderi potest sic: illis locutionibus quibus hujusmodi operum fiunt distinctiones, ut alia misericordiae, alia justitiae, alia bonitati attribuantur, non diversitas subjacentis, id est, rei, his vocabulis significate exprimitur, sed varietas sensuum et effectuum in creaturis monstratur. Cum enim dicitur Deus justus vel justitia, essentia divina praedicatur; et etiam quod ipse sit distributor et judex meritorum intelligi datur. Ita et cum dicitur misericors, essentia divina praedicatur, et insuper quod ipse sit miserorum liberator intelligi datur. Similiter cum dicitur bonus, essentia divina praedicatur. Et cum dicitur Deus, et insuper auctor omnium bonorum ostenditur. Ita et cum dicitur Deus, essentia divina praedicatur, et ipse timendus ostenditur. Inde ergo quaedam opera misericordiae, quaedam justitiae dicuntur, non quin divina essentia haec et illa operetur, et quin haec et illa sint opera divinae essentiae, quae dicitur misericordia et justitia; sed quia quaedam sunt quibus ostenditur judex et aequus distributor, quaedam quibus ostenditur miserator. Misericors enim dicitur in natura, miserator in exhibitione. Et in quibusdam operibus dicitur effectus esse misericordiae, in quibusdam effectus justitiae; non quod aliud efficiat justitia, aliud misericordia Dei, si ad essentiam referas; sed quia ex quibusdam effectibus intelligitur judex, ex quibusdam miserator, vel, ut quibusdam placet, justus et misericors. Sed secundum hoc occurrit quaestio, quomodo ex aliis ostendatur justus, et ex aliis misericors, cum sit idem ei esse justum et esse misericordem? Si enim secundum eamdem rationem dicitur justus et misericors, ex eo opere quo intelligitur justus, intelligitur misericors, et e converso. Sed dixi supra quia, cum dicitur Deus justus et misericors, ita eadem divina essentia significatur, et secundum eam idem praedicatur, ut etiam quaedam diversa intelligantur. Intelligimus enim per hoc eum esse miseratorem et justum judicem. Quod evidenter Orig. ostendit dicens: Omnia quae Dei sunt, Christus est; ipse sapientia ejus, ipse fortitudo, justitia, sanctitas, ipse prudentia, ipse veritas. Sed cum unum sit in subjacenti, pro varietate sensuum diversis nuncupatur vocabulis. Aliud enim significat sapientia, aliud justitia. Quando enim sapientia dicitur, disciplinis te divinarum humanarumque rerum instruere intelligitur; quando justitia, distributor vel judex meritorum insinuatur. Ita et prudentia cum dicitur, doctor et demonstrator bonarum vel malarum rerum, vel neutrarum intelligitur.
 
 ### Auctoritatibus probat quaedam justitiae, alia misericordiae, alia bonitati attribui.
 
 
-[0953] {#pl.192.0953}
+[953] {#pl.192.953}
 Auctoritatibus probat quaedam justitiae, alia misericordiae, alia bonitati attribui.
 4. Quod autem quaedam opera misericordiae, quaedam justitiae, quaedam bonitati attribuantur, in Scripturis facile est reperire. Et de misericordia quidem et justitia manifestum est; de bonitate vero et misericordia amplius latet. Sed August. docet, super psalm. 135, illa opera proprie ad misericordiam pertinere, quibus aliqui a miseria liberantur. Ad bonitatem vero non solum illa, sed facturam et gubernationem naturalium, ita dicens: Ad misericordiam pertinet, quod a peccatis mundat, et de miseria liberat; ad bonitatem vero, quod coelum et terram, et omnia valde bona creavit ut essent. Idem, super psalm. 32: Coeli non indigent misericordia, ubi nulla est miseria; et in terra hominis abundat miseria, et superabundat Dei misericordia. Miseria ergo hominis et misericordia Dei plena est terra, non coeli, qui non indigent misericordia, indigent tamen regente Domino. Omnia enim indigent Domino, et misera, et felicia, quia sine illo miser non sublevatur, felix non regitur. Item alibi, super illud: Secundum misericordiam tuam memento mei tu: Misericordia est erga miseros, bonitas erga quoslibet. Interdum tamen misericordia large accipitur ut bonitas.
 
@@ -6378,7 +6377,7 @@ DISTINCTIO XLVII. DE SENTENTIA JUDICII.
 ### Quod judicabunt sancti, et quomodo.
 
 
-[0954] {#pl.192.0954}
+[954] {#pl.192.954}
 Quod judicabunt sancti, et quomodo.
 2. Non autem solus Christus judicabit, sed et sancti cum eo judicabunt nationes. Ipse enim apostolis ait, Matth. 19: Sedebitis et vos super duodecim sedes, judicantes duodecim tribus Israel. Nec est putandum quod duodecim apostolis tantum hoc promiserit Christus. Ubi enim sedebit Paulus, qui plus omnibus laboravit, si non ibi sedebunt nisi duodecim? Per duodecim ergo sedes perfectio tribunalis, id est, universitas judicantium intelligitur, scilicet, omnes perfecti, qui relictis omnibus secuti sunt Christum. Per duodecim tribus, universitas judicandorum. Judicabunt vero eos sancti, non modo cooperatione, sed etiam auctoritate et potestate. Unde, psal. 149: Gladii ancipites in manibus eorum, id est, sententia de bonis et malis in potestate eorum. Si vero quaeritur, quae erit eorum potestas vel auctoritas in judicando, puto non ante posse sciri quam videatur, nisi divina revelatione quis didicerit.
 
@@ -6389,7 +6388,7 @@ De ordinibus eorum qui judicandi erunt.
 ### De ordine judicii, et ministerio angelorum.
 
 
-[0955] {#pl.192.0955}
+[955] {#pl.192.955}
 De ordine judicii, et ministerio angelorum.
 4. Cum autem in Evangelio legatur quod Dominus mittet angelos suos qui colligent de regno ejus omnia scandala, et mittent iniquos in caminum ignis; et item, Matth., 13: Exibunt angeli, et separabunt malos de medio justorum, et mittent eos in caminum ignis; et item, Matth., 24: Mittet angelos suos cum tuba, et congregabunt electos a quatuor ventis; et Propheta dicit, ps. 49: Congregate illi sanctos ejus; ministerio angelorum illa impleri dubitandum non est. Domino enim veniente ad judicium, praecedet ante eum ignis, quo comburetur facies mundi hujus; et peribit coelum et terra, non secundum substantiam, sed secundum speciem quae immutabitur; coelum quidem aereum, non aethereum. Tantum enim ascendet ignis in judicio, quantum ascenderunt aquae in diluvio. Ille autem ignis malis qui reperti fuerint vivi erit consumptio, bonis vero non, ut ait Augustinus, de Civ. Dei lib. 20, cap. 18. Hoc erit incendium mundi sanctis, quod fuit caminus tribus pueris. In quibus si aliquid purgandum fuerit, per illum ignem purgabitur. Aliis vero nullam ingeret molestiam. Purgato vero per ignem mundo, et ad judicium veniente Domino, emittetur vox illa magna qua resurgent omnes mortui; et tunc ministerio angelorum ventilabitur area, quia boni congregabuntur ibi de quatuor partibus mundi angelico ministerio; quo et rapientur obviam Christo in aera, 1 Thess. 4, reprobis in terra quam dilexerunt, remanentibus. Et tunc praeconia illa bonorum: Esurivi, et dedistis mihi manducare, et increpationes illae malorum: Esurivi, et non dedistis mihi manducare, Matth., 25, etc., proferentur vel sono vocali, vel alio modo. Denique proferetur sententia super utrosque, ibid.: Venite, benidicti; et: Ite, maledicti, etc.; et ministerio angelorum virtute Dei cooperante mittentur mali in caminum ignis, hoc est, infernum.
 
@@ -6405,7 +6404,7 @@ DISTINCTIO XLVIII. DE FORMA JUDICIS.
 Qualis apparebit tunc in forma servi.
 
 
-[0956] {#pl.192.0956}
+[956] {#pl.192.956}
 2. Sed cum in forma humana constet eum appariturum, quaeritur an in forma illa gloriosa appareat, sicut vere est, an in forma qualis in passione extitit. Quidam putant a malis talem videri, qualem crucifixerunt, id est, infirmum; quia dicit Scriptura, ut videant in quem pupugerunt. Sed aperte Augustinus, super Joan., et tract. de Trin., lib. 1, cap. 16 et 17, dicit formam servi glorificatam, a bonis et malis tunc videri; sic: Cum in forma servi glorificata judicantem viderint boni et mali, tolletur impius, ut non videat claritatem Dei qua Deus est; quam soli mundo corde videbunt, quod erit eis vita aeterna. Forma ergo humana in Christo glorificata videbitur a cunctis; unde et Christus dicitur judicaturus, quia filius hominis est. Ita enim legitur in Evangelio Joannis, c. 5: Et potestatem dedit ei judicium facere; quia filius hominis est. Non quod ipse ex virtute hominis sit judicaturus, vel quod ipse solus sine Patre et Spiritu sancto judicium sit facturus, sed quia ipse solus in forma servi judicans, bonis et malis videbitur. Cum ergo Pater non judicat quemquam sed omnem potestatem dedit Filio, non ita est intelligendum, quasi Filius solus judicet, et non Pater, sed quia forma Filii humana cunctis in judicio apparebit, non in forma infirma, sed gloriosa. Judicabit autem ex virtute divinitatis, non sine Patre et Spiritu sancto; et apparebit terribilis impiis, et mitis justis. Erit enim terror malis, et lumen justis.
 
 ### Quare secundum formam servi dicitur Christus suscitaturus corpora.
@@ -6419,7 +6418,7 @@ De loco judicii.
 ### De qualitate luminarium, et temporis, post judicium.
 
 
-[0957] {#pl.192.0957}
+[957] {#pl.192.957}
 De qualitate luminarium, et temporis, post judicium.
 5. Veniente autem ad judicium Domino in fortitudine et potestate magna, sol et luna dicuntur obscurari, non sui luminis privatione, sed superveniente majoris luminis claritate. Virtutes quoque coelorum, id est, angeli, dicuntur moveri, non metu damnationis, vel aliqua perturbatione pavoris, sed quadam admiratione eorum quae viderint. Unde Job, c. 16: Columnae coeli pavent ad adventum ejus. Ante diem vero judicii sol et luna eclipsim patientur, sicut Joel testatur dicens, c. 2: Sol convertetur in tenebras, et luna in sanguinem, antequam veniat dies Domini magnus et horribilis. Magnus vero dicitur, propter magna quae ibi fient. Cum autem factum fuerit coelum novum, et terra nova, tunc erit lux lunae sicut lux solis, testante Isaia, c. 30: Et lux solis septempliciter, id est, sicut lux septem dierum; quia quantum luxit sol in prima conditione septem dierum ante peccatum primi hominis, tantum lucebit post judicium. Minorata enim fuit lux solis et lunae, aliorumque siderum, per peccatum primi hominis; sed tunc recipiet sol mercedem sui laboris, quia septempliciter lucebit; et tunc non erit vicissitudo diei et noctis, sed tantum dies. Unde Zacharias, c. 14: Et erit dies una quae nota est Domino, non dies neque nox; et in tempore vesperae erit lux, quia tunc non erit varietas diei et noctis quae modo est, sed continua dies et lux. Isaias tamen videtur dicere quod tunc non luceat sol vel luna, loquens congregationi sanctorum: Non erit ibi, inquit, c. 60, amplius sol ad lucendum per diem, nec splendor lunae illuminabit te; sed erit tibi Dominus in lucem sempiternam. Sed his verbis non negat solem et lunam tunc lucere, sed significat his qui tunc erunt in aeterna beatitudine, nullum lucis usum praestare. Quia, ut ait Hieron., lib. 10, super eumdem locum, coeli et terrae, solis atque lunae nobis cessabit officium, et erit ipse Dominus lumen suis in perpetuum. Potest etiam intelligi illud Isaiae ea ratione dictum, quia sol et luna tunc non habebunt ortum et occasum sicut nunc. Unde Isidor., illud Isaiae quasi exponens, ait, 1, c. 5: Post judicium sol laboris sui mercedem suscipiet. Unde Propheta: Lucebit septempliciter, et non veniet ad occasum nec sol nec luna, sed in ordine quo creati sunt stabunt, ne impii in tormentis sub terra positi fruantur luce eorum. Unde Abacuc, c. 3: Sol et luna steterunt in ordine suo. Ecce aperte dicit solem et lunam tunc lucere, sed stabiliter permanere; ubi etiam significat infernum esse sub terra. Si vero quaeritur quis usus lucis solis et lunae tunc, fateor me ignorare, quia in Scripturis non memini me legisse.
 
@@ -6430,14 +6429,14 @@ DISTINCTIO XLIX. DE DIFFERENTIA MANSIONUM IN COELO ET IN INFERNO.
 ### Si omnes homines volunt esse beati.
 
 
-[0958] {#pl.192.0958}
+[958] {#pl.192.958}
 Si omnes homines volunt esse beati.
 2. Solet etiam quaeri de beatitudine, utrum eam omnes velint, et sciant quae sit vera beatitudo. De hoc August. in lib. 13 de Trin., cap. 4, ita disserit: Mirum est cum capessendae retinendaeque beatitudinis voluntas una sit omnium, unde tanta existat de ipsa beatitudine rursus diversitas voluntatum; non quod eam aliquis nolit, sed quod non omnes eam norint. Si enim eam omnes noscerent, non ab aliis putaretur esse in virtute animi, ab aliis in voluptate corporis, ab aliis atque aliis alibi atque alibi. Quomodo ergo omnes amant quod non omnes sciunt? Quis potest amare quod nescit, sicut supra disputavi? Cur ergo beatitudo amatur ab omnibus, nec tamen scitur ab omnibus? An forte sciunt omnes quae ipsa sit, sed non omnes sciunt ubi sit, et inde contentio est? An forte falsum est quod pro vero posuimus, beate vivere omnes homines velle? Si enim beate vivere est, verbi gratia, secundum animi virtutem vivere, quomodo beate vivere vult, qui hoc non vult? Nonne verius diximus: Homo ille non vult beate vivere, quia non vult secundum virtutem vivere, quod solum est beate vivere? Non ergo omnes beate vivere volunt, imo pauci hoc volunt, si non est beate vivere, nisi secundum virtutem animi vivere, quod multi nolunt. Itane falsum erit, unde nec ipse Cicero dubitavit? Ait enim in Hortensio: Beati certe omnes esse volumus. Absit ut hoc falsum esse dicamus. Quid ergo? An dicendum est, etiamsi nihil aliud sit beate vivere quam secundum virtutem animi vivere, tamen et qui hoc non vult, beate vivere vult? Nimis quidem hoc videtur absurdum. Tale enim est ac si dicamus: Qui non vult beate vivere, vult beate vivere. Istam repugnantiam quis audiat? quis ferat? et tamen ad hanc contrudit necessitas, si et omnes beate vivere velle verum est, et omnes volunt sic vivere quomodo solum vivitur beate. An illud ab his angustiis poterit nos eruere, si dicamus nihil esse beate vivere, nisi vivere secundum delectationem suam; et ideo falsum non esse quod omnes beate vivere velint, quia omnes ita volunt ut quemque delectat? Sed id quidem falsum est. Velle enim quod non deceat, est esse miserrimum. Nec tam miserum est non adipisci quod velis, quam adipisci velle quod non oporteat. Quis ita caecus sit, ut dicat aliquem ideo beatum, quia vivit ut vult? cum profecto etsi miser esset, minus tamen esset, si nihil eorum quae perperam voluisset, habere potuisset. Mala enim voluntate sed sola miser quisque efficitur; sed miserior, cum desiderium malae voluntatis impletur. Quapropter, quoniam verum est quod omnes homines esse beati velint, idque ardentissimo amore appetant, et propter hoc caetera quaecumque appetant; nec quisquam potest amare quod omnino quid vel quale sit nescit, nec potest nescire quid sit, quod se velle scit, sequitur ut omnes beatam vitam sciant. Omnes autem beati habent quod volunt, quamvis non omnes qui habent quod volunt continuo sint beati. Continuo autem miseri sunt, qui vel non habent quod volunt, vel id habent quod non recte volunt. Beatus ergo non est nisi qui et habet omnia quae vult, et nihil vult male. Ille quippe beate vivit, qui vivit ut vult, nec male aliquid vult. Cum ergo ex his duobus constet beata vita, licet in malis sit aliquis bonus, non tamen nisi finitis omnibus malis est beatus. Cum ergo ex hac vita, qui in his miseriis fidelis et bonus est, venerit ad beatam vitam, tunc erit vere quod nunc nullo modo esse potest, ut sic homo vivat quomodo vult. Non enim ibi volet male vivere, aut volet aliquid quod deerit, aut deerit aliquid quod voluerit. Quidquid amabitur aderit, nec desiderabitur quod non aderit. Et omne quod ibi erit, bonum erit, et summus Deus summum bonum erit: et quod est omnino beatissimum, ita semper fore certum erit. Beatos autem esse se velle, omnium hominum est. Beatos se esse velle, omnes in corde suo vident, nec tamen omnium est fides, qua ad beatitudinem pervenitur. (Ibid., c. 3 et 7.)
 
 ### Si quid de Deo cognoscit aliquis, quod ibi non intelligant omnes.
 
 
-[0959] {#pl.192.0959}
+[959] {#pl.192.959}
 Si quid de Deo cognoscit aliquis, quod ibi non intelligant omnes.
 3. Solet etiam quaeri utrum aliquid de Deo cognoscat aliquis magis meritus, ut Petrus, quod non cognoscat aliquis minus meritus, ut Linus. Pluribus videtur quod omnia de Deo ad beatitudinem spectantia omnes communiter electi cognoscant, sed differenter. Nihil enim in Deo noscibile majus digniusque videtur, quam eum intelligere trinum et unum. Hoc autem omnes tunc per speciem cognoscent. Unde sequitur ut non sit aliquid beatitudini pertinens incognitum alicui beatorum. Omnes ergo cuncta illa videbunt, quorum cognitio servit beatitudini; sed in modo videndi different. Alius enim alio magis, alius alio minus fulgebit.
 
@@ -6452,7 +6451,7 @@ Si major sit beatitudo sanctorum post judicium.
 ### DISTINCTIO L. SI MALI IN INFERNO PECCABUNT.
 
 
-[0960] {#pl.192.0960}
+[960] {#pl.192.960}
 DISTINCTIO L. SI MALI IN INFERNO PECCABUNT.
 1. Hic oritur quaestio ex praemissis ducens originem. Supra enim August., Ench. c. 111, loquens de malis in inferno damnatis, et bonis in coelo glorificatis, dixit quod nec bonis voluntas, nec malis facultas esse peccandi poterit. Et de bonis quidem constat, sed de malis a quibus voluntatem malam non removet, quaeritur quomodo sit verum eos non posse peccare; imo, quomodo verum sit eos non peccare, cum malam habeant voluntatem. Quidam autumant illam voluntatem non esse peccatum, sed supplicium tantum. Alii vero peccatum esse fatentur, sed per illud eos non mereri aliquam poenam, quia non est ibi locus merendi. Illud ergo peccatum dicunt non esse meritum supplicii, sed supplicium mali meriti, quod in hac vita praecessit. De hoc autem Augustinus ita dicit, in lib. de Fide ad Petrum, c. 3, 26: Tempus acquirendi vitam aeternam in hac tantum vita Deus hominibus dedit, ubi voluit etiam poenitentiam esse fructuosam. Ideo hic poenitentia fructuosa est, quia potest hic homo deposita nequitia bene vivere, et mutata voluntate merita simul operaque mutare, et ea gerere quae Deo placeant. Quod qui in hac vita non fecerit, habebit quidem poenitentiam in futuro seculo de malis suis, sed indulgentiam in conspectu Domini non inveniet; quia etsi erit stimulus poenitudinis, tamen nulla erit ibi correctio voluntatis. A talibus enim ita culpabitur iniquitas sua, ut nullatenus ab eis possit vel diligi, vel desiderari justitia. Voluntas enim eorum talis erit, ut habeat semper in se malignitatis suae supplicium, nunquam tamen recipere possit bonitatis affectum. Quia sicut illi qui cum Christo regnabunt, nullas in se malae voluntatis reliquias habebunt, ita illi qui erunt in supplicio aeterni ignis cum diabolo et angelis ejus deputati, sicut nullam habebunt ulterius requiem, sic bonam nullatenus poterunt habere voluntatem. Et sicut cohaeredibus Christi dabitur perfectio gratiae ad aeternam gloriam, ita consortibus diaboli cumulabit ipsa malignitas poenam, quando exterioribus deputati tenebris, nullo illustrabuntur interiori lumine veritatis (Ench., c. 111) . Ex his apparet reprobos in inferno poenitentiam sic gesturos, ut per eam pravam voluntatem non deserant; et illa maligna voluntas erit eis ad cumulum poenae, per quam tamen non merebuntur, quia nullus meretur nisi in hac vita.
 
@@ -6463,7 +6462,7 @@ Quare dicuntur tenebrae exteriores.
 ### De animabus damnatorum, si quam habent notitiam eorum quae hic fiunt.
 
 
-[0961] {#pl.192.0961}
+[961] {#pl.192.961}
 De animabus damnatorum, si quam habent notitiam eorum quae hic fiunt.
 3. Praeterea quaeri solet si reproborum animae quae nunc in inferno cruciantur, notitiam habeant eorum quae circa suos in hac vita geruntur, et si aliquo modo doleant super infortuniis suorum charorum. Hanc quaestionem August. commemorat, super psal. 168, ex parte eam explicans, ex parte vero insolutam relinquens, ait enim: Quaeret aliquis an ullus dolor tangat mortuos de his quae in suis post mortem contingunt, vel quomodo ea quae circa nos aguntur noverint spiritus defunctorum. Cui respondeo magnam esse quaestionem, nec in praesenti disserendam. Verumtamen breviter dici potest quod est cura mortuis de suis charis, ut de divite legitur, qui dum tormenta apud inferos pateretur, levavit oculos ad Abraham, et inter alia dixit, Luc. 16: Habeo enim quinque fratres, mitte aliquem ex mortuis, ut testetur illis ne et ipsi veniant in hunc locum tormentorum. Habent enim mortui curam de vivis, quos sciunt vivere, quia nec in locis poenarum vident eos, ubi dives sine fratribus erat; nec in requie beatorum, ubi Lazarum et Abraham, quamvis longe, agnoscebat. Non tamen ideo consequens est eos scire quae circa charos suos aguntur hic, vel laeta, vel tristia.
 
@@ -6474,7 +6473,7 @@ Quomodo accipienda sunt quae de Lazaro et divite leguntur.
 ### Si se vident boni et mali.
 
 
-[0962] {#pl.192.0962}
+[962] {#pl.192.962}
 Si se vident boni et mali.
 5. Solet etiam quaeri utrum vicissim se videant illi qui sunt in inferno, et illi qui sunt in gloria. Sicut sancti tradunt, et boni malos, et mali bonos vident usque ad judicium. Post judicium vero boni videbunt malos, sed non mali bonos. Unde Greg., super illud: Factum est autem, homil. 40: Infideles in imo positi ante diem judicii fideles super se in requie attendunt, quorum gaudia post contemplari non possunt.
 
@@ -6493,16 +6492,16 @@ ARTICULI IN QUIBUS MAGISTER SENTENTIARUM NON TENETUR COMMUNITER AB OMNIBUS.
 ### IN PRIMO LIBRO.
 
 
-[0961] {#pl.192.0961}
+[961] {#pl.192.961.2}
 IN PRIMO LIBRO.
 Primo, quod charitas qua diligimus Deum et proximum est Spiritus sanctus. Dist. XVII, cap. II, vel quod charitas quae est amor Dei et proximi non est aliquid creatum.
 
 
-[0962] {#pl.192.0962}
+[962] {#pl.192.962.2}
 Secundo, quod nomina numeralia dicta de Deo dicuntur solum relative. Dist. XXIV, cap. Et si diligenter. Vel haec nomina numeralia trinus et Trinitas non dicunt positionem sed privationem tantum.
 
 
-[0963] {#pl.192.0963}
+[963] {#pl.192.963}
 Tertio, quod simile et aequale similiter dicuntur de Deo privative. Dist. XXI, cap. Et hoc idem.
 Quarto, quod Deus semper potest quidquid aliquando potuit, et vult quicquid voluit, et scit quicquid scivit. Dist. XLIV, cap. Praeterea quaeri solet.
 
@@ -6529,7 +6528,7 @@ Quarto, quod parvuli ante octavum diem morientes incircumcisi peribant, et quod 
 Quinto, quod quaedam sacramenta novae legis instituta sunt in remedium tantum, ut matrimonium. Dist. II, cap. I Jam ad sacramenta
 
 
-[0964] {#pl.192.0964}
+[964] {#pl.192.964}
 Sexto, quod baptizati baptismo Joannis non ponentes spem in illo, non erant baptizandi Baptismo Christi. Dist. II, cap. ult. Hic considerandum. Vel aliter: Baptismus Joannis cum impositione manuum aequipollebat Baptismo Christi; ita quod baptizatus baptismo Joannis non erat baptizandus.
 Septimo, quod Deus potuit dare potentiam creaturae creandi et interius abluendi, id est, peccata dimittendi. Dist. V, cap. ult. Hic quaeritur quae sit. Vel sic quod Deus poterat dare potestatem aliis baptizandi interius, et quod creatura potuerit suscipere, et similiter quod Deus potest potestatem creandi creaturae communicare, et creare per creaturam tanquam per ministrum. Dist. V.
 Octavo, quod schismatici degradati, praecisi ab Ecclesia haeretici, excommunicati, non habent potestatem consecrandi corpus Christi. Dist. XIII, cap. Illi vero.
@@ -6543,5 +6542,5 @@ Decimo quinto, quod peccata deleta non patefiant aliis in judicio. Dist. LXIV, c
 Praedictis erroribus sequentem adjungemus propositionem, quae defuncto auctore ab Alexandro III papa damnata est, nempe: Christus, secundum quod est homo, non est aliquid; qua voce illud sane significare intendebat inclytus auctor, scilicet quod Christus . . . non est aliquid ABSOLUTUM, QUOD PERSONAM CONSTITUAT; mens vero ipsius verbis supra enuntiatis non sat clare patefiebat.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 Habetur in antiquo, Cassiodori. Non invenitur super Cant., sed ad sensum Ezech. Hic contradicitur Magistro a plerisque modernis doctoribus. Hic textus non habetur in lib. Job juxta Vulgatam editionem, sed secundum septuaginta interpretes. De hoc vide in Glossa ordinaria, ad illud. Gen. 1: Faciamus hominem, etc. Lib. de parvulorum Baptismo primo, qui alias dicitur de peccatorum Meritis et Remissione, in c. 37 et tom. 7. Tom. 7, lib. de Natura et Gratia, contra Pelagianos, cap. 17. Aug., tom. 1, lib. 2, de Gen., c. 14. Vulgata editio habet cogitationes. Aug., tom. 4, lib. 1, ad Simplicianum, circa medium, quaest. 2. In tom. 2, epist. 106, in Glos. super illud Rom. 5: Justificati igitur. Epist., 105, in tom. 2, et tom. 6, enarratione ad psal. 98, circa medium; et enarratione ad ps. 102, non longe a principio. Lib. 3, c. 18, in tom. 1; et lib. de Natura et Grat., cap. 67, in tom. 7, lib. 1, cap. 9. Alias dicitur de peccatorum Meritis et Remissione, contra Pelagianos, c. 21. In lib. 2 ad Valerium, de Nuptiis et Concupiscentia, cap. 28, in tom. 7. Tom. 9, tract. ad caput 1 Joan. Quae contra Pelagianos hypognosticon dicitur, in fine, tomo 7. In commentario ad cap. 1 Ezechielis super eo loco: Et scintillae quasi aspectus aeris candentis; in tomo 5. Tom. 1, in lib. Offic., l. 1, c. 3; tom. 8, praefat. ad illum psal. Tom. 1, in lib. de liber. Arbit., c. 12; et lib. Retract., l. 1, c. 9 et 22. In libro qui alias dicitur de Praedestinatione sanctorum, c. 15. Lib. 1 Comment. ad cap. 1 Epist. ad Ephes., super eo loco: In charitate praedestinans, etc.; in tom. 9, longe post principium. Concione prima enarrationis in psal. 32 super eo loco: Rectos decet collaudatio, in tom. 8. Lib. 10 de Trin., longe satis ab initio, sed ante medium. In lib. 2, contra Maximinum, cap. 5; et lib. 3, c. 2. Vide in Glos. ordinaria ad illud ad Philippenses 2. Tom. 4, in Comment. ad cap. 2 Epist. ad Philip., in medio; et citatur in Glossa ordinaria ad eumdem locum Pauli. In Glossa ordinaria sup. cap. 9 Epistolae ad Hebraeos. In lib. de Unitate Trin., ad Optatum, contra Felicianum, cap. 14, in tom. 6. Tom. 8, dist. 2, l. 3, c. Assumpsit, concion. 2, super eo versu ps. 48: Sicut oves in inferno positae. Tom. 4, Comment. ad cap. 22 Luc., super eo loco: Pater, in manus tuas commendo spiritum meum. Lib. 6, qui de Beatitudine Filii Dei dicitur, ad Theophylum. Aug., tom. 7, in lib. de Perfectione humanae justitiae, contra Coelestium, ante medium. Aug., ad Julianum comitem; et habetur de Poen. dist., c. 2. Tom. 9, tract. 8, super cap. 4 Epist. Joan., post medium, super cantic. 8. Tom. 4, super cap. 9 Epist. ad Rom., ad eum locum: Quia major serviet minori. Aug., eod. tract.; et tom. 2. epist. 120, ad Horat., de Gratia novi Testamenti, c. 21. Aug., tom. 6, l. 22, contra Faustum Manichaeum, c. 71. Aug., tom. 8, super psal. 5, ad eum versum: Perdes omnes qui loquuntur mendacium, non longe a principio narrationis. Tom. 4, lib. contra mendacium, ad Consentium, c. 12, in fine; et Enchirid. c. 18. Magister hic non tenetur. Non tenetur hic Magister. Non tenetur hic Magister. Hic non tenetur Magister. Cap. 14, super Epist. ad Rom., super illud: Unusquisque in sensu suo abundet. Tom. 4 non longe a fine commentarii ad c. 12 ad Rom. Hic Magister non tenetur.

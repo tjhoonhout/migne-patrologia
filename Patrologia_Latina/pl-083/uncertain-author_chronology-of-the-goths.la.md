@@ -1,17 +1,17 @@
 ---
-id: pl.083.903
-sigla: pl.83.chronology-of-the-goths
+id: pl.083.903.la
+work: pl.083.903
 title: "Chronology of the Goths"
-work: "Chronology of the Goths"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1118C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/903.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Chronology of the Goths
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1118C  
-
 [83] {#pl.83.83}
 Chronologia Gothicorum
 APPENDIX V. Chronologia, et series Gothicorum regum ex Codice Regiovaticano 667.

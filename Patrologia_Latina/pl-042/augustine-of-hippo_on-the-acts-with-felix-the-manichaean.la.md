@@ -1,17 +1,17 @@
 ---
-id: pl.042.2745
-sigla: pl.42.on-the-acts-with-felix-the-manichaean
+id: pl.042.2745.la
+work: pl.042.2745
 title: "On the Acts with Felix the Manichaean"
-work: "On the Acts with Felix the Manichaean"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2745.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # On the Acts with Felix the Manichaean
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 De actis cum Felice Manichaeo
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE ACTIS CUM FELICE MANICHAEO Libri Duo.
@@ -28,7 +27,7 @@ S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE ACTIS CUM FELICE MANICHAEO Libri Du
 ADMONITIO.
 
 
-[0517] {#pl.42.0517}
+[517] {#pl.42.517}
 De iisdem contra Felicem disputationibus Possidius in Augustini Vita, cap. 16, scribit: « Cum quodam etiam Felice, de numero eorum quos Electos dicunt iidem Manichaei, quique Hipponem venerat eumdem seminaturus errorem, publice in Hipponensi ecclesia notariis excipientibus disputavit beatus Augustinus, populo astante; et post secundam vel tertiam collationem ille manichaeus frustrata vanitate et errore illius sectae ad nostram conversus est fidem atque Ecclesiam, sicut eadem relecta docere poterit scriptura. » Ubi tres Possidius indicat habitas collationes, ea scilicet computata, quam sine notariis pridie Gestorum publicorum habuit cum Felice Augustinus: unde initio libri primi ait, « Hesterno die scis te dixisse quod possis defendere scripturas Manichaei. » In priorem istam collationem respicit et illud quod dicit Felix, lib. 1, cap. 14: « Si mihi attuleris scripturas Manichaei, quinque auctores quos tibi dixi. » Intellige, « hesterno die dixi: » nam ipso die Gestorum nihil notatur de quinque illis auctoribus dictum ante a Felice.
 Confer epistolam Augustini 79, presbytero cuidam manichaeo, quem nos in tomi secundi praefatione Felicem esse conjectabamus, scriptam. Ad hunc ipsum spectare videtur professio a Felice quodam, converso ex Manichaeorum haeresi, palam facta de sibi notis Manichaeis, quam in Appendice tomi quinti Annalium edidit Baronius, descriptam ex Gervasiani Parisiensis collegii codice, in quo post librum de Haeresibus ad Quodvultdeum haec leguntur: « Ego Cresconius unus ex Manichaeis scripsi, quia si discessero antequam Gesta subscribantur, sic sim habendus ac si Manichaeum non anathemaverim. Felix conversus ex Manichaeis dixi sub testificatione Dei, me omnia vera confiteri, de quo scio esse Manichaeos vel Manichaeas in partes Caesarienses, Mariam et Lampadiam uxorem Mercurii argentarii, cum quibus etiam Electum Eucharistum pariter oravimus, Caesariam et Lucillam filiam suam, Candidam quae commoratur Thipasae, Victorinam Hispanam, Simplicianum Antonini patrem, Paulum et sororem suam qui sunt Hippone, quas etiam per Mariam et Lampadiam scivi esse Manichaeas. Hoc tantum scio: quod si aliud inventum fuerit me scire supra quam dixi, me reum ego ipse confiteor. »
 
@@ -38,7 +37,7 @@ LIBER PRIMUS. ACTA PRIMAE DIEI.
 ### CAPUT PRIMUM.
 
 
-[0519] {#pl.42.0519}
+[519] {#pl.42.519}
 CAPUT PRIMUM.
 Honorio Augusto sextum consule 5 , septimo idus decembris, AUGUSTINUS episcopus Ecclesiae catholicae Hipponeregiensium regionum 6 dixit: Hesterno die scis te dixisse quod possis defendere scripturas Manichaei, et asserere quod veritatem habeant; si hoc placet tibi hodie facere, aut praesumis te posse, dic.
 FELIX manichaeus dixit: Ego me non nego dixisse defendere legem meam, si proferantur auctores legis meae in medio.
@@ -55,7 +54,7 @@ CAPUT II.
 FEL. dixit: Et Sanctitas tua mihi probet quod in Evangelio scriptum est, Christo dicente: Vado ad Patrem; et mittam vobis Spiritum sanctum paracletum, qui vos inducat in omnem veritatem (Joan. XVI, 13) . Hoc tu mihi extra scripturam istam proba esse scripturam Spiritus sancti, quod Christus promisit ubi omnis veritas reperiatur: et si invenero veritatem in aliis codicibus qui ad Manichaeum non pertinent, et Christus illos tradidit: sic enim dictum est a Christo, quia Spiritus sanctus paracletus ipse in omnem veritatem inducet: secundum Christi sermonem ego scripturas Manichaei recuso.
 
 
-[0520] {#pl.42.0520}
+[520] {#pl.42.520}
 AUG. dixit: Quoniam ergo tu probare non potuisti, quomodo sit Manichaeus apostolus Christi, et exigis ut ego probem quomodo miserit Spiritum sanctum paracletum quem promisit, ut tunc respuas scripturas Manichaei, si inveneris impletam promissionem Christi praeter scripturas Manichaei: quamvis prior ad interrogata mea respondere debueris, tamen ecce prior ipse respondeo, et ostendo tibi quando missus sit Spiritus sanctus quem Christus promisit. Et accedit ad Evangelium et ad Actus Apostolorum.
 
 ### CAPUT III.
@@ -65,21 +64,21 @@ Et cum accepisset codicem Evangelii, recitavit: Dum autem haec loquuntur, Jesus 
 ### CAPUT IV.
 
 
-[0521] {#pl.42.0521}
+[521] {#pl.42.521}
 CAPUT IV.
 Et recitavit ex Actibus Apostolorum: Primum quidem sermonem feci de omnibus, o Theophile, quae coepit Jesus facere et docere, in die quo Apostolos elegit per Spiritum sanctum, et praecepit praedicare Evangelium: quibus praebuit se vivum post passionem in multis argumentis dierum, visus eis dies quadraginta, et docens de regno Dei, et quomodo conversatus est cum illis. Et praecepit eis ne discederent ab Jerosolymis, sed sustinerent pollicitationem Patris, quam audistis, inquit, ex ore meo; quoniam Joannes quidem baptizavit aqua, vos autem Spiritu sancto incipietis baptizari, quem et accepturi estis non post multos istos dies, usque ad Pentecosten. Illi ergo convenientes, interrogabant eum dicentes: Domine, si in hoc tempore praesentabis regnum Israel? Ille autem dixit: Nemo potest cognoscere tempus, quod Pater posuit in sua potestate; sed accipietis virtutem Spiritus sancti supervenientem in vos, et eritis mihi testes apud Jerosolymam, et in tota Judaea et Samaria, et usque in totam terram. Cum haec diceret, nubes suscepit eum, et sublatus est ab eis. Et quomodo contemplantes erant cum iret in coelum, ecce duo viri adstabant illis in veste alba, qui dixerunt ad eos: Viri Galilaei, quid statis respicientes in coelum? Iste Jesus qui assumptus est in coelum a vobis, sic veniet quemadmodum vidistis eum euntem in coelum. Tunc reversi sunt Jerosolymam a monte qui vocatur Elaeon, qui est juxta Jerosolymam, sabbati habens iter. Et cum introissent, ascenderunt in superiora, ubi habitabant Petrus et Joannes, Jacobus et Andreas, Philippus et Thomas, Bartholomaeus et Matthaeus, Jacobus Alphaei, et Simon Zelotes, et Judas Jacobi. Et erant perseverantes omnes unanimes in orationibus, cum mulieribus, et Maria quae fuerat mater Jesu, et fratribus ejus. Et in diebus illis exsurrexit Petrus in medio discentium 8 , et dixit (fuit autem turba in uno, hominum quasi centum viginti): Viri fratres, oportet adimpleri scripturam istam, quam praedixit Spiritus sanctus ore sancti David de Juda, qui fuit deductor illorum qui comprehenderunt Jesum, quoniam annumeratus erat inter nos, qui habuit sortem hujus ministerii. Hic ergo possedit agrum de mercede injustitiae suae, et collum sibi alligavit, et dejectus in faciem, disruptus est medius, et effusa sunt omnia viscera ejus. Quod et cognitum factum est omnibus qui inhabitabant Jerosolymam, ita ut vocaretur ager ille ipsorum lingua Aceldemach, id est, ager sanguinis. Scriptum est enim in libro Psalmorum: Fiat villa ejus deserta, et non sit qui inhabitet in ea, et episcopatum ejus accipiat alter. Oportet itaque ex his viris qui convenerunt nobiscum in omni tempore quo introivit super nos 9 et excessit Dominus Jesus Christus, incipiens a baptismo Joannis usque in illum diem quo assumptus est a nobis, testem resurrectionis ejus nobiscum esse. Et statuit duos, Joseph qui vocabatur Barsabas, qui et Justus, et Matthiam. Et precatus dixit: Tu, Domine, cordium omnium intellector, ostende ex his duobus quem elegisti ad suscipiendum locum hujus ministerii et annuntiationis, a qua excessit Judas ambulare in locum suum. Et dederunt sortes suas 10 , et cecidit sors super Matthiam, et simul deputatus est cum undecim Apostolis duodecimus. Et cum legisset, dixit: Audivimus quis ordinatus est in locum Judae traditoris, quod paulo ante commemoravi, ne quisquam per fraudem irrepat in Apostolorum numerum, et nomine apostolatus fallat ignaros.
 
 ### CAPUT V.
 
 
-[0522] {#pl.42.0522}
+[522] {#pl.42.522}
 CAPUT V.
 Nunc videamus quod promisimus, quomodo impleta sit Christi promissio de Spiritu sancto. Et cum dixisset, legit in loco: Tempore quo suppletus est dies Pentecostes, fuerunt omnes simul in uno. Et factus est subito sonus de coelo, quasi ferretur flatus vehemens, et implevit totam illam domum, in qua erant sedentes. Et visae sunt illis linguae divisae quasi ignis, qui et insedit super unumquemque eorum. Et impleti sunt omnes Spiritu sancto, et coeperunt loqui variis linguis, quomodo Spiritus dabat eis pronuntiare. Jerosolymis autem fuerunt habitatores Judaei, homines ex omni natione quae est sub coelo. Et cum facta esset vox, collecta est turba et confusa, quoniam audiebat unusquisque suo sermone et suis linguis loquentes eos. Stupebant autem et admirabantur, ad invicem dicentes: Nonne omnes qui loquuntur, natione sunt Galilaei? Et quomodo agnoscimus in illis sermonem in quo nati sumus? Parthi, et Medi, et Elamitae, et qui habitant Mesopotamiam, Judaeam et Cappadociam 11 , Pontum et Asiam, Phrygiamque et Pamphyliam, Aegyptum et partes Libyae quae est circa Cyrenen, et qui advenerant Romani, Judaeique et Proselyti, Cretenses et Arabes, audiebant loquentes illos suis linguis magnalia Dei (Act. I-II, 11) . Et cum recitaret, dixit: Audisti nunc jam Spiritum sanctum, quomodo sit missus? Quod a me exegisti probavi; superest ut et tu facias quod promisisti: quoniam invenimus quando misit Spiritum sanctum, quem promisit; respuas illam scripturam, quae sub nomine Spiritus sancti fraudare voluit vel lectorem vel auditorem.
 
 ### CAPUT VI.
 
 
-[0523] {#pl.42.0523}
+[523] {#pl.42.523}
 CAPUT VI.
 FEL. dixit: Ego non nego id quod dixi, quia cum probatum mihi fuerit quod Spiritus sanctus docuerit veritatem quam quaero, illam respuo. Hoc enim Sanctitas tua mihi legit, ubi Spiritum sanctum Apostoli acceperunt, et in ipsis Apostolis unum quaero qui me doceat de initio, de medio, et de fine.
 AUG. dixit: Si legeris hoc dixisse Dominum, Mitto vobis Spiritum sanctum, qui doceat vos initium, medium et finem; bene me astringis ut ostendam quos docuerit Spiritus sanctus.
@@ -94,7 +93,7 @@ AUG. dixit: Tu quidem et homo es, et sicut res ipsa modo indicatura est, mendax.
 ### CAPUT VIII.
 
 
-[0524] {#pl.42.0524}
+[524] {#pl.42.524}
 CAPUT VIII.
 FEL. dixit: Iterum mihi recitetur quod dixit Apostolus. Et recitatum est: Spiritus autem manifeste dicit, et caetera quae supra sunt. FEL. dixit: Manichaeus non a fide recessit, sicut dicit Paulus, sicut caeteri recesserunt a fide quasi in sectam suam: Manichaeus autem a nulla secta recessit, ut dicatur quia a fide recessit.
 AUG. dixit: Quoniam te video nolle respondere ad quod interrogaris, ne inveniaris vel non tenere Spiritum sanctum, quem jam probavimus missum esse Apostolis, vel non esse in eorum numero quos futuros Paulus designavit, ubi et vos ipsos prophetavit; breviter respondeo: Ut secundum tuum intellectum accipiam quod dixisti, Recedent a fide: quia non recedunt a fide, nisi illi qui fuerunt in aliqua fide; Manichaeus autem in nulla fide fuit a qua recesserit, sed in qua fuit in ea permansit: hoc te interrogo, utrum Manichaeus, vel potius doctrina daemoniorum mendaciloquorum quae fuit in Manichaeo, nullos Christianos catholicos seduxerit, ut recederent a fide. Si enim multi a vobis, et per vos, et per illam doctrinam seducuntur, ut recedant a fide, et intendant spiritibus seductoribus, qualis in Manichaeo fuit; et incipiant dicere omnem concubitum esse fornicationem, unde Apostolus dicit, Prohibentes nuptias; et incipiant dicere, carnes quas comedunt homines, non esse Dei creaturam, sed daemonum facturam, et esse immunditiam, manifestum est de his praedixisse Spiritum sanctum paracletum qui erat in apostolo Paulo, quod recessuri erant a fide, intendentes spiritibus seductoribus, qualis fuit in Manichaeo. Jam ergo quia ego respondi, justum est ut tu respondeas ad quod interrogavi, utrum non dicas omnem concubitum esse fornicationem: aut si ad hoc non vis respondere, ad id quod primo interrogavi responde, ut probes Manichaeum esse apostolum Christi: aut si et hoc non vis, permitte me evacuare doctrinam ipsius, quod promisi cum legeretur epistola ejus, quam dicitis Fundamenti.
@@ -102,7 +101,7 @@ AUG. dixit: Quoniam te video nolle respondere ad quod interrogaris, ne inveniari
 ### CAPUT IX.
 
 
-[0525] {#pl.42.0525}
+[525] {#pl.42.525}
 CAPUT IX.
 FEL. dixit: Ego respondeo ad id quod dicit Sanctitas tua, quia in Paulo venit Spiritus sanctus paracletus.
 AUG. dixit: Non in solo.
@@ -115,7 +114,7 @@ AUG. dixit: Dicis te ideo non credere Spiritum sanctum paracletum in Paulo apost
 ### CAPUT XI.
 
 
-[0526] {#pl.42.0526}
+[526] {#pl.42.526}
 CAPUT XI.
 Dicebat enim, sicut lectio ipsa mox indicatura est, quia in ista vita homo cum est, non potest assequi omnia; sed ex parte assequitur in hac vita: ipse autem Spiritus sanctus, qui ex parte docet in hac vita, post hanc vitam introducet in omnem veritatem. Quod ut apertissime doceatur, audi Apostolum. Et cum diceret, ex Apostolo legit: Sive autem prophetiae evacuabuntur, sive linguae cessabunt, sive scientia evacuabitur: ex parte enim scimus, et ex parte prophetamus; cum autem venerit quod perfectum est, quod ex parte est evacuabitur. Cum essem parvulus, loquebar ut parvulus, sapiebam quasi parvulus, cogitabam quasi parvulus: cum autem factus sum vir, evacuavi ea quae parvuli erant. Videmus enim nunc per speculum in aenigmate, tunc autem facie ad faciem (I Cor. XIII, 8-12) . Et cum legeret, dixit: Jam dic mihi tu, si tempora futura Manichaei praedicebat Apostolus, utrum tu videas modo Deum facie ad faciem.
 
@@ -125,7 +124,7 @@ FEL. dixit: Non tantum ego possum contra tuam virtutem, quia mira virtus est gra
 AUG. dixit: Apparuit te probare non potuisse apostolum Christi esse Manichaeum: quare autem non potueris, breviter expono. Dixisti inde te probare Manichaeum esse apostolum Christi, quia paracletum venturum promisit Christus Spiritum sanctum: et quia non invenires quando venerit quem Christus promisit, hinc te credere ipsum esse Manichaeum. At vero ubi probavi per Scripturas sanctas, ecclesiasticas, canonicas, quando venerit apertissime Spiritus sanctus, quem venturum promisit Dominus Christus, convertisti te, ut diceres, debere tibi ostendi quid docuerit, et utrum Manichaei doctrinam evacuaverit. Cum ergo respondissem Manichaeum post Apostolos fuisse in carne; illorum autem doctrinam, antequam Manichaeus natus esset, ab ipsis fuisse praedicatam: dixi tamen unum ipsorum Apostolorum Paulum per Spiritum sanctum, qui in omnes Apostolos venerat, prophetasse etiam de ista vestra doctrina, quia futura erat, et eam appellasse doctrinam daemoniorum mendaciloquorum; ubi ostendi ea, quae dixit Paulus futura in ipsa doctrina, ad vestram professionem pertinere, id est, prohibitionem nuptiarum; quia omnem concubitum, et cum uxore, fornicationem esse dicitis: et abstinentiam a cibis quos Deus creavit; quia novi vos quosdam cibos dicere immundos, cum ipse sequatur et dicat, Omnis creatura Dei bona est (I Tim. IV, 1-4) . Cum hic a te exigerem ut responderes, dixisti Manichaeum vos docere initium, medium et finem, et cursum solis et lunae, et caetera talia, quae cum ego ostenderem ad christianam doctrinam non pertinere; respondisti apostolum ipsum Paulum dixisse, quia ex parte scit et ex parte prophetat. Dixi nos non posse scire divina, cum sumus in hac vita; et hic videre per speculum et in aenigmate, tunc autem facie ad faciem: et quaesivi a te, si hoc putas dixisse apostolum Paulum, quod venturus esset Manichaeus, qui doceret quod non poterat Paulus, pertinere ad te, qui te dicis accepisse ipsum Spiritum, videre modo Deum facie ad faciem. Quod quia non potes, manifestum est apostolum Paulum de illa vita dixisse, de qua dicit et Joannes: Dilectissimi, filii Dei sumus, et nondum apparuit quid erimus: scimus autem quia cum apparuerit, similes ei erimus; quoniam videbimus eum sicuti est (I Joan. III, 3) . Hoc tu cum audisses, dixisti te non valere contra meam virtutem: quae virtus mea non est, sed si aliqua est, ab illo mihi data est ad redarguendos errores, qui virtus est omnium fidelium suorum, et pleno corde de se praesumentium. Dixisti etiam quod te episcopalis terreat auctoritas: cum videas quanta pace inter nos agamus, quanta tranquillitate disputemus; quemadmodum populus praesens nullam tibi vim faciat, nullum terrorem incutiat, sed tranquillissimus audiat, sicut decet Christianos. Dixisti etiam timere te leges Imperatorum: hoc pro vera fide non timeret, quem Spiritus sanctus impleret: nam et Petrus apostolus in passione Domini timuit, et ter negavit; ubi autem eum paracletus, quem Christus promiserat, Spiritus sanctus implevit, pro fide Domini crucifixus est; et ille qui primo habuit negationem timoris, postea implevit gloriosissimam passionem confessionis. Tu itaque ex hoc ipso quod timere te dixisti leges Imperatorum, quamvis et de caeteris rebus, satis apparet, quod non inveneris Spiritum paracletum veritatis: quia et si non timeres, aliis rebus convincereris.
 
 
-[0527] {#pl.42.0527}
+[527] {#pl.42.527}
 FEL. dixit: Et Apostoli timuerunt.
 AUG. dixit: Timuerunt ut caverent, non ut fidem suam comprehensi edicere dubitarent. Tu autem jam hinc timere debuisti, ut non hic te inveniremus: jam in medio es; quare times, nisi quia quod dicas non habes? Nam et si Imperatores timuisses, ante tacuisses. Nunc vero cum hesterno die libellum Curatori dederis, et publice clamitaveris, cum codicibus tuis te paratum esse incendi, si aliquid mali in ipsis fuerit inventum; unde heri leges flagitabas quasi fortis, hodie veritatem fugis ut timidus.
 
@@ -135,7 +134,7 @@ FEL. dixit: Non veritatem fugio.
 AUG. dixit: Dic ergo, si vides Deum facie ad faciem, secundum pollicitationem tuam; quia dixisti apostolum Paulum de vobis dixisse quia tam plenam veritatem accepturi essetis: ut intelligamus, vel credamus, Apostolum habuisse ex parte, et te totum.
 
 
-[0528] {#pl.42.0528}
+[528] {#pl.42.528}
 FEL. dixit: Non veritatem fugio, sed veritatem quaero. Quod tu dicis, quia non teneo, probetur mihi per Scripturas deificas: hoc quaero jam.
 AUG. dixit: Prius profitere te non potuisse probare Manichaeum apostolum Jesu Christi: et quantum potuero, cum omnia exstirpata fuerint contraria de corde tuo per ministerium meum, donante Domino, insero tibi quae scit 15 scientia veritatis, quae perducat ad Deum, initians a fide.
 FEL. dixit: Quia hoc dicis tu, ut legem meam negem, et accipiam alteram, meliorem duntaxat, quod quaero ego; non hoc respondeo, ut legem meam negem antequam alteram accipiam.
@@ -154,7 +153,7 @@ AUG. dixit: Si habes illum, attende ad id quod te jamdudum interrogavi. Dixisti 
 FEL. dixit: Et ego dico, quia si Paracletus per Apostolos locutus est, et per Paulum: et ego peto Sanctitatem tuam, ut illa mihi ostendas quae jam dixi.
 
 
-[0529] {#pl.42.0529}
+[529] {#pl.42.529}
 AUG. dixit: Confitere te non potuisse ostendere quod ego interrogavi, et ostendam secundum Scripturas quod pertineat ad fidem christianam.
 FEL. dixit: Et ego, si mihi attuleris scripturas Manichaei, quinque auctores quos tibi dixi, quidquid me interrogaveris, probo tibi.
 AUG. dixit: De ipsis quinque auctoribus est ista epistola, cujus aperuimus principium, et invenimus ibi scriptum, Manichaeus apostolus Jesu Christi: et video quia ipsum principium non mihi exponis, quia non probas quomodo Manichaeus sit apostolus Jesu Christi.
@@ -182,7 +181,7 @@ AUG. dixit: Ego istos do; si habes meliores, pete.
 FEL. dixit: Quomodo istos das?
 
 
-[0530] {#pl.42.0530}
+[530] {#pl.42.530}
 AUG. dixit: Praesentes qui nos audiunt.
 FEL. dixit: Isti mihi non favent.
 AUG. dixit: Ergo tu tales quaeris qui tibi faveant, non qui veritati?
@@ -207,7 +206,7 @@ Et cum legeretur, et ventum esset ad locum ubi scriptum habet, Ita autem fundata
 FEL. dixit: Quomodo scriptum est, In principio fecit Deus coelum et terram, et terra erat invisibilis et coinquinabilis et incomposita? Ego ita intelligo: In principio fecit Deus coelum et terram, et terra erat: quasi duae terrae mihi videntur esse, secundum quod Manichaeus dicit duo regna.
 
 
-[0531] {#pl.42.0531}
+[531] {#pl.42.531}
 AUG. dixit: Quia Scripturam commemorasti nostram, quam soletis blasphemare, ad me pertinet exponere illam, et ostendere tibi, sine blasphemia esse illud scriptum, et cum veritate et non secundum Manichaeum; ut deinde tu vel in secundis mihi respondeas quod interrogavi.
 FEL. dixit: Respondeo.
 AUG. dixit: Quod scriptum est, In principio fecit Deus coelum et terram; breviter complexa est Scriptura quid fecerit Deus. Deinde quia nondum apparebat haec terra quam fecerat, antequam eam distingueret et ornaret, qualem terram fecerat Deus, secuta Scriptura exposuit, qualis terra erat de qua dixerat, In principio fecit Deus coelum et terram: tanquam cum audissemus, In principio fecit Deus coelum et terram, quaereremus, qualem terram, subjecit et ait, Terra autem, id est, illa quam fecerat Deus, invisibilis erat et incomposita (Gen. I, 1, 2) . Non ergo duas terras dixit, sed qualis illa fuerit exposuit. Tu itaque responde nunc mihi quod breviter interrogavi: Terra ista lucida et beata quam dicit Manichaeus, supra quam fundata erant regna Dei, ab ipso Deo facta erat, an genita de illo erat, an coaeterna illi erat? Unum de tribus, nisi molestum est, sine tergiversatione responde.
@@ -224,7 +223,7 @@ AUG. dixit: Quia prius est ut mihi ad id quod interrogavi respondeas, tamen feci
 CAPUT XVIII.
 
 
-[0532] {#pl.42.0532}
+[532] {#pl.42.532}
 FEL. dixit: Respondeo. Et adjecit: Dixisti ergo de terra illa in qua Deus habitat, an facta est ab illo, an generavit illam, an coaeterna illi est. Et ego dico, quia quomodo Deus aeternus est, et factura apud illum nulla est, totum aeternum est.
 AUG. dixit: Non illam ergo genuit, neque fecit?
 FEL. dixit: Non, sed est illi coaeterna.
@@ -256,7 +255,7 @@ AUG. dixit: Et ita fundata, ut a nullo unquam moveri aut concuti possit?
 FEL. dixit: Motio et concussio habet distantiam.
 
 
-[0533] {#pl.42.0533}
+[533] {#pl.42.533}
 AUG. dixit: Habeat: sed tamen talia fuerunt, ut a nullo unquam moveri aut concuti possent?
 FEL. dixit: Est distantia inter moveri et concuti.
 AUG. dixit: Non inde te interrogo.
@@ -275,7 +274,7 @@ FEL. dixit: Ego respondeo: Si nihil contra Deum est, secundum quod dixit scriptu
 AUG. dixit: Quia video te nolle respondere ad id quod te interrogo, et te interrogare ut tibi respondeam; et hoc non recuso: dum tamen memineris quia tibi interroganti ego respondeo, tu autem mihi interroganti respondere noluisti. Sed quia me interrogasti, audi quod interrogasti. Nos quidem dicimus liberatorem Christum venisse, et a peccatis nostris dicimus nos liberari, quia nos non sumus de substantia Dei geniti, sed per ejus Verbum facti a Deo. Multum autem interest inter natum de substantia Dei, et factum a Deo quod non est de substantia Dei. Quidquid ergo fecit Deus, potest esse mutabile; ipse autem Deus non est mutabilis: quia non possunt aequari opera artifici et conditori. Tu autem qui paulo ante ad interrogationem meam dixisti, quia et Pater qui generavit ibi lucis filios, et aer, et ipsa terra, et ipsi filii una substantia sunt, et aequalia sunt omnia; oportet ut dicas mihi, huic substantiae utique incorruptibili quomodo poterat nocere gens tenebrarum. Si enim poterat nocere ei, non erat natura incorruptibilis: si autem non poterat, nulla causa erat quare praelium agitaret, et illud numen quod dicit, huc mitteret.
 
 
-[0534] {#pl.42.0534}
+[534] {#pl.42.534}
 FEL. dixit: Dilationem peto, ut possim respondere.
 AUG. dixit: Quando? Cras intermissus sufficit?
 
@@ -302,19 +301,19 @@ BONIFACIUS dixit 22 : Praestabit Christus, ut si cum illo veniam, christianus es
 Augustinus episcopus Ecclesiae catholicae Hipponeregiensis, his in ecclesia coram populo Gestis subscripsi.
 
 
-[0535] {#pl.42.0535}
+[535] {#pl.42.535}
 Felix christianus, cultor legis Manichaei, his in ecclesia coram populo Gestis subscripsi.
 
 ### LIBER SECUNDUS. ACTA SECUNDAE DIEI.
 
 
-[0536] {#pl.42.0536}
+[536] {#pl.42.536}
 LIBER SECUNDUS. ACTA SECUNDAE DIEI.
 
 ### CAPUT PRIMUM.
 
 
-[0535] {#pl.42.0535}
+[535] {#pl.42.535.2}
 CAPUT PRIMUM.
 Cum ventum esset ad diem praestitutum, id est, ad pridie iduum decembrium, res sic agi coepit in ecclesia Pacis. AUGUSTINUS episcopus Ecclesiae catholicae Hipponeregiensium regionum dixit: Pridem cum sermonem haberemus, dilationem te petiisse meministi, cum ad ea quae interrogaveram in praesenti respondere non posses. Si ergo tam lato temporis spatio, post diem scilicet quintum aliquid excogitasti, responde. Hoc enim tunc interrogaveram: Si Deo nocere nihil poterat, quare bellum gessit cum gente quam dicitis tenebrarum, in quo bello naturae daemonum misceret substantiam suam, quae hoc est quod ipse, sicut jam interrogatus dixisti? Si autem nocere ei poterat, non incorruptibilem Deum colitis, qualem veritas et apostolica doctrina testatur.
 FELIX dixit: Ex quo a Sanctitate tua recessi, ut ad diem constitutum reversus essem, ut responderem tuae interrogationi, quaecumque velles interrogare, ventum est ad diem: et quia nullam scripturam inter manus habui, quia non mihi sunt redditae unde me instruere possem; nullus enim ad certamen exit, nisi prius munitus 23 fuerit, et nullus litigator potest sine suis chartis litigare; similiter et ego sine mea scriptura respondere non possum.
@@ -323,7 +322,7 @@ FEL. dixit: Modo peto codices, reddantur mihi, et venio ad certamen post biduum;
 AUG. dixit: Rudem te in ista scelerata secta non esse puto, quod et fateris. Non te autem habere quod respondeas, etsi tu non fatearis, omnis homo jam videt. Sed quia codices tuos repetis, qui sub sigillo publico custodiuntur, quibus inspectis dicis te instructum venire posse post biduum; illud quod jam constat, objectis quaestionibus te respondere non potuisse recole. Tolle autem codices tuos, et dic quid inde velis tibi proferri, quod modo inspicias et respondeas.
 
 
-[0536] {#pl.42.0536}
+[536] {#pl.42.536.2}
 FEL. dixit: Omnes scripturas quae mihi sublatae sunt. Ista enim epistola Fundamenti est, quod et Sanctitas tua bene scit, quod et ego dixi, quia ipsa continet initium, medium et finem. Ipsa legatur, et quidquid malum objicitur legi meae, probetur: et nego illam, si probata fuerint illa crimina quae objiciuntur legi meae.
 AUG. dixit: Quoniam fateris hanc esse epistolam, ubi doctrinae vestrae initium, medium et finis continetur, hoc initium quam sit sacrilegum, ubi Deum dicitis pugnasse contra gentem tenebrarum, et miscuisse naturae daemonum polluendam et ligandam partem suam, quae hoc est quod ipse; tam sacrilegum est, ut ferri vix ab audientibus possit: hoc objicitur primo sectae vestrae, sive initium hoc voces, sive medium, sive finem, non valde id curo; hoc tamen de hac epistola, quam fateris esse Manichaei, lectum esse non negas; hoc vobis objicitur, hoc defende, si potes, ut ad alia veniamus. Unde iterum interrogo: si Deum incorruptibilem colitis, quid ei nocere poterat, nescio quae gens adversa quam fingitis? Si nihil ei nocere poterat, nulla causa fuit quare partem suam naturae daemonum commisceret. Si autem nocere ei poterat, non Deum incorruptibilem colitis.
 
@@ -334,14 +333,14 @@ FEL. dixit: Manichaeus dicit duas esse naturas, et modo inde culpatur, quia dixi
 ### CAPUT III.
 
 
-[0537] {#pl.42.0537}
+[537] {#pl.42.537}
 CAPUT III.
 AUG. dixit: Scripturas sanctas, quas non intelligendo longe a veritate aberratis, commemorare voluisti, velut ex eis patrocinium adhibens vaniloquiis vestris. Inter omnia tamen, quae partim sicut vere scripta sunt, partim aliter quam scripta sunt commemorasti, nusquam ostendere potuisti quia Deus regnis suis hostilem naturam imminentem repellere volens, ut habeat quietem, partem suam, quae hoc est quod ipse, naturae contrariae daemonum miscens, colligari ab eis et contaminari fecerit. Hoc autem est quod vobis objicitur, unde quid respondeas non inveniendo, commemorasti divinarum Scripturarum capitula, ubi de peccatoribus dictum est quia non pertinent ad beatam vitam, quam bonis et fidelibus donat Deus: et has velut duas naturas accipi voluisti, secundum deliramenta Manichaei. Veritas autem dicit, omnia ista quae videmus et quae non videmus, quae naturaliter subsistunt, a Deo facta esse: in quibus rationalem creaturam, etiam ipsam factam, sive in Angelis sive in hominibus accepisse liberum arbitrium; quo libero arbitrio si Deo servire vellet, secundum voluntatem ac legem Dei, haberet apud eum aeternam felicitatem: si autem legi ejus subdi noluisset, sed potestate sua usa contra ejus fecisset imperium, secundum ejus justitiam poenae debitae subjaceret. Haec omnipotentia Dei in creandis omnibus 25 , haec justitia in remunerandis peccatoribus. Esse autem liberum arbitrium, atque inde peccare quemque si velit, non peccare si nolit, non solum in divinis Scripturis, quas non intelligitis, sed etiam in verbis ipsius Manichaei vestri probo. Circumclusus enim videt potentiam veritatis, contra quam conatus fuerat aliam naturam quam non fecit Deus, inducere contra Deum, non solida veritate, sed inani phantasmate: tamen ad confitendum verum de libero arbitrio, plus in eo valuit natura humana in qua eum Deus effecit, quam fabula sacrilega quam sibi ipse confinxit.
 
 ### CAPUT IV.
 
 
-[0538] {#pl.42.0538}
+[538] {#pl.42.538}
 CAPUT IV.
 Audi ergo de libero arbitrio, primo ipsum Dominum, ubi duas arbores commemorat, quarum mentionem ipse fecisti: audi dicentem, Aut facite arborem bonam et fructum ejus bonum, aut facite arborem malam et fructum ejus malum (Matth. XII, 33) . Cum ergo dicit, Aut hoc facite, aut illud facite; potestatem indicat, non naturam. Nemo enim nisi Deus facere arborem potest: sed habet unusquisque in voluntate, aut eligere quae bona sunt, et esse arbor bona; aut eligere quae mala sunt, et esse arbor mala: non quia mala ipsa quae eliguntur, aliquam habeant in se ipsis substantiam; sed quia Deus, omnia quae condidit, gradibus suis condidit, generibusque distinxit, coelestia atque terrena, immortalia atque mortalia, et omnia bona in suo genere condidit: animam habentem liberum arbitrium, sub se ipso et supra caetera collocavit; ut si serviret superiori, dominaretur inferiori; si autem offenderet superiorem, poenam ex inferiore sentiret. Hoc ergo Dominus dicens, Aut facite illud, aut facite illud; ostendit esse in potestate quid facerent, ipse securus et certus in se tanquam Deus; et quia si bonum eligerent, praemium ejus acciperent, si malum eligerent, poenam ejus sentirent: semper autem ille justus est aut remunerator, aut damnator.
 
@@ -356,14 +355,14 @@ Habetis etiam hoc in scripturis apocryphis, quas canon quidem catholicus non adm
 ### CAPUT VII.
 
 
-[0539] {#pl.42.0539}
+[539] {#pl.42.539}
 CAPUT VII.
 Proinde quia ego respondi, et quantum potui probavi ea quae scripta sunt in Libris sanctis de peccatoribus et de justis, non ad diversitatem naturarum, sed ad distinctionem meritorum pertinere, in quibus meritis non necessitatem natura facit; sed voluntas culpam; responde tu ad illud quod jam interrogavi: Si Deo nocere nihil poterat, quare partem suam, substantiam suam, hoc quod ipse est, polluendam et ligandam daemonibus miscuerit, quod in nulla divina Scriptura canonica potueris invenire: si autem nocere ei poterat, non Deum incorruptibilem colitis, de quo Apostolus dicit, Regi autem saeculorum immortali, invisibili, incorruptibili, soli Deo honor et gloria in saecula saeculorum (I Tim. I, 17) . Denique idem dicit: Deus habitat lucem inaccessibilem (Ibid. VI, 16) . Numquid ad illam lucem non accedunt sancti, de quibus scriptum est, Accedite ad eum, et illuminamini (Psal. XXXIII, 6) ? Numquid ad illam lucem non accedunt de quibus dicitur, Beati mundo corde, quoniam ipsi Deum videbunt 28 (Matth. V, 8) ? Sed quia non ad eam potest accedere, nisi cui Deus ipse donaverit ut accedat, ideo per se ipsam inaccessibilis est. Nemo enim potest ad eam accedere, quem Deus noluerit ut accedat: cui autem donaverit, ipse accedet. Quomodo ergo poterat illa gens tenebrarum accedere ad habitationem Dei, ubi est inaccessibilis lux, quo non accedit nisi cui Deus donaverit? Aut si donum acceperat a Deo ut accederet, ad expugnandum regnum Dei non daret, et non timeret. Si autem donum tale non dederat ut posset accedere; securus in suo regno erat, habitans inaccessibilem lucem: quid poterat de tenebrarum gente metuere, ut ei misceret partem suam, substantiam suam, hoc quod ipse est, ligandam, premendam, contaminandam, ubi non solum miserabiliter teneretur, sed etiam turpiter purgaretur? Ut enim purgetur inde, dicitis quod audire nefas est, sed ad vos confundendos et forte salvandos, tacere non possumus: ut purgetur inde pars Dei, dicitis in nave lucis, quam solem appellatis, facientes injuriam Creatori solis, et ipsi soli quem sic dicitis factum, ubi tanta turpitudo celebretur: dicitis enim illic positum Deum, virtutes suas convertere in masculos, ad irritandum concupiscentias daemonum feminarum; et eosdem rursus convertere in feminas, ad irritandum concupiscentias daemonum masculorum; ut cum daemoniis injiciunt libidinem, accensis in formas confictas a Deo, relaxentur membra eorum, et sic evadat pars Dei quae ibi fuerit colligata. Hoc tantum opprobrium, hoc tantum sacrilegium credere ausi estis, et praedicare non dubitatis. Haec sunt media doctrinae vestrae. Finis vero quis est? Quis, nisi quia non potuit Deus totum purgare? Et quia non potuit, facturum inde dicitis velut tectorium genti tenebrarum, ut ibi in aeternum damnetur quod purgari non potuit, et nihil sua sponte commisit. Ita fit ut deus vester, non verus, sed fictus, non alicubi constitutus, sed in corde vestro imaginatus, partem suam misceat infeliciter, purget turpiter, damnet crudeliter. Ad haec ergo responde, et incipe ab illo quod dixi, quare Deus miscuit istam partem suam, cui nihil nocere poterat; aut si potuit, quomodo sit incorruptibilis.
 
 ### CAPUT VIII.
 
 
-[0540] {#pl.42.0540}
+[540] {#pl.42.540}
 CAPUT VIII.
 FEL. dixit: Crudelem asseritis Manichaeum haec dicentem: de Christo quid dicimus, qui dixit, Ite in ignem aeternum (Matth. XXV, 41) ?
 AUG. dixit: Peccatoribus hoc dixit.
@@ -377,7 +376,7 @@ AUG. dixit: Si ea quae jam dixi, vel intellexisses, vel te intelligere fatereris
 ### CAPUT IX.
 
 
-[0541] {#pl.42.0541}
+[541] {#pl.42.541}
 CAPUT IX.
 FEL. dixit: Si Deo nocere nihil poterat, quare huc Filium suum misit?
 AUG. dixit: Vide quemadmodum semper interrogas, et ad interrogata respondere non vis. Audi quod interrogasti, memento tamen te ad ea quae dico non respondere, me autem respondere. Deo nocere nihil potest: sed Filium suum misit, ut carne indueretur, et hominibus appareret, peccatores sanaret, in ipsa carne pateretur pro nobis, quam sumpsit ex nobis. In sua quippe natura pati nihil poterat; quia in principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. In hac natura, quia Deus erat Verbum, pati nihil ille poterat. Ut autem pati pro nobis posset, Verbum caro factum est, et habitavit in nobis (Joan. I, 1, 14) . Verbum caro factum est, assumendo carnem, non mutatum in carnem: assumpsit enim humanitatem, non amisit divinitatem. Itaque idem Deus et idem homo, in natura Dei aequalis Patri, in natura hominis factus mortalis, in nobis, pro nobis, de nobis, manens quod erat, suscipiens quod non erat, ut liberaret quod fecerat, non quod erat. Non est ergo passio Christi ex indigentia, sed ex misericordia. Praebuit enim exemplum patientiae nobis de nobis, id est homini de homine, carni de carne: non tamen in illa carne ipse deterior factus; sed caro in illo melior facta est. Pars vero dei vestri, nulla carne assumpta (non enim erat in gente tenebrarum pro qua pateretur), descendit ut teneretur, ligaretur, pollueretur, et turpius quam ligabatur purgaretur. Jam enim de purgatione ejus dixi. Haec omnia quanto indigniora sunt, tanto utique faciliora ad intelligendum quoniam in naturam Dei ista non cadunt. Et absit a pio animo atque fideli talia de Deo credere, Deo bono, Deo vero, qualia vos creditis; non quem invenistis, sed quem finxistis. Responde jam nunc: Si Deo nocere nihil poterat, pura illa substantia ipsius, nulla carne assumpta in se passura, si quid passura erat, non in carne quam susceperat, quare huc missa est secundum vestra vaniloquia?
@@ -385,7 +384,7 @@ AUG. dixit: Vide quemadmodum semper interrogas, et ad interrogata respondere non
 ### CAPUT X.
 
 
-[0542] {#pl.42.0542}
+[542] {#pl.42.542}
 CAPUT X.
 FEL. dixit: Si nihil poterat noceri Deo a parte adversa, et Christo nihil poterat noceri ab adversa natura; ad quam venit Christus, ut eam liberaret? Quia, ut dicis, propter libertatem nostram venit: ergo in captivitate fuimus. Si in captivitate tenebamur, et propterea Christus venit, ut nos liberaret de captivitate, qui nos tenebat extraneus a Deo erat, aut virtus Dei. Si Dei virtus erat qui nos tenebat, utquid Christum mittebat ille qui nos tenebat? Si in ipsius arbitrio erat quando vellet dimittere, utquid Christus crucifigitur? Neminem autem latet Christum crucifixum. Quid illum crucifixerunt? Si Dei virtus est, nihil nobis nocebat. Si Dei virtus erat, non fuimus capti apud illum: sed quasi nos cum nostro principe, quasi filius cum parentibus, non autem Romani cum Barbaris. Non oportebat ergo, quia cum virtute Dei constituti eramus, Deum Filium suum mittere, ut dicatur quia liberator noster venit. Si paret ergo cum virtute Dei nos constitutos esse: Apostolus dixit 31 , Christus nos liberavit de maledicto Legis; quia scriptum est, Maledictus omnis qui pendet in ligno (Galat. III, 13; Deut. XXI, 23) . Hoc enim Apostolus dicit. Si iste qui maledicit omnes qui pendent in ligno, Dei virtus est: Christus enim pependit in ligno, et Apostoli ipsius omnes qui addicti sunt pro ipsius praecepto: quis ergo iste est qui maledicit omnem qui pendet in ligno?
 
@@ -396,7 +395,7 @@ AUG. dixit: Quos Christus redemit a diabolo, per consensionem suam tenebantur a 
 ### CAPUT XII.
 
 
-[0544] {#pl.42.0544}
+[544] {#pl.42.544}
 CAPUT XII.
 FEL. dixit: Si in arbitrio nostro sumus, nemo neminem cogat: quando voluero, ero christianus. Voluntas nobis subjacet, aut esse christianum, aut non esse.
 AUG. dixit: Quia voluntas nobis adjacet, manifestum est, et hoc de divinis Scripturis docui; quod coactus est etiam invitus dicere, etiam ille qui vos in istum induxit errorem. Quod autem dicis, Nemo cogatur, quando voluero, ero christianus: nemo plane te cogit; quando volueris, esto: quia ex voluntate tua huc venisti, et ex voluntate tua ista disputasti. Et vae voluntati malae, si mala est; pax bonae voluntati, si bona est. Sive autem mala sit, sive bona sit, voluntas est. Bonam voluntatem sequitur corona, malam sequitur poena. Deus judex voluntatum est, creator autem naturarum. Si ergo putas cogi te ut sis christianus, audi a nobis omnino te non cogi. Cogita potius quae audis, perpende, in tua voluntate es: examina ut prudens, si tamen in te est ulla prudentia vel humana, utrum ea quae dicta sunt, veritate fulta sint; utrum tu ipse in Manichaei vestri defensione defeceris, sicut apparet: et quando volueris, esto quod nondum es, et desine esse quod es.
@@ -409,7 +408,7 @@ AUG. dixit: Jam quidem quod tenes, satis apparet quia veritas non est. Absit eni
 ### CAPUT XIV.
 
 
-[0545] {#pl.42.0545}
+[545] {#pl.42.545}
 CAPUT XIV.
 FEL. dixit: Cum apparuerit mihi, quia mihi non apparet, quia altera mihi non ostensa est, non possum anathemare.
 AUG. dixit: Anathemandus est error qui dicit corruptibilem Deum, an non est anathemandus?
@@ -438,7 +437,7 @@ FEL. dixit: Ita est: quod de Deo est, Deus est, secundum quod scriptum est: Lux 
 AUG. dixit: Bene respondisti, quia et quidquid de Dei natura est, Deus est, et Deus lux est, et tenebrae in eo non sunt, et talis lux luxit in tenebris, et tenebrae eam non comprehenderunt. Videamus ergo utrum Manichaeus partem Dei non dicat esse comprehensam a tenebris, non etiam teneri ligatam, non etiam maculatam et pollutam, sic ut indigeat misericordia liberatoris et purgatoris. Si autem haec dicit, secundum te etiam, et secundum veras confessiones tuas, anathemandus est; quia partem Dei et naturam Dei, quod est ipse Deus, dicit comprehensam a tenebris et ligatam et pollutam: quod tu ipse secundum Evangelium loquens non potuisti dicere; sed verum dixisti, quia lux lucet in tenebris, et tenebrae eam non comprehenderunt. Manichaeus ergo anathemandus, qui dixit, quia lux tenebrata est in tenebris, et tenebrae eam comprehenderunt.
 
 
-[0546] {#pl.42.0546}
+[546] {#pl.42.546}
 FEL. dixit: Sed et qui polluitur, et qui tenetur, liberatur; et nos si polluti sumus, mundamur.
 AUG. dixit: Sed hoc de Dei natura non recte dicitur, sed de illa quae pollui potest, recte dicitur: quia polluitur et mundatur: de illa vero quae pollui non potest, vides cum quanto sacrilegio dicatur, Polluitur et mundatur; maxime quia sic dicitis quamdam Dei partem esse pollutam, ut propterea ligetur in aeternum globo tenebrarum, quia non potuit mundari. Hoc qui non anathemat, falsum paulo ante respondit, quia omnis qui dicit corruptibilem Deum, anathemandus est.
 
@@ -459,7 +458,7 @@ AUG. dixit: Ego non solum animam, sed et corpus nostrum et omnem creaturam et sp
 ### CAPUT XVIII.
 
 
-[0547] {#pl.42.0547}
+[547] {#pl.42.547}
 CAPUT XVIII.
 FEL. dixit: Hoc tu dixisti de anima, quia ex Deo non est.
 AUG. dixit: non dixi; sed dixi quia ex Deo est, tanquam a Deo facta, non tanquam a Deo nata.
@@ -473,7 +472,7 @@ AUG. dixit: Jam tibi dictum est, non est pars Dei: et accipe quomodo intelligas 
 ### CAPUT XIX.
 
 
-[0548] {#pl.42.0548}
+[548] {#pl.42.548}
 CAPUT XIX.
 FEL. dixit: Dixisti hominem fecisse sibi filium: nihil interest inter patrem et filium. Quia hoc ergo protulit Sanctitas tua, et ego respondeo quia Deus et quae facit, aequalia sunt sibi.
 AUG. dixit: Quod intelligere noluisti, quia homo cum filium facit, non facere proprie dicitur, sed proprie generare dicitur: sic et Deus Filium unicum genuit, dixi tibi, non fecit. Fecit autem illud quod aequale ei non est: quod autem genuit, aequale illi est. Itaque elige tibi, utrum velis dicere mutabilem Dei facturam, an mutabilem Dei naturam.
@@ -481,7 +480,7 @@ FEL. dixit: Quomodo Deus immutabilis est, similiter quem genuit, immutabilis est
 AUG. dixit: Sed jam tibi dictum est quia quod fecit, non de ipsius natura est; sed ex nihilo fecit, quia omnipotens est. Non erat, et fecit, non de se, non de aliqua re quam ipse non fecerat, sed ex nihilo.
 
 
-[0549] {#pl.42.0549}
+[549] {#pl.42.549}
 FEL. dixit: Ego non hoc dixi: sed dixi, quia Deus immutabilis est, et quod genuit immutabile est, et quod fecit immutabile est. Non dixi, unde illud fecit: non hoc quaesivi, unde fecerit.
 AUG. dixit: Sed a me audisti quod non quaesisti, ut jam desineres stulta loqui. Omnipotens Deus et de se potuit generare, et de nihilo facere, et ex eo quod jam fecerat, aliquid formare: de se, Filium aequalem sibi; de nihilo, mundum et universam creaturam; ex aliquo, de terra hominem: quia omnipotens est. Quod ergo de se ipso est, pollui nunquam potest, quomodo nec ipse: quod autem ab illo factum est, non de illo, et pollui potest per liberum arbitrium, et mundari per ipsius misericordiam, condemnando quod peccavit, et agnoscendo qui eum creavit. Tu vero qui paulo ante dixisti quia qui Dei partem corruptibilem et contaminabilem dicit, anathemandus est, negare autem non potes Manichaeum dixisse quod pars Dei in gente tenebrarum comprehensa atque polluta est, et his eum verbis blasphemasse apparet, ita ut pejus blasphemare forte non posset; aut anathema illum talia dicentem, aut tu cum illo anathemandus es et abjiciendus.
 
@@ -496,7 +495,7 @@ AUG. dixit: Et nos didicimus quia anima ex Deo est, sed non est pars Dei. Sic es
 FEL. dixit: De pollutione agimus: si polluta est anima quae ex Deo est, et potest purgari a Christo, qui pro illa venit; et illa pars Dei quam Manichaeus dicit, pollui potest et mundari per mandatum ipsius Dei.
 
 
-[0550] {#pl.42.0550}
+[550] {#pl.42.550}
 AUG. dixit: Ecce iterum dicis partem Dei pollutam purgari, et paulo ante dixeras anathemandum esse qui illam dicit corruptibilem: modo dicis quia pollui potuit; et dicis quia mundari potest, ut confirmes quia pollui potuit. Hoc nos de parte Dei non dicimus: sed de anima dicimus; quia tanquam opus ejus ex ipso est, non tanquam proles de ipso. Redi ergo ad id quod dicis, et discerne quod dicimus. Anima nec Deus est, nec pars Dei. Tu autem Manichaeum dicis dixisse pollui partem Dei, quam dicit purgari, ut confirmet quia polluitur. Restat ergo ut eum anathemes, aut ista sentiens anathemeris.
 
 ### CAPUT XXI.
@@ -524,15 +523,15 @@ AUG. dixit: Ecce etiam manu mea scribo; volo enim ut et tu manu tua scribas.
 FEL. dixit: Sed sic anathema, ut spiritum ipsum qui in Manichaeo fuit, et per eum ista locutus est, anathemes.
 
 
-[0551] {#pl.42.0551}
+[551] {#pl.42.551}
 Augustinus accepta charta scripsit haec verba: Augustinus episcopus Ecclesiae catholicae jam anathemavi Manichaeum et doctrinam ejus, et spiritum qui per eum tam exsecrabiles blasphemias locutus est, quia spiritus seductor erat, non veritatis, sed nefandi erroris; et nunc anathemo supra dictum Manichaeum et spiritum erroris ipsius.
 Et cum eamdem chartam Felici dedisset, etiam ille manu sua haec verba scripsit: Ego Felix qui Manichaeo credideram, nunc anathemo eum, et doctrinam ipsius, et spiritum seductorem qui in illo fuit, qui dixit Deum partem suam genti tenebrarum miscuisse, et eam tam turpiter liberare, ut virtutes suas transfiguraret in feminas contra masculina, et ipsas iterum in masculos contra feminina daemonia, ita ut postea reliquias ipsius suae partis configat in aeternum globo tenebrarum. Has omnes et caeteras blasphemias Manichaei anathemo.
 
 
-[0552] {#pl.42.0552}
+[552] {#pl.42.552}
 Augustinus episcopus, his in ecclesia coram populo Gestis subscripsi.
 Felix his Gestis subscripsi.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Scripti anno Christi 404, die 7 et 12 decembris. IN SUBSEQUENTES DISPUTATIONES CONTRA FELICEM, Vide lib. 2, cap. 8, Retractationum, tom. 1, col. 633, verbis, Contra Manichaeum, usque ad col. 634, verbis, Septimo idus decembris. M. Acta cum Felice emendavimus ad Mss. Victorinum, Floriacensem, Casalensem, ad varias lectiones trium Belgicorum, et ad editiones Am. Er. Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess., t. 1, memoratas. M. Editiones Am. et Er., septies Consule; reluctantibus omnibus Mss. et isthoc loco et in Retractationibus. Forte, Hipponensium regiorum. Er. Lugd. et Ven., hic est Paulus apostolus. [M.] Editi, in medio fratrum. At Mss., discentium. Graece est, mathêtôn. Editi, inter nos. At Mss., super nos. Juxta Graecum, eph' êmâs. Addidimus, suas, ex Mss. In graeco est, autôn. Editi ferebant, Armeniam et Cappadociam. Emendantur ex Mss., qui isthic graeco et latino textui Vulgatae consentiunt. Vox, Apostolorum, abest a manuscriptis. Mss., quia et in ipso. Lugd. et Ven., contendive. [M.] Er. Lugd. et Ven., infero tibi quae sit. Lov., infero tibi quae scit. [M.] Illum forte Felicis parem vocat Cresconium, cujus verba retulimus supra, in Admonitione hisce Actis praefixa. Lov., si in isto. Caeteri libri, si in ista: subaudi, epistola Fundamenti. Er. Lugd. et Ven. sic exhibent hunc locum: AUG. dixit: Thesaurum istum quem ideo tali nomine appellatis, ut miseros seducatis, quis scripsit? FEL. dixit: Manichaeus. AUG. dixit: Nolo mihi ab illo probes, quia Manichaeus mentitur dicendo se esse quod non est. [M.] Sic Mss. At editi, ostende in ipsa ruinam esse. In Mss., reprehendimur. Apud Er. Lugd. Ven. Lov., posita sunt. [M.] Er Lugd. Ven. Lov. haec et superiora sic legunt: AUG. dixit: Elige tibi aliquem de istis praesentibus fratribus qui ad cancellum stant. FEL. dixit: Etiam et ego consentio: sed cum illo qui est in medio. AUG. dixit: Sicut tibi elegisti, usque ad diem cum illo eris. BONIFACIUS dixit, etc. [M.] Am. et Mss., militatus. Editi, carnis meae. Abest, meae, a manuscriptis. Editi, hominibus. Melius Mss., omnibus. Sic Mss. At editi, a Deo liberatore. In Victorinis codicibus scribitur, Levitio. Apud Am. et Er. Lenticio. Vide infra, librum de Fide contra Manichaeos, cap. 5. Er. Lugd. Ven. Lov., nonnullis hic omissis, hanc lectionem habent, illuminamini; et illud, Beati, etc. [M.] Er. Lugd. Ven. Lov., hodie. [M.] In Mss., quod contra eos habitet. Ven., ut Apostolus dixit, addita vocula, ut. [M.] Er. Lugd. Ven. et Lov., omissa interpunctione, sic legunt, tua ne chartas cumulemus. [M.] In Mss., sed Manichaeus hoc dicit, quia non damnati sunt. Er. Lugd. Ven. Lov., quia. [M.] Id parenthesi inclusum abest a nostris Mss. Er. Lugd. et Ven., unde evadat Manichaeus. Lov., evadas; abest, et Manichaeus. [M.]

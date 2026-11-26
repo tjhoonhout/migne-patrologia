@@ -1,17 +1,17 @@
 ---
-id: pl.099.6561
-sigla: pl.99.historical-notice-on-saint-ludger
+id: pl.099.6561.la
+work: pl.099.6561
 title: "Historical notice on Saint Ludger"
-work: "Historical notice on Saint Ludger"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6561.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Historical notice on Saint Ludger
@@ -19,49 +19,48 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Notitia historica
 NOTITIA HISTORICA IN SANCTUM LUDGERUM.(Apud Mabill., Act. Ord. S. Bened., saec. IV.)
 1. Liudgerus seu Ludgerus, aliis Luidgerus, Luidigerusve, primus Mimigardefordensis, nunc Monasteriensis, Ecclesiae episcopus apud Westphalos seu occidentales Saxones, qui Frisiis et Francis Ripuariis finitimi sunt, a multis scriptoribus celebratus est. Primus (ut puto) Altfridus, Liudgeri post Gerfridum successor, is qui anno 849 vivere desiit, de Vita sancti Patris Liudgeri aliquid agressus est scribere, « quatenus tam veneranda illius exempla multis ad aedificationem proficerent » , nefas putans « tanti viri latere virtutes » . Quae prologi ejus verba satis indicant, neminem ante eum id praestitisse. Altfridi lucubratio duobus libris contenta, in Martio Bollandiano edita primum est cum eruditis commentariis. Idem argumentum duobus itidem libris retractavit anonymus monachus Werthinensis, quaedam subinde admiscens nonnihil ab Altfridi narratione discrepantia: cujus auctoris scriptionem ex Fuldensibus membranis eruit Christophorus Browerus, qui Othelgrimum Liudgeri socium ejus conditorem esse existimavit. Verum auctor ejus Vitae scribebat post annum 864, ut patet ex lib. II, cap. 26. Tertiam Vitam binis etiam libellis constantem, quae ex duobus prioribus conflata est, typis vulgavit Surius in prima sui operis editione (nam Browerianam loco ejus substituerunt tertii editores collectionis Surianae). Quarta rhythmica est, a monachis Werthinensibus in modum litaniae jussu Bernardi abbatis condita sub annum 1140, partim in Martio Bollandiano edita. Browerus addit aliam ab Uffingo monacho compositam sub initium saeculi X, quae forsan non alia est quam metricum Liudgeri elogium a Bollandianis itidem vulgatum, qui etiam aliam recentioris auctoris se legisse testantur. Primam ex his et secundam hic exhibere visum est, tum quia utraque auctoris est fere aequalis, tum quia Broweriana nonnulla continet quae in Altfridiana non leguntur. Primos Vitae Liudgerianae scriptores Werthinensis litaniae conditor ait fuisse « Othelgrimum discipulum ejus, Altfridum Monasteriensem episcopum, et Uffingum coenobitam Werthinensem. » Othelgrimo tanquam primario auctori tribuisse videtur secundam Vitam, quae tamen paulo serius edita est quam Othelgrimi aetas ferat.
 
 
-[0746D] {#pl.99.0746d}
+[746D] {#pl.99.746d}
 2. Praeter hos auctores alii non pauci de eo agunt, Dithmarus Merseburgensis episcopus in Chronico, Joannes a Leidis in Chronico Belgico, Joannes Beka in episcopis Ultrajectinis, Cincinnius in libello singulari, et alii recentiores, praeter Joannem Trithemium, Wionem, et alios e nostris.
 
 
-[0747A] {#pl.99.0747a}
+[747A] {#pl.99.747a}
 3. Liudgeri sanctitatem statim ab ipsius obitu miracula varia declararunt. Super ejus tumulum extra Wertinensem basilicam positum Hildegrimus ipsius frater, Halberstadensis episcopus, oratorium erexit, quod Hildebaldus Coloniensis archiepiscopus dedicavit in honorem sancti Stephani, teste Valafrido Strabo, cujus hi versus in ecclesia monasterii quod Rura vocatur: Hoc templum Stephani celebratur honore dicatum, Cum Jacobo nostri fratre simul Domini: Quorum sub precibus Christi pietate receptis Summi adipiscamur munera larga boni. Hildigrim struxit, Hadabaldus episcopus archi Sanctificavit: honor certus utrumque manet. Festum ejus diem feriari coeperunt Werthinenses sub medium saeculum nonum, tum circumpositi accolae, ut constat ex Vitae secundae lib. II, cap. 8 et 9. Demum tempore Adalwigi Werthinensis abbatis circiter annum Domini 1075 sancti Liudgeri corpus ex crypta oratorii sancti Stephani in majorem Werthinensis monasterii basilicam translatum est, ubi pone summam chori aram in pretioso loculo requiescit, elatum super duas insignes marmoreas columnas, ut mihi litteris testatus est R. P. Gregorius prior Werthinensis, qui et addit, illustrissimum Christophorum Bernardum Monasteriensem episcopum nuper a Werthinensibus aegre impetrasse duas particulas ex corpore sacro, nempe ossa duo de spina dorsi et de digito. Liudgerum celebrant Martyrologia, Romanum, Benedictinum, et alia fere omnia recentiora. De eo ita legitur in Saxonico Chronico ms. « Anno 809 sanctus Liuderus ad superna migravit, qui efferae genti Saxonum cum fratre suo Hildegrimo Halberstadensi episcopo jugum Christi imposuit. » Ergo Saxonum vere dicendus apostolus, uti et sancti Willehadus et Anscharius. In quodam brevi chronico monasterii Uticensis Liudgerus « Caroli Magni capellanus » appellatur.
 
 
-[0747C] {#pl.99.0747c}
+[747C] {#pl.99.747c}
 4. An Liudgerus fuerit monachus, quaestionem movet post Albertum Crantzium Browerus, dein socii Bollandiani. Crantzius monachum fuisse non probat, tum quod carnium esu non abstinuerit Liudgerus, tum quod habitum monasticum deposuerit. Browerus huc inclinat ut monachus fuerit. Bollandiani aiunt merito a Benedictinis coli virum sanctum, etiam si habitum monasticum non gestasset, ut certe gestavit, « cum ita ordinem ipsorum dilexerit exornaritque, et in primario eorum coenobio duos annos et dimidium inter monachos monachus habitarit. » Ante hos omnes « quidam (ait Paulus Langius Joannis Trithemii discipulus in Chronico Citizensi) qui epitomen ex gestis episcoporum Monasteriensis Ecclesiae nuper congessit, divum Liudgerum, primum dictae praesulem Ecclesiae, sui in exordio libelli futilibus ostendere nititur argutiis, nostri non fuisse ordinis monachum. Sed incassum, inquit, inficiari desiderat, quod irrefragabiliter gestum constat. » Sed tamen ratio quam affert Paulus, nempe quod « eo aevo passim Ecclesiarum antistites e coenobiis eligebantur, » rem non satis probat. Controversiam dirimit Altfridus in vitae sequentis lib. I, num. 27, ita scribens: « Cucullum, eo quod promissionem observationis monachorum regulae non fecerat, portare desivit: cilicii tamen indumentum, quod magis abscondi potuit, usque ad finem vitae suae ad carnem gestavit. Carnium esus certis temporibus non renuit. » Idem fere tradunt Werthinenses in rhythmica sua Litania. Sancto consilio cum filiis habito, Permiserunt eum conversari secum, Cucullam sumere, non tamen promittere Observationem ejus regularem. Rem sic habere existimo. Liudgerus « in Trajecto monasterio tonsuram. » accepit, ubi monachos tum fuisse ordinis nostri, aut saltem canonicos regulae nostrae servantes demonstravi ad Vitam sancti Gregorii abbatis Trajectensis in saeculi tertii parte II, tum Eboraci sub Alcuino praeceptore eruditus, postea « Patri Gregorio et caeteris tanto tunc dignior et acceptior, quanto fuit et monasticis eruditionibus illustrior. » Denique Casinum profectus, ibi sesquiduobus annis mansit sub Theodemaro abbate consanguineo suo. Istic monasticas vestes eum accepisse puto: sed postea episcopus factus cucullam deposuit, et nonnunquam esu carnium vescebatur, (quia regulae solemnem professionem non fecerat), retento tamen cilicio, quod monachis nostris fere in perpetuo usu tum erat.
 
 
-[0748A] {#pl.99.0748a}
+[748A] {#pl.99.748a}
 5. Quo in facto tria observanda sunt: unum, monachos qui ad episcopatum promovebantur, monasticas vestes, adeoque cucullam retinuisse; qua de re exstat canon ultimus concilii Romani sub Adriano papa secundo, seu octavae synodi prohibentis, « ne monachi ad episcopatum assumpti monasticum habitum deponant. » Et Eugenium papam tertium semper « cum cuculla » decubuisse legimus in Vita sancti Bernardi abbatis Claraevallensis. Alterum observatu dignum est, eosdem monachos episcopos etiam a carnibus abstinuisse, uti in monasterio. Huc spectat id quod scribit Pardulus Laudunensis episcopus ad Hincmarum Rhemorum pontificem ex monacho Dionysiano: cui ex morbo convalescenti vetat « a lardo sive quadrupedibus abstinere, donec sanitas confirmetur: et sic ad siccos et miseros tardioresque monasticos cibos redeatur. » Postremum observa nonnullos per ea tempora vestes monasticas suscepisse, ac diu eas intra et extra monasterium retinuisse, nulla facta solemnis voti professione. Exemplum ejus rei posteriori aevo nobis exhibet Wadislaus, Casimiri ducis Evinacensis filius, qui in Divionensi sancti Benigni monasterio « per aliquot annos ut conversus mansit, nulla regulari promissione emissa, » testante Clemente papa V in epistola ad ipsum scripta, quae exstat in Spicilegii tomo VII: quanquam in synodo Aquisgranensi anni 817 statutum est, cap. 34, ut novitius « nec tondeatur, nec vestimenta pristina immutet, priusquam obedientiam promittat. » Nam susceptione habitus voti reum fieri persuasio fuit veterum, etiam ante Liudgeri aetatem. Quo fit ut Liudgerum votis se obstrinxisse certo crederem, nisi me revocaret Altfridi scriptoris gravis auctoritas.
 
 
-[0748C] {#pl.99.0748c}
+[748C] {#pl.99.748c}
 6. Liudgerus tria construxit monasteria: unum clericorum « sub regula canonica Christo famulantium, » ex Altfridi lib. I, num. 20, situm Mimigardefordae, quae urbs ab ipso monasterio dicta est Monasterium, saeculo XI, unde et Monasteriensis episcopus dictus; alterum Werthinae ad Ruram fluvium apud Westphalos; tertium prope Helmenstadium in ducatu Brunswicensi: utrumque monachorum ordinis sancti Benedicti.
 7. Primum ex his conditum videtur Werthinense seu Werdinense, a praeterlabente fluvio Rura nomen etiam sortitum; situm in saltu Wideburg, adjacens dioecesi Coloniensi. Locum sibi divinitus indicatum repurgavit Liudgerus, et monachis nostris concessum ipse sibi elegit in viventis secessum et mortui sepulturam. Ecclesiam in honorem Salvatoris et beatae Mariae, quorum reliquias, de sanguine scilicet Christi Domini et de lacte Deiparae, ab Adriano papa obtinuerat, dedicavit. Quo anno jacta sint monasterii fundamenta colligimus tum ex Vitae Surianae lib. I, cap. 18, ubi Liudgerus locum a Deo sibi ad hoc destinatum didicisse memoratur, et adiisse « annis ferme novem ante datum sibi episcopatum, » ac proinde anno Christi 793; tum ex litteris et instrumentis monasterii, quae socii Bollandiani accurate investigarunt. Prima donatio quae « Liudgero presbytero ad reliquias sancti Salvatoris et sanctae Mariae » facta legitur, est Amulrici cujusdam, « acta anno 17 regni domni religiosissimi regis Carli, XVII Kal. Aprilis, » id est anno Christi 795. Anno vero insequenti alia invenitur Theganbaldi Liudgero abbati, uti et plures aliae, inscripta: quod argumento est jam tum monachos quosdam eo in loco exstitisse, et Liudgerum ipsis praefuisse. Monasterium postea dictum est sancti Salvatoris et sancti Liudgeri ob celebritatem viri sancti ibidem sepulti. Hinc Werthinenses Vitae Surianae auctores in prologo, etiam Altfridi, dicuntur. « Fratres in coenobio sancti Salvatoris et sancti Liudgeri degentes; » quae verba perperam de trajectensi sancti Salvatoris monasterio Jacobus Gerardus Vossius interpretatus est in lib. de Historicis Latinis. Hactenus subsistit istud coenobium sub Bursfeldensi congregatione.
 
 
-[0749A] {#pl.99.0749a}
+[749A] {#pl.99.749a}
 8. Subsistit etiam Helmenstadiense in ducatu Brunswicensi, a conditore suo sancti Liudgeri dictum, vulgo Sant-Ludigaris clooster, quod Liudgerus « in paterna haereditate » construxit, veluti receptum quemdam, in quo identidem ex praedicationis labore fatigatus sese recreabat. Hujus monasterii meminit Ditmarus Merseburgensis episcopus in Chronici libro IV. Exstat apud Henricum Meibomium post Witichindi Annales diploma quoddam Ottonis Magni imperatoris, quo nonnullas decimas monachis ejus loci concedit rogatu Bernardi episcopi Halverstadensis, in cujus dioecesi abbatia consistit, medio Brunswigam inter et Magdeburdum itinere, in suburbio Helmenstadii.
 
 
-[0749B] {#pl.99.0749b}
+[749B] {#pl.99.749b}
 9. Locus ubi nunc Monasterium (Munster) urbs episcopalis sita est, olim dictus est Mimigerneford, Mimigarneford, et Mimigarnevord. Istic erecta per Carolum Magnum episcopalis sedes, cui primus praefectus est Liudgerus. Id factum anno 802, uti socii Bollandiani deducunt ex variis monumentis, in quibus Liudgerus abbas nominatur usque ad annum 33 Caroli Magni, qui in annum Christi 801 incidit. Ecclesiam eo in loco condidit vir sanctus, et « monasterium sub regula canonica Christo famulantium, » ut scribit Altfridus in lib. I num. 20. Ab eo monasterio nomen saeculo X et celebritas loco accessit. Mistam fuisse istic ex canonicis et monachis congregationem principio exstitisse existimo: et clericos quidem « habitu canonico » usos, « regula vixisse monastica, » uti factum Bremae Adamus refert, verisimillimum est. Porro monachos etiam aut solos, aut certe canonicis permistos ab initio fuisse colligo non tantum ex propensa Liudgeri in nostros voluntate, sed etiam ex testimonio Altfridi, qui Hildradum monachum et diaconum nostrum, id est Mimigarnefordensis Ecclesiae diaconum vocat in lib. II, cap. 12. Idem in prologo suo Thiatbaldum Liudgeri « presbyterum » laudat, quem auctor Browerianus Werthinensis coenobii monachum fuisse satis innuit in lib. II, cap. 27. De trium horum monasteriorum conditione ita canunt in rhythmica Litania Werthinenses. Fundavit insuper tria loca pariter, Numero locorum, quo et populorum. Werthinam, Helmenstad monachis fundaverat De proprietate vel hereditate: Et episcopium dictum Monasterium. Et infra alia etiam condidisse fertur. Condidit antiqua etiam claustricula Istic conversorum, illic conversarum.
 
 
-[0750A] {#pl.99.0750a}
+[750A] {#pl.99.750a}
 10. Ex his quae hactenus dicta sunt, Liudgeri vitae series sic ordinari potest. Is sub annum Christi 758 Gregorio abbati Trajectensi commissus ab eoque tonsus; postea in Angliam trajecit ad scholam Alcuini post mortem Egberti Eboracensis archiepiscopi, quae anno 766 contigit. Tum diaconus factus, Trajectum revertit. Dehinc in Angliam iterum reversus circiter annum 772, post biennium rediit ad Gregorium abbatem, qui anno fere 776 decessit. Eodem anno Albricus in locum Gregorii suffectus ordinatur episcopus; Liudgerus sacerdos, qui Frisiis verbum Dei praedicavit per annos fere septem. Anno 784, saeviente Witichindi in Christianos procella, Liudgerus adit Romam, et impetratis ab Adriano papa reliquiis Casinum secedit, ibi moratus annos duos et dimidium. Anno 787 ad Frisiorum conversionem destinatus a Carolo Magno, locum opportunum quaerit condendo monasterio, cujus fundamenta Werthinae jecit sub annum 795. Episcopus factus anno 802, decessit VII Kal. Aprilis anni 809, secundum calculum recentiorem, id est sub finem anni praecedentis secundum veterem.
 
 
-[0750B] {#pl.99.0750b}
+[750B] {#pl.99.750b}
 11. Ad scripta ejus quod attinet, composuit librum de Vita venerabilium ejus doctorum, Gregorii scilicet et Albrici: quo in libro « primordia sancti Bonifacii adventus atque ordinationis, quae fuerant in alio opusculo de Vita Bonifacii praetermissa, pulchro sermone conscripsit, » inquit Altfridus in lib. II, num. 6. Praeter eum libellum, an aliquid scriptum reliquerit, incertum; nam 1 epistola de canonizatione (quam vocant) sancti Suidberti, et alia id genus, Liudgero attributa, spuria esse probatum est in Elogio sancti Suidberti in saeculi III parte 1. Caeterum Liudgerus, « etsi omnes linguas non nosset; Theotiscam tamen et Latinam (ne plures dicamus), id est barbaram et Romanam, non ignoravit, » ut legitur in Vita Suriana.
 
 
-[99] {#pl.99.99}
+[99] {#pl.99.99.2}
 Frustra hanc epistolam apud Surium, in Actis Sanctorum, tom. I Martii, pag. 81, exquisivimus, et alibi ubi exstantem illam indicat Fabricius, Bibliothecae med. et inf. Lat. tom. IV, pag 277. Incomperta ergo et ignota nobis remansit. [EDIT.]

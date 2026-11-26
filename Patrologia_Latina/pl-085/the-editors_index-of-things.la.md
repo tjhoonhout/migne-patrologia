@@ -1,17 +1,17 @@
 ---
-id: pl.085.4182
-sigla: pl.85.index-of-things
+id: pl.085.4182.la
+work: pl.085.4182
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85–1064"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4182.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: The Editors  
 **Series**: PL 85  
 **Columns**: 85–1064  
-
 [85] {#pl.85.85}
 Index rerum
 INDEX RERUM. Numeri Romani respondent his qui in praefatione sunt parenthesibus inclusi; Arabici vero his qui crassiori typo in textu repraesentati sunt.

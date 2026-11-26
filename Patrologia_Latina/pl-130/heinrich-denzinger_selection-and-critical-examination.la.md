@@ -1,17 +1,17 @@
 ---
-id: pl.130.3789
-sigla: pl.130.selection-and-critical-examination
+id: pl.130.3789.la
+work: pl.130.3789
 title: "Selection and Critical Examination"
-work: "Selection and Critical Examination"
 creator: "Heinrich Denzinger"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 130"
+authority-type: father
+edition: "PL 130"
 columns: "130"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3789.xml)"
 status: current
-anchors: "sigla.reference — {#pl.130.colN}"
+anchors: "migne-column — {#pl.130.colN}"
 ---
 
 # Selection and Critical Examination
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.130.colN}"
 **Author**: Heinrich Denzinger  
 **Series**: PL 130  
 **Columns**: 130  
-
 [130] {#pl.130.130}
 Ecloge et epicrisis
 HENRICI DENZINGER IN UNIVERSITATE HERBIPOLENSI THEOLOGIAE PROFESSORIS ECLOGE ET EPICRISIS Eorum quae a recentioribus criticis de Pseudoisidorianis Decretalibus statuta sunt.
@@ -131,5 +130,5 @@ Neque primatum dignitatem omnino invenit, quod sane ab omnibus fuisset explosum,
 Ex quibus omnibus concludamus Pseudoisidorum disciplinae mutationem non effecisse, sed factam ex pressisse et propugnasse, incipientemque concomitatum fuisse.
 
 
-[130] {#pl.130.130}
+[130] {#pl.130.130.2}
 Antonii Theiner, quem a fratre Augustino distinguas velim, de Pseudoisidoriana canonum collectione. Vratislaviae, 1827. Abhandlungen der Berliner Academie. Jahrg. 1834 et in Savigny' s Zeitschrift fürge, schichsliche Rechtswissenschafs, Bd. IX Heft II, p. 119 et seqq. Walter, Hirchenrecht, 10. Aufl. § 79. C. T. Rosshirt; Von den falschen Decretalen, Voranzeige Heidelberg 1847. et: Zu den Kirchenrechtlichen Quellen des ersten Fahrtausends n. Zu den Pseudoisidorischen Decretalen, Heidelberg, 1849. Fragmente aus und über Pseudoisidor, Tübinger Quartalschrift 1829. Heft 3. u. Jahrg. 1832. Heft 1. Geschichte des canonischen Rechts. Geschichte der christlich-Kirchlichen Gesellschafts versassung, Bd. II, p. 800 ff. Grundsätze des gemeinen Kirchenrechts. Knust de fontibus et consilio Pseudoisidorianae collectionis, Göttingae 1832. W. Beiträge zur geschichte der falschen Decretalen, Breslau 1844. Gfrörer, Freiburger theol. Zeitschrift 1847, et: Untersuehung über Alter, Ursprung, Zweck der Decretalen des falschen Isidors, Freiburg 1848, et: Geschichte der ostund Wessfränkischen Carolinger, Freit. 1848. I Bd. Hefele, Tübinger theol. Zeitschrift, Jahrg. 1847. Aeft 4. Vide ap. Mansi t. XII, p. 904 sqq. Cf. Ballerinios de antiquis collectionibus et collectoribus canonum, part. III, c. 6, § 2, n. 8, ad calcem operum S. Leonis, Patrologiae tom. LVI, col. 244. Knust, Walter, Rettberg, Kirchengeschichte Deutsch. land' s Band I, Anhang et jam ante istos Ballerinii l. c. Ita Ballerinii l. c. cap. 4, § 4, n. 13, Patrol. t. LVI, col. 249. c. Knust, Wasserschleben, Richter, Walter, Kunssmann, dic Canonensammlung des Remedius von chur, Tubingen 1836. Mansi., T. XIV, 884 Mansi, T. XV, 374 L. c., § 4, n. 14. Patrol. t. LIV, col. 250. Ballerinii, ibid. et n. 19, coll. 255. D. Ejus opus vide in Baluzii Capitular. regum Franc. et apud Pertz Monum. Germaniae historica. Tom. IV, pag. 39. App. Pertz leg. II, b. p. 39, p. 40. Grandidier, Histoire de l' Eglise de Strasbourg, I. 315, et pièces justificat. n. 78. Pii ep. 1, 2. Pontiani ep. 1. Zephyrini ep. 1. Damasi ep. 5. Julii ep. I. Zephyrini ep. 1. Damasi 4. Sixti 2. Pii ep. 2. Zephyrini ep. 2. cf. Praefationem. Ep. Aniceti ad episc. Galliae: « Nulli archiepiscopi primates vocentur, nisi illi, qui primas tenent civitates, quarum episcopos apostoli et successores apostolorum regulariter patriarchas et primates esse constituerunt, nisi aliqua gens deinceps ad fidem convertatur, cui necesse sit propter multitudinem eorum primatum constitui. Reliqui vero, qui alias metropolitanas sedes adepti sunt, non primates, sed metropolitani nominentur. » Mansi t. I, 684.--Clem. ep. 1, Julii ep. 2, c. 12. Felicis II ep. 1, c. 12. V. Aegyptiorum ep. ad Felicem II Victoris ep. 1. Sixti II ep. 1. Felicis I ep. 1. Benedictus Levita l. II. can. 309, 381. III. l. 83, 89, 156, 171, 314, 321, 439, 460. Histor. II. 7. Pertz II. 659. L. c., p. 627. Ep. 1. Carolus Blascus, de collectione canonum Isidori Mercatoris, commentarius ap. Gallandium de vetustis canonum collectionibus, dissertationum sylloge T II ed. Moguntinae, 1790. ep. alias 8. Harzheim, Conc. Germ. II. a. 152. ep. 11. Stephani I. c. 4, Anaclet. ep. 2, c. 4. L. c. p. 52. L. c. p. 628. Anacleti ep. 1. Felicis ep. 1. Julii ep. 2. Cf. ep. 8 Pelagii I. Ap. Hontheim, Hist. Trevir. T. I. p. 197. Neue Sion 1845. N. 54. Mansi T. XV. 397. Geschichte des canonischen Rechtes p. 256. Mansi T. XV. 694. 695. L. c. p. 657. ep. 40. Mansi T. XV. 658. ep. 29. l. c. p. 172. 185. c. 24. C. 11-15. T. II. p. 543 ed. Sirmondi. C. 25. 26. Mansi XV. col. 695. C. 10. Opp. II. p. 813. Cf. C. 11-19. Opp. T. II. p. 701-706. Cf. Carolum Blascum diff. c. 3. p. 18. Ep. ad. Arduicum Vasionensem apud Dacher. Spicileg. T. 12 et ad ep. germ. ap. Marten. vett. scriptt. coll. T. I. Ed. ad Cenomaticum Muticensem can. 4. dist. 50. Ep. ad Lincolniensem episc. l. VII. epist. 34. L. 4. c. 5-6. L. 2 c. 10. Ep. 32 ap Mansi XV. col. 852. Ap. Ivonem p. 4. c. 232 et Gratian. can 13. dist. 16. Luden, Allgem. Geschichte Th. II Bd. II. c. 10. Geschichte des deutschen Volkes Bd. V p. 473. Leo, Universalgeschichte II Bd. p. 100, Gfrorer, l. c. p. 213. Schönemann ad Böhmer princip. jur. can. ed. VII § 122. not. b. Cf. Walter, Kirchenrecht § 92. Anitii ep. c. 3. Victoris ep. 1. c. 3. Sixti II ep. l. Julii ep. 2. c. 3. v. 10. Felic. II ep. 1, c. 19 (in quibus locis Pseudoisidorus conc. Chalced. c. 9. 17 imitatur). Fabiani ep. 3. c. 2. Felic. l ep. 2. Sixti III ep. 3 (quae ad verbum desumpta sunt ex Interpret. c. 2. 15. C. Th. de appell (11. 30). Eleutherii ep. 1. c. 3. Felic. I ep. 1. c. 8 (ex Interpret. Nov. Martiani l. III T. 7. 1. Ep. 2. Ep. 1. Ep. 49 ad Zachariam. Eleutherii ep. 1. c. 2. Victoris ep. 1. c. 3. Zephyrini ep. 1. Sixti III ep. 1. Marcelli ep. 1. Julii ep. 1. c. 2. Julii ep. 1. prooem. Felicis II ep. c. 17. 18. Dam. ep. 4. c. 2. C. 26. Julii ep. 2, c. 29. Epist. Aegypt. ad Felic. II. Marcelli ep. 1, 2. Damasi ep. 4. c. 2. L. IV. c. 9, 19 Mansi t. XIV, col. 886. Ep. 17 ibid. t. XV. 278, cf. ep. 28, 19, 22. Ep. 49, 63. Zachariae ep. 2, 9. Gregorii III ep. 4, 7. Cf. Thomassini Vetus et nova Ecclesiae disciplina, t. II, l. III, c. 57, Blascus, de Collectione can. Isidor. Canon Sylvestri, c. 3, 20. Gelas. ep. IV ad Faustum, ep. 14 ad Dardan. Synodus Rom. sub Symmacho a. 501. Ennod. libell. apolog. a. 502. Avili Viennen. ep. ad senatum a. 502. Apud card. Deusdedit, l. I De Rebus eccl., c. 231. Nauclerum gen. 26. Gratian., c. 6, diss. 40.

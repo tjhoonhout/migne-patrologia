@@ -1,17 +1,17 @@
 ---
-id: pl.184.572
-sigla: pl.184.other-documents-of-religious-life
+id: pl.184.572.la
+work: pl.184.572
 title: "Other documents of religious life"
-work: "Other documents of religious life"
 creator: "Arnulf de Boeriis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1182A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/572.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Other documents of religious life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Arnulf de Boeriis  
 **Series**: PL 184  
 **Columns**: 184–1182A  
-
 [184] {#pl.184.184}
 Alia documenta vitae religiosae
 ITEM, ALIA DOCUMENTA VITAE RELIGIOSAE. (Alias, Doctrina B. Bernardi. )

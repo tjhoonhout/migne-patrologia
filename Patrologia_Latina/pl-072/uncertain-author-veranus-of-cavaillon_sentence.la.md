@@ -1,17 +1,17 @@
 ---
-id: pl.072.2395
-sigla: pl.72.sentence
+id: pl.072.2395.la
+work: pl.072.2395
 title: "Sentence"
-work: "Sentence"
 creator: "Uncertain author (Veranus of Cavaillon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2395.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Sentence
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Uncertain author (Veranus of Cavaillon?)  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Sententia
 SANCTI VERANI SENTENTIA. IN ALIQUA HUJUS TEMPORIS SYNODO DICTA, DE CASTITATE SACERDOTUM.

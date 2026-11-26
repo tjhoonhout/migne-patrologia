@@ -1,17 +1,17 @@
 ---
-id: pl.044.698
-sigla: pl.44.admonition-on-augustines-on-marriage-and-concupiscence
+id: pl.044.698.la
+work: pl.044.698
 title: "Admonition on Augustine's On Marriage and Concupiscence"
-work: "Admonition on Augustine's On Marriage and Concupiscence"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/698.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Admonition on Augustine's On Marriage and Concupiscence
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Uncertain author  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 Admonitio
 ADMONITIO IN SUBSEQUENTES LIBROS DE NUPTIIS ET CONCUPISCENTIA.
@@ -27,9 +26,9 @@ Duos ad Valerium comitem libros cum recenseret Augustinus, eos responsioni ad Ar
 Liber, mox ut prodiit, palam reprehendi coepit a Pelagianis, qui ejus lectione Catholicorum animos in odium illorum haeresis commoveri intelligebant. Inter eos Julianus Pelagianae haeresis sublevandae studio ardens, quatuor libris unum illum Augustini statim aggressus est. De his Juliani libris nonnulla decerpsit quispiam, et decerpta comiti Valerio misit. Valerius Ravenna Romam ad Alypium perferenda curavit, ut ipse in Africam reversus, praeter litteras quibus gratias ob librum priorem sibi nuncupatum agebat idem Valerius, etiam excerpta illa quantocius refellenda Augustino traderet. Haec Augustinus ex opere Juliani collecta esse statim persensit: et quanquam magis vellet illis non ante respondere, quam integrum opus unde fuerant desumpta, accepisset, tamen sibi festinandum existimavit, ut Valerio comiti satisfaceret. His ergo nulla interposita mora respondens, alterum sub eadem inscriptione de Nuptiis et Concupiscentia librum composuit, quem anno Christi 420 adscribendum arbitramur: quippe cum eum confestim post acceptas de priore libro gratiarum actiones scripserit sanctus Doctor, nec videatur verisimile, Valerium, ut hanc grati animi significationem testaretur, totos duos annos aut plures exspectasse.
 
 
-[0411] {#pl.44.0411}
+[411] {#pl.44.411}
 Valerius autem ille, quem Illustris et Comitis titulo Augustinus exornat, negotiis publicis implicabatur, non forensibus illis quidem, sed bellicis. Unde non facile adducimur, ut cum viro erudito ipsum illum esse existimemus, qui fuit comes rei privatae anno 425, consul anno 432, denique magister officiorum sub Theodosio juniore anno 435. Etenim nec ea munera pertinebant ad militiam, nec praefectis Theodosianis quidquam erat cum Honorianis commune. 1
 
 
-[44] {#pl.44.44}
+[44] {#pl.44.44.2}
 Vide praeterea lib. 2, cap. 53, Retractationum, t. 1, col. 651, a verbis, Scripsi duos libros, usque ad verba, Inter militiae tuae curas. M.

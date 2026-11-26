@@ -1,17 +1,17 @@
 ---
-id: pl.166.2916
-sigla: pl.166.history-of-jerusalem
+id: pl.166.2916.la
+work: pl.166.2916
 title: "History of Jerusalem"
-work: "History of Jerusalem"
 creator: "Baldric of Dol"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2916.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # History of Jerusalem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Baldric of Dol  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Historia Hierosolymitana
 BALDRICI ARCHIEPISCOPI DOLENSIS HIEROSOLYMITANAE HISTORIAE LIBRI QUATUOR.(BONGARS, Gesta Dei per Francos I 81.)
@@ -325,5 +324,5 @@ Nos autem librum quartum istius historiae in pugnam, post captam civitatem infra
 Explicit historia Hierosolymitana a Baldrico Dolensium archiepiscopo edita.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Legendum nono.

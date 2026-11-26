@@ -1,17 +1,17 @@
 ---
-id: pl.127.932
-sigla: pl.127.on-chronology
+id: pl.127.932.la
+work: pl.127.932
 title: "On Chronology"
-work: "On Chronology"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/932.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # On Chronology
@@ -19,128 +19,127 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Uncertain author  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 De Chronologia
 DE CHRONOLOGIA PONTIFICIA, CAESAREA ET CONSULARI.
 Exhibenda nunc est brevis illa chronologia consularis et pontificia, quam promisi consecuturam per quatuor priora aerae Christianae saecula, ad quae pertingunt Vitae pontificum priori hoc tomo notarum inclusae, a sancto Petro ad S. Silvestrum ejus nominis primum: prout sequente tomo dabuntur reliquae 1 a S. Silvestro ad Stephanum VI, cum serie temporum respondente. Huic tamen summae quatuor priorum saeculorum aerae Christianae cur praemittendos duxeria annos quinquaginta eamdem aeram Christi proxime praecedentes, ne gravetur lector accipere ex his quae praemonenda esse duco, ad consilii nostri rationem nitidius declarandam; unde perspicua fiat methodus, et usus ejusdem chronologiae cognoscatur dispositus ad pleniorem Libri et Historiae Pontificalis illustrationem.
 
 
-[0383B] {#pl.127.0383b}
+[383B] {#pl.127.383b}
 Videbatur deducenda series hujus chronologiae ad Vitas pontificum Romanorum accommodatae ex prima fundatione Romanae sedis, aut certe ab exordio Vitae Petri apostoli primi ejusdem episcopi, paria ferme faciente cum initio aerae Christianae. Superiora enim tempora libri argumentum non attingit. Verum perpenso instituto nostro in notis, et observationibus tum chronologicis, tum historicis ad hasce Vitas, quo constituimus tempora, et gesta singulorum pontificum elucidare; non modo ex assertione illius bibliothecarii, a quo vita colligebatur, sed caeteris etiam documentis, ac probationibus genuinis, firmantibus, et declarantibus temporum characteres, ibidem recensitos, et historiae indicia leviter perstricta; perspicuum fiet debuisse per nos repeti solida documenta temporum, ac gestorum ex quinquaginta saltem annis aeram Christi communem proxime praecedentibus: quae nexum habent peculiarem cum chronologia et historia pontificatus maximi Ecclesiae Christi, et cum gestis atque characteribus temporum intra quadringentos eosdem annos a Vitarum istarum scriptoribus enuntiatis.
 
 
-[0383D] {#pl.127.0383d}
+[383D] {#pl.127.383d}
 Chronologiam enim quod attinet, palam est, epochas singulorum pontificum tam in textu Anastasii, quam in catalogis Anastasio vetustioribus consignari per consulatus, et per imperia principum Romanorum. His autem suo loco non positis, et illa excidere necesse foret, quae consulatibus et annis Caesarum alligantur. Jam vero rei antiquariae consultis decernendum relinquo, num satis firma censeri possit consularis, et Caesarea chronologia, quae non respondeat commensui, et numerationibus epocharum publice institutis, et coeptis in civitatibus, ac provinciis Romanae ditionis in Asia, Africa, Europa per annos illos quinquaginta ex aevo Caesaris dictatoris ad exordium aerae Christianae. Antiocheni, et Laodiceni in Syria aeram Caesaris dictatoris inchoant ante Julianam ejusdem ordinationem. Quot in eadem provincia Syriae, quot in Asia minori et in Ponto, quot in Africa, et in Europa institutae sunt epochae ex Actiaca victoria Augusti, et nummis insculptae, et continuatae sub imperatoribus consecutis? Alexandrina, et Coptica Aegyptiorum aera, Hispanici Augustorum anni, Romani quinquennales ludi, praeter seriem Olympiadum, et annorum ab Urbe condita, pertinent ad firmamentum chronologiae consularis et Caesareae, cui pontificia alligatur. Ad illarum igitur originem ascendere necesse est, his quinquaginta annis inclusam, ut characteres temporum exigantur ad fidem documentorum, sive in consulatibus, et imperiis, sive in gestis pontificum sint enuntiati: quo fiat, ut undecunque firmata tempora basim historiae substernant inconcussam.
 
 
-[0384C] {#pl.127.0384c}
+[384C] {#pl.127.384c}
 Ipsa vero historia summorum pontificum Novi Testamenti quantum luminis mutuetur a supremis illis annalibus sacerdotum veteris legis, qui per dimidium saeculum praecedunt epocham Christi, reputare unusquisque potest, comparatis Hyrcani, ac successorum gestis a Josepho traditis sub diverso variorum principum dominatu, qui per eam aetatem Judaeam, et finitimos tractus obtinuere, cum iis, quae proxime contigerunt maximis sacerdotibus Christianae Ecclesiae, legitima successione in Romana cathedra Petri locum, et apostolatum adeptis. Attendi velim, in illa umbra Levitici sacerdotii, tantam emicare majestatem dignitatis regiae usque ad extrema tempora successorum Aaronis, intra eosdem annos quinquaginta supremos Christi veritatem sua figura enuntiantes, ut constet Hyrcanum summum pontificem, licet captivum a Parthis detentum, a Judaeis tamen in eadem captivitate cum illo versantibus cis et ultra Euphratem, non secus habitum fuisse, quam regem, ut historia Josephi diserte memorat libro XV Antiquit., cap. 1 et 2, in hac nostra Chronologia indicato ad annum Christi 38. Luculentius autem apparet ex juribus ac titulis ethnarchae inter suos, et foederis, ac societatis cum Romana republica ipsi concessis tum a senatu, tum a Caesare dictatore, relatis ad annum ante aeram Christi 49, ex eodem Josepho: ita ut pontifex maximus Judaeorum potestate sociorum populi Romani regum plane polleret, usque ad praefinita tempora per prophetas, quando ad Herodem alienigenam translato regno, hoc ipsum indicium Christi advenientis edendum erat. Perpendi velim ea jura judiciorum gentis suae, tributorum, decimarum, successionis Hyrcano summo pontifici, ac liberis ejus in Capitolio asserta, aeneisque tabulis tum in Urbe omnium domina, tum in duabus ab hac dignitate proximis civitatibus (Alexandria in Aegypto, Antiochia in Oriente) publice positis testata inveniri: et causam ejus honorificae concessionis expressam, quod pontificis Hyrcani auctoritati parentes Judaei tum qui in Palaestina, tum qui in Aegypto degebant, suppetias Caesari tulissent in Alexandrina obsidione.
 
 
-[0385B] {#pl.127.0385b}
+[385B] {#pl.127.385b}
 Omitti haec certe non poterant citra dispendium luminis inde obventuri historiae pontificali Ecclesiae Christianae. Quando enim in ista legimus erectam fuisse ab apostolorum principe sedem Romanam caeteris praestituram, suoque nomine ita fundatas Alexandrinam, et Antiochenam, ut proximae dignitate haberentur post Romanam, in qua una successoribus contulit, ut Ecclesiam regerent universam (quod legimus in Clemente); statim occurrit, in maximo Hyrcani sacerdotio spectari eam consuetudinem, ut Coloniae deductae ex populo ad verum Dei cultum exercendum electo, hierarchae summo in omnium sacrorum legibus ita parerent. Nec species dispar imitationis obversatur animo attendenti primum e Christianis imperatoribus Constantinum in vita Silvestri regiis patrimoniis, et insignibus honestantem regale sacerdotium novae legis in maximo ejusdem pontifice, ac Romana sede hujus propria; cum videat ab imperii Romani institutoribus primis Julio, et Augusto, licet ethnicis principibus, concessa, et asserta jura judiciorum, decimarum, ac principatus in gentem suam Judaeorum Ecclesiae moderatori summo, et totius Levitici ordinis hierarchae maximo.
 
 
-[0385D] {#pl.127.0385d}
+[385D] {#pl.127.385d}
 Observare quoque juvat, in catalogis nostris pontificalibus, unde vitae originem trahunt, exordia pontificum consignari per consulatus, annosque numerari eorumdem pontificum etiam per haec priora quatuor saecula aerae Christianae. Huic enim consuetudini praeire attendimus morem non dissimilem Ecclesiae Judaicae, collectum ex Annalibus a Josepho ejusdem sacerdote, atque historico sub ipsa tempora apostolorum. Is enim epocham pontificalem Hyrcani ad ea, quae diximus, tempora pertinentis ita consignat per consulatus historiae suae lib. XIIII, cap. 1: Cum igitur pontificatum accepisset Hyrcanus anno tertio septimae, ac septuagesimae supra centesimam Olympiadis, Q. Hortensio, Q. Metello Cretico consulibus, statim bellum eis Aristobulus intulit.
 
 
-[0386A] {#pl.127.0386a}
+[386A] {#pl.127.386a}
 Nescio an his attenderint recentiores illi scriptores, qui imaginati sunt consulum nomina posterioribus curis adjecta fuisse catalogis pontificum Romanorum: quibus indicavi in praefatione tomi primi, per quatuor priora saecula aerae Christianae, etiam Romanos consignare consuevisse epochas sacerdotum in sua collegia cooptatorum, perinde ac Josephus in Urbe scribens initia Hyrcani distinxit: qui alibi quoque dinumerat successiones integrae seriei summorum pontificum, et annos singulorum usque ad excidium templi, et Hierosolymae sub Vespasiano. Mirandum potius foret, si hoc non praestitissent priores illi apostolorum discipuli, qui Petro et Paulo convixerant Romae, et ritum sacrorum scriptorum probe noverant annos diligenter enumerandi, a Moyse, ac prophetis insinuatum, a Stephano in concionibus adhibitum, a Paulo in epistolis retentum, a Luca in Evangelio servatum, et in Actis apostolorum. Videbant in Urbe Josephum, paucis annis a martyrio principis apostolorum scribentem historiam gentis suae, sacerdotum maximorum aetatem singillatim referre ad annos principum suorum, ac Romanorum. Videbant in Urbe quaelibet collegia sacerdotum majorum signare consulibus, et epocha Urbis conditae cooptationes singulorum, quemadmodum testatum nobis faciunt tot vetusta marmora ex illa aetate nostris oculis praeservata in fastis, in Kalendariis, in Actis collegiorum, hac nostra chronologia saepe producendis ad demonstrationem eorumdem consulatuum, et certi ipsorum temporis ac documenti. Stupidi propemodum fuissent notarii septem a Clemente instituti, diaconi, ac subdiaconi totidem a Fabiano post Anteri curam delegati ad gesta martyrum scribenda et colligenda (quos inter eminent dignitate atque exemplo Romani pontifices ejus aetatis fere omnes martyrio coronati), si tam celebri, tam communi, tam probatae consuetudini ipsi tantummodo defuissent. Verum ne relabamur in documenta chronologiae pontificiae tot rationibus jam assertae, convertimur ad historiae probationes, ex iisdem annis quinquaginta de industria per nos collectas.
 
 
-[0386D] {#pl.127.0386d}
+[386D] {#pl.127.386d}
 Negari nequaquam potest, quin his quae, de primo, et altero adventu principis apostolorum in Urbem e Syria, ac de consilio cathedrae summi pontificatus hic statuendae illi divinitus inspirato, perfecisse traditur sectione prima, viam quodammodo sternant gesta, quae pertinent ad annum ante Christi aeram 45, quando consules Antonius, ac Dolabella post mortem Caesaris, auctores fuerunt senatui populoque Romano renovandi Judaeis eadem privilegia poscentibus per legatos ab Hyrcano ipsorum pontifice missos, quae Caesar antea contulerat: inter quae illud memoratur a Josepho, ut jus ipsis foret sodalitia in Urbe habendi sacrorum suorum, etiam si alia exterarum nationum vetarentur. Hac indulgentia Romanorum, et Caesaris praesertim, Judaeis conciliata prae caeteris nationibus, peculiari Dei providentia disponebantur Caesaris successores ad prima sodalitia nostra Romae confovenda, quae scilicet in primo et altero adventu Petri ad Urbem ethnici distinguere nondum noverant a Judaeorum conventibus; praecipue cum viderent apostolos Judaeorum contribules inter eos primum fidem Christi pronuntiare. Pari quoque ratione observari potest via complanata ad Christianae Ecclesiae episcopatus post Romanum maxime celebres fundandos ante Neronis persecutionem Antiochiae et Alexandriae; cum utrobique obtinerent Judaei eadem privilegia superiorum regum, a Julio Caesare confirmata, et a senatu populoque Romano, et a Caesaris successoribus per hos quinquaginta annos, et per consecutos usque ad Titum, jus scilicet civitatis, et jus exercendi patria sacra ritu majorum. Nec dissimili beneficentia opis divinae tot sedes aliorum episcopatuum ante Neronis persecutionem paratae fuerant electis advenis dispersionis Ponti, Galatiae, Cappadociae, Asiae, et Bythiniae, et insularum Asiae, atque Europae adjacentium; cum in iis regionibus, perinde ac in Graecia, et Macedonia, synagogae Judaeorum apertae oppignerassent (ut ita dicam) aditum viris apostolicis, per Moysis tabernaculum ad interiora velaminis perlaturis, novi foederis tabulas, et arcam Novi et aeterni Testamenti, observante beato Ambrosio [lib. VIII in Lucam prope finem] Christum Dominum ita venisse, ut per Judaeos transiret ad gentes. Ipsa captivitas Hyrcani apud Parthos, et Judaeorum in Mesopotamia degentium erga eum reverentia monstrabat semitam, Dei nutu apertam ad perducendum ultra fines Romani imperii filios liberae Christi sponsae, cum eo penetrassent nati ancillae illius, quae generat in servitutem. Licet vero ethnicorum persecutiones, a Judaeorum exemplis et insidiis excitatae adversus Christum Domini, et contra illius Ecclesiam statim ac per apostolos condebatur, non secus ac fluctus abyssi magnae contra arcam undique impulsi eamdem impeterent, statim ac perfecta ejus fabrica, inter illam Noe congregaverat praeservandum a communi clade viventium genus; attamen elevationis suae gradus experta est iisdem in fluctibus mirabiliter a Deo substratos Ecclesia Christi: qui salutem facturus ex inimicis nostris, consulto voluerat ibi antea fundari synagogas, ubi synagogae filii contra Ecclesiam urgerent vortices gentium, ac suos, ut ad eamdem illisi utrique conciderent, et, aggregatis fluctibus, arcam salutarem ad altiora proveherent.
 
 
-[0387D] {#pl.127.0387d}
+[387D] {#pl.127.387d}
 Haec igitur projectio fundamenti in Oriente et in Occidente, ad excitandum Deo templum vivum, Christiani cultus super depressa, et confusa rudera Judaeorum, ac Gentium, ruina sua nos opprimere contendentium, ut plenius noscatur, petenda est ejus historia, et observatio ex gestis horum quinquaginta annorum Christi epocham praecedentium: in quibus maxima vis, et amplitudo apparet utriusque populi, contra nostros pontifices connisuri: sive spectes elevationem posterioris templi, cujus excidium praedixit Dominus, licet ab Herode tanta magnificentia restitutum est, ut imperitis videretur gloriam prioris superaturum; sive extensionem consideres, ac robur imperii Romani, et copiam universarum superstitionum in eo vigentium, et in sacrificulis suis totidem hostes jam comparantium contra episcopos Romanae sedis: quibus apostolorum principis cura, prae caeteris, transmittitur cum sacerdotio in omnes gentes proferendi Evangelium Christi. Apparatus iste orbis terrarum contra Ecclesiam nisuri, et per Ecclesiam saluberrime superandi, explicandus erat in amplissima pompa sua per annos quinquaginta ante aeram Christi conspecta, ut lucem affunderet historiae pontificali. Nam concisae illae priorum Petri successorum vitae, quae uno, aut altero versu grandia eorum gesta concludunt trita illa ac simplici clausula sacrarum ordinationum, creavit presbyteros N, episcopos per diversa loca N. quot ingentibus factis praegnent, acquisitione scilicet provinciarum, fundatione sedium, conversione regionum, non parum declarabitur ab adjecta notitia Orientis, et Occidentis, intra hoc spatium dimidii saeculi aerae Christianae praemissi: quo exhibetur status orbis ferme universi per eosdem praesules apostolicos ad Ecclesiae catholicae societatem redigendi.
 
 
-[0388C] {#pl.127.0388c}
+[388C] {#pl.127.388c}
 Quarum methodo id exhibendum curaverim hac in chronologia, licet conspectus ipse satis docere possit; attamen paucis declarare non piget.
 Duplex columna singulas paginas bifariam dividit, ut in una referatur chronologia, et historia civilis ethnicorum, in altera sacerdotalis populi divinum cultum rite exercendum a Deo vocati: nempe Judaeorum Ecclesiae ante adventum Domini; et Christianae, post eum terris datum Deum et Hominem, et lapidem angularem, qui facit utraque unum.
 In priori columna assignata chronologiae, et historiae gentium, ac praesertim Romanae reipublicae, et imperii principum, quibus cum Ecclesiae historia nexus continuus prae caeteris intercedit, res occidentalis tractus digestae sunt tam in chronologia quam in historia.
 
 
-[0388D] {#pl.127.0388d}
+[388D] {#pl.127.388d}
 Chronologiae indicatio generalis, complexura characteres annorum singillatim ex cyclo occidentalibus chronologis hodie recepto (utpote discernente citra ullum confusionis periculum quemcunque annum, ejusque a praesenti distantiam) conspicitur in marginali ductu columnae, primaque sede sinistrorsum per seriem descendente: sub eo titulo superne posito: Anni periodi Julianae ubi periodus Juliana a Scaligero inventa, annos singulos ordinat, additis characteribus cycli solis, et lunae, ac litterarum Dominicalium. Eidem anno periodi Julianae assignat secundaria series cum ea descendens annos civiles Romanos ab Urbe condita. Cum vero annorum periodi Julianae Scaligeri sit exordium Kalendis Januarii, seu veri post Caesaris ordinationem, seu proleptici ante ordinatum a Julio Caesare Kalendarum; annorum vero ab Urbe condita dies princeps sit, quae festi Palilium fuerat Romanis, eaque in calendario Caesaris assignetur XI Kal. Maii; consequitur, ut pars anni periodi Julianae ex 1 Januarii ad 21 Aprilis, spectet ad complendum annum ab Urbe condita, et ex 21 Aprilis ejusdem periodi Julianae, computetur novus annus, illum completum consequens in serie temporis ab Urbe condita. Quocirca duplex numerus annos singulos afficit hac in columna, unus pertinens ad annum complendum ante Palilia, alter ad novum denominandum post Palilia, uti ad singulas paginas ostendit titulus in fronte praefixus.
 
 
-[0389B] {#pl.127.0389b}
+[389B] {#pl.127.389b}
 Intra hasce series epocharum utrinque descendentium procedit ductus columnae amplioris, indicans documenta praecipua temporis ad eumdem annum pertinentis, ex magistratibus Romanorum publica auctoritate annum signantibus, cujusmodi sunt consules, et imperatores. Consulum ordinariorum praenomen, nomen, et cognomentum reddere conati sunt plures, qui in Fastis correcte exhibendis operam contulerunt. Qui Cuspinianum, Sigonium, Manutium, Panvinium, Pighium, Gruterum, Goltzium, aliosque superioris saeculi auctores noverunt, monendi non sunt, quantum superesset ad perficiendum, post exhaustos tot virorum praestantium labores. Quantum promoverint chronologiam consularem viri aetatis nostrae doctissimi, ministratis documentis lapidum, et nummorum feliciter detectis, ab iisque diligenter collatis, et explicatis, unica epistola consularis Norisii nostri ad celebrem chronologum Pagium luculenter docere potest: cui Almelovenius et Relandus praeclara additamenta nuper impressis Fastorum suorum voluminibus contulerunt. In Caesarea vero chronologia componenda cum consulari, quantum post Occonem desudaverit C. Mediaburbus, testatur opus egregium Numismatum ab eo praemissum editioni Fastorum, quam meditabatur. Ne autem eamdem perficeret, obstitere dubia complura, in nominibus consulum praesertim nondum soluta, defectu documentorum, quae certa redderent testimonia veritatis.
 
 
-[0389D] {#pl.127.0389d}
+[389D] {#pl.127.389d}
 Huic spartae adornandae opellam et nos contulimus hac in columna. Cum enim Clementis XI aeternae memoriae pontificis studium ac favor in promovendis disciplinis, hisque praesertim, quae ex genuina antiquitate subsidia conferunt certa ad historiam Ecclesiae dilucidandam, perspectum haberet, e Romanis monumentis ferax in dies succrescere spicilegium ad veterum messem non spernendis manipulis cumulandam, cavit ne incisa litteris vetusta marmora intra, vel extra Urbem loco moverentur in effossionibus ruderum, quae dietim fiunt, nisi prius accessu eorum quos ipse delegisset ad eadem recognoscenda, et ad historiae praesidium describenda, in tuto collocaretur quidquid erudita antiquitas nobis seris posteris ita reservavit. Placuit beneficentissimo Patri id muneris tenuitati meae conferre, proposito per eminentiss. card. Spinulam camerarium edicto providenter confirmante, vetera jussa pontificum decessorum die 30 Septembr. anni 1704, pontificatus sui quarto. Per hos viginti annos delegatae mihi curae tum naturalis sollicitudo (ut Frontinus experiebatur in commisso sibi munere a Nerva principe, quem ambigit num appellet diligentiorem, an amantiorem reipublicae) tum fides sedula non ad diligentiam modo, verum ad amorem quoque commissae rei me cum instigaverint; quotquot vetustos lapides effodi contigit (fuere autem plurimi) aut nummos, chronologiae consularis et Caesareae rationes comprobantes, aut corrigentes, huic operi reservavi. In hac igitur columna, ubi consulum nomina cum praenominibus et cognomentis integre exhibentur, quando certo nosci potuerunt, asterisco indicata reperies ad annos singulos loca, in quibus eadem collegia consulum, vel in praenomine, vel in nomine, aut cognomento reddendo, ex certae auctoritatis monumentis corriguntur quantum assequi potui hoc vicennio, ex quo demandata mihi fuit haec provincia recognoscendi et praeservandi ad usum sacrae et profanae historiae pretiosa haec documenta. In singulis collegiis consulum aut laterculis indicare placuit auctoritatem documenti unde comprobantur. Licet autem Almelovenius et Relandus hoc ipso tempore pleraque ex his monumentis recenter detectis acceperint, et publico litterarum usui plurima cum laude protulerint, attamen ab incoepto desistendum mihi non esse judicavi: cui in Fastis separatim edendis (si otium et facultatem Deus concesserit) complura congesta, ex nummis praesertim et lapidibus epochas praeferentibus, et ex coelestibus observatis suppetunt, usuram plenioris lucis reparationi temporum praestitura.
 
 
-[0390C] {#pl.127.0390c}
+[390C] {#pl.127.390c}
 Hujus lapidarii additamenti nostri ad Fastorum castigatorum auctoritatem specimen unicum exhibere contentus ero: nempe ineditam inscriptionem marmoreae tabulae, in Antiati littore cum aliis nobilibus ruderibus egestae, cura et impensis eminentissimi principis Alexandri cardinalis Albani, qui doctissimi patrui Clementis XI adhortatione et exemplo, tutelam eruditae antiquitatis et patrocinium suscepit. In illa marmorea tabula incisum legitur fragmentum Kalendarii Juliani, complexum semestrem posteriorem anni a Kalendis Julii, non dissimile Farnesiano in litteris cycli lunaris, singulis diebus assignatis, et in aliis dierum adjunctis, satis expositis in nostra dissertatione de Cyclo et Kalendario Caesaris: auctum vero in hoc marmore pluribus epochis, illustriora gesta ejusdem Caesaris et Augusti, eorumque principum familiae, ad certos dies referentibus, in quibus et diem victoriae Pharsalicae, V Idus Augusti hactenus ignoratam: et, quod ad rem nostram chronologicam fastosque consulares tum comprobandos, tum castigatiores exhibendos confert, continens septem collegia consulum sub imperatoribus Tiberio, C. Caligula et Claudio. Dabo hujus praestantissimi fragmenti fidelem typum in fine istorum Prolegomenorum; et reservabo interpretationem, et notas, quas attexui ad uberiorem ejus monumenti illustrationem, vel editioni Fastorum, vel Analectis Antiquitatis ineditae.
 
 
-[0391A] {#pl.127.0391a}
+[391A] {#pl.127.391a}
 Caeteris quoque indicationibus astronomicis, certam anni sedem diemque non minus evidenter quam hocce marmor demonstrantibus, carere non volui Prolegomenis adnexum Breviarium Chronologiae, huic tomo inserviens, a Julio Caesare ad finem Vitae beati Silvestri papae. Eclipses igitur solis ac lunae quatuor hisce saeculis observatas, et a scriptoribus litteris consignatas, connotavi, in iisdem tabulis chronologicis per solis consuetum signum , si solares sunt; aut per alterius luminaris indicium , si sunt lunares. Ubi haec signa occurrunt, is annus ejusque sedes, seu a praesenti anno distantia, eclipsis phasibus comprobatur, quarum calculos respondere tabulis ex aequo ac observationibus demonstro in opusculo de Reparatione Temporum. Inter has eclipses insignes, nonnullas a chronologis non repertas videre licet, ut ad annum 13 aerae Christianae.
 
 
-[0391B] {#pl.127.0391b}
+[391B] {#pl.127.391b}
 Huic vero demonstrationi temporum constabiliendae, beneficentia sanctissimi Patris, et nunquam satis laudati principis Clementis XI praesidia contulit: cum scilicet, excitato sub initium suscepti Ecclesiae regiminis gnomone astronomico, ad usum Kalendarii constructo in Thermis Diocletiani, in quo cum posteri luminarium motus diligentissime explorare possint, ad tuenda Gregorii XIII beneficia necessarios; ut rei Paschali, pontificia providentia procurandae, quidquid aptandum fuerat opportune comparavit; ita etiam chronologiae undequaque confirmandae et reparandae, solidiora quaeque adminicula providenter adjunxit.
 
 
-[0391C] {#pl.127.0391c}
+[391C] {#pl.127.391c}
 His generatim praemonitis de chronologiae documentis digestis in hasce tabulas, expediam breviter earumdem de dispositione ea, quae dicenda supersunt, usus ut illarum sit paratior
 Quinquennium illud temporum Caesarianorum, ante formam anni Julianam a dictatore inductam, requirebat ut ductus columnae ostenderet diversum initium anni civilis Romani, tunc incidens in prolepticum regularem seriei Scaligerianae trimestri ferme spatio ante solstitium brumale, quod solstitium proxime consequitur post dies septem caput anni Juliani Kalendis Januarii. Id in eo quinquennio praestitimus, intercurrentibus ad eam tempestatem lineis, quae annos civiles Romanorum ab Urbe condita in Palilibus completos et ex Palilibus renovatos ostendunt.
 
 
-[0391D] {#pl.127.0391d}
+[391D] {#pl.127.391d}
 Completo autem quinquennio per annum Confusionis dictum, in quo novus civilis Julianae formae a dictatore datus est civibus Romanis, pariantur quidem lineae anni Romani civilis terminum indicantes tam in columna periodi Scaligerianae quam in columna annorum Romanorum civilium. His tamen adhiberi convenit duplex numerus, quorum prior indicet annum Urbis conditae complendum eodem anno civili, et Scaligeriano die 21 Aprilis in Palilibus, alter vero numeret annum novum ab Urbe condita ex Palilibus, seu 21 Aprilis ineuntem. Signare autem necesse fuit singulis annis duplicem hunc numerum, ut demonstratio nostrae chronologiae non careret documentis praeservatis inter vetusta marmora Capitolina, et Fratrum Arvalium, quae eosdem consules componunt ante Palilia cum priori numero, post Palilia cum posteriori annorum ab Urbe condita.
 
 
-[0392A] {#pl.127.0392a}
+[392A] {#pl.127.392a}
 Haec pauca de priori columna, Occidentalium res complexa, eique adjacentibus laterculis chronologiae Occidentalium indicasse sufficiat. Caetera ad eas pertinentia, solo conspectu tabulae satis percipiuntur.
 
 
-[0392B] {#pl.127.0392b}
+[392B] {#pl.127.392b}
 Altera columna historiae pontificiae et Orientalis lateralibus pariter duabus utrinque descendentibus includitur, quarum una chronologiae olympiadum, altera annis, tum ante aeram Christi communem per quinquaginta Julianos (incluso quinquennio Caesariano proleptico) qui eam praecedunt, tum ab aera Christi communi, ineunte cum sexto et quadragesimo novae ordinationis Julianae, numerandis inservit. Visum est ad columnam historiae tractus Orientalis adjungere olympiadum epocham, quae ibi generatim frequentabatur. Annos vero aerae Christi communis in altera apposui, ut pontificiam (quae finis est praecipuus huic tabulae et operi constitutus demonstraret nitidius ac referret ad Pontificem illum aeternum secundum ordinem Melchisedech, qui, nostrae salutis causa nasci voluit in tempore, et annos sui adventus et praedicationis distingui annis pontificum in utroque Testamento a se constitutorum.
 
 
-[0392C] {#pl.127.0392c}
+[392C] {#pl.127.392c}
 In hac propterea columna, inter duas laterales media ante adventum Christi Domini, praepositi sunt anni pontificum Hebraeorum tunc obtinentium summum Ecclesiae Dei sacerdotium. Post adventum Domini, principem locum in columna tenet, ut par est, numeratio annorum aetatis Christi Domini ex nostra sententia (quae hodie omnium ferme consensu firmatur) quinquennio praevertentium aeram vulgarem; nam anni aerae communis signantur in laterali serie sub titulo aerae communis illi praefixo.
 
 
-[0392D] {#pl.127.0392d}
+[392D] {#pl.127.392d}
 Cum vero ad annum aetatis Christi 33 perventum est, aerae communis 28, in quo, redemptionis nostrae opere consummato, ascendens in coelum Dominus constituit in terris novum pontificatum maximum Ecclesiae suae in Petro apostolo ac successoribus, numerat haec columna annos pontificatus Petri apostoli ante conditam Romanam sedem, et ex anno aerae communis quadragesimo, quo episcopatum Romanum ab eodem principe apostolorum fundatum probare nititur nostra chronologia, sedis Romanae annos recenset tum in Petro, tum in successoribus.
 
 
-[0393A] {#pl.127.0393a}
+[393A] {#pl.127.393a}
 Praeter annos pontificum novae legis numerantur hac in columna etiam pontifices Judaeorum usque ad destructionem templi Hierosolymitani sub Vespasiano. Licet enim, translato ad Ecclesiam Christianam sacerdotio per eum Pontificem qui per sanguinem suum semel introivit in Sancta, aeterna redemptione inventa, cessaverit umbra legalium, et pontificatus Judaeorum conciderit; attamen cum nominetenus historia Judaica per Josephum collecta, et quae plurimum confert ad Christianam elucidandam, successores Annae et Caiphae recenseat; alienum videre non debuit, distinguendi temporis et comprobandi causa, etiam hos recenseri usque ad excidium templi.
 
 
-[0393B] {#pl.127.0393b}
+[393B] {#pl.127.393b}
 Eadem de causa admisimus in eadem columna nomina et epochas regum Judaeorum, ne quidpiam negligamus eorum quae ad emendandam et perficiendam aut comprobandam chronologiam adhiberi utiliter possunt.
 Praestant inter haec aerae quamplures Orientalium civitatum in earum nummis signatae, ac pariatae non semel cum annis Principum Romanorum. Quae res, quantum adjumenti contulerit ad chronologiae perfectionem, satis cognoscimus ex opere in primis celebri card. Norisii de Epochis Syromacedonum: quo nihil limatius aetas nostra fortasse tulit et posterae vix invenient. Istarum documenta nisi addidissem, fraudassem profecto demonstrationem istorum temporum potiori auctoritate, quam illis comparant tot publica et iisdem temporibus aequalia monimenta scriptorum, paginis quae autographae non sint, sed a descriptoribus ad nos transmissae, merito praeferenda. Angustia tabularum non patitur ut icones nummorum aut explicationes addamus: quae petendae sunt a libris em. Norisii, Vaillantii aliisque ad epocharum originem annis suis affigendam adhibitis, ibique propterea indicatis.
 
 
-[0393C] {#pl.127.0393c}
+[393C] {#pl.127.393c}
 Annorum singulorum serie ita comprobata ex consulibus Romanis, ex annis principum, ex urbium epochis utrasque numerationes jungentibus, in Oriente et in Occidente signatas in publicis actibus ac monimentis, assignantur epochae singulorum pontificum Romanorum: quarum documenta, nexus et definitio notis in nostris chronologicis, quas ad eorumdem Vitas singillatim attexui, quaerenda sunt. Distinguere non omisi ordinationem ad episcopatum ab electione ad pontificatum Romanum in iis, qui probantur charactere episcopali antea insigniti, sive ut vicarii forent Pontificis his adjutoribus indigentis (quales cooptati leguntur a Petro apostolo Linus, Cletus et Clemens), sive ut destinarentur episcopi gentium exterarum, et dum exercerentur quasi tirocinio muneris pastoralis in Urbe vicario nomine ab eo pontifice Romano, qui eosdem ita destinaverat mox ablegandos ad fundationem novarum Ecclesiarum, vacante, dum exercentur per mortem pontificis, Romana sede, ad eamdem eligerentur successores legitimi ita defuncti pastoris. Distinctionis gratia, ordinationem ad episcopale munus cum refero, nomina eorum consueto charactere in hisce tabulis exprimo, neque annos eorum in columna numero, sed ejus Romani pontificis qui tunc Ecclesiam regebat. Ubi vero in sede Romana succedunt rite ad eamdem cooptati per cleri Romani suffragia, ibi eorumdem nomina majusculis litteris exhibeo, et annos pontificatus eorum inde dinumero, ut expedite percurrant oculi in tabula chronologica quidquid de singulorum epochis comprobatum attulisse videor in notis.
 
 
-[0394A] {#pl.127.0394a}
+[394A] {#pl.127.394a}
 Gesta quae ad annos singulos e probatis auctoribus collecta utraque columna includit Occidentalium et Orientalium, sunt pontificiae et universae ecclesiasticae historiae, vel chronologiae causa, vel actorum ipsorum affinitate ita connexa, ut disjungi aut praeteriti sine dispendio evidentiae non patiantur. Ubi vero satis spatii non erat in columna Occidentalium ad gesta includenda ad eam pertinentia, et abundabat in alia columna Orientalium, ibi etiam res Romanas quandoque inclusimus. Oneranda non erat pluribus quam selectis hisce documentis nostra tabula, ne universalis historiae et chronologiae pompam explicare potius videretur (quod hic praestandum non assumpsi) quam pontificiae apparatum instruere omnibus aut saltem praecipuis documentis, quod nostrarum esse partium constituti mihi operis ratio monebat.
 
 
-[0394B] {#pl.127.0394b}
+[394B] {#pl.127.394b}
 His igitur de tabularum argumento constructione, auctoritate et complexione praemissis, ipsas jam tabulas proponamus.
 
 
-[0394C] {#pl.127.0394c}
+[394C] {#pl.127.394c}
 Quo facilius comparari possint cum nostrae chronologiae tabulis documenta epocharum nummis et lapidibus antiquis incisa, illustriores aeras quae in numismatibus visuntur, aut ab auctoribus celebrantur, hic damus per ordinem digestas, et ad annum periodi Julianae ex nostra putatione ita relatas: praemissis aerae Christianae characteribus, et partibus praecipuis, quarum gratia caeteras comparamus.
 Aera Christi communis Kalendis Januarii pariatur cum anno inchoante periodi Julianae 4714, cyclo solis 10, lunae 2, littera Dominicali B; Urbis conditae juxta Fastos marmoreos, quos sequimur, ante Palilia 753; ex Palilibus 754, olympiadis 195, anno primo ante dies aestivos, et secundo inchoante ex diebus aestivis.
 Natalis Christi Domini praecedit aeram communem annis 5 solidis et diebus 7. Aera ejus baptismi et Evangelii circa initium anni ejus aetatis 30 inchoati, periodi Jul. 4738, aerae communis 25. Ejusdem passio, mors, resurrectio, ascensio, et pontificatus max. novae legis ab ipso collatus Petro et successoribus, anno ipsius aetatis 33, aerae communis 28, per. Julianae 4741. Fundatio sedis Romanae, per. Jul. 4753, aerae Christi 40.
 Aliarum epocharum constitutio.
 
 
-[127] {#pl.127.127}
+[127] {#pl.127.127.2}
 Actiaca Augusti per. Julianae 4682, ex autumno. Aegaeensium in Cilicia 4666, ex autumno. Alexandrina Augusti 4683, ex 29 Augusti prima Thoth fixi. Anazarbi in Cilicia 4694, ex aut. Antiochena Caesaris 4665, ex aut. Apameensium, quae et Seleucidarum 4402, ex autumno. Aradiorum 4455, ex autumno. Ascalonitarum 4610, ex aut. Augusti in Syria 4682, ex aut. Augustorum Hispanica 4675, ex Kal. Januar. Augustorum ex quo Augustus appellatus est Caesar Oct. 4686. Caesaris dictatoris seu novae ordinationis Julianae 4669, ex Kal. Jan. Chalcidensium 4806, ex autumno. Coptica Juliana 4689, ex prima Thoth, 29 Aug. Damascenorum 4402, quae et Seleucid., ex aut. Edessenorum 4402, quae et Seleucid., ex aut. Emesenorum 4402, ut supra. Gadarensium 4650, ex aut. Gazensium 4652, ex aut. Laodicenorum 4666, ex aut. Neapolitanorum Samariae 4682, ex aut. Palmyrenorum 4402, ex autumno, quae et Seleucid. Philadelphiensium Pompeiana 4650, ex aut. Sebastenorum Samariae 4688, ex aut. Seleucidarum 4402, ex autumno. Sidoniorum 4602, ex autumno. Tiberii imperii proconsularis 4723, Christi 10. Tripolitarum, quae et Seleucid. 4402, ex aut. Tyriorum 4588, ex autumno. Urbis conditae 3961, ex 21 Aprilis in Palilibus.
 Posteriorem hanc chronologiam, priori, Lectoris gratia, appositam, exhibemus. [EDIT.]

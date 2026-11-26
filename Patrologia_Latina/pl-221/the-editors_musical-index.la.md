@@ -1,38 +1,37 @@
 ---
-id: pl.221.4135
-sigla: pl.221.musical-index
+id: pl.221.4135.la
+work: pl.221.4135
 title: "Musical index"
-work: "Musical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0632"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–632"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4135.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Musical index
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0632  
-
+**Columns**: 221–632  
 [221] {#pl.221.221}
 Index musicae
 CCXXIX. INDEX MUSICAE, VARIOS EXPONENS DE HAC SCIENTIA TRACTATUS QUOS NOBIS PRAEBET PATROLOGIA, ET COMPENDIOSAM UNIUSCUJUSQUE EXHIBENS ANALYSIM.
 S. AUGUSTINUS.--De musica libri sex, XXXII, 1081 .
 
 
-[0625] {#pl.221.0625}
+[625] {#pl.221.625}
 Sonorum certas dimensiones observare non ad grammaticam spectat sed ad musicam, ibid. --Musica, quid sit? modulari quid sit, 1083 seq. --Scientia cur in musicae definitione ponitur, 1085.--Sensus musices an insit a natura, 1089.--Cantores theatricos nescire musicam, ibid.
 Boetius.--De musica libri quinque, LXIII, 1167 .
 Musicam naturaliter nobis esse conjunctam, et mores vel honestare, vel evertere, ibid. --Tres esse musicas, in quibus de vi musicae narratur, 1171.--De vocibus ac de musicae elementis, 1172.--De speciebus inaequalitatum, 1173.--Quae proportiones quibus consonantiis musicis aptentur, 1175.--Quid sit sonus, quid intervallum, quid concinentia, 1176.--Quemadmodum Pythagoras proportiones consonantiarum investigaverit, 1176.--Quibus modis varie a Pythagora proportiones consonantiarum perpensae sint, 1177.--De divisione vocum, earumque explanatione, ibid. --Quod infinitatem vocum humana natura finierit, 1178.--Quis modus sit audiendi, 1179.--De consonantiis proportionum, et tono, et semitonio, ibid. --In quibus primis numeris semitonium constet, 1181.--Diatessaron a diapente tono distare, 1182.--Diapason quinque tonis, et duobus semitoniis jungi, 1183.--De additione chordarum, earumque nominibus, ibid. --De ordine chordarum nominibusque in tribus generibus, 1189.--Quae sint inter voces in singulis generibus proportiones, ibid. --Quibus nominibus nervos appellaverit Albinus, 1192.--Qui nervi quibus sideribus comparentur, ibid. --Quae sit natura consonantiarum, 1193.--Ubi consonantiae reperiuntur, ibid. --Quemadmodum Plato dicat fieri consonantias, ibid. --Quid contra Platonem Nicomachus sentiat, 1194.--Quid sit musicus, 1195.--De consonantiarum modo secundum Nicomachum, 1210--De ordine consonantiarum sententia Eubilidis et Hippasi, 1211.--Sententia Nicomachi quae quibus consonantiis opponantur, 1212.--Demonstratio per impossibile diapason in multiplici genere esse, 1213.--Demonstratio per impossibile diapente, diatessaron, et tonum in superparticulari esse, 1214.--Demonstratio diapente et diatessaron in maximis superparticularibus collocari, 1215.--Diapente in sesquialtera, diatesseron in sesquitertia esse, tonum in sesquioctava, 1216--Diapason ac diapente, intripla proportione esse, bis diapason in quadrupla, ibid. --Diatessaron ac diapason non esse consonantiam secundum Pythagoricos, 1217.--De semitonio in quibus minimis numeris constet, 1218.--De majore parte toni, in quibus minimis numeris constet, 1220.--Quibus proportionibus diapente, diapason constent, et quoniam diapason sex tonis non constet, 1221.--Aversus Aristoxenum demonstratio superparticularem proportionem dimidii in aequa non posse, atque ideo nec tonum, 1223.--Adversus Aristoxenum demonstrationes diatessaron consonantiam ex duobus tonis et semitonio non constare, nec diapason sex tonis, 1227.--Diapason consonantiam a sex tonis commate excedi, et qui sit minimus numerus commatis, 1229.--Quemadmodum Philolaus tonum dividat, ibid. --Tonum ex duobus semitoniis ac commate constare, 1231.--Demonstratio tonum duobus semitoniis ac commate constare, ibid. --De minoribus semitonii intervallis, 1232.--De toni partibus per consonantias sumendis, 1233.--Regula sumendi semitonii, 1235.--Demonstratio Archytae superparticularem in aequa dividi non posse, ejusque reprehensio, 1236.--Musicarum per Graecas ac Latinas litteras notarum nuncupatio, 1251.--Monochordi regularis partitio in genere diatonico, 1253.--De stantibus et mobilibus vocibus, 1273.--De consonantiarum speciebus, 1275.--De modorum exordiis, in quo dispositio notarum per singulos modos ac voces, 1276.--Descriptio continens modorum ordinem ac differentias, 1279.--Quemadmodum indubitantes musicae consonantiae aure dijudicari possint, 1285.--De vi harmonicae, et quae sint ejus instrumenta judicii et quonam usque sensibus oporteat credi, ibid. --Quid sit harmonica regula, vel quam intentionem harmonici Pythagorici vel Aristoxenus vel Ptolemaeus esse dixere, 1288.--In qua Aristoxenus vel Pythagorici, vel Ptolemaeus gravitatem atque acumen constare posuerunt, ibid. --De sonorum differentiis Ptolemaei sententia, ibid. --Quae voces enharmoniae sunt aptae, 1289.--Quem numerum proportionum Pythagorici statuunt, ibid. --Quod reprehendat Ptolemaeus Pythagoricos in numero propositionum, 1290.--Demonstratio secundum Ptolemaeum diatessaron et diapason consonantiae, ibid. --Quae sit proprietas diapason consonantiae, 1291.--Quobus modis Ptolemaeus consonantias statuit, 1292.--Quae sint aequisonae, vel quae consonae, vel quae emmeles, ibid. --Quemadmodum Aristoxenus intervallum consideret, 1293.--Descriptio octochordi, ibid. --Diatessaron consonantiam tetrachordo contineri, 1294.--Quomodo Aristoxenus vel tonum dividat, vel genera, ejusque divisionis dispositio, ibid. --Quomodo Archytas tetrachorda dividat, eorumque descriptio, 1297.--Quemadmodum Ptolemaeus et Aristoxeni et Archytae tetrachordorum divisiones reprehendat, 1299.--Quemadmodum tetrachordorum divisiones fieri dicat oportere, 1300.
 
 
-[0626] {#pl.221.0626}
+[626] {#pl.221.626}
 AURELIUS CASSIODORUS.--Tractatus de musica, LXX, 1208 .
 S. ISIDORUS.--Tractatus de musica, LXXXII, 163 .
 De musica et ejus nomine, 163.--De inventoribus ejus, ibid. --Quid possit musica, ibid. --De tribus partibus musicae, 164.--De triformi musicae divisione, ibid. --De prima divisione musicae, quae harmonica, ibid. --De secunda divisione, quae organica dicitur, 166.--De tertia divisione quae rhythmica appellatur, 167.--De musicis numeris, 169.
@@ -47,7 +46,7 @@ HUCBALDUS, monach. S. Armandi.--Liber de harmonica institutione, CXXXII, 905 .
 Prolegomena ac elementa, 905.--Cita et vera divisio monochordi in diatonico genere, 926.--Dimensio monochordi, 927.--Alia musica, 929.--Item cujusdam de eadem re expositio nova, 934.--De secundo tono, 935.--Item de secundo tono nova cujusdam expositio, 936.--De tertio tono, ibid. --De quarto tono, 938.--De tertio tono nova cujusdam expositio, 939.--De quarto tono nova cujusdam expositio, 940.--Item de quinto, ibid. --De quinto tono nova cujusdam expositio, 941.--Item de sexto tono, ibid. --De sexto tono nova cujusdam expositio, 942.--De septimo tono, ibid. --Item de septimo ac octavo tono nova cujusdam expositio, 945.--De octavo tono, ibid. --Sequitur praemissus expositor, 946.--De mensuris organicarum fistularum, 953.--De cymbalorum ponderibus, 954.
 
 
-[0627] {#pl.221.0627}
+[627] {#pl.221.627}
 Atius tractatus ejusdem. --Prooemium, CXXXII, 957 .--De phtongorum figuris et quare sint octodecim, 959 .--Unde dicatur tetrachordum finalium ac caeterorum, 959 .--Quare unum solum tetrachordum sub finalibus sit, et duo supra, ibid. --Quid distet inter authentos et minores tonos, 960 .--De proprietatibus sonorum, et quotis locis ab invicem distent ejusdem qualitatis soni, ibid. --Descriptiunculae de sonorum proprietatibus ad exercendum, 961 .--Quomodo ex quatuor sonorum vi omnes toni producantur, ibid. --Quid sit inter phtongoos et sonos, inter tonos et epogdoos.--Quid etiam toni et modi sive tropi, particulae quoque. Quid diastema et systema, 965 .--De symphoniis, 966 .--Quomodo ex simplicibus symphoniis, aliae componuntur, 969 .--Item de eisdem symphoniis, 972 .--De proprietate symphoniarum, 973 .--De acutiore diaphonia per diatessaron, ejusque descriptio, 974 .--Diaphoniae acutioris descriptio per diapente, 976 .--Quid de his Ptolemaeum sensisse Boetius narret: de consonantia nempe diapason et diatessaron, 975 .--De ordine consonantiarum, consonantia et inconsonantia, 978 .--Quomodo altiora, modo submissiora loca organum petat, ibid. --Quod in aliquibus rationis hujus profunditas minus sit penetrabilis, 981 .
 Alius tractatus ejusdem. --Incipiunt scholia Enchiriadis de arte musica, CXXXII, 981 .--Incipit secunda pars de symphoniis, 995 .--Incipit tertia pars, 1008 .--De multiplici inaequalitate, 1009 .--De superparticulari, 1010 .--De superpartiente, ibid. --De mutiplici superparticulari, ibid. --Incipit commemoratio brevis de tonis et psalmis modulandis, 1026 .
 ODO (S.), abbas Cluniacensis.--Opuscula de musica, CXXXIII, 755 .
@@ -63,7 +62,7 @@ Prologus in musicam, 381.--Quid faciat qui se ad disciplinam musicae parat, 382.
 Incipiunt Guidonis versus de musicae explanatione, CXLI, 405.--Regulae rhythmicae, ibid. --De divisionibus, 407 .--Quae voces elevari vel gravari possint, 408 .--De vocum discriminibus, ibid. --De quatuor modis vocum, ibid. --De vicinitate vocum per quatuor modos, ibid. --De similitudine vocis primae et quintae, ibid. --Item de quatuor tropis in octo dispertitis, ibid. --Item de authentis et plagis, 409.--De finalibus, ibid.
 
 
-[0628] {#pl.221.0628}
+[628] {#pl.221.628}
 Regulae de ignoto cantu, CXLI, 413 .--Prooemium, ibid. --Epilogus, 416 .--De motione et vocis acumine, seu gravitate, 417 .--De integritate et diminutione, ibid. --De consonantia, seu minus convenientia vocum earumdem, ibid. --De affinitatibus diversarum vocum; de proprio vel adjectivo accidenti unicuique, 418 .--De modorum quatuor generibus, eorumque partitione, cum differentibus distinctionibus, ibid. --Epistola Guidonis de ignoto cantu, 423 .
 Tractatus Guidonis correctorius multorum errorum qui fiunt in cantu Gregoriano in multis locis, CXLI, 431 .
 Quomodo de arithmetica procedit musica, CXLI, 435 .--Prooemium, ibid. --De vocibus septem, 437 .--De tropis sive tonis, ibid. --Qualiter diapason species construuntur, 439 .--De agnitione quatuor modorum, 440 .--De inventione synemenon, 441 , 442 .--De speciebus diatessaron, ibid. --De speciebus diapente, ibid. --De proprietatibus troporum, ibid. --Ubi tetrachordum et diezeuxis, ibid. --De sex symphoniis, ibid. --De cognatione proti et tetrardi, ibid.
@@ -77,14 +76,14 @@ ARIBA, Scholasticus--Musica Aribonis scholastici, CL, 1307 .
 De quadripartita modernorum figura, ibid. --De vitio quadripartitae, 1308.--De perversa tetrachordorum collectione, 1309.--De perversa diezeuxi, id est disjunctione, ibid. --De acumine non naturali proti, et gravitate tetrardi non competenti, ibid. --De miniatis tetrachordorum lineis, ibid. --Quid bene, quid male quadripartita explicet, ibid. --De naturali capreae veritate, et ejusdem mensurae magna facilitate, 1310.--Quae causa sit contrarietatis inter monochordum et quadripartitam figuram modernorum, ibid. --Cur diapason tres non sint in monochordo, 1311.--Cur in tetrachorda dividatur, ibid. --De diezeugmenon et synemenon, 1312.--De communione tetrachordorum, ibid. --De quibus litteris et chordis unumquodque tetrachordum consistat, ibid. --Quod principales chordae dicantur quae constitutivae sunt troporum, 1313.--De authenticis protis, 1314.--De discordia tetrachordorum, 1317.--Oppositio tetrachordi, ibid. --De oppositis diapente speciebus, 1318.--De speciebus diapason, ibid. --Utrum sint septem vel octo discrimina vocum, 1319.--Divisio monochordi, ibid. --Utrum idem modus qui dicitur Dorius dicendus sit hypomixolydius, propter D, d quod est biforme, ibid. --Quatuor antiqui tropi dividuntur in octo, 1320.--Quod sanctus Gregorius ejusdemmodi duplicem perspexerit operationem, 1321.--De proti authenti speciebus diapente et diatessaron utilibus melodiam comminiscentibus. 1322.--De varia oppositione neumarum, 1323.--De nobilitate et ignobilitate consonantiarum, ibid. --De consideratione, constitutivarum partium dietassaron et diapente, 1324.--De contubernio diatessaron et diapente, ibid. --De consideratione proportionum in his speciebus, ibid. --De multiplicitate specierum, 1325.--De caprea repetitio commendationis, ibid. --Utilis expositio super obscuras Guidonis sententias, 1326.--Quod probatio ista pertineat ad materiam authenti et subjugalis, 1328.--De proprietate protorum, deuterorum, tritorum, tetrardorum, ibid. --Quod non sit firmius argumentum quam proprietas, ibid. --Quod aequalitas de se praedicantur species et propria, 1329.--Cur dicantur tropi, ibid. --Utrum trite synemenon infra vel supra transductoriam ponenda sit lineam, et utrum b molle rotundumque sit magis necessarium minusve quam quadratum, ibid. --Quod tritus maxime indigeat synemenon cum ipsa suppleat vicem superiorius triti, ibid. --Quod non sit dicenda quinta, sexta, septima, octava species diapason, quamvis sint octo, 1330.--Quod quidam unam musam, quidam duas, tres, quatuor, quinque, sex, septem, octo, novem, esse possint dicere secundum multiplices rationes, ibid. --De simplici cymbalorum mensura sesquitertia et sesquialtera proportione intensa et remissa, et cur similis sit monochordi cymbalorumque mensura, 1332.--Monochordi mensura ejusdem proportionibus constituta, ibid. --Ejusdem mensurae epigramma, 1333.--Alia monochordi mensura ab acutis incipiens, ibid. --Antiqua fistularum mensura quae intenditur, ibid. --Nova fistularum mensura quae remittitur, 1334.--Aribunculina fistularum mensura, 1339.--Organicae dispositionis mensura, ibid. --Qualiter ipsae congruenter fiunt fistulae, ibid --De naturali musica et artificiali, 1340.--De musicae artis moralitate, 1341.--De opportunitate modulandi, ibid. --De opportunitate motus qui dicitur praepositus, et quod tantum sit ascensionis, 1343.--De commoditate opposita et quod tam ascendendo quam descendendo fit, 1344.--Aribonis sententia, 1345.--Alia sententia utiliter explanata, ibid.
 
 
-[0629] {#pl.221.0629}
+[629] {#pl.221.629}
 GUILLELMUS seu WILHELMUS, abbas Hirsaug.--Musica Wilhelmi Hirsaugiensis abbatis, CLX, 1147 .
 Incipit prooemium, ibid. --De regularis monochordi structura, 1148.--De principalitate quatuor tetrachordorum, 1149.--Ex quibus causis vocentur principalia, 1150.--Quod a tetrachordo gravium caetera nascantur, ibid. --Unde natura musicae artis maximi cognoscitur, 1151.--In quibus chordis species diatessaron, diapente et diapason naturaliter consistant, 1152.--Quare a quibusdam species descendendo disponantur, 1154.--De speciebus diapason, ibid. --Quod in principalium chordarum operatione sit omnis vis et agnitio troporum, 1157.--Quae sint principales chordae, et quae operationes earum, ibid. --Naturalis dispositio troporum separatim in octo, conjunctim in quatuor, 1158.--Varii tramites, 1159.--Figura monochordi, 1160.--Unde biformes et duplices sint D et d., ibid. --Qualiter Boetius et caeteri musici in D et d erraverint, et quod duplex A necessario assumatur, 1161.--Qualiter moderni erraverint in eisdem chordis, 1162.--Quod domnus Guido antiquorum errorem cognoscens non correxit, 1164.--Quod omnes chordae, cum sint principales, quomodo sibi invicem principentur, et iterum sibi invicem subjiciantur, 1165.--De quatuor modis vocum, 1166.--Quot sint intervalla vocum, 1167.--De consonantiis, 1168.--Unde constent intervalla, ibid. --Quot sint species earumdem consonantiarum, ibid. --Quibus proportionibus constent intervalla, ibid. --In quot chordas ascendat, vel descendat quisque troporum, 1169.--Cujus tropi sint quaelibet chordae, ibid. --De sedibus troporum, ibid. --In quibus tetrachordis uniuscujusque tropi principales chordae constent, 1170.--Quod chordae communes sint authenticis et plagis, et quae propriae, ibid. --Quae chordae authenticos, quae plagam includant, ibid. --De octo tropis, 1171.--De circulis troporum, ibid. --Quomodo tropi sunt similes, ibid. --De refragatione troporum, ibid. --Qualiter subjugales species diapente infra finalem habeant, ibid. --Quod per elevationem et dispositionem varie construantur tropi, 1172. De modis vocum, ibid. --Quomodo proportionibus quatuor consonantiae constent, 1173.--De mensura monochordi, ibid. --Mensura theorematis troporum arte metrica, 1175, 1176.
 JOANNES COTTO.--Musica, CL, 1391 .
 Prologus, ibid. --Qualiter quis ad musicae disciplinam se aptare debeat, 1393.--Quae utilitas sit scire musicam, et quid distet inter musicum et cantorem, ibid. --Unde dicta sit musica et a quo et quomodo sit inventa, ibid. --Quot sint instrumenta musici soni, 1395.--De numero litterarum et de discretione earum, 1396.--Qualiter mensurandum sit monochordum, 1397.--Unde dicatur monorchordum, et ad quid sit utile, 1398.--Quot modi sint, quibus melodia contexitur, 1399.--Quot sint vocum discrepantiae, et de diapason, 1400.--De modis quos abusive tonos appellamus, 1403.--De tenoribus modorum et finalibus eorum, 1405.--De regulari cursu modorum atque licentia, 1407.--Super Graeca notarum vocabula, 1409.--Quid faciendum sit de cantu qui in perpetuo cursu deficit, 1411.--Quod stultorum ignorantia saepe cantum depravet, ibid. --Quod diversi diversis modis delectantur, 1413.--De potentia musices, et qui primitus ea in Romana Ecclesia usi sint, 1414.--Praecepta de cantu componendo, 1417.--Quae sit optima modulandi forma, 1418.--Qualiter per vocales cantus possunt componi, 1421.--Quid utilitatis afferant neumae a Guidone inventae, 1422.--De pravo usu abjiciendo, et de superfluis quorumdam modorum differentiis, 1425.--De diaphonia, id est, de organo, ibid. --De modis et eorum differentiis, 1430.
 
 
-[0630] {#pl.221.0630}
+[630] {#pl.221.630}
 BERNELINUS, musicus.--Cita et vera divisio monochordi, in diatonico genere, CLI, 653.
 Mensura fistularum et monochordi, 654.--Superiorum numerorum notatio, 660.--Diatonicum genus, 667, 668.--Chromaticum genus subcontinetur, 669, 670.--Enharmonicum genus subcontinetur, ibid. --Item idem alio modo, 671.--Mensura monorchordi et organorum in genere diatonico, in primo diapason, ibid. --In secundo diapason mensura, 672.--Monitum ad semitonium inveniendum; ibid. --Monitum ad apotomen inveniendam, 673.--Monitum ad tonum et semitonium continuandum, 674.--Monitum ad secundos tonos continuandos, ibid.
 ANONYMUS I.--Musica, CLI, 674 .
@@ -103,21 +102,21 @@ De repertoribus musicae artis, 777.--De monochordo, ibid. --De mensura monochord
 Appendix ad majores tractatus.
 
 
-[0629] {#pl.221.0629}
+[629] {#pl.221.629.2}
 De musica in genere, Tertullianus, I, 265, 644; S. Augustinus, XXXII, 1013 , et 1081 ; S. Leo Magnus, papa, LIV, 445 ; D. Eugyppius, abbas Africanus, LXII, 648 seq.; Boetius, consul, senator, LXXIII, 1167 ; Cassiodorus senator, LXIX, 570 ; LXX, 1208 ; Joannes Saresber., episc. Carnot., CXCIX, 401 seq.
 De notis et scala musica, Guido Aretinus, musicus insignis, CXLI, 382 seqq.
 
 
-[0630] {#pl.221.0630}
+[630] {#pl.221.630.2}
 De organis in genere, Archimedis organum hydraulicum, Tertullianus, II, 669 .
 De organis apud Christianos, S. Augustinus, XXXVI, 671 ; D. Eugyppius, abbas Africanus, LXII, 730 .
 De cantu apud paganos, Lactantius, VI, 713 ; S. Augustinus, XLI, 102 .
 
 
-[0631] {#pl.221.0631}
+[631] {#pl.221.631}
 De cantu apud Christianos, Tertullianus, I, 273, 477, 1194; II, 660; S. Hilarius, episc. Pictav., IX, 244 , seq; S. Ambrosius, XIV, 157 , 165 , 717 , 925 , 1101 ; S. Augustinus XXXII, 634 , 766 , 770 , 800 ; XXXV, 1489 seq.; XXXVI, 80 , 172 , 178 , 199 , 384 , 524 , 784 ; XXXVII, 1100, 1352; XLIII, 330 ; Joannes Cassianus, presb., Massil, XLIX, 78 ; Victor Vitensis, episc. in Africa LVIII, 234 ; S. Gregorius Magnus, papa, LXXVIII, integre; S. Isidorus, Hispal. episc., LXXXV, LXXXVI, integre; S. Angilbertus, abb. S. Richarii Centul., XCIX, 848 , 850; Symphosius Amalarius, episc. Met., CV, 1243 ; S. Agobardus episc. Lugdun., CIV, 330 ; Walafridus Strabus, monach. Fuld., CXIV, 952 ; Guido abbas Cariloci, CLXXXII, 1121 ; S. Bernardus, abbas Claraevall., ibid.
 
 
-[0632] {#pl.221.0632}
+[632] {#pl.221.632}
 De symphonia vocis apud Christianos, Tertullianus, I 1194, 1304; Lactantius, VI, 714 ; S. Augustinus, XXXVIII, 1145 .
 De symphonia organorum in genere, Arnobius Afer, V, 881; Lactantius, VI, 713 .

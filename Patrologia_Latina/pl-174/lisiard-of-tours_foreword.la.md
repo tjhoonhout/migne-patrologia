@@ -1,17 +1,17 @@
 ---
-id: pl.174.6412
-sigla: pl.174.foreword
+id: pl.174.6412.la
+work: pl.174.6412
 title: "Foreword"
-work: "Foreword"
 creator: "Lisiard of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6412.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Foreword
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Lisiard of Tours  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Avertissement
 AVERTISSEMENT

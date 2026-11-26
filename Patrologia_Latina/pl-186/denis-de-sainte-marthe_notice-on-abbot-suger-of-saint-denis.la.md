@@ -1,17 +1,17 @@
 ---
-id: pl.186.8126
-sigla: pl.186.notice-on-abbot-suger-of-saint-denis
+id: pl.186.8126.la
+work: pl.186.8126
 title: "Notice on Abbot Suger of Saint-Denis"
-work: "Notice on Abbot Suger of Saint-Denis"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8126.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Notice on Abbot Suger of Saint-Denis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Notitia
 NOTITIA.( Gallia Christiana, nov. edit. tom. VII, p. 368)

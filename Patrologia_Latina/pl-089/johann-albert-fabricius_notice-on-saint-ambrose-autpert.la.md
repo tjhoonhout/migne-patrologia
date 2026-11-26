@@ -1,17 +1,17 @@
 ---
-id: pl.089.4629
-sigla: pl.89.notice-on-saint-ambrose-autpert
+id: pl.089.4629.la
+work: pl.089.4629
 title: "Notice on Saint Ambrose Autpert"
-work: "Notice on Saint Ambrose Autpert"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4629.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Notice on Saint Ambrose Autpert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Notitia
 NOTITIA IN S. AMBROSIUM AUTPERTUM.(Fabric. Bibl. med. et inf. aetatis.)

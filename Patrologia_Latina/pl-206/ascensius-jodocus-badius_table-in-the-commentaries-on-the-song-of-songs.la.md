@@ -1,17 +1,17 @@
 ---
-id: pl.206.580
-sigla: pl.206.table-in-the-commentaries-on-the-song-of-songs
+id: pl.206.580.la
+work: pl.206.580
 title: "Table in the Commentaries on the Song of Songs"
-work: "Table in the Commentaries on the Song of Songs"
 creator: "Ascensius, Jodocus Badius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 206"
+authority-type: father
+edition: "PL 206"
 columns: "206"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/580.xml)"
 status: current
-anchors: "sigla.reference — {#pl.206.colN}"
+anchors: "migne-column — {#pl.206.colN}"
 ---
 
 # Table in the Commentaries on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.206.colN}"
 **Author**: Ascensius, Jodocus Badius  
 **Series**: PL 206  
 **Columns**: 206  
-
 [206] {#pl.206.206}
 Tabula in Commentariis in Cantica canticorum
 TABULA RERUM ET VERBORUM In Commentariis in Cantica canticorum venerandi Patris Thomae monachi Cisterciensis adnotandorum. De commentariis enim reverendi Patris et theologi M. Joan. Algrini cardinalis quia in marginibus propter brevitatem nihil adnotatum est, seorsum post hunc apponetur tabella
@@ -80,5 +79,5 @@ V Transgressores diversi, 170. Transit dilectus per varios, 111. Transmigrationi
 Finis Tabellae compendiosae adnotandorum in commentariis optimis doctissimi et religiosi admodum Patris Thomae Cisterciensis monachi Deo gratiae.--Sequitur Tabella non minus compendiosa ac succincta in emunctissimam explanationem magni theologi magistri Joannis Algrini ab Abbatisvilla cardinalis collecta serie litteraria ad numerum chartarum in tres partes: quarum prima de materia, secunda de Christo, tertia de diva Virgine Maria est.
 
 
-[206] {#pl.206.206}
+[206] {#pl.206.206.2}
 The following index applies only to the texts of Thomas Cisterciensis in the commentary on the Canticle of Canticles found between columns 0015 and 0862 of this volume. Its citations refer to the boldface numbers in the text rather than to Migne' s column numbers.

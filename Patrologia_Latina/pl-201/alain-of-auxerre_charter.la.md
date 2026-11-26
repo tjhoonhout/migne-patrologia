@@ -1,17 +1,17 @@
 ---
-id: pl.201.190
-sigla: pl.201.charter
+id: pl.201.190.la
+work: pl.201.190
 title: "Charter"
-work: "Charter"
 creator: "Alain of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201–1388C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/190.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Charter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Alain of Auxerre  
 **Series**: PL 201  
 **Columns**: 201–1388C  
-
 [201] {#pl.201.201}
 Charta
 CHARTA Qua Godefridus quondam Lingonensis episcopus, Wichardus Pontiniacensis et Gaufridus Claraevallensis, abbates, controversiam inter Alanum Antissiodorensem et comitem Nivernensem ortam componunt. (Anno 1164.)( Gallia Christiana nova, t. XII, Instrum., col. 127.)

@@ -1,17 +1,17 @@
 ---
-id: pl.150.4772
-sigla: pl.150.historical-notice-on-guido-of-farfa
+id: pl.150.4772.la
+work: pl.150.4772
 title: "Historical notice on Guido of Farfa"
-work: "Historical notice on Guido of Farfa"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4772.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Guido of Farfa
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA.(FABRIC. Bibliotheca mediae et infimae latinitatis, III, 130.)

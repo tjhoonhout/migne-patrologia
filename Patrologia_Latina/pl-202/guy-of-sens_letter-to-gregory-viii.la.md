@@ -1,17 +1,17 @@
 ---
-id: pl.202.5384
-sigla: pl.202.letter-to-gregory-viii
+id: pl.202.5384.la
+work: pl.202.5384
 title: "Letter to Gregory VIII"
-work: "Letter to Gregory VIII"
 creator: "Guy of Sens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202–1565A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5384.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Letter to Gregory VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Guy of Sens  
 **Series**: PL 202  
 **Columns**: 202–1565A  
-
 [202] {#pl.202.202}
 Epistola ad Gregorium VIII
 GUIDONIS ARCHIEPISCOPI SENONENSIS EPISTOLA AD GREGORIUM PAPAM. Purgatur episcopus Laudunensis de impositis sibi criminibus. (Epistolae Petri Blesensis edit. GILES, Oxon. 1847, epist. 165.)

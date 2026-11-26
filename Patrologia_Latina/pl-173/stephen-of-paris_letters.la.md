@@ -1,17 +1,17 @@
 ---
-id: pl.173.8424
-sigla: pl.173.letters
+id: pl.173.8424.la
+work: pl.173.8424
 title: "Letters"
-work: "Letters"
 creator: "Stephen of Paris"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8424.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Stephen of Paris  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Epistolae
 STEPHANI PARISIENSIS EPISCOPI EPISTOLAE, ET VARIORUM AD IPSUM.
@@ -130,5 +129,5 @@ XIII. Ad anonymum. (Anno incerto.)[ Ibid. ]
 Matthaeum de Montemorenciaco pro noverca sua ad causam vocavimus, diem dedimus. Contigit autem ut ante et circa diem datum dominus rex esset Belvaci ducturus exercitum super Drogonem de Monciaco et Lancelinum. Videns vero dominus rex quod milites qui secum ierant, venire ad causam praenominatam disponebant (multi enim erant) eos retinuit, et ut causa induciaretur, nobis mandavit et rogavit. Hac igitur necessitate causa induciata et die data, interim litteris vestris nos monuistis ut Matthaeum Remis Dominica Gaudete in Domino ad exsecutionem justitiae ante vos submoneremus; quod et fecimus. Ipse autem dicit quod ante vos extra provinciam non veniet. Paratus enim et est et fuit (quod negare non possumus) in praesentia vestra et ubi tutus ei sit locus in provincia sua subire causam, et novercae suae plenam exsequi justitiam. Nobis igitur, si placet, significate quid debemus facere. Parati enim sumus obedire.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Vide S. Bernardi epistolam, 45. Impetitus est hoc tempore episcopus a nepotibus Theobaldi archidiaconi. Vide S. Bern. ep. 158 et notas.

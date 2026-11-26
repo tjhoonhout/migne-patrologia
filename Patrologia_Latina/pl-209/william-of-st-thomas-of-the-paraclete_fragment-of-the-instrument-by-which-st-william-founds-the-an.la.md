@@ -1,17 +1,17 @@
 ---
-id: pl.209.8880
-sigla: pl.209.fragment-of-the-instrument-by-which-st-william-founds-the-an
+id: pl.209.8880.la
+work: pl.209.8880
 title: "Fragment of the instrument by which St. William founds the anniversary of Absalon"
-work: "Fragment of the instrument by which St. William founds the anniversary of Absalon"
 creator: "William of St. Thomas of the Paraclete"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 209"
+authority-type: father
+edition: "PL 209"
 columns: "209"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8880.xml)"
 status: current
-anchors: "sigla.reference — {#pl.209.colN}"
+anchors: "migne-column — {#pl.209.colN}"
 ---
 
 # Fragment of the instrument by which St. William founds the anniversary of Absalon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.209.colN}"
 **Author**: William of St. Thomas of the Paraclete  
 **Series**: PL 209  
 **Columns**: 209  
-
 [209] {#pl.209.209}
 Fragmentum instrumenti quo S. Willelmus fundat anniversarium Absalonis
 FRAGMENTUM Instrumenti quo S. Willelmus anniversarium fundat Absalonis archiepiscopi Lundensis, anno 1201 mortui.( Scrip. Rer. Dan., VI, 79, ex ms. Bartholiniano B sive T 2, post incendium Hauniense 1.)

@@ -1,17 +1,17 @@
 ---
-id: pg.146.4009
-sigla: pg.146.order-of-things
+id: pg.146.4009.grc
+work: pg.146.4009
 title: "Order of Things"
-work: "Order of Things"
 creator: "Nicephorus Callistus Xanthopulus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 146"
+authority-type: father
+edition: "PG 146"
 columns: "1275–1288"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/4009.xml)"
 status: current
-anchors: "sigla.reference — {#pg.146.colN}"
+anchors: "migne-column — {#pg.146.colN}"
 ---
 
 # Order of Things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.146.colN}"
 **Author**: Nicephorus Callistus Xanthopulus  
 **Series**: PG 146  
 **Columns**: 1275–1288  
-
 [1275] {#pg.146.1275}
 ORDO RERUM
 QUÆ IN HOC TOMO CONTINENTUR.

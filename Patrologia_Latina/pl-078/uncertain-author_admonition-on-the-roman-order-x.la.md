@@ -1,17 +1,17 @@
 ---
-id: pl.078.735
-sigla: pl.78.admonition-on-the-roman-order-x
+id: pl.078.735.la
+work: pl.078.735
 title: "Admonition on the Roman Order X"
-work: "Admonition on the Roman Order X"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78–1007"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/735.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Admonition on the Roman Order X
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78–1007  
-
 [78] {#pl.78.78}
 Admonitio in Ordinem Romanum X
 ADMONITIO IN SEQUENTEM LIBRUM.

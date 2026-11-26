@@ -1,17 +1,17 @@
 ---
-id: pl.022.8676
-sigla: pl.22.chronological-order-of-the-epistles
+id: pl.022.8676.la
+work: pl.022.8676
 title: "Chronological Order of the Epistles"
-work: "Chronological Order of the Epistles"
 creator: "Domenico Vallarsi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8676.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Chronological Order of the Epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Domenico Vallarsi  
 **Series**: PL 22  
 **Columns**: 22  
-
 [22] {#pl.22.22}
 Ordo chronologicus epistolarum
 EPISTOLARUM ORDO CHRONOLOGICUS ARGUMENTIS DEMONSTRATUR.
@@ -62,7 +61,7 @@ XXI. Scripta eodem anno. --Damasus haud multo post Hieronymi eruditione utiliter
 XXII. Scripta an. 384.--Librum adversus Helvidium, unde hujus ad Eustochium epistolae certior Epocha elucet, ut citius Hieron. scripserit, certe non ante anni 383. finem; ejusmodi enim verbis utitur, quibus non ita pridem Romam advenisse, ac diu distulisse ne scriberet, profitetur. Eum tamen in hac epistola ita jam vulgatum dicit, ut aliquot saltem menses quibus ad vulgi manus devenerit, subintelligas praecessisse. Jam itaque 384. annus decurrebat, cum Eustochium insigni hac lucubratione de servanda Virginitate monere voluit, siquidem nec domum S. Paulae, cujus illa erat filia, cum Romae degeret, statim novit, imo post tantum temporis intervallum, ut antequam nosceret, omnium pene judicio dignus summo sacerdotio decerni virtutum experimento posset quemadmodum ipse in epistola ad Asellam tradit. Insuper et Blaesillam Eustochii sororem nominat, quam septimo jam mense viduatam ejus vitae perfectionem quaerere non obscure indicat. Illa autem ad anni proxime subsequentis initium facto functa est, ut paulo infra ostendemus. Ad haec cum an. 394. ut suo loco plane constabit, scriberet ad Nepotianum, decennium exinde supputat, seque dicit lapidato jam Virginitatis libello, quem S. Eustochio Romae scripserat, post annos decem rursus Bethleem ora reserare: ex quo subducta ratione de eo quod epistolae praefiximus tempore, dubitare non licet. Sed potius ex rerum serie atque ipso Catalogi ordine proxime sequenti postponenda videatur.
 
 
-[LIV] {#pl.22.liv}
+[LIV] {#pl.22.liv.2}
 XXIII. Scripta eodem an. 384.--Ex pluribus quas ad Marcellam exaravit epistolis, et quarum integrum librum in Catalogo citat, quandoquidem de anno quo singulae datae sunt, dubitare nobis vix licet, hanc quae de exitu Leae inscribitur, primo loco censendam esse arbitrati sumus, haud quidem, ut verum fateamur liquido satis argumento, ea tamen conjectura, cui rerum ordo suffragatur. Marcellae, aliarumque Sanctarum Virginum choro, quam domesticam Paulae Ecclesiam vocat, cum apud eas esset Hier. Psalmorum librum sibi sumpserat de ore exponendum. Hinc passim Epistolae occurrunt, quas ex alicujus Psalmi occasione dedit, vel ut altius insiderent, quae ore tenus tradiderat, fusius exponit. Exemplo erunt inprimis haec ipsa quam prae manibus habemus, tum alia de decem Dei nominibus, item de hebraico Alphabeto, et quae Psalmi centesimi vigesimi sexti loca quaedam explanat. Porro minime sit verosimile, Hieronymum inverso ordine aut confuso, prout quisque Psalmus casu occurreret, id quodcumque est operis exegisse, sed initio a prioribus facto, processisse ut par erat ad posteriores, maxime cum in ipsis litteris nihil fere occurrat quod refragetur. Proinde haec ad Marcellam cum e Psalmi ordine ac numero, caeteras antevertat, iisdem etiam loco praeferri commode visum est: eodem in reliquis respectu habito, quae integris Chronologiae calculis et congrue magis suis quaeque locis succedunt. Annus enim unus atque idem fere omnium est, nimirum 384. qui apertissime ex hac priori statuitur, in qua Leae mortem cum designati Consulis, scilicet Praetextati, qui sub idem tempus obierat, morte componit: nempe illum hoc anno e vivis excessisse constat ex Symmachi epistola, qua Imperatores deprecatur, ut statuam defuncti ejusdem Senatoris memoriae collocari permittant.
 
 
@@ -103,7 +102,7 @@ XLVI. Scripta an. 386.--Tertiam classem ab aliena quidem epistola, Paulae scilic
 XLVII. Scripta forte an. 393.--Ab superiori anno ad hunc usque 393. nullas invenire est Hieronymi epistolas, quae hujus ferme septennii lacunam impleant. Fortasse commentariis, aliisque lucubrationibus cudendis in Bethlemi specu occupatus, diu epistolare officium S. Doctor intermisit; unde neque in suorum operum Catalogo, quem ad annum usque 392. Theodosii Principis decimum quartum digessit, per id temporis aliquid epistolarum recenset, quod aliis dederit, si quas ad Paulam, et Eustochium quotidie scribi dicit, excipias. At illae vel ex iis sunt, quae commentariis praefiguntur aliisque operibus praefationis loco, vel si diversae ab iis indicantur, ad nostram usque aetatem non devenerunt. Igitur quae ex eo tempore prima occurrit, haec est ad Desiderium epistola, cujus aetas quam asserimus, hac ratione non obscure colligitur. Petierat ab Hieronymo Desiderius, ut sibi quae elucubrasset opera describi faceret: ad quem ille cum pleraque temerario editionis honore vulgata jam essent, nihil misit, ne eadem fortasse mitteret, quae jam haberet; sed librum de Scriptoribus Ecclesiasticis monet, ut apud Marcellam, aut Domnionem legat, in cujus voluminis calce, cum quae usque ad annum Theodosii principis decimum quartum conscripserat, breviter annotarentur, quidquid de Indice minus habuisset, ut describerentur, moneret. Enimvero Hieronymus quae ad illum usque diem scripsisset plus minus omnia eo in catalogo contineri supponit; si qua enim praeterea extitissent scripta, illa procul dubio adjicere, eorumve mentionem ingerere debuisset; quod cum minime praestet, indicio est vix aliquid supra habuisse, quod anxie postulanti amico indicaret. Assignandus itaque epistolae non immerito est annus ille, qui conscripto libro de Viris illustribus proxime succedit, nimirum 393. tametsi fieri potuisse non diffitemur, ut recentiora opuscula habere se praemonuerit Desiderius, quorum occasione alia abs Hieronymo peteret. Sed ejus rei nullum in epistola vestigium est, isque praeterea fuit Desiderius, nisi fallimur, qui non nisi per id temporis Romae diversatus commode intelligi possit: siquidem unus idemque est cum celebri Aquitano, qui haud multo post in Palaestinam migravit, unde discedens an. 398. dona quaedam Hieronymi nomine ad Vitalem detulit; tum Presbyter jussus, Hieronymum hortatus est, ut scriberet contra Vigilantium: in quam sententiam alibi suo loco non levia, ut nobis videntur, argumenta congessimus.
 
 
-[LX] {#pl.22.lx}
+[LX] {#pl.22.lx.2}
 XLVIII. Scripta an. 393. vel sequentis initio. --Scriptis contra Jovinianum libris, isthaec succedit ad Pammachium Epistola, cui, ut ipse Hier. ait, ἀπελογησὰμην ut potui, et Epistola disserui longiore. Id porro compertum est, contra Jovinianum, quem heic jam Pammachii opera damnatum notat, vel ad superioris anni exitum, vel ineunte hoc anno 393. Hieronymum stylum acuisse: epistolam vero ipsam serius quam post annum putare, nil cogit. Quod ut etiam aliis argumentis probari possit, illud in primis afferre placet, quod ex praefatione commentariorum in Jonam eruitur, quandoquidem aliarum aliquot epistolarum, quae hinc subsequuntur, ex ordine quo singulae recensentur, tempus determinatur. Triennum, inquit, circiter fluxit postquam quinque prophetas interpretatus sum, Micheam, Naum, Abacuc, Sophoniam, Hagaeum, et alio opere detentus, non potui implere quod ceperam. Scripsi enim librum de Illustribus Viris, et adversum Jovinianum duo volumina; Apologeticum quoque, et de optimo genere interpretandi ad Pammachium, et ad Nepotianum, vel de Nepotiano duos libros, et alia quae enumerare longum est. Hoc porro circiter triennium ab anno 392. ad cujus finem et librum de Scriptoribus ecclesiasticis, et contra Jovinianum scripsit ad initium usque 396. supputandum est. Nam quod Tillemontius Hieronymi locum sollicitat, et quadriennium pro triennio substitui debere putat, id ab omni veritatis specie tam abhorrere demonstrabimus, quam quod maxime. Interim cum isthaec epistola quam ibi Apologeticum vocat, et quae ipsi altera juncta est, XLIX. post tanti temporis intervallum datae sint, ut diu adversariorum querelas dixisse potuerit Hieronymus dissimulasse, et tam longe vulgati sint libri, ut aliquanti ex Urbe venientes sibi lectitarent, quae Romae excepisse referebant, non immerito colligimus circiter unius anni spatium effluxisse, eique adeo 393, finem, aut sequentis initium tribui oportere.
 XLIX. superiori juncta. --Haec, ut modo annotavimus, juncta erat superiori, eodem scripta tempore, atque una ad Pammachium missa.
 
@@ -207,11 +206,11 @@ XCIII. XCIV. et XCV. Latine redditae, aut scriptae paulo post superiorem. --Caus
 EPISTOLAE IV. CLASSIS QUAS HIERONYMUS AB INEUNTE ANNO 401. USQUE AD 420. SUAE SCILICET VITAE FINEM SCRIPSIT.
 
 
-[LXXVII] {#pl.22.lxxvii}
+[LXXVII] {#pl.22.lxxvii.2}
 XCVI. Scripta ac Latine reddita an. 401.--Epistolarum quartae hujus Classis ordinem ducit isthaec paschalis Theophili epistola contra Origenem, illiusque discipulos, quam Hieronymus Latine explicavit. In ejus calce XIX. die mensis Pharmuti Pascha denuntiatur, quod manifesto annum spectat 401, ut optime a Card. Norisio notatum est. Ea nempe Pharmuti dies apud Latinos XIV. Aprilis respondet; ut enim S. Ambrosius epist. ad Episcopos per Aemiliam verissime tradit, Pharmuti, qui primus apud Aegyptios est mensis, incipit VI. Calendas Aprilis, et finitur VII. Calendas Maii: Ea vero die Aprilis XIV, an. 401, in Ecclesia Romana paschale festum celebratum est, Cyclo Solis XVIII. Lunae III. lit. F, quod post Norisii argumenta in dubium revocare non liceat. Quamobrem Martianaei, aliorumque Editorum, qui harum epistolarum ordinem invertunt, eamque priori loco censent, quae anni insequentis 402, paschalem cyclum denuntiat, nobis error fuit emendandus, quem et paschales characteres, qui certissimi annorum indices sunt, et Mediolanensis Ms. unde inedita origenianae causae monumenta mutuati sumus, apprime cavent. Nihil vero dubium est, hanc ab Hieronymo hoc ipso anno Latinis auribus fuisse donatam, quod ex tertio ejusdem in Ruffinum libro, ubi eam Synodicae interpretationi subnectit, aliisque passim testimoniis plane compertum est.
 
 
-[LXXVIII] {#pl.22.lxxviii}
+[LXXVIII] {#pl.22.lxxviii.2}
 XCVII et XCVIII. Scriptae an. 402.--Simul prodierunt, atque invicem junctae sunt duae istae epistolae, quarum priore paschalis interpretationem Pammachio ac Marcellae inscribit, ut anno praeterito fecerat: Accipite, inquit, graecam, et latinam etiam hoc anno epistolam, ne rursum haeretici mentiantur a nobis pleraque vel addita, vel mutata; et paulo infra, Si quid autem hic minus adversus Origenem dictum est, in praeteriti anni epistola continetur. Satis vero elucet epistolae aetas, cum Beatum Anastasium Papam haereticos persequi dicit, eique multos imprecatur annos, ut haereseos rediviva plantaria per illius studium longo tempore arefacta moriantur. Etenim Anastasii obitus, ut serius protrahi possit, huic anno 402. Aprilis 27, consignandus est, quod Prosperi, et Marcellini Comitis chronica, tum vetera pleraque Martyrologia. testantur. Quod autem primo vere alexandrinas opes, nempe Theophili alteram paschalem se dicit transmittere; non de alia paschali loqui constat quam subnexa, quae nimirum, ut Hieronymus notat, in quatuor partes dividitur, quarum prima fideles hortatur ad paschalia festa sanctissime celebranda, altera Apollinarii discipulos, tertia Origenem impugnat, ac tandem haereticis ad poenitentiam invitatis, Pascha undecima die mensis Pharmuti denuntiat: quod perinde est Latinis, ac VIII. Idus Aprilis; quae sane die, an. 402, cyclo Solis XIX. Lunae IV. lit. E in romana Ecclesia Dominicum Pascha peractum est.
 
 
@@ -298,13 +297,13 @@ CXLIV. Scripta initio an. 420.--Hanc denique Augustini epist. sub anni 420 initi
 Tres reliquae Epistolae, quarum tempus minus compertum est.
 
 
-[XCI] {#pl.22.xci}
+[XCI] {#pl.22.xci.2}
 Tres in V Classem distulimus Hieronymi epistolas, quibus neque ex probabili ratione, neque ex eruditorum hominum constanti auctoritate certam temporis epocham assignare fuit expeditum. Prior tamen quae est ad Exuperantium CXLV facilius intelligitur post annum 386 data ex Bethlemi, quam antea e Calcidis eremo. Vide quae in Notis ex Palladio observamus. Post eumdem annum, quae sequitur ad Evangelum CXLVI censeri ex eo velim, quod n. 2 se tradit vidisse Romae, Inter presbyteros, absente Episcopo sedere diaconum. CXLVII. Postrema ad Sabianum iis ascribi temporibus solet, quibus barbari imperii terras invaserant. Certe barbarum maritum ejus, quam Sabinianus corruperat, feminae, eumque militem fuisse indicat num. 11.
 
 
-[XCII] {#pl.22.xcii}
+[XCII] {#pl.22.xcii.2}
 Jam itaque in recte ordinandis Hieronymi epistolis, qui maximus ferme est editoris labor, summaque inde studiosorum utilitas, quidquid potuimus, in commune contulimus: nunc caetera quae nostrarum partium sunt, conferamus.
 
 
-[22] {#pl.22.22}
+[22] {#pl.22.22.2}
 Sunt qui Dudum praenomen Hesychio fuisse asserant, quibus adeo dicitur, Dudus Hesychius. Vid. Basnag. hist. Jud. lib. III, cap. II. pag. 54. Hic est tom. V. ut inscribitur, sive tomi III, pars I. Videsis hanc ipsam epistolam ad sun. et Fret. n. 12 ex quo loco videtur eam praescripsisse S. Pater antequam, alteram ex Graeco translationem, sive Gallicanam, ut vocant, emendaret vide et in eum Psalterii locum Notas. Vereor ne haec eadem illa gravissima aegrotatio sit quam in praefatione tertii in Amos libri memorat, quaeque S. doctori contigit anno dubio procul 404. Sexti consulatus Arcadii Augusti, et Anitii Probi.

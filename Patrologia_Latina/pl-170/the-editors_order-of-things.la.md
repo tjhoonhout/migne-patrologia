@@ -1,17 +1,17 @@
 ---
-id: pl.170.4378
-sigla: pl.170.order-of-things
+id: pl.170.4378.la
+work: pl.170.4378
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170–1400"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4378.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: The Editors  
 **Series**: PL 170  
 **Columns**: 170–1400  
-
 [170] {#pl.170.170}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.
@@ -72,7 +71,7 @@ LIBER QUINTUS. res, convincuntur non habere vitam sanctam et sanctos mores. 631 
 HERMANNUS EX JUDAEO CHRISTIANUS.
 
 
-[170] {#pl.170.170}
+[170] {#pl.170.170.2}
 CAP. XVI.--Quod veniens Wormatiam fiducialiter Notitia historica. 803 OPUSCULUM DE SUA CONVERSIONE. 803 Prolegomena. 803 CAP. I.--De visione quam vidit adhuc puer. 805 CAP. II.--Qua primo occasione Christianis adhaeserit, et eorum consortio quantum profecerit. 807 CAP. III.--De habita cum Roberto, abbate Tuitiensi, disputatione. 809 CAP. IV.--Responsio. 811 CAP. V.--Quod eum ad fidem Christi charitas et fides cujusdam plurimum incitaverit. 813 CAP. VI.--Qualiter cum episcopo Eckeberto ad claustrum Kapenbergense veniens, visa fratrum conversatione, sit compunctus. 815 CAP. VII.--Quomodo eum ad parentes reversum Judaeus sibi in custodem delegatus accusaverit. 818 CAP. VIII.--Qualiter triduno se jejunio pro sua illuminatione afflixerit. 818 CAP. IX.--Quod pro investiganda veritate catholica cum clericis disputationi vacabat. 819 CAP. X.--Qualiter contra voluntatem et propositum suum uxorem duxere coactus, et per ejus amorem in pristino errore sit obligatus. 820 CAP. XI.--Quomodo post obligationem uxoris, sursum circa veritatem sit ejus reaccensa devotio. 823 CAP.--XII.--Quomodo per orationes religiosarum sit illuminatus feminarum. 825 CAP. XIII.--Qualiter in fide profecerit. 826 CAP. XIV.--Qualiter fratrem suum a Judaismo retraxerit, et quomodo Judaei adversus eum conspiraverunt. 826 CAP. XV.--Quam mirabiliter scriptas contra se a Judaeis litteras deprehenderit. 827 Christum in synagoga Judaeorum praedicaverit. 828 CAP. XVII.--Quomodo Maguntiam perveniens fratrem suum occulte deduxerit. 829 CAP. XVIII.--De visione quam vidit ante baptisma. 830 CAP. XIX.--Quomodo baptizatus sit et quas in ipso baptismo diaboli fraudes pertulerit. 831 CAP. XX.--Qualiter post baptismum saeculo renuntiaverit, et sub ordine canonico divino se mancipaverit obsequio. 832 CAP. XXI.--Quod tunc primum visum in pueritia sua de futura in se Christi gratia somnium intellexit et eumdem qualiter interpretatus sit. 833
 UDASCALCUS MONACHUS AD S. ULRICUM AUGUSTANUS.
 Notitia. 835 Prolegomena. 837 NARRATIO DE CONTROVERSUS INTER HERMANNUM ET EGINONEM. 839 I.--Egino abbas; Henricus imperator Neronem agit. 839 II.--Hartmannus abbas Augustensis. Egino eligitur abbas. 841 III.--Hartmannus abdicat. 841 IV.--Bruno daemoniacus sanatus. 842 V, VI.--Epileptici sanati ad S. Afram. 842 VII.--Puella clauda incedit. 843 VIII.-XI.Caeca videt. 844 XII.--Fur per visionem detegitur. 845 XIII.--Evanescit mulier. 845 XIV.--Variae reliquiae. 845 XV.--Lites abbatis cum episcopo. 846 XVI.--Episcopi Augustensis electio. 846 XVII.--Episcopus Augustensem ecclesiam spoliat. 847 XVIII.--Paschalis epistola. 848 XIX.--Alia Paschalis epistola. 848 XX.--Hermannus agnoscitur episc. Augustensis. Hermannus adulter. 849 XXI.--Paschalis epistola. 849 XXII.--Paschalis epistola Moguntino episcopo. 849 XXIII.--Arnoldi Moguntini epistola. 850 XXIV.--De Hermanno lites judicandae a pontifice. 850 XXV.--Paschalis epistola. 850 XXVI.--Hermanni crimina imputata. Pontifex dormitat. 851 XXVII.--Epistola Arnoldi. 851 XXVIII.--Egino exsulat. 852 XXIX.--Hermannus excommunicatus ab Arnaldo. 852 XXX.--Populus recusat confirmationem ab Hermanno. 853 XXXI.--Novae turbae de electione abbatis 854 XXXII.--Eginonis epistola. 855 XXXIII.--Monachorum fuga. 856 XXXIV.-XXXV.--Eginonis epistola. 856 XXXVI.--Egino sese excusat. 858 XXXVII.--Eginonis apologia. 858 XXXVIII.--Eginonis mors. 861 CARMEN DE ITINERE ET OBITU EGINONIS. 861 VITA CHOUNRADI CONSTANTIENSIS EPISCOPI. 863 Monitum. 863 Prologus. 865 Incipit vita. 865
@@ -89,7 +88,7 @@ LIBER TERTIUS. CAP. LXXXV.--Qualiter in Portugaliam ivit cum imperatore, et de e
 S. NORBERTUS ARCHIEPISCOPUS MAGDEBURGENSIS. COMMENTARIUS PRAEVIUS.
 
 
-[170] {#pl.170.170}
+[170] {#pl.170.170.3}
 VITA S. NORBERTI. CAP. VII--Favore Calixti papae et patrocinio episcopi § I.--Synopsis Vitae chronotactica, cultus sancitus a Gregorio XIII, a successoribus auctus. 1235 § II.--Vita scripta curante Hugone, primo sancti socio, et in Praemonstratensi regimine successore, cum Analectis. 1241 § III.--Encomia sancto Norberto ejusque ordini ab ejusdem aevi scriptoribus data. 1244 § IV.--Auctorum quorumdam saeculi sequentis testimonia. Sanctimonialium ordinis vetus disciplina. 1248 Prologus. 1253 Incipit vita. 1257 CAP. I.--Ortus; saecularis vita, conversio ad meliorem. 1257 CAP. II.--Ordines sacri suscepti. Verbum Dei praedicatum. Injuria patienter tolerata. 1262 CAP. III.--Quare et quo modo patiantur sancti mala. Constantia fidei S. Norberto. 1265 CAP. IV.--Persecutiones toleratae; peregrinationes assumptae. Potestas concionandi obtenta. 1269 CAP. V.--Colloquium cum episcopo Cameracensi. Ascitus Hugo socius. Conciones habitae. 1274 CAP. VI.--Discordiae sublatae, et pax firmata. 1278 Laudunensis Praemonstratum coeptum habitari. Diabolicae tentationes superatae. 1282 CAP. VIII.--Varii socii acquisiti. Energumena liberata. Reliquiae acceptae. 1287 CAP. IX.--Professio secundum regulam S. Augustini. Exercitia virtutum praescripta. 1291 CAP. X.--Socii unius hypocrisis detecta, ecclesia constructa. 1295 CAP. XI.--Tentationes superatae. Energumeni liberati. 1298 CAP. XII.--B. Godefridus Cappenbergensis conversus: idem cogitanti Theobaldo comiti persuasum conjugium. 1304 CAP. XIII.--Curati caeca et daemoniacus. Tanchelini haeresis exstirpata Antuerpiae. 1308 CAP. XIV.--Daemones saepius repulsi. Lupi cicurati. 1314 CAP. XV.--Archiepiscopatus Magdeburgensis aditus. Coenobium ordinis in eo constitutum. 1322 CAP. XVI.--Persecutiones toleratae. Primi abbates ordinati. 1326 CAP. XVII.--Privilegia Ecclesiae suae ab Innocentio II confirmari impetrat Sanctus. In seditione constantiam tenet, miraculose praeservatur a morte. 1331 CAP. XVIII.--Alia conspiratio discussa. Iter Romanum. Morbus et obitus. 1335 CAP. XIX.--Sepultura corporis. Triplex apparitio. Epilogus. 1337 Analecta Norbertina. 1343 CAP. I.--Fratrum Cappenbergensium additamenta ad Vitam. 1343 CAP. II.--Ex libro III Hermanni monachi de Miraculis S. Mariae Laudunensis. 1349 CAP. III.--De monasteriis a S. Norberto prope Sanctos et Magdeburgi fundatis. 1349 S. NORBERTI SERMONES DUO AD POPULUM. 1357 Sermo I. 1357 Sermo II.--De concordia servanda. 1358 S. NORBERTI CHARTAE. 1357 I.--Pro ecclesia sanctae Mariae Magdeburgensi. 1357 II.--Hospitalem domus quamdam fratribus Praemonstratensibus in ecclesia B. Mariae Magdeburgensi constitutis tradit. 1357 III.--Charta S. Norberti inavorem hospitalitatis pauperum. 1359 Bartholomaei Laudunensis episcopi donationes piae S. Norberto et Praemonstratensibus factae. 1359 I.--Charta donationis Praemonsirati per Bartholomaeum episcopum Laudunensem. 1359 II.--Charta Bartholomaei episcopi transcribentis Praemonstratum beato Norberto. 1362 INDEX IN RUPERTUM 1336
 
 

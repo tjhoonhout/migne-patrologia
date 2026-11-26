@@ -1,17 +1,17 @@
 ---
-id: pl.184.931
-sigla: pl.184.on-the-blessed-virgin-mary
+id: pl.184.931.la
+work: pl.184.931
 title: "On the Blessed Virgin Mary"
-work: "On the Blessed Virgin Mary"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1020D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/931.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Blessed Virgin Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1020D  
-
 [184] {#pl.184.184}
 De B. Virgine Maria
 691 ITEM DE BEATA MARIA VIRGINE SERMO. Ave, Maria, gratia plena, Dominus tecum (Luc. I, 28) .

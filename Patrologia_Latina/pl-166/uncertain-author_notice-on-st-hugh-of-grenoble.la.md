@@ -1,17 +1,17 @@
 ---
-id: pl.166.1575
-sigla: pl.166.notice-on-st-hugh-of-grenoble
+id: pl.166.1575.la
+work: pl.166.1575
 title: "Notice on St. Hugh of Grenoble"
-work: "Notice on St. Hugh of Grenoble"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1575.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Notice on St. Hugh of Grenoble
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA IN SANCTUM HUGONEM(BOLLAND., Acta sanctorum, April. t. I, p. 36)

@@ -1,17 +1,17 @@
 ---
-id: pl.089.3584
-sigla: pl.89.rule-of-canons-according-to-the-dachery-recension
+id: pl.089.3584.la
+work: pl.089.3584
 title: "Rule of Canons according to the D'Achery recension"
-work: "Rule of Canons according to the D'Achery recension"
 creator: "Chrodegang of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3584.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Rule of Canons according to the D'Achery recension
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Chrodegang of Metz  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Regula canonicorum secundum recensionem Dacherii
 SANCTI CHRODEGANGI METENSIS EPISCOPI REGULA CANONICORUM SECUNDUM DACHERII RECENSIONEM.
@@ -72,7 +71,7 @@ Juniores igitur priores suos honorent, priores minores suos in Deum diligant. In
 ### CAPUT III.-- De eo quod in congregandis canonicis modus discretionis tenendus sit.
 
 
-[1060A] {#pl.89.1060a}
+[1060A] {#pl.89.1060a.2}
 CAPUT III.-- De eo quod in congregandis canonicis modus discretionis tenendus sit.
 4 Cavendum summopere praepositis et praelatis Ecclesiae est ut in Ecclesiis sibi commissis non plures admittant clericos quam ratio sinit, et facultas Ecclesiae suppetit; ne si plures indiscrete aggregaverint, nec ipsos gubernare, nec ut oportet valeant adminiculari. Sunt namque nonnulli vanam gloriam ab hominibus captantes, qui innumerosam cleri congregationem volunt habere, cui nec animae, nec corporis curant solatia exhibere. Hi namque qualiter aggregati, dum a praelatis stipendia necessaria non accipiunt, neque canonicum servant ordinem, nec divinis officiis insistunt, claustra societatemque caeterorum relinquentes, efficiuntur vagi et lascivi, gulae et ebrietati, et caeteris suis voluptatibus dediti, quidquid sibi inhibitum est, licitum faciunt.
 
@@ -832,5 +831,5 @@ Venerunt daemones ad quemdam monachum nomine Or in specie coelestis militiae, et
 Item Fortunatus episcopus ex quodam homine spiritum immundum excussit: qui malignus spiritus cum vesperascente jam die secretam ab hominibus horam cerneret, peregrinum quempiam esse se simulans, circuire coepit civitatis plateas, et clamare: O virum sanctum Fortunatum episcopum! ecce quid fecit, peregrinum hominem de hospitio expulit; quaero ubi requiescere debeam, et in civitate ejus non invenio. Tunc quidam in hospitio cum uxore sua, et parvulo filio, ad prunas sedebat, qui vocem audiens, et quid ei episcopus fecerit requirens, hunc invitavit hospitio, et sedere eum secum juxta prunas fecit. Cumque vicissim aliqua confabularentur, isdem malignus spiritus parvulum ejus filium invasit, atque in easdem prunas projecit; ibique mox ejus animam excussit. Qui orbatus miser, vel quem ipse susceperit vel quem episcopus expulisset, agnovit.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Beati Benedicti Reg. cap. 2. Sancti Benedicti Reg. c. 7. Ex cap. 63 Regulae sancti Benedicti. Cap. istud affert. Concil. Aquisgran. an. 816, c. 118. Concil. supra cit., c. 120. Prosp., de Vita contemp., l. II, c. 10. Prosp., ibid., c. 11. Ibid., c. 9; sed variat textus. Concil. Aquisgran. c. 119. Ibid., c. 120. Prosp., lib. II, c. 10. Concil. Aquisgran., c. 121. Hujusce cap. nonnulla in praefato concil., c. 122. Ex cap. 40 Reg. sancti Benedicti. Ex c. 35 ejusdem regulae. Ex c. 2. Reg. sancti Benedicti. Sancti Benedicti cap. 65, sub medio. Ibid., c. 31. Sancti Benedicti cap. 3. Ex hoc c. conc. Aquisgran., c. 143. Cap. 117 ejusdem concilii. Regul. sancti Benedicti, c. 22. Regul. sancti Benedicti, c. 8. Isid., Offic. l. I, c. 22, et conc. Aquisgr., c. 129. Isidor., lid. I Offic., cap. 23; et concil. Aquisgr., c. 130. Beati Benedicti Reg., c. 35 et 48. Conc. Aquisgr., c. 126. Ex Isid. l. I, c. 19, Offic. Ibid., c. 127. Ex eodem, c. 20. Conc. Aquisgran., c. 128 et seq. Ex eodem, c. 21. Ibid., c. 131. Ut in Reg. sancti Benedicti, c. 50. Sancti Benedicti Regul. c. 19. Sancti Benedicti, ibid., c. 20. Conc. Aquisgran., c. 131. Sancti Benedicti Reg., c. 50. Ex c. 46 ejusdem. Ex ejusdem c. 21. Ex Regul. sancti Benedicti, c. 70. Ex Regula sancti Benedicti, c. 69. Ibid., c. 72. Sancti Benedicti, Regula, c. 36. Conc. Aquisgran., c. 141. Conc. Aquisg., c. 139. Ibid., c. 138. Ex Regul. beati Benedicti, c. 21, 64, 65. Conc. Aquisg., c. 135. Conc. Tolet IV, c. 23. Reg. sancti Benedicti, c. 22. Conc. Aquisg., c. 137. Ibid., c. 133. Ibid., c. 134. Sancti Bened. Reg., c. 28. Conc. Aquisg., c. 125. Concil. Aquisgran., c. 124. Epist. ad Eustoch. Homil. 6 in Evang. Concil. Aquisgran., c. 123. Concil. Aquisgran., c. 98. Ex Hieron. epist. ad Nepot. Ex epist. Hieron. 13, ad Paulin. Ex epistol. Hieron. ad Nepot. med. Isidor., Sent. l. III, c. 40; et concil. Aquisg., c. 33. Isidor., ibid., c. 36; et conc., c. 20. Ex sancti Benedicti Reg. c. 6. Sancti Augustini serm. 214, de Temp. Sancti Benedicti, ubi supra. Hier., epist. 2. Isidor., Offic. lib. I, cap. I. Refert Conc. Aquisg., c. 99. Isidor., loco citato, c. 2; et concil., c. 100. Isid., ibid., c. 3; et conc., 101. Aenaeid. VI. Concil. Neocaesar., c. 1. Nicaen., c. 78. Concil. Nannet., c. 8. Concil. Venet., c. 11, et Agat., c. 39. Greg., l. VI, epist. 169, init. Concil. Neocaesar., c. 1. Innoc. l, epist. 1. Beda, in Epist. Jac. c. 5, post med. Concil. Laodic., c. 58. Carthag. IV, c. 13. Ecbert., Eborac. archiep., excerp. 5. De Cons., dist. 1. Capitul. Theodul., c. 7. Concil. Cabillon. II, c. 42. Concil. Antioch. c. 3. Arelat. 2, c. 13. Epaon., c. 5 et 6. Sancti Benedicti c. 64, 48, et alibi. Sancti Benedicti c. 2, 70. Isidor., I. III Sent., c. 43; conc. Aquisg., c. 23. Isidor.; et concil., ibid., post pauca. Gregor., in prolog. l. III Pastor. Ex Greg., l. II Past., c. 4, med. Concil. Hisp. II, c. 3. Concil. Rom. II, c. 3.

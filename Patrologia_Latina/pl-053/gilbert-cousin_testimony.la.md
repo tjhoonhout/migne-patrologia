@@ -1,17 +1,17 @@
 ---
-id: pl.053.3655
-sigla: pl.53.testimony
+id: pl.053.3655.la
+work: pl.053.3655
 title: "Testimony"
-work: "Testimony"
 creator: "Gilbert Cousin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3655.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Testimony
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Gilbert Cousin  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Testimonium
 TESTIMONIUM GILB. COGNATI, Qui male has annotationes tribuit Arnobio Afro.

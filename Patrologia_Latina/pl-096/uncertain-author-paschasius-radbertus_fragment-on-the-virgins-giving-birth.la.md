@@ -1,17 +1,17 @@
 ---
-id: pl.096.2368
-sigla: pl.96.fragment-on-the-virgins-giving-birth
+id: pl.096.2368.la
+work: pl.096.2368
 title: "Fragment on the Virgin's Giving Birth"
-work: "Fragment on the Virgin's Giving Birth"
 creator: "Uncertain author (Paschasius Radbertus?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2368.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Fragment on the Virgin's Giving Birth
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author (Paschasius Radbertus?)  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Fragmentum de partu Virginis
 FRAGMENTUM.
@@ -29,13 +28,13 @@ FRAGMENTUM.
 ### ALIUD FRAGMENTUM EX LIBELLO DE PARTU VIRGINIS. Prout est in Editione Feu-ard. et Cod. Ameliano, in quo exoraium potius cujusdam sermonis ad populum continetur.
 
 
-[0236A] {#pl.96.0236a}
+[236A] {#pl.96.236a}
 ALIUD FRAGMENTUM EX LIBELLO DE PARTU VIRGINIS. Prout est in Editione Feu-ard. et Cod. Ameliano, in quo exoraium potius cujusdam sermonis ad populum continetur.
 
 
-[0235] {#pl.96.0235}
+[235] {#pl.96.235}
 Quotiescunque, dilectissimi, vobis aliquid pro amore Creatoris nostri in ejus creatura dignis laudibus praedicatur et extollitur, ad ejus procul dubio laudem refertur, qui auctor creaturarum est, ut de creatura sua factor intelligatur et laudetur; quoniam, juxta Apostolum, invisibilia Dei per ea quae facta sunt, intellecta conspiciuntur (Rom. I, 20) ; sicuti, ut ita dicam, fieri solet in quodam laudabili et mirabili artificio, dum quidquid in eo multis et magnis laudibus effertur, totum ad gloriam et laudem manus artificis jure inspicitur. Sed longe incomparabiliter Deus laudandus est in sanctis suis, et in omnibus operibus suis praedicandus. Hinc quoque David: Laudate Dominum, inquit, in sanctis ejus, laudate eum in firmamento virtutis ejus (Psal. CL, 1) . Quod ut digne possit fieri, fides prius adhibenda est, quoniam omnia opera ejus in fide; deinde intelligentia requirenda; alioquin, nisi credideritis, sicut Isaias ait, non intelligetis (Isai. VII, 9) . Intelligibilia autem Dei per ea, ut dictum est, creaturarum quae facta sunt et fiunt in sanctis ejus, digne in fide cum pietate devotionis considerata intelliguntur, intellecta vero ad plenum vere laudantur (Rom. I, 20) . Quae nimirum laus in conspectu Dei et angelorum ejus tanto amplius gratificatur, ut acceptior fiat, quanto in eisdem sanctis et veris operibus Deus sapienter fide creditur, et intellectu pie videtur. Hinc quoque David valde gratulabundus, tertio repetendo exhortatur dicens: Psallite Deo nostro, inquit, psallite regi nostro, psallite (Psal. XLVI, 7) ; Patri videlicet ac Filio; et ut Deus Trinitas commendetur una cum Spiritu sancto, psallite, inquit, sapienter (Ibid., 8) . De quibus profecto quisque non recte intelligit aut credit, non dico sapienter, verum nec utiliter, sed in vanum psallere videtur. Ideo, dilectissimi, adhibete diligentiam in omnium sanctorum festivitatibus, maxime vero in hac celebritate genitricis Dei, ut bene intelligendo ac recte vivendo, in ejus laudibus digne assistere, et sapienter Deo psallere possitis; quoniam quidquid genitrici ejus officiosissime impenditur, illi nimirum impenditur, cui jure patet omne clausum . . . .
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Tunc, Feu-ardent. In cubiculum, Feu-ard. Verbi, Feu-ard. Incaseatos, Feu-ard. Evulsus, Feu-ard. Quae lapsa statueret, confracta, etc., Am. Codex. Imitabilis, est in Am. Feu. ed., mutabilis. Ulla, Feu-ard. Esse deest in Feu-ard. Violatura, Feu-ard. Eam quia, Feu-ard. Tentet, Amel. Cod. Pressa, ex Amel. namque in Feu-ard., legebatur perpessa, male. Femina, Feu-ard. Hunc locum emendavimus ad Cod. Amel. Corruptus enim erat in Feu-ard. Edit., ubi sic legitur: Quia si esset ut isti asseverant, beata virgo Maria non esset, ut partus ejus esset talis ut deceret Deum, etc. Faciet, Feu-ard. Opera humana habet Feu-ard., et paulo infra, ubi ex Amel. edimus exinanitio, ille habet est ex animo. Omnes desideratur in Feu-ard. Pro utique scribit Feu-ard. ubique; non male, si post qualem inveniretur. Nativitatem, Feu-ard. Quia, Feu-ard. Quem, Feu-ard. Feu-ard. edidit: Quoniam proprius Dei Filius, qui nobis, etc., quae vero nos ex Amel. supplevimus non habet. Pro perspicuus quod Amel. habet, Feu-ard. edid. propitius. Natum ex muliere. Ita Cod. Amelianus, quod non mirum, quando constat nonnullos ita legisse, etsi altera lectio praeferenda sit. Deus deest in Feu-ard. Quam, Feu-ard. Emendavimus pervius, pro parvus, quod habet Feu-ardent., neque dubitavimus, quanquam Amelianus legit per eum. Nobis virginibus legebatur in Feu-ard. Nos emendavimus vobis, quanquam in Amel. sit etiam nobis. Sed fecimus ejus exemplo, quoniam in fine hujus opusculi ubi Feu-ard. habet sponsus noster, Amelianus Codex legit sponsus vester. Nam sponsus, etc. Verba haec desiderantur in Feu-ard., in quo solum habentur sequentia, semper jucundus, etc. Jungunt, Feu-ard. Quia in Christo non duae sunt personae. Erat in Edit. et Ms. quamvis duae sint personae, certe corruptum; itaque emendavimus conjectura ducti. Qui emendavimus, quamvis in utroque sit quam, nec dubitamus quin ita legendum sit. Noster, Feu-ard.

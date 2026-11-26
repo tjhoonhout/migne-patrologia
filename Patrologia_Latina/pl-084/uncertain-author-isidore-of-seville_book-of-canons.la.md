@@ -1,17 +1,17 @@
 ---
-id: pl.084.2314
-sigla: pl.84.book-of-canons
+id: pl.084.2314.la
+work: pl.084.2314
 title: "Book of Canons"
-work: "Book of Canons"
 creator: "Uncertain author (Isidore of Seville?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 84"
+authority-type: father
+edition: "PL 84"
 columns: "84"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2314.xml)"
 status: current
-anchors: "sigla.reference — {#pl.84.colN}"
+anchors: "migne-column — {#pl.84.colN}"
 ---
 
 # Book of Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.84.colN}"
 **Author**: Uncertain author (Isidore of Seville?)  
 **Series**: PL 84  
 **Columns**: 84  
-
 [84] {#pl.84.84}
 Liber canonum
 IN NOMINE PATRIS ET FILII ET SPIRITUS SANCTI INCIPIT LIBER CANONUM.
@@ -29,7 +28,7 @@ VERSIFICATIO INTERROGATIOQUE LECTORIS AD CODICEM
 I. 2 Celsa terribili Codex qui sede locaris Quis tu es?
 
 
-[0023A] {#pl.84.0023a}
+[23A] {#pl.84.23a}
 R. 3 Vitalis ordo.
 I. Quod inest tibi nomen?
 R. Coelestis dicor sanctorum regula voce.
@@ -41,29 +40,29 @@ I. Et te cur latebra fovet hic miseranda vetustas?
 R. Ad me, si vis me nosse, ad me convertere totus, Arcanisque tuis promptus me illabere totum. Ausculta jam quid possunt mea promere signa: Et si posse subest tibi sic agnoscere recta, Coelis quae veritas teneatur nuntio terris: Terrigenas coelis mitto, dans linquere terras. Stans in sublimi erectorum deprimo colla, Ardua dum culpis jubeo disponere jura. Excelsa sistens elevatus perferor arce Dum subjecta premo validus tota ordine sacro. Me decet eximie narrantem concio verax, Dum bene cuncta simul mox me reboante tacescunt: Cuncta tremunt, pono dum cunctis jura tremoris. Me valida metuunt, mihi magna parere jubentur, Schisma perit, error resilit, fallacia non est, Obscenus fugit, impurus ruit, impius extra est, Gula cadit, ebrius nec erit, et pompa recedit. Non curvare caput saxis, non ponere thura Daemonibus jubeo; rerum auctor non erit alter, Nec creatura dabit operi Creatoris honorem. Ordine compono cuncta, rego ordine cuncta, Ordinibus pollens facio tota ordine pulchra. Dico fidem sacram, tribuo mysteria sacra: Altare, templum, vestis, vas, sedis honorque, Chrisma, caro, sanguisque sacer, baptisma sacratum, Janitor, acolytus, lector, psalmista canorus, Exorcista potens actu minorque levitis, Voce levita valens, praesul et presbyter, alma Virgo, jugum nuptae, caelebs viduaque reclinis Quaeque fidem nomenque Dei censentur habere, Ordinibus discreta meis celeberrima constant Et distincta meo formam de limite servant: Cumque suis plena possent subsistere causis, Sunt tamen ordinata meis haec omnia jussis.
 
 
-[0024A] {#pl.84.0024a}
+[24A] {#pl.84.24a}
 I. Me, rogo, me sine ipse modo narrare quod opto, Si fas adtribuis mihi dentur jura loquendi.
 R. Dicito quaeque voles, et firma pectore vota.
 
 
-[0024B] {#pl.84.0024b}
+[24B] {#pl.84.24b}
 I. Postquam te nosse volui et cognoscere quivi, Ac sublime tuum posse mihi nosse dedisti, Appeto plane satis tua mecum volvere jussa, Et si scire Deus dederit scrutare profunda, Sicque per orbem verborum te semine sparsum Sinibus adgregare meis, ut acumine mentis Te adgressus stringam distentum corpore multo, Dispersaque trahens nectam commenta sub uno, Quo dum judicium quaeret sententia discors, Quidquid velle libet totum concordia praestet: Sicque novum corpus primaevis artubus implens Ingeniis brevia formem compendia tardis.
 R. Ignara [ T. 1, magna], libet, perge celer, otia nulla retardent: Si feceris plane facies quod prosit ubique: Esto Deus tecum, per me haec dispersa reducens, Ut facias in me digna compendia multis.
 
 ### EXCERPTA CANONUM DECEM LIBRIS COMPREHENSA LIBER PRIMUS. DE INSTITUTIONIBUS CLERICORUM.
 
 
-[0024C] {#pl.84.0024c}
+[24C] {#pl.84.24c}
 EXCERPTA CANONUM DECEM LIBRIS COMPREHENSA LIBER PRIMUS. DE INSTITUTIONIBUS CLERICORUM.
 
 ### TITULUS I. De quibus non sunt clerici ordinandi.
 
 
-[0025] {#pl.84.0025}
+[25] {#pl.84.25}
 TITULUS I. De quibus non sunt clerici ordinandi.
 
 
-[0025A] {#pl.84.0025a}
+[25A] {#pl.84.25a}
 De eunuchis qui seipsos abscidunt. Conc. Nic., tit. 1, cap. 1.
 Item de his qui seipsos abscidunt, aut ab aliis fiunt. In excerptis Martini, tit. 21, c. 64.
 Item de his qui seipsos abscidunt. Conc. Arelat. II, tit. 7, c. 22.
@@ -74,7 +73,7 @@ Uxoris adulterae vir laicus clericus non erit. Si autem adulterae uxoris vir sit
 De his quorum uxores moechantur, ne clerici sint. In excerptis Martini, tit. 28, c. 64.
 
 
-[0025B] {#pl.84.0025b}
+[25B] {#pl.84.25b}
 Episcopus viduae vel repudiatae maritum in clerum promovens deponatur. Conc. Carthag. IV, tit. 69, cap. 15.
 Laici, qui post uxorem quamcunque mulierem cognoverint, in clero non admittantur. Conc. Gerund. tit. 8, c. 60.
 De his qui viduas aut dimissas ducunt, vel in malis consiliis misti sunt. In excerptis Martini. tit. 26, cap. 64.
@@ -85,7 +84,7 @@ Quod digami ad clerum admitti non possint. Epist. Innoc. ad Felic. 9, tit. 2.
 Ut bigamus, aut viduae vel corruptae maritus, clericus non sit. Decret. Hilarii synod., 74, tit. 2.
 
 
-[0025C] {#pl.84.0025c}
+[25C] {#pl.84.25c}
 De bigamis ac pene omnibus personis, de quibus clerici non sint. Decret. Gelas. gener., 82, tit. 5.
 De digamis ne consecrentur in clerum. Conc. Valent., tit. 3, c. 45.
 Ut si sacerdos, vel quilibet ex clero viduam uxorem duxerit vel abjectam, nec ad clerum admittantur, et a clero removeantur. Epist. Innoc. ad Rufum, 26, tit. 1.
@@ -95,7 +94,7 @@ De his qui priusquam ordinarentur incontinentes inventi sunt. Conc. Arausic. tit
 Ut monachus si clericus factus fuerit propositum servet, et quod nullus monachus vel clericus corruptus baptizatus uxorem et honorem habere potest. Epist. Innoc. ad Victor. 7, tit. 10.
 
 
-[0026A] {#pl.84.0026a}
+[26A] {#pl.84.26a}
 Is qui ante baptismum uxorem habuit et post baptismum aliam duxit, clericus non fiat. Epist. Innoc. ad universos in Tolosa, 27, tit. 6.
 Inexploratae vitae homines aut corruptam uxorem accipientes clerici non sint. Epist. Syric. ad Eumer. 3, tit. 8.
 Catechumenus post lavacrum alteram uxorem ducens non erit clericus, et quod in baptismo sola peccata dimittantur, non uxorum numerus deleatur. Epist. Innoc. ad Victor. 7, tit. 6.
@@ -104,7 +103,7 @@ De discretione libertorum: qui ad ecclesiasticos honores pervenire possunt, vel 
 De libertis familiarum Ecclesiae qui vel qualiter ad sacerdotium promoveantur, et de rebus eorum quid fiat. Conc. Tolet. IV, tit. 74, c. 49.
 
 
-[0026B] {#pl.84.0026b}
+[26B] {#pl.84.26b}
 Ex poenitentibus ordinatus clericus deponatur. Conc. Carthag. IV, tit. 68, c. 15.
 Ut digami vel poenitentes vel repudiatarum mariti ad clerum non promoveantur. Conc. Arelat. III, tit. 3, c. 23.
 De poenitentibus clericus non sit. Diaconus quoque non ministret, nec presbyter altare consecret. Conc. Agath. tit. 43, c. 30.
@@ -114,7 +113,7 @@ Quod post poenitentiam nullus ad clerum possit admitti. Epist. Innoc. ad Agap. e
 Ut implicati negotiis alienis ante redditam rationem clerici non fiant. Conc. Carthag. I, tit. 8, c. 12.
 
 
-[0026C] {#pl.84.0026c}
+[26C] {#pl.84.26c}
 Ut nullus obligatum cuiquam absque consensu domini vel patroni clericum faciat. Conc. Tolet. I, tit. 10, c. 46.
 De conditionalibus absque consensu domini vel patroni non ordinandis. In excerptis Martini, tit. 46, cap. 64.
 Qui 6 patroni in saeculo fuerint ad clerum non provehantur. Epist. Innoc. ad Victor. 7, tit. 11.
@@ -124,11 +123,11 @@ De laicis fidelibus qui causas portaverint, sive administraverint. Epist. Innoc.
 Causidici et curiales vel saeculari militiae dediti ad clerum non admittantur. Epist. Innoc. ad universos in Tolosa, 27, tit. 2.
 
 
-[0026D] {#pl.84.0026d}
+[26D] {#pl.84.26d}
 Post baptisma statim baptizati ad clerum non adplicentur: et qui praecedenti tempore mortale peccatum admiserunt clerici non sint. Conc. Nic. tit. 2, c. 1.
 
 
-[0027A] {#pl.84.0027a}
+[27A] {#pl.84.27a}
 Rebaptizati ad nullum clericatus gradum promovendi. Conc. Carthag. V, tit. 11, c. 16.
 De his qui ab haereticis baptizati aut rebaptizati sunt, ut ad ecclesiasticam militiam non pertingant. Epist. Felicis ad episcopos per Siciliam, 79, tit. 5.
 Neophyti, id est nuper baptizati, mox clerici non sint. In excerptis Martini tit. 22, c. 64.
@@ -139,7 +138,7 @@ De haereticis, ne ad clerum promoveantur. Conc. Eliber. tit. 51, c. 38.
 De criminosis, ne ad clerum promoveantur. Decret. Gelasii gener. c. 82, tit. 20.
 
 
-[0027B] {#pl.84.0027b}
+[27B] {#pl.84.27b}
 Energumeni, id est, qui palam arrepti sunt, sed et inventi, abjiciantur. Conc. Araus. tit. 16, c. 27.
 In peregre baptizati clerici non sint. Conc. Eliber. tit. 24, c. 38.
 Quod daemoniacis, aliisque passionibus irretitis ministeria sacra tractare non liceat. Decret. Gelasii gener. 82, tit. 21.
@@ -152,7 +151,7 @@ Ut clerici, cum ad pubertatem venerint, aut conjugium aut castitatem profiteantu
 Ut non liceat clerico uxorem sectae alterius accipere, nisi forte spoponderit se ad veram fidem venire. Conc. Chalced. tit. 14, c. 11.
 
 
-[0027C] {#pl.84.0027c}
+[27C] {#pl.84.27c}
 De his quos parentes ab infantia in clericatus officio manciparint, si postea voluntatem habeant nubendi. Conc. Tolet. II, tit. 1, c. 47.
 De personis mulierum quas convenit clericis copulari, et si nesciente episcopo clericus ducat uxorem. Conc. Tolet. IV. tit. 44, c. 49.
 De conjugibus clericorum. Epist. Siricii ad Eumerium, 3, tit. 9.
@@ -166,7 +165,7 @@ Ut clericus, cujus uxor peccaverit, praeter necem potestatem habeat distringendi
 ### TITULUS IV. De filiis totius ordinis clericorum.
 
 
-[0027D] {#pl.84.0027d}
+[27D] {#pl.84.27d}
 TITULUS IV. De filiis totius ordinis clericorum.
 Filii clericorum ad spectacula non accedant. Conc. Carthag. III, tit. 12, c. 14.
 Filii cujuscunque ordinis clericorum gentilibus, haereticis, vel schismaticis matrimonio nullatenus conjungendi. Conc. Carthag. III, tit. 12, c. 14.
@@ -175,7 +174,7 @@ Filii clericorum inter haereticos non baptizabuntur nec commorabuntur. Conc. Cha
 Si sacerdotis vel diaconi filia religiosa peccaverit, in fine tantum communicet. Conc. Tolet. I, tit. 19, c. 45
 
 
-[0028A] {#pl.84.0028a}
+[28A] {#pl.84.28a}
 De filia episcopi, presbyteri, vel diaconi quae fuerit devota et peccaverit. Conc. Bracar. II, tit. 30. c. 64.
 De damnatione filiorum qui ex sacerdotibus et ministris geniti comprobantur. Conc. Tolet. IX, tit. 10, c. 54.
 
@@ -187,7 +186,7 @@ De episcopis extraneis a consanguinitate haeredibus sive haereticis vel paganis 
 ### TITULUS VI. De relictis clericorum.
 
 
-[0028B] {#pl.84.0028b}
+[28B] {#pl.84.28b}
 TITULUS VI. De relictis clericorum.
 Si relicta presbyteri vel diaconi se cuicunque conjunxerit, aut castigati separentur, aut excommunicatione plectantur. Conc. Aurel. I, tit, 9, c. 31.
 Si vidua episcopi, presbyteri, vel diaconi nupserit, cum nullo christiano convivens, tantum in fine communicet. In excerpt. Martini. tit. 29, c. 64.
@@ -200,7 +199,7 @@ Ut servi ecclesiae vel clericorum non debeant a judicibus vel actoribus 8 in ali
 ### TITULUS VIII. De absolutione et libertate ingenuorum et servilium clericorum.
 
 
-[0028C] {#pl.84.0028c}
+[28C] {#pl.84.28c}
 TITULUS VIII. De absolutione et libertate ingenuorum et servilium clericorum.
 De absolutione a laboribus vel indistinctionibus clericorum ingenuorum. Conc. Tolet. IV, tit. 47, c. 49.
 Quod de clero ex familiis fisci nullus unquam a rege postulet: et qui acceperit, irrita talis donatio maneat. Conc. Tolet. III, tit. 8, c. 48.
@@ -212,7 +211,7 @@ Clerici quamlibet eruditi artificio victum quaerant. Conc. Carthag. IV, tit. 51,
 Qualiter clerici sibi victum ac vestitum quaerant. Conc. Carthag. IV, tit. 52, c. 15.
 
 
-[0028D] {#pl.84.0028d}
+[28D] {#pl.84.28d}
 Ut stipendia clericorum juxta meritum distribuantur. Conc. Agath. tit. 36, c. 30.
 
 ### TITULUS X. De non ordinandis absolute clericis.
@@ -228,7 +227,7 @@ Non ordinandos clericos sine testimonio et conniventia clericorum et civium. Con
 ### TITULUS XII. De electione, temporibus, et gradibus clericorum.
 
 
-[0029A] {#pl.84.0029a}
+[29A] {#pl.84.29a}
 TITULUS XII. De electione, temporibus, et gradibus clericorum.
 De his quos parentes ab infantia in clericatus officio manciparunt, quo tempore incipiant honoribus sublimari, vel si professam continentiam violent ut sacrilegi habeantur. Conc. Tolet. II, tit. 1, c. 47.
 De his qui publice poenitentiam non accipiunt, sed tantum viaticum, ut in clero promoveantur. Conc. Gerund. tit, 9, c. 40.
@@ -238,7 +237,7 @@ Quales debeant clerici fieri; ac de conjugiis et gradibus eorum. Epist. Siricii 
 De his qui aetate grandaevi ad sacram militiam festinant, et de temporibus eorum. In quo supra, tit. 10.
 
 
-[0029B] {#pl.84.0029b}
+[29B] {#pl.84.29b}
 De monachis promovendis ad clerum et qualiter per gradus et tempora promoveantur. Epist. Siricii ad Eumer. 3, tit. 13.
 De laicis qui possunt clerici fieri, si post baptismum clericis vel monachis juncti sint, vel concubinam ac pellicem nusquam noverint. Epist. Innoc. ad Felic. 8, tit. 4.
 De temporibus in cleri ordinibus immorandis. In quo supra. tit. 5.
@@ -250,7 +249,7 @@ Ut cum defuerint clerici, de monachis eligantur; aut quales sint, vel in qualia 
 ### TITULUS XIII. De regulis clericorum.
 
 
-[0029C] {#pl.84.0029c}
+[29C] {#pl.84.29c}
 TITULUS XIII. De regulis clericorum.
 Ut monachus, si clericus factus fuerit, monachi propositum servet. Epist. Innoc. ad Victoric. 7, tit. 10.
 De conversatione clericorum ut in uno conclavi sint. Tolet. IV, tit. 24, c. 49.
@@ -260,7 +259,7 @@ Clerici nec comam nutriant nec barbam radant. Conc. Carthag. IV, tit. 44, c. 15.
 De clericis qui comam nutriunt. Conc. Agath. tit. 20, c. 30.
 
 
-[0029D] {#pl.84.0029d}
+[29D] {#pl.84.29d}
 Clerici nec vestimentis nec calceamentis decorem quaerant. Conc. Carthag. IV, tit. 45, c. 15.
 De clericis qui operari non possunt: artificiola et litteras discant. Conc. Carthag. IV, tit. 53, c. 15.
 Ut dioecesani clerici septimanas teneant, et die sabbato omnes in unum conveniant. Conc. Tarracon. tit. 7, c. 39.
@@ -271,7 +270,7 @@ Clerici qui vigiliis desunt stipendiis privandi. Conc. eodem, tit. 24, c. 15.
 Ut cujuslibet ordinis clericus si tardius ad ecclesiam venerit deponatur. Conc. Tolet. I, tit. 5, c. 46.
 
 
-[0030A] {#pl.84.0030a}
+[30A] {#pl.84.30a}
 Contumaces clerici et ad officium tardius venientes excommunicentur. Conc. Agath. tit. 2, c. 30.
 Clerici ad officium venire contemnentes arbitrio episcopi coerceantur. Conc. Aurelian. I, tit. 24, c. 31.
 De clericis qui ad vespertinum vel matutinum quocumque loco non conveniunt. In excerptis Martini tit. 63, c. 64.
@@ -282,7 +281,7 @@ Clerici, qui monachorum propositum appetunt, idipsum licitum habeant. Conc. Tole
 Clerici maledici degradentur. Conc. Carthag. IV, tit. 57, c. 15.
 
 
-[0030B] {#pl.84.0030b}
+[30B] {#pl.84.30b}
 Discordantes clericos aut ratio vel suasio episcopi concordet, aut synodus damnet. Conc. Carthag. IV, tit. 59, c. 15.
 Clerici haereticorum convivia vel consortia fugiant. Conc. Carthag. IV, tit. 70, c. 15.
 Non licere laico vel clerico ante horam tertiam prandere nec ad mensam accedere vel edere sine hymno. Conc. Bracar. II, tit. 65, c. 64.
@@ -293,7 +292,7 @@ Non licere ministros altaris vel caeteros quoslibet spectaculis quae aut in nupt
 Non licere sacerdotibus vel clericis spectaculis interesse. Conc. Bracar. II, tit. 60, c. 64.
 
 
-[0030C] {#pl.84.0030c}
+[30C] {#pl.84.30c}
 Clerici scurriles et verbis turpibus joculares ab officio detrahendi. Conc. Carthag. IV, tit. 60, c. 15.
 De scurrilibus et jocularibus. Conc. Agath. tit. 10, c. 30.
 Clerici per creaturas jurantes acerrime objurgandi. Conc. Carthag. IV, tit. 61, c. 15.
@@ -304,7 +303,7 @@ Si clericus furtum fecerit ecclesiae. Conc. Agath. tit. 5, c. 30.
 Ut si voluntarie clericus ecclesiae damnum fecerit et satisfaciat, excommunicetur. Cono. eodem, tit. 26, c. 30.
 
 
-[0030D] {#pl.84.0030d}
+[30D] {#pl.84.30d}
 De clericis qui crimen capitale commiserint. Conc. eodem, tit. 50, c. 30.
 Non licere clericos magos vel incantatores esse aut phylacteria facere. Conc. Laod. tit. 36, c. 7.
 De sortilegis aut auguria observantibus ut ab Ecclesia separentur. Conc. Agath. tit. 42, c. 30.
@@ -315,7 +314,7 @@ Clerici per plateas et andronas non ambulent. Conc. Carthag. IV, tit. 47, c. 15.
 Clerici, qui absque necessitate in nundinis aut in foro ambulant, degradentur. Conc. eodem, tit. 48, c. 15.
 
 
-[0031A] {#pl.84.0031a}
+[31A] {#pl.84.31a}
 Ut clericis vetetur ebrietas. Conc. Agath. tit. 41, c. 30.
 Clerici tabernas non ingrediantur absque peregrinationis necessitate. Conc. Carthag. III, tit. 27, c. 14.
 Non oportere ex omni gradu usque ad minimum clericum tabernas intrare. Conc. Laod. tit. 24, c. 7.
@@ -327,7 +326,7 @@ Clerici si solidum praestiterint sine usura recipiant. Conc. Tarrac. tit. 3, c. 
 Non liceat clericis foenerari. Conc. Carthag. I, tit. 13, c. 12.
 
 
-[0031B] {#pl.84.0031b}
+[31B] {#pl.84.31b}
 Clerici foeneratores excommunicentur. Conc. Arelat. I, tit. 12, c. 21.
 Clerici usuram non accipiant. Conc. Arelat. II, tit. 14, c. 22.
 Clerici emendi vilius, vel vendendi 9 charius non permittantur. Conc. Tarrac. tit. 2, c. 39.
@@ -338,7 +337,7 @@ Ut nullus clericorum negotiationes inhonestas vel turpia lucra sectetur. Decretu
 Ut clericus nec alieno nec suo nomine foenus exerceat. Epistola Leonis ad episcopos per Campaniam. 64, tit. 4.
 
 
-[0031C] {#pl.84.0031c}
+[31C] {#pl.84.31c}
 Quod non oporteat episcopos, clericos aut monachos praedia saecularia suscipere. Conc. Chalced. tit. 3, c. 11.
 Clerici actus saecularium vel procurationes non suscipiant. Conc. Carthag., I, tit. 6, c. 12.
 Laici clericos actores vel ratiocinatores sibi non constituant. Conc. eod. tit. 9, c. 12.
@@ -350,7 +349,7 @@ De his qui altari serviunt ut a sanguine abstineant. Conc. Ilerd. tit. 1, c. 44.
 De clericis et monachis non manentibus in suo proposito. Conc. Chalced. tit. 7, c. 11.
 
 
-[0031D] {#pl.84.0031d}
+[31D] {#pl.84.31d}
 De ministris ne in secretarium ingrediantur. Conc. Agath. tit. 66, c. 30.
 
 ### TITULUS XIV. De honore clericorum et laicorum fidelium.
@@ -366,7 +365,7 @@ Quod in ordinationibus crimina vel vitia non bene credantur auferri. Epistola In
 ### TITULUS XVI. Ne clerici per impositionem manus poenitentiam accipiant.
 
 
-[0032A] {#pl.84.0032a}
+[32A] {#pl.84.32a}
 TITULUS XVI. Ne clerici per impositionem manus poenitentiam accipiant.
 De clericis ut poenitentiam per impositionem manus sacerdotis non accipiant, nec laicus post poenitentiam clericus fiat. Epistola Siricii ad Eumerium. 3, tit. 14.
 Quod presbyter aut diaconus, si in aliquo crimine lapsi fuerint, non possunt per manus impositionem poenitentiae remedium consequi. Epistola Leonis ad Rusticum. 66, tit. 2.
@@ -377,7 +376,7 @@ TITULUS XVII. De religiosis utriusque sexus comprobandis, sive de religiosis vag
 De his qui in parva aetate coram parentibus religionis habitum tenuerint. Conc. Tolet. X, tit. 6, c. 55.
 
 
-[0032B] {#pl.84.0032b}
+[32B] {#pl.84.32b}
 De religiosis vagis qui nec inter clericos nec inter monachos habentur. Conc. Tolet. IV, tit 53, c. 49.
 De reclusis honestis sive vagis. Conc. Tolet. VII, tit. 5, c. 52.
 
@@ -392,7 +391,7 @@ Qualiter ostiarii ordinentur. Conc. Carthag. IV, tit. 9, c. 15.
 Non oportere ministros id est ostiarios secretarium ingredi aut vasa dominica tangere. Conc. Laod. tit. 21, c. 7.
 
 
-[0032C] {#pl.84.0032c}
+[32C] {#pl.84.32c}
 Ostiarii tabernas non intrent. Conc. eodem. tit. 24, c. 7.
 Ministros id est ostiarios ab ostiis et ab oratione non debere deesse. Conc. eodem. tit. 43, c. 7.
 Poenitens, si necessitas cogat, ostiarius aut lector fiat, vel de quibus poenitentibus dicit. Conc. Tolet. I, tit. 2, c. 46.
@@ -404,7 +403,7 @@ Qualiter lectores ordinentur. Conc. Carthag. IV, tit. 8, c. 15.
 Quod clericorum nomen etiam lectores, psalmistae et ostiarii retineant. Conc. Carthag. IV, tit. 8, 9, et 10, c. 15.
 
 
-[0032D] {#pl.84.0032d}
+[32D] {#pl.84.32d}
 Lectores orario non utantur. Conc. Laod. tit. 22, c. 7.
 Quod lectores neque in habitu secularium psallere neque granos dimittere permittantur. Conc. Brac. I, tit. 11, c. 63.
 Quod lectores contingere altaris vasa prohibeantur. Conc. Brac. I, tit. 10, c. 63.
@@ -415,7 +414,7 @@ Poenitens, si usus exegerit, inter lectores deputetur, In excerptis Martini tit.
 Non ascendat in pulpitum nisi lector. In eisdem, tit. 45, c. 64.
 
 
-[0033A] {#pl.84.0033a}
+[33A] {#pl.84.33a}
 Si lector bigamus sit aut viduam ducat, non amplius quam subdiaconus fiat. In iisdem, tit. 43, c. 64.
 
 ### TITULUS XXI. De exorcistis.
@@ -433,7 +432,7 @@ Acolythus tabernas non ingrediatur. Conc. Laod. tit. 24, c. 7.
 TITULUS XXIII. De subdiaconibus.
 
 
-[0033B] {#pl.84.0033b}
+[33B] {#pl.84.33b}
 Qualiter subdiacones fiant. Conc. Carthag. IV, tit. 5, c. 15.
 Si probati viri conjugia duplicaverint non plus quam subdiacones fiant. Conc. Arausic. tit. 25, c. 22.
 Qui post lavacrum moechati sunt subdiacones non erunt. Conc. Eliber. tit. 30, c. 38.
@@ -447,7 +446,7 @@ Non liceat ministeria tangere nisi subdiaconum aut acolytum. In excerptis Martin
 TITULUS XXIV. De quibus ordinandi diacones non sint.
 
 
-[0033C] {#pl.84.0033c}
+[33C] {#pl.84.33c}
 Neophytus diaconus aut presbyter non erit. Conc. Arelat. II, tit. 1, c. 22.
 Neophyti sive laici diacones vel sacerdotes non erunt quod etiam cum obtestatione nominis divini decernitur. Epistola Siricii ad diversos, 5, tit. 3.
 Bigami ac poenitentes et repudiatarum mariti diacones non erunt. Conc. Arelat. III, tit. 3, c. 23.
@@ -460,7 +459,7 @@ De eo qui post baptismum milita verit ut ad diaconium non promoveatur. Conc. Tol
 ### TITULUS XXV. De electione et conjugiis diaconorum.
 
 
-[0033D] {#pl.84.0033d}
+[33D] {#pl.84.33d}
 TITULUS XXV. De electione et conjugiis diaconorum.
 Non licere populis ministros altaris eligere. Conc. Laod. tit. 13, c. 7.
 De his qui ad diaconium eliguntur inter conjugia. In excerptis Martini, tit. 39, c. 64.
@@ -474,7 +473,7 @@ De numero annorum quo sacerdotes et levitae ordinentur. Conc. Tolet. IV, tit. 30
 Ut laicus ante annum conversionis diaconus non fiat. Conc. Arelat. III, tit. 2, c. 23.
 
 
-[0034A] {#pl.84.0034a}
+[34A] {#pl.84.34a}
 De ordinatione diaconi vel totius ordinis, ut in die dominico celebretur, et ut ordinans et ordinandus sabbato jejunent. Epistola Leonis ad Dioscorum, 72, tit. 1.
 De ordinatione totius ordinis, quibus mensibus et temporibus fiat: nec quemlibet cujuscunque utilitatis causa his praeferre qui ante ipsos ordinati sunt. Decretum Gelasii generale, 82, tit. 13.
 
@@ -486,7 +485,7 @@ De obedientia diaconorum erga presbyteros. Conc. Carthag. IV, tit. 37, c. 15.
 Ut diaconus nihil sine presbytero suo agat. Conc. Arelat. I, tit. 18, c. 21.
 
 
-[0034B] {#pl.84.0034b}
+[34B] {#pl.84.34b}
 Diaconus tabernas non ingrediatur. Conc. Laod. tit. 24, c. 7.
 Ut episcopus, presbyter vel diaconus canibus ad venandum et accipitribus non utantur. Conc. Agath. tit. 55, c. 30.
 Quod diaconibus nec offerre nec presbyteris corpus Christi tradere nec ante eos communicare vel sedere sit licitum. Conc. Nic. tit. 14, c. 1.
@@ -497,7 +496,7 @@ Diaconus eucharistiam praesente vel jubente presbytero pro necessitate populis d
 Diaconus presbytero jubente sedeat. Conc. eodem, tit. 39, c. 15.
 
 
-[0034C] {#pl.84.0034c}
+[34C] {#pl.84.34c}
 Diaconus coram presbytero interrogatus loquatur. Conc. eodem, tit. 40, c. 15.
 De levitis ne sine jussu presbyteri sedeant. Conc. Agath. tit. 65, c. 30.
 Quod non liceat diaconum non jussum sedere. Conc. Bracar. II, tit. 40, c. 64.
@@ -509,7 +508,7 @@ Ut diacones mensuram propriam juxta patrum decreta custodiant, nec baptizent nis
 Diacones tantum septem erunt quamvis in magna civitate. Conc. Neocaesar. tit. 14, c. 3.
 
 
-[0034D] {#pl.84.0034d}
+[34D] {#pl.84.34d}
 Quod diaconi nec in presbyterio sedere possint, nec sacri corporis propagationem jus habeant exercendi. Decretum Gelasii generale, 82, tit. 10.
 
 ### TITULUS XXVIII. De ordinatione diaconorum.
@@ -524,7 +523,7 @@ De neophytis presbyter non ordinetur. Conc. Arelat. II, tit. 1, c. 22.
 Neophyti sive laici presbyteri non erunt. Epistola Siricii per diversos, 5, tit. 3.
 
 
-[0035A] {#pl.84.0035a}
+[35A] {#pl.84.35a}
 Digami poenitentes vel repudiatarum mariti presbyteri non sint. Conc. Arelat. III, tit. 3, c. 33.
 De bigamis ad presbyterium vel diaconatum non promovendis. Conc. Hispal. II, tit. 4, c. 67.
 Digamus aut viduae maritus presbyter non erit. Decretum Hilarii, 74, tit. 2.
@@ -536,7 +535,7 @@ Quod non debeant sacerdotes aut clerici amicti palleis vel impraecincti lumbis i
 Quod parochitani presbyteri cum ordinantur officiale libellum debeant dare, et iidem presbyteri in litaniis sint de officio requirendi. Conc. Tolet. IV, tit. 26, c. 49.
 
 
-[0035B] {#pl.84.0035b}
+[35B] {#pl.84.35b}
 De his quae prohibentur presbyteri in ecclesiasticis sacramentis agere. Conc. Hispal. II, tit. 7, c. 67.
 De professione presbyterorum vel diaconorum episcopo facienda, cum in parochiis ordinantur. Conc. Tolet. IV, tit. 27, c. 49.
 Non licere presbyteris contempto episcopo semote populos colligere et altare erigere. Conc. Antioch. tit. 5, c. 6.
@@ -547,7 +546,7 @@ Chrisma et benedictio puellarum et reconciliatio poenitentium a presbyteris non 
 Presbyter poenitentem jussus ab episcopo suo reconciliet. Conc. Carthag. II, tit. 4, c. 13.
 
 
-[0035C] {#pl.84.0035c}
+[35C] {#pl.84.35c}
 Quomodo presbyter absente episcopo ob necessitatem reconciliet poenitentem. Conc. Carthag. III, tit. 32, c. 14.
 Ut presbyter et benedicat et confirmet neophytum. Conc. Regien. tit. 4, c. 26.
 Ut presbyter inconsulto episcopo virginem non consecret, et chrisma nunquam conficiat. Conc. Carthag. III, tit. 36, c. 14.
@@ -558,7 +557,7 @@ Non licere presbyterum praesente episcopo chrismare. In excerptis Martini, tit. 
 Non oportet presbyterum ante ingressum episcopi ingredi et sedere in tribunali. Conc. Laod. tit. 56, c. 7.
 
 
-[0035D] {#pl.84.0035d}
+[35D] {#pl.84.35d}
 Non licet presbytero ante episcopum in baptisterium introire. Conc. Bracar. II, tit. 53, c. 64.
 De baptizatis ut nihil accipiat clerus. Conc. Eliber. tit. 48, c. 38.
 Ut de baptizatis nullus accipiat praemium. Conc. Bracar. II, tit. 53, c. 64.
@@ -569,7 +568,7 @@ Ut nullus minister sine chrismate proficiscatur. Conc. Araus. tit. 2, c. 27.
 Si diaconus vel presbyter capitale crimen admiserit. Conc. Aurelianen. tit. 6, c. 31.
 
 
-[0036A] {#pl.84.0036a}
+[36A] {#pl.84.36a}
 Si presbyter aut diaconus de ministerio ecclesiae aliquid vendiderint. Conc. Bracar. II, tit. 17, c 64.
 Si presbyteri parochitani aut per se aut per sacristas suos accipiat chrisma. Conc. Carthag. IV, tit. 36, c. 15.
 Ut ab alterius episcopo chrisma nullus accipiat. Conc. Vasense I, tit. 3, c. 28.
@@ -581,7 +580,7 @@ Qualiter presbyteri ordinentur. Conc. Carthag. IV, tit. 3, c. 15.
 Presbyter non ordinetur nisi omnes fideles sint qui cum eo sunt. Conc. Carthag. III, tit. 18, c. 14.
 
 
-[0036B] {#pl.84.0036b}
+[36B] {#pl.84.36b}
 Qualiter conjugati ad sacerdotium promoveantur. Conc. Arelat. II, tit. 2, c. 22.
 Laicus ante annum conversionis presbyter non fiat. Conc. Arelat. III, tit. 2, c. 23.
 Laicus presbyter non ordinetur nisi per gradus ecclesiasticos transierit. Conc. Bracar. I, tit. 20, c. 63.
@@ -592,7 +591,7 @@ Ante triginta annos presbyter non ordinetur. In excerptis Martini, tit. 20, c. 6
 Ut ordinatio presbyteri sabbato vespere celebretur. Epistola Leonis ad Dioscorum, tit. 1, c. 72.
 
 
-[0036C] {#pl.84.0036c}
+[36C] {#pl.84.36c}
 De ordinatione totius ordinis quibus mensibus et temporibus fiat. Decretum Gelasii generale, 82, tit. 4.
 
 ### TITULUS XXXII. De honore sacerdotum et non contemnendis oblationibus eorum.
@@ -608,7 +607,7 @@ De haereticis et schismaticis episcopis si ad catholicam fidem venerint quid obs
 ### TITULUS XXXIV. De quibus episcopi ordinandi non sunt.
 
 
-[0036D] {#pl.84.0036d}
+[36D] {#pl.84.36d}
 TITULUS XXXIV. De quibus episcopi ordinandi non sunt.
 De his qui post baptisma statim episcopi fiunt vel si praecedenti tempore mortale peccatum habent. Conc. Nic. tit. 2, c. 1.
 Ex laico episcopus non ordinetur. Conc. Sardic. tit. 13, c. 5.
@@ -619,7 +618,7 @@ De Aggaro et Tiberiano qui ex laicis fuerunt ordinati. Epistola Leonis ad Africa
 Ex poenitentibus quamvis bonis episcopus non sit. Conc. Carthag. IV, tit. 1, c. 15.
 
 
-[0037A] {#pl.84.0037a}
+[37A] {#pl.84.37a}
 Digami, poenitentes et repudiatarum mariti episcopi non sint. Conc. Arelat. III, tit. 3, c. 33.
 Viduarum mariti vel habentes numerosa conjugia episcopi non sint. Quaerenda etiam dignitas natalium et morum. Epistola Leonis ad universos, 64, tit. 2.
 Digami vel corruptae sive viduae mariti episcopi non sint. Decretum Hilarii, 74, tit. 2.
@@ -629,7 +628,7 @@ Illicitae personae ad episcopatum vel ad ullum honorem promovendae non erunt. Ep
 Poenitentes et inscii litterarum sive defectu membrorum vel decisione aliquid minus habentes, episcopi non sint. Decretum Hilarii, 74, tit. 3.
 
 
-[0037B] {#pl.84.0037b}
+[37B] {#pl.84.37b}
 Non habeantur episcopi quos nec clericus elegit nec populus exquisivit. Epistola Leonis ad Rusticum, 66, tit. 1.
 Nullus invitis ordinetur episcopus. Epistola Leonis ad Anastasium, 67, tit. 4.
 Quod nolentibus clericis vel populis nemo debeat episcopus ordinari. Epistola Coelestini ad episcopos Galliae, 34, tit. 5.
@@ -639,7 +638,7 @@ De ordinatione episcopi ac de omnibus personis de quibus episcopi ordinandi non 
 Quod ab illicitis sit ordinationibus abstinendum et nullus de prohibitis personis episcopus ordinetur. Epistola Coelestini ad episcopos Galliae, 34, tit. 6.
 
 
-[0037C] {#pl.84.0037c}
+[37C] {#pl.84.37c}
 Ut unaquaeque provincia suo metropolitano contenta sit, et quod extranei et ignoti ac peregrini clerici non sint in aliorum ecclesiam ordinandi. Epistola Bonifacii ad Hilarium, 32.
 Ut nullus contra ordinem efficiatur episcopus. Epistola Innocentii ad Aurelium ex integro, 17.
 Quod non oporteat contemptis clericis ecclesiarum de laicis episcopos ordinari. Epistola Coelestini per Apuliam, 35, tit. 2.
@@ -651,7 +650,7 @@ De chorepiscopis vel quid possint. Conc. Ancyr. tit. 13, c. 2.
 Epistolas formatas soli chorepiscopi faciant. Conc. Antiochen. tit. 8, c. 6.
 
 
-[0037D] {#pl.84.0037d}
+[37D] {#pl.84.37d}
 De chorepiscopis et potestate eorum. In quo supra, tit. 10.
 
 ### TITULUS XXXVI. De electione, temporibus et gradibus episcoporum.
@@ -664,7 +663,7 @@ Si in electione episcopi contentio sit, obtineat sententia plurimorum: et de pri
 Ut episcopus ante triginta annos non ordinetur. Conc. Arelat. III, tit. 1, c. 23.
 
 
-[0038A] {#pl.84.0038a}
+[38A] {#pl.84.38a}
 Qua aetate episcopus vel presbyter ordinetur. Conc. Agath. tit. 17 c. 30.
 Ut laicus ante annum conversionis episcopus non ordinetur. Conc. Arelat. III, tit. 2, c. 23.
 Ex laico nisi statuta tempora et officia transierit non fiat episcopus. Conc. Bracar. I, tit. 20, c. 63.
@@ -677,7 +676,7 @@ Quod per gradus ecclesiasticos ad episcopatus debeat officium perveniri, et quod
 ### TITULUS XXXVII. Ne per praemium ordinentur episcopi.
 
 
-[0038B] {#pl.84.0038b}
+[38B] {#pl.84.38b}
 TITULUS XXXVII. Ne per praemium ordinentur episcopi.
 De monachis vel laicis per praemium ordinatis ut cum ordinatoribus Simonis crimen incurrant. Decretum Gelasii generale, 82, tit. 26.
 Non oportere omnino per pecunias ordinare vel ullum clericum vel ullum officium in ecclesiae domo ex omni ordine et persona. Conc. Chalced. tit. 2, c. 11.
@@ -689,7 +688,7 @@ De damnatione clericorum per pecuniam ecclesiasticos gradus adsequentium. Conc. 
 TITULUS XXXVIII. Ne per ambitum ordinentur episcopi, et in una ecclesia duobus episcopis non habendis neque duas cathedras ab uno episcopo obtinendas.
 
 
-[0038C] {#pl.84.0038c}
+[38C] {#pl.84.38c}
 Nullus per ambitum ad episcopatum accedat. Epistola Symmachi ad Caesarium, 85, tit. 5.
 Per ambitum nullus ordinetur episcopus. Epistola Bonifacii ad Honorium Augustum ex integro, 30.
 Si denuo Romae episcopi duo ordinati fuerint, ambo repellantur. Rescriptum Honorii Augusti ad Bonifacium ex integro, pag. 39.
@@ -697,7 +696,7 @@ Ut in una ecclesia duo episcopi non habeantur, vel de his qui illicite ordinati 
 Ubi gratulatur de fide imperatoris quae in Chalcedonensi concilio gesta est, et de Anatolio qui Alexandrinam et Antiochenam ecclesias contra instituta Nicaena per ambitum sibimet voluit subjugari. Epistola Leonis ad Marcianum Augustum ex integro, 55.
 
 
-[0038D] {#pl.84.0038d}
+[38D] {#pl.84.38d}
 Ubi Anatolium Constantinopolitanum episcopum de fide in Chalcedonensi concilio laudat, quem deinde arguit quod contra Nicaenam synodum, Alexandrinam atque Antiochenam ecclesias sibimet subdere voluisset. Epistola Leonis ad Anatolium ex integro, 55.
 
 ### TITULUS XXXIX. Ne sine metropolitano ordinentur episcopi.
@@ -709,7 +708,7 @@ Sine consilio metropolitani nullus ordinetur episcopus. Conc. Carthag. II, tit. 
 Absque metropolitano nullus ordinetur episcopus, et de morientis exequiarum diebus. Conc. Reg. tit. 6, c. 26.
 
 
-[0039A] {#pl.84.0039a}
+[39A] {#pl.84.39a}
 Ne extra conscientiam metropolitani nec ab uno episcopo ordinandum episcopum. Epistola Innocentii ad Victoricum, 7, tit. I.
 Nemo comtempto metropolitano episcopus ordinetur, et de robore Nicaeni concilii. Epistola Bonifacii ad Hilarium Narbonensem ex integro, 32.
 Non esse episcopum sine metropolitano ordinandum, Conc. Arelat. II, tit. 6, c. 22.
@@ -721,7 +720,7 @@ Qui in metropolitana civitate non ordinatur episcopus post duos menses praesenta
 ### TITULUS XL. Ne a duobus episcopis ordinetur episcopus.
 
 
-[0039B] {#pl.84.0039b}
+[39B] {#pl.84.39b}
 TITULUS XL. Ne a duobus episcopis ordinetur episcopus.
 Ut non praesumant duo episcopi ordinare episcopum. Conc. Carthag. III, tit. 39, c. 14.
 Ut non habeatur episcopus a duobus episcopis ordinatus. Conc. Regiens. tit. I, c. 26.
@@ -733,7 +732,7 @@ Ut sine tribus episcopis non ordinetur episcopus. Conc. Arelat. I, tit. 20, c. 2
 ### TITULUS XLI. De episcopis, petentibus populis, ordinandis.
 
 
-[0039C] {#pl.84.0039c}
+[39C] {#pl.84.39c}
 TITULUS XLI. De episcopis, petentibus populis, ordinandis.
 De episcopis petentibus populis ordinandis et ne in vili vel parvo loco ordinentur. Conc. Sardic. tit. 6, c. 5.
 Episcopos in villis et in vicis non ordinandos, nec presbyteros sine episcopo aliquid acturos. Conc. Laod. tit. 57, c. 7.
@@ -745,7 +744,7 @@ De contemptore episcopo, si nolit agere sacerdotium. In excerptis Martini, tit. 
 De seditioso episcopo si parochiam in qua ordinatus est non accipiat sed aliam quaerat. In excerptis Martini, tit. 12, c. 64.
 
 
-[0039D] {#pl.84.0039d}
+[39D] {#pl.84.39d}
 Dc episcopo per necessitatem vacante. In excerptis Martini, tit. 10, c. 64.
 
 ### TITULUS XLIII. De episcopis ordinatis et a populo non susceptis.
@@ -760,7 +759,7 @@ De exsequiis morientis episcopi. Conc. Tolet. VII, tit. 3, c. 52.
 Ut episcopus qui sepelierit episcopum curam habeat ecclesiae ipsius. Conc. Regien. tit. 5, c. 26.
 
 
-[0040A] {#pl.84.0040a}
+[40A] {#pl.84.40a}
 Ne extra constitutum ordinem morientis sacerdotis haeredes rem ejus adire praesumant. Conc. Tolet. IX, tit. 7, c. 54.
 Quantum commodum sibi episcopus tollat de ecclesia, cujus tumulaverit sacerdotem. Conc. eodem, tit. 9.
 
@@ -775,7 +774,7 @@ TITULUS XLVI. De non differenda ordinatione episcoporum.
 Post obitum episcopi non diu differri ordinationem alterius ultra tres menses. Conc. Chalc. tit. 25, c. 11.
 
 
-[0040B] {#pl.84.0040b}
+[40B] {#pl.84.40b}
 Ut intercessor nulla seditione retineat mortui cathedram. Conc. Carthag. V, tit. 8, c. 16.
 
 ### TITULUS XLVII. De ordinandis episcopis.
@@ -791,7 +790,7 @@ De omnibus secundum statuta canonum ordinandis. Epistola Hormisdae ad episcopos 
 ### TITULUS XLVIII. De doctrina et regulis episcoporum.
 
 
-[0040C] {#pl.84.0040c}
+[40C] {#pl.84.40c}
 TITULUS XLVIII. De doctrina et regulis episcoporum.
 Ut episcopus antequam ordinetur canones agnoscat. Conc. Carthag. III, tit. 3, c. 14.
 Ut sacerdotes scripturarum sacrarum et canonum cognitionem habeant. Conc. Tolet. IV, tit. 25, c. 49.
@@ -802,7 +801,7 @@ Ut episcopus supellectilem et mensam vilem habeat. Conc. eodem, tit. 15, c. 15.
 Quod lectio in omnibus sacerdotum mensis legi debeat. Conc. Tolet. III, tit. 7, c. 48.
 
 
-[0040D] {#pl.84.0040d}
+[40D] {#pl.84.40d}
 Ut episcopus nullam curam rei familiaris ad se revocet; tantum actioni et doctrinae vacet. Conc. Carthag. IV, tit. 20, c. 15.
 De cura populorum et pauperum quam episcopi sibi impositam noverint. Conc. Tolet. IV, tit. 32, c. 49.
 Ut episcopus pauperes et infirmos tueatur. Conc. Aurel. I, tit. 12, c. 31.
@@ -814,7 +813,7 @@ De sacerdotibus ad gentem extraneam nuntios mittentibus. Conc. Tolet. IV, tit. 3
 Quod omni tempore liceat episcopo chrisma conficere. In excerptis Martini, tit. 51, c. 64.
 
 
-[0041A] {#pl.84.0041a}
+[41A] {#pl.84.41a}
 Pro chrismate episcopus nihil accipiat. Conc. Bracar. II, tit. 4, c. 64.
 Pro consecratione basilicae episcopus nihil exigat. Conc. Bracar. II, tit. 5, c. 64.
 Ut episcopus quolibet loco sedens stare non patiatur presbyterum. Conc. Carthag. IV, tit. 34, c. 15.
@@ -827,7 +826,7 @@ Ut episcopus in ordinatione clericorum commodum nullum accipiat. Conc. Bracar. I
 TITULUS XLIX. De metropolitano.
 
 
-[0041B] {#pl.84.0041b}
+[41B] {#pl.84.41b}
 Ut metropolitanus de episcopo electo ad episcopum primatum tenentem referat, et de metropolitano electo similiter provinciales episcopi referant, et qualiter metropolitanus episcopus ordinetur. Epistola Leonis ad Anastasium, 67, tit. 5.
 De potestate metropolitani sine quo reliquos episcopos et quem sine reliquis episcopis nihil convenit agere, et ad judicium ejus caeterorum episcoporum negotiis deferendis. Conc. Antioch., tit. 9, c. 6.
 De primatu metropolitani sine quo reliquos episcopos et quem sine reliquis episcopis nihil convenit agere. In excerptis Martini, tit. 4, c. 64.
@@ -838,7 +837,7 @@ TITULUS L. De archiepiscoporum primatu.
 De primatu episcoporum Alexandriae, Romae, et Antiochiae, et sine metropolitano episcopum ordinatum omnino cessare. Conc. Nic. tit. 6, c. 1.
 
 
-[0041C] {#pl.84.0041c}
+[41C] {#pl.84.41c}
 De honore episcopi Hierosolymitani. Conc. Nic. VII, c. 1.
 De honore episcopi Antiocheni. Epistola Innocentii ad Bonifacium. 19.
 De primatu episcoporum Alexandriae, Orientis, Antiochiae atque Asiae. Conc. Constantinop. I, tit. 2, c. 8.
@@ -850,7 +849,7 @@ TITULUS LI. De commissa vice apostolicae sedis, aliisque praeceptis.
 Quod Thessalonicenses episcopi vicem apostolicae sedis impleverint, et quod sit correctioni adhibenda dilectio nec pro minimis causis facile exercenda damnatio. Epistola Leonis ad Anastasium. 67, tit. 15, et seqq.
 
 
-[0041D] {#pl.84.0041d}
+[41D] {#pl.84.41d}
 De commissa vice apostolicae sedis. Epistola Simplicii ad Zenonem Hispalensem ex integro. 77.
 De directis institutis et vice commissa. Epistola Hormisdae ad Joannem Illicitanae ecclesiae episcopum ex integro. 89.
 Ut contra haereticos libentius, et majori intendat auctoritate; ac personam suam jubet induere. Epistola Hormisdae ad Epiphanium ex integro. 93.
@@ -861,7 +860,7 @@ TITULUS LII. De clericis contra interdictum ordinatis vel filios generantibus.
 Contra interdictum ordinati vel inhonore filios generantes clerici honore et ordine privabuntur. Conc. Taurit. tit. 7, c. 25.
 
 
-[0042A] {#pl.84.0042a}
+[42A] {#pl.84.42a}
 Contra canones ordinati clerici deponantur. Conc. Ilerd. tit. 12, c. 44.
 Ut quicunque contra vetita ordinati fuerint cum ordinatoribus suis deponantur. De commemoratione Nicaeni concilii. Epistola Innocentii ad universos in Tolosa. 27, tit. 3.
 Ut hi qui contra interdictum ordinaverint excommunicentur. Conc. Arelat. III, tit. 3, c. 23.
@@ -874,7 +873,7 @@ Id ipsum de diaconibus. In quo supra tit. 10, c. 3.
 Si presbyter aut diaconus post ordinationem peccasse convincitur quod ante peccaverit, similiter et de caeteris clericis. In excerptis Martini, tit. 25, c. 64.
 
 
-[0042B] {#pl.84.0042b}
+[42B] {#pl.84.42b}
 De diaconibus si ante honorem peccasse probantur. Conc. Eliber. tit. 76, c. 88.
 Si sacerdos vel levita de se crimen confiteantur. Conc. Valent. tit. 4, c. 24.
 Si presbyter aut diaconus crimen capitale commiserit, simul et ab officio et communione pellatur. Conc. Aurel. I, tit. 6, c. 31.
@@ -885,7 +884,7 @@ TITULUS LIV. De castimonia totius ordinis clericorum ac de sponte professis.
 De castimonia ministrorum et sacerdotum. Conc. Tolet. IV, tit. 21, c. 49.
 
 
-[0042C] {#pl.84.0042c}
+[42C] {#pl.84.42c}
 Ut episcopus in conclavi suo idoneum testimonium habeat. Conc. Tolet. IV, tit. 22, c. 49.
 Ut presbyteri vel diaconi similiter vitae suae habeant testes. Conc. eodem. tit. 23, c. 49.
 Ut castitas a sacerdotibus et levitis custodiatur. Conc. Carthag. II, tit. 2, c. 13.
@@ -898,7 +897,7 @@ Ne clerici viduarum familiaritati socientur. Conc. Carthag. IV, tit. 102, c. 15.
 Ut etiam ad proprias sanguinis sui clerici cum testimonio vadant. Conc. Tarracon. tit. 1, c. 39.
 
 
-[0042D] {#pl.84.0042d}
+[42D] {#pl.84.42d}
 De clericis et ostiariis qui adulteris mulieribus admiscentur, ut projiciantur. Conc. eodem tit. 9, c. 39.
 De clericis cum quibus mulieres habitant. Conc. Hispal. I, tit. 3, c. 66.
 
@@ -912,7 +911,7 @@ De presbyteris et diaconibus si post ordinationem filios genuerint. Conc. Tolet.
 Ut episcopis, presbyteris et diaconibus ex haeresi venientibus uxoribus misceri non liceat, vel quod hi qui semper catholici fuerint in cellulis cum mulieribus extraneis non morentur; inventae autem mulieres ab episcopis venundentur. Conc. Tolet. III, tit. 5, c. 48.
 
 
-[0043A] {#pl.84.0043a}
+[43A] {#pl.84.43a}
 De clericis incontinentibus et indictione castimoniae. Epistola Siricii ad Eumerium. 3, tit. 7.
 Ut sacerdotes et levitae cum uxoribus coire non debeant, sed omnino sint casti. Epistola Innocentii ad Victoricum. 7, tit. 9.
 De incontinentia sacerdotum et levitarum. Epistola Innocentii ad Exuperium. 8, tit. 1.
@@ -921,7 +920,7 @@ De sacerdotibus et ministris quod cessare debeant ab opere conjugali, non tamen 
 Quod subdiaconibus et deinceps majoris ordinis clericis carnale conjugium denegetur. Epistola Leonis ad Anastasium. 67, tit. 3.
 
 
-[0043B] {#pl.84.0043b}
+[43B] {#pl.84.43b}
 Ut si qui ex conjugibus ordinati sunt sine testimonio. Conc. Gerund. tit. 6, c. 40.
 
 ### TITULUS LVI. Ne mulieres commorentur in unum cum clericis.
@@ -933,7 +932,7 @@ De feminis quae cum clericis habitare possunt. Epistola Siricii ad Eumerium. 3. 
 De subintroductis et adoptivis mulieribus et ut religiosae feminae nullius laici vel alieni familiaritatem habeant. In excerptis Martini, tit. 32, c. 64.
 
 
-[0043C] {#pl.84.0043c}
+[43C] {#pl.84.43c}
 Clericus vel sanctimoniales feminae cum extraneis viris vel feminis non habitent. Conc. Carthag. I, tit. 3, c. 12.
 Cum clericis extraneae feminae non cohabitent. Conc. Carthag. III, tit. 17, c. 14.
 De remotione mulierum a consortio clericorum. Conc. Tolet. IV, tit. 42, c. 49.
@@ -943,7 +942,7 @@ Nullus clericus in cellario vel in secreto quamcunque feminam intromittat. Conc.
 De familiaritate extranearum mulierum. Conc. Aurel. I, tit. 25, c. 31.
 
 
-[0043D] {#pl.84.0043d}
+[43D] {#pl.84.43d}
 Clerici extraneas feminas in domo non habeant. Conc. Eliber. tit. 27, c. 38.
 Clerici qui sine uxoribus ordinantur extraneas mulieres non habeant in domo. Conc. Gerund. tit. 7, c. 40.
 Nullus clericus a subdiaconatu et supra cum extranea habitet muliere. De dispositione etiam operis ancillarum. Conc. Tolet. II, tit. 3, c. 47.
@@ -958,7 +957,7 @@ De concupiscentia non consummata. Conc. Neocaesar. tit. 4, c. 3.
 TITULUS LVIII. De sacerdotibus, cunctisque clericis desertoribus et non transferendis in alienum locum.
 
 
-[0044A] {#pl.84.0044a}
+[44A] {#pl.84.44a}
 Ut ubi quis primum legerit, ibi permaneat clericus. Conc. Carthag. VI, tit. 15, c. 17.
 Ne quis qualibet necessitate suam relinquat ecclesiam. Conc. Arelat. II, tit. 13, c. 22.
 Ut nullus clericus de episcopo suo recedat, et ad alium se transferat, neque ei communicet, excepto si de haeresi ad ecclesiam se transferat. Conc. Tolet. I, tit. 12, c. 46.
@@ -968,7 +967,7 @@ Ut clericus cujuscunque ordinis alibi transiens excommunicetur. Conc. Arelat. I,
 De clericis desertoribus. In excerptis Martini, tit. 34, c. 64.
 
 
-[0044B] {#pl.84.0044b}
+[44B] {#pl.84.44b}
 Item de clericis desertoribus ut episcopis suis restituantur. Conc. Hispal. II, tit. 3, c. 67.
 Si episcopus, presbyter aut diaconus ab ecclesia vel a civitate in qua ordinati sunt abscesserint. Conc. Nic. tit. 15, c. 1.
 De vagis et inobedientibus clericis, ministris et sacerdotibus. Conc. Vallet. tit. 5, c. 45.
@@ -978,7 +977,7 @@ De sacerdotibus qui ecclesias suas derelinquunt et ad alias ecclesias migrant. E
 De Anatolio episcopo qui Antiochenam et Alexandrinam ecclesiam usurpare tentavit. Epistola Leonis ad Marcianum. 55.
 
 
-[0044C] {#pl.84.0044c}
+[44C] {#pl.84.44c}
 De quo supra. Epistola ejusdem ad eumdem Anatolium. 56.
 Non invitati episcopi ultra dioeceses suas non accedant. Conc. Constantinopolit. I, tit. 3, c. 8.
 De eo qui per ambitionem de inferiori civitate ad majorem transiens vult agere clericatum. In excerptis Martini, tit. 5, c. 64.
@@ -990,7 +989,7 @@ Episcopum non debere ad aliam civitatem transferri. Conc. Sardic. tit. 1, c. 5.
 Ut nullus episcoporum relicta propria ecclesia ad aliam transeat, ubi et natale suum Romae episcopi faciunt. Epistola Hilarii ad Ascanium. 75, tit. 2.
 
 
-[0044D] {#pl.84.0044d}
+[44D] {#pl.84.44d}
 Ut Ireneus remotus a Barcinonensi ad propriam revertatur. Epistola Hilarii ad Ascanium. 75, tit. 3.
 De damnatione Irenei si ad suam ecclesiam non revertatur. Epistola Hilarii ad Ascanium. 75, tit. 5.
 De remotione Irenei; et quod indebite ordinati episcopi propter necessitatem vel indulgentiam stare possint; et ne in una ecclesia duo episcopi permittantur. Epistola Hilarii ad Ascanium. 76.
@@ -1000,7 +999,7 @@ Ut si quis episcopus suam deserens civitatem majorem sedem ambitus causa petieri
 De episcopis in aliena provincia possessiones habentibus. Conc. Sardic. tit. 15, c. 5.
 
 
-[0045A] {#pl.84.0045a}
+[45A] {#pl.84.45a}
 De episcopis qui non in possessione sua, sed in aliena dioecesi basilicam construunt. Conc. Arausic. tit. 10, c. 27.
 Non licere fieri translationes episcoporum. Conc. Carthag. III, tit. 38, c. 14.
 Ut episcopus in aliena provincia non immoretur, licet sit eruditior. Conc. Sardic. tit. 14, c. 5.
@@ -1011,7 +1010,7 @@ Non licere episcopis ad aliam transire provinciam et ibi clericos ordinare. Conc
 De episcopis qui in aliena provincia ordinationes facere praesumunt. In excerptis Martini, tit. 7, c. 64.
 
 
-[0045B] {#pl.84.0045b}
+[45B] {#pl.84.45b}
 Si quis susceperit ecclesiae propriae desertorem, et ad aliquam provexerit dignitatem, subjaceat sententiae quam canones praefixerunt. Decretum Gelasii generale. 82, tit. 25.
 
 ### TITULUS LIX. De sacerdotibus et clericis legitime transferendis.
@@ -1024,7 +1023,7 @@ TITULUS LX. Quod nulli liceat alienum clericum sive monachum laicum vel civem li
 Ut clericum alienum sine consensu episcopi sui in alienam ecclesiam non liceat ordinare. Conc. Nic. tit. 17, c. 1.
 
 
-[0045C] {#pl.84.0045c}
+[45C] {#pl.84.45c}
 Non licere episcopo alterius clericum in sua ecclesia ordinare. Conc. Sardic. tit. 18, c. 5.
 Item de quo supra. Conc. eodem, tit. 19.
 Non licere episcopis in aliena provincia clericos ordinare. Conc. Antioch. tit. 13, c. 6.
@@ -1035,7 +1034,7 @@ Ut episcopus alienum clericum non retineat, vel ordinet. Conc. Carthag. III, tit
 Ut clericum alienum nullus ordinet, nec sit clericus qui non spoponderit locum ubi sit ordinatus. Conc. Vallet. tit. 6, c. 45.
 
 
-[0046A] {#pl.84.0046a}
+[46A] {#pl.84.46a}
 De clerico qui ad alienam ecclesiam transit, et qui eum susceperit. Conc. Tolet. II, tit. 2, c. 47.
 Ut nullus episcopus clericum alterius ordinare praesumat. Conc. Bracar. I, tit. 8, c. 63.
 De clericis desertoribus. Conc. Hispal. II, tit. 3, c. 67.
@@ -1047,7 +1046,7 @@ Ut qui clericum alienum defendere nititur a communione privetur. Conc. Arelat. I
 De his qui praesumpserint clericum alienum ordinare. Conc. Araus. tit. 8, c. 27.
 
 
-[0046B] {#pl.84.0046b}
+[46B] {#pl.84.46b}
 Non ambiant sibimet episcopi vindicare clericos potestatis alienae. Decretum Gelasii generale 82. tit. 16.
 De non recipiendis clericis vagis et de informanda ordinatione ejus qui sine consensu episcopi ab alio episcopo ordinatus est. In excerptis Martini, tit. 33, c. 64.
 Ut clericus sive laicus in alterius ecclesia non ordinetur. Conc. Carthag. I, tit. 5, c. 12.
@@ -1057,7 +1056,7 @@ Si episcopus servum alterius clericum fecerit, et diaconum vel presbyterum ordin
 Ut nullus episcopus servum alterius ad officium clericatus promoveat. Epistola Leonis ad universos episcopos per Campaniam. 64, tit. 1.
 
 
-[0046C] {#pl.84.0046c}
+[46C] {#pl.84.46c}
 Ut nullus servum alienum absque consensu domini sui in monasterio suscipiat. Conc. Chalced. tit. 4, c. 11.
 Non debere servum occasione religionis contemnere dominum suum. Conc. Gangren. tit. 3, c. 4.
 De non docendis servis alienis contemnere dominum suum. In excerptis Martini, tit. 42, c. 64.
@@ -1070,32 +1069,32 @@ LIBER SECUNDUS. DE INSTITUTIONIBUS MONASTERIORUM ET MONACHORUM, ATQUE ORDINIBUS 
 ### VERSIFICATIO UBI LOQUITUR CODICI RESPONDENTI LECTOR.
 
 
-[0045] {#pl.84.0045}
+[45] {#pl.84.45}
 VERSIFICATIO UBI LOQUITUR CODICI RESPONDENTI LECTOR.
 I. Postquam sanctifico missos de cespite flores Magnopere sacros distinximus ordine campos, Quo nunc ire jubes, aut quo me tramite mittis?
 
 
-[0045D] {#pl.84.0045d}
+[45D] {#pl.84.45d}
 R. Est bene quod praefixa tenent loca sacra ministri: Ast nunc virgineam solers dispone cohortem, Astringe viduam, poenitens det corde dolorem, Nec lasciva suis rideat in motibus illa Quae adhuc deliciis pollens est mortua vivens.
 
 
-[0046D] {#pl.84.0046d}
+[46D] {#pl.84.46d}
 I. Nisu toto, si dominus vult, ibimus illic Quo nos magna jubet oris sententia vestri.
 
 ### TITULUS I. De monasteriis virorum et ordinibus eorum.
 TITULUS I. De monasteriis virorum et ordinibus eorum.
 
 
-[0045D] {#pl.84.0045d}
+[45D] {#pl.84.45d.2}
 De monasteriis non convellendis. Conc. Hispal. II, tit. 10. c. 67.
 Cellulae vel congregationes novae absque episcopi notitia non construantur. Conc. Agath. tit. 58, c. 30.
 
 
-[0046D] {#pl.84.0046d}
+[46D] {#pl.84.46d.2}
 Monasterium inconsulto episcopo nullus aedificet. Monachi si evagantur reducantur, et si necesse sit cum voluntate abbatis de monacho clericus fiat. Conc. Agath. tit. 27, c. 30.
 
 
-[0047A] {#pl.84.0047a}
+[47A] {#pl.84.47a}
 Ut episcopo liceat unam de parochitanis ecclesiis monasterium facere, et conferre quod voluerit de rebus ecclesiae. Conc. Tolet. III, tit. 4, c. 48.
 Si episcopus monasterium faciat vel parochitanam ecclesiam ditet, quantam partem de rebus ecclesiae conferat. Conc. Tolet. IX, tit. 4, c. 54.
 Monachus sine permissione episcopi vel abbatis cellulam sibi non construat. Conc. Aurel. I, tit. 18, c. 31.
@@ -1104,7 +1103,7 @@ De discretione potestatis episcoporum quam in monasteriis habere possunt. Conc. 
 Abbates in potestate episcopi sint: de monachis etiam vagis, et non suscipiendo alieno monacho. Conc. Aurel. I, tit. 15, c. 31.
 
 
-[0047B] {#pl.84.0047b}
+[47B] {#pl.84.47b}
 De clericis, monachis, vel laicis qui sunt in ptochiis, monasteriis, atque martyriis, ut in potestate sint uniuscujusque episcopi civitatis. Conc. Chalced. tit. 8, c. 11.
 Unus abbas duobus coenobiis non praeferatur. Conc. Agath. tit. 57, c. 30.
 De honore monachi competente et ut nullus eorum attentet ecclesiastica aut saecularia inquirere negotia, neque monasteria vel oratoria sibi constituere licere. Conc. Chalcedon. tit. 4, c. 11.
@@ -1114,7 +1113,7 @@ De clericis et monachis non manentibus in suo proposito. Conc. Chalced. tit. 7, 
 De monachis vel puellis Deo dicatis quod non liceat eis nuptiis jungi. Conc. eod. tit. 16.
 
 
-[0047C] {#pl.84.0047c}
+[47C] {#pl.84.47c}
 Monachi orarium vel zancas in usu non habeant. Conc. Aurelian. I, tit. 16, c. 31.
 Si monachus uxorem duxerit. Conc. eod. tit. 17.
 De monachis ut clerici ordinentur cum voluntate abbatis, et quae monasterio offeruntur non auferantur, et de basilicis quas laici fecerint. Conc. Ilerd. tit. 3, c. 44.
@@ -1127,7 +1126,7 @@ TITULUS II. De monasteriis feminarum.
 Monasterium puellarum procul a monachis constituendum. Conc. Agath. tit. 28, c. 30.
 
 
-[0047D] {#pl.84.0047d}
+[47D] {#pl.84.47d}
 Ut monasteria virginum a monachis tueantur. Conc. Hispal. II, tit. 11, c. 67.
 
 ### TITULUS III. De custodia sacrarum virginum.
@@ -1142,7 +1141,7 @@ Qualiter virgo sanctimonialis ordinetur. Conc. Carthag. IV, tit. 11, c. 15.
 Virgines ante viginti quinque annos non ordinandas. Conc. Carthag. III, tit. 4, c. 14.
 
 
-[0048A] {#pl.84.0048a}
+[48A] {#pl.84.48a}
 Virgines sanctimoniales ante aetatis annum quadragesimum non velentur. Conc. Agath. tit. 19, c. 30.
 Ante annos quadraginta aetatis sanctimoniales virgines non velentur. Conc. Caesaraug. I, tit. 8, c. 41.
 De diaconissis non ordinandis. Conc. Araus. tit. 26, c. 27.
@@ -1156,7 +1155,7 @@ De virginibus sacris quibus temporibus velentur; ob necessitatem tamen omni temp
 TITULUS VI. De sacris virginibus velatis ac postea corruptis et de corruptoribus earum.
 
 
-[0048B] {#pl.84.0048b}
+[48B] {#pl.84.48b}
 De virginibus sacris velatis si publice vel occulte lapsae fuerint. Epistola Innocentii ad Victoricum. 7, tit. 12.
 De puellis, quae jam consecratae sunt si postea nupserint, et propositi et consecrationis duplex crimen admittunt. Epistola Leonis ad Rusticum. 66, tit. 14.
 De virginibus sacris non velatis si lapsae fuerint. Epistola Innocentii ad Victoricum. 7, tit. 13.
@@ -1166,7 +1165,7 @@ De virginibus Deo sacratis si adulteraverint. Conc. Elibert. tit. 13, c. 38.
 Devota si adulteraverit decem annis poeniteat; si maritum duxerit non permittenda ad poenitentiam nisi maritus decesserit. Conc. Tolet. I, tit. 16, c. 46.
 
 
-[0048C] {#pl.84.0048c}
+[48C] {#pl.84.48c}
 Si devota peccaverit vel maritaverit. In excerptis Martini, tit. 31, c. 64.
 De virginibus sacris quae vim barbaricam pertulerunt, quod non habeant corruptam mentem propter corruptelam corporis violentam, quodque laudabiliores sunt si se incontaminatis non comparent. Epistola Leonis ad episcopos Africanos. 69, tit. 4.
 Ut raptores viduarum aut virginum, vel qui sacris virginibus vi vel sponte nupserint communione priventur. Epistola Symmachi ad Caesarium. 85, tit. 3.
@@ -1176,7 +1175,7 @@ Quod hi qui sacris virginibus se sociant et foedera incesta commiscent, communic
 TITULUS VII. De discretione viduarum ac virginum.
 
 
-[0048D] {#pl.84.0048d}
+[48D] {#pl.84.48d}
 De discretione saecularium et sanctimonialium viduarum ac virginum. Conc. Tolet. IV, tit. 56, c. 49.
 De professione et veste religiosarum viduarum. Conc. Tolet. X, tit. 4, c. 55.
 
@@ -1190,7 +1189,7 @@ De remotis excusationibus viduarum transgressionem sequentium. Conc. Tolet. X, t
 TITULUS IX. De prohibitione ministerii feminarum.
 
 
-[0049A] {#pl.84.0049a}
+[49A] {#pl.84.49a}
 De feminis ut sacris altaribus non ministrent, vel aliquid ex his, quae virorum sunt officiis deputata, praesumant. Decretum Gelasii generale. 82, tit. 28.
 Ut nulla professa vel vidua absente sacerdote in domo sua sacerdotale officium vel lucernam impleat. Conc. Tolet. I, tit. 9, c. 46.
 Non debere mulieres ad altare ingredi. Conc. Laod. tit. 45, c. 7.
@@ -1203,7 +1202,7 @@ Ut mulier baptizare non audeat. Conc. eod. tit. 100.
 TITULUS X. De non velandis viduis.
 
 
-[0049B] {#pl.84.0049b}
+[49B] {#pl.84.49b}
 Viduae non velentur, quia id nec auctoritas divina nec canonum instituit forma. Decretum Gelasii generale. 82, tit. 15.
 Quod viduae ut supra dictum est non velentur, et si professam continentiam proposito mutato calcaverint ipsae pro se Deo rationem reddant. Decretum Gelasii generale. 82, tit. 23.
 
@@ -1214,7 +1213,7 @@ De viduis adolescentulis et infirmis victu Ecclesiae sustentandis. Conc. Carthag
 Ut viduae, quae stipendiis Ecclesiae sustentantur, Ecclesiam meritis et orationibus juvent. In quo supra, tit. 103.
 
 
-[0049C] {#pl.84.0049c}
+[49C] {#pl.84.49c}
 De viduis senioribus quae tanquam ordinatae non suscipiantur. Conc. Laod. tit. 11, c. 7.
 
 ### TITULUS XII. De castimonia monachorum ac virginum.
@@ -1227,7 +1226,7 @@ De monachis et virginibus castitatis propositum non servantibus. Epistola Sirici
 Quod si qui propositum monachi deseruerint, publica sint poenitentiae satisfactione purgandi. Epistola Leonis ad Rusticum. 66, tit. 12.
 
 
-[0049D] {#pl.84.0049d}
+[49D] {#pl.84.49d}
 De viris ac feminis sacris propositum transgredientibus sacrum. Conc. Tolet. VI, tit. 6, c. 51.
 
 ### TITULUS XIII. De viduis moechis.
@@ -1243,7 +1242,7 @@ TITULUS XV. Quid possit poenitentia.
 Quod omni tempore necessitatis et periculi poenitentia et reconciliatio sine mora sit conferenda. Epistola Leonis ad Theodorum Forojuliensem. 70.
 
 
-[0050A] {#pl.84.0050a}
+[50A] {#pl.84.50a}
 Quod Christiano non conveniat in spatio vitae spem indulgentiarum habere. In quo supra.
 
 ### TITULUS XVI. De dilatione poenitentiae et communionis.
@@ -1256,7 +1255,7 @@ De his qui usque ad finem vitae in peccatis perdurant et in exitu communionem pe
 TITULUS XVII. De danda poenitentia et temporibus poenitendi.
 
 
-[0050B] {#pl.84.0050b}
+[50B] {#pl.84.50b}
 In infirmitate conversi manus impositionem accipiant. Conc. Arelat. I, tit. 6, c. 21.
 De his qui apud haereticos poenitentiam acceperunt, qualiter ab Ecclesia recipiantur. Conc. Milevitan. tit. 23, c. 19.
 Juxta peccati differentiam poenitentiae tempora decernantur. Conc. Carthag. III, tit. 31, c. 14.
@@ -1266,7 +1265,7 @@ Poenitentiam desiderantibus clericis non negandam. Conc. Araus. tit. 4, c. 27.
 De his qui subito obmutescunt ut et baptismum et poenitentiam accipiant. Conc. Araus. tit. 12, c. 27.
 
 
-[0050C] {#pl.84.0050c}
+[50C] {#pl.84.50c}
 De his qui mente desipiunt, ut eis quae pietatis sunt conferantur. Conc. eodem, tit. 13.
 Quod qui poenitentiam petit, si obmutuerit, aut indiciis aut testimoniis certis comprobatus quod quaesivit accipiat. Epistola Leonis ad Theodorum Forojuliensem. 70.
 Qualiter majores poenitentiam accipiant, quae minoribus non facile committenda est, et quod viaticum in morte posito nulli sit denegandum. Conc. Agath. tit. 15, c. 30.
@@ -1276,7 +1275,7 @@ De his qui diversorum peccatorum lapsus incurrunt, ut si digne poenituerint comm
 Quod nulli sit ultima poenitentia deneganda. Epist. Coelestini ad episcopos Galliae. 34, tit. 2.
 
 
-[0050D] {#pl.84.0050d}
+[50D] {#pl.84.50d}
 De poenitentia fidelium ut cum ad eam perveniunt confessio eorum non publicetur. Epistola Leonis ad episcopos per Campaniam, Samnium et Picenum. 73, tit. 2.
 Quod aegritudine aggravatis vel obmutescentibus poenitentia per testimonium audientium detur. Epistola Leonis ad Theodorum Forojuliensem. 70.
 Quod in generalibus causis nihil sine metropolitano oporteat inquiri, et ut his qui in exitu sunt, poenitentia et communio non negetur. Nam non nisi per supplicationes sacerdotum valet Dei indulgentia obtineri. Epistola Leonis ad Theodorum Forojuliensem. 70.
@@ -1287,7 +1286,7 @@ Ut negligentes poenitentes tardius recipiantur, Conc. Carthag. IV, tit. 75, c. 1
 Ut poenitentes infirmi viaticum accipiant. Conc. Carthag. IV, tit. 77, c. 15.
 
 
-[0051A] {#pl.84.0051a}
+[51A] {#pl.84.51a}
 Ut poenitentes viatico accepto si supervixerint, sine manus impositione non se credant absolutos. Conc. Carthag. IV, tit. 78, c. 15.
 Ut poenitentium defunctorum et oblatio et memoria commendetur. Conc. Carthag. IV, tit. 79, c. 15.
 Omni tempore jejunii a sacerdote manus poenitentibus imponenda. In quo supra, tit. 80.
@@ -1297,7 +1296,7 @@ Quod oporteat eum qui pro illicitis veniam petit etiam a multis licitis abstiner
 Quod poenitenti nulla lucra negotiationis exercere conveniat. In quo supra, tit. 9.
 
 
-[0051B] {#pl.84.0051b}
+[51B] {#pl.84.51b}
 Quod ad militiam saecularem post poenitentiam omnino redire non liceat. In quo supra, tit. 10.
 
 ### TITULUS XIX. De temporibus remissionis poenitentium.
@@ -1313,7 +1312,7 @@ Poenitens ubi acceperit poenitentiam ibi communicet. Conc. Arelat. I, tit. 16, c
 TITULUS XXI. De his qui in poenitentia positi moriuntur.
 
 
-[0051C] {#pl.84.0051c}
+[51C] {#pl.84.51c}
 De his qui in poenitentia positi vitam excesserint, ut et communicent et oblatio eorum recipiatur. Conc. Arelat. II, tit. 12, c. 22.
 De poenitentibus subito mortuis ut oblationes eorum recipiantur. Conc. Vasens. I, tit. 2, c. 28.
 De non reconciliatis poenitentibus qui de corpore exeunt ut viaticum accipiant et si supervixerint inter poenitentes sint. Conc. Araus. tit. 3, c. 27.
@@ -1321,7 +1320,7 @@ De non reconciliatis poenitentibus qui de corpore exeunt ut viaticum accipiant e
 ### TITULUS XXII. De damnatione transgressorum poenitentium et profitentium castitatem.
 
 
-[0052A] {#pl.84.0052a}
+[52A] {#pl.84.52a}
 TITULUS XXII. De damnatione transgressorum poenitentium et profitentium castitatem.
 De apostatis qui tardius revertuntur nisi per dignam poenitentiam non recipiantur. Conc. Arelat. I, tit. 22, c. 21.
 De his qui post sanctam religionis professionem apostatarunt et ad saeculum redeunt, et qui post poenitentiam habitum saeculare praesumunt. Conc. Arelat. II, tit. 25, c. 22.
@@ -1330,7 +1329,7 @@ De his qui poenitentiam violaverint. Conc. Aurelian. I, tit. 7, c. 31.
 De poenitentibus moechis si postquam poenituerint rursum fornicati fuerint. Conc. Eliber. tit. 7, c. 38.
 
 
-[0052B] {#pl.84.0052b}
+[52B] {#pl.84.52b}
 De viduis quae professam continentiam praevarica verint. Conc. Carthag. IV, tit. 104, c. 15.
 De feminis quae viduitatem professae sunt coram episcopo, ut si praevaricaverint cum raptore damnentur. Conc. Araus. tit. 27, c. 27.
 De his quae professae sunt castitatem si praevaricaverint. Conc. eodem, tit. 28.
@@ -1340,7 +1339,7 @@ De his qui acceptam poenitentiam minime servaverunt quid damnationis vel quid su
 Quod adolescens si urgente aut metu mortis aut captivitatis periculo poenitentiam gessit, et non se continet, uxoris potest remedio sustineri. Epistola Leonis ad Rusticum. 66, tit. 11.
 
 
-[0052C] {#pl.84.0052c}
+[52C] {#pl.84.52c}
 De poenitentibus transgressoribus. Conc. Tolet. VI, tit. 7, c. 51.
 Quod quibusdam poenitentibus pristina reddantur conjugia. Conc. Tolet. VI, tit. 8, c. 51.
 De his qui poenitentiam non sentientes accipiunt. Conc. Tolet. XII, tit. 2, c. 57.
@@ -1351,33 +1350,33 @@ LIBER TERTIUS. DE INSTITUTIONIBUS JUDICIORUM ET GUBERNACULIS RERUM.
 ### VERSIFICATIO.
 
 
-[0051] {#pl.84.0051}
+[51] {#pl.84.51}
 VERSIFICATIO.
 I. Jussis postquam nostra tuis se lingua subegit Ac dicto citius famulatum mente paravit, In qua cursivagum mittemus parte viantem Aut nunc quo motum librabimus orbe regressum Enixo series usque nunc proruit orsu?
 
 
-[0051D] {#pl.84.0051d}
+[51D] {#pl.84.51d}
 R. Ex hoc incipe juridicos disponere motus, Os, guttur, linguam, labium accusantis obunca: Falsum non tolles indemnem vivere testem; Judicium judex addiscat promere justum Nec minimum juris vertat in parte favoris: Quisquis enim torquet leges torquetur ad ignes, Et parva magnus pensavit facta reatus. Complevi praecepta sacris impressa loquelis Adsportans quidquid praecipis ipse tibi. Putas ne recto labuntur crura viatu Aut non alterno fallimur inde pede? Directe jugulus mentem collisit iniquam, Justitiae telo callida cuncta secans. Pulchre est infausto punitus crimine mendax Ne falsum staret quod veritate perit. Veridico cuncta congressa est orbita gressu. Perge vigens; error nullus in antra latet.
 
 ### TITULUS I. De retinendo suscepto regimine, et sollicite peragendo.
 
 
-[0052D] {#pl.84.0052d}
+[52D] {#pl.84.52d}
 TITULUS I. De retinendo suscepto regimine, et sollicite peragendo.
 
 
-[0051D] {#pl.84.0051d}
+[51D] {#pl.84.51d.2}
 Quod non sint quacunque ex causa relinquenda regiminis jura suscepta. Praefatio epistolae Leonis ad Rusticum Narbonensem. 66.
 
 
-[0052D] {#pl.84.0052d}
+[52D] {#pl.84.52d.2}
 Quod jura regiminis sollicite sint agenda. Praefatio epistolae Leonis ad episcopos per Siciliam. 63.
 
 ### TITULUS II. De formatis.
 TITULUS II. De formatis.
 
 
-[0053A] {#pl.84.0053a}
+[53A] {#pl.84.53a}
 Quomodo fiat formata. Epistola Attici Constantinopolitani episcopi, quae est in fine Graecorum conciliorum ex integro. c. 11.
 Qualiter fiat formata, et ut sine formata nullus clericus quocunque proficiscatur. Conc. Milevit. tit. 20, c. 19.
 
@@ -1389,7 +1388,7 @@ Nullum peregrinum absque epistolio id est formata suscipi. Conc. Antioch. tit. 7
 Quod oporteat egenis epistolia tribui; honestiores autem commendatitiis litteris approbari. Conc. Chalced. tit. 11, c. 11.
 
 
-[0053B] {#pl.84.0053b}
+[53B] {#pl.84.53b}
 Ut qui confessorum litteras portant alias communicatorias recipiant. Conc. Arelat. I, tit. 9, c. 21.
 De epistolis communicatoriis confessorum. Conc. Eliber. tit. 25, c. 38.
 De his qui communicatorias litteras portant ut de fide interrogentur. Conc. eodem, tit. 58.
@@ -1401,7 +1400,7 @@ Quod non oporteat extraneos clericos sine commendatitiis litteris ministrare. Co
 ### TITULUS IV. De modo profectionis sacerdotum.
 
 
-[0053C] {#pl.84.0053c}
+[53C] {#pl.84.53c}
 TITULUS IV. De modo profectionis sacerdotum.
 Ut episcopus sine formata metropolitani longius non proficiscatur. Conc. Carthag. III, tit. 28, c. 14.
 Quod episcopus absque vocatione principis et absque justis causis ad comitatum vadens communione et dignitate privetur. Conc. Sardic. tit. 11, c. 5.
@@ -1410,7 +1409,7 @@ De episcopis vel omnibus omnino qui sunt sub ecclesiastica regula constituti, ut
 Ut episcopi passim ad comitatum non pergant nisi a principe evocati, et quomodo pro oppressis aut viduabus vel pupillis atque damnatis apud potestates episcopi remedium impetrent. Conc. Sard. tit. 8, c. 5.
 
 
-[0053D] {#pl.84.0053d}
+[53D] {#pl.84.53d}
 Quomodo episcopi aut per se aut per ministros suos causas sibi juste competentes agere possint cum velint. Conc. eodem, tit. 9, c. 5.
 Quod nisi pro justis causis aut pupillorum vel viduarum sive laborantium remediis episcopus ad comitatum non eat. Conc. eodem, tit. 10, c. 5.
 De convicinis episcopis in urbe regia commorandis. Conc. Tolet. VII, tit. 6, c. 52.
@@ -1427,7 +1426,7 @@ De delatoribus. Conc. Eliberit. tit. 73, c. 38.
 TITULUS VII. De accusatorum quaerenda conversatione.
 
 
-[0054A] {#pl.84.0054a}
+[54A] {#pl.84.54a}
 Quaerendam in judicio conversationem accusatoris et accusati. Conc. Carthag. IV, tit. 96, c. 15.
 
 ### TITULUS VIII. De accusatorum reprobatione.
@@ -1439,7 +1438,7 @@ Ut accusatores qui primum crimen objectum non probaverint ad caetera accusanda n
 De his qui sacerdotes accusaverint nec probant. Conc. Elibert. tit. 75, c. 38.
 
 
-[0054B] {#pl.84.0054b}
+[54B] {#pl.84.54b}
 Ut qui clericum accusaverit, et id non probaverit, excommunicetur. Conc. Bracar. II, tit. 8, c. 64.
 Clerici accusatores fratrum ad communionem non recipiantur nec ad clerum. Conc. Carthag. IV, tit. 55, c. 15.
 Ut falsi accusatores fratrum usque ad exitum excommunicentur. Conc. Arelat. I, tit. 14, c. 21.
@@ -1451,7 +1450,7 @@ Soli episcopo accusanti non esse credendum quod si quem solus accusaverit, negan
 ### TITULUS IX. De accusatorum acceptione.
 
 
-[0054C] {#pl.84.0054c}
+[54C] {#pl.84.54c}
 TITULUS IX. De accusatorum acceptione.
 De episcoporum et clericorum accusatoribus quales debeant in accusationibus suscipi. Conc. Chalced. tit. 21, c. 11.
 Non sine accusatione legitima quispiam condemnetur. Conc. Tolet. VI, tit. 11, c. 51.
@@ -1467,7 +1466,7 @@ De clericis: ut nullius ecclesiastici ad testimonium dicendum persona pulsetur. 
 ### TITULUS XII. De reprobatione testium.
 
 
-[0054D] {#pl.84.0054d}
+[54D] {#pl.84.54d}
 TITULUS XII. De reprobatione testium.
 De personis quae adversus clericos testificare non possunt. Conc. Carthag. VII, tit. 4, c. 18.
 De falsis testibus. Conc. Eliber. tit. 24, c. 38.
@@ -1482,7 +1481,7 @@ De accusatis judicio adesse nolentibus. Epist. Bonifacii ad episcopos Galliae. E
 TITULUS XIV. De exordiis judicii.
 
 
-[0055A] {#pl.84.0055a}
+[55A] {#pl.84.55a}
 Ut nullus episcopus pro judiciis munera accipiat. Conc. Tarrac. tit. 10, c. 39.
 Ut episcopus causas clericis praesentibus audiat. Conc. Carthag. IV, tit. 23, c. 15.
 Nullus episcopus vel infrapositus die dominico causas audire praesumat. Conc. Tarracon. tit. 4, c. 39.
@@ -1495,7 +1494,7 @@ Licere clericis, si injuste fuerint excommunicati, vicinos adire episcopos. Conc
 De clericis qui de judiciis episcoporum suorum conqueruntur. Conc. Milev. tit. 22, c. 19.
 
 
-[0055B] {#pl.84.0055b}
+[55B] {#pl.84.55b}
 Qui sententia episcopi sui non acquiescit, recurrat ad synodum Conc. Vasens. tit. 5, c. 28.
 
 ### TITULUS XVI. De non relinquendis ecclesiasticis judiciis.
@@ -1505,7 +1504,7 @@ Quod non oporteat clericos praetermisso episcopo ad saecularia judicia commeare:
 Ut clerici omnino publica judicia non appellent; quod si fecerint, aut causam perdant, aut dignitate priventur. Conc. Carthag. III, tit. 9, c. 14.
 
 
-[0055C] {#pl.84.0055c}
+[55C] {#pl.84.55c}
 Ut clericus inconsulto episcopo ad judicem saecularem non pergat. Conc. Agath. tit. 32, c. 30.
 Quod non liceat duos clericos in forum causare publicum. Conc. Tolet. III, tit. 13, c. 48.
 
@@ -1520,7 +1519,7 @@ Quanti debeant judicare episcopum, presbyterum, vel diaconum. Conc. Carthag. II,
 De episcopis accusatis, et accusatoribus eorum, ubi vel infra quod tempus examinentur, et de spatio purgationis et communionis eorum. Conc. Carthag. III, tit. 7, c. 14.
 
 
-[0055D] {#pl.84.0055d}
+[55D] {#pl.84.55d}
 De presbyteris vel diaconis quanti episcopi eas discutiant: et ut idem ordo cum accusatoribus in eorum causis et discussionibus conservari jubetur. Aliorum clericorum causas solus loci episcopus agnoscat et finiat. Conc. Carthag. III, tit. 8, c. 14.
 Ut Gallicani episcopi in Galliis non discutiantur. Conc. Vasens. tit. I, c. 28.
 De presbyteris, vel diaconis ab uno episcopo non deponendis. Conc. Hispal. II, tit. 6, c. 67.
@@ -1530,7 +1529,7 @@ TITULUS XIX. De dubiis judiciis.
 De episcopis vel clericis a synodo, vel a proprio episcopo damnatis: quod si quaesiti fuerint, ad majorem episcoporum synodum se convertant, et principis auribus nullam molestiam ingerant. Conc. Antioch. tit. 12, c. 6.
 
 
-[0056A] {#pl.84.0056a}
+[56A] {#pl.84.56a}
 De episcopis accusatis ut si una pars eum innocentem et altera judicaverit reum, alter metropolitanus cum aliquantis episcopis veniat, ut contentionem dissolvat. Conc. Antioch. tit. 14, c. 6.
 
 ### TITULUS XX. De diversis judiciis.
@@ -1543,7 +1542,7 @@ Irritam esse sententiam episcopi nisi clericorum suorum sententia confirmetur. C
 Irritam esse injustam episcoporum damnationem, et idcirco synodo retractandam. Conc. eod. tit. 28, c. 15.
 
 
-[0056B] {#pl.84.0056b}
+[56B] {#pl.84.56b}
 Irritam esse absente eo cujus causa agitur sententiam probatam, nam qui fecerint in synodo causam dabunt. Conc. eodem, tit. 30, c. 15.
 
 ### TITULUS XXII. De incertis judiciis.
@@ -1557,7 +1556,7 @@ De clericis excommunicatis quandiu eis asserere liceat. Conc. eodem, tit. 12, c.
 TITULUS XXIII. De convellendis et confirmandis judiciis.
 
 
-[0056C] {#pl.84.0056c}
+[56C] {#pl.84.56c}
 De episcopo adjudicato ut si voluerit episcopus Romanus aut renovet aut confirmet judicium. Conc. Sardic. tit. 4, c. 5.
 Ut si episcopus a synodo fuerit depositus, in cathedra ejus nullus per omnia ordinetur, nisi ejus causam episcopus Romanus determinaverit. Conc. eodem, tit. 5, c. 5.
 De causis clericorum tam superioris ordinis quam inferioris, quae in provincia minime finiuntur ut ab apostolica sede determinentur. Epistola Innocentii ad Victoricum. 7, tit. 3.
@@ -1565,7 +1564,7 @@ Quod subreptum fuerit apostolicae sedi et suam in melius sententiam commutaverit
 De ordine quo depositi iterum ordinentur. Conc. Tolet. IV, tit. 28, c. 49.
 
 
-[0056D] {#pl.84.0056d}
+[56D] {#pl.84.56d}
 De episcopis accusatis, ita ut a Romano episcopo vel ab his quos miserit actio finiatur. Conc. Sardic. tit. 7, c. 5.
 Si episcopus, presbyter, aut diaconus injuste se excommunicatum in concilio conqueratur. In excerptis Martini, tit. 37, c. 64.
 
@@ -1579,7 +1578,7 @@ Ut opprimentium pauperes oblationes non suscipiantur. Conc. Carthag. IV, tit. 94
 Ut qui oblationes defunctorum aut negant, aut difficulter reddunt, excommunicentur. Conc. eodem, tit. 95.
 
 
-[0057A] {#pl.84.0057a}
+[57A] {#pl.84.57a}
 Ut qui oblationes defunctorum retinent excommunicentur. Conc. Vasens. tit. 4, c. 28.
 De his qui suas vel propinquorum oblationes ecclesiis fraudant. Conc. Agath. tit. 4, c. 30.
 Si quis poenitentium quemlibet exspoliaverit, et admonente episcopo non reddiderit, excommunicetur. Conc. Tolet. I, tit. 11, c. 46.
@@ -1592,7 +1591,7 @@ Ut gesta conciliorum episcoporum subscriptionibus roborentur. Conc. Carthag. III
 Ut ad metropolitani arbitrium synodus congregetur. Conc. Arelat. II, tit. 18, c. 22.
 
 
-[0057B] {#pl.84.0057b}
+[57B] {#pl.84.57b}
 Ut epistolas ad concilium revocandum metropolitanus subscribat et dirigat. Conc. Milev. tit. 10, c. 19.
 Quod in communibus causis Ecclesiae generale concilium congregare oporteat, in privatis vero causis speciale uniuscujusque provinciae. Conc. Milev. tit. 9, c. 19.
 De qualitate conciliorum vel quare aut quando fiant. Conc. Tolet. IV, tit. 3, c. 49.
@@ -1604,7 +1603,7 @@ De synodo annis singulis congreganda. Conc. Agath. tit. 71, c. 30.
 Ut per singulos annos concilium fiat. Conc. Carthag. III, tit. 2, c. 14.
 
 
-[0057C] {#pl.84.0057c}
+[57C] {#pl.84.57c}
 Ut bis in anno concilium fiat. Conc. Regien. tit. 8, c. 26.
 Ut bis in anno synodus celebretur. Conc. Antioch. tit. 20, c. 6.
 De bis in anno synodo facienda et non licere alteri episcopo proprium apud se concilium facere nisi soli metropolitano. In excerptis Martini, tit. 18, c. 64.
@@ -1614,7 +1613,7 @@ Quod semel in anno ad concilium sacerdotes et judices atque actores patrimonii f
 Ut episcopus dioecesanos presbyteros et quosdam ex laicis convenire litteris ad synodum moneat. Conc. Tarracon. tit. 13, c. 39.
 
 
-[0057D] {#pl.84.0057d}
+[57D] {#pl.84.57d}
 Ut de Sicilia ternis annis singulis episcopi die tertia Calendarum Octobrium Romam pro synodo occurrant. Epistola Leonis ad episcopos per Siciliam. 63, tit. 7.
 Ut bina per annos singulos episcoporum concilia celebrentur. Epistola Leonis ad Anastasium. 67, tit. 6.
 Ut bini de provinciis episcopi quos metropolitani probaverint ad Thessalonicam dirigantur. 67, tit. 9.
@@ -1626,7 +1625,7 @@ De episcopis qui post acta in Carthaginensi synodo retenti sunt ad reliqua perag
 TITULUS XXVII. De episcopis ad synodum ire contemnentibus.
 
 
-[0058A] {#pl.84.0058a}
+[58A] {#pl.84.58a}
 Episcopos ad synodum vocatos non debere contemnere. Conc. Laod. tit. 40, c. 7.
 Ut qui plebe sua contempta ad concilium venire detrectant plebem et honorem amittant. Conc. Carthag. III, tit. 43, c. 14.
 Ut nullus episcopus de concilio sine consensu discedat, aut ad concilium ire excuset. Conc. Araus. tit. 29, c. 27.
@@ -1638,7 +1637,7 @@ De episcopo qui noluerit venire ad synodum. In excerptis Martini, tit. 19, c. 64
 TITULUS XXVIII. De custodiendis episcoporum pactis a principe confirmandis.
 
 
-[0058B] {#pl.84.0058b}
+[58B] {#pl.84.58b}
 Ut gesta concilii episcoporum subscriptionibus confirmentur. Conc. Carthag. III, tit. 50, c. 14.
 Ut pacta inter episcopos inita custodiantur. Conc. Carthag. I, tit. 12, c. 12.
 Ut episcopus qui contra professionem suam in concilio habitam venerit, deponatur. Conc. Carthag. II, tit. 13, c. 13.
@@ -1649,7 +1648,7 @@ TITULUS XXIX. De excommunicatis.
 De excommunicatis clericis sive laicis. Conc. Nic. tit. 5, c. 1.
 
 
-[0058C] {#pl.84.0058c}
+[58C] {#pl.84.58c}
 De clericis excommunicatis ne alii episcopi eis communicent. Conc. Sardic. tit. 16, c. 5.
 De excommunicatis quid observetur. Conc. Antiochen. tit. 6, c. 6.
 De excommunicatis qui praeter voluntatem episcopi ad urbem regiam veniunt. Conc. Chalced. tit. 23, c. 11.
@@ -1661,7 +1660,7 @@ De his qui excommunicatos alterius accipiunt. Conc. Arelat. II, tit. 8, c. 22.
 De clericis qui per culpam suam ab episcopo suo excommunicantur ut ab aliis episcopis indubitanter communionem accipiant. Conc. Agath. tit. 3, c. 30.
 
 
-[0058D] {#pl.84.0058d}
+[58D] {#pl.84.58d}
 Ut excommunicatus humiliet semetipsum ut festinius reconcilietur. Conc. Vasen. tit. C, c. 28.
 De eo qui ab episcopo suo aliquid repetit: pro ipsa conventione ab Ecclesia non privetur. Conc. Aurel. I, tit. 4, c. 31.
 De excommunicatis presbyteris ut in necessitate communionem dent. Conc Eliber. tit. 32, c. 38.
@@ -1672,7 +1671,7 @@ De non communicando excommunicatis. Conc. Bracar. I, tit. 15, c. 63.
 De clericis excommunicatis. In excerptis Martini, tit. 37, c. 64.
 
 
-[0059A] {#pl.84.0059a}
+[59A] {#pl.84.59a}
 Non licere communicare excommunicatis. In excerptis Martini, tit. 84, c. 64.
 De his qui in sua provincia non communicantes alibi communicant. Conc. Milevit. tit. 18, c. 19.
 Si quis libens clericus aut laicus pro haerese fuerit excommunicatus, libellum fidei suae det, ut opinionem haeresis purget. In excerptis Martini, tit. 36, c. 64.
@@ -1684,7 +1683,7 @@ TITULUS XXX. De excommunicatis.
 De excommunicatis a saeculo exeuntibus. Conc. Nic. tit. 12, c. 1.
 
 
-[0059B] {#pl.84.0059b}
+[59B] {#pl.84.59b}
 De communione privatis et ita defunctis. Epistola Leonis ad Rusticum. 66, tit. 6.
 
 ### TITULUS XXXI. De conservanda integritate locorum.
@@ -1697,7 +1696,7 @@ Quod non oporteat secundum statuta Imperatorum duos esse metropolitanos episcopo
 Quod unaquaeque provincia suo metropolitano debet esse contenta. Epistola Coelestini ad episcopos Galliae. 34, tit. 4.
 
 
-[0059C] {#pl.84.0059c}
+[59C] {#pl.84.59c}
 De terminis non transferendis. Epistola Innocentii ad Florentinum ex integro. 13.
 Ut nullus episcopus relicta cathedra in dioecesi resideat. Conc. Carthag. V, tit. 5, c. 16.
 Episcopus in dioecesim factus solam eam teneat plebem in qua est ordinatus. Conc. Carthag. III, tit. 46, c. 14.
@@ -1708,7 +1707,7 @@ Ut si episcopus in majoribus cathedris conventus a vicinis episcopis infra sex m
 TITULUS XXXII. De invasis sedibus et locis.
 
 
-[0059D] {#pl.84.0059d}
+[59D] {#pl.84.59d}
 De episcopis vacantibus ecclesias vacantes occupantibus, et hanc esse plenam synodum ubi metropolitanus fuerit. Conc. Antioch. tit. 16, c. 6.
 Ne episcopus alterius episcopi plebes aut fines usurpet. Conc. Carthag. I, tit. 10, c. 12.
 Ut nullus praesumat parochiam alienam. Conc. Carthag. II, tit. 11, c. 13.
@@ -1721,7 +1720,7 @@ De ecclesiis in barbarico positis. Conc. Constantinopol. I, tit. 4, c. 8.
 De ecclesiis in parochiis per triginta annos ab episcopo habitis, vel renovatis urbibus. Conc. Chalced. tit. 17, c. 11.
 
 
-[0060A] {#pl.84.0060a}
+[60A] {#pl.84.60a}
 De tricennii tempore et propter provincias causarum discretione. Conc. Tolet. IV, tit. 34, c. 49.
 De tricennali discretione, ut post triginta annos nulli liceat pro eo appellare quod legum tempus exclusit. Epistola Gelasii ad Sicilienses episcopos. 83, tit. 2.
 Ut basilicae, in cujus territorio sunt, in ejus episcopi maneant potestate. Conc. Aurel. I, tit. 13, c. 31.
@@ -1732,7 +1731,7 @@ De conventu territorii et basilicis noviter constructis ad quem episcopum pertin
 ### TITULUS XXXIV. De visitandis et moderandis parochiis.
 
 
-[0060B] {#pl.84.0060b}
+[60B] {#pl.84.60b}
 TITULUS XXXIV. De visitandis et moderandis parochiis.
 Ut annis singulis episcopi dioecesim visitent, et ut non plus quam tertiam de parochiis suis accipiant. Conc. Tarracon. tit. 8, c. 39.
 De requisitione episcoporum per singulos annos in parochiis peragenda. Conc. Tolet. IV, tit. 36, c. 49.
@@ -1742,7 +1741,7 @@ Ut episcopus ambulet per dioecesem suam. Conc. Bracar. II, tit. 1, c. 64.
 Ut episcopus per dioecesem ambulans duos solidos tantum accipiat, neque tertiam partem de oblationibus quaerat; et ut clerici non cogantur more servili. Conc. eodem. tit. 2, c. 64.
 
 
-[0060C] {#pl.84.0060c}
+[60C] {#pl.84.60c}
 Ut episcopus ambulet per dioecesem suam discutiens clericos si bene ministrent; et ante viginti dies paschae catechumeni doceantur symbolum. Conc. Bracar. II, tit. I, c. 64.
 De excusatione ecclesiarum Galliae provinciae. Conc. Tolet. VII, tit. 4, c. 52.
 
@@ -1756,7 +1755,7 @@ De duobus episcopis unius provinciae inter se contentionem habentibus. Conc. Sar
 TITULUS XXXVI. De oeconomo et defensoribus Ecclesiae.
 
 
-[0060D] {#pl.84.0060d}
+[60D] {#pl.84.60d}
 De oeconomis id est dispensatoribus singularum ecclesiarum habendis. Conc. Chalced. tit. 26, c. 11.
 De institutione oeconomorum, id est, qui res ecclesiasticas tractant. Conc. Tolet. IV, tit. 48, c. 49.
 De oeconomis ne ex laicis constituantur. Conc. Hispal. II, tit. 9, c. 67.
@@ -1769,7 +1768,7 @@ TITULUS XXXVII. De dispensatione ecclesiasticarum rerum.
 Ut oblatio fidelium quae in nummis offertur apud unumquemlibet clericum servetur, competenti tempore inter clericos dividenda. Conc. Bracar. I, tit. 21, c. 63.
 
 
-[0061A] {#pl.84.0061a}
+[61A] {#pl.84.61a}
 De his quae altari offeruntur sive praediis. Conc. Aurel. I, tit. 10, c. 31.
 De his quae a fidelibus in parochitanis basilicis offeruntur. Conc. eod. tit. 11.
 De rebus ecclesiasticis quot portiones fiant. Conc. Bracar. I, tit. 7, c. 63.
@@ -1779,7 +1778,7 @@ De bene gerendis ecclesiae rebus ab episcopis. Epistola Gelasii ad Sicilienses e
 De conquisitis rebus: intra Ecclesiam et sacerdotis haeredes intestati quae divisio fiat. Conc. Tolet. IX, tit. 4, c. 54.
 
 
-[0061B] {#pl.84.0061b}
+[61B] {#pl.84.61b}
 Ut episcopus tertiam ecclesiasticarum rerum sibi debitam cui elegerit conferat. Conc. Tolet. IX, tit. 6, c. 54.
 
 ### TITULUS XXXVIII. De custodiendis et alienandis ecclesiarum rebus.
@@ -1792,7 +1791,7 @@ Ut episcopis non liceat rem alienare ecclesiae, clericis autem, monachis et pere
 Non licere presbytero vel clerico rem ecclesiae vendere vel donare. Conc. Agath. tit. 22, c. 30.
 
 
-[0061C] {#pl.84.0061c}
+[61C] {#pl.84.61c}
 Non licere cunctis ministris et sacerdotibus res ecclesiae commutare, vendere, vel donare, nec libertis a parochitanis editis ecclesiam relinquere. Conc. Agath. tit. 49, c. 30.
 Non licere presbyteris parochitanis de rebus ecclesiae aliquid vendere. Conc. eodem, tit. 53.
 Presbyteri parochitani quodcunque emerint ad nomen ecclesiae faciant scripturam. Conc. eodem, tit. 54.
@@ -1802,7 +1801,7 @@ Quomodo ab episcopis res ecclesiae habeantur, et de libertis manumittendis. Conc
 Licere episcopo sine conniventia clericorum aliquid exiguum vendere. Conc. eodem, tit. 45.
 
 
-[0061D] {#pl.84.0061d}
+[61D] {#pl.84.61d}
 Licere episcopo fugitivos servos ecclesiae venundare. Conc. eodem, tit. 46.
 De mancipiis ecclesiae ab episcopo manumissis. Conc. Hispal. I, tit. 1, c. 66.
 De superbis ecclesiae libertis ut ad servitium revocentur. Conc. Hispal. II, tit. 8, c. 67.
@@ -1813,7 +1812,7 @@ Non licere clericis post mortem sui episcopi res ad eum pertinentes diripere. Co
 Ut si episcopus intestatus obierit, inventarium de rebus ejus clerici faciant et nullus exinde aliquid auferat. Conc. Tarracon. tit. 12, c. 39.
 
 
-[0062A] {#pl.84.0062a}
+[62A] {#pl.84.62a}
 Si sacerdos moritur quid de rebus ecclesiae observetur. Conc. Herd. tit. 16, c. 44.
 Ut defuncto episcopo de rebus ipsius vel ecclesiae nullus quidquam praesumat. Conc. Vallet. tit. 2, c. 45.
 De rebus ecclesiasticis et episcopalibus qualiter segregate serventur. Conc. Antioch. tit. 24, c. 6.
@@ -1823,7 +1822,7 @@ De rebus episcopi propriis vel acquisitis quid debeat observari. Conc. Agath. ti
 Si episcopo quidpiam a quolibet fuerit derelictum, ab ecclesia vindicetur, exceptis his quae per fideicommissum data reperiuntur. Conc. eod. tit. 6.
 
 
-[0062B] {#pl.84.0062b}
+[62B] {#pl.84.62b}
 Ut episcopus qui relinquens vel non relinquens filios ecclesiam, cui praefuit, haeredem non fecerit, de bonis quae reliquit damnis ecclesiae consulatur. Conc. eod. tit. 33.
 De venditionibus quas abbates facere praesumunt et nullatenus faciendis libertis de monasteriis servis. Conc. eodem, tit. 56.
 De promisso suffragio praestiti ex rebus ecclesiae sacerdotibus persolvendo, ut ita concilio roborentur. Conc. Tolet. IV, tit. 37, c. 49.
@@ -1833,7 +1832,7 @@ Res ecclesiasticae usu collatae nulla praescriptione temporum defendantur. Conc.
 Si episcopus cuiquam terrulas praestiterit excolendas, sine praejudicio juris ecclesiae tenebuntur. Conc. Aurel. I, tit. 19, c. 31.
 
 
-[0062C] {#pl.84.0062c}
+[62C] {#pl.84.62c}
 Ut quidquid de jure ecclesiae clerici tenuerint post obitum eorum ad ecclesiam revertatur. Conc. Tolet. II, tit. 4, c. 47.
 Ut res ecclesiae non alienentur et clericis et monachis aut peregrinis in usum dentur. Epistola Symmachi ad Caesarium. 35, tit. 1.
 De stipendiis clericorum ne a jure alienentur ecclesiae. Conc. Tolet. VI, tit. 5, c. 51.
@@ -1844,7 +1843,7 @@ Ut scripturae, quas sacerdotes et ministri injuste fecerint, post mortem eorum h
 TITULUS XXXIX. De libertis et familiis ecclesiarum.
 
 
-[0062D] {#pl.84.0062d}
+[62D] {#pl.84.62d}
 De libertis ex familia ecclesiae factis si nihil ex proprio conferant sacerdotes qui eos faciunt. Conc. Tolet. IV, tit. 67, c. 49.
 De discretione manumissorum ex familia ecclesiae qualiter manumittantur, et ne adversa testificent vel accusent. Conc. eodem, tit. 68.
 Quod liberti ex familia ecclesiae pro compensatione acquisitae rei ab episcopis possunt fieri. Conc. eodem, tit. 69.
@@ -1854,7 +1853,7 @@ De professionibus et obedientia libertorum ecclesiae. Conc. Tolet. VI, tit. 9, c
 De progenie libertorum ecclesiae ne iis vel pro nutritione ab ecclesia liceat evagare. Conc. Tolet. VI, tit. 10, c. 51.
 
 
-[0063A] {#pl.84.0063a}
+[63A] {#pl.84.63a}
 Quod post mortem sacerdotis in libertate servis collata annorum tempus debeat computari. Conc. Tolet. IX, tit. 12, c. 54.
 Ut ex libertis ecclesiae et ex personis ingenuis geniti ab obsequiis, ecclesiae non recedant. Conc. eodem, tit. 13.
 Quod si liberti ecclesiae ad eam reverti non velint, omnis eorum rescula juri applicetur ecclesiae. Conc. eodem, tit. 14.
@@ -1866,7 +1865,7 @@ TITULUS XL. De non ignorandis canonibus.
 Quod nulli sacerdoti liceat canones ignorare. Epistola Coelestini per Apuliam. 35, tit. 1.
 
 
-[0063B] {#pl.84.0063b}
+[63B] {#pl.84.63b}
 Quod ignorantia sacrarum Scripturarum Eutichetem haereticum fecerit. Epistola Leonis ad Flavianum. 38, tit. 1.
 Ut sciant servare quod noverunt et curent nosse quod ignorant. Decretum Gelasii generale. 82, tit. 18.
 
@@ -1879,7 +1878,7 @@ Ut ubi nulla perurget necessitas constituta patrum inviolata serventur. In quo s
 Quod apostolica sedes paternos canones pio studio devotoque custodiat et eos custodiri simili intentione praecipiat. Decretum Gelasii generale. 82, tit. 2.
 
 
-[0063C] {#pl.84.0063c}
+[63C] {#pl.84.63c}
 Ut episcopus, presbyter et diaconus qui contra haec statuta fecerint periclitentur. Decretum Gelasii generale. 82, tit. 30.
 Quod praevaricatores interdictorum communionis se noverint subire jacturam. Epistola Symmachi ad Caesarium. 85, tit. 5.
 Quod in praeteritis regulis et quae custodienda sunt et quae vetita sunt ordinata sint, quae in omnibus diligenter debeant observari. Epistola Hormisdae ad Sallustium Hispal. 94.
@@ -1888,11 +1887,11 @@ De damnatione eorum qui ea quae interdicta sunt usurpare praesumunt. Epistola Zo
 Quod docendus sit populus. Epistola Coelestini per Apuliam. 35, tit. 3.
 
 
-[0063D] {#pl.84.0063d}
+[63D] {#pl.84.63d}
 Ut si quis sacerdotum contra interdicta fecerit a suo sit officio removendus. Epistola Leonis ad universos episcopos per Campaniam et diversas provincias. 64, tit. 5.
 
 
-[0064A] {#pl.84.0064a}
+[64A] {#pl.84.64a}
 Qui instituta violaverit sententiam in se inveniet. Decretum Hilarii synodale. 74, tit. 4.
 Ut episcopi qui contra statuta faciunt honore priventur. Conc. Taurit. tit. 12, c. 25.
 De Aggaro et Tiberiano qui ex laicis fuerunt ordinati. Epistola Leonis ad Africanos episcopos. 69, tit. 3.
@@ -1903,7 +1902,7 @@ De stabilitate canonum et damnatione violantium. Conc. Bracar. I, tit. 22, c. 63
 Ut laici contemptores canonum excommunicentur, clerici honore priventur. Conc. Carthag. I tit. 14, c. 12.
 
 
-[0064B] {#pl.84.0064b}
+[64B] {#pl.84.64b}
 De Proterio Alexandrino episcopo ut priorum suorum decreta conservet. Epistola Leonis ad Martianum Augustum. 58, tit. 1.
 Ubi postulat eumdem imperatorem ut epistolam quam ad Flavianum Constantinopolitanum episcopum miserat, in Graecum translatam Alexandrinae ecclesiae destinet. In quo supra, tit. 2.
 Ubi per legatos suos hortatur Dei sacerdotes ut secundum sacras Scripturas cuncta disponant. Epistola Leonis ad synodum Chalcedonensem ex integro. 54.
@@ -1913,7 +1912,7 @@ TITULUS XLII. De non contemnendis quaestionibus et cavendis contentionibus.
 Profundiores quaestiones non contemnendae sunt nec penitus asserendae. Epistola Coelestini ad episcopos Galliae. 33, tit. 73.
 
 
-[0064C] {#pl.84.0064c}
+[64C] {#pl.84.64c}
 Quod magnopere contentio sit cavenda. Epistola ad Anastasium. 84, tit. 4.
 
 ### TITULUS XLIII. De retribuenda conditione servorum.
@@ -1927,7 +1926,7 @@ De libertis ut in necessitate ab ecclesia tueantur. Conc. Agath. tit. 29, c. 30.
 Quod liberti ab episcopis vel ab aliis facti et ecclesiae commendati permanere debeant liberi. Conc. Tolet. III, tit. 6, c. 48.
 
 
-[0064D] {#pl.84.0064d}
+[64D] {#pl.84.64d}
 De libertis patrocinio ecclesiae commendatis. Conc. Tolet. IV, tit. 72, c. 49.
 
 ### LIBER QUARTUS. DE INSTITUTIONIBUS OFFICIORUM ET ORDINE BAPTIZANDI.
@@ -1936,34 +1935,34 @@ LIBER QUARTUS. DE INSTITUTIONIBUS OFFICIORUM ET ORDINE BAPTIZANDI.
 ### VERSIFICATIO.
 
 
-[0063] {#pl.84.0063}
+[63] {#pl.84.63}
 VERSIFICATIO.
 I. Ecce jugi motu placendi munera portans Totum quod statuis implevi mente reclini: Amodo quae nostris sternetur semita plantis, Aut quo mittemus alacres per plana recursus? Hactenus ex certo verborum lingua cucurrit Ordine; nunc compone choros revocantibus hymnis, Doce delicti sordes baptismate tolli, Distingue templis altaria, carmina, thura.
 
 
-[0064D] {#pl.84.0064d}
+[64D] {#pl.84.64d.2}
 R. Complere tua concurram cito jussa citatus Imperiaque animis sacra portabo superbis: Altaris aram, ritus et cantica templi Gaudia festorum, concionisque melos, Usus, mensuras, leges, sedesque sacrorum Distincte motus rite dedit calamus. Putasne nostris studiis his laetus haberi? Aut tibi quae placeant emolumenta damus?
 
 
-[0065A] {#pl.84.0065a}
+[65A] {#pl.84.65a}
 I. Me refovent quaecunque paras, me talia mulcent, His delector ovans quas mihi ponis opes.
 
 
-[0066A] {#pl.84.0066a}
+[66A] {#pl.84.66a}
 R. Det Dominus opus hoc nostrum tibi posse placere, Quod te delectet, nos refovere queat.
 
 ### TITULUS I. Quod sibi tantum noceant cum a malis bona ministrantur.
 TITULUS I. Quod sibi tantum noceant cum a malis bona ministrantur.
 
 
-[0065A] {#pl.84.0065a}
+[65A] {#pl.84.65a.2}
 Quod mali bona ministrando sibi tantummodo noceant nec ecclesiae sacramenta commaculent. Epistola Anastasii ad Anastasium Augustum. 84, tit. 8.
 Quod eos quod post damnationem suam baptizavit vel ordinavit Acacius nulla portio laesionis attingat. In quo supra, tit. 7.
 
 ### TITULUS II. De non usurpanda doctrina et nomine doctoris.
 
 
-[0065B] {#pl.84.0065b}
+[65B] {#pl.84.65b}
 TITULUS II. De non usurpanda doctrina et nomine doctoris.
 Ut doctoris sibi nomen non imponat, cui concessum non est. Conc. Caesaraugustan. I, tit. 7, c. 41.
 Ut laicus praesentibus clericis non doceat. Conc. Carthag. IV, tit. 98, c. 15.
@@ -1976,7 +1975,7 @@ Ut praeter sacras Scripturas nihil in ecclesia legatur sub nomine divinarum Scri
 Praeter canonicos Scripturas nihil in ecclesia legatur catholica, nihil in auctoritate recipiendum. Conc. Tolet. I, ex regula fidei, tit. 12, c. 46.
 
 
-[0065C] {#pl.84.0065c}
+[65C] {#pl.84.65c}
 Quod extra auctoritatem Veteris et Novi Testamenti nihil poeticum sit in ecclesia decantandum. Conc. Bracar. I, tit. 12, c. 63.
 De eo quod non liceat psalmos poeticos in ecclesia dicere nec libros apocryphos legere. In excerptis Martini, tit. 67, c. 64.
 De Apocalypsis libro in omnibus recipiendo. Conc. Tolet. IV, tit. 17, c. 49.
@@ -1988,7 +1987,7 @@ TITULUS IV. De symbolis patrum.
 Symbolum Nicaeni concilii. c. I, et fides sancti Gregorii majoris in fine capitulationum.
 
 
-[0065D] {#pl.84.0065d}
+[65D] {#pl.84.65d}
 Symbolum Constantinopolitani concilii. In fine c. 8.
 Regula fidei habita in concilio Tolet. I, c. 46, in fine capitulationum.
 Tractatus et confessio fidei Reccaredi regis quando gens Gothorum est ab haeresi ariana conversa. Exordium concilii Toletani III, c. 48.
@@ -2004,7 +2003,7 @@ Custodiendam fidem patrum trecentorum decem et octo. Conc. Constantinop. I, tit.
 TITULUS VI. De praedicando symbolo.
 
 
-[0066A] {#pl.84.0066a}
+[66A] {#pl.84.66a.2}
 De praedicando symbolo populis in ecclesia. Conc. Tolet. III, tit. 2, c. 48.
 Ut symbolum ante octo dies paschae competentibus praedicetur. Conc. Agath. tit. 13, c. 30.
 
@@ -2013,7 +2012,7 @@ TITULUS VII. De construendis ecclesiis et altaribus.
 Ne sine praeceptione episcopi novae basilicae dedicentur. Decretum Gelasii generale. 82, tit. 6.
 
 
-[0066B] {#pl.84.0066b}
+[66B] {#pl.84.66b}
 Ut nulla basilica sub quorumlibet defunctorum nomine constructa dedicetur. Decretum Gelasii generale. 82, tit. 27.
 De basilicis quae sine martyrum reliquiis dedicatae sunt ut destruantur. Conc. Carthag. V, tit. 15, c. 16.
 Ne picturae in ecclesia fiant. Conc. Eliber. tit. 36, c. 38.
@@ -2025,7 +2024,7 @@ De ecclesiarum restauratione in fabricis vel aedificatione quid sit observandum.
 TITULUS VIII. De honore ecclesiarum.
 
 
-[0066C] {#pl.84.0066c}
+[66C] {#pl.84.66c}
 Donum Dei et congregationes quae in ea fiunt non debere contemni. Conc. Gangren. tit. 5, c. 4.
 Non licere extra ecclesiam congregationes fieri, et contempto episcopo cum presbytero agere. Conc. eodem, tit. 6.
 Non licere communionem ecclesiae contemnere aut excommunicatis communicare. Conc. Antioch. tit. 2, c. 6.
@@ -2038,7 +2037,7 @@ TITULUS IX. De honore martyrum.
 De communicando in basilicis martyrum. Conc. Gangren. tit. 20, c. 4.
 
 
-[0066D] {#pl.84.0066d}
+[66D] {#pl.84.66d}
 De martyrum sepulcris et honorificentia. Conc. Carthag. I, tit. 2, c. 12.
 Ne cerei in coemeteriis incendantur. Conc. Eliberit. tit. 34, c. 38.
 
@@ -2053,7 +2052,7 @@ TITULUS XI. De honore sacrarum oblationum.
 Ut sacrificium a jejunis fiat. Verba Honorati et Urbani episcoporum in Conc. Carthag. III, tit. 39, c. 14.
 
 
-[0067A] {#pl.84.0067a}
+[67A] {#pl.84.67a}
 Ut missa a jejunis celebretur. Conc. eodem, tit. 29.
 Ut presbyter post cibum non teneat missam pro mortuis. Conc. Bracar. II, tit. 10, c. 64.
 Non oportet in domibus ab episcopis vel presbyteris oblationes fieri. Conc. Laod. tit. 59, c. 7.
@@ -2064,7 +2063,7 @@ De renuendis oblationibus eorum qui non communicant. Conc. Eliber. tit. 28, c. 3
 De his qui in ecclesiam intrant et non communicant ut excommunicentur. Conc. Tolet. I, tit. 13, c. 46.
 
 
-[0067B] {#pl.84.0067b}
+[67B] {#pl.84.67b}
 Ut qui eucharistiam in ecclesia accipit et ibi eam non sumit anathematizetur. Conc. Caesaraugust. I, tit. 1, c. 41.
 Ut qui acceperit eucharistiam et non sumpserit ut sacrilegus repellatur. Conc. Tolet. I, tit. 14, c. 46.
 De eo quod non liceat convivia facere de confertis. In excerptis Martini, tit. 61, c. 64.
@@ -2076,7 +2075,7 @@ De languoris eventu ministrantium clericorum. Conc. Tolet. VII, tit. 2, c. 52.
 TITULUS XII. De situ et accessu in choro.
 
 
-[0067C] {#pl.84.0067c}
+[67C] {#pl.84.67c}
 De discretione presbyterorum atque diaconorum ut in utroque choro consistant. Conc. Tolet. IV, tit. 39, c. 49.
 De eo quod intra altare neque laici neque mulieres communicare jubentur. Conc. Bracar. I, tit. 13, c. 63.
 
@@ -2090,7 +2089,7 @@ De uno ordine in vespertinis vel matutinis officiis in cunctis ecclesiis celebra
 TITULUS XIV. De ordine officiorum.
 
 
-[0067D] {#pl.84.0067d}
+[67D] {#pl.84.67d}
 Psalmos sparsim non licere confundi. Conc. Laod. tit. 17, c. 7.
 Quod non sit aliter dicendum nisi gloria et honor Patri et Filio et Spiritui Sancto. Epistola Vigilii ad Profuturum 96, tit. 2.
 Quod in fine psalmorum gloria et honor Deo sit dicendum. Conc. Tolet. IV, tit. 15, c. 49.
@@ -2104,7 +2103,7 @@ De benedicendo cereo et lucerna in pervigiliis paschae. Conc. eodem, tit. 8.
 TITULUS XV. De orationibus et celebritate missarum.
 
 
-[0068A] {#pl.84.0068a}
+[68A] {#pl.84.68a}
 De orationibus quotidianis. Conc. Laod. tit. 18, c. 7.
 Ut preces vel orationes nisi probatae fuerint in concilio non dicantur. Conc. Milevit. tit. 12, c. 19.
 Ut omnibus diebus in matutinis et vespertinis horis oratio dominica dicatur. Conc. Gerund. tit. 11, c. 40.
@@ -2114,7 +2113,7 @@ De non legendis diversis lectionibus per solemnium dierum vigilias vel missas. C
 De hymno trium puerorum in cunctis missarum solemnitatibus decantando. Conc. Tolet. IV, tit. 14, c. 49.
 
 
-[0068B] {#pl.84.0068b}
+[68B] {#pl.84.68b}
 Ut sanctum Evangelium etiam sabbatis legatur. Conc. Laod. tit. 16, c. 7.
 Ut Evangelium post epistolam legatur. Conc. Vallet. tit. 1, c. 45.
 Quod laudes non mox post Apostolum sed post Evangelium sint dicendae. Conc. Tolet. IV, tit. 12, c. 49.
@@ -2124,7 +2123,7 @@ De ordine orationum catechumenorum atque fidelium tempore missae et de communion
 De precibus et orationibus missarum, et quis erit in eis ordo servandus et ut absque collatione fratrum minime proferatur. Conc. Carthag. III, tit. 23, c. 14.
 
 
-[0068C] {#pl.84.0068c}
+[68C] {#pl.84.68c}
 De pacis osculo dando post confecta mysteria. Epistola Innocentii ad Decentium 6, tit. 1.
 De nominibus offerentium ante precem sacerdotis non recitandis. Epistola Innocentii ad Decentium 6, tit. 2.
 De paschae annuntiatione et precum ordine et missarum solemnitate. Epistola Vigilii ad Profuturum 96, tit. 5.
@@ -2136,7 +2135,7 @@ Quod pro Christo fungatur legatione dum pro pace precatur ecclesiae. Epistola An
 TITULUS XVI. De honore missarum.
 
 
-[0068D] {#pl.84.0068d}
+[68D] {#pl.84.68d}
 Ut vallematiae et turpia cantica prohibeantur a sacrarum solemnitatibus. Conc. Tolet. III, tit. 23, c. 48.
 Ut quando sacerdos verbum facit, ab auditorio exiens, excommunicetur. Conc. Carthag. IV, tit. 24, c. 15.
 Ut ante missam expletam et benedictionem perceptam nec quisque fidelium nec populus egrediatur, aut abire praesumat. Conc. Agath. tit. 47, c. 30.
@@ -2146,7 +2145,7 @@ Ut diebus dominicis nullus jejunet. Conc. Caesaraug. I, tit. 2, c. 41.
 De diebus dominicis et pentecoste ut in eis stantes oremus. Conc. Nic. tit. 20, c. 1.
 
 
-[0069A] {#pl.84.0069a}
+[69A] {#pl.84.69a}
 De non jejunando in diebus dominicis neque genua flectendo: similiter et in quinquagesima. In excerptis Martini, tit. 57, c. 64.
 
 ### TITULUS XVII. De litaniis.
@@ -2161,7 +2160,7 @@ De observantia litaniarum. Conc. Tolet. VI, tit. 2, c. 51.
 TITULUS XVIII. De observantia jejuniorum.
 
 
-[0069B] {#pl.84.0069b}
+[69B] {#pl.84.69b}
 Non licere jejunia communia solvere. Conc. Gangr. tit. 19, c. 4.
 De his qui studiose die dominico jejunant ut non credantur catholici. Conc. Carthag. IV, tit. 64, c. 15.
 De temporibus jejuniorum ut omnibus mensibus jejunium fiat, exceptis Julio et Augusto. Conc. Eliber. tit. 23, c. 38.
@@ -2174,7 +2173,7 @@ Non debere in quadragesima natalitia martyrum celebrari nisi tantum sabbato et d
 Ut omnibus diebus quadragesimae sabbato jejunetur etiam cum districtionis auctoritate. Conc. Agath. tit. 12, c. 30.
 
 
-[0069C] {#pl.84.0069c}
+[69C] {#pl.84.69c}
 Non licere quintam feriam septimanae ultimae solvi. Conc. Laod. tit. 50, c. 7.
 De non solvendo jejunio in quinta feria paschae. In excerptis Martini, tit. 50, c. 64.
 De non solvendo jejunio in sexta feria paschae. Conc. Tolet. IV, c. 49.
@@ -2187,7 +2186,7 @@ In quadragesima sabbato tantum et dominica offerendum. Conc. Laod. tit. 49, c. 7
 TITULUS XX. De cognitione et celebritate paschae.
 
 
-[0069D] {#pl.84.0069d}
+[69D] {#pl.84.69d}
 Ut comprovinciales episcopi de pascha suum primatem inquirant. Conc. Carthag. III, tit. 1, c. 14.
 Ut per singulos annos convenientes episcopi ad concilium de paschali solemnitate a primate suo informentur. Conc. eodem, tit. 41.
 De tempore paschae seu concilii per formatas provinciis nuntiando. Conc. Carthag. V, tit. 7, c. 16.
@@ -2199,7 +2198,7 @@ Non debere pascha diverso tempore fieri neque cum Judaeis celebrari. Conc. Antio
 De insinuatione et indictis temporibus paschae. Epistola Innocentii ad Aurelium ex integro 15.
 
 
-[0070A] {#pl.84.0070a}
+[70A] {#pl.84.70a}
 De celebratione pentecostes. Conc. Eliberit. tit. 43, c. 38.
 De celebritate festivitatis dominicae matris Mariae. Conc. Tolet. X, t. 1, c. 55.
 
@@ -2213,7 +2212,7 @@ Ut catechumeni cum fidelibus benedictionem non accipiant. Conc. eodem, tit. 20.
 Ut sacramentum catechumenis non praebeatur. Conc. Carthag. III, tit. 5, c. 14.
 
 
-[0070B] {#pl.84.0070b}
+[70B] {#pl.84.70b}
 De catechumenis sine baptismo defunctis ut eorum commemoratio in oblatione non fiat. Conc. Bracar. I, tit. 17, c. 63.
 
 ### TITULUS XXII. De his qui baptismum dare possunt.
@@ -2229,7 +2228,7 @@ TITULUS XXIV. Quid valeat virtus baptismi.
 Quod in baptismo mors praeveniat interfectione peccati, et sepulturam Christi imitetur trina immersio, et ab aquis elevatio sit veluti resurrectio de sepulcro. Epistola Leonis ad episcopos per Siciliam 63, tit. 3.
 
 
-[0070C] {#pl.84.0070c}
+[70C] {#pl.84.70c}
 Quod gratiam Dei etiam baptizandorum testetur instituta purgatio, cum exorcismis et insufflationibus spiritus ab eis expelluntur immundi. Epistola Coelestini ad episcopos Galliae 33, tit. 12.
 
 ### TITULUS XXV. De mersione baptismi.
@@ -2242,7 +2241,7 @@ De trina et simpla emersione. Epistola Gregorii ad Leandrum ex integro 97.
 TITULUS XXVI. De tempore baptismi.
 
 
-[0070D] {#pl.84.0070d}
+[70D] {#pl.84.70d}
 De his qui ad fidem veniunt quando baptizentur. Conc. Eliber. tit. 42, c. 38.
 Ut pascha tantum et natali Domini baptismus detur, exceptis his qui in languore consistunt. Conc. Gerund. tit. 4, c. 40.
 Non debere post duas septimanas quadragesimae aliquem ad baptismum suscipi. Conc. Laod. tit. 44, c. 7.
@@ -2252,7 +2251,7 @@ Quod in die epiphaniorum baptismum celebrari prohibeatur. Epistola Leonis ad epi
 Quod omnia nobis rerum ordine per incarnationem Domini nostri Jesu Christi salutis sacramenta digesta sunt. In quo supra, tit. 2.
 
 
-[0071A] {#pl.84.0071a}
+[71A] {#pl.84.71a}
 Quod pascha et pentecoste sit baptizandum. In quo supra, tit. 3.
 Quod beatus Petrus in die pentecostes virorum tria millia baptizavit. In quo supra, tit. 4.
 Quod pascha et pentecoste sit baptizandum. In quo supra, tit. 5.
@@ -2264,7 +2263,7 @@ Ut praeter paschale tempus et pentecosten nemo baptizare praesumat. Decretum Gel
 TITULUS XXVII. De baptizandis aegrotis, et non baptizandis mortuis.
 
 
-[0071B] {#pl.84.0071b}
+[71B] {#pl.84.71b}
 De his qui in aegritudine baptizantur ut sani facti symbolum doceantur. Conc. Laod. tit. 47, c. 7.
 De baptizandis aegrotis qui jam loqui non possunt. Conc. Carthag. III, tit. 34, c. 14.
 De catechumena si graviter aegrotaverit quando baptizetur. Conc. Elibert. tit. 11, c. 38.
@@ -2279,7 +2278,7 @@ De praegnantibus baptizandis quod nihil communicet baptismi sacramentum cum fili
 ### TITULUS XXIX. De baptizandis gentilibus.
 
 
-[0071C] {#pl.84.0071c}
+[71C] {#pl.84.71c}
 TITULUS XXIX. De baptizandis gentilibus.
 De meretricibus paganis baptizandis, si convertantur. Conc. Eliberit. tit. 44, c. 38.
 
@@ -2293,7 +2292,7 @@ De parvulis qui in captivitatem devenerunt et baptismi gratiae non reminiscuntur
 TITULUS XXXI. De regulis baptizandorum.
 
 
-[0071D] {#pl.84.0071d}
+[71D] {#pl.84.71d}
 Ut qui baptizandi sunt nomen dent, et a vino et a carnibus abstineant. Conc. Carthag. IV, tit. 85, c. 15.
 Ut nuper baptizati caste et continenter vivant. Conc. Carthag. IV, tit. 86, c. 15.
 Baptizandos debere fidei symbolum doceri, et quinta feria paschae reddere. Conc. Laod. tit. 46, c. 7.
@@ -2310,7 +2309,7 @@ De baptizatis qui nondum confirmati moriuntur. Conc. Eliber. tit. 77, c. 38.
 TITULUS XXXIV. De filiis catholicorum si baptismati haeresis dentur.
 
 
-[0072A] {#pl.84.0072a}
+[72A] {#pl.84.72a}
 De catholicis qui filios suos baptismati haereticorum dederint ut non recipiatur eorum oblatio. Conc. Ilerd. tit. 13; c. 44.
 
 ### TITULUS XXXV. De non iterando baptismo.
@@ -2322,7 +2321,7 @@ De episcopis, presbyteris et diaconibus qui in lapsu haereticorum se baptismati 
 De clericis et monachis ac puellis Dei vel saecularibus qui se rebaptizandos impie dederunt. In quo supra, tit. 3.
 
 
-[0072B] {#pl.84.0072b}
+[72B] {#pl.84.72b}
 De his qui per ignorantiam aetatis rebaptizati sunt et temporibus constitutis super eos qui in hanc impietatem labuntur. In quo supra, tit. 4.
 De Arianis a catholicis non rebaptizandis. Epistola Syricii ad Eumerium 3, tit. 1.
 Ut non rebaptizentur qui a Novatianis vel Montensibus veniunt. Epistola Innocentii ad Victoricum 7, tit. 8.
@@ -2331,7 +2330,7 @@ Ut hi qui ab haereticis baptizati sunt sola sancti Spiritus invocatione firmentu
 Ut qui ab haereticis baptizantur per manus impositionem accipiant Spiritum sanctum. Epistola Leonis ad Leonem Ravennensem 71, tit. 2.
 
 
-[0072C] {#pl.84.0072c}
+[72C] {#pl.84.72c}
 De his qui rebaptizati doluerunt et postea poenitere voluerunt. Epistola Felicis ad episcopos per Siciliam 79, tit. 1.
 De his qui ab Arianis iterum rebaptizantur; et quod alia sit impositio manus per quam Spiritus sanctus accipiatur, alia per quam poenitentiae fructus acquiritur et sancta communione restaurantur. Epistola Vigilii ad Profuturum 96, tit. 3.
 Quod hi qui ad iterationem baptismi vel vi, vel timore coacti animos inclinaverunt, poenitentiae sint remedio sublevandi, et ut senilis aetatis, periculorum quoque, aegritudinum, caeterarumque necessitatum habeatur sollicita consideratione respectus. Epistola Leonis ad Nicetam Aquileiensem 68, tit. 6.
@@ -2341,7 +2340,7 @@ Rebaptizandi sacrilegium opus bonum non esse credendum sive agendum. Conc. Tolet
 TITULUS XXXVI. De baptizatis a solis episcopis consignandis.
 
 
-[0072D] {#pl.84.0072d}
+[72D] {#pl.84.72d}
 Quod non debeant baptizati nisi ab episcopis consignari nec presbyteris licere frontem ex chrismate ungere quod solis debetur episcopis cum sanctum Spiritum tradunt. Epistola Innocentii ad Decentium 6, tit. 3.
 De energumenis baptizatis ut permittente episcopo a presbyteris consignentur, et caeteri clerici eis manus imponant. In quo supra, tit. 6.
 De infirmis chrismate perungendis: et orandum pro eis ex commemoratione epistolae sancti Jacobi. Epistola Innocentii ad Decentium 6, tit. 8.
@@ -2352,7 +2351,7 @@ Post baptismum chrisma dandum est. Conc. Laod. tit. 48, c. 8.
 Ut haeretici qui in Trinitate baptizati sunt cum chrismate et manus impositione recipiantur. Conc. Arelat. II, tit. 17, c. 22.
 
 
-[0073A] {#pl.84.0073a}
+[73A] {#pl.84.73a}
 Ut nulla praedia vel illationes de baptizandis consignandisque fidelibus exigantur. Decretum Gelasii generale 82, tit. 7.
 
 ### TITULUS XXXVIII. De funeribus Christianorum.
@@ -2367,7 +2366,7 @@ Quod non sit temere judicandum de his qui jam ad Dominum migraverunt. Epistola A
 ### TITULUS XL. De energumenis.
 
 
-[0074A] {#pl.84.0074a}
+[74A] {#pl.84.74a}
 TITULUS XL. De energumenis.
 Energumenis omni die ab exorcistis manus imponendae. Conc. Carthag. IV, tit. 90, c. 15.
 Pavimenta domus Dei energumeni verrant. Conc. eodem, tit. 91.
@@ -2380,28 +2379,28 @@ De energumenis quando baptizentur vel communicent. Conc. eodem, tit. 37.
 ### LIBER QUINTUS. DE DIVERSITATIBUS NUPTIARUM ET SCELERE FLAGITIORUM.
 
 
-[0074B] {#pl.84.0074b}
+[74B] {#pl.84.74b}
 LIBER QUINTUS. DE DIVERSITATIBUS NUPTIARUM ET SCELERE FLAGITIORUM.
 
 ### VERSIFICATIO.
 
 
-[0073] {#pl.84.0073}
+[73] {#pl.84.73}
 VERSIFICATIO.
 I. Quidquid promulgasse tuis fuit inclyte jussis Certatim tibi tota manus operosa remisit; Ecclesiam, baptisma, choros, cantusque libravi; Post haec pande viam qua noverit isse viator.
 
 
-[0073B] {#pl.84.0073b}
+[73B] {#pl.84.73b}
 R. Ex hinc dispone generosi seminis ortum; Nupta virum teneat, vir nuptam linquere cesset, Nascatur proles communi velle peracto, Stent nuptus opera communi velle negato, Nobilis hoc utraque regat sic vita parentes, Et teneat ambos post mortem vita perennis.
 
 ### TITULUS I. De non exsecrandis nuptiis et de dispositionibus nuptiarum.
 
 
-[0074B] {#pl.84.0074b}
+[74B] {#pl.84.74b.2}
 TITULUS I. De non exsecrandis nuptiis et de dispositionibus nuptiarum.
 
 
-[0073C] {#pl.84.0073c}
+[73C] {#pl.84.73c}
 Qualiter sponsus et sponsa benedicantur et de castimonia eorum tempore nuptiarum. Conc. Carthag. IV, tit. 13, c. 15.
 De his qui nuptias damnant. Conc. Gangren. tit. 1, c. 4.
 Si quis dixerit vel crediderit conjugia hominum, quae secundum legem divinam licita habentur, exsecrabilia esse, anathema sit. Conc. Tolet. I, ex regulis fidei catholicae contra Priscillianos, tit. 16, c. 46.
@@ -2411,7 +2410,7 @@ Non debere condemnantem nuptias a viro discedere. In quo supra, tit. 14.
 Non licere in Quadragesima nuptias fieri. Conc. Laod. tit. 52, c. 7.
 
 
-[0073D] {#pl.84.0073d}
+[73D] {#pl.84.73d}
 Non licere Christianos ad nuptias euntes vallare vel saltare. In quo supra, tit. 53.
 De eo qui sororem sponsae suae vitiaverit. Conc. Ancyr. tit. 25, c. 2.
 De parentibus qui fidem sponsalium frangunt. Conc. Eliberit. tit. 54, c. 38.
@@ -2421,11 +2420,11 @@ Quod debeant feminae quae captis viris aliis nupserint de captivitate reversis p
 Quod non probetur esse culpabilis qui uxorem captivi in matrimonio videtur esse sortitus. In quo supra, tit. 2.
 
 
-[0074B] {#pl.84.0074b}
+[74B] {#pl.84.74b.3}
 Si viri de captivitate reversi in dilectione suarum conjugum perseverant, recipient eas. In quo supra, tit. 3.
 
 
-[0074C] {#pl.84.0074c}
+[74C] {#pl.84.74c}
 Ut si mulieres ad priores maritos redire noluerint, velut impiae ecclesiastica communione privandae sunt. In quo supra, tit. 4.
 Quod aliud sit uxor, aliud concubina, nec erret quisquis filiam suam in matrimonio concubinam habenti dederit. Epistola Leonis ad Rusticum 66, tit. 4.
 Quod non sit conjugii duplicatio quando ancilla rejicitur et uxor assumitur. In quo supra, tit. 5.
@@ -2437,7 +2436,7 @@ De viduis et virginibus; quod quae voluerint continentiam teneant, et quae nuber
 ### TITULUS III. De raptoribus.
 
 
-[0074D] {#pl.84.0074d}
+[74D] {#pl.84.74d}
 TITULUS III. De raptoribus.
 De desponsatis puellis et ab aliis corruptis, ut etiam cum damno pudoris restituantur sponsis. Conc. Ancyr. tit. 11, c. 2.
 De his qui sibi rapiunt uxores vel eis auxilium praestiterint. Conc. Chalced. tit. 27, c. 11.
@@ -2450,7 +2449,7 @@ De saecularibus ut sine judicio episcopi culpabiles conjuges non relinquant. Con
 Ut neque dimissus neque dimissa alteri conjungatur. Conc. Milevit. tit. 17, c. 19.
 
 
-[0075A] {#pl.84.0075a}
+[75A] {#pl.84.75a}
 Ut cujus uxor adulteraverit aliam non recipiat. Conc. Arelat. I, tit. 10, c. 21.
 De feminis quae relictis viris suis aliis nubunt. Conc. Eliber. tit. 8, c. 38.
 De feminis quae adulteros maritos relinquunt et aliis nubunt. In quo supra, tit. 9.
@@ -2462,7 +2461,7 @@ Ut secunda conjugia saecularibus non negentur quibus tamen ad clerum minime conc
 Presbyterum ad secundas nuptias orare non licere. Conc. Neocaesar. tit. 7, c. 3.
 
 
-[0075B] {#pl.84.0075b}
+[75B] {#pl.84.75b}
 De presbyteris ut ad secundas nuptias non vadant. In excerptis Martini, tit. 38, c. 64.
 De his qui multis nuptiis irruunt. In excerptis Martini, tit. 80, c. 64.
 Ut secundo licet legitime nubentes nisi poenituerint non communicent. Conc. Laod. tit. 1, c. 7.
@@ -2478,7 +2477,7 @@ De eo qui uxorem habens saepius moechatur. Conc. Eliber. tit. 47, c. 38.
 De viris conjugatis postea in adulterium lapsis. Conc. eodem, tit. 69.
 
 
-[0075C] {#pl.84.0075c}
+[75C] {#pl.84.75c}
 De eo qui uxorem habet, si concubinam habuerit, non communicet. Conc. Tolet. I, tit. 17, c. 46.
 Quod cum viri cum adulteris uxoribus non conveniant, in utroque sexu adulterium religio Christiana condemnet. Epist. Innocentii ad Exuperium 8, tit. 4.
 De his qui post baptismum omni tempore incontinentiae voluptatibus dediti ultimo vitae poenitentiam poscunt. Epist. Innocentii ad Exuperium 8, tit. 2.
@@ -2490,7 +2489,7 @@ De saecularibus qui suas conjuges derelinquunt. Conc. Agath. tit. 25, c. 30.
 De relicta catechumeni si alterum duxerit; quod si fidelis mulier sit quae ducitur, et noverit virum inculpatam uxorem relinquere, in fine communicet. Conc. Eliberit. tit. 10, c. 38.
 
 
-[0075D] {#pl.84.0075d}
+[75D] {#pl.84.75d}
 De mulieribus quae lenocinium fecerint. Conc. eodem. tit. 12.
 De feminis quae usque ad mortem cum alienis viris adulterantur. Conc. Eliber. tit. 64, c. 38.
 Ne fidelis catechumena comatos aut cinerarios viros habeat. Conc. eodem, tit. 67.
@@ -2506,7 +2505,7 @@ Non debere filios occasione religionis parentes suos despicere. Conc. eodem, tit
 ### TITULUS X. De parentibus qui filios suos necant.
 
 
-[0076A] {#pl.84.0076a}
+[76A] {#pl.84.76a}
 TITULUS X. De parentibus qui filios suos necant.
 De mulieribus quae fornicatae partus suos necant. Conc. Ancyr. tit. 21, c. 2.
 De catechumena adultera quae filium necat. Conc. Eliber. tit. 68, c. 38.
@@ -2519,7 +2518,7 @@ De his qui aborsum faciunt vel natos suos exstinguunt. Conc. Ilerd. tit. 2, c. 4
 TITULUS XI. De expositis infantibus.
 
 
-[0076B] {#pl.84.0076b}
+[76B] {#pl.84.76b}
 Ut qui expositum invenerit ecclesiam contestetur. Conc. Vasen. I, tit. 9, c. 28.
 Ut qui praeter constitutum expositum reposcit ut homicida habeatur. Conc. eodem, tit. 10.
 De expositis inventis ut id quod constitutum est observetur. Conc. Agath. tit. 24, c. 30.
@@ -2533,7 +2532,7 @@ De incestis ut quandiu in scelere sunt inter catechumenos habeantur. Conc. Ilerd
 De his qui proximis se copulant ut a communione Christi separentur. Conc. Tolet. II, tit. 5, c. 47.
 
 
-[0076C] {#pl.84.0076c}
+[76C] {#pl.84.76c}
 De muliere quae duos fratres in conjugio, vel viro qui duas sorores habuerit. In excerptis Martini, tit. 79, c. 64.
 De his qui privignas suas ducunt. Conc. Eliber. tit. 66, c. 38.
 Mulierem duobus fratribus et virum duabus sororibus nubere non licere. Conc. Neocaesar. tit. 3, c. 3.
@@ -2548,7 +2547,7 @@ De his qui se animalibus commiscuerunt. In excerptis Martini, tit. 81, c. 64.
 De his qui irrationabiliter vixerunt. Conc. Ancyr. tit. 16, c. 2.
 
 
-[0076D] {#pl.84.0076d}
+[76D] {#pl.84.76d}
 De his qui sicut muta animalia vixerunt, ut inter energumenos orent. Conc. eodem, tit. 17.
 
 ### TITULUS XV. De observatione vanitatum.
@@ -2561,7 +2560,7 @@ Quod non liceat Christianis observationes diversas attendere. Conc. eodem, tit. 
 De eo quod non liceat Kalendas observare. Conc. eodem, tit. 73.
 
 
-[0077A] {#pl.84.0077a}
+[77A] {#pl.84.77a}
 De eo quod non liceat medicinales herbas cum aliqua observatione colligere. Conc. eodem, tit. 74.
 De eo quod non liceat mulieres Christianas in lanificiis aliquid observate. Conc. eodem, tit. 75.
 De religiosis et saecularibus qui divinationes attendunt. Conc. Aurel. I, tit. 26, c. 31.
@@ -2576,13 +2575,13 @@ TITULUS XVII. De homicidis voluntariis et falsis testibus, adulteris et furibus,
 De his qui volentes homicidium fecerint. Conc. Ancyr. tit. 22, c. 2.
 
 
-[0077B] {#pl.84.0077b}
+[77B] {#pl.84.77b}
 De homicidis et falsis testibus ne communicent. Conc. Agath. tit. 37, c. 30.
 De his qui servos suos extra judicem necant. Conc. eodem, tit. 62.
 De homicidis et adulteris et furibus si ad ecclesiam confugerint. Conc. Aurel. I, tit, 1, c. 31.
 
 
-[0078A] {#pl.84.0078a}
+[78A] {#pl.84.78a}
 Si quicunque per maleficium hominem interfecerit. Conc. Eliber. tit. 6, c. 38.
 De his qui sibi quacunque negligentia mortem infecerunt, ut eorum commemoratio in oblatione non fiat: similiter et de his qui pro suis sceleribus puniuntur. Conc. Bracar. I, tit. 16, c. 63.
 De homicidio voluntario et non voluntario. In excerptis Martini, tit. 78, c. 64.
@@ -2594,7 +2593,7 @@ De his qui ad ecclesiam confugiunt ne tradantur. Conc. Araus. tit. 15, c. 27.
 Ut nullus pro suis mancipiis, qui ad ecclesiam confugiunt, occupet mancipia clericorum. Conc. eodem. tit. 6.
 
 
-[0078B] {#pl.84.0078b}
+[78B] {#pl.84.78b}
 Si clericus servum aut discipulum de ecclesia traxerit ut poenitentiam agat. Conc. Ilerd. tit. 8, c. 44.
 De his qui jubente episcopo omissa culpa ab ecclesia exire contemnunt. Conc. eodem, tit. 10.
 De his qui ad ecclesiam confugium faciunt. Conc. Tolet. XII, tit. 10, c. 57.
@@ -2605,15 +2604,15 @@ LIBER SEXTUS. DE GENERALIBUS REGULIS CLERICORUM CAETERORUMQUE CHRISTIANORUM ET R
 ### TITULUS I. De populis docendis.
 
 
-[0077] {#pl.84.0077}
+[77] {#pl.84.77}
 TITULUS I. De populis docendis.
 
 
-[0077B] {#pl.84.0077b}
+[77B] {#pl.84.77b.2}
 Docendus est populus, non sequendus. Epist. Coelestini ad episcopos per Apuliam 35, tit. 3.
 
 
-[0077C] {#pl.84.0077c}
+[77C] {#pl.84.77c}
 Ne putetur valere petitio populorum et voluntas domini desideratur. Epist. Hilarii ad Ascanium et universos Tarraconenses 75, tit. 4.
 Ut laicus praesentibus clericis non doceat. Conc. Carthag. IV, tit. 98, c. 15.
 
@@ -2626,7 +2625,7 @@ De laicis qui in solemnitatibus majoribus ad civitatem non veniunt. Conc. eodem,
 Ut nullus civium festivitates majores in villa celebret. Conc. Aurelian. I, tit. 21, c. 31.
 
 
-[0077D] {#pl.84.0077d}
+[77D] {#pl.84.77d}
 Ut tribus hebdomadibus quae sunt ante Epiphaniam ab ecclesia nemo recedat. Conc. Caesaraug. I, tit. 4, c. 41.
 De laicis quibus temporibus communicare debeant. Conc. Agath. tit. 18, c. 30.
 De his qui intrantes ecclesiam per nimiam luxuriam suam a sacramento se abstinent. In excerptis Martini, tit. 83, c. 64.
@@ -2639,11 +2638,11 @@ De his qui in ecclesia libellos famosos ponunt. Conc. Eliber. tit. 52, c. 38.
 Nulli Christiano licere cum mulieribus lavacra exercere. Conc. Laod. tit. 30, c. 7.
 
 
-[0078B] {#pl.84.0078b}
+[78B] {#pl.84.78b.2}
 De viris ac mulieribus qui vestimenta sua ad ornandam pompam saeculi dederint. Conc. Eliber. tit. 57, c. 38.
 
 
-[0078C] {#pl.84.0078c}
+[78C] {#pl.84.78c}
 De his qui tabulas ludunt. Conc. eodem, tit. 79.
 De eo quod liceat Christianis prandia ad monumenta portare. In excerptis Martini, tit. 69, c. 64.
 De continentibus et usu palliorum. Conc. Gangr. tit. 12, c. 4.
@@ -2657,7 +2656,7 @@ De aurigis et pantomimis si convertantur. Conc. Eliber. tit. 62, c. 38.
 ### TITULUS IV. De discordia et oblationibus clericorum atque laicorum.
 
 
-[0078D] {#pl.84.0078d}
+[78D] {#pl.84.78d}
 TITULUS IV. De discordia et oblationibus clericorum atque laicorum.
 Discordantes episcopos, si non timor Dei, synodus reconciliet. Conc. Carthag. IV, tit. 25, c. 15.
 Episcopi dissidentes clericos sive laicos concordare compellant. Conc. eodem, tit. 26.
@@ -2671,7 +2670,7 @@ Clerici non exsecratis, sed praegustatis carnibus abstineant si voluerint. In ex
 De totius ordinis clericis se abstinentibus a carne. Conc. Ancyr. tit. 14, c. 2.
 
 
-[0079A] {#pl.84.0079a}
+[79A] {#pl.84.79a}
 De his qui praeter idolo immolatum et suffocatum et sanguinem carnes comedentem damnant. Conc. Gangr. tit. 2, c. 4.
 De clericis ab esca carnium abstinentibus. Conc. Bracar. I, tit. 14, c. 63.
 De damnatione Priscillianorum, qui se a carnibus abstinent. Epist. Vigilii ad Profuturum 96, tit. 1.
@@ -2681,7 +2680,7 @@ Carnibus avium et pecorum non pro exsecratione sed pro castigatione corporis abs
 De regulis feminarum.
 
 
-[0080A] {#pl.84.0080a}
+[80A] {#pl.84.80a}
 De feminarum epistolis. Conc. Eliber. tit. 81, c. 38.
 Ut feminae fideles a virorum alienorum coetibus separentur. Conc. Caesaraug. I, tit. 1, c. 41.
 Non debere mulierem continentiae causa virilem habitum usurpare. Conc. Gangren. tit. 13, c. 4.
@@ -2694,11 +2693,11 @@ LIBER SEPTIMUS. DE HONESTATE ET NEGOTIIS PRINCIPUM.
 ### TITULUS I. De reverentia principum Dei sacerdotibus exhibenda.
 
 
-[0079] {#pl.84.0079}
+[79] {#pl.84.79}
 TITULUS I. De reverentia principum Dei sacerdotibus exhibenda.
 
 
-[0079B] {#pl.84.0079b}
+[79B] {#pl.84.79b}
 De allocutione Martiani Augusti ad sanctam synodum Chalcedonensem. Initium hujus concilii, c. 11.
 Allocutio Reccaredi principis ad sanctam synodum Toletanam. Principium concilii Toletani III, c. 48.
 Commemoratio de allocutione Sisenandi principis ad synodum Toletanam. Principium concilii Toletani IV, c. 49.
@@ -2712,7 +2711,7 @@ De electione principum. Conc. Tolet. IV, tit. 75, c. 49.
 ### TITULUS III. De laude operum regum.
 
 
-[0079C] {#pl.84.0079c}
+[79C] {#pl.84.79c}
 TITULUS III. De laude operum regum.
 De laude Reccaredi principis quod per eum ad catholicam fidem gens Gothorum conversa est. Epist. Gregorii ad Reccaredum regem, c. 100, tit. 1.
 De constitutione ejusdem quod non sit auro corrupta. Epist. ejusdem ad quem supra, tit. 3.
@@ -2725,7 +2724,7 @@ Ut principes humilitatem cordis habeant. Epist. Gregorii ad Reccaredum regem, c.
 Ut principes castitati corporis studeant. Epist. ejusdem ad quem supra, tit. 5.
 
 
-[0079D] {#pl.84.0079d}
+[79D] {#pl.84.79d}
 Ut principes moderati et mites erga subjectos existant. Ejusdem ad quem supra, tit. 6.
 Ubi admonetur imperator ut constitutis apostolicae sedis obtemperet cum argutione patenti. Epistola Anastasii ad Anastasium Augustum 84, tit. 6.
 Ut Alexandrinos imperator admoneat ad fidem sinceram et pacem redire catholicam. Epist. Anastasii ad Anastasium 84, tit. 5.
@@ -2737,7 +2736,7 @@ De custodia salutis regum et defensione prolis eorum. Conc. Tolet. V, tit. 2, c.
 De custodia vitae principum et defensione praecedentium regum a sequentibus adhibenda. Conc. Tolet. VI, tit. 18, c. 51.
 
 
-[0080B] {#pl.84.0080b}
+[80B] {#pl.84.80b}
 De his qui principes maledicere praesumunt. Conc. Tolet. V, tit. 5, c. 50.
 Quod in celebritate cunctorum conciliorum synodus Toletana tempore Sisenandi principis habita debeat reserari. Conc. eodem; tit. 7.
 De incolumitate et adhibenda dilectione regiae prolis. Conc. Tolet. VI, tit. 16, c. 51.
@@ -2755,7 +2754,7 @@ De commonitione plebis ne in principes delinquat. Conc. Tolet. IV, tit. 75, c. 4
 ### TITULUS VIII. De non violanda fide principibus promissa.
 
 
-[0080C] {#pl.84.0080c}
+[80C] {#pl.84.80c}
 TITULUS VIII. De non violanda fide principibus promissa.
 De transgressione fidei quae promittitur principibus. Conc. Tolet. IV, tit. 75, c. 49.
 De non violandis juramentis in salutem regiam datis. Conc. Tolet. X, tit. 2, c. 55.
@@ -2769,7 +2768,7 @@ De his qui rege superstite aut sibi aut aliis ad futurum provident regnum, et de
 ### TITULUS X. De fidelibus regum.
 
 
-[0080D] {#pl.84.0080d}
+[80D] {#pl.84.80d}
 TITULUS X. De fidelibus regum.
 Ut regum fideles a successoribus regni a rerum jure non fraudentur pro servitutis mercede. Conc. Tolet. V, tit. 6, c. 50.
 De honore primatuum palatii. Conc. Tolet. VI, tit. 13, c. 51.
@@ -2786,11 +2785,11 @@ LIBER OCTAVUS. DE DEO ET DE HIS QUAE SUNT CREDENDA DE ILLO.
 ### TITULUS I. Quod unus sit Deus qui omnia fecerit et qui legem atque Evangelia dederit.
 
 
-[0081] {#pl.84.0081}
+[81] {#pl.84.81}
 TITULUS I. Quod unus sit Deus qui omnia fecerit et qui legem atque Evangelia dederit.
 
 
-[0081A] {#pl.84.0081a}
+[81A] {#pl.84.81a}
 Quod Deus solus et mundum et omnia instrumenta ejus fecerit. Conc. Tolet. I. De regula fidei, tit. 1, c. 46.
 Quod ille solus Deus fecerit mundum, de quo scriptum est: In principio fecit Deus coelum et terram. In quo supra, tit. 9.
 Quod nihil sit quod se extra divinitatem possit extendere. In quo supra, tit. 14.
@@ -2802,7 +2801,7 @@ Ut Trinitas et credatur et praedicetur. Conc. Carthag. II, tit. 1, c. 13.
 Regula fidei de Trinitate contra Priscillianos. Conc. Tolet. I, c. 46.
 
 
-[0081B] {#pl.84.0081b}
+[81B] {#pl.84.81b}
 Quod non sit idem Pater qui Filius vel Paraclitus. In quo supra, tit. 2.
 Quod non sit Filius qui Pater vel Paraclitus. In quo supra, tit. 3.
 Quod non sit Paraclitus qui Pater vel Filius. In quo supra, tit. 4.
@@ -2815,7 +2814,7 @@ TITULUS III. De mysterio incarnationis Christi.
 De duabus Christi naturis et mysterio Trinitatis. Epist. Hormisdae ad Epiphanium 93, § 2.
 
 
-[0081C] {#pl.84.0081c}
+[81C] {#pl.84.81c}
 De divinitate et humanitate Domini nostri Jesu Christi. Epist. Hormisdae ad Justinum imperatorem, 86, tit. 3.
 Adversus id quod dicitur ideo unigenitum Christum quia solus sit de Virgine natus. Epist. Leonis ad Thuribium Asturicensem, 61, tit. 3.
 Quod et carnem et animam Filius Dei susceperit. Conc. Tolet. I, ex regula fidei, tit 5, c. 46.
@@ -2826,21 +2825,21 @@ De duabus in Christo naturis et una persona multa testimonia Patrum. Conc. Hispa
 Confitendum Deum esse veraciter Emmanuel et Dei genitricem Mariam virginem quae peperit secundum quod scriptum est Verbum carnem factum. Directum Nestorio a Cyrillo et convenienti synodo, tit. 1, c. 10.
 
 
-[0081D] {#pl.84.0081d}
+[81D] {#pl.84.81d}
 Confitendum Verbum Dei Patris unigenitum propriae carni ita ut unus sit Christus, Deus scilicet simul et homo. In quo supra, tit. 2, c. 10.
 Confitendum duas substantias in Christo post unitatem non sola potestate, sed conventu naturali, qui per unitatem factus est, esse conjunctas. In quo supra, tit. 3, c. 10.
 Quae apostolicis et evangelicis vocibus de Christo dicuntur non ita dividenda sunt ut soli naturae Dei deputentur quae digna Deo sunt, et soli naturae hominis quae digna hominis sunt. In quo supra, tit. 4, c. 10.
 Confitendum Christum non ita esse hominem, quasi Theophoron, id est Deum ferentem, sed veraciter filium per naturam secundum quod Verbum caro factum est, similiter ut nos, communicasse carni et sanguini. In quo supra, tit. 5, c. 10.
 
 
-[0082A] {#pl.84.0082a}
+[82A] {#pl.84.82a}
 Confitendum Christum non solum in hoc esse Deum quod Verbum est Patris, sed et in eo quod Verbum caro factum est, Deum et hominem esse unum Christum Deum. In quo supra, tit. 6, c. 10.
 Non ita confitendum Christum velut hominem Dei operatione Verbo conjunctum ut quasi alteri praeter ipsum existenti Unigeniti gloria tribuatur. In quo supra, tit. 7, c. 10.
 Non confitendum in Christo adorandum hominem cum Deo quasi alter cum altero adoretur, sed una supplicatione atque glorificatione Verbum caro factum idem adorandus et glorificandus est unus Christus. In quo supra, tit. 8, c. 10.
 Non confitendum Jesum ita per Spiritum sanctum operatum fuisse miracula quasi aliena virtute usus fuisset, sed vere per suum spiritum complevit signa quae voluit. In quo supra, tit. 8, c. 10.
 
 
-[0082B] {#pl.84.0082b}
+[82B] {#pl.84.82b}
 Confitendum Jesum hunc ipsum factum esse pontificem et apostolum confessionis nostrae qui Verbum caro factum est, non alterum praeter ipsum specialiter ex muliere hominem natum. Confitendum etiam pro nobis tantum obtulisse sacrificium et non pro se. In quo supra, tit. 10, c. 10.
 Confitendum Verbum Dei et passum carne et crucifixum carne et mortem carne gustasse, factumque primogenitum ex mortuis secundum quod vita est et vivificans Deus. In quo supra, tit. 12, c. 10.
 
@@ -2850,7 +2849,7 @@ Adversus id quod Deum Dominum pro patre credunt fuisse cum patre. Epist. Leonis 
 Quod integrum hominem susceperit Christus sine peccato et quod unus sit Christus ante saecula ex Patre, in tempore ex Virgine natus. Epist. Damasi ad Paulinum I, tit. 1 et 2.
 
 
-[0082C] {#pl.84.0082c}
+[82C] {#pl.84.82c}
 Contra eos qui in duos filios dispensationis dominicae mysterium scindere moliuntur. Epistola Leonis ad Flavianum episcopum, 38, tit. 2.
 Contra eos qui passibilem divinitatem unigeniti Filii Dei audent asserere. In quo supra, tit. 3.
 Contra eos qui in duabus naturis Christi temperamentum vel confusionem argumentantur. In quo supra, tit. 4.
@@ -2858,7 +2857,7 @@ Contra eos qui coelestem aut alterius cujusquam substantiae existere formam serv
 Contra eos qui duas quidem ante adunationem naturas Domini delirant, unam vero post adunationem fingunt. In quo supra, tit. 6, et epistola Petri episcopi Ravennensis ad Eutichetem ubi contra ejus errores illi apto exemplo respondet, 39.
 
 
-[0082D] {#pl.84.0082d}
+[82D] {#pl.84.82d}
 Quod in una Domini nostri Jesu Christi persona gemina sit deitatis et humanitatis asserenda natura. Epist. Leonis ad Leonem Augustum, 60, § 2.
 De capitulis fidei ex sanctorum Patrum libris collectis de eo ipso. In quo supra, § 3.
 Epistola Leonis papae ad Flavianum Constantinopolitanum episcopum ubi quaerit quod Eutiches contra fidem catholicam sentiens a communione Ecclesiae ab eo fuerit separatus. Ex integro. 37.
@@ -2866,7 +2865,7 @@ De subdoli hostis insidiis. Rescriptum Flaviani ad Leonem papam, tit. 1, pag. 51
 De fraudulenta subtilitate haereticorum. In eodem, tit. 2.
 
 
-[0083A] {#pl.84.0083a}
+[83A] {#pl.84.83a}
 De blasphemiis Eutichetis. In eodem, tit. 3.
 De excommunicatione ejus justissima. In quo supra, tit. 4.
 Ubi subscripsit de exsilio Eutichetis ut ad secretiora loca eum transferret quia ubi positus erat adhuc prava docebat. Epist. Leonis ad Marcianum Augustum, 59.
@@ -2876,7 +2875,7 @@ Adversus Nestorii et Eutichetis blasphemias. Epistola Hormisdae ad Justinianum i
 Ubi Leo episcopus provocat congregatos episcopos Eutichetis blasphemias condemnare. Epist. Leonis ad Ephesinam synodum, 40.
 
 
-[0083B] {#pl.84.0083b}
+[83B] {#pl.84.83b}
 De secunda synodo Ephesina in qua Eutichetis haeresis quorumdam episcoporum pravo intellectu adjuta est, unde hortatur Leo episcopus Theodosium Augustum ut priscae fidei constitutio ab eis non violetur donec sacerdotes totius orbis coadunentur. Epist. Leonis et universae synodi ad Theodosium Augustum, 41.
 Contra eamdem secundam Ephesinam synodum ut ejus errores in alia synodo retractentur, Epist. Leonis ad Polcheriam Augustam, 42.
 Propter id ipsum. Epist. Leonis ad Pulcheriam Augustam, 43.
@@ -2885,7 +2884,7 @@ Ubi scribit Leo ut de eo quod de incarnatione Filii Dei ab Anatolio Constantinop
 Ubi petit a Pulcheria Augusta ea quae superius a Theodosio Augusto postulavit. Epist. Leonis ad Pulcheriam Augustam, 46.
 
 
-[0083C] {#pl.84.0083c}
+[83C] {#pl.84.83c}
 De commendatione eorum qui ad principem cum Patrum auctoritate directi sunt. Epist. Leonis ad Faustum et Martinum, caeterosque presbyteros, 47.
 
 ### TITULUS V. Contra Arianos de fide sanctae Trinitatis.
@@ -2896,7 +2895,7 @@ Spiritum sanctum a Patre et Filio procedere et coaeternum et coessentialem esse 
 In Patre et Filio et Spiritu sancto personas distinguendas et unius divinitatis substantiam agnoscendam. In quo supra, tit. 4.
 
 
-[0083D] {#pl.84.0083d}
+[83D] {#pl.84.83d}
 Dominum nostrum Jesum Christum et Spiritum sanctum Patre minores esse et gradibus separari, creaturamque dici penitus non debere. In quo supra, tit. 5.
 Patrem et Filium et Spiritum sanctum unius substantiae, omnipotentiae, aeternitatis esse credendum. In quo supra. tit. 6.
 Nescire Filium Dei Deum quae Pater sciat non esse dicendum. In quo supra, tit. 7.
@@ -2906,7 +2905,7 @@ Spiritum sanctum, sicut Patrem et Filium, verum Deum et omnipotentem esse creden
 Fidem et communionem catholicam praeter universalem Ecclesiam, quam Nicaena, Constantinopolitana, prima Ephesina et Chalcedonensis constitutio tenet, non esse credendam. In quo supra, tit. 11.
 
 
-[0084A] {#pl.84.0084a}
+[84A] {#pl.84.84a}
 Patrem et Filium et Spiritum sanctum honore et gloria divinitatis non esse separandum aut distinguendum. In quo supra, tit. 12.
 Filium Dei at Spiritum sanctum cum Patre esse glorificandos et honorandos. In quo supra, tit. 13.
 Gloria et honor Patri et Filio et Spiritui sancto esse dicendum. In quo supra, tit. 14.
@@ -2919,7 +2918,7 @@ Astrologiae et mathesi non esse credendum. In quo supra, tit. 15.
 Non sequendam Priscilliani sectam nec in salutari baptismo contra sedem Petri apostoli faciendum. In quo supra, tit. 18.
 
 
-[0084B] {#pl.84.0084b}
+[84B] {#pl.84.84b}
 De natali Domini quod in eo Priscillianistae jejunia celebrant. Epist. Leonis papae ad Thuribium Asturicensem episcopum, 61, tit. 4.
 Adversus id quod aiunt animam hominis ex divina esse substantia. Epist. eadem, tit. 5.
 Contra illud quod aiunt diabolum ex se vel ex chao esse et propriam habere naturam. Epist. ead. tit. 6.
@@ -2929,7 +2928,7 @@ Contra illud quod filios repromissionis ex sancto Spiritu dicunt esse conceptos.
 Contra id quod animas in coelestibus peccare credunt et secundum qualitatem peccati in hoc mundo accipere sortem vel bonam vel malam. Epist. ead. tit. 10.
 
 
-[0084C] {#pl.84.0084c}
+[84C] {#pl.84.84c}
 Contra id quod fatalibus stellis dicant animas hominum obligatas. Epist. ead. tit. 11.
 Contra id quod sub aliis potestatibus partes animae, sub aliis corporis membra describunt. Epist. ead. tit. 12.
 Contra id quod patriarcharum nomina per singula corporis membra disponunt. Epist. ead. tit. 13.
@@ -2942,7 +2941,7 @@ TITULUS VII. Contra Pelagianos de libero arbitrio.
 Contra Pelagianos qui dicunt etiam sine peccato mori potuisse Adam. Conc. Milevit. tit. 1, c. 19.
 
 
-[0084D] {#pl.84.0084d}
+[84D] {#pl.84.84d}
 Quod juxta Apostoli testimonium etiam parvuli qui nihil peccati adhuc commiserunt omnes in peccatorum remissionem baptizentur. Conc. eod. tit. 2.
 Quod gratia Dei non solum peccata dimittat, sed etiam adjuvet ne committantur. Conc. eod. tit. 3.
 Quod per gratiam Dei sciamus quid facere debeamus et diligere ut faciamus. Conc. eod. tit. 4.
@@ -2953,7 +2952,7 @@ Quod a sanctis veraciter dicatur: Dimitte nobis debita nostra. Conc. eod. tit. 8
 De Prospero et Hilario qui quosdam Galliae presbyteros accusant Pelagii sectatores. Epistola Coelestini ad episcopos Galliae 33, tit. 1.
 
 
-[0085A] {#pl.84.0085a}
+[85A] {#pl.84.85a}
 De sancto Augustino mira laudis assertio. Epist. ead. tit. 2.
 Praeteritorum sedis apostolicae episcoporum auctoritates de gratia Dei. Epist. ead. tit. 3.
 Quod Adam omnes homines laeserit, nec quemquam nisi Christi gratia posse salvari. Epist. ead. tit. 4.
@@ -2967,7 +2966,7 @@ Quod gratia Dei non solum peccata dimittat, sed etiam adjuvet ne committantur, e
 ### TITULUS VIII. De damnatione haeresum et haereticorum.
 
 
-[0085B] {#pl.84.0085b}
+[85B] {#pl.84.85b}
 TITULUS VIII. De damnatione haeresum et haereticorum.
 De damnatione quorumdam haereticorum. Epistola Damasi ad Paulinum II, tit. 1.
 De eo quod plurimi Manichaeorum vigilantia papae Leonis in urbe Roma detecti sunt. Epist. papae Leonis ad episcopos per Italiam 62.
@@ -2975,7 +2974,7 @@ Adversus Jovinianum haereticum ejusque socios ab Ecclesiae unitate removendos, u
 De Bubalio et Tauriano damnatis a provincialibus episcopis quorum sententiam sedes apostolica retractare curavit. Epist. Innocentii ad Rufum et caeteros per Macedoniam 12.
 
 
-[0086A] {#pl.84.0086a}
+[86A] {#pl.84.86a}
 De Bonosiacis qui Judaeis sunt comparandi. Epist. Innocentii ad Laurentium Siniensem 25.
 De damnatione Sabellianae et Priscillianae haeresis. Ex capitulis contra nequissimas sectas. Synodo Bracar. I, tit. 1, c. 63.
 Damnatio haeresum et confessionis confirmatio. Edictum Reccaredi regis in Conc. Tolet. III, c. 48.
@@ -2987,7 +2986,7 @@ Ariminense concilium ex toto corde respuendum atque damnandum. In quo supra, tit
 TITULUS IX. De damnatione concilia Patrum non recipientium.
 
 
-[0086B] {#pl.84.0086b}
+[86B] {#pl.84.86b}
 Cui sancta fides Ecclesiae catholicae non placet anathema sit. Conc. Tolet. III, ex capitulis contra Arianos, tit. 18, c. 48.
 Qui fidem spernit Nicaeni concilii anathema sit. In quo supra, tit. 19, c. 48.
 Qui fidem concilii Constantinopolitani veram non esse dixerit anathema sit. In quo supra, tit. 20.
@@ -3001,11 +3000,11 @@ LIBER NONUS. DE ABDICATIONE HAERETICORUM ET USIBUS EORUM.
 ### TITULUS I. De vitandis haereticis eorumque usibus.
 
 
-[0085] {#pl.84.0085}
+[85] {#pl.84.85}
 TITULUS I. De vitandis haereticis eorumque usibus.
 
 
-[0085C] {#pl.84.0085c}
+[85C] {#pl.84.85c}
 Non debere catholicos in ea, quae martyria sua haeretici dicunt, intrare. Conc. Laod. tit. 9, c. 7.
 Non debere Christianos judaizare vel sabbatizare. Conc. eod. tit. 29.
 Non oportere ab haereticis benedictiones accipere quia maledictiones sunt. Conc. eod. tit. 32.
@@ -3016,7 +3015,7 @@ Non licere ab haereticis vel Judaeis feriatica quae mittuntur accipere, vel cum 
 Non licere a Judaeis azyma accipere. Conc. eod. tit. 38.
 
 
-[0085D] {#pl.84.0085d}
+[85D] {#pl.84.85d}
 Non licere cum Paganis festa celebrare. Conc. eod. tit. 39.
 Ut haereticorum coetus non ecclesia sed conciliabulum sit. Conc. Carthag. IV, tit. 71, c. 15.
 Ut cum haereticis nec orandum sit nec psaliendum. Conc. eod. tit. 75.
@@ -3027,7 +3026,7 @@ De frugibus fidelium ne a Judaeis benedicantur. Conc. Eliber. tit. 49, c. 38.
 TITULUS II. De vitandis conviviis haereticorum.
 
 
-[0086C] {#pl.84.0086c}
+[86C] {#pl.84.86c}
 Ut Christiani Judaeorum vitent convivia. Conc. Agath. tit. 40, c. 30.
 De Christianis qui cum Judaeis vescuntur. Conc. Eliber. tit. 50, c. 38.
 Cum rebaptizatis fideles religiosi nec in cibo participent. Conc. Herd. tit. 14, c. 44.
@@ -3039,7 +3038,7 @@ Non debere catholicos haereticorum matrimonio sociari. Conc. Laod. tit. 10, c. 7
 De non miscendis conjugiis cum haereticis nec dandis Christianorum filiis, illorum autem accipiendis. Conc. eod. tit. 31.
 
 
-[0086D] {#pl.84.0086d}
+[86D] {#pl.84.86d}
 De cavendis haereticorum conjugiis. Conc. eod. tit. 31.
 Feminae fideles, quae Gentilibus se conjunxerint, excommunicentur, Conc. Arelat. I, tit. 11, c. 21.
 De catholicis ne haereticorum connubiis copulentur. Conc. Agath. tit. 67, c. 30.
@@ -3047,7 +3046,7 @@ Quod puellae Christianae in matrimonium dari Gentilibus possunt propter adulteri
 De puellis fidelibus ne infidelibus jungantur. Conc. eod. tit. 16.
 
 
-[0087A] {#pl.84.0087a}
+[87A] {#pl.84.87a}
 De his qui filias suas sacerdotibus Gentilium conjungunt. Conc. eod. tit. 17.
 
 ### TITULUS IV. De Judaeorum fide, illisque consentientibus contra fidem.
@@ -3062,7 +3061,7 @@ TITULUS V. De uxoribus et filiis Judaeorum ac ne subditos emptos habeant Christi
 De Christianorum et Judaeorum conjugiis et filiis eorum. Conc. Tolet. IV, tit. 63, c. 49.
 
 
-[0087B] {#pl.84.0087b}
+[87B] {#pl.84.87b}
 Ut Judaeis uxores vel concubinas Christianas habere, sive comparare mancipia Christiana, et judaizare, vel publica officia peragere non liceat. Conc. Tolet. III, tit. 4, c. 48.
 De filiis Judaeorum ut a parentibus separati Christianis debeant deputari. Conc. Tolet. IV, tit. 60, c. 49.
 De filiis Judaeorum, ne praevaricatis parentibus et damnatis a rebus parentum exsules fiant. Conc. eod. tit. 61.
@@ -3071,7 +3070,7 @@ Ne Judaei quodcunque mancipium Christianum quocunque titulo habeant. Conc. eod. 
 De Judaeis baptizatis qui se sociant infidelibus Judaeis, ut Christianis illi donentur, isti caedibus deputentur. Conc. Tolet. IV, tit. 62, c. 49.
 
 
-[0087C] {#pl.84.0087c}
+[87C] {#pl.84.87c}
 Ut baptizati Judaei cum episcopis celebrent dies festos. Conc. Tolet. IX, tit. 17, c. 54.
 
 ### TITULUS VI. De haereticis ab Ecclesia suscipiendis.
@@ -3084,11 +3083,11 @@ De Cataphrygis ad Ecclesiam venientibus baptizandis. Conc. eod. tit. 8.
 De baptizatis a Donatistis qualiter suscipiantur. Conc. Carthag. III, tit. 48, c. 14.
 
 
-[0087D] {#pl.84.0087d}
+[87D] {#pl.84.87d}
 Ut Novatiani in communionem non suscipiantur, nisi suscepta poenitentiae credulitate erroreque damnato. Conc. Arelat. II, tit. 9, c. 22.
 
 
-[0088A] {#pl.84.0088a}
+[88A] {#pl.84.88a}
 Ut Photiniani et Paulianistae baptizentur. Conc. eod. tit. 10.
 De eo qui se ab haereticis separare voluerit ut ab Ecclesia catholica suscipiatur. Conc. Taurit. tit. 5, c. 25.
 De haereticis si in mortis discrimine convertantur. Conc. Araus. tit. 1, c. 27.
@@ -3103,7 +3102,7 @@ Quod Arianorum clerici non sint suscipiendi in suis officiis, quamvis eorum bapt
 ### TITULUS VIII. De gratulatione defensionis catholicae fidei.
 
 
-[0088B] {#pl.84.0088b}
+[88B] {#pl.84.88b}
 TITULUS VIII. De gratulatione defensionis catholicae fidei.
 Ubi gratiae Pulcheriae Augustae aguntur quod Nestorianam et Eutychianam haeresem fidei defensione destruxerit. Epist. Leonis ad Pulcheriam Augustam, 48.
 Ubi Martiano Augusto pro conservatione catholicae fidei gratulatur. Epist. Leonis ad Martianum Augustum 50.
@@ -3114,7 +3113,7 @@ Ubi gratias imperatori agit quod per Chalcedonense concilium pax sit Ecclesiae c
 TITULUS IX. De decretis defensionis sanctae fidei et non retractanda catholica fide.
 
 
-[0088C] {#pl.84.0088c}
+[88C] {#pl.84.88c}
 Synodus Ephesina prima adversus Nestorium ex integro. Epist. Ephesini concilii ad Nestorium post titulos c. 10.
 Edictum Valentiniani et Martiani imperatorum in confirmationem concilii Chalcedonensis ex integro post titulos c. 11, pag. 106.
 Sacra Valentiniani et Martiani ad Palladium praefectum contra Eutichetem. In eod. pag. 107.
@@ -3126,23 +3125,23 @@ Homilia Toletani concilii III a Leandro edita in laudem Ecclesiae ob conversione
 ### LIBER DECIMUS. DE IDOLOLATRIA ET CULTORIBUS EJUS AC DE SCRIPTIS PACIS ET MUNERIBUS MISSIS.
 
 
-[0088D] {#pl.84.0088d}
+[88D] {#pl.84.88d}
 LIBER DECIMUS. DE IDOLOLATRIA ET CULTORIBUS EJUS AC DE SCRIPTIS PACIS ET MUNERIBUS MISSIS.
 
 ### TITULUS I. De eversione idololatriae.
 
 
-[0087] {#pl.84.0087}
+[87] {#pl.84.87}
 TITULUS I. De eversione idololatriae.
 
 
-[0087D] {#pl.84.0087d}
+[87D] {#pl.84.87d.2}
 De idololatriis destruendis. Conc. Carthag. V, tit. 16, c. 16.
 De sacerdotibus qui idololatriam non everterint, vel illicite colita non prohibuerint ut sacrilegi teneantur. Conc. Arelat. II, tit. 23, c. 22.
 De his qui destruentes idola occiduntur ne martyres vocentur. Conc. Eliber. tit. 60, c. 38.
 
 
-[0088D] {#pl.84.0088d}
+[88D] {#pl.84.88d.2}
 Quod idololatriae cultura a sacerdotibus vel judicibus exquirenda est atque exterminanda. Conc. Tolet. III, tit. 16, c. 48.
 Ut prohibeant domini idola colere servis. Conc. Eliber. tit. 41, c. 38.
 Ne id quod idolothytum est fideles gratum accipiant. Conc. eod. tit. 40.
@@ -3150,7 +3149,7 @@ Ne id quod idolothytum est fideles gratum accipiant. Conc. eod. tit. 40.
 ### TITULUS II. De his qui idolis ante baptismum sacrificaverint.
 
 
-[0089A] {#pl.84.0089a}
+[89A] {#pl.84.89a}
 TITULUS II. De his qui idolis ante baptismum sacrificaverint.
 De his qui ante baptismum sacrificaverunt idolis. Conc. Ancyr. tit. 12, c. 2.
 
@@ -3164,7 +3163,7 @@ De apostatis ab Ecclesia separandis et his conversis recipiendis. Epist. Syricii
 ### TITULUS IV. De clericis et laicis Christianis lapsis a fide vel infidelium operibus mistis.
 
 
-[0089B] {#pl.84.0089b}
+[89B] {#pl.84.89b}
 TITULUS IV. De clericis et laicis Christianis lapsis a fide vel infidelium operibus mistis.
 De lapsis clericis ordinatis. Conc. Nic. tit. 10, c. 1.
 De his qui sponte lapsi sunt qualiter debeant poenitere, et de discretione temporum poenitentiae ipsorum. Conc. eod. tit. 11.
@@ -3175,7 +3174,7 @@ De clericis sive laicis quorum manus alii cum injuria super idolum sacrificia po
 De his qui in templis idolorum coenaverunt. In quo supra, tit. 4.
 
 
-[0089C] {#pl.84.0089c}
+[89C] {#pl.84.89c}
 De his qui timore ritus Gentilium peregerunt. Conc. eod. tit. 5.
 De his qui frequenter idolis immolaverunt. Conc. eod. tit. 7.
 De his qui vi coacti idolis immolaverunt. Conc. eod. tit. 8.
@@ -3186,7 +3185,7 @@ De lapsis qui de catholica fide in haeresem transeunt. Conc. Agath. tit. 60, c. 
 De his qui post baptismum idolis immolaverunt. Conc. Eliber. tit. 1, c. 38.
 
 
-[0089D] {#pl.84.0089d}
+[89D] {#pl.84.89d}
 De sacerdotibus gentilium qui post baptismum immolaverunt. Conc. eod. tit. 2.
 De eisdem si idolis tantum manus dederunt aut id ipsum post poenitentiam iteraverunt. Conc. eod. tit. 3.
 De eisdem si catechumeni adhuc immolant quando baptizentur. Conc. eod. tit. 4.
@@ -3197,7 +3196,7 @@ Quod qui preces vel criminales dictant habeantur immunes. Epist. Innocentii ad E
 De baptizatis qui postea conviviis Gentilium et escis immolatitiis usi sunt aut idola adoraverunt, vel homicidiis aut fornicationibus contaminati sunt. Epist. Leonis ad Rusticum 66, tit. 17.
 
 
-[0090A] {#pl.84.0090a}
+[90A] {#pl.84.90a}
 Captivis aut terrore aut fame cum veneratione cibos immolatitios edere compulsis poenitentia concedenda. Epist. Leonis ad Nicetam 68, tit. 5.
 Quod Arianorum clerici non sint recipiendi in suis officiis quamvis eorum baptismum, quem catholicum constat, confirmet Ecclesia. Epist. Innocentii ad Alexandrum 23, tit. 3.
 De his qui metu in haeresem lapsi sunt ut si conversi fuerint recipiantur. Epist. Leonis ad Anatolium 49, tit. 2.
@@ -3205,7 +3204,7 @@ De his qui haereticorum erroribus metu vel voluntate implicantur ut per satisfac
 De suscipiendis clericis quos Bonosus antequam damnaretur ordinasse cognoscitur. Epist. Innocentii ad Laurentium 25, § 2.
 
 
-[0090B] {#pl.84.0090b}
+[90B] {#pl.84.90b}
 Quod non admittantur ad clerum clerici qui sunt ab haereticis ordinati. Epist. Innocentii ad Rufum 25, tit. 3.
 Quod hi qui a Bonoso haeretico ordinati sunt clerici propterea sunt recepti, ne scandalum seminetur Ecclesiae. Epist. ead. tit. 5.
 De Donato Novatianorum episcopo et de Maximo ex Donatistis episcopo, ut datis fidei suae libellis in episcopatus honore permaneant. Epist. Leonis ad Africanos episcopos 69, tit. 2.
@@ -3216,7 +3215,7 @@ De memoria episcopi Joannis in laudem fidei, et mentione praevaricatoris Acacii.
 ### TITULUS V. De nominibus haereticorum ad altare non recitandis.
 
 
-[0090C] {#pl.84.0090c}
+[90C] {#pl.84.90c}
 TITULUS V. De nominibus haereticorum ad altare non recitandis.
 Quod haereticorum nomina ad altare non recitentur. Epist Leonis ad Anatolium 49, tit. 3.
 Ut specialiter in ecclesia nomen taceatur Acacii. Epist. Anastasii ad Anastasium Augustum 84, tit. 3.
@@ -3228,7 +3227,7 @@ Hortatoria epistola Innocentii ad Julianam nobilem 19.
 De pace ubi episcopus et presbyter compresbyteri dicuntur. Epist. Innocentii ad Alexandrum Antiochenum 20.
 
 
-[0090D] {#pl.84.0090d}
+[90D] {#pl.84.90d}
 De pace et quibusdam fratribus receptis. Epist. Innocentii ad Alexandrum 22.
 De sancto Joanne Constantinopolitano episcopo ex receptione fratrum. Epist. ad Acacium Beroeae episcopum 24.
 De commendatione Juliani episcopi vel eorum clericorum qui Flaviano episcopo in Fide adhaeserunt. Epist. Leonis ad Anatolium 49, tit. 4.
@@ -3238,7 +3237,7 @@ De pace ecclesiarum. Epist. Acacii Constantinopolitani ad Simplicium urbis Romae
 De amplexione charitatis et commendatione Terentiani et matris ejus. Epist. Felicis ad Zenonem episcopum 81.
 
 
-[0091A] {#pl.84.0091a}
+[91A] {#pl.84.91a}
 Ubi episcopus Joannis Constantinopolitani professionem dirigit propter orientales clericos qui eorum communionem poposcerint. Epist. Hormisdae ad Hispaniae episcopos 92.
 Ubi de communione Constantinopolitanae Ecclesiae scribens ei gratulatur quod Justinus Augustus de fide sancti Joannis acceptum destinaverit. Epist. Hormisdae ad Joannem episcopum Illicitanae ecclesiae 89.
 Ubi Hierosolymitani dato libello fidei suae in communione debeant recipi. Epist. Hormisdae ad Epiphanium 93.
@@ -3248,7 +3247,7 @@ De Attico Constantinopolitano episcopo et reddita communione. Epist. Innocentii 
 ### TITULUS VII. De muneribus missis.
 
 
-[0092A] {#pl.84.0092a}
+[92A] {#pl.84.92a}
 TITULUS VII. De muneribus missis.
 De directis libris regulae pastoralis. Epist. Gregorii ad Leandrum 98.
 De pallio a beati Petri apostoli sede transmisso. Epist. Gregorii ad Leandrum 99.
@@ -3256,5 +3255,5 @@ De muneribus beato Petro apostolo a Reccaredo principe missis. Epistola Gregorii
 De clave corporis beati Petri, et de cruce Domini missa, et de pallio ad Leandrum episcopum directo. Epist. Gregorii ad Reccaredum regem 100, tit. 7.
 
 
-[84] {#pl.84.84}
+[84] {#pl.84.84.2}
 Aem., Tol. I, In nomine triplo, simplo divino incipit liber Canonum. I. Hoc signum indicat interrogationem lectoris, R. Signum istud Codicis responsionem designat. Ab his vocibus incipit codex Bibliothecae Regiae. Bibl. Reg., Tolet. 1, 2, ne. In A., Ae., Bib. R., desunt hic et sequens titulus, Desumpti sunt ex T. 1. B. R., omnino fiant. Ae., exactoribus. B. R., T. 1, 2, Urg., Ger., emere vilius vel vendere, etc.

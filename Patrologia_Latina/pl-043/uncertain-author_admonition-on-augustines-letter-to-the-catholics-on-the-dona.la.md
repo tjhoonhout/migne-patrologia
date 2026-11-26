@@ -1,17 +1,17 @@
 ---
-id: pl.043.693
-sigla: pl.43.admonition-on-augustines-letter-to-the-catholics-on-the-dona
+id: pl.043.693.la
+work: pl.043.693
 title: "Admonition on Augustine's Letter to the Catholics on the Donatist Sect"
-work: "Admonition on Augustine's Letter to the Catholics on the Donatist Sect"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 43"
+authority-type: father
+edition: "PL 43"
 columns: "43"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/693.xml)"
 status: current
-anchors: "sigla.reference — {#pl.43.colN}"
+anchors: "migne-column — {#pl.43.colN}"
 ---
 
 # Admonition on Augustine's Letter to the Catholics on the Donatist Sect
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.43.colN}"
 **Author**: Uncertain author  
 **Series**: PL 43  
 **Columns**: 43  
-
 [43] {#pl.43.43}
 Admonitio
 ADMONITIO IN SUBSEQUENTEM LIBRUM.

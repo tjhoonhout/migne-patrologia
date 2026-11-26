@@ -1,17 +1,17 @@
 ---
-id: pl.186.8449
-sigla: pl.186.on-the-deeds-in-his-administration
+id: pl.186.8449.la
+work: pl.186.8449
 title: "On the Deeds in His Administration"
-work: "On the Deeds in His Administration"
 creator: "Suger of Saint-Denis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8449.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # On the Deeds in His Administration
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Suger of Saint-Denis  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 De rebus gestis in administratione sua
 SUGERII ABBATIS S. DIONYSII LIBER DE REBUS IN ADMINISTRATIONE SUA GESTIS, IN QUO Multa ad Historiam Ludovici Grossi et Ludovici Junioris pertinentia adnotantur.(DUCHESNE, script. rer. Franc., t. IV, p, 331, ex codice ms. monasterii S. Dionysii .)
@@ -365,5 +364,5 @@ Pro quibus omnibus Deo omnipotenti et sanctis Martyribus grates referimus, quod 
 Quia ergo divina beneficia non occultare, sed praedicare, utile et honestum cognovimus, palliorum quod divina manus tempore administrationis nostrae huic sanctae ecclesiae contulit augmentum designavimus: implorantes ut in anniversario ad propiciandam divinae majestatis excellentiam, et fratrum devotionem ampliandam, et successorum abbatum exemplum, exponantur. Nec enim pro tot et tantis commissis, vel enormitate scelerum meorum, tam sera quam rara satisfacere poenitentia sufficit, nisi universalis Ecclesiae suffragiis innitamur
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 Quaedam exemplaria libri hujus auctorem inscribunt Guillelmum monachum, qui Sugerii abbatis sui Gesta nomine ipsius composuerit. Quod vero similius esse, stylus etiam a Sugerii stylo penitus discrepans facile revincit. Forsan Pithverensem, de Pithiviers.

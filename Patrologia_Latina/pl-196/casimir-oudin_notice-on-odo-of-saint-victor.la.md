@@ -1,17 +1,17 @@
 ---
-id: pl.196.7274
-sigla: pl.196.notice-on-odo-of-saint-victor
+id: pl.196.7274.la
+work: pl.196.7274
 title: "Notice on Odo of Saint-Victor"
-work: "Notice on Odo of Saint-Victor"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1399"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7274.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Notice on Odo of Saint-Victor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 196  
 **Columns**: 196–1399  
-
 [196] {#pl.196.196}
 Notitia
 NOTITIA(OUDIN, Comment. de Script. eccles., II, 1255.)

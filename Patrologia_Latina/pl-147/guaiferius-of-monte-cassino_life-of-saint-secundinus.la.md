@@ -1,17 +1,17 @@
 ---
-id: pl.147.5339
-sigla: pl.147.life-of-saint-secundinus
+id: pl.147.5339.la
+work: pl.147.5339
 title: "Life of Saint Secundinus"
-work: "Life of Saint Secundinus"
 creator: "Guaiferius of Monte Cassino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5339.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life of Saint Secundinus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Guaiferius of Monte Cassino  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Vita S. Secundini
 VITA SANCTI SECUNDINI EPISCOPI TROJANI, AUCTORE GUAIFERIO MONACHO CASINENSI.(UGHELLI, Italia sacra, I, 1336, ex cod. ms. Casinensi.)
@@ -63,7 +62,7 @@ Fuit autem et in Apuliae solo civitas quaedam, quantum ad frumentariae rei copia
 Cum igitur pro diligentia principum in fabricandis ecclesiis, in moenibus constituendis, quibus salvis, ipsis salvis esse liceret, magna popularibus cura insisteret; dum pars marmoribus tabulandis, pars lapidibus poliendis, fodiendis lateribus alii, alii diversis laboribus, quorum quisque admonebatur, intendunt: ab his, quorum votum erat templum perficere ad salutiferae crucis honorem, in coemeterio B. evangelistae Marci (erat enim ibi ejus structa basilica) monumentum pretioso tabulatum marmore reperitur, quod dum curiosis oculis collustraretur, propter magnam, quae circum erat, frequentiam sepulcrorum, advertunt caelatum epigramma, exesis jam inferioribus partibus, sed quod legi poterat; haec ferebat:
 
 
-[1296A] {#pl.147.1296a}
+[1296A] {#pl.147.1296a.2}
 Hic requiescit S. ac venerabilis Secundinus Episcopus, qui sanctorum fabricas renovavit, raptus in requiem, III Idus Fabruarii.
 
 
@@ -103,5 +102,5 @@ Praeterea cum Trojanus populus tantam auctoritatem, tantamque confessoris Christ
 Nocte vero quadam cum pro devotione populi, ut hodieque moris est, magna cereorum serie ara cingeretur a deferentibus, ut custodes diu eos accensos sinerent oratum est. Accensis ergo dimissis luminaribus, cum ad alia custodes animum verterent, dilata exstinctio memoria excidit. Inter cereos autem et aram in anteriori parte illud erat spatii quod gradus, cui cerei capitibus accensis adhaerebant, latitudo faciebat; ex aliis vero partibus sola interstitium palla erat. Arsit ergo ignis continue, nullusque illi ardendi finis, nisi cum materiae fine fuit. Haec interim sollicitudo hymnorum matutinalium somnum custodibus adimit; unusquisque se ad sua ministeria levat; alius aperire fores, pulsare cymbalum; alius libros extrahere, thura incendere. Ut autem cum thuribulo ad aram ventum est, ex illa cereorum multitudine nullus superesse videtur; vertit se per circuitus arae custos, inspicit lineatim jacere cineres, sicut illorum fuerat ordinata compages. Excepit igitur admiratio admodum magna custodem, quod erant pallae fimbriae cineribus involutae, sed integrae. Cumque ad illas manus admovisset, reperit, ut viderat, ab omni laesione ignis alienas. Haec denique ut potissimum facerent videntibus fidem, putavit fore opportunum, ita ut repererat, reservare. Peractis igitur psalmis matutinalibus, cum clero populus ad tam grande spectaculum invitatur. Tollunt ad hanc visionem manus omnes ad sidera, multiplices referunt gratias Conditori, qui facturam non despicit, qui miraculis hominibus innotescit, qui Secundinum de virtute in virtutem sic enitescere frequentissime facit. Confestim deinde civitatem omnem accersere; dona decenter ministrare, vicinis quoque tantam gloriam intimare mandatum est. Haec vera beati viri virtus maximam dignitatem in civibus, maximum vicinis gaudium, longinquis etiam urbibus commodum maximum comparavit.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Improprie, pro commonefacerent; i. e. suum ei improperium in memoriam revocarent.

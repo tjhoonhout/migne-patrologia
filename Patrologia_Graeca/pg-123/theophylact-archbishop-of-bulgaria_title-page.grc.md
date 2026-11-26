@@ -1,17 +1,17 @@
 ---
-id: pg.123.2344
-sigla: pg.123.title-page
+id: pg.123.2344.grc
+work: pg.123.2344
 title: "Title Page"
-work: "Title Page"
 creator: "Theophylact, Archbishop of Bulgaria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 123"
+authority-type: father
+edition: "PG 123"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2344.xml)"
 status: current
-anchors: "sigla.reference — {#pg.123.colN}"
+anchors: "migne-column — {#pg.123.colN}"
 ---
 
 # Title Page
@@ -19,12 +19,9 @@ anchors: "sigla.reference — {#pg.123.colN}"
 **Author**: Theophylact, Archbishop of Bulgaria  
 **Series**: PG 123  
 **Columns**: 5–7  
-
 [5] {#pg.123.5}
 
-### ΘΕΟΦΥΛΑΚΤΟΥ
-ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΒΟΥΛΓΑΡΙΑΣ
-ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
+### ΘΕΟΦΥΛΑΚΤΟΥ ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΒΟΥΛΓΑΡΙΑΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
 
 
 [7] {#pg.123.7}

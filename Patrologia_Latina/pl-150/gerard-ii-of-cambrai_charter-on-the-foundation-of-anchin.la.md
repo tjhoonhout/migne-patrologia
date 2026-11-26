@@ -1,17 +1,17 @@
 ---
-id: pl.150.5104
-sigla: pl.150.charter-on-the-foundation-of-anchin
+id: pl.150.5104.la
+work: pl.150.5104
 title: "Charter on the Foundation of Anchin"
-work: "Charter on the Foundation of Anchin"
 creator: "Gerard II of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5104.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Charter on the Foundation of Anchin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Gerard II of Cambrai  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Charta de fundatione Aquiscincti
 CHARTA GERARDI II EPISCOPI De fundatione aquiscincti.( Gal. Christ. III, 87.)

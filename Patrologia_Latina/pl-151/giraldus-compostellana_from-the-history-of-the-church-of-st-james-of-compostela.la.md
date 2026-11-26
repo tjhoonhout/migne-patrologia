@@ -1,17 +1,17 @@
 ---
-id: pl.151.5202
-sigla: pl.151.from-the-history-of-the-church-of-st-james-of-compostela
+id: pl.151.5202.la
+work: pl.151.5202
 title: "From the History of the Church of St. James of Compostela"
-work: "From the History of the Church of St. James of Compostela"
 creator: "Giraldus Compostellana"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5202.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # From the History of the Church of St. James of Compostela
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Giraldus Compostellana  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Ex historia ecclesiae S. Jacobi de Compostella
 EX HISTORIA ECCLESIAE SANCTI JACOBI DE COMPOSTELLA, Auctoritate Didaci, secundi Compostellanae sedis episcopi et primi archiepiscopi, auctore Giraldo ejusdem antistitis familiari.

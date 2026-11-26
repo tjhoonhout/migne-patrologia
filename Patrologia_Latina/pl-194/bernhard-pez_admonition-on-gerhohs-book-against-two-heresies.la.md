@@ -1,17 +1,17 @@
 ---
-id: pl.194.7649
-sigla: pl.194.admonition-on-gerhohs-book-against-two-heresies
+id: pl.194.7649.la
+work: pl.194.7649
 title: "Admonition on Gerhoh's Book against Two Heresies"
-work: "Admonition on Gerhoh's Book against Two Heresies"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7649.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Admonition on Gerhoh's Book against Two Heresies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Monitum
 MONITUM IN OPUSCULUM SUBSEQUENS.(D. B. Pezius, praef. ad t. I, p. II, Anecdot., p. LXX.)

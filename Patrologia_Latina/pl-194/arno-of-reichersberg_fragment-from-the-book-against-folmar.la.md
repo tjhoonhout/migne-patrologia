@@ -1,17 +1,17 @@
 ---
-id: pl.194.549
-sigla: pl.194.fragment-from-the-book-against-folmar
+id: pl.194.549.la
+work: pl.194.549
 title: "Fragment from the book against Folmar"
-work: "Fragment from the book against Folmar"
 creator: "Arno of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/549.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Fragment from the book against Folmar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Arno of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Fragmentum ex libro contra Folmarum
 FRAGMENTUM EX LIBRO CONTRA FOLMARUM EDITUM A PETRO STEWARTIO LEODIENSI.
@@ -114,5 +113,5 @@ Aliae vero et ex timore concipiuntur: quarum vox est: Domine, a timore tuo conce
 Et hoc dicimus, ut nec inconsuetum, nec innaturalem inter Deum et rationalem creaturam demonstremus amorem. Nihil enim fere magis naturale Deo, factori omnium, quam diligere facturam suam: praecipue tamen eam, quam ad sui imaginem et similitudinem condidit: quam ad se cognoscendum et diligendum creavit. Sicut item rationali creaturae valde naturale est, factorem suum, versa vice diligere. Nam si qui rationales spiritus Deum factorem suum non vident, nec diligunt, ex vitio id potius naturae, quam ex eorum natura est. Igitur omnes angelici spiritus et homines, qui tamen ad annos discretionis venerunt, ex propriae conditionis natura, Deum nosse ac diligere possunt, qui tamen in eo ipso, quod naturaliter apti sunt, non proficiunt, nisi divinitus adjuti. Quod vero non omnes adjuvantur, non ex defectu potentiae, vel bonitatis divinae est; sed ex vitio ipsorum, ejus adjutorium non quaerentium quamvis ne ipsum quidem, sine ipso quaerere utiliter valeamus, ut totum bonum nostrum potius gratiae ipsius, quam meritis nostris imputetur: et ei soli sit gloria, cujus et gratia est, etc
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Alia ac recentiore manu est epigraphe ista ms. apposita. Non exstat haec epistola Folmari.

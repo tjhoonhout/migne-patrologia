@@ -1,17 +1,17 @@
 ---
-id: pl.087.1591
-sigla: pl.87.another-notice-on-the-passion-of-saint-martin
+id: pl.087.1591.la
+work: pl.087.1591
 title: "Another notice on the Passion of Saint Martin"
-work: "Another notice on the Passion of Saint Martin"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1591.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Another notice on the Passion of Saint Martin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Notitia alia
 ALIA NOTITIA HISTORICA. Ejusdem sancti Martini passio excerpta ex cujusdam Christianissimi epistola directa, qui sunt in Occidente seu Romae et in Africa, orthodoxis Patribus.

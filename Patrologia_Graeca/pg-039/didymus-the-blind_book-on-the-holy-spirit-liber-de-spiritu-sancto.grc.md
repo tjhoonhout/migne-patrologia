@@ -1,17 +1,17 @@
 ---
-id: pg.039.3900
-sigla: pg.39.book-on-the-holy-spirit-liber-de-spiritu-sancto
+id: pg.039.3900.grc
+work: pg.039.3900
 title: "Book on the Holy Spirit (Liber de Spiritu Sancto)"
-work: "Book on the Holy Spirit (Liber de Spiritu Sancto)"
 creator: "Didymus the Blind"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 39"
+authority-type: father
+edition: "PG 39"
 columns: "1035–1085"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3900.xml)"
 status: current
-anchors: "sigla.reference — {#pg.39.colN}"
+anchors: "migne-column — {#pg.39.colN}"
 ---
 
 # Book on the Holy Spirit (Liber de Spiritu Sancto)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.39.colN}"
 **Author**: Didymus the Blind  
 **Series**: PG 39  
 **Columns**: 1035–1085  
-
 [1035] {#pg.39.1035}
 
 

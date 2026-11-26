@@ -1,17 +1,17 @@
 ---
-id: pl.110.7848
-sigla: pl.110.treatise-on-the-soul
+id: pl.110.7848.la
+work: pl.110.7848
 title: "Treatise on the Soul"
-work: "Treatise on the Soul"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 110"
+authority-type: father
+edition: "PL 110"
 columns: "110"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7848.xml)"
 status: current
-anchors: "sigla.reference — {#pl.110.colN}"
+anchors: "migne-column — {#pl.110.colN}"
 ---
 
 # Treatise on the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.110.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 110  
 **Columns**: 110  
-
 [110] {#pl.110.110}
 Tractatus de anima
 (ANNO 842) BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI TRACTATUS DE ANIMA
@@ -123,5 +122,5 @@ CAPUT XII. De quinque sensuum officiis.
 Nunc restat ut de officiis quinque sensuum pauca dicantur. Qui quamvis et bestiis messe videantur, longa tamen interpoliatone ab illis discrepant: quoniam nobis rationabiles insunt, in illis, ratione carent. Primus ex his, visus est: qui quadam vi animae quam aspectum dicimus, per pupillam oculi egrediens, res non valde longe positas quadam subtilitate perspicit, coloresque invisibilium rerum illuminato aere cognoscit. Si vero valde longe positae fuerint, ipsa elongatione deficit. Secundus, auditus ita institutus est, ut per cochleatos meatus concrepantes sonos ad se attrahat, discernatque et intelligat, quid sit auditum. Qui ideo non rectos et apertos meatus habet, sed anfractus cochleatione tortuosos, ut quasdam moras sonus emissus sustinens, vim discretionis et intellectus efficeret. Nam si recto itinere sonus emissus exciperetur, ipsa sua velocitate, discretionem atque intelligentiam amitteret. Tertius, est odoratus: quo cunctos fetores pudicos, odoresque gratos cognoscentes, putentia digna exsecratione vitamus, et odorifera quadam animi delectatione intra nos trajicientes, ipsa suavitate odoris reficimur. Quartus, est gustus: quo omnia quae in os mittimus, sive dulcia, sive amara, sapore palati discernimus. Quod cum omnes saporum qualitates discernat, ipsum tamen nullius saporis esse probatur. Quintus, est tactus: qui cum omnibus membris sit attributus, praecipue tamen manibus deputatur: quibus etiam usus actionis maxime est datus. Manibus enim fit, quidquid faciendum est. Sed si per singula membra mirificum opus creatoris intendere cupimus, atque pro captu ingenioli de singulis disputare, prolixius fieret opusculum quam statueram. Sed quia breviter sublimitati vestrae id innotescere cupii, imo cognita ad memoriam revocavi, obsecro ut si aliqua proficua in hoc opusculo vestra celsitudo judicaverit, Dei donum in hoc laudetur, qui linguas infantium disertas facit, et aperire consuevit ora clausa mutorum. Sin autem aliqua quae merito nasum torqueant, digne veniam ut homo deposco. Nam qui mendacii fucum aufugere quiverit, perfectus nuncupabitur, apostolo Jacobo asserente: Qui in sermone non labitur, perfectus est vir (Jac. III) . Quod utique paucissimorum est, dicente propheta: Omnis homo mendax (Psal. XI) .
 
 
-[110] {#pl.110.110}
+[110] {#pl.110.110.2}
 Hoc opusculum nondum invenimus; alioqui adjunxissemus.

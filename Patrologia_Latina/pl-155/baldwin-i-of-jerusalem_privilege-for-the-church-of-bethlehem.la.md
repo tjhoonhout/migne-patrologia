@@ -1,17 +1,17 @@
 ---
-id: pl.155.2925
-sigla: pl.155.privilege-for-the-church-of-bethlehem
+id: pl.155.2925.la
+work: pl.155.2925
 title: "Privilege for the Church of Bethlehem"
-work: "Privilege for the Church of Bethlehem"
 creator: "Baldwin I of Jerusalem"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2925.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Privilege for the Church of Bethlehem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Baldwin I of Jerusalem  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Privilegium pro ecclesia Bethlehemetica
 BALDUINI I HIEROSOLYMAE REGIS PRIVILEGIUM PRO ECCLESIA BETHLEHEMITICA. (Anno 1110.)WILLELMUS Tyriensis, Hist. lib. XI, cap. 12.

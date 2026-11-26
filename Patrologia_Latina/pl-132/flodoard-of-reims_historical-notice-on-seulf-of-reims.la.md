@@ -1,17 +1,17 @@
 ---
-id: pl.132.4860
-sigla: pl.132.historical-notice-on-seulf-of-reims
+id: pl.132.4860.la
+work: pl.132.4860
 title: "Historical notice on Seulf of Reims"
-work: "Historical notice on Seulf of Reims"
 creator: "Flodoard of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132–1064A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4860.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Historical notice on Seulf of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Flodoard of Reims  
 **Series**: PL 132  
 **Columns**: 132–1064A  
-
 [132] {#pl.132.132}
 Notitia historica
 NOTITIA HISTORICA. (Apud Flodoardum, Historia Ecclesiae Rhemensis, lib. IV, cap. 18.)

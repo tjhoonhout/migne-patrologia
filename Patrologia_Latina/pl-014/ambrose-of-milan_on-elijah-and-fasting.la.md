@@ -1,17 +1,17 @@
 ---
-id: pl.014.338
-sigla: pl.14.on-elijah-and-fasting
+id: pl.014.338.la
+work: pl.014.338
 title: "On Elijah and Fasting"
-work: "On Elijah and Fasting"
 creator: "Ambrose of Milan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 14"
+authority-type: father
+edition: "PL 14"
 columns: "14"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/338.xml)"
 status: current
-anchors: "sigla.reference — {#pl.14.colN}"
+anchors: "migne-column — {#pl.14.colN}"
 ---
 
 # On Elijah and Fasting
@@ -19,107 +19,106 @@ anchors: "sigla.reference — {#pl.14.colN}"
 **Author**: Ambrose of Milan  
 **Series**: PL 14  
 **Columns**: 14  
-
 [14] {#pl.14.14}
 De Elia et jejunio
 SANCTI AMBROSII MEDIOLANENSIS EPISCOPI DE ELIA ET JEJUNIO LIBER UNUS.
 
 
-[0697] {#pl.14.0697}
+[697] {#pl.14.697}
 535
 CAPUT PRIMUM.
 Sicut olim Patres, cum progrederentur ad bellum, atque in neomeniis diebusque laetitiae tuba canebant; ita et nobis diebus jejunii, paschalique festo appropinquantibus tuba canendum.
 
 
-[0697A] {#pl.14.0697a}
+[697A] {#pl.14.697a}
 1. Divinum ad patres resultavit oraculum, ut cum egrederentur ad bellum, 2 tuba canerent (Num. X, 9) , cujus sonitu Dominus reminisceretur populi sui, quo petitum conferret auxilium plus quae misericordiae suae incentiva cognoscens; et in diebus laetitiae suae, in neomeniis suis concinerent tubarum sono. Unde et David dicit: Canite in initio mensis tuba 3 in die frequenti solemnitatis vestrae (Psal. LXXX, 4) . Veniet igitur nobis dies solemnitatis, et jam appropinquat. Canamus tuba tamquam in praelium progredientes. Canamus tuba, ut annuntiemus solemnitatis diem, simul nobis et certamen imminet, et victoria repromittitur. Victoria nostra, crux Christi est: tropaeum nostrum, pascha est Domini Jesu. Sed ille ante est praeliatus, ut vinceret, non quod ipse egeret certamine; sed ut nobis formam bellandi ante praescriberet, et postea daret gratiam triumphandi. Certamen nostrum, jejunium est. Denique jejunavit Salvator, et sic tentator ad eum accessit. Et primum gulae direxit spiculum dicens: Si Filius Dei es, dic lapidi huic, ut panis fiat (Luc. IV, 3) . Ille cibum velut escam laquei praetendit, ut sic illaquearet appetentiam corporalem: Dominus jejunium praetulit, ut laqueos tentatoris, ut vincula dissolveret. Denique sic habes scriptum: Non in solo pane vivit homo, sed in omni verbo Dei (Ibid., 4) . Illo laqueo Adam fuerat 536 strangulatus, hac absolutione diabolicae quaestionis omnis homo est liberatus.
 
 ### CAPUT II.
 
 
-[0698A] {#pl.14.0698a}
+[698A] {#pl.14.698a}
 CAPUT II.
 Quam magna virtus sit jejunii, quamque speciosa ac valida ejus militia, exemplo Christi atque sancti Eliae comprobatur.
 2. Magna virtus est jejunii. Denique tam speciosa ejus militia est, ut jejunare delectaret et Christum: tam valida, ut ad coelum homines erigeret. Et ut humanis magis quam divinis utamur exemplis, de Eliae jejuno ore vox emissa coelum clausit sacrilego populo Judaeorum (III Reg. XVII, 1) . Etenim cum a rege Achab altare esset idolo constitutum, ad verbum prophetae tribus annis et sex mensibus ros pluviae non cecidit super terram. Digna poena quae intemperantiam congrue coerceret; ut coelum impiis clauderetur, qui terrena polluerant. Dignum etiam, ut ad condemnationem regis sacrilegi propheta ad viduam in Sareptam Sidoniae mitteretur, quae quoniam devotionem cibo praetulit, meruit ut ariditatis publicae sola non sentiret aerumnam. Itaque non defecit 4 hydria polentae, cum torrentis fluenta deficerent.
 
 
-[0698B] {#pl.14.0698b}
+[698B] {#pl.14.698b}
 3. Quid ejus reliqua contexam? Jejunus filium viduae ab inferis resuscitavit: jejunus pluvias ore deposuit: jejunus ignes de coelo eduxit: jejunus curru raptus est ad coelum: et quadraginta dierum jejunio divinam acquisivit praesentiam. Tunc denique plus meruit, quando plus jejunavit. Jejuno 5 ore statuit fluenta Jordanis, et redundantem fluminis alveum repente siccatum pulverulento transmisit vestigio. Merito illum dignum coelo divina judicavit sententia, ut cum ipso raperetur corpore; quoniam coelestem vitam vivebat 537 in corpore, ac supernae usum conversationis exhibebat in terris.
 
 ### CAPUT III.
 
 
-[0699A] {#pl.14.0699a}
+[699A] {#pl.14.699a}
 CAPUT III.
 Jejunii commendatio: deque jejunio sancti Joannis; et qualis esca a nobis quaerenda sit.
 4. Quid est enim jejunium, 6 nisi substantia, et imago coelestis? Jejunium refectio animae, cibus mentis est jejunium, vita est angelorum jejunium, culpae mors, excidium delictorum, remedium salutis, radix gratiae, fundamentum est castitatis. Hoc ad Deum gradu citius pervenitur: hoc gradu Elias ascendit, antequam curru. Hanc haereditatem sobrietatis et abstemiae ad coelum abiens discipulo dereliquit. In hac virtute et spiritu Eliae venit Joannes. Denique in deserto et ille vacabat jejuniis. Esca autem ejus erat locusta, et mel silvestre. Et ideo quia vitae humanae possibilitatem continentia supergressus fuerat, non homo, sed angelus aestimatus est. De ipso legimus: Etiam plusquam propheta. Hic est de quo scriptum est: Ecce mitto angelum meum ante faciem tuam, qui praeparabit viam tuam ante te (Matth. XI, 9 et 10) . Quis humana virtute equos igneos, currus igneos potuisset ascendere, regere currus aereos, nisi qui naturam humani corporis, incorruptibilis jejunii virtute mutasset?
 
 
-[0699C] {#pl.14.0699c}
+[699C] {#pl.14.699c}
 5. Sed de Eliae gestis plurima jam frequenti diversorum librorum sermone digessimus; et cavendum arbitror ne in eadem recurramus, cum praesertim in opere suo ipse laudetur. Imitemur ergo illum, et eam escam quaeramus, cujus virtute diebus ac noctibus progredi ad supernorum possimus cognitionem. Non enim omnis esca materialis, nec omnis cibus corporalis; est cibus mentis, ut diximus, quo epulantur animae, de quo ait Dominus: Meus cibus est ut faciam voluntatem Patris mei qui in coelis est (Joan. IV, 34) . Hic cibus angelorum est, ut divino famulentur imperio. Nulla illis cura mensarum, nullus conviviorum usus, nullae repositae epulae, nullus vini potus aut sicerae, nulla distentio corporis, nulla ventris offensio.
 
 ### CAPUT IV.
 
 
-[0699D] {#pl.14.0699d}
+[699D] {#pl.14.699d}
 CAPUT IV.
 De origine et antiquitate jejunii, a quo primus usus mundi coepit, de quo prima lex in paradiso constituta fuit; quod tandem quos gula denudaverit, operit.
 
 
-[0700A] {#pl.14.0700a}
+[700A] {#pl.14.700a}
 6. Itaque ne terrenum quis, aut novellum putet esse jejunium, primus usus mundi a jejunio coepit, quando lux clara resplenduit (Gen. I, 3 et seq.) . Secundus dies in jejunio, quando coeli factum est firmamentum. Tertio die pabulum terra germinavit, natura obsequium praebuit, jejunium tamen coelestis disciplina servabat. Quarto die luminaria facta sunt solis et lunae, et adhuc jejunium. Quinto die preduxerunt aquae repentia animarum viventium, et volatilia volantia super terram secundum firmamentum coeli: et vidit Deus quia bona, et benedixit ea, dicens: Crescite et multiplicamini, et replete aquas quae sunt in 538 mari: et volatilia multiplicentur super terram (Ibid., 22) . Et adhuc jejunium. Denique benedixit ea, sicut scriptum est, et dixit: Crescite, et non dixit: Edite et manducate. Sexto die bestiae sunt creatae (Dist. 35, c. Sexto die) , et cum bestiis orta edendi potestas est, et usus escarum. Ubi cibus coepit, ibi finis factus est mundi. Ubi coepit sua incrementa nescire, ibi coeperunt divina circa eum opera feriari. Quo indicio declaratum est quod per cibos 7 mundus haberet imminui, per quos desiit augeri. Nemo delictum sciebat, nemo poenam timebat, nemo noverat mortem.
 
 
-[0700B] {#pl.14.0700b}
+[700B] {#pl.14.700b}
 7. Plantavit Dominus paradisum ad gratiam beatorum, posuit ibi hominem operari, et custodire eum. Et ut sciamus (Dist. et cap. iisdem, § Et ut sciamus) non esse novellum jejunium, primam illic legem constituit de jejunio. Sciebat enim quod per escam culpa haberet intrare. Prima poena de jejunii praevaricatione intraverat, dicente mandato Dei: De ligno quod est scientiae boni et mali non comedetis: qua die autem manducaveritis ex eo, morte moriemini (Gen. II, 17) . Eo usque autem (Dist. et cap. iisdem, § Eo usque) nemo praevaricari noverat, ut adhuc orta non esset, quae prima est 8 praevaricata indictum abstinentiae. Lex a Domino Deo, praevaricatio legis a diabolo: culpa per cibum, latebra post cibum. Cognitio infirmitatis in cibo, virtus firmitatis in jejunio. Denique quamdiu interdictis abstinuere, nesciebant esse se nudos: posteaquam manducaverunt de interdicta arbore, nudatos esse se cognoverunt. Merito ergo mulier ubi culpae agnovit auctorem, interrogata respondit: Serpens persuasit mihi, et manducavi (Gen. III, 13) . Serpens gulam suadet, Dominus jejunare decernit (Dist. et cap. iisdem, § Serpens) . Denique ipse ait: Jejunate et orate, ne intretis in tentationem (Matth. XXVI, 41) . Itaque gula de paradiso regnantem expulit, abstinentia ad paradisum revocavit errantem.
 
 
-[0700D] {#pl.14.0700d}
+[700D] {#pl.14.700d}
 8. Et dixit Deus: Ecce Adam factus est quasi unus ex nobis (Gen. III, 22) . Irridens utique Deus, non approbans dicit, hoc est: Putabas te similem fore nostri: sed quia voluisti esse quod non eras, destitisti esse quod 9 eras: intra te eras, et dum supra te esse affectas, infra te esse coepisti. Denique vestivit eum tunica pellicea prius, et sic ait: Ecce Adam, quasi dicat: Ecce amictus tuus, ecce dignum indumentum tuum, hic te vestitus decet. Qui divina affectant, tali digni habentur ornatu. Ecce quo te tua culpa deduxit, ecce nunc in hac tunica pellicea tamquam unus ex nobis aperuisti oculos. Circumspice diligenter, nudum te aspicis, quem vestitum putabas.
 
 
-[0701A] {#pl.14.0701a}
+[701A] {#pl.14.701a}
 9. Gula ergo nudos facit, jejunia operiunt etiam exutos. Unde David ait: Operui in jejunio animam meam (Ps. LXVIII, 11) . Bonum operimentum, quod animam tegit, ne a tentatore deprehendatur, ne a tentatore nudetur. Bonum velamen quod tegit culpam, tegit abstinentia, tegit gratia. Beati enim quorum remissae sunt iniquitates, et quorum tecta sunt peccata. Tegit gratia, dum remittit, et omnem abolet errorem: tegit abstinentia, dum obumbrat vitium, et moesto abscondit affectu, atque extenuat poenitendo. Etenim jejunium et 539 eleemosyna a peccato liberant. Opertus erat Adam virtutum velamine priusquam praevaricaretur, sed tamquam exutus praevaricatione, vidit se esse nudum; quia indumentum quod habebat, amiserat. In diebus enim jejuniorum vestrorum orietur, inquit, tibi 10 matutinum lumen tuum, et sanitas tua matura orietur, et praecedet ante te justitia, et circumdabit te majestas Domini (Esai. LVIII, 8) . Bonum vestimentum lux. Scriptum est enim: Circumdatus luce sicut vestimento (Ps. CIII, 2) . Bonum vestimentum; quando circumdat Dominus et operit jejunantes.
 
 ### CAPUT V.
 
 
-[0701C] {#pl.14.0701c}
+[701C] {#pl.14.701c}
 CAPUT V.
 Noe quod inebriatus fuerit, ob ignorantiam excusatur: et quae mala ex vini usu nata sint, quaeve bona ex ejusdem abstinentia, propositis utrinque exemplis declaratur.
 10. Nudatus erat Noe quando inebriatus est, texit eum pietas filiorum. Sed nudatus erat per ignorantiam, non per intemperantiam; adhuc enim vinum nesciebatur. In principio generis humani ignorabatur ebrietas (Dist. 35, cap. Sexto die, § In principio) . Primus ipse plantavit vineam: dedit naturam, sed ignoravit potentiam. Itaque vinum nec suo pepercit auctori. Quid mirum si cum Dominus ipse creaturas suas laudaverit, et iste miratus est? Itaque cum eum delectaret reperti muneris gratia, tentavit vehementior creatura insuetos senis artus, turbavit nova potio. Dormitaverunt, inquit, qui ascenderunt equos (Psal. LXXV, 7) . Ascendit corporis voluptates justus, et obdormivit. Sed illius ebrietas nobis suadet sobrietatem (Dist. et cap. iisdem, § Sed illius) . Semel enim inebriatus est Noe. Ubi vero malum ebrietatis agnovit, inventum suum ad remedium temperavit, non effudit ad vitium. Unde et Apostolus ait: Modico vino utere propter frequentes tuas infirmitates (I Tim. V, 23) .
 
 
-[0702A] {#pl.14.0702a}
+[702A] {#pl.14.702a}
 11. Manebat antequam vinum inveniretur, omnibus inconcussa libertas, nemo sciebat a consorte naturae suae obsequia servitutis exigere. Non esset hodie servitus, si ebrietas non fuisset. Obrepserat quidem jam fraternae praelationis invidia, manebat tamen adhuc paternae pietatis reverentia. Laesa pietas est, dum ridetur ebrietas. Non illis itaque solis nocent vina quos tentant, sed et illis amplius quorum oculis temulenta ebriorum membra nudantur. Hinc risus irreverens nascitur, hinc libido inflammatur; ut multo majore temulentia eos vina perturbent, quorum oculos ac mentes inebriaverint, quam quorum membra prostraverint.
 
 
-[0702B] {#pl.14.0702b}
+[702B] {#pl.14.702b}
 12. Legimus etiam (Dist. et cap. iisdem, § Legimus) quod patrem Lot inebriaverint filiae in eo monte (Gen. XIX, 33 et seq.) , ad quem timentes incendia Sodomitana confugerant, et habitabant in spelunca. Convenit ebrietati atque concurrit aetas, sexus, solitudo, locus, ferarum magis latibulis, quam humanis aptior domiciliis. Fuit itaque ebrietas origo incesti, pessimae generatricis partus deterior.
 13. At non Abraham vina in suo convivio ministrabat: sed immolabat vitulum, butyrum, et 540 lac etiam angelis hospitibus exhibebat. Coeli dominum, mundi agnoscebat auctorem: vinum tamen exhibere non poterat. Sed recte illic deerat materia peccati, ubi erat remissio peccatorum.
 
 
-[0702C] {#pl.14.0702c}
+[702C] {#pl.14.702c}
 14. Denique annuntiavit eum Joannes neque manducans panem, neque bibens vinum. Qui enim Christum annuntiat, ab omni vitiorum incentivo praestare se debet alienum. Vicit igitur sanctum Noe, vel etiam Lot Abrahae nepotem ebrietas, quorum alter cum jejunaret, diluvio superstes fuit, alter incendio.
 15. Moysen quoque cognovimus sitienti populo amaritudines aquarum temperasse, non vina. Cui petra aquam vomuit, potuit et vini abundantia non deesse. Denique dixit Deus: Percuties petram, et exiet aqua ex ea, et bibet populus (Exod. XVII, 6) . Non dixit: Exiet vinum in populo. Periculosum enim erat vinum populo ministrare, quod fortiores ferre vix possent.
 
 ### CAPUT VI.
 
 
-[0702D] {#pl.14.0702d}
+[702D] {#pl.14.702d}
 CAPUT VI.
 De lege jejunii a Moyse data, et de jejunio ejusdem. Quomodo matrum Samson et Samuelis sterilitatem abstinentia vini fecundaverit; quibusque cibis Elisaeus filios prophetarum aluerit?
 
 
-[0703A] {#pl.14.0703a}
+[703A] {#pl.14.703a}
 16. Denique Moyses de jejunio legem dedit, de vino non dedit. Ipsum quoque jejunantem non voces magnae, non fulgura et nubes nimbosa, non fumigans Sina perterruit. Neque vero introisset in nubem, et vocem Dei loquentis de medio ignis sine periculo salutis audisset, nisi munitus armis jejunii fuisset. Quadraginta enim diebus jejunavit in monte, cum Legem acciperet a Domino Deo nostro. Et in superioribus quidem montis Lex dabatur Moysi jejunanti, in inferioribus populo manducanti praevaricatio sacrilega luxu accendebatur epulantium. Quo spectaculo motus fregit tabulas Moyses, indignum judicans ut ebrio populo Lex daretur. Itaque tabulas Legis, quas accepit abstinentia, conteri fecit ebrietas.
 
 
-[0703B] {#pl.14.0703b}
+[703B] {#pl.14.703b}
 17. Quid vero alia dicam? Nonne sterilitatem matris Samson vini abstinentia fecundavit, et parientem fecit ex sterili? Quoniam juxta praeceptum Domini vinum non bibit. Nonne Annam non manducantem exaudivit Dominus, et infecunditatem ejus solvere jejunia? Ex quibus duo generati, unus fortissimus, alius observantissimus, dignos se praebuerunt, qui jejunii gremio diu foti, et quodam abstinentiae effusi utero viderentur. Idem itaque Samson, qui matris sobrietate generatus est, allophylorum 11 insultantium sibi ebrietate est vindicatus.
 
 
-[0703C] {#pl.14.0703c}
+[703C] {#pl.14.703c}
 18. Elisaeus vates qui de magistro didicerat parcimoniam, cum filios aleret prophetarum, vitis agrestis grumulis mensas onerabat, et 12 ineptis silvestribus oleribus hospitalitatis implebat officium. Quorum offensi amaritudine cum manducare non possent, levis farinae aspersione omnem illam amaritudinem temperavit, abstinentiae propheticae munere veneni vires evacuans.
 541
 CAPUT VII.
@@ -127,7 +126,7 @@ Tribus pueris in fornacem jejuno stomacho ingressis flammas refrigerium attuliss
 19. Est quaedam creaturae natura 13 , quam amiantum vocant, nullo facilis igni consumi: quae imposita focis ignescit, illico sublata de flamma tamquam aquarum infusione munda resplendet. Talia erant Hebraeorum corpora puerorum, 14 quae de jejunio in amianti transformata naturam, vaporem ignis non ad dispendium sui, sed ad gratiam mutuabantur. Denique cum furerent fornacis incendia, ut ultra quadraginta cubitos flamma per circuitum funderetur, consumens plurimos quos repererat Chaldaeorum, qui naphtha, pice, et stuppa, atque sarmento alimenta ignibus ministrabant; 15 ubi cum jejunio ingressi sunt, discusso ardore flammarum, in medio fornacis coepere statim roris spiritu refrigerantis humescere; ita ut eorum nullus capillus capitis exureretur, quia illam quoque jejunia comam paverant.
 
 
-[0704B] {#pl.14.0704b}
+[704B] {#pl.14.704b}
 20. Daniel, vir desideriorum, trium hebdomadarum jejunio leones quoque docuit jejunare, missus in lacum, in adamantis rigorem abstinentiae soliditate membra duratus non patuit vulneri. Sic eum constrinxerant jejunia, ut in ejus corpore ferarum morsibus locus esse non posset. 16 Clausa tenebant leones ora, quae abstinentiae propheticae sanctitas comprimebat; ut ea ferae aperire non possent meriti quibusdam vinculis alligata.
 21. Jejunium itaque virtutem ignis exstinxit, jejunium ora obstruxit leonum, jejunium maris fluenta solidavit, jejunium petram solvit in fontes aquarum, virtute jejunii contra suam mutata naturam et fluctus obriguit, et petra inundavit.
 
@@ -136,317 +135,317 @@ CAPUT VIII.
 Jejunii commoda ut magis eluceant, cum gulae incommodis comparat, ac perturbationum, quas eadem gula inferre solet, elegantissimam subjicit descriptionem; cui exhortatio ad sobrietatem conjungitur.
 
 
-[0704C] {#pl.14.0704c}
+[704C] {#pl.14.704c}
 22. Sed quid vetustis utar exemplis, cum abundet jejunium etiam praesentium muneribus gratiarum? Quis deterioravit domum suam 542 jejunio? Quis imminuit facultates? Cui non suspecta luxuries? Cui non venerabilis abstinentia? Cujus thorum appetivit parcimonia? Cujus pudorem non laesit ebrietas? Jejunium continentiae magisterium est, pudicitiae disciplina, humilitas mentis, castigatio carnis, forma sobrietatis, norma virtutis, purificatio animae, miserationis expensa, lenitatis institutio, charitatis illecebra, senilis gratia, custodia juventutis. Jejunium est infirmitatis allevamentum, alimentum salutis. Nemo cruditatem jejunando incidit, nullus per continentiam 17 ictum sanguinis sensit, immo nullus non repressit et repulit. Bonum itineris viaticum, bonum totius vitae: bonum in mari, sedat naufragia, cibum servat.
 
 
-[0705A] {#pl.14.0705a}
+[705A] {#pl.14.705a}
 23. Qui grave dicunt jejunium esse, respondeant quis jejunio defecerit. Multi in prandio, plerique dum vomunt epulum, fudere animam. Quod postremo animal jejunium sibi causam fuisse mortis ingemuit? Per escam laqueus non cavetur, in esca hamus latet, cibus deducit in foveam, et cibus inducit in retia, cibus visco etiam aves illigat, cibus volantes deponit ad mortem. Quae non propter ventrem pericula? Muta animalia crimen nesciunt, et in hoc solo tamquam pro crimine puniuntur. Jejunium sobrietas mentis est, hoc vigent sensus, in hoc judicia tractantur, in convivio pocula. Jejunium custodit disciplinam, luxuriam sequitur inopia. Luxuria mater est famis (Tob. IV) , secundum propheticum dictum. Jejunium quietem diligit, luxuria 18 inquietudinem. Jejunium otia serit, luxus negotia.
 
 
-[0705B] {#pl.14.0705b}
+[705B] {#pl.14.705b}
 24. Ferietur aliquando coquorum vestigiorum machaera. Requiescat obsonator qui antequam luceat, fores pulsat alienas, et tamquam bellum aliquod immineat, excitat dormientes. Turbatum vides, anhelantem advertis: interrogas quae causa perturbationis sit. Poscit, inquit, dominus meus, ubi vinum melius veneat, quaerit ubi durior 19 vulva curetur, ubi jecur mollius, ubi phasianus pinguior, ubi piscis recentior. Cursitat per diversa; et cum invenerit, summo cursu properat. Inquietat dominum somnolentum, auctionatur pretia. 20 Si pretium moverit piscis, nusquam meliorem asserit inveniri, immo deesse. Heri, inquit, tempestas, hodie procella, vix istum potui latentem deprehendere. Multi concursant in macello: si tu reddideris, alter plus dabit; et quid exhibebis 21 in prandio? Istius vini ille natalis est, haec ex illo lacu lecta ostrea: talis fit de singulis licitatio. 543 22 Hasta quaedam agitatur inter obsonatorem, et pastorem. Turbatus addicit patrimonium, rogat adhuc per quos suorum bonorum jura minuantur.
 
 
-[0706A] {#pl.14.0706a}
+[706A] {#pl.14.706a}
 25. Curritur ad coquinam, fit ingens strepitus, fit tumultus. Tota exagitatur familia, maledicunt omnes, quod nulla his requies detur. Tandem aliquando da requiem coquo. Instar statuae pincernae dextera summo gelu riget. Ille in frigida exercet manus, illi marmora lavant. Mundant pavimenta vino madida, et spinis cooperta piscium; et quanti dum ambulant, vulnerantur? In ipso convivio clamor epulantium, gemitus vapulantium. Si quid forte displicuit amicis, illi rident, tu indignaris. Sileat aliquando domus a multis perturbationibus huc atque illuc discurrentium, vacet fumo, et semiustulatorum nidore. Non coquinam, sed carnificinam putes: praelium geri, non prandium curari; ita sanguine omnia natant.
 
 
-[0706B] {#pl.14.0706b}
+[706B] {#pl.14.706b}
 26. 23 Malae dominae servitur gulae, quae semper expetit, numquam expletur. Quid enim insatiabilius ventre? Hodie suscipit, et cras exigit. Cum impletus fuerit, disputatur de continentia: cum digesserit, vale virtutibus dicitur, quaerit luxuriam. Inter pocula philosophia praedicatur, inter philosophos vina laudantur. 24 Vigiliae, inquit, et cholera, et tortura viro insatiabili (Eccli. XXXI, 23) : manducat et paulo post poenitet: non illum diutius sua intemperantia delectavit.
 27. Attende divitem qui induebatur purpura et bysso, et epulabatur quotidie splendide, cujus ad januam mendicus ille Lazarus jacebat plenus ulceribus, cupiens saturari ex his quae de mensa cadebant divitis. Paulo post cum esset mortuus, coepit rogare positus in inferno, ut extremum digiti sui pauper ille in aquam intingeret, et refrigeraret linguam ejus, quae ardebat incendio. Ubi illae copiae? Ubi illae ebrietates? Sitit qui inebriabatur: abundat qui mendicabat. In ipso convivio dum bibunt, sitiunt; et cum inebriati fuerint, amplius bibunt. Quasi aperto gurgite vinum jam non bibitur, sed infunditur: poculum non libatur, sed exinanitur.
 
 ### CAPUT IX.
 
 
-[0706C] {#pl.14.0706c}
+[706C] {#pl.14.706c}
 CAPUT IX.
 Cur potentes vinum bibere prohibeantur? Judith jejunans Holophernem obtruncat: iisdemque artibus populum suum liberat Esther, cui poenas ebrius Aman exsolvit. Postremo variae jejunii laudes enumerantur.
 
 
-[0707A] {#pl.14.0707a}
+[707A] {#pl.14.707a}
 28. Spinae, inquit, nascuntur in manu ebriosi (Prov. XXVI, 9) , quia ipse se manibus suis vulnerat, et ulcera sibi in pectus dejicit. His spinis scindit vestimentum fidei quod accepit, et thesaurum suum servare non poterit. Omnis enim ebriosus et fornicator egebit, et induet se scissa vestimenta insipientiae. Et ideo potentes vinum prohibentur bibere; ne cum biberint, obliviscantur sapientiam (Prov. XXXI, 4) .
 544 29. Denique bibebant vinum in ebrietate potentes, qui Holopherni principi militiae regis Assyriorum se tradere gestiebant: sed non bibebat femina Judith, jejunans omnibus diebus viduitatis suae, praeter festorum dierum solemnitates. His armis munita processit, et omnem Assyriorum circumvenit exercitum. Sobrii vigore consilii abstulit Holophernis caput, servavit pudicitiam, victoriam reportavit. Haec enim succincta jejunio in castris praetendebat alienis: ille vino sepultus jacebat, ut ictum vulneris sentire non posset. Itaque unius mulieris jejunium innumeros 25 stravit exercitus ebriorum:
 30. Esther quoque pulchrior facta est jejunio; Dominus enim gratiam sobriae mentis augebat. Omne genus suum, id est, totum populum Judaeorum a persecutionis acerbitatibus liberavit; ita ut regem sibi faceret esse subjectum, non libidinis ardore flammatum, sed coelesti miseratione conversum; ita ut et poena retorqueretur in impium, et honor sacris redderetur altaribus. Itaque illa quae triduo jejunavit continuo, et corpus suum aqua lavit, plus placuit, et vindictam retulit. Aman autem dum se regali jactat convivio, inter ipsa vina poenam suae ebrietatis exsolvit.
 
 
-[0707C] {#pl.14.0707c}
+[707C] {#pl.14.707c}
 31. Est ergo jejunium reconciliationis sacrificium, virtutis incrementum, quod fecit etiam feminas fortiores augmento gratiae. Jejunium nescit feneratorem, non sortem fenoris novit, non redolet usuras mensa jejunantium: non strangulant filium continentis viri paternae centesimae: non vexant viduam oppignorata sobrii viri 26 jura defuncti: non defenerata excludit haeredem aula jejuni.
 
 
-[0707D] {#pl.14.0707d}
+[707D] {#pl.14.707d}
 32. Etiam ipsis jejunium conviviis dat gratiam. Dulciores post famem epulae fiunt, quae assiduitate fastidio sunt, et diuturna continuatione vilescunt. Condimentum cibi jejunium est. Quanto avidior appetentia, tanto esca jucundior. Commendat sitis poculum, 27 nescit vini vetustates quaerere. Jejunus quidquid hauserit, transmittit ad satietatem, non ad judicium nare suspendit. Usu etiam pretiosa degenerant: quorum autem difficilis possessio, eorum grata perfunctio. Ipse sol post noctem gratior, ipsa lux post tenebras splendidior, et post vigilias sopor dulcior, ipsa salus post aegritudinis tentamenta jucundior. Ab ipso mundi conditore didicimus saepe diversitatibus cumulari gratiam. Patrocinatur ergo et convivio fames, ut gratior fiat mensa jejuniis.
 
 ### CAPUT X.
 
 
-[0708A] {#pl.14.0708a}
+[708A] {#pl.14.708a}
 CAPUT X.
 Mystica mensa jejunio comparatur. Quae fames faciat acceptabile jejunium; quidve sit quod dicitur: Cum jejunatis, ungite caput vestrum, moraliter ac mystice disquiritur.
 
 
-[0708B] {#pl.14.0708b}
+[708B] {#pl.14.708b}
 33. 28 Mystica quoque mensa jejunio comparatur: illa mensa, de qua dicit David: 545 Parasti in conspectu meo mensam adversus eos qui tribulant me (Psal. XXII, 5) . Mensa ista famis acquiritur pretio: et poculum illud inebrians sobrietate, coelestium sacramentorum siti quaeritur. Dixit enim Dominus: Qui sititis, ite ad aquam, et quicumque non habetis argentum, ite et emite, et bibite et manducate (Esai. LV, 1) . Et alibi ait: Ecce qui serviunt mihi, manducabunt: vos vero esurietis. Ecce qui serviunt mihi, bibent: vos autem sitietis (Esai., LXV, 13) . Qui vos nisi qui ante potastis? De quibus supra dixit: Parastis daemoniis mensam, et implestis fortunae poculum (Ibid., 11) . Ergo si ad mensam illam venerabilem jejunia sancta nos perducunt: si hac fame illa quae sunt aeterna mercamur; quid de iis dubitamus quae in usu humano sunt, quod etiam suaviora haec nobis faciat jejunium?
 
 
-[0708C] {#pl.14.0708c}
+[708C] {#pl.14.708c}
 34. Non autem omnis fames acceptabile jejunium facit, sed fames quae Dei timore suscipitur. Considera: 29 Quadragesima totis praeter sabbatum et Dominicam jejunatur diebus. Hoc jejunium Domini pascha concludit. Venit jam dies resurrectionis, baptizantur 30 Electi, veniunt ad altare, accipiunt sacramentum, sitientes totis hauriunt venis. Merito dicunt singuli refecti spiritali cibo, et spiritali potu: Parasti in conspectu meo mensam . . . . et poculum tuum inebrians quam praeclarum est (Psal. XXII, 5) ! Non sola autem fames quaeritur, sed plena disciplina jejunii. Denique aliis dicitur: In diebus jejuniorum vestrorum invenitis voluntates vestras, et omnes subditos vobis stimulatis. An ad judicia et rixas jejunatis et percutitis pugnis? Ut quid mihi tale jejunium, ita ut audiatur in clamore vox vestra? Non hoc jejunium ego elegi, et diem ad humiliandum animam suam hominem: nec si flectas ut circulum collum tuum, cinerem etiam et cilicium substernas, nec sic vocabitis jejunium acceptum. Non tale jejunium ego elegi, dicit Dominus (Esai. LVIII, 3 et seq.) . Quod jejunium improbetur, audivimus: nunc audiamus quod sit probabile. Sed solve omnem colligationem injustitiae tuae: dissolve obligationes violentarum commutationum, dimitte confractos in remissionem, et omnem conscriptionem iniquam dirumpe. Frange esurienti panem tuum: et egenos non habentes tectum, induc in domum tuam: et si videris nudum, cooperi eum: et domesticos seminis tui non despicias. Vides quae species sit et forma jejunii, 31 quis mentis habitus; ut orationi vaces, et in lege Dei die ac nocte mediteris.
 
 
-[0709B] {#pl.14.0709b}
+[709B] {#pl.14.709b}
 35. Ipsa figura corporis plena gravitatis, nullus rubor ebrietatis circumfusus genas qui intuentium offendat aspectus, sed vultus casto micet pallore reverendus, sermo gravior, oculus verecundior, gressus stabilior atque moderatior, plerumque enim turbatiore incessu proditur motus animorum. Vultus intentior, et quidam cogitationis suae arbiter, et tacitus cordis interpres; ut neque tristitiam praetexat, neque solvatur risu 546 incontinenti. Non enim superfluum hoc putes nostrae commonitionis; cum Sapientia dicat in Evangelio: Cum autem jejunatis, nolite fieri sicut hypocritae tristes (Matth. VI, 16) . Ideo dixit hypocritas, eo quod simulatione alienam personam induant; sicut in scena qui tragoedias canunt, pro eorum dictis quorum personas gerunt, motus suos excitant, ut aut irascantur, aut moereant, vel exsultent. Affectant enim isti, ut jejunare videantur, hominibus magis quam Deo cupientes probari, quod faciebant Judaei.
 
 
-[0709C] {#pl.14.0709c}
+[709C] {#pl.14.709c}
 36. Et ideo nobis dicitur: Vos autem cum jejunatis, ungite caput vestrum, et faciem vestram lavate, ne pareatis hominibus quia jejunatis, sed Patri vestro qui est in abscondito: et Pater vester qui videt in abscondito, reddet vobis (Ibid., 17 et 18) . Quid est Ungite caput vestrum? Sed et luxuriosi dicunt: Vino et unguentis nos repleamus. Unguento enim se ungunt, 32 qui corporei odoris gratiam quaerunt. Sed illa unguenta libidinis illecebram movere consuerunt. Aliud est sobrietatis unguentum, de quo dicit Ecclesia ad sponsum suum: Unguentum exinanitum nomen tuum (Cant. I, 2) : aliud oleum quo artus animae et quaedam membra pinguescunt. Unde et David dicit: Impinguasti in oleo caput meum (Psal. XXII, 5) . Et hoc est oleum laetitiae, quo unctus est Christus a Deo Patre, ut prae omnibus suis emineret consortibus. Hoc jubet ungi caput nostrum, ut oleo laetitiae obducatur omnis simulata tristitia; ne videaris jejunium tuum vendere hominibus, ne videaris contristari in animae tuae salute. Nemo enim tristis coronatur, nemo moestus triumphat. Unge ergo caput tuum, ubi sensus sapientis sunt; oculi enim sapientis in capite ejus. 33 Ad mysteria vocaris, et nescis: discis, cum venis. Et reminiscere illud: Sicut unguentum in capite, quod descendit in barbam Aaron (Ps. CXXXII, 2) , tunc cognoscis quid sit: Ungite caput vestrum: quomodo placueris Deo, ut tibi sua patefaceret sacramenta, et daret gratiam spiritalem.
 
 
-[0710B] {#pl.14.0710b}
+[710B] {#pl.14.710b}
 37. Est et aliud caput mysticum. Quod illud? Audi: Caput mulieris vir; caput autem viri Christus (I Cor. XI, 3) . Mitte in Christum, mitte etiam in caput ejus unguentum. Caput ejus Deus est. Illa mulier Ecclesiae typum gerens, quae in caput ejus misit unguentum, confessa est ejus divinitatem; et quae in pedes ejus misit, confessa est ejus passionem. Utraque laudatur. Et tu fac quo lauderis quo remissionem accipias peccatorum (Matth. XXVI, 10) . Lava faciem tuam, emunda animam tuam peccatricem, lava conscientiam tuam (Luc. VII, 44 et seq.) . Index enim facies plerumque est conscientiae, et quidam tacitus sermo mentis, cum aut peccato compungimur, aut integritate laetamur. Noli hanc exterminare faciem, lava illam, et omnem sordem conscientiae tuae dilue. Exterminat faciem suam qui aliud corde gerit, aliud foris praetendit. Non nos velut 547 quodam peripetasmate operiamus 34 : quod intus est, foris luceat: quod foris est, intus operetur. Nemo in jejunio culpam includat, pure ferat innocentiam. Jejunium enim culpae interfectorium est.
 
 ### CAPUT XI.
 
 
-[0710C] {#pl.14.0710c}
+[710C] {#pl.14.710c}
 CAPUT XI.
 Jejunii virtus amariorum exemplo illustratur, et esca licet dulcis, quam noxia sit, Esau et Jacob historia ostenditur; tum sequitur exhortatio ad jactantiam in jejunio declinandam.
 
 
-[0710D] {#pl.14.0710d}
+[710D] {#pl.14.710d}
 38. Nemo amarioribus dulcia praeoptet. Dulcis voluptas videtur, amarum jejunium. Hoc amaro illud dulce tollatur. Solent amara etiam ipsis plus prodesse corporibus. Sicut enim cum in intimis puerorum visceribus vermes ex cibi indigestione nascuntur, exstingui non queunt nisi cum amarior potus infunditur, aut medicamentorum vis inolescit asperior, quorum odore moriantur: ita profundum animae virtus ingressa jejunii culpam latentem interficit.
 
 
-[0711A] {#pl.14.0711a}
+[711A] {#pl.14.711a}
 39. Quid Esau servum fratri suo fecit? Nonne esca ad horam dulcis, amara in posterum? Quid Jacob dominum fratri dedit? Nonne contemptus cibi ad tempus amarior, sed salubris in reliquum? Ipsa corpora dulcibus frequenter inflantur, et melle jecur tenditur; idem tamen escae amaritudine temperatur. Ideo non mediocris, sed laudata quaestio: De manducante exivit esca, 35 et de forti dulce (Judic. XIV, 14) . Alii habent: Et de tristi dulce; Graeci codices maxime. Sed et forte laboriosum est; exit enim dulce de tristitia vel labore.
 
 
-[0711B] {#pl.14.0711b}
+[711B] {#pl.14.711b}
 40. Noli ergo te jactare cum jejunas, noli gloriari, ne nihil tibi prosit jejunium. Quae enim ad ostentationem fiunt, non in futurum fructum extendent suum; sed praesentium mercede consumunt. Elias in deserto erat, ne quis eum jejunantem videret, nisi soli corvi qui eum pascerent. Elisaeus in deserto erat, ubi non inveniretur esca, nisi amara. Joannes in deserto erat, ubi solas locustas et mel silvestre inveniret. Jejunantibus epulae pio angelorum ministerio deferebantur. Prandebat Daniel inter jejunantes leones. Ille prandebat alienum prandium, ferae non tangebant suum. Jejunantibus epulae volant, prandentibus pedes vacillant: jejunantibus manna de coelo descendit, epulantibus culpa praevaricationis ascendit.
 
 ### CAPUT XII.
 
 
-[0711C] {#pl.14.0711c}
+[711C] {#pl.14.711c}
 CAPUT XII.
 Quemadmodum in omne facinus praecipitet ebrietas: quamque illa ridicula sit et odiosa, eleganti descriptione exponitur. Post quae nonnulla de luxurioso adolescente ad philosophiam converso adjiciuntur.
 41. Sed quid est hoc? Dum de jejunio disputo, strepitus audio conviviorum. Nisi fallor, 36 in sermone meo redoluit prandium. Sonus ergo litterarum invitat, impatientiae exempla non terrent. Etenim qui jejunantem, et ea 37 quae 548 Legis sunt ferentem, exspectare non passus est populus, utique sedit manducare, et bibere, et surrexerunt ludere. Videmus sacrilegium ebrietati fuisse conjunctum. Nam sicut mater fidei continentia: ita perfidiae mater ebrietas est. In quod facinus non ista praecipitat?
 
 
-[0711D] {#pl.14.0711d}
+[711D] {#pl.14.711d}
 42. Sedent in foribus tabernarum homines tunicam non habentes, nec sumptum sequentis diei. De imperatoribus et potestatibus judicant; immo regnare sibi videntur, et exercitibus imperare. Fiunt ebrietate divites, qui sunt veritate inopes. Aurum donant, dispensant pecunias populis, civitates aedificant, qui non habent unde cauponi potus sui corporis pretium solvant. Fervet enim vinum in his, et nesciunt quid loquantur. Divites sunt dum inebriantur: mox ubi vinum digesserint, cernunt se esse mendicos. Uno die bibunt multorum dierum labores.
 
 
-[0712A] {#pl.14.0712a}
+[712A] {#pl.14.712a}
 43. De ebrietate ad arma consurgitur, calicibus tela succedunt. Pro vino sanguis effunditur, et ipsum sanguinem vina fuderunt. Quam fortes sibi homines videntur in vino, quam sapientes, quam diserti, quam etiam pulchri ac decori, cum stare non possint! Mens necesse est titubet, lingua balbutiat, pallor exsanguis ora suffundat, fetor ebrietatis horrori sit. 38 Barbari in ferrum ruunt, vulgus in rixas. Si quis eorum pugno fuerit percussus, videas ora saucium vini lacrymas fundere, miserabiles epilogos decantare. Habet unum hoc temulentia, ut emolliat et resolvat corda temulentorum. Sicut enim ignis probat ferrum durum, ita et vini incendio etiam superborum hominum cor liquescit.
 
 
-[0712B] {#pl.14.0712b}
+[712B] {#pl.14.712b}
 44. Omnes sibi vino aequales videntur, nullus inferior. Non pauper diviti cedit, ut pote qui pauperem se esse nescit: non infirmus valido, cui omnis in bibendo est fortitudo: non mendicus locupleti, non ignobilis honorato; cum bibentes, illum regem habeant, qui bibendo superaverit caeteros. Meritoque scriptum est: Aequalis vita hominibus vinum in ebrietate (Eccl. XXXI, 32) . Sed utinam et quod sequitur audires: Bibas illud moderate, ut sis sobrius (Ibid.) . Non habes quod accuses: vinum in jucunditate creatum est, non in ebrietate ab initio. Exsultatio animae et cordis est, si moderate bibas: immoderatio autem potus iracundiam concitat, et ruinas multas efficit.
 
 
-[0712C] {#pl.14.0712c}
+[712C] {#pl.14.712c}
 45. Sed forte dicant has esse potationes vulgarium et levissimorum hominum. Veniamus ergo ad horum potentium et fortissimorum convivia. Non ego hic unguentatos adolescentulos aut coronatos rosis proferam, 39 qualem ferunt illum fuisse qui delibutus unguentis, redimitus floribus, subnixus meretricibus, antelucano potu ebrius, et diurno cereorum comitatus lumine, philosophi auditorium disputantis ingressus sit. Quo audito, coronas, ut aiunt, sensim detraxerit, unguenta deterserit, scortis vale dixerit: philosophus postea tantus evaserit, ut esset sobrietatis 549 exemplum, qui fuerat ante ebrietatis ludibrium. Non 40 enim unum emendatum illis invideo; ut doceam genus eorum luxuriae a me non esse simulatum. Certe ille si resipuit a vino, fuit tamen semper temulentus sacrilegio.
 
 ### CAPUT XIII.
 
 
-[0713A] {#pl.14.0713a}
+[713A] {#pl.14.713a}
 CAPUT XIII.
 Militarium hominum convivia, cum pugna quadam atque spectaculo comparantur; et eorum partes singulae, et quasi quaedam protasis, epitasis et catastrophe quam diligentissime describuntur.
 46. Apage 41 igitur hinc adolescentes lubricos, ad convivia praeliatorum venimus. Inter arma prandendum est, stipatores hi sunt bellici qui ministrant, succincti auro, et Babylonicis lumbos suffolti balteis: aureis torquibus nitent colla, 42 aureis bullis zonam tegunt, aureis thecis cultros includunt suos, quibus dimicent cum epulis dividendis. Assistunt pueri coma nitentes, ex gente barbarica ad hos usus electi, 43 per singularum distantias aetatum vices. Cernas populorum diversorum ordines, aciem ordinatam putes: vasa exposita argentea, pompam arbitreris: 44 cornu in medio vini plenum, 45 non praeliaris, sed epularis instrumentum buccinae, quod discumbentes in certamen accendat.
 
 
-[0713B] {#pl.14.0713b}
+[713B] {#pl.14.713b}
 47. Primo minoribus poculis 46 velut ferentariis pugna praeluditur. Verum haec non sobrietatis species, sed bibendi est disciplina. Etenim ut tragoediarum actores primo sensim vocem excitant, donec 47 udae vocis aperiant iter, ut postea magnis possint clamoribus personare: ita isti quoque in principio praelusoriis se exercent poculis, ut irritent sitim; ne forte restinguant eam, et satiati postea bibere non possint. Ergo ubi res calere coeperit, poscunt majoribus poculis: 48 fervor inardescit martius, cibo sitis exaestuat, et ubi imminui visa, potu meraciore reparatur. Certant pocula cum ferculis, et inter morsus saepe remittuntur. Deinde procedente potu 49 longius contentiusque, diversa et magna certamina, quis bibendo praecellat? Nota gravis, si quis se excuset, si quis temperandum forte vinum putet. Et haec donec ad mensas perveniatur secundas.
 
 
-[0714A] {#pl.14.0714a}
+[714A] {#pl.14.714a}
 48 At ubi consummatae fuerint epulae, putes jam esse surgendum: tunc de integro potum instaurant suum; et cum consummaverint, tunc 550 inchoare se dicunt, tunc deferuntur phialae, tunc maximi crateres quasi instrumenta bellorum. Ac ne immoderatum hoc arbitreris, mensura proponitur, certatur sub judice, sub lege decernitur. 50 Agonothetes illis furor est, stipendium debilitas, victoriae praemium culpa. Pendet anceps diu et dubius belli eventus; furor enim ille est praeliaris. Cedunt pincernarum manus vina fundentium, et coquorum labores calida ministrantium; cedunt qui mensuras ipsas bonas supereffluentes diligenti librant examine, ne quid effundant: non cedunt bibentes.
 
 
-[0714B] {#pl.14.0714b}
+[714B] {#pl.14.714b}
 49. Sola illa sunt sine excusatione certamina. In bello si quis se inferiorem viderit, arma convertit, et meretur veniam: hic si quis calicem convertat, urgetur ad potum. 51 In scammate si quis manum levat, exsors quidem palmae, sed immunis injuriae est: in conviviis etsi manum revocet a vino, ori ejus infunditur. Omnes inebriantur, victores victique omnes ebrii jacent, plerique sopiti. Nec portari eos ad sepulcrum licet, priusquam is qui pascit, de omnibus se vindicatum viderit, ut ulciscatur dispendium. Qui autem damna non sentit, hanc mensae suae gloriam putat, si ex ea vulnerati omnes ac saucii tamquam de arena exeant.
 
 
-[0714C] {#pl.14.0714c}
+[714C] {#pl.14.714c}
 50. Spectaculum triste Christianorum oculis, et miserabilis species. Cernas juvenes terribiles visu hostibus de convivio portari foras, et inde ad convivium reportari, repleri ut exhauriant, et exhauriri ut bibant. Si quis verecundior fuerit, ut erubescat surgere; cum jam immoderatos potus tenere non possit, anhelare vehementius, sudare, gemere, signis prodere, quod pudeat confiteri. Ibi unusquisque pugnas enarrat suas, ibi fortia facta praedicant sua, narrant tropaea vino madidi, et somnolenti nesciunt mente, quid lingua proferant. Unusquisque stertit et potat, dormit et dimicat; et si quando consurrectum fuerit, viri praeliatores stare non possunt, egressu vacillant. Rident servuli dominorum opprobria, manibus suis portant militem bellatorem, imponunt equo. Itaque hac atque illac tamquam navigia sine gubernatore fluctuant; et tamquam vulnere icti in terram defluunt, nisi excipiantur a servulis. Alii 52 referuntur in scutis, fit pompa ludibrii. Quos mane insignes armis spectaveras, vultu minaces, eosdem 551 vesperi cernas etiam a puerulis impune rideri, sine ferro vulneratos, sine pugna interfectos, sine hoste turbatos, sine senectute tremulos, 53 in ipso juventutis flore nascente.
 
 ### CAPUT XIV.
 
 
-[0715B] {#pl.14.0715b}
+[715B] {#pl.14.715b}
 CAPUT XIV.
 Reprehenduntur qui convivia ad temulentiam praeparant: et major esse vini, quam veneni vis ostenditur.
 51. Quis tale miscuit furoris poculum? Quis tantum infudit mentibus venenum? Periclitatur homo 54 lutum esse de corpore; et ipse sibi reus est insaniae voluntariae, corruptelae spontaneae; et tamen nec vos excusamini qui vocatis ut amicos, et emittitis ut inimicos. Quanto melius in terram tua vina fudisses? Sed et terra inebriat, et asperiores etiam ipsas feras reddit, si vini contigerit odor. Denique vindemiae tempore si vineam intraverint, solent ebrietate succendi. Quid te delectant damna sine gratia? Rogas ad jucunditatem, cogis ad mortem: invitas ad prandium, 55 efferre vis ad sepulcrum: cibos promittis, tormenta irrogas: vina praetendis, venena suffundis. Omne enim quidquid nocet, venenum est. Tollit sensus, viscera exurit, somnum infestat, caput vexat.
 
 
-[0715C] {#pl.14.0715c}
+[715C] {#pl.14.715c}
 52. Etiam major vis vini, quam veneni est. Denique venenum vino excluditur, non vinum veneno. Merito Deus per Moysen non solum veneno, sed etiam draconum veneno, vinum comparavit dicens: Furor draconum vinum eorum, et ira aspidum insanabilis (Deut. XXXII, 33) . Et pulchre addidit, insanabilis; multi enim a reliquo serpentium veneno curantur, nemo ab ebrietate. Certe veneno caro 56 vulneratur, mens sine noxa est: ebrietas ad corporis mortem, mentis etiam crimen adjungit. Adverte autem et perfidiae venenum, vini declaratum nomine. Ait enim supra de alienigenis, qui nescirent Deum. De vinea enim Sodomae vinum eorum, et vitis eorum vitis Gomorrhae: uva eorum, uva fellis, botrus amaritudinis in ipsis (Ibid., 32) .
 
 ### CAPUT XV.
 
 
-[0716A] {#pl.14.0716a}
+[716A] {#pl.14.716a}
 CAPUT XV.
 Se non omnia dixisse quae in ebrios dici poterant ostendit exposito Esaiae loco: unde in lasciviam popinonum invehitur; et ad finem quaedam de calice aureo Babylonis, et vase apostolico subjungit.
 
 
-[0716B] {#pl.14.0716b}
+[716B] {#pl.14.716b}
 53. Putatis me tamquam vino crapulatum, intemperantius jejunii 57 praedicationi hunc miscuisse sermonem; et adhuc propter hos fortissimos viros quanta praeterii, quanta minora dixi, quam Dominus locutus est! Audistis quid per Moysen dixerit: audite quid in libro sermonum Esaiae scriptum sit. 58 Invehitur enim Dominus in hujusmodi versus, et ait: Vae iis qui consurgunt mane, et sectantur siceram, qui ebrii sunt vesperi: nam vinum eos comburet. Cum cithara enim et psalterio et tympanis vinum bibunt: opera autem Domini non 552 respiciunt, et opera manuum ejus non considerant. Cui vae, inquit, cui judicia, cui tumultus (Esai. V, 11) . Diversa singulis, temulentis omnia. Vae enim iis qui ebrii sunt vesperi (Prov. XXIII, 29) ! Quid ergo illis qui et ante vesperam, et frequenter in lucem madent? Ergo vae sibi debitum. Habent concertationes, conserunt lites, in caedem prosiliunt, et veniunt ad judicia vel vocantur. Habent ergo judicia tamquam rei. Fit nonnumquam gravior tumultus, quia vino mens pervertitur ebriosi: Et non meminit regis, nec magistratus, ut scriptum est: et omnia aperta facit loqui, et non meminerunt, cum biberent, amicitiae, nec fraternae necessitudinis (III Esdrae III, 21 et seq) : 59 sed post tumultum sumunt gladios; et cum a vino mersi fuerint, et surrexerint, non meminerunt ipsi quae gesserint. Habent ergo etiam dignam mercedem tumultus.
 
 
-[0717A] {#pl.14.0717a}
+[717A] {#pl.14.717a}
 54. Praeterieram certe ego citharam, psalteria, tympana, quae cognovimus conviviis hujusmodi frequenter adhiberi, ut vino et cantu excitentur libidines. Plerique etiam, Persico more, mulieres dignas temulentorum consortio induci jubent, et ab his phialas accipiunt, atque illis se substernunt sedentibus. Et hunc ritum sacratae habent observationes in ebrietatis ministerium. Habent ergo vinum et barbari: libenter his Romani indulgent; ut et ipsi solvantur in potus, et enervati ebrietate vincantur. Nec solum vinum ebrietatem facit, sed et sicera. Denique Hebraei omnem potum qui inebriat, sicerae nomine vocant.
 55. Non immerito ergo vae illis qui mane ebrietatis potum requirunt, quos conveniebat Deo laudes referre, praevenire lucem, et 60 occurrere oratione soli justitiae, qui suos visitat, et exsurgit nobis, si nos Christo, non vino et sicerae surgamus. Hymni dicuntur, et tu citharam tenes? Psalmi canuntur, et tu psalterium sumis aut tympanum. Merito vae, quia salutem relinquis, mortem eligis. Vix diluculum, et jam cursatur per tabernas, vinum quaeritur, excutiuntur tapetes, accubitum festinant sternere; lagenas argenteas, auratos calices exponunt. Vae, inquit, ista quaerentibus!
 
 
-[0717B] {#pl.14.0717b}
+[717B] {#pl.14.717b}
 56. Calix aureus Babylon in manu Domini inebrians omnem terram. A vino ejus biberunt omnes gentes, ideo commotae sunt. Et subito cecidit Babylon, et contrita est (Jer. LI, 7 et 8) . Calix ergo aureus contritusest; quia Babylon contrita est, quae est calix aureus. Sed quamvis auro se jactet et pretio, in Domini et ipsa est potestate. Denique divina indignatione conteritur. Qua ratione calix aureus? Quoniam qui veritate deficitur, quaerit illecebram; ut species saltem pretiosa ad bibendum aliquos possit illicere.
 
 
-[0717C] {#pl.14.0717c}
+[717C] {#pl.14.717c}
 57. Constitue ante oculos tuos pompam hujus saeculi, vides speciosam illecebram, sed inanem gratiam. Non te inducant aurea vasa et argentea. 553 Habemus et nos thesaurum in vasis fictilibus (II Cor. IV, 7) . Vas apostolicum fictile est, sed in eo thesaurus est Christi. Vae siceram mane sectantibus! Aureum est hoc vas, poculum est, et in eo poculo venenum mortis, venenum libidinis, venenum ebrietatis. Hoc qui biberit, commovetur et cadit. Commovetur non solum corpore, sed etiam corde turbato; commoveri enim peccati est.
 
 ### CAPUT XVI.
 
 
-[0717D] {#pl.14.0717d}
+[717D] {#pl.14.717d}
 CAPUT XVI.
 Ebrios Caini ac persecutorum Domini similes esse, immo daemoniacis ipsis miseriores: iidem suis coloribus depinguntur: in quos Jeremiae verba cadere declarat sanctus Doctor.
 
 
-[0718A] {#pl.14.0718a}
+[718A] {#pl.14.718a}
 58. Denique Cain exiens a conspectu Dei, habitavit in terra Naid, quod interpretatione significat commotionem. Ergo qui calice aureo inebriatur, peccato movetur. Quid te sub maledicto constituis Cain illius parricidae, ut tremas atque movearis? Sed et persecutores Domini transeuntes movebant capita sua. Exagitabat enim eos spiritus nequam, qui repleta a se corpora movere consuevit. Et ille cum defuerit, tremor desinit: ebrietas autem perpetuum dat tremorem. Sudant vinum corpora temulentorum: si levius ea tetigeris, exprimis vinum.
 59. Ebrietas fomentum libidinis, ebrietas incentivum insaniae, ebrietas 61 venenum insipientiae. Haec sensus hominum mutat et formas, per hanc fiunt ex hominibus equi adhinnientes. Siquidem naturali vapore corporis calidi, et praeter naturam vini calore flammati, cohibere se non queunt, et in bestiales libidines excitantur; ut nullum tempus praescriptum habeant, quo deceat indulgere concubitui. Vocem amittunt, colore variantur, oculis ignescunt, ore anhelant, fremunt naribus, in furorem inardescunt, sensum excedunt. Hinc phrenesis periculosa, hinc calculi gravis poena, hinc exitialis cruditas, hinc vomitus frequens semesas epulas cum internorum viscerum cruore fundentium. Mentior, nisi eadem Dominus per Hieremiam locutus est dicens: Bibite et inebriamini, et vomite, et cadetis, et non surgetis (Jer. XXV, 27) .
 
 
-[0718B] {#pl.14.0718b}
+[718B] {#pl.14.718b}
 60. Hinc etiam vanae imagines, incerti visus, instabilis gressus, umbras saepe transiliunt sicut foveas. Nutat his cum facie terra, subito erigi et inclinari videtur, et quasi vertatur, timentes in faciem ruunt, et solum manibus apprehendunt, aut concurrentibus montibus sibi videntur includi. Murmur in auribus tamquam maris fluctuantis fragor, et resonantia fluctu littora. Canes si viderint, leones arbitrantur, et fugiunt. Alii risu solvuntur incondito, alii inconsolabili moerore deplorant, alii irrationabiles cernunt pavores. Vigilantes somniant, dormientes litigant. Vita 554 his somnium est, 62 somnus his mors est: excitari nullis vocibus possunt; quantolibet stimulandos impulsu putes, nisi resipuerint, evigilari non possunt.
 
 
-[0718C] {#pl.14.0718c}
+[718C] {#pl.14.718c}
 61. Unde bene Hieremias hujusmodi hominem tamquam superfluam creaturam, deflendum putat. Quid enim est homo ebrius, nisi superflua creatura? Itaque sic ait: Sicut fletum Jazer, deflebo te, vinea; quia deserta est civitas Jazer (Jer. XLVIII, 32) . Et infra: Vinum in torcularibus tuis mane non calcaverunt, 63 meridie autem non fecerunt (Ibid. 33) . Jazer ποιήσις περισσὸς, factura superflua est. Moderatio enim naturalis est: supra mensuram quidquid est superfluum habetur: ita est ebrietas quae fletu prophetico deploratur. Unde ait Apostolus: Nolite inebriari vino in quo est luxuria, sed inebriamini spiritu (Ephes. V, 18) . Est ergo ebrietas culpae, est et gratiae. Et forte haec naturae, quae gratiae, qui ad imaginem et similitudinem Dei facti, Spiritu sancto repleti esse debemus.
 
 ### CAPUT XVII.
 
 
-[0719A] {#pl.14.0719a}
+[719A] {#pl.14.719a}
 CAPUT XVII.
 De obtestationibus, sacramentis, ac propinationibus compotantium. Quomodo saepe secretiora vino extorqueantur. Et de prodigiosa quadam bibendi ratione, et quam ea sit valetudini perniciosa.
 62. Quid autem obtestationes potantium loquar? Quid memorem sacramenta, quae violare nefas arbitrantur? Bibamus, inquiunt: 64 Opto salutem imperatorum; ut qui non biberit, fiat rens indevotionis. Videtur enim non amare imperatorem, qui pro ejus salute non biberit. O piae devotionis obsequium! Bibamus pro salute exercituum, pro comitum virtute, pro filiorum sanitate. Et haec vota ad Deum pervenire judicant, sicut illi 65 qui calices ad sepulcra martyrum deferunt, atque illic in vesperam bibunt, et aliter se exaudiri posse non credunt. O stultitiam hominum, qui ebrietatem sacrificium putant: qui aestimant 66 illis ebrietatem placere, qui jejunio passionem sustinere didicerunt!
 
 
-[0719B] {#pl.14.0719b}
+[719B] {#pl.14.719b}
 63. Quantos de intemperanti convivio novimus ad tormenta venisse? Dum per ebrietatem de imperio suo certant, et sibi regna promittunt, aliis honores pollicentur, infelices ad poenam ducti sunt, qui quid dicerent nesciebant. Unde plerique boni judices ea quae per ebrietatem dicta essent, tenenda ad crimen non putaverunt. Plerique etiam vino utuntur ut equuleo; et quibus tormenta non eliciunt vocem proditionis, eos tentant bibendo; ut patriae statum, salutem civium, defensionis suae prodant consilia. Virtus enim plerumque vincit dolorem: fidem autem potus excludit. Cognovi plerosque 67 fidiculis exulceratos nomen suum negasse. Quis inter cyathos texit, quod latere cupiebat?
 
 
-[0719C] {#pl.14.0719c}
+[719C] {#pl.14.719c}
 555 64. Quid retexam 68 auditum mihi non poculi, sed profluvii genus, quo in ora hominum tamquam per fistulas aut canales vina funduntur. Hos homines, an utres verius aestimaverim? Et tamen ipsi utres, nisi moderata transfusio sit, saepe rumpuntur. Per cornu etiam fluentia in fauces hominum vina decurrunt; et si quis respiraverit, commissum flagitium, soluta acies, loco motus habetur. Aqua decurrens a Libano cautes rupeas solvit, quomodo mollibus putant nequaquam nocere visceribus vinolentorum impetus fluentorum?
 
 
-[0720A] {#pl.14.0720a}
+[720A] {#pl.14.720a}
 65. Elephantos quoque ferunt promuscide haurire aquae plurimum; eosdem tamen ad sedandam sitim moderato potu esse contentos: sed si forte ab aliquo caupone fuerint mercede fraudati, indignantes replere concavum promuscidis, non ut bibant, sed effundant; atque ita momentariis inundationibus irrigare ejus tabernam, de quo se putarint vindicandos. Siccantur ad petum subito lacus, ac repente funduntur, natant omnia. Cui non mirum, tam immania belluarum corpora superfluum nil tenere?
 
 ### CAPUT XVIII.
 
 
-[0720B] {#pl.14.0720b}
+[720B] {#pl.14.720b}
 CAPUT XVIII.
 Feminarum ebrietas quam sit ipsis propudiosa ac perniciosa spectantibus! quod malum ubi deploravit, quantum bonum sit sobrietas, et quantum malum intemperantia, exemplo Israelitarum patefacit.
 66. Sed quid de viris loquamur, quando etiam feminae, quas oportet sollicitiorem castitati sobrietatis adhibere custodiam, usque ad ebrietatem bibunt? Deinde surgentes, quas etiam inter secreta domus vel audiri ab alienis non convenit, vel videri, prodire audent in publicum, non velato capite, vultu procaci. Apostolus (I Cor. XIV, 35) mulieres tacere etiam in Ecclesia jubet, domi viros suos praecipit interrogare. Illae in plateis inverecundos etiam viris sub conspectu adolescentulorum intemperant um choros ducunt, jactantes comam, trahentes tunicas, scissae amictus, nudae lacertos, plaudentes manibus, saltantes pedibus, personantes vocibus, irritantes in se juvenum libidines motu histrionico, petulanti oculo, dedecoroso ludibrio. Spectat corona adolescentum, et fit miserabile theatrum. 69 Inter saltantium ruinas et spectantium lapsus, coelum impuro contaminatur aspectu, terra turpi saltatione polluitur, quae obscenis saltatibus verberatur.
 
 
-[0721A] {#pl.14.0721a}
+[721A] {#pl.14.721a}
 67. Quomodo patienter loquar, pie praeteream, convenienter defleam? Vinum nobis tantarum animarum damna intulit. Etenim si vinum et mulieres discedere a Deo faciunt, quod vel ebrietas, vel libido praevaricationis illecebrae 556 sint, si singula ac separata haec faciunt, quid facient unita? Unde non immerito ait sapiens ante nos quidam: Mulier ebriosa, ira magna (Eccli. XXVI, 11) .
 68. Quid autem mirum si vino decipiuntur animae feminarum, cum omnes illae Tribus patrum, cum de petra biberint aquam, manna manducarent, gentes validissimas vincerent, et non erat in his ullus infirmus: ubi vero carnes desiderare coeperunt, et desideriis in Aegyptum convertebantur, nequaquam ex tot millibus hominum in terram repromissionis praeter duos pervenire meruerunt? Itaque quid boni sit sobrietas, quid mali intemperantia, hinc colligere datur: quando murmurabant requirentes Aegypti delicias, a serpentibus mordebantur: quando per maris Rubri transibant semitam, aquam bibebant. Non 70 ergo veremur exemplum, non fugimus delicias, ne nos futurorum bonorum adeptione defraudent?
 
 ### CAPUT XIX.
 
 
-[0721B] {#pl.14.0721b}
+[721B] {#pl.14.721b}
 CAPUT XIX.
 Luxuriosis exitium Esaiae prophetia denuntiari: mare a mercatoribus, in quorum avaritiam invehitur, sollicitari non debere; cum non ad navigandum, sed ad escam, et non hominibus, sed piscibus ad perambulandum fuerit datum: postremo qua ratione navibus comparentur voluptuosi?
 
 
-[0721C] {#pl.14.0721c}
+[721C] {#pl.14.721c}
 69. Et quid aliorum 71 utar sententiis? Ipsi bene pasti ac luxuriosi quid sibi sperent, audiamus. Inducit enim eos Esaias propheta dicentes: Manducemus et bibamus: cras enim moriemur (Esai. XXII, 13) . Meritoque exclamat: Ululate naves Carthaginis, quae perierunt, et non amplius erunt (Esai. XXIII, 1) . Quod est dictum de visione Tyri, quam luxuriosam urbem cognovimus. Ideoque nona visio est, non septima aut octava, quod ea neque legem custodiat, neque Evangelii gratiam: cum et sabbato legitimo ignes libidinis adolere sit vetitum, et Evangelii serie octavus dies resurrectionis illuceat. Idem autem dies primus atque octavus, quia Dominica dies in se recurrit. Luxuria ergo 72 nec fidem habet, nec observantiam disciplinae: luxuria seminarium et origo vitiorum est. Nec arbitremini me adversus Apostolum dixisse (I Tim. VI, 1) , quia ille ait avaritiam radicem esse vitiorum omnium, quoniam luxuria ipsius est mater avaritiae. Etenim cum exhauserit quis luxuriando proprias facultates, quaerit postea avara compendia.
 
 
-[0722A] {#pl.14.0722a}
+[722A] {#pl.14.722a}
 70. Auditis hodie quid lectum sit: Mercatores. inquit, Phoenicum transmeantes mare in aqua multa: semen mercatorum sicut messis quae defertur (Esai. XXIII, 2 et 3) . Vicinae sunt istae civitates, Tyrus, Phoenice, Sidon: vicinae ut locis, ita et vitiis. 73 Mercatores a negotiationibus periculosa transfretatione maris 557 lucella quaerentes. Sollicita vita hominum, inquieta conversatio, et quodam semper in turbine, ventis ipsis mobilior quibus volvitur, et huc atque illuc saepe jactatur. Utique accusatis crebra naufragia, quis vos navigare compellit? Quasi non invidia opum et terras faciatis intutas, et ad latrocinium plurimos excitetis? Mare non ad navigandum fecit Deus, sed propter elementi pulchritudinem. Latius pelagi fudit aequora, certe ut freto includeret terras, ne longius tu vagus et exsul errares. Sed tempestate jactatur mare. 74 Timere ergo, non usurpare debetis. Elementum innocens nihil deliquit: temeritas humana sibi est ipsa discrimini. Denique qui non navigat, nescit timere naufragium. Dominus dixit: Dominamini piscium maris (Gen. I, 28) , non dixit: Navigate in fluctibus. Denique et propheta Jonas, qui missus est in Ninivem, ut poenitentiam praedicaret, quia voluit navigare, ut fugeret a facie Dei, tempestate turbatur, et sorte ductus, et jactatus in mare, et exceptus a ceto est.
 
 
-[0722C] {#pl.14.0722c}
+[722C] {#pl.14.722c}
 71. Propheta quoque David ait, cum Dei circa hominem commemoraret gratiam: Omnia subjecisti sub pedibus ejus, oves et boves universas, insuper et pecora campi, volucres coeli, et pisces maris, qui perambulant semitas maris (Psal. VIII, 8 et 9) . Piscibus dedit, non hominibus, perambulare semitas maris. Ad escam tibi mare datum est, non ad periculum: ad cibum, non ad mercatum utere. Cur tibi periculum generas de voluptate? Cur separatioris elementi profunda rimaris? Cur inquietas mundi altiora secreta? Cur postremo saepius sulcare atque exarare fluctus impatiens nauta contendis? Cur tentas frequenter innoxia aequora, irritas procellas? O inexplebilis avaritia mercatorum? 75 Cedit tibi et mare, et inquietudinem tuam pelagus ferre non potest. Denique toties recurrentibus mercatoribus exaratum: Erubesce, Sidon, dixit mare (Esai. XXIII, 4) . Tamquam fatigati elementi vox ista dicentis est: Erubesce, Sidon, hoc est, meos fluctus negotiator arguis, cum sis ipse fluctibus inquietior; et erubesce vel pudore, quoniam periculo non moveris. Verecundiores venti sunt, quam vestrae cupiditates. Illi habent otia sua, numquam vestra quaerendi studia feriantur. Et cum otiosa tempestas est, numquam vestra otiosa sunt navigia. Versatur unda sub remige, quando quiescit a flamine.
 
 
-[0723A] {#pl.14.0723a}
+[723A] {#pl.14.723a}
 72. Non parturivi, inquit, nec peperi, nec enutrivi juvenes (Ibid.) . Quid me inquietant quos nescio, quos non agnosco? Ite in Carthaginem, ululate qui inhabitatis insulas (Ibid. 6) . Supra dixit: Ululate naves Carthaginis. Carthaginem etenim Tyrii condiderunt, et ideo Carthaginenses sequuntur luxuriam conditorum, transfusa in se decolora successione nequitiae, pessimorum vitiorum deteriores haeredes. Et bene luxuriosos, naves dixit. Sicut enim hae vento, ita illi cibo jactantur et vino. 76 Insulas 558 repleta potu corpora inhabitant, naufragiis circumsonant, tunduntur fluctibus ebrietates, nec per diem nec per noctem quiescunt. Horum igitur mercatorum semen in aqua, messis in fluctibus est. In aqua enim labores suos seminant, ut pericula metant. In aqua eis seges pullulat, in aqua messis exuberat. Fructus ipse in aqua est, numquam tutus et solidus. Unde recte ait (Ezech. XXVIII) : Qui seminabat in terra, non introivit in negotiationem: immo qui seminabat in coelo. Sed est bona terra, in qua quicumque seminaverit, fructus ei coelestes orientur.
 
 ### CAPUT XX.
 
 
-[0723C] {#pl.14.0723c}
+[723C] {#pl.14.723c}
 CAPUT XX.
 In verborum vilitate saepius majorem inesse efficaciam. Quomodo canticum meretricis nationum congregatio cantaverit; cum exhortatione ad morum conversionem, nec non ad peccata eleemosynis redimenda.
 73. Ululate, inquit, iterum, naves Carthaginis, quoniam periit munitio vestra; et erit in illa die, relinquetur Tyrus (Esai. XXIII, 14) . Et infra: Eritque post septuaginta annos Tyrus ut canticum meretricis (Ibid. 15) . Vide quibus verbis utatur propheta, nec refugiat verborum istiusmodi vilitatem. Nos interdum refugimus; non quod nobis, quam illis lingua sit castior, sed auctoritas inferior. Major enim vis rerum in talium expressione sermonum est; ut qui delicta non erubescunt, erubescant vel nomina delictorum. Eritque Tyrus, inquit, ut canticum meretricis. Vide ne cum aliquis illos choros 77 viderit turpia verba cantare, dicat: Ecce Tyrus facta est ut canticum meretricis. Oraculum propheticae annuntiationis impletum est.
 
 
-[0724A] {#pl.14.0724a}
+[724A] {#pl.14.724a}
 74. Et subjecit: Accipe citharam, 78 et vagare, civitas meretrix oblita, bene cithariza, multa canta, ut fiat memoria tui. Et post septuaginta annos erit Tyrus ut canticum meretricis, et visitationem faciet Deus Tyri (Ibid. 16) . Unde possumus et in bono canticum Rahab illius meretricis accipere, quae exploratores Jesu fideli mente suscepit. Nam et Dominus ait: Cantavimus vobis, et non saltastis (Luc. VII, 32) . Et David ait: Cantate Domino canticum novum, cantate Domino, omnis terra (Psal. XCV, 1) , hoc est canticum meretricis, quod ante illa meretrix in Adam et Eva terra cantavit, meretrix in populo nationum. Haec meretrix plurimas fecit bonas meretrices, de quibus dictum est a Domino Jesu ad illum electum et seniorem populum Dei: Publicani et meretrices praecedunt vos in regnum Dei (Matth. XXI, 31) .
 
 
-[0724B] {#pl.14.0724b}
+[724B] {#pl.14.724b}
 75. Ergo quoniam tam misericordem habemus Dominum, qui etiam gravi ignoscat errori, convertamur a vitiis, non recedamus a lege, praeceptum Domini quasi servuli sedulis studiis exsequamur. Quid nobis cum impuritatibus et impudicitiis? Quid cum operibus diaboli? 559 Audistis hodie in lectione decursa quid legio dixerit: Quid mihi et tibi est, 79 Jesu fili Dei (Luc. VIII, 28) ? Et tu dicito, si forte vides pugnare adversum te diaboli tentamenta: Quid mihi et tibi est, Belial? Ego Christi servus sum, illius redemptus sanguine, illi me totum mancipavi. Quid mihi et tibi est? Non novi opera tua, nihil tuum quaero, nihil tuum possideo, nihil tuum desidero. Quanto magis nos oportet separari a diabolo, si se ille discernit a Christo? Et si fuimus 80 ei in aliquo obnoxii, jam non sumus: confugimus ad medicum, vulnera superiora curavit. Et si quid superest acerbitatis, medela non deerit. Et si quid injuriae fecimus, memor non erit, qui semel donavit. Et si gravia deliquimus, magnum medicum invenimus, magnam medicinam gratiae ejus accepimus (De poenit., dist. 1, cap. Medicina) . Magna enim medicina tollit peccata magna.
 
 
-[0724C] {#pl.14.0724c}
+[724C] {#pl.14.724c}
 76. Habemus etiam plura subsidia, quibus peccata nostra redimamus. Pecuniam habes, redime peccatum tuum. Non venalis est Dominus, sed tu ipse venalis es. Peccatis tuis venumdatus es, redime te operibus tuis, redime te pecunia tua. Vilis pecunia, sed pretiosa est misericordia. Eleemosyna, inquit, a peccato liberat (Tob. XII, 9) . Et alibi dicit: Redemptio viri, divitiae ejus (Prov. XIII, 8) . Et in Evangelio Dominus dicit: Facite vobis amicos de mammona iniquitatis (Luc. XVI, 9) . Et veneno frequenter antidotum temperatur, hoc est, venenum veneno excluditur. Veneno mors repellitur, vita servatur. Fac et tu quasi bonus dispensator de instrumento avaritiae subsidium misericordiae, sinceritatis gratiam de corruptionis illecebra.
 
 ### CAPUT XXI.
 
 
-[0725A] {#pl.14.0725a}
+[725A] {#pl.14.725a}
 CAPUT XXI.
 Prophetis etiam futura praesentia esse: item mundum ex Esaiae vaticinio non injuria destruendum, ad quam rem illustrandam perelegans adhibetur stadii comparatio. Hujus occasione nos athletas esse atque ad coronam exerceri sedulo oportere sanctus docet; ac tandem Christum ut adventum suum maturet, apprecatur.
 77. Audisti quid lectum sit hodie: Ecce venit Dominus disperdere orbem terrarum (Esai. XIII, 5) . Quasi manu sanctus propheta demonstret, quasi oculis advenientem videat judicii diem, ita dicit: Ecce venit Dominus disperdere orbem terrarum. Immo quia in spiritu prophetis etiam quae futura sunt tamquam praesentia revelantur, ideo quae videbat, nobis quoque demonstrare cupiebat, ut nos ad conversionem ab errore revocaret.
 
 
-[0725B] {#pl.14.0725b}
+[725B] {#pl.14.725b}
 78. Nec tamen quisquam frangi debet, cum audit quia disperdet Dominus orbem terrarum. Ne forte dicat: Esto, nos gravia peccata commisimus, quid deliquit coelum, quid terra, quid mare, ut et illa disperdat? Cur peribit tam pulcher ornatus? Angusti est animi istiusmodi opinio. Caeterum si altius spectes, invenies hoc esse pro nobis, quod putas esse contra nos: judicabis hoc esse pro mundo, quod adversum mundum arbitraris. Non semper stadium refertum 560 est spectatoribus, non semper certaminibus inquietum, non semper concretum pulvere: sed quando certamina, tunc populus in spectaculo, luctator in scammate, pulvis in stadio. Ubi decursa certamina, conventus solvitur, discedit unusquisque aut victor ad gratiam, aut victus ad opprobrium: evehit corona victorem, victum premit verecundia, angit injuria. Si quis ergo postea ingrediatur stadium, videat vacuum celebritatis, dicat agonothetae: Cur vacat stadium; cur silent certamina; cur solemnia feriantur? Respondebit qui agoni praeest: Oportet requiescere athletas, requiescere spectatores. Quis enim laboris est fructus, nisi requies post laborem? Similiter et orbis terrarum aliquando solvendus est, ut sit requies fatigatis.
 
 
-[0725D] {#pl.14.0725d}
+[725D] {#pl.14.725d}
 79. Athletae sumus, in quodam stadio decernimus spiritali. Denique bonus athleta dicebat: Facti sumus spectaculum hujus mundi (I Cor. IV, 9) . Et alibi: Si curro, non ut in incertum: sic enitor, non ut aerem caedens; sed castigo corpus meum (I Cor. IX, 26) . Et alibi: Superiora obliviscens, et quae sunt priora appetens, ad destinatum sequor bravium (Philip. III, 13) . Athletae ergo sumus, legitime certandum est. Multa luctamina sunt: et qui hodie victus est, cras se reparat. Ante ad bravium contenditur, postea ad coronam. Numquid athleta otio vacat, cum semel dederit certamini nomen suum? Exercetur quotidie, ungitur quotidie. Ipse cibus ei agonisticus datur, disciplina exigitur, castimonia custoditur. Et tu dedisti nomen tuum ad agonem Christi, subscripsisti ad competitionem coronae: meditare, exercere, ungere oleo laetitiae, unguento exinanito. Cibus tuus cibus sobrietatis sit, nihil habeat intemperantiae, nihil luxuriae. Potus tuus parcior, ne quid ebrietatis obrepat: custodi corporis castimoniam, ut possis esse habilis ad coronam, ne existimatio tua offendat spectatoris affectum, ne te fautores tui negligentem videant et deserant. Spectant te Archangeli, et Potestates, et Dominationes, et illa Angelorum decem millia decem millium. Sub tantis spectatoribus erubescere, considera quam dedecorosum sit. Ingressus stadium, 81 pulvere rigorem animae tuae excita, lacertos excute. Progressus in scamma, necesse est ut excipias pulverem, subeas aestivi solis flagrantiam. Gravis aestus, sed dulcis victoria: molesta caligo pulveris, sed speciosa tolerantia. Nemo stadium pulverulentus ingreditur, sed pulverulentum reddunt certamina. Ibi colligitur pulvis, ubi palma proponitur. Nemo iterum nitidus coronatur, pulverulentum decet victoria.
 
 
-[0726B] {#pl.14.0726b}
+[726B] {#pl.14.726b}
 80. Veni ergo, Domine Jesu, exeat corona tua, admitte victores in requiem, victos ad compunctionem. Et si disperdis orbem terrarum, plura sunt invisibilia opera tua, quam quae vidimus. Qui angustioris est animi, illa non cernit, dolet quod disperdas orbem terrarum: sed qui novit spectare quae invisibilia sunt, gaudet ut venias, et omnes liberes. Gaudent athletae qui possunt 561 dicere: Veniat regnum tuum, fiat voluntas tua sicut in coelo et in terra (Matth. VI, 10) . Gaudebit creatura mundi, ut a vanitate mundi istius liberetur, quae nunc congemiscit et parturit; quia vanitati etiam illa creatura subjecta est, donec multiplicetur adoptio filiorum, et totius corporis redemptio compleatur. In bono ergo disperdet orbem terrarum. Erit etenim coelum novum, et nox non erit amplius. Denique revelabit, inquit, faciem ejus, ut revelata facie spectemus gloriam Christi (I Cor. III, 13) .
 
 ### CAPUT XXII.
 
 
-[0726D] {#pl.14.0726d}
+[726D] {#pl.14.726d}
 CAPUT XXII.
 Fugiendas comessationes, ne se a nobis Moyses cum levitis separet, et quomodo adhuc veniat. Item quosnam rescindi jubeat Apostolus? Post haec nondum baptizati ad hanc tantam gratiam invitantur, explosis ad extremum quorumdam excusationibus.
 81. Advertamus ergo in stadio constituti quantis aut delectationi aut dolori erimus, qui nunc fautores nobis sunt, ne pro nobis incipiant erubescere. Sicut enim erit gaudium in coelo super uno peccatore poenitentiam agente (Luc. XV, 10) , ita erit moestitia 82 super eo qui, non exorata venia, cursum hujus vitae confecerit. Castigemus ergo corpus nostrum jejuniis, fugiamus indecoras comessationes. Caveamus ne nobis dicatur: Ululate a vino. Ne veniat Moyses, et levitas advocet: et quicumque paratus ad Dominum armatam dexteram gerat, separet se ab his qui manducando et bibendo gravia contraxere peccata. Et hodie Moyses venit, cum Lex recensetur: Moyses vocat, cum Lex praecipit.
 
 
-[0727A] {#pl.14.0727a}
+[727A] {#pl.14.727a}
 82. Apostolus docet (II Thess. III, 6) ut separemus nos ab omni fratre inquiete agente. Percutiamus eum gladio spirituali, qui est verbum Dei. (Ephes. VI, 17) . Non fratris, non propinqui accipiamus personam: sed omnem immundum a Christi secernamus altaribus; ut emundet et corrigat lapsus suos, quo ad sacramenta Christi redire mereatur.
 
 
-[0727B] {#pl.14.0727b}
+[727B] {#pl.14.727b}
 83. Si quis autem non est baptizatus, securior convertatur remissionem accipiens peccatorum. Siquidem baptismus velut ignis quidam peccata consumit; quia Christus in igne et spiritu baptizat. Denique hunc typum 83 legis in Regnorum libris (III Reg. XVIII, 34) , ubi Elias super altare ligna imposuit, et dixit ut mitterent super de hydriis aquam et dixit: Iterate, et iteraverunt; et dixit: Iterate tertio, et iteraverunt, tertio; et cum manaret aqua, precatus est Elias, et ignis descendit de coelo. Tu es 562 homo super altare, qui ablueris aqua, cujus exuritur culpa, ut vita renovetur. Lignum enim et stipulam consumit ignis. Noli timere ignem per quem illuminaris. Ideo tibi dicitur: Accedite ad eum, et illuminamini (Psal. XXXIII, 6) . Suscipite jugum Christi. Nolite timere quia jugum est: festinate, quia leve est. Non conterit colla, sed honestat. Quid dubitatis; quid procrastinatis? Non alligat cervicem vinculis, sed mentem gratia copulat: non necessitate constringit, 84 sed voluntatem boni operis dirigit.
 
 
-[0728A] {#pl.14.0728a}
+[728A] {#pl.14.728a}
 84. Quid negas adhuc esse temporis? Omne tempus opportunum ad indulgentiam. Si aurum tibi offeram, non mihi dicis: Cras veniam, sed jam exigis. Aurum accipere nemo differt, nullus excusat: redemptio animae promittitur, et nemo festinat. Joannes in poenitentiam baptizabat, et omnis Judaea conveniebat: Christus baptizat in Spiritu: Christus gratiam dispensat, et cum fastidio convenitur. Typum baptismatis demonstravit Elias (III Reg. XVIII, 43 et seq.) , et coelum aperuit quod fuit clausum tribus annis et sex mensibus. Quanto majora munera veritatis sunt! Aperuit utique coelum non pluvia descendens, sed ascendens gratia. Nemo enim nisi per aquam et Spiritum ascendit in regnum coelorum. Clauserat coelum hominibus perfidia, sed aperuit fides.
 
 
-[0728B] {#pl.14.0728b}
+[728B] {#pl.14.728b}
 85. Patebat et ante hoc coelum hominibus. Denique Enoch raptus ad coelum est. Iterum clausum est: sed aperuit Elias qui raptus est curru igneo (IV Reg. XI) . Et vos potestis ascendere, si sacramenti gratiam consequamini. Quousque delectationes; quousque comessationes? Instat judicii dies: dum differs gratiam, mors appropinquat. Quis dicat: Nunc mihi non vacat, occupatus sum, non mihi demonstres lumen, nolo tam cito me redimas, non mihi adhuc opus est regnum coeleste? Nonne hoc dicit qui excusat se a baptismate? Et 85 quanta gratia renovaris, o homo! Purgaris, et non exureris: sanaris, et non doles: reformaris, et non dissolveris: ictum mortis non excipis, et resurgis. Et adhuc dissimulas; adhuc exspectas ut vivas saeculo, postea te reservas Deo. Ignoras quod Cain propterea displicuerit sacrificium, quoniam non primitiva obtulit, sed primitivis ipse perfunctus est, de sequentibus munus Deo tentavit offerre: Abel autem primitiarum suarum oblatione praelatus, 86 meruit insigni pietatis laudari oraculo.
 
 
-[14] {#pl.14.14}
+[14] {#pl.14.14.2}
 Scriptus forte anno 390. Ita mss. omnes; ubi post incentiva, subintellige, sunt. A mss. vet. edit. hoc tantum discrepant, quod legunt, . . . plusque misericordiae suae incentiva cognoscentes in diebus, etc. Verum editores Romani conjecturis suis forte liberius indulgentes, sic locum reformare conati sunt: tuba canerent; quod foret signum, ut reminisceretur Dominus populi sui, et petitum conferret auxilium; insuper et ut provocaret populus incentiva misericordiae: in diebus laetitiae suae, in Neomeniis, et festis diebus concinerent, etc. Edit., in die frequenti; scripti cod., in die insigni. Cunctae edit., hydria farinae. Cuncti mss., hydria polentae; duos tamen excipimus, in quibus hydria farinae polentae. Sed verisimile est vocem, farinae primo in glossa positam, ac postea in textum receptam, demum inde legitimam ejectam. Est autem polenta farina hordei frixa. Videsis notam lib. de Ben. Patriarch., c. 3, n. 14, subjectam. Rom. edit., nisi vitae imago coelestis. Aliae cum mss. omnibus, ut in textu. Mss. aliquot, mundus haberet perire. Vet. edit., quae prima praevaricatio. Indictum jejunium, abstinentiae lex, etc. Cod. Vall. et Mich., quae prima praevaricata indictum jejunium abstinentiae. Lex, etc. Rom. edit. et Vat. unus, . . . praevaricata edictum. Abstinentiae lex, etc. Nobiscum vero faciunt Thuan., Germ., Vict., Laud. et Colb. Rursus ubi plures mss. ac omnes edit., latebra post cibum; quatuor mss. optimae notae, illecebra post cibum. Vet. edit., quod eras. Itaque dum supra te esse affectas. Bonus sensus: melior tamen edit. Rom. ex uno Vat. codice. Gallicani vero partim huic, partim illis accedunt, in quibus tamen aliquid omissum esse apparet, praeter quam in cod. Mich. et Vall. in quibus legas satis commode, quod eras. Ita qui supra te esse affectabas, etc. Rom. cum plerisque mss., . . . matutinum, et cum nonnullis, . . . . mature. Vet. edit. cum mss. aliis, . . . magnum . . . . matura. Porro visus est quibusdam viris doctis hic locus esse corruptus; cum ubi habent exemplaria nostra, Et sanitas tua; Tert., Cypr. et Aug. scribant, Et vestimenta tua citius orientur. Ubi manifestum est eos non ἰάματια sed ἰμάτια legisse. Et forte non aliter legerit ipse Ambrosius. Rom. edit., insultantium sibi ebrietate periit. Edit. Era., Gill. et Rom., inemptis silvestribus oleribus. Am. et mss. omnes, ineptis, etc. Non male. Idem enim est atque ad escam parum idoneis. Mss. duo, quam amantium vocant; Unus, quam adamantem; Am. et Era., quam adamantium vocant, et sic infra. Alii mss. atque edit., quam amantum, etc. Quae vera lectio est; hic enim reddere voluit Ambrosius illud Basilii ex hom. 1 de Jejunio: Ἔστι τις φύσις σώματος ἣν κάλουσιν ἀμίαντον, ἀνάλωτος πυρί, etc. De hoc lapide multa habent Plin. lib. XXXVI, cap. 19, Diosc. lib. V, cap. 93, et in hunc ultimum Matthiolus lib. V, cap. 113, ubi docet eumdem lapidem ipsissimum alumen esse, quod a nobis dicitur alun de plume, ex quo etiam nunc ellychnia incombustibilia conficiuntur. Et post pauca pro, ignescit illico, mss. aliqui habent, ignis, et illico; aliqui, foci igne, vel, ignibus, et illico, etc. Ita mss. Thuan., Germ., Dion., Vict. et Colb. Alii vero cum ant. edit., quae de jejunio . . . . vapore ignis . . . . mutabantur. At Rom. edit. sola, quae jejunio . . . . utebantur. Edit. Rom., ubi quia jejuni ingressi sunt . . . . flatum roris refrigerantis spiritu hausere. Vet. autem edit. cum mss. in lectionem nostram conspirant, praeter quam quod hi praeferunt, coepere statim, ubi in illis legitur, tepore statim, etc. Vet. edit., Clausa tenebant feri leones ora, quae abstinentia propheticae sanctitatis . . . . meriti quibusdam; Rom. autem . . . . abstinentia prophetae sancti . . . . veluti quibusdam, etc. At mss. nostram in lectionem omnes consentiunt. Ictum sanguinis, id est, ἀποπλεξίαν: quo etiam verbo morbum hunc vocitavit in Marco Antonino Aurelius Victor. Ita mss. omnes Gall. nisi quod Dion. codex e regione vocis, vestigiorum, habet in marg. vel mastigiatorum quam vocem Germ. praefert in textu, pro qua in Mich. legitur nostrorum, et in Vall. vestrorum. Hinc colligas in ista dictione aliquid corruptionis videri, quod in causa fuerit, cur nonnullis vocibus detractis totum locum in hanc formam edit. exhiberent, nempe vet. inquietudinem. Obsonator est qui antequam, etc. Rom. vero, inquietudinem. Jejunium otia quaerit, luxus sectatur negotia. Obsonator antequam, etc. Sed quae praetermissa sunt restituenda esse satis ostendit hic Basilii locus, πέπαυται μαγείρων ἡ μάχαιρα, quem ab Ambrosio usui suo accommodatum esse manifestum est. Vulva porcina, et jecur anserinum antiquis in deliciis erant. Si pretium moverit, subintellige emptorem, id est, si pretium emptori charius visum fuerit. Codex Mich. solus, In prandio istius viri? Illius natalis. Haec ex illo, etc. Rursus ubi vet. edit., jactitatio, Rom. et mss. plures, licitatio, etc., ut in textu: habent nonnulli, litigatio aestu quodam agitatur, etc. Id est auctio, quia rerum venalium licitatio hasta in foro posita fieri solebat. Paulo post autem pastorem eum vocitat quem parochum ac praebitorem dicebant, eum nempe qui convivas mensa excipiebat. Quo sensu infra cap. 13, num. 49, idem ab Ambrosio appellatur is qui pascit: unde pastus secutis temporibus idem significavit atque convivium. Edit. Am. et Rom., Male domini servitur gulae. Era. et Gill., Male dominicae, etc. Mss. vero. malae dominae. Basilius ἀπαραιτήτω δεσποίνη τη γαστρὶ λειτουργούντων. Latinius legendum conjicit: labor, inquit, et cholera. Et ei quidem ms. unus astipulatur; nobis autem caeteri, atque omnes edit.; LXX vero legunt,Πόνος ἀγρυπνίας, καὶ χολέρας (unum exemplar teste Nobilio, χολέρα), καὶ στρόφος μετά ἀνδρὸς ἀπλήστου. Rom. edit., stravit exercitus Assyriorum. Codex Germ., . . . . Chaldaeorum. Alii omnes mss. ac edit., . . . . ebriorum. Aberat vox jura, ante defuncti, omnibus edit., sed ea in omnibus mss. invenitur. Omnes edit., nescit vinum quaerere; mss. vero, nescit vini quaerere vetustates; nonnulli, venustates. Ita edit. omnes cum mss. aliquot. Alii tamen nec aetate nec numero inferiores, Mysticae quoque mensae jejunio comparatur illa mensa. Torn. solus, Mystica quoque mensa jejunio comparatur illi mensae. Adverte hoc loco veterem Mediolanensi Ecclesiae consuetudinem non jejunandi sabbato; et super eadem re consule nostram in hunc librum Admonitionem. Electi, gradus hic erat inter catechumenos. Etenim quamvis omnes ad baptismum candidati communi nomine vocarentur catechumeni, variis tamen inter se ut gradibus, ita et vocabulis distinguebantur. Qui episcopo suam amplectendae fidei voluntatem professus fuerat, jam christiani nomen obtinebat: mox factis abjurationibus ad sacras admittebatur catecheses, ac tum proprie catechumenus dicebatur: eum deinde solitis expiatum exorcismis initiatum nominabant: postea ubi cum aliis baptismi gratiam postulasset, vocabant competentem: demum si per suffragia dignus eodem sacramento fuisset judicatus, ipsum in electorum ordinem referebant. Sunt etiam qui catechumenos aliis nominibus recenseant; illos siquidem audientes, genuflectentes, substratos, electos, competentes appellant. Vide si lubet Albaspin. in Opt. Milev. Joseph Vicecom. lib. II, cap. 2, et alios. Mss. aliquot, quia abdita probat. Edit. Am. et Era., quia mentes abditas probat. Melius alii mss. atque edit. ut in textu. Edit. omnes, qui corpori odoris. Contra mss. omnes, qui corporei odoris, etc. Hic innuitur cautissimum illud silentium quo sancti patres mysteria quaedam, ac praecipue eucharistiae cognitionem catechumenos celare consueverant. Vet. edit. cum tribus mss., quadam impietate operiamus. Rom. et alii mss., quodam peripetasmate, hoc est, velamine. Rursus ubi edit., praeferat innocentiam . . . . . interfector est, plures ac probatiores habent, pure ferat innocentiam . . . . interfectorium est. Mss. duo, interfectio est. Edit. omnes. de forti dulcedo. Mss., de forti dulce. Ita etiam lib. de Tobia cap. 15, ubi locus hic adhuc magis perspicue explicatur. Quod autem subdit, sed et forte, etc. sensum hunc habet, nempe animal forte ac robustum solet esse laboriosum. Sic mss. plerique omnes. At edit. tum antiquae tum Rom., dum in sermone meo disputo, meum redoluit prandium. Quae Legis sunt, hoc est, decem praecepta digito Dei tabulis inscripta lapideis. Pugnare inter epulas praesertim Thracibus mos erat. Unde legitur apud Horatium, Ode 27. Natis in usum laetitiae scyphis Pugnare Thracum est. Tollite barbarum Moram, etc. Diogenes Laertius lib. IV, in Polemone, haec de eodem philosopho in scholam Xenocratis ingresso memorat. Vet. edit., Non enim emendatum illis invideo; doceam genus, Rom. . . . doceam tamen genus, etc. Potior est dubio procul nostra lectio, quam e decem Gall. mss. exhibemus. Edit. vet., Igitur hinc ad adolescentes lubricos, ad convivia praeliatorum veniamus. . . . Rom. edit., Igitur hinc ad convivia, etc. Mss. vero partim, Arce igitur; partim, Apage igitur, etc. Ita mss. decem. Alii autem duo, et omnes edit., infantium aureis bullis. Solebant quidem veteres aureas bullas infantium collo appendere, sed non ita proprium erat huic aetati hujusmodi ornamentum, ut etiam in provectiori non adhiberetur, unde vocem infantium hic necessariam non putamus. Bullae autem dicebantur quidam globuli qui bullas guttis pluviae decidentibus in aqua excitari solitas similitudine referebant. Omnes edit., per singularum distincti aetatum vices. Cernas poculorum. . . . vasa exposita aurea et argentea. Cum his plerique mss. faciunt, nisi quod omittunt, aurea et. Alii vero in quibus et Thuan. ante mille annos exaratus, ut in textu. Illic autem per singularum. . . . vices, idem est ac vices ministrandi: vel, ordinum mutationes fiunt pro singulorum aetatibus; ita ut in primo versu starent natu majores, et sic deinceps. Cornu, id est, corneum vas, quo veteres ad servandum vinum, oleum, aliosque liquores utebantur. Omnes edit., non epularis, sed praeliaris; mss. contra, non praeliaris, sed epularis. Edit. Am. et Paris. quaedam, velut voluntariis pugnae praeluditur; Era., velitaris pugna; Gill., Rom. et aliae Paris., velitari pugna. Aliqui mss. partim his, partim illis accedunt: alii aetate ac numero potiores, ut in textu. Porro ferentarii erant levioris armaturae milites, qui antequam totis viribus concurreretur, pugnae praeludebant. Edit., vivae vocis, Mss. aliquot, nudae vocis. Alii melius, udae vocis, hoc est, liquidae ac mobilis. Priscae edit., inardescit. Arctius cibus siti exaestuat. Gill. in marg., Aridus, quam vocem edit. Rom. in textum transtulit, caetera non absimilis. Illis conveniunt haud pauci mss. Elegantius tamen Thuan., Laud., Vict., Torn. et Dion., inardescit martius, cibo sitis exaestuat; quibus in ultima parte cod. Germ. et Colb. concinunt. Rursus edit. omnes: Et ubi imminui vasa coeperint. . . . reparantur. . . . Et inter moras saepe geminantur. . . . contentiones diversae et magna certamina, etc. Quamvis autem his sensum effici satis commodum negare non possimus; tamen non potuimus lectionem mss. Thuan., Laud., Dion., Germ., Vict., Mich. et Colb. illis non praeferre. Omnes edit., longius contentiones diversae et magna. etc. Agonothetes judex ac praeses certaminis, hoc loco idem atque convivii moderator. Etenim solebant antiqui priusquam discumberent talis sortiri, et cui jactus Veneris omnium fortunatissimus everisset, eidem regnum vini commmittebatur, ut ex Horatio cognoscere est lib. I, Ode 4, et lib. 2, Ode 5. Innuit etiam sanctus Doctor fuisse qui bibacitatis praemium proponerent, quod Alexandrum Magnum factitasse auctores memorant. Scamma, locus fossis inclusus, ubi gladiatores certabant: e quibus qui succumbebat, sublata manu victum se fatebatur, ac veniam postulabat. Solebant qui vulnerati vel interempti fuerant in praelio, domum in clypeo referri: unde Ausonius de Lacaena muliere: Mater Lacaena clypeo obarmans filium Cum hoc, inquit, aut in hoc redi. Edit. ant., in ipso juventutis flore arentes. Rom, et mss nonnulli, . . . . marcentes. Sex alii bonae aetatis, nascente. Omnes edit., ultum esse de corpore. Omnes mss., lutum esse de corpore, id est, periclitatur ita corrumpi, ut ejus corpus in lutum vertatur. Et sane id confirmant tum voces illae sequentes, . . . corruptelae spontaneae; tum Basilii locus ubi ait, κινδυνεύεις λοιπὸν βόρβορος εἶναι ἀντὶ ἀνθρώπου. Mss. fere ad unum, nec ferre vis ad sepulcrum; forte, nec ferre jus, etc. Ita sex mss. melioris notae. Alii autem atque omnes edit., vulneratur, vino mens: noxia est ebrietas ad corporis sanitatem, menti etiam, etc. Edit. omnes, jejunii praedicatione. . . . et adhuc secundum prophetas fortissimos viros. Sed melius mss. omnes, jejunii praedicationi. . . . et adhuc propter hos fortissimos viros; ac forte sanctum ipsum audiebant aliqui militares viri, quos sibi reddere infensos nollet. Sic mss. omnes: quod quidem interpretamur in hunc sensum: Invehitur. . . in hujusmodi homines (ebriosos nimirum) conversus. Nisi quis malit voces in hujusmodi versus, sumere pro in hujusmodi sententiam, verba, formam. Versus enim proprie significat id quod nos lineam vocitamus. Edit. autem haec praeferebant: Invenitur enim Dominus hujusmodi verbis usus, et ait. Ita mss. omnes: edit. vero., sed non post multum; minus bene, ut ex serie orationis manifestum est. Edit., vacare orationi, occurrere soli, etc. Rom edit., venenum sapientiae; aliae omnes, venenum insipientiae. Ubi omnes edit. somnus, his mors est; reponendunt e cunctis codd., somnus his multus est. Rom. edit., neque vespere fecerunt celeuma. Ant. vero et mss., meridie autem non fecerunt. Iterum Rom. edit., Jazer, Moab,: abama, et Segor; ubi vet. habebant, Jaser, Mohi, Ticine, Piccot. Sed qui ultimas Paris, curavere, ad finem hujus cap. optime annotarunt veram lectionem esse eam, quam nos in textum mss. etiam auctoritate transtulimus. Vet. edit., pro salute imperatorum, et . . . sit reus in devotione, Rom. . . . imperatoris, et . . . . hic sit reus indevotionis. At mss. sex vetustissimi, Opto salutem imperatorum, etc. Unde satis verisimile est hanc fuisse formulam, qua se in propinando ad bene precandum imperatoribus hortabantur. Hic ritus a religione ortus in lasciviam atque intemperatium cum degenerasset, post illa religiose fuit antiquatus. Vide nostram ad hunc tractatum Admonitionem. Ita mss. magno consensu. Edit Am. illos ebrietate placare. quod Era. et aliae deinceps emendare voluerunt in hunc modum: illos ebrietate placari, etc. Hoc loco dissimulandum non putavimus, ubi edit. praeferunt, fidiculis exulceratos . . . . inter cyathos, etc. Codices mss fere ad unum exhibere, fiduciales exulceratos . . . . inter clindias, etc. Et hoc consensu non nihil moti fuimus, ut germanam lectionem esse hanc suspicaremur; atque ea forsan aetate qua non minimum degeneraverat latinitas, homines fiducia plenos et constantia, quique quod suae fidei commissum esset, nullis tormentis evulgarent, fiduciales vulgo dici solitos; similiter etiam hosce lectulos, quibus epulantes accumbebant, clindias seu clindia, quasi κλινίδια appellatos. Verum hujus nostrae conjecturae penes doctiores esto judicium. Omnes omnino edit., Quid retexam audita? Mihi non poculi. sed profluvii genus esse videtur quod, etc. Melius vero mss. Thuan., Laud., Dion., Germ., Vict. et Colb. ut nos in corpore. Porro hunc bibendi modum haud inviti crediderimus eumdem esse. quem vocitabunt amystide bibere ἀμυστὶ πίνειν, immotis labris et continuo ductu bibere: de quo Horatius, lib. I, Ode in Numidae reditum, nonnihil habet. Rom. edit. ita restituit e cod. Vat. cui et nostrates in hoc consentiunt; at in ant. edit. legebatur: Inter saltantium lapsus, ocello impuro, et contaminato aspectu, etc. Rursus ubi edit. omnes, obscenis cantibus verberatur. Mss. habent partim, obscenis saltantibus, partim, obscenis satatibus (unus satationibus) verberatur. Edit omnes, Nos ergo vereamur exemplum, nos fugiamus delicias, etc. Non incommode; sed tamen vehementior est dicendi forma per interrogationem cum increpatione conjunctam, ut eam e mss. septem melioris notae exhibemus. Omnes edit. ac duo mss., utar exemplis; reliqui mss., utar sententiis. Ita sex mss. melioris manus. Alii autem et omnes edit., nec finem habet. Utraque lectio defendi potest; sed tamen nostra videtur praeferenda, ut nec observationem disciplinae referatur ad superiora illa, neque legem custodiat. Et, nec fidem, ad ista, neque Evangelii gratiam. Edit. Am. et Era. cum mss. aliquot, Mercaturis ac negotiationibus periculosa transfretatio maris. Lucella quarentes; Gill. ac Rom., . . . . Lucella quaerens. Alii mss. partim. Mercatores; partim, Mercatoribus. Nonnuli, transfretatio, alii transfretatione, etc. In hac autem varietate quos commodiorem sensum reddere existimavimus, aliis praetulimus. Omnes edit., Temere ergo non usurpare debemus. Omnes mss., Timere ergo, non, etc. Ant. edit. et cod. Mich. et Vall., Cede et tu, ubi et pelagus inquietudinem tuam non potest sustinere. Denique. etc. Rom. edit., Cedit tibi pelagus, et mare inquietudinem tuam ferre non potest toties, etc. Verum mss. nobiscum faciunt; nisi quod voces ferre, et denique, in compluribus desideratur. Edit. vet., Insulaeque repletae potu inhabitant, etc. Rom. cum uno Vat. cod., In insulas repleta potu navigant corpora, etc. Mss. vero partim, Insulas repletas potu inhabitabant, partim nobiscum, Insulas repleta potu, etc. Aliqui demum sed inferioris notae: Insulae quae repletae potu invitant, etc. Omnes edit., viderit pia verba cantare, dicat. Duo mss., viderit, dicat pia verba cantari, Melius alii quos secuti sumus. Ita mss. atque edit. omnes, excepta Rom. ubi legitur, et vagare civitatem meretrix. LXX, ῥέμβευσον, πόλις πόρνη. Quaedam tamen exemplaria habentπόλιν, et Hieronymus utramque lectionem amplexus est. Ibidem mss. duo, Et erit post centum septuaginta annos. Alii et edit. Et erit post septuaginta annos; quod cum LXX. Interpr. ac Vulgata nostra congruit. Omnes edit. et pauci mss., fili David. Alii plures et potiores cum Bibliis, fili Dei. Ita mss. sex optimae notae. Alii, ac edit., ei aliquando obnoxii, jam non simus: confugiamus ad medicum, qui, etc. Sed hoc minus quadrat cum sequentibus. Mss., stadium, vigorem animae tuae excita. Bonus sensus; tamen videtur sanctus Doctor ad ea respicere, quae in certaminibus usu veniebant. Solebant autem luctatores postquam inuncti fuissent, ne membra ceromate lubrica prehendi non possent, sibi pulverem adspergere, quod aphen facere dictitabant. Unde hic praeferendae videntur edit. idque maxime, quod proclive fuerit r in v commutari, ac vocem pulvere, praetermitti ab ignorantibus. Edit. omnes, super uno peccatore, si exsors veniae, etc. Non male. Altamen mss. verba eo praetulimus, quod sanctus vir in instituta allegoria perseverans, non obscure voces ex arena petitas usurpet. Hujusmodi autem erat verbum exorare, ut advertere est ex illo Hor. lib. I, ep. 1: Ne populum extrema toties exoret arena. Omnes edit. ac mss. aliquot, legis in Regnorum libris invenies. Mss. vero plures potioresque vocem invenies, non agnoscunt; quae sane ideo tantum in textum videtur inducta, quia legis nomen esse putaverunt, cum verbum sit. Ita edit omnes. Mss. vero plerique haec verba praetermittunt; quorum loco in Mich. et Vall. leguntur illa, sed voluptate boni operis allicit. Edit. omnes, ad quantam gratiam vocaris. Cuncti mss. III in textu. Sic desinunt omnes edit. Mss. vero Thuan., Laud., Torn., Dion, Vict. et Colb. his verbis terminantur, meruit insigne pietatis; quibus addunt Mich. et Vall., oraculum.

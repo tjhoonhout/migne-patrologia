@@ -1,17 +1,17 @@
 ---
-id: pl.102.1619
-sigla: pl.102.historical-notice-on-pope-paschal-i
+id: pl.102.1619.la
+work: pl.102.1619
 title: "Historical notice on Pope Paschal I"
-work: "Historical notice on Pope Paschal I"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102–1076C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1619.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Historical notice on Pope Paschal I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Uncertain author  
 **Series**: PL 102  
 **Columns**: 102–1076C  
-
 [102] {#pl.102.102}
 Notitia historica
 NOTITIA HISTORICA IN PASCHALEM I.Mansi, Coll. Concil. ampl., tom. XIII.
@@ -138,7 +137,7 @@ Fecit etiam in ecclesia beatae Dei genitricis Mariae dominae nostrae sita Savini
 Hic denique divina vocatione defunctus est. Sepultus vero in ecclesia beati Petri apostoli. Fecit autem ordinationes duas, unam quidem per mensem decembris, et aliam per mensem Martium. Presbyteros . . . . . . diaconos sex, episcopos per diversa loca numero . . . . . . Et cessavit episcopatus ejus dies quatuor in mense Januario, indictione prima.
 
 
-[102] {#pl.102.102}
+[102] {#pl.102.102.2}
 Paschalis . Anno 817, quinto Kalendas Februarii, Paschalis miraculo incendii exstincti clarissimus, miro totius populi ac cleri consensu ex monasterio invitus ad pontificatum assumptus, statim de sui reluctantis electione Ludovicum certiorem reddidit. Paulo post missa ad Ludovicum secunda legatione petebat, inquit Theganus in Rebus a Ludovico gestis, controversiam de finibus Dalmatiarum, Romanorum et Sclavorum dirimi: quid vero ea legatione impetraverit non constat. Iconoclastae orthodoxos gravissime persequuntur, et quibus martyrii gloriam invidebant, gravissimis carcerum et exsiliorum poenis et aerumnis affligebant. Hanc rem Theodorus Studita clarissimus confessor, scriptis ad Paschalem litteris, missisque ad eumdem binis legationibus, qua injuria orthodoxum confessorem persecuti fuerint commemorat, et simul auxilium ac defensionem adversus eosdem implorat. Quas cum ille una cum legatis benevole accepisset, ad Theodorum aliosque Orientales epistolas consolationis plenissimas reddidit. Addidit legationem, quam describit Anastasius supra. Theodorus pseudopatriarcha Constantinopolitanus miserat apocrisiarios, ut hac via furtim communionem ecclesiasticam subriperet: verum pontifex de eorum adventu certior redditus, eosdem ne quidem accessu in urbem dignos esse voluit. Haec ex Michaele et Theodoro Studita Baronius anno 817.
 
 

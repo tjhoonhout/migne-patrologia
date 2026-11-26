@@ -1,17 +1,17 @@
 ---
-id: pl.012.1460
-sigla: pl.12.admonition-on-firmicus-maternus
+id: pl.012.1460.la
+work: pl.012.1460
 title: "Admonition on Firmicus Maternus"
-work: "Admonition on Firmicus Maternus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1460.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Admonition on Firmicus Maternus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Uncertain author  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Monitum
 MONITUM.

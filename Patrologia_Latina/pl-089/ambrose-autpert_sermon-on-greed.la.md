@@ -1,17 +1,17 @@
 ---
-id: pl.089.329
-sigla: pl.89.sermon-on-greed
+id: pl.089.329.la
+work: pl.089.329
 title: "Sermon on Greed"
-work: "Sermon on Greed"
 creator: "Ambrose Autpert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/329.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Sermon on Greed
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Ambrose Autpert  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Sermo de cupiditate
 SERMO DE CUPIDITATE.(Ex ms. cod. illust. dom. Chauvelin, ante annos 800 exarato, apud Martene Amplis. Coll. tom. IX.)
@@ -103,5 +102,5 @@ INCIPIT SERMO.
 16. Apte autem hoc in loco illud etiam occurrit quod memoriae defuisse cognosco. Quia nonnulli ex justis quidem laboribus atque reditibus praeparant quae omnipotenti Deo offerant: in proprios tamen usus male acquisita assumunt, quibus dicendum est quia quamvis putentur justa, non tamen possunt placere summo Bono illorum munera, qui non studuerint immaculatam servare vitam. Quid enim pretiosius conditori nostro anima nostra? An dona nostra? Quod si anima sorduerit interius, nunquid munus aliud exterius placebit? Restat igitur ut nihil ex iniquitate largitori vestro offeratis, nihil ex malo usu vestro assumatis, sed ex justis laboribus ac justis reditibus, et illi offeratis et vos vivatis. Restat etiam ut sit res temporalis in usu, solus ille qui vos creavit et bona temporalia praeparavit in desiderio, ut cum transierint illa quae dedit, perveniatis ad illum qui dedit, cum quo sine fine gaudeatis, sine fine regnetis, in cujus regno sicut sol fulgeatis, ut lilia et rosae vernantes redoleatis, omnibus divitiis perenniter affluatis, ubi sanctis Deumque timentibus civitas praeparata est, cujus fundamentum omnium lapidum pretiosorum ornatus subsistunt, quae habet portas ex singulis margaritis, cujus platea ex auro mundissimo constat, per cujus medium flumen aquae vitae decurrit ex utraque parte fluminis, lignum vitae afferens fructus duodecim per menses duodecim, ubi manna absconsum et panis angelorum edentibus datur; qui sic saturitatem affert, ut nunquam fastidium inferat; sic esuriem tollit, ut nunquam edenti cupiditatem adimat; ubi nullus sole, nullus luna atque lucerna indigebit, quia nox ibi non erit, et Dominus Deus omnipotens lumen omnium erit. Ab illa autem luce, quam tunc sancti videbunt, haec quam modo videmus lumen accepit, longe eminentior, longe praestantior quam ista, quia illa creatrix, ista creata. Illa lux mentium, haec lux corporum. Non ergo illa talis qualem videre consuevimus oculis carnis; sed nec illa bona quae praemisimus talia erunt, qualia vel videre in hac vita, vel audire, vel cogitare aliquis potest; sed multo excellentiora, multoque beatiora, quia, ut Scriptura ait: Nec oculus vidit, nec auris audivit, nec in cor hominis ascendit, quae praeparavit Deus diligentibus se (I Cor. II, 9) . Illam igitur inquirite, illam desiderate, ad illam mentis desiderio tendite. Ego certe qui nullum adulationibus decipere audeo, nulli quod utile est subtrahere quaero, quia haec quae promissa sunt, non contra avaros, sed contra avaritiam; non contra naturam, sed contra vitium protuli. Quod melius consilium dare possum non invenio, quique etsi in exstirpatione cupiditatis totum ut potui laborem exhibui, tamen octoginta et amplius Scripturarum testimoniis, quasi quibusdam ictibus surculos ejus incidendo percutiens, a mercede vacuus non ero, fidelem retinens promissorem mediatorem Dei et hominum hominem Christum Jesum, qui cum Patre et Spiritu sancto vivit et regnat Deus per omnia saecula saeculorum. Amen.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Plura scriptorum S. Ambrosio Autperto attributorum nunquam tam evidenter genuina esse visa sunt quin aliis auctoribus ascripta fuerint et cum horum operibus data. Talem vicem habuerunt Commentaria in Cantica et in Apocalypsim, necnon tractatus de Conflictu vitiorum et virtutum. Haec omnia nos ipsi jam variis locis protulimus: primum scilicet tomo S. Augustini tertio in Append. (Patrol. XXXV) , secundum tomo S. Ambrosii Mediolanensis quarto (Patrol. XVII) , tertium denique tomo jam laudati S. Augustini sexto in Append. (Patrol. XL) . Illuc igitur lectorem nobis revocare sufficiat.

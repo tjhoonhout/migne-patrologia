@@ -1,17 +1,17 @@
 ---
-id: pl.016.662
-sigla: pl.16.admonition-on-the-consolation-on-the-death-of-valentinian
+id: pl.016.662.la
+work: pl.016.662
 title: "Admonition on the Consolation on the Death of Valentinian"
-work: "Admonition on the Consolation on the Death of Valentinian"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16–1357"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/662.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Admonition on the Consolation on the Death of Valentinian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Uncertain author  
 **Series**: PL 16  
 **Columns**: 16–1357  
-
 [16] {#pl.16.16}
 Admonitio
 IN CONSOLAT. DE OBITU VALENTINIANI ADMONITIO.

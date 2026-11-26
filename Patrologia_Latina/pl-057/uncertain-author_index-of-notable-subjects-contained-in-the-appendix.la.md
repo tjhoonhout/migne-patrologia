@@ -1,17 +1,17 @@
 ---
-id: pl.057.1374
-sigla: pl.57.index-of-notable-subjects-contained-in-the-appendix
+id: pl.057.1374.la
+work: pl.057.1374
 title: "Index of notable subjects contained in the appendix"
-work: "Index of notable subjects contained in the appendix"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 57"
+authority-type: father
+edition: "PL 57"
 columns: "57"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1374.xml)"
 status: current
-anchors: "sigla.reference — {#pl.57.colN}"
+anchors: "migne-column — {#pl.57.colN}"
 ---
 
 # Index of notable subjects contained in the appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.57.colN}"
 **Author**: Uncertain author  
 **Series**: PL 57  
 **Columns**: 57  
-
 [57] {#pl.57.57}
 Index rerum memorabilium quae in appendice continentur
 INDEX RERUM MEMORABILIUM QUAE IN APPENDICE CONTINENTUR.

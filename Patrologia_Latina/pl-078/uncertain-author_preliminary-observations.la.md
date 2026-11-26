@@ -1,25 +1,24 @@
 ---
-id: pl.078.1676
-sigla: pl.78.preliminary-observations
+id: pl.078.1676.la
+work: pl.078.1676
 title: "Preliminary Observations"
-work: "Preliminary Observations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
-columns: "78–0725"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 78"
+columns: "78–725"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1676.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Preliminary Observations
 
 **Author**: Uncertain author  
 **Series**: PL 78  
-**Columns**: 78–0725  
-
+**Columns**: 78–725  
 [78] {#pl.78.78}
 Observationes praeviae
 OBSERVATIONES PRAEVIAE AD COLLECTIONEM RESPONSORIORUM, ANTIPHONARUM, VERSUUM, etc.
@@ -29,7 +28,7 @@ Ad cujus Ecclesiae usum fuerit descriptus Codex noster Compendiensis, obscurum e
 Hoc in libro, non solum majoribus solemnitatibus proprii Psalmi, tum in nocturnis tum in matutinis et vespertinis horis assignantur; sed etiam ubi officium praescribitur de communi sive apostolorum, sive martyrum, aut confessorum, etc., omissis Psalmis de feria, praescribuntur alii qui praemissis Antiphonis conveniunt, uti etiam nunc in Ecclesia Romana usitatum.
 
 
-[0725] {#pl.78.0725}
+[725] {#pl.78.725}
 Quemadmodum in libro Sacramentorum assignantur Orationes nonnullae ad crucem, ad fontes; ita etiam hac in Collectione indicantur Antiphonae, ad crucem, vel ad fontes, pro octava Theophaniae, forte quod in Theophania Baptismi Christi memoria celebraretur, et baptismus solemniter daretur.
 In officio Purificationis, quod integrum est de sanctissima Virgine, observatione dignum Responsorium hoc: Gaude, Maria; cunctas haereses sola interemisti, quae Gabrielis, etc.
 In Dominica 5 Quadragesimae, de Passione, jam tum nuncupata, Versus isti: Eripe me ab homine malo, Eripe me de inimicis meis, Erue a framea, De ore leonis, appellantur Versi declinatorii. Multi alii alibi occurrunt, ut in sanctissimo Paschae die, cum eodem titulo. Cur vero ita dicantur, nondum assequi potuimus, nisi ex mera conjectura; quam timide proferimus, donec certius aliquid nobis suppetat. Hi versus omnino discrepant ab illis qui in Responsoriis inseruntur; idque habent singulare quod psalmodiam seu Psalmorum cantum claudant. Quando vero canuntur, facies ad altare convertitur, quem ritum observat Amalarius. Itaque dici potuerunt hi versus declinatorii, tum propter inclinationem seu conversionem vultus, et totius corporis ad Orientem aut altare; tum propter psalmodiae finem quem indicant; quae enim ad finem vergunt, ea declinare dicuntur.

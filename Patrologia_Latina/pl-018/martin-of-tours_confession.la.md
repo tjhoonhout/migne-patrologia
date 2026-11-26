@@ -1,17 +1,17 @@
 ---
-id: pl.018.6818
-sigla: pl.18.confession
+id: pl.018.6818.la
+work: pl.018.6818
 title: "Confession"
-work: "Confession"
 creator: "Martin of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6818.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Confession
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Martin of Tours  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Confessio
 SANCTI MARTINI TRINAE UNITATIS ET UNIUS TRINITATIS CONFESSIO.

@@ -1,25 +1,24 @@
 ---
-id: pl.134.596
-sigla: pl.134.preface
+id: pl.134.596.la
+work: pl.134.596
 title: "Preface"
-work: "Preface"
 creator: "Atto of Vercelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
-columns: "134–0027"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 134"
+columns: "134–27"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/596.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Preface
 
 **Author**: Atto of Vercelli  
 **Series**: PL 134  
-**Columns**: 134–0027  
-
+**Columns**: 134–27  
 [134] {#pl.134.134}
 Praefatio
 ACHERII PRAEFATIO.
@@ -30,7 +29,7 @@ Et quandoquidem Atto in rebus divinis et ecclesiast. versatissimus suas lucubrat
 Sunt et praeter ea quae proferimus, ut scias, lector, Attonis opuscula cum in Vercellensi, tum in Vaticano codice: videlicet sermones 17 ad populum; et Polyptychum, quod Perpendiculum appellat, quo noxia redarguere et honesta sancire docet, cum scholiis.
 
 
-[0027] {#pl.134.0027}
+[27] {#pl.134.27}
 Porro codicem Vaticanum transcribi curarunt bibliothecae custodes, ne totus periret: continet primo sermones, qui vix legi possunt, et ideo non sunt transcripti, etc. Ita clariss. Joannes Bona in epistola mihi an. 1664 scripta.
 In Attonis Capitulari animadvertenda sunt: 1o haec verba fides catholica signant Symbolum Athanasii, quae in eo sensu bis ab auctore usurpantur cap. 4, etc., et a Ratherio Veronensi, vel ut aliis placet Udalrico perperam tamen, in synodica ad presbyteros: Sermonem ut superius dixi, Athanasii episcopi de fide Trinitatis, cujus initium est, Quicunque vult, etc. Riculfus quoque eadem prope habet in cap. 5 Constitut.: Ut unusquisque vestrum psalmos, et sermonem fidei catholicae, cujus initium: Quicunque, etc.
 2o Circa saeculum IX conventus seu collationes presbyterorum memoratae in cap. 29 institutae fuisse videntur ex cap. 10 Riculfi Suess.: « Rationi quoque proximum esse sanximus, ut in unoquoque mense, statuta die, id est in Kalendis uniuscujusque mensis, per singulas decanias presbyteri simul conveniant, non pastis vel potationibus vacent, sed de suo ministerio, et religiosa conversatione, atque de his quae in eorum parochia accidunt sermonem habeant, et qualiter pro rege, vel rectoribus Ecclesiae, atque pro suis familiaribus tam vivis quam defunctis orare debeant, considerent. » Huc facit capitul. » 15 Hincmari ad presbyteros (sub fin. tom. I Opp.) : « Ut quando presbyteri per Kalendas simul convenerint, post peractum divinum ministerium, et necessariam collationem, non quasi ad prandium ibi ad tabulam resideant, » etc.

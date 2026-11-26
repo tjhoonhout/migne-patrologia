@@ -1,17 +1,17 @@
 ---
-id: pg.086.2943
-sigla: pg.86.book-on-the-contempt-of-the-world-liber-de-contemptu-mundi
+id: pg.086.2943.grc
+work: pg.086.2943
 title: "Book on the Contempt of the World (Liber de Contemptu Mundi)"
-work: "Book on the Contempt of the World (Liber de Contemptu Mundi)"
 creator: "Isaac of Nineveh"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "811–885"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2943.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Book on the Contempt of the World (Liber de Contemptu Mundi)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: Isaac of Nineveh  
 **Series**: PG 86  
 **Columns**: 811–885  
-
 [811] {#pg.86.811}
 
 

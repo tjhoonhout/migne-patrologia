@@ -1,17 +1,17 @@
 ---
-id: pl.166.2545
-sigla: pl.166.letters-to-honorius
+id: pl.166.2545.la
+work: pl.166.2545
 title: "Letters to Honorius"
-work: "Letters to Honorius"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2545.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Letters to Honorius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Various authors  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Epistolae ad Honorium
 DIVERSORUM AD HONORIUM EPISTOLAE.
@@ -62,5 +61,5 @@ EPISTOLAE HILDEBERTI CENOMANENSIS AD HONORIUM
 (Vide in Hildeberto, infra.)
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 In hoc concilio Remensi editum fuit decretum Matthaei Albanensis episcopi, quod recitat Marlotus, tom. 11, p. 301. Maxime pro ferali dissidio quod eatenus fuerat inter Guillelmum Flandriae comitem et competitorem ejus Theodericum Alsatium. Eas Paschalis II litteras non habemus. Litteras Calixti, anno 1124 datas, vide apud Perardum p. 216 (vel Patrologiae t. CLXIII) . Vide epistolam Henrici I, Anglorum regis, ad Innocentium II papam, in Innocentio II, ad an. 1143.

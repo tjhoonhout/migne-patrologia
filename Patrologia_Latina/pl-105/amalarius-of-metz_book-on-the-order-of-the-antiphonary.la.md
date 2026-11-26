@@ -1,17 +1,17 @@
 ---
-id: pl.105.8474
-sigla: pl.105.book-on-the-order-of-the-antiphonary
+id: pl.105.8474.la
+work: pl.105.8474
 title: "Book on the Order of the Antiphonary"
-work: "Book on the Order of the Antiphonary"
 creator: "Amalarius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105–1314C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8474.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Book on the Order of the Antiphonary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Amalarius of Metz  
 **Series**: PL 105  
 **Columns**: 105–1314C  
-
 [105] {#pl.105.105}
 Liber de ordine antiphonarii
 SYMPHOSII AMALARII METENSIS PRESBYTERI ET CHOREPISCOPI LIBER DE ORDINE ANTIPHONARII

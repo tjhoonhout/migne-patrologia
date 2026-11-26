@@ -1,17 +1,17 @@
 ---
-id: pl.151.6963
-sigla: pl.151.notice-on-valcand
+id: pl.151.6963.la
+work: pl.151.6963
 title: "Notice on Valcand"
-work: "Notice on Valcand"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6963.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Notice on Valcand
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Notitia in Valcandum
 NOTITIA IN VALCANDUM(Histoire littéraire de la France, tom. VII, pag 239.)
@@ -28,7 +27,7 @@ Valcande, inconnu à tous nos biographes, mérite néanmoins de tenir rang entre
 Son écrit est proprement un commentaire d' une Vie de S. Hidulfe, faite en 964, sur une autre beaucoup plus ancienne et fort prolixe du même saint, dont elle n' est qu' un simple abrégé. Cette première Vie, qui passait pour être une production des disciples de S. Hidulfe, et que dom Mabillon souhaitait extrêmement de recouvrer, est perdue depuis qu' elle fut abrégée; de sorte qu' il ne nous reste plus que l' abrégé qu' en firent en 964 les moines de Moyenmoutier, et le commentaire dont Valcande l' a illustré, en y conservant presque tout le texte de l' abrégé fait par ses confrères. Il y en a, à la vêrité, encore un autre beaucoup plus court, mais qui ne mérite presque pas qu' on en parle.
 
 
-[0585] {#pl.151.0585}
+[585] {#pl.151.585}
 Celui-ci, dont on ignore le temps et l' auteur, a été d' abord imprimé dans le supplément de Surius, par Mosander, son confrère, qui en a changé le style (SUR., supp. 11 Jul., p. 575, 576) . En 1723, les continuateurs de Bollandus l' ont réimprimé au IIIe volume de leur mois de Juillet, sur un manuscrit d' Utrecht, à la faveur duquel ils lui ont rendu sa première intégrité. L' année suivante, dom Belhomme le fit entrer dans la première partie de son Histoire de Moyenmoutier, qui parut à Strasbourg en un volume in-1o.
 Dans l' une et l' autre édition ce plus court abrégé est précédé de celui qui fut fait vers l' an 964, et suivi de l' ouvrage de Valcande. On donne le premier sur un manuscrit de Moyenmoutier, ancien au moins de sept cents ans, et l' autre sur les manuscrits de Moyenmoutier, d' Epternac et de Paderborn.
 Le tout est accompagné d' amples et savantes observations préliminaires, et de notes historiques et critiques de la façon de dom Belhomme et des autres éditeurs. On s' y attache à montrer et à rectifier les fautes énormes, surtout contre la chronologie, qui se trouvent dans l' un et l' autre ouvrage. Dès 1717 dom Martène et dom Durand avaient publié celui de Valcande sur le manuscrit de Paderborn dont on vient de parler.
@@ -39,5 +38,5 @@ En remontant plus haut, on trouvera que cette Vie de saint Dié aura eu les mêm
 Nous en avons plusieurs éditions, et quelques traductions en notre langue. Mosander les a fait entrer dans son Supplément à Surius (SUR. Supp. 19 Jun., p. 539-546) . Mais, outre qu' il en a changé le style, la préface et la fin manquent dans son édition. En 1619 (BOLL. ib. p. 870, n. 3) ils furent réimprimés à Nancy en leur entier. Dès 1594 Jean Ruyr, secrétaire du chapitre de Saint-Dié, les avait traduits en français et publiés à Troyes. Il les inséra depuis dans son ouvrage des Saints et antiquités de Vosges, imprimé à Epinal en 1634. François Riguet, grand prévôt de Saint-Dié, les publia à son tour, en 1679, sur l' édition de Nancy. Enfin les successeurs de Bollandus les ont donnés sur plusieurs manuscrits, collationnés aux éditions précédentes, et les ont enrichis de savantes notes et observations préliminaires.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Abbatum Mediani-Monasterii in Vosago siti, nunc Moyenmoutier appellati, historia, Vitae sancti Hildulfi ipsius coenobii fundatoris adjecta, nonnisi ad Hardulfi abbatis, qui anno 1016 depositus dicitur, tempora est deducta. Ideo jam ante anno 1020 opus confectum et Valcando cuidam monacho esse tribuendum, Belhomme minus recte statuit. Cum eo facit Rivet Hist. litt. VII, pag. 240, qui hanc rem nimis leviter dijudicavit. Nam scriptor ille Brunonis Tullensis tempora vidit et diserte anni 1043 mentionem facit; quae quominus post addita esse cum Belhommio putemus, codex antiquus et fere coaevus impedit. Eidem auctori Vitam S. Deodati interpolatam deberi constat, quae cum anno 1049 Brunoni jam papae ordinati probanda sit porrecta, auctorem, sive abbas, sive monachus Mediani-Monasterii fuerit, eodem fere tempore utrumque opus conscripsisse et Leoni IX papae transmisisse verisimile est.--Vitam S. Hildulfi antiquiorem auxit atque interpolavit eique alterum librum adjecit, quo et successorum Gesta et miracula ab ipso sancto facta narravit, priscis temporibus traditionem quamdam monasterii secutus, postea rerum ibidem gestarum satis gnarus. Liber tamen neque rerum quas continet gravitate neque narrandi ratione se commendat. Richerius in Historia Senoniensi et Joannes a Bayono, qui saeculo XIV majorem Mediani-Monasterii historiam edidit, ex hoc fonte quamplurima hauserunt. (G. WAITZ, Prooem. ad lib. De succ. S. Hidulphi, ap. PERTZ, Mon. Germ. hist., Script. t. IV, p. 86.)

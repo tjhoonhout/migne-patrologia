@@ -1,17 +1,17 @@
 ---
-id: pg.068.1675
-sigla: pg.68.cyril-of-alexandria-cyrillus-alexandrinus-archiepiscopus
+id: pg.068.1675.grc
+work: pg.068.1675
 title: "Cyril of Alexandria (Cyrillus, Alexandrinus Archiepiscopus)"
-work: "Cyril of Alexandria (Cyrillus, Alexandrinus Archiepiscopus)"
 creator: "Cyril of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 68"
+authority-type: father
+edition: "PG 68"
 columns: "7–133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1675.xml)"
 status: current
-anchors: "sigla.reference — {#pg.68.colN}"
+anchors: "migne-column — {#pg.68.colN}"
 ---
 
 # Cyril of Alexandria (Cyrillus, Alexandrinus Archiepiscopus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.68.colN}"
 **Author**: Cyril of Alexandria  
 **Series**: PG 68  
 **Columns**: 7–133  
-
 [7] {#pg.68.7}
 
 
@@ -262,7 +261,7 @@ anchors: "sigla.reference — {#pg.68.colN}"
 
 ### ΛΟΓΟΣ Γ'. Περὶ τοῦ αὐτοῦ.
 
-### ΛΟΓΟΣ Δ'. Ὅτι τὸν κεκλημένον εἰς δικαίωσιν παρὰ Θεοῦ, καὶ λελυτρωμένον αὐτῷ κατακολουθεῖν χρὴ, καὶ παραιτεῖσθαι μὲν τὴν εἰς φαυλότητα μαλακισμὸν, ζῆν δὲ μᾶλλον ἐπείγεσθαι  συντόνως καὶ νεανικῶς
+### ΛΟΓΟΣ Δ'. Ὅτι τὸν κεκλημένον εἰς δικαίωσιν παρὰ Θεοῦ, καὶ λελυτρωμένον αὐτῷ κατακολουθεῖν χρὴ, καὶ παραιτεῖσθαι μὲν τὴν εἰς φαυλότητα μαλακισμὸν, ζῆν δὲ μᾶλλον ἐπείγεσθαι συντόνως καὶ νεανικῶς
 
 ### ΛΟΓΟΣ Ε' Ἔτι περὶ ἀνδρείας, τῆς ἐν Χριστῷ.
 
@@ -284,7 +283,7 @@ anchors: "sigla.reference — {#pg.68.colN}"
 
 ### ΛΟΓΟΣ ΙΔ'. Ὅτι χρὴ τοὺς φοιτᾷν ἐθέλοντας ἐν ἐκκλησίαις καθαροὺς καὶ ἐκνενιμμένους εἶναι τὴν ἐξ ἁμαρτίας κηλῖδα, καὶ οὕτω παρίστασθαι τῷ Θεῷ.
 
-### ΛΟΓΟΣ ΙΕ'.  Ὅτι χρὴ καθαροὺς καὶ ἐκνενιμμένους τὴν ἁμαρτίαν παρίστασθαι τῷ Θεῷ. Καὶ ὅτι ἐν Χριστῷ πάλιν ἡμῖν ἡ κάθαρσις.
+### ΛΟΓΟΣ ΙΕ'. Ὅτι χρὴ καθαροὺς καὶ ἐκνενιμμένους τὴν ἁμαρτίαν παρίστασθαι τῷ Θεῷ. Καὶ ὅτι ἐν Χριστῷ πάλιν ἡμῖν ἡ κάθαρσις.
 
 ### ΛΟΓΟΣ ΙϚ'. Ὅτι χρὴ προσάγειν ἡμᾶς θυσίας πνευματικὰς καὶ δωροφορίας Θεῷ.
 

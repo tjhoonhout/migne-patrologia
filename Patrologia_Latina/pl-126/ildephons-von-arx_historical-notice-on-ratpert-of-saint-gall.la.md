@@ -1,17 +1,17 @@
 ---
-id: pl.126.8967
-sigla: pl.126.historical-notice-on-ratpert-of-saint-gall
+id: pl.126.8967.la
+work: pl.126.8967
 title: "Historical notice on Ratpert of Saint Gall"
-work: "Historical notice on Ratpert of Saint Gall"
 creator: "Ildephons von Arx"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8967.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Historical notice on Ratpert of Saint Gall
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Ildephons von Arx  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 Notitia historica
 NOTITIA HISTORICA IN RATPERTUM.(Apud Pertzium, Monumenta Germ. Hist., tom. II.)
@@ -35,5 +34,5 @@ In S. Gallo, 1824.
 ILDEPHONSUS von ARX, Bibliothecarius.
 
 
-[126] {#pl.126.126}
+[126] {#pl.126.126.2}
 Notitias suas hausit ex Vitis SS. Columbani, Galli, et Otmari, ex antiquorum Patrum traditionibus, librisque et chartis authenticis apud S. Gallum adservatis; sui denique temporis historiae pars ipse non parva fuerat. [PERTZ.]

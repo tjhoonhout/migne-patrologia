@@ -1,17 +1,17 @@
 ---
-id: pl.096.913
-sigla: pl.96.memorandum-commonitorium
+id: pl.096.913.la
+work: pl.096.913
 title: "Memorandum (Commonitorium)"
-work: "Memorandum (Commonitorium)"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/913.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Memorandum (Commonitorium)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Commonitorium
 III. COMMONITORIUM CUJUSQUE EPISCOPI AD SACERDOTES SUBDITOS SIBI CAETEROSQUE MINISTROS CUJUSCUNQUE ORDINIS ECCLESIASTICI.(Ex Marten., Amplissima Collectio.)
@@ -109,5 +108,5 @@ XLVI. Chrisma semper sit in sera 24 propter quosdam infideles.
 XLVII. 25 Quisque presbyter expositionem Symboli vel Dominicae orationis habeat scriptam juxta traditionem orthodoxorum Patrum, et eam pleniter intelligat, et inde praedicando populum sibi commissum assidue ore instruat. Orationes missarum, praefationem canonis, eumdem canonem pleniter intelligat, ut memoriter ac distincte proferre valeat. Epistolae et Evangelii sensum saltem juxta litteram sciat. Psalmorum verba et distinctiones memoriter teneat. Exorcismos et orationes ad catechumenum faciendum, ad baptismum consecrandum, et preces super masculum et feminam singulariter et pluraliter distincte proferre sciat, et ordinem baptizandi ad succurrendum infirmis, et ordinem reconciliandi secundum auctoritatem canonum, et ordinem ungendi infirmos, et ordinem in exsequiis defunctorum, exorcismos quoque et preces super salem et aquam, cantum nocturnum et diurnum, compotum si non majorem, saltem minorem, id est, epactas, concurrentes, regularesque terminos, Martyrologium, Poenitentialem unusquisque habeat.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Plenarium aliqui cum Missale confundunt; aliqui ita distinguunt, ut Missale sit liber ecclesiasticus continens officium missarum, Plenarium liber complectens Epistolas et Evangelia. Crediderim tamen Missale plenarium esse librum, in quo non modo canon, orationes et praefationes continentur, sed etiam Epistolae et Evangelia, omnia denique quae in choro cantantur. In Victorino codice desideratur utrumque librum XL homiliarum. Victor., Sepi munitum. In Victor. deest nec solus cantet. In codice Victorino hic articulus sic legitur: Nullus vestrum pro baptizandis infantibus, aut infirmis reconciliandis, aut mortuis sepeliendis, praemium vel munus exigat. Omissis reliquis. Codex Victorinus addit, quia servum Domini non oportet litigare. Addit Victorinus, quia arma nostra debent esse spiritualia. Victorinus codex: De Evangelio vel Apostolo die Dominico vel festis diebus annuntiet. Verbum Dei debetis praedicare. Codex Victorinus totum hunc articulum in secunda persona enuntiat; tum haec subdit: Estote hospitales, ut a vobis alii exemplum bonum sumant. Vict., Aspergatur, omisso, et loca fidelium, additque: Et ad hoc solum vas habete. Victor., Nolite in vadium dare negotiatori aut tabernario. Vict., Novi fenoris. Codex Vict. addit: Nullus per pecuniam alterius ecclesiam supplantet. Vict., absque proprii presbyteri voluntate vel rogatu. Hic articulus desideratur in Victorino. Vict. addit, in quo nihil aliud fiat. Vict., plebibus vestris omnimodis observandum insinuate. Vict., omnes fideles ad communionem corporis et sanguinis accedere ammonete. Vict., abstinere exhortamini. In codice Vict. deest, nullus presbyter in itinere sine stola incedat. Vict., absque opere servili celebrare docete. Vict., cum excommunicatis nolite communicare, nullus praesumat illis missam cantare, sed et plebibus vobis commissis hoc annuntiate. Codex Vict., omnibus nuntiate, ut nullus, etc. Vict. addit, aut sub sigillo. Quae sequuntur desunt in codice Victorino, quorum loco haec leguntur: « Volumus autem, fratres charissimi, quatenus quae nostra percepistis traditione, quantum humana patitur infirmitas, bonis studeatis operibus adimplere, praestante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat Deus, per omnia saecula saeculorum. Amen. »

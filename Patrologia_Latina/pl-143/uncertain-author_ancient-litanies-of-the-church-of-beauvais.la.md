@@ -1,17 +1,17 @@
 ---
-id: pl.143.1431
-sigla: pl.143.ancient-litanies-of-the-church-of-beauvais
+id: pl.143.1431.la
+work: pl.143.1431
 title: "Ancient Litanies of the Church of Beauvais"
-work: "Ancient Litanies of the Church of Beauvais"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1431.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Ancient Litanies of the Church of Beauvais
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Uncertain author  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Litaniae veteres ecclesiae Bellovacensis
 LITANIAE VETERES ECCLESIAE BELLOVACENSIS(Apud. Baluz., Miscell., edit. Luc., pag. 283.)

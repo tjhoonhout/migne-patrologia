@@ -1,17 +1,17 @@
 ---
-id: pl.121.5525
-sigla: pl.121.the-annunciation
+id: pl.121.5525.la
+work: pl.121.5525
 title: "The Annunciation"
-work: "The Annunciation"
 creator: "Herard of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5525.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # The Annunciation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Herard of Tours  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Annuntiatio
 ANNUNTIATIO HERARDI ARCHIEPISCOPI TURONENSIS Regis (Caroli Calvi) ac synodi (Suessionensis III), jussu facta, Ne mirum sit quod causa jam ante definita iterum in hac synodo retractetur: et cur reginam uxorem suam rex tam sero nunc tandem ab episcopis benedici postulet.

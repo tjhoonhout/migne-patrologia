@@ -1,17 +1,17 @@
 ---
-id: pl.218.4150
-sigla: pl.218.index-of-doubtful-works
+id: pl.218.4150.la
+work: pl.218.4150
 title: "Index of Doubtful Works"
-work: "Index of Doubtful Works"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4150.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Index of Doubtful Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1140  
-
 [218] {#pl.218.218}
 Index operum dubiorum
 XXI. INDEX GENERALIS OMNIUM OPERUM VEL OPUSCULORUM ANONYMORUM, DUBIORUM, APOCRYPHORUM SUPPOSITITIORUMVE QUAE IN PATROLOGIAE CURSU EXCUDUNTUR, ORDINE TOMORUM DIGESTUS CHRONOLOGICO.

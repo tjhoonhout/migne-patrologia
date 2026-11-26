@@ -1,17 +1,17 @@
 ---
-id: pg.011.3530
-sigla: pg.11.on-first-principles-book-one
+id: pg.011.3530.grc
+work: pg.011.3530
 title: "On First Principles, Book One"
-work: "On First Principles, Book One"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 11"
+authority-type: father
+edition: "PG 11"
 columns: "115–181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3530.xml)"
 status: current
-anchors: "sigla.reference — {#pg.11.colN}"
+anchors: "migne-column — {#pg.11.colN}"
 ---
 
 # On First Principles, Book One
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.11.colN}"
 **Author**: Origen  
 **Series**: PG 11  
 **Columns**: 115–181  
-
 [115] {#pg.11.115}
 
 ### LIBER PRIMUS.
@@ -80,7 +79,7 @@ anchors: "sigla.reference — {#pg.11.colN}"
 
 
 [149] {#pg.11.149}
-[(78) Ὅτι ὁ μὲν Θεὸς καὶ Πατὴρ συνέχων τὰ πάντα φθάνει εἰς ἕκαστον τῶν ὄντων μεταδιδοὺς ἑκάστῳ ἀπὸ τοῦ ἰδίου τὸ εἶναι· ὢν γάρ ἐστιν· ἐλάττων δὲ πρὸς τὸν Πατέρα ὁ Υἱὸς φθάνων ἐπὶ μόνα τὰ λογικά· δεύτερος γάρ ἐστι τοῦ Πατρός· ἔτι δὲ ἧττον τὸ Πνεῦμα τὸ ἅγιον ἐπὶ μόνους τοὺς ἁγίους διϊκνούμενον· ὥστε  κατὰ τοῦτο μείζων ἡ δύναμις τοῦ Πατρὸς παρὰ τὸν Υἱὸν καὶ τὸ Πνεῦμα τὸ ἅγιον· πλείων δὲ ἡ τοῦ Υἱοῦ παρὰ τὸ Πνεῦμα τὸ ἅγιον· καὶ πάλιν διαφέρουσα μᾶλλον τοῦ ἁγίου
+[(78) Ὅτι ὁ μὲν Θεὸς καὶ Πατὴρ συνέχων τὰ πάντα φθάνει εἰς ἕκαστον τῶν ὄντων μεταδιδοὺς ἑκάστῳ ἀπὸ τοῦ ἰδίου τὸ εἶναι· ὢν γάρ ἐστιν· ἐλάττων δὲ πρὸς τὸν Πατέρα ὁ Υἱὸς φθάνων ἐπὶ μόνα τὰ λογικά· δεύτερος γάρ ἐστι τοῦ Πατρός· ἔτι δὲ ἧττον τὸ Πνεῦμα τὸ ἅγιον ἐπὶ μόνους τοὺς ἁγίους διϊκνούμενον· ὥστε κατὰ τοῦτο μείζων ἡ δύναμις τοῦ Πατρὸς παρὰ τὸν Υἱὸν καὶ τὸ Πνεῦμα τὸ ἅγιον· πλείων δὲ ἡ τοῦ Υἱοῦ παρὰ τὸ Πνεῦμα τὸ ἅγιον· καὶ πάλιν διαφέρουσα μᾶλλον τοῦ ἁγίου
 
 
 [151] {#pg.11.151}

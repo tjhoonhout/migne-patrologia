@@ -1,17 +1,17 @@
 ---
-id: pl.103.3065
-sigla: pl.103.minor-works
+id: pl.103.3065.la
+work: pl.103.3065
 title: "Minor Works"
-work: "Minor Works"
 creator: "Benedict of Aniane"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
+authority-type: father
+edition: "PL 103"
 columns: "103–1420A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3065.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Minor Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.103.colN}"
 **Author**: Benedict of Aniane  
 **Series**: PL 103  
 **Columns**: 103–1420A  
-
 [103] {#pl.103.103}
 Opuscula
 S. BENEDICTI ANIANENSIS OPUSCULA.

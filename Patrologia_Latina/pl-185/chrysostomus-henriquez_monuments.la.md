@@ -1,17 +1,17 @@
 ---
-id: pl.185.5521
-sigla: pl.185.monuments
+id: pl.185.5521.la
+work: pl.185.5521
 title: "Monuments"
-work: "Monuments"
 creator: "Chrysostomus Henriquez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5521.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Monuments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Chrysostomus Henriquez  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Monumenta
 MONUMENTA SAC. CLARAEVALLENSIS ABBATIAE ET EPITAPHIA SANCTORUM ET VIRORUM ILLUSTRIUM QUI IBIDEM SEPULTI SUNT.(Ex Fasciculo sanctorum Ord. Cisterciensis, auctore R. P. F. Chrysost. HENRIQUEZ, lib. II, Distinct. XLI, p. 407.--Bruxellae, 1623, in-fol.)
@@ -70,11 +69,11 @@ Item conditae sunt cum ipsis Beata Walta, Cristantia, Petronella et Domicella, q
 CAPUT III. De S. R. E. Cardinalibus qui ibidem quiescunt.
 
 
-[1551] {#pl.185.1551}
+[1551] {#pl.185.1551.2}
 Post descriptionem epitaphiorum Sanctorum in ecclesia Claraevallis honestissime sepultorum, videndum est de sepultura virorum illustrium ibidem quiescentium, et sciendum est, quod in eadem ecclesia, prout patet per superscriptiones tumulorum, requiescunt et jacent quatuor Cardinales et sexdecim tam Archiepiscopi quam Episcopi, et plures alii notabiles viri et personae, quorum omnium tituli inferius annotantur.
 
 
-[1552D] {#pl.185.1552d}
+[1552D] {#pl.185.1552d.2}
 Et primo de praenominatis Cardinalibus.
 
 ### B. Henricus S. R. E. Cardinalis.
@@ -376,5 +375,5 @@ Agnes Comitissa.
 Post tumbas Domini Philippi Comitis Flandriae et Mathildis uxoris ejus, jacet in eorum capella, illustrissima Domina Agnes, Comitissa Campaniae.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 De hoc haec habet Bzovius: « Hoc anno (scilicet 1229.) Adam Morinorum episcopus, vir omni vita laudabilis, confectus jam aetate praesulatu se abdicavit, professusque est Monasticen in Claravalle. Hoc monasterium situm est in regno Galletiae et pertinet ad reformationem Castellae.

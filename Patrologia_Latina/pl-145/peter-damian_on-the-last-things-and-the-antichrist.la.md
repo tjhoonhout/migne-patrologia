@@ -1,17 +1,17 @@
 ---
-id: pl.145.7563
-sigla: pl.145.on-the-last-things-and-the-antichrist
+id: pl.145.7563.la
+work: pl.145.7563
 title: "On the Last Things and the Antichrist"
-work: "On the Last Things and the Antichrist"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
+authority-type: father
+edition: "PL 145"
 columns: "145"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7563.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # On the Last Things and the Antichrist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.145.colN}"
 **Author**: Peter Damian  
 **Series**: PL 145  
 **Columns**: 145  
-
 [145] {#pl.145.145}
 De novissimis et Antichristo
 885-886 OPUSCULUM QUINQUAGESIMUM NONUM. DE NOVISSIMIS ET ANTICHRISTO.
@@ -33,7 +32,7 @@ Dilecto fratri ADAE PETRUS peccator monachus humilis in Domino salutem.
 ### DE NOVISSIMIS ET ANTICHRISTO.
 
 
-[0837B] {#pl.145.0837b}
+[837B] {#pl.145.837b}
 DE NOVISSIMIS ET ANTICHRISTO.
 
 ### CAPUT PRIMUM. De rebus novissimis loqui difficile est.
@@ -43,27 +42,27 @@ Quod me, frater charissime, quid ante mundi creationem fuerit, quid post judiciu
 ### CAPUT II. Novissima meditari quam utile sit.
 
 
-[0838B] {#pl.145.0838b}
+[838B] {#pl.145.838b}
 CAPUT II. Novissima meditari quam utile sit.
 Cum haec igitur et hujusmodi pervigili meditatione discutimus, dum haec suppliciter in cogitatione versamus, non parvus nostrae mentis profectus acquiritur; quia dum meditatur aeterna, liquido conspicit quam despicienda sint temporalia. Dum igitur mens rationalis haec cogitat, additur etiam ut semetipsam non cum tempore transituram, sed sine fine victuram esse perpendat. Considerat itaque se hujusmodi esse naturae, ut necessario aut perpetuis potiatur praemiis, aut suppliciis crucietur aeternis. Haec itaque sedula meditatione discutere, sed et diem judicii sollicite praecavere, non parvus est fructus: in quo videlicet die cui semel bene successerit, ultra non corruet; et cui se res in sinistram verterit, de caetero non consurget. Quod itaque de die judicii quaeris et Antichristo, lege librum beati Augustini De civitate Dei, et Expositionem sancti Hieronymi in Danielem prophetam, Apocalypsim quoque cum commentariis suis: in quibus utique sufficientem tibi notitiam hujus materiae poteris in venire. Sicut enim et authentica prius Scriptura designat, et postmodum superveniens expositorum stylus elucidat, tribus annis et semis Antichristus regnabit; et interfectis ab eo Enoch et Eliam, ipsum Antichristum, et maximam membrorum ejus partem Michael archangelus interficiet. Cui non 887 est contrarium quod per Apostolum dicitur: « Quia Dominus Jesus Christus interficiet illum spiritu oris sui, et destruet illustratione adventus sui (II Thess. II) . » Nam sive per se, sive per angelicum Christus eum perimat ministerium, ab eo potissimum pestis iniqua destruitur, cujus virtute ac potentia superatur. Enimvero, sicut a doctoribus traditur, in monte Oliveti, in papilione ac solio suo eum Dominus perimet; in illo videlicet loco contra quem, videntibus apostolis, in coelum victor ascendit. Unde Isaias ait: « Praecipitavit Dominus in sancto monte faciem dominatoris tenebrarum, et eum qui dominatur cuntis populis (Isa. XV) . » De quo per Danielem dicitur: « Sermonem contra Excelsum loquetur, et sanctos Altissimi conteret; et putabit quod possit mutare tempora et leges; et tradentur in manu ejus usque ad tempus, et tempora, et dimidium temporis (Dan. VII) . » Unde colligitur Antichristum tribus annis et dimidio regnaturum. Tempus enim annus est, tempora duo anni sunt. Tribus igitur annis et dimidio regnaturus, deinde divini furoris gladio est perimendus; ut et tyrannus omnino dispereat, et vero regi creatura se universa prosternat. Unde et idem Daniel: « Judicium quippe sedebit, ut auferatur potentia, et conteratur, et dispereat usque in finem. Regnum autem, et potestas, et magnitudo regni, quae est subter omne coelum, detur populo sanctorum Altissimi, cujus est regnum sempiternum; et omnes gentes servient ei, atque obedient. »
 
 ### CAPUT III. A morte Antichristi, ad Christi Domini adventum, quot dies intererunt.
 
 
-[0839C] {#pl.145.0839c}
+[839C] {#pl.145.839c}
 CAPUT III. A morte Antichristi, ad Christi Domini adventum, quot dies intererunt.
 Porro post mortem Antichristi quadraginta quinque dies erunt residui usque ad adventum Christi, in quibus et persecutio cessabit, et magna pax, ac tranquillitas erit, ut intra hujus temporis spatium et justi quique, si quid persecutionis articulo titubaverant, poenitentiam agant, et ministri diaboli in torporis atque desidiae securitate dissolvantur: sicut in diebus Noe plantabunt, et aedificabunt; celebrabunt convivia, et contrahent matrimonia; eisque studio frivolae vanitatis intentis subito perveniet interitus (Matth. XXIV; Luc. XVII) . Quod autem quaeris, utrum prius hic mundus ardeat, et post judicium fiat, evidenti majorum sententia definitum est, judicium praecedere, et sic mundi conflagrationem subsequi. Peracto quippe judicio, repente ignis erumpens tantum aeris spatium occupabit, quantum aqua dum cataclysmus invaderet ascendit. Qui videlicet ignis ardebit terram, et crassitudinem aeris, et sic purgabit electos. Sed quae de die judicii in epistola quam ad Blancam scripsimus comitissam 1 testimonia Scripturarum nonnulla congessimus; tanta quoque ejusdem thematis apud expositores sacri eloquii sunt, ut intra epistolare compendium nequeat coarctari, ad eorum te exuberantia fluenta dirigimus, et omissis arentibus rivulis, de fontibus Israelitae bibere suademus.
 
 
-[0840A] {#pl.145.0840a}
+[840A] {#pl.145.840a}
 888
 CAPUT IV. Signa praecedentia judicii diem ex S. Hieronymi sententia.
 Illud tamen quod de quindecim signis totidem dierum diem judicii praecedentium beatum Hieronymum referre didicimus, hic eisdem verbis inserere non superfluum judicamus. Quibus profecto verbis sicut nec auctoritatis robur adscribimus, ita nec fidem penitus denegamus. Res ergo sicut ad nos pervenit, hujus stylo se simpliciter inserat, ut antiquis etiam Hebraeorum populis, qui divini judicii terror increverit, ex eorum paginis innotescat. Signum, inquit, primi diei: Maria omnia in altitudinem exaltabuntur quindecim cubitorum supra montes excelsos orbis terrae, non affluentia, sed sicut muri aequora stabunt. Signum secundi diei: Omnia aequora prosternentur in imum profundi, ita ut vix queant ab humanis obtutibus conspici. Signum tertii diei: Maria omnia redigentur in pristinum statum, qualiter ab exordio creata fuerant. Signum quarti diei: Belluae omnes, et omnia quae moventur in aquis marinis, congregabuntur super pelagus, more contentionis, invicem mugientes et rugientes; nescientque homines quid cantent, vel quid cogitent, sed tantum scit Deus, cui omnia vivunt, officio gerendi. Haec quatuor signa pelagi sunt, et tria sequentia signa aeris, et aetheris sunt. Signum quinti diei: Omnia volatilia coeli concionabuntur in campis, unumquodque genus in ordine suo; eaedem volucres invicem colloquentes et plorantes erunt, non gustantes, neque bibentes, adventum judicis timentes. Signum sexti diei: Flumina ignea ab occasu solis surgent, contra faciem firmamenti, usque ad ortum currentia. Signum septimi diei: Errantia sidera, et stationaria spargent ex se igneas comas, qualiter in cometis apparet, orbi, et ejus habitatoribus. Signum octavi diei: Terraemotus erit magnus, ita ut nullus homo stare possit, aut nullum animal, sed solo sternentur omnia. Signum noni diei: Omnes lapides tam parvi quam magni scindentur in quatuor partes, et unaquaeque pars collidet alteram partem, nescietque ullus homo sonum illum, nisi solus Deus. Signum decimi diei: Omnia ligna silvarum, et olera herbarum sanguineum fluent rorem. Signum undecimi diei: Omnes montes, et colles, et omnia aedificia humana arte constructa, in pulverem redigentur. Signum duodecimi diei: Omnia animalia terrae de silvis et montibus venient ad campos rugientia et mugientia non gustantia et non bibentia. Signum decimitertii diei: Omnia ab ortu solis sepulcra usque ad occasum patebunt, cadaveribus surgentibus, usque ad horam judicii. Signum decimiquarti diei: Omne humanum genus, quod inventum fuerit, de habitaculis et de locis in quibus erunt velociter abscedent, non intelligentes neque loquentes; sed discurrent ut amentes. Signum decimi quinti diei: Vivi homines morientur, ut resurgant cum mortuis longe ante defunctis 2 .
 
 
-[0842A] {#pl.145.0842a}
+[842A] {#pl.145.842a}
 Sit nomen Domini Benedictum.
 
 
-[145] {#pl.145.145}
+[145] {#pl.145.145.2}
 Epistola ultima libri VII. Opusc. hujus finis videtur imperfectus.

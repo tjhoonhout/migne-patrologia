@@ -1,17 +1,17 @@
 ---
-id: pl.089.3583
-sigla: pl.89.diploma-for-the-foundation-of-gorze-abbey
+id: pl.089.3583.la
+work: pl.089.3583
 title: "Diploma for the foundation of Gorze Abbey"
-work: "Diploma for the foundation of Gorze Abbey"
 creator: "Chrodegang of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3583.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Diploma for the foundation of Gorze Abbey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Chrodegang of Metz  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Diploma pro fundatione Gorziensis
 SANCTI CHRODEGANGI METENSIS EPISCOPI DIPLOMA PRO FUNDATIONE GORZIENSIS MONASTERII.(Brequigny. Diplom. tom. II nov. ed.)

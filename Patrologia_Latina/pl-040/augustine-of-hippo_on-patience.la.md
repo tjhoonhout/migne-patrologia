@@ -1,17 +1,17 @@
 ---
-id: pl.040.2791
-sigla: pl.40.on-patience
+id: pl.040.2791.la
+work: pl.040.2791
 title: "On Patience"
-work: "On Patience"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2791.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Patience
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De patientia
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE PATIENTIA LIBER UNUS .
@@ -36,7 +35,7 @@ CAPUT II.
 ### CAPUT III.
 
 
-[0612] {#pl.40.0612}
+[612] {#pl.40.612}
 CAPUT III.
 3. Patientia iniquorum quanta. Intueamur ergo, charissimi, quanta in laboribus et doloribus homines dura sustineant, pro rebus quas vitiose diligunt, et quanto se his feliciores fieri putant, tanto infelicius concupiscunt. Quanta pro falsis divitiis, quanta pro vanis honoribus, quanta pro ludicris 10 affectionibus periculosissima et molestissima patientissime tolerantur! Pecuniae, gloriae, lasciviae cupidos videmus, ut ad desiderata perveniant, adeptisque non careant, soles, imbres, glacies, fluctus, et procellosissimas tempestates, aspera et incerta bellorum, immanium plagarum ictus, et vulnera horrenda, non inevitabili necessitate, sed culpabili voluntate perferre. Verum hae licitae quodam modo videntur insaniae.
 
@@ -47,7 +46,7 @@ Haec a vanis laudatur. Namque avaritia, ambitio, luxuria, et variorum oblectamen
 ### CAPUT V.
 
 
-[0613] {#pl.40.0613}
+[613] {#pl.40.613}
 CAPUT V.
 4. Immanis tolerantia Catilinae ac latronum. Quid quod etiam pro apertis sceleribus, non ut ea puniant, sed ut perpetrent, multa homines gravissima perferunt? Nonne de quodam nobilissimo patriae parricida saecularium litterarum loquuntur auctores, quod famem, sitim, frigus ferre poterat, ejusque erat corpus patiens inediae, algoris, vigiliae, supra quam cuiquam credibile est (Sallust., Catil. cap. 5) ? Quid de latronibus dicam, quorum omnes 11 cum insidiantur viatoribus, noctes perpetiuntur insomnes, atque ut transeuntes excipiant innocentes, sub qualibet coeli asperitate nocentem animum corpusque defigunt? Quidam vero eorum invicem torquere perhibentur, ita ut exercitatio contra poenas nihil distet a poenis. Non enim tantum fortassis excruciantur a judice ut a dolentibus veritas inquiratur, quantum a suis sociis ut a patientibus non prodatur 12 . Et tamen in his omnibus miranda est potius quam laudanda patientia: imo nec miranda nec laudanda, quae nulla est; sed miranda duritia, neganda patientia: nihil autem illic jure laudandum, nihil utiliter imitandum 13 ; tantoque rectius majore supplicio dignum judicaveris animum, quanto magis vitiis subdit instrumenta virtutum. Patientia comes est sapientiae, non famula concupiscentiae: patientia amica est bonae conscientiae, non inimica innocentiae.
 
@@ -60,7 +59,7 @@ CAPUT VII.
 6. Pro aeterna salute quanta sufferre debent pii, si tanta pro temporali vita patiuntur mali. Non animae tantum, sed ipsi quoque corpori consulitur ferendo mortem et dolores. Verumtamen cum pro libidinibus, vel etiam sceleribus, cum denique pro ista temporali vita ac salute multa homines horrenda mirabiliter sufferunt; satis nos admonent quanta sufferenda sint pro vita bona, ut etiam postea possit esse aeterna, et sine ullo temporis termino, sine utilitatis ullius detrimento vera felicitate secura. Dominus ait, In vestra patientia possidebitis animas vestras (Luc. XXI, 19) : non ait, villas vestras, laudes vestras, luxurias vestras; sed, animas vestras. Si ergo tanta suffert anima ut possideat unde pereat, quanta debet sufferre ne pereat? Deinde, ut illud dicam quod culpabile non est, si tanta suffert pro salute carnis suae inter manus secantium sive urentium medicorum, quanta debet sufferre pro salute sua 14 inter furores quorumlibet inimicorum? Cum medici, ne corpus moriatur, per poenas corpori consulant; inimici autem poenas et mortem corpori comminando, ut anima et corpus in gehenna occidatur impellant.
 
 
-[0614] {#pl.40.0614}
+[614] {#pl.40.614}
 7. Quanquam et ipsi corpori tunc providentius consulatur, si temporalis salus ejus pro justitia contemnatur, et poena vel mors ejus patientissime pro justitia sufferatur. De corporis quippe redemptione quae in fine futura est, loquitur Apostolus, ubi ait: Et ipsi in nobismetipsis ingemiscimus, adoptionem filiorum 15 exspectantes redemptionem corporis nostri. Deinde subjunxit: Spe enim salvi facti sumus. Spes autem quae videtur, non est spes: quod enim videt quis, quid et sperat 16 ? Si autem quod non videmus speramus, per patientiam exspectamus (Rom. VIII, 23-25) .
 
 ### CAPUT VIII.
@@ -75,7 +74,7 @@ Patientia animi. Per hanc patientiam sustinemus, etiam dum corpore sani sumus, q
 ### CAPUT X.
 
 
-[0615] {#pl.40.0615}
+[615] {#pl.40.615}
 CAPUT X.
 Patientia in externis incommodis. Utraque patientia in Martyribus. Patientiae majus certamen diabolo saeviente. Alius est autem patientiae modus, quo idem ipse animus quaecumque molesta et gravia in sui corporis passionibus perfert; non sicut stulti vel maligni homines, propter adipiscenda vana vel scelera perpetranda; sed sicut a Domino definitum est, propter justitiam (Matth. V, 10) . Utroque modo sancti martyres certaverunt. Nam et impiorum opprobriis saturati sunt, ubi animus corpore intacto quasdam veluti plagas suas integer sustinet; et in corporibus vincti sunt, inclusi sunt, fame ac siti affecti sunt, torti sunt, secti sunt, dilaniati sunt, incensi sunt, trucidati sunt: et pietate immobili 22 subdiderunt Deo mentem, cum paterentur in carne quidquid exquirenti crudelitati venit in mentem.
 9. Majus sane patientiae certamen est, quando non visibilis inimicus persequendo atque saeviendo urget in nefas, qui palam et aperte a non consentiente vincatur; sed ipse diabolus, qui etiam per filios infidelitatis, tanquam per sua vasa, filios lucis insequitur, per se ipsum occultus impugnat, saeviendo instans ut contra Deum fiat aliquid vel dicatur.
@@ -87,7 +86,7 @@ Patientia sancti Job. Talem illum Job sanctus expertus est, utraque tentatione v
 ### CAPUT XII.
 
 
-[0616] {#pl.40.0616}
+[616] {#pl.40.616}
 CAPUT XII.
 Job cautior Adamo. Aggressus est inimicus et corpus, nec ea quae homini extrinsecus inerant, sed ipsum jam hominem in qua potuit parte percussit. A capite usque ad pedes ardebant dolores, scatebant vermes, sanies defluebat: manebat in putri corpore animus integer, horrendosque cruciatus carnis contabescentis inviolata pietate et incorrupta patientia perferebat. Aderat uxor, nec ferebat opem aliquam viro, sed in Deum blasphemiam suggerebat. Non enim eam diabolus, cum etiam filios abstulisset, tanquam nocendi imperitus reliquerat; quae quantum esset necessaria tentatori, jam in Eva didicerat (Gen. III, 1-6) . Sed modo alterum Adam, quem per mulierem caperet, non invenerat. Cautior fuit iste in doloribus, quam ille in nemoribus: ille victus est in deliciis, iste vicit in poenis; consensit ille oblectamentis, non cessit iste tormentis. Aderant et amici, non ut in malis consolarentur, sed ut malum suspicarentur. Neque enim eum qui tanta patiebatur, innocentem esse credebant, nec tacebat eorum lingua quod illius conscientia non habebat; ut inter immanes cruciatus corporis, etiam falsis animus caederetur opprobriis. At ille sustinens in carne dolores suos, in corde errores alienos, conjugis corripiebat insipientiam, amicos docebat sapientiam, servabat ubique patientiam.
 
@@ -98,7 +97,7 @@ CAPUT XIII.
 ### CAPUT XIV.
 
 
-[0617] {#pl.40.0617}
+[617] {#pl.40.617}
 CAPUT XIV.
 11. Patientia bonorum. Audiant ergo sancti de Scripturis sanctis praecepta patientiae: Fili, accedens ad servitutem Dei, sta in justitia et timore, et praepara animam tuam ad tentationem: deprime cor tuum, et sustine; ut crescat in novissimis vita tua. Omne quod tibi supervenerit accipe, et in dolore sustine, et in humilitate tua patientiam habe. Quoniam in igne probatur aurum et argentum, homines vero receptibiles in camino humiliationis (Eccli. II, 1-5) . Et in loco alio legitur: Fili, ne deficias in disciplina Domini, neque fatigeris cum ab illo increparis. Quem enim diligit Dominus, corripit; flagellat autem omnem filium quem recipit (Prov. III, 11 et 12) . Quod hic positum est, filium quem recipit; hoc in supra dicto testimonio est, homines receptibiles. Hoc enim justum est, ut qui de pristina felicitate paradisi propter contumacem deliciarum appetentiam dimissi sumus, per humilem molestiarum patientiam recipiamur: fugaces mala faciendo, reduces mala patiendo; ibi contra justitiam facientes, hic pro justitia patientes.
 
@@ -109,7 +108,7 @@ CAPUT XV.
 ### CAPUT XVI.
 
 
-[0618] {#pl.40.0618}
+[618] {#pl.40.618}
 CAPUT XVI.
 13. Objectio: cur voluntatis vires non sufficiunt ad patiendum pro justitia, sicut pro injustitia. Sed respondent et loquuntur dicentes: Si voluntas hominis sine ullo Dei adjutorio viribus liberi arbitrii tam multa gravia et horrenda perfert, sive in animo, sive in corpore, ut mortalis vitae hujus et peccatorum delectatione perfruatur; cur non eodem modo eadem ipsa voluntas hominis eisdem viribus liberi arbitrii, non ad hoc exspectans se divinitus adjuvari, sed sibi naturali possibilitate sufficiens, quidquid laboris vel doloris ingeritur, pro justitia et vita aeterna patientissime sustinet? An vero, inquiunt, idonea est iniquorum voluntas, Deo non adjuvante, ut se ipsi in cruciatibus pro iniquitate, et antequam ab aliis crucientur, exerceant; idonea est voluntas moras vitae hujus amantium, ut Deo non adjuvante, inter atrocissima et longa tormenta in mendacio perseverent, ne sua facinora confitentes, jubeantur occidi; et non est idonea justorum voluntas, nisi eis vires desuper suggerantur, quaslibet poenas, vel ipsius decore justitiae, vel aeternae vitae amore perferre?
 
@@ -120,14 +119,14 @@ CAPUT XVII.
 ### CAPUT XVIII.
 
 
-[0619] {#pl.40.0619}
+[619] {#pl.40.619}
 CAPUT XVIII.
 15. Ut charitas ex Deo, ita ex ipso patientia vera quae manat a charitate. Sicut enim divina testantur eloquia, Deus charitas est, et qui manet in charitate, in Deo manet, et Deus in illo manet (I Joan. IV, 16) . Quisquis ergo contendit haberi posse Dei charitatem sine Dei adjutorio, quid aliud contendit, nisi haberi Deum posse sine Deo? Quis autem hoc dicat Christianus, quod nullus dicere audeat insanus? Exsultans ergo apud Apostolum vera, pia, fidelisque patientia, dicit ore sanctorum 27 : Quis nos separabit a charitate Christi? Tribulatio? an angustia? an persecutio? an fames? an nuditas? an periculum? an gladius? sicut scriptum est, Quia propter te mortificamur tota die, deputati sumus sicut oves victimae. Sed in his omnibus supervincimus per eum qui dilexit nos: non per nos, sed per eum qui dilexit nos. Deinde sequitur et adjungit, Certus sum enim, quia neque mors, neque vita, neque angeli, neque principatus, neque potestates, neque praesentia, neque futura, neque altitudo, neque profundum, neque creatura alia poterit nos separare a charitate Dei, quae est in Christo Jesu Domino nostro (Rom. VIII, 35-39) . Haec est illa charitas Dei, quae diffusa est in cordibus nostris: non ex nobis, sed per Spiritum sanctum qui datus est nobis. Malorum autem concupiscentia, propter quam in eis est falsa patientia, non est ex Patre, sicut dicit apostolus Joannes, sed ex mundo est.
 
 ### CAPUT XIX.
 
 
-[0620] {#pl.40.0620}
+[620] {#pl.40.620}
 CAPUT XIX.
 16. Si cupiditas ex mundo, quomodo ex humana voluntate. Quod quis non sit ex mundo, non naturae est, sed gratiae. Hic dicet aliquis: Si ex mundo est concupiscentia malorum, per quam fit ut mala omnia pro eo quod ab illis concupiscitur perferant, quo modo ex eorum dicitur voluntate? Quasi vero non et ipsi ex mundo sint, cum ab eis diligitur mundus, deserto eo 28 per quem factus est mundus. Serviunt enim creaturae potius quam Creatori, qui est benedictus in saecula (Rom. I, 25) . Sive itaque mundi vocabulo Joannes apostolus dilectores significaverit mundi, voluntas quae ex ipsis est, utique ex mundo est: sive mundi nomine coelum et terram et quaecumque in eis sunt, hoc est, universam complexus sit creaturam, voluntas procul dubio creaturae, quae non est Creatoris, ex mundo est. Propter quod talibus Dominus dicit: Vos de deorsum estis, ego de sursum sum: vos de hoc mundo estis, ego non sum de hoc mundo (Joan. VIII, 23) . Apostolis autem dicit: Si de mundo hoc essetis, mundus quod suum est diligeret. Sed ne sibi amplius arrogarent, quam eorum mensura poscebat, et hoc quod eos non esse dixit ex mundo, naturae putarent esse, non gratiae: Quia vero, inquit, de mundo non estis, sed ego elegi vos de mundo, propterea odit vos mundus (Id. XV, 19) . Ergo de mundo erant 29 : nam ut de mundo non essent, electi sunt de mundo.
 
@@ -138,7 +137,7 @@ CAPUT XX.
 ### CAPUT XXI.
 
 
-[0621] {#pl.40.0621}
+[621] {#pl.40.621}
 CAPUT XXI.
 18. Gratiae et fidei dono etiam antiqui ante incarnationem justificati sunt. Sine fide nullus unquam justus fuit. Unde et antiqui justi ante incarnationem Verbi, in hac fide Christi, et in hac vera justitia, quod est nobis Christus, justificati sunt; hoc credentes futurum quod nos credimus factum: et ipsi gratia salvi facti per fidem, non ex se ipsis, sed Dei dono; non ex operibus, ne forte extollerentur (Ephes. II, 8, 9) . Bona quippe opera eorum non praevenerunt misericordiam Dei, sed subsecuta sunt. Ipsi quippe audierunt, ipsi scripserunt longe antequam Christus venisset in carne: Miserebor cui misertus ero, et misericordiam praestabo cui misericors fuero. E quibus Dei verbis, tanto post apostolus Paulus diceret, Igitur non volentis neque currentis, sed miserentis est Dei (Exod. XXXIII, 19, et Rom. IX, 15, 16) . Ipsorum etiam vox est longe antequam Christus venisset in carne: Deus meus, misericordia ejus praeveniet me (Psal. LVIII, 11) . Quomodo autem possent alieni esse a fide Christi, quorum charitate etiam nobis praenuntiatus est Christus; sine cujus fide quisquam mortalium nec fuit, nec est, nec esse aliquando poterit justus? Si ergo jam justi a Christo eligerentur Apostoli, prius illum ipsi elegissent, ut justi eligi possent; quia sine illo justi esse non possent. Sed non ita factum est: ipse quippe illis ait, Non vos me elegistis, sed ego vos elegi. Unde dicit apostolus Joannes, Non quod dilexerimus Deum, sed quia ipse prior dilexit nos (I Joan. IV, 10) .
 
@@ -149,7 +148,7 @@ CAPUT XXII.
 ### CAPUT XXIII.
 
 
-[0622] {#pl.40.0622}
+[622] {#pl.40.622}
 CAPUT XXIII.
 20. Quomodo charitas verae patientiae, ita cupiditas fons malae patientiae. Haec propter charitatem dicta sint, sine qua in nobis non potest esse vera patientia: quia in bonis charitas Dei est, quae tolerat omnia, sicut in malis mundi cupiditas. Sed haec charitas per Spiritum sanctum est in nobis, qui datus est nobis. Unde a quo nobis est charitas, ab illo est patientia. Mundi autem cupiditas, quando patienter sustinet onera cujuslibet calamitatis, gloriatur de viribus propriae voluntatis, tanquam de stupore morbi, non de robore sanitatis. Insana 31 est ista gloriatio; non est patientiae, sed dementiae. Voluntas ista tanto videtur patientior acerborum malorum, quanto est avidior temporalium bonorum, quia inanior aeternorum.
 
@@ -160,7 +159,7 @@ CAPUT XXIV.
 ### CAPUT XXV.
 
 
-[0623] {#pl.40.0623}
+[623] {#pl.40.623}
 CAPUT XXV.
 22. Bona voluntas non nisi ex Deo. Voluptas autem Creatoris, de qua scriptum est, Et torrente voluptatis tuae potabis eos (Psal. XXXV, 9) , longe alterius generis est: neque enim, sicut nos, creatura est. Nisi ergo amor ejus detur inde nobis, non est unde esse possit in nobis. Ac per hoc voluntas bona, qua diligitur Deus, in homine non potest esse, nisi in quo Deus operatur et velle (Philipp. II, 13) . Haec igitur voluntas bona, id est, voluntas Deo fideliter subdita, voluntas sanctitate superni ardoris accensa, voluntas quae diligit Deum et proximum propter Deum; sive amore, de quo respondet apostolus Petrus, Domine, tu scis quia amo te (Joan. XXI, 15) ; sive timore, de quo dicit apostolus Paulus, in timore et tremore vestram ipsorum salutem operamini (Philipp. II, 12) ; sive gaudio, de quo dicit, Spe gaudentes, in tribulatione patientes (Rom. XII, 12) ; sive tristitia, qualem se dicit magnam habuisse pro fratribus suis (Id. IX, 2) : quaecumque amara et aspera sufferat, charitas Dei est, quae omnia tolerat (I Cor. XIII, 7) , quae non diffunditur in cordibus nostris, nisi per Spiritum sanctum qui datus est nobis (Rom. V, 5) .
 
@@ -172,7 +171,7 @@ Piorum patientia Dei donum. Schismaticorum patientia pro Christo an laudanda. Un
 ### CAPUT XXVII.
 
 
-[0624] {#pl.40.0624}
+[624] {#pl.40.624}
 CAPUT XXVII.
 24. An haec eorum patientia sit Dei donum. Sed merito quaeri potest utrum et ista patientia donum Dei sit, an viribus tribuenda sit voluntatis humanae, qua quisque ab Ecclesia separatus, non pro errore qui eum separavit, sed pro veritate sacramenti seu verbi quae apud eum remansit, timore poenarum aeternarum poenas patitur temporales. Cavendum est enim ne forte, si Dei donum istam patientiam dixerimus, hi quibus inest, etiam ad regnum Dei pertinere credantur: si autem illam donum Dei esse negaverimus, cogamur fateri, sine adjutorio et munere Dei in voluntate hominis esse posse aliquid boni. Neque enim hoc non est bonum, ut credat homo aeterno supplicio se esse puniendum, si negaverit Christum, et pro ista fide qualecumque supplicium perferat et contemnat humanum.
 25. Proinde sicut negandum non est hoc esse donum Dei, ita intelligendum est alia esse Dei dona filiorum illius Jerusalem, quae sursum libera est mater nostra.
@@ -184,10 +183,10 @@ Dona filiorum haeredum et dona filiorum exhaeredatorum diversa. (Haec sunt enim 
 ### CAPUT XXIX.
 
 
-[0625] {#pl.40.0625}
+[625] {#pl.40.625}
 CAPUT XXIX.
 26. Patientiae pauperum Christi merces aeterna. Clamemus ergo spiritu charitatis, et donec veniamus ad haereditatem in qua semper maneamus, liberali amore simus, non servili timore patientes 38 . Clamemus, quamdiu pauperes sumus, donec illa haereditate ditemur. Magna quippe inde pignora accepimus, quod ad nos ditandos pauper factus est Christus, quo in supernas divitias exaltato, missus est qui sancta desideria nostris cordibus inspiraret Spiritus sanctus. Horum pauperum adhuc credentium, nondum contemplantium; adhuc sperantium, nondum tenentium; adhuc desiderio suspirantium, nondum felicitate regnantium; adhuc esurientium et sitientium, nondum satiatorum: horum ergo pauperum patientia non peribit in aeternum (Psal. IX, 19) : non quia et illic patientia erit, ubi quod toleretur non erit; sed non peribit, dictum est, quia infructuosa non erit. Fructum autem habebit aeternum, ideo non peribit in aeternum. Qui enim laborat inaniter, cum eum spes fefellerit, propter quam laborabat, merito dicit, Perdidi tantum laborem: quisquis vero ad sui laboris promissa pervenerit, gratulans dicit, Non perdidi laborem meum. Dicitur ergo labor non perisse, non quia manet perpetuus, sed quia non est inaniter fusus. Sic et patientia pauperum Christi, sed ditandorum haeredum Christi, non peribit in aeternum: non quia et illic patienter ferre jubebimur, sed quia pro iis quae hic patienter pertulimus, aeterna beatitudine perfruemur. Non dabit finem sempiternae felicitati, qui donat temporalem patientiam voluntati: quia utrumque munus donatae donatum est charitati.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Scriptus forte ante annum 418. Liber de Patientia recensitus est in Mss. Gallicanis quindecim; Colbertino, Sorbonico, Victorino, Augustinensi Eremitarum majoris conventus Parisiensis, Cisterciensi, Regio-montensi, Floriacensi, Vindocinensi, Pratellensi, Michaelino, Audoenensi, Divionensi S. Benigni, Andegavensi S. Albini, Metensi S. Arnulphi, et codice abbatiae Casalis Benedicti; in Romanis quatuor bibliothecae Vaticanae, cum quibus etiam collatae sunt lectiones variantes Belgicorum quatuor Mss. quos viderunt Lovanienses, necnon primariae editiones Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess. t. 1, memoratas. M. Duodecim Mss., nihil mali pati possit. Hic undecim Mss. addunt, non tamen nulla. Lov. cum uno tantum Ms., nec animo iniquo bona desideramus: minus bene. Lov., quam quae. Abest, quam, ab editis aliis et Mss. Duo Mss., evadunt quae per impatientiam mererentur. Editi, in nobis. Abest, in, a Mss., et a graeco textu Apostoli. Vaticani duo Mss., lubricis. Tres tantum Mss., qui omnes. Sic Mss. At editi, prodantur. Nonnulli Mss., laudandum ubi nihil utiliter imitandum. Editi omittunt, pro salute sua. Restituitur ex Mss. In editis, filiorum Dei. Abest, Dei, a Mss. Er. Lugd. Ven. Lov., quid sperat? [M.] Mss., seu verborum quasi stimulis incitatur. Casalinus Ms., exserendo vindictam. Sola editio Lov., referebatur. Lov., quando commonitus de. Er., quando commotus. Castigantur ex Mss. Gallicani septem Mss., diabolum. Vaticani tres, diabolus. Casalinus Ms., pietate immobilem. Novem Mss., Et ipsam. Ita Mss. At editi, justo. Cyprianus, in lib. de Bono patientiae: « Si sapientia illic vera non est, esse non potest et vera patientia. » Duo Mss., in cordibus eorum. Casalinus Ms., patientia sanctorum dicit; omisso, ore. Editi, deserentes eum. At Mss., deserto eo: praeter unum Metensem codicem, qui habet, deserente eo. Lov., non erant. Abest, non, ab Er. et a pluribus Mss. Ita duo Vaticani Mss. Alii vero plerique cum editis, non possumus. Sic Mss. At editi, Insania. Plures Mss., visibus. In persimili loco libri de Continentia, cap. 2, n. 3, legitur: « Quisquis in corde occurrentibus suggestionibus quorumque visorum . . . . . consensit. » Aliquot Mss., immundus et diabolicus spiritus. Et mox Vaticani duo, ei maligna conspiratione sociatus. Sic probae notae Mss. At editi, quaecumque videntur. Plerique Mss., vel eo tempore. Editi, voluntas est. Verius Mss., voluptas est. Editi hoc et proximo loco, divisit. At Mss. constanter habent dimisit: juxta graecum LXX, Genes. cap. 25, V\. 6, kai exapésteilen autous. Hebraeum verbum sonat, emisit. In omnibus prope Mss., patientes; sed in quibusdam sic verba interpuncta sunt: non servili timore. Patientes clamemus, etc. In editis autem cum eadem verborum interpunctione legitur, Patienter, etc.

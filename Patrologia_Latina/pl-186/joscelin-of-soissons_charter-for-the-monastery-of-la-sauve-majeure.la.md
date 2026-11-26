@@ -1,17 +1,17 @@
 ---
-id: pl.186.6225
-sigla: pl.186.charter-for-the-monastery-of-la-sauve-majeure
+id: pl.186.6225.la
+work: pl.186.6225
 title: "Charter for the monastery of La Sauve-Majeure"
-work: "Charter for the monastery of La Sauve-Majeure"
 creator: "Joscelin of Soissons"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186–1498D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6225.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Charter for the monastery of La Sauve-Majeure
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Joscelin of Soissons  
 **Series**: PL 186  
 **Columns**: 186–1498D  
-
 [186] {#pl.186.186}
 Charta pro monasterio Silvae Majoris
 JOSLENI SUESSIONENSIS CHARTA PRO MONASTERIO SILVAE MAJORIS.(MABILL., Annal. Bened., VI, 664.)

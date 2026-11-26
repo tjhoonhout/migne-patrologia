@@ -1,25 +1,24 @@
 ---
-id: pl.048.7093
-sigla: pl.48.against-the-heresy-of-pelagius-or-caelestius
+id: pl.048.7093.la
+work: pl.048.7093
 title: "Against the Heresy of Pelagius or Caelestius"
-work: "Against the Heresy of Pelagius or Caelestius"
 creator: "Nestorius; Marius Mercator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
-columns: "48–0204C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 48"
+columns: "48–204C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7093.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Against the Heresy of Pelagius or Caelestius
 
 **Author**: Nestorius; Marius Mercator  
 **Series**: PL 48  
-**Columns**: 48–0204C  
-
+**Columns**: 48–204C  
 [48] {#pl.48.48}
 Contra haeresim Pelagii seu Coelestii
 II. NESTORII TRACTATUS CONTRA HAERESIM PELAGII SEU COELESTII.
@@ -29,71 +28,71 @@ II. NESTORII TRACTATUS CONTRA HAERESIM PELAGII SEU COELESTII.
 4 PRAEFATIO MARII MERCATORIS.
 
 
-[0183B] {#pl.48.0183b}
+[183B] {#pl.48.183b}
 1. Contra Pelagii et Coelestii pravam et impiam definitionem 5 quamvis recte sentiret et doceret Nestorius, Julianum tamen ex episcopo Eclanensi, 6 cum participibus suis, hujus haeresis 7 signiferum et antesignanum, 8 olim ecclesiastica [ Baluz. olim ab apostolica] sententia exauctoratum atque depositum, 9 in amicitiam interim censuit suscipiendum, spem ei absolutionis promittens: ipsum quoque Coelestium litteris suis, quarum exemplaria subdidimus, consolatus est.
 
 
-[0185A] {#pl.48.0185a}
+[185A] {#pl.48.185a}
 2. Quod utrum malitia an vecordia fecerit, non facile nosci potest: ut contra quorum distortas sententias, praeter propriam impietatem, quae illum ad damnationem usque perduxit rectissime sentiebat et docebat, eos et amicos haberet, et spe vanae promissionis fovendos et lactandos putaret: quique cum patrono memorato in Ephesiensi concilio a 10 ducentis septuaginta et quatuor episcopis 11 iterum iterumque damnati sunt.
 
 
-[0186A] {#pl.48.0186a}
+[186A] {#pl.48.186a}
 3. Nunc itaque hic contra eos, eodem Juliano, cum complicibus suis, in Constantinopolitana urbe constituto, et 12 eum tractantem 13 publice in Ecclesia audiente, 14 primus ejus habitus est sermo, de Graeco in Latinum a nobis, verbum de verbo, translatus.
 
 ### SERMO PRIMUS. Tractatus in Adam in ecclesia publice habitus.
 
 
-[0188A] {#pl.48.0188a}
+[188A] {#pl.48.188a}
 SERMO PRIMUS. Tractatus in Adam in ecclesia publice habitus.
 
 
-[0189A] {#pl.48.0189a}
+[189A] {#pl.48.189a}
 Habitus est a Nestorio, secundo sedis anno, in magna ecclesia, initio Quadragesimae, post discessionem catholicorum, in magno suorum coetu, audientibus Pelagianis, de poenis humano generi a Deo propter peccatum Adami inflictis et Incarnatione solutis. Nihil fere disertius apud Graecos reperitur. Commode in duodecim partes distribuitur.
 1. 15 Multis et frequenter angorum imbribus inundatus, atque hoc apud memetipsum revolvens, in vestram respiro amabilem audientiam. Abjecta enim moerorum sollicitudine, illud quod mihi ex vobis est recipio gaudium, quo vos video in divinis rebus extentos hanc capere voluntatem quae in tot festivitatum circuitu non obtorpescat, 17 quarum omnium origo Dominicae bonitatis adventus est.
 
 
-[0190A] {#pl.48.0190a}
+[190A] {#pl.48.190a}
 2. Ante hunc in moerore et gemitu universum erat constitutum genus humanum, sub sententiae illius clamante contra originem maledicto: 18 Multiplicans multiplicabo tristitias tuas et gemitus tuos (Genes. III, 16) . Propter hoc Dominici adventus, et tantorum bonorum, ille primus est, gaudiique nuntius: Ave, gratia plena (quae vox ad Virginem facta est): Dominus tecum (Luc. I, 28) , propterea quod ex te sanctum vocabitur Filius Dei (Ibid., 35) . Tecum, inquit, et ex te; tecum videlicet divinitatis [ Baluz. deitatis] adventu; ex te autem, per formam susceptam humanitatis ex illa.
 
 
-[0191A] {#pl.48.0191a}
+[191A] {#pl.48.191a}
 3. Quando igitur infantem, o gentilis, in praesepio positum audieris et pannis involutum, noli in carnem quae videtur offendere, sed illius infantis cogita dignitatem, 19 matrem quae se genuit Deitate procreantem, humanitus [ Baluz. humanitate vero] in illa formatum et eam formasse divinitus; involutum secundum carnem pannis, Deitatis vero providentia omnia continentem; pro corporis natura lactari, divinitate autem omnibus qui nascuntur lactis nutrimenta uberrime largientem.
 
 
-[0191B] {#pl.48.0191b}
+[191B] {#pl.48.191b}
 4. Forsitan super tali munere Gabriel ad Virginem ideo exclamabat: Ave, gratia Dei plena. Mox enim, ut omnium Dominus Christus huic vitae natus est, omnium tristium capitulum dissolvit, mutansque naturae fetus maledictos, absolvit nativitatem illam quondam in corporibus condemnatam; delevit quoque illius sententiae edictum, quod naturae connascitur, id est, multiplicans multiplicabo tristitias tuas et gemitus tuos. In moeroribus paries filios (Genes. III, 16).
 
 
-[0191C] {#pl.48.0191c}
+[191C] {#pl.48.191c}
 5. Sed illud quidem quod dictum est, paries filios, fecunditatis erat benedictio. 20 Crescite et multiplicamini, et replete terram (Genes. I, 28) ; genitrix enim est incrementi providentia. In moeroribus autem paries filios; peccati fructus ostenditur. Nam sicut edere vivificatorium donum est generi a Creatore collatum; ante peccatum enim de cibo ad protoplastum Dei constitutio loquebatur: Ex omni ligno quod est in paradiso ad escam manducabis (Genes. III, 16) . Sic in moeroribus manducabis, ex maledicto introitum habuit. Non enim dixit Adae Deus: Quia audisti vocem mulieris tuae, et quia manducasti, idcirco te damno; sed: Quoniam manducasti ex ligno de quo solo praeceperam tibi ne manducares, propterea in sudore manducabis panem tuum (Ibid. III, 17) . 21 Indoloriae enim primae illae protoplasti fuere deliciae, et laborum agriculturae penitus liberae. Sic et de filiorum procreatione non absolute ad Evam Deus post peccatum dicebat, paries filios; sed, in moeroribus paries filios.
 
 
-[0192B] {#pl.48.0192b}
+[192B] {#pl.48.192b}
 6. Nuptiae namque divinae munus sunt bonitatis, ubertas naturae, machina repugnans contra mortem omnia consumentem; castitatis contra libidinem freni, inculpabilis voluptatis potestas: multiplices autem gemitus in parturitione feminarum, poena peccati est.
 7. Et parere quidem non est maledictum; non enim benedictio in maledictum daretur. In tristitia autem parere, hoc ex maledicto illo onus trahitur post peccatum. Parere namque naturam doloribus partuum punctam, angoribus tabescere, acerbi partus metum sustinere, immaturos nonnumquam fetus excutere, excedere aliquoties praegnantes tempora partubus constituta et onus uteri diutius circumferre, contabescere ipsis saepe fetibus, interdum etiam post fetum sollicitam esse ne forte quod natum est, lactis nutrimento, ex aliqua inopia, non perfruatur, curare ne adversi alicujus desiderium patiatur, ne doctrinam aliquam infructuosam concupiscat, ne daemonum incursione vexetur, ne morbo hujusmodi maceretur qui sanitatem difficulter admittat, ne sub alicujus amaro jugo paupertate aliquando rapiatur: horum tristium omnium naturae sermo magister est brevis: In tristitia paries filios.
 
 
-[0193A] {#pl.48.0193a}
+[193A] {#pl.48.193a}
 8. Miserabilis est ista infelicitas: quod votivum enim et optabile fuerat, fit postea fugiendum. Despondentur generandorum filiorum habentes cupiditatem, et hos in moeroribus pariunt. Desiderant fetus, et contra mensium quibus hi sustinentur vociferantur decursum. Optant gaudentque fieri matres, et [ Baluz. om. et] eorum qui geniti sunt, stimulatae sepultura [ Baluz. simulatice sepulturam], diem illam sui partus causam fuisse praesentis queruntur moeroris; planctibus illud videlicet confirmantes, In moeroribus paries filios (Gen. III, 17) . Huic sententiae socium est quod nascitur et quod parit: unum eorum in moeroribus pariens, alterum vero in moeroribus nascens.
 
 
-[0193B] {#pl.48.0193b}
+[193B] {#pl.48.193b}
 9. Sed miserator Dominus non despexit illos naturae fetus condemnatos; sed feminae in uterum adveniens, vertit in illa matre consuetudinem pariendi, mutavitque in illa partuum leges (parturitiones enim sanctae Virginis immunes a moeroribus praeparaverat), et naturae humanae matrem donavit innuptam, non spernens fetus nuptiarum, neque despiciens. Et hoc modo [ Baluz. Et post aliquanta ibi: Hoc modo] natus Christus vitam terrenam in coelestem conversationem transferre dignatus est.
 
 
-[0193C] {#pl.48.0193c}
+[193C] {#pl.48.193c}
 10. Acerbissima namque naturam sententia constringebat [ Baluz. acerbissimae sententiae constringebant]. Quid enim amarius ista sententia? Multiplicans multiplicabo tristitias tuas et gemitus tuos, in moeroribus paries filios (Genes. III, 16) ; et denuo: Maledicta terra in operibus tuis; in moeroribus manducabis panem omnibus diebus vitae tuae (Ibid., 17) ; et iterum: Spinas et tribulos ejiciet tibi (Ibid., 18) . Quorum singula non aliter medicinam sunt consecuta, quam ut [ Baluz. om. ut] unicuique vulneri, quod erat proximum et familiare, a contrario remedium afferretur.
 
 
-[0194A] {#pl.48.0194a}
+[194A] {#pl.48.194a}
 11. Et respice omnium narum tristium sententiarum a Christo praestitam resolutionem. Multiplicans multiplicabo tristitias tuas et gemitus tuos; per hoc solvit, ubi dictum est: Ave, gratia [Baluz. add. Dei] plena (Luc. XIII, 28) . In tristitia paries filios; solvit per id quod scriptum: Benedictus fructus ventris tui (Ibid.) . Maledicta terra in operibus tuis; solvit per illud: Gloria in excelsis Deo, et in terra pax (Luc. II, 14) . Spinas et tribulos terra ejiciet tibi; [Baluz. solvit per] per spinarum coronam capiti superpositam (Joan. XIX, 5) (eradicatione enim dignae fuerant, quia tanto capiti propinquaverant). In sudore vultus tui manducabis panem; solvit per id quod ait: Panem, quem ego dabo vobis, caro mea est, quam ego dabo pro saeculi vita (Joan. VI, 52) . Solvit, quod adversum nos serpenti dictum est: Tu observabis ejus calcaneum; per hoc quod dictum est: Dedi vobis potestatem calcare super serpentes et scorpios (Luc. X, 19) . Solvit illam, quae post peccatum facta est, nuditatem, per resurrectionis gloriae incorruptibile vestimentum.
 
 
-[0194C] {#pl.48.0194c}
+[194C] {#pl.48.194c}
 12. Horum omnium in nullo nulli pars est catechumeno [ Baluz. cathecumino]. Et 22 quoniam appropinquat baptismi tempus, bonum est [ Baluz. add. et] hos breviter commonere, ut non se talibus privent muneribus, 23 morte praeventi; quin immo, ne quibus malis obligatus Adam est, ipsis et tantis etiam ipsi mergantur. Auferet enim secum unusquisque poenales sententias adversum naturam prolatas: non enim factus [ Baluz. om. factus] est 24 particeps corporis ejus et sanguinis, qui per baptismum has sententias solvit, et figurarum socius [ Baluz. non factus verorum] factus, non verorum exemplariorum, non replebitur perfruitione.
 
 
-[0197A] {#pl.48.0197a}
+[197A] {#pl.48.197a}
 25 Et reliqua ad rem praesentem minime pertinentia.
 
 ### SERMO II. Item ejusdem tractatus alius ad populum in Adam.
@@ -102,345 +101,345 @@ Cur hic sermo secundo loco reponatur, cum quartus sit in codice manuscripto, dic
 1. Et auditorum me, qui exspectant [ Baluz. me expetentium] doctrinam, desiderium movet et imbecillitas ad silentium magis impellit; attamen vim aegritudinis sacerdotalis officii debitum vincit.
 
 
-[0197B] {#pl.48.0197b}
+[197B] {#pl.48.197b}
 2. 26 Mox enim, mandato praecedente, tamquam ex eo ostendens naturae humanae in sapientia profectum, affert Adae conspectibus animalia, qui, ad uniuscujusque naturam, singulis ex tempore vocabula imponebat, et fontes nominum, scaturiens quodammodo, effundebat. Et erat quidem Deus vocans quae non erant tamquam quae essent (Rom. IV, 17) . Adam autem quae non vocantur tamquam jam vocarentur.
 
 
-[0198A] {#pl.48.0198a}
+[198A] {#pl.48.198a}
 3. 27 O quantorum donorum gratiarum actionem, Adam, Deo meo [ Baluz. om. meo] non reddidisti! Fictus es ex pulvere, in paradiso habitabas, in abundantia deliciarum degebas, expers dolorum voluptate fruebaris, absque cura ulla tibi divitiae influebant, Dei quoque discipulus eras, [ Baluz . . . eras. Et post pauca ibi: Conscriptor] conscriptor primus nominum factus es, astitit tibi fera bestiarum natura rationabilibus obedientior, legem tulisti in nominibus animalium imponendis, sermone cum Creatore mutuo utebaris.
 4. 28 Et post aliquanta ibidem. Angeli ad peccatorum offensi corruptelam, poenam nostram differri [ Baluz. nostram ut difficile sentientes] sentientes, non mediocriter movebantur, et adeuntes Deum clamabant: Vis euntes colligamus zizania (Matth. XIII, 28) ?
 
 
-[0198B] {#pl.48.0198b}
+[198B] {#pl.48.198b}
 5. Daemones nihilominus sperabant, aut [ Baluz. velut] Sodomiticam totius mundi conflagrationem, aut diluvium, ut [ Baluz. om. ut] Noe tempore, vehementius exspectabant. 29 Diabolus autem proferebat, quod est adversus naturam, illud chirographum, quod scriptum est: 30 Terra es, et in terram ibis (Genes. III, 19) . Et instabat ex hoc, generationes nominum morte consumens.
 
 
-[0199A] {#pl.48.0199a}
+[199A] {#pl.48.199a}
 6. In tanta itaque rerum difficultate, cum essemus spebus melioribus destituti, fit naturae reconciliationum maxima copia. Nascitur enim Mediator orbis et Dei, non sicut Jeremias, aut quilibet alius prophetarum, qui contempti sunt, sed qui habet horum quae vult datricem conjunctam sibimet Deitatem; non unius gentis mediator, sicut Moyses Judaeorum; sed, sicut Paulus inquit: Unus Deus, et Mediator Dei et hominum, homo Christus Jesus. 31 Homo persona, qua videtur et paret; Deus autem conjuncta Deitatis natura; mediator pro natura nostra adversum diabolum suscipiens causam.
 7. Ille peccatum ex Adam tamquam chirographum proferebat; ex [ Baluz. et e] diverso Christus, ex carne sine peccato debiti hujus evacuatione nitebatur; ille condemnationem quae per Evam adversus totam naturam processerat relegebat; Christus vero mortificationem [ Baluz. justificationem] quae per beatam Mariam generi obvenerat referebat; ille obtendebat [ Baluz. referebat; intendebat] in paradiso escae incontinentiam [ Baluz. escam incontinentium]; Christus a contrario aceto potatam in se humanam naturam nullum ob peccatum esse monstrabat.
 
 
-[0200A] {#pl.48.0200a}
+[200A] {#pl.48.200a}
 8. Solvit omnia quaecumque adversum nos diabolus allegabat, et causae hujus victoriam praedicabat, dicens: Nunc judicium hujus mundi est (Joan. XII, 31) . In me, inquit, judicatur hic mundus, de mea Incarnatione superatur. Nunc, inquit, judicium est hujus mundi, et princeps hujus mundi mittetur foras (Ibid.) , tamquam de judicio improbus calumniator, exsolutum chirographum proferens, et in non debentes infestus insiliens.
 
 
-[0200B] {#pl.48.0200b}
+[200B] {#pl.48.200b}
 9. Sed hoc beneficium omnibus confert lavacri salutaris necessarium sacramentum: qui enim ablutus est baptismo, fit illius domesticus, et concorporatus, et familiaris, qui illud chirographum solvit, et cum ipso coelorum efficitur incola: ubi enim ego, inquit, illic et minister meus est (Joan. XII, 26) .
 
 
-[0201A] {#pl.48.0201a}
+[201A] {#pl.48.201a}
 10. Manet autem debitor catechumenus, tamquam ejus qui evacuavit chirographum, alienus; 32 cujus anima cum de carne migraverit, angelis perductoribus animarum se interponens diabolus, Hanc, inquit, meam exstantem cur eripitis animam? Meum jus, meam invaditis possessionem, meos invaditis debitores; et si etiam id videtur, quod fit apud [ Baluz. sicut etiam videtur apud] homines, melior haec de catechumenis oratio obtinebit, addente [ Baluz. obtinet, haec addente] diabolo: Illi eis in terris ecclesiarum januas claudunt; vos autem ad eorum susceptionem de coelis occurritis. Juri meo, o angeli, vim inferre conamini.
 
 
-[0201B] {#pl.48.0201b}
+[201B] {#pl.48.201b}
 11. Quid enim vobis cum catechumenis videtur esse commune? Non sunt renati ex aqua et spiritu, ut perducantur a vobis ad regna coelorum. Haereditati, quae obnoxia mihi est, non renuntiaverunt. 33 Evectionem regiam non habentes, cursu regali iter quo pacto conficient?
 12. Sed hae nunc diaboli adversus naturam obmutuere allegationes, cui cum fiducia reclamat illa baptizata natura: Coexcitavit nos, et consedere fecit in coelestibus in Christo (Ephes. II, 6) , cui est gloria in saecula.
 
 ### SERMO III. Item ejusdem tractatus in ecclesia publice habitus, cujus initium est, Sol quidem, etc.
 
 
-[0202A] {#pl.48.0202a}
+[202A] {#pl.48.202a}
 SERMO III. Item 34 ejusdem tractatus in 35 ecclesia publice habitus, cujus initium est, Sol quidem, etc.
 Visum est hunc sermonem, quemadmodum et sequentem, exscribi debere primum, prout reperitur in excerptis Marii; deinde integrum, ut habetur tomo VII Operum Chrysostomi editorum a Savilio: nonnihil enim discriminis intercedit; quod conjecturae postea non improbabili occasionem dabit.
 1. Sol quidem supra terras altior factus, et ad nos usque ex Oriente discurrens, noctem mutat in diem, somnum [ Baluz. somnos] excutit, et nos operibus reddit; lumen autem scientiae Dei de somno desidiae animum suscitat, cogitationes illuminat, et eas erigit ad virtutes. Hanc nobis lucem illucescere erit semper optabile; et solem quidem istum visibilem si quis non videat, vivit, siquidem vivit et [ Baluz. om. et] caecus, auditu tantum solis notitiam habens; animae vero, si ignorent Deum, sine sole sunt prorsus mortuae, tametsi quispiam eas vivere suspicetur, de quibus etiam Dominus ait: Sinite mortuos sepelire mortuos suos (Matth. VIII, 22) .
 
 
-[0202B] {#pl.48.0202b}
+[202B] {#pl.48.202b}
 2. [Baluz. Et post aliquanta ibi: ] 36 Sed ille qui cum morta itatis genitore luctatus est, ex utraque vitam mortalitate [ Baluz. et ex utraque vita mortalitatem] redemit. Duplex enim in nos mortalitas grassabatur; una quidem accidens mortali ex peccato factae naturae; altera, quae scientiae abjectione contingit. Ignorare enim Deum, insensibilitatis quae ex morte evenit similitudinem gerit. Utriusque ergo mortis opifex diabolus factus est, quem Christus elidens, ex utraque vitam [ Baluz. vita] nostram mortificatione levavit: animam videlicet praeceptis vivificantibus erigens, resurrectione vero id [ Baluz. et pro id] quod mortale est recreans atque restituens. Impulsore enim collapso, quod ab eo impulsum fuerat sublevatur.
 
 
-[0203A] {#pl.48.0203a}
+[203A] {#pl.48.203a}
 3. Hujus [Baluz. Et post aliquanta ibi: Hujus nobis] 37 luctaminis vitae imago relicta est. Ubi? [ Baluz. om. Ubi?] Respice in deserto. Ibi hanc [ Baluz. hominem] elevavit divina natura, tyrannicida imagine tyrannum per deserta terrens [ Baluz. terendo].
 
 
-[0203B] {#pl.48.0203b}
+[203B] {#pl.48.203b}
 4. Item post aliquanta ibidem: Dedit quidem hominibus victum per cibos, et corpori stabilitatem per escam: 38 docuit autem me Scriptura divina Deum naturae terminos superare. Memini enim vocis clamantis divinae, famem et deserta homines non formidare, sed etiam ibi hoc respondere debere: Ferat opem Deus, et pereat panis, quia etiam sine cibo vivificator est Deus; absque esca quoque vivet caro, si eam vivere praecipiat Deus; sic inquiens, scriptum est (Matth. IV, 4) , et sic credo, de divinis eloquiis fiduciam gerens, nec exspecto vitam quae ex solo cibo contingit.
 
 
-[0203C] {#pl.48.0203c}
+[203C] {#pl.48.203c}
 5. Item post aliquanta ibidem: Per quae offendit Adam, per haec reconciliat Christus. Quondam [ Baluz. Quoniam] ex infidelitate et esca corruerat, non credens Deo, et cecidit, cum manducasset; veniens Christus a fide et continentia [ Baluz. ad fidem et a continentia] incipit: unde fuerat collapsa natura, eam inde restaurans.
 
 ### SERMO IV. Item ejusdem, in id, quod scriptum est (Matth. IV, 9) : Haec omnia tibi dabo, si procidens adoraveris me, cujus initium istud est, In alium sermonem, etc.
 
 
-[0204A] {#pl.48.0204a}
+[204A] {#pl.48.204a}
 SERMO IV. Item ejusdem, in id, quod scriptum est (Matth. IV, 9) : Haec omnia tibi dabo, si procidens adoraveris me, cujus initium istud est, In alium sermonem, etc.
 1. In alium sermonem lingua perurgente, repromissionum mearum 39 praecedens magister memor, luctam me vobis Dominicam debere submonuit, et ad hujus redhibitionem coarctat.
 2. [Baluz. Inter caetera et infra: ] Habeo gratiam commonenti [ Baluz. commonentibus], et in exsolutione debiti magnam fiduciam gero. Qui enim chirographum peccatorum pro nobis exsolvit, reddet pro me quoque apud vos contractum de eodem luctamine debitum meum.
 
 
-[0204B] {#pl.48.0204b}
+[204B] {#pl.48.204b}
 3. Item post aliquanta ibidem: Cum calorem fidei diabolus in corde perspexit, tunc nocivus laudator aggreditur, et nocturna visa machinatur, accipiens dormientis sensum dormitatione lassatum, tamquam angelus lucis alloquitur. Cum jam vigilantis oculis quadrigas objecerat, vocem quoque per aerem emiserat clariorem, rectum, inquiens, o homo, judicium Dei, thesauros accipere.
 4. Item post aliquanta ibidem: Eadem arte suspicatus est quod potuisset etiam Dominum 40 irritare. Erant autem illorum omnium praesentium quae tunc gerebantur praefigurationes rerum omnium futurarum, et Ecclesiae aedificandae munimina. Sicut enim in Adam hominum natura accipiens fundamentum, ejusdem fundamenti ruina collapsa est, et facta est sub manum et potestatem diaboli, qui dejecit Adam; sic Dominum Christum Ecclesiae fides habens fundamentum, manet ejusdem fundamenti virtus immobilis, et secura, atque inconcussa sui capitis firmitate, quae divelli non possit.
 
 
-[0205A] {#pl.48.0205a}
+[205A] {#pl.48.205a}
 5. Item ejusdem ibidem inter caetera et infra: Haec omnia, inquit ad Dominum, tibi dabo, si procidens adoraveris me (Matth. IV, 9) . Ex dimidio invitus praedivinas, diabole; reddes enim mundum Domino, quem inique tibi addixeras in servitutem, sed verberatus, non adoratus. Ne te arbitreris cum Adam habere sermonem, promissione enim illexit Adam, ac suasit Deum illum esse futurum, et hac persuasione dejecit: modo quoque Christo omnipotentiam promittebat, quod spe altitudinis eum dejiceret, arbitrans; sed dignam repulsa meruit responsionem: Vade retro, Satana, Dominum Deum tuum adorabis, et illi soli servies (Ibid. 10) .
 
 
-[0205B] {#pl.48.0205b}
+[205B] {#pl.48.205b}
 6. Item ibidem inter caetera et infra: Et ecce, inquit, angeli accesserunt, et ministrabant ei (Ibid. 11) . Et nos igitur cum angelis Domino servitium dependamus: exsiliamus in coelum, ministerium in terris implentes angelicum, indefessis aliis animam sublevemus [ Baluz. subjiciamus]; eum, qui collapsam erexit nostram naturam, tota virtute diligamus; adoremus eum qui nostrum inexorabilem inimicum dejecit atque prostravit.
 
 ### ALTERA VERSIO SERMONUM III ET IV IN UNO REDACTORUM.
 ALTERA VERSIO SERMONUM III ET IV IN UNO REDACTORUM.
 
 
-[0205C] {#pl.48.0205c}
+[205C] {#pl.48.205c}
 In haec verba: Si Filius Dei es, mitte te deorsum. Matth. IV.
 Item in haec: Assumpsit eum diabolus in montem excelsum valde, etc. Ibid.
 1. Quemadmodum sol supra terras se attollens, et ab Oriente currum ad nos agitans, noctem fugat, dormientes excitat, operibusque reddit, sic divinae cognitionis jubar mentem velut evigilare jubet, cogitationibus lucem affundit, et nos ad virtutes excitat. Atque hanc quidem lucem nobis, quam solarem illucescere optabilius est: possis enim, tametsi careas aspectu solis, vivere (uti reipsa caeci vivunt, qui solem auditu tantum norunt), cum e contra quae divinae scientiae sole non collustrantur animae, mortuae sint, licet vivere videantur: de quibus est etiam ea Domini vox: Sinite mortuos sepelire mortuos suos (Matth. VIII, 22) .
 
 
-[0205D] {#pl.48.0205d}
+[205D] {#pl.48.205d}
 2. Sed nos hac utraque morte liberos ille fecit, qui cum auctore mortis ac parente luctatus est. Duplex quippe mors in nos cadit: altera, quam secum affert mortalis naturae conditio; altera quam infert divinae amissio cognitionis, quae nos omni coelestium rerum sensu destitutos, adeoque mortuis simillimos efficit. Hujus utriusque necis diabolus artifex est, quem ubi Christus fregit elisitque, hanc utramque mortem a natura depulit: anima quidem salutaribus documentis erecta; corpore vero mortali resurrectionis ope reparato. Sic eo prostrato, a quo oppressi jacebamus, nos antea labantes et impulsi, stabimus deinceps et erigemur.
 
 
-[0206A] {#pl.48.0206a}
+[206A] {#pl.48.206a}
 3. Hujus pugnae, quam Christus iniit cum diabolo, humano generi monumentum et imago relicta est, ut in eam intuens vires et animos erigat. Ubi autem est imago illa? Desertum aspice; illam enim ibi gratia velut appendit, ac tamquam in tabella caesum tyrannum, et a se in eremo perterritum exhibet. Arenam igitur videmus, desertum; pugilem vero, diabolum, famem Christi proritantem; tres denique Christi cum hoste congressus, tria responsa, e lege pugnae, quae monet ut pugiles ter manus conserant.
 4. Age vero, triplicem luctam recense. Si Filius Dei es, dic ut lapides isti panes fiant. Hinc initium pugnae cum Domino diabolus fecit. Cui Christus: Non in solo pane vivit homo; sic tutum se ab hoste, illaesumque praestitit. Si Filius Dei es, mitte te deorsum: en secunda diaboli congressio. Non tentabis Dominum Deum tuum; elusere voces illae vim et petitionem adversarii. Haec omnia tibi dabo si cadens adoraveris me; sic lucta coepta est iniri tertio; in qua Dominus, ut peritus athleta, molestum et male pugnacem adversarium diabolum, ex arena campoque certaminis expulit: Vade post me, Satana; scriptum est, Dominum Deum tuum adorabis, et illi soli servies.
 
 
-[0206B] {#pl.48.0206b}
+[206B] {#pl.48.206b}
 5. Ita contemplare hanc luctam, ut luctari ipse quoque discas, fiasque e spectatore discipulus. Prima Christi cum daemone pugna, contra voluptates depugnare te docet; fames enim certaminibus originem et ansam dedit; fames, inquam, dura illa, impotentis tyranni more, cupiditas; fames voluptatum quaerendarum causa et caput: cibi enim appetentia freni patiens non est; cum scilicet videt venter delectationem propositam ejusmodi, quae recusari sibi non possit: quam quia multi moderari et coercere non potuerunt, eo sunt adacti ut providentiam negarent esse, perinde ac si Deus esurientium curam non gereret. Ad hunc scopulum diabolus Christum impellit, ea spe ductus fore ut hominis more fame stimulati ad illum facile allideretur. Deum quippe unitum homini nesciebat; neque vero ad Deum ut esurientem accessisset: quo enim pacto, quem Deum esse nosset, de cibo interpellasset, qui suam ipsius naturam famis expertem esse novit? Quem igitur videbat ut hominem, eumdem ut hominem alloquitur: Si Filius Dei es, dic ut lapides isti panes fiant. Divinae adoptionis in Christo curiosus explorator, provisor cibi fame ipsa pejoris, olim spem falsam divinitatis per vetiti ligni fructum assequendae, hominibus injecerat; nunc idem Christi famem proritat, ostendens desertum in quo praeter lapides nihil erat: ut locus ipse inveniendarum escarum desperationem augens, diffidentiae perturbationem injiceret ejus animo, filiique affectum erga parentem Deum adimeret.
 
 
-[0206D] {#pl.48.0206d}
+[206D] {#pl.48.206d}
 6. Sed age, tentatorem consideremus et quos totidem verbis laqueos tendat, inspiciamus. Si Dei Filius es, inquit, dic ut lapides isti panes fiant. Dei Filius, ait ille, nuper appellatus es, cum es baptizatus. Audivi praedicantem vocem: Hic est Filius meus dilectus, in quo mihi bene complacui (Matth. III) ; quam ego compellationem ut adulationis et magnifici joci plenam, atque ut operae pretium honoremque sane leviculum irridebam. Tu interim gaudebas in sinu, tibique jam persuades esse te dilectum illum, ac praefidens exsultas, sic tamquam in coelo ipso sis, ac Deo prae caeteris acceptus et in deliciis. Ecquis autem pater ille censendus est, qui esurientis filii curam nullam gerat? Qualis patronus ille ac tutor, qui clientes non pascat? Tu vero jam dies quadraginta jejunus produxisti, patre de tua fame nihil interim sollicito, et multorum dierum esuriem nullo commiserationis sensu otiose contemplante. Parentem sane filii amantem, qui ne panem quidem esurienti proli largiatur! Egregium filium, quem ne pater quidem alat extrema in fame! Charitatem in te suam ostendat, panemque porrigat, nutriat esurientem natum in deserto. Lapides mutare in panes potest: id modo ab eo pete, jam prope enectus fame. Hoc beneficium ab eo si exoras, nihil recuso quominus Filius Dei sis, eoque nomine merito glorieris; id vero priusquam consequaris, noli tantum tibi nomen arrogare.
 
 
-[0207B] {#pl.48.0207b}
+[207B] {#pl.48.207b}
 7. Nae honorem veri honoris expertem, humanitatemque inhumanissimam! miseretur, ut occidat; curam simulat, et exitium struit, laudumque poculo dulcissimo venenum propinat; Christum ad diffidentiam veterator instigat, provocat ad cibos petendos, non ut esurientem sublevet, sed ut inescatum et ad petendum instigatum, mox tamquam diffidentem, impellat ad peccandum aliquid in Deum; ut qui haec olim falso dixisset: Hic est Filius meus dilectus, in quo mihi bene complacui.
 
 
-[0207C] {#pl.48.0207c}
+[207C] {#pl.48.207c}
 8. Quid ad haec Christus Dominus? non statim Deum in se latentem prodit, ne praedam absterreat, sed ut aliquis de vulgo hominum, reponit: Scriptum est enim, inquit, non in solo pane vivit homo, sed in omni verbo quod procedit de ore Dei. Nihil admodum, inquit, perturbat me ciborum inopia; non mihi mirum aut inexspectatum accidit, quod hic esuriam in deserto; neque ut existant panes e lapidibus, oro. Multae sunt quibus Deus nobis provideat viae; neque unius generis modi, quibus indigentiae nostrae consulat. Cibos ad vescendum dedit hominibus, fercula scilicet carni et corpori congruentia; eumdem vero naturae terminis ac limitibus non circumscribi, sacra me pagina docuit; neque excidit e memoria divina illa vox homines admonens, de fame solliciti ne sint, cum Deus id abunde curet. Quamobrem parce gerere curam esurientis, aut mihi desertum ostendere, ut ad desperationem me adducas; providerit utique Deus, tametsi panes ipsi nulli praesto sint. Enimvero sine cibis vitam ille nostram tueri potest, et absque carnali edulio caro vivet, cum eam Deus vivere jusserit. Sic scriptum est, inquit, sic credo, divinis verbis fretus; neque vitam meam ex unis aptam esse cibis, suspensamque reor.
 
 
-[0207D] {#pl.48.0207d}
+[207D] {#pl.48.207d}
 9. Ita Christus, ad gratiam Dei nobis conciliandam, iisdem rebus usus est, quibus Adam peccavit in Deum: cum enim hic infidelitate et cibi vetiti esu prolapsus in crimen sit (nam ob incredulitatem et gulam corruit), Christus, qui naturam reparaturus venerat, a fide et temperantia ducit initium. Quare, deposita veluti larva, bellum apertum illi daemon solitis artibus inferre meditatur. Antequam esset hic editus in lucem, inquit secum, insidias partui per suspicionem adulterii molitus sum; ea spe frustratus, eumdem jam natum Herodis opera circumvenire atque opprimere tentavi: hac quoque parte elapsa mihi praeda est: victus sum, quamdiu aliena pugnavi manu, nunc per me ipse bella geram. O caecam pugnandi cupiditatem! A quo vixdum nato victus est, eum nunc virum factum aggreditur. Adesdum, manum cum viro confer, o daemon; experire iterum, et periculum illius virium rursum facito.
 
 
-[0208B] {#pl.48.0208b}
+[208B] {#pl.48.208b}
 10. Jam quidem domitus et fractus fuit in primo congressu, cum ad esurientem accessit (quo pacto victus fuerit audivistis); nunc autem acceptae cladis resarciendae cupidus, vires audaciamque duplicat. Et quia primo artificio inani usus est et irrito, neque famelicum decipere potuit, alteram adhibet machinam. Nihil actum est, inquit, mihi prima illa fraude, quae tamen Adamum profligaverat; hanc deponam, et omittam eum inescare velle cupiditate cibi. Videtur enim voluptatum esse potens, qui proposita delectatione vescendi, ne induci quidem potuerit, ut panem jejunio multorum dierum levando posceret, carneis istis armis vinci nescius. Inveni callidiorem decertandi viam, suppetit mihi hamus dulcior gloria, qua nihil sectari jucundius mortales solent; in qua non tantum inest illecebrarum plurimum ad eos illaqueandos, sed est etiam duplex operae pretium, utpote quae inanitati suae dementiam ac temeritatem adjunctam habet, cum fere qui cupiditate gloriae incenditur, ad fastum sit elationemque praeceps. Est autem unde iste gloriae videatur esse debere avidior: proclive quippe est ut qui jam tot dies jejunus perstat, de se sentiat jactantius aliquid: hominem titillabo; accedam sic tamquam ad virum aliquem justum, et ansam inanis gloriae subministrabo, aliqua psalmorum sententia, quam ejus causa multo ante pronuntiatam esse fingam; sic interrogatione subdola inescabo. Ad interrogationem porro faciendam appositus erit locus aliquis praeceps, arripiam eum et protraham in templi pinnaculum, cumque summo fastigio insederit, tum ego suggeram istud opportune: Si Filius Dei es, mitte te deorsum; scriptum est enim quoniam angelis suis mandavit de te, et in manibus tollent te, ne forte offendas ad lapidem pedem tuum. Omnino alterum continget e duobus, ut aut verbis meis credat, aut ea repudiet: si bonam in partem orationem meam accipiet, ac sibi tamquam justo adulabitur, pronum erit ut, sicuti proposuero, det se praecipitem: ita projiciet corpus e summo apice, et siquidem interierit e lapsu, mortuum deridebo; sin vero etiam postea superstes fuerit, id habebit saltem, ut a me inanis gloriae plagam acceperit, inductus videlicet oratione mea, ut se temere daret praecipitem. Jam si recusantem et abnuentem videbo, vocabo illum in invidiam et odium apud Deum, ut olim Jobum, divinae adoptionis dignitatem et beneficium ab eo violatum obtrectans in hunc modum: Recitavi illi scriptam a te sententiam, dixi ea verba quibus certam illi salutem spondebas, et dubitavit tamen projicere sese in subjectam altitudinem. Apparet eum promissis tuis nequaquam fidere. Quonam ergo pacto eum qui tam parum fidei tuis habet verbis, filium appellasti?
 
 
-[0209A] {#pl.48.0209a}
+[209A] {#pl.48.209a}
 11. Quid strueret adversarius, Christus non nescivit. Permittit illi sese trahendum, et non secus atque homo hominem, sequitur: ubi vero fastigium institit, tum daemon proferre meditata verba: Si Filius Dei es, mitte te deorsum. Respondeamus dicenti diabolo: Si hoc esse proprium hominis illius credis, qui Deo Patre gaudeat, ut in ipso periculo casuque maneat omnis damni ac periculi expers, habes unde istud pateat quod quaeris: hoc enim ipso apparet eum esse Dei Filium, quod illum qui tibi est ad latus, et sub ictu ac manu, non deturbas tamen agisque praecipitem, jamdudum deturbare gestiens: sed aliud nihil potes scilicet quam hortari et suadere lapsum, impellere non potes. Quid est, inquit, non sponte das te in praeceps? At age, projice te nihil haesitans, mitte te deorsum: scriptum est enim quod angelis suis mandavit de te, ne forte offendas ad lapidem pedem tuum. Quae dum hostis diceret, ostendit se nescire illum quem alloquebatur Deum esse; si enim Deum esse nosset, non ad lapsum e summo fastigio incitasset. Norat Deum neque altitudine ulla depressiorem, neque ulla planitie non patentiorem esse; sed eumdem, ut assurgere cum summis quibusque rebus, iisque exaequari, ita cum aequalibus et planis pariter protendi, adeoque omni offendendi periculo vacare; et impingere pedem hominis, non Deum ipsum posse. Argumento sunt igitur haec diaboli verba, non eum egisse cum Christo ut cum Deo.
 
 
-[0209C] {#pl.48.0209c}
+[209C] {#pl.48.209c}
 12. Jam verborum sententiam et mentem audiamus. Dicebas modo, inquit: Scriptum est: Non in solo pane vivit homo, sed in omni verbo quod procedit de ore Dei. Neque non ipse laudavi tuam in Deum fidem; sed, siquidem altera Dei vox ea est quae testatur quod angelis suis mandavit de te, ne forte offendas ad lapidem pedem tuum; ostende te Dei verbo fidem adjungere, teque demitte securus omnis detrimenti ac periculi. En commodum locus praeceps qui te Filium esse Dei asserat; en lapsus qui Dei curam de te comprobet: si enim hinc praecipitans, erigeris deinde salvus et incolumis, vera procul dubio erit illa vox, quae te Filium Dei praedicavit; siquidem Deus hoc tibi antea spopondit, se curam tui demandaturum angelis, ut custodiant te in omnibus viis tuis.
 
 
-[0209D] {#pl.48.0209d}
+[209D] {#pl.48.209d}
 13. Ex olenti vasculo profers unguentum, o diabole, veteremque renovas historiam. Leo quidam a Samsone interfectus, mellis favum gerebat in ore, tametsi mortuus jaceret ac fetidus; tu instar leonis illius mel e Scripturis depromptum stillas ab ore, idemque responso Domini subinde prostratus jaces: Scriptum est enim, inquit: Non tentabis Dominum Deum tuum. Neque renuit Christus projicere se, neque annuit: si enim abnegasset praecipitare se, dedisset ansam diabolo accusandi sui, ut qui Dei verbis diffideret; si vero annuisset, visus esset arrogantior, et ad ostentationem proclivior. Eam ergo responsionem dedit, qua nec assentiri nec recusare videretur: Non tentabis, ait, Dominum Deum tuum. Nequaquam ait, Non tentabis me Dominum tuum: hoc enim si diabolus audivisset, non adortus esset eumdem ut hominem postea hisce promissis: Haec omnia tibi dabo, si cadens adoraveris me. Quid ergo respondit? Psalmorum, inquit, voces, utpote veras, amplector, prorsusque spem habeo in Deo, qui se auxilio non defuturum spondet. Scio angelis demandatam esse hominum curam; at non ita si homines dent se in caput praecipites, non si sibi manus violentas afferant, non si temere Deum tentent.
 
 
-[0210B] {#pl.48.0210b}
+[210B] {#pl.48.210b}
 14. En igitur victum fusumque secunda vice diabolum: ad tertiam tentationem insurgit. Hujus quoque tertiae tentationis seriem vobis debet explicare sequens oratio, quam si absolvero, debitum omne, quod meo promisso, quasi chirographo, firmavi, repraesentavero. Cujus quidem debiti persolutio, ut mihi vobisque perjucunda, sic uni diabolo acerba est et invisa: quippe cui pretium suae temeritatis sua sit ipsius clade persolutum. Mihi quidem certe video jam esse duas promissae orationis solutiones factas: restat pensitanda tertia, caeteris, opinor, gravior ac difficilior; de tertio scilicet artificio diaboli, quod ordine quidem tertium, astutia et gravitate primum est; ultimum numero, ejusmodi tamen ut inter caetera ob vafritiem primas facile ferat: in superioribus enim tentationibus ferenda erat illius malitia. Non sollicitabat ad manifestam a Deo defectionem; sed divinis tantum abutens monumentis ac Scripturis, et haec verba, Si Filius Dei es, Christo oggerens, ita pugnabat impie contra Deum, ut artem tamen dissimularet per speciem causamque pietatis.
 
 
-[0210C] {#pl.48.0210c}
+[210C] {#pl.48.210c}
 15. In hac tertia tentatione nudam rabiem et malitiam aperit, nullisque integumentis personatam nequitiam prae se fert; adorari se postulat ab eo qui ab omnibus adoratur, et ex iis quae jam audivit a Christo, in eam spem venit, ut adorationem extorquere se ab eodem posse putet. Ubi enim vidit ex oraculis fidei omnia loqui Dominum, et negare Deum esse tentandum, putavit illum pronum esse ad credendum, neque admodum laborare in explorandis anxie probandisque rebus quae sibi proponerentur. Igitur composita rerum specie pulcherrima progreditur, sic tamquam spectaculi novitate animum illius oculosque perstricturus. Assumit illum diabolus, inquit sacra pagina, in montem excelsum valde, et ostendit illi omnia regna mundi et gloriam eorum. Fictitiam adumbrat imaginem, et eas quae fiunt ex aere picturas rerum et formas imitatus, componit mundi molem incompositam, et umbratilis regni decora fabricatur, ratus nimirum hujus imaginis inani splendore Christi ad credendum facilitatem inducendam in errorem. Etsi ne intelligit quidem se contra seipsum pugnare, dum Christum ad hanc adorationem instigat. Pollicere potius illi mundi opes omnes, ne cadens te adoret. Pergit tamen: Haec omnia tibi dabo, si cadens adoraveris me. Qui Paulo asserenti avarum esse cultorem idolorum non credit, audiat idolorum parentem Pauli verba vera esse contestantem: Qui me adoraverit, inquit, huic aliena dabo. Annon igitur qui aliena possidet, diaboli cliens et assecla est? ipse enim aliena se donaturum pollicetur: ita donans aliis, ut aliis noceat, nec nisi furta sua largiens.
 
 
-[0211A] {#pl.48.0211a}
+[211A] {#pl.48.211a}
 16. Huc autem spectat illius ista liberalitas in Christum, ut eum ad procidendum coram se, tantorum donorum pollicitatione leniter inducat. Voluptate ciborum iste duci non potest, inquit, vel inanis gloriae titillari suavitate. Duo quae mihi sunt ad pugnandum tela certissima, diffregit; quaerendum aliud mihi telum potentius. Inest omnibus hominibus dominandi libido: quaestum et rem facere, si ferat occasio, recusat nullus; avaritia, omnium animis infixum veluti quoddam vulnus est. Hanc sagittam depromam pharetra. Ubi porro figam hominem? quis adjuvabit consilium locus? Utinam congressus essem cum illo in edito aliquo monte! Dat situs editior facilem prospectum in omnem partem: inde nullo negotio camporum ubertatem subjecissem illius oculis; obtulissem spectandos regum thesauros; vitae pompam omnem et fastum sub uno aspectu posuissem, alia quidem, ut reipsa sunt, ostendens, alia per artem effingens. Cum hominum natura tam facile muneribus et lucro irretiatur, si viderit quae sunt in orbe terrarum splendida et illustria, statim ad ea possidenda exsiliet; ostentatas divitias arripiet avidus, in easque habendas cupiditate feretur incitatissima: umbram accipiet pro veritate, et solus rerum aspectus fidem homini faciet, caeteroqui ad credendum undique versatili. Posce panem, inquiebam; respuit, nihil dubitans quin a Deo etiam sine pane pasceretur. Projice corpus deorsum, urgebam; discussit haec verba, cum Deum esse tentandum negaret. Adibo jam illum cum hac inani specie rerum et pompa: omnino imponam illi, et persuadebo ut procidat mihi ad genua, tamquam si a Deo ipso tentaretur: credet, inquam, homo ad credendum minime malus et morosus. Mox ubi deceptum irrisero, missum illum faciam.
 
 
-[0211D] {#pl.48.0211d}
+[211D] {#pl.48.211d}
 17. Hujusce praeclarae deliberationis conscius Christus pergebat cum eo in montem excelsum. Meditatas fraudes explicare diabolus incipit: variarum rerum fictitiam imaginem oculis objicit. Neque artificiosam calliditatem Christus redarguit aut refutat, sed veluti fraudis nescius contemplatur. Ille vicisse dolo et spectaculi fallacia ratus, adversariumque oblata specie captum suspicans, ac veluti certam de reliqua victoria conjecturam faciens, exaggeratis, et quae moderatorem orbis ac arbitrum decerent, verbis, mendacia magnifica blaterat. Haec omnia tibi dabo, si cadens adoraveris me. Non intueris, inquit, o homo, amplitudinem orbis? non cernis quot et quantae possessiones istae sint? non fremis ad aspectum infinitorum prope regnorum? horum ego dominus sum: haec palatia pro arbitrio meo inter homines a me dividuntur, et habitanda conceduntur; caeteris ego te facile antepono, dignumque judico qui orbe solus toto regnes: a me accipe potestatem et robur, quo mundo regendo par sis: hoc unum tu vicissim pro tantis donis repende mihi, adora me. Haec omnia tibi dabo, si cadens adoraveris me.
 
 
-[0212A] {#pl.48.0212a}
+[212A] {#pl.48.212a}
 18. Ex parte prophetas, invitus licet, o diabole: reddes tu quidem mundum, quem indigna servitute oppressisti; at non item auferes adorationis cultum, sed flagellorum poenam. Noli enim putare tibi esse cum Adamo colloquium; Adamum quippe illexit spe divinitatis, et male persuasum pessumdedit: nunc pariter omnium rerum imperium ac principatum Christo defert, quem amplitudine promissionis persuadendum ac prolapsurum itidem sperat. Responsum quod merebatur abstulit: Vade post me, Satana: scriptum est enim, Dominum Deum tuum adorabis, et illi soli servies. Recede, Satana. Recte hic omnino Satanam illum nominatim vocat, ut herus quispiam, qui servum se occultantem de nomine vocans, hoc ipso indicat eum non esse clam. Apage! mitis haec et mansueta vox est, et comminantis tamen, ut videre est, et velut indignantis Domini, perinde ac si diceret: Frustra laborasti in tegenda fraude tua, detracta est tua tibi larva, desperasti victoriam; nunc demulcere me vis et eblandiri donis, jam meam venditionem agitas, jam proditoris usurpas voces. Intempestivum emendi mei consilium iniisti, exspecta consortem tuum, et pactionis administrum Judam; recede modo, dum crucem, quae me manet, subeam; recede, inquam, me quippe modo non emes. Apage! serva dona tua proditori; hoc unum a me nunc habebis: Dominum Deum tuum adorabis, et illi soli servies. Ne hominum obsequia partiri cum Deo, et vindicare tibi velis; illi soli debitores sunt.
 
 
-[0212C] {#pl.48.0212c}
+[212C] {#pl.48.212c}
 19. Tunc, inquit, recessit ab eo diabolus. Magna sane Christi fuit hac in extrema lucta et insignis victoria. Ut enim generosus ac fortis pugil sublimem adversarium attollit, moxque ex alto praecipitat ac elidit; ita Christus Dominus diabolum deductum in montem, et spe inani sublatum, ab eadem excelsa spe deturbatum ac dejectum perfregit.
 
 
-[0212D] {#pl.48.0212d}
+[212D] {#pl.48.212d}
 20. Hujus admiratio victoriae stupentes angelos excivit, et ad stipandum coelesti satellitio victorem congregavit. Ecce enim, inquit, angeli accesserunt, et ministrabant ei. Nos angelos imitati, parem cum illis Christo cultum ac obsequium exhibeamus, studia nostra coelo probemus, beatarumque ministeria mentium in terris obeamus; animam nostram deponamus in iis manibus quae vinci nesciunt; naturae lapsae restauratorem diligamus; amplectamur eum qui communis inimici vires ac nervos incidit, et jugi memoria victoriam gloriae nostrae vindicem prosequamur; prostrato diabolo insultemus, et impudens caput convellentes, uno ore, omnibusque praecordiis exclamemus: Dominum Deum tuum adorabis, et illi soli servies. Ipsi gloria et potestas in saecula saeculorum.
 
 
-[0183C] {#pl.48.0183c}
+[183C] {#pl.48.183c}
 Posset alicujus animo incidere suspicio, an non illi ipsi tractatus sint, quos Nestorius S. Coelestino per Antiochum transmisit, una cum duobus saltem sermonibus de partu Virgineo, quibusque suam summo pontifici probavit fidem circa peccatum originale. Nonnullos enim ejusmodi transmissos fuisse, testis est, non solum Cyrillus, sed etiam Coelestinus: Nestorius, inquit, de Virgineo partu nefanda praedicat, nefanda persuadet, sicut et ejus scripta ad nos ab ipso cum propria subscriptione transmissa; sicut etiam relatio sancti Patris et coepiscopi Cyrilli, per filium Possidonium diaconum, ad me missa patefecit: quibus omnibus recensitis magnam vitandamque perversitatem impiae praedicationis invenimus, etc. (Epist. ad Joan. Antioch. epist. ad Juvenal. Hierosol.; epist. ad clerum Constantinop.) . Et scribens ad Nestorium; Legimus epistolarum tenorem et libros quos, illustri filio meo Antiocho tradente, suscepimus: in his quidem a nobis investigatus, deprehensus et tentus est, etc. Sub finem: Legimus, quam bene teneas peccatum originale; qualiter ipsam naturam asseris debitricem, et cum merito debitum reddere, qui descendit de genere debitoris, etc.
 
 
-[0184B] {#pl.48.0184b}
+[184B] {#pl.48.184b}
 Verum haec suspicio non levis tantum est, sed etiam vana: nam sanctus pontifex Nestorii sensum de peccato originali re ipsa cognovit ex secundo sermone, cujus initium est: Contumelias quidem haereticorum, etc. Verba enim, quae adhibuit, ex num. 15 desumpsit, ubi Nestorius ita loquitur: Ut ostendatur benignitas justa, non sine judicio passim et utcumque donata: propterea Christus debentis suscepit personam naturae, et per eam debitum tamquam filius Adae exsolvit, oportebat enim debitum luentem ex genere deduci ejus, qui id aliquando contraxerat, etc. This note is printed at the foot of column 183 but its callout letter, a, does not appear in the text. 3
 
 
-[0183B] {#pl.48.0183b}
+[183B] {#pl.48.183b.2}
 De ipso prolixius dicemus in secunda parte Operum Mercatoris: sufficit impraesentiarum, quod habet Vincentius Lirinensis in Commonitorio (Cap. 16) : Ut uni haeresi suae aditum patefaceret, cunctarum haereseon blasphemias insectabatur. Id enim facit ad intelligendum, quo consilio versipellis haereticus, et in Pelagianos inveheretur, licet in amicitiam receptos; et qua mente impulerit Theodosium imperatorem, ad sanctionem adversus omnes haereticos, impurasque personas, edendam (Cod. Theod. leg. 65 de Haeret., et de Lenonib. lib. II) .
 Animadverte, lector, si animus tibi fuerit has leges consulere, inter haereticos, qui suo singuli appellantur nomine, notari praesertim Apollinaristas et Manichaeos: sileri omnino de Pelagianis, quos tamen oportuerat praecipue nominari in sanctione, quae vetera statuta renovaret, quippe qui, et ab Attico damnati fuerant, et auctoritate imperiali expulsi urbe regia, et a Sisinnio, cujus fidem post Attici obitum tentaverant, rejecti. Sed Nestorius favebat Pelagianis, et jam tum cogitabat animo de facienda catholicis invidia, quasi de incarnatione Verbi sentirent cum Apollinari; de gratia et libero arbitrio cum Manichaeis. Quamvis brevissima sit, multa nihilominus, vel dubia confirmat, vel obscura illustrat, vel incognita docet. Dubium erat, quam civitatem Julianus rexerit; Eclanensem asserit: quot Patres oecumenicam synodum conflaverint, ducentos septuaginta quatuor numerat: in quo Nestorius cum Pelagianis senserit: negat de peccato originali consensisse: obscurum fuit hactenus, quod de Nestorio Coelestinus Cassianusque scripto tradiderunt; hinc lucem accipit: ignotum fuerat, quid Coelestio factum post damnationem, ubi terrarum versatus sit; ubi et Julianus cum episcopis depositis: ignotum pariter quanta foret Nestorium inter et Coelestium necessitudo: ignotum denique, Nestorium adversus Pelagianos tractatus habuisse in Ecclesia sua, et eosdem haereticos bis damnatos ab Ephesina synodo. Haec omnia nunc primum docet.--Hic necessario monendus est lector hunc titulum a nobis additum esse, quia inscriptio sequentis operis deerat in antiquis exemplaribus.[BALUZ.] Idipsum paulo post repetit Mercator: Contra quorum, inquit, distortas sententias, praeter propriam impietatem, quae illum ad damnationem usque perduxit, rectissime sentiebat et docebat. Mercatori consentit Coelestinus, qui post verba mox allata, pergit in hunc modum: Qui tecum faciunt, qui sunt haec negando damnati? Numquam sine suspicione ea quae sibi sunt adversa conveniunt. Ejicerentur denique si tibi quoque similiter displicerent. Episcopis nimirum exauctoratis, Persidio, Marcellino, Floro, Orontio, Fabio, etc., quorum fit mentio, partim in epistolis duabus Nestorii ad Coelestinum, partim in actis Ephesinis. Porro Florus ille est, ad quem Julianus scripsit postremum opus suum, adversus librum secundum Augustini de Nupt. et Concup. quemadmodum primum opus, quo primum Augustini librum de Nupt. et Concup. impugnabat, Turbantio dicaverat. Mercator: An decepti sunt, inquit, qui te sibi paraverunt (Lib. Subnot. cap. 6) defensorem? Et certe Julianus lib. I ad Turbantium, se cum Davide contulit, pro causa Dei pugnante: Augustinum cum Goliath, giganteae immanitatis portento. Locum Augustini in notis ad Subnot. attulimus. Julianus cum aliis damnatus fuerat ante annos fere duodecim, propterea quod conventus detrectaret, cum universa Ecclesia per totum orbem, Pelagium Coelestiumque damnare. Verba sunt Mercatoris. At depositionis sententia mandata fuerat exsecutioni a Coelestino, ante annos fere quinque aut sex, nempe post edictum Valentiniani III. Vide quae dicta sunt in notis ad cap. 3 Commonitorii de imperialibus edictis, et eorum tempore. Vide item, quae fuse prosecuti sumus in dissert. de auctoribus et defensoribus haeresis Pelagianae. Hinc illa Coelestini Nestorio rescribentis exprobratio, quam paulo antea retulimus. Hinc verba Cassiani (Lib. I de Incarn.) : Intercessionibus suis Pelagianistarum querelas fovet, et scriptis suis causas illorum asserit, quod subtiliter his vel, ut verius dicam, subdote patrocinatur; et consanguineae sibi improbitati improbo suffragatur affectu: sciens scilicet ejusdem se esse sensus, ejusdem spiritus; et ideo dolens, cognatam sibi haeresim ab Ecclesia esse disjunctam, etc. Intercessionum nomine significat litteras Nestorii pro Pelagianis, quorum consanguineam dixit seu cognatam Nestorianae haeresim; non qua Coelestiani negarent peccatum originale, de quo forte bene sentiebat Nestorius; sed qua Pelagianistae asserebant, gratiam dari pro meritis, ut constat, tum ex praecedentibus Cassiani verbis, tum ex istis apud Mercatorem, praeter propriam impietatem, etc., tum denique ex epitaphio Nestorianae haeresis apud Prosperum. Hac de quaestione prolixe dicturi sumus in secunda parte operum Mercatoris. Nuper in Notis ad Vincentium Lirinensem pag. 451 observatum est varias esse veterum opiniones de numero episcoporum qui priori synodo Ephesinae adversus Nestorium habitae interfuerunt, illam autem videri veriorem quae ducentos aut circiter fuisse docet. Contra Marius Mercator et isthic et infra pag. 132 eorum numerum profert multo longius, episcopos istius synodi scribens fuisse ducentos septuaginta quatuor aut quinque. Hanc sententiam ut veram amplexus est Garnerius: et ut eam confirmet, utitur lectione veteris codicis Graeci relata a Labbeo in tomo tertio Conciliorum pag. 573, ὑπὲρ τούς διακοσίους, ὡσεὶ τριακοσίους ἥττω ἢ πλείω: quem locum sic vertit idem Garnerius: Sumus hic congregati episcopi ultra ducentos, fere plus minus trecenti. Sumptus est autem ex epistola Cyrilli Alexandrini ad clerum populumque Alexandrinum, in qua sic reposuerunt editores Romani: ἦμεν δὲ οἱ συνελθόντες ἐπίσκοποι ὡσεί διακόσιοι ἥττους ἢ πλείους, id est: Episcopi autem qui convenimus, ducenti circiter eramus, plus minus. Quia vero dissimulare neque poterant neque volebant viri doctissimi editum a Commelino fuisseὑπὲρ τοὺς διακοσίους, omissis vocibus ἥττους ἢ πλείους, eam lectionem posuerunt in margine, bonam fidem suam in hoc testati. Destinatum porro fuit Labbeo retinere varias lectiones marginales superiorum editionum; ex eoque factum est incuria typographorum ut lectio marginalis Romanorum, quae est Commelini, conjuncta sit cum ea quam Labbeus protulit ex codice veteri bibliothecae Seguierianae; sicque formatum est illud monstrum lectionis. Hinc ergo deceptus Garnerius, tum in remotam a vulgari opinione sententiam adductus auctoritate Mercatoris, insuperhabitis ac dissimulatis testimoniis Cyrilli et Episcoporum synodi Ephesinae, quibus, ut ait Baronius de hac ipsa re agens, magis standum esse nemo non dixerit, testimoniis inquam episcoporum synodi Ephesinae, quae manifeste docent episcopos qui ei interfuerunt non fuisse ultra ducentos octodecim, insuperhabitis ac dissimulatis, contendit episcopos ejusdem synodi fuisse fere trecentos contra fidem omnium saeculorum. Scio lectionem illam cui innititur Garnerius reperiri ex parte in duobus codicibus Graecis bibliothecae regiae, in quibus pro ὑπὲρ τοὺς διακοσίους, quae est editio Commelini, aut ὡσεὶ διακόσιοι ἥττους ἢ πλείους, quo modo edidere Romani, scriptum est ὡσεὶ διακόσιοι ἥττους ἢ πλείους. Nihilo tamen minus arbitror illam lectionem esse falsam, quia repugnat omni retro antiquitati, ut Garnerius ipse fatetur, et quia adversatur etiam codicibus Graecis quibus usi sunt Commelinus et editores Romani. Inducta autem est ab iis qui ea exemplaria concilii Ephesini viderant, in quibus episcoporum numerus excreverat usque ad trecentos aut circiter, iis nimirum similia quae in manus Mercatoris venere. Ridicula porro est lectio marginalis quam in editionem Labbeanam intulit incuria typographorum conjungentium lectionem Commelinianam cum nova a Labbeo prolata. Quid enim magis ridiculum censeri potest quam inducere Cyrillum scribentem episcopos in hac synodo fuisse supra ducentos, id est, fere trecentos plus minus? Nam qui dicit supra ducentos, dicit omnino fere ducentos, ita ut numerus ille non possit multum supergredi numerum ducentorum; sicut Plinius lib. XIV, cap. 4, dicens vina quae facta fuerant L. Opimio Consule natali Urbis 634 durare adhuc ducentis fere annis, noluit dicere ea durare trecentis fere cum ab anno 634 conditae urbis Romae usque ad mortem Vespasiani, sub quo scribebat Plinius, intercedant tantum anni 199 ut cuivis notum est. Eodem modo qui dicit fere trecenti plus minus, longe post se relinquit numerum ducentesimum, quem certum est comprehendi in trecentesimo. Itaque ut ad id revertamur unde necessario digressi sumus ad inquirendam veritatem, episcopos synodi Ephesinae fuisse ducentos tantum aut circiter hinc etiam probari potest quod, ut testatur Baronius, in collectione Cresconiana bibliothecae Vaticanae nominantur et numerantur episcopi qui Ephesinae synodo interfuerunt centum nonaginta, et quod idem numerus reperitur in Graeco codice bibliothecae regiae a nobis laudato in pagina 508 tomi primi novae collectionis Conciliorum. Adde quod Marius Mercator cum descripsisset nomina episcoporum qui sententiam damnationis tulerunt adversus Nestorium, ea colligens in pagina 218, ait CXCIII fuisse episcopos qui interfuerunt synodo contra Nestorium, qui tamen CXC tantum illic reperiuntur. Ex quibus omnibus colligas, ut initio dicebamus, illam sententiam esse veriorem quae putat episcopos Ephesini concilii fuisse ducentos aut circiter. [BALUZ.] Coelestiani non semel damnati sunt in concilio Ephesiensi: nam praeter epistolam synodicam ad Coelestinum, in qua continetur ipsorum damnatio, lecta sunt in coetu Patrum, et approbata S. Coelestini acta, atque adversus quoscumque Nestorianis faventes, editi canones. Id est, docentem in Ecclesia. Unde Vincentius Lirinensis (Commonit. cap. 40) : Quorum beatorum Patrum sanctum catholicumque consensum, ne quis sibi temere forte contemnendum arbitretur, ait in I ad Corinthios (XII, 28) Apostolus: Et quosdam quidem posuit Deus in Ecclesia, primum Apostolos, quorum ipse unus erat; secundo prophetas, qualem in Actibus Apostolorum legimus Agabum; tertio doctores, qui tractatores nunc appellantur, quos hic idem Apostolus etiam prophetas interdum nuncupat, eo quod per eos prophetarum mysteria populis aperiantur. Hos ergo in Ecclesia Dei divinitus per tempora et loca dispensatos, quisquis in sensu catholici dogmatis unum aliquid in Christo sentientes contempserit, non hominem contemnit, sed Deum. Utinam id legerent, qui doctoribus scholasticis calumniantur.
 
 
-[0187B] {#pl.48.0187b}
+[187B] {#pl.48.187b}
 Inde apparet, sermonem hunc habitum fuisse a Nestorio, non tantum ante depositionem, quod nemo jure inficiatus fuerit: sed etiam anno episcopatus secundo, et eo quidem tempore, quo necdum Pelagiani fuerant ejecti ex urbe regia: siquidem et illi interfuere dicenti in Ecclesia. et Nestorius jam multis, frequentibusque angorum imbribus inundatum se fuisse, praefando testatur, et imminebat baptismi solemnitas, ut traditur num. 12, id est, in Quadragesima. Cum ergo Socrates scribat (Lib. VII cap. 29) , Nestorium, maxima omnium laetitia et gratulatione, ordinatum fuisse ann. 428, IV idus Aprilis, hoc est, die octava; cumque anno illo Pascha inciderit in diem 27 Pharmuti, quod docet Cyrillus (Homil. paschali 5) , id est, in diem 22 Aprilis, quae decima tertia fuit ab ordinatione Nestorii, fatendum est hunc sermonem habitum non fuisse ann. 428, quo Nestorius ante Pascha non mergebatur magnis angorum imbribus, sed magna potius omnium gratulatione fruebatur.
 
 
-[0187C] {#pl.48.0187c}
+[187C] {#pl.48.187c}
 Neque vero rejici potest in ann. 430, quandoquidem Pelagiani, qui Nestorium in Ecclesia tractantem audierunt, statim post oblatum imperatori a Mercatore Commonitorium, urbe Constantinopolitana expulsi sunt: oblatum vero est Commonitorium anno 429 ( Merc. in titulo Commonitorii ).
 Hanc opinionem confirmat, non tantum ratio temporum jam explicata, sed etiam consuetudo Ecclesiae, qua solebant catechumeni, initio Quadragesimae nomen dare, ut inter competentes censerentur, quemadmodum ex concilio Laodiceno colligere est. Immo et argumentum petitum ex litteris, sive quas Nestorius ad S. Coelestinum dedit ann. 429 in causa Pelagianorum, sive quas sanctus Coelestinus ad Nestorium rescripsit III idus Aug. ann. 430. Serius enim respondit, causasque morae initio litterarum adducit; et tamen inter respondendum perinde Pelagianorum meminit ac si vel adhuc reipsa Constantinopoli existerent, vel saltem nondum sciret ejectos. Cum igitur Pelagiani Constantinopoli sint ejecti, aut exeunte ann. 429, aut ineunte ann. 430, ut conficitur ex Mercatore, consequens est ut sermo coram Pelagianis in Ecclesia Constantinopolitana anno secundo Nestorii habitus sit.
 
 
-[0188A] {#pl.48.0188a}
+[188A] {#pl.48.188a.2}
 Sed quo mense vel qua die? non nemo conjicere posset habitum ἐν τῶ Ε ὐαγγελισμῶ τῆς ἁγίας Παρθένου, id est, die Annuntiantae Virginis, quae 25 Martii. Primum propter haec Nestorii verba: Vos video in divinis rebus extentos hanc capere voluntatem, quae in tot festivitatum circuitu non obtorpescat, quarum omnium origo Dominicae bonitatis adventus est. Nam illo maxime festo celebratur Dominicae bonitatis adventus. Deinde totus fere sermo positus est, partim in explicanda salutatione angelica, partim in conferendis beatae Virginis et Evae partubus. Denique dies Annuntiationis recte convenit cum tempore quo vicina diceretur baptismi solemnitas. Paschate siquidem incidente in diem 7 Aprilis, ut constat ex S. Cyrillo (Homil. 17 paschali) , certe a festo Annuntiationis ad magnum sabbatum, quo celebrabatur baptismus, duodecim tantum dies intercessissent.
 
 
-[0188B] {#pl.48.0188b}
+[188B] {#pl.48.188b}
 Verum duo ancipitem facere possunt hanc conjecturam: alterum est canon primus decimae synodi Toletanae jubentis ut festivitas Matris Dei, quae Incarnatio seu Annuntiatio est, tota Hispania celebraretur XV kal. Januar., id est, diebus octo ante Nativitatem Domini: Quod tamen, inquit, nec sine exemplo decedentis moris, qui per diversas mundi partes dignoscitur observari, videtur institui. In multis namque Ecclesiis a nobis et spatio remotis et terris, hic mos agnoscitur retineri. Quae enim Ecclesiae remotae spatio, praeter Orientales? Quandoquidem et Africanae, et Gallicanae, et Italicae Annuntiationis memoriam recolebant die 25 Martii, ut ex Chrysologo aliisque colligitur. Et vero vix ullus veterum qui ante sextum saeculum vixerit, aperte loquitur de tempore quo festumΕ ὐαγγελισμοῦ in Constantinopolitana Ecclesia agebatur, tum quia prioribus illis temporibus Annuntiatio forte nondum censebatur inter ἑωρτὰς κυριακὰς, quibus habebantur solemnes seu panegyricae orationes; tum quia majores olim non pro eodem sumebant, quod nunc aliqui solent, Ε ὐαγγελισμὸν definita quadam die contigisse, et annua festivitate recoli. Unde Baronius ( In Martyr. ad diem 25 Mart. ), cum affirmaret ab Augustino asseri (Lib. IV de Trin. c. 5) Annuntiationem, secundum traditionem majorum, VIII kal. Apulis celebrari, amplius quiddam profecto dixit quam Augustinus significet. Nam eo loci nihil aliud scribit, quam a veteribus tradi ea die factam, angelo nuntiante, Incarnationem
 
 
-[0189B] {#pl.48.0189b}
+[189B] {#pl.48.189b}
 Scio tribui Gregorio Thaumaturgo haec verba (Orat. 1 de Annuntiatione, interprete Combefio) : Hodie divinas laudes laeto personant modulatu angelorum chori, ac Christi adventus splendor fidelibus illucescit. Hodie laetum nobis ver Christus sol justitiae claro nos lumine collustravit, etc. Quibus Annuntiatio videtur verno tempore collocari.
 Scio et ista Chrysostomi aut esse, aut saltem dici ( Apud Combefium in Biblioth, concionat.): Ubi post frigidam hiemem verni temporis calidior tempestas illuxerit, terra pariter virentem producit herbam, etc. Age ergo quando et nobis coeleste ver Christus ex virginali exortum utero, etc.
 Verum nec Bellarminus tres Thaumaturgi orationes in Annuntiationem indubitatas censet, cum multum discrepent a genuinis operibus; nec Savilius citatum Chrysostomi sermonem inter certos recenset.
 Scio denique Anastasium Antiochenum episcopum, qui et Sinaita dicitur (Serm. 1 in Annuntiat.) , aperte loqui de die 25 Martii, quemadmodum et Leonem imperatorem de verna tempestate; sed uterque posterioribus illis temporibus vixit, de quibus vix ulla est quaestio: agimus vero de prioribus et Nestorii sedem antecedentibus.
 
 
-[0189C] {#pl.48.0189c}
+[189C] {#pl.48.189c}
 Alterum istud conjecturam dubiam facit. Cum hic sermo Nestorii totus sit de capite III Genesis, in quo sententia Dei in Evam peccatricem continetur, habitus videri debet initio Quadragesimae; quo tempore nimirum de initio Genesis tractatus fiebant in Ecclesia, ut colligimus ex homiliis Chrysostomi aliorumque Patrum Graecorum. Nam homilia prima in Genesim ita inscribitur: λόγος παραινετικὸς εἰς τὴν εἴσοδον τῆς ἁγίας τεσσαρακοστῆς. Inscribitur et homilia quae prima sequitur septuagesimam septimam in Genesim:ἐν ἀρχῆ τῆς τεσσαρακοστῆς εἰς τὸ ἐν ἀρχῆ ἐποίησεν ὁ Θεὸς τὸν οὐρανόν, etc. Inscribuntur et quae solent apud alios reperiri, in Adam.
 Etsi haec difficultatem facere possunt, dubitationemque aliquam, opinari tamen par est eodem tempore celebratum olim Ε ὐαγγελισμὸν Constantinopoli, quo consequentibus saeculis; cum nulla mutationis facta sit a veteribus mentio, et plura, nec levia, argumenta in hanc opinionem inducant. Primum intellige, non simpliciter inter omnes, sed ex iis quos Nestorius de peccato originali dixit; nam omnium omnino primus fuit decantatus ille quo imperatorem Theodosium incendit ad omnes haereses profligandas, adhibitis verbis quae non perinde accepta sunt ab omnibus auditoribus (quamquam laudabilia forte videri poterant, sin minus ab homine adhuc hospite atque invidioso prolata fuissent). Audiendus Socrates (Lib. VII cap. 29) : Nestorius, quamquam a plerisque ob temperantium laude et praedicatione efferebatur, tamen quales praeterea ejus mores fuerint, primus illius doctrinae exorsus prudentibus viris satis demonstravit. Nam simul ac episcopus IV idus Aprilis ordinatus fuit, Felice et Tauro coss., extemplo cum orationem apud imperatorem haberet, hanc sententiam, quae multis in ore est, coram universo populo protulit: Mihi, o imperator, terram haereticis tu purgatam tribue, et ego tibi coelum retribuam. Tu mihi in profligandis haereticis subveni, et ego tibi in profligandis Persis subveniam. Haec verba, quamvis illi, quibus odio habebantur haeretici, lubentes audiverint, tamen his qui ex oratione noverunt de interiore mentis cogitatione conjecturam facere, neque ejus animi levitas, neque iracundia, neque praeterea inanis gloriae aviditas (praesertim cum ne minima quidem mora interposita ejusmodi voces tam temere profunderet) obscura esse potuit. Antequam tractatibus Nestorii annotandis manum admoveat non minus pietate quam eruditione commendandus Jesuita, haecce pauca praefatur: « Neque juvat, neque fas videtur hominis haeretici sermonem aliis illustrare notis quam quibus vel historia temporum vel Ecclesiae consuetudo, si qua tangitur a Nestorio, patescat magis: dogmata enim ne pura quidem, ut hic sunt aliqua, ab impuro fonte haurire velim cum purissimi apud alios Patres aperti sint. » [EDIT.]
 
 
-[0189D] {#pl.48.0189d}
+[189D] {#pl.48.189d}
 16 Cum hic sermo dictus sit ann. 429, initio Quadragesimae, antequam a Proclo panegyrica oratio de Virgine Deipara fieret, Nestorius eos videtur angores tunc passus, quos Cyrillus ad Coelestinum scribens memorat (Part. I conc. Ephes. cap. 14) : Erat episcopus quidam Dorotheus nomine, Constantinopoli eadem quae Nestorius sapiens et sentiens, vir quaestus causa adulationi impense deditus, linguaque ad temeritatem usque, ut scriptum est, promptus. Hic dum frequens esset in ecclesia populus, reverendissimo Nestorio in cathedra Constantinopolitanae ecclesiae sedente, surrexit, et magna elataque voce inclamare ausus est: SI QUIS MARIAM DEIPARAM DIXERIT, ANATHEMA SIT. Mox ingens universi populi clamor et discessio consecuta est, nolebant enim diutius cum eis communionem habere, qui tali mente talique sensu praediti essent. Quin et hoc ipso quoque tempore plebs Constantinopolitana (levibus quibusdam vanisque hominibus, et iis qui ipsi adulantur dumtaxat exceptis) a synaxi abstinet; abstinent ab eadem omnia pene monasteria, eorumque archimandritae; abstinet et magna quoque pars senatus, verentes ne ipsomet et illis quoque quos Antiochia discedens inde secum abduxerat, quidvis perversum evomentibus, aliquod in fide detrimentum accipiant.
 
 
-[0190B] {#pl.48.0190b}
+[190B] {#pl.48.190b}
 Quin et Eusebius, etsi tunc temporis laicus tantum causas ageret, ausus est tamen publicam adversus urbis regiae episcopum contestationem proponere in hanc formam (Part. I conc. Ephes. cap. 13) : Quicumque schedam hanc accepturi sunt, eos per sacrosanctam Trinitatem adjuro obtestorque ut eamdem episcopis, presbyteris, diaconis, lectoribus nec non et laicis quoque Constantinopoli habitantibus ostendant, ejusque exemplum, ad evidentem haeretici Nestorii confusionem, iisdem impertiantur, ut qui eadem prorsus sentiat, quae Paulus Samosatenus ante 160 annos, a catholicis episcopis anathemate condemnatus.
 
 
-[0190C] {#pl.48.0190c}
+[190C] {#pl.48.190c}
 Accedat factum simplicis illius monachi, cujus meminit Basilius diaconus et archimandrita in supplicatione oblata imperator (Ibid. cap. 30) : Denique simplex quidam monachus, zelo vehementi instigatus in medium ecclesiae progressus, cum synaxis celebraretur, impietatis praeconem, quod haereticus esset, ab ingressu prohibere conatus est; sed hunc ille caesum magnificis praesidibus tradidit, flagrisque denuo dissectum et publice caesum, praecone non absque clamore praeeunte, in exsilium expulit, etc. Haec enim mirum quantum afficiebant animum hominis, cujusmodi depingitur ab eodem Basilio, his quasi coloribus: Nestorius comminationibus, insectationibus, exsiliis, callidis pravisque machinationibus perterrefacere molitur; et quo suam insaniam suamque impietatem confirmatiorem reddat, quaecumque excogitari possunt, sine discrimine aggreditur. Non Deum timet; nullum hominem veretur; nullum episcopum veneratur; nullum sacerdotem, aut clericum, aut sanctum monachum, aut religiosum laicum honorat; nullam poenam iniquis decretam formidat; nullam denique legem ministrorum irae divinae in ejus provocatores: sed superbia, qua omnes parvi pendit, elatus, pecuniisque et corruptorum quorumdam hominum potentia fretus, et, ut libere quod res est dicamus, vestra quoque dominatione fretus haec facit, etc. Haec et alia, ut solitus erat, desumpsit ex Chrysostomo, cujus sunt haec verba ( Homil. de S. Philog.): Appetit festum omnium festorum maxime venerandum, tremenaumque: quod si quis appellet omnium festorum metropolim, haudquaquam aberret: quod autem hoc est, Christi secundum carnem γένησις, ab hoc enim festum Epiphaniorum, ac sacrum Pascha, Ascensio et Pentecoste originem ac fundamentum ducunt. Nisi enim secundum carnem natus esset Christus, nequaquam baptizatus esset, nam id est festum Theophaniorum; nequaquam fuisset crucifixus, nam hoc est festum Paschae; nequaquam misisset Spiritum sanctum, quod est festum Pentecostes. Itaque ab hoc, ceu fonte quopiam diversi orti fluvii, nata sunt nobis haec festa, etc.
 
 
-[0191C] {#pl.48.0191c}
+[191C] {#pl.48.191c.2}
 Locus iste Geneseos cum aliis quae pertinent ad poenam peccati primorum parentum, a Juliano simul et Augustino agitatur, illo auctoritatem Scripturae declinante, isto graviter urgente.
 Julianus. Non est dictum ad mulierem: Orientur in te dolores, aut generabo tibi gemitus, ut post culpam sensus eorum institui viderentur; sed: Multiplicans multiplicabo tristitias tuas; quo ostendit jam esse in naturali ratione, quod se in peccatrice persona, non condere, sed multiplicare, promittit; numquam enim multiplicantur nisi exstantia. Hoc itaque ordine gemitus parturitionum, qui secundum naturam fuerat, ita in hominum corporibus, sicut in pecoribus, institutus, non conditur in Eva, sed crescit, ut peculiari granditate excitatorum affligeretur angorum, etc.
 
 
-[0191D] {#pl.48.0191d}
+[191D] {#pl.48.191d}
 Contra Augustinus: Dolorem pariendi poenam dicimus esse peccati, scimus enim hoc Deum sine ulla ambiguitate dixisse; nec dixisse, nisi praevaricatrici sui mandati; nec ob aliud dixisse, nisi quia irascebatur, suum praevaricatum esse mandatum (Lib. VI Oper. Imperf. cap. 26) .
 Nestorius poterat propter haec verba videri catholicus, nisi constaret aliunde solitum fuisse sententiis in speciem orthodoxis haeresim dissimulare: habentur enim eadem fere in concilio Ephesino, et apud Mercatorem, nec ipsa quasi catholico sensu dicta, cum Patres, tum Mercator acceperunt. Dixerat Nestorius: Ut sciatis quanta esset conjunctio divinitatis, cum etiam caro Dominica in infante cerneretur; erat enim idem infans, et infantis Dominus. Laudastis vocem, sed nolite eam parum curiose laudare; non dixi enim, quod idem erat infans et infantis habitator. Flavianus tamen Philippensium episcopus, cui Patres assensi sunt, his et aliis similibus auditis, cum recitarentur a notario dixit: Horrenda ac blasphema sunt Nestorii dicta, neque aures nostrae hisce amplius inquinari ferunt.
 
 
-[0192C] {#pl.48.0192c}
+[192C] {#pl.48.192c}
 Unde Mercator: Quis etiam, inquit ( In contradict. 12 anathematismi Nestoriani), hoc ejus aliud deliramentum aequo animo ferat, quo ait, Christum Jesum suum ipsius Dominum esse? cujus verba sunt ista: « Hoc autem dico ut noveritis quam superexcellens et summa quaedam conjunctio existebat, etiam in infante ipso, cum Dominica caro conspiceretur. Erat enim ipse infans et infantis ipsius Dominus. » Quis umquam suus esse Dominus dictus est? Sed hic cum vult et conatur quartam introducere in sancta Trinitate personam atque substantiam, mirae stoliditatis est et impietatis maculis inquinatus. Baluz. rectius habet hunc locum, scilicet: . . . . . . . . . benedictio. Genitrix enim est incrementi providentia. Crescite et multiplicamini, et replete terram. In moeroribus, etc. [EDIT.] Ponit indolorae Baluzius, subnotatque sequentia: « Veteres libri habent in alolore. Sane in Bellovacensi scriptum est indolorie, sed littera i expuncta est antiquitus. Indoloriam reperimus apud Sidonium in praefatione epithalamii Polemio et Araneolae dicti, qui verbum Ciceronis esse ait. Vide ibi Sirmondum et Savaronem. » [EDIT.]
 
 
-[0193C] {#pl.48.0193c}
+[193C] {#pl.48.193c.2}
 Hic me locus admonet dicere nonnihil de pervulgata opinione quorumdam existimantium (Vicecomes lib. I de Antiq. Bapt. Ritibus c. 19 et seqq.) duobus tantum diebus olim in Ecclesia baptismum celebrari potuisse, Paschate nimirum et Pentecoste; caeteris interdictum, nisi necessitas urgeret. Fateor hunc morem in Ecclesia Occidentali, saltem cismarina, obtinuisse; nec obtinuisse tantum, sed etiam legibus sancitum; et contendo in Ecclesia Orientali, praesertim Constantinopoli, aliter rem se habuisse, tresque exstitisse baptismi dies solemnes, festum luminum, quae Epiphania, Pascha et Pentecosten.
 Id colligo primum ex oratione, quam Nazianzenus habuit postridie lumina (Orat. 40) , quaque in eos qui ex uno solemni die in alterum baptizari differebant, vehementer invectus est: Hoc et illud causaris, inquit, atque excusas excusationes in peccatis, luminum diem exspecto, Paschatis festum pluris facio, Pentecosten exspectabo. Cum Christo baptizari praestat, cum Christo in resurrectionis die ad vitam redire Spiritus adventum honorare. Quid postea? Veniet vitae finis in die quam non exspectas, et in hora quam ignoras, etc. Juvat consulere Nicetam ad hunc locum.
 
 
-[0193D] {#pl.48.0193d}
+[193D] {#pl.48.193d}
 Si quis vero cum Pamelio putet ( In notas ad lib. Tertull. de Baptismo ), diem luminum fuisse ὑπαπάντην, quam nos Purificationem Virginis vocamus, quando proceditur cum candelis, legat ille initium orationis laudatae, eamque conferat cum praecedente (Orat. 89) , quae inscribitur In sacra lumina; attendatque ad haec verba sub finem, Christus illuminatur, simul illustremur. Christus baptizatur, simul descendamus, ut simul ascendamus, et caetera quae ὑπαπάντη minime, baptismo Christi maxime conveniunt, opinionemque deponet.
 
 
-[0194C] {#pl.48.0194c}
+[194C] {#pl.48.194c.2}
 Colligo deinde ex oratione 39 jam laudata, cujus initium est: Sanctus luminum dies, ad quem pervenimus, quemque hodie divino beneficio celebravimus, pro principio quidem Christi mei, hoc est, verae lucis omnem hominem in mundum venientem illuminantis, baptismum habet; meam quoque purgationem operatur. Quocirca divinam vocem audite: Ego sum lux mundi (Joan. VIII, 12) ; et proinde accedite, illuminamini. Tempus regenerationis, desuper gignamur, etc.
 
 
-[0194D] {#pl.48.0194d}
+[194D] {#pl.48.194d}
 Colligo tertio, partim ex Prato spirituali (Cap. 214) , ubi fit mentio solemnis baptismi in Epiphaniis celebrati, et miraculo quotannis divinitus comprobati; tum ex tetrastichis iambicis Damasceni in Epiphaniam, quibus prolixissima fit mentio baptismi hoc die fieri soliti.
 Colligo quarto ex eo quod inter Graecos canones nullus reperiatur, quod sciam, qui duos tantum dies baptismo tribuat; unde vix non opinor variam fuisse variis in Ecclesiis particularibus consuetudinem: nam Basilius ( Serm. exhort. ad bapt. ) tradere videtur non admodum obscure in sua Cappadocia duos tantum dies servatos fuisse. Certe in Thessalia in solo Paschate fas erat baptizare, quod a Socrate (Lib. V cap. 21) et Nicephoro (Lib. XII cap. 34) , velut abnorme quiddam et multorum saluti noxium, reprehensum est. Colligo quinto ex eo pariter quod omnes canones a vicecomite tam diligenter conquisiti, ut duobus tantum diebus conferri baptismum potuisse probaretur, ad solam Occidentis Ecclesiam pertineant; nec eam quidem totam, sed tantum cismarinam, ut quisque facile intelligat, si modo vel consuluerit collectionem Crescontanam, in qua sunt decreta Siricii ad Himmerium Tarraconensem, Leonis ad episcopos Siciliae atque Campaniae, et Gelasii ad episcopos Lucaniae; vel ea perpenderit quae referuntur, tum ab aliis pontificibus praescripta, tum a conciliis Gerundensi (Cap. 4) , Toletano XVII (Cap. 2) , Parisiensi II (Lib. I cap. 33) , Meldensi (Cap. 44) , Triburiensi (Cap. 12) , Moguntino sub Rabano (Cap. 3) , et aliis.
 
 
-[0195B] {#pl.48.0195b}
+[195B] {#pl.48.195b}
 Colligo denique ex ipsis sanctorum Siricii et Leonis epistolis, quibus cum prohibere voluerint ne mos Graecorum in Sicilia aliisque vicinis Italiae regionibus gliscens, latius serperet; immo ne alter, longe corruptior, induceretur, quo nonnulli ipsis quoque apostolorum martyrumque natalitiis solemnem promiscuae multitudinis baptismum celebrarent, agnoscunt procul dubio aliud apud Graecos quam apud Latinos in usu fuisse.
 Quod vero cum duobus tantum diebus baptizatum fuisse solemni ritu in Ecclesia Occidentali diceretur, excepta est cismarina. Id factum propter Africanam Ecclesiam, in qua aliud aliis temporibus observatum videtur, non tantum in diversis provinciis, sed in ipsa quoque Ecclesia Carthaginensi. Tertullianus enim (Lib. de Bapt. cap. 19) Paschatis tantum et Pentecostes meminit, cum recenset baptismi dies, immo reliquos excludit his verbis: Caeterum omnis dies Domini est, omnis hora, omne tempus habile baptismo. Si de solemnitate interest, de gratia nihil refert. At Victor Uticensis (Lib. II de Persecut. Vandalica) narrat ingens miraculum in baptismo Epiphaniorum contigisse, quippe caecum revelatione divina monitum ut illa die ad Eugenium Carthaginensem pergeret. Et episcopus postquam fontem quo baptizarentur accedentes ad fidem benedixisset, oculos a natura clausos contingeret, atque aqua ablutos aperiret: quod perinde accidit atque revelatum fuerat, universis, qui ad solemnem baptismum confluxerant, stupentibus ad tantum miraculum.
 
 
-[0195C] {#pl.48.0195c}
+[195C] {#pl.48.195c}
 Priscis illis temporibus, non statim ab ortu conferebatur baptismus, ut nunc fit; sed diu saepe differebatur, non tantum ab adultis, qui sua sponte accedebant; sed etiam ab infantum parentibus, donec adulti fierent.
 Omnes tamen interim, dum baptismi tempus adveniret, censebantur inter Christianos: adulti quidem, propter catechumenorum nomen, quod profitebantur; infantes vero, quia moribus Christianis imbuebantur a fidelibus parentibus.
 
 
-[0195D] {#pl.48.0195d}
+[195D] {#pl.48.195d}
 Causa non improbabilis differendi, quoties periculum mortis non imminebat, fuit haec una pro infantibus, ut Christi jugum subirent volentes, illudque postea tanto religiosius ferrent, quanto prudentius elegissent. Ecclesia tamen posterioribus temporibus vetuit, ne ultra constitutum tempus mora fieret: quae provida fuit erga infantes pietas, ne propter moram inciderent in periculum salutis.
 Ex adultis aliqui, quorum erat in speciem tolerabilior ratio, ad ipsum quoque mortis periculum differebant, ut baptismo, quem intelligebant ab omni reatu purgare, inter moriendum suscepto, securiores salutis ex hac vita migrarent. Differebant alii ut liberius interea peccarent, soluti nimirum legibus, tum religionis, quae sanctorum vitam praescribit; tum Christiani conjugii, cujus sanctitas violata severius vindicabatur; tum poenitentiae de peccatis post baptismum admissis, quae, ut ferebant tempora, durior et erat et videbatur hominibus non admodum piis.
 
 
-[0196A] {#pl.48.0196a}
+[196A] {#pl.48.196a}
 Nonnulli, fateor, ipsis quoque suadentibus Patribus, se quodam velut tirocinio probabant excolebantque ad sanctimoniam vitae quam in baptismo voverent: sed isti pauci fuerunt prae aliis illis quos, propter indignitatem facti, vehementibus saepe orationibus insectati sunt Patres, sed imprimis Basilius Magnus, Gregorius Nazianzenus, Gregorius Nyssenus, Chrysostomus, aliique plures, quorum tam consona est oratio, ut non temere quispiam conjecerit consequentes ex prioribus ea mutuatos quae attulerunt.
 
 
-[0196B] {#pl.48.0196b}
+[196B] {#pl.48.196b}
 Ex hoc etiam loco intelligimus, in more positum primis temporibus, corpus et sanguinem Christi recens baptizatis praebere: ut quemadmodum sacramento fidei in Ecclesiae membra adoptati fuerant, ita sacramento charitatis sanctissime colligarentur inter se, et quasi adunarentur, ut loquitur Augustinus.
 Quae super ea re dixit Nestorius, traditione accepit a majoribus, hanc enim consuetudinem testantur Dionysius (Lib. de Eccles. Hier. cap. 2) , Gregorius Nazianzenus (Orat. 40) , Chrysostomus (Homil. 20, ad illuminand.) , etc.
 Graecis consentiunt Latini, Tertullianus (Lib. de Pudic. cap. 9, et lib. de Bapt. c. 19) , Ambrosius (Lib. IV. de Sacram. cap. 2, et lib. de iis qui myster. initian. cap. 8) , Hieronymus ( Adver. Lucifer. ).
 
 
-[0196C] {#pl.48.0196c}
+[196C] {#pl.48.196c}
 Neque vero soli adulti, sed infantes quoque recentes a baptismo initiabantur sacris mysteriis: hoc tamen discrimine, quod illi sub utraque specie, hi sub sola vini communicabant.
 De communione infantium in baptismo superfluum est afferre testimonia Patrum Graecorum, cum Orientalis Ecclesia hunc morem a majoribus acceptum etiamnum servet, ut videre est apud Jeremiam Constantinopolitanum.
 E Latinis testis est Gregorius Magnus in Sacramentario, Ordo Romanus, Auselmus, vel quisquis est alius auctor Commentariorum in Lucam, Hugo Victorinus, etc. In Sacramentario Gregorii sunt haec verba: Pontifex redit in sacrarium, exspectans, ut cum vestiti fuerint infantes, confirmet eos, qui etiam non prohibentur lactari ante sacram communionem, si necesse fuerit, etc. Eadem habentur in Ordine Romano
 
 
-[0196D] {#pl.48.0196d}
+[196D] {#pl.48.196d}
 Qua autem ratione ministraretur infantibus sacramentum sola specie vini, discere est, partim ex Gregorio Magno et Ordine Romano, partim ex Hugone Victorino: nempe recens baptizatis, priusquam lactis quidquam sumerent, nisi in summa necessitate, suum sacerdos digitum sacro calice intinctum sugendum dabat.
 Vix certo definire possim quo tempore desierit mos iste, quem Victorinus primariam Ecclesiae institutionem vocat, quemque sua aetate, dato pro sanguine Dominico infantibus vino, abrogatum queritur, et revocari optat. Posset aliquid super ea re deprehendi ex veteribus rituum libris, post annum millesimum, quo nondum hic ritus antiquatus fuerat, conscriptis.
 
 
-[0197B] {#pl.48.0197b}
+[197B] {#pl.48.197b.2}
 His verbis Mercator aperte satis testatur se non retulisse integrum sermonem, prout a Nestorio dictus est, quemadmodum nec tres alios sequentes, sed ex singulis ea delibasse quae ad rem suam pertinerent, id est, ad confutandam haeresim Coelestianam, de mortalitate Adami.
 Suspicor ea quae praetermissa sunt, a Nestorio, Chrysostomi, ut erat solitus, exemplum secuto, adversus eos qui baptisma differrent dicta fuisse. Multa procul dubio desunt, eaque spectantia, vel ad formationem hominis e limo terrae, vel saltem ad ejusdem collocationem in paradiso voluptatis, vel etiam ad impositum a Deo mandatum abstinendi ab arbore boni et mali. Horum enim trium mentio fit, non solum cap. III Genes., ante narrationem adductorum animantium ad Adam, sed etiam num. 3 istius sermonis, ubi Nestorius, conversa ad Adamum oratione: Factus es, inquit, ex pulvere, in paradiso habitabas, in abundantia deliciarum degebas, etc.
 
 
-[0197C] {#pl.48.0197c}
+[197C] {#pl.48.197c}
 Gelasius papa post explicatum diaboli superbientis lapsum, conceptamque invidiam erga hominem, quem secundae conditionis imaginem Dei vocat: Iisdem motibus, inquit ( In opusc. cont. Pelag.), aggreditur in securitate degentem, quibus de summis ad ima male confisus ipse deciderat. Hinc illa felicitas paradisi primis hominibus constare non potuit. Hinc illa primae conditionis integritas, dum ita de se fidit, tamquam ipso, qui condiderat, non egeret; nec de perceptis agit gratias, quod nusquam fecisse memoratur; nec de conservandis quae sumpserat, poscit auxilium; nec ad eum etiam pulsata tentatoris accessu, devota concurrit et consulit, suaeque se credit inter prospera voluntati. Facile sine praesidio Creatoris patuit deceptoris insidiis, et in praevaricationem fracta consequenter illiciti, conditionem praefixae mortis invenit, meritoque est competenti subjecta vindictae; quoniam nec de bonis fuerat devota retinendis, nec malum praecaverat antepraedictum, dum per majoris ambitum potestatis, Deum se scilicet fore praesumentis, foveas hostilis persuasionis incurrit; et quae, si suo ordine mansisset grata factori, perpetuum summae commercium deitatis potuisset apprehendere; competenter, sine debito summae divinitati officio, copiosa promissione frustrata, ad divinitatem non potuit pervenire, etc.
 
 
-[0198B] {#pl.48.0198b}
+[198B] {#pl.48.198b.2}
 Locus iste, licet longior, visus est afferendus, partim quia hujus temporis opinionem continet de gratia orationis; partim ut catholica veritas non ore sacrilego Nestorii, sed sanctiore summi Pontificis traderetur. Videtur interposita fuisse historia, tum peccati ab Adamo inobediente commissi, tum latae a Deo sententiae, non tantum in reos ipsos parentes, sed etiam in filios irae naturae exstituros; quam tamen ob sententiam non continuo mortui sunt homines, sed mortales evaserunt, eo quo saepe dixit Augustinus modo.
 
 
-[0198C] {#pl.48.0198c}
+[198C] {#pl.48.198c}
 Post mentionem factam daemonum, diaboli meminit singulari numero, more sanctorum Patrum, qui eo nomine appellare solent unum ex praevaricatoribus angelis, quem Christus (Joan. XII, 31; Luc. XXIII, 53; Marc. I, 13; Matth. XXV, 41) principem hujus mundi, potestatem tenebrarum, et Satanam nominavit, cui et angelis ejus paratum dixit ignem, in quem maledictos ire jubet, cum formam supremi judicii repraesentat.
 Eumdem Augustinus vocat principem impiae civitatis, atque improborum caput; vulgo lucifer dicitur, crediturque tenere in reliquos daemones principatum, sive privilegio antecellentis naturae, sive quadam tyrannide post iniquam aliorum, quos sollicitavit, defectionem.
 
 
-[0198D] {#pl.48.0198d}
+[198D] {#pl.48.198d}
 Creditur et parentes humani generis, collecta in Dei ultoris imaginem rabie, per se tentasse, cum alios soleat ministerio daemonum, ut Patres tradunt. Per se quoque dicitur, prae invidentia in deserto Christum aggressus et in animam Judae immisisse tradendi Domini consilium, etc.
 Ille est, quem specie draconis cum Michaele velut aemulo pugnasse, et a victore alligatum Joannes Apostolus inducit (Apoc. XII, 7) , quemque ait accusatorem fratrum nostrorum ante conspectum Dei nostri die ac nocte (Ibid. 10) , atque hinc diaboli nomen accepit. Notant Patres, statim prolata in serpentem maledictione, qua jussus est terram comedere, dictum homini a Deo: Terra es, et in terram ibis; ut allegoricus verborum istorum sensus indicaretur, homines nempe a diabolo absumi perdique propter peccatum, non animo tantum, sed etiam corpore, quantum Deo permittente licet. Unde Nestorius alios interpretes secutus addit: Et instabat ex hoc generationes hominum morte absumens.
 
 
-[0199B] {#pl.48.0199b}
+[199B] {#pl.48.199b}
 Posset aliquis suspicari suam Nestorium prodidisse hoc in loco haeresim, qua duos in Christo filios, duasque asserebat personas, solo morali nexu conjunctas. Videtur enim humanam personam admittere, qua Christus cernitur et paret, Christumque sola conjunctione cum deitate, Deum dici; qui purus Nestorianismus. Verum potuit dictum illud catholice intelligi, mediatorem scilicet vere esse et hominem, propter indutam a Verbo formam hominis qua nobis appareret; et Deum, propter formam seu naturam Dei formae hominis conjunctam. Credibile tamen est, haeretico sensu vafrum haereticum locutum fuisse.
 
 
-[0199C] {#pl.48.0199c}
+[199C] {#pl.48.199c}
 Proderit tamen hoc in loco nonnulla cum Cyrilli, tum Nestorii dicta explicare, quae sua vel insolentia, vel obscuritate facere possunt negotium. Videretur enim forte cuipiam minus oculato in his rebus, a Cyrillo Nestorius in eo reprehendi, quod ipsamet est catholici dogmatis formula, ac quasi tessera; et a Nestorio vicissim approbari, suumque dici, quod Cyrillus καθολικωτάτως pronuntiat.
 Cyrillus igitur cum Nestorii sententiam exponeret: Caeterum, inquit (Lib. de Rect. Fid. ad Regin. num. 13) , nomen hoc, Christus, quidam nescio quo modo Dei Patris Verbo, etiam seorsum ac per se, hoc est, ut extra carnem positum mente concipitur, convenire asserunt; mox vero in illum quoque similiter illud competere contendunt, qui ex sacra Virgine natus est, prout hic quoque per se separatim subsistere consideratur; postremo ambobus simul, perinde ac uni, congruere tradunt, ratione nimirum conjunctionis, ut ipsi loquuntur, in unam illos personam colligantis. Nam vere illius secundum naturam unionis nulla apud illos habetur ratio, etiamsi unam hanc mysterii hujus viam planam, et ab omni errore tutam propositam habeant, et haec illarum simulata confessio non est sincera, sed atri veneni imposturaeque plena, etc.
 
 
-[0199D] {#pl.48.0199d}
+[199D] {#pl.48.199d}
 Et scribens ad Nestorium (Epist. 2) , cum catholicam sententiam exponeret: Asserimus, ait, Verbum unita sibi secundum hypostasim carne, animata rationali anima, inexplicabili incomprehensibilique modo hominem factum, et hominis filium exstitisse, non per solam voluntatem aut beneplacitum, οὐδὲ ὡς ἐν προσλήψει προσώπου μόνου, etc.
 Nestorius autem rescribens Cyrillo (Part. I conc. Ephes. cap. 9) verbis catholicis videtur locutus. Quia enim, inquit, mortis facturus erat Apostolus mentionem, ne quis hinc Deum Verbum patibile esse colligeret, subjungit nomen hoc, Christus, quod utramque naturam, patibilem, inquam, et impatibilem in unica persona denotat, quo idem nimirum Christus patibilissimus et impatibilis citra periculum concipi queat; illud quidem secundum humanam naturam, hoc vero secundum divinam.
 
 
-[0200B] {#pl.48.0200b}
+[200B] {#pl.48.200b.2}
 Et paulo post (Ibid. num. 2) : In eo autem laudo, quod distinctionem naturarum, secundum divinitatis et humanitatis rationem, harumque in una persona conjunctionem praedicas, quodque Deum Verbum altero ex muliere ortu minime indiguisse affirmas, et quod divinitatem pati non potuisse diserte pronuntias; haec enim revera et orthodoxa, et vanis omnium haereticorum circa Domini naturas opinationibus quam maxime adversa sunt.
 Verum facilis est totius difficultatis solutio, si mod observentur duo: alterum, nomen personae accipi posse, et reipsa nonnumquam accipi a Patribus, sensu, si licet ita loqui, theologico, pro hypostasi naturae rationalis; nonnumquam sensu quasi forensi, pro eo, qui jus habet atque auctoritatem res gerendi; alterum, differre plurimum id quod est, conjungi naturas, vel assumi naturam, ab eo quod est, conjungi personas, vel assumi personam solam: si conjunguntur personae, vel sola persona assumitur, nexus est, ut aiunt, moralis tantum; si vel naturae conjunguntur, vel assumitur natura, intercedit nexus etiam substantialis. Ut autem assumatur alicujus persona, satis est si species ejus induatur, ejusque partes agantur et locus teneatur; sed si natura vere dicenda sit assumi, necesse est accidat, ἕνωσις φυσικὴ καὶ οὐσιώδης.
 
 
-[0200C] {#pl.48.0200c}
+[200C] {#pl.48.200c}
 Nestorius igitur locis antea citatis personae nomen accepit forensi more; quare, licet reipsa conjunctionem naturarum factam diceret, secundum solum affectum et κοινωνίαν τῆς αὐθεντίας, nil mirum tamen si factam simul affirmaret in persona, Verbo scilicet induente formam hominis, eique dignitatem communicante; nil mirum quoque si ea de causa reprehensus fuerit a Cyrillo velut haereticus. Laudandus alioquin tamquam catholicus si nomen personae, ut Cyrillus, more theologico sumpsisset. Deinde voluit conjungi personas naturarum duarum in Christo, eamque conjunctionem vocavit προσωπικὴν ἕνωσιν, propterea quod una alterius jure et honore fruebatur; sed hoc conjunctionis genus, quam συνάφειαν dicebat, Cyrillus pro eo ac debuit, acriter insectatus est. Haec pene poetica fictio plus habet artis oratoriae, quam sincerae theologiae, quamvis non absimile quiddam legatur etiam apud auctores Nestorio meliores. Alludit ad ea quae habentur lib. XII Cod. Justin. tit. 51, et in Cod. Theod., de Cursu publ. angar. et parang. Est autem evectio licentia cursus publici usurpandi, data vel a principe, vel a praefecto praetorio, functis dignitate civili et militari. Cursus vero publicus, quem fiscalem Spartianus, Nestorius regalem vocat, erat obsequium certis locis, in publico itinere, ad publicas necessitates expediendas, constitutum. Hoc qui curabant in provincia, curiosi dicebantur; qui in singulis locis, stationarii; qui in ipsa via, deductores seu custodes. Confert igitur Nestorius baptismo collationem cum evectione, transitum ad meliorem vitam cum cursu publico seu regali, baptismo tinctos cum dignitate praestantibus, angelos animarum custodes cum deductoribus, diabolum cum curiosis. Hactenus quaesitum fuit quem hic tractatus haberet auctorem. Savilius post Frontonem Ducaeum sensit quidem suppositum Chrysostomo (Tom. VII Operum Chrysost.) , sed non aperuit cujus foret. Asterium parentem dixit Combefius (Tom. II Biblioth. Concionatoriae) , propter similitudinem dictionis; Mercator Nestorium, nec dubiam facit fidem, quippe qui et adfuerit, cum diceretur, et editum interpretatus sit Latine, et ex ipso excerpserit non pauca, quibus ipso patroni testimonio haeresim Coelestii confutaret: quamquam, ut tantum Mercatoris testimonium deficeret, poterat ipsa per se oratio suum satis auctorem, sin minus prodere, saltem accusare Nestorianae impietatis; siquidem de Christo loquitur non semel tamquam de puro homine. Quod cum bene animadverteret Combefius, miror qui potuerit Asterio tribuere, viro apprime catholico, sermonem tam impium. Observa primum, lector, in Graeco textu Savilii ea tenore continente conjungi quae apud Marium disjunguntur, interjectis solemnibus excerpentium vocibus: et postea, et post aliquanta; quamquam interjici potuerunt crebrius quam oporteret, solo notariorum vitio. Observa deinde sermonem, qui apud Savilium unus est atque continuus, in duos apud Mercatorem dividi: appositumque fuisse suum posteriori exordium, aliaque non pauca, quae in Graeco nulla sunt. Opinor tamen non improbabiliter dici posse, vel a Mercatore, vel potius a notario, posterioris sermonis fragmento subjunctum fuisse prioris excerptum, quae pars si suo corpori reddita sit, ut certe debet, totam auferet, vel perturbationem, vel dubitationem. Observa denique sermonum titulos, sive oscitantia, sive imperitia notariorum, ita confusos esse, ut sin minus ex aliis locis atque etiam conjectura restituantur, perpetua perturbatio futura sit. Duos igitur in Adam dictos a Nestorio sermones reor; duos de lucta Christi cum diabolo. Primi hunc esse verum titulum: Tractatus in Adam in ecclesia publice habitus, cujus initium est, Multis quidem, etc.; secundi: Item ejusdem tractatus alius ad populum, in Adam; tertii: Item ejusdem tractatus in ecclesia publice habitus, cujus initium istud est, Sol quidem, etc.; quarti denique: Item ejusdem in id quod scriptum est: Haec omnia tibi dabo, si procidens adoraveris me, cujus initium istud est, In alium sermonem.--Ita Garnerius. Cui assentit Baluzius, nisi quod habeat in titulo tertii sermonis . . . tractatus in Adam . . ., ac desideret Garnerium non indicasse qua auctoritate asserat Mercatorem in Ecclesia adfuisse cum diceretur a Nestorio. [EDIT.] Id est, in basilica S. Sophiae apud Constantinopolim, quae aliquando magna, aliquando per excellentiam ecclesia dicebatur; in ea enim solebant episcopi orationes solemniores habere ad populum, unde et ipsae inscribuntur habitae in magna ecclesia. Hunc titulum praefert oratio Nazianzeni ad Patres primi Constantinopolitani concilii; praeferunt et multae, tum Chrysostomi, tum Procli, etc.
 
 
-[0202D] {#pl.48.0202d}
+[202D] {#pl.48.202d}
 Christum intelligit, qui utramque mortem, Adami peccato contractam, superavit: spiritualem nimirum, quae Dei ab anima separatio est; et corporalem, quae animae a corpore solutio. Notandum vero priorem non charitatis, ut oportebat, sed scientiae privatione a Nestorio definiri: Animae, inquit, si ignorent Deum, sine sole sunt prorsus mortuae, tametsi quispiam eas vivere suspicetur, etc. Et paulo post: Duplex enim in nos mortalitas grassabatur: una quidem accidens mortali ex peccato factae naturae; altera quae scientiae abjectione contingit, etc.
 
 
-[0203C] {#pl.48.0203c}
+[203C] {#pl.48.203c.2}
 Hinc mihi gravis quaedam suspicio suborta est: Nestorium de peccato originali aliquatenus dissensisse a Pelagianis, de gratia interiore omnino consensisse. Cum enim fassus esset naturam humanam ex peccato factam mortalem, diabolum utriusque mortis opificem, et mortalitatis genitorem, quod erat catholicum, ex utraque tamen mortificatione asseruit levatam a Christo vitam nostram, praeceptis animam vivificantibus erigente, resurrectione corpus restituente, in quo videri potest, quod Pelagianum omnino est, gratiam Dei in sola lege et doctrina constituere. Et vero, perlectis diligenter omnibus ipsius sive sermonibus, sive librorum excerptis, nihil occurrit quod pro vera Dei gratia faceret, plurima quae pugnarent, ut suo loco observabitur. In Graeco habetur τῶ βίω, id est, viventibus seu mortalibus; βίος enim aliquando mortales, et humanum genus, quod in vivis est, significat; quem in sensum scripsit auctor libri de Mundo, qui tribuitur Aristoteli, συνεπιμαρτυρεῖ δὲ καὶ ὁ βίος ἅπας, τὴν ἄνω χώραν ἁποδὼς Θεῶ, id est, assentiuntur omnes mortales, sublimem regionem tribuentes Deo. Annon alludit ad minas commoti erga se propter impietatem populi? Harum mentionem facit initio sermonis illius contra catholicos, cujus est initium: Contumelias quidem haereticorum in me arbitror tamquam infantium cachinnos, et horum in mare comminatas submersiones, perturbationum quoque desideria, et persecutionum nova quae intenduntur molimina, etc.
 
 
-[0204C] {#pl.48.0204c}
+[204C] {#pl.48.204c}
 Magistri nomine significat eum qui coram episcopo in ecclesia populum doceret, cujusque sermonem excipere solita erat brevis episcopi oratio, vel approbantis dicta, quod frequentius; vel castigantis, quod interdum accidebat.
 Erat ille magister ut plurimum unus de presbyteris. Sic Chrysostomus coram Flaviano Antiochiae; sic Nestorius ibidem coram Theodoto; sic Constantinopoli Anastasius coram Nestorio; sic Augustinus Hippone, coram Valerio, docendae plebis munere functus est.
 Episcopi tamen minorum sedium aliquando in majoribus ecclesiis coram episcopo primate docebant plebem; ita Augustinus frequenter Carthagine, audiente Aurelio, sermonem fecit; ita Theodoretus Antiochiae, coram Joanne; Proclus Cyzicenus et Dorotheus Martiopolitanus Constantinopoli, praesidente Nestorio, etc.

@@ -1,46 +1,45 @@
 ---
-id: pl.087.8226
-sigla: pl.87.historical-notice-on-st-ouen
+id: pl.087.8226.la
+work: pl.087.8226
 title: "Historical notice on St. Ouen"
-work: "Historical notice on St. Ouen"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
-columns: "87–0478B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 87"
+columns: "87–478B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8226.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on St. Ouen
 
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 87  
-**Columns**: 87–0478B  
-
+**Columns**: 87–478B  
 [87] {#pl.87.87}
 Notitia historica in S. Audoenum
 IN SANCTUM AUDOENUM NOTITIA HISTORICA.(Gallia Christiana, tom. XI.)
 Praesul ille sanctissimus, cui primum nomen Dado, et quatuor olim dies festi in ecclesia Rothomagensi, natus erat Sanciaci in Suessionibus, beatis Authario et Aiga parentibus, fratremque natu majorem habuit venerabilem Adonem. In aula educatus ab adolescentia sua, ad episcopos tandem post gestum aliquandiu sub Dagoberto I et sub Clotario II regibus referendarii munus, evectus est. Quonam vero anno? ipse nos docet in Vita sancti Eligii, Spicil. tom. V, pag, 194, his verbis: « Convenientes igitur in unum (ego scilicet et Eligius) in civitatem Rothomagensem quartodecimo die mensis tertii, tertio anno Clodovei, juvenculi adhuc regis, die Dominica ante Litanias . . . . . consecrati sumus gratis ab episcopis pariter episcopi, ego Rodomo, ille Noviomo. » Certe ab anno 635, qui, quoquo modo computes annos Dagoberti I, ad regnum ejus pertinet, usque ad annum 668, longe post mortem Clodovei II, Dominica quae proxime praecedit Litanias seu Rogationes, non incidit in diem 14 mensis Maii nisi anno 646. Ergo, aiunt plurimi, anno Christi 646 currebat annus tertius Clodovei II; ergo die 14 Maii ejusdem anni consecrati sunt episcopi et sanctus Eligius Noviomensis, et sanctus Audoenus Rothomag. Verumtamen doctissimi viri post Adrianum Valesium, qui epocham illam cum aliis chronologicis notis conciliare non potuere, aliam computandi viam aggressi sunt. Dagobertus I, inquiunt, regnavit annis 6 in Austrasia, vivente patre; illi autem sex anni e numero sunt annorum 16 quos in universum regnasse perhibetur; ergo decem duntaxat restant computandi a morte Clotarii II; ergo obiit anno 638; ergo Clodoveus II eodem anno 638 regnare coepit; ergo annus tertius regni ejus currebat cum anno 640; ergo non anno 646, sed anno 640, Eligius et Audoenus consecrati sunt episcopi. Quod si objicitur sanctos praesules ex ipso S. Audoeno consecratos esse pridie Idus Maii Dominica ante Litanias, quae duo in annum 640 cadere non possunt, respondet Cointius Annal. eccles. t. II, pag. 104 et seqq., Dominicam illam apud S. Audoenum significare non diem consecrationis, sed diem adventus amborum praesulum in urbem Rothomagum. Venerunt quidem, inquit, Rothomagum pridie Idus Maii, sed consecrati sunt XII Kalendas Junii, qui revera dies cadebat anno 640, in Dominicam quae antecedit Litanias. Mabillonius autem, cui solutio illa maxime arridet, quoniam et ipse pugnat pro anno 640, nihili facit veterrimi Ecclesiae Noviomensis Kalendarii auctoritatem, quod S. Eligii ordinationem rejicit ad diem 14 Maii, ut pote quae post annos forte centum, imo et ducentos ecclesiae ejus fastis ascripta fuerit, vultque eos, qui « hanc ordinationem primi Ecclesiae suae Kalendariis inscripserunt, ex loco Audoeni, obvio quidem sensu, sed non bene intellecto, eam reposuisse pridie Idus, seu die 14 mensis Maii, quae die 21 reponenda erat. » (Annal. Bened. t. l, p. 377.)
 
 
-[0476C] {#pl.87.0476c}
+[476C] {#pl.87.476c}
 Promiseramus non semel in superiori volumine, argumentum illud a nobis diligentius inquisitum iri in ecclesia Rothomagensi, ubi ventum esset ad sanctum Audoenum. Sed quae jam a Valesio, Cointio, Pagio, Mabillonio et aliis tam erudite tractata sunt, ne nos iterare dicendo frustra videremur, nihil novi de nostro addituri, candidum lectorem admonemus, non aliam fere hic chronologiam in iis quae ad annos regum Francorum prioris dynastiae pertinent adhibitum iri ab illa, cui consulte adhaesere novissimae historicorum Francorum collectionis auctores.
 
 
-[0476D] {#pl.87.0476d}
+[476D] {#pl.87.476d}
 Obiit sanctus Audoenus IX Kalend. Septemb. post annos 43 regiminis, ex eo auctore qui Vitam ejus scripsit, Fridegodus nonnullis dictus, et ex Orderico Vitali, anno itaque 683, in villa Clippiaco prope Lutetiam Parisiorum, unde corpus ejus relatum est Rothomagum in basilicam seu monasterium santi Petri, quod a multis retro saeculis non alio jam, quam ipsius sancti praesulis nomine appellatur.
 
 
-[0477A] {#pl.87.0477a}
+[477A] {#pl.87.477a}
 Vitam ejus scripsere auctores duo anonymi, quos habes apud Bollandistas mense Augusto, tom. IV, pag. 805 et seqq. Ex his porro et quibusdam analectis, quae ibidem collegere doctissimi hagiographi, haec selecta accipe. Benedictus est puerulus a sancto Columbano abbate in domo paterna apud Vulciacum seu Ussiacum villam pagi Brigensis. Dum adhuc in aula versaretur, haeresim Monothelitarum, quae ex Oriente in Gallias prorepserat, fortiter confutavit; simoniam pro viribus adortus est; multum adjuvit Adonem fratrem in fundando Jotrensi dioecesis Meldensis monasterio, et ipse in eadem dioecesi fundavit Resbacense an. 634. Electus episcopus non statim consecrari se permisit; sed sacerdos ab episcopo Matisconensi Deodato ordinatus, peregrinationem in Hispaniam suscepit, qua in regione et verbum Dei disseminare non cessavit, et terram nimia siccitate laborantem recreavit copiosis imbribus a Deo impetratis. In Gallias re lux, factusque, ut jam diximus, anno 640 episcopus, baptizavit Amalbertum filium sancti Geremari; sanctum Vandregisilum primo subdiaconum, deinde diaconum ordinavit; sanctum Geremarum ad presbyteros evexit; interfuit concilio III Cabilonensi; sanctum Filibertum abbatem Gemeticensem deceptus ab Ebroino tyranno ac falsis testibus mancipavit carceri, quicum postea, agnito suo errore, reconciliatus est amicitiamque renovavit; eumdem sanctum abbatem ac sanctum Vandregisilum invicem dissidentes ad concordiam reduxit; reliquias sancti Marculfi transtulit, Ragnobertum ab imminente caede liberavit, et ab Ebroino latam adversus eum mortis sententiam in exsilium commutavit. Subscripsit privilegio Chlodovei regis pro sancto Dionysio anno 653, privilegio Emmonis Senonensis archiepiscopi pro monasteriis S. Columbae et S. Petri Vivi 658, privilegio Bertefridi Ambianensis episcopi pro Corbeia 663, et privilegio Drausii Suessionensis episcopi pro parthenone B. Mariae 666. Praesens fuit morti S. Vandregisili anno 667. Circa id tempus S. Angadrismam postea Oratorii abbatissam velavit. Childerici funus curavit an. 673. Insigne privilegium a Theoderico III rege obtinuit; Gislemarum patri suo insidiantem redarguit fortiter, eique vindictam divinam postea secutam praedixit: Waningo illustri ac potenti viro persuasit, ut monasterium Fiscannense fundaret; fulgentem vidit in aere crucem eo loci, ubi postea constructum est monasterium, primo Crux sancti Audoeni, deinde Crux sancti Leufredi dictum; alia ipse monasteria, ecclesiasque plurimas et xenodochia vel fundavit, vel sategit ut fundarentur. Romam perrexit ad limina apostolorum salutanda. Bedux in dioecesim suam, pacem inter Austrasios et Neustrasios componere aggressus, Coloniam petiit, unde ad suos iterum rediens, pie obdormivit in Domino apud villam Clippiacum, IX Kalendas Septembris, anno, ut jam dictum est, 683, multis et ante et post obitum clarus miraculis. Quae fere omnia hic promiscue recensita, suis in decursu hujus voluminis, quantum fieri poterit, chronologicis notis distinguere tentabimus.
 
 
-[0478A] {#pl.87.0478a}
+[478A] {#pl.87.478a}
 Corpus sancti pontificis relatum in urbem suam, conditum est in basilica sancti Petri, quae nunc suo nomine sancti Audoeni dicitur, in loco quem ipse praeparaverat; sed post annos tres et menses novem translatum est a sancto Ansberto successore suo in locum editiorem ejusdem basilicae ad orientalem plagam altaris sancti Petri apostoli, ubi 165, [forte 185] annis requievit; tum Normannorum metu asportatum est primo Vadiniacum, deinde varia in loca, ac demum in Vallem monachorum dioecesis Trevirensis; sed Rothomagum paulo post baptisatum Rollonem, in basilicam sui nominis relatum, et a Richardo I duce ornatissimo feretro donatum decimo saeculo. Medio fere undecimo, dum nova basilicae illius fabrica erigebatur, per provincias circumvectum est ad colligendas fidelium in hoc opus eleemosynas. Verum anno 1562, impii Calvinistae et monasterium expilarunt, et corpus sancti praesulis cum plerisque sanctorum aliorum exuviis igne consumpserunt. Supersunt tamen nonnullae Rothomagensis antistitis, quae vel sacrilegas hagiomachorum illorum manus evasere, vel antea variis ecclesiis donatae fuerant reliquiae. Paucis post ejus obitum annis monasteria ejus in honorem construxere Herlemundus Cenomannorum episcopus, et Leutfredus.
 
 
-[0478B] {#pl.87.0478b}
+[478B] {#pl.87.478b}
 De Vita sancti Eligii, quam scripsit sanctus Audoenus, diximus supra tom. IX in ipso sancto Eligio; dixerunt fusius sodales nostri in Historia litteraria Franciae tom. III, pag. 626 et seqq. Scripsisse adhuc creditur sanctissimus praesul Vitam sancti Remigii, quam apud Helvetios in abbatia sancti Galli asservari dicunt. Praeterea epistolam, quam scripsit ad sanctum Desiderium Cadurcensem episcopum, habes apud Canisium tom. V Antiq. Lectionum, pag. 542; sed merito illi abjudicantur ab eruditis, et tres illi versus de SS. Medardo et Gildardo, quos Sammarthani in ipso sancto, Gildardo transcripsere, et ridicula quaedam de anima Dagoberti regis charta, de qua monachus Sandionysianus apud Quercetanum tom. I, et Aimoinus lib. IV, cap. 34.

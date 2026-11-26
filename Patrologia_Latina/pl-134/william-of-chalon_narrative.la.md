@@ -1,17 +1,17 @@
 ---
-id: pl.134.5397
-sigla: pl.134.narrative
+id: pl.134.5397.la
+work: pl.134.5397
 title: "Narrative"
-work: "Narrative"
 creator: "William of Chalon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134–1020D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5397.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Narrative
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: William of Chalon  
 **Series**: PL 134  
 **Columns**: 134–1020D  
-
 [134] {#pl.134.134}
 Narratio
 De fulmine quo percussum est S. Petri Cabillonensis monasterium (hoc est ecclesia) Rodulfo tunc abbate, die Sabbati XV Kalendas Augusti, anno Christi 865, GUILLELMI Qui praesens aderat, ejusdem loci monachi, NARRATIO.(Apud Chifflet, Histoire de Tournus, append., ex codice pervetusto sancti Lazari Augustodunensi.)

@@ -1,17 +1,17 @@
 ---
-id: pl.055.6354
-sigla: pl.55.on-the-calling-of-all-the-gentiles
+id: pl.055.6354.la
+work: pl.055.6354
 title: "On the Calling of All the Gentiles"
-work: "On the Calling of All the Gentiles"
 creator: "Leo I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6354.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # On the Calling of All the Gentiles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Leo I  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 De vocatione omnium gentium
 DE VOCATIONE OMNIUM GENTIUM LIBRI DUO.

@@ -1,0 +1,28 @@
+---
+id: pg.078.1792.la
+work: pg.078.1792
+title: "Saint Isidore of Pelusium (S. Isidorus Pelusiota)"
+creator: "Isidore and Zosimas"
+language: la
+original-language: yes
+authority-type: father
+edition: "PG 78"
+columns: "14"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1792.xml)"
+status: current
+anchors: "migne-column — {#pg.78.colN}"
+---
+
+# Saint Isidore of Pelusium (S. Isidorus Pelusiota)
+
+**Author**: Isidore and Zosimas  
+**Series**: PG 78  
+**Columns**: 14  
+[14] {#pg.78.14}
+quæ et in editione Parisiensi excusæ, et a catenarum auctoribus prolatæ sunt, eo consilio instituta est collatio, ut multas ejusdem epistolas a descriptoribus ad verbum non esse descriptas probaretur. Sunt autem collatæ, quæ ad manus fuere, hæ Patrum Græcorum catenæ : 1. Σειρὰ ἑνὸς καὶ πεντήκοντα ὑπομνηματιστῶν εἰς τὴν Ὀκτάτευχον καὶ τὰ τῶν Βασιλειῶν, ἤδη πρῶτον τύποις ἐκδοθεῖσα, ἀξιώσει μὲν Γρηγορίου Ἀλεξάνδρου Γκίκα, ἐπιμελείᾳ δὲ Νικηφόρου. Vol. I, II. Lipsiæ 1772. 2. Expositio PP. Græcorum in Psalmos a Balthasare Corderio concinnata. Antuerp. 1643. 3. Catena Græcorum PP. in beatum Job collectore Niceta, in lucem edita opera et studio Patricii Junii. Lond. 1537. 4. Symbolæ Græcorum PP. in Matthæum collatæ a Balthasare Corderio et Petro Possino. Tolos. 1646. Vol. I, II. 5. Catena PP. Græcorum in S. Joannem in lucem edita a Balth. Corderio. Antuerp. 1630. 6. Cotelerii Monumenta Ecclesiæ Græcæ.
+Conferentibus autem nobis quas primo et quarto loco numeravimus Patrum catenas, occurrebant fragmenta ab illarum auctoribus Isidoro nostro ascripta, quæ, cum diu multumque in epistolarum hujus viri editionibus frustra quæsiverim, typis exprimenda curavimus. Etsi equidem non affirmaverim ne unum quidem inter omnia hæc fragmenta neque in Isidori epistolis, neque apud alium scriptorem reperiri, tamen cum illius scripta attento perlegerim animo identidem, neque in ipsis fragmentis quod ejusdem cogitandi aut scribendi rationi repugnet invenerim, liceat mihi omnia ea ab Isidoro profecta esse tandiu contendere, dum meliora non edoctus sum a quoquam. — In secunda vero hujus partis appendice enumeravi catenas Patrumque dictorum syllogas sive eclogas, quæ nondum editæ in bibliothecis asservantur, in quibusque Isidori exstant aut epistolæ, aut epistolarum fragmenta. — In tertia denique, quæ mihi de epistolarum innotuerunt codicibus exposui, et occasione data p. 445 scripturæ diversitatem e codice Gudiano, quem summa doctissimi Eberti mihi concessit liberalitas, diligenter adnotavi.
+Tertia autem commentationis pars, in qua de Isidori agitur doctrina, in tria apte dividi potuit capita. In primo enim, quid ille de gravissimis dogmatibus senserit, declaratum est, ita quidem, ut primum quid de fontibus religionis Christianæ, quid deinde de Deo, tum quid de consiliis et institutis divinis, quæ ad hominum salutem per Jesum Christum reparandam spectant, quid denique de rebus futuris statuerit ille, traditum sit. De quibus omnibus ejus sententiam accurate quidem exposuimus, atque gravissima ejusdem de quovis dogmate dicta in notis typis exprimenda curavimus; sed ne nimis longa omnis hæc fieret disquisitio, neque judicium adjectum, neque instituta est cum placitis, quæ aliis ejusdem ævi Patribus accepta fuerunt, comparatio. — In secundo vero hujus partis capite diximus de Isidoro apologeta; itaque ejusdem contra ethnicos, Judæos et hæreticos disputandi ratio paucis declarata est. — In tertio denique de Isidoro egimus librorum sacrorum interprete, atque pluribus probare conati sumus exemplis, eum neque omnino spernendum, uti Croïus censuerunt et Heumannus, neque dignum esse laudibus quibus a Dupinio, Simone et Rosenmuellero exornatur.
+Sed si quis forte me reprehendat, quod ethica, quæ dedit ille præcepta, omnino neglexerim, is intelligat velim me separatim quidem de his non egisse, sed in unaquaque commentationis parte, quæ ad morum pertineant doctrinam, recurrere Isidori placito. Quo accedit, ut qui hæc in systema velit redigere, omnem haud dubie perditurus sit operam, cum Isidorus, pro consilii ratione mox hanc virtutem, mox illam, mox complures primarias esse docuerit. Cæterum multa quæ huc spectant attulit Neander V. V. in libro de Joanne Chrysostomo, opere non minus quam veteris illius viri cognominis aureo.
+Tantum igitur restat, ut de scripturæ diversitate, quæ, ubi Græca Isidori verba a nobis allata sunt, diligenter adnotata est, pauca dicamus. Quam cod. Bav. scripturam notavimus, ea ex editione Rittershusiana (cf. p. 37) repetita est. Reliqua ex Petri Possini Collationibus Isidorianis (cf. p. 39 et p. 40) deprompta sunt; quæ novam harum epistolarum editionem curanti maximæ haud dubie erunt utilitati. Recte enim ille in præfatione, Corriguntur, inquit, ex his menda innumerabilia, veri non antea introspecti aperiuntur sensus auctoris, nodi perplexissimi extricantur, multa casu omissa et ad sententiam necessaria supplentur. Quæ cum ita sint, ut aliquis Isidori epistolas denuo edendi suscipiat munus, optandum est, quo, si hæc mea scriptio aliquid laudis consequetur, ipse fungar lubentissime.
+Scriptum Halis mense Februario MDCCCXXV.

@@ -1,17 +1,17 @@
 ---
-id: pl.159.4780
-sigla: pl.159.historical-notice-on-walram-of-naumburg
+id: pl.159.4780.la
+work: pl.159.4780
 title: "Historical notice on Walram of Naumburg"
-work: "Historical notice on Walram of Naumburg"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4780.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Historical notice on Walram of Naumburg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Notitia historica
 NOTITIA HISTORICA(FABRIC. Bibliotheca mediae et inf. Latinitatis, t. VI, p. 313)

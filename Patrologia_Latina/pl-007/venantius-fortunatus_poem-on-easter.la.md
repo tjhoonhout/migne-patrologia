@@ -1,25 +1,24 @@
 ---
-id: pl.007.8683
-sigla: pl.7.poem-on-easter
+id: pl.007.8683.la
+work: pl.007.8683
 title: "Poem on Easter"
-work: "Poem on Easter"
 creator: "Venantius Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
-columns: "7–0289A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 7"
+columns: "7–289A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8683.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Poem on Easter
 
 **Author**: Venantius Fortunatus  
 **Series**: PL 7  
-**Columns**: 7–0289A  
-
+**Columns**: 7–289A  
 [7] {#pl.7.7}
 Carmen de Pascha
 VENANTII HONORII CLEMENTIANI FORTUNATI, PRESBYTERI ITALICI, AD FELICEM EPISCOPUM, DE PASCHA.
@@ -27,11 +26,11 @@ Tempora florigero rutilant distincta sereno; Et majore poli lumine porta patet. 
 [Annotationes to columns 285-286]
 
 
-[0285D] {#pl.7.0285d}
+[285D] {#pl.7.285d}
 Venantii . . . ad felicem episcopum. In carminibus Ressurectionis, quia aperte invenitur cujus illa essent, mutata est tota inscriptio, et ea adscripta est, quae est in illis opusculis, Venantii Honorii, etc., quae sunt in bibliotheca Vaticana, ex quibus multa in libris impressis emendantur; multa tamen relicta sunt, quia melior visa est lectio vulgaris, quam illa codicis Vaticani. Est enim ille codex valde corruptus; tamen is est, qui eum juvare possit, qui eo cum judicio utatur. Et sane sic faciendum est eis, qui hanc curam emendandi veterum auctorum libros suscipiunt, ut saepe ex pluribus malis codicibus unicum optimum efficiant. [THOMASIUS]. [Lectiones Variantes to columns 287-288]
 
 
-[0287D] {#pl.7.0287d}
+[287D] {#pl.7.287d}
 V. 23. Acer nux. Alii legunt, acernus.
 V. 42. Cuncta. Al. Puncta.
 V. 46. Has inter, etc. Aliter: Has inter minimus passer amore cano.
@@ -41,7 +40,7 @@ V. 60. Intra. Al. Intras.
 V. 61. Tristia cessarunt. Al. Tristia cesserunt.
 
 
-[0288D] {#pl.7.0288d}
+[288D] {#pl.7.288d}
 V. 64. Aeternae. Al. Et terrae.
 V. 65. Sollicitam. Al. Pollicitam.
 V. 68. Non. Al. Nec. Al. Neu.
@@ -52,14 +51,14 @@ V. 89. Trophaei. Al. Triumphi.
 V. 95. Concors. Al. Consors. [Annotationes to columns 287-288]
 
 
-[0287D] {#pl.7.0287d}
+[287D] {#pl.7.287d.2}
 Vers. 39. Salve festa dies, toto venerabilis aevo, Qua Deus infernum vicit et astra tenet. Auctoritate codicis Vaticani mutatus est versus, ut esset post viginti disticha, quo sane in loco esse debet. Nam ante nihil de Passione vel Resurrectione Christi dicitur: sed ver ipsum ex multis propriis naturae suae bonis commendatur. Postquam vero facta est mentio Resurrectionis, recte illud additur: Salve festa dies, etc., cui disticho recte etiam illud continenter adjungitur
 
 
-[0288D] {#pl.7.0288d}
+[288D] {#pl.7.288d.2}
 Nobilitas anni, mensum, lux alma dierum, Horarum splendor, stridula puncta favent.
 Nobilitas enim legendum est ex codice Vaticano, ut laus aliqua illi diei, quem laudare vult, attribuatur; cum ex mobilitate, ut erat ante, nulla laus ad diem aliquem accedere possit, quia hoc est omnibus commune. Legendum quoque est, stridula puncta in secundo versu, ut omnia ad diem referantur. Aliqua alia in his carminibus mutantur, quae tamen meliora facta sunt: quod quivis hunc librum cum aliis conferens intelligere poterit. [THOMASIUS]. [Variorum Notae]
 
 
-[0289A] {#pl.7.0289a}
+[289A] {#pl.7.289a}
 Vers. 101. Mitibus. Hi sequentes versus additi sunt ex codice Vaticano a Thomasio, cujus haec verba sunt. In hoc poemate ex illo codice addidi decem versus, qui optime cum reipsa conveniunt, et declarant cur illa carmina ad Felicem Episcopum Venantius scripserit, qui sane Felix nullus est Romanorum Pontificum, sed fuit aliquis ex primis illis Saxonum Episcopis. Nam Saxones, cum a Carolo Magno post bellum triginta annorum et amplius victi essent, religionem Christianam susceperunt: ex Romanis vero Pontificibus ultimus qui nomen hoc Felicis habuit fuit Felix IV, qui multo ante Carolum Magnum vixit. Illos vero decem versus propterea judicavi addendos, quia optime cum re de qua agitur conveniunt, et quia in fine poematis additus erat numerus versuum CX, ita ut omnino decem ad explendum numerum deessent.

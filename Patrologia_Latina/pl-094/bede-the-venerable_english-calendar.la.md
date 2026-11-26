@@ -1,17 +1,17 @@
 ---
-id: pl.094.3038
-sigla: pl.94.english-calendar
+id: pl.094.3038.la
+work: pl.094.3038
 title: "English Calendar"
-work: "English Calendar"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94–1158B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3038.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # English Calendar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 94  
 **Columns**: 94–1158B  
-
 [94] {#pl.94.94}
 Kalendarium Anglicanum
 APPENDIX PRIMA. KALENDARIUM ANGLICANUM, SIVE LIBELLUS ANNALIS VEN. BEDAE PRESBYTERI.Martene, Ampliss. Collect. Vet. Script.

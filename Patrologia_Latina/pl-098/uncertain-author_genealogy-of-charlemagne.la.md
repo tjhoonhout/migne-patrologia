@@ -1,17 +1,17 @@
 ---
-id: pl.098.1193
-sigla: pl.98.genealogy-of-charlemagne
+id: pl.098.1193.la
+work: pl.098.1193
 title: "Genealogy of Charlemagne"
-work: "Genealogy of Charlemagne"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98–1410D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1193.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Genealogy of Charlemagne
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Uncertain author  
 **Series**: PL 98  
 **Columns**: 98–1410D  
-
 [98] {#pl.98.98}
 Genealogia Caroli Magni
 GENEALOGIA CAROLI MAGNI, AUCTORE ANONYMO, Scripta anno Domini 867, et a Canisio primum ex ms. sancti Galli edita.

@@ -1,25 +1,24 @@
 ---
-id: pl.220.4023
-sigla: pl.220.index-on-fasting-and-abstinence
+id: pl.220.4023.la
+work: pl.220.4023
 title: "Index on fasting and abstinence"
-work: "Index on fasting and abstinence"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0556"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–556"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4023.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on fasting and abstinence
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0556  
-
+**Columns**: 220–556  
 [220] {#pl.220.220}
 Index de jejunio et abstinentia
 CL. INDEX DE JEJUNIO ET ABSTINENTIA, LOGICE REFERENS VARIA SS. PATRUM DICTA DE ILLIUS NATURA ET NECESSITATE, CONDITIONIBUS, VIRTUTE, ETC.
@@ -38,7 +37,7 @@ PARS PRIMA. SENTENTIAE EX PATRIBUS DECERPTAE DE JEJUNIO ET ABSTINENTIA.
 ### I.-- Jejunium in quo consistat.
 
 
-[0537] {#pl.220.0537}
+[537] {#pl.220.537}
 I.-- Jejunium in quo consistat.
 Quid jejunium Christianum. S. Augustinus, XXXV, 1339 ; XL, 711 .--Jejunium essentialiter voluntarium, id., XXXVI, 476 . S. Isidorus Hispalensis, LXXXIII, 258 .--Jejunii etymologia, Rabanus Maurus, CVII, 337 .--Jejunium est abstinentia cibi. ibid. Radulphus Ardens., CLV, 1795 .--Ciborum discretio in jejunio. S. Hieronymus, XXII, 620 . S. Leo, LIV, 444 . S. Agobardus, CV, 204 .--De refectione in diebus jejunii, Cassianus, XLIX, 1198 . Joannes Rotomagens., CXLVII, 92 . Ivo, CLXI, 275 .--De hora qua cibum in jejunio sumere licet, S. Agobardus, CV, 204 : Ratherius, CXXXVI, 566 not. Hildebertus, CLXXI, 449. S. Bernardus, CLXXXIII, 174 . Robertus Pullus, CLXXVI, 1144.--In diebus jejunii unum prandium, S. Bernardus, CLXXXVI, 1143 , 1144 . Petrus Cantor, CCV, 103.
 
@@ -49,14 +48,14 @@ Opponuntur gulae mala et jejunii bona. S. Ambrosius, XIV, 700 , 701 , 1068 . S. 
 ### III.-- Jejunii praeceptum.
 
 
-[0538] {#pl.220.0538}
+[538] {#pl.220.538}
 III.-- Jejunii praeceptum.
 A constitutione mundi institutum jejunii praeceptum, S. Ambrosius, XIV, 700 .--Christus jejunavit ne praeceptum declinares, id., XV, 1556 --Praecepto jejunii tenemur, Rufinus, XXI, 1040 . S. Leo, LIV, 473 . S. Benedictus, LXVI, 639 . S. Isidorus Hispalens., LXXXIV, 114 . Regino. CXXXII, 244 .--Jejunii praeceptum ex Scriptura indicitur, S. Augustinus, XXXIII, 147 . S. Leo, LIV, 447 . V. Beda, XCl, 714; XCIII, 434 ; XCIX, 235 not. --In nova lege jejunii praeceptum non abrogatum, sed confirmatum, S. Leo, LIV, 175 .--Jejunii praeceptum ex auctoritate Ecclesiae et apostolorum, S. Leo, LIV, 416 , 421 . S. Benedictus, LXVI. 303. S. Paulinus, XCIV, 194, 195. Burchardus, CXL, 885 . Rupertus, CLXX, 97.--Praeceptum jejunii ante legem, sub lege, sub gratia. Alcuinus, C, 531 .--Jejunium divinae auctoritatis res, Rupertus, CLXVIII, 1436 .--Triplici auctoritate indicitur jejunii praeceptum, Garnerus, CCV, 660 .
 
 ### IV.-- Jejunii dispensatio.
 
 
-[0539] {#pl.220.0539}
+[539] {#pl.220.539}
 IV.-- Jejunii dispensatio.
 Quam male quidam a jejunio sese excusent, S. Ambrosius, XVII, 681 . Salvianus, LIII. 32.--Jejunii dispensationis causa tenerior aetas. S. Hieronymus, XXII, 874 , 875 . S. Benedictus, CIII, 366 .--Quomodo, posita dispensatione, jejunio suppletur, S. August., XXXVIII, 811 ; XXXIX, 2022 . S. Leo, LIV, 440 . S. Gregor. Magn., LXXVIII, 451 , S. Isidorus Hispal., LXXXIII, 1219 . Theodorus Cant., XCIX, 938 , 939 . Galitgarius, CV, 705 , 706 . Rab. Maur., CX, 22 . Ratherius, CXXXVI, 567.--Jejunii dispensationis causa senectus, Cassianus, XLIX, 210, S. Benedict. CIII, 566 .--Jejunii dispensationis causa infirmitas. S. Leo, LIV, 286 , 489 . S. Leander Hispal., LXXII, 884 . S. Isidorus Hispal., LXXXIII, 1219 . Theodulphus, CV, 204 . Joannes Scotus, CXLVII, 56 .--Jejunii quisnam dispensator. S. Isidorus Hispal., LXXXIV, 425.
 
@@ -68,7 +67,7 @@ Tertia jejunii conditio, peccati absentia. --Jejunium inutile absque peccati vit
 Quarta jejunii conditio, illius dissimulatio. --Jejunium hilare sit, S. Leo, LIV, 443 .--Vana gloria jejunantes non Deo, sed hominibus jejunant. S. Gregor. Magn., LXXVI, 1234 . S. Paschasius, CXX, 303 . Rupertus, CLXVIII, 751, 752.--Jejunia sint in abscondito. S. Isid. Hisp. LXXXIII, 651 .--Jejunantibus non tristis gerenda facies. S. Isid. Hisp. LXXXIII, 1211 . S, Eligius, LXXXVII, 536 . Haymo, CXVIII, 182 . S. Paschasius, CXX, 302 .--Jejunandum pro peccatis non pro gloria. S. Bruno Astensis, CLXV, 777 et seqq. --Quadruplici modo hominibus videmur jejunantes. Petrus Comestor, CXCVIII, 1750 .
 
 
-[0540] {#pl.220.0540}
+[540] {#pl.220.540}
 Quinta jejunii conditio in jejunando prudentia. --Non jejunandum usque ad corporis nimiam debilitatem. S. Hieronymus, XXII, 1116 .--Jejunium perfectius in moderato cibo quam in omnimoda abstinentia. ibid., 404 , 555 . Divus Hier., LXXIII, 1026 . Ratherius, CXXXVI, 696 . Radulphus Ardens., CLV, 1796. S. Bernard, CLXXXIX, 716 .--In jejuniis servanda discretio. S. Hier. XXII, 537 . S. August. XXXIII, 960 . S. Gregor. Mag., LXXVI, 185. S. Bernard. CLXXXIII, 1095 .--Scriptura diuturno jejunio adversa. Cassianus, XLIX, 1192 .--Caro jejuniis, non occidenda. S. Greg. Mag. LXXVI, 558. S. Isid. Hisp. LXXXIII, 652 . Adamus Scotus, CXCVIII, 256 .
 
 ### VI.-- Jejunii varia tempora.
@@ -80,13 +79,13 @@ VI.-- Jejunii varia tempora.
 5. Quadragesima. --Sermones varii pro tempore jejunii quadragesimalis. S. Ambr. XVII, 636 . S. Aug. XL, 1314 . S. Petrus Chrysol., LII, 634 . S. Maximus Taurin. LVII, 565 et seqq. S. Leo, LIV, 263 . S. German. Paris. LXXII, 185 S. Bonifac. Mog. LXXXIX, 865 . Henr. card. CCIV, 385 . S. Mart. Leg. CCVIII, 631 et seqq. Isaac de Stello, CXCIV, 1749 .--Gravitas praecepti quadragesimalis vario modo exprimitur. S. Ambr. XVII, 645 . S. Aug. XXXIX, 594, 2022 , 2031 ; XLII, 492 ; XXXII, 1456 . S. Leo, LIV, 301 . S. Max. Taur. LVII, 368 , 583 . Dionys. Exig. LXVII, 76 . S Germ. Par. LXXII, 185 . S. Greg. Mag. LXXVIII, 307 , S. Isid. Hisp. LXXXIV, 266, 425. S. Paul. XCIX, 194 , Theod. CV, 204 . Regino Prum. CXXX 250 . Burch., CXL, 884 . Innoc. CCXVII, 825 .--Quadragesimae antiquitas notatur. S. Amb. XVII, 648 , 649 . S. Hier. XXII, 475 ; XXIII, 311, 386. S Aug. XXXII. 1456 , XXXIII, 217 , XLII, 492 S Leo, LIV, 275 . S. Max. Taur. LVII, 568 . Eugyp. LXII, 761. Cassiod. LXX, 246 . S. Germ. Par. LXXII, 259 . S. Isid. Hisp. LXXXIII, 258 , 359 . 771 , LXXXV, 287 , V. Beda, XCII, 18 . 366 ; XCV, 128 ; XCIX, 804 . S. Paul. XCIX, 194 . Alc. CI, 1179 , 1183. Rab. Maur. CX, 22 . Atto Vercell. CXXXIX, 840 . Ivo, CLXI, 270 S. Ber. Clar. CLXXXIII, 175 .--Observatio quadragesimalis in Ecclesia universalis. S. Aug., XXXVIII, 1096 , 1054 S. Leo, LIV, 269 . S. Isidor Hispalens., LXXXIII, 258 . S. Bernardus, CLXXXIII, 185 .--Varii usus in observatione Quadragesimali. S. Augustin., XXXII, 1456 . S. Gregor. Magnus, LXXVIII, 307 , 316 . Udalricus, CXLIX, 696 et seqq. --De numero dierum ex quibus coalescit Quadragesima. S. Augustin., XXXVIII, 695 . Cassian., XLIX, 1204 , 1208 . Eugyppius, LXII, 761, 762. S. German. Parisiens., LXXII, 184 S. Gregor. Magn., LXXVIII, 307 , 308 . S. Bonifac. Moguntin., LXXXIX, 865 . Alcuinus, C. 264. Burchardus, CXL, 885 . Joannes Rotomagens., CXLVIII, 46 . Lanfranc., CL, 453 ; CLI, 1013 .--Origo Quadragesimae, Quinquagesimae, Sexagesimae, Septuagesimae. S. Augustinus, XXXVIII, 1051 . S. Leo, LIV, 488 not. S. Maximus Taur., LVII, 584. S. Benedict., LXVI, 737 . Vener. Beda. XCIV, 804 . Alcuinus, CI, 1182 , 1183. Amalarius, CV, 1002 . Raban. Maur, CVII, 346 . Atto Vercell., CXXXIV, 839 . Hugo de S. Victore, CLXXVII, 445 et 446 .--Numeri Quadragesima mystica significatio. S. August., XXXVIII, 1051 , 1216 . S. Isidor. Hispalens., LXXXIII, 772 . S. Bonifacius Moguntinus, LXXXIX, 867 . Alcuinus, C, 261, 262, 263, 531 . Smaragdus, CII, 124 . Raban. Maur., CVII, 219, 220, 346 Haymo, CXVIII, 193 et 194. S. Petrus Damian., CXLIV, 545 . Joannes Rotomagens., CXLVII, 46. Goffrid., CLXII, 863 ; S. Bruno Astensis, CLXV, 93. Alanus de Insulis, CCX, 203 .--Utilitas Quadragesimae. S. Augustin., XXXIX, 2019 , 2027 . S. Leo, LIV, 283 . S. Maximus Taurinens., LVII, 569 , 573 , 575 .--In Quadragesima amplectendum jejunium. S. Augustinus, XXXVIII, 1040 , 1043 , 1044 , 1047 ; XXXII, 1261 , 1262 . S. Leo, LV, 633 . LVI, 720. S. Maximus Taurinens., LVII, 583 . S. Bened., LXVI, 473. LXXIV, 1066 . S. Gregor. Magnus, LXXVIII, 297 , 306 . S. Isidorus Hispalens., LXXXIV, 369. Rather., CXXXVI, 565 not., 566. Burchardus, CXL, 886 . Ivo, CLXI, 270 . Ven. Hildebertus, CLXXI, 503 .--In Quadragesima abstinentia a carne et vino. S. Aug., XXXVIII, 1040 , 1043 ; XLII, 491 , 492 . S. Maxim. Taurinens., LVII, 569 . S. Germanus Parisiensis, LXXII, 184 . S. Isidor. Hispalens., LXXXIV, 134 . S. Fructuosus, LXXXVII, 1108 . S. Chrodegangus, LXXXIX, 1073 . Ivo, CLXI, 882 . Robertus Pullus, CLXXXVI, 426 .--In quadragesima custodienda continentia. S. August., XXXVIII, 1040 ; XXXIX, 2031 . Dionysius Exiguus, LXVII, 76 . S. Isidor. Hispalens., LXXXIII, 1220 ; LXXXIV, 134 , 581 . S. Donat., LXXXVII, 285 . S. Bonifac. Moguntin., LXXXIX, 867 . Raban. Maur., CX, 22 . Isidor Mercator, CXXX, 290 . Burchardus, CXL, 887 .--In Quadragesima mortificatio omnimoda amplectenda. S. Augustinus, XXXVIII, 1039 . 1040 et seqq. S. Benedict., LXVI, 741 . S. Paulinus, XCIX, 235 . Alcuinus, CI, 1213 . Smaragd., CII, 124 . Atto Vercell., CXXXIV, 841. Ivo, CLXI, 274 . S. Bernardus, CLXXXII, 220 ; CLXXXIII, 184 --In Quadragesima venatio prohibita. S. Augustin., XXXIX, 2029 . S. Maxim. Taurinens., LVII, 581 . Raban. Maur., CX, 24 , 25 .--In Quadragesima bellum vitiis inferendum. S. Petrus Chrysolog., LII, 226 . S. Leo, LIV, 276. S. Bonifac. Moguntin., LXXXIX, 867 .--In quadragesima eleemosynae erogandae. S. Augustinus, XXXVIII, 1040 . Raban. Maur., CX, 22 . Ven. Hildebert., CLXXI, 466 .--In quadragesima inimicis donatio injuriarum. S. Augustin., XXXVIII, 1041 et seqq. Theodulfus, CV, 203 .--In Quadragesima Deo ferventius serviendum, S. Augustinus, XXXIX, 2019 . 2021 . S. Leo, LIV, 276, 291 . S. Maxim. Taurinens., LVII, 569 , 577 .--In Quadragesima non celebrandae nuptiae. S. Isidor. Hispalens., LXXXIV, 134 . Isidor. Mercator, CXXX, 290 . Ivo, CLXI, 894 et 895 .
 
 
-[0541] {#pl.220.0541}
+[541] {#pl.220.541}
 6. Alia jejunii tempora. --De jejunio Kalendarum Januarii vel Novembris. S. Isidor. Hispal., LXXXIII, 774 ; LXXXV, 226 , 653 , 1051. Ven. Beda, XCIV, 538 .--De jejunio quartae feriae. S. Augustinus, XXXIII, 140 , 150 . S. Gregor. Magnus, LXXVIII, 458 . S. Isidor. Hispal, LXXXIII, 258 --De jejunio Sabbati. S. Augustinus, XXXIII, 137 , 138 , 139 , 140 , 150 , 281 . S. Leo, LV, 627 , 628 , 630 ; LVI, 516. Paulus diaconus, XCV, 1377. Regino, CXXXII, 372 .--De jejunio in variis mensibus. S. Leo, LIV, 175 , 189 , 458 ; LV, 41 , 105 , 107 ; LXXIV, 1133 , 1178 . S. Gregor. Magn., LXXVIII, 391 . Rabanus Maurus, CX, 57--De jejunio Pentecostes S. Isidorus Hispalensis, LXXXIII, 773 . Ven. Beda, XCIV, 538 . Rabanus Maurus, CX, 45 .--Ex concilii Eliberitani decreto singulis mensibus jejunandum. S. Isidorus Hispalensis, LXXXIV, 304 .
 
 ### VII.-- De abstinentia a carne et vino.
 
 
-[0542] {#pl.220.0542}
+[542] {#pl.220.542}
 VII.-- De abstinentia a carne et vino.
 Abstinentia a carne et vino in diebus jejunii, S. Hieronymus, XXII, 620 , 818 .--Abstinentia a carne et vino, in tempore quadragesimali, S. Augustinus, XXXIX, 2025 , 2029 ; S. Maximus Taurinens . . LVII, 567 , 578 ; S. Germanus Parisiensis. LXXII, 184 ; S. Isidorus Hispalensis, LXXXIV, 425; Atto Vercellens., CXXXIV, 40 ; Ivo, CLXI, 694 .--Explicatur ratio vera abstinentiae ab his alimentis, S. Augustinus, XXXVIII, 1047 , 1052 ; S Leo, LIV, 279 ; LVI, 439; Julius Pomerius, LIX, 469; Eugyppius. LXII, 702, 703 , S. Isidorus Hispalens., LXXXIII, 325 , 778 , 1241 ; LXXXIV, 582 ; LXXXV, 113 ; Alcuinus, C, 1079; S. Bernardus, CLXXXIII, 1096 .--Abstinentia a carne perantiqua, ante et post legem gratiae. Salvianus, LIII, 193 ; S. Benedictus, LXVI, 654 ; S. Leander Hispal., LXXII, 389 ; S. Bernard., CLXXXIV, 718 , 719 ; Robertus Pullus, CLXXXVI, 1144 .--Abstinentia a carne et vino bona et Scriptura approbata, Gennadius, LVIII, 996 ; S. Isidorus Hispalens., LXXXIII, 777 ; Rabanus Maurus, CVII, 339 ; Regino Prumiens., CXXXII, 189 ; Ivo, CLXI, 77 .--Varia dicuntur de abstinentia carnium apud monachos, S. Benedictus. LXVI, 391, 475, 588 , 596 , 640 , 760 ; S. Bernardus, CLXXXII, 387 ; Innocentius III, CCXVII, 1141 .--Abstinentia carnium in Adventu, S. Germanus Parisiens., LXXII, 169 , 170; Ratherius, CXXXVI, 566.--De abstinentia a carnibus in sexta feria, S. Bernardus, CLXXXVI, 975 , 1144 .
 
@@ -106,7 +105,7 @@ S. ISIDORUS Hispal.--Jejunium res sancta, opus coeleste, janua regni, forma futu
 S. ELIGIUS.--Jejunia sunt gratiae Dei primordia, reconciliationis sacrificia, salutis remedia, castitatis fundamenta, LXXXVII, 605.
 
 
-[0543] {#pl.220.0543}
+[543] {#pl.220.543}
 S. PAULINUS.--Duplex jejunium corporis et animae, XCIX, 252 .
 SMARAGDUS.--De abstinentia, CII, 622 .
 S. BENEDICTUS Anian.--De jejunio, CIII, 807 . Jejunium quartae et sextae feriae, 1138 . Kalend. Januarii, 1141 . Quadragesimae, 1137 , 1198 . Hebdomadae sanctae, 1202. Parasceves, 1202.
@@ -133,7 +132,7 @@ S. CHROMATIUS.--Non propter humanam gloriam, sed propter futuram spem, soli Deo 
 S. HIERONYMUS.--Jejunii tempore a vino et carnibus abstinendum est, XXIII, 610. Fortissimum jejunium quod et quale sit, 234 . Jejunia sint moderata, 575. Superstitiosa vitentur, 234 . Nihil est grande simulare jejunia, possessionum reditibus abundare, et vile jactare palliolum, 281 . Nihil prodest biduo triduoque transmisso vacuum portare ventrem, si compensetur saturitate jejunium, 255 . Sint quotidiana jejunia, et refectio satietatem fugiens, ibid. Jejunia tunc proficiunt, cum recedimus a vitiis, et flemus antiqua peccata, XXIV, 772 . Jejunium nostrum non sit lucrum marsupii, 566. Cum jejunas, laeta sit facies, XXII, 412 . Sic debes jejunare, ut non palpites. et respirare vix possis, 1117 . Jejunantes quomodo pejores non jejunantibus, 421 .
 
 
-[0544] {#pl.220.0544}
+[544] {#pl.220.544}
 S. AUGUSTINUS.--Qui jejunant ut prandeant lautius, negotium ventris agunt, non religionis, XXXVII, 1108. Jejunia Deo accepta quaenam, XXXVIII, 1042 . Jejunium cum oratione et eleemosyna, 811 . Jejunium sine oratione et eleemosyna non sufficit, XXXVI, 482 . Oratio jejunantis libera sit a cupiditate et odio, XXXVIII, 1044 . Jejunium sine misericordia ei nihil est qui jejunat, 1043 . Pauperibus erogandum est prandium quod per jejunium intermittitur, XXXVI. 482 . Accipiat esuriens Christus, quod jejunans minus accipit Christianus, XXXVIII, 1053 . Voluntaria copiosi inopia fiat necessaria inopis copia, ibid. Quod vobis demittis jejunando, eleemosynis addite praerogando, 1040 , 1047 . Jejunium inutile esse ab iniquitate non recedentibus, aut piis exercitiis non vacantibus, XXXIX, 2029 . Quidquid praeter Dei mandatum feceris, quamvis abstineas, non jejunas, 2030 . Jejunia Deo accepta, 2080 . Cum accepta sunt Deo, si illi qui necessitate jejunant, reficiantur a nobis, 2026 . Sic jejuna, ut in alio manducante, te prandisse gaudeas, 2027 . Jejunia nostra ut plena sint, eleemosynae pinguedine saginentur, ibid. Jejunii refectio est oratio, 1887 . Jejunii sit comes oratio cum misericordia, XXXV, 2364. Jejunium cum eleemosyna duplex bonum, sine eleemosyna nullum bonum, 2023 . Sine eleemosyna tale est, qualis sine oleo lucerna, 2024 . Jejunium sine eleemosyna negotiationis est genus, 2029 .
 CASSIANUS.--Abstinentia qualis esse debeat ad superandum fornicationis spiritum, XLIX, 274. Abstinentiae modus non omnibus uniformis, 158 .
 S. PETRUS CHRYSOLOG.--Jejunium esurit et sitit, quod non pietatis cibo pascitur, quod potu misericordiae non potatur, LII, 209. Alget et deficit jejunium quod non eleemosynae vultus tegit, quod non miserationis operit vestimentum. Pietas facit splendere jejunium, et ad totam radiare continentiae claritatem. Sicut jubar solis clariorem perficit diem, et totam nubium dispergit obscuritatem, sic eleemosyna jejunii sanctificat sanctitatem. Misericordia et pietas jejunii sunt alae, per quas tollitur et portatur ad coelum, sine quibus jacet et volutatur in terra. Jejunium sine misericordia simulacrum famis est; sine pietate jejunium occasio est avaritiae, non est propositum parcitatis, 210. Jejunium sine misericordia non est veritas, sed figura. Qui non jejunat pauperi, Deo fingit, qui jejunans prandium suum non erogat, sed reponit, cupiditati probatur jejunare, non Christo, ibid. Gubernator prudens a littore cum navim solvit, cum mare transiturus intra fluctus, domus, patriae, conjugis, pignorum curas deponit, et ita totus mente, corpore, sensu, nauticis laboribus occupatur, ut et fluctuum possit superare discrimina, et stationem lucrosi portus periculi victor intrare, 208 Sic nos ingressi iter abstinentiae, pelagum jejunii, Quadragesimae viam, navim corporis nostri solvamus a littore mundano; saecularis patriae renuntiemus curis; in crucis arbore tota mentis vela tendamus; virtutum funibus, sapientiae remis, gubernaculis disciplinae, navigii nostri muniamus incessum. Et subducti terris speculemus coelum, ut ducatu signorum coelestium inter liquidos colles latentis viae inoffensum tramitem tenere possimus; ac si gubernando Christo, flante Spiritu sancto, evictis voluptatum spumis, superatis vitiorum fluctibus, decursis criminum procellis, transvectis scopulis peccatorum, atque omnium delictorum naufragiis evitatis; Paschae portum, lucrum vitae, gaudia resurrectionis intremus, 208 et seqq.
@@ -141,7 +140,7 @@ S. SALVIANUS.--Jejunium inutile, quod et quale, LIII, 233 . Jejunium cum eleemos
 S. LEO MAGNUS.--Jejunium sine eleemosyna non tam purgatio animae quam carnis afflictio est, magisque ad avaritiam quam ad continentiam referendum est, quando aliquis sic a cibo abstinet, ut etiam a pietate jejunet, LIV, 175 . Nostra jejunia abundent fructibus largitatis, et in pauperes Christi benignis sint fecunda muneribus, ibid. Jejunio addenda eleemosyna, 172 . Et oratio, 173 . Jejunium quomodo observandum, LV, 106 . Non solum a cibis carnalibus, sed etiam a noxiis animi delectationibus jejunandum, 110 .
 
 
-[0545] {#pl.220.0545}
+[545] {#pl.220.545}
 S. MAXIMUS.--Sanctificat ille jejunium cujus cor adulatio potentum amicorum parentumque gratia, clientum parva magnaque munuscula a recti tramite non avertunt. Sanctificat jejunium suum, cujus justitia cor non vilescit. Sanctificat jejunium qui flammas saevientis iracundiae mansuetae mentis placabilitate restinguit; qui lascivientes oculos turpi ab aspectu habenis castitatis avertit; qui conviciorum jacula, scuto patientiae repercussa dispergit; qui litigantium tumultus pacifici sanitate sermonis, et linguae prudentioris arte compescit; qui consurgentes in semetipso vanarum cogitationum spinas evangelico sulcante vomere, velut quidam pectoris sui arator excidit; qui inopias egenorum pro quantitate substantiae suae miserantis manus humanitate solatur; qui praeceptis divinae legis intentus, diabolica a corde suo respuit tentamenta, LVII, 307 , 308 . Si volumus Deo placita exhibere jejunia, simus in corde fortes, in judiciis justi, in amicitia fideles, in injuriis patientes, in contentionibus moderati; refugiamus turpiloquia, adversus iniqua constantes, in conviviis sobrii, in charitate simplices, inter subdolos cauti, condolentes tristibus, contumacibus resistentes; in suspicionibus parci, inter maliloquos taciti, inter humiles coaequales, ibid.,
 S. FULGENTIUS.--Voluntarium jejunium esuriem sublevet jejunantium, ut in fructu misericordiae tuorum possit jejuniorum fecunditas apparere, LXV, 321 . Jejuniis adhibenda temperies, ut corpus nostrum nec saturitas excitet, nec inedia immoderata debilitet, 332 .
 S. BENEDICTUS.--Jejunium in pane et aqua in poenam ebrietatis, LXVI, 320.--Violatae abstinentiae, 640 . Violati silentii, 365.
@@ -154,7 +153,7 @@ HAYMO.--Non est tantummodo jejunandum a concupiscentia ciborum; seb ab omni laet
 S. PASCHASIUS.--Hominibus ille jejunat, qui favore eorum captus vanam gloriam quaerit. Ille vero Deo Patri qui propter ejus amorem sese macerat, et quod sibi subtrahit alteri largitur, CXX, 303 . In diebus jejuniorum nostrorum, nec caput sufficit misericordiae operibus perungi sine pura conscientia, neque conscientiam sufficit lavare ab operibus peccati, si non bona quae possumus instanter agamus, ibid. Ut reniteat caput Spiritus sancti gratia perfusum, purgetur conscientia ab omni labe peccati, et lavetur fonte lacrymarum, quatenus jejunium acceptabile fiat, et nos Spiritus sancti gratia delibutos candidioresque commendet, ibid.
 
 
-[0546] {#pl.220.0546}
+[546] {#pl.220.546}
 RATHERIUS.--Abstinentia nostra, nisi sit triformis, est per omnia ad perfectionem inutilis, ut primum a meditatione prava, secundo a locutione noxia, tertio ab operatione, pro Dei timore vel amore, perversa cessemus, CXXXVI, 692 . Jejunandum a vitiis abstinendo, 691 . Male jejunant, qui quod subtrahunt ventri, non tribuunt pauperibus; sed aut ventri aut mammonae reservant, 695 . Reprehensi qui abstinentiae diebus a peccatis non abstinent, ibid. Nulla solemnitate amplius delectatur Deus quam illo jejunio, quo cibo abstinetur et a vitiis, 567. Cum jejunio jungenda oratio et eleemosyna.
 RADULPHUS.--Habenda est recta intentio in jejunio, in mente misericordiae compassio; in conscientia munditia, in coelo thesauri repositio, CLV, 1782 .
 RUPERTUS.--Jejunantium distantia triplex, dum jejunant alii propter Dei regnum; alii propter infaustam memoriam casuum adversorum; alii propter humanae laudis appetitum, ut glorificentur ab hominibus tanquam justi, quia misera ambitione repleti sunt, CLXVIII, 1438 . Qui jejunantes caput suum non unxerunt, nec faciem suam lavarunt, hi sunt quorum thesauros in terra thesaurizatos tinea vel aerugo demolita est, quia valde tineosum caput est et aeruginosa facies, ubi totus jejunii fructus est videri et glorificari ab hominibus, dum propter tristitiam tristemque vultus maciem, hypocritae nequam sancti putantur, ibid.
@@ -168,7 +167,7 @@ ALANUS DE INSULIS.--Non prodest jejunium corporis absque jejunio mentis. Quid en
 GUNTHERUS.--Conveniunt haec jejunanti: mentis constantia, corporis munditia, spiritualis laetitia, in vultu hilaritas, in verbis et factis maturitas, in cibo et potu sobrietas, CCXII, 209 .
 
 
-[0547] {#pl.220.0547}
+[547] {#pl.220.547}
 INNOCENTIUS III. De modo jejunii, CCXVII, 364 .
 
 ### II.-- De jejunii virtute et efficacia.
@@ -186,7 +185,7 @@ S. PAULINUS.--Jejunium, quo ab omnibus vetitis abstinemus, est animae vestimentu
 S. BENEDICTUS.--Jejunium conservandae castitati inservit, LXVI, 334.
 
 
-[0548] {#pl.220.0548}
+[548] {#pl.220.548}
 S. GREGORIUS TURON.--Jejunii efficacia, LXXI, 193 .
 Vita Patrum. --Abstinentia hostis domesticus infirmatur, LXXIII, 866 . Daemon fugatur, 436 . Jejunium passiones superat, 768 . Hostem domesticum debilitat. 866 . Frenum est peccati, 868 . Monachi condimentum est; siccat fistulas delectationum, mentem elevat, ibid. Jejunium et vigiliae animam humiliant, 1014 .
 S. GREGORIUS MAGN.--Abstinentiae sacrae fructus et dignitas, LXXIX, 323 . Abstinentia multi carnis motus enervantur, 324 . Abstinentia cum humilitate potest fornicationem superare, 397 .
@@ -202,7 +201,7 @@ S. MARTINUS Legion.--Moyses per jejunium quadraginta dierum et noctium a Domino 
 ALANUS DE INSULIS.--Jejunium carnem macerat, animam elevat, concupiscentiae fomitem refrenat, excitat rationem. Jejunio meruit Moyses Dei colloquium, Daniel interpretationem somniorum, Elias subsidium, Ninivitae remissionem peccatorum, CCX, 177 . Jejunium valet ad medicinam corporis et animae, conservat corpus a morbo, animam a peccato, 178 .
 
 
-[0549] {#pl.220.0549}
+[549] {#pl.220.549}
 GUNTHERUS.--Jejuniorum effectus est: daemonum expulsio, malarum cogitationum exclusio, peccatorum remissio, vitiorum mortificatio, futurorum bonorum exspectatio, coelestium gaudiorum perceptio, CCXII, 210 .
 INNOCENTIUS III.--Valet jejunium ad iram Dei placandam et veniam impetrandam; ad poenam vitandam, et nequitiam exstirpandam; ad munditiam retinendam, et ignorantiam repellendam; ad victoriam consequendam et gratiam obtinendam, CCXVII, 357 et seqq.
 
@@ -225,7 +224,7 @@ HUGO A S. VICT.--Maceratio carnis jejuniis attenuanda est, ne nova prurigine ad 
 S. BERNARDUS. Non potest quisquam accipere perfectionem virtutum, nisi prius domuerit in se ventris gulam, CLXXXIV, 1244 . Sicut per abstinentiam omnes virtutes spirituales radiantur atque aedificantur in anima, ita et per suavitatem ciborum omnia vitia nutriuntur et confortantur in corpore. Nemo potest a semetipso tentationes daemonum expellere, nisi refrenaverit in se appetitum gulae, ibid. Jejunandum et abstinendum a cibis. Aridum portandum corpus. Per cibum et potum crescit luxuria. Si per gulam et ingluviem peccavimus, quid restat nisi ut per abstinentiam reparemur? CLXXXIII, 678 . Jejunet oculus qui depraedatus est animam, jejunet auris; jejunet lingua, jejunet manus, jejunet ipsa anima, 176 . Jejunet oculus a curiosis aspectibus et omni petulantia; jejunet auris a fabulis et rumoribus, jejunet lingua a detractione et murmuratione, ab inutilibus, vanis atque scurrilibus verbis; jejunet manus ab otiosis signis, et ab operibus omnibus, sed et multo magis anima ipsa jejunet a vitiis et propria voluntate sua, ibid.
 
 
-[0550] {#pl.220.0550}
+[550] {#pl.220.550}
 S. MARTINUS LEGION. Jejunet in nobis perniciosa luxuries, jejunet sumptuosa ventris inglivies. jejunet omnis iniquitas perversa; jejunet contentio odiosa; jejunemus ab epulis, et maxime a vitiis, CCVIII, 731 .
 
 ### IV.-- De jejunii tempore.
@@ -242,7 +241,7 @@ Liturgia Mozarab. --Jejunium Epiphaniae, LXXXV, 224 . Kalendarum Januarii, ibid.
 S. FRUCTUOSUS.--A Pascha usque ad Pentecosten observanda sunt jejunia, a Pentecoste usque ad octavo decimo Kalendas Octobris, ab octavo decimo Kalendas Octobris usque ad Pascha sollicite jejunandum est, et in Quadragesima vino et oleo penitus abstinendum, LXXXVII, 1107 , 1108 .
 
 
-[0551] {#pl.220.0551}
+[551] {#pl.220.551}
 S. BONIFACIUS.--De jejuniis Quadragesimae, LXXXIX, 867 .
 S. BERTORIUS.--Mensis primi hebdomada prima feria quarta et sexta et Sabbato jejunandum usque ad vesperum, CXXVI, 987 . Mensis quarti, id est Junii hebdomada secunda, feria quarta et sexta et Sabbato jejunandum usque ad Nonam. De reliquis jejuniis, 988.
 ANASTASIUS.--Jejunium quatuor temporum servare mandavit S. Calixtus, CXXVII, 1317 . Jejunium Sabbati imperavit S. Innocentius I, CXXVIII, 147. Jejunium VII hebdomadarum ante Pascham Telesphorus, CXXVII, 1175 . Jejunium nulla ratione die Dominica aut fer. V peragatur, 1499 .
@@ -267,7 +266,7 @@ S. PAULINUS NOLAN.--Jejunium quadragesimale quomodo Paulino observatum, LXI, 226
 Vita Patrum. --Abstinentia Abban ab aqua, LXXIV, 41 . Abraamis, lactucis, intybis et apiis vitam ducentis, in autumno vero fructibus, 77 . Aaepsimae lente madefacta viventis, ibid. Item Damiani, discipuli Polychronii, 95 . Adolii, altero tantum die comedentis, in Quadragesima vero post quintam diem se reficientis, LXXIII, 1191 . Ammonii, nihil coctum unquam gustantis, 1103 . Item suorum 1175 . Ammoy, in morbo etiam ciborum incuriosi, 865 . Anaxamontis, paucissimo cibo contenti, LXXIV, 139 . Antonii, pane, sale et aqua duntaxat utentis, LXXIII, 132 . Item Palaemonis, 221 . Item monachorum Evagrio cohabitantium. Arsenii, parcissimo cibo contenti, 865 . Barlaam, aqua et oleribus victitantis, 564 . Benjamin, triennio oleum non gustantis, 895 . Candidae, a carnibus, 1211. Cononis, XXX annis semel in hebdomada panem comedentis, et aquam bibentis, LXXIV, 120. Eliae jam episcopi a vino abstinentis, 134 , Elpidii, Sabbato tantum et die Dominica comedentis, LXXIII, 1192 . Esii ante solis occasum cibum non sumentis, 819 . Alterius Evagrii aqua et oleribus tantum victitantis, 1183. Eusebii cicere et fabis aqua madefactis se nutrientis, LXXIV, 79 . Ejusdem, XV caricis Quadragesimam transigentis, ibid. Hilarionis, in monachatu nihil occisum comedentis, 865 .
 
 
-[0552] {#pl.220.0552}
+[552] {#pl.220.552}
 Joannis, ad decennium omni cibo corporali se privantis 1152. Joannis, a viatico se abstinentis, quia ei senior non benedixerat, LXXIV, 146 . Macarii Romani, triennio herbis viventis, LXXIII, 424 . Macarii Alexandrini et suorum ab uva, 1112 . Annis VII tantum cruda comedit, ibid. Macedonii, hordeo madefacto se sustentantis, LXXIV, 65 . Marciani, nunquam ad satietatem comedentis aut bibentis 27 . Mariae Aegyptiacae, septem decim annis in eremo tribus panibus victitantis, LXXIII, 683 . Deinde herbis contentae, 684 . Monachi cujusdam ab omni potu abstinentis, 824 . Item alterius senis XI diebus a potu se continentis, 872 . Monachi alterius, ab omni potu etiam in ardentissima febri, in agro metentis, et ne spicam quidem sine venia comedentis, 867 . Monachorum circa Jordanem commorantium, tempore Quadragesimae, 675 . Eorumdem pane non vescentium, LXXIII, 1195 . Monachorum septem, herbis, pomis et rore viventium. 804 . Monachorum in Scythia ab omni jusculo abstinentium, 865 . Moysis duodecim unicis sicci panis viventis, 1120 . Onuphrii dactylis et herbarum foliis victitantis, 215 . Pachomii, qui toto conversionis suae tempore nulla unquam fuit creatura satiatus, 262 . Palaemonis, pane, sale, et aqua tantum victitantis, 233 . Pauli Galatae, sextario lentis et parvo vasculo aquae Quadragesimam transigentis, 1028 . Pauli Nazarbensis, quinquaginta annis panis eleemosyna ab Ecclesia ministra viventis, LXXIV, 139 . Petri Pyoni, tepida aqua pro vino utentis, 868 . Philoromi, a coctis, 1194 . Pior, aqua salsa, uno paximatio, et quinque olivis victitantis, 757 . Pityrionis, bis tantum in hebdomada comedentis, 1177 . Polychronii, septem dies jejunare soliti. Posidonii a pane XL annis abstinentis, LXXIII, 1178 . Posthumii, aqua et oleribus tantum vescentis, 432 . Publii, panem ad trutinam comedentis LXXIV, 142 . Romani, pane, sale et aqua tantum contenti 62 . Veterum Scythiotarum, nunquam nisi hospitalitatis ergo cibum sumentium, 147 . Senioris cujusdam LXXIII, 740 Alterius etiam in morbo cibum recusantis, 872 . Item alterius aegroti, omnis cibi obliti, ibid. Senis cujusdam, XL diebus a potu se continentis, ibid. Simeonis Stylitae, septimo tantum die cibum sumentis, 325 . Sisvi, a vino abstinentis, ibid. Theodori pueri admiranda, 250 . Virginis cujusdam Sabbato tantum et Dominica comedentis, 1122 . Macarii vini pocula etiam aquae abstinentia castigantis, 767 .
 Jejunium Adolii V dierum, 1192. Cononis XXX annis, semel tantum in hebdomade comedentis LXXIV, 129 . Cyrae portentorum, 112 . Davidis, Eusebii discipuli, biduanum 140 . Eliae in juventute hebdomadarium LXXIII, 1155 Elpidii comedentis tantum Sabbatis et Dominicis, 1192 Eronis trium mensium, communione excepta, et quandoque olere agresti, 1133 . Euphrosiae triduanum et quatriduanum, 630 . Macarii mirandum, 1115 . Marci, hebdomadas integras jejunantis LXXIV, 126 . Theodori saecularis usque vesperam, annis XXII, praeter Sabbatis et Dominicis, 198 .
 S. GREGORIS MAGNUS.--Hic erat abstinentia tanta ciborum, ut infirmato stomacho lacessitus vix subsistere procul dubio videretur; LXXV 65 . Moyses ut legem percipere mereretur, bis quadraginta dies numero jejunavit, LXXIX, 321 . Elias ut Jezabel manus evaderet, quadraginta diebus in unius cibi fortitudine ad Oreb Dei montem pervenit. Jesus Christus per quadraginta dies in eremo jejunans, nullum cibum sumpsit, ibid.
@@ -277,7 +276,7 @@ HAYMO.--Christus quadraginta diebus et noctibus jejunavit. Item Moyses et Elias,
 S. PETRUS DAMIAN.--Rodulphi abstinentia, CXLIV, 1011 . S. Venerius non panem comedit, non vinum bibit, non coctum aliquid omnino gustavit; sed solis arborum pomis et herbarum radicibus vixit, 975 . Per continuum annum Romualdus nihil aliud in cibum habuit, nisi tantum per singulos dies ex uno pugillo elixi ciceris vixit, 961 . Abstinentia Caesaris Augusti quanta, CXLV, 565 . Abstinentia quorumdam fratrum eremitarum commendatur, 543 .
 
 
-[0553] {#pl.220.0553}
+[553] {#pl.220.553}
 HONORIUS.--Dominus quadraginta diebus absque cibo jejunavit; Moyses bis quadraginta diebus ab omni cibo abstinuit; Elias quadraginta diebus jejunus permansit; Daniel tres septimanas absque cibo fuit, CLXXII, 650 .
 S. BERNARDUS.--Christus praedicaturus jejunat; Elias, ut curru igneo levaretur, jejunat; Ninivitae excidium suum jejunio redimunt; Esther jejunio populum servat, et Assueri indignationem sedat; Joannes Baptista totam vitam jejunio transigit ad viam Evangelio sternendam, CLXXXII, 705 . Cujusdam novitii mirabilis abstinentia, ibid.
 PETRUS CANTOR.--Paulus primus eremita semper jejunavit, quousque de coelis panis sibi mitteretur, CV, 328 . Hilario quinque caricis in die per quindecim annos contentus fuit. Sancta Aegyptiaca quadraginta annis vixit de duobus panibus et radicibus. Hieronymus contentus fuit vili olusculo, pane cribrario et aqua, ibid.
@@ -294,7 +293,7 @@ Finis nobis jejuniorum nostrorum, ad iter nostrum. Quid sit ipsum iter, et quo t
 De jejunio XXXVIII, 811 ; De jejunio et abstinentia, XXXVIII, 1043 ; Sermo de utilitate jejunii, XL, 707; De jejunio et ubi fuit institutum, XL, 1275 .
 
 
-[0554] {#pl.220.0554}
+[554] {#pl.220.554}
 BENEDICTUS (S.) Anianens. abb.,--qualiter ordo jejuniorum teneatur, CIII, 438 ; De modo jejunandi, CIII, 524 ; De jejuniis, CIII, 566 , 694 .
 BERNARDUS (S.), Claraevallens. abb.,--De jejunio, CLXXXIII, 176 ; de duplici vitio jejunantibus timendo, CLXXXIII, 743 ; De abstinentia, CLXXXIV, 716 .
 BRUNO (S.), Signiens. episc.,--De abstinentia, CLXV, 936 .
@@ -312,7 +311,7 @@ Liber de jejunio, CCXII, 207 .
 HILARIUS (S.), Pictaviens. episcop. De jejunio, XIV, 697 . De origine et antiquitate jejunii, XIV, 700 . Sermo de jejunio. XVII, 644 .
 
 
-[0555] {#pl.220.0555}
+[555] {#pl.220.555}
 HILDEBERTUS, Cenomanes. mon.--De jejunio, CLXXI 442 .
 HILDEGARDIS (sancta) abbatissa,--In abstinentia discretionem esse servandam, CXCVII, 319 .
 HUGO DE S. VICTORE.--De jejunio, CLXXXVI, 891 . De tribus gradibus abstinentiae, CLXXVII, 548 . De duplici fructu jejunii, 553 .
@@ -334,7 +333,7 @@ PASCHASIUS RADBERTUS (S.), Corbeiens. abb.--De jejunandi modo, CXX, 302 .
 PETRUS, Cantor.--Jejunio generali abstinetur ab omni peccato mortali; jejunio speciali, de quo hic, a cibo et potu. Hoc consecravit Dominus, jejunans in deserto quadraginta diebus et quadraginta noctibus, quod praefiguratur per jejunium Moysis, et jejunium Eliae. De hoc ait Propheta in persona Domini: « Humiliabam in jejunio animam meam. » Et Dominus in Evangelio: « Hoc genus daemonii non potest ejici, nisi in oratione et jejunio. » Et Apostolus: « Exhibeamus nos sicut Dei ministros, in multa patientia, in jejuniis, etc. » Et Dominus: « Cum autem jejunatis, nolite fieri sicut hypocritae tristes, etc. »
 
 
-[0556] {#pl.220.0556}
+[556] {#pl.220.556}
 Est autem jejunium avari detestabile, et est jejunium medici indifferens; et est jejunium hypocritae et superbi exsecratio . . . Et est jejunium christiani in maceratione carnis, siccum et sobrium . . .
 Haec fuit via sanctorum pallidorum et exsanguentium tendentium ad patriam. Ut enim testatur S. Hieronymus in Vita S. Pauli, Paulus primus eremita semper jejunavit, quousque de coelis sibi panis mitteretur. Qui duplicatus est, cum ad eum veniret Antonius. Cui ille: Eia, frater, comedamus; duplicata est nobis annona. Et quod incredibile vobis videtur, S. Hilario quinque caricis in die per quindecim annos contentus fuit. Sed tunc senex et imbecillis frusto panis hordeacei refectus est. Sancta Aegyptiaca quadraginta annis vixit de duobis panibus et radicibus. S. Hieronymus contentus fuit vili olusculo, pane cribrario et aqua. Sed hoc arctissimum jejunium pro ignavia et corruptione nostra attingere non possumus. Sit ergo nobis jejunium arctum de pane et aqua, ita etiam ut rationabile sit obsequium nostrum . . . , CCV, 527 , 528 .
 PONTIUS abb.--De jejunio et abstinentia, CLXIII, 1478.

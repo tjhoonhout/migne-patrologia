@@ -1,17 +1,17 @@
 ---
-id: pg.081.1841
-sigla: pg.81.testimonies-on-theodores-old-testament-commentaries-testimon
+id: pg.081.1841.grc
+work: pg.081.1841
 title: "Testimonies on Theodore’s Old Testament Commentaries (Testimonia de Theodori commentariis in Vetus Testamentum)"
-work: "Testimonies on Theodore’s Old Testament Commentaries (Testimonia de Theodori commentariis in Vetus Testamentum)"
 creator: "Theodoret of Cyrus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 81"
+authority-type: father
+edition: "PG 81"
 columns: "15–17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1841.xml)"
 status: current
-anchors: "sigla.reference — {#pg.81.colN}"
+anchors: "migne-column — {#pg.81.colN}"
 ---
 
 # Testimonies on Theodore’s Old Testament Commentaries (Testimonia de Theodori commentariis in Vetus Testamentum)
@@ -19,14 +19,11 @@ anchors: "sigla.reference — {#pg.81.colN}"
 **Author**: Theodoret of Cyrus  
 **Series**: PG 81  
 **Columns**: 15–17  
-
 [15] {#pg.81.15}
 
-### TESTIMONIA
-De Theodoreti Commentariis in Canticum canticorum, Isaiam, Jeremiam, Ezechielem, Danielem et duodecim Prophetas minores.
+### TESTIMONIA De Theodoreti Commentariis in Canticum canticorum, Isaiam, Jeremiam, Ezechielem, Danielem et duodecim Prophetas minores.
 
-### DE CANTICO CANTICORUM.
-Theodoretus ipse in Præfatione ad Psalmos.
+### DE CANTICO CANTICORUM. Theodoretus ipse in Præfatione ad Psalmos.
 Οἱ μὲν γὰρ τοῦ Ἄσματος τῶν ᾀσμάτων ἐπήγγειλαν τὴν σαφήνειαν· οἱ δὲ τοῦ ἀνδρὸς τῶν ἐπιθυμιῶν ἐπεθύμησαν διαγνῶναι τὴν προφητείαν· ἄλλοι τοῦ θεσπεσίου Ἰεζεκιὴλ, καὶ ἕτεροι τῶν δώδεκα Προφητῶν τὰς τῇ ἀσαφείᾳ κεκρυμμένας προῤῥήσεις σαφεῖς αὐτοῖς γενέσθαι καὶ δήλας ἐζήτησαν.
 
 ### Pelagius II (1), in epistola ad Eliam Aquileiensem et alios Istriæ episcopos.
@@ -43,15 +40,13 @@ Theodoretus ipse in Præfatione ad Psalmos.
 ### Nicephorus lib. XIV, cap. LIV, Opera recensens Theodoreti.
 Εἰς τοὺς δεκαὲξ προφήτας ἕτερον τεῦχος ποιεῖ.
 
-### IN ISAIAM.
-Theodoretus ipse in librum quartum Regum, quæst. LII.
+### IN ISAIAM. Theodoretus ipse in librum quartum Regum, quæst. LII.
 Ἀλλὰ γὰρ περιττὸν οἶμαι ταυτολογεῖν· ταῦτα γὰρ, τὸν προφήτην Ἡσαΐαν ἑρμηνεύων, ἀνέπτυξα.
 
 ### Idem ad Jeremiæ caput XXI.
 Καὶ τὸν περὶ τούτου λόγον ἐν τῇ τοῦ θείου Ἡσαΐου ἑρμηνείᾳ διὰ πλειόνων τεθείκαμεν.
 
-### IN JEREMIAM.
-Theodoretus ipse in librum quartum Regum, quæst. LVII.
+### IN JEREMIAM. Theodoretus ipse in librum quartum Regum, quæst. LVII.
 Τὰ δὲ κατὰ τὸν Ἰωαχὶμ, καὶ Ἰωακεὶμ, καὶ Ἰεχονίαν, καὶ Σεδεκίαν, πλατύτερον ὁ θεῖος Ἱερεμίας συνέγραψε. Κἀκείνην δὲ τὴν βίβλον διὰ τῆς θείας χάριτος πᾶσαν ἡρμηνεύσαμεν.
 
 

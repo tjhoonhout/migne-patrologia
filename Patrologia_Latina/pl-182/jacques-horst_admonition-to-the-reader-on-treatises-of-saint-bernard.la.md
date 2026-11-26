@@ -1,17 +1,17 @@
 ---
-id: pl.182.5853
-sigla: pl.182.admonition-to-the-reader-on-treatises-of-saint-bernard
+id: pl.182.5853.la
+work: pl.182.5853
 title: "Admonition to the Reader on Treatises of Saint Bernard"
-work: "Admonition to the Reader on Treatises of Saint Bernard"
 creator: "Jacques Horst"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5853.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Admonition to the Reader on Treatises of Saint Bernard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Jacques Horst  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 Monitum
 406 J. MERLONIS HORSTII MONITUM AD LECTORES.

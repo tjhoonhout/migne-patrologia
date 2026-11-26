@@ -1,17 +1,17 @@
 ---
-id: pl.087.6417
-sigla: pl.87.epistle
+id: pl.087.6417.la
+work: pl.087.6417
 title: "Epistle"
-work: "Epistle"
 creator: "Livinus of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6417.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Livinus of Metz  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Epistola
 S. LIVINI EPISCOPI ET MARTYRIS EPISTOLA, AD FLORBERTUM GANDAE ABBATEM
@@ -31,17 +30,17 @@ Audeo mira loqui, solem sine lumine vidi. Est sine luce dies, sic sine pace quie
 ### Sancti Bavonis Epitaphium a sancto Livino.
 
 
-[0346B] {#pl.87.0346b}
+[346B] {#pl.87.346b}
 Sancti Bavonis Epitaphium a sancto Livino.
 Qui patriae rector, spes gentis, gloria regni, Magnorum primus qui modo magnus eras: Non qui magnus eras te gloria magna beatum, Sed contempta decus gloria magna facit. Pro Christo pauper, despectus, vilis, egensque, Et Christi famulis nunc caput atque decus. Defunctum revocans qui morti jura tulisti Monstras quippe tibi jura patere poli. Quam tu fundasti quae te tenet, inclyte Bavo, Ecclesiam, meritis protege, sancte, tuis.
 
 ### Epistolae Epilogus.
 
 
-[0346C] {#pl.87.0346c}
+[346C] {#pl.87.346c}
 Epistolae Epilogus.
 Haec, Florberte pater, Livinus carmina mittens, Inscriptum lateri munus habere dedi: Ut cum vastatus fiet locus ille ruina, Carmina conservet obrutus ista lapis.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Nunc Hauthem, pagus territorii Alostensis, tertio milliari a portu Gandavo.

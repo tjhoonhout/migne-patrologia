@@ -1,17 +1,17 @@
 ---
-id: pl.102.6363
-sigla: pl.102.letters
+id: pl.102.6363.la
+work: pl.102.6363
 title: "Letters"
-work: "Letters"
 creator: "Leo III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6363.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Leo III  
 **Series**: PL 102  
 **Columns**: 102  
-
 [102] {#pl.102.102}
 Epistolae
 S. LEONIS III EPISTOLAE.
@@ -469,5 +468,5 @@ At sunt interim nonnulli adhuc qui divina flocci faciunt, propriaeque existimati
 Caeterum nostras hasce synodicas litteras Michaeli sanctissimo Christoque dilecto Philadelphiae civitatis metropolitano, ad dilectam desideratamque fraternitatem vestram deferendas tradidimus. Et quamvis ex sermone et colloquio quod cum eo miscuimus, conjecturam facientes, non dubitemus quin omni cum humanitate eum suscepturi laetisque oculis aspecturi sitis, rogamus nihilominus propter nostram parvitatem, ut germane, familiariter honorificeque a vobis excipiatur reficiaturque. Is enim est qui sincero fervidoque affectu vestram dilectionem complectitur, magnumque in rebus ecclesiasticis studium promptitudinemque declarat, et in sermone, vitaeque integritate, et virtute admodum excellere videtur, qui etiam Deo illum dirigente, animumque vestrum permovente ad majorem nostram laetitiam spiritualem perfectioremque nostrae in Domino dilectionis affectionem, dilectionis concordiaeque symbola, hoc est, venerandas vestras litteras hisce praesentibus respondentes ad nos est relaturus. Universam quae vobiscum agit fraternitatem plurimum salutamus in Christo. Vale in Domino. Ora pro nobis, sanctissime et beatissime frater, mediatorem et synergum apud Deum communem patronum fautoremque nostrum, magnum illum principemque apostolum adeptus, cui pro nobis indignis illius servis intercessiones offerre ne graveris. In signum autem charitatis, quae inter nos in Domino intercedit, misimus fraternae vestrae beatitudini encolpium aureum, cujus alterum latus crystallo est inclusum, alterum opere fusili effigiatum; habet id intra se alterum encolpium, cui pretiosorum lignorum particulae caelatae insertae sunt; accessit his candidum sticharium, et castanei coloris contextum phenolium, tum epitrachelium quoque et enchirium auro variegata et ornata. Isthaec mnemosyni loco ad misericordem illum apostolatum Deo duce transferenda submisseque offerenda sindoni eleganter involvi plumbeoque sigillo obsignari curavimus.
 
 
-[102] {#pl.102.102}
+[102] {#pl.102.102.2}
 Quae nunc Anglia, olim in dicebatur Saxonia transmarina. De Saxonia oblata a Carolo Magno sancto Petro sunt etiam litterae Gregorii papae VII, suo loco recitatae. Eodem pariter anno patriarcha Hierosolymorum per suum monachum misit ad Carolum Magnum sacrosancti sepulchri Redemptoris nostri claves, quem dimittens ipse Carolus Zachariam presbyterum illi adjunxit, qui dona ad loca illa sancta deferret ( Annales Francorum ). Innotuerat in Oriente etiam tanti regis Christianissimi pietas atque potentia, adeo ut ad hunc unum respicerent omnes tanquam unicum Christianae religionis, temporibus istis perditissimis, quibus sub Saracenorum jugo gemebant, decus et ornamentum. Porro pro restauratione ecclesiarum Hierosolymorum Carolus collectam more majorum indixit. Est ea de re titulus in ejus Capitularibus his verbis inscriptus: De eleemosyna mittenda in Jerusalem, propter ecclesias Dei restaurandas, proximo natali Domini. Hanc et novem sequentes edidit an. 1655 Helmstadii Hermannus Conringius, sed pro solemni haereticorum more foedissimis adversus Ecclesiam catholicam ejusque supremos pontifices criminationibus atque calumniis conspurcatas. Reverendissimus suisque pro Ecclesia catholica scriptis, disputationibus ac laboribus longe clarissimus vir, dominus Joannes Pistorius theologus, jurisconsultus, ac medicus celeberrimus, sacrae Caesareae majestatis consiliarius amplissimus, patronus mihi jugi observantia colendus, ex amplissima nobilissimaque ejusdem sacrae Caesareae majestatis Viennensi bibliotheca misit ad me antiquum manuscriptum codicem, in quo inter alia antiqua monumenta hanc Leonis papae III epistolam ad Riculphum Moguntinae Ecclesiae archiespiscopum inscriptam inveni, descripsi, et in hanc nostram epistolarum, decretalium et conciliorum novam editionem transtuli. Idem codex habebat manuscriptum concilium Moguntinum primum, quod auctoritate Riculphi archiepiscopi Moguntinensis sub Leone papa III, anno Domini 813, celebratum fuit. Sed cum illud a principio ejus quod exstat in editione Suriana parum discreparet, in fine autem mutilum esset, nullas, vel saltem pauculas lectionis varietates in margine annotavi. Ab eodem viro Christianae reipublicae et Ecclesiae amantissimo manuscriptum originale exemplar concilii Constantiensis non sine magnis ejus impensis laboribus et molestis Constantia ad me transmissum est; quo fructu quave utilitate totius Ecclesiae, infra indicabimus. Caetera hujus aliorumque doctissimorum virorum studio et industria reperta, et huic nostrae editioni communicata fuerunt, locis opportunis gratissimo affectu commemorabo; non alia sane intentione, quam ut intelligas, lector charissime, nihil huic operi insertum vel superadditum esse quod non a doctissimis iisque probatissimis viris acceptum fuerit. SEV. BINIUS. Summarium hujus epistolae accuratissimum exhibet Ignatias Nicephori discipulus in ejus Vita die 13 Martii apud Henschen., cap. 4.[ HARDUINUS]. The Latin and Greek versions of the following letter are printed in parallel in Migne. Graecum textum contulimus cum ms. cod. optimae vitae bibliothecae Seguierianae, in plerisque porreximus et illustravimus. Exstat apud Baronium, an. 811, vetus ejusdem epistolae interpretatio, et quam ex codice ms. Virdunensi descriptam misit ad cum R. P. Fronto Ducaeus S. J., qui etiam primus Graeum textum ab Hier. Commelino excusum versioni Peltanicae e re gione adjunxit. Verius, κατὰ κλήσεις . . . . . . περὶ χωρεῖν: ut sit sententia; secundum appellationes, ratione naturalis conjunctionis, eas in se invicem existere pie intelligamus .[HARDUINUS.] Hic desinit codex Siguierianus postremo folio abscisso.

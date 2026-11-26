@@ -1,17 +1,17 @@
 ---
-id: pl.148.3104
-sigla: pl.148.on-the-office-of-priests
+id: pl.148.3104.la
+work: pl.148.3104
 title: "On the Office of Priests"
-work: "On the Office of Priests"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3104.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On the Office of Priests
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 De officio presbyterum
 BERNALDI DE PRESBYTERUM OFFICIO TRACTATUS.
@@ -92,5 +91,5 @@ XII. Benedictionem quoque super populum, quam S. Hieronymus in epistola sua ad R
 XIII. Beatus quoque Damasus ad compescendam chorepiscoporum insolentiam arctissime officium tam presbyteri quam chorepiscopi circumscripsit, utpote quos idem esse judicavit: non tamen sibi vel suis successoribus praescripsit, quin presbyteris quaedam concedere possent, quae ipse eorum officio proprie non attinere praedixit. Nihil autem nos eorum potestati contra canonicam auctoritatem et ecclesiasticam consuetudinem arrogare debemus, etsi in quorumdam sententiis non adeo authenticis quaedam eis supra modum concessa legamus, ut in Regensi concilio capitulo 4 10 presbyteris conceditur, ut virgines consecrare et neophytos consecrare possint: quod apostolica auctoritas et ecclesiastica consuetudo penitus eis intercludit. Ipsi chorepiscopi et presbyteri etiam caveant sibi, ne illicita temere praesumant, ne de eorum praesumptione veraciter dicatur, quod B. Damasus papa de hujusmodi praesumptoribus verissime protestatur (epist. 5; LABB., t II, pag. 876) : Chorepiscopi, inquit, sive presbyteri, qui illicita praesumebant, quod agebant actum non erat; et propterea multi in securitatem lapsi ecclesiastico fraudabantur et frustrabantur ministerio. Quapropter et adhuc caveant presbyteri in officiis ecclesiasticis illicita et inconcessa usurpare, ne canonica ultione merito multentur, cum per temerariam usurpationem etiam fideles ecclesiastico ministerio defraudare judicentur.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Raitenbuch, vulgo Rotenbuch, celebre est canonicorum regularium collegium ad fluvium Ambronem in superiore Bavaria, ubi cellam hic loci pridem constructam Welfo I, Bavariae dux, cum conjuge sua circa ann. 1080 canonicis tradidit. Vid. Monumenta Raitenbuchensia, t. VII Monum. Boie. Gregorii VII strenuus adjutor fuit hic Anselmus, cujus vita descripta exstat in Tengnagelii collectione Monumentorum contra schismaticos p. 83, agitque de eo saepius Bernoldus noster in Chronico, maxime ad annum 1066, quo ejus obitum refert. Acceperunt enimvero utramque in ordinatione, posteriorem tamen nonnisi ex licentia seu approbatione episcopi exercendam: quo sensu hic intelligendus est Bernaldus. Non de moderno ordinationis ritu hic loquitur Bernaldus, quo disertis verbis recens ordinato presbytero datur ab episcopo potestas remittendi peccata; sed de more sui temporis, quo necdum adhibebantur verba illa: Accipe Spiritum sanctum, quorum remiseris, etc., cum tertia manuum impositione; prout inter alios observat Drouven, De re sacrament., t. II, p. 362: Tertia manuum impositio cum oratione conjuncta nec olim solemnis in Ecclesia fuit, cum de ea antiqua Latinae Ecclesiae ritualia ante duodecimum saeculum scripta altum sileant; nec etiamnum ab omnibus observatur, cum in Graecia et Oriente praetermittatur. Atqui saeculo adhuc undecimo haec scripsit Bernaldus. Omnino hic legendum videtur excusat, ut hic sit sensus, eum non esse absolutum a peccatis, qui sciens confitetur presbytero nondum ab episcopo, ut modo loquimur, approbato; bene vero, si id fecerit, bona fide illum approbatum existimans, quod plures theologi docent, defectum jurisdictionis tunc per Ecclesiam suppleri statuentes. Patet hinc satis aperte Bernaldum opusculi hujus auctorem illum ipsum esse Bertholdam Constantiensem presbyterum, qui in Chronico ad annum 1084 eadem de se memorat. Hinc quoque palam fit, auctorem nostrum non negasse omnino, presbyteris absolvendi potestatem in ordinatione conferri, sed tantum ejusdem exercitium seu jurisdictionem, quam utique a potestate ordinis distinguunt moderni theologi, terminis duntaxat, non doctrina etiam ab antiquis discrepantes. Est haec epistola 95 S. Hieronymi (Opp., t. IV, p. II, p. 769) scripta ad Rusticum monachum, qualis tunc adhuc erat, factus postea Narbonensis episcopus, de quo agitur in Gallia Christiana (t. VI, p. 7) Similia de subdiaconis scribit saec. IX Amalarius Fortunatus l. I De div. offic., c. 11, et Micrologus Bernaldo coaevus, De eccles. observat., c. 8: Solis subdiaconis, inquit, inter inferiores gradus Romana auctoritas concedit, ut sacris vestibus induti Epistolam legant ad missam; quod tamen non ex sua consecratione, sed potius ex ecclesiastica consensione meruerunt obtinere. Unde tunc necdum usitata erat libri Epistolarum traditio in eorum ordinatione, quae etiam abest in omnibus ritualibus Latinis ante quadringentos annos scriptis. Concilium Regiense in Provincia 29 Nov. celebratum ann. 439, praeside S. Hilario Arelatensi. Vid. Labb., t. III, p. 1287 et Maurianorum nova collectio conciliorum Galliae t. I, p. 444.

@@ -1,17 +1,17 @@
 ---
-id: pl.129.4745
-sigla: pl.129.historical-notice-on-auxilius-the-frank
+id: pl.129.4745.la
+work: pl.129.4745
 title: "Historical notice on Auxilius the Frank"
-work: "Historical notice on Auxilius the Frank"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4745.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Historical notice on Auxilius the Frank
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Notitia historica
 NOTITIA HISTORICA.(Apud Fabricium, Bibliotheca mediae et infimae Latinitatis.)

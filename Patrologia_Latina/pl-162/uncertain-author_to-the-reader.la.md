@@ -1,17 +1,17 @@
 ---
-id: pl.162.614
-sigla: pl.162.to-the-reader
+id: pl.162.614.la
+work: pl.162.614
 title: "To the reader"
-work: "To the reader"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/614.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Ad lectorem
 LECTORI.

@@ -1,17 +1,17 @@
 ---
-id: pl.139.115
-sigla: pl.139.canons-to-wulfin
+id: pl.139.115.la
+work: pl.139.115
 title: "Canons to Wulfin"
-work: "Canons to Wulfin"
 creator: "Aelfric of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1476C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/115.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Canons to Wulfin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Aelfric of Canterbury  
 **Series**: PL 139  
 **Columns**: 139–1476C  
-
 [139] {#pl.139.139}
 Canones ad Wulfinum
 CANONES AELFRICI AD WULFINUM EPISCOPUM.(Edidit LABBEUS, Concil. general., tom. IX, col. 1003.--Habentur canones isti ad finem libri catholicorum sermonum, Anglice in ecclesia recitandorum, in celebri bibliotheca Corporis Christi, vulgo Sancti Benedicti Cantabrigiae, prout sequuntur.

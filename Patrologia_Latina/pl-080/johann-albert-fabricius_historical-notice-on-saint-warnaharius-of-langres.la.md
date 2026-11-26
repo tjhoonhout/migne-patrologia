@@ -1,17 +1,17 @@
 ---
-id: pl.080.4690
-sigla: pl.80.historical-notice-on-saint-warnaharius-of-langres
+id: pl.080.4690.la
+work: pl.080.4690
 title: "Historical notice on Saint Warnaharius of Langres"
-work: "Historical notice on Saint Warnaharius of Langres"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4690.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Historical notice on Saint Warnaharius of Langres
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Notitia historica
 NOTITIA HISTORICA IN S. WARNAHARIUM.(Fabric. Biblioth. med. et inf. aetatis.)

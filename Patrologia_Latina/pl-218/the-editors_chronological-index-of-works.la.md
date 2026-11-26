@@ -1,25 +1,24 @@
 ---
-id: pl.218.4146
-sigla: pl.218.chronological-index-of-works
+id: pl.218.4146.la
+work: pl.218.4146
 title: "Chronological Index of Works"
-work: "Chronological Index of Works"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
-columns: "218–0930"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 218"
+columns: "218–930"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4146.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Chronological Index of Works
 
 **Author**: The Editors  
 **Series**: PL 218  
-**Columns**: 218–0930  
-
+**Columns**: 218–930  
 [218] {#pl.218.218}
 Index operum chronologicus
 XV. INDEX CHRONOLOGICUS OMNIUM OPERUM VARIORUMQUE SCRIPTORUM QUAE IN NOVO PATROLOGIAE CURSU RECUDUNTUR, SIVE GENUINA SIVE DUBIA SIVE SPURIA ET ANONYMA SINT, ADJUNCTIS CUJUSQUE AUCTORIS NOMINE, AETATE ET QUALITATE; Una complectens recentiorum scripta quae ad eadem Opera auctoresve attinent. JUXTA ORDINEM TOMORUM CHRONOLOGICUM.
@@ -32,7 +31,7 @@ Per subsequentem indicem cito deprehenditur ordo quem in nostra hac editione sum
 TOMUS PRIMUS.
 
 
-[0799] {#pl.218.0799}
+[799] {#pl.218.799}
 TERTULLIANUS, presb. Carthag. (an. 245).
 OPERUM, tom. I.--PROLEGOMENA.--Praefatio ab editoribus hujus Novi Cursus Patrologiae, 9.--Vita Tertulliani, auct. Jac. Pamelio, 73.--Dissertatio de aetate et doctrina scriptorum Tertulliani a Gottf. Lumper, 85.--Paradoxa Tertulliani cum antidoto a Jac. Pamelio, 180. Proverbiales formulae apud Tertullianum receptae, 209.--Admonitio Sigeberti Havercampi, 249.
 SCRIPTA TERTULLIANI ORTHODOXI.-- Libri Apologetici: Apologeticus cum lectionibus var. et diversorum notis, 257.--Disquisitio de aetate hujus libri, auct. J. L. Mosheim, 535.--Libri II ad Nationes cum variant. lect. et commentario, 559.--Liber de testimonio animae, lect. var. et notae, 607.--Ad martyres, lect. var. et not., 619.--De Spectaculis, lect. var. et not., 627.--De idololatria, lect. var. et not., 661.--Ad Scapulam, lect. var. et not. 697.--Dissertatio in Apologeticum et quosdam Tertulliani libros. auct. Nic. Le Nourry, 705.
@@ -48,7 +47,7 @@ APPENDIX.--SCRIPTA DUBIA ET SPURIA TERTULLIANO ATTRIBUTA.--Carmina de Deo unico,
 ### TOMUS III (An. 252.)
 
 
-[0800] {#pl.218.0800}
+[800] {#pl.218.800}
 TOMUS III (An. 252.)
 Praefatio in duos sequentes tomos, I LXXXVIII.
 SS. PERPETUA, FELICITAS, etc., martyres. (An. 203).
@@ -68,7 +67,7 @@ SCRIPTA.--Epistolae, 700-837.--Variae S. Cypriani epistolae ad S. Cornelium atti
 APPENDIX.--Epistolae decretales dubiae, 841.--Concilia Carthaginensis sub S. Cypriano celebrata in causa lapsorum, 849.--Epistola synodica S. Cypriani ad S. Cornelium de Lapsis, 851.
 
 
-[0801] {#pl.218.0801}
+[801] {#pl.218.801}
 NOVATIANUS seu NOVATUS, presb. Romanus et haereticus. (An. 270).
 Dissertatio de Novatiano et ejus scriptis auct. Gothofr. Lumper, 843.
 SCRIPTA.--Liber de Trinitate, 885.--Epistola de cibis Judaicis, 953.--Epistola ad Cyprianum, 963.
@@ -101,7 +100,7 @@ SCRIPTA.--Epistolae II sed dubiae, 83.--Epistolae IV Dionysii Alex. Graeco-Latin
 S. DIONYSIUS, papa (An. 269).
 
 
-[0802] {#pl.218.0802}
+[802] {#pl.218.802}
 Notitia historica, 99.
 SCRIPTA.--Epistola advers. Sabellianos, Graeco-Latine scripta, 109.--Fragmenta epist. Graeco-Latine relata, 117.--Concilium Romanum in causa Dionysii Alex., 129.--Epistolae II S. Dionysii Alex., 131.
 S. FELIX, papa. (An. 272).
@@ -154,7 +153,7 @@ TOMUS VII.
 LACTANTII OPER. t. II. SCRIPTA.--Liber de opificio Dei seu formatione hominis, 9.--Lib. de ira Dei, 77.-- Dissertatio in lib. De ira Dei, auct. N. Le Nourry, 147.--Disquisitio de auctore libri de mortibus persecutorum. auct. N. Lestocq, 157.--Documenta libri de mortibus persecutorum, 171.--Dissertatio de ripa striga, auct. Dodwello, 175.--Chronologia Diocletiana, auct. Dodwello, 181.--Liber de mortibus persecutorum, ad Donatum confessorem, 189.--Fragmenta Lactantii, 274.
 
 
-[0803] {#pl.218.0803}
+[803] {#pl.218.803}
 SCRIPTA SUPPOSITA LACTANTIO.--Carmen inscriptum PHOENIX, ab auct. incerto, 277.--Carmen de passione Domini, ab anonymo, 283.--Carmen de Paschate, a Clementiano Fortunato, 285.--Aenigmata metrice scripta, 289.
 APPENDIX. Notae in Lactantium auct. Steph. Baluzio, 297.--Epistolae duae ejusdem Baluzii, 379.--Notae, auct. Joan. Columbo, 385.--Notae, auct Nicol. Toinardo, 433.--Notae, auct. Gisberto Cupero, 463.--Notae, auct. Paulo Baudri, 587.--Notae, auct. Nic. Le Nourry. 839.--Disquisitiones dogmaticae de veritate religionis christianae, 1011.--Scripta Marcellino, Marcello, etc., attributa, 1085.--Index auctorum et librorum qui citantur apud Lactantium, 1133.--Index rerum atque verborum omnium operum Lactantii, 1153.
 
@@ -212,7 +211,7 @@ S. JULIUS I papa (352).
 Notitia historica, critica et litteraria, 857.
 
 
-[0804] {#pl.218.0804}
+[804] {#pl.218.804}
 SCRIPTA.--Monumenta genuina Graeco Latine scripta, 873.--Epistola ad Antiochenos, 879.--Aliae variae epistolae et responsa, 907.--
 APPENDIX.--Epistolae dubiae et suspectae fidei, 925.-- Disquisitio in epistolam Julii ad Dionysium Alex., 938.--Fragmenta scriptorum Julii apud diversos asservata, Graeco-Latine, 961.-- Censura Epistolae Cyrilli a Combefisio, 961.--Decreta Julii papae juxta Gratianum et Ivonem, 968.--Variorum epistolae ad Julium pp. 977.
 MARIUS VICTORINUS rhetor (an. 362).
@@ -248,7 +247,7 @@ Exemplum blasphemiae, 617.
 TOMUS XI (an. 384).
 
 
-[0805] {#pl.218.0805}
+[805] {#pl.218.805}
 S. ZENO episc. Veron. (an. 368).
 PROLEGOMENA.--Epistola dedicatoria, 9.--Balleriniorum praefatio, 11.--Dissertationes, monumenta, 25.--Sermones de S. Zenonis vita auct. Coronato Notario, 204. Rhythmus antiquissimus, 204.--Historia ejus translationis, auct. anonymo, 207.--Missa et hymni S. Zenonis, 213.--Testimonia veterum de S. Zenone, 223.--Indices ejusdem Operum, 231.--Notitia de ejus Operibus, 237.
 SCRIPTA.--Libri II tractatuum, 253.-- Adnotationes in ejus sermones, 535.
@@ -284,7 +283,7 @@ THEODOSIUS Magnus et PACATUS (an. 394).
 Panegyricus a Pacato dictus Theodosio Magno, 471.--Decreta Theodosii imperatoris ad Ecclesiam spectantia, 521.--Epistola concilii Constantinop. Graeco-Latine ad Theodosium 543.
 
 
-[0806] {#pl.218.0806}
+[806] {#pl.218.806}
 S. VIGILIUS, episc. Tridentinus et mart. (an. 398).
 Notitia historica, 544.
 SCRIPTA.--Epistolae II, 549 .--Epistolae Constantii Augusti et variorum ad Vigilium, Graeco-Latine, 557 .
@@ -328,7 +327,7 @@ SCRIPTA.--Libri III de officiis ministrorum; 23.--Libri III de virginibus, 187.-
 ### TOMUS XVII.
 
 
-[0807] {#pl.218.0807}
+[807] {#pl.218.807}
 TOMUS XVII.
 S. AMBROSII, tom. II, pars II.
 APPENDIX I. Opera a Benedictinis D. Ambrosio ascripta. --Tractatus de mansionibus filiorum Israel, 9.--Commentaria in S. Pauli Epistolas, 45.--Tractatus de Trinitate seu de symbolo apostolorum, 509.--Tractatus de fide orthodoxa, 549.--Lib. de dignitate sacerdotali, 567.--Lib. ad virginem devotam, 579.--Sermones sancto Ambrosio tributi, 603.--Precationes duae ante missam, 751.--Expositio in Apocalypsis visiones, 765.--Lib. de poenitentia, 971.--De Spiritu sancto, 1005.--De concordia Evangelior. Matthaei et Lucae in Christi genealogiam, 1011.--De dignitate conditionis humanae, 1015.--Exorcismus, 1019.
@@ -379,7 +378,7 @@ Epistola nuncupatoria et monumenta, 387.
 SCRIPTA.--Epistola ad Constantinum, 391.--Rescriptum Constantini ad Porphyrium, 393.--Panegyricus Constantini metrice et symetrice exaratus, 395.
 
 
-[0808] {#pl.218.0808}
+[808] {#pl.218.808}
 SEDULIUS COELIUS, poeta (an. 392).
 Epistola dedicat. et prolegomena, 433.
 SCRIPTA.--Carmen paschale in libros V, 533.--Elegia, 753.--Hymnus, 763.--Epigramma, 771.
@@ -442,7 +441,7 @@ SCRIPTA.--Epistola ad episcopum Byzacensem et Arzugitensem, 1009.--Synodica epis
 BACHIARIUS monachus (an. 420).
 
 
-[0809] {#pl.218.0809}
+[809] {#pl.218.809}
 Notitia historica, 1015.
 SCRIPTA.--Professio fidei, 1019.--Liber de reparatione lapsi ad Januarium, 1037.
 ZACCHAEUS et EVAGRIUS (an. 420).
@@ -485,7 +484,7 @@ OPER. HIERON., tom. II.--Praefatio tomi II et admonitio in tria opuscula subseq.
 SCRIPTA.--Vita S. Pauli primi eremitae, 17.--Vita S. Hilarionis eremitae, 29.--Vita Malchi monachi captivi, 53.--Translatio Latina Regulae S. Pachomii, 59.--SS. Pachomii et Theodori epistolae et verba mystica, 87.--Interpretatio Libri Didymi de Spiritu sancto, 101.--Dialogus contra Luciferianos, 155.--Liber de perpetua virginitate B. Mariae, 183.--Libri II contra Jovinianum, 211.--Liber contra Vigilantium, 339.--Liber contra Joannem Hierosolymit., 355.--Apologia advers. Rufini libros, 397.--Dialogus advers. Pelagianos, 495.--Fragmenta Theodori Mopsuesteni episc., 589.--Liber de viris illustribus Graeco-Latine scriptus, 601.--Liber de Vitis apostolorum, dubiae auctoritatis, 719.--Epistola ad Desiderium apocrypha, 723.
 
 
-[0810] {#pl.218.0810}
+[810] {#pl.218.810}
 Index verborum et sentent. hujus tomi, 725.
 OPER. HIERON., tom. III.--Praefatio in t. III, 765 .
 SCRIPTA.--Liber de nominibus Hebraicis, 771.--Liber de situ et nomine locorum Hebraicorum, 859.--Liber Hebraicarum Quaestionum in Genesin, 935.--Commentarius in Ecclesiasten, 1009.--Interpretatio homiliarum Origenis in Cantica canticorum, 1117.--Fragmenta Graeca libri nominum Hebraicorum, 1145.--Lexicon Graecum nominum Hebraicorum, 1203.--Liber nominum Hebraic. ex Operib. Flavii Josephi, 1289.--Lib. nominum Graecorum ex Actibus Apost., 1297.--Interpretatio nominum Hebraic. de Deo, 1305.--Lib. de benedictionibus Jacob patriarch., 1307.--De decem tentationibus populi Israel in deserto, 1319. Commentarius in Cantic. Debborae, 1321.--Quaestiones Hebraicae in libros Reg. et Paralip., 1329.--Expositio Hebraici textus interlinearis in quaedam de libro Job, 1401.
@@ -527,7 +526,7 @@ TOMUS XXVIII.
 OPER. HIERON., tom. IX.--PROLEGOMENA.--Praefatio PP. Benedictinorum in Divinam Bibliothecam Hieronymi, 9.--Eorumdem monachorum epistola dedicatoria ad Innocent. XII papam, 27.--Prolegomena IV de nomine, aetate, canone et titulis Hieronymianae translationis, 31.--Laus quorumdam virorum clarissimorum, et codicum mss. ad quorum fidem restituta est fides sacrorum Librorum, 135.--Selecta veterum testimonia de hac translatione, 139.
 
 
-[0811] {#pl.218.0811}
+[811] {#pl.218.811}
 SCRIPTA.--Synopsis Divinae Bibliothecae ex epistola Hieronymi ad Paulinum, 141.--Divina Bibliotheca, 147.--Praefatio in Pentateuchum ad Desiderium, 147.-- Tituli, Breves libri, et capitula Libri Genesis, 151.--Tituli, etc., Exodi et sic ad quemque librum, 231.-- Breve exemplum translationis Hebraici textus Massoretici in linguam Latinam, interlinearis, ex triplici Psalterio S. Petri Carnutensis desumptum, 1449.
 
 ### TOMUS XXIX.
@@ -572,7 +571,7 @@ SCRIPTA.--Epistolae ab anno 336 ad an. 395, 61.--Epist. an. 396 ad 410, 121.--Ep
 APPENDIX DUBIORUM ET SUPPOSITITIORUM.--Epistolae Augustini ad Bonifacium et istius rescripta, 1093.
 
 
-[0812] {#pl.218.0812}
+[812] {#pl.218.812}
 Epist. Pelagii ad Demetriadem. 1099.--Epist. Cyrilli Jerosolymit. ad Augustinum et rescripta, 1125.--Epist. seu altercatio Augustini cum Pascentio Ariano, 1155.--Ordo multiplex epistolarum et index alphabeticus, 1163.
 CUM AUGUSTINO REM HABUERUNT ET AD EUM SCRIPSERUNT QUI INFRA SEQUUNTUR.
 Nebridius, Aug. familiaris, 67.--NECTARIUS ethnicus, 313-386.--Severus Milevit., episc., 418. Publicola (an. 398), 181.--Alypius, Aug. familiaris, 158, 180, 229, 748, 764, 815.--Dioscorus ethnicus philos., (an. 410), 431.--Consentius (an. 410), 449.--Silvanus, episc. Afric., Marcellino (an. 410), 488, 490.--Marcellinus ethnicus (an. 412), 514. Volusianus ethnicus (an. 412), 512.--Macedonius (an. 414), 652, 665.--Hilarius Syracusanus (an. 414), 673.--Timasius ab Aug. conversus (an. 415), 741.--Jacobus conversus (an. 415), 741.--Hesychius episc. Afric., (an. 419), 901.--Valentinus, coenobita (an. 419), 974.--Quodvultdeus diac., an. 427), 997, 1000.--Longinianus ethnicus (427), 1030.--Darius (an. 428), 1020.--Pascentius (an. 428), 1051.--Audax, episc. Afric., (an. 428), 1075.--Anonymus quidam, 1094.
@@ -613,7 +612,7 @@ OPER. S. AUG. tom. VI.--Praefatio, 9.
 SCRIPTA.--Liber de LXXXIII quaestion., 11.--Libri II de diversis quaestionibus ad Simplicianum, 101.--De VIII Dulcitii quaestionibus, 147.--De fide rerum quae non videntur, 171.--De fide et symbolo, 181.--De fide et operibus, 197.--Enchiridion sive de fide, spe et charitate, 231.--De Agone christiano, 289.--De catechizandis rudibus, 309.--De continentia, 349.--De bono conjugii, 373.--De sancta virginitate, 395.--De bono viduitatis, 429.--Lib. II de conjugiis adulterinis, 451.--De mendacio, 487.--Contra mendacium cum praefatione, 517.--De opere monachorum, 547.--De divinatione daemonum, 581.--De cura pro mortuis gerenda, 591.--De patientia, 611.--Tractatus IV de symbolo ad catechumenos, 627.--De disciplina christiana, 669.--De cantico novo, 677.--De feria IV, 685 .--De cataclysmo, 693 .--De tempore barbarico, 699 .--De utilitate jejunii, 707.--De urbis excidio, 715 .
 
 
-[0813] {#pl.218.0813}
+[813] {#pl.218.813}
 APPENDIX.-- Subdititia opuscula. --Liber XXI sententiarum, 725.--Dialogus quaestionum LXV, 733 .--Liber de fide ad Petrum, 753 .--Liber de spiritu et anima, 779 .--De amicitia, 831.--De substantia dilectionis, 843 .--De diligendo Deo, 845 .--Soliloquiorum, 863 .--Meditationum, 901 .--De contritione cordis, 943 .--Manuale, 951 .--Speculum, 967.--Speculum peccatoris, 983.--De triplici habitaculo, 991 .--De scala paradisi, 997 .--De cognitione verae vitae, 1005.--De vita Christiana. 1031.--De salutaribus documentis, 1047.--De duodecim abusionum gradibus, 1079.--De septem vitiis et septem donis Spiritus sancti, 1089.--De conflictu vitiorum et virtutum, 1091.--De sobrietate et castitate, 1105.--De vera et falsa poenitentia, 1113.--De Antichristo, 1131.--Psalterium quod matri suae composuit Augustinus, 1135.--Expositio Cantici Magnificat, 1137.--Tractatus de assumptione B. Mariae, auct. inc., 1141.--Lib. de visitatione infirmorum, 1147.--Sermones de consolatione mortuorum, 1159.--Lib. de rectitudine catholicae conversationis, 1169.--De symbolo, 1189.--De esu Agni, 1201.--Sermones ad neophytos, 1209.--Sermo de contemptu mundi, auct. inc., 1215.--Sermo de bono disciplinae, 1217.--Sermones ad populum, 1221.--Miscellaneae sententiae, 1231.--Sermones ad fratres in eremo, 1235.
 
 ### TOMUS XLI.
@@ -634,7 +633,7 @@ OPER. S. AUG., tom. IX.--Praefatio in hunc tomum, 9.
 SCRIPTA.--Psalmus contra partem Donati, 23.--Libri III contra epistolam Parmeniani, 33.--Lib. VII de baptismo contra Donatistas, 107.--Libri III contra litteras Petitiani, 245.--Lib. de unitate Ecclesiae seu epistola ad catholicos contra Donatistas, 391.--Lib. IV contra Cresconium Donatistam, 445.--Lib. de unico baptismo contra Petilianum, 595.--Lib. breviculus collationis cum Donatistis, 613.--Lib. post collationem ad Donatistas, 651.--Sermo ad plebem Caesariensem ab Augustino, Emerito praesente, 689.--Lib. de Gestis cum Emerito, 697.--Lib. II contra Gaudentium episc. Donastistarum, 707.--Sermo de Rusticiano subdiacono a Donatistis rebaptizato et in diaconum ordinato, 753.
 
 
-[0814] {#pl.218.0814}
+[814] {#pl.218.814}
 Index opusculorum quae in tomis superioribus adversus Donatistas continentur, 757.
 APPENDIX.--Liber contra Fulgentium Donatistam, auct. incert., 763.--Excerpta ad historiam Donatistarum pertinentia, 773.
 
@@ -660,7 +659,7 @@ TOMUS XLVII.
 OPER. S. AUG., Supplementum et tom. XII.--Notitia historico-litteraria, auct. Schoenemanno, 9.--Desiderii Erasmi censura in lib. Retractat. et confess., 197.--Animadversiones in l. Retractat., auct. Pherepono, 201.--Animadversiones ejusdem in I. contra academicos, de vita beata, et de ordine, 218-219.--Desiderii Erasmi censura in lib. Soliloquiorum, 222.--Animadversiones Pherepani in lib. Soliloq. De immortalitate animae, de ejus quantitate, in l. de Musica, de magistro, de libero arbitrio, et de Genesi, 223-233.--Erasmi censura in lib. de moribus Eccl. catholicae et de morib. Manichaeor., 234.--Animadv. in eosd. lib. et in lib. de vera religione, 235.--Erasmi censura in regulam S. Augustini, 237.--Animadv. Phereponi in hanc regulam, 238.--Erasmi admonitio in tomum II sancti Aug., 239.--Animadversiones Phereponi in epistolas August. 241.--Animadversiones in epistolam CLXXV, auct. Henrico de Noris, Augustiniano Veron., 270.--Animadversiones Phereponi in eamdem epistolam, 319.--Erasmi et Phereponi exercitationes in libros tomi tertii, 335.--Erasmi censura in tomum IV, item Phereponi animadversiones, 367.--Quoad tomos sequentes vide, 377, 409, 435, 505, 525, 535.--Vindiciae Augustinianae auct. Norisio, 571.--Tractatus I cui titulus: Veritable clel des ouvrages de S. Augustin, auctore Merlin, 883.--Tractatus II: Examen des critiques de Bayle, ab eodem, 989.--Tractatus III: Dissertation sur la nature de la loi de Moïse, ab eodem, 1053.
 
 
-[0815] {#pl.218.0815}
+[815] {#pl.218.815}
 ADDENDA AD AUGUSTINI SCRIPTA.--Collectio quatuor opusculorum S. Augustino a Fontano attributorum, 1113.--Collectio sermonum S. Augustino a Maio ascriptorum, 1139 et 1257.--Sermones et quaedam fragmenta S. Augustino attributa, 1151.-- Variantes lectiones sermonum genuinorum sancti Augustini, auctt. B. Caillau et Saint-Ives, 1157.
 
 ### TOMUS XLVIII (an. 450).
@@ -706,7 +705,7 @@ Notitia historica et praefatio, 685.
 SCRIPTA.--Epistola seu libellus de laude eremi, 701.--Epistola de contemptu mundi et saecularis philosophiae 711.--Liber formularum spiritualis intelligentiae ad Uranium, 727.--Libri II instructionum ad Salonium, 773.--Passio S. Mauricii et sociorum, 827.--Homiliae, 833--Exhortatio ad monachos, 865.--Libri II Epitomes Oper. 7. Cassiani, 867.
 
 
-[0816] {#pl.218.0816}
+[816] {#pl.218.816}
 APPENDIX.-- Opera dubia et supposititia. --Commentarior. in Genesim libri III, 893.--Comment. in lib. Regum, 1047 .--Sententia ad monachos, 1207 .--Admonitio ad virgines, 1209 .--Epistola ad Philonem presb., 1213 .
 S. HILARIUS, Arelatensis episc. (an. 449).
 PROLEGOM.--Notitia historico-litteraria auct. Schoeneman., 1213.--Ejus vita cum prooemio, auct. incerto, 1219.
@@ -747,7 +746,7 @@ S. NICETAS, Aquileiensis episc (an. 458).
 Monitum editoris Novi Cursus Patrologiae, 837.--Praefatio P. Braidae ad suam recensionem opusculorum S. Nicetae, ibid. --Notitia historico-litteraria, auct. Schoenemanno, 839.--Veterum testimonia de S. Niceta, 843.--Lectiones e Breviario Utinensi desumptae ad S. Nicetae officium, 845.
 
 
-[0817] {#pl.218.0817}
+[817] {#pl.218.817}
 SCRIPTA.--Lib. de Ratione fidei, 847.--Lib. de Spiritus sancti potentia, 163.--Lib. de diversis appellationibus Christo convenientibus, 863.--Explanatio symboli pro competentibus, 865.--Fragmenta sex de diversis, 873.-- Dissertatio in S. Nicetam, auct. P. Braida, 875.--Monumenta II capituli Aquileiensis, 1135.
 Index verborum et sent. in Opera S. Petri Chrysologi, 1141.--Index verborum et sent. in Opera S. Nicetae, 1225.
 
@@ -800,7 +799,7 @@ S. LEO MAGNUS, papa et Ecclesiae doctor (an. 440).
 OPER., tom. I.--PROLEGOMENA.--Balleriniorum editionis epistola nuncupatoria Benedicto XIV, 9 --Praefatio generalis eorumdem, 13 .--Praefatio Quesnelli ad suam S. Leonis editionem, 31 .--Notitia historica ex Anastasio Bibliothecario, 49 .--Notitia historico-litteraria auct. Schoenemanno, 59 .--Veterum testimonia de S. Leone, 115 .--Praefatio in sermones S. Leonis, 117 .
 
 
-[0818] {#pl.218.0818}
+[818] {#pl.218.818}
 SCRIPTA. Pars prior. --Sermones synopsibus et notis illustrati, 137.
 APPENDIX-- Praefatio ad sermones subseq., 467.--Sermones XX S. Leoni dubitanter attributi, 478.-- Observationes in sermones S. Leonis, 521.
 SCRIPTA. Pars posterior.--Praefatio Balleriniorum in epistolas S. Leonis, 551.--Epistolae S. Leonis admonitionibus praeviis et notis criticis illustratae, 581.-- Dissertatio de epistolis deperditis, 1217.--Epistolae S. Leoni dubie ascriptae cum praefatione, 1233.--Fragmenta S. Leoni attributa, 1235.-- Lectiones in epistolas S. Leonis, auct. Paschasio Quesnello, 1263.--Index verborum et sententiarum, 1505.
@@ -841,7 +840,7 @@ SCRIPTA.--Epistolae, 63.
 RURICIUS, Lemovic. episc. (an. 480).
 
 
-[0819] {#pl.218.0819}
+[819] {#pl.218.819}
 Notitia historica, 67.
 SCRIPTA.--Epistolae, ibid.--Epitaphium, 123.
 VICTOR, Vitensis presb. (an. 481).
@@ -890,7 +889,7 @@ SCRIPTA.--Homilia de passione Domini, ibid.
 JULIANUS POMERIUS, presb. (saec. V exeunte).
 
 
-[0820] {#pl.218.0820}
+[820] {#pl.218.820}
 Notitia historica, 411.
 Libri III de vita contemplativa, ibid.
 ANONYMUS (saec. V exeunte).
@@ -947,7 +946,7 @@ Notitia historica, 9.
 SCRIPTA.--Libri II de Spiritu sancto, ibid. --Epistola ad Eugyppium, 39.
 
 
-[0821] {#pl.218.0821}
+[821] {#pl.218.821}
 SYMMACHUS, papa (an. 514).
 Notitia historica, 39.
 SCRIPTA.--Epistolae et decreta, 49.
@@ -988,7 +987,7 @@ APPENDIX AD HOS LIBROS.-- Epistola J. Murmelii Ruroemond. Rodolpho Langio, 869.-
 SCRIPTA.--Liber de unitate et uno, 1075.--Libri II de arithmetica cum praefatione, 1079.--Libri V de musica, 1167.-- Epistola praefatoria Nic. Judeci in libr. subseq., 1299.--Translatio duorum lib. Euclidis de Geometr., 1307.
 
 
-[0822] {#pl.218.0822}
+[822] {#pl.218.822}
 Index rerum praecipuarum quae in lib. de consolat. philos tractantu, 1365.--Index vocabulorum eorumdem librorum, 1367.
 OPER., tom. II. SCRIPTA PHILOSOPHICA.--Dialogi II in Porphyrium a Victorino translati, 9.--Commentarior. in Porphyrium a se translatum libri V, 71.--Libri IV in categorias Aristotelis, 159.--Commentaria in librum Aristotelis de interpretatione, 293.--Libri II priorum analyticorum Aristotelis interpretatio, 639.--Libri II posteriorum analyticorum Aristotelis interpretatio, 711.--Introductio ad syllogismos categoricos, 761.--Libri II de syllogismo categorico, 793.--Libri II de syllogismo hypothetico, 831.--Liber de divisione, 875.--Liber de diffinitione, 891.--Libri VIII Topicorum Aristotelis e Graeco translati, 909.--Libri II elenchorum sophistic. Aristotelis e Graeco translati, 1007.--Libri VI commentar. in Topica Ciceronis, 1039.--Libri IV de differentiis topicis, 1173.--Speculatio de rhetoricae cognatione, 1217.--Distinctio locorum rhetoricorum, 1221.
 APPENDIX.--De disciplina scholarium, liber dubiae auctoritatis, 1223.-- Commentaria librorum de consolat. philosophiae, 1239.
@@ -1028,7 +1027,7 @@ Index operum S. Fulgentii, 976.
 TOMUS LXVI (an. 543).
 
 
-[0823] {#pl.218.0823}
+[823] {#pl.218.823}
 JOANNES II, papa (an. 535).
 Notitia historica, 9.
 SCRIPTA.--Epistolae, 11.
@@ -1076,7 +1075,7 @@ PROLEGOM.--Notitia historica seu commentarius praevius, 997.--Vita ejus auct. Cy
 SCRIPTA.--Sermones. ( Vide Append. Oper. sancti August., t. V, 1041. Homiliae, 1041.--Admonitio ad eos qui uxores habentes adulteria committunt, 1085.--Opuscula et epistolae, 1089--Liber de viduitate servanda, 1094.--Regula ad monachos, 1097.--Regula ad virgines, 1103.--Sermo ad sanctimoniales, 1121.--Epistolae ad Caesariam abbatissam, 1125.--Epistola hortatoria, 1135.--Suummet testamentum, 1139.--Concilium Arausicanum II de gratia et libero arbitrio, 1141.
 
 
-[0824] {#pl.218.0824}
+[824] {#pl.218.824}
 APPENDIX.-- Scripta dubia et supposita. --Exhortatio ad charitatem.--Epistola ad Germanos, 1154.--Epistola de decem virginibus, 1160.--Homilia de doctrina Macharii, 1163.
 RUSTICUS, diaconus Ecclesiae Romanae (an. 549)
 Notitia historica, 1165.
@@ -1141,7 +1140,7 @@ Index verborum et sententiarum tomi primi Cassiodori, 1295.
 ### TOMUS LXX (an. 565).
 
 
-[0825] {#pl.218.0825}
+[825] {#pl.218.825}
 TOMUS LXX (an. 565).
 OPER. CASSIOD. tom. II.--SCRIPTA.--Expositio in Psalterium, 9.--Expositio in Canticum canticorum dubiae auctoritatis, 1055.--Liber de institutione divinarum Litterarum, 1105.--Lib. de artibus ac disciplinis liberalium litterarum, 1149.--Commentarium de oratione ac de octo partibus orationis eidem attributum, 1219.--Lib. de orthographia, 1239.-- De schematibus Expositionum ejus in Psalmos, 1269.--Liber de anima, 1279.-- Prolegomena in complexiones, 1309.--Complexiones in Epistolas apostolorum, 1321.--Complexiones in actus Apostolorum, 1381.--Complexiones in Apocalypsim, 1405.--Epistola Maffei Nicolao Coletio, 1417.
 Index verborum et sententiarum in hunc tomum, 1423.--Auctores in duobus tomis Cassiiodoricitati, 1459.
@@ -1181,7 +1180,7 @@ Notitia ex Pontificali, cum notis Severini Binii, 681.
 SCRIPTA.--Epistolae fragmentum ad Gradensem patriarcham, 683.
 
 
-[0826] {#pl.218.0826}
+[826] {#pl.218.826}
 LICINIANUS, Carthagin. episc. (an. 581)
 Notitia ex Cave, 687.
 SCRIPTA.--Epistolae III, 689 .
@@ -1244,7 +1243,7 @@ CHILDEBERTUS, Francorum rex (an. 558).
 SCRIPTA.--Constitutio de abolenda idololatria et de festis celebrandis, 1121.--S. Leonis Senonensis episc. epistola ad Childebertum reg. Vide t. LXXI, 1158 .--Formula antiqua de dote vel testamento conficiendo. Vid. t. LXXI, 1160 .
 
 
-[0827] {#pl.218.0827}
+[827] {#pl.218.827}
 RECCAREDUS, rex Visigothorum (an. 601).
 SCRIPTA.--Edictum de confirmatione concilii Toletani, 1121.
 SIGEBERTUS, Francorum rex (an. 575).
@@ -1270,7 +1269,7 @@ Ad tomum XX. --Ad Sulpicium Sev.--Carmina et inscriptiones metricae, 671.
 Ad tom. LI. --Ad Idatii Chronicon.--Monitum editoris, 675.--Monitum lectori, 677.--Dissertatio praevia de Vita atque scriptis Idatii, 681.
 
 
-[0828] {#pl.218.0828}
+[828] {#pl.218.828}
 SCRIPTA. Idatii praefatio, 701.--Chronicon, 703.-- Notae in hoc Chronicon, 749.--Dissertatio I de Jubilaeo VII ab Ascensione Domini, 821--Dissertatio II de aerae Hispanae initio, 825.
 Ad tom. LII. --S. SEVERINUS, episc. et abbas (an. incert.).
 Notitia historica ex Fabricio, 843.
@@ -1315,7 +1314,7 @@ Index verborum et sententiarum libri sacramentorum, 1407.--Index in commentarium
 ### TOMUS LXXIX (an. 604)
 
 
-[0829] {#pl.218.0829}
+[829] {#pl.218.829}
 TOMUS LXXIX (an. 604)
 OPER. S. GREG. tom. V.--Praefatio, 9.
 SCRIPTA DUBIAE AUCTORITATIS.--Expositiones in lib. I Regum, 17.--Expositio super Cantica canticorum, 471. Expositio in septem psalmos poenitentiales, 549.--Concordia quorumdam Scripturae sacrae testimoniorum, 659.
@@ -1387,7 +1386,7 @@ S. BERTHICHRAMNUS, Cenomanens episc. (an. 623).
 Notitia historica, 385.--Versus Fortunati ad eum, 387.
 
 
-[0830] {#pl.218.0830}
+[830] {#pl.218.830}
 SCRIPTA.--Testamentum, 388.
 S. PROTADIUS, Vesuntinus episc. (an. 624).
 Notitia historica, Gallice scripta, 409.
@@ -1454,7 +1453,7 @@ OPER. tom. I.--PROLEGOMENA.--Faustini Arevali epistola nuncupatoria. 9.
 ISIDORIANA pars l.--De Vita et gestis sancti Isidori ex Leandro, Braulione, Martino Legion, Ildephonso, etc., 9.--Vita S. Isidori, auct. Roderico Corralensi, 76.--Lectiones in festo sancti Isidori ex antiquis Breviariis, 81.--Hymni pro eodem festo, 87.--S. Isidori vita ex monumentis et antiquis scriptoribus ordinata, 90--Commenta et fabulosae narrationes ab Isidoro depulsae, 134.--Vita S. Isidori in suas epochas distributa, 141.--Utrum doctoris titulus ipsi conveniat, 147.--Examinatur Isidori doctrina, 150.--Isidori auctoritas apud canonum collectores, 166.--De singulis Isidori Libris, 169.--Veterum scriptorum testimonia de S. Isidoro, 198.--Recentiorum quorumdam judicia, 205.--De variis operum ejus editionibus, 208.
 
 
-[0831] {#pl.218.0831}
+[831] {#pl.218.831}
 Pars II. --De singulis Isidori Operibus, eorumque peculiaribus editionibus, 305.--Index scriptorum qui citantur in lib. Etymologiarum, 337.--De Sermonibus S. Isidoro ascriptis, 482.--Epistolae sancti Isidori quaenam genuinae, quaenam dubiae, quaenam spuriae, 491.--De Isidori Chronico, 523.
 OPER. tom. II.-- Isidoriana pars III. --De operibus dubiis et de supposititiis, 573--Observationes Pet. Emman. Hermandizii de auct. libri de ecclesiasticis dogmatibus, 604.--Quorumdam scriptorum perpenditur auctoritas, ut Expositionis Missae. Exhortat, humilitatis, conflictus vitiorum, etc., 608.--Const. Cajetani sententia de libro, Conflictus vitiorum atque virtutum, 615.--Plura examinantur Opuscula varia sancto Isidoro attribata sive supposita, 624, 628.--De Indiculo S. Hieronymi de Haeresibus Judaeorum, 636.--Quamnam partem habuerit Isidorus in Officio Gothico seu Mozarabico, 660. Pinii sententia in illud, 664.--De Alex. Leslei praefatione ad nov. edit. Missalis misti juxta regulam S. Isidori, 696--De canonum collectionibus, quaenam sint genuinae, quaenam spuriae, 707.--De collectione Isidori Mercatoris, 737.--Utrum Isidorus auctor sit codicis legum Visigothorum, 759.
 Pars IV. --Descriptio codicum Roman. qui opera Isidori exhibent, 763.
@@ -1479,7 +1478,7 @@ TOMUS LXXXIV.
 OPER. S. ISODOR. tom. VIII.--OPERA AD ISIDORUM SPECTANTIA-- Praefatio ad Excerpta. 9.--Excerpta canonum, lib. X, 25.--Concilia XI Graecorum, 93.--Concilia VIII Africae, 179.--Concilia XVIII Galliae, 237.--Concilia XXXV Hispaniae, 301.--Epistolae decretales summorum pontificum, 627.-- Praefatio historico-critica in collectionem canonum Ecclesiae Hispanae auct. C de la Serra Santander. 849.
 
 
-[0832] {#pl.218.0832}
+[832] {#pl.218.832}
 Index rerum et argumentorum, 913.--Index praecipuorum S. Scripturae locorum quae in operibus S. Isidori occurrunt, 944.
 
 ### TOMUS LXXXV.
@@ -1545,7 +1544,7 @@ S. SIGEBERTUS, Francorum rex, 656.
 Notitia historica, vita, etc 301.--Analecta ex variis auct. 313.
 
 
-[0833] {#pl.218.0833}
+[833] {#pl.218.833}
 S. LIVINUS, Metensis episc. (an. 654).
 Observationes praeviae, prologus, vita, 327.
 SCRIPTA.--Carmen, seu epistola ad Florbertum Gand. abbatem, 345.
@@ -1604,7 +1603,7 @@ FLAV. CONSTANTINUS, imperat. Const. (an. 678).
 Epistola ad Donum pap. utriusque Ecclesiae Orientalis et Occidentalis reconciliandae causa, Graeco-Latine scripta. 1147.
 
 
-[0834] {#pl.218.0834}
+[834] {#pl.218.834}
 S. AGATHO, papa.
 Notitia historica, 1154.
 SCRIPTA.--Epistolae decretales, Graeco-Latinae, 1161.
@@ -1647,7 +1646,7 @@ Testimonia veterum et observatio critica in regulam sequent., 943.
 SCRIPTA.--Regula Magistri ad monachos, 943.--Liber de generibus, id est de actu et vita monachorum, 951.--Regula Quadragesimalis, 1013.
 
 
-[0835] {#pl.218.0835}
+[835] {#pl.218.835}
 ANONYMUS monachus.
 Regula ad virgines cum observatione critica, 1051.--Sententia de regulis devotarum, 1071.--Concilium Hispalense; fragmentum, 1071.
 ANONYMUS.
@@ -1675,7 +1674,7 @@ FARICIUS (an. inc.).
 Vita S. Aldhelmi (vid. supra 63).-- Diplomata quaedam ad S. Aldhelmum attinentia.--Notitia de Maildulfo coenobii hujus nominis fundatore, 309.--Chartae Eleutherii episcopi in gratiam monasterii Maildulfi Meldunis., 309.--Chartae Ethelredi regis erga idem monasterium, 311.--Diploma regis Ceadwallae, 312.--Charta Berthualdi de Sumerford, 313.--Charta regis Inae eidem ecclesiae, ibid.
 
 
-[0836] {#pl.218.0836}
+[836] {#pl.218.836}
 CONSTANTINUS pap. (an. 715)
 Notitia historica ex Pontificali cum notis Sever. Binii, et varior., 315.
 SCRIPTA.--Epistolae, 335.
@@ -1718,7 +1717,7 @@ S PIRMINIUS, abbas (an. 758).
 Notitia historica, 1029.
 
 
-[0837] {#pl.218.0837}
+[837] {#pl.218.837}
 SCRIPTA.--Scarapsus seu collectio de singulis libris canonicis, ibid.
 CYPRIANUS, Cassin. monach. (an. 760).
 Notitia historica, 1019.
@@ -1755,7 +1754,7 @@ SCRIPTA DUBIA ET SPURIA.--Cunabula grammaticae artis, 613.--Lib. de VIII partibu
 TOMUS XCI.
 
 
-[0838] {#pl.218.0838}
+[838] {#pl.218.838}
 OPER BEDAE, tom. II.--SCRIPTA EXEGETICA VETERIS TESTAMENTI.--Libri IV Hexaemeron, 9.--Libri Comment. in Pentateuchum, 189.--Lib. III de tabernaculo, vasis ejus et vestibus sacris, 393.--Libri IV expositionum in Samuelem, 499.--Expositiones in libros Regum, 715.--Lib. de templo Salomonis, 735.--Lib. III expositionum in Esdram et Nehemiam, 807.--Interpretatio in lib. Tobiae, 923.--Interpretatio in parabolas Salomonis, 937.--Libellus de muliere forti, 1039.--Interpretatio in Proverbia, 1051.--Expositiones in Cantica canticorum, 1065.--Expositio in canticum Habacuc. 1235.
 
 ### TOMUS XCII.
@@ -1793,7 +1792,7 @@ Notitia historica, 10.--Vita, documenta, etc., ibid.
 SCRIPTA.--Liber de perpetua B. Mariae Virginitate, 51. Lib. de cognitione baptismi, 111.--Lib. de itinere deserti, 171.--Epistolae, 193.--Lib. de viris illustribus, 195.
 
 
-[0839] {#pl.218.0839}
+[839] {#pl.218.839}
 APPENDIX.-- Scripta dubia. --Opusculum de partu Virginis, 207.--Sermones, 239.
 SCRIPTA SUPPOSITITIA.--Libellus de corona Virginis, 283.--Continuatio chronicorum S. Isidori, 317.--Carmina, 323.
 S. LEODEGARIUS, Augustod. episc. (an. 678).
@@ -1851,7 +1850,7 @@ ANONYMA SCRIPTA.
 Epistola incerti ad Pippinum regem, 1375.--Epistola monachi ad abbatem, ibid. --Commonitorium cujusque episcopi ad sacerdotes sibi subditos, 1675.--Tractatus de remuneratione meritorum, 1379.--Epistola cujusdam de ceromate, 1385.--De apparitione S. Michaelis archang. in partibus occiduis Galliae ad montem Tumbam, 1387.--Gesta domni Dagoberti Francorum regis, 1395.--Gesta regum Francorum, 1421.--Chronica episcoporum Metensium, 1465.--Expositio Missae Romanae, cum praeviis observat. Mabillonii, 1481.
 
 
-[0840] {#pl.218.0840}
+[840] {#pl.218.840}
 PIPPINUS et CARLOMANNUS, Francorum reges (an. 742).
 SCRIPTA.--Capitularia Carolomanni, 1501.--Capitularia Pippini, 1504.--Encyclica de Letaniis faciendis, 1518.--Praecepta Pippini, 1520.
 Variorum donationes et testamenta, etc., sub regno Pippini. --Testamentum Heddonis Argentin. episcopi, 1547.--Donatio Aegidii monachi facti, 1552.--Concessio Sigfridi dynastae in Alsacia, 1564.--Carolomanni regis praecepta, 1572.--Testamentum Remigii Argentin. episc., 1582.
@@ -1880,7 +1879,7 @@ SCRIPTORUM C. M. pars V.--Carmina, 1249.--Sermo Caroli Magni imperatoris de fund
 ### TOMUS XCIX (an. 806).
 
 
-[0841] {#pl.218.0841}
+[841] {#pl.218.841}
 TOMUS XCIX (an. 806).
 S. PAULINUS, patriarcha Aquileins. (an. 804).
 Praefatio generalis, auct. J. F. Madrisio. 9.--Vita S. Paulini ab eodem contexta, 17.--Oratio habita in repositione reliquiarum S. Paulini (an. 1734).--S. Paulini vita altera, auct. Marco Ant. Nicoletti, 141.--Notae in vitam S. Paulini, 149.
@@ -1903,7 +1902,7 @@ CHARTULARIUM VERTHINENSE.
 Chartae B. Ludgeri, 795, 814.--Hludwini ad Werethinas, 797.--Oodhelmi, 798, 815.--Immae, ibid. --Henrici, 799.--Folchardi et Reginaldi et Gerhardi, 800.--Hrodulfi in Englandi, 801.--Hirpingi, ibid. --Eforwini, 802.--Amalrici, ibid, 811.--Theganbaldi, 803.--Wolli, 804, 808.--Fridurici, 805.--Hrotteim comitis, ibid. --Abboni in Lopanheldi, ibid. --Foleradae, 806.--Ewrwini in Witi, 806.--Erponi in Meinthinne, 806.--Hildiradi in Wenasvalda, 807.--Sigihardi, 807.--Gerfridi et Frithuardi, ibid. --Helmbratti, 808.--Oddagi, 809.--Meginhardi et Wolfi, 809.--De Holtseara in Witi, ibid. --Gunduini et Adelboldi, ibid. --Heinrici in Witi, 810--Erpae et Helmfridi, ibid. --Theodoldi et Thrudgeri, ibid. --Guntharddi, 811.--Erici et Ermenfridi de Arnapa, 812.--Erpi, ibid. --Huntionis, 813.--Flodoini et Regimbratti, ibid. --Sneuburgae in Fislaca, 814.--Widradi, ibid. --Wracharii in Suiftarbant, 815.--Gisluini, 816.--Badoni, 817.--Helmbaldi, ibid. --Sigiwini, ibid. --Radaldi, 818.--Theodgrimi, 819.--Bettoni in Holteia, ibid. --Andgeri in Votum, 820.--Willeburgi, ibid.
 
 
-[0842] {#pl.218.0842}
+[842] {#pl.218.842}
 JOSEPHUS, Alcuini discipulus (an. 804).
 Notitia historica ex Mabillonio, 821.
 Scripta.--Carmen ad S. Ludgerum, ibid. --Epitome commentar. B. Hieronymi, ibid.
@@ -1949,7 +1948,7 @@ Pars III. Liturgica et moralia. --Liber sacramentorum, 455.--De psalmorum usu, o
 Pars IV Hagiographion. --Vita sancti Martini Turon., 657--Vita sancti Vedasti episcopi, 663.--Vita B. Richarii presbyteri, 681.--Vita sancti Willibrordi et carmen. 693.--Preces nocturnae, 723.--Inscriptiones variae, 727.--Inscriptiones metricae ad varios, 777.--Epigrammata, et aenigmata, 801.--Carmina de pontificibus, 811.
 
 
-[0843] {#pl.218.0843}
+[843] {#pl.218.843}
 Pars V. Didascalica. --Grammatica, 849.--De orthographia, 901.--De rhetorica, 919.--De dialectica, 949.--Disputatio Juvenis Pippini cum Alcuino Mag., 975.--De cursu et saltu lunae ac bissexto, 979.
 SCRIPTA DUBIA.--De confessione fidei, 1003.--Disputatio puerorum, 1097.--Propositiones Alcuini, 1143.--Carmina, 1161.
 SCRIPTA SUPPOSITA.--Liber de divinis officiis, 1173.--Liber de Antichristo, 1289.--Homiliae, 1297.--Carmina, 1309.
@@ -1995,7 +1994,7 @@ SCRIPTA.-- Praefatio ad codicem sequentem, 393.--Codex regularum monasticarum, 4
 ### TOMUS CIV.
 
 
-[0844] {#pl.218.0844}
+[844] {#pl.218.844}
 TOMUS CIV.
 S. AGOBARDUS, episc. Lugdunens. (an. 840).
 Notitia historica ex Gallandio, 9.--Praefatio Baluzii, 9.--Elogia et testimonia scriptorum de Agobardo, 13.--Praefatio Papirii Massoni edit. 15.--De vita Agobardi et ejus doctrina, auct. Papirio Massono, 17.
@@ -2032,7 +2031,7 @@ Notitia historica, 447.
 SCRIPTA.--Epistola de duplici solis eclipsi (an. 810), facta, 447.--Liber adversus Claudium Taurinens., 455,--Rescriptum Claudii Taurinensis, 459.--Dungali responsa, 465.--Carmina, 529.
 
 
-[0845] {#pl.218.0845}
+[845] {#pl.218.845}
 S. ADALHARDUS, Corbeiensis abbas (an. 826).
 Notitia historica, ex Mabillonio, 533.
 SCRIPTA.--Statuta pro monachis suis, 535.
@@ -2097,7 +2096,7 @@ SCRIPTA.--Libri III de institutione Laicali, 121.-- Basnagii monitum in opus seq
 Historia translationis reliquiarum S. Hucberti, Tungrensis episc., 387.-- Observationes praeviae Mabillonii, ibid.
 
 
-[0846] {#pl.218.0846}
+[846] {#pl.218.846}
 ARDO seu SMARAGDUS. ( Vid. t. CII, 9 .)
 BENEDICTUS, diaconus auctor Collectionis Capitularium. ( Vid. t. XCVII, 677 .)
 HILDEMARUS, monachus (an. 843).
@@ -2152,7 +2151,7 @@ OPER RABAN. t. II.--SCRIPTA.--Commentaria in Exodum, 9.--Expositiones in Levitic
 ### TOMUS CIX.
 
 
-[0847] {#pl.218.0847}
+[847] {#pl.218.847}
 TOMUS CIX.
 OPER. RABAN. t. III.--SCRIPTA.--Commentaria in libros Regum, 9.--Comment. in Paralipomenon, 279.--Comment. in Judith, 539.
 APPENDIX.--Jacobi Pamelii commentarium in Judith cum praefatione, 593.
@@ -2184,7 +2183,7 @@ OPER. WALAFR. t. II.--Glossae continuatio a Jeremia ad Apocalypsim inclusive, 9.
 ### TOMUS CXV (an. 861).
 
 
-[0848] {#pl.218.0848}
+[848] {#pl.218.848}
 TOMUS CXV (an. 861).
 AHYTO seu HAITO, Basileensis episc. (an. 850).
 Monitum Acherii in illum et ejus scripta, 9.
@@ -2230,7 +2229,7 @@ Notitia ex Fabricio, 31.
 SCRIPTA.--Epistolae de translatione corporis sancti Bartholomaei, ibid.
 
 
-[0849] {#pl.218.0849}
+[849] {#pl.218.849}
 Fragmentum ex Breviario regum Francorum, 33.
 NITHARDUS, S. Richarii abbas. (an. 853).
 Notitia historica ex Fabricio, 35.--Breve syntagma de nobili prosapia Nithardi, ibid.
@@ -2277,7 +2276,7 @@ NICOLAUS I, papa (an. 867).
 Notitia ex Collect. Mansi, 753.
 
 
-[0850] {#pl.218.0850}
+[850] {#pl.218.850}
 SCRIPTA.--Epistolae et decreta ordine chronologico digesta, 760.--Sermo Nicolai papae inter ejus epistolas repertus, 890.--Epistola insignis ad Michaelem imperator. qua hunc reprehendit de sua superbia et arrogantia, 926.--Responsa decretalia Nicolai ad Bulgarorum consulta, 978.--Epistola ad clerum Constantinopolitanum; Photii damnatio et Ignatii restitutio, 1067.
 APPENDIX.--Decreta seu rescripta Nicolai I ex Gratiano, 1183.--Episcoporum Germaniae responsio de fide sanctae Trinitatis contra Graecos, 1201.
 Index rerum et verborum memorabilium quae in operibus S. Lupi Ferrariensis episc., 1213.
@@ -2316,7 +2315,7 @@ Epigrammale 567.
 BERNARDUS, monachus Francus (an. 870).
 
 
-[0851] {#pl.218.0851}
+[851] {#pl.218.851}
 Ipsius Itinerarium in Loca sancta, an. 870 peractum, 569
 WANDALBERTUS, Prumiensis monach. (an. 870).
 Notitia historica et bibliographica ex Fabricio, 573.
@@ -2362,7 +2361,7 @@ S. ADO, archiepisc. Viennensis (an 875).
 Elogium historicum ex Mabillonio, 9
 
 
-[0852] {#pl.218.0852}
+[852] {#pl.218.852}
 SCRIPTA.--Chronicon in aetates sex divisum, 23--Martyrologium Romanum vetus, auct. incerto, 139.-- Epistola dedicatoria, ibid.--Monitum lectori, 141.--Elogia et testimonia de hoc vetere martyrologio, 143.--Rosweidi notae, 145 et passim. --Quo genere cultus sancti sint venerandi ex Augustino contra Faustum, 179.-- Rosweidi monitum lectori, ibid. --Libellus S. Adonis de festivitatibus SS. Apostolorum et ipsorum successorum, 181--Martyrologium Adonis cum Additamentis, 201.--Precatio Adonis ad calcem martyrologii, 419--Appendix ad Adonis martyrologium, ibid. --Passio S. Desiderii Viennensis episc. cum praefatione Adone auct., 435.--Adonis privilegium quo ecclesiam Viennensem abbatiae sancti Eugenii Jurensis confirmat, 443.--Vita S. Theudorii Viennensis abbatis, ibid.
 APPENDIX ad S. Adonis opera. Translatio seu elevatio S. Barnardi Viennensis episc., auct. incerto, 449.--S. Barnardi miracula auct. anonymo, 451.
 USUARDUS, Sangerman. monachus (an. 877).
@@ -2398,7 +2397,7 @@ OPER. tom. I.--Notitia historica ex Cave, 9.--Notitia altera Gallice adornata ex
 SCRIPTA.--Hincmari epistola ad regem de opere sequenti, 49.--Praefatio ejusdem, 55.--Dissertationes duae de praedestinatione Dei et libero arbitrio adversus Gotteschalcum, 65.--Collectio ex Scripturis et orthodoxorum dictis de una et non trina deitate, contra Gotteschalcum, 475.--De divortio Lotharii regis et Tetbergae reginae, 619.--Capitula synodica Hincmari, 773--Coronationes regiae, ab Hincmaro, 803.--Explanatio in ferculum Salomonis, 817.--De regis persona, et regio ministerio cum praefatione, 833.--De cavendis vitiis et exercendis virtutibus, 857.--De diversa et multiplici animae ratione, 929.--De coercendis militum rapinis ad Carolum Calvum, 953.--De verbis psalmi: Herodii domus dux est eorum, 957.--De fide Carolo regi servanda ad episcopos et proceres, 961.--Instructio regis ad rectam regni administrationem, ad Ludovicum Balbum, 983.--De dandis educatoribus et consiliariis idoneis filiis regibus ad Carol. Calv., 989.--De institutione Carolomanni regis et de ordine palatii ad proceres, 993.--Admonitio pro Carolomanno rege ad episcopos regni, 1007.--De coercendo et exstirpando raptu viduarum, puellarum ac sanctimonialium, 1017--Expositiones Hincmari ad regem pro defensione Ecclesiae libertatum, 1055.--Capitula promulgata apud S. Macram ab Hincmaro, 1069.--De episcoporum officiis, 1087.--De presbyteris criminosis, 1093.--De causa Teutfridi presbyteri, 1111.--De visione Bernoldi presbyt., 1115.--Hincmari consilium de Pippini regis poenitentia, 1119.--De Villa Novilliaco quomodo hanc impetraverit Hincmarus a Carolo rege, 1121.--Hincmari juramentum quod edere jussus est apud Pontigonem, 1125.--Vita sancti Remigii Rhemorum episcopi, 1129.--Encomium S. Remigii ab Hincmaro, 1187.--Responsio ad quorumdam quaestiones, 1197.--Fidei professio, 1199.--Carmina aliquot Hincmari, 1201.
 
 
-[0853] {#pl.218.0853}
+[853] {#pl.218.853}
 APPENDIX Ad opera Hincmari. --Hincmari annales sive annalium Bertinianorum pars tertia, auct. dubio, ab an. 861 ad an. 882, 1203.
 Index rerum et verborum Operum majoris momenti.
 
@@ -2433,7 +2432,7 @@ SCRIPTA.--Liber de casibus monasterii S. Galli, 1057.--Poemata varia, 1079--Lita
 ### TOMUS CXXVII.
 
 
-[0854] {#pl.218.0854}
+[854] {#pl.218.854}
 TOMUS CXXVII.
 ANASTASIUS bibliothecarius, abbas Romanus et presb. (888).
 OPER. tom. I.--PROLEGOMENA.--Notitia historica et bibliographica, ex Oudino, 9.--Notitia altera bibliographica ex Fabricio, 13.--Elogia de eo, 17.--Blanchini epistola dedicatoria, 19.--Clementis XI papae rescriptum, 13.--Catalogus et series Romanorum pontificum, 25.--Franc. Blanchini praefatio, 27, 35.--Ejusdem praefatio ad tomum II edit. Vaticanae, 103.--Ejusdem praefatio ad tom. III, 109 .--Catalogus Romanorum Pontificum ex Bucherii commentario, 119 .--Depositio episcoporum ex eodem Bucherio, 121 .--Depositio martyrum, ex eodem, 123 .--F. Blanchini breves notae, 123 .--Catalogus alter Roman. Pontificum ex antiquo codice biblioth. Palatino-Vaticanae, 133 .--Catalogus Romanorum Pontificum et decretorum ab eis editorum, 141 .--Catalogi alii ex Mabillonio, 143 , 145 .--F. Blanchini adnotationes ad superiores catalogos, 147 .--Dissertatio de antiquis Romanorum Pontificum catalogis, auct. Emmanuele a Schelestrate, 157 .--Dissertatio Fr. Blanchini de eodem argumento, 235 .--Series chronologica Pontificum Romanorum, a S. Petro ad Innocentium I, 281 .--Blanchini observationes ad tria opuscula 315 .--Catalogus imperatorum, a Julio Caesare ad Henricum III, 323 .--Catalogus summorum pontificum ex chronico Farfensi, 329 .--Regestum Gregorii Catinensis, 333 .--Fr. Blanchini praemonitio ad duo sequentia opuscula, 343 .--Descriptio regionum Urbis, sive itinerarium per Urbem et circa Urbem, 347 .--Appendix ad opusculum praecedens de regionibus urbis Romae, 367 .--Enumeratio ac descriptio coemeteriorum SS. martyrum prope Urbem, 375 .--De chronologia pontificia Caesarea et consulari, 383 .--Chronologia consularis et Caesarea Romanorum et pontificia Judaeorum, et Christianorum, 395 .--Cajetani Cennii praefatio ad continuationem chronologiae Blanchinianae, 797 .--Fasti regum Longobardorum, ex Cennio,--818.--Chronologia a S. Gregorio Magno ad Stephanum III, 829 .--Appendix ad chronologiam, 923.--Tractatus analyticus de praeeminentia, et auctoritate S. Sedis, auct. CL. Summier, 957.--Charta Cornutiana a Fl. Valia Thendovio, 971 , 993 .--Blanchini observationes praeviae, ibid. --BB. Petri et Pauli imagines aetate S. Sylvestri in Ecclesia Romana custoditae, 999 .
@@ -2451,7 +2450,7 @@ OPER. ANAST. tom. III.--SCRIPTA.--Translatio synodi VIII generalis Constantinop.
 ERCHEMBERTUS, Cassinensis monachus (an. 890).
 
 
-[0855] {#pl.218.0855}
+[855] {#pl.218.855}
 Notitia historica ex Pertzio, 743.
 SCRIPTA.--Langobardorum historia, 745.
 ANGILBERTUS, Corbeiensis abbas (an. 890)
@@ -2511,7 +2510,7 @@ ANONYMUS sub nomine PSEUDO-LUITPRANDI.
 Praefatio edit. Moguntinae, 1149.
 
 
-[0856] {#pl.218.0856}
+[856] {#pl.218.856}
 SCRIPTA.--Liber de vitis Romanorum pontificum, 1149.
 SCRIPTA Anonyma IX saeculi.
 Epistola peregrinorum monachorum in Monte Oliveti habitantium, ad Leonem III, 1257 .--Homilia de decimis et jejunio, 1261 .--Epistolae cleri Ravennatis ad Carolum Juniorem, 1267 .--Fragmentum ex historia Boiorum et Carentanorum ad fidem Christianam conversorum, 1269 . Excerptum e libello de conversione Carentanorum, 1271 .-- Monitum in opus subsequens, 1273 .--Liber de computo cum prologo sancti Cyrilli Alexand. de ratione paschae, 1275 .--Historia translationis corporis S. Cornelii papae, 1371 .-- Monitum in opus praecedens Gallico sermone ex Collect. Lebaeuf. ibid. --De antiquis episcoporum promotionibus, 1381 .-- Praefatio Jacobi Sirmondi in hunc librum, ibid.
@@ -2554,7 +2553,7 @@ SCRIPTA.--Christophori diploma abbatiae Corbeiensi, 45.
 REMIGIUS, S. Germani Antissiod monachus (an. 909).
 
 
-[0857] {#pl.218.0857}
+[857] {#pl.218.857}
 Notitia historica ex Fabricio, 47.--Monitum in opus subsequens a Pezio, 49.
 SCRIPTA--Expositio in Genesim, 51.--Liber Enarrationum in psalmos, 133.--Diversa diversorum praeambula, ibid. --Remigii praefatio, 145.--Commentarius in Canticum canticorum, 643. Vid. tom. CXVII apud Haimon. Halberstat.--Commentarius in XII prophetas minores apud eumdem, ibid. --Commentarius in Epistolas S. Pauli apud eumdem, ibid. --Expositio de celebratione missae, 845.--Tractatus de dedicatione Ecclesiae, 845.--Homiliae XII, 865 .--Liber de musica, 931 .
 APPENDIX.--Epistolae II dubiae ad episcopum Virdunens, 963.
@@ -2592,7 +2591,7 @@ SCRIPTA.--Versus ad Dadonem, ibid.
 WALDRAMMUS, Argentinensis episc. (an. 920).
 
 
-[0858] {#pl.218.0858}
+[858] {#pl.218.858}
 Notitia historica ex Gallia Christ., 573.
 SCRIPTA.--Carmina, 575 inter Salomonis versus, vide supra, 572.
 ODILO, monachus S. Medardi Suessionensis (an. 920).
@@ -2644,7 +2643,7 @@ Notitia historica ex Flodoardo, 1063.
 SCRIPTA.--Concilium Rhemense ipso praes., an. 923, ibid.
 
 
-[0859] {#pl.218.0859}
+[859] {#pl.218.859}
 LEO VII, papa (an. 939).
 Notitia historica ex Mansi collect., 1065.
 SCRIPTA.--Leonis epistolae et privilegia, ibid.
@@ -2705,7 +2704,7 @@ SCRIPTA.--Epistolae et privilegia, 1013.--Dubia scripta, 1037.
 ### TOMUS CXXXIV.
 
 
-[0860] {#pl.218.0860}
+[860] {#pl.218.860}
 TOMUS CXXXIV.
 ATTO, Vercellensis episc. (an. 960).
 Epistola dedicatoria, 9.--Praefatio Lectori auctor. Carolo Burontio, ibid. --De Attonis operibus, 23.--Praefatio Acherii, 25.
@@ -2751,7 +2750,7 @@ Notitia historica in S. Udalricum, 999.--Vita ejus auctore Gerardo presbytero et
 SCRIPTA.--Sermo synodalis, 1069.-- Conjectura Marci Velseri de auctore hujus sermonis, ibid.--Admonitio Severini Binii, 1069.--Charta Udalrici, Augustani, de electione abbatis Lampidonensis, 1073.
 
 
-[0861] {#pl.218.0861}
+[861] {#pl.218.861}
 APPENDIX.--Nomina episcoporum Augustanae civitatis, 1075.--Officium S. Udalrici, ibid.
 BENEDICTUS VI, pap. (an. 974).
 Notitia historica ex Collect. Mansi, 1079.--Notitia diplomatica, ibid.
@@ -2781,7 +2780,7 @@ ADALBERTUS, Metensis scholasticus (an. 979)
 Notitia historica ex Fabricio, 1309.
 
 
-[0862] {#pl.218.0862}
+[862] {#pl.218.862}
 SCRIPTA.--Prologus ad Herimannum presbyterum 1309.
 Index in Ratherii Opera, 1313.
 
@@ -2837,7 +2836,7 @@ Notitia historica ex Oudino, 597.
 SCRIPTA.--De Antichristo ibid. --Vita sancti Frodoberti primi abbatis Cellensis prope Trecas cum praeviis Mabillonii observat. 599.--Carmen de S. Frodoberto, ibid. --Vita sancti Mansueti cum prologo metrico, 619.--Vita sancti Basoli confessoris cum prologo auctoris. 643.--Libellus de translatione et miraculis ejusdem 659.--Vita sancti Bercharii Altivillarensis abbatis, 687.-- Observationes praeviae Mabillonii ad praeced. vitam, ibid. --Appendix ad eamdem vitam, 685.--Liber de Miraculis S. Waldeberti tertii abbatis Luxoviensis, 687.
 
 
-[0863] {#pl.218.0863}
+[863] {#pl.218.863}
 S. AYMARDUS, Cluniacens. abbas tertius (an. 994).
 Veterum scriptorum testimonia de sancto Aymardo, 699.--Notitia ex Chronico Cluniacensi, 702.
 SCRIPTA.--Chartularium sancti Aymardi, ad Cluniacense monasterium attinens, 703.--Electio sancti Maioli in abbatem Cluniacensem, 707.
@@ -2880,7 +2879,7 @@ SCRIPTA.--Albuini epistola ad Heribertum, ibid.
 TERALDUS (an incert.)
 
 
-[0864] {#pl.218.0864}
+[864] {#pl.218.864}
 Epistola ad Guidonem, 185.
 AMBLARDUS (an. incert.).
 Epistola ad Hervaeum canonicum Turon, 187.
@@ -2903,7 +2902,7 @@ CAPITULARIA REGUM FRANCORUM.
 Lotharii I conventus Ingelheimensis, 525.--Caroli II synodus apud Tolosam, 531.--Lotharii I, Ludovici II. et Caroli II, conventus ad Theodonis villam, 533.--Caroli II concilium in Verno palatio, 539.--Ejusdem synodus Bellovacensis, 543.--Ludovici II Italiae regis capitulum, 545.--Caroli II conventus in villa Sparnaco, 545.--Lotharii, Ludovici et Caroli conventus ad Marsnam (an. 847), 553.--Ludovici II imperat. conventus Ticinensis (an. 850), 557.--Capitula de ordinibus ecclesiasticis ibidem, 565.--Leges ab eod. imp. promulgatae, 573.--Lotharii, Ludovici et Caroli conventus II, ad Marsnam, 575. Ludovici conventus Moguntinus, 579. Caroli synodus Suessionensis, 589.--Capitulare missorum ab eodem, 593.--Ejusdem synodus apud Vermeriam, 595.--Lotharii et Caroli conventus apud Valentianas (an. 853), 599.--Caroli conventus Sylvacensis, ibid. --Lotharii et Caroli conventus apud Leudicam (an. 854), 605.--Caroli conventus Attiniacensis, 607.--Ludovici II imp. conventus Ticinensis II, 609 .--Leges ab eodem promulgatae, 614.--Capitula missorum, 616 . Ejusdem conventus Ticinensis III, 617 .--Ejusdem imp. constitutiones, 621 .--Ludovici II capitula ecclesiastica, 623 .--Capitula excerpta, 627 .--Caroli II capitula ad Francos et Aquitanos missa de Carisiaco, 831 .--Procerum Caroli II concilium, 635 .--Capitula ad Francos et Aquitanos, 637 .--Coronatio Judithae Caroli II filiae (an. 856 ), 639 .--Caroli II conventus Carisiacensis, 641 .--Missorum capitula, 648 .--Caroli II et Lotharii II, conventus apud SS. Quintinum, 649 .--Caroli conventus Carisiacensis (an. 858 ), 651.--Caroli et Lotharii synodus Metensis, 653 .--Eorumdem conventus apud Saponarias (an. 859 ), 657 .--Libellus proclamationis Caroli regis adv. Wenilonem Senon. archiepisc., 659 .--Capitula, 661 .--Lotharii II regis synodus Aquensis II.--Ludovici, Caroli et Lotharii, conventus in basilica S. Castoris apud Confluentes, 669.--Caroli capitula post reditum ex Confluentibus, 676 .--Ejusdem edictum de tributo Normannico (an. 861 ), 679 .--Ejusdem edictum Carisiacense, 681 .--Ejusdem synodus Pistensis, 683 .--Ludovici, Caroli et Lotharii conventus apud Sablonarias. (an. 862 ), 691 .--Caroli edictum Pistense, 697 .--Ludovici Germanici et Caroli II pactum Tusiacense (an. 865 ), 717 .--Caroli capitula missis data, 720 .--Lotharii II sacramentum de Theotberga recipienda, 723 .--Ludovici II imp. constitutio de exercitu Beneventum promovendo, 725 .--Coronatio Ermintrudis reginae (an. 866 ), 727 .--Ludovici et Caroli conventus Metis, 731 .--Caroli conventus apud Pistas, ibid --Caroli II coronatio in regno Lotharii, 737 .--Ludovici Germanici et Caroli II pactio Aquensis, 741 .--Eorumdem divisio inter se regni Lotharii (an. 870 ), 743 .--Caroli conventus apud Gundulfi villam, 745 .--Ejusdem capitulare Carisiasense, 745 .--Ejusdem, conventus Attiniacensis, 751 .--Ludovici II imp. capitula diversa, 753 .--Caroli, conventus Ticinensis (an. 876 ), 761 .--Ejusdem, synodus Pontigonensis, 767 .--Ecclesiae Rhemensis petitio, ibid. --Confirmatio actorum conventus Ticinensis, ibid. --Juramentum Hincmari archiepiscopi et reliquorum procerum, 768 .--Definitio de Adalgando presbytero, 770 .--Capitula ab Odone proposita, ibid. --Caroli II imp. edictum de tributo Normannico (an. 877 ), 771 .--Ejusdem, conventus Carisiacensis, 773 .--Capitulare, 779 .--Ludovici II Caroli filii coronatio (an. 877 ), 781 .--Ludovici Junioris et Ludovici Caroli filii, conventus Furonensis, 785 .--Bosonis regis electio (an. 879 ), 787 .--Carlomanni, Ludovici II, Francorum regis filii promissio apud Carisiacum, 791 .--Carlomanni capitula in Broilo Compendii, ibid. --Ejusdem capitula apud Vernis Palatium,--Odonis, regis electio (an. 888), 797 .--Widonis regis electio (an. 888), ibid. --Electionis decretum, 800 .--Widonis regis leges, 801 .--Ludovici regis Arelatensis electio (an. 890), 803 --Arnulfi concilium Triburiense, 805 .--Arnulfi imperat. electio (an. 896), 809 .--Lamberti imperat. conventus Ravennas (an. 898 ), 809 .--Caroli III capitula de Tungrensi episcopatu (an. 920), 813 .--Heinrici I et Caroli conventus Confluentiae (an. 9 , 2), 817 .--Ejusdem conventus Diusburgensis, 819 .--Ejusdem conventus Erfordiensis, ibid.
 
 
-[0865] {#pl.218.0865}
+[865] {#pl.218.865}
 TRIUM OTTONUM CONSTITUTIONES.
 Ottonis I Magni synodus Ingelheimensis (an. 948), 821--Praelocutio Rotberti Treverici Metropolitani in synodo, 821.--Conquestio Ludovici regis apud Ottonem, ibid. --Oratio Rotberti pro Ludovico, 823.--Responsio Marini legati pro eodem, ibid. --Oratio Ottonis regis pro eodem, 724.--Epistola a synodo ad Hugonem delegata, ibid. --Artoldi libellus synodo porrectus, ibid. --Acta synodi ex codice Veingartensi, 829.--Constitutio Francofurtiana, 831.--Conventus Augustanus, 833.--Coronatio Romana (an. 962), 835.--Ottonis Magni pactum cum Joanne XII pap., 837.--Synodus Romana, 845.--Ottonis I et Ottonis II edictum (an. 967), 847.--Ottonis I mandatum de intronizatione archiepiscopi Magdeburg., 849.--Conventus Papiensis, 851.--Ottonis II imp. pax cum Venetis, 851.--Ottonis III edictum (an. 996), 853.--Ejusdem constitutio Ticinensis (an. 998), ibid.
 MONUMENTA LITURGICA.
@@ -2914,7 +2913,7 @@ Ordo baptismatis, 949.--Judicium poenitentis, 959.--Ordo ad reconciliandos poeni
 KALENDARIA ET MARTYROLOGIA ANTIQUA.--Kalendarium Floriacense, 1185. Antiquissimum, 1189. Stabulense, 1193. Verdinense, 1203.--Martyrologium insignis Ecclesiae Antissiodorensis, 1209.--Kalendarium Mantuanum, 1257. Brixianum, 1265. Kalendarium Vallumbrosanum, 1279.--Kalendarii alterius Vallumbrosani antiquioris fragmentum, 1287.--Kalendarii Lucensis fragmentum, 1291.--Bedae Martyrologium, 1293.-- Joannis Bonae monitio in missam et in missae alterius fragmentum, 1301. Missa Latina, 1305.--Fragmentum missae,
 
 
-[0866] {#pl.218.0866}
+[866] {#pl.218.866}
 MONUMENTA MONASTICA.
 De prandio monachorum in Ecclesia Romana, 1345.--Fragmentum statutorum canonicorum Turonensium, 1349.
 
@@ -2945,7 +2944,7 @@ Vita sancti Abbonis, auct. Aimoino monacho, 375.--Observationes praeviae Mabillo
 SCRIPTA.--Epistolae, 419.--Alberti Miciacensis abbatis ad Joannem XVIII pap. epistola, 439.--Apologeticus ad Hugonem et Rodbertum, 461.-- Monitum Mabillonii in opus sequens, 471.--Collectio canonum, 473.--Vita S. Eadmundi regis Anglor. et mart., cum praefatione auctoris, 507.--Carmen acrostichon ad Ottonem imperat., 519.-- Admonitio Mabillonii ad opus seq. Abbonis, 521.--Quaestiones Grammaticales, ibid. --Epitome de vitis XCI Romanorum pontificum, 535.--Praefatio commentarii in Cyclum Victorii, 569.-- Adnotationes de circulis Decennovennalibus Bedae ascriptis, Gallice scriptae ex op. Histoire litt. de la France, 671.--Praefatio cujusdam studiosi in circulos B. Cyrilli et Dionysii Romani ac Bedae, 575.--Bedae presb. circuli decennovennales, 577.--Praefatio ejusdem de Cyclo paschali, ibid. --Circuli Bedae, 579.--Fragmentum de vita sancti Martialis cum monito, ibid.
 
 
-[0867] {#pl.218.0867}
+[867] {#pl.218.867}
 APPENDIX ad sanctum Abbonem --Catalogus abbatum Floriacensium, auct. incerto, ibid. --Annales Floriacenses, auct. incerto, 581.
 ALBERTUS, Miciacensis abbas (an. 1004).
 Notitia ex Mabillonio, 585.
@@ -2993,7 +2992,7 @@ SCRIPTA.--Acta electionis Arnulphi, juramentum, 1543.--Commonitorium contra prae
 CONSTANTINUS, S. Symphoriani abbas (an. 1024).
 
 
-[0868] {#pl.218.0868}
+[868] {#pl.218.868}
 Vita Adalberonis II Metensis episc. cum Pertzii monito, 1551.--Epitaphium Adalberonis metricum, 1575.
 BENEDICTUS VIII, papa (an. 1024).
 Notitia historica ex coll. Mansi, 1577.--Notitia altera auct. Coquelines, ibid. --Notitia diplomatica, 1579.
@@ -3035,7 +3034,7 @@ S. FULBERTUS Carnotensis episc. (an. 1029).
 Notitia historica et litteraria ex Oudino, 103.--Notitia Gallice scripta ex Histoire litt. de la France, 167.--Notitia ex Fabricio, 183.--Epistola nuncupatoria D. Caroli de Villiers ad ejus opera, 185.--De eo testimonia, 187.
 
 
-[0869] {#pl.218.0869}
+[869] {#pl.218.869}
 SCRIPTA.--Epistolae, 189.
 APPENDIX ad sancti Fulberti epistolas. --Epistola decani Carnot. ad H. A. Turon. archiep., 263.--Congregationis canonicorum epist. ad Lexoviensem episc., 265, 275.--Epistolae Hildegarii Sigefrido, 266 et passim. --Epistolae Guillelmi ducis Aquitan., 267 et passim. --H. Turonensis archiepiscopi epistola, ibid. --Epistolae Isemberti Pictav. sacerdotis, 270.--Tractatus sancti Fulberti in festo S. Petri ad Vincula, 277.--Tractatus contra Judaeos, 305.--Sermones ad populum, 317.--De peccatis capitalibus, 339.--Hymni et carmina, ibid. --Versus de uncia et de scrupulo, 353.--Proclamatio pro adversariis Ecclesiae, ibid. --Diplomata sancti Fulberti, ibid. --Vita sancti Autberti Cameracensis episc., 355.
 APPENDIX ad Fulberti opera, nonnulla diplomata, 369.--Laus vitae monasticae, metrica, 373.
@@ -3074,7 +3073,7 @@ SCRIPTA.--Liber de vita et virtutibus beati Emmerammi, ibid. --Epistola praevia 
 ARNOLDUS, ex comite monachus factus (an. 1048).
 
 
-[0870] {#pl.218.0870}
+[870] {#pl.218.870}
 Notitia historica ex Pertzio, 985.
 SCRIPTA.--Libri II de miraculis et memoria sancti Emmerammi.--Carmen acrostichum, 589.--Homilia de octo Beatitudinibus et sancto Emmerammo, 1089.
 APPENDIX seu dubia scripta. --Descriptio censuum, proventuum ac fructuum monasterii S. Emmerammi, 1093--Annales S. Emmerammi Ratisponensis, 1103.--Annales S. Emmerammi Ratispon. minores, 1107.
@@ -3135,7 +3134,7 @@ ROTBERTUS, Londinensis episc. (an. 1045).
 Notitia historica ex Mabillonio, 1441.
 
 
-[0871] {#pl.218.0871}
+[871] {#pl.218.871}
 SCRIPTA.--Rotberti charta, ibid.
 GARCIAS, monachus S. Michaelis Cuxacensis (an. 1045).
 Admonitio in opusculum subseq. ex op. Hist. litt. de la France, 1441.
@@ -3176,7 +3175,7 @@ Notitia historica ex Joan. Egone, 1047.--Notitia litteraria ex Oudino, 1049.--Al
 SCRIPTA.--Libellus de quibusdam rebus ad missam pertinentibus, 1035.--Liber de celebratione Domini adventus, 1079.--Liber de jejunio IV temporum, 1087.--Opuscula de Musica, 1097, 1115.--De varia psalmorum atque cantuum modulatione, 1131.--De consona tonorum diversitate, 1155.--Epistolae, 1157.--Epistolarum fragmenta, 1173.--Vita sancti Meginhardi eremitae et mart. apud Helvetios, 1175--Observationes praeviae Mabillonii in hanc vitam, ibid. --Vita S. Udalrici cum prologo, 1183.--Versus de bello Trojano, 205.
 
 
-[0872] {#pl.218.0872}
+[872] {#pl.218.872}
 APPENDIX.--Annales Augienses, 1209.--Annales brevissimi, 1213.
 WIPPO, presbyter, Conradi Salici sacellanus (an. 1051)
 Notitia historica et bibliographica, Gallice conscripta ex Histoire litt. de la France, 1213.
@@ -3215,7 +3214,7 @@ SCRIPTA.--Libellus de conflictu vitiorum atque virtutum cum praevia admonitione 
 APPENDIX ad Leonem IX.--Epistola Michaelis Caerularii Constpl. patriarch., 793.--Epistola Joannis I abbatis Fiscamnensis ad Leonem IX, 797 .--Epistola sancti Petri Damiani ad Leonem IX, 799 . Vid. CXLIV, 208 .
 
 
-[0873] {#pl.218.0873}
+[873] {#pl.218.873}
 VICTOR II, papa (an. 1057).
 Notitia historica ex Ciaconio, 799.--Notitia altera ex collect. Mansi, 801.--Notitia diplomatica, 803.
 SCRIPTA.--Epistolae et diplomata pontificia, 803.
@@ -3272,7 +3271,7 @@ SCRIPTA.--Epistola ad episcop. Ebroicensem, 1387.--Professio fidei de sacramento
 RAIMBALDUS, Arelatensis Ecclesiae archiepisc. (an. 1067).
 
 
-[0874] {#pl.218.0874}
+[874] {#pl.218.874}
 Notitia historica ex Gallia Christ. 1389.
 SCRIPTA.--Diplomata, 1393.
 GERVASIUS, Rhemensis archiepisc. (an. 1067).
@@ -3312,7 +3311,7 @@ OPER. P. DAM. tom. II.--Cajetani epistola nuncupatoria, 9.--Praefatio ejusdem, 1
 SCRIPTA.--Opusculum de Fide catholica, ad Ambrosium. 19.--Antilogus contra Judaeos, 41.--Dialogus inter Judaeum et Christianum, 57.--Disceptatio synodalis inter regis advocatum et Romanae Ecclesiae defensorem, 67.--De privilegio Romanae Ecclesiae, 89.--Liber gratissimus ad Henricum Ravennatensem archiepisc., 99.--Liber Gomorrhianus ad Leonem IX papam, 159.--De parentelae gradibus, 191.--Dissertatiuncula de gradibus cognationis, 204.--De eleemosyna, 207.--De horis canonicis, 221,--Liber Dominus vobiscum, ad Leonem eremitam, 231.--Apologeticus de contemptu saeculi, 251.--De perfectione monachorum, 291.--De ordine eremitarum, 327.--De suae congregationis institutis, 335.--Rhetoricae declamationis invectio adversus episcopum monachos ad saeculum revocantem, 365.--De caelibatu sacerdotum, ad Nicolaum II papam, 379.--Liber contra intemperantes clericos, 387.--De episcopatus abdicatione, 423.--Apologeticus propter dimissum episcopatum, 441.--De fuga dignitatum ecclesiasticarum, 455.--Liber contra clericos aulicos, ut ad dignitates provehantur, 463.--De brevitate vitae pontificum Romanorum, 471.--Contra clericos regulares proprietarios, 479.--De dignitate sacerdotii, 491.--Contra inscitiam et incuriam clericorum, 497.--De communi vita clericorum canonicorum, 503.--Apologeticus monachorum adversus canonicos, 511.--De vili vestitu ecclesiasticorum, 517.--De sacramentis per improbos administratis, 523.--Liber contra philargyriam et munerum cupiditatem, 529.--De quadragesima et 42 Hebraeorum mansionibus, 543. De bono suffragiorum et variis miraculis praesertim B. Mariae Virginis, 559.--De variis miraculosis narrationibus, 571.--De picturis principum apostolorum, 489.--De divina potentia in reparatione corruptae humanitatis, 595.--De variis sacris quaestionibus, 621.--De processione Spiritus sancti contra Graecos, 633.--Contra sedentes tempore divini officii, 641.--De frenanda ira et simultatibus exstirpandis, 649.--De tempore celebrandi nuptias, 659.--De fide Deo obstricta non fallenda, 667. De laude flagellorum et, ut loquuntur, disciplinae, 679.--De decem Aegypti plagis atque Decalogo, 685.--De sancta simplicitate scientiae inflanti anteponenda, 695.--Opusculum de ferenda aequanimiter correptione, 703.--De castitate et mediis eam tuendi, 709.--De spiritualibus deliciis, 715.--De perfecta monachi informatione, 721.--Institutio monialis, ad Blancam ex comitissa sanctimonialem, 731.--De vita eremitica et probatis eremitis, 749.--De bono religiosi status et variarum animantium tropologia, 763--De patientia in insectatione improborum, 791.--De jejunio sabbati, 795.--De celebrandis vigiliis, 799.--De fluxa mundi gloria et saeculi despectione, 807.--De principis officio in coercendis improbis, 819.--De vera felicitate ac sapientia, 831.--De novissimis et Antichristo, 837.--Expositio mystica historiarum libri Geneseos, 841.
 
 
-[0875] {#pl.218.0875}
+[875] {#pl.218.875}
 ALIA SCRIPTA.--Alexandri II diploma de legatione S. Petri Damiani in Gallias, 857.--Synodalis diffinitio inter D. Hugonem Cluniac. abb. et D. Droconem episc. Matiscon. 859.--Hymnus de Gloria Paradisi, auct. Petro Damiano, 851.--Maii Monitum de sequentibus additis, 863.--De Gallica profectione Petri Damiani et ejus itinere, auctore anonymo, 865.--Expositio canonis missae juxta Petrum Damianum, 879.--Testimonia Novi Testamenti ex operibus Damiani excerpta a quodam ipsius discipulo, 891.--Fragmenta, 909.--Privilegium Pauli V papae, 911.--Elogium de sancto Petro Damiano a Bernoldo Constantiensi presb. 913.-- De die festo S. Petri Damiani Cajetani praemonitio, 913.--Testimonia de laudabili studio Cajetani in edenda Petri Damiani opera, ibid. --Epistola Cajetani ad Francisc. et Antonium Barberinos, 915.--Epistola ejusdem ad Urbanum VIII nuncupatoria, ibid.
 RELIQUA PETRI DAMIANI SCRIPTA.-- Carmina et preces: --Orationes, ad Deum Patrem, ad Filium et ad Spiritum sanctum, 917.--Orationes diversae, 924.--Hymni varii, 930.--Rhythmus adversus simoniacos, 969.--Rhythmus poenitentis monachi, 971.--Rhythmus de abbatum miseria, 972. Rubrica de omnibus hominum ordinibus, 974. De Christi vindictam non timentibus, 978. De poenis inferni, 980.--De morte Widonis, 683.--Collectanea in Vetus Testamentum ex operibus Petri Damiani ab anonymo excerpta, 985--Cajetani praefatio, ibid. --De petitionibus Lincidarii et ejusdem responsionibus, 1175.--De minitationibus et promissionibus Dei, 1179.
 Index rerum notabilium quae in hoc tomo continentur, 1183.
@@ -3324,7 +3323,7 @@ De vita et scriptis Othloni disquisitio auct. Bern. Pezio, 9.--Notitia altera de
 SCRIPTA.--Libellus de suîs tentationibus, varia fortuna et scriptis, 27.--Dialogus de tribus quaestionibus, 59.--Summa dictorum de mysteriis ternarii numeri, 133.--Epistola ad amicum de permissionis bonorum et malorum causis, 137.--Liber de cursu spirituali, 139.--Narratio de quodam miraculo, 241.--Liber de admonitione clericorum et laicorum, 245.--Liber metricus de doctrina spirituali, 260.--Liber proverbiorum, 299.--Sermo in Natali apostolorum, 337.--Liber visionum tum suarum tum aliorum, 341.--Fragmentum relationis de translatione sancti Dionysii e Francia in Germaniam, 387.--Vita sancti Wolfkangi Ratispon. episc., 389.--Vita ejusdem rhythmica, 421.--Oratio de sancto Wolfkango, 425.--Vita sancti Bonifacii, 427.--Othloni precatio theodisca, ibid. --Paraphrasis Latina in eamdem precationem, 429.
 
 
-[0876] {#pl.218.0876}
+[876] {#pl.218.876}
 ADAMUS, Bremensis canonicus (an. 1076).
 Notitia historica et bibliographica, 433.
 SCRIPTA.--Gesta Hammaburg. Ecclesiae pontificum, 451, 457.--Descriptio Insularum Aquilonis, 619.--Epilogus ad Liemarum episc. 659.
@@ -3370,7 +3369,7 @@ SCRIPTA.--Liber de officiis ecclesiasticis, 27.-- Observationes ad librum praece
 APPENDIX.-- Epistola nuncupatoria canonicorum Rothom. D. Francisco archiepisc., 117.--Acta in notis ad Joannem allata, ibid. --Quaedam processiones, 117 et seq. --Fragmenta quaedam, 123.--Benedictio chrismatis, 127.--Mandatum seu lotio pedum, 127.--Expulsio publice poenitentium, 131.--Sermo archidiaconi ad archiep., ibid --Tabula paschalis, 133.--Fragmenta ex ordinario, ibid. --Officium infantum, 135.--Officium stellae seu trium Regum, 135.--Officium sepulcri, 139.--Ordinatio episc., 141.--Nomina excommunicatorum, 145.--Episcopi ad ordinandos, 145.--Benedictio abbatis monachorum, 145.--Benedictio abbatis canonicorum, 149.--Benedictio abbatissae, 151.--Aliae quaedam benedictiones, 153.--Vetus ordo ad instituendum canonicum regularem, ibid. --Ordinarium Canonicorum regularium S. Laudi Rothomag. 157.--De festivitatibus sanctorum, 183.--Expositio super canonem missae, auct. incert., 191.--Expositio divinorum officiorum, 199.--Fundatio X clericorum collegii de Albania, 211.--Fundatio XVI clericorum collegii Clementinorum, 215.--Sermones sex ad populum, 219.--Synodales constitutiones, 235.--Statuta synodi aestivalis dioecesis Ebroicensis, 239.-- Cérémonies qui s' observent en la cath. de Rouen en présence de M. l' archevêq. (an. 1632). 261.--Charta Joannis de prioratu S. Victoris in Caletis, 263.--Charta de jure episcopi Abrincensis in monasterium S. Michaelis (an. 1061), 265.--Concilium Rothomagense, 267.--Acta archiepiscoporum Rhotomag. 273.
 
 
-[0877] {#pl.218.0877}
+[877] {#pl.218.877}
 ARNULFUS, clericus Mediolan. (an. 1079).
 Notitia ex Pertzio, 279.
 SCRIPTA.--Gesta episcoporum Mediolan., 285.
@@ -3408,7 +3407,7 @@ APPENDIX AD GERALDUM.--Commemorationes pro defunctis fieri solitae in monasterio
 FOLCARDUS, coenobii Sithivensis apud Atrebates monachus (1080).
 
 
-[0878] {#pl.218.0878}
+[878] {#pl.218.878}
 Notitia historica ex Cave, 1083.--Observationes praeviae Mabillonii in Vitam sequentem, ibid.
 SCRIPTA.--Vita S. Bertini, abbatis Sithivensis in Morinis, 1089.--Liber miraculorum sancti Bertini, 1097.--Alius Liber miraculorum ejusdem sancti ab auct. anonymo, 1107.--De elevatione sancti Bertini a Bovone (an. 1052), 1141.--Sermonis fragmentum in ejusdem festo, 1160.--Vita sancti Joannis Beverlacensis Eboracensis archiepisc. cum commentario praevio Bollandi, 1161.--Carmen de sancto Vigore, 1179. Vita sancti Audomari, ibid. --Vita sancti Oswaldi Wigorniensis episc. cum praeviis observationibus Mabillonii, 1189.
 EUSEBIUS BRUNO, Andegav. episcop. (an. 1081).
@@ -3445,7 +3444,7 @@ BERNOLDI seu BERNALDI, Constantiensis presb. Op.
 Gretseri monitum ad opuscula sequentia, 1057.--Bernaldi presbyt. tractatus de sacramentis excommunicatorum, 1061.--Ejusdem Apologeticus super excommunicatione Gregorii VII, 1067 .--Utilis altercatio duorum de incontinentia sacerdotum, ab eodem, 1079 .--Superiorum controversiarum proscriptio, 1085 .--Contumeliosa rescriptio pro superiori capitulo, 1091.--Superioris epistolae retractatus et irrefragabilis anathematismus, 1095.--Epistola reconciliationis pro superiorum epistolarum injuriis, 1103.--Apologeticus Bernaldi pro decretis Gregorii VII adversus simoniacos et incontinentes altaris ministros, 1105.--Adelberti et Bernaldi seu Bernoldi epistolae tres de damnatione adversariorum Gregorii VII, 1141 .--Bernaldi liber de vitanda excommunicatorum communione, 1181 .--Apologeticae rationes contra schismaticorum objectiones, auct. Bernaldo, 1219.--Ejusdem epistola ad Adelbertum Argentinensem episc., 1229.--Epistolae de vitandis excommunicatis, ad Recchonem, 1231.--Epistola de emptione ecclesiarum ad Paulinum Metensem episcop., 1236.--Epistola apologetica pro Gebhardo episcopo, 1237.--Liber de officio presbyterorum, 1243.--Tractatus de solutione juramentorum, 1249.--Tractatus de reordinatione vitanda et de salute parvulorum, 1256.--Tractatus de prudenti dispensatione ecclesiasticarum sanctionum, 1265.--Tractatus de sacramentis morientium infantum, 1271.--Bernoldi Chronicon cum praeviis observationibus ex Pertzio, 1275.--Necrologium, 1285.--Chronica ex Beda presb. cum additamentis Bernoldi, 1299.--Synodus Moguntina in causa Caroli Constantiensis episc. Simoniaci, 1431.--Epistolae Sigefridi Mogunt. archiep. ad Alex. II et Gregor. VII, 1437.--Epistola cleri et populi Moguntini ad Sigefridum archiepisc., 1437.--Epistolae Stephani Halberstat. episc. et sancti Anselmi archiep. Cantuar. adversus schismaticos, 1441.--Epistola Waltrami seu Walrami, 1441.--Epistola Ludovici comitis seu Stephani Halberstatens., 1443.--Epistola sancti Anselmi ad Willelmum Hirsaug. abbat, 1147 .--Commentariolus Hessonis de pace inter Callistum II et Henricum V.
 
 
-[0879] {#pl.218.0879}
+[879] {#pl.218.879}
 ADDENDA.-- Praefatio Chiffletii ad sequent. Tractat, 1449.--De Berengarii haeresiarchae damnatione multiplici tractatus, 1453.
 
 ### TOMUS CXLIX.
@@ -3476,7 +3475,7 @@ Notitia historica et litteraria ex Oudino, 433.--Vita ejus auct. quodam suo disc
 SCRIPTA.--Libri II contra Guibertum antipapam, 415.--Collectanea, 475.--Collectio canonum in XIII libros cum praevio Maii monito, 485.-- Auctores et libri in collectione citati, 533.--Dissertatio de sancti Anselmi collectione, auct. August. Theinero, 535.--De codice Anselmiano in bibliotheca Vaticana asservato, 531.
 
 
-[0880] {#pl.218.0880}
+[880] {#pl.218.880}
 APPENDIX.-- Opera spuria sub nomine Anselmi. --Meditatio in orationem Dominicam.--Meditatio de salutatione B V. Mariae, 577.--Meditatio super Salve Regina, 583.--Meditationes metricae de gestis D. N. Jesu Christi, 389.--Aliae meditationes metricae de eodem argumento, 601.--Privilegia Ecclesiae Lucensi a sancta Mathilde concessa, tempore Anselmi, 629.
 UDALRICUS, Cluniacensis monachus (an. 1086).
 Notitia de S. Udalrici aetate, patria et rebus gestis, ex Acherio, 633.
@@ -3514,7 +3513,7 @@ B. LANFRANCUS, Cantuar. archiep. et Angliae primas (an. 1089).
 PROLEGOMENA.--Dedicatio Lucae Dacherii, 9.--Praefatio ad lectorem ab eodem, 11.--Vita sancti Lanfranci, auct. Milone Crispino monacho Beccensi coaevo, 19, 29.--Observationes praeviae Mabillonii ad hanc vitam, ibid. --Notae et observationes ad vitam B. Lanfranci, a D Luca Dacherio, 57--Berengarii haeretici epistola ad Ascelinum et Ascelini ad Berengarium, 66--Charta Guillelmi Conquestoris de fundatione abbatiae S. Stephani Cadomensis, 69.--Privilegium Honorii III papae de confirmatione immunitatum ejusdem abbatiae, 71.--Privilegium Clementis VI de insignibus pontificalibus abbati Cadomensi concessis, 73.--Charta Rotrodi Rhotomag. episc. pro eadem abbatia, 74.--Charta Henrici Bajocensis de eadem re, 75.--Series abbatum S. Stephani Cadomensis (37 numerantur usque ad an. 1624), 77.--Tabula fundationis abbatiae S. Trinitatis Cadomensis, 79.--Series abbatissarum hujus abbatiae (34 numerantur ad an. 1598), 83.--Quorumdam anctorum testimonia de B. Lanfranco, 97.--Dies obitualis Lanfranci ex Anglia sacra, 99.
 
 
-[0881] {#pl.218.0881}
+[881] {#pl.218.881}
 SCRIPTA.--Praefatio in omnes epistolas B. Pauli, 101.--Prologus in Epistolam ad Romanos, 103.--Epistolae S. Pauli cum glossula interjecta et explanata B. Lanfranci, 105.-- Praemonitio Francisci Quadrati Beccensis caenobitae, in opus sequens, 405.--Liber de corpore et sanguine Domini adversus Berengarium, 407.--Annotationes Lanfranci in nonnullas Cassiani collationes Patrum, 443.--Decreta Lanfranci pro ordine S. Benedicti, 443
 EPISTOLARUM LIBER.-- Epistolae variorum --Alexandri II ad Lanfr., 516.--Hildebrandi postea Gregorii VII ad eumdem, 517.--Willelmi Conquestoris ad Gregorium VII, ibid. --Thomae Eboracensis archiep. ad Lanfr., 518.--Cleri et populi Dublensis ad Lanfr. 534.--Anselmi fratris ad Lanfr., 540.
 Notae et observationes Lucae Dacherii in epistolas Lanfranci, 551.--Pericope orationis in concilio habitae (an. 1072), 623.--Libellus de celanda confessione, 625.-- Animadversiones L. Dacherii in praeced. Lib. 631.--Sermo sive sententiae B. Lanfranci, 637.
@@ -3546,7 +3545,7 @@ SCRIPTA.--Epistola ad Stephanum de antiquorum litteratura, ibid.
 ROBERTUS de Tumbalena, S. Vigoris abbas (an. 1092).
 
 
-[0882] {#pl.218.0882}
+[882] {#pl.218.882}
 Notitia historica et litteraria ex Oudino, 1359.
 SCRIPTA.--Commentarior. in Cantica canticor. libri II, 1361 .--Epistola ad monachos S. Michaelis de Monte de quodam monacho epileptico a levitate converso, 1369 .
 GERARDUS II, Cameracensis episc. (an. 1092).
@@ -3605,7 +3604,7 @@ RUFINUS, incertae sedis episc. (saec. XI).
 Monitum Bern. Pezil, 1591.
 
 
-[0883] {#pl.218.0883}
+[883] {#pl.218.883}
 SCRIPTA.--Libri II de bono pacis, ibid.
 ADDENDA ad scripta Wilhelmi Hirsaug. --Praefatio in sua astronomica, 1639.
 Index rerum et verborum quae in operibus B. Lanfranci continentur, 1643.
@@ -3651,7 +3650,7 @@ ANONYMORUM scriptorum series.
 Libellus supplex monachorum Arelatensium, 723.--Sermo de sancto Marculfo Nantensi abbate et confessore, 725.--Opusculum metricum de septem artibus, 729.--Forma excommunicationis, 731.--Diptycha Ecclesiae Arelatensis cum observatione Mabillonii, 733.--Nomina episcoporum Gratianopolit. 735.--Nomina antistitum Matiscensis Ecclesiae, 737.--De Treuga Domini ex conciliis cum praemonitione de Marca, 737.--De pace juxta concilia, 745.--Rhythmus satyricus de temporibus Roberti regis, cum praemonitione Mabillonii, 751.--Rhythmus militum Mutinensium, 755, 801.--Rhythmus de Ludov. II, imperat per Aldegisum capto, 755, 803.-- Dissertatio de rhythmica veterum poesi a L. A. Muratorio, 755.
 
 
-[0884] {#pl.218.0884}
+[884] {#pl.218.884}
 VARIA SCRIPTA LITURGICA SAECULI XI.
 Sequentiae, 807.--Hymnorum ecclesiasticorum collectio antiqua, 813.-- Mittarelli monitum de vetere sacramentario subseq., 823.--Octavii Turici observationes praeviae in idem opus, 825.--Vetus sacramentarium, 829.--Excerpta e duplici sacramentario Fontavillanensi et Breviario amplius 500 annorum, 877.-- Admonitio in haec excerpta, 877.--Micrologus de ecclesiasticis observationibus ante annos 900, 973.--Praefatio Jacobi Pamellii Brugensis in praecedentem lib., ibid.
 DIPLOMATICA XI SAECULI.
@@ -3707,7 +3706,7 @@ S. BRUNO, ordinis Carthusianorum institutor (an. 1100).
 OPER. tom. I.--Commentarius praevius in Acta S. Brunonis, auct. Bolland., 9.--Vita antiquior S. Brunonis, auct. anonymo, 481.--Vita altera auct. Francisco a Puteo Carthusiae Majoris priore, 491.--Vita tertia a Surio collecta, 525.--Epistola encyclica omnium Carthusianorum de patris sui obitu, 553.--Tituli funebres, 555.--Appendix ad gloriam sancti Brunonis posthumam, 605.--Theodori Petraei Campensis monachi dedicatio, 633.--Ejusdem consecratio piissima et metrica D. Brunoni, 625.
 
 
-[0885] {#pl.218.0885}
+[885] {#pl.218.885}
 SCRIPTA.--Expositio in Psalmos, 637.
 
 ### TOMUS CLIII.
@@ -3751,7 +3750,7 @@ Vita et passio Conradi archiepisc. paulo infra, 1251.
 EBERWINUS, S. Martini Treverensis abbas (circa 1006).
 
 
-[0886] {#pl.218.0886}
+[886] {#pl.218.886}
 De vita sancti Magnerici, 1243.--De miraculis S. Simeonis, 1245.
 AUCTOR INCERTUS.
 De vita sancti Agritii ad monumenta Treverensia referenda, 1247.--Ex historia Martyrum Treverensium, 1267.
@@ -3790,7 +3789,7 @@ SCRIPTA.--Vetus Agano cum monito Guerardi. 179, 197.-- Titulus Aganonis in libro
 In hoc Pauli libro dantur chartae. --Agani praesulis, 197.--Canonicorum S. Petri Carnot., 202, 203.--Ragenfredi episcopi, 204, 219 et seqq. --Graulfi abbatis, 208.--Widberti abbatis, 223.--Odonis Carnotensis episc., 227 et seqq. --Letgardis comitissae, 230, 232.--Fulcherii S. Leobini abbatis, 232, 246.--Lamberti cujusdam, 236.--Heildeberti, 238.--Lotharii II regis, 241.--Viviani fratris Fulcherii, 244.--Rotroci de Nogiomo, 247, 298.--Teduini militis, 248.--Arduini militis, 249.--Gisberti abbatis, 250, 307.--Ricardi Normannorum ducis, 252, 261.--Joscelini filii Gausfridi, 253.--Ermentrudi S. Erkembaldi conjugis, 255.--Odinis Carnot. comitis, 254, 257, 275.--Arefasti e genere Ricardi, 262.--Rodberti archiepisc., 268.--Arnulfi abbatis, 269.--Ursonis militis, 270, 303.--Guarini militis, 271.--Landrici S. Petri abbatis, 273 et seq. --Henrici Francorum regis, 277.--Huberti abbatis, 280, 332.--Rodulfi comitis, 288.--Bernardi militis, ibid. --Galterii, 289.--Guidmundi, 290.--Gausfridi S. Petri monachi, 291.--Hisnardi, 294.--Odonis Manassae comitis filii, 296. Ivonis, 297.--Gilduini vicecomitis Carnot., 301.--Odonis Gazzonis filii, 303.--Adelinae, 304.--Adraldi, 305.--Willelmi comitis, 308.--Walterii comitis, 308.--Walcranni comitis, 309.--Hugonis vicecomitis, 311, 315.--Malgerii Rothomag. archiep., 312.--Teduini vicecomitis, 313.--Hugonis monachi, ibid. --Gamenonis de traditione servi ad S. Petrum, 314.--Hugonis Pirarii, 316.--Gertrudis viduae, 317.--Adelae de Medante, 318.--Walteri Pagani, 319.--Mathildis matronae, 324.--Monachorum S. Petri, 325 et seq. --Lamberti, 327.--Droconis de Cuflante, 329.--Gauscelini de Fraganis, 330.--Fulcandi de Arro, 331.--Theoderici abbatis, 336.--Alberti vicedomini ecclesiae Carnot., 337.--Wenrici, 339.--Arnaldi cujusdam, 340.--Girardi prioris, 342.--Balduini monachi facti, 342.--Roscelini facti monachi, 343.--Pro Ernaldo puero dato, ibid. --Hildegardis Franciae pro dato puero, 344.--Guntardi de Garenceriis, 345.--Herberti de Galardone conversi, ibid. --Walterii Fredaldi, 346.--Willelmi militis, ibid. --Contra usurpationem Fulconis de Vadis, 347.--Eustachii abbatis S. Petri, 349, 351.--Gausfridi Nigri dicti et monachi, 350.--Willelmus de Sumbone, 352.--Garnerii et Joscelini provisorum, 355.--De vicario Belsiae, 356.--Gunherii de vicariis, 357.--Ansoldi militis et uxoris Hildegardis, 358.--Isnardi de Pertico, 364.--Gaufridi Carnot. episc., 366.
 
 
-[0887] {#pl.218.0887}
+[887] {#pl.218.887}
 Epitaphium Landrici abbatis a Paulo monacho, 367.
 GODEFRIDUS BULLONIUS, Lotharingiae dux et Hierosol. rex primus (an. 1100).
 Notitia historica Gallice ex op. Hist. littér. de la France, 369.
@@ -3836,7 +3835,7 @@ SCRIPTA--Liber Locorum sanctorum Terrae Jerusalem, 1039.
 JOANNES, Wirzeburgens. presb. (ex quibusdam ad saec. XIV pertinet).
 
 
-[0888] {#pl.218.0888}
+[888] {#pl.218.888}
 Monitum de opere et auct. subseq., 1053.
 SCRIPTA.--Descriptio Terrae sanctae, 1055.
 ANONYMUS.
@@ -3857,7 +3856,7 @@ Notitia historica ex Fabricio, 1627.
 SCRIPTA.--Fragmenta commentarii in Genesim, 1629.--Epistola ad Anselmum Cantuar., 1631.
 
 
-[0889] {#pl.218.0889}
+[889] {#pl.218.889}
 ALBERICUS, Ostiensis episc. (an. 1100).
 Epistola ad monachos S. Orientaii Auxitanensis, 1631.
 SULCARDUS, Westmonast. monachus (an. 1100).
@@ -3908,7 +3907,7 @@ SUAVIUS, abbas S. Severi in capite Vasconiae (an. 1107).
 Notitia historica Gallice scripta ex op. Hist. littér. de la France, 475.
 
 
-[0890] {#pl.218.0890}
+[890] {#pl.218.890}
 SCRIPTA.--Statuta pro S. Severi villa, 477.
 FOLCARDUS, abbas Lobiensis, 1107.
 Notitia historica ex op. Hist. littér. de la France, 481.
@@ -3947,7 +3946,7 @@ TOMUS CLIX.
 OPER. S. ANSELMI tom. II.--SCRIPTA.--Epistolarum continuatio, 9.-- Epistolae diversorum. --Osberni ad Anselmum, 15, 18. Gondulfi ad monachos Becc., 17. Henrici regis, 75, 133. Paschalis papae, 76 et passim Benedicti ad Anselmum, 77. Hildeberti Cenomanensis ad eumd., 84.--Mathildis Anglorum reginae ad eumd., 88, 131 et seq. Hugonis Lugd. archiep. ad eumd., 101, 160. Walcranni ad eumd., 169. Wulstani Wigorniensis episc., 202. Hugonis abbat. Cluniac., 210. Girardi ad eumdem, 222. Philippi Francorum regis, 230. Ludovici Francorum regis 230 Mathildis marchionissae ad Paschal II pap. 233. Muriardachi Hiberniae regis, 243. Gisleberti Lunicensis ad eumd., 244.--Samsonis Wigorniensis ecclesiae sacerdotis, 249.
 
 
-[0891] {#pl.218.0891}
+[891] {#pl.218.891}
 SPURIA SCRIPTA.--Dialogus B. Mariae et Anselmi de passione Domini, 271.--Liber de mensuratione crucis, 290.--Tractatus de conceptione B. Mariae Virginis, 311.--Sermo de eodem argumento, 319.--Miraculum de eodem argumento, 323.--Passio SS. Guneri, Fingaris, Pralae et sociorum, 325.--Judicium de stabilitate monachi, 333--Miraculum S. Jacobi, 335, 337.
 SCRIPTA ALIENA.--Elucidarium sive dialogus complectens summam totius Christianae theologiae, 341.--Disputatio Judaei cum Christiano, auct. Gisleberto abb. Westmonast., 342.--Annulus sive Dialogus Christiani et Judaei de fidei sacramentis, auctor. Ruperto Tuitiensi, 341.
 EADMERUS, Cantuariensis monachus (an. 1121).
@@ -3968,7 +3967,7 @@ Notitia historica et litteraria e Fabricio, 985.
 SCRIPTA.--Epistola ad Ludovicum Thuringiae Landgravium, ibid. --Ludovici rescriptum, 988.--Epistola Valrami ad ecclesiam Bambergens., 991. De vita sancti Leonardi confessoris, 993.--Ad Anselmum Cantuar, ibid.
 
 
-[0892] {#pl.218.0892}
+[892] {#pl.218.892}
 GILBERTUS, Lunicensis, episc. in Hibernia (an. 1110).
 Notitia historica ex Fabricio, 995.
 SCRIPTA.--Epistola ad episc. Hiberniae de usu ecclesiastico, ibid. --De statu Ecclesiae liber, 997.--Epistola ad S. Anselmum, 1003, vide supra in script. S. Anselmi.
@@ -4001,7 +4000,7 @@ Notitia historica e Gallia Christ., 1139.
 SCRIPTA.--Forma electionis Walterii e Gall. Christ., 1163.--Diplomata, 1165.
 
 
-[0893] {#pl.218.0893}
+[893] {#pl.218.893}
 RADULFUS TORTARIUS, Floriacensis monachus (an. 1115.)
 Notitia historica ex op. Hist. littér. de la France, 1171.
 SCRIPTA.--Miracula S. Benedicti et ejus translatio, 1177, 1189.-- Observationes praeviae Mabillonii in hunc librum, ibid.--Carmen de miraculis S. Benedicti, 1239.
@@ -4033,7 +4032,7 @@ Notitia historica e Gallia Christ., 731.
 SCRIPTA.--Epistolae et diplomata, 735.--Tituti primigenii chartae communiae Ambianensis, 747.
 
 
-[0894] {#pl.218.0894}
+[894] {#pl.218.894}
 REIMBALDUS, praepositus S. Joannis Leodiensis (an. 1115).
 Notitia ex Fabricio, 749.
 SCRIPTA.--Epistolae, 751.
@@ -4069,7 +4068,7 @@ Index in epistolas, sermones et chronicon Ivonis, 1605
 ### TOMUS CLXIII.
 
 
-[0895] {#pl.218.0895}
+[895] {#pl.218.895}
 TOMUS CLXIII.
 PASCHALIS II papa (an. 1118).
 Notitia ex Bullario, 9.--Notitia ex conciliis Mansi, ibid. Vita Paschalis II auct. Petro Pisano, 13.--Monitum praevium Bollandi, ibid. --Laus metrica Paschalis auct. Milone cardinali, 27.--Notitia diplomatica, 27.
@@ -4115,7 +4114,7 @@ CALIXTUS II, papa (an. 1124).
 Notitia historica ex conciliis Mansi, 1073.--Notitia altera ex Ciaconio, 1075.--Vita ejus papae auct. Pandulpho Pisano, 1079.--Commentariolus de pace inita inter papam Calixtum II et imper. Henricum V, auctore Hessone scholastico, 1081.--Confirmatio electionis Calixti II, 1087 .--Notitia diplomatica in epistol. et privil. Calixti II, 1089 .
 
 
-[0896] {#pl.218.0896}
+[896] {#pl.218.896}
 SCRIPTA.--Epistolae et privilegia, 1093.-- Epistola diversorum ad Calixtum II: Haereticorum ad Calixtum II, 1337 . Urbani Laudunensis episc., 1338 . Ludovici VI Francorum regis, 1339 . Radulphi archiepisc. Cantuar., 1341 . Adalberti archiep. Mogunt., 1356 , 1357 .--Concordatum Wormatiense. Privilegia Calixti II et Henrici IV imp., 1359 .--Concilium Lateranense (an. 1123 ), 1361 .
 SCRIPTA SUPPOSITA.--Monitum ex op. Hist. litt. de la France, 1365.--Libellus miraculorum sancti Jacobi apostoli, 1369.--Sermones IV de sancto Jacobo apostolo, 1375.--Liber de ortu et obitu Patrum, 1409.--Vita sancti Jacobi Tarentasiensis episc. cum admonitione Fr. Chiffletii, 1409.
 RADULFUS, Rhemensis archiep. (an. 1124).
@@ -4158,7 +4157,7 @@ Prolegomena de aetate, natalibus et gestis rebus Cosmae, auct Rudolpho Raepkio, 
 SCRIPTA.--Duplex prologus ad Severum Melnicensem praepositum, et ad magist. Gervasium, 55.--Chronicae Bohemorum libri III, 57 .--Hujus chronicae continuatio a canonico quodam Wissegradensi, 245 .--Alia continuatio a monacho Sazavensi, 273 .--Aliae continuationes Cosmae a canonicis Pragensibus, 299 .
 
 
-[0897] {#pl.218.0897}
+[897] {#pl.218.897}
 ALBERICUS, Aquensis (circa an. 1125.)
 Notitia historica ex Fabricio, 387.
 SCRIPTA.--Historia Hierosolymitanae expeditionis, in XII libros, 389.
@@ -4210,7 +4209,7 @@ FRIDERICUS, Colon. archiepisc.
 Epistolae et diplomata, 1349.
 
 
-[0898] {#pl.218.0898}
+[898] {#pl.218.898}
 RICHARDUS, abbas Pratellensis, 1117.
 Notitia historica ex Mabillonio, 1357.
 SCRIPTA.--Prologus in Leviticum ad Anselmum Cantuar., ibid. --Ejus epitaphium, 1359.
@@ -4249,7 +4248,7 @@ OPER. RUP. tom. IV.--SCRIPTA.--Epistola praeliminaris in seq. opus, 9.--Libri XI
 Liber de laesione virginitatis et utrum corrupta consecrari potuerit, 545.--Dialogus inter Christianum et Judaeum, 559.--Dialogorum libri V de vita vere apostolica, cum observatione praevia Martenii, 609.--Epistola qua ratione ordo monachorum praecellit ordinem clericorum, 663.--Chronicon S. Laurentii Leodiensis cum admonitione Wattembachii, 669.--Dissertatio historico-chronologica de vita et scriptis B. Ruperti, ex Hist. littér de la France.
 
 
-[0899] {#pl.218.0899}
+[899] {#pl.218.899}
 HERMANNUS, ex Judaeo Christianus (an. 1134).
 Notitia historica ex Fabricio, 803.
 Epistola nuncupatoria, Bened. Carpzovii, 803.
@@ -4276,7 +4275,7 @@ Praefatiuncula J. J. Bourassé editoris, 1457.--Praefatio D. Beaugendre, 1459
 SCRIPTA.--Epistolae, 1465.-- Adnotationes, 1485.--Liber metricus de tribus inimicis, 1491.--Vita sancti Licinii episc. Andegavensis, 1493.--Vita sancti Roberti abbatis Casae Dei cum monito editoris et prologo auctoris, 1503.--Vita sancti Magnobodi confessoris, auct. anonymo, 1532.--Vita ejusdem S. Magnobodi auct. Marbodo, 1547.--Vita sancti Galterii seu Gauterii, abbatis Stirpensis in dioec. Lemovicensi, 1563.--Sermo in vitam S. Florentii presb. in Glonna monte Galliae, 1577.--Observationes praeviae ad hanc vitam, ibid. --Historia Theophili metrica, 1593.--Carmina de septem fratribus Machabaeis, 1603.--Versus de sancto Laurentio, 1607.--Passio sancti Victoris martyris cum prologo, 1615--Passio S. Mauricii et sociorum martyrum, 1625.--Vita metrica sanctae Thaisidis, 1629.--Passio SS. martyrum Felicis et Adonisti, 1633.--Vita B. Mauritii episc. metrica, 1657.--Varia Marbodi carmina, 1647.--Libellus metricus de ornamentis verborum, 1687.--Liber metricus decem capitulorum, 1693.--Versus canoniales, 1732.--Poema seu liber de Gemmis, Latine et Gallice scriptum, 1739--Prosa de XII lapidibus in Jerusalem coelesti, ibid. --Applicatio moralis Lapidum, ibid. --De naturis lapidum, 1773.--Versus Marbodi inediti, 1777.--Diplomata Marbordi, 1779.--Dipl. Hi deberti, 1783.
 
 
-[0900] {#pl.218.0900}
+[900] {#pl.218.900}
 Index analyticus in Opera ven. Hildeberti, 1785.
 
 ### TOMUS CLXXII (an. 1136).
@@ -4309,7 +4308,7 @@ SCRIPTA.--Vita B Bernardi fundatoris congregationis de Tironio, 1363.-- Observat
 ### TOMUS CLXXIII.
 
 
-[0901] {#pl.218.0901}
+[901] {#pl.218.901}
 TOMUS CLXXIII.
 RODULFUS, S. Trudonis abbas (an. 1138)
 Notitia historica et litteraria ex Fabricio, 9.--Prolegomena Koeppii ad ejus historiam, 11.
@@ -4374,7 +4373,7 @@ TOMUS CLXXVI.
 OPER. HUG. tom. II.--SCRIPTA DOGMATICA.--Institutiones in Decalogum Dominicae legis, 9.--Dialogus de sacramentis legis naturalis et scriptae, 17.--Summa sententiarum in tractatus, VII, 41 .--De sacramentis christianae fidei, 173 .--De arca Noe morali libri IV, 617 . De arca Noe mystica, 681 .--De vanitate mundi libri IV, 703.--Eruditionis didas calicae libri VII, 739 --Libellus de potestate et voluntate Dei, 839 --De quatuor voluntatibus in Christo, 811 .--De sapientia animae Christi, 845 .--D. B. Mariae Virginitate, 857 .
 
 
-[0903] {#pl.218.0903}
+[903] {#pl.218.903}
 Libellus de modo dicendi et meditandi, 875.
 Scripta MYSTICA.--Expositio in Regulam S. Augustini, 881.--Liber de institutione novitiorum, 925.--Soliloquium de arrha animae, 951.--De laude charitatis, 969. De modo orandi, 977.--De amore sponsi ad sponsam, 987.--De meditandi artificio, 993.--De fructibus carnis et spiritus, 997.--Epistolae Hugonis, 1011.
 APPENDIX.-- Dubia et supposititia. --Libri IV de claustro animae videtur Hugonis de Folieto opus, 1017. De medicina animae, aliud videtur opus Hugonis de Folieto, 1183.--Libri II de nuptiis, 1201.
@@ -4405,7 +4404,7 @@ Notitia in bullario Romano, 21.--Notitia ex conciliis Mansi. 23.--Innocentii II 
 SCRIPTA.--Epistolae et privilegia, 53.-- Variorum epistolae ad Innocent, II: --Adalberti Mogunt archiep., 657. Guigonis prioris Carthusiae Majoris, 658. Cleri Trevirensis, 660. Domni Oldegarii Tarracon. episc., 663. Abbatum et clericorum Parisiens., 664. Hugonis archiep. Rothomag., 665. Erponis decani Halberstadensis, 666. Capituli General. ordinis Cisterc., 671. Episcoporum provinciae Rhemensis, 671. Alberonis Virdunensis episc., 672. S. Bernardi et Petri Venerabil. vide ad utriusque opera--Concilia sub Innocentio II. Acta concilii Rhemensis, 675.
 
 
-[0904] {#pl.218.0904}
+[904] {#pl.218.904}
 APPENDIX ad INNOC. II--ANACLETUS antipapa.
 Notitia historica ex act. sanct. Rollandi, 687.--Notitia diplomatica, 689.
 SCRIPTA.--Epistolae et privilegia, 689.
@@ -4448,7 +4447,7 @@ Notitia historica et bibliographica ex Fabricio, 185.--Notitia altera litteraria
 SCRIPTA.--Epistola ad fratres de Monte Dei de vita solitaria, 205. (Vid. t. CLXXXIV, 298 .) --Meditativae orationes, ibid. --Liber de contemplando Deo. 249 . (Vid. t. III S. Bernardi.) --Lib. de natura et dignitate divini amoris vid. ubi supra. --Disputatio adversus Petrum Abaelardum, 249 .--Disputatio altera adversus dogmata Petri Abaelardi, 283 .--Petri Abaelardi responsio, 329 .--De erroribus Guillelmi de Conchis ad S. Bernardum, 333 .--Liber de sacramento Altaris, 341 .--Speculum fidei, 365 .--Aenigma fidei, 397 .--Brevis commentatio in duo priora capita Cantici canticorum, 441 . (Apud Bernard. t. III) .--Commentarius in Cantica canticorum ibid. (Apud Ambros., XV, 1851 .) --Excerpta ex libris sancti Gregorii papae, ibid --Expositio altera Cantici canticorum cum praefatione auctoris, 473.--Expositio in Epistolam ad Romanos cum praefatione, 547.--De natura corporis et animae libri II, 695.
 
 
-[0905] {#pl.218.0905}
+[905] {#pl.218.905}
 D. ALGERUS, canonicus Leodiensis (circa an. 1145).
 Praefatio D. J. B. Malou in D. Algeri opera, 727.--Veterum testimonia de Algero, 737.
 SCRIPTA.--Liber de sacramento corporis et sanguinis Domini, cum prologo, 739. De sacrificio missae, 853. De Dei misericordia et justitia, 857. De libero arbitrio, 969.
@@ -4503,7 +4502,7 @@ SCRIPTA.--Epistolae II ad Sugerium, 1741. Vide CLXXXVI in Sugerio.--Charta donat
 TOMUS CLXXXII.
 
 
-[0906] {#pl.218.0906}
+[906] {#pl.218.906}
 S. BERNARDUS, Claraevallensis abbas primus, et Ecclesiae doctor.
 OPER. tom. I.--Epistola nuncupatoria R. Joan., Mabillonii ad Alexand. VIII pap., 9--Praefatio generalis ejusdem, 15.--Chronologia Bernardina, 57.--Quoad vitas sancti Bernardi. Vide tom. CLXXXV.
 SCRIPTA.--Epistolae numero 482, 67.-- Epistolae variorum ad Bernardum: Hildeberti Turon. archiepiscopi, 266. Innocentii papae contra Abaelardum, 359, 554. Petri Venerabilis Cluniac. abbatis, 398, 592. Guillelmi abbatis ad Gaufridum Carnot., 531. Bernardi abbatis itali ad Innocent. II, 547 et seq. Abbatis Spinae ad Bernard., 578 . Joannis Casae Marii ad eumd., 590 . Nicolai Claraevallensis in persona Bernardi, 671 et seqq Alfonsi regis, 675. Sugerii S. Dionysii abbatis, 675. Evervini Steinfeldensis praepositi, 676. Henrici Rhemensis, 680 . Joannis Aletani, ibid. M. Cracoviensis episcopi, 681. Hugonis Metelli, 687 et seqq. Hugonis Catalaunensis archidiaconi, 691 et seqq. G. ad Bernard., 692. Samsonis Rhemensis archidiac., 693 . Herici Trecensis episc., ibid. Gaufridi Carnotensis episc., 694 . Hugonis episc. ad capitulum Cisterc., ibid. Bartholomaei ex episc. monachi, 696 . Turstini Eboracensis archiep., 697 . Fastredi Claraevallensis abbatis tertii, ad quemdam abbat., 704. Petri de Roya novitii Claraevall. ad praepositum Noviomens., 706. Capituli generalis Nigrorum monach. ad Adrianum IV, 713 , 714.--Chartae sancti Bernardi, 715 .--Compositio inter Hugonem episc. et Willelmum comitem Antissiodor., 717 .
@@ -4523,7 +4522,7 @@ OPER. S. BERN., tom. V.--Praefatio Mabillonii in libros seq, 9.
 SCRIPTA SUPPOSITITIA ET ALIENA.--Sermones in Cantica, auct. Gilleberto de Hollandia abb, ordinis Cisterc., 11.--Tractatus ascetici ab eodem, 251.--Epistolae Gilleberti, 289.--Admonitio Mabillonii in seq. epistolam, 297.--Admonitio D. Massueti in eamdem epist., 299.--Epistola seu tractatus Guigonis ad Haimonem et fratres de Monte Dei, 307.--Tractatus de contemplando Deo a Guillelmo S. Theoderici abbate, 365.--Tractatus de natura et dignitate amoris ejusdem, 379.--Brevis commentatio e sermonibus sancti Bernardi de triplici statu amoris, 407.--De colloquio Simonis cum Jesu, 435.--Meditationes de cognitione humanae conditionis, 485.--Tractatus de interiori domo, seu de conscientia aedificanda, 507.--Tractatus de conscientia, 551.--Tractatus de ordine vitae et morum institutione, 359.--Liber de charitate, 583.--Vitis mystica seu liber de passione Domini, 635.--Meditatio in Passionem et resurrectionem Domini, 741.--Lamentatio in Christi passionem, 769.--Instructio sacerdotis seu tractatus de praecipuis mysteriis nostrae religionis, 771.--Tractatus de statu virtutum, 791.--Expositio in orationem Dominicam, 811.--Sermones varii in quaedam festa anni, 817.--Sermo Aelredi Ricvallensis in Anglia, in Adventu Domini, 817, 849.--Sermones Nicolai Claraevallensis in Nativitate Domini, 827.--Sermo in Dominica Palmarum, forte Bernardi, 869.--Sermones XV B. Ogerii Lucidii abbatis in dioecesi Vercellensi--Sermo de vita et passione Domini, 953.--Sermo de duobus discipulis Emmaus, 965.--Serm de excellentia SS Sacramenti et dignitate sacerdotum, 981.--Serm. in Nativitate S Joan. Bapt. de decem privilegiis ejus, 991.--Serm. in assumptione B. Mariae Virginis, 1001--Serm. de B. Maria Virgine, 1013.--Serm. in parabolam de villico iniquitatis, 1021.--Serm. in verba quaedam libri Sapientiae, 1031.--Serm. in parabolam evangelicam, de decem virginibus, 1043.--Serm. alius Nicolai Claraevall. de S. Andrea, 1049.--Serm. ejusdem in festo S. Nicolai Myrensis episc., 1055.--Sermones IV in Antiphonam Salve Regina, 1059.--Serm. ad clerum in concilio Rhemensi congregatum, 1079.--Serm. ad pastores in concilio congregatos, 1085.--Serm. ad praelatos in concilio, 1095.--Serm. de fugienda cordis et corporis immunditia, 1101.--Serm. de miseria humana, 1109.--Serm. de septem donis Spiritus sancti. 1113.--Serm. de duodecim portis Jerusalem, 1117.--Serm. in canticum Magnificat, B. Mariae Virginis, 1121.--Serm. in haec verba Evangelii: Ecce nos reliquimus omnia, 1127.--Homilia de parabola negotiatoris margaritas quaerentis, 1131.--Sermo in haec Michaeae; Indicabo tibi, o homo, quid sit bonum, 1133.--Liber sententiarum, 1135.--Disputatio justi cujusdam cum Deo, 1155.--Soliloquium, ab auctore incerto, 1157.--Formula honestae vitae, 1167.--Instructio de profectu in Dei servitio, 1171.--Varia et brevia documenta pie vivendi, 1173.--Speculum monachorum auct. Arnulfo de Boeriis, 1175.--Alia documenta vitae religiosae, 1177.--Octo puncta perfectionis assequendae, 1181.--Epistola cujusdam de doctrina vitae agendae, 1185.--Liber in haec: Ad quid venisti? 1189.--Liber de modo bene vivendi ad sororem, 1199.
 
 
-[0907] {#pl.218.0907}
+[907] {#pl.218.907}
 CARMINA SUPPOSITITIA.--Paraenesis ad Raynaldum, 1307.--Rhythmus de contemptu mundi, 1313.--Jubilus de nomine Jesu, 1317.--Oratio membrorum Christi in cruce pendentis, 1319.--Devota oratio ad Jesum et ad ejus S. Matrem, 1323.--Rhythmi veteres de vita monastica.
 
 ### TOMUS CLXXXV.
@@ -4533,11 +4532,11 @@ ACTA BOLLANDIANA.-- Commentarius de S. Bernardo, auct. Joanne Pinio e Jesu socie
 Piae Donationes tempore Bernardi factae ad suum Claraevall. coenobium. --Charta immunitatis decimarum a Joceranno Lingonensi episcopo, 977.--Donatio Guidonis Molismensis abbatis, 679.--Charta Theobaudi comitis de subrogatione canonicorum in ecclesia S. Lupi (an. 1135), 980. De immunitate decimarum (an. 1136), 980. Alphonsi Portugaliae regis (an. 1142), 981. Sanciae reginae (an. 1134), 982. Theodorici Flandriae comitis (an. 1142), 983. Mirolavi Poloniae ducis qua fundat et dotat monast. Sedlecense ordinis Cisterciensis, 984. Donationis Datonis Trecensis episcop., 985. Auctoramentum Theobaldi Besensis comitis 986. Donum Friderici cognomento Salvatoris (an. 1147).
 
 
-[0908] {#pl.218.0908}
+[908] {#pl.218.908}
 VARIA ADDITAMENTA ad sanctum Bernardum sive ad Claraevallem spectantia.--Adnotationes Chrysost. Henriquez de antiquitate libri sequentis, 993.--Monitum D. Bert. Tissier de eodem libro, 995.--Magnum exordium Cisterciense in sex distinctiones, 995.-- Epistola Franc. Chiffletii nuncupatoria, 1199.--Praefatio in librum Odonis, 1201.--Liber de profectione Ludovici VII Francorum regis in Orientem, auct. Odone de Diogilo, ibid. --Chronicon Claraevallense, auct. monacho Claraevallensi anonymo, 1247.--Illustrium aliquot virorum epitaphia, 1251.-- Praefatio in Joannem eremitam auctorem vitae sancti Bernardi, 1253.--Praefatio in vitam B. Petri prioris Juliacensis puellarum coenobii et Molismensis monachi, 1255.--Vita sancti Petri Molismensis monachi et Juliac. monast. prioris, auct. anonymo, 1257-- Praefatio in libros III de Bernardi miraculis, auct. Herberto archiepisc. Siculo, 1271.--Libri III de miraculis apud Claraevallem actis, auct. Herberto, 1273.--Distriba de illustri genere sancti Bernardi, a Fr. Chiffletio, 1383.--Vitae matris sancti Bernardi fragmentum vetere Gallico sermone relatum, auct. Guillelmo Flameng Claraevallensi, 1403.--Epitaphium hujus piae mulieris Gallicis versibus, 1405.--Charta fundationis Juliaci monasterii puellarum a Milone Barri comite (circa an. 1112), 1408. Fundationis abbatiae Prati Longi puellarum coenobii a Warnerio de Sombernon a fratre ejus et filiis tempore sancti Bernardi, cujus soror propria Bernardi prima fuit abbatissa, 1409. Fundationis sanctimonialium monasterii de Tart in dioecesi Lingonensi ab Arnulfo Cornuto et uxore Emilina, 1410. Donationis Matthaei Lotharingiae ducis eidem monasterio Tartensi, 1411. Confirmationis praefatae donationis a comite Tullensium Frederico et Hawide uxore (an. 1142). Alia de fundatione hujus Tartensis coenobii a Guidone Cisterciensi abbate, 1413.--Vita sancti Ambrosiniani episc. et mart., auct. incert., 1414.--Definitio litis inter monachos Melundenses et monachos S. Eugendi Jurensis. a Godefrido Lingonens, episc. et Raim erio fratre suo milite, 1418.--Charta Guidonis de Sombernone ab Odone Burgundiae duce confirmata erga moniales S. Mariae de Prato Longo (an. 1149), 1419.--Litterae Henrici Aeduensis episc. de donationibus quibusdam factis monialibus S. Mariae a Bartholomaeo de Sombernone de Fontanis dicto, et ab ejusdem filiis (an. 1154), 1420.--Charta Gautherii de Sombernone et Garnerii fratris quasdam statuens stipulationes, 1421. Odonis Burgundiae ducis de quibusdam datis fratribus de Buxeria a Girardo la Broz domino de Asneriis, 1422. Galterii de Sombernone et Jacobae uxoris suae pro monachis de Buxeria, 1422. Odonis Burgund. ducis confirmans donationem Girardi de Asneriis domini, monasterio de Pralen factam, 1423. Donationis a Galthero de Sambernone et Jacqua uxore, 1423. Donationem ab Herveio et Gautherio de Sombernone pro fratribus de Buxeria, 1424. Garnerii de Fontanis pro monasterio de Prato Longo. ibid. Ejusdem Garnerii de quibus datis Claraevallensi monasterio, 1425. Calonis et Othenini de Sauz erga moniales S. Mariae Prati Longi, 1425. De concessis a Garnerio de Fontanis monasterio et abbatissae Prati Longi, 1426. Hugonis Burgund. ducis de donatione Herveri de Sombernone et uxoris Blanchae, ad monasterium de Buxeria, 1427. Blancae de Sombernon. dominae pro fratribus de Buxeria, 1427. Guillermi de Monte Acuto et Jacquetae uxoris pro monachis de Buxeria, 1428. Vetere sermone Gallico exarata ab Alexandro de Monte Acuto pro eodem monasterio, 1429. Alia Calonis de Sauz domini de Fontanis pro monasterio Vallis Scholarium, 1430.--Epitaphium et arma ejusdem Calonis militis, 1431.--Alia charta Alexandri de Monte Acuto vetere sermone Gallico scripta, 1431.--Charta ejusdem pro monachis Vallis Scholarium, 1432.--Chartae dominorum Saffrarum et de Saulz quibus data confirmantur, 1433 et seqq. --Chartae Galteri Lingonensis episc. pro fratribus Albae Ripae, 1436--Charta fundationis ecclesiae collegiatae de Sauz a Guidone de Sauz et Elizabetha uxore, 1437.--Variae chartae Guidonis et Jacobi de Sauz 1438. Charta Mariae de Monte sancti Joannis viduae Jacobi de Sauz pro ecclesia B. Mariae de Sauz. 1439.--Charta Guillelmi de Sauz et uxoris Margaritae, pro canonicis Bullariae de Sauz, ibid. --Excerpta Gallice scripta ex autographis archivi Dolani camerae rationum regiarum, 1440.--Tabulae Guilelmi Lingon. episc de fundatione abbatiae Morimundensi, 1441.--Chartae Rainerii et Gerardi de Acrimonte sine terra dicti pro Morimundensi monasterio, 1413.--Charta Hugonis Campaniae comitis et filii ejus Theobaldi pro monachis Molismensibus, 1444.--S. Bernardi epistola ad Hugon. Campaniae comit., 1446.--Charta fundationis primae Claraevallensis monasterii per Hugonem Trecens. comit., 1447.--Chartae aliae ejusdem Hugonis pro Molismensi monasterio, 1447, 1418.--Charta Arvei de Saffra pro monialibus de Pralon, 1449.--Charta Warnerii de Sombernone et uxoris Istiburgis pro ecclesia S. Mariae, et S. Benigni martyr., 1450.--Charta Jouranni Lingon. episc. de donatione ecclesiae beati Martini canonici S. Stephani Divionens., 1451.--Tabulae quibus castrum de Sauz ducibus Burgundiae tribuitur, et inde dictum est Sauz-le-Duc, 1452--Charta Joannis, Caeciliae et Guillermetae de Fontanis de venditione quadam, 1452.--Id. Hugonini de Fluriaco de venditione facta Joanni de Fontanis, 1453.--Id. Hugonis Burgund. ducis quaedam jura confirmans Herveo Safrarum domino, ibid. --Id. Beatricis relictae Guillelmi de Sauz pro Guidone Cabalonensis episc., 1454.--Id. Bernardi de Marey domino de Fontanis Galliae exarata pro monasterio Cisterciensi, 1454.--Id. Haymonis de Asyreyo qua statuitur venditio a Milone de Fontanis ad Alaidem Burgund. ducissam, 1456--Id. Humberti Bizontini episcopi, qua fit pactum inter Odonem Campaniae comitem et Bizontinam ecclesiam, 1456.--Id. Friderici imperat. pro Odone Campaniensi, 1457.--Id. Margaritae Burgund. comitissae pro monasterio B. Mariae de Balerna, 1458.--Id. Odonis Campaniensis antequam iret Hierosolymam qua multa ecclesiae Bizontinae largitur, 1459.--Id. Hugonis Trecensis comitis pro S. Eugendi monasterio, 1460.--Id. Fundationis abbatiae Fontaneti a Raynardo de Montebarri, et aliis quibusdam, 1461.--Id. Donationis Huldrei de Lucennaco ecclesiae abbatiali Fontaneti, 1462.--Id. Donationis Girberti de Montebarro eidem ecclesiae, ibid. --Excerpta ex prima magna charta Fontanetensi, ibid. --Charta Stephani Aeduensis episc. pro eadem ecclesia, 1464.--Id. Gerardi de Castellione pro eadem abbatia, ibid. et 1465.--Id. Hugonis Burgundiae ducis et uxoris suae Mathildis pro ead. abbatia, 1465.--Id. Andreae Montisbarri domini per Godefridum Lingon. episc., 1466.--Id. Ejusdem per Henricum Aeduensem episcop., 1467.--Id. Donationis monachis Fontaneti a Willermo de Sauz et uxore, in nomine Henrici Aeduensis episcopi, ibid. --Charta Bernardi de Montebarro et Espissiae domini donationem matris confirmans, 1468.--Alia ejusdem charta, ibid. --Charta Hugonis Lingon. episc. donationem confirmans Guidonis Bernardi de Spissia filii, abbatiae Fontaneti, 1469--Id. Henrici Aeduensis episcopi qua definitur querela Odonis Grinionis comitis propter donationem factam eidem abbatiae, 1469.--Id. Mathildis Odonis Grinionis uxoris qua confirmat donationes patris sui Raymundi, 1470.--Id. Eorumdem novae donationes statuens eidem ecclesiae Fontaneti.--Id. Confirmationis harum donationum ab Oliserio de Grinione et uxore sua Floria, 1472.--Id. Galterii de Montebarro pro eadem ecclesia Fontanetensi, ibid. --Excerpta ex aliis tabulis abbatiae Fontaneti, 1493.--Charta Hugonis Burgundiae ducis de donatione a Joanne de Montebarro eidem ecclesiae, 1474--Id Ejusdem de donatione facta a Blanca Hervei de Sombernone relicta, eidem ecclesiae, 1475.--Id. Emaniarsae dominae de Somberu. pro eadem ecclesia, ibid --Id. Godefridi Lingonens. episc. pro monasterio Albae Ripae, 1476--Nova charta Hugonis Trecensis ex vulneribus curati pro ecclesia B. Lupi Trecensis, 1477.--Charta alia ejusdem cum secundo peteret Hierosolymam pro variis ecclesiis, ibid. --Donatio Odonis Campaniensis et uxoris suae Sibyllae ecclesiae S. Mariae Accincti, 1478.--Fundatio abbatiae Vallis Scholarium a Garnerio de Fontanis, 1478.--De donatione olim facta a Joanne de Fontanis et per aliam dispositionem ab Engarrans de Fontanis abrogata, 1478.--Charta fundationis abbatiae Septemfontium ordin. Cisterc. et abbatiae Fonteneti filiae ab Haymone de Marmania sub Villermo abbate, 1479.--Arma comitum Campaniae quae fuerint, ibid.--Mémoires de M. Bonhomme ancien chanoine de Troyes, 1480.--Extraits d' André Duchesne en l' histoire de la maison de Châtillon-sur-Marne, 1482.--Extraits d' un inventaire dressé à Beaune par F. de La Place, notaire royal, en 1632, 1485.--Excerpta ex archivio domus Saffrarum et de Fontanis, 1489.--Praeceptum Manassis Lingonensis episc. De quodam jure concesso monachis S. Benigni Divionensis ab Othone de Sauz (an. 1190), 1502.--Dominium de Fontanis a quibus habitum (an. 1350), 1502.-- Extraits d' une lettre de M le baron de Saffre à M. de Chasan, conseiller au parlement de Dijon (an. 1632), 1507.-- Jehannette de Saulz fonde un anniversaire pour sa mère Marie dame de Saulz (an. 1285), 1504.-- Epitaphe de Marguerite, dame de Saulz en l' église des Dominicains de Dijon, ibid.-- De illustri genere sancti Bernardi Claraevallensis abbatis, 1505.--S. Bernardi Gloria posthuma amplificata, 1543.--Monumenta sacra abbatiae Claraevallensis et epitaphia, 1549.--Carmen de laude Claraeval is et de ibidem religiosa disciplina, auct. Richardo monacho de Grandi Silva, 1563.-- Descriptio Cisterciensis itineris auctore Josepho Meglingero, 1565.--Description des tombeaux et sépulcres qui existaient autrefois dans l' abbaye de Cíteaux, a Martenio et Durando ordinis PP. Benedict, 1621.--Note sur Fontaine-les-Dijon, patrie de saint Bernard, par l' abbé Chenevet (an 1782), 1633.-- Appendice à la note précédente, 1643.--Descriptiones variae, 1647-- Lettre d' Anne d' Autriche reine de France, mère de Louis XIV. en 1638, par laquelle elle recommande aux prières de Clairvaux la famille royale, 1651.--Lettre du roi Louis XIV à Mgr l' évêque de Langres au sujet de la fête de saint Bernard (an. 1652), 1653-- Lettre du même au duc d' Epernon sur le même sujet (an. 1652), 1653.-- Lettre du méme à Nos seigneurs du parlement de Dijon (an. 1653), 1653.-- Ordonnance de Monseigneur Sébastien Zamet éveque de Langres. 1653.--Indulgences concédées par le pape Innocent X pour le jour de la fête de saint Bernard, 1655.--Erection de la confrairie de saint Bernard par Monseigneur Zamet, évêque de Langres, en la maison des Pères Feuillants de Fontaine-les-Dijon, 1657.--Lettre de M. Guignard à M. le comte de Montalembert sur les reliques de saint Bernard et de saint Malachie (an. 1855), 1661.-- Appendice à la lettre précédente, 1713.--Portrait et sceau de saint Bernard, 1743.--Charte de fondation de Clairvaux, tirée de l' histoire de Clairvaux, par dom Boulanger, 1749.--Itinéraire de saint Bernard de Chàlons à Clairvaux en 1146, 1751.--Extraits des manuscrits de M. l' abbé Matthieu, 1753.--Note sur les prétendus embellissements de l' église et de l' abbaye de Clairvaux, au XVIIIe siècle, 1775.--Documents sur un voyage de saint Bernard en Flandres et sur le culte de Notre-Dame d' Afflighem, 1797.--Pièces justificatives, 1817.--Etudes sur l' histoire du XIIIe siècle, par M. Kervin de Lettenhove, 1833.
 
 
-[0910] {#pl.218.0910}
+[910] {#pl.218.910}
 Index rerum et verborum tomi II S. Bernardi, 1921.
 
 ### TOMUS CLXXXVI (an. 1152).
@@ -4557,7 +4556,7 @@ SCRIPTA.--Liber de rebus in administratione sua gestis, 1211.--Libellus de conse
 Variorum epistolae. --Epistola sancti Bernardi ad Eugenium papam, ibid., 1372 et possim. Eugenii papae ad Sugerium, 1348, 1351 et passim. Ulgerii Andegav. episc., ibid. Conventus Burguliensis, 1349. Ludovici regis ad Sugerium, 1350. Gaufredi ducis Normannor. et Andegav. comitis, 1351, 1364. Radulii Viromandensis comitis, 1352, 1335. Theobaldi Blesensis comitis, ibid., 1365 Hugonis de Lisiniaco, 1352. Conventus S. Richarii, 1353, 1358 et passim. Manassis Aurelian. episc., 1354. Comitissae Nivernensis, 1355. Decani et capituli Carnotensis, 1356. Guillelmi de Mausiaco, 1357. Ludovici regis, 1357 et pas. Gaufredi Burdegalensis episc., 1359, 1369. Roberti Herifordiensis episc., ibid. Samsonis Rhemensis archiepisc., 1369, 1388. Alberonis Trevirensis archiepisc., 1361. Petri abbatis Cluniac., ibid. Theodorici Ambian. episc., 1362. Granfridi sancti Richarii abbatis, 1363. Joscelini Sarab. episcopi, 1363 Willelmi decani Aeduensis, 1371. Balduini decani Noviom., ibid. Henrici fratris regis, 1374. Theodorici Flandrensis episc., 1382 et seq. Gaufredi de Bancona, 1384 Henrici Thebaldi comitis filii, 1385. De Cheziaco Oleronis praepositi, 1387. Communiae Belvacens., 1387. Petri Bituricensis archiepisc, 1389, 1391 et seqq. Hugonis Antissiodorensis episc., 1393. Cadurci ad Rotrorum comit, 1396. Odonis Belvacens episc., ibid., 1398. Hugonis Senon. archiepisc., 1597. Gaufridi Carnot. episc., 1399. Hugonis Rothomag archiepisc., ibid, 1430. Roberti decani Carnot, 1401. Wolberonis abbatis S. Pantaleonis, 1401. Rainaldi de Montefalcone, 1405. Joannis Ferrariensis, 1406. Bartholomaei Catalaunensis sacerdotis, 1408. Alani Redonensis episc., 1409. Cleri S. Martini Turon., ibid. Uniberti Lugdun. episc., 1411. Guidonis Pontiniac. abbatis, 1413. Joannis cardinalis S. Mariae, 1413. Hugonis cardinalis in Lucina, 1414. Rogerii Siciliae regis, 1415. Nicolai Corbeiae abbatis, 1416. Pontii Vizeliacens. abbatis, 1416. Balduini Noviomensis episc., 1419, 1425. Arnulfi Lexoviensis episc., 1432. Henrici Winthoniensis episc., ibid., 1434. Theobaldi Meldensis archidiaconi, 1433. Guillelmi prioris de Charitate, 1433. Stephani Angliae regis, 1434. Gosleni Suessionensis episc. 1437, 1438.
 
 
-[0911] {#pl.218.0911}
+[911] {#pl.218.911}
 Testamentum Sugerii (an. 1137, 1439.--Constitutiones Sugerii, 1445.--Privilegia monasterio S. Dionysii concessa tempore Sugerii abbatis, 1461.
 WILLELMUS, Sandionysianus monachus (an. 1152).
 Notitia historico-litteraria ex opere, Hist. litér. de la France, 1467.
@@ -4595,7 +4594,7 @@ GISLEBERTUS PORRETANUS, Pictaviensis episcopus (an. 1154).
 Notitia historica e Gallia Christ., 1247.--Notitia littéraria ex opere, Hist. littér. de la France, 1251.
 
 
-[0912] {#pl.218.0912}
+[912] {#pl.218.912}
 SCRIPTA.--Epistola ad Matthaeum abbat. S. Florentii Salmuriensis, 1255.--Commentaria in Boetium, 1257. Vid. tom. LXIV, apud Boetium.--Liber de sex principiis, ibid.
 HUGO METELLUS, canonicus regularis (an. 1157).
 Notitia historico-litteraria ex Mabillonio, 1269.
@@ -4630,7 +4629,7 @@ Variorum epistolae. --Guigonis ad Petrum Venerab., 106. Theotardi prioris de Cha
 Diplomata Petri Venerabilis.--Epistola Petri Ven. ad Petrum de Joanne, 488.--Tractatus adversus Judaeos, 507.--Epistola de sua translatione Alcorani ex Arabico in Latinam linguam, 649.--Summula de secta Saracenorum, 651.--Libri II adversus nefandam Saracenorum sectam, cum praevia Martenii observatione, 659.--Tractatus adversus Petrobrusianos haereticos, 719.--Libri II de miraculis, 851.--Sermones, 953.--Rhythmi, prosae, versus et hymni Petri Venerab., 1005.--Statuta congregationis Cluniac. cum praevia Holstenii observatione, 1023.--Dispositio rei familiaris Cluniac., 1047.--Privilegia summorum Pontif. Honorii II, Innocentii II, Lucii II, et Eugenii III concessa monasterio Cluniacensi tempore Petri Venerabilis, 1053.
 
 
-[0913] {#pl.218.0913}
+[913] {#pl.218.913}
 Variorum diplomata pro eodem monasterio sub Petro abbate, 1055.--Charta Adalberonis Leodiensis episc., ibid. Rainaldi Rhemensis archi pisc., 1058, 1059. Ludovici regis, 1060, 1061. Ambroniacensis abbatis Hisinii, 1062. Guarini Ambianensis episcop., 1065. Hatonis seu Atonis Trecensis episc., 1066. Willelmi comitis, 1067. Adephonsi Hispaniae regis, 1069. Frederici imperat., 1070. Richardi Constantiensis episc, 1071, 1072.
 ROBERTUS, Retenensis (an. 1157).
 Notitia ex Fabricio, 1073.--Notitia altera ex Antonio, ibid.
@@ -4650,7 +4649,7 @@ S. THOMAS, Cantuar. archiepisc. (an 1164).
 Epistolae nuncupatoriae Joan A. Giles Angligenae sacerdotis, IX.--Praefatio ejusdem, ibid. --Vitae sancti Thomae tabula chronologica, XIX.--Vita prima sancti Thomae Cantuar. auct. Edwardo Grim. 1.--Vita II, auct. Rogerio de Pontiniaco, 53.--Vita III, auct. magist. Willelmo, 111.--Vita IV et V a Joanne decano Salisburiensi, et Alano abbate, 193.--Vita VI, auct. Willelmo Cantuar., 233.--Vita VII auct. E. de Evesham, 253.--Vita VIII, ab Henrico et Rogerio, 257.--Vita IX ab anonymo, 263.--Passio sancti Thomae, ab anonymo Lambethinensi, 277.--Passio sancti Thomae Cantuar. ab anonymo, 317.--Passio alia, 323.--Passio III, 327 --Passio IV, 329 .--Passio V, 335 .--Vita et passio sancti Thomae, auct. anonymo, 345 .--Vita ex aliorum scriptis compitata, 351 .--Prologus et initium vitae sancti Thomae, 361 .--Hymnus de sancto Thoma, 369 .--Documenta historica ad sanctum Thomam Cantuar. pertinentia, 371 .--Tractatus de translat. beati Thomae, auct. Stephano Langthon, 407
 
 
-[0914] {#pl.218.0914}
+[914] {#pl.218.914}
 SCRIPTA.--Epistolae, 435.
 Variorum epistolae. --Rotrodi Rothomag. episc., 671 et passim. Willelmi Senonensis, 674 et seqq. Matthaei Senonensis thesaurarii, 675. Petri Cellensis, 675 et seqq. Simonis prioris de Monte Dei et Engelberti prioris de Valle S. Petri, 678 et seqq. Abbatis Ramessiensis ad Alexand., pap., 679. Willelmi Ramesiensis ad eumdem, ibid. Nicolai de Monte Rothomagensi, 679 et seqq. Henrici abbatis Stratfordiensis, 686. Ecclesiae Trinitatis Londoniensis, ibid. Willelmi prioris ejusdem ecclesiae, 687. Ernisii abbat. S. Victoris Paris., ibid. Willelmi Radingensis. abbat., 688. Lumbardi ad Alexand., pap., 689. Theobaldi Blesensis, ibid. Magist. Viviani ad Thom. Cant., 690 et seqq. Laurentii abbatis Westmonast., 692. Magist. Willelmi, ibid. Hervici clerici, 694, 697. Hugonis, 698. Nuntiorum suorum, 699 et seqq. Inimicorum Thomae ad papam, 711. Quorumdum amicorum, ibid. et seqq. Ludovici Francorum regis ad Humbaldum cardinalem, 725.
 GILBERTUS FOLIOT, ex abbate Glocestriae episcopus Londoniensis, 1163.
@@ -4667,7 +4666,7 @@ Epistolae, 1473.--Vita sancti Thomae 1487, vid. supra, col. 194.-- Tabulae epist
 TOMUS CXCI.
 
 
-[0915] {#pl.218.0915}
+[915] {#pl.218.915}
 PETRUS LOMBARDUS, Parisiensis episcopus Magister Sententiarum dictus (an. 1164).--OPER. tom. I.--Notitia historica e Gallia Christ., 9.--Notitia historico-litteraria Gallice scripta ex op., Hist. littér. de la France, 11.--Notitia bibliographica ex Fabricio, 27.--Epistola nuncupator a fratris Richardi doctoris theologiae, 31.--Prologus in Magistrum, auct. eodem Richardo, 35.--Monitum lectori, 53.
 SCRIPTA.--Praefatio ad commentar. super Psalmos, 55.--Commentarius in Psalmos David, 61.--Collectanea in omnes S. Pauli epistolas cum praevia auctoris praefatione, 1297.
 
@@ -4701,7 +4700,7 @@ APPENDIX--Epistolae septem de venerabili sacramento Eucharistiae adversus Folmar
 ARNO, praepositus Reicherspergensis (an. 1175).
 
 
-[0916] {#pl.218.0916}
+[916] {#pl.218.916}
 Notitia historica ex Fabricio, 1489.
 SCRIPTA.--Scutum canonicorum cum praevia observat. Raimundi Duelli, 1489.--Fragmentum libri contra Folmarum cum Stewartii monito et Jacobi Ramagii observatione, 1529.
 RILINDIS seu REGILINDIS et HERRADIS, Hohenburgenses abbatissae (an. 1169).
@@ -4745,7 +4744,7 @@ Vita ejus ex lib V Antiquitatum ejusdem ecclesiae, IX.--Notice sur Richard de Sa
 SCRIPTA.--Liber de praeparatione animi ad contemplationem seu Benjamin minor, 1.--Libri V de Gratia contemplationis seu Benjamin major, 63.--De difficultatibus suborientibus in expositione tabernaculi foederis, 211.--Declarationes nonnullarum difficultatum Scripturae ad sanctum Bernardum Claraevallensem, 255.--Adnotationes mysticae in Psalmos, 265.--Explicatio in Cantica canticorum, 405.--In visionem Ezechielis, 527.--Libri II de Emmanuele, 601.--Explicatio aliquorum passuum difficiliorum Apostoli, 665.--Libri VII in Apocalypsim sancti Joannis, 683.--Libri VI de Trinitate, 887.--Liber de Verbo incarnato, 995.--Sermo de missione Spiritus sancti, 1017.--De sacrificio David prophetae, 1031.--De differentia sacrificii Abrahae a sacrificio B. Mariae Virginis, 1043.--Tractatus de gemino Paschale, 1059.--Tractatus de exterminatione mali et promotione boni, 1073.--De statu interioris hominis, 1115.--De potestate ligandi et solvendi, 1159.--De judiciaria potestate in finali et universali judicio, 1177.--De spiritu blasphemiae, 1185.--De differentia peccati mortalis et venialis, 1191.--De gradibus charitatis, 1195.--De quatuor gradibus violentae charitatis, 1207.--Epistolae et miscellanea, 1225.
 
 
-[0917] {#pl.218.0917}
+[917] {#pl.218.917}
 Variorum epistolae. --Ervisii abbatis S. Vict., ibid. Prioris S. Victoris et abbatis S. Augustini ad Alexandrum papam, ibid. Willelmi prioris S. Victoris, ibid. G. Anilcurtensis presbyteri, 1227. G. prioris S. Albani, ibid. et seq. M. ad Richardum, 1229.
 De eruditione hominis interioris libri III, 1229.--Tractatus exceptionum, 1365 . Vid. CLXXVII, 193 .
 APPENDIX ad Richardum a S. Victore.
@@ -4784,7 +4783,7 @@ SCRIPTA.--Epistolae. 1593
 Variorum epistolae. --Brocardi abbatis de Balerna, 1605. Girardi de Perona, 1608. Gaucherii fratris ad quemdam militem Templi, 1616. Fratris Adae ad abbatem Cazeiesem, 1617. Aletensis episcopi, 1618. Rualeni prioris ibid. Henrici Ludovici regis fratris et Rhemensis archiepisc., 1619. Philippi fratris, 1620. Walteri ad Walterum fratrem, 1621. Franconis ad socios, 1622. Fratris Alquerii. 1631. Gaucherii simul et Girardi, 1648. Petri Cellensis, 1650.
 
 
-[0918] {#pl.218.0918}
+[918] {#pl.218.918}
 Nicolai sermones, 1653. Vide t. CXLIV, 1653.
 Index analyticus in opera Richardi a S. Victore, 1653.
 
@@ -4796,7 +4795,7 @@ SCRIPTA.--Epistolarum liber, 145.
 Epistolae variorum ad sanctam Hildegardem. --Eugenii papae, 145. Anastasii papae, 150. Adriani papae, 153. Alexandri papae, 155. Henrici archiep. Mogunt., 156. Arnoldi archiep. Mogunt., 157. Christiani archiep. Mogunt., 158, 160. Hartuvigi Bremensis archiep., 161. Arnoldi Coloniensis episc., 163 Eberhardi Juvavensis archiepisc., 164. Hillini Trevirorum archiepisc, 166. Eberhardi Bamberg. episc., 167. Gonteri Spirensis episc., 171. Conradi Wormatiensis episcopi, 173. Constantiensis episc., 173. Adelberti Virdunensis episc, 174. Rudolphi Leodiensis episc., 175. Godefridi Traject. episc., 176. H. Pragensis episc., 177. J. Hierosolymit. episc., 178. Henrici de Bevez episc., 180. Arnoldi Trevirorum archiepisc., 181. Philippi Coloniensis archiepisc., 183. Conradi imperal., 185. Frederici imperat., 185. Philippi comitis Flandriae, 187. Bernardi Claraevallis abbatis, 189. Adami abbatis de Ebra, 190. E. Eberbacensis abbatis, 194. E. abbatis S. Anastasii, 196. Conradi Keisheimensis abbatis, 197. M. Hirsaugiens. abbatis, 199. Provisoris S. Emmerammi Ratispon., ibid. Abbatis Nuenburg. 200. Abbatis S. Mariae, 201. Cunonis abbatis S. Disibodi, 203. Helingeri abbatis S. Disibodi, 204. H. abbatis Campidonensis, 206. Abbatis S. Martini in Colonia, 207. A. abbatissae S. Glodesindis, 210. Sacerdotis cujusdam, 212. Abbatissae Elostatensis, 214. Elisabeth magistrae in Schonaugia, 214. G. praepositi in Frankenfort, 218. Philippi decani Coloniensis, 243. Praepositi S. Petri Trevir, 253. Decani SS. Apostol. in Colonia, 258. Meffridi prioris Eberbac., 259. Werneri Kircheimensis, 208. Fratrum Hagenhensium, 271. Guiberti Gemblac. monachi, 276. Philippi Parcensis abbatis, 276. Abbatis et fratrum Brunwillerensium, 278, 280. A. abbatis Flevacensis, 281. H. abbatis Mulebrunensis, 283. B. abbatis S. Michaelis Bamberg, 284. Bertholdi, abbatis Zwnieldensis, ibid. G. abbatis Salemensis, 285. B. abbatis S. Eucharii, 286. L abbatis S. Eucharii, 287. W. abbatis Bosonis-villae, 289. R. abbatis Zwetellensis, 290. Nicolai, abbatis Halesbrunensis, 291. Abbatum Bellaevallis, Cariloci, Clarefontis Charitatis et Bethaniae, 292. Abbatis Eberhardae, 295. Richardi Sprinckerkatensis abbatis, 296. Abbatis cujusdam, 297 H. praepositi Flanheimensis, 298. W. abbatis Hengenhehensis, ibid. Abbatis et fratrum de Vescora, 300. Abbatis in Elvestat. 301. Abbatis in Selboth., ibid. Praepositi Herdensis, 302. Provisoris Hamelensis, 303. Abbatis in Wadego, 304. Praepositi Underentorfensii, 305. Frederici praepositi Vallis Dei, 306 Abbatis Rappenberhensis, 307. Praepositi S. Victoris. 308. A. praepositi S. Andreae in Colonia, 310. A. Erphordiae praepositi, 311 H. praepositi de domo in Moguntia, ibid. Helderici praepositi Trevirorum, 312. H. praepositi Knethrthetdensis, 313. H. praepositi Bunnensis, 315 Abbatis cujusdam, 316. Adelheidis abbatissae Gandersheimensis, 317. Abbatissae cujusdam, 318. Abbatissae Wethderswinkelensis, 319. Abbatissae Althenensis, 320. Abbatissae Altuvicensis, 321 Sophiae abbatissae Kisengunensis, 322. Abbatissae S. Mariae l' arision., 324. Abbatissae Gerbestheldensis, 325. Abbatissae Lubboldesbergensis, 327. Abbatissae cujusdam, 328. Abbatissae Widergoldesforfensis, 329.--Abbatissae Crouchdutensis, ibid., 338. Abbatissae Babenbercensis, 330 Abbatissae Veteris monasterii in Moguntia, 331. Abbatissae superioris monasterii Ratispon., 332. Abbatissae Nussimensis, 333. Abbatissae Coloniensis, 334. Abbatissae Didenkirkeimensis, ibid. Abbatissae Anturnacensis, 336. Sanctimonialis cujusdam, 341. Sacerdotis cujusdam, 343. T. monachi S. Benedicti, 344. H. magistri de Trajecto, 346. C. et B. sacerdotum in Ruthdelingem, 348. B sacerdotis Trevirensis, 349. Fratris cujusdam monachi, 330. V Parisiensis magistri theologi, 351 Fratris Q. cuiusdam, 333. N. decani S. Martini Mogunt., 355, Anonymi 356. H. monachi Mulenbrunnensis, 357. N. monachi de Ebra Cisterciensis, 359. V. Wessionensis, 360. H Trajectensis canonici, 361. M. monachi et presbyt., 362. N. sacerdotis et magistri pauperum in Lutherum (scilicet in domo hospitalii, 363. Monachorum Sigebergensium, 366. Monachorum Hirsaugensium, 367. Monachorum Eberbacensium, 369. Prioris Zwifeldensis, 370. Monialium Zwifeldensium, 371. Prioris et conventus de monte S. Disibodi, 373. Monachorum S. Eucharii Trevirensis, 377. Prioris et monachorum Cistellensium, 380. Helingeri abbatis et conventus S. Desibodi, 381.
 
 
-[0919] {#pl.218.0919}
+[919] {#pl.218.919}
 Scivias seu visionum atque revelationum D. Hildegardis libri III, 383 .--Liber divinorum operum simplicis hominis, cum praemonitione Joannis Mansi, 739 .--Solutiones XXXVIII quaestionum, 1037 .--Explanatio Regulae sancti Benedicti, 1053 .--Explanatio Symboli sancti Athanasii, 1065 . Vita S. Ruperti ducis Bingae in dioecesi Moguntina 1081 . Vita sancti Disibodi episc. et confessoris, cum Bollandi commentario praevio, 1093 .--Subtilitatum diversarum naturarum creatarum libri XI, 1117.--Prolegomena et adnotationes praeviae doctoris, F. A. Reuss, ibid.
 
 ### TOMUS CXCVIII.
@@ -4832,7 +4831,7 @@ SCRIPTA.--Antiqua statuta Ecclesiae Lugdunensis renovata, 1091.
 PETRUS, S. R. E. cardinalis S. Chrysogoni (an. 1182).
 
 
-[0920] {#pl.218.0920}
+[920] {#pl.218.920}
 Notitia historica e Gallia Christiana, 1119.
 SCRIPTA.--Epistolae, ibid.
 ROGERUS, abbas S. Evurtii Aurelianensis (an. 1182).
@@ -4867,7 +4866,7 @@ SCRIPTA.--Epistolae et privilegia, 1071.--Decreta, 1377.
 Variorum epistolae ad Lucium III. --Bertrandi Aginnensis episc., 1377. Odonis ducis Burgundiae, 1378. Castellani S. Andomari, 1379. Raymundi ducis Narbonensis, ibid. Rolandi Romanae Ecclesiae subdiaconi, ibid.
 
 
-[0921] {#pl.218.0921}
+[921] {#pl.218.921}
 ALANUS, Antissiodor. episc. (an. 1186)
 Notitia e Gallia Christ., 1381.
 SCRIPTA.--Epistolae V ad Ludovicum Juniorem Francorum regem, 1383.--Charta compositionis inter Alanum et comitem Nivernensem, 1387.--Alani diplomata, 1387.--Testamentum ejus, 1389.--Vita sancti Bernardi, 1391. Vid. t. CLXXXV.
@@ -4911,7 +4910,7 @@ Epistola dedicatoria Nicolai Chamart e monasterio Bonae Spei IV.--Philippi abbat
 SCRIPTA.--Epistolae, 1.-- Epistolae variorum: Joannis S. Amandi abbatis, ad Philippum, 170 et seqq. Hunaldi fratris ad eumdem, 174.--Commentaria in Cantica canticorum cum prologo et prooemio, 181.--Moralitates in Cantica canticorum, 489.--De somnio regis Nabuchodonosor, 485.--Responsio de salute primi hominis, 593.--Responsio de damnatione Salomonis, 621.--Tractatus sex de institutione clericorum, 665. I. De ipsorum dignitate, ibid. II. De scientia, 693. III De justitia, 707. IV. De continentia, 727. V. De obedientia, 839. VI De silentio, 943.--Vita sancti Augustini Hipponensis episc., 1205.--Vita sancti Amandi Trajectensis episc., 1233.--Liber de miraculis sancti Amandi. 1277.--Sermo de elevatione corporis sancti Amandi, 1293.--Epistola de passione SS. Cyrici et Julittae, 1299.--Passio sancti Salvii, 1311.--Vita sancti Foillani martyris, 1325.--Vita beati Gisleni confessoris, 1337.--Vita beati Landelini confess., 1349.--Vita beatae Odae Virginis, 1359.--Vita S. Waletrudis, 1375.--Passio S. Agnetis martyris metrice scripta, 1387.--Carmina varia, 1391.
 
 
-[0922] {#pl.218.0922}
+[922] {#pl.218.922}
 Index rerum analyticus in Philippi de Harveng opera, 1397.
 
 ### TOMUS CCIV.
@@ -4945,7 +4944,7 @@ S. STEPHANUS, DE MURETO, ordinis Grandimontensis institutor (an. 1124).
 Notitia historica ex Gallia Christ., 997.--Notitia litteraria ex op., Hist. littér. de la France, 999.--Vita sancti Stephani auct. Gerardo priore Grandimont. VII, cum praevia admonitione Martenii, 1005.
 
 
-[0923] {#pl.218.0923}
+[923] {#pl.218.923}
 SCRIPTA.--Stephani dicta et facta jussu ut videtur Stephani de Liciaco conscripta, 1071.--Liber sententiarum seu rationum, 085.--Regula S. Stephani confessoris cum prologo de unitate et diversitate regularum, 1135.
 STEPHANUS DE LICIACO, Grandimontensis prior IV (an. 1161).
 Notitia historica e Gallia Christ. nova, 1163.
@@ -4992,7 +4991,7 @@ SCRIPTA.--Statuta synodalia (an. 1192), 915.
 ALEXANDER, Gemmetic. abbas (an. 1200).
 
 
-[0924] {#pl.218.0924}
+[924] {#pl.218.924}
 Epistola de Filio hominis, 919.
 GERALDUS, Cadurcensis episc. (an. 1200).
 Epistola ad Fridericum imperatorem, 923.
@@ -5024,7 +5023,7 @@ POEMA.--Cantilena de lucta carnis et spiritus, ibid. --Carmen contra clericos vo
 APPENDIX.-- Chartae quorumdam episcoporum et regum ad operum Petri Bles. elucidationem. --Henrici Bajocensis episc., 1157, 1159 et seq. Richardi Anglorum reg., 1159. Urbani III papae et Henrici II Anglorum regis, 1160 et seq. Henrici abbatis Vidaelupae, 1162. Fundationis abbatiae Saviniaci in Normannia, a Rudulfo Silgeriarum et aliis dominis ex ejusdem familia, 1163. Confirmatio hujus fundationis ab Henrico Angl rege, 1164 et seqq. Fundationis abbatiae de Blanca Landa, a Richardo de Haya, 1165. Petri Cambii Parisiensis episc., 1168.
 
 
-[0925] {#pl.218.0925}
+[925] {#pl.218.925}
 Litterae celebris Facultatis theologiae Parisiensis (an. 1444), ad praelatos et clerum totius regni Franciae ad abrogationem Festi gentilitii Fatuorum dicti, 1169.--Conclusiones quaedam ad praxim spectantes ex praecedentibus litteris, 1173.
 Litterae Odonis Parisiensis episc. de festo S. Bernardi, etc, 1176 et seqq --Stephani Parisiensis episcopi, 1177.--Philippi Belvacensis et Odonis Parisiens. episcoporum, 1178.--Innocentii papae, 1178.--Walteri Rothomag. episc., 1179.--Concilium sub eodem habitum, 1180.
 Index initialis epistolarum Petri Blesensis, 1183.
@@ -5062,7 +5061,7 @@ Epistolae et diplomata, 914.--Epistola Marchionis Montisferrati Flandriae comiti
 APPENDIX ad Balduinum --I. Variae Genealogiae comitum Flandriae, I. Witgeri, de Arnolfo comite, 927.--II. De eodem Arnulfo comite juxta notuam a Franc. Wandeputte editam, 831.--III. Genealogia eorumdem comitum Bertiniana, 933--IV. Eadem Genealogia juxta Lambertum S. Audomari canonicum. 937, 939.--V. Flandria Generosa, 947.--Variae continuationes, 967, 969.--VI. Genealogia brevis comitum Flandriae, 985.--VII. Genealogia juxta Joannem de Thielrode, 987.--VIII. Catalogi comitum Flandriae, 989.
 
 
-[0926] {#pl.218.0926}
+[926] {#pl.218.926}
 ELIAS DE COXIDA, abbas monasterii de Dunis ord Cisterc. (an. 1203.)
 Notitia historica e Biblioth. Cisterc. C. de Wisch, 991.
 SCRIPTA.--Sermones, ibid.
@@ -5094,7 +5093,7 @@ PETRUS PICTAVIENSIS, academiae Paris. cancellarius (an. 1205).
 Notitia historico-litteraria ex Oudino, 779.--Praefatio D. Hugon. Mathoud e S. Mauri congregat., 783.
 
 
-[0927] {#pl.218.0927}
+[927] {#pl.218.927}
 SCRIPTA.--Sententiarum libri V, 789.
 GUIBERTUS, Gemblacensis abbas (an 1208).
 Notitia historico-litteraria ex Oudino, 1281.--Epistola Hervardi Leodicensis archidiaconi ad G. canonicum Laudan. de Guiberto, 1283.
@@ -5132,7 +5131,7 @@ Epistola anonymi ad Hugonem amicum suum, de modo et ordine legendi Scripturam, 7
 ### TOMUS CCXIV.
 
 
-[0928] {#pl.218.0928}
+[928] {#pl.218.928}
 TOMUS CCXIV.
 INNOCENTIUS III, papa (an. 1216).
 Epistola nuncupatoria Steph. Baluzii, I.--Praefatio ejusdem ad Innocentii III opera, III--Monitum DD. Brequigny et la Porte du Theil VII.--Notitia ex conciliis Mansi, XI.--Innocentii III papae vita et res gestae ab Eraste Andentio, XV.
@@ -5156,10 +5155,10 @@ OPER INNOCENT. III, tom. IV.--SCRIPTA.--Supplementum ad regesta Innocentii III p
 Variorum epistolae ad Innocent. --Quorumdam episcoporum et abbatum Galliae pro militibus de Calatrava. 283. Joannis de Cecchano qua juramentum praestat, 286. Ottonis imperatoris pactum ineuntis cum Adolpho Coloniensi archiep., 287. Richardi Angliae regis, 288. Henrici Hungariae regis, 289. Fratrum Philippi et Bartholomaei de Castro Nympharum ad Innocent. tradito, 290. Henrici fratris imperatoris Constantinopol., 292. Philippi Romanorum regis, de quibusdam papae promissis, 295, 297. Hildebrandini comitis, 298. Philippi Augusti Francorum regis, 299, 300 Comitis Antissiodorensis de praediis Malliaci et Vitriaci, 300. Friderici II imperatoris, 301. Joannis Anglorum regis, 303, 306 Prioris Camaldulensis, 308.
 
 
-[0929] {#pl.218.0929}
+[929] {#pl.218.929}
 SCRIPTORUM INNOC. III. PAPAE PARS ALTERA.--Prologus in sermones, 309.--Sermones de tempore, 313.--Sermones de sanctis, 451.--Sermones in natalitiis et festis SS. Apostolorum, 595.--Sermones de diversis, 649.
 OPUSCULA.--Dialogus inter Deum et peccatorem, cum monito Maii, 691.--Libri III de mundi contemptu, seu de miseria conditionis humanae, 701.--Libellus de eleemosyna, 747.--Encomium charitatis, 761.--Mysteriorum evangelicae legis et sacramenti Eucharistiae libri sex, 763.
 
 
-[0930] {#pl.218.0930}
+[930] {#pl.218.930}
 APPENDIX DE DUBIIS SCRIPTIS.--Commentarium in septem Psalmos poenitentiales, 967.--Regula ordinis S. Spiritus de Saxia, ab Innocentio III fundati, 1129.-- Observatio critica in hanc regulam, ibid. --Exhortatio B. Cyrilli, hujus ordinis praeceptoris, ad equites fratres, 1155.

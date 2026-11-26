@@ -1,17 +1,17 @@
 ---
-id: pl.074.4792
-sigla: pl.74.historical-notice-on-constantine-the-great
+id: pl.074.4792.la
+work: pl.074.4792
 title: "Historical notice on Constantine the Great"
-work: "Historical notice on Constantine the Great"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4792.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Historical notice on Constantine the Great
@@ -19,27 +19,26 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Notitia historica in Constantinum
 I. NOTITIA HISTORICA IN CONSTANTINUM.(Fabricii Biblioth. Graeca, t. VI.)
 1. Flavius Valerius Aurelius Claudius Constantinus, cognomine Magnus, Flavii 1 Valerii Constantii Chlori F. natus Naisi Daciae oppido a. C. 274, die 27 Febr. Parenti in imperio successit a. C. 306, 25 Jul. Uxorem habuit Minervinam Crispi matrem, eaque defuncta, Herculii filiam Flaviam Maximianam Faustam, ex qua Constantinum, Constantium et Constantem, Constantiamque et Helenam genuit. Idem post visum in coelo crucis insigne Christiana sacra amplexus et victoria de Maxentio potitus est a. C. 312 Hinc Maximino a persequendis Christianis desistere coacto, et victo etiam Licinio, nihil ab eo intermissum quod ad Ecclesiam Christi ornandam amplificandamque et studia litterarum fovenda 2 facere posset. Unde a Graecis ἰσαπόστολος vel ὁ ἐν βασιλεῦσι 3 Ἀπόστολος dicitur et solemniter colitur ejus memoria die 21 Maii. Non ineleganter etiam a Theodorito in Historia religiosa, p. 768, appellatur Christianorum Zorobabel, qui fideles e captivitate liberavit et templa eis restituit. Denique multis pace et bello praeclare gestis, morti vicinus, ab Eusebio Nicomediensi, non procul Nicomedia in Achyrone villa, baptismum 4 suscepit, et paucis diebus post diem obiit sacre Pentecostes festo, 22 Maii a. C. 337, Feliciano et Titiano coss., cum regnasset XXX annos, menses IX, dies XXVII, vixissetque annos LXIII, menses II, et dies XXV.
 
 
-[0521B] {#pl.74.0521b}
+[521B] {#pl.74.521b}
 II. Exstant ejus epistolae complures ab Eusebio et aliis servatae, quae a doctissimo Caveo in Hist. litteraria scriptorum ecclesiasticorum diligenter recensentur. Ejus observatis pauca haec si placet addes: Epistolae ad Athanasium fragmentum pro Ario recipiendo 5 habet etiam Socrates, lib. I, cap. 27, et Sozomenus, II, 22. Edictum prius pro pace Christianis concedenda, quod Graece Eusebius refert X, 5, Hisp., servavit Latine Lactantius lib. de Mortibus persecutorum, c. 48. Epistola ad Ecclesias de Synodo Nicaena legitur etiam apud Theodoritum, lib. I Hist. Eccles., cap. 10, Epistola ad Arium et Arianos quam producit Gelasius in Actis concilii Nicaeni III, 1, supposititia videtur Casaubono, in Casaubonianis, pag. 143. Prodiit hoc rescriptum etiam separatim Paris. 1595, in-8o. Ab Epistola ad synodum Tyriam, quam habent Eusebius, IV, 42, de Vita Constantini, et Theodoritus, lib. I Hist., cap. 29, diversa est quae exstat apud Socratem, lib. I, c. 34, Sozomenum, II, 28, nec minus in Tripartita, III, 7, et apud N cephor., VIII, 50.
 
 
-[0522B] {#pl.74.0522b}
+[522B] {#pl.74.522b}
 Oratio ad sanctorum caetum ad calcem librorum Eusebii de Constantini Vita legitur Graece e Latino versa, non ab Eusebio, sed ab alio interprete, ut ipse, lib. IV, cap. 32, de Vita Constantini, diserte innuit.
 Similiter a nescio quo e Latino Graece versa est brevis Oratio ad synodum Nicaenam de Pace, quam idem Eusebius, III, 12, exhibet. Prolixiorem quae occurrit apud Gelasium, II, 7, legit etiam Theodoritus, ut ex ejus lib. I, cap. 7, Historiae colligitur.
 Edicta quam plurima Constantini illustrant Jac. Godofredos, ad Codicem Theodosianum, Franciscus Balduinus JC tus, in suo Constantino, Basil. 1556, et Argent. 1612, in-8o, et qui ad tempora quaelibet sua revocant Annalium scriptores, ac praecipue Tillemontius, tomo IV Historiae imperatorum. Caeterum edictum quod sub Constantini nomine vulgavit Nicolaus Cusanus, lib. III Concordiae catholicae, cap. 35, Honorio ac Theodosio vindicat, et integrius edidit Sirmondus, ad Sidonium, pag. 245.
 
 
-[0523A] {#pl.74.0523a}
+[523A] {#pl.74.523a}
 III. Confessio Constantini ad Silvestrum episcopum Romae, quae Latine exstat ad calcem recognitionum, aliorumque scriptorum Clementi Rom. suppositorum, Colon. 1569, in-fol, pag. 471, perinde ut Acta Silvestri, spuria est.
 Donatio quae eidem Silvestro a Constantino facta fertur, Romanae etiam Ecclesiae doctissimorum virorum 6 judicio ac consensu itidem est commentitia. Primus ejus meminit Aeneas Parisiensis, qui circa a. C. 854 scripsit, libro adversus decem objectiones Graecorum, t. VII Spicilegii Dacheriani, pag. 111. Inde Hincmarus Rhemensis, Petrus Damiani, Leo IX, Ado, aliique. Editiones ejus admodum diversae feruntur: una quam habent Acta spuria Silvestri, quamque Anselmus Lucensis Collectioni suae canonum, lib. IV, cap. 32, Deusdedit, lib. IV, c. 2, Ivo Carnotensis, parte V decreti, cap. 49, et Gratianus, parte I decreti, dist. 96, c. 14, Latine inseruit, licet in antiquioribus Gratiani Codicibus legi negat Antoninus archiepiscopus Florentinus, parte I hist., tit. 8, cap. 2, § 8. Theodorus autem Balsamon Graece versam exhibet in scholiis ad Photii Nomocanonem, tit. VIII, in Bibl. canonica Justelli, t. II, pag. 929 seq. Illa Balsamonis versio una cum altera Matthaei Blastaris edita etiam est a Marquardo Frehero a. 1610, in-4o, additis animadversionibus. Longe prolixior est quam vertit e Graeco Latine et Julio II pontifici inscripsit Bartholomaeus Picernus, de Monte arduo. Haec praemissam habet quam modo memoravi fictitiam Constantini confessionem, atque post Editionem Colon. 1515 saepius lucem vidit, et D. Joach. Hildebrandi dissertationi de Donatione Constantini imp. praemissa, Helmst. 1661, et 1703, atque Balthasaris Gualteri Diatribae elencticae de imp. Constantini baptismo, donatione et legatione ad concilium Nicaenum, len., 1618, in-12, pag. 67 seq. inserta legitur. Atque Augustinum Steuchum arguit Joan. Bodinus lib. I de Rep., cap. 9, pag. 221, Graeco sermone donationem Constantini scripsisse, ut fucum faceret: Sed fraus, inquit, facile ex ipsius oratione et antiquitatis cognitione confutatur. Alia Graeca versio (Constantini Harmenopuli, ut notat Nesselius, parte II, Catalogi mss., pag. 27) exstat in Bibl. Caesarea, et Lambecio, lib. V, pag. 244, memoratur, sed quoad sensum eadem est cum illa Balsamonis, cujus idem, pag. 237, mentionem facit. Hanc ipsam e Codice regis Christianissimi Graece et Latine exhibet Julius Caesar Bulengerus, lib. II de Imperio Romano, cap. 6, p. 318, et quoniam brevis est, hoc etiam loco exstare non erit, puto, lectori ingratum, injucundumve.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 Ita vocatur in nummis, ut apud Tristanum, t. III, p. 395, quanquam alii, ut Aurelius Victor, Julium Constantium appellant. Constantini M. nummos illustrarunt, praeter alios, qui numismata imperatorum edidere, Cangius, in familiis Byz., atque Alexander Wilthelmius, S. J., in Actis sanctor., t. V Maii, p. 22 seq. Aurel. Victor, in Epitome, cap. 41, de Constantino: Commodissimus rebus multis fuit; calumnias sedare legibus severissimis, nutrire artes bonas, praecipue studia litterarum; legere ipse, scribere, meditari, audire legationes et querimonias provinciarum. Confer Eusebii Orat. de laudibus Constantini, pag. 361, ubi de Scholis ab eo constitutis. Vide Vales., ad Euseb IV, 60, de Vita Constantini, et Mich. Le Quien, ad Damascenum, tom. I, pag. 630. Baptismum alterum, quem a Silvestro episcopo Romano suscepisse lepra obsitum Constantinum acriter adversus Tentzelium τὸν μακαρίτην disputat clarissimus Schelstratenus, fabulis ascribunt non modo Protestantes ut, praeter laudatum Tentzelium, parte II diss. selectar., Abraham Scultetus, in diss. antibaroniana de baptismo Constantini Romano, Neostadii 1607, in-4o, sed plerique etiam in Romana Ecclesia eruditi viri, ut Benedictini, ad Ambrosium, t. II, pag. 1209; Tillemontius, t. IV Hist. imperator., pag. 634, Papebrochius, in Actis sanctor., tom. V, Maii 21, pag. 14 seq., et Conradus Janningus, in Apologia pro Papebrochio, quae praemittitur Actis sanctorum, t. I Junii, pag. 16 seq. Neque tamen Arii haeresin ideo probavit Constantinus, de qua nondum ei satis liquebat, sed speravit se ita dissidiorum semen in herba suppressurum. Confer ejus epistolam Irenicam ad Alexandrum et Arium, apud Eusebium, II, 64 seq., de Vita Constantini, et ad illam B. Balthas. Bebelii exercitationem Historicotheolog., Argentorat. 1663, et Nic. Vedelium, de Prudentia veteris Ecclesiae, pag. 202, 267. Primus prolixa et diserta oratione ejus falsitatem ostendit Laurentius Valla, quae et separatim excusa est plus simplici vice, et cum Ulrici Hutteni praef. in Ortuini Gratii Fasciculo rerum expetendarum ac fugiendarum, apud Londinenses recuso, et in Simonis Schardii Syntagmate tractatuum de imperiali jurisdictione legitur. Aeneae Sylvii aliorumque plurium testimonia Vallae suffragantia produxit Elacius in Catalogo testium veritatis, et Rob. Cocus in Censura vett. scriptorum, quibus adde Baronium, ad a. C. 324, n. 118 seq., et 1191, n. 52 seq.; Isaacium Habertum ad Ecclesiae Graecae Ἀρχιερατικὸν, pag. 24; Joan. Morinum, in Historia Gallice edita liberatae per Constantinum Ecclesiae, deque origine ac progressu potestatis saecularis Romani pontificis, c. 8; Petrum de Marca, III, 12, de Concordia sac. et imperii, et VI, 6, § 6. Antonium Pagi, ad a. 324, n. 16; Tillemontium, t. IV Hist. imperator., pag. 226; Petrum Josephum Cantelium, Hist. urbium metropol., parte II, diss. 2, cap. 2, n. 7, et praecipue Natalem Alex., sec. IV, diss. 25. Quos facile opposueris Aug. Stencho, lib. de Donatione Constantini, Lugd. 1545, Jac. Gretsero, de Munificentia principum in sedem apostolicam, Ingolstad. 1610, in-4o, pag. 36 seq., et Apologia pro Bellarmino, cap. 21, et Nicolao Schaten, in Carolo Magno Romano catholico, lib. II, cap. 6. Ex Protestantibus de falsitate donationis hujus videndi Joan. Henelius, in Otio Uratislaviensi, cap. 22; Gisb. Voetius, t. II Dispp. select., pag. 869 seq.; Jac Usserius, de Ecclesiarum successione et statu, pag. 60; Joan. Rainoldus, Colloquio cum Hardto, pag. 227 seq.; Franciscus Hottomannui, in bruto fulmine Sixti V, pag. 128, 151 seq., et novissime rev. D. Joan. Andreas Schmidius, in Historia saeculi IV, fabulis variorum in rebus Constantini M. maculata, Helmst. 1712, etc., Edictum seu fictum, seu depravatum, adeoque indignum quo Silvestri pontificis historia augeatur, inquit Papebrochius, propylaeo ad Acta sanctor., t. II April., pag. 1.

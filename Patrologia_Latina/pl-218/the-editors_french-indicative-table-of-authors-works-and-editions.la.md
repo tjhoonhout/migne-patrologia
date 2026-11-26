@@ -1,25 +1,24 @@
 ---
-id: pl.218.4467
-sigla: pl.218.french-indicative-table-of-authors-works-and-editions
+id: pl.218.4467.la
+work: pl.218.4467
 title: "French Indicative Table of Authors, Works, and Editions"
-work: "French Indicative Table of Authors, Works, and Editions"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
-columns: "218–0032"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 218"
+columns: "218–32"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4467.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # French Indicative Table of Authors, Works, and Editions
 
 **Author**: The Editors  
 **Series**: PL 218  
-**Columns**: 218–0032  
-
+**Columns**: 218–32  
 [218] {#pl.218.218}
 Table francaise indicative des auteurs, des ouvrages et des editions
 II. TABLE FRANÇAISE INDICATIVE DES AUTEURS, DES OUVRAGES ET DES ÉDITIONS DE LA PATROLOGIE LATINE.
@@ -40,12 +39,12 @@ Voici la suite de ces travaux:--2. Vie de Tertullien, contenant l' histoire de v
 ### TOME II, comprenant 1392 col. --1844.
 
 
-[0010] {#pl.218.0010}
+[10] {#pl.218.10}
 TOME II, comprenant 1392 col. --1844.
 TERTULLIEN (suite).--XIV. Le livre des Prescriptions contre les hérétiques, avec préface des éditeurs, variantes et notes.--Les livres qui suivent ont été composés par Tertullien, déjà montaniste.--XV. De la Couronne du soldat, composé en 201, et dans lequel il proscrit l' usage de toutes sortes de couronnes, avec préface des éditeurs, variantes et notes.--XVI. De la Fuite dans les temps de persécution, écrit en 202; il prétend, contre la parole de Jésus-Christ, que la fuite n' est pas permise.--XVII. Le Scorpiace, ou le Scorpion, contre les Gnostiques, qui soutenaient que le martyre était inutile.--XVIII. Livre contre Praxéas, hérétique qui niait la trinité des personnes, et prétendait que c' était le Père qui avait souffert.--XIX. Livre contre Hermogène, hérétique qui professait les dogmes stoïciens, et prétendait que la matière est éternelle--XX. Contre Marcion, en cinq livres, en 207, qui, repoussé de l' Eglise, à cause d' un inceste, avait embrassé les erreurs de Cerdon, et prétendait que le Dieu qui avait donné la loi de Moïse, n' était pas le même que celui qui avait donné l' Evangile; que celui-ci était bon, et l' autre méchant, avec préfaces de Dupin et de Lumper. --13. Préface du livre contre les Valentiniens par les éditeurs et Pamélius. --14 Tableaux, d' après Pamélius, des noms des Eons et des dieux de Valentin, en grec, avec leur explication latine.--15. Tableau gnostique d' après les fables de Valentin et de ses disciples.--XXI. Livre contre les Valentiniens, avec variantes et notes--XXII. Livre contre les Juifs, id. --XXIII. Le livre de l' Ame, id. --XXIV. Le livre de la Chair de Jésus-Christ contre ceux qui niaient qu' il eût pris une chair humaine, id. --XXV. Le livre de la Résurrection de la chair, id. --XXVI. Sur l' obligation pour les vierges de n' entrer dans l' église que la tête couverted' un voile, id., et avant propos de Lumper et des éditeurs. --XXVII. Exhortation à la chasteté; tantôt il y permet, tantôt il y blâme les secondes noces.--XXVIII. De la Monogamie, qu' il croit être seule permise.--XXIX. Des Jeûnes; il y défend les jeûnes de Montan contre les Catholiques, qu' il appelle psychiciens ou charnels.--XXX. De la Pudicité; il prétend que ceux qui la transgressent ne peuvent être reçus à pénitence, avec sommaires par Pamélius. --XXXI. Du Manteau, apologie auprès de ses concitoyens de ce qu' il avait quitté la toge pour le manteau, c' est-à-dire le paganisme pour le Christianisme.
 
 
-[0011] {#pl.218.0011}
+[11] {#pl.218.11}
 Ouvrages attribués à Tertullien.--Premier appendice. --[I.] Poëme en vers contre Marcion, en cinq liv., avec préface des éditeurs et de l' édition de Venise, et les notes de Pamélius. --[II.] Sur le jugement du Seigneur, en vers.--[III.] La Genèse, id. --[IV.] La ruine de Sodome, id. --[V.] A un sénateur qui, ayant été Chrétien et consul, s' était laissé nommer prêtre d' Isis ou de la mère des dieux, id. --[VI.] Sur Jonas et Ninive, id., avec les not. de Fr. Juret. --[VII.] Sur l' arbre de vie, id.--Deuxième appendice. --[VIII.] Fragments du livre sur l' horreur qu' on doit avoir pour les dieux des gentils, publiés par J.-M. Suarès.--Troisième appendice. --[IX.] Fragments et notes des ouvrages de Tertullien, extraits des ouvrages grecs, avec les notes de Pamélius. --[X.] Extraits de l' Apologétique, tirés d' Eusèbe et de Nicéphore, avec la triple version latine de Rufin, de Christophorson et de Langius. --[XI.] Mention faite par Tertullien même d' une traduction grecque de ses livres des Spectacles, du Voile des vierges et du Baptême.-- Quatrième appendice. --[XII.] Fragments, mentions et not., extraits des livres perdus de Tertullien. 1o Sur les tribulations du mariage. 2o Sur le destin. 3o Sur les animaux purs et impurs. 4o Sur la circoncision. 5o Sur les habits d' Aaron. 6o Sur la Trinité. 7o De l' origine de l' âme. 8o Contre les disciples d' Apelles. 9o Sur le paradis. 10o Sur l' espérance des fidèles. 11o Sur l' extase, en six livres. 12o Contre Apollonius.-- Cinquième appendice. --16. Notes de dom Corbinien Thomas, Bénédictin allemand, sur les livres du Baptême et de la Pénitence, où les cérémonies de l' ancienne Eglise sont comparées à celles d' aujourd' hui, avec préface des éditeurs. --17. Index de la latinité de Tertullien par Schulzius, où sont expliqués les mots souvent très-difficiles à comprendre.--18. Index des anciens écrivains cités dans es écrits de Tertullien par Pamélius. --Table analytique.
 
 ### TROISIÈME SIÈCLE.
@@ -59,7 +58,7 @@ III. ANONYME.--I. Ancien fragment d' un canon des saintes Ecritures, probablemen
 IV. MINUCIUS FELIX, Africain, avocat, florissait à Rome vers 220.--I. Octave, avec les notes des différents auteurs, de Lindner, Rigault, Menckenius, Orellius, Heraldus, Gronovius. --1. Dissertation sur les mamelles (ou verrues, verubus) de la Diane d' Ephèse, pour explication d' un passage d' Octavius, par L. Holstenius. --2. Dissertation très-complète et très-instructive sur l' Octavius, par dom le Nourry.
 
 
-[0012] {#pl.218.0012}
+[12] {#pl.218.12}
 IV bis. ANONYME, vers l' an 236.--I. Chronique composée sous Alexandre Sévère.--1. Prolégomènes sur cette chronique, par Fran. Blanchini.
 V. ANONYME.--I. Chronique d' un auteur qui a vécu sous Alexandre Sévère, vers l' an 236, et portant pour titre: Livre de la génération depuis Adam, avec variantes; simple nomenclature de noms de lieu, de personnes et d' années.
 VI à XII. CELERINUS, LUCIANUS, CALDONIUS, MOYSES, MAXIMUS, NICOSTRATUS, RUFINUS, et autres confesseurs de l' Eglise de Rome et d' Afrique. Vers l' an 250. Leurs différentes lettres se trouvent au millieu de celles de saint Cyprien, dans le volume suivant, qu' il ne faut pas séparer de celui-ci.
@@ -72,7 +71,7 @@ XXI. S. ETIENNE Ier, pape, de 253 à 257.--1. Notice sur sa vie.--2. Notice sur 
 XXII. ACTES et monuments de la fameuse dispute sur le baptême des hérétiques, divisée en deux parties:--I. Sentences décrétales du pape saint Etienne.--II. Extrait d' un concile romain tenu sous le même pape.--III. Concile de Carthage, le troisième, tenu en 253.--IV. Quatrième concile de Carthage, tenu en 254, contre Basilide et Martial, évêques espagnols, qui s' étaient rachetés avec de l' argent de l' obligation de sacrifier aux idoles.--V. Cinquième concile de Carthage, sur le baptême.--VI. Sixième concile, en 256.--VII. Septième concile en 256, où l' on décrète qu' il faut rebaptiser les hérétiques, non reçu par les Catholiques.--VIII. Lettre de saint Cyprien extraite de Zonaras, en grec et en latin.--IX. Note sur un huitième concile où les évêques d' Afrique auraient rapporté leur décret précédent.--X. Fragment d' une lettre de saint Denys d' Alexandrie à saint Etienne; tirée d' Eusèbe, grec et latin.--XI. Quatre lettres de saint Cyprien.--XII. Concile d' Iconium contre les cataphryges, tenu en 258.--XIII. Lettre de FIRMILIANUS, évêque de Césarée en Cappadoce.--XIV. ANONYME du temps de saint Cyprien, livre sur la question de rebaptiser, avec prolégomènes et notes.--XV. ANONYME; traité contre Novatien, hérétique, qu' il ne faut pas refuser le pardon aux tombés, avec notes et prolégomènes.-- Deuxième partie des écrits sur la question du baptême des hérétiques, contenant les traités des auteurs modernes.--1. Le P. Thomassin, dissertation sur les conciles tenus à Carthage, à Rome et ailleurs sous le pape saint Etienne, dans la question de savoir s' il faut rebaptiser les hérétiques--2. Dissertation où l' on explique la véritable opinion de ce pape sur la réception ou le pardon des hérétiques.--3. Dissertation historico-dogmatique, dans laquelle on établit l' autorité du pontife romain, attaquée par quelques nouveaux écrivains, à l' occasion de la résistance de saint Cyprien, mais défendue par les plus sages théologiens français.--4. Deux dissertations sur la lettre de Firmilien à saint Etienne, pour prouver qu' elle a été supposée au cinquième siècle par quelque donatiste, par le F. Marcellin Molkenbuhr, editée en 1788.
 
 
-[0013] {#pl.218.0013}
+[13] {#pl.218.13}
 XXIII. ANNALES de l' Eglise d' Afrique du temps de saint Cyprien, depuis l' an 243 à 258, tirées de l' Afrique chrétienne de Morcelli.
 XXIV. S. PONTIUS, diacre de Carthage, du temps de saint Cyprien.--1. De la vie et de la passion de saint Cyprien, avec prolégomènes de Lumper, notes et variantes.
 XXV. ANONYME.--1. Un appendice sur la passion de saint Cyprien.
@@ -87,7 +86,7 @@ S. CYPRIEN, évêque de Carthage. Suite des appendices. --[VI.] Traité des mont
 ### TOME V, comprenant 1688 col. Prix: 7 fr. --1844.
 
 
-[0014] {#pl.218.0014}
+[14] {#pl.218.14}
 TOME V, comprenant 1688 col. Prix: 7 fr. --1844.
 XXVIII. SIXTE II, 23e pontife, élu pape en 257, mort martyr en 258.--1. Notice sur sa vie, par dom Coustant. --I. Deux lettres et deux décrets.--[I.] Lettres douteuses.
 XXIX. S. DENYS d' Alexandrie.--I. Quatre lettres. greclatin, concernant le pape Sixte II, etc., avec notes de dom Coustant.
@@ -106,7 +105,7 @@ XXXIX. ANONYME.--I. Scolies sur l' Apocalypse de saint Jean, avec commentaires d
 QUATRIÈME SIÈCLE.
 
 
-[0015] {#pl.218.0015}
+[15] {#pl.218.15}
 XL-XLI. ARNOBE, Africain, né en . . . , mort vers 304.--1 Notices sur sa vie et ses differentes éditions par Gall.--2. Dissertation préliminaire sur les sept livres des Disputes d' Arnobe contre les gentils, par dom le Nourry. --I. Disputes contres les gentils en sept livres, avec arguments et commentaires variorum.--3. Appendice ou commentaire sur cet ouvrage, par Orellius. --4. Index des écrivains cités par Arnobe--5. Index des matières.--6. Index des mots et locutions particulières.--7. Une préface sur les notes relatives à Arnobe, datée de 1817 3 .--8. Une note, par le Nourry. --9. Supplément de notes sur les livres d' Arnobe, par . . . 4 --10. Table des articles contenus dans le volume
 
 ### TOME VI, comprenant 1100 col. Prix; 7 fr. --1844.
@@ -123,7 +122,7 @@ TOME VII, comprenant 1204 col. Prix: 7 fr. --1844.
 LACTANCE (suite).--II. De l' ouvrage de Dieu ou de la formatïon de l' homme, à Démétrianus, avec les notes des divers éditeurs.--III. De la colère de Dieu, à Donatus, avec notes.--13. Dissertation sur ce livre par dom le Nourry. --14. Avertissement de Lenglet Du resnoy sur le livre de la Mort des persécuteurs.--15. Recherches sur l' auteur du livre de la Mort des persécuteurs, qu' on attribue ordinairement à Lactance, par l' abbé Nicolas de Leslocq, docteur de Sorbonne.--16. Appendice sur deux passages du manuscrit de la Mort des persécuteurs, où l' on a changé quelques mots dans l' édition de dom le Nourry.--17. Dissertation de Henri Dodwell sur les mots ripa, striga, empruntés à la castramétation, où l' on employait striga pour dire le front, et scammus pour désigner le côté. --18. Chronologie des persécutions par le même, combinée avec la chronologie de Dioclétien et les consuls de chaque année, par Baluze. --IV. De la Mort des persécuteurs, livre adressé à Donatus, avec notes et commentaires.--V. Fragments de Lactance.--[II.] Poëme sur le phénix, attribué à Lactance, mais qui ne paraît pas être de lui; car il appelle le phénix, le prêtre du soleil, etc.; avec notes et variantes.
 
 
-[0016] {#pl.218.0016}
+[16] {#pl.218.16}
 XLVII. ANONYME--I. Vers sur la passion du Seigneur.
 XLVIII. FORTUNATUS, Venantius Honorius Clementianus, prêtre italien.--I. Poëme sur la Pâque.
 XLIX. SYMPHOSIUS Caelius.--I. Enigmes au nombre de 100.--19. Notes de Baluze sur le livre de la Mort des persécuteurs.--20. Sur un passage altéré de ce livre de Lactance, par Pier. Val. Diazius. --21. Lettre de Baluze au même, sur ce passage.--22. Autre lettre de Baluze à Henri de Noris, sur un passage de Paul le jurisconsulte.--23. Notes de Jean Columbus, sur la Mort des persécuteurs, de Lactance.--24. Notes de Toinard d' Orléans, sur le même livre.--25. Notes de Gisbert Cuperus, sur le même livre--26. Notes de Paul Baudri, protestant, sur le même livre.--27. Dissertation sur le même livre, par dom le Nourry. --28. Recherches dogmatiques sur Lactance, ou sur sa manière de penser et d' argumenter à l' égard de la religion, par le même . . .--29. Appendices à la dissertation sur les écrits des saints Papes Marcellin, Marcel, Eusèbe et Melchiade, cités dans le tome VI.
@@ -148,7 +147,7 @@ LXI. EUMENE, né à Autun vers 261, professeur de rhétorique en cette ville, ma
 LXII. ANONYME.--[I.] Panégyrique adressé à Constantin en 313, attribué à Nazaire, cité ci-dessus.--1. Monuments anciens appartenant à l' histoire des donatistes, depuis l' an 303 jusqu' à l' an 350.
 
 
-[0017] {#pl.218.0017}
+[17] {#pl.218.17}
 LXIII. DIOCLETIEN et MAXIMIEN.--I. Teneur de l' édit porté et promulgué contre les Chrétiens.
 LXIV. S. FELIX.--I. Actes de son martyre en Afrique, en exécution du précédent édit, avec notes de Baluze et dom Ruinart.
 LXV. SATURNIN, FELIX, DATIVIUS, AMPELIUS.--I. Actes de leur martyre en Afrique, d' après Baluze et Ruinart.
@@ -174,7 +173,7 @@ LXXXIV.--S. JULES I, 36e pape, depuis 336 jusqu' en 352.--1. Prolégomènes de d
 LXXXV. VALENS et URSACE évêques ariens; voir le no IV de l' article ci-dessus.
 
 
-[0018] {#pl.218.0018}
+[18] {#pl.218.18}
 LXXXVI. MARCEL d' Ancyre, hérétique; voir le no V de l' article ci-dessus.
 LXXXVII. S. CYRILLE; voir le no [VI] ci-dessus.
 LXXXVIII. MARIUS VICTORINUS, Africain, auteur professant à Rome, et dont parlent saint Jérôme et saint Augustin comme d' un des plus savants hommes de son temps. Ses ouvrages sont: I. Contre les deux principes manichéens, et sur la véritable chair de Jésus-Christ, adressé à Justin le manichéen.--II. Sur ces paroles: « Et ce fut le soir et le matin, un jour; » si ce jour a commencé par le soir ou par le matin.--III. De la génération divine, par Candidus arien.--IV. Sur la génération du Verbe de Dieu en réponse au livre précédent.--V. Contre Arius, en quatre livres.--VI. Sur l' obligation de recevoir l' expression omoousios. --VII. Hymnes sur la sainte Trinité.--VIII. Sur l' Epître de saint Paul aux Galates, en deux livres.--IX. Sur l' Epître aux Philippiens.--X. Sur l' Epître aux Ephésiens, en deux livres.--XI. Sur les physiciens ou naturalistes qui nient Dieu ou en dénaturent la notion.
@@ -195,7 +194,7 @@ TOME X, comprenant 1032 col. --1844.
 III. De la Trinité en douze livres, vers 356, avec préface et notes.--IV. Livre des synodes ou de la foi des Orientaux, écrit vers l' an 358, id. --V. Apologie contre les détracteurs du livre précédent.--VI. Lettre à sa fille Abra, pour l' exhorter à abandonner les pompes du siècle.--VII. Hymne du matin adressé à sa fille.--VIII. Fragment d' un autre hymne.--IX. Deux livres adressés à Constance Auguste, avec préface et notes, vers 356.--X. Livre contre l' empereur Constance, avec une dissertation préliminaire, vers 360.--XI. Traité contre les Ariens, adressé à Auxence de Milan, avec préface, vers 364.--XII. Fragments du livre où se trouvent rassemblées toutes les preuves qui montrent comment, pour quelles causes, et à l' instigation de quelles personnes, fut rassemblé sous Constance le concile d' Arimini contre la formule de Nicée, qui comprenait toutes les hérésies, avec notes; c' est le recueil de toutes les pièces qui nous restent sur le concile de Rimini.--XIII. Autres fragments de divers ouvrages de saint Hilaire, que l' on trouve dans les anciens auteurs.--XIV. Lettre ou libelle, espèce de mandement pour être lu au peuple, avec une préface de Trombelli qui prouve qu' elle est bien de saint Hilaire, avec nombreuses notes, et trois dissertations sur certains passages.--XV. Discours pour la consécration d' une église, avec préface et notes du même. --XVI. Livre de l' unité du Père et du Fils.--XVII. Autre sur l' essence du Père et du Fils.--9. Préface de Nicolas Faber sur les fragments de saint Hilaire.--10. Index des matières et des sentences.--11. Glossaire pour les mots difficiles ou obscurs que l' on trouve dans les ouvrages de saint Hilaire.
 
 
-[0019] {#pl.218.0019}
+[19] {#pl.218.19}
 XCVI. FORTUNAT, évêque de Poitiers; voir le ne 4 de l' article ci-dessus.
 XCVII. DAMIEN, Pierre, cardinal; voir le no 5 de l' article ci-dessus.
 
@@ -210,7 +209,7 @@ C. S. OPTAT, évêque de Milève en Numidie, vers l' an 368, célèbre par la d�
 ### TOMUS XII, comprenant 1312 col. Prix: 8 fr. --1845.
 
 
-[0020] {#pl.218.0020}
+[20] {#pl.218.20}
 TOMUS XII, comprenant 1312 col. Prix: 8 fr. --1845.
 CI. S. EUSEBE, évêque de Verceil; mort vers 370, connu par son zèle pour la défense de la foi contre Arius, et par les persécutions que lui infligea l' empereur Constance. Ses Oeuvres complètes. On a pris pour base l' édition de Blanchini, dédiée à Jean V, roi de Portugal.
 Les ouvrages d' Eusèbe se composent de quelques lettres, d' une profession de foi sur la Trinité, et d' une copie de la célèbre version italique des Ecritures, dont on se servait dans l' Eglise avant celle de saint Jérôme dite la Vulgate. Cette version antique est donnée ici d' après quatre manuscrits, mis à côté les uns des autres dans la même page, avec notes par Blanchini et variantes. 7 Voici maintenant par ordre toutes les pièces de ce volume.--1. Préface à Jean V, roi de Portugal, par Blanchini. --2. Notice sur le manuscrit d' Eusèbe conservé à Brescia par Ph. Garbellus. --3. Dissertation de dom Martianay, sur la version italique du texte de saint Matthieu et sur les manuscrits de Corbie et de St-Germain-des-Prés.--4. Dissertation sur le manuscrit des Evangiles conservé à Verceil, par Ruggerius. --5. Jugement de Blanchini sur le même manuscrit.--I. Les Evangiles de saint Matthieu, de saint Jean, de saint Luc et de saint Marc, conservés par Eusèbe d' après les quatre manuscrits de Verceil, de Vérone, de Corbie et de Brescia, accompagnés, au bas de chaque page, des variantes et des notes philologiques et critiques de Blanchini. --6. Appendices à ces Evangiles Lettre de Blanchini, sur la comparaison de quelques variantes.--7. Autre du même, éclaircissant quelques leçons du codex de Brescia.--8. Autre lettre du même, décrivant le codex grec-latin des Evangiles et des actes conservé à la bibliothèque de Cambridge.--9. Concordance des leçons des quatre Evangiles, avec le texte grec dans les passages qui s' éloignent de la Vulgate.--10. Paroles de l' Ancien Testament citées par Jésus Christ et les apôtres, comparées avec ce texte grec, les versions italique et vulgate, pour savoir si Jésus-Christ et ses apôtres se sont servis du texte hébreu ou de la version des Septante.--II. Lettres au nombre de quatre, tirées de Gallandus. --III. Confession ou symbole sur la Trinité, avec avertissement et dissertation sur l' auteur de ce symbole, tirés des Anecdotes sacrées d' Eug. de Levis, avec notes.--11. Sur la vie et les écrits d' Eusèbe par Gallandus. --12. Sur ses écrits et ses éditions par Schoeneman.
@@ -222,7 +221,7 @@ TOME XIII, comprenant 1256 col. Prix: 7 fr. --1845.
 CIV. S. FELIX II, 49e pape, qui fut pontife du 6 mars 483 jusqu' au 24 février 492, d' après l' édition des conciles de Labbe.
 
 
-[0021] {#pl.218.0021}
+[21] {#pl.218.21}
 1. Notice biographique tirée du Pontifical de saint Damase, avec notes de Binius. --1. Lettre d' Athanase et des évêques égyptiens sur les dévastations des Ariens.--II. Deux lettres de Félix aux évêques assemblés à Alexandrie.
 CV. FAUSTIN et MARCELLINUS, prêtres lucifériens, écrivant de 368 à 384.--1. Prolégomènes tirés de Gallandus. --2. Notice sur la vie et les écrits, tirée de Schoeneman. --I. Sur la Trinité, ou de la foi contre les Ariens, dédié à Galla Placidia.--II. Profession de foi offerte à l' empereur. Théodose.--III. Libelle de prières adressé par Faustin et Marcellin, prêtres du parti d' Ursin, aux empereurs Valentinien, Théodose et Arcadius contre Damase.--IV. Réponse de Théodose à ce libelle.
 CVI. S. DAMASE, 38e pape, du 1er octobre 366 au 11 décembre 384, d' après l' édition de Merenda. --1. Dédicace d' Ant. Merenda. --2. Au lecteur, par le même. --3. Sur les opuscules et les gestes du pape Damase.--4. Deux diatribes éclaircissant quelques gestes de Liberius et de Damase.--Ses oeuvres sont: I. Lettres, au nombre de neuf, avec les notes de Merenda. --II. Sur l' explication de la foi.--III. Fragment tiré de Baronius. --IV. Oeuvres poétiques, au nombre de trente-sept, avec notes.-- Appendice. V. Cinq pièces de vers tirées de Gruler. --VI. Trois autres petites pièces tirées de Levis --5. Extraits du Bréviaire d' Evreux, contenant l' office de Damase, et prouvant qu' il est né à Rome, et non en Espagne, envoyés par l' abbé Terribilini. --[I.] Ecrits apocryphes attribués à saint Damase, comprenant six lettres. Voir le no CXXXVII.
@@ -250,7 +249,7 @@ CXXVIII. FURIUS DIONYSIUS PHILOCALUS.--I. Calendrier vers l' an 354.
 CXXIX. POLEMEUS SILVIUS.--I. Calendrier de l' an 403; ces deux calendriers, extraits des Acta sanctorum, sont publiés à côté l' un de l' autre, sur deux colonnes, avec la préface des Bollandistes.
 
 
-[0022] {#pl.218.0022}
+[22] {#pl.218.22}
 CXXX. ANONYME.--I. Fastes consulaires renfermant quelques faits relatifs à l' histoire et aux saints jusqu' à l' an 493.
 CXXXI. LUCIFER, évêque de Cagliari, de l' an 347 à 371, célèbre par son éloquence emportée, et son zèle outré qui le constitua en état de schisme; ses Oeuvres, sont d' après l' édition de Venise des frères Coletti, 1778.
 1. Dédicace à Pie VI.--2. Préface des éditeurs.--3. Vie de Lucifer avec notes.--4. Lettre de J Tilius à Pie V pour son édition de 1568.--I. Lettre de Lucifer à saint Eusèbe de Verceil.--II. Lettre du pape saint Libère à Lucifer en exil.--III. De la nécessité de ne pas communiquer avec les hérétiques, livre adressé à Constance, avec notes.--IV. Des rois apostats, au même.--V. Apologie pour saint Athanase, deux livres, au même.--VI. Lettre de Florentius à Lucifer avec réponse de celui-ci.--VII. Qu' il ne faut point épargner ceux qui pèchent contre Dieu, au même.--VIII. Qu' il faut mourir pour le Fils de Dieu.--IX. Deux lettres d' Athanase à Lucifer.--X. Profession de foi de Lucifer, avec préface des éditeurs.
@@ -274,7 +273,7 @@ TOME XIV, comprenant 1192 col. --1845.
 ### TOME XV, comprenant 1112 col., ou 2304 avec le précéd.
 
 
-[0023] {#pl.218.0023}
+[23] {#pl.218.23}
 TOME XV, comprenant 1112 col., ou 2304 avec le précéd.
 S. AMBROISE (suite) XVII. Exposition du psaume centdix-huitième.--XVIII. Exposition de l' Evangile de saint Luc, en dix livres.--XIX. Commentaire sur le Cantique des cantiques, composé des écrits de saint Ambroise, extraits par Guillaume, abbé de Saint-Théodoric en 1142.--XX. De la ruine de la ville de Jérusalem, en cinq livres, que les Bénédictins avaient cru ne pas appartenir à saint Ambroise, mais que Schoeneman lui attribue, d' après les recherches de Mazochius et de Gallandus. --XXI. Sommaire ou abrégé de presque toute la précédente histoire.--7. Concordance des faits racontés par saint Ambroise avec l' Histoire de Josêphe. --8. Liste des manuscrits et livres imprimés, d' après lesquels a été faite cette édition.--9. Table des matières et des sentences.
 
@@ -287,7 +286,7 @@ TOME XVII, comprenant 1256 col. --1845.
 S. AMBROISE (suite). Appendice contenant les ouvrages d' une authenticité douteuse. --[I.] Traité sur les quarante-deux stations des enfants d' Israël, que l' on soupçonne appartenir aux temps de Bède on de Raban Maui. --[II.] Commentaires sur les treize Epîtres de saint Paul.--[III.] De la Trinité, ou traité sur le Symbole des apôtres, ouvrage supposé, mais remontant au moins à l' an 563, et composé pour défendre la règle de foi fixée par le concile de Tolède de cette année, avec les interpolations mises dans la première édition romaine.--[IV.] De la foi orthodoxe contre les ariens, ou traité de la divinité et de la consubstantialité du Fils; ouvrage attribué aussi à saint Grégoire de Nazianze, mais qui paraît être celui de l' évêque Nicée ou Nicetus, ou même de Grégoire d' Evora. --[V.] De la dignité du sacerdoce, attribué à Gilbert le philosophe, pape de la ville de Rome, et surnommé Sylvestre II. --[VI.] A une vierge consacrée.--[VII.] Sermons attribués a saint Ambroise au nombre de soixante-deux, avec une préface où il est traité des auteurs probables de ces discours, avec une table des auteurs où l' on trouve déjà ces discours imprimés.--[VIII.] Quatre lettres, avec préface justificative.--[IX.] Deux discours attribués jadis à saint Ambroise.--[X.] Exposition sur les sept visions du livre de l' Apocalypse, ouvrage de mérite, dont l' auteur est Berengaudus qui vivait après 774.--[XI.] Sur la pénitence, dont l' auteur est Victor, évêque de Tunes, en Afrique.--[XII.] Sur l' Esprit-Saint, d' un auteur inconnu.--[XIII.] Sur la concordance de saint Matthieu et de saint Luc dans la généalogie de Jésus-Christ, d' auteur inconnu.--[XIV.] De la dignité de la condition humaine, probablement d' Alcuin ou Albin, etc.--[XV.] Exorcisme, attribué à saint Ambroise, et transcrit, mais mutilé dans le Rituel romain.--Appendice d' ouvrages apocryphes, non admis dans l' édition bénédictine.--[XVI.] Actes de saint Sébastien martyr, très-probablement de saint Ambroise.--[XVII.] Sur le conflit des vertus et des vices, adressé à Simplicianus.--[XVIII.] De la vocation des gentils, en deux livres.--[XIX.] Des moeurs des Brachmanes.--[XX.] Lettres de quelques philosophes grecs, traduites par saint Ambroise; ces philosophes sont: Thalès, Pisistrate, Solon, Chilon, Pittacus, Cléobule, Périandre, Thrasybule, Anacharsis, Epiménide, Phérécide, Anaximène, Archytas, Arcésilaus, le roi Antigone, Zénon. Pythagore, Platon, le roi Darius et Héraclite. --[XXI.] Deux lettres sur un moine énergumène.--[XXII.] Explication du symbole pour ceux qui devaient être initiés.--[XXIII.] Lettre sur la foi adressée au bienheureux Jérôme, prêtre.--[XXIV.] Hymnes attribués à saint Ambroise, au nombre de quatre-vingt-deux, extraits du Thesaurus hymnologicus, édité récemment en Allemagne, par Adalbert-Daniel, avec préfaces et notes du même.--Index des matières, etc.
 
 
-[0024] {#pl.218.0024}
+[24] {#pl.218.24}
 CXL. METAPHRASTE; voir ci-dessus, no 4.
 CXLI. GUILLAUME, abbé de Saint-Théodoric, en 1142; voir no XIX.
 CXLII. NICETUS, évêque; voir dans l' Appendice, no [IV.]
@@ -312,7 +311,7 @@ CLVII. PUBLIUS VICTOR, vivant sous Valentinien et Valens.--I. Description de la 
 CLVIII. ANONYME, vivant sous Honorius et Valentinien III.--I. Autre édition de la même Description avec quelques variantes mises à côté de la première.
 
 
-[0025] {#pl.218.0025}
+[25] {#pl.218.25}
 CLIX. ULFILAS, mort vers 388. On sait qu' Ulfilas, de venu évêque des Goths en 348, traduisit en leur langue les Ecritures 8 . Voici les différentes pièces qui entrent dans cet ouvrage qui occupe les deux tiers de ce volume.--1. Epître à Maximilien, roi de Bavière, par les éditeurs.--2. Prolégomènes, contenant tout ce que l' on sait sur la vie d' Ulfilas, sur ses travaux, et sur les manuscrits où ils sont conservés.--I. Evangiles, et quelques Epîtres, texte gothique, avec traduction littérale, et nombreuses notes.--II. Fragment de l' Ancien Testament.--III. Deux fragments de langue gothique, avec un Calendrier.--3. Grammaire de la langue gothique, traduite de l' allemand en latin, par Tempestini. --4. Glossaire gothique-latin.--5. Glossaire gréco-gothique.
 
 ### TOME XIX, comprenant 1030 col. Prix: 6 fr. --1846.
@@ -328,7 +327,7 @@ CLXVII. FALTONIA PROBA Val., femme poëte, vivant vers l' an 400; ses Oeuvres, t
 CLXVIII. AUSONE, poëte chrétien et prêtre, mais très-souvent immoral, né à Bordeaux, préfet du prétoire en 379, mort vers 392; d' après l' édition de Pise, 1766. Ses Oeuvres:--I. Trois épigrammes.--II. Ephéméride, ou ouvrage de la journée entière.--III. Chants funèbres au nombre de trente.--IV. Notice sur vingt-quatre professeurs de Bordeaux.--V. Epitaphes de trente-huit héros païens.--VI. Sur les douze Césars de Suétone.--VII. Tétrastiches, ou vers à trois pieds, depuis Jules César jusqu' à son époque.--VIII. Ordre ou désignation des villes nobles, au nombre de treize, dont la première est Rome et la dernière Bordeaux.--IX. Jeu sur les sept sages.--X. Sentences des sept sages.--XI. Idylles au nombre de vingt.--XII. Eclogues au nombre de vingt-deux.--XIII. Lettres, au nombre de vingt-cinq.--XIV. Actions de grâce pour le consulat, adressées à l' empereur Gratien, son disciple, en prose.--XV. Périoches sur les livres d' Homère, ou explication des vers qui servent de sommaire à chaque livre. Les éditeurs ont retranché avec raison les quelques pièces obscènes qui déparent ce poète; ils n' ont point mis de notes a cette édition; ils auraient pu prendre quelques-unes de celles qui se trouvent dans l' édition Ad usum Delphini, de J.-B. Souchay, Paris, 1730, in-4o. Elles sont excellentes et très-nécessaires pour l' intelligence du texte.
 
 
-[0026] {#pl.218.0026}
+[26] {#pl.218.26}
 1. Index des mots et des phrases de Juvencus et de Sedulius.
 
 ### CINQUIÈME SIÈCLE.
@@ -349,7 +348,7 @@ CLXXVIII. INNOCENT Ier, de la ville d' Alby, 41e pape, de 401 à 417.--1. Notice
 CLXXIX. ZOSIME, 42e pape, de l' an 417 à 418.--1. Notice du Liber pontificalis, de Binius et de dom Coustant. --I. Seize lettres, avec notes et commentaires.-- Appendice. --2. Notice sur les écrits perdus, de dom Coustant. --II. Décrets extraits de ses lettres, d' après Mansi. --[I.] Lettres apocryphes.
 
 
-[0027] {#pl.218.0027}
+[27] {#pl.218.27}
 CLXXX. PAULIN, clerc de l' Eglise de Milan, vers l' an 408.--1. Préface de Gallandus. --I. Vie de saint Ambroise. parmi les Oeuvres de ce saint dans le t. XIV.--II. Livre contre Célestius, offert au pape Zosime, avec notes--III. Livre sur les bénédictions des patriarches.
 CLXXXI. SEVERIANUS, de Majorque, vers l' an 418.--I. Lettres sur les Juïfs, extraites des Annales de Baronius.
 CLXXXII. S. BONIFACE Ier, 43e pape, de 418 à 422, d' après dom Coustant. --1. Prolégomènes.--I. Quinze lettres, avec notes.--2. Appendice sur les écrits qui ne nous sont pas parvenus.--II. Décrets extraits de ses lettres.--[I.] Quelques lettres douteuses, d' après Mansi.
@@ -369,7 +368,7 @@ CXCI. CELESTIUS, disciple de Pélage, en 415.--Ses Oeuvres.--I. Libelle de la fo
 CXCII. ANIANUS, diacre de Celeda, en 415.--I. Traduction des vingt-six homélies de saint Jean Chrysostome, dans le tome VII de ce docteur et autres.
 
 
-[0028] {#pl.218.0028}
+[28] {#pl.218.28}
 6. Variantes sur l' histoire ecclésiastique de Rufin.--7. Citations de l' Ecriture sainte.--8. Table des matières et des sentences du même.
 
 ### TOMES XXII--XXX. Prix: 60 fr. --1845.
@@ -400,7 +399,7 @@ S. JEROME (suite).--11. Préface sur ce volume.--II. Opuscules, vie de saint Pau
 ### TOME XXIV, comprenant 964 col. (Edit. Vall., t. IV.)
 
 
-[0029] {#pl.218.0029}
+[29] {#pl.218.29}
 TOME XXIV, comprenant 964 col. (Edit. Vall., t. IV.)
 S. JEROME (suite).--XXII. Commentaires sur le prophète Isaïe, en dix-huit livres, avec préface et notes.--XXIII. Commentaires sur le prophète Jérémie, en six livres.--XXIV. Traduction des neuf homélies d' Origène sur les visions d' Isaïe, avec préface et notes.-- Appendice. --[XVII.] Petit abrégé de quelques chapitres d' Isaïe.--19. Index du volume.
 
@@ -419,7 +418,7 @@ S. JEROME (suite).--Trois Chroniques 9 .--XLVI. Celle d' Eusèbe, traduite par s
 ### TOME XXVIII, comprenant 1456 col. (Edit. Val., t. IX.)
 
 
-[0030] {#pl.218.0030}
+[30] {#pl.218.30}
 TOME XXVIII, comprenant 1456 col. (Edit. Val., t. IX.)
 S. JEROME (suite).--29. Préface des éditeurs. --30. Dédicace à Innocent XII par les Bénédictins. --31. Prolégomènes sur la divine Bibliothèque, ou traduction des livres de la Bible; de l' époque de cette traduction; du canon de la vérité hébraïque ou texte hébreu; des titres et chapitres de la Bible; éloge de quelques hommes illustres qui ont aidé les éditeurs dans la publication de la divine Bibliothèque, parmi lesquels Bossuet.--32. Témoignages des anciens.--33. Analyse de la Bibliothèque, d' après une lettre de saint Jérôme.--La divine Bibliothèque divisée en trois parties.-- Première partie. Premier ordre: celui de la foi. --XLVIII. Préface sur le Pentatenque avec nombreuses notes et remarques. La Genèse, l' Exode, le Lévitique, les Nombres et le Deutéronome--Deuxième ordre: celui des prophètes. --XLIX. Josué, les Juges, Ruth, Samuel, les Rois, Isaïe, Jérémie, Ezéchiel, avec la forme du vers ou du rhythme, ligne par ligne; les douze petits prophètes: Osée, Joel, Amos, Abdias, Jonas, Michée, Nahum, Habacuc, Sophronie, Aggée, Zacharie et Malachie.--Troisième ordre: les hagiographes. --I. Job, les Psaumes, les Proverbes, l' Ecclésiaste, le Cantique des cantiques, Daniel, les Paralipomènes ou Paroles des jours, Esdras, Esther, le tout avec préfaces de saint Jérôme, et nombreuses notes.-- Appendice. --[XXII] Une partie des psaumes deux et quarante-quatre, offrant, d' après un ancien manuscrit, la lecture de l' hebreu en lettres latines, en face duquel les éditeurs ont mis l' hébreu avec la lecture des massorètes, qui en diffère beaucoup.
 
@@ -437,7 +436,7 @@ CCVIII. S. MAXIME de Turin.--I. Lettre à un malade, la 4e.--II. Sur l' homme pa
 CCIX. S. FAUSTE de Riez.--I. De la science de la loi divine, lettre 7e.--II. De la résurrection du Sauveur, lettre 24e.--III. Sur la mort d' une jeune fille, lettre 40e.--IV. Sur les injures, lettre 41e.
 
 
-[0031] {#pl.218.0031}
+[31] {#pl.218.31}
 CCX. FULBERT de Chartres.--I. Lettre sur l' Assomption de la Vierge, la 10e.
 CCXI. PAUL, prêtre de Pannonie.--I. Sur les qualités que l' on attribue à Dieu dans les Ecritures, lettre 14e.
 CCXII. GREGOIRE le Bétique ou Espagnol.--I. Explication du Symbole, lettre 16e.
@@ -465,7 +464,7 @@ TOME XXXI, comprenant 1308 col. Prix: 8 fr. --1846.
 CCXXX. DEXTER, Flavius Lucius, de Barcelone, vivant vers l' an 430.--1. Dédicace de ses oeuvrres au cardinal Gabriel d' Estrée, par le P. Bivar; réponse du cardinal et de Wading. --2. Vie de Dexter, d' après ses ouvrages et les historiens, par le même.--3. Témoignage des anciens sur Dexter.--4. Défense de sa Chronique.--I. Chronique de différentes histoires 10 avec les commentaires de Bivarius, où sont compris tous les faits qui se sont passés depuis la naissance de Jésus-Christ jusqu' en 430. Dans les nombreux commentaires, il y a des pièces curieuses tirées des anciens bréviaires espagnols, celui de saint Isidore, de Tolède, du gothique et du mosarabique.-- Appendice. --[I.] Sur la prophétie de Daniel concernant les quatre animaux.--5. Seconde apologie de Dexter contre les objections de Pennoti, chanoine de Latran, dans son Histoire tripartite de l' ordre des clercs réguliers.
 
 
-[0032] {#pl.218.0032}
+[32] {#pl.218.32}
 CCXXXI. PAUL OROSE, prêtre espagnol, né vers l' an 390, mort vers l' an 420. Ses Oeuvres d' après l' édition d' Havercamp, de Leyde, 1738.--1. Dédicace au roi de Norwége--2. Préface.--3. Préfaces et dédicaces des diverses éditions.--4. Notice sur Orose, par Gallandus. --5. Fac-simile du manuscrit.--I. Les Histoires, en sept livres, depuis le commencement du monde jusqu' à l' an 1168 de la fondation de Rome, 405 de notre ère, avec les nombreuses et savantes notes d' Havercamp, et les médailles dont il a enrichi son édition. Ces médailles, très-bien exécutées, sont au nombre de deux cent soixante-sept, et forment un véritable cours de numismatique pour cette époque.--II. Livre apologétique contre Pélage, sur la liberté de la volonté--III. Lettre consultative à saint Augustin sur l' erreur des Priscillianistes et des origénistes, tirée de Gallandus, avec ses notes.
 CCXXXII. LEPORIUS, moine et prètre en 426, entrainé quelque temps dans les erreurs de Pélage et de Nestorius, ramené à la vérité par saint Augustin. Il a laissé une belle rétractation de ses erreurs, intitulée:--I. Libelle de correction ou de satisfaction, contenant la confession de la foi catholique sur le mystère de l' Incarnation de Jésus-Christ, avec la réprobation de l' ancienne erreur, adressée aux évêques des Gaules, avec les prolégomènes et notes de Gallandus. --1. Lettres des évêques d' Afrique, Aurèle, Augustin, Florentius et Secundinus, aux évêques des Gaules Proculus et Cysinnius, en leur envoyant la lettre de Leporius.
 CCXXXIII. EVODIUS, évêque d' Uzala.--I. Livre de la foi contre les Manichéens, dans le tome XLII de saint Augustin.--1. Noms de vingt Pères ou écrivains qui ont vécu du temps de saint Augustin, et qui ont été en commerce de lettres avec lui. Ce sont: Nébridius, Maxime de Madaure, Nectarius, Sévérus, Dioscorus, Consentius, Volusianus, Marcellinus, Macédonius, Hilaire de Syracuse, Evodius, Timasius, Hésychius, Valentinus, Quodvultdeus, Prosper, Darius, Longinianus, Pascentius, Audax; dont on trouvera les Lettres avec celles de saint Augustin dans le t. XXXIII de la Patrologie, et IIe des Oeuvres de ce Père.
@@ -480,7 +479,7 @@ TOME XXXII, comprenant 1504 col. (Edit. bénéd., t. I.)
 --1. Dédicace de l' ouvrage à Louis XIV.--2. Préface générale sur toutes les Oeuvres.--3. Préface sur les appendices. --4. Vie de saint Augustin, par Possidonius. --5. Vie de saint Augustin, composée. d' après ses ouvrages.--I. Les Rétractations, en deux livres.--II. Les Confessions, en treize livres.--III. Les Soliloques, en deux livres, qui dans l' édition bénédictine étaient après ceux de l' ordre, plus bas, au no VI.--IV. Contre les académiciens, en trois livres.--V. De la vie humaine.--VI. De l' ordre, en deux livres.--VII. De l' immortalité de l' âme.--VIII. De la quantité de l' âme.--IX. De la musique, en six livres.--X. Du maître.--XI. Du libre arbitre, en trois livres.--XII. Des moeurs de l' Eglise catholique et des moeurs des manichéens, en deux livres.--XIII. Règle pour des serviteurs de Dieu.--Il y avait, en outre, dans l' édition bénédictine le livre de la Genèse contre les manichéens, et celui de la vraie religion, lesquels ont été portés au tome XXXIV. (Edit. bénéd., tome III.)
 
 
-[0033] {#pl.218.0033}
+[33] {#pl.218.33}
 Appendice. Ecrits attribués faussement à saint Augustin. --[I.] De la grammaire.--[II.] Principes de la dialectique; par un auteur nommé aussi Augustin. --[III.] Les dix catégories.--[IV.] Principes de rhétorique.--[V.] Fragment de la règle donnée au clergé.--[VI.] Deuxième règle.--[VII.] De la vie monastique, adressé à sa soeur. Cet opuscule est d' Aelredus, abbé du monastère de Rhievallum, en Angleterre.--6. Table des matières.
 
 ### TOME XXXIII, comprenant 1176 col. --(Edit. bénéd., t. II.)
@@ -499,7 +498,7 @@ Appendice. Ecrits supposés. --[IX.] Les trois livres des choses admirables de l
 TOMES XXXVI-XXXVII, comprenant 1968 col. (Edit. bénéd., t. IV.)
 
 
-[0034] {#pl.218.0034}
+[34] {#pl.218.34}
 S. AUGUSTIN (suite). Première partie (tom. XXXVI) .--11. Préface.--12 Variantes des psaumes qui se trouvent dans les différents psautiers édités ou manuscrits.--XXXV. Narrations sur les psaumes depuis le premier jusqu' au soixante et dix-neuvième inclusivement.
 Deuxième partie (tom. XXXVII) .--XXXVI. Narrations sur les psaumes, depuis le quatre vingtième jusqu' au dernier, cent cinquantième, inclusivement.
 
@@ -516,7 +515,7 @@ Appendice. Ecrits attribués à saint Augustin. --[XXXI.] Le livre des vingt et 
 ### TOME XLI, comprenant 872 col. (Ed. bénéd., t. VII.)
 
 
-[0035] {#pl.218.0035}
+[35] {#pl.218.35}
 TOME XLI, comprenant 872 col. (Ed. bénéd., t. VII.)
 S. AUGUSTIN (suite).--LXX. Les vingt-deux livres de la Cité de Dieu.
 Appendice. --[LXVI.] Quelques écrits qui tous ont rapport à la découverte du corps de saint Etienne.--[LXVII.] Lettre d' Avitus à Palchonius, sur les reliques de saint Etienne, et sur la lettre de Lucien qu' il a traduite du grec en latin.--[LXVIII.] Lettre de Lucien, prêtre de Capharmagala, près de Jérusalem, à toute l' Eglise et aux Chrétiens de tout l' univers, sur la révélation du lieu où était le corps de saint Etienne.--[LXIX.] Lettre d' Anastase à Landuleus sur la relation de la translation de saint Etienne, martyr.--[LXX.] Relation sur une autre découverte et translation du corps de saint Etienne à Byzance.--[LXXI.] Lettre de Sévère, évêque, à toute l' Eglise, sur les miracles opérés dans l' île de Minorque par les reliques de saint Etienne.--[LXXII.] Livres à Evodius, évêque d' Uzal, sur les miracles de saint Etienne.--15. Table.
@@ -530,7 +529,7 @@ Appendice. --[LXXIII.] Traité contre les cinq hérésies.--[LXXIV.] Discours co
 TOME XLIII, comprenant 844 col. (Edit. bénéd., t. IX.)
 
 
-[0036] {#pl.218.0036}
+[36] {#pl.218.36}
 S. AUGUSTIN (suite).--LXXXIX. Psaume contre les partisans de Donat.--XC. Contre l' épître de Parmenian, en trois livres.--XCI. Du baptême, contre les Donatistes, en sept livres.--XCII. Contre les lettres de Petilian, en trois livres.--XCIII. Lettre aux Catholiques contre les Donatistes, sur l' unité de l' Eglise.--XCIV. Contre Cresconius, grammairien donatiste, en quatre livres.--XCV. De l' unique baptême, contre Petilian.--XCVI. Abrégé de la conférence avec les Donatistes.--XCVII. Après la conférence, conseils adressés aux Donatistes.--XCVIII. Discours au peuple de l' Eglise de Césarée, prononcé en présence d' Eméritus, leur évêque.--XCIX. De ce qui s' est passé avec Eméritus.--C. Contre Gaudentius, évêque des donatistes, en deux livres.--CI. Discours à l' occasion du sous-diacre Rusticianus, rebaptisé par les Donatistes et ordonné diacre.
 Appendice. --[LXXXV.] Contre Fulgence le Donatiste.--[LXXXVI.] Différentes pièces historiques ayant rapport à l' histoire des Donatistes.
 
@@ -550,14 +549,14 @@ S. AUGUSTIN (suite).-- Supplément à toutes les éditions des oeuvres de saint 
 ### TOME XLVIII, comprenant 1252 col. Prix: 7 fr. --1846.
 
 
-[0037] {#pl.218.0037}
+[37] {#pl.218.37}
 TOME XLVIII, comprenant 1252 col. Prix: 7 fr. --1846.
 CCXXXV. MARIUS MERCATOR, ami de saint Augustin, écrivant de 408 à 450; d' après l' édition du P. Garnier, Jésuite, mais avec les notes et les variantes des éditions de Baluze et de Gallandus. --1. Préface générale du P. Garnier sur tous les ouvrages de Mercator. --2. Préface de Baluze. --3. Notice littéraire, par Schoeneman. Oeuvres de Mercator.--Première partie, contenant les écrits qui ont rapport à l' hérésie de Pélage ou plutôt de Célestius.--I. Commentaire contre Célestius offert à l' empereur (Théodose le Jeune), avec nombreux commentaires.--II. Le livre des annotations sur les paroles de Julien.-- Traduction de divers écrits grecs. --III. Traduction des trois lettres de Nestorius.--IV. Traduction du traité du même auteur contre l' hérésie de Pélage ou de Célestius.--V. Traduction et réfutation du symbole de Theodore de Mopsueste.--Premier appendice. --[I.] Lettre du pape Anastase à Jean de Jérusalem sur Rufin.--[II.] Profession de foi contenant douze anathèmes faite par un certain Rufin.--Deuxième appendice. --[III] Les sept dissertations suivantes sur l' hérésie de Pélage: Sur les auteurs et défenseurs de l' hérésie de Pélage; Sur les synodes qui ont eu lieu à cette occasion du vivant de saint Augustin; Sur les constitutions des empereurs à l' occasion de cette hérésie, de l' an 418 à l' an 430; Des souscriptions exigées de la part des hérétiques; Des professions de foi composées par les hérétiques, Theodore de Mopsueste, Rufin, Pélage, Célestius, Julien d' Eclana; Des écrits composes contre Pélage, avant la mort de saint Augustin; De l' origine et de l' accroissement du pélagianisme.--[IV.] Dernière partie, contenant les ouvrages ayant rapport à l' hérésie nestorienne.--4. Préface historique contenant ce qui s' est passé pendant les années 427-433.--VI. Traduction de quinze discours de l' impie Nestorius, avec préface de Mercator et notes du P. Garnier. --VII. Traduction de trois lettres de Nestorius à saint Cyrille, et de quatre lettres de ce dernier.--VIII. Lettre de Mercator sur l' hérésie nestorienne.--5. Extraits des ouvrages de Nestorius; traduction de l' extrait de ces ouvrages présentée au concile d' Ephèse, par Pierre. --6. Traduction d' autres extraits faits par saint Cyrille d' Alexandrie. --7. Les douze chapitres des blasphèmes de Nestorius, avec la réfutation de Mercator.--IX. Traduction de l' apologie écrite par saint Cyrille, pour les douze chapitres contre les évêques, dont André de Samosate avait rédigé les objections.--X. Traduction de l' apologie du même contre Théodoret.--XI. Traduction des scholies du même sur l' incarnation de l' unique (Fils de Dieu).--XII. Extraits faits par Mercator des livres de Théodore de Mopsueste, Théodoret de Cyre et d' Euthérius de Tyane, Nestoriens.--8. Dissertation du P. Garnier sur l' hérésie et les ouvrages de Nestorius.--9. Autre dissertation sur les synodes assemblés contre le nestorianisme.--10 Index divers.
 
 ### TOMES XLIX-L, Prix: 14 fr. --1846.
 
 
-[0038] {#pl.218.0038}
+[38] {#pl.218.38}
 TOMES XLIX-L, Prix: 14 fr. --1846.
 CCXXXVI. JEAN CASSIEN, né vers l' an 350 ou 60, en Scythie ou plutôt en Provence dans les Gaules, mort en 440.
 
@@ -578,7 +577,7 @@ CCXLIII. S. VINCENT de Lérins, Gaulois, moine dans le célèbre monastère de L
 CCXLIV. S. EUCHER, évêque de Lyon, mort en 430.--1. Notice de Schoeneman. --2. Préface du P. Schott, Jésuite, extraite de son édition.--3. Lettre d' Alex. Brassicanus sur saint Eucher.--I. Lettre ou libelle sur la louange du désert, adressée au prêtre Hilaire de Lérins.--II. Lettre d' exhortation sur le mépris du monde et de a philosophie du siècle, adressée à Valérianus son parent.--III. Le livre des formules pour l' intelligence des choses intellectuelles, adressé à Uranius.--IV. Les instructions, en deux livres.--V. La passion des martyrs d' Agaune, saint Maurice et ses compagnons, extraite de dom Ruinart, avec un avertissement de celui-ci.--VI. Homélies, au nombre de treize.--VII. Exhortation aux moines.--VIII. Abrégé des ouvrages de Cassien, en deux livres.-- Appendice, contenant des écrits douteux.--[I.] Commentaires sur la Genèse, en trois livres.--[II.] Commentaires sur les livres des Rois, en quatre livres.--[III.] Sentence ou Exhortation aux moines.--[IV.] Avertissement aux vierges.--[V.] Une lettre.
 
 
-[0039] {#pl.218.0039}
+[39] {#pl.218.39}
 CCXLV. S. HILAIRE, évêque d' Arles, de 426 à 449.--1. Notice de Schoeneman. --2. Sa vie, écrite par un de ses disciples, avec les notes des frères Ballerini. --3. Son épitaphe dans l' église Saint-Honorat, à Arles.--4. Avertissement sur ses ouvrages.--I. Discours sur la vie de saint Honorat, évêque d' Arles.--II. Lettres à saint Eucher de Lyon.-- Ouvrages douteux. --[I.] Discours sur le miracle de saint Génésius, martyr d' Arles, tiré de Surius. --[II.] Vers sur le martyre des Machabées.--[III.] Vers sur la Genèse ou la création.
 CCXLVI. PASCHASINUS, évêque de Lilybée, en 450, envoyé par saint Léon au concile de Chalcédoine, en 451.--1. Notice, par Schoeneman. --I. Une lettre; voir dans celles de saint Léon, dans le t. LIV.
 CCXLVII. S. ANNAEUS SYLVIUS, évêque d' Octodure (ou Martignac dans le Valay), vers l' an 450.--1. Notice par Schoeneman. --I. Un calendrier qui se trouve déjà dans le t. XIII.
@@ -591,7 +590,7 @@ CCXLIX. S. PROSPER, d' Aquitaine, disciple de saint Augustin, protonotaire du pa
 CCL.--IDACE, évêque de Chiaves, Aquae Flaviae, en Espagne, en 388, mort en 471.--I. Sa chronique, d' après Galland, depuis l' an 1er de Théodose jusqu' à l' an 8 de Léon.--II. Description des consuls depuis leur origine jusqu' à l' an 468 de notre ère.
 
 
-[0040] {#pl.218.0040}
+[40] {#pl.218.40}
 CCLI. MARCELLIN, comte, vivant vers le milieu du sixième siècle.--I. Sa chronique, d' après l' édition de Galland, s' étendant de l' an 379 de Jésus-Christ jusqu' à l' an 566.
 5. Table générale de saint Prosper.
 
@@ -610,7 +609,7 @@ CCLVIII. MAMERTUS CLAUDIANUS, prêtre de Vienne, en 470.--1. Prolégomènes, par
 CCLIX. S. PATRICE, apôtre de l' Irlande, né en 371, mort en 493, âgé de cent vingt-deux ans.--1. Prolégomènes, par Gallandus. --2. Notice littéraire, par Schoeneman. --I. Sa confession, c' est-à-dire détail sur sa vie et sa prédication.--II. Lettre à Caroticus roi, ou plutôt à ses sujets.--III. Synode qu' il assembla, composé de trente et un canons.--IV. Autres canons au nombre de neuf.--V. Synode des évêques Patrice, Auxilius et Isserinus.--VI. Trois autres canons.--VII. Quelques proverbes.--VIII.--La charte de saint Patrice.--IX. Des trois habitations: le ciel, le monde et l' enfer.--X. Livre des douze abus du siècle, inséré dans le t. IV, col. 869,--3. Hymne alphabétique à la louange de saint Patrice encore vivant, attribué à son neveu, l' évêque Secundinus.
 
 
-[0041] {#pl.218.0041}
+[41] {#pl.218.41}
 Appendice au t. LIII, contenant quelques auteurs d' une moindre importance, ayant vécu de l' an 426 à l' an 460, savoir:
 CCLX. CAPREOLUS, évêque de Carthage, de 422 à 432.--1. Prolégomènes de Gallandus. --I. Trois lettres, la première grecque-latine, au concile d' Ephèse contre Nestorius; la deuxième des Espagnols Vitalis et Constantius à Capréolus; la troisième, la réponse de ce dernier.
 CCLXI. URANIUS, prêtre, en 432, disciple de saint Paulin de Nole.--I. Lettre sur la mort de saint Paulin, d' après Surius, avec notes.
@@ -638,7 +637,7 @@ CCLXXIII. THEODORET, évêque de Cyre.--I. Lettre à saint Léon, la 52e.
 CCLXXIV. ANATOLIUS, évêque de Constantinople.--I. Lettres à saint Léon sur son ordination, les 53e, 101e et 132e.
 
 
-[0042] {#pl.218.0042}
+[42] {#pl.218.42}
 CCLXXV. VALENTINIEN.--I. Lettre à Théodose, la 55e.
 CCLXXVI. PLACIDIE, impératrice.--I. Lettres à Théodose et à Pulchérie, les 56e et 58e.
 CCLXXVII. EUDOXIE.--I. Lettre à Théodose, la 57e.
@@ -663,7 +662,7 @@ S. LEON (suite). Ce tome contient l' ancienne collection des canons, et comme le
 ### TOME LVII, comprenant 983 col. Prix: 7 fr. --1847.
 
 
-[0043] {#pl.218.0043}
+[43] {#pl.218.43}
 TOME LVII, comprenant 983 col. Prix: 7 fr. --1847.
 CCLXXXVII. S. MAXIME, évêque de Turin, vers l' an 465, d' après l' édition publiée en 1784 par ordre du pape Pie VI.--1. Dédicace de Pie VI à Victor-Amédée, roi de Sardaigne.--2. Préface sur les sources de cette édition et la doctrine de Maxime.--3. Sa vie, d' après ses ouvrages.--4. Témoignages des anciens.--5. Notice, par Schoeneman. --6. Quatre pages de fac-simile des manuscrits.--I. Homélies, au nombre de cent dix-huit, divisées en trois classes, avec notes et préfaces.--II. Sermons, au nombre de cent seize, divisés aussi en trois classes.--7. Préface sur les traités suivants.--III. Traités sur le baptême, au nombre de trois.--IV. Contre les païens.--V. Contre les Juifs.--VI. Expositions sur les chapitres des Evangiles, au nombre de vingt-trois, c' est-à-dire explication de quelques textes des Evangiles, avec préface.-- Appendice. --[I.] Trente et un sermons et quatre homélies--[II.] Lettre à un ami malade, attribuée aussi à Tertullien. --[III.] Sur l' homme parfait, attribuée aussi à saint Jérôme. --8. Deux tables de matières, l' une sur le texte, l' autre sur l' appendice.
 
@@ -680,7 +679,7 @@ CCXCV. CEREALIS, évêque de Castellum, en Afrique, en 485.--1. Notice par Genna
 CCXCVI. S. EUGENE, évêque de Carthage, en 485.--1. Notice, par Cave. --I. Profession de foi des évêques catholiques d' Afrique, présentée à Huneric.--II. Lettres à ses concitoyens pour les engager à conserver la foi catholique, extraites de Grégoire de Tours.
 
 
-[0044] {#pl.218.0044}
+[44] {#pl.218.44}
 CCXCVII.--S. FAUSTUS, évêque de Riez, en 485.--1. Notices de Bellarmin et de Canisius. --2. Notes critiques de Basnage sur la doctrine de Faustus.--I. De la grâce de Dieu et du libre arbitre, en deux livres.--II. Ses lettres, au nombre de dix-neuf.--III. Ses discours, au nombre de huit.--[I]. Discours attribués à Faustus, et qui se trouvent dans le tome XXX.
 CCXCVIII. S. FELIX III, ou II, 49e pape, de mars 483 à février 492.--1. Notices, par Cave et par Anastase. --I. Lettres, au nombre de quinze, plus quelques autres tirées de Maffei. --II. Les décrets, extraits de Gratien. --2. Un abrégé des gestes d' Acacius ou des eutychiens, par Sirmond, et quelques autres monuments concernant cette question.
 CCXCIX. GENNADIUS, prêtre de Marseille, en 492.--1. Notice, par Cave. --2. Témoignages des anciens.--I. Le livre des dogmes ecclésiastiques, suivi des commentaires de Elmenhorstius. --II. Le livre des écrivains ecclésiastiques, d' après l' édition de Fabricius, avec abondantes notes, précédé des éclaircissements suivants:--3. Témoignages des anciens--4. La préface de Suffridus Petrius. --5. Une notice d' Alard Gazeus. --6. Table chronologique de la persécution des Vandales, de 406 à 535.
@@ -703,7 +702,7 @@ CCCVI. AURELIUS PRUDENTIUS, poëte chrétien, mort en 405. Ses Oeuvres, d' aprè
 TOME LX, comprenant 1104 col. Prix: 7 fr. --1847.
 
 
-[0045] {#pl.218.0045}
+[45] {#pl.218.45}
 AUR. PRUDENTIUS (suite).--V. La Psychomachie, ou combat de l' âme.--VI. Le Dittochaeum ou double nourriture, c' est-à-dire histoires de l' Ancien et du Nouveau Testament.--VII. Contre Symmaque, qui voulait relever le paganisme.--VIII. Le Péristéphanon, ou le livre des couronnes, ou hymnes en l' honneur des martyrs.--IX. Epilogue.--L' éditeur a joint à ce tome: 1o vingt-six gravures représentant les différents supplices infligés aux martyrs, ainsi que les instruments de leurs supplices, trouvés dans les catacombes; 2o une médaille de Jésus-Christ avec l' inscription Anastasis, ou résurrection; 3o un chalybs ou collier de fer avec pointes; 4o une médaille sur l' église de Saint-Laurent; 5o six autres médailles.
 CCCVII. DRACONTIUS, poëte chrétien, mort en 640, d' après l' édition d' Arevalo. --1. Préface et prolégomènes d' Arevalo. --I. Chant ou poëme sur Dieu, en trois livres, avec variantes et commentaires.--II. Satisfaction ou supplique adressée pendant qu' il était dans les fers à Guntharius, roi des Vandales.--2. Indices très-étendus sur Prudence et Dracontius.
 
@@ -729,7 +728,7 @@ TOME LXII, comprenant 1200 col. Prix: 7 fr. --1847.
 CCCXVIII. PASCHASIUS, diacre de l' Eglise romaine, mort en 512.--1. Notice, extraite de Cave. --I. De l' Esprit-Saint, en deux livres.--II. Lettre à Eugyppius.
 
 
-[0046] {#pl.218.0046}
+[46] {#pl.218.46}
 CCCXIX. SYMMAQUE, 52e pape de 498 à 514.--1. Notice, par Anastase. --2. Autre notice, par un schismatique.--I. Lettres, au nombre de douze.--II. Décrets, extraits de Gratien. --III. Diverses lettres qui lui sont adressées.--IV. Décret porté pour abroger la loi d' Odoacre comme opposée à la liberté de l' élection pontificale.
 CCCXX. PIERRE le diacre, vers 513.--1. Notice, extraite de Gallandus. --I. Sur l' incarnation et la grâce de N.-S. J.-C., livre adressé à Fulgence et aux évêques d' Afrique par Pierre et les autres, qui furent envoyés par les Grecs à Rome pour la cause de la foi.
 CCCXXI. VIGILE, évêque de Tapse, en 518.--1. Notice, par Cave. --I. Contre Eutychès, en cinq livres.--II. Dialogue contre les Ariens, en deux livres.--III. Autre dialogue contre les Ariens, les Sabelliens, etc., en trois livres.--IV. De la Trinité, en douze livres, qu' il publia sous le nom de saint Athanase.--V. de l' unité de la Trinité, contre Félicien, Arien.--VI. Contre Varimadus, en trois livres, qu' il publia sous le nom d' Idacius Clarus.--VII. Contre Palladius, Arien, en deux livres.--VIII. Traité de la foi de Nicée, contre les Ariens.--2. Défense des ouvrages de Vigile, par le P. Chifflet. --3. Notes sur ses ouvrages, par le même.--4. Médailles représentant la Trinité arienne à trois têtes.
@@ -748,7 +747,7 @@ CCCXXVIII. BOECE, Amicius Manlius Severinus, né en 475, mort en 525.--1. Préfa
 TOME LXIV, comprenant 1624 col. Prix: 10 fr. --1847.
 
 
-[0047] {#pl.218.0047}
+[47] {#pl.218.47}
 BOECE (suite).--VI. Dialogues sur Porphyre, traduits par Victorin, en cinq livres 12 .--VII. Commentaire sur Porphyre, traduit par lui-même, en cinq livres.--VIII. Sur les catégories d' Aristote, en quatre livres. C' est encore une langue nouvelle introduite dans les esprits chrétiens. Voici les titres de ces nullités: Des équivoques, Des univoques, Des démonstratifs, De la substance, De la quantité, Des relatifs, De la qualité, Du faire et du souffrir, De la situation et de la position, De l' où et du quand, De l' avoir, Des opposés, Des modes du premier, Des modes de l' ensemble, Des espèces, Du mouvement, Des modes de l' avoir 13 .--IX. Sur les livres de l' interprétation d' Aristote, en deux livres et en deux éditions.--X. Traduction des deux livres des premières analytiques d' Aristote.--XI. Traduction des deux livres des analytiques postérieures.--XII. Introduction aux syllogismes catégoriques.--XIII. Du syllogisme catégorique. en deux livres.--XIV. Du syllogisme hypothétique, en deux livres.--XV. Traité de la division.--XVI. Traité de la définition.--XVII. Traduction des huit livres des topiques d' Aristote.--XVIII. Traduction des deux livres des arguments sophistiques d' Aristote.--XIX. Commentaire sur les topiques de Cicéron, en six livres.--XX. Des différences topiques, en quatre livres.--XXI. Spéculation sur la parenté ou le lien de la rhétorique.--XXII. Distinction des lieux rhétoriques.-- Appendice. --[I.] De la discipline des étudiants.--[II.] Commentaire sur le troisième livre de la consolation philosophique, oublié au tome précédent.-- Deuxième partie. Oeuvres théologiques. --XXIII. Comment la Trinité est un Dieu et non trois dieux, avec les commentaires de Gilbert de la Porrée. --XXIV. Si le Père, le Fils et l' Esprit-Saint peuvent être qualifiés quant à la substance, id. --XXV. Comment les substances, en ce qu' elles sont, sont bonnes, quoiqu' il n' y ait pas de bons substantiels, id. --XXVI. Courte exposition de la foi chrétienne.--XXVII. Traité de la personne et des deux natures contre Eutychès et Nestorius, id. --11. Histoire de Boëce, en français, par l' abbé Gervaise, prévôt de Suèvre, en l' église de Tours, éditée en 1717, en deux volumes; avec une analyse de tous ses ouvrages.--12. Tables des matières.
 CCCXXIX. GILBERT DE LA PORRÉE, évêque de Poitiers, en 1141, condamné au concile d' Auxerre en 1147, de Paris en 1147, et de Reims en 1148. Voir les nos XXIII, XXIV, XXV et XXVII du précédent article.
 
@@ -762,7 +761,7 @@ CCCXXXIV. S. ELEUTHERIUS, évêque de Tournai, en 487.--1. Sa Vie, par Guibert, 
 CCCXXXV. S. FULGENCE, évêque de Ruspe en Afrique, en 533, d' après l' édition de Desprez. --1. Prolégomènes.--2. Sa vie, par Fulgentius Ferrandus, un de ses disciples.--I. Trois livres adressés à Monimus: le premier sur la prédestination; le deuxième sur le sacrifice et l' Esprit-Saint; le troisième sur l' explication de ces paroles: Le Verbe était en Dieu. --II. Réponse à dix objections des Ariens.--III. Trois livres, adressés à Trasimonde, roi des Lombards.--IV. Ses lettres, au nombre de dix-huit.--V. De la Trinité.--VI. Contre le discours de Fastidiosus, Arien.--VII. De la rémission des péchés, en deux livres.--VIII. De l' incarnation du Fils de Dieu, et du créateur des viis animaux.--IX. De la vérité de la prédestination et de la grâce de Dieu, en trois livres.--X. De la foi, ou de la règle de la véritable foi.--XI. Défense de la foi catholique, contre Pinta, évêque arien.--XII. Dix discours.--XIII. Instruments de la foi catholique, tirés des livres de saint Fulgence, contre les faux actes que l' hérétique Fabianus a inventés contre lui.--XIV. Deux extraits contre les Grecs.--XV. Deux discours inédits.-- Appendice. --[I.] Le livre de la prédestination et de la grâce.--[II.] Quatre-vingts discours.--3. Liste des manuscrits qui ont servi à cette édition de saint Fulgence.--Parmi les lettres de saint Fulgence, il y en a de Victor, qui lui envoie le discours de l' Arien Fastidiosus pour qu' il le réfute, de Scarila, des évêques d' Afrique, et de plus le livre de Pierre le diacre.
 
 
-[0048] {#pl.218.0048}
+[48] {#pl.218.48}
 CCCXXXVI. FERRAND, le diacre, vivant vers l' an 533.--I. Lettre à Eugyppius, sur l' essence de la Trinité et les deux natures de Jésus-Christ.--II. Deux lettres parmi celles de saint Fulgence.
 CCCXXXVII, S. REMI. archevêque de Reims, mort en 333.--I. Notice, par Gallandus. --I. Quatre lettres.--II. Son testament.--III. Vers inscrits sur un ciboire.--IV. Epitaphe du roi Clovis.
 CCCXXXVIII. MARCELIN, le comte, mort en 334.--I. Sa chronique, déjà insérée dans le tome LI.
@@ -782,7 +781,7 @@ CCCXLVII. TARRATA ou TARNADA, ville des Alpes ou du Viennois.--I. Règle pour le
 CCCXLVIII. S. COLUMBAN, patriarche des Ecossais, en 540.--I. Règle dite d' un certain père, selon toute probabilité, de lui.--II. Autre Règle.
 
 
-[0049] {#pl.218.0049}
+[49] {#pl.218.49}
 CCCXLIX. ANONYME.--I. Ancien ordo romain, pour l' usage des monastères.--1. Index très-étendu.
 
 ### TOME LXVII, comprenant 1296 col. Prix: 7 fr. --1848.
@@ -798,7 +797,7 @@ CCCLVII. S. CESAIRE, évêque d' Arles, en 542.--1. Notice, par Gallandus. --2. 
 CCCLVIII. ORANGE.--I. Deuxième concile, célébré en 529, sur la grâce et le libre arbitre.
 
 
-[0050] {#pl.218.0050}
+[50] {#pl.218.50}
 CCCLIX. RUSTICUS, diacre de l' Eglise romaine en 549.--1. Notice, par Gallandus. --I. Dispute contre les Acéphales.
 CCCLX. CARPENTRAS.--I. Concile célébré en 527, et présidé par Césaire.
 
@@ -825,7 +824,7 @@ CCCLXXV. PELAGE Ier, 61e pape, de 555 à 560.--1. Notice, par Anastase. --I. Let
 CCCLXXVI. CASSIODORUS Magnus Aurel. Senator, abbé de Vivaria, ses Oeuvres, édition de dom Garet --1. Dédicace à Michel Letellier.--2. Préface de dom Garet.--3. Vie de Cassiodore.--4. Dissertation sur la vie monastique de Cassiodore.--5. Quelques raisons de Baronius pour prouver que Cassiodore n' a pas été moine Bénédictin.--6. Témoignages des anciens.--I. Différentes lettres, en douze livres.--II. Histoire ecclésiastique, dite Histoire tripartite, extraite des trois auteurs grecs Sozomène, Socrate et Théodoret, traduite par Epiphane le Scholastique, et abrégée par Cassiodore, en douze livres.--III. Chronique, commençant par les rois d' Assyrie, jusqu' au consulat d' Euthacicus et Justin, en 510.--IV. Comput pascal.
 
 
-[0051] {#pl.218.0051}
+[51] {#pl.218.51}
 CCCLXXVII. JORNANDES, évêque de Ravenne, vers l' an 552.--I. De l' origine et des gestes des Gètes ou Goths.
 7. Tables des matières.
 
@@ -846,7 +845,7 @@ CCCLXXXII. S. GERM IN, évêque de Paris, en 576.--1. Notice d' après la Gallia
 CCCLXXXIII. LITURGIE GALLICANE, en trois livres édités par Mabillon. --1. préface sur la liturgie gallicane.--I. Trois missels gallicans: 1o le missel gothique; 2o le missel des Francs; 3o le missel gallican.--2. Recherches sur le cours gallican, c' est-à-dire sur l' origine et les progrès de l' office divin dans les Eglises des Gaules.-- Appendice. --[I.] Quelques preuves à l' appui des livres précédents.--3. Variantes de l' Ecriture sainte que l' on trouve dans les offices gallicans.--II. Le sacramentaire gallican, ou le livre des sacrements de l' église gallicane, publié par Muratori. --4. Préface de Muratori dont voici la division: la messe romaine quotidienne; leçons de l' Avent; leçons quotidiennes; leçons dominicales; bénédictions et exorcismes; jugement pénitentiel, ou règlement des pénitences à imposer; raison des offices ecclésiastiques; Symbole des apôtres; canon de l' Ecriture.
 
 
-[0052] {#pl.218.0052}
+[52] {#pl.218.52}
 CCCLXXXIV. ANTIPHONAIRE du monastère de Benchorus, édité par Muratori. --I. Hymnes et prose.--II. Origine des chants ecclésiastiques.--III. Ancien martyrologe gallican, d' après Martène. --IV. Calendrier gallican.--V. Anciennes litanies, avec avertissement de Mabillon.
 CCCLXXXV. S. DOMNOLUS, évêque du Mans, en 576.--1. Notice, par Bollandus. --2. Sa vie, par un prêtre du Mans contemporain.--3. Une autre vie.--I. Son testament.
 CCCLXXXVI. STE RADEGONDE, reine de France, en 587.--1. Sa vie, en deux livres, par Venance Fortunat, évêque de Poitiers.--I. Son testament ou lettre aux évêques assemblés au concile de Tours, suivi du décret des évêques.
@@ -872,7 +871,7 @@ CDIV. THEODORIC, roi des Goths, de 495 à 526.--I. Six ordonnances.
 CDV. CLOVIS, roi des Francs, de 481 à 511.--I. Ordonnance aux évêques après la guerre des Goths.
 
 
-[0053] {#pl.218.0053}
+[53] {#pl.218.53}
 CDVI. CHILDEBERT II, de 511 à 538.--I. Constitution pour abolir les restes de l' idolâtrie et célébrer chastement les fêtes.
 CDVII. CLOTAIRE, roi des Francs, de 511 à 561.--I. Une constitution générale.
 CDVIII. RECAREDE, roi des Visigoths, de 588 à 604.--I. Edit pour la confirmation du concile de Tolède.
@@ -911,7 +910,7 @@ CDXXX. C. MARIUS VICTORINUS.--I. Poëme sur les Machabées, mis dans le t. XLIX.
 CDXXXI. DAMASE (tom. XV) , pape.--I. Un poëme édité par MM. Miller et Aubenas, en 1845.--1. Dissertation historique sur les papes Damase et Laurent, ou preuves qu' ils étaient Espagnols, par Perezius Bayer, prêtre.--2. Inscription et monuments qui existent à Rome sur Damase.
 
 
-[0054] {#pl.218.0054}
+[54] {#pl.218.54}
 CDXXXII. SULPICE SEVERE (tom. XXVI) .--I. Pièces de vers, éditées par MM. Miller et Aubenas.
 CDXXXIII. IDATIUS (tom. LI) .--I. Sa chronique corrigée par le P. Matthieu Garzon, et éditée par M. de Ram de Louvain, avec nombreuses notes.
 CDXXXIV. S. SEVERIN, évêque et abbé (tom. XLII) .--I. Sa doctrine en quatre-vingt-une sentences.
@@ -944,7 +943,7 @@ S. GREGOIRE le Grand (suite).--19. Préface sur le livre des Sacrements.--20. Au
 ### TOME LXXIX, comprenant 1484 col. --1849.
 
 
-[0055] {#pl.218.0055}
+[55] {#pl.218.55}
 TOME LXXIX, comprenant 1484 col. --1849.
 S. GREGOIRE le Grand (suite).--XVI. Expositions diverses sur le premier livre des Rois, en six livres avec préface.--XVII. Exposition sur le Cantique des cantiques.--XVIII. Exposition sur les sept psaumes de la pénitence.--XIX. Concordance de quelques passages de l' Ecriture.--37. Table des matières à la fin du volume.
 CDXXXIX. S. PATERIUS, disciple de saint Grégoire au sixième siècle.--1. Préface sur sa vie et sur ses Oeuvres.--I. Exposition de la doctrine de l' Ancien et du Nouveau Testament d' après les ouvrages de saint Grégoire.
@@ -969,7 +968,7 @@ CDLI. S. WARNAHARIUS, prêtre de Langres, en 615.--I. Actes des martyrs Speusipp
 CDLII. S. COLOMBAN, abbé et confesseur en 615.--1. Notice, par Fabricius. --2. Prolégomènes, par Gallandus. --I. Règle monacale.--II. Sur la mesure des pénitences à imposer.--III. Instructions différentes, ou sermons au nombre de dix-sept.--IV. Lettres au nombre de six.--V. Lettres et opuscules en vers.--3. Notes de Goldast sur les écrits de saint Colomban.--VI. Quelques diplômes ayant rapport au saint.
 
 
-[0056] {#pl.218.0056}
+[56] {#pl.218.56}
 CDLIII. S. ALPHANUS, évêque de Bénévent, en 615.--I. Charte de renonciation aux droits de l' église Saint-Martin, avec notice par Ughelli.
 CDLIV. S. AILERANUS, abbé écossais, en 615.--I. Interprétation mystique des ancêtres de Notre-Seigneur Jésus-Christ, avec notice par Fabricius. --II. Explication morale de leurs noms.
 CDLV. ETHELBERT, roi des Angles, en 616.--I. Donations à diverses églises, avec notice par Fabricius. --II. Décret contre les ravisseurs des biens de Dieu et de l' Eglise.
@@ -994,7 +993,7 @@ CDLXXIII. S. BRAULIO, évêque de Saragosse, en 646.--1. Notice, par Antoine. --
 CDLXXIV. TAIO, évêque de Saragosse, en 646.--1. Notice, par Antoine. --I. Lettre.--II. Sentences ou traité de la religion, en cinq livres.-- Appendice. --[I.] Une vision de l' évêque Taion.
 
 
-[0057] {#pl.218.0057}
+[57] {#pl.218.57}
 Addenda. --1. Dissertation critique du P. Marcelin Molkenbuhr sur la question de savoir si Honorius a été condamné, en 680, par le sixième concile général.
 
 ### TOMES LXXXI-LXXXIV, Prix: 28 fr.
@@ -1021,7 +1020,7 @@ S. ISIDORE (suite).--[XXIV.] Collections de canons attribués à saint Isidore, 
 TOMES LXXXV-LXXXVI. Prix: 14 fr.
 
 
-[0058] {#pl.218.0058}
+[58] {#pl.218.58}
 CDLXXVI. LITURGIES MOZARABIQUES, longtemps usitées en Espagne.
 
 ### TOME LXXXV, comprenant 1064 col. --1850.
@@ -1052,7 +1051,7 @@ CDXCIX. S. DONATUS, évêque de Besançon, en 651.--1. Sa vie d' après l' Histo
 D. S. LANDERIC ou LANDRY, évêque de Paris, en 651.--1. Notice d' après la Gallia Christiana. --I. Charte par laquelle il accorde certaines immunités à l' abbaye de Saint-Denis.
 
 
-[0059] {#pl.218.0059}
+[59] {#pl.218.59}
 DI. S. SIGEBERT II, roi d' Austrasie, de 638 à 651.--1. Notice d' après les Bollandistes. --2. Autre vie, par Sigebert, moine de Gembloux.--3. Nouveau détails tirés de divers auteurs.--4. Prolégomènes à ses diplômes.--I. Deux lettres et quatre diplômes.-- Appendice. --[I.] Une charte de Grimoald.
 DII. S. LIVINUS, évêque et martyr, en 654.--Savie par Boniface, auteur contemporain.--I. Lettre en vers à Florbert, abbé de Ganda, sur l' épitaphe de saint Avon.
 DIII. S. EUGENE III, évêque de Tolède, en 657.--1. Notices de Gallandus et d' Antoine. --2. Autre vie.--I. Opuscules en vers, sur divers sujets, au nombre de trente et un.--II. L' Hexaéméron de Dracontius, corrigé par saint Eugène sur l' ordre du roi Chindasvintus.--III. Mélanges en vers, au nombre de quatre-vingt-neuf.--[IV.] Quelques vers apocryphes.--IV. Quatre lettres en prose.
@@ -1074,7 +1073,7 @@ DXIX. S. DONUS ou DOMNUS Ier, 79e pape, de novembre 676 à avril 678.--1. Notice
 DXX. S. AGATHON, 80e pape, de juin 678 à janvier 682.--1. Notice d' après Mansi. --I. Quatre lettres sur les affaires de l' Eglise, grec-latin.
 
 
-[0060] {#pl.218.0060}
+[60] {#pl.218.60}
 DXXI. DAMIANUS, évêque de Ticinum (ou Pavie), en 679.--1. Notices de Fabricius et d' Ughelli. --I. Lettre à l' empereur Constantin.
 DXXII. S. AMAND, évêque d' Utrecht, en 679.--1. Sa vie, par un anonyme. --I. Une charte et son testament.--2. Deux hymnes en son honneur.
 DXXIII. S. MANSUETUS, évêque de Milan, en 680.--I. La lettre écrite en son nom par Damianus.
@@ -1104,7 +1103,7 @@ DXL. Donations, testaments pieux, etc., d' évêques, d' abbés, de majordomes, 
 ### HUITIÈME SIÈCLE.
 
 
-[0061] {#pl.218.0061}
+[61] {#pl.218.61}
 HUITIÈME SIÈCLE.
 
 ### TOME LXXXIX, comprenant 1344 col. Prix: 7 fr. --1850.
@@ -1128,7 +1127,7 @@ DLVI. S. PIRMINIUS, abbé, en 757.--1. Notice, tirée de Gallandus. --I. Recueil
 DLVII. CYPRIEN, moine du Mont-Cassin, en 760.--1. Notice, par Pierre le diacre.--I. Hymne sur saint Benoît.
 
 
-[0062] {#pl.218.0062}
+[62] {#pl.218.62}
 DLVIII. S. CHRODEGANG, évêque de Metz, en 766.--1. Notice, par Fabricius. --2. Témoignages des anciens.--I. La règle des chanoines, selon l' édition de d' Achery. --3. La même, selon l' édition de Labbe. --II. Diplôme pour la fondation d' un monastère.
 DLIX. S. PAUL Ier, 95e pape, de mai 752 à juin 767.--1. Notice d' aprèes le Liber pontificalis. --I. Lettres, au nombre de vingt-trois.--2. Analyse de ces lettres, qui avaient été publiées par Labbe. --II. Autre lettre, tirée des conciles de la Grande-Bretagne.
 DLX. ALANUS, abbé, en 770.--1. Mention de ses homélies faite par Pezius.
@@ -1150,7 +1149,7 @@ Première partie des Oeuvres. Oeuvres didactiques. --I. Le livre de l' orthograp
 ### TOME XCI, comprenant 1260 col. --1850.
 
 
-[0063] {#pl.218.0063}
+[63] {#pl.218.63}
 TOME XCI, comprenant 1260 col. --1850.
 BEDE le Vénérable (suite).-- Deuxième partie. Oeuvres exégétiques. --XII. L hexaéméron, du commencement de la Genèse jusqu' à la naissance d' Isaac et à l' élection d' Ismaël, en quatre livres.--XIII. Commentaires sur le Pentateuque.--XIV. Du tabernacle, de ses vases et des vêtements des prêtres.--XV. Exposition allégorique sur le prophète Samuel, en six livres.--XVI. Trente questions sur les livres des Rois.--XVII. Sur le temple de Salomon.--XVIII. Exposition allégorique sur Esdras et Néhémie.--XIX. Interprétation allégorique sur le livre de Tobie.--XX. Le livre de Job (ce livre attribué à Bède, a été restitué à saint Jérôme dans le tome XXIII.)--XXI. Exposition allégorique des Paraboles de Salomon.--XXII. Sur les femmes fortes.--XXIII. Fragments de son exposition sur le Cantique des cantiques, en sept livres.--XXIV. Exposition allégorique sur le cantique d' Habacuc.
 
@@ -1165,7 +1164,7 @@ BEDE le Vénérable (suite).--XXXII. Exposition sur les Epîtres catholiques.--X
 ### TOME XCIV, comprenant 1184 col. --1850
 
 
-[0064] {#pl.218.0064}
+[64] {#pl.218.64}
 TOME XCIV, comprenant 1184 col. --1850
 BEDE le Vénérable (suite). Troisième partie. Section première, comprenant ses ouvrages apologétiques. --XXXIV. Quarante-neuf homélies, en deux livres.--[LI.] Homélies douteuses ou apocryphes au nombre de cent neuf.-- Section deuxième, comprenant ses ouvrages ascétiques. --XXXV. Livre des prières, tirées principalement des Psaumes, d' après la version de saint Jérôme, avec distinction des versets.-- Ouvrages douteux. --[LII.] Le livre des Offices d' après les Pères.--[LIII.] Fleurs, questions et paraboles tirées des Pères.--[LIV.] Des remèdes ou des pénitences à imposer pour les peines.-- Section troisième, comprenant ses poésies. --XXXVI. Vie de saint Cuthbert.--XXXVII. Passion de saint Justin.--XXXVIII. Martyrologe poétique.--XXXIX. Hymnes, au nombre de treize.-- Vers douteux. --[LV.] Un traité des temps ou du calendrier, en vers.--[LVI.] Section quatrième. Lettres, au nombre de seize.-- Quatrième partie. Section première. Les hagiographies. --XL. Vie de cinq abbés, de saint Cuthbert (en prose), et de saint Félix.--XLI. Section deuxième. Les martyrologes. L' éditeur donne ici sur la même page, l' édition de Cologne de 1616, l' édition des Bollandistes, et les notes précieuses de Smith, de l' édition de 1722. On a ainsi ce Martyrologe complet.--XLII. Le calendrier anglican.--XLIII. Le nécrologe.--XLIV. Ancienne chronique depuis la naissance de Jésus-Christ jusqu' à l' an 574, publiée par le cardinal Maï, et tirée de la chronique suivante de Bède.--XLV. Courte chronique, depuis la création jusqu' à l' an 810.
 
@@ -1175,7 +1174,7 @@ BEDE le Vénérable (suite). Section troisième. --11 Dissertation préliminaire
 DLXVI. PAUL WINFRID, le diacre, historien, mort vers l' an 801.--1. Notice de Fabricius.--Première partie. Ouvrages historiques. --2. Préface de Muratori sur l' Histoire des Lombards.--3. Avertissement d' Horace Blanci. --4. Specimen de l' écriture du manuscrit.--5. Catalogue des rois lombards.--6. Epitaphe de Paul Diacre, par l' abbé Hilderic, son disciple.--7. Dédicace et préface de Lindenbrog. --8. Notice de Jean Trithemius. --I. Des gestes des Lombards, en six livres, avec nombreuses notes. On y trouve les gravures suivantes: La couronne d' or du roi Agitulphe; une monnaie de Luitprand; la couronne d' or dite couronne de fer; la couronne d' or de la reine Théodelinde; bas-relief représentant ces couronnes et le baptême de Notre-Seigneur Jésus-Christ; un spécimen de l' écriture des histoires mêlées; deux bas-reliefs de la cathédrale de Monza, représentant le couronnement des rois lombards.--II. La vie de saint Grégoire le Grand, insérée au tome LXXV.--9. Dissertation sur l' origine apostolique de l' Eglise de Metz, par M. Chaussier, supérieur du petit séminaire de cette ville, en français.--10. Préface sur l' ouvrage suivant, tirée de Pertz. --III. De l' ordre des évêques qui, depuis le commencement même de la prédication se sont succédé dans la ville de Metz: premier texte, tiré des Monumenta Germaniae historica de Pertz, avec variantes et notes; deuxième texte, tiré de l' Histoire de la Lorraine, de dom Calmet, sous le titre de Gestes des évêques de Metz, et souvent interpolé.--IV. De l' ordre des évêques, en vers.--11. Catalogue des évêques de Metz, par M. l' abbé Chaussier. en français.--V. La passion de saint Cyprien de Carthage.--VI. La vie et les miracles de saint Arnolfe.--VII. Histoire mêlée, composée par un anonyme, comprenant l' histoire d' Eutrope, et que Paul Diacre, sur la demande d' Adelberge, duc de Bénévent, continua depuis Valentinien jusqu' à Justinien, et que Landulphe le Sage, ou tout autre, conduisit jusqu' à l' an 816, en vingt-quatre livres, avec une préface de Muratori. --VIII. Continuation de Landulphe.--Deuxième partie. Ouvrages ascétiques. --IX. L' homiliaire, c' est-à-dire les discours ou homélies des principaux Pères, recueillis par Paul Diacre, sur l' ordre de Charlemagne, comprenant deux cent douze discours, dits de tempore, quatre-vingt-seize discours de sanctis, plus cinq autres discours de Paul.-- Troisième partie. Lettres et poésies. --X. Quatre lettres et seize pièces de vers.--XI. Les problèmes, tirés du cardinal Maï.
 
 
-[0065] {#pl.218.0065}
+[65] {#pl.218.65}
 DLXVII. SEXTUS POMPEIUS FESTUS, grammairien du troisième siècle.--I. Un fragment sur la signification des mots, tiré de la bibliothèque Farnèse, avec notes.--1. Deux indices sur Festus.
 14. Index sur l' Histoire ecclésiastique de Bède.--15. Table du volume.
 
@@ -1190,7 +1189,7 @@ DLXXIII.--JEAN V, 83e pape, de juillet 685 à août 686.--I. Notice d' après Ma
 DLXXIV-DLXXVI. S. JULIEN, évêque de Tolède, ainsi que IDALIUS, évêque de Barcelone, et FELIX, évêque de Tolède, en 690.--I. Notices, par dom Antoine. --2. Vie de saint Julien, par Félix, évêque de Tolède.--I. Les pronostics du siêcle futur, en trois livres.--II. Le livre apologêtique des trois chapitres.--III. Des épreuves du sixième âge contre les Juifs.--IV. Les oppositions de l' Ancien et du Nouveau Testament. précédées d' un ordre alphabétique.--V. Commentaire sur le prophète Nahum.--VI. Vie de saint Hildefonse.--VII. Oraisons composées par saint Julien, et qui se trouvent dans le Missel mozarabique.--VIII. Histoire de la rébellion de Paul contre Wamba, roi des Goths, en deux textes, l' un très-pur, l' autre tet qu' il a été interpolé par Lucas Tudensis. --IX. Insultation d' un humble historien sur la tyrannie de la Gaule.--X. Jugement contre la perfidie des tyrans, avec deux textes, le pur et celui de Lucas Tudensis, altéré.-- Appendice. Ouvrages supposés. --[I.] Chronique des rois visigoths, de 400 à 738.--[II.] Vers apologétiques à lui attribués, par Pierre, archiprêtre de Sainte-Juste.--[III.] Epitaphe.--[IV.] Deux lettres d' Idalius, de Barcelone.
 
 
-[0066] {#pl.218.0066}
+[66] {#pl.218.66}
 DLXXVII. S. LULLUS, évêque de Mayence, en 787.--1. Notice, par Fabricius. --I. Lettres, au nombre de trente-trois, parmi lesquelles plusieurs des hommes des plus honorables de cette époque.
 DLXXVIII-DLXXXI. ELIPANDUS, FELIX et HETERIUS, évêques de Tolède, d' Urgel, et d' Uxama, hérétiques, et S. BENOIT, prêtre.--1. Notice, par Antoine. --I. Quatre lettres d' Elipandus.--II Confession de foi de Félix, qu' il publia devant le concile après avoir rétracté ses erreurs, et adressée à ceux qui avaient été ses partisans.--III. La vie de saint Benoît, prêtre, composée par un anonyme récent, et précédée des observations de Mabillon. --IV. Lettres d' Hétérius et de saint Benoît à Elipandus, renfermant une réfutation complète de ses erreurs, en deux livres.
 DLXXXII.--RACHIO, évêque de Strasbourg, en 788.--I. Titre placé en tête d' une collection de conciles et décrets des papes.
@@ -1214,7 +1213,7 @@ NEUVIÈME SIÈCLE.
 ### TOMES XCVII-XCVIII. Prix: 16 fr.
 
 
-[0067] {#pl.218.0067}
+[67] {#pl.218.67}
 TOMES XCVII-XCVIII. Prix: 16 fr.
 DXCVIII. CHARLEMAGNE, empereur, Auguste, depuis 768 jusqu' en 814.--Ses Oeuvres réunies en un seul corps pour la première fois.
 
@@ -1229,7 +1228,7 @@ CHARLEMAGNE (suite.)-- Troisième section. --Le Code Carolin, ou Monuments de la
 ### TOME XCIX, comprenant 1276 col. Prix: 8 fr. --1851.
 
 
-[0068] {#pl.218.0068}
+[68] {#pl.218.68}
 TOME XCIX, comprenant 1276 col. Prix: 8 fr. --1851.
 DXCIX. S. PAULIN, patriarche d' Aquilée, mort en 804. Ses Oeuvres, d' après l' édition de Madrisius. --1. Préface.--2. Sa vie.--3. Discours prononcé lors de la translation de ses reliques en 1734, avec deux gravures représentant son tombeau.--4. Autre vie.--I Le livre sacré, analyse contre Elipand, envoyé par le concile de Francfort aux provinces d' Espagne, avec notes.--II. Lettre à Heistulfe, qui avait tué sa femme surprise en adultère, avec notes.--III. Le livre de l' Exhortation, nommé communément des Avertissements salutaires, avec notes.--IV. Concile de Francfort, sur la Trinité et l' Incarnation, avec notes de Binius. --V. Contre Félix, évêque d' Urgel, en trois livres, avec notes.--VI. Chant sur la règle de foi--VII. Hymnes et rhythmes, avec notes.--VIII. Fragments de lettres.--IX. Lettre à Charlemagne sur ce qui s' était passé au concile d' Altona.--5. Dissertations sur le livre de l' Exhortation, sur le concile de Francfort, sur l' hérésie de Félix et d' Elipand; historique de cette hérésie.--6. Remarques sur les observations de Basnage, concernant cette hérésie.--7. Sur le symbole de foi.--8. Sur le concile d' Altona.-- Appendices. --[I.] Anciennes litames.--[II.] Messe de pendices. --[I.] Anciennes litames.--[II.] Messe de saint Paulin, sur la pénitence.--[III.] Divers diplômes et chartes, jurements, droits, au nombre de quarantecinq.
 DC. Le poëte SAXON, vivant au temps de l' empereur Arnulfe.--I. Annales des gestes de Charles le Grand, poëme en cinq livres.
@@ -1244,7 +1243,7 @@ DCVIII. LEIDRADUS, évêque de Lyon, en 816--1. Notice de Gallandus. --I. Le liv
 DCIX. AMALARIUS, archevêque de Trèves, en 815--1. Notice, par Fabricius. --I. Lettre à Charles le Grand sur la cérémonie du baptême.
 
 
-[0069] {#pl.218.0069}
+[69] {#pl.218.69}
 DCX. THEODORUS, archevêque de Cantorbéry, vers la fin du septième siècle--I. Son Poenitentiale, d' après l' édition de J. Petit. avec préface, témoignages des écrivains, comprenant une grande partie des monuments de l' ancienne discipline.--II Liste des monuments qui se trouvent dans l' édition de Petit. --III. Extrait du Pénitential de Jean de Dieu. --IV. Observations et notes à l' ouvrage de Théodorus.--V Défense de Théodorus contre tout reproche de nouveauté
 DCXI. ASCARIUS et TUSAREDUS, du huitième siècle.--I. Deux lettres.
 9. Index sur saint Paulin.
@@ -1264,7 +1263,7 @@ B. Flaccus ALBINUS ou ALCUIN, abbé (suite).-- Troisième partie. Ouvrages dogma
 ### TOME CII, comprenant 1140 col. Prix: 6 fr. --1851.
 
 
-[0070] {#pl.218.0070}
+[70] {#pl.218.70}
 TOME CII, comprenant 1140 col. Prix: 6 fr. --1851.
 DCXIII. SMARAGDUS, abbé de Saint-Mihiel sur la Meuse, au diocèse de Verdun. vers l' an 820.--1. Notice par Fabricius. --I. Docte et pieuse explication sur les évangiles et les épîtres que l' on lit dans les églises durant le cours de l' année, d' après les saints Pères, accompagnée d' un sommaire par l' éditeur George Ulrich. --II. Le diadème des moines, en cent chapitres.--III. Commentaire sur la Règle de Saint-Benoît, avec une préface en vers.--IV. La voie royale; exhortations sur les diverses vertus.--V. Relation des actes de la conférence romaine sur le symbole de la foi, entre le pape Léon et deux envoyés du roi Charles.--2. Quelques notes sur les conférences de Smaragdus, par dom Pitra.
 DCXIV. LOUIS le Pieux et son fils LOTHAIRE.--I. Charles, au nombre de cinq.
@@ -1283,7 +1282,7 @@ DCXXI. S. BENOIT, abbé d' Aniane, en 821.--1. Notice, par dom Mabillon. --2. Sa
 TOME CIV, comprenant 1352 col. Prix: 7 fr. --1851.
 
 
-[0071] {#pl.218.0071}
+[71] {#pl.218.71}
 DCXXII. S. AGOBARD, évêque de Lyon, né en 779, mort en 840.--1. Notice d' après Gallanaus. --2. Préface de Baluze. --3. Eloges qu' en out faits fes auteurs.--4. Préface de Papirius Masson, pour son édition de 165.--5. Abrégé de sa vie, par le même.--I. Livre contre le dogme de Felix d' Urgel, adressé à Louis le Pieux, avec les notes de Baluze. --II. Sur l' insolence des juifs.--III. Lettre d' Agobard, de Bernard de Vienne et d' Edo de Cavaillon à l' empereur (Louis le Pieux) sur les superstitions des juifs--IV. Consultation et supplication aux grands du palais sur le baptême des esclaves ou serfs juifs.--V. Lettre à l' évêque de Narbonne sur la nécessité d' éviter la familiarité et la société des juifs.--VI. Contre la loi de Gundobade et les combats impies qu' elle autorisait.--VII Sur le privilége et le droit sacerdotal.--VIII. Contre les absurdes croyances du vulgaire sur la gréle et le tonnerre.--IX. Contre les objections de l' abbé Fredigise.--X. Contre le précepte impie concernant le baptême des serfs juifs.--XI. Sur l' illusion de quelques signes ou marques (diaboliques).--XII. Lettre déploratoire sur les injustices, adressée à Manfredus, grand du palais.--XIII. Sur la forme du gouvernement ecclésiastique.--XIV. Contre la superstition de ceux qui croient qu' il laut rendre un devoir d' adoration aux peintures et images des saints.--XV. De la dispensation des choses ecclésiastiques.--XVI. Le livre des sentences divines, avec quelques courtes notes contre la condamnable opinion de ceux qui pensent que le jugement de Dieu se manifeste par le feu, l' eau ou les armes.--XVII. Exhortation au peuple sur la vérité de la foi et l' établissement de tout bien.--XVIII. Lettre remplie de larmes sur la division de l' empire des Francs entre les fils de l' empereur Louis.--XIX. Comparaison entre le régime ecclésiastique et le régime politique, où l' on prouve que la dignité de l' Eglise est bien au-dessus de la majesté de l' empire, et où entre une lettre du pape Grégoire IV aux évêques des Francs.--XX. Livre apologétique pour les fils de l' empereur Louis contre leur père--XXI. Petite charte offerte au roi Lothaire dans le synode de Compiègne.--XXII. Lettre sur l' espérance et la crainte.--XXIII. Le livre sur la divine psalmodie.--XXIV. Sur la correction de l' Antiphonaire.--XXV. Contre les quatre livres de l' abbé Amalaire.--XXVI. Deux pièces de vers.
 DCXXIII. EGINHARD, abbé, mort vers l' an 840.--1. Notice d' après Fabricius. --I. La vie et la conversation du glorieux empereur, le roi Charles le Grand.--2. Avertissement sur les annales de Laurissa et sur celles d' Eginhard, par Pertz. --3. Fac-simile des manuscrits de ces deux anna es.--II. Les annales de Laurissa et d' Eginhard, mises en regard sur deux colonnes, avec les variantes et les notes.--III. Lettres au nombre de soixante-trois.--IV. Histoire de la translation des bienheureux martyrs Marcelin et Pierre.--V. Sur la passion de ces martyrs, en vers.--VI. Chartes au nombre de six.--VII. Un abrégé de la chronique de Bède.
 DCXXIV. CLAUDE, évêque de Turin, en 840.--Notice d' après Antoine. --I. Préface sur les livres des recherches de la lettre et de l' esprit du Lévitique.--II. Les cinquante questions sur les livres des Rois, avec une préface et des notes de Trombelli. --III. Préfaces sur la chaine sur saint Matthieu, sur les Epìtres de saint Paul, avec des avertissements du cardinal Mai. --IV. Préface sur l' épître aux Ephésiens adressée à Louis le Pieux.--V. Exposition sur l' Epître aux Galates.--VI. Exposition sur l' Epitre à Philémon.--VII. Courte chronique depuis la création jusqu' à la mort de Charlemagne.--VIII. Quelques extraits de ses commentaires sur les Epîtres de saint Paul.
@@ -1294,7 +1293,7 @@ TOME CV, comprenant 1360 col. Prix: 7 fr. --1851.
 DCXXVI. Le LIVRE DIURNE des pontifes romains, ou formules dont les Souverains Pontifes se servaient au commencement et à la fin de leurs lettres, aux sixième, septième, huitième et neuvième siècles; ainsi que les ordinations et les professions de foi, etc.; édité par le P. Garnier, Jésuite, en 1680, avec préfaces et notes.--1. Dissertation sur la forme d' écrire une lettre.--2. Id, de l' ordination du souverain Pontife.--3. Id., sur l' usage du pallium.--II. Un supplément au Livre Diurne, extrait de Mabillon. --4. Observations de Mabillon sur le Livre Diurne.--5. Index très-étendu.
 
 
-[0072] {#pl.218.0072}
+[72] {#pl.218.72}
 DCXXVII. THEODULFUS, évêque d' Orléans en 821.--1. Notice par Fabricius. --2. Témoignages des écrivains du même siècle.--I. Chapitres ou règles pour les prêtres de sa paroisse.--II. Le Capitulaire, ou autres règles de pénitence.--III. Le Livre de l' ordre du baptême.--IV.--De l' Esprit-Saint, témoignages des Pères qu' il procède du Père et du Fils.--V. Fragments de quelques discours.--VI. Pières de vers en sept livres.--VII. Tableau de l' Ecriture sainte dans les Oeuvres de saint Augustin, au tome XXXIV, col. 887.
 DCXXVIII S. EIGIL, abbé de Fulde, en 822.--1. Sa vie, par Candide, moine de Fulde, avec préface de Mabilion. --2. La même vie en vers, par le même.--I. Vie de saint Sturmius, abbé de Fulde.
 DCXXIX. BERNOWINUS, évêque de Clermont, en 824.--I. Quatre pièces de vers.
@@ -1320,7 +1319,7 @@ DCXLV. HILDUINUS, abbé de Saint-Denys, en 840.--1 Notice d' aprês la Gallia ch
 DCXLVI. MAXENTIUS, patriarche d' Aquilée, en 840.--1. Notice par Ughelli. --I. Lettre à Charles le Grand, sur la signification des rites du baptême.--II. Recueil des anciens rites du baptême.
 
 
-[0073] {#pl.218.0073}
+[73] {#pl.218.73}
 DCXLVII. CANDIDUS, moine de Fulde, en 840.--I. Vie de saint Eigilus.--II. Opuscule sur la passion de Notre-Seigneur.--III. Lettre sur cette question: Si le Christ a pu voir Dieu des yeux du corps.
 DCXLVIII. DODANA. ou DUODENA, femme pieuse, en 810.--I. Manuel adressé a son fils Guillaume, en soixante-treize chapitres, dont il ne reste que quinze; touchante recommandation pour la vertu.
 DCXLIX. JONAS, évêque d' Orléans, en 842.--Notice d' après la Gallia, Fabricius et Bellarmin. --I. De l' institution des laiques, en trois livres.--II. De l' institution royale, au roi Pépin.--III. Du cu te des images, contre Claude de Turin, en trois livres.--IV. Histoire de la translation de saint Hubert, évêque de Tongres, dans le monastère d' Angers, avec une préface de Mabillon.
@@ -1350,7 +1349,7 @@ TOME CVII, comprenant 1164 col.
 ### TOME CVIII. comprenant 1236 col.
 
 
-[0074] {#pl.218.0074}
+[74] {#pl.218.74}
 TOME CVIII. comprenant 1236 col.
 RABANUS MAURUS (suite).--VII. Commentaires sur l' Exode, en quatre livres.--VIII. Exposition sur le Lévitique, en sept livres.--IX. Enarrations sur le livre des Nombres, en quatre livres.--X. Sur le Deutéronome, en quatre livres.--XI. Sur le livre de josué, en trois livres.--XII. Commentaires sur le livre des Juges, en deux livres.--XIII. Sur le livre de Ruth.
 
@@ -1374,7 +1373,7 @@ RABANUS MAURUS (suite).--Enarrations sor les Epìtres de saint Paul, du livre ne
 TOMES CXIII-CXIV. Prix: 14 fr. --1852.
 
 
-[0075] {#pl.218.0075}
+[75] {#pl.218.75}
 DCLXV. WALAFRIDUS STRABUS, moine de Fulde, en 849.
 
 ### TOME CXIII, comprenant 1316 col.
@@ -1401,7 +1400,7 @@ DCLXXV. S. PRUDENTIUS, évêque de Troyes, en 861.--Notice d' après Antoine. --
 ### TOMES CXVI-CXVIII. Prix: 20 fr. --1852.
 
 
-[0076] {#pl.218.0076}
+[76] {#pl.218.76}
 TOMES CXVI-CXVIII. Prix: 20 fr. --1852.
 
 ### TOME CXVI, comprenant 1088 col.
@@ -1429,7 +1428,7 @@ TOME CXIX, comprenant 1232 col. Prix: 7 fr. --1852.
 DCLXXXIV. FLORUS, diacre de Lyon en 860.--1. Notice par Gallandus et Fabricius. --I. Le livre des élections des évêques, recueilli des sentences des Pères.--II. De l' exposition de la Messe, avec préface de D. Martenne. --III. Opuscules contre Amalarius.--IV. Son Martyrologe, dans le tome XCIV.--V. Discours sur la prédestination.--VI. Contre les définitions erronées de Jean Scot Erigène, au nom de l' Eglise de Lyon (attribué aussi à Remy de Lyon et à Ebbon de Grenoble), avec les notes de Duval, docteur en Sorbonne.--VII. Diverses pièces de vers, au nombre de sept.--VIII. Exposition sur les Epìtres de saint Paul, faite d' après les ouvrages de saint Augustin, avec renvoi aux oeuvres de ce saint docteur.-- Appendice. [I.] Quelques autres vers, attribués à Florus Prepanus, et mis au tome LXI de la collection.--[II.] Chapitres recueillis de la loi et des canons.--[III.] Lettre à l' impératrice Judith, mère de Charles le Chauve.
 
 
-[0077] {#pl.218.0077}
+[77] {#pl.218.77}
 DCLXXXV. Le B. SERVATUS LUPUS, prêtre et abbé de Ferrières, en 862.--1. Notice d' après Baluze. --2. Préface de Baluze. --3. Témoignages des auteurs.--I. Lettres, au nombre de 130, avec notes de Baluze. --II. Canons du concile de Vernon, avec préface et notes.--III. Le livre des trois questions.--IV. Vie de saint Maximinus, évêque de Trêves.--V. Vie de saint Wigbertus, abbé de Fritziar, diocèse de Mayence, avec hymne en son honneur.
 DCLXXXVI. RODULFUS, évêque de Béziers, en 866.--1. Notíce d' après la Gallia christiana. --1. Capitules ou canons, an nombre de 45, avec notes de Cellotius.
 DCLXXXVII. WALTERIUS, ou Gualterius, évêque d' Orléans, en 867.--I. Ses capitules ou canons, au nombre devingt quatre, avec les notes de Cellotius.
@@ -1447,7 +1446,7 @@ DCXCII. RATRAMNUS, moine de Corbie, en 868.--I. Noti e par Fabricius. --I. De la
 DCXCIII. GOTTESCHALCUS, moine d' Orbais, dans le diocèse de Soissons, en 868.--1. Notice par Fabricius. --I. Sa coufession après la condamnation de son hérésie.--II. Autre confession plus détaillée.--III. Tous les fragments qui nous restent du libelle qu' il offrit à Mayence, en 848, à Raban, archevêque de cette ville.--IV. Lettre à Ratramnus, en vers
 
 
-[0078] {#pl.218.0078}
+[78] {#pl.218.78}
 DCXCIV. LOTHARIUS, roi de Lorraine, en 868.--I. Trois lettres, dont 2 au pape Nicolas ler, et l' autre à Adrien II sur son divorce avec Valdrade.
 DCXCV. GUNTHARIUS, évêque de Cologne, en 868.--Chapitres diaboliques contre le pape Nicolas.--II. Sa rétractation adressée à Adrien II.--III. Lettre à Hincmar.--IV. Autres lettres aux évêques.
 DCXCVI. THEUDOINUS, prévôt de Châlons, en 868.--I. Lettre à Almannus, pour l' engager à écrire la vie de saint Memmius, avec réponse à celui-ci.
@@ -1468,7 +1467,7 @@ TOME CXXII, comprenant 1324 col. Prix: 7 fr. --1853.
 DCCVIII. JEAN SCOT, dit Erigène, vers l' an 872.--Ses Oeuvres éditées ou en partie inédites, par les soins de H. Joseph Floss. --1. Préface de l' éditeur.--2. Discours en vers, composé spécialement pour les clercs, par Othlon. --3. Commentaire sur Jean Scot Erigène par un Anonyme, publié à Bonn, chez Adolp. Marcus, en 1835.--4. Préface sur le livre de la Division de la nature, par l' éditeur Thomas Galeus. --Témoignages des auteurs.--6. Préface de l' édition donnée par C. B. Schlucterus, en 1838.--I. Exposition sur la hiérarchie céleste de saint Denys l' Aréopagite, avec variantes de cinq manuscrits.--II. Homélie sur le prologue de l' Evangile selon saint Jean.--III. Le livre de la prédestination divine, avec préface de l' éditeur.--IV. Περὶ φύσεως μερισμοῦ, ou de la division de la nature, en cinq livres, avec un avertissement au lecteur, contenant la Bulle du pape Honorius, qui signale les erreurs contenues dans ce livre.--V. De la sortie et de la rentrée de l' âme en Dieu.--VI. Traduction des oeuvres de saint Denys l' Aréopagite. d' après neuf manuscrits; témoignage des anciens; dédicace de l' auteur au roi Charles le Chauve.--VII. Le livre de la hiérarchie céleste.--VIII. Le livre de la hiérarchie ecclésiastique.--IX. Livre des Noms divias.--X. Livre de la Théologie mystique.--XI. Traduction des lettres diverses de saint Denys.--XII. Traduction des choses ambiguës de saint Maxime.--XIII. Diverses sortes de pièces de vers.--XIV. Quelques vers grecs.--XV. Fragment d' un commentaire sur saint Jean.
 
 
-[0079] {#pl.218.0079}
+[79] {#pl.218.79}
 DCCIX. ADRIEN II. 105e pape, de décembre 867 à novembre 872.--1. Notice historique d' après Labbe. --I. Epîtres et décrets, au nombre de quarante-un.--2. Tables.
 
 ### TOMES CXXIII-CXXIV. Prix: 14 fr. --1852.
@@ -1493,7 +1492,7 @@ DCCXVII. HERICUS, moine d' Auxerre, en 881.--1. Notice per Fabricius. --I. Préf
 ### TOMES CXXV-CXXVI. Prix: 14 fr. --1852.
 
 
-[0080] {#pl.218.0080}
+[80] {#pl.218.80}
 TOMES CXXV-CXXVI. Prix: 14 fr. --1852.
 DCCXVIII. HINCMARUS, archevêque de Reims, en 882.
 
@@ -1511,7 +1510,7 @@ DCCXXII. S. BERTARIUS, abbé du mont Cassin.--1. Notice par Fabricius. --I. Poë
 DCCXXIII. HARMOTUS, abbé de Saint-Gall, en 884,--I. Inscriptions dans le temple de saint Othmarus.--II. Epitaphe de Grimaldus.
 
 
-[0081] {#pl.218.0081}
+[81] {#pl.218.81}
 DCCXXIV. S. REMBERTUS, évêque de Hambourg, en 888.--1. Sa vie par un Anonyme de son temps.--I. Vie de saint Anscharius.
 DCCXXV. AIMOINUS, moine de Saint-Germain, en 888.--1. Notice par Fabricius. --I. Histoire de la translation de saint Vincent, d' Espagne au monastère Castrense, en deux livres, avec préface de Mabillon. --II. Le même sujet, en vers.--III. Sur la translation des saints martyrs Georgius, Monachus, Aurélius et Nathalia.--IV. Des miracles de saint Germain, en deux livres.--V. Actes de la translation de saint Savinus.
 DCCXXVI. RATPERTUS, moine de Saint-Gall. en 890.--1. Notice d' après Pertz. --I. De l' origine et des phases historiques du monastère de Saint-Gall.--II. Onze pièces de vers.
@@ -1525,7 +1524,7 @@ TOME CXXVII, comprenant 1596 col.
 1. Notice historique et bibliographique, par Oudin. --2. Autre notice, par Fabricius --3. Eloge des divers auteurs.--4. Epìtre dédicatoire de l' édition à Clément XI, par Franc. Blanchini. --5. Lettre approbative du pape.--6. Catalogue des cent treize papes dont parle Anastase.--7. Préface de Blanchini, expliquant toute l' économie de l' édition, en soixante chapitres.--8. Gravure représentant une médaille de Crispus, fils de Constantin.--9. Martyrologe de douze pontifes, de Denys à Julius, et toutes les inscriptious qui ont rapport à la hîérarchie de l' Eglise romaine.--10--11. Préface des tomes CXXVIII et CXXIX, par Blanchini. --12 Catalogue des pontifes romains, avec les notes de Bucherius, et copié par Cuspianus --13. Déposition des évêques dans les catacombes, d' après Bucherius. --14. Déposition des martyrs, id. --15. Notes de Blanchini sur la chronologie des pontifes romains, depuis la passion de Notre-Seigneur Jêsus-Christ.--16. Deuxième catalogue des pontifes romains, édité par Schelestrate, sous le titre de: Noms desévêques de la ville de Rome, comprenant quatre-vingt-dix-sept évêques jusqu' à Pascal.--17. Troisième catalogue, noms des pontifes romains, jusqu' à Jean--18. Quatrième catalogue, des pontifes romains, et de leurs décrets, jusqu' à Nicolas.--19. Cinquième catalogue tiré de Mabillon, jusqu' à Vigile, comprenant 257 ans.--20. Sixième catalogue, tiré aussi de Mabillon, jusqu' à Jean.--21. Notes de Blanchini sur les catalogues précédents, et deux fac-simile du Liber pontificalis. --22. Dissertation de Schelestrate sur les anciens catalogues des pontifes romains, qui ont servi à former le Liber pontificalis, et sur l' auteur et l' autorité de ce livre.--23. Appendice de Blanchini à la dissertation précédente, avec différents fac-simile de ce livre.--24. Dissertation du même sur ces catalogues, leur comparaison et leur choix, d' après les documents de l' Eglise romaine, avec une planche représentant quelques portraits des papes peints dans l' église de Saint-Paul.--25. Série chronologique des pontifes romains, depuis saint Pierre jusqu' à Innocent Ier, avec les variantes de divers manuscrits et des notes de Blanchini. --26. Observations de Blanchini sur les trois opuscules suivants.--27. Catalogue des empereurs, depuis Jules-César jusqu' à Henri III, avec les rois goths et lombards, et les ducs de Spolète et de Bénévent.--28. Catalogue des souverains pontifes, depuis saint Pierre jusqu' à Benoit VII, en 984, avec les temps des règnes et des interrègnes.--29. Registre de Grégoire de Catane, comprenant les noms des pontifes, des empereurs, des rois lombards, etc., depuis 661 jusqu' en 1098.--30. Itinéraire dans la ville (de Rome) et autour de la ville, avec mention des édifices remarquables qui y existaient vers le huitième siècle, avec préface et notes de Blanchini. --31. Appendice à l' ouvrage précédent.--32. Enumération et description topographique des cimetières des saints martyrs, auprès de la ville, tirée de l' histoire de Malmesbury, vers la fin du onzième siècle, avec notes de Blanchini. --33. Sur la chronologie des pontifes, des Césars et des consuls.--34. Chronologie des consuls, des Césars romains et des pontifes des Juifs, donnant l' année Julienne, celle de Rome, celle des Olympiques et celle de Notre-Seigneur Jésus Christ, et de plus l' ère des Coptes, celle des sébastes, en Syrie, depuis l' an 51 avant Jésus-Christ, jusqu' à saint Sylvestre, et depuis saint Sylvestre jusqu' à saint Grégoire le Grand, en 590.--35. Continuation de cette chronologie, depuis saint Grégoire le Grand jusqu' à Etienne III, en 768, par Cajétan Cenni, avec une préface du même--36. Appendice contenant les fragments d' un calendrier Julien, avec les fêtes et les principaux faits de la famille Julia, et quelques autres monuments inscripturaires ayant rapport à la chronologie.--37. Traité analytique de la prééminence et de l' autorité du Saint-Siége, ou Histoire dogmatique du Saint-Siége jusqu' à saint Léon, écrite en francais par Sommier, archevêque de Césarée, et traduite en latin par Cenni. --38 Charte de donation, faite par un Theudovius à une église, avec divers monuments gravés, de cette époque, avec préface de Blanchini. Voici maintenant l' oeuvre d' Anastase:
 
 
-[0082] {#pl.218.0082}
+[82] {#pl.218.82}
 I. Histoire des Vies des pontifes romains, depuis saint Pierre jusqu' à saint Sylvestre, en 335. Dans chaque vie, on trouve:--1o le texte d' Anastase; 2o Le catalogue des pontifes, dit de Libère, le plus riche qui existe; puis viennent les variantes ou notes marginales, de Fabroiti, de Lucas Holstenius, de Fran. Penia, et puis les notes variorum, de Bencini, de Binius, de Labbe, de Blanchini, de Ciaconius, de Pagi, de Sommier. d Altaserra, de Schelestrate. enfin, celles de Blanchini, divisées en chronologiques et historiques.--2o Les monuments, gravés pour servir de preuves; ces monuments sont: 1o une patère en verre, offrant l' image de saint Xyste et de saint Timothée. 2o Le pape Pie Ier, consacrant à Dieu sainte Praxède et sainte Pudentienne. 3o Six médailles, l' état de la Bretagne sous les premiers empereurs. 4o La statue célèbre de saint Hippolyte, évêque e de Porto, avec ses inscriptions. 5o Diverses urnes et quelques instruments ayant servi à la Messe. 6o Constantin et les juges rendant la justice. 7o Autre patère où se trouvent les figures et les noms de saint Pierre, de saint Paul et de Marie.--8o On y trouve de plus les Annales du pontificat de saint Pierre, depuis l' Ascension jusqu' à la fondation des trois siéges de Rome, d' Alexandrie et d' Antioche.
 
 ### TOME CXXVIII. comprenant 1468 col.
@@ -1538,7 +1537,7 @@ ANASTASE dit le Bibliothécaire (suite).--II. Traduction des actes du huitième 
 DCCXXVIII. ERCHEMBERTUS, moine du mont Cassin en 890.--1. Notice, par Pertz. --I. Histoire des Lombards, depuis 774 jusqu' à l' an 889, avec notes.
 
 
-[0083] {#pl.218.0083}
+[83] {#pl.218.83}
 DCCXXIX. ANGILBERTUS, abbé de Corbie, en 890.--1. Notice par Fabricius. --I. Pièce de vers adressée à Louis, roi de France, sur le livre de la Doctrine chrétienne de saint Augustin
 DCCXXX. BERENGAUDUS . . . . , en 890.--Exposition sur lessept visions de l' Apocalypse.
 DCCXXXI. ETIENNE V, 109e pape de septembre 885 à août 891--Sa vie.--I. Lettres, diplômes et priviléges, au nombre de trente-trois, avec notes de Binius.
@@ -1577,7 +1576,7 @@ DCCLX. GOSBERTUS . . . . , au neuvième siècle.--I. Vers acrostiches à Guillau
 DCCLXI. LUITPRANDUS (le faux) . . .--1. Préface de l' edition de Mayence.--I Les vies des pontifes romains jusqu' à Formose, en 890.
 
 
-[0084] {#pl.218.0084}
+[84] {#pl.218.84}
 DCCLXII. ANONYMES du neuvième siècle.--I. Lettre des moines voyageurs, habitant sur le mont Olivet, au pape Léon III.--II. Homélies surdes décimes et le jeûne.--III. Sur la conversion d' un moine du Mans.--IV. Lettre du clergé de Ravenne à Charles le Jeune.--V. Fragment d' une histoire de la conversion au christianisme des Boïens et des Carentiens, en Allemagne, en 858.--VI. Le livre du comput, en cent cinquante-six chapitres, comprenant tout ce que l' on savait à cette époque sur le comput ecclésiastique, linissant par une pièce de vers techniques et rimés sur le comput.--VII. Histoire de la translation du corps du pape saint Corneille, avec une préface de l' abbé Lebeuf. --VIII. Des anciennes promotions des évêques, avec les formules, et une préface de Sirmond. --IX. Bénédiction de Dieu, ou comment il doit être béni.
 
 ### TOME CXXX, comprenant 1256 col. Prix: 7 fr. --1853.
@@ -1608,7 +1607,7 @@ DCCLXXVII ANASTASIUS III, 120e pape, d' août 911 à octobre 913.--1. Notice par
 ### TOME CXXXII, comprenant 1128 col. Prix: 7 fr. --1853.
 
 
-[0085] {#pl.218.0085}
+[85] {#pl.218.85}
 TOME CXXXII, comprenant 1128 col. Prix: 7 fr. --1853.
 DCCLXXVIII. REGINO, abbé de Prum, en 915.--1. Préface et notice de Pertz. --I. Chronique depuis l' ère chrétienne jusqu' en 917, et par un anonyme jusqu' en 967, avec variantes et notes de Pertz. --II. De la discipline ecclésiastique, et de la religion chrétienne, en deux livres, avec préface et notes de Baluze, et les éloges de divers écrivains, et des notes et pièces justificatives de Baluze. --III. De l' enseignement harmonique ou musical, avec avertissement de Gerbert.
 DCCLXXIX. BERTARIUS, prêtre verdunois, en 915.--I. Gestes des évêques de Verdun, avec préface de l' éditeur Waitz.
@@ -1634,7 +1633,7 @@ DCCXCVIII. JEAN XI, 126e pape, de mars 931 à janvier 936.--1. Notice par Cocque
 DCCXCIX. SEULEUS, archevêque de Reims, en 928.--1. Notice par Flodoard. --I. Concile de Reims où fut réglée la pénitence encourue par ceux qui avaient pris part à la guerre entre Robert et Charles, en 923.
 
 
-[0086] {#pl.218.0086}
+[86] {#pl.218.86}
 DCCC. LEON VII, 126e pape, de janvier 936 à juillet 939.--1. Notice par Mansi. --I. Lettres et priviléges, au nombre de quinze.
 DCCCI. STEPHANUS VIII (ou IX), 127e pape, de juillet 939 à novembre 942.--1. Notice par Cocquelines. --I. Deux priviléges.--2. Index sur les livres de Réginon.
 
@@ -1665,7 +1664,7 @@ TOME CXXXIV, comprenant 1024, col. Prix: 7 fr. --1853.
 DCCCXXI. ATTO, évêque de Verceil, en 960.--Prolégomènes de C. Burontius, son éditeur, en 1768.--2. De ses ouvrages--3. Préface de d' Acheri. --I. Son capitulaire.--II. Livre des calamités ecclésiastiques.--III. Ses lettres au nombre de onze.--IV. Exposition des Epìtres de saint Paul.--V. Dix-sept discours.--VI. Le polyptique, avec préfaces, gloses, notes et scholies du card. Maï --VII. Le même, édition de Mansi.
 
 
-[0087] {#pl.218.0087}
+[87] {#pl.218.87}
 DCCCXXII. ANONYMES.--I. Fragment d' anciennes prières en forme de litanies, en l' honneur de saint Eusèbe de Verceil--II. Nom des peuples de l' épiscopat de saint Eusèbe.--III. Dissertation sur les ATTO, tirée de Maï.
 DCCCXXIII. ADALGERUS, évêque, peut-être d' Augsbourg, en 964.--I Admonition à la recluse Nonsuinda, ou livre de l' étude des vertus.
 DCCCXXIV. S. BRUNO, archevêque de Cologne, en 965.--1. Notice par Fabricius. --2. Sa vie, par Ruotgerus, clere de Cologne.--3. Autre vie.--I. Un diplôme.
@@ -1689,7 +1688,7 @@ TOME CXXXVI, comprenant 1348 col. Prix: 7 fr. --1853.
 DCCCXXXVI. RATHERIUS, évêque de Vérone, en 974.--Ses Oeuvres suivant l' édition de Vérone de 1765, par les frères Ballerini. --1. Préface des éditeurs.--2. Vie de l' auteur.-- Première partie. I. Les praeloquia ou conversations, en six livres, avec préface et notes.--II. Vie de saint Ursmarus.--III Conclusion ou refus de céder son siége à un intrus.--IV. Phrénésie, ou objurgations contre certains personnages, avec notes et presque traduction de son latin semi-barbare.--V. Dialogue confessionnal d' un scélérat étonnant, du nom de Ratherius, évêque de Vérone (Critique du siècle sous son nom).--VI. Exhortations et prières.--VII. Relation lugubre en forme d' ìnvective contre quelques-uns, ou la translation d' un saint Metronus.--VIII. Décret et libelle contre des clercs ordonnés par Milon, l' usurpateur de son siége.--IX. Sur sa propre chute.--X. Du mépris des canons, en deux parties--XI. Conjecture sur une certaine qualité, ou critique de sa vie.--XII. Synodiques adressées à ses prêtres.--XIII. Sur un mariage illicite.--XIV. D' un discours in tile.--XV. Itinéraire à Rome.--XVI. Privilége accordé par l' empereur Otton. --XVII. Judicat ou fondations d' écoles pour les pauvres clercs.--XVIII. Des cleres rebelles--XIX. Discorde entre lui et ses cleres.--XX. Son apologétique.--XXI. Son testament.-- Deuxième partie. XXII. Ses lettres, au nombre de quatorze.--XXIII. Ses discours, au nombre de onze.-- Appendice. --[I] Documents sur Vérone.
 
 
-[0088] {#pl.218.0088}
+[88] {#pl.218.88}
 DCCCXXXVII. LIUTPRANDUS, évêque de Crémone, en 972.--1. Notice de l' édition de Pertz. --2. Fac-simile de manuscrits.--3. Notice de Fabricius. --4. Préface de l' édition de Muratori. --I. Histoire des gestes des rois et des empereurs, on Antapodosis, en six livres, avec notes et variantes de Pertz. --II. Livre des gestes d' Otton le Grand, empereur.--III. Relation de sa légation à Constantinople.-- Appendice. --5. Sur le faux Liutprand et les livres qui lui sont attribués, par Antonius Hispalensis. --6. Prologue de Jérôme de la Higuera, sur la chronique de Liutprand.
 DCCCXXXVIII. LIUTPRAND, diacre de Pavie et sousdiacre de Tolède.--I. Chronique avec les notes de Higuera et de Laurentius, depuis 666 jusqu' à 960.--1. Observations critiques sur le faux Liutprand.
 DCCCXXXIX. FOLQUINUS, moine de Saint-Bertin, en 975.--I. Cartulaire du monastère.
@@ -1713,7 +1712,7 @@ DCCCLIII. GESO, abbé de Tortone en 284.--1. Avertissement de Muratori. --I. Le 
 DCCCLIV. S. DUNSTAN, archevêque de Cantorbery, en 988.--1. Sa vie, par Osbernus, moine de cette église, avec préface de Mabillon. --2. Le Livre de ses miracles, par le même.--I. Une lettre.--II. Concorde régulière des moines et des religieuses de la nation anglaise.
 
 
-[0089] {#pl.218.0089}
+[89] {#pl.218.89}
 DCCCLV. ADALBERO, archevêque de Reims, en 988.--1. Notice de la Gallia. --I. Quarante-une lettres.--II. Introduction des moines dans le monastère de Mouson.
 DCCCLVI. FOLCUINUS, abbé de Lobes, diocèse de Cambrai, 990.--1. Notice de Fabricius. --I. Vie de S. Folcuinus, évêque de Térouane, près Boulogne, avec préface de Mabillon. --II. Des gestes des abbés de Lobes, avec préface de Pertz.
 DCCCLVII. ERKEMBALDUS, évêque de Strasbourg, en 991.--1. Notice de a Gallia. --I. Soupirs, quand il entendait chanter dans l' église.--II. Vers.--III. Lois municipales, données à la ville de Strasbourg, avec notes en français de Grandidier.
@@ -1738,7 +1737,7 @@ DCCCLXXI. TERALDUS,--I. Une lettre.
 DCCCLXXII. AMBLARDUS, abbé Solemniacensis. --I. Une lettre.
 
 
-[0090] {#pl.218.0090}
+[90] {#pl.218.90}
 DCCCLXXIII. ANONYMES.--I. De la fondation du monastère de Saint-Arnulphus de Metz.--II. Discours sur saínt Clodoaldus le Confesseur.--III. Libelle sur les successeurs de saint Hidulphus, in Vosago. --IV. Des gestes des évêques d' Auxerre, en 2 parties.--V Poëme sur le monastère de Jumiéges.--VI Ancien recueil de canons, avec préface et notes de Maï, et les auteurs qui y sont cités.--VII. Lettre canonique sur le devoir des prêtres, etc.
 DCCCLXXIV. MONUMENTS DIPLOMATIQUES--I. Lois ecclésiastiques des rois anglo-saxons du dixième siècle.
 DCCCLXXV. ALFRED le Grand, roi de 872 à 900.--I. Ses lois ecclésiastiques avec une préface, traduites du saxon par Guillaume Lombart.
@@ -1759,7 +1758,7 @@ DCCCLXXXII. BENEDICTUS, moine de Saint-André, sur le mont Soracte, en 1001.--1.
 DCCCLXXXIII. SILVESTRE II ou Gerbert, 140e pape, d' avril 999 à mai 1003.--I. Notice historique, par Noël Alexandre. --2. Notice de Fabricius. --3. Recherches sur les écrits de Gerbert. par l' Histoire littéraire de la France.--Ses Oeuvres, première partie. Sciences mathématiques. --I. De la division des nombres--II. La géométrie, avec figures, et préface de Pezius --III. Lettre sur la cause de la diversité des aires dans le triangle équilatéral.--IV. Lettre sur la cónstruction de la sphère, avec préface de Mabillon. --V. Du rationnel et de la manière de se servir de la raison, avec préface de Pezius.--Deuxième partie. Des choses ecclésiastiques. --VI. Discours sur l' information des évêques.--VII. Le Livre du corps et du sang du Seigneur, avec préface de Pezius. --VIII. Extraits authentiques du concile de l' abbaye de Saint-Basle, avec préface tirée des Actes de la province ecclésiastique de Reims. --IX. Concile de Ravenne et autres.-- Troisième partie. Lettres et diplômes. --X. Lettres avant son pontificat, au nombre de deux cent dix-huit.--XI. Lettres et décrets pendant son pontificat, au nombre de seize.--XII. Cinq pièces de vers.--XIII. Ecrits apocryphes ou d' autres auteurs, actes du concile de Reims tenu à Saint-Basle.--XIV. Lettre de l' abbé Léon legat.--XV. Deux conciles.
 
 
-[0091] {#pl.218.0091}
+[91] {#pl.218.91}
 DCCCLXXXIV. PURCHARDUS, moine d' Augia la Riche, en 1003.--1 Notice de Jean Egon. --I. Poëme sur les gestes de l' abbé Witigowon, avec préface de Pertz.
 DCCCLXXXV. GOZPERTUS, abbé de Tegernseen, en Autriche, en 1003.--I. Dix-neuf lettres, avec préface de Pezius.
 DCCCLXXXVI.--THIETPALDUS, moine de Tegernseen, en 1003.--I. Lettre contre Aristote.
@@ -1786,7 +1785,7 @@ CMIV. BENOIT VIII, 144e pape, de juillet 1012 à juillet 1024.--1. Notices de Ma
 TOME CXL, comprenant 1136 col. Prix: 7 fr. --1853.
 
 
-[0092] {#pl.218.0092}
+[92] {#pl.218.92}
 CMV. S. HENRICUS II, empereur d' Allemagne de 1002 à 1024.--1. Commentaires préliminaires par les Bollandistes. --2. Gravure de sa couronne, de son tombeau, d' un buste renfermant ses reliques.--3. Fragment de ses actes par Adelboldus.--4. Sa vie par un anonyme.--5. Le livre de ses miracles en deux parties.--6. Appendice contenant la gravure du sceau, du manteau, d' une croix et autres ornements de saint Henri, conservés à Bamberg.--7. Autre vie jointe à ce le de sainte Conégonde, sa femme, avec préface de Mabillon. --I. Ses lois et constitutions.--II. Ses diplômes ecclésiastiques, au nombre de cent trente-neuf.--III. Discours prononcé au concile de Francfort.
 CMVI. THANGMARUS, prétre de Hildesheim, en 1025. I. Vie de saint Bernwardus, évêque de cette ville, avec préface de Pertz, et fac-simile du manuscrit et vignette, sulvi de ses miracles.
 CMVII ALPERTUS. moine de Saint-Symphorien de Metz en 1024.--1. Notice de Pertz. --I Des évêques de Metz.--II. De la diversité des temps, en deux livres.
@@ -1805,7 +1804,7 @@ CMXVI. DUDO. doyen de S. Quentin de Noyon en 1029.--1 Notice par Waitz. --I. Des
 CMXVII. GAUSLINUS, archevêque de Bourges, en 1027.--1. Notice de la Gallia et de la France littéraire. --I. Deux lettres.--II. Discours sur saint Martial.
 
 
-[0093] {#pl.218.0093}
+[93] {#pl.218.93}
 CMXVIII. ADALBERO, évêque de Laon en 1030.--1. Notice d' après la Gallia et la France littéraire. --1. Poëme (satirique), en 430 vers, adressé au roi Robert, avec notes critiques d' Adrien de Valois.
 CMXIX. GUILLELMUS V, duc d' Aquitaine en 1030--1. Notice par la France littéraire. --I. Sept lettres.--II. Un diplôme.
 CMXX. GUILLELMUS I, abbé de Saint Germain-des-Prés en 1031.--1. Notice par la Gallia. --I. Une lettre.
@@ -1833,7 +1832,7 @@ CMXLI. POPPO, archevêque de Trêves, en 1045.--1. Notice par la Gallia. --I Une
 CMXLII. ANGELRANNUS, abbé de Saint-Richer d' Amiens, en 1045.--1. Notice de la Gallia. --2. Sa vie, par Hariulfus. --3. Autre, par Ingelramnus, en vers.
 
 
-[0094] {#pl.218.0094}
+[94] {#pl.218.94}
 CMXLIII. PAPIAS, le grammairien, vers 1080.--1. Notice par Oudin.
 CMXLIV. ROTBERTUS, évêque de Londres en 1045--1. Notice par Mabillon. --I. Une charte
 CMXLV. GARCIAS, moine de Saint Michel de Cusan, en Roussillon, en 1045.--I. Lettre sur l' origine de son monastère.
@@ -1857,7 +1856,7 @@ CMLIX. GERARDUS I, évêque de Cambray, en 1051.--1 Notice par Leglay. --I. Acte
 CMLX. HUGO, évêque de Langres, en 1051.--1. Notice de la Gallia. --I. Traité du corps et du sang de Notre Seigneur Jésus-Christ, contre Bérenger.
 
 
-[0095] {#pl.218.0095}
+[95] {#pl.218.95}
 CMLXI. HALINARDUS, évêque de Lyon, en 1052.--1. Notice de la Gallia. --2. Sa vie par un anonyme, avec préface de Mabillon. --I. Trois lettres.
 CMLXII. JORDANUS, évêque de Limoges, en 1052.--1. Notice de la Gallia. --I. Une lettre.--II. Deux diplômes.--III. Actes du deuxième concile de Limoges.
 CMLXIII. GUIDO de CASTELLIONE, archevêque de Reims, en 1053--1. Notice de la Gallia. --I. Cinq diplômes.--II. Son épitaphe.
@@ -1880,7 +1879,7 @@ CMLXXV. JEAN, évêque de Sabine, en 1059.--1. Notice a Ughelli. --I. Plainte co
 CMLXXVI. HUMBERTUS, cardinal, évêque de Blanche-Selve ou Ste-Rufine, en 1061.--1. Notices de Eggs. de Fabricius, de la Fran. litt. et de Gallandus. --I. Livre contre les calomnies des Grecs--II. Traduction du livre d' un certain Nicétas, contre les Latins.--III Réponse à ce libelle.--IV. Courte relation de ce qu' ont fait les apocrisiaires de l' Eglise romaine et de leur anathème contre l' empereur Michel.--V. Contre les Simoniaques, en 3 livres, avec préface de Martenne. --VI. Fragment d' une dispute avec les Grecs.--2. Dissertation de Mabillon, sur le pain Eucharistique azyme et fermenté.
 
 
-[0096] {#pl.218.0096}
+[96] {#pl.218.96}
 CMLXXVII. ADELMANNUS, évêque de Brescia, en 1061.--1. Notice de la Fran. litt. --I. Epìtre à Bérenger sur le sacrement de l' Eucharistie.--II. Rhythme alphabétique sur les hommes illustres de son temps, avec notes de Mabillon.
 CMLXXVIII. Nicolas II, 152e pape, de décembre 1058 à juillet 1061--1. Notices de Ciaconius et de Jaffe. --I. Quarante lettres et diplômes, avec une fausse lettre d' Ulricus
 CMLXXIX. HUGO II. évêque de Nevers, en 1065.--1. Notice de la Gallia. --I. Une lettre.
@@ -1913,7 +1912,7 @@ S. PIERRE DAMIEN (suite).--10. Préface et quelques nouveaux détails sur sa vie
 ### TOME CXLVI, comprenant 1524 col. Prix: 7 fr. --1853.
 
 
-[0097] {#pl.218.0097}
+[97] {#pl.218.97}
 TOME CXLVI, comprenant 1524 col. Prix: 7 fr. --1853.
 CMXCIV. OTHLONUS, prêtre et moine du couvent de Saint-Emmerammus, à Ratisbonne, en 1073.--1. Sa vie et ses écrits par Pezius. --2. Autre notice par Pertz. --3. De ses tentations, de ses diverses fortunes et de ses écrits par un anonyme. --I. Le dialogue des trois questions.--II. Des mystères du nombre trois.--III. Lettres sur les causes de la permission (de l' existence) des biens et des maux.--IV. De la course spirituelle.--V. Sur un miracle.--VI. De l' admonition des clercs et des laïques.--VII. De la course spirituelle, en vers et en treute-neuf chapitres, le IIe est intitulé: De Libris gentilium vetandis et de studio sacrae lectionis.--VIII. Le livre des proverbes, par ordre alphabétique.--IX. Discours sur la fête des apôtres.--X. Le livre des visions.--XI. De la translation des reliques de saint Denis, de la France au couvent de Saint Emmerammus.--XII. Vie de saint Wolfgangus, avec préface de Waitz. --XIII. La vie du même, en vers.--XIV. Messe du chrême.--XV. Vie de saint Boniface.--XVI. Discours en langue théodisque, avec traduction latine.
 CMXCV. ADAM, chanoine de Brême, en 1076.--1. Notice par Pertz. --I. Gestes des évêques de l' Eglise de Hambourg, edition de J. Lappenberg, avec variantes et notes.--II. Description des îles de l' Aquilon.--III. Courte chronique de Brême, de 755 à 1071.
@@ -1921,7 +1920,7 @@ CMXCVI. S. JEAN GUALBERTUS, abbé, fondateur de la congrégation de Vallombreuse
 CMXCVII. GUNDECHARUS, évêque d' Eichstadt, en 1073.--1. Notice par Pertz. --I. Le livre pontifical de cette église, avec variantes et notes, jusqu' en 1544.--II. Des évêques d' Eichstad, par un anonyme, édition de Bethmann, avec variantes et notes.
 
 
-[0098] {#pl.218.0098}
+[98] {#pl.218.98}
 CMXCVIII. LAMBERTUS Hersfeldensis, vers 1085.--1. Dissertation préliminaire par L. Fr. Hesse, avec notes et suppléments de Waitz. --I. Ses annales de l' an 1040 à 1077, avec variantes et notes.
 CMXCIX. PIERRE, moine de Maillezais, en 1073.--1. Notice.--I. De l' antiquité et du changement en mieux de l' ile de Mallea, et de la translation du corps de saint Rigomer, ou de la fondation de son monastère, en deux livres.
 M. ALEXANDRE II, 153e pape, de septembre 1061 à avril 1073.--1. Notices de Ciaconius, de Mansi et de Jaffé. --I. Cent cinquante-deux lettres et diplômes.-- Appendice. --[I.] Quatre lettres.
@@ -1947,7 +1946,7 @@ MXVI. LANDULFUS, le Vieux, clerc de Milan de 1045 à 1050.--1. Notice de Wattemb
 MXVII. S. GERALDUS, abbé et fondateur de Silva Major, de 1080 à 1095.--1. Sa vie par un anonyme, avec préface de Mabillon. --I. Vie de saint Adelandus.--II. Une charte.--III. Commémoration pour quelques frères.
 
 
-[0099] {#pl.218.0099}
+[99] {#pl.218.99}
 MXVIII. FOLCARDUS, moine de Sithiu (Diocèse de Saint-Omer).--1. Notice de Cave. --I. Vie de saint Bertin, ses miracles, son corps, avec préface de Mabillon. --II. Vie de saint Jean Beverlacensis, avec préface de Bollandus. --III. Vers sur saint Vigorus.--IV. Douteux. Vie de saint Audomarus.--V. Autre, de saint Oswaldus, avec préface de Mabillon.
 MXIX. EUSEBIUS BRUNO, évêque d' Angers, en 1081.--1. Notice de la Gallia. --I. Lettre à maître Bérenger, sur l' Eucharistie.
 MXX. GEBUINUS, archevêque de Lyon en 1082.--1. Notice de la Gallia. --I. Une lettre.
@@ -1967,7 +1966,7 @@ MXXVIII. MATHILDE.--I. Deux chartes.--II. Autre vie de Mathilde, en prose.
 MXXIX. BERNOLDUS, ou Bernaldus, ou Bertholdus, prêtre de Constance, en 1060.--1. Notice par Gretser. --I. Traité des sacrements des excommuniés, d' après les Pères.--II. Apologie de l' excommunication portée par Grégoire VII.--III. Utile altercation entre Bernoldus et Alboinus sur l' incontinence des prêtres, en sept lettres.--IV. Apologétique des décrets portés par Grégoire VII, dans le synode romain, en vingt-quatre chapitres.--V. Lettres à Bernoldus sur la condamnation de ceux qui s' efforcent d' infirmer les actes du pape et du synode romain, et sur les sacrements des excommuniés.--VI. De la fuite de la communion avec les excommuniés, de la réconciliation des tombés, et de l' autorité des actes des conciles et des pontifes romains.--VII. Raisons apologétiques contre les objections des schismatiques.--VIII. Lettre à Adalbert, évêque, sur la loi d' excommunication, et qu' il faut plutôt obéir au pape qu' à son propre pasteur.--IX. Qu' il faut éviter les excommuniés et ceux qui communiquent avec eux, suivi de deux lettres.--X. Traité du devoir des prêtres, et de trois autres traités.--XI. Sa chronique, de 1072 jusqu' à 1100, avec préface de Pertz, suivi des Annales de Gengebal. --XII. Nécrologe de 1219 à 1267.--XIII. Catalogue des souverains pontifes reconnus comme saints au nombre de cent soixante-deux, jusqu' en 1099.--XIV. La chronique du V. Bède.-- Deuxième partie. --XV. Id., de 1055 à 1100.
 
 
-[0100] {#pl.218.0100}
+[100] {#pl.218.100}
 MXXX. SIGEFRID, archevêque de Mayence, en 1071.--I. Synode de Mayence, où fut déposé Charles, évêque simoniaque de Constance.--II. Six lettres, suivies de celles de Waltram, d' Etienne, d' Anselme de Cantorbéry et d' Hesson le scolastique.
 Addition à Bernoldus. XVI. De la condamnation réitérée de Bérenger l' hérésiarque, avec préface et notes de Chifflet.
 
@@ -1989,7 +1988,7 @@ MXLIII. ANONYME.--I. Chronique normande, 1041 à 1085, avec préface de Muratori
 MXLIV. GAUFREDUS Malaterra, moine, vers 1090.--1. Préface de Muratori, et de J. B. Carusius. --I. Histoire de la conquête de la Sicile, de la Calabre, etc., par Robert Guiscard et les Normands, en quatre livres.--2. Appendice au quatrième livre, de 1027 à 1265.
 
 
-[0101] {#pl.218.0101}
+[101] {#pl.218.101}
 MXLV. GUILLAUME I, le Conquérant, en 1087.--1. Ses gestes par Willelmus, de Poitiers, son contemporain.--2. Guerre contre Hérold, le roi des Anglais.--3. Généalogie des ducs de Normandie.--4. Diverses épitaphes.--5. Noms des nobles qui le suivirent en Angleterre.--6. Noms des nobles auxquels il distribua des terres.--I. Ses dernières paroles sur son lit de mort.--II. Quatre lettres.--III. Ses lois, trois textes français et deux latins.--IV. Autres lois.--V. Concile tenu à Lillebonne, en Normandie, l' an 1080.--VI. Anciennes coutumes normandes, confirmées dans ce concile.--VII. Lois d' Edouard qu' il confirma.--VIII. Autres lois d' Edouard en idiome normand (français) et latin.--IX. Anciens statuts sur la tenue du parlement.--X. Son discours avant le combat. XI. Diplômes au nombre de trentequatre.
 MXLVI. DURANDUS, abbé Troarnensis, en 1088.--1. Notice de Gallandus. --I. Livre du corps et du sang de Notre-Seigneur Jésus-Christ, contre Bérenger et ses disciples.--II. Epitaphes.
 MXLVII. GUITMUNDUS, archevêque d' Aversa, en 1089.--1. Notice par Fabricius. --I. De la vérité du corps et du sang de Jésus-Christ dans l' Eucharistie, contre Bérenger, dialogue en trois livres.--II. Confession sur la sainte Trinité, sur l' humanité de Jésus-Christ et sur la vérité du corps et du sang du Seigneur.--III. Lettre à Erfastus sur le même sujet.--IV. Prière à Guils laume le Conquérant, pour refuser l' évêché.
@@ -2005,7 +2004,7 @@ MLIII. HERIMANNUS, évêque de Metz, en 1090.--1. Notice de la Gallia. --I. Sur 
 MLIV. THEODORICUS, moine de Saint-Ouen, en 1090.--1. Notice de la France littéraire. --I. Vie de saint Ouen, en vers.
 
 
-[0102] {#pl.218.0102}
+[102] {#pl.218.102}
 MLV. GUIDO, abbé de Farfa, (Etats-Pontificaux), en 1090.--1. Notice de Fabricius. --I. La discipline de l' abbaye, et du monastère de Saint-Paul à Rome.-- Appendice. --2. Préface au Cartulaire de Farfa, par Grégoire le moine.
 MLVI. ARIBO, le Scolastique, en 1090.--1. Préface de Gerbert. --I. La musique.
 MLVII. HENRI, clerc, Pomposianus, en 1092.--1. Préface de Montfaucon. --I. Lettre à Etienne, contenant le catalogue de la bibliothèque de l' abbaye.
@@ -2037,7 +2036,7 @@ MLXXVII. Le B. URBAIN II, 156e pape, de mars 1088 jusqu' en juillet 1099.--1. Sa
 MLXXVIII. VALCANDUS, moine de Moyen-Moutier, en Lorraine, vers 1014.--1. Notice de la France littéraire. --I. Vie de saint Hidulphe, fondateur de Moyen-Moutier.--II. Ses successeurs.--III. Vie de saint Déodat, avec préface de Bollandus.
 
 
-[0103] {#pl.218.0103}
+[103] {#pl.218.103}
 MLXXIX. GUDINUS, moine de Luxeuil, en . . . . sous le roi Robert.--I. Chant sur la mort du professeur Constantius.
 MLXXX. WIDO, moine, vers l' an 1000.--I. Lettre à Héribert, archevêque de Cologne.
 MLXXXI. RAYMUNDUS Arnallus, moine de saint Victor, en 1065.--I. Lettre à son abbé.
@@ -2068,7 +2067,7 @@ MCI. ANGILBERTUS Pusterla, archevêque de Milan, en 860.--1. Notice d' Ughelli. 
 MCII. ANDRE, prêtre de Bergame, en 877.--I. Chronique depuis le temps de Narsès, et plus au long de 753 à 876.
 
 
-[0104] {#pl.218.0104}
+[104] {#pl.218.104}
 MCIII. PIERRE le Bibliothécaire, en 892.--I. Abrégé de l' Histoire des Francs, de 715 à 898.
 Appendice au dixième siècle.
 MCIV. ANONYME.--I. Panégyrique, en vers, de l' empereur Berenger, en 916, avec préface de Pertz.
@@ -2100,7 +2099,7 @@ Index sur les Oeuvres de saint Bruno.
 TOME CLIV, comprenant 1456 col. Prix: 7 fr. --1853.
 
 
-[0105] {#pl.218.0105}
+[105] {#pl.218.105}
 MCXVII. HUGO, abbé de Flavigny (dioc. d' Autun), né en 1065, mort vers 1140.--1. Notice par Pertz. --2. Fac simile des manuscrits.--3. Nécrologe jusqu' à 999.--I. Sa chronique, en deux livres, de la naissance de Jésus-Christ à 1102.--II. Série des abbés de Flavigny.
 MCXVIII. Le R. WOLPHELMUS, abbé de Brunwiller, près de Cologne, vers 1091.--Sa vie par Conrad, son disciple.--I. Du sacrement de l' autel contre Bérenger.--II. Vers sur les deux testaments.
 MCXIX. EKKEHARDUS Uraugiensis, vers 1095.--1. Préface de Pertz. --2. Prooemium de Waitz, l' éditeur.--I. Chronique Wirziburgense (de Wirtzbourg Franconie), de la naissance de Jésus-Christ à 1057.--II. Chronique universelle, avec un abrégé d' Eusèbe, d' après saint Jérôme.--III. Extraits de la vie d' Alexandre le Grand.--IV. De l' origine des Francs.--V. Histoire des Goths.--VI. Histoire des Amazones.--VII. De l' origine des Huns.--VIII. Histoire des Lombards et actes de Charles le Grand.--IX. De l' origine des Saxons, jusqu' à l' an 1106.-- Deuxième partie, de 1106 à 1125.--II. Hierosolymita, ou de l' oppression et de la délivrance de l' Eglise de Jérusalem.--XI. Une lettre.
@@ -2121,7 +2120,7 @@ MCXXVIII. GODEFROY DE BOUILLON, duc de Lorraine, premier roi de Jérusalem, en 1
 MCXXIX. ALEXIS I, Comnène, empereur de Constantinople, de 1081 à 1118.--I. Lettre, pour demander des secours aux princes chrétiens, en 1095, avec une autre lettre sur le même sujet, du patriarche de Jérusalem et autres évêques.
 
 
-[0106] {#pl.218.0106}
+[106] {#pl.218.106}
 MCXXX. ANSELME, comte de Ribemont, en 1098.--I. Lettre sur le siége d' Antioche.
 MCXXXI. ODON, évêque de Bayeux, en 1096.--I. Charte.
 MCXXXII. HUGON, archevêque d' Edesse.--I. Lettre à l' archevêque de Reims, en envoyant les reliques de saint Thaddée et du roi Abgare.
@@ -2155,7 +2154,7 @@ TOME CLVI, comprenant 1268 col.--Prix: 7 fr. 1853.
 MCLVII. GUIBERT le venérable, abbé de Sainte-Marie de Nogent, mort en 1124.--Ses Oeuvres, d' après l' édit. de d' Achery. Paris. 1651.--1. Dédicace à Mathieu Molé.
 
 
-[0107] {#pl.218.0107}
+[107] {#pl.218.107}
 2. Au lecteur.--3. Sa vie.--4. Témoignages.--I. Morales sur la Genèse, en dix livres.--II. Tropologies sur Osée, Amos et les lamentations de Jérémie, en cinq livres.--III. Traité de l' incarnation, contre les Juifs, en trois livres.--IV. Lettre, sur le pain donné à Judas et sur la vertu du corps de Notre-Seigneur.--V. De la louange de sainte Marie.--VI. De la virginité.--VII. Sur les reliques des saints, en quatre livres.--VIII. Les gestes de Dieu, par la main des Francs, histoire des croisades, en huit livres.--IX. Sa vie, ou ses monodies, en quatre livres.--Appendice à cette vie.--6. Miracles de sainte Marie de Laon et des gestes du B. Barthélemy, évêque de Saint-Norbert. par le moine Hermann. --7. Notes de d' Achery sur les II. V, VII, IX.--8. Vie de saint Geremarus, abbé; du B. Simon, de sainte Salaberge.
 MCLVIII. HUGUES III, archevêque de Rouen, de 1139 à 1164.--I. Contre les hérétiques de son temps, en trois livres.
 MCLIX. ROBERTUS de Monte.--I. Auctarium à la chronique de Sigebert, dans le t. CLX de la Patrol.
@@ -2186,7 +2185,7 @@ MCLXXIV. Saint ANSELME, d' abord abbé du Bec, puis archevêque de Cantorbéry, 
 TOME CLVIII, comprenant 1226 col.
 
 
-[0108] {#pl.218.0108}
+[108] {#pl.218.108}
 1. Dédic. à Nic. Colbert, abbé du Bec.--2. Prologue et censure, ou examen critique de tous ses ouvrages.--3. Sa vie par Eadmerus son disciple, en deux livres.--4 Supplémentà cette vie.--5. Ses miracles, en vers.--6. Autre vie plus abrégée.--7. Tableau chronologique de sa vie.--8. Son éloge, sa mort, ses épitaphes, en vers.-- Première partie, dogmatique. --I. Monologe sur l' essence de la divinité.--II. Le Prosloge, ou de l' existence de Dieu.--III. Son apologie contre Gaunilon--IV. De la foi de la Trinité et de l' incarnation du Verbe, contre les blasphèmes de Roscelin.--V. De la procession du Saint-Esprit, contre les Grecs.--VI. Dialogue sur la chute du diable.--VII. Pourquoi Dien s' est fait homme, en deux livres.--VIII. De la conception virginale et de l' origine du péché.--IX. Dialogue de la vérité.--X. De la volonté.--XI. Dialogue du libre arbitre.--XII. Traité de l' accord de la prescience et de la prédestination, et de la grâce de Dieu avec le libre arbitre.--XIII. Réponse à trois questions, surtout du pain azyme et fermenté.--XIV. Sur les variétés des cérémonies des sacrements, réponse à une lettre de Walerannus.--XV. Sur les prêtres concubinaires.--XVI. Sur le mariage entre parents.--XVII. Dialogue du grammairien--XVIII. De la volonté de Dieu.--Deuxième partie, ouvr. ascétiques et parénétiques. --XIX. Seize homélies.--XX. Sur la passion du Seigneur.--XXI. Sur le mépris des choses temporelles et le désir des éternelles.--XXII. Exhort. à un mourant.--XXIII. Deux poëmes sur le mépris du monde.--XXIV. Le livre des méditations et des prières.--XXV. Méditations sur le miserere. --XXVI. soixante-quinze oraisons ou prières.--XXVII. Traité de la paix et de la concorde.--XXVIII. Traité ascétique.--XXIX. Hymnes et cantiques sur la Sainte-Vierge.--XXX. Vers sur son prédécesseur Lanfranc.--XXXI. Quelques-unes de ses paroles.--XXXII.-- Troisième partie. --XXXIII. Lettres au nombre de quatre cent quarantecinq en 4 livres, avec les notes de Jean Picard.
 
 ### TOME CLIX, comprenant 1156 col.
@@ -2203,7 +2202,7 @@ MCLXXXI. GISLEBERTUS Crispinus, abbé de Westminster, en 1127.--Notice de Fabric
 ### TOME CLX, comprenant 1252 col. Prix: 7 fr. --1854.
 
 
-[0109] {#pl.218.0109}
+[109] {#pl.218.109}
 TOME CLX, comprenant 1252 col. Prix: 7 fr. --1854.
 MCLXXXII. SIGEBERTUS, moine de Gembloux (dioc. de Namur), mort en 1112.--1. Sa vie et gestes, par son éditeur Conrad Bethmann. --I. Sa chronique, depuis l' an 381, jusqu' à l' an 1106.--Puis, il revoit et augmente son oeuvre jusqu' à l' an 1111.--2. Publiée par Anselme, avec notice, de l' an 1112, jusqu' à l' an 1123, avec des extraits des autres historiens. A dater de 1024, jusqu' à 1112, il compose lui-même, tout en empruntant à d' autres.--3. Continuée de 1112 à 1135, par Anselme de Gemblours.--4. De 1136 à 1148, par un continuateur anonyme de Gembloux.--5. Reprise de 771 à 1104, dans le Auctarium Gemblacense. --6. Reprise de 651 à 1168, dans le Auctarium Aquicinense (Anchin près de Douai).--7. Reprise de 597-1005, jusqu' à 1163, dans le Auctarium Affligemense (Afflighem près de Gand).--8. Continuation de 1149 à 1187, par la Cont. Aquicinctina. --9. De 1202 à 1237 dans la Cont. Bergensis. --10. Reprise de 610 à 1149, dans le Auctarium Hasnoniense. --11. De 640 à 820, dans le Auct. Withiense. --12. De 795 et 840, dans le Auct. Sti-Jodoci (S. Josse dioc. d' Amiens).--13. de 1114 à 1125, dans la Cont. Atrebatensis. --14. De 1114 à 1334, dans la Cont. Tornacensis. --15. De 928 à 1145, dans l' Auct. Laudunense. --16. De 419 à 888 dans l' auct. Corbeiense. --17. De 1114 à 1156, dans la Cont. praemonstratensis. --18. De 1114 à 1164, dans la Cont. Burburgensis. 19. De 1114 à 1163, dans la Cont. Valcellensis. --20. De 649 à 1163, dans l' auct. Bellovacense. 21. De 1164 à 1234, dans l' auct. Mortui-Maris (Mortemar, près Rouen).--22. De 382 à 1154, dans l' auct. Ursicampinum (Ourchamp, dioc. de Noyon).--22. De 424 à 1203, dans l' auct. de Nicolas, d' Amiens.--24. De 385 à 1100, dans l' auct. de Robert du Mont Saint-Michel.--25. Du même de 1101 à 1186.--De Sigebert. II. Le livre des écrivains ecclésiastiques, avec notice de la France littéraire et les scholies d' Aubertus Miraeus et une table des écrivains dont il a parlé.--III. Les gestes des abbés de Gembloux, avec une continuation par Godeschalcus, prose et vers.--De la combustion du monastère de Gembloux par l' abbé Guibertus. --IV. La vie de Wichertus, fondateur de l' abbaye et ses miracles par un anonyme.--V. Vie de Deoderic, évêque de Metz.--VI. La vie du roi saint Sigebert.--VII. Vie de saint Maclou, de saint Theodardus, de saint Lambert.--VIII. Discours sur sainte Lucie.--IX. Lettre sur la différence des quatre temps.--X. Trois lettres, une contre le pape Pascal; deux contre les calomnies des laïques, à l' égard des prêtres mariés, la troisième lettre à Hildebrand calomniant la puissance royale.--Les éditeurs n' ont pas publié ces trois lettres à cause de quelques calomnies contre les papes. Nous ne croyons pas que cette suppression fût nécessaire; l' autorité des souverains Pontifes est assez fortement assise pour n' avoir pas besoin qu' on cache que ques fausses accusations.--XI. Rhythme sur sainte Lucie.--XII. Fragment sur saint Lullus.
 MCLXXXIII. MARTINUS Polonus, moine faussement ainsi nommé, d' après l' édition de 1849 de Szlachtoweski et Koepke, qui croient que c' était quelque moine italien.--I. Les chroniques et gestes des ducs ou princes polonais. On sait qu' il est l' auteur de la fable de la papesse Jeanne. Partie retranchée par les éditeurs; suppression sur laquelle nous faisons la même remarque que pour la précédente.
@@ -2212,7 +2211,7 @@ MCLXXXV. JEAN Marsicanus, évêque de Tusculum, en 1112.--Notice d' Ughelli. --I
 MCLXXXVI. ODO, le bienheureux, évêque de Cambrai, en 1113.--1. Notice de Le Glay. --2. Autre de Mabillon. --3. Autre de la France litt. --I. Exposition sur le canon de la messe.--II. Du péché originel, en trois livres.--III. Dispute contre un Juif.--IV. Du blasphème contre le Saint-Esprit.--V Des canons des évangiles.--VI. Homélie sur le fermier d' iniquité.--VII. Huit diplômes.--Appendice. 4. Le songe d' Odon, par Godefroi de Reims.
 
 
-[0110] {#pl.218.0110}
+[110] {#pl.218.110}
 MCLXXXVII. WALTERUS, évêque de Châlons sur Saône, en 1109.--1. Notice de la Gallia. --I. Forme de l' élection.--II. Sept diplômes.
 MCLXXXVIII. RADULFUS Tortarius (Raoul Tortaire), moine de Fleury, en 1115.--1. Notice de la France litt. --I. Les miracles de saint Benoît.--II. Autre relation, en vers.
 
@@ -2241,7 +2240,7 @@ MCCI. SEHERUS, premier abbé du monastère Calmosiasensis (diocèse de Toul), en
 MCCII. JEAN diacre, moine de Saint-Ouen, en 1117.--1. Notice de la France litt. --1. Quatre discours.
 
 
-[0111] {#pl.218.0111}
+[111] {#pl.218.111}
 MCCIII. ANSELME le Scolastique et chanoine de Laon, en 1117.--1. Notice de Oudin et de la France litt. --I. Enarration sur le Cantique des cantiques.--II. Autres, sur saint Matthieu.--III. Autres sur l' Apocalypse.--IV. Une lettre.
 MCCIV. LEO Marsicanus, cardinal évêque d' Ostie, en 1118.--I. Une chronique, dans le tome CLXXIII.
 MCCV. RICHARDUS, cardinal, archevêque de Narbonne, en 1118.--1. Notice de la Gallia. --I. Récit des persécutions essuyées de la part d' Aimeric, vicomte de Narbonne.--II. Cinq lettres et diplômes.
@@ -2265,7 +2264,7 @@ MCCXVIII. GUILLAUME de Champeaux, évêque de Châlons-sur-Marne.--1. Notice de 
 MCCXIX. CALIXTE II, cent cinquante-neuvième pape, de février 1119 à décembre 1124.--1. Notices de Mansi, de Ciaconius et de Pandulphus. --2. Commentaire de Hesson le scholastique, sur le traité de paix entre Calixte et Henry V, en 1119, et sur le concile de Reims, avec préface de Gretser. --3. Confirmation de son élection.--4. Notice diplomatique de Jaffé. --I. Deux cent quatre-vingt-deux lettres et priviléges.--II. Six lettres de divers personnages au pape.--III. Le concordat de Worms, en 1122.--IV. Canons du concile de Latran, en 1123.-- Ecrits supposés. --5. Avertissement de la France littéraire. --I. Le livre des miracles de saint Jacques apôtre.--II. Quatre discours sur saint Jacques.--III. De la naissance et de la mort des Pères, dans le t. LXXXV de la Patrologie. --IV. Vie de saint Jacques, évêque de Tarentaise, avec préface des Bollandistes.
 
 
-[0112] {#pl.218.0112}
+[112] {#pl.218.112}
 MCCXX. RADULFUS, archevêque de Reims, en 1124.--Notice de la Gallia. --I. Six lettres.--II. Sept diplômes.
 MCCXXI. CONON, cardinal, évêque de Préneste, en 1124.--1. Notice d' Ughelli. --I. Neuf lettres.
 MCCXXII. ERNULFUS, évêque de Rochester, en 1124.--1. Notice de l' Anglia sacra. --I. Recueil des histoires de cette église, depuis sa fondation jusqu' en 1124, avec notes de Warthon. --II. Lettres sur les mariages incestueux.
@@ -2293,7 +2292,7 @@ MCCXXIX. COSMAS, doyen de l' Eglise de Prague, en 1125.--1. Prolégomènes de so
 MCCXXX. ALBERICUS Aquensis, gardien de l' Eglise d' Aix ou Dax en France, en 1125.--1. Notice de Fabricius. --I. Histoire de l' expédition de Jérusalem, en douze livres.
 
 
-[0113] {#pl.218.0113}
+[113] {#pl.218.113}
 MCCXXXI. FRANCO. abbé d' Afflighem, dans le Brabant, en 1125--1. Notice de Fabricius --I. De la grâce de Dieu, en douze livres.--II. Deux lettres.-- Appendice. --[I] La chronique d' Afflighem, par un moine anonyme, depuis 1084, jusqu' en 1096. [II.] La vision de l' abbé Fulgence, en 1109.
 MCCXXXII. HUGO de Ribodimont, en 1125.--1. Notice de la France littéraire. --I Lettre sur l' origine de l' âme et le péché originel.
 MCCXXXIII. PONTIUS, abbé de Cluny, en 1125.--1. Notice de la Gallia. --I. Ses statuts.--II. Deux préceptes.--2. Lettre d' Hugo, moine de Cluny à Pontius.--3. Six donations faites à Cluny, sous le régime de Pontius.
@@ -2324,7 +2323,7 @@ MCCLII. RUPERT, abbé du monastère de Saint-Héribert de Tuitium (Deutsch), sur
 ### TOME CLXVIII, comprenant 1664 col.
 
 
-[0114] {#pl.218.0114}
+[114] {#pl.218.114}
 TOME CLXVIII, comprenant 1664 col.
 RUPERT (suite).--III. Commentaires sur les douze petits prophètes, en trente et un livres.--IV. Sur le Cantique des cantiques, touchant l' incarnation, en sept livres.--V. Sur Job.--VI. Sur l' Ecclésiaste.--VII. Sur saint Matthieu, touchant la gloire et l' honneur du Fils de l' Homme, en treize livres.--VIII. Hymne au Saint-Esprit.--7. Index alphabétique sur ce volume.
 
@@ -2345,7 +2344,7 @@ TOME CLXXI, comprenant 1833 col. Prix: 8 fr. --1854.
 MCCLVIII. HILDEBERT, le Vénérable, d' abord évêque du Mans, 1097, puis archevêque de Tours, en 1125, mort en 1134. Ses oeuvres, d' après l' édition de D. Beaugendre, revue et augmentée par M. l' abbé Bourassé. --1. Dédicace de Beaugendre.--2. Préface de l' abbé Bourassé. --3. Autre du premier éditeur.--4. Sa vie, d' après ses écrits.--5. Antre, d' après les gestes des évêques du Mans, suivie des notes du D. Loyauté. --6. Témoignages des auteurs.--I. Ses lettres au nombre de cent dix-sept, en trois livres.--II Douze diplômes et un treizième à la fin du volume, avec notes de Loyauté. --III. Cent quatre-vingt-dix-huit discours.--IV. Vie de sainte Radegonde, avec gravure.--V. Vie de saint Hugon.--VI. De la plainte et du conflict de la chair et de l' esprit.--VII. Philosophie morale de l' honnête et de l' utile, d' après les paroles d' auteurs païens.--VIII. Traitê théologique, avec préface.--IX. Du sacrement de l' autel.--X. De l' exposition de la Messe.--XI. Du mystère de la Messe, en vers.--XII. De la sainte Eucharistie, id. --XIII. De l' ouvrage des six jours, id. --XIV. Le physiologue, id. --XV. De l' ordre du monde, id. --XVI. De l' ornement du monde, id. --XVII. Sur les livres des Rois. id. --XVIII. Applications morales de divers passages de l' ancien Testament.--XIX. Inscriptions chrétiennes.--XX. Sur sainte Suzanne.--XXI. Sur les Machabées.--XXII. Sur saint Vincent.--XXIII Passion de sainte Agnès.--XXIV. De l' invention de la croix.--XXV. Vie de sainte Marie Egyptienne.--XXVI. Lamentations de l' âme pécheresse.--XXVII. Sur Mahomet.--XXVIII. Le mathématicien.--XXIX. L' aspect fleuri, ou mélanges moraux en vers.--XXX. Supplément à ces poëmes.
 
 
-[0115] {#pl.218.0115}
+[115] {#pl.218.115}
 MCCLIX. MARBODUS, évêque de Rennes, mort en 1123.--1. Préface de Bourassé et de Beaugendre. --I. Six lettres, avec notes sur la lettre à Robert d' Abrissel.--II. Des trois ennemis.--III. Vie de saint Licinius, évêque d' Angers.--IV. Vie de saint Robert.--V. Vie de saint Magnobodus, évêque d' Angers, précédée d' une autre vie, par un anonyme contemporam.--VI. Vie de saint Gualterius.--VIII. Discours sur la vie de saint Florentinus.--IX. Vie de Théophile.-- Poëmes. --X. Sur les Macchabées.--XI. Sur saint Laurent.--XII. Passion de saint Victor.--XIII. Passion de saint Maurice et de ses compagnons.--XIV. Vie de sainte Thaiside.--XV. Passion des saints Félix et Adauctus.--XVI. Vie du bienheureux Maurilius.--XVII. Différentes pièces en vers.--XVIII. De l' ornement du discours.--XIX. Les 10 chapitres.--XX. Différents poëmes.--XXI. Le livre des pierres précieuses, avec une ancienne traduction francaise.--XXII. Une prose sur les douze pierres de la cité céleste, avec application en prose.--XXIII. De la nature des pierres.--XXIV. Trois diplômes.--2. Index sur Hildebert et Marbodus.
 
 ### TOME CLXXII comprenant 1472 col. Prix: 8 fr. --1854.
@@ -2353,7 +2352,7 @@ TOME CLXXII comprenant 1472 col. Prix: 8 fr. --1854.
 MCCLX. HONORÉ, évêque d' Autun, en 1136.--Prolégomènes. 1. Notice de Roger Wilmans. --2. Autre, de la France littéraire. --3. Autre, de Pez. --4. Autre, de Fabricius. --5. Autre, de Hierat.--Première partie. Enseignement et Histoire. --I. De la philosophie du monde, en quatre livres.--II. Des phases ou affections du soleil.--III. De l' image du monde, en trois livres.--IV. Abrégé de toutes sortes d' histoires, depuis l' an 726, jusqu' à 1125.--V. Des lumières de l' Eglise, ou des écrivains ecclésiastiques, en quatre livres, avec notes de Fabricius, et index des écrivains. VI. Le livre des hérésies.--VII. Catalogue des Souverains-Pontifes, depuis saint Pierre jusqu' à Innocent II, en 1139.--VIII. Commentaire sur le Timée de Platon, extraits, avec notes, des ouvrages inédits d' Abailard, par Cousin.--Deuxième partie.--Exégèse. --IX. L' Hexaéméron.--X. Les dix plaies d' Egypte, interprétées spirituellement.--XI Exposition de quelques psaumes.--XII. Questions et réponses sur les Proverbes et l' Ecclésiaste--XIII. Exposition sur le Cantique des cantiques.--XIV. Le cachet de la bìenheureuse Marie, d' après le Cantique des cantiques, suivi d' une autre explication anonyme.-- Troisième partie Ouvrages liturgiques. --XV La perle de l' âme ou des offices divins, en quatre livres.--XVI. Le sacramentaire.--XVII. Le miroir de l' Eglise.-- Quatrième parlie. Ouvrages dogmatiques et ascetiques. --XVIII. L' Elucidarium, ou dialogue sur la somme de toute la théologie chrétienne, en trois livres, attribué à Lanfranc et à saint Anselme.--XIX. De la connaissance de la véritable vie, dans les oeuvres de saint Augustin, t. XI. col. 1003.--XX. Le livre des douze questions.--XXI. Le livre des huit questions, des anges et de l' homme.--XXII. L' inévitable, ou dialogue sur la prédestination et le libre arbitre. XXIII. Le livre du libre arbitre.--XXIV. L' échelle majeure, ou de l' ordre de connaitre Dieu dans les créatures.--XXV. L' échelle mineure, ou des degrés de la charité.--XXVI. De l' exil de l' âme et de la patrie ou des arts.--XXVII. De la vie claustrale.--XXVIII. L' Eucharistion, ou du corps et du sang du Seigneur.--XXIX. La grande gloire de l' apostolique et de l' auguste, ou de la précellence du sacerdoce sur l' empire.
 
 
-[0116] {#pl.218.0116}
+[116] {#pl.218.116}
 MCCLXI. ETIENNE de Balgiaco, évêque d' Autun, en 1136.--1. Notice de la Gallia. --I. Du sacrement de l' autel.--II. Cinq chartes.
 MCCLXII. GERARDUS, évêque d' Angoulême, en 1136.--1. Notice de la Gallia. --I. Concile de Laon, sur l' état de l' Eglise, deux décrets.--II Quinze lettres et diplômes.--III. Une charte.
 MCCLXIII. ODDON, abbé de Saint-Rémi de Reims, en 1136.--I. Une lettre.--II Une lettre sur la fondation de la Chartreuse de Montdieu, diocèse de Reims.--III. Autre lettre.
@@ -2377,7 +2376,7 @@ MCCLXXVII. ETIENNE, évêque de Paris, en 1142.--1. Notice de la Gallia et de la
 MCCLXXVIII. HUGO de Dociaco, archevêque de Sens, en 1142.--I. Une lettre.
 
 
-[0117] {#pl.218.0117}
+[117] {#pl.218.117}
 MCCLXXIX. LANDULPHUS le Jeune, ou de Saint-Paul, en 1133.--1. Préface de Muratori. --2. Autre de Saxius --3. Série chronologique des faits.--I. Histoire de la ville de Milan, de l' an 1093 à l' an 1136.
 
 ### TOME CLXXIV, comprenant 1684 col. Prix: 9 fr. --1854.
@@ -2400,7 +2399,7 @@ HUGUES de Saint-Victor (suite).-- Deuxième partie. Ouvrages dogmatiques. --XI I
 ### TOME CLXXVII, comprenant 1264 col.
 
 
-[0118] {#pl.218.0118}
+[118] {#pl.218.118}
 TOME CLXXVII, comprenant 1264 col.
 HUGUES de Saint-Victor (suite). Continuation de l' appendice. [VI.] Des Bêtes et d' autres choses, en quatre livres; les livres 1 et 2 d' Hugues de Folieto, et les 3 et 4e d' un anonyme, avec index des objets traités, en tête.--[VII.] De l' âme et de son institution pour la connaissance de soi et de Dieu, et pour la vraie piété, en quatre livres.--[VIII.] Extraits allégoriques ou scientifiques, en vingt-quatre livres, avec les scholies de Thomas Carzonius. --[IX.] De l' union du corps et de l' esprit.--[X.] Apologie du Verbe incarné, ouvrage probablement de Jean Cornubiensis. --[XI] De la fille de Jephté.--[XII.] Le miroir des mystères de l' Eglise.--[XIII.] Des cérémonies, des sacrements, des offices et des observances ecclésiastiques en trois livres, probablement de Robert Paululus. --[XIV.] Du canon de la libation mystique, probablement de Jean Cornubiensis. --[XV.] Miscellanées sur l' Ecriture sainte et autres, en sept livres.--[XVI.] Appendice aux ouvrages mystiques, cent discours.--[XVII.] Discours sur l' Assomption de la B. Vierge.--9. Index alphabétique.
 
@@ -2415,7 +2414,7 @@ MCCLXXXVI. PIERRE Berengarius, le scholastique, disciple d' Abailard, vers 1140.
 TOME CLXXIX, comprenant 1888 col. Prix: 8 fr. --1855.
 
 
-[0119] {#pl.218.0119}
+[119] {#pl.218.119}
 MCCLXXXVII. INNOCENT II, cent soixante-unième pape, de février 1130 à septembre 1143.--1. Index des livres dont les éditeurs se sont servis pour le recuei des lettres et priviléges des souverains pontifes.--2. Prolégomènes. Notice de Cocquelin. --3. Autre de Mansi. --4. Préface de Muratori. --5. Autres vies, par Bernard Guidon, par Pandulphus Pisan, et par le cardinal Aragonius. --6. Trois lettres sur son élection.--7. Cinq lettres de Vulgrinus, évêque de Bourges sur Innocent.--8. Sentence de Lothaire, contre le pape Anaclet, et son serment à son couronnement.--9. Notice de Jaffé. --I. Lettres et priviléges, au nombre de 598.--II. Quatorze lettres de divers.--III. Concile de Reims où le pape Anaclet fut excommunié; deux éditions.
 MCCLXXXVIII. ANACLET II, anti-pape, dit Pierre de Léon, de 1130 à 1138.--1. Notice des Bollandistes. --2. Autre de Jaffé. --I. Cinquante et unelettres et priviléges.
 MCCLXXXIX BENOIT, chanoine de Saint-Pierre, en 1143.--I. Le livre de l' ordre ecclésiastique de toute l' annee, et surtout à l' usage du souverain Pontife et de toute sa cour.
@@ -2436,7 +2435,7 @@ MCCXCIX. GUILLELMUS, abbé de Saint-Théodoric de Reims, en 1148.--1. Notices de
 MCCC. ALGERUS, chanoine et scolastique de Liége, en 1150.--I. Du sacrement du corps et du sang du Seigneur, en trois livres, édit. de Mgr Malou, en 1847 avec préface de l' éditeur et témoignages des auteurs.--II. Du sacrifice de la Messe.--III. De la miséricorde et de la justice, en trois parties.--IV. Du libre arbitre avec préface de Pez.
 
 
-[0120] {#pl.218.0120}
+[120] {#pl.218.120}
 MCCCI. HENRI, Salteriensis, moine, vers l' an 1150.--1. Notice de Fabricius. --I. Traité des prérogatives de saint Patrice, avec préface de Messinghamus.
 MCCCII. EUGENE III, cent soixante-quatrième pape, de février 1145 à juillet 1153.--1. Notice de Mansi. --2. Des miracles de ce pape.--3. Notice diplom. de Jaffé. --I. Cinq cent quatre-vingt-douze lettres et priviléges.--II. Vingt-six lettres de divers.
 MCCCIII. ULGERIUS, évêque d' Angers, en 1148.--1. Notice de la France littéraire. --I. Relation au pape Innocent II.--II. Quatre lettres.--III. Son testament.--IV. Epitaphe de Marbodus.
@@ -2466,7 +2465,7 @@ MCCCXVI. S. BERNARD, né à Fontaine, près Dijon, en 1091, mort en 1153.--Ses o
 TOME CLXXXIII, comprenant 1316 col. --1854.
 
 
-[0121] {#pl.218.0121}
+[121] {#pl.218.121}
 S BERNARD, (suite).--5. Prêface sur les sermons.--6. Sur Nicolas secrétaire de saint Bernard.--XXIV. Un discours en langue française.--XXV. Deux cent cinquante-un sermons.--XXVI. Sentences.--XXVII. Paraboles.--XXVIII. Formule de confession privée.--XXIX. Office de saint Victor, confesseur.--XXX. Quatre-vingt-six sermons sur le Cantique des cantiques.--XXXI. Fleurs, ou sentences extraites de ses livres.--7. Index alphabétique.
 
 ### TOME CLXXXIV, comprenant 1340 col. --1854.
@@ -2480,7 +2479,7 @@ S. BERNARD (suite).-- Pièces de divers auteurs servant à éclaircir sa vie et 
 ### TOME CLXXXVI, comprenant 1528 col. Prix: 8 fr. --1854.
 
 
-[0122] {#pl.218.0122}
+[122] {#pl.218.122}
 TOME CLXXXVI, comprenant 1528 col. Prix: 8 fr. --1854.
 MCCCXVII. ZACHARIAS, de Besançon, en 1152.--1. Notices de Fabricius et de la France littéraire. --I. De la concorde des évangélistes, en quatre livres.--II. Discours sur saint Georges.
 MCCCXVIII. ROBERT Pullus, cardinal et chancelier, en 1153. Ses oeuvres, édition de D. Mathoud. --1. Préface de D. Mathoud. --2. Témoignages des auteurs.--I. Sentences, en huit livres, suivies des observations de l' éditeur.
@@ -2499,7 +2498,7 @@ MCCCXXIII. ORDERIC VITAL, moine anglais, né en 1075, mort vers 1143,--1. Préfa
 MCCCXXIV. GUERRICUS, abbé de Igniacum (diocèse de Reims), mort en 1155.--1. Notice de Fabricius. --I. Ses discours, voir au t. CLXXXV.
 
 
-[0123] {#pl.218.0123}
+[123] {#pl.218.123}
 MCCCXXV. ATTO, évêque de Pistoie, en 1150.--1. Notice de Fabricius. --I. Vie de saint Jean Gualbert, au t. CXLVI.
 MCCCXXVI. ANASTASE IV, 165e pape, de juillet 1153, à décembre 1154.--I. Notices de Mansi et de Jaffé. --I. Quatre-vingt-sept lettres et priviléges.
 MCCCXXVII. ANSELMUS, évêque d' Havelbourg, en Saxe.--1. Notices de Fabricius et de Oudin. --I. De l' ordre des chanoines réguliers.--II. Apologie de ces chanoines.--III. Dialogues, en trois livres.
@@ -2525,7 +2524,7 @@ MCCCXLI. ERNALDUS, abbé de Bonneval (diocèse de Chartres), en 1156.--1. Notice
 TOME CXC, comprenant 1528 col. Prix: 8 fr. --1854.
 
 
-[0124] {#pl.218.0124}
+[124] {#pl.218.124}
 MCCCXLII. S. THOMAS, archevêque de Cantorbéry et martyr, né en 1118, mort en 1170. Ses oeuvres, d' après l' édition de Giles, Loudres, 1845--1. Préface de l' éditeur.--2. Chronologie de sa vie.--3. Première vie, par Edouard Grim. --4. Deuxième vie, par Roger de Pontivy.--5. Troisième vie par Guillaume. --6. Quatrième et cinquième vie, par Jean, doyen de Salisbury, et Alain abbé de Tewkesbury.--7. Sixième vie, par Guilaume de Cantorbéry.--8. Septième vie, par Evesham. --9. Huitième vie, par Henri et Roger. --40. Neuvième vie par un anonyme.--11. Dixième vie par Benoit, abbé de Petriburgum. --12. Sa passion, par l' anonyme de Lambeth.--13. Sept passions, par des anonymes.--14. Autre vie et passion.--15. Hymne en son honneur.--16. Quinze documents historiques le concernant.--I. Ses lettres et celles de divers, au nombre de trois cent quatre-vingt-quatorze.
 MCCCXLIII. GILBERT Foliol, évêque de Londres, en 1163.--Ses oeuvres, d' après l' édition de Giles, en 1815.--1. Préface de l' éditeur.--I. Cinq cent vingt lettres éditées pour la première fois.
 MCCCXLIV. HERBERTUS, de Boseham, secrétaire de Thomas Becker.--Ses oeuvres. d' aprés l' édition de Giles, en 1848.--1. Préface de l' éditeur.--I. Vie de saint Thomas, en sept livres.--II. Ses mélodies en prose.--III. Oraison le jour de son anniversaire.--IV. Causes de l' exil et du martyre.--V. Quarante-six lettres.--VI. Glose sur le psautier.
@@ -2556,7 +2555,7 @@ MCCCXLIX. GARNERUS, chanoine. rég. et prieur de Saint-Victor de Paris, en 1166.
 MCCCL Le Vénérable GERHOHUS. prieur de Refchersberg, en 1169.--1. Notice sur sa vie et ses écrils. par Pez. --2. Notice de Fabricius. --3. Sa vie, d' après la chronique du monastère.--I. Vingt-huit lettres.--II. Commentaire sur les psaumes et les cantiques des féries, jusqu' au psaume LXIII.
 
 
-[0125] {#pl.218.0125}
+[125] {#pl.218.125}
 4. Index alphabétique.
 
 ### TOME CXCIV, comprenant 1904 col. --1855.
@@ -2583,7 +2582,7 @@ MCCCLXVI. WOLBERO, abbé de Saint-Pantaléon de Cologne, en 1167.--1. Notice de 
 TOME CXCVI, comprenant 1700 col. Prix: 8 fr. --1855.
 
 
-[0126] {#pl.218.0126}
+[126] {#pl.218.126}
 MCCCLXVII. RICHARD, chanoine et prieur de Saint-Victor de Paris en 1173.--1. Sa vie, par un anonyme.--2. Autre vie, par M. l' abbé Hugonin, en français.-- Ouvrages exégétiques. --I. Le Benjamin Minor, ou de la préparation de l' esprit à la contemplation.--II. Le Benjamin Major, ou de la gràce de la contemplation, en cinq livres.--III. De la fin du monde.--IV. Explication du tabernacle en trois traités.--V. Déclarations de quelques difficultés des Ecritures.--VI. Annotations mystiques sur les psaumes.--VII. Explication sur le Cantique des cantiques.--VIII. Comment le Christ est placé comme un signe parmi les peuples.--IX. Sur la vision d' Ezéchiel, avec diverses figures.--X. Sur Emmanuel, en deux livres.--XI. Explication de quelques passages difficiles de l' Apôtre.--XII. De l' Apocalypse, en sept livres.-- Ouvr. théolog. --XIII. De la Trinité, en six livres.--XIV. Des trois personnes dans la Trinité.--XV. Du Verbe incarné.--XVI. Comment l' Esprit-Saint est de l' amour du Père et du Fils.--XVII. Du baptême de Notre Seigneur Jésus-Christ.--XVIII. De la mission du Saint-Esprit.--XIX. De deux comparaisons de Notre Seigneur Jésus-Christ et de la Vierge.--XX. Du sacrifice de David.--XXI De la différence entre le sacrifice d' Abraham et celui de la Vierge.--XXII. De la double Pâques--XXIII. De la fin du mal et de la promotion du bien, en trois parties.--XXIV. De l' état de l' homme intérieur, en trois parties.--XXV. Du pouvoir de lier et de délier.--XXVI. Du jugement universel.--XXVII. De l' esprit de blasphème--XXVIII. Du péché mortel et du péché véniel.--XXX. Des degrés de la charité.--XXXI. Des quatre degrés de la charité violente.--XXXII. De l' instruction de l' homme intérieur, en trois livres.--XXXIII. Traité des exceptions dans le t. CLXXVII.-- Appendices. --I. Trente-trois lettres de Gilduinus, Achardus, Ervisius, Guarimus, abbés de Saint-Victor, avec notices de la Gallia.
 MCCCLXVIII. ODO, prieur de Saint-Victor, en 1166.--1. Notice de Oudin. --I. Sept lettres.
 MCCCLXIX. GODEFRIDUS de Saint-Victor, 1175.--1. Notice et fragments.
@@ -2604,7 +2603,7 @@ MCCCLXXVII. Ste HILDEGARDE, abbesse, née en 1100, morte vers 1181.--1. Actes de
 TOME CXCVIII, comprenant 1892 col. Prix: 9 fr. --1855.
 
 
-[0127] {#pl.218.0127}
+[127] {#pl.218.127}
 MCCCLXXVIII. ADAM SCOT, anglais, de l' ordre des Prémontrés, et évêque, en 1186.--Ses Oeuvres, d' après l' édition de Godefridus Ghiselbertus, de 1659.--1. Prolégomènes de l' éditeur.--2. Préface à ses homélies.--I. Quarante-sept discours.--II. De l' ordre, de la vie et de la profession des chanoines Prémontrés.--III. Du triple tabernacle.--IV. Du triple genre de contemplation en trois parties.--V. Les soliloques sur l' instruction de l' âme, en deux livres.
 MCCCLXXIX. GODEFRIDUS de Viterbe, chapelain et secrétaire des empereurs Conrad, Frédéric I et Henri IV, vers 1190.--1. Notice de Fabricius. --I. Le Panthéon, ou mémoire des siècles, depuis le commencement du monde jusqu' à l' an 1186, en vingt sections, avec préface de Muratori.
 MCCCLXXX. PIERRE Comestor, chanoine de Sainte-Marie de Troyes, en 1179.--1. Notices de Oudin et de Fabricius. --I. Histoire scholastisque, ou de tous les livres de la Bible; d' après l' édition de Navarro, Madrid, 1690, avec préface de l' éditeur.--II. Cinquante-un Discours.
@@ -2631,7 +2630,7 @@ TOME CCI, comprenant 1448 col. Prix: 8 fr. --1855.
 MCCCXC. ARNULFUS, évêque de Lisieux, en 1184.--1. Notice de la Gallia. --Ses ouvrages, d' après l' édition du R. Giles, Oxford 1844.--1. Préface de l' éditeur.--I. Cent trente-une lettres.--II. Quatre discours.--III. Traité sur le schisme survenu aprês la mort d' Honorius II.--IV. Seize pièces de vers
 
 
-[0128] {#pl.218.0128}
+[128] {#pl.218.128}
 MCCCXCI. GUILLELMUS, archevêque de Tyr, en 1190.--1. Notice de Fabricius. --2. Autre de Bongars. --I. Histoire des faits qui se sont passés dans les pays au delà de la mer, depuis les successeurs de Mahomet, jusqu' à l' an 1184, en vingt-trois livres.--II. Continuation de cette histoire, en français ancien, jusqu' à l' an 1275, du livre vingt-deux au livre vingt-six, par un anonyme, avec préface de Martenne. --3. Glossaire des vieux mots français.--4. Noms des évêques du patriarcat d' Antioche.
 MCCCXCII. LUCIUS III, 168e pape, de septembre 1181 à novembre 1185.--1. Notices de Mansi et de Jaffé. --I. Deux cent cinquante-deux lettres et priviléges.--II. Deux décrets.--III. Cinq lettres de divers.
 MCCCXCIII. ALANUS, évêque d' Auxerre, en 1186.--1. Notice de la Gallia. --I. Cinq lettres.--II. Une charte.--III. Trois diplômes.--IV. Son testament.--V. Vie de saint Bernard, au tome CLXXXV.
@@ -2656,7 +2655,7 @@ MCDIV. PHILIPPE de Harveng, abbé de Bonne-Espérance, mort en 1182.--Ses Oeuvre
 TOME CCIV, comprenant 1532 col. Prix: 8 fr. --1855.
 
 
-[0129] {#pl.218.0129}
+[129] {#pl.218.129}
 MCDV. REINERUS, moine de Saint-Laurent de Liége, en 1188--1. Notice de Pez. --I. Des écrivains célèbres de son monastère, en trois livres.--II. Commentaire sur les O de l' Avent.--III. Le miroir de la pénitence, ou de la vie de sainte Pélagie, en deux livres.--IV. Le palmier virginal, ou la vie et la passion de sainte Marie de Cappadoce.--V. La fleur du désert, on vie de saint Thiébald, hermite.--VI. Du conflict de deux ducs, en vers.--VII. De l' arrivée des reliques de saint Laurent, à Liége.--VIII. Hymnes pour l' office du Saint-Esprit, suivies de quelques autres vers.--IX. Le triomphe de Bouillon, en cinq livres.--X. Vie de saint Euraclus et de saint Reginard, quarante-cinquième et cinquantième évêques de Liége.--XI. De la chute de la foudre sur son monastère.--XII. Sur la dédicace de sa nouvelle église.--XIII. Sur l' incendie de l' église de Saint-Lambert.--XIV. Les larmes, en trois livres.--XV. Du départ de la mort.--XVI. Vie de saint Wolbodonus, évêque de Liége, avec préface de Mabillon.
 MCDVI. HENRI de Castrum Marsiacum, près de Cluny, évêque d' Albe et cardinal, en 1188.--1. Notices d' Ughelli, de D. Tissier et de Fabricius. --I. Trentedeux lettres.--II. De la cité de Dieu pérégrinante, en dix-huit traités.
 MCDVII. BALDUINUS, archevêque de Cantorbéry, en 1188.--1. Notice de Dom Tissier. --I. Seize divers traités--II. De la recommandation de la foi.--III. Du sacrement de l' autel.
@@ -2680,7 +2679,7 @@ MCDXXI. PIERRE le Chantre (Cantor), mort en 1180.--1. Notices de la Gallia et d'
 MCDXXII. GARNERIUS, évêque de Langres, en 1198. 1. Notice de la Gallia. --I. Quarante discours.
 
 
-[0130] {#pl.218.0130}
+[130] {#pl.218.130}
 MCDXXIII. GAUFRIDUS, sous-prieur des chanoines de Sainte-Barbe, en Normandie, en 1198.--I. Cinquante deux lettres, avec celles de divers.
 MCDXXIV. MAURICE de Sully, évêque de Paris, en 1196.--1. Notice de la Gallia. --I. Quinze lettres et diplômes.--II. Dix chartes de son temps.
 MCDXXV. ODO, évêque de Toul, en 1198.--1. Notice de la Gallia. --I. Statuts synodaux.
@@ -2707,7 +2706,7 @@ SAINT MARTIN (suite).--II. Vingt discours.--III. Exposition sur les épitres de 
 MCDXXXIII. GUALTERUS (Gauthier) de Castillon, de 1160 à 1200.--1. Notices de Fabricius et de Oudin. --I. Dialogue contre les Juifs, en trois livres.--II. L' Alexandréide, poëme latin, en dix chants, avec préface.--III. De la Trinité.
 
 
-[0131] {#pl.218.0131}
+[131] {#pl.218.131}
 MCDXXXIV. S. WILHELMUS ou Guillaume, abbé de Saint-Thomas du Paraclet, en Danie, en 1203.--1. Sa vie, par un contemporain anonyme.--I. Cent vingt-une lettres, en deux livres.--II. Généalogie des rois danois.--III. Révélation des reliques de sainte Geneviève.--IV. Quinze diplômes.
 MCDXXXV. ABSALON, archevêque de Lunden, en Suède, de 1178 à 1201.--I. Son testament, avec préface et notes de Sperling et de Langebeck.
 MCDXXXVI. WILLELMUS, dit Blanches-Mains, archevêque de Reims, en 1202.--1. Notice de la Gallia. --I. Quinze lettres.--II. Vingt-sept diplômes.--III. Plus une lettre du roi Philippe, de 1189.--IV. Lettre sur sa microcosmographie.
@@ -2732,7 +2731,7 @@ MCDXLVI. GUIBERT, abbé de Gemblours, en 1208.--1. Notice de Oudin. --2. Autre n
 ### TOME CCXII, comprenant 1088 col. Prix: 7 fr. --1855.
 
 
-[0132] {#pl.218.0132}
+[132] {#pl.218.132}
 TOME CCXII, comprenant 1088 col. Prix: 7 fr. --1855.
 MCDXLVII. PIERRE de Riga, chanoine de Reims, en 1170.--1. Notice de Oudin. --2. Autre de Leyser. --3. Notice sur Aegidius de Paris, annotateur de Pierre de Riga.--I. Fragment du livre intitulé: Aurora, ou extraits de l' Ancien et du Nouveau Testament, avec les additions de Aegidius de Paris, prose et vers, pièces d' où sont exclues par ordre chacune des lettres de l' alphabet.--II. Du nombre des livres sacrés, par Aegidius. --III. Du même, des peines de l' enfer.
 MCDXLVIII. ODO de Soliaco ou Eudes de Sully, évêque de Paris, de 1197 à 1208.--1. Notice de la Gallia. --I. Les constitutions synodales.--II. Vingt-six statuts et donations pieuses.--III. Relation de la retraite miraculeuse de la Seine, menaçant d' inonder Paris.
@@ -2760,24 +2759,24 @@ INNOCENT III, (suite). Continuation des lettres, depuis l' an 1203 jusqu' à l' 
 TOME CCXVI, comprenant 1312 col. --1855.
 
 
-[0133] {#pl.218.0133}
+[133] {#pl.218.133}
 INNOCENT III (suite). Continuation des lettres, depuis l' an 1209 jusqu' à l' an 1213, du 12e au 16e livre, renfermant neuf cent quatre-vingt-trois lettres--Dans ces lettres se trouvent comprises les pièces suivantes.--II. Procès de l' affaire de Raymond comte de Toulouse.--III. Sur le mariage de Bochard d' Avesnes.--IV. Formes des jurements donnés au pape, par les barons des villes, et autres.--V. De l' affaire des comtes de Toulouse et de Gaston de Béarn.--VI. Sur la controverse entre Blanche et Erard de Brène.--VII. Sommaires de quelques lettres perdues sur les affaires de la France.--VIII. Cent quatre-vingt-quatorze lettres sur les affaires de l' Empire romain.--IX. Première collection des décrétales d' Innocent III, composée par le diacre Rainerius et le moine Pomposianus. --7. Index des lettres décrétales qui sont admises dans le Droit canonique.
 
 ### TOME CCXVII, comprenant 1212 col. --1855.
 TOME CCXVII, comprenant 1212 col. --1855.
 
 
-[0134] {#pl.218.0134}
+[134] {#pl.218.134}
 INNOCENT III (suite).--X. Continuation du regestum ou lettres, de l' an 1198 à l' an 1216, renfermant deux cent quarante-quatre lettres.--XI. Vingt et une lettres de divers.--XII. Soixante-dix-neuf sermons, avec un discours de Romain cardinal.--XIII. Dialogue entre Dieu et le pécheur, avec préface de Maï. --XIV. Du mépris du monde, ou de la misère de la condition humaine, en trois livres.--XV. De l' aumône.--XVI. Eloge de la charité.--XVII. Du mystère de la loi évangélique et du sacrement de l' Eucharistie, en six livres.--XVIII. Eloge de la V. Marie et de Jésus.--XIX. Trois discours sur la Passion du Christ.--XX. Trois discours sur tous les saints.--XXI. Hymne sur le chant de la Vierge, avec indulgences.--XXII. Des quatre espèces de noces.-- Ouvráges douteux. --[I.] Comm. sur les sept psaumes de la pénitence.--[II.] Règles de l' ordre de l' hôpital du Saint Esprit à Rome, dont il est le fondateur.--8. Index alphabétique de l' initiale des lettres.
 
 
-[218] {#pl.218.218}
+[218] {#pl.218.218.2}
 ( Les ouvrages authentiques, pour chaque Père, sont indiqués par les minuscules romaines, les ouvrages douteux, supposés, attribués, apocryphes, par les mêmes minuscules entre crochets, et les pièces de prolégomènes, les préfaces, les dissertations, etc., en chiffres arabes. ) Les nouveaux éditeurs pourtant y ont ajouté un assez grand nombre de pièces nouvelles, et ont recueilli les diverses notes, de manière à former une édition variorum. Ils ont aussi donné une nouvelle division des traités de l' auteur. (A. BONNETTY, Annal. de phil. chrét. ) Probablement celle qui a paru à Leipsik, éditée par Orellius. (A. BONNETTY, Annales de philos. chrét. ) Orellius, croyons nous. (A. BONNETTY, Annales de philos. chrét. ) C' est un vrai service rendu à la science ecclésiastique que d' avoir ainsi réuni en un seul corps toutes ces pièces sur le grand fait de l' avénement au pouvoir de la religion chrétienne (A. BONNETTY, Annales de phil. chrét. ) C' est icï le procès-verbal même de cette assemblée, recueilli par les notaires publics, d' après les paroles des Pères; c' est aussi un des précieux monuments de l' antiquité ecclésiastique. (A. BONNETTY, Annales de philos. chrét. ) C' est un monument très-précieux et qu' il était bien difficile de se procurer. Il faut donc remercier l' éditeur de cette importante publication mise à la portée de tout le monde. (A. BONNETTY, Annales de philos. chrét. ) Cette traduction est d' autant plus précieuse que c' est le seul monument qui nous reste de la langue primitive allemande des peuples du Nord. Différentes éditions ont été données de ce travail. Celle que M. l' abbé Migne donne ici, est la plus récente et la plus complète; il donne non-seulement le texte des Evangiles en cette langue, pour lequel il a dû faire fondre un corps entier de caractères gothiques, mais il y ajoute la Grammaire et les Dictionnaires nécessaires pour apprendre cette langue. La correction et l' explication de ces Chroniques présentaient tant de difficultés que les autres éditeurs de saint Jérôme n' avaient osé les insérer dans leurs éditions. Il n' en existait encore que deux éditions: celle de Scaliger et celle de Pontac; c' est cette dernière que Vallarsi a suivie en la revoyant sur plusieurs manuscrits. La découverte du premier livre d' Eusèbe qui manquait et qu' on a trouvé dans une traduction arménienne, rend imparfait ce travail de Vallarsi. Les Editeurs l' ont complété dans la nouvelle édition de S. Jérôme (1865). Cette Chronique, éditée par le P. Bivar, excita, lors de sa publication, en 1624, une grande controverse. On prétendit qu' elle avait été composée par le P. Higuera, Jésuite espagnol, mort en 1611, et qui, peiné du silence que les historiens ont gardé sur l' établissement du christianisme en Espagne, aurait composé lui-même, sous le nom de Dexter, cette Chronique où il a fait entrer les traditions qui avaient cours en Espagne, et les fragments des Chroniques de Dexter, de Maxime, de Luitprand et autres. Le P. Bivar, Cistercien, en publiant ce travail, en soutint l' authenticité, et y ajouta des commentaires deux fois plus volumineux que le texte; c' est cette édition que reproduit M. l' abbé Migne, afin de ne rien négliger.
 
 
-[0031] {#pl.218.0031}
+[31] {#pl.218.31.2}
 L' on sait que quelques soins qu' eussent mis les PP. Bénédictins pour leur édition, cependant bien des fautes leur étaient échappées. Les critiques leur reprochaient, tantôt d' avoir négligé de collationner leur texte avec les anciennes éditions, tantôt d' avoir manqué d' uniformité en placant leurs variantes, ici au bas des pages, là sur les marges; d' ailleurs les nombreuses additions et corrections placées à la fin de chaque volume, prouvaient qu' eux-mêmes avaient reconnu l' imperfection de leur travail.
 
 
-[0032] {#pl.218.0032}
+[32] {#pl.218.32.2}
 Le nouvel éditeur a profité de toutes les critiques, a rétabli l' uniformité dans le texte, en mettant toutes les notes aux bas des pages, et en donnant, en quelques endroits, un ordre nouveau aux matières contenues dans les anciens volumes. Nous prions nos lecteurs de remarquer ici le premier retour vers les rhéteurs et les philosophes païens; c' est de ce commentaire que naquit plus tard la scholastique et tout son langage si confus et si peu chrétien. Voici, en effet, sur quoi roulent ces dialogues: Du genre, De l' espèce, De la différence, Du propre, De l' accident, etc., et autres abstractions, ayant on ne sait plus ou moins de réalité, mais qui vont devenir le fondement de la science. C' est le monde philosophique mis à la place du monde réel. Jésus-Christ nous avait délivré de cette langue; la voilà qui revient pour ne plus nous quitter. Nous avons transcrit ici ces thèses, parce c' est sur elles que vont rouler bientôt toute la sagesse, toute l' activité de l' esprit humain. C' est là le fondement de la science, etc. C' est une révolution complète dans l' esprit humain. Ceci n' est encore que l' étude isolée d' un prisonnier, mais ce sera bientôt le langage de toute l' école du monde entier. Ce volume renferme par ordre chronologique les écrivains ecclésiastiques qui ont écrit dans la première moitié du VIIe siècle. Nous ferons remarquer à l' éditeur qu' il a cublié de joindre aux lettres de Charlemagne, celle que M. Champollion-Figeac a publiée en 1838, et qu' il a trouvée sur la vieille relivre d' un très-ancien manuscrit latin de la Bible. Elle est magnifique, et on la trouvera en latin et en francais, dans le tome XVI, p. 62 (deuxième série de nos Annales de philosophie. ) Poëmes inédits, publiés pour la première fois d' après le ms. de la Mazarine et celui de Sainte-Geneviève.

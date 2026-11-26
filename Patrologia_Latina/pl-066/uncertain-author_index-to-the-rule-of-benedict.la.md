@@ -1,17 +1,17 @@
 ---
-id: pl.066.1314
-sigla: pl.66.index-to-the-rule-of-benedict
+id: pl.066.1314.la
+work: pl.066.1314
 title: "Index to the Rule of Benedict"
-work: "Index to the Rule of Benedict"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 66"
+authority-type: father
+edition: "PL 66"
 columns: "66"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1314.xml)"
 status: current
-anchors: "sigla.reference — {#pl.66.colN}"
+anchors: "migne-column — {#pl.66.colN}"
 ---
 
 # Index to the Rule of Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.66.colN}"
 **Author**: Uncertain author  
 **Series**: PL 66  
 **Columns**: 66  
-
 [66] {#pl.66.66}
 Index in regulam Benedicti
 INDEX IN REGULAM S. P. BENEDICTI.
@@ -100,5 +99,5 @@ X
 Z conservatae, 780. Monachi a saecularibus veste distincti, 707. Vestium custos camerarius dictus. Ejus officium, 416. Pecunias monasterii servabat, 417. Vestire nudum ut queat monachus, 125. Via angusta, 173. Via coeli difficilis, 21. Victorianus (S.) eremitas et solitarios ad coenobium revocat, 57. Vigiliae nocturnae cum psalmis duodecim, et quare, 320. Apud veteres monachos quam prolixae, 259. Ad auroram usque diebus dominicis productae, 257. In festo S. Petri apud Cluniacenses tota durant nocte, 260. In coena Domini in tenebris finiendae, 258. Vilitas quid, 222. Ipsa vilitate et extremitate indignum se judicet monachus, 226. Monachi S. Vincentii de Vulturno ad Farfense monasterium veniunt hebdomadas suas in coquinae officio exacturi, 443. Vindicta corporalis quid, 361. Vinolentus, 133. Vini abstinentia apud gentiles, 550. Vini abstinentiam suis permittit S. B., 546. Veterum statuta de vini abstinentia, 549. Vini abstinentia in Quadragesima, 656. Vinum omnibus subtractum pro tratre tentato, 221. Vinum etiam infirmis negatum, 550. Vinum quibus infirmis concessum, 534. Vinum monachorum non esse quis dixerit, 548. Excusatio abstinentiae a vino petita ab exemplo Timothei refellitur, 550. Vinum apostatare facit sapientes, 551. Vino captus ut puniendus, 133. Vinum et panis communicatis offeruntur, 494. Vini panisque custos cellerarii adjutor, 412. Virginitas virtus rara, 150. Virtus et malitia disterminant servos et liberos, 78. Visitatio infirmorum. Vide Infirmi. Vitae lumen, 15. Vita cordium Jesus Christus, 17. Vita vera vita beata, ibid. Vita aeterna concupiscenda, 138. Vitam beatam omnes cupiunt, 17. Vita monastica militia et tentationibus obnoxia, 9. Vita saeculi nox, 29. Vitium et peccatum quid differunt, 205. Vitia citius exstirpanda, 81. Vitia sua ex diversis motivis praedicare solent homines, 231. Vitium proprium quid, 386. Vocatio divina quid, 203. Vocationis religiosae beneficium commendatur, 16. Vocationis modus triplex, ibid. Volatilia a carnibus distincta, 527. Volatilia carnis stimulos magis irritant quam quadrupedum carnes, 524. Volatilium esus in monachis a Patribus improbatus, 525. Volatilia sanis an concesserit S. Benedictus, 478, 523. An infirmis, 528. Volatilia monachis in concilio Aquisgranensi vetita praeterquam in Pascha et in Natali Domini, 526. Volatilium esus in quibusdam monasteriis, 525. Volatilia comedere possunt in itinere constituti si princeps aut episcopus jubeant, 528. Voluntas propria, 172. Quid quam exitialis, 147. Voluntatis abnegatio, 209, 340. Voluntatis abnegatio Regulae Benedictinae scopus, 8. Voluntatis abdicationem praesertim a fratribus exigebat Wala, 427. Voluntatis abnegandae exemplum in Christo, 210. Voluntas habet poenam, 211. Vota tria professionis monasticae, 174. Summus pontifex non potest dispensare a votis religiosis, 761. Vox divina, 13. Audienda, 14. Wlstanus (S.) deflet destructionem simplicis majorum suorum oratorii, 224. Xenodochia in monasteriis in gratiam pauperum, 123. Zelus in bonam et in malam partem, 852. Zeli boni exercitia, ibid. et seq. Zelotypus quis, 845. Zona, 702, 706.
 
 
-[66] {#pl.66.66}
+[66] {#pl.66.66.2}
 This index refers only to the Regula of Benedictus Nursiae on columns 215 to 932.

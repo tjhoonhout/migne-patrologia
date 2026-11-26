@@ -1,17 +1,17 @@
 ---
-id: pl.142.2597
-sigla: pl.142.precepts
+id: pl.142.2597.la
+work: pl.142.2597
 title: "Precepts"
-work: "Precepts"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1042D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2597.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Precepts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Various authors  
 **Series**: PL 142  
 **Columns**: 142–1042D  
-
 [142] {#pl.142.142}
 Praecepta
 PRAECEPTA QUAEDAM De nonnullis ecclesiis et locis Cluniacensi coenobio concessis, tempore S. Odilonis abbatis Cluniac. V. ( Bibliotheca Cluniacensis, p. 409.)

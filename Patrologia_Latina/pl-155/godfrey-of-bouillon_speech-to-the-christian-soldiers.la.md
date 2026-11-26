@@ -1,17 +1,17 @@
 ---
-id: pl.155.5228
-sigla: pl.155.speech-to-the-christian-soldiers
+id: pl.155.5228.la
+work: pl.155.5228
 title: "Speech to the Christian soldiers"
-work: "Speech to the Christian soldiers"
 creator: "Godfrey of Bouillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5228.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Speech to the Christian soldiers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Godfrey of Bouillon  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Concio ad milites Christianos
 GODEFRIDI REGIS CONCIO AD MILITES CHRISTIANOS Ut pristinae virtutis memores obsidioni Antiochiae insistant. (WILLELM. TYR., l. V, n. 5).

@@ -1,17 +1,17 @@
 ---
-id: pl.161.1531
-sigla: pl.161.notes-on-the-decree-of-ivo
+id: pl.161.1531.la
+work: pl.161.1531
 title: "Notes on the Decree of Ivo"
-work: "Notes on the Decree of Ivo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 161"
+authority-type: father
+edition: "PL 161"
 columns: "161–1036C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1531.xml)"
 status: current
-anchors: "sigla.reference — {#pl.161.colN}"
+anchors: "migne-column — {#pl.161.colN}"
 ---
 
 # Notes on the Decree of Ivo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.161.colN}"
 **Author**: Uncertain author  
 **Series**: PL 161  
 **Columns**: 161–1036C  
-
 [161] {#pl.161.161}
 Notae in Decretum Ivonis
 NOTAE IN DECRETUM IVONIS.

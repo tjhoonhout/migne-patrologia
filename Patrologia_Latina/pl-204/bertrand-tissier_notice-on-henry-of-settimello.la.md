@@ -1,17 +1,17 @@
 ---
-id: pl.204.8596
-sigla: pl.204.notice-on-henry-of-settimello
+id: pl.204.8596.la
+work: pl.204.8596
 title: "Notice on Henry of Settimello"
-work: "Notice on Henry of Settimello"
 creator: "Bertrand Tissier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8596.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Notice on Henry of Settimello
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Bertrand Tissier  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia
 NOTITIA(Polyc. LEYSER, Historia poetarum et poematum medii aevi, Halae Magdeb., 1721, in-8o, pag. 450)

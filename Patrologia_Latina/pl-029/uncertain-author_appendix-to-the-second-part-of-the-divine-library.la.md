@@ -1,17 +1,17 @@
 ---
-id: pl.029.790
-sigla: pl.29.appendix-to-the-second-part-of-the-divine-library
+id: pl.029.790.la
+work: pl.029.790
 title: "Appendix to the second part of the Divine Library"
-work: "Appendix to the second part of the Divine Library"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 29"
+authority-type: father
+edition: "PL 29"
 columns: "29"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/790.xml)"
 status: current
-anchors: "sigla.reference — {#pl.29.colN}"
+anchors: "migne-column — {#pl.29.colN}"
 ---
 
 # Appendix to the second part of the Divine Library
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.29.colN}"
 **Author**: Uncertain author  
 **Series**: PL 29  
 **Columns**: 29  
-
 [29] {#pl.29.29}
 Appendix ad secundam partem Bibliothecae divinae
 APPENDIX AD SECUNDAM PARTEM DIV. BIBLIOTHECAE S. HIERONYMI, COMPLECTENS LIBROS SAPIENTIAE, ECCLESIASTICI, MACHABAEORUM, Ad totius Scripturae complementum ex Vulg. edit. huc adscitos.
@@ -31,7 +30,7 @@ INCIPIT LIBER SAPIENTIAE.
 CAPUT PRIMUM.
 
 
-[0405A] {#pl.29.0405a}
+[405A] {#pl.29.405a}
 Diligite justitiam, qui judicatis terram. Sentite de Domino in bonitate, et in simplicitate cordis quaerite illum.
 Quoniam invenitur ab his qui non tentant illum: apparet autem eis qui fidem habent in illum.
 Perversae enim cogitationes separant a Deo: probata autem virtus corripit insipientes.
@@ -42,7 +41,7 @@ Quoniam spiritus Domini replevit orbem terrarum: et 1 hoc, quod continet omnia, 
 Propter hoc qui loquitur iniqua, non potest latere, nec praeteriet illum corripiens judicium.
 
 
-[0405B] {#pl.29.0405b}
+[405B] {#pl.29.405b}
 In cogitationibus enim impii interrogatio erit: sermonum autem illius auditio ad Deum veniet, ad correptionem iniquitatum illius.
 Quoniam auris zeli audit omnia, et tumultus murmurationum non abscondetur.
 Custodite ergo vos a murmuratione, quae nihil prodest, et a detractione parcite linguae, quoniam sermo obscurus in vacuum non ibit: os autem, quod mentitur, occidit animam.
@@ -55,7 +54,7 @@ Impii autem manibus et verbis accersierunt illam: et aestimantes illam amicam, d
 ### CAPUT II.
 
 
-[0406A] {#pl.29.0406a}
+[406A] {#pl.29.406a}
 CAPUT II.
 Dixerunt enim cogitantes apud se non recte: Exiguum, et cum taedio est tempus vitae nostrae, et non est refrigerium in fine hominis, et non est qui agnitus sit reversus ab inferis.
 Quia ex nihilo nati sumus, et post hoc erimus tamquam non fuerimus: quoniam fumus flatus est in naribus nostris: et sermo scintilla ad commovendum cor nostrum.
@@ -64,7 +63,7 @@ Et nomen nostrum oblivionem accipiet per tempus, et nemo memoriam habebit operum
 Umbrae enim transitus est tempus nostrum, et non est reversio finis nostri: quoniam consignata est, et nemo revertitur.
 
 
-[0406B] {#pl.29.0406b}
+[406B] {#pl.29.406b}
 Venite ergo, et fruamur bonis quae sunt, et utamur creatura tamquam in juventute celeriter.
 Vino pretioso et unguentis nos impleamus: et non praetereat nos flos temporis.
 Coronemus nos rosis, antequam marcescant: nullum pratum sit, quod non pertranseat luxuria nostra.
@@ -74,11 +73,11 @@ Sit autem fortitudo nostra lex justitiae: quod enim infirmum est, inutile inveni
 Circumveniamus ergo justum, quoniam inutilis est nobis, et contrarius est operibus nostris, et improperat nobis peccata legis, et diffamat in nos peccata disciplinae nostrae.
 
 
-[0406C] {#pl.29.0406c}
+[406C] {#pl.29.406c}
 Promittit scientiam Dei habere, et filium Dei se nominat.
 
 
-[0407A] {#pl.29.0407a}
+[407A] {#pl.29.407a}
 Factus est nobis in traductionem cogitationum nostrarum.
 Gravis est nobis etiam ad videndum, quoniam dissimilis est aliis vita illius, et immutatae sunt viae ejus.
 Tamquam nugaces aestimati sumus ab illo, et abstinet se a viis nostris tamquam ab immunditiis, et praefert novissima justorum, et gloriatur patrem se habere Deum.
@@ -89,7 +88,7 @@ Morte turpissima condemnemus eum: erit enim ei respectus ex sermonibus illius.
 Haec cogitaverunt, et erraverunt: excaecavit enim illos malitia eorum.
 
 
-[0407B] {#pl.29.0407b}
+[407B] {#pl.29.407b}
 Et nescierunt Sacramenta Dei, neque mercedem speraverunt justitiae, nec judicaverunt honorem animarum sanctarum.
 Quoniam Deus creavit hominem inexterminabilem, et ad imaginem similitudinis suae fecit illum.
 Invidia autem diaboli mors introivit in orbem terrarum.
@@ -104,7 +103,7 @@ Et si coram hominibus tormenta passi sunt, spes illorum immortalitate plena est.
 In paucis vexati, in multis bene disponentur: quoniam Deus tentavit eos, et invenit illos dignos se.
 
 
-[0407C] {#pl.29.0407c}
+[407C] {#pl.29.407c}
 Tamquam aurum in fornace probavit illos, et quasi holocausti hostiam accepit illos, et in tempore erit respectus illorum.
 Fulgebunt justi, et tamquam scintillae in arundineto discurrent.
 Judicabunt nationes, et dominabuntur populis, et regnabit Dominus illorum in perpetuum.
@@ -115,13 +114,13 @@ Mulieres eorum insensatae sunt, et nequissimi filii eorum.
 Maledicta creatura eorum, quoniam felix est sterilis: et incoinquinata, quae nescivit thorum in delicto, habebit fructum in respectione animarum sanctarum.
 
 
-[0407D] {#pl.29.0407d}
+[407D] {#pl.29.407d}
 Et spado, qui non operatus est per manus suas iniquitatem, nec cogitavit adversus Deum nequissima: dabitur enim illi fidei donum electum, et sors in templo Dei acceptissima.
 Bonorum enim laborum gloriosus est fructus, et quae non concidat radix sapientiae.
 Filii autem adulterorum in consummatione erunt, et ab iniquo thoro semen exterminabitur.
 
 
-[0408A] {#pl.29.0408a}
+[408A] {#pl.29.408a}
 Et si quidem longae vitae erunt, in nihilum computabuntur, et sine honore erit novissima senectus illorum.
 Et si celerius defuncti fuerint, non habebunt spem, nec in die agnitionis allocutionem.
 Nationis enim iniquae dirae sunt consummationes.
@@ -134,7 +133,7 @@ Multigena autem impiorum multitudo non erit utilis, et spuria 3 vitulamina non d
 Et si in ramis in tempore germinaverint, infirmiter posita a vento commovebuntur, et a nimietate ventorum eradicabuntur.
 
 
-[0408B] {#pl.29.0408b}
+[408B] {#pl.29.408b}
 Confringentur enim rami 4 inconsummati, et fructus illorum inutiles, et acerbi ad manducandum, et ad nihilum apti.
 Ex iniquis enim somnis filii, qui nascuntur, testes sunt nequitiae adversus parentes in interrogatione sua.
 Justus autem si morte praeoccupatus fuerit, in refrigerio erit.
@@ -146,7 +145,7 @@ Fascinatio enim nugacitatis obscurat bona, et inconstantia concupiscentiae trans
 Consummatus in brevi explevit tempora multa.
 
 
-[0408C] {#pl.29.0408c}
+[408C] {#pl.29.408c}
 Placita enim erat Deo anima illius: propter hoc properavit educere illum de medio iniquitatum: populi autem videntes, et non intelligentes, nec ponentes in praecordiis talia.
 Quoniam gratia Dei, et misericordia est in sanctos ejus, et respectus in electos illius.
 Condemnat autem justus mortuus vivos impios, et juventus celerius consummata, longam vitam injusti.
@@ -158,14 +157,14 @@ Venient in cogitatione peccatorum suorum timidi, et traducent illos ex adverso i
 ### CAPUT V.
 
 
-[0408D] {#pl.29.0408d}
+[408D] {#pl.29.408d}
 CAPUT V.
 Tunc stabunt justi in magna constantia adversus eos qui se angustiaverunt, et qui abstulerunt labores eorum.
 Videntes turbabuntur timore horribili, et mirabuntur in subitatione insperatae salutis.
 Dicentes intra se, poenitentiam agentes, et prae angustia spiritus gementes: Hi sunt quos habuimus aliquando in derisum et in similitudinem improperii.
 
 
-[0409A] {#pl.29.0409a}
+[409A] {#pl.29.409a}
 Nos insensati vitam illorum aestimabamus insaniam, et finem illorum sine honore.
 Ecce quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est.
 Ergo erravimus a via veritatis, et justitiae lumen non luxit nobis, et sol intelligentiae non est ortus nobis.
@@ -176,7 +175,7 @@ Et tamquam navis, quae pertransit fluctuantem aquam: cujus cum praeterierit, non
 Aut tamquam avis, quae transvolat in aere, cujus nullum invenitur argumentum itineris, sed tantum sonitus alarum verberans levem ventum: et scindens per vim itineris aerem: commotis alis transvolavit, et post hoc nullum signum invenitur itineris illius:
 
 
-[0409B] {#pl.29.0409b}
+[409B] {#pl.29.409b}
 Aut tamquam sagitta emissa in locum destinatum, divisus aer continuo in se reclusus est, ut ignoretur transitus illius.
 Sic et nos nati continuo desivimus esse: et virtutis quidem nullum signum valuimus ostendere: in malignitate autem nostra consumpti sumus.
 Talia dixerunt in inferno hi, qui peccaverunt.
@@ -185,7 +184,7 @@ Justi autem in perpetuum vivent, et apud Dominum est merces eorum, et cogitatio 
 Ideo accipient regnum decoris, et diadema speciei de manu Domini: quoniam dextera sua teget eos, et brachio sancto suo defendet illos.
 
 
-[0409C] {#pl.29.0409c}
+[409C] {#pl.29.409c}
 Accipiet armaturam zelus illius, et armabit creaturam ad ultionem inimicorum.
 Induet pro thorace justitiam, et accipiet pro galea judicium certum.
 Sumet scutum inexpugnabile aequitatem.
@@ -199,7 +198,7 @@ CAPUT VI.
 Melior est sapientia quam vires: et vir prudens quam fortis.
 
 
-[0409D] {#pl.29.0409d}
+[409D] {#pl.29.409d}
 Audite ergo, reges, et intelligite, discite, judices finium terrae.
 Praebete aures, vos, qui continetis multitudines, et placetis vobis in turbis nationum.
 Quoniam data est a Domino potestas vobis, et virtus ab Altissimo, qui interrogabit opera vestra, et cogitationes scrutabitur.
@@ -209,7 +208,7 @@ Exiguo enim conceditur misericordia: potentes autem potenter tormenta patientur.
 Non enim subtrahet personam cujusquam Deus, nec verebitur magnitudinem cujusquam: quoniam pusillum et magnum ipse fecit, et aequaliter cura est illi de omnibus.
 
 
-[0410A] {#pl.29.0410a}
+[410A] {#pl.29.410a}
 Fortioribus autem fortior instat cruciatio.
 Ad vos ergo, reges, sunt hi sermones mei, ut discatis sapientiam, et non excidatis.
 Qui enim custodierint justa juste, justificabuntur: et qui didicerint ista, invenient quid respondeant.
@@ -221,7 +220,7 @@ Cogitare ergo de illa, sensus est consummatus; et qui vigilaverit propter illam,
 Quoniam dignos se ipsa circuit quaerens, et in viis ostendit se illis hilariter, et in omni providentia occurrit illis.
 
 
-[0410B] {#pl.29.0410b}
+[410B] {#pl.29.410b}
 Initium enim illius verissima est disciplinae concupiscentia.
 Cura ergo disciplinae, dilectio est: et dilectio, custodia legum illius est; custoditio autem legum, consummatio incorruptionis est.
 Incorruptio autem facit esse proximum Deo:
@@ -233,7 +232,7 @@ Neque cum invidia tabescente iter habebo: quoniam talis homo non erit particeps 
 Multitudo autem sapientium sanitas est orbis terrarum: et rex sapiens stabilimentum populi est.
 
 
-[0410C] {#pl.29.0410c}
+[410C] {#pl.29.410c}
 Ergo accipite disciplinam per sermones meos, et proderit vobis.
 
 ### CAPUT VII.
@@ -247,7 +246,7 @@ Unus ergo introitus est omnibus ad vitam, et similis exitus.
 Propter hoc optavi, et datus est mihi sensus: et invocavi, et venit in me spiritus sapientiae.
 
 
-[0410D] {#pl.29.0410d}
+[410D] {#pl.29.410d}
 Et praeposui illam regnis et sedibus, et divitias nihil esse duxi in comparatione illius.
 Nec comparavi illi lapidem pretiosum: quoniam omne aurum in comparatione illius, arena est exigua, et tamquam tutum aestimabitur argentum in conspectu illius.
 Super salutem et speciem dilexi illam, et proposui pro luce habere illam: quoniam inexstinguibile est lumen illius.
@@ -257,7 +256,7 @@ Quam sine fictione didici, et sine invidia communico, et honestatem illius non a
 Infinitus enim thesaurus est hominibus, quo qui usi sunt, participes facti sunt amicitiae Dei, propter disciplinae dona commendati.
 
 
-[0411A] {#pl.29.0411a}
+[411A] {#pl.29.411a}
 Mihi autem dedit Deus dicere ex sententia, et praesumere digna horum, quae mihi dantur: quoniam ipse sapientiae dux est, et sapientium emendator.
 In manu enim illius et nos, et sermones nostri, et omnis sapientia, et operum scientia et disciplina.
 Ipse enim dedit mihi horum quae sunt, scientiam veram: ut sciam dispositionem orbis terrarum et virtutes elementorum.
@@ -268,7 +267,7 @@ Et quaecumque sunt absconsa et improvisa, didici: omnium enim artifex docuit me 
 Est enim in illa spiritus intelligentiae, sanctus, unicus, multiplex, subtilis, disertus, mobilis, incoinquinatus, certus, suavis, amans bonum, acutus, quem nihil vetat, benefaciens,
 
 
-[0411B] {#pl.29.0411b}
+[411B] {#pl.29.411b}
 Humanus, benignus, stabilis, certus, securus, omnem habens virtutem, omnia prospiciens, et qui capiat omnes spiritus, intelligibilis, mundus, subtilis.
 Omnibus enim mobilibus mobilior est sapientia: attingit autem ubique propter suam munditiam.
 Vapor est enim virtutis Dei, et emanatio quaedam est claritatis omnipotentis Dei sincera: et ideo nihil inquinatum in eam incurrit.
@@ -278,7 +277,7 @@ Neminem enim diligit Deus, nisi eum, qui cum sapientia inhabitat.
 Est enim haec speciosior sole, et super omnem dispositionem stellarum, luci comparata invenitur prior.
 
 
-[0411C] {#pl.29.0411c}
+[411C] {#pl.29.411c}
 Illi enim succedit nox: sapientiam autem non vincit malitia.
 
 ### CAPUT VIII.
@@ -292,7 +291,7 @@ Si autem sensus operatur: quis horum, quae sunt, magis quam illa est artifex?
 Et si justitiam quis diligit: labores hujus magnas habent virtutes: sobrietatem enim, et prudentiam docet, et justitiam, et 5 virtutem, quibus utilius nihil est in vita hominibus.
 
 
-[0411D] {#pl.29.0411d}
+[411D] {#pl.29.411d}
 Et si multitudinem scientiae desiderat quis, scit praeterita, et de futuris aestimat: scit versutias sermonum, et dissolutiones argumentorum: signa et monstra scit, antequam fiant, et eventus temporum et saeculorum.
 Proposui ergo hanc adducere mihi ad convivendum: sciens quoniam mecum communicabit de bonis, et erit allocutio cogitationis et laedii mei.
 Habebo propter hanc claritatem ad turbas, et honorem apud seniores juvenis.
@@ -300,7 +299,7 @@ Et acutus inveniar in judicio, et in conspectu potentium admirabilis ero, et fac
 Tacentem me sustinebunt, et loquentem me respicient, et sermocinante me plura, manus ori suo imponent.
 
 
-[0412A] {#pl.29.0412a}
+[412A] {#pl.29.412a}
 Praeterea habebo per hanc, immortalitatem: et memoriam aeternam his, qui post me futuri sunt, relinquam.
 Disponam populos: et nationes mihi erunt subditae.
 Timebunt me audientes reges horrendi: in multitudine videbor bonus, et in bello fortis.
@@ -310,7 +309,7 @@ Et in amicitia illius delectatio bona, et in operibus manuum illius honestas sin
 Puer autem eram ingeniosus, et sortitus sum animam bonam.
 
 
-[0412B] {#pl.29.0412b}
+[412B] {#pl.29.412b}
 Et cum essem magis bonus, veni ad corpus 6 incoinquinatum.
 Et ut scivi, quoniam aliter non possem esse continens, nisi Deus det, et hoc ipsum erat sapientiae, scire cujus esset hoc donum: adii Dominum, et deprecatus sum illum, et dixi ex totis praecordiis meis.
 
@@ -323,7 +322,7 @@ Da mihi sedium tuarum assistricem sapientiam, et noli me reprobare a pueris tuis
 Quoniam servus tuus sum ego, et filius ancillae tuae: homo infirmus, et exigui temporis, et minor ad intellectum judicii et legum.
 
 
-[0412C] {#pl.29.0412c}
+[412C] {#pl.29.412c}
 Nam et si quis erit consummatus inter filios hominum, si ab illo abfuerit sapientia tua, in nihilum computabitur.
 Tu elegisti me regem populo tuo, et judicem filiorum tuorum, et filiarum.
 Et dixisti me aedificare templum in monte sancto tuo, et in civitate habitationis tuae altare, similitudinem tabernaculi sancti tui, quod praeparasti ab initio.
@@ -333,7 +332,7 @@ Scit enim illa omnia, et intelligit, et deducet me in operibus meis sobrie, et c
 Et erunt accepta opera mea, et disponam populum tuum juste, et ero dignus sedium patris mei.
 
 
-[0412D] {#pl.29.0412d}
+[412D] {#pl.29.412d}
 Quis enim hominum poterit scire consilium Dei? aut quis poterit cogitare quid velit Deus?
 Cogitationes enim mortalium timidae, et incertae providentiae nostrae.
 Corpus enim, quod corrumpitur, aggravat animam, et terrena inhabitatio deprimit sensum multa cogitantem.
@@ -345,7 +344,7 @@ Nam per sapientiam sanati sunt quicumque placuerunt tibi, Domine, a principio.
 ### CAPUT X.
 
 
-[0413A] {#pl.29.0413a}
+[413A] {#pl.29.413a}
 CAPUT X.
 Haec illum, qui primus formatus est a Deo pater orbis terrarum, cum solus esset creatus, custodivit.
 Et eduxit illum a delicto suo, et dedit illi virtutem continendi omnia.
@@ -356,7 +355,7 @@ Haec justum a pereuntibus impiis liberavit fugientem, descendente igne in Pentap
 Quibus in testimonium nequitiae fumigabunda constat deserta terra, et incerto tempore fructus habentes arbores, et incredibilis animae memoria stans figmentum salis.
 
 
-[0413B] {#pl.29.0413b}
+[413B] {#pl.29.413b}
 Sapientiam enim praetereuntes non tantum in hoc lapsi sunt, ut ignorarent bona, sed et insipientiae suae reliquerunt hominibus memoriam, ut in his, quae peccaverunt, nec latere potuissent.
 Sapientia autem hos, qui se observant, a doloribus liberavit.
 Haec profugum irae fratris justum deduxit per vias rectas, et ostendit illi regnum Dei, et dedit illi scientiam sanctorum: honestavit illum in laboribus, et complevit labores illius.
@@ -366,7 +365,7 @@ Haec venditum justum non dereliquit, sed a peccato ribus liberavit eum: descendi
 Et in vinculis non dereliquit illum, donec afferret illi sceptrum regni, et potentiam adversus eos, qui eum deprimebant: et mendaces ostendit, qui maculaverunt illum, et dedit illi claritatem aeternam.
 
 
-[0413C] {#pl.29.0413c}
+[413C] {#pl.29.413c}
 Haec populum justum, et semen sine querela, liberavit a nationibus, quae illum deprimebant.
 Intravit in animam servi Dei, et stetit contra reges horrendos in portentis et signis.
 Et reddidit justis mercedem laborum suorum: et deduxit illos in via mirabili: et fuit illis in velamento diei, et in luce stellarum per noctem.
@@ -379,7 +378,7 @@ Quoniam sapientia aperuit os mutorum, et linguas infantium fecit disertas.
 ### CAPUT XI.
 
 
-[0413D] {#pl.29.0413d}
+[413D] {#pl.29.413d}
 CAPUT XI.
 Direxit opera eorum in manibus prophetae sancti.
 Iter fecerunt per deserta, quae non habitabantur: et in locis desertis fixerunt casas.
@@ -392,7 +391,7 @@ Qui cum minuerentur in traductione infantium occisorum, dedisti illis abundantem
 Ostendens per sitim, quae tunc fuit, quemadmodum tuos exaltares, et adversarios illorum necares.
 
 
-[0414A] {#pl.29.0414a}
+[414A] {#pl.29.414a}
 Cum enim tentati sunt, et quidem cum misericordia disciplinam accipientes, scierunt quemadmodum cum ira judicati impii tormenta paterentur.
 Hos quidem tamquam pater monens probasti: illos autem tamquam durus rex interrogans condemnasti.
 Absentes enim et praesentes similiter torquebantur.
@@ -402,7 +401,7 @@ Quem enim in expositione prava projectum deriserunt, in finem eventus mirati sun
 Pro cogitationibus autem insensatis iniquitatis illorum, quod quidam errantes colebant mutos serpentes, et bestias supervacuas, immisisti illis multitudinem mutorum animalium in vindictam:
 
 
-[0414B] {#pl.29.0414b}
+[414B] {#pl.29.414b}
 Ut scirent quia per quae peccat quis, per haec et torquetur.
 Non enim impossibilis erat omnipotens manus tua, quae creavit orbem terrarum ex materia invisa, immittere illis multitudinem ursorum, aut audaces leones;
 Aut novi generis ira plenas ignotas bestias, aut vaporem ignium spirantes, aut fumi odorem proferentes, aut horrendas ab oculis scintillas emittentes.
@@ -413,7 +412,7 @@ Quoniam tamquam momentum staterae, sic est ante te orbis terrarum, et tamquam gu
 Sed misereris omnium, quia omnia potes, et dissimulas peccata hominum propter poenitentiam.
 
 
-[0414C] {#pl.29.0414c}
+[414C] {#pl.29.414c}
 Diligis enim omnia quae sunt, et nihil odisti eorum quae fecisti: nec enim odiens aliquid constituisti, aut fecisti.
 Quomodo autem posset aliquid permanere, nisi tu voluisses? aut quod a te vocatum non esset, conservaretur?
 Parcis autem omnibus: quoniam tua sunt, Domine, qui amas animas.
@@ -426,7 +425,7 @@ Illos enim antiquos inhabitatores terrae sanctae tuae, quos exhorruisti,
 Quoniam odibilia opera tibi faciebant per medicamina et sacrificia injusta,
 
 
-[0414D] {#pl.29.0414d}
+[414D] {#pl.29.414d}
 Et filiorum suorum necatores, sine misericordia, et comestores viscerum hominum, et devoratores sanguinis a medio sacramento tuo.
 Et auctores parentes animarum inauxiliatarum, perdere voluisti per manus parentum nostrorum.
 Ut dignam perciperent peregrinationem puerorum Dei, quae tibi omnium charior est terra.
@@ -436,7 +435,7 @@ Sed partibus judicans, dabas locum poenitentiae, non ignorans, quoniam nequam es
 Semen enim erat maledictum ab initio: nec timens aliquem, veniam dabas peccatis illorum.
 
 
-[0415A] {#pl.29.0415a}
+[415A] {#pl.29.415a}
 Quis enim dicet tibi: Quid fecisti? aut quis stabit contra judicium tuum? aut quis in conspectu tuo veniet vindex iniquorum hominum? aut quis tibi imputabit, si perierint nationes, quas tu fecisti?
 Non enim est alius Deus quam tu, cui cura est de omnibus, ut ostendas quoniam non injuste judicas judicium.
 Neque rex, neque tyrannus in conspectu tuo inquirent de his, quos perdidisti.
@@ -446,7 +445,7 @@ Virtutem enim ostendis tu, qui non crederis esse in virtute consummatus, et horu
 Tu autem dominator virtutis, cum tranquillitate judicas, et cum magna reverentia disponis nos: subest enim tibi, cum volueris, posse.
 
 
-[0415B] {#pl.29.0415b}
+[415B] {#pl.29.415b}
 Docuisti autem populum tuum per talia opera, quoniam oportet justum esse et humanum, et bonae spei fecisti filios tuos, quoniam judicans das locum in peccatis poenitentiae.
 Si enim inimicos servorum tuorum, et debitos morti, cum tanta cruciasti attentione, dans tempus et locum, per quae possent mutari a malitia,
 Cum quanta diligentia judicasti filios tuos, quorum parentibus juramenta et conventiones dedisti bonarum promissionum?
@@ -455,7 +454,7 @@ Unde et illis qui in vita sua insensate et injuste vixerunt, per haec, quae colu
 Etenim in erroris via diutius erraverunt, deos aestimantes haec, quae in animalibus sunt supervacua, infantium insensatorum more viventes.
 
 
-[0415C] {#pl.29.0415c}
+[415C] {#pl.29.415c}
 Propter hoc tamquam pueris insensatis judicium in derisum dedisti.
 Qui autem ludibriis et interpretationibus non sunt correcti, dignum Dei judicium experti sunt.
 In quibus enim patientes indignabantur, per haec quos putabant deos, in ipsis cum exterminarentur videntes, illum, quem olim negabant se nosse, verum Deum agnoverunt: propter quod et finis condemnationis eorum venit super illos.
@@ -466,7 +465,7 @@ Vani autem sunt omnes homines, in quibus non subest scientia Dei: et de his, qua
 Sed aut ignem, aut spiritum, aut citatum aerem, aut gyrum stellarum, aut nimiam aquam, aut solem et lunam, rectores orbis terrarum deos putaverunt.
 
 
-[0415D] {#pl.29.0415d}
+[415D] {#pl.29.415d}
 Quorum si specie delectati, deos putaverunt: sciant quanto his dominator eorum speciosior est: speciei enim generator haec omnia constituit.
 Aut si virtutem, et opera eorum mirati sunt, intelligebant ab illis, quoniam qui haec fecit, fortior est illis.
 A magnitudine enim speciei et creaturae cognoscibiliter poterit creator horum videri.
@@ -476,7 +475,7 @@ Iterum autem nec his debet ignosci.
 Si enim tantum potuerunt scire, ut possent aestimare saeculum: quomodo hujus Dominum non facilius invenerunt?
 
 
-[0416A] {#pl.29.0416a}
+[416A] {#pl.29.416a}
 Infelices autem sunt, et inter mortuos spes illorum est, qui appellaverunt deos opera manuum hominum, aurum et argentum, artis inventionem, et similitudines animalium, aut lapidem inutilem opus manus antiquae.
 Aut si quis artifex faber de silva lignum rectum secuerit, et hujus docte eradat omnem corticem, et arte sua usus, diligenter fabricet vas utile in conversationem vitae,
 Reliquiis autem ejus operis, ad praeparationem escae abutatur.
@@ -485,7 +484,7 @@ Aut alicui ex animalibus illud comparet, perliniens rubrica, et rubicundum facie
 Et faciat ei dignam habitationem, et in pariete ponens illud, et confirmans ferro,
 
 
-[0416B] {#pl.29.0416b}
+[416B] {#pl.29.416b}
 Ne forte cadat, prospiciens illi, sciens quoniam non potest adjuvare se: imago enim est, et opus est illi adjutorium.
 Et de substantia sua, et de filiis suis, et de nuptiis votum faciens inquirit. Non erubescit loqui cum illo, qui sine anima est.
 Et pro sanitate quidem infirmum deprecatur, et pro vita rogat mortuum, et in adjutorium inutilem invocat.
@@ -497,7 +496,7 @@ Iterum alius navigare cogitans, et per feros fluctus iter facere incipiens, lign
 Illud enim cupiditas acquirendi excogitavit, et artifex sapientia fabricavit sua.
 
 
-[0416C] {#pl.29.0416c}
+[416C] {#pl.29.416c}
 Tua autem, Pater, Providentia gubernat: quoniam dedisti et in mari viam, et inter fluctus semitam firmissimam.
 Et [Al. tac. et] ostendens quoniam potens es ex omnibus salvare, etiam si sine arte aliquis adeat mare.
 Sed ut non essent vacua sapientiae tuae opera: propter hoc etiam et exiguo ligno credunt homines animas suas, et transeuntes mare per ratem liberati sunt:
@@ -507,7 +506,7 @@ Per manus autem quod fit idolum, maledictum est et ipsum, et qui fecit illud: qu
 Similiter autem odio sunt Deo impius, et impietas ejus.
 
 
-[0416D] {#pl.29.0416d}
+[416D] {#pl.29.416d}
 Etenim quod factum est, cum illo, qui fecit, tormenta patietur.
 Propter hoc et in idolis nationum non erit respectus: quoniam creaturae Dei in odium factae sunt, et in tentationem animabus hominum, et in muscipulam pedibus insipientium.
 Initium enim fornicationis est exquisitio idolorum: et adinventio illorum corruptio vitae est.
@@ -517,7 +516,7 @@ Acerbo enim luctu dolens pater, cito sibi rapti filii fecit imaginem: et illum, 
 Deinde interveniente tempore, convalescente iniqua consuetudine, hic error tamquam lex custoditus est, et tyrannorum imperio colebantur figmenta.
 
 
-[0417A] {#pl.29.0417a}
+[417A] {#pl.29.417a}
 Et hos, quos in palam homines honorare non poterant, propter hoc quod longe essent, e longinquo figura eorum allata, evidentem imaginem regis, quem honorare volebant, fecerunt: ut illum, qui aberat, tamquam praesentem colerent sua sollicitudine.
 Provexit autem ad horum culturam et hos, qui ignorabant, artificis eximia diligentia.
 Ille enim volens placere illi, qui se assumpsit, elaboravit arte sua, ut similitudinem in melius figuraret.
@@ -527,7 +526,7 @@ Et non suffecerat errasse eos circa Dei scientiam, sed et in magno viventes insc
 Aut enim filios suos sacrificantes, aut obscura sacrificia facientes, aut insaniae plenas vigilias habentes,
 
 
-[0417B] {#pl.29.0417b}
+[417B] {#pl.29.417b}
 Neque vitam, neque nuptias mundas jam custodiunt: sed alius alium per invidiam occidit, aut adulterans contristat.
 Et omnia commixta sunt, sanguis, homicidium, furtum, et fictio, corruptio et infidelitas, turbatio et perjurium, tumultus bonorum:
 Dei immemoratio, animarum inquinatio, nativitatis immutatio, nuptiarum inconstantia, inordinatio maechiae et impudicitiae.
@@ -537,7 +536,7 @@ Dum enim confidunt in idolis, quae sine anima sunt, male jurantes noceri se non 
 Utraque ergo illis evenient digne, quoniam male senserunt de Deo, attendentes idolis, et juraverunt injuste, in dolo contemnentes justitiam.
 
 
-[0417C] {#pl.29.0417c}
+[417C] {#pl.29.417c}
 Non enim juratorum virtus, sed peccantium poena perambulat semper injustorum praevaricationem.
 
 ### CAPUT XV.
@@ -551,7 +550,7 @@ Malorum amatores digni sunt, qui spem habeant in talibus, et qui faciunt illos, 
 Sed et figulus mollem terram premens laboriose fingit ad usus nostros unumquodque vas, et de eodem luto fingit quae munda sunt in usum vasa, et similiter quae his sunt contraria: horum autem vasorum quis sit usus, judex est figulus,
 
 
-[0417D] {#pl.29.0417d}
+[417D] {#pl.29.417d}
 Et cum labore vano Deum fingit de eodem luto: ille qui paulo ante de terra factus fuerat, et post pusillum reducit se unde acceptus est, repetitus [Al. repertus ] animae debitum quam habebat.
 Sed cura est illi, non quia laboraturus est, nec quoniam brevis illi vita est, sed concertatur aurificibus et argentariis: sed et aerarios imitatur, et gloriam praefert, quoniam res supervacuas fingit.
 Cinis est enim cor ejus, et terra supervacua spes illius, et luto vilior vita ejus.
@@ -559,7 +558,7 @@ Quoniam ignoravit qui se finxit, et qui inspiravit illi animam, quae operatur, e
 Sed et aestimaverunt lusum esse vitam nostram, et conversationem vitae compositam ad lucrum, et oportere undecumque etiam ex malo acquirere.
 
 
-[0418A] {#pl.29.0418a}
+[418A] {#pl.29.418a}
 Hic enim scit se super omnes delinquere, qui ex terrae materia fragilia vasa et sculptilia fingit.
 Omnes enim insipientes, et infelices supra modum animae superbi, sunt inimici populi tui, et imperantes illi.
 Quoniam omnia idola nationum deos aestimaverunt, quibus neque oculorum usus est ad videndum, neque nares ad percipiendum spiritum, neque aures ad audiendum, neque digiti manuum ad tractandum, sed et pedes eorum pigri ad ambulandum.
@@ -568,7 +567,7 @@ Cum enim sit mortalis, mortuum fingit manibus iniquis. Melior enim est ipse, his
 Sed et animalia miserrima colunt: insensata enim comparata his, illis sunt deteriora.
 
 
-[0418B] {#pl.29.0418b}
+[418B] {#pl.29.418b}
 Sed nec aspectu aliquis ex his animalibus bona potest conspicere. Effugerunt autem Dei laudem et benedictionem ejus.
 
 ### CAPUT XVI.
@@ -580,7 +579,7 @@ Oportebat enim illis sine excusatione quidem supervenire interitum exercentibus 
 Etenim cum illis supervenit saeva bestiarum ira, morsibus perversorum colubrorum exterminabantur.
 
 
-[0418C] {#pl.29.0418c}
+[418C] {#pl.29.418c}
 Sed non in perpetuum ira tua permansit, sed ad correptionem in brevi turbati sunt, signum habentes salutis ad commemorationem mandati legis tuae.
 Qui enim conversus est, non per hoc, quod videbat, sanabatur, sed per te omnium salvatorem.
 In hoc autem ostendisti inimicis nostris quia tu es, qui liberas ab omni malo.
@@ -590,7 +589,7 @@ In memoria enim sermonum tuorum examinabantur, et velociter salvabantur, ne in a
 Etenim neque herba, neque malagma sanavit eos, sed tuus, Domine, sermo, qui sanat omnia.
 
 
-[0418D] {#pl.29.0418d}
+[418D] {#pl.29.418d}
 Tu es enim, Domine, qui vitae et mortis habes potestatem, et deducis ad portas mortis, et reducis.
 Homo autem occidit quidem per malitiam, et cum exierit spiritus, non revertetur, nec revocabit animam, quae recepta est.
 Sed tuam manum effugere impossibile est.
@@ -600,7 +599,7 @@ Quodam enim tempore mansuetabatur ignis, ne comburerentur quae ad impios missa e
 Et quodam tempore in aqua supra virtutem ignis exardescebat undique, ut iniquae terrae nationem exterminaret.
 
 
-[0419A] {#pl.29.0419a}
+[419A] {#pl.29.419a}
 Pro quibus angelorum esca nutrivisti populum tuum, et paratum panem de coelo praestitisti illis sine labore, omne delectamentum in se habentem et omnis saporis suavitatem.
 Substantia enim tua dulcedinem tuam, quam in filios habes, ostendebat: et deserviens uniuscujusque voluntati, ad quod quisque volebat, convertebatur.
 Nix autem et glacies sustinebant vim ignis, et non tabescebant; ut scirent quoniam fructus inimicorum exterminabat ignis ardens in grandine et pluvia coruscans.
@@ -609,7 +608,7 @@ Creatura enim tibi Factori deserviens, exardescit in tormentum adversus injustos
 Propter hoc et tunc in omnia transfigurata omnium nutrici gratiae tuae deserviebat, ad voluntatem eorum, qui a te desiderabant.
 
 
-[0419B] {#pl.29.0419b}
+[419B] {#pl.29.419b}
 Ut scirent filii tui, quos dilexisti, Domine, quoniam non nativitatis fructus pascunt homines, sed sermo tuus hos, qui in te crediderint, conservat.
 Quod enim ab igne non poterat exterminari, statim ab exiguo radio solis calefactum tabescebat.
 Ut notum omnibus esset, quoniam oportet praevenire solem ad benedictionem tuam, et ad ortum lucis te adorare.
@@ -621,7 +620,7 @@ Magna sunt enim judicia tua, Domine, et inenarrabilia verba tua: propter hoc ind
 Dum enim persuasum habent iniqui posse dominari nationi sanctae, vinculis tenebrarum et longae noctis compediti, inclusi sub tectis, fugitivi perpetuae providentiae jacuerunt.
 
 
-[0419C] {#pl.29.0419c}
+[419C] {#pl.29.419c}
 Et dum putant se latere in obscuris peccatis, tenebroso oblivionis velamento dispersi sunt, paventes horrende, et cum admiratione nimia perturbati.
 Neque enim quae continebat illos spelunca, sine timore custodiebat: quoniam sonitus descendens perturbabat illos, et personae tristes illis apparentes pavorem illis praestabant.
 Et ignis quidem nulla vis poterat illis lumen praebere, nec siderum limpidae flammae illuminare poterant illam noctem horrendam.
@@ -631,14 +630,14 @@ Illi enim qui promittebant timores et perturbationes expellere se ab anima langu
 Nam etsi nihil illos ex monstris perturbabat, transitu animalium et serpentium sibilatione commoti, tremebundi peribant: et aerem, quem nulla ratione quis effugere posset, negantes se videre.
 
 
-[0419D] {#pl.29.0419d}
+[419D] {#pl.29.419d}
 Cum sit enim timida nequitia, dat testimonium condemnationis: semper enim praesumit saeva perturbata conscientia.
 Nihil enim est timor nisi proditio cogitationis auxiliorum.
 Et dum ab intus minor est exspectatio, majorem computat inscientiam ejus causae, de qua tormentum praestat.
 Illi autem qui impotentem vere noctem, et ab infimis et altissimis inferis supervenientem, eumdem somnum dormientes,
 
 
-[0420A] {#pl.29.0420a}
+[420A] {#pl.29.420a}
 Aliquando monstrorum exagitabantur timore, aliquando animae deficiebant traductione: subitaneus enim illis et insperatus timor supervenerat.
 Deinde si quisquam ex illis decidisset, custodiebatur in carcere sine ferro reclusus.
 Si enim rusticus quis erat, aut pastor, aut agri laborum operarius praeoccupatus esset, ineffugibilem sustinebat necessitatem.
@@ -650,7 +649,7 @@ Solis autem illis super posita erat gravis nox, imago tenebrarum, quae supervent
 ### CAPUT XVIII.
 
 
-[0420B] {#pl.29.0420b}
+[420B] {#pl.29.420b}
 CAPUT XVIII.
 Sanctis autem tuis maxima erat lux, et horum quidem vocem audiebant, sed figuram non videbant. Et quia non et [Al. tac. et] ipsi eadem passi erant, magnificabant te.
 Et qui ante laesi erant, quia non laedebantur, gratias agebant: et ut esset differentia, donum petebant.
@@ -659,7 +658,7 @@ Digni quidem illi carere luce, et pati carcerem tenebrarum, qui inclusos custodi
 Cum cogitarent justorum occidere infantes, et uno exposito filio, et liberato, in traductionem illorum, multitudinem filiorum abstulisti, et pariter illos perdidisti in aqua valida.
 
 
-[0420C] {#pl.29.0420c}
+[420C] {#pl.29.420c}
 Illa enim nox ante cognita est a patribus nostris, ut vere scientes quibus juramentis crediderunt, animaequiores essent.
 Suscepta est autem a populo tuo sanitas quidem justorum, injustorum autem exterminatio.
 Sicut enim laesisti adversarios, sic et nos provocans magnificasti.
@@ -669,7 +668,7 @@ Simili autem poena servus cum Domino afflictus est, et popularis homo regi simil
 Similiter ergo omnes uno nomine mortis mortuos habebant innumerabiles. Nec enim ad sepeliendum vivi sufficiebant: quoniam uno momento, quae erat praeclarior natio illorum, exterminata est.
 
 
-[0420D] {#pl.29.0420d}
+[420D] {#pl.29.420d}
 De omnibus enim non credentes propter 7 veneficia, tunc vero primum cum fuit exterminium primogenitorum, spoponderunt populum Dei esse.
 Cum enim quietum silentium contineret omnia, et nox in suo cursu medium iter haberet:
 Omnipotens sermo tuus, 8 Domine, exsiliens de coelo a regalibus sedibus, durus debellator in mediam exterminii terram prosilivit.
@@ -677,7 +676,7 @@ Gladius acutus insimulatum imperium tuum portans, et stans replevit omnia morte,
 Tunc continuo visus somniorum malorum turbaverunt illos, et timores supervenerunt insperati.
 
 
-[0421A] {#pl.29.0421a}
+[421A] {#pl.29.421a}
 Et alius 9 alibi projectus semivivus, propter quam moriebatur, causam demonstrabat mortis.
 Visiones enim quae illos turbaverunt, haec praemonebant, ne inscii, quare mala patiebantur, perirent.
 Tetigit autem tunc et justos tentatio mortis, et commotio in eremo facta est multitudinis: sed non diu permansit ira tua.
@@ -686,7 +685,7 @@ Vicit autem turbas, non in virtute corporis, nec armaturae potentia, sed verbo i
 Cum enim jam acervatim cecidissent super alterutrum mortui, interstitit, et amputavit impetum, et divisit illam, quae ad vivos ducebat, viam.
 
 
-[0421B] {#pl.29.0421b}
+[421B] {#pl.29.421b}
 In veste enim poderis, quam habebat, totus erat orbis terrarum: et parentum magnalia in quatuor ordinibus lapidum erant sculpta, et magnificentia tua in diademate capitis illius sculpta erat.
 His autem cessit qui exterminabat, et haec extimuit; erat enim sola tentatio irae sufficiens.
 
@@ -697,13 +696,13 @@ Quoniam cum ipsi permisissent ut se educerent, et cum magna sollicitudine permis
 Adhuc enim inter manus habentes luctum, et deplorantes ad monumenta mortuorum, aliam sibi assumpserunt cogitationem inscientiae: et quos rogantes projecerant, hos tamquam fugitivos persequebantur.
 
 
-[0421C] {#pl.29.0421c}
+[421C] {#pl.29.421c}
 Ducebat enim illos ad hunc finem digna necessitas, et horum quae acciderant commemorationem amittebant, ut quae deerant tormentis, repleret punitio.
 Et populus quidem tuus mirabiliter transiret, illi autem novam mortem invenirent.
 Omnis enim creatura ad suum genus ab initio refigurabatur, deserviens tuis praeceptis, ut pueri tui custodirentur illaesi.
 
 
-[0422A] {#pl.29.0422a}
+[422A] {#pl.29.422a}
 Nam nubes castra eorum obumbrabat, et ex aqua, quae ante erat, terra arida apparuit, et in mari Rubro via sine impedimento, et campus germinans de profundo nimio.
 Per quem omnis natio transivit, quae tegebatur tua manu, videntes tua mirabilia et monstra.
 Tamquam enim equi depaverunt escam, et tamquam agni exsultaverunt, magnificantes te, Domine, qui liberasti illos.
@@ -712,7 +711,7 @@ Novissime autem viderunt novam creaturam avium, cum adducti concupiscentia postu
 In allocutione enim desiderii, ascendit illis de mari ortygometra: et vexationes peccatoribus supervenerunt, non sine illis, quae ante facta erant, argumentis per vim fulminum: juste enim patiebantur secundum suas nequitias.
 
 
-[0422B] {#pl.29.0422b}
+[422B] {#pl.29.422b}
 Etenim detestabiliorem inhospitalitatem instituerunt: alii quidem ignotos non recipiebant advenas, alii autem bonos hospites in servitutem redigebant.
 Et non solum haec, sed et alius quidam respectus illorum erat: quoniam inviti recipiebant extraneos.
 Qui autem cum laetitia receperunt hos, qui eisdem usi erant justitiis, saevissimis afflixerunt doloribus.
@@ -722,31 +721,31 @@ Agrestia enim in aquatica convertebantur: et quaecumque erant natantia, in terra
 Ignis in aqua valebat supra suam virtutem, et aqua exstinguentis naturae obliviscebatur.
 
 
-[0422C] {#pl.29.0422c}
+[422C] {#pl.29.422c}
 Flammae econtrario corruptibilium animalium non vexaverunt carnes coambulantium, nec dissolvebant illam, quae facile dissolvebatur sicut glacies, bonam escam. In omnibus enim magnificasti populum tuum, Domine, et honorasti, et non despexisti, in omni tempore, in omni loco assistens eis.
 Explicit liber Sapientiae.
 
 ### IN ECCLESIASTICUM JESU FILII SIRACH PROLOGUS.
 
 
-[0421] {#pl.29.0421}
+[421] {#pl.29.421}
 IN ECCLESIASTICUM JESU FILII SIRACH PROLOGUS.
 Multorum nobis, et magnorum per Legem, et Prophetas, aliosque qui secuti sunt illos, sapientia demonstrata est: in quibus oportet laudare Israel doctrinae et sapientiae causa: quia non solum ipsos loquentes necesse est esse peritos, sed etiam extraneos posse et dicentes [Al. discentes], et scribentes doctissimos fieri. Avus meus Jesus, postquam se amplius dedit ad diligentiam lectionis Legis, et Prophetarum, et aliorum librorum, qui nobis a parentibus nostris traditi sunt: voluit et ipse scribere aliquid horum, quae ad doctrinam et sapientiam pertinent: ut desiderantes discere, et illorum periti facti, magis magisque attendant animo, et confirmentur ad legitimam vitam. Hortor itaque venire vos cum benevolentia, et attentiori studio lectionem facere, et veniam habere in illis, in quibus videmur sequentes imaginem sapientiae deficere in verborum compositione. Nam deficiunt verba Hebraica, quando fuerint translata ad alteram linguam. Non autem solum haec, sed et ipsa Lex, et Prophetae, caeteraque aliorum librorum, non parvam habent differentiam, quando inter se dicuntur. Nam in octavo et trigesimo anno temporibus Ptolemaei Evergetis regis, postquam perveni in Aegyptum: et cum multum temporis ibi fuissem, inveni ibi libros relictos, non parvae, neque contemnendae doctrinae. Itaque bonum et necessarium putavi et ipse aliquam addere diligentiam et laborem interpretandi librum istum: et multa vigilia attuli doctrinam in spatio temporis ad illa, quae ad finem ducunt, librum istum dare, et illis qui volunt animum intendere, et discere quemadmodum oporteat instituere mores, qui secundum legem Domini proposuerint [Al. proposuerunt] vitam agere.
 
 ### INCIPIT LIBER ECCLESIASTICI.
 
 
-[0422D] {#pl.29.0422d}
+[422D] {#pl.29.422d}
 INCIPIT LIBER ECCLESIASTICI.
 
 ### CAPUT PRIMUM.
 
 
-[0423] {#pl.29.0423}
+[423] {#pl.29.423}
 CAPUT PRIMUM.
 
 
-[0423A] {#pl.29.0423a}
+[423A] {#pl.29.423a}
 Omnis sapientia a Domino Deo est, et cum illo fuit semper et est ante aevum.
 Arenam maris, et pluviae guttas, et dies saeculi quis dinumeravit? Altitudinem coeli, et latitudinem terrae, et profundum abyssi quis dimensus est?
 Sapientiam Dei praecedentem omnia quis investigavit? Prior omnium creata est sapientia, et intellectus prudentiae ab aevo.
@@ -757,7 +756,7 @@ Unus est altissimus Creator omnipotens, et Rex potens, et metuendus nimis, seden
 Ipse creavit illam in Spiritu sancto, et vidit, et dinumeravit, et mensus est.
 
 
-[0423B] {#pl.29.0423b}
+[423B] {#pl.29.423b}
 Et effudit illam super omnia opera sua, et super omnem carnem secundum datum suum, et praebuit illam diligentibus se.
 Timor Domini gloria, et gloriatio, et laetitia, et corona exsultationis.
 Timor Domini delectabit cor, et dabit laetitiam, et gaudium, et longitudinem dierum.
@@ -770,7 +769,7 @@ Religiositas custodiet, et justificabit cor, jucunditatem atque gaudium dabit.
 Timenti Dominum bene erit, et in diebus consummationis illius benedicetur.
 
 
-[0423C] {#pl.29.0423c}
+[423C] {#pl.29.423c}
 Plenitudo sapientiae est timere Deum, et plenitudo a fructibus illius.
 Omnem domum illius implebit a generationibus, et receptacula a thesauris illius.
 Corona sapientiae timor Domini, replens pacem et salutis fructum.
@@ -783,7 +782,7 @@ Nam qui sine timore est, non poterit justificari: iracundia enim animositatis il
 Usque in tempus sustinebit patiens, et postea redditio jucunditatis.
 
 
-[0423D] {#pl.29.0423d}
+[423D] {#pl.29.423d}
 Bonus sensus usque in tempus abscondet verba illius, et labia multorum enarrabunt sensum illius.
 In thesauris sapientiae significatio disciplinae:
 Exsecratio autem peccatori, cultura Dei.
@@ -792,7 +791,7 @@ Sapientia enim et disciplina timor Domini: et quod beneplacitum est illi:
 Fides et mansuetudo, et adimplebit thesauros illius.
 
 
-[0424A] {#pl.29.0424a}
+[424A] {#pl.29.424a}
 Ne sis incredibilis timori Domini, et ne accesseris ad illum duplici corde.
 Ne fueris hypocrita in conspectu hominum, et non scandalizeris in labiis tuis.
 Attende in illis, ne forte cadas, et adducas animae tuae inhonorationem.
@@ -806,7 +805,7 @@ Deprime cor tuum, et sustine: inclina aurem tuam, et suscipe verba intellectus: 
 Sustine sustentationes Dei: conjungere Deo, et sustine, ut crescat in novissimo vita tua.
 
 
-[0424B] {#pl.29.0424b}
+[424B] {#pl.29.424b}
 Omne quod tibi applicitum fuerit, accipe, et in dolore sustine, et in humilitate tua patientiam habe.
 Quoniam in igne probatur aurum et argentum, homines vero receptibiles in camino humiliationis.
 Crede Deo, et recuperabit te: et dirige viam tuam, et spera in illum. Serva timorem illius, et in illo veterasce.
@@ -819,7 +818,7 @@ Quis enim permansit in mandatis ejusr et derelictus est? aut quis invocavit eum,
 Quoniam pius et misericors est Deus, et remittet in die tribulationis peccata: et protector est omnibus exquirentibus se in veritate.
 
 
-[0424C] {#pl.29.0424c}
+[424C] {#pl.29.424c}
 Vae duplici corde, et labiis scelestis, et manibus malefacientibus, et peccatori terram ingredienti duabus viis.
 Vae dissolutis corde, qui non credunt Deo: et ideo non protegentur ab eo.
 Vae his qui perdiderunt sustinentiam, et qui dereliquerunt vias rectas, et diverterunt in vias pravas.
@@ -831,7 +830,7 @@ Qui timent Dominum, custodiunt mandata illius, et patientiam habebunt usque ad i
 Dicentes: Si poenitentiam non egerimus, incidemus in manus Domini, et non in manus hominum.
 
 
-[0424D] {#pl.29.0424d}
+[424D] {#pl.29.424d}
 Secundum enim magnitudinem ipsius, sic et misericordia illius cum ipso est.
 
 ### CAPUT III.
@@ -841,7 +840,7 @@ Judicium patris audite, filii; et sic facite, ut salvi sitis.
 Deus enim honoravit patrem in filiis: et judicium matris exquirens, firmavit in filios.
 
 
-[0425A] {#pl.29.0425a}
+[425A] {#pl.29.425a}
 Qui diligit Deum, exorabit pro peccatis, et continebit se ab illis, et in oratione dierum exaudietur.
 Et sicut qui thesaurizat, ita et qui honorificat matrem suam.
 Qui honorat patrem suum, jucundabitur in filiis: et in die orationis suae exaudietur.
@@ -854,7 +853,7 @@ Ne glorieris in contumelia patris tui: non enim est tibi gloria, ejus confusio.
 Gloria enim hominis ex honore patris sui, et dedecus filii pater sine honore.
 
 
-[0425B] {#pl.29.0425b}
+[425B] {#pl.29.425b}
 Fili, suscipe senectam patris tui, et non contristes eum in vita illius.
 Et si defecerit sensu, veniam da, et ne spernas eum in virtute tua: eleemosyna enim patris non erit in oblivione.
 Nam pro peccato matris restituetur tibi bonum.
@@ -865,7 +864,7 @@ Quanto magnus es, humilia te in omnibus, et coram Deo invenies gratiam:
 Quoniam magna potentia Dei solius, et ab humilibus honoratur.
 
 
-[0425C] {#pl.29.0425c}
+[425C] {#pl.29.425c}
 Altiora te ne quaesieris, et fortiora te ne scrutatus fueris: sed quae praecepit tibi Deus, illa cogita semper, et in pluribus operibus ejus ne fueris curiosus.
 Non est enim tibi necessarium ea, quae abscondita sunt, videre oculis tuis.
 In supervacuis rebus noli scrutari multipliciter, et in pluribus operibus ejus non eris curiosus.
@@ -878,7 +877,7 @@ Synagogae superborum non erit sanitas: frutex enim peccati radicabitur in illis,
 Cor sapientis intelligitur in sapientia, et auris bona audiet cum omni concupiscentia sapientiam.
 
 
-[0425D] {#pl.29.0425d}
+[425D] {#pl.29.425d}
 Sapiens cor et intelligibile abstinebit se a peccatis, et in operibus justitiae 11 successus habebit.
 Ignem ardentem exstinguit aqua, et eleemosyna resistit peccatis.
 Et Deus prospector est ejus qui reddit gratiam: meminit ejus in posterum, et in tempore casus sui inveniet firmamentum.
@@ -890,7 +889,7 @@ Animam esurientem ne despexeris: et non exasperes pauperem in inopia sua.
 Cor inopis ne afflixeris, et non protrahas datum angustianti.
 
 
-[0426A] {#pl.29.0426a}
+[426A] {#pl.29.426a}
 Rogationem contribulati ne abjicias: et non avertas faciem tuam ab egeno.
 Ab inope ne avertas oculos tuos propter iram; et non relinquas quaerentibus tibi retro maledicere.
 Maledicentis enim tibi in amaritudine animae exaudietur deprecatio illius: exaudiet autem eum, qui fecit illum.
@@ -901,7 +900,7 @@ In judicando esto pupillis misericors ut pater, et pro viro matri illorum:
 Et eris tu velut filius Altissimi obediens, et miserebitur tui magis quam mater.
 
 
-[0426B] {#pl.29.0426b}
+[426B] {#pl.29.426b}
 Sapientia filiis velut suis vitam inspirat, et suscipit inquirentes se, et praeibit in via justitiae.
 Et qui illam diligit, diligit vitam: et qui vigilaverint ad illam, complectentur placorem ejus.
 Qui tenuerint illam, vitam haereditabunt: et quo introibit, benedicet Deus.
@@ -913,7 +912,7 @@ Timorem et metum, et probationem inducet super illum: et cruciabit illum in trib
 Et firmabit illum, et iter adducet directum ad illum, et laetificabit illum.
 
 
-[0426C] {#pl.29.0426c}
+[426C] {#pl.29.426c}
 Et denudabit absconsa sua illi, et thesaurizabit super illum scientiam et intellectum justitiae.
 Si autem oberraverit, derelinquet eum, et tradet eum in manus inimici sui.
 Fili, conserva tempus, et devita a malo.
@@ -927,7 +926,7 @@ Non contradicas verbo veritatis ullo modo, et de mendacio ineruditionis tuae con
 Non confundaris confiteri peccata tua, et ne subjicias te omni homini pro peccato.
 
 
-[0426D] {#pl.29.0426d}
+[426D] {#pl.29.426d}
 Noli resistere contra faciem potentis, nec coneris contra ictum fluvii.
 Pro justitia agonizare pro anima tua, et usque ad mortem certa pro justitia, et Deus expugnabit pro te inimicos tuos.
 Noli citatus esse in lingua tua, et inutilis, et remissus in operibus tuis.
@@ -939,7 +938,7 @@ CAPUT V.
 Noli attendere ad possessiones iniquas, et ne dixeris: Est mihi sufficiens vita: nihil enim proderit in tempore vindictae et obductionis.
 
 
-[0427A] {#pl.29.0427a}
+[427A] {#pl.29.427a}
 Ne sequaris in fortitudine tua concupiscentiam cordis tui:
 Et ne dixeris: Quomodo potui? aut quis me subjiciet propter facta mea? Deus enim vindicans vindicabit.
 Ne dixeris: Peccavi, et quid mihi accidit triste? Altissimus enim est patiens redditor.
@@ -952,7 +951,7 @@ Noli anxius esse in divitiis injustis: non enim proderunt tibi in die obductioni
 Non ventiles te in omnem ventum, et non eas in omnem viam: sic enim omnis peccator probatur in duplici lingua.
 
 
-[0427B] {#pl.29.0427b}
+[427B] {#pl.29.427b}
 Esto firmus in via Domini, et in veritate sensus tui, et scientia: et prosequatur te verbum pacis et justitiae.
 Esto mansuetus ad audiendum verbum, ut intelligas: et cum sapientia proferas responsum verum.
 Si est tibi intellectus, responde proximo: sin autem, sit manus tua super os tuum, ne capiaris in verbo indisciplinato, et confundaris.
@@ -965,7 +964,7 @@ Justifica pusillum, et magnum similiter.
 CAPUT VI.
 
 
-[0427C] {#pl.29.0427c}
+[427C] {#pl.29.427c}
 Noli fieri pro amico inimicus proximo: improperium enim et contumeliam malus haereditabit, et omnis peccator invidus et bilinguis.
 Non te extollas in cogitatione animae tuae velut taurus: ne forte elidatur virtus tua per stultitiam.
 Et folia tua comedat, et fructus tuos perdat, et relinquaris velut lignum aridum in eremo.
@@ -977,7 +976,7 @@ Est enim amicus secundum tempus suum et non permanebit in die tribulationis.
 Et est amicus qui convertitur ad inimicitiam: et est amicus qui odium et rixam, et convicia denudabit.
 
 
-[0427D] {#pl.29.0427d}
+[427D] {#pl.29.427d}
 Est autem amicus socius mensae: et non permanebit in die necessitatis.
 Amicus si permanserit fixus, erit tibi quasi coaequalis, et in domesticis tuis fiducialiter aget.
 Si humiliaverit se contra te, et a facie tua absconderit se, unanimem habebis amicitiam bonam.
@@ -990,7 +989,7 @@ Fili, a juventute tua excipe doctrinam, et usque ad canos invenies sapientiam.
 Quasi is qui arat, et seminat, accede ad eam, et sustine bonos fructus illius.
 
 
-[0428A] {#pl.29.0428a}
+[428A] {#pl.29.428a}
 In opere enim ipsius exiguum laborabis, et cito edes de generationibus illius.
 Quam aspera est nimium sapientia in doctis hominibus, et non permanebit in illa excors.
 Quasi lapidis virtus probatio erit in illis, et non demorabuntur projicere illam.
@@ -1002,7 +1001,7 @@ In omni animo tuo accede ad illam, et in omni virtute tua conserva vias ejus.
 Investiga illam, et manifestabitur tibi, et continens factus ne derelinquas eam.
 
 
-[0428B] {#pl.29.0428b}
+[428B] {#pl.29.428b}
 In novissimis enim invenies requiem in ea, et convertetur tibi in oblectationem.
 Et erunt tibi compedes ejus in protectionem fortitudinis, et bases virtutis, et torques illius in stolam gloriae.
 Decor enim vitae est in illa, et vincula illius alligatura salutaris.
@@ -1013,7 +1012,7 @@ In multitudine presbyterorum prudentium sta, et sapientiae illorum ex corde conj
 Et si videris sensatum, evigila ad eum: et gradus ostiorum illius exterat pes tuus.
 
 
-[0428C] {#pl.29.0428c}
+[428C] {#pl.29.428c}
 Cogitatum tuum habe in praeceptis Dei, et in mandatis illius maxime assiduus esto: et ipse dabit tibi cor, et concupiscentia sapientiae dabitur tibi.
 
 ### CAPUT VII.
@@ -1027,7 +1026,7 @@ Noli quaerere fieri judex, nisi valeas virtute irrumpere iniquitates: ne forte e
 Non pecces in multitudinem civitatis: nec te immittas in populum:
 
 
-[0428D] {#pl.29.0428d}
+[428D] {#pl.29.428d}
 Neque alliges duplicia peccata: nec enim in uno eris immunis.
 Noli esse pusillanimis in animo tuo.
 Exorare, et facere eleemosynam ne despicias.
@@ -1040,7 +1039,7 @@ Non oderis laboriosa opera, et rusticationem creatam ab Altissimo.
 Non te reputes in multitudine 12 indisciplinatorum.
 
 
-[0429A] {#pl.29.0429a}
+[429A] {#pl.29.429a}
 Memento irae, quoniam non tardabit.
 Humilia valde spiritum tuum: quoniam vindicta carnis impii, ignis et vermis.
 Noli praevaricari in amicum pecuniam differentem, neque fratrem charissimum auro spreveris.
@@ -1053,7 +1052,7 @@ Filiae tibi sunt? serva corpus illarum, et non ostendas hilarem faciem tuam ad i
 Trade filiam, et grande opus feceris: et homini sensato da illam.
 
 
-[0429B] {#pl.29.0429b}
+[429B] {#pl.29.429b}
 Mulier si est tibi secundum animam tuam, non projicias illam: et odibili non credas te. In toto corde tuo
 Honora patrem tuum, et gemitus matris tuae ne obliviscaris.
 Memento quoniam nisi per illos natus non fuisses: et retribue illis, quomodo et illi tibi.
@@ -1064,7 +1063,7 @@ Da illis partem, sicut mandatum est tibi, primitiarum et purgationis: et de negl
 Datum brachiorum tuorum et sacrificium santificationis offeres Domino, et initia sanctorum.
 
 
-[0429C] {#pl.29.0429c}
+[429C] {#pl.29.429c}
 Et pauperi porrige manum tuam, ut perficiatur propitiatio, et benedictio tua.
 Gratia dati in conspectu omnis viventis, et mortuo non prohibeas gratiam.
 Non desis plorantibus in consolatione, et cum lugentibus ambula.
@@ -1079,7 +1078,7 @@ Multos enim perdidit aurum et argentum, et usque ad cor regum extendit, et conve
 Non litiges cum homine linguato, et non strues in ignem [Al. igne] illius ligna.
 
 
-[0429D] {#pl.29.0429d}
+[429D] {#pl.29.429d}
 Non communices homini indocto, ne male de progenie tua loquatur.
 Ne despicias hominem avertentem se a peccato, neque improperes ei: memento quoniam omnes in correptione sumus.
 Ne spernas hominem in sua senectute: etenim ex nobis senescunt.
@@ -1090,7 +1089,7 @@ Non te praetereat narratio seniorum: ipsi enim didicerunt a patribus suis:
 Quoniam ab ipsis disces intellectum, et in tempore necessitatis dare responsum.
 
 
-[0430A] {#pl.29.0430a}
+[430A] {#pl.29.430a}
 Non incendas carbones peccatorum arguens eos, et ne incendaris flamma ignis peccatorum illorum.
 Ne contra faciem stes contumeliosi, ne sedeat quasi insidiator ori tuo.
 Noli fenerari homini fortiori te: quod si feneraveris, quasi perditum habe.
@@ -1102,7 +1101,7 @@ Cum fatuis consilium non habeas: non enim poterunt diligere, nisi quae eis place
 Coram extraneo ne facias consilium: nescis enim quid pariet.
 
 
-[0430B] {#pl.29.0430b}
+[430B] {#pl.29.430b}
 Non omni homini cor tuum manifestes: ne forte inferat tibi gratiam falsam, et convicietur tibi.
 
 ### CAPUT IX.
@@ -1116,7 +1115,7 @@ Ne des fornicariis animam tuam in ullo: ne perdas te, et haereditatem tuam.
 Noli circumspicere in vicis civitatis, ne oberraveris in plateis illius.
 
 
-[0430C] {#pl.29.0430c}
+[430C] {#pl.29.430c}
 Averte faciem tuam a muliere compta, et ne circumspicias speciem alienam.
 Propter speciem mulieris multi perierunt: et ex hoc concupiscentia quasi ignis exardescit.
 Omnis mulier, quae est fornicaria, quasi stercus in via conculcabitur.
@@ -1128,7 +1127,7 @@ Vinum novum, amicus novus: veterascet, et cum suavitate bibes illud.
 Non zeles gloriam, et opes peccatoris: non enim scis quae futura sit illius subversio.
 
 
-[0430D] {#pl.29.0430d}
+[430D] {#pl.29.430d}
 Non placeat tibi injuria injustorum, sciens quoniam usque ad inferos non placebit impius.
 Longe abesto ab homine potestatem habente occidendi, et non suspicaberis timorem mortis.
 Et si accesseris ad illum, noli aliquid committere, ne forte auferat vitam tuam.
@@ -1139,7 +1138,7 @@ Et in sensu sit tibi cogitatus Dei, et omnis enarratio tota in praeceptis Altiss
 In manu artificum opera laudabuntur, et princeps populi in sapientia sermonis sui: in sensu vero seniorum verbum.
 
 
-[0431A] {#pl.29.0431a}
+[431A] {#pl.29.431a}
 Terribilis est in civitate sua homo linguosus: et temerarius in verbo suo odibilis erit.
 
 ### CAPUT X.
@@ -1153,7 +1152,7 @@ Omnis injuriae proximi ne memineris, et nihil agas in operibus injuriae.
 Odibilis coram Deo est et hominibus superbia: et exsecrabilis omnis iniquitas gentium.
 
 
-[0431B] {#pl.29.0431b}
+[431B] {#pl.29.431b}
 Regnum a gente in gentem transfertur [Al. transferetur] propter injustitias, et injurias, et contumelias, et diversos dolos.
 Avaro autem nihil est scelestius. Quid superbit terra et cinis?
 Nihil est iniquius quam amare pecuniam: hic enim et animam suam venale habet: quoniam in vita sua projecit intima sua.
@@ -1164,7 +1163,7 @@ Initium superbiae hominis, apostatare a Deo.
 Quoniam ab eo, qui fecit illum, recessit cor ejus: quoniam initium omnis peccati est superbia: qui tenuerit illam, adimplebitur maledictis, et subvertet eum in finem.
 
 
-[0431C] {#pl.29.0431c}
+[431C] {#pl.29.431c}
 Propterea exhonoravit Dominus conventus malorum, et destruxit eos usque in finem.
 Sedes ducum superborum destruxit Deus, et sedere fecit mites pro eis.
 Radices gentium superbarum arefecit Deus, et plantavit humiles ex ipsis gentibus.
@@ -1176,7 +1175,7 @@ Semen hominum honorabitur hoc, quod timet Deum: semen autem hoc exhonorabitur, q
 In medio fratrum rector illorum in honore: et qui timent Dominum, erunt in oculis illius.
 
 
-[0431D] {#pl.29.0431d}
+[431D] {#pl.29.431d}
 Gloria divitum, honoratorum, et pauperum, timor Dei est.
 Noli despicere hominem justum pauperem, et noli magnificare virum peccatorem divitem.
 Magnus, et judex, et potens est in honore: et non est major illo qui timet Deum.
@@ -1188,7 +1187,7 @@ Peccantem in animam suam quis justificabit? et quis honorificabit exhonorantem a
 Pauper gloriatur per disciplinam et timorem suum: et est homo qui honorificatur propter substantiam suam.
 
 
-[0432A] {#pl.29.0432a}
+[432A] {#pl.29.432a}
 Qui autem gloriatur in paupertate, quanto magis in substantia! et qui gloriatur in substantia, paupertatem vereatur.
 
 ### CAPUT XI.
@@ -1202,7 +1201,7 @@ Multi potentes oppressi sunt valide, et gloriosi traditi sunt in manus alterorum
 Priusquam interroges, ne vituperes quemquam: et cum interrogaveris, corripe juste.
 
 
-[0432B] {#pl.29.0432b}
+[432B] {#pl.29.432b}
 Priusquam audias, ne respondeas verbum, et in medio sermonum ne adjicias loqui.
 De ea re, quae te non molestat, ne certeris: et in judicio peccantium ne consistas.
 Fili, ne in multis sint actus tui: et si dives fueris, non eris immunis a delicto: si enim secutus fueris, non apprehendes: et non effugies, si praecucurreris.
@@ -1213,7 +1212,7 @@ Bona et mala, vita et mors, paupertas et honestas a Deo sunt.
 Sapientia et disciplina, et scientia legis apud Deum. Dilectio, et viae bonorum apud ipsum.
 
 
-[0432C] {#pl.29.0432c}
+[432C] {#pl.29.432c}
 Error et tenebrae peccatoribus concreata sunt: qui autem exsultant in malis, consenescunt in malo.
 Datio Dei permanet justis, et profectus illius successus habebit in aeternum.
 Est qui locupletatur parce agendo, et haec est pars mercedis illius,
@@ -1227,7 +1226,7 @@ Benedictio Dei in mercedem justi festinat, et in hora veloci processus illius fr
 Ne dicas: Quid est mihi opus, et quae erunt mihi ex hoc bona?
 
 
-[0432D] {#pl.29.0432d}
+[432D] {#pl.29.432d}
 Ne dicas: Sufficiens mihi sum: et quid ex hoc pessimabor.
 In die bonorum ne immemor sis malorum: et in die malorum ne immemor sis bonorum:
 Quoniam facile est coram Deo in die obitus retribuere unicuique secundum vias suas.
@@ -1238,7 +1237,7 @@ Sicut enim eructant praecordia fetentium, et sicut perdix inducitur in caveam, e
 Bona enim in mala convertens, insidiatur, et in electis imponet maculam.
 
 
-[0433A] {#pl.29.0433a}
+[433A] {#pl.29.433a}
 A scintilla una augetur ignis, et ab uno doloso augetur sanguis? homo vero peccator sanguini insidiatur.
 Attende tibi a pestifero, fabricat enim mala: ne forte inducat super te subsannationem in perpetuum.
 Admitte ad te alienigenam, et subvertet te in turbine, et abalienabit te a tuis propriis.
@@ -1252,7 +1251,7 @@ Da misericordi, et ne suspicias peccatorem: et impiis et peccatoribus reddet vin
 Da bono, et non receperis peccatorem.
 
 
-[0433B] {#pl.29.0433b}
+[433B] {#pl.29.433b}
 Benefac humili, et non dederis impio: prohibe panes illi dari, ne in ipsis potentior te sit.
 Nam duplicia mala invenies in omnibus bonis, quaecumque feceris illi: quoniam et Altissimus odio habet peccatores, et impiis reddet vindictam.
 Non agnoscetur in bonis amicus, et non abscondetur in malis inimicus.
@@ -1263,7 +1262,7 @@ Non statuas illum penes te, nec sedeat ad dexteram tuam, ne forte conversus in l
 Quis miserebitur incantatori a serpente percusso, et omnibus, qui appropiant bestiis? et sic qui comitatur cum viro iniquo, et obvolutus est in peccatis ejus.
 
 
-[0433C] {#pl.29.0433c}
+[433C] {#pl.29.433c}
 Una hora tecum permanebit: si autem declinaveris, non supportabit.
 In labiis suis indulcat inimicus: et in corde suo insidiatur, ut subvertat te in foveam.
 In oculis suis lacrymatur inimicus, et si invenerit tempus non satiabitur sanguine.
@@ -1278,7 +1277,7 @@ Pondus super se tollet, qui honestiori se communicat. Et ditiori te ne socius fu
 Quid communicabit cacabus ad ollam? quando enim se colliserit [Al. colliserint] confringetur.
 
 
-[0433D] {#pl.29.0433d}
+[433D] {#pl.29.433d}
 Dives injuste egit, et fremet: pauper autem laesus tacebit.
 Si largitus fueris, assumet te: et si non habueris, derelinquet te.
 Si habes, convivet tecum, et evacuabit te, et ipse non dolebit super te.
@@ -1289,7 +1288,7 @@ Attende, ne seductus in stultitiam humilieris.
 Noli esse humilis in sapientia tua, ne humiliatus in stultitiam seducaris.
 
 
-[0434A] {#pl.29.0434a}
+[434A] {#pl.29.434a}
 Advocatus a potentiore discede: ex hoc enim magis te advocabit.
 Ne improbus sis, ne impingaris: et ne longe sis ab eo, ne eas in oblivionem.
 Ne retineas ex aequo loqui cum illo, nec credas multis verbis illius: ex multa enim loquela tentabit te, et subridens interrogabit te de absconditis tuis.
@@ -1302,7 +1301,7 @@ Omnis caro ad similem sibi conjungetur, et omnis homo simili sui sociabitur.
 Si communicabit lupus agno aliquando, sic peccator justo.
 
 
-[0434B] {#pl.29.0434b}
+[434B] {#pl.29.434b}
 Quae communicatio sancto homini ad 13 canem? aut quae pars diviti ad pauperem?
 Venatio leonis onager in eremo: sic et pascua divitum sunt pauperes.
 Et sicut abominatio est superbo humilitas: sic et exsecratio divitis pauper.
@@ -1314,7 +1313,7 @@ Pauper locutus est, et dicunt: Quis est hic? et si offenderit, subvertent illum.
 Bona est substantia cui non est peccatum in conscientia: et nequissima paupertas in ore impii.
 
 
-[0434C] {#pl.29.0434c}
+[434C] {#pl.29.434c}
 Cor hominis immutat faciem illius, sive in bona, sive in mala.
 Vestigium cordis boni, et faciem bonam difficile invenies, et cum labore.
 
@@ -1329,7 +1328,7 @@ Qui sibi invidet, nihil est illo nequius: et haec redditio est malitiae illius:
 Et si bene fecerit, ignoranter, et non volens facit: et in novissimo manifestat malitiam suam.
 
 
-[0434D] {#pl.29.0434d}
+[434D] {#pl.29.434d}
 Nequam est oculus lividi, et avertens faciem suam, et despiciens animam suam.
 Insatiabilis oculus cupidi in parte iniquitatis: non satiabitur donec consumat arefaciens animam suam.
 Oculus malus ad mala: et non satiabitur pane, sed indigens et in tristitia erit super mensam suam.
@@ -1340,7 +1339,7 @@ Non defrauderis a die bono, et particula boni doni non te praetereat.
 Nonne aliis relinques dolores et labores tuos in divisione sortis?
 
 
-[0435A] {#pl.29.0435a}
+[435A] {#pl.29.435a}
 Da, et accipe, et justifica animam tuam.
 Ante obitum tuum operare justitiam: quoniam non est apud inferos invenire cibum.
 Omnis caro sicut fenum veterascet, et sicut folium fructificans in arbore viridi.
@@ -1352,7 +1351,7 @@ Qui excogitat vias illius in corde suo, et in absconditis suis intelligens, vade
 Qui respicit per fenestras illius, et in januis illius audiens:
 
 
-[0435B] {#pl.29.0435b}
+[435B] {#pl.29.435b}
 Qui requiescit juxta domum illius, et in parietibus illius figens palum, statuet casulam suam ad manus illius, et requiescent in casula illius bona per aevum.
 Statuet filios suos sub tegmine illius, et sub ramis ejus morabitur.
 Protegetur sub tegmine illius a fervore: et in gloria ejus requiescet.
@@ -1366,7 +1365,7 @@ Et continebit illum, et non confundetur: et exaltabit illum apud proximos suos:
 Et in medio Ecclesiae aperiet os ejus, et adimplebit illum spiritu sapientiae et intellectus, et stola gloriae vestiet illum.
 
 
-[0435C] {#pl.29.0435c}
+[435C] {#pl.29.435c}
 Jucunditatem, et exsultationem thesaurizabit super illum, et nomine aeterno haereditabit illum.
 Homines stulti non apprehendent illam, et homines sensati obviabunt illi, homines stulti non videbunt eam: longe enim abest a superbia et dolo.
 Viri mendaces non erunt illius memores: et viri veraces invenientur in illa, et successum habebunt usque ad inspectionem Dei.
@@ -1377,7 +1376,7 @@ Non dicas: Ille me implanavit: non enim necessarii sunt ei homines impii.
 Omne exsecramentum erroris odit Dominus, et non erit amabile timentibus eum.
 
 
-[0435D] {#pl.29.0435d}
+[435D] {#pl.29.435d}
 Deus ab initio constituit hominem, et reliquit illum in manu consilii sui.
 Adjecit mandata et praecepta sua.
 Si volueris mandata servare, conservabunt te, et in perpetuum fidem placitam facere.
@@ -1392,7 +1391,7 @@ Non enim concupiscit multitudinem filiorum infidelium, et inutilium.
 CAPUT XVI.
 
 
-[0436A] {#pl.29.0436a}
+[436A] {#pl.29.436a}
 Ne jucunderis in filiis impiis, si multiplicentur: nec oblecteris super ipsos, si non est timor Dei in illis.
 Non credas vitae illorum, et ne respexeris in labores eorum:
 Melior [Al. Melius] est enim unus timens Deum, quam mille filii impii.
@@ -1405,7 +1404,7 @@ Et non pepercit peregrinationi Loth, et exsecratus est eos prae superbia verbi i
 Non misertus est illis, gentem totam perdens, et extollentem se in peccatis suis.
 
 
-[0436B] {#pl.29.0436b}
+[436B] {#pl.29.436b}
 Et sicut sexcenta millia peditum, qui congregati sunt in duritia cordis sui: et si unus fuisset cervicatus, mirum si fuisset immunis.
 Misericordia enim et ira est cum illo. Potens exoratio, et effundens iram.
 Secundum misericordiam suam, sic correptio illius hominem secundum opera sua judicat.
@@ -1416,7 +1415,7 @@ In populo magno non agnoscar: quae est enim anima mea in tam immensa creatura?
 Ecce coelum, et coeli coelorum, abyssus, et universa terra, et quae in eis sunt, in conspectu illius commovebuntur.
 
 
-[0436C] {#pl.29.0436c}
+[436C] {#pl.29.436c}
 Montes simul, et colles, et fundamenta terrae: cum conspexerit illa Deus, tremore concutientur.
 Et in omnibus his insensatum est cor et omne cor intelligitur ab illo.
 Et vias illius quis intelligit, et procellam, quam nec oculus videbit hominis?
@@ -1426,7 +1425,7 @@ Audi me, fili, et disce disciplinam sensus, et in verbis meis attende in corde t
 Et dicam in aequitate disciplinam, et scrutabor enarrare sapientiam: et in verbis meis attende in corde tuo, et dico in aequitate spiritus virtutes, quas posuit Deus in opera sua ab initio, et in veritate enuntio scientiam ejus.
 
 
-[0436D] {#pl.29.0436d}
+[436D] {#pl.29.436d}
 In judicio Dei opera ejus ab initio et ab institutione ipsorum distinxit partes illorum, et initia eorum in gentibus suis.
 Ornavit in aeternum opera illorum, nec esurierunt, nec laboraverunt, et non destiterunt ab operibus suis.
 Unusquisque proximum sibi non augustiabit usque in aeternum.
@@ -1440,7 +1439,7 @@ Deus creavit de terra hominem, et secundum imaginem suam fecit illum.
 Et iterum convertit illum in ipsam, et secundum se vestivit illum virtute.
 
 
-[0437A] {#pl.29.0437a}
+[437A] {#pl.29.437a}
 Numerum dierum, et tempus dedit illi, et dedit illi potestatem eorum, quae sunt super terram.
 Posuit timorem illius super omnem carnem, et dominatus est bestiarum et volatilium.
 Creavit ex ipso adjutorium simile sibi: consilium, et linguam, et oculos, et aures, et cor dedit illis excogitandi, et disciplina intellectus replevit illos.
@@ -1452,7 +1451,7 @@ Testamentum aeternum constituit cum illis, et justitiam et judicia sua ostendit 
 Et magnalia honoris ejus vidit oculus illorum, et honorem vocis audierunt aures illorum, et dixit illis: Attendite ab omni iniquo.
 
 
-[0437B] {#pl.29.0437b}
+[437B] {#pl.29.437b}
 Et mandavit illis unicuique de proximo suo.
 Viae illorum coram ipso sunt semper, non sunt absconsae ab oculis ipsius.
 In unamquamque gentem praeposuit rectorem.
@@ -1465,7 +1464,7 @@ Poenitentibus autem dedit viam justitiae, et confirmavit deficientes sustinere, 
 Convertere ad Dominum, et relinque peccata tua.
 
 
-[0437C] {#pl.29.0437c}
+[437C] {#pl.29.437c}
 Precare ante faciem Domini, et minue offendicula.
 Revertere ad Dominum, et avertere ab injustitia tua, et nimis odito exsecrationem.
 Et cognosce justitias et judicia Dei, et sta in sorte propositionis, et orationis altissimi Dei.
@@ -1477,7 +1476,7 @@ Nec enim omnia possunt esse in hominibus, quoniam non est immortalis filius homi
 Quid lucidius sole? et hic deficiet. Aut quid nequius quam quod excogitavit caro et sanguis? et hoc arguetur.
 
 
-[0437D] {#pl.29.0437d}
+[437D] {#pl.29.437d}
 Virtutem altitudinis coeli ipse conspicit: et omnes homines terra et cinis.
 
 ### CAPUT XVIII.
@@ -1492,7 +1491,7 @@ Quid est homo, et quae est gratia illius? et quid est bonum, aut quid nequam ill
 Numerus dierum hominum, ut multum, centum anni, quasi gutta aquae maris deputati sunt: et sicut calculus arenae, sic exigui anni in die aevi.
 
 
-[0438A] {#pl.29.0438a}
+[438A] {#pl.29.438a}
 Propter hoc patiens est Deus in illis, et effundit super eos misericordiam suam.
 Vidit praesumptionem cordis eorum, quoniam mala est: et cognovit subversionem illorum, quoniam nequam est.
 Ideo adimplevit propitiationem suam in illis, et ostendit eis viam aequitatis.
@@ -1503,7 +1502,7 @@ Fili, in bonis non des querelam, et in omni dato non des tristitiam verbi mali.
 Nonne ardorem refrigerabit ros? sic et verbum melius quam datum.
 
 
-[0438B] {#pl.29.0438b}
+[438B] {#pl.29.438b}
 Nonne ecce verbum super datum bonum? sed utraque cum homine justificato.
 Stultus acriter improperabit: et datus indisciplinati tabescere facit oculos.
 Ante judicium para justitiam tibi, et antequam loquaris, disce.
@@ -1515,7 +1514,7 @@ Memento irae in die consummationis: et tempus retributionis in conversatione fac
 Memento paupertatis in tempore abundantiae, et necessitatum paupertatis in die divitiarum.
 
 
-[0438C] {#pl.29.0438c}
+[438C] {#pl.29.438c}
 A mane usque ad vesperam immutabitur tempus, et haec omnia citata in oculis Dei.
 Homo sapiens in omnibus metuet, et in diebus delictorum attendet ab inertia.
 Omnis astutus agnoscit sapientiam, et invenienti eam dabit confessionem.
@@ -1530,7 +1529,7 @@ CAPUT XIX.
 Operarius ebriosus non locupletabitur: et qui spernit modica, paulatim decidet.
 
 
-[0438D] {#pl.29.0438d}
+[438D] {#pl.29.438d}
 Vinum et mulieres apostalare faciunt sapientes, e arguent sensatos.
 Et qui se jungit fornicariis, erit nequam: putredo et vermes haereditabunt illum, et extolletur in exemplum majus, et tolletur de numero anima ejus.
 Qui credit cito, levis corde est, et minorabitur: et qui delinquit in animam suam, insuper habebitur.
@@ -1541,7 +1540,7 @@ Amico et inimico noli narrare sensum tuum: et si est tibi delictum, noli denudar
 Audiet enim te, et custodiet te, et quasi defendens peccatum, odiet te, et sic aderit tibi semper:
 
 
-[0439A] {#pl.29.0439a}
+[439A] {#pl.29.439a}
 Audisti verbum adversus proximum tuum? commoriatur in te, fidens quoniam non te dirumpet.
 A facie verbi parturit fatuus, tamquam gemitus partus infantis.
 Sagitta infixa femori carnis, sic verbum in corde stulti.
@@ -1554,7 +1553,7 @@ Et da locum timori Altissimi: quia omnis sapientia timor Dei, et in illa timere 
 Et non est sapientia nequitiae disciplina: et non est cogitatus peccatorum prudentia.
 
 
-[0439B] {#pl.29.0439b}
+[439B] {#pl.29.439b}
 Est nequitia, et in ipsa exsecratio: et est insipiens qui minuitur sapientia.
 Melior est homo qui minuitur sapientia, et dejiciens sensu in timore, quam qui abundat sensu, et transgreditur legem Altissimi.
 Et solertia certa, et ipsa iniqua. Et est qui emittit verbum certum enarrans veritatem.
@@ -1565,7 +1564,7 @@ Ex visu cognoscitur vir, et ab occursu faciei cognoscitur sensatus.
 Amictus corporis, et risus dentium, et ingressus hominis enuntiant de illo.
 
 
-[0439C] {#pl.29.0439c}
+[439C] {#pl.29.439c}
 Est correptio mendax in ira contumeliosi: et est judicium, quod non probatur esse bonum: et est tacens, et ipse est prudens.
 
 ### CAPUT XX.
@@ -1581,7 +1580,7 @@ Qui multis utitur verbis, laedet animam suam: et qui potestatem sibi sumit injus
 Est processio in malis viro indisciplinato, et est inventio in detrimentum.
 
 
-[0439D] {#pl.29.0439d}
+[439D] {#pl.29.439d}
 Est datum, quod non est utile, et est datum, cujus retributio duplex.
 Est propter gloriam minoratio: et est qui ab humilitate levabit caput.
 Est qui multa redimat modico pretio, et restituens ea in septuplum.
@@ -1593,7 +1592,7 @@ Fatuo non erit amicus, et non erit gratia bonis illius.
 Qui enim edunt panem illius: falsae linguae sunt. Quoties, et quanti irridebunt eum! Neque enim quod habendum erat, directo sensu distribuit: similiter et quod non erat [Al. tac. erant] habendum.
 
 
-[0440A] {#pl.29.0440a}
+[440A] {#pl.29.440a}
 Lapsus falsae linguae, quasi qui in pavimento cadens: sic casus malorum festinanter veniet.
 Homo acharis quasi fabula vana, in ore indisciplinatorum assidua erit.
 Ex ore fatui reprobabitur parabola: non enim dicit illam in tempore suo.
@@ -1604,7 +1603,7 @@ Opprobrium nequam in homine mendacium, et in ore indisciplinatorum assidue erit.
 Potior fur quam assiduitas viri mendacis: perditionem autem ambo haereditabunt.
 
 
-[0440B] {#pl.29.0440b}
+[440B] {#pl.29.440b}
 Mores hominum mendacium sine honore: et confusio illorum cum ipsis sine intermissione.
 Sapiens in verbis producet seipsum, et homo prudens placebit magnatis.
 Qui operatur terram suam, inaltabit acervum frugum: et qui operatur justitiam, ipse exaltabitur: qui vero placet magnatis, effugiet iniquitatem.
@@ -1617,7 +1616,7 @@ CAPUT XXI.
 Fili, peccasti? non adjicias iterum: sed et de pristinis deprecare, ut tibi dimittantur.
 
 
-[0440C] {#pl.29.0440c}
+[440C] {#pl.29.440c}
 Quasi a facie colubri fuge peccata: et si accesseris ad illa, suscipient te.
 Dentes leonis, dentes ejus, interficientes animas hominum.
 Quasi romphaea bis acuta omnis iniquitas: plagae illius non est sanitas.
@@ -1629,7 +1628,7 @@ Qui aedificat domum suam impendiis alienis, quasi qui colligit lapides suos in h
 Stuppa collecta synagoga peccantium, et consummatio illorum flamma ignis.
 
 
-[0440D] {#pl.29.0440d}
+[440D] {#pl.29.440d}
 Via peccantium complanata lapidibus, et in fine illorum inferi, et tenebrae, et poenae.
 Qui custodit justitiam, continebit sensum ejus.
 Consummatio timoris Dei, sapientia et sensus.
@@ -1643,7 +1642,7 @@ Os prudentis quaeritur in ecclesia, et verba illius cogitabunt in cordibus suis.
 Tamquam domus exterminata, sic fatuo sapientia, et scientia insensati inenarrabilia verba.
 
 
-[0441A] {#pl.29.0441a}
+[441A] {#pl.29.441a}
 Compedes in pedibus, stulto doctrina: et quasi vincula manuum super manum dextram.
 Fatuus in risu exaltat vocem suam: vir autem sapiens vix tacite ridebit.
 Ornamentum aureum prudenti doctrina, et quasi brachiale in brachio dextro.
@@ -1658,7 +1657,7 @@ Susurro coinquinabit animam suam, et in omnibus odietur: et qui cum eo manserit,
 ### CAPUT XXII.
 
 
-[0441B] {#pl.29.0441b}
+[441B] {#pl.29.441b}
 CAPUT XXII.
 In lapide luteo lapidatus est piger, et omnes loquentur super aspernationem illius.
 De stercore boum lapidatus est piger: et omnis, qui tetigerit eum, excutiet manus.
@@ -1670,7 +1669,7 @@ Qui docet fatuum, quasi qui conglutinat testam.
 Qui narrat verbum non audienti, quasi qui excitat dormientem de gravi somno.
 
 
-[0441C] {#pl.29.0441c}
+[441C] {#pl.29.441c}
 Cum dormiente loquitur qui enarrat stulto sapientiam: et in fine narrationis dicit: Quis est hic?
 Supra mortuum plora, defecit enim lux ejus: et supra fatuum plora, defecit [Al. deficit] enim sensus.
 Modicum plora supra mortuum, quoniam requievit.
@@ -1684,7 +1683,7 @@ Arenam, et salem, et massam ferri facilius est ferre, quam hominem imprudentem, 
 Loramentum ligneum colligatum in fundamento aedificii non dissolvetur: sic et cor confirmatum in cogitatione consilii.
 
 
-[0441D] {#pl.29.0441d}
+[441D] {#pl.29.441d}
 Cogitatus sensati in omni tempore, metu non depravabitur.
 Sicut pali in excelsis, et caementa sine impensa posita, contra faciem venti non permanebunt:
 Sic et cor timidum in cogitatione stulti contra impetum timoris non resistet.
@@ -1695,7 +1694,7 @@ Ad amicum etsi produxeris gladium, non desperes: est enim regressus. Ad amicum
 Si aperueris os triste, non timeas: est enim concordatio, excepto convicio, et improperio, et superbia, et mysterii revelatione, et plaga dolosa: in his omnibus effugiet amicus.
 
 
-[0442A] {#pl.29.0442a}
+[442A] {#pl.29.442a}
 Fidem posside cum amico in paupertate illius, ut et in bonis illius laeteris.
 In tempore tribulationis illius permane illi fidelis, ut et in haereditate illius cohaeres sis.
 Ante ignem camini vapor, et fumus ignis inaltatur: sic et ante sanguinem maledicta, et contumeliae, et minae.
@@ -1708,7 +1707,7 @@ CAPUT XXIII.
 Domine pater, et dominator vitae meae, ne derelinquas me in consilio eorum: nec [Al. ne] sinas me cadere in illis.
 
 
-[0442B] {#pl.29.0442b}
+[442B] {#pl.29.442b}
 Quis superponet in cogitatu meo flagella, et in corde meo doctrinam sapientiae, ut ignorationibus eorum non parcant mihi, et non appareant delicta eorum.
 Et ne adincrescant ignorantiae meae, et multiplicentur delicta mea, et peccata mea abundent, et incidam in conspectu adversariorum meorum? et gaudeat super me inimicus meus?
 Domine pater, et Deus vitae meae, ne derelinquas me in cogitatu illorum.
@@ -1718,7 +1717,7 @@ Doctrinam oris audite, filii: et qui custodierit illam, non periet labiis, nec s
 In vanitate sua apprehenditur peccator: et superbus et maledicus scandalizabitur in illis.
 
 
-[0442C] {#pl.29.0442c}
+[442C] {#pl.29.442c}
 Jurationi non assuescat os tuum: multi enim casus in illa.
 Nominatio vero Dei non sit assidua in ore tuo, et nominibus Sanctorum non admiscearis: quoniam non eris immunis ab eis.
 Sicut enim servus interrogatus assidue, a livore non minuitur: sic omnis jurans, et nominans, in toto a peccato non purgabitur.
@@ -1729,7 +1728,7 @@ Est et alia loquela contraria morti: non inveniatur in haereditate Jacob.
 Etenim a misericordibus omnia haec auferentur, et in delictis non volutabuntur.
 
 
-[0442D] {#pl.29.0442d}
+[442D] {#pl.29.442d}
 Indisciplinatae loquelae non assuescat os tuum: est enim in illa verbum peccati.
 Memento patris et matris tuae: in medio enim magnatorum consistis.
 Ne forte obliviscatur te Deus in conspectu illorum, et assiduitate tua infatuatus, improperium patiaris, et maluisses non nasci, et diem nativitatis tuae maledicas.
@@ -1740,7 +1739,7 @@ Et homo nequam in ore carnis suae non desinet, donec incendat ignem.
 Homini fornicario omnis panis dulcis, non fatigabitur transgrediens usque ad finem.
 
 
-[0443A] {#pl.29.0443a}
+[443A] {#pl.29.443a}
 Omnis homo qui transgreditur lectum suum, contemnens in animam suam, et dicens: Quis me videt?
 Tenebrae circumdant me, et parietes cooperiunt me, et nemo circumspicit me: quem vereor? delictorum meorum non memorabitur Altissimus.
 Et non intelligit quoniam omnia videt oculus illius, quoniam expellit a se timorem Dei hujusmodi hominis timor, et oculi hominum timentes illum:
@@ -1750,7 +1749,7 @@ Hic in plateis civitatis vindicabitur, et quasi pullus equinus fugabitur: et ubi
 Et erit dedecus omnibus, eo quod non intellexerit timorem Domini.
 
 
-[0443B] {#pl.29.0443b}
+[443B] {#pl.29.443b}
 Sic et mulier omnis relinquens virum suum, et statuens haereditatem ex alieno matrimonio.
 Primo enim in lege Altissimi incredibilis fuit: secundo in virum suum deliquit: tertio et in adulterio fornicala est, et ex alio viro filios statuit sibi.
 Haec in ecclesiam adducetur, et in filios ejus respicietur.
@@ -1763,7 +1762,7 @@ Gloria magna est sequi Dominum: longitudo enim dierum assumetur ab eo.
 CAPUT XXIV.
 
 
-[0443C] {#pl.29.0443c}
+[443C] {#pl.29.443c}
 Sapientia laudabit animam suam, et in Deo honorabitur, et in medio populi sui gloriabitur.
 Et in ecclesiis Altissimi aperiet os suum, et in conspectu virtutis illius gloriabitur.
 Et in medio populi sui exaltabitur, et in plenitudine sancta admirabitur.
@@ -1777,7 +1776,7 @@ Et in omni gente primatum habui.
 Et omnium excellentium et humilium corda virtute calcavi: et in his omnibus requiem quaesivi, et in haereditate Domini morabor.
 
 
-[0443D] {#pl.29.0443d}
+[443D] {#pl.29.443d}
 Tunc praecepit, et dixit mihi Creator omnium: et qui creavit me, requievit in tabernaculo meo,
 Et dixit mihi: In Jacob inhabita, et in Israel haereditare, et in electis meis mitte radices.
 Ab initio, et ante saecula creata sum, et usque ad futurum saeculum non desinam, et in habitatione sancta coram ipso ministravi.
@@ -1788,7 +1787,7 @@ Quasi palma exaltata sum in Cades, et quasi plantatio rosae in Jericho.
 Quasi oliva speciosa in campis, et quasi platanus exaltata sum juxta aquam in plateis.
 
 
-[0444A] {#pl.29.0444a}
+[444A] {#pl.29.444a}
 Sicut cinnamomum, et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris.
 Et quasi storax, et galbanus, et ungula, et gutta, et quasi Libanus non incisus vaporavi habitationem meam, et quasi balsamum non mistum odor meus.
 Ego quasi terebinthus extendi ramos meos, et rami mei honoris et gratiae.
@@ -1800,7 +1799,7 @@ Spiritus enim meus super mel dulcis, et haereditas mea super mel et favum.
 Memoria mea in generationes saeculorum.
 
 
-[0444B] {#pl.29.0444b}
+[444B] {#pl.29.444b}
 Qui edunt me, adhuc esurient: et qui bibunt me, adhuc sitient.
 Qui audit me, non confundetur: et qui operantur in me, non peccabunt.
 Qui elucidant me, vitam aeternam habebunt.
@@ -1813,7 +1812,7 @@ Qui mittit disciplinam sicut lucem, et assistens quasi Gehon in die vindemiae.
 Qui perficit primus scire ipsam, et infirmior non investigabit eam.
 
 
-[0444C] {#pl.29.0444c}
+[444C] {#pl.29.444c}
 A mari enim abundavit cogitatio ejus, et consilium illius ab abysso magna.
 Ego sapientia effudi flumina.
 Ego quasi trames aquae immensae de fluvio, ego quasi fluvii Dioryx, et sicut aquaeductus exivi in Paradiso.
@@ -1827,7 +1826,7 @@ Videte quoniam non soli mihi laboravi, sed omnibus exquirentibus veritatem.
 ### CAPUT XXV.
 
 
-[0444D] {#pl.29.0444d}
+[444D] {#pl.29.444d}
 CAPUT XXV.
 In tribus placitum est spiritui meo, quae sunt probata coram Deo, et hominibus:
 Concordia fratrum, et amor proximorum, et vir et mulier bene sibi consentientes.
@@ -1839,7 +1838,7 @@ Quam speciosa veteranis sapientia, et gloriosis intellectus, et consilium!
 Corona senum multa peritia, et gloria illorum timor Dei.
 
 
-[0445A] {#pl.29.0445a}
+[445A] {#pl.29.445a}
 Novem insuspicabilia cordi magnificavi, et decimum dicam in lingua hominibus:
 Homo, qui jucundatur in filiis, vivens et videns subversionem inimicorum suorum.
 Beatus qui habitat cum muliere sensala, et qui lingua sua non est lapsus, et qui non servivit indignis se.
@@ -1853,7 +1852,7 @@ Et omnem plagam, et non plagam videbit cordis:
 Et omnem nequitiam, et non nequitiam mulieris:
 
 
-[0445B] {#pl.29.0445b}
+[445B] {#pl.29.445b}
 Et omnem obductum, et non obductum odientium:
 Et omnem vindictam, et non vindictam inimicorum.
 Non est caput nequius super caput colubri:
@@ -1868,7 +1867,7 @@ Mulier si primatum habeat, contraria est viro suo.
 Cor humile, et facies tristis, et plaga cordis, mulier nequam.
 
 
-[0445C] {#pl.29.0445c}
+[445C] {#pl.29.445c}
 Manus debiles, et genua dissoluta, mulier quae non beatificat virum suum.
 A muliere initium factum est peccati, et per illam omnes morimur.
 Non des aquae tuae exitum, nec modicum: nec mulieri nequam veniam prodeundi.
@@ -1882,7 +1881,7 @@ Mulier fortis oblectat virum suum, et annos vitae illius in pace implebit.
 Pars bona, mulier bona, in parte timentium Deum dabitur viro pro factis bonis.
 
 
-[0445D] {#pl.29.0445d}
+[445D] {#pl.29.445d}
 Divitis autem, et pauperis cor bonum, in omni tempore vultus illorum hilaris.
 A tribus timuit cor meum, et in quarto facies mea metuit:
 Delaturam civitatis: et collectionem populi,
@@ -1895,7 +1894,7 @@ Fornicatio mulieris in extollentia oculorum, et in palpebris illius agnoscetur.
 In filia non avertente se, firma custodiam: ne inventa occasione utatur se.
 
 
-[0446A] {#pl.29.0446a}
+[446A] {#pl.29.446a}
 Ab omni irreverentia oculorum ejus cave, et ne mireris si te neglexerit.
 Sicut viator sitiens, ad fontem os aperiet, et ab omni aqua proxima bibet, et contra omnem palum sedebit, et contra omnem sagittam aperiet pharetram, donec deficiat.
 Gratia mulieris sedulae delectabit virum suum, et ossa illius impinguabit.
@@ -1908,7 +1907,7 @@ Lucerna splendens super candelabrum sanctum, et species faciei super aetatem sta
 Columnae aureae super bases argenteas, et pedes firmi super plantas stabilis mulieris.
 
 
-[0446B] {#pl.29.0446b}
+[446B] {#pl.29.446b}
 Fundamenta aeterna supra petram solidam, et mandata Dei in corde mulieris sanctae.
 In duobus contristatum est cor meum, et in tertio iracundia mihi advenit:
 Vir bellator deficiens per inopiam: et vir sensatus contemptus:
@@ -1921,7 +1920,7 @@ Propter inopiam multi deliquerunt: et qui quaerit lucupletari, avertit oculum su
 Sicut in medio compaginis lapidum palus figitur: sic et inter medium venditionis et emptionis angustiabitur peccatum.
 
 
-[0446C] {#pl.29.0446c}
+[446C] {#pl.29.446c}
 Conteretur cum delinquente delictum.
 Si non in timore Domini tenueris te instanter, cito subvertetur domus tua.
 Sicut in percussura cribri remanebit pulvis: sic aporia hominis in cogitatu illius.
@@ -1933,7 +1932,7 @@ Volatilia ad sibi similia conveniunt: et veritas ad eos, qui operantur illam, re
 Leo venationi insidiatur semper: sic peccata operantibus iniquitates.
 
 
-[0446D] {#pl.29.0446d}
+[446D] {#pl.29.446d}
 Homo sanctus in sapientia manet sicut sol: nam stultus sicut luna mutatur.
 In medio insensatorum serva verbum tempori: in medio autem cogitantium assiduus esto.
 Narratio peccantium odiosa, et risus illorum in deliciis peccati,
@@ -1946,7 +1945,7 @@ Sicut enim homo, qui perdit amicum suum: sic et qui perdit amicitiam proximi sui
 Et sicut qui dimittit avem de manu sua: sic dereliquisti proximum tuum, et non eum capies.
 
 
-[0447A] {#pl.29.0447a}
+[447A] {#pl.29.447a}
 Non illum sequaris, quoniam longe abest: effugit enim quasi caprea de laqueo: quoniam vulnerata est anima ejus.
 Ultra eum non poteris colligare: et maledicti est concordatio.
 Denudare autem amici mysteria, desperatio est animae infelicis.
@@ -1957,7 +1956,7 @@ Qui in altum mittit lapidem, super caput ejus cadet: et plaga dolosa dolosi divi
 Et qui foveam fodit, incidet in eam: et qui statuit lapidem proximo, offendet in eo; qui laqueum alii ponit, peribit in illo.
 
 
-[0447B] {#pl.29.0447b}
+[447B] {#pl.29.447b}
 Faciente nequissimum consilium, super ipsum devolvetur, et non agnoscet unde adveniat illi.
 Illusio, et improperium superborum, et vindicta sicut leo insidiabitur illi.
 Laqueo peribunt qui oblectantur casu justorum: dolor autem consumet illos antequam moriantur.
@@ -1971,7 +1970,7 @@ Homo homini reservat iram, et a Deo quaerit medelam.
 In hominem similem sibi non habet misericordiam, et de peccatis suis deprecatur?
 
 
-[0447C] {#pl.29.0447c}
+[447C] {#pl.29.447c}
 Ipse cum caro sit, reservat iram, et propitiationem petit a Deo? quis exorabit pro delictis illius?
 Memento novissimorum, et desine inimicari:
 Tabitudo enim et mors imminent in mandatis ejus.
@@ -1984,7 +1983,7 @@ Certamen festinatum incendit ignem: et lis festinans effundit sanguinem: et ling
 Si sufflaveris in scintillam, quasi ignis exardebit: et si exspueris super illam, exstinguatur: utraque ex ore proficiscuntur.
 
 
-[0447D] {#pl.29.0447d}
+[447D] {#pl.29.447d}
 Susurro et bilinguis maledictus: multos enim turbabit pacem habentes.
 Lingua tertia multos commovit, et dispersit illos de gente in gentem:
 Civitates muratas divitum destruxit, et domos magnatorum effodit:
@@ -1996,7 +1995,7 @@ Multi ceciderunt in ore gladii: sed non sic quasi qui interierunt per linguam su
 Beatus qui tectus est a lingua nequam, qui in iracundiam illius non transivit, et qui non attraxit jugum illius, et in vinculis ejus non est ligatus.
 
 
-[0448A] {#pl.29.0448a}
+[448A] {#pl.29.448a}
 Jugum enim illius, jugum ferreum est: et vinculum illius, vinculum aereum est.
 Mors illius, mors nequissima: et utilis potius infernus quam illa.
 Perseverantia illius non permanebit, sed obtinebit vias injustorum: et in flamma sua non comburet justos.
@@ -2009,7 +2008,7 @@ Et attende, ne forte labaris in lingua, et cadas in conspectu inimicorum insidia
 CAPUT XXIX.
 
 
-[0448B] {#pl.29.0448b}
+[448B] {#pl.29.448b}
 Qui facit misericordiam, feneratur proximo suo: et qui praevalet manu, mandata servat.
 Fenerare proximo tuo in tempore necessitatis illius: et iterum redde proximo in tempore suo.
 Confirma verbum, et fideliter age cum illo: et in omni tempore invenies quod tibi necessarium est.
@@ -2021,7 +2020,7 @@ Sin autem, fraudabit illum pecunia sua, et possidebit illum inimicum gratis:
 Et convivia et maledicta reddet illi, et pro honore et beneficio reddet illi contumeliam.
 
 
-[0448C] {#pl.29.0448c}
+[448C] {#pl.29.448c}
 Multi non causa nequitiae non fenerati sunt, sed fraudari gratis timuerunt.
 Verumtamen super humilem animo fortior esto, et pro eleemosyna non trahas illum.
 Propter mandatum assume pauperem, et propter inopiam ejus ne dimittas eum vacuum.
@@ -2035,7 +2034,7 @@ Gratiam fidejussoris ne obliviscaris: dedit enim pro te animam suam.
 Repromissionem fugit peccator et immundus.
 
 
-[0448D] {#pl.29.0448d}
+[448D] {#pl.29.448d}
 Bona repromissoris sibi ascribit peccator.
 Et ingratus sensu derelinquet liberantem se.
 Vir repromittit de proximo suo: et cum perdiderit reverentiam, derelinquetur ab eo.
@@ -2048,7 +2047,7 @@ Melior est victus pauperis sub tegmine asserum, quam epulae splendidae in peregr
 Minimum pro magno placeat tibi, et improperium peregrinationis non audies.
 
 
-[0449A] {#pl.29.0449a}
+[449A] {#pl.29.449a}
 Vita nequam hospitandi de domo in domum: et ubi hospitabitur, non fiducialiter aget, nec aperiet os.
 Hospitabitur, et pascet, et potabit ingratos, et ad haec amara audiet.
 Transi hospes, et orna mensam: et quae in manu habes, ciba caeteros.
@@ -2062,7 +2061,7 @@ Qui docet filium suum, laudabitur in illo, et in medio domesticorum in illo glor
 Qui docet filium suum, in zelum mittit inimicum, et in medio amicorum gloriabitur in illo.
 
 
-[0449B] {#pl.29.0449b}
+[449B] {#pl.29.449b}
 Mortuus est pater ejus, et quasi non est mortuus: similem enim reliquit sibi post se.
 In vita sua vidit, et laetatus est in illo: in obitu suo non est contristatus, nec confusus est coram inimicis.
 Reliquit enim defensorem domus contra inimicos, et amicis reddentem gratiam.
@@ -2074,7 +2073,7 @@ Non des illi potestatem in juventute, et ne despicias cogitatus illius.
 Curva cervicem ejus in juventute, et tunde latera ejus dum infans est, ne forte induret, et non credat tibi, et erit tibi dolor animae.
 
 
-[0449C] {#pl.29.0449c}
+[449C] {#pl.29.449c}
 Doce filium tuum, et operare in illo, ne in turpitudinem illius offendas.
 Melior est pauper sanus, et fortis viribus, quam dives imbecillis et flagellatus malitia.
 Salus animae in sanctitate justitiae melior est omni auro et argento, et corpus validum quam census immensus.
@@ -2087,7 +2086,7 @@ Videns oculis, et ingemiscens, sicut spado complectens virginem, et suspirans.
 Tristitiam non des animae tuae, et non affligas temetipsum in consilio tuo.
 
 
-[0449D] {#pl.29.0449d}
+[449D] {#pl.29.449d}
 Jucunditas cordis haec est vita hominis, et thesaurus sine defectione sanctitatis: et exsultatio viri est longaevitas.
 Miserere animae tuae placens Deo, et contine: congrega cor tuum in sanctitate ejus, et tristitiam longe repelle a te.
 Multos enim occidit tristitia, et non est utilitas in illa.
@@ -2100,7 +2099,7 @@ Vigilia honestatis tabefaciet carnes, et cogitatus illius auferet somnum.
 Cogitatus praescientiae avertit sensum, et infirmitas gravis sobriam facit animam.
 
 
-[0450A] {#pl.29.0450a}
+[450A] {#pl.29.450a}
 Laboravit dives in congregatione substantiae, et in requie sua replebitur bonis suis.
 Laboravit pauper in diminutione victus, et in fine inops fit.
 Qui aurum diligit, non justificabitur: et qui insequitur consumptionem, replebitur ex ea.
@@ -2111,7 +2110,7 @@ Quis est hic, et laudabimus eum? fecit enim mirabilia in vita sua.
 Qui probatus est in illo, et perfectus est, erit illi gloria aeterna: qui potuit transgredi, et non est transgressus, facere mala, et non fecit:
 
 
-[0450B] {#pl.29.0450b}
+[450B] {#pl.29.450b}
 Ideo stabilita sunt bona illius in Domino, et eleemosynas illius enarrabit omnis Ecclesia sanctorum.
 Supra mensam magnam sedisti? non aperias super illam faucem tuam prior.
 Non dicas sic: Multa sunt, quae super illam sunt.
@@ -2125,7 +2124,7 @@ Cessa prior causa disciplinae: et noli nimius esse, ne forte offendas.
 Et si in medio multorum sedisti, prior illis ne extendas manum tuam, nec prior poscas bibere.
 
 
-[0450C] {#pl.29.0450c}
+[450C] {#pl.29.450c}
 Quam sufficiens est homini erudito vinum exiguum! et in dormiendo non laborabis ab illo, et non senties dolorem.
 Vigilia, cholera, et tortura viro infrunito.
 Somnus sanitatis in homine parco, dormiet usque mane, et anima illius cum ipso delectabitur.
@@ -2138,7 +2137,7 @@ Diligentes in vino noli provocare: multos enim exterminavit vinum.
 Ignis probat ferrum durum: sic vinum corda superborum arguet in ebrietate potatum.
 
 
-[0450D] {#pl.29.0450d}
+[450D] {#pl.29.450d}
 Aequa vita hominibus vinum in sobrietate: si bibas illud moderate, eris sobrius.
 Quae vita est ei, qui minuitur vino?
 Quid defraudat vitam? Mors.
@@ -2154,7 +2153,7 @@ Verba improperii non dicas illi: et non premas illum in repetendo.
 ### CAPUT XXXII.
 
 
-[0451A] {#pl.29.0451a}
+[451A] {#pl.29.451a}
 CAPUT XXXII.
 Rectorem te posuerunt? noli extolli: esto in illis quasi unus ex ipsis.
 Curam illorum habe, et sic confide, et omni cura tua explicita, recumbe,
@@ -2168,7 +2167,7 @@ Audi tacens, et pro reverentia accedet tibi bona gratia.
 Adolescens loquere in tua causa vix.
 
 
-[0451B] {#pl.29.0451b}
+[451B] {#pl.29.451b}
 Si bis interrogatus fueris, habeat caput responsum tuum.
 In multis esto quasi inscius, et audi tacens simul et quaerens.
 In medio magnatorum non praesumas: et ubi sunt senes, non multum loquaris.
@@ -2180,7 +2179,7 @@ Qui timet Dominum, excipiet doctrinam ejus: et qui vigilaverint ad illum, inveni
 Qui quaerit legem, replebitur ab ea: et qui insidiose agit, scandalizabitur in ea.
 
 
-[0451C] {#pl.29.0451c}
+[451C] {#pl.29.451c}
 Qui timent Dominum, invenient judicium justum, et justitias quasi lumen accendent.
 Peccator homo vitabit correptionem, et secundum voluntatem suam inveniet comparationem.
 Vir consilii non disperdet intelligentiam: alienus et superbus non pertimescet timorem:
@@ -2195,7 +2194,7 @@ Qui credit Deo, attendit mandatis: et qui confidit in illo, non minorabitur.
 CAPUT XXXIII.
 
 
-[0451D] {#pl.29.0451d}
+[451D] {#pl.29.451d}
 Timenti Dominum non occurrent mala, sed in tentatione Deus illum conservabit, et liberabit a malis.
 Sapiens non odit mandata, et justitias, et non illidetur quasi in procella navis.
 Homo sensatus credit legi Dei, et lex illi fidelis.
@@ -2207,7 +2206,7 @@ A Domini scientia separati sunt, facto sole, et praeceptum custodiente.
 Et immutavit tempora, et dies festos ipsorum, et in illis dies festos celebraverunt ad horam.
 
 
-[0452A] {#pl.29.0452a}
+[452A] {#pl.29.452a}
 Ex ipsis exaltavit, et magnificavit Deus, et ex ipsis posuit in numerum dierum. Et omnes homines de solo, et ex terra, unde creatus est Adam.
 In multitudine disciplinae Dominus separavit eos, et immutavit vias eorum.
 Ex ipsis benedixit, et exaltavit: et ex ipsis sanctificavit, et ad se applicavit: et ex ipsis maledixit, et humiliavit, et convertit illos a separatione ipsorum.
@@ -2217,7 +2216,7 @@ Contra malum bonum est, et contra mortem vita: sic et contra virum justum peccat
 Et ego novissimus evigilavi, et quasi qui colligit acinos post vindemiatores.
 
 
-[0452B] {#pl.29.0452b}
+[452B] {#pl.29.452b}
 In benedictione Dei et ipse speravi: et quasi qui vindemiat, replevi torcular.
 Respicite, quoniam non mihi soli laboravi, sed omnibus exquirentibus disciplinam.
 Audite me, magnates, et omnes populi: et rectores Ecclesiae, auribus percipite.
@@ -2229,7 +2228,7 @@ Ne dederis maculam in gloria tua. In die consummationis dierum vitae tuae, et in
 Cibaria, et virga, et onus asino: panis, et disciplina, et opus servo.
 
 
-[0452C] {#pl.29.0452c}
+[452C] {#pl.29.452c}
 Operatur in disciplina, et quaerit requiescere: laxa manus illi, et quaerit libertatem.
 Jugum, et lorum curvant collum durum, et servum inclinant operationes assiduae.
 Servo malevolo tortura et compedes: mitte illum in operationem, ne vacet:
@@ -2244,7 +2243,7 @@ CAPUT XXXIV.
 Vana spes, et mendacium viro insensato: et somnia extollunt imprudentes.
 
 
-[0452D] {#pl.29.0452d}
+[452D] {#pl.29.452d}
 Quasi qui apprehendit umbram, et persequitur ventum: sic et qui attendit ad visa mendacia.
 Hoc secundum hoc visio somniorum: ante faciem hominis similitudo hominis.
 Ab immundo quid mundabitur? et a mendace quid verum dicetur?
@@ -2255,7 +2254,7 @@ Sine mendacio consummabitur verbum legis, et sapientia in ore fidelis complanabi
 Qui non est tentatus, quid scit? Vir in multis expertus, cogitabit multa: et qui multa didicit, enarrabit intellectum.
 
 
-[0453A] {#pl.29.0453a}
+[453A] {#pl.29.453a}
 Qui non est expertus, pauca recognoscit: qui autem in multis factus est, multiplicat malitiam.
 Qui tentatus non est, qualia scit? qui implanatus est, abundabit nequitia.
 Multa vidi in peregrinationem errando, et abundantia verborum meorum intellectus meus. Frequenter errando, et plurimas verborum consuetudines.
@@ -2268,7 +2267,7 @@ Ad quem respicit, et quis est fortitudo ejus?
 Oculi Domini super timentes eum, protector potentiae, firmamentum virtutis, tegimen ardoris, et umbraculum meridiani,
 
 
-[0453B] {#pl.29.0453b}
+[453B] {#pl.29.453b}
 Deprecatio offensionis, et adjutorium casus, exaltans animam, et illuminans oculos, dans sanitatem, et vitam, et benedictionem:
 Immolantis ex iniquo oblatio est maculata, et non sunt beneplacitae subsannationes injustorum.
 Dominus solus sustinentibus se in via veritatis et justitiae.
@@ -2279,7 +2278,7 @@ Qui aufert in sudore panem, quasi qui occidit proximum suum.
 Qui effundit sanguinem, et qui fraudem facit mercenario, fratres sunt.
 
 
-[0453C] {#pl.29.0453c}
+[453C] {#pl.29.453c}
 Unus aedificans, et unus destruens: quid prodest illis nisi labor?
 Unus orans, et unus maledicens: cujus vocem exaudiet Deus?
 Qui baptizatur a mortuo et iterum tangit eum, quid proficit lavatio illius?
@@ -2294,7 +2293,7 @@ Retribuet gratiam, qui offert similaginem: et qui facit misericordiam, offert sa
 Beneplacitum est Domino recedere ab iniquitate: et deprecatio pro peccatis recedere ab injustitia.
 
 
-[0453D] {#pl.29.0453d}
+[453D] {#pl.29.453d}
 Non apparebis ante conspectum Domini vacuus.
 Haec enim omnia propter mandatum Dei fiunt.
 Oblatio justi impinguat altare, et odor suavitatis est in conspectu Altissimi.
@@ -2307,7 +2306,7 @@ Noli offerre munera prava, non enim suscipiet illa.
 Et noli inspicere sacrificium injustum, quoniam Dominus judex est, et non est apud illum gloria personae.
 
 
-[0454A] {#pl.29.0454a}
+[454A] {#pl.29.454a}
 Non accipiet Dominus personam in pauperem, et deprecationem laesi exaudiet.
 Non despiciet preces pupilli, nec viduam, si effundat loquelam gemitus.
 Nonne lacrymae viduae ad maxillam descendunt, et exclamatio ejus super deducentem eas?
@@ -2319,7 +2318,7 @@ Et gentibus reddet vindictam donec tollat plenitudinem superborum: et sceptra in
 Donec reddat hominibus secundum actus suos, et secundum opera Adae, et secundum praesumptionem illius:
 
 
-[0454B] {#pl.29.0454b}
+[454B] {#pl.29.454b}
 Donec judicet judicium plebis suae, et oblectabit justos misericordia sua.
 Speciosa misericordia Dei, in tempore tribulationis, quasi nubes pluviae in tempore siccitatis.
 
@@ -2333,7 +2332,7 @@ Ut cognoscant te, sicut et nos cognovimus, quoniam non est Deus praeter te, Domi
 Innova signa, et immuta mirabilia.
 
 
-[0454C] {#pl.29.0454c}
+[454C] {#pl.29.454c}
 Glorifica manum et brachium dextrum.
 Excita furorem, et effunde iram.
 Tolle adversarium, et afflige inimicum.
@@ -2347,7 +2346,7 @@ Reple Sion inenarrabilibus verbis tuis, et gloria tua populum tuum.
 Da testimonium his, qui ab initio creaturae tuae sunt, et suscita praedicationes, quas locuti sunt in nomine tuo prophetae priores.
 
 
-[0454D] {#pl.29.0454d}
+[454D] {#pl.29.454d}
 Da mercedem sustinentibus te, ut prophetae tui fideles inveniantur: et exaudi orationes servorum tuorum.
 Secundum benedictionem Aaron da populo tuo, et dirige nos in viam justitiae, et sciant omnes qui habitant terram, quia tu es Deus conspector saeculorum.
 Omnem escam manducabit venter, et est cibus cibo melior.
@@ -2358,7 +2357,7 @@ Species mulieris exhilarat faciem viri sui, et super omnem concupiscentiam homin
 Si est lingua curationis, est et mitigationis et misericordiae: non est vir illius secundum filios hominum.
 
 
-[0455A] {#pl.29.0455a}
+[455A] {#pl.29.455a}
 Qui possidet mulierem bonam, inchoat possessionem: adjutorium secundum illum est, et columna ut requies.
 Ubi non est sepes, diripietur possessio: et ubi non est mulier, ingemiscit egens.
 Quis credit ei, qui non habet nidum: et deflectens ubicumque obscuraverit, quasi succinctus latro exsiliens de civitate in civitatem?
@@ -2371,7 +2370,7 @@ O praesumptio nequissima! unde creata es cooperire aridam malitia et dolositate 
 Sodalis amico conjucundatur in oblectationibus, et in tempore tribulationis adversarius erit.
 
 
-[0455B] {#pl.29.0455b}
+[455B] {#pl.29.455b}
 Sodalis amico condolet causa ventris, et contra hostem accipiet scutum.
 Non obliviscaris amici tui in animo tuo, et non immemor sis illius in opibus tuis.
 Noli consiliari cum eo, qui tibi insidiatur, et a zelantibus te absconde consilium.
@@ -2383,7 +2382,7 @@ Cum viro irreligioso tracta de sanctitate, et cum injusto de justitia, et cum mu
 Cum impio de pietate: cum inhonesto de honestate: cum operario agrario de omni opere:
 
 
-[0455C] {#pl.29.0455c}
+[455C] {#pl.29.455c}
 Cum operario annuali de consummatione anni: cum servo pigro de multa operatione: non attendas his in omni consilio.
 Sed cum viro sancto assiduus esto, quemcumque cognoveris observantem timorem Dei.
 Cujus anima est secundum animam tuam: et qui, cum titubaveris in tenebris, condolebit tibi.
@@ -2394,7 +2393,7 @@ Ante omnia opera verbum verax praecedat te, et ante omnem actum consilium stabil
 Verbum nequam immutabit cor: ex quo partes quatuor oriuntur, bonum et malum, vita et mors: et dominatrix illorum est assidua lingua. Est vir astutus multorum eruditor, et animae suae inutilis est.
 
 
-[0455D] {#pl.29.0455d}
+[455D] {#pl.29.455d}
 Vir peritus multos erudivit, et animae suae suavis est.
 Qui sophistice loquitur, odibilis est: in omni re defraudabitur.
 Non est illi data a Domino gratia: omni enim sapientia defraudatus est.
@@ -2406,7 +2405,7 @@ Sapiens in populo haereditabit honorem, et nomen illius erit vivens in aeternum.
 Fili, in vita tua tenta animam tuam: et si fuerit nequam, non des illi potestatem:
 
 
-[0456A] {#pl.29.0456a}
+[456A] {#pl.29.456a}
 Non enim omnia omnibus expediunt, et non omni animae omne genus placet.
 Noli avidus esse in omni epulatione, et non te effundas super omnem escam.
 In multis enim escis erit infirmitas, et aviditas appropinquabit usque ad choleram.
@@ -2420,7 +2419,7 @@ Disciplina medici exaltabit caput illius, et in conspectu magnatorum collaudabit
 Altissimus creavit de terra medicamenta, et vir prudens non abhorrebit illa.
 
 
-[0456B] {#pl.29.0456b}
+[456B] {#pl.29.456b}
 Nonne a ligno indulcata est aqua amara?
 Ad agnitionem [Al. agnationem] hominum virtus illorum, et dedit hominibus scientiam Altissimus, honorari in mirabilibus suis.
 In his curans mitigabit dolorem, et unguentarius faciet pigmenta suavitatis, et unctiones conficiet sanitatis, et non consummabuntur opera ejus:
@@ -2433,7 +2432,7 @@ Est enim tempus, quando in manus illorum incurras.
 Ipsi vero Dominum deprecabuntur, ut dirigat requiem eorum, et sanitatem propter conversationem illorum.
 
 
-[0456C] {#pl.29.0456c}
+[456C] {#pl.29.456c}
 Qui delinquit in conspectu ejus, qui fecit eum, incidet in manus medici.
 Fili, in mortuum produc lacrymas, et quasi dira passus incipe plorare, et secundum judicium contege corpus illius, et non despicias sepulturam illius.
 Propter delaturam autem amare fer luctum illius uno die, et consolare propter tristitiam.
@@ -2445,7 +2444,7 @@ Noli oblivisci: neque enim est conversio, et huic nihil proderis, et te ipsum pe
 Memor esto judicii mei: sic enim erit et tuum: mihi heri, et tibi hodie.
 
 
-[0456D] {#pl.29.0456d}
+[456D] {#pl.29.456d}
 In requie mortui requiescere fac memoriam ejus, et consolare illum in exitu spiritus sui.
 Sapientia scribae in tempore vacuitatis: et qui minoratur actu, sapientiam percipiet: qua sapientia replebitur.
 Qui tenet aratrum, et qui gloriatur in jaculo, stimulo boves agitat, et conversatur in operibus eorum, et enarratio ejus in filiis taurorum.
@@ -2455,7 +2454,7 @@ Sic faber ferrarius sedens juxta incudem, et considerans opus ferri. Vapor ignis
 Vox mallei innovat aurem ejus, et contra similitudinem vasis oculus ejus.
 
 
-[0457A] {#pl.29.0457a}
+[457A] {#pl.29.457a}
 Cor suum dabit in consummationem operum, et vigilia sua ornabit in perfectionem.
 Sic figulus sedens ad opus suum, convertens pedibus suis rotam, qui in sollicitudine positus est semper propter opus suum, et in numero est omnis operatio ejus.
 In brachio suo formabit lutum, et ante pedes suos curvabit virtutem suam.
@@ -2469,7 +2468,7 @@ Sed creaturam aevi confirmabunt, et deprecatio illorum in operatione artis accom
 ### CAPUT XXXIX.
 
 
-[0457B] {#pl.29.0457b}
+[457B] {#pl.29.457b}
 CAPUT XXXIX.
 Sapientiam omnium antiquorum exquiret sapiens, et in prophetis vacabit.
 Narrationem virum nominatorum conservabit, et in versutias parabolarum simul introibit.
@@ -2481,7 +2480,7 @@ Aperiet os suum in oratione, et pro delictis suis deprecabitur.
 Si enim Dominus magnus voluerit, spiritu intelligentiae replebit illum:
 
 
-[0457C] {#pl.29.0457c}
+[457C] {#pl.29.457c}
 Et ipse tamquam imbres mittet eloquia sapientiae suae, et in oratione confitebitur Domino:
 Et ipse diriget consilium ejus, et disciplinam, et absconditis suis consiliabitur.
 Ipse palam faciet disciplinam doctrinae suae, et in lege testamenti Domini gloriabitur.
@@ -2494,7 +2493,7 @@ In voce dicit: Obaudite me, divini fructus, et quasi rosa plantata super rivos a
 Quasi Libanus odorem suavitatis habete.
 
 
-[0457D] {#pl.29.0457d}
+[457D] {#pl.29.457d}
 Florete, flores, quasi lilium, et date odorem, et frondete in gratiam, et collaudate canticum, et benedicite Dominum in operibus suis.
 Date nomini ejus magnificentiam, et confitemini illi in voce labiorum vestrorum, et in canticis labiorum, et citharis, et sic dicetis in confessione:
 Opera Domini universa bona valde.
@@ -2506,7 +2505,7 @@ Non est dicere: Quid est hoc, aut quid est istud? omnia enim in tempore suo quae
 Benedictio illius quasi fluvius inundavit.
 
 
-[0458A] {#pl.29.0458a}
+[458A] {#pl.29.458a}
 Quomodo cataclysmus aridam inebriavit: sic ira ipsius gentes, quae non exquisierunt eum, haereditabit.
 Quomodo convertit aquas in siccitatem, et siccata est terra: et viae illius vis illorum directae sunt: sic peccatoribus offensiones in ira ejus.
 Bona bonis creata sunt ab initio, sic nequissimis bona et mala.
@@ -2518,7 +2517,7 @@ Ignis, grando, fames, et mors, omnia haec ad vindictam creata sunt:
 Bestiarum dentes, et scorpii, et serpentes, et romphaea vindicans in exterminium impios.
 
 
-[0458B] {#pl.29.0458b}
+[458B] {#pl.29.458b}
 In mandatis ejus epulabuntur, et super terram in necessitatem praeparabuntur, et in temporibus suis non praeterient verbum.
 Propterea ab initio confirmatus sum, et consiliatus sum, et cogitavi, et scripta dimisi.
 Omnia opera Domini bona, et omne opus hora sua subministrabit.
@@ -2531,7 +2530,7 @@ Occupatio magna creata est omnibus hominibus, et jugum grave super filios Adam, 
 Cogitationes eorum, et timores cordis, adinventio exspectationis, et dies finitionis.
 
 
-[0458C] {#pl.29.0458c}
+[458C] {#pl.29.458c}
 A residente super sedem gloriosam, usque ad humiliatum in terra et cinere.
 Ab eo, qui utitur hyacintho, et portat coronam, usque ad eum, qui operitur lino crudo: furor, zelus, tumultus, fluctuatio, et timor mortis, iracundia perseverans, et contentio.
 Et in tempore refectionis in cubili somnus noctis immutat scientiam ejus.
@@ -2542,7 +2541,7 @@ Ad haec mors, sanguis, contentio, et romphaea, oppressiones, fames, et contritio
 Super iniquos creata sunt haec omnia, et propter illos factus est cataclysmus.
 
 
-[0458D] {#pl.29.0458d}
+[458D] {#pl.29.458d}
 Omnia, quae de terra sunt, in terram convertentur, et omnes aquae in mare revertentur.
 Omne munus, et iniquitas delebitur, et fides in saeculum stabit.
 Substantiae injustorum sicut fluvius siccabuntur, et sicut tonitruum magnum in pluvia personabunt.
@@ -2554,7 +2553,7 @@ Vita sibi sufficientis operarii condulcabitur [Al. conculcabitur], et in ea inve
 Filii, et aedificatio civitatis confirmabit [Al. confirmavit] nomen, et super haec mulier immaculata computabitur.
 
 
-[0459A] {#pl.29.0459a}
+[459A] {#pl.29.459a}
 Vinum et musica laetificant cor: et super utraque dilectio sapientiae.
 Tibiae, et psalterium suavem faciunt melodiam, et super utraque lingua suavis.
 Gratiam, et speciem desiderabit oculus tuus, et super haec virides sationes.
@@ -2567,7 +2566,7 @@ Timor Domini sicut paradisus benedictionis, et super omnem gloriam operuerunt il
 Fili, in tempore vitae tuae ne indigeas: melius est enim mori, quam indigere.
 
 
-[0459B] {#pl.29.0459b}
+[459B] {#pl.29.459b}
 Vir respiciens in mensam alienam, non est vita ejus in cogitatione victus: alit enim animam suam cibis alienis.
 Vir autem disciplinatus, et eruditus custodiet se.
 In ore imprudentis condulcabitur [Al. conculcabitur] inopia, et in ventre ejus ignis ardebit.
@@ -2581,7 +2580,7 @@ Defecto aetate, et cui de omnibus cura est, et incredibili, qui perdit patientia
 Noli metuere judicium mortis. Memento quae ante te fuerunt, et quae superventura sunt tibi: hoc judicium a Domino omni carni:
 
 
-[0459C] {#pl.29.0459c}
+[459C] {#pl.29.459c}
 Et quid superveniet tibi in beneplacito Altissimi? sive decem, sive centum, sive mille anni.
 Non est enim in inferno accusatio vitae.
 Filii abominationum fiunt filii peccatorum, et qui conversantur secus domos impiorum.
@@ -2594,7 +2593,7 @@ Luctus hominum in corpore ipsorum, nomen autem impiorum delebitur.
 Curam habe de bono nomine: hoc enim magis permanebit tibi, quam mille thesauri pretiosi et magni.
 
 
-[0459D] {#pl.29.0459d}
+[459D] {#pl.29.459d}
 Bonae vitae numerus dierum: bonum autem nomen permanebit in aevum.
 Disciplinam in pace conservate, filii, sapientia enim abscondita, et thesaurus invisus, quae utilitas in utrisque?
 Melior est homo, qui abscondit stultitiam suam, quam homo, qui abscondit sapientiam suam.
@@ -2606,7 +2605,7 @@ A socio et amico de injustitia: et de loco, in quo habitas.
 De furto, de veritate Dei, et testamento: de discubitu in panibus, et ab obfuscatione dati et accepti:
 
 
-[0460A] {#pl.29.0460a}
+[460A] {#pl.29.460a}
 A salutantibus de silentio: a respectu mulieris fornicariae: et ab aversione vultus cognati.
 Ne avertas faciem a proximo tuo, et ab auferendo partem et non restituendo.
 Ne respicias mulierem alieni viri, et ne scruteris ancillam ejus, neque steteris ad lectum ejus.
@@ -2619,7 +2618,7 @@ De lege Altissimi, et testamento, et de judicio justificare impium,
 De verbo sociorum et viatorum, et de datione haereditatis amicorum,
 
 
-[0460B] {#pl.29.0460b}
+[460B] {#pl.29.460b}
 De aequalitate staterae et ponderum, de acquisitione multorum et paucorum,
 De corruptione emptionis, et negotiatorum, et de multa disciplina filiorum, et servo pessimo latus sanguinare.
 Super mulierem nequam bonum est signum.
@@ -2630,7 +2629,7 @@ Ne quando polluatur in virginitate sua, et in paternis suis gravida inveniatur: 
 Super filiam luxuriosam confirma custodiam: ne quando faciet te in opprobrium venire inimicis, a detractione in civitate, et objectione plebis, et confundat te in multitudine populi.
 
 
-[0460C] {#pl.29.0460c}
+[460C] {#pl.29.460c}
 Omni homini noli intendere in specie: et in medio mulierum noli commorari:
 De vestimentis enim procedit tinea, et a muliere iniquitas viri.
 Melior est enim iniquitas viri, quam mulier benefaciens, et mulier confundens in opprobrium.
@@ -2641,7 +2640,7 @@ Abyssum, et cor hominum investigavit: et in astutia eorum excogitavit.
 Cognovit enim Dominus omnem scientiam, et inspexit in signum aevi, annuntians quae praeterierunt, et quae superventura sunt, revelans vestigia occultorum.
 
 
-[0460D] {#pl.29.0460d}
+[460D] {#pl.29.460d}
 Non praeterit illum omnis cogitatus, et non abscondit se ab eo ullus sermo.
 Magnalia sapientiae suae decoravit, qui est ante saeculum et usque in saeculum: neque adjectum est,
 Neque minuitur, et non eget alicujus consilio.
@@ -2656,7 +2655,7 @@ Altitudinis firmamentum pulchritudo ejus est, species coeli in visione gloriae.
 Sol in conspectu annuntians in exitu, vas admirabile, opus Excelsi.
 
 
-[0461A] {#pl.29.0461a}
+[461A] {#pl.29.461a}
 In meridiano exurit terram, et in conspectu ardoris ejus quis poterit sustinere? Fornacem custodiens in operibus ardoris:
 Tripliciter sol exurens montes, radios igneos exsufflans, et refulgens radiis suis obcaecat oculos.
 Magnus Dominus qui fecit illum, et in sermonibus ejus festinavit iter.
@@ -2668,7 +2667,7 @@ Species coeli gloria stellarum, mundum illuminans in excelsis Dominus.
 In verbis sanctis stabunt ad judicium, et non deficient in vigiliis suis.
 
 
-[0461B] {#pl.29.0461b}
+[461B] {#pl.29.461b}
 Vide arcum, et benedic eum qui fecit illum: valde speciosus est in splendore suo.
 Gyravit coelum in circuitu gloriae suae: manus Excelsi aperuerunt illum.
 Imperio suo acceleravit nivem: et accelerat coruscationes emittere judicii sui.
@@ -2681,7 +2680,7 @@ Pulchritudinem candoris ejus admirabitur oculus, et super imbrem ejus expavescet
 Gelu sicut salem effundet super terram: et dum gelaverit, fiet tamquam cacumina tribuli.
 
 
-[0461C] {#pl.29.0461c}
+[461C] {#pl.29.461c}
 Frigidus ventus Aquilo flavit, et gelavit crystallus ab aqua: super omnem congregationem aquarum requiescet, et sicut lorica induet se aquis.
 Et devorabit montes, et exuret desertum, et exstinguet viride, sicut igne.
 Medicina omnium in festinatione nebulae: et ros obvians ab ardore venienti humilem efficiet eum.
@@ -2693,7 +2692,7 @@ Multa dicemus, et deficiemus in verbis: consummatio autem sermonum, ipse est in 
 Gloriantes ad quid valebimus? ipse enim omnipotens super omnia opera sua.
 
 
-[0461D] {#pl.29.0461d}
+[461D] {#pl.29.461d}
 Terribilis Dominus, et magnus vehementer, et mirabilis potentia ipsius.
 Glorificantes Dominum quantumcumque potueritis [Al. poteritis], supervalebit enim adhuc, et admirabilis magnificentia ejus.
 Benedicentes Dominum, exaltate illum quantum potestis: non major enim est omni laude.
@@ -2706,7 +2705,7 @@ Omnia autem Dominus fecit, et pie agentibus dedit sapientiam.
 CAPUT XLIV.
 
 
-[0462A] {#pl.29.0462a}
+[462A] {#pl.29.462a}
 Laudemus viros gloriosos, et parentes nostros in generatione sua.
 Multam gloriam fecit Dominus magnificentia sua a saeculo.
 Dominantes in potestatibus suis homines magni virtute, et prudentia sua praediti, nuntiantes in prophetis dignitatem prophetarum.
@@ -2718,7 +2717,7 @@ Qui de illis nati sunt, reliquerunt nomen narrandi laudes eorum.
 Et sunt quorum non est memoria: perierunt quasi qui non fuerint: et nati sunt, quasi non nati, et filii ipsorum cum ipsis.
 
 
-[0462B] {#pl.29.0462b}
+[462B] {#pl.29.462b}
 Sed illi viri misericordiae sunt, quorum pietates non defuerunt:
 Cum semine eorum permanent bona.
 Haereditas sancta nepotes eorum, et in testamentis stetit semen eorum.
@@ -2731,7 +2730,7 @@ Ideo dimissum est reliquum terrae, cum factum est diluvium.
 Testamenta saeculi posita sunt apud illum, ne deleri possit diluvio omnis caro.
 
 
-[0462C] {#pl.29.0462c}
+[462C] {#pl.29.462c}
 Abraham magnus pater multitudinis gentium, et non est inventus similis illi in gloria: qui conservavit legem Excelsi, et fuit in testamento cum illo.
 In carne ejus stare fecit testamentum, et in tentatione inventus est fidelis.
 Ideo jurejurando dedit illi gloriam in gente sua, crescere illum quasi terrae cumulum:
@@ -2745,7 +2744,7 @@ Et conservavit illi homines misericordiae, invenientes gratiam in oculis omnis c
 CAPUT XLV.
 
 
-[0462D] {#pl.29.0462d}
+[462D] {#pl.29.462d}
 Dilectus Deo et hominibus Moyses, cujus memoria in benedictione est.
 Similem illum fecit in gloria sanctorum, et magnificavit eum in timore inimicorum, et in verbis suis monstra placavit.
 Glorificavit illum in conspectu regum, et jussit illi coram populo suo, et ostendit illi gloriam suam.
@@ -2756,7 +2755,7 @@ Excelsum fecit Aaron fratrem ejus, et similem sibi de tribu Levi.
 Statuit ei testamentum aeternum, et dedit illi sacerdotium gentis: et beatificavit illum in gloria.
 
 
-[0463A] {#pl.29.0463a}
+[463A] {#pl.29.463a}
 Et circumcinxit eum zona gloriae, et induit eum stolam gloriae, et coronavit eum in vasis virtutis.
 Circumpedes, et femoralia, et humerale posuit ei, et cinxit illum tintinnabulis aureis plurimis in gyro.
 Dare sonitum in incessu suo, auditum facere sonitum in templo in memoriam filiis gentis suae.
@@ -2768,7 +2767,7 @@ Non est indutus illa alienigena aliquis, sed tantum filii ipsius soli, et nepote
 Sacrificia ipsius consumpta sunt igne quotidie.
 
 
-[0463B] {#pl.29.0463b}
+[463B] {#pl.29.463b}
 Complevit Moyses manus ejus, et unxit illum oleo sancto.
 Factum est illi testamentum aeternum, et semini ejus sicut dies coeli: fungi sacerdotio, et habere laudem, et glorificare populum suum in nomine ejus.
 Ipsum elegit ab omni vivente, offerre sacrificium Deo, incensum, et bonum odorem, in memoriam placare pro populo suo.
@@ -2778,7 +2777,7 @@ Vidit Dominus Deus, et non placuit illi, et consumpti sunt in impetu iracundiae.
 Fecit illis monstra, et consumpsit illos in flamma ignis.
 
 
-[0463C] {#pl.29.0463c}
+[463C] {#pl.29.463c}
 Et addidit Aaron gloriam, et dedit illi haereditatem, et primitias frugum terrae divisit illi.
 Panem ipsis in primis paravit in satietatem: nam et sacrificia Domini edent, quae dedit illi, et semini ejus.
 Caeterum in terra gentes non haereditabit, pars non est illi in gente: ipse est enim pars ejus, et haereditas.
@@ -2791,7 +2790,7 @@ Et testamentum David regi filio Jessae de tribu Juda, haereditas ipsi et semini 
 CAPUT XLVI.
 
 
-[0463D] {#pl.29.0463d}
+[463D] {#pl.29.463d}
 Fortis in bello Jesus Nave, et successor Moysi in prophetis, qui fuit magnus secundum nomen suum.
 Maximus in salutem electorum Dei, expugnare insurgentes hostes, ut consequeretur haereditatem Israel.
 Quam gloriam adeptus est in tollendo manus suas, et jactando contra civitates romphaeas?
@@ -2801,7 +2800,7 @@ Invocavit Altissimum potentem in oppugnando inimicos undique, et audivit illum m
 Impetum fecit contra gentem hostilem, et in descensu perdidit contrarios.
 
 
-[0464A] {#pl.29.0464a}
+[464A] {#pl.29.464a}
 Ut cognoscant gentes potentiam ejus, quia contra Deum pugnare non est facile. Et secutus est a tergo potentis.
 Et in diebus Moysi misericordiam fecit ipse, et Caleb filius Jephone, stare contra hostem, et prohibere gentem a peccatis, et perfringere murmur malitiae.
 Et ipsi duo constituti, a periculo liberati sunt a numero sexcentorum millium peditum, inducere illos in haereditatem, in terram, quae manat lac et mel.
@@ -2811,7 +2810,7 @@ Et judices singuli suo nomine, quorum non est corruptum cor: qui non aversi sunt
 Ut sit memoria illorum in benedictione, et ossa eorum pullulent de loco suo.
 
 
-[0464B] {#pl.29.0464b}
+[464B] {#pl.29.464b}
 Et nomen eorum permaneat in aeternum, permanens ad filios illorum, sanctorum virorum gloria.
 Dilectus a Domino Deo suo Samuel propheta Domini, renovavit imperium, et unxit principes in gente sua.
 In lege Domini congregationem judicavit, et vidit Deus Jacob, et in fide sua probatus est propheta.
@@ -2822,7 +2821,7 @@ Et contrivit principes Tyriorum, et omnes duces Philistiim.
 Et ante tempus finis vitae suae et saeculi, testimonium praebuit in conspectu Domini, et Christi, pecunias et usque ad calceamenta ab omni carne non accepit, et non accusavit illum homo.
 
 
-[0464C] {#pl.29.0464c}
+[464C] {#pl.29.464c}
 Et post hoc dormivit, et notum fecit regi, et ostendit illi finem vitae suae, et exaltavit vocem suam de terra in prophetia delere impietatem gentis.
 
 ### CAPUT XLVII.
@@ -2836,7 +2835,7 @@ Nam invocavit Dominum omnipotentem, et dedit in dextera ejus tollere hominem for
 Sic in decem millibus glorificavit eum, et laudavit eum in benedictionibus Domini in offerendo illi coronam gloriae.
 
 
-[0464D] {#pl.29.0464d}
+[464D] {#pl.29.464d}
 Contrivit enim inimicos undique, et exstirpavit Philistiim contrarios usque in hodiernum diem; contrivit cornu ipsorum usque in aeternum.
 In omni opere dedit confessionem Sancto, et Excelso in verbo gloriae.
 De omni corde suo laudavit Dominum, et dilexit Deum, qui fecit illum: et dedit illi contra inimicos potentiam:
@@ -2845,7 +2844,7 @@ Et dedit in celebrationibus decus, et ornavit tempora usque ad consummationem vi
 Dominus purgavit peccata ipsius, et exaltavit in aeternum cornu ejus: et dedit illi testamentum regni, et sedem gloriae in Israel.
 
 
-[0465A] {#pl.29.0465a}
+[465A] {#pl.29.465a}
 Post ipsum surrexit filius sensatus, et propter illum dejecit omnem potentiam inimicorum.
 Salomon imperavit in diebus pacis, cui subjecit Deus omnes hostes, ut conderet domum in nomine suo, et pararet sanctitatem in sempiternum; quemadmodum eruditus es in juventute tua,
 Et impletus es, quasi flumen, sapientia, et terram retexit anima tua.
@@ -2856,7 +2855,7 @@ Collegisti quasi aurichalcum aurum, et ut plumbum complesti argentum.
 Et inclinasti femora tua mulieribus: potestatem habuisti in corpore tuo.
 
 
-[0465B] {#pl.29.0465b}
+[465B] {#pl.29.465b}
 Dedisti maculam in gloria tua, et profanasti semen tuum inducere iracundiam ad liberos tuos, et incitari stultitiam tuam:
 Ut faceres imperium bipartitum, et ex Ephraim imperare imperium durum.
 Deus autem non derelinquet misericordiam suam, et non corrumpet, [Al. add. et] nec delebit opera sua, neque perdet a stirpe nepotes electi sui: et semen ejus, qui diligit Dominum non corrumpet.
@@ -2868,7 +2867,7 @@ Et Jeroboam filium Nabat, qui peccare fecit Israel, et dedit viam peccandi Ephra
 Valde averterunt illos a terra sua.
 
 
-[0465C] {#pl.29.0465c}
+[465C] {#pl.29.465c}
 Et quaesivit omnes nequitias usque dum perveniret ad illos defensio, et ab omnibus peccatis liberavit eos.
 
 ### CAPUT XLVIII.
@@ -2883,7 +2882,7 @@ Qui audis in Sina judicium, et in Horeb judicia defensionis.
 Qui ungis reges ad poenitentiam, et prophetas facis successores post te.
 
 
-[0465D] {#pl.29.0465d}
+[465D] {#pl.29.465d}
 Qui receptus es in turbine ignis, in curru equorum.
 Qui scriptus es in judiciis temporum lenire iracundiam Domini, conciliare cor patris ad filium, et restituere tribus Jacob.
 Beati sunt, qui te viderunt, et in amicitia tua decorati sunt.
@@ -2894,7 +2893,7 @@ In vita sua fecit monstra, et in morte mirabilia operatus est.
 In omnibus istis non poenituit populus, et non recesserunt a peccatis suis usque dum ejecti sunt de terra sua, et dispersi sunt in omnem terram:
 
 
-[0466A] {#pl.29.0466a}
+[466A] {#pl.29.466a}
 Et relicta est gens perpauca, et princeps in domo David.
 Quidam ipsorum fecerunt quod placeret Deo: alii autem multa commiserunt peccata.
 Ezechias munivit civitatem suam, et induxit in medium ipsius aquam, et fodit ferro rupem, et aedificavit ad aquam puteum.
@@ -2904,7 +2903,7 @@ Et invocaverunt Dominum misericordem, et expandentes manus suas, extulerunt ad c
 Non est commemoratus peccatorum illorum, neque dedit illos inimicis suis, sed purgavit eos in manu Isaiae sancti prophetae.
 
 
-[0466B] {#pl.29.0466b}
+[466B] {#pl.29.466b}
 Dejecit castra Assyriorum, et contrivit illos angelus Domini.
 Nam fecit Ezechias quod placuit Deo, et fortiter ivit in via David patris sui quam mandavit illi Isaias propheta magnus, et fidelis in conspectu Dei:
 In diebus ipsius retro rediit sol, et addidit regi vitam.
@@ -2918,7 +2917,7 @@ In omni ore quasi mel indulcabitur ejus memoria, et ut musica in convivio vini.
 Ipse est directus divinitus in poenitentiam gentis, et tulit abominationes impietatis.
 
 
-[0466C] {#pl.29.0466c}
+[466C] {#pl.29.466c}
 Et gubernavit ad Dominum cor ipsius, et in diebus peccatorum corroboravit pietatem.
 Praeter David, et Ezechiam, et Josiam, omnes peccatum commiserunt:
 Nam reliquerunt legem Altissimi reges Juda, et contempserunt timorem Dei.
@@ -2930,7 +2929,7 @@ Nam commemoratus est inimicorum in imbre, benefacere illis, qui ostenderunt rect
 Et duodecim prophetarum ossa pullulent de loco suo: nam corroboraverunt Jacob, et redemerunt se in fide virtutis.
 
 
-[0466D] {#pl.29.0466d}
+[466D] {#pl.29.466d}
 Quomodo amplificemus Zorobabel? nam et ipse quasi signum in dextera manu;
 Sic et Jesum filium Josedec? qui in diebus suis aedificaverunt domum, et exaltaverunt templum sanctum Domino, paratum in gloriam sempiternam.
 Et Nehemias in memoriam multi temporis, qui erexit nobis muros eversos, et stare fecit portas et seras, qui erexit domos nostras.
@@ -2943,7 +2942,7 @@ Seth et Sem apud homines gloriam adepti sunt; et super omnem animam in origine A
 CAPUT L.
 
 
-[0467A] {#pl.29.0467a}
+[467A] {#pl.29.467a}
 Simon Oniae filius, sacerdos magnus, qui in vita sua suffulsit domum, et in diebus suis corroboravit templum.
 Templi etiam altitudo ab ipso fundata est, duplex aedificatio ex excelsi parietes templi.
 In diebus ipsius emanaverunt putei aquarum, et quasi mare adimpleti sunt supra modum.
@@ -2956,7 +2955,7 @@ Quasi ignis effulgens et thus ardens in igne.
 Quasi vas auri solidum, ornatum, omni lapide pretioso.
 
 
-[0467B] {#pl.29.0467b}
+[467B] {#pl.29.467b}
 Quasi oliva pullulans, et cypressus in altitudinem se extollens, in accipiendo ipsum stolam gloriae, et vestiri eum in consummationem virtutis.
 In ascensu altaris sancti, gloriam dedit sanctitatis amictum.
 In accipiendo autem partes de manu sacerdotum, et ipse stans juxta aram. Et circa illum corona fratrum, quasi plantatio cedri in monte Libano.
@@ -2967,7 +2966,7 @@ Effudit in fundamento altaris odorem divinum excelso principi.
 Tunc exclamaverunt filii Aaron, in tubis productilibus sonuerunt, et auditam fecerunt vocem magnam in memoriam coram Deo.
 
 
-[0467C] {#pl.29.0467c}
+[467C] {#pl.29.467c}
 Tunc omnis populus simul properaverunt, et ceciderunt in faciem super terram, adorare Dominum Deum suum, et dare preces omnipotenti Deo excelso.
 Et amplificaverunt psallentes in vocibus suis, et in magna domo auctus est sonus suavitatis plenus.
 Et rogavit populus Dominum excelsum in prece, usque dum perfectus est honor Domini, et munus suum perfecerunt.
@@ -2977,7 +2976,7 @@ Et nunc orate Deum omnium, qui magna fecit in omni terra, qui auxit dies nostros
 Det nobis jucunditatem cordis, et fieri pacem in diebus nostris in Israel per dies sempiternos.
 
 
-[0467D] {#pl.29.0467d}
+[467D] {#pl.29.467d}
 Credere Israel nobiscum esse Dei misericordiam, ut liberet nos in diebus suis.
 Duas gentes odit anima mea: tertia autem non est gens, quam oderim.
 Qui sedent in monte Seir, et Philisthiim, et stultus populus, qui habitat in Sichimis.
@@ -2991,7 +2990,7 @@ Oratio Jesu filii Sirach: Confitebor tibi, Domine rex, et collaudabo te Deum sal
 Confitebor nomini tuo: quoniam adjutor et protector factus es mihi.
 
 
-[0468A] {#pl.29.0468a}
+[468A] {#pl.29.468a}
 Et liberasti corpus meum a perditione, a laqueo linguae iniquae, et a labiis operantium mendacium, et in conspectu astantium factus es mihi adjutor.
 Et liberasti me secundum multitudinem misericordiae nominis tui a rugientibus, praeparatis ad escam,
 De manibus quaerentium animam meam, et de portis tribulationum quae circumdederunt me:
@@ -3003,7 +3002,7 @@ Circumdederunt me undique, et non erat qui adjuvaret. Respiciens eram ad adjutor
 Memoratus sum misericordiae tuae, Domine, et operationis tuae, quae a saeculo sunt.
 
 
-[0468B] {#pl.29.0468b}
+[468B] {#pl.29.468b}
 Quoniam eruis sustinentes te, Domine, et liberas eos de manibus gentium.
 Exaltasti super terram habitationem meam, et pro morte defluente deprecatus sum.
 Invocavi Dominum patrem Domini mei, ut non derelinquat me in die tribulationis meae, et in tempore superborum sine adjutorio.
@@ -3015,7 +3014,7 @@ Ante templum postulabam pro illa, et usque in novissimis inquiram eam. Et efflor
 Laetatum est cor meum in ea. Ambulavit pes meus iter rectum, a juventute mea investigabam eam.
 
 
-[0468C] {#pl.29.0468c}
+[468C] {#pl.29.468c}
 Inclinavi modice aurem meam, et excepi illam.
 Multam inveni in meipso sapientiam, et multum profeci in ea.
 Danti mihi sapientiam, dabo gloriam.
@@ -3029,7 +3028,7 @@ Dedit mihi Dominus linguam mercedem meam: et in ipsa laudabo eum.
 Appropiate ad me, indocti, et congregate vos in domum disciplinae.
 
 
-[0468D] {#pl.29.0468d}
+[468D] {#pl.29.468d}
 Quid adhuc retardatis? et quid dicitis in his? animae vestrae sitiunt vehementer.
 Aperui os meum, et locutus sum: Comparate vobis sine argento.
 Et collum vestrum subjicite jugo, et suscipiat anima vestra disciplinam: in proximo est enim invenire eam.
@@ -3042,7 +3041,7 @@ Explicit liber Ecclesiastici.
 ### INCIPIUNT LIBRI DUO MACHABAEORUM.
 
 
-[0467] {#pl.29.0467}
+[467] {#pl.29.467}
 INCIPIUNT LIBRI DUO MACHABAEORUM.
 
 ### LIBER PRIMUS.
@@ -3051,11 +3050,11 @@ LIBER PRIMUS.
 ### CAPUT PRIMUM.
 
 
-[0469] {#pl.29.0469}
+[469] {#pl.29.469}
 CAPUT PRIMUM.
 
 
-[0469A] {#pl.29.0469a}
+[469A] {#pl.29.469a}
 Et factum est, postquam percussit Alexander Philippi Macedo, qui primus regnavit in Graecia, egressus de terra Cethim, Darium regem Persarum, et Medorum:
 Constituit praelia multa, et obtinuit omnium munitiones, et interfecit reges terrae,
 Et pertransiit usque ad fines terrae: et accepit spolia multitudinis gentium, et siluit terra in conspectu ejus.
@@ -3067,7 +3066,7 @@ Et regnavit Alexander annis duodecim, et mortuus est.
 Et obtinuerunt pueri ejus regnum, unusquisque in loco suo:
 
 
-[0469B] {#pl.29.0469b}
+[469B] {#pl.29.469b}
 Et imposuerunt omnes sibi diademata post mortem ejus, et filii eorum post eos annis multis, et multiplicata sunt mala in terra.
 Et exiit ex eis radix peccatrix, Antiochus illustris, filius Antiochi regis, qui fuerat Romae obses: et regnavit in anno centesimo trigesimo septimo regni Graecorum.
 In diebus illis exierunt ex Israel filii iniqui, et suaserunt multis, dicentes: Eamus, et disponamus testamentum cum gentibus, quae circa nos sunt: quia ex quo recessimus ab eis, invenerunt nos multa mala.
@@ -3077,7 +3076,7 @@ Et aedificaverunt gymnasium in Jerosolymis secundum leges nationum.
 Et fecerunt sibi praeputia, et recesserunt a testamento sancto, et juncti sunt nationibus, et venumdati sunt, ut facerent malum.
 
 
-[0469C] {#pl.29.0469c}
+[469C] {#pl.29.469c}
 Et paratum est regnum in conspectu Antiochi, et coepit regnare in terra Aegypti, ut regnaret super duo regna.
 Et intravit in Aegyptum in multitudine gravi, in curribus, et elephantis, et equitibus, et copiosa navium multitudine:
 Et constituit bellum adversus Ptolemaeum regem Aegypti, et veritus est Ptolemaeus a facie ejus, et fugit, et ceciderunt vulnerati multi.
@@ -3087,12 +3086,12 @@ Et ascendit Jerosolymam in multitudine gravi.
 Et intravit in sanctificationem cum superbia, et accepit altare aureum, et candelabrum luminis, et universa vasa ejus, et mensam propositionis, et libatoria, et phialas, et mortariola aurea, et velum, et coronas, et ornamentum aureum, quod in facie templi erat: et comminuit omnia.
 
 
-[0469D] {#pl.29.0469d}
+[469D] {#pl.29.469d}
 Et accepit argentum, et aurum, et vasa concupiscibilia: et accepit thesauros occultos, quos invenit: et sublatis omnibus, abiit in terram suam.
 Et fecit caedem hominum, et locutus est in superbia magna.
 
 
-[0470A] {#pl.29.0470a}
+[470A] {#pl.29.470a}
 Et factus est planctus magnus in Israel, et in omni loco eorum:
 Et ingemuerunt principes, et seniores: virgines, et juvenes infirmati sunt, et speciositas mulierum immutata est.
 Omnis maritus sumpsit lamentum: et quae sedebant in thoro maritali, lugebant:
@@ -3104,7 +3103,7 @@ Et accepit spolia civitatis: et succendit eam igni, et destruxit domos ejus, et 
 Et captivas duxerunt mulieres: et natos, et pecora possederunt.
 
 
-[0470B] {#pl.29.0470b}
+[470B] {#pl.29.470b}
 Et aedificaverunt civitatem David muro magno, et firmo, et turribus firmis, et facta est illis in arcem.
 Et posuerunt illic gentem peccatricem, viros iniquos, et convaluerunt in ea, et posuerunt arma, et escas: et congregaverunt spolia Jerusalem:
 Et reposuerunt illic: et facti sunt in laqueum magnum.
@@ -3116,7 +3115,7 @@ Dies festi ejus conversi sunt in luctum: sabbata ejus in opprobrium, honores eju
 Secundum gloriam ejus multiplicata est ignominia ejus: et sublimitas ejus conversa est in luctum.
 
 
-[0470C] {#pl.29.0470c}
+[470C] {#pl.29.470c}
 Et scripsit rex Antiochus omni regno suo, ut esset omnis populus unus, et relinqueret unusquisque legem suam.
 Et consenserunt omnes gentes secundum verbum regis Antiochi.
 Et multi ex Israel consenserunt servituti ejus, et sacrificaverunt idolis, et coinquinaverunt sabbatum.
@@ -3128,12 +3127,12 @@ Et jussit aedificari aras, et templa, et idola, et immolari carnes suillas, et p
 Et relinquere filios suos circumcisos, et coinquinari animas eorum in omnibus immundis, et abominationibus, ita ut obliviscerentur legem, et immutarent omnes justificationes Dei.
 
 
-[0470D] {#pl.29.0470d}
+[470D] {#pl.29.470d}
 Et quicumque non fecissent secundum verbum regis Antiochi, morerentur.
 Secundum omnia verba haec scripsit omni regno suo, et praeposuit principes populo, qui haec fieri cogerent.
 
 
-[0471A] {#pl.29.0471a}
+[471A] {#pl.29.471a}
 Et jusserunt civitatibus Juda sacrificare.
 Et congregati sunt multi de populo ad eos, qui dereliquerant legem Domini: et fecerunt mala super terram:
 Et effugaverunt populum Israel in abditis, et in absconditis fugitivorum locis.
@@ -3144,7 +3143,7 @@ Et apud quemcumque inveniebantur libri testamenti Domini, et quicumque observat 
 In virtute sua faciebant haec populo Israel, qui inveniebatur in omni mense et mense in civitatibus.
 
 
-[0471B] {#pl.29.0471b}
+[471B] {#pl.29.471b}
 Et quinta et vigesima die mensis sacrificabant super aram, quae erat contra altare.
 Et mulieres, quae circumcidebant filios suos trucidabantur secundum jussum regis Antiochi:
 Et suspendebant pueros a cervicibus per universas domos eorum: et eos, qui circumciderant illos, trucidabant.
@@ -3158,7 +3157,7 @@ In diebus illis surrexit Mathathias filius Joannis, filii Simeonis, sacerdos ex 
 Et habebat filios quinque, Joannem, qui cognominabatur Gaddis:
 
 
-[0471C] {#pl.29.0471c}
+[471C] {#pl.29.471c}
 Et Simonem, qui cognominabatur Thasi:
 Et Judam, qui vocabatur Machabaeus:
 Et Eleazarum, qui cognominabatur Abaron: et Jonathan, qui cognominabatur Apphus.
@@ -3170,7 +3169,7 @@ Quae gens non haereditavit regnum ejus, et non obtinuit spolia ejus?
 Omnis compositio ejus ablata est. Quae erat libera, facta est ancilla.
 
 
-[0471D] {#pl.29.0471d}
+[471D] {#pl.29.471d}
 Et ecce sancta nostra, et pulchritudo nostra, et claritas nostra desolata est, et coinquinaverunt ea gentes.
 Quo ergo nobis adhuc vivere?
 Et scidit vestimenta sua Mathathias, et filii ejus: et operuerunt se ciliciis, et planxerunt valde.
@@ -3180,7 +3179,7 @@ Et respondetes qui missi erant ab Antiocho, dixerunt Mathathiae: Princeps et cla
 Ergo accede prior, et fac jussum regis sicut fecerunt omnes gentes, et viri Juda, et qui remanserunt [Al. manserunt] in Jerusalem: et eris tu, et filii tui inter amicos regis, et amplificatus auro, et argento, et muneribus multis.
 
 
-[0472A] {#pl.29.0472a}
+[472A] {#pl.29.472a}
 Et respondit Mathathias, et dixit magna voce: Et si omnes gentes regi Antiocho obediunt, ut discedat unusquisque a servitute legis patrum suorum, et consentiat mandatis ejus:
 Ego et filii mei, et fratres mei obediemus legi patrum nostrorum.
 Propitius sit nobis Deus, non est nobis utile relinquere legem, et justitias Dei.
@@ -3190,7 +3189,7 @@ Et vidit Mathathias, et doluit, et contremuerunt renes ejus, et accensus est fur
 Sed et virum, quem rex Antiochus miserat, qui cogebat immolare, occidit in ipso tempore, et aram destruxit.
 
 
-[0472B] {#pl.29.0472b}
+[472B] {#pl.29.472b}
 Et zelatus est legem, sicut fecit Phinees Zamri filio Salomi.
 Et exclamavit Mathathias voce magna in civitate, dicens: Omnis qui zelum habet legis statuens testamentum, exeat post me.
 Et fugit ipse, et filii ejus in montes, et reliquerunt quaecumque habebant in civitate.
@@ -3200,7 +3199,7 @@ Et renuntiatum est viris regis, et exercitui, qui erat in Jerusalem civitate Dav
 Et statim perrexerunt ad eos, et constituerunt adversus eos praelium in die sabbatorum.
 
 
-[0472C] {#pl.29.0472c}
+[472C] {#pl.29.472c}
 Et dixerunt ad eos: Resistitis et nunc adhuc? exite, et facite secundum verbum regis Antiochi, et vivetis.
 Et dixerunt: Non exibimus neque faciemus verbum regis, ut polluamus diem sabbatorum.
 Et concitaverunt adversus eos praelium.
@@ -3211,7 +3210,7 @@ Et cognovit Mathathias, et amici ejus, et luctum habuerunt super eos valde.
 Et dixit vir proximo suo: Si omnes fecerimus sicut fratres nostri fecerunt, et non pugnaverimus adversus gentes pro animabus nostris, et justificationibus nostris: nunc citius disperdent nos a terra:
 
 
-[0472D] {#pl.29.0472d}
+[472D] {#pl.29.472d}
 Et cogitaverunt in die illa, dicentes: Omnis homo, quicumque venerit ad nos in bello die sabbatorum, pugnemus adversus eum: et non moriemur omnes, sicut mortui sunt fratres nostri in occultis.
 Tunc congregata est ad eos synagoga Assidaeorum fortis viribus ex Israel, omnis voluntarius in lege.
 Et omnes, qui fugiebant a malis, additi sunt ad eos, et facti sunt illis ad firmamentum.
@@ -3222,7 +3221,7 @@ Et persecuti sunt filios superbiae, et prosperatum est opus in manibus eorum.
 Et obtinuerunt legem de manibus gentium, et de manibus regum: et non dederunt cornu peccatori.
 
 
-[0473A] {#pl.29.0473a}
+[473A] {#pl.29.473a}
 Et appropinquaverunt dies Mathathiae moriendi, et dixit filiis suis: Nunc confortata est superbia, et castigatio, et tempus eversionis, et ira indignationis.
 Nunc ergo, o filii, aemulatores estote legis, et date animas vestras pro testamento patrum vestrorum.
 Et mementote operum patrum, quae fecerunt in generationibus suis: et accipietis gloriam magnam et nomen aeternum.
@@ -3234,7 +3233,7 @@ Caleb, dum testificatur in ecclesia, accepit haereditatem.
 David in sua misericordia consecutus est sedem regni in saecula.
 
 
-[0473B] {#pl.29.0473b}
+[473B] {#pl.29.473b}
 Elias, dum zelat zelum legis, receptus est in coelum.
 Ananias, et Azarias, et Misael credentes, liberati sunt de flamma.
 Daniel in sua simplicitate liberatus est de ore leonum.
@@ -3246,7 +3245,7 @@ Et ecce Simon frater vester, scio quod vir consilii est, ipsum audite semper, et
 Et Judas Machabaeus fortis viribus a juventute sua, sit vobis princeps militiae, et ipse aget bellum populi.
 
 
-[0473C] {#pl.29.0473c}
+[473C] {#pl.29.473c}
 Et adducetis ad vos omnes factores legis, et vindicate vindictam populi vestri.
 Retribuite retributionem gentibus, et intendite in praeceptum legis.
 Et benedixit eos, et appositus est ad patres suos.
@@ -3259,7 +3258,7 @@ Et adjuvabant eum omnes fratres ejus, et universi, qui se conjunxerant patri eju
 Et dilatavit gloriam populo suo, et induit se loricam sicut gigas, et succinxit se arma bellica sua in praeliis, et protegebat castra gladio suo.
 
 
-[0473D] {#pl.29.0473d}
+[473D] {#pl.29.473d}
 Similis factus est leoni in operibus suis, et sicut catulus leonis rugiens in venatione.
 Et persecutus est iniquos perscrutans eos: et qui conturbabant populum suum, eos succendit flammis:
 Et repulsi sunt inimici ejus prae timore ejus, et omnes operarii iniquitatis conturbati sunt: et directa est salus in manu ejus.
@@ -3270,7 +3269,7 @@ Et congregavit Apollonius gentes, et a Samaria virtutem multam et magnam ad bell
 Et cognovit Judas, et exiit obviam illi: et percussit, et occidit illum: et ceciderunt vulnerati multi, et reliqui fugerunt.
 
 
-[0474A] {#pl.29.0474a}
+[474A] {#pl.29.474a}
 Et accepit spolia eorum: et gladium Apollonii abstulit Judas, et erat pugnans in eo omnibus diebus.
 Et audivit Seron princeps exercitus Syriae, quod congregavit Judas congregationem fidelium, et ecclesiam secum,
 Et ait: Faciam mihi nomen, et glorificabor in regno, et debellabo Judam, et eos qui cum ipso sunt, qui spernebant verbum regis.
@@ -3280,7 +3279,7 @@ Ut autem viderunt exercitum venientem sibi obviam, dixerunt Judae: Quomodo poter
 Et ait Judas: Facile est concludi multos in manus paucorum: et non est differentia in conspectu Dei coeli liberare in multis, et in paucis.
 
 
-[0474B] {#pl.29.0474b}
+[474B] {#pl.29.474b}
 Quoniam non in multitudine exercitus victoria belli, sed de coelo fortitudo est.
 Ipsi veniunt ad nos in multitudine contumaci, et superbia, ut disperdant nos, et uxores nostras, et filios nostros, et ut spolient nos:
 Nos vero pugnabimus pro animabus nostris, et legibus nostris.
@@ -3291,7 +3290,7 @@ Et cecidit timor Judae, ac fratrum ejus, et formido super omnes gentes in circui
 Et pervenit ad regem nomen ejus, et de praeliis Judae narrabant omnes gentes.
 
 
-[0474C] {#pl.29.0474c}
+[474C] {#pl.29.474c}
 Ut audivit autem rex Antiochus sermones istos, iratus est animo: et misit, et congregavit exercitum universi regni sui, castra fortia valde:
 Et aperuit aerarium suum, et dedit stipendia exercitui in annum: et mandavit illis, ut essent parati ad omnia.
 Et vidit quod defecit pecunia de thesauris suis, et tributa regionis modica propter dissensionem, et plagam, quam fecit in terra, ut tolleret legitima, quae erant a primis diebus:
@@ -3300,7 +3299,7 @@ Et consternatus erat animo valde, et cogitavit ire in Persidem, et accipere trib
 Et reliquit Lysiam hominem nobilem de genere regali, super negotia regia, a flumine Euphrate usque ad flumen Aegypti:
 
 
-[0474D] {#pl.29.0474d}
+[474D] {#pl.29.474d}
 Et ut nutriret Antiochum filium suum donec rediret.
 Et tradidit ei medium exercitum, et elephantos: et mandavit ei de omnibus, quae volebat, et de inhabitantibus Judaeam et Jerusalem:
 Et ut mitteret ad eos exercitum ad conterendam et exstirpandam virtutem Israel, et reliquias Jerusalem, et auferendam memoriam eorum de loco;
@@ -3310,7 +3309,7 @@ Et elegit Lysias Ptolemaeum filium Dorymini, et Nicanorem, et Gorgiam, viros pot
 Et misit cum eis quadraginta millia virorum, et septem millia equitum, ut venirent in terram Juda, et disperderent eam secundum verbum regis.
 
 
-[0475A] {#pl.29.0475a}
+[475A] {#pl.29.475a}
 Et processerunt cum universa virtute sua, et venerunt, et applicuerunt Emmaum in terra campestri.
 Et audierunt mercatores regionum nomen eorum: et acceperunt argentum et aurum multum valde, et pueros: et venerunt in castra, ut acciperent filios Israel in servos: et additi sunt ad eos exercitus Syriae, et terrae alienigenarum.
 Et vidit Judas, et fratres ejus, quia multiplicata sunt mala, et exercitus applicabant ad fines eorum: et cognoverunt verba regis, quae mandavit populo facere in interitum, et consummationem:
@@ -3319,7 +3318,7 @@ Et congregatus est conventus ut essent parati in praelium: et ut orarent, et pet
 Et Jerusalem non habitabatur, sed erat sicut desertum: non erat qui ingrederetur et egrederetur de natis ejus: et sanctum conculcabatur: et filii alienigenarum erant in arce, ibi erat habitatio gentium: et ablata est voluptas a Jacob, et defecit ibi tibia, et cithara.
 
 
-[0475B] {#pl.29.0475b}
+[475B] {#pl.29.475b}
 Et congregati sunt, et venerunt in Maspha contra Jerusalem: quia locus orationis erat in Maspha ante in Israel.
 Et jejunaverunt illa die, et induerunt se ciliciis, et cinerem imposuerunt capiti suo: et disciderunt vestimenta sua:
 Et expanderunt libros legis, de quibus scrutabantur gentes similitudinem simulacrorum suorum:
@@ -3328,7 +3327,7 @@ Et clamaverunt voce magna in coelum, dicentes: Quid faciemus istis, et quo eos d
 Et sancta tua conculcata sunt, et contaminata sunt, et sacerdotes tui facti sunt in luctum, et in humilitatem.
 
 
-[0475C] {#pl.29.0475c}
+[475C] {#pl.29.475c}
 Et ecce nationes convenerunt adversum nos, ut nos disperdant: tu scis quae cogitant in nos.
 Quomodo poterimus subsistere ante faciem eorum, nisi tu, Deus, adjuves nos?
 Et tubis exclamaverunt voce magna.
@@ -3342,7 +3341,7 @@ Sicut autem fuerit voluntas in coelo, sic fiat.
 ### CAPUT IV.
 
 
-[0475D] {#pl.29.0475d}
+[475D] {#pl.29.475d}
 CAPUT IV.
 Et assumpsit Gorgias quinque millia virorum, et mille equites electos: et moverunt castra nocte.
 Ut applicarent ad castra Judaeorum, et percuterent eos subito: et filii, qui erant ex arce, erant illis duces.
@@ -3353,7 +3352,7 @@ Et cum dies factus esset, apparuit Judas in campo cum tribus millibus virorum ta
 Et viderunt castra gentium valida, et loricatos, et equitatus in circuitu eorum, et hi docti ad praelium.
 
 
-[0476A] {#pl.29.0476a}
+[476A] {#pl.29.476a}
 Et ait Judas viris qui secum erant: Ne timueritis multitudinem eorum, et impetum eorum ne formidetis.
 Mementote qualiter salvi facti sunt patres nostri in mari Rubro, cum sequeretur eos Pharao cum exercitu multo.
 Et nunc clamemus in coelum, et miserebitur nostri Dominus, et memor erit testamenti patrum nostrorum, et conteret exercitum istum ante faciem nostram hodie:
@@ -3364,7 +3363,7 @@ Et congressi sunt: et contritae sunt gentes, et fugerunt in campum.
 Novissimi autem omnes ceciderunt in gladio, et persecuti sunt eos usque Gezeron, et usque in campos Idumaeae, et Azoti, et Jamniae: et ceciderunt ex illis usque ad tria millia virorum.
 
 
-[0476B] {#pl.29.0476b}
+[476B] {#pl.29.476b}
 Et reversus est Judas, et exercitus ejus, sequens eum.
 Dixitque ad populum: Non concupiscatis spolia: quia bellum contra nos est.
 Et Gorgias et exercitus ejus prope nos in monte: sed state nunc contra inimicos nostros, et expugnate eos, et sumetis postea spolia securi.
@@ -3375,7 +3374,7 @@ Et fugerunt omnes in campum alienigenarum:
 Et Judas reversus est ad spolia castrorum, et acceperunt aurum multum, et argentum, et hyacinthum, et purpuram marinam, et opes magnas.
 
 
-[0476C] {#pl.29.0476c}
+[476C] {#pl.29.476c}
 Et conversi, hymnum canebant, et benedicebant Deum in coelum, quoniam bonus est, quoniam in saeculum misericordia ejus.
 Et facta est salus magna in Israel in die illa.
 Quicumque autem alienigenarum evaserunt, venerunt, et nuntiaverunt Lysiae universa quae acciderant.
@@ -3385,7 +3384,7 @@ Et venerunt in Judaeam, et castra posuerunt in Bethoron, et occurrit illis Judas
 Et viderunt exercitum fortem, et oravit, et dixit: Benedictus es, salvator Israel, qui contrivisti impetum potentis in manu servi tui David, et tradidisti castra alienigenarum in manu Jonathae filii Saul, et armigeri ejus.
 
 
-[0476D] {#pl.29.0476d}
+[476D] {#pl.29.476d}
 Conclude exercitum istum in manu populi tui Israel, et confundantur in exercitu suo, et equitibus.
 Da illis formidinem, et tabefac audaciam virtutis eorum, et commoveantur contritione sua.
 Dejice illos gladio diligentium te: et collaudent te omnes, qui noverunt nomen tuum in hymnis.
@@ -3396,7 +3395,7 @@ Et congregatus est omnis exercitus, et ascenderunt in montem Sion.
 Et viderunt sanctificationem desertam, et altare profanatum, et portas exustas, et in atriis virgulta nata sicut in saltu, vel in montibus, et pastophoria diruta.
 
 
-[0477A] {#pl.29.0477a}
+[477A] {#pl.29.477a}
 Et sciderunt vestimenta sua, et planxerunt planctu magno, et imposuerunt cinerem [Al. cineres] super caput suum.
 Et ceciderunt in faciem super terram, et exclamaverunt tubis signorum, et clamaverunt in coelum.
 Tunc ordinavit Judas viros, ut pugnarent adversus eos qui erant in arce, donec emundarent sancta.
@@ -3407,7 +3406,7 @@ Et incidit illis consilium bonum, ut destruerent illud: ne forte illis esset in 
 Et reposuerunt lapides in monte domus in loco apto, quoadusque veniret propheta, et responderet de eis.
 
 
-[0477B] {#pl.29.0477b}
+[477B] {#pl.29.477b}
 Et acceperunt lapides integros secundum legem, et aedificaverunt altare novum secundum illud, quod fuit prius:
 Et aedificaverunt sancta, et quae intra domum erant intrinsecus: et aedem et atria sanctificaverunt.
 Et fecerunt vasa sancta nova, et intulerunt candelabrum, et altare incensorum, et mensam in templum.
@@ -3418,7 +3417,7 @@ Et obtulerunt sacrificium secundum legem super altare holocaustorum novum, quod 
 Secundum tempus et secundum diem, in qua contaminaverunt illud gentes, in ipsa renovatum est in canticis, et citharis, et cinyris, et in cymbalis.
 
 
-[0477C] {#pl.29.0477c}
+[477C] {#pl.29.477c}
 Et cecidit omnis populus in faciem, et adoraverunt, et benedixerunt in coelum eum qui prosperavit eis.
 Et fecerunt dedicationem altaris diebus octo, et obtulerunt holocausta cum laetitia, et sacrificium salutaris, et laudis.
 Et ornaverunt faciem templi coronis aureis, et scutulis: et dedicaverunt portas, et pastophoria, et imposuerunt eis januas.
@@ -3430,7 +3429,7 @@ Et collocavit illic exercitum, ut servarent eum, et munivit eum ad custodiendam 
 ### CAPUT V.
 
 
-[0477D] {#pl.29.0477d}
+[477D] {#pl.29.477d}
 CAPUT V.
 Et factum est, ut audierunt gentes in circuitu, quia aedificatum est altare, et sanctuarium sicut prius, iratae sunt valde:
 Et cogitabant tollere genus Jacob, qui erant inter eos, et coeperunt occidere de populo, et persequi.
@@ -3439,7 +3438,7 @@ Et recordatus est malitiam filiorum Bean, qui erant populo in laqueum et in scan
 Et conclusi sunt ab eo in turribus, et applicuit ad eos, et anathematizavit eos, et incendit turres eorum igni, cum omnibus qui in eis erant.
 
 
-[0478A] {#pl.29.0478a}
+[478A] {#pl.29.478a}
 Et transivit ad filios Ammon, et invenit manum fortem, et populum copiosum, et Timotheum ducem ipsorum:
 Et commisit cum eis praelia multa, et contriti sunt in conspectu eorum, et percussit eos:
 Et cepit Gazer civitatem, et filias ejus, et reversus est in Judaeam.
@@ -3450,7 +3449,7 @@ Nunc ergo veni, et eripe nos de manibus eorum, quia cecidit multitudo de nobis.
 Et omnes fratres nostri, qui erant in locis Tubin, interfecti sunt: et captivas duxerunt uxores eorum, et natos, et spolia, et peremerunt illic fere mille viros.
 
 
-[0478B] {#pl.29.0478b}
+[478B] {#pl.29.478b}
 Et adhuc epistolae legebantur, et ecce alii nuntii venerunt de Galilaea conscissis tunicis, nuntiantes secundum verba haec:
 Dicentes, convenisse adversum se a Ptolemaida, et Tyro, et Sidone: et repleta est omnis Galilaea alienigenis, ut nos consumant.
 Ut audivit autem Judas, et populus, sermones istos, convenit ecclesia magna cogitare quid facerent fratribus suis, qui in tribulatione erant, et expugnabantur ab eis.
@@ -3459,7 +3458,7 @@ Et reliquit Josephum filium Zachariae, et Azariam duces populi cum residuo exerc
 Et praecepit illis, dicens: Praeestote populo huic: et nolite bellum committere adversum gentes, donec revertamur.
 
 
-[0478C] {#pl.29.0478c}
+[478C] {#pl.29.478c}
 Et partiti sunt Simoni viri tria millia, ut iret in Galilaeam: Judae autem octo millia in Galaaditim.
 Et abiit Simon in Galilaeam, et commisit praelia multa cum gentibus: et contritae sunt gentes a facie ejus, et persecutus est eos usque ad portam
 Ptolemaidis: et ceciderunt de gentibus fere tria millia virorum, et accepit spolia eorum,
@@ -3469,7 +3468,7 @@ Et occurrerunt eis Nabuthaei, et susceperunt eos pacifice, et narraverunt eis om
 Et quia multi ex eis comprehensi sunt in Barasa, et Bosor, et in Alimis, et in Casphor, et Mageth, et Carnaim: hae omnes civitates munitae et magnae.
 
 
-[0478D] {#pl.29.0478d}
+[478D] {#pl.29.478d}
 Sed et in caeteris civitatibus Galaaditidis tenentur comprehensi, et in crastinum constituerunt admovere exercitum civitatibus his, et comprehendere, et tollere eos in una die.
 Et convertit Judas, et exercitus ejus, viam in desertum Bosor repente, et occupavit civitatem: et occidit omnem masculum in ore gladii, et accepit omnia spolia eorum, et succendit eam igni.
 Et surrexerunt inde nocte, et ibant usque ad munitionem.
@@ -3478,7 +3477,7 @@ Et vidit Judas quia coepit bellum, et clamor belli ascendit ad coelum sicut tuba
 Et dixit exercitui suo: Pugnate hodie pro fratribus vestris.
 
 
-[0479A] {#pl.29.0479a}
+[479A] {#pl.29.479a}
 Et venit tribus ordinibus post eos, et exclamaverunt tubis, et clamaverunt in oratione.
 Et cognoverunt castra Timothei, quia Machabaeus est, et refugerunt a facie ejus: et percusserunt eos plaga magna, et ceciderunt ex iis in die illa fere octo millia virorum.
 Et divertit Judas in Maspha, et expugnavit, et cepit eam: et occidit omnem masculum ejus, et sumpsit spolia ejus, et succendit eam igni.
@@ -3488,7 +3487,7 @@ Et misit Judas speculari exercitum: et renuntiaverunt ei dicentes: quia convener
 Et Arabas conduxerunt in auxilium sibi, et castra posuerunt trans torrentem, parati ad te venire in praelium. Et abiit Judas obviam illis.
 
 
-[0479B] {#pl.29.0479b}
+[479B] {#pl.29.479b}
 Et ait Timotheus principibus exercitus sui: Cum appropinquaverit Judas, et exercitus ejus ad torrentem aquae: si transierit ad nos prior, non poterimus sustinere eum: quia potens poterit adversum nos.
 Si vero timuerit transire, et posuerit castra extra flumen, transfretemus ad eos: et poterimus adversus illum.
 Ut autem appropinquavit Judas ad torrentem aquae, statuit scribas populi secus torrentem, et mandavit eis, dicens: Neminem hominum reliqueritis: sed veniant omnes in praelium.
@@ -3496,7 +3495,7 @@ Et transfretavit ad illos prior, et omnis populus post eum, et contritae sunt om
 Et occupavit ipsam civitatem, et fanum succendit igni cum omnibus qui erant in ipso: et oppressa est Carnaim, et non potuit sustinere contra faciem Judae.
 
 
-[0479C] {#pl.29.0479c}
+[479C] {#pl.29.479c}
 Et congregavit Judas universos Israelitas, qui erant in Galaaditide, a minimo usque ad maximum, et uxores eorum, et natos, et exercitum magnum valde, ut venirent in terram Juda.
 Et venerunt usque Ephron: et haec civitas magna in ingressu posita, munita valde, et non erat declinare ab ea dextera vel sinistra, sed per mediam iter erat.
 Et incluserunt se, qui erant in civitate, et obstruxerunt portas lapidibus: et misit ad eos Judas verbis pacificis,
@@ -3505,7 +3504,7 @@ Et praecepit Judas praedicare in castris, ut applicarent unusquisque in quo erat
 Et applicuerunt se viri virtutis: et oppugnavit civitatem illam tota die, et tota nocte, et tradita est civitas in manu ejus:
 
 
-[0479D] {#pl.29.0479d}
+[479D] {#pl.29.479d}
 Et peremerunt omnem masculum in ore gladii, et eradicavit eam, et accepit spolia ejus, et transivit per totam civitatem super interfectos.
 Et transgressi sunt Jordanem in campo magno, contra faciem Bethsan.
 Et erat Judas congregans extremos, et exhortabatur populum per totam viam, donec venirent in terram Juda:
@@ -3515,7 +3514,7 @@ Audivit Josephus Zachariae filius, et Azarias principes [Al. princeps] virtutis,
 Et dixit: Faciamus et ipsi nobis nomen, et eamus pugnare adversus gentes quae in circuitu nostro sunt.
 
 
-[0480A] {#pl.29.0480a}
+[480A] {#pl.29.480a}
 Et praecepit his qui erant in exercitu suo, et abierunt Jamniam.
 Et exivit Gorgias de civitate, et viri ejus obviam illis in pugnam.
 Et fugati sunt Josephus et Azarias usque in [Al. ad] fines Judaeae: et ceciderunt illo die de populo Israel ad duo millia viri, et facta est fuga magna in populo:
@@ -3526,7 +3525,7 @@ Et convenerunt ad eos fausta acclamantes.
 Et exivit Judas, et fratres ejus, et expugnabant filios Esau in terra quae ad Austrum est, et percussit Chebron et filias ejus: et muros ejus, et turres succendit igni in circuitu.
 
 
-[0480B] {#pl.29.0480b}
+[480B] {#pl.29.480b}
 Et movit castra, ut iret in terram alienigenarum, et perambulabat Samariam.
 In die illa ceciderunt sacerdotes in bello, dum volunt fortiter facere, dum sine consilio exeunt in praelium.
 Et declinavit Judas in Azotum in terram alienigenarum, et diruit aras eorum, et sculptilia deorum ipsorum succendit igni: et cepit spolia civitatum, et reversus est in terram Juda.
@@ -3537,7 +3536,7 @@ Et rex Antiochus perambulabat superiores regiones, et audivit esse civitatem Ely
 Templumque in ea locuples valde: et illic velamina aurea, et loricae, et scuta, quae reliquit Alexander Philippi rex Macedo, qui regnavit primus in Graecia.
 
 
-[0480C] {#pl.29.0480c}
+[480C] {#pl.29.480c}
 Et venit, et quaerebat capere civitatem, et depraedari eam: et non potuit, quoniam innotuit sermo his qui erant in civitate:
 Et insurrexerunt in praelium, et fugit inde, et abiit cum tristitia magna, et reversus est in Babyloniam.
 Et venit qui nuntiaret ei in Perside, quia fugata sunt castra quae erant in terra Juda:
@@ -3546,7 +3545,7 @@ Et quia diruerunt abominationem, quam aedificaverat super altare quod erat in Je
 Et factum est, ut audivit rex sermones istos, expavit, et commotus est valde: et decidit in lectum, et incidit in languorem prae tristitia, quia non factum est ei sicut cogitabat.
 
 
-[0480D] {#pl.29.0480d}
+[480D] {#pl.29.480d}
 Et erat illic per dies multos: quia renovata est in eo tristitia magna, et arbitratus est se mori.
 Et vocavit omnes amicos suos, et dixit illis: Recessit somnus ab oculis meis, et concidi, et corrui corde prae sollicitudine:
 Et dixi in corde meo: In quantam tribulationem deveni, et in quos fluctus tristitiae, in qua nunc sum: qui jucundus eram, et dilectus in potestate mea!
@@ -3556,7 +3555,7 @@ Et vocavit Philippum, unum de amicis suis, et praeposuit eum super universum reg
 Et dedit ei diadema, et stolam suam, et annulum, ut adduceret Antiochum filium suum, et nutriret eum, et regnaret.
 
 
-[0481A] {#pl.29.0481a}
+[481A] {#pl.29.481a}
 Et mortuus est illic Antiochus rex, anno centesimo quadragesimo nono.
 Et cognovit Lysias, quoniam mortuus est rex, et constituit regnare Antiochum filium ejus, quem nutrivit adolescentem: et vocavit nomen ejus Eupatorem [Al. Eupator ].
 Et hi, qui erant in arce, concluserant Israel in circuitu sanctorum: et quaerebant eis mala semper, et firmamentum gentium.
@@ -3566,7 +3565,7 @@ Et exierunt quidam ex eis, qui obsidebantur: et adjunxerunt se illis aliqui impi
 Et abierunt ad regem, et dixerunt: Quousque non facis judicium, et vindicas fratres nostros?
 
 
-[0481B] {#pl.29.0481b}
+[481B] {#pl.29.481b}
 Nos decrevimus servire patri tuo, et ambulare in praeceptis ejus, et obsequi edictis ejus:
 Et filii populi nostri propter hoc alienabant se a nobis: et quicumque inveniebantur ex nobis, interficiebantur, et haereditates nostrae diripiebantur.
 Et non ad nos tantum extenderunt manum, sed et in omnes fines nostros.
@@ -3578,7 +3577,7 @@ Et erat numerus exercitus ejus, centum millia peditum, et viginti millia equitum
 Et venerunt per Idumaeam, et applicuerunt ad Bethsuram, et pugnaverunt dies multos, et fecerunt machinas, et exierunt, et succenderunt eas igni, et pugnaverunt viriliter.
 
 
-[0481C] {#pl.29.0481c}
+[481C] {#pl.29.481c}
 Et recessit Judas ab arce, et movit castra ad Bethzacharam contra castra regis.
 Et surrexit rex ante lucem, et concitavit exercitus in impetum contra viam Bethzacharam: et comparaverunt se exercitus in praelium, et tubis cecinerunt:
 Et elephantis ostenderunt sanguinem uvae et mori, ad acuendos eos in praelium:
@@ -3587,7 +3586,7 @@ Hi ante tempus ubicumque erat bestia, ibi erant: et quocumque ibat, ibant, et no
 Sed et turres ligneae super eos firmae, protegentes super singulas bestias: et super eas machinae: et super singulas viri virtutis triginta duo, qui pugnabant desuper, et Indus magister bestiae.
 
 
-[0481D] {#pl.29.0481d}
+[481D] {#pl.29.481d}
 Et residuum equitatum hinc et inde statuit in duas partes, turbis exercitum commovere, et perurgere constipatos in legionibus ejus.
 Et ut refulsit sol in clypeos aureos et aereos, resplenduerunt montes ab eis, et resplenduerunt sicut lampades ignis.
 Et distincta est pars exercitus regis per montes excelsos, et alia per loca humilia, et ibant caute et ordinate.
@@ -3597,7 +3596,7 @@ Et vidit Eleazar filius Saura unam de bestiis loricatam loricis regis: et erat e
 Et dedit se, ut liberaret populum suum, et acquireret sibi nomen aeternum.
 
 
-[0482A] {#pl.29.0482a}
+[482A] {#pl.29.482a}
 Et cucurrit ad eam audacter in medio legionis interficiens a dextris, et a sinistris, et cadebant ab eo huc atque illuc.
 Et ivit sub pedes elephantis, et supposuit se ei, et occidit eum, et cecidit in terram super ipsum, et mortuus est illic.
 Et videntes virtutem regis, et impetum exercitus ejus, diverterunt se ab eis.
@@ -3607,7 +3606,7 @@ Et comprehendit rex Bethsuram: et constituit illic custodiam servare eam.
 Et convertit castra ad locum sanctificationis dies multos: et statuit illic balistas, et machinas, et ignis jacula, et tormenta ad lapides jactandos, et spicula, et scorpios ad mittendas sagittas, et fundibula.
 
 
-[0482B] {#pl.29.0482b}
+[482B] {#pl.29.482b}
 Fecerunt autem et ipsi machinas adversus machinas eorum, et pugnaverunt dies multos.
 Escae autem non erant in civitate, eo quod septimus annus esset: et qui remanserant in Judaea de gentibus, consumpserant reliquias eorum, quae repositae fuerant.
 Et remanserunt in sanctis viri pauci, quoniam obtinuerat eos fames: et dispersi sunt unusquisque in locum suum.
@@ -3616,7 +3615,7 @@ Reversus esset a Perside, et Media, et exercitus, qui abierat cum ipso, et quia 
 Festinavit ire, et dicere ad regem, et duces exercitus: Deficimus quotidie, et esca nobis modica est, et locus, quem obsidemus, est munitus, et incumbit nobis ordinare de regno.
 
 
-[0482C] {#pl.29.0482c}
+[482C] {#pl.29.482c}
 Nunc itaque demus dextras hominibus istis, et faciamus cum illis pacem, et cum omni gente eorum:
 Et constituamus illis, ut ambulent in legitimis suis sicut prius: propter legitima enim ipsorum, quae despeximus, irati sunt, et fecerunt omnia haec.
 Et placuit sermo in conspectu regis et principum: et misit ad eos pacem facere: et receperunt illam.
@@ -3629,7 +3628,7 @@ CAPUT VII.
 Anno centesimo quinquagesimo primo exiit Demetrius Seleuci filius ab urbe Roma, et ascendit cum paucis viris in civitatem maritimam, et regnavit illic.
 
 
-[0482D] {#pl.29.0482d}
+[482D] {#pl.29.482d}
 Et factum est, ut ingressus est domum regni patrum suorum, comprehendit exercitus Antiochum, et Lysiam, ut adducerent eos ad eum.
 Et res ei innotuit, et ait: Nolite mihi ostendere faciem eorum.
 Et occidit eos exercitus. Et sedit Demetrius super sedem regni sui:
@@ -3639,7 +3638,7 @@ Nunc ergo mitte virum, cui credis, ut eat, et videat exterminium omne, quod feci
 Et elegit rex ex amicis suis Bacchidem, qui dominabatur trans flumen magnum in regno, et fidelem regi: et misit eum,
 
 
-[0483A] {#pl.29.0483a}
+[483A] {#pl.29.483a}
 Ut videret exterminium, quod fecit Judas; sed et Alcimum impium constituit in sacerdotium, et mandavit ei facere ultionem in filios Israel.
 Et surrexerunt, et venerunt cum exercitu magno in terram Juda: et miserunt nuntios, et locuti sunt ad Judam et ad fratres ejus verbis pacificis in dolo.
 Et non intenderunt sermonibus eorum: viderunt enim quia venerunt cum exercitu magno.
@@ -3650,7 +3649,7 @@ Et locutus est cum eis verba pacifica: et juravit illis, dicens: Non inferemus v
 Et crediderunt ei. Et comprehendit ex eis sexaginta viros, et occidit eos in una die, secundum verbum quod scriptum est:
 
 
-[0483B] {#pl.29.0483b}
+[483B] {#pl.29.483b}
 Carnes sanctorum tuorum, et sanguinem ipsorum effuderunt in circuitu Jerusalem, et non erat qui sepeliret.
 Et incubuit timor, et tremor in omnem populum, quia dixerunt: Non est veritas et judicium in eis: transgressi sunt enim constitutum, et jusjurandum, quod juraverunt.
 Et movit Bacchides castra ab Jerusalem, et applicuit in Bethzecha: et misit, et comprehendit multos ex eis qui a se effugerant, et quosdam de populo mactavit, et in puteum magnum projecit.
@@ -3659,7 +3658,7 @@ Et satis agebat Alcimus pro principatu sacerdotii sui.
 Et convenerunt ad eum omnes qui perturbabant populum suum, et obtinuerunt terram Judam, et fecerunt plagam magnam in Israel.
 
 
-[0483C] {#pl.29.0483c}
+[483C] {#pl.29.483c}
 Et vidit Judas omnia mala quae fecit Alcimus, et qui cum eo erant, filiis [Al. filii] Israel, multo plus quam gentes.
 Et exiit in omnes fines Judaeae in circuitu, et fecit vindictam in viros desertores, et cessaverunt ultra exire in regionem.
 Vidit autem Alcimus quod praevaluit Judas, et qui cum eo erant: et cognovit quia non potest sustinere eos, et regressus est ad regem, et accusavit eos multis criminibus.
@@ -3669,7 +3668,7 @@ Non sit pugna inter me et vos: veniam cum viris paucis, ut videam facies vestras
 Et venit ad Judam, et salutaverunt se invicem pacifice: et hostes parati erant rapere Judam.
 
 
-[0483D] {#pl.29.0483d}
+[483D] {#pl.29.483d}
 Et innotuit sermo Judae, quoniam cum dolo venerant ad eum: et conterritus est ab eo, et amplius noluit videre faciem ejus.
 Et cognovit Nicanor quoniam denudatum est consilium ejus: et exivit obviam Judae in pugnam juxta Capharsalama.
 Et ceciderunt de Nicanoris exercitu fere quinque millia viri, et fugerunt in civitatem David.
@@ -3678,7 +3677,7 @@ Et irridens sprevit eos, et polluit: et locutus est superbe.
 Et juravit cum ira, dicens: Nisi traditus fuerit Judas et exercitus ejus in manus meas, continuo cum regressus fuero in pace, succendam domum istam. Et exiit cum ira magna.
 
 
-[0484A] {#pl.29.0484a}
+[484A] {#pl.29.484a}
 Et intraverunt sacerdotes, et steterunt ante faciem altaris et templi: et flentes dixerunt:
 Tu, Domine, elegisti domum istam ad invocandum nomen tuum in ea, ut esset domus orationis et obsecrationis populo tuo.
 Fac vindictam in homine isto, et exercitu ejus, et cadant in gladio: memento blasphemias eorum, et ne dederis eis ut permaneant.
@@ -3689,7 +3688,7 @@ Sic contere exercitum istum in conspectu nostro hodie: et sciant caeteri quia ma
 Et commiserunt exercitus praelium tertia decima die mensis Adar: et contrita sunt castra Nicanoris, et cecidit ipse primus in praelio.
 
 
-[0484B] {#pl.29.0484b}
+[484B] {#pl.29.484b}
 Ut autem vidit exercitus ejus quia cecidisset Nicanor, projecerunt arma sua et fugerunt:
 Et persecuti sunt eos viam unius diei ab Adazer usquequo veniatur in Gazara, et tubis cecinerunt post eos cum significationibus.
 Et exierunt de omnibus castellis Judaeae in circuitu, et ventilabant eos cornibus et convertebantur iterum ad eos, et ceciderunt omnes gladio, et non est relictus ex eis nec unus.
@@ -3698,7 +3697,7 @@ Et laetatus est populus valde, et egerunt diem illam in laetitia magna.
 Et constituit agi omnibus annis diem istam tertia decima die mensis Adar.
 
 
-[0484C] {#pl.29.0484c}
+[484C] {#pl.29.484c}
 Et siluit terra Juda dies paucos.
 
 ### CAPUT VIII.
@@ -3710,7 +3709,7 @@ Locaque quae longe erant valde ab eis, et reges qui supervenerant eis ab extremi
 Et Philippum et Persen Cethaeorum regem, et caeteros qui adversum eos arma tulerant, contriverunt in bello, et obtinuerunt eos.
 
 
-[0484D] {#pl.29.0484d}
+[484D] {#pl.29.484d}
 Et Antiochum magnum regem Asiae, qui eis pugnam intulerat, habens centum viginti elephantos, et equitatum, et currus, et exercitum magnum valde, contritum ab eis.
 Et quia ceperunt eum vivum, et statuerunt ei ut daret ipse, et qui regnarent post ipsum, tributum magnum, et daret obsides, et constitutum,
 Et regionem Indorum, et Medos, et Lydos, de optimis regionibus eorum, et acceptas eas ab eis, dederunt Eumeni regi:
@@ -3718,7 +3717,7 @@ Et quia qui erant apud Helledam, voluerunt ire, et tollere eos: et innotnit serm
 Et miserunt ad eos ducem unum: et pugnaverunt contra illos, et ceciderunt ex eis multi, et captivas duxerunt uxores eorum et filios, et diripuerunt eos, et terram eorum possederunt, et destruxerunt muros eorum, et in servitutem illos redegerunt usque in hunc diem:
 
 
-[0485A] {#pl.29.0485a}
+[485A] {#pl.29.485a}
 Et residua regna, et insulas, quae aliquando restiterant illis, exterminaverunt, et in potestatem redegerunt.
 Cum amicis autem suis, et qui in ipsis requiem habebant, conservaverunt [Al. et conservarunt] amicitiam, et obtinuerunt regna, quae erant proxima et quae erant longe: quia quicumque audiebant nomen eorum, timebant eos:
 Quibus vero vellent auxilio esse ut regnarent, regnabant: quos autem vellent, regno deturbabant: et exaltati sunt.
@@ -3727,7 +3726,7 @@ Et quia curiam fecerunt sibi, et quotidie consulebant trecentos viginti, consili
 Et committunt uni homini magistratum suum per singulos annos, dominari universae terrae suae, et omnes obediunt uni, et non est invidia, neque zelus inter eos.
 
 
-[0485B] {#pl.29.0485b}
+[485B] {#pl.29.485b}
 Et elegit Judas Eupolemum, filium Joannis, filii Jacob, et Jasonem, filium Eleazari, et misit eos Romam constituere cum illis amicitiam et societatem.
 Et ut auferrent ab eis jugum Graecorum, quia viderunt quod in servitutem premerent regnum Israel.
 Et abierunt Romam viam multam valde, et introierunt curiam, et dixerunt:
@@ -3738,7 +3737,7 @@ BENE SIT ROMANIS, et genti Judaeorum in mari, et in terra in aeternum: gladiusqu
 Quod si institerit bellum Romanis prius, aut omnibus sociis eorum in omni dominatione eorum:
 
 
-[0485C] {#pl.29.0485c}
+[485C] {#pl.29.485c}
 Auxilium feret gens Judaeorum, prout tempus dictaverit, corde pleno:
 Et praeliantibus non dabunt, neque subministrabunt triticum, arma, pecuniam, naves, sicut placuit Romanis: et custodient mandata eorum, nihil ab eis accipientes.
 Similiter autem et si genti Judaeorum prius acciderit bellum, adjuvabunt Romani ex animo, prout eis tempus permiserit:
@@ -3748,7 +3747,7 @@ Quod si post haec verba hi aut illi addere, aut demere ad haec aliquid voluerint
 Sed et de malis quae Demetrius rex fecit in eos, scripsimus ei, dicentes: Quare gravasti jugum tuum super amicos nostros et socios Judaeos?
 
 
-[0485D] {#pl.29.0485d}
+[485D] {#pl.29.485d}
 Si ergo iterum adierint nos adversum te, faciemus illis judicium, et pugnabimus tecum mari terraque.
 
 ### CAPUT IX.
@@ -3760,7 +3759,7 @@ Et surrexerunt, et abierunt in Beream viginti millia virorum, et duo millia equi
 Et Judas posuerat castra in Laisa, et tria millia viri electi cum eo:
 
 
-[0486A] {#pl.29.0486a}
+[486A] {#pl.29.486a}
 Et viderunt multitudinem exercitus, quia multi sunt, et timuerunt valde: et multi subtraxerunt se de castris, et non remanserunt ex eis nisi octingenti viri.
 Et vidit Judas quod defluxit exercitus suus, et bellum perurgebat eum, et confractus est corde: quia non habebat tempus congregandi eos, et dissolutus est.
 Et dixit his qui residui erant: Surgamus, et camus ad adversarios nostros, si poterimus pugnare adversus eos.
@@ -3769,7 +3768,7 @@ Et ait Judas: Absit istam rem facere ut fugiamus ab eis: et si appropiavit tempu
 Et movit exercitus de castris, et steterunt illis obviam: et divisi sunt equites in duas partes, et fundibularii, et sagittarii praeibant exercitum, et primi certaminis omnes potentes.
 
 
-[0486B] {#pl.29.0486b}
+[486B] {#pl.29.486b}
 Bacchides autem erat in dextro cornu, et proximavit legio ex duabus partibus, et clamabant tubis:
 Exclamaverunt autem et hi, qui erant ex parte Judae, etiam ipsi, et commota est terra a voce exercituum: et commissum est praelium a mane usque ad vesperam.
 Et vidit Judas, quod firmior est pars exercitus Bacchidis in dextris, et convenerunt cum ipso omnes constantes corde:
@@ -3779,7 +3778,7 @@ Et ingravatum est praelium, et ceciderunt [Al. occiderunt] vulnerati multi ex hi
 Et Judas cecidit, et caeteri fugerunt.
 
 
-[0486C] {#pl.29.0486c}
+[486C] {#pl.29.486c}
 Et Jonathas, et Simon tulerunt Judam fratrem suum, et sepelierunt eum in sepulcro patrum suorum in civitate Modin.
 Et fleverunt eum omnis populus Israel planctu magno, et lugebant dies multos,
 Et dixerunt: Quomodo cecidit potens, qui salvum faciebat populum Israel?
@@ -3790,7 +3789,7 @@ Et elegit Bacchides viros impios, et constituit eos dominos regionis:
 Et exquirebant, et perscrutabantur amicos Judae, et adducebant eos ad Bacchidem, et vindicabat in illos, et illudebat.
 
 
-[0486D] {#pl.29.0486d}
+[486D] {#pl.29.486d}
 Et facta est tribulatio magna in Israel, qualis non fuit ex die qua non est visus propheta in Israel.
 Et congregati sunt omnes amici Judae, et dixerunt Jonathae:
 Ex quo frater tuus Judas defunctus est, vir similis ei non est, qui exeat contra inimicos nostros, Bacchidem, et eos qui inimici sunt gentis nostrae.
@@ -3802,7 +3801,7 @@ Et cognovit Bacchides, et die sabbatorum venit ipse et omnis exercitus ejus tran
 Et Jonathas misit fratrem suum ducem populi, et rogavit Nabuthaeos amicos suos, ut commodarent illis apparatum suum, qui erat copiosus.
 
 
-[0487A] {#pl.29.0487a}
+[487A] {#pl.29.487a}
 Et exierunt filii Jambri ex Madaba, et comprehenderunt Joannem, et omnia, quae habebat, et abierunt habentes ea.
 Post haec verba, renuntiatum est Jonathae, et Simoni fratri ejus, quia filii Jambri faciunt nuptias magnas, et ducunt sponsam ex Madaba filiam unius de magnis principibus Chanaan cum ambitione magna.
 Et recordati sunt sanguinis Joannis fratris sui: et ascenderunt, et absconderunt se sub tegumento montis.
@@ -3811,7 +3810,7 @@ Et surrexerunt ad eos ex insidiis, et occiderunt eos, et ceciderunt vulnerati mu
 Et conversae sunt nuptiae in luctum, et vox musicorum ipsorum in lamentum.
 
 
-[0487B] {#pl.29.0487b}
+[487B] {#pl.29.487b}
 Et vindicaverunt vindictam sanguinis fratris sui: et reversi sunt ad ripam Jordanis.
 Et audivit Bacchides, et venit die sabbatorum usque ad oram Jordanis in virtute magna.
 Et dixit ad suos Jonathas: Surgamus, et pugnemus contra inimicos nostros: non est enim hodie sicut heri, et nudiustertius.
@@ -3823,7 +3822,7 @@ Et ceciderunt de parte Bacchidis die illa mille viri. Et reversi sunt in Jerusal
 Et aedificaverunt civitates munitas in Judaea, munitionem, quae erat in Jericho, et in Ammaum, et in Bethoron, et in Bethel, et Thamnata, et Phara, et Thopo muris excelsis, et portis, et seris.
 
 
-[0487C] {#pl.29.0487c}
+[487C] {#pl.29.487c}
 Et posuit custodiam in eis, ut inimicitias exercerent in Israel.
 Et munivit civitatem Bethsuram, et Gazaram, et arcem, et posuit in eis auxilia, et apparatum escarum.
 Et accepit filios principum regionis obsides, et posuit eos in arce in Jerusalem in custodiam.
@@ -3833,7 +3832,7 @@ Et mortuus est Alcimus in tempore illo cum tormento magno.
 Et vidit Bacchides quoniam mortuus est Alcimus: et reversus est ad regem, et siluit terra annis duobus.
 
 
-[0487D] {#pl.29.0487d}
+[487D] {#pl.29.487d}
 Et cogitaverunt omnes iniqui dicentes: Ecce Jonathas, et qui cum eo sunt, in silentio habitant confidenter: nunc ergo adducamus Bacchidem, et comprehendet eos omnes una nocte.
 Et abierunt, et consilium ei dederunt.
 Et surrexit, ut veniret cum exercitu multo: et misit occulte epistolas sociis suis, qui erant in Judaea, ut comprehenderent Jonathan, et eos qui cum eo erant: sed non potuerunt, quia innotuit eis consilium eorum.
@@ -3843,7 +3842,7 @@ Et cognovit Bacchides, et congregavit universam multitudinem suam: et his, qui d
 Et venit, et castra posuit desuper Bethbessen: et oppugnavit eam dies multos, et fecit machinas.
 
 
-[0488A] {#pl.29.0488a}
+[488A] {#pl.29.488a}
 Et reliquit Jonathas Simonem fratrem suum in civitate, et exiit in regionem, et venit cum numero,
 Et percussit Odaren, et fratres ejus, et filios Phaseron in tabernaculis ipsorum: et coepit caedere, et crescere in virtutibus.
 Simon vero, et qui cum ipso erant, exierunt de civitate, et succenderunt machinas:
@@ -3853,7 +3852,7 @@ Et cognovit Jonathas: et misit ad eum legatos componere pacem cum ipso, et redde
 Et libenter accepit, et fecit secundum verba ejus, et juravit se nihil facturum ei mali omnibus diebus vitae ejus.
 
 
-[0488B] {#pl.29.0488b}
+[488B] {#pl.29.488b}
 Et reddidit ei captivitatem, quam prius erat praedatus de terra Juda: et conversus abiit in terram suam, et non apposuit amplius venire in fines ejus.
 Et cessavit gladius ex Israel: et habitavit Jonathas in Machmas, et coepit Jonathas ibi judicare populum, et exterminavit impios ex Israel.
 
@@ -3866,7 +3865,7 @@ Dixit enim: Anticipemus facere pacem cum eo, priusquam faciat cum Alexandro adve
 Recordabitur enim omnium malorum, quae fecimus in eum, et in fratrem ejus, et in gentem ejus.
 
 
-[0488C] {#pl.29.0488c}
+[488C] {#pl.29.488c}
 Et dedit ei potestatem congregandi exercitum, et fabricare arma, et esse ipsum socium ejus: et obsides, qui erant in arce, jussit tradi ei.
 Et venit Jonathas in Jerusalem: et legit epistolas in auditu omnis populi, et eorum qui in arce erant.
 Et timuerunt timore magno, quoniam audierunt quod dedit ei rex potestatem congregandi exercitum.
@@ -3878,7 +3877,7 @@ Et reliquit unusquisque locum suum, et abiit in terram suam.
 Tantum in Bethsura remanserunt aliqui ex his qui reliquerant legem et praecepta Dei: erat enim haec eis ad refugium.
 
 
-[0488D] {#pl.29.0488d}
+[488D] {#pl.29.488d}
 Et audivit Alexander rex promissa quae promisit Demetrius Jonathae: et narraverunt ei praelia, et virtutes, quas ipse fecit, et fratres ejus, et labores quos laboraverunt.
 Et ait: Numquid inveniemus aliquem virum talem? et nunc faciemus eum amicum et socium nostrum.
 Et scripsit epistolam, et misit ei secundum haec verba, dicens:
@@ -3888,7 +3887,7 @@ Et nunc constituimus te hodie summum sacerdotem gentis tuae, et ut amicus voceri
 Et induit se Jonathas stola sancta septimo mense, anno centisimo sexagesimo in die solemni Scenopegiae: et congregavit exercitum, et fecit arma copiosa.
 
 
-[0489A] {#pl.29.0489a}
+[489A] {#pl.29.489a}
 Et audivit Demetrius verba ista, et contristatus est nimis, et ait:
 Quid hoc fecimus, quod praeoccupavit nos Alexander apprehendere amicitiam Judaeorum ad munimen sui?
 Scribam et ego illis verba deprecatoria, et dignitates, et dona: ut sint mecum in adjutorium.
@@ -3899,7 +3898,7 @@ Et remittemus vobis praestationes multas, et dabimus vobis donationes.
 Et nunc absolvo vos, et omnes Judaeos a tributis, et pretia salis indulgeo, et coronas remitto, et tertias seminis:
 
 
-[0489B] {#pl.29.0489b}
+[489B] {#pl.29.489b}
 Et dimidiam partem fructus ligni, quod est portioris meae, relinquo vobis ex hodierno die, et deinceps, ne accipiatur a terra Juda, et a tribus civitatibus, quae additae sunt illi ex Samaria, et Galilaea ex hodierna die et in totum tempus.
 Et Jerusalem sit sancta, et libera cum finibus suis: et decimae, et tributa ipsius sint.
 Remitto etiam potestatem arcis, quae est in Jerusalem: et do eam summo sacerdoti, ut constituat in ea viros quoscumque ipse elegerit, qui custodiant eam.
@@ -3908,7 +3907,7 @@ Et omnes dies solemnes, et sabbata, et neomeniae, et dies decreti, et tres dies 
 Et nemo habebit potestatem agere aliquid, et movere negotia adversus aliquem illorum in omni causa.
 
 
-[0489C] {#pl.29.0489c}
+[489C] {#pl.29.489c}
 Et ascribantur ex Judaeis in exercitu regis ad triginta millia virorum, et dabuntur illis copiae, ut oportet omnibus exercitibus regis, et ex eis ordinabuntur qui sint in munitionibus regis magni:
 Et ex his constituentur super negotia regni, quae aguntur ex fide, et principes sint ex eis, et ambulent in legibus suis, sicut praecepit rex in terra Juda.
 Et tres civitates, quae additae sunt Judaeae ex regione Samariae, cum Judaea reputentur: ut sint sub uno, et non obediant alienae potestati, nisi summi sacerdotis.
@@ -3917,7 +3916,7 @@ Et ego do singulis annis quindecim millia siclorum argenti de rationibus regis, 
 Et omne, quod reliquum fuerit, quod non reddiderant qui super negotia erant annis in [Al. tac. in] prioribus, ex hoc dabunt in opera domus.
 
 
-[0489D] {#pl.29.0489d}
+[489D] {#pl.29.489d}
 Et super haec quinque millia siclorum argenti, quae accipiebant de sanctorum ratione per singulos annos: et haec ad sacerdotes pertineant, qui ministerio funguntur.
 Et quicumque confugerint in templum, quod est Jerosolymis, et in omnibus finibus ejus, obnoxii regi in omni negotio dimittantur, et universa, quae sunt eis in regno meo, libera habeant.
 Et ad aedificanda, vel restauranda opera sanctorum, sumptus dabuntur de ratione regis:
@@ -3926,7 +3925,7 @@ Ut audivit autem Jonathas, et populus sermones istos, non crediderunt eis, nec r
 Et complacuit eis in Alexandrum, quia ipse fuerat eis princeps sermonum pacis, et ipsi auxilium ferebant omnibus diebus.
 
 
-[0490A] {#pl.29.0490a}
+[490A] {#pl.29.490a}
 Et congregavit rex Alexander exercitum magnum, et admovit castra contra Demetrium.
 Et commiserunt praelium duo reges, et fugit exercitus Demetrii, et insecutus est eum Alexander, et incubuit super eos.
 Et invaluit praelium nimis, donec occidit sol: et cecidit Demetrius in die illa.
@@ -3937,7 +3936,7 @@ Et nunc statuamus ad invicem amicitiam: et da mihi filiam tuam uxorem, et ego er
 Et respondit rex Ptolemaeus dicens: Felix dies, in qua reversus es ad terram patrum tuorum, et sedisti in sede regni eorum.
 
 
-[0490B] {#pl.29.0490b}
+[490B] {#pl.29.490b}
 Et nunc faciam tibi quod scripsisti: sed occurre mihi Ptolemaidam, ut videamus invicem nos, et spondeam tibi sicut dixisti.
 Et exivit Ptolemaeus de Aegypto, ipse et Cleopatra filia ejus, et venit Ptolemaidam anno centesimo sexagesimo secundo.
 Et occurrit ei Alexander rex, et dedit ei Cleopatram filiam suam, et fecit nuptias ejus Ptolemaidae, sicut reges, in magna gloria.
@@ -3946,7 +3945,7 @@ Et abiit cum gloria Ptolemaidam, et occurrit ibi duobus regibus, et dedit illis 
 Et convenerunt adversus eum viri pestilentes ex Israel, viri iniqui interpellantes adversus eum: et non intendit ad eos rex.
 
 
-[0490C] {#pl.29.0490c}
+[490C] {#pl.29.490c}
 Et jussit spoliari Jonatham vestibus suis, et indui eum purpura: et ita fecerunt. Et collocavit eum rex sedere secum.
 Dixitque principibus suis: Exite cum eo medium civitatis, et praedicate, ut nemo adversus eum interpellet de ullo negotio, nec quisquam ei molestus sit de ulla ratione.
 Et factum est, ut viderunt qui interpellabant gloriam ejus, quae praedicabatur, et opertum eum purpura, fugerunt omnes:
@@ -3956,7 +3955,7 @@ In anno centesimo sexagesimo quinto venit Demetrius filius Demetrii a Creta in t
 Et audivit Alexander rex, et contristatus est valde, et reversus est Antiochiam.
 
 
-[0490D] {#pl.29.0490d}
+[490D] {#pl.29.490d}
 Et constituit Demetrius rex Apollonium ducem, qui praeerat Coelesyriae: et congregavit exercitum magnum, et accessit ad Jamniam: et misit ad Jonathan summum sacerdotem.
 Dicens: Tu solus resistis nobis: ego autem factus sum in derisum, et in opprobrium, propterea quia tu potestatem adversum nos exerces in montibus:
 Nunc ergo si confidis in virtutibus tuis, descende ad nos in campum, comparemus illic invicem: quia mecum est virtus bellorum.
@@ -3965,7 +3964,7 @@ Et nunc quomodo poteris sustinere equitatum et exercitum tantum in campo, ubi no
 Ut audivit autem Jonathas sermones Apollonii, motus est animo: et elegit decem millia virorum, et exiit ab Jerusalem, et occurrit ei Simon frater ejus in adjutorium:
 
 
-[0491A] {#pl.29.0491a}
+[491A] {#pl.29.491a}
 Et applicuerunt castra in Joppen, et exclusit eum a civitate (quia custodia Apollonii Joppe erat), et oppugnavit eam.
 Et exterriti qui erant in civitate, aperuerunt ei, et obtinuit Jonathas Joppen.
 Et audivit Apollonius, et admovit tria millia equitum, et exercitum multum.
@@ -3975,7 +3974,7 @@ Et cognovit Jonathas quoniam insidiae sunt post se, et circuierunt castra ejus, 
 Populus autem stabat, sicut praeceperat Jonathas: et laboraverunt equi eorum.
 
 
-[0491B] {#pl.29.0491b}
+[491B] {#pl.29.491b}
 Et ejecit Simon exercitum suum, et commisit contra legionem: equites enim fatigati erant: et contriti sunt ab eo, et fugerunt.
 Et qui dispersi sunt per campum, fugerunt in Azotum, et intraverunt in Bethdagon idolum suum, ut ibi se liberarent.
 Et succendit Jonathas Azotum, et civitates, quae erant in circuitu ejus, et accepit spolia eorum, et templum Dagon: et omnes, qui fugerunt in illud, succendit igni.
@@ -3985,7 +3984,7 @@ Et reversus est Jonathas in Jerusalem cum suis, habentibus spolia multa.
 Et factum est, ut audivit Alexander rex sermones istos, addidit adhuc glorificare Jonatham.
 
 
-[0491C] {#pl.29.0491c}
+[491C] {#pl.29.491c}
 Et misit ei fibulam auream, sicut consuetudo est dari cognatis regum. Et dedit ei Accaron, et omnes fines ejus in possessionem.
 
 ### CAPUT XI.
@@ -3997,7 +3996,7 @@ Et ut appropiavit Azoto, ostenderunt ei templum Dagon succensum igni, et Azotum,
 Et narraverunt regi, quia haec fecit Jonathas, ut invidiam facerent ei: et tacuit rex.
 
 
-[0491D] {#pl.29.0491d}
+[491D] {#pl.29.491d}
 Et occurrit Jonathas regi in Joppen cum gloria, et invicem se salutaverunt, et dormierunt illic.
 Et abiit Jonathas cum rege usque ad fluvium, qui vocatur Eleutherus: et reversus est in Jerusalem.
 Rex autem Ptolemaeus obtinuit dominium civitatum usque Seleuciam maritimam, et cogitabat in Alexandrum consilia mala.
@@ -4007,7 +4006,7 @@ Et vituperavit eum, propterea quod concupierat regnum ejus.
 Et abstulit filiam suam, et dedit eam Demetrio, et alienavit se ab Alexandro, et manifestatae sunt inimicitiae ejus.
 
 
-[0492A] {#pl.29.0492a}
+[492A] {#pl.29.492a}
 Et intravit Ptolemaeus Antiochiam, et imposuit duo diademata capiti suo, Aegypti, et Asiae.
 Alexander autem rex erat in Cilicia illis temporibus: quia rebellabant qui erant in locis illis.
 Et audivit Alexander, et venit ad eum in bellum: et produxit Ptolemaeus rex exercitum, et occurrit ei in manu valida, et fugavit eum.
@@ -4018,7 +4017,7 @@ Et regnavit Demetrius anno centesimo sexagesimo septimo.
 In diebus illis congregavit Jonathas eos, qui erant in Judaea, ut expugnarent arcem, quae est in Jerusalem: et fecerunt contra eam machinas multas.
 
 
-[0492B] {#pl.29.0492b}
+[492B] {#pl.29.492b}
 Et abierunt quidam, qui oderant gentem suam viri iniqui ad regem Demetrium, et renuntiaverunt ei, quod Jonathas obsidere tarcem.
 Et ut [Al. tac. ut] audivit, iratus est: et statim venit ad Ptolemaidam, et scripsit Jonathae, ne obsideret arcem, sed occurreret sibi ad colloquium festinato.
 Ut audivit autem Jonathas, jussit obsidere: et elegit de senioribus Israel, et de sacerdotibus, et dedit se periculo.
@@ -4028,7 +4027,7 @@ Et fecit ei rex sicut fecerant ei, qui ante eum fuerant: et exaltavit eum in con
 Et statuit ei principatum sacerdotii [Al. sacerdotis], et quaecumque alia habuit prius pretiosa, et fecit eum principem amicorum.
 
 
-[0492C] {#pl.29.0492c}
+[492C] {#pl.29.492c}
 Et postulavit Jonathas a rege, ut immunem faceret Judaeam, et tres toparchias, et Samariam, et confines ejus: et promisit ei talenta trecenta:
 Et consensit rex: et scripsit Jonathae epistolas de his omnibus, hunc modum continentes:
 Rex Demetrius fratri Jonathae salutem, et genti Judaeorum.
@@ -4038,7 +4037,7 @@ Genti Judaeorum amicis nostris, et conservantibus quae justa sunt apud nos, decr
 Statuimus ergo illis omnes fines Judaeae, et tres civitates, Lydan, et Ramathan, quae additae sunt Judaeae ex Samaria, et omnes confines earum sequestrari omnibus sacrificantibus in Jerosolymis pro his, quae ab eis prius accipiebat rex per singulos annos, et pro fructibus terrae, et pomorum.
 
 
-[0492D] {#pl.29.0492d}
+[492D] {#pl.29.492d}
 Et alia, quae ad nos pertinebant decimarum, et tributorum ex hoc tempore remittimus eis: et areas salinarum, et coronas, quae nobis deferebantur,
 Omnia ipsis concedimus: et nihil horum irritum erit ex hoc, et in omne tempus.
 Nunc ergo curate facere horum exemplum, et detur Jonathae, et ponatur in monte sancto, in loco celebri.
@@ -4047,7 +4046,7 @@ Tryphon autem erat quidam partium Alexandri prius: et vidit quoniam omnis exerci
 Et assidebat ei, ut traderet eum ipsi, ut regnaret loco patris sui: et enuntiavit ei quanta fecit Demetrius, et inimicitias exercituum ejus adversus illum. Et mansit ibi diebus multis.
 
 
-[0493A] {#pl.29.0493a}
+[493A] {#pl.29.493a}
 Et misit Jonathas ad Demetrium regem, ut ejiceret eos, qui in arce erant in Jerusalem, et qui in praesidiis erant: quia impugnabant Israel.
 Et misit Demetrius ad Jonatham, dicens: Non haec tantum faciam tibi, et genti tuae, sed gloria illustrabo te, et gentem tuam cum fuerit opportunum.
 Nunc ergo recte feceris, si miseris in auxilium mihi viros: quia discessit omnis exercitus meus.
@@ -4058,7 +4057,7 @@ Et vocavit rex Judaeos in auxilium, et convenerunt omnes simul ad eum, et disper
 Et occiderunt in illa die centum millia hominum, et succenderunt civitatem, et ceperunt spolia multa in die illa, et liberaverunt regem.
 
 
-[0493B] {#pl.29.0493b}
+[493B] {#pl.29.493b}
 Et viderunt qui erant de civitate, quod obtinuissent Judaei civitatem, sicut volebant: et infirmati sunt mente sua, et clamaverunt ad regem cum precibus dicentes:
 Da nobis dextras, et cessent Judaei oppugnare nos, et civitatem.
 Et projecerunt arma sua, et fecerunt pacem, et glorificati sunt Judaei in conspectu regis, et in conspectu omnium, qui erant in regno ejus, et nominati sunt in regno: et regressi sunt in Jerusalem habentes spolia multa.
@@ -4066,7 +4065,7 @@ Et sedit Demetrius rex in sede regni sui: et siluit terra in conspectu ejus.
 Et mentitus est omnia quaecumque dixit, et abalienavit se a Jonatha, et non retribuit ei secundum beneficia, quae sibi retribuerat [Al. tribuerat], et vexabat eum valde.
 
 
-[0493C] {#pl.29.0493c}
+[493C] {#pl.29.493c}
 Post haec autem reversus est Tryphon, et Antiochus cum eo puer adolescens, et regnavit, et imposuit sibi diadema.
 Et congregati sunt ad eum omnes exercitus, quos disperserat Demetrius, et pugnaverunt contra eum: et fugit, et terga vertit.
 Et accepit Tryphon bestias, et obtinuit Antiochiam:
@@ -4077,7 +4076,7 @@ Et exiit Jonathas, et perambulabat trans flumen civitates: et congregatus est ad
 Et abiit inde Gazam: et concluserunt se, qui erant Gazae: et obsedit eam, et succendit quae erant in circuitu civitatis, et praedatus est ea.
 
 
-[0493D] {#pl.29.0493d}
+[493D] {#pl.29.493d}
 Et rogaverunt Gazenses Jonathan, et dedit illis dexteram: et accepit filios eorum obsides, et misit illos in Jerusalem: et perambulavit regionem usque Damascum.
 Et audivit Jonathas quod praevaricati sunt principes Demetrii in Cades quae est in Galilaea, cum exercitu multo, volentes eum removere a negotio regni:
 Et occurrit illis: fratrem autem suum Simonem reliquit intra provinciam.
@@ -4085,7 +4084,7 @@ Et applicuit [Al. applicavit] Simon ad Bethsuram, et expugnabat eam diebus multi
 Et postulaverunt ab eo dextras accipere, et dedit illis: et ejecit 15 eos inde, et cepit civitatem, et posuit in ea praesidium.
 
 
-[0494A] {#pl.29.0494a}
+[494A] {#pl.29.494a}
 Et Jonathas, et castra ejus applicuerunt ad aquam Genesar, et ante lucem vigilaverunt in campo Asor.
 Et ecce castra alienigenarum occurrebant in campo, et tendebant ei insidias in montibus: ipse autem occurrit ex adverso.
 Insidiae vero exsurrexerunt de locis suis, et commiserunt praelium.
@@ -4098,7 +4097,7 @@ Et ceciderunt de alienigenis in die illa tria millia virorum: et reversus est Jo
 ### CAPUT XII.
 
 
-[0494B] {#pl.29.0494b}
+[494B] {#pl.29.494b}
 CAPUT XII.
 Et vidit Jonathas quia tempus eum juvat, et elegit viros, et misit eos Romam statuere, et renovare cum eis amicitiam.
 Et ad Spartiatas, et ad alia loca misit epistolas secundum eamdem formam.
@@ -4108,7 +4107,7 @@ Et hoc est exemplum epistolarum, quas scripsit Jonathas Spartiatis:
 Jonathas summus sacerdos, et seniores gentis, et sacerdotes, et reliquus populus Judaeorum Spartiatis fratribus salutem.
 
 
-[0494C] {#pl.29.0494c}
+[494C] {#pl.29.494c}
 Jampridem missae erant epistolae ad Oniam summum sacerdotem ab Ario, qui regnabat apud vos, quoniam estis fratres nostri, sicut rescriptum continet, quod subjectum est.
 Et suscepit Onias virum, qui missus fuerat, cum honore: et accepit epistolas, in quibus significabatur de societate, et amicitia.
 Nos cum nullo horum indigeremus, habentes solatio sanctos libros, qui sunt in manibus nostris.
@@ -4118,7 +4117,7 @@ Laetamur itaque de gloria vestra.
 Nos autem circumdederunt multae tribulationes, et multa praelia, et impugnaverunt nos reges, qui sunt in circuitu nostro.
 
 
-[0494D] {#pl.29.0494d}
+[494D] {#pl.29.494d}
 Noluimus ergo vobis molesti esse, neque caeteris sociis, et amicis nostris in his praeliis:
 Habuimus enim de coelo auxilium, et liberati sumus nos, et humiliati sunt inimici nostri.
 Elegimus itaque Numenium Antiochi filium, et Antipatrem Jasonis filium, et misimus ad Romanos renovare cum eis amicitiam, et societatem pristinam.
@@ -4128,7 +4127,7 @@ Et hoc est rescriptum epistolarum, quod miserat Oniae:
 Arius, rex Spartiatarum, Oniae sacerdoti magno salutem.
 
 
-[0495A] {#pl.29.0495a}
+[495A] {#pl.29.495a}
 Inventum est in scriptura de Spartiatis, et Judaeis, quoniam sunt fratres, et quod sunt de genere Abraham.
 Et nunc ex quo haec cognovimus, benefacitis scribentes nobis de pace vestra:
 Sed et nos rescripsimus vobis: Pecora nostra, et possessiones nostrae, vestrae sunt: et vestrae, nostrae: mandavimus itaque haec nuntiari vobis.
@@ -4139,7 +4138,7 @@ Cum occidisset autem sol, praecepit Jonathas suis vigilare, et esse in armis par
 Et audierunt adversarii quod paratus est Jonathas cum suis in bello; et timuerunt, et formidaverunt in corde suo: et accenderunt focos in castris suis.
 
 
-[0495B] {#pl.29.0495b}
+[495B] {#pl.29.495b}
 Jonathas autem, et qui cum eo erant, non cognoverunt usque mane: videbant autem luminaria ardentia:
 Et secutus est eos Jonathas, et non comprehendit eos: transierant enim flumen Eleutherum.
 Et divertit Jonathas ad Arabas, qui vocantur Zabadaei, et percussit eos, et accepit spolia eorum.
@@ -4150,7 +4149,7 @@ Et reversus est Jonathas, et convocavit seniores populi, et cogitavit cum eis ae
 Et aedificare muros in Jerusalem, et exaltare altitudinem magnam inter medium arcis et civitatis, ut separaret eam a civitate, ut esset ipsa singulariter, et neque emant, neque vendant.
 
 
-[0495C] {#pl.29.0495c}
+[495C] {#pl.29.495c}
 Et convenerunt, ut aedificarent civitatem: et cecidit murus, qui erat super torrentem ab ortu solis, et reparavit eum, qui vocatur Caphetetha.
 Et Simon aedificavit Adiada in Sephela, et munivit eam, et imposuit portas, et seras.
 Et cum cogitasset Tryphon regnare Asiae, et assumere diadema, et [Al. tac. et] extendere manum in Antiochum regem:
@@ -4160,7 +4159,7 @@ Et vidit Tryphon quia venit Jonathas cum exercitu multo, et extenderet in eum ma
 Et excepit eum cum honore, et commendavit eum omnibus amicis suis, et dedit ei munera: et praecepit exercitibus suis ut obedirent ei, sicut sibi.
 
 
-[0495D] {#pl.29.0495d}
+[495D] {#pl.29.495d}
 Et dixit Jonathae: Ut quid vexasti universum populum, cum bellum nobis non sit?
 Et nunc remitte eos in domos suas: elige autem tibi viros paucos, qui tecum sint, et veni mecum Ptolemaidam, et tradam eam tibi, et reliqua praesidia, et exercitum, et universos praepositos negotii, et conversus abibo: propterea enim veni:
 Et credidit ei, et fecit sicut dixit: et dimisit exercitum, et abierunt in terram Juda.
@@ -4169,7 +4168,7 @@ Ut autem intravit Ptolemaidam Jonathas, clauserunt portas civitatis Ptolemenses,
 Et misit Tryphon exercitum, et equites in Galilaeam, et in campum magnum, ut perderet [Al. perderent] omnes socios Jonathae.
 
 
-[0496A] {#pl.29.0496a}
+[496A] {#pl.29.496a}
 At illi cum cognovissent, quia comprehensus est Jonathas, et periit, et omnes qui cum eo erant, hortati sunt semetipsos, et exierunt parati in praelium.
 Et videntes hi, qui insecuti fuerant, quia pro anima res est illis, reversi sunt:
 Illi autem venerunt omnes cum pace in terram Juda. Et planxerunt Jonatham, et eos, qui cum ipso fuerant, valde: et luxit Israel luctu magno.
@@ -4182,7 +4181,7 @@ Et audivit Simon quod congregavit Tryphon exercitum copiosum, ut veniret in terr
 Videns quia in tremore populus est, et in timore, ascendit Jerusalem, et congregavit populum:
 
 
-[0496B] {#pl.29.0496b}
+[496B] {#pl.29.496b}
 Et adhortans dixit: Vos scitis quanta ego, et fratres mei, et domus patris mei fecimus pro legibus, et pro sanctis praelia, et angustias quales vidimus:
 Horum gratia perierunt fratres mei omnes propter Israel, et relictus sum ego solus.
 Et nunc non mihi contingat parcere animae meae in omni tempore tribulationis: non enim melior sum fratribus meis.
@@ -4193,7 +4192,7 @@ Pugna praelium nostrum: et omnia, quaecumque dixeris nobis, faciemus.
 Et congregans omnes viros bellatores, acceleravit consummare universos muros Jerusalem, et munivit eam in gyro.
 
 
-[0496C] {#pl.29.0496c}
+[496C] {#pl.29.496c}
 Et misit Jonatham filium Absalomi, et cum eo exercitum novum in Joppen, et ejectis his, qui erant in ea, remansit illic ipse.
 Et movit Tryphon a Ptolemaida cum exercitu multo, ut veniret in terram Juda, et Jonathas cum eo in custodia.
 Simon autem applicuit in Addus contra faciem campi.
@@ -4203,7 +4202,7 @@ Et nunc mitte argenti talenta centum, et duos filios ejus obsides, ut non dimiss
 Et cognovit Simon quia cum dolo loqueretur secum: jussit tamen dari argentum, et pueros, ne inimicitiam magnam sumeret ad populum Israel, dicentem:
 
 
-[0496D] {#pl.29.0496d}
+[496D] {#pl.29.496d}
 Quia non misit ei argentum, et pueros, propterea periit.
 Et misit pueros, et centum talenta: et mentitus est, et non dimisit Jonatham.
 Et post haec venit Tryphon intra regionem, ut contereret eam: et gyraverunt per viam, quae ducit Ador: et Simon, et castra ejus ambulabant in omnem locum quocumque ibant.
@@ -4213,7 +4212,7 @@ Et cum appropinquasset Bascaman [Al. Bescaman], occidit Jonatham, et filios ejus
 Et convertit Tryphon, et abiit in terram suam.
 
 
-[0497A] {#pl.29.0497a}
+[497A] {#pl.29.497a}
 Et misit Simon, et accepit ossa Jonathae fratris sui, et sepelivit ea in Modin civitate patrum ejus.
 Et planxerunt eum omnis Israel planctu magno, et luxerunt eum dies multos.
 Et aedificavit Simon super sepulcrum patris sui et fratrum suorum aedificium altum visu, lapide polito retro et ante.
@@ -4225,7 +4224,7 @@ Et regnavit loco ejus, et imposuit sibi diadema Asiae, et fecit plagam magnam in
 Et aedificavit Simon praesidia Judaeae, muniens ea turribus excelsis, et muris magnis, et portis, et seris: et posuit alimenta in munitionibus.
 
 
-[0497B] {#pl.29.0497b}
+[497B] {#pl.29.497b}
 Et elegit Simon viros, et misit ad Demetrium regem, ut faceret remissionem regioni: quia actus omnes Tryphonis per direptionem fuerant gesti.
 Et Demetrius rex ad verba ista respondit ei, et scripsit epistolam talem:
 Rex Demetrius Simoni summo sacerdoti, et amico regum, et senioribus, et genti Judaeorum salutem.
@@ -4234,7 +4233,7 @@ Quaecumque enim constituimus, vobis constant. Munitiones, quas aedificastis, vob
 Remittimus quoque ignorantias, et peccata usque in hodiernum diem, et coronam, quam debebatis: et si quid aliud erat tributarium in Jerusalem, jam non sit tributarium.
 
 
-[0497C] {#pl.29.0497c}
+[497C] {#pl.29.497c}
 Et si qui ex vobis apti sunt conscribi inter nostros, conscribantur, et sit inter nos pax.
 Anno centesimo septuagesimo ablatum est jugum gentium ab Israel.
 Et coepit populus Israel scribere in tabulis, et gestis publicis, anno primo sub Simone summo sacerdote, magno duce, et principe Judaeorum.
@@ -4245,7 +4244,7 @@ Non nobis reddas secundum malitias nostras, sed secundum misericordias tuas.
 Et flexus Simon non debellavit eos: ejecit tamen eos de civitate, et mundavit aedes, in quibus fuerant simulacra, et tunc intravit in eam, cum hymnis benedicens Dominum:
 
 
-[0497D] {#pl.29.0497d}
+[497D] {#pl.29.497d}
 Et ejecta ab ea omni immunditia, collocavit in ea viros, qui legem facerent: et munivit eam, et fecit sibi habitationem.
 Qui autem erant in arce Jerusalem, prohibebantur egredi, et ingredi regionem, et emere, ac vendere: et esurierunt valde, et multi ex eis fame perierunt,
 Et acclamaverunt ad Simonem, ut dextras acciperent: et dedit illis: et ejecit eos inde, et mundavit arcem a contaminationibus:
@@ -4253,7 +4252,7 @@ Et intraverunt in eam tertia et vigesima die secundi mensis, anno centesimo sept
 Et constituit, ut omnibus annis agerentur dies hi cum laetitia.
 
 
-[0498A] {#pl.29.0498a}
+[498A] {#pl.29.498a}
 Et munivit montem templi, qui erat secus arcem, et habitavit ibi ipse, et qui cum eo erant.
 Et vidit Simon Joannem filium suum, quod fortis praelii vir esset: et posuit eum ducem virtutum universarum: et habitavit in Gazaris.
 
@@ -4265,7 +4264,7 @@ Et abiit, et percussit castra Demetrii: et comprehendit eum, et duxit eum ad Ars
 Et siluit omnis terra Juda omnibus diebus Simonis, et quaesivit bona genti suae: et placuit illis potestas ejus, et gloria ejus omnibus diebus.
 
 
-[0498B] {#pl.29.0498b}
+[498B] {#pl.29.498b}
 Et cum omni gloria sua accepit Joppen in portum, et fecit introitum in insulis maris.
 Et dilatavit fines gentis suae, et obtinuit regionem.
 Et congregavit captivitatem multam, et dominatus est Gazarae, et Bethsurae, et arci: et abstulit immunditias ex ea, et non erat qui resisteret ei.
@@ -4275,7 +4274,7 @@ Et civitatibus tribuebat alimonias, et constituebat eas, ut essent vasa munition
 Fecit pacem super terram, et laetatus est Israel laetitia magna.
 
 
-[0498C] {#pl.29.0498c}
+[498C] {#pl.29.498c}
 Et sedit unusquisque sub vite sua, et sub ficulnea sua: et non erat qui eos terreret.
 Defecit impugnans eos super terram: reges contriti sunt in diebus illis.
 Et confirmavit omnes humiles populi sui, et legem exquisivit, et abstulit omnem iniquum et malum:
@@ -4287,7 +4286,7 @@ Et lectae sunt in conspectu ecclesiae in Jerusalem. Et hoc exemplum epistolarum,
 Spartianorum principes, et civitates, Simoni sacerdoti magno, et senioribus, et sacerdotibus, et reliquo populo Judaeorum, fratribus, salutem.
 
 
-[0498D] {#pl.29.0498d}
+[498D] {#pl.29.498d}
 Legati, qui missi sunt ad populum nostrum, nuntiaverunt nobis de vestra gloria, et honore, ac laetitia: et gavisi sumus in introitu eorum.
 Et scripsimus quae ab eis erant dicta, in conciliis populi, sic: Numenius Antiochi, et Antipater Jasonis filius, legati Judaeorum, venerunt ad nos, renovantes nobiscum amicitiam pristinam.
 Et placuit populo excipere viros gloriose, et ponere exemplum sermonum eorum in segregatis populi libris, ut sit ad memoriam populo Spartiatarum. Exemplum autem horum scripsimus Simoni magno sacerdoti.
@@ -4295,7 +4294,7 @@ Post haec autem misit Simon Numenium Romam, habentem clypeum aureum magnum, pond
 Sermones istos, dixerunt: Quam gratiarum actionem reddemus Simoni,, et filiis ejus?
 
 
-[0499A] {#pl.29.0499a}
+[499A] {#pl.29.499a}
 Restituit enim ipse fratres suos, et expugnavit inimicos Israel ab eis, et statuerunt ei libertatem, et descripserunt in tabulis aereis, et posuerunt in titulis in monte Sion.
 Et hoc est exemplum scripturae: Octava decima die mensis Elul, anno centesimo septuagesimo secundo, anno tertio sub Simone sacerdote magno in Asaramel.
 In conventu magno sacerdotum, et populi, et principum gentis, et seniorum regionis, nota facta sunt haec: quoniam frequenter sunt praelia in regione nostra.
@@ -4304,7 +4303,7 @@ Et congregavit Jonathas gentem suam, et factus est illis sacerdos magnus, et app
 Et voluerunt inimici eorum calcare, et atterere regionem, ipsorum, et extendere manus in sancta eorum.
 
 
-[0499B] {#pl.29.0499b}
+[499B] {#pl.29.499b}
 Tunc restitit Simon, et pugnavit pro gente sua, et erogavit pecunias multas, et armavit viros virtutis gentis suae, et dedit illis stipendia:
 Et munivit civitates Judaeae, et Bethsuram, quae erat in finibus Judaeae, ubi erant arma hostium antea: et posuit illic praesidum viros Judaeos.
 Et Joppen munivit, quae erat ad mare: et Gazaram, quae est in finibus Azoti, in qua hostes antea habitabant, et collocavit illic Judaeos: et quaecumque apta erant ad correptionem eorum, posuit in eis.
@@ -4312,7 +4311,7 @@ Et vidit populus actum Simonis, et gloriam, quam cogitabat facere genti suae, et
 Et in diebus ejus prosperatum est in manibus ejus, ut tollerentur gentes de regione ipsorum, et qui in civitate David erant in Jerusalem in arce, de qua procedebant, et contaminabant omnia, quae in circuitu sanctorum sunt, et inferebant plagam magnam castitati.
 
 
-[0499C] {#pl.29.0499c}
+[499C] {#pl.29.499c}
 Et collocavit in ea viros Judaeos ad tutamentum regionis, et civitatis, et exaltavit muros Jerusalem.
 Et rex Demetrius statuit illi summum sacerdotium.
 Secundum haec fecit eum amicum suum, et glorificavit eum gloria magna.
@@ -4322,7 +4321,7 @@ Et ut sit super eos dux, et ut constitueret praepositos super opera eorum, et su
 Et cura sit illi de sanctis: et ut [Al. tac. ut] audiatur ab omnibus, et scribantur in nomine ejus omnes conscriptiones in regione: et ut operiatur purpura, et auro:
 
 
-[0499D] {#pl.29.0499d}
+[499D] {#pl.29.499d}
 Et ne liceat ulli ex populo, et ex sacerdotibus irritum facere aliquid horum, et contradicere his, quae ab eo dicuntur, aut convocare conventum in regione sine ipso: et vestiri purpura, et uti fibula aurea.
 Qui autem fecerit extra haec, aut irritum fecerit aliquid horum, reus erit.
 Et complacuit omni populo statuere Simonem, et facere secundum verba ista.
@@ -4334,7 +4333,7 @@ Exemplum autem eorum ponere in aerario, ut habeat Simon, et filii ejus.
 CAPUT XV.
 
 
-[0500A] {#pl.29.0500a}
+[500A] {#pl.29.500a}
 Et misit rex Antiochus filius Demetrii epistolas ab insulis maris Simoni sacerdoti, et principi gentis Judaeorum, et universa genti:
 Et erant continentes hunc modum: Rex Antiochus Simoni sacerdoti magno, et genti Judaeorum salutem.
 Quoniam quidem pestilentes obtinuerunt regnum patrum nostrorum, volo autem vindicare regnum, et restituere illud sicut erat antea: et electam feci multitudinem exercitus, et feci naves bellicas.
@@ -4344,7 +4343,7 @@ Et permitto tibi facere percussuram proprii numismatis in regione tua:
 Jerusalem autem sanctam esse, et liberam: et omnia arma, quae fabricata sunt, et praesidia, quae construxisti, quae tenes, maneant tibi [Al. ibi ].
 
 
-[0500B] {#pl.29.0500b}
+[500B] {#pl.29.500b}
 Et omne debitum regis, et quae futura sunt regi, ex hoc, et in totum tempus remittuntur tibi.
 Cum autem obtinuerimus regnum nostrum, glorificabimus te, et gentem tuam, et templum gloria magna, ita ut manifestetur gloria vestra in universa terra.
 Anno centesimo septuagesimo quarto exiit Antiochus in terram patrum suorum, et convenerunt ad eum omnes exercitus, ita ut pauci relicti essent cum Tryphone.
@@ -4354,7 +4353,7 @@ Et applicuit Antiochus super Doram cum centum viginti millibus virorum belligera
 Et circuivit civitatem, et naves a mari accesserunt: et vexabant civitatem a terra, et mari, et neminem sinebant ingredi, vel egredi.
 
 
-[0500C] {#pl.29.0500c}
+[500C] {#pl.29.500c}
 Venit autem Numenius, et qui cum eo fuerant, ab urbe Roma, habentes epistolas regibus, et regionibus scriptas, in quibus continebantur haec:
 Lucius consul Romanorum Ptolemaeo regi salutem.
 Legati Judaeorum venerunt ad nos amici nostri, renovantes pristinam amicitiam, et societatem, missi a Simone principe sacerdotum, et populo Judaeorum.
@@ -4366,7 +4365,7 @@ Haec eadem scripta sunt Demetrio regi, et Attalo, et Ariarathi, et Arsaci,
 Et in omnes regiones: et Lampsaco, et Spartiatis, et in Delum, et in Myndum, et in Sicyonem, et in Cariam, et in Samum, et in Pamphyliam, et in Lyciam, et in Alicarnassum, et in Coo, et in Siden, et in Aradon, et in Rhodum, et in Phaselidem, et in Gortynam, et Gnidum, et Cyprum, et Cyrenen.
 
 
-[0500D] {#pl.29.0500d}
+[500D] {#pl.29.500d}
 Exemplum autem eorum scripserunt Simoni principi sacerdotum, et populo Judaeorum.
 Antiochus autem rex applicuit castra in Doram secundo, admovens ei semper manus, et machinas faciens: et conclusit Tryphonem, ne procederet.
 Et misit ad eum Simon duo millia virorum electorum in auxilium, et argentum, et aurum, et vasa copiosa:
@@ -4374,7 +4373,7 @@ Et noluit ea accipere, sed rupit omnia, quae pactus est cum eo antea, et alienav
 Et misit ad eum Athenobium unum de amicis suis, ut tractaret cum ipso, dicens: Vos tenetis Joppen, et Gazaram, et arcem, quae est in [Al. tac. in] Jerusalem, civitates regni mei.
 
 
-[0501A] {#pl.29.0501a}
+[501A] {#pl.29.501a}
 Fines earum desolastis, et fecistis plagam magnam in terra, et dominati estis per loca multa in regno meo.
 Nunc ergo tradite civitates, quas occupastis, et tributa locorum, in quibus dominati estis extra fines Judaeae.
 Sin autem, date pro illis quingenta talenta argenti, et exterminii, quod exterminastis, et tributorum civitatum alia talenta quingenta: sin autem, veniemus, et expugnabimus vos.
@@ -4383,7 +4382,7 @@ Et respondit ei Simon, et dixit ei: Neque alienam terram sumpsimus, neque aliena
 Nos vero tempus habentes, vindicamus haereditatem patrum nostrorum.
 
 
-[0501B] {#pl.29.0501b}
+[501B] {#pl.29.501b}
 Nam de Joppe, et Gazara, quae expostulas, ipsi faciebant in populo plagam magnam, et in regione nostra: horum damus talenta centum. Et non respondit ei Athenobius verbum.
 Reversus autem cum ira ad regem, renuntiavit ei verba ista, et gloriam Simonis, et universa quae vidit, et iratus est rex ira magna.
 Tryphon autem fugit navi in Orthosiada.
@@ -4395,7 +4394,7 @@ Et collocavit illic equites, et exercitum: ut egressi perambularent viam Judaeae
 ### CAPUT XVI.
 
 
-[0501C] {#pl.29.0501c}
+[501C] {#pl.29.501c}
 CAPUT XVI.
 Et ascendit Joannes de Gazaris, et nuntiavit Simoni patri suo, quae fecit Cendebaeus in populo ipsorum.
 Et vocavit Simon duos filios seniores, Judam, et Joannem, et ait illis: Ego, et fratres mei, et domus patris mei expugnavimus hostes Israel ab adolescentia usque in hunc diem: et prosperatum est in manibus nostris liberare Israel aliquoties.
@@ -4404,7 +4403,7 @@ Et elegit de regione viginti millia virorum belligeratorum, et equites: et profe
 Et surrexerunt mane, et abierunt in campum: et ecce exercitus copiosus in obviam illis peditum, et equitum, et fluvius torrens erat inter medium ipsorum.
 
 
-[0502A] {#pl.29.0502a}
+[502A] {#pl.29.502a}
 Et admovit castra contra faciem eorum ipse, et populus ejus, et vidit populum trepidantem ad transfretandum torrentem, et transfretavit primus: et viderunt eum viri, et transierunt post eum.
 Et divisit populum, et equites in medio peditum: erat autem equitatus adversariorum copiosus nimis.
 Et exclamaverunt sacris tubis, et in fugam conversus est Cendebaeus, et castra ejus: et ceciderunt ex eis multi vulnerati: residui autem in munitionem fugerunt.
@@ -4413,7 +4412,7 @@ Et fugerunt usque ad turres, quae erant in agris Azoti, et succendit eas igni. E
 Et Ptolemaeus filius Abobi constitutus erat dux in campo Jericho, et habebat argentum, et aurum multum:
 
 
-[0502B] {#pl.29.0502b}
+[502B] {#pl.29.502b}
 Erat enim gener summi sacerdotis.
 Et exaltatum est cor ejus, et volebat obtinere regionem, et cogitabat dolum adversus Simonem, et filios ejus, ut tolleret eos.
 Simon autem, perambulans civitates, quae erant in regione Judaeae, et sollicitudinem gerens earum, descendit in Jericho ipse, et Mathathias filius ejus, et Judas, anno centesimo septuagesimo septimo, mense undecimo: hic est mensis Sabath.
@@ -4423,7 +4422,7 @@ Et fecit deceptionem magnam in Israel, et reddidit mala pro bonis.
 Et scripsit haec Ptolemaeus, et misit regi, ut mitteret ei exercitum in auxilium, et traderet ei regionem, et civitates eorum, et tributa.
 
 
-[0502C] {#pl.29.0502c}
+[502C] {#pl.29.502c}
 Et misit alios in Gazaram tollere Joannem: et tribunis misit epistolas, ut venirent ad se, et daret eis argentum, et aurum, et dona.
 Et alios misit occupare Jerusalem, et montem templi.
 Et praecurrens quidam, nuntiavit Joanni in Gazara, quia periit pater ejus, et fratres ejus, et quia misit te quoque interfici.
@@ -4437,11 +4436,11 @@ LIBER SECUNDUS.
 ### CAPUT PRIMUM.
 
 
-[0501] {#pl.29.0501}
+[501] {#pl.29.501}
 CAPUT PRIMUM.
 
 
-[0501D] {#pl.29.0501d}
+[501D] {#pl.29.501d}
 Fratribus, qui sunt per Aegyptum, Judaeis, salutem dicunt fratres, qui sunt in Jerosolymis, et [Al. tac. et] Judaei, et qui in regione Judaeae, et pacem bonam.
 Benefaciat vobis Deus, et meminerit testamenti sui, quod locutus est ad [Ad. tac. ad] Abraham, et Isaac, et Jacob, servorum suorum fidelium:
 Et det vobis cor omnibus, ut colatis eum, et faciatis ejus voluntatem corde magno, et animo volenti.
@@ -4449,7 +4448,7 @@ Adaperiat cor vestrum in lege sua, et in praeceptis suis, et faciat pacem.
 Exaudiat orationes vestras, et reconcilietur vobis, nec vos deserat in tempore malo.
 
 
-[0502D] {#pl.29.0502d}
+[502D] {#pl.29.502d}
 Et nunc hic sumus orantes pro vobis.
 Regnante Demetrio, anno centesimo sexagesimo nono, nos Judaei scripsimus vobis in tribulatione, et impetu, qui supervenit nobis in istis annis, ex quo recessit Jason a sancta terra, et a regno.
 Portam succenderunt, et effuderunt sanguinem innocentem: et oravimus ad Dominum, et exauditi sumus, et obtulimus sacrificium, et similaginem, et accendimus lucernas, et proposuimus panes.
@@ -4457,7 +4456,7 @@ Et nunc frequentate dies Scenopegiae mensis Casleu.
 Anno centesimo octogesimo octavo, populus, qui est Jerosolymis, et in Judaea, Senatusque et Judas, Aristobulo magistro Ptolemaei regis, qui est de genere christorum sacerdotum, et his, qui in Aegypto sunt, Judaeis salutem, et sanitatem.
 
 
-[0503A] {#pl.29.0503a}
+[503A] {#pl.29.503a}
 De magnis periculis a Deo liberati, magnifice gratias agimus ipsi, ut pote qui adversus talem regem dimicavimus.
 Ipse enim ebullire fecit de Perside eos qui pugnaverunt contra nos, et sanctam civitatem.
 Nam cum in Perside esset dux ipse, et cum ipso immensus exercitus, cecidit in templo Naneae, consilio deceptus sacerdotum Naneae.
@@ -4466,14 +4465,14 @@ Cumque proposuissent eas sacerdotes Naneae, et ipse cum paucis ingressus esset i
 Cum intrasset Antiochus: apertoque occulto aditu templi, mittentes lapides percusserunt ducem, et eos qui cum eo erant, et diviserunt membratim, et capitibus amputatis, foras projecerunt.
 
 
-[0503B] {#pl.29.0503b}
+[503B] {#pl.29.503b}
 Per omnia benedictus Deus, qui tradit impios.
 Facturi igitur quinta et vigesima die mensis Casleu purificationem templi, necessarium duximus significare vobis: ut et vos quoque agatis diem Scenopegiae, et diem ignis, qui datus est, quando Nehemias, aedificato templo, et altari, obtulit sacrificia.
 Nam cum in Persidem ducerentur patres nostri, sacerdotes, qui tunc cultores Dei erant, acceptum ignem de altari occulte absconderunt in valle, ubi erat puteus altus, et siccus, et in eo contutati sunt eum, ita ut omnibus ignotus esset locus.
 Cum autem praeterissent anni multi, et placuit Deo, ut mitteretur Nehemias a rege Persidis: nepotes sacerdotum illorum, qui absconderant, misit ad requirendum ignem: et sicut narraverunt nobis, non invenerunt ignem, sed aquam crassam.
 
 
-[0503C] {#pl.29.0503c}
+[503C] {#pl.29.503c}
 Et jussit eos haurire, et afferre sibi: et sacrificia, quae imposita erant, jussit sacerdos Nehemias aspergi ipsa aqua, et ligna, et quae erant superposita.
 Utque hoc factum est, et tempus affuit, quo sol refulsit, qui prius erat in nubilo, accensus est ignis magnus, ita ut omnes mirarentur.
 Orationem autem faciebant omnes sacerdotes dum consummaretur sacrificium, Jonatha inchoante, caeteris autem respondentibus.
@@ -4483,7 +4482,7 @@ Accipe sacrificium pro universo populo tuo Israel, et custodi partem tuam, et sa
 Congrega dispersionem nostram, libera eos, qui serviunt gentibus, et contemptos et abominatos respice: ut sciant gentes, quia tu es Deus noster.
 
 
-[0503D] {#pl.29.0503d}
+[503D] {#pl.29.503d}
 Afflige opprimentes nos, et contumeliam facientes in superbia.
 Constitue populum tuum in loco sancto tuo, sicut dixit Moyses.
 Sacerdotes autem psallebant hymnos, usquequo consumptum esset sacrificium.
@@ -4493,7 +4492,7 @@ Ut vero manifestata est res, renuntiatum est regi Persarum, quod in loco, in quo
 Considerans autem rex, et rem diligenter examinans, fecit ei templum, ut probaret, quod factum erat.
 
 
-[0504A] {#pl.29.0504a}
+[504A] {#pl.29.504a}
 Et cum probasset, sacerdotibus donavit multa bona, et alia atque alia munera, et accipiens manu sua, tribuebat eis.
 Appellavit autem Nehemias hunc locum Nephthar, quod interpretatur Purificatio. Vocatur autem apud plures Nephi.
 
@@ -4505,7 +4504,7 @@ Et alia hujusmodi dicens, hortabatur, ne legem amoverent a corde suo.
 Erat autem in ipsa scriptura, quomodo tabernaculum, et arcam jussit Propheta divino responso ad se facto comitari secum, usquequo exiit in montem, in quo Moyses ascendit, et vidit Dei haereditatem.
 
 
-[0504B] {#pl.29.0504b}
+[504B] {#pl.29.504b}
 Et veniens ibi Jeremias invenit locum speluncae: 16 et tabernaculum, et arcam, et altare incensi intulit illuc, et ostium obstruxit.
 Et accesserunt quidam simul, qui sequebantur, ut notarent sibi locum: et non potuerunt invenire.
 Ut autem cognovit Jeremias, culpans illos, dixit: Quod ignotus erit locus, donec congreget Deus congregationem populi, et propitius fiat:
@@ -4514,7 +4513,7 @@ Magnifice etenim sapientiam tractabat: et ut sapientiam habens, obtulit sacrific
 Sicut et Moyses orabat ad Dominum, et descendit ignis de coelo, et consumpsit holocaustum: sic et Salomon oravit, et descendit ignis de coelo, et consumpsit holocaustum.
 
 
-[0504C] {#pl.29.0504c}
+[504C] {#pl.29.504c}
 Et dixit Moyses, eo quod non sit comestum, quod erat pro peccato, consumptum est.
 Similiter et Salomon octo diebus celebravit dedicationem.
 Inferebantur autem in descriptionibus, et commentariis Nehemiae hae eadem: et ut construens bibliothecam congregavit de regionibus libros et prophetarum, et David, et epistolas Regum, et de donariis.
@@ -4524,7 +4523,7 @@ Acturi itaque purificationem scripsimus vobis: bene ergo facietis, si egeritis h
 Deus autem, qui liberavit populum suum, et reddidit haereditatem omnibus, et regnum, et sacerdotium, et sanctificationem,
 
 
-[0504D] {#pl.29.0504d}
+[504D] {#pl.29.504d}
 Sicut promisit in lege, speramus quod cito nostri miserebitur, et congregabit de sub coelo in locum sanctum.
 Eripuit enim nos de magnis periculis, et locum purgavit.
 De Juda vero Machabaeo, et fratribus ejus, et de templi magni purificatione et de arae dedicatione.
@@ -4533,7 +4532,7 @@ Et de illuminationibus, quae de coelo factae sunt [Al. tac. sunt] ad eos, qui pr
 Et famosissimum in toto orbe templum recuperarent, et civitatem liberarent, et leges, quae abolitae erant, restituerentur, Domino cum omni tranquillitate propitio facto illis.
 
 
-[0505A] {#pl.29.0505a}
+[505A] {#pl.29.505a}
 Itemque ab Jasone Cyrenaeo quinque libris comprehensa tentavimus nos uno volumine breviare.
 Considerantes enim multitudinem librorum et difficultatem volentibus aggredi narrationes historiarum propter multitudinem rerum,
 Curavimus volentibus quidem legere, ut esset animi oblectatio: studiosis vero, facilius possint memoriae commendare: omnibus autem legentibus utilitas conferatur.
@@ -4543,7 +4542,7 @@ Veritatem quidem de singulis auctoribus concedentes, ipsi autem secundum datam f
 Sicut enim novae domus architecto de universa structura curandum est: ei vero, qui pingere curat, quae apta sunt ad ornatum, exquirenda sunt: ita aestimandum est et in nobis.
 
 
-[0505B] {#pl.29.0505b}
+[505B] {#pl.29.505b}
 Etenim intellectum colligere, et ordinare sermonem, et curiosius partes singulas quasque disquirere, historiae congruit auctori.
 Brevitatem vero dictionis sectari, et exsecutiones rerum vitare, brevianti concedendum est.
 Hinc ergo narrationem incipiemus: de Praefatione tantum dixisse sufficiat: stultum etenim est ante historiam effluere, in ipsa autem historia succingi.
@@ -4554,7 +4553,7 @@ Igitur cum sancta civitas habitaretur in omni pace, leges etiam adhuc optime cus
 Fiebat, ut et ipsi reges, et principes locum summo honore dignum ducerent, et templum maximis muneribus illustrarent:
 
 
-[0505C] {#pl.29.0505c}
+[505C] {#pl.29.505c}
 Ita ut Seleucus Asiae rex de redditibus suis praestaret omnes sumptus ad ministerium sacrificiorum pertinentes.
 Simon autem de tribu Benjamin praepositus templi constitutus, contendebat, obsistente sibi principe sacerdotum, iniquum aliquid in civitate moliri.
 Sed cum vincere Oniam non posset, venit ad Apollonium Tharsaeae filium, qui eo tempore erat dux Coelesyriae, et Phoenicis:
@@ -4563,7 +4562,7 @@ Cumque retulisset ad regem Apollonius, de pecuniis, quae delatae erant, ille acc
 Statimque Heliodorus iter est aggressus, specie quidem quasi per Coelesyriam, et Phoenicen civitates esset peragraturus: revera autem regis propositum perfecturus.
 
 
-[0505D] {#pl.29.0505d}
+[505D] {#pl.29.505d}
 Sed cum venisset Jerosolymam, et benigne a summo sacerdote, in civitate esset exceptus, narravit de dato indicio pecuniarum: et, cujus rei gratia adesset, aperuit: interrogabat autem, si vere haec ita essent.
 Tunc summus sacerdos ostendit deposita esse haec, et victualia viduarum, et pupillorum.
 Quaedam vero esse Hircani Tobiae viri valde eminentis, in his, quae detulerat impius Simon: universa autem argenti talenta esse quadringenta, et auri ducenta.
@@ -4572,7 +4571,7 @@ At ille pro his, quae habebat in mandatis a rege, dicebat omni genere regi ea es
 Constituta autem die intrabat de his Heliodorus ordinaturus. Non modica vero per universam civitatem erat trepidatio.
 
 
-[0506A] {#pl.29.0506a}
+[506A] {#pl.29.506a}
 Sacerdotes autem ante altare cum stolis sacerdotalibus jactaverunt se, et invocabant de coelo eum, qui de depositis legem posuit, ut his, qui deposuerant ea, salva custodiret.
 Jam vero qui videbat summi sacerdotis vultum mente vulnerabatur: facies enim, et color immutatus declarabat internum animi dolorem:
 Circumfusa enim erat moestitia quaedam viro, et horror corporis, per quem manifestus aspicientibus dolor cordis ejus efficiebatur.
@@ -4581,7 +4580,7 @@ Accinctaeque mulieres ciliciis pectus, per plateas confluebant: sed et virgines,
 Universae autem protendentes manus in coelum, deprecabantur.
 
 
-[0506B] {#pl.29.0506b}
+[506B] {#pl.29.506b}
 Erat enim misera commistae multitudinis, et magni sacerdotis in agone constituti exspectatio.
 Et hi quidem invocabant omnipotentem Deum, ut credita sibi his, qui crediderant, cum omni integritate conservarentur.
 Heliodorus autem, quod decreverat, perficiebat eodem loco ipse cum satellitibus circa aerarium praesens.
@@ -4590,7 +4589,7 @@ Apparuit enim illis quidam equus terribilem habens sessorem, optimis operimentis
 Alii etiam apparuerunt duo juvenes virtute decori, optimi gloria, speciosique amictu: qui circumsteterunt eum, et ex utraque parte flagellabant, sine intermissione multis plagis verberantes.
 
 
-[0506C] {#pl.29.0506c}
+[506C] {#pl.29.506c}
 Subito autem Heliodorus concidit in terram, eumque multa caligine circumfusum rapuerunt, atque in sella gestatoria positum ejecerunt.
 Et is, qui cum multis cursoribus, et satellitibus praedictum ingressus est aerarium, portabatur, nullo sibi auxilium ferente, manifesta Dei cognita virtute:
 Et ille quidem per divinam virtutem jacebat mutus, atque omni spe et salute privatus.
@@ -4599,7 +4598,7 @@ Tunc vero ex amicis Heliodori quidam rogabant confestim Oniam, ut invocaret Alti
 Considerans autem summus sacerdos, ne forte rex suspicaretur malitiam aliquam ex Judaeis circa Heliodorum consummatam, obtulit pro salute viri hostiam salutarem.
 
 
-[0506D] {#pl.29.0506d}
+[506D] {#pl.29.506d}
 Cumque summus sacerdos exoraret, iidem juvenes eisdem vestibus amicti, astantes Heliodoro, dixerunt: Oniae sacerdoti gratias age: nam propter eum Dominus tibi vitam donavit.
 Tu autem a Deo flagellatus. nuntia omnibus magnalia Dei, et potestatem. Et his dictis, non comparuerunt.
 Heliodorus autem, hostia Deo oblata, et votis magnis promissis ei, qui vivere illi concessit, et Oniae gratias agens, recepto exercitu, repedabat ad regem.
@@ -4608,7 +4607,7 @@ Cum autem rex interrogasset Heliodorum, quis esset aptus adhuc semel Jerosolymam
 Si quem habes hostem, aut regni tui insidiatorem, mitte illuc, et flagellatum eum recipies, si tamen evaserit: eo quod in loco sit vere Dei quaedam virtus.
 
 
-[0507A] {#pl.29.0507a}
+[507A] {#pl.29.507a}
 Nam ipse, qui habet in coelis habitationem, visitator, et adjutor est loci illius, et venientes ad malefaciendum percutit, ac perdit.
 Igitur de Heliodoro, et aerarii custodia ita res se habet.
 
@@ -4620,7 +4619,7 @@ Sed, cum inimicitiae in tantum procederent, ut etiam per quosdam Simonis necessa
 Considerans Onias periculum contentionis, et Apollonium insanire, utpote ducem Coelesyriae, et Phoenicis, ad augendam malitiam Simonis, ad regem se contulit,
 
 
-[0507B] {#pl.29.0507b}
+[507B] {#pl.29.507b}
 Non ut civium accusator, sed communem utilitatem apud semetipsum universae multitudinis considerans:
 Videbat enim sine regali providentia impossibile esse pacem rebus dari, nec Simonem posse cessare a stultitia sua.
 Sed post Seleuci vitae excessum, cum suscepisset regnum Antiochus, qui Nobilis appellabatur, ambiebat Jason frater Oniae summum sacerdotium:
@@ -4629,7 +4628,7 @@ Super haec promittebat et alia centum quinquaginta, si potestati ejus concederet
 Quod cum rex annuisset, et obtinuisset principatum, statim ad gentilem ritum contribules suos transferre coepit.
 
 
-[0507C] {#pl.29.0507c}
+[507C] {#pl.29.507c}
 Et amotis his, quae humanitatis causa Judaeis a regibus fuerant constituta, per Joannem patrem Eupolemi, qui apud Romanos de amicitia, et societate functus est legatione legitima, civium jura destituens, prava instituta sanciebat.
 Etenim ausus est sub ipsa arce gymnasium constituere, et optimos quosque epheborum in lupanaribus ponere.
 Erat autem hoc non initium, sed incrementum quoddam, et profectus gentilis, et alienigenae conversationis, propter impii, et non sacerdotis Jasonis nefarium et inauditum scelus.
@@ -4638,7 +4637,7 @@ Et patrios quidem honores nihil habentes, Graecas glorias optimas arbitrabantur:
 Quarum gratia periculosa eos contentio habebat, et eorum instituta aemulabantur, ac per omnia his consimiles esse cupiebant, quos hostes, et peremptores habuerant.
 
 
-[0507D] {#pl.29.0507d}
+[507D] {#pl.29.507d}
 In leges enim divinas impie agere, impune non cedit: sed hoc tempus sequens declarabit.
 Cum autem quinquennalis agon Tyri celebraretur, et rex praesens esset,
 Misit Jason facinorosus ab Jerosolymis viros peccatores, portantes argenti didrachmas trecentas in sacrificium Herculis, quas postulaverunt hi, qui asportaverant, ne in sacrificiis erogarentur: quia non oporteret, sed in alios sumptus eas deputari.
@@ -4646,7 +4645,7 @@ Sed hae oblatae sunt quidem ab eo, qui miserat, in sacrificium Herculis: propter
 Misso autem in Aegyptum Apollonio Mnesthei filio propter primates Ptolemaei Philometoris regis, cum cognovisset Antiochus alienum se a negotiis regni effectum, propriis utilitatibus consulens, profectus inde venit Joppen, et inde Jerosolymam.
 
 
-[0508A] {#pl.29.0508a}
+[508A] {#pl.29.508a}
 Et magnifice ab Jasone, et civitate susceptus, cum facularum luminibus, et laudibus ingressus est: et inde in Phoenicen exercitum convertit.
 Et post triennii tempus misit Jason Menelaum supradicti Simonis fratrem portantem pecunias regi, et de negotiis necessariis responsa perlaturum.
 At ille commendatus regi, cum magnificasset faciem potestatis ejus, et semetipsum retorsit summum sacerdotium, superponens Jasoni talenta argenti trecenta.
@@ -4655,7 +4654,7 @@ Et Jason quidem, qui proprium fratrem captivaverat, ipse deceptus profugus in Am
 Menelaus autem principatum quidem obtinuit: de pecuniis vero regi promissis nihil agebat, cum exactionem faceret Sostratus, qui arci erat praepositus:
 
 
-[0508B] {#pl.29.0508b}
+[508B] {#pl.29.508b}
 ( Nam ad hunc exactio vectigalium pertinebat) quam ob causam utrique ad regem sunt evocati.
 Et Menelaus amotus est a sacerdotio, succedente Lysimacho fratre suo: Sostratus autem praelatus est Cypriis.
 Et cum haec agerentur, contigit, Tharsenses, et Mallotas seditionem movere, eo quod Antiochidi regis concubinae dono essent dati.
@@ -4665,7 +4664,7 @@ Quod cum certissime cognovisset Onias, arguebat eum, ipse in loco tuto se contin
 Unde Menelaus accedens ad Andronicum, rogabat, ut Oniam interficeret. Qui cum venisset ad Oniam, et datis dextris cum jurejurando (quamvis esset ei suspectus) suasisset de asylo procedere, statim eum peremit, non veritus justitiam.
 
 
-[0508C] {#pl.29.0508c}
+[508C] {#pl.29.508c}
 Ob quam causam non solum Judaei, sed aliae quoque nationes indignabantur, et moleste ferebant de nece tanti viri injusta.
 Sed regressum regem de Ciliciae locis, adierunt Judaei apud Antiochiam, simul et Graeci, conquerentes de iniqua nece Oniae.
 Contristatus itaque animo Antiochus propter Oniam, et flexus ad misericordiam, lacrymas fudit, recordatus defuncti sobrietatem et modestiam.
@@ -4673,7 +4672,7 @@ Accensisque animis, Andronicum purpura exutum, per totam civitatem jubet circumd
 Multis autem sacrilegiis in templo a Lysimacho commissis Menelai consilio, et divulgata fama, congregata est multitudo adversum Lysimachum, multo jam auro exportato.
 
 
-[0508D] {#pl.29.0508d}
+[508D] {#pl.29.508d}
 Turbis autem insurgentibus, et animis ira repletis, Lysimachus armatis fere tribus millibus iniquis manibus uti coepit, duce quodam tyranno, aetate pariter, et dementia provecto.
 Sed, ut intellexerunt conatum Lysimachi, alii lapides, alii fustes validos arripuere: quidam vero cinerem in Lysimachum jecere.
 Et multi quidem vulnerati, quidam autem et prostrati, omnes vero in fugam conversi sunt: ipsum etiam sacrilegum secus aerarium interfecerunt.
@@ -4683,7 +4682,7 @@ Et cum superaretur Menelaus, promisit Ptolemaeo multas pecunias dare ad suadendu
 Itaque Ptolemaeus in quodam atrio positum quasi refrigerandi gratia regem adiit, et deduxit a sententia:
 
 
-[0509A] {#pl.29.0509a}
+[509A] {#pl.29.509a}
 Et Menelaum quidem universae malitiae reum criminibus absolvit: miseros autem, qui, etiamsi apud Scythas causam dixissent, innocentes judicarentur, hos morte damnavit.
 Cito ergo injustam poenam dederunt, qui pro civitate, et populo, et sacris vasis causam prosecuti sunt.
 Quam ob rem Tyrii quoque indignati, erga sepulturam eorum liberalissimi exstiterunt.
@@ -4695,7 +4694,7 @@ Eodem tempore Antiochus secundam profectionem paravit in Aegyptum.
 Contigit autem per universam Jerosolymorum civitatem videri diebus quadraginta per aera equites discurrentes, auratas stolas habentes, et hastis, quasi cohortes, armatos.
 
 
-[0509B] {#pl.29.0509b}
+[509B] {#pl.29.509b}
 Et cursus equorum per ordines digestos, et congressiones fieri cominus, et scutorum motus, et galeatorum multitudinem gladiis districtis, et telorum jactus, et aureorum armorum splendorem, omnisque generis loricarum.
 Quapropter omnes rogabant in bonum monstra converti.
 Sed cum falsus rumor exisset, tamquam vita excessisset Antiochus, assumptis Jason non minus mille viris, repente aggressus est civitatem, et civibus ad murum convolantibus, ad ultimum apprehensa civitate, Menelaus fugit in arcem:
@@ -4703,7 +4702,7 @@ Jason vero non parcebat in caede civibus suis: nec cogitabat prosperitatem adver
 Et principatum quidem non obtinuit, finem vero insidiarum suarum confusionem accepit, et profugus iterum abiit in Ammaniten.
 
 
-[0509C] {#pl.29.0509c}
+[509C] {#pl.29.509c}
 Ad ultimum, in exitium sui conclusus ab Areta Arabum tyranno, fugiens de civitate in civitatem, omnibus odiosus, ut refuga legum, et exsecrabilis, ut patriae civium hostis, in Aegyptum extrusus est:
 Et qui multos de patria sua expulerat, peregre periit, Lacedaemonas profectus, quasi pro cognatione ibi refugium habiturus:
 Et qui insepultos multos abjecerat, ipse et illamentatus, et insepultus abjicitur, sepultura neque peregrina usus, neque patrio sepulcro participans.
@@ -4712,7 +4711,7 @@ Jussit autem militibus interficere, nec parcere occursantibus, et per domos asce
 Fiebant ergo caedes juvenum, ac seniorum, et mulierum, et natorum exterminia, virginumque, et parvulorum neces.
 
 
-[0509D] {#pl.29.0509d}
+[509D] {#pl.29.509d}
 Erant autem toto triduo octoginta millia interfecti, quadraginta millia vincti, non minus autem venumdati.
 Sed nec ista sufficiunt: ausus est etiam intrare templum universa terra sanctius, Menelao ductore, qui legum, et patriae fuit proditor:
 Et scelestis manibus sumens sancta vasa, quae ab aliis regibus, et civitatibus erant posita ad ornatum loci, et gloriam contrectabat indigne, et contaminabat.
@@ -4721,7 +4720,7 @@ Alioquin nisi contigisset eos multis peccatis esse involutos, sicut Heliodorus, 
 Verum non propter locum, gentem; sed propter gentem, locum Deus elegit.
 
 
-[0510A] {#pl.29.0510a}
+[510A] {#pl.29.510a}
 Ideoque et ipse locus particeps factus est populi malorum: postea autem fiet socius bonorum, et qui derelictus in ira Dei omnipotentis est, iterum in magni Domini reconciliatione cum summa gloria exaltabitur.
 Igitur Antiochus mille et octingentis ablatis de templo talentis, velociter Antiochiam regressus est, existimans se prae superbia terram ad navigandum, pelagus vero ad iter agendum deducturum propter mentis elationem.
 Reliquit autem et praepositos ad affligendam gentem: Jerosolymis quidem Philippum genere Phrygem, moribus crudeliorem eo ipso, a quo constitutus est:
@@ -4729,7 +4728,7 @@ In Garizim autem Andronicum, et Menelaum, qui gravius quam caeteri imminebant ci
 Cumque appositus esset contra Judaeos, misit odiosum principem Apollonium cum exercitu viginti et duobus millibus, praecipiens ei omnes perfectae aetatis interficere; mulieres ac juvenes vendere.
 
 
-[0510B] {#pl.29.0510b}
+[510B] {#pl.29.510b}
 Qui cum venisset Jerosolymam, pacem simulans, quievit usque ad diem sanctum sabbati: et tunc feriatis Judaeis arma capere suis praecepit.
 Omnesque qui ad spectaculum processerant, trucidavit: et civitatem cum armatis discurrens, ingentem multitudinem peremit.
 Judas autem Machabaeus, qui decimus fuerat, secesserat in desertum locum, ibique inter feras vitam in montibus cum suis agebat: et feni cibo vescentes, demorabantur, ne participes essent coinquinationis.
@@ -4740,7 +4739,7 @@ Sed non post multum temporis misit rex senem quemdam Antiochenum, qui compellere
 Contaminare etiam quod in Jerosolymis erat templum, et cognominare Jovis Olympii: et in Garizim, pro ut erant hi, qui locum inhabitabant, Jovis hospitalis.
 
 
-[0510C] {#pl.29.0510c}
+[510C] {#pl.29.510c}
 Pessima autem et universis gravis erat malorum incursio:
 Nam templum luxuria, et comessationibus gentium erat plenum, et scortantium cum meretricibus: sacratisque aedibus mulieres se ultro ingerebant, intro ferentes ea, quae non licebat.
 Altare etiam plenum erat illicitis, quae legibus prohibebantur.
@@ -4750,7 +4749,7 @@ Decretum autem exiit in proximas gentilium civitates, suggerentibus Ptolemaeis, 
 Eos autem, qui nollent transire ad instituta gentium, interficerent: erat ergo videre miseriam.
 
 
-[0510D] {#pl.29.0510d}
+[510D] {#pl.29.510d}
 Duae enim mulieres delatae sunt natos suos circumcidisse: quas, infantibus ad ubera suspensis, cum publice per civitatem circumduxissent, per muros praecipitaverunt.
 Alii vero ad proximas coeuntes speluncas, et latenter sabbati diem celebrantes cum indicati essent Philippo, flammis succensi sunt, eo quod verebantur propter religionem et observantiam, manu sibimet auxilium ferre.
 Obsecro autem eos, qui hunc librum lecturi sunt, ne abhorrescant propter adversos casus, sed reputent, ea, quae acciderunt, non ad interitum, sed ad correptionem esse generis nostri.
@@ -4758,7 +4757,7 @@ Etenim multo tempore non sinere peccatoribus ex sententia agere, sed statim ulti
 Non enim, sicut in aliis nationibus, Dominus patienter exspectat, ut eas, cum Judicii dies advenerit, in plenitudine peccatorum puniat:
 
 
-[0511A] {#pl.29.0511a}
+[511A] {#pl.29.511a}
 Ita et in nobis statuit, in peccatis nostris in finem devolutis, ita demum in nos vindicet.
 Propter quod numquam quidem a nobis misericordiam suam amovet: corripiens vero in adversis populum suum non derelinquit.
 Sed haec nobis ad commonitionem legentium dicta sint paucis. Jam autem veniendum est ad narrationem.
@@ -4768,7 +4767,7 @@ Intuens autem, quemadmodem oporteret accedere, patienter sustinens, destinavit n
 Hi autem, qui astabant, iniqua miseratione commoti, propter antiquam viri amicitiam, tollentes eum secreto rogabant afferri carnes, quibus vesci ei licebat, ut simularetur manducasse, sicut rex imperaverat de sacrificii carnibus:
 
 
-[0511B] {#pl.29.0511b}
+[511B] {#pl.29.511b}
 Ut, hoc facto, a morte liberaretur: et propter veterem viri amicitiam, hanc in eo faciebant humanitatem.
 At ille cogitare coepit aetatis ac senectutis suae eminentiam dignam, et ingenitae nobilitatis canitiem, atque a puero optimae conversationis actus: et secundum sanctae et a Deo conditae legis constituta, respondit cito, dicens, praemitti se velle in infernum.
 Non enim aetatis nostrae dignum est, inquit, fingere: ut multi adolescentium, arbitrantes Eleazarum nonaginta annorum transisse ad vitam alienigenarum:
@@ -4776,7 +4775,7 @@ Et ipsi propter meam simulationem, et propter modicum corruptibilis vitae tempus
 Nam, etsi in praesenti tempore suppliciis hominum eripiar, sed manum Omnipotentis nec vivus, nec defunctus effugiam.
 
 
-[0511C] {#pl.29.0511c}
+[511C] {#pl.29.511c}
 Quam ob rem fortiter vita excedendo, senectute quidem dignus apparebo:
 Adolescentibus autem exemplum forte relinquam, si prompto animo, ac fortiter pro gravissimis ac sanctissimis legibus honesta morte perfungar. His dictis confestim ad supplicium trahebatur.
 Hi autem, qui eum ducebant, et paulo ante fuerant mitiores, in iram conversi sunt propter sermones ab eo dictos, quos illi per arrogantiam prolatos arbitrabantur.
@@ -4786,7 +4785,7 @@ Et iste quidem hoc modo vita decessit, non solum juvenibus, sed et universae gen
 ### CAPUT VII.
 
 
-[0511D] {#pl.29.0511d}
+[511D] {#pl.29.511d}
 CAPUT VII.
 Contigit autem et septem fratres una cum matre sua apprehensos compelli a rege edere contra fas carnes porcinas, flagris, et taureis cruciatos.
 Unus autem ex illis, qui erat primus, sic ait: Quid quaeris, et quid vis discere a nobis? parati sumus mori, magis, quam patrias Dei leges praevaricari.
@@ -4796,7 +4795,7 @@ Et, cum jam per omnia inutilis factus esset, jussit ignem admoveri, et adhuc spi
 Dicentes: Dominus Deus aspiciet veritatem, et consolabitur in nobis, quemadmodum in protestatione cantici declaravit Moyses: Et in servis suis consolabitur.
 
 
-[0512A] {#pl.29.0512a}
+[512A] {#pl.29.512a}
 Mortuo itaque illo primo, hoc modo sequentem deducebant ad illudendum: et, cute capitis ejus cum capillis abstracta, interrogabant, si manducaret prius, quam toto corpore per membra singula puniretur.
 At ille, respondens patria voce, dixit: Non faciam. Propter quod et iste, sequenti loco, primi tormenta suscepit:
 Et in ultimo spiritu constitutus, sic ait: Tu quidem, scelestissime, in praesenti vita nos perdis: sed Rex mundi defunctos nos pro suis legibus in aeternae vitae resurrectionem suscitabit.
@@ -4805,7 +4804,7 @@ Et cum fiducia ait: E coelo ista possideo, sed propter Dei leges nunc haec ipsa 
 Ita ut rex, et qui cum ipso erant, mirarentur adolescentis animum, quod tamquam nihilum duceret cruciatus.
 
 
-[0512B] {#pl.29.0512b}
+[512B] {#pl.29.512b}
 Et hoc ita defuncto, quartum vexabunt similiter torquentes.
 Et, cum jam esset ad mortem, sic ait: Potius est ab hominibus morti datos spem exspectare a Deo, iterum ab ipso resuscitandos: tibi enim resurrectio ad vitam non erit.
 Et cum admovissent quintum, vexabant eum. At ille, respiciens in eum,
@@ -4814,7 +4813,7 @@ Tu autem patienter sustine, et videbis magnam potestatem ipsius, qualiter te, et
 Post hunc ducebant sextum, et is, mori incipiens, sic ait: Noli frustra errare: nos enim propter nosmetipsos haec patimur, peccantes in Deum nostrum, et digna admiratione facta sunt in nobis:
 
 
-[0512C] {#pl.29.0512c}
+[512C] {#pl.29.512c}
 Tu autem ne existimes tibi impune futurum, quod contra Deum pugnare tentaveris.
 Supra modum autem mater mirabilis, et bonorum memoria digna, quae pereuntes septem filios sub unius diei tempore conspiciens, bono animo ferebat propter spem, quam in Deum habebat:
 Singulos illorum hortabatur voce patria fortiter repleta sapientia: et femineae cogitationi masculinum animum inserens:
@@ -4823,7 +4822,7 @@ Sed enim mundi Creator, qui formavit hominis nativitatem, quique omnium invenit 
 Antiochus autem, contemni se arbitratus, simul et exprobrantis voce despecta, cum adhuc adolescentior superesset, non solum verbis hortabatur, sed et cum juramento affirmabat, se divitem et beatum facturum, et translatum a patriis legibus amicum habiturum, et res necessarias ei praebiturum.
 
 
-[0512D] {#pl.29.0512d}
+[512D] {#pl.29.512d}
 Sed ad haec cum adolescens nequaquam inclinaretur, vocavit rex matrem, et suadebat ei, ut adolescenti fieret in salutem.
 Cum autem multis eam verbis esset hortatus, promisit suasuram se filio suo.
 Itaque inclinata ad illud, irridens crudelem tyrannum, ait patria voce: Fili mi, miserere mei, quae te in utero novem mensibus portavi, et lac triennio dedi, et alui, et in aetatem istam perduxi.
@@ -4831,7 +4830,7 @@ Peto, nate, ut aspicias ad coelum et terram, et ad omnia quae in eis sunt: et in
 Ita fiet, ut non timeas carnificem istum, sed dignus fratribus tuis effectus particeps, suscipe mortem, ut in illa miseratione cum fratribus tuis te recipiam [Al. recipiat ].
 
 
-[0513A] {#pl.29.0513a}
+[513A] {#pl.29.513a}
 Cum haec illa adhuc diceret, ait adolescens: Quem sustinetis? non obedio praecepto regis, sed praecepto legis, quae data est nobis per Moysen.
 Tu vero, qui inventor omnis malitiae factus es in Hebraeos, non effugies manum Dei.
 Nos enim pro peccatis nostris haec patimur.
@@ -4842,7 +4841,7 @@ Nam fratres mei, modico nunc dolore sustentato, sub testamento aeternae vitae ef
 Ego autem, sicut et fratres mei, animam, et corpus meum trado pro patriis legibus: invocans Deum maturius genti nostrae propitium fieri, teque cum tormentis, et verberibus confiteri quod ipse est Deus solus.
 
 
-[0513B] {#pl.29.0513b}
+[513B] {#pl.29.513b}
 In me vero et in fratribus meis desinet Omnipotentis ira, quae super omne genus nostrum [Al. nostrorum] juste superducta est.
 Tunc rex accensus ira in hunc super omnes crudelius desaevit, indigne ferens se derisum.
 Et hic itaque mundus obiit, per omnia in Domino confidens.
@@ -4854,7 +4853,7 @@ CAPUT VIII.
 Judas vero Machabaeus, et qui cum illo erant, introibant latenter in castella: et convocantes cognatos, et amicos, et eos, qui permanserunt in Judaismo, assumentes, eduxerunt ad se sex millia virorum.
 
 
-[0513C] {#pl.29.0513c}
+[513C] {#pl.29.513c}
 Et invocabant Dominum, ut respiceret in populum, qui ab omnibus calcabatur: et misereretur templo, quod contaminabatur ab impiis.
 Misereretur etiam exterminio civitatis, quae esset illico complananda, et vocem sanguinis ad se clamantis audiret:
 Memoraretur quoque iniquissimas mortes parvulorum innocentum, et blasphemias nomini suo illatas, et indignaretur super his.
@@ -4864,14 +4863,14 @@ Maxime autem noctibus ad hujuscemodi excursus ferebatur, et fama virtutis ejus u
 Videns autem Philippus paulatim virum ad profectum venire, ac frequentius res ei cedere prospere, ad Ptolemaeum ducem Coelesyriae, et Phoenicis scripsit, ut auxilium ferret regis negotiis.
 
 
-[0513D] {#pl.29.0513d}
+[513D] {#pl.29.513d}
 At ille velociter misit Nicanorem Patrocli de primoribus amicum, 17 dans ei de permistis gentibus, armatis non minus viginti millibus, ut universum Judaeorum genus deleret: adjuncto ei et Gorgia viro militari, et in bellicis rebus experientissimo.
 Constituit autem Nicanor, ut regi tributum, quod Romanis erat dandum, duo millia talentorum de captivitate Judaeorum suppleret:
 Statimque ad maritimas civitates misit, convocans ad coemptionem Judaicorum mancipiorum, promittens se nonaginta mancipia talento distracturum, non respiciens ad vindictam, quae eum ab Omnipotente esset consecutura.
 Judas autem ubi comperit, indicavit his, qui secum erant, Judaeis Nicanoris adventum.
 
 
-[0514A] {#pl.29.0514a}
+[514A] {#pl.29.514a}
 Ex quibus quidam formidantes, et non credentes Dei justitiae, in fugam vertebantur:
 Alii vero, si quid ei [Al. eis] supererat, vendebant, simulque Dominum deprecabantur, ut eriperet eos ab impio Nicanore, qui eos prius quam cominus veniret, vendiderat:
 Et si non propter eos, propter testamentum tamen, quod erat ad patres eorum, et propter invocationem sancti et magnifici nominis ejus super ipsos.
@@ -4880,7 +4879,7 @@ Ante oculos habentes contumeliam, quae loco sancto ab his injuste esset illata, 
 Num illi quidem armis confidunt, ait, simul et audacia: nos autem in omnipotente Domino, qui potest et venientes adversum nos, et universum mundum uno nutu delere, confidimus.
 
 
-[0514B] {#pl.29.0514b}
+[514B] {#pl.29.514b}
 Admonuit autem eos et de auxiliis Dei, quae facta sunt erga parentes: et quod sub Sennacherib centum octoginta quinque millia perierunt:
 Et de praelio, quod eis adversus Galatas fuit in Babylonia, ut omnes ubi ad rem ventum est, Macedonibus sociis haesitantibus, ipsi sex millia soli peremerunt centum viginti millia propter auxilium illis datum de coelo, et beneficia pro his plurima consecuti sunt.
 His verbis constantes effecti sunt, et pro legibus, et patria mori parati.
@@ -4889,7 +4888,7 @@ Ad hoc etiam ab Esdra lecto illis sancto libro, et dato signo adjutorii Dei, in 
 Et facto sibi adjutore Omnipotente, interfecerunt super novem millia hominum: majorem autem partem exercitus Nicanoris vulneribus debilem factam, fugere compulerunt.
 
 
-[0514C] {#pl.29.0514c}
+[514C] {#pl.29.514c}
 Pecuniis vero eorum, qui ad emptionem ipsorum venerant, sublatis, ipsos usquequaque persecuti sunt.
 Sed reversi sunt hora conclusi: nam erat ante sabbatum: quam ab causam non perseveraverunt insequentes.
 Arma autem ipsorum, et spolia congregantes, sabbatum agebant: benedicentes Dominum, qui liberavit eos in isto die, misericordiae initium stillans in eos.
@@ -4898,7 +4897,7 @@ His itaque gestis, et communiter ab omnibus facta obsecratione, misericordem Dom
 Et ex his, qui cum Timotheo, et Bacchide erant contra se contendentes, super viginti millia interfecerunt, et munitiones excelsas obtinuerunt: et plures praedas diviserunt aequam portionem debilibus, pupillis, et viduis: sed et senioribus facientes.
 
 
-[0514D] {#pl.29.0514d}
+[514D] {#pl.29.514d}
 Et cum arma eorum diligenter collegissent, omnia composuerunt in locis opportunis, residua vero spolia Jerosolymam detulerunt:
 Et Philarchen, qui cum Timotheo erat, interfecerunt, virum scelestum: qui in multis Judaeos afflixerat.
 Et cum epinicia agerent Jerosolymis, eum, qui sacras januas incenderat, id est, Callisthenem, cum in quoddam domicilium refugisset, incenderunt, digna ei mercede pro impietatibus suis reddita.
@@ -4906,7 +4905,7 @@ Facinorosissimus autem Nicanor, qui mille negotiantes ad Judaeorum venditionem a
 Humiliatus auxilio Domini ab his quos nullos existimaverat, deposita veste gloriae, per mediterranea fugiens, solus venit Antiochiam, summam infelicitatem de interitu sui exercitus consecutus.
 
 
-[0515A] {#pl.29.0515a}
+[515A] {#pl.29.515a}
 Et qui promiserat Romanis se tributum restituere de captivitate Jerosolymorum, praedicabat nunc profectorem Deum habere Judaeos, et ob ipsum invulnerabiles esse, eo quod sequerentur leges ab ipso constitutas.
 
 ### CAPUT IX.
@@ -4917,14 +4916,14 @@ Et cum venisset circa Ecbatanam, recognovit quae erga Nicanorem et Timotheum ges
 Elatus autem in ira, arbitrabatur se injuriam illorum qui se fugaverant, posse in Judaeos retorquere; ideoque jussit agitari currum suum, sine intermissione agens iter, coelesti eum judicio perurgente, eo quod ita superbe locutus est se venturum Jerosolymam, et congeriem sepulcri Judaeorum eam facturum.
 
 
-[0515B] {#pl.29.0515b}
+[515B] {#pl.29.515b}
 Sed qui universa conspicit Dominus Deus Israel, percussit eum insanabili et invisibili plaga. Ut enim finivit hunc ipsum sermonem, apprehendit eum dolor dirus viscerum, et amara internorum tormenta.
 Et quidem satis juste, quippe qui multis et novis cruciatibus aliorum torserat viscera, licet ille nullo modo a sua malitia cessaret.
 Super hoc autem superbia repletus, ignem spirans animo in Judaeos, et praecipiens accelerari negotium, contigit illum impetu euntem de curru cadere, et gravi corporis collisione membra vexari.
 Isque qui sibi videbatur etiam fluctibus maris imperare, supra humanum modum superbia repletus, et montium altitudines in statera appendere, nunc humiliatus ad terram, in gestatorio portabatur, manifestam Dei virtutem in semetipso contestans:
 
 
-[0515C] {#pl.29.0515c}
+[515C] {#pl.29.515c}
 Ita ut de corpore impii vermes scaturirent, ac viventis in doloribus carnes ejus effluerent, odore etiam illius et fetore exercitus gravaretur.
 Et qui paulo ante sidera coeli contingere se arbitrabatur, eum nemo poterat propter intolerantiam fetoris portare.
 Hinc igitur coepit ex gravi superbia deductus, ad agnitionem sui venire, divina admonitus plaga, per momenta singula doloribus suis augmenta capientibus.
@@ -4934,7 +4933,7 @@ Et civitatem, ad quam festinans veniebat, ut eam ad solum deduceret, ac sepulcru
 Et [Al. tac. Et] Judaeos, quos nec sepultura quidem se dignos habiturum, sed avibus ac feris diripiendos traditurum, et cum parvulis exterminaturum dixerat, aequales nunc Atheniensibus facturum pollicetur.
 
 
-[0515D] {#pl.29.0515d}
+[515D] {#pl.29.515d}
 Templum etiam sanctum, quod prius exspoliaverat, optimis donis ornaturum, et sancta vasa multiplicaturum, et pertinentes ad sacrificia sumptus de redditibus suis praestiturum.
 Super haec, et Judaeum se futurum, et omnem locum terrae perambulaturum, et praedicaturum Dei potestatem.
 Sed non cessantibus doloribus (supervenerat enim in eum justum Dei judicium), desperans scripsit ad Judaeos in modum deprecationis epistolam haec continentem:
@@ -4942,7 +4941,7 @@ Optimis civibus Judaeis plurimam salutem, et bene valere, et esse felices, rex e
 Si bene valetis, et filii vestri, et ex sententia vobis cuncta sunt, maximas agimus gratias.
 
 
-[0516A] {#pl.29.0516a}
+[516A] {#pl.29.516a}
 Et ego in infirmitate constitutus, vestri autem memor benigne, reversus de Persidis locis, et infirmitate gravi apprehensus, necessarium duxi pro communi utilitate curam habere:
 Non desperans memetipsum, sed spem multam habens effugiendi infirmitatem.
 Respiciens autem quod et pater meus, quibus temporibus in locis superioribus ducebat exercitum, ostendit qui post se susciperet [Al. suscipiet] principatum:
@@ -4951,7 +4950,7 @@ Ad haec, considerans de proximo potentes quosque, et vicinos temporibus insidian
 Oro itaque vos, et peto memores beneficiorum publice et privatim, ut unusquisque conservet fidem ad me et ad filium meum.
 
 
-[0516B] {#pl.29.0516b}
+[516B] {#pl.29.516b}
 Confido enim eum modeste et humane acturum, et sequentem propositum meum, et communem vobis fore.
 Igitur homicida, et blasphemus pessime percussus, et ut ipse alios tractaverat, peregre in montibus miserabili obitu vita functus est.
 Transferebat autem corpus Philippus collactaneus ejus: qui, metuens filium Antiochi, ad Ptolemaeum Philometorem in Aegyptum abiit.
@@ -4963,7 +4962,7 @@ Aras autem, quas alienigenae per plateas exstruxerant, itemque delubra demolitus
 Et purgato templo, aliud altare fecerunt: et de ignitis lapidibus igne concepto, sacrificia obtulerunt post biennium, et incensum, et lucernas, et panes propositionis posuerunt.
 
 
-[0516C] {#pl.29.0516c}
+[516C] {#pl.29.516c}
 Quibus gestis, rogabant Dominum prostrati in terram, ne amplius talibus malis inciderent: sed et si quando peccassent, ut ab ipso mitius corriperentur, et non barbaris, ac blasphemis hominibus traderentur.
 Qua die autem templum ab alienigenis pollutum fuerat, contigit eadem die purificationem fieri, vigesima quinta mensis, qui fuit Casleu.
 Et cum laetitia diebus octo egerunt in modum tabernaculorum, recordantes quod ante modicum temporis diem solemnem tabernaculorum in montibus et in speluncis more bestiarum egerant.
@@ -4973,7 +4972,7 @@ Et Antiochi quidem, qui appellatus est Nobilis, vitae excessus ita se habuit.
 Nunc autem de Eupatore, Antiochi impii filio, quae gesta sunt narrabimus, breviantes mala quae in bellis gesta sunt.
 
 
-[0516D] {#pl.29.0516d}
+[516D] {#pl.29.516d}
 Hic enim, suscepto regno, constituit super negotia regni Lysiam quemdam, Phoenicis et Syriae militiae principem.
 Nam Ptolemaeus, qui dicebatur Macer, justi tenax, erga Judaeos esse constituit, et praecipue propter iniquitatem quae facta erat in eos, et pacifice agere cum eis.
 Sed ob hoc accusatus ab 18 amicis apud Eupatorem, cum frequenter proditor audiret, eo quod Cyprum creditam sibi a Philometore deseruisset, et ad Antiochum Nobilem translatus etiam ab eo recessisset, veneno vitam finivit.
@@ -4981,7 +4980,7 @@ Gorgias autem, cum esset dux locorum, assumptis advenis, frequenter Judaeos debe
 Judaei vero, qui tenebant opportunas munitiones, fugatos ab Jerosolymis suscipiebant, et bellare tentabant.
 
 
-[0517A] {#pl.29.0517a}
+[517A] {#pl.29.517a}
 Hi vero qui erant cum Machabaeo, per orationes Dominum rogantes, ut esset sibi adjutor, impetum fecerunt in munitiones Idumaeorum.
 Multaque vi insistentes, loca obtinuerunt, occurrentes interemerunt, et omnes simul non minus viginti millibus trucidaverunt.
 Quidam autem, cum confugissent in duas turres valde munitas, omnem apparatum ad repugnandum habentes,
@@ -4990,7 +4989,7 @@ Hi vero, qui cum Simone erant, cupiditate ducti, a quibusdam, qui in turribus er
 Cum autem Machabaeo nuntiatum esset quod factum est, principibus populi congregatis, accusavit, quod pecunia fratres vendidissent, adversariis eorum dimissis.
 
 
-[0517B] {#pl.29.0517b}
+[517B] {#pl.29.517b}
 Hos igitur proditores factos interfecit, et confestim duas turres occupavit,
 Armis autem, ac manibus omnia prospere agendo in duabus munitionibus plus quam viginti millia peremit.
 At Timotheus, qui prius a Judaeis fuerat superatus, convocato exercitu peregrinae multitudinis, et congregato equitatu Asiano, advenit quasi armis Judaeam capturus.
@@ -5000,7 +4999,7 @@ Et ita post orationem, sumptis armis, longius de civitate procedentes, et proxim
 Primo autem solis ortu utrique commiserunt: isti quidem victoriae, et prosperitatis sponsorem cum virtute Dominum habentes: illi autem ducem belli animum habebant.
 
 
-[0517C] {#pl.29.0517c}
+[517C] {#pl.29.517c}
 Sed, cum vehemens pugna esset, apparuerunt adversariis de coelo viri quinque in equis, frenis aureis decori, ducatum Judaeis praestantes:
 Ex quibus duo Machabaeum medium habentes, armis suis circumseptum incolumem conservabant: in adversarios autem tela, et fulmina jaciebant, ex quo et caecitate confusi, et repleti perturbatione cadebant.
 Interfecti sunt autem viginti millia quingenti, et equites sexcenti.
@@ -5010,7 +5009,7 @@ At hi, qui intus erant, loci firmitate confisi, supra modum maledicebant, et ser
 Sed cum dies quinta illucesceret, viginti juvenes ex his, qui cum Machabaeo erant, accensi animis propter blasphemiam, viriliter accesserunt ad murum, et feroci animo incedentes ascendebant.
 
 
-[0517D] {#pl.29.0517d}
+[517D] {#pl.29.517d}
 Sed et alii similiter ascendentes, turres, portasque succendere aggressi sunt, atque ipsos maledicos vivos concremare.
 Per continuum autem biduum praesidio vastato, Timotheum occultantem se in quodam repertum loco peremerunt: et fratrem illius Cheraeam, et Apollophanem occiderunt.
 Quibus gestis, in hymnis et confessionibus benedicebant Dominum, qui magna fecit in Israel, et victoriam dedit illis.
@@ -5021,7 +5020,7 @@ Sed parvo post tempore, Lysias procurator regis, et propinquus, ac negotiorum pr
 Congregatis octoginta millibus, et equitatu universo, veniebat adversus Judaeos, existimans se civitatem quidem captam gentibus habitaculum facturum,
 
 
-[0518A] {#pl.29.0518a}
+[518A] {#pl.29.518a}
 Templum vero in pecuniae quaestum, sicut caetera delubra gentium habiturum, et per singulos annos venale sacerdotium:
 Nusquam recogitans Dei potestatem, sed mente effrenatus in multitudine peditum, et in millibus equitum, et in octoginta elephantis confidebat.
 Ingressus autem Judaeam, et appropians Bethsurae, quae erat in angusto loco, ab Jerosolyma intervallo quinque stadiorum, illud praesidium expugnabat.
@@ -5030,7 +5029,7 @@ Et ipse primus Machabaeus, sumptis armis, caeteros adhortatus est simul secum pe
 Cumque pariter prompto animo procederent, Jerosolymis apparuit praecedens eos eques in veste candida, armis aurcis hastam vibrans.
 
 
-[0518B] {#pl.29.0518b}
+[518B] {#pl.29.518b}
 Tunc omnes simul benedixerunt misericordem Dominum, et convaluerunt animis: non solum homines, sed et bestias ferocissimas, et muros ferreos parati penetrare.
 Ibant igitur prompti, de coelo habentes adjutorem, et miserantem super eos Dominum.
 Leonum autem more impetu irruentes in hostes, prostraverunt ex eis undecim millia peditum, et equitum mille sexcentos.
@@ -5039,7 +5038,7 @@ Et quia non insensatus erat, secum ipse reputans, factam erga se diminutionem, e
 Promisitque se consensurum omnibus quae justa sunt, et regem compulsurum amicum fieri.
 
 
-[0518C] {#pl.29.0518c}
+[518C] {#pl.29.518c}
 Annuit autem Machabaeus precibus Lysiae, in omnibus utilitati consulens: et quaecumque Machabaeus scripsit Lysiae de Judaeis, ea rex concessit:
 Nam erant scriptae Judaeis epistolae a Lysia quidem hunc modum continentes: Lysias populo Judaeorum salutem.
 Joannes, et Abesalon, qui missi fuerant a vobis, tradentes scripta, postulabant, ut ea, quae per illos significabantur, implerem.
@@ -5050,7 +5049,7 @@ Bene valete. Anno centesimo quadragesimo octavo mensis Dioscori, die vigesima et
 Regis autem epistola ista continebat: Rex Antiochus Lysiae fratri salutem.
 
 
-[0518D] {#pl.29.0518d}
+[518D] {#pl.29.518d}
 Patre nostro inter deos translato, nos volentes eos, qui sunt in regno nostro, sine tumultu agere, et rebus suis adhibere diligentiam,
 Audivimus Judaeos non consensisse patri meo, ut transferrentur ad ritum Graecorum, sed tenere velle suum institutum, ac propterea postulare a nobis concedi sibi legitima sua.
 Volentes igitur hanc quoque gentem quietam esse, statuentes judicavimus, templum restitui illis, ut agerent secundum suorum majorum consuetudinem.
@@ -5060,7 +5059,7 @@ Rex Antiochus senatui Judaeorum, et caeteris Judaeis salutem.
 Si valetis, sic estis ut volumus: sed et ipsi bene valemus.
 
 
-[0519A] {#pl.29.0519a}
+[519A] {#pl.29.519a}
 Adiit nos Menelaus, dicens, velle vos descendere ad vestros, qui sunt apud nos.
 His igitur, qui commeant usque ad diem trigesimum mensis Xanthici, damus dextras securitatis.
 Ut Judaei utantur cibis, et legibus suis, sicut et prius: et nemo eorum ullo modo molestiam patiatur de his, quae per ignorantiam gesta sunt.
@@ -5072,7 +5071,7 @@ De his, quae Lysias cognatus regis concessit vobis, et nos concessimus.
 De quibus autem ad regem judicavit referendum, confestim aliquem mittite, diligentius inter vos conferentes, ut decernamus, sicut congruit vobis: nos enim Antiochiam accedimus.
 
 
-[0519B] {#pl.29.0519b}
+[519B] {#pl.29.519b}
 Ideoque festinate rescribere, ut nos quoque sciamus cujus estis voluntatis.
 Bene valete. Anno centesimo quadragesimo octavo, quinta decima die mensis Xanthici.
 
@@ -5084,7 +5083,7 @@ Joppitae vero tale quoddam flagitium perpetrarunt: rogaverunt Judaeos, cum quibu
 Secundum commune itaque decretum civitatis, et ipsis acquiescentibus, pacisque causa nihil suspectum habentibus, cum in altum processissent, submerserunt non minus ducentos:
 
 
-[0519C] {#pl.29.0519c}
+[519C] {#pl.29.519c}
 Quam crudelitatem Judas in suae gentis homines factam, ut cognovit, praecepit viris, qui erant cum ipso: et invocato justo judice Deo,
 Venit adversus interfectores fratrum, et portum quidem noctu succendit, scaphas exussit, eos autem, qui ab igne refugerant, gladio peremit.
 Et cum haec ita egisset, discessit quasi iterum reversurus, et universos Joppitas eradicaturus.
@@ -5094,7 +5093,7 @@ Inde cum jam abiissent novem stadiis, et iter facerent ad Timotheum, commiserunt
 Cumque pugna valida fieret, et auxilio Dei prospere cessisset, residui Arabes victi, petebant a Juda dexteram sibi dari, promittentes se pascua daturos, et in caeteris profuturos.
 
 
-[0519D] {#pl.29.0519d}
+[519D] {#pl.29.519d}
 Judas autem, arbitratus vere in multis eos utiles, promisit pacem: dextrisque acceptis, discessere ad tabernacula sua.
 Aggressus est autem et civitatem quamdam firmam pontibus murisque circumseptam, quae a turbis habitabatur gentium promiscuarum, cui nomen Casphin.
 Hi vero, qui intus erant, confidentes in stabilitate murorum, et apparatu alimoniarum, remissius agebant, maledictis lacessentes Judam, et blasphemantes, ac loquentes quae fas non est.
@@ -5102,7 +5101,7 @@ Machabaeus autem, invocato magno mundi Principe, qui sine arietibus, et machinis
 Et capta civitate per Domini voluntatem, innumerabiles caedes fecit, ita ut adjacens stagnum stadiorum duorum latitudinis, sanguine interfectorum fluere videretur.
 
 
-[0520A] {#pl.29.0520a}
+[520A] {#pl.29.520a}
 Inde discesserunt stadia septingenta quinquaginta, et venerunt in Characa ad eos, qui dicuntur Tubianaei, Judaeos:
 Et Timotheum quidem in illis locis non comprehenderunt, nulloque negotio perfecto regressus est, relicto in quodam loco firmissimo praesidio.
 Dositheus autem, et Sosipater, qui erant duces cum Machabaeo, peremerunt a Timotheo relictos in praesidio, decem millia viros,
@@ -5111,7 +5110,7 @@ Cognito autem Judae adventu, Timotheus praemisit mulieres, et filios, et reliquu
 Cumque cohors Judae prima apparuisset, timor hostibus incussus est, ex praesentia Dei, qui universa conspicit, et in fugam versi sunt alius ab alio, ita ut magis a suis dejicerentur, et gladiorum suorum ictibus debilitarentur.
 
 
-[0520B] {#pl.29.0520b}
+[520B] {#pl.29.520b}
 Judas autem vehementer instabat puniens profanos, et prostravit ex eis triginta millia virorum.
 Ipse vero Timotheus incidit in partes Dosithei, et Sosipatris: et multis precibus postulabat, ut vivus dimitteretur, eo quod multorum ex Judaeis parentes haberet, ac fratres, quos morte ejus decipi eveniret.
 Et cum fidem dedisset restituturum se eos secundum constitutum, illaesum eum dimiserunt propter fratrum salutem.
@@ -5120,7 +5119,7 @@ Post horum fugam, et necem, movit exercitum ad Ephron civitatem munitam, in qua 
 Sed cum Omnipotentem invocassent, qui potestate sua vires hostium confringit, ceperunt civitatem: et ex eis, qui intus erant, viginti quinque millia prostraverunt.
 
 
-[0520C] {#pl.29.0520c}
+[520C] {#pl.29.520c}
 Inde ad civitatem Scytharum abierunt, quae ab Jerosolymis sexcentis stadiis aberat.
 Contestantibus autem his, qui apud Scythopolitas erant, Judaeis, quod benigne ab eis haberentur, etiam temporibus infelicitatis quod modeste secum egerint:
 Gratias agentes eis, et exhortati etiam de caetero erga genus suum benignos esse, venerunt Jerosolymam, die solemni septimanarum instante:
@@ -5130,7 +5129,7 @@ Quibus congressis, contigit paucos ruere Judaeorum.
 Dositheus vero quidam de Bacenoris eques, vir fortis, Gorgiam tenebat: et cum vellet illum capere vivum, eques quidam de Thracibus irruit in eum, humerumque ejus amputavit, atque ita Gorgias effugit in Maresa.
 
 
-[0520D] {#pl.29.0520d}
+[520D] {#pl.29.520d}
 At illis, qui cum Esdrin erant, diutius pugnantibus et fatigatis, invocavit Judas Dominum adjutorem, et ducem belli fieri:
 Incipiens voce patria, et cum hymnis clamorem extollens, fugam Gorgiae militibus incussit. Judas autem, collecto exercitu, venit in civitatem Odollam: et, cum septima dies superveniret, secundum consuetudinem purificati, in eodem loco sabbatum egerunt.
 Et sequenti die venit cum suis Judas, ut corpora prostratorum tolleret, et cum parentibus poneret in sepulcris paternis.
@@ -5139,7 +5138,7 @@ Omnes itaque benedixerunt justum judicium Domini, qui occulta fecerat manifesta.
 Atque ita ad preces conversi, rogaverunt, ut id, quod factum erat, delictum oblivioni traderetur. At vero fortissimus Judas hortabatur populum conservare se sine peccato, sub oculis videntes, quae facta sunt pro peccatis eorum, qui prostrati sunt.
 
 
-[0521A] {#pl.29.0521a}
+[521A] {#pl.29.521a}
 Et facta collatione, duodecim millia drachmas argenti misit Jerosolymam offerri pro peccatis mortuorum sacrificium, bene et religiose de resurrectione cogitans.
 ( Nisi enim eos, qui ceciderant, resurrecturos speraret, superfluum videretur, et vanum orare pro mortuis. )
 Et quia considerabat quod hi, qui cum pietate dormitionem acceperant, optimam haberent repositam gratiam:
@@ -5150,7 +5149,7 @@ CAPUT XIII.
 Anno centesimo quadragesimo nono, cognovit Judas Antiochum Eupatorem venire cum multitudine adversus Judaeam,
 
 
-[0521B] {#pl.29.0521b}
+[521B] {#pl.29.521b}
 Et cum eo Lysiam procuratorem, et praepositum negotiorum, secum habentem peditum centum decem millia, et equitum quinque millia, et [Al. tac. et] elephantos viginti duos, currus cum falcibus trecentos.
 Commiscuit autem se illis et Menelaus: et cum multa fallacia deprecabatur Antiochum, non pro patriae salute, sed sperans se constitui in principatum.
 Sed rex regum suscitavit animos Antiochi in peccatorem: et suggerente Lysia hunc esse causam omnium malorum, jussit (ut eis est consuetudo) apprehensum in eodem loco necari.
@@ -5160,7 +5159,7 @@ Et tali lege praevaricatorem legis contigit mori, nec terrae dari Menelaum.
 Et quidem satis juste: nam quia multa erga aram Dei delicta commisit, cujus ignis, et cinis erat sanctus, ipse in cineris morte damnatus est.
 
 
-[0521C] {#pl.29.0521c}
+[521C] {#pl.29.521c}
 Sed rex mente effrenatus veniebat, nequiorem se patre suo Judaeis ostensurus.
 Quibus Judas cognitis, praecepit populo, ut die ac nocte Dominum invocarent, qui, sicut semper, et nunc adjuvaret eos:
 Quippe qui lege, et patria, sanctoque templo privari vererentur: ac populum, qui nuper paululum respirasset, ne sineret blasphemis rursus nationibus subdi.
@@ -5169,7 +5168,7 @@ Ipse vero cum senioribus cogitavit prius quam rex admoveret exercitum ad Judaeam
 Dans itaque potestatem omnium Deo mundi creatori, et exhortatus suos, ut fortiter dimicarent, et usque ad mortem pro legibus, templo, civitate, patria, et civibus starent, circa Modin exercitum constituit.
 
 
-[0521D] {#pl.29.0521d}
+[521D] {#pl.29.521d}
 Et dato signo suis Dei victoriae, juvenibus fortissimis electis, nocte aggressus aulam regiam, in castris interfecit viros quatuor millia, et maximum elephantorum cum his qui superpositi fuerant:
 Summoque metu, ac perturbatione hostium castra replentes, rebus prospere gestis, abierunt.
 Hoc autem factum est die illucescente, adjuvante eum Domini protectione.
@@ -5179,7 +5178,7 @@ His autem, qui intus erant, Judas necessaria mittebat.
 Enuntiavit autem mysteria hostibus Rhodocus quidam de Judaico exercitu, qui requisitus comprehensus est, et conclusus.
 
 
-[0522A] {#pl.29.0522a}
+[522A] {#pl.29.522a}
 Iterum rex sermonem habuit ad eos, qui erant in Bethsuris: dextram dedit: accepit: abiit:
 Commisit cum Juda: superatus est. Ut autem cognovit rebellasse Philippum Antiochiae, qui relictus erat super negotia, mente consternatus, Judaeos deprecans, subditusque eis, jurat de omnibus, quibus justum visum est: et reconciliatus obtulit sacrificium, honoravit templum, et munera posuit:
 Machabaeum amplexatus est, et fecit eum a Ptolemaide usque ad Gerrenos ducem et principem.
@@ -5191,7 +5190,7 @@ CAPUT XIV.
 Sed post triennii tempus cognovit Judas, et qui cum eo erant, Demetrium Seleuci cum multitudine valida, et navibus, per portum Tripolis ascendisse ad loca opportuna.
 
 
-[0522B] {#pl.29.0522b}
+[522B] {#pl.29.522b}
 Et tenuisse regiones adversus Antiochum, et ducem ejus Lysiam.
 Alcimus autem quidam, qui summus sacerdos fuerat, sed voluntarie coinquinatus est temporibus commixtionis, considerans nullo modo sibi esse salutem, neque accessum ad altare.
 Venit ad regem Demetrium centesimo quinquagesimo anno, offerens ei coronam auream, et palmam, super haec et thallos, qui templi esse videbantur. Et ipsa quidem die siluit.
@@ -5199,7 +5198,7 @@ Tempus autem opportunum dementiae suae nactus, convocatus a Demetrio ad consiliu
 Respondit: Ipsi, qui dicuntur Assidaei Judaeorum, quibus praeest Judas Machabaeus, bella nutriunt, et seditiones movent, nec patiuntur regnum esse quietum.
 
 
-[0522C] {#pl.29.0522c}
+[522C] {#pl.29.522c}
 Nam et ego defraudatus parentum gloria (dico autem summo sacerdotio), huc veni.
 Primo quidem utilitatibus regis fidem servans, secundo autem etiam [Al. tac. etiam] civibus consulens. nam illorum pravitate universum genus nostrum non minime vexatur.
 Sed oro, his singulis, o rex, cognitis, et regioni, et generi secundum humanitatem tuam pervulgatam omnibus prospice.
@@ -5210,7 +5209,7 @@ Datis mandatis, ut ipsum quidem Judam caperet: eos vero, qui cum illo erant, dis
 Tunc gentes, quae de Judaea fugerant Judam, gregatim se Nicanori miscebant, miserias, et clades Judaeorum prosperitates rerum suarum existimantes.
 
 
-[0522D] {#pl.29.0522d}
+[522D] {#pl.29.522d}
 Audito itaque Judaei Nicanoris adventu, et conventu nationum, conspersi terra rogabant eum, qui populum suum constituit, ut in aeternum custodiret, quique suam portionem signis evidentibus protegit.
 Imperante autem duce, statim inde moverunt, conveneruntque ad castellum Dessau.
 Simon vero frater Judae commiserat cum Nicanore: sed conterritus est repentino adventu adversariorum.
@@ -5219,7 +5218,7 @@ Quamobrem praemisit Posidonium, et Theodosium [Al. Theodotium], et Matthiam, ut 
 Et cum diu de his consilium ageretur, et ipse dux ad multitudinem retulisset, omnium una fuit sententia amicitiis annuere.
 
 
-[0523A] {#pl.29.0523a}
+[523A] {#pl.29.523a}
 Itaque diem constituerunt, qua secreto inter se agerent, et singulis sellae prolatae sunt, et positae.
 Praecepit autem Judas armatos esse locis opportunis, ne forte ab hostibus repente mali aliquid oriretur: et congruum colloquium fecerunt.
 Morabatur autem Nicanor Jerosolymis, nihilque inique agebat, gregesque turbarum, quae congregatae fuerant, dimisit.
@@ -5229,7 +5228,7 @@ Alcimus autem, videns charitatem illorum ad invicem, et conventiones, venit ad D
 Itaque rex exasperatus, et pessimis hujus criminationibus irritatus, scripsit Nicanori, dicens, graviter quidem se ferre de amicitiae conventione; jubere tamen Machabaeum citius vinctum mittere Antiochiam.
 
 
-[0523B] {#pl.29.0523b}
+[523B] {#pl.29.523b}
 Quibus cognitis, Nicanor consternabatur, et graviter ferebat, si ea, quae convenerant, irrita faceret, nihil laesus a viro,
 Sed quia regi resistere non poterat, opportunitatem observabat, qua praeceptum perficeret.
 At Machabaeus, videns secum austerius agere Nicanorem, et consuetum occursum ferocius exhibentem, intelligens non ex bono esse austeritatem istam, paucis suorum congregatis, occultavit se a Nicanore.
@@ -5238,7 +5237,7 @@ Quibus cum juramento dicentibus, nescire se ubi esset qui quaerebatur extendens 
 Juravit, dicens: Nisi Judam mihi vinctum tradideritis, istud Dei fanum in planitiem deducam et altare effodiam, et templum hoc Libero patri consecrabo.
 
 
-[0523C] {#pl.29.0523c}
+[523C] {#pl.29.523c}
 Et his dictis abiit. Sacerdotes autem protendentes manus in coelum, invocabant eum, qui semper propugnator esset gentis ipsorum, haec dicentes:
 Tu, Domine universorum, qui nullius indiges, voluisti templum habitationis tuae fieri in nobis.
 Et nunc, sancte sanctorum omnium Domine, conserva in aeternum impollutam domum istam, quae nuper mundata est.
@@ -5249,7 +5248,7 @@ Putabat enim, si illum decepisset, se cladem Judaeis maximam illaturum.
 Turbis autem irruere in domum ejus, et januam disrumpere, atque ignem admovere cupientibus, cum jam comprehenderetur, gladio se petiit,
 
 
-[0523D] {#pl.29.0523d}
+[523D] {#pl.29.523d}
 Eligens notabiliter mori potius, quam subditus fieri peccatoribus, et contra natales suos indignis injuriis agi.
 Sed cum per festinationem non certo ictu plagam dedisset, et turbae intra ostia irrumperent, recurrens audacter ad murum, praecipitavit semetipsum viriliter in turbas:
 Quibus velociter locum dantibus casui ejus, venit per mediam cervicem:
@@ -5259,7 +5258,7 @@ Et stans supra quamdam petram praeruptam, et jam exsanguis effectus, complexus i
 ### CAPUT XV.
 
 
-[0524A] {#pl.29.0524a}
+[524A] {#pl.29.524a}
 CAPUT XV.
 Nicanor autem, ut comperit Judam esse in locis Samariae, cogitavit cum omni impetu die sabbati committere bellum.
 Judaeis vero, qui illum per necessitatem sequebantur, dicentibus: Ne ita ferociter, et barbare feceris, sed honorem tribue diei sanctificationis, et honora eum, qui universa conspicit:
@@ -5270,7 +5269,7 @@ Et Nicanor quidem cum summa superbia erectus, cogitaverat commune tropaeum statu
 Machabaeus autem semper confidebat cum omni spe auxilium sibi a Deo affuturum.
 
 
-[0524B] {#pl.29.0524b}
+[524B] {#pl.29.524b}
 Et hortabatur suos, ne formidarent ad adventum nationum, sed in mente haberent adjutoria sibi facta de coelo, et nunc sperarent ab Omnipotente sibi affuturam victoriam.
 Et allocutus eos de Lege, et Prophetis, admonens etiam certamina, quae fecerant prius, promptiores constituit eos.
 Et ita animis eorum erectis, simul ostendebat gentium fallaciam, et juramentorum praevaricationem.
@@ -5278,7 +5277,7 @@ Singulos autem illorum armavit, non clypei, et hastae munitione, sed sermonibus 
 Erat autem hujuscemodi visus: Oniam, qui fuerat summus sacerdos, virum bonum et benignum, verecundum visu, modestum moribus, et eloquio decorum, et qui a puero in virtutibus exercitatus sit, manus protendentem, orare pro omni populo Judaeorum:
 
 
-[0524C] {#pl.29.0524c}
+[524C] {#pl.29.524c}
 Post hoc apparuisse et alium virum aetate, et gloria mirabilem, et magni decoris habitudine circa illum:
 Respondentem vero Oniam dixisse: Hic est fratrum amator, et populi Israel: hic est, qui multum orat pro populo, et universa sancta civitate, Jeremias propheta Dei.
 Extendisse autem Jeremiam dextram, et dedisse Judae gladium aureum, dicentem:
@@ -5288,7 +5287,7 @@ Erat enim pro uxoribus, et filiis, itemque pro fratribus, et cognatis minor soll
 Sed et eos, qui in civitate erant, non minima sollicitudo habebat pro his, qui congressuri erant.
 
 
-[0524D] {#pl.29.0524d}
+[524D] {#pl.29.524d}
 Et, cum jam omnes sperarent judicium futurum, hostesque adessent, atque exercitus esset ordinatus, bestiae, equitesque opportuno in loco compositi,
 Considerans Machabaeus adventum multitudinis, et apparatum varium armorum, et ferocitatem bestiarum, extendens manus in coelum, prodigia facientem Dominum invocavit, qui non secundum armorum potentiam, sed prout ipsi placet, dat dignis victoriam.
 Dixit autem invocans hoc [Al. in hoc] modo: Tu, Domine, qui misisti angelum tuum sub Ezechia rege Juda, et interfecisti de castris Sennacherib centum octoginta quinque millia:
@@ -5297,7 +5296,7 @@ Ut metuant qui cum blasphemia veniunt adversus sanctum populum tuum. Et hic quid
 Nicanor autem, et qui cum ipso erant, cum tubis et canticis admovebant.
 
 
-[0525A] {#pl.29.0525a}
+[525A] {#pl.29.525a}
 Judas vero, et qui cum eo erant, invocato Deo, per orationes congressi sunt:
 Manu quidem pugnantes, sed Dominum cordibus orantes, prostraverunt non minus triginta quinque millia, praesentia Dei magnifice delectati:
 Cumque cessassent, et cum gaudio redirent, cognoverunt Nicanorem ruisse cum armis suis.
@@ -5308,7 +5307,7 @@ Et ostenso capite Nicanoris, et manu nefaria, quam extendens contra domum sancta
 Linguam impii Nicanoris praecisam jussit particulatim avibus dari: manum autem dementis contra templum suspendi.
 
 
-[0526A] {#pl.29.0526a}
+[526A] {#pl.29.526a}
 Omnes igitur coeli benedixerunt Dominum, dicentes: Benedictus, qui locum suum incontaminatum servavit.
 Suspendit autem Nicanoris caput in summa arce, ut evidens esset, et manifestum signum auxilii Dei.
 Itaque omnes communi consilio decreverunt nullo modo diem istum absque celebritate praeterire.
@@ -5319,5 +5318,5 @@ Sicut enim vinum semper bibere, aut semper aquam, contrarium est: alternis autem
 Expliciunt libri Machabaeorum.
 
 
-[29] {#pl.29.29}
+[29] {#pl.29.29.2}
 Quod est in Graeco neutrius generis, πνεῦμα, in Latino masculino est, spiritus: debueratque pronomenτοῦτο, quod ad πνεῦμα refertur, hic in Latinum cohaerenter verti per hoc. Haud recte alii libri virorum legunt: Graecoζώντων contradicente. Augustinus de Doctrina Christiana l. II, c. 12, n. 18: Hinc est etiam illud, quoniam μόσχος (Edit. perperam κόχος) Graece vitulus dicitur, μοσχεύματα quidam non intellexerunt esse plantationes, et vitulamina interpretati sunt: qui error tam multos codices praeoccupavit, ut vix inveniatur aliter scriptum, et tamen sententia manifestissima est, quia clarescit consequentibus verbis: Namque adulterinae plantationes non dabunt radices alias, convenientius dicitur, quam vitulamina, quae pedibus in terra gradiuntur, et non haerent radicibus. Editi alii libri perperam consummati: contra Gr.ἀτελέστατοι. Alii editi libri, veritatem, longius a Graeco ἀνδρίαν. Perperam Hentenii codices coinquinatum. Perperam in aliis est libris beneficia. Est autem et Graece φαρμακίας. Duo isthaec verba, Domine, exsiliens, vetustiores editi libri non agnoscunt: sed neque in Graeco sunt textu, qui tantum habet, Ὁ παντοδύναμός σου λόγος ἀπ οὐρανῶν ἐκ θρόνων βασιλείων, κ. τ. λ. Ita habet et Graecus ἀλλαχῆ: Latini autem libri plerique, ibi. Addunt editi quidam libri sua, quod et Graecus textus pronomen tacet. Praeferunt alii libri accessus. Hentenii codices editi, disciplinatorum: refragantibus recto sensu, Graecoque ipso textu ἁμαρτωλῶν. Olim erat ad carnem vitiose. Interserunt Latini alii codices suo: Graecus vero textus tantum habet, πορεύεσθαι ὀπίσω Κυρίου, ambulare post Dominum. Editi alii libri, ejecit eos, et inde cepit, etc., minus vere. Tacent editi alii libri hic et voculam, moxque ipsum illuc adverbium: cum in Graeco tamen utrumque resonet. Praeferunt alii libri datis: in Graeco autem est, ὑποτάξας. Ita et Graecus praefert ὑπὸ τῶν φίλων: vulgati autem alii libri habent ab inimicis. Voculas et istis vulgati alii libri tacent, quae sunt tamen in Graeco, τούτοις τε καὶ τοῖς παρ ἐμοῦ, κ. τ. λ.

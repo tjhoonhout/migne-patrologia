@@ -1,17 +1,17 @@
 ---
-id: pl.018.4422
-sigla: pl.18.order-of-things-contained-in-the-grammar
+id: pl.018.4422.la
+work: pl.018.4422
 title: "Order of things contained in the Grammar"
-work: "Order of things contained in the Grammar"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4422.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Order of things contained in the Grammar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: The Editors  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Ordo rerum quae in Grammaticam continentur
 ORDO RERUM, QUAE IN GRAMMATICA CONTINENTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.104.147
-sigla: pl.104.small-charter-to-lothair
+id: pl.104.147.la
+work: pl.104.147
 title: "Small Charter to Lothair"
-work: "Small Charter to Lothair"
 creator: "Agobard of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
+authority-type: father
+edition: "PL 104"
 columns: "104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/147.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Small Charter to Lothair
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.104.colN}"
 **Author**: Agobard of Lyon  
 **Series**: PL 104  
 **Columns**: 104  
-
 [104] {#pl.104.104}
 Chartula ad Lotharium
 AGOBARDI CHARTULA Porrecta Lothario Augusto in synodo Compendiensi, anno 832.

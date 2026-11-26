@@ -1,17 +1,17 @@
 ---
-id: pl.021.7412
-sigla: pl.21.charter-of-purgation
+id: pl.021.7412.la
+work: pl.021.7412
 title: "Charter of Purgation"
-work: "Charter of Purgation"
 creator: "Pelagius haeresiarcha"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7412.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Charter of Purgation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Pelagius haeresiarcha  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Chartula purgationis
 EPISTOLA, SEU CHARTULA PURGATIONIS, AD SANCTUM AUGUSTINUM.

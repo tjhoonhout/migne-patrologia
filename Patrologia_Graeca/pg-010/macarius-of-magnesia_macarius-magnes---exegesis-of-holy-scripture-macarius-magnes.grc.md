@@ -1,17 +1,17 @@
 ---
-id: pg.010.169
-sigla: pg.10.macarius-magnes---exegesis-of-holy-scripture-macarius-magnes
+id: pg.010.169.grc
+work: pg.010.169
 title: "Macarius Magnes - Exegesis of Holy Scripture (Macarius Magnes - Exegetica in sacram Scripturam)"
-work: "Macarius Magnes - Exegesis of Holy Scripture (Macarius Magnes - Exegetica in sacram Scripturam)"
 creator: "Macarius of Magnesia"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 10"
+authority-type: father
+edition: "PG 10"
 columns: "1343–1405"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/169.xml)"
 status: current
-anchors: "sigla.reference — {#pg.10.colN}"
+anchors: "migne-column — {#pg.10.colN}"
 ---
 
 # Macarius Magnes - Exegesis of Holy Scripture (Macarius Magnes - Exegetica in sacram Scripturam)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.10.colN}"
 **Author**: Macarius of Magnesia  
 **Series**: PG 10  
 **Columns**: 1343–1405  
-
 [1343] {#pg.10.1343}
 θηρωμένη· καὶ πολλάκις ὀκνοῦντά τινα ὑπ' αἰδοῦς, καὶ διὰ τὸ μὴ βούλεσθαι βαρὺν ἑτέρῳ γενέσθαι τὸν εὖ πασχεῖν παραιτούμενον, καὶ μᾶλλον αὐτὸν δυσφορεῖν στέργοντα τοῖς ἰδίοις ἀλγεινοῖς, ὑπὲρ τοῦ μὴ πράγματά τινι καὶ ὄχλησιν παρασχεῖν, ὁ πλήρης ἀγάπης καθικέτευσεν ἀνασχέσθαι, καὶ ὑπομένειν ὡς ἀδικούμενον καὶ ἐπικουρούμενον καὶ χάριν ἄλλῳ μεγίστην, οὐχ ἑαυτῷ παρασχεῖν τὸ ἑαυτοῦ δι' ἐκείνου λοφῆσαι κακόν.
 

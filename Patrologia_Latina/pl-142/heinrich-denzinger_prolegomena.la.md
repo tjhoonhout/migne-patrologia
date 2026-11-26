@@ -1,17 +1,17 @@
 ---
-id: pl.142.3790
-sigla: pl.142.prolegomena
+id: pl.142.3790.la
+work: pl.142.3790
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Heinrich Denzinger"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3790.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Heinrich Denzinger  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Prolegomena
 PROLEGOMENA.
@@ -28,105 +27,105 @@ PROLEGOMENA.
 I. De S. Brunonis Vita et rebus gestis.
 
 
-[0009A] {#pl.142.0009a}
+[9A] {#pl.142.9a}
 1. S. Bruno ( Brun ) Herbipolensis s. Wirzeburgensis episcopus, ex illustri ducum Saxoniae, Franconiae et Carinthiae prosapia, quae Ottones et Franconicos Caesares germinavit, ortus est, patre Conrado I, Carinthiae duce et matre Mathilde, Hermanni II ducis Alamannorum, filia. Consanguineos habuit Gregorium V, summum pontificem et imperatores Conradum II et Henricum III. Quae genealogia ut uno intuitu pateat, integrum arborem subjicimus.
 
 
-[0010A] {#pl.142.0010a}
+[10A] {#pl.142.10a}
 Brunonem nostrum filium fuisse Conradi I ex Mathilde, ex iis patet, quae Hermannus Contractus ad a. 1034 de ejus genere tradit 1 , eum filium fuisse ex Mathilde Cuonradi ducis, si conferas cum iis quae ad a. 1024 de juniore Conrado prodit 2 , eum item filium fuisse Cuonradi ducis ex Mathilde. Ex quo recte conclusit P. Aemilianus Wssermann 3 , Brunonem nostrum et Conradum II, Carinthiae ducem, ejusdem patris ac matris filios fuisse. Hinc patet quantopere errent ii 4 , qui Conradum II patrem Brunonis faciunt, quod et ex eo capite falsum esse apparet, quod Conradus iste anno 1039 immatura mortae, ut aiunt annales Hildesienses 5 defunctus sit, Bruno vero jam canus a. 1045 diem supremum obierit. Patet porro falsissimum esse, Brunonem ex comitibus de Querfurt fuisse oriundum 6 , vel matrem habuisse Mathildem de Quernfurt, filiam Gebhardi de Quernfurt et Sophiae de Mansfeld, ut alii 7 autumarunt. Fabula ista licet a multis et gravibus auctoribus tradatur, nullis tamen antiquitatis monumentis nititur, imo tabulis Quernfurtensium genealogicis 8 refutatur et exinde ortum traxit; quod Brunonem nostrum quidam cum S. Brunone, episcopo et martyre atque Borussiae apostolo a. 1009 pro fide interfecto, qui revera comes de Quernfurt fuit, confuderint, alii vero, licet utrumque distinguerent, fama illa Brunonem Herbipolensem ex eadem Quernfurtensium stirpe fuisse, decepti, genealogiam composuerint, quae omni caret fundamento.
 
 
-[0011B] {#pl.142.0011b}
+[11B] {#pl.142.11b}
 Ex eadem sancti nostri genealogia verosimile fit admodum, eum nomen Brunonis a patruo Brunone, qui postea Gregorius papa V fuit, sortitum fuisse.
 2. Quid ante episcopatum gesserit Bruno, memoria prorsus intercidit, nisi quod eum praepositum VII summi templi Goslariensis fuisse, ex monachi Hamerslebiensis narratione de basilica Goslariensi ejusque praepositis 9 discamus.
 3. Cum Conradus II imperator a. 1034 Quadragesimae tempore Wirzeburgi comitia celebraret 10 patruelem suum Brunonem, consentiente unanimiter clero 11 in Meginhardi defuncti locum, ecclesiae Herbipolensi praeponi curavit et in ejus gratiam iisdem in comitiis sedis privilegia amplissime confirmavit 12 . Bruno vero in die Paschae 13 quae tunc 14 Aprilis fuit S. Burchardi locum, episcopus XIX, occupavit; porro feria quinta post Pascha Meinungae homagium suscepisse 14 et a Gebhardo IV comite de Henneberg, mareschalli munere pro more fungente introductum fuisse 15 , memoriae traditum est.
 
 
-[0012A] {#pl.142.0012a}
+[12A] {#pl.142.12a}
 Non desunt, qui anno 1033 16 episcopum factum dicant, diversumque diem incoepti episcopatus tradant 17 .
 Verum probatissimi quique auctores 18 in annum 1034 consentiunt. Cumque certum sit, Brunonem 27 Maii 1045 diem supremum obiisse, porro eum annos 11, mensem 1, dies 14 in cathedra Herbipolensi sedisse, dubitari nequit, eum a. 1034 episcopatu potitum fuisse, cum tantidem temporis a 14 Aprilis 1034 ad 27 Maii 1045 usque defluxerit.
 3*. Bruno, in episcopum promotus, vere se a Deo datum, ut eum Annales Hildesienses 19 vocant, ostendit: « Vir erat, ut ait Trithemius 20 , per omnia Deo et hominibus acceptus, justus, doctus et christianae legis cultor et propagator integerrimus. » Episcopus factus, pergit idem abbas Spanheimensis « in omni sanctitate et justitia omni tempore diligentissime studuit et omne bonum quod verbo docuit, prius opere demonstravit. »
 
 
-[0012B] {#pl.142.0012b}
+[12B] {#pl.142.12b}
 Eluxit vero praesertim inter sanctissimi viri virtute eximius quidam cultus divini zelus. Hinc elaboratum magno labore opus, cui praeludimus, in Psalmos, quod S. Kiliano offerens ecclesiae suae cathedrali donavit; huic vel consecrata maxima solemnitate vel extructa atque ornata summa liberalitate templa.
 Anno Christi 1034, 7 sept. Bruno sacellum S. Benedicti monasterii in Schwarzach a Wolfgero abbate extructum consecravit 21 .
 Anno 1036, 8 kal. Jun. dedicationi ecclesiae Bustorfianae apud Paderbornam Bruno a Meinwerko episcopo adscitus una cum S. Bardone Moguntino et Herimannus Coloniensi archiepiscopis interfuit, quorum adhibito consilio se ecclesiam cum canonicorum collegio extruxisse in diplomate donationis testatus S. Meinwerkus, Paderbonensis episcopus 22 .
 
 
-[0013A] {#pl.142.0013a}
+[13A] {#pl.142.13a}
 Eodem anno 1036 die 15 Aug. curiam quamdam in Paderbornensi episcopatu sitam Sunrgk nomine quam ex paterna haereditate, facta cum fratre partitione 23 , possidebat, quae, teste Frisio, 200 marcas argenti 24 ferebat Deo et S. Kiliano obtulit, hoc est ecclesiae suae cathedrali quae tunc S. Kiliani vocabatur, donavit; duplexque praeterea tributum ex eadem villa singulis annis ecclesiae ejusque clero solvendum procuravit. Cujus donationis diploma authenticum prolegomenis nostris integrum subdidimus. Quae ut magis firmarentur, Bruno nedum in festo S. Johannis Baptistae post sermonem ad populum habitum, id se facturum publice edixit, ut si quid a quoquam objici posset, libere proferendi tempus haberet; sed Moguntiam etiam proficiscens subsistentes ibidem Conradum II imperatorem et episcopos S. Bardonem Maguntinum et Rothonem Paderbornensem, ut Herbipoli festum Virginis Assumptae secum celebrarent et donationi ut testes assisterent, invitaverat 25 . Imo et tabulae aereae insculptam in ecclesia Sunvyk affigi curavit. Ea tamen praedia postmodum ad episcopos Paderbornenses cesserunt, jamque saeculo XVI ineunte apud Herbipolenses, amplius non erant 26 .
 
 
-[0013B] {#pl.142.0013b}
+[13B] {#pl.142.13b}
 Die Pentecostes anni 1042 ecclesiam S. Burchardi Herbipolitanam a Willemutho, ejusdem monasterii abbate, 1033 incoeptam et modo feliciter ad fastigium perductam in honorem S. Trinitatis, S. Crucis, Mariae Deiparae, S. Andreae apostoli, S. Burchardi et S. Remigii dedicavit, assistentibus Suidgero, Bambergensi episcopo, qui postea Clemens II summus pontifex fuit, Heriberto Eichstettensi, Severo Pragensi, Cadalo Citizensi, et Ehrenfrido Bullanensi 27 .
 
 
-[0014A] {#pl.142.0014a}
+[14A] {#pl.142.14a}
 Eodem anno 1042, die S. Burchardo sacra, quae est 14 Oct. a Gozonanno, Eichstettensi episcopo, invitatus, astitit dedicationi ecclesiae S. Walburgis. Cumque episcopus iste tertio post die praematura morte, abreptus fuisset, Brunoni sepeliendi officium obtigit 28 .
 Plurimas denique ecclesias et scholas in propria diocesi vel extruxit vel redditibus dotavit 29 .
 Maximam vero sanctissimi praesulis solertiam ipsa cathedralis ecclesia sibi vindicavit, quam male structam et vetustate ruinosam a. 1042 30 a fundamentis erigere instituit, totumque patrimonium in extruendam ornandamque impendit 31 anno denique 1043 presbyterium et subjacentem cryptam absolvit 32 . Unde in parte apsidis exteriori adhuc videtur insculptum ejus monogramma, de quo plura postea dicemus. Non id tamen assecutus est piissimus praesul, ut ecclesiam, quam restitui curaverat, ipse Deo consecraret. Antequam iter in Hungariam, quod ultimum fiat, aggrederetur, jam cryptae dedicationem paraverat; verumtamen morte praereptus alteri opus perficiendum reliquit, qui fuit S. Bardo, dictus Chrysostomus, archiepiscopus Moguntinus. Die igitur 15 Junii 1045, quae vigesima prima post Brunonis obitum fuit, consecrata est 33 .
 
 
-[0014C] {#pl.142.0014c}
+[14C] {#pl.142.14c}
 4. Nec minor fuit S. Brunonis in pauperes cura, siquidem ex ejusdem curiae Sunryk dictae redditibus, quibus cathedralem ecclesiam ditaverat, singulis annis per totam Quadragesimam duodecim pauperes nutriri, feria vero sexta in Parasceve vestiri etiam jusserit 34 .
 
 
-[0015A] {#pl.142.0015a}
+[15A] {#pl.142.15a}
 5. Tantae Brunonis virtutes magis quam sanguinis vincula eum imperatoribus Conrado II et Henrico III acceptissimum reddidere. Neque tamen is erat Bruno, qui politicorum more aulam regiam sequeretur et regum gratia sibi consuleret, sed ea qua pollebat auctoritate, ut ecclesiis prodesset, atque praeclara quaeque promoveret, usus est, quod sequentibus exemplis probabimus.
 Cum a. 1040 Augustae comitia celebrarentur, Brunonis nostri aliorumque episcoporum interventu Henricus rex ecclesiam in Rinichnach monasterio Altahensi 16 Kal. Febr. attribuit 35 .
 
 
-[0015B] {#pl.142.0015b}
+[15B] {#pl.142.15b}
 Paulo post 9 Kal. Febr. ejusdem anni Brunonis et Thietrici Metensis interventu Henricus comitatum Hasbaniae ecclesiae Leodiensi concessit 36 .
 Anno sequente 1041 alterum praestantissimum beneficium eidem ecclesiae Leodiensi praestitit. Cum enim in episcopum ibidem electus fuisset Wazo, vir pius ac doctus, et ad regem, qui Ratisbonae, Bohemos aggressurus, morabatur, consensus regii impetrandi causa missus fuisset, multi aulicorum electionem sine regio favore factam cassam esse et ex capellanis regiis aliquem, qui non tantum praeesse, sed et prodesse sciret, promovendum, causabantur. Jamque regis juvenis animus in id propendebat, ut ad Leodienses alterum destinaret, nisi ex universo coetu Bruno solus cum Herimanno Coloniensi restitissent, annumque regis et procerum ad saniora traxissent 37 .
 
 
-[0015C] {#pl.142.0015c}
+[15C] {#pl.142.15c}
 Anno 1042 3 Jan. Henricus rex in Heeresheim Brunoni ejusque ecclesiae varia praedia in pago Cochengaw ad Cocheram sito, in Sindringen nempe, Suemeilendorf, Gerolzhagen et Buch concessit 38 . Hujus etiam donationis actum in appendice addidimus.
 Eodem anno Brunonis instinctu Gozmannus ex comitibus de Rothenburg, clericus Wirzeburgensis, in cathedram Eichstettensem, defuncto fratre Heriberto vacantem, promotus est 39 .
 
 
-[0016A] {#pl.142.0016a}
+[16A] {#pl.142.16a}
 Henricus rex, a. 1043 ex Pannonia redux, Ulmae colloquium generale habuit. Post Constantiam tempore synodi cum quam plurimis episcopis venit; die autem indulgentiae; quae est feria 5 in Coena Domini, cum episcopo Constantiensi gradus confrendens, suos subditos ad pacem hortatus est edictoque pacem firmavit, omnibusque, qui se laesissent, ex christianae legis instituto publice condonavit 40 . Interciderunt quidem monumenta, quibus in specie probare possemus, Brunonem nostrum inter auctores tam egregii edicti fuisse. Verumtamen praesumendum est, cum utpote imperii principem conciliis interfuisse; et ex similiter actis vero admodum simile est, eum prae omnibus illis annumerandum, qui regi rem adeo inauditam atque germanorum illius aevi moribus adeo repugnantem suaserunt.
 
 
-[0016B] {#pl.142.0016b}
+[16B] {#pl.142.16b}
 Tribuitur etiam a plurimis Brunoni nostro insigne ejusdem generis factum, quod in obsidione Mediolanensi a. 1037 41 accidit. Narrant Conradum imperatorem perduelles quosdam Longobardiae episcopos, inter quos et Mediolanensem, in vincula conjecisse. Hic vero cum custodia evasisset, rex eum insecutus Mediolanum per integrum annum obsedit, aliumque in ejus cathedram suffecit. Cum igitur Conradus castrum quoddam S. Ambrosii prope Mediolanum Curbitum dictum obsideret, die Pentecostes, cum coelum antea serenum fuisset, horrenda tempestas exorta est tantaque fulgura, ut multi homines et equi in castris perimerentur, quidam etiam prae horrore mente caperentur. Eos vero qui extra castra fuerant, reduces nihil se de tempestate sensisse dicebant. Imperatorem vero eodem tempore missae astitisse, episcopum autem Brunonem, Bertulfum imperatoris secretarium aliosque testatos esse, se S. Ambrosium vidisse, gravia regi minitantem, nisi obsidione cederet.
 
 
-[0016C] {#pl.142.0016c}
+[16C] {#pl.142.16c}
 Wippo presbyter imperatoris familiaris, qui vitam Conradi scripsit, tempestatem memorat, de visione tacet 42 .
 Multi indefinite Brunonem episcopum nominant 43 , quin ejus sedem indicent, cum tamen plurimi ea aetate Brunones episcopi fuerint.
 
 
-[0017A] {#pl.142.0017a}
+[17A] {#pl.142.17a}
 Brunonem vero nostrum uno ore omnes Herbipotenses 44 fuisse ac tunc missam praesente imperatore cantasse dicunt, adeoque in ipsas proprii Herbipolensis lectiones haec historia admissa atque in ecclesiis nostris est depicta. Est vero scriptor annalium Hildesiensium, cujus verba annalistae Saxoni 45 etiam inserta sunt, qui suspicionem aliquam movet, ne Bruno noster cum Brunone Mindensi (1037-1045) confusus non fuerit. Nimirum tradunt isti, Brunonem Mindensem ipsa illa Pentecostes die, quae tempestate infesta fuit, in campo prope Mediolanum, astante rege et proceribus, episcopalem unctionem ab Herimanno, Coloniensi archiepiscopo, suscepisse; de apparente tamen atque a Brunone viso Ambrosio silent. Praepropere sane P. Aemilianus Ussermann 46 dixit alios visionem illam Brunoni Mindensi tribuere, eum nequaquam illi de viso a Mindensi Ambrosio loquantur; praepropere editores Pertziani, in indice vel in notis, ubi Bruno episcopus indefinite in textu scriptorum vocabatur, Mindensem indigitarunt. Non negamus tamen aliquid dubii exinde oriri. Verumtamen cum vero simillimum sit, Brunonem nostrum Conradum in Italiam secutum fuisse, cum eum ad id vasalli officium adegerit, atque eum crebris vicibus regis aulam secutum fuisse videamus, cum porro inter illius praesulis consecrationem divina illa pati potuerit, nihilque decretorium obstet; censemus, ea quae in ecclesia nostra hucusque tradita atque admissa fuere, sua possessione non esse turbanda. Nonnullae tamen circumstantiae incertae remanebunt 47 .
 
 
-[0017C] {#pl.142.0017c}
+[17C] {#pl.142.17c}
 6. Cum denique Bruno Henricum III in Hungariam, ut Petrum regem restitueret, proficiscentem sequeretur, accidit infaustissimus ille casus, qui sanctissimum praesulem suo gregi eripuit. Cum enim rex circa festum Pentecostes in castrum ad Danubium ex adverso oppidi Ips situm, Besenburg, (Boesenberg S. Poersenburg) dictum, divertisset, solarium quoddam vetustum ascendit eum Brunone Herbipolensi, Alamanno, abbate monasterii in Suessenstein, non longe a castro siti, et Reichhilde, vidua Alberti, comitis de Ebersberg, quae defuncto in praecedente Quadragesima marito, tunc castelli domina erat. Dum vero comitissa regem rogaret, ut nepoti suo ex fratre, Welfoni nempe III, feuda a marito possessa concederet, solarium prae nimia vetustate corruit. Rex in balneum subjacens lapsus, incolumis evasit, Reichhildis et abbas Alamannus sine induciis extincti sunt, Bruno gravissime laesus usque ad septimum vel octavum diem, qui feria II post Pascha fuit, vitam protraxit. Ita Aventinus et Frisius 48 .
 
 
-[0018A] {#pl.142.0018a}
+[18A] {#pl.142.18a}
 Errant tamen isti auctores et eos secuti Johannes Mueller Herbipolensis, Adlsreiter Brunnerusque Boici chronographi cum fabulam quandam de spectro, quod paulo ante casum Brunoni infausta praedixerit, admittunt. Narrant enim, cum navis, quae episcopus vehebatur ad vorticem illum, qui Danubium in illa regione infestum reddit, pervenisset, stetisse in monte spectrum quoddam atri coloris, quod Brunonem ita allocutum sit: « Ego, episcope, sum malus genius tuus; meus eris, quocumque ieris; modo quidem tibi parcam, sed mox me iterum videbis. » In ipso loco usque ad a. 1530 stetisse turrem, quam diaboli dictitabant. Hac de fabella Baronius in notis ad martyrologium Romanum Aventinum, quod sanctitati Brunonis a Romanis pontificibus commendatae obsit, acriter carpsit. Quae sane a plebecula inventa est, quae, cum sibi in mentem inducere non posset, sanctissimum virum tam infelici casu extinctum fuisse, id sibi aliter extricare non valuit, nisi odio diaboli actum esse. Dies Brunoni emortualis fuit 27 Maii 1045 et de anno quidem nulla dubitatio. Diem vero diversimode indicant auctores, ita tamen ut monumentorum pondus et numerus diem 27 Maii certissimam plane reddant 49 .
 
 
-[0018C] {#pl.142.0018c}
+[18C] {#pl.142.18c}
 Hermannus quidem Contractus et ex eo Bernoldus 50 eum 7 Kal. Junii ad superos evolasse dicunt. Quod quidem transmittendum erat, nisi Andreas episcopus Wirgeburgensis in statutis synodalibus a. 1314 51 legem tulisset, quae postea a Wolframo 1329 et a Gottfrido IV a. 1446 in sua statuta ad verbum suscepta est: diem nempe Brunonis anniversariam « Sabbato post diem S. Urbani, quo feliciter diem extremum clauserit » celebrandam esse. Aiunt porro qui huic diei favent, diem illum fuisse illo anno 26 Maii. Verum id oppido falsissimum est undequaque. Nam Pentecosten illo anno 7 Kal. Annales Corbeienses 52 tradunt fuisse, proindeque dies S. Urbani, quae 8 Kal. est, fuit ipsum Sabbatum in vigilia. Porro Brunonem feria 2 post Pentecosten defunctum testatur Frisius. Hinc non dubito vel errasse Andream vel textum corruptum, et legendum esse, altero vel secundo post S. Urbani die, quo Frisius in cathedrali celebratum fuisse anniversarium, consonante libro ceremoniarum ecclesiae cathedralis antiquissimo, testatur.
 
 
-[0019B] {#pl.142.0019b}
+[19B] {#pl.142.19b}
 Errore denique, qui longa serie auctorum propagatus est, factum est, ut in martyrologiis Galesiniis eumque secuti Baronius et Canisius 53 festum S. Brunonis in diem 17 Maii reposuerint; imo ut ecclesia Herbipolensis, Romanae fidelissima filia, Martyrologium Romanum secuta, eumdem diem susceperit, cum alius ex propriis monumentis admittendus sit.
 Sederat igitur in S. Burchardi cathedra Bruno per annos 11, menses 1, dies 14. Nonnulli annos 12, vel menses 2 inducunt 54 . Illud vero fidissima monumenta 55 testatum reliquerunt.
 
 
-[0019C] {#pl.142.0019c}
+[19C] {#pl.142.19c}
 7. Brunonis sacrum corpus ab officialibus Herbipolim translatum est, aiuntque 56 ipsos modum luctuosissimi exitus aliquanto tempore reticuisse, ne plebs nimio dolore turbaretur. Sepultus est in crypta ecclesiae cathedralis, quam ipse aedificaverat, jamque consecrare molitus fuerat. Epitaphium ipsius hujusmodi fuit: « Anno Domini MXLV VI Kal. Junii obehit Bruno episcopus fundator 57 .
 Supersunt et alia Brunonis monumenta, quae mentione non sunt indigna: et est praeprimis ejus casula, quae in ecclesia cathedrali asservatur, circumquaque clausa, coloris violacei et quondam opere phrygio deaurata, quae uberius describenda foret, nisi manus Vandalicae devastassent. Hac casula utebantur in anniversario, quod usque ad a. 1616 in Brunonis memoriam celebratum est.
 
 
-[0020A] {#pl.142.0020a}
+[20A] {#pl.142.20a}
 Alterum quod eruditos multum exercuit, est ejus monogramma, quod in parte exteriore apsidis ecclesiae cathedralis insculptum est et in nummis episcoporum Wirzeburgensium, qui et duces Franconiae Orientalis erant et inde a Meginhardo, Brunonis praedecessore, cudendae monetae jus exercebant, usque ad saeculi XV finem occurrit et est hujus formae:
 Nos, quae de ejus sensu a diversis dicta sunt, hic non repetemus, sed de hac re ad eum 58 remittimus, qui nodum egregie solvit, et hujus signi vim eo exposuit, ut verba sint, Bruno episcopus.
 Ejus domum, nescio quo fundamento, aiunt fuisse in loco qui dicitur Braunshof, non longe ab ecclesia cathedrali. Bruno staturae praegrandis erat, ut ex ejus reliquiis concludere licet, capite pro statura non admodum magno, capillis cum obiit jam canis 59 . Ejus memoriam et in hoc honore prosecuti sunt rex et Herbipolenses, quod ejus nepotem, Adalberonem, in ejus locum suffecerunt 60 .
@@ -134,123 +133,123 @@ Ejus domum, nescio quo fundamento, aiunt fuisse in loco qui dicitur Braunshof, n
 ### II. De Brunonis sanctitate et cultu.
 
 
-[0020B] {#pl.142.0020b}
+[20B] {#pl.142.20b}
 II. De Brunonis sanctitate et cultu.
 8. Bruno defunctus magnam post se sanctitatis existimationem reliquit. Inter episcopos illius aevi sanctitate et scientia praestantes jam a scriptore vitae S. Meinwerki apud Leibnitzium 61 recensetur et ex testimoniis miraculorum, quae infra damus, sequitur eum saeculo XII exeunte et XIII ineunte a populo christiano sanctum dictitatum et ut sanctum invocatum fuisse. Dein creberrime beatus 62 dicitur et sanctus 63 , et a Deo datus 64 et venerabilis 65 . Eum editor psalterii Reyserianus saeculo XV exeunte vocat « praeclarum episcopum religione et vita sanctum, » aitque « virtutum operibus effulsisse et commissum sibi a Domino gregem et opere et exemplo semper pavisse. » Coaevi Trithemii de eo judicium, quod et libro de Scriptoribus repetit, supra dedimus. Chronographi Herbipolenses omnes consonant, praeter unum Joannem Mueller, qui ore infrunito ausus est dicere, eum inter sanctos numeratum non obstantibus diaboli in spectri forma apparentis verbis. Quod nos cum fabella illa respuimus indignabundi, ex qua etiam si vera esset nequidem illud sequeretur. Neque ipse Aventinus, qui haec primus narravit exinde aliquid sanctitati Brunonis contrarium conclusit.
 
 
-[0021A] {#pl.142.0021a}
+[21A] {#pl.142.21a}
 Verum testimonium de sui servi sanctitate majus testimonio hominum exhibuit ipse Deus, per miracula, quibus vivus 66 et post beatum finem coruscavit.
 9. Confluentibus vero ad ejus sepulchrum hominibus, cum crebra ibidem perpetrarentur miracula jam a. 1202 sub Conrado de Ravensburg publica auctoritate conscripta sunt, cujus actus instrumentum prolegomenis adjecimus. Hermannus vero I de Lobdenburg (1225-1254) solemnem legationem a. 1237 Romam destinavit, ut a Summo Pontifice ejus canonizationem impetraret 67 . Gregorius IX, qui tunc Petri tenebat cathedram, a. 1238, Breve ad abbates de Brombach et Schoenthal, ordinis Cisterciensium et ad priorem fratrum Praedicatorum Herbipolensium direxit, quo illis miraculorum examen committebatur. Quod et ab ipsis praestitum fuisse, patet ex litteris ad eosdem ab Innocentio IV, qui interim sedem Romanam occuparat a. 1246 directis, in quibus ex relatione commissariorum de miraculis plene constare ait. Huic relationi praeter actum a. 1002 forsan inservierat illud, quod secundo loco in appendice damus. Concordat sane tempus quo primum miraculum dicitur peractum, annus nempe 1237. Verumtamen Pontifex requisivit, ut de virtutibus, cum testes oculati afferri non possent, ex fama et scriotis documentis testimonia adhuc afferrentur.
 
 
-[0021C] {#pl.142.0021c}
+[21C] {#pl.142.21c}
 Interim Herbipolensis episcopus Hermannus sacri corporis elevationem et solemnem canonizationem parans, pecunias colligit a peregrinantibus et aliis, presbyterium et cryptam ecclesiae cathedralis, in qua Bruno jacebat, instaurare et ornare instituit. Ab episcopis et capitulis ecclesiarum Germaniae complurium indulgentiae etiam illis concessae sunt, qui ad canonizationem Brunonis et ad ecclesiae cathedralis instaurationem eleemosynis contribuerent 68 , verumtamen tota pecunia in reficiendas aedes insumpta, totum negotium stetit.
 10. Hinc factum est, ut Bruno ad hodiernam usque diem formaliter, ut dicere solent, canonizatus non fuerit atque sufficienti fundamento caret, quod Trithemius in libro de Scriptoribus ait, eum in sanctorum Album relatum fuisse vel quae conjiciunt Henschenius in Actis sanctorum Bollandianis 69 et Groppa 70 , intercidisse tantummodo diploma pontificium, Brunonem vero circa annum 1257 sanctis solemniter annumeratum. Nam certissimum est, nullum cultum, neque in hac nostra ecclesia illi exhibitum fuisse, antequam ejus nomen in Martyrologium Romanum reciperetur, sed contra celebratum fuisse ad a. 1616 usque in tota dioecesi ejus anniversarium, additis tantummodo in cathedrali propriis quibusdam cerimoniis, quae in vulgaribus exequiis consuetae non sunt 71 . Nihil plane de Brunone occurrit in Missalibus et Breviariis Herbipolensibus saeculis XV, XVI, XVII impressis. Imo expressis verbis id testatus est Laurentius de Bibra, episcopus Wirzeburgensis (1490-1519), in litteris datis ad incolas oppidi Baunach, cum ab ipso peterent, ut sibi liceret, Victorem quemdam ibi quiescentem et miraculis, uti dicebant, coruscantem ut sanctum colere. Quod ipsis minime concessit cautissimus praesul et ad id se maxime exemplo ecclesiae suae cathedralis induci ait, « quae Brunonem episcopum, licet is multis sit miraculis clarus, quia tamen canonizari hactenus eum non contigit, chorus noster eum ut sanctum non colit, sed dignis tamen defunctorum officiis eum non praeterit 72 . »
 
 
-[0022B] {#pl.142.0022b}
+[22B] {#pl.142.22b}
 Non praetermisere tamen Herbipolensis clerus et populus summae in sanctissimum pastorem venerationis signa edere, donec tandem concedente universali Ecclesia more ecclesiastico pro sancto colere licuit.
 
 
-[0022C] {#pl.142.0022c}
+[22C] {#pl.142.22c}
 Anno 1257 die 13 Sept., sedente Iringo episcopo, vetus sarcophagum lapideum Brunonis in novum majus atque ornatius inclusum est, quod supra vetustum eminens apertum huic inde erat, ut in altaribus, sub quibus sancti jacebant in usu tunc erat, qua sepulchri forma usi homines postmodum sunt, ut per sepulchrum repentes virtutem a sancto exeuntem sibi applicarent epitaphium insculptum est hujusmodi: « Anno Domini MXLV, VI Kalend. Junii obiit beatus Bruno, fundator hujus ecclesiae, sedit annis II, mense uno et diebus quatuordecim. » Eadem occasione sacra ossa panno serico purpureo involuta sunt atque in ipsam tumbam instrumentum hujus modi, sigillo capituli munitum posuerunt. « Anno Domini MXLV, VI Kal. Junii obiit beatus Bruno episc. Herbipolens. fundator hujus ecclesiae, qui sedit annis XI, mense uno et diebus XIIII et translatus est de loco, quo sepultus fuit ad istum locum, anno Dominicae Incarnationis MCCLVII Ids Septembr. Pont. Dni papae Alexandri anno III et pontificatus Dni Iringi, episc. Herbipolensis anno quarto. » Saeculo XV, iterum apertum fuit sepulchrum, ut ex scheda papyracea, quae 1699 est inventa, liquet, quae sic sonabat: « A die depositionis in hunc locum reliquiarum bti Brunonis homo sartofagum non fuit apertum, usque ad annum MCCCC . . . 73 in crastinum Assumptionis Virginis gloriosae per Reichardum decanum, Joannem Giltmar custodem et Hein. de Wechmar, canonicos et praelatos hujus ecclesiae ob honorem reliquiarum praedictarum. »
 
 
-[0023B] {#pl.142.0023b}
+[23B] {#pl.142.23b}
 Eo etiam prae caeteris defunctis episcopis honorabatur S. Bruno, quod ejus successores anniversarium ipsius ab universa dioecesi celebrari praeceperint. Ita Andreas episcopus in synodo habita 17 Maii 1314 statuit: « Item anniversarium reverendi domini Brunonis, quondam episcopi Herbipolensis, per nostros subditos civitatis et dioecesis nostrae sabbato post diem B. Urbani, quo feliciter diem extremum clausit, pergi praecipimus juxta consuetudinem humiliter et devote 74 . » Quod in statutis Wolframi a. 1329 et Gotfridi IV a. 1446 denuo inculcatum reperitur.
 
 
-[0023C] {#pl.142.0023c}
+[23C] {#pl.142.23c}
 11. Denique card. Baronius, litteris Pontificum nisus, quas supra allegabamus, S. Brunonis nomen in Martyrologium Romanum auctoritate Clementis X recognitum et a. 1590 Autuerpiae recusum intulit.
 Quo factum est, ut inde ab a. 1616 de Brunonis cultu publico in dioecesim inducendo serio iterum cogitaretur. Illo anno anniversarium abrogatum est, quod in cathedrali quotannis in Brunonis memoriam celebrari consueverat. Remansit pridiana processio et tumbae thurificatio, sed ritu exequiarum amoto; et pro missa defunctorum substituta est solemnis de SS. Trinitate, quae usque ad a. 1699 retenta sunt. Sequenti a. 1617 Martyrologium Romanum Wirceburgi in usum Herbipolensium impressum est; a. 1616 miracula Brunonis ex documento a. 1202 typis publici juris facta sunt, quod et iterum 1657 praestitum est.
 
 
-[0023D] {#pl.142.0023d}
+[23D] {#pl.142.23d}
 Verumtamen ea fuit antistitum Herbipolensium erga ecclesiasticas leges observantia, ut etiam postquam in publicos ecclesiae fastos relatus fuisset Bruno, quod sane canonizationi aequivalere videtur, religioni tamen sibi duxerint, eum honoribus sanctis competentibus prosequi. Licet a Joanne Philippo de Schoenborn ritus Romanus in dioecesi introductus fuerit et Proprium Herbipolense 1665 ad normam breviarii Romani typis mandari curaverit, Brunonis tamen festum inter sanctorum nostrorum officia non est recensitum. Primum quod nobis occurrit officii in Brunonis honorem instituti monumentum est Proprium Canonicorum regularium S. Augustini in Heidenfeld anni 1689, ubi officium Brunonis, ab hodierno tamen diversum, habetur.
 
 
-[0024A] {#pl.142.0024a}
+[24A] {#pl.142.24a}
 Anno denique 1699 Johannes Philippus II de Greifenklau sacrum Brunonis corpus elevari jussit, festumque cum officio in dioecesi universa celebrandum indixit. Sacra ossa, quae teste Phil. Guil. Virtung de Hartung, medicinae tunc in alma Julia professore suavem efflabant honorem, quem pro naturali habendum minime esse censuit, ab ipso apte disposita, juncta atque pontificalibus indumentis vestita sunt, et 29 Sept. novo altari in crypta a Georgio Henrico de Stadion, decano capituli extructo imposita.
 
 
-[0024B] {#pl.142.0024b}
+[24B] {#pl.142.24b}
 Septingentis a morte L. Brunonis elapsis annis a. 1745, regnante Friderico Carolo de Schoenborn a die 17 Maii ad 23 usque solemnissime jubilaeum celebratum est. Post vero a 1749 cum crypta iterum renovaretur atque dilataretur, sarcophagum lapideum, quod primum fuit S. Brunonis sepulchrum, in ipsam ecclesiam translatum est, ut altaris, quod decani dicunt, mensam exhiberet, atque ipse sanctus in eodem ipso altari repositus; mox vero sacrum corpus in altare S. Martini delatum fuit, ubi ad hodiernam usque diem in pace sepultum est atque fidelium devotione frequentatus 75 .
 
 ### III. De Brunonis scriptis.
 
 
-[0024C] {#pl.142.0024c}
+[24C] {#pl.142.24c}
 III. De Brunonis scriptis.
 12. Quod in vita Brunonis describenda vidimus saepissime, eum, cum plurimi ea aetate Brunones scientia vel virtutibus insignes, vixerint cum aliis cognominibus confusum fuisse, id praeprimis cum de scriptis inquirendum est, nobis occurrit. Statuamur igitur pro firmo fundamento, nullum est aliud Brunonis scriptum, quod ad nostram aetatem devenerit, vel fidis antiquiorum testimoniis commendetur praeter commentarium in Psalmos, cantica, orationem Dominicam et Symbola, quod iteratis curis edere suscepimus. Illum etiam contra Simoniacos scripsisse contendit anonymus Mellicensis De scriptoribus ecclesiasticis 76 . Nos vero certissime in eo erratum fuisse admittimus, cum nullum praeterea vestigium extet, quo hoc opus Brunoni adscribi queat, jamque Trithemius, qui saec. XV, in hac nostra civitate Herbipolensi abbas S. Jacobi Scotorum fuit, testetur: « Si quid aliud scripsit, ad me non pervenit. « Falsus est oppido Georgius Galopinus, cum sub nostri Brunonis nomine commentarium in Pentateuchum Duaci 1608 edidit. Nam Brunonis Astensis, abbatis Cassinensis, post vero episcopi Signiensis, qui eodem saeculo exeunte vixit, esse, nullus negabit, qui ea leget, quae inibi 77 de controversia habentur, auctorem inter et archidiaconum Beneventanum de ecclesia Sipontina agitata. Qui vero ei conmentarios in Pauli epistolas vel proverbia Salomonis adscribunt, ut Guil. Eisengrein 78 , vel cum Brunone eodem Astensi, vel eum fundatore Carthusianorum confundunt. Huic etiam versus illi adversus malos et haereticos sacerdotes tribuendi sunt, quos Ludewig in notis ad Frisii chronicon ex Selneccero et Aegidio Periandro tanquam nostri Brunonis factum attulit.
 
 
-[0025B] {#pl.142.0025b}
+[25B] {#pl.142.25b}
 13. His igitur explosis, cujus generis genuinum ejus opus in Psalmos sit, qualis scopus ejus, quale pretium videamus.
 Florebat tuus quidem Herbipoli in domo Salvatoris schola, magistro tunc praestantissimo Bernulfo, cui praecesserat Italus quidam ab episcopo Herbipolim evocatus et integra series virorum pro illius aevi conditione eruditissimorum, ita ut longe lateque scholae Herbipolensis fama dilataretur multique ex ea ecclesiarum praesules prodirent. Nihilo secus est praesumendum cleri non exiguam partem pro temporum barbarie ejusmodi fuisse, cui providendum diversimode erat. Simile quid accidit in Veronensi dioecesi, ubi multi erant, quibus Ratherius episcopus, ecclesiae suae severissimus reformator in Itinerario 79 praecipiebat, « ut unusquisque, si fieri posset, expositionem symboli et orationis Dominicae juxta traditionem orthodoxorum penes se scriptam haberet. » Uti vero temporis ratio ferebat, quae, cum antiquiorum populorum ingenia senuissent, recentiorum vero infantiam adhuc agerent, nonnisi aliena congerere valebat, ita et Brunonis opus mera compilatio est, undequaque ex Patrum scriptis collecta, ita tamen ut negare non possimus, judicum atque crisin ex colligendi modo elucescere.
 
 
-[0025C] {#pl.142.0025c}
+[25C] {#pl.142.25c}
 Praefationis Brunonianae partes suo loco propriis auctoribus vindicabimus. Ipse vero commentarius in Psalmos ex sequentibus collectus est, quorum nomina praefixis initialibus litteris indicantur, nimirum: Augustinus (A); Pseudobeda (B), qui saepius in argumentis occurrit, rarius in commentario; Cassiodorus (C), quo maxime usus est; Gregorius (G), qui nonnisi sexies occurrit; Breviarium in Psalmos, Hieronymo (H) tributum. In Canticis Origenes (O) aliquoties, Rhabanus Maurus semel allegantur. Teste editore Reyseriano vix ter decies occurrit, ut non integra auctorum verba, sed eorum tantum sensus referatur.
 
 
-[0026A] {#pl.142.0026a}
+[26A] {#pl.142.26a}
 Post singulos psalmos ex antiquissimo usu 80 addita est oratio quaedam, quae psalmi fructum quodammodo colligat, quod a concilio Agathensi a. 506, can. 30, praescriptum fuerat, ut post Antiphonas collectiones per ordinem ab episcopis vel presbyteris dicantur. Id in Hispaniis usu venisse ex liturgia Mozzarabica apparet verum idem et in Galliis praestitum fuisse dubitari nequit. Eae quae apud Brunonem habentur, prima vice occurrunt apud Alcunium in officiis per serias 81 , tum apud Brunonem nostrum, deinde apud Ludolfum de Saxonia, saeculi XIV auctorem, in commentario in Psalmos et apud Georgium Cassandrum in collectione precum ecclesiasticarum. Eas saeculo VIII antiquiores esse, inde deducit B. card. Thomasius, quod Romani psalterii lectionem sequantur, cujus usus longo ante Walafridum Strabonem tempore in Galliis desierat. Eas ex codicibus Vaticanis restituit B. Card. Thomasius in suo Psalterio, nos vero, quibus incumbebat, Brunonem edere, ejus lectionem ubique retinuimus.
 
 
-[0026B] {#pl.142.0026b}
+[26B] {#pl.142.26b}
 Simile quid hac in re praestitit S. Volbodonius, episcopus Leodiensis a. 1020 defunctus proindeque Brunoni coaevus, quem Rainerus monachus, qui ejus vitam scripsit ait propria manu scripsisse librum psalmorum, in quo unicuique psalmo compositam ex eodem et a se dictatam subjecit orationem. Quae tamen orationes, si eorum revera Volbodonius auctor fuit, a nostris diversas fuisse oportet.
 
 
-[0026C] {#pl.142.0026c}
+[26C] {#pl.142.26c}
 Expositio orationis Dominicae et symboli apostolorum per interrogationes et quaestiones dispositae simillima est catechismo illi, qui in scrutiniis ante baptismum tunc adhuc habebantur, quorum exempla apud liturgicorum monumentorum collectores reperire est.
 14. Maximi sane momenti nobis fuit indagare, qualis habendus sit textus psalmorum, quem Bruno suo commentario supposuit, utpote qui vetustissimum et in multis plane singulare nostrae Vulgatae exemplar sit. Notandum praeprimis ipsum Brunonem hunc suum textum in animadversionibus criticis, quae hinc inde occurrunt 82 , a Romano Hieronymi psalterio et ea quam ex Hebraeo immediate transtulit, versione distinguere, imo semel et a Gallicana 83 , eamque « nostram translationem, » quasi ab aliis omnibus diversam dictitare. Quod et editor Reyserianus, vir oculatissimus vidit; nam in prologo suo animadvertit: « nostrum istud beatissimi antistitis Brunoni psalterium in verbis quandoque cum Hebraea veritate aut Romana interpretatione concordans ab usitatis nostrae Gallicanae translationis dictionibus dissonat . . . . . Punctatio quoque ex glossis Hieronymi, Augustini ac Cassiodori, virorum utique doctissimorum in isto psalterio facta atque nonnunquam ex glossa unius aliter, quam alterius, facienda, in plerisque locis, a communi usitataque punctatione discrepat. »
 
 
-[0027A] {#pl.142.0027a}
+[27A] {#pl.142.27a}
 Verumtamen, si rem accuratius examines, senties textum Brunonis esse Gallicanum Hieronymi psalterium multis licet in locis ab usitatissima illa, quam decantamus, forma discrepans; proindeque non errasse B. Card. Thomasium 84 et divinae Hieronymi bibliothecae editores 85 , cum dixerunt Gallicanum psalterium cum obelis et asteriscis prima vice Brunonis, episcopi Herbipolensis, commentariis illustratum editum fuisse, nisi quod Bruno saepissime lectiones habeat, quae ab ipsis receptae non sunt in textum suae editionis, sed in notis tamen, ut codicum, praesertim Palatini variantes lectiones adduntur.
 
 
-[0027B] {#pl.142.0027b}
+[27B] {#pl.142.27b}
 Porro et id verissimum est, Brunonis lectionem saepius a Gallicano psalterio aberrare, qualis in quocunque codice est, atque Romanum sequi, imo vero variantes haberi, quae ad neutrum horum reduci queant. Triplex via nobis se offerebat, qua ejusmodi singularitatis ratio detegi poterat. Vel enim Bruno ipse Psalterium correxit, vel textum sequebatur ab Alcuino correctum, vel denique textus Gallicani psalterii apud Brunonem habebatur, qualis in Britannia sensim se formaverat, et a primis patriae nostrae apostolis, qui ex insulis Britannicis venerant, huc translatus fuerat. Brunonem ipsum textum correxisse, non videtur, cum in notulis criticis, de quibus supra diximus, nullibi correctorem agat, sed ad translationem jam usu firmatam appellet. Instituimus igitur collationem textus Brunoniani cum Alcuini opusculis in psalterium et commentario illo in Psalmos, qui falso quidem Bedae tribuitur, originis tamen Britannicae esse praesumendus est. Verum textus psalmorum in opere Alcuini, cui titulus: Officia per ferias plane ad hodierni normam immutatus visus est. In ipsius commentariis in psalmos poenitentiales, graduales et centesimum decimum octavum, pauculos invenimus locos qui cum Brunone et Romano a Gallicano textu discederent, multo plures in quibus a Brunone discrepabat. In conferendo Pseudobeda res melius cessit et certissime admittimus, evidentiorem adhuc evasisse probationem, ni textus Bedae ab amanuensibus aliisque immutatus fuisset, ita ut genuina ipsius lectio ex commentario ut plurimum nobis desumenda fuerit, et nisi pars non exigua psalmorum in illo commentario exposita non esset. Nihilominus invenimus locos novem 86 in quibus ille cum Brunone consonat contra Gallicanum et Romanum psalterium, quorum duo sunt 87 in quibus saltem lectionem Brunonis sibi notam esse innuit, quae nullibi praeterea occurrit in codicibus Gallicani vel Romani textus. Quatuor porro erant 88 loci, in quibus cum Brunone et Romana translatione a Gallinana discedit. Brunonis igitur textus nobis visus est illam formam Gallicani psalterii exhibere, qualis in Britannicis insulis temporis defluxu evaseserat, cum a Bonifacio, Burchardo aliisque inde in has nostras regiones translatum est. Eo forsan referendum est, etiam quod ait Walafridus Strabo 89 , psalterium Gallicanum habere Germanorum aliquos.
 
 
-[0028A] {#pl.142.0028a}
+[28A] {#pl.142.28a}
 15. Opus suum Brunonem opportet infra quadriennium quod ejus obitum praecessit conscripsisse, cum Papiam grammaticum in praefatione 90 alleget, qui anno 1041 scripsit, de quo cf. Oudinum De scriptoribus ecclesiasticis, t. I. col. 621 ed. Lips. De hoc ait quidem Albericus in Chronico: « Anno 1053, anno 13 imperatoris Henrici filii Conradi, Papias librum suum, videlicet Elementarium doctrinae erudimentum edidit, quod probatur per numerum annorum, ubi agit de aetatibus saeculi in prima littera, et enumerando pertingit ad hunc annum. » At in eo lapsus est Albericus; nam, ita si annos Henrici numeres, Papias a Brunone allegari non poterat, qui 1045 defunctus est. Henricus autem rex vivente adhuc Conrado patre a. 1028 est coronatus, proindeque duplex in ipso est computus annorum: alter a coronatione tempus complectens, quo cum patre regnavit; alter a morte patris, cum solus regnare coepit. Hunc secutus est Albericus, cum illum adhibere debuisset. Quod si facias annus 1041 erit Henrici decimus tertius.
 
 ### IV. Praesidia critica--quid in hac editione praestitum fuerit.
 
 
-[0028C] {#pl.142.0028c}
+[28C] {#pl.142.28c}
 IV. Praesidia critica--quid in hac editione praestitum fuerit.
 16. Inter Brunonis codices primum sane locum tenebat Codex autographus religiose in ecclesia cathedrali, cui eum donaverat auctor, olim asservatus, sumptuose scriptus, ut testatur editor Reyserianus. Cochlei tempore (1533), ut ipse ait, adhuc in locuplete antiquorum voluminum bibliotheca ecclesiae Herbipolensis extabat. Verum cum belli Suecici tempore, vel ut alii volunt, propter turbas a rusticis saeculo XVI motas, bibliotheca sub tecto ecclesiae cathedralis abscondita, nec nisi longo post tempore detecta fuisset, pene intercidit codex pretiosissimus, qui longo studii critici labore nos liberasset. Sequitur Codex Saganensis, quo suppeditante Paulo Dulciario, decano capituli Budissenensis, in edendo Brunone usus est Cochleus. Quo devenerit et iste nescimus.-- Codex Ebracensis, saeculi XIV, in Universitatis Herbipolensis bibliotheca asservatus, qui Brunonem reddit abbreviatum integrum; in edenda hac editione contulimus.
 
 
-[0028D] {#pl.142.0028d}
+[28D] {#pl.142.28d}
 Editionum numerum, locum et tempus non sine multiplici errore indicarunt auctores bibliographi, Nos in bibliothecis tum hujatibus, tum Monacensibus accuratissimam institui inquisitionem curavimus et alias praeter sequentes detegere non fuit.
 
 
-[0029A] {#pl.142.0029a}
+[29A] {#pl.142.29a}
 Editio Reyseriana princeps, anno uti videtur 1480 in folio minori herbipoli impressa. Censent periti hoc fuisse alterum Jeorii Reyser opus, quod post breviarium hac in urbe impressit. Est autem haec editio ex autographo Brunonis, ut ipse editor notat, expressa.
 Reyseri editionem his in quarto recudit Antonius Koberger, cujus editiones pro primis haberi solent.
 Editio Kobergeriana I a. 1494 Norimbergae 91 vel Coloniae, ut habet Caveus.
 Editio Kobergeriana II a. 1497 Norimbergae vel Augustae, ut contendit Reimmaun 92
 
 
-[0029B] {#pl.142.0029b}
+[29B] {#pl.142.29b}
 Editio Cochlei Lipsiae 1533 in 4o edita a Joh. Cochleo, notissimo Lutheri adversario, atque Conrado a Thuengen, episcopo Herbipolensi dicata, patrocinantibus Georgio, Saxoniae duce, fidei orthodoxae defensore constantissimo: Joanne a Schleyer, episcopo Misnensi, et Paulo Dulciario, decano Budissenensi, qui legatum esse voluit, a se pauperibus sacerdotibus relictum 93 . Duas de hac sua editione Cochlei epistolas a. 1532, servavit Joh. Bapt. Riederer 94 .
 Haec Cochlei editio in Bibliothecis Patrum, Coloniensi 1618 t. XI et Lugdunensi 1677 t. XVIII recusa est.
 Prodiit denique Herbipoli 1721 Psalterium Davidis cum notis et commentariis S. Brunonis, quondam episcopi Herbipolensis, almae congregationis majori academicae B. M. V. annuntiatae Herbipoli oblatum in 12o, quod tamen vix Brunonis editionibus annumerandum est, cum commentarius plane immutatus fuerit ex Leblanc et aliis.
 
 
-[0029C] {#pl.142.0029c}
+[29C] {#pl.142.29c}
 17. Quod ad praesidiorum recensitorum valorem attinet, prae primis excludamus opportet secundarias editiones omnes, remanebuntque conferendae Reyseriana et Cochleana, porro codex, qui solus nobis praesto fuit, Ebracensis. Inter haec primum locum absque dubio editor Reyserianus occupat, vir sagacissimus et qui sanae critices principia sequebatur suo tempore vix non inaudita. Optime enim ille vidit, editoris non esse auctorem suum corrigere, neque exhibere, quid ille dicere debuerit, sed quid dixerit. Hinc in prolegomenis late exposuit: « Quod psalteria propter diversitatem temporum solam in verbis repertam non sunt emendanda. » « Quod istud psalterium propter diversitatem punctorum et dictionum solum non sit ad formam aliorum emendandam, nec aliorum ad illud » et similia. Diversa plane principia secutus est Cochleus, qui hunc sibi finem praeposuerat, ut clericis et religiosis ad psalmos recitandos obligatis aptum quoddam ac compendiosum Psalmorum commentarium compararet. Huic ille maxima cura atque sollicitudine tenuit lectionem et punctationem autographi, quod prae oculis habebat, et ideo dure se in hoc psalterio laborasse ait. Hic vero quae ad strictam grammatices normam dicta non erant, correxit, duriores structuras emollivit, addidit atque mutavit obelos et astericos. Quod ex utriusque collatione apparet, cum Reyser illam constanter lectionem habeat, quae minus elegans, minus grammatices regulis adaptata, in textu vero illam, quae minus consueta est. Quod vero ejus auctoritatem firmat, id est quod codicem Ebracensem constanter sibi consonum habeat, ubi iste Brunonem in compendium non redegit, quibus de causis nos nullo modo dubitavimus, Reyseri textum ut plurimum restituere, licet eo ipso multum a vulgata Cochlei lectione recessuri eramus. Ejecimus etiam quae Cochleus de suo addidit, commentarios canticorum, collationem cum Hebraeo textu et alia ejusdem generis, cum nobis non Cochleus, sed Bruno edendus sit. Maximi vero nobis laboris opus fuit, Brunonis praefationem restituere, pro qua Cochleus propriam substituerat Codex multa omiserat, alia addiderat, atque ipse Reyser hac in parte propria quaedam immiscuerat, ita tamen ut distingui a Brunonianis queant. Nos igitur, deficientibus aliis praesidiis textum praefationis quo meliori fieri potuit modo restituimus; in locis vero Patrum, ex quibus illam Bruno congessit, ejus lectionem retinuimus.
 
 
-[0030C] {#pl.142.0030c}
+[30C] {#pl.142.30c}
 Jam vero omnia nos explevisse confidimus, quibus Brunonis operi praeludendum erat, neque superest aliud praestandum, nisi ut publicas illis grates agamus qui consilio, opera, scriptis adjutores nostri fuerunt, imprimis vero reverendo domino Antonio Ruland, theologiae doctori atque in nostra hac universitate Julia summo bibliothecario, viro rei nostrae antiquariae ac litterariae peritissimo.
 « Tibique 95 , o pater ter quaterque beate, et pontifex toto aevo venerande, felix Bruno, grates referimus. Impetra ut digne quoque moribus respondeamus. Dignissimas enim gratias agere est Deo fideliter servire sanctorumque vitam imitari. Idipsum quoque ex Deo digne psallere et in psalterio proficere. »
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Ed. Ussermann I, p. 206. Ibid., p. 201. Episcopatus Wirceburgensis. Typis Sanblasianis, 1794, t. I, p. 47. Cf. Hubner Genealogiphe Tabellen. Leipzig. 1744, tab. 27. Bruschius, Fries in chronicis Wirceb., Heiron, Megiserus in Annalibus Carinthiae. Ap. Pertz V, p. 103. Ita aliqui ap. Fries. Ita Bruschius, Elias Reusnerus in auctario operis genealogici Βασιλικῶν, p. 45, et ex iis Henschenius in Actis SS. ad diem 17 Maii, et Pagius, Crit. Baronii ad a. 1045 n. 2, aliique, Trithemius Saxonem facit. Cf. Hübner op. cit., t. II, tab. 334. Ap. Leibnitz, Scriptt. rerum Brunsvicensium t. II, p. 507. Monum. anonym. ap. Ludewig Scriptt. rerum Wirceburgen. in notis ad Frisii Chron. Bruschius. Monum. vetus ap. Baum in praedicatione habita in jubilaeo Brunoniano anni 1745. Herm. Contractus ad a. 1034. Mon. vet. ap. Ludewig l. c. Spangenberg, Chron. Hennebergen., f. 74 cf. f. 81. Bruschius, duo chonographi ap. Gropp. Coll. novissima Scriptt. rerum Wirceb. I, 819, 823 duo monum. vett. ap. Ludewig l. c. Fries 14 Martii episcopatu potitum, monum. ap. Lud. 26 Aprilis 1033 fer. 5 post Pascha Meinungae fuisse contendunt. Herm. Contr. Ann. Hildesien. ap. Pertz V, 99. Ann. Augustani, ibid. V, 125. Bernoldi Chron-ibid. VII, 425, Chron. Wirceb. Baluzianum ibid. II, 244 mortem praedecessoris, de qua eadem habetur dissensio in diem 21 Martii 1034 reponit. Denique duo monumenta habentur omni exceptione superiora et sunt actus consecrationis ecclesiae S. Burchardi Herbipoli factae a. 1042, in quo eadem consecratio dicebatur anno VIII consecrationis Brunonis perracta (ap. Gropp. Chron. Wirzeb., t. II, 206) et actus consecrationis cryptae ecclesiae cathedralis, quae celebrata est die 21 ab obitu Brunonis et dicitur facta anno XI consecrationis ejusdem. Pertz, V, 169. Annalium, t. I, p. 169. Monum. anonym. ap. Ludewig Scriptt. Wirceb., p. 467. Bruschius, Centuria monasteriorum, f. 145. Chronicon Schwarzacense ap. Ludewig Scriptt. rerum Germ., t. II, p. 16, quod ejusmodi factum in VI Id. Sept. 1038 reponit. In ecclesia Schwarzacensi, modo a Vandalis destructa, habebatur olim lapis, in quo episcopus astans S. Petro sedenti ecclesiam offerebat, in sculptis infra verbis hujusmodi: « Bruno episcopus + S. Petrus apostolus. » Haec ex exceptis habeo Fabricii cujusdam, qui saeculo elapso plurima ad historiam nostram pertinentia magna diligentia congessit, quae in Bibliotheca Universitatis asservantur. Schaten Annales Paderbornenses, t. I, 498. Vita S. Meinwerki ap. Leibnitz, Scriptt. rerum Brunsvicen. t. I. p. 563. Frisius Chron. Herbip. Mon. anonym. ap. Baum, l. c., p. 112 ait 1100 marcas protulisse. Frisius, Schaten, I, 507. Frisius, Schaten, I, 510. Testatur hic locum illum in fertili regione apud Borgentrich situm fuisse, verumtamen sua aetate nonnisi quaedam ecclesiae rudera exstitisse. Ibid. Frisius, Reinhard Chron. Wirceb. ap. Ludewig, Hofmann Ann. Bambergenses ap. eundem t. I, p. 67 Scriptt. Bamb. Actus consecrationis olim in capitulo S. Burchardi asservatus allegatus a Gropp. Chron. Wirceb. t. II. 206. Bruschius Cat. episcoporum Eystetten. f. 183 verso, Gretser Cat. episc. Eystetten. t. X Opp. p. 845 ex anonymo Hasenriediano anni 1075. Bruschius, Kettlerinserm. in Jubilaeo Brunoniano 1745 habito. Frisius. Trithemius in Ann. Frisius. Himmelstein, der St-Kilians-Dom zu Würzburg. 1850, p. 7. Cum a. 1699 amoveretur altare cryptae inventa est capsula aurea, in quam Bruno reliquias reposuerat et sigillo clauserat, in cujus aperculo verba BRUNO EPS insculpta erant. Haec simul cum actu consecrationis et tribus incensi granis in plumbeam thecam sigillo Bardonis clausam immissa erat. Quae simul a. 1743, cum a Friderico Carolo de Schoenborn, tunc Brunonis successore, templum aulicum consecraretur, in summo altari recondita sunt. Haec ex diario Joh. Bern. Mayer. episcopi Chrysopolitani et suffraganei Herbipolensis, quod in archivio capituli asservatur t. II, p. 13 et B. Neumann in descriptione dedicationis templi aulici 1745 p. 7-9 ubi singula aere sculpta habentur. Est autem actus consecrationis, quod in Brunoniana chronologia magni est momenti secundum apographum (facsimile) ap. Neumann hujus tenoris: « Anno incarnationis Domini millesimo XLo VIo, indictione XV, regnante gloriosissimo rege Heinrico, regni ejus VIIo, ordinationis autem ejus anno XVIIo, XIo vero ordinationis anno Brunonis Wirziburgensis ecclesiae venerabilis episcopi, XXo primo die obitus sui, VIo Kalend. scilicet Junii, dedicata est haec crypta in honorem sanctae Trinitatis ac S. Crucis et S. Mariae semper Virginis et S. Stephani protomartyris et in honorem omnium sanctorum martyrum et eorum, quorum reliquiae hic continentur. Hoc est de capillis sancti Sthephani protomartyris et de lapide, quo lapidatus est, de velo Glodesindis V, ab angelo ei juxta altare S. Stephani allato et imposito, quo involutae sunt reliquiae de osse humeri S. Stephani. De sandalio et tunica S. Stephani, de sanguine S. Stephani. Reliquiae S. Viti mart. Reliquiae S. Lamberti M. Reliquiae sanctorum Coelestini et Taurini. Reliquiae sancti Marcelliani M. Reliquiae S. Blasii. Reliquiae S. Georgii M. sanctorum Infantium. Sanctorum martyrum Marcellini et Petri. Sanctorum Dionysii et Pancratii. S. Sixti M. S. M. Stephani pp. et Cyriaci. S. Mauricii M. S. Laurentii M. S. Apollinaris M. Sanctorum martyrum Proti et Chrysogoni. S. Alexandri. De craticula S. Laurentii. » Notandum tamen vel in ipso originali vel in apographo mendum haberi, cum legendum sit a. 1045 indictione XIII, ut egregie ostendit tunc temporis P. Gropp. celeberrimus Historiographus noster, nisi velis ipsum actum sibi contradicere. Vide diploma donationis. Ita porro ms. antiquum quum allegatum a Baum in sermone supra cit. Hansitz Germ. sacra t. II, p. 169. Diploma extat in rebus Altahen. addition. Gewoldi. Litterae extant ap. Chapeauville I, 279, et ap. Aubert. Miraeum in opp. diplomat. et hist. t. I, p. 264 ed. 2. Bruxell. 1723. Anselmi gesta pontificum Leodiensium ap. Pertz IX, 220. Frisius et alii, Lang. Regesta Boica I, 83. Ita anonymus Hasenriedianus ap. Gretserum Cat. epp. Eyftatten. t, X, opp. 847, qui etiam ait Heribertum ad Brunonis petitionem promotum fuisse. Cum id vero a. 1021 factum fuisse oporteret, quo Brunoni nullum adhuc cum Wirzeburgensibus erat vinculum, de hac re aliis judicium committimur. Cf. Hartzheim concilia Germ. III, 110, et auctoris ab eo allegatos. Id vero facti ad a. 1043 eum Hermanno Contracto, non vero ad a. 1044 ut ann. Hildes. et Harzheim egerunt, egregie ostendit P. Neugart in episcopatu Constantiensi I, 353. De anno, quo id actum fuerit, certant auctores. Bruschius, Spangenberg (Chron. Henneberg, I. II, c. 1) . Chron. ap. Gropp (Novis. coll. I, 823) , et alterum (in excerptis Fabricii fol. 130 verso), annum 1034 indigitant. Herm. vero Contractus, Conradus abbas Urspergensis, ann. Hildesien. ap. Pertz V, 99. Augustan. V, 125, Mellicenses XI, 498 ad a. 1037 referunt Conradi iter in Italiam, in quo revera factum id fuisse admittendum est, cum apud Muratorium (Autt. Ital. t. I, p. 609) habeatur diploma Conradi datum in obsidione Mediolanensi in pervigilio Pentecostes 1037. Omnino explodendus est Sigebertus Gemblacensis qui a. 1039 admittit. Apud Pistorium script. rerum Germ. t. III, p. 481, item, Hepidannus ap. Goldast. Rerum Alamann. t. I. Tempestatem etiam reticent Herm. Contr. et Conradus abbas Urspergensis. Sigebert. Gemblacen. ap. Pistorium I, 833, Pertz VIII, 358, Ricobaldus Ferrarien. ap. Murator. Script. rerum Ital. t. IX, p. 120, gesta pontificum Cameracen. Pertz IX, 487. Albericus monachus trium fontium ap. Leibnitz t. II accessionum historicarum p. 70, Chron. III ap. Grop. Noviss. Coll. t. I, 843, monum. vetus ignoti auctoris ap. Ludewig p. 468, Bruschnis, Frisius, Reinhard, Joh. Müller, Spangenberg vero (Chron. Henneberg. l. II, c. 1) nescio an monumento fultus, an ex chronicis Herbipolen, concludens affirmat Popponem VIII, comitem de Henneberg a. 1034, utpote vasallum a Brunone evocatum, ut se in Italiam sequeretur; de facto tamen tacet. Ann. Hildes. Pertz V, 10, ann. Saxo VIII, 680. Episcopatus Wirceburgen. in S. Brunone n. XIII. Falsissimum sine dubio est, regem tunc inter missarum solemnia coronatum fuisse. Ussermannus Sigeberti verba referens legendum putat; cum imperator in parva ecclesia secus urbem moraretur non: coronaretur. Quod si Bruno noster inter missam, consecrationis nempe, Ambrosium vidit, facile inde exorta est opinio, ipsum missam cantasse. Aventinus l. V Ann. Boicorum n. 30. Frisius in Chron. ex narratione sibi a monacho monasterii illius transmissa, dum 1530 in comitiis Augustanis esset. Breviter Ann. Aug. ap. Pertz, V, 126. Quae Bruschius et post eum alii narrant omnes regis aulicos adfuisse regemque fenestram apprehendisse, haec postea a fama rem augente et ornante addita sunt. Ita triplex Chron. ap. Gropp. (Noviss. Coll. I, 817, 819, 823; Bruschius, abbas Uspergensis, Trithemius, editor psalterii Reyserianus uterque saeculi XV; Necrologium Onaldinum apud Ekkard Comm. de rebus Franciae Or. I, 490; Ekkehardi Chron. Wirceb. ap. Ekkard I, 818; Pertz VIII, 30 Chron. Wirceb. ap. Baluz. Miscellan. I, 501; Pertz II, 244, Kalendarium in libro Caerimoniali cathedralis ecclesiae, quod postea in bibliothecam Schlimbachianam transierat, saeculi XV. Mortuarium Raderbornen. in cathedrali Trevicen. asservatum saec. XII; Annalista Saxo, Pertz VIII, 687. Accedunt publica documenta omni exceptione superiora; epitaphia nempe ipsa Brunonis, charta consecrationis cryptae ecclesiae cathedralis, charta denique translationis a. 1257, de qua infra dicemus. Ap. Pertz VII, 425. Concilia Germaniae t. IV, 248. Ap. Pertz, V, 6. Martyrolog. Germ., in ed. 3 non absoluta. Aliqui apud Frisium. Chron. duplex ap. Gropp (Noviss. Coll. I, 817, 819) Chron. Wirceb. Baluzii, Ekkehardi Chron. Wirceb. Chron. in excerptis Fabricii f. 117; Charta translationis a. 1357. Annalista Saxo ad a. 1045, charta consecrationis cryptae, ait hanc celebratam fuisse 21, die post Brunonis obitum, anno consecrationis ejus 11. Baum serm. supra cit, p. 114 ex ms. antiquo. Exstat adhuc sarcophagum istud Brunonis primum, cum epitaphio memorato, et est mensa altaris, quod decani vocant. Cf. Himmelstein loc. cit. p. 33, et actum elevationis et translationis a. 1699 ap. Gropp (Noviss. Coll. II, 113) . Est hic vir rei nummismaticae nostrae peritissimus G. Keller, in Archivio sac. hist. Wirceburgen. t. VI, fasc. I, p. 68. Cf. actum elevationis et translationis anni 1699. Cf. additiones Herbipolenses in codice quodam annalistae Saxonis ap. Pertz VIII, 551. Rerum Brunsvicen., t. I, p. 556. Actus translationis a. 1257 et 1423. Epitaphium secundum a. 1257 Martyrologium praefixum Passionali Carthusiae Herbipolen., a. 1485. Laurentius de Bibra in litteris ad Baunacenses, de quibus infra. Ann. Hildesien. ap. Pertz V, qq. Actus consecrationis cryptae statim ab obitu Brunonis confectus, et in statutis Wolframi episc. 1329. Tritem. in Catalogo vivorum illustrium Germaniae. Frisius et litterae Pontificiae. Cf. Lang. Regesta Boica t. II Litt. patentes Hermanni Wirzebusgen. ep. 1 Sept. 1237 p. 265. Praepositi et decani Herbipolen litt. pat. 1237 p. 271 Mandatum praepos. et decan. Bambergen. 8 Mai 1237 p. 263. Indulgentia Engelhardi episc. Naumburgen. Mai 1237 p. 265, Sifridi Moguntini 28 April. 1237, p. 263, episc. Hildesien. 13 Jul. 1237 p. 265, episc. Wormatien. 25 Mai 1237 p. 273, Hermanni Wirceburgen. episc. 1 Jan. 1240 p. 279. Baum in serm. supra cit. p. 119 testatur in archivio regiminis ecclesiastici suo tempore exstitisse litteras indulgentiarum ab episcopis Moguntin. Bambergen. Wormatien. Spiren. Naumburgen. Merseburgen. Hildesien. Halberstadien. ad promovendam S. Brunonis canonizationem datas. Ad 17 Maii p. 39. Noviss. Coll. t. II, p. 109. Describuntur autem a Gropp (Nov. Coll. II, 110) et Kalendario et Caeremoniali ecclesiae cathedralis Schlimbachiano in hunc modum. Pridie post vesperas processio in cryptam instituebatur. Praecedentibus duobus pueris cappis rubris indutis cum vexillis ejusdem coloris et aedituo, procedebant canonici cum dominis de Hauge et Novi Monasterii ad id invitatis. Incensabatur sepulcrum Brunonis, positis super cereis. In ipsa die in crypta vigiliae et missa defunctorum canebantur, ita tamen, ut celebrans colore violaceo, hoc est ipsa Brunonis casula uteretur et altare decentius ornaretur. Frisius testatur delatas etiam in cryptam reliquias S. Kiliani vespere ac mane, ibique per missae officium expositas remansisse. Ap Gropp., Noviss. Coll. l. II p. 110. Gropp (Nov. Coll. t. II, p. 114) legit MCCCCXXXXX, Joh. Bern. Mayer suffraganeus Herbipolen. in diario MCCCCXLIII. Legendum est 1423: nam Richardus de Masbach fuit decanus 1422-1435 et 1450-1454, Henricus Weckmar vicarius generalis 1416 et 1423. Statuto 8. Conc. Germ. t. IV, p. 246. Quae hucusque de S. Brunonis cultu exposita sunt, desumpsimus ex Henschenio in Actis SS. ad diem 17 Maii p. 38 sqq. Gropp, Noviss. Coll. t. II p. 108 sqq. ex diario Joh. Bern. Mayer, Suffraganei Herbipolen. quod in archivio capituli asservatur, t. II p. 13-16. Himmelstein, St Kiliaus-Dom p. 22 sqq. Grebner, Compend. Hist. universalis 1764, t. III p. 1217 et 1396 Balth. Neumann Descript. Jubilaei Brunoniani 1745. c. 81. In Deut. c. 25, 11. In catalogo testium catholicae veritatis. Ap. Dacherium in Spicilegio, t. I p. 376. Cf. B. Card. Thomasii Psalterium cum canticis, Romae 1697 praef. p. XI. Patrologiae t. CI col. 509. sqq. Ps. 44, 19; 67, 33; 86, 3; 87, tit.; 88, 19; 104, 22; 104, 27; 106, 40; 134, 13. Ps. 146 I. Psalterium cum canticis Romae 1697 praef. p. XI. Tom. X opp. Hier. Patrologiae T. XXIX col. 119. notac. Ps. 4, 5 et in cubilibus; 92, 7 longitudine; 53, 14 repellit; 103, 13 vocem; 105, 37 interfecta; 118, 145 in toto corde sine meo; 118, 150 iniquitate Ps. 68, 31 dolorum eorum; 76, 6 scrobebam. 26, 17 semita; 32, 7 in utrem; 40, 6 cor ejus ad primum stichon transfertur; 117, 34 qui venturus es. de rebus ecclesiasticis c. 25 N. I. Cf. Roeder catalog. librorum saec. XV Norimbergae impressorum n. 210, 250, 403, qui his duabus tertiam praeponit anni 1483, quae Reyseriana esse videtur. Catalog. Bibl. theolog. p. 357. Alteram Cochlei editionem in folio Herbipoli 1521, recensuit Lelong, Bibl. sacra ed. Boern. t. I, p. 647, quae nullibi comparet; videtur esse Reyseriana. Nachrichten Zur Kirchen-Gelehrten-und Buechergeschichte I Bnd. 2tes Stueck, n. XXXII. Verba sunt editoris Reyseriani.

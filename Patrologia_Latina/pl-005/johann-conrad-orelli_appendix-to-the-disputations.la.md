@@ -1,17 +1,17 @@
 ---
-id: pl.005.7214
-sigla: pl.5.appendix-to-the-disputations
+id: pl.005.7214.la
+work: pl.005.7214
 title: "Appendix to the disputations"
-work: "Appendix to the disputations"
 creator: "Johann Conrad Orelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5–1296B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7214.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Appendix to the disputations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Johann Conrad Orelli  
 **Series**: PL 5  
 **Columns**: 5–1296B  
-
 [5] {#pl.5.5}
 Appendix ad disputationes
 APPENDIX AD ARNOBII AFRI DISPUTATIONUM ADVERSUS GENTES LIBROS SEPTEM, AUCTORE J. CONRADO ORELLIO.

@@ -1,17 +1,17 @@
 ---
-id: pl.115.7780
-sigla: pl.115.sermon-on-the-life-and-death-of-maura
+id: pl.115.7780.la
+work: pl.115.7780
 title: "Sermon on the Life and Death of Maura"
-work: "Sermon on the Life and Death of Maura"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7780.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Sermon on the Life and Death of Maura
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Sermo de vita et morte Maurae
 SANCTI PRUDENTII TRECENSIS EPISCOPI SERMO DE VITA ET MORTE GLORIOSAE VIRGINIS MAURAE(Apud Camuz., Promptuarium antiq Tricass. dioec.)
@@ -50,5 +49,5 @@ Scimus omnes, Maurici Levita charissime, quod parum sonoram vocem habeas, ita ut
 Paulo post illuxit dies vocationis praedictae, dies cui magnum praeerat luminare, Matthaeus videlicet apostolus et evangelista, tunc cujus agebatur solemnitas gloriosa; sed luminare minus adjunctum est ei, Maura videlicet sponsa Dei, placita prorsus et grata apostolo, quae placet coram Deo in lumine viventium, ut jam sint duae olivae et duo candelabra lucentia ante Dominum, par turturum aut duo pulli columbarum. Habes enim tu, beate Matthaee apostole, potestatem sororem circumducendi mulierem sicut frater Domini Jacobus et Cephas, et minus revera censes esse telonarium, quam sponsae Christi paranymphum. Nec jam dedignaris invocantem virginem in tuum ascisci consortium, qui te fuisse recolis publicanum, et revera Maurae diligis sanctitatem, qui perennem Mauritaniae praedicasti salutem: et erga candidam virginem dulciter mansuescis, qui Aethiopes horridos nequaquam expavescis. Adveniente igitur memorata solemnitate, quam beatae Maurae vocationis suae jucunditas duplicabat, nobis videntibus, de lectulo infirmitatis suae, prout potuit, caput erexit, et erectum in partes quatuor inclinavit; et cur hoc faceret a Leone familiariter requisita, respondit: En lectulum meum quatuor fortes a quatuor partibus ambiunt, cruentas bestias repellentes, Petrus videlicet atque Paulus, Gervasius et Protasius, quibus quoad vixi devotione, qua potui deservivi. Statimque ad me conversa subjunxit: Hoc extremum munus a te peto, Prudenti Pater episcope, ut in eorum praesentia de manu tua eucharistiae et unctionis extremae recipiam sacramenta, quod et factum est; statimque oratione Dominica inchoata, cum secundam petitionem implesset, qua dicitur: Adveniat regnum tuum, consummato supernae vocationis jubilo feliciter migravit ad Dominum. Mox Mauriciana matrona, soror Seduliae, et duae filiae Mauricianae, Damona et Thecia, cilicium de sancto corpore rapientes, in quatuor particulas diviserunt, et sibi tribus retentis, quartam mihi, quam pro magno thesauro custodio posuerunt, corpusque de more lavantes, aquam in lac conversam, testimonium pudicitiae virginalis, videndam meis oculis praesentarunt. Quod Leonicus, filius Damonae, dulcedine captus, abunde deglutiens, a febrili ardore sanatus est; tactuque sancti cilicii Thecia a macula quadam in facie quam a matris utero contraxerat, et ob hoc viro displicebat, liberata est. Ipsa etiam hora migrationis sanctae virginis, Veranus monachus, olfactus sensu diu ante prorsus amisso, eumdem odorem suavitatis sensit in monasterio Leonis quem proximi sancto corpori sentiebant. Quo condigne tradito sepulturae, in loco ubi nunc a fidelibus honoratur, innumera miracula subsecuta sunt, ipso operante, qui vivit et regnat in omnia saecula saeculorum. Amen.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 Ecclesia Apostolorum est ecclesia episcopalis Trecensis, quae sanctis Petro et Paulo dicata est.

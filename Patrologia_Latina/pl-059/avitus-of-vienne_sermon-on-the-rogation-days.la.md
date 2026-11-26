@@ -1,17 +1,17 @@
 ---
-id: pl.059.2900
-sigla: pl.59.sermon-on-the-rogation-days
+id: pl.059.2900.la
+work: pl.059.2900
 title: "Sermon on the Rogation days"
-work: "Sermon on the Rogation days"
 creator: "Avitus of Vienne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 59"
+authority-type: father
+edition: "PL 59"
 columns: "59"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2900.xml)"
 status: current
-anchors: "sigla.reference — {#pl.59.colN}"
+anchors: "migne-column — {#pl.59.colN}"
 ---
 
 # Sermon on the Rogation days
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.59.colN}"
 **Author**: Avitus of Vienne  
 **Series**: PL 59  
 **Columns**: 59  
-
 [59] {#pl.59.59}
 Sermo in rogationibus
 SERMO BEATI AVITI, FERIA TERTIA IN ROGATIONIBUS.(Ex mss. majoris Carthusiae.)

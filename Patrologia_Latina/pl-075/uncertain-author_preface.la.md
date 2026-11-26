@@ -1,17 +1,17 @@
 ---
-id: pl.075.1780
-sigla: pl.75.preface
+id: pl.075.1780.la
+work: pl.075.1780
 title: "Preface"
-work: "Preface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 75"
+authority-type: father
+edition: "PL 75"
 columns: "75"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1780.xml)"
 status: current
-anchors: "sigla.reference — {#pl.75.colN}"
+anchors: "migne-column — {#pl.75.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.75.colN}"
 **Author**: Uncertain author  
 **Series**: PL 75  
 **Columns**: 75  
-
 [75] {#pl.75.75}
 Praefatio
 PRAEFATIO IN LIBROS MORALIUM.
@@ -29,7 +28,7 @@ II. Statim ac in lucem editi sunt libri illi, quam avide fuerint excepti, jubent
 III. Praeconceptam de sancti Gregorii Moralibus opinionem ad posteros propagatam, majores quoque nostri testatam nobis reliquerunt, maxime cum ex illis, ut prae manibus semper haberi possent, tot, variis sub nominibus, epitomes confecerunt. Insigniores hic commemorabimus in bibliothecis a nobis repertas. In Codice Corbeiensi nunc bibliothecae sancti Germani a Pratis, qui collectionem quarumdam epistolarum sancti Gregorii a Paulo Diacono missam ad sanctum Adhalardum abbatem Corbeiensem continet, exstat quoque opusculum hoc titulo donatum: In nomine Dei Patris, et Filii, et Spiritus sancti. Incipit Egloga quam scripsit Lateen filius Haith, de Moralibus Job quas Gregorius fecit. Videtur esse saltem DCCC annorum. Quaedam folia perierunt. Post librum trigesimum, ex reliquis quinque nihil legitur.
 
 
-[0501] {#pl.75.0501}
+[501] {#pl.75.501}
 In bibliotheca sancti Audoeni Rothomagensis habemus manu exaratum, Adalberti Levitae speculum ad Hairmannum presbyterum, seu Moralia beati Gregorii abbreviata. Codex est DC annorum. Ejusdem collectionis exemplar jam occurrerat doctissimo nostro Joanni Mabillonio bibliothecam Praemonstratensem excutienti (Tom. I vet. Anal., p. 317) .
 In Cod. ms. bibliothecae Gemeticensis sunt abbreviationes Moralium sub titulo Reclinatorii animae.
 Eosdem collegisse dicuntur Simon Affligeniensis monachus decem parvulis libris, et Garnerius canonicus et subprior sancti Victoris Parisiensis libris sexdecim. Exstat Garnerii opus Gregorianum dictum, in bibliotheca Navarraea. Verum omnium qui hujusmodi compendia confecerunt, illustrior fuit sanctus Odo ex canonico sancti Martini Turonensis, monachus et abbas Cluniacensis postea factus, cujus libros XXXV ex Moralibus Gregorianis collectos edidit Parisiis D. Martinus Marrier sancti Martini a Campis monachus anno 1617. Exstant in bibliotheca Patrum Lugdun. tom. XVII. Huic scriptioni operam dedit Odo cum adhuc junior in sancti Martini sodalitio militaret. Odonis exemplum secutus Joannes ejus discipulus, qui ipsius vitam tribus libris complexus est, opusculum ex Gregorii Moralibus defloratum concinnavit, quod in bibliotheca Casinensi a se inventum testatur idem Mabillonius (Mus. Ital. tom. I, p. 123) .
@@ -48,7 +47,7 @@ Duobus Codicibus sancti Cornelii Compendiensis usi sumus, uno DCC annorum, alter
 Regiae apud Parisios bibliothecae Codices elegantia et venustate magis quam vetustate commendatos consuluimus, et magna ex parte evolvimus. Unus omnes Moralium libros continet, alter decem et octo, tertius tantum quinque; quartus longe majori forma elegantissimisque characteribus exaratus, decem et septem duntaxat.
 
 
-[0503] {#pl.75.0503}
+[503] {#pl.75.503}
 Ex Codice Carnotensis Ecclesiae, saeculo X scripto, pauca delibavimus, quod ab aliis jam a nobis lectis non discreparet.
 In monasterio sancti Petri in valle Carnotensi exstat Codex Moralium ante annos DCCC scriptus, quem Ardeus Carnotensis Ecclesiae decanus, postea in monasterio Floriacensi monachus, indeque Carnotum missus ad restaurandum sancti Petri monasterium, secum detulisse dicitur. Hunc in quibusdam tantum locis insignioribus consuluimus, quod magna ex parte mutilus sit.
 Floriacensis monasterii bibliotheca magna olim Mss. supellectile instructissima, tria Moralium exemplaria manu exarata asservat, ex quibus varias lectiones non paucas excerpsimus.
@@ -71,7 +70,7 @@ Libro I, num. 17, prius legebatur de Christo, mortem pro illo humilem sumpsit; c
 Num. proxime sequenti aliis in Editis habes: quid est enim sedendo asinum Jerusalem venire. Ubi contra mentem sancti Doctoris Gussanvillaeus legit: sedendo asinam, Num. 31, apud eumdem occurrit: per eos praedicationis gratia derivatur, pro purgationis. Ibidem graviore errore legitur de Christo: nam cuncta sciens, sed in semetipso ignorantiam nostram suscipiens, etc. Haec sane a doctrina sancti Gregorii prorsus abhorrent, ut observavimus hunc locum emendando. Itaque sequendo mss. Codices, restituimus: Sed in locutione sua ignorantiam nostram suscipiens. Num. 37, prius scriptum: quae, metu relinquitur, pro quae mente relinquitur, quod reposuimus ex Mss.
 
 
-[0505] {#pl.75.0505}
+[505] {#pl.75.505}
 Libro secundo, num. 9, olim corrupte: dicitur eis qui aderant, cum legi debeat, tum ex Mss., tum ex orationis serie: dicitur eis qui adhaerent. Non minus vitiose, num. 11, irrepserat, tanto majorem vocem in aures circumscripti spiritus exprimit, pro incircumscripti spiritus, scilicet Dei. Ibidem, quomodo dicuntur vindictam desiderare, pro, quomodo dicuntur petere. Num. 13, ubi legitur, Deum dicimus in sua propositione perdidisse, additum gratis ab aliis Editoribus, victoriam. Num. 15, iidem mutarunt addicat, quod significat condemnet, in addiscat. Num. 19, in aliis Editis contra Mss. fidem, ac sancti Doctoris mentem, post haec verba, alia ad tentandum dat, adjectum, alia ad affligendum. Num. 28, pro ictus verberum, in Editis Gussanvill. ictus verborum. Num. 35, Excusi habent, de temporalibus editis loquitur, incaute addito de, quae particula mutat sensum. Num. 49, legitur alta sapere, pro capere. Num. 56, post haec verba, unitatem concordiae perdidit, in Editis sequitur longum hoc assumentum a Mss. reprobatum, nec antecedentibus cohaerens nec consequentibus: cum et post resurrectionem suam quibusdam non credituris se abscondit. Num. 59, ubi simpliciter legendum, erit ergo quando conspicuus etiam Synagogae appareat, sic ab Editoribus mutatum, erit ergo quandoque conspicuus, ut etiam Synagogae appareat. Num. 60, in Excusis legis, accipit omnia, pro, accipit inter omnia; et num. 61, in persecutione, pro in percussione. Num. 76, haec genuina lectio, domus eruitur, mutata erat in, domus obruitur. Denique num. 92, paulo ante libri finem, haec sententia de Spiritu sancto: dissimiliter ergo spiritus in illo manet, a quo per naturam nunquam recedit, sic interpolata legebatur: in illo manet, cui se ad votum substantialiter exhibet, et a quo, etc.
 De his porro restitutionibus et emendationibus a nobis factis rationem semper subjecimus in brevibus notis saepius ex Mss. consensu petitam. Quando vero vetera dissentiunt exemplaria, variantes quasdam lectiones, quae alicujus momenti visae sunt, indicare satis nobis fuit.
 VII. Secundo divisionem hujus operis sex in partes a sancto Doctore institutam, in nostris Mss. observatam, sed in Editis 1 neglectam, et a plerisque Editoribus forsitan ignoratam secuti sumus. De illa partitione sanctus Gregorius ita loquitur in epist. ad Leandrum mox subjicienda: Opus hoc per triginta et quinque volumina extensum in sex Codicibus explevi. Initio libri XI: In epistola, inquit, libris praemissa causam reddidi cur tertiam hujus operis partem, ad aliarum usque similitudinem minime emendando perduxi. Denique in fine libri XVI: haec sicut in hujus partis tertiae initio promisisse me memini, sub brevitate transcurri. Pluribus id confirmare sive ex ipso Gregorio petitis, sive ex aliis scriptoribus, operae pretium non est. Itaque prima pars, ut ex Mss. inspectione facile intelligetur, continet quinque priores libros. Secunda pars alios quinque usque ad undecimum. Ab undecimo incipit pars tertia. Quarta a decimo septimo, non ab octavo decimo, ut mendose habetur in Editione Paris. 1518, inchoatur. Quinta a vigesimo tertio, et desinit in vigesimo septimo. Ad sextam partem liber vigesimus octavus pertinet cum reliquis.
@@ -83,7 +82,7 @@ IX. Quarto, argumenta capitum pene ubique mutavimus, quod textui minime responde
 Cum argumenta superioribus in Editis ordine praepostero fuerint huc usque ante capitum inscriptionem annotata, morem in aliis libris edendis observari solitum sequi maluimus; et prius quidem caput inscribendum esse judicavimus; deinde quid in capite assignato tractetur, brevi argumento aperiendum. Insuper quidquid observatione dignum nobis occurrit in textu, summatim in margine descripsimus 3 . Brevibus quoque notis ad calcem columnarum rejectis, loca quaedam obscura et rudioribus lectoribus minime perspicua illustravimus. Caeterum quam antiquus usus sit ascribendi in margine exteriori summaria eorum quae in contextu fusius continentur, liquet ex Hieronymi epist. 101, ad Pammachium, qui rogatus ab Eusebio Cremonensi ut quamdam Epiphanii Epistolam in Latinum verteret, de hoc opere ita scribit: Feci quod voluit, accitoque notario raptim celeriterque dictavi ex latere in pagina, breviter annotans quem intrinsecus sensum singula capitula continerent.
 
 
-[0507] {#pl.75.0507}
+[507] {#pl.75.507}
 Quinto, longos libri Job textus integra capita continentes, quos in nullis Mss. libris reperimus, ut inutiles resecuimus.
 Sexto, testimonia et elogia veterum scriptorum de libris Moralium jam edita, nonnullis aut additis aut detractis, praemisimus.
 X. Ex hac editione expungere noluimus historiam inventorum a Tajone Caesaraugustano episcopo Moralium, quamvis non omni ex parte certam; quam non solum in omnibus antiquioribus Editionibus, sed etiam in Codice manu exarato monasterii Longipontis legimus. Rationes de narrationis hujus veritate dubitandi sunt plurimae.
@@ -95,5 +94,5 @@ De scribendi genere a sancto Gregorio in libris Moralium observato nihil aliud m
 Col. 767, in nota legitur mutata punctuatione, additurque: hac voce, punctuatio, licet minus usitata aut etiam recens conflata, uti coget aliquando necessitas, ne circumlocutionibus detur locus. Attamen ab hac voce quae nobis occurrit in notis Angeli Roccae ad librum Sacramentorum, et in similibus scriptoribus, deinceps abstinuimus, magisque placuit interpunctio.
 
 
-[75] {#pl.75.75}
+[75] {#pl.75.75.2}
 In Edit. Paris. an. 1518, quaedam sunt hujus divisionis vestigia. Nam ante librum undecimum legitur: Liber undecimus totius operis; tertiam notat partem moralis expositionis, etc. Et initio lib. decimi octavi: Liber Moralis sancti Gregorii decimus octavus, et totius operis pars quarta. Denique in capite lib. vigesimi tertii: Totius operis pars quinta. Caeterum partis primae, secundae et sextae nulla fit mentio Imperare coepit an. 1002, nec serius exaratus est hic Codex. Nos in textu hos marginales elenchos italico charactere expressimus. [EDIT.] Vide lib. III, num. 51 et 82; lib. IV, num. 10 et 18; lib. V, num. 10; lib. VII, num. 13; lib. XXX, num. 6 et 52; lib. XXXI, num. 4; lib. XXXIII, num. 25; lib. XXXIV, num. 44. Vide quae diximus in praefat. ad commentarium in lib. I Regum.

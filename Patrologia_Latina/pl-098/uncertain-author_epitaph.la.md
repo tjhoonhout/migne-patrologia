@@ -1,17 +1,17 @@
 ---
-id: pl.098.1124
-sigla: pl.98.epitaph
+id: pl.098.1124.la
+work: pl.098.1124
 title: "Epitaph"
-work: "Epitaph"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1124.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Epitaph
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Uncertain author  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Epitaphium
 EPITAPHIUM CAROLI MAGNI.( Anno 814.)

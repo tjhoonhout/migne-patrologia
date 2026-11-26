@@ -1,17 +1,17 @@
 ---
-id: pl.171.5724
-sigla: pl.171.indifferent-poems
+id: pl.171.5724.la
+work: pl.171.5724
 title: "Indifferent Poems"
-work: "Indifferent Poems"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5724.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Indifferent Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Carmina indifferentia
 VEN. HILDEBERTI CARMINA QUAEDAM INDIFFERENTIA.
@@ -129,5 +128,5 @@ XVII. Conclusio operum metricorum Hildeberti; forte cum ex Anglia in Galliam tra
 Hactenus, o Musae, somno satis, et satis usae, Aspirare precor velis intrantibus aequor. Nube vacet coelum, mare sternite, tollite velum Malus et aura, ratis fieri non invideatis. Impleat aura sinus, placido natet aequore pinus, Quae sibi fisa parum subiit discrimen aquarum. Firma suis omnis innititur aula columnis. Artibus aurigae fit certior orbita ligae. Vitis tangit humum, si tangere desinat ulmum. Sum ratis et vitis, vos ulmus nautaque sitis. Vos via, vos murus, vos Auster, vos Palinurus. Effer, Clio, tubam, committe tuas mihi vices Calliope, suda, toto mihi numine spires. Ecce subimus aquas, vos eia, vos duo nautae, Dispensate, precor, moderantes singula caute. Eia, tu cornu, Clio doctissima, clange; Tu digitis nervos, et cantu proxima tange.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Forte Adelam comitissam Blesensem. Reginam forte Mathildem, nondum Henrico 1 Anglorum regi nuptam, apud quam olim concionatus fuerat, ob egregias animi corporisque dotes, mirifice laudat. Id est pirata.

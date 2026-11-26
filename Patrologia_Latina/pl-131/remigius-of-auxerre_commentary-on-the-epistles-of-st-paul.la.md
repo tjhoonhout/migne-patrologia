@@ -1,17 +1,17 @@
 ---
-id: pl.131.7940
-sigla: pl.131.commentary-on-the-epistles-of-st-paul
+id: pl.131.7940.la
+work: pl.131.7940
 title: "Commentary on the Epistles of St. Paul"
-work: "Commentary on the Epistles of St. Paul"
 creator: "Remigius of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7940.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Commentary on the Epistles of St. Paul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Remigius of Auxerre  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Commentarius in epistolas S. Pauli
 COMMENTARIUS IN EPISTOLAS S. PAULI.

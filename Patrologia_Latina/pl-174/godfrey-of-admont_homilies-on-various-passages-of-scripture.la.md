@@ -1,17 +1,17 @@
 ---
-id: pl.174.5223
-sigla: pl.174.homilies-on-various-passages-of-scripture
+id: pl.174.5223.la
+work: pl.174.5223
 title: "Homilies on Various Passages of Scripture"
-work: "Homilies on Various Passages of Scripture"
 creator: "Godfrey of Admont"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5223.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Homilies on Various Passages of Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Godfrey of Admont  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Homiliae in diversos locos Scripturae
 VEN. GODEFRIDI ABBATIS ADMONTENSIS HOMILIAE IN DIVERSOS SCRIPTURAE LOCOS.
@@ -969,5 +968,5 @@ Cum haec lamentabilis destructio facta in nobis fuerit, necesse est ut veniat Ma
 Emundato templo, dedicato altari, illatis novis vasis fit laetitia magna in populo, quia, dum homo per Dei gratiam fuerit visitatus, per confessionem emundatus et dedicatus, vasorum novorum, id est virtutum, illatione ornatus, fit laetitia magna in populo, quia interiores et exteriores hominis sensus perfecto gaudio gratulari incipiunt in Domino, qui cum Deo Patre et Spiritu sancto vivit et regnat per omnia saecula saeculorum. Amen.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Id est voluntati peccandi non pertinaciter ac obfirmate adhaeserunt, nec tantum sibi indulserunt, ut ad opus externum procederent. Ita finit homilia in codice. Locus obscurus.

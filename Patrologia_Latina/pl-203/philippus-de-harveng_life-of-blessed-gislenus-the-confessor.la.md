@@ -1,17 +1,17 @@
 ---
-id: pl.203.7678
-sigla: pl.203.life-of-blessed-gislenus-the-confessor
+id: pl.203.7678.la
+work: pl.203.7678
 title: "Life of Blessed Gislenus the Confessor"
-work: "Life of Blessed Gislenus the Confessor"
 creator: "Philippus de Harveng"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203–1349A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7678.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Life of Blessed Gislenus the Confessor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Philippus de Harveng  
 **Series**: PL 203  
 **Columns**: 203–1349A  
-
 [203] {#pl.203.203}
 Vita B. Gisleni confessoris
 VITA B. GISLENI CONFESSORIS.

@@ -1,17 +1,17 @@
 ---
-id: pl.058.2044
-sigla: pl.58.life-of-simplicius
+id: pl.058.2044.la
+work: pl.058.2044
 title: "Life of Simplicius"
-work: "Life of Simplicius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2044.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Life of Simplicius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Vita Simplicii
 VITA SIMPLICII PAPAE.(Ex libro Pontificali.)

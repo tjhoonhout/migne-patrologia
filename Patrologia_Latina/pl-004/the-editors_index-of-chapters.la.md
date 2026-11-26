@@ -1,17 +1,17 @@
 ---
-id: pl.004.3970
-sigla: pl.4.index-of-chapters
+id: pl.004.3970.la
+work: pl.004.3970
 title: "Index of chapters"
-work: "Index of chapters"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3970.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Index of chapters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: The Editors  
 **Series**: PL 4  
 **Columns**: 4  
-
 [4] {#pl.4.4}
 Index capitum
 INDEX CAPITUM QUAE IN PRAEFATIONE, ET VITA S. CYPRIANI, NUNC PRIMUM ADORNATA, CONTINENTUR.

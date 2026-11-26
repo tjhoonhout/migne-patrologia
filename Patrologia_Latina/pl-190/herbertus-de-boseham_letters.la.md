@@ -1,17 +1,17 @@
 ---
-id: pl.190.5532
-sigla: pl.190.letters
+id: pl.190.5532.la
+work: pl.190.5532
 title: "Letters"
-work: "Letters"
 creator: "Herbertus de Boseham"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1474D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5532.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Herbertus de Boseham  
 **Series**: PL 190  
 **Columns**: 190–1474D  
-
 [190] {#pl.190.190}
 Epistolae
 EPISTOLAE HERBERTI DE BOSEHAM IN PERSONA S. THOMAE CANTUARIENSIS ET ALIORUM SCRIPTAE.

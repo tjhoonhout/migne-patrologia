@@ -1,17 +1,17 @@
 ---
-id: pl.020.4616
-sigla: pl.20.sentences
+id: pl.020.4616.la
+work: pl.020.4616
 title: "Sentences"
-work: "Sentences"
 creator: "Evagrius the Monk"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20–1185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4616.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Evagrius the Monk  
 **Series**: PL 20  
 **Columns**: 20–1185  
-
 [20] {#pl.20.20}
 Sententiae
 EVAGRII MONACHI SENTENTIAE.(Cod. Regular. Luc. Holsten. tom. VI.)

@@ -1,17 +1,17 @@
 ---
-id: pl.042.1764
-sigla: pl.42.preface
+id: pl.042.1764.la
+work: pl.042.1764
 title: "Preface"
-work: "Preface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1764.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Uncertain author  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Praefatio
 IN OCTAVUM TOMUM Praefatio.
@@ -28,7 +27,7 @@ Nihil ad hujusce tituli et elogii commendationem videtur adjici posse: sed tamen
 Etsi porro in omnibus Augustini operibus summa ejus facultas elucet, nonnihil tamen majoris splendoris catholicae ejus disceptationes prae se ferunt: ut in bello et praelio magis quam in pace militum virtus probatur. In ipsis enim scriptis vis et acumen ingenii, doctrina, eruditio, Scripturarum peritia, eloquentia, prudentia et dexteritas, ut in proprio argumento lumen suum explicant, dum urgentium adversariorum impetus omnes animi nervos ad eos debellandos excitant et proritant.
 
 
-[0011] {#pl.42.0011}
+[11] {#pl.42.11}
 Jamvero quoniam plura sunt Augustini Polemica opuscula, quam ut in unum volumen cogi possint; ea in plures tomos partiri necessarium fuit. Et primus quidem ea quae adversus Manichaeos, Priscillianistas, et Arianos condita sunt complectetur: de quibus hic multis praefari otiosum et supervacaneum fuerit; cum primo loco sese offerat Augustini liber de Haeresibus, in quo historiam harum omniumque haereseon compendio descriptam lector inveniet.
 Manichaeorum haeresim, qua deceptus atque imbutus fuerat adolescens, statim a suo baptismo aggressus est strenuissimus pugil, quinque libris in eos editis, nempe de Libero Arbitrio, de Genesi contra Manichaeos, de Moribus Ecclesiae catholicae, de Moribus Manichaeorum, et de Vera Religione: quos quia neophytus et nondum presbyter composuit, in primo tomo, ut in antea vulgatis, reliquimus. Hos libros nomine Pentateuchi contra Manichaeos designat Paulinus in epistola 25 inter Augustinianas, laudatque in hunc modum: « O lucerna digne supra candelabrum Ecclesiae posita, quae late catholicis urbibus de septiformi lychno pastum oleo laetitiae lumen effundens, densas licet haereticorum caligines discutis, et lucem veritatis a confusione tenebrarum splendore clarifici sermonis enubilas! » Hactenus Paulinus de primis illis in Manichaeos scriptis; in quibus si tantum luminis ac splendoris deprehendit, quid de aliis subsequentibus, quae progressu temporis majore diligentia et rerum usu ab Augustino condita sunt, exspectandum est?
 Ex his primum quod a suscepto sacerdotio composuit in gratiam amici sui Honorati, qui Manichaeorum erroribus tenebatur, de Utilitate credendi inscripsit, ubi his praeclaris usus est verbis, quae in fronte Polemicorum ipsius operum adhiberi merentur. « Quae ut tibi prosint, aut certe nihil obsint, omnibusque omnino, quorum in manus forte devenerint, et rogavi Deum, et rogo; et spero ita fore, si bene mihi conscius sum, quod ad hunc stilum pio et officioso animo, non vani nominis appetitione aut nugatoriae ostentationis accessi » (Cap. 1) . Post haec eosdem Manichaeos denuo exagitavit edito libro de Duabus Naturis, quarum dicebant unam partem Dei esse, alteram de gente tenebrarum: quae deliramenta perspicuis et a lumine naturali petitis rationibus sic eludit, ut magis animos commovendo, quam disputando, adversarios ad veritatis agnitionem reducere videatur; dolens interim quod olim easdem rationes non adhibuisset, ut ne in pravissimae sectae perniciem laberetur. His porro scriptis et gravibus suis ad populum concionibus ita omnium in se admirationem excitavit, ut illam causam salvam et sanam reputarent omnes, quam vir tantae moderationis et sinceritatis, tantae doctrinae et eloquentiae propugnasset. Hinc est quod Hippone civitate per Fortunatum presbyterum manichaeum magnam partem corrupta, non modo Catholici, sed et Donatistae sanctum Doctorem ad singularem cum eo disputationem adduxerint: ex qua ita debilitatus et fractus recessit Fortunatus, ut ejus pestilentissimo contagio Hipponenses omnes deinceps caruerint. Possidius describit prosperum fortunatumque successum hujusce collationis (In Vita Aug., cap. 6) , cujus acta hic referuntur: ex quibus discimus hominem loquacissimum ad unum Augustini argumentum (idem scilicet quod olim a Nebridio audierat 1 ) ita obmutuisse, ut captato per speciem suos consulendi asseclas ad respondendum spatio, turpi fuga ex urbe Hippone, nedum ex collatione aufugerit, nunquam eo rediturus. Patrata hac victoria, aliquanto post procusum est opusculum contra Adimantum: quo in opere Veteris ac Novi Testamenti loca simul conciliantur, satisfitque cavillationibus quas ex locis illis veterator iste, Manichaei quondam discipulus, deduxerat.
@@ -36,7 +35,7 @@ Idem in Manichaeos certamen prosecutus est Augustinus jam episcopus, refellendo 
 Ab hac lucubratione forte non ita pridem manum removerat Augustinus, cum Catholici aliud eidem onus imponunt, ut scilicet responderet ad librum Fausti Manichaeorum episcopi tantopere a suis praedicati; « cujus nobis adventus, ait Augustinus, ad explicanda omnia quae nos movebant, quasi de coelo promittebatur » (Lib. de Utilitate credendi, cap. 8) . Verum tam magnificis promissis non bene respondit eventus: imo vero contraria sorte factum est, ut Doctor sanctus quasi de coelo missus merito existimari possit ad revincenda commenta ineptissimi praestigiatoris, qui miserandis nugis multorum animos seduxerat; maxime vero ad vindicanda veterum Patriarcharum acta, quibus infaustus ille haereticus fucum facere tentaverat. Hoc in opere cum apostoli Jesu Christi nomen, quod Manichaeus initio epistolarum suarum sibi tribuebat, ab indigno homine removeret, tempus exortae hujus haeresis nobis indicat Vir sanctus, aitque constare, « non solum post Tertullianum, verum etiam post Cyprianum hanc haeresim fuisse exortam » (Lib. 13, cap. 4) . Huic sententiae concordat Epiphanius, qui ejusdem haeresis ortum revocat ad nonum Gallieni annum (Epiph., lib. de Pond. et Mens.) , qui cum anno Christi 263 coincidit. Eusebius vero ad tempus Felicis papae et Diocletiani imperatoris (Euseb., lib. 7, cap 30-32) , qui tamen ad imperium non pervenit, nisi fere post decennium a morte Felicis papae, quae contigit anno 275. Leo Magnus longius eamdem originem submovet, ad annum scilicet a Christi resurrectione 260, Probo imperatore et Paulino consule (Leo, serm. 2 de Pentec.) . Acta Collationis cum Felice manichaeo, qui Catholicos seducturus cum venisset, per Augustinum feliciter ad Ecclesiae communionem reductus est, nova catholicae veritatis tropaea suppeditant, eodem Augustino duce reportata. Liber de Natura boni exsecranda quorumdam illius sectae hominum, « non tantum in Paphlagonia, sed etiam in Gallia » degentium (Cap. 47) , facinora detegit; habetque pro argumento ut ostendat, naturam incommutabilem Deum esse ac summum bonum, atque ab illo esse caeteras naturas, easque in quantum naturae sunt bonas; tum quid vel unde sit malum, et quanta mala Manichaei ponant in natura boni, quanta bona in natura mali, quas naturas finxit error ipsorum. Denique postremus liber contra Secundinum, dogmata perniciosissimae haeresis penitus evertit, adeoque suo auctori placuit, ut ejus sententia, omnibus quae adversus illam pestem scripserat, facile praeponeretur.
 
 
-[0013] {#pl.42.0013}
+[13] {#pl.42.13}
 De horum omnium scriptorum dignitate si quis judicium ferre velit, ea conferat cum aliis aliorum auctorum de eodem argumento lucubrationibus, quales sunt inter Graecos Serapion Thmueos Aegypti urbis episcopus, « qui ob elegantiam ingenii cognomen Scholastici meruit, » ait Hieronymus (Lib. de Scriptoribus ecclesiasticis) ; et Didymus Alexandrinus, Titus episcopus Bostrenus, et Zacharias episcopus Mytilenensis; inter Latinos Victorinus Afer: ex quibus hic a Sirmondo editus inter opuscula dogmatica veterum quinque scriptorum, illi a Canisio tom. 5 antiq. lect.
 Ad alia tomi hujus scripta quod attinet, unus codex qui sive casu, seu dedita opera, in platea maritima Carthaginensi venalis expositus erat, cujusdam haeretici anonymi librum continens, materiam praebuit duobus libris contra adversarium Legis et Prophetarum; in quo Cassiodorus senator scribit multa de Legis divinae quaestionibus enodari.
 Librum contra Priscillianistas et Origenistas Orosio acceptum referre debemus. In hujus consultatione libro praefixa ambiguam quamdam de anno recondito lectionem, quae negotium legentibus facessebat, unius codicis ope restituimus. Nam cum antea legeretur, « Terra illa . . . . . si eamdem anno illo recondito apud te mandando; » ita scriptum habetur in veteri exemplari, « si eam de manna illo recondito tu apud me mandando et replendo visitaveris. » Quae verba ab Orosio diriguntur ad Augustinum, de quo in consequentibus ait, se et plurimos secum, ut Augustini « eloquium velut ros super eos descendat » exspectare. Ad haec autem elogia ingenitam sibi modestiam objecit Augustinus, cum de obscuris quibusdam quaestionibus interrogatus, qualis est illa de Angelorum distinctione, ab his solvendis se excusat, ignorantiam ingenue professus his verbis: « Sed, quo me contemnas, quem magnum putas esse doctorem, quaenam ista sint, et quid inter se differant, nescio » (Lib. contra Priscill., cap. 11) .
@@ -46,5 +45,5 @@ Superest agendum de Appendice, in qua continentur tractatus contra quinque Haere
 His ergo Leviter delibatis, Lectorem ad subjecta opera pervolvenda festinantem diutius hoc in limine remorari nefas ducimus. Longe profecto jucundius erit inspicere haereseon eversionem Jesu Christi virtute ab Augustino factam; de qua nobis id dicere liceat, quod in sermone de Cataclysmo scriptum legitur: « In illo populo, fratres, in quo multa miracula faciebat Moyses per virgam, exsurrexerunt magi Pharaonis, facientes et ipsi prodigia contra famulum Dei Moysen. Sed ad hoc quaedam mira facere permissi sunt, ut mirabilius vincerentur. Magi Pharaonis quid aliud significabant, nisi omnes haereticos ministros diaboli, qui sub nomine Christi devorare cupiunt populum Christi? Scatent nunc haereses in hanc terram, tanquam serpentes magorum, quos devoravit et devorat ille serpens exaltatus in ligno . . . . Fuit hic, ut nostris, dilectissimi, viperea doctrina Donatistarum: contrita est, consumpta est. Mox Maximianistarum serpentina fraus pullulavit: contrita est, consumpta est. Manichaeorum venenum aspidis subrepserat: contritum est, consumptum est. Pelagianorum novum dogma a ministris diaboli, tanquam a magis Pharaonis excitatum, illi nostro serpenti certamen indixit: conteritur, consumitur . . . . Ecce nobis unus anguis Arianus, olim mortuus, insultat: . . . redi, Moyses noster; redi virga; redi, serpens Christe; contere caput draconum, dic quid sis cum Patre: te audiamus docentem, non haereticum blasphemantem » (Cap. 5, tom. 6, col. 696-697) .
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Vide Confess. lib. 7, cap. 2.

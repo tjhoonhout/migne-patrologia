@@ -1,17 +1,17 @@
 ---
-id: pl.220.4086
-sigla: pl.220.index-of-dioceses
+id: pl.220.4086.la
+work: pl.220.4086
 title: "Index of dioceses"
-work: "Index of dioceses"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220–1250"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4086.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index of dioceses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220–1250  
-
 [220] {#pl.220.220}
 Index dioeceseon
 CLXXX. INDEX DIOECESEON DE QUIBUS MENTIO FIT IN PATROLOGIAE CURSU, IN QUO DIOECESES PER PROVINCIAS ET IN UNAQUAQUE PROVINCIA ALPHABETICE ORDINANTUR.

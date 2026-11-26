@@ -1,17 +1,17 @@
 ---
-id: pl.219.4128
-sigla: pl.219.liturgical-index
+id: pl.219.4128.la
+work: pl.219.4128
 title: "Liturgical index"
-work: "Liturgical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4128.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Liturgical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index liturgicus
 CXI. INDEX LITURGICUS ORDINE RERUM ALPHABETICO REFERENS QUIDQUID AD RITUS, PRECES ET CAEREMONIAS CULTUS CATHOLICI SPECTAT, ET DE QUIBUS AGIT PATROLOGIA.

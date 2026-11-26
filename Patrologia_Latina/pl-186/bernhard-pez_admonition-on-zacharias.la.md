@@ -1,17 +1,17 @@
 ---
-id: pl.186.7646
-sigla: pl.186.admonition-on-zacharias
+id: pl.186.7646.la
+work: pl.186.7646
 title: "Admonition on Zacharias"
-work: "Admonition on Zacharias"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7646.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Admonition on Zacharias
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Monitum
 MONITUM.(R. P. Bernardus PEZIUS, Thesaurus Anecdot., noviss., praef. ad tom. IV, pag. V.)

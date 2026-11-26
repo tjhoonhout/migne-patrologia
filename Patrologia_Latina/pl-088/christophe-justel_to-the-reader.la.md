@@ -1,17 +1,17 @@
 ---
-id: pl.088.6255
-sigla: pl.88.to-the-reader
+id: pl.088.6255.la
+work: pl.088.6255
 title: "To the reader"
-work: "To the reader"
 creator: "Christophe Justel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6255.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Christophe Justel  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Ad lectorem
 JUSTELLUS LECTORI.

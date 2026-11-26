@@ -1,17 +1,17 @@
 ---
-id: pl.081.779
-sigla: pl.81.appendix-iv-second-council-of-seville
+id: pl.081.779.la
+work: pl.081.779
 title: "Appendix IV: Second Council of Seville"
-work: "Appendix IV: Second Council of Seville"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 81"
+authority-type: father
+edition: "PL 81"
 columns: "81"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/779.xml)"
 status: current
-anchors: "sigla.reference — {#pl.81.colN}"
+anchors: "migne-column — {#pl.81.colN}"
 ---
 
 # Appendix IV: Second Council of Seville
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.81.colN}"
 **Author**: Uncertain author  
 **Series**: PL 81  
 **Columns**: 81  
-
 [81] {#pl.81.81}
 Appendix IV: Concilium Hispalense II
 APPENDIX IV. CONCILIUM HISPANENSE II, SIVE SYNODUS HABITA IN CIVITATE SPALI, SUB DIE IDUUM NOVEMBRIUM, ANNO NONO REGNANTE SISEBUTO GLORIOSISSIMO PRINCIPE, AERA DCLVII, ID EST, ANNO CHRISTI DCXIX, PRAESIDE S. ISIDORO ARCHIEPISCOPO HISPALENSI.

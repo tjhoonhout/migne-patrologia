@@ -1,17 +1,17 @@
 ---
-id: pl.105.6488
-sigla: pl.105.charters-of-corbie
+id: pl.105.6488.la
+work: pl.105.6488
 title: "Charters of Corbie"
-work: "Charters of Corbie"
 creator: "Louis the Pious"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6488.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Charters of Corbie
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Louis the Pious  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Chartae Corbeienses
 CHARTAE CORBEIENSES.

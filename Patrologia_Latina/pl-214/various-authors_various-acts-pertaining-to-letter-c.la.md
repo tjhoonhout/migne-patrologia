@@ -1,17 +1,17 @@
 ---
-id: pl.214.2464
-sigla: pl.214.various-acts-pertaining-to-letter-c
+id: pl.214.2464.la
+work: pl.214.2464
 title: "Various Acts Pertaining to Letter C"
-work: "Various Acts Pertaining to Letter C"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 214"
+authority-type: father
+edition: "PL 214"
 columns: "214"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2464.xml)"
 status: current
-anchors: "sigla.reference — {#pl.214.colN}"
+anchors: "migne-column — {#pl.214.colN}"
 ---
 
 # Various Acts Pertaining to Letter C
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.214.colN}"
 **Author**: Various authors  
 **Series**: PL 214  
 **Columns**: 214  
-
 [214] {#pl.214.214}
 Acta varia pertinentia ad epistolam C
 ACTA VARIA. Acta quae sequuntur, cum multum utilia sint ad intellectum epistolae 100, et nondum edita sint, visum est hic edere, descripta ex veteri chartulario episcoporum Parisiensium.
@@ -102,11 +101,11 @@ Sequentem quoque epistolam Innocentii III, qua, post relationem Eliae abbatis Sa
 INNOCENTIUS episcopus, servus servorum Dei, venerabili fratri episcopo Parisiensi et dilectis filiis abbati Sanctae Genovefae eorumque capitulis, salutem et apostolicam benedictionem.
 
 
-[1191B] {#pl.214.1191b}
+[1191B] {#pl.214.1191b.2}
 Cum inter vos super jure parochiali in parochia de Monte, super 2 capella Sanctae Genovefae sita in civitate Parisiensi, et super procurationibus quas tu, frater episcope, in parochialibus ecclesiis tuae dioecesis ad praedictam ecclesiam Sanctae Genovefae de Monte spectantibus requirebas, fuisset quaestio diutius agitata, et post labores varios et expensas multiplices quas propter hoc sustinuistis utrinque, mediantibus bonis viris, salva tamen apostolicae sedis reverentia, amicabili fuerit compositione sopita, tandem vobis humiliter postulantibus ut eidem compositioni vobis et ecclesiis vetris nostrae manum confirmationis apponere dignaremur, dilectis filiis Eliae abbati S. Columbae Senonensis et J. magistro scholarum Aurelianensium 3 nostris dedimus litteris in mandatis ut si compositionem ipsam sine pravitate provide factam cognoscerent et hinc inde sponte receptam, nec in praejudicium apostolicae sedis, ad quam ecclesia Sanctae Genovefae nullo mediante pertinere dignoscitur, redundaret, vice nostra eam auctoritate apostolica confirmarent, id nobis postmodum per suas litteras insinuantes, ut et nos confirmaremus eamdem cum essemus plenius per eorum relationem instructi. Qui, sicut obedientiae filii, legitime in commisso sibi negotio procedentes, forma compositionis ejusdem et privilegiis ecclesiae Sanctae Genovefae diligenter inspectis, compositionem ipsam invenientes secundum quod praemisimus factam et hinc inde receptam, eam auctoritate nostra confirmare curarunt, sicut in eorum litteris plenius perspeximus contineri. Unde pari desiderio et unanimi voluntate nobis humiliter supplicastis ut eidem compositioni manum confirmationis nostrae de benignitate sedis apostolicae apponere dignaremur. Nos igitur quod per delegatos eosdem secundum formam mandati nostri factum est ratum et firmum habentes, saepedictam compositionem sine pravitate provide factam et a vobis sponte receptam, ut in scriptis authenticis exinde confectis plenius continetur, auctoritate apostolica confirmamus. Nulli ergo, etc.
 
 
-[1192B] {#pl.214.1192b}
+[1192B] {#pl.214.1192b.2}
 Datum Laterani, VII Kal. Aprilis, pontificatus nostri anno sexto.
 
 
@@ -122,11 +121,11 @@ Actum anno incarnati Verbi 1204, pontificatus nostri anno septimo.
 Supra, in epistola 128, legitur Willelmum dominum Montispessulani postulasse ab Innocentio III uti liberos quos ex superinducta susceperat legitimationis dignaretur titulo decorare, exemplumque adductum fuisse Philippi Aug. Francorum regis, cujus liberos ex superinducta susceptos idem pontifex restituerat natalibus. Puto autem gratum me facturum studiosis istarum rerum si litteras Innocentii de legitimatione prolis regis hic data occasione edidero, simulque quae ab episcopis Gallicanis gesta apud nos sunt post acceptas illas Innocentii litteras.
 
 
-[1191] {#pl.214.1191}
+[1191] {#pl.214.1191.2}
 INNOCENTIUS episcopus, servus servorum Dei, venerabilibus fratribus universis archiepiscopis et episcopis per regnum Franciae constitutis, salutem et apostolicam benedictionem.
 
 
-[1192D] {#pl.214.1192d}
+[1192D] {#pl.214.1192d.2}
 Apostolica sedes, quae Deo disponente cunctorum fidelium mater est et magistra, praedecessorum nostrorum temporibus diversis causis inspectis, cum quibusdam minus legitime genitis dispensavit etiam ex adulterio procreatis; quos ad actus spirituales legitimans, in pontifices quoque promoveri concessit. Cum igitur major idoneitas in spiritualibus quam in saecularibus requiratur, dubitari non debet quin ipsa tales ad actus legitimare valeat saeculares, praesertim ad petitionem eorum qui praeter Romanum pontificem alium inter homines superiorem minime recognoscunt habentem hujusmodi potestatem. Quoniam ergo charissimus in Christo filius noster, Philippus rex Francorum, praeter primogenitum suum, quem de conjuge prima suscepit, aliorum prolem non habet nisi puerum et puellam quos ei nobilis mulier quondam filia nobilis viri ducis Meraniae peperit nuper defuncta, de sua posteritate provide cogitans a nobis humiliter postulavit ut eos legitimare per favorem sedis apostolicae curaremus, vehementer affirmans quod postquam venerabilis frater noster Guillelmus Remensis archiepiscopus, Sanctae Sabinae cardinalis, tunc apostolicae sedis legatus, inter eum ac charissimam filiam nostram Ingeburgem reginam Francorum illustrem divortii sententiam promulgavit, licet ipsa sententia per sedem apostolicam postmodum fuerit revocata propter judiciarium ordinem non servatum, nulla tamen ad ipsum de alia non ducenda prohibitio facta pervenit, et propter probationes affinitatis exhibitas coram eodem archiepiscopo, quas idem rex veras esse credebat, inter eum ac praefatam nobilem putabat esse vinculum conjugale, quanquam nostra fuerit auctoritate compulsus ut et ipsam dimitteret et reginam reciperet memoratam. Nos igitur attendentes in eo devotionis constantiam et fidei puritatem quam a progenitoribus erga Romanam Ecclesiam quasi quodam haereditario jure contraxit, ut tam honori regiae dignitatis quam utilitati et necessitati regni Franciae provide consulamus, praedictos puerum et puellam de speciali gratia legitimationis titulo de communi fratrum nostrorum consilio decoramus, ut nullus eis in naturalibus defectus obsistat; ita videlicet ut per hoc nullum eidem regi vel praefatae reginae in matrimoniali causa praejudicium generetur. Vos ergo quod super hoc a nobis est provida deliberatione statutum, et vos ipsi firmiter observetis, et ab aliis faciatis per censuram ecclesiasticam inviolabiliter observari; et cum ab eodem rege fueritis requisiti, secundum formam praescriptam solemniter publicetis.
 
 
@@ -149,5 +148,5 @@ In eumdem modum Guillelmus archiepiscopus Bituricensis et Robertus episcopus Cla
 In eumdem modum Robertus episcopus Laudunensis, Philippus Bellovacensis, Stephanus Noviomensis, Lambertus Morinensis, et Aymarus Suessionensis, ita quod unusquisque seorsim. Datum Remis anno 1210, mense Februario. 4
 
 
-[214] {#pl.214.214}
+[214] {#pl.214.214.2}
 Sainte-Geneviève des Ardents. Sainte-Geneviève des Ardents. Vide supra epist. 100. Hic in editione Baluzii interseritur Registrum Innocentii III super negotio Romani imperii; nos ad calcem Regestorum amandamus. [EDIT.]

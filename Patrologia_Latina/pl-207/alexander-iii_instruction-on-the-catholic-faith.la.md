@@ -1,17 +1,17 @@
 ---
-id: pl.207.278
-sigla: pl.207.instruction-on-the-catholic-faith
+id: pl.207.278.la
+work: pl.207.278
 title: "Instruction on the Catholic Faith"
-work: "Instruction on the Catholic Faith"
 creator: "Alexander III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/278.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Instruction on the Catholic Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Alexander III  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Instructio fidei Catholicae
 INSTRUCTIO FIDEI CATHOLICAE AB ALEXANDRO III PONTIFICE ROMANO, AD SOLDANUM ICONII MISSA.
@@ -46,5 +45,5 @@ Nam, Paulo apostolo teste, non sicut delictum, ita et donum 36 ; damni enim aest
 Iterum, si tantum negotium, scilicet hominis redemptio, angelo committeretur, non esset tutum; quia in Lucifero superbia angelum reddidit infamem et suspectum. Si homini, non foret similiter securum, cum primum hominem, scilicet Adam, inobedientia culpabilem merito condemnavit. Angelus insufficiens, homo deficiens: unus imbellis, alter imbecillis. Convenienter igitur procuratum est, ut homo hominem, adjutus numinis adminiculo, a diaboli faucibus liberaret, ne tam arduum, tam nobile commercium vacillaret, imo potius irrefragabilius finem prosperum sortiretur: et ordo angelicus, qui per lapsum Luciferi et suorum complicum fuerat mutilatus, feliciter restauraretur Magna igitur, et omni laude dignissima fuit mater et Virgo Maria beatissima, quae tantum Dei et hominis mundo edidit mediatorem, et nostrum parere meruit Salvatorem; quae inter omnes, quas mundus habuit, mulieres, nec primam, nec similem meruit, nec sequentem habere. Concepit nempe sine pudore, peperit sine dolore, et hinc migravit sine corruptione, juxta verbum angeli, imo Dei per angelum, ut plena, non semiplena gratiae esse probaretur 56 ; et Deus Filius ejus, antiquum quod pridem docuit mandatum, fideliter adimpleret, videlicet patrem et matrem honore praevenire; et ne caro Christi virginea, quae de carne matris virginis assumpta fuerat, a tota discreparet. A praedictis igitur Christianae fidei capitibus venerabile surgit in celsa culmina fundamentum. Haec est catholicae religionis scala, per quam homini datur ascendere ad aeternae patriam claritatis. Si ergo habes in desiderio de tenebris prodire in lucem, et amplecti saluberrimam Christi legem, Christianae conversationis primitias baptismali lavacro necesse est consecrari, quatenus deposita in aquis regenerationis peccati vetustate, in novam animae innocentiam, et vitae infantiam renascaris, ut illius gloriae coelestis particeps efficiaris, quam auris non audivit, nec oculus vidit, nec in cor hominis ascendit 57 ; tam copiosa, ut non possit annullari; magna, ut non possit comprehendi; multa, ut non possit numerari; pretiosa, ut non possit aestimari; diuturna, ut non possit terminari, quam repromisit Deus diligentibus se 58 , et sua sequentibus vestigia pedetentim. Vale, et vive, et vivat in te Christus.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 Rom. 1. Deut. 6. Deut. 5. Gen. 1. Joan. 1. Psal. 32. Psal. 66. I Joan. 5. Isa. 6. Isa. 53. Psal. 2. I Cor. 1. Prov. 8. Gal. 4. Rom. 8. Joan. 10. Matth. 28. Psal. 7. Psal. 13. Psal. 48. Eccli. 36. Isa. 54. Psal. 143. Isa. 33. Isa. 7. Isa. 11. Judic. 6. Psal. 71. Exod. 3. Num. 17. Rom. 5. Mich. 5. Luc. 2. Euc. in Chr. Petrus Dam. in homil. apud Sur. t. VI. Joan. 5. Rom. 5. Isa. 53; Act. 8. Luc. 2. Psal. 140. Levit. 4. Joan. 1. Hebr. 9. Apoc. 5. Gen. 3. Exod. 35. Psal. 62. Rom. 8. Psal 61. Psal. 34. Joan. 15. Act. 1. Gen. 2. Gen. 4. Jon. 1. Psal. 39. Hebr. 10. Luc. 1. I Cor. 2. Jac. 1.

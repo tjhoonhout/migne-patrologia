@@ -1,17 +1,17 @@
 ---
-id: pl.139.6190
-sigla: pl.139.letters-and-diplomas
+id: pl.139.6190.la
+work: pl.139.6190
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "John XVIII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6190.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: John XVIII  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Epistolae et diplomata
 JOANNIS XVIII PAPAE EPISTOLAE ET DIPLOMATA.
@@ -191,5 +190,5 @@ Consuetudo fuit nostrorum antecessorum pontificum subvenire omnibus ad se propte
 + Petrus scriniarius scripsit.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Joanni XIX perperam ab Ughello tribuitur. [JAFFE.] Tabulam hanc Joanni XVIII tribuendam esse clausula docet. [JAFFÉ.] Mundiburdium est defensio.

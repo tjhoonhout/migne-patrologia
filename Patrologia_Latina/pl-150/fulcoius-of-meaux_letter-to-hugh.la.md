@@ -1,17 +1,17 @@
 ---
-id: pl.150.4948
-sigla: pl.150.letter-to-hugh
+id: pl.150.4948.la
+work: pl.150.4948
 title: "Letter to Hugh"
-work: "Letter to Hugh"
 creator: "Fulcoius of Meaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4948.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Letter to Hugh
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Fulcoius of Meaux  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Epistola ad Hugonem
 FULCOII BELLOVACENSIS SUBDIACONI MELDENSIS EPISTOLA AD HUGONEM ABBATEM CLUNIACENSEM.(Dom DUPLESSIS, Histoire de l' Eglise de Meaux, II, 453.)

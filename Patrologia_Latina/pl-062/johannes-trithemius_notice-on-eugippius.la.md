@@ -1,17 +1,17 @@
 ---
-id: pl.062.6171
-sigla: pl.62.notice-on-eugippius
+id: pl.062.6171.la
+work: pl.062.6171
 title: "Notice on Eugippius"
-work: "Notice on Eugippius"
 creator: "Johannes Trithemius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6171.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Notice on Eugippius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: Johannes Trithemius  
 **Series**: PL 62  
 **Columns**: 62  
-
 [62] {#pl.62.62}
 Notitia
 NOTITIA(Ex libro Trithemii abbatis, de Scriptoribus Ecclesiasticis).

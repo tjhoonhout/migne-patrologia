@@ -1,33 +1,32 @@
 ---
-id: pl.164.4513
-sigla: pl.164.on-st-bruno
+id: pl.164.4513.la
+work: pl.164.4513
 title: "On St. Bruno"
-work: "On St. Bruno"
 creator: "Charles Emmanuel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 164"
-columns: "164–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 164"
+columns: "164–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4513.xml)"
 status: current
-anchors: "sigla.reference — {#pl.164.colN}"
+anchors: "migne-column — {#pl.164.colN}"
 ---
 
 # On St. Bruno
 
 **Author**: Charles Emmanuel  
 **Series**: PL 164  
-**Columns**: 164–0011  
-
+**Columns**: 164–11  
 [164] {#pl.164.164}
 De S. Brunone
 REGIAE CELSITUDINI CAROLI EMMANUELIS PEDEMONTII PRINCIPIS, ETC., ETC. BRUNO BRUNI SCHOLARUM PIARUM.
 
 
-[0009] {#pl.164.0009}
+[9] {#pl.164.9}
 Cum, Regia Celsitudo, novam operum S. Maximi episcopi Taurinensis editionem, jussu Pii sexti ponticis maximi absolvissem, eamque Augusto regi, Victorio Amedeo optimo parenti tuo, ipsius nomine ornatam, eodem pontifice maximo jubente, Taurini reddidissem; prospere etiam mihi contigit, quod jamdiu magnopere optaveram, ut te quoque praesentem colerem; atque ex ipsius pontificis mandato eadem S. Maximi opera tibi humillimus offerrem. Tunc sane quae absens de te celebrari, summisque laudibus extolli audiveram; egregiam nempe indolem tuam, ingenii aciem, singularem humanitatem, animique praestantiam, quibus certam spem praebes proavis tuis ducibus, ac regibus imparem non futurum, coram sum admiratus. Sed multo magis me in obsequium, et admirationem abripuit sapientia tua; vix namque lustratis aliquibus S. Maximi homiliis; statim de ejus latini sermonis elegantia, de doctrinae copia, de orationis robore, tanquam peritissimus judex, quam recte, praeclareque sentires, significasti. Haec admiratio desiderium in me accendit, ut aliquid pro exiguis viribus meis pararem, quod regia celsitudine tua non indignum foret, meamque erga te venerationem testatam faceret. Neque diu cogitandum mihi fuit, quid eligerem; cum novissem, quanti rex parens tuus aestimarat munus pontificium editionem scilicet concionum, et tractatuum sancti Maximi, qua nominis ejus celebritas, laus Ecclesiae Taurinensis, atque regalis familiae gloria confirmata, et illustrata est. Aegre jamdiu ferebam alterum Ecclesiae lumen in Pedemontii regione ortum, atque excultum, a probatissimis scriptoribus commendatum, in quadam oblivione, et obscuritate jacere; quod scripta ejus non satis diligenter conquisita fuerint, nulla autem cura typis tradita pene in contemptum abierint. Is est S. Bruno Astensis ex nobilissima Soleria gente, medio saeculo XI procreatus, Signiae in Campania episcopus, atque insignis monasterii Casinensis abbas. Scripsit autem Bruno doctissimos commentarios in plures utriusque Testamenti libros, sermones etiam quamplurimos in Evangelia, atque tractatus ecclesiasticae eruditionis non paucos, quibus cum praeclara doctrinae, et sapientiae argumenta praebuisset, sanctus Gregorius VII, Victor III, Urbanus II, Paschalis II, Romani pontifices, eum plurimi fecerunt, eique gravissima munera demandarunt. Collatis igitur S. Brunonis operibus quae edita sunt cum optimis mss. ejusdem aevi, aut paulo inferioris, novi illa immerito huc usque neglecta, ab erratis mendisque librariorum expurgari posse, suppleri omissa, et singula nativae suae lectioni restitui. Comperi etiam maximam homiliarum partem, quarum ipsum S. episcopum auctorem fuisse constat evidentissime, notho scriptori Graeco non sine fraude tributam, nonnullosque alios libros a S. Brunone exaratos alio nomine publici juris factos. Quare operae pretium duxi, injuriosas hujusmodi S. antistitis aestimationi rapinas detegere, scripta ejus ab usurpatione vindicare, emendatiorem perfectioremque editionem veteri mendosae opponere, atque conflatas in eum censuras diluere ac propulsare. Causam ago doctissimi sanctissimique viri, cujus in rempublicam Christianam merita, amplissimaeque doctrinae ornamenta tunc me vere praedicasse putabo, cum clarissimis Pedemontanis episcopis jure optimo comparandum Brunonem dicam. Hi quidem sunt, qui luctuosis temporibus Ecclesiae laboranti firmissimo praesidio fuerunt; qui magna, et ardua pro Dei gloria egerunt, qui invicto animo pro doctrina catholica decertarunt. Eusebium Vercellensem cum nominem, quis ignorat eum fidei Nicaenae assertorem validissimum, malleum Arianorum appellari? Si huic addam Valerianum Cimeliensem seu Nicaeensem episcopum medio V saeculo homiliarum auctorem illustrem, Maximum Taurinensem sacro e suggestu oratorem disertissimum, Turibium item episcopum Asturicensem sanctitate, atque doctrina tota in Hispania celebratissimum ab ipso S. Leone Magno suis litteris commendatum, eos in fastis ecclesiasticis laudatissimos commemorabo. Horum gloriam et in Ecclesiam merita aemulati sunt posteriores Atto Vercellensis ob commentarios in Sacras litteras, tractatus theologicos, et conciones ad populum nemini secundus, atque Anselmus archiepiscopus Cantuariensis jurium Ecclesiasticorum vindex post hominum memoriam invictissimus doctissimusque theologus. Age vero nonne inter istos spiendidissimum obtinet locum S. Bruno Astensis Signiensium episcopus, ut acta Vitae ejus et scripta luculentissime testantur? Ille enim operarius in vineam Domini missus fuit ea aetate qua haeresis Berengariana, Guiberti Ravennatis schisma, Simonia, cleri corruptio, ecclesiasticorum jurium usurpatio sacra omnia conterebant. Bruno igitur, refugientibus et pertimescentibus caeteris callidissimi hominis audaciam, decertare cum Berengario in concilio Romano non dubitavit, et longam acerrimamque de sanctissimo Eucharistiae sacramento instituere disputationem; cujus tandem fuit exitus, ut homo ante audacissimus, et in sua perfidia obfirmatissimus, mutaret repente animum erroresque suos damnaret. Amplissimam hanc victoriam aliis atque aliis palmis vir sanctissimus cumulavit, qua sermonibus, qua scriptis suis, cum esset episcopus Signinus, virtuteque pastorali divinitus instructus, haereticos, schismaticos, Simoniacos aggressus, nullibi eos consistere patiebatur, donec ad Ecclesiae catholicae sinum confugerent, ubi et sacrorum dogmatum integritatem addiscerent, et pacis concordiaeque amori studerent, et legum custodiam tenerent. Haec cum recolo, lectissime princeps, videor videre exsultantem animum tuum, qui ad omnem religionem ac pietatem formatus, laetaris profecto, audiens a sanctissimis et doctissimis episcopis tua in dominatione ortis Ecclesiam semper esse defensam, eliminatos errores, sancta Jesu Christi dogmata populis tuis tradita, et alias etiam in regiones propagata. Laetaris, inquam, quod nihil felicius, nihilque jucundius regibus atque principibus contingere potest, quam quod suo in regno floreat Christiana religio, illaesum a pravis opinionibus servetur depositum fidei, et perfecta concordia sacerdotium inter et regnum stabilis perseveret. Haec te sentire, haec te in votis habere, cum ab ore tuo, non sine maxima jucunditate perceperim, tuaque gesta ad hoc unum pertingere videantur; enixas preces ad te effundere non dubitavi, ut S. Brunonis opera a me collecta, ineditis scriptis aucta, adnotationibus illud strata, et suae sinceritati restituta benigne complectaris, tuoque nomine ornari permittas. Vereor tamen exiguitatem meam haud satis dignitati ac sapientiae tuae responsuram; sed erit magnanimitatis tuae veniam, quam exoro, mihi clementer impertiri; et hoc qualecunque obsequentis animi mei testimonium habere acceptum. Interim Deum O. M. deprecor atque obtestor, ut regem parentem tuum, et te, totamque regiam familiam diutissime sospites servet ad Christiani nominis gloriam, ad populorum tuorum felicitatem, ad Ecclesiae catholicae praesidium, ad scientiarum bonarumque artium incrementum.
 
 
-[0011] {#pl.164.0011}
+[11] {#pl.164.11}
 Dabam Romae ex collegio Nazareno Scholar. Piar. Kalend. Sextilibus anno D. 1789.

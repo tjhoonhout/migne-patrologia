@@ -1,17 +1,17 @@
 ---
-id: pl.099.7444
-sigla: pl.99.dedication-letter
+id: pl.099.7444.la
+work: pl.099.7444
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Jacques Petit"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7444.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Jacques Petit  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Epistola dedicatoria
 Epistola dedicatoria.

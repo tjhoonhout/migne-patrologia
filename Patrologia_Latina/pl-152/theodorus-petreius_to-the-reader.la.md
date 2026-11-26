@@ -1,17 +1,17 @@
 ---
-id: pl.152.7450
-sigla: pl.152.to-the-reader
+id: pl.152.7450.la
+work: pl.152.7450
 title: "To the reader"
-work: "To the reader"
 creator: "Theodorus Petreius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 152"
+authority-type: father
+edition: "PL 152"
 columns: "152"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7450.xml)"
 status: current
-anchors: "sigla.reference — {#pl.152.colN}"
+anchors: "migne-column — {#pl.152.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.152.colN}"
 **Author**: Theodorus Petreius  
 **Series**: PL 152  
 **Columns**: 152  
-
 [152] {#pl.152.152}
 Ad lectorem
 LECTORI BENEVOLO SALUTEM

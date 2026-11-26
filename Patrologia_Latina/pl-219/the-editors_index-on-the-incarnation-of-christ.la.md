@@ -1,25 +1,24 @@
 ---
-id: pl.219.3980
-sigla: pl.219.index-on-the-incarnation-of-christ
+id: pl.219.3980.la
+work: pl.219.3980
 title: "Index on the incarnation of Christ"
-work: "Index on the incarnation of Christ"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0448"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–448"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3980.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the incarnation of Christ
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0448  
-
+**Columns**: 219–448  
 [219] {#pl.219.219}
 Index de Christi incarnatione
 LXV. INDEX DE CHRISTI INCARNATIONE LOGICO DISPOSITUS ORDINE, ET QUAECUNQUE DE HOC MYSTERIO SCRIPSERE PATRES OB OCULOS PONENS.
@@ -35,7 +34,7 @@ Incarnationis causae. Tertullianus, II, 773 .--De causa Christi Incarnationis. L
 ### II.-- De convenientia Incarnationis.
 
 
-[0446] {#pl.219.0446}
+[446] {#pl.219.446}
 II.-- De convenientia Incarnationis.
 Cur tam sero Christus a Deo missus fuerit. Arnobius, V, 931, 932.--Christus cur post tam longa tempora venerit. S. August., XLIV, 973 , 974 .--Christus cur non ante venerit, id., XXXV, 1638 .--Quare non in principio peccati hominis venit, id., XL, 28 .--Venit vero in juventute et in senectute mundi, id., XXXII, 626; XXXVIII, 504 .--Sexta aetate humani generis, id., XL, 55 .--Cur Incarnatio et Redemptio dilata. S. Leo Magnus. LIV, 202 .--Quare venit post datam legem, id., XXXVIII, 28 .--Filio amplius convenit incarnari, quam Patri et Spiritui sancto. S. Anselmus Cant., CLVIII, 272 .--Tempus Christi adventus angelis incognitum. S. Bernardus Clar., CLXXXII, 1043 .--Cur mundo senescento, Christus advenerit, id., CLXXXV, 41 .
 
@@ -46,14 +45,14 @@ Christum Dei Filium et veteres et novae Scripturae omnes praefiniunt. Tertullian
 ### IV.-- De exsistentia mysterii Incarnationis.
 
 
-[0447] {#pl.219.0447}
+[447] {#pl.219.447}
 IV.-- De exsistentia mysterii Incarnationis.
 In Christo duae substantiae, divina et humana. Tertullianus, II, 194.--Christus et visus et auditus et congressus, miscens in semetipso hominem et Deum, in virtutibus Deum, in pusillitatibus hominem, id., 317.--Christus homo et Deus. S. Cyprianus, IV, 228 .--In Christo Deus cum homine miscetur, ibid. --De fide Incarnationis Domini. S. Eutychianus papa, V, 167 .--De his qui negant Verbi Dei Incarnationem. Caius papa, V, 185.--Argumenta infidelium contra Jesu Incarnationem. Lactantius, V, 517 .--Quod perfectum hominem Deus Verbum assumpserit, propter salutem nostram. Athanasius, VIII, 1397 .--Filius Dei hominem ex utero Virginis assumpsit. S. Hilarius, IX, 793 .--Filius Dei permansit etiam factus Filius hominis, ibid., 267 .--Christum Deum Verbum esse et Filium hominis anima et corpore constitisse non ambigimus, id., X, 388 . Christus Deus simul et homo, aliquando quae Dei, aliquando quae hominis sunt loquitur, id, IX, 317 .--Christus cum esset in plenitudine divinitatis, exinanivit se et accepit plenitudinem naturae et perfectionis humanae S. Ambrosius, XVI, 1147 .--Christus homo factus est, Deus natus est, ibid., 155 .--In Christo divina atque humana natura sacrum iniere commercium, et quodnam illud sit, id., XVII, 526 , 527 .--Christus secundum divinitatem per omnia aequalis est Patri, secundum humanitatem homo perfectus exsistit, ibid., 793 , 794 --Christus verus fuit Deus et homo. S. Hieronymus, XXII, 776.--Christi Incarnatio quam miranda. S. August., XXXVI, 1011 .--Christus sic homo factus est ut non destiterit esse Deus, id., XXXV, 1621 ; XXXVIII, 999 , 1203 , 1205 ; XLV, 1137 .--Christus est Deus anima rationalis et caro, id., XXXV, 1836 ; XXXVI, 1084 ; XLII, 690 .--Sicut unus homo anima et caro, ita unus Christus Deus et homo, id., XXXVIII, 940 , 997 .--Christus simul Deus et homo in unitate personae, id., XL, 249 .--In Christo sunt duae substantiae, Deus et homo, id., XXXVIII, 728 , 999 , 1205 .--In Christo duplex forma, seu natura. S. Prosper Aquit., LI, 316 , 627 .--Christi Incarnatio quo tempore completa, ibid., 701 .--Christus Deus manens fit homo, ibid., 627 .--Incarnationis mysterium, ibid., 436 , 517 .--Transfiguratio comprobavit in Christo veram divinitatem et humanitatem. S. Leo Magnus, LIV, 309 .--Duae generationes in Christo una aeterna, qua natus est Deus, temporalis altera, qua natus est homo. S. Maximus Taurin., LVII, 239 .--Verbum caro factum est, manente Verbo, in sua substantia, et homine in sua natura, Gennadius. Mass., LVIII, 1006 .--Incarnatio Verbi hujus mundi stultitia. S. Paulinus Nol., LXI, 298 .--Christus verus homo et Deus est. Boetius, LXIV, 1351 .--Incarnationis veritas unde ostendatur. S. Fulgentius, LXV, 515 , 516.--Vera fides est credere Christum Deum et hominem verum, ibid., 463 .--Mysterium Incarnationis explicatur. Cassiodorus, LXX, 78 .--De Incarnatione Christi. Taio, Caesaraug., LXXX, 776 ; Isidorus Hispal., LXXXIV, 98 , 139, 151, 164, 346, 349, 365.--Christi Incarnatio est mysterium et sacramentum salutis. Paschasius Radbert., CXX, 1360 .--Incarnationis veritas. Isidorus Mercator, CXXX, 835.--Incarnationis Filii Dei declaratio, ibid., 199 .--De fide Dominicae Incarnationis. Othlonus, CXLVI, 265 .--Confessio mysterii Incarnationis in symbolo Ephesino. Ivo Carnot., CLXI, 61 .--Dominus noster et Deus est et homo. S. Bruno Ast., CLXIV, 700 .--De fide Incarnationis. Hildebertus Turon., CLXXI, 1096 .--Incarnatio quomodo facta. Hugo de S. Victore, CLXXV, 432 .--Incarnationis fides, vel de incarnatione quid credendum, CLXXVI, 70 .; Abaelardus, CLXXVIII, 618 .--De Incarnatione Verbi aliisque ad hoc spectantibus. P. Lombardus, CXCII, 757 .--De Verbo Incarnato. Magister Bandinus, CXCII, 1071 ; Richardus a S. Victore, CXCVI, 995 ; Joannes Cornub., CXCIX, 1041; Emengaudus, CCIV, 1243 .
 
 ### V.-- Cujus opus sit Incarnatio Christi.
 
 
-[0448] {#pl.219.0448}
+[448] {#pl.219.448}
 V.-- Cujus opus sit Incarnatio Christi.
 Christus accepit a Patre carnis et animae texturam. Tertullianus, II, 843.--Ex Mariae carne est, dum ex semine est David, ibid., 350 .--Christi corpori Maria originem non dedit. S. Hilarius, X, 355 .--Christi caro non ex communi originis genere, id., IX, 61 .--Natus de Spiritu sancto et de Virgine immaculatum corpus suscepit. S. Ambrosius, XVI, 470 .--Christum ut hominem tota Trinitas fecit. S. Augustinus, XL, 251 .--Christi Incarnatio opus est totius Trinitatis, id., XXXVIII, 1096 .--Quomodo Spiritus sanctus hominis carnem Unigenito Patris univerit explicatur. S. Maximus Taurin., LVII, 636 , 638 .--Non ex viri coitu, sed ex Spiritu sancto natus est. Gennadius, LVIII, 1007 .--Virgo Deum Verbum secundum carnem concepit et peperit. S. Fulgentius, LXV, 457 .--Verbi Incarnationem Pater et Spiritus sanctus operati sunt. S. Petrus Damian., CXLV, 35 .--Christi Incarnatio totius Trinitatis opus. Goffridus, CLVII, 244 , 255.--Dominus noster secundum humanitatem seipsum creavit et fecit. S. Bruno Ast., CLXIV, 700 .--Incarnatio quomodo facta. Hugo de S. Victore, CLXXV, 432 .--Quare in Scriptura saepius tribuatur Incarnatio, quae opus est Trinitatis, Spiritui sancto, et de ipso, Christus etiam conceptus et natus dicatur. Petrus Lombardus, CXCII, 763 .--Incarnationem Filii, Pater, Filius et Spiritus sanctus sunt operati. Philippus de Harveng., CCIII, 438 .
 

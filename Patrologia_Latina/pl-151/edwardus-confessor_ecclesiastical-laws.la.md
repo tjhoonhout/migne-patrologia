@@ -1,17 +1,17 @@
 ---
-id: pl.151.4475
-sigla: pl.151.ecclesiastical-laws
+id: pl.151.4475.la
+work: pl.151.4475
 title: "Ecclesiastical Laws"
-work: "Ecclesiastical Laws"
 creator: "Edwardus Confessor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4475.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Ecclesiastical Laws
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Edwardus Confessor  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Leges ecclesiasticae
 S. EDWARDI LEGES ECCLESIASTICAE E saecularibus suis depromptae(Apud MANSI, Concil. tom. XIX, col 713, ex Collectione Wilkins.)
@@ -112,5 +111,5 @@ XXI. Sciendum quoque quod omnes Judaei, ubicunque in regno sunt, sub tutela et d
 XXII. Usurarios quoque defendit rex Edwardus, ne remaneret aliquis in toto regno suo. Et si quis inde convictus esset quod foenus exigeret, omni substantia propria careret, et postea pro exlege haberetur. Hoc autem asserebat ille rex, seu audisse in curia regis Francorum, dum ibidem moraretur, quod usura summa radix omnium vitiorum est.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Pseudonymas has leges esse contendit Hickes Dissert. epistol., fol. 55, et nullas ab Edwardo rege leges fuisse conditas cuilibet constat; idcirco cum Angli per aliquot principum suorum post conquestum regna totis viribus adlaborasse dicuntur leges Edwardi Confessoris renovare, de legibus Anglo-Saxonicorum et Danorum regum ab Edwardo mutatis et correctis intelligendum est. Huic collectioni legum post tempora Wilhelmi I quaedam accesserunt; nam cum de Tanegeldo cap. 12 agitur, mentio fit Willelmi Rufi. [WILKINS.] Videtur hoc caput additum esse tempore Henrici II. Quae praeterea sequuntur apud Lambardum in hoc capite de officio regis, et de jure et appendiciis coronae regni Britanniae, cum epistola Eleutherii papae ad Lucium regem, non habentur aut in nostro manuscripto, aut in Hovedeno.

@@ -1,17 +1,17 @@
 ---
-id: pl.092.3046
-sigla: pl.92.reconsideration-of-the-acts-of-the-apostles
+id: pl.092.3046.la
+work: pl.092.3046
 title: "Reconsideration of the Acts of the Apostles"
-work: "Reconsideration of the Acts of the Apostles"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 92"
+authority-type: father
+edition: "PL 92"
 columns: "92"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3046.xml)"
 status: current
-anchors: "sigla.reference — {#pl.92.colN}"
+anchors: "migne-column — {#pl.92.colN}"
 ---
 
 # Reconsideration of the Acts of the Apostles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.92.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 92  
 **Columns**: 92  
-
 [92] {#pl.92.92}
 Retractatio in Acta Apostolorum
 LIBER RETRACTATIONIS IN ACTUS APOSTOLORUM.
@@ -31,59 +30,59 @@ INCIPIT LIBER.
 PRAEFATIO.
 
 
-[0995B] {#pl.92.0995b}
+[995B] {#pl.92.995b}
 Scimus eximium doctorem ac pontificem Augustinum, cum esset senior, libros Retractationum in quaedam sua opuscula, quae juvenis condiderat, fecisse, ut quae ex tempore melius, crebro ex lectionis usu ac munere supernae largitatis didicerat, non ut de prisca confusus imperitia, sed ut de suo magis profectu gavisus monimentis inderet litterarum, ac posteris legenda relinqueret. Cujus industriam nobis quoque pro modulo nostro placuit imitari, ut post expositionem Actuum apostolorum, quam ante annos plures rogatu venerabilis episcopi Acca, quanta valuimus solertia, conscripsimus, nunc in idem volumen brevem Retractationis libellum condamus, studio maxime vel addendi quae minus dicta, vel emendandi quae secus quam placuit dicta videbantur. In quo etiam quaedam quae in Graeco, sive aliter, seu plus aut minus posita vidimus, breviter commemorare curavimus. Quae utrum negligentia interpretis omissa, vel aliter dicta, an incuria librariorum sint depravata, sive relicta, nondum scire potuimus. Namque Graecum exemplar fuisse falsatum, suspicari non audeo; unde lectorem admoneo, ut haec ubicunque fecerimus, gratia eruditionis legat, non in suo tamen volumine velut emendaturus interserat, nisi forte ea in Latino Codice suae Editionis antiquitus sic interpretata repererit. Nam et Hieronymus pleraque testimonia veteris Instrumenti, ut Hebraica veritas habet, edocet: nec tamen haec ita in nostris Codicibus aut ipse interpretari, aut nos emendare voluit. Verbi gratia: Non aspiciam hominem ultra, et habitatorem, quievit generatio mea (Isai. XXXVIII) . Et: Erit sepulcrum ejus gloriosum (Isai. XI) ; et: A finibus terrae laudes audivimus (Isai. XXIV) ; et: Omnis qui occiderit Cain, septuplum punietur (Gen. IV) : dicit in Hebraeo haberi: Septem vindictas absolvet; et: Ab alis terrae; et: Requies ejus gloriosa; et: Habitatorem quietis, generatio mea ablata est; quae sic apud Hebraeos haberi lectorem voluit, eruditionis solummodo, non autem emendandi gratia, nosse.
 
 ### CAPUT PRIMUM.
 
 
-[0995D] {#pl.92.0995d}
+[995D] {#pl.92.995d}
 CAPUT PRIMUM.
 
 
-[0996B] {#pl.92.0996b}
+[996B] {#pl.92.996b}
 Primum quidem sermonem feci de omnibus, o Theophile, quae coepit Jesus facere et docere. Quod ait: Primum quidem, non est adverbium ordinis, juxta illud Apostoli: Primum quidem gratias ago Deo meo (Rom. I) , sed sicut ex Graeco facillime patet, primum nomen est adjungendum ad hoc quod sequitur sermonem, ut sit sensus, quod primum sermonem fecerit de Jesu Evangelium scribendo, secundum sit modo facturus apostolorum Actus addendo. Et quidem commemorationem primi sermonis adimplet, cum subdit: Usque in diem qua praecipiens apostolis per Spiritum sanctum, quos elegit, assumptus est, ac deinde initium secundi sermonis fecit, cum sequitur: Quibus et praebuit seipsum vivum post passionem suam in multis argumentis per dies quadraginta, etc. Nam etsi in Evangelio illum coelos conscendisse, ac discipulos a Bethania Jerosolymam regressos esse testatus est, non tamen ibi dixit quod per dies quadraginta post passionem suam eis creber apparuit, quod eum ascensurum de regno Israel interrogaverint, quod illo coelum petente angeli eis astiterint, qui eum simili modo rediturum esse praedicerent, et caetera hujusmodi.
 
 
-[0996C] {#pl.92.0996c}
+[996C] {#pl.92.996c}
 Quia Joannes quidem baptizavit aqua, vos baptizabimini Spiritu sancto. Baptisma Graece, Latine tinctio dicitur. Unde et in quibusdam codicibus ita interpretatum invenimus: Quia Joannes quidem tinxit aqua, vos autem tingemini in Spiritu sancto. Ubi miranda concordia sermonum Domini, et praecursoris ejus. Ille enim aiebat eis quos baptizabat, de Domino: Ego baptizavi vos aqua, ille vero baptizabit vos Spiritu sancto (Marc. VIII) . Et Dominus ipse: Joannes quidem baptizavit aqua, vos autem baptizabimini Spiritu sancto. Notandum et hoc, quod baptisma Domini in Spiritu sancto, de quo praedixerat Joannes, non ad illud solummodo tempus respicit, quando Apostoli et caeteri fideles illius temporis baptizati sunt aqua in remissionem peccatorum, per gratiam Spiritus sancti donatam sibi a Domino; verum etiam ad hoc, quando, mittente ipso Domino, plenius ejusdem dona Spiritus accepere de coelis. Sed et nunc quicunque baptisma in remissionem peccatorum accipiunt, utique in Spiritu sancto baptizantur, per cujus donum et a peccatis abluuntur omnibus, et ut in bonis proficere actibus possint, adjuvantur.
 
 
-[0997A] {#pl.92.0997a}
+[997A] {#pl.92.997a}
 Domine, si in tempore hoc restitues regnum Israel? Non hujus Israel, sed huic Israel; et sicut in Graeco manifestum est, ubi τῶ Israel, et non οῦ Israel scriptum est. Quod facilius intelligeretur, si addito uno verbo diceretur: Domine, si in tempore hoc restitues regnum populo Israel.
 Cum intuerentur in coelum euntem illum. In Graeco ita habetur: Et cum intenderent in coelum eunte illo; quod videlicet in coelum intenderent, quo ibat ipse. Unde eis et angeli dicunt: Quid statis aspicientes in coelum? Quia vero etiam eum qui in coelum ibat intuebantur, sequente angelorum verbo demonstratur, cum dicitur: Sic veniet quemadmodum vidistis eum euntem in coelum.
 
 
-[0997B] {#pl.92.0997b}
+[997B] {#pl.92.997b}
 Et cum introissent coenaculum, ascenderunt ubi mansionem habebant. Nam et in Graeco ita positus est ordo verborum: Et cum introissent in coenaculum, ascenderunt ubi erant manentes, Petrus et Joannes, et Andreas, et Jacobus. In Graeco ita se habet ordo nominum: Petrus et Andreas, et Jacobus et Joannes, et Simon Zelotes, et Judas Jacobi. Hos referunt historiae, in quibus apostolorum passiones continentur, et a plurimis deputantur apocryphae, praedicasse in Perside, ibique a templorum pontificibus in civitate Suanir occisos, gloriosum subiisse martyrium. Quibus astipulatur et liber Martyrologii, qui beati Hieronymi nomine ac praefatione attitulatur, quamvis idem Hieronymus illius libri non auctor, sed interpres, Eusebius autem auctor exstitisse narretur. Porro Isidorus arbitratur hunc Simonem esse, qui post Jacobum fratrem Domini Jerosolymorum rexit Ecclesiam, ac sub Trajano crucis martyrio coronatus est, cum centum et viginti esset annorum, quem et nos olim in primo Actus apostolorum libro secuti sumus, non ea quae scripsit scrupulosius discutientes, sed simpliciter ejus dictis auscultantes, rati quod haec ipse de certis veterum historiis didicerit. Quod ne adhuc quidem negare audemus, maxime cum ille qui praefatas apostolorum passiones scripsit, ipse se certissime incerta et falsa scripsisse prodiderit. Dicit enim quia Candacis eunuchus, quem baptizasset Philippus in Judaea, eo tempore fuerit in Aethiopia, quo Matthaeus ibi docebat, eique docenti auxilium tulerit, cum manifestum sit Candacem nomen esse non viri, sed feminae, id est, non eunuchi, sed dominae ejus, reginae videlicet Aethiopum, quae, sicut ex veterum monimentis comperimus, omnes antiquitus sic appellari solebant. Scripsi in eodem opere, commentarium Hieronymi secutus, et de Juda fratre Jacobi, qui etiam Thaddaeus vocabatur, missum eum ad Abgarum fuisse, regem Osroenae, ut ecclesiastica tradiderit historia; sed diligentius postmodum ipsam historiam ecclesiasticam inspiciens, reperi non ibi esse scriptum, quia Thaddaeus apostolus unus ex duodecim, sed Thaddaeus unus ex septuaginta discipulis ad sanandum memoratum regem fuerit destinatus. Non autem mihi imputandum errorem reor, ubi auctoritatem magnorum sequens doctorum; quae in illorum opusculis inveni, absque scrupulo suscipienda credidi.
 
 
-[0998A] {#pl.92.0998a}
+[998A] {#pl.92.998a}
 Cum mulieribus et Maria matre Jesu, et fratribus ejus. Fratribus Jesu, non Mariae dicit. Namque in Graeco manifesta distinctio est, ubi non αὐτῆς, sedαὐτοῦ, scriptum est, quod absque ulla dubietate pronomen est, apud eos, generis masculini. Curavit namque beatus Lucas intimare legentibus quia fratres Domini eo tempore fidei ejus erant participes, de quibus ante passionem ejus dictum erat: Neque fratres ejus credebant in eum.
 Et notum factum est omnibus habitantibus Jerusalem, ita ut appellaretur ager ille lingua eorum Haceldama. Lingua eorum dicit qui habitabant Jerusalem, quia nimirum, etsi utrique loquebantur Hebraice, distabat tamen proprietas linguae Jerosolymorum a Galilaeis, de quibus apostoli erant, quod in historia dominicae passionis discimus, ubi idem Petrus etiam nolens, loquela sua proditus est, esse Galilaeus.
 
 
-[0998B] {#pl.92.0998b}
+[998B] {#pl.92.998b}
 Et statuerunt duos, Joseph qui vocabatur Barsabas, qui cognominatus est Justus. In Graeco habetur plus: Et his dictis, statuerunt duos: Joseph, qui vocabatur Barsabas, qui cognominatus est Justus, et Matthiam. Ubi nos in hac sententia Justus legimus, in ipso quoque Graeco Justus est positus. Quod si Latinum nomen esse credimus, videtur quia tantae virtutis ille vir fuerit, ut etiam a Romanis, qui eum nosse potuerant, justitiae nomen acceperit. Sin autem Hebraeum nomen est, potest interpretari, parcens, vel, ipse allevatus, ut in libro Hebraeorum nominum Hieronymus docet. Quod vero Latine Justus dicitur, hoc Hebraice Sadoch, Graece appellatur δίκαιος. Refert autem Clemens Alexandriae presbyter, vir per omnia doctissimus, ambos hos qui ad sortem apostolatus statuti sunt, de numero fuisse septuaginta discipulorum.
 
 ### CAPUT II.
 
 
-[0998C] {#pl.92.0998c}
+[998C] {#pl.92.998c}
 CAPUT II.
 Et cum complerentur dies Pentecostes, erant omnes pariter in eodem loco. Male quidam Codices habent, Pentecosten. Nam Pentecoste nominativo casu, quinquagesima dicitur; Pentecostes genitivo, quinquagesimae: Pentecosten accusativo, quinquagesimam. Nulla autem ratio loquendi sinit ut dicamus Pentecosten, cum dici debeat: Cum compleretur dies quin quagesimae; vel certe sicut in Graeco legitur numero singulari: Et cum complerentur dies quinquagesimae. At vero in precibus ejusdem diei dicendum est: Et diem sacratissimum Pentecosten celebrantes, id est, quinquagesimam. A cujus verbi consuetudine putatur hujus diei solemnitas, a quibusdam qui Graecam linguam nesciunt, etiam nominativo casu Pentecosten appellari debere.
 
 
-[0998D] {#pl.92.0998d}
+[998D] {#pl.92.998d}
 Et factus est repente de coelo sonus, tanquam advenientis spiritus vehementis, et replevit totam domum, ubi erant sedentes, etc. Et in ipsa datione legis et gratiae apparet evidentissima veteris et novi testamenti distantia. Ibi plebs longe stabat, timor erat, amor non erat. Nam usque adeo timuerunt, ut dicerent ad Moysen: Loquere tu ad nos, et non ad nos loquatur Dominus, ne moriamur (Exod. XX) . Descendit ergo Deus, sicut scriptum est, in Sinam in igne, sed plebem longe stantem territans, legem digito in lapide, non spiritu suo scribebat in corde. Hic autem quando venit Spiritus sanctus, congregati erant fideles in unum; nec in monte terruit, sed intravit domum. De coelo quidem factus est sonus subito, et quasi ferretur flatus vehemens sonuit; sed expavit nullus. Audisti sonum, vide ignem, quia et in monte utrumque erat, et ignis et sonitus, sed illic etiam fumus, hic ignis, linguae divisae velut ignis. Nunquid de longinquo territans? Absit. Nam insedit super unumquemque illorum, et coeperunt linguis loqui, prout Spiritus sanctus dabat eis pronuntiare. Audi linguam loquentem, et intellige Spiritum non in lapide, sed in corde scribentem.
 
 
-[0999B] {#pl.92.0999b}
+[999B] {#pl.92.999b}
 Et apparuerunt illis dispartitae linguae tanquam ignis, seditque super singulos eorum, etc. Hujus ignis, non hic ignis. In Graeco enim πυρὸς habetur, non πῦρ. Quae distinctio facilius pateret, si, addito verbo, diceretur: Apparuerunt dispartitae linguae tanquam ignis ardentis, sive tanquam ignis fulgentis, ut intelligatur in speciem ignis linguas esse divisas.
 Et coeperunt loqui variis linguis, prout Spiritus sanctus dabat eloqui illis. Erant autem in Jerusalem habitantes Judaei, viri religiosi ex omni natione, etc. In Graeco non habetur in hoc loco variis linguis, sed aliis linguis. Dixerat namque Isaias: In aliis linguis, et labiis aliis loquar populo huic, et nec sic exaudient me, dicit Dominus. Quam nimirum prophetiam beatus Lucas ut hac datione Spiritus impletam esse admoneret, idem etiam verbum, quod in prophetia vidit, in hac sacra historia ponere curavit.
 
 
-[0999C] {#pl.92.0999c}
+[999C] {#pl.92.999c}
 Quoniam audiebat unusquisque linguam suam illos loquentes. Stupebant autem omnes, et mirabantur, dicentes: Nonne ecce omnes isti qui loquuntur, Galilaei sunt, etc.? Scio me reprehensum a quibusdam, quod hanc sententiam duobus modis posse intelligi dixerim, vel potius qualiter intelligenda sit quaesierim. Quibus breviter respondeo quod omne quidquid de eadem sententia in precedenti meo volumine scripsi, non hoc ex proprio sensu protuli, sed ex verbis sancti et irreprehensibilis per omnia magistri, hoc est, Gregorii Nazianzeni assumpsi. Et quidem constat quod repleti Spiritu sancto apostoli, linguis omnibus loquebantur, neque de hoc ulli dubitare fidelium licet. Sed quomodo loquerentur merito quaeritur, utrum videlicet sermo apostolorum tantam habuerit virtutem, ut ab omnibus qui diversas linguas noverant, auditus aequaliter possit intelligi, an vero quicunque eorum loquebatur; necesse enim erat unum in conventu tantae multitudinis, tacentibus caeteris, interim sermonem proferre doctrinae, ipse qui loquebatur primo Hebraeis, Hebraice fecerit sermonem, nescientibus caeteris quid diceret. Deinde Graecis, Graece ignorantibus, et exspectantibus caeteris. Deinde Parthis, post haec Medis, ac sic Elamitis, et quae per ordinem enumerantur gentibus, propria sit ipsorum lingua locutus, praestolantibus singulis ac silentibus, donec adveniente suo ordine, quid diceretur, intelligerent, et sic verbis docentium fidei assensum praeberent. Refert autem Lucas loquentem ad turbas Petrum, et secundo vel tertio eadem quae dixerat repetentem non refert, sed tantum eas accepto salutis consilio Christianae fidei consecratas esse mysteriis. Non autem errasse reor illum, si quis utrumque fieri posse credat, et apostolos videlicet in Spiritu sancto omnium gentium linguas intelligere ac loqui potuisse, et ipsorum quoque verba majore miraculo quacunque lingua essent edita, ab omnibus qui audiebant aeque potuissent cognosci.
 
 
@@ -622,5 +621,5 @@ Mansit autem biennio toto in suo conductu, et suscipiebat omnes qui ingrediebant
 RETRACTATIONIS LIBRI FINIS.
 
 
-[92] {#pl.92.92}
+[92] {#pl.92.92.2}
 Forte scribendum diasparentes, quod in exemplari Graeco legitur διασπαρέντες, sonatque Latine disseminati. [EDIT.]

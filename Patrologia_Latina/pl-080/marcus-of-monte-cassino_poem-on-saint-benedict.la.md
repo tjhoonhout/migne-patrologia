@@ -1,17 +1,17 @@
 ---
-id: pl.080.6742
-sigla: pl.80.poem-on-saint-benedict
+id: pl.080.6742.la
+work: pl.080.6742
 title: "Poem on Saint Benedict"
-work: "Poem on Saint Benedict"
 creator: "Marcus of Monte Cassino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6742.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Poem on Saint Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Marcus of Monte Cassino  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Carmen de S. Benedicto
 MARCI CASSINENSIS MONACHI CARMEN DE S. BENEDICTO.(Ex Mabill. Act. SS. BB. t. I.)

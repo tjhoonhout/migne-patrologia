@@ -1,17 +1,17 @@
 ---
-id: pl.023.4255
-sigla: pl.23.order-of-things
+id: pl.023.4255.la
+work: pl.023.4255
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1596"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4255.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: The Editors  
 **Series**: PL 23  
 **Columns**: 23–1596  
-
 [23] {#pl.23.23}
 Ordo rerum
 ORDO RERUM QUAE IN HOC VOLUMINE CONTINENTUR.

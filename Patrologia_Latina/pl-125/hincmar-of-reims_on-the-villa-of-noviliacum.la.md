@@ -1,17 +1,17 @@
 ---
-id: pl.125.5800
-sigla: pl.125.on-the-villa-of-noviliacum
+id: pl.125.5800.la
+work: pl.125.5800
 title: "On the Villa of Noviliacum"
-work: "On the Villa of Noviliacum"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1124D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5800.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # On the Villa of Noviliacum
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1124D  
-
 [125] {#pl.125.125}
 De villa Noviliaco
 XIX. DE VILLA NOVILIACO. Sequuntur gesta quomodo domnus Hincmarus villam Noviliacum apud domnum Carolum imperatorem filium Ludovici imperatoris impetravit. (Apud eumdem, ex Appendice ad Flodoardum.)

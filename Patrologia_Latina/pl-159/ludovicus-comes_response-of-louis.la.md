@@ -1,25 +1,24 @@
 ---
-id: pl.159.6496
-sigla: pl.159.response-of-louis
+id: pl.159.6496.la
+work: pl.159.6496
 title: "Response of Louis"
-work: "Response of Louis"
 creator: "Ludovicus comes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
-columns: "159–0991B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 159"
+columns: "159–991B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6496.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Response of Louis
 
 **Author**: Ludovicus comes  
 **Series**: PL 159  
-**Columns**: 159–0991B  
-
+**Columns**: 159–991B  
 [159] {#pl.159.159}
 Responsio Ludovici
 LUDOVICI RESPONSIO.
@@ -27,25 +26,25 @@ LUDOVICI RESPONSIO.
 « Sicut bonus homo de bono thesauro cordis sui profert bonum, ita malus homo de malo thesauro profert malum. Unde tibi tanta arrogantia ut me ad indignationem tam injuriosis injuriis provocares? Etenim dominos et patres meos, qui me in via justitiae confortant, viros sanguinum similes Satanae oblique appellas, et monita salutis, quae suggerunt, inter mulierculas et simplex vulgus somniare dicis. Nunquid Deus indiget tuo judicio, ut pro illo loquaris dolos? Docuit iniquitas os tuum, et imitaris linguam blasphemantium, ita ut recte de te dicat Propheta: « Noluit intelligere, ut bene ageret, iniquitatem meditatus est in cubili suo (Psal. XXXV). » Quamvis ergo quantum perversus, tantum perversa locutus sis, nos tamen ori nostro custodiam ponere decrevimus, et siluimus « cum consisteret peccator adversum nos (Psal. XXXVIII). » Sed excitat nos sermo divinus, dicens: « Responde stulto secundum stultitiam suam, ne sibi sapiens videatur (Prov. XXVI). » Nunquid enim fatuitas personabit, et sapientia obmutescet? Nunquid loquetur mendacium, et veritas silebit? Nunquid tenebrae operient terram, et Dominus non orietur? Imo « lux in tenebris lucet, et tenebrae eam non comprehenderunt (Joan. I). » Qua consideratione « concaluit cor nostrum, et in meditatione nostra exarsit ignis (Psal. XXXVIII). » Loquimur igitur et clamamus, « vulpesque parvulas, quae vineas Domini demoliuntur (Cant. II), » quantum possumus, arcemus, timentes prophetiam illam exprobrantem: « Non ascendistis ex adverso, nec opposuistis murum pro domo Israel, ut staretis in praelio in die Domini (Ezech. XIII). » Audiant, non tu qui aures habes et non audis, qui oculos habes, et non vides (Psal. CXIII), qui lumen quod in te est, tenebras fecisti: audiant, inquam, omnes cordati, qui aures audiendi habent, quam alte aut non intelligas, aut intelligere dissimules, neque quid loquaris, neque de quibus affirmes (I Tim. I).
 
 
-[0988D] {#pl.159.0988d}
+[988D] {#pl.159.988d}
 « Ad subjectionem domini Henrici, quem imperatorem dicunt, nos invitas, et (in quantum intelligere datur) ut per omnia subditi simus, quasi apostolico argumento necessitatem imponis, dicens: « Omnis anima potestatibus sublimioribus subdita sit; non est enim potestas, nisi a Deo. Qui ergo potestati resistit, Dei ordinationi resistit (Rom. XIII). » Quam Apostoli sententiam te male intelligere, pejus interpretari, dicimus. Si enim omnis potestas a Deo est, ut tu intelligis, quid est quod de quibusdam dicit Dominus per prophetam: « Ipsi regnaverunt, et non ex me; principes exstiterunt, et non cognovi eos? » (Ose. VIII). Si omnis potestas a Deo est (ut tu intelligis), quid est quod ait Dominus: « Si oculus tuus scandalizaverit te, erue eum et projice abs te? » (Marc. IX.) Quid enim est potestas, nisi oculus? Certe Augustinus in expositione apostolicae sententiae (Rom. XIII), « Omnis anima potestatibus sublimioribus subdita sit: » Quod si potestas, inquit, aliquid jubeat quod contra Deum sit, hic contemne potestatem; timendo [non timendo] potestatem: alioquin, « nunquid iniquitas apud Dominum? (Rom. IX.) » nunquid Christus peccati minister est? Absit! Quid ergo dicemus? Nunquid ab Apostolo diversa sententia prophetiae evulgatur? Augustinus: Minime. Diversas tibias inflat spiritus unus.
 
 
-[0989B] {#pl.159.0989b}
+[989B] {#pl.159.989b}
 « Itaque audiamus Apostolum concordantem, et seipsum exponentem, et inimicum ultoremque suum destruentem: « Non est, inquit, potestas, nisi a Deo. » Quid sequitur? « Qui ergo, inquis, potestati resistit (Rom. XIII), » et reliqua. Absit! Non hoc sequitur, sed quid sequitur? « Quae autem sunt, a Deo ordinata sunt ( ibid. ). » Nempe hoc est quod quaerimus. O lingua dolosa! o cor machinans malum, spiritus vadens et non rediens, cur mentitus es Spiritui sancto? Arguat te conscientia tua. Ecce fugit impius nemine persequente. Cur ut deciperes, supprimere veritatem voluisti? Cur medullam, cur animam hujus sententiae furatus est? Nam, si haec verba de medio sententiae apostolicae tollantur, contraria sibi inconveniens et exanimis jacebit. Impletur sermo divinus: « Qui parat proximo suo foveam, incidet in eam (Prov. XXVI). » Certe nec culpam forti nec poenam evadere poteris. Quid infelix, quid judici venturo, cum a servis negotiatoribus locum [ f. lucrum] requiret, responsurus es, qui Dominicae pecuniae fraudator in medium produxeris? Quare non judicium et laqueum proditoris timuisti, ne similem reatum similis vindicta sequeretur? Praevidens per Spiritum sanctum Apostolus te, tuique similes haereticos in Ecclesia emersuros, qui bonum malum, et malum bonum dicerent, qui tenebras lucem, et lucem tenebras ponerent (Isa. V), qui de sententiis veritatis occasionem inducendi erroris captarent cum praemisisset: « Non est potestas, nisi a Deo, » ut conjecturam reprobi intellectus amputaret: « Quae autem sunt, inquit, a Deo ordinata sunt. » Da igitur potestatem ordinatam, et non resistemus, imo dabimus illico manus.
 
 
-[0989D] {#pl.159.0989d}
+[989D] {#pl.159.989d}
 « Miror autem, si in te vel gutta sanguinis est, quod non erubescis dominum Henricum regem dicere, vel ordinem habere. An ordo tibi videtur jus dare sceleri, fas nefasque divina et humana confundere? An ordo videtur tibi, in corpus suum peccare? videlicet (proh pudor, proh nefas!) uxorem propriam sceleri omnibus saeculis mundi inaudito lupanar facere? An ordo tibi videtur, cum Dominus dicat: « Defendite viduam (Isa. I), » viduas judicii aequitatem postulantes nefanda contaminatione prostituere? Haec qui ordinata, qui sana dixerit, hunc insani capitis esse, insanus jurat Orestes. Usque ad haec miserrima tempora natura secretum amavit, sed traditus in reprobum sensum rex vester naturae involucrum detexit, qui omnem pudorem ponit in propatulo. Ut autem illa, quae sine numero sunt, taceamus, videlicet, concremationes ecclesiarum, depraedationes, homicidia, incendia, truncationes, et his similia, quae ille potest, nos enumerare non possumus: ea, quae maxime Ecclesiam Dei gravant, loquamur. Audi ergo vera, non fucata, audi fortia, non faceta. Omnis qui dignitates spirituales vendit, haereticus est. Dominus autem Henricus, quem regem dicunt, episcopatus et abbatias vendit; etenim Constantiensem, Babenbergensem, Moguntinensem, et plures alias pro pecunia, Ratisponensem, Augustensem, Strazburgensem pro gladio, abbatiam Fuldensem pro adulterio, monasteriensem episcopatum (quod dicere et audire nefas est) pro Sodomitica immunditia vendidit. Quae si impudenter negare volueris, teste terra, omnes etiam a furno redeuntes scioli concludent. Ergo dominus Henricus haereticus est. Pro quibus nefandis malis ab apostolica sede excommunicatus, nec regnum, nec potestatem aliquam super nos, quia Catholici sumus, poterit obtinere.
 
 
-[0990C] {#pl.159.0990c}
+[990C] {#pl.159.990c}
 « Sane, quia fratrum nos odiis fatigas, intellige nulli nos odium de inaffectione, sed de pietate intendere. Absit ut dicamus: Henricus inter fratres aut Christianos reputetur, qui toties corripientem Ecclesiam non audiens, sicut ethnicus et publicanus habetur. Cujus odium pro magno sacrificio Deo offerimus, dicente cum Psalmista: « Nonne qui oderunt te, Domine, oderam, et super inimicos tuos tabescebam? perfecto odio oderam illos, et inimici facti sunt mihi (Psal. CXXXVIII). » Cujus odii dignitatem Veritas commendans, ait: « Si quis non oderit patrem, et matrem, et fratres et sorores, adhuc autem et animam suam, non potest meus esse discipulus (Luc. XIV). » Non ergo de odio juste reprehendunt, qui animam nostram, cum a via Dei exorbitamus, qui patrem et matrem, et omnem affectum, qui nobis in via Dei obstat, odisse praecipimur. Inde est quod omni studio, omni conatu laboramus, ut hostes Ecclesiae nos quoque ut adversarios caveamus, et non quia nostri, sed quia Dei inimici sunt, odio habeamus. Porro quod de pace cum omnibus hominibus habenda persuades, meminisse debes, quia praemisit Apostolus: « Si fieri potest (Rom. XII). »
 
 
-[0990D] {#pl.159.0990d}
+[990D] {#pl.159.990d}
 « Fieri autem non potest ut cum iis qui Deo contrarii sunt pacem habeamus. Quis autem nesciat Dominum Salvatorem, non solum pacem commendare, cum dicit: « Pacem meam do vobis, pacem relinquo vobis (Joan. XIV), » sed etiam ipsam pacem existere, sicut ait Apostolus, ipse est pax nostra, qui fecit utraque unum? (Ephes. II.) Quid ergo ait pax nostra commendans pacem? « Nolite, inquit, arbitrari, quia veni mittere pacem in terram; non veni pacem mittere, sed gladium (Matth. X). » Quid est hoc? Quare pax gladium? quare pax bellum indicit? Nimirum ut destruatur pax diaboli. Habet enim et diabolus pacem suam, de qua Dominus dicit: « Cum fortis armatus custodit atrium suum, in pace sunt ea, quae possidet (Luc. XII). » O quam potenter per vos satellites suos atrium suum hoc tempore diabolus custodit, qui scuto falsitatis et galea perfidiae protecti, nulla veritatis jacula, nulla fidei spicula admittitis! Potest tamen Dominus noster, utpote fortior armatus superveniens, fortem vestrum vincere, et arma in quibus confidit auferre. Non ergo correcte culpamur, si pacem illam omni bello crudeliorem detestamur, quam ipsa Veritas super Hierusalem flendo reprobat, dicens: « Et quidem in hac die, quae ad pacem tibi (Luc. XIX). » Et quam psalmus: « Super iniquos zelavi, pacem peccatorum videns (Psal. LXXII). »
 
 
-[0991B] {#pl.159.0991b}
+[991B] {#pl.159.991b}
 « Quod vero papam Gregoriam, regem Rodulphum, marchionem Eggebertum pessimi interitus damnas, et dominum tuum, quia illis superstes est, bonificas liquet profecto ab omni spirituali te consideratione manere vacuum. Nonne beatius est bene mori quam male vivere? « Beati enim qui persecutionem patiuntur propter justitiam ( Matth. V). » Jam et Neronem, quia apostolis Petro et Paulo, jam et Herodem quia Jacobo apostolo, jam et Pilatum quia Domino Jesu Christo supervixerint, beatos aestimas. Qua opinione quid insanius aut infelicius dici potest? Quapropter et ab hac blasphemia linguam magniloquam compesce, nisi forte in numero illorum te constituis qui in fine, justorum videntes gloriam, seram et infructuosam agentes poenitentiam, prae angustia spiritus gementes dicent: « Hi sunt, quos aliquando habuimus in derisum, et in similitudinem improperii; nos insensati vitam illorum aestimabanus insaniam, et finem illorum sine honore. Ecce quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est. Ergo erravimus a via veritatis, et sol justitiae non luxit nobis. Quid nobis profuit superbia, et divitiarum jactantia quid contulit nobis? Transierunt omnia velut umbra (Sap. V). » Quae nos verba in memoria adamantina scribentes, omnem similitudinem extollentem se adversus veritatem Dei contemnimus, et gloriantes in tribulationibus, calumniari, proscribi, et exterminari, denique occidi possumus, flecti vel vinci non possumus. Et cum magno tripudio illud, quod tu puer adolescens, juvenis frequentatus nondum corde senex concepisti, de patribus nostris exsultamus, qui, contemnentes jussa principum, meruerunt praemia aeterna. Porro sententias tuas diligenti curiositate trutinantes, quasi spiritualia spiritualibus comparare volumus. Sed sicut, » et reliqua non pauca.

@@ -1,17 +1,17 @@
 ---
-id: pl.058.1274
-sigla: pl.58.index-of-authors-cited-in-the-notes
+id: pl.058.1274.la
+work: pl.058.1274
 title: "Index of Authors cited in the Notes"
-work: "Index of Authors cited in the Notes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58–1198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1274.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Index of Authors cited in the Notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58–1198  
-
 [58] {#pl.58.58}
 Index auctorum qui in notis citantur
 INDEX AUCTORUM Qui citantur, exponuntur, emendantur in notis. (Nondum editis anno 1614 praefixus est asteriscus.)

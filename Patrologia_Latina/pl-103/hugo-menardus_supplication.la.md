@@ -1,17 +1,17 @@
 ---
-id: pl.103.7013
-sigla: pl.103.supplication
+id: pl.103.7013.la
+work: pl.103.7013
 title: "Supplication"
-work: "Supplication"
 creator: "Hugo Menardus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
+authority-type: father
+edition: "PL 103"
 columns: "103"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7013.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Supplication
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.103.colN}"
 **Author**: Hugo Menardus  
 **Series**: PL 103  
 **Columns**: 103  
-
 [103] {#pl.103.103}
 Deprecatio
 PROLEGOMENA. SANCTO PATRI BENEDICTO MONACHORUM OCCIDENTIS PATRIARCHAE.

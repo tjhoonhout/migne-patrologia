@@ -1,17 +1,17 @@
 ---
-id: pl.073.8067
-sigla: pl.73.history-of-the-monks
+id: pl.073.8067.la
+work: pl.073.8067
 title: "History of the Monks"
-work: "History of the Monks"
 creator: "Rufinus of Aquileia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8067.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # History of the Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Rufinus of Aquileia  
 **Series**: PL 73  
 **Columns**: 73  
-
 [73] {#pl.73.73}
 Historia monachorum
 HISTORIA MONACHORUM

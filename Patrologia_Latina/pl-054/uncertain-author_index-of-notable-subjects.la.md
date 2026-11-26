@@ -1,17 +1,17 @@
 ---
-id: pl.054.1373
-sigla: pl.54.index-of-notable-subjects
+id: pl.054.1373.la
+work: pl.054.1373
 title: "Index of notable subjects"
-work: "Index of notable subjects"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1373.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # Index of notable subjects
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: Uncertain author  
 **Series**: PL 54  
 **Columns**: 54  
-
 [54] {#pl.54.54}
 Index rerum memorabilium
 INDEX RERUM ET SENTENTIARUM MEMORABILIUM.
@@ -106,5 +105,5 @@ Y
 Z Voluntates omnes ex altero duorum amorum prodeunt, 352. Leonis sententia explicata, 52, 501. Voluntas mala cujus ortus ex nobis est, 361. Ex voluntate pensatur actio, 364. Omne peccatum ex voluntate, 666. Votum seu propositum Monachorum et Virginum, vid. Monachi, Virgines. Ynantius episcopus Gallus, 890, 998, 1112, 1136. Zosimi papae tempore Baptisterium aqua repletum per miraculum, 610.
 
 
-[54] {#pl.54.54}
+[54] {#pl.54.54.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type between columns 141 and 1262.

@@ -1,17 +1,17 @@
 ---
-id: pl.105.4578
-sigla: pl.105.decrees
+id: pl.105.4578.la
+work: pl.105.4578
 title: "Decrees"
-work: "Decrees"
 creator: "Eugenius II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4578.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Decrees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Eugenius II  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Decreta
 DECRETA EUGENII PAPAE II. EX CONCILIO RHEMENSI.
@@ -28,7 +27,7 @@ DECRETA EUGENII PAPAE II. EX CONCILIO RHEMENSI.
 I.
 
 
-[0645A] {#pl.105.0645a}
+[645A] {#pl.105.645a}
 Qui excommunicato, donec ab eo qui eum excommunicaverat, vel ab alio auctoritate sedis apostolicae absolvatur, scienter communicare praesumpserit, excommunicationis sententia ipsum teneri censemus.
 
 ### II.
@@ -42,7 +41,7 @@ Statuimus ut sanctimoniales, et mulieres quae canonicae nominantur et irregulari
 ### IV.
 
 
-[0645B] {#pl.105.0645b}
+[645B] {#pl.105.645b}
 IV.
 Decrevimus ut laici ecclesiastica negotia terminare non praesumant.
 
@@ -54,7 +53,7 @@ Auctoritate apostolica prohibemus ut nullus advocatus praeter jus et beneficium 
 VI.
 
 
-[0646A] {#pl.105.0646a}
+[646A] {#pl.105.646a}
 Nullus in decanum vel archidiaconum, nisi diaconus vel presbyter, ordinetur. Qui si ordinari contempserint, honore suscepto priventur.
 
 ### VII.
@@ -68,7 +67,7 @@ Decrevimus ut si quis in clericum vel in monachum violentas manus injecerit, ana
 ### IX.
 
 
-[0646B] {#pl.105.0646b}
+[646B] {#pl.105.646b}
 IX.
 Innovamus ut si quis pro vindicta vel odio ignem apposuerit, vel apponi fecerit, non absolvatur, nisi damno, cui intulerit, secundum facultatem suam resarcito, juret se ulterius ignem non appositurum: et poenitentia ei detur, ut Hierosolymis, aut in Hispania, in servitio Dei per annum poeniteat.
 
@@ -81,5 +80,5 @@ XI
 Praecipimus ne conductitiis presbyteris ecclesiae committantur.
 
 
-[105] {#pl.105.105}
+[105] {#pl.105.105.2}
 Haec decreta ad Eugenium III magna ex parte spectant.

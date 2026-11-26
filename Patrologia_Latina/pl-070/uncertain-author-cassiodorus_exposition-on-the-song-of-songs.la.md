@@ -1,17 +1,17 @@
 ---
-id: pl.070.2225
-sigla: pl.70.exposition-on-the-song-of-songs
+id: pl.070.2225.la
+work: pl.070.2225
 title: "Exposition on the Song of Songs"
-work: "Exposition on the Song of Songs"
 creator: "Uncertain author (Cassiodorus?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70–1105C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2225.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # Exposition on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Uncertain author (Cassiodorus?)  
 **Series**: PL 70  
 **Columns**: 70–1105C  
-
 [70] {#pl.70.70}
 Expositio in Cantica canticorum
 EXPOSITIO IN CANTICA CANTICORUM M. AURELIO CASSIODORO ATTRIBUTA.

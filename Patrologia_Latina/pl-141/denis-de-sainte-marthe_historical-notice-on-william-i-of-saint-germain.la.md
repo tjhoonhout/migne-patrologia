@@ -1,17 +1,17 @@
 ---
-id: pl.141.8187
-sigla: pl.141.historical-notice-on-william-i-of-saint-germain
+id: pl.141.8187.la
+work: pl.141.8187
 title: "Historical notice on William I of Saint-Germain"
-work: "Historical notice on William I of Saint-Germain"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8187.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Historical notice on William I of Saint-Germain
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Notitia historica
 NOTITIA HISTORICA.( Gallia Christiana, tom. VII, pag. 435.)

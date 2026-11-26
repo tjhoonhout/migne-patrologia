@@ -1,25 +1,24 @@
 ---
-id: pl.220.4073
-sigla: pl.220.index-on-hope
+id: pl.220.4073.la
+work: pl.220.4073
 title: "Index on hope"
-work: "Index on hope"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0580"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–580"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4073.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on hope
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0580  
-
+**Columns**: 220–580  
 [220] {#pl.220.220}
 Index de spe
 CLIII. INDEX DE SPE, UT VIRTUTE THEOLOGICA, QUA ERIGITUR ANIMUS AD SPERANDAM A DEO AETERNAM BEATITUDINEM EJUS AUXILIO OBTINENDAM, IN QUO DE ILLIUS NATURA ET CERTITUDINE, DE NECESSITATE, PRAESTANTIA, OBJECTO ET EFFECTIBUS, AC DE PRAESUMPTIONE ET DESPERATIONE ILLI OPPOSITIS.
@@ -28,7 +27,7 @@ CLIII. INDEX DE SPE, UT VIRTUTE THEOLOGICA, QUA ERIGITUR ANIMUS AD SPERANDAM A D
 I.-- De spei natura.
 
 
-[0577] {#pl.220.0577}
+[577] {#pl.220.577}
 Spei natura, S. Hilarius, X, 628.--Spes ne sit incertorum praesumptio, sed exspectatio cognitorum, id., IX, 417 .--Spes quid sit nisi futurorum exspectatio, S. Ambrosius, XVI, 1081 .--Spes non nisi bonarum re rum est, nec nisi futurarum, et ad eum pertinentium qui sperat, S. Augustinus, XL, 235 .--Quid spes, Haymo, CXVIII, 875 ; S. Paschasius Radbertus, CXX, 1435 .--Quid sit inter spem et fidem, ibid., 1438 .--Spes autem quae videtur non est spes, Lanfrancus, CL, 132 .--Spes quae sit, S. Bruno Carth., CLIII, 47, 74 , 427 .--Quid spes, S. Bruno Sign., CLXV, 906; Hildebert. Cenoman., CLXXI, 1069 ; Hugo de S. Victore. CLXXV, 464 .--In quo differant spes et fides, id., CLXXI, 1069 .--De spe, quid sit, Petrus Lombardus, CXCII, 811 .--Quid sit inter fidem et spem, ibid --Spes quid, Petrus Pict., CCXI, 1094 .
 
 ### II.-- De variis speciebus spei.
@@ -46,7 +45,7 @@ Spes gestis est ostendenda, S. Hilarius, IX, 548 .--Spes aeternorum bonorum in v
 ### V.-- De qualitatibus spei.
 
 
-[0578] {#pl.220.0578}
+[578] {#pl.220.578}
 V.-- De qualitatibus spei.
 Spes nostra debet esse patiens, S. Cyprianus, IV, 758.--Spes pertinax, id,, IX 672 .--Spes fidelium quae, S. Hilarius, IX, 661 .--Etsi conteraris, etsi affligaris, etc., tamen exspecta Dominum et non te confundet spes, S. Ambrosius, XIV, 1005 .--Fides excludit timorem, S. Fulgentius, LXV, 311 .--Spem nostram potius comitetur timor quam securitas, S. Gregorius Magnus, LXXVI, 493, 670, 686.--Qualiter spes creseit inter adversa, Haymo, CXVIII, 896 .--Quod in praesentiarum nec spes sine timore admodum agitur, nec timor sine spe ad alta subrigitur, S. Paschasius Radbertus, CXX, 1455 .
 
@@ -62,13 +61,13 @@ Reipublicae divinae nos adsciscit fides, spes, charitas, id., XXXIII, 533 .--Spe
 ### VIII.-- De desperatione, et praesumptione.
 
 
-[0579] {#pl.220.0579}
+[579] {#pl.220.579}
 VIII.-- De desperatione, et praesumptione.
 Spes et desperatio in peccatis timenda, S. Augustinus, XXXVII, 1876, 1877.--Sperando et desperando homines periclitantur, quomodo, id., XXXV, 1651 .--Sperantibus et desperantibus quomodo consulit Deus, ibid. --Ne spe veniae pejus homines viverent, mortis diem fecit Deus incertum, id., XXXVII, 1301.--De desperatione, S. Paschasius Radbertus, CXX, 1450 .--De Dei misericordia nunquam desperandum, id., CLVIII, 737 , 873 .--Qui peccat spe remissionis, non meretur remissionem, CLVIII, 1162.--Tentatio contra spem omnium gravissima, S. Bernardus, CLXXXIII, 240 .
 
 ### Libri de spe tractantes.
 
 
-[0580] {#pl.220.0580}
+[580] {#pl.220.580}
 Libri de spe tractantes.
 Tractatus de spe, S. Zeno, XI, 269 . Tract. de spe, Taio Caesar., LXXX, 817 . Tract. de spe, Alcuinus, CI, 616 . Tract. de spe, Halitgarius Camer., CV, 672 . Tract. de spe, Haymo Halberst., CXVIII, 895 . Tract. de spe, fide et charitate, S. Paschasius Radb., CXX, 1387 . Tract. de spe coelesti, Othlonus mon., CXLVI, 267 . Tract. de spe, S. Bruno Sign., CLXV, 904 . Tract. de spe et charitate, Hugo de S. Victore, CLXXVI, 43 . Tract. de spe, S. Bern., CLXXXIV, 1201 ; CLXXXIII, 770 . Tract. de spe, quid sit, Petrus Lombardus, CXCII, 811 . Tract. de spe, Petrus Pictav., CXCII, 1094 .

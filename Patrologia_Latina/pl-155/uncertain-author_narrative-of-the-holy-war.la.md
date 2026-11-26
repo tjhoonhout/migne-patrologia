@@ -1,17 +1,17 @@
 ---
-id: pl.155.1509
-sigla: pl.155.narrative-of-the-holy-war
+id: pl.155.1509.la
+work: pl.155.1509
 title: "Narrative of the Holy War"
-work: "Narrative of the Holy War"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1509.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Narrative of the Holy War
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Uncertain author  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Narratio belli sacri
 ANONYMI BREVIS NARRATIO BELLI SACRI.(MARTENE, Ampl. Coll., V, 536, ex ms. cod. Florinensi.)
@@ -82,5 +81,5 @@ VERSUS DE VIRIS ILLUSTRIBUS DIOECESIS TARVANENSIS Qui in sacra fuere expeditione
 Contigit in nostris quiddam Tarvenna diebus, Unde Deo laudes immensas reddere debes, Qui dignando tuos elegit parrochianos, Quos Hierosolymae reges dedit et patriarchas. Primo Godefridus, Balduinus vero secundus, Ejusdem frater. Post hunc regnavit uterque Filius Eustachii comitis, quos nobilis Ida, Spem tuae genti feliciter edidit omni. Primus Evermarus sedit patriarcha sepulcri, Post hunc Arnulfus oriundus uterque Cickes, Praefuit et templo tuus archidiaconus ante Vir probus et sapiens et religiosus Achardus. Inde potestates alii tenuere minores. Falkemberga suum dedit Hugonem dominum, qui Obtinuit totam regionem Tyberiadis. Harbel Ramensis fit princeps Caesariensis. Eustachius notus miles, cognomine Gernirs, Fulcho Gisnensis urbem tenuit Baruth, in qua Antistes sedit Balduinus Boloniensis, Et castrum quoddam quod Sancti dicitur Abraham Hugo Rebecensis tenuit miles generosus. Hi reges, hi pontifices, dominique fuere In Jerosolyma, nec non in finibus ejus Quas, Tarvenna, tuus emisit pontificatus.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 Pars Syriae. [EDIT.] Cod. in marg.: Iste Balduinus rex fuit filius Hugonis comitis de Reitesta.

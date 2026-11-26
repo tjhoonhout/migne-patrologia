@@ -1,17 +1,17 @@
 ---
-id: pl.143.6599
-sigla: pl.143.life-of-maurilius
+id: pl.143.6599.la
+work: pl.143.6599
 title: "Life of Maurilius"
-work: "Life of Maurilius"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1388B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6599.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Life of Maurilius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 143  
 **Columns**: 143–1388B  
-
 [143] {#pl.143.143}
 Vita Maurilii
 VITA BEATI MAURILII.(MABILL. Acta. SS. Bened., Saec. VI, part. II, pag. 222.)

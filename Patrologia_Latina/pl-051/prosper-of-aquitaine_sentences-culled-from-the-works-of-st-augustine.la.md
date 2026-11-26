@@ -1,17 +1,17 @@
 ---
-id: pl.051.7763
-sigla: pl.51.sentences-culled-from-the-works-of-st-augustine
+id: pl.051.7763.la
+work: pl.051.7763
 title: "Sentences Culled from the Works of St. Augustine"
-work: "Sentences Culled from the Works of St. Augustine"
 creator: "Prosper of Aquitaine"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7763.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Sentences Culled from the Works of St. Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Prosper of Aquitaine  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Sententiae delibatae ex operibus S. Augustini
 S. PROSPERI AQUITANI SENTENTIARUM EX OPERIBUS S. AUGUSTINI DELIBATARUM LIBER UNUS.
@@ -28,7 +27,7 @@ S. PROSPERI AQUITANI SENTENTIARUM EX OPERIBUS S. AUGUSTINI DELIBATARUM LIBER UNU
 I. 2 Quae sit vera innocentia.
 
 
-[0427A] {#pl.51.0427a}
+[427A] {#pl.51.427a}
 543 Innocentia vera est, quae nec sibi nec alteri nocet: quoniam qui diligit iniquitatem, odit animam suam. Et nemo non prius in se quam in alterum peccat (Aug. in psal. C, 2; Prosp. in eumdem ps.) .
 
 ### II. De hominibus diligendis.
@@ -42,14 +41,14 @@ Vera aeternitas et vera 3 immutabilitas non est nisi in deitate Trinitatis, cui 
 ### IV. De patientia Dei.
 
 
-[0427B] {#pl.51.0427b}
+[427B] {#pl.51.427b}
 IV. De patientia Dei.
 Patientia Dei, 6 qua parcit contemptus, parcit etiam negatus, et magis vult vitam peccatoris quam mortem, eruditio est poenitudinis, 544 et oblatio correctionis: nec ulla ipsius opera misericordia vacant, quando homini et indulgentia consulit, et flagello (Aug. in psal. CII, 8; Prosp. in eumd. ps.) .
 
 ### V. De ultione Dei.
 
 
-[0428A] {#pl.51.0428a}
+[428A] {#pl.51.428a}
 V. 7 De ultione Dei.
 Divina bonitas ideo maxime irascitur 8 in hoc saeculo, ne irascatur in futuro; et misericorditer adhibet temporalem severitatem, ne aeternam juste inferat ultionem (Prosp. in psal. CII, 9) .
 
@@ -64,7 +63,7 @@ VII. De virtute charitatis.
 ### VIII. De doctrina apostolica.
 
 
-[0428B] {#pl.51.0428b}
+[428B] {#pl.51.428b}
 VIII. De doctrina apostolica.
 Doctrina apostolica 11 tam salubris tamque vitalis est, ut pro capacitate utentium neminem sui 12 relinquat exsortem: quia sive parvuli, sive magni, sive infirmi, sive fortes, habent in ea 13 unde alantur et unde satientur (Prosp. in psal. CIII, 11) .
 
@@ -72,7 +71,7 @@ Doctrina apostolica 11 tam salubris tamque vitalis est, ut pro capacitate utenti
 IX. De quaerendo Deo.
 
 
-[0429A] {#pl.51.0429a}
+[429A] {#pl.51.429a}
 Deum quaerens, gaudium quaerit. Sic ergo quaerat, ut non in se, sed in Domino gaudeat. 545 Accedendo enim ad Deum, illuminatur ignorantia 14 ipsius, et corroboratur infirmitas, data sibi et intelligentia qua videat, et charitate qua ferveat (Prosp. in psal. CIV, 4) .
 
 ### X. De fastidio spiritali.
@@ -87,7 +86,7 @@ Numquam multi sunt 16 qui ad non esse tendunt. Quid enim tam est obnoxium paucit
 XII. 17 De tranquillitate ultionis Dei.
 
 
-[0429B] {#pl.51.0429b}
+[429B] {#pl.51.429b}
 Non concupiscit Deus poenam reorum, tamquam saturari desiderans ultione; sed quod justum est cum tranquillitate decernit, et recta voluntate disponit, ut etiam mali non sint inordinati (Prosp. in psal. CVIII, 5) .
 
 ### XIII. De bono intellectu.
@@ -101,14 +100,14 @@ Habet 21 et in hac vita requiem suam anima quae de morte infidelitatis exempta e
 ### XV. De vovendo Deo.
 
 
-[0429C] {#pl.51.0429c}
+[429C] {#pl.51.429c}
 XV. De vovendo 23 Deo.
 Quisquis bene cogitat 24 quae Deo voveat et quae vovendo persolvat, seipsum voveat et reddat. Hoc exigitur, hoc debetur. Imago Caesaris reddatur Caesari, imago Dei reddatur Deo (Luc. XX, 25) . Sed sicut videndum est 25 quid offeras et cui offeras, ita etiam considerandum est ubi offeras: quia veri sacrificii extra catholicam Ecclesiam locus non est (Prosp. in psalm. CXV, 8) .
 
 ### XVI. De justitia et gratia.
 
 
-[0430A] {#pl.51.0430a}
+[430A] {#pl.51.430a}
 XVI. De justitia et gratia.
 Duae sunt retributiones justitiae, cum aut 546 bona pro bonis, aut mala redduntur pro malis. Tertia est retributio gratiae, cum per regenerationem remittuntur mala, et retribuuntur bona. Atque ita manifestatur, quia universae viae Domini misericordia et veritas. Illam autem retributionem impiorum qua pro bonis mala 26 retribuuntur, Deus nescit; qui nisi retribueret bona pro malis, non essent quibus 27 retribueret bona pro bonis (Aug. serm. 7 in psalm. CXVIII; Prosp. in eumd. ps. 17) .
 
@@ -116,7 +115,7 @@ Duae sunt retributiones justitiae, cum aut 546 bona pro bonis, aut mala redduntu
 XVII. De supernae patriae civibus.
 
 
-[0430B] {#pl.51.0430b}
+[430B] {#pl.51.430b}
 Omnis qui ad supernam pertinet civitatem, peregrinus est mundi, et dum temporali utitur vita, in patria vivit aliena, ubi inter multa illecebrosa et multa fallacia, Deum nosse et amare paucorum est, 28 quibus sit praeceptum Domini lucidum, illuminans oculos (Psalm. XVIII, 9) , ut nec in Dei, nec in proximi 29 charitate fallantur (Prosp. in psalm. CXVIII, 19) .
 
 ### XVIII. De carnis cupiditate vincenda.
@@ -126,7 +125,7 @@ Nemo est cujus animam corruptibile corpus et inhabitatio terrena non aggravet (S
 ### XIX. De angusta vitae via.
 
 
-[0430C] {#pl.51.0430c}
+[430C] {#pl.51.430c}
 XIX. De angusta vitae 31 via.
 Angusta est via quae ducit ad vitam (Matth. VII, 13) ; et tamen per ipsam nisi dilatato corde non curritur: quia iter virtutum, quo gradiuntur pauperes Christi, amplum est 32 fidelium spei, etiamsi arctum sit infidelium vanitati (Prosp. in psalm. CXVIII, 35) .
 
@@ -137,7 +136,7 @@ Hoc affectu et desiderio colendus est Deus, ut sui cultus ipse sit merces: nam q
 ### XXI. De occultis non judicandis.
 
 
-[0431A] {#pl.51.0431a}
+[431A] {#pl.51.431a}
 XXI. De occultis non judicandis.
 De occultis cordis alieni temere judicare peccatum est, et eum 34 cujus non videntur opera nisi bona, iniquum est ex suspicione reprehendere; cum eorum quae homini sunt 547 incognita, solus Deus judex sit justus, qui et inspector est verus (Zephirini ep. 1; Prosp. in psalm. CXVIII, 39) .
 
@@ -148,7 +147,7 @@ Divini est muneris, cum et recta cogitamus, et pedes nostros a falsitate 35 et i
 ### XXIII. De passionibus sanctorum .
 
 
-[0431B] {#pl.51.0431b}
+[431B] {#pl.51.431b}
 XXIII. De passionibus sanctorum 36 .
 Justo judicio Dei datur plerumque peccatoribus potestas qua sanctos ipsius persequantur: 37 ut qui Spiritu Dei juvantur et aguntur, fiant per laborum exercitia clariores (Prosper in psalm. CXVIII, 62) .
 
@@ -163,7 +162,7 @@ Qui legem Dei diligit, probat se 41 in hominibus iniquis id quod contra legem es
 ### XXVI. De scrutandis mandatis Dei .
 
 
-[0431C] {#pl.51.0431c}
+[431C] {#pl.51.431c}
 XXVI. De scrutandis mandatis Dei 42 .
 Mandata Dei scrutari, nisi quieta mens, non potest. Ut ergo religiosum exerceatur studium, abigenda sunt jurgia malignorum (Prosp. in psalm. CXVIII, 115) .
 
@@ -178,7 +177,7 @@ Si omnes homines simul consideremus, quorum alii misericordia salvi fiunt, alii 
 ### XXIX. De observantia pacis .
 
 
-[0432A] {#pl.51.0432a}
+[432A] {#pl.51.432a}
 XXIX. De observantia pacis 47 .
 Christianae perfectionis est pacificum esse 548 etiam cum pacis inimicis, spe correctionis, non consensu malignitatis: ut si nec exemplum, 48 nec cohortationem dilectionis sequantur, causas tamen non habeant quibus odisse nos debeant (Prosp. in psalm. CXIX, 7) .
 
@@ -186,7 +185,7 @@ Christianae perfectionis est pacificum esse 548 etiam cum pacis inimicis, spe co
 XXX. De custodia Dei 49 .
 
 
-[0432B] {#pl.51.0432b}
+[432B] {#pl.51.432b}
 Custodit nos Dominus ab omni malo, non ut nihil patiamur adversi, sed ut ipsis adversitatibus anima non laedatur. Cum enim tentatio adest, fit quidam in id quod nos impugnat introitus; 50 et cum bono fine, id est, sine vulnere animae, tentatio consummatur, ad aeternam requiem, de profundo temporalis laboris exitur (Prosp. in psalm. CXX, 7) .
 
 ### XXXI. De adjutorio Dei.
@@ -200,7 +199,7 @@ Omnes qui in Christo pie volunt vivere, necesse est ut ab impiis et dissimilibus
 ### XXXIII. De patientia fidelium.
 
 
-[0432C] {#pl.51.0432c}
+[432C] {#pl.51.432c}
 XXXIII. 57 De patientia fidelium.
 Tota fidelium salus, tota patientiae fortitudo, ad eum qui in sanctis suis est mirabilis referenda est: quia nisi in illis Dominus esset, furori impiorum fragilitas humana succumberet (Prosp. in psalm. CXXIII, 5) .
 
@@ -211,7 +210,7 @@ Ita et a plebibus principes, et a servis domini sunt ferendi, ut sub exercitatio
 ### XXXV. De toleranda varietate mundana.
 
 
-[0433A] {#pl.51.0433a}
+[433A] {#pl.51.433a}
 XXXV. 59 De toleranda varietate mundana.
 Recti corde de praeceptis Dei et constitutionibus non queruntur: quia justum est omnia aequanimiter accipi, quae judicaturus 60 voluit tolerari (Prosp. in psalm. CXVIII, 4) .
 
@@ -222,7 +221,7 @@ XXXVI. De aedificatione domus Dei.
 ### XXXVII. De aeternis gaudiis.
 
 
-[0433B] {#pl.51.0433b}
+[433B] {#pl.51.433b}
 XXXVII. De aeternis gaudiis.
 Aeternae civitatis aeterna sunt gaudia, 62 et stantium dierum 63 perpes infinitas nec variabitur, nec labetur: quia incommutabili pace potientur, quorum omnium erit bonum, quod fuerit etiam singulorum (Prosp. in ps. CXXVII, 5) .
 
@@ -234,7 +233,7 @@ Lex Christi 64 perfectio charitatis est, qua Deus proximusque diligitur, et per 
 XXXIX. De jussionibus Dei.
 
 
-[0433C] {#pl.51.0433c}
+[433C] {#pl.51.433c}
 Nihil Deus jubet quod sibi prosit, sed illi cui jubet. Ideo verus est Dominus, qui servo non indiget, et quo servus indiget (Aug. ep. 138, ad Marcellin., num. 6) .
 
 ### XL. De intemporali scientia Dei.
@@ -249,7 +248,7 @@ Mutabilium dispositionem 69 immutabilis ratio continet, ubi sine tempore simul s
 XLII. De impunitate peccantium.
 
 
-[0434A] {#pl.51.0434a}
+[434A] {#pl.51.434a}
 Nihil infelicius est felicitate peccantium, 70 qua poenalis nutritur impunitas, et mala voluntas velut hostis interior roboratur (Aug. ibid., n. 14) .
 
 ### XLIII. De legis littera .
@@ -263,7 +262,7 @@ Lex data est ut gratia quaereretur: gratia data est ut lex impleretur. Neque eni
 ### XLV. De promissione Dei.
 
 
-[0434B] {#pl.51.0434b}
+[434B] {#pl.51.434b}
 XLV. De promissione Dei.
 Hoc promittit Deus, quod ipse facit. Non enim ipse promittit et alius facit: quod jam non est promittere, sed praedicere. Ideo non ex operibus, sed ex vocante (Rom. IX, 12; et IV, 4) ; ne ipsorum sit, non Dei; et merces non imputetur secundum gratiam, sed secundum debitum; atque ita gratia jam non sit gratia (Aug. ibid., c. 24) .
 
@@ -274,7 +273,7 @@ Sicut non impediunt ab aeterna vita justum quaedam peccata venialia, sine quibus
 ### XLVII. De malae voluntatis effectu.
 
 
-[0434C] {#pl.51.0434c}
+[434C] {#pl.51.434c}
 XLVII. 73 De malae voluntatis effectu.
 Cum voluntas mala potestatem accipit 74 ut efficiat quod cupit, ex judicio Dei venit, apud quem non est iniquitas. Punit enim etiam isto modo: nec ideo injuste, quia occulte. Caeterum iniquus puniri se ignorat, nisi cum 75 manifesto supplicio senserit nolens, quantum mali sit quod perpetravit volens (Aug. ibid., c. 31) .
 
@@ -289,7 +288,7 @@ Interest plurimum qualis sit usus, vel earum rerum quae prosperae, vel earum qua
 ### L. De morte sanctorum .
 
 
-[0435A] {#pl.51.0435a}
+[435A] {#pl.51.435a}
 L. De morte sanctorum 79 .
 Mala mors putanda non est, quam bona vita praecesserit. Non enim facit malam mortem, 551 nisi quod sequitur mortem. Non itaque multum curandum est necessario morituris, quid accidat ut moriantur, sed moriendo quo ire cogantur (Aug. ibid., c. 11) .
 
@@ -300,7 +299,7 @@ Ita non amittitur corporis sanctitas, manente animi sanctitate, etiam corpore op
 ### LII. De fortitudine tolerantiae.
 
 
-[0435B] {#pl.51.0435b}
+[435B] {#pl.51.435b}
 LII. De fortitudine tolerantiae.
 Major animus merito dicendus est, qui vitam aerumnosam magis eligit ferre, quam fugere; et humanum judicium, 81 maximeque vulgare, quod plerumque caligine erroris involvitur, prae conscientiae luce ac puritate contemnere (Aug. ibid., c. 22) .
 
@@ -312,7 +311,7 @@ Justis quidquid malorum 83 ab iniquis dominis irrogatur, non poena est criminis,
 LIV. De oblatione votorum.
 
 
-[0435C] {#pl.51.0435c}
+[435C] {#pl.51.435c}
 Nemo quidquam Domino recte voveret, nisi ab ipso acciperet quod voveret (Aug. lib. XVII de Civ. cap. 4, et can. 11 conc. Arausicani II) .
 
 ### LV. De essentia Deitatis.
@@ -330,11 +329,11 @@ Ordo temporum in aeterna Dei sapientia sine tempore est, nec aliqua sunt apud il
 ### LVIII. De principali omnium rerum causa.
 
 
-[0435D] {#pl.51.0435d}
+[435D] {#pl.51.435d}
 LVIII. De principali omnium rerum causa.
 
 
-[0436A] {#pl.51.0436a}
+[436A] {#pl.51.436a}
 Voluntas Dei est prima et summa causa omnium corporalium spiritaliumque motionum. Nihil enim fit visibiliter et sensibiliter, quod non de invisibili atque intelligibili summi imperatoris aula, aut jubeatur, aut permittatur, secundum ineffabilem justitiam praemiorum, 552 atque poenarum, gratiarum et retributionum, in ista totius creaturae amplissima quadam immensaque republica (Aug. l. III de Trin. c. 4) .
 
 ### LIX. De superbia diaboli et Christi humilitate.
@@ -344,7 +343,7 @@ Diabolus superbus hominem superbientem perduxit ad mortem; Christus humilis homi
 ### LX. De spiritalibus augmentis.
 
 
-[0436B] {#pl.51.0436b}
+[436B] {#pl.51.436b}
 LX. De spiritalibus augmentis.
 In rebus spiritalibus cum minor majori adhaeret, sicut Creatori creatura, illa fit major quam erat, non ille; et hoc est majus esse, quod est melius esse, quia adhaerens creatura Creatori, non mole auctior, sed virtute fit major (Aug. l. VI de Trin. c. 8) .
 
@@ -356,7 +355,7 @@ Excedit supereminentia Deitatis non solum visitati eloquii nostri, sed etiam int
 LXII. De vera beatitudine.
 
 
-[0436C] {#pl.51.0436c}
+[436C] {#pl.51.436c}
 Omnes beati habent quod volunt, quamvis non omnes qui habent quod volunt, continuo sint beati. Continuo autem sunt miseri, qui vel non habent quod volunt, vel id habent quod non recte volunt. Propior ergo beatitudini voluntas recta, etiam 87 non adepta quod cupit, quam prava, etiamsi quod cupit obtinuit (Aug. l. XIII de Trin. c. 5) .
 
 ### LXIII. Quid sit esse cum Deo.
@@ -370,7 +369,7 @@ Divinitas Verbi aequalis Patri facta est particeps mortalitatis nostrae, non de 
 ### LXV. Quo odio odiendi sint mali.
 
 
-[0437A] {#pl.51.0437a}
+[437A] {#pl.51.437a}
 LXV. 89 Quo odio odiendi sint mali.
 Perfectum odium est, quod nec justitia, nec scientia caret: id est, ut nec propter vitia 553 homines oderis, nec vitia propter homines diligas. Recte ergo in malis odimus malitiam, et diligimus creaturam: ut nec propter vitium natura damnetur, nec propter naturam vitium diligatur (Aug. l. XIV de Civ. c. 6; Prosp. in ps. CXXXVIII, 22) .
 
@@ -381,7 +380,7 @@ Difficilia et laboriosa sunt figmenta mendacii. Qui autem verum vult dicere, non
 ### LXVII. De divinis Scripturis.
 
 
-[0437B] {#pl.51.0437b}
+[437B] {#pl.51.437b}
 LXVII. 92 De divinis Scripturis.
 Bonae sunt in Scripturis sanctis mysteriorum profunditates, quae ob hoc teguntur, ne vilescant; ob hoc quaeruntur, ut exerceant; ob hoc 93 autem aperiuntur, ut pascant (Aug in ps. CXL, n. 1) .
 
@@ -396,7 +395,7 @@ Sacramentum pietatis in judicium sibi sumit indignus. Bene enim esse non potest 
 ### LXX. De laudando Deum.
 
 
-[0437C] {#pl.51.0437c}
+[437C] {#pl.51.437c}
 LXX. De laudando 97 Deum.
 Qui laudat Deum in miraculis beneficiorum, laudet etiam in terroribus ultionum. 98 Nam et blanditur et minatur. Si non blandiretur, nulla esset exhortatio; si non minaretur, nulla esset correctio (Aug. in ps. CXLIV, n. 8; Prosp. in eumd. ps., 5) .
 
@@ -407,7 +406,7 @@ Remedia 100 conversionis ad Deum nullis sunt cunctationibus differenda; ne tempu
 ### LXXII. De humilitate orandi .
 
 
-[0438A] {#pl.51.0438a}
+[438A] {#pl.51.438a}
 LXXII. De humilitate orandi 101 .
 Rectus est et bene invocat Deum, qui in omnibus malis quae patitur se accusat, non Deum; et in bonis quae facit, non se laudat, sed Deum. Sicut enim repellit Deus peccata sua defendentem, sic recipit confitentem (Aug. ibid., n. 12) .
 
@@ -422,7 +421,7 @@ Anima rationalis superioribus inferiora praeponens, non potest regere quod regeb
 ### LXXV. De poena peccati .
 
 
-[0438B] {#pl.51.0438b}
+[438B] {#pl.51.438b}
 LXXV. De poena peccati 106 .
 Corpus carnis nostrae ornamentum nobis fuit: peccavimus, et compedes inde accepimus, ut vinculis mortalitatis omnis humanarum actionum cursus praepeditetur (Aug. ibid., n. 17) .
 
@@ -434,7 +433,7 @@ Recte in Dei laudem psallit, cujus opera cum voco concordant. Nam finito carmine
 LXXVII. De timore 109 .
 
 
-[0438C] {#pl.51.0438c}
+[438C] {#pl.51.438c}
 Omnia quae timentur, rationabiliter declinantur: Deus sic timendus est, ut ab ipso ad ipsum 110 confugiatur 111 (Aug. ibid., n. 20) .
 
 ### LXXVIII. De recta sollicitudine .
@@ -449,7 +448,7 @@ Virginitas carnis, corpus intactum; virginitas animae, fides incorrupta (Aug. ib
 LXXX. 114 De modo habendi.
 
 
-[0439A] {#pl.51.0439a}
+[439A] {#pl.51.439a}
 Multa nos in facultatibus nostris superflua habere 115 probabimur, si necessaria sola retineamus. Nam vana quaerentibus nihil sufficit, et alienorum quodam modo retentor est, qui profutura pauperibus inutiliter habet (Aug. serm. in ps. CXLVII, n. 12; Prosp. in ps. CXLIV, 5) .
 
 ### LXXXI. De cogitationibus .
@@ -463,7 +462,7 @@ Sicut veteris hominis vetus canticum ad temporalia, sic novi hominis novum canti
 ### LXXXIII. De vera humilitate.
 
 
-[0439B] {#pl.51.0439b}
+[439B] {#pl.51.439b}
 LXXXIII. De vera humilitate.
 Vera fidelium humilitas est, in nullo superbire, in nullo murmurare; nec ingratum esse, nec querulum, sed in omnibus Dei judiciis gratias Deo agere, Deumque laudare, cujus omnia opera aut justa sunt, aut benigna.
 
@@ -475,7 +474,7 @@ Nimis miser est qui non sperat 119 in Deo, et de se sibi secunda promittit, cum 
 LXXXV. De divitiis.
 
 
-[0439C] {#pl.51.0439c}
+[439C] {#pl.51.439c}
 In magna egestate sunt qui de iniquitate sunt divites; justitiae opes, et sapientiae thesauros 120 non habent: qui autem Domino serviunt, ea bona acquirunt quae perire non possunt (Aug. ibid., n. 15) .
 
 ### LXXXVI. De vera bonitate.
@@ -490,14 +489,14 @@ Peccator 121 qui peccat, non ideo a Domino non videtur, quia male agentis poena 
 LXXXVIII. De bono humilitatis.
 
 
-[0439D] {#pl.51.0439d}
+[439D] {#pl.51.439d}
 Non acceditur ad altitudinem Dei, nisi per humilitatem; et cui propinquat subditus, longe ab eo recedit elatus (Aug. ibid., n. 23) .
 
 ### LXXXIX. De sepultura.
 LXXXIX. De sepultura.
 
 
-[0440A] {#pl.51.0440a}
+[440A] {#pl.51.440a}
 Sicut peccatoribus divitibus nihil prosunt exsequiae sumptuosae, ita nihil nocent aut viles, aut nullae sanctorum pauperum sepulturae (Aug. ibid., n. 25) .
 
 ### XC. De gaudio recto.
@@ -515,7 +514,7 @@ Humanae aegritudinis est, in carne mortali delectationem habere peccandi. Sed di
 ### XCIII. De spe fidelium.
 
 
-[0440B] {#pl.51.0440b}
+[440B] {#pl.51.440b}
 XCIII. De spe fidelium.
 Non te terreat, Christiane, quod credita differuntur: licet in abscondito sit promissio, in spe tamen perseveret oratio. Exercere operibus, cresce virtutibus. Dum fidei constantia probatur, gloria retributionis augetur.
 
@@ -530,7 +529,7 @@ Crescit semper 129 charitatis facultas, dum usu major, et largitate fit ditior.
 ### XCVI. De defectu malorum.
 
 
-[0440C] {#pl.51.0440c}
+[440C] {#pl.51.440c}
 XCVI. De defectu malorum.
 Malorum impietatem perire necesse est, aut proprio judicio, aut sententia Dei. Nulla enim iniquitas permanet, cui finem aut correctio, aut damnatio facit.
 
@@ -545,14 +544,14 @@ Tota justitiae ratio est, ut declinentur mala et fiant bona: cujus observantiae 
 ### XCIX. De tolerantia.
 
 
-[0440D] {#pl.51.0440d}
+[440D] {#pl.51.440d}
 XCIX. De tolerantia.
 Tolerentur praesentia mala, donec veniat beatitudo promissa. Sustineantur a fidelibus 557 infideles, et 132 exortorum inter frumenta zizaniorum avulsio differatur. Quantumlibet saeviant impii, melior est etiam in hoc tempore causa justorum, qui quanto acrius impetuntur, tanto gloriosius coronantur (Aug. serm. 3 in ps. XXXVI, n. 17) .
 
 ### C. Quid sit clamor ad Deum.
 
 
-[0441A] {#pl.51.0441a}
+[441A] {#pl.51.441a}
 C. Quid sit clamor ad Deum.
 Clamor ad Deum est intentio cordis, et flagrantia dilectionis: quia semper petitur, quod semper optatur. Hoc autem Deo absconditum non est; quoniam ad ipsum redit quod ab ipso processit (Aug. in ps. XXXVIII, n. 14) .
 
@@ -564,7 +563,7 @@ Bona est 133 peccati confessio, si curatio consequatur. Nam quid prodest deteger
 CII. 135 De perfectione.
 
 
-[0441B] {#pl.51.0441b}
+[441B] {#pl.51.441b}
 In hac vita, quae tota tentatio est, etiam in sublimissimis sanctis, non apprehenditur illa perfectio, cui non supersit ascensio.
 
 ### CIII. De laboribus praesentis vitae.
@@ -578,7 +577,7 @@ Imago quidem Dei est homo; et qui per justitiae ambulat vias, et ad similitudine
 ### CV. De eruditione divina.
 
 
-[0441C] {#pl.51.0441c}
+[441C] {#pl.51.441c}
 CV. De eruditione divina.
 Prima divini muneris gratia est, ut erudiat nos ad nostrae humilitatis confessionem, et agnoscere faciat, quod si quid boni agimus, per illum possumus sine quo nihil possumus (Aug. ibid., n. 18) .
 
@@ -593,7 +592,7 @@ Sicut fundamentum corporeae fabricae in 558 imo est, ita fundamentum fabricae sp
 ### CVIII. Quod recordatio vel oblivio non cadant in Deum.
 
 
-[0442A] {#pl.51.0442a}
+[442A] {#pl.51.442a}
 CVIII. 141 Quod recordatio vel oblivio non cadant in Deum.
 Tunc dicitur Deus meminisse, quando facit; tunc oblivisci, quando non facit. Nam neque oblivio cadit in Deum, quia nullo modo mutatur; neque recordatio, quia nihil obliviscitur (Aug. enar. in ps. LXXXVII, n. 5) .
 
@@ -608,7 +607,7 @@ Non auferat veritas misericordiam, nec misericordia impediat veritatem. Si enim 
 ### CXI. De tentatione et imitatione Christi .
 
 
-[0442B] {#pl.51.0442b}
+[442B] {#pl.51.442b}
 CXI. De tentatione et imitatione Christi 144 .
 Tentatio Christi eruditio 145 Christiani est. Imitatores enim magistri debent esse discipuli, non in faciendis miraculis, quae nemo exigit; sed in custodienda humilitate atque patientia, 146 ad quae nos Dominus suo invitavit exemplo (Aug. serm. 1 in ps. XC) .
 
@@ -619,7 +618,7 @@ Quomodo radix omnium malorum est cupiditas, sic radix omnium bonorum est charita
 ### CXIII. De gaudio Christiani.
 
 
-[0442C] {#pl.51.0442c}
+[442C] {#pl.51.442c}
 CXIII. 147 De gaudio Christiani.
 Christiano 148 recte gaudendi causa non praesens saeculum, sed futurum est: et ita est utendum temporalibus, ne obsint aeternis; ut in via qua peregrini ambulant, 149 hoc placeat quod ducit ad patriam.
 
@@ -634,7 +633,7 @@ CXV. 151 Quod bonum cum gaudio sit faciendum.
 ### CXVI. Quod non homines, sed hominum sit fugienda perversitas.
 
 
-[0443A] {#pl.51.0443a}
+[443A] {#pl.51.443a}
 CXVI. 152 Quod non homines, sed hominum sit fugienda perversitas.
 Si in mores malorum non transeant boni, etiam inter cohabitantes magna divisio est. Non ergo homines, qui meliorum exemplo corrigi queunt, sed hominum est fugienda iniquitas.
 
@@ -645,7 +644,7 @@ Eam Deus innocentiam probat, qua homo non 154 metu poenae fit innocens, sed amor
 ### CXVIII. De humili confessione et superba jactantia.
 
 
-[0443B] {#pl.51.0443b}
+[443B] {#pl.51.443b}
 CXVIII. 155 De humili confessione et superba jactantia.
 Melior est in malis factis confessio, quam in bonis superba gloriatio (Aug. ibid., n. 15) .
 
@@ -664,7 +663,7 @@ Ad peccandum homo abundat propria facultate: ad agendum autem bonum non sibi suf
 ### CXXII. De contrariis moribus.
 
 
-[0443C] {#pl.51.0443c}
+[443C] {#pl.51.443c}
 CXXII. 159 De contrariis moribus.
 Magnus bonorum labor est, mores tolerare contrarios: quibus qui non offenditur, parum proficit. Tantum enim torquet justum 160 iniquitas aliena, quantum recedit a sua (Aug. ibid., n. 12) .
 
@@ -675,7 +674,7 @@ CXXIII. 161 Qualiter accedatur ad Deum, vel recedatur a Deo.
 ### CXXIV. De vera libertate.
 
 
-[0444A] {#pl.51.0444a}
+[444A] {#pl.51.444a}
 CXXIV. De vera libertate.
 Libera semper est servitus apud Deum, cui non necessitas servit, sed charitas (Aug. ibid., n. 7) .
 
@@ -690,7 +689,7 @@ Totum bonum quod habemus, ab artifice nostro habemus. Sed si hoc in nobis est qu
 ### CXXVII. De Incarnatione Verbi.
 
 
-[0444B] {#pl.51.0444b}
+[444B] {#pl.51.444b}
 CXXVII. 164 De Incarnatione Verbi.
 Verbum Dei, per quod facta sunt omnia, tempus praeordinavit quo susciperet carnem; 165 non tempori cessit quo verteretur in carnem. Homo quippe Deo accessit, non Deus a se recessit (Aug. ep. 137, n. 10) .
 
@@ -705,7 +704,7 @@ Quo primum vitio 169 superatus est homo, hoc ultimum vincit. Cum enim 170 omnia 
 ### CXXX. De perfectione desideriorum.
 
 
-[0444C] {#pl.51.0444c}
+[444C] {#pl.51.444c}
 CXXX. 171 De perfectione desideriorum.
 Finis curarum 172 perfectio est desideriorum; et in id quisque tendit ac nititur, ut ad illud perveniat quo delectatur. 173 Sapientis ergo est hoc appetere quod bonum facit, non id amare quod decipit (Aug. ibid., n. 9) .
 
@@ -716,7 +715,7 @@ CXXXI. De duobus 174 donis gratiae.
 ### CXXXII. De laboris fine.
 
 
-[0445A] {#pl.51.0445a}
+[445A] {#pl.51.445a}
 CXXXII. 175 De laboris fine.
 Non poterit hominis labor finiri, nisi hoc diligat quod ei non possit auferri (Aug. ibid., n. 16) .
 
@@ -731,7 +730,7 @@ Visibile miraculum ad illuminationem vocat; invisibile autem, eum qui vocatus ve
 ### CXXXV. De fugientibus diabolum .
 
 
-[0445B] {#pl.51.0445b}
+[445B] {#pl.51.445b}
 CXXXV. De fugientibus diabolum 178 .
 Melior causa est eorum qui diabolum persequentem fugiunt, quam qui praeeuntem sequuntur, quia utilius est eum hostem habere 179 quam principem (Aug. ibid., n. 4) .
 
@@ -746,7 +745,7 @@ Adulantium linguae alligant animas in peccatis: delectat enim ea facere in quibu
 ### CXXXVIII. De male conscio animo.
 
 
-[0445C] {#pl.51.0445c}
+[445C] {#pl.51.445c}
 CXXXVIII. 184 De male conscio animo.
 Animus male sibi conscius, dum videtur sibi nullam poenam pati, credit quia non judicet Deus: cum abuti patientia Dei, et non intelligere parcentis benignitatem, jam sit magna damnatio (Aug. ibid., n. 23) .
 
@@ -757,7 +756,7 @@ CXXXIX. 185 Quod prior sit natura quam vitium.
 ### CXL. De angelis et hominibus malis.
 
 
-[0446A] {#pl.51.0446a}
+[446A] {#pl.51.446a}
 CXL. De angelis et hominibus 187 malis.
 Nullum Deus vel angelorum, vel hominum crearet, quem malum futurum esse praescisset, nisi pariter nosset quibus eos bonorum usibus 188 commodaret: atque ita ordinem saeculorum, quasi pulcherrimum carmen, etiam ex quibusdam antithetis 189 honestaret (Aug. ibid., c. 18) .
 
@@ -768,14 +767,14 @@ Tria quaedam nobis maxime scienda de conditione creaturae oportuit intimari: qui
 ### CXLII. De bono et malo amore.
 
 
-[0446B] {#pl.51.0446b}
+[446B] {#pl.51.446b}
 CXLII. De bono et malo amore.
 Est amor quo amatur et quod amandum non est: et istum amorem odit in se qui illum diligit 192 quo amatur quod amandum est. Possunt enim ambo esse 193 in uno homine, et hoc bonum est homini, ut illo proficiente quo bene vivimus, iste deficiat quo male vivimus; donec ad perfectum sanetur, et in bonum 194 commutetur omne quod vivimus (Aug. ibid., c. 28) .
 
 ### CXLIII. De bono creaturae.
 
 
-[0446C] {#pl.51.0446c}
+[446C] {#pl.51.446c}
 CXLIII. 195 De bono creaturae.
 Creaturae rationalis vel intellectualis bonum, quo beata sit, non est nisi Deus: quod ei non ex se ipsa est, quia ex nihilo creata est; sed ex illo a quo creata est. Hoc enim adepto fit beata, quo amisso misera (Aug. l. XII de Civ., c. 1) .
 
@@ -786,14 +785,14 @@ CXLIV. 196 De vitio naturae.
 ### CXLV. Quod non sit in Deo aut pigra vacatio, aut laboriosa industria.
 
 
-[0447A] {#pl.51.0447a}
+[447A] {#pl.51.447a}
 CXLV. 198 Quod non sit in Deo aut pigra vacatio, aut laboriosa industria.
 Non est fas credere aliter affici Deum cum vacat, aliter cum operatur, quia nec affici dicendus est, tamquam in ejus natura fiat aliquid quod ante non fuerit. Patitur quippe qui afficitur, et mutabile est omne quod patitur. Non ergo in Deo aut pigra vacatio, aut laboriosa cogitetur industria, quia novit et quiescens agere, et agens quiescere: et quod in operibus 199 ejus prius quidem est, aut posterius, non ad facientem, sed ad facta referendum est. Aeterna enim est et incommutabilis voluntas ejus, nec consilio alternante variatur; in qua simul est quidquid in rebus creandis vel ordinandis, aut praecessit, aut sequitur (Aug. ibid., c. 17) .
 
 ### CLVI. Quod Deus tantum est creator.
 
 
-[0447B] {#pl.51.0447b}
+[447B] {#pl.51.447b}
 CLVI. 200 Quod Deus tantum est creator.
 Nullius, quamvis minimae naturae, nisi Deum creatorem credi aut dici licet 201 ab aliquo. Quia etiamsi angeli jussi vel permissi adhibent operationem suam rebus quae gignuntur in mundo; tam non sunt creatores animalium quam nec agricolae frugum atque arborum (Aug. ibid., c. 24) .
 
@@ -804,14 +803,14 @@ De prima corporis morte dici potest, quod bonis bona sit, malis mala. Secunda ve
 ### CXLVIII. De morte piorum.
 
 
-[0447C] {#pl.51.0447c}
+[447C] {#pl.51.447c}
 CXLVIII. De morte piorum.
 Mors etiam piorum poena peccati est. Sed ideo bona ipsis dicitur, quia illa bene utuntur, 564 quibus finis est ad mala temporalia, et transitus ad vitam aeternam. Sicut enim injustitia male utitur non tantum malis, verum etiam bonis; ita 203 etiam justitia bene utitur, non tantum bonis, verum etiam malis (Aug. ibid., c. 5) .
 
 ### CXLIX. De martyribus non baptizatis.
 
 
-[0448A] {#pl.51.0448a}
+[448A] {#pl.51.448a}
 CXLIX. De martyribus non baptizatis.
 Qui 204 etiam non percepto regenerationis lavacro pro Christi confessione moriuntur, tantum eis valet ad abolenda peccata, quantum si abluerentur fonte baptismatis (Aug. ibid., c. 7) .
 
@@ -822,7 +821,7 @@ Cum homo secundum se vivit, non secundum Deum, similis est diabolo, quia nec ang
 ### CLI. De diversitate humanae affectionis.
 
 
-[0448B] {#pl.51.0448b}
+[448B] {#pl.51.448b}
 CLI. 207 De diversitate humanae affectionis.
 Diversitas humanae affectionis, ex diversitate est voluntatis: quae si prava est, perversis erit 208 moribus inquieta; si autem recta, non solum non culpabilis affectio hominis, sed etiam laudabilis erit (Aug. ibid., c. 6) .
 
@@ -837,14 +836,14 @@ Bonum est sursum habere cor, non tamen ad seipsum, quod est superbiae; sed ad De
 ### CLIV. De vita beata.
 
 
-[0448C] {#pl.51.0448c}
+[448C] {#pl.51.448c}
 CLIV. De vita beata.
 565 Beata vita si non amatur, non habetur. Porro si amatur, 213 et habetur; caeteris omnibus rebus necesse est ut excellentius diligatur: quoniam 214 propter hanc amandum est, quidquid aliud est amandum. Quia vero beatus esse non potest, nisi qui eam, 215 ut dignum est, amat: consequens est ut eam aeternam velit; quae tunc vere beata erit, quando terminum non habebit (Aug. ibid., c. 25) .
 
 ### CLV. Quod nemo fiat bonus, nisi ex malo.
 
 
-[0449A] {#pl.51.0449a}
+[449A] {#pl.51.449a}
 CLV. 216 Quod nemo fiat bonus, nisi ex malo.
 Non omnes quidem mali in hoc proficiunt, ut sint boni; nemo tamen est, nisi ex malo, bonus (Aug. l. XV de Civ. Dei, c. 1) .
 
@@ -856,7 +855,7 @@ Cives terrenae civitatis parit peccato vitiata natura, qui sunt vasa irae. Cives
 CLVII. 218 De ira Dei.
 
 
-[0449B] {#pl.51.0449b}
+[449B] {#pl.51.449b}
 Ira Dei non perturbatio est ejus, sed judicium quo irrogatur poena peccato. Cogitatio vero ipsius et recogitatio mutandarum rerum est incommutabilis ratio. Neque enim sicut hominem, ita Deum cujusquam facti sui poenitet (I Reg. XV, 29) , cujus de omnibus omnino rebus tam fixa sententia quam 219 certa est praescientia (Aug. ibid., c. 25) .
 
 ### CLVIII. De persequentibus Ecclesiam.
@@ -866,7 +865,7 @@ Inimici Ecclesiae quolibet errore caecentur, vel malitia depraventur; si accipia
 ### CLIX. De fine boni et mali
 
 
-[0449C] {#pl.51.0449c}
+[449C] {#pl.51.449c}
 CLIX. De fine boni et mali
 Finis boni est, non quo consumatur ut non sit, sed quo perficiatur ut plenum sit. Et finis mali est, non quo esse desinat, sed quo usque nocendo perducat. Unde unum est summum bonum, aliud autem summum malum; illud propter quod appetenda sunt bona caetera, ipsum autem propter se ipsum; hoc, propter quod declinanda sunt mala caetera, ipsum autem 221 propter se ipsum (Aug. l. XVI de Civit. Dei, c. 11) .
 
@@ -877,7 +876,7 @@ CLX. 222 De natura.
 ### CLXI. De animi aequitate.
 
 
-[0450A] {#pl.51.0450a}
+[450A] {#pl.51.450a}
 CLXI. De animi aequitate.
 Melior est animi aequitas quam corporis sanitas; et convenientius 223 injustus dolet in supplicio, quam laetatus est in delicto (Aug. ibid.) .
 
@@ -892,14 +891,14 @@ Pax domestica est ordinata cohabitantium imperandi obediendique concordia. Imper
 ### CLXIV. De conditione servitutis.
 
 
-[0450B] {#pl.51.0450b}
+[450B] {#pl.51.450b}
 CLXIV. De 226 conditione servitutis.
 Nomen et conditionem servitutis culpa genuit, non natura; et prima hujus subjectionis causa peccatum est; quia sicut scriptum est: Omnis qui facit peccatum, servus est peccati. Unde melior ejus status qui famulatur homini, quam qui suae servit cupiditati (Aug. ibid., c. 15) .
 
 ### CLXV. De praelatis.
 
 
-[0450C] {#pl.51.0450c}
+[450C] {#pl.51.450c}
 CLXV. 227 De praelatis.
 Veri patresfamilias subditis suis, tamquam filiis, ad colendum et promerendum Deum consulunt, desiderantes venire ad coelestem domum, ubi imperandi necessarium non sit officium: quo donec veniatur, magis debent patres 228 quod dominantur, quam servi tolerare quod serviunt (Aug. ibid., c. 16) .
 
@@ -910,7 +909,7 @@ Locus superior, sine quo regi populus non 567 potest, etiamsi ita sit tenendus a
 ### CLXVII. De vita animae.
 
 
-[0451A] {#pl.51.0451a}
+[451A] {#pl.51.451a}
 CLXVII. De vita animae.
 Sicut non est a carne, sed supra carnem, quod eam facit vivere; sic non est ab anima, sed supra animam, quod eam facit beate vivere; quia ut vita carnis anima est, ita beata vita hominis Deus est (Aug. ibid., c. 25) .
 
@@ -925,7 +924,7 @@ Quamdiu vitiis repugnatur, plena pax non est, quia et illa quae resistunt, peric
 ### CLXX. De prima et secunda morte.
 
 
-[0451B] {#pl.51.0451b}
+[451B] {#pl.51.451b}
 CLXX. De prima et secunda morte.
 Prima mors animam nolentem 234 pellit e corpore, secunda animam nolentem tenet in corpore. Ab utraque morte communiter id habetur, ut quod non vult anima, de suo corpore patiatur (Aug. l. XXI de Civit. Dei, c. 3) .
 
@@ -937,7 +936,7 @@ CLXXI. 235 De causis incognitis operum Dei.
 CLXXII. 237 De falsa fiducia.
 
 
-[0451C] {#pl.51.0451c}
+[451C] {#pl.51.451c}
 Frustra sibi homo post hoc corpus promittit, quod in hoc corpore comparare neglexit (Aug. Enchir., c. 110) .
 
 ### CLXXIII Alias CLXXII. Quod nihil prosit homini si invitus bene faciat.
@@ -948,7 +947,7 @@ Nemo 238 invitus 239 bene facit, etiamsi bonum est 568 quod facit, quia nihil pr
 CLXXIV [ alias CLXXIII]. 240 De obedientia.
 
 
-[0452A] {#pl.51.0452a}
+[452A] {#pl.51.452a}
 Sicut in potestatibus societatis humanae major potestas minori ad obediendum praeponitur; ita Deus omnibus (Aug. l. III Confess. c. 28) .
 
 ### CLXXV Alias CLXXIV. De vera dilectione.
@@ -962,7 +961,7 @@ Manifestum est, quoniam bona sunt quae corrumpuntur: quae neque, si summa 243 bo
 ### CLXXVII Alias CLXXVI. Quod Deus omnes creaturas bonas fecerit.
 
 
-[0452B] {#pl.51.0452b}
+[452B] {#pl.51.452b}
 CLXXVII [ Alias CLXXVI]. 244 Quod Deus omnes creaturas bonas fecerit.
 Cum Deus incommutabiliter bonus, omnes creaturas fecerit bonas, nec ulla omnino nisi ab ipso sit creata natura; 245 nulla est substantia mali: quia quod auctorem Deum non habet, non est. 246 Itaque vitium corruptionis nihil est aliud quam inordinatae vel desiderium vel actio voluntatis (Aug. ibid.) .
 
@@ -973,7 +972,7 @@ Sicut palato non sano poena est cibus qui sano suavis est, et oculis aegris odio
 ### CLXXIX Alias CLXXVIII. De aegritudine animi.
 
 
-[0452C] {#pl.51.0452c}
+[452C] {#pl.51.452c}
 CLXXIX [ Alias CLXXVIII]. De aegritudine animi.
 Aegritudo animi rationalis est, cum bonis inferioribus delectatus, superiora ex parte appetit, et ex parte non appetit. Ideoque in duas dividitur voluntates; 249 cumque una est, tota non est: et hoc adest uni, quod deest alteri (Aug. l. VIII Confess., c. 9) .
 
@@ -981,7 +980,7 @@ Aegritudo animi rationalis est, cum bonis inferioribus delectatus, superiora ex 
 CLXXX [ Alias CLXXIX]. De homine 250 benigno.
 
 
-[0453A] {#pl.51.0453a}
+[453A] {#pl.51.453a}
 569 Homini benigno parum esse debet inimicitias aliorum non excitare vel augere male loquendo; nisi eas etiam exstinguere bene loquendo 251 studuerit (Aug. l. IX Confess., c. 9; Coelestin. I epist. 1) .
 
 ### CLXXXI Alias CLXXX. De veritate odiosa.
@@ -995,7 +994,7 @@ Nemo quod tolerat amat, etiamsi tolerare amat; quia aliud est fortis patientia, 
 ### CLXXXIII Alias CLXXXII. De egestate humanae intelligentiae.
 
 
-[0453B] {#pl.51.0453b}
+[453B] {#pl.51.453b}
 CLXXXIII [ Alias CLXXXII]. 254 De egestate humanae intelligentiae.
 Ideo plerumque in sermone copiosa est egestas humanae intelligentia, quia plus loquitur inquisitio quam inventio; et longior est petitio quam impetratio (Aug. l. XII Confess., c. 1) .
 
@@ -1010,7 +1009,7 @@ Non est desperandum de malis, sed pro ipsis, ut boni fiant, studiosius est suppl
 ### CLXXXVI Alias CLXXXV. Qualiter pax a Deo quaeratur.
 
 
-[0453C] {#pl.51.0453c}
+[453C] {#pl.51.453c}
 CLXXXVI [ Alias CLXXXV]. 256 Qualiter pax a Deo quaeratur.
 Quaerens a Deo pacem, 257 sit sibi ipse pacatus; ne aliud in professione oris, aliud sit in cordis arcano. Nihil enim prodest hoc esse in corde quod verum est, si hoc dicitur voce quod falsum est; quia veritas et credenda est, et loquenda (Aug. ibid., n. 16) .
 
@@ -1021,7 +1020,7 @@ Non conqueratur homo, quando in his 570 quae juste habet, patitur aliquas advers
 ### CLXXXVIII Alias CLXXVII. Ut peccator sibi displiceat.
 
 
-[0454A] {#pl.51.0454a}
+[454A] {#pl.51.454a}
 CLXXXVIII [ Alias CLXXVII]. 260 Ut peccator sibi displiceat.
 Bene currit ad remissionem peccatorum, qui displicet sibi. Apud judicem enim justum et misericordem, qui se accusat, excusat (Aug. enar. in ps. XLI, n. 12) .
 
@@ -1032,7 +1031,7 @@ In tranquillitate pacis comprehendenda est doctrina sapientiae, quae inter tribu
 ### CXC Alias CLXXXIX. De altari Dei duplici.
 
 
-[0454B] {#pl.51.0454b}
+[454B] {#pl.51.454b}
 CXC [ Alias CLXXXIX]. De altari Dei 262 duplici.
 Ad altare Dei invisibile, quo non accedit injustus, ille pervenit qui ad hoc praesens justificatus accedit. Inveniet enim illic vitam suam qui hic discreverit causam suam (Aug. enar. in ps. XLII, n. 5) .
 
@@ -1047,7 +1046,7 @@ Nullae poenae graviores sunt quam malae conscientiae: in qua 265 cum Deus non ha
 ### CXCIII Alias CXCII. De vera peccatorum remissione.
 
 
-[0454C] {#pl.51.0454c}
+[454C] {#pl.51.454c}
 CXCIII [ Alias CXCII]. 266 De vera peccatorum remissione.
 267 Quod gravius peccatum aegri, quam medici interfectio? Sed cum in baptismo hoc dimittitur, quid non dimittitur (Aug. ibid., n. 4) ?
 
@@ -1058,7 +1057,7 @@ Auditor 269 verbi similis debet esse animalibus, quae ob hoc quia ruminant, mund
 ### CXCV Alias CXCIV. De imperio animae.
 
 
-[0455A] {#pl.51.0455a}
+[455A] {#pl.51.455a}
 CXCV [ Alias CXCIV]. 271 De imperio animae.
 571 Rationalis anima domina est corporis sui; quae inferiori non bene imperabit, nisi superiori se Deo tota charitatis subjectione 272 servierit (Aug. ibid., n. 10) .
 
@@ -1073,7 +1072,7 @@ Gaudendum est bonis Ecclesiae filiis, quod in discretione eorum non fallitur div
 ### CXCVIII Alias CXCVII. De terreno amore.
 
 
-[0455B] {#pl.51.0455b}
+[455B] {#pl.51.455b}
 CXCVIII [ Alias CXCVII]. 275 De terreno amore.
 Dominus est rerum quas habet, qui nulla cupiditate 276 irretitur. Nam qui terrenorum amore obstringitur, non possidet, sed possidetur (Aug. enar. in ps. XLVIII, ser. 1, n. 2) .
 
@@ -1088,7 +1087,7 @@ Numquam debet secura esse felicitas; quia periculosiora sunt animo secunda, quam
 ### CCI Alias CC. De remediis poenitentiae.
 
 
-[0455C] {#pl.51.0455c}
+[455C] {#pl.51.455c}
 CCI [ Alias CC]. De remediis poenitentiae.
 Prima salus est, declinare 280 peccatum; secunda est, non desperare de venia. Nam ipse se in aeternum perimit, qui apud misericordem judicem ad poenitentiae remedia non recurrit (Aug. ibid., n. 5) .
 
@@ -1100,7 +1099,7 @@ Boni latent, quia bonum ipsorum in occulto est; 282 nec visibile enim est, nec c
 CCIII [ Alias CCII]. 284 De inimicis bonorum.
 
 
-[0456A] {#pl.51.0456a}
+[456A] {#pl.51.456a}
 572 Nullus bonorum inimicum habet, nisi malum: 285 qui ideo esse permittitur, ut aut corrigatur, aut per ipsum bonus exerceatur. Orandum est ergo pro inimicis, ut aut obtineatur eorum conversio, aut in nobis divinae bonitatis inveniatur imitatio (Aug. enar. in ps. LIV, n. 4, et Coelestin. I, ep. 1) .
 
 ### CCIV Alias CCIII. De vigore fidei Christianae.
@@ -1114,7 +1113,7 @@ Ad hoc 289 exagitantur homines tribulationibus, ut vasa electionis evacuentur ne
 ### CCVI Alias CCV. De bonis quae nemo amittit invitus.
 
 
-[0456B] {#pl.51.0456b}
+[456B] {#pl.51.456b}
 CCVI [ Alias CCV]. 290 De bonis quae nemo amittit invitus.
 Potest homo invitus amittere temporalia bona; numquam vero, nisi volens, 291 perdit aeterna (Aug. ibid., n. 19) .
 
@@ -1129,7 +1128,7 @@ Melior est tristitia iniqua patientis, quam laetitia iniqua facientis (Aug. enar
 ### CCIX Alias CCVIII. De peccatis praeteritis.
 
 
-[0456C] {#pl.51.0456c}
+[456C] {#pl.51.456c}
 CCIX [ Alias CCVIII]. 293 De peccatis praeteritis.
 Revocandus est animus 294 a recordandis cum quadam delectatione praeteritis, ne, subrepente concupiscentia, redeamus corde in Aegyptum (Aug. enar. in ps. LVII, n. 10) .
 
@@ -1144,7 +1143,7 @@ Peccata sive parva, sive magna, impunita esse 573 non possunt, quia aut homine p
 ### CCXII Alias CCXI. De praeventu misericordiae Dei.
 
 
-[0457A] {#pl.51.0457a}
+[457A] {#pl.51.457a}
 CCXII [ Alias CCXI]. 300 De praeventu misericordiae Dei.
 Nullus miser de quantacumque miseria liberatur, nisi qui Dei misericordia praevenitur (Aug. in ps. LVIII serm. 2, n. 11; can. 14 conc. Arausic. II) .
 
@@ -1155,7 +1154,7 @@ Fideliter supplicans Deo pro necessitatibus 302 hujus vitae, et misericorditer a
 ### CCXIV Alias CCXIII. De provectu bonorum per tentationes.
 
 
-[0457B] {#pl.51.0457b}
+[457B] {#pl.51.457b}
 CCXIV [ Alias CCXIII]. De provectu 305 bonorum per tentationes.
 Provectus fidelium sine tentatione non provenit; nec sibi quisquam innotescit, nisi probationis examine; nec coronabitur, 306 nisi qui vicerit; nec vincet, nisi qui certaverit. 307 Quis autem certat, nisi inimicum habens, et tentationi resistens (Aug. enar. in ps. LIX, n. 2) ?
 
@@ -1170,7 +1169,7 @@ Sic sunt qui colunt idola, quomodo qui in somnis vident vana. Si autem evigilet 
 ### CCXVII Alias CCXVI. De corporibus humanis.
 
 
-[0457C] {#pl.51.0457c}
+[457C] {#pl.51.457c}
 CCXVII [ Alias CCXVI]. 312 De corporibus humanis.
 Omnia corporis nostri, quae 313 discerpta, vel putrefacta, vel etiam concremata, in quasdam dissolvuntur favillas, Deo perire non possunt. In illa enim elementa mundi eunt, unde sumpta sunt illa manu quae tenet omnia (Aug. ibid., n. 6) .
 
@@ -1181,7 +1180,7 @@ Qui Deo sitiunt, tota sua debent sitire 574 substantia, id est, et anima et carn
 ### CCXIX Alias CCXVIII. De meditatione fidelium in otio et actione.
 
 
-[0458A] {#pl.51.0458a}
+[458A] {#pl.51.458a}
 CCXIX [ Alias CCXVIII]. 317 De meditatione fidelium in otio et actione.
 Qui otiosus et quietus non cogitat Deum, quomodo inter actus multos, et laboriosa negotia de illo poterit cogitare? Meditetur ergo quae Dei sunt fidelis, 318 cum vacat, et bene operandi substantiam quaerat, ne in actione deficiat (Aug. ibid., n. 15) .
 
@@ -1193,7 +1192,7 @@ Simulata innocentia, non est innocentia; simulata aequitas, non est aequitas; se
 CCXXI [ Alias CCXX]. 320 Poena animae justitiam deserentis.
 
 
-[0458B] {#pl.51.0458b}
+[458B] {#pl.51.458b}
 Anima recedens a luce justitiae, quanto magis quaerit 321 quod inveniat contra justitiam, tanto plus repellitur a lumine veritatis, et in tenebrosa demergitur (Aug. ibid.) .
 
 ### CCXXII Alias CCXXI. De duabus civitatibus.
@@ -1207,7 +1206,7 @@ Omne praeceptum Dei leve est amanti: nec ob aliud intelligitur dictum, Onus meum
 ### CCXXIV Alias CCXXIII. De charitate.
 
 
-[0458C] {#pl.51.0458c}
+[458C] {#pl.51.458c}
 CCXXIV [ Alias CCXXIII]. De charitate.
 Plenitudo legis charitas est: quia per charitatem lex impletur, non per timorem (Rom. XIII, 10) . In tantum enim fiunt mandata justitiae, in quantum adjuvat spiritus gratiae (Aug. ibid., n. 24) .
 
@@ -1218,7 +1217,7 @@ Non sunt bona opera, nisi quae per fidem et dilectionem fiunt, quia alterum sine
 ### CCXXVI Alias CCXXV. De lapsu Adam, et conversione fidelium.
 
 
-[0459A] {#pl.51.0459a}
+[459A] {#pl.51.459a}
 CCXXVI [ Alias CCXXV]. 324 De lapsu Adam, et conversione fidelium.
 Ab eo quod formavit Deus mutatus est Adam, sed in pejus, per iniquitatem suam: ab eo quod operata est iniquitas, mutantur fideles, sed in melius, per gratiam Dei. Illa ergo mutatio fuit praevaricatoris primi, haec mutatio dexterae est Excelsi (Aug. in ps. LXVIII serm. l, n. 2; et can. 15 conc. Araus. II) .
 
@@ -1229,7 +1228,7 @@ In praesenti vita et deliciae temporales dulces sunt, et tribulationes temporale
 ### CCXXVIII Alias CCXXVII. De Trinitate.
 
 
-[0459B] {#pl.51.0459b}
+[459B] {#pl.51.459b}
 CCXXVIII [ Alias CCXXVII]. 325 De Trinitate.
 In Trinitate divina tanta est substantiae 326 unitas, ut aequalitatem teneat, pluralitatem non recipiat (Aug. ibid., n. 5) .
 
@@ -1240,7 +1239,7 @@ Omnia per Verbum facta sunt, et sine ipso factum est nihil (Joan. I, 3) . Cum 32
 ### CCXXX Alias CCXXIX. Quid sublatum sit diabolo.
 
 
-[0459C] {#pl.51.0459c}
+[459C] {#pl.51.459c}
 CCXXX [ Alias CCXXIX]. 329 Quid sublatum sit diabolo.
 Sublatum est diabolo iniquitate sua 330 vincto, non quod habebat proprium, sed quod rapuerat alienum. Auferendo enim Christus quae de magna ejus domo perierant, non furtum fecit, sed furtum recepit (Aug. ibid., n. 9) .
 
@@ -1251,7 +1250,7 @@ Tunc hominem concludit 331 profunditas iniquitatis, quando non solum immersus pe
 ### CCXXXII Alias CCXXXI. Quod Deus misericors sit in tribulationibus.
 
 
-[0460A] {#pl.51.0460a}
+[460A] {#pl.51.460a}
 CCXXXII [ Alias CCXXXI]. 332 Quod Deus misericors sit in tribulationibus.
 Cum Deus permittit aut facit ut aliqua 576 tribulatione vexemur, etiam tunc misericors est: quia excitans fidem, et differens opem, non auxilium negat, sed 333 desiderium movet (Aug. ibid.) .
 
@@ -1263,7 +1262,7 @@ Divites Christiani, si veri Christiani sunt, prorsus pauperes sunt; et in compar
 CCXXXIV [ Alias CCXXXIII]. De fide Abrahae.
 
 
-[0460B] {#pl.51.0460b}
+[460B] {#pl.51.460b}
 Fides Abrahae, semen est Abrahae. Proinde qui pertinent ad credulitatis similitudinem, ipsi pertinent ad haeredum promissionem (Aug. ibid., n. 21) .
 
 ### CCXXXV Alias CCXXXIV. De perseverantia in bono.
@@ -1278,7 +1277,7 @@ Nullus 338 in Deo locus est, nec est quo fugiatur ab ipso, nisi ad ipsum. Qui vu
 CCXXXVII [ Alias CCXXXVI]. 339 De duabus vitis.
 
 
-[0460C] {#pl.51.0460c}
+[460C] {#pl.51.460c}
 Duae vitae sunt, una est corporis, altera animae. Sicut vita corporis anima, sic vita animae Deus: et quomodo si anima deserat, moritur corpus; sic anima moritur, 340 si deserat Deus (Aug. in ps. LXX, serm. 2 n. 3) .
 
 ### CCXXXVIII Alias CCXXXVII. A quo bene sit homini.
@@ -1289,7 +1288,7 @@ A quo habet homo ut sit, 342 apud illum habet ut ei bene sit (Aug. ibid., n. 6) 
 CCXXXIX [ Alias CCXXXVIII]. De obedientia.
 
 
-[0461A] {#pl.51.0461a}
+[461A] {#pl.51.461a}
 Perfecte Deus evidenterque monstravit quantum sit bonum obedientia, cum hominem in paradiso positum 343 ab ea re prohibuit, quae non erat mala. Sola 344 ibi obedientia potuit tenere palmam, sola inobedientia 345 incidit in poenam (Aug. ibid., n. 7) .
 
 ### CCXL Alias CCXXXIX. De eruditione bonorum per malos.
@@ -1303,7 +1302,7 @@ Apud misericordiam Dei plurimum valet confessio poenitentis, quem facit peccator
 ### CCXLII Alias CCXLI. Quod non sit gloriandum de scientia.
 
 
-[0461B] {#pl.51.0461b}
+[461B] {#pl.51.461b}
 CCXLII [ Alias CCXLI]. 347 Quod non sit gloriandum de scientia.
 Humilium virtus est de scientia non gloriari: quia communis est omnibus; sicut 348 usus lucis, ita participatio veritatis (Aug. enar. in ps. LXXV, n. 17) .
 
@@ -1318,7 +1317,7 @@ Quantum ad opera attinet quae forinsecus aguntur, et qui timet poenam et qui ama
 ### CCXLV Alias CCXLIV. Quid colatur.
 
 
-[0461C] {#pl.51.0461c}
+[461C] {#pl.51.461c}
 CCXLV [ Alias CCXLIV]. 351 Quid colatur.
 Hoc ab homine colitur, quod diligit. Unde quia Deus omnibus rebus major et melior invenitur, plus omnibus diligendus est, ut colatur (Aug. ibid., n. 20) .
 
@@ -1330,7 +1329,7 @@ Rectum cor cum Deo est, quando propter Deum quaeritur Deus (Aug. ibid., n. 21) .
 CCXLVII [ Alias CCXLVI]. 353 De benevolentia justi erga impios.
 
 
-[0462A] {#pl.51.0462a}
+[462A] {#pl.51.462a}
 De benevolentia est, non de malitia, cum laetatur justus in impios processisse vindictam, quia non peccatoris exitium placet, quem voluit corrigi; sed justitia Dei, qua scit multos posse converti (Aug. enar. in ps. LXXVIII, n. 14) .
 
 ### CCXLVIII Alias CCXLVII. De simulatione pacis cum inimico.
@@ -1344,7 +1343,7 @@ Ad omne opus bonum amor ducit, et timor Dei; ad omne peccatum amor ducit, et tim
 ### CCL Alias CCXLIX. Quem non frangat infelicitas.
 
 
-[0462B] {#pl.51.0462b}
+[462B] {#pl.51.462b}
 CCL [ Alias CCXLIX]. 356 Quem non frangat infelicitas.
 Nulla infelicitas frangit, quem felicitas nulla corrumpit (Aug. enar. in ps. LXXXIII, n. 3) .
 
@@ -1360,7 +1359,7 @@ Ascensionum ad Deum gradus sunt, pietatis affectus. Iter tuum voluntas tua est; 
 CCLIII [ Alias CCLII]. De petitionibus contrariis Deo.
 
 
-[0462C] {#pl.51.0462c}
+[462C] {#pl.51.462c}
 Deus, cum aliquid 362 male poscitur, dando irascitur, non dando miseretur (Aug. ibid., n. 8 et 9) .
 
 ### CCLIV Alias CCLIII. De mendacio.
@@ -1374,7 +1373,7 @@ Quamvis omnis qui mentitur, velit celare quod verum est, non tamen omnis qui vul
 ### CCLVI Alias CCLV. De primo et secundo homine.
 
 
-[0463A] {#pl.51.0463a}
+[463A] {#pl.51.463a}
 CCLVI [ Alias CCLV]. 365 De primo et secundo homine.
 In primo homine patuit, 366 quid hominis arbitrium valeret ad mortem: in secundo autem, quid Dei adjutorium valeret ad vitam. Primus enim homo, non nisi homo: secundus vero homo, Deus et homo. Peccatum 579 ergo factum est, relicto Deo; justitia non fit sine Deo (Aug. ep. ad Dardanum, c. 9, n. 30) .
 
@@ -1385,7 +1384,7 @@ Legis littera quae docet non esse peccandum, si Spiritus vivificator desit, occi
 ### CCLVIII Alias CCLVII. De mandato Dei et timore.
 
 
-[0463B] {#pl.51.0463b}
+[463B] {#pl.51.463b}
 CCLVIII [ Alias CCLVII]. De mandato Dei et timore.
 Mandatum Dei si timore fit poenae, non amore justitiae, serviliter fit, non liberaliter; et ideo nec fit. Non enim bonus fructus est qui non 369 de charitatis radice procedit (Aug. ibid., c. 14) .
 
@@ -1396,14 +1395,14 @@ Lex Dei secundum naturam est, et cum homines quae legis sunt faciunt, 371 natura
 ### CCLX Alias CCLIX. De gloria non habenda nisi in Deo.
 
 
-[0463C] {#pl.51.0463c}
+[463C] {#pl.51.463c}
 CCLX [ Alias CCLIX]. 374 De gloria non habenda nisi in Deo.
 Nemo 375 ex eo quod videtur habere glorietur, tamquam non acceperit; aut ideo se putet accepisse, quia littera extrinsecus vel ut legeretur apparuit, vel ut audiretur insonuit. Nam si per legem justitia, ergo Christus gratis mortuus est (I Cor. IV, 7; Gal. II, 21) . Porro autem si non gratis mortuus est; Ascendens in altum 376 captivam duxit captivitatem, dedit dona hominibus (Ps. LXVII, 19) . Inde habet, quicumque habet. Quisquis autem inde habere se negat, aut non habet, aut id quod habet auferetur ab eo (Aug. ibid., c. 29; can. 16 conc. Araus. II) .
 
 ### CCLXI Alias CCLX. Quid per inobedientiam perdidit homo.
 
 
-[0464A] {#pl.51.0464a}
+[464A] {#pl.51.464a}
 CCLXI [ Alias CCLX]. 377 Quid per inobedientiam perdidit homo.
 Homo factus erat immortalis, Deus esse voluit: non perdidit quod homo erat, 378 sed perdidit quod immortalis erat; et 379 de inobedientiae superbia contracta est poena naturae.
 
@@ -1415,7 +1414,7 @@ Laus fidei est non visa credere: praemium 580 erit, creditorum adeptione gaudere
 CCLXIII [ Alias CCLXII]. 381 Cur Sapientia Dei per carnem ad homines venerit.
 
 
-[0464B] {#pl.51.0464b}
+[464B] {#pl.51.464b}
 Sicut lac non transit nisi per carnem, ut parvulum pascat qui panem edere non potest; sic nisi Sapientia Dei, quae panis est angelorum, ad homines dignaretur venire per carnem, nemo ad Verbi contemplandam divinitatem posset accedere. Quia ergo lux a tenebris non poterat comprehendi, ipsa lux mortalitatem subiit tenebrarum, et per similitudinem carnis peccati, participationem dedit luminis veri (Aug. in ps. XXXIII serm. 1, n. 6)
 
 ### CCLXIV Alias CCLXIII. De bona fama.
@@ -1426,7 +1425,7 @@ Odor bonus fama bona est, 383 quam quisquis bonae vitae operibus habuerit, dum C
 CCLXV [ Alias CCLXIV]. 384 Quid recte diligatur.
 
 
-[0464C] {#pl.51.0464c}
+[464C] {#pl.51.464c}
 Non est in carendo difficultas, nisi cum est in habendo cupiditas: et ideo id solum recte diligitur, quod numquam bene amittitur (Aug. ibid. c. 18) .
 
 ### CCLXVI Alias CCLXV. De insipienti eloquentia.
@@ -1437,7 +1436,7 @@ Qui affluit 386 insipienti eloquentia, tanto magis cavendus est, quanto magis ab
 CCLXVII [ Alias CCLXVI]. 387 De indole bonorum ingeniorum.
 
 
-[0465A] {#pl.51.0465a}
+[465A] {#pl.51.465a}
 Bonorum ingeniorum clara est indoles, in verbis disserentium verum amare, non verba. Quid enim prodest clavis aurea, si aperire quod volumus non potest? aut quid obest lignea, 388 si hoc potest? quando nihil quaerimus, nisi patere quod clausum est (Aug. ibid., c. 11) .
 
 ### CCLXVIII Alias CCLXVII. De diligendo et non diligendo peccatore.
@@ -1447,7 +1446,7 @@ Omnis peccator, in quantum peccator est, non est diligendus; et omnis homo, in q
 ### CCLXIX Alias CCLXVIII. Quod prima ad Deum via sit Christus.
 
 
-[0465B] {#pl.51.0465b}
+[465B] {#pl.51.465b}
 CCLXIX [ Alias CCLXVIII]. 390 Quod prima ad Deum via sit Christus.
 581 Dominus ait, Ego sum via, veritas, et vita. Hoc est, per me venitur, ad me pervenitur, in me manetur. Cum enim ad ipsum pervenitur, etiam ad Patrem pervenitur, quia per aequalem ille, cui aequalis est, cognoscitur; vinciente atque 391 agglutinante nos Spiritu sancto, ut in summo atque incommutabili bono sine fine maneamus (Aug. ibid., c. 34) .
 
@@ -1458,14 +1457,14 @@ Multos invenimus qui fallere velint, qui autem falli, neminem. Cum vero hoc aliu
 ### CCLXXI Alias CCLXX. De dilectione bonorum aeternorum, aut temporalium.
 
 
-[0465C] {#pl.51.0465c}
+[465C] {#pl.51.465c}
 CCLXXI [ Alias CCLXX]. 393 De dilectione bonorum aeternorum, aut temporalium.
 Inter temporalia atque aeterna hoc interest, quod temporale 394 aliquid plus diligitur antequam habeatur, vilescit autem cum advenerit; non enim satiat animam, nisi incorruptibilis gaudii vera et certa aeternitas: aeternum vero ardentius diligitur adeptum, quam desideratum. Nemo enim plus de illo aestimat quam 395 se habet, ut fiat vilius, quia speratum est amplius: sed tanta est ibi excellentia, ut multo plus 396 adeptura sit charitas, quam vel fides credidit, vel spes desideravit (Aug. ibid., c. 38) .
 
 ### CCLXXII Alias CCLXXI. De fame et fastidio spiritali.
 
 
-[0466A] {#pl.51.0466a}
+[466A] {#pl.51.466a}
 CCLXXII [ Alias CCLXXI]. De fame et 397 fastidio spiritali.
 Qui in Scripturis sanctis non inveniunt 398 veritatem quam quaerunt, fame laborant: qui autem non quaerunt quod in promptu habent, fastidii languore marcescunt; et par utrorumque periculum est, dum sapientiae cibum et illis obcaecatio, et his inedia subtrahit (Aug. lib. II de Doct. Christ. c. 6) .
 
@@ -1476,21 +1475,21 @@ Non sunt condignae passiones hujus temporis, 400 ad futuram gloriam, quae revela
 ### CCLXXIV Alias CCLXXIII. De charitate.
 
 
-[0466B] {#pl.51.0466b}
+[466B] {#pl.51.466b}
 CCLXXIV [ Alias CCLXXIII]. De charitate.
 Cum in duobus praeceptis charitatis tota Lex pendeat et Prophetae, quanto 405 magis est Evangelium, quo Lex non solvitur, sed adimpletur, et de quo Dominus dicit, Mandatum novum do vobis, 406 ut vos invicem diligatis (Joan. XIII, 34) ? Charitas enim innovat homines; et sicut malignitas veteres, ita dilectio novos facit.
 
 ### CCLXXV Alias CCLXXIV. De flagellis Dei.
 
 
-[0466C] {#pl.51.0466c}
+[466C] {#pl.51.466c}
 CCLXXV [ Alias CCLXXIV]. 407 De flagellis Dei.
 Quando corripit Deus genus humanum, et flagellis piae castigationis exagitat, exercet ante judicium disciplinam, et plerumque 408 diligit quem flagellat (Prov. III, 12) , nolens invenire quem damnet. Flagellat autem simul et justos et injustos, quia nemo est qui possit gloriari castum se habere cor, aut mundum se esse a peccato (Prov. XX, 9) . Ita 409 de gratia misericordiae ejus veniunt etiam coronae justorum.
 
 ### CCLXXVI Alias CCLXXV. De passionibus fidelium.
 
 
-[0467A] {#pl.51.0467a}
+[467A] {#pl.51.467a}
 CCLXXVI [ Alias CCLXXV]. 410 De passionibus fidelium.
 Labor piorum exercitatio est, non damnatio. Nec enim conturbari debemus, cum aliquis sanctus gravia et indigna perpetitur, si obliti non sumus quae pertulerit Justus justorum, Sanctusque sanctorum; cujus passio omnes superat passiones: quia cum auctore universitatis nulla cujusquam est comparatio creaturae.
 
@@ -1501,18 +1500,18 @@ Miseria generis humani, cujus nullum hominum ab exortu usque ad obitum videmus a
 ### CCLXXVIII Alias CCLXXVII. De providentia Dei operantis.
 
 
-[0467B] {#pl.51.0467b}
+[467B] {#pl.51.467b}
 CCLXXVIII [ Alias CCLXXVII]. 413 De providentia Dei operantis.
 Creatoris 414 omnitenentis omnipotentia causa est subsistendi omni creaturae: quae virtus, si ab eis quae condidit regendis aliquando cessaret, simul omnium rerum species et natura concideret. Proinde quod Dominus ait, Pater meus usque nunc operatur, continuationem quamdam operis ejus, 415 qua simul omnia continet atque administrat, ostendit. In quo opere etiam sapientia ejus perseverat, de qua dicitur, Pertingit a fine usque in finem fortiter, et disponit omnia suaviter. 416 Idem etiam Apostolus sentit, cum Atheniensibus 417 Deum praedicans, ait, In quo vivimus, et movemur, et sumus. Qui si opus suum rebus creatis subtraheret, nec vivere, nec moveri, nec esse possemus. Et ideo sic Deus intelligendus est requievisse ab omnibus operibus suis, 418 ut jam nullam naturam conderet, non ut conditas continere, et gubernare cessaret (Aug. l. IV de Gen. ad litt., c. 12) .
 
 ### CCLXXIX Alias CCLXXVIII. De observatione sabbati.
 
 
-[0467C] {#pl.51.0467c}
+[467C] {#pl.51.467c}
 CCLXXIX [ Alias CCLXXVIII]. 419 De observatione sabbati.
 
 
-[0468A] {#pl.51.0468a}
+[468A] {#pl.51.468a}
 Observatione sabbati, quae vacatione unius diei figurabatur, ablata, perpetuum sabbatum observat qui spe futurae quietis sanctis est operibus intentus; nec 420 in ipsis bonis actibus suis quasi de propriis, 421 et de his quae non acceperit, gloriatur; illum in se operari cognoscens, qui simul operatur et quietus est (Aug. ibid., c. 13) .
 
 ### CCLXXX Alias CCLXXIX. De requie Dei.
@@ -1522,21 +1521,21 @@ Requies Dei recte intelligentibus ea est 422 qua nullius indiget bono. Et ideo 4
 ### CCLXXXI Alias CCLXXX. De initio temporum.
 
 
-[0468B] {#pl.51.0468b}
+[468B] {#pl.51.468b}
 CCLXXXI [ Alias CCLXXX]. 426 De initio temporum.
 584 427 Factae creaturae motibus coeperunt currere tempora. Unde ante creaturam frustra tempora requiruntur, quasi possint inveniri ante tempora tempora. Motus enim si nullus esset vel spiritalis vel corporalis creaturae, quo per praesens praeteritis futura succederent, 428 tempus nullum omnino esset. Moveri autem creatura non utique posset, si non esset. Potius ergo tempus a creatura, quam creatura coepit a tempore. Utrumque autem ex Deo. Ex ipso enim (Rom. XI, 36) , et per ipsum, et in ipso sunt omnia (Aug. l. V de Gen. ad litt., c. 5) .
 
 ### CCLXXXII Alias CCLXXXI. Quod abjectissima etiam divina Providentia regit.
 
 
-[0468C] {#pl.51.0468c}
+[468C] {#pl.51.468c}
 CCLXXXII [ Alias CCLXXXI]. 429 Quod abjectissima etiam divina Providentia regit.
 Cum Salvator dicit, unum passerem non cadere in terram sine voluntate Dei, et quod fenum agri, 430 post paululum mittendum in clibanum, ipse tamen formet, ac vestiat (Matth. X, 29; VI, 30) , 431 nonne confirmat, non solum 432 totam istam mundi partem rebus mortalibus et corruptibilibus deputatam; verum etiam vilissimas ejus abjectissimasque particulas divina Providentia regi; ne fortuitis perturbari motibus ea quorum causas comprehendere non possumus, aestimemus (Aug. ibid., c. 21 et 22) ?
 
 ### CCLXXXIII Alias CCLXXXII. Animam rationalem in spiritalia erigi debere.
 
 
-[0469A] {#pl.51.0469a}
+[469A] {#pl.51.469a}
 CCLXXXIII [ Alias CCLXXXII]. 433 Animam rationalem in spiritalia erigi debere.
 Anima rationalis in ea debet erigi quae 434 in spiritalium natura maxime excellunt: ut quae sursum sunt 435 sapiat, non quae super terram (Aug. l. VI de Gen. ad litt., c. 22) .
 
@@ -1547,7 +1546,7 @@ Naturarum conditor Deus nihil in miraculis contra naturam facit, nec quod novum 
 ### CCLXXXV Alias CCLXXXIV. De incommutabili ratione operum Dei.
 
 
-[0469B] {#pl.51.0469b}
+[469B] {#pl.51.469b}
 CCLXXXV [ Alias CCLXXXIV]. De incommutabili ratione operum Dei.
 440 Omne corpus in omne corpus posse mutari 585 credibile est: quodlibet autem corpus in animam rationalem posse converti, credere absurdum est. Quoniam Deus sic est omnipotens, ut numquam suae rationis instituta convellat (Aug. lib. VII de Gen. ad lit. c. 12 et 20) .
 
@@ -1558,7 +1557,7 @@ Naturale nobis est velle vivere, male autem vivere jam non est naturae, sed perv
 ### CCLXXXVII Alias CCLXXXV. Qualiter homo praesentia Dei illuminetur.
 
 
-[0469C] {#pl.51.0469c}
+[469C] {#pl.51.469c}
 CCLXXXVII [ Alias CCLXXXV]. 442 Qualiter homo praesentia Dei illuminetur.
 Sicut aer ex praesente lumine non factus est lucidus, sed fit; quia si factus esset, non autem fieret, etiam absente lumine lucidus permaneret: sic homo, Deo praesente illuminatur, absente autem 443 continuo tenebratur: a quo non locorum intervallis, sed voluntatis aversione disceditur (Aug. lib. VIII de Gen. ad lit. c. 12) .
 
@@ -1566,7 +1565,7 @@ Sicut aer ex praesente lumine non factus est lucidus, sed fit; quia si factus es
 CCLXXXVIII [ Alias CCLXXXVI]. 444 Deo obediendum.
 
 
-[0470A] {#pl.51.0470a}
+[470A] {#pl.51.470a}
 Magna est utilitas hominis, jubenti Deo, etiam incognita jussionis ratione, servire. Jubendo enim Deus utile facit, quidquid jubere voluerit: de quo metuendum non est, ne non profutura praecipiat; nec fieri potest, ut voluntas propria non grandi ruinae pondere super hominem cadat, si eam voluntati superioris extollendo praeponat (Aug. ibid., c. 13) .
 
 ### CCLXXXIX Alias CCLXXXVII. De excellentia humanae naturae.
@@ -1576,21 +1575,21 @@ Quam excellens bonum sit natura humana, hoc maxime apparet, quod datum ipsi sit 
 ### CCXC Alias CCLXXXVIII. De potestate nocendi.
 
 
-[0470B] {#pl.51.0470b}
+[470B] {#pl.51.470b}
 CCXC [ Alias CCLXXXVIII]. 447 De potestate nocendi.
 586 Nocendi cupiditas potest esse a suo cuique animo prava. Non est autem potestas nisi a Deo, 448 et hoc abdita, altaque ejus justitia; quoniam non est iniquitas apud Deum (Aug. l. XI de Gen. ad litt. c. 4) .
 
 ### CCXCI Alias CCLXXXIX. Quantum et quale bonum sit Deus.
 
 
-[0470C] {#pl.51.0470c}
+[470C] {#pl.51.470c}
 CCXCI [ Alias CCLXXXIX]. 449 Quantum et quale bonum sit Deus.
 Quantum et quale bonum sit Deus, etiam ex hoc evidenter ostenditur, quod nulli ab eo recedenti bene est: quia et qui gaudent in mortiferis voluptatibus, sine doloris timore esse non possunt; et qui omnino malum desertionis suae majore superbiae stupore non sentiunt, aliis qui haec discernere noverunt, 450 quanta miseria premantur, apparet: ut si nolint recipere medicinam talia devitandi, valeant ad exemplum, 451 quo possunt talia devitari (Aug. lib. XI de Gen. ad litt. c. 5) .
 
 ### CCXCII Alias CCXC. Quod nulla creatura mala sit in natura.
 
 
-[0471A] {#pl.51.0471a}
+[471A] {#pl.51.471a}
 CCXCII [ Alias CCXC]. 452 Quod nulla creatura mala sit in natura.
 Sicut vera ratio docet meliorem esse creaturam, quam prorsus nihil delectat illicitum: ita eadem ratio docet etiam illam bonam esse quae in potestate habet illicitam delectationem ita cohibere, ut non solum de caeteris licitis recteque factis, verum etiam de ipsius pravae delectationis 453 cohibitione laetetur (Aug. ibid., c. 7) .
 
@@ -1601,14 +1600,14 @@ Magna opera Domini, exquisita in omnes voluntates ejus. Praevidet bonos futuros,
 ### CCXCIV Alias CCXCII. De superbia et invidentia.
 
 
-[0471B] {#pl.51.0471b}
+[471B] {#pl.51.471b}
 CCXCIV [ Alias CCXCII]. De superbia 456 et invidentia.
 Cum superbia sit amor excellentiae propriae, invidentia vero sit odium felicitatis alienae, quid unde nascatur in promptu est. Amando enim quisque excellentiam suam, vel paribus invidet, quod ei coaequentur; vel inferioribus, 587 ne sibi coaequentur; vel superioribus, quod eis non coaequetur. Superbiendo igitur quisque invidus, non invidendo superbus est (Aug. ibid., c. 14) .
 
 ### CCXCV Alias CCXCIII. Qualiter plenitudo divinitatis habitet in Christo corporaliter.
 
 
-[0471C] {#pl.51.0471c}
+[471C] {#pl.51.471c}
 CCXCV [ Alias CCXCIII]. 457 Qualiter plenitudo divinitatis habitet in Christo corporaliter.
 Plenitudo divinitatis in Christo dicta est corporaliter habitare, non quia divinitas corpus est, sed quia sacramenta veteris Testamenti appellantur 458 umbrae futuri, propter umbrarum comparationem corporaliter dicta est in Christo plenitudo divinitatis habitare, quod in illo impleantur omnia quae 459 in illis umbris figurata sunt, ac sic quodammodo umbrarum praecedentium ipse sit corpus, hoc est figurarum et significationum illarum 460 ipse sit veritas (Aug. lib. XII de Gen. ad litt. c. 7) .
 
@@ -1616,7 +1615,7 @@ Plenitudo divinitatis in Christo dicta est corporaliter habitare, non quia divin
 CCXCVI [ Alias CCXCIV]. 461 De vitiis expugnandis.
 
 
-[0472A] {#pl.51.0472a}
+[472A] {#pl.51.472a}
 Actio 462 in hac vita pia est Deum colere, et ejus gratia contra vitia interna pugnare, eisque usque ad illicita instigantibus 463 cogentibusve non cedere; et ubi ceditur, indulgentiam, atque ut non cedatur, adjutorium Dei, affectu religiosae pietatis exposcere. In paradiso autem, si nemo peccasset, non esset actio pietatis expugnare vitia: quia felicitatis esset permansio vitia non habere (Aug. l. I Op. Imp., n. 70) .
 
 ### CCXCVII Alias CCXCV. De fortitudine gentilium et Christianorum.
@@ -1626,7 +1625,7 @@ Fortitudinem gentilium mundana cupiditas, fortitudinem autem Christianorum Dei c
 ### CCXCVIII Alias CCXCVI. Quod nullum malum sit, nisi in aliquo bono.
 
 
-[0472B] {#pl.51.0472b}
+[472B] {#pl.51.472b}
 CCXCVIII [ Alias CCXCVI]. 464 Quod nullum malum sit, nisi in aliquo bono.
 Non potest esse ullum malum, nisi in aliquo bono: quia non potest esse nisi in aliqua natura: omnis autem natura, 465 in quantum natura est, bonum est (Aug. ibid., n. 114) .
 
@@ -1638,14 +1637,14 @@ Debetur merces bonis operibus, si fiant: sed gratia, quae non debetur, praecedit
 CCC [ Alias CCXCVIII]. De circumcisione et baptismo.
 
 
-[0472C] {#pl.51.0472c}
+[472C] {#pl.51.472c}
 Circumcisio carnis lege praecepta est; quia 588 non posset melius significari, per Christum regenerationis auctorem tolli originale peccatum. Cum praeputio quippe omnis homo nascitur, quemadmodum cum originali peccato. Et octavo die lex circumcidi carnem praecepit, quia Christus die Dominico resurrexit, qui post septimum sabbati octavus est. Et circumcisus praeputiatum gignit, trajiciens in illum, quo ipse jam caruit: sicut baptizatus in filium quem generat carne, reatum tamen trajicit originis, 467 a quo ipse jam liber est (Aug. l. II Op. Imp., n. 73) .
 
 ### CCCI Alias CCXCIX. De primo et secundo homine.
 CCCI [ Alias CCXCIX]. 468 De primo et secundo homine.
 
 
-[0473A] {#pl.51.0473a}
+[473A] {#pl.51.473a}
 Primus homo Adam sic olim defunctus est, ut tamen post illum secundus homo sit Christus, cum tot hominum millia inter illum et hunc orta sint: et ideo manifestum est, ad illum pertinere omnem qui ex illa successione 469 propaginis nascitur; sicut ad istum pertinet omnis qui 470 in illo gratiae largitate renascitur. Unde fit ut totum genus humanum quodammodo sint homines duo, primus et secundus (Aug. l. II Op. Imp., n. 163) .
 
 ### CCCII Alias CCC. De judiciis Dei.
@@ -1655,7 +1654,7 @@ Nullo modo judiciis hominum comparanda sunt judicia Dei: quem non dubitandum est
 ### CCCIII Alias CCCI. De nativitate justorum.
 
 
-[0473B] {#pl.51.0473b}
+[473B] {#pl.51.473b}
 CCCIII [ Alias CCCI]. 471 De nativitate justorum.
 Justus ex Deo, 472 non ex hominibus nascitur: quoniam renascendo, non nascendo fit justus. Unde etiam 473 regenerati filii Dei vocantur (Aug. ibid., n. 51) .
 
@@ -1667,14 +1666,14 @@ Natura humana etsi mala est, quia vitiata est; non tamen malum est, quia natura 
 CCCV [ Alias CCCIII]. De morte peccatorum.
 
 
-[0473C] {#pl.51.0473c}
+[473C] {#pl.51.473c}
 Justum Dei judicium est, ut peccato suo quisque pereat, cum peccatum Deus non faciat: sicut mortem non fecit, et tamen quem 589 morte dignum 475 censet, occidit. 476 Unde legitur, Deus mortem non fecit: et legitur, Mors et vita a Deo est. Quae duo inter se non esse contraria profecto videt quisquis ab operibus divinis judicia divina discernit: quia aliud est creando non instituisse mortalem, aliud judicando plectere peccatorem (Aug. l. IV Op. Imp., n. 32.)
 
 ### CCCVI Alias CCCIV. De poena peccati.
 CCCVI [ Alias CCCIV]. De poena peccati.
 
 
-[0474A] {#pl.51.0474a}
+[474A] {#pl.51.474a}
 Deus quidem mundum fecit, et corpora prorsus omnia. Sed ut corpus corruptibile aggravet animam, et caro concupiscat adversus spiritum (Sap. IX, 15) , non est praecedens natura hominis instituti, sed consequens 477 poena damnati (Aug. ibid., n. 67) .
 
 ### CCCVII Alias CCCV. De bona institutione hominis.
@@ -1688,7 +1687,7 @@ Sicut quidam parentes aggravant originale peccatum, ita quidam relevant: sed nul
 ### CCCIX Alias CCCVII. De gratia Dei.
 
 
-[0474B] {#pl.51.0474b}
+[474B] {#pl.51.474b}
 CCCIX [ Alias CCCVII]. 482 De gratia Dei.
 Non ad merita hominum, sed ad Dei misericordiam pertinet, cum ex illa massa primi hominis, cui merito mors debetur, quisque liberatur. Non est enim iniquitas apud Deum: quia neque remittendo, neque exigendo quod debetur, injustus est; et ibi gratuita est indulgentia, ubi justa posset esse vindicta (Aug. ep. 186, ad Paulinum, c. 6, n. 16) .
 
@@ -1699,21 +1698,21 @@ Natura humana, etiamsi in illa integritate in qua est condita permaneret, nullo 
 ### CCCXI Alias CCCIX. Nihil excusationis competere peccatori.
 
 
-[0474C] {#pl.51.0474c}
+[474C] {#pl.51.474c}
 CCCXI [ Alias CCCIX]. 484 Nihil excusationis competere peccatori.
 Inexcusabilis est omnis peccator vel reatu originis, vel additamento etiam propriae voluntatis: 590 sive qui novit, sive qui ignorat, sive qui judicat, sive qui non judicat. Quia et ipsa ignorantia in eis qui intelligere noluerunt, sine dubitatione peccatum est; in eis autem qui non potuerunt, poena peccati. Ergo 485 in utrisque non est excusatio, sed justa damnatio (Aug. ep. 194, ad Sixtum, c. 9, n. 27) .
 
 ### CCCXII Alias CCCX. De his qui Spiritu Dei aguntur.
 
 
-[0475A] {#pl.51.0475a}
+[475A] {#pl.51.475a}
 CCCXII [ Alias CCCX]. De his qui Spiritu Dei aguntur.
 486 Plus est procul dubio agi quam regi. Qui enim regitur, aliquid agit; et ideo regitur, ut recte agat: qui autem agitur, agere ipse aliquid vix intelligitur. Et tamen tantum praestat voluntatibus nostris gratia Salvatoris, ut non dubitet Apostolus dicere, Quotquot Spiritu Dei aguntur, hi filii Dei sunt. Nec aliquid in nobis libera voluntas melius agere potest, quam ut illi se commendet qui mala agere non potest (Aug. l. de Gestis Pelag. c. 3.)
 
 ### CCCXIII Alias CCCXI. Quid sit liberari a corpore mortis hujus.
 
 
-[0475B] {#pl.51.0475b}
+[475B] {#pl.51.475b}
 CCCXIII [ Alias CCCXI]. 487 Quid sit liberari a corpore mortis hujus.
 Liberari a corpore mortis hujus, omni sanato languore concupiscentiae carnis, est non ad poenam corpus recipere, sed ad gloriam (Aug. lib. I contra duas epist. Pelag. cap. 11) .
 
@@ -1728,28 +1727,28 @@ Justitia secundum quam justus ex fide vivit, quoniam per spiritum gratiae homini
 ### CCCXVI Alias CCCXIV. Quod Christus solus sine peccato subiit poenam peccati.
 
 
-[0475C] {#pl.51.0475c}
+[475C] {#pl.51.475c}
 CCCXVI [ Alias CCCXIV]. 491 Quod Christus solus sine peccato subiit poenam peccati.
 De uno solo mediatore Dei et hominum homine Christo Jesu fides catholica novit, quod pro nobis mortem, id est, peccati poenam sine peccato subire dignatus est. Sicut enim solus ideo factus est hominis filius, ut nos per illum Dei filii fieremus: ita solus suscepit 591 sine malis meritis poenam, sicut nos per illum sine 492 bonis meritis gratiam. Quia sicut nobis non debebatur aliquid boni, ita nec illi aliquid mali. Commendans ergo dilectionem suam in eos quibus daturus erat indebitam vitam, pati pro eis voluit indebitam mortem (Aug. l. IV cont. duas ep. Pelag., c. 4; can. 2 conc. Araus. II) .
 
 ### CCCXVII Alias CCCXV. Quod gratia non sit ex natura.
 
 
-[0476A] {#pl.51.0476a}
+[476A] {#pl.51.476a}
 CCCXVII [ Alias CCCXV]. 493 Quod gratia non sit ex natura.
 Sicut eis qui volentes in lege justificari, a gratia exciderunt, verissime dicit Apostolus, Si ex lege justitia est, ergo Christus gratis mortuus est (Gal. II, 21) : sic eis qui gratiam, quam commendat et percipit fides Christi, putant esse naturam, verissime dicitur, Si per naturam justitia est, ergo Christus gratis mortuus est. Jam hic enim erat lex, et non justificabat: jam hic erat et natura, et non justificabat. Ideo Christus non gratis mortuus est: ut et lex per illum impleretur, qui dixit, Non veni solvere legem, sed implere (Matth. V, 17) ; et natura per Adam perdita, per illum repararetur qui dixit, venisse se quaerere et salvare quod perierat (Aug. lib. de Gratia et Lib. Arb. c. 13; et can. 21 conc. Araus. II) .
 
 ### CCCXVIII Alias CCCXVI. De misericordia et judicio.
 
 
-[0476B] {#pl.51.0476b}
+[476B] {#pl.51.476b}
 CCCXVIII [ Alias CCCXVI]. 494 De misericordia et judicio.
 Posse habere fidem, sicut posse habere charitatem, naturae est hominum: habere autem fidem, 495 quemadmodum habere charitatem, gratiae est fidelium. Sed cum voluntas credendi aliis 496 praeparetur, aliis non praeparetur a Domino, discernendum est quid veniat de misericordia ejus, quid de judicio. Universae enim viae Domini misericordia et veritas. (Psal. XXIV, 10) . Investigabiles 497 autem sunt viae ipsius (Rom. XI, 33) . 498 Investigabiles igitur sunt, misericordia, qua gratis liberat, et veritas qua juste judicat (Aug. l. I de Praedest. Sanctor. c. 5 et 6) .
 
 ### CCCXIX Alias CCCXVII. De erigendis lapsis.
 
 
-[0476C] {#pl.51.0476c}
+[476C] {#pl.51.476c}
 CCCXIX [ Alias CCCXVII]. 499 De erigendis lapsis.
 Nemo erigit 500 quemquam ad id in quo ipse est, nisi aliquantum ad id in quo est ille descendat (Aug. epist. 11, ad Nebridium, n. 4) .
 
@@ -1760,11 +1759,11 @@ Quas vires nocendi habeat humanae gloriae amor, non sentit, nisi qui ei bellum i
 ### CCCXXI Alias CCCXIX. De temporalibus bonis relinquendis.
 
 
-[0476D] {#pl.51.0476d}
+[476D] {#pl.51.476d}
 CCCXXI [ Alias CCCXIX]. 502 De temporalibus bonis relinquendis.
 
 
-[0477A] {#pl.51.0477a}
+[477A] {#pl.51.477a}
 Omnes mundi opes contemnit qui non solum 592 quantum potuit, sed etiam quantum voluit habere contemnit. In quo cavendum est ne surrepat elatio. Utilius enim terrena opulentia humiliter tenetur, quam superbe relinquitur (Aug. ep. 31, ad Paulinum, n. 5) .
 
 ### CCCXXII Alias CCCXX. De cohibenda ira.
@@ -1775,7 +1774,7 @@ Nulli irascenti ira sua videtur injusta. Unde ab omni indignatione cito redeundu
 CCCXXIII [ Alias CCCXXI]. De lege et gratia.
 
 
-[0477B] {#pl.51.0477b}
+[477B] {#pl.51.477b}
 Qui dedit legem, ipse dedit et gratiam: sed legem per servum misit, cum gratia ipse descendit: ut quia lex 503 ostendit peccata, non tollit; volentes legem suis viribus exsequi, nec valentes, cogantur ad gratiam, quae et impossibilitatis morbum, et inobedientiae aufert reatum (Aug. tract. 3 in Joan. Evang. num. 2) .
 
 ### CCCXXIV Alias CCCXXII. De sabbato.
@@ -1786,7 +1785,7 @@ Verum sabbatum Christianus observat, abstinens 504 se ab opere servili, id est, 
 CCCXXV [ Alias CCCXXIII]. 505 De his quae hominum propria sunt.
 
 
-[0477C] {#pl.51.0477c}
+[477C] {#pl.51.477c}
 Nemo habet de suo, nisi mendacium et peccatum. Si quid autem habet homo veritatis atque justitiae, ab illo fonte est quem debemus sitire in hac eremo; ut ex eo quasi quibusdam guttis irrorati, non deficiamus in via (Aug. tract. 5 in Joan. n. 1; can. 22 conc. Araus. II) .
 
 ### CCCXXVI Alias CCCXXIV. De inseparabili opere Patris et Filii.
@@ -1797,7 +1796,7 @@ Quod Pater cum Christo facit, Christus facit: et quod Christus cum Patre facit, 
 CCCXXVII [ Alias CCCXXV]. 508 Cui prosit baptismi sacramentum.
 
 
-[0478A] {#pl.51.0478a}
+[478A] {#pl.51.478a}
 Regenerationis gratiam ita etiam hi non minuunt qui ejus dona non servant, sicut lucis nitorem loca immunda non polluunt. Qui ergo gaudes baptismi perceptione, vive in novi hominis sanctitate; 509 et tenens fidem quae per dilectionem operatur, 510 habe bonum quod nondum habes, ut prosit tibi bonum quod habes (Aug. tract. 6 in Joan., n. 16) .
 
 ### CCCXXVIII Alias CCCXXVI. Quomodo Christus sit veritas.
@@ -1807,7 +1806,7 @@ CCCXXVIII [ Alias CCCXXVI]. 511 Quomodo Christus sit veritas.
 ### CCCXXIX Alias CCCXXVII. De charitate.
 
 
-[0478B] {#pl.51.0478b}
+[478B] {#pl.51.478b}
 CCCXXIX [ Alias CCCXXVII]. De charitate.
 514 Quanta est charitas? quae si desit, frustra habentur caetera; si adsit, 515 habentur omnia (Aug. tract. 9 in Joan., n. 8) .
 
@@ -1818,14 +1817,14 @@ Reliquit Christus Patrem: quia cum in forma Dei esset, non rapinam arbitratus es
 ### CCCXXXI Alias CCCXXIX. De comparatione primi Adam et secundi.
 
 
-[0478C] {#pl.51.0478c}
+[478C] {#pl.51.478c}
 CCCXXXI [ Alias CCCXXIX. 518 De comparatione primi Adam et secundi.
 519 Dormit Adam, ut fiat Eva: moritur Christus, ut fiat Ecclesia. 520 Dormienti Adae, fit Eva de latere: mortuo Christo, lancea 521 percutitur latus, ut profluant sacramenta, 522 quibus formetur Ecclesia. Unde merito Apostolus ipsum Adam dicit formam futuri. Quia sicut omnes in Adam moriuntur (Rom. V, 14; I Cor. XV, 22) , ita et in Christo omnes 523 vivificabuntur (Aug. ibid., n. 10) .
 
 ### CCCXXXII Alias CCCXXX. De Incarnatione Verbi.
 
 
-[0479A] {#pl.51.0479a}
+[479A] {#pl.51.479a}
 CCCXXXII [ Alias CCCXXX]. 524 De Incarnatione Verbi.
 Deus homo factus est: quid futurus est homo, propter quem Deus factus est homo (Aug. tract. 10 in Joan., n. 1) ?
 
@@ -1836,7 +1835,7 @@ Una est nativitas de terra, alia de coelo; una est de carne, alia de Spiritu; un
 ### CCCXXXIV Alias CCCXXXII. De diversitate bonorum in Deo.
 
 
-[0479B] {#pl.51.0479b}
+[479B] {#pl.51.479b}
 CCCXXXIV [ Alias CCCXXXII]. De diversitate bonorum 525 in Deo.
 526 Si visibilia attendas, nec panis est Deus, nec aqua est Deus, nec lux ista est Deus, nec vestis est Deus, nec domus 527 est Deus: omnia enim haec visibilia sunt, et singula sunt. Quod enim est panis, non hoc est aqua; et quod est vestis, non hoc est domus; et quod sunt ista, non hoc est Deus; visibilia enim sunt, Deus autem totum tibi est, quod recte desideras: et omnium bonorum varietas uno fonte 528 profunditur. Quoniam cum sua tribuit, se ipsum sub diversis munerum suorum nominibus impertit (Aug. tract. 13 in Joan., n. 5) .
 
@@ -1844,14 +1843,14 @@ CCCXXXIV [ Alias CCCXXXII]. De diversitate bonorum 525 in Deo.
 CCCXXXV [ Alias CCCXXXIII]. 529 De anima et intellectu.
 
 
-[0479C] {#pl.51.0479c}
+[479C] {#pl.51.479c}
 Anima carnalia appetens feminae comparatur non habenti rectorem virum, qui est intellectus, cujus eam oportet sapientia gubernari: non quasi aliud sit quam anima; sed quia obtutus quidam 530 occultus sit animae. Sicut enim exteriores oculi 531 quiddam sunt carnis, ita mens quiddam est 532 animae, quod in ea secundum participationem divinae rationis excellit. Et tunc omnibus 533 motibus suis bene praesidet, cum superna luce radiatur, ut sit in ea lumen verum, quod illuminat omnem hominem venientem in hunc mundum (Aug. tract. 15 in Joan., n. 19) .
 
 ### CCCXXXVI Alias CCCXXXIV. De loco orationis.
 CCCXXXVI [ Alias CCCXXXIV]. 534 De loco orationis.
 
 
-[0480A] {#pl.51.0480a}
+[480A] {#pl.51.480a}
 535 Qui supplicaturus Deo locum aptum et sanctum requiris, interiora tua munda, et omni inde mala cupiditate depulsa, praepara tibi in cordis tui pace secretum. Volens in templo orare, in te ora; et ita age semper, ut Dei templum sis. Ibi enim Deus exaudit, ubi habitat (Aug. ibid., n. 25) .
 
 ### CCCXXXVII Alias CCCXXXV. De sensibus corporis, et judicio animi.
@@ -1861,7 +1860,7 @@ Sensus corporis corporalia nuntiant cordi. 537 Et non omnium facultas eadem: qui
 ### CCCXXXVIII Alias CCCXXXVI. De vita Filii Dei.
 
 
-[0480B] {#pl.51.0480b}
+[480B] {#pl.51.480b}
 CCCXXXVIII [ Alias CCCXXXVI]. 541 De vita Filii Dei.
 542 Dei Filius dicitur vitam habere in semetipso, sicut habet Pater, non participando adeptus, sed nascendo. Vitam enim genuit Pater vita: nec differt in aliquo essentia gignentis et geniti; cum sic ex Patre sit Filius, 543 ut consempiternae aequalitatis, non una quidem persona, sed una sit Deitas (Aug. tract. 19 in Joan., n. 12 et 13) .
 
@@ -1869,13 +1868,13 @@ CCCXXXVIII [ Alias CCCXXXVI]. 541 De vita Filii Dei.
 CCCXXXIX [ Alias CCCXXXVII]. 544 Quare Filius, et non Pater, dicitur judicaturus.
 
 
-[0480C] {#pl.51.0480c}
+[480C] {#pl.51.480c}
 Quamvis numquam recedat a Filio Pater, ad judicandos tamen vivos et mortuos, non ipse dicitur, sed Filius affuturus: quia ibi nec Patris, nec Filii Deitas, sed illa forma videbitur Filii quam sibi per sacramentum incarnationis univit. Ipsa ergo erit judex, quae sub judice stetit: ipsa judicabit, quae judicata est; ut videant impii ejus gloriam, in cujus mansuetudinem 545 saevierunt. Talis ergo apparebit judex, qualis videri possit, et ab eis quos coronaturus est, et ab eis quos damnaturus est. Pater autem non apparebit; quia forma servi non est indutus: sed Filio, 546 qui etiam homo factus est, dedit judicii potestatem (Aug. ibid., n. 16) .
 
 ### CCCXL Alias CCCXXXVIII, ante CCCXXXVI. Quomodo voluntatem Dei et nostram faciamus.
 
 
-[0481A] {#pl.51.0481a}
+[481A] {#pl.51.481a}
 CCCXL [ Alias CCCXXXVIII, ante CCCXXXVI]. 547 Quomodo voluntatem Dei et nostram faciamus.
 Suam voluntatem homines faciunt, non Dei, quando id agunt quod Deo displicet. Quando autem ita faciunt quod volunt, ut divinae serviant voluntati: quamvis volentes agant quod agunt, illius tamen voluntas est, a quo et praeparatur et jubetur quod volunt (Aug. ibid., n. 19: can. 23 conc. Araus. II) .
 
@@ -1886,7 +1885,7 @@ Si illum docet Pater, qui audit verbum ejus: quaere 549 quid sit Christus, et in
 ### CCCXLII Alias CCCXL, ante CCCXXXVIII. De carne Christi.
 
 
-[0481B] {#pl.51.0481b}
+[481B] {#pl.51.481b}
 CCCXLII [ Alias CCCXL, ante CCCXXXVIII]. 550 De carne Christi.
 Caro Christi fidelium vita est, si corpus ipsius esse non negligant. Fiant ergo corpus Christi, si volunt vivere de spiritu Christi; de quo non vivit, nisi corpus Christi (Aug. ibid., n. 13) .
 
@@ -1894,7 +1893,7 @@ Caro Christi fidelium vita est, si corpus ipsius esse non negligant. Fiant ergo 
 CCCXLIII [ Alias CCCXLI, ante CCCXXXIX]. 551 Qui edunt corpus Christi.
 
 
-[0481C] {#pl.51.0481c}
+[481C] {#pl.51.481c}
 Escam vitae accipit, 552 et aeternitatis poculum bibit, qui in Christo manet, et cujus Christus habitator est. Nam qui discordat a Christo, 553 nec carnem ejus manducat, nec sanguinem bibit: etiam si tantae rei sacramentum ad judicium suae praesumptionis quotidie indifferenter accipiat (Aug. ibid., n. 18) .
 
 ### CCCXLIV Alias CCCXLII, ante CCCXL. De malorum felicitate.
@@ -1904,7 +1903,7 @@ Vellet mundana sapientia, ut numquam permitteret Deus eos qui mali sunt esse fel
 ### CCCXLV Alias CCCXLIII, ante CCCXLI. De mutatione cordis.
 
 
-[0482A] {#pl.51.0482a}
+[482A] {#pl.51.482a}
 CCCXLV [ Alias CCCXLIII, ante CCCXLI]. De mutatione cordis.
 557 Aliud est migrare corpore, aliud corde. Migrat corpore, qui motu corporis mutat locum; migrat corde, qui motu cordis mutat affectum. Si aliud amas, aliud amabas; non ibi es ubi eras (Aug. tract. 32 in Joan., n. 21) .
 
@@ -1915,7 +1914,7 @@ Christi nomen a chrismate est, id est, ab unctione. Quia ideo omnis Christianus 
 ### CCCXLVII Alias CCCXLV, ante CCCXLIII. De lumine.
 
 
-[0482B] {#pl.51.0482b}
+[482B] {#pl.51.482b}
 CCCXLVII [ Alias CCCXLV, ante CCCXLIII]. 559 De lumine.
 Sequamur Christum lumen verum, ne ambulemus in tenebris. Tenebrae autem metuendae sunt morum, non oculorum: et si oculorum, non exteriorum, sed 560 interiorum, unde discernitur non album et nigrum, sed justum et injustum (Aug. tract. 35 in Joan., n. 1) .
 
@@ -1926,14 +1925,14 @@ CCCXLVIII [ Alias CCCXLVI, ante CCCXLIV]. 561 Quod verus Deus et verus homo sit 
 ### CCCXLIX, Alias CCCXLVII, ante CCCXLV. De missione Verbi.
 
 
-[0482C] {#pl.51.0482c}
+[482C] {#pl.51.482c}
 CCCXLIX, [ Alias CCCXLVII, ante CCCXLV]. De missione 563 Verbi.
 564 Missus est Dominus Christus a Patre, non recessit a Patre. Missio ejus incarnatio fuit et invisibili Deitati hoc fuit in hunc mundum venire, quod apparere. Quod si cito caperetur, non opus erat ut crederetur, 565 quia videretur. Credendo ergo capitur, quod nisi credatur, numquam intelligitur (Aug. tract. 38 in Joan. n. 7) .
 
 ### CCCL Alias CCCXLVIII, ante CCCXLVI. De fide Patris et Filii.
 
 
-[0483A] {#pl.51.0483a}
+[483A] {#pl.51.483a}
 CCCL [ Alias CCCXLVIII, ante CCCXLVI]. 566 De fide Patris et Filii.
 Ut recte credatur Pater et Filius, ipse Filius audiendus est, dicens, Ego et Pater unum sumus (Joan. X, 30) . Duobus enim verbis duae simul haereses detruncantur. Nam per id quod ait, unum, Arium perculit: per illud quod ait, sumus, Sabellium stravit: quia nec, sumus, de uno, nec, unum 567 diceret de diverso (Aug. ibid., n. 9) .
 
@@ -1944,14 +1943,14 @@ CCCLI [ Alias CCCXLIX, ante CCCXLVII]. 568 De Deo et homine Jesu Christo.
 ### CCCLII Alias CCCL, ante CCCXLVIII. De unitate divinae Trinitatis.
 
 
-[0483B] {#pl.51.0483b}
+[483B] {#pl.51.483b}
 CCCLII [ Alias CCCL, ante CCCXLVIII]. 570 De unitate divinae Trinitatis.
 Multorum hominum multae sine dubio animae, et multa sunt corda: sed 571 si per fidem et dilectionem adhaereant Deo, fiunt omnes una anima, et cor unum. Si ergo charitas Dei, 598 quae diffusa est in cordibus nostris, per Spiritum sanctum, qui datus est nobis (Rom. V, 5) , tantam unitatem multarum animarum et multorum cordium facit; quanto magis certiusque in Patre et Filio et Spiritu sancto aeterna et incommutabilis unitas manet, ubi indifferens Trinitas unus Deus est, unum lumen, unumque principium (Aug. tract. 39 in Joan., n. 5) ?
 
 ### CCCLIII Alias CCCLI, ante CCCXLIX. Quomodo docuit Pater Filium.
 
 
-[0483C] {#pl.51.0483c}
+[483C] {#pl.51.483c}
 CCCLIII [ Alias CCCLI, ante CCCXLIX]. 572 Quomodo docuit Pater Filium.
 Non sic docuit Pater Filium quasi indoctum genuerit, et scientiam contulerit nescienti: 573 sed intemporalis doctrina est intemporalis essentia; et hoc est a Patre doceri, quod est a Patre generari: quia simplici veritatis naturae esse et nosse non est aliud atque aliud, 574 sed idipsum (Aug. tract. 40 in Joan. n. 5) .
 
@@ -1959,7 +1958,7 @@ Non sic docuit Pater Filium quasi indoctum genuerit, et scientiam contulerit nes
 CCCLIV [ Alias CCCLII, ante CCCL]. De fide et veritate.
 
 
-[0484A] {#pl.51.0484a}
+[484A] {#pl.51.484a}
 Fides semper praevenit visionem. Credimus enim ut cognoscamus, non cognoscimus ut credamus. Fides ergo est, quod non vides credere; veritas, quod credidisti videre (Aug. ibid., n. 9) .
 
 ### CCCLV Alias CCCLIII, ante CCCLI. De bono odore Christi.
@@ -1969,7 +1968,7 @@ Bonus Christi odor est praedicatio veritatis, 575 quo odore vitam capit qui Evan
 ### CCCLVI Alias CCCLIV, ante CCCLII. De facultate credendi.
 
 
-[0484B] {#pl.51.0484b}
+[484B] {#pl.51.484b}
 CCCLVI [ Alias CCCLIV, ante CCCLII]. 577 De facultate credendi.
 Fides Christi est, credere in eum qui justificat impium, credere in Mediatorem, sine quo nullus reconciliatur Deo; credere in Salvatorem, qui venit quaerere et salvare quod perierat; credere in eum qui dixit, Sine me nihil potestis facere (Joan. XV, 5) . Sed hanc fidem non apprehendit, qui ignorans Dei justitiam, qua justificatur impius, suam vult constituere, 578 qua convincatur superbus. Talia enim sentientes sua elatione obdurantur, et excaecantur: 599 quia negando Dei gratiam, non adjuvantur (Aug. tract. 53 in Joan., n. 10) .
 
@@ -1977,7 +1976,7 @@ Fides Christi est, credere in eum qui justificat impium, credere in Mediatorem, 
 CCCLVII [ Alias CCCLV, ante CCCLIII] 579 De vera dilectione.
 
 
-[0484C] {#pl.51.0484c}
+[484C] {#pl.51.484c}
 Charitatem habens, quae est de corde puro, et conscientia bona, et fide non ficta, diligit Deum et proximum sicut seipsum. Amator enim Dei, amator est sui: et non diligens Deum, non diligit proximum; quia non diligit seipsum. Pro hac autem dilectione patienter etiam mundi odia sunt toleranda; necesse est enim ut nos oderit, quos videt odisse 580 quod diligit (Aug. tract. 87 in Joan., n. 1 et 2) .
 
 ### CCCLVIII Alias CCCLVI, ante CCCLIV. De bipartita mundi significatione.
@@ -1987,14 +1986,14 @@ Duo hominum genera sub uno mundi nomine nuncupantur. Sicut enim dicitur mundus i
 ### CCCLIX Alias CCCLVII, ante CCCLV. De vitanda scientiae gloria.
 
 
-[0485A] {#pl.51.0485a}
+[485A] {#pl.51.485a}
 CCCLIX [ Alias CCCLVII, ante CCCLV]. 582 De vitanda scientiae gloria.
 Ad vitandam tentationem vanae gloriae, melior est 583 discentis conditio quam docentis. Tutius enim auditur veritas quam praedicatur. Quoniam cum doctrina recipitur, humilitas custoditur; cum autem disputatio placet, vix est ut disserentem non pulset quantulacumque jactantia (Aug. tract. 57 in Joan., n. 2) .
 
 ### CCCLX Alias CCCLVIII, ante CCCLVI. De laude qua se praedicat Deus.
 
 
-[0485B] {#pl.51.0485b}
+[485B] {#pl.51.485b}
 CCCLX [ Alias CCCLVIII, ante CCCLVI]. 584 De laude qua se praedicat Deus.
 Periculosum est homini sibi placere, cui cavendum est superbire. Deus autem quantumcumque se laudet, non se extollit excelsus, nec vult se sua videri majestate majorem. Sed cum homini loquitur potentiam suam, non hoc agit ut ipse gloriosior, sed ut ille melior fiat et doctior. Nobis enim prodest auctorem nostrum agnoscere, et ei qui est super omnia subjacere: 585 ne de quo non possumus comprehendere quid est, possimus sentire quod non est (Aug. tract. 58 in Joan., n. 3) .
 
@@ -2005,25 +2004,25 @@ Christiana observantia ad perfectae pietatis 587 profectum per mutuam maxime per
 ### CCCLXII Alias CCCLX, ante CCCLVIII. De impletione desideriorum justorum.
 
 
-[0485C] {#pl.51.0485c}
+[485C] {#pl.51.485c}
 CCCLXII [ Alias CCCLX, ante CCCLVIII]. 589 De impletione desideriorum justorum.
 Justorum desideriorum 590 satietati tunc nihil deerit, quando Deus omnia in illis omnibus erit (I Cor. XV, 28) . Ad quam beatitudinem hi perveniunt, qui huic saeculo ante separationem 591 animae a carne moriuntur, nec in eis inveniuntur 592 cupiditatibus, quas sola superat dilectio Dei: 593 ut et id patiatur iniquitas, quod elegit; et eo bono fruatur justitia, quod amavit (Aug. tract. 65 in Joan., n. 1) .
 
 ### CCCLXIII Alias CCCLXI, ante CCCLIX. De confitendo homine Jesu Christo.
 
 
-[0486A] {#pl.51.0486a}
+[486A] {#pl.51.486a}
 CCCLXIII [ Alias CCCLXI, ante CCCLIX]. De confitendo homine Jesu Christo.
 Qui sic confitetur Christum Deum, ut eumdem hominem neget verum, habentem scilicet unitam sibi nostrae carnis animaeque naturam, non est pro illo mortuus Christus, quia secundum hominem mortuus est Christus. Non reconciliatur per Mediatorem Deo. Unus enim Deus, 594 et unus Mediator Dei et hominum, homo Christus Jesus (I Tim. II, 5) . Non justificatur per ipsum, quia sicut per inobedientiam unius hominis peccatores constituti sunt multi, ita per obedientiam unius hominis justi constituentur multi (Rom. V, 19) . Non resurget 595 in resurrectionem vitae, quia per hominem mors, et per hominem resurrectio mortuorum. Sicut enim in Adam omnes moriuntur, ita et in Christo omnes 596 vivificabuntur (I Cor. XV 21, 22) . 597 Nec ullus se beati Petri defendat exemplo, qui se multis lacrymis et accusavit et lavit (Matt. XXVI, 75) , ut principem suum Ecclesia non negationis, sed poenitentiae imitatione sequeretur (Aug. tract. 66 in Joan., n. 2) .
 
 ### CCCLXIV Alias CCCLXII, ante CCCLX. De aeternitate.
 
 
-[0486B] {#pl.51.0486b}
+[486B] {#pl.51.486b}
 CCCLXIV [ Alias CCCLXII, ante CCCLX]. De aeternitate.
 
 
-[0486C] {#pl.51.0486c}
+[486C] {#pl.51.486c}
 In quibusdam aeternis potest aliqua esse distantia, ipsa autem aeternitas absque diversitate mensurae est. Multae quippe mansiones, in una vita varias meritorum significant dignitates. Sed 598 ut Deus omnia in omnibus erit, fiet etiam in dispari claritate 599 par gaudium, 601 ut quod habent singuli, commune sit omnibus. Quoniam per connexionem dilectionis, a gloria capitis nulla erit aliena pars corporis (Aug. tract. 67 in Joan., n. 2) .
 
 ### CCCLXV Alias CCCLXIII, ante CCCLXI. De fide.
@@ -2033,7 +2032,7 @@ Fides eorum qui Deum visuri sunt, quod non videt credit: nam si videt, non est f
 ### CCCLXVI Alias CCCLXIV, ante CCCLXII. Quod propitius sit Deus non annuendo malorum votis.
 
 
-[0487A] {#pl.51.0487a}
+[487A] {#pl.51.487a}
 CCCLXVI [ Alias CCCLXIV, ante CCCLXII]. 601 Quod propitius sit Deus non annuendo malorum votis.
 Male usurus eo quod 602 vult accipere, Deo potius miserante non accipit. Proinde si hoc ab eo petitur unde homo exauditus laedatur, magis metuendum est, ne quod 603 possit Deus non dare propitius, det iratus (Aug. tract. 73 in Joan., n. 1) .
 
@@ -2044,18 +2043,18 @@ Qui diligit me, inquit Dominus, diligetur a Patre meo; et ego diligam eum, et ma
 ### CCCLXVIII Alias CCCLXVI, ante CCCLXIV. De vite et palmitibus vitis.
 
 
-[0487B] {#pl.51.0487b}
+[487B] {#pl.51.487b}
 CCCLXVIII [ Alias CCCLXVI, ante CCCLXIV]. 610 De vite et palmitibus vitis.
 Ita sunt in vite palmites, ut viti nihil conferant, sed inde accipiant unde vivant. Sic quippe vitis est in palmitibus, ut vitale alimentum subministret eis, non sumat ab eis. Ac per hoc et manentem in se habere Christum, et manere in Christo, discipulis prodest utrumque, non Christo. Nam praeciso 602 palmite, potest de viva radice alius pullulare: qui autem praecisus est, sine radice non potest vivere (Aug. tract. 81 in Joan. n. 1; can. 24 conc. Araus. II) .
 
 ### CCCLXIX Alias CCCLXVII, ante CCCLXV. De humanae justitiae modo.
 
 
-[0487C] {#pl.51.0487c}
+[487C] {#pl.51.487c}
 CCCLXIX [ Alias CCCLXVII, ante CCCLXV]. 611 De humanae justitiae modo.
 
 
-[0488A] {#pl.51.0488a}
+[488A] {#pl.51.488a}
 Divinitus dictum est, Noli esse justus multum (Eccle. VII, 17) . 612 Quo notata non est justitia sapientis, sed superbia praesumentis. Qui ergo fit nimis justus, ipso nimio fit injustus. Quis est autem qui se 613 nimis facit justum, nisi qui dicit se non habere peccatum (Aug. tract. 95 in Joan., n. 2) ?
 
 ### CCCLXX Alias CCCLXVIII, ante CCCLXVI. Quod sola divina substantia vere sit simplex.
@@ -2065,14 +2064,14 @@ Nullius, etiam incorporeae creaturae, vere simplex est substantia, cui non hoc e
 ### CCCLXXI Alias CCCLXIX, ante CCCLXVII. Quomodo FUIT, et ERIT, et EST, accipiantur in Deo.
 
 
-[0488C] {#pl.51.0488c}
+[488C] {#pl.51.488c}
 CCCLXXI [ Alias CCCLXIX, ante CCCLXVII]. 619 Quomodo FUIT, et ERIT, et EST, accipiantur in Deo.
 Quamvis natura incommutabilis non accipiat fuit et erit, sed tantum, est: ipsa enim veraciter est, quia aliter quam est, esse non potest: tamen propter mutabilitatem temporum, in quibus versatur nostra mortalitas et 603 nostra mutabilitas, non mendaciter dicimus, 620 et fuit, et erit, et est: fuit in praeteritis saeculis, est in praesentibus, erit in futuris. Fuit quippe, quia 621 numquam defuit; erit, quia numquam deerit; est, quia semper est. Neque enim velut qui jam non sit, cum praeteritis occidit; aut cum praesentibus, tamquam non maneat, labitur; aut cum futuris, tamquam non fuerit, orietur. Proinde cum secundum volumina temporum locutio humana variatur; qui per nulla deesse potuit, aut potest, aut poterit tempora, vera de illo dicuntur cujuslibet temporis verba. Semper itaque audit Spiritus sanctus, quia semper scit; et scire, et audire, hoc illi est, quod semper esse. Semper vero illi est esse, de Patre procedere. Nemo autem potest dicere quod non sit vita Spiritus sanctus, cum vita Pater, vita sit Filius. Ac per hoc sicut Pater cum habeat vitam in semetipso, dedit et Filio habere vitam in semetipso: 622 sic ei dedit vitam procedere de illo, sicut procedit et de ipso (Aug. tract. 99 in Joan., n. 5 et 9) .
 
 ### CCCLXXII Alias CCCLXX, ante CCCLXVIII. Quod donum Dei sit diligere Deum.
 
 
-[0489B] {#pl.51.0489b}
+[489B] {#pl.51.489b}
 CCCLXXII [ Alias CCCLXX, ante CCCLXVIII]. 623 Quod donum Dei sit diligere Deum.
 Prorsus donum Dei est, diligere Deum. Ipse ut diligeretur dedit, qui non dilectus dilexit. Displicentes amati sumus, ut fieret in nobis unde placeremus. 624 Diffundit enim charitatem in cordibus nostris Spiritus Patris et Filii, quem cum Patre amamus et Filio (Aug. tract. 102 in Joan., n. 5; can. 25 conc. Araus. II) .
 
@@ -2080,13 +2079,13 @@ Prorsus donum Dei est, diligere Deum. Ipse ut diligeretur dedit, qui non dilectu
 CCCLXXIII [ Alias CCCLXXI, ante CCCLXIX]. De pace Christi.
 
 
-[0489C] {#pl.51.0489c}
+[489C] {#pl.51.489c}
 Pax Christi finem temporis non habet, et ipsa est omnis piae intentionis actionisque perfectio. Propter hanc sacramentis ejus imbuimur: propter hanc mirabilibus ejus operibus et sermonibus erudimur: propter hanc 625 Spiritum ejus pignus accepimus; propter hanc in eum credimus et speramus, et amore ipsius, quantum donat, accendimur: propter hanc denique omnem tribulationem fortiter toleramus, ut in ea feliciter sine tribulatione regnemus. Vera enim pax unitatem facit (I Cor. VI, 17) : quoniam 626 qui adhaeret Domino, unus spiritus est (Aug. tract. 104 in Joan., n. 1) .
 
 ### CCCLXXIV Alias CCCLXXII, ante CCCLXX. Omne tempus a Deo esse dispositum.
 
 
-[0490A] {#pl.51.0490a}
+[490A] {#pl.51.490a}
 CCCLXXIV [ Alias CCCLXXII, ante CCCLXX]. 627 Omne tempus a Deo esse dispositum.
 604 Omne tempus ab illo est dispositum, qui tempori subditus non est. Quoniam quae futura erant per singula tempora, in Dei sapientia habent 628 efficientes causas, in qua nulla sunt tempora. Non ergo credatur hora passionis Domini fato urgente venisse, sed Deo potius ordinante. Non enim 629 siderea necessitas Christo intulit crucem; nec sidera coegerunt mori siderum conditorem: qui 630 intemporalis cum Patre, sic tempus quo carne moreretur, quemadmodum et quo de matre nasceretur, elegit (Aug. ibid., n. 2) .
 
@@ -2094,13 +2093,13 @@ CCCLXXIV [ Alias CCCLXXII, ante CCCLXX]. 627 Omne tempus a Deo esse dispositum.
 CCCLXXV [ Alias CCCLXXIII, ante CCCLXXI]. 631 De unitate Trinitatis.
 
 
-[0490B] {#pl.51.0490b}
+[490B] {#pl.51.490b}
 In eo quod dicitur, Haec est autem vita aeterna, ut cognoscant te solum verum Deum, et quem misisti Jesum Christum (Joan. XVII, 3) , ordo verborum est: 632 Ut te, et quem misisti Jesum Christum, cognoscant solum verum Deum. Consequenter enim intelligitur et Spiritus sanctus. Quia Spiritus est Patris et Filii, tamquam charitas substantialis et consubstantialis amborum. Quoniam non duo dii, Pater et Filius; nec tres dii, Pater et Filius et Spiritus sanctus; sed ipsa Trinitas unus solus verus Deus. Nec idem tamen Pater, qui Filius; nec idem Filius, qui Pater; nec idem Spiritus sanctus, qui Pater aut Filius: quoniam tres sunt, Pater, et Filius, et Spiritus sanctus: sed ipsa Trinitas unus est Deus (Aug. tract. 105 in Joan., n. 3) .
 
 ### CCCLXXVI Alias CCCLXXIV, ante CCCLXXII. Quod gignendo dedit Pater omnia Filio.
 
 
-[0490C] {#pl.51.0490c}
+[490C] {#pl.51.490c}
 CCCLXXVI [ Alias CCCLXXIV, ante CCCLXXII]. 633 Quod gignendo dedit Pater omnia Filio.
 Quidquid Deus Pater Deo Filio dedit, gignendo dedit. Ita enim dedit Filio Pater, sine quibus Filius esse non posset, sicut ei dedit ut esset. Nam quomodo Verbo verba daret aliqua, in quo ineffabiliter dixit omnia (Aug. tract. 106 in Joan., n. 7) ?
 
@@ -2111,63 +2110,63 @@ Custodiam circa nos Dei, non tam carnaliter debemus accipere, velut vicissim nos
 ### CCCLXXVIII Alias CCCLXXVI, ante CCCLXXIV. De gratia Dei, qua omne hominis meritum praevenitur.
 
 
-[0491A] {#pl.51.0491a}
+[491A] {#pl.51.491a}
 CCCLXXVIII [ Alias CCCLXXVI, ante CCCLXXIV]. De gratia Dei, qua omne hominis meritum praevenitur.
 Si naturam cogitemus in qua creati sumus; 640 cum omnes Veritas creaverit, quis non est ex veritate? Sed non omnes sunt, quibus, ut audiant veritatem, et credant, ex ipsa Veritate praestatur, 641 nullis proculdubio praecedentibus meritis, ne gratia non sit gratia. Si enim dixisset, Omnis qui audit vocem meam ex veritate est: ideo dictus ex veritate 642 putaretur, quia obtemperat veritati. Non autem hoc ait; sed, Omnis, inquit, qui est ex veritate, 643 audit vocem meam (Joan. XVIII, 37) . Ac per hoc, non ideo est ex veritate, quia ejus audit vocem; sed ideo audit, quia ex veritate est, id est, quia hoc illi donum ex veritate collatum est. Quod quid est aliud quam: donante Christo, credit in Christum (Aug. tract. 115 in Joan., n. 4) ?
 
 ### CCCLXXIX Alias CCCLXXVII, ante CCCLXXV. De amore quo Deum amare debemus.
 
 
-[0491B] {#pl.51.0491b}
+[491B] {#pl.51.491b}
 CCCLXXIX [ Alias CCCLXXVII, ante CCCLXXV]. De amore quo Deum amare debemus.
 Quisquis se ipsum, non Deum amat, non se amat: et quisquis Deum, non se ipsum amat, ipse se amat. Qui enim non potest vivere de se, moritur utique amando se; 644 non ergo se amat, qui ne vivat se amat. Cum vero 645 ille diligitur, de quo vivitur, non se diligendo magis diligit, qui propterea se non diligit, ut eum diligat de quo vivit (Aug. tract. 123 in Joan., n. 4) .
 
 ### CCCLXXX Alias CCCLXXVIII, ante CCCLXXVI. De indiviso Patris et Filii opere.
 
 
-[0491C] {#pl.51.0491c}
+[491C] {#pl.51.491c}
 CCCLXXX [ Alias CCCLXXVIII, ante CCCLXXVI]. 646 De indiviso Patris et Filii opere.
 Quidquid illud est quod oportet Patrem agere ad Filium, non fit nisi per eumdem Filium: ad ipsum scilicet, quia filius hominis est, et factus est inter omnia; per ipsum autem, quia Filius Dei est, et per illum fiunt a Patre omnia (Aug. lib. I de Trinit. cap. 7, et lib. VII contra serm. Arian. c. 11, n. 9) .
 
 ### CCCLXXXI Alias CCCLXXIX, ante CCCLXXVII. Quomodo Filius subjectus erit Patri.
 
 
-[0492A] {#pl.51.0492a}
+[492A] {#pl.51.492a}
 CCCLXXXI [ Alias CCCLXXIX, ante CCCLXXVII]. 647 Quomodo Filius subjectus erit Patri.
 606 Non est mirum dicere Apostolum, etiam in futuro saeculo Patri Filium subjectum futurum, ubi ait, Tunc et ipse subjectus erit ei, qui illi subjecit omnia (I Cor. XV, 27) . Quando quidem in Filio forma humana mansura est, qua semper major est Pater. Quamvis non defuerint, qui illam tunc Filii subjectionem ipsius humanae formae in divinam substantiam commutationem intelligendam putarunt, tamquam hoc cuique rei subjiciatur, quod in eam vertitur et mutatur. Sed intelligi potest, ideo magis dixisse Apostolum, etiam tunc Patri Filium subjectum futurum, ne quis in eo putaret spiritum et corpus humanum conversione aliqua consumendum: ut sit Deus omnia, non tantum 648 in illius forma hominis, sed in omnibus (Ibid., 28) , quando capitis gloria universum corpus implebit (Aug. l. I de Trin. c. 8, lib. cont. serm. Arian. c. 27, et lib. II cont. Maxim. Arian. c. 18) .
 
 ### CCCLXXXII Alias CCCLXXX, ante CCCLXXVIII. Quod omnia bona ex Deo.
 
 
-[0492B] {#pl.51.0492b}
+[492B] {#pl.51.492b}
 CCCLXXXII [ Alias CCCLXXX, ante CCCLXXVIII]. 649 Quod omnia bona ex Deo.
 Quantacumque bona, quamvis magna, quamvis minima, nisi ex Deo esse non possunt. Quid enim majus in creaturis quam vita intelligens? aut quid minus potest esse quam corpus? Quae quantumlibet deficiant, et in id tendant ut non sint; tamen aliquid 650 formae illis remanet, ut quoquo modo sint. Quidquid autem formae 651 cujuspiam rei deficienti remanet, ex illa forma est quae nescit deficere, motusque ipsos rerum deficientium vel proficientium excedere numerorum suorum leges 652 non sinit. Quidquid igitur laudabile advertitur in rerum natura, sive exigua, sive ampla 653 laude dignum judicetur, ad excellentissimam et ineffabilem laudem referendum est 654 Conditoris (Aug. lib. II de Lib. Arb. c. 17) .
 
 ### CCCLXXXIII Alias CCCLXXXI, ante CCCLXXIX. Quod praescientia Dei neminem peccare compellat.
 
 
-[0492C] {#pl.51.0492c}
+[492C] {#pl.51.492c}
 CCCLXXXIII [ Alias CCCLXXXI, ante CCCLXXIX]. 655 Quod praescientia Dei neminem peccare compellat.
 Neminem Deus ad peccandum cogit: praevidet tamen eos qui propria voluntate peccabunt. Cur ergo non vindicet justus quae fieri non cogit praescius? Sicut enim nemo memoria sua cogit facta esse quae praeterierunt, sic Deus praescientia sua non cogit facienda quae futura sunt. Et sicut homo quaedam quae fecit meminit, nec tamen omnia quae meminit 607 656 facit; ita Deus omnia quorum ipse auctor est, praescit, nec tamen omnium quae praescit, ipse auctor est. Quorum autem non est malus auctor, justus est ultor (Aug. lib. III de Lib. Arb. c. 4) .
 
 ### CCCLXXXIV Alias CCCLXXXII, ante CCCLXXX. De cognoscendis creaturis quae non videntur.
 
 
-[0493A] {#pl.51.0493a}
+[493A] {#pl.51.493a}
 CCCLXXXIV [ Alias CCCLXXXII, ante CCCLXXX]. De cognoscendis creaturis quae non videntur.
 Humana anima naturaliter divinis ex quibus pendet connexa rationibus, cum dicit, 657 Melius fieret hoc quam illud, si verum dicit, et videt, quod dicit, in illis supernis rationibus videt. Credat ergo Deum fecisse quod recto intellectu ab eo faciendum fuisse 658 cognovit; etiam si hoc in rebus factis non videt. Quia etiam si coelum oculis videre non posset, et tamen ratione vera tale aliquid faciendum fuisse colligeret, credere debuit 659 factum fuisse, quamvis id oculis non viderit. Non enim cogitatione cerneret faciendum fuisse, 660 nisi in his rationibus quibus facta sunt omnia. Quod autem ibi non est, tam nemo potest vera cogitatione videre, 661 quam non est (Aug. ibid., c. 5) .
 
 ### CCCLXXXV Alias CCCLXXXIII, ante CCCLXXXI. Quo remedio vulnera humana curentur.
 
 
-[0493B] {#pl.51.0493b}
+[493B] {#pl.51.493b}
 CCCLXXXV [ Alias CCCLXXXIII, ante CCCLXXXI]. 662 Quo remedio vulnera humana curentur.
 Quid tam dignum misericordia quam miser, et quid tam indignum misericordia quam 663 superbus miser? 664 Ex quo factum est ut illud Dei Verbum, per quod facta sunt omnia, et quo fruitur omnis angelica beatitudo, usque ad miseriam nostram porrigeret clementiam suam, et Verbum caro fieret, et habitaret in nobis. 665 Sic enim posset panem angelorum homo manducare nondum angelis adaequatus, si panis ipse angelorum hominibus dignaretur aequari. Nec sic descendit ad nos, ut illos desereret; sed simul integer illis, integer nobis; illos intrinsecus pascens per id quod Deus est, 666 nos forinsecus admonens per id quod nos sumus, 667 idoneos facit per fidem, quos per speciem pascat aequaliter (Aug. ibid., c. 10) .
 
 ### CCCLXXXVI Alias CCCLXXXIV, ante CCCLXXXII. Quod omne vitium est contra naturam.
 
 
-[0494A] {#pl.51.0494a}
+[494A] {#pl.51.494a}
 CCCLXXXVI [ Alias CCCLXXXIV, ante CCCLXXXII]. 668 Quod omne vitium est contra naturam.
 Dubium non est, contra naturam esse omne 608 vitium, etiam ejus rei cujus est vitium. Quapropter quoniam in quacumque re non vituperatur nisi vitium, ideo autem vitium est, quia 669 contra naturam ejus rei est cujus est vitium, nullius rei recte vituperatur vitium, nisi cujus natura laudatur. Non enim in vitio displicet, nisi quod corrumpit quod in natura placet (Aug. Ibid.) .
 
@@ -2178,32 +2177,32 @@ CCCLXXXVII [ Alias CCCLXXXV, ante CCCLXXXIII]. 670 De poena peccati.
 ### CCCLXXXVIII Al. CCCLXXXVI, ante CCCLXXXIV. De varietate remediorum.
 
 
-[0494B] {#pl.51.0494b}
+[494B] {#pl.51.494b}
 CCCLXXXVIII [ Al. CCCLXXXVI, ante CCCLXXXIV]. 674 De varietate remediorum.
 Ut ars medicinae, cum eadem maneat, neque ullo modo ipsa mutetur, mutat tamen praecepta languentibus, quia mutabilis est nostra valetudo; ita divina providentia, cum sit ipsa omnino incommutabilis, mutabili tamen creaturae varie subvenit, et, pro diversitate morborum, 675 aliis alia jubet aut vetat: ut a vitio, unde mors incipit, et ab ipsa morte ad naturam suam et essentiam, ea quae deficiunt, id est, ad nihilum tendunt, reducat et firmet (Aug. lib. de Vera Rel. c. 17) .
 
 ### CCCLXXXIX Alias CCCLXXXVII, ante CCCLXXXV. De primo vitio animae.
 
 
-[0494C] {#pl.51.0494c}
+[494C] {#pl.51.494c}
 CCCLXXXIX [ Alias CCCLXXXVII, ante CCCLXXXV]. 676 De primo vitio animae.
 Primum animae rationalis vitium est voluntas ea faciendi quae vetat summa et intima veritas. Ita homo de paradiso in hoc saeculum expulsus est, id est, ab aeternis ad temporalia, a copiosis ad egena, a firmitate ad infirma. Non ergo a bono substantiali ad malum substantiale, quia nulla substantia malum est; sed a bono aeterno ad bonum temporale; a bono spiritali ad bonum carnale; a bono intelligibili ad bonum sensibile; a bono summo ad bonum infimum. Est igitur quoddam bonum, quod si diligit anima 609 rationalis, peccat; quia infra illam ordinatum est. Quare ipsum peccatum malum est, non ea substantia quae peccando diligitur (Aug. lib. de Vera Rel. c. 20) .
 
 ### CCCXC Alias CCCLXXXVIII, ante CCCLXXXVI. De lege omnium artium veritate.
 
 
-[0495A] {#pl.51.0495a}
+[495A] {#pl.51.495a}
 CCCXC [ Alias CCCLXXXVIII, ante CCCLXXXVI]. 677 De lege omnium artium veritate.
 Lex omnium artium cum sit omnino incommutabilis, mens vero humana, cui talem legem videre concessum est, mutabilitatem pati possit erroris, satis apparet, supra mentem nostram esse legem, quae veritas dicitur. Nec jam illud ambigendum est, incommutabilem naturam, quae supra animam rationalem sit, Deum esse; et ibi esse primam vitam, et primam essentiam, ubi est prima sapientia. Nam haec est illa incommutabilis veritas, quae lex omnium artium recte dicitur, et ars omnipotentis artificis. 678 Itaque cum se anima sentiat nec corporum speciem motumque judicare secundum se ipsam: simul oportet 679 agnoscat, praestare suam naturam ei naturae, de qua judicat; praestare autem sibi eam naturam, secundum quam judicat, et de qua judicare nullo modo potest (Aug., ibid., c. 30 et 31) .
 
 ### CCCXCI Alias CCCLXXXIX, ante CCCLXXXVII. Quo incitetur cor ad discendum.
 
 
-[0495B] {#pl.51.0495b}
+[495B] {#pl.51.495b}
 CCCXCI [ Alias CCCLXXXIX, ante CCCLXXXVII]. 680 Quo incitetur cor ad discendum.
 
 
-[0496A] {#pl.51.0496a}
+[496A] {#pl.51.496a}
 Ad discendum necessario dupliciter ducimur, auctoritate atque ratione. Tempore auctoritas, 610 re autem ratio prior est. Aliud est enim quod in agendo anteponitur, aliud quod pluris in appetendo aestimatur. Quia ergo et principium sapientiae timor Domini est (Prov. I, 7) , et per humilitatem ad sublimia gradus est; incedat humana ignorantia per fidem ut mereatur fides videre quod credit (Aug. lib. II de Ordine c. 9) .
 
 ### CCCXCII Alias CCCXC, ante CCCLXXXVIII. De divitiis, etc., non superbiendum.
@@ -2211,5 +2210,5 @@ CCCXCII [ Alias CCCXC, ante CCCLXXXVIII]. 681 De divitiis, etc., non superbiendu
 682 Divitiis flores, et majorum nobilitate te jactas, et exsultas de patria, et pulchritudine corporis, et honoribus qui tibi ab hominibus deferuntur: respice te ipsum, quia mortalis es, et quia terra es, et in terram ibis. Circumspice eos qui ante te similibus splendoribus fulsere. Ubi sunt quos ambiebant civium potentatus? Ubi insuperabiles imperatores? ubi qui conventus disponebant, et festa? ubi equorum splendidi 683 invectores? exercituum duces, satrapae, tyranni? 684 non omnia pulvis? non omnia favillae? non in paucis ossibus eorum vitae memoria est? Respice sepulcra, et vide quis servus, quis dominus, quis pauper, quis dives. Discerne, si potes, vinctum a rege, fortem a debili, pulchrum a deformi. 685 Memor itaque naturae, non extollaris aliquando. Memor autem eris si te ipsum respexeris.
 
 
-[51] {#pl.51.51}
+[51] {#pl.51.51.2}
 Scriptus forte circa annum 450 aut 451. Ms. Joliensis, De vera innocentia. Mss. Remigiano-Remensis et Joliensis, immortalitas, ut in expositione psalmi CI legitur, et ad oram editorum omnium notatur. Ms. Remig., semper est; editi in margine, perfectum est. Mss. Remig. et Jol. addunt hic, etiam, ut legitur in expositione psalmi in margine citati; qua voce tamen hic loci carent editi nostri omnes. Editio Coloniensis anni 1531 paulo aliter, Patientia Dei magna est, qua, etc.; eruditio est poenitudinis et oblatio correctionis: nulla enim Christi opera a misericordia vacant: quoniam, etc. Ms. Jol. omittit etiam post parcit; et mavult. Ms. Remigiensis, non parcit negatus . . . Eruditio enim est. Notatum legimus in margine edit. Lovaniensis et posteriorum, Eruditio poenitudinis est oblatio correctionis, sicque legi in codice scripto, qui est Lovanii in Carthusia. Ms. Joliensis, De ultionibus Dei. In mss. Remig. et Joliensi desunt haec, in hoc saeculo, et postea, in futuro; quae nec in expositione psalmi CII leguntur. Edit. Colon. vetus, De vera confessione, sive laudatione. Ms. Joliensis, Charitas Dei, ut in expositione psalmi ejusdem legitur apud Prosperum. Sic ms. Joliensis. Edit. Colon. vetus, tam salubris atque vitalis est. Ms. concinit psalmi expositio. Edit. Lugdunensis, Lovaniensis, Duac. et Colon. recentior, salubris atque vitalis est. Ms. Remigianus, dimittat, ut in exposit. psalmi. Ita editio Sentent. in Aug. append. ex ms. Colbertino. Editio Colon. vetus, unde alantur, unde satientur, ut in expos. psalmi. Editiones Lugd. et ea recentiores, unde alantur et unde satientur, omisso et loco priore. Hoc pronomen, ipsius, additur ex ms. Colb. et edit. append. Aug. Ms. Remig. et editiones eo carebant, cum tamen correspondeat sibi, paulo post in omnibus codicibus. Ms. Jol. pro, Accedendo ad Deum, habet, Accedendo ad Dominum, et illuminatur. In editione Colon. veteri, Quam obnoxium sit ad non esse tendere. Idemque et Lugdun. ac ms. Remig., Nonnumquam. Melius alii, Numquam, ut in psalm. expos. Ms. Joliensis, qui pereunt, pro, qui ad non esse tendunt. In Colon. vet., Quod Deus poenam reorum non concupiscat. Ms. Jol., Quod faciendum recte intelligit, facit. Ms. Remig., recte faciendum intelligit, etc., ut alii codices. Ms. Joliensis, cum initium sit sapientiae timor Domini. Ms. Remig., cum initio sit sapientia. Edit. Colon. vet., viventium. Ms. Jol., jam in hac vita. Expos. psalm., etiam in hac vita. Idem ms. Jol. omittit se ante abstinet, ut expos. psalm. Editi omnes, placita. Mss. Jol. et Corb., ex quo edit. app. Aug., placida. In expos. psalmi, quieta tranquillitate. Ms. Jol. omittit Deo. Ms. Colb. et edit. Aug., quid voveat, et quae vota persolvat. Ms. Jol., quid Deo voveat, et quae vota persolvat; hoc exigitur, hoc debetur, ut seipsum voveat et reddat. Imago, etc. Ita ms. Remig., qui pro offeras, habet afferas; forte ex errore. Ms. Colb. et edit. August. post Colon. vet. Aliae, quid et cui offeras. Sic ms. Colb. et edit. August. app. In expos. psalm.: Nulli malum pro bono retribuit. Tamen editi omnes, restituuntur, et ms. Remig. Jol. vero ms., restituunt. Ms. Remig., retribuerentur. Ms. Joliensis, quibus fit. Ms. Colb. et edit. app. August., fallantur dilectione. Sic et expos. psalmi, cum caeteri omnes habeant, charitate falluntur. Edit. Colon. vet., nitendum est . . . . . semper de divino. Ms. Jol., expetat adjuvari. Reliqui omnes, exspectet adjuvari. Ms. Joliensis, De angusta via; omissa voce vitae. Edit. Colon. vet., fideli spei. Ms. Jol. non habet vocem hanc, Christianae. Edit. Colon. vet., cujus opera non videntur, nisi bona . . . solus Deus judex sit, quia justus est, et inspector verus. Ms. Remig., Cum eorum quae hominis sunt incognita solus Deus judex sit justus, qui inspector est veri. Ms. Remig., a falsitate injustitiae. Edit. Colon. vet. addit, a malis. Ms. Colb. et edit. app. August., ut illi qui. Edit. Col. vet. addit, et actione. Editio Col. vet., inutiliter autem. Editio Colon. vet. addit, in hominibus. Mss. Remig. et Jol., in omnibus iniquis. Editio Col. vet. addit, sine jurgiis. Editio Colon. vet. addit hic semper. Ms. Remig., non enim illa ita. Col. vet., ulla ita. Editio Colon. vet. addit, misericordiae et veritatis. Ms. Jol. non habet vocem hanc, Domini. Editio Colon. vet. addit, cum malis. Edit. Colon. vet., nec cohortationem discretionum sequantur. Ms. Joliensis, nec exemplo, nec cohortatione dilectionis. Editio Colon. vet. addit, in tentatione. Colon. vet. editio, et sicut bono fine, id est sine vulnere, animae tentatio consummatur. Ms. Jol., et cum bono. Edit. Col. vet., De munere Dei in ascensu Jerusalem. Ms. Remig., Ad coelestis Israelitarum Jerusalem consortium non ascendunt, nisi qui confitentur, etc. Colon. vet. edit., De odio. Edit. Colon. vet., in praesentia. Ms. Joliensis, perquirant. Ms. Jol., in ipsos. Ms. Remig., in ipsis, forte pro in ipsos. Colon. vet. edit., De patientia, in quo consistat. Ms. Colb. et edit. August., meritum. Edit. Colon. vet., Non conqueri de constitutionibus Dei. Colon. vet. edit., voluerit. Colb. cod. ms., cooperante; ac inf. loco, custodia est, ordo est. Ms. Joliensis, et instantium dierum. Ms. Remig., et instantia dierum. Postea. Colon. vet. edit., perpetuitas infinita. . . . quorum erit omnium bonum, etiam quae fiunt singulorum. Editio Colon. vet., perfectio est charitatis. Ms. Joliensis addit hic Deo; et post aliquot verba, qui mandatum ejus. Emendamus ex ms. Joliensi, in quo melius exhibetur septentiae subjectae sensus quam in caeteris, ubi, de temporati scientia legitur. Ms. Joliensis, apud eum qui Edit. Colon. addit, omnium. Ms. Joliensis, immutabilis dispositio. Ms. Remigianus, quia. Edit. Colon. addit, sine vita. Ms. Jol., Sciri, ut in loco Augustini in margine citato. Codices alii nostri, Scire, cui non bene respondet caveri. Col. vet. edit., De mala voluntate et potestate. Edit. Colon. vet., efficiendi quod cupit, ex judicio ejus venit. . . . quanti mali sit quod perpetravit volens. Ms. Remig., manifesta supplicia senserit nolens, tunc agnoscit quantum, etc. Edit. Colon. vet. addit, in bonis. Colon. vet., De pari usu. Ms. Jol., De usu prosperi et adversi. Ms. Joliensis, hujus mundi. Edit. Colon. vet. addit, bona. Ms. Jol., Quod non possit male mori qui bene vixerit. Edit. Colon., De puritate animi, oppresso corpore. Colon. vet. edit., maxime quod est vulgare. Edit. Colon., De libera servitute in domino servili; forte pro, et dominio servili; caeteri codices, De humilitate justorum: non tam bene. Edit. Colon., aliquis dominus irrogat. . . . Nam etiam bonus si serviat, etc. Ms. Jol., malus etiamsi. Ms. Jol. initio, Justis quidquid mali. Codices omnes alii, praeter ms. Joliensem, De temporali: cujus lectio magis congruere sententiae visa est, ubi sine tempore dicitur esse in Deo ordo temporum. Hoc loco ms. cod. Colb. sententiam illam addit: De finibus malorum et bonorum. Scire volens in qua rerum sis parte locandus, discute quid timeas, quidve sit quod amas. Sumpta est ex libro Epigrammatum Prosperi, c. 59. Ms. Joliensis, Non parva. . . . si antequam possimus scire, etc. Nec distat Augustini liber. Non enim parvae notitiae pars est. . . . . si antequam scire possimus quid sit Deus, possumus jam scire quid non sit. Edit. Colon. vet., non adepto. Ms. Joliensis, quae cupit. . . . quod concupivit. Colon. vet. edit., Quorum sit esse cum Deo. Edit. Colon. vet., De hominibus malis odiendis. Ms. Joliensis, fallentium. Mss. Colb. et Jol. cum edit. app. August. et omnes editi in ora libri, veridicorum; etsi hi in textu posuerint, veracium. Ms. Joliensis, De quaestionibus Scripturarum. In mss. Remig. et Joliensi deest autem: nec habetur in loco Augustini. Colon. vet. edit., De oratione Christi in sanguine. Ms. Joliensis addit pronomen suo: cui ejus respondet in loco posteriori Augustini. Colon. vet. edit., De sacramentis ad malos. Ms. Joliensis Deo legit, ubi caeteri Deum. Colon. vet. edit. De laude Dei, in beneficiis et minis. Ms. Joliensis, nunc blanditur, et nunc minatur. Ms. Remig., Non enim blanditur et minatur, ubi desideratur non, et non minatur, ut in locis Prosperi et Augustini habetur. Colon. vet. edit. addit, in remedio. Ms. Remig., correctionis. Edit. Colon. vet. addit, in bonis ac malis. Colon. vet. edit. addit et calcatione. Mss. Remig. et Jol., ab auctore; idemque margini inscribitur in editis omnibus, dempto Colon. vet. Colon. vet. edit., cui si inhaeserit. Edit. Colon. vet. et Lugdun., voluit; errore manifesto ex loci sensu et Augustini libro. Colon. vet. edit. addit, in compedibus. Emendamus ex ms. Jol., cum in editis fere omnibus haberetur psallentium. Col. vet. edit., De psallentibus cum opere et voce. Ms. Joliensis, permanentis. Colon. vet. edit. addit recto Ms. Remig., confugiamus. Colbertinus codex addit utile prudenti est mundana adversa cavere. Initium est Prosperiani epigrammatis 73. Edit. Colon. vet. addit, et securitate. Colon. vet. edit. addit corporis et animae. Edit. Colon. vet., Contra superflua. Mss. Remig. et Joliensis, probabimus. Colon. vet. edit. addit, ad Deum. Ms. Jol., ita cogitationes nostrae ad aures Dei. Ms. Joliensis, mala opera exerceant; ms. Remig., mala opera exerant. Mss. Remig. et Jol., in Deum; et infra, quaerit. Mss. Remig. et Jol., non habentes. Editi omnes, non habent. Mss. Remig. et Jol., cum peccat. Colon. vet. edit., desaevitur. Ms. Joliensis, utili. Ms. Joliensis, Quid sit Deo esse vicinum. Ms. Joliensis, aut propinqui, aut longinqui sumus, et paulo post Colon. vet. edit., sicut nos separat. Colon. vet. edit. addit hanc vocem, malorum. Editio Colon. vet., tam exiguum est. Caeteri codices omittunt verbum substantivum est. Ms. Joliensis, De charitate. Editio Colon. vet., facultatis charitas. Ms. Joliensis, Dei faciens. Ms. Remig., quod opere. Ms. Remig., et inter hortorum frumenta zizaniorum. Editiones omnes sic distinguebant, avulsio differatur, quantumlibet saeviant impii. Melior est etiam, etc. August. app. editio distinctionem nostram, quae commodior visa est, prima instituit. Edit. Colon. et posteriores, peccatori. Ms. Remigianus, suam plagam. Colon. vet. edit., De profectionis (forte pro perfectionis) ascensu. Colon. vet. edit. addit titulo, in vetustate. Ms. Jol. totum sic habet, De profectu vitae praesentis. Editio Colon. vet., cujus exercitio homo corrumpitur exterior. Sub finem ms. Remigianus habet, laborem, non labores. Posteriorem hanc tituli partem praetermittit editio Coloniens. vet. Ms. Joliensis, De homine ad imaginem Dei facto. Editio Colon. vet. addit hic, etiam optimis moribus. Ms. Joliensis, De coelesti et terrena aedificatione. Colon. vet. edit. addit, et quomodo. Ms. Joliensis aliter totum exhibet, Qualiter accipi debeat, quod obliviscitur Deus. Ms. Joliensis, Qualiter videri possint mirabilia Dei. Edit. Colon. vet., obviantibus sibi. Ms. Jol., Qualiter intelligi debeat misericordia et veritas. Colon. vet. edit. addit, non in miraculis. Ms. Remig. Christianis est; et sub finem, ad quam nos. Ms. Joliensis, et patientia, ad quam nos Deus suo exemplo invitat. Ms. Joliensis, Quae sit causa recte gaudendi. Edit. Colon. et posteriores, recta gaudendi causa. Colon. vet. edit., hoc placet, non malo sensu Editio Colon. vet., tranquillum facit animum. Colon. vet edit., Quod bonum cum gaudio sit faciendum. Alii, Bonum cum gaudio est faciendum. Ms. Jol., De consortio. Colon. edit., De cohabitatione bonorum et malorum. Colon. vet. edit. non habet poenae, nec justitiae. Ms. Joliensis, Quae sit vera innocentia. Huic sententiae similia leges apud August. lib. de Spir. et Lit. cap. 8 et 14, lib. de Nat. et Grat. cap. 57, et lib. II contra 2 Epist. Pelag. c. 9, et lib. III cap. 4. Colon. recentior editio et posteriores, motu poenae. Ms. Remig. post pauca, sit innocens. Ita ms. Joliensis, et quidem aptius quam alii codices, De pharisaeo et publicano, etsi sententia haec ex historia utriusque occasionem sumpsisse videatur. Ms. Joliensis, De correctione disciplinae. Ms. Joliensis titulum substituimus antiquo, De mundana iniquitate, quem habent alii codices. Ms. Joliensis, Qualiter possit agi quod bonum est. Ms. Joliensis, Qualiter boni sustinere debeant malos. Colon. vet. addit titulo vocem bonis. Edit. Colon. vet., alieni peccati iniquitas. Ms. Joliensis, Quid sit adhaerere Deo. Colon. vet. edit., De tolerantia hominum. Ms. Jol., De tolerando nemine. Codices omnes hactenus, De artifice summo; sed clarior visa est lectio ms. Joliensis, quam substituimus. Sic ms. Jol. Antea, De Verbo Dei; generaliori significatione. Ms. Remig., non tempore accessit; et infra, quo videretur in carne. Ms. Joliensis, De intellectu capiendo. Ms. Jol., Intellectum fides aperit. Ms. Remig., Intellectui auditum fides aperit. Ita ms. Joliensis. Quod aptius visum titulo veteri, De homine victo. Colon. vet. edit., superatur; et post multa, nihil conscia pro bene conscia. Ms. Joliensis, omnia vitia superaverit. Ms. Jolien., De perceptione desideriorum. Colon. vet. ed., De perfectione. Nec male fortasse, si finis sententiae respiciatur. Ms. Jol., est perceptio desideriorum. Idemque postea, quod beatum facit. Ms. Remig. et Colon. vet. editio, Sapiens. Ms. Joliensis interserit haec, officiis medicinae, seu, etc. Ms. Joliensis, Quid praecipue diligendum sit. Ms. Jol., Quod iniquitas prius sibi quam aliis nocet. Colon. vet. edit. addit, visibilibus et invisibilibus. Ms. Jol., De miraculo visibili et invisibili. Colon. vet. edit. addit, et participantibus. Titulus in ms. Joliensi, De persecutione diaboli. Edit. Colon. vet., quam participem. Ms. Jol., Quae sint portae inferni. Edit. Colon. vet., quod periturum. Ms. Joliensis, De vitio adulationis. Sic ms. Joliensis et edit. Colon. vet. Antehac editi, laudatur auditor. Ms. Joliensis, De perversi animi malignitate. Ms. Jol., De creatura, quae arbitrio suo peccat. Ms. Remig., ut nisi noceret naturae, non utique esset vitium. Colon. vet. edit. post ista, nisi nocere naturae: quod ita non esset vitium a Deo recedere, nisi naturae cujuslibet vitium esset, cui potius competeret esse cum Deo. Colon. vet. edit. addit hanc vocem, malis. Ms. Joliensis aliter habet, De praescientia Dei. Ita mss. Colb. Remig., et Jol. cum edit. Aug. tam in libro de Civit. Dei quam in append. At editi Prosperi, commendaret. Ms. Jol. habet, nisi scisset pro, nisi noscet. Colon. vet. edit., atque in ordinem saeculorum, quasi pulcherrimum carmen, etiam ex quibusdam pulcherrimis antithetis honestaret. Ms. Remig., demonstraret. Ms. Joliensis, De conditione lucis. In Edit. Colon. vet. non leguntur sequentia, Si ergo quaerimus. . . . quia bona est. Nec habentur in libro August. de Civ. Dei. Colon. vet. edit., quo amat. Ms. Jol., qui illud diligit quod amandum est. Lugd. et posteriores editiones, in unum hominem. Mss. Colb., Remig. et Jol., edit. August. app. et Colon. vet., in uno homine, ut in lib. de Civ. Dei. Ms. Remig., consumetur. Ms. Joliensis, Quod non sit verum bonum, nisi Deus. Ms. Jol., De vero et summo bono, et de aliquo bono. Edit. Colon. vet., Alicui . . . . Et illae quae ex malae voluntatis vitio vitiatae sunt . . . . in quantum autem verae sunt bonae sunt. In libro quoque de Civit. Dei habetur, ex malae voluntatis vitio, observaturque in margine inferiori mss. plures et probae notae habere initio; quod codices nostri omnes, dempto Colon. vet., exhibent. Antehac editi generaliori sensu, Quid credi debeat. Ms. Joliensis exhibuit quod substituimus. Ms. Remig. addit pronomen ejus; idemque, prius est atque posterius . . . . ad factum, pro, ad facta. Ms. Joliensis, in operibus ejus prius dicitur atque posterius. Ms. Jol., Quod omnis creatura a Deo sit condita. Mss. Remig. et Jol. non habent ab aliquo. Sed post pauca adhibent, pro adhibeant. Idem Joliensis initio scribit minimae creaturae, pro quo alii, minimae naturae. Colon. vet. edit, Quod si angeli . . . . tamen non sunt creatores animalium, sicut nec agricolae, etc. Hactenus editi, De prima conditione mortis. Ms. Jol., De prima corporis morte. Sensu pleniori, addita a nobis voce, et secunda. Per primam autem corporis mortem intelligit Augustinus, ex quo Prosper sententiam hausit, eam quae animam sejungit a corpore; per secundam vero illam sine fine poenalem, quae, ut alibi ait, invitam animam tenet in corpore. Ms. Jol., ita justitia bene, non tantum bonis, sed etiam malis. Quo propius accedere videtur ad locum libri de Civit. Dei. Mss. Remig. et Corb. et ex illo edit. Aug., nondum. In libro de Civ. Dei, etiam non, ut omnes alii nostri codices. Hunc titulum hausimus ex ms. Joliensi, qui subjectae sententiae magis convenire visus est quam qui in antehac editis, Quod omne peccatum sit mendacium. Ita emendamus ex ms. Joliensi, Colon. vet. edit. et libro ipso in margine citato, cum editi alii habeant, de suo mendacio, etiam append. Aug. et mss. Colb. et Remig. Ms. Joliensis, De affectione hominis. Alias editi, De diversa voluntate affectionum. Titulum clariorem ex primis sententiae verbis expressimus. Ms. Joliensis, motibus. Sat bene, cum August. libro illo dicat, perversos habebit hoc motus. Alii omnes, moribus. Ms. Joliensis, De reparatione liberi arbitrii. Ms. Jol., non potuit reddi. Particula tunc abest a mss. Remig. et Joliensi et Vulgata nostra, cum tamen habeatur in Graeco textu Evangelii Joan. VIII, 36. Ms. Jol., Qualiter sursum cor habere debeamus. Ms. Remig., non habetur. Colon. vet. edit., non ideo habetur. Melius in textu, ut in cap. libri de Civ. Dei legitur. Ms. Remig., ut apud Aug. de Civit. Dei, propter hanc. Alii codices nostri, propter hoc. Ms. Joliensis, ut in libro de Civ. Dei, ut digna est. Sic ms. Joliensis. Alii omnes, Quod solus Deus bonus sit, aut solus Deus bonus. Sic ms. Joliensis, complendo caeterorum titulum, De civibus terrenis. Ms. Joliensis, Qualiter accipi debeat ira Dei. Ms. Remig., recta praescientia. Edit. Colon. vet., Lugd. et Lovan., praesentia. Melius cum mss. Colb., Remig. et Jol. Duac. et Colon. conformiter Augustino, praescientia. Ms. Joliensis, De inimicis Ecclesiae. Antehac editi plures, propter summum, nullo recto sensu. Corrigimus ex mss. Remig. et Jol. et editione Colon. vet. juxta textum Augustini loco in margine citato, propter se ipsum. Ms. Joliensis, De Natura boni. Editi nostri omnes habebant justus. Emendatur ex ms. Remig. et libro de Civ. Dei; emendatum jam erat ex ms. Colb. in edit. append. t. X Aug. Ms. Joliensis, de pace domestica. Colon. titulo vulgari de concordia et obedientia, addit, imperantium et subditorum. Edit. Colon. vet., Sed in Domino justi viventes ex fide . . . . peregrinantes . . . . sed providendi beneficio. Ms. Joliensis addit, nomine et. Ms. Joliensis. De veris patribusfamilias. Colon. vet. edit., qui dominantur . . . . qui serviunt. Ms. Joliensis, Qualiter honor accipi debeat. Ms. Jol., quaerat. Alii omnes, quaerit. In libro de Civit. Dei utrumque, quaerit et suscipit, in indicativo legitur. Colon. vet. editio, unde otium sanctum quaerat, quaerat directionem veritatis, etc. Colon. vet. edit., De venia unde constat beata vita. Alii, De venia. Ms. Joliensis, De justitia hominum. Colon. vet. edit., non tamen tanta est in hac vita, ut potius per remissionem peccatorum constet quam per fidem virtutum. M. Joliensis, De colluctatione vitiorum. Colon. vet. edit., tollit. Ms. Remig., pellet. Ms. Joliensis, De occultis operibus Dei. Alii, De causis incognitis. Addidimus, operum Dei, ex prioribus verbis sententiae ipsius. Sic mss. Remig. et Jol. Editi omittunt praepositionem In. Ita ms. Joliensis. Alii codices, De negligentiis. In ms. Joliensi haec verba, Nemo invitus, etc., novam sententiam constituunt, cui praefigitur titulus, Quod nihil prosit homini, si invitus bene faciat. In aliis codicibus haec cum antecedentibus in sententiam unam coaluerant. Colon. vet. editio, bonum facit. Aptior visus est titulus ms. Joliensis, quam qui praeferebatur in aliis codicibus, De humana societate. Et hoc plenius sensum sententiae Prosperi repraesentat, quam De diligendo Deo, quod alii codices praeferebant. Edit vet. Colon., qui numquam ante dimittit te, nisi dimittatur. Ms. Joliensis, Quod solus Deus corrumpi et immutari non possit. Ms. Remig., bona essent, neque si bona non essent, corrumpi possent, quae si summa bona essent, incorruptibilia essent. Colon. vet. edit. Neque si bona non essent, corrumpi possent; quia et si summa bona essent, incorruptibilia essent. Sic ms. Joliensis. Alii omnes, De incommutabili Deo. Ms. Joliensis, nulla est substantia quae auctorem Deum non habet. Ms. Joliensis, Itaque, alii omnes, ita. Colon. vet. editio, omisso ita, quia quod auctorem Deum non habet, non est aliud quam desiderium aut actio inordinatae voluntatis Ms. Joliensis, De spiritali sapore. Mss. Remig. et Joliensis, non minuerentur. Idem in margine notarunt editiones omnes. Ms. Joliensis, cumque una non est tota, non est. Hic locus ex Augustini capite fit clarior, sic habente: Et ideo sunt duae voluntates, quia una earum tota non est, et hoc adest alteri, quod deest alteri. Alias editi, religioso. Ms. Joliensis melius, benigno. Mss. Remig. et Jol., studuerit. Alii codices studeat. Prioribus favet locus libri Confessionum in margine citatus. Ms. Joliensis, De beata vita. Sic ms. Joliensis. Alii omnes, De forti patientia. Ita ms. Jol. Alii codices, De copiosa egestate. Colon. edit. vet. addit, in oratione. In cap. citato in Augustino summatur, Difficilis inquisitio veri. In Ms. Joliensi plenior est sensus quam in aliis, ubi De aeternitate. Ms. Joliensis, De vera pace. Ms. Remigianus, sis tibi. Ita quoque in Augustini libro citato. Ms. Joliensis, De vera patientia. Alii, Ne juste, forte justus melius legeretur, flagellatus, doleat. Ms. Remig., meliorem. Ms. Joliensis, De vera poenitentia. Haec duo, in pace, adduntur in edit. Colon. vet. Ms. Jol., De providentia pacis. Colon vet. edit. supplet vocem hanc, duplici. Ms. Jol., Qualiter accedi debeat ad altare. Ms. Joliensis, De vero et perfecto fine. Alii omnes, De Lege. Plenior sensus evadet, si legatur, De fine Legis, ex primis verbis sententiae. Vocem hanc poena sumimus ex ms. Joliensi. Alii habebant tantum, De mala conscientia. Ms. Jol., De conscientiae poena. Ms. Remig., in qua Deus non habetur, consolatio, etc. Ita ms. Joliensis, et quidem melius et clarius quam quod caeteri omnes, De aegro. Colon. vet. solus habet, De aegro interficiente medicum. Sic legitur in mss. Corb. et Joliensi, et August. tom. IV et in tom. X, append. In Prosperianis codicibus, Quid gravius peccato aegri, quam. Ms. Joliensis, Qualiter verbum debeat audiri. Ms. Joliensis, Verbi Dei . . . animalium. Ms. Remig. scribit etiam animalium, et postea, quae ab hoc. Ms. Jol., munda dicuntur . . . quae alvo cordis. Colon. vet. edit., et non pigeat cogitare de his. Ms. Jol., De imperio animae. Alii, De anima rationali. Ms. Jol., subdiderit. Ms. Jol., De misericordia et veritate. Forte plenius legeretur, Unde homini misericordia et veritas. Ita ms. Jol. Alii, De bonis Ecclesiae filiis. Ms. Jol., Qualiter possidenda sit terrena substantia. Ms. Remig., illuditur. Ms. Jol., aeterna. Alii, Christi. Ms. Jol., De prosperitate et adversitate terrena. Colon. vet. edit., quae frangant. Ms. Remig., declinare a peccato. Ms. Joliensis, De occulta vita sanctorum. Edit. Colon. vet., nec visibile est, nec corporale est. Ms. Remig., in abdito. Ms. Remig., Qualiter amandi sunt inimici. Ms. Jol., quod ideo. Ms. Jol., De resurrectione. Ms. Jol., incitatur. Ms. Jol., De probatione justorum. Edit. vet. Colon., excoquuntur homines tribulationibus. Ms. Jol., De libero arbitrio. Ms. Remig., perdet. Ms. Remig., De fine perfectorum. Ms., Qua cautela sint recogitanda peccata. Col. vet. edit., ad recordandum (forte a recordando) cum quadam delectatione de praeteritis. Ms. Jol., Amandum ut a veritate vincamur. Ms. Remig., ad correctionem superet te. Edit. vet. Colon., nolentem. Ms. Jol., superet veritas nolentem; nam et volentem et invitum ipsa superabit. Ms. Jol., Non posse impunita esse peccata. Col. vet. editio addit hic, in judicio. Ms. Jol., Deo vindicante; alii, judicante; priori favet locus August, citatus. Sic Ms. Jol., cum alii habeant De misero. Ita Ms. Joliensis. Alii omnes, De remediis tribulationum. Ms. Remig. et Jol., istius vitae. Ms. Remig., praecepit et promisit. Ms. Jol., accipiet charitas. Ms. Jol., De provectu fidelium per tentationes. Alii tantum, De provectu bonorum. Ms. Jol., sine probationis examine; et paulo post, Ms. Jol. nisi vicerit . . . . nisi certaverit. Editio vet. Colon., Nec certabit, nisi inimicum habens. Ms. Jol., De praenuntiationibus prophetarum. Ms. Remigianus, praedicabantur. Ms. Remig., De cultu idolorum. Mss. Remig. et Jol., non colet; et antea Jol. ms., Si vigilet anima. Ms. Jol., De resurrectionis veritate. Colon. vet. edit. discreta; et sub finem sententiae, quae donat omnia. Ms. Jol., Qualiter sitiendum sit Deo. Ms. Jol., et carnis necessaria. Plures ex editis et ms. Colon., ipse facit. Emendamus ex ms. Remig. et Jol. et edit Colon. vet., Augustino dicente loco citato, qui fecit ambas res, ipse pascit ambas res. Haec verba in otio et actione, non inutiliter addit Colon. vet. editio. Ms. Jol., Quo studio meditandum sit de Deo. Ms. Jol., dum vacat. Ms. Jol., De simulationis malo. Alii, De simulata innocentia. Ita habet ms. Jol. Alii generalius, De lumine. Ms. Jol., quid inveniat; et post pauca, ms. Remig., et in tenebris. Sic ms. Jol. Alii, De praecepto Dei. Edit. Colon. vet., quia quod quis timendo facit, serviliter facit; nec est animus rectus, quando mallet, etc. Ms. Jol., De mutatione Adam. Melius forte, De mutationibus oppositis. Ad plenam sententiae subjectae intelligentiam addimus, et conversione fidelium, auctoritate textus nostri. Ms. Jol., De unitate Trinitatis. Ms. Remig., substantia et unitas. Ms. Joliensis, Nullam mali esse naturam. Colon. vet. edit., Quod mala sint creata. Non bene, ut videtur, nisi legas cum negante particula. Ms. Remig., Cum utique. Ms. Jol. post pauca a prima manu, factae sint; et infra Colon. vet. edit., id appetens. Ita ms. Joliensis. Alii, De iniquitate diaboli. Colon. vet. edit., victo. Melius, vincto. Alludit enim ad locum, Matth. XII, 29: Nemo in domum fortis intrat, et vasa ejus diripit, nisi prius alligaverit fortem. Idem postea, non quod non habuit proprium, sed quod rapuerat alienum. Auferendo enim Christus de magna domo ejus quae perierant, non furtum fecit. Aliorum lectioni favet quod ait August. loco citato in margine, respondet tibi (Dominus) vasa ista de magna domo mea perierant; non furtum feci, sed furium recepi. Colon. vet. edit., profunditatis iniquitas; et eadem circa finem, perdit confessionem, et aditum confessionis. Haec, confessionem, et in nullo alio codice habentur. Ita ms. Joliensis. In aliis, De auxilio Dei. Ms. Joliensis desideria movet. Ms. Joliensis recte addidit vocem istam, divitibus. Ms. Joliensis, De profectu fidelium. Ms. Jol. et Colon. vet. edit., perseveraverit. Ita Ms. Joliensis. Alii omnes generatim, De Deo. Suspicamur legendum, Omnis in Deo locus est, aut Nullus sine Deo locus est: tum ex titulo ms. Joliensis, tum ex ipso Augustini textu: Ego si mihi alium locum elegero, salvus esse non potero. Elige certe homo, si inveneris, munitiorem. Non est ergo quo fugiatur ab illo, nisi ad illum. Si vis evadere iratum, fuge ad placatum. Ms. Joliensis, Quod duae vitae sint. Ms. Colon. vet. edit., si deserat Christus. Sic ms. Joliensis. Alii, De homine. Ms. Joliensis, ab illo habet. In Augustino, apud illum, ut in aliis codicibus. Mss. Remig. et Joliensis, ab arbore prohibuit. Ms. Remig., sola sibi obedientia. Ms. Remig. et Colon. vet. edit. cum recentioribus nonnullis, incidit in poenam. Mss. Jol. et Colb. cum edit. Lugd., Lovan., Duac. et Colon., et Append. Aug., incidit poenam. Aug. in Psal., invenit poenam. Ita ms. Jol. Alii, Quomodo erudiantur boni. Ms. Jol. addit Quod non sit gloriandum. Mss. Remig. et Jol. auctoritate addimus vocem usus. Ms. Joliensis, Non curet regiam potestatem. Nec male, si inspiciantur verba haec Augustini, loco citato: Noli aviditate imperandi ponere tibi ante oculos provincias latissimas, qua tua regna diffundas, terram quam portas rege, unde idem ms. pro titulo praefigit huic sententiae, Qualiter non curemus regiam potestatem, et in textu, novit pro noverit. Alii codices, de poena et justitia. Reliqua supplet ms. Joliensis. Ms. Joliensis, Hoc colit homo quod diligit. Forte melius in aliis legeris, Quomodo Deus diligatur; non, Quid diligatur. Addimus vocem hanc, recto. Ms. Jol., De quaerendo Deo. Haec addenda credidimus ad pleniorem sensum. Ms. Jol., De benevolentia justi, et vindicta impiorum. Melius utroque forte, Quomodo laetetur justus de vindicta impiorum. In fine sententiae Ms. Jol. multos converti absque voce hac posse. Ms. Joliensis, De vincendo in bono malum. Alii, De simulatione, scilicet, dilectionis inimici, aut, pacis cum inimico. Colon. vet. edit., De opere amoris et timoris. Sic ms. Joliensis. Caeteri, De felicitate. Ita ms. Joliensis. Alii, De divite paupere. Ms. Remig., quidquid est. Ita Aug. in psalmum citatum. Ms. Joliensis, De gradibus ascensionum ad Deum. Colon. vet edit., De ascensu ad Deum. Ms. Joliensis, contemnendo recedis. Idem sub finem, si quae Deo; alii, quia quae Deo. Ms. Joliensis, Quando aliquid mali poscitur, Deus. Et in textu sententiae, aliquid mali, ubi alii codices habent, aliquid male. Ms. Joliens. et edit. Colon. vet., vera; ut apud Aug. Alii codices, verum. Colon. vet. edit., occultamus. Ita post August. in hoc libro mss. Remig. et Jol. Alii codices nostri, cum ait. Ita ms. Joliensis. Alii vero, De libero arbitrio. Colon. vet. edit., quod, hic et paulo post. Sic ms. Jol. Alii, De lege et peccato. Ms. Joliensis, Sciri enim . . . . . quam caveri, ut in libro August. unde sumpta est sententia. Colon. vet. edit., de charitate procedit. Ms. Remig., de charitate radice procedit. Sic ms. Joliensis. Alii libri, De lege. Colon. vet., De lege in natura. Mss. Remigianus et Joliensis aliter habent locum istum: scilicet post, naturaliter faciunt, superato vitio quod naturae praesidium legis abstulerat. Augustini verba sunt, loco citato in margine: Proinde naturaliter homines quae legis sunt faciunt; qui enim hoc non faciunt, vitio suo non faciunt. Quo vitio lex Dei est deleta de cordibus: ac per hoc vitio sanato, cum illic scribitur, fiunt quae legis sunt naturaliter. Ms. Jol., inscribitur. Apud August., negata sit gratia. Ms. Joliensis, Quod non gloriemur de habitis, tamquam non acceptis. Ms. Joliensis, in eo quod. Mss. Remigianus, captivavit, et infra, Nam aut non vere habet. Sic ms. Joliensis. Alii, De homine et superbia; alii, De hominis superbia. Colon. vet. edit., De superbia inobedientiae. Ms. Remig., Sed quia mortalis (forte immortalis) esse voluit. Ms. Joliens., et inobedientia superbiae. Ms. Joliensis supplet et praemio. Ms. Jol. addit vocem Dei ad titulum De Sapientia aliorum codicum. Colon. vet. edit., De sapientia in contemplando. Forte plenius diceretur, Quare sapientia Dei ad homines venerit per carnem. Aut, Cur sapientia Dei incarnata sit. Ms. Jol., De odore bonae famae. Sic mss. Remig. et Jol., conformiter textui Augustini loco citato in margine. Alii codices, quam quisque . . . . . haurit, dum Christi, etc. Ita ms. Joliensis. Alii codices, De cupiditate. Alii, praeter ms. Jol., De eloquentia insipientis. Ms. Remig., insipientiae eloquentia. Ms. Joliensis, De indole ingeniorum. Alii, De ingenio: addimus priori, bonorum, ex textu sententiae. Ms. Remig., si aperire potest. Sic ms. Joliensis. Reliqui, De homine peccatore. Ms. Jol., Ego sum via, veritas, et vita. Alii, De incommutabili bono. Titulum a nobis substitutum ex libro Augustini citato, ut pleniorem, hausimus. Ita ms. Jol. et liber August. citatus in margine. Caeteri, glutinante. Sic ms. Jol. Alii, De mendacio et fallacia. Ms. Jol., Quid distet inter temporalia et aeterna. Col. vet. edit., De diligendis aeternis bonis et temporalibus. Ms. Jol. addit aliquid, quod legitur in Augustino; alii non addunt. Idem postea, habeatur . . . . animam, pro eo quod in caeteris, habetur, et animum. Ms. Jol. se habet, ut in August. loco citato in margine. Codices alii, de se habet. Mss. Rem. et Jol., adepta sit. Jol. vero postea credit . . . . desiderat. Alias editi habebant et inedia. Melius fastidio; quod distinguitur contra famem in textu sententiae. Ms. Jol., De quaerentibus et non quaerentibus veritatem in Scripturis. Colon. vet. edit., De fame et inedia spiritali in Scripturis. Ms. Remig., charitatem quam quaerunt. Antea editi, peccatorum. In margine notarunt, piorum Duac., Colon. et his posteriores. Melius postremum hoc legi suadet textus sententiae. Ms. Jol. pro titulo habet priora verba, Non sunt condignae passiones hujus temporis, etc. Mss. Remig. et Jol., ad futuram, ut in Augustino; alii, superventuram. Sic ms. Joliensis. Colon. vet. edit., quantulum erit ad illud; caeteri, quantillum erit ad illud quod. Aug., quid faciet ad id quod accepturi sumus? Quibus propius accedere visa est lectio ms. Jol. Colon. vet. edit., quod aufertur. Ms. Joliensis, vivi. Quod verbum est in Augustino; etsi quidam codices etiam ibi habeant vinci. Colon. vet. edit., et fidelis, fine temporalis mali, transit. Edit. Duac. et seq. in margine scriptum habent majus est; et post pauca. ms. Jol., sed impletur. Colon. vet. edit., ut diligatis invicem. Hactenus editi, De flagello. Ms. Jol., De flagellis Dei. Priori Colon. vet. addidit etiam vocem Dei. Ms. Remigianus, eligit. Ms. Joliensis, non eligit. Idemque in ora libri scriptum legere est in Lugdun. et omnibus posterius excusis, etiam in append. tom. X August. Mss. Remig. et Joliensis, de gratia ejus, omissa voce hac, misericordiae. Ms. Joliensis, De labore piorum. Ms. Jol., De miseria generis humani. Ms. Remig., ad justum Dei omnipotentis. Ms. Remig., De omnipotentia Creatoris. Pro hac voce, omnitenentis, hanc omnipotentis, in margine notant edit. Duac. et Colon. cum recentioribus: at utramque usurpaverat August. loco illo: Creatoris namque potentia et omnipotentis atque omnitenentis virtus. Ms. Joliensis, quo simul . . . . usque ad finem. Ms. Remig. et Jol., Idque etiam. Aug., Et illud. Ms. Joliensis addit, Deum; quae vox habetur etiam in libro August. Ms. Joliensis, nullam naturam conderet. Sic in Augustini opere legitur, novam naturam ulterius nullam conderet. Alii codices nostri, ut jam nullam novam conderet creaturam. Ita ms. Joliensis. Alii libri, De vero sabbato. Ms. Jol. addit praeposit, in, cum Augustini libro. Ms. Remig., et eis quae. Emendamus ex ms. Joliensi, qui concinit loco Augustini citato. Alii codices nostri, quae. Ms. Jol. addit etiam; item ms. Remig., qui ita habet, et ideo certa etiam bonis illo est quia nos beatificamur. Colon. vet., in Deo est, ubi alii, in illo est. Mss. Remig. et Jol. cum August. addunt nos. Idem Jol. et Aug. postea, non ipse bono; quo loco alii codices nostri, non ipse eo. Ms. Jol., nullo alieno. Ms. Jol., De cursu temporum. Colon. vet. edit., Facta creatura, motibus. Ms. Jol. omittit Factae, et incipit, Creaturae motibus. Idemque iterum habet tempora, ut et August. Caeteris semel habentibus. Ms. Jol., tempus ullum omnino non esset. Alias editi, omnia Dei arbitrio regi. Ms. Joliensis, Quod abjectissima etiam divina providentia regit. Sic ms. Joliensis, sicut legitur in libro Augustini. Caeteri, quod post paululum mittendum est. Colon. vet. edit., sic confirmat. Mss. Remig. et Jol. supplent vocem totam, qua carebant editiones Prosperianae, quae tamen legitur in loco Augustini citato. Sic ms. Jol., qui tamen habet, in spiritalibus. Alii codices, De anima rationali. In libro August., in spiritalibus natura maxime excellunt. Editi nostri omnes, sapiant. Mss. Remig. et Jol. post Augustinum, sapiat. Colon. vet. edit., in ea debet regi (f. erigi) quae spiritalium naturam maxime excellunt, et quae sursum sunt sapiunt. Sic ms. Joliensis. Alii, De miraculis naturalibus. Ms. Joliensis cum Colon. vet. edit., consuetudini. Alii, consuetudine. Ms. Joliensis, contraria videntur insolita. Mss. Remig. et Jol., hoc est in natura quod ipse fecit. Colon. vet. edit., cum hoc est natura quod ipse fecerit. Ms. Joliensis, Omne corpus in aliud, in animam vero numquam mutari posse. Colon. vet., De incommutabili mutatione animae in corpus. In mss. Remigiano et Joliensi post sententiam 285 (alias 284 praecedente), titulus est, Quod naturale sit nobis velle vivere. Cui subjicitur sententia haec: Naturale nobis est velle vivere, male autem vivere jam non est naturae, sed perversae voluntatis, quam juste poena consequitur; quae decerpitur ex libro septimo de Genesi ad litteram cap. 27. Aberat vero ab omnibus editionibus. Ita ms. Jol. Alii, De merito, ut Colon. vet., aut, De merito voluntatis, ut reliqui. Vox haec continuo additur hic a ms. Remigiano, et habetur in Augustini loco, hic citato in margine. Ms. Joliensis, De utilitate serviendi Deo. Colon. vet. edit., De utilitate hominis obediendo Deo in incognitis. Ms. Joliensis, dimisit . . . . laudatur. Ms. Remig., Lugdun. et posteriores editiones, in poenam. Mss. Colb. et Jol., edit. vet. Col. et append. tom. X Aug., in poena; immo et locus ipse libri citati in margine. Ms. Jol., De cupiditate et potestate nocendi. Sic post Augustinum ms. Jol. Ms. Remig. cum Colon. vet edit., et haec abdita altaque (Colon., ejus) justitia. Alii codices, et haec abdita altaque ejus judicia. Ms. Jol. et Colon. vet. edit. addunt Quantum et aliis libris. Colon. vet. edit., quanta sit miseria. Ita conformiter Augustino editio append. to. X ejusdem. Mss. Remig. et Jol., quo possint caveri. Editi alii omnes, post vocem hanc medicinam, talia devitandi valeant ad exemplum quae possunt habere. Ms. Joliensis, Quod creatura alia bona, alia melior. Mss. Remig. et Joliens. post August., cohibitione, cum superius dictum sit, cohibere. Alii omnes, coercitione. Ms. Jol., Quod opera Domini exquisita sint in omnes voluntates ejus. Ms. Remig., etiam misericorditer; et infra, etiam de bonis malorum. Colon. vet. edit., seipsum ad fruendum praebet bonis, multa bonorum suorum largiens . . . consulens autem bonis. Ms. Jol. et Colon. vet. addunt, et invidientia aut invidia. Ita ex ms. Joliensi sic habente, Qualiter divinitas habitet in Christo corporaliter; et aliorum librorum titulo, De plenitudine divinitatis in Christo. Ms. Remig., umbra futuri. Ms. Joliensis et Colon. vet. edit., in illis umbris. Alii libri nostri carent praepositione in, quae tamen habetur in August. Edit. Colon. recentior, cum ea posterioribus, ipsa sit veritas. Ms. Joliensis, De pietate actionis in hac vita. Ms. Remig. omittit hic praepositionem, in, quae legitur in aliis codicibus Prosperi, et in append. tom. X Aug., non vero in libro in margine citato. Colon. vet. edit., cogitationibus. Ita ms. Jol. In aliis, vitium nisi in, aliquo bono esse non potest. Ita ex Augustini libro mss. Remig. et Joliensis. Alii omnes, in quantum natura, bona est. Ms. Joliensis, De mercede et gloria bonorum operum. Apud August., quo absolutus est ipse. Sic ms. Jol. Alii, De Adam primo et secundo. Mss. Remig. et Jol., propaginis. In Aug., qui ex illo successione propaginis; etsi alias ex illa legeretur. Editi Prosperiani, ex illa successione propagatus. Ms. Remig., gratia largiente. Ms. Jol., De regeneratione. Ms. Jol., non ex homine. Sic quoque in libro August. citato in margine. Ita mutamus auctoritate mss. Remig. et Jol., pro renati, quod habetur in editis nostris: quamquam et hi, a Lovaniensi, margini inscripserint Alias regenerati. Haec verba, malum: quia nisi in aliqua natura ullum esse non potest vitium, supplemus ex ms. Remigiano et textu Augustini, licet exciderint a caeteris codicibus nostris. Ms. Jol. habet tantum, nullum potest esse vitium. Ita ms. Jol. post August. librum. Alii codices nostri, sensit. Haec verba, Deus mortem non fecit, et legitur, addimus auctoritate mss. Remigiani et Joliensis, qui plenius locum Augustini citatum exhibent. Ita ms. Joliensis juxta textum Augustini, et app. tom. X ejusd. Alii codices nostri, cum in textu ponant poena peccati, in margine indicant vocem damnati. Sic ms. Jol. Caeteri codices, De opere in quacumque natura. Duac. et Col. et recentiores habent morbidum. Cum tamen et Augustini locus tam in Opere Imperf. quam in Sententiis, et alii codices nostri habeant morbidus. Sic etiam scribi debere putavimus, cum sane subintelligi facile censeatur homo, qui talis nascatur: immo post aliquot lineas expresse habeatur, ubi ms. Jol. omittit vocem ipsius ante hanc hominis. August. habet, contagioni peccati originalis. Ms. Jol., Quod parentes aggravant et relevant originale peccatum. Ms. Joliensis, De misericordia Dei. Ms. Remig., non possit: ut in August. epist. Alii, non posset. Ms. Jol., Quod inexcusabilis est omnis peccator Ms. Remig., in utrumque. Ms. Jol., Quod plus sit agi quam regi. Sic ms. Jol. Caeteri, De resurrectione. Ms. Joliensis. De bonis quae facit Deus in homine. Colon. vet. editio, quam Paulus qui nondum habebat. Ms. Remig., fecit meritum . . . . fit praemium. Ita ms. Jol. Caeteri, De mortalitate Christi secundum carnem. Haec vox bonis aberat a Lovan., Duac. et Colon. recent. Restituitur auctoritate mss. Remig. et Jol., ac edit. Colon. vet. et Lugd., conformiter textui Augustini. Sic ms. Jol. Alii, De natura et gratia. Ms. Jol., De fide. Ms. Remig. et Jol. et Colon. vet., sicut habere charitatem. Idem Remig. codex, gratia est fidelium. Ms. Jol., praeparatur . . . praeparatur. Ms. Remig., investigabiles enim. Ms. Remig. et Colon. vet., Investigabilis: eadem Colon. edit. quae gratis liberat, et veritas quae. Sic ms. Jol. Alii, De auxiliando. Ms. Jol. post Augustini epistolam citatam hic in margine, quemquam. Prosperi codices alii quidquam. Edit. vet. Colon. cum August. epist. citata, Si quiquam. Alii codices nostri, etsi cuiquam. Ms. Joliensis, De contemptu mundi. Ms. Jol., ostendit peccatum; et statim ms. Remig., non tulit. Colon. vet. editio juxta locum August. addit, se, quo carent alii codices nostri. Ms. Joliensis, A nobis peccatum, a Deo habere justitiam. Ms. Jol., De operatione Patris et Filii. Editio Colon. vet. hic inserit, nec seorsum facit: omittitque postea, majestas, potestas, quae sunt aliorum librorum et Augustini. Ms. Joliensis, De regenerationis gratia. Ms. Remigianus, Ne fidem quae per dilectionem operatur male vivendo amittas, habe. Ms. Jol. post, sanctitate, omissa particula et, tenens., etc. Duac. et Colon. cum recentioribus in margine indicant ave. Ita ms. Jol., caeteri, De veritate. Ms. Remig., totum vere. Ms. Remigianus, falsi hujus. Colon. vet. edit., Tanta est charitas. Hic Augustinus dicit, recte habentur omnia. Quae vox recte in mss. Augustini omittitur. Ita ms. Joliensis cum Augustino hic loci. Reliqui nostri codices, esse se aequalem. Mss. Remig. et Joliensis, Hoc est enim, relinquere. Idem Jol., aut recessit. Ms. Jol., Sicut de Adam Eva, ita de latere Christi fit Ecclesia. Ms. Joliensis, Dormivit Adam. Ita mss. Remig. et Jol. cum loco August. in Joan. Evang. Alii omnes etiam append. t. X, Dormiente Adam. Ms. Jol., ut in loco Aug. citato, percutitur. Caeteri, perforatur. Ms. Jol., quibus fiat Ecclesia. Ms. Remig., vivificantur. Ms. Jol., Quid fiet homo, pro quo Deus factus est homo. Ms. Jol., Quod Deus sit invisibilis. Quod parum accedit ad sensum sententiae, cui, in Deo addimus majoris perspicuitatis gratia. Edit. Colon. vet., in visibilia attendas. Editi omnes, domus ista. Mss. Remig. et Jol. non habent pronomen ista, nec locus August. in Joan. Evang. Ms. Remig., profluit. Edit. Colon. vet. perfunditur. Ms. Jol., De anima carnalia appetente. Mss. Remig. et Jol., oculusque sit animae. Ms. Remig., quidam sunt carni. Ms. Jol., animae, quod in ea. Reliqui, animi, quod in eo. Edit. Colon. vet., motibus ejus. Ms. Joliensis, Quod in nobis sit orandum. Colon. vet. edit., Quid supplicaturus, . . . requiris. Ita Ms. Jol. caeteri, De homine interiore. Mss. Remig. et Joliensis, et non omnibus una facultas est. Editi, et non omnium facultas eadem. Ms. Remigianus, discretionum. Sic ms. Jol. Alii, unus est intentionis affectus. Ms. vero Remig, unius est intentionis ei effectus. Ita Mss. Remig. et Jol.; caeteri, quod mens potest. Ms. Joliensis, Quomodo Filius dicitur habere vitam in semetipso. Sic ms. Jol. et edit. Colon. vet. Alii vero, Dei Filius Deus habere vitam in semetipso, sicut Pater habet, non participando adeptus est, sed nascendo. Colon. vet. edit., ut consempiterna, non una quidem persona, sed una sit Deitas. Sic ms. Jol.; caeteri, De judicio. Ms. Jol., in cujus mansuetudinem saevierunt. Remig., in cujus mansuetudine saevierunt. Alii in textu, fremuerunt; in margine, saevierunt. Ms. Remig., quia etiam homo factus est, ei dedit. Ita ms. Jol. Alii, De voluntate Dei, ut Colon. vet.; vel, de voluntate Dei et hominis, ut reliqui. Ms. Joliensis, De Verbo Dei. Ms. Remig., Verbum ejus, quod est Christus, inveniet Verbum ejus, caeteris omissis. Sic ms. Jol. Alii, De corpore Christi. Ms. Jol., Qui accipiant et qui non accipiant corpus Christi. Colon. vet. edit., et poculum vitae accipit. Ms. Jol., Nec carnem Christi manducat. Ms. Jol., De falsa felicitate malorum. Ms. Remig., quod utique Deus non sinet. Alii, omissa voce Deus, non sinet. Ms. Joliensis, non sinit; nec male, cum dicat Augustinus, numquam hoc permittit Deus. Melius legeretur, ignoratur post Augustinum: quod in margine indicant editi Duac., Colon. et posteriores, si mss. Prosperi suffragarentur. Ms. Jol., Aliud esse migrare corpore, aliud corde. Ms. Jol., Quod Christi nomen a chrismate sit. Ms. Jol., De tenebris interioribus. Alii, De lumine, quibus adjecimus vero. Haec duo verba, sed interiorum, supplemus auctoritate ms. Remigiano-Remensis etiam solius, quia in Augustini loco citato hic in margine leguntur, et sensui sententiae sunt necessaria. Sic ms. Jol. Alii vero, De incarnatione verbi. Colon. vet. edit., et potentiam negat qua creatus est, et medicinam negat qua creatus est . . . . . est Deus Christus: est et homo Christus. Aequalis Deo Christus, aequalis Patri, unum cum Patre, aequalis homo Christus Virginis filius, trahens de homine mortalitatem, non autem iniquitatem. Ms. Joliensis, Filii. Ms. Remig. et Colon. vet. edit., Missus Dominus a Patre. Eadem Colon. edit., et invisibili deitate haec (f. hoc) fuit in hunc mundum venire, quod appareret. Haec verba, quia videretur, addimus ex mss. Remigiano et Joliensi, et ex ipso textu Aug. in Joan. Evang. In aliis codicibus Prosperianis non habentur. Ms. Jol., Credendo ergo capitur, quod nisi capitur (forte creditur) numquam intelligitur. Ita ms. Jol.; caeteri, De Patre et Filio. Ms. Jol., diceretur. Ms. Remig., dicere de diverso potest. Ms. Jol., Unde aequalis sit Filius Patri, et unde minor. Edit. Colon. vet., Utrumque noverimus esse in Christo, et unum quo. . . . . et unum quo illo major est Pater. Ms. Joliensis, Quomodo multi sint cor unum, et anima una, et de unitate Trinitatis. Colon. vet. edit., De unitate dilectionis. Ita legimus in mss. Remig. et Jol. In editis, sed ubi per dilectionem fidemque adhaereant Deo. Colon. vet. edit. pergit, una anima et unum cor fiunt, et post aliquot lineas, ut indifferens Trinitas unus Deus, et unum lumen et unum principium. Sic ms. Jol. Alii, De doctrina Patris ad Filium. Antea editi, sed temporalis doctrina est intemporalis essentia. Colon., intemporalis doctrinae, etc. Mutavimus ut in textu intemporalis doctrina, sic exhibente ms. Remigiano, Joliensi quoque scriptum praeferente, intemporalis doctrinae est intemporalis essentia. Ubi alludi omnino videtur ad haec Augustini loco citato in margine. Incorporaliter Pater locutus est Filio, quia incorporaliter Pater genuit Filium. Alii codices, sed ipsum. Ms. Remig., sed id ipsum, juxta id August., sed hoc ipsum. Ms. Jol., quem odorem in vitam capit. Mss. Jol. et Remig., bonis moribus, pro eo quod alii habebant, bonis operibus; prius tamen in margine indigitantes. Ms. Jol., De fide Christi. Edit. Colon. vet., qua convincitur. Ab eodem absunt haec Talia, etc., ad finem sententiae, quae in August. et caeteris codicibus habentur. Ms. Joliensis, de charitate. Ms. Remigianus, quos diligit. Ms. Joliensis, De duobus generibus hominum. Ms. Joliensis, De conditione discentis, et docentis. Editio Colon. vetus, discentis, quam docentis status. Ms. Joliensis, Quod non extollat se Deus laudando se. Ms. Joliensis, ut de quo non possumus cognoscere quod est, possimus, etc. Ms. Remig., ne de quo. . . . . quod est. Editi plerique, ne de quo . . . . . possumus sentire quod non est. Duac. et Colon. cum recentioribus, ne de quo . . . . . possimus sentire quod non est. Ms. Jol., De profectu pietatis per indulgentiam peccatorum. Ms. Remig., provectum. Ms. Joliensis, non omnino. Ita ms. Joliensis. Alii, De aeternitate sanctorum. ms. Remig. et Jol., satietati; ubi alii omnes, societati. Minus bene, cum respiciat verba haec Augustini, perducturus eos ad illum finem qui sufficiat eis, ubi satietur in bonis desiderium eorum. Post aliquot verba, Duac. et Colon. recent., omnis in illis omnibus. Melius mss. Remig. et Jol., Col. vet., Lugd. et Lovan., omnia. Ms. Joliensis, animae a carne. Alii omittunt praepositionem a. Ms. Remig., cupiditates. Ms. Jol., invenientur cupiditatibus. Edit. Colon. vet., et ut ideo bono fruatur. Sic mss. Remigianus et Jol. post Aug. loco citato. Editi Lovan. et posteriores, et unus est. Colon. vet., Unus est enim Deus, et unus. Sic cum August. mss. Remig. et Jol. Editi, in resurrectione. Mss. Remig., vivificantur. Editio Colon. vet., Nullus se. Mss. Joliensis et Remig., ubi; alii, ut. Emendamus ex editione Duac., sensu exigente, et Augustino scribente in loco quem intuetur S. Prosper, propter unum denarium nullus separatur a regno. Alii codices habent per gaudium; cui non convenit immediate antecedens, in dispari claritate. Scripsimus colligitur, loco vocis pollicetur, quae in antea editis legebatur, auctoritate mss. Remig. et Jol., et quia id quoque in margine indicarunt omnes editiones a Lugdunensi veteri ad ultimas, et in loco Augustini habetur. Ita ms. Jol. Alii, De petitione contraria. Ms. Remig., acceperit. Colon. vet. edit., possit dare ut propitius. Alias editi. De dilectione, quaedam addenda duximus majoris perspicuitatis gratia. Ms. Jol. pro titulo habet, Qui diligit diligetur a Patre meo, etc. Ms. Remig. hic inserit verba ista, Quid est diligam, et manifestabo me ipsum. Sic ms. Jol. conformiter textui Augustini loco citato hic. Colon. vet. edit., Quomodo inseparabiliter operantur, separabiliter diliguntur, forte pro diligunt? Alii codices, Cum inseparabiliter operentur, quomodo separabiliter diligunt? Ms. Remig., ad hoc diligit. Alii omnes post Aug., dilexit. Ms. Remig., mandata fidei. Jol. ms., mandatum fidei, ut in August. Caeteri, mandatum ejus: qui tamen mandatum fidei in ora libri indigitant. Ms. Jol., quod non videmus. Alii ut in textu et August. Hactenus, De palmitibus vitis. Ms. Jol., Quomodo sint in vite palmites. Ms. Joliensis, De eo quod scriptum est, Noli esse justus multum. Sic ms. Remig. et edit. append. August. juxta eumdem in Joan. Evan. Ms. Jol., Quod non est justitia. Caeteri codices, Quoniam non est. Vocem hanc nimis addimus ex ms. Remig. et Joliensi. Augustino dicente, Multum enim se facit justum, qui dicit se non habere peccatum. Ita ms. Jol. Reliqui, De simplicitate. Mss. Remig. et Jol., et non nosse. Sola editio Colon. vet. addit hic, substantia, quae in aliis omnibus ex praecedentibus subintelligitur. Alii codices, vita est. Ms. Remig. post August. in Joan. Evang., vita esset. Ms. Remig. hic addit et Filio; et infra, eis de quibus procedit. Quae cum nec in aliis codicibus, nec in ipso Aug. Tractatu legantur, videntur additamenta scribae amanuensis. Maxime cum eodem quidem tractatu, sed post multa interposita, expresse instituat S. Doctor probare, quod Spiritus sanctus etiam a Filio procedit. Sic ms. Joliensis. Alii libri, De intemporalitate deitatis. Ms. Remig., ut fuit, et erit, et est. Ms. Jol., et fuit, et erit, et est, ut disponuntur verba in tract. Aug. Alii et fuit, et est, et erit. Ita post August. locum citatum hic ms. Joliensis. Ms. vero Remig. in praeteritis. Alii autem, in praeterito. Colon. vet. edit., numquam desinit. Ms. Joliensis, numquam non fuit. Ita mss. Remig. et Joliensis, juxta Augustini locum citatum. Codices alii Prosperiani, sic Spiritui sancto dedit. Ita ms. Joliensis. Alii, De dilectione qua diligimus Deum. Ms. Remig. cum Aug. tract. in Joan. et conc. Arausic. can. habet, Diffundit. Caeteri codices nostri, Diffudit. Ms. Remig., Spiritum ejus pignus accipimus. Ms. Jol., Spiritum ejus pignus accepimus, ut in tractatu August. in Joan, citato. Alii libri nostri, Spiritus sancti pignus accepimus. Ita habet ms. Remig. ut in utroque Apostoli textu. Alii codices nostri, qui adhaeret Deo. Ita ms. Joliensis. Alii generalius, De temporibus. Pro voce efficaces, restituimus efficientes, quam habent mss. Remig. et Jol. ac locus August. in Joan. Evang.; immo et in margine notarunt omnes editiones post antiquam Lugdun., quae in textu ferebant, efficaces. Colon. vet. edit., Non enim causa necessitatis. Quod Augustinus in Joan. Evang. exprimit his verbis, cum Patre de quo sine tempore natus est; ms. Remig., qui intemporalis cum Patre est, tempus quo in carne moreretur, et quod (forte quo) de matre nasceretur elegit. Ms. Jol., De ordine horum verborum: Ut cognoscant te solum verum Deum, et quem misisti Jesum Christum. Colon. vet. edit., Ut cognoscant te solum verum Deum, et quem misisti Jesum Christum cognoscant solum verum Deum: et in fine sententiae, sed ipsa Trinitas in his unus Deus. Reliqui ut in textu et apud Augustinum. Ita ms. Jol. Caeteri, Quid dedit Pater Filio. Sic ms. Joliensis, Colon. vet. edit., De custodia qua Deus servat suos. Alii, De custodia Dei, qua suos servat. Mss. Remig. et Jol., servandis, ut Aug. custodiendis. Alii, servandi. Mss. Remig. et Jol. post Aug. in Joan. Evang. addunt et beatus, quod alii omiserant. Mss. Remig. et Jol., ut levaret, ut apud August.; alii, ut relevaret. Colon. vet. editio, ut nos relevaret. Ms. Joliensis, cum Aug. tract. in Joan., eum. Alii, eam. Ms. Joliensis, non separare naturam. Ms. Joliensis, De eo quod Dominus ait, Qui est ex veritate audit vocem meam. Colon. vet. edit., Nullus proculdubio praecedentibus meritis salvatur. Ms Remig., Ne ullis proculdubio praecedentibus meritis, gratia non sit gratia. In ms. Remig., pro putaretur, scribitur est. Ms. Remig., audiet. Ms. Remig. hic addit, non ergo se amat, qui ne vivat se amat, quae leguntur in Augustini oper. in Joan. Evang. hoc loco; absunt vero ab aliis codicibus nostris. Ms. Remig., illo diligitur. Ms. Joliensis, Quod ad Filium per Filium agat Pater. Sic ms. Jol., qui addit etiam, quod ait Apostolus. Alii, De subjectione Filii. Ms. Jol., in illa forma hominis. Ita ms. Jol. Alii vero, Nihil in quibuscumque creaturis a Creatore inordinatum relinqui. Codices nostri communiter, formae illius. Ms. Remig. et Editio append. tom. X Aug., formae illis, juxta id quod legitur in libro citato in margine. Ita ms. Alii, cujuspiam rei deficientis. Apud. Aug. hic, cuipiam rei deficienti. Mss. Remig., non sinet. Ita ms. Jol. post August. loco hic notato. Alii, quod laude dignum. Praepositione non nihil perturbabatur sensus loci. Ms. Remigianus, Creatoris. Ms. Jol., Quod Deus neminem cogat ad peccandum, licet praevideat peccaturum. Apud Augustinum hic, fecit. Omnes nostri codices, facit. Ita mss. Remig. et Jol. cum edit. append. t. X August. In aliis nostris codicibus, Melius fieri hoc; prioribus concinit locus August. in libro ipso de Lib. Arbitrio. Ita ms. Remig. et Jol, et liber Aug. de Lib. Arb. Alii codices nostri, cognoscit. Ita mss. Remig. et Jol., juxta textum libri de Lib. Arbitr. Caeteri codices Prosperiani, factum fuisse. Sic mss. Remig. et Jol., conformiter libro Augustini citato. Alii autem, nisi his rationibus in quibus. Ms. Joliensis, quam nosse. Apud August. lib. de Libero Arb., quam non est verum. Ms. Joliensis, Qui digni, et qui indigni misericordia. Ms. Remigianus, quam superbi miseri. Ms. Remig., Ex eo factum est . . . . . . pro quo facta sunt omnia. Ms. Remig., Nec enim posset; Joliensis, Non enim posset . . . . . nisi panis, etc. Editiones Duac., Colon. et posteriores, non forinsecus admonens. Ms. Joliensis post August. librum hoc loco omittit particulam et, quae habetur in reliquis nostris codicibus. Ita ms. Joliensis. Non bene alii, Nullum naturae vitium ab auctore esse. Mss. Remig. et Joliensis, contra naturam est: omittuntque haec, ejus rei cujus est vitium, quorum tria postrema verba in omnibus editis Prosperianis duobus uncis inclusa designantur, quasi huic loco addititia. Leguntur tamen in textu ipso Augustini, loco unde haec sententia est delibata. Ms. Jol., De ignorantia et difficultate peccantium. Colon. vet. edit., Omne peccatum animae est. Duo sunt poenalia. Apud August., dehonestat, quod margini inscriptum gerunt Prosperianae editiones omnes, a Lugdunensi, nec tamen habetur etiam in mss. nostris. Ms. Remig. carceralis . . . . . non possit. Colon. vet. editio, et resistendo repugnationi carnalis vinculi. Ms. Jol., impugnatione carnalis vinculi. Ms. Joliensis, De diversitate praeceptorum, Ms. Joliensis, varietate. In Augustino, alias alia jubet: pauci ex nostris, alii alia. Sic ms. Jol. Alii, De prima hominis praevaricatione. Alias editi, De magistra, etc. Ms. Jol., De lege omnium artium quae est veritas. Ms. Joliensis. A qua cum se. Ms. Joliensis post August. librum de Vera Relig., agnoscat: alii cognoscat. Ms. Joliensis, De auctoritate et ratione discendi. Haec postrema sententia abest a mss. Remigiano et Joliensi. Editio vetus Colon., Divitiis, floribus, et majorum, etc. Editi omnes post Colon. vet. in margine scriptum ferunt, alias nutritores. Editio vetus Coloniensis, Nunc omnia pulvis: nunc omnia favillae: nunc in paucis versibus eorum vitae memoria est. Editio Coloniensis vetus, Memor sis itaque; ne extollaris aliquando.

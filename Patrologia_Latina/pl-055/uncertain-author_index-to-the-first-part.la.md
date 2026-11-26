@@ -1,17 +1,17 @@
 ---
-id: pl.055.1252
-sigla: pl.55.index-to-the-first-part
+id: pl.055.1252.la
+work: pl.055.1252
 title: "Index to the first part"
-work: "Index to the first part"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1252.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # Index to the first part
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Uncertain author  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 Index ad primam partem
 INDEX RERUM ET SENTENTIARUM MEMORABILIUM Quae in priore parte tomi continentur.
@@ -93,5 +92,5 @@ X
 Z Vicarius pro successore, 142. S. Victorinus martyr, 148. Vienna in Galliis fuit civilis metropolis ante Arelatem, 1023, 1029. Quo sensu sic olim, appellata ex Quesnelli interpretatione, 807. Qui impugnatur, 1025. Fuit metropolis quinque, et dein septem provinciarum, ac ex ejus nomine appellata in Notitiis dioecesis Viennensis, 1029. Viennensis provinciae civitates quot, 788 not. Quot ex his a Leone Viennensi episcopo tributae, 800 not. Jus episcopi Viennensis assertum, 799 not. Quaestio inter Viennensem et Arelatensem episcopos in Taurinensi concilio, 1035. Ordo episcoporum Viennensium in Adonis Chronico defensus, 805 not. Quid esset Viennensis Ecclesia tempore Aurelii imperatoris, 808. Viennensis provincia civilis dissecta a Narbonensi solida ante concilium I Arelatense, 1021. Initio comprehendebat Alpes maritimas, 1019. Et Alpes Graias, 1021. Virginitatis propositum Deo inspirante suscipitur, 129. Virginitas aemula integritatis angelicae, 129. Deus virginitatis sponsus et filius, 130. Diabolus virginitatis inimicus, ibid. Quae virginibus Deus praestet, ibid. Virginum oblationes ad sacrum altare, 35. Ad ipsum altare earum nomina recitata, ibid. Earum benedictio, 129. Quibus virtutibus virgines indigeant, 130. Virginalis sanctitatis fundamentum humilitas, 259. Vera virginitas in humilitate, 276. Virginum propositum et consecratio distinguenda, 1608. Virtus omnis a Deo, 172, 217. Virtutes verae a falsis discernendae, 261. Vitae principium mortis exordium, 234. Vita S. Romani interpolationis notata, 762. Vindicatur, 903 et seqq. Vitia ex peccato Adae contracta, 173. Voluntas triplex, sensualis, animalis, spiritualis, 169. Quae spiritu Dei non agitur, animalis est, 170. Voluntas numquam sine amore, 174. Omnis bona voluntas a Deo, 172. Sola est voluntas hominis in malis, non autem sola in bonis actibus, 222. Voluntas famula gratiae, ejusque consensus, 239. Xystus I papa et martyr, ac ejus encomium, 84, 85. Xystus III, 136 . Quo die mortuus, ibid. not. A Leone defenditur, 409 . Zosimi papae ordinatio indicata, 117 not. Ejus rescripta pro sedis Arelatensis praerogativis, 781 , 857 . A Patroclo per subreptionem impetrata, 998 . Falsitatis indicia detecta, 999 . Locus epistolae Zosimi explicatus, 854 not. Zosimi et Leonis testimonia de quodam jure episcopi Arelatensis comparata, 1001 .
 
 
-[55] {#pl.55.55}
+[55] {#pl.55.55.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

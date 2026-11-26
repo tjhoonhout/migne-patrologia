@@ -1,17 +1,17 @@
 ---
-id: pl.122.1859
-sigla: pl.122.preface
+id: pl.122.1859.la
+work: pl.122.1859
 title: "Preface"
-work: "Preface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 122"
+authority-type: father
+edition: "PL 122"
 columns: "122"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1859.xml)"
 status: current
-anchors: "sigla.reference — {#pl.122.colN}"
+anchors: "migne-column — {#pl.122.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.122.colN}"
 **Author**: Uncertain author  
 **Series**: PL 122  
 **Columns**: 122  
-
 [122] {#pl.122.122}
 Prooemium
 PROOEMIUM.
@@ -241,5 +240,5 @@ Et haec quidem, lector benevole, quae dicerem habui. E quibus si quid tibi proba
 Bonnae XI. Cal. Octobris MDCCCLII.
 
 
-[122] {#pl.122.122}
+[122] {#pl.122.122.2}
 Discretus et quae sequuntur usque ad vocem creat recentior manus adjecit. Cod. Anastasii. Cod. quae. non om. cod., addidi ex conj. Cod. fulcor. Cod. rabemque. Cod. Que quis. Cod. Non mulu serpentes.

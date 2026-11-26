@@ -1,17 +1,17 @@
 ---
-id: pl.105.5052
-sigla: pl.105.index-of-things-and-words
+id: pl.105.5052.la
+work: pl.105.5052
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Joannes Garnier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5052.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Joannes Garnier  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM. Numeri Arabici respondent numeris crassioribus textui insertis.

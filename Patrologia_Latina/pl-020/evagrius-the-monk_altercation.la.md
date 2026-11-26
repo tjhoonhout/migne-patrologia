@@ -1,17 +1,17 @@
 ---
-id: pl.020.4615
-sigla: pl.20.altercation
+id: pl.020.4615.la
+work: pl.020.4615
 title: "Altercation"
-work: "Altercation"
 creator: "Evagrius the Monk"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4615.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Altercation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Evagrius the Monk  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Altercatio
 ALTERCATIO INTER THEOPHILUM CHRISTIANUM ET SIMONEM JUDAEUM, EVAGRIO AUCTORE.(Ex. ms. codice Vindocinensi, Biblioth. Galland. tom. IX.)
@@ -168,5 +167,5 @@ SIM.--Lator salutis, Theophile, aegrorum bone medice, neque ultra differre possu
 Tunc Theophilus Simonem tinxit, et adeptus est fidem. Simon gratias agere Deo coepit dicens: Gratias ago tibi, Jesus, quem non vidi facie ad faciem, nunc autem credo in te spiritu et tota mente. Gratias ago tibi, Jesu, quem non audivi, nunc autem audito invoco, Jesu, cujus sensum ante non habui. Nunc autem cupio in te sensum meum esse, per quem cognovi Theophilum discipulum tuum. Domine Jesu Christe, si quidem dignus sum tua convocatione, confirma me. Etenim errantibus viam demonstras, et perditos revocas, mortuos suscitas, infideles in fide tua configuras, et caecis oculos cordis illuminas. Tu es ipse qui fuisti cum patribus nostris in deserto, tu es candelabrorum lumen; tu es altarium, et panis propositionum; tu es ara et victima voluntaria; tu es ipse vita mea, margarita, cristallum, jugum argenteum. Oro, Domine, ignorantiam meam infelicitatis meae ne memineris: tu enim absconsa beneficia praestans es, qui mihi dignatus es omnia ostendere. Tibi sit honor, potestas, laus, gloria, hic et in cuncta saecula saeculorum. Amen.
 
 
-[20] {#pl.20.20}
+[20] {#pl.20.20.2}
 Legendum videtur, ex Nazaraeo Judaeum. Deest aliquod verbum. In vulgata editione legitur, et ungulas eorum dissolvet. Forte, Abraham. Lege In principio fecit, etc. Hic aliquid videtur deesse. Forte, Non velles prophetam nostrum Joannem: quia Judaei non recipiunt Novi Testamenti Scripturas. Forte, Patre genitum. Addendum existimamus populum. Haec hodie non reperiuntur in proph. Baruch. Lege typus. Existimat hic Evagrius Matthaeum apostolum fuisse incircumcisum, hoc est gentilem, non Judaeum. Ipsi praeiverat Tertullianus lib. de Pudicitia cap. 9, cujus opinionem miratur ac erudite refutat S. Hieronymus ad Damasum scribens his verbis: Quasi vero et Matthaeus non ex circumcisione fuerit publicanus, et ille qui cum Pharisaeo in templo orans oculos ad coelum non audebat erigere, non ex Israel fuerit publicanus . . . . . aut cuiquan credibile possit videri ethnicum templum ingressum, aut Dominum cum ethnicis habuisse convivium. Eadem fere habet Lactantius lib. IV Instit. divin. cap. 17, quem sequi videtur Evagrius noster. Ita Lactantius loco citato: Si Deus vellet, sic a principio formasset hominem, ut praeputium non haberet. Legendum patibulo. Lege Non quasi homo, ut apud Lactantium, lib. IV Institutionum, cap. 18, ubi hunc locum citat etiam ex Numeris, tametsi hunc locum in Numerorum libro reperire nequiverim. Lege qui. Phalanga seu Palanga aut Palangae sunt teretes, quibus bajuli ferendis oneribus utuntur. Vox quando est superflua. Lege foliis. Lege foliorum. Legendum agni sanguine. Eamdem opinionem secuti sunt inter Latinos Tertullianus libro contra Judaeos, et Lactantius lib. IV Institut. Nullus vero, quem sciam, post saeculum quartum, si tamen unum excipias Orosium. Hinc scriptoris antiquitatem colligas. Spartum, genus herbae, quam quidam Latini genistam interpretantur. Forte, romphaeam. Id est, Scripturis vel per Scripturas meas. Supple incipe. Legendum videtur religiose. Hic locus mutilus et depravatus ita forte posset restitui: Ad vocem metallini aeris Rubri maris littora circumsteterunt. Vid. Exod. XIV, 31; XV, 20. Legendum in quibus. Ita videtur hic locus legendum: Arbitror enim per manuum tuarum impositionem me peccatorum meorum abolitionem accepturum.

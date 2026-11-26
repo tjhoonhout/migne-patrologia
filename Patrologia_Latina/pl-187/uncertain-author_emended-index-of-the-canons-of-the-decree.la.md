@@ -1,17 +1,17 @@
 ---
-id: pl.187.1275
-sigla: pl.187.emended-index-of-the-canons-of-the-decree
+id: pl.187.1275.la
+work: pl.187.1275
 title: "Emended index of the canons of the Decree"
-work: "Emended index of the canons of the Decree"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 187"
+authority-type: father
+edition: "PL 187"
 columns: "187"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1275.xml)"
 status: current
-anchors: "sigla.reference — {#pl.187.colN}"
+anchors: "migne-column — {#pl.187.colN}"
 ---
 
 # Emended index of the canons of the Decree
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.187.colN}"
 **Author**: Uncertain author  
 **Series**: PL 187  
 **Columns**: 187  
-
 [187] {#pl.187.187}
 Index canonum Decreti emendatior
 I. INDEX CANONUM DECRETI EMENDATIOR
@@ -94,5 +93,5 @@ U
 V Tolerabilius, c. 1. C. XXXII. qu. 5. Tolerandi sunt, c. 1. C. XXIII. qu. 4. Tolle caritatem, c. 30. D. II. de poen. Totam poenitentiam, c. 24. D. III. de poen. Totum, c. 6, C. I. qu. 3. Transferunt, c. 33. C. XXIV. qu. 3. Transmarinos, c. 2. D. XCVIII. Tres personas, c. 12. C. XXIII. qu. 4. Tres sunt actiones, c. 81. D. I. de poen. Tria legitima, c. 8. C. XXXVI. qu. 2. Tria sunt genera, c. 12. D. XLV. Tribus ex causis, c. 36. D. I. de cons. Tribus gradibus, c. 23. D. II. de cons. Tributum, c. 22. C. XXIII. qu. 8. Triforme est, c. 22. D. II. de cons. Tua sanctitas, c. 2. C. XXXI. qu. 2. Tu bonus, c. 2. C. XXIII. qu. 4. Tu dixisti, c. 10. C. XXIII. qu. 5. Tu malum, c. 6. C. XXII. qu. 1. Tunc eis, c. 90. D. II. de cons. Tunc salvabitur, c. 7. C. XXXIII. qu. 5. Tunc valere, c. 42. D. IV. de cons. Tunc vera, c. 62. C. XI. qu. 3. Turbat acumen, c. 8. D. XXXVII. Turbatur navicula, c. 12. C. I. qu. 4. Ubicunque facultas, c. 16. C. XVI. qu. 1. Ubicunque sepeliamur, c. 26. C. XIII. qu. 2. Ubicunque temporum, c. 6. C. XIII. qu. 2. Ubi ista didicisti, c. 7. D. LXXIV. Ubinam legistis, c. 4. D. XCVI. Ubi non est, c. un. C. XXX. qu. 2. Ubi pars est, c. 78. D. II. de cons. Ubi sana, c. 29. C. XXIV. qu. 1. Ultima voluntas, c. 4. C. XIII. qu. 2. Ultra provinciarum, c. 4. C. III. qu. 6. Unaquaeque mulier, c. 3. C. XIII. qu. 2. Unaquaeque provincia, c. 15. C. III. qu. 6. Una sola, c. 6. C. XXXIII. qu. 5. Una tantum, c. 4. D. XXVI. Unctio invisibilis, c. 8. D. II. de poen. Undecunque, c. 3. D. LVI. Unde ipse, c. 2. C. VIII. qu. 1. Unicuique fidelium, c. 33. D. I. de cons. Unicuique providendum, c. 82. C. XI. qu. 3. Unio nostrae, c. 3. C. X. qu. 3. Unius uxoris, c. 1. D. XXVI. Unum abbatem, c. 4. C. XXI. qu. 1. Unum orarium, c. 3. D. XXV. Unum solum, c. 3. C. XXIII. qu. 5. Unus ex vobis, c. 6. C. II. qu. 1. Unusquisque, c. 8. C. XXII. qu. 4. Urbes et loca, c. 1. D. LXXX. Usque adeo manent, c. 28. fin. C. XXXII, qu. 7. Usque adeo sane, c. 5. D. XXXIII. Usura est, c. 4. fin. C. XIV. qu. 3. Usus auctoritati, c. 1. D. XI. Usus naturalis, c. 14. C. XXXII. qu. 7. Ut calix domini, c. 45. D. I. de cons. Ut cognoverunt, c. 39. D. II. de poen. Ut constitueretur, c. 25. D. L. Ut episcopi, c. 7. D. V. de cons. Ut evidenter, c. 82. C. I. qu. 1. Ut jejuni, c. 6. D. V. de cons. Utilem, c. 21. C. XXII. qu. 2. Ut illud, c. 58. D. I. de cons. Utinam omni, c. 11. D. LXXVI. Ut lex, c. 40. C. XXVII. qu. 1. Ut noveritis, c. 40. C. XXII. qu. 1. Ut ostenderet, c. 133. D. IV. de cons. Ut presbyteri, c. 25. C. XVII. qu. 4. Ut pridem, c. 17. C. XXIII. qu. 8. Ut quid paras, c. 47. D. II. de cons. Utrum sub figura, c. 72. D. II. de cons. Ut veterum, c. 6. D. IX. Uxor a viro, c. 17. C. XXXII. qu. 7. Uxor Felicis, c. 33. C. XVII. qu. 4. Uxor legitima, c. 4. C. XXVIII. qu. 1. Vae eis, c. 20. D. IV. de poen. Vae, qui dicitis, c. 59. C. XI. qu. 3. Valde necessarium, c. 1. D. XCIV. Valentinianus, c. 3. D. LXIII. Valentino clerico, c. 20. fin. D. XXXIV. Valet interdum, c. 9. D. LXXXI. Valida est, c. 4. D. II. de poen. Vasa in quibus, c. 44. D. I. de cons. Vasis irae, c. 23. C. XXIII. qu. 4. Vendentes, c. 10. C. I. qu. 3. Venerabiles, c. 28. D. III. de cons. Venerabilis, c. 17. D. IV. de cons. Veniam nunc, c. 5. C. XXXV. qu. 9. Venisti ad fontem, c. 87. D. IV. de cons. Venit sacerdos, c. 71. D. IV. de cons. Venter mero, c. 5. D. XXXV. Ventum est, c. 18. C. I. qu. 1. Vera justitia, c. 15. D. XLV. Verbum Dei, c. 51. D. I. de poen. Vereor, c. 22. C. VIII. qu. 1. Veritate, c. 4. D. VIII. Verus baptismus, c. 150. D. IV. de cons. Vestimenta ecclesiae, c. 42. D. I. de cons. Vestram flagitamus, c. 13. fin. D. X. Victor Honorius, c. 2. D. XCVII. Vide benignum, c. 69. D. I. de poen. Videntes autem, c. 16. C. XII. qu. 1. Vident homines, c. 10. D. LXXXVI. Vide quantum, c. 65. C. I. qu. 1. Vides, fili, c. 10. D. X. Vides, ut opinor, c. 3. C. XXIII. qu. 6. Videtur nobis, c. 2. C. XXXV. qu. 6. Vidua est, cujus, c. 16. D. XXXIV. Vidua, quae sanctae, c. 16. fin. C. XX. qu. 1. Vidua, quidem, c. 34. C. XXVII. qu. 1. Viduae, quae se, c. 33. C. XXVII. qu. 1. Viduae, quae stipend., c. 34. fin. D. LXXXV. Viduae, si, c. 38. C. XXVII. qu. 1. Viduas a propos., c. 2. C. XXVII. qu. 1. * Viduas autem, c. 8. C. XXVII. qu. 1. Viduas honora, c. 5. C. I qu. 2. Viduas, quae, c. 16. C. XXVII. qu. 1 Viduitatis, c. 35. C. XXVII. qu. 1. Viginti tantum, c. 13. D. XVI. Vilissimus, c. 45. C. I. qu. 1. Vino inebriantur, c. 4. D. XXXVII. Vinolentum, c. 6. D. XXXV. Violatores, c. 5. C. XXV. qu. 1. Vir cum propria, c. 7. C. XXXIII. qu. 4. Virginem, c. 12. C. XXVII. qu. 1. * Virgines non, c. 15. C. XX. qu. 1. Virgines, quae post, c. 9. fin. D. XXVII. Virgines quae se, c. 25. C. XXVII. qu. 1. Virgines sacrae, c. 1. C. XX. qu. 4. Virginibus, c. 14. C. XXVII. qu. 1. Virum catholicum, c. 6. D. XLVII. Visis litteris, c. 1. C. XVI. qu. 2. Visitandi, c. 28. C. XVIII. qu. 2. Visum praeterea, c. 72. D. 1. de cons. Vobis enim, c. 23. C. XII. qu. 2. Vocatio ad synodum, c. 1. C. V. qu. 2. Voluissent, c. 60. D. I. de poen. Volumus accedentem, c. 2. C. XVI. qu. 4. Volumus atque, c. 37. C. XI. qu. 1. Volumus ut frater, c. 2. D. LXXXIX. Volumus ut sacerdotes, c. 24. D. LXXXI. Vos ante omnia, c. 105. D. IV. de cons. Vos autem, c. 30. C. XVI. qu. 1. Vota civium, c. 27. D. LXIII. Voventibus, c. 4. D. XXVII. Voventibus, c. 2. C. XVII. qu. 1. Vulgaris, c. 16. D. I. de poen. Vulteranae, c. 25. C. XII. qu. 2.
 
 
-[187] {#pl.187.187}
+[187] {#pl.187.187.2}
 Restituti sunt canones a prioribus editoribus omissi, et sublata est ingens, qua hic capitum index antea scatebat, mendorum moles. In capitibus ab eodem vocabulo incipientibus adjecta sunt plura cujusque verba, ut melius inter se distinguerentur. Paleae denique italico, quem dicunt, charactere sunt expressae, asterico in istis captibus adjecto, quae in hac demum editione praeeunte III Bickell Palearum nomine sunt insignita. Rejectae vero sunt, quoniam harum nullus videbatur usus esse, et Gratiani sententiae, et inscriptiones, inde a correctorum tempore repeti solitae exiles eae, et a vero haud ita raro aberrantes.

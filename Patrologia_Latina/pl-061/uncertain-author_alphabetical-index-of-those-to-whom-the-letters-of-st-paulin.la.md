@@ -1,17 +1,17 @@
 ---
-id: pl.061.1254
-sigla: pl.61.alphabetical-index-of-those-to-whom-the-letters-of-st-paulin
+id: pl.061.1254.la
+work: pl.061.1254
 title: "Alphabetical index of those to whom the letters of St. Paulinus were sent"
-work: "Alphabetical index of those to whom the letters of St. Paulinus were sent"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1096B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1254.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Alphabetical index of those to whom the letters of St. Paulinus were sent
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61–1096B  
-
 [61] {#pl.61.61}
 Index alphabeticus eorum ad quos datae sunt S. Paulini epistolae
 INDEX ALPHABETICUS EORUM AD QUOS DATAE SUNT S. PAULINI EPISTOLAE. Numerus primus epistolam designat, alter columnam.

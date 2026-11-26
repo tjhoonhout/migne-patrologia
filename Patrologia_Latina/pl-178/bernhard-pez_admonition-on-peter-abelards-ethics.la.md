@@ -1,30 +1,29 @@
 ---
-id: pl.178.7644
-sigla: pl.178.admonition-on-peter-abelards-ethics
+id: pl.178.7644.la
+work: pl.178.7644
 title: "Admonition on Peter Abelard's Ethics"
-work: "Admonition on Peter Abelard's Ethics"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
-columns: "178–0633"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 178"
+columns: "178–633"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7644.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Admonition on Peter Abelard's Ethics
 
 **Author**: Bernhard Pez  
 **Series**: PL 178  
-**Columns**: 178–0633  
-
+**Columns**: 178–633  
 [178] {#pl.178.178}
 Monitum
 MONITUM IN OPUSCULUM SUBSEQUENS.(R. P. Bernardus Pezius, Dissertatio isagog. ad partem II tomi III Thesauri Anecdot., p. XIX).
 Si qui fuerint, qui nos reprehendant, quod Petri Abaelardi Librum Scito te ipsum, seu, ut ipse alicubi vocat, Ethicam, vel verius Theologiam morum, sancto Bernardo adeo invisam et a magnis saeculi duodecimi viris ut erroribus infamem condemnatam, e tenebris in lucem revocaverimus, ii meminerint nos in hoc doctrina et eruditione maximorum hominum auctoritatem et exemplum secutos, ex quibus celeberrimus Andreas Chesnius pleraque Abaelardi in omni genere Opera, undiquaque eruta, cum praefatione apologetica pro Abaelardo a Fr. Amboesio equite, Galliarum regi a sanctioribus consiliis scripta, Parisiis anno 1616, in-4, publici juris fecit. Porro cum in ea editione praecipue Theologia Christiana ejusdem Abaelardi desideraretur, eam libris V comprehensam, licet anno MCXX in synodo Suessionensi flammis traditam, vir religiosissimus eruditissimusque P. Edmundus Martene in tomo V Thesauri sui Novi Anecdotorum, una cum Petri Abaelardi Expositione in Hexameron publicavit. Nempe non ignorabant prudentissimi hi viri, cui nostris saeculis usui hujusmodi scripta, quae tantum in Ecclesia strepitum aliquando excitarunt, esse possint, si sobrie a sobriis legantur expendanturque, praesertim cum proximis annis non defuerint, qui Abaelardum purgare nitentes, ut advertit in Praef. tom. V Martenus, Bernardum Claravallensem abbatem, virum sanctissimum ac mansuetissimum praecipitis judicii accusare non formidarint. Qua in re ut rectum quis ferre judicium possit, nihil magis necessarium nihilque opportunius est, quam ut capita accusationum, quibus S. Bernardus Abaelardum impetiit, cum genuinis hujus scriptis conferantur. Inter quae non ultimum locum obtinere Petri librum: Scito te ipsum, satis ex S. Bernardi epistolis 188 et 192, edit. an. 1690 a Mabillonio procuratae, constat. Legite, inquit in priori ad Rom. Eccl. cardinales, si placet, librum Petri Abaelardi, quem dicit Theologiae; ad manum est enim, cum, sicut gloriatur, a pluribus lectitetur in curia: et videte qualia ibi de sancta Trinitate dicantur, de genitura Filii et de processione Spiritus sancti et alia innumera, catholicis prorsus auribus et mentibus dissueta. Legite et alium quem dicunt sententiarum ejus, nec non et illum qui inscribitur: Scito teipsum, et animadvertite quanta et ipsi silvescant segete sacrilegiorum atque errorum: quid sentiat de anima Christi, de persona Christi, de descensu Christi ad inferos, de sacramento altaris, de potestate ligandi atque solvendi, de originali peccato, de concupiscentia, de peccato delectationis, de peccato infirmitatis, de peccato ignorantiae, de opere peccati, de voluntate peccandi, etc. Ubi vides quid Bernardus, maxime in hoc Abaelardi libro: Scito teipsum, reprehenderit.
 
 
-[0633] {#pl.178.0633}
+[633] {#pl.178.633}
 Clarius et uberius Bernardus sententiam suam exponit in Capitulis Haeresum Petri Abaelardi, quod Opusculum undecimum est in tomo II Operum S. Bernardi, ad quae tamen in Admonitione praevia notat Mabillonius, ex capitulis errorum Abaelardo imputatis quaedam in vulgatis ejus operibus desiderari. Unde nonnulli, ait, occasionem arripiunt insimulandi Bernardum, quasi Abaelardo falsos errores affinxerit et cum larvis atque umbris dimicaverit. At constat plerosque etiam in vulgatis scriptis errores deprehendi, ut suis locis ostendemus, et si qua amplius non exstant, ea quondam in ipso Abaelardo legisse Guillelmum S. Theoderici, Gaufridum, et abbatem illum anonymum, Abaelardi quondam discipulum, qui et praeceptoris sui doctrinam callebat, et verba ipsa refert, uti et Guillelmus, tum ex Apologia, tum ex Theologia Abaelardi, quae in editis non comparent. Et certe Abaelardus ipse in libro secundo Commentarii super Epistolam ad Romanos pag. 554, quaedam in Theologia sua tractanda reservat, de quibus nulla mentio est impressis, quae sic desinunt: caetera desunt, ut appareat Theologiam in editis mutilam esse. Itaque male omnino merentur de religione Christiana necdum de Bernardo qui, ut Abaelardum absolvant, Bernardum caeco, ut aiunt, zelo impulsum fuisse criminantur. Ita Mabillonius, Abaelardi libro: Scito te ipsum, nondum in lucem protracto. Verum eo nunc a nobis e membraneo codice Emmerammensi, qui sexcentorum circiter annorum est, edito, tanta necessitas non est se in salvanda Bernardi fide torquendi. Capitula enim errorum Abaelardo imputatorum, quae in aliis ejusdem operibus desiderantur et mores spectant, totidem fere verbis in libro: Scito teipsum, potissimum contineri vel capitulorum summaria inspicienti patebit. Caeterum num adeo male Abaelardus de peccato ignorantiae, de suggestione, delectatione et consensu, etc., docuerit, ut S. Bernardo visum fuit in Capitulo errorum eidem imputatorum XI et XIII aliis dijudicandum relinquimus. Certe passim in hodiernis scholis traditur inadvertentiam militiae ac ignorantiam invincibilem a formali peccato excusare, quo amplius forte Abaelardus noluit. Sed quidquid demum Abaelardus scripserit senseritque, illud omnino liquidum est eum haereticum fuisse nunquam, ut cujus haec verba in Apologia sint: Scripsi forte aliqua per errorem, quae non oportuit; sed Deum testem et judicem in animam meam invoco, quia in his, de quibus accusor, nil per malitiam aut superbiam praesumpsi. Ad quae verba Abaelardi miramur Mabillonium, virum alias aequissimum, haec observasse: Esto itaque malitiam atque etiam haeresim ab eo removere liceat; at errores saltem aliquos, vocum novarum studium, levitatem, forsan etiam superbiam et contentionum pruriginem in eo dissimulare non licet. Sane si Abaelardo Deum testem et judicem in animam suam invocanti, quia in his de quibus accusabatur nil per malitiam aut superbiam praesumpserit, fidem non habemus, eccui tandem habebimus? Idem nuper advertit doctissimus Martenus tom. V Thesauri Novi Anecdot., in Observationibus praeviis ad Theologiam Christianam, ubi si quid Abaelardum excusare possit, illud praesertim esse existimat, quod scripta sua peritiorum ac proinde ipsius Ecclesiae judicio subjecisse videtur. Nam in libro tertio ita Petrum disserere testatur: Quidquid itaque de hac altissima philosophia disseremus, umbram non veritatem esse profitemur et quasi similitudinem quamdam, non rem. Quid rerum sit noverit Dominus; quid autem verisimile ac maxime philosophicis consentaneum rationibus, quibus impetitur, dicturum me arbitror. In quo quidem si culpis meis exigentibus a catholica, quod absit! exorbitavero intelligentia vel locutione, ignoscat ille mihi qui ex intentione opera dijudicat, parato semper ad omnem satisfactionem de maledictis vel corrigendis et dolendis, cum quis fidelium vel virtute rationis vel auctoritate Scripturae correxerit. Quae Abaelardi verba certe alia omnia, quam obfirmatum in errore animum et pertinaciam, quae sola haereticum faciunt, significant. Neque tamen quisquam propterea existimet nos omnium errorum vitiorumque Petri defensionem aut purgationem hic voluisse instituere. Vitia Abaelardi vel ex propria ejusdem Apologia certiora sunt, quam ut excusari aut tegi possint. Verum nec id dissimulandum est, eum ferventioris aetatis et vivacioris ingenii errata monachum Cluniacensem Ord. S. Bened. factum, seria demum poenitentia diluisse.

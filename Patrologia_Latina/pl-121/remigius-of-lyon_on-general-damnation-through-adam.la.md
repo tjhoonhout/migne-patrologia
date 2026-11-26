@@ -1,17 +1,17 @@
 ---
-id: pl.121.7947
-sigla: pl.121.on-general-damnation-through-adam
+id: pl.121.7947.la
+work: pl.121.7947
 title: "On General Damnation through Adam"
-work: "On General Damnation through Adam"
 creator: "Remigius of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121–1084B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7947.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # On General Damnation through Adam
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Remigius of Lyon  
 **Series**: PL 121  
 **Columns**: 121–1084B  
-
 [121] {#pl.121.121}
 De damnatione generali per Adam
 SANCTI REMIGII LUGDUNENSIS EPISCOPI SUB NOMINE ECCLESIAE LUGDUNENSIS ABSOLUTIO CUJUSDAM QUAESTIONIS DE GENERALI PER ADAM DAMNATIONE OMNIUM ET SPECIALI PER CHRISTUM EX EADEM EREPTIONE ELECTORUM.

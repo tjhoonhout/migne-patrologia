@@ -1,17 +1,17 @@
 ---
-id: pl.010.879
-sigla: pl.10.censure-of-another-hymn
+id: pl.010.879.la
+work: pl.010.879
 title: "Censure of another hymn"
-work: "Censure of another hymn"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/879.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Censure of another hymn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Uncertain author  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Censura alterius hymni
 CENSURA ALTERIUS HYMNI HILARIO PERPERAM TRIBUTI.

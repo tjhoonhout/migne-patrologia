@@ -1,17 +1,17 @@
 ---
-id: pl.018.3516
-sigla: pl.18.notice-on-maximus-of-madauros
+id: pl.018.3516.la
+work: pl.018.3516
 title: "Notice on Maximus of Madauros"
-work: "Notice on Maximus of Madauros"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3516.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Notice on Maximus of Madauros
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: William Cave  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Notitia
 GUILIELMI CAVE NOTITIA IN MAXIMUM.

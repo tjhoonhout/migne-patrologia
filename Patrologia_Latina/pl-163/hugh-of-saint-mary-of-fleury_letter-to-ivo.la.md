@@ -1,17 +1,17 @@
 ---
-id: pl.163.5936
-sigla: pl.163.letter-to-ivo
+id: pl.163.5936.la
+work: pl.163.5936
 title: "Letter to Ivo"
-work: "Letter to Ivo"
 creator: "Hugh of Saint Mary of Fleury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5936.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Letter to Ivo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Hugh of Saint Mary of Fleury  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Epistola ad Ivonem
 HUGONIS EPISTOLA AD IVONEM CARNOTENSEM EPISCOPUM

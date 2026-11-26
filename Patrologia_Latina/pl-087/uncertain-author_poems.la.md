@@ -1,17 +1,17 @@
 ---
-id: pl.087.852
-sigla: pl.87.poems
+id: pl.087.852.la
+work: pl.087.852
 title: "Poems"
-work: "Poems"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/852.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Carmina
 CARMINA FRUCTUOSO A QUIBUSDAM ASCRIPTA.(Ex Florez, Espagna Sagrada.)
@@ -51,5 +50,5 @@ IV.
 Cernite cuncti praesens quod pagina gestat Sacris eloquiis quod profert ipsa sanctissima vatis: Fructuosi namque dulcis ex ore loquela Suavi emulcet. Procedens jugiter suavi evoma permulcet Cunctorum corpora sistentium sibi devota Dulcisonis elabimur charismatum donis, Concentibus dulcifluis, Promet facundo ex ore carminis almi glorificum Dño. melos. Sic denique claro intonans eloquio fandi Dogmatis praecelsi crebris refulsit miraculis olim, Claret aspectu jocundo, et hilaris semper Emicat jubar rutilans introrsus viri in corde dedicato Coruscans caelitus Paraclyti lumen infulsum, Resplendens sedulle ulla sine intermissione beatum. Angeli ad instar intuitu vultus almi Sereno semperque pio cernere obtutum, Cunctos quos conspicit ipse docet ovans. Nec tantum scilicet frequenti admonet verbo, Quantum suo videlicet aedificat sequaces exemplo: Docet enim indesinenter quodcumque facit Quia facit instanter omne quod ipse docet. Sanctorum agmina beata cura alacri pernicique Arctam incunctanter intrare protinus per viam Paradisi tripudiando ocius pertingere portis Angelicis illico potiri choris consortio dignus. Martyrum catervis contubernio mox adjunge beatis Regnum et aeternum peremniter frui per saecula cuncta Linquere mundum suis cum illecebris omnem Temere divitias potius renuntiare opibus cunctis. Aurum despicere, respuere omnino argentum, Parsimoniae cibis ut optimo pasci. Tollere crucem, et pium sequi pastorem Qui parat eximios servis post labore tropheos Ac post immensa gemiti atque semita lachrymarum Reddet bravii superni in exultatione triumphos. Parans quoque insontibus, praemia quia libere queant Adipisci suis promeritis vitam aeternam. Sed quis mortalium queat cuncta sigillatim explicare sermone Virtutum merito pollet quibus etiam ille? Miraculis floret patientia ineffabilis semper Minima namque ex magnis humilima de praecelsis Tripietis nimirum versiculis, omniumque effectum Memoriae tradere volui exiguus ipse Maneat ut semper ejus in compositione honoris Omnium more nomen semperque per aevum.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 This note appears at the foot of column 1129, but the callout letter (a) has not been printed in the text. 2 Carmen hoc non tam a Fructuoso compositum quam in laudem ipsius videtur factum.

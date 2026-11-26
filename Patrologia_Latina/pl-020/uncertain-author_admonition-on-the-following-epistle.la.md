@@ -1,17 +1,17 @@
 ---
-id: pl.020.1470
-sigla: pl.20.admonition-on-the-following-epistle
+id: pl.020.1470.la
+work: pl.020.1470
 title: "Admonition on the Following Epistle"
-work: "Admonition on the Following Epistle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1470.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Admonition on the Following Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Uncertain author  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Monitum
 MONITUM IN EPISTOLAM SEQUENTEM.

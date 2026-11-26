@@ -1,17 +1,17 @@
 ---
-id: pl.154.1126
-sigla: pl.154.epitaph
+id: pl.154.1126.la
+work: pl.154.1126
 title: "Epitaph"
-work: "Epitaph"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1126.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # Epitaph
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Uncertain author  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Epitaphium
 EPITAPHIUM.

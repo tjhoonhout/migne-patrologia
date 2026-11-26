@@ -1,17 +1,17 @@
 ---
-id: pl.018.4965
-sigla: pl.18.dedication-letter
+id: pl.018.4965.la
+work: pl.018.4965
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Gabelentz, Hans Conon von der; Loebe, J."
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4965.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Gabelentz, Hans Conon von der; Loebe, J.  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Epistola dedicatoria
 Epistola dedicatoria. MAXIMILIANO REGNI BAVARICI HEREDI EDITORES.

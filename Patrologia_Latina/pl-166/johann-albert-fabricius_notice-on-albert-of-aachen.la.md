@@ -1,17 +1,17 @@
 ---
-id: pl.166.4640
-sigla: pl.166.notice-on-albert-of-aachen
+id: pl.166.4640.la
+work: pl.166.4640
 title: "Notice on Albert of Aachen"
-work: "Notice on Albert of Aachen"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4640.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Notice on Albert of Aachen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA(FABRIC. Biblioth. med. et in,. Lat., tom. I) .

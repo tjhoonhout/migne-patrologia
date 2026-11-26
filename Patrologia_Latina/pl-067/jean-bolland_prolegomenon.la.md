@@ -1,17 +1,17 @@
 ---
-id: pl.067.3317
-sigla: pl.67.prolegomenon
+id: pl.067.3317.la
+work: pl.067.3317
 title: "Prolegomenon"
-work: "Prolegomenon"
 creator: "Jean Bolland"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3317.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Prolegomenon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Jean Bolland  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Prolegomenon
 PROLEGOMENON OMISSUM QUOD ANTE VITAM S. CAESARII LOCUM SORTIRI DEBUIT, sive DE S. CAESARIO ARELATENSI COMMENTARIUS PRAEVIUS. ( Ex Bolland. )
@@ -333,5 +332,5 @@ Caerulea indulus sentulata et galbana rasa.
 72. Demum concludere placet hunc commentarium epitaphio Sancti, de quo Mabillonius in Annalibus tom. I, pag. 99, docet sequentia: « Ejus epitaphium, post eversum a Saracenis ipsius sepulcrum, scripsit Paulus illustris anno Domini 873, indictione XV, Ranigaudo magistro, ut legitur post epitaphium in veteri codice Arelatensi, sub hoc titulo, Restauratio sepulcri sancti Caesarii, cui titulo subjicitur epitaphium, longe emendatius quam apud Saxium et alios, in hunc modum: Cernitur hic vario renovatum marmore tectum Patri Caesario, pontificique sacro, Quod scelerata cohors rabie dextruxit acerba. Hanc virtute Dei sorbuit unda maris. Praesule Rostagno hac Arelati sede locato, Cernuus id Paulus strenue compsit opus. Cui Christus tribuat caelestis praemia vitae, Caetibus angelicis consociavit ovans. Et nobis, venerande Pater, miserere precando, Diluat ut noster crimina cuncta Deus.
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Apud nos t. LXVI, c. 28 et seqq. Errore autem typothetarum factum est ut tractatus ille cum adjunctis canonibus non suppositus fuerit epistolae Joannis ad Caesarium, quae legitur tomo cit. col. 25. In capite etiam canonum melius legeretur Canones a Joanne Caesario transmissi, quam, Canones Joanni adscripti. Edit.

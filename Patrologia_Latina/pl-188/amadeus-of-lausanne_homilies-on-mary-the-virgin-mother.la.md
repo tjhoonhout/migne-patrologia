@@ -1,17 +1,17 @@
 ---
-id: pl.188.379
-sigla: pl.188.homilies-on-mary-the-virgin-mother
+id: pl.188.379.la
+work: pl.188.379
 title: "Homilies on Mary the Virgin Mother"
-work: "Homilies on Mary the Virgin Mother"
 creator: "Amadeus of Lausanne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1346B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/379.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Homilies on Mary the Virgin Mother
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Amadeus of Lausanne  
 **Series**: PL 188  
 **Columns**: 188–1346B  
-
 [188] {#pl.188.188}
 Homiliae de Maria Virginea Matre
 BEATI AMEDEI EPISCOPI LAUSANNENSIS DE MARIA VIRGINEA MATRE HOMILIAE OCTO.(Juxta editionem Richardi GIBBONI, Societatis Jesu theologi, Antwerpiae, in-12, 1613.)

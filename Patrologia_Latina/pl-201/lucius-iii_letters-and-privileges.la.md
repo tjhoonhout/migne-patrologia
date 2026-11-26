@@ -1,17 +1,17 @@
 ---
-id: pl.201.6475
-sigla: pl.201.letters-and-privileges
+id: pl.201.6475.la
+work: pl.201.6475
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Lucius III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201–1072C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6475.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Lucius III  
 **Series**: PL 201  
 **Columns**: 201–1072C  
-
 [201] {#pl.201.201}
 Epistolae et privilegia
 LUCII III PAPAE EPISTOLAE ET PRIVILEGIA. De libris adhibitis vide indicem tomo CLXXIX praefixum.
@@ -3958,7 +3957,7 @@ CCLII. Ad . . . .
 Improba pestis falsitatis, quam falsarii quidam in terra charissimi in Christo filii nostri illustris H. regis Anglorum morantes ad confingendas [ al. consignandas, al. confringendas, al. confingentes], litteras publicas invenerunt in communem noscitur excrevisse perniciem, ita ut litterarum nostrarum auctoritas in aliquibus locis in quadam dubitatione jam fluctuaret, nisi tantae praesumptionis excessum censura Ecclesiae quaerat pariter, et emendet. Unde nos de tua praesertim industria confidentes, exsecutionem rei hujusmodi tibi duximus committendam, per A. s. p. mandantes, quatenus falsarios ipsos qualicunque casu reperire, Deo volente, poteris, si clerici sunt, ab ordine, et beneficio, si quod habent, absque ulla dilatione, et appellatione privatos, districta facias sub custodia detineri, donec quid de ipsis agendum sit, plenius tibi ex nostra responsione mandetur. Si quos vero laicos deprehenderis inter eos, charissimo in Christo filio nostro R. Anglorum regi tradas illos pro meritis judicandos, ut in judicio videlicet, tam ecclesiastico quam mundano, pestis illa quae communiter omnibus perniciosa dignoscitur, cum suis auctoribus condemnetur.
 
 
-[1071B] {#pl.201.1071b}
+[1071B] {#pl.201.1071b.2}
 Charta fundationis.
 Quoniam rerum varietate temporumque serie viri memoria cito dilabitur homo, ut ait Psalmista, sicut fenum (Psal. CII) ; et ut ille pestifer zizaniator charitati fidelium invidens, malitiae suorum congaudens, tempore reconditae, suaeque conatus invidiae penitus enerventur, dignum duxi ego Nicolaus de Stotevilla, adnotare et confirmare, hac in praesenti Charta mea, donationes et eleemosynas, quas, Deo auctore, consensu Roberti filii mei, et haeredis, dono Deo et abbatiae S. Mariae de Gallomonte, et monachis ibidem Deo servientibus, pro salute animae Henrici regis, et Mathildis imperatricis filii; et pro salute animae meae, et Julianae, uxoris meae, et Roberti, filii mei, et aliorum filiorum meorum, et omnium antecessorum meorum.
 

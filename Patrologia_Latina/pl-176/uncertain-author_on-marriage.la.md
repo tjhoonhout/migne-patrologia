@@ -1,17 +1,17 @@
 ---
-id: pl.176.1004
-sigla: pl.176.on-marriage
+id: pl.176.1004.la
+work: pl.176.1004
 title: "On Marriage"
-work: "On Marriage"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176–1216D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1004.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # On Marriage
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: Uncertain author  
 **Series**: PL 176  
 **Columns**: 176–1216D  
-
 [176] {#pl.176.176}
 De nuptiis
 DE NUPTIIS LIBRI DUO Quorum prior est de nuptiis carnalibus vitandis; posterior, de nuptiis spiritualibus amplexandis.

@@ -1,25 +1,24 @@
 ---
-id: pl.221.4141
-sigla: pl.221.index-of-all-poems
+id: pl.221.4141.la
+work: pl.221.4141
 title: "Index of All Poems"
-work: "Index of All Poems"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0092"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–92"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4141.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of All Poems
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0092  
-
+**Columns**: 221–92  
 [221] {#pl.221.221}
 Index omnium poematum
 CXCVII. INDEX OMNIUM POEMATUM ORDINE RERUM ET GENERIS ANALOGICO DISPOSITUS, ET 19 DIVISIONES ADMITTENS, QUO VICISSIM EVOLVUNTUR POESIS EXEGETICA, DOGMATICA, MORALIS, LITURGICA, DIDACTICA, DRAMATICA, HISTORICA, ELEGIACA, ETC.
@@ -28,14 +27,14 @@ CXCVII. INDEX OMNIUM POEMATUM ORDINE RERUM ET GENERIS ANALOGICO DISPOSITUS, ET 1
 I.-- Poesis exegetica, seu carmina de Scriptura sacra.
 
 
-[0081] {#pl.221.0081}
+[81] {#pl.221.81}
 De concordia Veteris et Novae Legis, Tertull., II, 1061 .--De concordia Patrum Veteris et Novi Testamenti, ibid., 1069 .--Enchiridion Veteris et Novi Testamenti, Amoenus, LXI, 1075 .--Centones Virgiliani ad testimonium Veteris et Novi Testamenti, Faltonia Proba, XIX, 804 .--Dittochaeum, Testamentum Vetus, Aurelius Prudent., LX, 89 .--Testamentum Novum, ibid., 101 .--Versus de utroque Testamento, id., CLIV, 433.--Prologus praemissus Novo Testamento, Aegidius Parisiensis, CCXII, 20 .--Recapitulatio utriusque Testamenti, Petrus de Riga, ibid., 31 .--De numero librorum utriusque Testamenti et modo legendi, Aegidius Parisiensis, ibid., 41 .--Historiae variae Veteris et Novi Testamenti, Alcuin., CI, 735 .--Carmina Rustici Helpidii in historiam Testamenti Veteris et Novi, id., LXII, 543 .--Locorum Scripturae moralis applicatio ex Veteri Testamento, Hildebert. Cenoman., CLXXI, 1264 .--Locorum Scripturae moralis applicatio ex Novo Testamento, ibid., 1275 .--De spirituali Scripturae sacrae intelligentia, Othlonus monach., CXLVI, 271 .--De studio sacrae lectionis, ibid., 270 .--Commentariorum in Genesim libri tres, cl. M. Victor., LXI, 937 .--Poemata de Mosaicae historiae gestis, libri quinque, S. Avitus Viennens., LIX, 323 .--Metrum in Genesim ad Leonem papam, S. Hilarius praelat., L, 1287.--Liber in Genesim, Juvencus, XIX, 346 .--Fragmenta ex Genesi, Petrus de Riga, CCXII, 21 .--Ex libro Exodi, ibid., 23 .--Carmen in libros Regum, Hildebert. Cenom., CLXXI, 1239; Petrus de Riga, CCXII, 24 .--Ex libro Ruth, ibid. --Ex libro Judith, ibid. --Paraphrasis metrica in Tobiam, Matthaeus Vindoc., CCV, 933 , 25 .--Liber Esther, ibid., 26 .--De libro Machabaeorum priore, Walafrid. Strab., CXIV, 1092 .--Liber de Tobia, Matthaeus Vindocin., CCV, 933 .--Paraphrasis Psalmi I, S. Paulinus Nolanus, LXI, 437 .--Paraphrasis Psalmi II, ibid., 450 .--Paraphrasis Psalmi CXXXV, ibid., 451.--Psalmus XXII, Drepanius, LXI, 1083 .--Psalmus XXVI, ibid. --Versus in laudem Psalterii, CXLVII, 1283.--De quatuor evangelistis, Hildebertus, CLXXI, 1389 .--Historiae evangelicae libri quatuor, Juvencus, XIX, 54 et seq. --In Evangelium Matthaei, Florus diaconus Lugdun., CXIX, 259 ; Petrus de Riga, CCXII, 31 .--Evangelium Joannis, Florus, diaconus Lugdun., CXIX, 266 .--Carmen de Actibus apostolorum, libri duo, Arator, LXVIII, 82 .--Ex Epistola ad Corinthios carmen ad precem cujusdam monachi factum, Theodulfus Aurelian., CV, 367 .--In epistolas D. Pauli apostoli, S. Damasus, XIII, 416 .
 
 ### II.-- Poesis dogmatica.
 II.-- Poesis dogmatica.
 
 
-[0082] {#pl.221.0082}
+[82] {#pl.221.82}
 De Deo. --Carmen de Deo libri tres, Dracontius, LX, 679 .--De variis Dei attributis, S. Paulinus Nolanus, LXI, 440 .--Quia debeamus credere, Deo dignum aliquid nec dici nec excogitari posse, Othlonus, monach. S. Emmerammi, CXLVI, 266 .--Cur Deus, cum sit incorporens atque ineffabilis, rerum corporalium designetur vocabulis, ibid. --Apotheosis, ubi multa de Deo, Aurelius Prudent., LIX, 921 , 915 .--Hamartigenia, ubi de unitate Dei, ibid., 1011 .--De dispensatione divina, quae saepe occulta est, nunquam tamen injusta, Theodulfus Aurelian., CV, 366 .
 De S. Trinitate, --Versus de Trinitate, S. Orientius, LXI, 978 .--Apotheosis, ubi multa de tribus personis divinis, Aurelius Prudentius, LIX, 915 .--De fide sanctae Trinitatis, Othlonus, monach. S. Emmerammi, CXLVI, 265 ; Hildebertus, CLXXI, 1417 ; P. Abaelardus, CLXXVIII, 1817 .
 De creatione mundi . . --De initio mundi, S. Avitus Vienn., LIX, 321 ; S. Eugenius Toletanus, LXXXVII, 365 .--Hexameron Dracontii a sancto Eugenio jussu regis emendatum, ibid., 370 et seq. --De creatione mundi per ordinem dierum sex, Wandalbertus Prumiensis, CXXI, 635 .--De operibus sex dierum, Hildebertus Cenoman., CLXXI, 1214 .--De ordine mundi, ibid., 1223 .--De ornatu mundi, ibid., 1235; Faltonia Proba, XIX, 804 .--De formatione primi hominis, ibid., 805 .--De formatione Evae, ibid.
@@ -45,7 +44,7 @@ De providentia divina. --Carmen de providentia divina, S. Prosper Aquitanus, LI,
 De Jesu Christo. --Apotheosis, Aurelius Prudentius, LIX, 935 .--Carmen Paschale, libri quinque, Sedulius, XIX, 553 .--De incarnatione Christi rhythmus perele gans, Othlonus, monach. S. Emmerammi, CXLVI, 265 ; Alanus de Insulis, CCX, 577 ; Sedulius, XIX, 71 .--Carmen de Christo, S. Damasus papa, XIII, 376 .--De Verbo incarnato, Joannes Scotus, CXXII, 1230 .--De nativitate Christi, Hildebertus, CLXXI, 1382 , 1435 .--Salutatio ad Dominum Jesum Christum, S. Anselmus Cantuar., CLVIII, 1035 .--Carmen de Christo, Merobaudes Scholasticus, LXI, 971 .--De nomine Jesu, S. Paulinus Nolanus, ibid., 740 ; S. Damasus papa, XIII, 378 .--De cognomentis Salvatoris, ibid. --Explanatio nominum Domini, S. Orientius, LXI, 1003 .--Miracula Christi, Mamertus Claudianus, LIII, 790 .--Gesta Christi Domini, Florus, diaconus Lugdun., CXIX, 264 .--De variis vitae D. N. J. C. circumstantiis, Hildebertus, CLXXI, 1426 , 1390 .--Cur Deus homo, ibid., 1406 .--In Christum paralyticum sanantem, Froumundus, CXLI, 1299 .--In filium viduae Naimiticae a Christo ad vitam resuscitatum, ibid., 1298 .--In hydropicum a Christo die Sabbati sanatum, ibid., 1299 .--De passione Domini, incerti auctoris carmen, VII, 283 ; Mamertus Claudianus, LIII, 785 ; S. Paulinus Nolanus, LXI, 740 ; S. Anselmus Lucensis, CXLIX, 601 .--De Christo crucifixo, Joannes Scotus, CXXII, 1221.--Verba Christi in cruce, CLXXI, 1437 .--De Christi resurrectione, ibid., 1228.--De Christi descensu ad inferos, Joannes Scotus, CXXII, 1229 .--Triumphus Christi in sua Ascensione, Marbodus, CLXXI, 1664 .--Christi triumphus de morte ac diabolo, Joannes Scotus, CXXII, 1231 .--Triumphus Christi heroicus, Juvencus, XIX, 386 .--De Ascensione Christi, S. Damasus papa, XIII, 377 ; Hrotsuitha, CXXXVII, 975 .--De laudibus Domini, Juvencus, XIX, 380 ; LXI, 1091.--De Christi Jesu beneficiis, Helpidius Rusticus, LXII, 545 .
 
 
-[0083] {#pl.221.0083}
+[83] {#pl.221.83}
 De beata Virgine Maria. --De Maria Virgine, Walafrid. Strab., CXIV, 1089 .--Rhythmus ad sanctam Virginem Mariam, S. Anselmus Cantuar., CLVIII, 931 .--Loquitur Virgo Maria ad Jesum natum, Alphanus Salernitanus, CXLVII, 1241 .--De partu Virgineo, Hildebertus, CLXXI, 1383 , 1390 .--Mariae Virginis laudes et praerogativa, Alanus de Insulis, CCX, 538 .--In laudem S. Mariae Virginis et Matris Domini, Fortunatus Venantius, LXXXVIII, 276 .--Historia nativitatis laudabilisque conversationis intactae Dei Genitricis, Hrotsuitha sanctimonialis, CXXXVII, 1065.--Libellus de corona Virginis, partim prosa, partim metro compositus, S. Hildefonsus Toletanus, XCVII, 285 .--In visitationem B. Mariae ad Elisabeth, Hildebertus, CLXXI, 1436 .--De laude S. Mariae, Guibertus abbas, CLVI, 577 .
 De Spiritu sancto. --De Spiritu sancto, Theodulfus Aurelian., CV, 239 .
 De cruce. --Versus in laudem crucis, Alvarus Cordubensis, CXXI, 562 .--De inventione sanctae crucis, Hildebertus Cenoman., CLXXI, 1315.--De cruce, Joannes Scotus, CXXII, 1223 .--De laudibus sanctae crucis, libri duo, Rabanus Maurus, CVII, 133 et seq. --Versus ad crucem, Bernowinus Claromont., CV, 446 .--Carmen bucolicum de virtute signi crucis Domini, Severus Rhetor, XIX, 797 .--Acrosticha multa de sancta cruce, Fortunatus Venant., LXXXVIII, 87 .--De abductione et relatione sanctae crucis, Flodoardus, CXXXV, 515.--De crucis stultitia, Commodian., V, 228 .
@@ -59,7 +58,7 @@ De inferno. --De poenis inferni, Aegidius Parisiensis, CCXII, 44 et seq. --De mu
 De coelo. --Coeli empyrei deliciae, Alanus de Insulis, CCX, 536 , 537 .--De gloria Paradisi, S. Petrus Damian., CXLV, 50 .
 
 
-[0084] {#pl.221.0084}
+[84] {#pl.221.84}
 De resurrectione corporum. --De resurrectione corporum, Prudentius, LIX, 1004 ; Marbodus, CLXXI, 1715 ; S. Cyprian. Carthag., IV, 1027 .
 De antichristo. --De tempore antichristi, Theodulfus Aurelian., CV, 373 ; Commodianus, V, 231 .
 De diversis. --Adversus Marcionem libri quinque, Tertull., II, 1053 .--De variis Marcionis haeresibus, ibid., 1084 .--Contra Symmachum libri duo, Aurelius Prudentius, LX, 111 et seq. --Carmen adversus gentes, Antonius, V, 261 .--Instructiones adversus gentium deos in octoginta capita divisae, Commodianus, V, 202 .--Carmen de ingratis, expositio et refutatio Pelagianorum et Semipelagianorum haeresis, S. Prosper Aquitanus, LI, 93
@@ -73,7 +72,7 @@ De vitiis. --De septem vitiis capitalibus, Theodulf. Aurel., CV, 348 .--Poema de
 ### IV.-- Poesis liturgica.
 
 
-[0085] {#pl.221.0085}
+[85] {#pl.221.85}
 IV.-- Poesis liturgica.
 De horis canonialibus, Hildebert., CLXXI, 1438 , 1732 .--De solemnibus Christianorum festis, S. Paul. Nolan., LXI, 648 ; Walafr. Strab., CXIV, 1083 .--Missa, CXXXVIII, 876 .--Versus in coena Domini, ibid., 1077 .
 Hymni. --S. Ambros. Mediol., XVI, 1409 ; XVII, 1172 ; Sedulius, XIX, 763 ; Secundinus, LIII, 837 ; Mamert. Claud., ibid., 785 ; Prudent. Aurel., LIX, 775 , LX, 275 ; Drepanius Florus, LXI, 1084 ; Elpis uxor Boetii, LXIII, 537; Ennodius Ticin., ibid., 326 ; Venant. Fortunat., LXXXVIII; 264; Beda Venerab., XCIV, 605 ; S. Paul. Aquil., XCIX, 479 ; Raban. Maur., CXII, 1049 ; S. Lupus Ferrar., CXIX, 697; S. Odo Cluniac., CXXXIII, 513 ; S. Henricus imper., CXL, 181 ; Robertus, rex Francor., CXLI, 939; Heribert. Eischstett., CXLI, 1369 ; S. Fulbert. Carnot., ibid., 339 ; S. Odilo Cluniac., CXLII, 961 , 1033; S. Petrus Damian., CXLV, 930 ; S. Anselm. Cantuar., CLVIII, 1035 ; P. Abaelardus, CLXXVIII, 1759 ; Petrus Venerab., CLXXXIX, 1005; Alphan. Salernit., CXLVII, 1219 ; Innocent. III, CCXVII, 917 .
@@ -96,7 +95,7 @@ Litteratura. --De apto genere scribendi, Marbod., CLXXI, 1693.--Liber de ornamen
 ### VI.-- Poesis dramatica.
 
 
-[0086] {#pl.221.0086}
+[86] {#pl.221.86}
 VI.-- Poesis dramatica.
 Comoediae sex Hrotsuithae, CXXXVII, 975 .-- Gallicanus, ibid., et seq.--Dulcitius, ibid., 993 et seq.--Callimachus, ibid., 1001 et seq.--Abraham, ibid., 1013 ,--Paphnutius, ibid., 1027 et seq.--Sapientia, ibid., 1045 et seq.
 
@@ -107,21 +106,21 @@ Historiae variae Veteris et Novi Testamenti, Alcuin., CI, 735 ; Amoenus, LXI, 10
 ### VIII.-- Poesis hagiographica.
 
 
-[0087] {#pl.221.0087}
+[87] {#pl.221.87}
 VIII.-- Poesis hagiographica.
 De S. Achilleo, S. Damas., XIII, 399 ; Flodoard., CXXXV, 617, 623.--De S. Adaucto, S. Damas., XIII, 399 ; Marbodus, CLXXI, 1633.--De S. Afra, Flodoard., CXXXV, 739.--De S. Agapito, ibid., 691 .--De S. Agnete, S. Damas., XIII, 402 ; Hrotsuitha, CXXXVII, 975 ; Flodoard., CXXXV, 743; Alphan., CXLVII, 1243; Hildebert., CLXXI, 1307; Philippus de Harveng, CCIII, 1387.--De S. Alexandro episcopo et martyre, Flodoard., CXXXV, 645.--Vita S. Amandi, libri quatuor, Milo monach., CXXI, 930 .--Historia miraculorum S. Amandi, Gillebertus, CL, 1444, 1446 .--De S. Ambrosio, Flodoard., CXXXV, 863, 867.--De S. Anastasia, ibid., 721.--Do S. Andrea apostolo, S. Damas., XIII, 381 ; Flodoard., CXXXV, 497.--De S. Anatolia, Flodoard., CXXXV, 669.--S. Anselmi miracula, Eadmerus, CLVIII, 120 .--S. Audoeni vitae metricae fragmenta, Theodor., CL, 1190 .--De S. Bartholomaeo, Flodoard., CXXXV, 499.--De S. Benedicto carmen, S. Bertarius, CXXVI, 975.--De B. Benedicto et miraculis et laudibus ejus, Winfrid., XCV, 468 , 469.--Carmen de vita S. Benedicti, Marcus Cassin., LXXX, 183.--Translatio S. Benedicti, Aimoinus, CXXXIX, 797 .--Sermo de eodem, 859 .--S. Bernardi Clarae-Vall. vita et mores, Philotheus, CLXXXV, 551.--Vita S. Blaitmaici abbatis Nicensis et martyris, Walafrid Strab., CXIV, 1043 .--De Carolo Magno carmen incerti auctoris, XCVIII, 1434 .--Poetae Saxonis Annalium de gestis B. Caroli Magni libri quinque, XCIX, 683.--De S. Caecilia, Flodoard., CXXXV, 661.--S. Cuthberti Lindisfarn. Vita metrica, XCIV, 525.--Passio S. Cypriani martyris, Rupertus Sangall., LX, 569 .--In laudem S. Christinae, Alphanus, CXLVII, 1229 ; Flodoard., CXXXV, 859.--De S. Daria, S. Damasus, XIII, 401 ; Flodoard., CXXXV, 693.--De passione S. Dionysii martyris, Hrotsuitha, CXXXVII, 1116.--De S. Dorotheo, Flodoard., CXXXV, 749.--S. Eigilis abbatis Fuldensis vita metrica, Cangidus Fuld., CV, 402 .--De S. Emerentiana, Flodoard., CXXXV, 745.--De S. Eugenia, ibid., 675.--De S. Eustachio, ibid., 643.--De S. Felice, S. Damas., XIII, 388 , 399 ; Flodoard., CXXXV, 691 , 719.--De S. Felicitate et filiis ejus, Flodoard., CXXXV, 647.--De morte Fulconis episcopi Rhem., CXXIX, 1146.--De S. Gabinio, Flodoard., CXXXV, 711 .--Passio S. Gandolfi martyris, Hrotsuitha, CXXXVII, 1084 .--De vita S. Germani monachi Antissiod. libri sex, Hericus Antissiod., CXXIV, 1137 .--De S. Gorgonio, S. Damasus, XIII, 393 ; Flodoard., CXXXV, 749.--De obitu S. Hathumodae abbatissae, Agius, CXXXVII, 1183 .--De S. Hesychio, Flodoard., CXXXV, 565.--De S. Hilarione, ibid., 531.--Versus heroici in laudem B. Hieronymi, Alvar. Cord., CXXI, 563 ; Flodoard., CXXXV, 517.--De S. Hilario, Fortunatus, LXXXVIII, 109 .--De S. Ignatio, Flodoard., CXXXV, 551.--De S. Joanne Baptista, Winfrid., XCV, 1597 .--De decollatione S. Joannis Baptistae, Godeschalk., CXLI, 1327 .--De S. Joanne evangelista, Flodoard., CXXXV, 615.--De S. Juliano, ibid., 557.--De S. Juliana, ibid., 855.--Liber de adventu reliquiarum S. Laurentii martyris Roma Leodium, Reinerus, CCIV, 90 .--De S. Laurentio, Flodoard., CXXXV, 685; Marbodus, CLXXI, 1607; S. Damas., XIII, 388 .--S. Leodegarii vita metrica, Walafrid. Strab., CXIV, 1131 .--S. Lucia virgo et martyr, Alphanus, LXLVII, 1242.--De S. Luciana, Flodoard., CXXXV, 605.--De S. Lucina, ibid., 733.--Historia nativitatis laudabilisque conversationis intactae Dei Genitricis, Hrotsuitha, CXXXVII, 1065.--De Maria Virgine, Walafrid Strab., CXIV, 1089 .--Vita beatae Mariae Aegyptiacae, Hildebert., CLXXI, 1322; Flodoard., CXXXV, 541.--De B. Maria Magdalena, Godeschal., CXLI, 1326 ; Flodoard., CXXXV, 509 .--De vita S. Martini libri quatuor, Venantius Fortunatus, LXXXVIII, 365 .--De vita ejusdem Martini libri sex, Paulinus Petricord., LXI, 1010; Flodoardus, CXXXV, 847.--Vita S. Mammae monachi, Walafrid. Strab., CXIV, 1047 .--De S. Marcellino, S. Damas., XIII, 396 ; Eginhard., abbas, CIV, 593 .--De S. Matthaeo apostolo, Alphanus, CXLVII, 1225 ; Flodoardus, CXXXV, 497.--Passio S. Mauritii et sociorum ejus, Marbodus Redon., CLXXI, 1625.--Vita beati Mauritii episcopi et confessoris, Marbodus Redon., CLXXI, 1635 .--De Machabaeis, Hilarius Arelat., L, 1275 ; Hildebertus, CLXXI, 1293; Marbodus Redon., CLXXI, 1603.--S. Margarita virgo et martyr, Alphanus, CXLVII, 1208 .--De S. Matthia, Flodoardus, CXXXV, 499.--De S. Marco, papa, S. Damasus, XIII, 386 .--De S. Macedonio eremita, Flodoard, CXXXV, 585.--De S. Martiali episcopo Lemovicino, Venantius Fortunatus, CXXXVIII, 115 .--Vita S. Mauri abbatis, Paulus Diaconus, XCV, 1594 .--Vita S. Maximiani, CVI, 606 , 607 .--Carmen de S. Michaele, Walafrid. Strabus, CXIV, 1129; Flodoard., CXXXV, 853 .--De S. Medardo episcopo, Venantius Fortunat., LXXXVIII, 110 .--De S Narcisso, Flodoard., CXXXV, 505.--De S. Nazario, Flodoardus, CXXXV, 605.--De S. Nereo, S. Damas., XIII, 399 ; Flodoard., CXXXV, 617, 623.--De S. Nicolao, Alphanus, CXLVII, 1228 .--De S. Nicolao papa, Flodoard., CXXXV, 819.--Vita S. Neonis, CVI, 517 , 518 , 519 .--De S. Paulo apostolo, S. Damasus, XIII, 379 ; Flodoard., CXXXV, 603.--De S. Paulo, Flodoard., CXXXV, 549 .--De S. Paulino, ibid., 843.--De S. Pamphilo, ibid., 523.--Passio S. Pelagii martyris in Corduba, Hrotsuitha, CXXXVII, 1094.--De S. Pelagia, Flodoard., CXXXV, 587.--De S. Petro apostolo, Alphanus, CXLVII, 1231 ; Flodoard., CXXXV, 495, 597 , 603.--De S. Petronella, Flodoard., CXXXV, 621.--De S. Potentiana, Flodoard., CXXXV, 645.--Vita S. Richarii, abbatis Centulensis primi, Ingelramnus, CXLI, 1422 .--Vita S. Romani archiepisc. Rothomag., Gerardus, CXXXVIII, 174 .--De S. Ruffina, Flodoard., CXXXV, 683.--De S. Sabina martyre, Alphanus, CXLVII, 1264 ; Flodoard., CXXXV, 641.--De S. Saturnino, S. Damasus, XIII, 393 ; Venantius, LXXXVIII, 99 .--De S. Secunda, Flodoard., CXXXV, 683.--De S. Seraphia, ibid., 641.--De S. Sebastiano, ibid., 698 .--De S. Simeone monacho, ibid., 575.--De S. Susanna, Hildebertus Cenoman., CLXXI, 1288 .--De S. Stephano, S. Damasus, XIII, 383 ; Flodoard., CXXXV, 641.--De S. Sulpitio, ibid., 625.--De S. Scholastica, Paulus diaconus, XCV, 1593 .--De S. Symmacho papa, ibid., 767.--Vita S. Thaisidis, Marbod., CLXXI, 1629.--Historia S. Theophili metrica, ibid., CLXXI, 1593.--De S. Theopompo et sociis ejus, Cosmas Japygus, CXXXIII, 880 .--De S. Thoma, Flodoard., CXXXV, 499.--De S. Ursula, Alphanus, CXLVII, 1219 .--De S. Urbano papa, Flodoard., CXXXV, 661.--Vita S. Ursmari abbatis, Herigerus abbas Lobiensis, CXXXIX, 1125.--De S. Valentino, Flodoard., CXXXV, 747 .--Passio S. Victoris martyris, Marbodus Redon., CLXXI, 1615 .--Vita S. Victoris, CVI, 600 , 601 .--S. Vincentius martyr, Alphanus CXLVII, 1245 ; Hildebertus, XXI, 1301.--De S. Walpurge carmen, Wolfhardus, CXXIX, 897 .--De visionibus Wettini, Walafrid. Strab., CXIV, 1065 , 1082 .--De Vita S. Wilfridi Eborac., CXXXIII, 984 .--Vita metrica S. Willibrordi, Alcuin., CI, 713 ; Thiofrid., CLVII, 413.--Carmen de abbatibus et viris piis coenobii S. Petri in insula Lindisfarn., Ethelvolf, LCVI, 1329.--Carmina de sanctis dioecesis Meldensis, Fulcoius Meld., CL, 1189 .--De omnibus sanctis, S. Petrus Damian., CXLV, 960 .--Poema de pontificibus et sanctis Ecclesiae Eborac., Alcuin., CI, 812 .--Gesta septem abbatum Beccensium, CLXXXI, 1709 .
 
 ### IX.-- Poesis encomiastica panegyrica
 
 
-[0088] {#pl.221.0088}
+[88] {#pl.221.88}
 IX.-- Poesis encomiastica panegyrica
 De laudibus Domini, Juvencus, XIX, 379 ; LXI, 1091; VI, 45 .--Laus Christi, Mamertus Claudianus, LIII, 789 ; Petrus Venerab., CLXXXIX, 1012 .--Encomium in laudem B. Mariae Virginis, Fortunatus, LXXXVIII, 266 , 276 .--De virginitate, Venantius, ibid., 266 .--De laudibus virginum, S. Aldhelmus, LXXXIX, 237.--In honorem apostolorum, ibid., 1297 .--Encomium de adventu Heinrici Bajoariae ducis, Froumund., CXLI, 1294 .--Encomium de vita et moribus S. Bernardi Claraevallis, Philotheus monach., CLXXXV, 551.--De laudibus S. Bernardi et situ Claraevallis, ibid., 565.--Carmen in laudem S. Anselmi, CLVIII, 135 .--Encomium anonymi in laudem S. Anselmi Cant., ibid., 133 .--Ad laudem B. Philastrii episcopi carmen Saphicum pentametrum, S. Gaud. XX. 1003.--In laudem B. Pauli apostoli, S. Damas., XIII, 416 .--Encomium de S. Walpurge, Wolfhardus, CXXIX, 897 .--In laudem variorum sanctorum, Alphanus Salernit., CXLVIII, 1229 et seq. --Encomia Fortunati Venantii in varios sanctos, LXXXVIII, 134 et seq. --Laudes Yrmindrudis Caroli Calvi uxoris, Joannes Scotus, CXXII, 1227 .--Versus in laudem Psalterii, Guaiferius Casin., CXLVII, 1283.--Panegyricus Constantino Augusto dictus, Porphyrius Optat., XIX, 395 .--Praefatio in panegyricum dictum Anthemio Augusto bis consuli, Sidon. Apollin., LVIII, 639.--Panegyricus quem Romae Sidonius dixit Anthemio Augusto bis consuli, ibid., 640 .--Panegyrici editio ad Petrum, ibid., 658 .--Panegyricus Julio Valerio Majoriano Augusto dictus, ibid., 659 .--Panegyricus Avito Augusto socero dictus, ibid., 679.--Panegyricus Wipponis ad Henricum III imperatorem, Wippo, CXLII, 1249.--Panegyricus libellus, Sigebert. Gemblac., CLX, 652 .--Panegyricus Petro Venerabili dictus, in primo adventu ejus ad Aquitaniam secundam, Petrus Pictav., CLXXXIX, 47 .--Panegyricus Berengarii imperatoris, auctore anonymo, CLI, 1284 .
 
 ### X.-- Poesis epistolaris.
 
 
-[0089] {#pl.221.0089}
+[89] {#pl.221.89}
 X.-- Poesis epistolaris.
 Epistolae carmine scriptae, Ausonius, XIX, 914 et seq. --Ad Fuscinam sororem Deo virginem sacratam, S. Avitus Vienn., LIX, 369.--Epistola ad Licentium, S. Paulin. Nolan., LXI, 182 .--Epistola tricesima secunda, ibid., 332 et seq. --Ad Salomonem abbatem, M. Victor., ibid., 969.--Epistola ad Florianum, Arator, S. E. R. subdiacon., LXVIII, 64 et seq. --Epistola ad Vigilium, ibid., 71 .--Epistola ad Parthenium, ibid., 245 .--Epistola ad Arbogastem comitem Trevirorum, Auspicius, LXI, 1005 .--Epistola ad Hunaldum, S. Columban., LXXX, 285 .--Epistola ad Euphonium episc. Turon., Fortunat., LXXXVIII, 115 .--Ad Felicem episc. Namneticum, ibid., 119 .--Ad Vellicum episc. Metens., ibid., 138 .--Ad Charentium, episc. Coloniae, ibid., 140 .--Ad Hilarium episc., ibid., 142 .--Ad Agricolam episc., ibid., 144 .--Ad Felicem, episc. Bituric., scriptum in turre ejus, ibid. --Ad Joannem diaconum, ibid., 150 , etc., etc. (Vide libros sequentes).--Carmen ad quemdam diaconum, S. Fructuosus Bracar, LXXXVII, 1129 .--Epistola metrica ad Carolum regem, Adrianus papa, XCVI, 1241 .--Carmen ad Alcuinum, Carol. Magn., XCVIII, 1351 .--Ad Paulum tunc monachum Cassin., ibid., 1352 .--Ad lectorem manuscripti quem ipse purgaverat, ibid., 1353 .--Carmina ad varios, Alcuin., CI, 795 .--Ad Carolum regem, Theodulf. Aurel., CV, 315 .--Ad Angilbertum, ibid., 324.--Ad Gislam, ibid., 326 .--Ad reginam, ibid., 327 .--Ad regem, ibid. --Ad Aiulfum episc., ibid., 337 .--Ad Moduinum episc., ibid., 339 .--Epistola metrica Hilderici, ibid., 761.--Epistolae ad varios, Raban. Maur., CXII, 1484 et seq. --Epistolae ad varios, Walafrid. Strab., CXIV, 1095 et seq. --Epistola Audradi ad Hincmarum, CXV, 15 .--Ad Moduinum Augustodunensem episc., Florus Lugd., CXIX, 253 , 278 .--Epistola ad Ratramnum, Gotteschalcus Orbac., CXXI, 367 .--Epistola Salomonis Constant. ad Dadonem episc., CXXXII, 561.--Epistola metrica ad Carolum Calvum imperatorem, ibid., 1047 .--Epistolae ad varios, Alphanus Salernit., CXLVII, 1219 , 1256 et seq. --Epistola ad Hugonem, abbatem Cluniacens., Fulco. Meldens., CL, 1555 .--Ad S. Heinricum et fratrem ejus, ibid., 1295 .--Ad S. Godehardum, abbatem Tegernsensem, ibid., 1298 .--Ad Angliae reginam, Hildebertus Cenoman., CLXXI, 1443 ; M. episcopus E. comitissae, ibid., 1659 .--Carmen paraeneticum ad Rainaldum, S. Bernardus, CLXXXIV, 1307 .
 
@@ -132,7 +131,7 @@ Coelii Sedulii elegia, XIX, 753 .--Carmen elegiacum Paulini ad Licentium, S. Aug
 ### XII.-- Poesis satyrica.
 
 
-[0090] {#pl.221.0090}
+[90] {#pl.221.90}
 XII.-- Poesis satyrica.
 Satyricum carmen S. Prosperi Aquitani de ingratis, LI, 92 .--Contra poetas vanos carmen, Mamertus Claudian., LIII, 785 .--Satyra in amatorem puelli sub assumpta persona, Marbodus Redon., CLXXI, 1717 .--Satyra seu liber dictus Mathematicus, contra vanam astrologiam, Hildebertus Cenom., ibid., 1365 .--Willelmi Pictaviensis carmina adversus Guibertum antipapam, CL, 1573.--Avaro diviti S. Petrus Damian., CXLV, 964 .--Livido obtrectatori, ibid., 965 .--Vituperium stulti, Matthaeus Vindoc., CCV, 983 .
 
@@ -155,7 +154,7 @@ Aenigmatum liber, S. Aldhelmus, LXXIX, 183 et seq. --Aenigmata de virtutibus qua
 ### XVII.-- Epithalamia.
 
 
-[0091] {#pl.221.0091}
+[91] {#pl.221.91}
 XVII.-- Epithalamia.
 Epithalamium Ruricio et Iberiae dictum, Sidon. Apoll., LVIII, 705 .--Epithalamium Polemiae et Arancolae dictum, Sidon. Apollin., LVIII, 712 .--Epithalamium Juliani et Ioe, S. Paul. Nolan., LXI, 633 .--Epithalamium dictum Maximo V. I. Ennodius Ticin., LXIII, 312 .
 
@@ -166,6 +165,6 @@ Versus S. Dionysii aedibus inscripti, Fardulf. Sandionys., XCIX, 824 .--Versus i
 ### XIX.-- Miscellanea.
 
 
-[0092] {#pl.221.0092}
+[92] {#pl.221.92}
 XIX.-- Miscellanea.
 Ausonius, XIX, 841 et seq;. S. Eugenius To et., LXXXVII, 358 et seq;. Venantius Fortunat., LXXXVIII, 63 et seq;. Hildebert. Cenom., CLXXI, 1381 et seq.

@@ -1,17 +1,17 @@
 ---
-id: pl.078.1700
-sigla: pl.78.roman-order-ix
+id: pl.078.1700.la
+work: pl.078.1700
 title: "Roman Order IX"
-work: "Roman Order IX"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1700.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order IX
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus IX
 ORDO ROMANUS IX.
@@ -75,5 +74,5 @@ Ad marginem sequentia leguntur.
 XII lectiones propter XII lectores dicuntur, non propter XII varietates sententiarum.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Confer vulgatum Ordinem Romanum, a pag. 86, ubi quaedam ex his leguntur, sed multum aucta. Ita etiam legitur in Codice Gelasiano, pag. 29 Editionis Thomasianae, et apud Morinum, pag. 267, 310 et 327. Id est ex tumulo sancti Petri. Hic locus illustratur ex num. 8. Dies quadraginta habet Fulbertus episcopus Carnutensis, in epistola secunda ad Einardum, ubi hac de re diserte agit. Observandus hic locus de tempore ordinandi diaconissas et presbyterissas. In Editis, Contestatio, quo nomine Praefatio (quam vocamus) Missae olim significabatur, maxime apud Gallos. Hic ritus multum differt a vulgato Ordine Romano, pag. 106. Hic locus forsan intelligendus de Leone tertio, cujus tempore scriptus sit iste liber. Confer Micrologi caput 33. Id est canticum trium puerorum. Legendum in poio seu pogio, quae vox ambonem hoc loco significat, ex praemissis num. 2: Exspectantes illi qui benedicendi sunt sub ambonem, qui proinde cavus esse debebat. Vide commentarii nostri cap. 3.

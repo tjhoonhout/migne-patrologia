@@ -1,17 +1,17 @@
 ---
-id: pl.125.5780
-sigla: pl.125.to-the-bishops-of-the-kingdom
+id: pl.125.5780.la
+work: pl.125.5780
 title: "To the Bishops of the Kingdom"
-work: "To the Bishops of the Kingdom"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1016D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5780.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # To the Bishops of the Kingdom
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1016D  
-
 [125] {#pl.125.125}
 Ad episcopos regni
 X. AD EPISCOPOS REGNI ADMONITIO ALTERA Pro Carolomanno rege apud Sparnacum facta. (Apud eumdem ex eodem.)

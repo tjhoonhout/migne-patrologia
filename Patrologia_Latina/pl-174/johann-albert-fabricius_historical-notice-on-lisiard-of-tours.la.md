@@ -1,17 +1,17 @@
 ---
-id: pl.174.4785
-sigla: pl.174.historical-notice-on-lisiard-of-tours
+id: pl.174.4785.la
+work: pl.174.4785
 title: "Historical notice on Lisiard of Tours"
-work: "Historical notice on Lisiard of Tours"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4785.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Historical notice on Lisiard of Tours
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Notitia historica
 NOTITIA HISTORICA IN LISIARDUM.(FABRIC. Biblioth. med. et inf. lat., t. IV, p. 277.)

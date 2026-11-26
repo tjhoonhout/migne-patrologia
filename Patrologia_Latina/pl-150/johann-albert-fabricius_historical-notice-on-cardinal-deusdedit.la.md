@@ -1,17 +1,17 @@
 ---
-id: pl.150.4774
-sigla: pl.150.historical-notice-on-cardinal-deusdedit
+id: pl.150.4774.la
+work: pl.150.4774
 title: "Historical notice on Cardinal Deusdedit"
-work: "Historical notice on Cardinal Deusdedit"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4774.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Cardinal Deusdedit
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA(Apud FABRIC., Bibliotheca med. et inf. Lat., t, II, p. 25)

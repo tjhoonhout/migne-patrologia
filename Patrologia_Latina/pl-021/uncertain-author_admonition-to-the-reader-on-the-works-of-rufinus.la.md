@@ -1,17 +1,17 @@
 ---
-id: pl.021.1471
-sigla: pl.21.admonition-to-the-reader-on-the-works-of-rufinus
+id: pl.021.1471.la
+work: pl.021.1471
 title: "Admonition to the Reader on the Works of Rufinus"
-work: "Admonition to the Reader on the Works of Rufinus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1471.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Admonition to the Reader on the Works of Rufinus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Monitum
 MONITUM AD LECTOREM.

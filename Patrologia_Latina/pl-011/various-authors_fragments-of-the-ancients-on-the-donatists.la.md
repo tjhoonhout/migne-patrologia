@@ -1,17 +1,17 @@
 ---
-id: pl.011.2693
-sigla: pl.11.fragments-of-the-ancients-on-the-donatists
+id: pl.011.2693.la
+work: pl.011.2693
 title: "Fragments of the Ancients on the Donatists"
-work: "Fragments of the Ancients on the Donatists"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11–1438A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2693.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Fragments of the Ancients on the Donatists
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Various authors  
 **Series**: PL 11  
 **Columns**: 11–1438A  
-
 [11] {#pl.11.11}
 Veterum fragmenta de Donatistis
 VETERUM FRAGMENTA DE DONATISTIS.

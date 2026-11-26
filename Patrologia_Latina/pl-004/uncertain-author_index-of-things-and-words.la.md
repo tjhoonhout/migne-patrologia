@@ -1,17 +1,17 @@
 ---
-id: pl.004.1355
-sigla: pl.4.index-of-things-and-words
+id: pl.004.1355.la
+work: pl.004.1355
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4–1233"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1355.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: Uncertain author  
 **Series**: PL 4  
 **Columns**: 4–1233  
-
 [4] {#pl.4.4}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM.

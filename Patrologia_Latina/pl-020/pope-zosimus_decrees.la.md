@@ -1,25 +1,24 @@
 ---
-id: pl.020.8942
-sigla: pl.20.decrees
+id: pl.020.8942.la
+work: pl.020.8942
 title: "Decrees"
-work: "Decrees"
 creator: "Pope Zosimus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
-columns: "20–0701D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 20"
+columns: "20–701D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8942.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Decrees
 
 **Author**: Pope Zosimus  
 **Series**: PL 20  
-**Columns**: 20–0701D  
-
+**Columns**: 20–701D  
 [20] {#pl.20.20}
 Decreta
 DECRETA EX EPISTOLIS S. ZOSIMI EXCERPTA.(Ex Coll. Concil. Mansi tom. IV.)
@@ -28,7 +27,7 @@ DECRETA EX EPISTOLIS S. ZOSIMI EXCERPTA.(Ex Coll. Concil. Mansi tom. IV.)
 Apostolicae sedis auctoritas contra sanctorum statuta aliquid concedere non valet. (Ex Gratiano.)
 
 
-[0701D] {#pl.20.0701d}
+[701D] {#pl.20.701d}
 Contra statuta Patrum concedere aliquid, vel mutare, nec hujus quidem sedis potest auctoritas. Apud nos enim in convulsis radicibus vivit antiquitas, cui decreta Patrum sanxere reverentiam.
 
 ### EX EPISTOLA AD HESYCHIUM EPISCOPUM.(Mansi tom. IV.)

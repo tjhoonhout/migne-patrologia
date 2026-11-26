@@ -1,17 +1,17 @@
 ---
-id: pl.023.6799
-sigla: pl.23.list-of-manuscript-codices
+id: pl.023.6799.la
+work: pl.023.6799
 title: "List of Manuscript Codices"
-work: "List of Manuscript Codices"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1578C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6799.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # List of Manuscript Codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23–1578C  
-
 [23] {#pl.23.23}
 Syllabus manuscriptorum codicum
 SYLLABUS MANUSCRIPTORUM CODICUM AD QUOS EXEGIT MARTIANAEUS CUM ALIA TUM PRAECIPUE QUAE IN HOC TOMO III CONTINENTUR OPUSCULA S. HIERONYMI.

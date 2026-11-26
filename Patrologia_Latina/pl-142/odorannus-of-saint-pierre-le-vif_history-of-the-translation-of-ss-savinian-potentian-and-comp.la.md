@@ -1,25 +1,24 @@
 ---
-id: pl.142.7195
-sigla: pl.142.history-of-the-translation-of-ss-savinian-potentian-and-comp
+id: pl.142.7195.la
+work: pl.142.7195
 title: "History of the Translation of SS. Savinian, Potentian, and Companions"
-work: "History of the Translation of SS. Savinian, Potentian, and Companions"
 creator: "Odorannus of Saint-Pierre-le-Vif"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
-columns: "142–0779D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 142"
+columns: "142–779D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7195.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # History of the Translation of SS. Savinian, Potentian, and Companions
 
 **Author**: Odorannus of Saint-Pierre-le-Vif  
 **Series**: PL 142  
-**Columns**: 142–0779D  
-
+**Columns**: 142–779D  
 [142] {#pl.142.142}
 Historia translationis SS. Saviniani, Potentiani, Sociorumque
 HISTORIA TRANSLATIONIS SS. SAVINIANI, POTENTIANI SOCIORUMQUE MARTYRUM IN SENONENSE S. PETRI COENOBIUM, Auctore Odoranno S. Petri Vivi monacho. (Apud Mabill., Acta SS. ord. S. Bened., ex ms. codice S. Mariani Antissiodorensis. )
@@ -29,120 +28,120 @@ OBSERVATIONES PRAEVIAE.
 1. Savinianum cum Potentiano sociisque fidem Christianam Senonibus intulisse, ibique martyrio affectos sepulturam accepisse, nemo est qui ambigat. Eorum tumulis imposita est ecclesia, ex cujus adytis, referente Odoranno S. Petri Vivi monacho, « anno 847 translata sunt sanctorum martyrum corpora Saviniani, Potentiani, Altini, atque Eodaldi in basilica sancti Petri a Wenilone archiepiscopo VIII Kal. Septemb. » Odoranno Clarius in Chronico subscribit, his verbis: « Revelaverunt se sancti Christi martyres Savinianus, Potentianus, Altinus, Eodaldus, et Serotinus Weniloni archiepiscopo et Anastasio abbati; qui levantes eos cum magno honore de ecclesia ubi sepulti erant, transtulerunt eos in basilicam beati Petri octavo Kalendas Septembris, » « quo tempore auditae sunt voces angelicae in coelo. »
 
 
-[0777C] {#pl.142.0777c}
+[777C] {#pl.142.777c}
 2. Eodem anno quo « Ludovicus, filius Caroli Simplicis, apud Laudunum unctus est in regem, » pergit Clarius, « Hungari . . . . pervenientes Senones civitatem, incenderunt coenobium sancti Petri, vastantes omnem provinciam. Cernens itaque Sanson abbas et monachi malum hoc grande, consilio accepto, detulerunt corpora sanctorum Saviniani et Potentiani, cum caeteris sanctorum corporibus, et reliquiarum pignoribus, cum magno honore in ecclesiam ejusdem abbatiae, infra muros urbis constructam in honore sancti Petri. Relictum vero est corpus sancti Serotini in crypta retro altare sancti Petri. Vastantes igitur pagani cunctam provinciam, redierunt ad propria, incenso coenobio sancti Petri, remanente ibi solummodo oratorio sancti Serotini, quod minime potuerunt incendere. Qualiter autem Willelmus archiepiscopus corpora horum sanctorum voluerit retinere, vel qualiter illos reddiderit, in libello de virtutibus sancti Saviniani plenius invenies. » Libellus iste ipsissima est historia quam hic subjicimus.
 
 
-[0778B] {#pl.142.0778b}
+[778B] {#pl.142.778b}
 3. Sub annum 1015 Leothericus Senonensis archiepiscopus una cum « abbate Rainardo investigare coepit ubinam essent recondita corpora sanctorum Saviniani et Potentiani. A tempore enim Willelmi archiepiscopi ob timorem paganorum erant abscondita in antris. Repertis autem eis per notitiam cujusdam veterani, Martini nomine servi ejusdem 1 loci, cum omni diligentia condiderunt ea in locellis plumbeis, plura miracula ibi operante virtute Domini. » Plumbeorum locellorum, in quibus condita sanctorum corpora, mentio fit in his actis, ex quibus narrationem suam Clarium hausisse non dubium est.
 
 
-[0779A] {#pl.142.0779a}
+[779A] {#pl.142.779a}
 4. Denique ex eodem auctore, anno 1020 « Ingoni abbati successit domnus Ermenaldus, in cujus tempore rex Robertus et Constantia regina composuerunt sancto Saviniano loculum auro, argento et gemmis pretiosis ornatum. In quo inseruerunt etiam cum eo corpus sancti Eodaldi cum ossibus pueri parvuli una humati in loculo plumbeo, in quo ante continebantur. In qua translatione quidam caecus recepit lumen; et pluvia, quae a Pascha Domini non pluerat, abundanter descendit: et haec translatio facta est VIII Kal. Septembris. » Hactenus Clarius, quae auctori nostro consentanea sunt, nisi quod ea sub Roberti vitae finem contigisse postremis historiae verbis innuere videtur. Uterque porro sancti Potentiani reliquias a Wenilone archiepiscopo Hermentrudi Jotrensi abbatissae concessas silentio praetermisit. Ita tamen se res habuit, si fragmento a nobis in saeculi IV parte II, pag. 578, edito 3 fides adhibeatur: quod quia sequiorem in partem a nonnullis accipi inaudimus, accuratius retractare visum est.
 
 
-[0779B] {#pl.142.0779b}
+[779B] {#pl.142.779b}
 5. Nemini venerit in mentem qui mox laudatum auctorem itemque Odoranni et monachi Antissiodorensis chronica perlegerit, integrum sancti Potentiani corpus Hermentrudi abbatissae Jotrensi datum a Wenilone; neque fragmentum loco laudato editum id exprimit, sed habet duntaxat celeberrimum sancti Potentiani suffragium Hermentrudem a Wenilone efflagitasse, aegreque obtinuisse, atque ad ejus monasterium sanctum et incomparabile decus illud perlatum fuisse. Quibus verbis integri sancti Potentiani corporis translationem designari nunquam voluimus, sed solummodo aliquam sancti antistitis reliquiarum partem. Nonnihil vero ex hujus sancti reliquiis Jotrensibus sanctimonialibus concessum fuisse, praeter laudatum fragmentum, probant aliqua quoque vetera monumenta. Primum eruitur ex sequentibus Antissiodorensis codicis verbis, quae sancti martyris reliquias Jotro in Burgundiam sub annum 886 delatas testantur. « Sed paganis, inquit Chronici auctor, aliquanto post tempore hoc coenobium Jotrense occupantibus, duae ex monialibus memoratae abbatissae Hermentrudis affines, imminens evadentes periculum, ad praesidium sui patris, nomine Norgaldi, nobilissimi in Burgundia viri atque optimi, confugerunt, qui paulo post Deo felicem reddidit animam. Ipsae vero moniales matri suae Rothaidae, et fratribus Agemberto, Samueli et Algaudo quotidie enarrabant quanta Deus omnipotens sanctissimi Potentiani meritis patrare dignaretur miracula: adeo ut ipsi miro devotionis igne flagrantes de comparando sibi tam pretioso thesauro nunquam non noctes diesque cogitarent. Quapropter Samuel et Algaudus Jotrense monasterium expetunt, negotiumque tanta gerunt dexteritate, ut a Gisla, nobilissima tunc temporis ejusdem loci abbatissa, diu desideratum munus impetrarent. Quod statim, voti compotes, in monasterium quod sanctissimo praesuli in villa Luciaco fuerat constructum, maximo cum honore et reverentia detulerunt. » Hactenus codex Antissiodorensis, cujus hic textum referimus, non quo Luciacensium adversus Senonenses vel Jotrenses causae velimus patrocinari; sed ut inde concessionis factae Jotrensibus momenta in lucem prodeant.
 
 
-[0780B] {#pl.142.0780b}
+[780B] {#pl.142.780b}
 6. Aliud argumentum desumitur ex lite Jotrenses inter virgines ac Senonenses sancti Petri Vivi monachos orta saeculo XIII, quae novae beati Potentiani, ad sanctum Petrum quiescentis, translationi occasionem dedit. Litem hac de re motam contestatur Gautridus de Colone, monachus sancti Petri Vivi, cum in tabulis chronologicis, tum in ms. libello De sacris reliquiis monasterii sancti Petri Vivi, quem optima manu descriptum, cum serie abbatum, in annum 1289 desinente, servant ejusdem loci ascetae. Gaufridi verba sunt in tabulis chronologicis. « Anno 1218 in monasterio sancti Petri Vivi reliquiae fere ( haec vocula fere observatione digna est ) totius corporis sancti Potentiani ostensae fuerunt coram reverendis Patribus Petro Senonensi archiepiscopo, Herveo Trecensi episcopo, et quibusdam aliis praelatis, episcopis et abbatibus. Dicebant moniales de Jotro quod corpus beati Potentiani habebant; sed illa die, videlicet XV Kal. Maii, illi Patres praedicti contrarium invenerunt. Nam invenerunt corpus praedictum sancti Potentiani in monasterio sancti Petri Vivi sub majori altari, retro altare de subter, et cognoverunt ad plenum per testimonia litterarum quibus erat fides totaliter adhibenda; et corpus praedictum transtulerunt cum corpore sancti Altini super majus altare, in capsam argenteam reliquias apponentes: concesseruntque omnibus peregrinis ad festum hujus translationis advenientibus magnas indulgentias per octo dies post festum, ut in litteris super hoc editis continetur. » Eadem propemodum Gaufridus ipse tradit in memorato libello de reliquiis, ex quo haec decerpere sufficiat: « Et ostensum fuit praedictum corpus sancti Potentiani super portam abbatiae, et in ecclesia, cum litteris quibus fides erat totaliter adhibenda; quia sanctimoniales de Jotro dicebant illud in suo monasterio conservari: sed in illa die probatum fuit contrarium, prout in libris de sancti Petri monasterio continetur. » Petri archiepiscopi aliorumque praesulum litteras inferius exhibebimus; nunc vero reliquiarum omnium in monasterio sancti Petri quiescentium translationes chronicis notis, qua licebit, afficiendae.
 
 
-[0781B] {#pl.142.0781b}
+[781B] {#pl.142.781b}
 7. Anno 847 prima reliquiarum detectio Wenilone pontifice facta est. Paulo post idem aliquot sancti Potentiani pignora Jotrensibus concessit. Anno 936 eorumdem martyrum corpora in Senonensem urbem metu Nortmannorum illata sunt. Eadem, cedente Willelmo archiepiscopo, pristinae sedi non multo post sunt restituta, et in antris, hanc in rem effossis, studiose recondita. Dum tamen sacra pignora referrentur, Bernardus sanctae Mariae archiclavis pallii sancti Saviniani partem abscissam reluctantibus monachis eripuit, quae deinceps in ecclesia cathedrali servata est. Sub annum 1015 visitata sunt in antris sanctorum corpora, quae Leothericus praesul, adnitente Rainardo abbate, loculis plumbeis inclusit. Post annum 1025, Roberto et Constantia suppetias ferentibus, levatum est sancti Saviniani corpus, et una cum sancti Eodaldi, itemque alicujus pueri corpore ditissimam in thecam illatum est. Quae translatio, referente Clario, facta est VIII Kal. Septembris. Eumdem sancti Potentiani reliquiis honorem animo destinabat Robertus rex ex actis hic relatis, quod morte praeventus effectu caruit. Anno 1228 Petrus de Corbolio, Senonensis antistes, accitis suffraganeis episcopis, celebrem ejusdem martyris translationem adorsus est, quam dato diplomate sic exponit:
 
 
-[0781D] {#pl.142.0781d}
+[781D] {#pl.142.781d}
 « Petrus Dei gratia Senonensis archiepiscopus, Willelmus Antissiodorensis, Herveus Trecensis, Willelmus Meldensis, et Willelmus Nivernensis, eadem gratia episcopi, omnibus ad quos praesentes litterae pervenerint, perpetuam in Domino salutem. Ne quandoque dubitationis nubilo veritas offuscetur, universis praesentibus et futuris notum fieri volumus, quod IV Kal. Augusti, in ecclesia sancti Petri Vivi Senonensis, in praesentia nostra facta est revelatio sanctorum corporum beatorum martyrum Potentiani et Altini, sociorum beatissimi Saviniani Senonensis archiepiscopi; quae etiam per manus nostras translata sunt in quamdam capsam, eodem die, anno Domini millesimo ducentesimo octavo decimo. Nos autem de misericordia Jesu Christi, et beatae Mariae Virginis, et beatorum apostolorum Petri et Pauli omniumque sanctorum meritis confidentes, omnibus Christi fidelibus, qui vere poenitentes suas eleemosynas charitative eidem ecclesiae contulerint, ab octavis beatae Mariae Magdalenae usque ad septem dies sequentes, ob venerationem eorumdem sanctorum, septem dies de injunctis sibi poenitentiis, vota fracta, si ad ea redierint, peccata oblita, offensas patrum et matrum sine manuum injectione, misericorditer relaxamus. In cujus rei memoriam praesentem paginam sigillorum nostrorum munimine fecimus roborari. Datum anno gratiae 1218, III Kal. Augusti. Durent in perpetuum. »
 
 
-[0782B] {#pl.142.0782b}
+[782B] {#pl.142.782b}
 8. His litteris suffragantur varii ejusdem loci mss. codices cum Gaufrido Hirone sancti Petri coenobita, qui anno 1216 appendicem Clarii Chronico adjecit. Prostat etiamnum autographum Petri antistitis exemplar, quod anni 1680 die 19 Octobris, provinciae nostrae Burgundiae visitator recognovit. Anno 1449, die 17 Decembris, Ludovicus de Meloduno, Senonensis antistes, Guerino sancti Remigii Senonensis, Petro sancti Joannis itidem Senonensis abbatibus, et Jacobo Hodoardo vicario generali et officiali novam corporis sancti Potentiani translationem imperavit; quae procurante Guillelmo Quatranio sancti Petri abbate hoc die celebrata est. Exstat Innocentii papae VIII rescriptum, anno 1488 datum, quo sancti Petri monachis licentiam concedit sacras monasterii sui reliquias transferendi: qua nescio an usi sint ante annum 1680, quo praepositi nostri generalis jussu jam laudatus provinciae Burgundicae visitator ossa beati Potentiani novam in thecam decentius ornatam reposuit. Haec chronico ordine repraesentare visum est. Caeterum quod diem VIII Kal. Septemb. huic translationi ascribimus, tametsi nullum subjecta narratio designet, Odorannum et Clarium sequimur auctores, qui translationem a Wenilone factam aptant huic diei; imo et Clarius eam quae hic describitur ad eumdem iterum diem subnotavit. Restat ut de narrationis hujus scriptore sententiam nostram promamus.
 
 
-[0782C] {#pl.142.0782c}
+[782C] {#pl.142.782c}
 9. Videtur is esse Odorannus sancti Petri Vivi monachus, Chronico apud Chesnium edito celebris. Hic enim praeter jam laudatum Chronicon, sexagenarius anno 1045 alia etiam opuscula sua in unum corpus collegisse dicitur in Chronici suit titulo, qualem procul dubio ferebat ms. codex unde illud excerptum est; Ut autem subjectam historiam ipsi potius quam alteri tribuamus, facit in primis quod media saltem Chronici pars, quae hanc translationem complectitur, totidem verbis hic atque ibi exprimatur. Quae sane res unum eumdemque utriusque operis auctorem arguit. Deinde cum Odoranni Chronicon nihil hac translationis historia posterius recenseat, siquidem alius ejus auctor haberetur, narrationem Chronico suo insertam verbotenus ab eo desumpsisset Odorannus, quod plagium cordato viro ( qualis is erat ) impingere non licet. Praeterea translationis ejus pars magna fuit Odorannus ipse, qui ab rege Constantiaque regina vocatus in aulam, operi manum admovit. Quis igitur illo melius rem uti habuerat posteris mandare potuisset? Ad haec de se utroque loco sic loquitur, ut Chronicon cum hac Historia conferenti idem ubique genius spirare videatur. Nisi quod hic subinde communes in locos divertit, quos, uti nullius saporis, resecare visum est. Jam verbis suis, quisquis ille est auctor, loquatur, cujus librum ex sancti Mariani bibliotheca erutum viro relig. Joanni Baptiste Oudinet, ordinis Praemonstratensis ejusdem loci priori, debemus.
 
 ### INCIPIT HISTORIA TRANSLATIONIS.
 
 
-[0784A] {#pl.142.0784a}
+[784A] {#pl.142.784a}
 INCIPIT HISTORIA TRANSLATIONIS.
 
 ### CAP. I. Translatio sanctorum Saviniani, Potentiani sociorumque eorum.
 
 
-[0783] {#pl.142.0783}
+[783] {#pl.142.783}
 CAP. I. Translatio sanctorum Saviniani, Potentiani sociorumque eorum.
 
 
-[0783A] {#pl.142.0783a}
+[783A] {#pl.142.783a}
 Beatorum igitur martyrum sanctissima membra, Saviniani scilicet et Potentiani sociorumque eorum, in eadem Salvatoris Domini ecclesia per manus quidem fidelium convenienti in loco fideliter sepulta sunt, praeter venerabile corpus Serotini martyris, quod convenienter a parentibus fuit humatum in alia basilica seorsum. Dum eorum igitur cineres per multa annorum spatia in loco eorum quievissent, ut diligentior eis cultus et reverentia a populis exhiberetur, notificantur coelitus prudentissimo Senoniensium Weniloni pontifici et Anastasio abbati coenobii sancti Petri apostoli, qui, puro exhilaratae mentis voto, convocatis utriusque sexus millibus populi, transferre satagunt in basilicam sancti Petri apostolorum principis sibi contiguam: cujus etiam pro foribus et in cujus fundis eatenus jacuerant. At domus et aedificiorum fastigiis excellentior et divinis obsequiis celebrior habetur, praesertim cum monachorum inibi degentium sollicitudo solemnibus in ea votis et assiduis meditationibus regulariter instet. Habita est autem hujus translationis festivitas tempore quo nobilissimis Francorum sceptris tres inclyti principes, augustae recordationis Ludovici Caesaris posteri, Lotharius scilicet, itemque Ludovicus et Carolus praeerant, anno quoque regni ipsorum sexto, anno vero ab Incarnatione Christi octingentesimo quadragesimo septimo, indictione septima 5 , XIV Kal. Novembris.
 
 ### CAP. II. Quod in festivitate eorumdem translationis angelicae voces e coelo auditae sunt.
 
 
-[0783C] {#pl.142.0783c}
+[783C] {#pl.142.783c}
 CAP. II. Quod in festivitate eorumdem translationis angelicae voces e coelo auditae sunt.
 
 
-[0783D] {#pl.142.0783d}
+[783D] {#pl.142.783d}
 Nec reticendum quod nocte vigiliarum, cujus succedente die veneranda patrocinia transvehenda fuerant, voces angelicae ab astris, velut chori psallentes, humanis auribus intonuerunt. Pontifex namque ad celebranda vigiliarum solemnia illuc vespertina synaxi una cum frequentia cleri processerat. Quibus religiose suppletis, et antistite ad urbem regresso, coelestes exsequiae per noctis spatia sunt secutae. Cujus modulationis harmoniam non tantum monachos, sed et quosdam vulgi ibidem excubantis auditu percepisse perspicuum est. Verum arbitrantes voces hujusmodi humanas esse, opinantesque quoslibet religiosos ad coenobium pro instanti festivitate confluere, qui tam jucundo strepitu fungerentur, rursumque stupentes cur intempestivae noctis silentio adventum maturarent, exploratores circumquaque dirigere studuerunt ut quorum excubiae essent experirentur. Missi autem, cum loca vicina perlustrantes neminem reperirent et nihilominus melodiae suavitatem sine intermissione audirent, coelestis officii exsequias esse meminerunt. Ubi evidenti ostenditur indicio quod angelica societas eorum solemnitatibus pio favore adesse voluit, quos secum Omnipotentis imperiis strenue paruisse cognoverat: eorum agendis et gaudiis indeficientibus interesse festinavit, quos ineffabili tripudio optimis studiis invigilasse perspexerat. Possidet deinceps praedicta basilica piorum martyrum corpora, quorum spiritus aeternae recompensationis compotes paradisiaca amoenitas continet; gratulatur pro tantorum Patrum fenore temporaliter Senonum civitas, pro quorum tripudio Jerusalem perenniter exsultat coelestis. Ad horum tumbas popularis aula, preces et vota exposcitura, frequenter confluit; quia ipsorum interventu et artuum languores sospitatis levamine recreantur, et cordium vires perpetuis dapibus saginantur.
 
 ### CAP. III. De pallio et capite sancti Saviniani martyris.
 
 
-[0784C] {#pl.142.0784c}
+[784C] {#pl.142.784c}
 CAP. III. De pallio et capite sancti Saviniani martyris.
 Cum igitur, ut indicatur supra, corpus hujus pretiosi martyris Saviniani transmutandum venerabiliter revolveretur de loco plumbeo, alias transferendum, repertum est pallium quo erat involutum, multis labentibus annis, totum ex integro quasi novum; caput vero illius, quod est decus istius nostrae patriae, quasi contritum plumbatis dextro in tempore fuisset. Duae autem percussurae quae fuerunt plagae gladii, sic sunt adhuc sanguineae, quasi recens sit ipsa percussio; ita ut a cernentibus non sine lacrymarum infusione vix intueantur. Quod autem martyrii coronam vere idem pontifex acceperit, testimonium illi usque hodie perhibet sanctum et venerabile caput, et sanguis adhuc recens apparens per ejusdem capitis percussuram. Porro inventio corporum sanctorum martyrum Gervasii et Protasii, quae facta est a sancto Ambrosio episcopo Mediolani, ut ipse beatus sua propria manu scripsit, narrat eodem modo in sarcophagis marmoreis ipsos repertos recenti sanguine perfusos, quasi eo die ipsorum capita gladio fuissent caesa. Verum caput nostri martyris tribus percussionibus gladii ictum: duae usque ad praesens manent cruore sanguineae; tertia, quae, ut putatur, gloriosam mortem intulit, nihil habet sanguinei cruoris.
 
 ### CAP. IV. De caeco ibi illuminato.
 
 
-[0785A] {#pl.142.0785a}
+[785A] {#pl.142.785a}
 CAP. IV. De caeco ibi illuminato.
 Ad tantam solemnitatem cum caetera plebe caecus quidam venit, qui virtutem martyris in sua illuminatione persensit: orat namque ut Christus de teste ostenderet quanti apud se meriti esset, et si ea res quae fiebat illi placeret, quibus semper enituit miraculis declararet. Oculi caeci lacrymas fundunt et in mentis acie fidei lumina surgunt, humilitatis supplicatio coelum penetrat et divinitatis faciem ad misericordiam inclinat; miles invictus ducem implorat, et agit ut et nunc militiae mercedem reddat; ostendit vulnera, labores enumerat, numerum sudorum recenset, et quantum sibi pro his debeatur docet. Proximi caeco in oratione junguntur, et quod per se nequit, lacrymarum collatione meretur; de coelo latens medicina dimittitur et oculorum scabies manu pietatis abstergitur, videns caecus socios contuetur, et quod dudum desperaverat sese habere miratur. Salvatoris clementia collaudatur, plebs viri saluti congratulatur, martyris reverentia in augmentum dilatatur. Talibus haec dies insignis adjacenti populo constat esse solemnis.
 
 ### CAP. V. De lampade quae ante corpus ejus quasi sponte sua ardere consuevit.
 
 
-[0785C] {#pl.142.0785c}
+[785C] {#pl.142.785c}
 CAP. V. De lampade quae ante corpus ejus quasi sponte sua ardere consuevit.
 De lampade vero, quae ante sacrum ejus corpus ardere consuevit noctes et dies, et ante aliorum nobis innumerabilium sanctorum membra in crypta, quae lapidum volubilitate constructa consistit, et arcobus sustentata decenter stabilitur, aliquid narrare ut vox videntium testatur, absurdum non debet videri. Saepenumero accidere solet ut pigritia custodis lumen lampadis deficiendo decidat, et deinde repente illuminata clarificos ignes emittat; et non tantummodo una hora vel die lucem clarissimam emittere dicitur, sed trium dierum spatio et totidem noctium tenebras pellere. Haec igitur lampas sanctorum divinitus plerumque succenditur et sine infusione olei, tunc scirpus clarissimum lumen emittit, ita ut lucidius splendeat quam caeterae lampades, quas manus humana oleo superfuso illuminat, libro liquore madefacto igneque supposito, etc. Nostrorum quidam fratrum cujus faciem cum nomine novimus, verum hic obtentu ejus nominatim non designavimus, causa necessitatis, ut diximus, ejusdem lucernae exstinguens insufflavit luminaria quadam die tribus vicibus: quae sic divinitus suae claritatis per singulas vices recepit lumina, ut quantum incuria fratris exstinguendo diffinierat, magis illuminans subministraret coelestis divinitas, etc.
 
 ### CAP. VI. De siccitate et pluviae infusione, et de suavitatis odore in sancti Saviniani translatione.
 
 
-[0786A] {#pl.142.0786a}
+[786A] {#pl.142.786a}
 CAP. VI. De siccitate et pluviae infusione, et de suavitatis odore in sancti Saviniani translatione.
 Miserationis Dei clementissimam misericordiam, quam penes regionis nostrae situm pro merito sanctissimi martyris Saviniani nobis Deus clemens rector concesserit, arbitror pauculis verbis futurorum memoriae commendare. A pascha enim Domini, quae est solemnitas solemnitatum et gloriae decus omnium Christianorum, non stillaverat penitus de coelo pluvia, et marcescebat humus crebris scissionibus fissa usque in diem translationis ejus. Die ergo quo sublevatum est corpus supradicti martyris de loco antiquo propriae repausationis, descendit pluviarum copiosa abundantia et terra privata est siccitate sua. Datur nunc patenter intelligi quod respexerit Deus humilitatem pauperum suorum per martyrem Savinianum, merito sibi gratum, et afflictam patriam penuria pluviae plene relevaverit guttarum defluentium inundatione, etc.
 
 ### CAP. VII. De suavitatis odore in ejus translatione.
 
 
-[0786B] {#pl.142.0786b}
+[786B] {#pl.142.786b}
 CAP. VII. De suavitatis odore in ejus translatione.
 Igitur sicut et insignis doctor Paulus dicit: Christi bonus odor sumus Deo in omni loco: ita iste pretiosus martyr vita vivens, non solum bono odore repletus fuit, sapida scilicet doctrina praedicationis et miraculis mirifice famosus fragravit, sed etiam in hac sui translatione corporis miro odore redoluit. Omne etenim hoc monasterium ita odor suavissimus ad plenum perfuderat, ac si fuissent in eo omnis generis aromata et universa opobalsama: nam et infra quindecim dierum spatia omnium ingredientium intra monasterii septa nares opplebant redolenti suavitate, sicut et in primo ejus transmutationis die, etc. Etenim duorum sacerdotum monachorum corpora et vestes, qui sanctum corpus de loco plumbeo levando ponere meruerunt in capsa ubi nunc habetur, plurimis diebus ita fragrabant, ut nectario odore perfusi putarentur, etc.
 
 ### CAP. VIII. De frequenti visione custodum interiorum et exteriorum.
 
 
-[0786C] {#pl.142.0786c}
+[786C] {#pl.142.786c}
 CAP. VIII. De frequenti visione custodum interiorum et exteriorum.
 Frequens visitatio, et assidua protectio, et manifesta revelatio huic nostro loco accidisse, a custodibus qui excubias hujus ecclesiae observare jussi sunt, enarrata noscuntur. Multoties etenim intempestae noctis hora, quando gratissimus sopor in dormiendo solet occupare homines, exterriti custodes et nimio timore excitati, vigilantibus oculis digni habiti sunt cernere ea quae mortalibus sunt mutuenda perspicere. Plerumque enim conspexere luminaribus praeclarissimis totam ecclesiam resplendere, et innumerabilem candidatorum turbam utriusque sexus, episcoporum, clericorum, laicorum, puerorum et puellarum totius ecclesiae ambitu contineri. Pluribus namque vicibus vigiles, qui strenue cura sibi commissa in vigilando excubantes, hoc suburbium nostrum observare ab ignium periculis et a latronum insidiis positi noscuntur, cum clamore valido limina ecclesiae pulsare, et increpative aedituos perterrefacere ita dicendo visi sunt accurrisse: Utquid somno nimium praegravati dormitis vino et sopore oppressi? surgite, surgite, quam velocius opem ferte sacris luminaribus et sacris sanctorum pignoribus: nam ut nobis manifestissime videtur, tota ecclesia a sommo usque ad ima fundamenti coelesti igne comburi videtur. Cum strepitu ergo pavoris fratribus a strato suo surgentibus, visiones quam crebre disparuere, et ignium splendor quodammodo his intrinsecus, et illis vigilibus exterius paulatim deficere et imminui decrescendo dum consideratur; timor ab utrisque aequali sorte removetur. Verum fratres custodes sacrae basilicae lenis visio sanctorum frequentius laetificando laetos reddit, et illos forinsecus positos ignis quasi vivus exterruit; sed post, dum incombustum templum considerant, laetiores efficiuntur hac visione mira. Nam sicut antiquo tempore Moyses dator veteris legis rubum ardere conspexit et non comburi, ita et ii hoc monasterium incendi metuebant: sed non erat nocivus ignis, sed visitatio angelicae virtutis et sanctorum quorum ibidem retinetur multiplex multitudo indicibilis.
 
 ### CAP. IX. De muliere incessibus pedum exacta, et a sanctis martyribus curata.
 
 
-[0787B] {#pl.142.0787b}
+[787B] {#pl.142.787b}
 CAP. IX. De muliere incessibus pedum exacta, et a sanctis martyribus curata.
 Praeterea ex Milidunensi ( Melun ) oppido quaedam paupercula puella, nomine Ingelberta, una cum genitrice propria sanctorum expetiit limina: curriculo siquidem vecta, quod vilis robur aselli praeducebat, utpote omni compagum solamine desolata. Victus enim vestimentique supplemento ostiatim sustentabatur, tabe centesque doloribus inediaque artus miserantium alimoniis refovebat. Tanta namque suggestionis importunitate cunctis erat nota, quanto absque multorum juvaminis ope nequibat vivere. Porro data optione, coepit anhelare de industria sanctorum martyrum subsidia, quo debilitatis suae inferrent medelam. Accita itaque matre: « Desidero, inquit, propitii martyris sancti Saviniani, caeterorumque sanctorum adire sepulcra; nec demorabor, inquam, adipisci per illos mei animi vota. » Accensa illius mater verbis tantam spem peragit promptius, subillataque obtutibus ipsorum, supplex cervice adorat cernuo ut adsint ei patrocinando. Pavimento itaque inhaerens diutius, Deum pietatis adfore sensit sanctorum interventu. Mox igitur cita salus praeeunte immanitate doloris, atque innovati anhelo spiritui gaudet auxilium; vibratur ardens animus ad plurima, matremque vocat dicens: Adesto, genitrix laetabunda, quae me tacens ab humo sustulisti terrulentam. Postquam ergo foeditatem membrorum virtutis decore mutavit Deus, illustrata sanctorum juvamine, cucurrit inoffenso pede, matremque reciprocat continua voce. At illa accelerans properat factique ignara, quos scabellulos perdidit inquirit tremula. Uno, inquit illa, sub ictu mihi divinitus collata est salus; sepsere illam quamplurimi, spectatque plebem erecta circum fluentem ac sibi congratulantem: omnium enim connexa opinione subitam adepta est sanitatem. Publicitus itaque omnium personat clamor, gratias reterens Deo, vigente sanctorum martyrum patrocinio.
 
 ### CAP. X. De provocata a Senonensibus Nortmannorum inimicitia.
 
 
-[0788A] {#pl.142.0788a}
+[788A] {#pl.142.788a}
 CAP. X. De provocata a Senonensibus Nortmannorum inimicitia.
 Tempore quo Senonensium archipraesulatus Willelmus fruebatur apice, vir ingenio et astutia strenuus, gens Nortmannorum exacerbatione dira ejusdem civium urbis provocata, confinia et proxima quaeque ipsius regionis acerba depopulavit exaggeratione hostilitatis. Haec etenim gens vulnifica nefaria strage populos laniabat. Territi autem nimiae obstinatione crudelitatis immanitateque persecutionis concitati circumquaque populi, confugiunt ad tuitionem urbis.
 
@@ -150,146 +149,146 @@ Tempore quo Senonensium archipraesulatus Willelmus fruebatur apice, vir ingenio 
 CAP. XI. De illatione sanctorum corporum infra urbis muros.
 
 
-[0788B] {#pl.142.0788b}
+[788B] {#pl.142.788b}
 Sub ipso tempore regnabat Carolus Simplex; in Burgundia autem ducatum tenebat Richardus, pater Rodulfi regis. Tunc temporis praeerat coenobio beatorum apostolorum Petri et Pauli abbas Samson, comptor divinae honestatis et amator sacrae religionis. Is sane conturbatus objectae pressura calamitatis, humillimam fratrum convocat concionem, ut queat ab eis salubre consilium experiri. Demum horum omnium commune consilium visumque est utile cunctis, quatenus sanctorum martyrum corpora, Saviniani videlicet et Potentiani, Altini atque Eodaldi, cum caeteris sanctorum corporibus et reliquiarum pignoribus, cum maximo honoris augmento in ecclesia ejusdem abbatiae propria infra muros urbis constructa transferrentur. Relictum vero est et decenter tumulatum corpus sancti Serotini martyris in quodam ejusdem loci tutiori antro. Quo peracto, jam praefatus praesul dolose machinamenta aemulationis monachis injecit, commodius inquiens esse ut transveherentur sanctorum reliquiae intra moenia sanctae matris Ecclesiae Senonum in honore sancti Stephani protomartyris constructae. Cogitavit autem tum piorum fratrum simplicitas ob tenorem sanctitatis haec peragi exercitia; sed patuerunt postmodum haec adulationis famina.
 
 ### CAP. XII. De urbis obsidione, et oratorio ab igne erepto.
 
 
-[0788C] {#pl.142.0788c}
+[788C] {#pl.142.788c}
 CAP. XII. De urbis obsidione, et oratorio ab igne erepto.
 Obsessa igitur urbe, quanta caede ecclesias earumque possessiones vel praedia subruerit, vastaverit, depopulaverit longum est paginis intimare, praesertim cum et basilicam sancti Petri mirifico opere constructam atrocibus flammis cremaverit, variamque supellectilem cum omnibus utensilibus diripuerit et prorsus pessumdare studuerit. Heu proh dolor! nec sine gemitu dicendum! Remanserat ibidem praefatum oratorium sancti Serotini martyris divinitus ab igne ereptum; quod dolentes, plura flammis fomenta ingerunt molimine toto; sed illaesum servatur ad vegetationem hominum Dei nutu vivido et merito. Salutifero siquidem interventu sanctorum scilicet martyrum Saviniani et Potentiani, Altini atque Eodaldi, ipsius sancti Serotini martyris intemeratum mausoleum servatur; quia obligaverat eos amor sincerae dilectionis, nec patitur sanctorum artuum absentia citato frustrari solamine quem dudum sociaverat sibi fide charitatis unicae.
 
 ### CAP. XIII. De Nortmannorum reditu ad propria.
 
 
-[0789A] {#pl.142.0789a}
+[789A] {#pl.142.789a}
 CAP. XIII. De Nortmannorum reditu ad propria.
 Demum itaque convictis et necibus diversis pluribus Nortmannorum enecatis, reliqui ad propria sunt reversi; accelerantes autem monachi expetierunt ab episcopo reportari sanctorum corpora, ignorantes quod per subreptionem illic forent illata. At ipse torvis eos aspiciens oculis, priusquam eorum suggestionem audisset, inquit: Ultronei hoc jus, licet nolentibus vobis, tamen profluente clementia Dei, cunctis innotescere volumus, et constitutionibus obligari, quatenus possideat hujus sedis dignitas horum sanctorum corpora quorum martyrii tirocinio vegetata luculenter coruscat. Ad hujus calumniosam ergo assertionis seriem nonnulli provocantur astutiores clerici, et potentiores proceres unanimiter asserentes, quatenus illic haberentur unde viguerunt summi praesules. Ad haec saepe fati antistitis feralia adduntur verba: Legum enim jura pontifici cunctis decernenti, clericis quoque divinae majestatis cultoribus, et venerabilibus quibuscunque terris et regionibus tantorum martyrum congruit inservire excubiis; vos agmen vulgale ad coenobitale propositum una cum rebus omnibus resumptis revertimini, scientes deinceps nos horum sanctorum venustari praesentia. Gementium ergo et rogantium monachorum fragor attollitur, pauperumque terrulenta corpora gestantium plebiumve utriusque sexus dolor personat dicentium: Ut quid taliter affligimur? quibus malis obnoxii ista perpetimur, si ad communis munimina refugii confugimus, quare traducimur? quare patronis frustramur nobis a Deo datis? Ad haec pontifex raptus temeritate pravi consilii foris muros jussit eos propelli.
 
 ### CAP. XIV. De monachorum instanti gemi u et praesulis custodibus ostensaque terribili visione.
 
 
-[0789C] {#pl.142.0789c}
+[789C] {#pl.142.789c}
 CAP. XIV. De monachorum instanti gemi u et praesulis custodibus ostensaque terribili visione.
 Memorabilis itaque abbas Samson continuato dolore et abstinentia pene emoritur: sed et tota congregationis unanimitas, vigiliis et orationibus jejuniisque praegravata, eadem patitur incommoda. Christus igitur, omnium rerum censor aequissimus, compatiens afflictis, suffragantibus sanctorum quoque martyrum precibus, non diutius sustulit carere coenobium tam pretiosae facultatis thesauro. Medio namque noctis confinio custodes ecclesiae sancti Stephani conquatiuntur horrore acerrimae concussionis; citato vero cursu, pontificis aures replent tremulis clamoribus: O praesul, inquientes, fer nobis desolatis opem. Haec enim basilica in qua manemus timendum est ne funditus corruat: fragor nempe terribilis intus personat, et vibrantia luminaria immensae claritatis pervolant. Quae superstitio, inquit episcopus, vestros agrestes perturbavit animos? vere fallacibus monachorum suggestionibus decepti vanisque pollicitationum spebus seducti estis. Sed vox testis veritatis nequit exstingui atrociori commotionis turbine. Sequenti nocte turbata missa custodum ab episcopo solertia, fugiensque prae horroris magnitudine, denegat ibidem amplius se manere. Jubente episcopo, mox utraque pars custodum custodiae mancipatur. In hac pernicie persistens episcopus, utpote versutus moribus, tertia nocte semetipsum ecclesiae custodem adhibuit, militum cuneo vallatus ingenti causa verae examinationis; corusci autem luminis densitate obcaecatus, coepit vehementer debacchando frendere, et obnixe ut asportarentur sanctorum corpora proclamare.
 
 ### CAP. XV. De revectis sanctorum artubus ab urbe.
 
 
-[0790B] {#pl.142.0790b}
+[790B] {#pl.142.790b}
 CAP. XV. De revectis sanctorum artubus ab urbe.
 Convocata denique adest sancti Petri modesta monachorum phalanx et receptis patronis, ultra quam credi potest laetissima, cum magno tripudiantium exsultantiumque choro ad propriam sanctos deferunt basilicam. Quamobrem archiclavis ejusdem sedis nomine Bernardus 6 , pestifero invidiae zelo succensus, abstrahit pallium quo sanctissimi et apostolici patroni Saviniani tegebatur tumba; arreptoque artavo 7 in frusta medium secans ait: Si horum Patrum caremus pignoribus, vel hujus portiunculam retinebimus. Palliique pars ad posterorum memoriam adhuc in eadem sede servatur. Quanto sanctionis augmento hic quippe sacer locus 8 viguerat omnibus liquido constat, praesertim cum proprii effusione sanguinis ipsum dedicaverint, et creberrimis monachorum ibidem degentium exsequiis habeatur celeberrimus.
 
 ### CAP. XVI. De antris ab abbate Samsone constructis.
 
 
-[0790C] {#pl.142.0790c}
+[790C] {#pl.142.790c}
 CAP. XVI. De antris ab abbate Samsone constructis.
 Praeterea venerabilis abbas Samson, solertiori suo fratrumque praeditus consilio, posterioribus cupiens sancire salutem, abditiora sanctorum artubus construxit antra. O laudabile fas piorum Patrum! Inventum populorum pro salute publica, quis non disputat hos sophistas esse sagaces et colendos plurimumque valere, cum memoria sanctorum interventu longa maneat per tempora? At quanquam tegerentur sanctorum membra densis specubus, tamen opinantibus illic adfore plurimis, eorum pio juvamine sanabantur ab omnibus morbiferis doloribus.
 
 ### CAP. XVII. De Guillelmi obitu.
 
 
-[0790D] {#pl.142.0790d}
+[790D] {#pl.142.790d}
 CAP. XVII. De Guillelmi obitu.
 Decedente Guillelmo praesule, Gerlannus pontifex collaudatur, monachile propositum a primaevo infantiae aevo consecutus, et dogmatibus philosophiae admodum fulcitus, parentum prosapia mediocris, sed liberalium artium non segnis sectator enituit. Recensendum namque inter optima suae sagacitatis studia arbitramur fore, quod valde diligens saepius dictum monasterium, ibidem turrim composuit opere polito. Mundiali cursu demum peracto, migravit ad astra vocatus, sua mandans tumulari membra sancti Germani Antisiodorensium in basilica. Heldemannus in hoc postmodum pontificii electus solio, almi Dionysii monachus, cunctis nec non Christo placens, amabilis et dilectus. Hujus in tempore regiminis Notrannus coenobii sancti Petri praelatus efferbuit; gazarum qui et conglomerator strenuus Nevernensium dignitatem praesulatus promeruit muneribus. Ambitionis autem ejus fastu praegravatum sancti Petri coenobium, pene venit ad nihilum. Honestabatur vero illius adhuc in tempore idem locus, potioribus utrarumque facultatum rebus ditatus a Deo devota Techilde regina; sed hujus piacula virtus diluat clementissima. Caeterum Heldemannus praesul obiit sorte suprema raptus, insertus in supernis coetibus.
 
 ### CAP. XVIII. Quod mortis examine Archembaldus a beato Saviniano perculsus perierit
 
 
-[0791B] {#pl.142.0791b}
+[791B] {#pl.142.791b}
 CAP. XVIII. Quod mortis examine Archembaldus a beato Saviniano perculsus perierit
 Praesulatus honore Archembaldus sustollitur, parentum potius quam Dei provocatus examine. Invectus itaque hic lubricae juventutis furia, probrosae voluptati dedit operam. Exosam enim divino cultui solertiam adhibens et caduca quaeque perituri aevi amplectens, abbatiam sancti Petri omnibus namque rerum copiis opulentissimam, ad solum usque contrivit, ecclesiarum, villarum, terrarumque optima quaeque vendens et distribuens, reliqua in proprios usus detinens. Sed hujusce cunctos lamentabiles excessus propalare longum nefas ducimus: hoc solum addimus quod famulantium Christo fuerit insecutor horribilis ac odibilis, et saecularium amator studiosissimus. Admonitus ergo in noctis visione biduo a sancto Saviniano aequissimo martyre, noluit quiescere a nefario opere. Aggrediens hunc quoque tertio ac nolentem obedire jussis percussit mucrone invisibili: Non diu, inquiens, tuae nugas patiemur illecebrosae actionis et desolare locum nostri effusione cruoris sacratum. Nudus omni prorsus tegmine vestium, repertus est in refectorio fratrum, quod sibi vindicans, eorum usibus impie abstulerat. Aequa directionis nempe censura, nece subitanea juste illum percussit, qui congregatas possessiones coenobii ob fratrum subsidia pauperumque sive confluentium omnium juvamina, nisu toto contriverat. Nec quisquam arbitretur incongruum sic illum finire, qui primitus abjecerat curam pastoralis dignitatis, etc.
 
 ### CAP. XIX. De Anastasio pontifice, qualiter eumdem locum coepit restaurare.
 
 
-[0791D] {#pl.142.0791d}
+[791D] {#pl.142.791d}
 CAP. XIX. De Anastasio pontifice, qualiter eumdem locum coepit restaurare.
 Abeunte illo tam crudeli interitu, successit in episcopatu Anastasius, vir honestatis et mirae probitatis. Pavescens hic quidem teterrimae hujus examen mortis, efficitur voluntarius reparator saepe dicti loci. Praeventus autem divino amore, et maxime ipsius sancti martyris Saviniani congrua visionis admonitione, coepit ultro terras coenobii inquirere, pretio redimere, monachos educare, et sacrae institutionis ibidem normam reformare. Talium omniumque gratia suffultus, humanam exuit labem et sanctorum in coelis promeruit societatem, suaque membra in eadem basilica jacent tumulata.
 
 ### CAP. XX. Obeunte Anastasio, quomodo Sewinus successerit.
 
 
-[0792A] {#pl.142.0792a}
+[792A] {#pl.142.792a}
 CAP. XX. Obeunte Anastasio, quomodo Sewinus successerit.
 Orbata Senonensis metropolitana urbs patrocinio hujus, praefertur ad sublimandam praesulatus magnificentiam Sewinus nobilitate praecipuus et morum probitate coruscus. Hic praeceptionis sanctae strenuus obauditor, modesti mores praecessoris insequi studuit optimos. Porro improba aemulantium molimina diruit, et Christo placentium amicitias sinceriter exquisivit: omnia charismata insignia gestiens amplecti, et malignantium caduca renui. Dum plura ergo tentat peragi virtutis opera, incurrit id quod manet obviam veritati; saeva scilicet antiqui hostis incitamenta, qui veternus fur quomodo laeta Christi agmina interpellet, lividis seminibus fervens insequitur. Excitat itaque male commeantium et irritantium devios sensus clericorum: civium quoque ejusdem civitatis vehementer adversus eum infesta decertantes, ac congrua quoque sanctuarii comprimi gliscentes. Praevius autem tutor supradictae urbis, quatenus male tumentia simul revulsa corda internecet, praeferendum se opponit clypeum ut tuta maneant vestigia subsequentium, Deique domus defensa praeferatur ad sublimia. Demum Christi victorioso protectus munimine, pravorum conatus dulcibus interdum promulcet eloquiis; aliquando vero minacibus trahit proteritque increpationibus: intercidunt quoque interim quaeque poenalia, et pullulant favente Christo prosperitatis commoda.
 
 ### CAP. XXI. Locato Sewino in sede, quomodo ipsum locum ornaverit abbate et monachis, resque proprias reddiderit.
 
 
-[0792C] {#pl.142.0792c}
+[792C] {#pl.142.792c}
 CAP. XXI. Locato Sewino in sede, quomodo ipsum locum ornaverit abbate et monachis, resque proprias reddiderit.
 Ignescit interea amor nobilitandi sanctorum coenobia, ac reparandi honorem pristinum eorum quaecunque fuerant diruta: ardenter quin potius sancti Petri monasterium ob sanctorum suffragia venustari disposuit, quod multorum pravitate dolebat eversum iri. Suae ergo spectabilis exortum prosapia nobilitatis eidem coenobio praefecit abbatem, nomine Rainardum, moribus egregium et solertia praeditum, reddita omnium media parte ejusdem abbatiae rerum. Hic itaque adolescens strenuae indolis, infulatus contigui gratia regiminis, vicinos quosque rectores probitatis actu praecelluit: flammante quidem corde, utpote nobili, adaptare locum protinus studuit, et monachos nonnullos sophistico omnium liberalium artium dogmate insigniri decrevit; hoc summum omnium praenoscens bonum, quatenus his disciplinis liberalibus edoctis, et sacrae religionis proposito informatis, status loci gratior haberetur, et ab omni magnificaretur.
 
 ### CAP. XXII. De homine perjurato super sancti Saviniani altare.
 
 
-[0792D] {#pl.142.0792d}
+[792D] {#pl.142.792d}
 CAP. XXII. De homine perjurato super sancti Saviniani altare.
 
 
-[0793A] {#pl.142.0793a}
+[793A] {#pl.142.793a}
 Illo quoque in tempore accidit in praefato saepius coenobio evidens miraculum, quod minime credimus silentio tegendum. Profanus bonitate quidam namque homo, nomine Rothberthus, in vicina ortus villa, cui nomen Masliacus-Major indidit antiquitas, cupiditate foedatus obscena, illicitum sacramentum sancti Saviniani perfecit in ecclesia: quamobrem rabies illico sepsit daemoniaca miseroque cruciatu in omnium vexabatur praesentia. Adsunt extemplo nonnulli et alii teterrimi spiritus, sed magistri criminum humanaeque salutis auspices, qui latenter incitantes illum in diversum compellunt nefas. Vinctis denique conviciator brachiis, suorum propitiatione parentum, scelus ejusdem videlicet agnoscentium, perducitur sanctorum ad antra martyrum, ne profundius caperet tremula compago artuum daemoniacarum querelam debacchationum. Hic nudata gerens membra, multis ictibus sauciata, vastare ac laniare quosque tenentes se ut quibat desiderabat. Per lacunas siquidem cicatricum eviscerando rejiciebat sanguinem, et cruentas manus lorisque fessas dilacerabat, terribiliter inquiens: O Saviniane praepotens martyr, cur me enecas cruciatibus diris? Pro certo ergo propinqui profitentur piaculum victi; ob hocque multiplicia cordis ab imo trahunt suspiria; quinimo auxiliatricem Christi virtutem per sanctorum obtentum eorumdem sibi flagitant adfore propitiam; quatenus ex latebris hujusce obsessi daemoniaca pestilens vis exeat, et recidiva virtus Christi polleat. Irretitum eum utique funibus anhelus eorumdem ibi dimisit nisus de sanctorum juvamine omnimodis fisus. Furebat vero spiritu fervido, efflagitans nomen sancti martyris Saviniani dictu temerario. Nihil sane illius severitate jucundius, nihil jucunditate severius. Jam vero omne robur virium cesserat, et divulsas lacertorum compagines sopor presserat. Ergo illi soporato adest propitiabilis visio. Vidit ab astris sane descendere insignes viros, claritatis nimia luce respersos; aggrediuntur illum modestis plane gressibus, sed minantur duris increpa ionibus: Cur nostrum, inquientes, efferus praesumptor intrasti antrum, qui recens nostri locum effusione sanguinis sacratum violasti ultroneus conviciator? Horum ergo dum fugeret intuitus heriles, territus, nec celer, et praemissus splendor avolaret, et sibi anxio finem subiti inferret periculi, ceu mortuus perstitit ad haec mitior, reddita piorum martyrum clementia stupenti et pene emortuo pepercit. Ob tuorum, dicens, fidem parentum qui te nobis reliquerunt medendum, jubemus abire sanum. Mirabile dictu! mox denique nexus quibus manus habuerat vinctas decidunt, semotusque a pilario cui ligatus inhaeserat, prorsus recepit totius vegetationem corporis. At ille quanto sanior, tanto jucundat frontem vacantem omni nubilo, et in se patratae virtutis veridicus praeco efficitur cunctis. Circumstat ergo persultantium coetus, pares camaenas paribus hymnizans modis rerum Creatori, cujus dono fiunt cuncta quae miranda videntur, etc.
 
 ### CAP. XXIII. De ipso pontifice, quomodo ante pedes abbatis et monachorum prostratus jacuerit, et res quas adhuc tenebat reddiderit
 
 
-[0794A] {#pl.142.0794a}
+[794A] {#pl.142.794a}
 CAP. XXIII. De ipso pontifice, quomodo ante pedes abbatis et monachorum prostratus jacuerit, et res quas adhuc tenebat reddiderit
 Providus interea pontifex Sewinus, luculentiori praeconio decoratus virtutum, eidem congratulans coenobio diffundit vultus laetitiam ab ore hilari et fida gaudia gerit: tunc omne cordis ipsius ab imo ludicrum aboffertur, olimque animus nugator Deitatis efficitur indagator, ac sua inepta vultu probitatis serio colorat. Enucleatius quippe copiosiusve effundit, quae manicis tenacibus foverat; quoniam munerari divi fenore sese non dubitabat. Horret ferale cupiditatis monstrum, et inops egenusque rerum mavult obsequi Christo, quam laetaliter sauciatus obcaecari illecebris gazarum, praesertim urgente superna admonitione sanctorum martyrum Saviniani et Potentiani, in solemnitate celeberrima Joannis et Pauli: qua stupefactus ocius aetherii clavigeri Petri adiit claustrum, sese profitendo culpabilem ac facinorosum. Prostratus itaque jacens coram omnium fratrum obtutibus, voce humillima indulgentiam efflagitat cernuus; cuncta itaque sua praefatae abbatiae praedia reddidit, et ad suos necessarios usus vel pauculam portiunculam retinuit. Favoralis aura inde monachorum attollitur, sed et totam perculit urbem Christum collaudantium congratulatio vehemens, etc.
 
 ### CAP. XXIV. Post mortem Sewini quomodo Leothericus successerit, clerum et populum, abbatemque Rainardum et monachos dilexerit.
 
 
-[0794B] {#pl.142.0794b}
+[794B] {#pl.142.794b}
 CAP. XXIV. Post mortem Sewini quomodo Leothericus successerit, clerum et populum, abbatemque Rainardum et monachos dilexerit.
 
 
-[0794C] {#pl.142.0794c}
+[794C] {#pl.142.794c}
 Post hunc ascitum superorum cuneo nutu Deitatis cunctivido, Leothericus infulatur pontificis solio, actibus eximius, cujus laudabile culmen honoris amore sane parato compellimur propalare; sed facundia abest sagacitatis. Merito sinceritatis illius crevit plane sacerdotalis gradus, eodemque monitore praecelluit normale decus sanctae Dei Ecclesiae, etc. Praeterea miraculorum insignia, quae illius enituerunt in tempore, longum duximus huic opusculo innectere. Caeterum crebro fati coenobii contiguus amator efferbuit, animosius videlicet solertis rectoris abbatis Rainardi, communis utilia sectando commode: congaudebat namque probi praecessoris Sewini hunc bonitate superstitem, et morum salubritate haeredem. Denique laude dignissimus Rainardus abbas praelata charitatis virtute rutilans, sese suosque omni voluptati abdicaverat, et continentiae lege actitaverat, apostolicae assertionis ultroneus auditor, sine castimonia inquientis impossibile esse placere Deo, illiusque philosophi qui nil ait esse prius meliusve caelibe vita. Et hic specimen religionis non segniter tenuit, sed reliquisse quoque bonorum operum speculum praetendens, aequitatis jura procerumque priscorum instituta flagranti amplectens nisu, spectabile multis resplenduit decus, etc. Officinarum quaeque diruta suis cum utensilibus nobilitando reparavit attentius. Nisus interea affectionis ejusdem panditur circa sanctorum celebria festa martyrum, sed crebrius tabescebat, ignorans qua tegerentur tumba sancti scilicet Saviniani membra.
 
 ### CAP. XXV. De tumulis sanctorum Saviniani sociorumque ejus ab abbate Rainardo et Leotherico archiepiscopo reseratis.
 
 
-[0795A] {#pl.142.0795a}
+[795A] {#pl.142.795a}
 CAP. XXV. De tumulis sanctorum Saviniani sociorumque ejus ab abbate Rainardo et Leotherico archiepiscopo reseratis.
 Beatorum igitur martyrum Saviniani, Potentiani sociorumque eorum corpora, ab abbate Samsone venerabiliter tumulata intro in antris ob timorem paganorum, usque ad domni Leotherici archiepiscopi et domni Rainardi abbatis tempora ibidem latuerunt: quam ob rem experiri cupiens dicta seniorum solertius indicabat seria, praesago praesciens spiritu, per sanctorum suffragia plura adipisci sanitatum remedia. Capessunt itaque consilium salubre, quo reserarentur sanctorum mausolea, qui antris continebantur in abditioribus. Hoc peracto, extemplo miri odoris exuberavit fragrantia, certioresque reddidit de eorumdem praesentia; collaudantes Deum, recondiderunt ibidem decentius posita VIII Kalendas Septembris. Quibuscunque autem infirmis vel imbecillioribus collata est potio, de qua sanctorum lota sunt ossa, absque mora sanitatis meruerunt juvamina. Ad illius profecto laudem magnificantur magnalia, qui tuitione cunctivida regit quidquid creatum vegetat.
 
 ### CAP. XXVI. Qualiter regina Constantia sanctum Savinianum agnoverit.
 
 
-[0795B] {#pl.142.0795b}
+[795B] {#pl.142.795b}
 CAP. XXVI. Qualiter regina Constantia sanctum Savinianum agnoverit.
 Eodem tempore regnabat Rotbertus regum piissimus. Hic, peractis diversis restaurationibus ecclesiarum, nec non ornamentis sanctorum corporum, corpus sancti Saviniani auro et gemmis argentoque ornavit: quod qualiter actum sit paucis est disserendum. Factum est dum quodam tempore Rotbertus rex Romam peteret, ut Constantia regina, una cum filio Hugone parvulo Tillo remaneret. Quod ut Berta regina, dudum causa consanguinitatis a rege repudiata, comperit, prosecuta est eum, sperans se faventibus ad hoc quibusdam aulicis regis jussu apostolico restitui toro regio: unde Constantia regina timens se amoveri a regio latere, inenarrabili detinebatur moerore. Quae dum nocte quadam ad hoc nimiis cogitationum tumultibus pulsata obdormiret, apparuit ei per visum inenarrabili claritate circumdatus quidam angelicis decoratus canis, in sacerdotali habitu, virgam pastoralem gestans manu. Quem nimio timore perterrita dum requireret quisnam esset, intonuit se fore episcopum, et appellari Savinianum, cui et dixit: Constans esto Constantia; quia Deo propitia liberata es ab imminenti tristitia. Illa vero de tam praeclara visione perterrita, facto mane, coepit inquirere sollicite a circumstantibus clericis si illis in regionibus haberetur episcopus qui Savinianus diceretur. Quibus ignorantiam suam profitentibus, unus ex eis qui in monasterio sancti Petri fuerat nutritus, redeunte rege Aurelianorum futurus episcopus, nomine Theodericus 9 , respondit pro omnibus: Est, domina, in monasterio sancti Petri sanctus Savinianus, primus metropolitanae urbis Senonum archiepiscopus, qui per martyrii triumphum una cum sociis pervenit ad coelestis regni bravium. Hujus martyris si devota mente adieris praesentiam, id quod promisit absque dilatione noveris te consecuturam. At illa, de tanti viri consilio gaudens effecta, citissime una cum filio expetiit sancti Petri limina, et diutissime lacrymas fundens ante corpus beati martyris totisque viribus se committens ejus fidei, gaudens remeavit ad propria, de visitatione tanti patroni confortata. Nondum transierat dies tertia, cum subito adest intempesta nocte legatus regius ante januam, nuntians in proximo adfuturam ejus praesentiam, qui Deo ducente propriis sedibus restitutus, ut veracissima approbaretur promissio martyris, deinceps propriam conjugem magis quam eatenus dilexit, et sub ejus nutu omnia jura regalia et quaecunque possidere videbatur manere disposuit. Sed illa minime oblita promissionis sancti, satagere coepit qualiter exornaretur corpus ejus gemmis et auro, quod diu inclusum plumbo, ab antiquis patribus absconditum fuerat sub atrio, et regi suggerens sua vota, Deo auxiliante, ad ea implenda paratum illum invenit per omnia. Qui accersiens Odorannum ejusdem loci monachum, qui ad hoc opus perficiendum videbatur idoneus, commisit una cum regina ejus fidei tantae pietatis opus. Dederunt igitur Senonis in primis per manum Waldrici praepositi argenti meri libras IV; deinde Senones per manum Willelmi cubicularii argenti meri solidos LV. Postea miserunt per manum Odonis Paratgii argenti meri solidos XXXVII; miserunt etiam ad Parisius per manum Odoranni monachi auri solidos XVII, et denarios VIII, et gemmas pretiosissimas. His ita patratis, restat uti mirabilia Dei, quae in fabricis hujus operis oculisque nostris vidimus, et ex parte manibus contrectavimus, Christi fidelibus intimemus: quae silentio tegere crimen est admittere.
 
 ### CAP. XXVII. De Odoranni monachi profectione ad palatium, et auro ab regina accepto in capsae fabricam.
 
 
-[0796C] {#pl.142.0796c}
+[796C] {#pl.142.796c}
 CAP. XXVII. De Odoranni monachi profectione ad palatium, et auro ab regina accepto in capsae fabricam.
 
 
-[0796D] {#pl.142.0796d}
+[796D] {#pl.142.796d}
 Igitur occupatus rex variis saeculi curis, intermisit aliquantulum ad monasterium mittere sumptus coepti operis. Tranquillitate vero percepta, mandavit per Francolinum jam dicto fratri ut concito gradu veniret Druis ad suscipiendum munus operis. At ille vespertina synaxi expleta, et, ut mos est monachis, percepta benedictione abbatis, ire perrexit ad cacumina Druensis 10 Castri. Veniens vero post solis occasum ad sanctae Columbae portum, transfretavit cum suis Icaunam fluvium: cumque paululum substitisset in littore, inter caeteras stellas quibus nox illustrabatur vidit quoddam sidus exsurgere eo in loco quo aestivo tempore solet horam diei primam sol demonstrare; quod exsiliens de sui ortus loco, virtute divina coepit ferri velociter per aera, petens coeli eminentiora loca pene usque ad illud punctum quo ea tempestate solet fieri hora sexta. Quem cum famulus, equo praeparato cui insedere debebat, hortaretur, quia nox imminebat, ut ascenderet: Sustine me paululum, inquit, et intuere cum tuo socio mirabilia Dei quae hactenus non vidi. Quo miraculo famuli attoniti, ignorantes quid praesagii praeferret, signaculo crucis se muniunt, et Deo sanctoque Saviniano pavefacti corde se committunt. Stella vero in loco quo venerat paululum substitit, et retrogrado cursu ad locum unde venerat in unius horae spatio iterum rediit. Quam pene usque ad tertiam vigiliam noctis contemplantes, eam inter caetera sidera implere cursum solitum viderunt ovantes, et inter se quid demonstraret conferentes; quibus animo occurrit quod coeptum iter prospero gressu peragerent, et demum voti compotes concite ad domum redirent. Dantes propterea sese maturius labori coepti itineris, per squalidam Belsam, eo surgente a mensa, pervenerunt ad palatium regis. Praemissa vero salutatione regis et reginae, ut veracissima apparerent sideris praesagia: Suscipiens, inquit monacho regina, quae sancto Saviniano pro posse disposuimus ad praesens mittere munera, festinus revertere ad propria; quia nos summo mane disposuimus abire alias. Et statim proferens auri tredecim solidos ad publicam monetam Aurelianensem appensos: Si, inquit, tibi non sufficit mea ponderatio, praebeat fidem proprio oculo iterata propensio: quo ponderatore nihil aliud quam quod regina praedixerat fuit invenire. Regressus itaque monachus voti compos ad monasterium, postquam regis ex parte et reginae dixit abbati et fratribus ave, protulit auri fulvi sancto Saviniano transmissum munus de cassilide. Appensum ergo palam omnibus per manum Francolini ostiarii et Raimberti cellerarii regis, trutina vergente, inventum est septem denarios plus habens. Unde stupefactus frater qui detulerat, et caeteri admirantes, cognoverunt pro certo quia qui sideris mutatione in eundo dignatus est ostendere miraculum, et qui ex nihilo fecit totum mundum, in sacculo fidei ob meritum martyris concessit exuberare fulvum sub septiformis numero spiritus aurum. Et qui ad redimendum filios viduae, Elisei intercessu, fecit superexcrescere oleum, exigui auri munusculum devotione regis et reginae fecit maximum: et caput Christi Deus, qui per prophetam suum dixit: Argentum et aurum meum, quidquid membris suis, id est sanctis martyribus, confert, alterius non est. Postea dedit rex per manum Odoranni monachi Senonis auri uncias VIII et argenti meri solidos XV. In perficiendo vero opere, ne fieret regi oneri frequens requisitio auri et argenti, additae sunt de thesauro ecclesiae quinque unciae auri, et tres librae argenti meri.
 
 ### CAP. XXVIII. De sancti Saviniam translatione, et miraculis coram Rotberto rege factis.
 
 
-[0797D] {#pl.142.0797d}
+[797D] {#pl.142.797d}
 CAP. XXVIII. De sancti Saviniam translatione, et miraculis coram Rotberto rege factis.
 
 
-[0798A] {#pl.142.0798a}
+[798A] {#pl.142.798a}
 Descripto itaque apparatu Deo dignissimi operis, operae pretium est exarari miraculum scripturae vomere quod Dei omnipotentia praesentibus nobis dignatus est agere in sancti martyris translatione. Optata festivitatis ejus dies, qua ab antiquis Patribus ejus venerabile corpus una cum sociis in basilica sancti Petri translatum est, appropinquabat: et rex aliquantulum Senonis commoratus redire disponebat Parisius; unde vocans archiepiscopum Leothericum, humiliter postulavit ut monasterium adiret et sancti martyris corpus de locello plumbeo, in quo ab antiquis Patribus positum fuerat, in aurea capsa quam illi paraverat transponeret. At ille sexta feria, cui succedente die Dominica futura praestolabatur festivitas, ad monasterium veniens, summa cum veneratione una cum fratribus monita regis implevit; corpusque sancti Eodaldi quod cum eo reperit cum corpore sancti Saviniani ponens, ossa pueri parvuli cum eo humati reposuit una, et, expletis missarum solemniis, edendum abiit. Fratre vero, sub cujus arbitrio et providentia totius operis fabrica constabat, in choro monasterii residente, et imagines argenti, quod operculo capsae superponi disposuerat, cera molli refovente, supervenit ex improviso, ductore puero parvulo, quidam caecus postulans se intromitti in crypta ubi sancti Saviniani repositum erat corpus. Qui sciscitatus a monacho quis esset, et unde esset, vel cujus rei gratia advenisset, professus est se esse rusticum, et in pago Wastinense, in villa quae Fontanas dicitur, habere habitaculum ad manendum et proprio nomine vocari Mainardum, et admonitum nocte praeterita in somnis ut ad sancti Saviniani praesentiam veniret et lumen oculorum ibi reciperet. Erat enim triennium ex quo lumen amiserat oculorum. Intromissus itaque ad sanctum, diutius oravit; sed nihil luminis ipsa die percipere meruit. Nimio vero suavitatis odore, ut ipse dixit, repletus, ad propria est reversus. Adveniente igitur die Dominica, adest rex cum suis episcopis et proceribus, abbatibus quoque et clericis, nec non et populo innumerabili ad transvehendum corpus martyris. Quem suscipiens una cum filio suo Rotberto propriis scapulis, reposuit cum manibus suis in illo loco ubi in praesenti veneratur a fidelibus populis. Peracto deinde solemni officio, et rege recumbente ad mensam monachisque edentibus, sedebat ibi saepe dictus monachus ubi eum perindie sedentem supra scriptus invenerat caecus; qui nutu Dei ducente se puero superveniens, dixit se iterum in somnis admonitum ut quantocius expeteret sancti Saviniani auxilium, et projiciens se solotenus ante praesentiam sancti, ejus suffragantibus meritis, visum recepit, et qui eo usque a parvulo puerulo ducebatur, eo ducente, puer ad domum revertitur. Rex vero surgens a mensa orationis causa, ut mos illi erat, solus remansit in ecclesia: qui dum oraret, contigit ut saepe dictus frater ecclesiam intraret: quem aspiciens eminus tranquilla manu innuit ut accederet propius. Cui: Enarra mihi, inquit, sanctus Potentianus sancto Saviniano quid fuerit. At ille quod socius ejus in itineris labore, et successor in honore, et collega martyrii fuerit humiliter intulit. Tunc rex graviter coepit conqueri, et pugnis pectus tundere, eo quod eos ab invicem separasset corpore, et promittens se eum socio redditurum, commisit eidem fratri XXX et tres solidos meri argenti, ut inde inciperet praeparare scrinium sancti Potentiani. Sed dum ista cogitabat agere, praeventus superna vocatione reddidit Deo debitum patris nostri Adae.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 This note appears at the foot of columns 779 and 780, but the callout number (3) has not been printed in the text. 2
 
 
-[0779D] {#pl.142.0779d}
+[779D] {#pl.142.779d}
 Fragmentum laudatum sic se habet:
 De translatione sancti Potentiani in coenobium Jotrense.
 Anno 847, apud Senonas revelaverunt se sancti Christi martyres Savinianus, Potentianus, Altinus, Eodaldus et Serotinus Weniloni archiepiscopo et Anastasio abbati, nempe monasterii S. Petri. Qui levantes eos cum magno honore de ecclesia ubi sepulti erant, transtulerunt eos in basilicam B. Petri VIII Kal. Septembris. Haec apud Clarium monachum in Chronico S. Petri Vivi. Tunc contigit, quod in quibusdam schedulis legi de translatione S. Potentiani in parthenona Jotrensem ( Jouarre ). Fama quippe miraculorum illius huc illucque pervolante, tandem ad aures sanctimonialium ipsius coenobii pervenit, quae diuturna inter alias diversarum afflictionum aerumnas tempestatum et famis procella attritae, humano deficiente, divinum solummodo exspectabant auxilium. Erat eo tempore in praedicta Senonensi urbe Wenilo summae sanctitatis et religionis episcopus; in memorato vero monasterio Hermentrudis moribus et nomine abbatissa praeerat, eidem episcopo proxima affinitate conjuncta. Haec partim necessitate coacta, partim propinquitatis fiducia incitata, ipsum episcopum adiit, precatura ut sibi et congregationi in maxima angustia constitutis, suo et celeberrimo sancti Potentiani suffragio, id est reliquiarum concessione, succurrere non differret. Repugnavit primum episcopus; sed tandem abbatissa quod petiit, Deo miserente, et sua nimia importunitate obtinuit. Datum et perlatum est celeriter sanctum et incomparabile decus ad locum quem praediximus, pondere miseriarum pressum, et omni solamine destitutum; eoque a congregatione cum multa exsultatione suscepto, et ea qua decebat veneratione et devotione in ipso monasterio collocato, postea ipse locus nec famis penuriam, nec ullam tempestatis pertulit procellam. This note is missing in Migne' s printed edition. 4 Non sibi constant hi chronologici characteres, quod auctori post annos circiter ducentos scribenti condonandum est, nisi error ex amanuensium incuria processerit. De eo Clarius in chronico, quem sanctae Mariae archiclavim dicit, contra quam hic auctor. An archiclavis cathedralis ecclesiae Senonensis abbatiae Si Mariae titulo donabatur? Artavus instrumentum panno scindendo aptum, sive forcipis seu cultri genus. Hoc nomen exprimit ms. liber Regulae ordinis S. Victoris citatus in Cangii Glossario: Nec scriptoria, nec artavos, nec cultellos suscipiat. Nempe S. Petri coenobium. Ejus gesta retulimus ad annum 1021. Druense castrum, melius Drocense, vel antiquis Durocassense, vulgo Dreux, vel ipso nomine clarissimum.

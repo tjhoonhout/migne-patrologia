@@ -1,17 +1,17 @@
 ---
-id: pl.171.1498
-sigla: pl.171.admonition-on-the-poems-of-hildebert-of-le-mans
+id: pl.171.1498.la
+work: pl.171.1498
 title: "Admonition on the Poems of Hildebert of Le Mans"
-work: "Admonition on the Poems of Hildebert of Le Mans"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1498.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Admonition on the Poems of Hildebert of Le Mans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Monitum
 IN SEQUENTIA CARMINA BREVE MONITUM.

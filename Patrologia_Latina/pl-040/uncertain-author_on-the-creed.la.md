@@ -1,17 +1,17 @@
 ---
-id: pl.040.1035
-sigla: pl.40.on-the-creed
+id: pl.040.1035.la
+work: pl.040.1035
 title: "On the Creed"
-work: "On the Creed"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1035.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Creed
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De symbolo
 SERMO DE SYMBOLO.
@@ -143,5 +142,5 @@ CAPUT XIX. Quomodo corrumpatur. Nec tunc tamen omnino infructuosa fuit. Caute le
 Vides quanta est virtus poenitentiae? Vides quantum meriti conversio reparavit? Corrumpitur autem poenitentia, si eisdem quis pro quibus confitetur, rursus involvatur malis. Unus enim, inquit, aedificans et alius destruens, quid consequentur nisi laborem? Et qui baptizatur a mortuo, et iterum tangit mortuum, quid proficit in lavacro suo? Ita et homo qui jejunat pro peccatis suis, et iterum vadit, et eadem agit, orationem ejus quis exaudiet (Eccli. XXXIV, 28, 30, 31) ? Et iterum dicit, Qui redit a justitia ad peccatum, Dominus praecipitat eum in gladium. Et sicut canis, cum revertitur ad vomitum, odibilis fit; ita et stultus, cum revertitur ad peccatum suum (Prov. XXVI, 11) . Sed nunc quid dicamus, ausculta. Saepe accidit, ut per poenitentiam quis multa et magna correxerit, inter haec tamen bona quae per poenitentiam correxit et peccata commiserit: et hoc est quod maxime desperationem inducit animo, quia videtur hic destruxisse quod aedificaverat, et omnes illos labores inaniter effudisse. Et haec est cogitatio, quae praecipue animae pondus desperationis imponit. Sed illud rursus oportet cogitari, per quod pessima et inimica vitae nostrae cogitatio ista repellatur: quia illa bona quae egimus, et emendatio illa quae per poenitentiam quaesita est, nisi fuisset, et velut contrarium pondus ponderi huic quod ex peccato nobis introductum est, obstitisset; nihil fuerat quod in profundum malorum nos decidere prohiberet. Nunc autem sicut fortis quaedam lorica jaculum grave et amarum non permisit usque ad vitalia viscerum penetrare, sed vim letalis teli maximam fregit. Certum est enim, quia qui fert secum illuc plura opera bona, et plura opera mala, in ipsis poenis habebit aliquid refrigerii: qui autem bonorum operum nihil habet, malorum autem secum multam copiam refert; quid eum maneat, non opus est dicere. Erit enim ibi sine dubio compensatio bonorum malorumque, et velut in statera posita utraque pars. Quae demerserit, illa sibi eorum quo momentum vergitur, operarium vindicabit. Si ergo malorum multitudo superaverit, operarium suum pertrahit ad gehennam: si vero majora fuerint opera bonorum, summa vi obsistent, et repugnabunt malis, atque operatorem suum ad regionem vivorum ex ipso etiam gehennae confinio revocabunt. 17 Haec ergo, fratres charissimi, si attentius voluerimus cogitare, remedia nobis in die necessitatis acquiramus: ut cum dies judicii venerit, non cum impiis, et peccatoribus puniamur, sed cum justis et Deum timentibus ad aeterna praemia feliciter veniamus. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Olim in tomo 10, de Tempore serm. 181, et post in Append. 59. Ex Ruffino, Caesario, Gregorio, Ivone Carnotensi, etc., collectus, et insuper Append. tomi 5 totum sermonem 242 membratim dissectum complectens. Ivo Carnot., serm. de Symb. et prolog. Fulgentii de Fide. Ex Symb. Ruffini; et serm. 242 in Appendice tomi 5. Ex serm. 242, n. 2, in Append. tomi 5; ex Symbolo Ruffini. Forte, qui habet. Ex serm. 242, in Append. tomi 5: vid. Ivonis Carnot. serm. de Symbolo, et Symbolum Ruffini. Vid. serm. 242, in Append. tomi 5, et Symbolum Ruffini. Vid. infra, cap. 7. Ivonis Carnot. verba; Vid. serm. 247, in Append. tomi 5, nn. 4 et 5. Ex serm. 242, n. 3, et postea ex serm. 177, n. 1. Rursum ex serm. citato 242; serm. 110, n. 1, 2 et 3, unde hic omissa repete. Ex serm. 249, nn. 4, 5 et 6, unde et supplenda hic omissa. Ex serm. 242, n. 4; vide in Append. tom. 5; 245, n. 2. Ex serm. 243, n. 4: Gregorii verba lib. Moral. 35, cap. 7. Cyprianus, lib. de Unitate Ecclesiae, ante medium. Ex serm. 242, n. 4; serm. 224, n. 1; 209, nn. 5, 1. Gregor. homil. 37 in Evang., et verba ultima serm. supra citati 209 in Append. tomi 5. Vid. Append. tomi 5, serm. 77, n. 2. Ex serm. 29, n. 4. Append. tomi 5.

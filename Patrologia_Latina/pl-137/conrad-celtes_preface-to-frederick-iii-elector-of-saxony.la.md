@@ -1,17 +1,17 @@
 ---
-id: pl.137.3707
-sigla: pl.137.preface-to-frederick-iii-elector-of-saxony
+id: pl.137.3707.la
+work: pl.137.3707
 title: "Preface to Frederick III, Elector of Saxony"
-work: "Preface to Frederick III, Elector of Saxony"
 creator: "Conrad Celtes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3707.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Preface to Frederick III, Elector of Saxony
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Conrad Celtes  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Praefatio ad Fridericum III electorem Saxoniae
 CONRADI CELTIS PRAEFATIO AD FRIDERICUM III SAXONIAE ELECTOREM.(Edit. Opp. Hrotsuithae anni 1501.)

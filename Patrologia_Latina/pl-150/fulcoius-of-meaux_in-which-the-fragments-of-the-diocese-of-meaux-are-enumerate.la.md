@@ -1,17 +1,17 @@
 ---
-id: pl.150.4950
-sigla: pl.150.in-which-the-fragments-of-the-diocese-of-meaux-are-enumerate
+id: pl.150.4950.la
+work: pl.150.4950
 title: "In Which the Fragments of the Diocese of Meaux Are Enumerated"
-work: "In Which the Fragments of the Diocese of Meaux Are Enumerated"
 creator: "Fulcoius of Meaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1558A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4950.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # In Which the Fragments of the Diocese of Meaux Are Enumerated
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Fulcoius of Meaux  
 **Series**: PL 150  
 **Columns**: 150–1558A  
-
 [150] {#pl.150.150}
 In quibus Fragmenta S. Dioecesis Meldensis enumerantur
 FRAGMENTA IN QUIBUS SANCTI DIOECESIS MELDENSIS ENUMERANTUR.(D. DUPLESSIS, ibid., p. 452, ex codice ms. ecclesiae Bellovacensis, no 120.)

@@ -1,17 +1,17 @@
 ---
-id: pl.129.6497
-sigla: pl.129.letter-to-king-louis
+id: pl.129.6497.la
+work: pl.129.6497
 title: "Letter to King Louis"
-work: "Letter to King Louis"
 creator: "Luidbert of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1051C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6497.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Letter to King Louis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Luidbert of Mainz  
 **Series**: PL 129  
 **Columns**: 129–1051C  
-
 [129] {#pl.129.129}
 Epistola ad Ludovicum regem
 LUIDBERTI EPISTOLA AD LUDOVICUM REGEM.(Biblioth. Patr. max., tom. XVI.)

@@ -1,17 +1,17 @@
 ---
-id: pl.150.7064
-sigla: pl.150.admonition-on-the-monastery-of-pomposa-and-abbot-guido
+id: pl.150.7064.la
+work: pl.150.7064
 title: "Admonition on the Monastery of Pomposa and Abbot Guido"
-work: "Admonition on the Monastery of Pomposa and Abbot Guido"
 creator: "Bernard de Montfaucon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7064.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Admonition on the Monastery of Pomposa and Abbot Guido
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Bernard de Montfaucon  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Monitum
 MONITUM IN OPUSCULUM SUBSEQUENS(MONTFAUCON, Diarium Italicum, p. 80)

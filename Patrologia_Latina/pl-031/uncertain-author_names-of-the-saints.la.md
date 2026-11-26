@@ -1,17 +1,17 @@
 ---
-id: pl.031.1517
-sigla: pl.31.names-of-the-saints
+id: pl.031.1517.la
+work: pl.031.1517
 title: "Names of the Saints"
-work: "Names of the Saints"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31–1278"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1517.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Names of the Saints
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Uncertain author  
 **Series**: PL 31  
 **Columns**: 31–1278  
-
 [31] {#pl.31.31}
 Nomina Sanctorum
 SANCTORUM NOMINA, De quibus in Dextro mentio fit, IN FORMAM KALENDARII DIGESTA.

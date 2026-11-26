@@ -1,17 +1,17 @@
 ---
-id: pl.184.1083
-sigla: pl.184.various-and-brief-documents
+id: pl.184.1083.la
+work: pl.184.1083
 title: "Various and Brief Documents"
-work: "Various and Brief Documents"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1173D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1083.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Various and Brief Documents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1173D  
-
 [184] {#pl.184.184}
 Documenta varia et brevia
 VARIA ET BREVIA DOCUMENTA PIE SEU RELIGIOSE VIVENDI.

@@ -1,17 +1,17 @@
 ---
-id: pl.179.561
-sigla: pl.179.letter-to-milo
+id: pl.179.561.la
+work: pl.179.561
 title: "Letter to Milo"
-work: "Letter to Milo"
 creator: "Arnulfus Flandriae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179–1815B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/561.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Letter to Milo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Arnulfus Flandriae  
 **Series**: PL 179  
 **Columns**: 179–1815B  
-
 [179] {#pl.179.179}
 Epistola ad Milonem
 EPISTOLA ARNULFI AD MILONEM EPISCOPUM MORINENSEM. Quomodo Ulixisbona capta est (MARTEN. Ampl. Collect., t. I, col. 800, ex ms. Aquicinctensi et Gemblacensi.)

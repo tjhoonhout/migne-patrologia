@@ -1,17 +1,17 @@
 ---
-id: pl.135.5111
-sigla: pl.135.life-of-st-ulrich
+id: pl.135.5111.la
+work: pl.135.5111
 title: "Life of St. Ulrich"
-work: "Life of St. Ulrich"
 creator: "Gerard the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 135"
+authority-type: father
+edition: "PL 135"
 columns: "135"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5111.xml)"
 status: current
-anchors: "sigla.reference — {#pl.135.colN}"
+anchors: "migne-column — {#pl.135.colN}"
 ---
 
 # Life of St. Ulrich
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.135.colN}"
 **Author**: Gerard the Priest  
 **Series**: PL 135  
 **Columns**: 135  
-
 [135] {#pl.135.135}
 Vita S. Udalrici
 VITA SANCTI UDALRICI AUGUSTANI EPISCOPI. AUCTORE GERARDO PRESBYTERO. (Apud Mabill. Acia sanctorum ordinis S. Bened. Saec. V, pag. 117.)
@@ -294,5 +293,5 @@ EPILOGUS.
 Haec pauca praelibata miracula sufficiant studiosis ad bona exempla lectoribus, ita ut etiam tardis et segnibus nimii nausii [ pro nauseae] fastidium non inculcent. Quomodo si coepero cuncta beneficia adeuntibus ad sepulcrum sancti Udalrici et inde revertentibus, vel juxta sepulcrum infirmis atque debilibus a Deo concessa sigillatim enumerare, nullius adjutorio nisi solius Dei, qui omnia potest, possum perficere. Ita tantum namque multiplicia sunt, ut sensibilitas humanae agilitatis dinumerare ea non possit. Quia quibusdam post vota devote peracta illuc cum oblationibus veniendi, statim, in laribus suis donata sunt. Quibusdam in itinere ad huc longe positis, quibusdam illuc appropinquantibus, quibusdam illuc pervenientibus, quibusdam inde redeuntibus compendiose adimplenda sunt. Quorum auditus bono rumore non solum propinquas, verum etiam longe sitas regiones advolavit, quod frequens frequentia adventantium undique populorum saepissime manifestat, indicans in istis locis in suis regionibus multa magnalia Dei per merita sancti Udalrici facta, quorum vera cognitio nos propter nostras necessitates ad ista loca veniendum incitavit. His auditis, eia nos, qui inquilini hujus ecclesiae sumus, et tanti patroni faciem saepissime vidimus, et ejus doctrinam benedictionemque saepissime accepimus, et in eo optima exempla conspeximus, et nunc in retributionem ejus bonorum operum assidua miracula et diversa signa in liberatione multorum videmus et audimus, cur non expergiscimur, et taedium nostri desiderii non deponimus? Eum vero de quo loquimur quantum, Deo donante, possumus imitantes, ejus adjutorio iter rectitudinis ineamus, per quod pervenire mereamur ad eum qui in tribus personis in divinitatis aequalitate unus, incommutabilis, omnipotens Deus permanet sine fine in saecula saeculorum. Amen.
 
 
-[135] {#pl.135.135}
+[135] {#pl.135.135.2}
 Al., Hucpaldo. Diepirch. Wiberata inclusa. Lycus Sueviam et Bavariam discriminat. Commendatur Adalberoni episcopo Augustano. Rege Ludovico IV. Onulph. De vocib. Ecclesiae obscuris, camerarium interpretatur qui pecuniarum curam gerit, Welserus vero hic cubicularium intelligit. Welserus putat Marinum papam per anticipationem vocari, idem sentit Baronius anno 924. Marinus si pontifex fuisset, Udalricum filium non fratrem vocasset. Ecclesiae cathedralis. Hiltinus, Hiltenius. Henrico Aucupi. Anno nimirum 24 ineunte. Fortunatum Pictaviensem episcopom intelligit Welserus. Henrico. Hoc verbum late sumendum videtur, cum nullus Fortunatus Augustanus episcopus reperiatur. Alii regem Italiae vocant. Berengarius rex una cum filio se Ottoni Augustae dedidit, an. 951. Contract. Witich. Dict. Mar. et alii. An. 936. Matricularii, clerici matricis ecclesiae. Sublata est ea consuetudo. Vide e. Sufficit, de consecrat., d. 1. Etiam. Al. lectio habet, Vasalli autem ejus in propria ab eo. ψίαθος, storea teges Ecclesia S. Afrae ea, quae nunc vulgo S. Udalrici coenobitis SS. Udalrici et Afrae dicitur, urbe tunc non comprehendebatur. Fanones vexilla. Distinct. 18, c. 4: « Primum post tertiam hebdomadam Paschae, ut in quarta compleatur; secundum Idibus Oct. » Apparet itaque hic XV Kal. Oct. sumptum pro 15 die Oct.; quam phrasim etiam aliis in scriptoribus, parum latinam, est observare. Hujus ecclesiae nullam memoriam superesse, sed stetisse prope cathedralem notat Welserus. Porticu. Superscriptum erat: ad summum Germanicum scilicet cathedralis ecclesiae nomen respexit, Thuom. Matriculariis, h. e. clero ecclesiae cathedralis. Clerici regulares id temporis ecclesiam S. Afrae, quae nunc S. Udalrici est, obtinebant. Al. Staphense, Wisintessteigia, Houvibach, Fauces, Suichuvac, vel Fuich-Wanc. Al., Scaphense, Unisintessbela, Houivibach, Fauces, Sinchuvanc. Nisi pro quod non. Hoc vero abundat. Forte uno quoque; canones enim dioeceses annue ab episcopis visitari volunt. 10 q. I, c. 9 et 10. Capitula etiam Caroli M. et Ludov. Pii consentiunt, lib. VII, cap. 360, Act. 8. Observa ritum tradendae advocationis ecclesiae. Vulgo Algua, Algare. Haec principalium vitiorum divisio etiam Cassiano et quibusdam aliis placuit. Hoc vero abundat. Vulgo Quinquagesima. Migne has printed (24) instead of (42). 43 Pro stratagematum. Tussen. Bavariam intelligit. Porta quam Jacobaeam dicimus. Al., Bavariorum. Luitgardae. Sepulcri. Pro scandulis. Transmittit flumen inundans nil madefactus. Tarus Plinio, fluvius Italis Cispadanae. Zoam pro vita, vitam pro anima usurpavit. Permissum. Urtaub. Synodus lugilunheimensis in causa Adelberonis, an. 972. Agebat annum octuagesimum secundum. Miraculum quoddam in altero exemplo hic sequebatur, quod quoniam infra iterum repetitur visum omittere. Al., Ottinga. Al., Ruodungum. Vincentius Borg. de eccl. Florent. observavit vicedominos ante an. 1000 fere ex clero fuisse, eam dignitatem post ad laicos transiisse. Onuph. de vocibus ecclesiasticis obscuris, ait etiam majores domus appellatos. Verum Distinct. 89, capitul. Volumus Gregor. vicedominum a majore domo distinguit; ibi glossa oeconomum interpretatur. Al., Hattoni, quod probat Welserus. Antiquitus tres missae celebrabantur in festivitate S. Joan. Baptistae: una scilicet in vigilia, reliquae duae in die. Vid. Albinum, et Amalarium, lib. III, c. 38. Aliud exemplar haec nomina habet: Etich, Adalbero, Jacob, Marahunart, Wilichalm, Hunfrid, Engilmar, Wezzi, Pilegrim, Gundechar, Cadolt, Weinhere. Gerhardi, Hittebold, Gotebold, Reginhar, Suidger, Arebo, Vrolf. Dies et annus non est ascriptus. Sed et hae appellationes inversae sunt, isti de provincia Alamannorum, isti autem de Noricorum. Et XX videtur delendum Hoc miraculum in uno exemplari etiam sub finem capitis 23 Vitae S. Udalrici relatum. Porro minimum duabus Ingelheimens. synodis S. Udalricus interfuit; posterioris, quae acta an. 972, mentio fit in Vita cap. 23. Prioris meminit an. 948, VII Id. Jun Frodoardus in Chron. Polonos significat.

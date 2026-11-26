@@ -1,17 +1,17 @@
 ---
-id: pl.172.5823
-sigla: pl.172.on-free-choice
+id: pl.172.5823.la
+work: pl.172.5823
 title: "On Free Choice"
-work: "On Free Choice"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1230B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5823.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # On Free Choice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1230B  
-
 [172] {#pl.172.172}
 De libero arbitrio
 DE LIBERO ARBITRIO LIBELLUS.(Ex cod. ms, inclytae carthusiae Gemnicensis in Austria exscriptus a ven. D. P. Leopoldo Wydemann, ejusdem carthusiae bibliothecario; editus a R. P. Bern. PEZIO, Thes. Anecdot. t. II, p. I, col. 235)

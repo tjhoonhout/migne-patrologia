@@ -1,25 +1,24 @@
 ---
-id: pl.221.3977
-sigla: pl.221.sermon-index-on-the-gospels
+id: pl.221.3977.la
+work: pl.221.3977
 title: "Sermon index on the gospels"
-work: "Sermon index on the gospels"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0070"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–70"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3977.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Sermon index on the gospels
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0070  
-
+**Columns**: 221–70  
 [221] {#pl.221.221}
 Index concionatorius in evangelia
 CXCV. INDEX CONCIONATORIUS IN EVANGELIA QUAE INTER MISSARUM SOLEMNIA LEGUNTUR PER ANNI CURRICULUM, JUXTA RITUM ROMANUM, EXPONENS VARIAS EXPLANATIONES, SERMONES, HOMILIAS ET COMMENTARIA AD ELUCIDATIONEM CUJUSQUE EVANGELII CONGRUENTIA, UNDE VELUT EX UBERIORI FONTE UTILIA SIMUL ET JUCUNDA DEDUCERE LECTORI LICEBIT.
@@ -28,12 +27,12 @@ CXCV. INDEX CONCIONATORIUS IN EVANGELIA QUAE INTER MISSARUM SOLEMNIA LEGUNTUR PE
 PROPRIUM DE TEMPORE.
 
 
-[0059] {#pl.221.0059}
+[59] {#pl.221.59}
 Dominica I Adventus. --Tertullianus, II, 777 , 842 .--S. Hilarius, IX, 1056 .--S. Ambrosius, XV, 1812 ; XVII, 603 .--S. Augustinus, XXXIII, 899 ; XXXVI, 357 ; XXXIX, 1793 , 1975 ; XLI, 683 .--S. Leo Magnus, LIV, 176 , 185 .--S. Gregorius M., LXXVI, 1077 .--V. Beda, XCII, 585 ; XCIV, 22 .--Haymo, CXVIII, 17 .--B. Ivo CLXII, 567 .--S. Bruno Astens., CLXV, 747 , 749 .--Hildebertus, CLXXI, 343 .--Hugo a S. Victore, CLXXV, 791 .--Godefridus abb., CLXXIV, 51 , 55 .--S. Bernardus, CLXXXIII, 33 , 43 , 54 .--Guerricus, CLXXXV, 11 , 14 .--Petrus Cellensis, CCII, 637 .--Innocentius III, CCXVII, 313 , 319 . 323 .
 Dominica II Adventus. --S. Hilarius Pictav., IX, 978 , 979 .--S. Hieronymus, XXVI, 69 .--S. Maximus Taurin., LVII, 222--S. Gregorius M., LXXVI, 1995.--Haymo, CXVII, 25 .--S. Bruno Astens., CLXV, 166 .--S. S. Hildebertus, CLXXI, 347 .--Hugo a S. Victore, CLXXVII, 876 .--Petrus Cellens., CCII, 641 .--Innocentius III, CCXVII, 327 , 333 .
 
 
-[0060] {#pl.221.0060}
+[60] {#pl.221.60}
 Dominica III Adventus. --S. Ambrosius, XVII, 605 .--S. Augustinus, XXXV, 1406 ; XXXVIII, 1316 , 1319 .--S. Gregorius M., LXXVI, 1099 .--Haymo, CXVIII, 41 .--S. Bruno Astens., CLXV, 455 .--Hildebertus, CLXXI, 351 .--Ven. Godefridus, CLXXIV, 66 , 82 .--Petrus Cellens., CCII, 644 .--Innocentius III, CCXVII, 337 , 341 .
 Dominica IV Adventus. --S. Ambrosius, XV, 1576 .--S. Augustinus, XXXIX, 1973 .--S. Gregorius M., LXXVI, 1160 .--Ven. Beda, XCII, 351 .--Haymo, CXVIII, 31 .--Hildebertus, CLXXI, 352 .--Guerricus, CLXXXV, 18 .--Petrus Cellensis, CCII, 648 .
 In vigilia Nativitatis Domini. --S. Hilarius Pictav., IX, 921 .--S. Hieronymus, XXIII, 185 ; XXVI, 23 .--S. Ambrosius, XV, 1551 .--S. Augustinus XXXIV 1084 .--Ven. Beda, XCIV, 31 .--S. Petrus Damian., CXLIV, 839 .--Hugo a S. Victore, CLXXVII, 877 .--S. Bernardus, CLXXXIII, 87 , 105 .--Petrus Cellens., CCII, 376.
@@ -41,7 +40,7 @@ In vigilia Nativitatis Domini. --S. Hilarius Pictav., IX, 921 .--S. Hieronymus, 
 ### In Nativitate Domini.
 
 
-[0061] {#pl.221.0061}
+[61] {#pl.221.61}
 In Nativitate Domini.
 Ad I et II Missam. --S. Zeno, XI, 407 , 412 , 415 .--S. Ambrosius, XV, 1565 ; XVII, 610 , 614 .--S. Gaudentius, XX, 981 .--S. Hieronymus, XXIV, 26 .--S. Augustinus, XXXVIII, 995 et seqq.; XXXIX, 1659 , 1661 , 1977 - 1997 ; XL, 251 .--S. Leo Magnus, LIV, 190 , 193 , 199 , 203 , 208 , 212 , 216 , 221 , 226 , 229 .--S. Gregorius M., LXXVI, 1103 .--V. Beda, XCII, 327 ; XCIV, 34 .--Haymo, CXVIII, 54 .--S. Petrus Damian., CXLIV, 846 , 848 .--Ivo Carnot., CLXII, 568 .--S. Bruno Astens., CLXV, 351 .--Hildebertus, CLXXI, 381 .--Godefridus, CLXXIV, 456 . 655 .--S. Bernardus, CLXXXIII, 122 , 126 .--Guerricus abb., CLXXXV, 29 , 32 , 35 , 38 .--Auctor incertus, CLXXXIX, 1615 .--Petrus Cellens., CCII, 658 .--Alanus de Insulis, CCX, 232 .--Innocentius III, CCXVII, 451 , 155, 459 .
 Ad III Missam. --S. Hilarius, X, 59.--S. Augustinus, XXXV, 1379, 1388 ; XXXVIII, 678 ; XXXIX, 1501 .--Ven. Beda, XCIV, 38 .--S. Bruno Astens., CLXV, 451 , 984 .--S. Bernardus, CLXXXIII, 128 .
@@ -59,7 +58,7 @@ Dominica III post Epiphaniam. --S. Hilarius Pictav., IX, 954 --S. Hieronymus, XX
 Dominica IV post Epiphaniam. --S. Hilarius Pictav., IX, 958 .--S. Hieronymus, XXVI, 53 .--S. Augustinus, XXXVIII, 424 .--Ven Beda, XCII, 42 --S. Bruno Astens., CLXV, 146 .--Godefridus abb., CLXXIV, 121 .
 
 
-[0062] {#pl.221.0062}
+[62] {#pl.221.62}
 Dominica V post Epiphaniam. --S. Hieronymus, XXVI, 89 .--S. Augustinus, XXXIII, 329 ; XXXV, 1367 ; XXXVIII, 470 .--S. Petrus Chrysol., LII, 469 , 471 .--Ven. Beda, XCII, 67 .--Godefridus abb., CLXXIV, 125 .
 Dominica VI post Epiphaniam. --S. Hilarius Pictav., IX, 994 .--S. Ambrosius, XVII, 628 .--S. Hieronymus, XXVI, 89 .--S. Augustinus, XXXV, 1326 ; XXXIX, 1913 , 1914 .--S. Petrus Chrysol., LII, 474 , 477 .--S. Gregorius Magn., LXXVI, 97.--S. Bruno Astens., CLXV, 144 , 768 .
 Dominica Septuagesimae. --S. Hilarius Pictav., IX, 1030 .--S. Hieronymus, XXVI, 140 .--S. Augustinus, XXXVIII, 530 .--S. Gregorius Magn., LXXVI, 1154 .--S. Ivo Carnot., CLXII, 577 .--Hildebertus, CLXXI, 419 .--S Bruno Astens., CLXV, 770 .--Godefridus abb., CLXXIV, 131 , 139 , 144 .--S. Bernardus, CLXXXIII, 161 .--Petrus Blesens., CCVII, 599 .--Innocentius III, CCXVII, 351 , 355 .
@@ -77,7 +76,7 @@ Feria V ejusdem hebdom. --S. Hilarius Pictav., IX, 1004 .--S. Hieronymus, XXVI, 
 Feria VI ejusdem hebdom. --S. Gaudentius, XX, 920 .--S. Augustinus, XXXV, 1527 ; XXXVIII, 688 .--Ven. Beda, XCII, 692 .--S. Bruno Astens., CLXV, 482.
 
 
-[0063] {#pl.221.0063}
+[63] {#pl.221.63}
 Sabbato ante Dominicam II. --(Vide auctores in proxima Dominica citatos.)
 Dominica II Quadragesimae. --S. Hilarius Pictav., IX, 1015 .--S. Hieronymus, XXVI, 121 .--S. Augustinus, XXXVIII, 490 , 493 , 673 .--S. Leo Magnus, LIV, 308 .--S. Anselmus, CLVIII, 602 .--S. Bruno Astens., CLXV, 789 .--Hildebertus, CLXXI, 432 , 440 .--Godefridus, CLXXIV, 191 .--(Vide praeterea in festum Transfigurationis Domini.)
 Feria II in hebdom. 2 Quadragesimae. --S. Augustinus, XXXV, 1675 , 1681 , 1686 .--S. Bruno Astens., CLXV, 519 .
@@ -101,7 +100,7 @@ Feria V ejusdem hebdom. --(Vide in Dominica XV post Pentecosten.)
 Feria VI ejusdem hebdom. --S. Zeno, XI, 370 .--S. Augustinus, XXXV,, 1746 ; XXXIX, 1927 , 1929 .--S. Petrus Chrysol., LII, 375 , 379 .--S. Gregorius M., LXXVI, 231.--S. Bruno Astens., CLXV, 540 .--B. Hildebertus, CLXXI, 467 .--Hugo a S. Victore, CLXXV, 812 .
 
 
-[0064] {#pl.221.0064}
+[64] {#pl.221.64}
 Sabbato ante Dominicam Passionis. --S. Ambrosius, XIV, 202 ; XVI, 1042 .--S. Augustinus, XXXV, 1652 , 1657 , 1662 , 1670 .--S. Bruno Astens., CLXV, 515 .
 Dominica in Passione. --S. Augustinus, XXXV, 1700 , 1706 .--S. Petrus Chrysol., LII, 557 .--S. Gregorius M., LXXVI, 1150 .--S. Bruno Astens., CLXV, 802 .--Godefridus abb., CLXXIV, 244 , 252 .--Petrus Cellens., CCII, 725 , 728 , 731 , 734 .--Innocentius III, CCXVII, 394 .
 Feria II hebdomadae Passionis. --S. Ambrosius, XVI, 740 .--S. Augustinus, XXXV, 1636 , 1642 .--S. Bruno Astens., CLXV, 510 .
@@ -123,7 +122,7 @@ Feria II post Pascha. --S. Ambrosius, XV, 1843 .--S. Augustinus, XXXVIII, 1103 ,
 Feria III, post Pascha. --S. Ambrosius, XV, 1845 .--S. Augustinus, XXXVIII, 657 , 1122 .--S. Petrus-Chrysol., LII, 427 .--Ven. Beda. XCII, 628 .--S. Bruno Astens, CLXV, 448 .--Godefridus abb., CLXXIV, 811 .
 
 
-[0065] {#pl.221.0065}
+[65] {#pl.221.65}
 Feria IV post Pascha. --S. Augustinus, XXXV, 1959 , 1965 ; XXXVIII, 1158 , 1167 , 1271 .--S. Petrus Chrysol., LII, 420 .--S. Gregorius M., LXXVI, 1184 .--S. Bruno Astens., CLXV, 597.
 Feria V post Pascha. --S. Ambrosius, XV, 1800 .--S. Augustinus, XXXV, 1955 ; XXXVIII, 1143 , 1147 , 1151 .--S. Maximus Taurin., LVII, 359 .--S. Gregorius M., LXXVI, 1189 .--S. Bruno Astens., CLXV, 597.
 Feria VI post Pascha. --S. Hieronymus, XXVI, 217 .--Ven. Beda, XCIV, 144 .--S. Bruno Astens., CLXV, 808 .
@@ -142,7 +141,7 @@ Dominica I post Pentecosten. --S. Ambrosius, XV, 1656 .--S. Augustinus, XXXVIII,
 In festo Corporis Christi. --Tertullianus, I, 669.--S. Cyprianus, LV, 465 , 531 .--S. Hilarius Pictav., X, 245 .--S. Pacianus, XIII, 1084 .--S. Ambrosius, XV, 1313 , 1462 , 1708 ; XVI, 403 , 405 , 445 , 447 .--S. Gaudentius, XX, 852 .--S. Chromatius, XX, 871 .--S. Hieronymus, XXII, 986 .--S. Augustinus, XXXV, 1613 , 1615 ; XXXVI, 302 ; XXXVIII, 729 , 734 .--Cassianus, XLIX, 1222 .--S. Petrus Chrysol., LII, 390 , 393 .--S. Paulinus LXI, 390 .--S. Isidorus Hispal., LXXXIII, 756 , 1225 .--Amalarius Fortunatus, CV, 1032 .--Aymo, CXVIII, 348 , 815.--S. Fulbertus, CXLI, 192 , 334 .--Hildebertus Turon., CLXXI, 601 .--Hugo de S. Victore, CLXXVII, 450 .
 
 
-[0066] {#pl.221.0066}
+[66] {#pl.221.66}
 Domina II post Pentecosten. --S. Ambrosius, XV, 1752 .--S. Augustinus, XXXVIII, 643 .--S. Gregorius M., LXXVI, 1266 .--Haymo, CXVIII, 184 , 601 .--S. Anselmus, CLVIII, 651 .--S. Bruno Astens., CLXV, 373 .
 Dominica III post Pentecosten. --S. Ambrosius, XV, 1755 .--S. Petrus Chrysol., LII, 639 , 641 .--S. Gregorius M., LXXVI, 1246 .--Haymo, CXVIII, 609 .--S. Bruno Astens., CLXV, 412 .
 Dominica IV post Pentecosten. --S. Ambrosius, XV, 1633 ; XVI, 297 ; XVII, 675 .--Ven. Beda, XCII, 381 .--Haymo, CXVIII, 624 .--S. Bruno Astens., CLXV, 368.
@@ -163,7 +162,7 @@ Feria IV Quatuor Temporum Septembris. --S. Hieronymus, XXVI, 124 .--S. Augustinu
 Feria VI Quatuor Temporum Septembris. --S. Ambrosius, XV, 1671 ; XVI, 1110 .--S. Augustinus, XXXVIII, 595 ; XXXIX, 2221 .--S. Petrus Chrysol. LII, 460 , 464 , 467 .--S. Gregorius M., LXXVI, 1239 ,--Petrus Damian., CXLIV, 660 .--S. Bruno Astens., CLXV, 379 .--Hildebertus Turon., CLXXI, 671 .--Godefridus abb., CLXXIV, 933 .--S. Petrus Cellens., CCII, 822 , 825 , 830 , 834 .
 
 
-[0067] {#pl.221.0067}
+[67] {#pl.221.67}
 Sabbato Quatuor Temporum Septembris. --S. Ambrosius, XV, 1741 .--S. Augustinus, XXXVIII, 638 .--S. Petrus Chrysol., LII, 492 , 495 .--S. Paulinus Nolan., LXI, 363 , 391 .--S. Gregorius M., LXXVI, 1228 .--Ven. Beda, XCII, 503 .--S. Bruno Astens., CLXV, 401 .
 Dominica XVIII post Pentecosten. --S. Hilarius Pictav., IX, 959 .--S. Ambrosius, XIV, 1072 ; XV, 1638 .--S. Hieronymus, XXVI, 54 .--S. Petrus Chrysol., LII, 339 .--Haymo, CXVIII, 711 .--S. Bruno Astens., CLXV, 148 .
 Dominica XIX post Pentecosten. --S. Hilarius Pictav., IX, 1042 .--S. Ambrosius, XVI, 471 .--S. Hieronymus, XXVI, 159 .--S. Gregorius Magnus, LXXVI, 1282 .--S. Bruno Astens., CLXV, 250 .
@@ -185,7 +184,7 @@ In festo S. Benedicti abbatis. --S. Petrus Damian., LII, 588 , 591 .--S. Petrus 
 In festo Annuntiationis B. V. Mariae. --S. Ambrosius, XV, 1551 .--S. Augustinus, XXXIX, 2104 .--S. Petrus Chrysol., LII, 575 , 577 , 579 , 582 , 585 , 588 , 591 .--Ven. Beda, XCII, 315 .--Fulbertus, C XLI, 326 .--S. Petrus Damian., CXLIV, 557 .--Ivo Carnot., CLXII, 583 .--S. Bruno Astens, CLXV, 1021 , 1028 .--S. Hildebertus, CLXXI, 605 .--S. Bernardus, CLXXXIII, 55 , 61 , 71 , 78 , 383 .--Guerricus abb., CXXXV, 115 , 120 , 124 .--Amedaeus, CLXXXVIII, 1313.--Petrus Cellens., CCII, 705 , 708 , 711 , 715 .--Innocentius III, CCXVII, 521 .
 
 
-[0068] {#pl.221.0068}
+[68] {#pl.221.68}
 In festo S. Marci evangelistae. --S. Ambrosius, XV, 1710 .--S. Augustinus, XXXVIII, 641 .--S. Gregorius M., LXXVI, 1139 .--Ven. Beda, XCII, 461 .--S. Petrus Damian., CXLIV, 572 .--S. Bruno Astens., CLXV, 383 .
 In festo Inventionis S. Crucis. --S. Ambrosius, XVI, 1400 .--S. Augustinus, XXXV, 1474 , 1484 .--S. Paulinus Nolan., LXI, 525.--Ven. Beda, XCIV, 494 .--S. Petrus Damian., CXLIV, 601 ; CXLV, 1022 .--Belethus, CCII, 131 .
 In festo S. Joannis Baptistae. --S. Ambrosius, XV, 1562 ; XVII, 706 , 708 , 709 .--S. Augustinus, XXXVIII, 1301 , 1312 , 1319 ; XXXIX, 2110 , 2113 , 2117 ; XLVI, 846 .--S. Petrus Chrysol., LII, 441 , 444 , 446 , 450 , 452 , 455 , 458 .--S. Maximus Taurin., LVII, 384 , 387 , 389 .--Ven. Beda, XCII, 308 ; XCIV, 202 , 210 .--Haymo, CXVIII, 755 .--S. Petrus Damian., CXLIV, 627 , 637 , 640 .--S. Bruno Astens., CLXV, 821 .--Hildebertus, CLXXI, 656 .--S. Bernardus, CLXXXIII, 397.--Guerricus abb., CLXXXV, 163 , 167 , 169 , 173 .--Petrus Cellens., CCII, 809 , 815 .--Innocentius III, CCXVIII, 529 , 533 , 539 , 541 , 543 .
@@ -199,7 +198,7 @@ In Decollatione S. Joannis Baptistae. --S. Ambrosius, XVI, 227 .--S. Augustinus,
 In Nativitate B. M. Virginis. --S. Ambrosius, XV, 1589 .--S. Hieronymus, XXVI, 21 .--S. Augustinus, XXXIV, 1071 .--S. Maximus Taurin., LVII, 865 --S. Hildephonsus, XCIV, 277 .--Fulbertus Carnot., CXLI, 320 , 324 , 325 .--S. Petrus Damian., CXLIV, 736 ; CXLV, 1019 , 1037 .--Godefridus Vindoc., CLVII, 266 .--S. Bruno Astens., CLXV, 1022 .--Godefridus abb., CLXXIV, 1003 , 1006 , 1010 , 1012 , 1028 .--S. Bernardus, CLXXXIII, 437 .--Guerricus abb., CLXXXV, 199 , 203 .--Innocentius III, CCXVII, 497 , 585 .
 
 
-[0069] {#pl.221.0069}
+[69] {#pl.221.69}
 In festo Exaltationis S. Crucis. --S. Augustinus, XXXVIII, 876 , 903 .--S. Petrus Damian., CXLIV, 761 . Hildebertus, CLXXI, 683 , 685 .--Godefridus abb., CLXXIV, 1030 .--Belethus, CCII, 152 .--Alanus de Insulis, CCX, 223 .
 In festo S. Matthaei apost. et evangelistae. --S. Hieronymus, XXVI, 55 .--S. Petrus Chrysol., LII, 278 , 284 .--Ven. Beda, XCII, 46 .--S. Petrus Damian., CXLIV, 777 , 783 , 788 .--S. Bruno Astens., CLXV, 150 .--Godefridus abb., CLXXIV, 1030 .
 In festo S. Michaelis archangeli. --S. Hilarius Pictav., IX, 1018 .--S. Ambrosius, XV, 1782 .--S. Hieronymus, XXVI, 131 .--S. Gregorius M., LXXVI, 1246 .--Haymo, CXVIII, 770 .--S. Petrus Damian., CXLIV, 794 .--S. Bruno Astens., CLXV, 223 , 1075 .--Hildebertus, CLXXI, 1106 .--S Bernardus, CLXXXIII, 447 , 451 .
@@ -212,7 +211,7 @@ In festo S. Martini. --Sulpitius Severus, XX, 175 , 178 , 181 .--S. Petrus Damia
 COMMUNE SANCTORUM
 
 
-[0070] {#pl.221.0070}
+[70] {#pl.221.70}
 In Communi SS Apostolorum. S. Augustinus, XXXV, 1844 -- 1850 ; XXXIX, 2156 .--S. Gregorius M., LXXVI, 1205 .--S. Bruno Astens, 842 -845, 1070 .--Petrus Cellens., CCII, 882 .--Innocentius III, CCXVII, 595 , 601 .
 In Communi unius martyris. --S. Hilarius Pictav., IX, 975 , 1011 .--S. Ambrosius, XV, 1423 , 1504 , 1519 , 1733 , 1754 ; XVI, 647 .--S. Hieronymus, XXVI, 67 , 120 .--S. Augustinus, XXXV, 1839 , 1841 ; XXXIX, 2158 .--S. Petrus Chrysol., LII, 552 , 630 .--S. Gregorius M., LXXVI, 1232 , 1274 .--S. Bruno Astens., CLXV, 161 , 215 , 569 , 850 , 851 , 1034 .--S. Bernardus, CLXXXIII, 933 .--Innocentius III, CCXVII, 609 , 613 .
 In Communi plurium martyrum. --S. Cyprianus, IV, 245 , 256 , 288 --S. Hilarius Pictav., IX, 983 , 1053 .--S. Ambrosius, XV, 1648 , 1726 , 1806 ; XVII, 727 , 728 .--S. Hieronymus, XXVI, 75 , 175 .--S. Augustinus, XXXV, 1841 , 1844 ; XXXVIII, 192 , 425 , 433 , 440 , 442 , 611 , 1451 , 1459 , 1463 , 1470 ; XXXIX, 2159 - 2162 .--S. Petrus Chrysol., LII, 648 .--S. Maximus Taurin., LVII, 427 , 430 --S. Gregorius M., LXXVI, 1259 .--Ven. Beda, XCII, 401 , 465 , 484 , 487 .--Haymo, CXVIII, 776 .--S. Bruno Astens., CLXV, 97 , 171 , 269 , 383 , 395 , 397 , 571 , 1043 .--Innocentius III, CCXVII, 617 , 621 , 627 , 633 .

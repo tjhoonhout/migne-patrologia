@@ -1,17 +1,17 @@
 ---
-id: pl.134.6333
-sigla: pl.134.annotations
+id: pl.134.6333.la
+work: pl.134.6333
 title: "Annotations"
-work: "Annotations"
 creator: "Leglay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134–1016A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6333.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Annotations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Leglay  
 **Series**: PL 134  
 **Columns**: 134–1016A  
-
 [134] {#pl.134.134}
 Adnotationes
 D. LEGLAY IN WIBOLDI LUDUM CLERICALEM ADNOTATIONES.

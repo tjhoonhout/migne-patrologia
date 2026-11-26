@@ -1,17 +1,17 @@
 ---
-id: pg.050.771
-sigla: pg.50.on-the-venerable-cross
+id: pg.050.771.grc
+work: pg.050.771
 title: "On the Venerable Cross"
-work: "On the Venerable Cross"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 50"
+authority-type: father
+edition: "PG 50"
 columns: "815–819"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/771.xml)"
 status: current
-anchors: "sigla.reference — {#pg.50.colN}"
+anchors: "migne-column — {#pg.50.colN}"
 ---
 
 # On the Venerable Cross
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.50.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 50  
 **Columns**: 815–819  
-
 [815] {#pg.50.815}
 
 ### ΕΙΣ ΤΟΝ ΤΙΜΙΟΝ καὶ ζωοποιὸν σταυρὸν, καὶ περὶ τῆς τῶν πρώτων ἀνθρώπων παραβάσεως.

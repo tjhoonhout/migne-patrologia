@@ -1,17 +1,17 @@
 ---
-id: pl.114.8803
-sigla: pl.114.hymn-for-the-nativity-of-the-lord
+id: pl.114.8803.la
+work: pl.114.8803
 title: "Hymn for the Nativity of the Lord"
-work: "Hymn for the Nativity of the Lord"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8803.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Hymn for the Nativity of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Hymnus de natali Domini
 HYMNUS DE NATALI DOMINI.

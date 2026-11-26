@@ -1,17 +1,17 @@
 ---
-id: pl.100.254
-sigla: pl.100.on-the-three-epistles-of-paul
+id: pl.100.254.la
+work: pl.100.254
 title: "On the Three Epistles of Paul"
-work: "On the Three Epistles of Paul"
 creator: "Alcuin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 100"
+authority-type: father
+edition: "PL 100"
 columns: "100"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/254.xml)"
 status: current
-anchors: "sigla.reference — {#pl.100.colN}"
+anchors: "migne-column — {#pl.100.colN}"
 ---
 
 # On the Three Epistles of Paul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.100.colN}"
 **Author**: Alcuin  
 **Series**: PL 100  
 **Columns**: 100  
-
 [100] {#pl.100.100}
 Super III epistolas Pauli
 649 OPUSCULUM SEPTIMUM. TRACTATUS ALBINI MAGISTRI SUPER TRES S. PAULI AD TITUM, AD PHILEMONEM ET AD HEBRAEOS EPISTOLAS.
@@ -54,8 +53,6 @@ EXPLANATIO IN EPISTOLAM PAULI AD TITUM.
 
 ### PRAEFATIO
 
-### PREFACE
-
 
 [1009B] {#pl.100.1009b}
 Hanc epistolam scribit Apostolus a Nicopolis civitate, quae sita est in Hactiaco [Actiaco] littore, ad Titum discipulum suum et in Christo filium, quem Cretae insulae reliquerat ad ecclesias instruendas. Noluit enim sua absentia Cretenses in antiquo errore permanere, a quibus primum idololatriae semina pullularunt. Et dum Titum rogavit propter praedicationis necessitatem ad se venire, praecipit ibi venire Artheman aut Tichicum, quorum doctrina et solatio foverentur Cretenses.
@@ -64,8 +61,6 @@ Hanc epistolam scribit Apostolus a Nicopolis civitate, quae sita est in Hactiaco
 [1009C] {#pl.100.1009c}
 
 ### CAPUT PRIMUM.
-
-### CHAPTER ONE.
 VERS. 1.-- Paulus servus Dei, apostolus autem Christi Jesu. 1 In Epistola ad Romanos ita exorsus est: Paulus servus Jesu Christi, vocatus apostolus: in hac autem servum se Dei dicit; apostolum vero Christi Jesu. Si enim Pater et Filius unum sunt, et qui crediderit in Filium, credit in Patrem, servitus quoque indifferenter apostoli Pauli [et omnium sanctorum] ad Patrem est referenda, vel ad Filium, [quia unus Deus est Pater et Filius, et una servitute colendus est. Haec autem servitus charitatis est, non legis litterae quae occidit, sed spiritus qui vivificat.] Servus Dei ille est, qui non est servus peccati; quia omnis qui facit peccatum, servus est peccati (Joan. VIII, 34) .
 
 
@@ -518,5 +513,5 @@ De Epistola ad Titum. Cur Apostolus cujusdam gentilis poetae comprobaret testimo
 Quarta vero interrogatio fuit de Epistola ad Hebraeos, ubi dicit Apostolus: Impossibile est enim eos, qui semel sunt illuminati, gustaverunt etiam donum coeleste, et participes sunt facti Spiritus sancti, gustaverunt nihilominus bonum Dei verbum, virtutesque saeculi venturi, et prolapsi sunt, renovari rursus ad poenitentiam, rursum crucifigentes sibimetipsis Filium Dei et ostentum [Leg., ostentui] habentes (Hebr. VI, 4, 5) . Totus hic locus, et anteriora ejus et posteriora, magnis obscuritatibus obvolutus est; tamen ut aliqua dicamus de hujus tantummodo sententiae expositione; et ut brevi sermone ejus aperiam profunditatem, putatur Apostolum hoc dixisse de sacrificiis Judaeorum; vel de baptismo Christianorum, quod impossibile sit (impossibile enim fieri non potest) eos, qui semel illuminati sunt per fidem, gustaverunt enim donum coeleste, id est, per baptismum remissionem peccatorum; et participes sunt facti Spiritus sancti, acceperunt quidem per manus impositionem Spiritum sanctum; gustaverunt nihilominus bonum doctrinae, verbum salutare, virtutesque saeculi venturi, scilicet spem futurae gloriae, quae sanctis promittitur; et prolapsi sunt in aliquo peccato infidelitatis, hos tales impossibile est per sacrificia Judaica mundare, vel [per] baptismum renovari iterum ad poenitentiam; quia sicut semel Christus mortuus est pro salute omnium, ita semel unusquisque baptizari debet in salutem. Ideo renovari dixit, quia homo in baptismo novus efficitur. Si enim sciremus nos semper per baptismum posse mundari, quando cessaremus peccare? Sic enim impossibile est secundo crucifigi Christum (hoc enim est ostentui habere). Quid est nostrum baptisma, nisi crucifixio Christi? Sicut enim Christus in cruce mortuus est, ita et nos in baptismate morimur peccatis; et sicut tres dies in sepulcro fuit, ita nos ter mergimur, dicente Apostolo, consepulti enim sumus cum Christo per baptisma (Rom. VI, 4) ; et sicut resurgente eo mors ultra illi non dominabitur, ita et nobis post resurrectionem baptismi peccata dominare non debent, sicut idem Apostolus praecipit: Fratres, si consurrexistis cum Christo, quae sursum sunt sapite, non quae super terram; mortui enim estis, et vita vestra abscondita est cum Christo in Deo, cum autem Christus apparuerit vita vestra, tunc et vos apparebitis cum ipso in gloria (Coloss. III, 1, 4) .
 
 
-[100] {#pl.100.100}
+[100] {#pl.100.100.2}
 Ex S. Hieronymi Commentario in Epist. ad Titum. Opinionem de angelorum creatione ante hujus mundi visibilis conditionem, an sanctus Hieronymus ex propria, an aliorum veterum mente referat, dubitare licet. Vide ejusdem epist. 18 ad Damasum num. 7. Oppositum dogma longe plurium Ecclesiae Patrum auctoritate suffultum invaluit; nimirum angelos cum terra ac luce prima die mundi conditos fuisse.[EDIT. VERON.] Hic omissum in ms. videtur initium Epistolae, quod supplendum ex Hier. ibi: scribit autem Apostolus Tito charissimo filio. Hier addit: « et edocuerat eos non vernaculum Jovem, sed in Deum Patrem et in Christum credere. » De hac sancti Hieronymi sententia, de episcoporum supra presbyteros dignitate, vid. epist. ejusdem 146 ad Evangelum, et editoris Veronensis annotationem. Haec verba quae in ms. desunt, addimus ex conjectura ob integritatem sensus. Ex Hieronymo in hanc Epistolam. Quae passim in hoc opusculo his signis typographicis « » includuntur, desumpta sunt ex homiliis S. Joan. Chrysost. in Epistolam ad Hebraeos, Operum tom. XII. Haec vox abundat in manuscripto. Deficiunt aliqua in manuscripto. Hic quaedam deficiunt in manuscripto. Vide S. Hier. in hunc locum.

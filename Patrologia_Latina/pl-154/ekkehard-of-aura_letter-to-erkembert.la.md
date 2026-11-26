@@ -1,17 +1,17 @@
 ---
-id: pl.154.4500
-sigla: pl.154.letter-to-erkembert
+id: pl.154.4500.la
+work: pl.154.4500
 title: "Letter to Erkembert"
-work: "Letter to Erkembert"
 creator: "Ekkehard of Aura"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4500.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # Letter to Erkembert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Ekkehard of Aura  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Epistola ad Erkembertum
 EKKEHARDI EPISTOLA AD ERKEMBERTUM.

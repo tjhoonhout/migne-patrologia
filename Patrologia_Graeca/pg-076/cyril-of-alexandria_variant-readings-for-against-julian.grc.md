@@ -1,17 +1,17 @@
 ---
-id: pg.076.1756
-sigla: pg.76.variant-readings-for-against-julian
+id: pg.076.1756.grc
+work: pg.076.1756
 title: "Variant Readings for Against Julian"
-work: "Variant Readings for Against Julian"
 creator: "Cyril of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 76"
+authority-type: father
+edition: "PG 76"
 columns: "1453–1479"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1756.xml)"
 status: current
-anchors: "sigla.reference — {#pg.76.colN}"
+anchors: "migne-column — {#pg.76.colN}"
 ---
 
 # Variant Readings for Against Julian
@@ -19,9 +19,8 @@ anchors: "sigla.reference — {#pg.76.colN}"
 **Author**: Cyril of Alexandria  
 **Series**: PG 76  
 **Columns**: 1453–1479  
-
 [1453] {#pg.76.1453}
-προσονομάζει δεξιὰν καὶ βραχίονα τὸν Υἱὸν, ὡς τὸ,  « Ἔσωσεν αὐτὸν ἡ δεξιὰ αὐτοῦ, καὶ ὁ βραχίων ὁ ἅγιος αὐτοῦ. » Ὥσπερ οὖν ὁ βραχίων ὁμοούσιός ἐστιν οὗ ἐστι βραχίων, οὕτως ὁ δάκτυλος οὗ ἐστι δάκτυλος. Ὁμοούσιον ἄρα τῷ Πατρὶ καὶ τῷ Υἱῷ τὸ Πνεῦμα τὸ ἅγιον.
+προσονομάζει δεξιὰν καὶ βραχίονα τὸν Υἱὸν, ὡς τὸ, « Ἔσωσεν αὐτὸν ἡ δεξιὰ αὐτοῦ, καὶ ὁ βραχίων ὁ ἅγιος αὐτοῦ. » Ὥσπερ οὖν ὁ βραχίων ὁμοούσιός ἐστιν οὗ ἐστι βραχίων, οὕτως ὁ δάκτυλος οὗ ἐστι δάκτυλος. Ὁμοούσιον ἄρα τῷ Πατρὶ καὶ τῷ Υἱῷ τὸ Πνεῦμα τὸ ἅγιον.
 
 ### 1. Cyrilli referentis sententiam Julii Romæ episcopi.
 

@@ -1,17 +1,17 @@
 ---
-id: pl.139.3399
-sigla: pl.139.charter
+id: pl.139.3399.la
+work: pl.139.3399
 title: "Charter"
-work: "Charter"
 creator: "Bruno of Langres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1540B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3399.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Charter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Bruno of Langres  
 **Series**: PL 139  
 **Columns**: 139–1540B  
-
 [139] {#pl.139.139}
 Charta
 BRUNONIS LINGONENSIS CHARTA Nonnulla Besuensi coenobio conferentis. ( Gall. Christ., IV, Append., p. 138.)

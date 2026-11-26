@@ -1,17 +1,17 @@
 ---
-id: pl.005.6503
-sigla: pl.5.historical-notice-with-fragment
+id: pl.005.6503.la
+work: pl.005.6503
 title: "Historical notice with fragment"
-work: "Historical notice with fragment"
 creator: "Gottfried Lumper"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6503.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Historical notice with fragment
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Gottfried Lumper  
 **Series**: PL 5  
 **Columns**: 5  
-
 [5] {#pl.5.5}
 Notitia historica cum fragmento
 DE MAGNETE PRESBYTERO NOTITIA HISTORICA, CUM FRAGMENTO,EX D. LUMPER DESUMPTA.
@@ -28,61 +27,61 @@ DE MAGNETE PRESBYTERO NOTITIA HISTORICA, CUM FRAGMENTO,EX D. LUMPER DESUMPTA.
 ARTICULUS PRIMUS. Ejus Vitae Synopsis.
 
 
-[0343D] {#pl.5.0343d}
+[343D] {#pl.5.343d}
 Magnes qui et Macarius Magnes, quo tempore claruit. Presbyter Hierosolymitanus fuisse traditur. An etiam Episcopus? --Magnes, sive Magnetes, vel potius Macarius Magnes, desinente saeculo tertio floruisse existimatur. Ita quidem prae caeteris doctissimus Tillemontius, qui de isto Ecclesiae scriptore, obscuri nominis licet, ipsiusque litterarum monumentis satis diligenter edisserit 1 . Guilielmus autem Caveus non solum auctoris aetatem antehac incompertam, sed quo etiam charactere fuerit insignitus, expiscari sibi demum licuisse profitetur. Sic enim ille 2 : Germanus patriarcha constantinopolitanus in Dogmatico ad Anthimum ms. apud cl. Galeum, ubi de synodo antiochena adversus Samosatenum agit, haec habet. Intererant, inquit, Concilio Antiocheno contra Paulum Samosatenum Gregorius Thaumaturgus, Leo Tarsensis (legendum judice Caveo Ε λενος pro Λεων, levi mutatione, is enim erat hoc tempore tarsensis episcopus, uti diserte habent Eusebius, Syncellus et Nicephorus) Maximus Bostrensis, καὶ Ἱεροσολύμων Μάγνης τις ἱερεὺς καὶ τῆς ἡμετέρας Καππαδοκίας Φιρμιλιανὸς ὁ Θαμάσιος, Theotecnus, Photinus, Marcellus, etc. Claruit igitur anno 265, quo habita est adversus Paulum Antiochiae synodus; saltem anno uno alterove sequenti. Episcopos enim hac occasione κατὰ καιρὸν διαφόρως καὶ πολλάκις in unum coiisse refert Eusebius lib. VII, cap. 28, quod, vel de diversis synodis vel de diversis ejusdem synodi sessionibus intelligendum est. Quidquid sit, vix de alia synodo, quam quae anno 265, habita est, intelligi potest Germanus, cum hoc circiter anno Gregorius Thaumaturgus obiisse dicitur. Cum igitur sacerdos fuerit hierosolymitanus Magnes noster, Hymenaeum episcopum suum eo comitatus est. Plures enim presbyteri et diaconi huicconcilio interfuerunt. Hucusque Caveus.
 
 
-[0345C] {#pl.5.0345c}
+[345C] {#pl.5.345c}
 De ipsius Magnetis litterarum monumentis. --Verum ad presbyteralem Magnetis dignitatem quod attinet, observandum cum Tillemontio, ejus nomen Episcopi titulo fuisse praenotatum (ἱεράρχης) in operis exemplari ab eo litteris consignati, quod sub initium saeculi noni fuit detectum ab orthodoxis, qui cum Iconomachis decertabant. Narrat Photius 3 , uti advertit Lequienius 4 inter Praesules, qui adversus Chrysostomum in Synodo ad Quercum Chalcedonis suburbium convenere, adstitisse quoque Macarium Magnesiae, sive Magnetum Episcopum, delatorem Heraclidae, quem ipsemet Chrysostomus Ephesi Episcopum creaverat. Hinc fortasse sive fraude, sive ignorantia, Episcopi titulum addiderit librarius, Magnetis vetustioris opus exscribens.
 
 
-[0345D] {#pl.5.0345d}
+[345D] {#pl.5.345d}
 Libri V Responsionum adversus Theosthenem Damasceni aevo notissimi. --Utut est, scripsit Macarius Magnes libros V Ἀποκριτικῶν, seu responsionum adversus Theosthenem ethnicum, Evangelium calumniantem. Atque hos quidem libros Damasceni aevo fuisse notissimos, annotavit modo laudatus Lequienius 5 . Complura vero eorumdem Apocriticorumἀποσπασμάτια extare noscuntur in Nicephori patriarchae constantinopolitani libris Antirrheticis adversus Iconomachos; quae ineunte hoc saeculo vir clarus Anselmus Bandurius monachus et abbas benedictinus ex regiis codicibus descripta, fere a se in lucem emittenda viris eruditis receperat 6 : additis praeterea nonnullis fragmentis commentarii ejusdem Macarii Magnetis in Genesim, ex ms. codice ottoboniano desumptis.
 
 
-[0346A] {#pl.5.0346a}
+[346A] {#pl.5.346a}
 Jamque antea integrum librum excerptorum ex scriptoris nostri apocriticis detexerat eruditissimus Joannes Bovinius in Nicephori Antirrheticis inscriptum: de Testimoniis Macarii Magnetis, uti ipsemet testatur 7 .
 Dum vero ab his duumviris evulganda ejusmodi pretiosa scriptoris vetustissimi monumenta solliciti exspectabamus, spem fecit deinceps Magnus Crusius 8 nos ab se tandem eadem excerpta propediem fuisse accepturos, quae nimirum cum eo communicarit ispemet Bovinius. Petita sunt ea, inquit, ex libro IV Apocriticorum, ubi auctor ad veritatem religionis christianae stabiliendam imprimis agit contra graecum quemdam philosophum; speciatimque de monarchia divina, ejusdemque majestate contra idololatriam gentilium disputat. Subditque: Accedent huic operi etiam fragmenta commentarii ejusdem Macarii Magnetis in Genesim; in quibus de Adami creatione, de benedictione diei septimae, de plantatione horti Eden, de impositione nominum singulis bestiarum generibus ab Adamo facta, de adjutorio feminae ab ipso Deo instituto, de seductione serpentis, et lapsu primorum parentum, et denique de tunicis pelliceis a Deo fabrefactis disseritur. Hucusque cl. Crusius. Utinam vero vel integrum Macarii Magnetis Apocriticorum opus, vel saltem illius excerpta, Graecis latinisque litteris aliquando prodeant.
 
 
-[0346C] {#pl.5.0346c}
+[346C] {#pl.5.346c}
 Fragmentum Magnetis de Eucharistia olim a Turriano editum a Gallandio iterum evulgatum. --Atque integrum sane illud opus prae manibus habuisse perhibetur Franciscus Turrianus: ex eo siquidem multa passim delibavit, quibus adversus novatores summa fidei capita propugnaret. Imprimis autem eo usus est vir doctus in tractatu de sanctissima Eucharistia; quem vulgavit adversus Andream Volanum Polonum, Calvini discipulum; ubi luculentissimum Magnetis testimonium profert de reali praesentia corporis et sanguinis Christi in sacramento eucharistico Altaris, ex ejus libro III Apocriticorum desumptum.
 
 
-[0346D] {#pl.5.0346d}
+[346D] {#pl.5.346d}
 Quem quidem locum ex prima illius tractatus editione florentina anno 1575 descriptum excudendum curavit indefessus Andreas Gallandius in Bibliothecae Veterum Patrum tomo III, a pag. 541-542, et recte quidem; nam editio parisiensis anni 1577, unde illum hausit, ediditque Fabricius 9 , minus emendata esse comperitur. Subjecit insuper novus editor Gallandius graeca quaedam ab Allatio exhibita in exercitationibus adversus Creyghtonum: 10 eaque insuper addidit, quae protulit Zacharias Cretensis in responsionibus ad Guisium cardinalem Lotharingicum 11 haud ita pridem a Joanne Lamio evulgatis 12 . Tandem alia etiam quaedam loca a laudato Turriano ex eodem Magnete relata in libris pro Epistolis Pontificum, quae Gallandius serius detexit, in prolegomenis, cap. XIII, pag. 34, in medium proferre operae pretium esse duxit, ne quid ex pervetusti ecclesiastici scriptoris fragmentis evulgatis, suae Patrum antiquorum collectioni deesse videatur, donec alicunde prodeant Nicephori CP. libri Antirrhetici adversus Iconomachos, ex quibus ad Ecclesiae praesidium atque ornamentum multo plura nostri Magnetis excerpta prostabunt.--Sunt autem sequentia loca: Magnetes, inquit Turrinianus 13 auctor antiquissimus, lib. III Apologetico contra Theosthenem: « Alia enim, inquit, mactabantur spiritibus aeris, alia terrenis, alia subterraneis. Spiritibus aeris immolabantur volucres: ἐπιχθονίοις, id est, terrenis, quadrupedes nigri, quia sit terra natura nigra: ὑποχθονίοις, id est, subterraneis, item quadrupedes nigri in scrobibus, sive foveis. » Hactenus Magnetes.
 
 
-[0347B] {#pl.5.0347b}
+[347B] {#pl.5.347b}
 Et infra 14 : « Magnetes, vetustissimus scriptor ecclesiasticus, lib. II et V, quos contra Theosthenem gentilem, discrepantiam evangelistarum et alia nobis falso in Evangelio objicientem, scripsit, ait: Pro eo quod unus evangelistarum dixit 15 , calamo spongiam circumponentes, dixisse alium 16 , propter similitudinem arbusti hyssopo circumponentes, cum dicendum, inquit, esset calamo. « Item, quod unus Evangelista dixit 17 , vinum, rursum dictum esse 18 acetum in cruce (ex eodem enim vase posito hauserunt, cum perventum est ad Calvariam, et in cruce) praesertim, » inquit, « cum legem historiae Evangelistae servarent; nihilque ultra scriberent, quam quod tunc dicebatur in illo tumultu ac furore. Sic enim existimarunt, ut historia omni suspicione careret, εἰ μὴ περιεργότερον ἀλλ ἄπλαστον εὑρεθείη τῆς ἱστορίας τὸ γράμμα: » Id est, « si littera historiae non curiosa, sed simplex reperiretur. »
 
 
-[0347C] {#pl.5.0347c}
+[347C] {#pl.5.347c}
 Atque alibi 19 : « Idem Magnetes, quem supra memini, in libro IV Apologiarum contra Theosthenem, Evangeliorum calumniatorem, reddit rationem, cur se hoc loco Paulus alioqui viventem mortuis annumeraverit: Οὕτω γὰρ ἄν τις Φιλαίτερος καὶ τῶν ὁμοστοίχων ἀγαπῶν τὴν συγγένειαν δοκεῖ. Quia sic » inquit « fit, ut videatur aliquis amicos quibus se annumerat, eosque qui sui ordinis sunt, diligere. » Haec ex Magnete Turrianus, iis addenda, inquit Gallandius, quae infra suo loco retulimus.
 
 ### ARTICULUS II. Magnetis Fragmentum ex libro III Apologiae evangeliorum adversus Theostenem ethnicum apud Franc. Turrianum Tract. de sanctissima Eucharistia contra Volanum Polonum, pag. 93, edit. Florentinae, 1575.
 
 
-[0348A] {#pl.5.0348a}
+[348A] {#pl.5.348a}
 ARTICULUS II. Magnetis Fragmentum ex libro III Apologiae evangeliorum adversus Theostenem ethnicum apud Franc. Turrianum Tract. de sanctissima Eucharistia contra Volanum Polonum, pag. 93, edit. Florentinae, 1575.
 I. « Quod vero 20 non sit hoc ξένον, καὶ φρικῶδες, id est, inauditum et horrendum, considerare licet puerum infantem, quomodo nisi manducet carnem et sanguinem matris, non vivit: natura enim sanguinis est secundum veritatem lac. Ut autem clarius dicam, naturale aliquid narrabo, ne hoc fabulam putes. Ex terra nati sumus secundum corpus, et quodam modo carne ejus et sanguine alimur, id est, frumento et vino. Audi nunc attente. Principio creavit Filius Dei erram: ex terra hominem formavit: ex homine carnem sumpsit ipse. Si igitur 21 de corpore praedicatur terra ratione originis antiquae; erat autem terra ratione creationis propria Christi creatura; et ex hac panis et vinum exstiterunt; ex ipsa rursus corpus hominis; hoc autem corpus Christus induit: merito cum accepisset panem et vinum, dixit: Hoc est Corpus meum (Matth., XXVI, 26; I Cor., XI, 34) .
 
 
-[0348B] {#pl.5.0348b}
+[348B] {#pl.5.348b}
 II. Deinde subjungit. « Οὐ γὰρ τύπος σώματος οὐ δὲ τύπος αἵματος, ὥς τινες ἐῤῥαψώδησαν πεπηρωμένοι, ἀλλὰ κατ ἀλήθειαν αἷμα καὶ σῶμα Χριστοῦ. 22 Id est: Non enim figura est corporis aut sanguinis, ut quidam stupida mente nugati sunt, sed potius vere corpus et sanguis Christi. » Pergit adhuc philosophari: « Quandoquidem vero, » inquit, corpus ex terra existit, ex terra autem panis et vinum; quomodo non est alius ausus dicere: Caro mea vere est cibus, sanguis meus vere est potus (Joan., VI, 56) ? Nempe, quia nullus est creator terrae, nisi hic: nullius est creatura, nisi Filii Dei. Idcirco dixit: Hoc est corpus meum: mea enim, et non alterius, est creatura terrae. Omnes enim post terram geniti sunt, corpus a me accipientes; ego vero ante terram, a nullo hanc accipiens: ex hac corpus, id est, ex mea creatura accepi, sumens carnem. Ex meo igitur propono vobis charisma. Ex terra vobis panis ad alendum exstitit: terra vero creatura mea est: ex terra similiter exstitit corpus, et haec mea massa. Ex unione igitur, qua unitus sum, sanctus cum terreno, do panem et vinum, jubens esse corpus meum et sanguinem. »
 
 
-[0349B] {#pl.5.0349b}
+[349B] {#pl.5.349b}
 III. « Etenim si Abraham, aut alius quispiam ex justis ac sanctis dixisset: Caro mea est cibus, et sanguis meus potus, valde mentiri ausus esset, aut si dixisset, hoc est corpus meum, hic est sanguis meus: non enim hoc ipsius, sed alterius esset substantia, neque manducata vitam manducantibus praeberet. Siquidem quod non habet verbum vivens unitum cum corpore, quod fuit terrenum, ad aeternam vitam edentes non adduceret. Christus ergo proprium corpus et sanguinem dedit credentibus, immisso eis vitali pharmaco divinitatis. Deinde subjungit: Ἄρτον γοῦν λέγων τὴν σάρκα καὶ οἶνον τὸ αἷμα, ἐπαίδευσεν ἡμᾶς εὐλόγως ἐκ γῆς εἶναι τὸ σῶμα. Id est: cum igitur eam, quae caro est, vocat panem, et eum, qui sanguis, vocat vinum; docuit nos convenienter rationi, ex terra esse corpus similiter et panem, et unius generis substantiam in corpore et pane.
 
 
-[0349C] {#pl.5.0349c}
+[349C] {#pl.5.349c}
 IV. « Caeterum panis communis ex terrae cultura elaboratus, etsi caro quaedam terrae est, tamen vitam aeternam praebere non promittit, sed breve solatium praebentibus tribuit, cito eo extincto sine divino spiritu. Panis vero in beata Christi terra virtute divinitatis unitae confectus, solo gustu immortalitatem homini affert. Mysticus enim panis cum benedictionem patris habeat inseparabilem, illam dico, quae in corpore et sanguine ejus facta est, unit comedentem corpus Christi, eumque membra Christi efficit. Ut enim charta vim, quam per litteras magistri accepit, discipulo tradit, et per eam cum magistro illum unit: sic corpus quod ille panis mysticus est, et sanguis, qui illud vinum, immortalitatem intemereratae divinitatis participanti tribuunt αὐτόθεν, id est, e suo, sive ex se ipsis; et per eam ad mansionem incorruptibilem creatoris reducunt. Caro enim Salvatoris manducata non corrumpitur 23 nec sanguis hic potatus consumitur: quin potius qui edit, ad incrementum virium venit; qui vero editur, consumi non potest: quia omnis consumptio ratione quadam naturae cognata est. »
 
 
-[0350A] {#pl.5.0350a}
+[350A] {#pl.5.350a}
 Hoc ipsum fragmentum indefessus et doctissimus D. Pater Dominicus Schrammius in tomo VI Analysis operum SS. patrum et scriptorum ecclesiasticorum typis Augustanis 1784, a pag. 418-420, reimprimi curavit, omissis tamen Gallandianis notis ex Allatio, Zacharia Cretensi et Lequienio depromptis. Caeterum optandum esset, ut integrum Macarii Magnetis Apocriticorum opus publici aliquando juris fieret; sperandum quippe esset, ex scriptoris vetustissimi documentis fidei orthodoxae atque disciplinae ecclesiasticae lucem magnam fore adfundendam. Elapso equidem saeculo cl. Albertinus et hoc opus vellicavit, ipsiusque auctoris aetatem et veritatem inficiatus est 24 his verbis: « Verum, inquit, ad populum phaleras. Quis enim veterum, immo etiam recentiorum per novem aut decem saecula Magnetis hujus, vel quoad nomen tantum meminerit? Fictitius prorsus auctor est, aut saltem novus aliquis ac nuperus Graeculus, cujus scriptorum certitudo tota est penes Turrianum exigui judicii virum, fideique valde suspectae. Et audent adversarii absque verecundia ejusmodi quisquilias pro veterum monumentis in medium adducere. Prob Dei atque hominum fidem. » Verum quam temerarium fuerit Albertini hac de re judicium, et perdoctus Caveus observat, et ex hucusque dictis abunde constat 25 .
 
 
-[5] {#pl.5.5}
+[5] {#pl.5.5.2}
 Tillemont., Memoir. seu Hist. des Emper., tom. IV, pag. 308-311, dans la Vie de Constantin le Grand, artic. XCIII, edit. Bruxell., pag. 127 et seqq. Cave, Hist. litterar., ad an. 265, tom. I, p. 136. Phot. Bibl. Cod. LIX. Lequien. Or. Christ. tom. II, pag. 698. Ne verbulum hoc in loco de Magnete occurrit, falsa citatio Gallandii. Sed haec habentur in Nota (5). Tom. I, pag. 271, operum S. Damasceni. Lequien in Not. ad opp. Damasceni, tom. I, pag. 271. Fabric., Bib. Graec., tom. V, pag. 641-683. Bovin., in not. ad Nicephor. Gregoram. p. 794. Crus., Dissert. Epistol., § II, pag. 8-11. Fabric., in Delectu argum., pag. 70-72. Allat., contra Creyght., pag. 563. Zachar. Cretens, Respons., pag. 77. Lamy, ad Nicetae enarrat. in Epist. I ad Corinth., part. I, pag. 72 et seqq. Turrian., Epist. Pontif. et Canonibus Apostol. adv. Centuriat. Magdeburg., Colon., 1573, lib. I, cap. 5, pag. 21. Id., ibid., lib. II, cap. 3, pag. 165. Marc., XV, 36. Joan., XIX, 29. Marc., XV, 23. Matt., XXVII, 48; Luc., XXIII, 36; Joan., XIX, 29. Turrian., loc. cit., lib. II, cap. 13, pag. 211. Quod vero, etc. Praeclaro huic fragmento Turrianus ista praemittit: « Convertam heic e graeco, quae Magnetes ecclesiasticus auctor, et valde vetus, libro tertio Apologiarum adversus Theostenem Evangeliorum calumniatorem scripsit. Dicebat ergo iste idem, quod Capharnaitae illi: Durus est hic sermo; et quis potest audire eum? Respondet Magnetes: Quod vero, etc. » Si igitur de corpore. Ab his verbis usque ad finem Turrianum exscripsit Coccius, suppresso ejus nomine: Thes. Cathol., t. II. p. 607 seq. Οὐ γὰρ . . . . . Χριστοῦ. Repetit hunc ipsum locum Turrianus, ad lib. V, Constit. Clem., c. 13, sub finem: ex eoque, ut videtur, Bulengerus, Diatrib. III, ad Casaub. Exerc., p. 164. Lequienius, item V. C. eadem recitat ex Turriani loc. cit., ad Joan. Damasc. de Fide orthod., lib. IV, p. 271, ubi observat Damasceni aevo notissimos fuisse libros Macarii Magnetis contra Theosthenen ethnicum, neque praeterire licet illustre testimonium Zachariae Cretensis in Responsionibus ad reverendiss. Claudium Guisium cardinalem Lotharingium, quas haud ita pridem edidit vir doctissimus Joannes Lamius ad Nicetae enarrat. in epist. I ad Corinth., parte I, p. 72 et seqq. Sic igitur ille, p. 77:Ὁ δὲ Μάγνης διδάσκαλος ἀρχαῖος ὢν, οὕτως ἐν ἀπολογία τοῦ εὐαγγελίου πρὸς Θεοσθένην φησὶ, Ὅτι ἡ εὐχαριστία ἀληθῶς σῶμα, καὶ αἷμα τοῦ Χριστοῦ· οὐ τύπος σώματος καὶ αἵματος, ὥς τινες ῥαψωδήσαντες πεπηρωμένοι τὸν νοῦν ἔλεγον. Magnes autem, qui antiquus magister est, ita in Evangelii Apologia adversus Theosthenem ait: quod Eucharistia vere corpus et sanguis Christi est, non figura corporis et sanguinis, ut quidam fabulantes mente excaecati dixerunt. » Caro enim Salvatoris manducata. Graeca hujus loci exhibet Allatius in Exercit. contra Creygthonum, p. 563. Οὔτε σάρξ τοῦ Σωτῆρος τρωγομένη φθείρεται, οὔτε ἐξαναλίσκεται τὸ αἷμα πινόμενον, ἀλλ ὁ τρώγων μὲν εἰς αὔξησιν θείων δυνάμεων αἵρεται· τὸ δὲ τρωγόμενον ἐστιν ἀδαπάνητον, ἐπειδὴ τοῖς ἀδαπανήτου φύσεως λόγω τινὶ συγγενὲς ὑπαρχεῖ καὶ αχώριστον. « Neque vero caro Salvatoris manducata corrumpitur, neque sanguis potatus consumitur: sed qui edit, divinis virtutibus augescit; quod vero editur, consumi non potest: quoniam rei consumptibili naturae cognatum quodammodo est, minime ab ea separabile. » Eadem ex Allatio repetit Lequienius, loc. cit., p. 273. Albertin., de Sacram. Eucharist., lib. II, p. 400. Cave, Hist. litter., t. I, 135.

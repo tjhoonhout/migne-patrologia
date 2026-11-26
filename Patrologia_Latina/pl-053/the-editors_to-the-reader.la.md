@@ -1,17 +1,17 @@
 ---
-id: pl.053.3899
-sigla: pl.53.to-the-reader
+id: pl.053.3899.la
+work: pl.053.3899
 title: "To the reader"
-work: "To the reader"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3899.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: The Editors  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Ad lectorem
 APPENDIX. LECTORI.

@@ -1,17 +1,17 @@
 ---
-id: pl.074.1684
-sigla: pl.74.onomasticon
+id: pl.074.1684.la
+work: pl.074.1684
 title: "Onomasticon"
-work: "Onomasticon"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1684.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Onomasticon
@@ -19,1319 +19,1318 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Onomasticon
 ONOMASTICON RERUM ET VERBORUM DIFFICILIORUM QUAE IN HIS PATRUM VITIS OCCURRUNT.
 1011 Memineris, lector, multa in notationibus explicata, quorum hic nulla fit rememoratio. Rariora nunc tantum quaedam attingo, quae supra obiter perstricta, nunc pluribus firmantur testimoniis. Quanquam et nonnulla hic annotata invenies, quorum nulla in notationibus facta mentio. Nec omnia tamen, quae de singulis collegi, nunc insimul do. Sufficiant haec nunc ad lucem quarumdam rerum et verborum obscuriorum.
 
 
-[0399] {#pl.74.0399}
+[399] {#pl.74.399}
 ABSIDA. Vita Macarii Romani, cap. 8: « Et ecce ante nos maximam invenimus absidam, in circuitu scriptam. » Ita constanter Mss.
 
 
-[0399C] {#pl.74.0399c}
+[399C] {#pl.74.399c}
 Dubitatum olim an absis, an vero absida diceretur. Paulinus Severo epistola duodecima: « In qua aeque absidem factam indicavit. Sed de hoc absidam aut absidem magis dicere debuerim, tu videris; ego nescire me fateor, quia hoc verbi genus nec legisse reminiscor. » Quem locum respicit Isidorus, lib. XV Originum, cap. 8: « Sed utrum absidam an absidem dicere debeamus, hoc verbi genus ambiguum quidam doctorum existimant. Utrumque auctoribus usurpatum. »
 Occurrit absis apud sanctum Augustinum, epist. 225, ad Albinam: « Dicebam ego quibus poteram, qui ad nos in absidem honoratiores et graviores ascenderant. » Concilium Carthaginense III, can. 32: « Cujuscunque autem poenitentis publicum et vulgatissimum crimen est, quod universa Ecclesia noverit, ante absidem manus ei imponatur. » Quod etiam citatur Capitularium lib. V, tit. 53, et in Decreto, causa 16, q. 9. Aimoinus, lib. IV, capite 252, Absis ecclesiae.
 
 
-[0400C] {#pl.74.0400c}
+[400C] {#pl.74.400c}
 Absidam habet Augustinus epist. 203, ad Maximinum episcopum Donatistarum: « Transit honor hujus saeculi, transit ambitio. In futuro Christi judicio nec absidae gradatae, nec cathedrae velatae, nec sanctimonialium occursantium atque cantantium greges adhibebuntur ad defensionem. » Evodius, lib. I, cap. 3, de miraculis beati Stephani: « Cum in loco absidae super cathedram velatam essent reliquiae constitutae. » Et lib. II, c. 1: « Ipsaque etiam per se gradus absidae conscendens, universis eminus conspicienda astabat. » Isidorus, lib. XV Origin., capite 8: « Absida Graeco sermone, Latine interpretatur lucida, eo quod lumine recepto per arcum resplendeat. » Quae exscribens Walafridus Strabo de rebus Ecclesiast. cap. 6: « Absida Graece, Latine lucida dicitur, quia lumen acceptum per arcum intromittit. » Gregorius Turonensis, De Gloria martyrum lib. I, cap. 63: « In pariete, qui a parte erat oratorii, absidam collegit. » Ita Ms. vulgo, in absida collegit. Idem, libro De Gloria confessorum, cap. 96: « Ante vitream absidam, qua sancta (Albini) concluduntur membra, sedebat. » Ita Ms. Idem, libro de Vitis Patrum, in Gregorio Lingoniensi episcopo, cujus reliquias Tetricus episcopus transferre volebat: « Ante altare basilicae fundamenta jacit, erectaque absida miro opere construit, et transvolvit. » Ita Ms. Hincmarus, Rhemensis episcopus, de gestis habitis pro divortio Thietbergae, respectans ad concilium: « Et sacri canones jubent ut poenitentes tempore quo poenitentiam petunt, imposituram manuum et cilicium super capita a sacerdote, sicut ubique vulgatum est, ante absidam capiant. Quod unusquisque publice poenitens ab episcopo suo, de cujus parochia est, debet suscipere. » Annales Francorum, pag. 29: In absida ecclesiae. Glossae veteres: Absida, sedes episcoporum. Ibi sedem episcopi fuisse declarat locus Augustini supra, epist. 225, ubi praecedit: « ad nostra subsellia, relicta turba, redieram. »
 
 
-[0401B] {#pl.74.0401b}
+[401B] {#pl.74.401b}
 Absidas has loco eminentiore fuisse, ideoque gradatas, declarant loca Augustini et Evodii supra adducta. Leo Marsicanus, lib. I, cap. 19: « In basilicae absida media, ad quam per octo gradus ascenditur, altare constituit. »
 
 
-[0401C] {#pl.74.0401c}
+[401C] {#pl.74.401c}
 Supersedeo plura aggerere loca. Haec autem aggessi, ut ex iis absidae usus aliquo modo innotesceret. Onuphrius Panvinius, in explicatione vocum quarumdam ecclesiasticarum absidae nomine intelligit quam Itali ecclesiarum tribunam vocant: « Forte quia olim vocabatur tribunal, » vel certe tribunal in abside erat. Gregorius Turonensis, lib. II Miracul., cap. 2: « Denique oratione facta, erigo oculorum aciem ad tribunal, conspicioque in eo versiculos hoc modo conscriptos: Heroas Christi geminos haec continet aula, Julianum capite, corpore Ferreolum. »
 
 
-[0401D] {#pl.74.0401d}
+[401D] {#pl.74.401d}
 Quod Hesychius ἀψίδας, praeter rotae circulum etiam καμάρας explicat, dum ait, Ἀψίδες, τὰ κύκλα τῶν τροχῶν, αἱ περιφέρειαι, ἢ καμάραι, intelligit id de quo hactenus egimus. Sic camera Gregorio Turonensi, lib. I, De gloria martyrum, cap. 47: « Dum in honore 1012 ipsorum martyrum, missarum solemnia celebrarentur, cecidisse e camera tabulam unam. » Severo Paulinus, epist. 12: « Basilica igitur illa, quae ad Dominaedium nostrum communem patronum in nomine Domini Christi jam dedicata celebratur, quatuor ejus basilicis addita, reliquiis apostolorum et martyrum intra absidem trichora sub altaria sacratis, non solo beati Felicis honore venerabilis est. Absidem solo et parietibus marmoratam camera musivo illusa clarificat. »
 
 
-[0402A] {#pl.74.0402a}
+[402A] {#pl.74.402a}
 Ex dictis quadruplex absidae usus eruitur, ut tum significet curvaturam rotae, tum arcum cui aliqua fit inscriptio, tum locum editiorem ubi sedet episcopus, tum cameram in qua reliquiae Sanctorum conduntur. Quae fere Glossarium Camberonense manuscriptum exprimit: « Absida dicitur exedra, id est, sacratorium; vel loculus, id est feretrum. » Idem: « Absida Graece interpretatur lucida, eo quod lumine accepto per arcum resplendeat. » Quod verbotenus ex Isidoro supra citato acceptum vides. Idem: Absida, sphaera seu hemisphaerium. »
 ABSPES. Vita Onuphrii, cap. 10: « Abspes eram multoties vitae. » Quod Graecis ἀπελπίζων.
 ACIES. Leontius, in Vita sancti Joannis Eleemosynarii, cap. 21: « quae collecta erant a Mauris in acie ipsorum. » Dubium videri possit an in Graeco fuerit φάλαγξ, quod nunc aciem seu multitudinem exercitus, nunc trutinam significat. Certe hic staterae fit mentio, in qua dicuntur actus ejus appensi. Hinc aginari et acinari a scapo trutinae. Festus: « Agina est, qua inseritur scapus trutinae, id est, in quo foramine trutina se vertit. Unde aginatores dicuntur qui parvo lucro moventur. » Glossarium Camberonense Ms: « Aginator, negotiator; dictus ab agina. Agina enim dicitur illud foramen in quo scapus trutinae inseritur, et in quo trutina se vertit. Inde aginator dicitur, qui parvo lucro movetur. » Idem: « Aginare, explicare, agitare, fugare, dictum ab agina, quod est scapus trutinae, quae ideo sic vocatur quod ea mensura ponderis agatur. » Glossae Isidori: Agginantes, explicantes. Et quia g et c mutuas sibi operas praestant, hinc in Glossis Isidori: Acinari, tricari, in parvo morari. Ita etiam habet Glossarium Camberonense Ms.
 
 
-[0402C] {#pl.74.0402c}
+[402C] {#pl.74.402c}
 Alia significatione in Glossario: Aginat, στρατεύεται. Aginare, στρατεύειν. Existimo enim intelligi Agentes in rebus, qui pars militiae erant. Jos. Scaliger, ad Festum, legit τρακτεύεται et τρακτεύειν, id est, negotiari. Forte quispiam divinabit legendum στραγγεύει et στραγγεύεται. Nam a στρὰγξ gutta, fit στραγγεύω, guttatim exprimo, et metaphorice, premo, et quasi per angustum foramen exire cogo.
 ACUTI. Pelagius, libello XV, n. 48: « Sicut impossibile est navim fabricari sine acutis. » An in Graeco ab ὀξὺς aliquod nomen deductum fuerit, quod interpreti occasionem dederit vertendi acutos, equidem nescio. Existimo tamen hic per acutos intelligiἥλους ἢ γόμφους, clavos vel gomphos, quod utrumque in navium compactione refertur a Polluce, lib. I, c. 9, § 2. Isidorus, lib. XIX Orig., cap. 34: « Clavati quasi calceati, eo quod minutis clavis, id est, acutis soleae caligis vinciantur. » Sic forte ab acutis gomphis rastrum, instrumentum rusticum, dictum Graecisὀξίνα. Hesychius: Ὀξίνα, ἐργαλεῖόν τι γεωργιγκὸν σιδηροῦς γόμφους ἔχον ἑλκόμενον ὑπὸ βοῶν. « Oxina, instrumentum rusticum, ferreis gomphis constans, quod a bobus trahitur. Aliud infra bisacuti.
 
 
-[0402D] {#pl.74.0402d}
+[402D] {#pl.74.402d}
 ADVIVERE 1 . Probum verbum, saepe in adhuc vivere mutatum. Hieronymus, in Vita Malchi, num. 3, ut dum adviveret mater. Idem, libro I contra Jovinianum, cap. 28: « Licet certior haereditas sit, dum advivis, bene abuti substantia tua, quam tuo labore quaesita in incertos usus relinquere. » Tertullianus, de Anima, cap. 57: « Et hi vel maxime, qui in ipsis tunc fuerunt cum adviverent. » Gregorius Turonensis, lib. IX: Dum advivit possideat. Jurisconsultis quoque nota vox, l. 28, § Testamento, d. De liber. leg.; l. 30, d. De adim. leg.; l. 30, § Testamento, d. De testam. milit.; leg. Visigoth., lib. IV, tit. 2, l. 13: « Medietatem vero, dum advixerit, pater sibi vindicet, filiis post obitum relinquendam. » In iisdem, lib. V, tit. 2, l. 4: « Ita et illa quae usu hoc ad possidendum percepit, omnia dum advixerit, sine cujuslibet inquietudine suis incunctanter utatur expensis. » Item, lib. XII, tit. 3, l. 13: « Jurare debebunt, quia quae eorum professio continet, sincero et non maculato corde profiteantur, se donec advixerint conservare. »
 
 
-[0403B] {#pl.74.0403b}
+[403B] {#pl.74.403b}
 AEGYPTUS olim varie divisa, seu provincias, seu dioeceses spectes. Vide Philippi Berterii Pithanon Diatribam I, cap. IV. Saepe apud auctores occurrit Aegyptus inferior et superior. Socrates, lib. IV, c. 18, Aegyptum superiorem opponit Alexandriae. Agens enim de duobus Macariis ait: Ὧν ὃ μὲν ἐκ τῆς ἄνω Αἰγύπτου ἦν· ὁ δὲ ἐκ τῆς Ἀλεξανδρέιων πόλεως: « Quorum alter ex superiore Aegypto, alter ex urbe Alexandria orlundus. » Fere Thebais et Aegyptus inter se distinguuntur. Hieronymus, in Vita Pauli primi eremitae: « Multas apud Aegyptum et Thebaidem tempestas saeva populata est. » Aegyptus absolute posita, vel totam regionem Aegypti significat, vel etiam Thebaidam comprehendit, vel partem ejus circa Alexandriam, quam vocant Aegyptum inferiorem; uti Thebaida vocant superiorem Aegyptum. Ptolemeaus, de Delta et fluviis circa Delta in inferiore Aegypto:Καλεῖται δὲ κοινῶς ἡ περὶ τούτους τοὺς ποταμοὺς χώρα κάτω : « Vocatur autem communi vocabulo regio, quae circa hos est fluvios, inferior. » Et de superiore parte, seu Thebaide: Τὰ δὲ ἔτι μεσημβριώτερα τῶν Ἑπτανομίων καλεῖται Θηβαῒς, καὶ ἄνω τόποι: « Quae autem adhuc australiora Heptanomis sunt, vocantur Thebais, et loca superiora. » Regiones et dioeceses Aegypti et Thebaidis colligi possunt ex subscriptione concilii Niceni, et aliorum.
 
 
-[0403D] {#pl.74.0403d}
+[403D] {#pl.74.403d}
 AETHER neutro genere. Vita Onuphrii, cap. 16: « Aethera angelicis cantibus resonantia. » Complures auctores sequiore aevo ita aether usurparunt. Ennodius, lib. II, epist. 13: « Non sic pernix aether acta nervis arundo proscindit. » Idem, lib. VI, epist. 38: « Facilius credo cursus fluminum in diversa revocari, et relictis fluentorum alimoniis aether vacuum pisces expetere. » Idem, in Apologetico, de Synodo: « Videbant aether tantum directis a se jaculis verberari. » Marius Victor Massiliensis, lib. I: Sed quid est quod mundus erat, quod sidera et ortus, Aetheraque et vitreum pelagus. Beda, in Vita Cutperti, cap. 9: Clausa diu reserans credentibus aethera saeclis. Fortunatus, lib. IX, carm. 1: Aera temperie faveant tibi tempora pace. Aldelmus De octo principalibus vitiis: Adduci merear, Christo regnante per aethra. Ita Ms. aethra pro aethera, ubi Canisius aethram substituit. Idem, de Laude virginitatis, in praefatione: Aut Zonae mundi, quae stipant aethera celsa. Idem, cap. 5, in Joanne Baptista: 1013 Aethera celsa tonant dum fatur Rector Olympi. Idem, de Laude virginitatis, cap. 37, in sancta Thecla: Quamvis verborum rorarent imbre parentes, Sicut nimbosis stillabant aethera guttis. Idem, ibidem, cap. 23, in sancta Babyla: Aethera glauca petit devicta morte triumphans.
 
 
-[0404A] {#pl.74.0404a}
+[404A] {#pl.74.404a}
 AFFECTUS, id est, parentes, liberi et nepotes, quibus affectum et amorem natura duce debemus. Heraclides, c. 54: « Nam cum adeo illi fame quodam tempore laborarent, ut homines ne affectibus quidem parcerent suis. » Apuleius, de Philosophia: « Nec angetur charissimis orbatus affectibus. » Marcus imperator: « Quod interim a te publicari nolo, ne aut ad ipsum Papirium, aut ad ejus affectus perveniat. » Capitolinus Maximino: « Timentes igitur milites, quorum affectus in Albano erant. » Idem Gordianis: « Affectus suos unice dilexit, filium et nepotem ultra morem, filiam et neptem religiose. » Idem, in Antonino philosopho: « Antoninus quidem non est satis motus defectione Cassii, nec in ejus affectus saeviit. » Vulcatius Gallicanus, in Avidio Cassio: « Nec tamen Antoninus graviter est iratus rebellione cognita, nec in ejus liberos aut affectus saeviit. » Paulinus senior ad militem: « Ideo nec affectum, nec patriam, nec honores, nec divitias Deo praeferre debemus. » Paulinus junior, in Eucharistico: . . . . jamdudum cunctis affectibus expers, Prima socru, ac matre dehinc et conjuge functa.
 
 
-[0404C] {#pl.74.0404c}
+[404C] {#pl.74.404c}
 AGAPE. Pelagius, libello XIII, n. 15: ut acciperent agapem. Clare hic agape usurpatur pro eleemosyna, seu parte aliqua, quae ex charitate egenti datur. Saepius haec vox in his libris occurrit. Pelagius, libello X, num. 46: « Semino agrum meum, et facio ex ipso agapem. » Idem, libello XV, num. 31: « Praebentes ei quae necessaria erant, ut faceret pro eis agapem. » Palladius, cap. 18: « Et fero panes, quoniam est agape tui noti fratris; et cras illucescente Sabbato opus est oblationibus. » Heraclides, cap. V: « Quia ipse frater tuus agapen facturus est. » Sic Cassianus, collatione XXIV, capite 12: « Agapen alienae operationis exspectat. » Agapen vocat opem largitionis alienae, et opponit rei, quam quis proprio labore comparavit. Tertullianus, ad martyres, cap. 2: « Imo et quae justa sunt, caro non amittit per curam ecclesiae et agapen fratrum. » Paulus Diaconus, de Gestis Langobardorum, lib. I, cap. 26: Signat adesse dapes agapes, sed lividus obstat. Capitur fere pro solemni convivio in templis vel memoriis martyrum exhiberi olim solito. Vide concilium Gangrense, can. 11; Laodiceum, can. 27 et 28.
 
 
-[0404D] {#pl.74.0404d}
+[404D] {#pl.74.404d}
 AGENS IN REBUS. Heraclides, cap. 53: « Juvenem quemdam agentem in rebus, etc., commovit. » Quo loco Palladius, cap. 148, Graece, μαγιστριανὸς habet. Erat e Palatinis officiis. Ambrosius, epist. 13, lib. II, ad Marcellinam sororem: « Palatina omnia officia, hoc est, memoriales, agentes in rebus, apparitores diversorum comitum. » Tamen et in provinciis species annonarias curabant, et praeerant etiam evectioni publicae. Dicuntur et Magistriani. Vide infra.
 
 
-[0405A] {#pl.74.0405a}
+[405A] {#pl.74.405a}
 ALMIRIDENSES. Vita Epicteti et Astionis, cap. 6: « In Scytharum fines ingressi sunt, atque in Almiridensium civitatem devenerunt. » Ex his colligitur Almiridensium civitatem in Scythia esse. Sed apud quem auctorem hujus urbis memoria? Existimo Almiridensium, seu Halmiridensium civitatem dictam a lacu, qui Halmyris Plinio lib. IV, cap. 12, dicitur in hoc tractu: « Ex eodem alveo et super Istropolim lacus gignitur LXIII m. p. ambitu, Halmyrin vocant. » Lacum hunc Danubius facit, quem Pinetus in suo Plinio vulgo vocari ait Lac de Notre-Dame de Danubi, id est, lacus divae Virginis Danubianae. Forte Salmorudis Antonini. Nicephorus, lib. XII, cap. 29, postquam dixit Eunomium jussu Theodosii Halmyridem deportatum, addit: « Est autem Halmyris Mysiae in Europa locus, ad Istrum situs. » Haud dubie hinc Halmyridensium civitas dicta, itaque scribenda.
 
 
-[0405B] {#pl.74.0405b}
+[405B] {#pl.74.405b}
 Ex descriptione Plinii, juxta Peucen collocanda est, quae est in Mysia inferiore. Mysia autem inferior etiam Scythiae nomine venit, unde in Mysia inferiore sunt Tomi, locus exilii Ovidii, quos in Scythia ponit ipse Ovidius. In Notitia imperii multa loca Mysiae inferioris invenies ad Scythicam praefecturam pertinere.
 
 
-[0405C] {#pl.74.0405c}
+[405C] {#pl.74.405c}
 AMMA. Pelagius, libello XVIII, n. 19: « Vos, inquit, estis fatuae; nam haec et vestra et mea est Amma. Hoc enim in ea vocant illi feminas spirituales. » Palladius, cap. 42: Αὐτὴ γὰρ καὶ ὑμῶν καὶ ἐμοῦ ἀμείνων οὖσα Ἀμμάς ἐστιν, οὕτω γὰρ καλοῦσι τὰς πνευματικὰς μητέρας. « Haec enim et vobis et me melior existens Amma est. Sic enim vocant matres spiritales. » Sic apud eumdem Palladium, cap. 37, Amma Piamun; cap. 137, Amma Talida. cap. 138, Amma Taor. Non abeunt ab hac Ammae significatione quae Hesychius habet: Ἀμμὰ, μήτηρ, τροφός Amma, mater, nutrix. Ἀμμὰς, τροφὸς Ἀρτέμιδος, καὶ ἡ μήτηρ, καὶ ἡ Ῥέα, καὶ ἡ Δημήτηρ. « Ammas, nutrix Artemidis, et mater, et Rhea, et Demeter, » seu Ceres. Quod igitur abbas erat inter monachos, hoc Amma inter virgines sacratas.
 
 
-[0405D] {#pl.74.0405d}
+[405D] {#pl.74.405d}
 ANTIQUARIUS. Vetus Lausiaca Palladii, cap. 15: « Pulchre enim scribebat libralem manum. » Lexicon Graecolatinum καλλιγράφος, librarius, id est, antiquarius erat. Nam antiquarii erant qui bibliothecae Codices componebant, vel vetustate oblitteratos reparabant, ut docent impp. Constitut., l. II, in princ. Cod. Theod.; de Stud. lib. urb. Rom., lib. XIV Cod. Theod. Augustinus, de Verbis Domini, serm. 44: « Quemadmodum qui videt litteras in Codice optime scripto, et non novit legere, laudat quidem antiquarii manum, admirans apicum pulchritudinem. » Lexicon Latinograecum, Antiquarius, ἀρχαιογράφος, καλλιγράφος. Apud Cassiodorum, lib. II Histor. Tripart., cap. 16: « Quinquaginta membranaceos Codices, bene confectos et ad usum habiles, ab artificibus antiquariis, et perfecte artem scientibus scribi praecipias. »
 
 
-[0406A] {#pl.74.0406a}
+[406A] {#pl.74.406a}
 APHRODITOS. In Vita sancti Hilarionis, num. 30, intelligitur de Aphrodite, quae Stephano dicitur juxta Athribin, quae Aphroditopolis Straboni lib. XVIII. De ea intelligi hunc locum colligitur ex itinere Hilarionis; et ex monte Sancti Antonii, ad quem properabat.
 APOCRISIARIUS. Moschi cap. 88, habes Thomam apocrisiarium coenobii; et cap. 88, alium quemdam apocrisiarium Gennadii patriarchae Constantinopolitani: unde colligitur apocrisiarios curasse negotia ecclesiarum et coenobiorum. Glossae Isidori: Apochrysiarius, minister Romanae ecclesiae. Glossarium Ms. Camberonense: Apocrisiarius, secretarius. Papias vocabulista: Apochrysarius, thesaurarius, vel legatus. Justinianus, novella 6: Διὰ τῶν τὰ πράγματα πραττόντων τῶν ἁγιωτάτων ἐκκλησιῶν, οὓς ἀποκρισιαρίους καλοῦσιν: « Apocrisiarii vocantur, qui sanctissimarum ecclesiarum negotia curant. » Occurrit passim apud scriptores posterioris aetatis. Est videlicet apocrisiarius ὁ ἐπὶ τῶν ἀποκριμάτων, a responsis. Quod apud Georgium patriarcham Alexandrinum in Vita sancti Chrysostomi est ἀποκρισιάριος, Godefridus 1014 Tilmannus vertit, secretarius. De munere hoc vide Hincmarum epist. 3, cap. 13.
 
 
-[0406B] {#pl.74.0406b}
+[406B] {#pl.74.406b}
 AQUA ASPERGI. Vita Hilarionis, num. 20: « Scyphum fictilem aqua jussit impleri, etc.; equos aspersit. » Vide ibi. Sosipater Charisius, Inst. Gram. l. I, capite Deficientium, ait: « Ad aequas an ad aquas vocari dici debeat, quaesitum est. Qui ad aquas dicunt enarrant quod ex luco Camoenarum aqua religiosa afferri soleat, purificandi causa. Sed melius ad aequas, quod olim greges equorum in Circum inducebantur; ibique per populum cursu aequabantur. » Philippus Rubenius, Electorum lib. II, cap. 18, praefert legi ad aquas, atque ita interpretatur quod est apud Ulpianum. De his qui notantur infamia, l. IV: « neque agitatores, nec qui aquam equis spargunt, » videlicet, non de vulgari aliqua sparsione aut ad recreandos equos, uti Alciatus, VI Parerg., capite 3, sed de solemni quadam et cum religione, imo superstitione, conjuncta. Nam fuisse mos videtur, ut quoniam Circenses sacri ludi erant, honorique deorum dicati, equi certaturi prius lustrarentur, et aqua e certo loco petita spargerentur. Idem existimat Hilarionem hunc ritum in mente habuisse, et profanam hanc aquam alia aqua damnasse. Sic forte putat legendum in lapide veteri inter officia Circensium, Sparsor pro Spartor, nisi, inquit, hoc a sparto sit, et ad circi metarumque dealbationis munus pertineat. Nam in Glossis ita scriptum Spartum, λευκαία ἐν θεάτροις.
 
 
-[0406D] {#pl.74.0406d}
+[406D] {#pl.74.406d}
 ARCHISTERIUM. Vita sancti Antonii, cap. 53: « Et cum judices, qui ad interius archisterium propter asperitatem itineris, etc., ire non poterant. » Glossarium Stewechii Ms., Arcisterium, monasterium. Glossarium Camberonense Ms., Archisterium, monasterium. « Archisterium, principalis statio; sterion enim statio dicitur, archos princeps. » Idem: « Sterion Graece, Latine statio. » Ibidem: « Sterium, solitarii habitatio. » Equidem Antonii archisterium interius in monte erat praecipua et principalis ejus habitatio. Capitur tamen pro quovis monasterio. Vita sancti Walburgis, lib. III. « Et adjacens arcisterio coemeterium. » Ibidem: « Hujus sancti atrium arcisterii merui contemplari. » Paulus Langus, in Chronico Citizensi (tomo I Germanorum Scriptorum a Pistorio editorum), anno 1469: « In carmine quodam, quod in praeconium praefati Bursfeldensis archisterii edideram. » Idem, pag. 886: « Sub Trithemii militabam obedientia in archisterio divi Jacobi prope Herbipolim. » Hinc archisteriale. Vita sancti Willibaldi: « Verum et arcisteriali jam jugo constrictus, nunquam sine abbatis sui licentia pergere judicaret dignum. »
 
 
-[0407B] {#pl.74.0407b}
+[407B] {#pl.74.407b}
 ARSINOE. Vitae Antonii cap. 14: « Quid sane et in Arsenoitarum oppido gestum sit, non transibo silentio. » Cum duplex sit Arsinoe et Arsinoites Nomus in Aegypto, hic intelligitur de Arsinoe seu Crocodilorum oppido ad Nilum, ut patet hic ex adjunctis, cum ad Arsinoen Nilum crocodilis infestum transit Antonius. Alia Arsinoe est ad Charandram sinum,
 ARTABA. Vitae Joannis Eleemosynarii, cap. 3: « Omnia in una Campana statera, modio et artabe, vendere et emere contestabatur. » Palladius, c. 76: « Acceperunt unusquisque frumenti annuas duodecim artabas, qui sunt veluti quadraginta, qui apud nos dicuntur modii. » Interpres Aristophanis, in Acharn., de artaba: Περσικὸν δὲ καὶ Αἰγύπτιον τὸ ὄνομα: « Artaba Persicum et Aegyptium nomen est. » De Aegyptiorum artaba Fannius: Est etiam terris, quas advena Nilus inundat, Artaba, cui superat modii pars tertia post tres. Namque decem modiis explebitur artaba triplex. Hieronymus, in cap. V Isaiae: « Pro triginta modiis, quos nos pro coro posuimus, qui Hebraice dicitur homer, LXX verterunt ἀρτάβας ἕξ., quae mensura Aegyptiaca est, et facit modios viginti. » Plane quadrat aestimatio artabae apud Hieronymum, cum ea, quae est apud Palladium jam citatum. Idem, in cap. XI Danielis: « Ita ut (Ptolemaeus Philadelphus) de Aegypto per singulos annos quatuordecim millia et octoginta talenta argenti acceperit, et frumenti artabas (quae mensura tres modios et tertiam modii partem habet) quinquies et decies centena millia. » Ignotus Graecus libro de ponder. et mensuris: Αἰγυπτία ἀρτάβη μέτρον ἔχει μοδίους ε'· ὁ δὲ μόδιος ὁ Αἰγύπτιος καὶ ὁ Ἰταλικὸς ἔχει χοίνικας η'. « Aegyptia artaba capit modios quinque; modius vero Aegyptius et Italicus continet choenicas octo. » Papias: « Artaba, genus mensurae Syriacae, quae tres modios facit et trientem. »
 
 
-[0407D] {#pl.74.0407d}
+[407D] {#pl.74.407d}
 De Persarum et Medorum artaba Hesychius: Ἀρτάβη μέτρον Μηδικὸν σίτου, Ἀττικὸς μέδιμνος: « Artaba mensura frumenti apud Medos, Atticus medimnus. » Herodotus Clio, seu lib. I: Ἡ δὲ ἀρτάβη, μέτρον ἐστὶ Περσικὸν, χωρέον μεδίμνου Ἀττικοῦ πλεῖον χοίνιξι τρισὶ Ἀττικῆσι: Est autem artaba mensura Persica, capacior quam Atticus medimnus, tribus choenicibus Atticis. »
 Sed omnino varia mensura fuit artaba. Nam Eupolemus, apud Eusebium, lib. IX, cap. 4 Praepar. Evang., explicans epistolam Salomonis ait: Ὁ δὲ κόρος ἐστὶ ἀρταβῶν ἕξ: « Corus vero est artabarum sex. » Consule Villalpandum nostrum, Apparatus in Ezechielem parte II, lib. III, cap. 11.
 
 
-[0408A] {#pl.74.0408a}
+[408A] {#pl.74.408a}
 ARURAE. Evagrius interpres Vitae sancti Antonii, cap. 2: « Arurae autem erant ei trecentae uberes et valde optimae. » Retinuit interpres vocem Graecamἄρουραι, pro quo vulgo substitutum palmae. Occurrit eadem vox hac eadem Vita, cap, 15: « Et statim intelligit parvis aruris, et parietibus, vel modica auri portione contempta, nec gloriari se debere, quasi magna dimiserit. » Ubi pro parvis aruris in Graeco est,ὀλίγας ἀρούρας ; quod Haeschelius vertit campos exiguos, et Coloniensis editio habet, parvis thesauris. Propria Aegypto terrae divisio in aruras. Strabo, lib. XVII, de Aegypti divisione: Ἡ δὲ χώρα τὴν μὲν πρώτην διαίρεσιν εἰς νομοὺς ἔσχε, δέκα μὲν ἡ Θηβαῒς, δέκα δ ἡ ἐν τῶ Δέλτα, ἑξ καὶ δέκα δ ἡ μεταξύ· ὡς δέ τινες, τοσοῦτοι ἦσαν οἱ σύμπαντες νομοὶ, ὅσαι αἱ ἐν τῶ λαβυρίνθω αὐλαί· αὗται δ ἐλάττους τῶν τριάκοντα. Πάλιν δ οἱ νομοὶ τομὰς ἄδεας ἔσχον· εἰς γὰρ τοπαρχίας οἱ πλεῖστοι διήρηντο, καὶ αὗται δ εἰς ἄλλας τομὰς, ἐλάχισται δ αἱ ἄρουραι μερίδες: « Regio initio in praefecturas divisa fuit, quas Nomos vocant: Thebaica quidem in decem; quae vero in Delta, in totidem; intermedia autem in sedecim, et (ut quidam volunt) tot erant hujusmodi praefecturae, quot aulas labyrinthus habebat, quae circiter triginta erant. Rursum hae praefecturae divisiones liberas habent; majore enim e parte in toparchias divisae fuerunt; toparchiae rursus in portiones alias, quarum minimae arurae erant. » Non recte interpres hic arva verterat. Horapollo, lib. I, cap. 5:Ἔτος τὸ ἐπιστάμενον γράφοντες, τέταρτον ἀρούρας γράφουσιν· ἔστι δὲ μέτρον γῆς ἡ ἄρουρα, πηχῶν ἑκατόν : « Instantem annum significantes, quartam arurae partem pingunt. Est autem ἄρουρα terrae mensura, centum complectens cubitos. » Herodotus, Euterpe, seu lib. II: Γέρεα δέ σφι ἦν τάδε ἐξαραιρημένα μούνοισι Αἰγυπτίων πάρεξ τῶν ἱερέων· ἄρουραι ἐξαίρετοι δώδεκα ἑκάστω ἀτελέες· ἡ δὲ ἄρουρα 1015 ἑκατὸν πήχεών ἐστι Αἰγυπτίων πάντη· ὁ δὲ Αἰγύπτιος πῆχυς τυγχάνει ἶσος ἐὼν τῶ Σαμίω. « His solis (qui dicuntur Calasiries seu pugnatores) Aegyptiorum praeter sacerdotes hoc eximium honoris habebatur, ut singulis duodecim arurae essent exemptae et immunes. Est autem arura centum cubitorum Aegyptiorum quoquoversus. Aegyptius vero cubitus Samio par est. » Suidas: Ἀρουραία μάντις, ἐπὶ τῶν νωθρῶν καὶ ἀπράκτων. Ἔστι δὲ ἀκρὶς δυσκίνητος, χλωρὰ, καλουμένη μάντις, ἧς τινες προσέχοντες ταῖς κινήσεσι μαντεύονται. Ὅτι ἡ ἄρουρα πόδας ἔχει ν', « Rusticana vates, de segnibus et ignavis. Est autem locusta admodum tarda motu, viridis, quae vocatur mantis, id est, vates; cujus motus quidam observantes vaticinantur. Arura pedes habet quinquaginta. » Ubi Aemilius Portus sensum non percepit, cum extrema vertit: « Rus pedes habere dicitur. » Et ingenue professus est, N. L. Legerat ille ἔχειν, cum legendum esset ἔχει ν'. Ita habet Ms. noster Antuerpiensis. Nempe arura est dimidium plethri, plethrum autem continet pedes centum quaquaversum, ut idem Suidas ait.
 
 
-[0409A] {#pl.74.0409a}
+[409A] {#pl.74.409a}
 Arura Scriptoribus Latinis etiam usurpata, non pro certa terrae portione, sed generatim pro terra seu agro. Velius Longus, de Orthographia: « Filix, quam ita credo dictam, quod sit minus felix arurae. » Hinc aruraea, id est agrestis, rurestris. Marcellus Empiricus, lib. de Medicamentis, pag. 63: « Lacertas pisinnas, quae in segetibus morantur, quas Graeci aruraeas vocant. » Unde proverbium, Μάντις ἀρουραία, ut in Suida jam citato.
 ASPITARE. Vita Joannis Eleemosynarii, cap. 51. « Uno hinc et altero hinc aspitantibus. » Ita Mss., ubi Editi, assistentibus. Glossae Isidori: Aspita, ruina. Ita et Glossarium Ms. Camberonense. Videndum tamen num pro ruina legendum sit veruina. Certe spitum dicitur veru. Glossarium Camberon.: Assium, veru; id est spitum.
 
 
-[0409B] {#pl.74.0409b}
+[409B] {#pl.74.409b}
 ASSUESCO, id est, assuefacio. Hieron., in prologo Vitae Malchi: « Dispositumque per tabulata militem, pendenti gradu, et labente vestigio firmiter stare assuescunt. » Ita Mss., quod vulgo mutarunt in adsuefaciunt. Dionysius Exiguus, Vita Pachomii, capite 23: « Sed paulatim assuescit ea, levioribus exercens ante ponderibus. » Ita Mss. et vetus editio, ubi Coloniensis substituit, assuefacit. Priscianus, lib. VIII, cap. de Verbis communibus: « Assuesco, » absolutum est, invenitur tamen pro assuefacio. Lucanus, in V: « Adde quod assuescis satis, » pro assuefacis.
 BABAE. Vide VAVAE.
 
 
-[0409C] {#pl.74.0409c}
+[409C] {#pl.74.409c}
 BAIA. Occurrit vox haec in Graeco Palladio, uti in Glossario suo Graecobarbaro citat Joannes Meursius, sed non recte eam percepit. Quod enim Palladii, c. 61, est, Βαΐα ὀλίγα παρὰ τοῦ πρεσβυτέρου αἰτησάμενος, τοῖς ζώοις ζώνας εἰργάσατο, recte ita Gentianus Hervetus vertit: « Cum paucos palmae ramos petisset a presbytero, efficiebat cingula animalibus. » Et subditur miraculum per unum e cingulis editum. Fiebant autem ea ex palmae ramis seu foliis, quae βάϊα dicta. Hesychius in Lexico: Βάϊς, ῥάβδος φοίνικος καὶ βαΐων: « Bais ramus palmae, et baiorum. » Hieronymus, libro II contra Jovinianum, cap. 9 ex Chaeremone Stoico, de Vita antiquorum Aegypti sacerdotum citat: « Cubile eis de foliis palmarum, quas baias vocant, contextum erat. » Idem, in cap. VIII Ezechielis, explicans illud, Et ecce applicant ramum ad nares suus, inquit: « Haud dubium quin palmarum, quas Graeco sermone τὰ βάϊα vocant, ut per hoc eos idola adorare significet. » Non recte Meursius supra existimavit, loco illo Palladii per βάϊα intelligi quodcunque donum generaliter ita dictum. Quem Meursii lapsum video etiam notatum Gretzero nostro, lib. II de Benedictionibus, cap. 41.
 
 
-[0409D] {#pl.74.0409d}
+[409D] {#pl.74.409d}
 BAPTISMUS NUDORUM. Solebant olim nudos tam viros quam feminas oleo catechumenorum inungere et baptizare. Pratum spirituale Joannis Moschi, cap. 3: « Venit puella ex Perside, ut baptizaretur; quae ita speciosa erat ac tantae pulchritudinis, ut non posset presbyter nudam eam sancto oleo inungere. »
 
 
-[0410A] {#pl.74.0410a}
+[410A] {#pl.74.410a}
 Sed disputatio inter doctos viros orta, an baptizandi omnino nudi fuerint, an tantum superiori veste exuti.
 Josephus Vicecomes, in Ecclesiasticis suis Observationibus de antiquis baptismi ritibus, lib. II, cap. 37, et lib. IV, cap. 10, 11, 12, 13, conatur astruere plane nudos, nullo vestis vel tegumenti genere amictos olim catechumenos inungi solere et baptizari.
 Sunt qui contradicant (Joannes Viringus noster in tractatu Ms. ea de re) censeantque Ecclesiam nimisquam semper honesti tenacem fuisse; nec simile vero esse eamdem tam evidenti sacrilegiorum periculo sacramentum hoc exponi voluisse.
 Ego vero, perpensis utriusque partis momentis, existimarim, si quis recti libram judicii tenere volet, et nudos et non nudos olim catechumenos inunctos et baptismo tinctos fuisse asseret.
 
 
-[0410B] {#pl.74.0410b}
+[410B] {#pl.74.410b}
 Nudos quidem, quantum ad mysterium pertinet, quo vita nobis anteacta emendanda et in melius commutanda denotabatur. Nam nudi censebantur, quibus superior vestis, qua in publicum procedere soliti erant, detrahebatur. Integre illa ponitur, quia nihil veteris hominis superesse potest.
 Non nudos, quia vel interulam vel praecinctorium aliquod linteum baptizandi ad honestatem servabant, qua re servata non omnino nudi erant, sed quasi nudi: nudique dici poterant, quod qui ita in publico appareret, nudus prodire censeretur. Sic Saul, I Reg. XIX, nudus cecinisse dicitur tota die ac nocte cum prophetis, deposito scilicet amictu regio, nec enim prophetae nudi erant. Sic David, II Reg. VI, nudus ante arcam saltasse dicitur, et tamen eo tempore indutus erat Ephod lineo, ut ibidem habetur. Sic Joannis XXI, Petrus nudus dicitur, quod breviori veste piscationi aptae indutus esset; quare ne ita nudus Christo se sisteret, tunica se succinxit, ἐπενδύτη, id est, veste quae alteri injicitur. Nec desunt graves auctores (inter eos Gaspar Sanctius noster) qui ita quoque Isaiam undum et discalceatum (Isaiae XX) intelligunt. Ad hanc loquendi scribendique consuetudinem facit Seneca, lib. V de Beneficiis cap. 13: « Quaedam etiamsi vera non sint, propter similitudinem eodem vocabulo comprehensa sunt. Sic illitteratum non ex toto rudem, sed ad litteras altiores non perductum; sic qui male vestitum et pannosum vidit, nudum se vidisse dicit. »
 
 
-[0410D] {#pl.74.0410d}
+[410D] {#pl.74.410d}
 BASTERNA. Vita Eugeniae, cap. 3: « vobis itaque duobus juxta basternam ambulantibus. » Est vehiculi genus mollius stratum, matronis usitatum. Ammianus, lib. XIV: « Opertis capitibus et basternis per latera civitatis cuncta discurrunt. » Hieronymus, in cap. LXVI Isaiae: « Ubi posuere LXX cum umbraculis (quae nos dormitoria interpretari possumus vel basternas ), alii voce consona transtulerunt φορεῖα, quae nos varii generis interpretamur vehicula. » Ennodius, epigram. 129, inscriptionem habet: « In basterna uxoris Bassi Violae. » Glossarium Nomicum: Αεκτίκιον, βάστηρνα, κράβατον: « Lecticula, basterna, grabatum. » Glossarium Camberonense manuscriptum: « Basternae sunt quaedam ferocissimae gentes, non procul a Macedonia. 1016 Basternae etiam dicuntur quaedam matronarum in itinere vehicula, quae desuper cooperta, et mollioribus stramentis composita, a duobus equis trahuntur. » Papias: « Basterna vehiculum est itineris, mollibus stramentis composita, quasi vesterna. » Glossae Isidori: « Basterna tecta manualis. » Intelligitur, opinor, lectica tecta, quae manu fertur. Nisi quis legat, mannualis, quod a mannis raptetur. Ovidius, lib. II Amorum, eleg. 17: Parvaque quam primum rapientibus esseda mannis, Ipsa per admissas concute lora jubas. Per parva esseda videntur intelligi quae posteriori saeculo dicebantur basternae; quae quia a mannis trahebantur, forte ideo dicta sunt mannuale vehiculum. Glossarium quoque Camberonense Ms. essedum interpretatur basternam. Hieronymus, epist. 20, ad Pammachium de obitu Paulinae: « Ibi ferventes buricos mannos, comatulos pueros. » Nempe ferventes manni, rapientes basternam, et raptim currentes. In iisdem est Bortanea tecta manualis, pro quo in Glossario Camberonensi manuscripto, Bortama, testa manualis, nescio an ex Basterna utrumque sit depravatum. Cerda noster, cap. 141 Adversar. sacror., n. 407, legit: Portanea testa, manualis, quod manu portetur. Mihi potius tecta dicitur basterna, quod undique clauderetur; claudebantur enim plerumque speculari lapide. Unde Juvenalis, sat. 4: Quae vehitur clauso latis specularibus antro. Ubi Glossae veteres: lecticam clausam dicit. Ennodius supra: Quam vaga constantem retinent haec tecta decorem, Mittitur a domina quidquid habent pretii. Nam rutilat fulvum Violae de luce metallum, Possessor radios spargit ubique suos. Nempe per lapidem specularem tralucebat decor et ornatus Violae. Et quod clausae essent lecticae, caveas basternarum vocat Hieronymus epist. 22, ad Eustochium, De custodia virgin.: « Praecedit caveas basternarum ordo semivirorum. » Unde Isaiae LXVI,σκιάδια vertere LXX, id est, « umbracula, quae nos dormitoria interpretari possumus vel basternas, » inquit ibi Hieronymus.
 
 
-[0411C] {#pl.74.0411c}
+[411C] {#pl.74.411c}
 Basternae originationem hanc affert Isidorus, libro XX Orig., cap. 12: « Basterna vehiculum itineris, quasi viae sterna: mollibus stramentis est posita, a duobus animalibus deportatur. » Unde videtur sua hausisse Papias, etsi apud eum vesterna pro viae sterna.
 
 
-[0411D] {#pl.74.0411d}
+[411D] {#pl.74.411d}
 Ex dictis auctorum locis apparet nunc servorum manibus, nunc ab animalibus gestatam basternam. Nam quod Meursius in Glossario Graecobarbaro apud Isidorum animalia interpretatur servos, non persuadet.
 Alia basternae significatio apud Graecos jurisconsultos, quibus pro transennis et pro tectis accipitur. Vide Cujacium, lib. XIII Observat., c. 30.
 BELLUAE. Quod Vitae Antonii interpres, cap. 25, habet belluas, ibi Graecus textus habet ὑαίνας. Bellua subinde pro hyaena capitur. Vide dicta (supra, col. 395, not. 8) ad cap. 6 Heraclidis ( qui scripsit BELUA). Clemens Recognitionum lib. VIII, c. 7: « Alia quaedam animalia marem vicibus alternis in feminam verterent, et sexum per annos singulos commutarent, ut lepores et hyenae, quas belluas vocant. » Postremum hoc, quas belluas vocant, interpretamenti vicem addidit Ruffinus Clementis interpres. Glossae:Ὕαινα, ζῶον, bellua.
 
 
-[0412A] {#pl.74.0412a}
+[412A] {#pl.74.412a}
 Alias bellua de elephantis capitur, ut apud Curtium; lib. VII.; Ammianum, lib. XXV; Arnobium, libro VII. Item pro cetis et pistricibus, apud Suetonium Nerone, c. 12; et in Glossario: Bellua, κῆτος. Item κητὶς, pistrix, de bellua. Item, bellua marina, κῆτος.
 BEMA seu BHMA. Vita sancti Basilii, cap. 11. In sanctum tribunal, Graece, εἐς τὸ ἅγιον βῆμα. Quod certum in templis antiquorum juxta altare locum significat. Quod ut melius intelligatur, ita de veterum Graecorum ecclesia Genebrardus vel potius Claudius Sanctesius, in Liturg., ut citat Gretzerus noster tomo II de Cruce, in notis ad relationem περὶ τῆς σταυροπροσκυνήσεως, de adoratione Crucis.
 
 
-[0412B] {#pl.74.0412b}
+[412B] {#pl.74.412b}
 Ecclesia Graecorum in quinque partes dividitur:
 Prima pars dicitur ἅγιον βῆμα, sanctum tabernaculum, quod gradibus in eam scandatur: ubi duo sunt altaria, majus in medio, quod dicitur θυσιαστήριον, sacra mensa, sancta sanctorum, locus Dei requies, propitiatorium, magni sacrificii officina, Christi monumentum, et ejus gloriae tabernaculum. Minus altare, in quo sacerdos sacra praeparat, dicitur πρόθεσις, quasi propositio, quod panis consecrandus in eo primum ponatur.
 Secunda pars templi dicitur ἱερατεῖον, chorus, locus clero et cantoribus deputatus, ubi tabulatum duo habens ostia, et vela utrique ostio oppansa.
 
 
-[0412C] {#pl.74.0412c}
+[412C] {#pl.74.412c}
 Tertia pars ἄμβων, pulpitum, ubi recitantur Evangelia et Epistolae, et verba fiunt ad populum. Undeεὐχὴ ὀπισθάμβωνος, oratio pone ambonem seu suggestum.
 Quarta pars ναὸς, templum seu navis Ecclesiae, ubi populus orat, in qua viri a mulieribus sejuncti sunt per tabulata.
 Quinta est baptisterium, prope πρόναον, prope vestibulum templi, ubi haerent poenitentes. Hactenus Claudius Sanctesius. Vide et infra dicenda in verbo TEMPLUM GRAECORUM, ex Gentiano Herveto
 BENEDICTIO. Quanti haec olim aestimata fuerit habes in Vita sancti Antonii cap. 3 9, qui episcoporum et presbyterorum benedictiones submisso capite excipiebat. Vita Mariae Aegyptiacae, cap. 9: « Ille (Zosimas) autem in terra prostratus, poscebat benedictionem secundum morem accipere. Prostravit autem se et ipsa, et utrique jacebant in terra, unus ex alio benedictionem poscens. » Sic apud Gregorium Nyssenum, oratione de Vita sanctae Macrinae: « Cum fecissemus et precandi et benedicendi finem, atque illae, inclinato prius capite benedictioni, honeste discedentes abiissent. » Beda, lib. III Hist. Eccl., cap. 26: « Accurrebant, et flexa cervice vel manu signari, vel ore illius (monachi vel clerici) se benedici gaudebant. » Vita sancti Fulgentii, 1 januarii, habet concursum populi, quis ab exsilio revertenti primus salutaret agnoscendus, quis benedicenti caput supponeret. Palladius, in Vita Chrysostomi: « Ei caput vestrum inclinate, ut Joanni, per omnia. » Ita viduas diaconissas, ut futuri episcopi, benedictionem capite inclinato accipiant, monet Chrysostomus.
 
 
-[0413A] {#pl.74.0413a}
+[413A] {#pl.74.413a}
 Parvuli quoque sacerdotibus et viris sanctis, ut benedictionem percipiant, offerri soliti. Theodoretus, hic, capite 2, in Juliano Saba, cap. 8, in Aphraate, capite 9, in Petro eremita Galata. Vita Epiphanii episcopi: « Omnis aetatis et sexus turba confluebat, offerens parvulos. » Auctor Operis imperfecti, in Matth. XIX: « Praesens locus instruit omnes parentes, ut filios suos indesinenter sacerdotibus offerant. » Eudoxia quoque imperatrix jam natum in purpura Theodosium juniorem Patribus obtulit, ut habetur in Vita sancti Porphyrii, 26 Febr. 1017 Cum Columbanus, in Vulciaco villa hospitio exciperetur, « infantes mater ad benedicendum viro Dei obtulit. » Vita ejus, 21 Novemb. Columba quoque abbas Domnallo regio infanti benedixit. Vitae ejus per Adamannum lib. I.
 
 
-[0413B] {#pl.74.0413b}
+[413B] {#pl.74.413b}
 Quin et infantes adhuc in utero existentes benedictioni sanctorum virorum fuere oblati. Ita Eudoxia imperatrix infantem, quem utero gestabat, Patrum benedictioni obtulit, in Vita Porphyrii jam citata. Sic Stephanus Junior etiamnum existens in utero, benedictioni Germani patriarchae Constantinopolitani oblatus a matre est.
 Qua in re cavendus est error Cajetani, qui censuit simili benedictione, in voto parentum, salvari posse infantem, etiam non baptizatum, in utero. Ita enim ille ait in III partem divi Thomae, q. 68, ad art. 11: « In articulo undecimo occurrit scribendum et consequenter dicendum, sub correctione tamen, parvulos in maternis uteris periclitantes, posse salvari, sicut superius (art. 2) diximus de infantibus qui non possunt baptizari. Posse autem salvari dico per sacramentum baptismi non in re, sed in voto parentum susceptum, cum aliqua benedictione prolis, seu oblatione ipsius ad Deum cum invocatione Trinitatis. » Quem refutatum vide apud Alphonsum de Castro, adversus haereses, libro III, verbo Baptismus, haer. 9.
 
 
-[0413C] {#pl.74.0413c}
+[413C] {#pl.74.413c}
 Plura de variis benedictionibus vide in indice rerum, et copiose apud Gretzerum, libro ea de re edito.
 BEROEA. Vitae Malchi num. 3 2 . Syriae est civitas, circa quam eremus Chalcidos. Duplex Beroea apud Stephanum de urbibus, una in Macedonia, altera in Syria, quae haec nostra, quam et Beroen dictam ait. De Macedonica Plinius, lib. IV, cap. 10; de Syriae Beroea idem, lib. V, cap. 26: « Infra Palmirae solitudines Stelendena regio est, dictaeque jam Hierapolis ac Beroea, et Chalcis.
 
 
-[0413D] {#pl.74.0413d}
+[413D] {#pl.74.413d}
 BIRRUS. Vita Pelagiae, cap. 12: « Induit se tunicam tricinam et birrum sancti Nonni episcopi. » Heraclides, cap. 51, de Athanasio episcopo: « Tunica ille tantum sua, birroque vestitus. » Unde constat birrum fuisse vestem episcopalem, quod etiam clarum ex Actis sancti Cypriani: « Exuit se lacernum birrum, quem indutus erat. » Baronius, tomo II, anno Christi 271, Dionysii papae 1, Valeriani et Gallieni impp. 7, haec de birro ad eum locum notat:
 In quo illud imprimis animadvertendum, non simpliciter dici birrum, sed lacernum birrum; licet Sulpicius Severus, dialog. 1, cap. 14, birrum a lacerna, utroque tamen existente habitu clericali, distinguat, cum invehitur in voluptuosos clericos, dicens: « Haec charis viduis ac familiaribus mandat tributa virginibus; illum ut birrum rigentem, haec ut fluentem texat lacernam. » At primum quod attinet ad lacernam, si ethnicos consulas, reperies eam breve fuisse indumentum ad arcendam pluviam, ut ex his quae Cicero, Philip. II, ac Plinius, lib. XVIII, capite 25 tradunt, evidenter apparet. Porro ad humeros brachiaque tegenda fuisse compositum ejusmodi vestimenti genus, docet Festus Pompeius, in verbo Lacerna; dum de lacerna agens, ait eam minorem fuisse capitio; capitium vero ait Varro, de Ling. Lat. l. IV, fuisse muliebre pectoris indumentum, ita dictum, quod pectus capiat, et comprehendat brachia; quae enim sine eis incedebant, pectore et brachiis erant apertis. Super tunicam vero superduci lacernam, Gellius, lib. XIII, cap. 20 testatur, cum ait: « Cum me praesente discipulos quosdam suos senatores vidisset die feriato tunicis et lacernis indutos, et gallicis calceatos: Equidem, inquit, maluissem vos togatos esse: pigitum est cinctos saltem esse et penulatos.
 
 
-[0414B] {#pl.74.0414b}
+[414B] {#pl.74.414b}
 Quod vero habent Acta lacernum birrum, vox birrum ad colorem pertinet; nam notat Festus in verbo Birrum, apud antiquos rufum colorem dictum esse birrum. Ac proinde lacernam rufi fuisse coloris. Sive dicere velimus lacernum birrum, hoc est sericum; βήρους enim veteres dixere serica, ut Zonaras et Theodorus interpretantes duodecimum canonem Gangrensis concilii tradunt. Vide Cujacium, in l. IV Cod. De vest. holoser., lib. XI; sive magis placeat lacernum birrum significare birrum ipsum in modum lacernae compositum. (Porro birrus et birrum masculino et neutro genere dictum reperitur.) Utcunque sit, constat quidem testimonio sancti Augustini, etiam clericos in Africa uti consuevisse linea atque birro, sed episcopos birro pretiosiore. Nam eo sermone, quo clericorum suorum disciplinam componit, haec ait serm. de divers. 50: « Nemo det birrum, vel lineam tunicam, seu aliquid, nisi in commune; de communi accipiam mihi ipsi. » Et paulo post: « Offeratur mihi verbi gratia birrum pretiosum, forte decet episcopum. quamvis non deceat Augustinum, » id est, hominem pauperem, de pauperibus natum. Utuntur ex institutione sancti Augustini regulares tunica linea, atque cum volunt, diebus praesertim solemnibus, in Italia etiam birro, quem in Hispania semper gestant. Eamdem quoque consuetudinem viguisse in Ecclesia Orientali, ut episcopi super tunicam birro induerentur, ex iis quae scribit Palladius in Lausiac., cap. 51, de sancto Athanasio episcopo Alexandrino possumus intelligere dum ait, eum tunica birroque vestitum secessisse. Meminit et Gregorius Turonensis de sancto Britio, qui ardentes prunas in birro suo posuit, ad declarandam sui animi innocentiam.
 
 
-[0414D] {#pl.74.0414d}
+[414D] {#pl.74.414d}
 Caeterum propter ejus indumenti brevitatem, Venantius Fortunatus nominat birrum ipsum palliolum, cum agit de sancto Germano Parisiorum episcopo visitante Clotharium regem; atque de ipso rege ait: allambit sancti viri palliolum.
 
 
-[0415A] {#pl.74.0415a}
+[415A] {#pl.74.415a}
 Quod vero sanctum Gangrense conc., cap. 12, monachos Eustachianos incedentes palliatos, atque damnantes birris utentes, anathematis sententia perculerit, non placet quod per birrum alii interpretati sunt vestem pretiosam simpliciter, sed potius quod illi amicti pallio sui longitudine et latitudine diffluente, eos damnarent, qui birro nempe breviori uterentur indumento: quod vile vel pretiosum (ex sententia Augustini superius recitata) ad libitum cujusque esse potuisse, certissimum est; pretiosiores vero fuisse birros Atrebatenses et Canusinos, Flavius Vopiscus in Carino testatur. Cum itaque eadem Acta Cypriani passionis habeant, ipsum lacernum birrum complicuisse, et ad genua posuisse, illud fuisse perbreve, ac parvi negotii operam egisse demonstrant; nam non sic de tunica eum fecisse, sed diaconis dedisse tradunt.
 
 
-[0415B] {#pl.74.0415b}
+[415B] {#pl.74.415b}
 Ex his itaque jam exploratum haberi videtur episcoporum fuisse antiquum habitum, ut post vestem superinduerent lineam, et desuper eam solutam tunicam, ac demque numeros tantum tegens et brachia lacernum birrum: quo genere indumenti hodie videmus uti S. R. E., cardinales, atque episcopos illos, qui ex regularibus ad eam dignitatem provecti sunt. Romanum vero pontificem birro absque tunica super lineam, sed serico atque rufo, interdum vero albo, pro temporis ratione. Porro ex dignitatis ordine birrum pretiosius fuisse, ex Augustini sententia dictum est. Hactenus Baronius.
 
 
-[0415C] {#pl.74.0415c}
+[415C] {#pl.74.415c}
 1018 In Palladio nostro bis terve birrum occurrit, uti, cap. 83: pallium gestabant et byrrum. Ubi Graece est, τριβωνοφόροι καὶ βυῤῥοφόροι. Hervetus Latine extulerat, qui pallium gestabant et pileum. In Editione Lugdunensi legebatur, καὶ κιῤῥοφόροι. Et in notis suis Meursius ex conjectura corrigit σκιῤῥοφόροι: fortasse, ait Fronto noster, quia scholiastes Aristophanis exponit σκιῤῥὸν τὸ ῥυπῶδες τῶν τυρῶν; et apud Eupolidem, βαδίζει σκιῤῥὸν ἢμφιεσμένη,, ut hic dicuntur σκιῤῥοφόροι, qui sordidis vestibus amicti; sed emendationem e Regio Ms. erutam βυῤῥοφόροι, confirmat Heraclidis interpres: « Concurrentes omnes simul, quoscunque palliis, quoscunque cernimus birrhis esse vestitos; » deinde quod dixerit convenisse primates illius oppidi; postremo, quod quosdam philosophorum dicat unum ei solidum dedisse, ac proinde non omnes viles homines ibi et abjectos fuisse constet.
 
 
-[0415D] {#pl.74.0415d}
+[415D] {#pl.74.415d}
 Item, cap. 136, de sancto Athanasio: accepto suo stichario seu tunica, et birro. Hervetus verterat, accepto suo stichario et cereo. Graece est, λαβὼν ἑαυτοῦ τὸ στιχάριον καὶ τὸ βίῤῥιον. Hervetus κηρὸν fortasse legerat.
 Alia de birro addi possent, sed haec nunc sufficiant. Quod ad birrum canonicorum regularium attinet, hoc, opinor, intelligit Glossarium Camberonense manuscriptum: « Birrus planeta, pallium villatum, mantellum fimbriatum. » Hoc habitu in Belgio utuntur canonici regulares, qui vel solus cum linea tunica eos ex divi Augustini instituto esse declarat, cum ille suos clericos linea et birro ornarit, ut constat ex ejus Sermone 50 de diversis.
 
 
-[0416A] {#pl.74.0416a}
+[416A] {#pl.74.416a}
 BISACUTUS. Vide dicta ad Vitam Antonii cap. 25, et Frontonii cap. 1. Vita Antonii: « Ut sarculum sibi bisacutum cum frumento deferret. » Ita distinguendum eum locum in notationibus monui. Sic in Vita Frontonii, cap. 1: « Deferentesque ad eremum secum parva olerum semina, et bisacutos parvosque sarculos. » Glossarium Camber. Ms. « Bisacuta, ferramentum quoddam utrinque incidens. »
 BRUCHIUM. Vita Hilarionis, num. 33: « Divertit ad quosdam fratres notos sibi in Bruchio, haud procul ab Alexandria. » Et post pauca: « De Bruchio per inviam solitudinem intravit Oasim. » Eusebius, in Chronico, anno 1 Claudii, ante Aurelianum: « Alexandriae Bruchium, quod per multos annos fuerat obsessum, tandem destruitur. » Ammianus, lib. XX: « Alexandria, etc., amisit regionum maximam partem quae Bruchion appellatur, diuturnum praestantium hominum domicilium. » Epiphanius, libro De ponderibus et mensuris locum Bibliotheca a Philadelpho structa insignem fuisse indicat. Erat enim ibi Musium. Spartianus in Hadriano: « Apud Alexandriam in Musio multas quaestiones professoribus proposuit. »
 
 
-[0416B] {#pl.74.0416b}
+[416B] {#pl.74.416b}
 Quod Scaliger ad Eusebium, supra, ait Βρουχεῖον ante ῥακῶτιν dictum, sine auctore asserit. Ipsa Alexandria ita dicta est, teste Stephano.
 
 
-[0416C] {#pl.74.0416c}
+[416C] {#pl.74.416c}
 Originationem ejus venatur Casaubonus, ad Hadrianum Spartiani, quasi olim dictum fuerit Πυρουχεῖον, quam vocem integram servat Eusebius, Historiarum lib. VII, cap. 32, ubi Christophorsonus interpres, quia corrupte legerat τοῦ πυροῦ χρείας οὔσης, verterat, cum ibi magna esset frumenti inopia. In Vita Apollonii Grammatici Alexandrini dicitur Προυχεῖον. Notum litteras β et π invicem permutari. Atque ita Bruchium fuerit Alexandrinis, quod Prytaneum Atheniensibus, videlicet πυροῦ ταμιεῖον: frumenti reconditorium.
 BRUMOSUM. Varie hoc scriptum, nunc brumosum. nunc bromosum, nunc bramosum. Ruffinus, lib. III, n. 39: « Et cum feteret brumosa aqua odore, non permittebat ut aliam aquam mutarent. » Palladii Lausiaca, in appendice, ex veteri interprete: Per biennium enim manus meae, unde percussi quasi faciem ejus, fetorem et brumum sufferre non poteram. » Glossae Isidori: Brumosus, annosus, resinosus. Item: Brumalia, resinosa pluvia. Item: Bromosa immunda. Turnebus, lib. XXVIII Adversar., cap. 5, citat ex Onomastico perantiquo Petri Danielis: Bramosa, immunda additur: quod verbum Graecae linguae est. Zeno, Veronensis episcopus, in Exodum, serm. 8: « Quis non intelligit, fratres, illud Pascha non esse, sed bramosum latronis cruenti convivium? Idem, serm. in Psal. XLIX: « Si diis corporalibus convenit sacrificium corporale, utique et spiritale Dei sacrificium est necessarium: spiritale, quod non ex sacculo, sed ex corde profertur, quod non bramosis pecudibus, sed suavissimis moribus comparatur. »
 
 
-[0417A] {#pl.74.0417a}
+[417A] {#pl.74.417a}
 BUCCELLATUM. Panis biscoctus, seu ξυρὸς ἄρτος, siccus panis, qui eremitis et militibus in usu erat, quia diutius durat. Heraclides, cap. 6: « Confractum atque in partes redactum modicas buccellatum in lagenas misit. » Ammianus, l. XVII: « Frumentum, ex eo quod erat in sedibus consumendum, ad usus diuturnitatem excoctum, buccellatum ut vulgo appellant, humeris imposuit libentium militum. » L. VI Codicis Theodosiani, De erog. milit. annon.: « Expeditionis tempore buccellatum, ac panem, vinum quoque atque acetum, sed et laridum, carnem vervecinam etiam milites nostros ita solere percipere. » Spartianus, in Pescennio Nigro: « Idem pistores sequi expeditionem prohibuit, buccellato jubens milites et omnes contentos esse. » Vulcatius, in Avidio Cassio: « Et praeter lardum ac buccellatum atque acetum, militem in expeditione portare prohibuit. » Constantinus,περὶ θεμάτων· Βούκελλος τὸ κρικελλοειδὲς ψωμίον καλεῖται : « Buccellus orbiculatum frustrum vocatur. » Mauritius, in Tacticis: Χρὴ ἐν ἡμέρα πολέμου, ἐν ταῖς σέλλαις ἐπιφέρεσθαι ἕκαστον στρατιώτην ὕδωρ καὶ Βουκελάτα: « Die belli debet quisque miles aquam et buccellatum in sellis secum ferre. »
 
 
-[0417B] {#pl.74.0417b}
+[417B] {#pl.74.417b}
 Ab hoc pane expeditionali seu buccellato eleganter panem, quem benedictionis loco transmittebant, vocarunt Paulinus et Therasia ad Romanianum epistola 36, apud Augustinum: « Ne vacuum fraternae humanitatis officium videretur, de buccellato Christianae expeditionis, in cujus procinctu quotidie ad frugalitatis annonam militamus, panes quinque tibi pariter, et filio nostro Licentio misimus. »
 
 
-[0417C] {#pl.74.0417c}
+[417C] {#pl.74.417c}
 BUCOLIA. Vita Antonii, cap. 24, ubi Latine est pastoralia, Graece est Βουκολία. Hieronymus, in Vita sancti Hilarionis, cap. 36, servavit Graecum vocabulum: « ad ea loca quae vocantur Bucolia. » Heliodorus:Βουκολία σύμπας κέκληται πρὸς Αἰγυπτίων ὁ τόπος : « Bucolia apud Aegyptios dictus est totus locus, » videlicet, ad lacum, quod praecessit. Locus hic erat apud Alexandriam juxta mare sub rupibus. Vita sancti Marci post Abdiam, anonymo auctore: « Marcus iterum Alexandriam venit, et reperit fratres multiplicatos in gratia et fide Domini, ecclesiamque constructam ab eis in loco qui vocatur Buculus, id est, Bubulci, juxta mare sub rupibus. » Hinc Bucolici milites Capitolino, in Marco Antonino: « Per Aegyptum Bucolici milites gravia multa fecissent. »
 
 
-[0417D] {#pl.74.0417d}
+[417D] {#pl.74.417d}
 BUDA. Pelagius, libello X, num. 76. « Videns autem 1019 Aegyptius vestitum mollibus rebus, et budam de papyro, et pellem stratam sub ipso. » Glossae Isidori: Buda, historia. Non legendum, storea? Sic ex veteri Spania, addito seu praefixo hi fecere Hispania. Glossarium Camberonense ms.: « Buda, stramentum lecti de biblo, id est, papyro. » In Glossis Isidori etiam invenio: « Buda, ornamenta regalia vel camelorum. » Idem, « Bulla, stramenta regalia. » Quod vero in manuscripto Camberonensi Glossario etiam est, Buta, historia, puto corrigendum, Buda, storea. Donatus, in l. II Aeneid., ad versum, obscurus in ulva, notat: Ulvam plerique eam dicunt esse, quam vulgo budam appellant. » Sic in Papia: Buda, storia. Forte hoc postremum Buta ortum ex Buta historico, cujus meminit Arnobius lib. V: « Sicut suis scribit in Causalibus Butas. » Forte Teutonibus id est, lectus, a buda, quod olim storeis incubarent.
 
 
-[0418A] {#pl.74.0418a}
+[418A] {#pl.74.418a}
 BULLA et BULLARE. Vitae Basilii cap. 10: « Et plumbo bullavit chartam illam. » Vitae Joannis Eleemosynarii cap. 51: « Non potes scribere, et bullare, et afferre mihi? » Et post: « Dat ei proprium pictacium bullatum. » Glossarium Camberonense ms.: « Bullae, cerae sigillatae. » Idem: « Bullare, sigillare. » Sic et posterioribus Graecis βούλλα et βουλλεύειν. Vide Glossarium Graecobarbarum Meursii.
 
 
-[0418B] {#pl.74.0418b}
+[418B] {#pl.74.418b}
 CAMELAUCHIUM. Vita Mariae neptis Abrahae, cap 5: « Camelauchium quoque longum capiti suo, ut facies ejus velaretur, imposuit. » Et cap. 9: « Auferens quoque camelauchium a capite suo. » Verbum hoc saepe in Manuscriptis et primis Editionibus depravatum, in quibus fere calemanchus, vel calamancus. Unde in Glossis Isidori: « Galeros, calamancos. » Lege, camelauchios. Similiter apud Bedam, de Tabernac., libro III, cap. 8: « Super caput autem gestat pileum in modum parvuli calamaci, sive cassidis, quod extenditur supra summitatem capitis. » Lege, camelauchii. Frequenter posteriori aevo consonantes vel inter se commutabant vel postponebant. Sic fere semper in Manuscriptis corcodrillus, pro crocodilus. Sed καμελαύχιον, vel καμαλαύκιον rectum esse suadet originatio apud Etymologicum: Καυσία εἴρηται μὲν καμελαύκιον, παρὰ τὸ ἐλαύνειν τὸ καῦμα. « Causia dicitur camelaucium, quod arceat calorem. » In Glossario Camberonensi manuscripto est: « Camelaucus, vestimentum papae; » et Calamaucus, pileus similis tiarae. » Occurrit aliquoties apud Suidam καμελαύχιον, vel καμμελαύκιον. In Hesychio verbo Τιάρα babes etiamκαμελαύχιον, uti et apud scholiasten Aristophanis ad Acharnenses.
 
 
-[0418C] {#pl.74.0418c}
+[418C] {#pl.74.418c}
 CAMISIA. Palladius, cap. 149: « Cum eam suis vestibus induisset, tunica, camisia, et chlamyde, et omnibus virilibus. » Graece ibi καμισίοις. Glossae Basilicorum:Καμίσιον, ὁ ἐπὶ καμάτων χιτών. Isidorus, lib. XIX Orig., cap. 22: Camisias vocamus, quod in his dormimus in camis, id est, in stratis nostris. » Id est, indusium vel lintea sindon. Idem, ibidem, c. 21: « Poderis est tunica sacerdotis linea, corpori astricta usque ad pedes descendens. Haec vulgo camisia vocatur.--Ad Palladii locum de milite proprie facit Hieronymus epist. 128: « Solent militantes habere lineas, quas camisias vocant, sic aptas membris et astrictas corporibus, ut expediti sint vel ad cursum vel ad praelia, dirigere jacula, tenere clypeum, ensem librare, et quaecunque necessitas traxerit. » Item Beda, De tabernaculo: « Quia solent milites habere lineas, quas camisias vocant. » Eadem vox saepius occurrit tam pro camisia vulgari, quam pro linea eximie ornata. Victor, De persecutione Wandalica, lib. I: « Atque de pallis altaris, proh nefas! camisias sibi et femoralia faciebant. » Beda in Martyrologio: « Ita ut impii Ariani de ipsis palliis altaris camisias sibi et femoralia facerent. » Bonifacius papa, lib. II Histor. Anglic., apud Bedam, cap. 10: « Praeterea benedictionem protectoris vestri beati Petri apostolorum principis, vobis direximus, id est camisiam cum ornatura in auro unam. » Vita Otthonis episcopi: « Camisias aurifrigio in ora capitii, et sutura humerali atque brachiali curari iis fecit. »
 
 
-[0419A] {#pl.74.0419a}
+[419A] {#pl.74.419a}
 CAMPANA, tintinnabulum armentorum gregibus appendi solitum. Vita Frontonii, cap. 8: « Sed campanae sonitum audire non potuit perstrepens sonus hymnorum. » Cujus rei varii auctores meminere. Phoedrus, lib. II: Clarumque collo jactans tintinnabulum. Paulinus, Natali 6 sancti Felicis: . . . . ut praesepia vidit Nuda boum, et nullos dare tintinnabula pulsus; Excussa ut cervice boum crepitare solebant, Mollibus aut lentis cava linguis aera ferire. Endeleichus Rhetor, De mortibus boum: Plaustris subdideram fortia corpora Lectorum, studio quo potui, boum, Queis mentis geminae consona tinnulo Concentu crepitacula. Sidonius, lib. II, epist. 2: « Inter greges tintinnabulatos per depasta buceta reboantes. »
 
 
-[0419B] {#pl.74.0419b}
+[419B] {#pl.74.419b}
 Fortunatus, lib. II, de sancto Medardo: Tintinnum rapit alter inops, magis improbus ille, Qui jumentorum cella tenere solet. Legis Gothorum lib. VII, tit. 2, 11, Antiq.: « Si quis tintinnabulum involaverit de jumento vel bove. Legis Burgundionum tit. 4, § 5: « Qui tintinnum caballi vel bovis furto abstulerit. » Idem Legis Boiariorum cap. 8, tit. 11, § 1.
 
 
-[0419C] {#pl.74.0419c}
+[419C] {#pl.74.419c}
 Cur pecoribus tintinnabula fuerint apposita, varia est opinio, quibusdam censentibus id factum ad feras novias arcendas; aliis, ad deprehendendum quibus locis nemorum pascant; aliis, ut pinguescant facilius, quod existiment pecora harmonia oblectari; aliis, ornatus gratia. Ex hac Vita videtur colligi id factum, ut eminus audirentur in deserto ab hospitibus cameli, qui necessaria deferebant, ut et hospites iis strata aptarent. Vide Hieronymum Magium, libello De tintinnabulis, cap. 8
 Vide quoque Joannem Stephanum Durantum, lib. I De ritibus ecclesiae, cap. 22, de campanis seu tintinnabulis sacris agentem.
 
 
-[0419D] {#pl.74.0419d}
+[419D] {#pl.74.419d}
 CAMPANA STATERA. Vita Joannis Eleemosynarii cap. 3: « In una campana statera. » A Campania regione Italiae ita dictam vult Isidorus, lib. XVI Orig., cap. 24. Ex quo videtur sua hausisse Papias vocabulista: « Campana ponderatio. Haec tamen duas lances non habet, sed est nigra signata libris et unciis. Unicuique autem ponderi certus est modus propriis nominibus designatus. Dicta, quia prius in Campania reperta est. » Ubi pro nigra lege virga ex Isidoro. Hinc apud posteriores scriptores Campana et Καμπανὸς absolute pro statera usurpata. Glossae Graecolatinae,Καμπανὸς, stater. Glossae Arabicolatinae, Campana, statera. Unde καμπανίζειν, ponderare apud Nicetam in Alexio Angelo, lib. III, et Myrepsum, lib. de Malagm., c. 21; et καμπανιστικὸν, quod libripendi publico solvebatur, apud Phranzem, Chronici lib. III, cap. 24. Item παρακαμπάνισμα, injusta ponderatio, apud Nicetam, libro II, in Andronico. Vide Meursium, supra.
 
 
-[0420A] {#pl.74.0420a}
+[420A] {#pl.74.420a}
 CANCELLARIUS. Vita Joannis Eleemosynarii, cap. 3: « Mittens oeconomos et cancellarios, et reliquos quibus erat dispositio civitatis credita. » Et cap. 23: « Convocat per cancellarium suum monachum. » Hinc apparet non palatinos tantum, quod nimis quam notum, sed et ecclesiasticos fuisse cancellarios. Hincmarus, epist. 3, c. 16: « Apocrisiarius autem, quem nostrates capellanum vel palatii custodem appellant, omnem clerum palatii sub cura et dispositione sua regebat. Cui sociabatur summus cancellarius, qui a secretis olim appellabatur. »
 
 
-[0420B] {#pl.74.0420b}
+[420B] {#pl.74.420b}
 CANDIDATUS. Vitae Hilarionis, num. 22: « Candidatus Constantii imperatoris. » Certum militiae genus candidati, scutarii fere protectoresque principum. Ammianus, lib. XXV: « Cum Julianus inter belli discrimina versaretur, clamabant hinc inde candidati, quos disjecerat terror, ut fugientum molem tanquam ruinam male compositi culminis declinaret. » Victor Tunnunensis, in Chronico: « Cui nepos 1020 Justinianus vocabulo fuit, candidati militia functus. » Duplex horum schola, seniorum et juniorum. Vide Fastos Siculos et Cedrenum.
 CANTHELIUM. Joannes Moschus, Prati spiritualis cap. 107: « Portabat canthelium capientem amphoras quatuor, ferebatque aquam in monasterium. » Graece est, κανθήλια. Erat genus clitellarum ad aquam ferendam, quod utrinque asini gestant. Nam κανθήλια clitellae sunt.
 
 
-[0420C] {#pl.74.0420c}
+[420C] {#pl.74.420c}
 CARABUS. Joannis Moschi Pratum spirituale, cap. 76: « Ecce ego ascendo in carabum. » Isidorus, Origin. lib. XVIII, cap. 1: « Carabus parva scapha, ex vimine facta, quae contexta crudo corio, genus navigii praebet. » Papias vocabulista: « Carabus, navicula discurrens in Pado, id est, linter. Est autem ex vimine et corio. » Glossarium Camberonense.
 CANONARCHOS, id est, praefectus Canonis, qui lignum pulsare solebat, ut convocaret fratres ad collectam. Joannes Moschus, lib. X Vitarum Patrum, cap. 50: « Cum quadam nocte surrexissem, ut pulsarem signum (ea quippe cura mihi ut canonarchae injuncta fuerat, ut excitarem fratres ad collectam). Graece est: Ὅτι ἐν μιᾶ νυκτὶ ἢγέρθην, ἐφ ὧ κροῦσαι τὸ ξύλον (ἤμην γὰρ Κανόναρχος). Idem, cap. 11: Καὶ κρούσαντος Κανονάρχου τὸ ξύλον, ἐφ ὧ πάντας τοὺς ἀδελφοὺς συναχθῆναι. » Cum pulsaret praefectus canonis lignum, quo fratres omnes convenirent.
 
 
-[0420D] {#pl.74.0420d}
+[420D] {#pl.74.420d}
 CARACALLA. Vestis genus. Palladius, cap. 117: « Fortis mulier induta servili caracalla. » Graece, παιδαρίου καρακαάλιον. Eucherius, De vest.: « Ephod vestis sacerdotalis, quae superindumentum vel humerale appellatur. Est autem velut in caracallae modum, sed sine cucullo. » Glossarium Graecolatinum: Καρακάλλιον, Caracalla. Spartianus, in Caracalla imp.: « Ipse Caracalli nomen accepit a vestimento, quod populo dederat, demisso usque ad talos. » Xiphilinus, in Caracalla: « Proprium genus vestimenti in modum penulae (μανδύης) excogitavit. » Beda, De gestis Anglorum libro I, cap. 7: « Mox se sanctus Albanus pro hospite (qui clericus erat) ac magistro suo, ipsius habitu, id est, caracalla, qua vestiebatur, indutus, militibus exhibuit. » Ms.: « Carabus est quaedam navicella. »
 
 
-[0421A] {#pl.74.0421a}
+[421A] {#pl.74.421a}
 CARICAE. Hieronymus, in Vita sancti Pauli primi eremitae, num. 6: « Quinque caricis per singulos dies sustentabatur. » Item, in Vita sancti Hilarionis, num. 5: « Herbarum ergo succo, et paucis caricis, post triduum vel quatriduum deficientem animam sustentabat. » Interpretantur caricas esse ficus siccas. Certe ex ficuum genere caricas esse docet Plinius, libro XIII, cap. 5: « Syria praeter hanc peculiares habet arbores. In nucum genere pistacia nota. Prodesse adversus serpentium traduntur morsus, et potu et cibo. In ficorum autem, caricas, et minor ejus generis, quae cottana vocant. »
 
 
-[0421B] {#pl.74.0421b}
+[421B] {#pl.74.421b}
 CARTICA. Pelagius, lib. V, libello X, n. 76: « Videns autem Aegyptius vestitum mollibus rebus, et budam de papyro, et pellem stratam sub ipso, et modicum capitale de cartica sub caput ejus. » An cartica est linum? Nam quod in Vita Onuphrii apud me Ms. est: Operabar cum fratribus charsicariam, de eadem re hic, lib. VI, apud Joannem, libello III, n. 2, est: et opus meum erat lini textura. Sane linum cervicali convenit. Quare in Vita Onuphrii vel carticariam legendum, vel apud Joannem charsica. In excerptis Glossarii Graecolatini, col. 308, Carticula, δεῖπνον.
 
 
-[0421C] {#pl.74.0421c}
+[421C] {#pl.74.421c}
 CAUCUS. Poculi genus esse colligitur ex variis locis. Vita Abrahae, cap. 3: « Caucum quoque permodicum, in quo edere seu bibere solitus erat, habebat. » Glossarium Camberonense Ms.: « Caucum, vas ligneum ad bibendum. » Spartianus, in Pescennio: « Tantae fuit severitatis, ut cum milites quosdam in cauco argenteo expeditionis tempore bibere vidisset, jusserit omne argentum submoveri de usu expeditionali, addito eo, ut ligneis vasis uterentur. » Trebellius Pollio, in Claudio, ex epistola Valeriani: « Item in caucos, et scyphos, et zemas pondo undecim. » Marcellus Empiricus, de medicamentis, cap. 25: « Vermis terrenus effoditur, et in ligneo cauco ponitur. » Hieronymus, libro II in Jovinianum, de Diogene: « Quodam tempore habens ad potandum caucum ligneum, vidit puerum manu concava bibere, et elisisse fertur ad terram, dicens: Nesciebam quod natura haberet poculum. » Apud Ennodium, epigrammate 25, inscriptio est: De cauco cujusdam habente Pasiphaen et Taurum. Eadem inscriptio epigramm. 29. Plerisque locis non recte caveam vel cavum vel glaucus hactenus impressum est. Papias, Caucus vasis genus, ex incorruptis ut apparet exemplaribus olim citat. Occurrit etiam epistola 40, inter Bonifacianas: « Reverentiae vestrae direxit devotio mea caucum argenteum intus deauratum, et duo repta. » Quid reptum sit, dubitat ibi Serarius noster et Gretzerus, lib. II de Benedict., cap. 28. Aliquid suggerit Glossarium Camberonense manuscriptum: « Renones sunt velamina humerorum, intortis villis hispida, quos vulgo reptos vocant, eo quod longitudo villorum quasi reptat. » Occurrit et apud Bonifacium epist. 77: « Misimus vobis parva xenia, id est, reptem ruptilem unam. »
 
 
-[0422A] {#pl.74.0422a}
+[422A] {#pl.74.422a}
 CHAMEUNIAE, id est, humicubationes, Graece χαμαιευνίαι seu χαμευνίαι. Ea vox Latinis auctoribus saepe usurpata. Vita Abrahae, cap. 18: « Chameuniis quoque et contritione corporis nunquam omnino lassatus est. » Vita Mariae neptis Abrahae, cap. 9: « Ubi vigiliae, ubi chameuniae? » Papias: « Cameuniae, storiae lecti. » Item, « Cameuniae, vigiliae in hieme. » Non percepit vim verbi. Hieronymus, in cap. XLI Ezechielis: « Puto perspicuum esse lectori semper angustiora esse quae deorsum sunt in jejuniis, χαμαιευνίαις, et victus continentia. » Idem, in cap. III Amos: « Et percutiet domum hiemalem, eos haereticos qui laborant continentia, et jejuniis, xerophagiis, chaumeuniis; e quibus Tatianus est et Manichaeus? »
 
 
-[0422B] {#pl.74.0422b}
+[422B] {#pl.74.422b}
 CHAEREUM. Vita sancti Antonii, c. 54: « Ad primam mansionem Alexandriae, quae appellatur Chaereum. » Locus fors ab Aegypti civitate ita dictus, nisi haec mansio ipsa sit civitas. Stephanus, De urbibus:Χαιρέου, πόλις Αἰγυπτίου, κατ ἔλλειψιν τοῦ πόλις· τὸ ἐθνικὸν Χαιρεώτης, ὡς Νικεώτης. Hujus idem meminit in Ἀργαίου νῆσος. Procopio, lib. VI De aedificiis. Justin.Χέραιος, Aegypti locus, quod Ortelius esse putat Chercu Antonino, circa Canobum.
 CHALCIDOS EREMUS. Hieronymi habitatio. Vitae Malchi, num. 3: « Perveni tandem ad eremum Chalcidos, quae inter Immas et Berhoeam magis ad Austrum sita est. » Est in Syria. Hieronymus, epist. 43, ad Chromatium, Jovinum et Eusebium: « Nam postquam, Evagrio transmittente, in ea ad me eremi parte delatae sunt, quae inter Syros ac Saracenos vastum limitem ducit. » Idem, epist. 41, ad Ruffinum: « Syria mihi velut fidissimus naufrago portus occurrit. » Idem, praefatione in Abdiam: « Quando ego et Heliodorus charissimus pariter habitare solitudinem Syriae Chalcidis nitebamur.
 
 
-[0422C] {#pl.74.0422c}
+[422C] {#pl.74.422c}
 1021 CHINOBOSCIUM. Vitae Pachomii cap. 5, 40, 53. Rectius scribas Latine Chenoboscium, quod forte ibi anseres pascerentur: quanquam nec inde nomen suum traxisse existimat Stephanus, De urbibus:Χηνοβοσκία, πόλις Αἰγύπτου. Ἀλέξανδρος ἐν πρώτω Αἰγυπτιακῶν. Ἀντικρὺ δὲ τοῦ Διοπολίτου Χηνοβοσκίον, μηδὲν εἰς τὴν προσηγορίαν ἐμφέρουσα· νομὰς γὰρ χηνῶν οὐκ ἂν ἴδη τις οὔσας. « Chenoboscia, civitas Aegypti. Alexander in libro primo Aegyptiacorum. Est e regione Diopolitis nomi, nullam nominationis ejus causam secum ferens. Nec enim umquam ibi anseres pasci quis vidit.
 
 
-[0422D] {#pl.74.0422d}
+[422D] {#pl.74.422d}
 CHOREPISCOPUS. Heraclides, cap. 37: « Erat autem de monasterio Timothei Cappadocis cujusdam chorepiscopi. » In Palladio, cap. 106. Glossarium Camberonense Ms.: « Chorepiscopi dicuntur episcoporum vicarii, qui propter pauperum sollicitudinem in villis et vicis constituti gubernant commissas ecclesias, habentes licentiam constituere usque ad subdiaconos. » De munere eorum vide Baronium, tomo III, anno Christi 357.
 
 
-[0423A] {#pl.74.0423a}
+[423A] {#pl.74.423a}
 CHYDAEUM VINUM. In Palladii Lausiaca, ex veteri interpretatione, in appendice, cap. 20, n. 3: « Accipe tecum unum vasculum Chydaei vini. » Ita ibi legendum existimo pro Chindii, ut in notatione monui. Plinius, libro XIII, capite quarto, de palmis agens et earum dactylis: « Nam quos ex his honori deorum dicamus, Chydaeos appellavit Judaea, gens contumelia numinum insignis. » Idem lib. XIV, cap. 16, agens de vinis factitiis: « Primumque e palmis, quo Parthi et Indi utuntur, et Oriens totus, maturarum quas vocant chydaeas modio in aquae congiis tribus macerato, expressoque. » Chydaei significationi fors lucem dabit locus Exod. I, 7: Filii Israel creverunt, et quasi germinantes multiplicati sunt. Apud LXX est: Οἱ δὲ υἱοὶ Ἰσραὴλ ηὐξήθησαν, καὶ ἐπληθύνθησαν, καὶ χυδαῖοι ἐγένοντο. Arias Montanus vertit: At filii Israel creverunt et multiplicati sunt, et abundantes fuerunt. Ubi Romana Editio habet: et effusi facti sunt, χυδαῖοι ἐγένοντο. Interpres Origenis: et in multitudine magna diffusi sunt. Χυδαῖον saepe significat vulgare, et ex copia vile. Quare admonet Theodoretus, q. 1, non esse hoc loco accipiendum quasi per contumeliam dictum, quemadmodum nonnulli acceperint; sed tantum numerosam multitudinem significare. Ita enim creverunt, inquit, ut per universam illam terram diffunderentur. Aquila ἐξήρποσαν, Symmachusἐξῆρψαν, , erepserunt. Eustathius, in Homerum:Χυδαῖοι, πάλαι ἐλέγοντο οἱ πεπληθυσμένοι, νῦν δὲ οἱ οὐδαμενοί. « Chydaei olim dicti multiplicati, nunc autem nullius pretii. »
 
 
-[0423C] {#pl.74.0423c}
+[423C] {#pl.74.423c}
 CILICENSIS AMPHORA. Palladius, cap. 19, 20: « Postquam amphorae unius Cilicensis aquam bibisset. » Μετὰ τὸ πινεῖν ἀμφορέα Κιλικίσιον ὕδατος. Suspicor maximam amphoram fuisse, nam praecedit: « Trium modiorum panem postquam comedisset, et amphorae, » etc., ut sit proportio aliqua inter tres modios et amphoram unam Cilicensem. Idem, cap. 33: « Cum ergo multa vasa fictilia portasset, » Graecus addit, Cilicensia. Βαστάσας οὖν ἐκεῖνος κεράμια κιλικίσια. Heraclides, cap. 6: « unius amphorae lagenam bibere coegisset. » Ubi quidam Ms., Cilicensis lagenae aquam. Apud Athenaeum, lib. III, Cilicii panes, sunt panes magni, quorum etiam meminit Eustathius ad Homerum. Isidorus, lib. XX Orig., cap. 6, meminit Siculae vasis. Lagena et situla Graeca nomina sunt, inflexa ex parte ut fierent Latina. Illi enimλάγηνος, nos lagenam; illi sicile, nos situlam dicimus. » Papias Vocabulista: « Sicula vas aptum ad vinum vel aquam, a Graeco tractum, id est sicia. » Et ne vitium hic in orthographia suspiceris, legendumque situla, in alio post litterarum ordine situlam ponit.
 
 
-[0423D] {#pl.74.0423d}
+[423D] {#pl.74.423d}
 CINERENTE ET CACCABATE. Pelagius, libell. XV, n. 29: « Bene tibi fecerunt cinerente et caccabate. » Describit seipsum luridum et nigrum. Ibidem, num. 25, de Macario fornicationis falso accusato: « Et appenderunt in collum meum caccabatas ollas, et ansas vasorum. » Paulinus, epistola 12: « Cum aedificia, quae immaculata adhuc operis tui gratia splendent obscurata naeniis insipientiae meae, et (ut digno meis versibus verbo utar) caccabata, ridentibus multis vel nauseantibus confusus aspicies. » Ad quem plura de hac voce diximus.
 
 
-[0424A] {#pl.74.0424a}
+[424A] {#pl.74.424a}
 CLINICUS. Vita Fabiolae, capite 5 et Paulae, capite 4. Capitur hic pro aegro, qui lecto decumbit, nec se movere potest. Plinius, lib. XXV, cap. 5: « Medetur ita morbis comitialibus, ut diximus, vertigini, melancholicis, stomachicis, spasticis, clinicis. » Sic paralyticum Joannis V Cyprianus clinicum vocat epist. 76: « Ego enim, qui clinicum de Evangelio novi. »
 Erant et clinici medici qui lectulis aegrorum assidebant, quo alludit Martialis, lib. I, epigr. 31, ubi Raderum nostrum de hoc medicorum genere vide.
 
 
-[0424B] {#pl.74.0424b}
+[424B] {#pl.74.424b}
 Clinici quoque tempore Cypriani dicebantur, qui morti proximi in lecto baptizabantur. Cyprianus, epistola 76: « Porro autem quod quidam eos salutari aqua et fide legitima Christi gratiam consecutos, non Christianos, sed clinicos vocant. »
 COLOBIUM. Vita Pachomii, cap. 14: « Lebiton autem linea vestis erat, instar colobii. » Ruffinus, hic, libro II, c. 3: « Quibus usus est indui colobiis, quasi saccis lineis. » Glossarium Camberonense manuscriptum: « Colobium, vestis cucullae similis, nisi quod cucullo caret. » Papias Vocabulista: « Colobium genus vestis dictum, quia longum est, et sine manicis. Hoc antiqui utebantur. Sed quia nuditas brachiorum culpabatur, usus colobiorum in dalmaticas est mutatus. » Existimo Colobium dictum aκολοβὸς, quod mutilum esset videlicet manicis. Nicetas, Thesauri orthodoxi lib. I, cap. 39, agens de Scribis Judaeorum: « Dalmatica, quae nunc colobia dicuntur, purpuraque praetexuntur, induti, phylacteria sua ostentabant, breves nimirum chartulas, quibus inscripta lex erat, quas illi pretiosis fasciis ornatas, auroque distinctas, tanquam Judaeorum magistri, deferebant. » Etiam colobiis monachorum signum erat intertextum e purpura. Vide Dorotheum, Doctrina 1. Habes etiam colobium purpuratum, apud Anastasium, in Eutychiano.
 
 
-[0424C] {#pl.74.0424c}
+[424C] {#pl.74.424c}
 CONTERNATIO. Vita sanctae Paulae, num 11 3 : « Segor vitulam conternantem, » id est trimam, Isaiae XV. Papias: « Conternans, vitula tertium agens annum. » Vocabularium Gerardi, de Scheuren: CONTERNANS, die in synen derden iaer is. Vide hanc lectionem accurate explicatam apud nostrum Gabrielem Alvarez in Isaiam. Rarius vocabulum eo significatu. Diu ibi lectum consternantem. Utraque lectio est in Glossario Ms. Camberonensi, « Conternare vel contrenare est tremere. Unde et Segor vitula conternans a Propheta dicitur: Vitula, quia parva; conternans, quia per tremorem terrae saepe subruta. Consternans, repellens, vel cadens. Consternatio dicitur subita concitatio ex aliquo metu, a sternutando dicta. Unde et alii praedictam Segor non conternantem sed consternantem dicunt, quasi ad hostilem adventum repentino timore turbandam. » Aliud est Conternatio Hygino, De limit. constit., videlicet ternorum comparatio: « Quod si illis permissum fuerit ut inter convenientes conternentur, conternati sortiri debebunt, qui tres primam centuriae sortem accipere debeant. Conternationum factarum singula sortibus nomina inscribemus. »
 
 
-[0425A] {#pl.74.0425a}
+[425A] {#pl.74.425a}
 CONTINENTIA IN MATRIMONIO. Frequens ea meliore aevo. Et quidem perpetuae continentiae exempla habes hic in indice, Ammonis cum uxore, Anastasii 1022 et Theogniae, Eucharistii et Mariae, Magnae cum marito, Olympiae cum Nebridio, cujusdam anonymi, qui postea presbyter creatus est, cum uxore. Quibus adde, Pelagii, post Laodicensis episcopi, cum uxore, apud Theodoret., l. IV Hist. Eccles., c. 12; Juliani et Basilissae apud Metaphrasten, 9 Jan.; Zachariae calcearii cum Maria uxore, ut habes in Graecorum Menaeis, 17 Novembris; Caeciliae cum Valeriano nobili Romano, 22 Novembris apud Surium; duorum Amantium apud Gregorium Turonensem, De Glor. Confess., cap. 33; Cononis Isaurici cum Maria conjuge in Menaeis, ut Martii; Eduardi Angliae regis cum conjuge Editha; Henrici imp. Augusti cum Cunegunde uxore, ut habet Surius, 3 Martii; Elzearii comitis Ariani, et Dalphinae, 27 Septemb., apud Surium cap. 32; Edelfridae cum duobus regibus Angliae, apud Bedam, lib. IV Hist. Anglic., cap. 23; Bolestai Pudici Poloniae regis cum Cunegunde. Aliorum aliquot similia exempla vide apud Canisium nostrum, lib. II De Maria virgine, cap. 11.
 
 
-[0425C] {#pl.74.0425c}
+[425C] {#pl.74.425c}
 Temporariae continentiae castimoniam post susceptos liberos coluere Antigonus et Euphraxia, Protocomes cum uxore annis XXX; Pinianus cum Melania juniore, quae in indice Vitarum Patrum vide, quibus addi possunt Andronici et Drusianae, apud Abdiam, libro V, in Actis sancti Joannis evangelistae; Andronici et Athanasiae conjugum anachoretarum, ut habent Menaea, 9 Octobris, cum Martyrologio Romano, et Metaphrastes, 27 Februarii.
 Vide etiam aliquot continentiae in matrimonio exempla apud Joannem Nyder, Formicarii lib. I, cap. 5, et ibi scholiasten Georgium Colvenerium.
 His annumerandi non videntur Macarius Romanus cum sua sponsa in Vitis Patrum, sanctus Alexius cum puella regii sanguinis, apud Surium, 17 Julii, Pharaildis cum Guidone viro nobilissimo, quod consensus mutuus defuerit.
 
 
-[0425D] {#pl.74.0425d}
+[425D] {#pl.74.425d}
 COPADIUM. Pelagius, lib. V, libello IV, num. 63: « Et accipiens archiepiscopus unum copadium, dedit juxta se recumbenti. » Papias: « Copadium particula carnis, quod Graeci copium dicunt. »
 CORONA MARTYRUM. Frequens corona et coronari de martyrio. Vita Antonii, cap. 23: « Episcopo Petro jam ob martyrii gloriam coronato, » Vita Malchi, in prologo: « Per quos Christi Ecclesia nata sit et adulta, persecutionibus creverit, martyriis coronata sit. » Vita Paulae, cap. 27: « Mater tua longo martyrio coronata est. » Vita Pachomii, in prologo: « Simul cum Petro Alexandrinae civitatis episcopo, perpetuas coronas et immortalia praemia sunt adepti. » Martyrologium Romanum, 1 Januarii: « Ibidem via Appia coronae sanctorum militum triginta martyrum sub Diocletiano imp. Et passim apud ecclesiasticos scriptores.
 
 
-[0426A] {#pl.74.0426a}
+[426A] {#pl.74.426a}
 CORONA REDIMIRI. Erat solemne olim tam sponsum quam sponsam corona redimiri. Palladius, c. 8, de Ammone sponso: « Visum est ei et corona redimiri, et sedere in thalamo, » ἔδοξεν καὶ στεφανοῦσθαι. Tertullianus, De corona militis, cap. 13: « Coronant et nuptiae sponsos; et ideo non nubimus ethnicis, ne nos ad idololatriam ducant, a qua apud illos nuptiae incipiunt. » Ita quidem observatum fuit in primitiva Ecclesia, cum periculum esset idololatriae, quod coronae alicui Deo profano sacrae sunt. Postea, semoto periculo, etiam mos hic apud Christianos invaluit, ut hic vides. Claudianus, de nuptiis Honorii: Tu festas Hymenaee faces, tu Gratia flores Elige, tu geminas Concordia necte coronas. Idem exhortans Stiliconem ad nuptias ait: Solitas galea fulgere comas Stilico molli necte corona. Vide plura apud Carolum Paschalium, De coronis.
 
 
-[0426B] {#pl.74.0426b}
+[426B] {#pl.74.426b}
 CRUX E COLLO GESTATA. Leontius, in Vita sancti Joannis Eleemosynarii, de Zacharia ejus discipulo, c. 1: « Abstulit a se quam ferebat crucem argenteam, et dat ei. » Crucem e collo gestavit Procopius seu Neanias martyr tempore Diocletiani, ut testatur Nicephorus, lib. VII, cap. 15, et concilium Nicaenum, Act. 4, et Metaphrastes apud Surium, 8 Julii. Ita et Oresdes miles Christianus, ut habetur in Vita sancti Eustratii martyris et sociorum 13 Decembris, apud eumdem Surium. Vide plura exempla apud Gretzerum nostrum, de Cruce, lib. I, cap. 78, et lib. II, cap. 27. Item lib. II, c. 34, de Encolpio episcoporum, qui cruciculam auream e collo gestant.
 
 
-[0426C] {#pl.74.0426c}
+[426C] {#pl.74.426c}
 CUBA. Vita Pauli primi eremitae, num. 61 in notatione vide et cubam et gubam dici posse (supra, col. 112) . Sic apud Theodoretum Philothei, lib. IX, cap. 13. Macedonius Gubba dictus, quod staret in fossa profunda. « Id autem nomen, inquit, si ex lingua Syriaca in Graecam transferatur, significat λάκκον, id est, lacum. »
 Aliud Cuba vel Cumba Festo: « Cubam Sabini vocant eam quam militares lecticam, unde videtur derivatum esse cubiculum. » In Glossis Isidori est, Cumba, cuneus, ripa. Glossarium Camberonense manuscriptum: « Cuba, extrema pars navis, dicta eo quod incubet aquis. Cumba vero dicitur lectica a cubando. » In iisdem, Gumba, cuneus.
 
 
-[0426D] {#pl.74.0426d}
+[426D] {#pl.74.426d}
 Invenitur et Cubella apud postremissimos scriptores, pro lintre, in quo pasta formari solet. Niderus in Formicario.
 CURARE, id est, ἐνταφιάσειν, curare funus, lavare, ungere, condire aromatibus, et caetera praestare, quae requiruntur ante sepulturam. Palladius, cap. 10: « Quem dum ego curassem, et linteis sancti corpus involvissem, et deposuissem. » Ὃν ἐνταφιάσασα ἐγὼ, καὶ ὀθόναις τὸ σῶμα τοῦ ἁγὶου ἐλίξασα, καὶ ἀποθεμένη. Hervetus verterat: Quem cum ego sepelissem et linteis, etc. Nempe ἐνταφιάζειν, curare funus, credidit idem esse quod θάπτειν, sepelire. Atqui non poterat sepeliri corpus antequam involveretur. Rectus ordo curare, lavare et ungere corpus, linteis involvere, et deponere, seu sepelire. Proprium verbum huic rei funebri curare Latinis, uti Graecis ἐνταφιάζειν.
 
 
-[0427A] {#pl.74.0427a}
+[427A] {#pl.74.427a}
 Quod Gen. I, 2, est Praecepitque (Joseph) servis suis medicis, ut aromatibus condirent patrem; LXX habent: Καὶ προσέταξεν Ἰωσὴφ τοῖς παισὶν αὐτοῦ τοῖς ἐνταφιασταῖς, ἐνταφιάσαι τὸν πατέρα αὐτοῦ. Et praecepit Joseph servis suis funeratoribus, funerare patrem suum; ibi olim erat sepultoribus. Augustinus, in Locut.: Sepultoribus: « Non invenit lingua Latina, quemadmodum appellaret ἐνταφιαστάς. Non enim ipsi sepeliunt, id est, terrae mandant corpora mortuorum, quod non est Graece ἐνεταφίασαν, sed ἔθαψαν. Illi ergoἐνταφιασταὶ id agunt, quod exhibetur corporibus humandis, vel condiendo, vel siccando, vel involvendo, et alligando; in quo opere maxime Aegyptiorum cura praecellit. Quod ergo dicit, etiam sepelierunt, curaverunt intelligere debemus. »
 
 
-[0427B] {#pl.74.0427b}
+[427B] {#pl.74.427b}
 Idem tractatu priore De resurrectione mortuorum, c. 12: « Aegyptii diligenter curant cadavera mortuorum. » Pius episcopus Romanus (ut creditur) ad Justum episcopum Viennensem, epistola 2: « Cura autem sanctorum Martyrum corpora, sicut membra Dei, quemadmodum curaverunt apostoli Stephanum. » Suetonius, Nerone, cap. 49: « Imperavit aquam simul 1023 et ligna conferri curando mox cadaveri. » Spartianus, in Hadriano: « Curasse delicatos, eosdemque sepelisse. » Nisi ille capiendus sit de cura depilatoria catamitorum, legaturque, saepe lisse. Eginhartus, in Vita Caroli Magni: « Corpus more solemni lotum et curatum. »
 
 
-[0427C] {#pl.74.0427c}
+[427C] {#pl.74.427c}
 CURIALIS. Heraclides, cap. 7: « Moyseus servus alicujus curialis erat. » In Palladio, cap. 22, est οἰκέτης ὑπῆρχεν πολιτευομένου τινός. Vetus Palladii Lausiaca, cap. 14: « Moyses servus cujusdam fuit curialis. » Innocentius I, epist. 2, ad Victricium Rothomag. episcopum, cap. 11: « Frequenter quidam ex fratribus nostris, curiales vel quibuslibet publicis functionibus occupatos, clericos facere contendunt. » Sunt curiales qui curiis ascripti erant. Glossae: Curialis, βουλευτὴς, βουλευτικός.
 CYPHONISMUS. Sunt qui cyphonismum velint describi a sancto Hieronymo in Vita sancti Pauli primi eremitae, num. 2: « Martyrem jussit melle perungi, et sub ardentissimo sole, religatis post tergum manibus, resupinari, scilicet ut muscarum aculeis cederet. » Vide Gallonium, De tormentis, cap. 1.
 
 
-[0427D] {#pl.74.0427d}
+[427D] {#pl.74.427d}
 DAEMONUM PRAEDICTIO. Recte de ea ratiocinatur sanctus Antonius, ut habetur Vitae ejus cap. 17. Augustinus vero, tomo III, lib. II de Gen. ad litteram, c. 17, ita ea de re disserit: « Quibus quaedam vera de temporalibus rebus nosse permittitur, partim quia subtilioris sensus acumine, partim quia corporibus subtilioribus vigent, partim experientia callidiore, propter tam magnam longitudinem vitae, partim sanctis angelis, quod ipsi ab omnipotente Deo discunt, etiam jussu ejus sibi revelantibus, qui merita humana occultissimae justitiae sinceritati distribuit. Aliquando autem iidem nefandi spiritus etiam, quae ipsi facturi sunt, velut divinando praedicunt. Quapropter bono Christiano sive mathematici, sive quilibet impie divinantium, maxime dicentes vera cavendi sunt, ne consortio daemoniorum animam deceptam pacto quodam societatis irretiant. »
 
 
-[0428A] {#pl.74.0428a}
+[428A] {#pl.74.428a}
 Idem, tomo III, lib. XII De Genesi ad litt., c. 17: « Caeterum alicubi longe jam facta quod nuntiant, quae post aliquot dies vera esse firmentur, non est mirandum. Possunt enim hoc efficere, non solum acrimonia cernendi etiam corporali incomparabiliter praestantiore quam nostra est, sed etiam ipsorum corporum longe utique subtiliorum mira velocitate. Comperimus etiam in domo constitutum patientem spiritum immundum, dicere solere, quando ad eum venire coepisset ex duodecim millibus presbyter, et per omnia loca itineris ubi esset, et quam propinquaret, et quando ingrederetur, et fundum, et domum, et cubiculum, donec in conspectu ejus astaret. Quae omnia etsi non oculis patiens ille cernebat; tamen nisi aliquando modo cerneret, non tam veraciter enuntiaret. Erat autem iste febriens, et tanquam in phrenesi ista dicebat. »
 
 
-[0428B] {#pl.74.0428b}
+[428B] {#pl.74.428b}
 Idem, tomo III, lib. De divin. daemonum, cap. 4 et 5, praeclare ea de re inquirit.
 Idem, lib. II De civ. Dei, cap. 24, de servo Lucii Pontii per daemonem vaticinantis: « Adjecit arsurum esse Capitolium. Hoc cum dixisset, continuo egressus e castris, postera die concitatior reversus est, et Capitolium arsisse clamavit. Arserat autem revera Capitolium. Quod quidem daemoni et praevidere facile fuit, et celerrime nuntiare. » Sic lib. VIII, cap. 23, docet unde Hermes Trismegistus scire potuerit superstitiones Aegyptiacas auferendas. Et l. IX, c. 22, distinguit inter scientiam daemonum et angelorum, quod angeli « certius temporalia et mutabilia ista noverunt, quia eorum principales causas in Verbo Dei conspiciunt, per quod factus est mundus: quibus causis quaedam probantur, quaedam reprobantur, cuncta ordinantur. Daemones autem non aeternas temporum causas, et quodammodo cardinales in Dei sapientia contemplantur, sed quorumdam signorum nobis occultorum majori experientia multo plura quam homines futura prospiciunt, dispositiones quoque suas aliquando praenuntiant. Denique saepe isti, nunquam illi omnino falluntur. »
 
 
-[0428D] {#pl.74.0428d}
+[428D] {#pl.74.428d}
 DAEMONUM EXSUFFLATIO. Nihil frequentius in sanctorum gestis daemonum exsufflatione, insufflatione, insputatione.
 De exsufflatione habes in Vita Pachomii, capite decimo septimo: « Qui signo crucis frontem suam muniens exsufflavit in eum, moxque fugatus est. » Et capite 48: « Et exsufflans in eum dixit. » Irenaeus, libro primo, capite nono: « Jam vero quaedam ex fidelissimis mulieribus, quae habent timorem Dei, et non sunt seducibiles, quas similiter ut reliquas affectavit seducere, jubens eas prophetare, exsufflantes et anathematizantes eum separaverunt se ab ejusmodi insano. » Quod hic est exsufflantes, Graece apud Epiphamum, haeresi 34, est καταφυσήσασαι. Tertullianus, De idololatria, cap. 11: « Quo ore Christianus thurarius si per templa transibit, quo ore fumantes aras despuet, et exsufflabit, quibus ipse prospexit? » Severus Sulpicius, libro III De virtutibus sancti Martini: « Vidit post tergum ipsius daemonem mirae magnitudinis assidentem, quem eminus (ut verbo, quia ita necesse est, parum Latino utamur) exsufflans, Avitianus se exsufflari existimans: Quid me, inquit, sancte, sic aspicis? Tum Martinus: Non te, inquit, sed eum, qui cervici tuae teter incubuit. » Sic daemoniorum exsufflatio inter caeremonias baptismi apud Dionysium Areopagitam, Hierarchiae Eccles: cap. 2, et passim apud alios ecclesiasticos scriptores: quo respicit divus Augustinus, tract. 11 in Joannem agens adversus Donatistas rebaptizatores, qui semel rite baptizatum exsufflabant, atque ita Christum potius quam daemonem exsufflabant: « Adversus exsufflatores Christi, adversus blasphematores baptismi. » Item: « Quando vident Christum a quo liberati sunt, exsufflari in Christianis? » Quem locum non recte percepit Desiderius Heraldus, Notis ad Minutium Felicem.
 
 
-[0429B] {#pl.74.0429b}
+[429B] {#pl.74.429b}
 De insufflatione Prudentius, in Agone Romani, hymn. 14, vers. 919: Ingressus ille, ut hos paratus perspicit, Insufflat, ipsos ceu videret daemones. Palladius, in Vita sancti Joannis Chrysostomi: « Daemones credentium una insufflatione ligantur. »
 Exsufflatio haec daemonum et insufflatio saepe fiebat cum disputatione. Vitae Antonii cap. 20: « At ego sputaculum maximum in os ejus ingeminans, totum me in eum Christi nomine armatus ingessi. » Unde despuere et exsufflare subinde conjunguntur. Tertullianus, De idololatria, cap. 10: « Quo ore Christianus thurarius si per templa transibit, quo ore fumantes aras despuet, et exsufflabit, quibus ipse prospexit? » Idem, lib. II ad uxorem cap. 5: « Latebisne tu cum lectulum, cum corpusculum tuum signas, cum aliquid immundum flatu exspuis? »
 
 
-[0429C] {#pl.74.0429c}
+[429C] {#pl.74.429c}
 Subinde despuere solitarie ponitur. Tertullianus, De spectac., cap. 13: « Nec minus templa quam monumenta despuimus. » Minutius Octavio: « Deos 1024 despuunt. » Prudentius, libro I contra Symmachum: Quis in urbe Qui Jovis infectam sanie non despuat aram? Unde non mirum Vitae sancti Antonii cap. 20 variam lectionem esse, ut ibi monui, cum Evagrius vertit sputaculum ingeminavi. Ubi in Graeco est ἐνεφύσησα.
 
 
-[0429D] {#pl.74.0429d}
+[429D] {#pl.74.429d}
 DEFENSOR. Vita Joannis Eleemosynarii, capite 5: « Et volentes adire eum, timore cancellariorum et ecclesiae defensorum atque ei astantium prohiberentur. » Et cap. 23: « Ceciderunt eum ecclesiae defensores. » Concilii Chalcedonensis can. 2, qui Graece dicitur ἔκδικος Latine est defensor; et can. 2, 23, habesἔκδικον defensorem ecclesiae Constantinopolitanae. In Codice canonum ecclesiae Africanae, can. 117, habesἐκδίκους σχολαστικούς, defensores scholasticos, id est advocatos. Ut hi erant defensores ecclesiae, ita alii erant defensores in palatio. Vide Codinum, De offic. aulae Constantinopolitanae.
 DEHABERE. Rarius verbum, nec facile obvium. Habes in appendice, in Palladii Lausiaca, ex veteri interpretatione, cap. 13: « Maxime si dehabent et egentiores sunt. » Praeter Hieronymum ibi citatum, usurpant et Aethicus, de Oceani Occidentalis fluminibus, in Tiberi: « Insula vero, quam facit intra urbis portum et Ostiam civitatem, tantae viriditatis amoenitatisque est, ut neque aestivis mensibus, neque hiemalibus pastulae admirabiles herbas dehabeat. »
 
 
-[0430A] {#pl.74.0430a}
+[430A] {#pl.74.430a}
 DEHONESTAMENTUM. Vita Antonii, cap. 30: « Tali dehonestamento corporis plurimum gloriabatur. » Ex Gellio sumptum, ut videbis. Etsi rarius verbum, auctoribus tamen aliquot usurpatum. Salustius, lib. I Historiar.: « Fusidius honorum omnium dehonestamentum. » Tacitus aliquoties usurpat. Occurrit et apud Justinum. Seneca, de Constantia Sapientis, cap. 19: « Contumelias et verba probrosa, et ignominias, et caetera dehonestamenta velut clamorem hostium ferat. » Gellius, lib. II, cap. 27: « Quo ille dehonestamento corporis maxime delectabatur. » Arnobius, lib. II: « Ad vitiorum dehonestamenta traduci. » Trebellius Pollio, in Claudio: « Gallus Antipater ancillariorum et histrionum dehonestamentum. » Ammianus, lib. XXVI: « Ad hoc igitur dehonestamentum bonorum omnium ludibriose sublatus. » Glossae: Dehonestamentum, αἰσχύνη.
 
 
-[0430B] {#pl.74.0430b}
+[430B] {#pl.74.430b}
 Dictum et inhonestamentum. Apuleius, Apologia: « Ne quid maculae aut inhonestamenti in me admittam. » Isidorus, libro II Originum, cap. 21, ex C. Graccho citat: « Pueritia tua adolescentiae tuae inhonestamentum fuit; adolescentia senectutis dedecoramentum; senectus reipublicae flagitium. »
 
 
-[0430C] {#pl.74.0430c}
+[430C] {#pl.74.430c}
 Sic honestamentum Ennodio, lib. II, epist. 1: « Nec magistro opus sit ei quem fecerunt actuum suorum emendationes et honestamenta conspicuum. » Apuleio, Apologia: « Itemque multos philosophos ab ore honestissimos memoriae prodi, qui gratiam corporis morum honestamentis ornaverunt. »
 DIPTYCHUM. Vita Pelagiae, capite 7: « Statim transmisit diptychum tabularum per eosdem pueros. » Graecum verbum diptychum δίπτυχον, Latinis tamen usurpatum, sed saepe apud eos depravatum. Etymologicum:Δίπτυχα, ὄνομα οὐδέτερον. Γέγονε δὲ ἐκ τοῦ δίπτυξ, ἀρσενικοῦ· τοῦτο ἐκ τοῦ πτύσσω τὸ σφαλίζω, πτύξω, πτύξ, καὶ μετὰ τοῦ δύο, δίπτυξ, δίπτυχος κλίνεται καὶ μετάγεται εἰς εὐθείαν· καὶ τὸ οὐδέτερον, τὸ δίπτυχον. Δίπτυχα ποιήσαντες, διπλώσαντης τὴν κνίσαν· νῦν δὲ λέγει τὴν ἐπίπλουν : « Diptycha, nomen neutrum. Fit a masculino δίπτυξ quod fit a verbo πτύσσω, plico. Futuroπτύξω, unde πτὺξ plica, et cum δύο duo δίπτυξ, δίπτυχος flectitur, et traducitur ad rectum casum. Et neutrum diptychum. Diptycha facientes, id est duplicantes arvinam, nunc autem dicit ἐπίπλουν, omentum. » Alludit hic etymologicum ad versus Homeri, de quibus post.
 
 
-[0430D] {#pl.74.0430d}
+[430D] {#pl.74.430d}
 Diptychum igitur hic capitur pro libello duarum plicarum, seu foliorum, seu paginarum, quasi dicas duplices. Unde Ovidio, lib. I Amorum, eleg. 12: Ergo ego vos rebus duplices pro nomine sensi, Auspicii numerus non erat ipse boni. Quas Joannes Wouwerius, ad lib. I Sidonii, epist. 5, non rite refert ad combinas seu diplomata impp.
 
 
-[0431A] {#pl.74.0431a}
+[431A] {#pl.74.431a}
 Sic Martiali, l. VII, epigr. 52, triplices, seu τρίπτυχα a tribus foliis: Bis senos triplices, et dentiscalpia septem. Et eodem libro, epigr. 71: Nec vani triplices, brevesque mappae. Idem, lib. XIV, epigr. 6: Tunc triplices nostros non vilia dona putabis, Cum se venturam scribet amica tibi Sic apud eumdem Martialem, lib. XIV, ep. 4, quintuplices, seu πεντάπτυχα habes: Caede juvencorum domini calet area felix, Quintuplici cera cum datur altus honor.
 Duplex autem fuit diptychorum usus, profanus et sacer. Profani mentio apud veteres, qui ea muneris loco saepe mittebant, maxime in editione munerum. Symmachus, in Auctario epistolarum, epist. 7, quam fratribus scribit: « Religiosum atque votivum est, ut a Quaestoribus candidatis dona solemnia potissimis atque amicissimis offerantur. In eo numero jure censemini. Offero igitur vobis eburneum diptychum, et canistellum argenteum librarum duarum filii mei nomine, qui quaestorium munus exhibuit. » Idem, lib. II, epist. 81, ad Flavianum: « Filius noster Symmachus peracto munere candidati, offert tibi dona quaestoria, et caeteras necessitates nostras pari honore participat. Quaeso igitur ut ejus nomine diptycha et apophoreta suscipere dignemini. » Idem, lib. V, epist. 56, ad Sallustium: « Ad te diptychum candidati, et apophereticum librarum argenti duarum per hominem tuum misimus, approbare cupientes editioni nostrae te animo non defuisse. » Idem, lib. IX, epist. 109: « Non aspernabere, ut existimo, diptychi et apophoretici oblationem. »
 
 
-[0431C] {#pl.74.0431c}
+[431C] {#pl.74.431c}
 Erant diptycha quae muneris loco mittebantur, fere eburnea: quod epitheton etsi non semper additur, tamen subintelligendum videtur. Sic cape diptychum absolute positum apud Symmachum, lib. II, epist. 81. Nam subdit, quasi explicans: « Caeteros quoque amicos eburneis pugillaribus et canistellis argenteis honoravi. »
 Cum eadem principi mittebantur, inaurari solita. Symmachus, lib. II, epist. 81: « Praeterea domino et principi nostro ad referendam largitati ejus sedulam magis quam parem gratiam, auro circumdatum diptychum misi. »
 
 
-[0431D] {#pl.74.0431d}
+[431D] {#pl.74.431d}
 Prohibitum post ne minor consulari magistratus diptycha ex ebore et sportulas aureas daret. L. 1, De expens. ludor., C. Theod., ita constituunt impp. Valentinianus, Theodosius, et Arcadius Augg.: « Illud etiam constitutione solidamus, ut, exceptis consulibus ordinariis, nulli prorsus alteri auream sportulam, diptycha ex ebore dandi facultas sit, cum publica celebrantur officia. Sit sportulis nummus argenteus, alia materia diptychis. » Unde Claudianus, lib. III de laude Stiliconis consulis, ab eo sparsas in populum eboreas tabellas canit: Tum virides pardos, et caetera colligit Austri 1025 Prodigia, immanesque simul Latonia dentes, Qui secti ferro in tabulas, auroque micantes, Inscripti rutilum caelato consule nomen Per proceres et vulgus eunt. Stupor omnibus Indis Plurimus, ereptis elephas inglorius errat Dentibus.
 
 
-[0432A] {#pl.74.0432a}
+[432A] {#pl.74.432a}
 Cur diptycha seu pugillares tabulae in editione munerum dono missa fuerint, equidem nescio. Ludovicus Carrion, lib. II Emendat., cap. 6, supra, existimat ea a quaestoribus candidatis offerri solita, quod iis ipsis essent in usu frequenti. Sed et consules aliique diptycha obtulerunt.
 Videntur diptycha amantium fuisse tabellae. Unde vetus commentator, ad illud Juvenalis, satyr. 9: . . . Et blandae assiduae, densaeque tabellae Sollicitent. ascribit: blandis te epistolis et diptychis sollicitet. Glossarium Camberonense ms.: « Dipticae, dicuntur tabellae, quibus corruptores puellis suis inscribunt amorem. » Papias vocabularista: « Dipticae tabellae, quibus corruptores amorem suum inscribunt puellis. » Apud Ovidium quoque, lib II Amorum, eleg. 15, habes tabellas arcanas ad hanc rem.
 
 
-[0432B] {#pl.74.0432b}
+[432B] {#pl.74.432b}
 Quod Carrion putat diptycha universum fuisse plerumque eburnea, falli eum existimo. Nec enim simile vero, diptycha epistolica, quae vulgo epistolae loco sibi mutuo mittebant, quibusque arcana sua declarabant, fuisse eburnea; sed potius lignea, cera obducta. Unde Ovidius supra amicae suae duplices, seu diptycha, quibus noctem negaverat, exsecrans ait: Quid precer iratus? nisi vos cariosa senectus Rodat, et immundo cera sit alba situ. Unde colligitur lignea fuisse. Et eodem lib. I, eleg. 11, quae priorem praecedit de tabellis suis amatoriis, ait: Subscribam. Veneri fidas sibi Naso tabellas Dedicat. At nuper vile fuistis acer.
 
 
-[0432C] {#pl.74.0432c}
+[432C] {#pl.74.432c}
 Alia erant sacra diptycha, quorum usus erat in Ecclesia catholica, a communi in privatam notionem deflexa.
 Erant igitur haec sacra diptycha duplices tabulae, quarum una parte inscribebantur nomina episcoporum pie defunctorum, altera vero vivorum.
 Et quidem quod mortuos spectat, earum tabularum, quae ἱεραὶ πτυχαὶ ibi vocantur, mentio est apud Dionysium Areopagitam, Eccles. Hierarch., cap. 3, ubi agitur de mysterio synaxeos, sive communionis: Καὶ ἀσπασαμένων ἀλλήλους ἁπάντων, ἡ μυστικὴ τῶν ἱερῶν πτυχῶν ἀνάῤῥησις ἐπιτελεῖται. Quae ita vertit Perionius: « Cum omnes se inter se salutaverunt, mystica sanctorum recitatio fit. » Ambrosius Camaldulensis: « Et cum se mutuo omnes salutaverint, mystica sanctorum recitatio fit. » Uterque omisit vertere vocem πτυχῶν. Rectius igitur Joannes Scotus, vetus Dionysii interpres: « Et omnibus salutantibus inter se invicem, mystica sacrorum voluminum praedicatio perficitur. » Item Joannes Saracenus: « Et osculatis se invicem universis mystica sanctarum tabularum praedicatio perficitur. » Recte ita verterunt, modo per volumina et tabulas intelligant diptycha.
 
 
-[0432D] {#pl.74.0432d}
+[432D] {#pl.74.432d}
 Rursus eodem capite, in Theoria: Ὁ δὲ θειότατος ἀσπασμὸς ἱερουργεῖται, καὶ τῶν ἁγιογράφων πτυχῶν ἡ μυστικὴ καὶ ὑπερκόσμιος ἀνάῤῥησις. Perionius: « Divina autem salutatio, sive osculum, adhibetur, sanctorumque animorum, qui scripti sunt, mystica coelestisque praedicatio. » Ambrosius Camaldulensis: « Porro sacratissima consalutatio idcirco celebratur, sanctorumque descripta nomina mystice et modo supramundano praedicantur. » Clarius veteres interpretes. Joannes Scotus: « Divinissima autem salutatio sancte agitur, et hagiographorum voluminum mystyca et supermundana recitatio. » Joannes Saracenus: « Divinissimum autem osculum sancte agitur, et hagiographarum tabularum mystica et supermundana enuntiatio. »
 
 
-[0433A] {#pl.74.0433a}
+[433A] {#pl.74.433a}
 Iterum in ejusdem capitis theoria, qua hujus rei contemplatio et explicatio continetur: Τῶν δὲ ἱερῶν πτυχῶν μετὰ τὴν εἰρήνην ἀνάῤῥησις, ἀνακηρύττει τοὺς ὁσίως βεβιωκότας, καὶ πρὸς ἐναρέτου ζωῆς τελείωσιν ἀμεταστάτως ἀφικομένους. Quae ita vertit Perionius: « Sanctorum autem animorum, quae post pacem adhibetur, praedicatio eos qui pie sancteque vixerunt, atque ad vitae virtuti consentaneae perfectionem pervenerunt, laudibus afficit. » Rursus hic Perioniusψυχῶν legit pro πτυχῶν. Ambrosius Camaldulensis: « Enim vero sanctorum post pacem illam nominum praedicatio eos praeconio attollit qui pie sancteque vixerunt, atque ad finem usque virtutis vitam constanter, nusquam ab ea deflectendo, tenuerunt. » Clarius Joannes Scotus: « Sacrarum autem tabularum post pacem recitatio praedicat sancte firmatos, et ad strenuae vitae consummationem immutabiliter advenientes. » Item Joannes Saracenus: « Sanctarum autem tabularum post pacem praedicatio praedicat illos qui sancte vixerunt, et ad virtutum vitae perfectionem intransmutabiliter pervenerunt. »
 
 
-[0433C] {#pl.74.0433c}
+[433C] {#pl.74.433c}
 Ut hic habuimus ἱερὰ πτυχά, quae Maximus et Pachymeres scholiastae Dionysii δίπτυχα interpretantur; ita διπτύχων diserta mentio in epistola Aegyptiorum episcoporum ad Anatolium Constantinopolitanum episcopum contra Timotheum invasorem sedis Alexandrinae, quae habetur parte III concilii Chalcedonensis ex Romana editione: « Etiam in venerabili diptycho (in quo piae memoriae transitum ad coelos habentium episcoporum vocabula continentur, quae tempore sanctorum mysteriorum secundum sanctas regulas releguntur) posuit suum nomen et Dioscori, qui sub damnatione anathematis a Deo et universali concilio esse decretus est; et delevit exinde sanctae memoriae et secundum Deum viventis Proterii nomen, regulariter archiepiscopi constituti. » Item in sexta synodo, act. 13: Τοὺς τοιούτους ἐν ἁγία τῆ μνήμη τρεῖς ἄνδρας, τουτέστι Θωμᾶν, Ἰωάννην, καὶ Κωνσταντῖνον συνείδομεν ἐν τῆ αὐτότητι μεῖναι καὶ ἐν τοῖς ἱεροῖς διπτύχοις ἀναφέρεσθαι τῶν ἁγιωτάτων ἐκκλησιῶν: « Hos sanctae memoriae tres viros, id est, Thomam, Joannem, et Constantinum praevidimus in identitate manere, atque in sacris diptychis sanctarum ecclesiarum recitari. » Theoderetus, Ecclesiasticae historiae libro V, cap. 35: Οὗτος τὴν Ἰωάννου τοῦ πάνυ προσηγορίαν πρῶτος τοῖς ἐκκλησιαστικοῖς διπτύχοις ἐνέταξε: « Iste (Alexander Antiochenus episcopus) primus magni Joannis nomen ecclesiasticis diptychis inseruit. » Quod etiam habes in Historia Tripart., lib. X, cap. 25, et apud Georgium Alexandrinum, in Vita Chrysostomi, capite 71. Isidorus, Trimethensis episcopus, in Vita Joannis Chrysostomi: Τὸ ὄνομα Ἰωάννου τοῖς ἱεροῖς ἐγκαθυπογράψαι διπτύχοις: « Nomen Joannis sacris inscribe diptychis. » Innocentius papa ad Arcadium et Eudoxiam, apud Georgium Alexandrinum patriarcham, de Vita Chrysostomi: Προστάξαι δὲ κελεύσατε καὶ τὸ ὄνομα Ἰωάννου τοῖς ἱεροῖς ἐγγραφῆναι διπτύχοις: « Jubete autem Joannis nomen sacris inscribi diptychis. » Epistola Justiniani imperatoris ad quintam synodum generalem, quae est Constantinopolitana II: « Sicut et eos qui injuste condemnati sunt, revocaverunt post mortem, et in sacris diptychis 1026 scripserunt. Quod factum est et in Joanne (Chrysostomo) et in Flaviano religiosae memoriae episcopis Constantinopolitanis. » Citatur can. Sane, 24, q. 1. In Sacramentali Gregorii Magni habes orationem Super diptycha: Memento etiam, Domine, famulorum tuorum, qui nos praecesserunt et dormierunt in somno pacis. » Et in Liturgia sancti Marci: Ὁ διάκονος τὰ δίπτυχα τῶν κεκοιμημένων: « Diaconus legit diptycha defunctorum. » Ad hanc consuetudinem defunctorum nomina in missa recitandi alludit Cyprianus epistola 10, ad Clerum et presbyteros, qui temere pacem lapsis dederant: « Offertur nomen eorum. » Et epistola 66, ad presbyteros, diacones, et plebem Furnitanam: « Neque enim apud altare Dei meretur nominari in sacerdotum prece, qui ab altari sacerdotes et ministros voluit avocare. »
 
 
-[0434C] {#pl.74.0434c}
+[434C] {#pl.74.434c}
 Uti rite defunctorum episcoporum nomina sacris diptychis inscribebantur, ita haereticorum et schismaticorum ex iisdem tollebantur. Justinianus imperator, in Confessione rectae fidei adversus tria capitula, seu in edicto de fide catholica, quod habetur post quintam synodum: Ἀμέλει τοι καὶ πᾶν τὸ πλήρωμα τῆς ἐν Μοψουεστία ἐκκλησίας, ἐν ἧ λέγεται ἐπίσκοπος γεγενῆσθαι, διὰ τὰς βλασφημίας, δι ἅσπερ Ἕλλησί τε καὶ Ἰουδαίοις καὶ Σοδομίταις παρὰ τῶν ἁγίων πατέρων συνηριθμήθη, ἀπήλειψαν ἐξ ἐκείνου τῶν ἱερῶν τῆς ἐκκλησίας διπτύχων τὴν τούτου προσηγορίαν: « Itaque et omnis plenitudo Mopsuestenae ecclesiae, in qua episcopus dicitur fuisse, cum invenisset quod paganis et Judaeis et Sodomitanis a sanctis Patribus connumeratus. est, deleverunt ipsi ex illo tempore e sacris Ecclesiae diptychis ejus nomen. » Justinianus imperator, epistola ad quintam synodum, quae habetur ibi, act. 1, de Theodoro Mopsuesteno: « Propter istas (blasphemias) superioribus temporibus deletum est et nomen ejus e sacris diptychis Ecclesiae, cujus fuit episcopus. » Divalis sacra Constantini Pogonati ad domnum papam Agathonem, quae praemittitur sextae synodo generali, quae est Constantinopolitana III:Πολλὴν γὰρ ἔνστασιν ἡμῖν ἐπόρισαν ὅ τε ἁγιώτατος καὶ μακαριώτατος τῶν ἐνταῦθα πατριάρχης, καὶ Μακάριος ὁ ἁγιώτατος πατριάρχης Θεουπόλεως ἐκβαλεῖν Βιταλιανὸν, τὸν μακαριώτατον ἐκ τῶν διπτύχων, φάσκοντες Ὁνώριον ἐν τοῖς διπτύχοις διὰ τὴν τιμὴν Ἀποστολίκου θρόνου τῆς πρεσβυτέρας Ῥώμης : « Multam enim nobis instantiam fecerunt tam hic sanctissimus ac beatissimus patriarcha, quam Macarius sanctissimus patriarcha Theopoleos, ut ejiceretur Vitalianus beatissimus de diptychis, asserentes Honorium memorari in diptychis, propter honorem apostolicae sedis antiquae nostrae Romae. » Ecclesiastica historia Theodori Lectoris Constantinopolitani, apud Damascenum, oratione 3 De imaginibus: Ε ἰς τοσοῦτον γὰρ ἐλὴλυθε τῆς τόλμης, ὥστε καὶ τὰ τῶν ἐκεῖ γεγονότων μακαρίων ποιμένων ὀνόματα, τῶν ἱερῶν διπτύχων ἀνεῖλε, καὶ τὰς αὐτῶν εἰκόνας καθεῖλε, κατακαύσας τυραννικῶς. Quae Franciscus Zinus Veronensis ita vertit: « Eo vero provectus est audacia, ut beatorum qui illic fuerant episcoporum nomina, sacerdotum geminorum sustulerit, tyranniceque combusserit. » Qui non recte percepit ἱερῶν διπτύχων, quod vertit, sacerdotum geminorum, cum vertendum sit e sacris diptychis, ut recte monuit Jacobus Billius notis ad eam orationem. Sic quod ex eadem historia citatur apud Damascenum:Ἀναθεματίσαι τὰς τῶν ἐπισκόπων εἰκόνας, καὶ τῶν ἱερῶν διπτύχων ἀπαλεῖψαι : « Episcoporum imagines anathemate damnare, et e sacris diptychis delere, » ibi rursus Zinus verterat: sacerdotes geminos delere. Innocentius papa, epist. ad Arcadium imperatorem, apud Georgium Alexandrinum de Vita Chrysostomi, ut Arsacii etiam mortui memoria eradatur:Οὗ τινος οὐδὲ τὸ ὄνομα ἐγγραφήτω [F. ἐγγραφέσθω] τοῖς ἱεροῖς διπτύχοις: « Cujus ne nomen quidem inscribi sacris diptychis censeo. » Anastasius, in Agathone: « Abstulerunt de diptychis Ecclesiarum nomina patriarcharum, velde picturis ecclesiae figuras eorum. » Victor Tunnunensis, in Chronico: « Nomina Proterii et Salafatiatii de ecclesiasticis diptychis tollit, et Dioscori et Aeluri, qui Proterium interfecit, scribit. » Atque hactenus de mortuorum nominibus quae diptychis inscripta.
 
 
-[0435C] {#pl.74.0435c}
+[435C] {#pl.74.435c}
 Vivorum, qui diptychis inscribi solent, meminit Joannes diaconus, in Vita sancti Magni Gregorii lib. IV, capite 23: « Orientales praecipue retinent hactenus sedes, ut in suis diptychis nullius pontificis nomen describant, quousque synodicam ipsius suscipiant; et tandiu defunctum pontificem inter viventes numerent, quandiu successor illius suas litteras studuerit destinare. » Concilium Chalcedonense, act. 11:Ἐδέξατο γὰρ αὐτὸν, καὶ ἐκοινώνησεν αὐτῶ ὁ μακάριος Πρόκλος, καὶ ἐποίησε συνοδικὰ γράμματα, καὶ εἰς τὰ δίπτυχα αὐτὸν ἔταξεν : « Suscepit enim eum, et communicavit ei beatae memoriae Proclus, et fecit synodicas litteras, et in diptychis eum posuit. » Et pleraque priora exempla, quibus post mortem quorumdam nomina e diptychis expuncta docetur, satis ostendunt, dum viverent, diptychis inscripta fuisse. Gregoras, lib. V: Ἐν ταῖς ἱεραῖς ὑμνωδίαις τὸν Πάπαν εἰς τὰ δίπτυχα μνημονεύεσθαι ὁμοῦ τοῖς ἑτέροις τέτταρσι πατριάρχαις: « In sacris hymnodiis mentionem faciunt papae, cum oratio super diptycha recitatur, una cum aliis quatuor patriarchis. »
 
 
-[0435D] {#pl.74.0435d}
+[435D] {#pl.74.435d}
 Uti viventium episcoporum nomina sacris diptychis inserebantur, ita ex iisdem tollebantur quandoque viventium nomina. Proclus, archiep. Constantinopolitanus, ad domnum Antiochenum episcopum, pro causa Athanasii Perrhae episcopi, cujus viventis nomen e sacris diptychis erasum erat, habetur in concilio Chalcedonensi, act. 14: Καὶ τῶν ἱερῶν δέλτων περιελεῖν τὸ ὄνομα τοῦ ἐπισκοποῦντος. Ubi vetus interpres vertit: et episcopi nomen de sacris diptychis abstulisse. Vigilius papa in damnatione Theodori: « Etiam Alexandrinae Ecclesiae sacerdotem fratrem nostrum Zoilum, cujus nomen usque ad memoratum diem communicatum vobis fuerat, diptychis eximentes, Apollinarem quemdam perversorem atque Ecclesiae ipsius adulterum vobis sociastis. »
 
 
-[0436A] {#pl.74.0436a}
+[436A] {#pl.74.436a}
 Nomina viventium, quae sacris diptychis inscribebantur, erant fere episcoporum et patriarcharum, ut passim patet. Quare nescio an referendus sit ad haec diptycha quae altari imponebantur, liber vivorum, seu sacra delta, quorum meminit Dionysius Areopagita Ecclesiasticae Hierar. c. 2, quibus nomina illuminatorum et susceptorum inscribebantur, quae Ζώντων δίπτυχα, vivorum diptycha, vocata esse existimat Pachymeres: Τότε τὴν χεῖρα τῆ κεφαλῆ ἐπιτίθησι, καὶ κελεύει τοῖς ὑπ αὐτὸν πρεσβυτέροις καὶ διακόνοις ἐν δέλτοις ἱεραῖς ἀπογράψασθαι τὰ ὀνόματα τοῦ τε προσελθόντος καὶ τοῦ ἀναδόχου· ταῦτα δὲ, οἶμαι, εἰσὶ τὰ τῶν ζώντων δίπτυχα: « Tunc manum capiti imponit, et presbyteris ac diaconis ipsi subditis, jubet in sacris deltis nomina scribere, tam ejus qui ad baptismum venit, quam susceptoris. Haec autem, opinor, sunt vivorum diptycha. »
 
 
-[0436C] {#pl.74.0436c}
+[436C] {#pl.74.436c}
 Vivorum et mortuorum simul mentionem facit Chrysostomus in Liturgia: Ὁ διάκονος θυμιᾶ γύρωθεν τὴν ἁγίαν τράπεζαν, καὶ τὰ δίπτυχα, τῶν τε κεκοιμημένων καὶ ζώντων, ὡς βούλεται, μνημονεύει: « Diaconus incensat in 1027 circuitu sacram mensam et diptycha; defunctorum autem et vivorum, uti vult, memoriam facit. »
 Permansit hujus rei, tam vivos quam mortuos in missa commendandi, consuetudo in canone missae, cum primo viventium, inde defunctorum mentionem facimus per duplex Memento. Vide Alcuinum, De div. Offic., cap. De celebratione missae, et Florum Magistrum, qui de hoc diptychorum usu eadem habent.
 
 
-[0436D] {#pl.74.0436d}
+[436D] {#pl.74.436d}
 Ex dictis colligitur, non ideo diptycha dicta, quod gemini essent libri, unus viventium, alter mortuorum, ut existimavit Meursius in suo Glossario Graecobarbaro, cum unus idemque liber utrorumque nomina continere potuerit; et solus liber viventium, item solus mortuorum, etiam diptychum sint dicta. Dicta igitur diptycha, quod liber ille duobus foliis seu tabulis constaret, ut supra dixi. Unde et apud Georgium Alexandrinum, cap. 71, supra citato, pro διπτύχοις alia lectio habet διθύροις, quod liber hic duarum quasi januarum seu valvarum esset, seu, ut Ausonius loquitur, bipatens pugillar. Quomodo in Evagrio, lib. VI, Eccl. Hist., cap. 20, ἀμφίθυρον Οὐνικὸν, capio de amphithyro seu diptycho opere Hunico facto; nisi malis de velo cum aliis capere.
 
 
-[0437A] {#pl.74.0437a}
+[437A] {#pl.74.437a}
 Tale ex ebore diptychum vidisse me memini in ecclesia sancti Lamberti Leodii, cui aliquot sanctorum et quorumdam episcoporum nomina inscripta sunt. Videtur ex profano consulari diptycho, qualia in editione munerum amicis mittere consules solent, ut supra attigi, in ecclesiasticum diptychum translatum. Sane nomen Saviniani seu Sabiniani consulis inscriptum habet, qui consul fuit anno Domini 505, continetque varias figuras, quae profanam militiam spectant, cum hac etiam inscriptione: COM. DOMEST. EQUIT. Effigiem diptychi hujus hic subjecissem, si ad me correcta inscriptio transmissa fuisset. Alias forte correctum exprimere dabitur. Et diptycha ecclesiarum fere eborea fuisse, colligere quoque est ex Fortunato, lib. X, carm. 10: Nomina vestra legat patriarchis atque prophetis, Cui hodie in templo diptychus edit ebur. Sane diptycha olim ex praestanti materia fuisse, ita ut capsis includerentur, colligitur ex Ekkehardo Juniore, coenobita sancti Galli, de Casibus monasterii sancti Galli in Alemannia, cap. 5: « Capella citata fit oratorium, in quod invehuntur cruces, et diptychiis capsae, necnon et pene omnis, praeter libros repositorios, ecclesiae thesaurus. » Quae habes Alemannicarum rerum tomo I, parte I. Ubi Goldastus scholiastes per diptycha intelligit libros anniversarios, in quibus eorum nomina perscripta, qui pro suae aliquid animae remedio monachis et clericis legassent, custodiae quorum capsae istae paratae. Dubito an diptycha illa communia mortualia apud monachos ita ornari sint solita, ut inter thesauros numerari possint. Potius per diptycha eo loco intellexerim diptycha sanctorum, vel librum Evangeliorum, vel similes, quorum coopertorium diptychum, seu extremae tabulae egregie ornari solent, auro, argento, figuris, et in processione circumgestari.
 
 
-[0437C] {#pl.74.0437c}
+[437C] {#pl.74.437c}
 Originem hujus rei, nomina, videlicet sanctorum martyrum, imperatorum, pontificum summorum, et aliorum fide ac meritis excellentium virorum sacris diptychis inserendi, et inter hymnodias recitandi, Isaacus Casaubonus Animadversionibus ad Athenaei librum VI, cap. 14, acceptam refert gentilitati Romanae, qui eorum nomina, quos eximio honore vellent decorare, Saliari carmine canenda decernebant. Ita Germanico, inquit, mortuo hic honos inter alios tributus, auctore Tacito, libro II. Et M. quoque Antoninus philosophus, mortuo filio Vero, jussit ut nomen ejus Saliari carmini insereretur, teste Spartiano. Jam olim id Romae institutum, ut ex iis constat, quae de Mamurio Veturio et Lucia Volumnia scribunt Varro, Ovidius, Festus, Plutarchus, et alii. Vetus quoque, inquit, Ecclesia Christiana hunc, ut videtur, morem ad pium usum traduxit. Qua de re, addit, dicemus multa alibi, si vitam Deus produxerit, scitu digna, nec protrita.
 
 
-[0437D] {#pl.74.0437d}
+[437D] {#pl.74.437d}
 Quam vellem Casaubono mentem meliorem fuisse, ne ab ethnicis sacra nostra arcesseret, quam a veteris Testamenti ecclesia, ne Patres ethnicorum magis rituum, quam sacrae legis gnaros observantesque faceret! Meminisset apud magnum Dionysium, quem merito veterem Patrem asserit et aestimat, esse;Σκόπει δὲ, ὅτι καὶ μνημοσύνοις ἱεροῖς ἀνατίθενται, τῆς θείας μνήμης οὐκ ἀνθρωπικῶς ἐν τῆ τοῦ μνημονικοῦ φαντασία δηλουμένης, ἀλλ ὡς ἄν τις φαίη, θεοπρεπῶς, κατὰ τὴν ἐν Θεῶ τῶν τετελεσμένων θεοειδῶν τιμίαν καὶ ἀμετάστατον γνῶσιν. Ἔγνω γὰρ, ἔφη τὰ Λόγια, τοὺς ὄντας αὐτοῦ· καὶ, Τίμιος ἐναντίον Κυρίου ὁ θάνατος τῶν ὁσίων αὐτοῦ· τοῦ θανάτου τῶν ὁσίων ἀντὶ τῆς ἐν ὁσιότητι τελειώσεως εἰρημένου. « Sed animadverte eos in sacris etiam memoriis inesse, non quod more hominum divina memoria in ea parte memoriae quae visa recipit, inesse declaretur, sed ut aliquis dicat pro Dei dignitate, pretiosam immutabilemque in Deo eorum qui divinam speciem perfecte praetulerunt, scientiam significat. Novit enim, inquit Scriptura divina, qui sunt ejus (II Tim. II) . Et: Pretiosa in conspectu Domini mors sanctorum ejus (Psal. CXV) . Morte sanctorum dicta, pro perfectione in sanctitate. » Meminisset ab Ecclesiastico dictum, cap. XLIV: Laudemus viros gloriosos et patres nostros in generatione sua. Qui ibi et sequentibus capitibus catalogum virorum justorum texit. Non huc potius quam ad Saliaria carmina respexit vetus Ecclesia?
 
 
-[0438B] {#pl.74.0438b}
+[438B] {#pl.74.438b}
 Quin, ut notat Brouwerus noster ad Fortunatum, in Diptychis librorum vitae quamdam ideam adumbrasse majores videntur. Ut enim in horum albo nonnulli inscripti, qui non perenni, sed brevi justitiae laude commendati; alii qui certo et immutabili Numinis decreto in sortem sanctorum cooptati; ita diptychis eorum quoque nomina irrepsisse meminimus, quorum ad tempus simulata virtus id non meruerat; aliorum vero firmius insedisse, quorum constans exstitit, et illibata fidei et morum integritas. Usus itaque finisque diptychorum fuit in sacris, tum memoriae sanctorum retinendae, tum pacis ecclesiasticae et communionis sanciendae: cum dignos coelo ac sempiterna memoria viros reciperent, indignos vero respuerent et excuterent. Hactenus Brouwerus.
 
 
-[0438C] {#pl.74.0438c}
+[438C] {#pl.74.438c}
 De diptychis sacris commentariolum olim scripsit Joannes Baptista Cardona, episcopus Dertosanus, rogatu Gabrielis cardinalis Paleotti, quem cum aliis ejus commentariolis impressit Philippus Mey Tarracone, anno 1587. De iisdem etiam quaedam habet Joannes Stephanus Durantus, de Ritibus Ecclesiae, cap. 43, qui litteras Innocentii papae et Arcadii imp., quas supra habes, non rite contrario modo citat. De iisdem etiam agit frater Angelus Rocca Camers, ad librum Sacramentorum divi Gregorii.
 
 
-[0438D] {#pl.74.0438d}
+[438D] {#pl.74.438d}
 Habuimus hactenus diptycha pro sacris tabulis mortualibus, quae duplices, seu duorum foliorum, erant. Eo respectu Augustinus tomo VI, libro XV, contra Faustum Manichaeum, cap. 4, tabulas Moysis lapideas vocat diptychium: « Nam in illo diptychio lapideo, jam tu non corde lapideo intelligis quid duro illi populo congruebat. » Item epist. sancti Petri, ex 1028 qua quaedam citarat: « Lege sane etiam illud diptychium, ne timeas, plane sponsi tui est. » Item: « Et hoc diptychio repellis adulterum. » Item: « Noli ergo reformidare diptychium, quo tibi scripta olim, quae nunc agnosceres, mittebantur. » Item: « Hoc ergo diptychium ille praemisit, qui tibi haec duo praecepta veniens commendavit. » Item: « O pudicum diptychium, in quo vetere figura ille dilector et dilectus tuus praenuntiavit tibi canticum novum, in decachordo psalterio. » Item: « O diptychium conjugale, quod non sine causa odit adultera. » Ita etiam usurpat Isidorus, lib. De vocatione Gentium, c. 14: « Et non quidem foris in lapideis diptychis, sed intrinsecus in tabulis cordis. »
 
 
-[0439A] {#pl.74.0439a}
+[439A] {#pl.74.439a}
 Hoc modo a Prudentio librum suum, qui titulos historiarum Veteris et Novi Testamenti continet, Diptychon quidam inscriptum volunt. Quod ad Prudentium cum bono Deo aliquando examinabimus.
 Aliud est diptychum apud Homerum, Iliad α et β, videlicet duplex membrana seu tunica omenti, ut insinuat supra citatum Etymologicum. Quo etiam Suidam existimo respicere: Διπτύχια, δύο περιβόλαια ἔχοντα, ὡς τὸ μὲν ὑπεστρῶσθαι, τὸ δὲ ἕτερον ὑποβεβλῆσθαι. Quae Cujacius Observat. lib. IV, cap. 27, Carrion, supra, et Dionysius Gothofredus, ad lib. I, Cod. De summa Trin. et fid. cathol., tit. 1, l. 7, § 5, de diptychis tabellis intelligunt et citant. Sed textus apud Suidam depravatus est et mutilus. Et intelligenda verba illa de duabus omenti tunicis. Locus integrior exstat apud Hesychium: Δίπτυχα· δύο ἐπιβολὰς ἔχοντα, ἢ διπλοῦν, ὥστε τῶ μὲν ὑπεστρῶσθαι τὸν ἐπίπλουν, τῶ δὲ ἐπιβεβλῆσθαι: « Diptycha, sic dicta, quod duas commissuras habeant, seu duplex operimentum, sicut pars una omento substernatur, altera eidem superjiciatur. » De duabus omenti tunicis vide Joannem Gorraeum, in Definitionibus Medicis, verboἘπίπλοον seu ἐπίπλουν.
 
 
-[0439C] {#pl.74.0439c}
+[439C] {#pl.74.439c}
 Aliud quoque diptychum ostrei, id est, duplex ostrei testa, qua se includit. Ambrosius, lib. V, Hexaemeri, cap. 8, agens de cancro insidiante ostreo: « Explorat si quando ostreum remotis in locis ab omni vento contra solis radios diptychum illud suum aperiat, et reseret claustra testarum. »
 DOMNIO. Palladius, cap. 84, ait Serapionem Sindonitem Romae « incidisse in quemdam Domnionem. » Forte hic ipse est, cujus memoria in Martyrologio Romano, 28 Decemb. « Romae sancti Domnionis presbyteri, » cujus etiam meminit divus Hieronymus epistola 154, ad Desiderium: « Quod si exemplaria libuerit mutuari, vel a sancta Marcella quae manet in Aventino, vel a Lot temporis nostri Domnione, viro sanctissimo accipere poteris. » Eum etiam ut virum sanctissimum celebrat divus Paulinus, epist, 45, ad Alipium: « Eusebii historiam reperi apud parentem nostrum vere sanctissimum Domnionem. » et post: « Si ipsam membranam sancti Domnionis acceperis, transcriptam nobis remittere dignaberis. » Ad eumdem scribit Hieronymus epistolam 51, quae apologeticon continet contra Ruffinum, qui jactabat eum matrimonio detraxisse, ubi Hieronymus Domnionem patrem charissimum vocat. Scripsit eidem et Rogatiano epistolam 108, quae est praefatio in librum Paralipomenon, et 109, quae est praefatio in Esdram et Nehemiam. Ruffinus, lib. II Invectivarum, Domnionem vocat beatae memoriae senem.
 
 
-[0440A] {#pl.74.0440a}
+[440A] {#pl.74.440a}
 DROMADES vel DROMEDES. Vita Hilarionis, num. 30: « qui locatis dromadibus camelis. » Vita Malchi, num 10: « Vidimusque camelos quos ob nimiam velocitatem dromedarios vocant. » Glossarium Camberonense manuscriptum: « Dromedus, et dromas, et dromedarius, idem. Animal est minus camelo, sed velocius atque currentius. Unde et dromones vocantur longae quaedam naves veloces. » Idem: « Dromedarii etiam dicuntur dromadum ductores. » De velocitate camelorum Aristoteles, libro, XI Histor. animalium, c. 50: Θέουσι δὲ θᾶττον τῶν Νισαίων ἵππων πολὺ, ἐὰν θέωσι, διὰ τὸ μέγεθος τοῦ ὀρέγματος: « Currunt cameli celerius quam equi Nisaei, propter laxiorem sui gradus glomerationem. »
 
 
-[0440B] {#pl.74.0440b}
+[440B] {#pl.74.440b}
 ECULEUS. Hieronymus, in Vita sancti Pauli primi eremitae, num. 3: « Inter eculeos laminasque victorem. » De eculeo varii varia sensere et scripsere. Nunc quidem huic tractationi supersedebo, cum obiter tantum hic ejus mentio fiat, auctores aliquot, qui de eo tractarunt, assignasse contentus. Vide imprimis Baronium, notationibus ad Martyrologium Romanum, 22 Januarii; Antonium Gallonium, libro De sanctorum martyrum Cruciatibus, capite 3, et Hieronymi Magii libellum posthumum singularem De eculeo.
 ENEUS. Rarum Latinis usurpatum vocabulum, nec memini legere praeterquam in Vitis Patrum. In quibus tamen depravatum erat in aeneus vel Eneus proprium nomen. Vita Abrahae, cap. 5: « Et nimio stupore perculsi quasi enei quidam effecti sunt. » Heraclides, Paradisi cap. 15: « Sed velut eneus revertens de publico. » Hesychius: Ἐννεὸς, ἔκπληκτος. « Enneus, obstupefactus. » Idem: Ἐνεὸς, νωχελὴς, μετέωρος, κωφὸς, βαιὸς, μωρὸς, ὃς οὔτε ἀκούει, οὔτε λαλεῖ: « Eneus, tardus, suspensus animo, surdus, modicus, stultus, qui neque audit, neque loquitur. » Idem: Ἐνέοὶ, ἄφωνοι. « Enei, muti. » Suidas: Ἐννεὸς, ἄφωνος, κωφὸς, ἐξεστηκὼς, νωδὸς, νωχελὴς, μετέωρος: « Enneus, sine voce, surdus, mente commotus, edentulus, tardus, animo suspensus. »
 
 
-[0440C] {#pl.74.0440c}
+[440C] {#pl.74.440c}
 ENNATON. Pelagius, libello XI, n. 2: « Dixit abbas Theodorus de Ennato. » Joannes Moschus, cap. 184: « Eramus in Nono Alexandriae. » Ὄντες ἡμεῖς ἐν Ἀλεξανδρεία ἐν τῶ Ἐννάτω. Corrige hinc eumdem, capite 145. Η ροεβάλομεν ἐν τῶ ἐννάτω Ἀλεξανδρείας, εἰς τὸ κοινόβιον Σαλαμᾶ. « Accessimus in coenobium, quod dicitur Salama, nono ab urbe milliario distans. » Impressum est ἐν τὸ ναῶ. Vide, infra, NONUM
 
 
-[0440D] {#pl.74.0440d}
+[440D] {#pl.74.440d}
 EPENDYTES. Vita Antonii, cap. 23: « Lavit ependyten suum. » Vita Hilarionis num. 4: « Et pelliceum habens ependyten, » Graecis ἐπένδυμα vel ἐπενδύτης, omne genus extimarum vestium dicitur. Apud asceticos scriptores ependytes propria vestis monachorum. Plerique existimant esse scapulare. Non recte Marius Victorinus, ad Vitam Hilarionis, existimatἐπενδύτην esse intimam vestem, quae Latine dicitur interula vel subucula; imo exterior vestis est, vel scapulare, vel pallium, vel simile quid.
 
 
-[0441A] {#pl.74.0441a}
+[441A] {#pl.74.441a}
 EPIBATAE. Vita Epicteti et Astionis, cap. 21: « Cumque egressi de navi epibatae fuissent. » Apud Clementem Romanum, epistola ad Jacobum episcopum Jerosolymitanum, ante libros Recognitionum, ita sanctus Petrus loquitur: « Similis est omnis Ecclesiae status navi magnae, quae per undosum pelagus diversis e locis et regionibus viros portat, ad unam potentis regni urbem properare cupientes. Sit ergo navis hujus Dominus ipse omnipotens Deus; gubernator vero, Jesus Christus. Tum demum proretae officium episcopus impleat, presbyteri nautarum, diaconi dispensatorum teneant locum; qui catechizant, nautologis conferantur, epibatis autem totius fraternitatis multitudo sit similis. »
 Epibatae, ἐπιβάται, dicti ἀπὸ τοῦ ἐπιβαίνειν, a conscendendo. Sunt milites classiarii, seu bellatores in re navali. Hirtius, libro IV De bello Alexandrino: « Capta est una hostium quadriremis, depressa est altera, alteraque perturbata; deinde omnes epibatis nudatae. » Idem, lib. V De bello Africo: « Ibique Gaetulis remigibus epibatisque complet. » Hic capitur pro ipsis nautis vel vectoribus, id est, ἀντὶ τῶν ὀχουμένων, ut subinde etiam apud Graecos accipitur.
 
 
-[0441B] {#pl.74.0441b}
+[441B] {#pl.74.441b}
 EPITIMIUM. Pratum spirituale Joannis Moschi, cap. 78: « Ut ego congrua illi admoveam epitimia seu multas. » Κἀγὼ ταύταις ἁρμόζοντα προσάγω τὰ ἐπιτίμια. In usu Epitimium Ecclesiasticis scriptoribus pro multa ecclesiastica. Menaéa, 15 Octobrïs, in martyrio monachi anonymi: Καταφρονήσας καὶ τοῦ ἐπιτιμίου, ἐπιτιμηθεὶς διὰ τὴν τῆς ὑπακοῆς ἀθέτησιν. « Et poenam epitimii sibi ob contumaciam irrogatam contempsit. » Concilium VIII oecumenicum, quod Raderus noster vulgavit, haec habet act. 2, de epitimiis: « Praescripta epitimiorum poena cunctis lapsis audientibus 1029 legatur, etc. Qui carnibus vescuntur, poena esto, nec carnibus, caseo, ovo vescantur. Qui alias a carnibus abstinent, abstineant ab ovo, caseo, pisce, feria quarta et sexta; oleraque et legumina comedant cum modico oleo et vino. In genua procumbant quotidie quinquagies, et illud (Domine, ignosce mihi) inclamant centies, recitentque Psalmos VI, XXXVII, L. » Joannes Diaconus, lib. II Vitae sancti Gregorii, cap. 45: « In hoc itaque non mediocriter tristatus est, quia, antequam exiret de hac vita, non solvit eum ab excommunicationis epitono. »
 
 
-[0441D] {#pl.74.0441d}
+[441D] {#pl.74.441d}
 ERACIESTES. Ubi in Vita Hilarionis est, num. 4: « Et pelliceum habens ependyten, » addit Editio Joannis Andreae, et eraciestem. Non capio. Petrus noster Lansselius legebat eriacesten, quasi lanam acu consutam. Alteri alicui fors aliud occurret. Mihi nunc satis, donec rectius aliquid occurrat, de hac lectionis varietate monuisse.
 EREMI. Varia eremus occurrit in Vitis Patrum. Eremum in qua Paulus primus eremita versatus est, investigavi ex eremo seu habitatione sancti Antonii; Antonii vero habitationem ex peregrinatione Hilarionis. Vide Tabulam Geographicam.
 De eremo Chalcidis, in qua versatus est sanctus Hieronymus et Malchus, vide in CHALCIS.
 De eremo juxta Thecue, ita Hieronymus, prooemio in Amos ad Pammachium: « Fuit de oppido Thecue, quod sex millibus ad Meridianam plagam abest a sancta Bethlehem, quae mundi genuit Salvatorem: et ultra nullus est viculus, ne agrestes quidem casae et furnorum similes, quas Afri appellant mapalia. Tanta est eremi vastitas, quae usque ad mare Rubrum, Persarumque et Aethiopum atque Indorum terminos dilatatur. Et quia humi arido atque arenoso nihil omnino frugum gignitur, cuncta sunt plena pastoribus, ut sterilitatem terrae compensent pecorum multitudine. »
 
 
-[0442A] {#pl.74.0442a}
+[442A] {#pl.74.442a}
 De eremo Oasis, vide Baronium, notationibus ad Martyrologium Romanum, 12 Junii.
 ESOPHORIUM. Vita Joannis Eleemosynarii, capite 21: « Exspoliavit se esophorium suum. » Vox est a recentioribus Graecis composita, ἐσωφόριον seuεἰσωφόριον, quod interius gestatur, interula. Glossarium Camberonense Ms. « Esephorium, vestis interior, id est, camisia, quae a Marciano interula appellatur. »
 
 
-[0442B] {#pl.74.0442b}
+[442B] {#pl.74.442b}
 EUCHARISTIAM MANU SUMERE. Ita olim solemne fuit, non sacerdotibus tantum, sed etiam laicis. Palladius, cap. 144, de Sylvania: « Ecce ago annum aetatis sexagesimum; praeter extrema manuum mearum (et hoc propter communionem) non pes meus aquam tetigit, etc. Tertullianus, De Baptismo, adversus Quintillam, cap. 20: Benedicti, quos gratia Dei exspectat, cum de illo sanctissimo lavacro novi natalis ascenditis, et primas manus apud matrem cum fratribus aperitis, petite de patre, petite de Domino, peculia, gratias, distributiones charismatum. »
 
 
-[0442C] {#pl.74.0442c}
+[442C] {#pl.74.442c}
 Cyrillus Jerosolymitanus, Catech. mystag. 5: « Accedens ad Eucharistiam non expansis manuum volis accede, neque disjunctis digitis: sed sinistram veluti sedem quamdam subjicias dextrae, quae tantum Regem susceptura est; et concava manu suscipe corpus Christi, dicens: Amen. » Formabantur autem manus in formam crucis. Sexta synodus, can. 102: « Eucharistiam accepturus, manus in crucis formam figurans, sic accedat. »
 Ita quidem viri cava nudaque manu excipiebant Eucharistiam: feminae vero non nisi linteamine. Maximus contra Monothelitas: « Mulieres nitida exhibeant linteamina, ubi corpus Christi accipiant pura mente et munda conscientia. » Augustinus, serm. 252, de Tempore: « Omnes viri quando communicare desiderant, lavant manus suas, et omnes mulieres nitida exhibent linteamina, ubi corpus Christi accipiant. » Concilium Antisiodorense, can. 36: « Non liceat mulieri nuda manu Eucharistiam sumere. » Hinc linteum seu sindon haec dominicale dicta. Idem concilium, can. 42: « Unaquaeque mulier quando communicat dominicalem suum habeat. »
 
 
-[0442D] {#pl.74.0442d}
+[442D] {#pl.74.442d}
 Linteum hoc quo Eucharistiam sumebant videturμουζίκιον dictum. Pratum spirituale, cap. 79: Καὶ βαλὼν τὴν ἐν μουζικίω ἀπέθετο ἐν τῶ ἰδίω ἀρμαρίω. « Accipiens eam in linteo mundissimo, in proprio armario reposuit. Nescio an μουζίκιον dictum sit a μοῦσα, quod apparet in Euchologio capi pro linteo Typicum Sabae, cap. 41: Ἀπογυμνοῦσιν αὐτὴν παντελῶς, καὶ πρῶτον μὲν σαίρουσιν αὐτὴν διἀ μούσης καθαρωτάτης. Nudant omnino eam (sacram mensam) et primo quidem purgant musa (seu linteo) mundissima. » Ibidem: Κομίζει ὁ σκευοφύλαξ μούσας τε καὶ δισκάρια τὰ κοινῶς λεγόμενα τέστα, ὃ λέγεται λεκάνη, καὶ ἀποσπογγίζεται ἡ ἁγία τράπεζα. « Praeparat vasorum custos musas (seu lintea) et discaria vulgo dicta testa, quae dicitur pelvis; et detergitur sacra mensa. » Quae non recte cepit Meursius in Glossario Graecobarbaro, existimans μοῦσαν esse tessellam varie picturatam. Si forte μοῦσα et μουσίνιον etiam fuerint variegata, non magnopere pugnavero. Constat enim non solum cameras et fornices, sed etiam alia fuisse ex musivo et variegata.
 
 
-[0443A] {#pl.74.0443a}
+[443A] {#pl.74.443a}
 Hic usus ad aliquot saecula duravit tam in Occidentali quam Orientali Ecclesia, uti liquet ex Prato spirituali, cap. 79, ubi linteum quo Eucharistiam domum deferebant, Graece μουσίκιον vocatur. Auctor autem ejus vixit tempore Zenonis, Anastasii, et Justini impp., quo tempore, Hormisda pontifice, celebrata fuit synodus Caesaraugustana, in qua ea consuetudo antiquatur his verbis: « Eucharistiae gratiam si qui probatur acceptam non consumpsisse in Ecclesia, anathema sit in perpetuum. »
 
 
-[0443B] {#pl.74.0443b}
+[443B] {#pl.74.443b}
 EVECTIO. Vitae Antonii, cap. 17: « Secreto ab imperatore evectionem petiit. » Significat cursus publici exhibitionem. Severus Sulpicius, libro II Sacrae historiae: « Hilarius, data evectionis copia, adesse compellitur. » Paulinus, libro IV De miraculis sancti Martini: Dicite quid vestri velox evectio Regis Efficiat tardante Deo. Symmachus, libro I, epist. 15: « Accepi evectiones quatuor, immane quantum commodas in excursus et recursus meorum. » Idem, l. VII, epist. 48: « Favore tuo factum est ut evectionum adminicula sumeremus. » Eodem libro, epist. 95: « Si igitur et hoc insigne detuleris, quod annonarum et evectionum cumulet adjectio. » Eodem libro, epist. 105: « De impetratis evectionibus in adminiculum praetoriae functionis. » Idem, libro IX, epist. 20: « Curam tuam provoco, ut illis et velocitas transeundi, et evectionum praestetur adjectio. » Saepius vox haec occurrit in libris jurisconsultorum. Vide Lexicon Juridicum Barnabae Brissonii.
 
 
-[0443C] {#pl.74.0443c}
+[443C] {#pl.74.443c}
 EULOGIA. Vita Frontonii, cap. 9: « Velut eulogias revocans Domino rerum. » Et mox: « easdemque eulogias indigentibus distribuit. » Vocantur hic eulogiae cibaria benedictionis gratia transmissa. Post missas alicui eas dare vel transmittere, erat signum communionis et charitatis. Gregorius Turonensis, libro V Hist. Franc., c. 14: « Post missas autem petiit ut ei eulogias dare deberemus. » Sed fecit accurata Gretzeri nostri diligentia, ut nihil hic praeterea de Eulogiis addam. Ejus lib. De benedict. consule.
 
 
-[0443D] {#pl.74.0443d}
+[443D] {#pl.74.443d}
 EXENIUM. Vita Antonii, eap. 27: « Antonius laetantibus de adventu suo cunctis, quasi xenia de monte portans, spiritualiai impartitur alimenta. » Ubi Mss. plerique et veteres Editiones habent exenia. An e praefixum oeenio?
 Alias notum exenium aliis scriptoribus, sed nescio an eodem significatu. Leges Langobardorum, libro II, tit. 1, l. 6: « Si aliquis ex amicis accepto exenio ipsi mulieri aliquid dederit. » Testamentum sancti Remigii: « Et incolae loci illius multiplicibus exeniis gravati obnixe deprecantes, quod regi debebant, ecclesiae meae solvendum, me petere compulerunt. » Ita Ms. loco vulgati, xeniis. Baldericus, Historiae Jerosolymitanae lib. III: « Condito corpore quibus potuerunt 1030 aromatibus, imperialibus exeniis illud prosecuti sunt. » Glossae veteres: Exenium, servitium. Papias Vocabularista: Exenium, donum, servitium. Glossarium Camberonense Ms.: Exenium, honor, munus.
 
 
-[0444A] {#pl.74.0444a}
+[444A] {#pl.74.444a}
 An xenium proprie donum, munus, noto significatu, et exenium, servitium, quod subditus superiori debet? Idem forte quod soniaca dicitur Anselmo canonico Leodiensi in Gestis Pontif. Leodiens. et Trajectens., cap. 40: « Praecepit ne soniacam episcopis Leodiensibus debitam, ab eodem loco ubi ipsius sancti corpus quiescit, accipere praesumeret. » Ubi doctissimus scholiastes Joannes Chappeavillus soniacam haerens interpretatur obsonium episcopis debitum. Existimo intelligi servitium episcopo debitum, seu certam annuam pensionem, quae Gallis Essogne dicitur. Vide Francisci Rageau Indicem Jurium regalium.
 
 
-[0444B] {#pl.74.0444b}
+[444B] {#pl.74.444b}
 FAUNI. Hieronymus, in Vita sancti Pauli primi eremitae, num. 8: « Quos vario delusa errore gentilitas Faunos, Satyrosque et Incubos vocans, colit. » De Faunis multa collecta vide apud Lilium Gregorium Giraldum, syntagmate 15 Historiae deorum, et apud Natalem Comitem, Mythologiae lib. V, cap. 9. Vide et Conimbricenses nostros, in libro II Physicorum, cap. 9, q. 5, art. 3, ubi quaerunt an fieri possit ut ex humana et belluina specie homines nascantur. Vide et Delrium, Magiae tom. I, lib. II, q. 27, sect. 2.
 
 
-[0444C] {#pl.74.0444c}
+[444C] {#pl.74.444c}
 FRIGORETICI. Vide TYPI.
 FLABELLUM, ῥιπίδιον. Usus ejus in sacris, quod diaconi gestabant. Pratum spirituale Joannis Moschi, cap. 150: « Diaconum illum prope me assistentem, qui flabellum tenet, ab altari remove. » Graece: Τὸν διάκονον τὸν κατέχοντα τὸ ῥιπίδιον. Simeon Thessalonicensis, De divino templo, ubi agit de Processione ante missam: « Ideo et ὠμοφόριον cum cruce praecedit; quo docetur Jesum et signum ejus de coelo ostensum iri. Quod mox sequuntur diaconi, qui angelorum ordinem referunt: id quod et flabella quae dicuntur, et a sancto Dionysio alae vocantur, significant. » Sanctus Germanus, in Theoria rerum Ecclesiasticarum: « Flabella vero typum referunt cherubim. » Hildebertus, Cenomanensis episcopus, epist. 7: « Flabellum misi tibi congruum scilicet propulsandis muscis instrumentum. Est etiam quod in munusculo nostro interpretari te oporteat. Attende ergo quibus muscis immolantes Domino sacerdotes gravius infestentur, quibus frequenter impediantur salutaria altaris officia. Mille sunt occursantium phantasmata cogitationum, mille diaboli suggestiones, mille mortalium tentationes animorum. » Subdit: « Dum igitur destinato tibi flabello descendentes super sacrificia muscas abegeris, a sacrificantis mente supervenientium incursus tentationum, catholicae fidei ventilabro exturbari oportebit. » Hieronymus quoque muscaria matronarum huc trahit, et spiritaliter explicat epistola 20, ad Marcellam: « Quod autem et matronis offertis muscaria parva, parvis animalibus eventilandis, elegans significatio est, debere luxuriam cito restinguere, quia muscae moriturae oleum suavitatis exterminant. »
 
 
-[0445A] {#pl.74.0445a}
+[445A] {#pl.74.445a}
 Adumbratum hoc in Ecclesia ex facto Abraham. Idem Hilddebertus: « Talium portenta muscarum patriarcha Abraham propulsanda praesignavit, cum a sacrificiis aves abegit incursantes. » Erant haec flabella seu muscaria vel ex tenuibus membranis, vel ex pennis pavonis, aut ex linteo, ut habetur apud Clementem, l. VIII Constit. Apostol., cap. 12.
 
 
-[0445B] {#pl.74.0445b}
+[445B] {#pl.74.445b}
 FUNUS. Aliquot funebres ritus in Vitis his notatos habes; quosdam uberius explicabo.
 Linteo obvolvebantur nobilium et martyrum corpora apud Aegyptios. Vita Antonii, cap. 57: « Mos Aegyptiis est, nobilium, et praecipue beatorum martyrum corpora linteamine obvolvere. » Sic de Christi corpore, Joannis XI: Ligaverunt illud linteis eum aromatibus. Acta Abibi martyris, apud Metaphrastem, 15 Novembris: « Pretioso linteo eum circumdederunt, et unguentis unxerunt. » Prudentius, hymno 10 Cathemer. Candore nitentia claro Praetendere lintea mos est. Eusebius, lib. VII, capite 17, de Asterii in Marinum martyrem pietate: Περιστείλας τε εὖ μάλα πλουσίως, τῆ προσηκούση ταφῆ παραδίδωσι: « Quod cum magnifico et sumptuoso linteo involvisset, decenti sepulcro condidit. » Idem, eodem lib., cap. 10 et 18, lintea illa vocat περιστολάς. Hieronymus, epist. 49, de muliere septies icta: « Clerici, quibus id officii erat, cadaver cruentum linteo obvolvunt. » Et quidem vetustissimus mos fuit cadavera linteo involvendi. Homerus, Illiad. Ψ de Patrocli funere: Ἐν λεχέεσσι δὲ θέντες ἑανῶ λετὶ κάλυψαν, Ἐς πόδας ἐκ κεφαλῆς, καθύπερθε δὲ φάρεϊ λευκῶ. In lectum autem imponentes linteo subtili texerunt Ad pedes a capite; desuper autem alba veste. Auratis etiam vestibus obvolvebantur quorumdam corpora. Vita Pauli primi eremitae, cap. 14: « Cur et mortuos vestros auratis obvolvitis vestibus? » Quem vanum saeculi morem etsi Hieronymus ibi reprehendat, ornatus tamen splendidior non repudiatus fuit in funere sanctorum. Gregorius Nyssenus, de Macrina sorore: « Nunc quidem invidiosum non erit, si defunctae splendidiorem adjecerimus ornatum, et puram illam immaculatamque carnem clarioribus vestimentis induerimus. » Eusebius, supra: Ἀστύριος ἀνὴρ, τῶν ἐπὶ Ῥώμης συγκλητικῶν, τὸν ὦμον ὑποθεὶς, ἐπὶ λαμπρᾶς τε καἰ πολυτελοῦς ἐσθῆτος ἄρα, τὸ σκῆνος, ἐπιφέρεται: « Asterius vir e senatorum Romanorum numero cadaver (Marini martyris) tollit, splendida et pretiosa obtegit veste, atque humeris impositum inde deportat. »
 
 
-[0445D] {#pl.74.0445d}
+[445D] {#pl.74.445d}
 Haec obvolvendi linteo, vel ornatu splendidiore cadavera servata, ubi commode fieri poterat. Alias quavis obvia re cadavera fuere involuta. Sic in eremo Pauli primi eremitae corpus pallio. Vita ejus, c. 10: « Pallium, quod tibi Athanasius episcopus dedit, ad obvolvendum corpusculum meum defer. » Macrinae quoque corpori pallium superjectum, ne ascititius ornatus splendidior quorumdam oculos offenderet. Gregorius Nyssenus, in Vita sancti Macrinae.
 
 
-[0446A] {#pl.74.0446a}
+[446A] {#pl.74.446a}
 Cum psalmis et hymnis deducta olim cadavera et condita, frequentissime in his Vitis Patrum occurrit. De hoc Christianorum ritu vide Gretzerum nostrum, de Funere Christiano, cap. 5. Cur autem, hymni et psalmi in funeribus decantati sint, hanc rationem reddit Chrysostomus, homilia 4 in Epist. ad Hebraeos:Τὶ δὲ οἱ ὕμνοι; οὐχὶ τὸν Θεὸν δοξάζομεν καὶ εὐχαριστοῦμεν, ὅτι λοιπὸν ἐστεφάνωσε τὸν ἀπελθόντα, ὅτι τῶν πόνων ἀπήλλαξεν, ὅτι τῆς δειλίας ἐκβαλὼν ἔχει παρ ἑαυτῶ; οὐ διὰ τοῦτο ὕμνοι; οὐ διὰ τοῦτο ψαλμωδίαι; ταῦτα πάντα χαιρόντων ἐστὶν : « Quid etiam hymni? Nonne ut Deum glorificemus, eique gratias agamus, quod jam coronavit discedentem, quod a laboribus liberavit, quod a timore liberatum apud se habet? Nonne propter hoc hymni? Nonne propter hoc psalmodia? Omnia 1031 ista gaudentium sunt. » Plura hic addi possent; sed eam rem jam exsecutus est Jacobus Gretzerus noster singulari libro De funere Christiano.
 
 
-[0446B] {#pl.74.0446b}
+[446B] {#pl.74.446b}
 GABBARA. Vide de iis dicta ad Vitam sancti Antonii, c. 57, ubi ea Athanasius describit, et Augustinus nomen prodidit. Vocabulum paucis notum. Plinius, lib. VII, cap. 16: « Procerissimum hominem aetas nostra divo Claudio principe, Gabbaram nomine, ex Arabia advectum, novem pedum, et totidem unciarum vidit. » Quae exscribit Solinus, cap. 5: Cave Gabbaram existimes proprium viri nomen. Omnia mortuorum cadavera condita ita vocabantur. Glossae Isidori: « Galbares, mortuorum condita corpora. » Lege, Gabbares vel Gabbara. Eadem: « Gabarus, insulsus, barbarus, unde Gabares mortuorum. » Papias: « Gabbari, inclusi barbari. Unde Gabbares mortuorum corpora condita. » Ubi lege, insulsi, barbari. Sic in Glossario Camberonensi Ms. « Gabator sive gabitor, dicitur homo jocosus. » Teutonibus gabberen, ridere, jocari.
 
 
-[0446C] {#pl.74.0446c}
+[446C] {#pl.74.446c}
 GALILAEI. Ita olim Christiani dicti per contemptum. Vitae Epicteti et Astionis, cap. 7: « Et a Galilaeis furatus es. » Plangit mater Astionis. Lucianus, in Philopatr., de sancto Paulo agens: Ἡνίκα δέ μοι Γαλιλαῖος ἐνέτυχεν, ἀναφαλαντίας, ἐπίῤῥινος, ἐς τρίτον οὐρανὸν ἀεροβατήσας: « Quando autem me Galilaeus ille convenit recalvaster naso aquilo, qui in tertium usque coelum per aerem ingressus est. » De quo loco vide Baronium. tomo I, anno Christi 68. Julianus Misopogone:Ἐμισηνοὶ Χριστὸν ἐπόθουν, οἱ πῦρ ἐμβαλόντες τοῖς τάφοις τῶν Γαλιλαίων; « An vero Emiseni Christum amabant, qui Galilaeorum sepulcra incenderunt? » Idem ibidem post: Νυνὶ δὲ ὑμῶν ἕκαστος ἐπιτρέπει μὲν τῆ γυναικὶ πάντα ἐκφέρειν ἔνδοθεν εἰς τοὺς Γαλιλαίους: « Nunc vero unusquisque vestrum mandat uxori ut omnia Galilaeis largiatur. » Idem, epist. 33, ad Aetium episcopum haeresiarcham: Λοιποῖς μὲν ἅπασι τοῖς ὁπωσοῦν ὑπὸ τοῦ μακαρίτου Κωνσταντίου πεφυγαδευμένοις ἕνεκεν τῆς τῶν Γαλιλαίων ἀπονοίας ἀνῆκκ τὴν φυγήν: « Caeteris omnibus, qui a Constant o vita defuncto, ejecti patria fuerant propter amentiam Galilaeorum, exsitium condonavi. » Idem, epistola 7, ad Artabium: Ἐγὼ, νὴ τοὺς θεοὺς, οὔτε κτείνεσθαι τωὺς Γαλιλαίους οὔτε τύπτεσθαι παρὰ τὸ δίκαιον, οὔτε ἄλλο τι πάσχειν κακὸν βούλομαι: « Ego, per deos, neque interfici Galilaeos, neque caedi praeter jus et aequum, neque molestiae quidquam perpeti volo. » Theodoretus, lib. III Hist. Eccl., cap. 7: Καὶ πρῶτον μὲν ἀπηγόρευσε τῶν Γαλιλαίων τοὺς παῖδας (οὕτω γὰρ τοῦ Σωτῆρος ἡμῶν τοὺς θυασιότας [sic] ὠνόμαζεν) ποιητικῶν καὶ ῥητορικῶν καὶ φιλοσόφων μεταλαγχάνειν λόγων: « Ac primum2 vetuit, ne Galilaei (sic enim fidei Servatoris nostri consecratos nuncupabat) poeticam, rhetoricam, aut philosophiam discerent. » Chrysostomus, homilia de sancto Hieromartyre Babyla, agens de furore Juliani:Ἐκ μέσης ἀναρπάσασθαι τῆς οἰκουμένης τὸ τῶν Γαλιλαίων ἔθνος ἐπηγγέλλετο : « Ex orbe terrarum exterminaturum se Galilaeorum nationem pollicebatur. »
 
 
-[0447B] {#pl.74.0447b}
+[447B] {#pl.74.447b}
 Atque adeo Christianorum nomen Juliano exosum erat, ut edicto sanxerit, ne quis Christianos, sed Galilaeos appellaret. Chrysostomus, oratione contra Gentes: Γαλιλαίους ἀντὶ Χριστιανῶν αὐτός τε ἐν τοῖς διατάγμασι καλῶν, καὶ τοὺς ἄρχοντας τοῦτο προτρέπων ποιεῖν: « Galilaeos pro Christianis nos in edictis suis tum ipse appellans, tum principes ut idem factitarent, exhortans. » Gregorius Nazianzenus, oratione 3 contra Julianum: Γαλιλαίους ἀντὶ Χριστιανῶν ὀνομάσας τε καὶ καλεῖσθαι νομοθετήσας: « Galilaeos pro Christianis nominans, atque ut ita vocaremur, publica lege decernens. »
 
 
-[0447C] {#pl.74.0447c}
+[447C] {#pl.74.447c}
 GALLICA. Vita Malchi, cap. 4, de Ismaelitis: « Pallia et latas calliculas trahentes. » Ubi manusc. Audomarensis habet gallicas. Nescio an promiscue gallica pro caliga accipiendum. Tertullianus carmine ad senatorem qui ex Christiano factus est idololatra Aegyptius, ex consule sacerdos Isidis, videtur distinguere: Nunc etiam dicis, quod te non fecerit aetas, Sed tua relligio calvum, caligaque remota, Gallica sit pedibus molli redimita papyro.
 Ita distinguendus hic locus. Nam Pamelius, qui Gallica conjungit cum caliga, et vult in Gallica hic a ablativum corripi, frustra fuit. Hoc vult, senatorem hunc, relicto Romano habitu (quales caligae, unde militia caligata Tertulliano libro De idololatria capite 19), ad Aegyptium habitum sacerdotis Is aci transiisse, id est, ad gallicam ex molli papyro pedibus circumdatam; quare gallicam puto soccum esse, quia mollis. Certe Gallis Cybeles Isiacis luteos calceos tribuit Apuleius Milesia 8: Pedes luteis induti calceis. Catullus, luteos soccos in nuptiis Hymenaeo tribuit, quia luteus seu croceus amoris est color: . . . . . Laetus huc Huc veni, niveo gereus Luteum pede soccum.
 
 
-[0447D] {#pl.74.0447d}
+[447D] {#pl.74.447d}
 Gallicas dici Gallis galoches existimat Bayfius. Calceorum genus esse colligitur ex Cicerone, Philippica 2: « Quod quaerebas quomodo redissem; primum luce, non tenebris; deinde cum calceis et toga, nullis nec gallicis nec lacerna. » Et mox, de Antonio: « Cum gallicis et lacerna cucurristi. » Ita utrobique Mss. pro caligis. Gellius, lib. XIII, cap. 20, narrat Titum Gastritium reprehendisse discipulos senatores lacernis indutos et gallicis calceatos. Postremum hoc interpretatur mox per soleatos. Glossarium Camberonense ms.: « Gallicula, calceamenta pastorum. » Idem apud Papiam.
 
 
-[0448A] {#pl.74.0448a}
+[448A] {#pl.74.448a}
 In Suida γάλλιξ pro chlamyde accipitur. Ἄλλικα, χλαμύδα κατὰ Θεσσαλούς· οἱ ἰδιῶται γάλλικα ταύτην φασί. Certe in Vita Malchi pallium et gallica conjunguntur.
 GELLO, seu GILLO. Ruffinus, lib. III, num. 14: « Gello cum aqua, quem ad potum sibi praeparaverat, vertebat se. » Mox eodem numero dicitur gellunculus. Pro quo in Pelagio, num. 24, est suriscula. Cassianus, Institut. lib. IV, cap. 16: « Si quis gillonem fictilem, quem baucalem nuncupant, casu aliquo fregerit. » Cap. 20: « Si gillonem aqua impleverint. » Glossae Isidori, Gellonem, baucalem. Glossarium Latinograecum: Gillo, βαυκάλιον. Item ποδόκοιλον, aquale, gello. Glossarium Camberonense ms.: « Gillo, vas fictile, id est, baucalis. » Papias: Gelonis, baucalis, vas. Hinc Legum Visigoth., lib. II, tit. 4, l. 4, Gillonariorum praepositi. Hispani nunc congilonem, Itali boccalem vocant. Inter Catalecta veterum poetarum, lib. II, est carmen de mensium pictura, ubi: Augustum penitus torret Phaethontius ardor, Quem recreat fessum gillo, facella, melo.
 
 
-[0448C] {#pl.74.0448c}
+[448C] {#pl.74.448c}
 GENUFLEXIO. Saepius hic ritus in oratione occurrit in his Patrum Vitis. Tria nunc attingam, ejus antiquitatem, quando genu flectere vetitum, et quam aliqui genuflexionem frequentarint.
 Omnino vetustus Ecclesiae mos, genua flectere in oratione. Omne genu Domino flectendum monent Scripturae, psal. XXI, Isaiae XLV, Rom. XIV, Philipp. II, Ephes. III. Christus quoque in terram procidens orasse legitur; Lucae XXIII; Eusebius, lib. V; 1032 Hist. Eccl., cap. 5, refert milites ἐν τῆ πρὸς τοὺς πολεμίους παρατάξει γόνυ θέντας ἐπὶ τὴν γῆν, κατὰ τὸ οἰκεῖον ἢμῖν τῶν εὐχῶν ἔθος ἐπὶ τὰς πρὸς τὸν Θεogvgr;ν ἱκεσίας τραπέσθαι: « In ipsa acie contra hostes instructa, genibus humi positis, ut nobis cum oramus in more est, se ad preces Deo adhibendas totos convertisse. » Hieronymus, in Isaiae cap. XLV: « Moris est enim ecclesiastici Christo genu flectere. Quod Judaei, mentis superbiam demonstrantes, omnino non faciunt. »
 
 
-[0448D] {#pl.74.0448d}
+[448D] {#pl.74.448d}
 Flectendo genua magis impetramus. Apud Justinum, q. 115, ad Orthodoxos: Τὸ κλίνειν τὸ γόνυ ἐν ταῖς προσευχαῖς τοῦ ἑστῶτας εὔχεσθαι μᾶλλον Θεῶ τοὺς εὐχομένους παρίστησι καὶ πλεῖον ἐφέλκει τὴν θείαν συμπάθειαν: « Genuum inclinatio in precationibus, magis precatores Deo commendat, quam si stantes orent; magisque ea res divinam permovet commiserationem. » Tertullianus, ad Scapulam, cap. 4: « Quando non geniculationibus et jejunationibus nostris etiam siccitates sunt depulsae? » Idem, adversus Marcionem, lib. III, c. 18: « Jam vero Moyses quid utique tunc tantum cum Jesus adversus Amalech praeliabatur, expansis manibus orabat residens, quando in rebus tam attonitis, magis utique genibus positis, et manibus caedentibus pectus, et facie humi volutante, orationem commendare debuisset? » Ambrosius lib. VI Hexaem., cap. 9: « Flexibile genu, quo prae caeteris Domini mitigatur offensa, ira mulcetur, gratia provocatur. Hoc enim Patris summi erga Filium donum est, ut in nomine Jesu omne genu curvetur. » Augustinus, libro De cura pro mortuis agenda, cap. 5: « Nam et orantes de membris sui corporis faciunt, quod supplicantibus congruit, cum genua figunt, cum extendunt manus, vel etiam prosternuntur solo, et si quid aliud visibiliter faciunt; quamvis eorum invisibilis voluntas et cordis intentio Deo nota sit, nec ille indigeat his indiciis ut humanus ei pandatur animus; sed his magis seipsum excitat homo ad orandum gemendumque humilius atque ferventius. Et nescio quo modo, cum hi corporis motus fieri nisi motu animi praecedente non possint, iisdem rursus exterius visibiliter factis ille interior invisibilis, qui eos fecit, augetur; ac per hoc cordis affectus, qui, ut fierent ista praecessit, quia facta sunt, crescit. » Hieronymus, in cap. III ad Ephes.: « Haec autem spiritaliter exponentes, non statim juxta litteram orandi consuetudinem tollimus, qua Deum genu posito suppliciter adoramus, et fixo in terram poplite, magis quod ab eo poscimus impetramus. Legimus enim et Paulum in littore sic orasse, et geniculationes in oratione praeceptas. » Theophilus episcopus Alexandrinus, epistola Paschali 2, contra Origenem: « Genu flectere sollicitae et humillimae mentis indicium est. »
 
 
-[0449C] {#pl.74.0449c}
+[449C] {#pl.74.449c}
 Sed cum genu flectendus simul animus, interiora videlicet genua; parum alias prodest genuflexio exterior. Hieronymus, in cap. III ad Ephesios: « Sed sicut illud aedificat simplices, sicut veram geniculationem esse docemus in animo, quia multi corporale flectentes genu, animae nequaquam poplitem corvaverunt; et contra, alii erecto Deum corpore deprecantes, magis se animo curvaverunt. » Quem vide ibidem disserentem, quomodo peccatores genua flectant peccato.
 Et quidem hic ritus toto anni tempore in oratione servabatur, exceptis Dominicis et tempore inter Pascha et Pentecosten. Vide hic, libro IV, cap. 19, ex lib. II Instit. Cassiani, cap. 11. Concilium Nicaenum, can. 20: Ἐπειδή τινές εἰσιν ἐν τῆ Κυριακῆ γόνυ κλίνοντες, καὶ ἐν ταῖς τῆς Πεντηκοστῆς ἢμέραις· ὐπὲρ τοῦ πάντα ἐν πάση παροικία ὀμοίως φυλάττεσθαι, ἑστῶτας ἔδοξε τῆ ἁγία συνόδω τὰς εὐχὰς ἀποδιδόναι τῶ Θεῶ: « Quoniam sunt quidam qui die Dominico genua flectunt, et in diebus Pentecostes; ut omnia similiter in omni paroecia serventur, visum est sanctae synodo, stantes Deo orationes persolvere. » Quod ipsum repetitur in concilio Carthaginensi VI, can. 20. Et habetur can. Quoniam, De consecr., dist. 3. Tertullianus, De corona milit., cap. 3: « Die Dominico jejunium nefas ducimus, vel de geniculis adorare; eadem immunitate a die Paschae in Pentecosten usque gaudemus. » Hilarius, Prologo in Psalmorum explanationem: « Et haec quidem sabbata sabbatorum ea ab apostolis religione celebrata sunt, ut his quinquagesimae diebus nullus neque in terram strato corpore adoraret, neque jejunio festivitatem spiritualis hujus beatitudinis impediret. Quod id ipsum extrinsecus etiam in diebus Dominicis est constitutum, qui ultra sabbati numerum per plenitudinem evangelicae praedicationis accedunt. » Hieronymus, prooemio ad Paulam et Eustochium in Epistolam ad Ephesios: « Permansit autem Ephesi usque ad Pentecosten; tempus laetitiae atque victoriae, quo non flectimus genua, nec curvamur in terram, sed cum Domino resurgentes ad coelorum alta sustollimur. » Idem, dialogo adversus Luciferianos, cap. 4: « Die Dominico, et per omnem Pentecosten, nec de geniculis adorare, et jejunium solvere, multaque alia quae scripta non sunt, rationabilis sibi observatio vindicavit. » Ambrosius, serm. 61, de Pentecoste, qui est etiam apud Maximum Taurinensem: « Scire debet sanctitas vestra hanc sanctam Pentecostes diem qua ratione curemus, vel cur istorum quinquaginta dierum numero sit nobis jugis et continuata festivitas; ita ut hoc omni tempore neque ad observandum indicamus jejunia, neque ad exorandum Deum genua succidamus; sed sicut Dominica solemus facere, erecti et feriati resurrectionem Domini celebramus. » Augustinus, epistola 119, capite 15: « Quinquaginta dies celebrantur post Domini resurrectionem, jam in figura non laboris, sed quietis et laetitiae; propter hoc et jejunia relaxantur, et stantes oramus, quod est signum resurrectionis: unde etiam omnibus diebus Dominicis id ad altare observatur. » Et c. 17: « Ut autem stantes in illis (Pentecostes) diebus, et omnibus Dominicis oremus, utrum ubique servetur ignoro; tamen quod in eo sequatur Ecclesia, dixi, ut potui, et arbitror esse manifestum. »
 
 
-[0450C] {#pl.74.0450c}
+[450C] {#pl.74.450c}
 Causa hujusce commutationis assignatur apud Justinum, quaestione et responsione supra citata: Ἡ ἐν ταῖς ἓξ ἢμέραις ἢμῶν γονυκλισία σύμβολόν ἐστὶ τῆς ἐν ταῖς ἁμαρτίαις πτώσεως ἡμῶν. Τὸ δὲ ἐν τῆ Κυριακῆ μὴ κλίνειν γόνυ, σύμβολόν ἐστι τῆς ἀναστάσεως, δι ἧς τῆ τοῦ Χριστοῦ χάριτι, τῶν τε ἁμαρτημάτων, καὶ τοῦ ἐπ αὐτῶν τεθανατωμένου θανάτου ἢλευθερώθημεν, etc., ἐν ἧ (Πεντηκοστῆ οὐ κλίνομεν γόνυ, ἐπειδὴ ἰσοδυναμεῖ τῆ ἡμέρα τῆς Κυριακῆς, κατὰ τὴν ῥηθεῖσαν περὶ αὐτῆς αἰτὶαν. « Genuum per sex dies inclinatio, symbolum et nota est lapsus per peccata nostri. Quod vero die Dominico genua non inflectimus, signum est et designatio resurrectionis, per quam gratia Christi, et a peccatis, et a mortificata in eis morte liberati sumus. In Pentecoste genua non inflectimus, quoniam pari est cum die Dominico potestate, juxta eam quae de illa est dicta causam. »
 
 
-[0450D] {#pl.74.0450d}
+[450D] {#pl.74.450d}
 Et profundius hic adhuc mysterium investigat Basilius, 1033 libro De Spiritu sancto, cap. 27:Ἀναγκαῖον οὖν τὰς ἐν αὐτῆ προσευχὰς ἑστῶτας ἀποπληροῦν τοὺς ἑαυτῆς τροφίμους ἡ Ἐκκλησία παιδεύει, ἵνα τῆ συνεχεῖ ὑπομνήσει τῆς ἀτελευτήτου ζωῆς τῶν πρὸς τὴν μετάστασιν ἐκείνην ἐφοδίων μὴ ἀμελῶμεν. Καὶ πᾶσα δὲ ἡ Πεντηκοστὴ, τῆς ἐν τῶ αἰῶνι προσδοκουμένης ἀναστάσεώς ἐστιν ὑπόμνημα· ἡ γὰρ μία ἐκείνη καὶ πρώτη ἡμέρα ἐπτάκις ἑπταπλασιασθεῖσα, τὰς ἑπτὰ τῆς ἱερᾶς Πεντηκοστῆς ἑβδομάδας ἀποτελεῖ. Ἐκ πρώτης γὰρ ἀρχομένη εἰς τὴν ἀρχὴν καταλήγει, δι ὁμοίων τῶν ἐν τῶ μέσω ἑξελιττομένη πεντηκοντάκις· διὸ καὶ αἰῶνα μιμεῖται τῆ ὀμοιότητι, ὥσπερ ἐν κυκλικῆ κινήσει, ἀπὸ τῶν αὐτων ἀρχομένη σημείων, καὶ εἰς τὰ αὐτὰ καταλήγουσα. Ἐν ἧ τὸ ὄρθιον σχῆμα τῆς προσευχῆς προτιμᾶν οἱ θεσμοὶ τῆς Ἐκκλησίας ἡμᾶς ἐξεπαίδευσαν, ἐκ τῆς ἐναργοῦς ὑπομνήσεως, οἱονεὶ μετοικίζοντες ἡμῶν τὸν νοῦν ἀπὸ τῶν παρόντων ἐπὶ τὰ μέλλοντα. Καὶ καθ ἑκάστην δὲ γονυκλισίαν καὶ διανάστασιν ἔργω δείκνυμεν, ὅτι διὰ τῆς ἁμαρτίας εἰς γῆν κατεῤῥύημεν, καὶ διὰ τῆς φιλανθρωπίας τοῦ κτίσαντος ἡμᾶς, εἰς οὐρανὸν ἀνεκλήθημεν. « Necessarium igitur in hoc die Ecclesia suos alumnos docet stantes absolvere preces suas, ut assidua commonitione vitae illius nunquam desiturae, non negligamus ad eam demigrationem parare viaticum. Quin et totum tempus usque ad Pentecosten, admonitio est resurrectionis, quam in illo saeculo exspectamus; nam unus ille et primus dies septies multiplicatus, septem sacrae Pentecostes hebdomadas absolvit. A primo enim incipiens in principium desinit, per similes qui in medio intercedunt dies quinquagies evolutus. Unde et aeternitatem similitudine refert, dum velut in motu circulari ab iisdem orsus signis in eadem desinit. In quo corporis erecto habitu precari potius nos Ecclesiae ritus docuerunt, nimirum per evidentem commonitionem quasi transferentes mentem nostram a praesentibus ad futura. Insuper et quoties genua flectimus, et rursus erigimur, ipso facto ostendimus, quod ob peccatum in terram delapsi sumus, et per humanitatem ejus qui creavit nos, in coelum revocati sumus. » Quae eadem repetita habes apud Anastasium Nicaenum, Quaest. in sacram Scripturam, q. 91. Germanus, patriarcha Constantinop., in Theoria rerum Ecclesiasticarum: Τὸ μὴ κλίνειν γόνυ τῆ ἀναστασίμω ἡμέρα τῆς ἁγίας Κυριακῆς, σημαίνει τὴν τῆς καταπτώσεως ἡμῶν ἀνόρθωσιν γενομένην, διὰ τῆς τριημέρου τοῦ Χριστοῦ ἀναστάσεως· τὸ δὲ μέχρι τῆς Πεντηκοστῆς μὴ κλίνειν γόνυ, ἔστι τὰς ἑπτὰ ἡμέρας μετὰ τὸ ἅγιον Πάσχα ἑπταπλουμένας κρατεῖν τῆ διακινησίμω· τὸ ἑπτάκις ἑπτὰ, τεσσαρακονταεννέα, καὶ ἡ Κυριακὴ πεντήκοντα. « Genu non flectere sancto die Dominico resurrectionis, significat lapsuum nostrorum erectionem factam per triduanam Christi resurrectionem. Non flectere genu ad Pentecosten usque, est septem dies post sanctum Pascha in septem multiplicatos contineri die Pentecostes. Nam septies septem quadraginta novem, et Dominico addito quinquaginta. » Vide et Officii ecclesiastici scriptores, Isidorum, lib. I Offic., cap. 33; Rhabanum, lib. II De institut. cleric., cap. 44 et alios; item Turrecrematam, in locum Decreti supra citatum.
 
 
-[0451D] {#pl.74.0451d}
+[451D] {#pl.74.451d}
 Origo hujus rei seu mutationis ad apostolica refertur tempora, apud Justinum, q. 115, ad Orthodoxos: ExἘκ τῶν Ἀποστολικῶν δὲ χρόνων ἡ τοιαύτη συνήθεια ἔλαβε τὴν ἀρχὴν, καθώς φησιν ὁ μακάριος Ε ἰρηναῖος ὁ μάρτυς καὶ ἐπίσκοπος Λουγδούνου, ἐν τῶ περὶ τοῦ Πάσχα λόγω : « A temporibus autem apostolorum consuetudo talis accepit initium, prout ait beatus Irenaeus, martyr et episcopus Lugdunensis, in libro De Paschate. »
 
 
-[0452A] {#pl.74.0452a}
+[452A] {#pl.74.452a}
 Quod vero Paulus, Act. XX, legitur positis genibus orasse tempore inter Pascha et Pentecosten, Baronius, tomo I, anno Christi 58, existimat nondum tunc invaluisse eam de geniculis non adorandi eo tempore consuetudinem, sed paulo post. Lorinus noster in eum locum nil obstare existimat dictum eo etiam tempore ritum jam receptum fuisse, verumtamen in publicis solemnibusque precibus, quales non videntur fuisse quae fusae sunt in littore Tyri.
 Quam sancti quidam genuflexionem frequentarint, constat vel ex tabulis excavatis, vel ex genubus induratis. De tabula ex geniculatione excavata, habes apud Joannem Moschum, Prati spiritualis capite 185. De sancti Jacobi genubus induratis, Hieronymus, De viris illust., cap. 2: « Flexis genibus pro populo deprecabatur, in tantum, ut camelorum duritiem traxisse ejus genua crederentur. » Idem, epist. 15, ad Marcellam, De laudibus Asellae: « Cujus oculis durities de genibus camelorum in illo sancto corpusculo prae orandi frequentia obcalluisse perspecta est. »
 
 
-[0452B] {#pl.74.0452b}
+[452B] {#pl.74.452b}
 GRUTARIA. Palladii Lausiaca, ex veteri interprete, cap. 9, de Macario Alexandrino: « Alius vero grutaria vendens. » Heraclides, cap. 6, simpliciter: « negotiator erat. » Ubi tamen Mss. addunt: « qui poma vel legumina, nucesque vendebat. » Palladius ex interpretatione Herveti, « qui vendebat bellaria. » Graece est, τραγήματα. Forte alius textus habuerit,γροῦττα vel γρῦτα, unde vetus interpres Palladii grutaria fecerit. Facit huc quod habent Glossae Graecobarbarae:Ἀναγηστὶς, μάζα, σημηδία, γροῦτα, παννάδα. Item:Ἰδέα σημηδίας, ἢ γρούτας. Lexicon Latinograecum: Crusta, γρῦτα. In Lexico Graecolatino habes, Γρύτη, scruta. Quo facit, quod habet Hesychius in Γρυμναία, qui λεπτὰ σκευάρια ait γρύτην dicta, apud quem etΓρύται, σκεύη. Item, Γρυτεύεται, παρασκευάζεται.
 
 
-[0452C] {#pl.74.0452c}
+[452C] {#pl.74.452c}
 HEBDOMON. Vide SEPTIMUM.
 HEBDOMADARII. Vide SEPTIMANARII.
 HEMIPHORIUM. Palladius, cap. 119, de Melania juniore, ex interpretatione Herveti: « Omnia sua serica superhumeralia tegumenta dedit altaribus. » In Graeco est: Πάντα αὐτῆς τὰ σηρικὰ ἡμιφόρια καλύμματα τοῖς θυσιαστηρίοις ἐδωρήσατο. « Omnia sua serica hemiphoria amicula altaribus dedit. » Epiphanius, contra Ariomanitas, de Ario: Ἡμιφόριον ἀεὶ καὶ κολοβίωνα ἐνδιδυσκόμενος, γλυκὺς ἦν τῆ προσηγορία. « Arius hemiphorium et colobium indutus, in colloquiis blandus erat. » Hesychio ἡμιφάριον,ἥμισυ ἱματίου, hemipharium, dimidium vestis, seu, dimidiata vestis. Videtur Hervetus in Palladio legisse ὠμοφόρια, vertens superhumeralia. Sed cum hemiphorium fuerit tantum dimidiata vestis, forte tantum caput et paululum ultra humeros texit. Et eo sensu etiam ὠμοφόριον dici posset.
 
 
-[0452D] {#pl.74.0452d}
+[452D] {#pl.74.452d}
 HEMITRITAEUS. Vitae Hilarionis num 14: « Hemitritaeo pariter arrepti omnes a medicis desperati sunt. » Est semitertiana febris. Vox Graeca Ἡμιτριταῖος usurpata Latinis. Martialis, lib. II, epig. 40: Uri Tongilius male dicitur hemitritaeo. Idem, lib. IV, epigr. 81: Declamas aeger, declamas hemitritaeus. Idem, lib. XII, epigr. 92: Cui gravis et fervens hemitritaeus erat. Celsus, lib. III, cap. 3. Item, cap. 8: « At ubi id genus tertianae est, quod hemitritaeum medici appellant, magna cura opus est, ne id fallat. » Latini medici vocem hanc Graecam retinuere, vel quod Latine non posset commode efferri, vel quod Graeco malebant uti. Q. Serenus Sammonicus, ubi superstitiosum 1034 simul contra eam febrim remedium suggerit: Mortiferum magis est, quod Graecis Hemitritaeum Vulgatur verbis; hoc nostra dicere lingua Non potuere ulli, puto, nec voluere parentes, Inscribi chartae, quod dicitur Abracadabra.
 
 
-[0453B] {#pl.74.0453b}
+[453B] {#pl.74.453b}
 HIPPOCENTAURUS. Hieronymus, in Vita sancti Pauli primi eremitae, num. 7: « Conspicit hominem equo mistum, cui opinio poetarum Hippocentauro vocabulum indidit. » Non congeram hic auctorum de Hippocentauris loca. Remittam ad auctores qui de iis copiose agunt. Vide in primis e veteribus Phlegontem in Mirabilibus. E recentioribus Hieronymum Magium, Miscellaneorum lib. I, capite 20, et Franciscum Sabinum, Floridor. libro II, cap. 6; Covarruviam, Var. resolut. lib. IV, cap. 2.
 JEROSOLYMITANA PEREGRINATIO. Crebra hujus jam ab antiquis temporibus peregrinationis mentio in Vitis Patrum. Hieronymus, epist. 17, ad Marcellam: « Longum est nunc ab ascensu Domini usque ad praesentem diem per singulas aetates currere, qui episcoporum, qui martyrum, qui eloquentium in doctrina ecclesiastica virorum venerint Jerosolymam, putantes se minus religionis, minus habere scientiae, nec summam, ut dicitur, manum accepisse virtutum, nisi in illis Christum adorassent locis, de quibus primum Evangelium de patibulo coruscaverat. » Idem, praefat. in lib. IV Commentar. in Jerem.: « Multis et de toto orbe huc confluentium turbis, et sanctorum fratrum, monasteriique curis occupatus, commentarios in Jeremiam per intervalla dictabam, ut quod deesset otio, superesset industriae. »
 
 
-[0453C] {#pl.74.0453c}
+[453C] {#pl.74.453c}
 IGNOSCE. Συγχώρησον. Eremitarum mos loquendi usitatissimus, qui saepissime in his Vitis occurrit. Notavit id Sozomenus, lib. VIII, cap. 17: Ταραχθέντες δὲ μοναχοὶ, καὶ τοῦτο χρῆναι ποιεῖν νομίσαντες, πολλῶν ἐπισκόπων προκαθημένων, τοῦτο δὴ τὸ σύνηθες αὐτοῖς λέγειν κἂν ἀδικῶνται, Συγχώρησον ἔφασαν. « Monachi perturbati, atque hoc plane fieri oportere rati, multis episcopis praesidentibus, illud scilicet, quod ipsis dicere solemne est: Etiamsi injuriam fecerimus, Ignosce, inquiunt 4 . » Quod Gallis pardonne moi. Videtur mos hic in aulicismum abiisse, cum sibi invicem propinarent, vel etiam calicem ex alterius manu acciperent. Pelagius, libello XV, num. 20: « Quando abbas Theodorus cum fratribus manducabat, accipiebant calices cum reverentia et taciturnitate, nec dicebant, sicut mos est, Ignosce.
 
 
-[0454A] {#pl.74.0454a}
+[454A] {#pl.74.454a}
 IMMAE. Vita Malchi, num. 3: « Perveni tandem ad eremum Chalcidos, quae inter Immas et Beroeam magis ad Austrum sita est. » Syriae est civitas, circa quam eremus Chalcidos. Chronicon Eusebii, anno 2 Aureliani: « Zenobia apud Immas, haud longe ab Antiochia vincitur. » Jornandes, De regnorum successione, in Aureliano: « Contra quam (uxorem Odenathi) expeditionem suscipiens Aurelianus, apud Immas vicum Antiochiae superavit. »
 INCARDUUM. Palmae medulla. Joannes, libello I, num. 6: « Est vero in palma unum incarduum et ipsum candidum. » Credo ex Graeco ἐγκάρδιον. Dioscorides, lib. 1, cap. 150, agens de palma elate: Καὶ τὸ ἐγκάρδιον δὲ τοῦ πρέμνου λευκὸν, καὶ αὐτὸ πρόσφατον, βιβρωσκόμενον, καὶ ἀφεψόμενον, ποιεῖ πρὸς ὅσα καὶ ὁ βάρασσος. « Caeterum alba quoque caudicis (palmae) medulla tum recens comesta, tum decocta ad eadem facit, ad quae etiam barassus. » Ubi Dioscorides medullam trunci seu caudicis vocat ἐγκάρδιον, corculum. Vide ibi Janum Antonium Saracenum, et Dalechampium, ad lib. XIII, c. 4, Plinii, ubi de cerebro seuἐγκεφάλω palmae agit; quod tamen ab ἐγκαρδίω distinctum esse docet Janus Saracenus. Sic ferturἀνακάρδιον arbor Indica nomen sortita, a fructu aviculae corculo non dissimili. Vide Gorraeum.
 
 
-[0454B] {#pl.74.0454b}
+[454B] {#pl.74.454b}
 INCENTIVUM. Vita sancti Antonii cap. 15: « Lubricae carnis incentiva. » Saepe ea voce utitur divus Hieronymus. Sic epist. 4, ad Rusticum: « Et adolescentiae, imo pubertatis incentiva calcantem. » Item: « Dum incentiva adolescentiae calcas. » Ibidem: « Incentiva vitiorum, ardoremque naturae ferre non poteram. » Idem, epist. 2, ad Nepotianum, incentiva vitiorum. In Isaiae LVIII: « Corporis me superavit ardor, adolescentiae incentiva vicerunt. In Ezech. XVI: Hac bysso accinguntur renes, quoties pinguia libidinis incentiva tenuanda sunt, nihilque in eis crassi humoris relinquitur. » Ibidem mox: « Quae vitiorum incentiva suppeditant. » Rursum: « Levem punctum sensuum, et incentiva vitiorum. » Item: « Saeculi hujus incentiva. » Idem, in cap. XXXIII Ezech.: « Non omnia cogitationum incentiva suscipiat. » In Matth. IV: « Suppeditare incentiva vitiorum. » Item in ejusdem cap. XV: « Incentivum diaboli. » In Commentario ad Galat. VI: « Per singulos commotionis oculos, et incentiva vitiorum. » Eodem sensu eadem vox et aliis usurpata. Ambrosius, lib. VI Hexaemer., cap. 4, Odiorum incentiva. Eidem, Psal. CXVIII, et serm. 15, Incentiva delictorum. Cassianus, collat. II, cap. 13, Incentivorum stimuli. Idem, collat. VII, c. 1, Naturalibus incentivis inquietari; et cap. 2: « Ecce incentiva carnis tuae abscisa sunt. » Quae duo loca posteriora habes supra, lib. IV De vitis Patrum, capite 50. Prudentius, Apotheosi, Incentivum peccaminis. Sidonius, libro VI, epist. 1: « Nec per carnalium vitiorum incentiva flammati ad altare Domini ignem diutius accendemus alienum. »
 
 
-[0454D] {#pl.74.0454d}
+[454D] {#pl.74.454d}
 Nonnunquam in aliam partem capitur. Arnobius, lib. VI: « Incentivo extollitis laudis. » Cyprianus, De laude martyrii, mercedes incentivum.
 
 
-[0455A] {#pl.74.0455a}
+[455A] {#pl.74.455a}
 INCHORIS. Joannes Subdiaconus, lib. VI Vitarum Patrum, libello I. num. 12: « Duo fratres erant ei vicini, unus peregrinus, et unus inchoris, » a Graecoἐγχωρής. Nam χώρα est regio, unde ἐγχωρὴς, qui in regione sua semper manet, et opponitur peregrino. Divus Ambrosius, lib. V Hexaemeron, cap. 14, enchorium vocat: « Alia quoque avium genera enchoria. quae manent in locis semper; alia adventitia, quae obeunt regiones alias, et peracta hieme revertuntur. » Sic ἐπιχώριον vocabulum Graeci vocant, quod familiare est alicujus regionis seu loci. Divus Hieronymus, epist. 140: « Pro eo quod nos transtulimus, domibus eburneis, quia in Graeco scriptum ἀπὸ βαρέων ἐλεφαντίνων, quidam Latinorum ob verbi ambiguitatem, a gravibus, interpretati sunt; cum βάρεις verbum sit epichorium Palaestinae, et usque hodie, domus ex omni parte conclusae, et in modum aedificatae turrium ac moenium publicorum, βάρεις appellentur. »
 
 
-[0455B] {#pl.74.0455b}
+[455B] {#pl.74.455b}
 INCUBI. Hieronymus, in Vita sancti Pauli primi eremitae, num. 8: « Quos vario delusa errore gentilitas Faunos Satyrosque et Incubos vocans colit. » De Incubis copiose disserit Martinus noster Delrio, commentario in Senecae Herc. fur., parte III, et in Magicis suis, lib. II, quaest. 15.
 JOANNES CHRYSOSTOMUS. Pratum spirituale Joannis Moschi, cap. 128, quamdam revelationem seu visionem de gloria Joannis Chrysostomi supra omnes Ecclesiae doctores refert, ad quam haec severe Baronius, tomo V, anno Christi 407, Innocentii 1035 papae 6, Arcadii et Honorii impp. 13, ita notat: Sunt autem haec parum fide tuta, utpote quae in primis ejusdem Joannis Chrysostomi testimonio mendacii arguantur (Chrysost., epist. 126) , dum ab eo ponitur Treius episcopus Arabissi, et non Adelphius.
 
 
-[0455C] {#pl.74.0455c}
+[455C] {#pl.74.455c}
 Sed et cum tradat auctor in domo Adelphii hospitatum esse Joannem, cum Cucusum in exsilium missus esset, plane erroris arguitur; nam licet id ipsum de hospitio Cucusi dicant Leo et Metaphrastes, tamen ipse Chrysostomus (Epistola 13) disertis verbis narrat a Dioscoro se susceptum hospitio, et non ab aliis, licet id complures expetierint. Cum autem haec compingat ea narratione mendacia, quae fides in reliquis?
 Sane quidem et illa invidiosa nimis assertio est, omnes qui unquam fuerunt in Ecclesia doctores, in inferiore ponere gradu, et super omnes Chrysostomum collocare, cum praesertim ex iis complures martyres fuerint coronati, ut inter alios Hippolytus et Methodius; ut taceam de reliquis absque sanguine vita functis sanctis, nempe Basilio, duobus Gregoriis, Thaumaturgo atque Theologo, itemque omnibus sine invidia praeferendo Magno Athanasio.
 
 
-[0455D] {#pl.74.0455d}
+[455D] {#pl.74.455d}
 Sed et quae illa absque ratione distinctio, ut omnes doctores fuerint oculis ea videntis perspicui, solus autem Joannes ob excellentem gloriam invisibilis? perinde ac si solus inter doctores ipse Chrysostomus fuerit perfectam gloriam consecutus. Sed facessant jam isthaec; non enim indigent sancti nostris illustrari mendaciis, qui propriis virtutibus decorantur. Hactenus Baronius.
 
 
-[0456A] {#pl.74.0456a}
+[456A] {#pl.74.456a}
 Annotator quidam (nescio an Fronto noster) in editione Parisiensi Graecolatina Joannis Moschi, ita rem hanc temperari posse censebat. Verum, inquit, monemus quoque ejusmodi revelationes interdum fieri non ad ostendendam majorem in omnibus alicujus sancti gloriam, sed ad indicandam excellentem quamdam et peculiarem cujuspiam beati praerogativam, qua aliis praeeminuit: cujusmodi fuit zelus justitiae, qui in pectore Chrysostomi adeo exarsit, ut merito propterea in visione divina dictus sit assistere throno Dei. Hujus generis visio illa fuit sancti Petri Dominico oblata, cum visis diversorum ordinum religiosis in coelo, nullum ex suis alumnis aspexit: quos tamen sacra Deipara eximio et singulari favore sub pallio suo occultans, eidem postmodum ostendit. Deinde facile in epistolam Chrysostomi nomen Treii, pro Adelphio potuit irrepere, vel fuit binomius Treius Adelphius. Denique verbum mansit cur necessario referendum ad hospitium? Et est verisimile Chrysostomum domum episcopi invisisse. Haec pro assertione libri alioquin praestantis auctoritatis. Ita Annotator ille.
 
 
-[0456B] {#pl.74.0456b}
+[456B] {#pl.74.456b}
 Quod si mihi liceat inter tantos viros judicium interponere, censerem ego nihil hic de Joannis Chrysostomi gloria indicatum divinitus, sed potius de Joannis Baptistae praerogativa responsum datum. Cum enim divina providentia vel nunquam vel raro soleat curiosulis vel contentiosis de sanctorum inter se praerogativa praecise respondere; sed potius vel generali responso, nullius dignitatem de quibus controvertitur praeferendo; vel alio quovis modo iis satisfacere; videtur hic de Joanne Chrysostomo, de quo instituebatur quaestio, fuisse dissimulatum; et Joannis Baptistae (is enim proprie poenitentiae dux) gradum et gloriam obiter introductam. Nam cum postulatio Adelphii clara fuerit, non clara tamen fuit responsio vel ostensio. Nam ductor primus non satisfecit voto ejus. Petierat sibi ostendi Joannem Chrysostomum, ille ostendit alios doctores; quare tristis recedit non viso suo Joanne, cujus gloriam videre amabat. Ostiarius vero cum eum tristem videret, intellectaque causa animadvertens curiositatem hic intercedere, declinavit a Joanne Chrysostomo ad Joannem Baptistam. Ἰωάννην τὸν τῆς μετανοίας λέγεις; « Joannem dicis poenitentiae ducem? » Respondetque interrupte in Graeco, non interloquente interrogatore: Ἄνθρωπος ἐκεῖνον ἐν σαρκὶ οὐ δύναται αὐτὸν ἰδεῖν· ἐκεῖ γὰρ περίσταται ὅπου ὁ θρόνος δεσποτικός. « Ipsum homo in carne vivens vivere non potest; illic enim assistit, ubi thronus est Domini. » Quod in sanctum Joannem Baptistam quadrat, quo inter natos mulierum major non surrexit, Veritate ipsa attestante. Christus etiam discipulos de praerogativa in regno coelorum quaerentes compescuit, et dubios reliquit. Quare optime Thomas a Kempis, libro III De imitatione Christi, cap. 58, monet: « Noli inquirere nec disputare de meritis sanctorum, quis alio sit sanctior, aut quis major fuerit in regno coelorum. Talia sanctis displicent. »
 
 
-[0457A] {#pl.74.0457a}
+[457A] {#pl.74.457a}
 IRENARCHA, princeps pacis, qui paci provinciarum incumbit, pacator. Palladius, cap. 116: « Transiens quidam Irenarcha agnovit senem. » Justinianus, in Codice, lib. X, tit. 75: « Irenarchae, qui ad provinciarum tutelam quietis ac pacis per singula territoria faciunt stare concordiam, a decurionibus judicio praesidum provinciarum idonei nominentur. » Michael Syngellus, in encomio Dionysii Areopagitae Christum Irenarcham vocat: Ὁ ὄντως ἀρχιποίμην καὶ εἰρηνάρχης Χριστὸς παρὰ πάντων ὁμοφρόνως δοξάζοιτο. « Vere princeps pastorum et irenarcha Christus ab omnibus concorditer habeatur. »
 JURARE PER CAPUT IMPERATORIS. Palladius, cap. 3: « Per caput imperatoris, quem tu times. » Τὴν κεφαλὴν τοῦ βασιλέως σου, ὃν σὺ φοβῆ. Addidit Potamiaena, quem tu times, quia gentilibus solemne fuit, jurare per imperatoris caput. Vide Lipsium, in Tacitum, lib. I Annal. Alias illicitum jurare per genios impp. Tertull., Apologet. c. 32: « Sed et juramus, sicut non per genios Caesarum, ita per salutem eorum. » Vide ibi Cerdam nostrum bene commentantem.
 
 
-[0457B] {#pl.74.0457b}
+[457B] {#pl.74.457b}
 LACTORONES. Ruffinus, lib. III, num, 200: « Et unus quidem deferebat nuces, alius lactorones. » Cum notationes in hunc locum scriberem, nondum mihi ea vox lecta erat, postea occurrit. Plinius, lib. XXIV, cap. 18: « Herba lanaria, ovibus jejunis data, lactis abundantiam facit. Aeque nota lactoris vulgo est, plena lactis, quod degustatum vomitiones concitat. Eamdem hanc aliqui esse dicunt, alii similem illi quam militarem vocant, quoniam vulnus ferro factum, nullum non intra dies quinque sanat, ex oleo imposita. »
 
 
-[0457C] {#pl.74.0457c}
+[457C] {#pl.74.457c}
 LAMINAE. Hieronymus, in Vita sancti Pauli primi eremitae, num. 3: « Inter eculeos laminasque victorem. » Hae furiorem tractatum exigunt. Interea consule Gallonii librum, De tormentis, cap. 6.
 LAPIDES QUADRATI. Palladius, c. 19 et 20, de sepulchro Jannis et Mambris: « Construxerunt illud opus ex lapidibus quadratis. » Ἐκ τετραπέδων λίθων ἔκτισαν τὸ ἔργον ἐκεῖνο. Hervetus verterat: ex lapidibus quatuor pedum longitudine; quasi esset τετραπόδων, aut quasi essent quadrupedes lapides. Heraclides: « Quadratis lapidibus supradictum opus construxerunt. » Et alter vetus interpres: « De quadris ergo lapidibus construxerunt opus. » Sic Isaiae IX, 10: Quadris lapidibus aedificabimus. Et Thren. III, 9: Conclusit vias meas lapidibus quadris. II Paralip. XXXIV, 2: Ἔδωκαν ἀγοράσαι λίθοις τετραπέδοις. Dederunt ad emendum lapides quadratos. Non ut Kircherus explicat in indice Graeco, lapides quatuor pedum; possunt enim lapides quadrati et quatuor et quatuordecim et quadraginta pedum esse. Hebraice est lapides excisionis vel excisos. Fronto.
 
 
-[0457D] {#pl.74.0457d}
+[457D] {#pl.74.457d}
 1036 LAPSANUM. Vita Pachomii, cap. 8: « Lapsanas enim, id est, agrestia olera, et herbas alias praeter oleum consueverant edere. » Saepe in his libris olera agrestia, quae λαψάναι in Graeco textu, occurrunt. Plinius, lib. XX, cap. 11: « Inter silvestres brassicas et lapsana est pedalis altitudinis, hirsutis foliis, napi simillimis, nisi candidior esset flore. » Meminit ejusdem Plinius, lib. XIX, cap. 8, ubi milites exprobrant imperatori, se lapsana vixisse apud Dyrrhachium.
 
 
-[0458A] {#pl.74.0458a}
+[458A] {#pl.74.458a}
 LEBITON, LEBETON, LEBITONARIUM, LEVITIO. Quod in Vita Onuphrii est, cap. 16, « Deinde tunicam per dimidium scidi, » Graece est λεβιτονάριον, quod Metaphrastae interpres in Onuphrio retinuit lebitonarium, ut et saepe alii interpretes. Vita Pachomii, c. 14: « Ut nunquam lebitone alio uterentur. » Ubi explicatio additur: « Lebiton autem linea vestis erat instar colobii, qua monachi utuntur hodieque per Thebaidam et Aegyptum. » Et c. 22: « Induantur noctibus lebitones lineos. » Ubi in Graeco apud Palladium, c. 38 est, ἐν ταῖς νυξὶ λεβετῶνας λινοὺς ἐζωσμένοι. Joannes, libello III, n. 10: « Frater autem ille post haec projecit levitionem. » Paschasius, cap. 12, n. 8: « Vestitus ergo lebetone suo, » quae propria monachorum vestis. Glossae veteres: « Levitonarium, colobarium lineum sine manicis. » Suidas: Λεβητωνάριον, χιτὼν μοναχικὸς ἐκ τριχῶν συντεθειμένος. « Vestis monachica ex pilis composita. »
 
 
-[0458B] {#pl.74.0458b}
+[458B] {#pl.74.458b}
 LENTICULA. Vide ZIPPULAE.
 LETHE. Vita Joannis Eleemosynarii, cap. 25: « Et descendens in Persidam, retrusus est in carcerem, qui appellatur Lethe, hoc est oblivio. » Fuit videlicet postremis temporibus apud Persas carcer, cui Lethe nomen impositum, in quem nullus nisi capitali supplicio destinatus conjiciebatur. Procopius, libro I De bello Persico ita scribit: Οἱ δὲ κτναι ἄνδρα βασιλείου α ἵματος οὐδ ὅλως ἔγνωσαν, ἀλλ ἐν φρουρίω καθεῖρξαι, ὅπερ τῆς Λήθης καλεῖν νενομίκασιν. Ἦν 5 γάρ τις ἐνταῦθα ἐμβληθεὶς τύχη, οὐκ ἔτι νόμος σφίσι μνήμην αὐτοῦ εἶναι· ἀλλὰ θάνατος τῶ ὠνομακώτι, ἡ ζημία ἐστί· διὸ δὴ καὶ τὴν ἐπωνυμίαν ταύτην πρὸς Περσῶν ἔλαχεν. Ἅπαξ δὲ τῶν Ἀρμενίων ἱστορία φησὶ νόμον τοῦ ἀμφὶ τῶ Λήθης φρουρίω παραλῦσθαι [ F. παραλῦσαι] τὴν δύναμιν Πέρσαις, τρόπω τοιῶδε: « Hi autem sanguine regio virum non necandum omnino jud cabant, sed carceri mancipandum, quem Lethen vocari voluerunt. Quidam enim casu fortuito in hunc injectus fuit, nec ejus apud illos memoriam superesse lex sivit; sed praedicto calamitas ipsa fuit mors, unde et denominationem hanc apud Persas accepit. Semel autem Armeniorum historia dicit, per legem carceris Lethes dissolutam esse Persarum potestatem hoc modo. » Paulus Diaconus, Histor. lib. XVII: « In Perside autem est carcer qui dicitur Lethe, et rex Persarum multos a diversis gentibus in hoc conclusit, una cum captivis civitatis Darae. »
 
 
-[0458D] {#pl.74.0458d}
+[458D] {#pl.74.458d}
 LIGATURA AURI. Vita Joannis Eleemosynarii, cap. 7: « Dat mihi ligaturam auri centum numismatum. » Vix dubito in Graeco fuisse ἀπόδεσμος certe ita in Metaphraste est. Curopalates, De offic. aulae CP., quales hae ligaturae fuerint, explicat, ubi agit de missilibus seu epicombiis in populum mitti solitis:Ἔστι δὲ τοιοῦτον. Τμήματα ἐκ πανίων κόπτοντες, καὶ ἐν ἑκάστω τμήματι νομίσματα χρυσᾶ μὲν τρία, ἀργυρᾶ δὲ τοσαῦτα, καὶ τρία ἐξ ὀβολῶν περιδήσαντες ῥίπτουσιν εἰς τὸ πλῆθος. Ῥίπτουσι δὲ τοιούτους ἀποδέσμους ἀριθμὸν χιλιάδων ὅσον ἂν προστάξοι ὁ βασιλεύς : « Id hujusmodi est: Segmenta ex panno fiunt, et in segmento unoquoque numismata aurea quidem tria, argentea vero totidem, et tria obolaria colligantes projiciunt in multitudinem. Projiciuntque fasciculos seu ligaturas hujusmodi pro eo numero chiliadum, quem imperator praeceperit.
 
 
-[0459A] {#pl.74.0459a}
+[459A] {#pl.74.459a}
 LIMITEM [ Vallars., LINEAM] MITTERE. Vitae Hilarionis, num. 25: « Non prius abire passi sunt, quam futurae ecclesiae limitem mitteret. » Ita vetustissimi Manuscripti, atque ea vera videtur lectio. Alia habet lineam mittere. Desumpta utraque phrasis a finium regendorum scriptoribus. Hygenus De limitibus constituendis: « Et quidam ne proximarum coloniarum limitibus ordinatos limites mitterent. » Ovidius, I. III Amorum, eleg. 7: Nec valido quisquam terram scindebat aratro, Signabat nullo limite fossor humum. Lex Tiberii Caesaris: Juxta perennem rationem unam lineam mittunt.
 
 
-[0459B] {#pl.74.0459b}
+[459B] {#pl.74.459b}
 LOGOTHETA. Vita Joannis Eleemosynarii, c. 10: « Apprehendit consilium logothetae et oeconomi. » Ecclesiasticum hic est officium quod describit Codinus, De offic. aulae Constantinop. et magnae ecclesiae:Ὁ λογοθέτης, εἰς τὸ λογογραφεῖν, καὶ εἰς τὰς δημοσιακὰς καὶ ἀρχοντικὰς ὑποθέσεις λογογραφεῖν : « Logotheta, scribendis rationibus, et quidem rationibus ad populum principemque sacerdotum pertinentibus praescribendis. » Simul oeconomi ecclesiastici officium obiisse, discimus ex Vita Joannis Eleemosynarii.
 
 
-[0459C] {#pl.74.0459c}
+[459C] {#pl.74.459c}
 LOTIO MANUUM. Antonio in manus aqua fuit affusa. In praefatione Vitae ejus: « Qui ad praebendam ei aquam, non paululum temporis cum eo fecit. » Sic Eliseo quoque super manus ejus aqua effusa, IV Reg. III, 11. In Martyrologio Romano, 24 Junii, de Gallicano inter caetera hospitalitatis officia: « Videbant aquam manibus affundentem. » Varia varias ob causas fuit apud veteres manuum lotio. Lavabant ante mensam, lavabant post mensam, lavabant oraturi, lavabant sacrificaturi. Credo Antonium lavisse ante orationem. Id enim Christianis solemne erat. Tertullianus Apologetici c. 39: « Post aquam manualem et lumina, ut quisque de Scripturis sanctis, vel de proprio ingenio potest, provocatur in medium Deo canere. » Vide Julium Nigronium nostrum ad Regulas nostras, hac de re fuse disserentem.
 
 
-[0459D] {#pl.74.0459d}
+[459D] {#pl.74.459d}
 LYCAONIA INSULA. Vita Eugeniae, c. 28: « Haec in insula Lycaonia gesta sunt coram omnibus, qui sequebantur agonem Eugeniae. » Insulae hujus mentio etiam occurrit in Actis sanctorum martyrum Eusebii et sociorum, quorum natalis celebratur 2 Decembr. Habes ea apud Baronium, tomo II Annalium, anno Christi 259 ex Ms. eruta: « Et relicta sunt corpora eodem loco, juxta insulam Lycaoniam. » Ubi margini ascribit Baronius: Lycaonia dicta insula inter duos pontes sita; sic appellata, quod ibi Jovis quoque Lycaonis templum esset.
 
 
-[0460A] {#pl.74.0460a}
+[460A] {#pl.74.460a}
 MAGISTRIANUS. Palladius, cap. 149: « Quidam adolescens Magistrianus specie formosus, mente pius. » Utitur etiam eo vocabulo in Martyrologio suo Ado, 2 Julii: « Natalis sanctorum Processi et Martiniani, qui cum essent Magistriani Melloprincipes. » Ubi ita olim annotavi. Sunt autem Magistriani seu Magisteriani ex officio militiae palatinae, qui et Agentes in rebus. Glossae Latinograecae: Agens in rebus, Μαγιστριανός. Quos eosdem cum Castrensiis seu Castrensianis faciunt Glossae Basilicorum, in quibus Μαγιστριανὸς, ὁ Καστρίνσιος. Codex Justin., L. 12, diverso titulo Agentes in rebus a Castrensianis distinguit. Castrensiani tamen etiam Magistro officiorum suberant (uti Magistriani), ut habet titulus 26. Alii sunt Magisteriani apud Suidam, qui et κανστρίσιοι dicti, a κανστρίω, canistro, qui magistratus est Ecclesiasticus. Vide Meursium, in Glossario Graecobarbaro. 1037 In Glossis Basilicorum μαγιστριανὸς dicitur quoque μανθάτωρ. Magistriani occurrunt in Actis sancti Abercii episcopi Hierapolitani, 22 Octobris, apud Metaphrastem, ubi Antoninus imp.: « Valerium et Bassianum Magisterianos divinorum nostrorum officiorum misimus. » Et apud Evagrium, I. III, capite 16: Οὐ παρὰ τοὺς Μαγιστριανους ἀπεστάλησαν. Malchus in Byzanticis: Ἀδεμάντοις δὲ ταῦτα πυθόμενος, προπέμπει τῶν ἱππέων τῶν βασιλικῶν τινα, οὓς Μαγιστριανοὺς καλοῦσι.
 
 
-[0460C] {#pl.74.0460c}
+[460C] {#pl.74.460c}
 MAGNIFICUS. Vita Simeonis Stylitae, cap. 2: « Ibat in monasterium sancti Timothei magnifici viri. » Intelligitur hic per magnificum qui magna signa facit,θαυματουργὸς, μεγαλοποιός.
 MALCHUS. Vita Malchi, c. 1: « Senex nomine Malchus, quem nos Latine Regem possumus dicere. Eunapius, in Porphyrio: Μάλχος δὲ κατὰ τὴν Σύρων πόλιν (an φωνὴν?) ὁ Πορφύριος ἐκαλεῖο τὰ πρῶτα, τοῦτο δὲ δύναται βασιλέα λέγειν: Porphyrius juxta Syrorum vocem prius Malchus dictus est, quod regem possumus dicere. » Hinc Naarmalcha, id est regius fluvius. In Ammiano, lib. XXIV: « Alia pars fluminis Naarmalcha nomine, quod Fluvius regum interpretatur, Ctesiphonta praetermeat. Eodem libro: Ventum est hinc ad fossile flumen Naarmalcha nomine, quod Amnis regum interpretatur. » Simili compositione apud eumdem, eodem libro, Braxamalcha habes: « Ventum est ad locum Braxamalcha. » Item Maiozamalcha, eodem libro: « Cumque Maiozamalcham venisset, urbem magnam et validis circumdatam moenibus. »
 
 
-[0460D] {#pl.74.0460d}
+[460D] {#pl.74.460d}
 MANCIPIUM. Vita Joannis Eleemosynarii, capite 21: « Et animal portans siligines a mancipio, causa prandii ipsius. » Est hic Mancipium ipsum pistrinum. Socrates, lib. V Histor. Eccles., cap. 18, de panum praefectis, qui, inquit, μάγκιπες τῆ Ῥωμαίων γλώσση καλοῦνται, mancipes Romanorum sermone dicuntur. Paulus Diaconus, Historiarum lib. XIII, imperante Theodosio: « Erat ab initio in urbe Roma domus ingenti magnitudine fabricata, in qua panis fiebat. Horum mancipes, tempore procedente, pistrina publica latrocinia esse fecerunt, etc. Hoc agnoscens imperator, et mancipes suppliciis occidit, et ipsum pistrinum destruere funditus praecepit. » Eo sensu Mancipes accipiuntur in l. I, c. De frument. urb. Constantinop.; lib. XII, ut et l. II et l. ult., eodem tit. in Cod. Theod.; et in l. unic., c. De pistorib., lib. XI. In qua tamen mancipiis vulgo. vitiose, pro mancipibus legi vult Brissonius, in Lexico Juris. Snidas: Ἀρτοπωλεῖον, τὸ μαγκιπεῖον, ἐν ὧ οἱ ἄρτοι γίνονται: « Pistrinum seu mancipium, in quo panes conficiunt. »
 
 
-[0461A] {#pl.74.0461a}
+[461A] {#pl.74.461a}
 MANSIO. Vita Antonii, cap. 54: « Ad primam mansionem Alexandriae, quae appellatur Chaereum. » Est Graece μονὴ, mansio, certus et status in itinere interquiescendi locus, quae dictae etiam ἀλλαγαὶ, συστήματα, ad eum modum quo hodie cursorum stabula digeruntur.
 
 
-[0461B] {#pl.74.0461b}
+[461B] {#pl.74.461b}
 De Mansione ita Fronto noster, in Editione Parisiensi Palladii: Μονὴ, habitationem et domicilium sonat monachorum; ideo scripserat Hervetus apud Palladium, cap. 28: « pertransit octo monasteria. » Sed ut intelligatur quantumiter emensus fuerit Paulus, verisimilius est Palladium designasse mansiones, quae et ipsaeμοναὶ dicebantur. Unde Heraclides: « Ascendit octo proximas mansiones. » In Vita Antonii: « Ad primam mansionem Alexandriae, quae appellatur Chaereum. »
 Sed distinguuntur a mutationibus mansiones, ut recte admonet doctissimus Pythoeus in praefatione in Itinerarium Jerosolymit. Sunt enim mutationes veredorum vel animalium ad iter, quae vehiculis et animalibus instructae reperiuntur, sed non caeteris rebus ad usum vitae humanae peregrinantibus necessariis, ut mansiones, ideoque distinguuntur in libris Codicis Theodosiani V, XI, tit. 1. c. 9. Itaque ut videre est in Itinerario Antonini et Itinerario Burdigalensi ab eodem Pythaeo edito, mansiones a mutationibus distinctae sunt; nam a Burdigala Arelate usque mutationes sunt XXX, mansiones XI, et a Sardica Constantinopolim mutationes XIX, mansiones XV.
 
 
-[0461C] {#pl.74.0461c}
+[461C] {#pl.74.461c}
 Sunt et qui pro itinere unius diei sine diaeta una mansionem ponant, ut cum ait Plinius, lib. XII, c. 14, mansionibus octo distare thuriferam regionem a monte excelso, in quo pagus est Sabaeorum Atramitae.
 Arbitraria mansio, de qua in Vita Hilarionis, capite 21: « Vix ab invito impetravit, ut suum quoque monasterium in mansionum ordine poneret. » Apud quosdam enim manebat Hilarion, quosdam tantum in transitu visitabat. Ibidem ante: « Et digereret in schedula apud quos manere, quos in transitu visitare deberet. »
 
 
-[0461D] {#pl.74.0461d}
+[461D] {#pl.74.461d}
 MANUUM IMPOSITIO. Vita Abrahae, cap. 5: « Per impositionem manus presbyter ordinatus. » Jam ab apostolorum temporibus episcoporum et presbyterorum ordinatio manuum impositione seu χειροθεσία facta. Divus Paulus, I Timoth. IV et V; Gregorius Nazianzenus, orat. 20, in laudem Basilii, de patre suo redeunte ab electione episcopi Caesariensis: Ἐπάνεισιν εὐσθενὴς, ἄνω βλέπων, ῥωσθεὶς ἐκ τῆς χειρὸς, καὶ τῆς χρίσεως. « Redit firmus ac valens, sublimes oculos gerens, a manuum impositione et unctione. » Optatus Milevitanus, lib. I: « In Donatum sunt hae sententiae latae: quod confessus sit se rebaptizasse, et episcopis lapsis manus imposuisse, quod ab Ecclesia alienum est. » Quod intelligendum, non quod episcopos manuum impositione reconciliaverit Ecclesiae (quae et ipsa solemnis caeremonia erat), sed episcopos semel per manuum impositionem rite creatos, rursus simili caeremonia cos creaverit.
 
 
-[0462A] {#pl.74.0462a}
+[462A] {#pl.74.462a}
 MAPHORIUM, sive MAFORTE, sive MAVORTE. Palladius, c. 138: « Ea vestem novam, aut μαφόριον, aut calceum noluit accipere. » Quod Haraclidis interpres, c. 48, vertit: « Non tunica, non mavorte, non calceamentis unquam novis uti voluit. » Item Heraclides, cap. 49: « Quidquid vestium sericarum in mavortibus habuit. » Ubi Hervetus in Palladio, cap. 119: « omnia serica sua superhumeralia tegumenta. » Qui videtur in Graeco suo textu invenisse ὠμοφόρια; in Graeco textu Veneto est, ἡμιφόρια. Vide supra, in HEMIPHORIUM. Ἡμιφόριον interpretatus sum mavortem, quod ita Heraclidis interpretem vertisse aspiciam. Unde quoque colligimus mavortem fuisse breve et quasi dimidium palliolum, unde ἡμιφόριον dicitur.
 
 
-[0462B] {#pl.74.0462b}
+[462B] {#pl.74.462b}
 De eo ita Baronius, tomo VIII, anno Christi 593. Ea voce diversi generis indumentum pro diversarum personarum conditione reperimus significari. Atque in primis Cassianus, lib. I Instit., cap. 7, de habitu monachi declarat fuisse super humeros apponi solitum habitum monachi, ubi ait; « Post haec angusto pallio tam amictus humilitatem, quam vilitatem pretii compendiumque sectantes, colla pariter et humeros tegunt: quod mafortes (sive mavortes) tam nostro quam ipsorum nuncupatur eloquio. »
 
 
-[0462C] {#pl.74.0462c}
+[462C] {#pl.74.462c}
 Caeterum etsi ejusdem nominis, haud idem erat hoc indumentum, de quo in hac synodali epistola synodi Pictaviensis, apud Gregorium Turonensem, libro X, capite 16: « De palla quod reputarent, protulit monacham 1038 nobilem, quae ei mafortem holosericum, quem de parentibus detulit, muneris causa concesserit, et inde partem abscidisset, unde quod vellet et faceret; de reliquo vero quantum opportunum fuit, ad ornatum altaris pallam condigne condiderit; et de illa scissura, quae pallae superfuit, purpuram nepti suae in tunica posuerit. » Etenim minime erat vile, quod holosericum esset; neque breve, ex quo et facta est altaris palla, et insuper ornata sponsa. Unde magis illius generis putamus fuisse mafortem, de quo sanctus Hieronymus ad Eustochium scribit epist. 22, cum haec ait de luxu nimio stultarum virginum: « Et per humeros hyacinthina laena mavorte volitans. » Quibus intelligas, non breve fuisse palliolum et angustum, sed laxam vestem, quae prae latitudine expanderetur ad ventum, uti etiam in statuis sculptum videmus. Commune tamen fuit utrique sexui, quod ad tegendum collum et humeros veluti pallium compositum erat, ob idque communi aeque nomine mafortes diceretur. Hactenus Baronius.
 
 
-[0462D] {#pl.74.0462d}
+[462D] {#pl.74.462d}
 Mafortis meminit etiam Cassianus, lib. IV Instit. cap. 13: « Praeter colobium, mafortem, caligas, melotem ac psiathium. » Isidorus, lib XIX Origin., capite 25: « Stola, matronale operimentum, quod cooperto capite et scapula a dextro latere in laevum humerum mittitur. Eadem et ricinium Latino nomine appellatur, quod vulgo mavortem dicunt. Quod expressum ex Servio, in 1 Aen. Ricmius dicitur ab eo quod post tergum rejicitur, quod vulgo mavorte dicitur. » Nonius: « Ricinium, quod nunc mafortium dicitur. » Suidas: Κρήδεμνον, κεφαλοδέσμιον, ἢ μαφόριον: « Credemnon, capitis vinculum, sive maphorium. » Phavorinus: Μαφόριον κεφαλῆς περίβλημα: « Maphorium, capitis integumentum. » Glossae Arabicolatinae: « Maforium, fascialis, id est, angustum pallium quo utuntur monachi, collum pariter atque humeros tegens. » Ubi Meursius, in Glossario Graecobarbaro, legit fac alis, hoc est, inquit, φακιάλιον, nec plura explicat. An Glossator ille maforium vocat fascialem, quod respiciat ad resticulas, seu redimicula et rebrachiatoria, de quibus Cassianus, libro I Institut., capite 6, quibus sequenti capite mafortes subjungit? Georgius Alexandrinus, in Vita Chrysostomi, cap. 55: Ἔστι δὲ ὧν τὰ μαφόρια ἡρπάγησαν: « Sunt et inter eas, e quarum capitibus rapto detracta sunt flammea. Passio beati Pauli nomine Lini edita: Plautilla, commoda mihi pannum, quo caput tegis. » Mox: « Et ligans sibi de Plautillae maphorte oculos. » Apud Bedam, in Martyrologio, 20 Septemb.: « Qui etiam jussit Faustam nudam, et sine maforte flagellatam, incarceratam caput terebrari. » Isidorus, supra, mavoris etymon investig re conatur: « Vocatum autem dicunt mavortem quasi martem. Signum enim maritalis dignitatis et potestatis in eo est. Caput enim mulieris vir est; inde et super caput mulieris est. » Quae fere Papias in Vocabulario suo exscribit.
 
 
-[0463C] {#pl.74.0463c}
+[463C] {#pl.74.463c}
 MARTYRIUM. Templum Martyrum. Palladius, cap. 67: « Quem etiam nos in martyrio precati, vidimus cum iis qui cum ipso fuerunt martyrio affecti. » Idem, cap. 103: « Ingressus est in suum martyrium, quod ipse aedificaverat, in quo sitae sunt reliquiae Joannis Baptistae. » Idem, cap. 113: « Pedestri itinere venit Romam usque, ad orandum in martyrio sanctorum Petri et Pauli. » Idem, cap. 139: « Veni ergo, et prande nobiscum in martyrio. » Ubique in Graecoμαρτύριον, id est, templum martyrum, seu oratorium dedicatum in honorem martyrum. Sic in concilio Chalcedonensi crebra est mentio martyrii sanctae Euphemiae, id est templi in ejus honorem memoriamque consecrati. Habemus in l. ult., De sepulcris violatis, Cod. Theod., martyrium appellandum esse locum illum in quo martyr sepultus est. Walafridus Strabo, De rebus Ecclesias icis, capite 6: « Martyria vocabantur ecclesiae, quae in honorem aliquorum martyrum fiebant. » Hieronymus, in Chronico: « Constantinopoli Apostolorum martyrium dedicatur. »
 
 
-[0463D] {#pl.74.0463d}
+[463D] {#pl.74.463d}
 Martyrium quoque signate dictum, templum Resurrectionis Jerosolymis. Vide RESURRECTIO.
 MATTA. Heraclides, cap. 6: « Jamque etiam mattam, super quam stare consueveram, incenderet. » Est autem matta teges ex juncis contexta. Gregorius Turonensis, lib. De vita patrum, cap. 11: « Nullum habens stratum feni paleaeque molimen, nisi tantum illud quod intextis junci virgulis fieri solet, quas vulgo mattas vocant. » Isidori Glossae: « Psiathium, matta. » Glossarium vetus: « ψίαθος, teges, matta. » Vetus Juvenalis interpres, in satyr. 6: « Teges, ut matta, supellex cubilis obscoeni. » Regula sancti Benedicti, cap. 55: « Stramenta autem lectorum sufficiant matta et sagum. » Vide, infra, PLUMACIUM.
 
 
-[0464A] {#pl.74.0464a}
+[464A] {#pl.74.464a}
 Petrus Venerabilis, lib. III, epist. 20: « Sed et si palustria prope sunt loca, mattas antiquum opus monachorum compone, super quas aut semper a t saepe dormias. » Idem lib. IV, epist. 50: « Ipse ei in matta monachica, quae sedi illi contigua erat, assedit. »
 MEDIMNUS. Theodoretus, lib. IX, De vitis Patrum, cap. 2: « Duos autem medimnos colligens. » Dicebatur et medimnus et medimnum. Estque vox tam Latinis auctoribus quam Graecis usurpata. Hesychius:Μεδιμναῖον, μέτρον μεδίου : « Medimnaeum, mensura modi. » Μέδιμνον, μέτρον ὅμοιον, ἢ χοινίκων τεσσαράκοντα ὀκτώ: « Medimnum, mensura similis, sive choenicum quadraginta octo. » Idem, apud Pollucem, l. IV, c. 23, et Suidam, qui etiam addit:Μέδιμνος, μέτρον ἐστὶ ξηρὸν, οἷος πυρῶν, ἢ κριθῶν· μέδιμνον οὖν μοδίων ς', ὡς εἶναι μέτρον ξεστῶν οβ', ἤτοι λιτρῶν ρή'. « Medimnus mensura est aridorum, ut frumenti, hordei. Medimnus igitur est modiorum sex, sextariorum duorum et septuaginta, sive librarum centum et octo. » Cornelius Nepos, in Vita Pomponii Attici: « Auxit hoc officium alia quoque liberalitate; nam universos frumento donavit, ita ut singalis sex modii tritici darentur, qui modus mensurae medimnus Athenis appellatur. » Faunius: Hujus dimidium fert urna, ut et ipsa medimni Amphora, terque capit modium; sextarius istum Sexdecies haurit, quot solvitur in digitos pes.
 
 
-[0464C] {#pl.74.0464c}
+[464C] {#pl.74.464c}
 Cicero, lib. III in Verrem: « Sed tritici septem millia medimnum ex Nymphonis orationibus edicta poena. » Ibid.: « In jugere Leontini agri medimnum fere tritici seritur. » Ausonius, in Grypho Ternarii: Hinc Bromii quadrantal, et hinc Sicana medimna. Hoc tribus, hoc geminis explicat usus agendi.
 MEMBRANAE PULCHRAE. Pratum spirituale, capite 134: « Testamentum Novum ostendit mihi, in membranis valde pulchris. » Graece est: Καὶ ἔδειξέν μοι ἐν σώματι πολὺ καλῶ. Nempe Graecis membranae dicunturσώματα, unde σωμάτιαι membranulae quibus utimur ad scriptionem, et σῶμα integer liber. Cicero ad Atticum: « Hoc totum σῶμα curabo uti habeas. » Glossae: σωμάτιον, membrana. Longinus, Περὶ ὕψους, de Ilinde: Ἰλιάδος σωμάτιον. Hesychius: Ἰλιὰς, τοῦ Ὁμήρου σωμάτιον: « Ilias Homeri membrana. »
 
 
-[0464D] {#pl.74.0464d}
+[464D] {#pl.74.464d}
 1039 MENDACIUM OFFICIOSUM. Varia olim hac de re fuit opinio, plurimis etiam viris doctis existimantibus mendacium officiosum esse licitum. Ita censuit Origenes in commentario Epistolae ad Galatas, et in sexto Stromateon libro, cujus libri meminit Hieronymus, epistola 65, ad Pammachium et Oceanum, et Apologia adversus Ruffinum, cap. 4, ubi verba Origenis ex sexto Stromateon, et Platonis ex libro tertio de Repub. citat, quomodo mendacium interdum sit utile (qui Hieronymi locus non occurrit nostro Joanni de Salas tractatu de legibus, disput. 23, sect. 9, cum negat Origenem scripsisse libros Stromatum). Insinuare etiam hanc sententiam videri possit Hieronymus, in cap. II ad Galatas, et epist. 89, agens de concertatione Petri et Pauli quam ex simulatione factam vult. Quam simulationem de mendacio officioso intelligere Hieronymum existimavit Augustinus, epist. 86 et 97 apud Hieronymum. Sed Baronius, tomo I, anno Christi 51, existimat Augustinum non rite percepisse mentem sancti Hieronymi; Chrysostomus, Homilia 32 et 53, in Genes.; Maximus Tyrius, serm. 3; Cassian., co lat. XVII, cap, 10, 15 et seqq., et lib. V Instit, capit. 37 et 39. Ex re. centioribus in ea fuit sententia Martinus de Magistris, doctor Sorbonicus, tractatu De fortitudine, quaest. V, De martyrio, quem refutat Cajetanus, in 2-2, q. 124, artic. 5, ad Dubium 3. Marulus quoque, lib. IV, cap. 4, mendacium officiosum admittit, imo pene omnibus videri ait Augustinus lib. III, quaest. in Levit., cap. 68
 
 
-[0465B] {#pl.74.0465b}
+[465B] {#pl.74.465b}
 Omne autem mendacium, etiam officiosum, illicitum esse docet divus Thomas, 2-2, q. 10, art. 3, et Augustinus lib. De mendacio, et lib. Contra mendacium, et epist. 86 et 97, apud Hieronymum jam citatis; et in Decreti parte II, causa 22, q. 2, capite 14, Ne quis arbitretur, allegatur ex Augustino, in psal. V, quod pro temporali vita alicujus nullus mentiri debeat. Quo respicit Alexander III, in libro V Decretalium Gregorii IX, tit. 19, De usuris, cap 4, Super eo, ubi cum dicit per Scripturam sacram prohiberi, pro alterius vita mentiri, videtur intelligere scriptum istud Augustini. Eodem tamen loco Decreti, cap. 21, ex Hieronymo ad Galat. II, utilis dicitur simulatio, et in tempore admittenda.
 
 
-[0465C] {#pl.74.0465c}
+[465C] {#pl.74.465c}
 Adverte, mire ab auctoribus confundi et citari Origenem pro hac sententia. Quia enim Hieronymus, epist. 65 ad Pammachium et Occanum, citat Stromateon librum VI Origenis, ubi agit de mendacio, et idem repetit Apologia contra Ruffinum, cap. 4, epist. vero 89, ad Augustinum, citat Stromateon librum X, quae epistolam Pauli ad Galatas explanat. Puto haec ita conciliari posse, ut dicamus decimo libro Stromateon haberi verba illa Origenis quae Hieronymus citat ex lib. VI Stromateon. Sed existimo Hieronymum vocare sextum Stromateon, quia decimum illum Stromateon librum, qui versatur in explanatione Epistolae ad Galatas, adjungit quinque voluminibus quae propria scripsit Origenes in Epistolam ad Galatas; atque ita decimus ille adjunctus quinque illis est sextus explanationum in Epistolam ad Galatas. Verba ejus epistolae 89 sunt: « Scripsit Origenes in Epistolam Pauli ad Galatas quinque propria volumina; et decimum Stromatum suorum librum, commatico super explanatione ejus sermone complevit. »
 
 
-[0465D] {#pl.74.0465d}
+[465D] {#pl.74.465d}
 MENOMENAE. Libro I in Vita sancti Joannis Eleemosvnarii, c. 19: « Mille restes siccatorum piscium qui menomenae dicuntur. » Cassianus, lib. IV Instit., c. 22: « Pisciculi minuti saliti, quos illi maenominia vocant, summa voluptas est. » Ita plerique veteres libri, licet Ciaccon ibi legat μαινίδια ex Aristotele, qui Plinio maenulae, Gazae haleculae. Existimo maenas, maenomenas,, et μαινομένια ejusdem generis pisciculos esse. Martialis, libro XI, epigr. 32: Fuisse gerres, aut inutiles maenas Odor impudicus urcei fatebatur. Idem lib. XI, epigr. 32: Et caudam cybii, brevesque maenas. Cicero, libro II De finibus: « Iis licet dicere, se acipenserem maenae non anteponere. » Plinius, libro IX, capite 26: « Mutant colorem candidae hieme maenae, et fiunt aestate nigriores. » Meminit earum etiam libro XXXII, capite 8-11, Persius, Satyra 3: Maenaque quod prima nondum defecerit orca. Arnobius, lib. III: « Neptunus pistricum dominus atque maenarum. » Oppiano, lib. I dicitur μαινίς.
 
 
-[0466B] {#pl.74.0466b}
+[466B] {#pl.74.466b}
 Dicitur autem ἀπὸ τῆς μανίας, quad Dianae (quae et Hecate, quae μανίας causa) olim sacer esset. Vide Athenaeum, lib. VII, et Eustathium, Iliad. α'. De maenis etiam Dioscorides, lib. II, cap. 31, et Alexander Trallianus, libro VIII.
 MENSIUM TABULA. Quia hic aliquoties mentio fit mensium Aegyptiorum qui variant a Romanis mensibus, dabo hic ex Beda eorum inter se comparationem. Beda igitur, tomo II, libro De temporum ratione, cap. IX: « Aegyptii, qui primi propter ociorem lunae discursum, ne videlicet error calculandi ejus velocitate gigneretur, ad solis cursum, cujus motus tardior facilius poterat comprehendi, suos menses putare coeperunt, sumpto ab autumni tempore primordio, tricenis hos produntur includere diebus. Quorum primus mensis IV Kal. Septembrium (29) IV Kal. Octobr. (28) V Kal. Novembr. (28) V Kal. Decembr. (27) VI Kal. Januar. (27) VII Kal. Februar. (26) V Kal. Martiarum (25) VI Kal. Aprilium (27) VI Kal. Maiarum (26) VII Kal. Juniarum (26) VII Kal. Juliarum (25) 1. Thoth VIII Kal. Augastarum (25) die sumit exordium. Quem X Kalendarum Septembrium die terminantes, residuos quinque dies ἐπαναγομένας vel intercalares sive additos vocant. Quibus etiam quarto anno diem sextum, qui ex quadrantibus confici solet, adnectunt. Unde fit ut eorum anni primi a bissexto III Kalendar. Septembr., caeteri vero IV Kal. earumdem die sortiantur initium: ipsi autem bissextiles anni, IV, caeteri V Kalend. memoratarum die terminentur. » Hactenus Beda. Ubi notat Joannes Noviomagus scholiastes, singulos mensium Aegyptiorum constare XXX diebus, postremum vero XXXV, et quarto quoque anno XXXVI. Subjungo tabulam juxta Bedae mentionem digestam.
 
 
-[0467A] {#pl.74.0467a}
+[467A] {#pl.74.467a}
 1041 Comparemus jam loca utrorumque mensium, quae in Vitis Patrum occurrunt, et videamus an recta Bedae inter utrosque menses sit comparatio.
 
 
-[0469A] {#pl.74.0469a}
+[469A] {#pl.74.469a}
 Vita Pachomii c. 3: « Reddidit animam quarto decimo die mensis Pachon secundum Aegyptios, qui est juxta Romanos ad septimum diem Iduum Maiarum. » Incipit Pachon VI Kalend. Maii, id est, 26 Aprilis. Unde numerando, ad 9 Maii, erunt XIV dies juste.
 Vita Pachomii, c. 29: « undecimo mensis Tybi, id est, octavo Id. Januariarum, quaedam apud Aegyptum celebratur ex more festivitas. »
 Vita Mariae Aegyptiacae, c. 25: « Transeunte mense Parmothi secundum Aegyptios, qui est secundum Romanos Aprilis die nona, id est, V Id. Aprilis. » Erit hic dies 14 Parmothi seu Pharmuthi mensis Aegyptii juxta superiorem tabulam.
 
 
-[0469B] {#pl.74.0469b}
+[469B] {#pl.74.469b}
 Vita Onuphrii, auctore Paphnutio, in Vitis Patrum, cap. 16: « Sanctus igitur Onuphrius obiit mense Junio, die undecimo, id est, tertio Idus ejusdem mensis. » Qnae non quadrant cum numero apud Metaphrastem: « Erat autem dies sextus quidem decimus mensis Pauen (seu Pauni), nonus autem Junii mensis apud Romanos. » Quod si recte Beda menses Aegyptios cum Romanis comparat, dies decimus sextus mensis Pauen erit decimus Junii.
 METANOEAM MITTERE. Quod Graecis est βάλλειν seuποιεῖν μετάνοιαν, fere vertunt metanoeam seu poenitentiam mittere vel facere. Vitae Basilii, c. 11: « Et faciens metanoeam, respondens ei, dixit. » Vitae Joannis Eleemosynarii, cap. 14: « Mittentibus igitur ambobus metanoeam. » Quod rectius exprimitur ibidem, cap. 35: « Et mittens genuflexiones. » Vide dicta ad utrumque locum. Sic cape illud apud Joannem, hic, libello III, n. 2: « Qui poenitentiam agentes dixerunt, » id est, genuflectentes et caput inclinantes Macario. Septima synodus generalis, quae est Nicaena II, act. 4, ex scripto Maximi confessoris: Καὶ ἐπὶ τούτοις ἀνέστησαν πάντες μετὰ χαρᾶς καὶ δακρύων, καὶ ἔβαλον μετάνοιαν, καὶ εὐχὴ γέγονε. Vulgata versio: « Post haec surgentes omnes, cum gaudio et lacrymis surrexerunt, poenitentiamque egerunt, factaque precatione. » Anastasius Bibliothecarius: « Et in his surrexerunt omnes cum gaudio et lacrymis, et miserunt metanoeam, et oratio facta est. » Ubi scholion in Codice Ms. Joannis Tilii Meldensis episcopi tale appingitur: Metanoea poenitentia interpretatur. Hoc tamen in loco pro genuflexione ponitur. Unde cum dicit, miserunt poenitentiam, nihil aliud intelligitur, nisi posuerunt in terra genua. Quia enim poenitentium est maxime flectere genua, saepe Graeci genuflexionem, metanoeam, id est, poenitentiam vocant. Ita ex Codice Tilii citat Fronto noster Ducaeus notis in Concil. Nicaenum II, post tomum III Conciliorum Editionis Binianae. Liturgia Chrysostomi: Ὁ δὲ ἱερεὺς σὺν τῶ διακόνω ποιοῦσι μετανοίας τρεῖς εἰς τὸ ἅγιον θυσιαστήριον. Erasmus interpres: « Sacerdos autem cum diacono faciunt ascensiones tres in sanctum sacrarium. » Non recte. Recte Fronto noster: « Faciunt inclinationes tres ad sanctum altare. » In Graecorum Euchologio diaconus, multis locis, τῶ ἱερεῖ τρεῖς μετανοίας βάλλει: « Poenitentis in modum tertio ante ipsum se incurvat. » Vide Baronium, t. VIII, an. Christi 656 et Billium, schol. 32 in orationem 1 Joannis Damasceni De imaginibus.
 
 
-[0470A] {#pl.74.0470a}
+[470A] {#pl.74.470a}
 MILIARISIUM. Joannis Moschi Pratum spirituale, cap. 185: « Habebant tamen quinquaginta miliarisia, quod numismatis genus est. Epiphanius, De ponderibus et mensuris: Τὸ δὲ ἄργυρον, τοῦτό ἐστιν ὃ οἱ Ῥωμαῖοι μιλιαρίσιον καλοῦσιν, ὃ ἑρμηνεύεται στρατιωτικὸν δόμα. « Argenteus a Romanis miliarisium dicitur, quod militare donativum interpretari possis. » Suidas: Μιλιαρήσιον, νομίσματος δέκατον. « Miliaresium, numismatis decima pars. » De hoc numismatis genere vide accurate inquirentem Dionysium nostrum Petavium ad Epiphanii librum jam dictum.
 
 
-[0470B] {#pl.74.0470b}
+[470B] {#pl.74.470b}
 MINO. Joannes, libello II, num. 10: « Mittit persequens et minat me hinc. » Heraclides, cap. 5: Fit subito parvulus puer veluti annorum decem, minans asinum panes in cista ferentem. » Anianus jurisconsultus: « Actus, quo pecora minare consuevimus. » Gregorius, Dialogorum lib. I, cap. 2: « Tollite ut habeatis, qualiter hoc jumentum minare valeatis. » Paulus Diaconus: « Agere modo significat ante se pellere, id est, minare. » Idem: « Agasones, equos agentes, id est, minantes. » Apuleius, lib. III Metam.: « Nos duos asinos minantes baculis exigunt. » Inde comminare apud eumdem, lib. VII Metam., et prominare lib. IX.
 
 
-[0470C] {#pl.74.0470c}
+[470C] {#pl.74.470c}
 MINUTUM. Joannes Moschus, lib. X Vitarum Patrum, cap. 42: « Ut per quatuor dies unam tantum oblationem manducaret minutorum viginti. » Destituit hic nos Graecus textus. Forte in Graeco fuit λεπτῶν vel φολεῶν. Infra, cap. 134: « Accipiebatque quotidianum stipendium novem minuta. Ubi in Graeco textu πέντε φόλεις. Vide infra, in PHOLES, et Petavium nostrum, ad Epiphanium, in Diatriba Deλεπτοῖς et minutis.
 MONTICELLUS. Vita Onuphrii, cap. 11: « Juxta summitatem ipsius monticelli. » Vox rarior, usurpata tamen agrariis scriptoribus. Innocentius, inter auctores finium regendorum: « Et super fontem terminum in monticello constitutum. » Idem: « Inter vallem et vallem monticellus descendit, et de latere hujus monticelli alveus. » Idem: « Arca in monticello constituta. » Latinus: « Etiam monticelli sunt in finibus constituti. » Vitalis et Arcadius inter eosdem: « Tres monticellos transit, et in tertium monticellum arcam circa lavacrum significat. » Idem Vitalis: « Nam et monticellos de terminis circumdedimus. » Faustus et Valerius: « Monticellos plantavimus de terra, quos botontinos appellavimus. » Sic apud Innocentium est campicellus, collicellus, flumicellus.
 
 
-[0470D] {#pl.74.0470d}
+[470D] {#pl.74.470d}
 MURO SEPTI (Pro). Hieronymus in Vita Malchi, cap. 9: « Pudicitiae tantum conscientia pro muro septi. » Proverbiali specie id dictum, expressumque ex Sallustti Catilinario: « Audacia pro muro habetur. » Cicero VIII Verrina: « Ad omnes meos impetus quasi murus quidam boni nomen imperatoris opponitur. » Hieronymus, in Isaiae cap. XXXVIII: « Indignationem ita precibus quasi quodam muro intercludere. » Idem in Ezech. cap. XIII: « Dum conversi ad Deum hoc quasi muro et pariete firmissimo cingerentur. »
 
 
-[0471A] {#pl.74.0471a}
+[471A] {#pl.74.471a}
 MUSCUS. Vita Pelagiae, cap. 2: « Totum implevit aerem ex odore musci. » Vita Marcellae, cap. 3: « Fragrare musco mure. » Inde muscata apud Ruffinum, lib. III, num. 39: « Quoniam propter thymiamata et muscata. » Hieronymus, in Jeremiam c. XXIII: Contemplemur haereticos, quomodo semel desperantes salutem, gulae se tradant et deliciis: vescantur carnibus, frequentes adeant balneas, musco fragrent, unguentis variis delibuti, quaerant corporum pulchritudinem. » Idem, lib. II adversus Jovinianum, cap. 7: « Odoris autem suavitas, et diversa thymiamata, et amomum, et cyphi, oenanthe, 1042 muscus, et peregrini muris pellicula, quod dissolutis et amatoribus conveniat, nemo nisi dissolutus negat. » Quo loco Volaterranus muscum pro parvo mure, coloris flavi, qui odoratissimus est, et in sylvis versatur, accipit.
 
 
-[0471B] {#pl.74.0471b}
+[471B] {#pl.74.471b}
 De musci origine varia opinio. Moschum enim, seu muscum, quod odoramenti genus est, saniem e vomica capreae collectam putat Aetius; alii e vomica unicornis volunt; ita Simeon Zethi. Martinus a Baumgarten, in Peregrinatione sua dicit animal quoddam esse, nisi esset grandiusculum, catto persimile, quod dum virgae ictu ad iram concitatur, odoriferum quiddam edit, quod auri pondere venditur. Juxta hujus animalis umbilicum nascitur apostema, quod extractum, gratissimi est odoris, et inter primas hominum delicias habetur. Id Itali Zibetto, Germani Bifem dicunt.
 
 
-[0471C] {#pl.74.0471c}
+[471C] {#pl.74.471c}
 MYOPARO. Vita Hilarionis, num. 41: « Cumque piratae duobus haud parvis myoparonibus occurrissent. » Paulinus, epistola ad Macarium: « Procurator Christiani viri fratris nostri Posthumiani esse dicitur, qui eam navem in Brutiorum littore, quo possessio senatoris alluitur, avarior mari, et sine myoparone piraticam in terra agens occupatur, et captam vacuefecit. » Ita legendus is locus, ubi vulgo, et sene meo parone, pro sine myoparone.
 NATES VERBERARE. Vita Marcellae num. 9: « Fictus ariolus stultorum verberet nates, et obtorto fuste dentes mordentium quatiat. » Idem, libro II contra Jovinianum, cap. 19: « In circulis platearum quotidie fictus ariolus nates verberat, et obtorto fuste dentes mordentium quatit. » Idem, Apol. 1 adv. Ruffin., cap. 4: « Quotidie in plateis fictus ariolus stultorum nates verberat, et obtorto scipione dentes mordentium quatit. » Ita omnibus his locis legendum ex Mss. quos aliquot consului. Ita quoque egit Henricus Gravius. Vulgatus textus habet nares, quod Erasmus et Reatinus conantur interpretari. Sed pro lectione, quam asserui, clare Lucianus de morte Peregrini: Ε ἶτα παίων καὶ παιόμενος νάρθηκι εἰς πυγὰς, καὶ ἄλλα πολλὰ νεανικώτερα θαυματοποιῶν. « Exin verberabat et verberabatur ferula circa nates, multaque alia juveniliora more mirifico ae praestigioso designabat. »
 
 
-[0472A] {#pl.74.0472a}
+[472A] {#pl.74.472a}
 NEAPOLIS. Vita Joannis Eleemosynarii, in titulo dicitur, Leontius Neapoleos Cypri insulae episcopus; ita etiam vocantur a Metaphraste, 1 Junii in Vita Simeonis Sali. Item in synodo I Nicaena, quae est generalis VII, et a Damasceno, oratione 1 et 3 De imaginibus. Quae haec Neapolis? Baronius itemque Possevinus censuere Constantiam seu Salaminam Cypri esse, ut ad textum dixi. Sed id stare non potest. Diversam urbem esse Neapolim Cypri a Constantia Cypri, liquet ex eadem synodo. Nam post recitata verba Leontii pro imaginibus ex quinto sermone pro Christianorum Apologi contra Judaeos, ac de imaginibus sanctorum, subdit Constantinus Constantiae Cypri episcopus: Οὗτος ὁ ἀναγνωσθεὶς πατὴρ ἐν μιᾶ τῶν πόλεων τῆς Κύπρου ἱεροπρεπῶς διέπρεψε. « Hic qui lectus est Pater in una urbium Cypri decore sacratissimo claruit. » Ortelius, in Thesauro Geographico scribit Lusignanum existimare hanc a Graecis dici Lemisela-Neuve, et a Latinis Nemosia vel Lemonne appellari.
 
 
-[0472B] {#pl.74.0472b}
+[472B] {#pl.74.472b}
 NILI ASCENSUS. Palladius, cap. 37: « Accidit aliquando in Aegypto, cum Nilus ascenderet, ut vicus vicum invaderet. Pugnant enim pro aquarum divisione, adeo ut sequantur caedes et sa ciationes. » Quo spectare credo illud, Palladii, cap. 52, quod duo pagi pro agris decertaverint, ὑπὲρ ἀρουρῶν διαμαχόμεναι. Et mox gentiles cum Christianis ὑπὲρ ὁρίων αὑτῶν, pro suis finibus. Id enim forte accidit, quod Nilus inundans solet agros confundere, et limites abolere. Multi tunc aegrotabant. Idem, c. 43: « Navigando in flumine; erat enim tempus ascensus, in quo multi aegrotant, quod mihi quoque accidit. » Καιρὸς ἀναβάσεως, tempus ascensus. Idem, cap. 22: « Cum fluvius eo tempore inundaret, et ad mille passus pateret latitudine. » Κατὰ τὸν καιρὸν ἐκεῖνον πλημμυρῶντος τοῦ ποταμοῦ, καὶ κρατοῦντος ἐπὶ ἓν σημεῖον τῶ πλάτει.
 
 
-[0472C] {#pl.74.0472c}
+[472C] {#pl.74.472c}
 Huc quoque facere opinor quod habet Palladius, cap. 52 de pompa celebrata cum statua lignea pro aqua fluviatili. « Pompam autem ducebant, eam per vicos circumferentes nefarii sacerdotes, qui bacchabantur cum multitudine, veluti pro aqua fluviatili celebrantes mysteria. » Nam suspicor hic intelligi ascensum Nili. Quare, in Ruffino, lib. II, c. 7, pro aquis pluvialibus, corrigendum erit fluvialibus. Nam hic in Palladio Graece est: ὑπὲρ τοῦ ποταμιαίου ὕδατος, pro fluviatili aqua. Et notum carmen illud de Aegypto: Arida nec pluvio supplicat herba Jovi.
 
 
-[0472D] {#pl.74.0472d}
+[472D] {#pl.74.472d}
 NIXAE SICCAE. Pelagius, lib. V De Vitis Patrum, libello IV, num. 65: « Et attulit quidam frater nixas siccas, et fecit pultes. » Nixae hae Isidoro lib. XVII, capite 7, sunt coquimella, quod detortum ex Graecoκοκκύμηλον. « Coquimella, inquit, quam Latini ob colorem prunum vocant, alii a multitudine enixi fructus nixam appellant. Cujus generis Damascena melior, a Damasco oppido, unde prius asportata est, dicta: cujus solum pomum stomacho mederi probatur; nam caetera noxia perhibentur. Haec sola arbor gummi glutinosum et compacticum distillat, quo et medici et scriptores utuntur. » Vide Plinium, lib. XIII, cap. 11, de sarcocolla, qui habet pictores, pro scriptores. Idem, lib. XXII, capite 25: « Cum rosaceo vero et fico sicca, myxisque decocti furfures (tritici) tonsillis faucibusque gargarizatione prosunt. » Vide et Dioscoridem, lib. I, cap. 175. Glossarium Camberonense Ms.: « Nixa est genus arboris, a similitudine enixi dicta fructus, » quod ex Isidoro adumbratum. Ad quem notat Grialus scholiastes: In margine Codicis Romani sancti Petri, haec addita reperisse se, sed eadem manu aiebat Chacon: « Hanc arborem Romani vocant prunum. Hispani nixum, Wandali, et Gothi, et Suevi, et Gallaeci caeruleam. » Retinent hodie vestigia hujus vocis Lusitani et Gallaeci, qui pruna omnia amevas sive ameivas dicunt. Et apud Aurelianum, lib. IV Tard., cap 8: « Pro decoctione noxarum et glycyrrhizae; » nixarum ego legerem. Quod autem myxa pro nixa legendum quidam contendunt, ex Paulo Aegineta libro VII, Μύξα, δένδρου καρπός ἐστι μικρότερος μὲν τῶν κοκκυμήλων, δυνάμει δὲ παραπλήσιος, confirmat quod de Gallaecis diximus; nam m in locum n, aut etiam contra, in multis vocibus successisse passim videmus. Hactenus Grialus in Isidorum. Myxa haec etiam myxaria dicta. Cassianus, collat. VIII, cap. 1: « Post haec superintulit canistrum habens cicer frictum, quod illi trogalia vocant, ex quibus quina tantum sumpsimus grana, myxaria bina, caricas singulas. » In veteri Lexico notatur, Myxa et Myxaria, apud recentiores Graecos medicos, esse minora prunis Damascenis, nucleo intus triangulari.
 
 
-[0473C] {#pl.74.0473c}
+[473C] {#pl.74.473c}
 NOMICUS. Moschus, Prato spirituali, cap. 193: « Accersivit itaque Nomicum seu dispensatorem sanctissimae ecclesiae. » Ἤγαγε τὸν Νομικὸν τῆς ἁγιωτάτης ἐκκληαίας. Varia Nomici interpretatio apud Curopalatam in octava Pentade officiorum; ubi post primicerium lectorum ponitur Ὁ Νομικός, quem Joannes Citrius videtur vocare νομμοδότην, quasi nummidatorem. Sane hoc loco videtur per Νομικὸν dispensator vel qui curam rationum et chartarum habet, intelligi. Vide Gretzerum nostrum, ad caput 1 Codini Curopalatae De offic. Constantinop.
 
 
-[0473D] {#pl.74.0473d}
+[473D] {#pl.74.473d}
 NOMINA. Joannes, libello II, num. 8: « Ascendimus metere cum eo septem nomina. » Constanter hic Ms. libri plerique in nomina consentiunt. Suspicari quis possit an septem nomina prodierint ex Graecoἑπτανομία, quae certa Aegypti portio, quasi messum ive int in Heptanomia. Sed cum textus Graecus desit, mera suspicio est. Petrus Lansselius noster varie doctus censebat legendum septem nomia, quia existimo, inquit, solitudinem Scythiam divisam fuisse in varias portiones, quas appellabant νόμια, a verboνέμω, id est, divido. Unde Proclus, in Timaeum, docetνομὸν dici ἀπὸ τοῦ νενεμῆσθαι τὴν γῆν, a aividendo terram; et Aegyptii τὰς διαιρέσεις τὰς κατὰ μεγάλα τῆς Αἰγύπτου μέρη, divisiones magnarum 1043 partium, appellabant νομούς. Νομοὶ vero dividebantur inτοπαρχίας, et hae in alias τομὰς seu sectiones, quarum minimae erant ἄρουραι. Itaque hoc in loco septem nomia accipienda videntur pro septem aruris conjunctis. Quemadmodum Thebais et Delia dividebantur in decem nomes, et intermedia solitudo dividebatur in triginta nomos; ita existimo Scythim divisam fuisse in diversos nomos; quorum unus, de quo hic sermo, divisus fuerit in septem nomia, id est, aruras seu agros; qui vel pascuales, in quibus fenum demetebatur; vel arabiles, de quibus hic agitur. Fortasse non dixit heptanomia, sed septem nomina (etsi eadem sit utriusque significatio) ut distingueret ab Heptanomos seu Heptanomia, in qua Oasitae eremitae degebant, ex opposito solitudinis Scythis; inter utrosque enim interjacet Moeris seu Myris stagnum. Ita ille.
 
 
-[0474B] {#pl.74.0474b}
+[474B] {#pl.74.474b}
 NONA HORA. Ea synaxis expleri solita. Vita Macarii Romani, capite 3: « Hora nona quadam die synaxi expleta. » Ea etiam jejunium resignari solitum. Vita Antonii, capite 37: « Hora circiter nona cum ante cibum orare coepisset. » Prudentius, hymno 10 περὶ Στεφάν.: Quosdam de populo videt sacerdos Libandum sibi poculum ferentes, Jejunamus, ait, recuso potum. Nondum nona diem resignat hora. Nunquam conviolabo jus dicatum, Nec mors ipsa meum sacrum resolvet. Ruffinus, lib. III, n. 4: « Cumque hora nona advenisset, secundum consuetudinem complebat omnes orationes suas, et psalmodiam secundum regulam, et ponebat panem ut comederet. » Idem, lib. III, num. 55, in Silvano: « Hora autem nona circumspiciebat frater ille viam, si forte vocaret eum senex ad comedendum. » Idem est apud Pelagium, libello X, num. 69: Joannes, libello III, n. 2: « Et circa horam nonam significavit percutiens, et venit ille minor, et fecit modicam cocturam pulmenti. » Augustinus, Regula 2, de tempore edendi: « Operentur autem mane usque ad sextam, et a sexta usque ad nonam reddant Codices; et postquam refecerint sive in horto, sive ubicumque fuerint, faciant opus usque ad horam lucernarii. »
 
 
-[0474C] {#pl.74.0474c}
+[474C] {#pl.74.474c}
 Quidam jejunia ad vesperam extendebant. Ruffinus, lib. II, cap. 31: « Cibum quoque in vesperam ei sumere praecepit. » Quod etiam apud Palladium, cap. 28. Item Ruffinus, lib. II, cap. 1: « Hic ergo cum post orationes cibum solito requisisset ad vesperam. » Quae etiam habes apud Palladium, cap. 46. Ruffinus, lib. III, num. 23: « Rursus ingressi cellulam, vespertinas orationes complentes, adorantes eum, dixerunt: Si praecipis, domine, ibimus, ut eum qui remansit caulem coquentes gustemus, quia jam hora est ut cibum sumamus. » Pelagius, libell. XVI, num. 18: « Illi autem fratri afferebat tantummodo modicum panem ad seram. »
 
 
-[0474D] {#pl.74.0474d}
+[474D] {#pl.74.474d}
 Sed jejunium in vesperam differre, non omnibus Patribus probatum, magis suadebant hora nona cibum sumere. Cassianus, collat. II, cap. 6, loquente abbate Moyse: « Recens escae perceptio tam in vespertinis, quam in nocturnis orationibus tenuem levemque sensum non sinit inveniri: ideo commodum satis et utile hora nona refectionis tempus indultum est; in quo reficiens monachus non solum in nocturnis vigiliis levis ac vacuus, verum etiam in ipsis vespertinis solemnitatibus digesto jam cibo invenitur aptissimus. »
 
 
-[0475A] {#pl.74.0475a}
+[475A] {#pl.74.475a}
 NONNA. Vita Hilarionis, in prologo: « Decus ac dignitas virginum nonna Asella. » Vita Joannis Eleemosynarii, cap. 10: « Obsecro te, nonna. » Et cap. 46: Nonna Pelagia. Vita Mariae Aegyptiacae, cap. 17: « Accipe haec, nonna. » Pelagius, libel. VII, num. 10: « Nonna ista, veni nobiscum ad balneum. » Frequenter haec vox pro religiosa matre seu domina occurrit. Hieronymus, epist. 22, ad Eustochium, De virginitate servanda: « Quia maritorum expertae dominatum, viduitatis praeferunt libertatem, castae vocantur et nonnae. » Idem, epist. 99, ad Asellam: « Nonnae vocarentur et sanctae. » Ubi pro nonnae irrepserat dominae. Bonifacius, archiepiscopus Mogunt. epist. 19: « Si reus inventus fuerit, ut cum velata et consecrata Domino nonna concubuisset. » Ibidem habes adulteria et monasteria nonnarum. Synodi quoque a Bonifacio congregatae, quas habes Capitularium lib. V, tit. 2, 3, nonnarum meminere. In quarum prima: « Similiter et nonnae velatae eadem poenitentia contineantur. » In altera: « Similiter et monachi et nonnae. » Visio Flotildae, pagina 206: « Vidit se esse in quodam amoeno loco, velumque nigrum se super caput habere, de quo cum requisisset, audivit quod fieri nonna deberet. » Glossarium Camberonense Ms. Sanctimonialis, nunna, monacha, monialis.
 
 
-[0475C] {#pl.74.0475c}
+[475C] {#pl.74.475c}
 Nonnae videntur et nonnanae dictae. Colligitur ex Capitularium lib. 1, tit. 17, ubi inscriptio est: Clericis et Nonnanis. Et subditur canon concilii Laodiceni, quod non oporteat mulieres ad altare ingredi. Traditionum Fuldensium lib. II, n. 38, pag. 509: « Reliquias quas Einhildis abbatissa donavit, et tradidit illis nonnanis. »
 Item nonnanes. Capitularium lib. V, tit. 78: « Ut condignam professioni eorum custodiam habeant canonici, vel monachi atque nonnanes. » Et lib. VII, tit. 316: « Similiter et nonnanes velatae eadem poenitentia teneantur. » Unde Gallis nonnains. Eam vocem frustra ad Germanicam originationem deducit Vitus Amerbachius notis suis ad Capitularia seu Constitutiones Caroli Magni.
 
 
-[0475D] {#pl.74.0475d}
+[475D] {#pl.74.475d}
 Hieronymus, epist. 47 ad matrem et filiam in Gallia commorantes adulationi titulum nonni ascribit: « Quae in adulationem tui sanctum nonnumque coram te vocat. » Arnobius similiter in Psalm. CXL: « Adulantes nobis invicem, in praesenti positi, sanctos vocamus et nonnos; absentes vero ita mordemus atque percutimus, ut recte canibus comparemur. » Idem in Psal. CV, ea voce utitur: « Terrenae mentes interficiuntur hoc ordine: Si ille qui sanctus vocatur et nonnus sic agit, ego quis aut quotus sum ut non agam? » Additio 1 ad Capitularia Ludovici imp., tit. 54: « Ut qui praeponuntur nonni vocentur. » Quae ipsissima verba sunt synodi Aquisgran., anno 817 celebratae, quae adumbrata videntur ex regula beati Benedicti, cap. 63: « Priores juniores suos fratres nominent; juniores autem priores suos Nonnos vocent, quod intelligitur paterna reverentia. »
 
 
-[0476A] {#pl.74.0476a}
+[476A] {#pl.74.476a}
 Illud quoque constat, Nonna etiam nomen proprium fuisse, Moschopulus, Περὶ σχεδῶν, pag. 93:Νόννα, κύριον.
 NONUM. Pelagius, libello VII, num. 7: « Dicebant de abbate Theodoro, et abbate Lucio de Nono Alexandriae. » Mira hic erat lectionum varietas, aliis de Novo, aliis de Nonno, aliis de loco legentibus. Obvia cuipiam conjectura sit, de Nomo Alexandriae, quod Aegyptus, teste Plinio, lib. V, cap. 9, divisa sit in nomos seu praefecturas, inter quas nomus Alexandriae, ut vel uterque, vel Lucius certe de nomo 1044 Alexandriae fuerit; seu hoc dictum sit, ad patriam eorum demonstrandam, sive ob conversationis locum, sive ad distinctionem aliorum qui eodem censebantur nomine.
 
 
-[0476B] {#pl.74.0476b}
+[476B] {#pl.74.476b}
 Alicui fors in mentem veniat No, Ezech. XXX et Nahum III, quod divus Hieronymus et Chaldaeus Alexandriam Aegypti interpretantur.
 Sed verissimam omnino lectionem existimo, de Nono Alexandriae, id est, de nono Alexandriae climate seu regione, siquidem Alexandriam in regiones seu climata divisam (ut et olim Roma) innuunt Ammianus, lib. XXII, ubi Bruchion, quae apud Alexandriam, vocat regionum maximam partem; et epiphanius, lib. De ponderibus et mensuris, pag. 536,βρουχεῖον vocat κλίμα τῆς Ἀλεξάνδρου πόλεως. Quae lectio verissima omnino est. Nam qui hic Theodorus dicitur de Nono, apud eumdem Pelagium, libello XI, num. 2, dicitur Theodorus de Ennato, quod est idem quod de Nono. Sic libello XII, num. 9, dicitur Lucius in Ennato, id est, Nono, videlicet climate Alexandriae. Sic in Menaeis Graecis, 9 Octobris, in Vita Andronici et Athanasiae anachoretarum habes ὀκτωκαιδέκατον, octavum decimum, vel clima, vel suburbanum, vel coenobium apud Alexandriam. Vide ENNATUM et SEPTIMUM.
 
 
-[0476C] {#pl.74.0476c}
+[476C] {#pl.74.476c}
 OBOLUS. Palladius, cap. 10: « Qui ne duos quidem obolos despexit. » Palladius hic duos obolos, δύο ὀβολούς, appellat, quae Marci XII, 42, vocantur λεπτὰ δύο, ὃ κοδράντης, duo minuta, quod est quadrans. Atqui oboli quarta pars est quadrans. Sed hic sumitur obolus pro minimo genere monetae. Apud LXX, Exodi I, 30, ὀβολὸς appellatur nummus qui vigesimam partem didrachmi valebat, sive sicli, εἴκοσι ὀβολοὶ δίδραχμον. Vulgata Lat. Siclus viginti obolos habet. FRONTO.
 
 
-[0476D] {#pl.74.0476d}
+[476D] {#pl.74.476d}
 ORBIS TERRARUM. Ἡ ὑπ οὐρανόν. Palladius, cap. 19 et 20: « Dicebatur majori tempore cum Deo versari, qua hujus orbis seu mundi rebus occupari. » Ἐλέγετο μᾶλλον τῶ πλείονι χρόνω προσδιατρίβειν Θεῶ, ἢ τοῖς ὑπ οὐρανὸν πράγμασιν, Hervetus verterat: « Dicebatur majori tempore vel cum Deo vel in rebus versari coelestibus. » Fronto in Graeco legit, ἢ τοῖς τῆς ὑπ οὐρανόν. Vocari enim ait res mundanas et saecularesτὰ πράγματα τῆς ὑπ οὐρανόν. Unde Heraclidis interpres: « Et coelestibus amplius quam terrenis negotiis interesse. » Τὴν ὑπ οὐρανὸν Scriptura terrarum orbem appellat. Theophilus, ad Autolycum, lib. I,καὶ ὡς ἀσφαλεῖς ἐτίθει πηγὰς τῆς ὑπ οὐρανόν. « Et cum confirmatos ponebat fontes ejus, quae sub coelo. » Vulgata: et cardines orbis terrae. Sic apud Theophilum, infra: ἐφώτισε τὴν ὑπ οὐρανὸν, « illuminat orbem sub coelo universum. »
 
 
-[0477A] {#pl.74.0477a}
+[477A] {#pl.74.477a}
 ORBUS. Oculis carens, quod Graecis ἀπ ὀμμάτων, quasi ab seu ex oculis. Palladius, cap. 4: « Didymus, qui fuit orbus. » ὁ ἀπὸ ὀμμάτων γενόμενος. Ἀπὸ ὀμμὰτων vertere possis Abocellus. Utitur ea voce Petrus Blesensis, eruditus scriptor, serm. 18: « Noli sequi retributiones, ne faciant te senem abocellum. » Et serm. 43: « Excute manum tuam ab omni munere, ne parcas pauperi, ne munera exoculent te et faciant senem abocellum. » Dictum ea forma Ἀπὸ ὀμμάτων, quasi Exoculus, uti dicitur ἀπὸ ὑπάτων, exconsul, et similia.
 
 
-[0477B] {#pl.74.0477b}
+[477B] {#pl.74.477b}
 OSCULO EXCIPERE ADVENTANTES. Vitae Onuphrii, cap. 8: « Osculum mihi pacis tribuit. » Vita Pauli primi eremitae, capite 8: « Et post sanctum osculum. » Ammianus, libro XXII, De Juliano imp.: « Osculo susceptum rectorem provinciae nomine Celsum, jam inde a studiis cognitum Atticis, ascitumque in consessum vehiculi Tarsum secum induxit. » Idem, libro XXIX: « Susceptusque cum osculo (Maurus a Theodosio duce) quoniam id reipublicae conducebat, bonae spei jam plenus, sufficientia praebuit alimenta. » Idem, libro XXII: « Exosculatum susceptumque (Maximum philosophum) reverenter secum induxit (Julianus imp.). » Sic olim in ecclesia Christiani osculo sancto se excipiebant. Vide Baronium, tomo I Annalium.
 
 
-[0477C] {#pl.74.0477c}
+[477C] {#pl.74.477c}
 OSCULARI MANUS. Vita Hilarionis, num. 14: « Sancti deosculati sunt manus. » Solemne autem fuit episcoporum maxime manus exosculari. Ambrosius, De dignit. sacerdot., capite 2: « Quippe cum videas regum colla et principum submitti genibus sacerdotum, et exosculata eorum dextera, se credant communiri. » Ivo, part. V, cap. 378, hoc ex epistola Gregorii VII, ad Herimannum Meten. episc., citat. Gregorius Turon., Histor. lib. II, cap. 1: « Nec Deus nos diutius sinit manus tuas indignas osculando pollui. » Vita Fulgentii Ruspensis, capite 4: « Ad haec ille juvenis magis ac magis inflammatus, repellentis manum suppliciter osculatus, » etc. Fausti scilicet episcopi. Sidonius, libro VII, epist. 2, ad papam Graecum, vocat ejus sacrosanctos digitos: « Quae sacrosanctis reserabuntur digitis. » Idem, libro VIII, epist. 11, ad Lupum: Perge ad limina mox episcoporum, Sancti et Gallicini manu osculata. Erat hic episcopus Burdegalensis.
 
 
-[0477D] {#pl.74.0477d}
+[477D] {#pl.74.477d}
 Etiam sacerdotum manus osculabantur. Habes hic de Hilarione. Hieronymus, epist. 99, ad Asellam, cum Romae versaretur, et jam ante sacerdos Antiochiae creatus esset: « Osculabantur mihi manus quidam, et ore vipereo detrahebant. »
 
 
-[0478A] {#pl.74.0478a}
+[478A] {#pl.74.478a}
 OSCULARI OCULOS. Vita Pauli primi eremitae, num. 12: « Osculatis [ Vallars., exosculatis] ejus oculis manibusque. » Vita Melaniae junioris Ms., cap. 4 de Serena imperatrice et Melania: « Et iterum amplectens constringebat, et osculabatur eam et oculos ejus. » Ennodius, lib. VII, epist. 14, ad Archotamiam: « Ut cum domno meo presbytero, utrique osculantes manus et oculos tuos. » Credo ut ita ostenderent quod se oculos contra charos baberent. Sic sanctorum manus, reliquias, oculis applicabant. Vita Simeonis Stylitae, cap. 17: « Manus ejus posui super oculos meos, dicens: Benedic, obsecro, mi domine. » Et cap. 8, de verme qui ex corpore ejus ceciderat: « Currens apprehendit eum in fide, et posuit super oculos suos. »
 
 
-[0478B] {#pl.74.0478b}
+[478B] {#pl.74.478b}
 Etiam olim apud gentes oculos osculabantur. Arrianus, Dissertationum lib. II, cap. 20: Ἢξίωται δημαρχίας; πάντες οἱ ἀπαντῶντες συνήδονται, ἄλλος τοὺς ὀφθαλμοὺς καταφιλεῖ, ἄλλος τὸν τράχηλον, οἱ δοῦλοι τὰς χεῖρας: « Tribunatum adeptus est? ecce obvii omnes gratulantur, alius oculos osculatur, alius collum, servi manus. » Homerus, Odyss. XVI: Κύσσε δέ μιν κεφαλήν τε καὶ ἄμφω φάεα καλά: Et capiti pulchrisque oculis junge oscula binis.
 OXYCRATUM. Palladius, Historiae Lausiacae capite 145: « Omni autem alio tempore contenta erat oxycrato et pane arido. » Quod Heraclidis interpres, capite 42, vertit: « Per reliquum aevi sui tempus posca et sicco pane contenta vivebat. » Vide infra POSCA.
 
 
-[0478C] {#pl.74.0478c}
+[478C] {#pl.74.478c}
 OXYRYNCHUS CHARACTER. Palladius, cap. 86, de Evagrio celebri diacono: « Scribens annuatim pretium solum eorum quae comedebat; eleganter enim scribebat celerem characterem. » Graece est: Ε ὐφυῶς γὰρ ἔγραφεν τὸν ὀξύρυγχον χαρακτῆρα. Heraclides, capite 25, de eodem agens, servavit Graecum 1045 vocabulum. « Similiter etiam illam scribebat manum, quam Oxyryncham vocant Graeci. » Vetus Palladii interpres libralem vertit cap. 15: « Pulchre enim scribebat libralem manum. » Non existimo per Oxyryncham manum intelligi manum celerem, ut vertit Hervetus, cui non tanta tribuitur elegantia, sed potius insinuari characterem Romanum seu rotundum, vel Italicum seu cursivum. Certe acuto rostro si vim vocis Oxyrynchi spectes, est character Italicus. Quem si celerem quis contendat appellari posse, quod cursim scribatur, unde cursivi nomen obtinet, non magnopere pugnavero.
 
 
-[0478D] {#pl.74.0478d}
+[478D] {#pl.74.478d}
 Duplices olim scriptores, ταχυγράφοι, qui et ὀξυγράφοι dicti Philoni, De creat. Princ., qui vel notis vel litteris singulis per compendia εἰς τάχος, celeriter, verba excipiebant et notabant; unde notarii dicti. De quibus vide Lipsii 1 centuriam epistolarum ad Belgas, epist. 27, ad Leonardum nostrum Lessium. Alii erant καλλιγράφοι, qui εἰς κάλλος, ad elogantiam, ita celeriter excepta redigebant. De quibus vide supra, in ANTIQUARIUS. Utrorumque meminit Philostratus Apollonio, lib. I: Ἐξέλαυνε τῆς Ἀντιοχείας μετὰ δυοῖν θεράποιν, ὁ μὲν ἐς τάχος γράφων, ὁ δὲ ἐς κάλλος. « Ejecit ex Antiochia cum duobus servis, quorum alter notarius, alter antiquarius. » Eusebius, Historiae Ecclesiasticae lib. VI, cap. 21, de Origene: Ταχυγράφοι δὲ γὰρ αὐτῶ πλείους ἢ ἑπτὰ τὸν ἀριθμὸν παρῆσαν τῶ ὑπαγορεύοντι χρόνοις τεταγμένοις ἀλλήλους ἀμείβοντες· βιβλιογράφοι τε οὐχ ἥττους ἅμα καὶ κοραῖς ἐπὶ καλλιγραφεῖν ἢσκημέναις. « Plures quam septem notarii statis temporibus vices suas alternantes dictanti aderant; nec pauciores librarii ac puellae ad eleganter scribendum exercitati. » Idem habes apud Suidam. Hieronymus, De Scriptoribus Ecclesiasticis, c. 61, in Hippolyto: « Ambrosius cohortatus est Origenem in scripturas commentarios scribere, praebens ei septem et eo amplius notarios eorumque expensas, et librariorum parem numerum. »
 
 
-[0479B] {#pl.74.0479b}
+[479B] {#pl.74.479b}
 Cum igitur Evagrius noster pretio scripserit, ut libros divenderet, videtur καλλιγράφος fuisse. Hinc librarii etiam bibliopolae dicti. Interpres Horatii, in Arte, ex Suetonio Tranquillo: « Scriptor, librarius, bibliopola. »
 Mirum, pueros etiam compendiarias illas notas didicisse, unde Athanasius puer notario et Grammatico traditus dicitur apud Moschum Prati spiritualis c. 197, quod etiam clarum ex Prudentii hymno 9περὶ στεφάνων, in Cassiano.
 PANIS. Palladius, cap. 2: « Adeo ut saepe panis quoque ex ejus ore excideret. » Graece hic est ψωμὸς, quod frustum significat; ideo verterat Hervetus: ut saepe frustrum ex ejus ore excideret. » Sed posterioris aevi auctores Graeci ψωμὸν peculiariter panem appellarunt, et ψωμὴν sive ψωμὶ ut in Glossario quoque Meursius admonet. Heraclides: « Panisque ex ipsius labiis oris cadebat. » Itemque alter interpres: « Ita ut frequenter panis caderet de ore ejus. » Sic infra, c. 5: « cibum panis capio, ἐσθίω μου τὸν ψωμόν. FRONTO.
 
 
-[0479C] {#pl.74.0479c}
+[479C] {#pl.74.479c}
 PAPA. Vita Malchi num. 2: « Ad papae Evagrii, necessarii mei, possessionem devolutus est. » Ita Hieronymi tempore etiam episcopi olim vocati. De quo vide Franciscum Bernardinum Ferrarium, lib. III De eccles. epist. genere, cap. 1; Savaronem, ad Sidonii lib. I, epist. 6. Postea, Gregorii hujus nomine, Septimi tempore, collecta Romae synodo, constitutum, ut papae nomen uni Romano pontifici tribueretur. Vide Baronium, notatione ad diem 10 Januarii in Martyrologio.
 
 
-[0479D] {#pl.74.0479d}
+[479D] {#pl.74.479d}
 De hac eadem re ita notat Jacobus Sirmondus noster, ad lib. IV, epist. 1, Ennodii: Papae nomen uni Romano pontifici, tanquam proprium et peculiare, primus, ut videtur, asseruit Ennodius. Nam cum episcopos omnes papas caeteri fere, qui ejus aevo proximi fuerunt, appellare soleant, ut Sidonius, Faustus, Ruricius, ipse perpetuo discrimine antistites reliquarum ecclesiarum episcopos vocat. Papam solum Romanae sedis pontificem sive cum illi scribit, ut, Symmacho papae, et domino papae; sive cum de illo apud alios agit, ut lib. III, epist. 10; VI, epist. 33, et passim. Pari post Ennodium discrimine in ejus vocis usurpatione usus est Cassiodorus, qui cum Bonifacium, Agapetum, et Joannem Romanae, sedis pontifices papas nominet, Eustorgium et Datium Mediolanensis, et alios aliarum civitatum praesules, non aliter quam episcopos vocat. Neque omnes tamen hoc item exemplum secuti sunt, quin permulti diversarum gentium, praesertim extra Italiam scriptores, papae nomen reliquis item episcopis tribuerint, usque ad tempora Gregorii VII, qui in synodo Romana primus, ut a Baronio cardinale observatum est, edixit, ut papae nomen unius sit in orbe Christiano.
 
 
-[0480A] {#pl.74.0480a}
+[480A] {#pl.74.480a}
 PARENS. Heraclides, cap. 50: « Horum parens, Pammachius nomine, vir proconsularis, » id est frater vel cognatus. Capitolinus, in Antonino philosopho: « Omnibus parentibus suis tantam reverentiam quantam privatus exhibuit. » Idem, in Maximino juniore: « Cum grammatico daretur, quaedam parens sua libros Homericos omnes purpureos dedit. » Lampridius Alexandro severo: « Amicos et parentes Alexander si malos reperit, aut punivit. » Hieron., Apolog. 2 adv. Ruff.: « Nisi forte parentes militari vulgarique sermone, cognatos et affines nominat. » Passim ea notione occurrit apud scriptores posterioris aevi, et aliquoties hic in Vitis Patrum.
 
 
-[0480B] {#pl.74.0480b}
+[480B] {#pl.74.480b}
 PATRICIUS. Vita Joannis Eleemosynarii, cap. 11: « Intuens Niceta patricius hujus viri virtutibus pleni magnanimitatem. » De dignitate et officio patriciorum, quantum hic requiritur, ita doctissimus Nicolaus Alemannus, libro De Lateranensibus Parietinis: Erant olim in republica Romana patricii, qui cum reliquo senatu aequo jure viverent. Constantini vero Magni lege, si qua Zozimo fides (Zozim., lib. II Hist.) , proximi majestati Caesaris facti sunt, ac senatoribus praefectisque praetorio, gradu sententiaque in senatu dicenda praelati. Quae hujus ordinis excellentia ad Justiniani usque dominationem (si Procopio credimus) ac diu post integra perduravit. A Justiniani ferme tempore (nisi fortasse prius, quod quidem modo non succurrit) dignitati addita est praefectura provinciarum. Qui eo tempore carerent munere provinciae, ac in urbe et senatu praesentes adessent, praesentales patricii, ut est apud Cassiodorum, vocabantur (Cassiod., Vat. lib. VIII, epist.) . Qui praefecturam gerebant, pro suarum quique provinciarum more ac lege nuncupari consueverant, proconsules Africae, Italiae exarchi, Siciliae strategi, praetores Orientis, etc.
 
 
-[0480D] {#pl.74.0480d}
+[480D] {#pl.74.480d}
 PAXIMATES seu PAXIMATIA seu PAXAMIDIA. Ruffinus, lib. I, num. 4: « Vidit de sportella, ubi panes, id est, paximatia reposita erant, surrexisse fumum magnum. » Pelagius, libello IV, n. 25: « Rapui unum panem paximatem, et manducavi eum occulte. » Quod hic, lib, IV, c. 47, in excerptis ex Cassiani collat. II, cap. 11 est: « Unum paximatem quotidie in sinu meo latenter absconderem. » Pelagius, libello X, n. 65: « Ego biduo jejuno, et duos paximates manduco. » Palladius, Hist. Lausiacae c. 28: « Imponit mensae quatuor paxamidia sex unciarum. » Ruffinus, lib. III, num. 31: « Tantum unum paximatium 1046 et quinque olivas in cibo capiebat. » Joannes, libello III, num. 2: « Apposuit vero et mensam, innuente ei illo majore, et posuit super eam tres paximates. » In regula coenobiali Patrum, c. 10, quem librum poenitentiarum columbani quidam esse putant: « Si quis frater inobediens fuerit, duos dies uno paximate et aqua. Si quis dicit: Non faciam, tres dies uno paximatio et aqua. Si quis veniam non petit aut dicit excusationem, duos dies uno paximatio et aqua. » Suidas: Δίπυρος ἀρτος, ὁ παρὰ Ῥωμαίους λεγόμενος παξαμᾶς: « Biscoctus panis, qui apud Romanos dicitur paxamas. » Idem: Παξαμᾶς ὁ δίπυρος ἄρτος, ἐστι δὲ ἡ λέξις ωμαϊκή. » Paxamas, panis biscoctus; est autem vox Romana. » Per Romanos hic Lipsius, De militia Romana, lib. V, dial. 11, intelligit Graeculos illos Romanos in imperio Byzantino, qui sic dixere.
 
 
-[0481B] {#pl.74.0481b}
+[481B] {#pl.74.481b}
 Nicolaus Rigaltius, in Glossario suo Tactico mixobarbaro, non improbabiliter existimat a Paxamo cupediario ita dictum, de quo Suidas: Πάξαμος ἔγραψε Ὀψαρτυτιξὰ κατὰ στοιχείων· Βιωτιξὰ ἐν βιβλίοις β': « Paxamus scripsit de arte culinaria, ordine alphabetico; et Bioticorum libros duos. »
 Paximatiorum et alii varii meminere auctores. Leo imp., in Tacticis, cap. 10, § 13: Ἀλλὰ καὶ δαπάνην (ἔχειν) ἢ παξαμαδίου, ἢ ἀλλου τινὸς εἴδους ἐλαφροῦ εἴκοσι ἢ καὶ τριάκοντα λίτρας: « Commeatus paxamadii aut pisti, aut alterius cujusquam expeditae rei habeas viginti aut triginta libras. » Idem, cap. 12, § 123: Χρὴ οὖν καὶ ἐν τῆ ἡμέρα τοῦ πολέμου ἕκαστον στρατιώτην ἐν ταῖς σέλλαις αὐτῶν ἐπιφέρεσθαι ὕδωρ εἰς τὰ λεγόμενα φλασκία, καὶ παξιμάδιν ἐν τῶ σελλοπουγγίω, καὶ ἀλεύρου μίαν ἢ δύο λίτρας: « Ipso belli die unusquisque miles gestet ad sellam suam secum aquam in phlasciis, et paxamadium in sellopungio, et farinae unam atque alteram libram. » Idem, cap. 13, § 2: Ἕκαστος στρατιώτης ἐν τῶ κινεῖν πρὸς παράταξιν σχῆ ἐν τῶ σελλοπουγγίω αὐτοῦ μίαν ἢ καὶ δύο λίτρας ἄρτου, ἢ ἀλεύρου, ἢ πίστου ἑψητοῦ, ἢ παξαμάδας, ἢ κρέας: « Quisque miles, quando ad dimicationem belli procedit, habeat in sellopungio suo unam aut duas libras panis, aut farinae, aut pisti cocti, aut paxamadii, aut carnis. » Isidori Glossae: « Paximatium, panis subcineritius. » Luitprandus, in Legation.: « Soli mensulae assident nudae, paximatium sibi apponentes. » Columbanus, de Regul. monach., cap. 5: « Olera, legumina, farinae aquis mistae cum parvo pane paximate, ne venter oneretur, et mens suffocetur. »
 
 
-[0481D] {#pl.74.0481d}
+[481D] {#pl.74.481d}
 Frustra est Goldastus, qui in lege Alemannorum, tit. 22, § 1, panem, modia duo, corrigit, paximadia duo. Nimia haec crisis, etiam legibus vim inferens. Rursus frustra est, dum paximadia vult dicta panes purpureos, quod ab igne rubeant. Joannes Moschus, Prati spirit. cap. 7, de Macno sene: « Neque vinum bibens, neque panem comedens, nisi purpureum. » Talis, inquit, rubidus panis Plauto. Frustra, inquam, est Goldastus, cum vera lectio sit furfureum, uti habet prima Editio. Nec singulare aliquid in Macno abstinentiae exemplum notaretur, si paximadiis vesceretur: plerorumque monachorum in Aegypto is cibus fuit. Sed furfureo pane vesci, hoc in Macno eximium. Rubidum quoque panem apud Plautum, Casina, act. 2, scen. 5. Festus interpretatur parum coctum, quod non quadrat in paximatia, licet Isidorus, lib. XX Orig., cap. 2 recoctum interpretetur. Plantus, in Menaechmis, act. 5, scen. 5, ridicule usurpat panem puniceum et purpureum.
 
 
-[0482A] {#pl.74.0482a}
+[482A] {#pl.74.482a}
 Paximates hi panes, dicti etiam panes sicci. Ruffinus, lib. II, cap. 7, in Vita Apollonii: « Erant autem eis pauci tantummodo et sicci panes. Paltadius, cap. 52, qui cum Apollonem vocat: « Erant autem aliquot sicci panes, et quaedam olera reposita. » Ruffinus, lib. III, n. 19: « Nihil in ea vidit, nisi paucos panes siccos in sporta pendentes. » Pelagius, libell. X, n. 97: « Et apposuit eis panem siccum, et aquam, et sal, dicens: Ecce propter vos festivitatem habemus hodie, et misit parum aceti in salibus istis. » Joannes, libell. III, n. 2: « Dedit eis securim, et sportam plenam panibus siccis, et sal. » Ita quidam libri ibi siccis addunt. Hesychius: Δίπυροι ἄρτοι, οἱ ἐκ δευτέρου ὀπτωμένοι: Dipyri panes, secundo cocti.
 
 
-[0482B] {#pl.74.0482b}
+[482B] {#pl.74.482b}
 Nempe siccitas ex recoctione, unde supra δίπυρος ἄρτος dictus; quae siccitas et recoctio ad diuturnitatem faciebant; quo respicitur in Vita sancti Antonii c. 11: « Panes mensium sex, ut Thebaeis mos est, secum recondens; nam crebro per annum incorrupti durare solent. » Vide supra BUCCELLATUM.
 
 
-[0482C] {#pl.74.0482c}
+[482C] {#pl.74.482c}
 Et quia panes hi sicci erant (puto etiam duriores) comesturi eos aqua macerabant et madefaciebant, quod in his Vitis saepius dicitur infundere panes. Palladius, cap. 28: « Et imponit mensae quatuor paxamidia sex unciarum; et sibi quidem unum madefecit, erant enim sicci, illi autem tres. » Ruffinus, lib. II, num. 4: « Et cum advenisset hora sexta, infundebat panem in aqua, dicens: « Dum hic panis infunditur, oportet me etiam horam nonam exspectare. » Ibidem: « Cumque advenisset hora sexta, infundebat panem in aquam. » Quod in Pelagio, libello IV, num. 58, dicitur: « Infudit panem, et sedit ut manducaret. » Item Ruffinus, lib. III, num. 19: « Et misit aquam et sal, et misit buccellas (paximatii videlicet, vel ipsum paximatium), et comederunt pariter. » Quod in Pelagio, libello XV, num. 66, est: « Et infudit ei panes, et misit ei oleum et sal. »
 
 
-[0482D] {#pl.74.0482d}
+[482D] {#pl.74.482d}
 PECCATOR. Vita Pauli primi eremitae, num. 18: « Obsecro, quicunque haec legis, ut Hieronymi peccatoris memineris. » Anastasius Bibliothecarius, in praefatione Vitae sancti Joannis Eleemosynarii: « Suscipe ergo sanctum a peccatore interpretatum. » Ita saepe viri sancti ex humilitate litteris suis superscribere et subscribere soliti. Lisiardus, episcopus Suessionensis, in Vita sancti Arnulphi, cap. 50, Augusti 15, dicit Arnulphus de se: « Hujus peccatoris Arnulphi corpus terrae reddatur. » Desiderius Cadurcenae civitatis episcopus epist. ad Grimoaldum palatii rectorem: « Domino illustri Grimoaldo Majori domus Desiderius peccator. » Idem ad Medoaldum Trevericae urbis episcopum: « Domino semper suo Medoaldo papae Desiderius peccator. » Et ad Codulphum: « Domino illustri Codulpho Desiderius peccator. » Vide plura exempla apud Franciscum Bernardinum Ferrarium, De ecclesiasticarum epistolarum genere, lib. III, cap. 1.
 
 
-[0483A] {#pl.74.0483a}
+[483A] {#pl.74.483a}
 PEDIBUS ADVOLVI. Palladius, cap. 15: « Nobis tuos pedes attingentibus. » Aberrarat hic ab auctoris mente interpres Hervetus, ita vertens: « Quomodo fieri potest ut ex tuis pedibus hi sunt aequales? » Non animadvertit, illud τῶν ποδῶν σου ἁπτόμεθα, pedes tuos attingimus, speciem prae se ferre obsecrationis vel obtestationis. Veteres enim cum supplices accedebant, genibus ac pedibus advolvebantur. Homerus, I Iliad.: καὶ λάβε γονύων. Xenophon, VII de Cyri institutione: Κύρου κατεφιλοῦν καὶ χεῖρας καὶ πόδας. Dionysius Halicarnas., lib. VI De Legatis Latinorum: Καὶ τῶν γονάτων ἁπτόμενοι πάσης τῆς γερουσίας, καὶ τὰς ἱκετηρίς παρὰ τοῖς ποσὶ τοῦ Ποστουμίου τιθέντες. « Totique senatui ad genua procidebant, 1047 positis ad Posthumii pedes supplicum insignibus. » Tertullianus, De poenitentia cap. 9: Presbyteris advolvi, charis Dei adgeniculari. » Dionysius, epist. ad Demophilum: Σὺ δὲ τὸν προσπεσόντα ἱερεῖ παρὼν ἀπελάκτισας: « Tu vero eum qui se ad sacerdotis genua abjecisset, calce detrusisti. » FRONTO.
 
 
-[0483B] {#pl.74.0483b}
+[483B] {#pl.74.483b}
 PEDULIS. Vita Christiani monachi, prolegomeno 22, § 5: « Inveni unum pedulem, et in eo magnam massam denariorum. » Gregorius Turonensis, in Vitis Patrum, in Nicetio Lugdunensi episcopo: « Namque ubi deciso cucullo, aptatis pedulibus (ita Ms. pro pedulis) pedes operuit, extemplo arreptus a daemone ruit in pavimentum. « Guigo, quintus prior primae Carthusiae, in Vita Hugonis Carthusiani Gratianopolitani episcopi, narrat quomodo Hugo Odolricum Diensem episcopum, habitu Carthusiano induens, « id etiam mandare curavit, ut de caligis pedules abscinderet, quatenus praeter pedes totus jaceret vestitus. Dolebat enim nonnullos in religioso habitu, ad sanctitatis injuriam, tibiis dormire nudatis. » Interpres Juvenalis, sat. 1: « Pedules novos in braccis. Quos pedornes dicunt. » Glossae Isidori: « Pedana, pedulis novus, qui caligae assuitur. » Glossae Benedicti: Πεδούλια, ποδῶν καλύμματα. τινὲς δὲ ἀρτάρια ἡρμήνευσαν. » Pedulia, pedum integumenta, quidam artaria interpretantur. »
 
 
-[0483D] {#pl.74.0483d}
+[483D] {#pl.74.483d}
 PERIODEUTES. Circitor, lustrator, visitator. Heraclides, cap. 25: « Evagrius filius presbyteri multarum ecclesiarum curam gerentis, quos Periodeutas vocant. » Clare hic Periodeutae officium exprimitur, quod nomen in Codino non comparet. Apud Gennadium, in Encyclio hic ordo statuitur: « Episcopus, chorepiscopus, periodeutes, presbyter, diaconus. » Vide Meursium, in Glossario Graecobarbaro. Videntur nunc quos vocamus decanos rurales, simili officio fungi. Gretzerus noster ad Codinum suggerit, an sit idem qui Typico Sabae ἐξυπνιαστὴς, Excitator dicitur, cujus erat in vigiliis et ἀγρυπνίαις circuire et somnolentos excitare. Non videtur. Clare Heraclidis interpres rem explicat.
 
 
-[0484A] {#pl.74.0484a}
+[484A] {#pl.74.484a}
 PHOLES. Moschus, Prato spirituali, cap. 134: « Accipiebatque quotidianum stipendium novem minuta. » Graece est, ἐλάμβανεν ἡμερούσιον φόλεις πέντε. Epiphanius, de ponderibus et mensuris: Φόλης ὂ καὶ ταλάντιον καλεῖται. διπλοῦν δέ ἐστιν, ὑπὸ δύο ἀργύρων συγκείμενον οἳ γίνονται ση' δηνάρια. Καὶ φόλη δύο λεπτοὶ κατὰ τὸν δηναρισμὸν, ἀλλ οὐ κατὰ τὸν ἀργυρισμόν. « Follis sive talentum parvum ex duobus argenteis constat, hoc est denariis 208. Item follis si ad denarios non ad argenteos redigatur, duo minuta continet. » Suidas: Φόλλις φόλλεως, ὁ ὀβολός· πληθυντικῶς, τοὺς φόλλεις. « Phollis obolus, pluraliter pholles. » Marcellinus Comes, in Chronico: « Nummis, quos Romani teruntianos, Graeci follerales vocant, Anastasius suo nomine figuratis placabilem plebi commutationem distraxit. »
 
 
-[0484B] {#pl.74.0484b}
+[484B] {#pl.74.484b}
 PHRANGELITAE. Moschus, cap. 49, qui assistebant lictores. Graece est, καὶ τοῖς παρεστῶσι φραγγελίταις. Nempe lictores ita dicti, quod φραγγέλλια, id est flagella, gestarent. Notum φραγγέλιον, cap. II Evangelii sancti Joannis: Καὶ ποιήσας φραγγελιον ἐκ σχοινίων: Et faciens flagellum ex funiculis. Inde φραγγελίτης, lictor. Georgius Alexandrinus, in Vita Chrysostomi:Ἀνελθὼν ἐν τῶ ἐπισκοπείω κελεύει ἀσφαλιςθῆναι τὰς θύρας αὐτοῦ καὶ τηρηθῆναι ταύτας ὑπὸ τῶν ὑπηρετῶν καὶ φραγγελιτῶν τῆς ἐκκλησίας.
 
 
-[0484C] {#pl.74.0484c}
+[484C] {#pl.74.484c}
 PITTACIUM. Vita Joannis Eleemosynarii, cap. 10: « Proferens de honoranda manu sua ille sanctus pittacium. » Et cap. 51: « Neque ullo modo inveniatur a quolibet pittacium hoc aliquando. » Quod eodem capite aliquoties repetitur. Alii scribunt pyctacium. Zacharias papa Bonifacio epist. 142, inter Bonifacianas: « Continebant enim capitula in pyctacio ab eis porrecto. » Ubi Serarius noster: Recte vero tamπυκτάκιον quam πιττάκιον scribitur, estque proprie panni frustulum, et per similitudinem, indiculum aliquod membranaceum, aut chartaceum. Sed illud a complicando ducitur, hoc vero etiamnum apud Hispanos et Aquitanos, exigua cum inflexione usitatum, pedaeo et pedas, apud Gallos une pièce.
 Hadrianus Junius, in Nomenclatura existimat pittacium detortum forte a pettucio, quo corii praesegmina exiliora denotant Dores.
 
 
-[0484D] {#pl.74.0484d}
+[484D] {#pl.74.484d}
 Moschopulus, Περὶ σχεδῶν· Πεττύκια Δοριὰ λεπτὰ περιτμήματα τῶν δερματίων, ἀφ οὗ ἡμεῖς πιττάκια λέγομεν: « Pettycia Dorice dicuntur tenuia coriorum praesegmina, unde nos pittacia dicimus. »
 Casaubonus, ad Alexandrum Severum Lampridii, vult πιττάκιον dictum ἀπὸ τῆς πίττης. Sunt enim, inquit, pice vel maltha illitae breves tabellae, in quibus elogia scribebantur, et id genus alia, quae paucis verbis possunt comprehendi.
 Abiit postea pittacium seu pettycium in petia, quo posterius aevum utitur. Henricus Rebdorffensis, in Annalibus, anno 1361: « Item clavus cum aliquali petia ligni sanctae crucis. Item petia brachii sanctae Annae. Item petia chordae, qua Christus fuit ad columnam ligatus. » Utitur et Theodoricus de Appoldia praefatione ante Vitam sancti Dominici, 5 Aug.
 
 
-[0485A] {#pl.74.0485a}
+[485A] {#pl.74.485a}
 PLUMATIUM. Pelagius, libello VII, n. 10: « Et traxit unum corpus sub caput suum tanquam plumatium de scirpo. » Glossae Graecolatinae πλουμάκιον, πλουμμίον, plumacium. Anastasius in Sergio: « In quo interius plumatium ex holoserico superpositum, quod stauracis dicitur, invenit. » Godfridus Viterbiensis Chron. parte IX: Ultimus Assyriae rex nomine Sardanapala. Fecerat ex pluma plumatia clausus in aula. Papias: « Plumacium, pulvinar a pluma dicitur. » Glossarium Camberonense Ms. « Pulvinar, capitale plumatum. »
 
 
-[0485B] {#pl.74.0485b}
+[485B] {#pl.74.485b}
 POEMENIUM. Palladius, cap. 77: « Vixi cum eo anno uno in Bethleem, quando sedit ultra Poemenium. » Συνέζησα γὰρ ἐγὼ τούτω ἐπὶ ἔτος ἓν ἐν Βηθλεὲμ, ὁπηνίκα ἐκαθέζετο ἐπέκεινα τῶν Ποιμενίου. Meursius hic notat: Intelligit monasterium abbatis Poemenis, cujus meminit Joannes Moschus Limonarii cap. 167. Ita ille. Ut video, etiam viris alias diligentissimis error latus obrepit. Poemen Palladii aliquot saeculis distat a Poemene Moschi. Hic Moschi solitarius fuit, alter ille Palladii, abbas. Et quidem de neutro hic agitur, sed Poemenium hic est locus apud Bethleem a pastoribus ita dictus, ubi apparuerunt eis angeli, qui non procul a Bethleem distabat, ut hic apparet, et testatur Hieronymus epistola 27, ad Eustochium: « Haud procul inde Bethleem, descendit ad turrem Ader, id est, gregis; juxta quam Jacob pavit greges suos (Gen. XXXVII) , et pastores nocte vigilantes audire meruerunt: Gloria in excelsis Deo » (Lucae II) , etc. Distat haec turris mille passibus a Bethleem, ubi templum erectum est ab Helena, uti testatur Nicephorus, lib. VIII, cap. 30. Epiphanius Monachus, in Itinerario Jerosolymitano: « Ad Orientem Bethleem est conditum monasterium, quod dicitur Ovile, ubi visus est angelus pastoribus, dixitque ipsis: Cessate a gregibus custodiendis. Clamate celebrantes. » Vix dubito, quin in Graeco fuerit Ποιμένιον, id est, ovile.
 
 
-[0485C] {#pl.74.0485c}
+[485C] {#pl.74.485c}
 POLLUTIO NOCTURNA. Palladius, cap. 22, de 1048 Moyse, qui latro fuerat, turpibus somniis vexato, qui ob eam causam sacramentis abstinebat, cum eum Isidorus presbyter ab iis liberasset, ait ei: « Bono deinceps et fidenti animo communica sacramentis. » Unde apparet olim ex religioso animo plerosque communione abstinuisse cum turpia somnia et pollutio nocturna iis de nocte obtigissent. Vide Cassianum accurate in nocturnam illusionem inquirentem, collat. XXII, capite 4, 5, 6. Dubius etiam in hac re haesit Augustinus Anglorum apostolus, qui Gregorium papam ideo consuluit apud Gratianum, dist. 6, cap. Testamentum. Inter Scholasticos consule principem Scholasticorum divum Thomam Aquinatem, III parte, 80, art. 7.
 
 
-[0485D] {#pl.74.0485d}
+[485D] {#pl.74.485d}
 POSCA. Heraclides, capite 25: « Olera tantum et poscam, et lenticulam per solum biennium gustans. » Ubi Hervetus novitius Palladii interpres pro poscam posuit ptisanam. Etiam vetus Palladii interpres ptisanas habet. In Graeco est ὀξύκρατον. Post, apud Heraclidem, c. 42: « Per reliquum aevi sui tempus posca et sicco pane contenta vivebat. » Ubi Hervetus in Palladio suo pro posca retinuit oxycrato ex Graeco. Certe vetus Lexicon Graecolatinum habetὈξύκρατον, posca. Plinius quoque, lib. XXVII, cap. 4, vertit: « Radix decoquitur in posca dolori dentium, » quod Dioscoridi lib. II, capite 129, de ononide, seu anonide est: Ἀφεψηθεῖσα δὲ ἡ ῥίζα ἐν ὀξυκράτω, καὶ διακλυζομένη, πόνον ὀδόντων πραΰνει. Idem Plinius, lib. XX, cap. 4 poscae meminit; « Sativi raphani in posca decocti, contra serpentium morsus illinuntur. » Item, lib. XXII, capite 25: « Ad jocineris dolores eam (farinam hordei) cum posca concoqui opus est, aut cum vino. » Et nomen hoc aliquoties eodem capite repetit. Idem, libro XXX, cap. 7: « Tormina sanat palumbus ferus, ex posca decoctus. » Suetonius Vitellio, capite XII: « Cum Puteolis poscam vendentem deprehendisset. » Spartianus, in Hadriano: « Cibis etiam castrensibus in propatulo libenter utens, boc est, larido, caseo, et posca, exemplo Scipionis Aemiliani, et Metelli, et auctoris sui Trajani. » Cornelius Celsus, libro III: « Dari potest intrita, vel ex aqua calida, vel ex posca. » Alexander Trallianus, libro XI Πάρεχε δὲ αὐτῶ πρὸ ἡμέρας εὐπέπτω ὄντι, ἢ εἰς ῥοσάτον, ἢ εἰς φούσκαν: « Pridie bene excoctum impone rosato vel poscae. »
 
 
-[0486B] {#pl.74.0486b}
+[486B] {#pl.74.486b}
 Confundunt plerique grammatici et Lexicographi recentiores poscam, cum lora vel zytho, quos redarguit Brodaeus, libro IV, Miscellan., cap. II. In eadem opinione fuit etiam auctor Glossarii Camberonensis manuscripti, dum ait. « Pusca, vinum secundum. » Vinum autem secundum, seu secundarium, nihil aliud est quam lora. Quid vinum secundum sit explicat idem Glossarium: « Acini dicuntur projectae uvarum reliquiae, et ideo corripit penultimam. Quoniam non de nomine, sed de verbo derivatur hoc nomen; hic acinus, hujus acini. Acinum vero neutraliter dicitur, qua lavantur uvae post expressum vinum; acinum dictum, quasi aquidum, vocaturque vinum secundum, et est potus servorum.
 
 
-[0486C] {#pl.74.0486c}
+[486C] {#pl.74.486c}
 Quid posca seu φούσκα sit, explicat Phaemon Cynosophii cap. 7: Φούσκα δέ ἐστιν ὄξος, καὶ ὕδωρ θερμὸν, καὶ ὦα δύο: « Est phusca seu posca, acetum et aqua calida, et ova duo. » Ita quidem ille poscam aptat pro remedio canis, qui incaluit. Alias posca simpliciter est potio ex aquae acetique mixtura temperata, quae militibus in usu, quae saepe solius aceti nomine exprimitur. Plautus, Rudente: « Sed hic rex cum aceto pransurus est et sale. » Spartianus, in Pescennio: Jussit vinum in expeditione neminem bibere, sed aceto universos esse contentos. » Vulcatius, in Avidio: « Praeter laridum, et buccellatum, et acetum. »
 
 
-[0486D] {#pl.74.0486d}
+[486D] {#pl.74.486d}
 Aliud opinor φοῦσκα Moschopulo: Φύσκη, ἡ κοινῶς φοῦσκα: Physca, vulgariter phusca. An intelligit quod Hesychio, φύσκη, κοιλία, καὶ τὸ παχὺ ἔντερον: « physca, ventriculus et crassius intestinum, » vel quod Coronae pretiosae, φοῦσκα, vesica, κίστη?
 
 
-[0487A] {#pl.74.0487a}
+[487A] {#pl.74.487a}
 POSTLIMINIUM. Vita Malchi, num. 4: « Ego enim longo postliminio haereditarius possessor. » Vox ea Hieronymo saepius usurpata. Idem, epist. 12, ad Gaudentium: « Et post neces amicorum, luctumque perpetuum, infanti senex, longo postliminio scriberem. » Idem, praefat. comment. in Jonam: « Igitur tanto post tempore, quasi quodam postliminio a Jona interpretandi initium sumens. » Idem, in prologo Josue: « Et omissum jam diu opus quasi quodam postliminio repetere. » Occurrit frequenter apud Jurisconsultos: Vide Lexicon Brissonii. Cic., pro Cornelio Balbo: Quid si civi Romano licet esse Gaditanum, sive exsilio, sive postliminio, sive rejectione hujus civitatis. Prudentius, in Hamartigenia: Tunc postliminio redeuntem suscipit alto Cana fides gremio. Lactantius, lib. IV, cap. 22: Si quis ab inferis rediens postliminio vitam recepisset.
 
 
-[0487B] {#pl.74.0487b}
+[487B] {#pl.74.487b}
 PRAEFECTIANI. Vetus Palladii Lausiaca, cap. 15, de Evagrio: « Adfuit ei angelica visitatio in schemate praefectiani. » Palladius Herveti, cap. 25: « Adstitit ei visio angelica prae se ferens speciem militum praefecti. » Graece est, Ἐπέστη αὐτῶ ἀγγελικὴ ὀπτασία ἐν σχήματι στρατιώτου τοῦ ἐπάρχου. Novella 124, 17: Ἐν τάξει τῶν ἐνδοξοτάτων ἐπάρχων ἀναφερόμενοι. « Apparitores magnificentissimi et gloriosissimi praefecti praetorio. » Concil. Chalced., act. 1.
 PRAEFECTUS. ἔπαρχος. Diversus hic a praeside. Saepe tamen interpretes ἔπαρχον non rite praesidem vertunt. Palladius, cap, 3. « Eam traderet praefecto Alexandrino. » in Graece, ἐπάρχω. Hervetus praesidi verterat, et sic ferme semper. Alexandriae autem et Aegypto, non praeses, sed praefectus praesidebat. Saepius quoque in his libris occurrit ἀπ ἐπάρχου, praefectus. Quod hic et alibi non rite versum. Vide Frontonem nostrum, ad Chrysostomum.
 
 
-[0437C] {#pl.74.0437c}
+[437C] {#pl.74.437c.2}
 PRAEPOSITUS SACRI CUBICULI. Palladius, de Lauso, in praefatione Lausiacae historiae: « Ad Lausum praepositum. » Cujus rei praepositus fuerit, declarat ipse in epilogo libri, ubi eum vocat πραιπόσιτον τοῦ εὐσεβεστάτου κοιτῶνος, praepositum sacri cubiculi. Occurrit officium hoc in novellis 22, 3, 4: ὁ τῶν βασιλικῶν κοιτόνων προεστώς. Et apud Zosimum. Notitia Orientis: « Sub dispositione viri illustris praepositi sacri cubiculi domus divina per Cappadociam. »
 
 
-[0487D] {#pl.74.0487d}
+[487D] {#pl.74.487d}
 PROASTION. Προάστειον, suburbanum seu prourbium. Vita Basilii, cap. 2: « Invenit (eum) in proastio cum philosophis. » Ruffinus, lib. III, n. 19: « Prope proastium qui vocatur in Septimo. » Quod in eadem re apud Pelagium, libello XV, n. 66, suburbanum dicitur. Paulus Diaconus, de gest. Langob., lib. VI, c. 58: « Rex Luitprandus in Oloana nihilo minus suo proastio, miro opere in honorem sancti Anastasii martyris Christo domicilium statuit. » Quo loco hallucinatus est Bonau. Vulcanius, qui quia prohastio in libro suo invenit, existimavit dignitatis nomen esse, ab hasta derivatum, quasi qui hastam seu contum regium ferret; sed imposuit illi librariorum sequioris aevi mos, qui pleraque aspirabant. Epistola Justiniani imp. ad Placidium: « Cum portubus, aquis, aquarumve decursibus, silvis, proastiis. » Germanus, in Sancitis: Κἂν προάστειον ἢ μοναστήριον.
 
 
-[0488A] {#pl.74.0488a}
+[488A] {#pl.74.488a}
 1049 PROTOCOMITES. Πρωτοκωμίτης, primus seu princeps pagi. Palladius, Lausiacae historiae cap. 64, in Paphnutio: Καὶ πάλιν φωνή τις γέγονε πρὸς αὐτὸν θεία λέγουσα· Ἔοικας τῶ τῆς πλησίον κώμης πρωτοκωμίτη. Quae ita vertit Hervetus: « Et rursus vox divina ad eum facta est: Es similis vicini pagi protocomiti. » Recte Ruffinus, lib. II, cap. 16, πρωτοκωμίτην vertit primarium vici. Alius, protocomes, πρωτοκόμης, primus, seu princeps comitum, quae dignitas erat comitiva in palatio, exercitu, provinciis. Vide Jurisconsultorum Lexica.
 
 
-[0488B] {#pl.74.0488b}
+[488B] {#pl.74.488b}
 PSIATRUS, PSIATHIUS vel PSIATHIUM. Saepius occurrit in Vitis Patrum. Vita Pachomii, capite 43: Ac ne otiosus essem, psiathos elegi cum fratribus texere. » Cap. 47: « Venit ad fratres, qui psiathos operabantur. » Cap. 52: « Semper autem psiathios operabantur. » Vita Abraham eremitae, capite 3: « Nec non et unum psiathium, in quo cubitare solebat. » Et cap. 14: « Psiathium suum, super quod subsistebat, coepit vehemens flamma comburere. » Vita Joannis Eleemosynarii cap. 20: « Quanti sunt modo qui psiathum habentes subtus dimidium, et supra dimidium, non possunt extendere pedes suos. » Vita Euphrosynae, cap. 16: « In eadem cella demoratus est, in eodem psiathio dormiens in quo Euphrosyna. » Vita Mariae neptis Abrahae, cap. 8: « Quinquaginta annos conversationis tuae, super psiathium cubitaveras. »
 
 
-[0488C] {#pl.74.0488c}
+[488C] {#pl.74.488c}
 Frequens haec vox in supellectile antiquorum monachorum. Psiathium Graecis teges sive storea ex junco aut papyro confecta. Ea pro lecto et stragulo utebantur monachi Aegyptii. Glossarium: Teges, Ψιάθιον. Vide Cassian., lib. IV Instit., capite 13, et collat. I, capite 23. Hesychius: Ψιάθια τὰ ἐν τοῖς δικαστηρίοις ἐπὶ τῶν καθεδρῶν ἐπιστορνύμενα: « Psiathia, quae in judiciorum loco cathedris insternuntur. » Idem:Ψίαθος, ἡ χαμεύνη, καὶ τὸ φυτὸν, ἐξ οὗ πλέκεται ψίαθος : « Psiathus, lectus humi stratus, et frutex, ex quo plectitur psiathus. » Vide eumdem in Κάνναι, etΚάναθρα.
 
 
-[0488D] {#pl.74.0488d}
+[488D] {#pl.74.488d}
 PTISANA. Palladius, Lausiaca ex veteri interpretatione, cap. 15: « Propter infirmitatem stomachi coctum cibum accipere compulsus est. Panem quidem jam non contigit; olera vero et ptisanas, ac legumen usque ad duos annos accipiens, ita defunctus est. » Quo loco Heraclidis interpres, c. 25: « Cum necesse esset corpori ejus propter stomachi infirmitatem, ut coctum sumeret cibum, panem quidem attigit nunquam, olera tantum et poscam, et lenticulam per solum biennium gustans. » Palladius, ex interpretatione Herveti, cap. 86: « Cum caro, propter imbecillitatem corporis et stomachi, opus haberet ut aliquid sumeret quod per ignem transiisset, panem quidem tetigit, nequaquam autem sumpsit cocta olera, sed vel ptisanam, vel legumina duos annos. » Qui locus si cum interpretatione priorum conferatur, legendum videtur, « panem quidem tetigit nequaquam, sumpsit autem cocta olera, vel ptisanam, vel legumina duos annos. » Omnino nugatur hic Goldastus scribens ad regulam sancti Columbani, legensque pisanas pro ptisanas: « Pisana, inquit, pulmentarium ex ipsis confectum. » Carere poteramus hac crisi contra consensum omnium interpetum, qui in Graeco vel πτισσάνην invenere, et in Latino textu retinuere, vel per poscam idem voluere exprimere.
 
 
-[0489A] {#pl.74.0489a}
+[489A] {#pl.74.489a}
 PTOCHIUM. Vita Euphrosinae, cap. 7: « Ecce ptochia, hierocomia, xenodochia, monasteria. » Pleraeque Editiones, pro ptochia, habent tapetia, nullo sensu. Ptochiorum frequens apud veteres mentio. Canon 10 concilii Chalcedonensis, oecumenici V:Ἤ τοι τῶν ὑπ αὐτὴν μαρτυρίων ἢ πτωχείων, ἢ ξενοδοχείων : « Vel eorum quae sub ea sunt martyriorum, vel ptochiorum, vel xenodochiorum, et can. 8: Οἱ κληρικοὶ τῶν πτωχείων, καὶ μοναστηρίων καὶ μαρτυρίων: Clerici ptochiorum, monasteriorum et martyriorum. » Vox Graeca etiam Latinis usitata. Testamentum sancti Remigii: « Sicut disposuero in ptochiis, coenobiis, martyriis, diaconiis, xenodochiis, omnibusque matriculis sub tua ditione degentibus. » Capitularia, lib. VII, tit. 2: « Clerici qui praeficiuntur in ptochiis, vel qui ordinantur in monasteriis, vel basilicis martyrum, » quae desumpta sunt ex can. 8 concilii Chalcedonensis jam citato. Plura de ptochiis et ptochotrophiis in Juris Lexicis.
 
 
-[0489C] {#pl.74.0489c}
+[489C] {#pl.74.489c}
 RACANA seu RACHANA. Vita Joannis Eleemosynarii, cap. 20: « Cum storeis et rachanis. » Unde rachanellae, cap. 20: « Venundabantur enim quatuor rachanellae numismate uno. » Ennodius, lib. IX, epistola 17, ad Apodemiam: « Laenam et racanas, cujus vos volueritis coloris, rubei, aut fusci, mihi sub celeritate dirigite. » Jacobus Sirmondus noster ibi notat: Racanae quod genus vestimenti fuerit, non liquet; ad calceamenta referendae videntur, ut et ragae et tzangae. L. III Cod. Theod. De habitu quo uti oporteat intra urbem: « Intra urbem Romam nemo vel ragis vel tzancis utatur. » Ita ille. Dubito an hae ragae ad racanas spectant. Potius existimem racana detortum a Graeco ῥάκη, quod vile vestimentum, ut etiam hic, de racana intelligitur. Nam jungitur apud Ennodium cum laena, quae abjecta vestis. Corrupto Ennodio usus est Claudius Salmasius, dum ad Vopisci Firmum Tyrannum citat lanae racanas. Hesychius:Ῥάκη, ἀποσκορακίσματα, καὶ ἀποσπάσματα, ἱμάτια : « Praesegmina, divulsiones, vestes. » Idem: Ῥάκκος, διεῤῥωγὸς ἱμάτιον: lacerum vestimentum. Idem: Ῥάχη, ἀποραχίσματα καὶ ἀποσπάσματα: rupturae et divulsiones. Hinc igitur nunc racana nunc rachana scribunt.
 
 
-[0489D] {#pl.74.0489d}
+[489D] {#pl.74.489d}
 Apud Nicetam Choniatem, lib. II De rebus gestis Alexii Angeli, ῥακενδύτης, cui Glossa Ms. ascribitμοναχός. Sic apud eumdem, libro De rebus post expugnatam urbem gestis: ῥακίοις ἐσπειραμένοι, pannis involuti. Et apud eumdem, lib. III De Isaaci Angeli imperio, ῥακενδύτης exponitur a Glossatore ῥασαφορῶν, rasam ferens, de qua vide in SCHEMA.
 
 
-[0490A] {#pl.74.0490a}
+[490A] {#pl.74.490a}
 RAPHANELAEUM. Pelagius, lib. V De Vitis Patrum, libello IV, n. 59: « Vasculum, in quo erat raphanelaeum. » Editiones vulgatae cum addito legunt: raphanelaeum, id est lini oleum. Parisiensis Editio, omisso verbo raphanelaeum substituit, oleum de semine lini expressum. Raphanelaeum quid sit, describit Plinius lib. XIX, cap. 5, agens de raphano: « Aegypto mire celebratur, propter olei fertilitatem, quod e semine ejus faciunt. Hoc maxime cupiunt serere, si liceat; quoniam et quaestus plusquam ex frumento, et minus tributi est, nullumque copiosius oleum. »
 REGIA, absolute positum portam primariam significat. Vita Mariae Aegyptiacae, cap. 5: « Regia autem monasterii nunquam aperiebatur. » Sic apud Ennodium, epigrammate 17, inscriptio est: « Super regiam triclinii in domo, » quae Heliconem montem cum aquis suis praeferebat. Gregorius Turonensis, libro IV, cap. 13: « Dum deambulabant per ecclesiam ad regias aedis sacrae, quae tunc reseratae fuerant, appropinquant. » Anastasius Bibliothecarius in Honorio: Investivit regias in ingressu ecclesiae majoris quae appellantur medianae, ex argento. » Item in Conone: 1050 Qui missi fuerant de exercitu ad custodiendas regias basilicae, clausas observabant. »
 
 
-[0490B] {#pl.74.0490b}
+[490B] {#pl.74.490b}
 REGULA. Regulam ab Angelo accepit Pachomius. Vitae ejus, cap. 12: « Quam regulam Tabennenses hodieque custodiunt. » Quare labitur Joannes Meursius in Glossario suo Graecobarbaro, dum verboΜοναχὸς existimat sanctum Benedictum regulam monachis primum praescripsisse. Vel ipse Benedictus regulae suae cap. 73 priorem sancti Basilii regulam agnoscit: « Collationes Patrum, et instituta, et vita eorum, sed et regula sancti Patris nostri Basilii, quid aliud sunt, nisi bene viventium et obedientium monachorum instrumenta virtutum. » Et jam ante Pachomius ab angelo regulam acceperat. Quare quod Hildegardis dicit de Benedicto primo regularum auctore, intellige de Italia, quam ipse primus sua Regula maxime illustravit.
 
 
-[0490C] {#pl.74.0490c}
+[490C] {#pl.74.490c}
 RESCELLA. Pelagius, lib. V De Vitis Patrum, libello X, n. 18: « Dedit ei aurum, et nummos, et rescellas, et omne quod in responso suo habebat. » Et n. 76: « Vestes meae inaestimabili pretio dignae erant, et pro his utor has viles rescellas. » Videntur rescellae hic capi pro vili vestimento. Sic apud eumdem Pelagium, libello XIII, n. 1: « Vestivit se rescellas suas, quas prius habuerat. » Glossarium Camberonense Ms. « Recella, diminuitur a recula, recula autem a re. » Charisius Sosipater, lib. I Grammaticae, a res deducit reculam, ut a spes specula. Ita et Priscianus, super duodecim versus Aen., in illud lib. III Aeneid. « Postquam res Asiae. Ibidem, in Glossario Camberon.: Rescellae, genus indumenti; id est, pelles. » Apuleius, lib. IV Metam.: « Quid paupertinas pannosasque resculas miserrimae anus donas vicinis divitibus. » Ergo a res primum rescula, inde rescella. Liceat hic conjecturam meam proponere de loco apud Aputeium, lib. III Metamorph., deposito: « Specta denique quam parvis quamque futilibus tanta res procuretur. Hercules anethi modicum cum foliis lauri immissum, rore fontano datur lavacrum, et poculum. » Beroaldus ait olim fuisse Herculis, et ipse reformat Hercules, ut sit asseveratio per Herculem, quale est illud mehercules, mediusfidius. Lipsius, lib. II ep. qq., ep. 22, ait dormivisse magnum interpretem (Beroaldum). Vetus lectio Herculis. Legit ipse: « Tanta res procuretur herbulis. Anethi, » etc. Ita ille. Scio equidem multum herbarum usum fuisse in re magica, unde apud eumdem, Apol. 1, radiculae, herbae, surculi. Et lib. II Metam., surculis et lapillis et id genus frivolis inhalatis. E quibus videri quoque possit legendum surculis pro herculis. Malim tamen legere reculis: 1o Quia soliti olim scribere herculis ut Hrenus, Ludovicus in Ms. vetustissimo, unde transpositione fecere herculis. 2o Reculae sequentia omnia comprehendunt, anethum, laurum, rorem fontanum; non ita herbulae, quae in nullum istorum quadrant, si anethum de semine capias. 3o Reculae hic quod libro II apud eumdem frivola. 4o Reculas usurpat idem auctor lib. IV Metamorph. jam citato.
 
 
-[0491B] {#pl.74.0491b}
+[491B] {#pl.74.491b}
 Dicebatur, et Reicula. Capitularium, lib. VII, tit. 192: « Qui reiculam ecclesiae petunt a regibus et horrendae cupiditatis impulsu egentium substantiam rapiunt. » Chronicon sancti Galli, De gestis Caroli Magni: « Quod reiculae sancti Galli non ex regalibus donariis, sed ex privatorum traditiunculis collectae. »
 
 
-[0491C] {#pl.74.0491c}
+[491C] {#pl.74.491c}
 An REICULAE hae Ecclesiarum sunt illa ipsa, quae Graecis dicebantur πτωχικά Balsamon, ad Can. Apost. 59: Ὁ ἐπίσκοπος ἰφείλει μετὰ τὴν ἀναγκαίαν αὐτοῦ δαπάνην, καὶ τὴν τῆς ἐκκλησίας καὶ τῶν κληρικῶν συνήθη οἰκονομίαν, τὰ περιττεύοντα ἐκ τῶν εἰσόδων τῆς ἐκκλησίας διαδιδόναι πρὸς πένητας· πτωχικὰ γὰρ καλοῦνται: « Episcopus post necessarios sibi sumptus, et ecclesiae ac clericorum consuetam dispensationem, superflua ex ecclesiasticis reditibus debet distribuere pauperibus. Nam πτωχικὰ, id est, pauperum bona vocantur. » Et in eumdem canonem Zonaras: Τὰ τῶν ἐκκλησιῶν πράγματα ἡ Γραφὴ πτωχιξὰ ὀνομάζει, καὶ δεῖ ταῦτα διαδίδοσθαι τοῖς πτωχοῖς: « Scriptura nominat ecclesiarum bona πτωχικὰ, quae πτωχοῖς, id est, mendicis et inopibus distribui oportet. »
 
 
-[0491D] {#pl.74.0491d}
+[491D] {#pl.74.491d}
 RESTES PISCIUM. Vita Joannis Eleemosynarii, cap. 19: « Mille restes siccatorum piscium, qui menomenae dicuntur. » Sic Martialis, lib. XII, ep. 32: Calvaeque restes allioque, cepisque. ubi restibus calvitiem tribuit, ut veteres et tritas ostendat, e quibus allia et cepae pendere solita.
 RICINUS. Palladius, cap. 86: « Adeo ut corpus ejus non secus ac corpus ferarum animantium ricinis scateret. » Hervetus verterat, scateret muscis. Graece est: ὡς καὶ τὸ σῶμα κρότωνας ἐκβρᾶσαι. Dixi de hoc satis fuse ad veterem Palladii Lausiacam. Nunc quaedam addo ex Frontone nostro: Κρότων hic rectius sumitur pro ricino, ut sit τὸ ἐν κυσὶ καὶ βουσὶ γινόμενον. Plinius, lib. XI, cap. 34: « Est animal infixo semper sanguini capite vivens, in bubus frequens, in canibus aliquando, in ovibus et capris hoc solum. » Suidas vocat κυνείους φθεῖρας, pediculos canum. Aristot., lib. V Historiae Animalium, cap. 31: Τὰ δὲ πρόβατα καὶ αἶγες κρότωνας ἔχουσι, τοῖς δὲ κυσὶυ οἱ καλούμενοι γίνονται κυνοῤῥαϊσταί: « Oves et caprae redivios habent, canibus proprium ricinus, qui ab eodem animali nomen cynorrhaistae accepit. » Columella, lib. VI, c. 2, rediviorum; Plinius, lib. XXII, c. 18, ricinorum canum meminit. Ἐκβρᾶσαι ad verbum esset, ebullire faceret, effunderet, ut II Machab. I, 12: Αὐτὸς γὰρ ἐξέβραξε τοὺς παραταξαμένους ἐν τῆ ἁγία πόλει. Ipse vero ebullire fecit eos qui pugnaverunt in sancta civitate.
 
 
-[0492A] {#pl.74.0492a}
+[492A] {#pl.74.492a}
 ROSARIUM. Usus orationes annumerandi Deo per calculos, habes hic exemplum apud Palladium, c. 23, de Paulo in monte Pheane habitante: « Hic habebat trecentas preces expressas et praestitutas, totidem habens in sinu calculos, et in unaquaque oratione jaciens unum calculum, » ψῆφον. Idem de eo narrat Sozomenus, lib. VI, cap. 29, et ex eo Cassiodorus, lib. VIII, cap. 1. Etiam divam Claram sanctissimam feminam precariis calculis usam, ut Deo orationes suas annumeraret, produnt ejus Acta. Nec superstitiosus est hic calculorum usus, non magis quam duodecim lapides, quos Josue jussit milites suos sicco pede transeuntes secum ex alveo Jordanis in castra deferre, nempe ut commonitorii essent beneficii a Deo Opt. Max. praestiti.
 
 
-[0492B] {#pl.74.0492b}
+[492B] {#pl.74.492b}
 SABULUM. Vita Pauli primi eremitae, num. 14: « Sabulum capiti superjaciebat. » Vita Hilarionis, num. 40: « Qui cum tria crucis signa pinxisset in sabulo. » Glossarium Camberonense Ms.: « Sabulum, genus terrae levissimum. » Plin., lib. XVIII, c. 18: « Quippe sabulum subest, granumque limo tantum continetur. » Hieronymus, in cap. XLVII Ezech., Ad tumulos sabuli orientalis.
 
 
-[0492C] {#pl.74.0492c}
+[492C] {#pl.74.492c}
 Sabulum autem capiti superjacere solemne erat apud plurimas gentes in luctu, maxime funebri. De Aegyptiis, testis haec Vita.
 De Romanis Virgilius, lib. X Aeneid., de Latino rege ob conjugis et urbis fata: . . . . . it scissa veste Latinus Conjugis attonitus fatis, urbisque ruina, 1051 Canitiem immundo perfusam pulvere turpans. Et libro X de Mezentio propter Lausum filium ab Aenea occisum: Agnovit longe gemitum praesaga mali mens: Canitiem immundo deformat pulvere . . . . Idem in Ciri: . . . . . . Clade exterrita tristi Intonsos multo deturpat pulvere crines. Catullus in Argonauticis: Canitiem terra atque infuso pulvere foedans. Silius Italicus, lib. XII. De Campanis: . . . . . nunc foedantes in pulvere crinem Canentem. Ovidius, lib. VIII Metamorph., fab. 4: . . . . .Oeneus Pulvere canitiem genitor, vultusque seniles Foedat humi fusus.
 
 
-[0492D] {#pl.74.0492d}
+[492D] {#pl.74.492d}
 De Graecis testis Homerus, Iliad. Σ ubi Achilles audita morte Patrocli: Ἀμφοτερῆσι δὲ χερσὶν ἑλὼν κόνιν αἰθαλόεσσαν, Χεύατο κὰκ κεφαλῆς. Ambabus autem manibus capiens pulverem calidum Fudit super caput. Idem Iliad. Ω de Priamo, qui pulvere aspersus filii Hectoris mortem deflet.
 
 
-[0493A] {#pl.74.0493a}
+[493A] {#pl.74.493a}
 De Judaeorum more in hac eadem re notum nimis ex sacris litteris.
 SAITES. Palladius, cap. 22: « Cum saites octodecim ebibisset. » Graece: σαΐτην πιὼν ὡς Ἰταλικῶν δεκαοκτώ. Epiphanius, De ponder. et mensur.: Ἀπόῤῥυμα δὲ παρὰ μόνοις Θηβαίοις μετρεῖται. Ἥμισυ γὰρ τοῦ σαΐτου ἐστίν, ὁ δὲ ἀληθινὸς σαΐτης ξέστων ἐστὶν κβ'. « Aporrhyma apud solos Thebanos mensuratur. Dimidium enim saitae est, verus autem saites, sextariorum viginti duorum est. »
 
 
-[0493B] {#pl.74.0493b}
+[493B] {#pl.74.493b}
 SANCTORUM CORPORA INCORRUPTA. Vitae Hilarionis, num. 46: « Et toto corpore, quasi adhuc viveret, integro. » Joannes Moschus, Prati spiritualis cap. 121, de duobus monachis prae siti mortuis: « Invenimus vero ambos integros, sumentesque illos, sepelivimus in Raythu. »
 Multorum sanctorum corpora Deus hac integritate honoravit: Sancti Ursini, primi episcopi Bituricensis, apud Gregorium Turonensem, De gloria Confessorum, c. 80; sancti Eligii, apud Surium, 1 Decembris, auctore Audoeno Rothomagensi episcopo; sancti Sigeberti regis Francorum, auctore Sigeberto monacho Gemblacensi, apud Sur., 1 Febr., tomo VII; sancti Wenceslai ducis Bohemiae, per Joannem Dubravium, Olomucensem episcopum, 28 Septembr., apud Surium, tomo VII; sancti Stanislai, episcopi et martyris, apud Surium 11 Aprilis; sancti Huberti, episcopi Leodiensis, apud eumdem, 3 Novembris; sancti Othmari, abbatis Sangallensis, auctore Walafrido abbate Augiensi, apud Surium, 16 Novembr.; sancti Edmundi episcopi Cantuariensis, apud Surium, 16 Novembris; sancti Raynaldi, archiepiscopi Ravennatis, auctore Hieronymo Rubeo, 18 Augusti, apud Surium, tomo VII; sancti Sosii diaconi, auctore Joanne diacono, 5 Jan., apud eumdem, eodem tomo, 23 Septembris; sancti Honorati, episcopi Arelatensis, auctore Hilario episc. Arelatensi, apud eumdem, tomo eodem, 15 Jan.; sancti Judoci, auctore Florentio abbate, apud eumdem, tomo eodem, 13 Decembris; sancti Hermanni, seu Josephi, canonici Steinfeldensis, apud eumdem, tomo eodem, 7 Aprilis; sancti Theodori Studitae, auctore Michaele Studita, 11 Novembris; sanctae Edilbergae virginis, apud Bedam, l. III Hist. Anglicanae, cap. 8, Julii 7, in tomo VII Surii; sanctae Ludmillae martyris, in Vita sancti Wenceslai, supra.
 
 
-[0493D] {#pl.74.0493d}
+[493D] {#pl.74.493d}
 Plura non congero. Similia exempla saepissime in Sanctorum Vitis occurrunt. Vide quaedam apud Joannem Baptistam Signium in ejus Reliquiario, c. 21, et Gretzerum nostrum, in Apologia 2 et 3 pro Vita sancti Ignatii nostri, lib. IV, cap. 1, contra Misenum Calvinistam, et apud Kormannum, De miraculis mortuorum, parte III. Vide et Gretzerum, De funere Christiano, lib. 1, cap. 4.
 
 
-[0494A] {#pl.74.0494a}
+[494A] {#pl.74.494a}
 SANCTUARIUM. Vita Euphrasiae, cap. 1: « Multasque oblationes in ecclesiis et sanctuariis offerebat. » Et cap. 5: « Quae etiam illic vacans in sanctuariis. » Nescio an hic sanctuaria vocet σεμνεῖα, id est, monasteria. Alias sanctuarium certus in templo locus. Vide SECRETARIUM.
 Aggenus, comment. in Frontinum, De limitibus agrorum: « Profanum autem, quod dum sanctum fuisset, postea in usu hominum factum, hoc est extra fanum, extra sanctuarium, profanum dictum est. »
 Dicta etiam sanctuaria vela quaedam sacra seu brandaea. De quibus ita Baronius, notationibus ad Martyrologium Romanum ad diem 15 januarii, postquam recitavit verba sancti Germani et collegarum legatorum apostolicorum ad Hormisdam papam: « Unde si beatitudini vestrae videtur, sanctuaria beatorum apostolorum Petri et Pauli, secundum morem, ei elargiri praecipite; et si fieri potest, ad secundam cataractam ipsa sanctuaria deponere vestrum est deliberare. » Exstant ad eosdem legatos Hormisdae papae, de eadem re scriptae litterae, aliae itidem ad Justinianum, significantis se tantum sanctuaria mittere. Per sanctuarium autem velum intelligere debemus, quod sanctus Gregorius, in epistola ad Constantiam reg., lib. III, epist. 30, brandaeum appellat, ex quo sanguis effluxit, cum a sancto Leone papa (ut ait) forcipibus incideretur. Alibi autem idem appellat velamen, quod admoveri solitum erat sanctis martyrum corporibus, ut lib. IV, epist. 44, ex synodo Romana, et libro XII, decret. 4, Brandaeum item appellat velum illud Joannes Diaconus, in Vita sancti Gregorii libro II, capite 42, cum ingens ea de re miraculum narrat. Hactenus Baronius.
 
 
-[0494C] {#pl.74.0494c}
+[494C] {#pl.74.494c}
 Erant et regum et principum sanctuaria, secreta videlicet et arcana tabularia. Plinius, libro XXIII, cap. 8: « In sanctuariis Mithridatis maximi regis devicti Cn. Pompeius invenit in peculiari commentario ipsius manu compositionem antidoti. » Siculus Flaccus, in libro De conditionibus agrorum: « Quod si quis contradicat, sanctuarium Caesaris respici solet; omnium enim agrorum et divisorum et assignatorum formas, sed et divisionem, et commentarius et principatus in sanctuario habet. Qualescunque enim formae fuerint, si ambigatur, de eorum fide ad sanctuarium principis revertendum erit. »
 
 
-[0494D] {#pl.74.0494d}
+[494D] {#pl.74.494d}
 SARTAGINES IGNITAE. Hieronymus, in Vita sancti Pauli primi eremitae, num. 3: « Qui ignitas sartagines ante superasset. » Hujus supplicii mentio II Machab. VII, quod ita exprimit Prudentius, hymno 14: Videbat ipsos apparatus funerum Praesens suorum, nec movebatur parens, Laetata, quoties aut olivo stridula Sartago frixum torruisset puberem. Plura de his vide apud Antonium Gallonium, lib. De sanctorum martyrum cruciatibus, cap. 7.
 SATYRI. Hieronymus in Vita sancti Pauli primi eremitae, num. 8: « Quos vario delusa errore gentilitas 1052 Faunos, Satyrosque, et Incubos vocans colit. » De Satyris consule Lilium Gregorium Giraldum Historiae deorum syntagmate 15, et Martinum Delrium nostrum, parte III commentarii in Senecae Oedipum; Natalem Comitem, libro V Mytholog., capite 8, et Conimbricenses nostros, in lib. II Physic., cap. 9, quaest. 5, art. 2.
 
 
-[0495A] {#pl.74.0495a}
+[495A] {#pl.74.495a}
 SCALPRAE. Hieronymus, Vita Pauli primi eremitae, num. 5: « Erant praeterea per exesum montem non pauca habitacula, in quibus scalprae, etiam incudes et mallei, quibus pecunia olim signata, visebantur. » Ita vetustissimi Ms. pro scabrae. Papias Vocabulista: « Scalpere, fricare, terebrare; Scalprus dictus, quod pituris 6 et foraminibus sit aptus, quasi scalphorus; cujus diminutivum scalpellus facit. Scalpra, ferrum quo corium aptatur, quo fabricantur formae sutorum. Scalpellus, ferrum quo corium aptatur, quo fabricantur formae sutorum, et quo chartas corrigunt. » Joannes a Janua in Catholico: « Scalprum a scalpo, pis, dicitur hoc scalprum, pri, et hic scalprus, id est, ferrum, cum quo corium aptatur vel raditur, vel cultellus, vel capulus scriptorum. Item scalprum vel scalprus dicitur quoddam ferreum instrumentum, quod alio nomine dicitur celtes. Unde hoc scalpellum, li; et hic scalpellus, li, diminutivum secundum Hugutionem. Unde Jeremiae XXXVI: Scidit illud scalpello scribae. » Vocabularium Gerardi de Scheuren: « Scalprum, pri, et Scalprus, pri. Een yser daermen teder mede schauet: oft een scherp mesken der schzyuer: oft een yseren beytel. »
 
 
-[0495C] {#pl.74.0495c}
+[495C] {#pl.74.495c}
 SCAPULARE. Vitae Antonii, capite 23: « Lavit ependyten suum, id est scapulare. Ita plerique editi; sed scapulare interpretamentum prioris e margine in textum irrepsit. Scapulare proprie ἐπωμίς.
 SCHEMA. Vita Euphrosynae, cap. 7: « Induitque eam tunicam schematis. » Vita Euphrasiae, sive Euphraxiae, cap. 8: « Si nos diligis, esto nobiscum in nostro schemate. » Anastasius Persa Jan. 22, in Menaeis:Καὶ γενόμενος ἐν τῆ μονῆ τοῦ ἁγίου Σάββα τὸ ἱερὸν τῶν μοναχῶν σχῆμα λαμβάνει. « Existens in monasterio sancti Sabae sacrum monachorum habitum sumit. » Saepissime occurrit apud scriptores asceticos.
 Sed quia duplex fuit schema monachicum, unum, quod dicebatur τὸ μικρὸν σχῆμα, sive τοῦ μανδύου, parvum schema, sive schema mandyi; alterum quod dicebatur τὸ μέγα, sive τὸ ἀγγελικὸν, magnum sive angelicum schema; juvat hic ex Euchologio quaedam utriusque generis attexere, omissis precibus, ritus tantum attingendo, praemisso ante ordine instituendi novitium.
 
 
-[0495D] {#pl.74.0495d}
+[495D] {#pl.74.495d}
 Ἀκολουθία εἰς ἀρχάριον ῥασοφοροῦτα. Ordo instituendi novitium rasam ferentem.
 Quod in Indice capitum ita concipitur paulo plenius:Ἀκολουθία γινομένη εἰς τὸ φορέσαι τινὰ ῥάσον μόνον καὶ καμιλαύχιον : « Ordo, qui servatur in ferente tantum rasam et camelauchium. » Non recte apud Meursium in Lexico Graecobarbaro in ῥάσα ponitur negatio μὴ ante καμιλαύχιον. Igitur ita instituitur novitius:
 
 
-[0496A] {#pl.74.0496a}
+[496A] {#pl.74.496a}
 1. Ὁ ἱερεὺς κουρεύει αὐτὸν σταυροειδῶς: « Sacerdos novitium in crucis formam tondet. »
 2. Ἐνδύει αὐτὸν χιτῶνα, καὶ καμιλαύχιον: « Induit eum tunica et camelauchio. »
 Ex quibus patet, ῥάσα tunicam fuisse. Rudem et asperam, non mollem, indicat Nicetas in Manuele Comneno, libro VII: Τὸ μοναδικὸν σχῆμα ἤτισε, καὶ οἱ περὶ αὐτὸν ὅθεν εὑρόντες τινὸς μοναχοῦ ῥάσα περιδύουσι μὲν αὐτὸν, καὶ ἀπεκδύουσι τὰ μαλακὰ καὶ ἀρχικὰ ἄμφια: « Monachicum schema expetiit, et qui ei astabant, nescio unde invenientes cujusdam monachi rasam, ea eum induerunt, et exuerunt eum vestibus mollibus et imperialibus. » Ita quidem citat Joannes Meur sius in Glossario Graecobarbaro, pro quo vulgata Editio habet: Καὶ τῆς πνευματικωτέρας ἀμφιάσεως, ἐχούσης τὸ ἀπαράσκευον τριβωνίου μέλανος, οἱ περὶ τὸν βασιλέα ὁθενοῦν εὐπορήσαντες: « Et spiritualem vestem nigro panno omnis ornatus expertem ministri nescio ubi nacti. » Sic quae eodem libro sunt ἐσθήματα scilicet μοναχικὰ, Glossae veteres Mss. apponuntῥάσα. Et ejusdem Manuelis lib. IV, ubi μέλαν ἄμφιον, glossa apponit ῥάσα. Et apud eumdem Nicetam, lib. II, De imperio Isaaci Angeli, ubi in textu est, μέλαν ἄμφιον, glossa ms. ascribit ῥάσα. Sic apud eumdem, lib. III, de ejusdem Isaaci imperio, ῥακενδύτης, quod glossa ms. explicat per ῥασαφορῶν.
 
 
-[0496B] {#pl.74.0496b}
+[496B] {#pl.74.496b}
 De camelauchio supra satis diximus.
 Rasae indumentum mystice significabat sanctificationis stolam. Colligitur ex oratione quae est in Euchologio: Ἔνδυσον αὐτὸν ἁγιασμοῦ στολὴν, σωφροσύνη περίζωσον τὴν ὀσφὺν αὐτοῦ, πάσης αὐτὸν ἐγκρατείας ἀνάδειξον ἀγωνιστήν : « Indue ipsum sanctificationis stolam, temperantia circumcinge lumbos ejus, omnis ipsum continentiae ostende pugilem. »
 
 
-[0496C] {#pl.74.0496c}
+[496C] {#pl.74.496c}
 Ἀκολουθία τοῦ μικροῦ σχήματος ἤτοι τοῦ μανδύου. Ordo instituendi monachum parvi schematis, seu mandyi.
 1. Τίθησιν ὁ ἱερεὺς ἐπάνω αὐτοῦ τὸ σχηματολόγιον: « Sacerdos ponit super eum schematologium. »
 2. Deinde accepto in manu psalidio seu forcipe,κουρεύει αὐτὸν ὁ ἱερεὺς σταυροειδῶς : « Tondet eum sacerdos in formam crucis. »
 Quae crinium resectio irrationalium cupiditatum rejectionem significat, quod insinuatur in oratione, quae initio praemittitur: Ἵνα τῆ ἀφαιρέσει τῶν ἀναισθήτων τριχῶν, συναποβάληται καὶ τὰς ἀλόγους ἐνθυμήσεις τε καὶ προσάξεις: « Ut ademptione sensu carentium capillorum, etiam abjiciat irrationales cogitationes et opera. »
 
 
-[0496D] {#pl.74.0496d}
+[496D] {#pl.74.496d}
 3. Ὁ ἀδελφὸς ἡμῶν ὁ δεῖνα ἐνδύεται χιτῶνα ἀγαλλιάσεως: « Frater noster N. induitur tunica exsultationis. »
 4. Περιζώννυται τὴν ὀσφὺν αὐτοῦ δύναμιν ἀληθείας, εἰς νέκρωσιν σώματος, καὶ ἀνακαίνισιν πνεύματος: « Frater noster lumbos cingitur virtute veritatis in mortificationem corporis, et renovationem spiritus. »
 5. Καλύπτεται περικεφαλαίαν ἐλπίδασωτηρίας: « Frater noster operitur galea ceu spe salutis. »
 
 
-[0497A] {#pl.74.0497a}
+[497A] {#pl.74.497a}
 6. Λαμβάνει τὸ παλίον τὸν ἀῤῥαβῶνα τοῦ μεγάλου καὶ ἀγγελικοῦ σχήματος, εἰς στολὴν ἀφθαρσίας καὶ σεμνότητος: « Frater noster sumit pallium arrhabonem magni et angelici habitus in stolam incorruptionis et sanctimoniae. »
 7. Ὑποδύεται τὰ σανδάλια εἰς ἑτοιμασίαν τοῦ Ε ὐαγγελίου τῆς εἰρήνης: « Frater noster subinduitur calceamentis in praeparationem Evangelii pacis. »
 Deinde concludunt: Ἔλαβε τὸν ἀῤῥαβῶνα τοῦ μεγάλου καὶ ἀγγελικοῦ σχήματος: « Frater noster sumpsit arrhabonem magni et angelici habitus. »
 8. Δίδοται τῶ ἀποκαρέντι κηρὸς, καὶ τὸ ἅγιον Ε ὐαγγέλιον, καὶ σταυρὸς, καὶ γίνεται ὁ ἀσπασμός: « Datur detonso cereus, et sanctum Evangelium, et crux, et fit amplexatio. »
 
 
-[0497B] {#pl.74.0497b}
+[497B] {#pl.74.497b}
 Ἀκολουθία τοῦ μεγάλου σχήματος. Ordo magni et angelici habitus.
 1. Ὁ ἱερεὺς κουρεύει αὐτὸν σταυροειδῶς εἰς τὸ ὄνομα τοῦ Πατρὸς, 1053 etc., Sacerdos tondet eum in formam crucis, in nomine Patris, » etc.
 2. rb;Ο ἀδελφὸς ἡμῶν ὁ δεῖνα ἐνδύεται χιτῶνα δικαιοσύνης καὶ ἀγαλλιάσεως τοῦ μεγάλου καὶ ἀγγελικοῦ σχήματος etc.: « Frater noster N. induitur tunica justitiae et exsultationis magni et angelici habitus. »
@@ -1339,256 +1338,256 @@ Deinde concludunt: Ἔλαβε τὸν ἀῤῥαβῶνα τοῦ μεγάλο
 4. Ἐνδύεται τὸ κουκούλιον τῆς ἀκακίας, εἰς περικεφαλαίαν ἐλπίδος σωτηρίου: « Induitur cucullam simplicitatis in galeam spei salutaris. »
 
 
-[0497C] {#pl.74.0497c}
+[497C] {#pl.74.497c}
 5. Λαμβάνει τὸν ἀνάλαβον ἐν ὀνόματι τοῦ Πατρὸς, καὶ τοῦ Υἱοῦ, καὶ τοῦ ἀγίου Πνεύματος, ἀναλαμβάνων τὸν σταυρὸν αὐτοῦ ἐπὶ τῶν ὤμων, καὶ ἀκολουθῶν τῶ δεσπότη Χριστῶ: « Accipit scapulare in nomine Patris et Filii et Spiritus sancti, assumens crucem suam in humeros, sequens Dominum Christum. »
 6. Περιζώννυται τὴν ὀσφὺν αὐτοῦ δύναμιν ἀληθείας: « Fratris nostri lumbi cinguntur virtute veritatis. »
 7. Ὑποδύεται τὰ σανδάλια εἰς ἑτοιμασίαν τοῦ Ε ὐαγγελίου τῆς εἰρήνης: « Subinduitur calceamentis in praeparationem Evangelii pacis. »
 Concludit: Ἔλαβε τὸ μεγάλον καὶ ἀγγελικὸν σχῆμα: « Sumpsit magnum et angelicum habitum. »
 
 
-[0497D] {#pl.74.0497d}
+[497D] {#pl.74.497d}
 Quae quasi repetens recapitulatur, et explicans exprimit rursus in oratione: Ἵνα ἐν ἁγιασμῶ πολιτευσάμενος ἄσπιλον διατηρήση, ὅπερ τὴ δυνάμει σου ἐνεδύσατο σχῆμα· Τῶ μὲν χιτῶνι τῆν δικαιοσύνην ἀμπεχόμενος· Τῆ δὴ ζώνη τὴν νέκρωσιν τοῦ σώματος, καὶ τὴν σωφροσύνην ἐν ἑαυτῶ περιφέρων· Τῶ δὲ ἀναλάβω, τῶ σταυρῶ τῆ καὶ πίστει κατακοσμούμενος· Τῶ δὲ περιβολαίω, στολὴν ἀφθαρσίας θωρακιζόμενος. Τοῖς δὲ σανδαλίοις, ἵνα ἐπιβῆ τῆ ὁδῶ τῆς εἰρήνης, καὶ τῆς σωτηρίας·
 « Ut in sanctificatione vitam instituens, immaculatum conservet, quem in virtute tua induit, habitum: Pro tunica quidem justitiam amictus, Et pro zona mortificationem corporis et temperantiam in seipso circumferens, Et pro scapulari, cruce et fide adornatus; Et pro pallio, stola incorruptionis munitus; Calceamentis vero, ut procedat in viam pacis et salutis. »
 
 
-[0498A] {#pl.74.0498a}
+[498A] {#pl.74.498a}
 Sequuntur, post, eadem quae in ordine parvi schematis de cruce, cereo, amplexatione.
 Dictus videtur angelicus habitus, quod eo induti memores esse deberent, vivere se debere angelicam vitam. Euchol., p. 102: Σῆ γὰρ πεποιθὼς συνεργία τὴν ἀγγελικὴν πολιτείαν ταύτην ἐπεισέρχομαι, φιλάνθρωπε: « Tuae enim obediens cooperationi, angelicam vivendi rationem hanc accedo, amator hominum. » Ruffinus, lib. II, cap. 11 de Hor: « Hic multorum erat monasteriorum Pater, qui habitu ipso honoris videbatur angelici. » De eodem Palladius, cap. 9: « Habens monasteria mille fratrum, habitu angelico praeditus. » Ruffinus, lib. II, cap. 4, de Beno: « Per omnia quasi angelici ordinis vir. »
 
 
-[0498B] {#pl.74.0498b}
+[498B] {#pl.74.498b}
 Apud Dionysium quoque Areopagitam, cap. 6, part. II, Eccl. hierar., ubi agitur de mysterio monasticae consummationis, mentio tonsurae cum signo crucis et Trinitatis invocatione, mutationis vestis, et amplexationis, seu salutationis: Τῶ σταυροειδεῖ τύπω σφραγισάμενος αὐτὸν ὁ ἱερεὺς, ἀποκείρει, τὴν τρισσὴν τῆς θείας μακαριότητος ἐπιβοήσας ὑπόστασιν, καὶ τὴν ἐσθῆτα πᾶσαν ἀπαμφιέσας, ἑτέραν ἀμφιέννυσι, καὶ μετὰ τῶν ἄλλων ἱερῶν ἀνδρῶν, ὅσοι πάρεισιν, ἀσπασάμενος αὐτὸν κοινωνὸν ἀποτελεῖ τῶν θεαρχικῶν μυστηρίων: « Consignans eum signo crucis sacerdos, tondet, trinas divinae beatitudinis personas inclamans; exutumque veste omni, aliam induit, et cum sanctis aliis qui astant viris ipsum salutans, divinorum mysteriorum participem efficit. » Et mysterii explicationem subjungit:
 
 
-[0498C] {#pl.74.0498c}
+[498C] {#pl.74.498c}
 Ἡ δὲ τοῦ σταυροειδοῦς τύπου σφραγὶς, ὡς ἤδη παρ ἡμῶν εἴρηται, δηλοῖ τὴν πασῶν ὁμοῦ τῶν σαρκικῶν ὀρέξεων ἀνενεργησίαν: « At vero crucis sanctae signaculum, ut jam dictum est, mortificationem omnium simul carnalium cupiditatum signat. »
 Ἡ δὲ τῶν τριχῶν ἀπόκαρσις, ἐμφαίνει τὴν καθαρὰυ καὶ ἀσχημάτιστον ζωὴν, οὐκ ἐπιπλάστοις σχήμασι τὸ κατὰ νοῦν δυσειδὲς ἐπιθετικῶς καλλωπίζουσαν, ἀλλ αὐτὴν ἐφ ἑαυτῆς οὐκ ἀνθρωπικοῖς κάλλεσιν, ἀλλ ἑνιαίοις καὶ μοναχοῖς τὸ θεοειδέστατον ἀναγομένην: « Porro tonsura crinium vitam mundissimam indicat, et nulla figura fucatam, et quae nullis fictis coloribus inductis animi deformitatem exornet; sed ipsa in seipsa non humanis venustatibus, sed singularibus et unicis, ad Dei exactissimam similitudinem properet. »
 
 
-[0498D] {#pl.74.0498d}
+[498D] {#pl.74.498d}
 Ἡ δὲ τῆς προτέρας ἐσθῆτος ἀποβολὴ, καὶ τῆς ἑτέρας λῆψις, τὴν ἀπὸ μέσης ἱερᾶς ζωῆς ἐπὶ τὴν τελεωτέραν μετάταξιν ἐμφαίνει· καθάπερ ἐπὶ τῆς ἱερᾶς θεογενεσίας ἡ τῆς ἐσθῆτος ἄμειψις ἐδήλου τὴν ἀποκαθαιρομένης ζωῆς εἰς θεωρητικὴν καὶ φωτιστικὴν ἕξιν ἀναγωγήν: « Prioris autem vestis positio, alteriusque assumptio, migrationem illam a media vita (sacra licet) ad perfectiorem significat: sicut in divina regeneratione, promotionem indicabat a purgata vita ad contemplantem illuminantemque habitum, illa vestis candentis immutatio. »
 
 
-[0499A] {#pl.74.0499a}
+[499A] {#pl.74.499a}
 Ε ἰ δὲ καὶ νῦν ὁ ἱερεύς τε καὶ πάντες ὅσοι πάρεισιν ἱεροὶ, τὸν τετελεσμένον ἀσπάζονται, τὴν ἱερὰν τῶν θεοειδῶν ἐννόησον κοινωνίαν, ἀγαπητικῶς ἐν εὐφροσύνη θεία συνηδομένων ἀλλήλοις: « Quod si modo quoque tam sacerdos quam circumstantes reliqui viri sancti sic dicatum consalutant, sacram intellige Dei praeferentium speciem societatem, qua sibi invicem cum laetitia et charitate gratulantur. »
 Vestem eam, qua induitur monachus, nigram fuisse notat Pachymeres, et significationem ejus ita explicat: Μοναχικὴ τάξις, ὅτι μοναχῶς καὶ ἑνοειδῶς, καὶ οὐ διχῶς, ἢ τριχῶς, ἢ πολλαχῶς πολιτεύεται. Τοῦτο γὰρ δηλοῖ δὲ τὸ ἀμφιεννύμενον μέλαν. Τὰ μὲν γὰρ ἄλλα τῶν χρωμάτων εἰς ἕτερα μεταπεσοῦνται ῥαδίως, καὶ πάντα εἰς τὸ μέλαν· τὸ δὲ μέλαν οὐκ ἔστι μεταβληθῆναι εἰς ἕτερον χρῶμα πώποτε: « Monachica ordinatio, ut solitarie et unice, non dupliciter vel tripliciter, vel multipliciter conversetur. Hoc enim significat nigra qua induitur vestis. Alii enim colores facile in alios transeunt et mutantur, et omnes quidem in nigrum mutari possunt: niger vero color nullo unquam modo in alium transmutari potest. »
 
 
-[0499B] {#pl.74.0499b}
+[499B] {#pl.74.499b}
 Haec nunc de duplici monachorum schemate sufficiant.
 SCHOLARIUS. Pratum spirituale Joannis Moschi, cap. 25: « Ut nobis abbas Gregorius ex Scholaribus retudit. » Graece est, ἐκ Σχολαρίων, quod non recte Hervetus scholasticus verterat. Nam scholastici causis dicendis erant, scholares vero palatinae militiae ad tutelam principis. Gregorius igitur hic ex scholaribus seu exscholaris, id est olim scholaris, nunc vero abbas. Suidas: Σχολάριοι, τρισχίλιοι πεντακόσιοι ἐπὶ φυλακῆ τοῦ Πάλλαντος ἦσαν τεταγμένοι, ἀριστίνδην ἐπιλεχθέντες ἐξ Ἀρμενίων, οἷς συντάξεις ἀνέκαθεν πλείους ἢ τοῖς ἄλλοις ἅπασι τὸ δημόσιον ἐχορήγει. « Scholarii ter 1054 mille quingenti ad custodiam Pallantis erant constituti, ex optimatibus Armeniorum delecti, quibus antiquitus respublica majora stipendia quam caeteris omnibus suppeditabat. » Idem: Ὑπεράριθμος, οὗτος ὁ ἀριθμὸς τῶν σχολαρίων καλουμένων τρισχιλίων πεντακοσίων ὄντων, ἑτέρους δισχιλίους ἐντέθεικεν Ἰουστινιανὸς, οὓς οὕτως ἐκάλεσεν. « Supernumerarius, ut cum numerus scholiariorum esset hominum ter mille et quingentorum, Justinianus alios bis mille ei adjecit, quos ita vocavit. » Severus Sulpicius, l. I, c. 1, De Vita sancti Martini: « Ipse armatam militiam in adolescentia secutus, inter scholares alas sub rege Constantio, deinde sub Juliano Caesare militavit. »
 
 
-[0499D] {#pl.74.0499d}
+[499D] {#pl.74.499d}
 SCHOLASTICUS. Paschasius, hic, lib. VII, cap. 19, num. 3: « Hic Eulogius scholasticus erat, saecularibus litteris eruditus. » Palladius, hic, lib. VIII, c. 26: « Hic Eulogius fuit disciplinarum liberalium scholasticus. » Palladii Lausiaca ex veteri interpretatione, in appendice, cap. 16: « Hic Eulogius scholasticus erat et eruditus vir. » Hieronymus Catalogo Illustr. Eccl. scriptor., cap. 99, de Serapione Thmueos episcopo: « Serapion ob elegantiam ingenii, cognomen scholastici meruit. » Martyrologium Romanum, 5 Februarii: « In cujus (Dorotheae) confessione Theophilus quidam scholasticus ad Christi fidem conversus. » Idem apud Bedam et Usuardum.
 
 
-[0500A] {#pl.74.0500a}
+[500A] {#pl.74.500a}
 Est autem scholasticus posteriori saeculo advocatus. unde in Actis Dorotheae Theophilus nunc scholasticus, nunc advocatus dicitur. Vita sancti Sebastiani, l. II: « Dum a beato Tiburtio viro scholasticissimo, et nobili et sancto. » Qui ante advocatus dicitur: « Et qui futurus eram advocatus ad agendas causas mortalium. » Sardic. conc., can. 13: « Si scholasticus de foro episcopus fuerit postulatus. » Graecus interpresσχολαστικὸς ἀπὸ τῆς ἀγορᾶς . Et L. II Cod. Th., De Concuss. advocat. « Praeter solemnes et canonicas pensitationes multa a provincialibus Afris indignissime postulantur ab officialibus et scholasticis. Nec latet mansuetudinem nostram, saepissime scholasticos ultra modum acceptis honorariis in defensione causarum omnium et annonas et sumptus accipere consuesse. »
 
 
-[0500B] {#pl.74.0500b}
+[500B] {#pl.74.500b}
 Sic canone 97, in Codice canonum Africanorum:Ὥστε δοθῆναι ἄδειαν τοῦ καταστῆσαι ἐκδίκους σχολαστικούς : « Ut dent facultatem defensores constituendi scholasticos. » Ubi intelliguntur advocati. Nam subditur: Οἵτινες αὐτὸ τοῦτο τὸ λειτούργημα τοῦ ἐκδικεῖν τὰ πράγματα ἐπιτήδευμα ἔχουσι : « Qui in actu sunt vel munere defensionis causarum. » Quare non recte Molanus, ad Usuardi Martyrologium, 6 Febr., existimavit in Actis Dorotheae Theophilum dictum scholasticum per contemptum. Nam eo tempore scholasticus aeque atque advocatus in bonam partem in usu erat.
 
 
-[0500C] {#pl.74.0500c}
+[500C] {#pl.74.500c}
 Olim scholasticus dictus declamator, quicunque se in causis fictis exercebat. Plinius, lib. II, epist. 3: « Annum sexagesimum excessit, et adhuc scholasticus tantum est, quo genere hominum nihil aut simplicius, aut sincerius, aut melius. Nos enim, qui in foro verisque litibus terimur, multum malitiae, quamvis nolimus, addiscimus. » Sic cape Hieronymum, epist. 26, ad Pammachium, de obitu Paulinae: « Meminisse te puto erroris mutui, quando omne Athenaeum scholasticorum vocibus resonabat. » De quo suo studio ipse agit in Epist. ad Galat., cap. II: « Aliquoties cum adolescentulus Romae controversias declamarem, et ad vera certamina fictis in litibus exercerer. »
 
 
-[0500D] {#pl.74.0500d}
+[500D] {#pl.74.500d}
 Dictus etiam scholasticus vir eloquens, eruditus, etsi nec causas fictas ageret, ut declamator, nec veras ut advocatus: talis dicitur Prudentius. Walafridus Strabo, De rebus Eccl., c. 25: « Quales composuerunt Ambrosius, Hilarius, et Beda Anglorum pater, et Prudentius scholasticus Hispaniarum. » Sigebertus, in Chronico, anno Christi 1048: « Franco scholasticus Leodiensium et scientia litterarum et morum probitate claret. » Ita etiam vocatur ab Aegidio Aureae vallis, religioso libro De gestis Pontif. Leodiens., cap. 1. Sic Dionysius Exiguus, abbas Romanus, interpres Vitae Pachomii, in Mss. dicitur scholasticus. Sic credo Serapion supra, apud Hieronymum, catalogo illustr. eccl. script., cap. 99, scholasticus dictus; sic forte etiam Eulogius, de quo supra.
 
 
-[0501A] {#pl.74.0501a}
+[501A] {#pl.74.501a}
 SECRETUM, sive SECRETARIUM. Vita Joannis Eleemosynarii, cap. 2: « Dicit coram omnibus ad eos qui erant in honorabili secreto. » Intelligitur, opinor, locus ecclesiae qui dicitur secretarium, de quo ita Baronius, tomo VI, anno Christi 451.
 Quod in synodo Chalcedonensi habetur eam habitam ante cancellos sacri altaris, Liberatus Diaconus, in Breviculo, capite 42, eum locum vocat secretarium, ubi ait: « Adveniens Marcianus imperator ad secretarium cum judicibus et sacro senatu, allocutionis verba fecit in concilio, etc. » Cujus rei causa e loco mutuatus ipse nomen, singulas sessiones ibidem habitas secretaria nominavit. Moris namque fuit ut in basilicarum secretariis concilia episcoporum celebrarentur. Habes de his inter alia plura exempla ecclesiae Africanae, ubi concilia Carthaginensia in secretariis celebrata esse reperies, nec non Romanae sub Martino, et aliarum ecclesiarum.
 
 
-[0501B] {#pl.74.0501b}
+[501B] {#pl.74.501b}
 Sed quisnam locus ante cancellos, quem Liberatus nominat secretarium? Non alium quidem putamus quam eum qui ab Evagrio, lib. II, cap. 3, describente ipsum sanctae Euphemiae templum ita delineatur: « Ad cujus latus versus Aquilonum est alterum aedificium (quod vocat tertiam templi partem, eamque intimam) quod spectat ad solis ortum, ipsumque ad formam testitudinis, columnis valde artificiose fabricatis. » Et paulo post: « Intra testitudinem ad Orientem est sacrarium decore constructum, in quo sanctissimae martyris reliquiae in capsa bene longa repositae, » etc. Nominat Evagrius sacrarium, quod Liberatus sanctuarium; utriusque namque vocis eamdem significationem esse, docet canon 21 concilii Laodicen. primae editionis verbis istis: « Non oportet subdiaconos licentiam habere in secretarium seu sacrarium, quod Graeci diaconium appellant, ingredi et contingere vasa Dominica. » Et alio ejusdem concilii canone 57 primae editionis: « Quod non oporteat presbyteros ante processionem episcopi introire sacrarium, et sedere. » Graece etiam invenitur nuncupatumἱερατεῖον, quod est sacrarium, sive βῆμα, quod prae caeteris ecclesiae locis emineat.
 
 
-[0501D] {#pl.74.0501d}
+[501D] {#pl.74.501d}
 Sed quomodo dici potest ante cancellos fuisse secretarium, sive sacrarium? Meminisse debes (quod et in antiquis basilicis cernitur) inter ecclesiae gremium et apsidem, ubi sedes episcopi locari solebat, esse sanctuarium collocatum, quod quidem altare erat primarium in medio situm, undique circumcirca cancellis septum. Describitur ejus forma graphice sane ab Eusebio, lib. X, cap. 4, verbis istis: « Sanctuario hoc modo absoluto et perfecto, cellisque quibusdam in altissimo loco ad praesidium ecclesiae honorem collocatis, et subselliis praeterea undique ordine dispensatis, decore eximieque exornato, altarique denique tanquam sancta sanctorum in medio sanctuarii 1055 sito: ista rursum, ut a plebe et multitudine eo non posset accedi, concellis ex ligno fabricatis circumdedit. » Haec ille.
 
 
-[0502A] {#pl.74.0502a}
+[502A] {#pl.74.502a}
 Ante igitur altaris cancellos apsidem respicientes apparet congregatum fuisse concilium, totumque occupasse locum qui interjacet inter cancellos et apsidem, ubi erat thronus episcopalis, qui quidem in amplioribus basilicis haud mediocris latitudinis et longitudinis existebat, et quidem capax cujusvis numerosi consessus episcoporum. Intelligis puto et ex his quam procul absit ut veritatis scopum attigerint qui de secretariis aliter sunt opinati: fuisse quidem ea intra apsidem, Paulinus in epistola 12, ad Severum haud obscure significat; in iisdemque disponi sacra vasa ad ministerium, et sacros Codices ad lectionem ostendit. Ad haec etiam spectat quod sanctus Gregorius papa, lib. II, epist. 54, jure expostulat adversus Joannem Ravennatem episcopum, « quod tempore jejunii gestaret pallium per plateas et vias, quando nec licet eo uti in secretario, loco nimirum consueto, ubi in suo throno in apside collocato sedere soleret episcopus, et cum eo presbyteri, diaconi nequaquam. Nam haec habet canon decimus quintus concilii Arelatensis II: « In secretario diaconos inter presbyteros sedere non liceat. » Hactetenus Baronius.
 
 
-[0502B] {#pl.74.0502b}
+[502B] {#pl.74.502b}
 Binius quoque, ad tom. I Concil., pag. 294, haec notat: Loca ecclesiae apud apsidem posita, quae hic et a Paulino, epist. 12, secretaria nominantur, eadem a Clem., lib. II Const., cap. 62 pastophoria, id est, ut explicat Hier. in Ezech. XLII, duo thalami seu interiora cubicula appellantur. Ubi dicit in omnibus ecclesiis duo pastophoria extrui consuevisse, eaque hinc inde apud apsidem posita fuisse, asserit praedicto loco Paulinus. Quorum quis esset usus, duo haec disticha ab eodem desuper inscripta declarant. A dextra apsidis: Hic locus est veneranda penus, qua conditur, et qua Promitur alma sacri pompa ministerii. A sinistra ejusdem: Si quem sancta tenet meditandi in lege voluntas Hic poterit residens sacris intendere libris. Hactenus Binius.
 
 
-[0502D] {#pl.74.0502d}
+[502D] {#pl.74.502d}
 Erat secretarium intra velum, et dictum etiam reperitur diaconicum. Nazianzenus, orat. 20, quae est in laudem Basilii Magni, de Valente Basilium in sacrario conveniente: ἐὰν εἴσω τοῦ παραπετάσματος ἑαυτὸν ἐποιήσατο: « cum intra velum extitisset. » Ubi Nicetas παραπέτασμα interpretatur διακονικόν. Diaconicum autem significare sacrarium, patet ex canone 21 concilii Laodicensis; ubi in Graeco estδιακονικὸν , interpres vetus habet secretarium. Canone 56 concili Laodiceni, ubi in Graeco vetatur ne presbyteri ante ingressum episcopi sedeant ἐν τῶ βήματι, vetus interpres habet in sacrario. Codex Canonum African. Graecolat., in Hippon. concilio an. 393: Ἐν Ἱππῶνι Ῥεγίω εἰς τὸ σήκρητον τῆς ἐκκλησίας πάκης: « Hippone Regio, in secretario basilicae pacis. » Concilium Carthaginense nomine tertium, ordine temporis inter ea quae post Nicaenum exstant, vere secundum: « in secretario basilicae restitutae. » Vide dist. 23, Non oportet; et in concil. Agath., cap. 166.
 
 
-[0503A] {#pl.74.0503a}
+[503A] {#pl.74.503a}
 Aliquando accipitur secretarium pro ipsa sessione et conventu. Unde inter epistolas Bonifacii archiep. Moguntini 135, venturo secretario; item praeterito secretario. Ex ipso videlicet loco, conventus nomen accepit.
 Apud Augustinum, conc. 2, psal. XXXIV, secretaria mentis habes.
 SEMINA VIRTUTUM. Vita sancti Antonii cap. 15: « Hujus operis homini inserta natura est. » Sic plerique Patres virtutum semina homini innata esse et insita scribunt. Quae quomodo dici possint insita, vide Bellarminum, tom. IV in Controv. gener. De reparatione gratiae, controv. 1 princ., lib. V, cap. 12, arg. 7.
 
 
-[0503B] {#pl.74.0503b}
+[503B] {#pl.74.503b}
 SEPTIMANARII. Vita Euphrasiae, seu Euphraxiae, cap. 22: « Nisi collegero ligna, et septimanam meam complevero, non ascendam. » Sic in regula sancti Benedicti: « Egredi de septimana, » quod est septimanam complere, et septimanarii manus deponere. Benedictus, reg. 35: « Egressurus de septimana, sabbato munditias faciat. » Item: « Egredientes autem de septimana, dicant hunc versum: Benedictus es, Domine. » Hildegardis, in explicat. Regul.: « Egressura de septimana, sabbato munditias fecit, scopis sordes et pulverem, ubi necesse fuerit, extergendo. » Regino, Chron. lib. II: « Accidit autem ut, juxta quod mos est, ad coquinae officium hebdomadarius deputaretur. » Cassianus, lib. IV Institutionum, c. 19: « Singulis hebdomadibus fratres haec officia sibi reddenda succedunt. » Item: « Has autem septimanas unusquisque suscipiens, usque ad Coenam Dominici diei ministraturus observat. » De his septimanariis seu hebdomadariis agit idem Cassianus, libro eodem, capite 20-22, et monet hanc per singulas septimanas culinae inserviendi consuetudinem viguisse in monasteriis Palestinae et Mesopotamiae; aliam fuisse consuetudinem in monasteriis Aegypti, ubi certus quispiam toto vitae suae tempore culinae deputabatur, quousque vires suppeterent. Haec tamen quae de Euphraxia habemus, suadent etiam alteram consuetudinem in quibusdam Aegypti monasteriis servatam. Sic in Vita Pachomii cap. 47: « Transiens autem frater, qui constitutus erat ad obsequium ejus qui septimanam faciebat. » Et Hieronymus praefatione in regulam sancti Pachomii: « Habent per singula monasteria Patres, et dispensatores, et hebdomadarios, ac ministros. » Etiam apud sanctum Benedictum, reg. 38, occurrit septimanarius lector.
 
 
-[0503D] {#pl.74.0503d}
+[503D] {#pl.74.503d}
 SEPTIMUM. Ruffinus, lib. III, num. 19: « Habitabat autem parva cella foris civitatem, prope proastium, qui vocatur in Septimo. » Paulus diaconus, Historiarum lib. XVII: « Cunctis convenientibus apud Septimium, » quod aliquoties ibi occurrit. Lege, Septimum. Ibidem fuit templum sancti Joannis Baptistae, unde subjungitur: « Denuntiatio vero tyranni in templo sancti Joannis Baptistae effecta est. » Quod et mox hic habes. Variae urbis et suburbiorum regiones erant, maxime Constantinopoli, et Alexandriae, quae certo numero distinguebantur. Sic in Menaeis Graecorum, 23 Aprilis, martyrium, seu templum sancti Georgii Tropaeophori esse dicitur ἐν τῶ δευτέρω, in secundo. In iisdem 18 Septemb. celebratur festum martyrum Charalampys, Pantaleonis, et sociorum,ἐν τῶ μαρτυρίω αὐτῶν τῶ ὄντι ἐν τῶ δευτέρω : in ecclesia, quae est in secundo. Codex Can. African. Graecolat., in Conc. Carthag., anno 404: Ἐν Καρχηδόνι εἰς τὴν ἐκκλησίαν τῆς βασιλικῆς σεκούνδου: Carthagine in basilica regionis secundae. Item in Concil. Carthag., anno 407: Ἐν Καρχηδόνι εἰς τὴν ἐκκλησίαν τοῦ δευτέρου κλίματος: Carthagine in basilica regionis secundae. Sozom., l. VII, c. 24: Λέγεται δὲ τότε τῆς Κωνσταντινουπόλεως ἐκδημῶν πρὸς τῶ Ἑβδόμω μηλ (sic)γενόμενος, προσεύξασθαι τῶ Θεῶ ἐν τῆ ἐνθάδε ἐκκλησία, ἣν ἐπὶ τιμῆ Ἰωάννου τοῦ Βαπτιστοῦ ἐδείματο : « Fertur autem quod cum egressus Constantinopoli ad septimum milliare pervenisset, 1056 Deo preces nuncuparit in ecclesia illa quam in honorem Joannis Baptistae construxerat. » Ita vertit Christophorsonus, qui pro depravato illo vocabulo legit μηλίω, uti et Curterius; Scaliger, μιλίω. Ego existimo fuisse κλίματι, vel κλ., abbreviate. Nec enim existimo ecclesiam illam sancti Joannis Baptistae distare septimo milliari a Constantinopoli, sed esse in septimo climate, seu regione urbis vel suburbiorum. Vide Petrum Gillium, Topographiae Constantinopolitanae lib. IV, cap. 4. Vel certe septimum milliarium capiendum non de millibus passuum, sed de palatio, quod in septimo erat, et septimum quoque dicebatur. Vide Jacobum Cujacium, lib. XX Observat., cap. 3. Forte plura fuere milliaria seu columnae insigniores Constantinopoli, et hoc ordine septimum erat.
 
 
-[0504C] {#pl.74.0504c}
+[504C] {#pl.74.504c}
 SEVERIANITAE. Vita Joannis Eleemosynarii, capite 30: « Et cum Severianitis, ac caeteris circa regionem existentibus immundis haereticis. » Intelligit, opinor, Acephalos haereticos, qui paulo ante tempora Joannis Eleemosynarii orti anno Christi 513, auctore Severo Antiocheno episcopo. De quo Evagrius, Hist. Eccl. lib. III, cap. 33 et 34. Vixit Severus hic temporibus Anastasii imp. et Hormisdae Pont. Niceph., lib. XVI, cap. 31, et lib. XVIII, c. 2, 7, 9, 23. Vix differunt ab Eutychianis. Vide Niceph., lib. VIII, c. 45, et Joannem Maxentium, contra Acephalos. Idem a nonnullis dicuntur Monophysitae, quod unam naturam in Christo defenderent cum Eutyche, quorum meminit divus Gregorius, libro X, epist. 55; et lib. II, epist. 36, dicit Acephalos a Vigilio papa fuisse damnatos.
 
 
-[0504D] {#pl.74.0504d}
+[504D] {#pl.74.504d}
 Alii sunt Severiani a Severo Encratitarum assecla, qui orti circa annum 170, de quibus Eusebius libro IV, cap. 29, et Epiphanius, haeres. 45 et Augustinus, haeresi 24.
 SIBINUS. Moschus, in Prato spirituali, capite 123 « Invenique ibi senem vestitum collobio de sibino. » Graece, Φοροῦντα ἀπὸ σιβίνου κολλόβιον. Habetur et cap. 120, hic ante, sed ibi Graecus textus deest. Sibinum quod huc faciat, etiamnum quaero. NotiΣίβυνοι, genus teli. Justinianus, Novell. 85: Καὶ τούς τε καλουμένους σιβύνους, ἤτοι μισιβίλια. Et apud Festum: « Sibinam appellant Illyrici telum venabuli simile. » Ennius: « Illyrici restant sicis, sibinisque fodentes. »
 
 
-[0505A] {#pl.74.0505a}
+[505A] {#pl.74.505a}
 SIGNUM PERCUTERE. Pelagius, libello XVII, numero 20. Sic apud Joannem, libell. III, num. 2, percutiens. De consideratione, dist. 2, cap. 50, ex concilio Cabilonensi: « Solent plures qui se jejunare putant, in quadragesima, mox ut signum audierint ad horam nonam, comedere. » Gregorius Turonensis, in Vitis Patrum a se conscriptis, in Gregorio Lingonensi episcopo: « Commotoque signo sanctus Dei, sicut reliqui, novus ad officium Dominicum consurgebat. » Idem, in Nicetio episcopo Lugdunensi: « Quod presbyter audiens gavisus, jussit signum ad vigilias commoveri. » Idem, lib. II Hist. Franc., c. 23, Signum ad matutinas. Einhardus, De translatione sancti Marcellini et Petri, lib. III, cap. 15: « Turricula, quae signa basilicae continebat, ab eis conspici potuisset. » Capitularia, lib. VI, tit. 168: « Ut sacerdotes signa tangant horis canonicis. » In Ordine Dunstani Dorobernensis Archiep. « Benedictio ad signum ecclesiae, id est, tintinnum. » Leo Marsicanus, libro III, cap. 42: « Signum quo fratrum obitus significari solet, insonuit. » Vide Alcuinum, De divinis Officiis, cap. Quid significent vestimenta; Amalarium Fortunatum, lib. I, De ecclesiast. off., capite 1; Walafr. Strabonem, De reb. Eccl., cap. 5. A signo Gallis veteribus seins, et inde tocsin.
 
 
-[0505C] {#pl.74.0505c}
+[505C] {#pl.74.505c}
 Quae signa olim lignea erant. Liber miraculorum Anastasii martyris, qui recitatur in VII synodo, act. 4: « Lignaque sacra pulsantes invicem obviam facti sunt. » Vide Baronium, tom. 1, anno Christi 58, de duplici signo, quo olim fideles ad ecclesiam convocabantur, agentem. Lignea fere monasteriorum erant.
 SINGULARIS FERUS. Vita Pachomii, capite 15, ex Psalmo LXXVII: « Exterminavit eam aper de silva, et singularis ferus depastus est eam. » Singularis hic substantive accipitur ut Graece μονιός. Suidas: Μονιὸς, ἄγριος ὗςμεμονωμένος [ Forte νενεμημένος vel νεμόμενος]: « Monius, silvester porcus pascens. » Hesychius: &rbUtigr;ς ἄγριος ὁ μὴ τοῖς ἄλλοις συναγελαζόμενος: « Porcus sylvester cum aliis non congregatus. » Sic in fabulis Aesopi, μονιὸς ἄγριος. Cyrillus, in expositione Oseae prophetae μονιὸν dicit significare ὄνον, ut annotat Hesychius; forte ille, qui ὄναγρος, id est, asinus silvester.
 
 
-[0505D] {#pl.74.0505d}
+[505D] {#pl.74.505d}
 SIPPULAE. Vide, infra, ZIPPULAE. Nescio an huc faciat quod est in Glossis Latinograecis: Sappulo, λάμβα. An Sappula, vel Sippula? Nisi hoc sit a sapa, id est, vino defruto.
 SOLIDUS. Palladius, cap. 83, de Serapione Sindonita: « Se vendidit histrionibus viginti solidis. » Et hic et passim Palladio Graeco est νόμισμα, quod Hervetus semper nummum vertit; sed Fronto noster mavult solidum. Solent enim plerumque scriptores Graeci νομίσματα vocare aureos, quos interpres Vulgatae Latinae solidos vertit, ut I Paral. XXIX, 7: καὶ χρυσοῦς μυρίους, et solidos decem millia. Heraclides, cap. 24, de hoc Serapione, « quod viginti solidorum pretio paganis semetipsum distraxerit mimis. » Nummos autem Latini scriptores sestertios appellant, vel argenteos, vel aereos: at νόμισμα nummum aureum significat. Horat., epist. 1, lib. II: Rettulit acceptos regale numisma Philippos. Aureum vero et solidum idem valere intelligimus ex variis legibus Digestorum et Codicis, et ex eo quod Socrates, lib. IV, cap. 34, ὀγδοήκοντα χρυσίνους dicat; et Epiphanius interpres, Tripartitae lib. VIII, c. 13, et lib. XII, cap. 2, octoginta solidos vertat. Lib. II Codicis, l. 1: « Solidos veterum principum veneratione formatos. »
 
 
-[0506B] {#pl.74.0506b}
+[506B] {#pl.74.506b}
 SOROR, id est uxor continenter in matrimonio vivens; ita et frater dicitur de marito continente. Pallad., c. 8, de Ammone conjugem alloquente: « Adesdum, domina et soror. » δεῦρο δὴ κυρὶα καὶ ἀδελφή. Vita Malchi, c. 10: « Diligens eam ut sororem, non tamen ei me credens ut sorori. » Vita Basilii de Anastasio et Theognia: « Dicit nominatim uxori suae, usu autem sorori. » Paulinus, epist. 26, ad Victricium: « Clericos pascit subjugatorum Deo conjugum arcana germanitas, quae orationibus sedulis, laetum in operibus suis Christum ad visitationem jam non maritalis tori, sed fraterni cubilis invitat. » Sidonius, lib. V, epist. 16, de Papianilla sua: « Licet sis uxor bona, soror quoque optima es. » Gregorius, lib. IV Dialog., cap. 11: « Presbyter quidam presbyteram suam ut sororem diligens, sed quasi hostem cavens, ad se propius accedere non sinebat. »
 
 
-[0506C] {#pl.74.0506c}
+[506C] {#pl.74.506c}
 SPETLUM. Retinui vocem Graecam, quod rarum esset vocabulum, et incertae significationis. Joannes Moschus, Prato spirituali, cap. 184: « Ita degens jugiter, nihil cum moreretur suo in monasterio dimisit, non portam, non fenestram, non spetlum, non candelam, non tabulam. » Graece: Οὐ θύραν, οὐ θυρίδα, 1057 οὐ σπέτλον, οὐ κανδήλαν, οὐ πίνακα. Ambrosius Camaldulensis interpres omiserat σπέτλον. Suspicor intelligi σπέκλον, speculum, id est vitream fenestram ex speculari lapide; nam per θυρίδα intelligi potest fenestra lignea. Vox haec et alibi occurrit; ut non videatur esse depravata. Dorotheus, doctrina 3:Ἀλλ ὥσπερ λύχνος διὰ σπέτλον, οὕτως ἄρχεται δεικνύειν ἡμῖν ἀμαυρότερον : « Sed quasi lumen per speculum translucens, ita nobis incipit quaecunque obscuriora et tenebrosiora ostendere. » Ms. libri hic habentσπέτλων, ex quo Editores fecere nunc σπέκλων. Basilica: Ὥσπερ τὰ ἐμβλήματα τῶν ἀργυρέων σκευῶν, καὶ τὰ σπέτλα τοῦ οἴκου. « Sicut emblemata argen teorum vasorum, et specula domus. » Doctissimus Leunclavius putat legendum σπέκλα. Forsan illo saeculo ita locuti sunt. Non temere a veteri scriptura recedendum est. Psellus, De daemonibus: Ὡς ἐπὶ τῶν ἐνοπτρων καὶ τῶν σπέκλων ὁρᾶν ἐστιν. « Sicut per specula videre est. »
 
 
-[0507A] {#pl.74.0507a}
+[507A] {#pl.74.507a}
 STABULUM. Vita neptis Abrahae, cap. III: « Atque in stabulo se quodam, mutato pristino habitu, collocavit. » Et c. 6, Divertit in stabulum. Est hic stabulum diversorium. Ita stabulum frequenter tam a profanis quam sacris auctoribus usurpatur. Plinius lib. VI, epist. 19: « Urbem Italiamque non pro patria, sed pro hospitio aut stabulo. » Spartian., Severo: « Dormienti etiam in stabulo serpens caput cinxit. » Item apud jurisconsultos, ut l. I, in fin., d. Furti advers. naut., et l. IV, d. In quibus caus. pign., et l. CXCVIII, d. De verbor. signific., unde stabulum Theophilus vertit πανδοχεῖον in § penultimo Institut., De obligat. ex quasi delict. Cyprianus, epistola 67: « Aut si in via stabulum aliquod obsideri, et teneri a latronibus coeperit, ut quisquis ingressus fuerit, insidiantium illic infestatione capiatur; nonne commeantes, hac opinione comperta, stabula alia in itinere appetunt tutiora, ubi sint fida hospitia, et receptacula commeantibus tuta? » Tertullianus, Apolog., capite 42: « Itaque non sine foro, non sine macello, non sine balneis, tabernis, officinis, stabulis, nundinis vestris, caeterisque commerciis cohabitamus in hoc saeculo. » Hinc stabularius, qui diversorio praeest. Vitae neptis Abrahae, capite 6: « Subridens ait ad stabularium. » Seneca, lib I De benef., capite 13: « Nemo se stabularii aut cauponis hospitem judicat. » Tertultianus, Apolog. cap. 39: « Saliis caenaturis creditor erit necessarius. Herculanarum decimarum et polluctorum sumptus stabularii suppeditabunt. » Ubi tamen alia lectio habet, tabularii supputabunt. Apuleius, Milesia 2: « Sumo sarcinulam et pretio mansionis stabulario persoluto capessimus viam. »
 
 
-[0507C] {#pl.74.0507c}
+[507C] {#pl.74.507c}
 STICHARION. Quod nunc Graece στηχάριον, nuncστοιχάριον, nunc στιχάριον scribitur, quae postrema verior videtur lectio. Palladius, Lausiaca, cap. 136: « Accepto suo stichario et cereo. » Ubi pro cereo legendum birro monui in notationibus. Graece, apud Metaphrasten in Vita Athanasii est: τὸ στιχάριον καὶ τὸ βίῤῥιν. Et Heraclidis interpres, cap. 51, habet: « Tunica ille tantum sua birroque vestitus. » Liturgia Chrysostomi, καὶ λαμβάνει στιχάριον, et accipit tunicam. Glossarium, στιχάριον, tunica, intelligitur alba seu linea tunica. Nam quod Athanasius, Apologia 2, habet: Καὶ πλάττονται πρώτην κατηγορίαν περὶ στιχαρίων λινῶν ὡς ἐμοῦ Κανόνα τοῖς Αἰγυπτίοις ἐπιβάλλοντος. Ubi Petrus Nannius vertit: « Tale crimen de ordinariis linteis ementiuntur, quasi ego canonem istiusmodi tributi Aegyptiis inducerem; » non percepit vim vocis στιχαρίου hoc loco interpres. Rectissime Fronto noster, notis ad Liturgiam Chrysostomi vertendum monet: « Et crimen ementiuntur de tunicis lineis, » etc. Sic enim restituendam eam interpretationem constat ex Sozomeno, qui referens eamdem historiam, sic ait lib. II, cap. 21: Πρώτην ὑπομένει γραφὴν ὡς χιτωνίων λινῶν φόρον ἐπιτιθεὶς Αἰγυπτίοις: « Primum in crimen vocatur, quod tributum linearum tunicarum Aegyptiis imposuerat. » In Testamento sancti Gregorii Nazianz.: Δοθῆναι βούλομαι στιχάριον α', πάλλια β': « Dari volo tunicam unam, pallia duo. » Monet idem Fronto male a Junio versum in Curopalata, De offic. aulae Constantinop.: τὸ σύνηθες αὐτῶ στιχάριον, consuetum suum manipulum: vertendum erat, consuetam suam tunicam.
 
 
-[0508A] {#pl.74.0508a}
+[508A] {#pl.74.508a}
 STRINIARI. Pelagius, libello XVI, n. 14, ne strinientur. Synonyma Ciceronis Ms., in Lexico Cusano: « Saltabunt, histriabunt, striniabuntur. » Glossarium Graecolatinum:Στρηνιῶ, gerrio, gestio. Suidas: Στρῆνος, εἰς τὴν παλαιὰν τοῦτο κεῖται. Τὸ « στρῆνός σου ἀνέβη ἐν τοῖς ὧσί μου, » τουτέστ . . . « καὶ στρηνιῶ, ἀτακτῶ. » « STRENUS. Hoc vocabulum invenitur in Veteri Testamento: Tua immodestia ascendit in aures meas, hoc est . . . . . et strenio, immodeste vivo. » Locum Suidae imperfectum ita supplet Portus: τουτέστιν, Ἥ σου ἀταξία, ἡ ὑπερηφανία, ἡ ἀκολασία. Tua dissolutio, superbia, intemperantia. Locus Veteris Testamenti, quem citat Suidas, est IV Reg. XIX, 28. Eadem vox occurrit in Novo Testamento, Apocalypsis XVIII, 3: Καὶ οἱ ἔμποροι τῆς γῆς ἐκ τῆς δυνάμεως τοῦ στρήνους αὐτῆς ἐπλούτησαν. Et mercatores terrae de virtute deliciarum ejus divites facti sunt. Ibidem, 7: Καὶ ἐστρηνίασε, et in deliciis fuit. Ibidem, 9: Οἱ μετ αὐτῆς πορνεύσαντες καὶ στρηνιάσαντες, cum illa fornicantes et luxuriantes. Varinus:Στρηνιᾶν, ἀτακτεῖν. Καὶ στρηνιῶντες, παρὰ τὸ στερεῖν καὶ ἀποσπᾶν τὰς ἡνίας, ἀπὸ μεταφορᾶς τῶν ἀλόγων ζώων. « Striniare per metaphoram dicitur ab animalibus ratione carentibus, quod freno careant. »
 
 
-[0508C] {#pl.74.0508c}
+[508C] {#pl.74.508c}
 SUPER PACEM ESSE. Vita Joannis Eleemosynarii, cap. II: « Mittens enim mox dispensatores, et eum qui dicebatur Super pacem. » Nescio an hoc loco intelligendus sit diaconus, qui pronuntiabat εἰρηνικὰ, quae exstant in Euchologio Graecorum. Sic apud Curopalatam, De offic. Constantin.: Τοῦ Ἀρχιδιακόνου τὰ εἰρηνικὰ, ὡς ἔθος, εἰπόντος. « Archidiacono preces pro pace, ut moris est, recitante. » Nam fere archidiaconi erant oeconomi seu dispensatores Ecclesiae, quorum hic mentio. Metaphrastes in Vita hujus sancti tantum habet, « iis accersitis qui res Ecclesiae dispensabant. » Μετακαλεσάμενος τοὺς τὰ τῆς ἐκκλησίας οἰκονομοῦντας. Non existimo hic intelligi Irenarcham, seu pacatorem, qui pacem et quietem in provinciis et urbibus curabat, de quo supra diximus in IRENARCMA. Nisi forte praeter saecularem Irenarcham et alius Ecclesiasticus fuerit.
 
 
-[0508D] {#pl.74.0508d}
+[508D] {#pl.74.508d}
 SURISCULA. Pelagius, libello IV, n. 67: « Lavabat surisculam, et implebat eam aqua. » Idem, libello VIII, num 4: « Propter cauma tulerunt surisculam, et dederunt ei ut biberet. » Idem, libello VII, n. 33: « Una autem die implens sibi surisculam aquae. » Idem, libello XVI, num. 3: « Suriscula tua, abba, veneno est plena. » Idem, libello XVIII, n. 7: « Puerulus stetit ante eum habens panem et surisculam aquae. » Quid sit et unde suriscula dicatur, non plane expedio. Excerpta ex vet. Gloss. Graecolat., ubi de vasis fictilibus: Pultorium, σηρίσκος [ An leg. συρίσκος?] Vulcanius legit pultarium, σηρίσκος. Sed quis eo significatu σηρίσκος usurpavit? Invenio in Hesychio: Συρίσκος, ἀγγεῖόν τι πλεκτὸν, εἰς ὃ σῦκα ἐμβάλλουσι, τινὲς δὲ ὑρίσκον [ Leg. ὑῤῥίσκον.] Syriscus (seu) suriscus vas e vimine vel alia materia plexum, in quo ficus reponi soliti, quod quidam ὑρίσκον vocant. » Apud eumdem Hesychium: Ὑρισίδα, σπυρίδιον, σπυρίς. Item ὑρισσὸς, φορμός: « Hyrisida, sportula, sporta. Hyrissus, sporta. » Sed haec plexa et viminea aquam continere non possunt. Volunt autemσύριχος vel συρίσκος, dictum quasi σύκων ἄριχος. Quare cum Hesychio ὑδρίσκη sit ὑδρεία, videndum an hinc suriscula pro sudriscula proveniat δ abjecto. Certe ὑ in su saepe vertitur, ut ὗς, sus, et multa talia: nisi suriscula sit a σύρω, id est, traho, quod ea aquam extrahebant e puteis. Sic Isaiae XX: ὄστρακον, in quo ἀποσυρεῖ ὕδωρ, ostracum, quo aqua hauritur. Vide notas in LXX Interpretes, ad cap. IV, Oseae ex editione Romana.
 
 
-[0509B] {#pl.74.0509b}
+[509B] {#pl.74.509b}
 SYNCELLUS, seu SYNGELLUS. Pratum spirituale, cap. 132: « Videns igitur eum patriarcha dixit Menae syncello seu assessori suo. » Vim usumque vocis Graecaeσυγκέλλου non satis exprimebat assessor; quare Graecum vocabulum in textu Latino posui. Erat vero syncellus in Graeca Ecclesia proximus a patriarcha. De quo plura Gretzerus noster, ad Codinum, lib. III, cap. 14, Comment., et Meursius, in Glossario Graecobarbaro. Ubi tamen hallucinatur, cum in Notkerii Balbuli Martyrologio congellum capit pro syngello. Imo Congellus viri sancti Hiberni nomen proprium est, discipuli sanctae Columbae, cujus festum occurrit 9 Junii. Ipse vero Congellus praeceptor 1058 fuit sancti Columbani. Vitae ejus cap. 3: « Monasterium cujus vocabulum est Benchor petiit, in quo praesul virtutum ubertate cluebat beatus Congellus, egregius inter suos monachorum Pater. »
 
 
-[0509C] {#pl.74.0509c}
+[509C] {#pl.74.509c}
 TABENNESUS. Palladius, cap. 38: « Tabennensis est locus sic appellatus in Thebaide. » Ubi notat Fronto noster: In editione Lugdunobatava legebatur,ταβέννησίς ἐστι τόπος, et corrigebat ex conjectura Meursius, ταβέννη τίς ἐστι τόπος quod ταβέννη diceretur insula; at regius Ms. et Nicephorus Graecus imperatoris Ferdinandi II constanter retinent ταβεννήσιος ut sit a ταβέννη ταβεννήσιος ut tractus Rhodani diciturῬοδανήσιος, et Λουγδουνήσιος, Lugdunensis ager. In Vita Pachomii, Dionysius interpres: « Accidit ut ad loca Tabennensium navigio perveniret. » Heraclides etiam hoc loco vertit: « Tabennensis nomine in Thebaide provincia dicitur locus. »
 
 
-[0509D] {#pl.74.0509d}
+[509D] {#pl.74.509d}
 TARICHA. Vitae Antonii cap. 35: « Asserebant cuncti, piscium falsorum et tarichorum in navi positorum hunc esse putorem. » Ea vera lectio, non caricarum, vel carixarum, ut hactenus editum. Erantτάριχα salsamenta, unde ταριχοπῶλαι, salsamentarii, et ταριχοπωλεῖα salsamentariorum officinae. Vide scholiastem ad Aristophanis Equites.
 TAUREA. Id est, scutica, flagellum. Palladius, Lausiacae cap. 8: « Adfuit daemon quadam nocte tauream tenens sicut carnifex, » ubi Hervetus, novitius Palladii interores, cap. 18, vertit: « Taurina pelle edens strepitum. » Melius Heraclidis interpres: « Sonumque flagris facere videbatur. » Hesychius, μαράγνα τῆ ταυρεία Item μαράγνα, μάστιξ, ῥάβδος, ταυρεία. Athanas., epist. Ad solit. vitam agentes, de Arianis Eutychum subdiaconum Alexandriae infestantibus, p. 658: Καὶ ποιήσαντες εἰς τὰ νῶτα ταυρείαις ἴσα θανάτω κατακοπῆναι: « Quem primum scuticis usque ad mortem curarunt verberari. » Quia vero taureae ex corio bubulo fiebant, somniantibus praesertim servis se carnibus bubulis vesci, flagra iis imminere conjectat seu somniat potius Artemidorus, libro I, cap. 72: Δούλοις δὲ βασάνους (σημαίνει) διὰ τὸν ἵμάντα, καὶ τὴν ταυρείαν: « Servis vero tormentum (designat) propter lorum et flagrum taurinum. » Euseb., in Chron., olymp. 55: « Tarquinius Superbus excogitavit vincula, taureas, fustes, latomias, carceres, exsilia, metalla, compedes, catenas. » Quae desumpta videntur ab Hieronymo ex Eutropii historia. Tertullianus, ad martyres, cap. 5: « Alii inter venatorum taureas scapulis patientissimis inambulaverunt. » Vita Pontii martyris, 14 Maii: « Statim egressi sunt duo venatores cum taureis et nervicis secundum consuetudinem. » Juvenal., sat. 6: Altior hic quare cincinnus? Taurea punit Continuo flexi crimen facinusque capilli. Glossae veteres: « Taureae, plagae, nervi. » Glossarium Camberonense Ms.: « Taureae, quoddam genus tormenti. » Glossarium Claromarescanum Ms.: « Tau reae, plagae, nervi genitalis tauri. »
 
 
-[0510B] {#pl.74.0510b}
+[510B] {#pl.74.510b}
 Et quia ex taurino corio varia fiebant, ideo nunc scutum, nunc galeam, nunc alia quoque ea vox signat.
 
 
-[0510C] {#pl.74.0510c}
+[510C] {#pl.74.510c}
 TEMPLUM. In aliquot Patrum Vitis mentio fit quarumdam partium templorum ut sacrarii, tribunalis. Vide dicta supra, in BEMA, seu BHMA. Ne quid ad ea loca intelligenda desideretur, consule quae de Graecorum templis notavit Gentianus Hervetus, ad Liturgias, qui templum Graecorum in tres partes dividit. Supra, in BEMA, in quinque partes divisum habes ex aliorum sententia. Sed res in idem recidit. Vide et Meursium, in Glossario Graecobarbaro, in Πρόθεσις, qui templa Graecorum etiam in tres partes dividit.
 TENATTES. Vita Hilarionis, num. 4: « Et pelliceum habens ependytem, » quo loco Joannes Andreas epistolarum divi Hieronymi vetus editor, post ependytem addit, et eraciestem, cujus loco tres Mss. apud Adonem in Martyrologio, 21 Octobris, habent, et tenattem. Neutrum in textum recepi, veritus ne interpretamenta sint vocis ependytes. Sed ipsa interpretamenta voce primaria sunt obscuriora. Supra de eracieste inquisivi, nunc videamus quid tenattes. In primis videtur non esse distinctum aliquid ab ependyte, sed potius ejus interpretationem. An legendum et nactem, ut te irrepserit ex fine ependyten? Νάκος etνάκτα Hesychio, pellis et pili. Sunt qui tenattem divinent ortum ex Graeco τὴν νάκην, quasi tenacem. Ita Lansselius noster. Sed cum Hieronymus Latine scripserit, nec ex Graeco verterit, alia quaerenda ratio.
 
 
-[0510D] {#pl.74.0510d}
+[510D] {#pl.74.510d}
 Suspicor tenattem pro renattem in plerosque libros irrepsisse. Renattis autem depravatum et detortum a renone. Suspicionis meae fundus est Ms. Sancti Floriani vetustissimus, in quo hic locus ita conceptus: « Et pelliceum habens ependyten (renatum hoc est pallium). » Explicat videlicet pelliceum ependytem per pallium renatum seu renovatum a renonibus, qui ipsi quoque pellicei.
 
 
-[0511A] {#pl.74.0511a}
+[511A] {#pl.74.511a}
 THEBAIDA. Ita saepe nominandi casu occurrit in his libris pro Thebais. Hieronymus, in Vita Pauli primi eremitae num. 2: « Multas apud Aegyptum et Thebaidam ecclesias tempestas saeva populata est. » Ea forma dicitur Persida pro Persis, in Vita sancti Sebastiani; Ptolemaida pro Ptolemais, Marciano Capellae, I. VI, cap. De tertio sinu. Sic eidem Chalcida pro Chalcis, sic supra habuimus absida pro absis.
 Porro duplex erat Thebaida: una dicebatur inferior, altera superior. Hieron., in Vita sancti Pauli primi eremitae, c. 4: « Quo talia gerebantur apud inferiorem Thebaidam. » Vita Pachomii c. 27: « Qui cum solemniter superioris Thebaidae circuiret ecclesias. »
 
 
-[0511B] {#pl.74.0511b}
+[511B] {#pl.74.511b}
 THOLUS. Vita Joannis Eleemosynarii, cap. 26: « Illic enim eis fecerat quasi tholos quosdam prolixos. » Palladius, cap. 8: « Et sibi fecit duos cellarum tholos. » Et capite 43: « Et in cacumine montis factis sibi tribus tholis, ingressus, seipsum inaedificavit. Atque erat quidem unus tholus ad usus carnis, unus autem ubi operabatur, alius vero ubi orabat. » Intelligit hic per tholos integrum aedificium, non partem aliquam. Etymologicum magnum: Θόλος περιφερὲς οἰκοδόμημα ἀπὸ τοῦ περιθεῖν. Θόλος τόπος τις ἐν τοῖς ἀρχείοις κληθεὶς, διὰ τὸν τρόπον τῆς κατασκευῆς· ἦν γὰρ λιθοειδὴς, καὶ ὀροφὴν εἶχε περιφερῆ οἰκοδομητὴν, οὐχὶ ξυλίνην, ὡς τὰ ἄλλα οἰκοδομήματα. Λέγεται θηλυκῶς « ἡ θόλος » : « Tholos domus est rotunda, dicta ἀπὸ τοῦ περιθεῖν, a circumcurrendo. Item locus quidam in tabulariis seu archivis dicebatur, a fabricae ratione. Lateribus enim constructus videbatur, et fastigium habebat rotundum, erat autem ex structura, non e ligno, ut caetera aedificia. Dicitur feminine haec tholus. » Vide et Phavorinum, in Lexico.
 
 
-[0511C] {#pl.74.0511c}
+[511C] {#pl.74.511c}
 THYMIAMA. Ritus thymiama incendendi in honorem sanctorum jam olim in usu. Pratum spirituale Joannis Moschi, c. 57: « Mittite thymiama in thuribulum. » Graece: βάλλετε θυμίαμα. Divus Chrysostomus, homil. 41, de sancta Pelagia virg. et mart. Antiochena, qui ex eo ritu suos admonet, ut dum domum quasi processione facta a Pelagiae tumulo redeunt, sermones inter se de martyris virginisque gestis conserant, atque ita viam velut spiritali thymiamate suffiant: Θυμιαμάτων 1059 ἐμπλήσωμεν τὴν λεωφόρον· οὐδὲ γὰρ οὕτως σεμνὴ φανεῖται ἡ ὁδὸς, εἰ διὰ πάσης αὐτῆς θυμιατήριά τις τιθεὶς τῆς εὐωδίας ἀναχρώσεις τὸν ἀέρα, ὡς σεμνὴ φανεῖται νῦν εἰ πάντη ἡ [ F. leg. πάντες οἱ] τήμερον αὐτὴν ὁδεύοντες τοὺς ἄθλους τῆς μάρτυρος πρὸς ἑαυτοὺς διηγούμενοι, βαδίζοιεν οἴκαδε, θυμιατήριον τὴν ἑαυτοῦ γλῶτταν ἕκαστος ποιῶν: « Multo thuris vapore seu thymiamate viam impleamus. Non enim tam honesta via illa apparuerit, si thymiateriis seu vaporis atque odoris instrumentis (acerris scilicet vel thuribulis) per illam totam dispositis, aerem ipsum odoris suavitate perfuderis, quantum si omnes, qui hodie per illam ipsam viam incedunt, martyris certamina inter se narrantes domum redeant, linguas ipsas singuli pro thymiaterio seu vaporis instrumento exercentes. » Ubi pulchra subdit de ordinata et composita processione. Vita Audoeni episcopi, apud Surium, 24 Augusti: « Cum crucibus et lampadibus, atque thymiamateriis, etc., corpus humeris gestantes, » etc.
 
 
-[0512A] {#pl.74.0512a}
+[512A] {#pl.74.512a}
 TUMULUM COMPONERE. Vitae Pauli, num. 6: « Tumulum ex more composuit. » Dixi ibi ex Hieronymo, clericorum id munus fuisse, sed non quorumvis, sed eorum, qui copiatae seu laboratores dicti fuere, late capiendo nomen clerici. Certe Patres quidam copiatas inter clericos recensent. Apud Ignatium, epist. ad Antiochenos: Ἀσπάζομαι ὑποδιακόνους, ἀναγνώστὰς, ψάλτας, πυλωροὺς, τοὺς κοπιῶντας, ἐπορκιστὰς, ὁμολογητάς : « Saluto subdiaconos, lectores, cantores, ostiarios, laboratores, exorcistas, confessores. » Epiphanius in fine Panarii: Λοιπὸν δὲ καὶ κοπιαταὶ, οἱ τὰ σώματα περιστέλλοντες τῶν κοιμωμένων, καὶ θυρωροί: « Deinde laboratores, qui corpora eorum qui obdormierunt, obvolvunt ac operiunt, et ostiarii. » Cod. Theodos. libro XVI, tit. 2, l. 15: « Clerici vero, vel hi quos copiatas recens usus instituit nuncupari, ita a sordidis muneribus debent immunes atque a collatione praestari, si exiguis admodum mercimoniis tenuem sibi victum vestitumque conquirent, » Quomodo copiatae inter clericos numerati, vide Bellarmin., tomo II, controv. 2 gener., lib. I, de Cler., cap. 11.
 
 
-[0512B] {#pl.74.0512b}
+[512B] {#pl.74.512b}
 Existimo tumulos olim ex more compositos, id est, exaggeratos, unde Heliodoro, Aethiopic. lib. I: Καὶ χοῦν ὀλίγον ἐπιφορήσας, « et tumulum aliquantulum accumulasset, » ut in oculos incurrerent, et mortales mortalitatis monerent. Unde ut monumenta a monendo dicta. Hinc Sidonius, ne quis temere violaret Apollinaris sepulcrum, quod olim exaggeratum nunc temporis longinquitate subsiderat, monet viatorem, lib. III, epist. 12, ne « tellurem tereres inaggeratam. » Quam utile sit monumenta inspicere, vide Chrysost. homil. De fide et lege.
 
 
-[0512C] {#pl.74.0512c}
+[512C] {#pl.74.512c}
 TYPUS TERTIANUS. Ruffinus, libro II, capite 1: « Tertiano typo gravissime vexabatur. » Ubi pro typo frustra pyreto substituit Melchior Goldastus, tomo I, parte II, Rerum Alemannicarum, notis in Hepidannum, de Vita sanctae Wiboradae, libro I, capite 27, ubi etiam temere supponit pyretico pro frigoretico. Et typus et frigus de febri dicitur.
 
 
-[0512D] {#pl.74.0512d}
+[512D] {#pl.74.512d}
 De typo vide dicta ad textum citatum Ruffini. Glossarium Camberonense Ms.: « Typhi dicuntur frigidae febres. Sunt autem accessionum et recessionum revolutiones statutis temporum intervallis. » Sed typi legendum. Nam alia est febris typhodes τυφώδης, quae est symptomatica ex ardentium genere, nata e jecinoris erysipelate, aut renum; sic quae ab erysipelate pulmones infestante oritur, κρυμώδης vocatur.
 Idem Goldastus, in Vita Eugeniae, c. 12, ex suo Manuscripto citat: « Quia quartano typo gravissime, et jam per annum et eo amplius vexabatur. » Ubi rursus reponit pyreto. Sed nostri libri eo loco habebant absolute quartana, supple febri. Vita sancti Winebaudi abbatis, in Promptuario sacrarum Antiquitatum Tricassinae dioecesis: « Quem tertiana typus incommodis gravissimis perurgebat. » Ubi nequidquam Nicolaus Camuzat scholiastes existimavit typus supervacaneum esse, et in textum irrepsisse. Gregorius Turonensis, De gloria Confess., c. 24: « A quartano typo quatiebatur. » Et cap. 82: « Quartant typi vexaretur ardoribus. » Idem in Vita Galli, in Vitis Patrum a se conscriptis: « Cum Julianus, a quartano typo correptus, graviter cruciaretur. » Et mox: « Valentinianus a typo quartano corripitur. »
 
 
-[0513A] {#pl.74.0513a}
+[513A] {#pl.74.513a}
 De frigore et frigoreticis testis est idem Gregorius, De gloria Confess., capite 24: « Nam quanti frigora passi, quanti a pustulis malis vereno incrassante praemortui? » ubi frigora sunt frigidae febres. Inde frigoretici eidem Gregorio, De gloria Martyrum, lib. I, cap. 75: « Nam si qui nunc frigoretici in ejus honore missas devote celebrent, ejusque pro requie Deo offerant oblationem, statim compressis tremoribus, restinctis febribus, sanitati pristinae restaurantur. » Et lib. De gloria Confessorum, cap. 59: « Nam energumeni, frigoretici, caeterique infirmi plerumque ad ejus tumulum exorantes, accepta incolumitate recedunt. » Et cap. 64: « Ad cujus tumulum saepius frigoretici, caeterique infirmi sanantur. » Et cap. 101: « Nam et frigoreticorum febres, et alia incommoda ejus meritis restinguuntur. » Idem in Vita Monegundis, in Vitis Patrum a se conscriptis: « Frigoreticus quoque accedens ad hoc monumentum, ut pallam tegentem attigit, restincta contagionis febre convaluit. » Et in Vita sancti Martii apud eumdem: « Frigoreticorum vibrantia membra. » Item in Vita Nicetii, episcopi Lugdunensis, ibidem. Quod in Palladio Graeco est c. 12 (nam Latino deest): Οὗ τὸ μνῆμα λέγεται θεραπεύειν πάντας τοὺς ὁιγιαζομένους. « Fertur hujus monumentum sanare omnes frigoreticos; » Heraclidis interpres vertit, « diversis febribus laborantes. » τὸ ῥῖγος frigus vehemens sonat. Apud Medicos ἐπιβολὴ ῥίγους,, frigoris accessio; et apud Dioscoridem, ῥίγη περιοδικὰ, rigores febrium circuitu redeuntes, et ῥιγοῦντες, qui algent.
 
 
-[0513C] {#pl.74.0513c}
+[513C] {#pl.74.513c}
 VAVAE. Occurrit aliquoties in Vita Joannis Eleemosynarii. Hesychius: Βαβαὶ θαυμαστικὴ φωνή: « Babae, vox admirantis. » Lexicon Graecolatinum Cyrilli:Βαβαί, Babae.
 
 
-[0513D] {#pl.74.0513d}
+[513D] {#pl.74.513d}
 VESPERTINUM LUMEN. Palladius, cap. 38: « Et cum ad vespertinum lumen venirent. » Graece: ἐν τῶ λυχνικῶ, in lucernario. Heraclides, cap. 19: « quando ad vespertinum lumen venirent. » In Vita Pachomit, cap. 22, duodecim diurnae, duodecim vespertinae, et nocturnae duodecim. Cassianus, libro III Instit., cap. 3: « Ad extremum undecima, in qua lucernaris hora signatur. » Theodorus Balsamon. in can. 91 synodi VI: Καὶ καταλήγειν μέχρι τῆς συμπληρώσεως τοῦ λυχνικοῦ ἤτοι τοῦ ἑσπερινοῦ τῆς κυριακῆς. « Et desinere ad complementum divini officii. » FRONTO.
 
 
-[0514A] {#pl.74.0514a}
+[514A] {#pl.74.514a}
 VICARIA. Palladius, cap. 123: « Macarius ex vicaria. » Intellige Macarium gessisse vicariam praefecturam. Graecis ἀπὸ βικαρίας, exvicarius, qui vicariam praefecturam gessit. Severus Sulpicius, dial. 3, c. 1: « Aegre tamen obtinui ut Eucherium ex vicariis et Celsum admitteret consularem. » Idem, cap. 18: « Lycontius ex vicariis vir fidelis. » Βικαρία occurrit apud Justinianum, Novell. 8. Sic apud Chrysostomum, epist. 14: Οἱ ἀπὸ βικαρίων, οἱ ἀπὸ ἡγεμόνων, σοφισταὶ, οἱ ἀπὸ τριβούνων: « Ex vicariis, ex praesidibus, sophistae, 1060 extribuni. » Quae non rite Anglicani scholiastae percepere, cum ipsi vicarios, duces, tribunos interpretentur, cum potius exvicarios, expraesides, extribunos vertisse oportuit. Vide Frontonem nostrum, notis ad eam epistolam. Deceptus fuit Abrahamus Ortelius, qui Vicariam apud Pallad. locum quemdam esse existimavit.
 
 
-[0514B] {#pl.74.0514b}
+[514B] {#pl.74.514b}
 VITTA. Palladius, cap. 1: « Hic sanctus (Isidorus) usque ad horam obitus nihil lineum gestavit extra vitam. » Οὗτος ὁ ἅγιος μέχρι τῆς τελευτῆς οὐκ ὀθόνην ἐφόρησεν ἐκτὸς φακιολίου. Venetus diserte φακιόλιον exhibet, quo modo etiam legisse videtur in suo Codice Hervetus, dum vittam vertit. Nec aliter olim interpres Heraclidis in textu suo reperit, cum, capite 1 Paradisi, vertit: « Non linteo usus est, nisi eo quo velaret caput. » Suidae φακιόλιον est capitis tegumentum: Φάκελλος, τὸ τῆς κεφαλῆς φόρημα, ὃ καὶ φακιόλιον λέγεται. « Phacellus capitis gestamen est, quod et phaciolium dicitur. » Pratum spirituale, cap. 196: Οἱ δὲ τοῖς φακιολίοις ἐῤῥίπιζον. « Illi vero fasciolis pro flabellis utentes. » Photius, Cod. 3, ex Nonnosi Historia: Τὰ σανδάλια, φησὶ, νυνὶ λεγόμενα, ἀρβύλας ἔλεγον οἱ πολαιοὶ, καὶ τὸ φακιόλιον, φασώλην. « Vult quae nunc dicuntur sandalia olim dictas arbylas: et quod nunc dicitur φακιόλιον, olim dictum φασώλην. » Non vero ut in indice Photiano est, « postrema haec duo vocabula veteres pro sandaliis usurpasse. » Regius et Palatinus Codex Palladii habet,ἐκτὸς φακιαλίου. Quare Fronto et Meursius malunt vertere, excepto faciali, ut Graeca haec vox posteriori aevo e Latina formata sit, facialis, de qua in Glossis Latinograecis: « Da facialem, » δὸς προσωπίδιον. Ita in Colloquio scholastico, Χύστραν προσόψιον, ποδεκμάγιον, λήκυθον: « Strigilem, facialem, pedulem, ampullam. » In Regula sancti Caesarii: « Acupicta nunquam nisi in mappulis et facitergiis, in quibus abbatissa jusserit, fiant. » In Glossario Arabicolatino, « facitergium et manutergium a tergendo faciem vel manus, vocatum. » Facialem igitur appellat linteum, quo facies sudore manans tergebatur, qualia erant quae oraria dicebantur et mappulae.
 
 
-[0514D] {#pl.74.0514d}
+[514D] {#pl.74.514d}
 VOLUMINA, id est camerae vel fornices. Heraclides, cap. 2 de Ammone: « Fecitque sibi duarum volumina cellarum. » Palladius, cap. 8: « Et sibi fecit duos cellarum tholos, » Οἰκοδομεῖ ἑαυτῶ δύο θόλους κελλίων. Hinc transvolvere, id est, fornicem facere. Gregorius Turonensis, lib. VIII: « Erat autem ibi crypta ab antiquis transvoluto elegantique opere exposita. » Idem libro de Vitis Patrum, c. 7, in Gregorio Lingonensi: « Ante altare fundamenta jacit, erectaque absida miro opere construit, et transvolvit. » Videtur tractum a serpentibus, qui proprie promovendo se volumina faciunt. Claudianus, panegyri in quartum consulatum Honorii: Caerulaeus tali prostratus Apolline Python Implicuit fractis moritura volumina silvis. Sidonius Apollinaris: Figeret innumeris numerosa volumina telis. Vide, supra, THOLUS.
 
 
-[0515A] {#pl.74.0515a}
+[515A] {#pl.74.515a}
 XENIUM. Vide EXENIUM.
 ZABERNA videtur capi pro armario, repositorio, sacco. Palladii Lausiaca, ex veteri interprete, cap. 14: « Quos (latrones) ligavit simul, sicut zabernam de paleis. » Interpres Heraclidis, cap. 7 habet saccum palearum. Ita et Hervetus, recens Palladii interpres. Excerpta mea Ms. Veneta hic habent ζάβερνον, alii σάκκον. Sed zaberna etiam aliis auctoribus usurpata. Abdias, lib. IV Hist. Apost., in Jacobo Joannis fratre: « Collectis libris magicis, zabernas plenas ad apostolum attulit cervicibus et suis et discipulorum impositas. » Item: « Appende zabernis lapides et plumbum, et mitte in mare. » Ita ibi Ms. exhibent, Vulgo zabyras et zabyris legitur, unde Joannes Meursius Lexico Graecobarbaro faciebat zabarias, quod zabarium, σαβαρεῖον, sit repositorium zabarum seu loricarum,
 
 
-[0515B] {#pl.74.0515b}
+[515B] {#pl.74.515b}
 Sed proba lectio apud Abdiam est zaberna. Papias Vocabularista: « Zaberna, arca vel armariolum. » Item: « Zaberna, ubi vestes reponuntur, vel quidlibet aliud. » Glossarium Camberonense Ms. « Zaberna dicitur ubi vestes reponuntur, arca vel armariolum. » Vita sancti Udalrici: « Interim etiam quaesivit zabernas et calceamenta. »
 
 
-[0515C] {#pl.74.0515c}
+[515C] {#pl.74.515c}
 ZAETA. Quod Vitae Basilii, cap. 5, est ad insigne habitaculum, Graece est, ἐν ἐπισήμω διαίτη, quod alter Vitae Basilii interpres in zaetam deflexit. Et diaeta et zaeta dicebatur. Suetonius, Claudio, cap. 10: « In diaetam, cui nomen est Hermaeum, recesserat. » Saepe et diaeta et zaeta occurrunt apud auctores. Vide Lexica Juris. Glossarium Camberonense Ms. « Zaetae, domus quae subtus pedes habent aquas. » Ibidem: « Zaetae hiemales, domus, quas calefacit subductus ignis; zaetae aestivales sunt, quas infrigidat aqua subducta. » Eadem fere apud Papiam.
 
 
-[0516A] {#pl.74.0516a}
+[516A] {#pl.74.516a}
 ZEMA. Vita Joannis Eleemosynarii, cap. 20: « Q anti vellent tingere panem suum in zemate, quod projiciunt coqui mei. » Hinc ἐπίζεμα, ebullitio in summa olla fervente. Sanctus Hieronymus, lib. III, in Oseam: « Pro spuma Septuaginta, Theodotioφρύγανον, id est, cremium transtulit, aridas scilicet herbas, quae camino et incendio praeparantur. Symmachus posuit ἐπίζεμα, volens ostendere ferventis ollae superiores aquas, et in spumam bullasque surgentes, quas Graeci πομφόλυγας vocant. »
 
 
-[0516B] {#pl.74.0516b}
+[516B] {#pl.74.516b}
 ZIPPULAE, seu SIPPULAE. Pelagius, libello IV, n. 59: « Fecit de farinula lenticulam et zippulas. » Ruffinus, lib. III, n. 51, in eadem re habet placentas. Rursus apud Pelagium, libello VIII, n. 15: « Da eis modicas zippulas, quia de labore sunt. » Ita eo loco habent Mss. et veteres Editiones. Aliqui supposuerant pultes, pro zippulas. Cum nunc zippula nunc sippula scribatur, videndum an sit a verbo supare, vel sipare, vel sipere. Vide Festum et Paulum, apud quos habes farinulam et pultes. Quod igitur vulgata hic lectio habebat pultes, erat haec sippularum, quae vera et antiqua fuit lectio, interpretamentum. Palladius, cap. 74: « Pytirion comedebat parvam pultem ex farina. « Graece, ζωμὸν ἀλεύρου. Puto sippulas has esse.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 Vide supra, col. 208, quid in hoc verbum Rosweydus nosque simul notaverimus. [(EDIT.)] Vide quid de hoc nomine Rosweydus nosque notaverimus supra, col. 208. [EDIT.] Vide Patrol. t. XXII, col. 887 init., ubi lapsu typographico scriptum est: Consternantem. [EDIT.] Consule notam paginae 55 tomi praecedentis subjectam. [EDIT.] Evidenter scribendum erat ἢν, cum accentu gravi, totaque phrasis hoc modo interpretanda: Si quis enim in nunc carcerem conjectus fuerit, nullam ejus memoriam lex superesse sinit; sed mortem aut mulctam minatur nomen ejus proferenti: unde, etc. Quam absurda sit interpretatio a Rosweydo admissa, nemo non videt. [EDIT.] Sic. An legendum picturis vel scripturis? [EDIT.]

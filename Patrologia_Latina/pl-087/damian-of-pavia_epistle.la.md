@@ -1,17 +1,17 @@
 ---
-id: pl.087.3785
-sigla: pl.87.epistle
+id: pl.087.3785.la
+work: pl.087.3785
 title: "Epistle"
-work: "Epistle"
 creator: "Damian of Pavia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3785.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Damian of Pavia  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Epistola
 EPISTOLA DAMIANI SUB NOMINE MANSUETI MEDIOLANENSIS ARCHIEPISCOPI AD CONSTANTINUM IMPERATOREM
@@ -51,5 +50,5 @@ Cum autem dicimus Deum Patrem omnipotentem, non potest hujus nominis evacuari sa
 Credimus autem ipsum Dei Verbum, hoc est, Filium Patris sine initio genitum: eumdem unum ex tribus subsistentiis de sancta Trinitate aeternum Filium, pro dispensatione facta pro nobis et nostra salute descendisse de coelis, incarnatum Verbum Dei et hominem factum intra Virginis uterum, uniens sibi nostrae naturae veritatem ex sancta et gloriosa Dei genitrice Maria virgine, perfectus Deus et perfectus homo in duabus naturis, divinitatis scilicet atque humanitatis, consubstantialis Deo Patri secundum divinitatem, et consubstantialis idem ipse nobis, secundum humanitatem: non in duobus Filiis [duos Filios] divisus, sed unus et idem Dei et hominis Filius, in veritate duarum naturarum: in una subsistentia sive persona, divinitatis videlicet et humanitatis unitione facta, ut ex duabus perfectis naturis non duo Filii, sed unus idem Dei et hominis Filius, permanens quod erat, coepit esse quod non erat, dum sine initio aeterni Patris Filius factus est hominis filius. Ideo et unus est Dominus noster Jesus Christus habens in semetipso perfectionem divinae naturae, et perfectionem humanae naturae: et est unigenitus quidem ex Verbo [et Verbum], ut pote ex Deo Patre natus, et primogenitus in multis fratribus; Filius enim Dei filius hominis factus est. Unde et duas nativitates ejusmodi ipsius unigeniti Dei Verbi confitemur: ante saecula quidem ex Patre incomparabiliter natum [unam], in ultimis autem diebus ejusdem ipsius incarnationem [Incarnati alteram] de sancta gloriosa Dei genitrice et semper virgine Maria; qui de Patre splenduit supra intellectum, de matre ortus est supra rationem, et cum Deus vere esset, factus [est] vere homo. Ideo proprie et vere Dei genitricem sanctam et gloriosam et semper virginem Mariam confitemur; non quia Deus Verbum initium ex ipsa accepit, sed quod in ultimis diebus unigenitus Deus Verbum, qui ante saecula erat, incarnatus ex ipsa immutabiliter [mirabiliter] homo factus est, et cum invisibilis in suis esset, visibilis factus est in nostris; et cum impassibilis Deus esset, non dedignatus est passibilis homo esse, et immortalis, mortis legibus subjacere. Ipsum autem Deum et Dominum, qui in Bethlehem secundum carnem natus est, et similis factus est hominibus absque peccato, et crucifixus est pro hominibus sub Pontio Pilato, ipsum confitemur Deum, ipsum hominem, ipsum Filium Dei, ipsum filium hominis, ipsum de coelo, ipsum de terra: ipsum impassibilem, ipsum passibilem. Deum enim verum [Deus enim verus], qui natus est ex Deo Patre ineffabiliter, inenarrabiliter, incomprehensibiliter, ipse in tempore natus est de sancta virgine Maria, idem ipse Dominus noster Jesus Christus, unus in [de] sancta Trinitate, conglorificatus Patri et sancto Spiritui [conglorificandus cum Patre et Spiritu sancto]. Nec enim quartam personae [quartae personae] adjectionem suscepit sancta Trinitas: duas autem naturas in una subsistentia divinitatis et humanitatis inconfuse, incommutabiliter Dominum nostrum Jesum Christum habere veraciter confitemur. Ita quoque et duas naturales voluntates, et duas naturales operationes habere, ut pote perfectum Deum et perfectum hominem, unum eumdemque ipsum Dominum nostrum Jesum Christum, pietatis nos regula perstruit, ipsum natum, ipsum passum, ipsum crucifixum, ipsum sepultum, eumdem ipsum resurgentem, et in coelos ascendentem, ad dexteram Patris sedentem, et ad vivos et mortuos judicandos venturum, cujus regni non erit finis.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Ex vetustissimis membranis quae apud nos sunt, De fide catholica. Hujus epistolae meminit Paulus Diaconus lib. VI de Gestis Longob., cap. 4. Graditur habent membranae nostrae. Fortassis deest hic ingreditur, inhaeret, vel simile aliquod verbum. Ita hunc locum citat Thomas Waldensis, tom. II fol. 4. [HARD.] Deest invenit aut aliquid ejusmodi. In ms. erat existentes quosdam; in nostris membranis, exstiterunt quidam. Vox ista non est in ms.

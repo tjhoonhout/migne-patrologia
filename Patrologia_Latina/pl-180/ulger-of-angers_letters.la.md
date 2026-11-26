@@ -1,17 +1,17 @@
 ---
-id: pl.180.8641
-sigla: pl.180.letters
+id: pl.180.8641.la
+work: pl.180.8641
 title: "Letters"
-work: "Letters"
 creator: "Ulger of Angers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180–1656B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8641.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Ulger of Angers  
 **Series**: PL 180  
 **Columns**: 180–1656B  
-
 [180] {#pl.180.180}
 Epistolae
 ULGERII EPISTOLAE.

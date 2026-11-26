@@ -1,17 +1,17 @@
 ---
-id: pl.155.4790
-sigla: pl.155.historical-and-literary-notice
+id: pl.155.4790.la
+work: pl.155.4790
 title: "Historical and literary notice"
-work: "Historical and literary notice"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4790.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Historical and literary notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Notitia historica et litteraria
 NOTITIA HISTORICA ET LITTERARIA.(FABRIC., Biblioth. med et inf. Lat. IV, 12.)

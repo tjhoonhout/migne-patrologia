@@ -1,17 +1,17 @@
 ---
-id: pl.089.328
-sigla: pl.89.homily-on-the-transfiguration-of-the-lord
+id: pl.089.328.la
+work: pl.089.328
 title: "Homily on the Transfiguration of the Lord"
-work: "Homily on the Transfiguration of the Lord"
 creator: "Ambrose Autpert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89–1318D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/328.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Homily on the Transfiguration of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Ambrose Autpert  
 **Series**: PL 89  
 **Columns**: 89–1318D  
-
 [89] {#pl.89.89}
 Homilia in transfiguratione Domini
 HOMILIA IN TRANSFIGURATIONE DOMINI.(Ex ms. Corbeiensi annorum circiter 800, apud Martene Ampliss. Coll., t. IX.)

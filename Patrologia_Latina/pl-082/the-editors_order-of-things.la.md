@@ -1,17 +1,17 @@
 ---
-id: pl.082.4293
-sigla: pl.82.order-of-things
+id: pl.082.4293.la
+work: pl.082.4293
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 82"
+authority-type: father
+edition: "PL 82"
 columns: "82–1060"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4293.xml)"
 status: current
-anchors: "sigla.reference — {#pl.82.colN}"
+anchors: "migne-column — {#pl.82.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.82.colN}"
 **Author**: The Editors  
 **Series**: PL 82  
 **Columns**: 82–1060  
-
 [82] {#pl.82.82}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

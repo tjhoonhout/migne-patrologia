@@ -1,17 +1,17 @@
 ---
-id: pl.142.8917
-sigla: pl.142.panegyric
+id: pl.142.8917.la
+work: pl.142.8917
 title: "Panegyric"
-work: "Panegyric"
 creator: "Wipo the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8917.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Panegyric
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Wipo the Priest  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Panegyricus
 PANEGYRICUS WIPPONIS CARMINE SCRIPTUS AD HEINRICUM III IMPERATOREM, CONRADI IMPERATORIS FILIUM. Primum ex codice ms. Augustano editus ab Henrico Canisio ( Lectiones antiquae, tom. III, pag. 162.)
@@ -77,5 +76,5 @@ CARMEN GRATIAE PRO REGIS HONORE.
 Omnia plena bonis. Sic optat musa Wipponis Haec ego Lex cecini devoto carmine regi. Audi, spes orbis, quid dicant intima cordis, Quid velit haec series, quas addat Gratia laudes. Gratia te laudat, tibi grates Gratia cantat; De vena mentis salientia carmina sentis Post justam Legem comeretur [ leg. comitetur] Gratia regem, Et post judicium veniae mulcedo sequatur. Sicut vulneribus medicinam ferre solemus, Sic condemnatis succurrat mos pietatis. Lex ad vim regi generat feriendo nocentes, Ut si charus item rex idem gratia suadet. Legem scripsit homo, descendit gratia coelo: Lex servire docet, dominari gratia monstrat; Lex condemnabit, sed gratia justificabit. Hoc dicendo, bonam prorsus non denego legem; Sed laudans veniam, commendo regibus illam. Non satis una valet, si non manet altera secum. Frangitur haec, fortis; contemnitur altera, mollis Est bona temperies, quam lex et gratia miscent Hae si conjunctae, generabunt pacis amorem. Non laudo pondus, quod nemo ferre valebit. Viribus inspectis onerabit gratia lapsos. Rex Dominus coeli, miserando, judiciales Abscondens poenas, conversos protegit hostes. 7 Hunc imitare, peto, pie rex Heinrice, Tonantem, Qui misero parcit, parcendo crimina punit, Sic utrumque bonum doceat regnare patronum, Per quem lex feriat, quo legem gratia sanet. Hoc, venerande, tibi praedixerit ordo sacrandi, Cum praesul gladium femoris vertigine cingit, Dum rex iratus fueris miserando quiesce. Dura foventur aquis, durescant lenia flammis; Alternatque vices moderatae jus rationis. Hinc adamas durus solvetur sanguine molli; Conseritur vitrum melius per vincula plumbi: Ferrum cum limo massa candente liquescit. Et natura jubet mutari tristia blandis: Post acidum, dulcem praestat gustare saporem, Post dulces, acidos iterum confundere gustus Non haec propterea tibi, rex, narrare paravi, Ut te clementem dominum regnique parentem Quis dubitet, sed eos qui tantum lege moventur Castigare libet, quibus haec pia dogmata trado. Cum Deus omnipotens in mundo cuncta creavit, Solus homo liber percepit dona creantis. Mox libertatem primam vaga mens vitiavit. Coeperunt miseri dono rationis abuti; Et potuisse malum, traxit natura, per usum. Ecce Deus legem superaddidit hoc reprimentem, Cujus transgressor non impunitus abiret, Ac poenam metuens redeat perversa voluntas Judiciumque probet quam sit peccare malignum. Sic Dominus clemens servos revocare volebat. Non tulit illud homo, poenali lege gravatus, Ut per vindictam posset compescere culpam; Et mortale jugum laesa cervice dolebat. Occidatur, ait, lex, qui semel est homicida, Et qui moechetur cum moecha mox lapidetur; Dens pro dente cadat; lumen pro lumine vadat; Pesque pedem reddat; manui manus altera cedat; Vulnera vulneribus responsum reddere certent. Qui detestatur genitores, hic moriatur; Qui furtum faciet, sine poena non remanebit; Quinque boves unum redimant cum fraude remotum; Qui furatur ovem, reddat cum quatuor unam; Si maledicet homo, moriatur pro maledicto Sic lex verborum contorquens tela suorum, Terrebat plures, et desperare coegit, Clamabat populus sub tanto pondere pressus, Vociferabat homo Tessus religamine duro, Hoc non posse pati, fore tempus jam miserendi. Audivit Dominus clamantes, et miserorum Respondit gemitus solita pietate creator. Venit in hunc mundum carnis velatus in umbra, Humani generis formator et ipse redemptor. Non repulit legem, sed justum dans moderamen, Ne moreretur homo, veniam cum lege locavit; Ut cum lex mortem promittat, gratia vitam: Erigat haec humiles, ut dissipet illa rebelles Conversus veniam judex non abneget ullus. Sic Deus omnipotens per vates dixerat olim Nolo peccantis mortem, nec gaudeo poena: Convertatur, ait, vivat, mihi serviat ipse, Conservatus homo, quem prisca in sede repono. Nunc idem Dominus veniens in tegmine carnis Inquit: Discipulis hoc mando, discite, cunctis: Crimina poeniteant, et vita perpete vivant. Peccatum pereat, peccator vivere discat. Qui se convertit, non est hic qui fuit olim. Non dicam hic vitae quid sit clementia verax: Quod gratis dabitur clementia jure vocatur. Qui recipit meritum, veniam quis dixerit illud? Si quis peccanti converso vult misereri, Et, parcens misero, vindictam sumere nescit, Hic veniam tribuit; sic poenam gratia spernit. Propitietur homo confratri crimine lapso. Qui cadit et surgit, spes est ut vivere possit. Omnes peccamus, peccantibus hoc faciamus Quod Dominus nobis qui clemens est inimicis, Cum veniam laudo, non legem temnere quaero. Lex bona si veniam dorso portare studebit, Gratia tunc prodest, cum lex praecesserit illam. Et lex obstanti, sed gratia sit redeunti: Sic in utroque bono dabitur consistere mundo. Nunc tibi sit regi pax et clementia Christi: Tu princeps orbis sis Christi munere fortis, Tu Dominus regni vivas in pace perenni. Sic vult Wippo tuus cum fido pectore servus.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Legendum Tetralogum. Psal. CXXXII. Proverb. XXV. Proverb. XXX. In ms. haec ad marginem erant: [SUASIO REGIS.] Vide supra observationem praeviam. In ms. margine: [CONSILIUM GRATIAE.]

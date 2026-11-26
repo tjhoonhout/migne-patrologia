@@ -1,0 +1,25 @@
+---
+id: pg.097.2007.la
+work: pg.097.2007
+title: "Title Page"
+creator: "PG 97 (anthology)"
+language: la
+original-language: no
+translation-of: pg.097.2007.grc
+authority-type: father
+edition: "PG 97"
+columns: "6"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2007.xml)"
+status: current
+anchors: "migne-column — {#pg.97.colN}"
+---
+
+# Title Page
+
+**Author**: PG 97 (anthology)  
+**Series**: PG 97  
+**Columns**: 6  
+[6] {#pg.97.6}
+
+### TRADITIO CATHOLICA. SÆCULUM VII, ANNI 675-680. S. P. N. ANDREÆ CRETENSIS ARCHIEPISCOPI OPERA QUÆ REPERIRI POTUERUNT OMNIA. ACCEDUNT JOANNIS MALALÆ, THEODORI ABUCARÆ CARUM EPISCOPI SCRIPTA TUM HISTORICA, TUM ASCETICA QUÆ SUPERSUNT; ACCURANTE ET DENUO RECOGNOSCENTE J.-P. MIGNE, BIBLIOTHECÆ CLERI UNIVERSÆ, SIVE CURSUUM COMPLETORUM IN SINGULOS SCIENTIÆ ECCLESIASTICÆ RAMOS EDITORE. TOMUS UNICUS. VENIT 11 FRANCIS GALLICIS. EXCUDEBATUR ET VENIT APUD J.-P. MIGNE EDITOREM, IN VIA DICTA THIBAUT, OLIM D'AMBOISE, PROPE PORTAM LUTETIÆ PARISIORUM VULGO D'ENFER NOMINATAM, SEU PETIT-MONTROUGE, NUNC VERO INTRA MŒNIA PARISINA. 1865

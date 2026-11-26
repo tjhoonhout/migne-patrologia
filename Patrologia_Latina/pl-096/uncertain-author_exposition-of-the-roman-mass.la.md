@@ -1,17 +1,17 @@
 ---
-id: pl.096.1164
-sigla: pl.96.exposition-of-the-roman-mass
+id: pl.096.1164.la
+work: pl.096.1164
 title: "Exposition of the Roman Mass"
-work: "Exposition of the Roman Mass"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1164.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Exposition of the Roman Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Expositio missae Romanae
 INCIPIT EXPOSITIO MISSAE ROMANAE.
@@ -179,5 +178,5 @@ Ite, missa est.
 Missa autem proprie tempore sacrificii est quando caticumini foras mittuntur, clamante levita: Si quis remansit caticuminus, exeat foras; et inde missa, quia sacramentis altaris interesse non possunt qui nondum regenerati noscuntur. Quibus coelestibus ac super omnia salutaribus sacramentis, ut nos qui jam Dei gratia ex aqua et Spiritu sancto sumus renati digne interesse possimus, ipse qui haec in suam commemorationem celebrari praecepit, praestare dignetur, cui est cum Patre in unitate Spiritus sancti gloria et honor, virtus et potestas in saecula saeculorum. Amen.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Hic deest aliquid in ms. cod., ut supplicandus, vel rogandus, aut quid simile; vel melius Dei in genitivo casu scribendum. Desideratur hic aliquid in ms.

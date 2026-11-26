@@ -1,17 +1,17 @@
 ---
-id: pl.196.5504
-sigla: pl.196.letters-of-henry-of-reims
+id: pl.196.5504.la
+work: pl.196.5504
 title: "Letters of Henry of Reims"
-work: "Letters of Henry of Reims"
 creator: "Henry I of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5504.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Henry of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Henry I of Reims  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Epistolae Henrici Remensis
 HENRICI REMENSIS ARCHIEPISCOPI EPISTOLAE.
@@ -212,5 +211,5 @@ Haec ideo dixi, quia ubicunque es, ingentes praeconiorum titulos meis moribus, m
 Tu ergo, dilecte mi, non solum patienter, sed et libenter sustine manum Domini, ut cum Apostolo tibi complaceas in infirmitatibus tuis (II Cor. XII) , hoc profecto teneas, qui pius Pater flagellum in beneficium commutabit, sic conflatus est omnis ille sanctorum chorus, quorum voces citharoedus puer sic exprimit: Quoniam ego in flagella paratus sum (Psal. XXXVI) . O hominem secundum cor Dei, qui de corde Dei dictat sententiam non solum patiens ad flagella, sed et in flagella paratus, sciens quia virtus in infirmitate perficitur (II Cor. XII) . Interim tu mihi eris exspectatione dulcis, adventu dulcior, aspectu dulcissimus, quia et si loco absum affectu habes tecum animam meam et animam tuam, dominum Remacensem, qui te diligit singulariter, me specialiter, quem nos in toto, et de toto ordine, et si non unum, tamen unicum super caeteros et prae caeteris amicum habemus, habes et tecum Girardum de Perona per omnia diligendum, qui in hujus trinitatem amicitiae veniens, non quaternitatem addidit, sed claudit unitatem. Novit Dominus quia extrema verba cum lacrymis scribo. Revertere, revertere, dilecte mi; revertere, ut intueamur te. Revertere propter dolorem meum, revertere propter honorem tuum, revertere propter Andream et propter conventum nostrum, qui te exspectat sicut angelum Dei. Cum autem veneris, adduc dominum Remacensem tecum, ut festivum diem habeamus et abundantius gaudeamus in illo qui super omnia est Deus benedictus in saecula.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Epistola haec est Frederici imp. Coterelli esse videntur, cotta seu clamide militari induti. In epistola Frederici imp. coterelli iidem sunt qui Brabantiones. Brabantiones autem erant praedones. Vide Cangium in verbo Brabantiones. De hoc colloquio vide infra Hugonis a Campo-Florido epistolam ad Ludovicum regem. [EDIT.] Imitatus est locum cap. X Tobiae: Hei me, fili mi, ut quid te misimus peregrinari, lumen oculorum nostrorum, baculum senectutis nostrae. Eccli. XI, 29, ubi Vulg.: Ante mortem ne laudes hominem quemquam.; et juxta Graec. vers.: Ante mortem ne dicas beatum aliquem. Adelam, seu ut alii scribunt, Elisam, Huberti comitis filiam.

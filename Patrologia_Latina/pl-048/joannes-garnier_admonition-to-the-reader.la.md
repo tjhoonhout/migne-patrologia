@@ -1,17 +1,17 @@
 ---
-id: pl.048.5043
-sigla: pl.48.admonition-to-the-reader
+id: pl.048.5043.la
+work: pl.048.5043
 title: "Admonition to the reader"
-work: "Admonition to the reader"
 creator: "Joannes Garnier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5043.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Admonition to the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Joannes Garnier  
 **Series**: PL 48  
 **Columns**: 48  
-
 [48] {#pl.48.48}
 Admonitio ad lectorem
 AD LECTOREM ADMONITIO GARNERII.

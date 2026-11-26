@@ -1,17 +1,17 @@
 ---
-id: pl.126.186
-sigla: pl.126.on-the-miracles-of-st-germanus
+id: pl.126.186.la
+work: pl.126.186
 title: "On the Miracles of St. Germanus"
-work: "On the Miracles of St. Germanus"
 creator: "Aimoin of Saint-Germain"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/186.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # On the Miracles of St. Germanus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Aimoin of Saint-Germain  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 De miraculis S. Germani
 DE MIRACULIS SANCTI GERMANI LIBRI DUO, Auctore eodem AIMOINO monacho. (Apud Mabill. ibid.)
@@ -42,7 +41,7 @@ Quoniam non saturatur oculus visu, nec auris auditu, siquidem pertransibunt plur
 INCIPIT PROLOGUS AIMOINI MONACHI.
 
 
-[1027] {#pl.126.1027}
+[1027] {#pl.126.1027.2}
 Sicut laude dignos credimus eos, qui gesta vel miracula sanctorum, quae divina virtus per eos operari dignatur, ad aedificationem fidelium scribere satagunt: ita absque dubio scimus culpari illos, qui prae desidia ac torpore mentis ea litteris tradere ad profectum negligunt futurorum. Jam veluti a somno quotidie ad amorem Dei studiumque bene vivendi excitantur plurimi, legentes in libris facta sanctorum Patrum, eorumque ac si praesentia sacra cernentes miracula. Proinde unusquisque talenti donum habens timeat, ne forte audiat quod ille malus servus, qui acceptam pecuniam ac male humo defossam, ad Dominum sine usurae lucris reportare non formidavit. Hoc non solum sponte agendum, verum etiam et cum injungitur, summopere injungentis est imperio parendum. Plura quidem ac stupenda dignaque relatu omnipotens Deus per eumdem beatum Antistitem praeteritis nostrisque dignatus est patrare temporibus, quae ob inertiam silentio sunt pressa, atque per incuriam scriptorum omissa. Tunc vero ea quae noviter cunctarum rerum Conditori gratia ejusdem sanctissimi viri placuit operari, auxiliante Domino et ipsius sancti juvantibus meritis, jubente domno rege Ebroino antistiti ejusque monasterii rectori, licet incompto atque inerudito, veraci tamen ac fideli sermone laeti conamur perstringere, et ut veraciter sunt gesta, atque etiam in populo Nortmannorum jam vulgata tam praesentibus quam futuris legenda relinquere.
 
 ### INCIPIT LIBER PRIMUS.
@@ -312,5 +311,5 @@ CAPUT XV.
 Pervenimus ergo psallentes nimia lassitudine ac solis ardore fatigati hora quasi sexta ad monasterii januam. Annus autem circuli resurgentis Christi octingentesimus sexagesimus tertius; dies vero mensis quarto decimo Kalendas computabatur Augustas. Tunc hymno Te Deum laudamus incoepto, intravimus ecclesiam, deponentes idem sacro-sanctum corpus super ipsum in quo prius jacuerat sepulcrum. Deinde concinentes antiphonam: Laudem dicite Deo nostro omnes sancti ejus, et qui timetis eum pusilli et magni, quoniam regnabit Dominus Deus noster omnipotens, gaudeamus et exsultemus et demus gloriam ei, facta oratione ac pro omni qui convenerat coetu peracta missarum celebritate, intulimus illud in sancti Symphoriani cryptam, ubi primum migrans 17 quieverat, atque post ejusdem sancti martyris altare in praeparato sibi tumulo venerandum posuimus. Unde evolutis temporum spatiis, atque monasterio jam ex parte reaedificato, adveniens gloriosus semperque pius rex Carolus ejusque regni consors Richildis regina, simulque pater et pastor noster domnus Gauzlinus 18 abbas et Ingelvinus episcopus, aliique praesules sive regni sui principes, retulerunt eadem sanctissima membra cum laudibus et hymnis ad proprii locum sepulcri. Ubi auxiliante Deo et Domino nostro Jesu Christo, socia Spiritus sancti gratia, multi usque hodie venientes ejusdem sancti Pontificis meritis sanantur infirmi ad gloriam et laudem sanctae et individuae Trinitatis in saecula saeculorum, Amen.
 
 
-[126] {#pl.126.126}
+[126] {#pl.126.126.2}
 Erat is summus capellanus Caroli regis, ut notavit Sirmondus ad capitulare tertium Caroli Calvi in Verno palatio habitum praesidente Ebroino. Et is Caroli Calvi cancellarius fuit post Ludovicum abbatem, dein mortuo Carolo episcopus Parisiensis, de quo rursus infra. Caroli-venna, id est Caroli piscatura. Carolus Calvus in diplomate pro monasterio S. Dionysii apud Sirmondum in Notis ad Capitula: Et solitum censum de venna, quae est super fluvium Loch in pago Tellau, etc. Caroli-venna locus erat prope Rioilum, a Carolo Martello piscatura instructus, ut constat ex litteris Ludovici Augusti, quas postea huic loco illustrando referemus; nec longe aberat Cella S. Germani, ex sequenti capite 6. Hinc colligimus fuisse locum illum, cui hactenus nomen haesit vernacule Chalevanne ad Sequanam, paulum supra oppidum S. Germani in silva Ledia: a quo loco non longe distat vicus Rotoialus seu Rioilus, vulgo Rueil; et Cella sancti Germani, la Celle. In quodam chartulario nostro Germanensi exstat Arbitrium Roberti Abbatis S. Victoris datum anno 1253 in gratiam Germanensium contra Dionysianos, de molendino Caroli-vennae ante annos duos ab illis erecto, et in Dionysiano item chartulario diploma Philippi tertii Francorum regis, quo justitiam altam et bassam apud Caroli-vennam monachis Dionysianis cedit. Vides jam tum in more positum fuisse, ut rex Francorum bellum praeliumve suscepturus, S. Dionysio coram se suumque exercitum commendaret, quod posteri religiose observarunt. Lege caput 20 libri II de miraculis S. Dionysii infra ad annum 784. Cumbae villa, Combes la ville, vicus in pago Briegio, sexto milliari a Lutecia Parisiorum, olim de jure monasterii S. Germani in codice Irminonis abbatis. Lege tamen translationem Reliquiarum S. Dionysii in libro III de Miraculis S. Dionysii infra ad annum 784. Cella Equilina dicitur in codice Irminionis, quod non longe sit a silva Equilina. Haec est Cella, quam Wandremarus Abbas S. Germano dedisse memoratur, hactenus de ure Coenobii nostri vulgo la Celle. Crux ista inter Quinciacum et Villam-Novam S. Gregorii collocata dicitur. Theodasius, Thiais, vicus hactenus coenobio Pratensi subjectus, altero milliari supra urbem, haud procul a Sequana. Theodaxium vocatur in codice Irminonis. Biber amnis, vulgo la rivière de Bievre. Sequanae miscetur ad urbem. Pinciacum, Poissy, locus sexto milliari infra civitatem Parisiorum, S. Ludovici regis natalibus illustris, a quo non longe distat Prunidus, Prunay. Pinciacensis pagus longe extendebatur. Complectebatur siquidem villam Magedon, recentioribus Meudon, paulo infra eamdem civitatem, ex codice Irminonis; Surisnas, vulgo Suresnes, ex diplomate Caroli cognomento Simplicis, etc. Interpres Gallicus hunc locum interpretatur de vico Ruyau dioecesis Senonicae, cujus tamen vici ecclesia S. Juliano vota est. Neque explicandus videtur hic locus de Rioilo vico pagi Pinciacensis ad Sequanam, cujus vici fit mentio in diplomate Ludovici Augusti, infra: nam istius loci ecclesia S. Petro sacrata dicitur. Istius loci meminit Carolus Calvus in libello proclamationis adversus Wenilonem Senonum archiepiscopum. Deinde contra paganos, inquit, ad insulam loci qui Oscellus dicitur perrexi. Quidam imperitus in codicibus mss. hoc loco reposuit Hilduini, advertens nullum id nominis Ludovicum abbatem eo tempore Coenobio S. Germani praefuisse. At retinendum nomen Luduwici seu Ludovici abbatis monasterii Dionysiani, qui ab Nortmannis captus ac pretio dato liberatus est. Lege Vitam S. Faronis in saeculo II. Novigentum Artaldi appellant, vernacule Nogent l' Artaud, in pago Briegio ad Maternam seu Matronam fluvium; habetur in codice Irminonis, nuper praedio vulgo dicto Amblainvillers commutatum. Hinc monasterium dictum S. Germani de Prato, non tamen ante saeculum XI, is bene adverti, recentius de Pratis. Ergo id quod scribit auctor anonymus in libro Translationis superius edito, S. Germani corpus humatum fuisse primitus in porticu ecclesiae S. Vincentii, explicandum est de sacello S. Symphoriani, quod hactenus exstat in atrio ecclesiae. In codice Irminonis abbatis exstant litterae donationis paulo recentiori manu scriptae, quibus Brunardus quidam ingenuus tradit duos mansos propriae hereditatis suae beatissimo Praesuli Germano, sitos in villa ipsius sancti Pontificis nomine Celciaco in pago Stampinse, eo tenore, ut de reditu et censu quod exinde exierit, queat lumen haberi ante sanctum ejus sepulcrum. Actum Parisius anno regni X Karoli, Kal. Aprilis, Abbate Gozlino. Ex quibus apparet Gozlinum jam praefuisse monasterio anno 850. Hic subjiciendum est diploma Ludovici Augusti cognomento Pii, quo discimus situm Karoli-vennae, cujus meminit Aimoinus superius initio libri I de miraculis S. Germani, ex ipsa originali membrana descriptum in haec verba.

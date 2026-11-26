@@ -1,17 +1,17 @@
 ---
-id: pl.013.6470
-sigla: pl.13.that-one-must-die-for-the-son-of-god
+id: pl.013.6470.la
+work: pl.013.6470
 title: "That one must die for the Son of God"
-work: "That one must die for the Son of God"
 creator: "Lucifer of Cagliari"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6470.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # That one must die for the Son of God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Lucifer of Cagliari  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Moriendum esse pro Dei Filio
 S. P. N. LUCIFERI EPISCOPI CALARITANI, MORIENDUM ESSE PRO DEI FILIO, AD CONSTANTIUM IMPERATOREM, LIBER UNUS.

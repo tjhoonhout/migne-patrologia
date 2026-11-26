@@ -1,17 +1,17 @@
 ---
-id: pl.001.797
-sigla: pl.1.arguments-of-the-chapters
+id: pl.001.797.la
+work: pl.001.797
 title: "Arguments of the chapters"
-work: "Arguments of the chapters"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 1"
+authority-type: father
+edition: "PL 1"
 columns: "1"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/797.xml)"
 status: current
-anchors: "sigla.reference — {#pl.1.colN}"
+anchors: "migne-column — {#pl.1.colN}"
 ---
 
 # Arguments of the chapters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.1.colN}"
 **Author**: Uncertain author  
 **Series**: PL 1  
 **Columns**: 1  
-
 [1] {#pl.1.1}
 Argumenta capitum
 ARGUMENTA CAPITUM PROUT IN MSS. CONCIPIUNTUR, NAM COPIOSIORA ET ACCURATIORA NOS SINGULIS CAPITIBUS PRAEFIXIMUS.

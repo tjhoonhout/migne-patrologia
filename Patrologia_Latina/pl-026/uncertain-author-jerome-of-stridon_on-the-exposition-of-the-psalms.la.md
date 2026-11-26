@@ -1,17 +1,17 @@
 ---
-id: pl.026.2275
-sigla: pl.26.on-the-exposition-of-the-psalms
+id: pl.026.2275.la
+work: pl.026.2275
 title: "On the Exposition of the Psalms"
-work: "On the Exposition of the Psalms"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 26"
+authority-type: father
+edition: "PL 26"
 columns: "26"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2275.xml)"
 status: current
-anchors: "sigla.reference — {#pl.26.colN}"
+anchors: "migne-column — {#pl.26.colN}"
 ---
 
 # On the Exposition of the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.26.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 26  
 **Columns**: 26  
-
 [26] {#pl.26.26}
 De expositione Psalmorum
 LIBER DE EXPOSITIONE PSALMORUM.
@@ -200,5 +199,5 @@ Educ de custodia animam meam, ad confitendum nomini tuo. Id est, de isto corpore
 Me exspectant justi, donec retribuas mihi. Dominus dicit: Me exspectant apostoli, donec resurgam a mortuis.
 
 
-[26] {#pl.26.26}
+[26] {#pl.26.26.2}
 Ex Origene sumpta comparatio, quam ipse praef. Comment. In psalmos ab Hebraeo quodam traditam proponit, tametsi ad universam Scripturam aptet. Dicebat enim, inquit, ille similem esse universam Scripturam divinitus afflatam propter obscuritatem, quae in ea est, multis domiciliis uno aedificio conclusis; unicuique domicilio appositam clavim non ipsi convenientem, sicque dissipatas esse claves per domicilia, non respondentes singulas iis domiciliis, quibus appositae sunt, etc. Quae Judaei Commentatio etiam S. Hilario prologo in psalmos probatur. Verus Hieronymus Commentat. in Matthaeum cap. ultimo: In alio, inquit, Evangelista Joseph iste Βουλευτὴς appellatur, id est, consiliarius, et de ipso quidam putant primum Psalmum esse compositum, Beatus vir qui, etc. Item Commentarius in Psalm. sub nomine Athanasii in Bibliotheca Justiniana Venetiis, inque Ambrosiana Mediolani, prorsus diversus ab edito, cujus initium, ἡ μὲν προφητεία πληροῦται εἰς τὸν Ἰωσὴφ τὸν Ἀρημαθαῖον. Quod contrario sensu in sacro sit textu, εἰ δέ τις ἀγνοεῖ, ἀγνοεῖ ται, si quis ignorat, ignorabitur: putat Martianaeus, auctorem vel absque privativo a legisse, vel certe pro eodem atque γνοεῖ, accepisse. Potuit vero haec esse veteris Latinae interpretationis lectio. Locus in mss. exemplaribus depravatus a librariis propter ignorationem linguae Graecae. Nescio an primus auctor scripserat, nam καρπὸς est pars aliqua manus: Siquidem καρπὸς dicitur Graece ἀπὸ πάω. Ms. Corbeiensis, erasis aliquot verbis, ita legit: Caaph autem interpretatur pars aliqua manus: Siquidem καρπὸς dicitur Graece ΑΡΟΡΑ. Forte ἄρουρα, arvum, ager. Sed convenientius legeremus ἄρθρον, id est articulus, manus. [MART.]--Verus Hieronymus epist. in nostra recensione XXXV ad Marcellam n. 5: In hoc, inquit, loco non LXX Interpretes, sed Latini, de Graeci verbi ambiguitate decepti, καρποὺς, fructus, magis quam manus, interpretati sunt, cum καρποὶ manus quoque dicantur, quod in Hebraeo ponitur Chaphach. Vide et S. Hilarium tractatu in hunc psalm., num. 4 et 5. Hic dubitat Martianaeus an auctor scripserit: nam καρπὸς, est pars aliqua manus: siquidem καρπὸς, dicitur Graece ἀπὸ πάω. Corrupte Pammacharii, quae vox felicissimos potius, quam pugnatores notat, legi autumo. Malim rescribi Pancratiarii, quod nomen idem est atque illud potissimum Pancratiastae. Hebraeorum ista opinio est. [MART.]--Falsus Hieron. in quaestionibus Hebraicis in lib. Paralipomenon: Caleb duxit aliam uxorem nomine Ephrata, ex qua suscepit Hur, virum Mariae, sororis Moysi, patrem Huri, etc.

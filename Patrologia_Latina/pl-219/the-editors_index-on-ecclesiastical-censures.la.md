@@ -1,17 +1,17 @@
 ---
-id: pl.219.3997
-sigla: pl.219.index-on-ecclesiastical-censures
+id: pl.219.3997.la
+work: pl.219.3997
 title: "Index on ecclesiastical censures"
-work: "Index on ecclesiastical censures"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219–1363"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3997.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on ecclesiastical censures
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219–1363  
-
 [219] {#pl.219.219}
 Index de censuris ecclesiasticis
 CXXII. INDEX DE CENSURIS ECCLESIASTICIS, IN QUO LOGICE EX PATRIBUS DISSERITUR DE EXCOMMUNICATIONE ET EXCOMMUNICATIS, DE IRREGULARITATE, SUSPENSIONE, DEPOSITIONE ET INTERDICTO.

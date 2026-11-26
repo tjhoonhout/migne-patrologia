@@ -1,17 +1,17 @@
 ---
-id: pl.003.1816
-sigla: pl.3.prolegomena
+id: pl.003.1816.la
+work: pl.003.1816
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1816.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Uncertain author  
 **Series**: PL 3  
 **Columns**: 3  
-
 [3] {#pl.3.3}
 Prolegomena
 PROLEGOMENA DE AUCTORE ANONYMO LIBRI DE REBAPTISMATE.
@@ -63,5 +62,5 @@ Ex eodem auctore anonymo discimus, sua aetate miracula patrata fuisse, atque ab 
 Praeterea occurrunt in hoc opusculo quaedam sententiae non satis exactae: sic exempli gratia scribit § 4 et § 14. « Nondum erat Spiritus sanctus, quia Jesus non erat clarificatus 28 . » Et paulo post ait 29 quod « Spiritus sanctus voluntate Dei, non propria de coelo descenderit. Tandem quod baptismus Spiritus sancti sit major baptismo aquae 30 . Anonymi tractatus de Rebaptismate primam lucem aspexit anno 1648 inter opera Cyriani a Nicolao Rigaltio Lutetiae Parisiorum impressa, postea in omnibus subsequentibus operum Cyprianicorum editionibus recusus, atque bibliothecae veterum Patrum ab Andrea Gallandio adornatae, tom. III, a pag. 362-371, Venetiis, 1767, insertus, qui et eidem tractatui eruditas notas subjunxit. [LUMPER.]
 
 
-[3] {#pl.3.3}
+[3] {#pl.3.3.2}
 Prudent. Maran., in Vita Cypriani, § 35, pag. CXXVI, edit. Paris., et pag. 117, edit. Venet. Gennad., de Script. Eccles., cap. 27. Anonym., de Rebaptism., § 10. Id. § 1. Id. ibid. § 6. Id., ibid., § 1. Rigalt., ad Opp. Cyprian., pag. 133, edit. Paris., 1666. Fell., part. III, Opp. Cyprian., pag. 21. Cave, Hist. litterar., ad ann. 253 et 440. Tillemont, Mémoir., tom. IV, pag. 629, not. XL. Sur S. Cyprien. Galland. Bibl. Vet. Patrum. Tom. III, in Prolegom., cap. 7, pag. 24. Ceillier. Hist. Génér. Tom. III, chap. I, § III, art. IV, pag. 156. Anonym., §. 1 pag. 362, in Galland., apud Cyprian. edit. Venet. pag. 736 et 737, et edit. Oxon., pag. 20. Anonym., inter Cyprian. opp., pag. 22, edit. Brem., et Venet.; pag. 738 et 739, et apud Galland., §§ 4 et 5. Anonym., pag. 24, edit. Brem., et edit. Venet., pag. 740 et seqq. Id., in edit. Brem., pag. 23, 24; in Venet, pag. 741. Idem, § 9, pag. 366, apud Galland., in edit. Brem., 26, in Venet., pag. 742, 743, 744. Idem, pag. 26, edit. Brem. et Venet., pag. 746, 747, 748. Anonym., § 11 apud Galland., a pag. 367, edit. Brem. 28, et Venet., pag. 752. § 14, apud Galland., pap. 368, edit. Brem., pag. 28, et Venet., pag. 752. Locum integrum anonymi hujus auctoris, qui Comma octavum Joanneum conjunctum cum sexto in suo exemplari legisse videtur, excutit R. P. de Rubeis V. C. in dissertatione de tribus in coelo testibus, pag. 76. Quod quidem argumentum prae caeteris diligentissime pertractasse comperitur eruditissimus Bossuetus contra Simonium, Remar. sur le Critiq. de la Bibliothèque des Aut. Eccl., tom. II, pag. 575--628. Anonym., § 15, apud Galland., pag. 369; apud Cyprian., pag. 29, edit. Brem., et edit. Venet., pag. 753. Nihil interest utrum hic verbum audiens aut fidelis sit, qui confitetur Domino, dummodo ipsum Christum, quem confiteri oportet, confiteatur. Quia Dominus pari vice confitendo et ipse confessorem suum apud Patrem honore eum martyrii, ut pollicitus est, exornet. Quod utique non debet latius accipi, quasi possit usquequaque porrigi; quia potest Christi nomen etiam haereticus aliquis, qui tamen ipsum Christum negat, confiteri, quia in alium Christum credit. Apud Cypr., p. 77, edit. Brem., et edit. Ven., pag. 749. Apud Galland., § 11, pag. 367, tom. III. Qua ratione etiam ille haereticus, qui confitendo Christi nomen trucidatur, nihil postea potest corrigere, si quid de Deo aut de Christo male senserit, cum in alium Deum aut in alium Christum credendo semetipsum fefellit, confessor non Christi, sed solitario Christi nomine; quando et Apostolus consequenter dicat: Etsi corpus meum tradidero ita ut exurar igni, dilectionem autem non habeam, nihil proficio. Quia hoc facto nihil proficit, qui non habet dilectionem ejus Dei et Christi. Ibid., p. 28, edit. Brem., Venet., pag. 751; et apud Galland., § 13, p. 368. Quod sciret homines non solum aqua, verum etiam sanguine suo proprio habere baptizari. Ita ut solo hoc baptismate baptizati, fidem integram et dilectionem sinceram lavacri possint adipisci, et utroque modo baptizari. Ibid., pag. 28, edit. Brem., et Venet., pag. 752 apud Galland., § 14, pag. 368. Anonym., apud Galland., § 17, pag. 369 et 370; apud Cypr., edit. Brem., p. 30; et edit. Venet., p. 755. Id., ap. Galland. § 16, p. 369, apud Cypr., edit. Brem., p. cit., et Venet., p. 755. Id., ap. Galland., § 12, pag. 367; apud Cypr., edit. Brem., pag. 28, et Venet., p. 750. In quo nomine virtutes omnes solent fieri, et nonnunquam aliquae etiam ab hominibus extraneis. Apud Galland., § 7, p. 365; et apud Cypr., edit Venet., pag. 744, Brem., pag. 25. Exciderit fortasse librario vox datus; quae necessario addenda videtur ex Vulgato interprete. Die Pentecostes supervenit Spiritus sanctus, voluntate quidem Dei, non sua sponte coelo lapsus. Id., ap. Galland., § 6, p. 364, edit. Brem. Cypr., p. 24, et Venet., p. 742. Quoniam multum interest utrum in totum quis non sit baptizatus in nomine Domini nostri Jesu Christi, an vero in aliquo claudicet, cum baptizatur baptismate aquae, quod minus est, dummodo postea constet in veritate sincera fides in baptismate Spiritus, quod non dubie majus est. Id apud Galland., § 6, p. 365, apud Cypr., edit. Brem., p. 24, et Venet., p. 744.

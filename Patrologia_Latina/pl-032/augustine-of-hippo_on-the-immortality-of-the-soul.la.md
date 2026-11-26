@@ -1,17 +1,17 @@
 ---
-id: pl.032.2778
-sigla: pl.32.on-the-immortality-of-the-soul
+id: pl.032.2778.la
+work: pl.032.2778
 title: "On the Immortality of the Soul"
-work: "On the Immortality of the Soul"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32–1019"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2778.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # On the Immortality of the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 32  
 **Columns**: 32–1019  
-
 [32] {#pl.32.32}
 De immortalitate animae
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE IMMORTALITATE ANIMAE Liber unus.

@@ -1,17 +1,17 @@
 ---
-id: pl.132.6274
-sigla: pl.132.on-the-council-at-trosly
+id: pl.132.6274.la
+work: pl.132.6274
 title: "On the Council at Trosly"
-work: "On the Council at Trosly"
 creator: "Philippe Labbe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6274.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # On the Council at Trosly
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Philippe Labbe  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 De concilio apud Trosleium
 CONCILIUM APUD TROSLEIUM ANNI 921 In quo Erlebaldus ab Hervaeo comes excommunicatus, post mortem est absolutus. (Apud Labb., Concil. tom. IX, col. 579.)

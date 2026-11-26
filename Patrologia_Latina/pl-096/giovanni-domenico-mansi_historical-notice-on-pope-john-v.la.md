@@ -1,17 +1,17 @@
 ---
-id: pl.096.6665
-sigla: pl.96.historical-notice-on-pope-john-v
+id: pl.096.6665.la
+work: pl.096.6665
 title: "Historical notice on Pope John V"
-work: "Historical notice on Pope John V"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6665.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Historical notice on Pope John V
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Notitia historica
 NOTITIA HISTORICA IN JOANNEM PAPAM V.(Ex Mansi, ampl. Conc. Collect.)

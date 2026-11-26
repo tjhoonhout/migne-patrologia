@@ -1,17 +1,17 @@
 ---
-id: pl.089.331
-sigla: pl.89.life-of-ss-paldon-taso-and-tato
+id: pl.089.331.la
+work: pl.089.331
 title: "Life of SS. Paldon, Taso, and Tato"
-work: "Life of SS. Paldon, Taso, and Tato"
 creator: "Ambrose Autpert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/331.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Life of SS. Paldon, Taso, and Tato
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Ambrose Autpert  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Vita SS. Paldonis, Tasonis et Tatonis
 S. AMBROSII AUTPERTI BENEVENTANI ABBATIS VITA SS. PALDONIS, TASONIS ET TATONIS.(Ex tomo VI Italiae sacrae Ferdinandi Ughelli, apud Mabill. Act. SS. B. saec. III.)
@@ -123,5 +122,5 @@ INCIPIT VITA.
 19. Sed quia inducias ad corrigendum hujus temporis a pio Redemptore accepimus, agamus ut in melius proficiamus. Non enim sufficit patrias, divitias parentesque reliquisse, nisi nosmetipsos mortificemus. Diem ergo mortis quotidie attendamus, et in aeternum non peccabimus; passiones Domini inspiciamus, et de praesentibus injuriis non dolebimus: sicque hujus exsilii iter pergamus, ut egredientes de corpore, angelum lucis inveniamus, per quem defensi ab accusatore, illuc perveniamus ubi Deum cuncti cum angelis sine fine laudemus, ubi jam nullus erit metus mortis, nullus moeror, nullus dolor, nulla amaritudo, nulla tenebrarum caligo; sed dies aeterna, dies beata: in qua qui inventi fuerint, luce solis non egebunt, qui ab ipso Agno illuminati, sicut sol in regno Patris fulgebunt, ubi semper beati, semper gaudentes, semper laetantes, semperque erunt cum Christo sine fine regnantes; ubi charitas in singulis regnabit, et Deus omnium in omnibus erit, qui in Trinitate perfecta vivit et regnat per omnia saecula saeculorum. Amen.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Provincia Latii juxta lacum Fucinum, dicta Valeria, in qua S. Aequitius abbas floruit. Paulus Diaconus de gest. Longob. cap. 20: Provincia Valeria, cui est Nursia adnexa, inter Umbriam et Campaniam Picenumque consistit, quae ab Oriente Samnitum regionem attingit . . . Marsorum quoque regionem ideo intra Valeriam provinciam aestimo computari, quia in catalogo provinciarum Italiae minime ab antiquis descripta est. Si quis autem hanc per se provinciam esse vera ratione comprobaverit, hujus rationabilis sententia modis omnibus erit retinenda. De Thoma Farfensis monasterii instauratore actum ad ann. 715, ubi haec sanctorum peregrinatio fuse describitur. Multi venditant id genus privilegia, quibus corrigendis insignis hic locus. Lege Angelum de Nuce in cap. 17 Vitae S. P. Benedicti. En Regula S. Benedicti dicitur Regula Patrum: quod etiam nomen ei tribuit Ordo Romanus, ubi de ordinatione abbatis. Lege Praefationem huic tomo praefixam. Si quidem annis septemdecim Paldo rexit monasterium, obiitque anno 720, ab anno 703 regimen iniisse dicendus est. Quanquam hic locus recte sic conciliari potest, ut si ab inchoato monasterio calculum ducas, annum 703; si a perfecto, annum 707 praelaturae Paldonis initium definias. Et tamen index abbatum ab Ughello editus Tatonem praefert Tasoni. Verum Taso, qui tertio loco supra nominatus est, fuit quidem natu minor, sed alterum in regimine antevertit. Id est unus tumulus, nam saepe Memoria ad sanctorum tumulum designandum usurpatur. En locus manifestus de Purgatorio, de quo Gregorius Magnus lib. IV Dial., cap. 39, et alii. Tatoni successit Ato, quem una cum Optato abbate Casinate Stephanus papa II ad leniendum Aistulfum direxisse memoratur. Lege Anastasium Bibliothecarium. Pia sane impudentia. Paulo enim minus posteros interest majorum agnoscere vitia quam virtutes: et criminum alienorum pudor, sequacibus cautio est et inchoata correctio. Eodem animo impulsus erat chronographus. Trudonianus, qui idcirco in historia monasterii sui majorum virtutes expressit simul et vitia, ut dum probitas seu improbitas singulorum legeretur, probi priorum exemplo accensi in melius et melius semper proficiant; improbi imaginata vita sua confusi, a malis operibus suis saltem resipiscant.

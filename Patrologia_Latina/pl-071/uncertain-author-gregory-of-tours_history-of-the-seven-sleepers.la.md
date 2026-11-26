@@ -1,17 +1,17 @@
 ---
-id: pl.071.2255
-sigla: pl.71.history-of-the-seven-sleepers
+id: pl.071.2255.la
+work: pl.071.2255
 title: "History of the Seven Sleepers"
-work: "History of the Seven Sleepers"
 creator: "Uncertain author (Gregory of Tours?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2255.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # History of the Seven Sleepers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Uncertain author (Gregory of Tours?)  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Historia septem dormientium
 HISTORIA SEPTEM DORMIENTIUM.
@@ -64,5 +63,5 @@ VI. Beatus autem Martinus post obitum suum usque ad diem migrationis eorum saepi
 Explicit vita et mors Septem Dormientium.
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Haec epistola deest in Cod. Clarom. Laudatur in Patriarchio Bituricensi. Cod. Vict., exhortationum. Clar. addit consanguineorum beati Martini. Clar., Hungrorum, sed infra eos, ut caeteri, appellat Hunnos. Idem Cod., Aumarus, et sic infra. Victorin., ut plurimum, Ainarus. Albericus, qui saeculo XIII Chronicam scripsit, ex hac Septem Dormientium Vita, quam Gregorio nostro attribuit, descripsit sancti Martini genealogiam. Loco eorum quae hic ansulis includuntur, cod. Vict. cum Editis habet: « Diocletianus autem non multum post, privatam eligens vitam, apud Mediolanum diem clausit extremum. Maximianus vero cum dispositis insidiis, genero suo Constantino tunc regnum tenenti mortem moliretur, deprehenso dolo illius, apud Massiliam captus, nec post multum in carcere a daemonibus strangulatus, impiam vitam digna morte finivit. » Editi, cum Vict., brevi tempore Auxentio mediante successerat. Editi cum Vict., vocatus. Natus est autem Constantini undecimo anno. Florus, etc. Quae de sancto Paulo hic habet Codex Clarom. caeteri referunt in num. sequenti. Idem habet de ejus martyrio sanctus Athanasius. Ipsius vero festum celebratur die 7 Junii. Id est, Martino. Sic quippe eum tunc appellatum volunt. Sic Clar. At alii, fecit: juvenem etiam secum habuit post mortem Constantii, sed vir sanctus, etc. Quae habet Cod. Clarom. inter ansulas inclusa proferimus, quae vero editi cum Cod. Vict. habent, hic in notis apponere visum est. « Quia specialiter effectum est, ut vexillum sanctae crucis occiduas orbis portaret in partes, et militiae sacramenta evangelicis mutaret edictis. Qui, ut diximus, a beato Paulo Constantinopolitano episcopo tempore Constantii, Deo educante, primo catechumenus factus, et post non multum baptizatus est. Qui beatus episcopus a Constantino imperatore apud civitatem quamdam Cappadociae, Cuthusam nomine, ob catholicam fidem pulsus exsilio, Arianorum insidiis crudeliter strangulatus ad coelestia regna migravit. Beatus autem Martinus post sacri baptismatis mysterium magnis in mundo claruit miraculis, et doctrinis catholicis longe lateque resplenduit in orbe. Hic vir primo florem adolescentiae suae Mediolana transegit in urbe, sed exinde Arianorum saevitia principum expulsus, Gallicanas secessit in partes, venerabilique Pictavensi antistiti Hilario est conjunctus, hujus se disciplinis sanctus Martinus post relictum militiae cingulum sociavit. Inde quoque sanctus vir divino admonitus oraculo parentes suos, errore relicto, ad sanctae fidei professionem convertit; et matrem quae illum mundo genuit, ipse in Christo generavit, et exemplo avorum suorum Martini et Amnari, qui Christianissimi erant, et civitatibus, etc. » Clar., donariis honorabant. Editi cum Vict.: Et multi alii justi, et maxime eorum consobrinus beatus Martinus. Caeterum audientes famam sanctitatis, etc. Hoc ipsum esse aiunt quod hodieque prope Majoris monasterii basilicam visitur, in rupe imminenti cavatum, ubi eorum sepulcra, seu potius sepulcrorum repraesentatio in lapide excisa habetur. Sic Clar., quo solvitur Marollii scrupulus, qui in editis legebat: Vixerunt autem post obitum beati Martini viginti quinque annis, tempore beati Martini sexdecim annis, tempore autem Galberti post beatum Martinum primi abbatis tricenis annis, tempore vero Aichardi secundi abbatis duobus annis. Tempore siquidem Aichardi, etc. Sic Clar.; alii vero, posuit eos mediante januarum repagulo. Patebant, etc. Sic Clar.; alii, archiepiscopum. Quo nomine Gregorii aevo Metropolitani in Occidente non donabantur. Nec eo alias usquam usus est Gregorius. Sic Clar.; alii autem, sepultique sunt. Ex his collige non semper depositionis diei nomine intelligi eum qui fuit obitus. Sacra eorum corpora in capsis servantur retro majus altare principalis basilicae Majoris monasterii. Porro praeter hos Septem Dormientes, sunt alii item celebres apud Ephesum, de quibus agit Gregorius cap. 95 libri I de Gloria martyr. Septem item in Germania Dormientes laudat Paulus Diac. in lib. I de Gestis Langob. cap. 4, qui ab istis post Baronium Marollio alii esse non videntur.

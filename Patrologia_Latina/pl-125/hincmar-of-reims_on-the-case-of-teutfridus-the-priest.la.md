@@ -1,17 +1,17 @@
 ---
-id: pl.125.5788
-sigla: pl.125.on-the-case-of-teutfridus-the-priest
+id: pl.125.5788.la
+work: pl.125.5788
 title: "On the Case of Teutfridus the Priest"
-work: "On the Case of Teutfridus the Priest"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1114D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5788.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # On the Case of Teutfridus the Priest
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1114D  
-
 [125] {#pl.125.125}
 De causa Teutfridi presbyteri
 XVI. DE CAUSA TEUTFRIDI PRESBYTERI, Qualiter sit agitanda vel diffinienda. (Apud eumdem, ex editione Moguntina Joannis Busaei.)

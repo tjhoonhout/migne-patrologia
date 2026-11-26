@@ -1,17 +1,17 @@
 ---
-id: pl.190.5535
-sigla: pl.190.book-of-melodies
+id: pl.190.5535.la
+work: pl.190.5535
 title: "Book of Melodies"
-work: "Book of Melodies"
 creator: "Herbertus de Boseham"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1404B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5535.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Book of Melodies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Herbertus de Boseham  
 **Series**: PL 190  
 **Columns**: 190–1404B  
-
 [190] {#pl.190.190}
 Liber melorum
 HERBERTI DE BOSEHAM LIBER MELORUM.

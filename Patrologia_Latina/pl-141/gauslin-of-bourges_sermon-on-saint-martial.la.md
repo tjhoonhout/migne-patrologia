@@ -1,17 +1,17 @@
 ---
-id: pl.141.5080
-sigla: pl.141.sermon-on-saint-martial
+id: pl.141.5080.la
+work: pl.141.5080
 title: "Sermon on Saint Martial"
-work: "Sermon on Saint Martial"
 creator: "Gauslin of Bourges"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5080.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Sermon on Saint Martial
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Gauslin of Bourges  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Sermo de S. Martiali
 GAUSLINI SERMO DE S. MARTIALI

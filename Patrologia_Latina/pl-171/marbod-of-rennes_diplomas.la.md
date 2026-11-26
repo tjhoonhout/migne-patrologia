@@ -1,17 +1,17 @@
 ---
-id: pl.171.6717
-sigla: pl.171.diplomas
+id: pl.171.6717.la
+work: pl.171.6717
 title: "Diplomas"
-work: "Diplomas"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1782C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6717.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171–1782C  
-
 [171] {#pl.171.171}
 Diplomata
 DIPLOMATA A MARBODO CONCESSA.

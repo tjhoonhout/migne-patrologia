@@ -1,25 +1,24 @@
 ---
-id: pl.012.919
-sigla: pl.12.readings-concordant-with-the-greek-text
+id: pl.012.919.la
+work: pl.012.919
 title: "Readings Concordant with the Greek Text"
-work: "Readings Concordant with the Greek Text"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
-columns: "12–0896C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 12"
+columns: "12–896C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/919.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Readings Concordant with the Greek Text
 
 **Author**: Uncertain author  
 **Series**: PL 12  
-**Columns**: 12–0896C  
-
+**Columns**: 12–896C  
 [12] {#pl.12.12}
 Concordantes lectiones cum textu Graeco
 CONCORDANTES LECTIONES EVANGELIARII QUADRUPLICIS CUM TEXTU GRAECO, IN LOCIS ABEUNTIBUS AB EDITIONE VULGATA.
@@ -28,7 +27,7 @@ CONCORDANTES LECTIONES EVANGELIARII QUADRUPLICIS CUM TEXTU GRAECO, IN LOCIS ABEU
 S. MATTHAEUS.
 
 
-[0875B] {#pl.12.0875b}
+[875B] {#pl.12.875b}
 CAP. I.
 3. Esron. Graece: Ἐσρώμ. Et ita Veron. et Corbeien.
 CAP. II.
@@ -40,7 +39,7 @@ CAP. II.
 11. Et intrantes domum. Graece: καὶ ἐλθόντες εἰς τὴν οἰκίαν, et venientes in domum. Verc. quoque, Veron. et Brix. legunt, in domum.
 
 
-[0875C] {#pl.12.0875c}
+[875C] {#pl.12.875c}
 14. Qui consurgens. Graece: ὁ δὲ ἐγερθεὶς. Et sic iterum versu 21. Brix., ille autem surgens. Verc. et Veron., surgens autem; et ita San-Ger.
 CAP. III.
 7. A ventura ira. In Graeco hic est:ἀπὸ τῆς μελλούσης ὀργῆς, a futura ira. Et ita in Corb., Veron.
@@ -52,7 +51,7 @@ CAP. IV.
 14. Prophetam. In Graeco additur λέγοντος, dicentem. Et ita in Brix.
 
 
-[0875D] {#pl.12.0875d}
+[875D] {#pl.12.875d}
 22. Et patre. In Graeco additur αὐτῶν, suo. Et ita in San-Ger. et in Veron.
 24. Opinio ejus. Graece: ἀκοὴ αὐτοῦ. San-Ger. habet, fama.
 CAP. V.
@@ -64,7 +63,7 @@ CAP. V.
 44. Benefacite his, qui oderunt vos. His verbis Graeci codices praeponunt ista: εὐλογεῖτε τοὺς καταρωμένους ὑμᾶς. Brix. quoque, Benedicite maledicentibus vos.
 
 
-[0876B] {#pl.12.0876b}
+[876B] {#pl.12.876b}
 Ibid. Pro persequentibus, et calumniantibus vos. Graece: ὑπὲρ τῶν ἐπηρεαζόντων ὑμᾶς, καὶ διωκόντων. Brix. habet, pro calumniantibus vobis, et persequentibus vos. Verc. quoque et Veron., pro calumniantibus, et persequentibus vos.
 46. Quam mercedem habebitis? Graece: ἔχετε, habetis. Et ita Corb.
 48. Coelestis. Graece: ὁ ἐν τοῖς οὐρανοῖς, qui in coelis est. Et ita Veron. et San-Ger.
@@ -73,7 +72,7 @@ CAP. VI.
 4. Reddet tibi (Nam beati misericordes, quoniam ipsi misericordiam consequentur ). Graeci codices, tum in hoc versu, tum in versu 6 et 18, addunt, ἐν τῶ φανερῶ, in manifesto: et ita Brix. Verc. quoque et San-Ger. habent, in palam. Veron. in pala.
 
 
-[0876C] {#pl.12.0876c}
+[876C] {#pl.12.876c}
 10. Adveniat. Graece: ἐλθέτω, veniat. Et ita Corb.
 13. Amen. Hic Graeci codices addunt: ὅτι σου ἐστὶν ἡ βασιλεία, καὶ ἡ δύναμις, καὶ ἡ δόξα εἰς τοὺς αἰῶνας, quia tuum est regnum, et tua est potestas, et gloria in saecula. Brix. habet, quoniam tuum est regnum, et virtus, et gloria in saecula.
 CAP. VII.
@@ -82,7 +81,7 @@ CAP. VII.
 29. Eorum et Pharisaei. Desunt haec verba in Graecis codicibus. In Brix. quoque deest, et Pharisaei. Pharisaei, ut ego opinor, ne praeter Scribas, populum ex officio docuisse existimentur, fuerunt in nonnullis Codd. omissi.
 
 
-[0876D] {#pl.12.0876d}
+[876D] {#pl.12.876d}
 CAP. VIII.
 7. Ego veniam, et curabo eum. Graece:Ἐγὼ ἐλθῶν θεραπεύσω ἀυτὸν. Et ita Verc., Brix. et San-Ger.
 13. In illa hora. Mss. Graeci decem et amplius hic addunt ista: Καὶ ὑποστρέψας ὁ ἑκατόνταρχος εἰς τὴν οἶκον αὑτοῦ, ἐν αὐτῆ τῆ ὥρα εὗρε τὸν παῖδα αὑτοῦ ὑγιαίνοντα; et ita San-Ger. ex illa hora.
@@ -95,7 +94,7 @@ CAP. X.
 3. Et Thaddaeus. In Graeco hic legitur,καὶ Λεββαίος ὁ ἐπικληθεὶς Θαδδαῖος, et Lebbaeus, qui cognominatus est Thaddaeus. Brix. habet, et Lebbeus, qui nominatur Taddaeus.
 
 
-[0877A] {#pl.12.0877a}
+[877A] {#pl.12.877a}
 5. In civitates. Graece: εἰς πόλιν, in civitatem. Et ita Corb.
 8. Mortuos suscitate. Graeci quidam codices mss. et Brix. haec verba non habent. Quidam etiam ista omittunt, daemones ejicite; qui vero utrumque habent, istud leprosos mundate huic dicto praeponunt mortuos suscitate.
 CAP. XI.
@@ -104,7 +103,7 @@ CAP. XI.
 26. Fuit placitum. Graece: ἐγένετο εὐδοκία, fuit beneplacitum. Et ita San-Ger. et Veron.
 
 
-[0877B] {#pl.12.0877b}
+[877B] {#pl.12.877b}
 CAP. XII. 1.
 1. Sabbato. Graece: τοῖς σάββασι, sabbatis. Et ita Verc., Corb., San-Ger., Veron. et Brix.
 22. Mutus. Graece: κωφὸς, surdus. Veron. habet, mutus et surdus. Corb., surdus et mutus.
@@ -117,7 +116,7 @@ CAP. XIII.
 38. Filii nequam. Graece: οἱ υἱοὶ τοῦ πονηροῦ. Veron. legit filii iniqui; Brix., filii maligni, hoc est, diaboli. Propterea in Latina editione, nequam, est in secundo casu.
 
 
-[0877C] {#pl.12.0877c}
+[877C] {#pl.12.877c}
 51. Etiam. In Graeco: ναὶ, Κύριε, etiam, Domine. Verc., Veron., Brix., San-Ger. habent, utique, Domine.
 CAP. XIV.
 30. Mergi. Graece: καταποντίζεσθαι, demergi, submergi. Corb. habet, Demergere.
@@ -131,7 +130,7 @@ CAP. XVI.
 3. Faciem. In Graeco praemittitur, Ὑποκριταὶ. Et ita in Corb. et Brix. quod editio Latina non habet.
 
 
-[0877D] {#pl.12.0877d}
+[877D] {#pl.12.877d}
 5. Trans fretam. Corb., trans erat. Graece: εἰς τὸ πέραν. Sic libri Graeci semper. Nam quater apud Matthaeum illud trans fretum, scripserunt εἰς τὸ πέραν; et apud Marcum quater similiter, cap. V, vers. 1, 21, VI, 45 et VIII, 13.
 13. Quem dicunt. Graece: τίνα με λέγουσιν, quem me dicunt. Et ita Verc., Veron., Corb., Brix. et San-Germ.
 22. Absit. Graece: ἵλεώς σοι. Brix. habet, propitius esto tibi. Verc., propitius tibi. Veron., absit a te, propitius esto. Syrus Interpres., Parce tibi:
@@ -140,7 +139,7 @@ CAP. XVII.
 20. Per orationem et jejunium. Graece: ἐν προσευχῆ καὶ νηστεία, in oratione et jejunio. Et ita Brix. ex Marc. IX, 28.
 
 
-[0878A] {#pl.12.0878a}
+[878A] {#pl.12.878a}
 21. Conversantibus. Graece: ἀναστρεφομένοις. Corb. habet redeuntibus.
 CAP. XVIII.
 35. De cordibus vestris. Hic addunt Graeci codices, τὰ παραπτώματα αὐτῶν, cum Brix. peccata eorum.
@@ -153,7 +152,7 @@ CAP. XIX.
 CAP. XX.
 
 
-[0878B] {#pl.12.0878b}
+[878B] {#pl.12.878b}
 1. Simile est. Graece γὰρ additur, simile est enim. Et ita habent Verc. et Brix.
 7. Ite et vos in vineam meam. Addunt hic libri Graeci:καὶ ὅ ἐὰν ἦ δίκαιον, λήψεστε, et quod fuerit justum accipietis. Brix. et quod justum est accipietis. In solo ms. Cantabrig. ea non leguntur.
 15. Annon licet mihi quod volo facere? Addunt libri Graeci, ἐν τοὶς ἐμοῖς, de meo, in rebus meis. Et ita videtur legisse Vercell.
@@ -162,7 +161,7 @@ CAP. XX.
 CAP. XXI.
 
 
-[0878C] {#pl.12.0878c}
+[878C] {#pl.12.878c}
 11. Populi autem. Graece: οἱ δὲ ὄχλοι ἔλεγον, turbae autem dicebant. Et ita Brix. et Corb. In ms. Cantabrig. legitur, οἱ δὲ πολλοὶ εἶπον, multi vero dixerunt.
 17. Ibique mansit. Graece: καὶ κυλίσθη ἐκεῖ. Brix. habet, et requievit illic.
 21. Tolle. Graece: ἄρθητι, tollere. Et ita Veron.
@@ -175,7 +174,7 @@ CAP. XXII.
 10. Discumbentium. Graece ἀνακειμένων. Corb. legit, recumbentium.
 
 
-[0878D] {#pl.12.0878d}
+[878D] {#pl.12.878d}
 30. Erunt. Graece: εἰσὶν, sunt. Et ita Corb., Veron. et Brix.
 CAP. XXIII.
 5. Fimbrias. In Graeco additur,τῶν ἱματίων αὐτῶν, vestimentorum suorum. Et ita in Brix.
@@ -185,7 +184,7 @@ CAP. XXIII.
 37. Et noluisti. Graece: καὶ οὐκ ἢθελήσατε, et noluistis. Et ita Veron.
 
 
-[0879A] {#pl.12.0879a}
+[879A] {#pl.12.879a}
 CAP. XXIV.
 6. Haec fieri. Graece: πάντα γενέσθαι, omnia fieri. Et ita Brix.
 18. Tunicam suam. Graece: τὰ ἱμάτια αὐτοῦ, vestimenta sua. Et ita Brix.
@@ -199,7 +198,7 @@ CAP. XXV.
 CAP. XXVI.
 
 
-[0879B] {#pl.12.0879b}
+[879B] {#pl.12.879b}
 2. Tradetur. Graece: παραδίδοται, traditur. Et ita Veron.
 28. Effundetur. Graece: ἐκχυνόμενον, qui effunditur. Et ita Verc.
 59. Morti traderent. Graece: θανατώσωσι, Verc. interficerent.
@@ -214,7 +213,7 @@ CAP. XXVIII.
 7. Ecce praedixi vobis. Graece: ἰδοὺ εἶπον ὑμῖν, ecce dixi vobis. Et ita Verc., Corb. et Veron.
 
 
-[0879C] {#pl.12.0879c}
+[879C] {#pl.12.879c}
 8. Discipulis ejus. Hic libri Graeci addunt: ὡς δέ ἐπορεύοντο ἀπαγγεῖλαι τοῖς μαθηταῖς αὐτοῦ. Brix. ut autem abierunt nuntiare discipulis ejus.
 20. Usque ad consummationem saeculi. In Graeco additur ἀμήν. Et ita in Verc., Veron. et Brix.
 
@@ -227,7 +226,7 @@ CAP. I.
 43. In crastinum voluit exire. Graece: τῆ ἐπαύριον, ut versu 29 et 35, ubi Latine legitur altera die. Et ita Verc.
 
 
-[0879D] {#pl.12.0879d}
+[879D] {#pl.12.879d}
 CAP. II.
 4. Et dicit ei JESUS. Graece, λέγει αὐτῆ, absque conjunctione καὶ, quae deest etiam in Verc., sed in Alexandrino legitur.
 CAP. III.
@@ -239,7 +238,7 @@ CAP. IV.
 3. Reliquit Judaeam, Cantabrigiensis codex habet, Ἰουδαίαν γῆν, Judaeam terram: et ita Veron., Gat. et Mm.; Verc. quoque, terram Judaeam.
 
 
-[0880A] {#pl.12.0880a}
+[880A] {#pl.12.880a}
 28. Et dicit illis hominibus. Graece: καὶ λέγει τοῖς ἀνθρώποις, sine pronomine, illis. Et ita Verc., Veron. et Corb. Alius codex Graecus habet, πολίταις, civibus.
 31. Interea rogabant eum discipuli. Graece: ἐν δὲ τῶ μεταξὺ ἢρώτων αὐτὸν οἱ μαθηταί. Vox ἐρωτᾶν. non rogare, sed interrogare sonat, ut habet Verc. Attamen in libris Graecis Novi ac Veteris Testamenti, praesertim vero apud Evangelistas, vox illa occurrit, ubicumque fere in Latino rogare est.
 40. Rogaverunt eum. Graece: ἢρώτων αὐτὸν. Et ita Verc. et Veron.
@@ -248,7 +247,7 @@ CAP. IV.
 46. Et erat quidam regulus. Graece: καὶ ἦν τις βασιλικὸς. Verc. legit Basiliscus; quia forte. Latinus interpres legit inconsiderate βασιλίσκος, pro eo quod scriptum erat Graece, βασιλικός..
 
 
-[0880B] {#pl.12.0880b}
+[880B] {#pl.12.880b}
 47. Incipiebat enim mori. Graece: ἤμελλε γὰρ ἀποθνήσκειν. Verc., erat enim moriturus.
 49. Filius meus. Graece: τὸ παιδίον μου, puer meus. Veron. et Corb. habent tantum puer. In Alexandrino est, τὸν υἱόν μου.
 51. Quia filius ejus viveret. Graece: ὅτι ὁ παῖς σου ζῆ. Verc. et Veron. habent, quoniam filius tuus vivit. Cantabrigiensis, ὁ υἱός.
@@ -257,7 +256,7 @@ CAP. V.
 2. Bethsaïda. Graece: Βεθεσδά. Atque ita Brix. et Syrus interpres ex Graeco. In versione Coptica retenta vox est, Βεθσαϊδά.
 
 
-[0880C] {#pl.12.0880c}
+[880C] {#pl.12.880c}
 3. Aridorum. Cantabrigiensis codex addit, παραλυτικῶν. Et ita Verc. et Veron.
 4. Angelus autem Domini. Graece: ἄγγελος γὰρ, omisso nomine Domini, et γὰρ posito, pro δέ. Et ita Veron., Corb. et Gat., qui tamen pro autem, habet enim. In Graeco Bezae codice, quem dicunt esse vetustissimum, quartus hic versus plane omittitur. In Alexandrino legitur vox Κυρίου.
 4. Descendebat in piscinam. Graece: κατέβαινεν ἐν τῆ κολυμβήθρα. Verc., descendebat in natatoria. Et ita Veronensis. In Alexandrino codice, ἐλούετο, lavabatur.
@@ -266,7 +265,7 @@ CAP. V.
 27. Et potestatem dedit et judicium facere. Graece: καὶ κρίσιν ποιεῖν, et judicium facere. Brix. habet, et judicium faciendi.
 
 
-[0880D] {#pl.12.0880d}
+[880D] {#pl.12.880d}
 28. Audient vocem Filii Dei. Graece: ἀκούσονται τῆς φωνῆς αὐτοῦ, audient vocem ejus. Et ita Verc., Gat., mss., Veron. et Brix. Codices Graeci tres, vel plures, versu 25 tantum legunt, ἀκούσονται τῆς φωνῆς τοῦ Θεοῦ, non, ut alii habent, τοῦ Υἱοῦ τοῦ Θεοῦ.
 30. Sed voluntatem ejus, qui misit me. Graecus addit, πατρός. Et ita Veron. ac Brix.
 46. Crederetis forsitan et mihi. Graece: ἐπιστεύετε ἂν ἐμοὶ. Verc., crederetis et mihi.
@@ -276,7 +275,7 @@ CAP. VI.
 11. Distribuit discumbentibus. Graece: δέδωκε τοῖς μαθηταῖς, οἱ δὲ μαθηταὶ τοῖς ἀνακειμένοις. Veron. habet, et dedit discipulis suis, discipuli autem discumbentibus.
 
 
-[0881A] {#pl.12.0881a}
+[881A] {#pl.12.881a}
 12. Ne pereant. Graece: ἵνα μή τι ἀπόληται, ne quid pereat. Et ita Verc.; Brix. quoque, et Veron. legunt, ne quid ex illis pereat.
 15. Fugit iterum. Graece: ἀνεχώρησε πάλιν, secessit iterum. Et ita Veron. et Brix.
 22. Quia navicula alia non erat ibi, nisi una. Graece legitur: εἰ μὴ ἕν ἐκεῖνο εἰς ὃ ἀνέβησαν οἱ μαθηταὶ αὐτοῦ. Verc. habet, nisi una, in qua ascenderant discipuli Jesu. In Cantabrig. quoque ms. legitur . . . μαθηταὶ Ἰησοῦ, discipuli Jesu.
@@ -284,7 +283,7 @@ CAP. VI.
 24. Ascenderunt in naviculas. Graece: ἐνέβησαν καὶ αὐτοὶ εἰς τὰ πλοῖα, ingressi sunt et ipsi in navigia. In Cantabrig. legitur, ἔλαβον ἑαυτοῖς πλοιάρια. In Veron., acceperunt sibi ipsi naviculas.
 
 
-[0881B] {#pl.12.0881b}
+[881B] {#pl.12.881b}
 26. Non quia vidistis signa. Graece: σημεῖα. Cantabrigiensis addit, καὶ τέρατα, et prodigia. Et ita Verc., Gat., Veron. et Brix.
 Et vidistis me, et non creditis. Alexandrinus codexκαὶ ἑωράκατε, καὶ οὐ πιστεύετε. Veron., et vidistis, sed non creditis. Verc., et videtis, et non creditis.
 37. Non ejiciam foras. Cantabrigiensis codex non habet illud foras, ἔξω; uti nec Verc. aut Veron.
@@ -293,7 +292,7 @@ Et vidistis me, et non creditis. Alexandrinus codexκαὶ ἑωράκατε, κ
 56. Vere est cibus . . . . vere est potus. Unus e mss. Stephani non habet, ἀληθῶς, vere, sed utrobique ἀληθὴς, verus: et ita mss. ut Leontius, et Appollinaris in Catena.
 
 
-[0881C] {#pl.12.0881c}
+[881C] {#pl.12.881c}
 57. Et ego in illo. Addit ms. Cantabrigiensis: ἐὰν μὴ λάβητε τὸ σῶμα τοῦ υἱοῦ τοῦ ἀνθρώπου, ὡς τὸν ἄρτον τῆς ζωῆς, οὐκ ἔχετε ζωὴν ἐν αὐτῶ. In Verc. et Corb. legitur ita: Si acceperit homo corpus Filii hominis, quemadmodum panem vitae, habebit vitam in eo. At in Corb. pro in eo, est in illo.
 60. In Capharnaum. Addit Cantabrigiensis ms. et alter Stephani, σαββάτω. Et quidam scriptores Latini legunt, docens sabbato in Capharnaum, ut Verc. et Corb.
 70. Quia tu es Christus, Filius Dei. Graece: τοῦ Θεοῦ τοῦ ζῶντος. Corb. habet, Dei vivi.
@@ -302,13 +301,13 @@ CAP. VII.
 8. Ego autem non ascendo ad diem festum istum. Graece: ἐγὼ οὔπω ἀναβαίνω εἰς τὴν ἑορτὴν ταύτην, ego nondum ascendo ad diem festum istum. Brix. habet, ego autem nondum ascendo ad diem festum hunc. Sic innumeri pene codices Graeci, maxime vero antiquissimus ille Vaticanus toto terrarum orbe celeberrimus.
 
 
-[0881D] {#pl.12.0881d}
+[881D] {#pl.12.881d}
 9. Haec cum dixisset, ipse mansit in Galilaea. Graece: ταῦτα δὲ εἰπῶν αὐτοῖς (Verc., Haec dicens illis. Brix., Haec autem dixit eis. Corb., Haec cum dixisset illis ), ἔμεινεν ἐν τῆ Γαλιλαία, haec autem cum dixisset ispis, mansit in Galilaea.
 13. Nemo tamen palam loquebatur de illo. Graece:οὐδεὶς μέν τοι παῤῥησία. Brix., nemo tamen fiducialiter, etc.
 26. Numquid vere cognoverunt principes, quia hic est Christus? Graece: Μήποτε ἀληθῶς ἔγνωσαν οἱ ἄρχοντες ὅτι οὗτός ἐστιν ἀληθῶς ὁ Χριστὸς, numquid vere cognoverunt principes, quia hic est vere Christus? Et ita Brix. Corb., numquid forte vere cognoverunt . . . . . Sic versu 41, quidam mss. Graeci habent, οὗτός ἐστιν ἀληθῶς ὁ Χριστὸς. hic est vere Christus: ubi Latina editio, hic est Christus tantum.
 
 
-[0882A] {#pl.12.0882a}
+[882A] {#pl.12.882a}
 35. Gentium . . Gentes. Graece: Ἑλλήνων et Ἕλληνας, Graecorum, et Graecos. Et ita Vere. Corb. et Veron.
 52. Numquid et tu Galilaeus es? Graece: μὴ καὶ σὺ ἐκ τῆς Γαλιλαίας εἶ, non et tu ex Galilaea es? Brix. habet: Numquid et tu a Galilaea es?
 52. Scrutare Scripturas, et vide. Graece ἐρεύνησον, καὶ ἴδε, scrutare et vide. Et ita Gat, Mm. et Brix. Tamen in Cantabrig. legitur, ἐρεύνησον τὰς Γραφὰς, scrutare Scripturas.
@@ -317,14 +316,14 @@ CAP. VIII.
 10. Et mulier in medio stans. Graece: ἑστῶσα. At in Cantabrig. ms. οὖσα. Corb. legit, erat. Alii Graeci verbum illud prorsus omittunt.
 
 
-[0882B] {#pl.12.0882b}
+[882B] {#pl.12.882b}
 12. Qui sequitur me, non ambulat in tenebris. Graece: οὐ μὴ περιπατήσει ἐν τῆ σκοτία, non ambulabit in tenebris. Et ita Veron.
 19. Forsitan et Patrem meum sciretis. Non dubitantis haec particula forsitan, sed affirmantis est. Forsitan hoc loco idem sonat atque utique, ut legitur in Vercell.; cui lectioni favent etiam Veron. et Graeci codices, in quibus ea vox abest.
 25. Principium, qui et loquor vobis. Obscurus hic locus ut interpretibus videretur, fecit lectio Graeca, quae est profecto perplexa. Est enim hujusmodi:Τὴν ἀρχὴν ὅ τι καὶ λαλῶ ὑμῖν. Brix. habet, Principium, quod et loquor vobis. Veron. in primis, quia loquor vobis. Gat. et Mm., Principium, quod loquor.
 27. Et non cognoverunt quia Patrem ejus dicebat Deum. Graece: ὅτι τὸν πατέρα αὐτοῖς ἔλεγεν. Verc. legit: quod Patrem illis diceret. Brix., quia de Patre eis dicebat. Veron., de . . . . Patre diceret eis. Gat. et Mm., Patrem eis . . . . dicebat. Ut Latinus interpres pro αὐτοῦ, αὐτοῖς legerit. Ita etiam Syrus. In Cantabrig. ms. habetur: ὅτι τὸν πατέρα αὐτοῦ λέγει τὸν Θεόν.
 
 
-[0882C] {#pl.12.0882c}
+[882C] {#pl.12.882c}
 28. Sicut docuit me Pater. Graece: ὁ πατήρ μου, Pater meus. Et ita Brix. Sed non est illud μοῦ, in Cantabrig.
 29. Et non reliquit me solum. In Graeco additur,ὁ πατήρ. Et ita in Brix. Sed non est ea vox in Cantabrig.
 38. Et vos quae vidistis. Graece: καὶ ὑμεῖς οὖν ὃ ἑωράκατε. Verc., et vos itaque quod vidistis. In Cantabrigiensi ms. legitur: ἃ ἢκούσατε, quae audistis. Et ita in Brix.
@@ -332,7 +331,7 @@ CAP. VIII.
 45. Ego autem si veritatem dico, non creditis mihi. Graece: ἐγὼ δὲ ὅτι τὴν ἀλήθειαν λέγω, οὐ πιστεύετέ μοι. Gat. legit, ego autem quia veritatem . . . . Verc., Veron. et Corb., ego quia veritatem dico, non creditis mihi.
 
 
-[0882D] {#pl.12.0882d}
+[882D] {#pl.12.882d}
 49. Et vos inhonorastis me. Graece: καὶ ὑμεῖς ἀτιμάζετέ με, et vos inhonoratis me. Et ita Corb. Verc. habet, non honorificatis. Veron. dehonorificatis.
 59. Et exivit de templo. Graece additur: διελθὼν διὰ μέσου αὐτῶν, καὶ παρῆγεν οὕτως, transiens per medium illorum; et sic praeteriit. Brix. habet, transiens per medium eorum, et ibat. Quae verba non sunt in ms. Cantabrig. sed habentur in Syro et Arabico.
 CAP. IX.
@@ -342,7 +341,7 @@ CAP. IX.
 8. Qui viderant eum prius, quia mendieus erat. Graece: ὅτι τυφλὸς ἦν. Verc., quod caecus, et mendicus erat. Veron. quoniam mendicus erat. et caecus
 
 
-[0883A] {#pl.12.0883a}
+[883A] {#pl.12.883a}
 11. Ille homo, qui dicitur JESUS. Graece: ἄνθρωπος λεγόμενος Ἰησοῦς, homo, qui dicitur JESUS. Et ita Verc., Veron. et Brix.
 16. Non est hic homo a Deo, qui sabbatum non custodit. Graece: ὃτι τὸ σάββατον οὐ τηρεῖ, quia sabbatum non custodit. Brix. habet, quia sabbatum non observat. Verc. et Veron., quod, etc.
 17. Quid dicis de illo, qui aperuit oculos tuos? Graece:ὅτι ἤνοιξε, quia aperuit: et ita Brix.; Verc. habet, quod aperuit.
@@ -351,7 +350,7 @@ CAP. IX.
 30. Respondit ille homo. Graece: ἀπεκρίθη ὁ ἄνθρωπος, respondit homo. Et ita Verc. absque pronomine ἐκεῖνος. ille.
 
 
-[0883B] {#pl.12.0883b}
+[883B] {#pl.12.883b}
 38. Et procidens adoravit eum. In Graeco, non est verbum procidens : nec in Verc.
 CAP. X.
 8. Omnes quotquot venerunt. Graece:πάντες ὅσοι πρό ἐμοῦ ἦλθον, cum Gat., . . . . venerunt ante me.
@@ -362,7 +361,7 @@ CAP. X.
 26. Non estis ex ovibus meis. Graece additur, καθῶς εἶπον ὑμῖν, sicut dixi vobis. Et ita in Verc., Veron. et Brix. nec non Syrus, atque omnes Graeci codices.
 
 
-[0883C] {#pl.12.0883c}
+[883C] {#pl.12.883c}
 31. Sustulerunt ergo lapides Judaei. Graece: ἐβάστασαν οὖν πάλιν λίθους οἱ Ἰουδαῖοι, sustulerunt ergo iterum lapides Judaei. Et ita Brix. Non est tamen illudπάλιν, in Cantabrig. ms.
 CAP. XI.
 28. Silentio. Graece: λάθρα, clam, occulte. Et ita Brix. At in Cantabrigiensi, σιωπῆ, silentio.
@@ -373,7 +372,7 @@ CAP. XI.
 45. Qui venerant ad Mariam et Martham. Graeci non habent, et Martham; deest quoque in Verc., Veron., Brix., Gat. et Mm.
 
 
-[0883D] {#pl.12.0883d}
+[883D] {#pl.12.883d}
 CAP. XII.
 1. Ubi Lazarus fuerat mortuus, quem suscitavit JESUS. Graece legitur: ὅπου ἦν Λάζαρος ὁ τεθνηκὼς, ὃν ἔγειρεν ἐκ νεκρῶν, ubi erat Lazarus, qui mortuus fuerat, quem suscitavit ex mortuis. Brix. habet: ubi erat Lazarus, qui fuerat mortuus, quem suscitavit Jesus ex mortuis. Veron. ubi erat Lazarus, qui fuit mortuus, quem suscitavit.
 4. Judas Iscariotes. Graece: Ἰούδας Σίμωνος Ἰσκαριώτης, Judas Simonis Iscariotes. Et ita Corb. sed pro Iscariotes legit Iscariotis. Brix., Simonis Schariotes. Verc., Simon . . . . Scarioth. Veron., Simon Scariotes.
@@ -382,7 +381,7 @@ Ibid. Et loculos habens. Graece: γλωσσόκομον. Brix., loculum.
 7. Sinite illam, ut in diem sepulturae meae servet illud. Graece: ἄφες αὐτὴν, εἰς τὴν ἡμέραν τοῦ ἐνταφιασμοῦ μου τετήρηκεν αὐτὸ, sine illam, in diem sepulturae meae servavit illud. Et ita Brix.; at pro in diem, legit in die. Veron. quoque et mss. habent, sine, etc. Graecam editionem Grotius, aliique Latinae anteponunt. Tamen Latinam absolvunt codices Cantabrigiensis, Vaticanus, et alii, in quibus legitur: ἵνα εἰς τὴν ἡμέραν τοῦ ἐνταφιασμοῦ μου τηρήση αὐτό.
 
 
-[0884A] {#pl.12.0884a}
+[884A] {#pl.12.884a}
 17. Quando Lazarum vocavit. Graece: ὅτι. Veron., quia; Verc., quoniam, etc.
 19. Quia nihil proficimus. Graece: ὠφελεῖτε, proficitis. Et ita Verc.; at Veron. prodestis.
 20. Quidam Gentiles. Graece: Ἕλληνες, Graeci. Et ita Verc., Corb. et Veron.
@@ -390,7 +389,7 @@ Ibid. Et loculos habens. Graece: γλωσσόκομον. Brix., loculum.
 28. Clarifica nomen tuum. In Cantabrig. ms. legitur:Δόξασον (τὸν Υἱόν σου) ἐν τῆ δόξη ἧ εἶχον παρά σοι πρὸ τοῦτον κόσμον γενέσθαι, clarifica Filium tuum (Et ita in mss.) in gloria, quam habui apud te priusquam mundus fieret.
 
 
-[0884B] {#pl.12.0884b}
+[884B] {#pl.12.884b}
 31. Nunc judicium est mundi. Graece additur,τούτου, hujus: et ita in Verc. et Brix.
 47. Et non custodierit. Graece καὶ μὴ πιστεύση, et non crediderit. Et ita Brix. Tamen in Alexandrino et Cantabrig. legitur, καὶ μὴ φυλάξη, et non custodierit.
 CAP. XIII.
@@ -401,7 +400,7 @@ CAP. XIV.
 9. Qui videt me, videt et Patrem. Graece: ὁ ἑωρακὼς ἐμὲ, ἐώρακε τὸν Πατέρα, qui vidit me, vidit Patrem. Et ita Veron., Verc. et Brix.; sed ante Patrem, addunt et. In Brix. legitur me, post qui.
 
 
-[0884C] {#pl.12.0884c}
+[884C] {#pl.12.884c}
 10. Non creditis. Graece: οὐ πιστεύεις, non credis. Et ita Verc., Veron. et Brix.
 11. Non creditis. Graece: πιστεύετέ μοι, credite mihi. Et ita Verc., Veron. et Brix.
 CAP. XV.
@@ -413,7 +412,7 @@ CAP. XVI.
 13. Docebit vos omnem veritatem. Graece ὁδηγήσει ὑμᾶς εἰς πᾶσαν τὴν ἀλήθειαν, deducet vos in omnem veritatem. Et ita Verc. et Corb.; at Veron. habet, deducet vos in veritate omni. Brix. vero, diriget vos in omnem veritatem.
 
 
-[0884D] {#pl.12.0884d}
+[884D] {#pl.12.884d}
 20. Sed tristitia vestra vertetur in gaudium. Graece:ἡ λύπη ὑμῶν εἰς χαρὰν γενήσεται. Brix. legit, in gaudium erit.
 22. Nemo tollet a vobis. Graece: οὐδεὶς αἴρει ἄφ ὑμῶν, nemo tollit a vobis. Et ita Veron. Etiam in Brix. legitur, aufert.
 CAP. XVIII.
@@ -424,7 +423,7 @@ CAP. XIX.
 37. Videbunt in quem transfixerunt. In Graeco LXX, Zach. XII, 10, legitur: καὶ ἐπιβλέψονται πρός με ἀνθ ὧν κατωρχήσαντο, et aspicient ad me, quoniam (vel, pro eo quod) insultaverunt. Sed apud Aquilam, Symmachum, et Theodotionem, εἰς ὃν ἐξεκέντησαν. In Verc., Veron. et Corb., in quem compunxerunt.
 
 
-[0885A] {#pl.12.0885a}
+[885A] {#pl.12.885a}
 CAP. XX.
 1. Et vidit. Graece: βλέπει, videt. Et ita Verc. et Brix.
 20. Et latus. Graece: καὶ τὴν πλευρὰν αὐτοῦ, et latus suum. Et ita Gat. et Veron.
@@ -437,7 +436,7 @@ CAP. XXI.
 S. LUCAS.
 
 
-[0885B] {#pl.12.0885b}
+[885B] {#pl.12.885b}
 CAP. I.
 2. Et ministri fuerunt sermonis. Graece:τοῦ λόγου. Brix. verbi.
 3. Visum est et mihi. In quodam ms. Cantuariensi Graeco hoc loco additur, καὶ Πνεύματι ἁγίω, et Spiritui sancto, ut etiam in Veron.
@@ -447,13 +446,13 @@ CAP. I.
 35. Quod nascetur. Graece: τό γεννώμενον, quod nascitur. Et ita Gat. Sed videtur, quod futuri temporis verbo usus sit angelus, quod nascetur. Neque enim de conceptione Christi hoc loco agitur, sed de nativitate ipsa: alioquin diceret Angelus, quod in te, non quod ex te; ut Matth. I, 20: Quod enim in ea natum est.
 
 
-[0885C] {#pl.12.0885c}
+[885C] {#pl.12.885c}
 50. Et misericordia ejus a progenie in progenies, timentibus eum; ut in psalmo CII, 17: Misericordia autem Domini ab aeterno, et usque in aeternum super timentes eum. In Graeco est: καὶ τὸ ἔλεος αὐτοῦ εἰς γενεὰς γενεῶν. Verc. et Veron. habent, et misericordia ejus in saecula saeculorum. Alii mss. legunt, εἰς γενεὰν καὶ γενεὰν, cum Corb. et Brix. in progeniem et progeniem.
 63. Joannes est nomen ejus. Hic addit ms. Cantabrigiensis:καὶ παραχρῆμα ἢλύθη ἡ γλῶσσα αὐτοῦ. Verc. quoque, et confestim soluta est lingua ejus. Item Veron. et Corb., et continuo resoluta est lingua ejus. Quamobrem versu sequente omittunt haec verba, illico et lingua ejus.
 CAP. II.
 
 
-[0885D] {#pl.12.0885d}
+[885D] {#pl.12.885d}
 2. A Praeside. In Graeco legitur, ἡγεμονεύοντος τῆς Συρίας Κυρηνίου. In Brix. Praeside Syriae Cyrino. Qui nomine universi Orbis Romanum omne imperium intelligi versu primo voluerunt, ii arbitrati, dici non potuisse factam a Praeside Syriae descriptionem hanc universi Orbis, ut appellatur versu isto secundo, praepositionem a expunxere in suis exemplaribus: ut facta tantum intelligeretur, quo tempore esset ille Syriae praeses, non tamen ab ipso.
 4. In Judaeam. Ms. Cantabrig., εἰς γῆν Ἰούδα, in terram Juda. Verc. habet, in terram Judaeam.
 9. Stetit juxta illos. In Graeco, ἐπέστη αὐτοῖς, astitit illis. Et ita in Brix.
@@ -462,7 +461,7 @@ Eodem. Et claritas Dei. Graece: δόξα Κυρίου. Verc. quoque, et Brix. le
 18. Et omnes qui audierunt, mirati sunt, et de his, quae dicta erant a pastoribus ad ipsos. In Graeco: ἐθαύμασαν περὶ τῶν λαληθέντων, etc., mirati sunt de his, quae dicta erant, etc., expuncta particula conjunctiva et, quae deest etiam in Verc., Veron. et Brix.
 
 
-[0886A] {#pl.12.0886a}
+[886A] {#pl.12.886a}
 25. Et Spiritus sanctus erat in eo. Graece: ἐπ αὐτον, super eum Et ita Verc.
 27. Parentes ejus. Illud ejus, Graeci libri nulli habent; sed γονεῖς tantum, ante τὸ παιδίον, ut Verc.
 33. Et erat pater ejus, et mater. In Graeco: καὶ ἦν Ἰωσὴφ καὶ ἡ μήτηρ αὐτοῦ, et erat Joseph, et mater ejus. Et ita in Verc., Corb., Veron. et Brix. In Cantabrigiensi vero ms. legitur, καὶ ἦν πατὴρ καὶ ἡ μήτηρ, absque αὐτοῦ, ejus.
@@ -471,7 +470,7 @@ Eodem. Et claritas Dei. Graece: δόξα Κυρίου. Verc. quoque, et Brix. le
 40. Et confortabatur. Brix. confortabatur spiritu; ut habet idem S. Lucas etiam cap. I, 80, de Joanne: Puer autem crescebat, et confortabatur spiritu. Confortandi verbum interdum in sacris Litteris de viribus corporis accipitur; ut Act. IX, 19: Et cum accepisset cibum, CONFORTATUS EST. Quare nonnulli Graeci codices legunt hoc loco, ἐκραταιοῦτο πνεύματι, confortabatur spiritu. Quamquam in Cantabrigiensi ms. vox illa non apparet.
 
 
-[0886B] {#pl.12.0886b}
+[886B] {#pl.12.886b}
 42. Secundum consuetudinem diei festi. Addit ms. Cantabrigiensis: τῶν Ἀζύμων. Et ita Verc. Azymorum.
 43. Parentes ejus. In Graeco: Ἰωσὴφ καὶ ἡ μήτηρ αὐτοῦ, Joseph, et mater ejus, ut versu 33. Et ita in Corb., Veron. et Brix. Cantabrigiensis habet, οἱ γονεῖς αὐτοῦ.
 45. Requirentes. Graece, ζητοῦντες. Verc. et Veron., quaerentes. Cantabrigiensis, ἀναζητοῦντες.
@@ -480,14 +479,14 @@ CAP. III.
 8. Et ne caeperitis dicere. In Graeco Vulgato: καὶ μὴ ἄρξησθε λέγειν ἐν ἑαυτοῖς. In Brix., et ne incipiatis dicere intra vos. In Cantabrig., καὶ μὴ δόξητε λέγειν ἐν ἑαυτοῖς, et ne putetis dicere intra vos.
 
 
-[0886C] {#pl.12.0886c}
+[886C] {#pl.12.886c}
 10. Quid ergo faciemus? In Cantabrig. ms. additur,ἵνα σωθῶμεν, ut salvemur, quod iterum repetitur versu 14. Veron. et Gat. habent ut vivamus.
 14. Existimante autem populo. In Graeco (etiam ms. Cantabr.): Προσδοκῶντος δὲ τοῦ λαοῦ. In Brix., sperante autem populo. Putant nonnulli, quod Vulgatus interpresδοκοῦντος legerit, pro προσδοκῶντος; vel, quod amanuensis Latinus scripserit existimante, pro exspectante.
 16. Veniet autem. In Graeco Vulgato, ἔρχεται δέ. In Verc., Brix. et Gat., venit autem. In Cantabrig.,ὁ δὲ ἐρχόμενος, qui autem venit. Et sic ubicumque legitur in Latina edit., qui venturus est, in Graeco est,ὁ ἐρχόμενος.
 19. Fratris sui. In Graeco Vulgato additur, Φιλίππου, qua voce alii mss. Graeci sat multi carent, uti etiam nostri Latini Veron., Verc. et Brix.
 
 
-[0886D] {#pl.12.0886d}
+[886D] {#pl.12.886d}
 CAP. IV.
 1. Agebatur a spiritu. Graece: ἤγετο ἐν τῶ πνεύματι, agebatur in spiritu. Et ita Corb. et Brix.
 2. Diebus quadraginta, et tentabatur a diabolo. In Graeco: ἡμέρας τεσσάρακοντα πειραζόμενος. Verc. habet, diebus XXXX cum temptaretur. Veron., diebus XXXX temptabatur. Gat. vero, temptatur.
@@ -497,7 +496,7 @@ Ibid. Esuriit. In Graeco: ὕστερον ἐπείνασε, postea esuriit. Et 
 8. Dicit illi. Hic addunt Graeci libri Vulgati: ὕπαγε ὀπίσω μου, Σατανᾶ, cum Veron., vade post me, Satanas.
 
 
-[0887A] {#pl.12.0887a}
+[887A] {#pl.12.887a}
 15. Et magnificabatur. Graece: δοξαζόμενος. Verc. legit, honorem accipiens.
 18. Sanare contritos corde.
 19. Praedicare captivis remissionem, et caecis visum, dimittere confractos in remissionem. Origenes, Eusebius, Augustinus et Beda, omittunt priorem sententiam; posteriorem, retenta priore, Theophylactus. Hieronymus in caput LXI Isaiae, citans hunc Lucae locum, servat utramque. Mss. Graeci nonnulli, quos citat Lucas Brugensis, et codex Cantabrig. omittunt illud, sanare contritos corde, cum Verc., Veron. et Corb., tametsi est apud Isaiam.
@@ -506,7 +505,7 @@ Ibid. Magnis febribus. In Graeco, συνεχομένη (in Cantabrig. κατεχ
 CAP. V.
 
 
-[0887B] {#pl.12.0887b}
+[887B] {#pl.12.887b}
 1. Cum turbae irruerent in eum. Graece:ἐν τῶ τὸν ὄχλον ἐπικεῖσθαι αὐτῶ. Verc. habet, dum turba incumbit ei.
 2. Descenderant. Graece: ἀποβάντες ἀπ αὐτῶν. Brix., descendentes de eis.
 5. Praeceptor. Graece: ἐπιστάτα, praeses, praefecte, qui praees et praecipis, qui positus es ad praecipiendum. Tamen ms. Cantabrig. habet, διδάσκαλε, cum Verc., magister.
@@ -516,7 +515,7 @@ CAP. V.
 21. Nisi solus Deus? Graece: εἰ μὴ μόνος ὁ Θεός, Cantabrig., εἰ μὴ εἷς ὁ Θεὸς, nisi unus Deus. Et ita Verc.
 
 
-[0887C] {#pl.12.0887c}
+[887C] {#pl.12.887c}
 CAP. VI.
 10. Et restituta est manus ejus. In Graeco additur, ὑγιὴς ὡς ἡ ἄλλη, sana sicut altera. In Brix. quoque habetur, sicut altera, et in Veron., sicut alia. Ex Matth. XII, 13. In Alexandrino ms. aliisque additur, ὑγιὴς, sana, tantum.
 17. Et Tyri. Deest conjunctio καὶ, in Graeco, atque in Verc., Corb. et Brix.
@@ -527,7 +526,7 @@ CAP. VII.
 9. Sequentibus se turbis. Graece: τῶ ἀκολουθοῦντι αὐτῶ ὄχλω. Et ita Verc., sequenti se turbae.
 
 
-[0887D] {#pl.12.0887d}
+[887D] {#pl.12.887d}
 Ibid. Amen dico vobis. Non est illud amen, in Graeco Vulgato, nec in Veron.; at est in Cantabrigiensi.
 Eodem. In Israel. Graece: οὐδὲ ἐν τῶ Ἰσραήλ. Brix. habet, nec in Isdrahel. Cantabrig. οὐδέποτε, numquam.
 11. Deinceps. Graece: ἐν τῆ ἑξῆς. In Alexandrino ms., ἢν τῶ ἑξῆς. Brix. legit, in sequenti die.
@@ -536,7 +535,7 @@ Eodem. In Israel. Graece: οὐδὲ ἐν τῶ Ἰσραήλ. Brix. habet, nec
 Ibid. Matris suae. Graece: τῆ μητρὶ αὐτοῦ, matri suae. Et ita Brix. Dandi casus significat superstitem matri suae unicum: non quem unicum pepererit mater sua.
 
 
-[0888A] {#pl.12.0888a}
+[888A] {#pl.12.888a}
 16. Magnificabant Deum. Graece: ἐδόξαζον, glorificabant, ut alibi superius. Et ita Verc.
 17. In universam Judaeam. In Graeco: ἐν ὅλη τῆ Ἰουδαία. Et ita in Verc., in tota Judaea. Veron. quoque habet, in universa Judaea.
 21. Et plagis. Graece: καὶ μαστίγων, cum Verc., et verberibus.
@@ -548,7 +547,7 @@ CAP. VIII.
 3. Quae ministrabant ei. In Graeco Vulgato, αὐτῶ, ei. At in Cantabrig. et altero Rob. Stephani ms.αὐτοῖς, eis: ut legunt Brix. et Gat. et habetur similiter in Syriaca versione: ut ad Apostolos referatur simul, et ad Christum.
 
 
-[0888B] {#pl.12.0888b}
+[888B] {#pl.12.888b}
 4. Cum autem turba plurima convenirent. Graece:συνίοντος δὴ ὄχλου. Verc., conveniente autem turba. Cantabrig., συνελθόντος.
 Ibid. Dixit per similitudinem. Graece: Διὰ παραβολῆς. In Cantabrig., εἶπε παραβολὴν ταύτην πρὸς αὐτούς. In Veron., dixit similitudinem ad illos talem. In Verc., dixit parabolam, etc.
 27. Vir quidam. In Graeco additur, ἐκ τῆς πόλεως. In Veron. et Brix., de civitate.
@@ -557,7 +556,7 @@ Ibid. Dixit per similitudinem. Graece: Διὰ παραβολῆς. In Cantabrig
 42. Et contigit, dum iret, a turbis comprimebatur. Graece: ἐν δὲ τῶ ὑπάγειν αὐτὸν, οἱ ὄχλοι συνέπνιγον αὐτὸν. Verc. habet, dum iret turba . . . ut suffocarent eum. Corb. . . . . comprimebatur, ut suffocarent eum.
 
 
-[0888C] {#pl.12.0888c}
+[888C] {#pl.12.888c}
 47. Et procidit ante pedes ejus. Graece: καὶ προσπεσοῦσα αὐτῶ. Brix., et procidit ante eum.
 49. Ad principem Synagogae. Graece: παρὰ τοῦ ἀρχισυναγώγου, a principe Synagogae. Et ita Verc. et Veron.
 CAP. IX.
@@ -566,7 +565,7 @@ CAP. IX.
 10. Qui est Bethsaidae. Graece: εἰς τόπον ἔρημον πόλεως καλουμένης Βηθσαϊδὰ, juxta Verc. et Brix., qui legunt, in locum desertum, qui vocabatur (in Brix., dicitur) Bethsaida. Gat. quoque habet, Bethsaida. Veron. vero, Betsaida.
 
 
-[0888D] {#pl.12.0888d}
+[888D] {#pl.12.888d}
 13. In omnem hanc turbam. Graece: εἰς πάντα τὸν λαὸν τοῦτον, in omnem hunc populum. Et ita Verc.
 28. Et Jacobum, et Joannem. In Graeco, nominum ordine permutato. καὶ Ἰωάννην, καὶ Ἰάκωβον. Et ita in Veron., Verc., Brix. et Gat. At ms. Cantabrigiensis Vulgatam editionem sequitur.
 31. Excessum ejus. Graece est τὴν ἔξοδον, exitum. Et ita Brix.
@@ -576,7 +575,7 @@ CAP. IX.
 44. In cordibus vestris. Graece: εἰς τὰ ὦτα ὑμῶν. Verc., Veron., Brix. et Corb. legunt, in auribus vestris.
 
 
-[0889A] {#pl.12.0889a}
+[889A] {#pl.12.889a}
 48. Hic major est. Graece: οὗτος ἔσται μέγας, hic erit magnus. Verc. habet, hic est magnus.
 54. Et consumat illos. Addunt Graeci codices: ὡς καὶ Ἢλίας ἐποίησε, cum Verc., Veron. et Brix., sicut Helias (Brix., et Helias) fecit.
 56. Animas perdere. Graece: ψυχὰς ἀνθρώπων, animas hominum.
@@ -585,7 +584,7 @@ CAP. X.
 1. Septuaginta duos. In Graeco Vulgato,ἑβδομήκοντα tantum, hoc est, septuaginta. Et ita in Veron., Brix. et Syriaca versione. In ms. Cantabrig.οβ', hoc est, septuaginta duo. In alio ms. ό μαθητὰς, septuaginta discipulos. Forte ut cum Septuaginta senibus ex Israel, quorum mentio est Num. XI, 16, 24, 25, conferri isti possent, et cum septuaginta palmis, quae in Elim juxta aquas fontium duodecim creverant, Graeci libri quidam manuscripti non LXXII, sed LXII, legerunt in hoc Lucae loco.
 
 
-[0889B] {#pl.12.0889b}
+[889B] {#pl.12.889b}
 6. Ad vos revertetur. Graece: ἐφ ὑμᾶς, etc. Verc. et Veron., super vos, etc. At in Cantabrig., ἐφ ὑμᾶς ἀναστρέψει ἡ εἰρήνη ὑμῶν, in vos convertetur pax vestra.
 11. Etiam pulverem, qui adhaesit nobis. Alexandrinus, et Cantabrig. ms. εἰς τοὺς πόδας ἡμῶν. Brix. in pedibus nostris. Verc., in pedes. Veron., Mm. et Vind., in pedibus.
 17. Septuaginta duo. Graece: septuaginta tantum, ut versu I. Et ita Veron., Brix. et Vind.
@@ -596,7 +595,7 @@ CAP. XI.
 2. Adveniat regnum tuum. In Graeco hic additur, Fiat voluntas tua, sicut in coelo, et in terra. Et ita in Vindeb., Brix. et versione Syriaca. In Veron. quoque legitur, fiat voluntas tua in coelo, et in terra. In Verc. tantum, fiat voluntas tua.
 
 
-[0889C] {#pl.12.0889c}
+[889C] {#pl.12.889c}
 4. In tentationem. Addunt Graeci codices, ut sit integra hic oratio, qualis est apud Matthaeum, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ. Corb. et Veron. quoque habent, Sed libera nos a malo. Vind. et Brix., sed erue (Vind., eripe) nos a malo.
 7. In cubili. Graece: εἰς τὴν κοίτην. Et ita Vind., in cubilem. Cantabrig. tamen, ἐν τῆ κοίτη.
 11. Quis autem ex vobis patrem petit panem, etc. Graece: τίνα δὲ ὑμῶν τὸν πατέρα αἰτήσει ὁ υἱός. Brix. habet, quem autem ex vobis patrem, si petierit filius. Veron., a quo autem ex vobis petet filius. Vind. et Corb., a quo autem patre ex vobis petet filius. Gat., ex vobis patrem petiit filius. Mss. exvobis filius patri petiit.
@@ -604,7 +603,7 @@ CAP. XI.
 20. Pervenit in vos regnum Dei. Graece: ἔφθασεν ἐφ ὑμᾶς, praevenit ad vos. Veron. et Brix. habent, praevenit in vos, etc.
 
 
-[0889D] {#pl.12.0889d}
+[889D] {#pl.12.889d}
 41. Quod superest. Graece legitur, τὰ ἐνόντα. Quod verbum alii vertunt, quae suppetunt, quae penes vos sunt: alii, quae intus exsistunt: alii, quae sunt; ut habet cod. Veronensis.
 44. Vae vobis. In Graeco additur: γραμματεῖς, καὶ Φαρισαῖοι ὑποκριταὶ, Scribae et Pharisaei hypocritae. Et ita in Veron., Brix. et Vind. qui tamen omittit, hypocritae.
 49. Mittam ad illos. Graece: εἰς αὐτοὺς, in illos. Et ita Vind. et Veron.
@@ -614,7 +613,7 @@ Ibid. Attendite. In Graeco: πρῶτον προσέχετε ἑαυτοῖς, p
 2. Nihil autem. In Cantabrig., οὐδὲν γὰρ, nihil enim. Et ita in Verc.
 
 
-[0890A] {#pl.12.0890a}
+[890A] {#pl.12.890a}
 3. In lumine dicentur. Graece: ἐν φωτὶ ἀκουσθήσεται, in lumine audientur. Et ita Brix.
 3. In cubiculis. Graece: ἐν τοῖς ταμείοις, in cellariis. Et ita Vind. ut versu 24, ταμεῖον cellarium est.
 12. Quid oporteat vos dicere. Graece: ἃ δεῖ εἰπεῖν. Verc., Veron., Brix. et Vind. habent, quae oportet dicere. Mm., quae.
@@ -624,7 +623,7 @@ Ibid. Attendite. In Graeco: πρῶτον προσέχετε ἑαυτοῖς, p
 31. Et justitiam ejus. Haec quoque desunt in Graeco, et in Verc., Veron., Brix. ac Vind.
 
 
-[0890B] {#pl.12.0890b}
+[890B] {#pl.12.890b}
 35. In manibus vestris. Haec verba non sunt in ullo Graeco codice, sive edito, sive manuscripto, nec in Verc., Veron., Brix. aut Gat.
 39. Qua hora fur veniret. Graece: ἔρχεται, venit. Et ita Veron., Brix. et Vind.
 42. Quem constituit. Graece: ὅν καταστήση, quem constituet. Et ita Vind. et Brix.
@@ -636,7 +635,7 @@ CAP. XIII.
 10. Sabbatis. In Cantabrig. τῶ σαββάτω. Et ita in Vind., Sabbato.
 
 
-[0890C] {#pl.12.0890c}
+[890C] {#pl.12.890c}
 Ibid. In synagoga eorum. Graece: ἐν μιᾶ τῶν συναγωγῶν, in una synagogarum. Et ita in Veron.; sed Brix. habet, in quadam synagoga. Cantabrig. codex ms. secutus editionem Vulgatam, legit, ἐν τῆ συναγωγῆ αὐτῶν, in synagoga eorum.
 12. Vocavit eam ad se. Graece: προσεφώνησε, tantum. Brix., Gat., Mm. et Vind. habent, vocavit ad se. At hoc totum, vocavit eam ad se, Cantabrigiensis ms. omittit.
 15. Hypocritae. Graece: ὑποκριτὰ, hypocrita. Et ita Brix.
@@ -646,7 +645,7 @@ CAP. XIV.
 2. Homo quidam hydropicus erat ante illum. In Graeco Vulgato, ἦν ὑδρωπικὸς ἔμπροσθεν αὐτοῦ, erat hydropicus ante illum. In Cantabrig. ms. deest vox illa, quidam. Et ita in Veron. et Corb.
 
 
-[0890D] {#pl.12.0890d}
+[890D] {#pl.12.890d}
 4. Ipse vero apprehensum. Graece: καὶ ἐπιλαβόμενος. Verc., ipse itaque adprehendens.
 8. Cum invitatus fueris. In Graeco additur, ὑπὸ τίνος. Et ita in Veron. et Brix., ab aliquo.
 28. Ad perficiendum. Graece: τὰ πρὸς ἀπαρτισμὸν. Verc. habet, quae opus sunt ad consummandum. Brix., quae opus sunt ad perficiendum.
@@ -657,7 +656,7 @@ CAP. XV.
 14. Et postquam omnia consummasset. Graece:δαπανήσαντος δὲ αὐτοῦ πάντα. Verc. habet, cumque consumpsisset omnia. Veron., Brix. et Vind., . . . consumpsit . . .
 
 
-[0891A] {#pl.12.0891a}
+[891A] {#pl.12.891a}
 17. Hic fame pereo. Abest a Graeco adverbium istud, hic, quod locum a domo paterna longe dissitum indicat. Sic etiam ibi scriptum est, πόσοι μίσθιοι πατρός μου, quanti mercenarii patris mei: et ita in Verc., Veron., Brix., Corb., Gat. et Mm. In Vind. quoque, . . . mercenarii patris . . . , pro eo quod est in editione Vulgata, in domo patris mei.
 23. Et manducemus. Graece: καὶ φαγόντεσ. Brix., et manducantes.
 25. Et chorum. Graece καὶ χορῶν, et choros. Et ita Veron.
@@ -667,14 +666,14 @@ CAP. XVI.
 6. Accipe cautionem tuam. Graece: γράμμα, litteras. Et ita Veron. et Corb. Cautio dicitur, quia per eas litteras cavetur creditori, ne debitor ei negare debitum possit.
 
 
-[0891B] {#pl.12.0891b}
+[891B] {#pl.12.891b}
 9. Mammona. Hoc verbo Syriaco significari divitias, hujus orationis series et ἀκολουθία admonet. In Graeco Vulgato scribitur μαμονᾶ· et ita in Verc., Veron. et Brix. In Cantabrigiensi tamen ms., μαμμονᾶ.
 14. Qui erant avari. Graece: φιλάργυροι. Verc. amatores pecuniae. Omnis amor pecuniae a Deo reprehenditur, qui sit cum avaritia conjunctus.
 21. Et nemo illi dabat. In omnibus libris Graecis haec desunt; ut etiam in Verc., Veron., et Brix.
 22. Et sepultus est in inferno. Graece: καὶ ἐτάφη. Veron. et Brix. habent, et sepultus est. Praeclara antithesis in Latino Vulg. textu fulget: ubi mendici sors ultima ultimae pariter divitis sorti egregie opponitur: dum ille, portatus ab Angelis in sinum Abrahae dicitur; iste, non sepultus tantum, ut in Graeco, et in duobus ex nostris codd. legitur; sed, sepultus in inferno.
 
 
-[0891C] {#pl.12.0891c}
+[891C] {#pl.12.891c}
 24. In aquam. Graece: ὕδατος, aqua. Et ita Brix.
 25. Recepisti bona. Graece: ἀπέλαβες σὺ τὰ ἀγαθά, recepisti tu bona. Et ita Veron.
 28. In hunc locum tormentorum. Graece: βασάνου. Verc., cruciatus.
@@ -688,7 +687,7 @@ CAP. XVIII.
 7. Et patientiam habebit in illis? Graece: μακροθύμῶν ἐπ αὐτοῖς. Veron., Verc. et Vind., patientiam habens (in Alexandrino ms., μακροθυμεῖ Sic in Graeco Ecclesiastici, cap. XXXV, vers. 18 (qui locus respondet Editioni Latinae, cap. XXXV, vers. 22) legitur, οὐδὲ μὴ μακροθυμήσει ἐν αὐτοῖς.
 
 
-[0891D] {#pl.12.0891d}
+[891D] {#pl.12.891d}
 8. Putas. Graece: ἆρα. Veron. et Vind., numquid?
 14. Justificatus . . . ab illo. Ab illo utique Pharisaeo, ad quem pronomen ab illo, refertur; et idem valet, ac prae illo. In Graeco legitur ἤ ἐκεῖνοσ, quam ille. Et ita in Veron., Brix., Gat., Corb. et Vind. In Cantabrig. Vero μᾶλλον παρ ἐκεῖνον τὸν Φαρισαῖον, magis supra illum Pharisaeum: in aliis παρ ἐκεῖνον, dumtaxat. Verc. habet prae illum, imitatus Graecam syntaxin.
 20. Et matrem. In Graeco additur σου tuam. Et ita in Verc. et Veron.
@@ -696,7 +695,7 @@ CAP. XIX.
 7. Divertisset. Graece: εἰσῆλθε καταλῦσαι Verc. habet, introisset manere. Brix., intravit manore.
 
 
-[0892A] {#pl.12.0892a}
+[892A] {#pl.12.892a}
 15. Servos. Graece: τοὺς δούλους τούτους. In Brix. legitur, servos illos.
 Ibid. Ut sciret quantum quisque negotiatus esset. Graece: ἵνα γνῶ τίς τί διεπραγματεύσατο, ut sciret quis quid negotiatus esset. Verc. habet, ut sciret quis quid negotiatus fuisset.
 23. Ut ego veniens. Graece: καὶ ἐγὼ ἐλθὼν, et ego veniens. Et ita Veron. et Brix.
@@ -709,7 +708,7 @@ Ibid. Ut sciret quantum quisque negotiatus esset. Graece: ἵνα γνῶ τίς
 CAP. XX.
 
 
-[0892B] {#pl.12.0892b}
+[892B] {#pl.12.892b}
 1. Convenerunt. Graece: ἐπέστησαν. Verc. habet: adstiterunt.
 3. Respondete mihi. Graece: καὶ εἴπατέ μοι, et dicite mihi. Et ita Brix.
 20. Eum in seromone. Graece: αὐτοῦ λόγου. Corb. et Vind. sermones ejus. Verc. . . . illius.
@@ -722,7 +721,7 @@ CAP. XXI.
 16. A parentibus. Graece: καὶ ὑπὸ γονέων, et a parentibus. Et ita Verc.
 
 
-[0892C] {#pl.12.0892c}
+[892C] {#pl.12.892c}
 23. Pressura magna. Graece: ἀνάγκη μεγάλη. Verc. necessitas magna.
 25. Pressura gentium. Graece: συνοχὴ ἐθνῶν. Verc., compressio gentium. Brix., occursus gentium.
 26. Arescentibus. Graece: ἀποψυχόντων. In Verc. legitur, a refrigescentibus.
@@ -733,7 +732,7 @@ CAP. XXII.
 2. Timebant vero. Graece: ἐφοβοῦντο γὰρ, timebant enim. Et ita Verc. et Brix. Cantabrig. habet cum vulgata editione, ἐφοβοῦντο δὲ, timebant vero.
 
 
-[0892D] {#pl.12.0892d}
+[892D] {#pl.12.892d}
 3. Qui cognominabatur. In Graeco legitur, τὸν ἐπικαλούμενον; ut in Verc., qui cognominatur. In Cantabrig.τὸν καλούμενον.
 3. De duodecim. Graece: ἐκ τοῦ ἀριθμοῦ τῶν δώδεκα. Verc., de numero XII.
 Ibidem, 6. Ut traderet illum sine turbis. Graece:ἄτερ ὄχλου, sine turba. Et ita Verc., Corb., Vindeb. et Veron.
@@ -743,7 +742,7 @@ Ibidem, 6. Ut traderet illum sine turbis. Graece:ἄτερ ὄχλου, sine tur
 52. Et magistratus templi. Graeci codices hoc loco legunt, στρατηγοὺσ. Verc., Antistites.
 
 
-[0893A] {#pl.12.0893a}
+[893A] {#pl.12.893a}
 CAP. XXIII.
 10. Constanter. Graece: εὐτόνως. Verc. habet, vehementer.
 11. Cum exercitu suo. Graece: σὺν τοῖς στρατεύμασιν αὐτοῦ, cum exercitibus suis. Et ita Veron. et Corb. Brix. vero habet, cum militibus suis.
@@ -755,7 +754,7 @@ CAP. XXIII.
 33. Et latrones. Graece: καὶ τοὺς κακούργους, et maleficos. Et sic versu 39. Graece est κακούργοις, maleficis. Et ita habet Cod. Verc.
 
 
-[0893B] {#pl.12.0893b}
+[893B] {#pl.12.893b}
 42. Cum veneris in regnum tuum. Graece: ὅταν ἔλθης ἐν τῆ βασιλεία σου, cum veneris in regno tuo: et ita Verc.; Veron. habet, quando venies in regno tuo.
 48. Et omnis turba. Graece: καὶ πάντες ὄχλοι. Verc., et omnes . . . turbae.
 51. Et actibus eorum. Graece: καὶ τῆ πράξει αὐτῶν. Verc. habet, et operae illorum.
@@ -767,7 +766,7 @@ Ibid. Quae paraverant aromata. Addunt hic Graeci codices, καί τινες σ�
 4. Dum mente consternatae essent. Graece: ἐν τῶ διαπορεῖσθαι αὐτὰς. Brix., dum haesitarent.
 
 
-[0893C] {#pl.12.0893c}
+[893C] {#pl.12.893c}
 11. Verba ista. Graece: τὰ ῥήματα αὐτῶν, verba illarum. Et ita Brix.
 20. In damnationem mortis. Graece: εἰς κρῖμα, in judicium. Verc. in judicio.
 24. Ipsum vero non invenerunt. Graece: αὐτὸν δὲ οὐκ εἶδον, ipsum vero non viderunt. Et ita Corb., Veron. et Brix. quibus consonant Verc. et Gat., excepto quod, pro vero, legunt autem. Cantabrig. habet,αὐτὸν δὲ οὐκ εἱδομεν, ipsum vero non vidimus.
@@ -776,7 +775,7 @@ Ibid. Quae paraverant aromata. Addunt hic Graeci codices, καί τινες σ�
 30. Et porrigebat illis. Graece: καὶ ἐπεδίδου αὐτοῖς. Brix. habet, et dedit eis.
 
 
-[0893D] {#pl.12.0893d}
+[893D] {#pl.12.893d}
 31. Evanuit. Graece: ἄφαντος ἐγένετο. Veron. et Brix., invisus factus.
 32. Dum loqueretur in via. Graeci addunt ἡμῖν, nobis. Et ita Brix.
 35. Quae gesta erant in via. Graece: τὰ ἐν τῆ ὁδῶ, quae in via. Et ita Verc.
@@ -786,7 +785,7 @@ Ibid. Quae paraverant aromata. Addunt hic Graeci codices, καί τινες σ�
 43. Et cum manducasset coram eis, sumens reliquias, dedit eis. Graece tantum: Καὶ λαβὼν, ἐνώπιον αὐτῶν ἔφαγεν, et accipiens coram eis manducavit. Et ita Brix. et Verc. Sed Brix. pro eis, legit ipsis; et Verc. post manducavit, ponit coram ipsis.
 
 
-[0894A] {#pl.12.0894a}
+[894A] {#pl.12.894a}
 47. Incipientibus ab Hierosolyma. In Graeco Vulgato,ἀρξάμενον, incipientem. In Verc. incipiens. In Cantabrig. ἀρξαμένων.
 49. Sedete in civitate. Graece additur Ἱερουσαλὴμ, in civitate Jerusalem. Brix. habet, in civitate hac Jerusalem.
 
@@ -800,7 +799,7 @@ CAP. I.
 15. Et credite Evangelio. Graece: ἐν Ε ὐαγγελίω, in Evangelio. Et ita Verc.
 
 
-[0894B] {#pl.12.0894b}
+[894B] {#pl.12.894b}
 18. Relictis retibus. In Graeco additur αὑτῶν, suis. Et ita in Brix.
 38. In proximos vicos, et civitates. Graece: εἰς τὰς ἐχομένας κωμοπόλεις. Verc. legit, in proxima castella. Veron., castella confinia.
 39. Et in omni Galitaea. Graece: εἰς ὅλην τὴν Γαλιλαίαν, in omnem Galilaeam. Et ita Verc. absque, et.
@@ -813,7 +812,7 @@ CAP. II.
 16. Magister vester. Hae duae voces in Graeco desunt, ut etiam in Verc., Veron. et Corb.
 
 
-[0894C] {#pl.12.0894c}
+[894C] {#pl.12.894c}
 17. Sani. Graece: οἱ ἰσχύοντες, fortes. Et ita Veron. Ibid. Sed peccatores. In Graeco additur, εἰς μετάνοιαν. In Verc. quoque et Vind., in poenitentiam, forte ex Luca additum.
 26. Sub Abiathar principe sacerdotum. Haec desunt in ms. Cantabrigiensi, atque etiam in Verc., Veron. et Vind.
 CAP. III.
@@ -824,7 +823,7 @@ CAP. III.
 22. Beelzebub. Graece est, Βεελζεβοὺλ. Et ita habet Brix. Vind. vero, Behelzebul; Veron., Belzebul.
 
 
-[0894D] {#pl.12.0894d}
+[894D] {#pl.12.894d}
 CAP. IV.
 10. Et hi, qui cum eo, erant duodecim. Graece: οἱ περὶ αὐτὸν σὺν τοῖς δώδεκα. Brix. legit, hi, qui cum eo erant cum duodecim.
 18. Et alii sunt. Graece: καὶ οὗτοί εἰσιν. Brix., et hi sunt.
@@ -837,7 +836,7 @@ CAP. V.
 10. Ne se. Graece: ἵνα μὴ αὐτούς. Brix., Corb. et Vind. habent, ne . . . eos.
 
 
-[0895A] {#pl.12.0895a}
+[895A] {#pl.12.895a}
 12. Spiritus. Graece: πάντες οἱ δαίμονες. Verc., universa daemonia. Brix. habet tantum, daemonia.
 13. Praecipitatus est. Graece: κατὰ τοῦ κρημνοῦ. Veron., per praeceps.
 13. Ad duo millia. Graece: ἦσαν γὰρ ὡς δισχίλιοι. Verc. videtur legisse, erant autem circiter duo millia. Brix. et Vind. habent, erant autem quasi duo millia.
@@ -850,7 +849,7 @@ Ibid. Et decollavit. Graece: ὁ δὲ ἀπελθὼν ἀπεκεφάλισε�
 35. Et jam hora praeterivit. Graece: καὶ ἤδη ὥρα πολλή. Verc., et hora jam multa, etc.
 
 
-[0895B] {#pl.12.0895b}
+[895B] {#pl.12.895b}
 51. Et plus magis. Graece: καὶ λίαν ἐκ περισσοῦ. Veron. habet, et abundantius.
 Ibid. Stupebant. In Graeco additur, καὶ ἐθαύμαζον, et mirabantur. Et ita habent Veron. et Brix. In Verc. legitur, cum admiratione.
 56. In plateis. Graece: ἐν ταῖς ἀγοραῖς. Verc., in foro.
@@ -863,7 +862,7 @@ CAP. VII.
 37. Fecit audire. Graece: ποιεῖ, facit, etc. Et ita Verc. ac Brix.
 
 
-[0895C] {#pl.12.0895c}
+[895C] {#pl.12.895c}
 CAP. VIII.
 1. Convocatis discipulis. In Graeco additur, ὁ Ἰησοῦς. Et ita in Brix.
 20. Quot sportas fragmentorum. Graece, πόσων σπυρίδον πληρώματα κλασμάτων. In Brix. legitur, quot sportas plenas fragmentorum.
@@ -875,7 +874,7 @@ CAP. X.
 17. Ut vitam aeternam percipiam. Graece: κληρονομήσο. Verc. et Brix., possideam.
 
 
-[0896A] {#pl.12.0896a}
+[896A] {#pl.12.896a}
 21. Et sequere me. In Graeco additur, ἄρας τὸν σταυρόν. In Verc., et sublata cruce.
 29. Aut matrem. In Graeco additur, ἢ γυναῖκα, aut uxorem. Et ita in Brix.
 40. Non est meum dare vobis. Illud vobis deest in Graeco, in Verc., Corb., Vindeb. et Veron.
@@ -890,7 +889,7 @@ CAP. XII.
 31. Secundum autem simile est illi. Graece: καὶ δευτέρα ὁμοία αὕτη. Veron., secundum simile illi.
 
 
-[0896B] {#pl.12.0896b}
+[896B] {#pl.12.896b}
 38. Cavete a Scribis. Graece: βλέπετε ἀπὸ τῶν γραμματέων, videte a Scribis. Et ita Corbeien., Vindebon. et Veronen.
 38. Qui volunt ambulare in stolis, et salutari. Graece:καὶ ἀσπασμοὺς, qui volunt ambulare in stolis, et salutationes. Et ita Veron.
 40. Sub obtentu prolixae orationis. Graece: καὶ προφάσει μακρᾶ προσευχόμενοι. Verc. et Corb., occasione longa orantes. Vind., oratione longa orantes.
@@ -903,7 +902,7 @@ CAP. XIV.
 19. Numquid ego? In Graeco additur καὶ ἄλλος, μήτι ἐγώ, et alius: Numquid ego? Et ita in Corb., Verc., Vindeb. et Brix.
 
 
-[0896C] {#pl.12.0896c}
+[896C] {#pl.12.896c}
 22. Sumite. In Graeco Vulgato additur, φάγετε; in Corb., edite. Non est tamen illud φάγετε, in mss. Alexandrino, et Cantabrigiensi.
 34. Et vigilate. In Graeco additur μετ ἐμοῦ, mecum. Et ita in Gat.
 50. Tunc discipuli ejus. Non sunt in libris Graecis haec tria verba, nec in Verc. et Brix.

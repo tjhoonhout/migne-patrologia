@@ -1,17 +1,17 @@
 ---
-id: pg.066.1663
-sigla: pg.66.notes-on-the-praise-of-baldness-notae-ad-encomium-calvitii
+id: pg.066.1663.grc
+work: pg.066.1663
 title: "Notes on the Praise of Baldness (Notae ad Encomium calvitii)"
-work: "Notes on the Praise of Baldness (Notae ad Encomium calvitii)"
 creator: "Johann Georg Krabinger"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 66"
+authority-type: father
+edition: "PG 66"
 columns: "1661–1733"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1663.xml)"
 status: current
-anchors: "sigla.reference — {#pg.66.colN}"
+anchors: "migne-column — {#pg.66.colN}"
 ---
 
 # Notes on the Praise of Baldness (Notae ad Encomium calvitii)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.66.colN}"
 **Author**: Johann Georg Krabinger  
 **Series**: PG 66  
 **Columns**: 1661–1733  
-
 [1661] {#pg.66.1661}
 hæc nostri laudans, inverso ordine exhibet : Θέα τὰ κάλλη καὶ τὴν πομπείαν τῆς φύσεως, quod nimis languidum est. Vulgatæ lectioni respondent infra τριχῶν κάλλεσιν, et ep. 11, p. 171, τοῖς νοῦ κάλλεσιν. Cf. C. F. Hermann. ad Lucian. Quomodo histor. conscrib. oport., p. 97.
 (14) Ῥίζαι, καλάμη, φλοιός. « Varro i De re rust., c. 48 : Spica ea, quæ mutilata non est, in hordeo et tritico tria habet continentia, granum, glumam, aristam, et etiam primitus spica cum oritur, vaginam. Granum dictum, quod est intimum solidum : gluma, qui est folliculus ejus : arista, quæ ut acus tenuis longa eminet e [Petav. e om.] gluma. Vid. Greg. Nyssen. Orat. de Mortuis, p. 1063, Petav. » — De voc. λέμματα vid. Mœr. Attic. p. 243, et ibi Pierson. Proxime in Par. C pro ἀτελὴς ἔτι scriptum legitur ἀτελὴς ἐστι.
@@ -50,10 +49,7 @@ hæc nostri laudans, inverso ordine exhibet : Θέα τὰ κάλλη καὶ τ
 [1675] {#pg.66.1675}
 Tum Mon. BD περιστέλλουσιν, quod recepi. Reliqui c. edītt. περιστέλλουσι.
 (80) Καὶ ἔστιν αὐτοῖς κωμαστήρια τὰ κιβώτια. « Κωμαστήρια et κωμασταὶ quidnam Ægyptiis fuerint, nusquam a me lectum: neque ab ullo glossographo, quod sciam, adnotatum. Certum apud illos sacerdotii genus fuisse conjicio, quod epulis ac sacrificiis præesset, cujusmodi apud Romanos epulones erant. Ægyptiis enim convivia atque epulas in templis instruere, et in multos dies producere solebant. Juven., Sat. 15 [41 sqq.] :
-ne magnæ gaudia cœnæ
-Sentirent positis ad templa et compita mensis,
-Pervigilique toro, quem nocte ac luce jacentem
-Septimus interdum sol invenit.
+ne magnæ gaudia cœnæ Sentirent positis ad templa et compita mensis, Pervigilique toro, quem nocte ac luce jacentem Septimus interdum sol invenit.
 Clem. Alex., v. Strom. [c. 7, p. 671], ἡδὴ δὲ κἂν ταῖς καλουμέναις παρ' αὐτοῖς κωμασίαις τῶν θεῶν χρυσᾶ ἀγάλματα, etc. Κωμασταὶ igitur sacerdotes ii dicti, a κῶμος, quod comessationem significat. Noster i De Provid. [ p. 94 ], ubi de regum inaugurandorum ritu loquitur, κωμαστάς, ζακόρους et προφήτας suffragia tulisse ait, ex quibus prophetæ centum manus æquarent, comastæ xx, ζάκοροι, x. Quare comastarum dignitas ut prophetica inferior, sic ædituorum gradu potior fuit. Κωμαστήρια vero aut sacrum ipsum adytum nominat, in quo ritus ab his et cæremoniæ perficerentur; aut ea ipsa sacra, quæ in iis religiose haberentur. Alioqui κωμασταὶ dicebantur, qui intempestivis conviviis ac comessationibus religionis etiam causa noctem traherent. Xenoph. vii [c. 5. § 26 Schneid.] Κύρου παιδ. Κῶμου religionis causa in honorem Bacchi fieri Athenis soliti mentio est in lege, quam citat Demosth. Contr. Mid. [c. 4, p. 14, ed. Buttmann.; in Oratt. Attice. ed. Bekker., t. IV, p. i, p. 465, sq.] De sphæra quod ait Synesius, cam ab Ægyptiis in adytis coli consuevisse, potest illustrari, si cum eo componatur, quod in iii De præp. [evangel.] scribit Euseb. [imo Porphyrius ap. Euseb.] p. 60 edit. Græcæ [Rob. Steph.; iii, 7, p. 98, ed. Viger., Paris. 1628.], ubi sphæram et sphærica dicit mundo, et Soli Lunæque consecrari solere: necnon circulos et circulorum arcus. » Petav. — Κωμαστήρια, quæ Vatic. liber interpretatur voce θυσιαστήρια, cold. mei omnes agnoscunt. Idem occurrit vocabulum ap. Nostrum de Provid. p. 94, ubi ritum creandi Ægyptiorum regis sic describit: οἱ τὸ κῦρος (vulg. κύρος) ἔχοντες τῆς αἱρέσεως, ἐπειδὰν ἐπιθειάσηται βασιλεύς, καὶ οἷς τοῦτο τὸ ἔργον, ἄπαν κινήσωσι κωμαστήριον — στρατιώτας μὲν χεῖρας αἴρουσι, κ. τ. λ. Sed priore loco Wesselingius ad Diod. Sic. iii, 5, t. I, p. 177, legendum proposuit πωμαστήρια, assentientibus F. S. de Schmidt Dissert. de sacerdoti. et sacrifice. Ægyptiorum, p. 214; Schneidero in Lexico Græco-Germ. v. πωμαστήριον, in quo perperam citatur Synes. De Provid., 1, p. 94; et Sturzio De dialect. Maced. et Alexandr., p. 104. Contra Lobeckius Aglaoph., t. I, p. 372, not., conjiciebat καὶ μυστήρια, additis verbis, Habent quoque illi secreta sua, scil. τὰ κιβώτια, etc. Neque dissentit Cornarius, vertens, Et sunt ipsis sacra mysteria, arculæ occultantes, ut aiunt, has sphæras. Equidem nihil mutandum censeo; nam voc. κωμαστήρια pro adjectivo positum videtur, ita ut sensus sit : Sunt etiam iis, quæ a comastis, s. pastophoris, in pompa circumferantur, cistæ illæ, de quibus Appuleius Metamorph. xi, p. 777 ed. Oudendorp., Ferebatur ab aliis cista secretorum capax, penitus celans operta magnificæ religionis. Vertit etiam Zoëga De orig. et us. obelisec., p. 512, quem secutus est Creuzerus in Dionys. vol. 1, p. 412, In pompis autem præferunt cistas, in quibus occultantur globi illi, quos si viderct populus, indigne ferret. Cæterum de hoc comastarum munere vid. F. S. de Schmidt Dissert. cit., p. 211, sqq., Sturz. lib. c. p. 102 sqq.; Drumann. in libro,
 
 

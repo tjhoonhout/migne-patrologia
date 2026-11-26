@@ -1,17 +1,17 @@
 ---
-id: pg.088.1923
-sigla: pg.88.christian-topography-topographia-christiana
+id: pg.088.1923.grc
+work: pg.088.1923
 title: "Christian Topography (Topographia Christiana)"
-work: "Christian Topography (Topographia Christiana)"
 creator: "Cosmas Indicopleustes"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 88"
+authority-type: father
+edition: "PG 88"
 columns: "7–27"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1923.xml)"
 status: current
-anchors: "sigla.reference — {#pg.88.colN}"
+anchors: "migne-column — {#pg.88.colN}"
 ---
 
 # Christian Topography (Topographia Christiana)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.88.colN}"
 **Author**: Cosmas Indicopleustes  
 **Series**: PG 88  
 **Columns**: 7–27  
-
 [7] {#pg.88.7}
 
 

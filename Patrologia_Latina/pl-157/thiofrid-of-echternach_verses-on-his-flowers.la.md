@@ -1,17 +1,17 @@
 ---
-id: pl.157.8579
-sigla: pl.157.verses-on-his-flowers
+id: pl.157.8579.la
+work: pl.157.8579
 title: "Verses on His Flowers"
-work: "Verses on His Flowers"
 creator: "Thiofrid of Echternach"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8579.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Verses on His Flowers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Thiofrid of Echternach  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Versus de suis floribus
 THIOFRIDI VERSUS DE SUIS FLORIBUS.

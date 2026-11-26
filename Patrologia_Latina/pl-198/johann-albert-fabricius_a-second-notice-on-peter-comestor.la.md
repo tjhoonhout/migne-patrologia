@@ -1,17 +1,17 @@
 ---
-id: pl.198.4682
-sigla: pl.198.a-second-notice-on-peter-comestor
+id: pl.198.4682.la
+work: pl.198.4682
 title: "A second notice on Peter Comestor"
-work: "A second notice on Peter Comestor"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4682.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # A second notice on Peter Comestor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Notitia altera
 NOTITIA ALTERA.(FABRIC., Bibliotheca mediae et infimae Latinitatis, t. V, p. 404.)
@@ -46,5 +45,5 @@ Ut venae etiam Comestoris specimen a me lectori offeratur, en Decastichon in lau
 Si fieri posset, etc, vide notitiam priorem col. 1045.
 
 
-[198] {#pl.198.198}
+[198] {#pl.198.198.2}
 Cap. 380, de S. E. Ridiculum id videtur Labbeo, t. II, p. 199. Sed verissima interdum etiam videmus esse quae sunt ridicula. Rich. Simon Tom. II, Hist. Crit. du Nouveau Testament pag. 320. Il n' y avait rien en ce temps-là de plus grand ni de plus estimé pour l' Écriture sainte que le Pierre Comestor, qui a été traduit dans plusieurs langues de l' Europe. On ne lisait la Bible que de la manière qu' elle était dans ce compilateur, et avec ses gloses. Cet usage a duré longtemps en France. Bibliot. Patrum Tom. XXIV. edit. Lugdun. pag. 1385.

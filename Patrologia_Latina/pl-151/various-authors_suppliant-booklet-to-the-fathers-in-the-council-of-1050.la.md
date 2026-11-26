@@ -1,35 +1,34 @@
 ---
-id: pl.151.2580
-sigla: pl.151.suppliant-booklet-to-the-fathers-in-the-council-of-1050
+id: pl.151.2580.la
+work: pl.151.2580
 title: "Suppliant Booklet to the Fathers in the Council of 1050"
-work: "Suppliant Booklet to the Fathers in the Council of 1050"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
-columns: "151–0726C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 151"
+columns: "151–726C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2580.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Suppliant Booklet to the Fathers in the Council of 1050
 
 **Author**: Various authors  
 **Series**: PL 151  
-**Columns**: 151–0726C  
-
+**Columns**: 151–726C  
 [151] {#pl.151.151}
 Libellus supplex ad Patres in concilio anno 1050
 LIBELLUS SUPPLEX MONACHORUM ARULENSIUM Ad Patres in concilio apud S. Tiberium anno 1050 congregatos, adversus bonorum monasterii invasores.(MANSI, Concil. XIX, 793.)
 Orthodoxis Patribus omnigena veneratione dignis, quos sancta ex diversis aggregavit fides partibus, quosque rectit in dilectione fraternitatis vinculum geminae charitatis, pontificibus videlicet, quibus collata est cura ecclesiarum Dei, grex tantillus almae Dei Genitricis Mariae coenobii Arulas hanc querimoniae clementiae vestrae dirigit paginam, in qua sunt adnotata praedia quae se causatur ab injustis et pravis hominibus per vim seu per donationes illicitas, seu sub praetextu cujuslibet fraudulentiae, a suo jure distracta. Nam noscat almitas vestra praefatum coenobium noviter aedificari coeptum pro tantorum amissione praediorum, non est posse nostrum illud ad perfectum usque perducere, necessaria deficiente quae sustentationi competunt fragilitatis humanae. Idcirco praedictus tam variis casibus fatigatus, Dei omnipotentis supplex vestramque omnium deposcit clementiam, ut ob amorem ejusdem gloriosae genitricis auctoritate pontificali feriantur a vobis vinculo justae damnationis, et excommunicationis quousque retinuerint praedicta praedia praedictae Virginis. Haec sunt vero nomina praediorum et militum ea possidentium. In primis alodem S. Mariae, quem habet in comitatu Berchitano, id est in Marola cum ipsa ecclesia, et in Avisano tenet mulier Reinaldi qui fuit quondam cum filio suo. Remundus Arnaldi alodem de Orlarios, Gausbertus ipsum de Pidre et de Ursiniano, Guillelmus Oliba ipsum de Corneliano, Guillelmus Johannis tenet S. Mariam de Panisar, et ipsas vineas de Clusa. Willelmus Dalmatii ipsum alodem de Maras, et de campo Eldrici, et de Tressera, et de villa Mulacha, et ipsum de Keixanos, Bernardus Olivae alodem de Rutmors, et de Kastellone et de Rodas, Aicardus Odonis alodem de Rabdos, Bernardus Adalberti ecclesiam de Chasamori, Arnaldus Johannis alodem de Elsinas, Seniofredus Mironis alodem de Terradas, et in Pines medium mansum, Deusdefranc mansum unum in Terrodas, Segarus Berardi ipsos mansos et ipsos alodes de Terradas, et in Cirasia mansos tres, et ipsos mansos cum alode de Ortos, et ipsos mansos cum alode de villa Rubeo, et ipsos de Vilaro castellano, et ipsum alodem de Costa et ipsum de Felgus, et de Valedella, et de Campo Sambuce. Seguinus tenet in Albiniano inter mansos et bordas septem, et ipsum decimum de Rabugadas cum medium mansum, etc., et multa alia nobis aufert. Udalgerius vicecomes tenet totum alodium de Alleles.
 
 
-[0724D] {#pl.151.0724d}
+[724D] {#pl.151.724d}
 Synodus anathema pronuntiat adversus invasores bonorum monasterii.
 Cum sancta cogeret nos fides ex diversis in unum congregari partibus, sanctam celebraturi synodum Idibus Julii apud beatum Thiberium, cum religiosorum multitudine abbatum, et honestissimorum virorum utriusque sexus, aetatis vel ordinis; oblata est querimoniae pagina oculis nostris ex monachis almae Mariae Virginis coenobio Arulis, simul cum praenotata praedia quae sibi ab injustis tolluntur hominibus: pro qua amissione rerum compulsi adire praesentiam nostram, suffragium expetentes nostrum: quod illis negare non est nostri ordinis, nec rectum, cum in periculis subvenire debeamus, et in necessitate constitutis ferre justitiam. Ob hoc igitur nos humiles Jesu Christi pontifices advertentes tantam tamque inauditam servorum Dei querimoniam, instinctu ejusdem provocamur ad compescendum eam juxta posse nostrum ad decreta canonum. Idcirco ego Wifredus almae primae Narbonae metropolitanus confirmo. + Ugo episcopus Uzetensis. + Arnallus episcopus Magalonensis. + Berengarius episcopus Biterrensis. + Bernardus episcopus Lutoviensis. + Gontarius episcopus Agatensis. + Berengarius episcopus Elnensis Illi qui fuerunt ad subversionem de Malo, de S. Maria, de Riarde, Roland videlicet et alli qui consensi fuerunt, cum legatis caeterorum coepiscoporum nostrorum et cum abbatibus religiosis ex diversis ordinibus Gothiae ac Spaniae, nolentes exorbitare a regulis SS. Patrum, accensi flamma Spiritus sancti, percutimus eos, qui in supra scripta culpa atque negligentia sunt aut erunt irretiti, secundum quod in culpa sunt aut erunt implicati, per gladium Patris, et Filii, et Spiritus sancti, et per anathematizationem omnium quae sunt, fuerunt et erunt fidelium Dei, nisi ad veram poenitentiam venerint, et secundum posse illorum emendaverint, sint extorres a liminibus sanctae Dei Ecclesiae, in anathematizatione sint omnes superius nominati, omnesque maledictiones Veteris et Novi Testamenti super eorum capita multiplicamus. Maledicti sint in civitate, maledicti in agro, maledicta horrea eorum et cellaria eorum, maledicti cibi eorum et reliquiae ipsorum, maledicta sint inferiora ventris eorum et fructus terrae ipsorum, armenta et greges ipsorum; maledicti ingredientes et egredientes. Mittat super eos Dominus famem et pestilentiam et increpationem in omnia opera eorum quae faciunt, donec conterat eos et perdat velociter propter adinventiones eorum pessimas, in quibus relinquunt Dominum. Adducat Dominus super illos pestilentiam donec deleat eos de terra quam possident. Percutiat eos egestate et febri et frigore, ardore et aestu, et aere corrupto, ac rubigine; et persequatur eos donec pereant. Tradat illos Dominus corruentes coram inimicis suis. Sint cadavera illorum volatilibus in escam et bestiis terrae, et non sit qui abigat. Sint percussi caecitate, et amentia ac furore mentis; et palpent in meridie sicut palpari solet caecus in tenebris: et non dirigantur gressus eorum. Maledicta sint capita eorum per septem portas, id est per nares, et aures, et oculos, et per buccam eorum. Maledictum sit cerebrum eorum, capilli, humeri, brachia, manus, digiti, frons, cilia, linguae, dentes, gulae, pectus, dorsum, cor, venter, umbilicus, interiora, exteriora, et posteriora, vitalia, inguines, coccae, geniculi, tibiae, tali, pedes, plantae, articuli, venae, juncturae, viscera, ossa, medulla. Haec omnia praenominata illorum maledicta sint nisi resipuerint, et ad veram poenitentiam venerint. Et haec regula maledictionis atque anathematizationis servetur, et permaneat in omnibus primatum ecclesiis. Quicunque igitur cum praenominatis hominibus locuti fuerint scienter, nisi emendare eos hortati fuerint, aut cum eis manducaverint, biberint, dormierint, in aliquove participati fuerint, nisi resipuerint; si clericus fuerit, proprio ordine periclitabitur, si laicus aut femina, nisi paupertate aut metu deprehensus fuerit, praedicta damnatione perdendum, et anathematizandum et excommunicandum se esse perhorrescat.
 
 
-[0726C] {#pl.151.0726c}
+[726C] {#pl.151.726c}
 Acta synodus Idus Julii anno incarnati Verbi 1050, indictione III, anno XX, regnante rege Henrico in Francia, anni cycli octavi decimi VI. Sriptum per manus Olivae + Guislibertus, gratia Dei episcopus Barcinonensis, Wifredus praesul +.

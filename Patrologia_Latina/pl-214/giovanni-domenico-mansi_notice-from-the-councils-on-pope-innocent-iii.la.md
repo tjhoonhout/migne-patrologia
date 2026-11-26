@@ -1,17 +1,17 @@
 ---
-id: pl.214.6656
-sigla: pl.214.notice-from-the-councils-on-pope-innocent-iii
+id: pl.214.6656.la
+work: pl.214.6656
 title: "Notice from the councils on Pope Innocent III"
-work: "Notice from the councils on Pope Innocent III"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 214"
+authority-type: father
+edition: "PL 214"
 columns: "214–XIVB"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6656.xml)"
 status: current
-anchors: "sigla.reference — {#pl.214.colN}"
+anchors: "migne-column — {#pl.214.colN}"
 ---
 
 # Notice from the councils on Pope Innocent III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.214.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 214  
 **Columns**: 214–XIVB  
-
 [214] {#pl.214.214}
 Notitia ex conciliis
 NOTITIA EX CONCILIIS.(MANSI, XXII, 687.)

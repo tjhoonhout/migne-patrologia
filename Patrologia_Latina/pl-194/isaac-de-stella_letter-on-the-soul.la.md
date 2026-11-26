@@ -1,17 +1,17 @@
 ---
-id: pl.194.6017
-sigla: pl.194.letter-on-the-soul
+id: pl.194.6017.la
+work: pl.194.6017
 title: "Letter on the Soul"
-work: "Letter on the Soul"
 creator: "Isaac de Stella"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1889A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6017.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Letter on the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Isaac de Stella  
 **Series**: PL 194  
 **Columns**: 194–1889A  
-
 [194] {#pl.194.194}
 Epistola de anima
 ISAAC DE STELLA EPISTOLA AD QUEMDAM FAMILIAREM SUUM DE ANIMA

@@ -1,17 +1,17 @@
 ---
-id: pl.036.1975
-sigla: pl.36.verses-on-the-epitome-of-augustines-commentaries
+id: pl.036.1975.la
+work: pl.036.1975
 title: "Verses on the Epitome of Augustine's Commentaries"
-work: "Verses on the Epitome of Augustine's Commentaries"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 36"
+authority-type: father
+edition: "PL 36"
 columns: "36"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1975.xml)"
 status: current
-anchors: "sigla.reference — {#pl.36.colN}"
+anchors: "migne-column — {#pl.36.colN}"
 ---
 
 # Verses on the Epitome of Augustine's Commentaries
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.36.colN}"
 **Author**: Uncertain author  
 **Series**: PL 36  
 **Columns**: 36  
-
 [36] {#pl.36.36}
 Versus ad epitomen commentariorum Augustini
 VERSUS AD EPITOMEN COMMENTARIORUM AUGUSTINI IN PSALMOS, CONTENTAM IN VETERE CODICE COLBERTINO, Cui codici propylaeum, camerae forma, ad Davidis complectendam imaginem appictum conspicitur, et inscriptum his ad fornicem verbis: Landulfus ovans hunc libellum fieri jussit, pro quo funde preces carmina qui legis, etc. At vero ad imaginis pedes: Orate pro Annone, hoc supplico.

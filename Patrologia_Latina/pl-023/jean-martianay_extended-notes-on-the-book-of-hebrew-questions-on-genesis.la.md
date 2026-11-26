@@ -1,17 +1,17 @@
 ---
-id: pl.023.6796
-sigla: pl.23.extended-notes-on-the-book-of-hebrew-questions-on-genesis
+id: pl.023.6796.la
+work: pl.023.6796
 title: "Extended notes on the book of Hebrew Questions on Genesis"
-work: "Extended notes on the book of Hebrew Questions on Genesis"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1565B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6796.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Extended notes on the book of Hebrew Questions on Genesis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23–1565B  
-
 [23] {#pl.23.23}
 Notae prolixiores in librum Hebraicarum quaestionum in Genesim
 NOTAE PROLIXIORES IN LIBRUM HEBRAICARUM QUAESTIONUM IN GENESIM.

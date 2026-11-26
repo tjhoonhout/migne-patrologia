@@ -1,17 +1,17 @@
 ---
-id: pl.201.193
-sigla: pl.201.testament
+id: pl.201.193.la
+work: pl.201.193
 title: "Testament"
-work: "Testament"
 creator: "Alain of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/193.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Alain of Auxerre  
 **Series**: PL 201  
 **Columns**: 201  
-
 [201] {#pl.201.201}
 Testamentum
 TESTAMENTUM ALANI.( Gallia Christiana nova, t. XII, c. 136.)

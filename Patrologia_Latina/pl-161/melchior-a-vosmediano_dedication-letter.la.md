@@ -1,17 +1,17 @@
 ---
-id: pl.161.7012
-sigla: pl.161.dedication-letter
+id: pl.161.7012.la
+work: pl.161.7012
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Melchior a Vosmediano"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 161"
+authority-type: father
+edition: "PL 161"
 columns: "161"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7012.xml)"
 status: current
-anchors: "sigla.reference — {#pl.161.colN}"
+anchors: "migne-column — {#pl.161.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.161.colN}"
 **Author**: Melchior a Vosmediano  
 **Series**: PL 161  
 **Columns**: 161  
-
 [161] {#pl.161.161}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA
@@ -31,5 +30,5 @@ Majores nostri, Philippe maxime rex Catholice, summa diligentia contendere niteb
 Bruxellae, 15 Martii 1557.
 
 
-[161] {#pl.161.161}
+[161] {#pl.161.161.2}
 Panormiam a Decreto non distinguit. Vide Dissertationem in Decretum Ivonis, supra col. XLIX, [EDIT].

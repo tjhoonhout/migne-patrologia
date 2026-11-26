@@ -1,17 +1,17 @@
 ---
-id: pl.145.4353
-sigla: pl.145.order-of-things
+id: pl.145.4353.la
+work: pl.145.4353
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
+authority-type: father
+edition: "PL 145"
 columns: "145–1224"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4353.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.145.colN}"
 **Author**: The Editors  
 **Series**: PL 145  
 **Columns**: 145–1224  
-
 [145] {#pl.145.145}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

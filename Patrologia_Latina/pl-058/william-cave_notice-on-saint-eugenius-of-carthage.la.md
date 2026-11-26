@@ -1,17 +1,17 @@
 ---
-id: pl.058.3523
-sigla: pl.58.notice-on-saint-eugenius-of-carthage
+id: pl.058.3523.la
+work: pl.058.3523
 title: "Notice on Saint Eugenius of Carthage"
-work: "Notice on Saint Eugenius of Carthage"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3523.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Notice on Saint Eugenius of Carthage
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: William Cave  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Notitia
 NOTITIA EX CAVE.

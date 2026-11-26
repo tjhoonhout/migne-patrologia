@@ -1,17 +1,17 @@
 ---
-id: pl.194.7650
-sigla: pl.194.admonition-on-gerhoh-of-reichersbergs-de-aedificio-dei
+id: pl.194.7650.la
+work: pl.194.7650
 title: "Admonition on Gerhoh of Reichersberg's De Aedificio Dei"
-work: "Admonition on Gerhoh of Reichersberg's De Aedificio Dei"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7650.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Admonition on Gerhoh of Reichersberg's De Aedificio Dei
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Monitum
 MONITUM IN LIBRUM SEQUENTEM.(D. B. Pezius, Praef. ad tom. II, Thes. Anecdot., p. XXVI.)

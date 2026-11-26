@@ -1,25 +1,24 @@
 ---
-id: pl.221.3976
-sigla: pl.221.sermon-index-on-the-epistles
+id: pl.221.3976.la
+work: pl.221.3976
 title: "Sermon index on the epistles"
-work: "Sermon index on the epistles"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0060"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–60"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3976.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Sermon index on the epistles
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0060  
-
+**Columns**: 221–60  
 [221] {#pl.221.221}
 Index concionatorius in epistolas
 CXCIV. INDEX CONCIONATORIUS IN EPISTOLAS QUAE INTER MISSARUM SOLEMNIA LEGUNTUR PER ANNI CURRICULUM, JUXTA RITUM ROMANUM, EXPONENS VARIAS EXPLANATIONES, SERMONES, HOMILIAS ET COMMENTARIA AD ELUCIDATIONEM CUJUSQUE EPISTOLAE CONGRUENTIA, UNDE VELUT EX UBERIORI FONTE UTILIA SIMUL ET JUCUNDA DEDUCERE LECTORI LICEBIT.
@@ -28,15 +27,15 @@ CXCIV. INDEX CONCIONATORIUS IN EPISTOLAS QUAE INTER MISSARUM SOLEMNIA LEGUNTUR P
 PROPRIUM DE TEMPORE.
 
 
-[0049] {#pl.221.0049}
+[49] {#pl.221.49}
 Dominica I Adventus. (Ex Epist. ad Rom., cap. XIII, v. 11-14).--S. Ambrosius, XVII, 163 .--S. Hieronymus, XXX, 706 .--S. Augustinus, XXXV, 2085 .--Cassianus, XLIV, 201 .--Primasius, LXVIII, 498 .--Smaragdus, CII, 512 .--Rabanus Maurus, CXI, 1570.--Sedulius Scotus, CIII, 118 .--Walafridus Strab., CXIV, 513 . Haymo, CXVII, 486 .--Lanfrancus, CL, 147 .--S. Bruno Carthus., CLIII, 207 .--Petrus Abaelardus, CLXXVIII, 951 .--Hervaeus, CLXXXI, 779 .--Petrus Lombardus, CXCI, 1509 .
 
 
-[0050] {#pl.221.0050}
+[50] {#pl.221.50}
 Dominica II Adventus. (Ex Epist. ad Rom., cap. XV, v. 4-13).--S. Ambrosius, XVII, 172 .--S. Hieronymus XXX. 710 .--S. Augustinus, XXXV, 2086 .--Primasius, LXVIII, 501 .--Cassiodorus, LXX, 1330 .--Smaragdus, CII, 515 .--Sedulius Scotus, CIII, 121 .--Rabanus Maurus, CXI, 1593 .--Walafridus Strab., CXIV, 516 .--Haymo, CXVII, 493 .--Lanfrancus, CL, 149 .--S. Bruno Carthus., CLIII, 370 .--Hugo a S. Victore, CLXXV, 511 .--Abaelardus, CLXXVIII, 963 .--Hervaeus, CLXXXI, 796 --Guillelmus abb., CLXXX, 678 .--Petrus Lombardus, CXCI, 1520 .
 
 
-[0051] {#pl.221.0051}
+[51] {#pl.221.51}
 Dominica III Adventus. (Ex Epist. ad Philipp., cap. IV, v. 4-7).--S. Ambrosius, XVII, 418 .--S. Hieronymus, XXX, 851 .--S. Augustinus, XXXVIII, 933 .--Cassiodorus, LXX, 1347 .--Primasius, LXVIII, 637 .--Smaragdus, CII, 523 .--Sedulius Scotus, CIII, 217 .--Rabanus Maurus, CXI, 502 .--Walafridus Strab., CXIV, 607 .--Haymo, CXVIII, 749 .--Lanfrancus, CL, 317 .--S. Bruno Carthus., CLIII, 370 .--Hugo a S. Victore, CLXXVI, 580 .--Hervaeus mon., CLXXXI, 1306 .--Petrus Lombardus, CXCII, 252 .
 Feria IV Quatuor Temporum Adventus. (Ex Isa., cap. II, v. 2-4).--S. Hieronymus, XXIV, 42 .--Walafridus Strab., CXIII, 1236 .--Haymo, CXVI, 729 .--Hervaeus, CLXXXI, 45 .
 Feria VI Quatuor Temporum Adventus. (Ex Isa., cap. XI, v. 1-5.)--S. Hieronymus, XXIV, 144 .--Walafridus Strab., CXIII, 1250 .--Haymo, CXVI, 779 .--Hervaeus, CLXXXI, 140 .
@@ -54,7 +53,7 @@ Dominica intra Octavam Nativitatis Domini. (Ex Epist. ad Galat., cap. IV, v. 1-7
 S. Hieronymus, XXVI, 370 .--S. Augustinus, XXXV, 2126 .--Primasius, LXVIII, 594 .--Smaragdus, CII, 62 .--Sedulius Scotus, CIII, 188 .--Claudius Taurin., CIV, 878 .--Haymo, CXVII, 684 .--Rabanus Maurus, CXII, 310.--Walafridus Strabus, CXIV, 578 .--S. Bruno Carthus., CLIII, 301 .--Hugo de S. Victore, CLXXV, 562 .--Hervaeus, CLXXXI, 1162 .--Petrus Lombardus, CXCII, 133 .
 
 
-[0052] {#pl.221.0052}
+[52] {#pl.221.52}
 In Circumcisione Domini. (Ex Epist. ad Tit., cap. II, v. 11-14.)-- Vide in festivitatem Nativitatis Domini, ad I Missam.
 Dominica intra Circumcisionem et Epiphaniam. (Ex Epist. ad Rom., cap. XII, v. 1-5.)--S. Ambrosius, XVII, 156 .--S. Hieronymus, XXVI, 700 .--Primasius, LXVIII, 493 .--Smaragdus, CII, 75 .--Sedulius Scotus, CIII, 109 .--Rabanus Maurus, CXI, 1541 .--Walafridus Strabus, CXIV, 510 .--Haymo, CXVII, 468 .--S. Bruno Carthus., CLIII, 100 .--Abaelardus, CLXXVIII, 938 .--Guillelmus abb., CLXXX, 669 .--Hervaeus, CLXXXI, 763 .--Petrus Lombardus, CXCI, 1495 .
 In festo Epiphaniae Domini. (Ex Isa., cap. LV, v. 1-7.)--S. Hieronymus, XXIV, 587 .--Smaragdus, CII, 68 .--Walafridus, CXIII, 1302 .--Haymo, CXVI, 1031 .--Hervaeus, CLXXXI, 541 .
@@ -70,7 +69,7 @@ Feria IV Cinerum (Ex Joel., cap. II, v. 12-17.)--S. Hieronymus, XXV, 966 .--Haym
 Feria VI post Cineres. (Ex Isa., cap. LVIII, v. 1-9.) S. Hieronymus, XXIV, 561 .--Walafridus Strab., CXIII, 1300 .--Haymo, CXVI, 957 .--Hervaeus, CLXXXI, 525 .
 
 
-[0053] {#pl.221.0053}
+[53] {#pl.221.53}
 Dominica I in Quadragesima. (Ex II Epist. ad Corinth., cap. VI, v. 1-10.)--S. Ambrosius, XVII, 298 .--S. Hieronymus, XXX, 786 .--Primasius, LXVIII, 567 .--Smaragdus, CII, 118 .--Sedulius Scot., CIII, 170 .--Rabanus Maurus, CXII, 194.--Walafridus Strab., CXIV, 539 .--Haymo, CXVII, 631 .--Lanfrancus, CL, 233 .--S. Bruno Carthus., CLIII, 244 .--Hugo de S. Victore, CLXXV, 548 .--Hervaeus, CLXXXI, 1052 .--Petrus Lombardus, CXCII, 45 .
 Feria IV Quatuor Temporum in Quadragesima. (Ex III Reg., cap. XIX, v. 3-8.)--S. Augustinus, XXXV, 2182 .--Rabanus Maurus, CIX, 210 .--Walafridus Strab., CXIII, 607 .--Angelomus, CXV, 482 .--Rupertus, CLXVII, 1245 .--Godefridus abb., CLXXIV, 1089 .--Hugo a S. Victore, CLXXV, 710 .
 Feria VI Quatuor Temporum in Quadragesima. (Ex Ezechiel., cap. XVIII, v. 20-24.)--S. Hieronymus, XXV, 179 .--Rabanus Maurus, CX, 712 .
@@ -89,7 +88,7 @@ Feria VI post eamdem Dominicam. (Ex. Jerem., cap. XVII, v. 13-18.)--S. Hieronymu
 Dominica in ramis Palmarum. (Ex Epist. ad Philipp., cap. II, v. 5-11.)--S. Ambrosius, XVII, 408 .--S. Hieronymus, XXX, 845 .--Primasius, LXVIII, 630.--Smaragdus, CII, 199 .--Sedulius Scotus, CIII, 214 .--Rabanus Maurus, CXII, 487.--Walafridus Strab., CXIV, 603 .--Haymo, CXVII, 740 .--Lanfrancus, CL, 311 .--S. Bruno Carthus., CCIII, 359 .--Hervaeus, CLXXXI, 1290 .--Petrus Lombardus, CXCI, 233 .
 
 
-[0054] {#pl.221.0054}
+[54] {#pl.221.54}
 Feria II majoris hebdomadae. --(Ex Isa., cap. L, v. 5-11.)--S. Hieronymus, XXIV, 478 .--Walafridus Strab., CXIII, 1293 .--Haymo, CXVI, 972 .--Hervaeus, CLXXXI, 469 .
 Feria III majoris hebdomadae. (Ex Jerem., cap. XI, v. 18-23.)--S. Hieronymus, XXIV, 756 .--Rabanus Maurus, CXI, 888.--Walafridus Strab., CXIV, 27 .
 Feria IV majoris hebdomadae. (Ex Isa. cap. LXII, v. 11).--S. Hieronymus, XXIV, 608 .--Walafridus Strab., CXIII, 1306 .--Haymo, CXVI, 1048 .--Rupertus, CLXVII, 1332 .--Hervaeus, CLXXXI, 488 .
@@ -111,7 +110,7 @@ Dominica infra Octavam Ascensionis. (Ex I Epist. B. Petri, cap. IV, v. 7-11).--V
 Sabbato in Vigilia Pentecostes. (Ex Act. apost. cap. XIX, v. 1-8.)--Cassiodorus, LXX, 1397 .--Ven. Beda, XCII, 982 , 1027 .--Smaragdus, CII, 817 . Rabanus Maurus, CX, 252 .--Walafridus Strab., CXIV, 402 .
 
 
-[0055] {#pl.221.0055}
+[55] {#pl.221.55}
 In die sancto Pentecostes. (Ex Act. apost. cap. II, v. 1-11)--Cassiodorus. LXX, 1383 .--Ven Beda, XCII, 945 , 998 .--Smaragdus, CII, 325 .--Rabanus Maurus, CX, 255 .--Walafridus Strab., CXIV, 430 .
 Feria II post Pentecosten. (Ex Act. apost. cap. X, v. 42-48.)--Cassiodorus, LXX, 1389 .--Ven. Beda, XCII, 969 .--Rabanus Maurus, CX, 260 .--Walafridus Strab., CXIV, 452 .
 Dominica in SS. Trinitate. (Ex Epist. ad Rom., cap. XI, v. 33-36).--S. Ambrosius, XVII, 134 .--S. Hieronymus, XXX, 699 .--Primasius, LXVIII, 493 .--Sedulius Scotus, CIII, 107.--Rabanus Maurus, CXI, 1538 .--Walafridus Strab., CXIV, 510 .--Haymo, CXVII, 467 .--Lanfrancus, CL, 143 .--S. Bruno Carthus., CLIII, 99 .--Hugo a S. Victore. CLXXV, 500 .--Abaelardus, CLXXVIII, 936 .--Guillelmus abb., CLXXX, 665 .--Hervaeus, CLXXXI, 760 .--Petrus Lombardus, CXI, 1491 .
@@ -128,7 +127,7 @@ Dominica X post Pentecosten. (Ex I Epist. ad Corinth., cap. XII, v. 12-26)--S. A
 Dominica XI post Pentecosten. (Ex I Epist. ad Corinth., cap. XV, v. 1-10.)--S. Ambrosius, XVII, 360 .--S. Hieronymus, XXX, 762 .--Primasius, LXVIII, 543 .--Smaragdus, CII, 433 .--Sedulius Scotus, CIII, 157 .--Rabanus Maurus, CX, 414 ; CXII, 137.--Walafridus Strab., CXIV, 545 .--Haymo, CXVII, 593 .--S. Bruno Marthus., CLIII, 204 .--Hervaeus, CLXXXI, 972 .--Petrus Lombardus, CXCI, 1674 .
 
 
-[0056] {#pl.221.0056}
+[56] {#pl.221.56}
 Dominica XII post Pentecosten (Ex II Epist. ad Corinth, cap. III, v. 4-9.)--S. Ambrosius, XVII, 285 .--S. Hieronymus, XXX, 767 .--Primasius, LXVIII, 560.--Smaragdus, CII, 439 .--Sedulius Scotus, CIII, 166.--Rabanus Maurus, CX, 436 ; CXII, 173.--Walafridus Strab., CXIV, 554 .--Haymo, CXVII, 616 .--S. Bruno Carthus., CLIII, 231 .--Hervaeus; CLXXXI, 1823.--Petrus Lombardus, CXCII, 23 .
 Dominica XIII post Pentecosten. (Ex Epist. ad Galat., cap. III, v. 16-22.)--S. Ambrosius, XVII, 355 .--S. Hieronymus, XXVI, 364 .--S. Augustinus, XXXV, 2121 . Primasius, LXVIII, 590.--Smaragdus, CII, 442 .--Sedulius Scotus, CIII, 186 .--Claudius Taurin., CIV, 872 .--Rabanus Maurus, CX, 446 ; CXII, 297.--Walafridus Strab., CXIV, 576 .--Haymo, CXVII, 680 .--Lanfrancus, CL, 270 .--S. Bruno Carthus., CLIII, 295 --Hervaeus, CLXXXI, 1154 .--Petrus Lombardus, CXCII, 121 .
 Dominica XIV post Pentecosten. (Ex Epist. ad Galat., cap. V, v. 16-24.)--S. Ambrosius, XVII, 367 .--S. Hieronymus, XXVI, 410 .--S. Augustinus, XXXV, 2135 .--Primasius, LXVIII, 600.--Smaragdus, CII, 448 .--Sedulius Scotus, CIII, 192 .--Claudius Taurin., CIV, 896 .--Rabanus Maurus, CXII, 358--Walafridus Strab., CXIV, 584 .--Haymo, CXVII, 692 --S. Bruno Carthus., CLIII, 311 .--Hervaeus, CLXXXI, 1187 .--Petrus Lombardus, CXCII, 156 .
@@ -144,7 +143,7 @@ Dominica XXIII post Pentecosten. (Ex Epist. ad Philipp., cap. III, 29 et seq.)--
 Dominica XXIV post Pentecosten. (Ex Epist. ad Coloss., cap. I, v. 9-14.)--S. Ambrosius, XVII, 421 .--S. Hieronymus, XXX, 853 .--Primasius, LXVIII, 651 .--Smaragdus, CII, 505 .--Sedulius Scotus, CIII, 225.--Rabanus Maurus, CXII, 310.--Walafridus Strab., CXIV, 609 .--Haymo, CXVII, 753 .--S. Bruno Carthus., CLIII, 379 .--Hervaeus, CLXXXI, 1318 .--Petrus Lombardus, CXCII, 260 .
 
 
-[0057] {#pl.221.0057}
+[57] {#pl.221.57}
 In dedicatione Ecclesiae. (Ex Apocalyps., cap. XXI, v. 2-5.)--S. Ambrosius, XVII, 936 .--S. Augustinus, XXXV, 2450 .--Primasius, LXVIII, 921 .--Beda Ven., XCIII, 194 .--Rabanus Maurus, CX, 73 .--Walafridus Strab., CXIV, 746 .--Haymo, CXVII, 1192 .--Richardus a S. Victore, CXCVI, 860 .
 
 ### PROPRIUM DE SANCTIS.
@@ -188,7 +187,7 @@ Die 3, in festo Inventionis S. Crucis. (Ex Epist. ad Philipp., cap. II, v. 5-11.
 ### Mense Junio.
 
 
-[0058] {#pl.221.0058}
+[58] {#pl.221.58}
 Mense Junio.
 Die 11, in festo S. Barnabae apost. (Ex Act. apost., cap. XI, v. 21-26.)--Ven. Beda, XCIII, 971 , 1020 .--Walafridus Strab., CXIV, 453 .--Petrus Comestor, CXCVIII, 1679 .
 Die 24, in festo S. Joannis Baptistae. (Ex Isa., cap. XLIX, v. 1-7.)--S. Hieronymus, XXIV, 463 .--Walafridus Strab., CXIII, 1292 .--Haymo, CXVI, 951 .--Hervaeus, CLXXXI, 455 .
@@ -213,7 +212,7 @@ Die 24, in festo S. Bartholomaei apostoli. (Ex I Epist. ad Corinth, cap. XII, v.
 Die 28, in festo S. Augustini. (Ex II Epist. ad Timoth., cap. IV, v. 1-8.)--S. Ambrosius, XVII, 495 .--S. Hieronymus, XXX, 894 .--Primasius, LXVIII, 678 .--Sedulius Scotus, CIII, 241 .--Rabanus Maurus, CXII, 609.--Walafridus Strab., CXIV, 637 .--Haymo, CXVII, 807 .--Lanfrancus, CL. 365 .--S. Bruno Carthus., CLIII, 471 .--Hervaeus, CLXXXI, 1470 .--Petrus Lombardus, CXCII, 378 .
 
 
-[0059] {#pl.221.0059}
+[59] {#pl.221.59}
 Die 29, in Decollatione S. Joannis Baptistae. (Ex Proverb., cap. X, v. 28-32.)--Ven. Beda, XCI, 970.--Rabanus Maurus, CXI, 715 .--Walafridus Strab., CXIII, 1093 .
 
 ### Mense Septembri.
@@ -232,7 +231,7 @@ Die 28, in festo SS. Judae et Simonis apost. (Ex Epist. ad Ephes., cap. IV, v. 7
 ### Mense Novembri.
 
 
-[0060] {#pl.221.0060}
+[60] {#pl.221.60}
 Mense Novembri.
 Die 1, in festivitate omnium sanctorum. (Ex Apocalyp., cap. VII, v. 2-12.).--S. Ambrosius, XVII, 842 .--S. Augustinus, XXXV, 1427 .--Primasius, LXVIII, 841 .--Ven. Beda, XCIII, 149 .--B. Alcuinus, C, 1129 .--Walafridus Strab., CXIV, 723 .--Haymo, CXVII, 1034 .--Richardus a S. Victore, CXCVI, 766 .
 Die 2, in Commemoratione defunctorum. (Ex I Epist. ad Corinth., cap. XV, v. 51-57.)--S. Hieronymus, XXX, 770 .--Primasius, LXVIII, 552.--Sedulius Scotus, CIII, 160.--Rabanus Maurus, CX, 128 , 130 ; CXII, 155.--Walafridus Strab., CXIV, 546 .--Haymo, CXVII, 602 .--Lanfrancus CL, 213 .--S. Bruno Carthus., CLIII, 213 .--Hervaeus, CLXXXI, 982.--Petrus Lombardus, CXCI, 1690 .

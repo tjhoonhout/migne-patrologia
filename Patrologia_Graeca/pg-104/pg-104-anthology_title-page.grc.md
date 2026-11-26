@@ -1,17 +1,17 @@
 ---
-id: pg.104.2072
-sigla: pg.104.title-page
+id: pg.104.2072.grc
+work: pg.104.2072
 title: "Title Page"
-work: "Title Page"
 creator: "PG 104 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 104"
+authority-type: father
+edition: "PG 104"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2072.xml)"
 status: current
-anchors: "sigla.reference — {#pg.104.colN}"
+anchors: "migne-column — {#pg.104.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.104.colN}"
 **Author**: PG 104 (anthology)  
 **Series**: PG 104  
 **Columns**: 5  
-
 [5] {#pg.104.5}
 
 ### ΦΩΤΙΟΥ, ΠΑΤΡΙΑΡΧΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΕΩΣ, ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

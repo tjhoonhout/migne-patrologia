@@ -1,17 +1,17 @@
 ---
-id: pl.155.6919
-sigla: pl.155.notice-on-radulfus-ardens
+id: pl.155.6919.la
+work: pl.155.6919
 title: "Notice on Radulfus Ardens"
-work: "Notice on Radulfus Ardens"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6919.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Notice on Radulfus Ardens
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Notitia
 NOTITIA ( Histoire littéraire de la France, tom. VIII, p. 254)
@@ -57,5 +56,5 @@ Outre l' exemplaire manuscrit du Miroir qu' on vient d' indiquer, il s' en trouv
 4o Enfin on attribue à Raoul un recueil de lettres, divisé en deux livres. Les traits d' histoire, de littérature ou autres qu' elles contenaient, joints à la manière d' écrire de l' auteur, doivent en faire regretter la perte. Si elles existaient encore, de même que l' ouvrage précédent, et qu' il fût possible de les découvrir, ce serait incontestablement un agréable présent à faire au public.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 On lit dans le petit abrégé de la vie de notre orateur placé en tête de ses homélies, Guillaume IV, ce qui a été suivi de ceux qui l' ont copié. Mais il s' agit ici de Guillaume IX, comme le montre le trait qui concerne la croisade à laquelle il prit part, et ainsi qu' on le verra dans son histoire. Guillaume IV était mort dès 990, un siècle avant que Raoul Ardent fût connu à la cour des comtes de Poitiers.

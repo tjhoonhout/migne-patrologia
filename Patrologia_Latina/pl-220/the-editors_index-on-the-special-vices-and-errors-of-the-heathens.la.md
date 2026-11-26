@@ -1,32 +1,31 @@
 ---
-id: pl.220.4084
-sigla: pl.220.index-on-the-special-vices-and-errors-of-the-heathens
+id: pl.220.4084.la
+work: pl.220.4084
 title: "Index on the special vices and errors of the heathens"
-work: "Index on the special vices and errors of the heathens"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0942"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–942"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4084.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on the special vices and errors of the heathens
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0942  
-
+**Columns**: 220–942  
 [220] {#pl.220.220}
 Index de vitiis et erroribus ethnicorum specialibus
 CLXXII. INDEX DE VITIIS ET ERRORIBUS ETHNICORUM SPECIALIBUS, QUAE SS. PATRES OBTRECTARUNT ET IMPUGNARUNT, ORDINE RERUM ALPHABETICO EXARATUS.
 ADULATIO.--Aristoteles et Plato adulatores, Tertull., I, 500,
 
 
-[0937] {#pl.220.0937}
+[937] {#pl.220.937}
 ADULTERIUM.--Speusippus in adulterio periit, Tertull., I, 500.
 AEQUITAS (égalité).--Aequitas Platonis quae familiam tolleret, Lactant., VI, 417 , 418 .
 AFFECTUS.--Error Chrysippi et Stoicorum de affectibus, S. Hieronymus, XXIII, 542 .--Error Stoicorum de affectibus, S. Augustin., XXXIX, 1528 ; XLI, 259 ; XXXIV, 395 , 396 .--Error Academicorum circa affectus, Joan. Saresber., CXCIX, 641 .
@@ -35,7 +34,7 @@ ASTROLOGIA.--Astrologia Mathematicorum reprehenditur, Joan. Saresber., CXCIX, 44
 ATOMI.--Atomorum doctrina ab Epicuro propugnata, S. Aug., XXXIII, 64 .--Juxta Epicurum conflat in immensum corpuscula casus acervum, Joan. Saresber., CXCIX, 977 .--Error Peripateticorum circa atomos, ibid., 858 .
 
 
-[0938] {#pl.220.0938}
+[938] {#pl.220.938}
 AULICI.--Aulicorum adulationes reprehenduntur ex Juvenali, Joan. Saresber., CXCIX, 482.
 BONUM SUMMUM.--Error Aristippi circa summum bonum, Lact., VI, 366 , 760 .--In quo summum bonum posuerit Aristoteles, et quid per virtutem intelligat, ibid., 370 ,--Error Dinomachi de summo bono, ibid. 364 .--Error Epicuri circa summum bonum, ibid. --Circa summum bonum error Herilli, ibid. --Error Hieronymi philosophi circa summum bonum, ibid. --Erro-Peripateticorum circa summum bonum, ibid. --Error Zenonis de summo bono, ibid., 423 .--Error Academicorum circa summum bonum, S. Aug., XL, 625 , 626, 627.
 CERTITUDO.--Anaxagoras errat circa certitudinem, Lact., VI, 424 , 428 .--Circa certitudinem error Arcesilae, ibid., -- 359 . 361 , Nihil certum juxta Carneadem, sicut nulla virtus, ibid., 595 , 596 .
@@ -51,7 +50,7 @@ DEUS.--Errores circa Deum. Socratis error de Deo, Tertull., I, 500.--Thales erra
 Arnobius probat falsitatem deorum ethnicorum ex eorum historicis et citat Antiatem, Valerium, Antiochum, Arnob., V, 82.--Ex probrosis deorum Arnobius falsitatem istorum deorum probat et Apollodorum memorat, ibid., 1050.--Arnobius falsos arguit deos ex ridicula eorum origine et numero et memorat Aristotelem, Granium, ibid., 979; Caesium, ibid., 994; Ciceronem, ibid., 945, Censium, ibid., 991; Cratem, ibid., 989.--Dii pagani fuerunt homines juxta Evhemerum, Ennium, Nicanorem, Pellaeum, Leontem, Theodorum. Hippponem, Diagoram, Melium, ibid., 1062.--Dissenstones paganorum de Deorum numero ex Ephorbo, ibid., 989.--Plautus, Sophocles, Euripides memorantur de erroribus paganorum circa cultum deorum, ibid., 1265.--Cultus deorum prohibitus et Heraclito, ibid., 1143.--Errores circa numerum et originem deorum; qua de re citantur Hesiodus, Lucretius, Manilius, Memorialia scripta, ibid., 989, 951, 993, 1185.--Dissidia paganorum circa deorum originem, numerum, probrosa in cultu deorum habita, eorum historiae ridiculae, vanae occupationes et eorum inconstantia ex Mnasea, Myrtilo, Varrone, Nigidio, Homero, Epicharmo, Sophocle, Apollodoro, Panyassi, Polemone, Sosibio, Patrocle, Thurio, Plutarcho, Philostephano, Posidippo, Pindaro, Timotheo theologo, Valerio, Varrone, Constant. ibid., 988, 989, 991, 984, 1121, 1136, 1050, 1206, 1048, 1088, 1096, 995, 1009, 1019.--Anaxagorae error circa Deum, Lactant., VI, 134 .--Error Anaximenis circa Deum, ibid. --Error Cleanthis circa Deum, ibid. --Error Diagorae circa deos, ibid., 120 .--Ennii de diis historiae ridiculae ibid., 190 .--Epicurus negat deos, id., VII, 87 .--Historiae ridiculae Evhemeri circa deos, id., VI, 174 .--Ridicula Homeri theologia, ibid., 125 .--Insufficiens doctrina Platonis circa Deum, ibid., 597 .--Poetarum error circa deos, ibid., 159 , 170 , 171 , 215 .--Protagoras deos revocat in dubium, ibid., 120 .--Pythagoras pantheista, ibid., 134 .--Circa iram Dei Stoicorum error, id., VII, 88 .--Stoici putant astra esse deos, id., VI, 278 .--Thaletis error circa Deum, ibid., 132 .--Anaximenes putat aerem esse Deum, S. Aug., XXXII, 782 ; XXXIII, 743 ; vel Deos ex aere gigni, id., XLI, 226 . Anaxagoras putat mentem esse Deum, id., XXXIII, 442 .--Error Democriti circa Deum, ibid., 445 .--Diagoras atheus, id., XLIII, 360 .--Epicurus negavit Deos, id., XLI, 601 .--Plato multorum deorum cultum docuit, ibid., 225 .--S. Augustin. notat ridicula quae de diis Varro scripsit, ibid., 178 .--Zenonis error circa deos quos dicebat ex igne ortos, id., XXXIII, 955 .--Theologi inter quos Dionysius Stoicus mundum Deum esse dixerunt, Raban. Maur., CXCI, 415 .--Alii, ut Thales Milesius, contenderunt mentem esse Deum, ibid. --Quidam autem animum in omnibus commeantem et lucidum, ut Pythagoras, putaverunt esse Deum, ibid. --Quidam mentem solutam putaverunt esse Deum, ibid. --Quidam et spiritum et mentem, ut Maro, putaverunt esse Deum, ibid. Epicuri admittunt Deum otiosum et inexercitatum, ibid. --Stoici affirmant deum corporalem, ibid. --Epicurus dicebat Deum constare ex atomis, ibid. --Pythagoras dicit Deum constare ex numeris, ibid. --Philosophi non aut imperfecte Deum cognoverunt, id., CLXXXIX, 812.--Ciceronis error circa Deum, Joan. Saresber., CXCIX, 992 .--Varronis error circa Deum, ibid., 990 , 991 . Varro quot sunt pestes, tot putat esse deos, ibid.
 
 
-[0939] {#pl.220.0939}
+[939] {#pl.220.939}
 DISSIDIAE.--Philosophorum dissidia, Lactant., VI, 556 , 357 ; S. Aug., XXXIV, 122, XLI, 601 .--Dissidia Varronis in theologia sua, id., XLI, 218 .
 DIVINATIONES.--Divinationes mathematicorum, S. Aug., XXXII, 737 ; XL, 29 .
 DIVITIAE.--Error Democriti de divitiis, Lactant., VI, 422 .
@@ -64,7 +63,7 @@ FATUM.--Fatum mathematicorum, S. Aug., XXXIII, 1061 .--Epicuri fatum, Joan. Sare
 FELICITAS.--Epicuri exsuperatio ridicula circa felicitatem bonorum, Lact., VI, 434 .--Erraverunt philosophi felicitatem ponendo in hac vita, S. Aug., XLI, 627 , 628 ; XXXIII, 830 , 667 .--Error Stoicorum circa felicitatem, S. Aug., XXXVIII, 812 .--Zeno beatitudinem ponit summam in virtutis ipso cultu, S. Aug., XLII, 1019 .
 
 
-[0940] {#pl.220.0940}
+[940] {#pl.220.940}
 FIDES BONA ( bonne foi ).--Anaxagoras infidelis depositi custos, Tertull., I, 500.
 FORNICATIO.--Fornicator Diogenes, Tertull., I, 500.--Democritus fornicator, ibid. --Aristippus fornicator, Lactant., VI, 393 .
 FORTUNA.--Error Ciceronis de fortuna, Lactant., VI, 120 .--Error Epicuri circa fortunam, ibid.
@@ -96,7 +95,7 @@ PHANTASIAE.--Phantasiae Stoicorum, Joan. Saresber., CXCIX, 641 , 642 .
 PHILOSOPHIA.--Philosophia insufficiens regula ad bene vivendum, Lactant., VI, 117 .--Non tradit veram religionem, ibid., 266 .--Stultae cogitationes philosophiae, ibid., 350 .--Philosophia non sapientiae studiosa, ibid., 352 , 353 , 433 .--Philosophia inutilis ad veritatem inquirendam et ad mores informandos, ibid., 433 , 520 , 604 .--Philosophia perniciosa, ibid., 349 .--Philosophia veritatem perturbat, id., VII, 77 . Nulla felicitas in philosophia, id., VI, 383 .--Impotentia philosophica ad attingendam veritatem, ibid., 740 .--Philosophia civitatum gubernatrix mala, ibid., 418 .--Senecae error circa philosophiae auctoritatem, ibid., 390 , 391 .
 
 
-[0941] {#pl.220.0941}
+[941] {#pl.220.941}
 POETAE.--Poetae sunt perniciosi, Lactant., VI, 549 .
 PRINCIPIUM RERUM.--Errores circa principium rerum, Heraclitus, Tertull., II, 19 .--Error Empedoclis circa principium rerum, Lactant., VI, 320 .--Heracliti error circa principium rerum, ibid., 309 .--Thaletis error circa principium rerum, ibid., 132 .--Error Anaximenis circa principium rerum, S. August., XLI, 226 .--Error Anaximandri de principio rerum, ibid. --Error Democriti de principio rerum, id., XXXIII, 445 .--Diogenes dicit aerem esse principium rerum, id., XLI, 226 .--Error Stoicorum de principio rerum, ibid., 226 , 582 .
 PRODITIO.--Hippias proditor, Tertull., I, 500.
@@ -109,7 +108,7 @@ SCIENTIA.--Academici scientiam prorsus sustulerunt, Lactant., VI, 355 , 360 , 60
 SENSUS.--Error Epicureorum circa sensus exteriores, S. August., XXXIII, 441 .
 
 
-[0942] {#pl.220.0942}
+[942] {#pl.220.942}
 SIDERA.--Plato contendit sidera esse animata, Sever. Boet., LXIV, 123 .
 SODOMIA.--Sodomitae philosophi, S. Hieronym., XXIX, 47 .
 SUMMUM BONUM.--Summum bonum in quo consistit juxta Peripateticos, Joan. Saresber., CXCIX, 858 .--Virtus summum bonum juxta Stoicos, ibid., 975 .

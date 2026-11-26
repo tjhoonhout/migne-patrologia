@@ -1,17 +1,17 @@
 ---
-id: pl.207.5453
-sigla: pl.207.life-of-peter-of-blois
+id: pl.207.5453.la
+work: pl.207.5453
 title: "Life of Peter of Blois"
-work: "Life of Peter of Blois"
 creator: "Pierre de Gussanville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207–XVA"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5453.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Life of Peter of Blois
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Pierre de Gussanville  
 **Series**: PL 207  
 **Columns**: 207–XVA  
-
 [207] {#pl.207.207}
 Vita Petri Blesensis
 PETRI BLESENSIS VITA Ex ipsius potissimum epistolis et scriptoribus coaetaneis concinnata.

@@ -1,17 +1,17 @@
 ---
-id: pl.090.2174
-sigla: pl.90.elements-of-philosophy
+id: pl.090.2174.la
+work: pl.090.2174
 title: "Elements of Philosophy"
-work: "Elements of Philosophy"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90–1176A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2174.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Elements of Philosophy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
 **Columns**: 90–1176A  
-
 [90] {#pl.90.90}
 Elementa philosophiae
 VENERABILIS BEDAE PRESBYTERIΠΕ ΡΙ ΔΙΔΑΧΕ ΩΝ SIVE ELEMENTORUM PHILOSOPHIAE LIBRI QUATUOR.
@@ -88,7 +87,7 @@ In superiore particula de eis quae sunt et non videntur, et elementis, quae quid
 CATALOGUS LIBRI II.
 
 
-[1139] {#pl.90.1139}
+[1139] {#pl.90.1139.2}
 Quid sit aether.--Unde aquae congelatae sint super aethera.--Quod non est bona ratio dicere hoc, quia Deus facere potest.--Quid sit quod in modum pellis extensae videtur.--Quot modis fiat sermo de superioribus.--Quare ignis dicatur firmamentum.--De infixis stellis.--Quot circuli dicantur esse in firmamento.--Qui visibiles: qui item invisibiles.--Unde incipiat galaxias, et quomodo extendatur.--Qualiter zodiacus distendatur, et quare sic sit nominatus.--Quomodo in zodiaco sint signa disposita.--De quinque parallelis.--De duobus coluris.--De horizonte et meridiano circulo.--De motu firmamenti.--De Saturno.--Quare aliqua stella dicatur frigida.--Quare non omne igneum sit calidum.--Quot modis nomina qualitatum rebus attribuant.--De Jove.--De Marte.--De Venere.--Quomodo eadem stella dicatur Lucifer et Hesperus.--De Mercurio.--De Sole.--Quare retrogradae et stationariae videantur.--Unde visum sit quibusdam quod Sol sit quartus, quibusdam quod secundus a Luna.--Quae sententia magis inde sit sequenda.--Utrum moveatur sol cum firmamento, vel contra.--Quae necessitas fuit, ut Sol oblique moveretur.--Quas diversitates operatur ascendendo vel descendendo.--Quae sint qualitates temporum, et quibus elementis, quibus aetatibus consimilia sint.--Quare citius moriantur infirmi in vere et autumno.--Quid sit naturalis dies, et de ejus partibus.--Quid sit dies usualis.--Unde inaequalitas et aequalitas dierum.--Unde eclipsis Solis.--Quare in singulis non contingat.--De Luna.--Quare Luna non habeat proprium splendorem et calorem.--Quare splendor in Luna crescat et decrescat.--De eclipsi Lunae.--Quare singulis mensibus non contingat.--Quae sit umbra conoides.--Quae cylindroides.--Quae calathoides.--Quid sit ombrosum quod in medio Lunae apparet.
 
 ### INCIPIT LIBER SECUNDUS.
@@ -98,7 +97,7 @@ Quid sit aether.--Unde aquae congelatae sint super aethera.--Quod non est bona r
 INCIPIT LIBER SECUNDUS.
 
 
-[1139] {#pl.90.1139}
+[1139] {#pl.90.1139.3}
 Ignis est spatium a luna sursum, quod idem aether dicitur, cujus ornatus est quidquid super lunam videtur, scilicet stellae tam infixae quam erraticae. Sed quaeret aliquis: Estne super lunam nisi aether et stellae et praetaxati spiritus, an ibi sunt aquae congelatae, supra quas sunt aliae? Dicunt inde quidam super aethera esse aquas congelatas, quae in modum pellis extensae oculis nostris occurrunt, super quas sunt aquae, auctoritate divinae paginae hoc confirmantes, quae ait: Posuit Deus firmamentum in medio aquarum, et iterum: Dimisit aquas quae erant sub firmamento, ab his quae sunt super firmamentum. Sed quoniam istud contra rationem est, quare sic esse non possit ostendamus, et qualiter divina pagina in praedictis intelligenda sit. Si ibi sunt aquae congelatae, ergo aliquid ponderosum et grave. Sed proprius locus ponderosorum et gravium terra est. Si iterum sunt ibi aquae congelatae, conjunctae sunt igni, vel non. Si igni conjunctae sunt, cum ignis calidus sit et siccus, aqua vero congelata, frigida et humida, contrarium suo contrario sub medio est conjunctum; nunquam ergo ibi concordia, sed contrariorum est repugnantia amplius. Si aqua congelata conjuncta est igni, vel dissolvitur igne, vel exstinguit ignem. Cum ergo ignis et firmamentum maneant, non sunt aquae congelatae igni. Si non sunt igni conjunctae, est aliquid inter eas et ignem. Sed quid erit? Elementum. Sed nullum est superius igne, factum ex elementis. Visibile ergo. Unde igitur non videntur? Restat igitur ibi non esse aquas congelatas. Sed scio quid dicent: Nos nescimus qualiter hoc sit, sed scimus Deum hoc posse facere. Miseri, quid miserius quam dicere istud est, quia Deus illud facere potest, nec ostendere rationem quare hoc sit, nec utilitatem ad quam hoc sit. Non enim quidquid Deus facere potest, facit. Ut enim verbis rustici utar, Potens est Deus de trunco facere vitulum. Fecitne unquam? Vel igitur ostendat rationem quare hoc sit, vel utilitatem ad quam hoc sit, vel desinat judicare sic esse. Si ergo nec aquae congelatae ibi sunt, nec super eas sunt aliae. Cum autem divina pagina dicit, Divisit aquas quae sunt sub firmamento, ab his quae erant super firmamentum, aera firmamentum vocavit, quia firmat et temperat terrena. Super hunc sunt aquae vaporaliter, in nubibus suspensae, quemadmodum in sequentibus ostendetur, quae diversae sunt ab his quae sunt sub aere. Similiter exponatur, Posuit firmamentum in medio aquarum. Quamvis hoc plus allegorice quam ad litteram dictum esse credamus. Iterum dicatur: Quid est quod ibi videmus spissum, et aquei coloris? ignis enim non est. Si enim aer ex nimia sui subtilitate videri non potest, multo minus ignis, qui est subtilior, deinde talis color igneorum non est. Ad quod dicimus, nihil ibi videri, sed visum ibi deficere, et ex defectu visus, hominem ibi quoddam spissum confingere. Cum enim radius ille interior qui visum operatur ad superiora dirigitur, nec est ibi obstaculum quo repercutiatur, deficit, deficiendoque spissatur. Sed quia per oculum, in quo est aqueus humor, et cristalleidos transit, quod de compositione oculi loquentes ostendemus, cum deficit, nec alius color sibi occurrit, talem, id est aqueum sibi confingit. Hic subjicient: Si nihil ibi videtur, imo visus ibi deficit, quomodo dictum est: Coelum tegit omnia, stellas esse infixas in firmamento, in eodem undecim esse circulos, in uno quorum duodecim sunt signa, dicemusne eis? tarde respondeamus. Tribus igitur modis loquitur auctoritas de superioribus: fabulose, astrologice, astronomice. Fabulose loquitur inde Nemroth, Higinus, Aratus, Taurum illuc esse translatum, et in signum mutatum dicentes, et sic de aliis. Quod genus tractandi maxime est necessarium. Non enim scimus de unoquoque signo, in qua parte coeli sit, et quot stellae in eo sint, et qualiter dispositae. Astrologice vero tractare, est ea quae videntur in superioribus dicere, sive ita sit, sive non, multa enim ibi videntur esse, quae non sunt, quia visus fallitur; sic tractat Marcianus, Hipparchus. Astronomice tractat Julius Firmicus, Ptolomaeus. Cum ergo dictum est: Coelum tegit omnia, astrologicum est, quia sic videtur; vel aether dicitur coelum, quia est diversis stellis caelatum. Dicitur firmamentum, quia suo effectu et calore stellarum, quae in eo sunt, firmat et temperat subdita. Coelum igitur tegit omnia, quia in aethere et sub aethere omnia continentur. In hoc dicuntur stellae infixae, non ut gemma in auro, sed quia in illo existentes, semper in eadem parte illius videntur, et quoniam de infixis fecimus mentionem, quaeramus utrum moveantur, an omnino careant motu; et si moventur, qualiter moveantur. Sunt qui eas non moveri asserunt, sed a firmamento, et in eo fixas ad ortum et occasum referri. Alii dicunt eas proprio motu moveri, quia igneae sunt naturae, neque aliquid in aethere vel aere sine motu posse sustentari, sed semper in eodem loco et circum se moveri. Tertii dicunt eas etiam de loco ad locum moveri, nullum tamen earum motum oculis nostris sentire, quia tantum spatii in peragratione sui circuli consumunt, quod vita humana, quae brevis est, etiam ad breve punctum tam tardae accessionis comprehendendae non sufficit. Quamvis vero huic sententiae quod de loco ad locum moveantur, consentimus, aliam tamen rationem quare motus earum non sentiatur praetendimus, quae talis est. Omnis motus discernitur per immobile, vel per minus mobile. Cum enim aliquid movetur, si aliquid immobile vel minus mobile videatur, cum aliquid praeterire vel propinquare videmus, motum sentimus. Sin autem aliquid moveatur, neque aliquid extra ipsum, vel immobile vel minus mobile videatur, motus non sentitur. Quod per navem currentem in mari probari potest. Motus ergo stellarum per immobile vel minus mobile superpositum sentitur, nunquam superpositum, ut per signa motum planetarum discernimus, quia modo sub hoc signo, modo sub alio videntur. Super praedictas autem stellas nihil est visibile, nec ideo est quo motus earum discerni possit. Moventur ergo, sed infixae dicuntur, quia motus earum non sentitur. In eodem firmamento undecim dixerunt esse circulos, quorum duo sunt visibiles, alii invisibiles. De visibilibus ergo prius, deinde de invisibilibus disseramus. Duo ergo visibiles, galaxias, id est, lacteus circulus. Gala enim lac, χίος circulus, et zodiacus; et incipit galaxias juxta Septentrionem ex parte Orientis, et ab obliquo per Cancrum et Capricornum transiens, ad idem revertitur principium. Dicitur autem sic propter notabilem sui claritatem. Si quis vero unde sit ille in illa parte coeli notabilis splendor scire desiderat, Macrobium legat. Zodiacus vero a Capricorno per Arietem ad Cancrum ascendens, de Cancro per Libram ad Capricornum descendit. Descendere vero et ascendere, juxta nostrum situm, intellige hic duodecim aequas partes, ut refert Macrobius, per fluxum aquae divisus est, quarum unaquaeque dicitur signum, quia eis signamus in qua parte coeli sit sol et alii planetae, et ad quam exierint, et ad quam debeant pervenire. Quae signa quia nominibus animalium titulata sunt, ut Aries, Taurus, etc., circulus qui ea continet, Zodiacus dicitur. Ζωὴ enim est animal. Si quis autem causas nominum quaerat, Helpericum legat. Signorum vero talis est dispositio, quod propinquus nobis est Cancer, scilicet, in confinio nostrae habitabilis et torridae. Deinde Leo aliquanto descendit versus Orientem, post Virgo; deinde Libra, in medio torridae zonae existens; ultra quam es Scorpius, deinde Sagittarius; post quem est Capricornus, a nobis remotissimus; deinde oblique descendendo est Aquarius, postea Pisces; deinde Aries, in medio torridae zonae Librae suppositus, supra est Taurus, postea Gemini, deinde Cancer.
 
 
@@ -193,7 +192,7 @@ DE ECLIPSI LUNAE
 DE LUNA SOLE ET TERRA
 
 
-[1158A] {#pl.90.1158a}
+[1158A] {#pl.90.1158a.2}
 DE ECLIPSI OMIUM PLANETARUM.
 
 
@@ -209,18 +208,18 @@ LIBER TERTIUS.
 ### PROOEMIUM.
 
 
-[1159] {#pl.90.1159}
+[1159] {#pl.90.1159.2}
 PROOEMIUM.
 Etsi studiis docendi occupati, parum spatii ad scribendum habeamus, quoniam tamen multos vestes philosophiae abscindentes, et cum panniculis arreptis, totam sibi eam cessisse credentes, abiisse cognoscimus, voce ipsius reclamantis excitati, ne nuda remaneat, particulas abscissas stylo nostrae parvitatis consuimus, non ignari morsibus invidiae nos subjacere, quia hodie est periculum et nosse et habere: Sed quoniam, ut ait quidam: Justius invidia nihil est quae protinus ipsum Actorem rodit, excrucians animum et horum; Invidia Siculi non invenere tyranni Tormentum majus. de tormento illorum certi, etsi de multis morsibus venenatorum non dubitantes, quasi Catonem per aestum Libyae, veritatem sectantes, rationibus diversis, ut linguis pusillorum muniti, ad sequentia transeamus. Et quoniam de aethere, et ornatu ejusdem satis docuimus, de aere illi conjuncto et subdito doceamus, quae et unde in illo contingant ostendentes.
 
 ### CATALOGUS LIBRI III.
 
 
-[1160A] {#pl.90.1160a}
+[1160A] {#pl.90.1160a.2}
 CATALOGUS LIBRI III.
 
 
-[1159] {#pl.90.1159}
+[1159] {#pl.90.1159.3}
 De aere.--Quare quinque zonae sint in aere, et non in aethere.--Quare superior ignis non sit fervens.--Unde sint pluviae.--Quare sol calefaciat terram, ignis superior non.--Qualiter sursum elevet humorem.--Unde videatur quod sanguis pluat.--De arcu coeli.--Unde grando.--Unde nix.--Quare nives in aestate non contingant, sed grando.--De tonitruis et fulminibus.--Quare in aestate contingant fulmina.--De hoc quod stellae videntur cadere.--De cometa.--De situ aquae.--De refluxionibus Oceani.--Unde fluctus maris.--De ortu ventorum.--Unde quaedam aqua dulcis, quaedam salsa.--Unde sint fontes.--Unde putei.--Unde aqua putei et fontis sit in aestate frigida, in hieme non.--Unde exustio.--Unde diluvium.--Unde sit quod in lunatione crescunt humores, et decrescunt.
 
 ### INCIPIT LIBER III.
@@ -230,7 +229,7 @@ De aere.--Quare quinque zonae sint in aere, et non in aethere.--Quare superior i
 INCIPIT LIBER III.
 
 
-[1159] {#pl.90.1159}
+[1159] {#pl.90.1159.4}
 Aer igitur est luna usque ad terram, qui quanto est terrae propinquior, tanto humidior et spissior: quanto remotior, siccior, et splendidior. Hic cum sit suppositus soli, ex eo calorem et lucem accipit. Sed quoniam sol terminos torridae zonae nunquam excedit, illam partem aeris ex vicinitate sui accendit; remotas vero expertes sui fervoris relinquit, fiuntque ex vicinitate aquae et terrae frigidae. Positae vero in medio, ex utraque parte intemperie hinc et illinc temperantur. Sunt ergo in aere quinque diversitates, quae ab antiquis quinque zonae dictae sunt, non ut quidam aestimant, super lunam. Ibi nempe sunt omnia immutabilia, quia ibi nulla est contrarietas. Cum enim ibi sit aether, qui ignis dicitur, corporaque stellarum ignea, unde in aliqua parte erit frigus? Sed scio istos ex verbis philosophorum errasse, qui quinque zonas esse in coelo pronuntiant, ut Virgilius: « Quinque tenent coelum zonae. » Contra haec geminam habemus defensionem. Prima est, quod aer saepe vocatur coelum. Unde dicitur: Aves coeli. Secunda est, quod quinque partes aetheris quinque partibus aeris superpositae sunt, vocaturque pars aetheris. nomine partis aeris sibi suppositae, diciturque pars supposita frigidae frigida, quamvis in ea nullum sit frigus. Pars supposita torridae torrida, non quia in aethere sit aliquis fervor caloris. Est enim superior tam subtilis, quod accendere aliquid non potest, donec humido se misceat et spisso. Istae eaedem diversitates ex aere supposito in terra sunt, qualitas quippe aeris terram inficit. Sunt ergo quinque in terra, quinque zonae in aere. De aere igitur nostrae habitabili superposito disseramus, ostendentes quae in eo et unde sint diversitates, a pluvia quae omni tempori est communis incipientes.
 
 

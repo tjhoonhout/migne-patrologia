@@ -1,17 +1,17 @@
 ---
-id: pl.073.5524
-sigla: pl.73.copy-of-a-letter
+id: pl.073.5524.la
+work: pl.073.5524
 title: "Copy of a Letter"
-work: "Copy of a Letter"
 creator: "Heraclides Cappadociae; Hervet, Gentian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5524.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Copy of a Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Heraclides Cappadociae; Hervet, Gentian  
 **Series**: PL 73  
 **Columns**: 73  
-
 [73] {#pl.73.73}
 Exemplar epistolae
 EXEMPLAR EPISTOLAE SCRIPTAE AD LAUSUM PRAEPOSITUM, AB HERACLIDE EPISCOPO CAPPADOCIAE.

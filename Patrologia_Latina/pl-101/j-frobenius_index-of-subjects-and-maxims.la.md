@@ -1,17 +1,17 @@
 ---
-id: pl.101.4913
-sigla: pl.101.index-of-subjects-and-maxims
+id: pl.101.4913.la
+work: pl.101.4913
 title: "Index of Subjects and Maxims"
-work: "Index of Subjects and Maxims"
 creator: "J. Frobenius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4913.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Index of Subjects and Maxims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: J. Frobenius  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Index rerum et sententiarum
 INDEX RERUM ET SENTENTIARUM QUAE IN OPERIBUS B. ALCUINI CONTINENTUR. In hoc Indice numeri Romani I. II. significant primum vel secundum tomum (Juxta divisionem editionis Frobenii), numeri Arabici paginam.
@@ -113,5 +112,5 @@ Y
 Z I, 276, 277, not. In testem vocatur innocentiae fratrum sancti Martini, 162. Bellicis rebus occupatus, II, 128 . Illi Alcuinus inscripsit librum de virtutibus et vitiis, ibid. Wilfridus (S.) episcopus Eboracensis australem Saxoniam lumine fidei illustrat, II, 247, vers. 582 . Populum fame pressum suscepto baptismate liberat, 248 , vers. 595 seq. Romam aditurus Fresonibus cum magno fructu Christum praedicat, vers. 605 seq. A periculoso morbo meritis et precibus beatae Mariae Virginis ereptus, ibid., vers. 633 . Ab Edildritha regina Hagustaldehem locum, ad fiscum regium pertinentem obtinet via commutationis, I, 197 , not. Ejus obitus et sepultura, II, 248 , vers 640 seq. Wilfridus II ep. Eboracensis Joanni succedit, II, 253 , vers. 1215 . Prius Eboraci vicedomnus et abbas, ibid., vers. 1217 . Ecclesias sacris vasibus argenteis et aureis ornat, ibid., vers. 1222 seq. Ejus virtutes, vers. 1230 seq. Solitarius vivit, vers. 1237 seq. Et postquam Egberto curam pastoralem tradidit, sancte obiit, vers. 1245 seq. Wilgisus genere Saxo, in provincia Nordanhumbrana, II, 183, 200, cap. 33 . S. Willibrordi pater, 183, 184 , 193 , 200, cap. 33 . Vitam monasticam primum, postea solitariam amplectitur, 184 , 200, cap. 34. Congregationem modicam adunavit, ibid. Ejus pietas et obitus, ibid. Ejus dies anniversarius celebratur, vino coelitus multiplicato, 194. Willibrordus (S.) natione Britannus filius S. Wilgisi, I, 184 . Ejus mira nativitas, ibid. et 200, cap. 34. Studiis adhibetur in monasterio Rhipensi, ibid. Ibi fit clericus et monachus, ibid. In Hiberniam cum consensu sui abbatis proficiscitur, 185. Trajectum cum duodecim sociis pervenit, ibid., Suasu Pippini regis Romam petit, 186 , 197 , cap. 3. Bis Romam profectus est, 186 , not. Ibi a Sergio papa archiepiscopus ordinatur, 186 , not. Et Clemens vocatur, ibid. Remeat in Franciam, ibid., 197 , cap. 6. Frisonibus et Danis verbum Dei praedicare tentat, 187 , 197 , cap. 7. Triginta pueros catechizatos et baptizatos in Franciam deducit, 187 . Multa millia Frisonum Christo lucratus est, 252 , vers. 1036 . In insula Fositesland tres homines baptizat, 187 . In Francia Evangelium praedicat, ecclesias aedificat, presbyteros in illis constituit, etc., 188 . Idolum in insula Walacra evertere tentat, ibid., 198 , cap. 14 . Epternacum monasterium construxit et dedicavit, 192 , 199 , cap. 27 . Crucem auream in itinere secum ferebat, 193 . Apud Fresones ecclesias aedificat, 252 , vers. 1040 . Episcopus in Trajecto constitutus est, 188 , not., 177 , cap. 11 . Pippinum filium Caroli ducis, Magni Caroli patrem baptizat, 191, 199 , cap. 23 . Ejus mansuetudo, 188 , 189. Naturae dotes et animi virtutes, 191. Varia patrat miracula in vita, 189 seq., 198 , cap. 15 seq. Et post obitum. 192 , 199 , cap. 28 seq. Ejus obitus, 192 , 199 , cap. 24 . Obi sepultus, 192 , 199 , cap. 27 .--S. Willibrordi puteus, 189, not. In ejus Natali homilia, 194 seq. Winidorum reges, Witsan et Drago, I, 7. Wirensis Ecclesiae fratres, I, 21 , 283 . Vid. S. Petri fratres. Maritima habitabant, 22 .--Wirense monasterium in Anglia, I, 23 , not. A Benedicto biscopo constructum, ibid., not. S. Petro apostolo dedicatum, 283 , not. Witiricus clericus Orgellitanus, I, 917. Witsan rex Winidorum, I, 7. Witto, I, 70 . Forte Candidus, 72 , not. Wulframnus socius praedicationis S. Willibrordi, II, 187 . Y littera, sexta vocalis a Graecis assumpta, II, 269 . Zabulon et ejus benedictio exponitur, I, 337 . Zacharias presbyter palatii a Carolo Magno Hierosolymam cum multa pecunia mittitur, I, 148 , not. Romam cum duobus monachis, a patriarcha Hierosolymitano missis, venit cum clavibus sancti sepulcri, 457. Zacheo (de) versus, II, 207. Zara unde nomen accepit, I, 332. Oriens interpretatur, ibid. Quid significat, 450, 451 , 455 . Zelpha ancilla, num uxor vel concubina dicenda, I, 328. Zelus bonus est, si mansuetudine mitigatur, I, 172 . Zenan, de quo Paulus, quis fuerit, I, 660. Zenocratis architecti praeclarum factum, I, 185. Zona sacerdotalis quid designat, II, 495. Zoroastres rex, magorum primus, II, 464. Zorobabel quid significat, I, 450, 452 , 453. Zuendrida (alias Drida) Offae regis conjux, Ecgfridi mater, I, 59 , not. An Caroli Magni affinis, ibid. Ejus pietas erat generis femmini, ibid. Zullich. Vid. Tulpiacum.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 In this index, Roman numerals I and II refer to PL 100 and 101. Arabic numbers refer to column numbers printed in the text in bold type.

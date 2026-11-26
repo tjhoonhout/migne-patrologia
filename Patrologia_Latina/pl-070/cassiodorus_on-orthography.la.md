@@ -1,17 +1,17 @@
 ---
-id: pl.070.3505
-sigla: pl.70.on-orthography
+id: pl.070.3505.la
+work: pl.070.3505
 title: "On Orthography"
-work: "On Orthography"
 creator: "Cassiodorus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3505.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # On Orthography
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Cassiodorus  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 De orthographia
 M. AURELII CASSIODORI DE ORTHOGRAPHIA.
@@ -544,5 +543,5 @@ Congregatis igitur quae apud supradictos orthographos necessario reperi fuisse c
 Valete, fratres, atque in orationibus vestris mei memores esse dignemini, qui vos inter caetera et de orthographiae virtute, et de distinctione ponenda, quae nimis pretiosa cognoscitur, sub brevitate commonui; et quemadmodum Scripturae divinae intelligi debeant, copiosissime legenda praeparavi; quatenus sicut ego vos ab imperitorum numero sequestratos esse volui, ita nos virtus divina non patiatur cum nequissimis poenali societate conjungi.
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Est is Lucius Caecilius vindex. Hunc grammaticum praeter caeteros advocat aliquando Priscianus. Hujus Prisciani moderni auctoris mentio fit supra. Et fortasse iste est cujus etiam meminit Dungalus in lib. contra Claudium Taurinensem episcopum. Alterum autem verbum, inquit, quod est colo, Priscianus propter nobilissimi claritatem ingenii lumen Romanae facundiae meruit vocitari, triplicem sensum habere demonstrat, ita dicendo: Colo quoque pro diligo, et habito, et aro accipitur.

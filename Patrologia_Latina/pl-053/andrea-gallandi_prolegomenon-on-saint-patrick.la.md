@@ -1,17 +1,17 @@
 ---
-id: pl.053.5023
-sigla: pl.53.prolegomenon-on-saint-patrick
+id: pl.053.5023.la
+work: pl.053.5023
 title: "Prolegomenon on Saint Patrick"
-work: "Prolegomenon on Saint Patrick"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5023.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Prolegomenon on Saint Patrick
@@ -19,52 +19,51 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Prolegomenon de S. Patricio
 PROLEGOMENA. GALLANDII PROLEGOMENON DE S. PATRICIO.(Galland. Bibl. Vett. Patr. tom.X.)
 
 
-[0789C] {#pl.53.0789c}
+[789C] {#pl.53.789c}
 I. Sancti Patricii res gestas Probus, Jocelinus aliique medii aevi scriptores litteris consignarunt, quorum tamen auctoritas haud firmo talo consistit. Inter recentiores autem Usserius 1 , Bollandiani 2 ac Tillemontius 3 certiora tradiderunt. Ea vero hic fuse persequi neque libet neque vacat, si ratio imprimis instituti nostri spectetur. At ex beati antistitis Confessione atque ex ipsius Epistola ad Coroticum quae inter ejus scripta primum occurrunt, cumplura eruet lector ad ejus acta probe dignoscenda, quibus alibi firmiora frustra quaerat. Plura videas de sancto antistite nostro apud Joannem Glastoniensem, a Thoma Hearnio anno 1726 Oxonii evulgatum 4 . Porro id unum annotasse sufficiat: Patricium nimirum a Deo ad Hibernorum conversionem vocatum circa annum 431 5 , post innumeros labores in eo munere apostolico perficiendo exhaustos, e vivis excessisse anno 491 annos natum 120 ut communior fert sententia 6 . Caeterum, ut Pagii verbis utamur 7 . « Hiberni Patricio debent quod patria sua facta sit Sanctorum insula, et litterarum scientiarumque fuerit aliquando gymnasium. Nam quamvis nonnulla Christianae doctrinae semina ante eum in Hibernia sparsa fuerint, et ideo sanctus Palladius ad Scotos in Christum credentes missus dicatur; conversae tamen Hiberniae decus et titulus uni debetur Patricio, per quem non pauci aliqui atque ex vulgo homines, sed reges et principes, populique gregatim salutari tincti baptismate, jugo fidei submisere cervices. Ipse sanctam Brigidam velavit, aliqua concilia a Speelmanno relata congregavit, ejusque opera plurimae sparsim ecclesiae erectae, in iisque episcopi ordinati, » Haec Pagius.
 
 
-[0791B] {#pl.53.0791b}
+[791B] {#pl.53.791b}
 II. Jam vero ut ad sancti Patricii opusculorum recensionem quae ipsi attributa feruntur, accedamus; Jacobi Waraei editionem secuti sumus, quae prodiit Londini anno 1656. Is enim eorum aliqua ex antiquis mss. codicibus in lucem eruit: reliqua recognovit; omnia denique notis historicis illustravit. Ea inter primum occupat locum sancti Patris Confessio stylo epistolari ad Hibernos transmissa, in qua vitae suae ac praedicationis rationem exponit. Ex hac autem Confessione fragmenta quam plurima ad historiam pertinentia excerpsit intexuitque duobus suis libris de Vita sancti Patricii Probus Hibernus, saeculo x clarus; ejusque lucubratio exstat inter opera Bedae 8 cui perperam tribuitur ut compertum habetur ex fine libri II, ubi auctor nomen suum palam prodit his verbis 9 : « Ecce habes, frater Pauline, a me humili Probo postulatum nostrae fraternitatis judicium, quo nos pauperes aliqua tibi de sanctissimi patris nostri Patricii episcopi virtutibus scribere cupiebas. » Porro hujusmodi opusculum primus evulgavit laudatus Waraeus e quatuor antiquis exemplaribus mss. inter se collatis, ut ipsemet profitetur 10 . Cujus quidem editionem ad eam exegimus, quam ex vetustissimo Nobiliacensis S. Vedasti monasterii edidere Bollandiani 11 : additis praeterea nonnullis annotationibus quibus aliquot loca vel restituuntur vel illustrantur: quod et in sequentibus alicubi pro munere nostro praestitimus.
 
 
-[0792A] {#pl.53.0792a}
+[792A] {#pl.53.792a}
 III. Confessionem Patricianam excipit ejus Epistola ad Coroticum regulum Cambro-Britannicum, seu potius ad Christianos Corotici tyranni subditos, ut recte inscribitur apud Bollandianos 12 . Hujus epistolae, ut observat Waraeus 13 , diserte meminit in Vita S. Patricii Jocelinus 14 monachus Cisterciensis coenobii Furnessensis apud Lancastrienses; qui saeculo XII. desinente claruit, Vitamque illam conscripsit 15 praeceptis reverendissimi Thomae Armachani episcopi totiusque Hiberniae primatis, et Malachiae Dunensis episcopi, nec non petitione illustrissimi Joannis de Cursi, Vlidiae principis. Ejusmodi Jocelini opus post editiones Antuerpiensem, Parisiensem et Lovaniensem prelo rursus consignarunt Bollandiani 16 , qui etiam de auctore plura tradidere 17 . Caeterum hanc epistolam cum tribus vetustis codicibus manu exaratis contulit Waraeus: qui et illud animadvertit 18 , utriusque opusculi, tum Confessionis tum Epistolae, antiquitatem satis argui e sacrae Scripturae locis citatis ex versione interpretationis LXX viralis, non autem e tunc recenti versione sancti Hieronymi, quae sancti Patricii aevo nondum publicitus fuerat recepta: simulque addit, nonnulla quidem in utroque opusculo exstare veterum exscriptorum incuria quae criticum ingenium requirant, sed nihil praeterea occurrere de quo jure dubitare quis valeat.
 
 
-[0792C] {#pl.53.0792c}
+[792C] {#pl.53.792c}
 IV. Jam de reliquis sermo recurrat. Succedit porro Synodus S. Patricii, ex antiquo ms. codice Andegavensi desumpta, cujus apographum ad Usserium e Gallia miserat Sirmondus; eoque apographo usus Speelmannus, synodi hujus canones in lucem eduxit 19 , quos deinceps Wilkinsius iterum evulgavit 20 . Canonum S. Patricii meminit Jocelinus 21 .
 Alios IX Canones qui sequuntur S. Patricio ascriptos, praeter 5 et 6, quos jam ediderat Usserius, protulit Waraeus ex ms. codice bibliothecae Cottonianae, ut ipsemet testatur 22 : qui et addit, ad finem canonis 1 in alia Canonum collectione Cantabrigiensis collegii S. Benedicti sequentia subjici: Clericus qui causam suam, sive justam sive injustam, ad judicium alterius fidei judicis provocat, excommunicetur. Hos quoque IX canones typis excudendos curavit laudatus Wilkinsius 23 .
 
 
-[0793A] {#pl.53.0793a}
+[793A] {#pl.53.793a}
 Synodum episcoporum Patricii, Auxilii et Issernini quam antea vulgaverat Speelmannus 24 , emendatiorem dedit Waraeus ex collatione modo citati ms. codicis bibliothecae collegii Cantabrigiensis S. Benedicti; simulque animadvertit 25 , canonem 1 synodi hujusce in vetusto codice Canonum bibliothecae Cottonianae ita efferri: Si quis redemptionem captivi inquaesiverit suo jure, sine permissione abbatis, meruit excommunicari. Quartus vero et quintus ibidem sic se habent: Si quis acceperit permissionem pontificis, et collectum sit pretium captivi, etc. Subdit denique in eodem codice Cottoniano canonis 6 causam, quatenus nimirum ad clericorum tonsuram more Romano attinet, his verbis innui: Romani dicunt tonsuram a Simone Mago sumpsisse initium, cujus tonsura de aure ad aurem tantum contingebat; pro excellentia (forte expellenda) ipsa magorum tonsura qua sola frons anterior tegi solebat. Auctorem autem hujus tonsurae in Hibernia, subulcum regis Loigeri filii Nil (Nell) exstitisse, Patricii sermo testatur: ex quo Hibernenses pene omnes hanc tonsuram sumpserunt. Eadem recitat Usserius 26 , qui et hac de re alia nonnulla refert. Caeterum de hujusmodi synodis a Patricio coactis haud praetermittendus Tillemontius 27 .
 
 
-[0793B] {#pl.53.0793b}
+[793B] {#pl.53.793b}
 Actis hujus synodi, quam ex annalibus Ultoniensibus arguit Waraeus habitam fuisse a S. Patricio post mortem Secundini episcopi circa annum CCCCL, suffecit idem editor alios tres canones, antea editos a Speelmanno 28 , ex superius laudato codice Cantabrigiensis collegii Benedictini. Quibus praeterea subjecit ex ms. libro canonum Cottoniano Proverbia aliqua S. Patricio tributa. Et librum quidem Proverbiorum Hibernice conscripsisse Patricium tradit Jocelinus 29 .
 
 
-[0793C] {#pl.53.0793c}
+[793C] {#pl.53.793c}
 Chartam sancti Patricii, quae appellatur etiam Epistola de antiquitate Avalonica, edidit Waraeus ex Guilielmi Malmesburiensis libro ms. de Antiquitate ecclesiae Glastoniensis, quam et cum aliis vetustis codicibus manu exaratis a se fuisse collatam testatur. Integra item exstat apud Joannem Glastoniensem 30 , haud ita pridem, ut superius innuimus, a Thoma Hearnio in vulgus emissum. Anne annos 170 ejusdem Chartae excerptum cum hac inscriptione S. Patricii legatio, ediderat Gerardus Vossius 31 , a Mariano Victorio episcopo Reatino, dum in Anglia degeret, ex vetustissimo ms. exemplari bibliothecae monasterii Glastoniae transcriptum: exinde vero desumptum recusumque in bibliotheca Patrum Lugdunensi 32 . Porro de hujusmodi Charta Patriciana plura Usserius 33 , atque deinceps Waraeus 34 .
 
 
-[0794A] {#pl.53.0794a}
+[794A] {#pl.53.794a}
 V. Hactenus recensitis opusculis S. Patricio ascriptis alia duo post Waraeum suffecimus, quorum prius de tribus habitaculis inscribitur. Bostonus monachus Benedictinus in coenobio Buriensi Sancti Edmundi, qui claruit ineunte saeculo XV, sub Henrico IV, Angliae rege, de hujusmodi libello in opere de Scriptoribus ecclesiasticis adhuc inedito haec habet 35 : Patricius archiepiscopus Hiberniae floruit anno Christi 424, et scripsit DE TRIBUS HABITACULIS, coeli, mundi et inferni. Init. Tria sunt. Liber ille tunc exstabat, ut ille innuit, in bibliotheca S. Joannis Colcestriae. Alibi vero laudatus Bostonus eumdem libellum tum Augustino, tum Patricio ascriptum tradit. Utrique tamen abjudicat editor Anglus 36 , eo scilicet nomine quod libelli auctor sacrae Scripturae textum passim citet ex versione sancti Hieronymi, Augustiniano aevo et Patriciano haud passim recepta. Caeterum hujus opusculi exemplar desumpsimus ex Appendice ad tomum VI operum S. Augustini edit. BB. Paris. pagg. 159 seqq.
 
 
-[0794B] {#pl.53.0794b}
+[794B] {#pl.53.794b}
 Posterioris autem opusculi de duodecim Abusionibus saeculi fragmenta quaedam, Waraeo teste 37 , S. Patricio tributa citantur in antiquo ms. codice bibliothecae collegii S. Benedicti Cantabrigiae, laudanturque a Cathwulpho in epistola ad Carolum Magnum apud Duchesnium 38 . Integrum vero exstat inter opera Cypriano 39 et Augustino 40 supposita. Verum Scripturae loca in hoc libello prolata ex versione Hieronymiana satis evincunt, ut recte arguit idem editor Anglus, illud neque Cypriani, neque Augustini, adeoque neque Patricii esse ob rationem modo allatam, quamvis inter ejus scripta feratur. Qua de re nonnulla Fellus in praefat. ad opera Cypriani circa medium. Utcumque sit, in eo exscribendo opusculo Pamelii editionem Cyprianicorum secutus est Waraeus: nos vero accuratiorem Baluzii, seu potius Marani Benedictini V. C. qui Baluzianam Ἔκδοσιν absolvit, quique eumdem libellum cum edito Augustiniano sociorum suorum studio adornato contulit.
 
 
-[0794C] {#pl.53.0794c}
+[794C] {#pl.53.794c}
 VI. Quod superest, hanc syllogen Patricianam claudit Hymnus alphabeticus, Secundino episcopo ascriptus, in laudem S. Patricii avunculi sui, dum ille adhuc in vivis ageret. Eum descripsit Waraeus ex antiquo ms. codice Hymnorum olim ad conventum ordinis Minorum de Observantia Donagalliae pertinente, deinceps vero in bibliothecam Usserianam translato: contulitque cum alio ejusdem Hymni exemplari manu recentiori exarato, cujus etiam variantes lectiones apposuit. Exstat praeterea hic hymnus in Antiphonario monasterii Benchorensis edito a Muratorio 41 , ad quem proinde Waraeanam editionem exegimus. Qui quidem V. C. ad rem nostram haec habet 42 : « Legimus in Antiphonario nostro Hymnum S. Patricii magistri Scotorum. Memini autem, cl. virum P. D. Bernardum de Montfaucon, dum olim Mediolani ageret, conspecta codicis hujus ac monumenti vetustate, mihi ostendenti fuisse gratulatum. Narrabat quippe, in Galliis esse eruditum quemdam cui nata suspicio fuerat, non ipsas solum S. Patricii res gestas, sed ipsum S. Patricium inter fabulas Romanenses esse amandandum: tantis nempe anilibus commentis deturpata fuerat sancti illius episcopi historia. At profecto unus hic hymnus satis esse potest ad confirmandam veritatem cum insignium Patricii operum, tum celeberrimae famae quae de sancto viro ad nostra usque tempora permanavit. Tu uberiora, etsi non paria antiquitate, ab Usserio pete 43 . » Haec Muratorius: cui propterea, dum ista scribebat, incomperta videtur fuisse Waraei editio, qui primus hunc hymnum in lucem eruit. Quin et illam praeteriisse Bollandianos ex eo conjicimus, quod eumdem hymnum omisere inter acta S. Patricii quae fusissime ab iis fuisse descripta comperimus. Caeterum de Secundino episcopo hujusce hymni auctore, ut fertur, haud otiosum fortasse fuerit Jocelinum audire. Sic autem ille 44 : « Sanctus Secundinus, sapiens et litteratus, dixit sancto Patricio, velle sibi adjacere, de sancto quodam adhuc superstite carmen componere. Et quia sanctus hic erat Patricius de quo scribere disposuit, illius nomen silentio suppressit. Ad quem sanctus Patricius: Vere, inquit, dignum et justum est, aequum et salutare, ut 45 sapientiam et gloriam sanctorum narrent populi, et laudem eorum nuntiet Ecclesia: sed quidem dignius et commodius, post lucis terminum, totius cenodoxiae sublata materia. Lauda ergo diei serenitatem, sed cum advespe raverit: militis virtutem, sed cum triumphaverit: nautae prosperitatem, sed cum applicuerit. Dicit enim Scriptura 46 : Ne laudaveris hominem in vita sua. Si tamen id omnino cordi tuo infixum fuerit, quod facere disponis, fac citius, quia mors tibi adest in januis: omnium enim episcoporum qui sunt in Hibernia de saeculo primus migrabis. Hymnum igitur in laudem sancti Patricii composuit; et paucis postea diebus elapsis, juxta verbum sancti Patricii diem ultimum clausit: sepultusque in ecclesia sedis suae, in loco qui vocatur Domhnach-Seachlainn, crebris se miraculis cum Christo vivere ostendit. Hymnum autem illum Hibernici plures consuescunt quotidie canere, ac multa magnaque mirabilia ex ejus frequentatione narrant evenisse. » Hactenus Jocelinus.
 
 
-[53] {#pl.53.53}
+[53] {#pl.53.53.2}
 Usser. Britann. eccl. antiqq. cap. 17, pagg. 425 seqq. edit. 2 Londin. 1687. Bolland. Act. SS. Mart. tom. II, pag. 517 seqq. Tillem. Mém. eccl. tom. XVI, pagg. 452, 781 seqq. Joan. Glaston. Hist. de reb. Glaston. tom. I. Pagi. ad ann. 431, § 52. Vide Tillem. l. c. pag. 783, not. 3, sur S. Patrice. Pagi. ad ann. 491, § 19. Bed., opp. tom. III, pagg. 225 seqq. edit. Colon. Agripp. 1688. Ibid. pag. 242. War. ad opusc. S. Patric. pag. 94. Bolland. Act. SS. Mart. tom. II, pagg. 533 seqq. Ibid. pag. 538. War. in praefat. ad opusc. S. Patric. Jocel. Vit. S. Patric. cap. 150. Id. in prolog. Bolland. l. c. pag. 540 seqq. Ibid. pag. 521. War. ad opusc. S. Patric. pagg. 94 et 110. Speelm. Conc. Brit. tom. I, pag. 55. Wilk. Conc. Brit. tom. I, pag. 4. Jocel. l. c. cap. 185. War. l. c. pagg. 119, 121. Wilk. l. c. pag. 6. Speelm. l. c. pag. 51. War. l. c. pag. 123. Usser. l. c. pag. 479. Tillem. l. c. art. 7, pagg. 476 seqq. et pag. 786, not. 5 sur S. Patrice. Speelm. l. c. pag. 54. Jocel. l. c. cap. 185. Joan. Glast. Hist. de reb. Glaston. tom., pagg. 63-66 edit. Oxon. 1726. G. Voss. Miscell. SS. PP. pag. 239 edit. Mogunt. 1604. Bibl. PP. Lugd. tom. VIII, pag. 875. Usser. l. c. pag. 456. War. ad opusc. S. Patric. pagg. 131 seqq. Apud War. in praefat. ad opusc. S. Patric. § 4. Id. in not. pag. 130. Id. in praefat. cit. § 6. Duchesn. Hist. Franc. tom. II, pagg. 666 et seq. Cypr. opp. in append. pag. 275 edit. Paris. 1726. Aug. opp. in append. ad tom. VI pag. 211, edit. BB. Paris. Murat. Anecd. Lat. tom. IV, pagg. 136 seqq. Id. ibid. pag. 125. Usser. Britann. Antiqq. cap. 17 pagg. 425 et seqq. Jocel. l. c. cap. 177 apud Bolland. cap. 18, num. 145, pag. 576. Eccli. XXXIX, 14. Ibid. XI, 30.

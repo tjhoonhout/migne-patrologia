@@ -1,25 +1,24 @@
 ---
-id: pl.079.877
-sigla: pl.79.censure
+id: pl.079.877.la
+work: pl.079.877
 title: "Censure"
-work: "Censure"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 79"
-columns: "79–0549"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 79"
+columns: "79–549"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/877.xml)"
 status: current
-anchors: "sigla.reference — {#pl.79.colN}"
+anchors: "migne-column — {#pl.79.colN}"
 ---
 
 # Censure
 
 **Author**: Uncertain author  
 **Series**: PL 79  
-**Columns**: 79–0549  
-
+**Columns**: 79–549  
 [79] {#pl.79.79}
 Censura
 DE OPERE SUBSEQUENTI CENSURA.
@@ -34,7 +33,7 @@ Ex his liquido apparet relata Commentarii loca nec Mauricium nec Phocam attinger
 In tribus his locis id solum negotium facessit, quod agatur hic de quodam imperatore, qui Ecclesiae fuit infensissimus, et Simoniae ubique grassanti patrocinatus est; quod Gregorium nostrum dixisse vel de Mauricio piissimo principe, vel de Phoca quem ultra modum laudavit, suspicari non licet. Responderi potest primo asperas illas nescio cujus principis insectationes, assutas fuisse Gregoriano Commentario; ut sane plurima sunt hujusmodi assumenta, quae ex quibuslibet fere S. Gregorii operibus, manuscriptorum codicum ope revulsimus. At desunt hic nobis veteres scripti codices.
 
 
-[0549] {#pl.79.0549}
+[549] {#pl.79.549}
 Secundo quid vetat hic dicta, intelligere de Langobardorum regibus Arianis Ecclesiae Romanae hostibus atrocissimis, Ecclesiarum omnium depopulatoribus, et Simoniae patronis; qualis fuit nefandissimus Autharis; sic enim appellatur ab ipso Gregorio epist. 17 libri primi? De rege aliquo sane non minus quam de imperatore, interpretari licet: Concitavit adversus Ecclesiam Dei non solum innumerabilem populi multitudinem, verum etiam regiam, si fas est dici, potestatem. Nulla enim ratio sinit ut inter reges habeatur, qui destruit potius quam regat imperium. In his tamen verbis unicus est difficultatis nodus.
 Tertio non omnino absurdum nobis videtur ista de Mauricio imperatore accipere, cujus temporibus passim in Ecclesiis illi subditis invaluerat Simonia, ut ex multis Gregorii epistolis liquet. Videsis lib. V epistolam 57, Joanni Corinthiorum episcopo, et 58, universis episcopis per Helladiam provinciam constitutis. In utraque videlicet epistola haec leguntur: Pervenit ad nos quod in illis partibus, nullus ad sacrum ordinem, sine commodi datione perveniat. Consule quoque lib. IV ep. 27, lib. XI ep. 46, lib. XII ep. 28, lib. XIII ep. 41. Praeterea qui Gregorii vitam scripsit Joannes Diaconus, Mauricium appellat avarissimum et rapacissimum, lib. III, cap. 50, ubi de funestissima lege ab eo lata loquitur. De ejusdem tyrannide in Gregorium pergit agere Joannes lib. IV, capp. 16 et 17.
 De eodem imperatore Gregorius ipse licet modestius ita scribit, lib. XIII, ep. 31: Cum injustorum multorum peccata ferienda sunt, unus imperitus erigitur per cujus duritiam tribulationis jugo subjectorum colla deprimantur. Quod in nostra diutius afflictione probavimus. Et exponens, quomodo sub Mauricio respublica praedae patuisset, subdit: Cessent testamentorum insidiae, donationum gratiae violenter exactae. Redeat cunctis, in rebus propriis secura possessio. Et ep. 38 pergit conqueri de jugo tristitiae asperisque temporibus, quae regnante Mauricio perpessus fuerat. Denique ep. 39 easdem iterat quaerelas, gratulaturque, tam dura longi temporis pondera cervicibus tandem amota esse. Quis igitur adeo miretur Gregorium toties a Mauricio pulsatum, imo graviter vexatum, illa de ipso scripsisse aut dixisse, quae ex Septem Psalmorum Commentario excerpsit Gussanvillaeus; non eo tamen animo ut vivente imperatore publica luce Commentarius hic donaretur.

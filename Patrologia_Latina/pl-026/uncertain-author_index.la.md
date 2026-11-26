@@ -1,17 +1,17 @@
 ---
-id: pl.026.1239
-sigla: pl.26.index
+id: pl.026.1239.la
+work: pl.026.1239
 title: "Index"
-work: "Index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 26"
+authority-type: father
+edition: "PL 26"
 columns: "26"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1239.xml)"
 status: current
-anchors: "sigla.reference — {#pl.26.colN}"
+anchors: "migne-column — {#pl.26.colN}"
 ---
 
 # Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.26.colN}"
 **Author**: Uncertain author  
 **Series**: PL 26  
 **Columns**: 26  
-
 [26] {#pl.26.26}
 Index
 INDEX VERBORUM, SENTENTIARUM ET RERUM MEMORABILIORUM, Quae in hoc septimo tomo S. Hieronymi continentur.
@@ -98,5 +97,5 @@ V Valentinus, 120, 737, 743. Error ejusdem et dogma, 88, 593, 602. Valentini del
 Z Multa scripsit de Galatis, ibid. --Velamen Legis quomodo et a quo sublatum? 270.--Verbum Dei quare non perficitur in discipulo, 466. Otiosum verbum quid? 82. Verba inania et plena, 644. Criminosa, quae? 82. Verbum Graecum quomodo ab Hieronymo interpretatum? 398. Versio quorumdam verborum non probatur, 481.--Veritas non invenitur absque gratia Spiritus S., 501. In nullo veritas fuit, nisi in solo Jesu, 624. Duplex veritas, seu scientia assignatur, una quae sit juxta pietatem; altera, etc., 690. Inimici non sunt qui loquuntur veritatem, licet, etc., 506. Qui loquentes veritatem persequuntur, fiunt inimici veritatis, ibid. Obsequium amicos, veritas odium parit, 462.--Vesta habet virgines, 528.--Vestimentorum scissio facta a pontifice, quid significet, 224.--Vetulis quid convenit? 716 et seqq. Habitus earum sit sanctus, ibid. In quibus arguuntur nonnullae, ibid. Adolescentulas secrete debent corripere, non in publico accusare, ibid. --Victorinus, 3. Victorini martyris in Matthaeum Commentaria, 249.--Videre sermonem Dei quid? 241.--Viduarum exemplum Anna prophetissa, 307.--Vinum adolescentulis declinandum docuit Hieronymus, 651. Effectus, 508, 509. Quo sensu illud damnat Hieronymus, ibid. Consecratur in sanguinem Christi, ibid. Servitus potationis vini, 717. Quid habet, qui impletur vino, 650, 651.--Violentia grandis, quae? 70.--Virbius, 619.--De Virgilio quid traditur? 485. Virgilii versus, 611.--Virginitatis praemium, 145. Quare majora habet praemia, 761.--Virginis animae alia est puritas et alia ejus quae libidini subjacuerit, 524. Virgo non voluntate prostituta, remanet virgo, 75.--Viro convenit dilectio, uxori timor, 661. Conjunctio viri cum uxore stricta et dura, 146. Virtus Dei Christus, et in quibus sit? 261. Virtutum connexio, 645. Via virtutum laudatur, 461. Negantur per vitia, 712. Virtutes duplici modo accipiunt, 376. Maxima virtus, quae? 653. Non coepisse, sed perfecisse virtutis est, 60. Inest nascentibus quoddam semen justitiae et aliarum virtutum, 391. Unusquisque ex virtute appellatur quam vel maxime habet, 425. Media quae sunt inter virtutes et vitia nec facienda, nec appetenda, 481. Non virtus, sed causa virtutis apud Deum mercedem habet, 32. Aliud est de vitiis et virtutibus libros componere: aliud in sensum prophetarum et apostolorum ingredi, 539.--Viscera, quid? 756.--Vitia perpetua metum non habent ruinarum, 210. Bonam vitam philosophorum et Gentilium recipit Dominus, 208.--Vitium non ostenditur, nisi ex comparatione virtutis, 52. Quotiescumque vincimur vitiis, toties Deum negamus, 712. Non prodest a vitiis recessisse, nisi optima comprehendantur, 461. Vitia in semetipsa finiuntur et pereunt, virtutes frugibus redundant, 505. Facilius sacculus contemnitur, quam voluptas, 149.--Voluntatis benefaciendi libertas in nobis, 311.--Licet Vomitum perpetem sustineant, etc., multi corpulenti, 114.--Vox viva magnam vim habet, 467.--Quis Vulneratur difficile, 679. Zacharias propheta et sacerdos, 259. Zachariae silentium quid denotet? 260. Zachariae et Elizabeth laudes, 251. Versus Zachariae sub nomine Jeremiae citatus, 227, 228.--Zacynthus, insula, 427.--Zelotypia, quid? 465.--Zelus multiplex, 465. Unus est invidiae vicinus, ibid. --Zeno cum Stoicis quid suspicatur de Deo et creaturis, 611.
 
 
-[26] {#pl.26.26}
+[26] {#pl.26.26.2}
 This index refers only to the commentaries of Hieronymus in columns 0009-0618 of this volume. This index does not refer to Migne' s column numbers, but to the original internal enumeration of the texts, represented here by boldface numbers.

@@ -1,17 +1,17 @@
 ---
-id: pl.008.1202
-sigla: pl.8.deeds-of-liberius
+id: pl.008.1202.la
+work: pl.008.1202
 title: "Deeds of Liberius"
-work: "Deeds of Liberius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1202.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Deeds of Liberius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Uncertain author  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 Gesta Liberii
 GESTA LIBERII PAPAE.
@@ -102,5 +101,5 @@ Respondit Damasus, et dixit 9 : « Non tristetur cor tuum, praesul summe: quia d
 9. Alia autem die, quae est feria secunda, audivit universa plebs, quod Constans adeptus quidem 13 victoria fecerat, clara sensu alieno dicebat: « in Nicomediam vadam, » et transivit 14 usque ad Nicomediam, et in Aquilone villa, ubi baptizatus est ab Eusebio Nicomediense, in Arianorum dogma declinat. Eodem loco mortuus est et sepultus Constante III 15 et Constantio aug. et Basso consulibus, IX Kalendas Maias. Et sedit eamdem sedem Petri apostoli annos 17, menses 13, dies 8. In ejus tempore fabricata est absis in urbe Roma in regione quinta, et requievit in pace
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 (1) Anno Christi 327, consulatum gessit Fl. Valerius Constantinus, de quo dubitatur quidem Constantino frater, an fratris filius fuerit: sed is regno numquam potitus legitur: ac certum est id, quod ab Eusebio de baptismo Constantini Magni Nicomediae traditum est, perperam ad hunc nepotem referri. (1) Ex libello fidei qui in Codice Quesnelli extat cap. 39, et apud August., in append. tom. V, Serm. 235, nonnullis mutatis. (2) Vitae Damasi scriptor, de quo in Admonitione praefati sumus, de Constantio Constantini Magni filio, qui Constantino et Constante fratribus defunctis, solus imperium obtinuit, istud non minus falso intellexit. (3) Haec ita emendavit et amplificavit vitae Damasi scriptor, ut longe plenior et elegantior sit Liberii oratio, ac nihil ab eo, quod summum dedeceat pontificem, proferri ponat. Tantum rerum dictarum cum gestis desideratur consensio. In eo autem maxime peccat, quod Liberium exulem sic inducit loquentem, ut qui Ario recens extincto, mutationis rerum maximam inde spem capiat; cum anno Christi 336, extinctus sit Arius, hoc est 20 annis antequam Liberius in exilium pelleretur. (4) In memorata Damasi vita sic desinit oratio Liberii, subnectiturque Dionysii interlocutio, ut omnia sibi apte cohaereant: sed ibi nihil de negatione seu lapsu atque emendatione Petri. Haec autem istic non alio videtur attinere, nisi ut Symmachus papa, vel potius concilium a quo absolutus erat, ex culpa eximatur. Eo quidem pacto gestorum istorum artifex Symmachum non innoxium fuisse innueret: sed virum quadam benevolentiae specie potius, quam ulla prudentiae laude cemmendatum, in id unum intendisse suspicamur, ut suam Symmacho dignitatem servari potuisse persuaderet. (1) In Damasi vita istud ita explicatur, ut vaticinetur Liberius quod beatus Damasus pro eminentia humilitatis et vigilantiae, ad culmen sedis apostolicae esset quandoque provehendus. (2) Haec ita emendavit vitae Damasi scriptor: In diebus illis multitudo barbarorum super Danubium congregata est, ut fines Romanorum invaderent. Quod audiens, imperator Constantius ait: Videte hunc sacrilegum, quia quod numquam factum est, fecit, ideo haec plaga multitudinis super regnum nostrum. Et infra dies paschales profectus est ad bellum, comminans, cum proficisceretur, Liberio episcopo, quod victor revertens carnes ejus volucribus coeli et terrae bestiis immolaret. (3) In vita Damasi ipsius Damasi haec sunt verba; in hunc enim modum locus iste restauratur: Volente autem Liberio in praescripto coemiterio Ostriano baptizare, ait ad eum B. Damasus: Quare opportunitate accepta non baptizas ad primum nostrum pontificem Petrum apostolum? Respondit Liberius. Quia dubito (nam pater ejus fabricavit hanc ecclesiam, et construxit) ne ex hoc iratus ferat sententiam. Homines enim renasci desiderant, non mori. Quasi vero si Liberio ad ecclesiam B. Petri accedere liberum fuisset, haec idonea esset ratio cur ab iis qui baptismum expetebant, ibi baptizandis abstineret, quia haec ecclesia a Constantii patre constructa esset. (4) Et ista vitae Damasi auctor sic mutavit: Non turbetur cor tuum, pontifex summe, et si coronae tempus advenit. Sed et de aqua ne sis sollicitus: ego dabo tibi venam fontis emanantem. Et corroboratus gaudio Liberius ad verbum ejus, ait ei: Vade itaque, construe fontem affluentem, ut renascantur omnes qui Ecclesiae filii esse cupiunt. Et die tertio veniens Damasus presbyter cum diaconibus ad ecclesiam S. Petri, communicato consilio, dixit eis: Date mihi operam ministerii hujus. Providens autem expiavit locum illum qui est ad dexteram introeuntibus basilicam B. Petri, eliminata inde omni putredine, construxitque fontes, et coecidit montem proximum Damasus manu sua . . . et manavit aqua abundanter, ut repleret fontes quos ipse construxerat. Gavisus autem ex hoc Liberius jussit congregari presbyteros et alios ecclesiasticos gradus. Veniens ad basilicam praenotatam, cum appropinquasset ad fontem, dedit orationem hujusmodi: Deus omnipotens qui misisti, etc., filium tuum, et ostendisti omnium creatorem, respice super vineam istam, quam plantavit dextera tua , . . . fructum veritatis, qui vivis et regnas in saecula saeculorum. (1) In vita Damasi, quasi undecima usque. (2) Ibid. urgebantur ad baptismum, ut in Dominica Pentecostes sabbati Missa celebraretur. (3) Ex iis quae deinceps sequuntur, vitae Damasi scriptor nihil arripuit. (4) Lege, victoriam fuerat, clara voce sensu. (5) Constantinus Magnus, non is imperator cujus jussu Liberius relegatus est, anno Christi 337, in suburbanis Nicomediae baptizatus, ibidemque vita functus ab Eusebio in libro IV Vitae ejus, cap. 61 et seqq., narratur. (6) Constantis tertius consulatus in annum Christi 346 incidit: in quem annum neque Constantini patris, neque filii ejus Constantii, longe minus Liberii mors convenit.

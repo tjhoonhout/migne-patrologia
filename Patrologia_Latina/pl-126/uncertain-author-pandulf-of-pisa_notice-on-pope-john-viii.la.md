@@ -1,17 +1,17 @@
 ---
-id: pl.126.2350
-sigla: pl.126.notice-on-pope-john-viii
+id: pl.126.2350.la
+work: pl.126.2350
 title: "Notice on Pope John VIII"
-work: "Notice on Pope John VIII"
 creator: "Uncertain author (Pandulf of Pisa?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2350.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Notice on Pope John VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Uncertain author (Pandulf of Pisa?)  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 Notitia
 NOTITIA HISTORICA IN JOANNEM VIII. Auctore, ut creditur, PANDULFO Pisana. (Apud Muratori, Rer. Ital. Script., tom. III, ex codice ms. Vaticano.)

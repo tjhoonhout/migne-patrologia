@@ -1,17 +1,17 @@
 ---
-id: pl.151.8648
-sigla: pl.151.epitaph-of-simon
+id: pl.151.8648.la
+work: pl.151.8648
 title: "Epitaph of Simon"
-work: "Epitaph of Simon"
 creator: "Urbanus II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8648.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Epitaph of Simon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Urbanus II  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Epitaphium Simonis
 EPITAPHIUM SIMONIS COMITIS CRESPEIENSIS Scriptum in pyramide ejusdem, a domno papa Urbano, cognomento Odone .

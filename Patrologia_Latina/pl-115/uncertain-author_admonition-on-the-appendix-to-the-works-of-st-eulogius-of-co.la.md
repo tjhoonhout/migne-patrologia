@@ -1,17 +1,17 @@
 ---
-id: pl.115.1485
-sigla: pl.115.admonition-on-the-appendix-to-the-works-of-st-eulogius-of-co
+id: pl.115.1485.la
+work: pl.115.1485
 title: "Admonition on the Appendix to the Works of St. Eulogius of Cordova"
-work: "Admonition on the Appendix to the Works of St. Eulogius of Cordova"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1485.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Admonition on the Appendix to the Works of St. Eulogius of Cordova
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Uncertain author  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Monitum
 MONITUM IN SEQUENTEM APPENDICEM.

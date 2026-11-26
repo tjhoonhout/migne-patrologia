@@ -1,17 +1,17 @@
 ---
-id: pl.008.6401
-sigla: pl.8.oration-for-the-consecration-of-marcellina
+id: pl.008.6401.la
+work: pl.008.6401
 title: "Oration for the Consecration of Marcellina"
-work: "Oration for the Consecration of Marcellina"
 creator: "Pope Liberius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6401.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Oration for the Consecration of Marcellina
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Pope Liberius  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 Oratio in consecrationem Marcellinae
 ORATIO MARCELLINAM S. AMBROSII SOROREM DATO VIRGINITATIS VELO CONSECRANTIS.( Ex Biblioth. Galland. )
@@ -69,5 +68,5 @@ XIII. Quanto melius quod quidam 5 in convivio patris adolescens jubetur, ne mere
 XIV. Frequens sermo est: cum plurima ranarum murmura religiosae auribus plebis obstreperent, sacerdotem Dei praecepisse ut conticescerent, ac reverentiam sacrae deferrent orationi; tunc subito circumfusos strepitus quievisse. Silent igitur paludes, homines non silebunt? Et irrationabile animal per reverentiam recognoscit, quod per naturam ignorat: hominum tanta est immodestia, ut plerique deferre nesciant mentium religioni, quod deferunt aurium voluptati 6 ?
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 (1) Huic loco ista praemittit S. Ambrosius, sororem suam alloquens: « Tempus est, soror sancta, ea quae mecum conferre soles, beatae memoriae LIBERII praecepta revolvere; ut quo vir sanctior, eo sermo accedat gratior. Namque is, cum Salvatoris natali ad apostolum Petrum virginitatis professionem vestis quoque mutatione signares, adstantibus etiam puellis Dei compluribus quae certarent invicem de tua societate: Bonas, inquit, filia, nuptias desiderasti, etc. (1) Ita mss. fere ad unum: nonnulli tamen, et omediti, sicut aquilae. (2) Versio Vulg. et aliae cum textu Hebraeo, osculatus est eam; et elevata voce flevit, et indicavit ei, etc. E quibus verbis quod hic de fletu pudicum illud osculum consecuto narratur, eleganter quidem et apposite ad materiam, tribuitur Racheli; cum tamen ad Jacob referri oporteat. Et certe utesset aliqua in aliis idiomatis ambiguitas, aperte apud LXX legere est, καὶ βοήσας τῆ φωνῆ αὐτοῦ, ἔκλαυσε. (3) Omnes editi, depr. omnium, cum gentiles . . . . deferant. Mss. autem magno consensu nobiscum faciunt. Porro subjectam ephebi hujusce barbari historiam memorat V. Maximus lib. III, cap. 3 de Patientia. (4) Editi, Quid quod quidam. Et infra, in ministerio . . . . tusses, risus abstine . . . in ministerio Dei non potes? Vocis, etc. Mss. vero ut intextu, nisi quod aliqui pro mysterio legunt cum editis ministerio. Caeterum hic indicatur Terentianae fabulae qua inscribitur Heautontimorumenos, Actus II, ubi sub finem scenae III, admonentur Clitipho adolescens, ut praesente patre modestiam in convivio retineat: quoin loco ea verba leguntur: Gemitus, screatus, tussis, risus abstine. (1) Hujusmodi Liberianam orationem ita concludit S. Doctor: Haec tecum santae memoriae LIBERIUS.

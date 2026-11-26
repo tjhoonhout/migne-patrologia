@@ -1,17 +1,17 @@
 ---
-id: pl.063.6229
-sigla: pl.63.preface
+id: pl.063.6229.la
+work: pl.063.6229
 title: "Preface"
-work: "Preface"
 creator: "Nicolaus Judecus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63–1306B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6229.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Nicolaus Judecus  
 **Series**: PL 63  
 **Columns**: 63–1306B  
-
 [63] {#pl.63.63}
 Praefatio
 EPISTOLA PRAEFATORIA.

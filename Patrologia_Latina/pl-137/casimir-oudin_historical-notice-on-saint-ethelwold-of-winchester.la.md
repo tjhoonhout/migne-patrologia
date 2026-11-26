@@ -1,17 +1,17 @@
 ---
-id: pl.137.7286
-sigla: pl.137.historical-notice-on-saint-ethelwold-of-winchester
+id: pl.137.7286.la
+work: pl.137.7286
 title: "Historical notice on Saint Ethelwold of Winchester"
-work: "Historical notice on Saint Ethelwold of Winchester"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7286.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Historical notice on Saint Ethelwold of Winchester
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Notitia historica
 NOTITIA HISTORICA IN ETHELWOLDUM.(Apud Oudin., Script. eccles. tom. II, p. 469.)

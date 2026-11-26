@@ -1,17 +1,17 @@
 ---
-id: pl.199.5185
-sigla: pl.199.index-to-the-letters-of-john-of-salisbury
+id: pl.199.5185.la
+work: pl.199.5185
 title: "Index to the letters of John of Salisbury"
-work: "Index to the letters of John of Salisbury"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5185.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Index to the letters of John of Salisbury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Index in epistolas Joannis Saresberiensis
 INDEX ALPHABETICUS IN EPISTOLAS JOANNIS SARESBERIENSIS
@@ -69,5 +68,5 @@ V
 Z Super statu ves. qu. Deus pro. fac. A 150, B 135, C 2. Supremis deficient, volunt. su. ac. A B D 57, O 35. Suscepimus lit. dom. regis, quib. que. A B D 47, O 63. Suscipimus olim man. fel. recor. A B D 133. Tanto dil. vest. ad plenior. grat. ten. A 158, B 144, C 11. Tempora si numeres bene quae, A 269, B 232, C 119 Tentatio fidem probat et aff. men. A 137, B 152, C 19, N 20. Tibi perpaucis scrip. quia sta. me. A 156, B 141, C N 8. Totius ecclesiae pericl. sal. A B D 83, O 50. Ubi de ser. agit nug. mult. non, A 210, B 226, C 93, E 1782, G 2, 110, P 59. Ubi human. cons. def. ex neces. A 154, B 139, C 6, G 2, 77, O 6, P 45. Unde, amantis. dom. mei et dil. A 241, B 227, C 94, G 2, 36, I 109. Universitatem ves ig. n. cred., q con. A 325, N 104. Ut de his qu. a nob. ad mag. ves A B D 131, O 66. Ut de his qu. ad aur. s. v. ab. A B 3, O 5. Venerabilis fra nos Re. Bath. epis. A B D 120. Venerabilis fra. nos. Maur. Bang. A B D 53, O 27. Veniens ad nos. praes. prior Rum. A B D 8, O 68. Verae tit. piet. nul. mel. clares. A 196, B 190, C 57, E 1052, G 1, 153, L 153, P 25. Vererer. tant. alloq. majes. A 314, B 293, C 160. Veritas fuco caret et amic. A 264, B 248, C 115. Veritas Christi qu. in vo. esse A 315, B 294, C 161. Veritatem lib. aud. am. ver. et sal. ili. A 201, B 231, C 98, E 1442, G 2, 50, N 49, P 35. Vestra redolet pagina carit. et qu. ad, A 298, G 4, 49, P 86. Vestram saep. si reminis. pl. A 302, B 283, C 144, E 1952, G 4, 34. Vestri sim. div. con. lit. A 235, R 176. Vestro mall. si cum utr. A 177, B 168, C 35. Virtus principum nul. clar. elu. A B D 62, O 23. Virtus amic. omn. invic. A B C 81. Zelus qu. hab. in Dom. mi. A 281, B 264, C 131.
 
 
-[199] {#pl.199.199}
+[199] {#pl.199.199.2}
 The following index applies only to the epistolae of Joannis Saresberiensis found between columns 0001 and 0378 of this volume.

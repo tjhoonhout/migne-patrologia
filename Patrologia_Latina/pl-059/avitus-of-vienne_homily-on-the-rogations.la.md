@@ -1,17 +1,17 @@
 ---
-id: pl.059.2899
-sigla: pl.59.homily-on-the-rogations
+id: pl.059.2899.la
+work: pl.059.2899
 title: "Homily on the Rogations"
-work: "Homily on the Rogations"
 creator: "Avitus of Vienne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 59"
+authority-type: father
+edition: "PL 59"
 columns: "59"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2899.xml)"
 status: current
-anchors: "sigla.reference — {#pl.59.colN}"
+anchors: "migne-column — {#pl.59.colN}"
 ---
 
 # Homily on the Rogations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.59.colN}"
 **Author**: Avitus of Vienne  
 **Series**: PL 59  
 **Columns**: 59  
-
 [59] {#pl.59.59}
 Homilia de rogationibus
 ALCIMI AVITI HOMILIA DE ROGATIONIBUS. UNDE CONSUETUDO ROGATIONUM PROCESSERIT.

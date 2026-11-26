@@ -1,17 +1,17 @@
 ---
-id: pg.040.517
-sigla: pg.40.saint-anthony-the-great-abbot-s-antonius-magnus-abbas
+id: pg.040.517.grc
+work: pg.040.517
 title: "Saint Anthony the Great, Abbot (S. Antonius Magnus Abbas)"
-work: "Saint Anthony the Great, Abbot (S. Antonius Magnus Abbas)"
 creator: "Anthony the Great"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 40"
+authority-type: father
+edition: "PG 40"
 columns: "955–1101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/517.xml)"
 status: current
-anchors: "sigla.reference — {#pg.40.colN}"
+anchors: "migne-column — {#pg.40.colN}"
 ---
 
 # Saint Anthony the Great, Abbot (S. Antonius Magnus Abbas)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.40.colN}"
 **Author**: Anthony the Great  
 **Series**: PG 40  
 **Columns**: 955–1101  
-
 [955] {#pg.40.955}
 
 
@@ -190,8 +189,7 @@ anchors: "sigla.reference — {#pg.40.colN}"
 ### Τῷ ἀγαπητῷ υἱῷ Θεοδώρῳ Ἀντώνιος ἐν Κυρίῳ χαίρειν.
 Τῷ ἀγαπητῷ υἱῷ Θεοδώρῳ Ἀντώνιος ἐν Κυρίῳ χαίρειν. Ἤδειν μὲν ὅτι οὐ μὴ ποιήσει Κύριος ὁ Θεὸς πρᾶγμα, ἐὰν μὴ ἀποκαλύψει παιδείαν πρὸς τοὺς δούλους αὐτοῦ τοὺς προφήτας· καὶ ἐνόμιζον μὴ δεῖν με δηλῶσαί σοι ἅπερ μοι ὁ Θεὸς πρὸ πολλοῦ ἀποκαλύψας ἦν. Ἐπειδὴ ἑωρακότι μοι τοὺς ἀδελφούς σου, τοὺς περὶ Θεόφιλον καὶ Κόπρην, προσέταξε γράψαι σοι, δηλῶν ὅτι πολλοὶ τῶν μετὰ ἀληθείας τὸν Χριστὸν προσκυνούντων, μετὰ τὸ βαπτισθῆναι ἡμαρτηκότων, σχεδὸν ἐν ὅλῳ τῷ κόσμῳ, κλαυσάντων καὶ πενθησάντων ὁ Θεὸς τὸν κλαυθμὸν καὶ τὸ πένθος ἀποδεξάμενος, τὰς ἁμαρτίας ἐξήλειψεν πάντων τῶν οὕτως πορευσαμένων, ἕως ἐκείνης τῆς ἡμέρας, ἐν ᾗ ἂν ἡ ἐπιστολὴ αὕτη ἐπεδόθη σοι. Ἀνάγνωθι οὖν αὐτὴν τοῖς ἀδελφοῖς σου, ἵνα καὶ αὐτοὶ ἀκούσαντες χαρῶσιν. Ἀσπάσατε τοὺς ἀδελφούς. Ἀσπάζονταί σε οἱ ἀδελφοί. Εὔχομαί σε ὑγιαίνειν ἐν Κυρίῳ.
 
-### SANCTISSIMI PATRIS NOSTRI ANTONII MAGNI ABBATIS REGULÆ, SIVE CANONES, AD FILIOS SUOS SPIRITUALES MONACHOS.
-Ex Arabico, interprete Abrahamo Ecchellensi.
+### SANCTISSIMI PATRIS NOSTRI ANTONII MAGNI ABBATIS REGULÆ, SIVE CANONES, AD FILIOS SUOS SPIRITUALES MONACHOS. Ex Arabico, interprete Abrahamo Ecchellensi.
 Has perscribo Regulas, prout loquetur Dominus per os meum, illis qui gravi huic monachatus jugo se subjicere volunt. Istis igitur obediant oportet præceptis, et qui unum solvet ex illis, minimus vocabitur in regno cœlorum 7.
 
 ### Dilecto filio Theodoro Antonius in Domino salutem.

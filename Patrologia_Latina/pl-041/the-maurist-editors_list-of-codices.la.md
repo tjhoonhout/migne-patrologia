@@ -1,17 +1,17 @@
 ---
-id: pl.041.6992
-sigla: pl.41.list-of-codices
+id: pl.041.6992.la
+work: pl.041.6992
 title: "List of Codices"
-work: "List of Codices"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 41"
+authority-type: father
+edition: "PL 41"
 columns: "41"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6992.xml)"
 status: current
-anchors: "sigla.reference — {#pl.41.colN}"
+anchors: "migne-column — {#pl.41.colN}"
 ---
 
 # List of Codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.41.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 41  
 **Columns**: 41  
-
 [41] {#pl.41.41}
 Syllabus codicum
 SYLLABUS CODICUM AD QUOS DE NOVO RECOGNITUM EST AUGUSTINI OPUS DE CIVITATE DEI.

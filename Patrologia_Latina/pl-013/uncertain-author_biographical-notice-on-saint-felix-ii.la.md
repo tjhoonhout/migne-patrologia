@@ -1,25 +1,24 @@
 ---
-id: pl.013.1597
-sigla: pl.13.biographical-notice-on-saint-felix-ii
+id: pl.013.1597.la
+work: pl.013.1597
 title: "Biographical notice on Saint Felix II"
-work: "Biographical notice on Saint Felix II"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
-columns: "13–0010B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 13"
+columns: "13–10B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1597.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Biographical notice on Saint Felix II
 
 **Author**: Uncertain author  
 **Series**: PL 13  
-**Columns**: 13–0010B  
-
+**Columns**: 13–10B  
 [13] {#pl.13.13}
 Notitia biographica
 NOTITIA BIOGRAPHICA DE S. FELICEEX LIBRO PONTIFICALI DAMASI PAPAE DESUMPTA.
@@ -27,5 +26,5 @@ NOTITIA BIOGRAPHICA DE S. FELICEEX LIBRO PONTIFICALI DAMASI PAPAE DESUMPTA.
 Col. 695, in nota: Veronensis; leg. Venetae. --Col. 1263, lin. 13, tribuebuat; leg. tribuebat. --Col. 141, lin. 9: cui; leg. cur. --Col. 150, lin. 18 (ascendendo): tempore; leg. tempori. --Col. 202, lin. 14: Romanii; leg. Romani. --Col. 262, lin. 19, ante § 1, lege: CAP. XXV.--Col. 322, lin. 25 (ascendendo): concili; leg. concilii. --Col. 378, Carm. VI, vers. 1: spes vita; leg. spes, via, vita. --Col. 405, Carm. XXXI, vers. 1: hoc tumulto; leg. hoc tumulo. --Col. 409, Carm. XXXV, vers. 1: hac; leg. hinc. --Col. 375-376, lin. 2 (ascendendo): adeas; leg. ad eas. Felix. Felix, Liberii diaconus fidelis et catholicus, ab Arianis suffectus est in locum exsulantis et relegati Liberii. Pontificiam sedem si (quod ait liber pontificalis) legitime tenuit, vivente adhuc atque pro fide exsilium sustinente Liberio vero pontifice, non aliter quam chorepiscopus obtinuisse potuit, ne unius corporis ecclesiae duo forent capita: si vero, quod communiori patrum sententiae convenientius est, ab Arianis in eam intrusus, ab iisdem molitione Epicteti episcopus ordinatus fuerit, ut schismaticus aliquis, jure magis usurpato quam debito eamdem occupasse debuit. Ab eo tempore, quo Felix Constantium, Ursacium, Valentem, aliosque Arianos excommunicando, vexillum fidei ipse erexit, quove Liberius ob manifestam haereticis communionem, a catholicorum communione plane extorris existimatus est, quasi impossibile sit eumdem cum haereticis et catholicis simul communicare posse: ille omnium catholicorum judicio, quanquam antea schismaticus fuisset, legitimus Ecclesiae catholicae pontifex haberi coepit. Vide quae diximus in notis ad Vitam Liberii, ad concilium Mediolanense et Sirmiense.[SEVER. BINIUS] . Sedit annum unum, menses tres, dies tres. Nimirum a lapsu Liberii ad obitum suum. Idem fere Sozom. lib. IV, cap. 14, dicens, eum post reditum Liberii tantum ad modicum temporis spatium sedem tenuisse. Huic sententiae etiam illud consentaneum est, quod non nisi unam ordinationem mense Decembri fecisse dicatur. Quod ait Marcellinus, Felicem post obitum Constantii mortem oppetiisse, et ad consulatum Valentiniani atque Valentis, annis videlicet octo post reditum Liberii superstitem fuisse, quodque Romanus clerus, Liberio in exsilium misso, juraverit se nullum creaturum pontificem, donec Liberius ipse restitueretur, quosdam vero ex illis perjuros effectos Felicem intrusisse, majore affectu erga Ursacium quam veritate scripsit et dixit. Vide Baron. anno 357, num. 61 et 67. [SEVER. BINIUS]. Hic Constantium secundo rebaptizatum ab Eusebio Nicomediensi . Constantium secundo rebaptizatum fuisse ab Eusebio Nicomediensi, falsissimum est: tum quod Athanasius lib. de Synod., et Socrates lib. II cap. ult., affirment, eum tempore mortis ab Euzoio Ariano baptismo initiatum fuisse: tum quod Hilarius lib. de Synod. post haec tempora in eum invehatur, quod non regeneratus, ut ait ecclesiis credendi formam praescribere auderet. Vide Baron., an. 357, num. 62. [SEVER. BINIUS]. Et pro hoc declaratu, etc., martyrio coronatur. De obitu Felicis, liber pontificalis hic, et in Vita Liberii mire admodum variat. Eum martyrio occubuisse testatur Romanum martyrologium. Quod ingressus illius vitiosus sit et iniquus, et de exitu ipsius scripta inter se pugnantia nutent; ideo tempore Gregorii XIII, anno Christi 1582, diu multumque inter viros doctos, ad corrigendum martyrologium deputatos, dubitatum fuit, deberetne hic sanctus Felix in emendatum martyrologium referri. Expunctum fuisset nomen illius, nisi arca marmorea in basilica sanctorum Cosmae et Damiani vigesima octava Julii, pridie nimirum ejus diei quo celebrari solebat memoria hujus Felicis, inventa fuisset cum hac inscriptione, antiquis characteribus marmori incisa: Hic jacet corpus sancti Felicis papae et martyris, qui Constantium haereticum damnavit. Quam inventionem cum omnes non immerito divinitus contigisse crederent, suam quam conceperant sententiam merito retractarunt, eamque in majorem martyris gloriam commutarunt. Vide Baron. anno 357, num. 63; Bellarm. lib. IV de Roman. pontif., cap. 9. SEVER BINIUS.
 
 
-[0010B] {#pl.13.0010b}
+[10B] {#pl.13.10b}
 Summam Dei providentiam, qua semper moderatus est ipsam Romanam Ecclesiam, hic, lector, mecum paulisper intuere. Labefactato non quidem participatione haeresis, sed Arianorum dumtaxat communione Liberio, Felicem antea eorumdem communicatione conjunctum ex adverso Deus excitat; statimque eumdem erigit adversus eos ipsos Arianos, quorum sane ope fuerat Romanam cathedram consecutus, et magno praesidio contra adversarios confirmat; sicque ad pugnam roborat, ut exagitans omnes Arianos, eorumque principem Constantium anathemate feriens, pro mercede corona martyrii insignitus fuerit. Felice defuncto, nullus in locum ejus subrogatus est: nam Liberius abrupta penitus, quae recipiendae sedis causa intercesserat, Arianorum communione, ab omnibus legitimus Romanae ecclesiae pontifex, ut fuerat ante, cognitus et acceptus est. Risu igitur potius quam redargutione dignum est recentiorum quorumdam historicorum, quos libenter sequuntur Magdeburgenses, commentum, dicentium Felici secundo fuisse suffectum Leonem quemdam Arianum, in S. Hilarium parum aequum, quem sero ad synodum accedentem, in poenam humi considere jusserit: atque ideo eadem a Deo vindice, qua Arius, poena mulctatum, una cum visceribus animam efflavisse. Sed cum, omnium antiquissimorum testimonio, Leo I tempore concilii Chalcedonensis sederit; cumque nulla mentione hujus rei facta, omnes omnino Liberio et Felice defunctis, Damasum substituerint; non historiam, sed fabellam esse scias, a recentioribus forte excogitatam, quod falso opinati fuerunt, Liberium, Felice secundo expulso, instar Leonis in catholicos saeviisse. Vide Baron. anno 357, num. 69; Bellarm. lib. IV de Rom. pont., cap. 9. [SEVER. BINIUS]. Capite truncatus. Ad latus formae Trajani. Decimo septimo.

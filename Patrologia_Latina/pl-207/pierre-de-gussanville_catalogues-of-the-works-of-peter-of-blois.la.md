@@ -1,17 +1,17 @@
 ---
-id: pl.207.5447
-sigla: pl.207.catalogues-of-the-works-of-peter-of-blois
+id: pl.207.5447.la
+work: pl.207.5447
 title: "Catalogues of the works of Peter of Blois"
-work: "Catalogues of the works of Peter of Blois"
 creator: "Pierre de Gussanville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5447.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Catalogues of the works of Peter of Blois
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Pierre de Gussanville  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Catalogi operum Petri Blesensis
 CATALOGI OPERUM PETRI BLESENSIS.
@@ -123,5 +122,5 @@ Ut autem codicum, quibus usi sumus, characteres facilius possit Lector dignoscer
 Te quoque monitum etiam velim, optime Lector, notas nostras multis insignibus chartis fuisse locupletas 2 , quarum maximam partem vel ex penu suo depromptam, vel ex amicis suis indefesso studio ac labore conquisitam benigne nobis subministravit clarissimus vir D. de Vion d' Herouval, de litteratis omnibus optime meritus, et quem pro sua humanitate ac effusa in eruditos omnes liberalitate, quandiu florebunt, litterae loquentur. Nonnullas etiam alii viri illustrissimi et humanissimi liberaliter nobis praebuerunt, quorum nomina ad frontem chartarum honoris gratia praefigemus.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 Est cap. 12 libri I Polycratici Joannis Saresberiensis, Patrologiae tom. CXCIX. Vide Appendicem.

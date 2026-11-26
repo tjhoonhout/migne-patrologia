@@ -1,17 +1,17 @@
 ---
-id: pl.077.1726
-sigla: pl.77.old-order-of-the-letters-compared-with-the-new
+id: pl.077.1726.la
+work: pl.077.1726
 title: "Old order of the letters compared with the new"
-work: "Old order of the letters compared with the new"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1726.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Old order of the letters compared with the new
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: Uncertain author  
 **Series**: PL 77  
 **Columns**: 77  
-
 [77] {#pl.77.77}
 Ordo vetus epistolarum cum novo comparatus
 EPISTOLARUM ORDO ANTEA VULGATUS AD NOVUM REDUCTUS.

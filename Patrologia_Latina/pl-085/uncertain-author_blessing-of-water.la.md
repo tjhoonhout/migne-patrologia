@@ -1,17 +1,17 @@
 ---
-id: pl.085.811
-sigla: pl.85.blessing-of-water
+id: pl.085.811.la
+work: pl.085.811
 title: "Blessing of water"
-work: "Blessing of water"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/811.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Blessing of water
@@ -19,51 +19,50 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: Uncertain author  
 **Series**: PL 85  
 **Columns**: 85  
-
 [85] {#pl.85.85}
 Benedictio aquae
 BENEDICTIO AQUE.
 [XCIII] V\. Adjutorium nostrum in nomine Domini. R\. Qui fecit celum et terram.
 
 
-[0103C] {#pl.85.0103c}
+[103C] {#pl.85.103c}
 V\, Sit nomen Domini benedictum. R\. Ex hoc nunc et usque in seculum.
 
 
-[0104C] {#pl.85.0104c}
+[104C] {#pl.85.104c}
 Hic faciat sacerdos signum crucis in ipso sale, et insufflet tribus vicibus: et postmodum dicat hunc sequentem exorcismum:
 
 
-[0105A] {#pl.85.0105a}
+[105A] {#pl.85.105a}
 Exorcismus salis.
 3 Exorcizo te, creatura salis. In nomine Pa + tris et Filii + et Spiri + tus Sancti, qui te per Elizeum in aqua mitti jussit, ut sanarentur 4 aque steriles. Quique divina oris sui voce ait. Vos estis sal terre. Et per Apostolum suum 5 vas electionis: 6 sermo vester sit sale conditus. Ideoque efficere sal exorcizizatum: 7 ut sis 8 in remissionem peccatorum et sanitatem mentium. In protectionem animi atque [XCIV] corporis: in confirmationem salutis ad expellendas et excludendas omnes demonum tentationes. 9 In nomine Dei Pa + tris omnipotentis + et Jesu Christi Filii ejus + 10 qui in Trinitate unus vivit et regnat in secula seculorum. Amen.
 Oratio. 11 Virtutis tue 12 invictam fortitudinem deprecamur Domine sancte, Pater 13 eterne, omnipotens Deus, qui inter omnia 14 necessaria: que per Jesum Christum Dominum 15 meum procreare jussisti. Non minimam gratiam conferre dignatus es sali: ut ex illo possint universa condiri 16 omnibus ad escam: filium tuum Dominum nostrum procreasti. 17 Te supplices exoramus: ut 18 hoc sal digneris 19 aspicere. Quatenus 20 majestatis tue virtute contra omnes spiritus immundos 21 valorem possit accipere; expellat 22 ab omni loco ubi tua fuerit invocatione adspersum: quicquid potest esse pestiferum; ut exhibeat plenum salutis effectum. 23 Deterreat omnes prestigias 24 inimici: et omnia 25 monstruosorum genera longius faciat 26 effugere. Gravedines omnes: fantasiasque 27 compescat, et per 28 signum Crucis Filii tui Domini nostri tutelam fidelissimam desiderantibus 29 prestet. R\. 30 Amen.
 
 
-[0106A] {#pl.85.0106a}
+[106A] {#pl.85.106a}
 Deinde defert aquam in urceo ad sacrandam: et insufflat ibidem tribus vicibus et dicit exorcismum.
 Exorcismus aque.
 Oratio. 31 Discede immunde Spiritus ab omnibus quibus fides nostra usura est 32 religionis officii sacramentis, nec pretendas culpam criminis: qui agnoscis potentiam Salvatoris. 33 Non ex meriti confidentia: sed 34 precepto. Licet ipsa potestas [XCV] ministerii dignitas sit ministri. Te igitur 35 communem Dominum aque 36 creature convenio: ut 37 conservante motus sensibilitatis intelligens subjici servicio: 38 quod placere Deo 39 utimur non recuses. Omnem a te communionem demonum: omne collegium iniquitatis expurges. Totam fantasmatis labem: capax dominice protectionis extermines: ut gratia sanctificationis indepta: tuo nostroque pariter creatori debito famulatu deserviens: omnem spirituum pravorum nequiciam: quocumque loco fueris 40 adsparsa dejicias: et sancte copiam benedictionis 41 inducas. R\. Amen. Per misericordiam tuam Deus noster: qui es benedictus et vivis et omnia regis in secula seculorum. R\. 42 Amen. Humiliate vos benedictioni. V\. Dominus sit semper vobiscum. R\. Et.
 
 
-[0107A] {#pl.85.0107a}
+[107A] {#pl.85.107a}
 Benedictio. 43 Domine sancte Pater omnipotens eterne Deus: institutor et conditor omnium elementorum: qui per Jesum Christum 44 Dominum nostrum elementum hoc aque in salutem humani generis esse voluisti: te supplices deprecamur: ut exauditis orationibus nostris: 45 illud tue pietatis respectu sanctifices: atque ita ab ea omnium spirituum immundorum recedat incursio: ut ubicumque fuerit in nomine tuo adspersa: gratia tue benedictionis adveniat: et mala 46 omnia te propiciante recedant. R\. Amen. Per misericordiam, etc. Dominus sit semper, etc.
 
 
-[0107B] {#pl.85.0107b}
+[107B] {#pl.85.107b}
 Hec aqua jam sanctificata in cruce salis ponitur et dicitur. Commixtio salis et aque. In nomine Pa+tris et Fi+lii et Spiritus + Sancti qui regnat Deus in secula seculorum. R\. 47 Amen.
 Post mixtionem salis et aque.
 Oratio. 48 Eterne omnipotens Deus: qui nobis a te conditam creaturam aque: 49 ubi distinxisti ut liquorem simplicem ad lavacrum: salsam soliditatem preberes ad condimentum: quatenus et sordida possint ablui: et fatua imbui: quo et noxa tolleretur originalis; et corrigeretur error ad viam salutis. Te officii nostri functione: immeriti deprecamur: ut hec salis et aque in tuo nomine facta permixtio clementie tue sanctificetur obtutu, quodque mysterialiter baptismo 50 ad commodum: [XCVI] culpe traducis inimicum sapientie actum erroris manifestas adversum: Sancti Spiritus tui sanctitate reddas sanctificatum. Nec ullo contagio reddatur immundum: quod tua fieri credimus majestate beatum: sed ita per te plenum prebeat sanctificationis effectum: ut ubicumque invocato nomine tuo fuerit manu emissum vel modo quolibet assumptum: expulsis et explosis omnibus insidiis contrarie partis: non solum cuncta demonum machinamenta ex eodem loco fugata deficiant: 51 sed etiam Sanctorum Angelorum custodia semper ibi mansura consistat. R\. Amen. Per misericordiam, etc. Dominus sit semper vobiscum. R\. Et. Benedictio Dei Patris omnipotentis et Filii, et Spiritus Sancti descendat et maneat super hanc creaturam salis et aque. R\. 52 Amen.
 
 
-[0108A] {#pl.85.0108a}
+[108A] {#pl.85.108a}
 Antiphona. 53 Sparsit nos Deus hyssopo: et mundabimur: lavabis nos et super nivem dealbabis nos. V\. Miserere mei Deus secundum magnam misericordiam tuam: et secundum multitudinem miserationum tuarum dele iniquitatem meam. Presb. Lavabis. V\. Gloria et honor Patri et Filio et Spiritui. Presb. Lavabis. V\. Ostende nobis Domine misericordiam tuam. R\. Et salutare tuum. V\. Beati qui habitant in domo tua Domine. R\. In secula seculorum laudabunt te. V\. Domine exaudi orationem meam. R\. Et clamor. Dominus sit semper vobiscum. R\. Et cum spiritu.
 
 
-[0108B] {#pl.85.0108b}
+[108B] {#pl.85.108b}
 Oremus.
 Oratio. Exaudi nos Domine sancte Pater eterne Deus et mittere dignare sanctum Angelum tuum de celis, qui nos custodiat: foveat: protegat: visitet; et defendat omnes habitantes vel convenientes in hoc habitaculo Dei. Per Christum Dominum, etc.
 
 
-[85] {#pl.85.85}
+[85] {#pl.85.85.2}
 This note is printed at the foot of column 103 but its callout letter, a, does not appear in the text. 2 Benedictio aque. Consuetudinem benedicendi et sanctificandi aquam apud fideles vetustissimam esse ii soli ignorant qui nesciunt Ecclesias, tam Orientis, quam Occidentis, aquam baptismatis ab initio consecrasse. Sed praeter aquam regenerationis (quam fideles in aedibus, in vineis, in agris spargere solebant) et aquam, quam in consecratione ecclesiarum benedicebant, cujus meminere Vigilius (Epist. ad Profuturum, n. 2) et Gregorius Magnus (Epist. 71, lib. IX) , mos consecrandi aquam ad malos daemones averruncandos, ad eorum vires cohibendas, ad praestigia dissipanda, ad morbos pellendos, et ad ea omnia amovenda quae fidelium incolumitati oberant, aut quieti, jam inde a saeculo IV, et fortasse antea, in Ecclesia obtinuit. Hanc aquam aut benedictam, aut sanctam, aut exorcizatam, aut aspersionis appellabant, et apud Gotho Hispanos et Gallos salis sparsum, et salis sparsio dicta est, eamque recentiores grammatici, vocabulo Latino potius quam ecclesiastico, lustralem aquam dixere. Cyprianus, in Vita sancti Caesarii Arelatensis (Mab., saec. I Bened., p. 667, n. 21) , refert sanctum hunc episcopum aspersione aquae benedictae ab aedibus Elpidii diaconi malum daemonem fugasse. Et sanctus Braulio Caesaraugustanus archiepiscopus, in Vita sancti Aemiliani Cuculati (Mab., ibid., p. 211, n. 24) , scribit Aemilianum, a viro quodam nobili rogatum uti malum daemonem, qui aedes suas infestas habebat, orationibus expelleret, salem exorcizasse, et aquae commiscuisse more ecclesiastico, eumque aspergendo, daemone in fugam acto, aedes ab omni immundi spiritus molestia immunes reddidisse. Orientales salem in aquam aspersionis non immittunt, at contra Occidentales Ecclesiae, prisco ritu, aquae benedictae salem miscent. Hunc morem in Hispania obtinuisse locus Braulionis, in citata Vita sancti Aemiliani, probat: Salem exorcizat et aquae commiscet MORE ECCLESIASTICO. Unde etiam apparet ritum immittendi salem in aspersionis aquam, in Hispania, aevo Braulionis recentem non fuisse, eumdemque Romae obtinuisse, ex Sacramentario Gelasiano Em. (Thomasii lib. III, n. 75) conjicere licet, nam de sale benedicendo, et in aquam immittendo, expressa ibi fit mentio. Ex eodem pariter (Ibid.) habemus, non tantum salem, sed vinum quoque et oleum sanctificatum in aspersionis aquam nonnunquam immissa fuisse. Rubrica enim Gelasiana monet: Hic mittis vinum in ipsam aquam; et deinde: Post haec mittis de oleo sanctificato in aquam; et sic aspergis eam cum hyssopo per domus. Hispani et Galli benedictionem aquae aspersionis, ab exorcismo salis inchoabant, uti ex hoc loco Missalis nostri, ex Braulione, in Vita sancti Aemiliani, et ex Bobiensi Sacramentario (P. 386) apparet. In quo titulus exorcismum ad salis sparsum faciendum, cui primum subjicitur exorcismus, et benedictio salis, tum exorcismus, et benedictio aquae, ac demum benedictio salis et aquae, postea quam fuerunt commista. Quem ordinem Missale Ximenii retinuit. At ritu Romano primum aqua, atque deinde sal benedicitur. Demum Mozarabes, in concilio Compostellano, anno 1031 (cap. 3) , decreverunt ut presbyteri omnibus diebus Dominicis SALIS SPARSIONEM facerent. Exorcizo. Forma eadem exorcizandi salem exstat in Sacramentario Bobiensi, qua Galli utebantur. Aque steriles. Bobiense, ut sanaretur sterilis. Vas electionis. Bobiensi deficit. Sermo vester. Bobiensi, noster. Ut sis. Forte legendum cum Bobiensi: Ut ubicunque fueris aspersus, sis, etc. In remissionem peccatorum In Bobiensi ista deficiunt, et reliqua paulo aliter quam in nostro Missali leguntur. In nomine. Haec formula concludendi exorcismum plane Gotho-Hispana est. Sacramentarium Bobiense aliter, sic: Per Dominum nostrum Jesum Christum, qui venturus est judicare saeculum per ignem. Qui in. Num forte legendum qui, de Trinitate unus, cum Spiritu sancto vivit, etc.? Concilium Toletanum IV, in professione fidei, habet: Idem Dominus Jesus Christus, unus de sancta Trinitate, etc. Virtutis. Eadem oratio exstat in Sacramentario Bobiensi, exstat quoque in Pontificali Helinardi archiepiscopi Lugdunensis, in benedictione aquae, praemissa Ordini dedicationis Ecclesiae, apud Menardum (De antiq. Eccl. Rit., tom. II, lib. II, cap. 13, ord. 9, col. 756) . Invictam. Ita Pontif. Helinardi, at Bobiense Sacramentarium, invictissimam. Aeterne omnipotens Deus. Ita Helinardi Pontific. Bobiense vero: Domine sancte, Pater omnipotens, aeterne Deus. Necessaria. Ita Pont. Helinardi, at Bobien. Sacram. breviter sic: Qui inter cuncta quae procreari jussisti. Meum. Helin., Dominum nostrum. Omnibus. Lege, ut in Pont. Helinardi: Quae omnibus ad escam, per eumdem Filium tuum Dominum nostrum procreasti. Sacr. Bobien.: Quae hominibus ad escam per Filium tuum Dominum nostrum, dignatus es largiri. Te supplices. Pont. Helin.: Ideoque te supplices, etc. Sacr. Bobien., per quem, Domine, supplices exoramus, etc. Hoc sal. Ita Helin. et Bobien. Aspicere. Ita Helin., at Bobien., sanctificare. Majestatis. Pont., Helin.: Ex majestatis tuae virtute. Sacr. Bobien.: Ut ex vultu majestatis tuae virtutem, contra omnes immundos spiritus possit accipere. Valorem. Ita Helin., at Bobien., virtutem. Ab omni loco. Ita Pont. Helin; at Bobien., a tabernaculis famulorum tuorum. Deterreat. Ita Helin.; at Bobien., detergas. Prestigias. Ita Bobien.; at Helin., omnia praestigia. Monstruosorum. Ita Helinard., Bobien., monstrorum. Effugere. Ita Bob., Helin., effugari. Compescat. In Bobiensi additur: Et tranquillitatis in omnibus conferat gratiam, quod in nostro Missali, et in Pontif. Helinardi desideratur. Et per. Ita Helin. At Bobien., per, omisso et. Prestet. Ita Helin., Bob., praestes. Amen. Helin. Qui tecum, etc. Bobien. nihil addit. Discede. Formam hanc exorcizandi aquam e Pontificali Helinardi Martenius, superius citatus (Col. 754) exhibuit. At in Sacramentario Bobiensi, loco hujus, habetur consueta forma Gregoriana: Exorcizo te, creatura aquae, etc. Religionis. Pont. Helin., Religiosi. Non ex. Helin. recte habet non est. Precepto. Lege, ut in Pontificali Helinard., sed praecepti. Communem. Lege, ut in Pont. Helinard., per communem Dominum, etc. Creature. Lege creatura, ut in Helin. Conservante. Pont. Helinardi, ut, conservato motu sensibilitatis, intelligens subjici servitio, quo placere Deo nitimur, non recuses. Quod. Helin., quo. Utimur. Helin., nitimur. Adsparsa. Helin., aspersa. Inducas. Helin., infundas. R\. Amen. Helinardi Pontificale habet: per Dominum nostrum Jesum Christum, qui venturus est judicare vivos, et mortuos, et saeculum per ignem. Domine. Hanc orationem, quae in Pontificali Helinardi exstat, Martenius (Col. 875) edidit, apud quem Benedictio aquae inscribitur. At in Sacramentario Bobiensi, oratio, quae Benedictio aquae inscribitur, est consueta Gregoriana: Deus, qui salutem humani generis, etc. Haec vero nostra, sed interpolata, et nonnihil mutata, post commistionem salis et aquae in Bobiensi exhibetur. Non omittendum, solemne illud Humiliate vos, et salutationem consuetam populi Dominus sit semper vobiscum, quae in Missali Ximenii leguntur, nec in Pontificali Helinardi, nec in Sacramentario Bobiensi, inveniri. Dominum nostrum. Helin., filium tuum. Illud. Helin., eam. Omnia. Helin., nostra. R\. Amen. In Helin., per Dominum, etc., subjiciuntur; deinde in Missali nostro solemne illud Gotho-Hispanum per misericordiam tuam, etc., et salutatio populi Dominus sit semper, etc., quae in Pontificali Helinardi et etiam Bobiensi Sacramentario desiderantur. Eterne. Haec oratio in Pontificali Helinardi exstat, et apud Martenium (Col. 756) edita est In Sacramentario Bobiensi, pro hac oratione, ponitur ea qua in Missali Ximenii, post exorcismum, sal benedicitur, sed nonnihil immutata, uti superius monui. Ubi distinxisti. Lege ita distinxisti; in Pont. Helinardi in fide distinxisti. Ad commodum. Forte accommodum. Pont. Helin., commodum. Sed etiam. Pont. Helin., et. R\. Amen. Pont. Helin., per Dominum, etc., in nostro subsequuntur per misericordiam, etc., et salutatio populi, et benedictio salis et aquae, quae omnia Pontificali Helinardi desunt. Sparsit. Forte, asperges.

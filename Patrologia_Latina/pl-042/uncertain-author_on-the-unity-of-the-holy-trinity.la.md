@@ -1,17 +1,17 @@
 ---
-id: pl.042.1041
-sigla: pl.42.on-the-unity-of-the-holy-trinity
+id: pl.042.1041.la
+work: pl.042.1041
 title: "On the Unity of the Holy Trinity"
-work: "On the Unity of the Holy Trinity"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1041.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # On the Unity of the Holy Trinity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Uncertain author  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 De unitate sanctae Trinitatis
 DE UNITATE SANCTAE TRINITATIS DIALOGUS.

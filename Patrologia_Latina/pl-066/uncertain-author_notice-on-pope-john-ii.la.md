@@ -1,17 +1,17 @@
 ---
-id: pl.066.1543
-sigla: pl.66.notice-on-pope-john-ii
+id: pl.066.1543.la
+work: pl.066.1543
 title: "Notice on Pope John II"
-work: "Notice on Pope John II"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 66"
+authority-type: father
+edition: "PL 66"
 columns: "66"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1543.xml)"
 status: current
-anchors: "sigla.reference — {#pl.66.colN}"
+anchors: "migne-column — {#pl.66.colN}"
 ---
 
 # Notice on Pope John II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.66.colN}"
 **Author**: Uncertain author  
 **Series**: PL 66  
 **Columns**: 66  
-
 [66] {#pl.66.66}
 Notitia
 Notitia ex libro Pontificali.

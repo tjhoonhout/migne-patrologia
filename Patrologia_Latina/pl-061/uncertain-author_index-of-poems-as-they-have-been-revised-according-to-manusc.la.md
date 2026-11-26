@@ -1,17 +1,17 @@
 ---
-id: pl.061.1328
-sigla: pl.61.index-of-poems-as-they-have-been-revised-according-to-manusc
+id: pl.061.1328.la
+work: pl.061.1328
 title: "Index of poems as they have been revised according to manuscripts and published codices"
-work: "Index of poems as they have been revised according to manuscripts and published codices"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1328.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Index of poems as they have been revised according to manuscripts and published codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61–1104  
-
 [61] {#pl.61.61}
 Index poematum prout recognita sunt ad MSS. et editos codices
 INDEX POEMATUM PROUT RECOGNITA SUNT AD MSS. ET EDITOS CODICES.

@@ -1,17 +1,17 @@
 ---
-id: pl.018.2297
-sigla: pl.18.commentary-on-the-twelve-epistles-of-st-paul
+id: pl.018.2297.la
+work: pl.018.2297
 title: "Commentary on the Twelve Epistles of St. Paul"
-work: "Commentary on the Twelve Epistles of St. Paul"
 creator: "Uncertain author (Hilary the Deacon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2297.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Commentary on the Twelve Epistles of St. Paul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Uncertain author (Hilary the Deacon?)  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Commentarius in XII epistolas B. Pauli
 COMMENTARIUS IN XII EPISTOLAS B. PAUL HILARIO DIACONO ASCRIPTUS.

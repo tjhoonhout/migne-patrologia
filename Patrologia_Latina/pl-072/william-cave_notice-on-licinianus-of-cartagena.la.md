@@ -1,17 +1,17 @@
 ---
-id: pl.072.3528
-sigla: pl.72.notice-on-licinianus-of-cartagena
+id: pl.072.3528.la
+work: pl.072.3528
 title: "Notice on Licinianus of Cartagena"
-work: "Notice on Licinianus of Cartagena"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3528.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Notice on Licinianus of Cartagena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: William Cave  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Notitia
 NOTITIA EX CAVE.

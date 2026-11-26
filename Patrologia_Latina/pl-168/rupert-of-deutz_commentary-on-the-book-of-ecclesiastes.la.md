@@ -1,17 +1,17 @@
 ---
-id: pl.168.8087
-sigla: pl.168.commentary-on-the-book-of-ecclesiastes
+id: pl.168.8087.la
+work: pl.168.8087
 title: "Commentary on the book of Ecclesiastes"
-work: "Commentary on the book of Ecclesiastes"
 creator: "Rupert of Deutz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 168"
+authority-type: father
+edition: "PL 168"
 columns: "168"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8087.xml)"
 status: current
-anchors: "sigla.reference — {#pl.168.colN}"
+anchors: "migne-column — {#pl.168.colN}"
 ---
 
 # Commentary on the book of Ecclesiastes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.168.colN}"
 **Author**: Rupert of Deutz  
 **Series**: PL 168  
 **Columns**: 168  
-
 [168] {#pl.168.168}
 Commentarius in librum Ecclesiastes
 R. D. D. RUPERTI ABBATIS TUITIENSIS IN LIBRUM ECCLESIASTES COMMENTARIUS.
@@ -710,5 +709,5 @@ VERS. 13.-- Finem loquendi pariter omnes audiamus. Deum time, et mandata ejus ob
 Mollis est animus diligentis, et ad omnem sensum doloris argutus, frater dilectissime Gregori, quem si negligentius tractes, cito mulcet ut rosa, si durius teneas, liquet ut lilia. Me legisse memini, vultu saepe laedi pietatem. Propterea et si amore convenior, ne sim circa te rarus officii, nunc tamen libentius quam saepe alias scribendi munus insisto. Primo quod ambitio Domini nostri Guillelmi quodam viatico carere non debuit, deinde quod libellum meum, quem super Ecclesiasten te jubente peregi, putavi plusculum commendationis habiturum, si tibi per eum quem sancte et non ficte diligis mitteretur. Fit enim plerumque ut levia rerum portitor festivus exornet. Viget in eo vena fraterna. Sed vereor protelare testimonium meum, ne magis laudi ejus obsecutus judicet quam pudori. Nam quorum honesta mens est, eorum imbecilla frons est. Adulatorumque assentationes et noxia blandimenta fallaciae, velut quasdam pestes animae fugere debemus. Nihil est quod tam facile corrumpat mentes hominum, nihil quod tam dulci et molli vulnere animum feriat. Unde et Sapiens ait: Verba adulatorum mollia, feriunt autem interiora mentis (Prov. XVIII) . Isto maxime tempore regnat hoc vitium: quodque est gravius, humilitatis ac benevolentiae loco ducitur. Et ita fit, ut qui adulari nescit, aut invidus aut superbus putetur. Congratulor ergo tibi, charissime, et nascentem amicitiam ut Dominus foenerari dignetur precor. Ego cinis, et vilissima pars luti, et jam favilla futurus, satis habeo si splendorem morum tuorum imbecillitas oculorum meorum sustineat. Tu mundus es, et tanquam nix dealbatus, ego cunctis peccatorum sordibus inquinatus, diebus ac noctibus opperior cum tremore reddere novissimum quadrantem.
 
 
-[168] {#pl.168.168}
+[168] {#pl.168.168.2}
 Horat. Art. poet., 343. Posteriores duo versus forsan Ruperti ipsius. [EDIT. Patrol. ] Versus medius Horatii totus (Sat. lib. II, sat, 6, vers. 52; reliqui duo partim Horatii (ibid., vers. 93 97) , partim auctoris nostri.

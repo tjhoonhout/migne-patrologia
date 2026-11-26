@@ -1,17 +1,17 @@
 ---
-id: pl.151.8635
-sigla: pl.151.historical-notice-on-angilbert-ii
+id: pl.151.8635.la
+work: pl.151.8635
 title: "Historical notice on Angilbert II"
-work: "Historical notice on Angilbert II"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8635.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Historical notice on Angilbert II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Notitia historica
 NOTITIA HISTORICA IN ANGILBERTUM(UGHELLI, Italia sacra, IV, 79.)

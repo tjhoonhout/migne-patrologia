@@ -1,17 +1,17 @@
 ---
-id: pl.153.3903
-sigla: pl.153.admonition-on-the-works-of-saint-bruno
+id: pl.153.3903.la
+work: pl.153.3903
 title: "Admonition on the Works of Saint Bruno"
-work: "Admonition on the Works of Saint Bruno"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3903.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Admonition on the Works of Saint Bruno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: The Editors  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Admonitio
 ADMONITIO.

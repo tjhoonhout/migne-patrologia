@@ -1,17 +1,17 @@
 ---
-id: pl.124.1323
-sigla: pl.124.index-of-all-saints-names
+id: pl.124.1323.la
+work: pl.124.1323
 title: "Index of All Saints' Names"
-work: "Index of All Saints' Names"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1323.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Index of All Saints' Names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Uncertain author  
 **Series**: PL 124  
 **Columns**: 124  
-
 [124] {#pl.124.124}
 Index nominum sanctorum omnium
 INDEX NOMINUM SANCTORUM OMNIUM QUI IN IPSO USUARDI TEXTU CONTINENTUR.
@@ -89,5 +88,5 @@ Y
 Z Vigilia sancti Andreae, 29 novembris. Vigilia natalis Domini, 24 decembris. Vigilius episc. m., 31 januar. Vigor episc. Bajocensis, 1 novembris. Vincentius m., 22 januarii. Vincentius levita m., 22 januarii. Vincentius m., 19 aprilis. Vincentius, 20 aprilis. Vincentius m., 24 maii. Vincentius levita m., 9 junii. Vincentius m., subdiac., 6 augusti. Vincentius m., 25 augusti. Vincentius m., 27 octobris. Virgines 7 firmienses, 9 aprilis. Vitalicus puer, 4 septembris. Vitalis m., 9 januarii. Vitalis m., 14 februarii. Vitalis m., 21 aprilis. Vitalis m., 28 aprilis. Vitalis m., 2 julii. Vitalis filius s. Felicitat. m., 10 jul. Vitalis m. Thebaeus, 22 septembris. Vitalis m., 3 novembris. Vitalis m., 27 novembris. Vitus m., 15 junii Vulfrannus conf., 20 martii. Vulmarus conf., 17 junii. Walericus presb. conf., 12 decembris. Wandregisilus conf., 21 julii. Willebrordus episc., 7 novembris. Xystus papa m., 6 augusti. Ypolitus m., 13 augusti. Ypolitus m., 23 augusti. Zacharias presb., 2 junii. Zacharias, 10 junii. Zacharias prop., 6 septembris. Zacharias pater praecursoris, 5 nov. Zachaeus ep. Ierosolymitanus, 23 aug. Zenobius presb. m., 20 februarii. Zenobius presb. m., 29 octobris. Zenon m., 13 februarii. Zenon cum sociis decem millibus ducentis et tribus, 9 julii. Zenon m., 15 julii. Zenon m., 20 decembris. Zoa m., 5 julii. Zoellus m., 24 maii. Zoilus episc. m., 27 junii. Zosima m., 15 julii. Zosimus m., 14 decembris. Zosimus m., 18 decembris. Zoticus m., 10 februarii.
 
 
-[124] {#pl.124.124}
+[124] {#pl.124.124.2}
 This index refers to the Martyrologium of Usuardus in PL 123 and 124.

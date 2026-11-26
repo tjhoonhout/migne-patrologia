@@ -1,17 +1,17 @@
 ---
-id: pl.215.4187
-sigla: pl.215.index-of-things
+id: pl.215.4187.la
+work: pl.215.4187
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 215"
+authority-type: father
+edition: "PL 215"
 columns: "215–1668"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4187.xml)"
 status: current
-anchors: "sigla.reference — {#pl.215.colN}"
+anchors: "migne-column — {#pl.215.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.215.colN}"
 **Author**: The Editors  
 **Series**: PL 215  
 **Columns**: 215–1668  
-
 [215] {#pl.215.215}
 Index rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

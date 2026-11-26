@@ -1,17 +1,17 @@
 ---
-id: pl.052.1369
-sigla: pl.52.index-of-subjects-and-words-in-the-sermons-of-chrysologus
+id: pl.052.1369.la
+work: pl.052.1369
 title: "Index of subjects and words in the sermons of Chrysologus"
-work: "Index of subjects and words in the sermons of Chrysologus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1369.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Index of subjects and words in the sermons of Chrysologus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Uncertain author  
 **Series**: PL 52  
 **Columns**: 52  
-
 [52] {#pl.52.52}
 Index rerum et verborum in sermones Chrysologi
 INDEX RERUM ET VERBORUM NOTABILIUM IN SERMONES D. PETRI CHRYSOLOGI LOCUPLETISSIMUS. Numerus sermonem indicat; ubi vero omissus est, proxime antecedentem subintellige.
@@ -103,5 +102,5 @@ V Ver. Flatus veris tota facit germina florere camporum, divina, 23. Quae mortuo
 Z mortui erant inferno, 65. Vivere peccato qui dicantur, 113. Vivere semper delectat, 118. Vixit sine causa, qui credidit se natum solum, ut periret. 118. Vivit Deo semper, qui nescit sibi vivere in mundo, 124. Semper vivit poenae, qui semel moritur vitae. Vivit aeterne omnis, qui renascitur de generatione vitali, 131. Vivit homo unus in multis, et ex multis quomodo, 132. Aliud est vivere otio et securitati suae; aliud pro omnibus ferre labores, 166. Inter feminas vivere, non securum est, 174. Homo vivit semper coelesti verbo, pane non semper, 11. Vocatio. Vocari pertinet ad gratiam, esse ad naturam, 2. Vocatio Christiana bonos malosque congregat; sed electio divina discernit, 47. Vocat Deus populum per ora sacerdotum, 62. Divina vocatio est ad omnes absque discretione personarum. 99. Christiana virum non separat a muliere. Ad Deum non imus, nisi vocati, 102. Deus vocat Judaeos et gentes, 105. Dei vocatio est, quod suo obediamus Evangelio, 114. Vocatio nostra facta a Christo per Evangelium, 125. Ad reddendas rationes vocatio dicitur amara. Quid agendum, cum ad id vocamur. Vocatio duorum populorum figurata in duobus nuntiis Christi, 170. Vocantis dono curantur peccatores, 176. Voluntas prima in nobis bona, malave reportat a Deo, 5. Voluntas, non necessitas facit peccatum, 92. Quae non est libera et absoluta succumbit necessitati, 100. Voluntate, non nece placatur Deus, 108. In adversis necessitas non potest voluntati comparari, 110. Peccandi voluntas non tollitur timore hominum, 127. Voluntas ardens vocatur charitas, 135. Qui de voluntate meritum non quaesivit, acquirat vel de necessitate virtutem, 167. Nostra ut constringatur a Deo, orandum, 67. Quomodo in familia fit una. Est fida pax, 68. Voluntas nostrorum inimicorum fit saepe in terra, 70. Dei in coelo. Cum Dei fit voluntas, quid sit, 72. Vid. Oratio Dominica, Velle, Arbitrium. Voluptas nescit expleri, 2. Voluptas et desperatio sociae sunt, 5. Exigua voluptas divitiarum ignem succendit, 47. Ex ea nascitur crudelitas, 127. Cum voluptatibus suis viveret homo, Deus non negavit victus necessaria, 170. Vid. Divitiae, Luxuria. Vox bajula fidei, 62. Oranda concionatori a populo ut possint audire sermonem, 86. Eam Zacharias amittit, cum vocem percipit, 88. Nascitur ex silentio, mystice, 92. Vox unius tantum interdum nil valet, 121. Quomodo vox praecedit, non praecellit Verbum, 137. Verbum judicat, vox praetonat. Quomodo vox Domini super aquas, 160. Occidi non potest; sed magis clamat angustiis corporis absoluta, 174. Vox ad tempus amittitur, 90. Vulgaria non ignorantur ab eo qui docet profunda, 15. Cur vulgares Christi parabolae, 99. Vulgus indocilis intrans naufragia scientiarum mergitur, et Christus illum deserit, 19. Aura vulgi deseritur a justis, qui virtutibus student, 21. Vulnus. Dominus de vulnere curat infirmantem, 90. Vulnus hominis internum aperitur a lege, sanatur a Christo, 112. Hominis ampliatum a lege. Ubi dilatatum est, supereffusa est sanitas. Medicina adhibita pro magnitudine vulneris, 113. In eo non permanendum. Tot ora pauperis quot vulnera, 121. Vulnus totius corporis Lazari erat lorica, 124. Vulpis describitur, 19. Est similis Herodi. Zachaeus. Ex humanitate illius ac fide provehimur ad gaudium, 54. Princeps publicanorum, et alia de eo. Zacharias. Dum exorat obmutuit, licet fuerit genitor clamoris, 86. Nutu imperat, ne quis ejus silentii causas inquirat. Propheta populis, tacet sibi. Recepit verbum a filio. Tacens consolatur Chrysologum. Sanctus inter impios. Ejus meritum, et vita superavit iniquitatem temporis. Exorat ut populus intromittatur in templum. Turbatur et tacet. Silentium ejus vis jubentis. Erat templum Dei, 87. Offerebat incensum supplicationis. Videt angelum a dextris. Turbatur, 88. Tempore placationis offendit, et quomodo. Antistes pro communi salute orat, 88. Laudatur, 89. Ab Herode non fuit laesus in sacerdotio. Erat in sancto conjugio. Incedebat in omnibus mandatis et justificationibus, 89. In eo amputata causatio lamentandi. Castigatus perfidia, et cur, 90. Orat Deum pro humana salute. Cur Deus permittat filium ex sterili senectute, 90. Ex quibus dubitaverit. Expositio verborum: Unde hoc sciam, etc. Peccavit venialiter non credendo. Ex se et in se habuit credendi regulam. Egrediens de templo gestabat in ore sterilitatis indicium, et in pectore conceptionis figuram. In eo coelestis thesaurus latet, 91. Explicantur verba: Erant ambo justi. Tacet poena, 92. Ex silentio ejus vox nascitur. Cur dum interrogat incurrit, et Maria virgo non, 14. Vid. Elisabeth. Zelus. Consuetus disjungere junxit Pharisaeos ac discipulos Joannis, 31. Vid. Invidia. Zizania. De zizaniis per tot, 96. 97.
 
 
-[52] {#pl.52.52}
+[52] {#pl.52.52.2}
 In this index, Arabic numbers refer to sermon numbers.

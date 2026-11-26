@@ -1,17 +1,17 @@
 ---
-id: pl.070.1028
-sigla: pl.70.on-schemes-and-tropes
+id: pl.070.1028.la
+work: pl.070.1028
 title: "On Schemes and Tropes"
-work: "On Schemes and Tropes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1028.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # On Schemes and Tropes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Uncertain author  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 De schematibus et tropis
 DE SCHEMATIBUS ET TROPIS NECNON ET QUIBUSDAM LOCIS RHETORICIS S. SCRIPTURAE QUAE PASSIM IN COMMENTARIO CASSIODORI IN PSALMOS REPERIUNTUR.
@@ -248,7 +247,7 @@ L
 ### M
 
 
-[1277B] {#pl.70.1277b}
+[1277B] {#pl.70.1277b.2}
 M
 Μεταβολή, metabole, id est iteratio unius rei sub varietate verborum: Verba mea auribus percipe, Domine: intellige clamorem meum. Intende voci orationis meae, Rex meus et Deus meus. Pag. 24 et 229.
 Μεταφορά, metaphora, id est translatio, cum mutatur nomen aut verbum ex eo loco ubi proprium est, in eum in quo aut proprium deest, aut translatum proprio melius est: Verumtamen in diluvio aquarum multarum, ad eum non approximabunt. Pag. 104 et 493.
@@ -337,5 +336,5 @@ Z
 Ζεῦγμα, zeugma, id est conjunctio, quando multa pendentia aut uno verbo, aut una sententia concluduntur: Qui facit haec, non movebitur in aeternum. Pag. 52.
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Sic. Forte legendum ἀνάπευσις, a verbo ἀναπυνθάνομαι. [EDIT].

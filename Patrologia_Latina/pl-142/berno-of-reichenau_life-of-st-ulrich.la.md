@@ -1,17 +1,17 @@
 ---
-id: pl.142.3216
-sigla: pl.142.life-of-st-ulrich
+id: pl.142.3216.la
+work: pl.142.3216
 title: "Life of St. Ulrich"
-work: "Life of St. Ulrich"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3216.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Life of St. Ulrich
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Vita S. Udalrici
 VITA SANCTI UDALRICI EPISCOPI AUGUSTENSIS Auctore Bernone abbate Augiensi.
@@ -153,5 +152,5 @@ Haec tui examen judicii exspectant, ut te benigno judice valeant rata consistere
 Quodam autem tempore, cum idem sanctus pontifex cum felicis recordationis antistite Constantiensi beato Conrado, die Jovis apud Sanctam Afram coenaturus consederat, ambo de coelestibus rebus continuum habentes sermonem, corruptibilis immemores cibi, spiritu refecti, usque in sequentem sextam feriam divina habuere eloquia, non appositas attendentes carnes. Unde contigit Bajoariae ducum bajulum quemdam sanctum accedere virum. Cui absoluto pro quo venerat negotio, abeunti carnis frustum dedit, non advertens sextae observantiam feriae. Qui nuncius dominum rediens proprium, volens malitia stimulatus sanctos diffamare episcopos, quasi sexta ab carnium esu feria non abstinuissent, in testimonium illico carnis partem a sancto viro acceptam protulit, et ecce, dictu mirabile, species carnis in piscis speciem est conversa, temerarii arguens bajuli detractionem, et sanctorum ostendens innocentiam. Qua de causa gloriosi effigiei pontificis piscis in perpetuum hujus miraculi memoriam conpingi solet.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 In ms. codice Coloniensi hic sequuntur capitula 42. Exemplum prae manibus habemus accuratum beneficio religiosi viri Wuillelmi Vulfrati quondam prioris ad S. Pantaleonem.

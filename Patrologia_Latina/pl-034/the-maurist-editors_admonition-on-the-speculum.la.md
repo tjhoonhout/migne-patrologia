@@ -1,17 +1,17 @@
 ---
-id: pl.034.6847
-sigla: pl.34.admonition-on-the-speculum
+id: pl.034.6847.la
+work: pl.034.6847
 title: "Admonition on the Speculum"
-work: "Admonition on the Speculum"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 34"
+authority-type: father
+edition: "PL 34"
 columns: "34"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6847.xml)"
 status: current
-anchors: "sigla.reference — {#pl.34.colN}"
+anchors: "migne-column — {#pl.34.colN}"
 ---
 
 # Admonition on the Speculum
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.34.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 34  
 **Columns**: 34  
-
 [34] {#pl.34.34}
 Admonitio
 ADMONITIO IN LIBRUM CUI TITULUS SPECULUM.

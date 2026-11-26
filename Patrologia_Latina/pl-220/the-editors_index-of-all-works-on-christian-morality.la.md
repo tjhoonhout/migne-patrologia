@@ -1,17 +1,17 @@
 ---
-id: pl.220.4140
-sigla: pl.220.index-of-all-works-on-christian-morality
+id: pl.220.4140.la
+work: pl.220.4140
 title: "Index of All Works on Christian Morality"
-work: "Index of All Works on Christian Morality"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4140.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index of All Works on Christian Morality
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index omnium operum de Christiana morali
 CXXXVIII. INDEX ALPHABETICUS OMNIUM DE CHRISTIANA MORALI OPERUM VEL OPUSCULORUM DE QUIBUS IN DUOBUS MORALIBUS PATRUM LATINORUM BIBLIOTHECIS PRAECEDENTIBUS AGITUR.

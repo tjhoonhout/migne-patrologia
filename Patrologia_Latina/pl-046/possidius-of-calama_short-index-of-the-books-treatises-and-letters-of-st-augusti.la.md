@@ -1,17 +1,17 @@
 ---
-id: pl.046.7724
-sigla: pl.46.short-index-of-the-books-treatises-and-letters-of-st-augusti
+id: pl.046.7724.la
+work: pl.046.7724
 title: "Short index of the books, treatises, and letters of St. Augustine"
-work: "Short index of the books, treatises, and letters of St. Augustine"
 creator: "Possidius of Calama"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 46"
+authority-type: father
+edition: "PL 46"
 columns: "46"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7724.xml)"
 status: current
-anchors: "sigla.reference — {#pl.46.colN}"
+anchors: "migne-column — {#pl.46.colN}"
 ---
 
 # Short index of the books, treatises, and letters of St. Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.46.colN}"
 **Author**: Possidius of Calama  
 **Series**: PL 46  
 **Columns**: 46  
-
 [46] {#pl.46.46}
 Indiculus librorum, tractatuum, et epistolarum S. Augustini
 INDICULUS LIBRORUM, TRACTATUUM ET EPISTOLARUM SANCTI AUGUSTINI HIPPONENSIS EPISCOPI, EDITUS CURA POSSIDII EPISCOPI CALAMENSIS.

@@ -1,17 +1,17 @@
 ---
-id: pl.173.1981
-sigla: pl.173.life
+id: pl.173.1981.la
+work: pl.173.1981
 title: "Life"
-work: "Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1981.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Uncertain author  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Vita
 SANCTI OTTONIS VITA( Episcopatus Bambergensis chronologice ac diplomatice illustratus opera et studio P. Aemilianii USSERMANN, bibliothecarii S. Blasii. --Typis San-Blasianis, 1802.)
@@ -434,5 +433,5 @@ Sed hic jam meta laborum, quos si quis alius sui temporis episcopus exantlavit, 
 LXVIII. Cum itaque jam ultra septuaginta aetatis annos numeraret, et Ecclesiam triginta sex annis non minore prudentia quam sanctitate administrasset, morbis et viribus corporis exhaustus, ubi « se acrius premente languore in proximo ad Dominum speraret migraturum, illud amicum sibi semper ac solitum opus eleemosynae tantae ardentius exercuit, quanto illi constabat, quod diu haec exercere non daretur. Inde » supplici et pura confessione praemissa, « unctione sacri olei delibutus, propitiabile viaticum, corpus Domini percepit, et circumstante illo suo semper familiari collegio virorum religiosorum tam monachorum quam clericorum, psalmis et orationibus agonem ejus devote Deo commendantium, plenam operibus bonis et eleemosynis, plenam honoris et gratiae animam exaltavit in coelum. » Diem obitus haud notat Sefridus, quem signat Ebbo: « Nocte, qua festivitas seu commemoratio S. Pauli apostoli agitur, hora diei prima pius Otto coelo reddidit animam. » Obiit ergo pridie Kal. Julii seu 30 Junii feria sexta a. 1139, qua die notatur in Necrologio S. Michaelis. Pergit Sefridus: « Per totum triduum dormitionis ejus dilecti corporis gleba per omnes ecclesias circumferebatur, jugi sacrificio indefessisque orationibus et multis eleemosynarum largitionibus beata ejus anima Deo commendata fuerat ab omnibus. Quarto die ubi ad locum tumuli ventum est, episcopus (Wirceburgensis Embrico) commendationem celebravit, atque inter missarum solemnia ad moerentem et lugentem conversus multitudinem brevem intulit sermonem . . . . . Sic ergo finita missa, in loco, ubi cernitur, in ecclesia B. Michaelis, comitibus, marchionibus, seu aliis quibuslibet nobilibus feretrum ejus certatim gestantibus, sarcophagum levantibus, seu alia, quae ibi erant necessaria, operariorum more suis manibus devotissime agentibus, ejus corpus tumulatum est, anno Dominicae Incarnationis 1139, tertio Nonas Julii feliciter. Amen. » Cum autem hoc modo sexto demum, non quarto post obitum die sepultus fuisset, Sollerius hic pro tertio Nonas Julii legendum censet tertio Julii. Festus Ottonis dies in Martyrologio Romano secunda Julii consignatur, Bambergae die 30 Sept. celebratur, qua sacrum ejus corpus a. 1189 in ejus canonizatione translatum est, uti infra in Ottone II dicemus.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 T. I Jul., Bolland., p. 349. L. c., p. 378. Episcop. Wirceb., p. 194. L. II, c. I, n. 53. Cod. proba. t, n. LXXVIII. Vid. Chron. Gottwic., p. 302. Vid. t. III Mart., Bolland. ad d. 31 mensis. Annal. Hildesh. h. a. A. 1101. Labb., Concil., t. X, p. 688. Cod. probat., n. LV. Ludwig. Script. Bamb., p. 814. Bono. L. c., p. 815. L. c., p. 813. Usperg. h. a. Annal. Saxo. ad ann. 1106. Welfoni scilicet. Cod. prob., n. LIX. F. mansos. Cod. probat., n. LX. Cod. probat, n. LXII. Ibid., n. LXII. Ibid, n. LXI. Leg. munus. Ladb. Concil. P. III, p. 419. Vid. Monum. Boic., t. 419 V, p. 107. Hennebergensis. Pag. 496 et 486. L. c., p. 461 et 493. Cod. prob., n. LXXI. Ludwig. Script., p. 429. Leg. Kal, Guden. eod. diplom. t, p. 8. Episcop. Wirceburg. prob., p. 29. Trithemius ad anuum 1114. Monum. Boic., t. XIII, p. 2, 3. Loc. cit., p. 141. Monum. Boic., t. XII, p. 323. seqq. Ludwig Script. Bamberg., p. 97. Cod. probat., n. LXV. Ludwig Script., p. 434. Mansos. Collect. monum., t. I, p. 202. Annal. Saxo. ad e. a. Annal. Hildes. ad. a. 1109. Existimo. A. 1110. Benedictionem. Vid. Calles Annal. eccles. Germ., t. VI, p. I, p. 128. Episcop. Wirceb. probat., p. 30. Cod. prob., n. LXVII. Seu 28 Martii. Neugart, Cod. dipl. Alem. t. II, p. 44, not. Crus. Annal. p. II, l. 9, c. 20. Vid. Schmidlin Wurtemberg. Beytrage tab. Geneal., p. 129. Annal. SAX. ad a. 1116. Cod. prob., n. LXIX. Purificatae scilicet seu 4 Febr. a. 1116. Eccard. Corp. hist. med. aevi t. II, p. 294. Ludwig loc. cit., p. 822. In Fridislariensi concilio a. 1119. Annal. eccles. Germ. t. VI, p. I, p. 169 Eccard, Hist. med. aevi t. II, p. 293. Chron. Gottwic., p. 534. Docum. rediv. monast. Wurtemb. vet. edit., p. 329. Cosmogr. l. V, c. 244. Pag. 537. Graffensaal, p. 836. Kuon, Script. eccl. t. V, p. II, p. 292. Vid. Lazius l. VIII, q. 543, 514 et 558. Lunig archiv. t. XVI, p. 260. Joannis rer. Mogunt. t. II, p. 746. Vid. Chron. Gottwic., p. 699 et 869. Cod. prob., n. LXX. Al. XIV. Hofmann Rer. Lusat. t. l, p. 122. Marchionis Lusatiae. Begaugiensis. Sulzbacensis. Annal. Saxo ad h. a. Ludewig Script Bamb., p. 822. Forte Pleinfeld Eichstettensi oppido. Vid. Sattler hist. topogr. Vurtemb., p. 244. Annal. Saxo h. a. et Harzheim Concil. Germ. t. III. Leg. V. Vid. l' Art de vérifier, t. III, p. 496 et 505. Cod. prob., n. LXXVIII. Monum. Boic. t. X, p. 449. T. II. Annal. Hager, p. VI, p. 173. Bohemiae ducis. Nimpsch in Silesia. Bresslau. Kalisch. Edit. Basnag., t. III, p. II, p. 69. Dregeri cod. diplom. Pom., p. 1. Loc. cit., p. 3. Concil. Germ., t. III, p. 302. Cod. prob., n. LXXXI. D. 29 Mart. a. 1125. L. IV. Ludwig script. Bamb., p. 1122. F., accersiantur. Cod. prob., n. LXXXII. Harzheim concil. Germ. t. III, p. 298. Episc. Wirceb., p. 61. Ludwig Script., p. 824. H. a. d. 31 Mart. Vid. Goldast constit. imperial., t. I, p. 260. Cod. prob., n. LXXXV. Havzheim concil. Germ. t. III, p. 305. Cod, prob., n. LXXXVIII. Hansiz Germ. Sacr. t. II, p. 229. Eccard. corp. hist., t. II, p. 370. Vid. Calles Annal. eccles. Germ, t. VI, p. I, p. 328 et Dobner Annal. Hagec., t. VI, p. 217 et seqq. Cod. prob., n. XCVIII. Cod. prob., n. LXXXIX. Metrop. Salisburg. t. II, p. 138. L. c., p. 141. Annal. Saxo. ad h. a. T. XV, p, 266; conf. p. 263. L. c., p. 271. Episc. Wirceb., p. 486. Hist. Amorb., p. 150. Cod. prob., n. LXXVII. Annal. Styr. t. l, p. 144, 606, 743 et 841. Chron. S. Pantal. ad h. a. Monum. Boic. t. XIII, p. 158. Cod. prob., n. XCV. Monum. Boic. t. V, p. 291 et 353. Cod. prob., n. XCIII ex Anselm. Meiller hist. Ensdorf., p. 267. Pag. 261. Cod. prob., n. XCVI.

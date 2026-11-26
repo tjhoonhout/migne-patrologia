@@ -1,17 +1,17 @@
 ---
-id: pl.010.8606
-sigla: pl.10.dissertations-on-the-epistle-or-booklet
+id: pl.010.8606.la
+work: pl.010.8606
 title: "Dissertations on the Epistle or Booklet"
-work: "Dissertations on the Epistle or Booklet"
 creator: "Giovanni Crisostomo Trombelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8606.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Dissertations on the Epistle or Booklet
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Giovanni Crisostomo Trombelli  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Dissertationes in epistolam seu libellum
 DISSERTATIONES IN EPISTOLAM SEU LIBELLUM SANCTI HILARII.
@@ -30,259 +29,259 @@ DISSERTATIO PRIMA. Ad haec epistolae Hilarii verba 1 : UT ETIAM QUOD PROPTER NOS
 2. Vetustissima haec quaestio est, quaeque Graecos inter philosophos quoque agitata fuit. Stoici scilicet omnia nostri causa fecisse Deum asserebant 2 , obsistentibus Epicureis, et Academicis, ac primis quidem, quia Dei erga nos providentiam irridebant, Academicis vero, quia id minus certum esse putabant, quam dicerent Stoici.
 
 
-[0825D] {#pl.10.0825d}
+[825D] {#pl.10.825d}
 Horum tamen opinio et aliis philosophis placuit, veluti Aristoteli 3 monenti, hominem esse finem, propter quem reliqua omnia in natura sunt facta: vetustis quoque Hebraeorum doctoribus et Patribus arrisit. Ex vetustis Hebraeorum doctoribus Philonem seligo; quippe in libro, quem de mundi opificio inscripsit, haec ait 4 : « Quaeret hic aliquis causam, cur ultimum operum sit homo in mundi creatione? Nam post omnia eum conditor ac Pater fecit, ut docent sacrae litterae. Qui legem rimantur profundius, eamque quam maxime fieri potest excutiunt summa diligentia, dicunt, quod postquam Deus hominem in suam cognationem admisit ratione donatum dono longe optimo, ne caetera quidem ei invidit: sed ut animali familiarissimo amicissimoque omnia quae mundo continentur, praeparavit, volens, ut recens creatus nulla re careret, quae ad vitam, atque adeo bene vivendum conferat. Quorum alterum praestat copia ubertasque rerum ad fruendum paratarum: alterum contemplatio coelestium, qua quidem perculsa mens amorem ac desiderium scientiae rerum hujusmodi concipit. »
 
 
-[0826D] {#pl.10.0826d}
+[826D] {#pl.10.826d}
 3. Eam, de qua agimus, Christianis omnibus inhaesisse opinionem, ex eo patet, quod Celsus eam ob rem Christianos irrideat, redarguatque 5 . Addit Celsus (inquit Origenes) nos dicere: Omnia nobis servire jussa sunt. Nec tamen id negat ipse Origenes Celsum refutans, sed tantum ait, fortasse id minime verum esse (et sane si rigorose loquimur, angeli nobis, et coeli minime inserviunt; saxa quoque, et metalla, et inanima quaevis nobis non inserviunt, tametsi iis utamur, et nostri causa sint condita). Addit, id ipsum, quod in Christianis Celsus redarguit, a Graecis fuisse traditum, nec tamen eam ob rem fuisse reprehensos. Perperam itaque id in Christianis condemnari a Celso. Sed praestat ipsa Origenis verba, prout in editione doctissimi Caroli de la Rue latinitate donata sunt, allegare: « Addit Celsus nos dicere: Omnia nobis servire jussa sunt. Fortasse neminem e nostris sapientibus talia dicere audivit . . . Deinde cum Graeci dicunt ( Eurip. in Phoeniss. ): Sol, nox, uterque serviunt mortalibus, dictum laudant, et commentariis illustrant. Idem nos sive non dicamus, sive aliis verbis dicamus, perinde est Celso, ut nobis intendat litem. » Notatur autem in margine, Graecorum nomine designatum fuisse ab Origine Euripidem, cujus in Phoenissis versiculus ille est. In calce porro paginae affertur integer Euripidis locus tum Graece, tum latinitate donatus: sic porro ille se habet: Obscuramque palpebram noctis, et lumen solis, Ut aequaliter circuirent annuum circulum ( constituit ). Et neutrum horum duorum victum invidet alteri, Atque ita sol, et nox serviunt hominibus, etc.
 
 
-[0827B] {#pl.10.0827b}
+[827B] {#pl.10.827b}
 4. Originem subsequatur Augustinus. Etenim proposita sibi ad solvendum hac quaestione 6 : Utrum omnia in utilitatem hominum creata sint, affirmantem partem amplectitur, et ad hunc modum quaestionem concludit: Omnia ergo, quae facta sunt, in usum hominis facta sunt, quia omnibus utitur judicando ratio, quae homini data est.
 
 
-[0827C] {#pl.10.0827c}
+[827C] {#pl.10.827c}
 5. Lactantium Augustino adjungamus; Quippe haec ait (De ira Dei, cap. 13) : « Omnia quibus constat, quaeque generat ex se Mundus, ad utilitatem solius hominis accommodata sunt. Homo utitur igne ad usum calefaciendi, et luminis et coquendorum ciborum, ferrique fabricandi. Utitur fontibus ad potum, et ad lavacra: fluminibus ad agros irrigandos, terminandasque regiones. Utitur terra ad percipiendam frugum varietatem, collibus ad conserenda vineta, montibus ad usum arborum atque lignorum, planis ad segetem. Utitur mari non solum ad commercia, et copias ex longinquis regionibus ferendas, verum etiam ad ubertatem omnis generis piscium. Quod si his elementis utitur, quibus est proximus, non est dubium, quin et coelo; quoniam et coelestium rerum officia ad fertilitatem terrae, ex qua vivimus, temperata sunt. »
 
 
-[0827D] {#pl.10.0827d}
+[827D] {#pl.10.827d}
 Subinde vero postquam varios tum coelestium, tum aereorum meteororum usus descripsit, haec demum subjicit: « Num etiam mutorum causa Deus laboravit? Minime: quia sunt rationis expertia. Sed intelligimus et ipsa eodem modo ad usum hominis a Deo facta, partim ad cibos, partim ad vestitum, partim ad operis auxilia, ut clarum sit, divinam providentiam rerum et copiarum abundantia hominum vitam instruere atque ornare voluisse, ob eamque causam et aerem volucribus, et mare piscibus, et terram quadrupedibus implevit. » Et rursus (Cap. 14) : « Sequitur, ut ostendam, cur fecerit hominem ipsum Deus; sicut mundum propter hominem machinatus est, ita ipsum propter se, tanquam divini templi antistitem, spectatorem operum rerumque coelestium. »
 
 
-[0828A] {#pl.10.0828a}
+[828A] {#pl.10.828a}
 6. Sed omittendus non est Gregorius; quippe expressissime id de quo agimus, tradit (Hom. XXIX in Evang. n. 2) : Ille videlicet (inquit) docetur, propter quem in terra cuncta creata sunt (de homine porro ille loquitur). Adde, si vis, Bernardum (Serm. I de divers. n. 6) , et scriptorem libelli, qui instructio sacerdotum inscriptus est, exstatque inter Bernardi opera (Exstat p. 583 tom. III edit. Venet. Mab. an. 1727.)
 7. Et id sane quod hi tradunt, valde probabilis ratio nobis persuadere videtur. Etenim et praestantissima creaturarum omnium esse videtur homo, cui merito cuncta inserviunt, ut subsequenti dissertatione haud indiligenter ostendam; et nihil indicare ex iis, quae facta sunt, quisquam poterit, quod homini utile aliqua ratione non sit.
 
 
-[0828B] {#pl.10.0828b}
+[828B] {#pl.10.828b}
 8. Novi equidem, haec in dubium vocari ab Academicis, irriderique ab Epicureis. Sed immerito utrumque fieri is fatebitur, qui eorum expenderit argumenta: quae propterea audiamus oportet. Sic porro ii disputant: An si hominis causa reliqua essent condita, omnium animantium miserrimum hominem natura effecisset? Porro effecit miserrimum, idque adeo, ut palam constet despectum prorsus fuisse a Deo, sive, ut veteres dicere consueverant, a natura. Sed praestat hanc ipsam, qualiscumque ea sit, argumentationem iis ipsis proponere verbis, quibus veteres proposuere. Lucretii sane notissima sunt illa carmina (lib. V, 223 et seqq.) , quibus quam saeva adversus hominem natura fuerit, docet: Tum porro puer, ut saevis projectus ab undis Navita, nudus humi jacet, infans, indigus omni Vitali ( alii Vitai) auxilio, cum primum in luminis auras Nixibus ex alvo matris natura profudit; Vagituque locum lugubri complet, ut aequum est, Cui tantum in vita restet transire malorum.
 
 
-[0828C] {#pl.10.0828c}
+[828C] {#pl.10.828c}
 9. Sed et id ipsum copiosius Plinius haec scribens (lib. VII in praefat.) : « Hominis causa videtur cuncta alia genuisse natura, magna, et saeva mercede contra tanta sua munera: ut non sit satis aestimare, parens melior homini, an tristior noverca fuerit. Ante omnia unum animantium cunctorum, aliena alienis velat opibus: caeteris varie tegumenta tribuit, testas, cortices, coria, spinas, villos, setas, pilos, plumam, pennas, squammas, vellera. Truncos etiam, arboresque cortice interdum gemino a frigoribus, et calore tutata est. Hominem tantum nudum, et in humo, natali die abjicit ad vagitus statim, et ploratum; nullumque tot animalium aliud ad lacrymas et has protinus vitae principio. At, hercule, risus praecox illi ac celerrimus, ante quadragesimum diem nulli datur. Ab hoc lucis rudimento, quae ne feras quidem inter nos genitas vincula excipiunt, et omnium membrorum nexus; atque infeliciter natum jacet, manibus pedibusque devinctis flens animal caeteris imperaturum: et a suppliciis vitam auspicatur unam tantum ob culpam, quia natum est. Heu dementiam ab iis initiis existimantium ad superbiam se genitos! » Tum alia multa prosequitur, quibus quidem apertissime ostendit, aut deteriorem animantibus cunctis hominem esse, aut certe iis aequalem, ideoque eum, cujus causa reliqua non sint condita.
 
 
-[0829A] {#pl.10.0829a}
+[829A] {#pl.10.829a}
 10. Et sane reliquas res homini minime inservire et idem Plinius, et philosophi alii palam evincunt. Ut a stellis, coelisque, eorumque motibus ac conversionibus exordiamur, haec de iis pronuntiat Plinius (lib. II, c. 8) : « Non tanta coelo societas nobiscum est, ut nostro fato mortalis sit ille quoque siderum fulgor. » Et eodem fine Seneca (lib. II de Ira, c. 27) : « Nihil horum, quae nobis nocent, prosuntque, ad nos proprie dirigitur: non enim nos causa mundo sumus hyemen aestatemque referendi. Suas ista leges habent, quibus divina exercentur. Nimis nos suspicimus, si digni nobis videmur, propter quos tanta moveantur. »
 
 
-[0829B] {#pl.10.0829b}
+[829B] {#pl.10.829b}
 Et profecto quis sibi persuadeat, immensa coelorum atque aetheris spatia hominis causa fuisse condita? cum tantum absit, ut iis utatur, ut ne ea noscat quidem. Quis enim, ut de usu aliqua dicamus, quis, inquam, utitur stellis, et immensis iis, quae diximus, coeli spatiis? Cui prodest Sirius Canis, aliaque sidera? Ii certe longe melius videntur sapere, qui alium prorsus in finem, quem nos ignorare fatendum est, ea esse creata censent, quam hominis causa. Quid? quod ii minime errare videntur, qui coelestes orbes incolis vacuos esse non putant: et horum causa asseverant, eosdem orbes esse creatos. An haec irrides, et Fontenellio per jocum haec proponenti tribuis? Lege, obsecro, quae hoc de argumento non per jocum, sed serio disserit clariss. Derham, et palam videbis, valde probabilem eorum esse sententiam, qui haec tradunt 7 .
 
 
-[0829C] {#pl.10.0829c}
+[829C] {#pl.10.829c}
 11. An vero, ut de argumento altero, deducto scilicet ex nostra inscitia, etiam dicam, an, inquam, si nostri causa essent conditi coeli, coelestesque orbes, tanta eorum ignorantia nos laborare permisisset Deus, ut (quod jam diximus) ne eorum quidem aut magnitudinem, aut distantiam, aut numerum nosse possimus? Numera stella, si potes, dixit olim Deus Abrahamum alloquens (Gen. XV, 5) , veluti rem, quae fieri non posset omnino, illi proponens. Ad haec, sibi reservatum prorsus astrorum usum, notitiamque, atque adeo numerum ipsum, haud obscure Job et David indicant, cum haec de Deo aiunt (Job. IX, 9) : Qui facit Arcturum, et Oriona, et Hyadas, et interiora austri. Qui facit magna, et incomprehensibilia, et mirabilia, quorum non est numerus. Et (Psal. CXLVI, 4 et 5) : Qui numerat multitudinem stellarum, et omnibus eis nomina vocat. Atque ex ea re divinae sapientiae magnitudinem eruit David haec subjiciens: Magnus Dominus noster, et magna virtus ejus: et sapientiae ejus non est numerus. Quin et Deus ipse hisce verbis Jobum alloquitur (Job. cap. XXXVIII, 18 et 19) : Indica mihi, si nosti omnia: in qua via lux habitet, et tenebrarum quis locus sit . . . . . per quam viam spargitur lux, dividitur aestus super terram (v. 24) . Numquid nosti ordinem coeli, et pones rationem ejus in terra (v. 33) ?
 
 
-[0830A] {#pl.10.0830a}
+[830A] {#pl.10.830a}
 12. Sed coelos omittamus, et, si vis, ad ea ipsa descendamus, quae obvia habemus, nostrisque oculis saepe subjecta. An animalia nostri causa dicemus condita, cum ea noxia plerumque experiamur, aut certe inutilia? An non noxias experimur feras, imo minutissimas eas animantes, quae aestivo praesertim tempore nostra corpora infestant, magnamque nobis molestiam facessunt? Notissimi sunt illi Lucretii versus (lib. V, vers. 219) : Praeterea genus horriferum natura ferarum, Humano generi infestum, terraque, marique, Cur alit, atque auget? atque in eamdem sententiam haec apud Tullium legimus (lib. IV Academ. quaest.) : « Cur Deus omnia nostri causa cum faceret (sic enim vultis), tantam vim natricum, viperarumque fecerit? Cur mortifera perniciosa tam multa, terra marique disperserit? » Ad quem Tullii locum respicere videtur Lactantius, cum haec scribit (in libro de Ira Dei, cap. 13) : « Sed Academici contra Stoicos disserentes solent quaerere, cur si Deus omnia hominum causa fecerit, etiam multa contraria, et inimica et pestifera nobis reperiantur tam in mari, quam in terra. Quod Stoici veritatem non respicientes ineptissime repulerunt. Aiunt enim multa esse in gignentibus, et in numero animalium, quorum adhuc lateat utilitas, sed eam processu temporis inveniri, sicut jam plura prioribus saeculis incognita necessitas, et usus invenerit. »
 
 
-[0830C] {#pl.10.0830c}
+[830C] {#pl.10.830c}
 13. Vehementius haec porro urget Theodoretus (Quaest. XX in Genesim) explicans illa Scripturae verba: Et dominetur piscibus maris, et volatilibus coeli, et jumentis, atque universae terrae, et omnibus reptilibus repentibus super terram. « Animadvertendum est (inquit) quod silentio praetermissum est, non universa animalia propter hominem creata esse, sed ea demum, quibus dominari dicitur, nempe pisces maris, volucres coeli, et pecora terrae, fortasse etiam et reptilia terrae, propter necessarium usum pharmacorum, quae ex iis conficiuntur: non tamen propter hominem cete illa grandia, et ferae terrestres: alioquin cum data est homini haec potestas, earum quoque nomina addita fuissent. Atqui non reperimus in Scriptura serpentium genus inter reptilia collocatum, sed inter feras. Serpens enim, inquit, erat callidissimus omnium bestiarum. Et in actis Apostolorum, etc. . . . , Non dominatur igitur homo cete illis grandibus, neque bestiis, quae fortasse ab initio non propter ipsum creata sunt. Et simile quidpiam his, quae describuntur hic, sub hominis esse dominio, in octavo dicitur psalmo: Omnia subjecisti sub pedibus ejus, etc. . . . . Nam et hic cete, et ferae praetermissae sunt. » Quibus positis, mirum non est, si ad serpentium ac ferarum aspectum formidemus, fugamque capiamus. Ostendit id scilicet, praevalere illas nobis, non illis nos.
 
 
-[0831A] {#pl.10.0831a}
+[831A] {#pl.10.831a}
 14. Sed neque argumentum hoc dissimulavit Bernardus, quippe haec tradidit (Serm. I de diversis, num. 6) : « Sed adhuc multa, inquies graviter inquietant, multa evidentius adversantur: et miror, quomodo omnia data memores, quibus fere nulla famulantur ad votum. Servire nobis videntur aliqua, sed cum labore nostro; nec nisi prius servierimus eis. Jumenta ipsa, nisi fuerint a nobis nutrita, nisi domita, nisi fuerint pabulo sustentata, non adjuvant. Terra ipsa, quae debuerat nobis esse germanior, non sine sudore vultus nostri panem nobis ministrat: imo et cum coluerimus eam, spinas, et tribulos germinat nobis. Et caetera omnia denique, si diligenter consideremus, servitium a nobis magis exigunt, quam exhibent nobis: ut ea interim sileam, quae sunt parata nocere, ut est ignis ad exurendum, aqua ad submergendum, fera ad lacerandum. Et haec quidem ita se habent. »
 
 
-[0831B] {#pl.10.0831b}
+[831B] {#pl.10.831b}
 15. Sed minori fortasse numero noxia homini sunt, quam sint inutilia. Quod emolumentum, obsecro, dic, percipit homo ab innumero culicum, aliorumque exillimorum insectorum exercitu, quo nos obsitos, aestivo praesertim tempore, cernimus? Antiqua est haec quidem, sed tamen nondum dissoluta difficultas, quam adversus Stoicos intorserunt vetusti Academici. « Quae tanta utilitas, inquiebant illi (Referente Lactantio in lib. de Ira Dei, cap. 13) , potest in muribus, in blattis, in serpentibus reperiri? . . . An medicina in his aliqua latet, quae si est, inveniretur aliquando? »
 
 
-[0831C] {#pl.10.0831c}
+[831C] {#pl.10.831c}
 16. Sed bestias, et animantes quaslibet omittamus. Quodnam emolumentum ex praeruptis, atque inaccessis, iisque saxeis montibus homo percipit? Quodnam ab herbis, quas nec ipse comedit, nec comedunt pariter bestiae? Hactenus qui secus sentiunt.
 17. Magnam porro habent, fateor, haec, et affinia alia apud Veteres verisimilitudinis speciem; veritatem tamen minime habent. In eo quod primum ex Lucretio, et Plinio desumptum est, levissimae insunt vires. Ac statim notandum est, eam ipsam, quam nos asserimus, opinionem Plinio ipsi minime displicuisse, dum haec scripsit (in praefatione lib. VII) : « Si quidem cum omnia exsequi humanus nequeat animus, principium jure tribuetur homini, cujus causa videtur cuncta alia genuisse natura. Sed tamen quidquid ille senserit, indubitata res est, ab iis, quae subjicit, et antea objecta sunt (recole num. 9) , minime sententiam nostram infirmari. Scilicet, nisi hominem natura fecisset inermem, nisi quoque alienae opis indigum constituisset; paratiorem illum fecisset ad faciendam, quam ad repellendam injuriam: nec ea in puerulum parentum charitas exerceretur; qua quidem dum eximius parentum amor erga filios tam certis argumentis declaratur, filii erga parentes grati animi, amoris, atque obsequii vinculis arctissime devinciuntur. Ex qua sane re, plurima, eaque praeclarissima humano generi commoda, atque emolumenta proveniunt. Caeterum ad abigendum frigus, et reliquas hujus generis molestias, necesse non est hominem pellibus amictum, aut pluma protectum enasci (quibus sane ea praestantissima species deformaretur, qua ornatum hominem esse voluit supremus artifex), cum illum intellectu, ac ratione ditaverit, quibus profecto incommoda quaevis arcere facile potest, sibique commoda plurima comparare. » Pulcre Lactantius (de Opific., cap. 7) : « Ubi autem ratio, et manus est, tam non est id necessarium, quam indumentum pilorum; adeo in suo quoque genere aptissime congruunt, ut neque nudo quadrupede, neque homine tecto excogitari quidquam turpius posset. »
 
 
-[0832B] {#pl.10.0832b}
+[832B] {#pl.10.832b}
 18. Fletus, a quo vitae exordium sumere videtur homo, inutilis, atque adeo etiam noxii humoris naturalis quaedam expressio est, quaeque nullum vel levissimum habet incommodum. At fac habere. Nonne illud matris, nutricisque cura tollitur? Quid? quod hominem ab innocentiae, ideoque felicitatis summae statu, ac sublimitate prolapsum, multorum Patrum judicio, fletus ille indicat, ideoque hominem monet, ut Deo de reparatione recepta gratias agat, et ad eum per preces suas, auxilii opisque assequendae causa, confugiat.
 19. Vincula, quae commemorat Plinius, homini non officiunt, sed illum juvant, et, ut de emolumentis caeteris ex ea re provenientibus sileam, corpus illius firmant roborantque, et quam illi Deus dignitatem tribuit, cum os homini sublime dedit, coelumque tueri, ut retineat ac servet, efficiunt: etenim si vinculis fasciisque in pueritiae exordiis (quibus scilicet erectum, rigidumque puerile corpusculum detinetur) minime devinciretur, pedibus ipse quoque homo reptaret, illique adimeretur eximia illa Boethii commendatio (de Consol. V, 5, 8) : Unica gens hominum levat altius cacumen, Aeque levis recto stat corpore, despicitque Terras.
 
 
-[0832C] {#pl.10.0832c}
+[832C] {#pl.10.832c}
 20. At ad alteram objectionem nos convertamus oportet n. 10 propositam. Dicat porro quisque quod libet: ego quidem facilius, et obsequentius credam Scripturae, in qua nos docet Deus, quam hominibus, tametsi doctrina praestantibus, qui secus sentiant. Porro haec in Scriptura legimus (Genes. I, 14, 15, 16 et 17) : Dixit autem Deus: fiant luminaria in firmamento coeli, et dividant diem ac noctem, et sint in signa, et tempora, et dies, et annos: ut luceant in firmamento coeli, et illuminent terram, etc. Et alibi (Ps. CXXXV, 7, 8, 9) : Qui fecit luminaria magna . . . solem in potestatem diei . . . lunam, et stellas in potestatem noctis, etc. Et rursus (Deut. XV, 19) : Ne forte elevatis oculis ad coelum, videas solem, et lunam, et omnia astra coeli, et errore deceptus adores ea, et colas quae creavit Dominus Deus tuus in ministerium cunctis gentibus, quae sub coelo sunt. Si creavit in ministerium, quae sub coelo sunt, nostri sane causa ea condidit.
 
 
-[0833A] {#pl.10.0833a}
+[833A] {#pl.10.833a}
 21. Postrema Plinii verba, Non nos causa Mundo sumus, etc., nihil habent quod nostrae sententiae officiat. Etenim in eo capite irridet, rejicitque vulgi sententiam, quod quidem existimabat, sidera singulis attributa nobis, clara divitibus, minora pauperibus, obscura defectis, et pro sorte cujusque lucentia, et attributa mortalibus. Horum scilicet a vero remotissimam opinionem his verbis statim repellit: quia nec cum suo quaeque homine orta moriuntur, nec aliquid extingui decidua significant: tum illa subjicit, quae sunt objecta: Non tanta coeli societas nobiscum est, ut nostro fato mortalis sit ille quoque siderum fulgor. Quae quidem monita quam praeclara sunt ad eam refutandam, quam perstringit ille, sententiam; tam inepta sunt, si adversus id, de quo agimus, adducantur.
 
 
-[0833B] {#pl.10.0833b}
+[833B] {#pl.10.833b}
 22. Senecae porro opinio tanto in pretio habenda non est, ut Lactantii, Augustini, atque adeo Scripturae ipsius monitis praeponatur.
 23. Pleraque eorum, quae immensis coelorum spatiis comprehenduntur, ignorari a nobis, haud invitus fateor. Sed quot nobis prosunt, imo etiam inserviunt, quorum naturam, et numerum prorsus nescimus? An aeris, an ignis, aliorumque, quibus quotidie utimur, naturam novimus, aut multitudinem? Deo credimus, cujus testimonio discimus, omnia astra coeli ab eo creata fuisse in ministerium cunctis gentibus, quae sub coelo sunt. Alios ob fines condita ea fuisse, minime nego; sed neque affirmare id possumus, cum id prorsus lateat. Nec contemnendum ob finem ea erunt condita, si propterea condita erunt, ut ex eorum specie exsurgamus ad divinam omnipotentiam agnoscendam, ac commendandam, praesertim quum tam praestantia eximiaque, atque immensa, pene dixerim, corpora in ministerium nostrum esse voluerit.
 
 
-[0833C] {#pl.10.0833c}
+[833C] {#pl.10.833c}
 24. Feras porro, atque immites bestias, venenosasque et animantes, et herbas condidit quidem Deus, non propterea tamen haec hominis causa non condidit. Si hominem innocentia adhuc potitum inspicis, haec, et alia quaevis, quantumvis pessima fingas, minime nocere illi poterant 8 . Si ab innocentia prolapsum; ad terrendum hominem, eumque admonendum ea posuit, ne ab illius jussionibus deficiat, qui armavit creaturam ad ultionem inimicorum suorum (Sap. V, 18) . Ea consule Scripturarum loca, quae in paginae calce noto (Levit. XXVI, 22; Deuteron. XXXII, 24, et lib. IV Reg. II, 24) . Quid? quod ipsa leonum feritas divinam omnipotentiam mirum in modum non raro commendavit. Quid inusitatius, ideoque quid ad divinam omnipotentiam celebrandam aptius eo portento, quod tum contigit, quum ne Danielem vorarent, Deus conclusit ora leonum (Daniel. VI, 27 et 22) , nec nocuerunt ei (Danieli), et nulla laesio inventa est in eo, quia credidit Deo suo. Et, ut in Daniele consistam, quid admirabilius, ideoque quid ad Dei providentiam erga probos viros declarandam aptius eo, quod de eodem Daniele discimus? atque id quidem ipsis Scripturae verbis referre libet (Daniel. XIV, 29, etc.) : Vidit ergo rex, quod irruerent in eum vehementer (Babylonii), et necessitate compulsus tradidit eis Danielem. Qui miserunt eum in lacum leonum, et erat ibi diebus sex. Porro in lacu erant leones septem, et dabantur eis duo corpora quotidie, et duae oves, et tunc non data sunt, ut devorarent Danielem . . . . (v. 39) . Venit ergo rex die septimo, ut lugeret Danielem, et venit ad lacum, et introspexit, et ecce Daniel sedens in medio leonum. Et exclamavit voce magna rex dicens: Magnus es, Domine, Deus Danielis (v. 42) . . . Paveant omnes habitantes in universa terra Deum Danielis, quia ipse Salvator, faciens signa, et mirabilia in terra: qui liberavit Danielem de lacu leonum. An non etiam divinam omnipotentiam testificatus est leo ille, qui prophetae, Dei jussibus haud obsequenti, morsu necem intulit, illius tamen cadaver minime attigit (III Reg. XIII, 24, 25) ?
 
 
-[0834B] {#pl.10.0834b}
+[834B] {#pl.10.834b}
 25. Quod porro tum contigit, id deinceps etiam haud rare evenisse novimus, id testificantibus Ecclesiasticis monumentis; ex quibus discimus, impeditas fuisse aliquando feras, ne expositos eorum morsibus martyres tangerent 9 , neve eorum cadavera vorarent 10 .
 26. Sed haec, si vis, omittamus, consistamusque in exemplis iis, quae quotidie conspicimus. An non venenosis ipsis animantibus utimur, earumque carnes, et venenum ipsum in medicinan vertimus? Quis nescit nos ursorum, et reliquarum ferarum pellibus uti ad frigus abigendum, easque in nostrum ipsum emolumentum convertere? Haec sane si serio attendamus, haud inviti fatebimur, quod ab initio positum est, corpora scilicet quaevis, tametsi praestantissima, tametsi interdum noxia, hominis causa fuisse condita.
 
 
-[0834C] {#pl.10.0834c}
+[834C] {#pl.10.834c}
 27. Ea porro rationis vis, intelligentia, ac consilium, quibus praeditus homo a Deo est, si illum juvant, ut noxias ipsas animantes in utilitatem convertat suam, multo magis juvant, ut earum impetus, ac ferociam evitet, eludatque; aut si forte eludere non potest, et evitare, remedia illi, ac medicamina praestet adversus earum venena, ac morsus: sic ut rarissimi sint, quos ferarum, ac serpentium morsibus interfectos conspiciamus, atque inter hos ipsos multos reperies, qui feras ipsas, ac serpentes in perniciem suam temere irritarunt. Quis porro, ut Scripturae verbis utar (Eccles. XII, 13) , miserebitur omnibus, qui appropinquant bestiis?
 
 
-[0834D] {#pl.10.0834d}
+[834D] {#pl.10.834d}
 28. Atque ad ea, quae ex multitudine ferarum, ac serpentium a Deo conditorum objecta sunt, vulgata quidem, sed non improbanda responsio haec est, quam, si vis, confirmare commode potes iis, quae ex Theodoreti quaestione XVIII in Genesim deinceps adducemus.
 
 
-[0835A] {#pl.10.0835a}
+[835A] {#pl.10.835a}
 29. Venio nunc ad ea Theodoreti verba, quae ex quaestione XX in Genesim excerpserunt, atque adversus nos urserunt. Fateor porro statim, me cum haec in veteribus editionibus legi, nonnihil fuisse commotum: adversantur enim ista non modo Patribus iis, quos allegavi, verum etiam Theodoreto ipsi, qui et in Commentariis in Epistolam II ad Corinthios, quae Dissertatione III afferam, et in ea ipsa, quam allegarunt, quaestione XX in Genesim (si vetustam Pici editionem sequimur), id ipsum, quod nos tradidimus, docet, haec scriptis prodens: « Si ergo qui non debet velare caput, imago Dei est, profecto quae velatur, non est imago Dei, quamvis ejusdem animae sit particeps. Quomodo ergo homo est imago Dei? secundum imperium et potestatem. Quod perhibere videtur etiam vox divina, quae dicit: Faciamus hominem ad imaginem, et similitudinem nostram. Et modum subjungens ait: Et dominetur piscibus maris, et volatilibus coeli, et bestiis terrae, et reliqua. Quemadmodum enim Deus omnibus imperat, sic homo iis, quae sunt super terram. At quamobrem mulier non dominatur praedictis, sed virum habet pro capite, quae tamen reliqua sub potestate tenet: vir autem non subjectus est mulieri? » Verum dubium omne deposui, quum didici ex Sirmondo, cujus editionem postea consului, veterem editionem esse corruptam. Etenim in praefatione idem Sirmondus monet, in codicem eum, quo usus est Picus, ut quaestiones has latinitate donaret, et praesertim in eam, de qua agimus, quaestionem XX multa irrepsisse ex antiquis Catenis, quarum auctoritas, uti omnes norunt, non admodum gravis est. Addit permixtas fuisse in Pici editione cum sententia Theodoreti eas ipsas, quas ille rejicit, Origenis nempe, Diodori, et Theodori. Adjicere etiam alias poterat, ideoque eam, de qua disserimus, cum hujus opinionis, ut mox dicam, nullum appareat in Sirmondi editione vestigium. Atque ea quidem Sirmondi editio super probatissimo regio codice elaborata est. Ubi vero quaestionem ipsam XX edit, nihil eorum tradit, quae objecta sunt, quae propterea addititia esse constat. Ad haec (ut reliqua etiam omittam), ea tradiderat Theodoretus quaestione XVIII in Genesim, quae uti mirum in modum sententiam nostram comprobant, ita manifesto iis adversantur, quae objecta sunt. An Theodoretum virum gravem, et apud veteres laudatissimum hic tam futilem censes, ut levi intervallo contraria proponat? Sed operae pretium reor ipsam, quam dixi, XVIII Theodereti quaestionem in Genesim lectoris oculis subjicere, ut ex ea apertissime me vera proposuisse dignoscat: « Interrogatio XVIII. Ad quid Deus creavit bestias, et reptilia? Pueri tum terriculamentis, tum etiam loris, et virgis indigent. Et per illa quidem ipsos terremus, per haec autem erudimus; utraque vero facimus, honestatem omnem eis procurantes. Cum igitur Dominus Deus animadvertisset, nos ad ignaviam proclives, bestias, et reptilia prius condidit, veluti lora quaedam, et terriculamenta: ut per ea nos terrens ad se traheret, atque ejus auxilium imploraremus. At quemadmodum qui perfectam aetatem attigerunt, terriculamenta hujusmodi, et lora contemnunt: sic qui in virtute educati sunt, bestiarum incursus minime formidant. Siquidem Adae, prius quam peccasset, assistebant bestiae obsequium deferentes. Et rursum, ipsum Noe ingredientem Arcam, leo, pardus, et reptilia atrocissima quaeque, ovium more sequebantur. Et Danieli aderant leones, qui, alioqui famelici, accedere tamen ad eum non audebant, eo quod in illo specimen quoddam divinam imaginem prae se ferens conspicerent. Itidem vipera, quae dentes injecerat in manum Apostoli, cum nihil peccati tenerum, aut molle in eo reperisset; mox resiliit, et in ignem se conjecit, supplicium quodammodo de se ipsa sumens, quod corpus sibi nullatenus conveniens adorta esset. Nos autem ideo bestias formidamus, quia virtute praeditis moribus non sumus. Et ob id Deus socordium etiam hominum curam agens, eas in remotiora loca relegavit, et iis nocturnum tempus ad escam quaerendam largitus est: In ipsa enim nocte, ait, pertransibunt omnes bestiae silvae. Reptilibus vero antra terrae praebuit, ut in eis latentia humano generi non noceant. At ne bestias, velut ab his prorsus illaesi, contemnamus, quasi nobis minime nocere possint, nonnunquam duos aut tres e multis millibus vel a scorpionibus pungi, aut a serpentibus morderi permittit is, qui sapienter res nostras gubernat; ut nos veriti, ne quid simile patiamur, Deum creatorem in auxilium invocemus, obsecrantes ut illa omnium malorum depultrice providentia nos tueatur. Praeterea et ad alia, bestiae non sunt nobis inutiles. Nam ex eis Medici pharmaca non pauca componunt ad morbos propulsandos. Nemo igitur bestiis per se consideratis de creatore conqueratur, sed utilitatem investiget. Siquidem ipsum etiam corpus humanum quamvis formosum, temperatum, et varia partium utilitate praeditum, muco tamen, et sputo, ac foetido stercore, quod excernit, non caret . . . Ad hunc ergo modum et aliorum unumquodque examinamus, non ipsum per se considerantes, noxiumne sit, an commodum; sed an aliquam universo utilitatem conferat. Nam et ferae hominem reverentur propter attributam illi ab initio in ipsas potestatem. Interdum tamen illum velut divinae legis praevaricatorem contemnunt, quemadmodum improbi servi despicere illos solent, qui eos regere a Dominis jussi sunt, si eos viderint admissis criminibus auctoritatem amisisse. » Et de Theodoreto hactenus. Caetera prosequamur.
 
 
-[0836D] {#pl.10.0836d}
+[836D] {#pl.10.836d}
 30. Si interdum ferae, serpentesque nos terrent, atque eos effugimus, id nec ubique, nec constanter fit, nec quum fit, ostendit, re vera homines animalibus brutis ferisque inservire: terrent enim nos etiam latrones, atque eos effugimus, nec propterea latronibus inservire dicimur. Sed praestat praeclarissimis Chrysostomi verbis rem totam exponere: « Verum hic Gentiles (inquit ille) (Homil. IX Gen. n. 3) in nos insurgunt, et dicunt: Compertum est, hoc non esse verum: non enim dominamur feris, quemadmodum pollicitus est, sed ipsae nobis potius. Imo non verum est quod hi objiciunt. Nam mox ut apparuerit homo, ferae fugam faciunt. Quod si aliquando vel fame urgente, vel nobis illas lacessentibus, ab eis damnum accipimus, hoc non fit ideo, quod illis in nos sit imperium, sed ob culpam nostram. Nam cum latrones nos invadunt, si non negligamus, sed in illos arma sumamus, id non ideo fit, quod imperium in nos obtineant, sed quod nostrae saluti prospiciamus. » Eadem ipsissimis fere verbis alibi repetit (Serm. III in Genes. n. 5, pag. 66 tom. IV editionis Montfauconii) .
 
 
-[0837B] {#pl.10.0837b}
+[837B] {#pl.10.837b}
 31. Eamdem difficultatem evitat Augustinus, dum fatetur aliqua ex parte amisisse nos dignitatem, qua facti sumus ad imaginem Dei, quando amisimus innocentiam; ita tamen nos amisisse fatetur ea, quae amisimus, ut neget, prorsus amisisse, contendatque perseverare adhuc in homine potestatem in feras ipsas, et belluas, dum ipsas edomamus, nec tamen ab iis domari nos sinimus. Sed praestat ipsa Augustini monita audire (Lib. I de Genes. contra Manich. cap. 18, alias n. 29) : « Aliquando etiam solent dicere (Manichaei): quomodo accepit homo potestatem piscium maris, et volatilium coeli, et omnium pecorum, et ferarum, cum videamus a multis feris homines occidi, et a multis volatilibus nobis noceri, quae volumus vel vitare, vel capere, et plerumque non possumus? Quomodo ergo in haec accepimus potestatem? Hic illis primo dicendum est, quod multum errent, qui post peccatum considerent hominem, cum in hujus vitae mortalitatem damnatus est, et amisit perfectionem illam, qua factus est ad imaginem Dei. Sed si damnatio ejus tantum valet, ut tam multis pecoribus imperet, quamvis enim a multis feris propter fragilitatem corporis possit occidi, a nullis tamen domari potest, cum ipse tam multas, et prope omnes domet. »
 
 
-[0837C] {#pl.10.0837c}
+[837C] {#pl.10.837c}
 32. Sed quoniam Bernardi auctoritate, non Theodoreti tantummodo, adversus nos disputarunt, audiant, obsecro, quomodo Bernardus ipse istam, qualiscumque ea est, difficultatem dissolvat (n. 6 sermonis I de Diversis) : « Et haec quidem ita se habent: sed tamen non mentitur Apostolus, etiam alio loco manifestius asseverans, scire se, quoniam diligentibus Deum omnia cooperantur in bonum, his qui secundum propositum vocati sunt sancti. Verumtamen solerter attende, quod non ad libitum famulari, sed cooperari dicit ad bonum. Neque enim ad voluntatem serviunt, sed ad utilitatem; non ad voluptatem, sed ad salutem; non ad votum, sed ad commodum nostrum. Usque adeo siquidem in hunc modum omnia nobis cooperantur in bonum, ut inter haec omnia etiam ea, quae nihil sunt, numerentur, molestia, morbus et ipsa mors etiam, et peccatum. »
 
 
-[0838A] {#pl.10.0838a}
+[838A] {#pl.10.838a}
 33. Perstitimus hactenus in iis, quae homini noxia creduntur. Quod ad ea attinet, quae inutilia; difficultatem hanc praevenerunt, ac prorsus dissolvere se posse sperarunt Stoici, monentes magnam partem eorum, quae homini inutilia vulgus censet, revera esse utilissima, tametsi eorum utilitas statim non constet. Aiunt enim, ut verbis eorum Lactantio referente (de Ira Dei cap. 13) utar, « Multa esse in gignentibus, et in numero animalium, quorum adhuc lateat utilitas, sed eam processu temporis inveniri; sicut jam plura prioribus saeculis incognita, necessitas, et usus invenerit. »
 
 
-[0838B] {#pl.10.0838b}
+[838B] {#pl.10.838b}
 34. Quamquam necesse non est, ut ad solutionem hanc, quae caeteroqui valde probabilis est, confugiamus. Ea quippe, quae homini inutilia dixerunt, utilissima esse novimus; atque, ut praetereamus utilissima declarari, quatenus iis aliquando utitur Deus, ut omnipotentiam suam, ac robustam manum ostendat; qua de re consule quae liber Exodi copiosissime docet (Exod. VIII, 17, etc., 24, etc.) : ut id, inquam, praetereamus, an non minutissima insecta homini utilissima sunt, quandoquidem eorum et multitudine, et genere, ac varietate Divinus artifex se se prodit? Si quis ad ea quae clarissimi Redius ( De' Viventi ne' viventi ), ac Valisnerius, et deinceps multo copiosius Reaumurius de insectis docuit, animum attenderit, manifesto conspiciet, utilissima ea esse homini, tum aliis quidem de causis, tum praesertim quia divinam manum, potentiam, ac bonitatem in eorum creatione, ac diverso vitae instituto facile agnoscet. An non etiam insectis vescuntur animantes eae, quibus praesertim oblectatur ac vestitur homo?
 
 
-[0838C] {#pl.10.0838c}
+[838C] {#pl.10.838c}
 35. Montes porro inaccessos, ac saxeos utilissimos homini is docebit, qui metalli, ac marmoris fodinas in iis delitescentes noverit; is quoque qui receptacula nivium, atque aquarum, ex quibus fontes derivantur aestivo praesertim tempore, in iisdem inaccessis, atque asperrimis montibus inesse sciverit. Consule, ne cunctos excitem, hoc super argumento clarissimum Valisnerium ( Origine delle Fontane ).
 
 
-[0838D] {#pl.10.0838d}
+[838D] {#pl.10.838d}
 36. Nonnullae sunt, fateor, herbae, quibus non vescitur homo. Nullae sunt tamen, quibus avis aliqua non vescatur. Cornix sane cicuta vescitur, venefica nobis herba. Quis autem nescit, aves hominum usui inservire? Caeterum iis, quibus non vescitur homo, et rarae vescuntur aves, idem homo utitor. Quod si alios ob fines inutiles putas, propterea tamen utiles erunt, quod seriem illam nobis manifestius sub oculos ponant, quam aliquando memorant Aristoteles 11 , et Tullius, et inculcavit deinceps Valisnerius ( Peculiari opusculo ea de re edito ); et facile id quisque deteget, si naturae opera diligentius, accuratiusque observabit.
 
 ### DISSERTATIO SECUNDA. Ad illa capitis V (col. 736, n. 87) : DEI FILIUS DEUS ARTIFEX PATRE JUBENTE MODERATUS EST. Item ad illa ejusdem capitis (col. 737, n. 91) : DEUS PATER JUSSERAT: FILIUS VIRTUS IPSA SINE RECRASTINATIONE IMPERIUM CAPESSEBAT: NAM CUM JUSSIONE ET OPUS ASTABAT. Demum ad ista (col. 737, n. 97) : ET CUM OMNIA JUSSIONE PATRIS SERMONE OBSEQUENTE FORMATA SINT.
 
 
-[0839A] {#pl.10.0839a}
+[839A] {#pl.10.839a}
 DISSERTATIO SECUNDA. Ad illa capitis V (col. 736, n. 87) : DEI FILIUS DEUS ARTIFEX PATRE JUBENTE MODERATUS EST. Item ad illa ejusdem capitis (col. 737, n. 91) : DEUS PATER JUSSERAT: FILIUS VIRTUS IPSA SINE RECRASTINATIONE IMPERIUM CAPESSEBAT: NAM CUM JUSSIONE ET OPUS ASTABAT. Demum ad ista (col. 737, n. 97) : ET CUM OMNIA JUSSIONE PATRIS SERMONE OBSEQUENTE FORMATA SINT.
 1. Ante Hilarium multi, alibi Hilarius ipse, post Hilarium itidem multi aut ipsissima, aut certe affini aliqua locutione usi sunt, sic ut displicere Lectori utique non possit Epistolae nostrae auctor, quod ea usus sit. Sed ne temere haec dixisse videar, eorum loca hic subjicio, qui, uti dixi, aut ipsissima, aut certe affini aliqua locutione usi sunt. Porro ad tria capita eas locutiones revoco. Primum scilicet eos complectetur veteres Patres, qui expressissime aiunt, jussisse Patrem. Secundum, obedisse Filium. Tertium, ministerium aliquod, qualecumque sit illud, Patri praebuisse Filium: atque haec quidem omnia, antequam carnem assumeret. His recensitis subjiciemus postea, quid de harum, et affinium locutionum significatione dicendum sit.
 
 
-[0839B] {#pl.10.0839b}
+[839B] {#pl.10.839b}
 2. Ad primum caput haec pertinent. Irenaeus (lib. IV, cap. olim 75, nunc 38, n. 3) haec litteris consignata reliquit: « Factus, et plasmatus homo secundum imaginem, et similitudinem constituitur infecti Dei: Patre quidem bene sentiente, et jubente: Filio vero ministrante, et formante, Spiritu vero nutriente, et augente. »
 
 
-[0839C] {#pl.10.0839c}
+[839C] {#pl.10.839c}
 3. Hippolytus quoque valde vetustus scriptor ( In libro contra Noet.), Dei jubentis, et Dei facientis expressissimam mentionem facit.
 4. Tertullianus similiter (adversus Praxeam cap. 12) : Etsi (inquiens) ubique teneo unam substantiam in tribus cohaerentibus, tamen alium dicam oportet ex necessitate sensus, eum qui jubet, et eum qui facit.
 5. Id ipsum traditur ab Origene; quippe is non modo Deum jubentem, et Deum facientem memorat (tom. II in Joan. pag. 61 edit. Huetii) , verum etiam haec ipsa docet 12 : « Asserimus enim, Patrem in creatione a Moyse descripta jubendo illi dixisse, fiat lux, et fiat firmamentum, et quaecumque Deus alia fieri imperavit: eidem illi dixisse: Faciamus hominem ad imaginem, et similitudinem nostram: Verbum autem, ut jussum illi fuerat, fecisse omnia, quae illum Pater facere jussit. Atque haec diximus non quasi conjectura dicti, sed ipsismet prophetarum testimoniis etiam apud Judaeos receptis nitimur, in quibus de Deo, rebusque ab illo conditis haec dicuntur conceptis verbis: Ipse dixit, et facta sunt, ipse mandavit, et creata sunt. Si enim Deus jussit, et res creatae sunt: quem juxta mentem prophetici spiritus putabimus tale Patris imperium exsequi potuisse, praeter eum, qui Verbum est, ut ita loquar, animatum, et Veritas? »
 
 
-[0840A] {#pl.10.0840a}
+[840A] {#pl.10.840a}
 6. Quid? quod sex illi Episcopi, qui ad Paulum Samosatenum, antequam in ordinem redigeretur, scripserunt, inter caetera, quae ad eum refellendum afferunt, hoc expressissime aiunt 13 , « Filium in procreando mundo paternam implevisse voluntatem, eique, ut id faceret, praecepisse Patrem. »
 7. Hilarius quoque eam, quam antea dixi, distinctionem Dei jubentis, et Dei facientis (seu exsequentis ) palam approbat, dum haec ait (lib. IV de Trinitate, n. 16) : « Sed videamus, in quem profectum haec distinctio jubentis Dei, et facientis augeatur. »
 
 
-[0840B] {#pl.10.0840b}
+[840B] {#pl.10.840b}
 8. Novatianus (si is est auctor libri de Trinitate, qui Tertulliani libris adjungitur); Novatianus, inquam, in eamdem sententiam haec ait (cap. 25) : « Moyses autem introducit praecipientem Deum, ut lux fiat in primis, coelum firmetur, aquae congregentur, arida ostendantur, fructus secundum semina provocentur, animalia producantur, luminaria in coelo atque astra ponantur, non alium ostendit tunc adfuisse Deo, cui praeciperentur haec opera, ut fierent, nisi eum, per quem facta sunt omnia, et sine quo factum est nihil. Ac si hic Verbum Dei est, nam eructavit cor meum verbum bonum, ostendit in principio Verbum fuisse, et Verbum hoc apud Patrem fuisse, Deum praeterea Verbum fuisse: omnia per ipsum facta esse: sed enim hoc Verbum Caro factum est, et habitavit in nobis, Christus scilicet filius Dei, quem dum et postmodum secundum carnem hominem accipimus, et ante Mundi institutionem Dei Verbum, et Deum videmus, etc. »
 
 
-[0840C] {#pl.10.0840c}
+[840C] {#pl.10.840c}
 9. Cyrillus Hierosolymitanus Hilarii aequalis, fortasse etiam eo antiquior, « Patrem mandantem Filio creationem, illique subministrantem rerum efficiendarum exemplar; filium vero exsequentem, creantemque res ad exemplar, quod a Patre habuerat, » describere minime dubitat (Cathech. XI, n. 22 et 23) .
 10. Basilius Magnus, Hilarii fere aequalis, mandantem (seu imperantem) Dominum, et δημιοῦργον τὸ λόγον, seu verbum efficiens agnoscere non veretur (lib. I de Spiritu sancto, cap. 16) .
 
 
-[0840D] {#pl.10.0840d}
+[840D] {#pl.10.840d}
 11. Marius Victorinus, seu, ut alii appellant, Fabius marius Victor, eadem aetate vixisse creditur. Hujus porro Scriptoris in rem nostram haec monita 14 allegata vidi: Qui mandante Deo cum plenus mente parentis Filius omnipotens faceret.
 12. Augustinus eidem locutioni favere visus est, cum haec ait (Serm. 140, n. 6) : « Non a tempore datum: sed mandatum natum. Quomodo enim non est mandatum Patris, quod est Verbum Patris? » Rursus cum haec protulit 15 : « Formant sibi in phantasmate cordis sui quasi duos aliquos quasi juxta invicem, in suis tamen locis constitutos, unum jubentem, et alterum obtemperantem: nec intelligunt ipsam jussionem Patris, ut fierent omnia, non esse nisi Verbum Patris, per quod facta sunt omnia. »
 
 
-[0841A] {#pl.10.0841a}
+[841A] {#pl.10.841a}
 13. His adjungendi sunt Patres illi, qui verba psalmi CXLVIII (v. 5) : Ipse mandavit, et creata sunt, ita exponunt, ut Patrem describant rerum creationem Filio praecipientem; in quorum numero Irenaeus eminet, cujus haec notissima quidem, sed quae tamen referre hic placet, verba sunt (lib. III, c. 8) : Cui ergo praecepit? Verbo scilicet, per quod coeli firmati sunt.
 
 
-[0841B] {#pl.10.0841b}
+[841B] {#pl.10.841b}
 14. Irenaeum sequuntur Patres concilii Antiocheni (Tom. I Concil. Labbei pag. 867) contra Paulum Samosatenum celebrati, Athanasius ( In libro de Decretis ), Cyrillus Alexandrinus (lib. XXIX Thesauri, pag. 255) , et Prosper (In comment. in locum hunc psalmi CXLVIII: ipse mandavit, et creata sunt) . Atque hujus quidem postremi Patris, ut pote qui diu post Nicaenum, atque adeo post Constantinopolitanum concilium vixit, verba ipsa referre hic libet: « Quod enim Deus dicit, Verbo dicit. Et Verbum, per quod facta sunt omnia, mandatum dicentis exsequitur (Ibidem) . »
 15. Ad secundum porro caput (id est ad ea Patrum loca, in quibus dicitur obedisse Filius, antequam etiam humanam carnem assumeret) pertinent non pauca eorum, quae modo retulimus, atque expressissime postremum istud Prosperi: Mandatum dicentis exsequitur; ea quoque quae ex concilio Antiocheno adversus Paulum Samosatenum excitata sunt. Adde subsequentia. Hilarius monet (Lib IV de Trinit. n. 16) , Filium in creando Mundo obedientem dictis Dei (Patris) exstitisse. Atque in eumdem sensum Gregorius Nazianzenus (Carm. arcano VIII, pag. 171, 6) haec ait: « Fuit aliquando, cum Mundum constituit, magnum mentis Verbum obsequens magni Patris menti. » Paulinus Nolanus etiam (Poemat, 32, v. 83) : Paruit ille ( Unigenitus Filius Dei ) libens, Deus omnia cum Patre concors, Communem curans rem pietate pari.
 
 
-[0841C] {#pl.10.0841c}
+[841C] {#pl.10.841c}
 16. Tertium caput ista complectitur. Ministerium divini Verbi a Patre acceptum, ideoque quod merito referatur ad eumdem Patrem, veluti verum auctorem ejusdem ministerii, expressissime docent Constitutiones, quas Apostolicas appellant ( Vide Cotelerii praefationem in has constitutiones); quippe ea similitudine interdum utuntur, quae defensoribus consubstantialitatis Verbi valde aspera visa est. Scilicet docent, « Diaconum referre debere omnia ad Episcopum, sicut Christus refert omnia ad Patrem. » Et ne quis ea dicta de potestate, quam Christus in humana natura assumpta habet, accipiat, potestatem creandi et providendi commemorant, quam procul dubio habet ex natura divina, et in natura divina, minime vero ex humana. En quae ibi traduntur: « Quaecumque tamen potest (Diaconus), moderetur per sese, accepta ab Episcopo potestate, sicut Christus potestatem creandi, et providendi accepit a Patre. » Vide, obsecro, integrum caput 26 libri II earumdem Constitutionum: in quo quidem loco haec inter caetera leguntur: « Diaconissam repraesentare Spiritum Sanctum, quae nihil sine Diacono facere debeat, aut loqui, quem ad modum neque Paraclitus a se ipso aliquid loquitur, aut facit, sed Christum glorificans, voluntatem illius exspectat.
 
 
-[0842A] {#pl.10.0842a}
+[842A] {#pl.10.842a}
 17. Irenaeus (Lib. IV, c. 17; in nova editione, cap. 7, n. 4) negat, Deum Patrem in Mundo condendo indiguisse Angelorum opera; quippe illi egregius minister Verbum praesto est: « ministrat enim, inquit, ad omnia sua progenies, et figuratio sua, id est filius, et Spiritus Sanctus, Verbum, et sapientia, quibus serviunt, et subjecti sunt Angeli. » Eum etiam hic recole locum, quem num. 2 allegavi: « Filio vero ministrante, » etc.
 
 
-[0842B] {#pl.10.0842b}
+[842B] {#pl.10.842b}
 18. Doctores hos sequitur is, cui debemus librum de Incarnatione, qui inter Augustini opera exstat: quippe ait (Lib. I, cap. 2) , « Filium in omni conditione Patri ministrasse, quia per ipsum omnia facta sunt. » Si in omni conditione Patri ministravit, Patri etiam ministravit diu antequam incarnaretur.
 19. Fateor porro, nonnulla ex iis, quae allegavimus, eludi fortasse posse, vel si moneas appositas eis, quos excitavimus, Patribus, asperiores has locutiones: etenim voces has, jubente Patre, a probatissimis Irenaei codicibus, quibus Erasmus, aliique vetustiores Irenaei editores usi sunt, abesse docet Renatus Massuet, cui debemus postremam Irenaei editionem (et jubente desunt in Erasm. et Gall. (p. 285 tom. I edit. Venetae) . Desunt quoque in editione Amstelodamensi anni 1724 Constitutionum Apostolicarum, quae de potestate creandi, et conservandi ex nonnullis vetustioribus editionibus objecta sunt. Vel etiam si moneas, summo in pretio non habendos eos omnes, quos adduximus, Doctores, adeo ut ab eorum auctoritate commoti ab usitatissimis, ac probatissimis loquendi formulis recedamus. Cur enim id adhibere nobis non licet quod Gennadio proferre licuit (De Eccles. Dogmat. cap. 4) ? « Nihil creatum, aut serviens in Trinitate credamus, ut vult Dionysius fons Arii. » De quo quidem Dionysio, tametsi vetustissimo, et caeteroqui laudabili viro, haec etiam litteris consignavit Basilius (Epist. XLI, in editione Patr. S. Mauri IX, n. 2) : « Non omnia illius hominis admiramur: nonnulla vero prorsus rejicimus. Propemodum enim istius, quae nunc divulgatur, impietatis Anomoeorum, quantum scimus, primus iste humano generi semina praebuit. » Quamquam illum statim excusare aliquantisper studeat, haec subjiciens: « Causam vero hujus rei non puto improbitatem animi fuisse, sed quod Sabellio vehementius obluctari cuperet. » Sed certe omnia eludi non possunt. Quis enim dicere audeat, corrupta esse omnia, quae antea protulimus, Patrum loca, cum pauca ea non sint, et pleraque horum certo incorrupta sint? Alio igitur confugiamus oportet.
 
 
-[0843A] {#pl.10.0843a}
+[843A] {#pl.10.843a}
 20. Inveni autem apud probabiles Scriptores duo solutionum capita, quorum primum eo vertitur, ut moneat asperioribus hisce locutionibus mitiorem sensum inesse. Rigorose excipit easdem locutiones solutio altera, sed eas de Verbo, quatenus Verbum est, et increatum, minime accipit. Utramque solutionem, obsecro, expendamus.
 21. Aiunt itaque qui primam proponunt solutionem, hanc inesse tum profanis, tum sacris Scriptoribus consuetudinem, ut asperioribus quibusdam vocabulis mitiorem sensum, ac significationem tribuant, minus intelligi volentes (ut et vulgatum fert adagium) quam in speciem appareat. Omitto exteros profanosque Scriptores, in quibus frequentia admodum sunt haec exempla, ut in sacris auctoribus consistam. Haec sane Paulus Colossensibus scribit (Coloss. IV, 10) : Salutat vos Aristarchus concaptivus meus, et Marcus consobrinus, de quo accepistis mandata. Porro eo vocabulo praecepta rigorose accepta minime denotari interpretes plerique tradunt. Haec etiam in libro Josue Habemus (Josue, X, 14) Obediente Domino voci hominis. Sed quis haec rigorose accipiat? An Deus voci hominis se submittit, illique paret? Alibi Deus ipse haec de se ait (Isai., cap. XLIII, 24) : Servire me fecistis in peccatis vestris. Praebuistis mihi laborem. An Deus, dum peccamus, nobis inservit, illique laborem imponimus?
 
 
-[0843C] {#pl.10.0843c}
+[843C] {#pl.10.843c}
 22. Morem hunc profecto sequitur Hilarius haec elocutus (lib. II de Trinit., n. 24) : « Humani enim generis causa Dei filius natus ex Virgine est, et Spiritu Sancto ipso sibi in hac operatione famulante, et sua (Dei videlicet ) inumbrante virtute, corporis sibi initia consevit. » An Divinum Verbum (etenim Spiritus Sancti nomine hic Divinum Verbum (Vide annotationem appositam huic loco, littera g ) intelligit) sibimetipsi famulatur?
 23. Similes aliae locutiones haud infrequentes in Sanctis Patribus sunt. Sed superiores retulisse sit satis.
 24. His constitutis, monent Theologi, eas, de quibus disserimus, locutiones, commodam aliquam explicationem excipere procul dubio debere: tametsi eamdem explicationem non omnes excipiant, et difficile valde sit certam aliquam indicare.
 
 
-[0843D] {#pl.10.0843d}
+[843D] {#pl.10.843d}
 25. In eo plerique conveniunt, ut his, et similibus phrasibus non aliud denotetur, nisi Patrem principium esse operationum, non modo ad intra, qua de re nemo disputat, nisi Arianus is sit; verum etiam operationum ad extra, quatenus ab eo ut fonte (hac enim similitudine Patres ipsi utuntur) cuncta procedunt.
 26. Augustinus, quem numero 12 allegavi, id indicare videtur: sed certe eam explicationem innuit Basilius verba illa Christi explicans: Mandatum accepi a Patre, quid dicam, etc. Etenim haec docet ille 16 : « Attamen ne forte ex magnitudine eorum quae fiunt, rapiamur in imaginationem, ut putemus Dominum principio carere, quid ait is, qui per se vita est? Ego vivo propter Patrem. Et Dei virtus: Non potest Filius a se facere quicquam. Rursus is qui ex perfecta est sapientia: Mandatum accepi, quid dicam, et quid loquar: per haec omnia ducens nos ad Patris cognitionem, et admirationem eorum quae gerebat, ad illum referens, ut per ipsum cognoscamus Patrem. Non enim ex operum differentia Pater conspicitur, quasi peculiarem, atque separatam actionem exhibeat (quaecumque enim videt Patrem facientem, haec et Filius similiter facit); verum ex gloria, quae ei ab Unigenito defertur, operum miraculum carpit, dum praeter operum magnitudinem, de ipso etiam auctore operum gloriatur, et exaltatur ab iis, qui agnoscunt eum Patrem Domini nostri Jesu Christi: Per quem omnia, et propter quem omnia. Ideo dicit Dominus: Omnia mea tua sunt, ut ad ipsum originem rerum conditarum referens: Et tua mea, ut inde principia creandi accipiens, non quod auxiliis utatur ad operandum, neque quod ex particularibus mandatis uniuscujusque operis ministerium concredatur; nam istud quidem servile, et a divina dignitate immenso semotum intervallo: sed quod Verbum paternis bonis plenum resplendens a Patre, omnia facit ad similitudinem ejus, qui ipsum genuit: Nam si juxta essentiam nihil differt a Patre, nec potentia, etiam a Patre differt. Porro quorum aequalis est potentia, horum omnino aequalis est et operatio. Christus siquidem Dei virtus est, et Dei sapientia: et sic omnia per ipsum facta sunt, omniaque per ipsum, et in ipsum condita sunt, non quod instrumentali quodam ac servili ministerio fungatur: sed quod tanquam conditor paternam impleat voluntatem. »
 
 
-[0844C] {#pl.10.0844c}
+[844C] {#pl.10.844c}
 27. Posumus etiam, si volumus, verbo jubeo tribuere explicationem affinem illi quam verbo doceo tribuit, teste Petavio, Gregorius Nazianzenus: scilicet ut communicationem idearum denotet. Porro S. Doctoris verba, quae etiam ad explicandum tertium genus locutionum mirifice juvant, hic adducere operae pretium reor. « Quoniam, inquit ille (Oratione 36) , rerum earumdem formas veluti in ipso imprimit Pater: exsequitur autem Verbum non imperite, sed scienter, et, ut aptius loquar, paterne. » Quibus Nazianzeni verbis recitatis haec Petavius subjicit (lib. II de Trinitate, cap. 4, num. 6) : « Quibus in verbis voxἐνσημαίνει non est simpliciter designare, ut vertit interpres, sed in alio velut imprimere: unde constet, Patrem indicare Filio, vel eum docere, quid faciendum sit, et quasi monstrando praeire, nihil aliud esse, nisi eidem una cum natura et essentia rerum faciendarum intelligentiam, et earum formas, atque ideas communicare gignendo. »
 
 
-[0844D] {#pl.10.0844d}
+[844D] {#pl.10.844d}
 Perstitimus hactenus in prima solutione in eo posita, quod asperioribus hisce locutionibus mitior sensus inhaereat.
 
 
-[0845A] {#pl.10.0845a}
+[845A] {#pl.10.845a}
 28. Aggredi debemus nunc solutionem alteram, quae easdem locutiones, aut certe magnam earum partem (etenim Paulini locus postrema hac explicatione se explanari non sinit) rigorose quidem accipit, sed negat eas de Verbo quatenus Verbum est, et increatum, accipi posse. Scilicet Verbum, inquiunt, in rerum mundanarum creatione corpoream quamdam speciem, eamque humanae simillimam, seu potius humanam ipsam, sed forma, et pulchritudine egregia assumpsit: atque in ea cuncta condidit, ideoque hominem, cui in eadem, quam diximus, forma se visendum praebuit, eumque allocutus est. Neque vero Adamo solum se in ea visendum obtulit, verum etiam caeteris Patriarchis, saepe etiam Prophetis ipsis, adeo ut iis crebro apparuerit eadem forma indutus, quam in creatione assumpserat, aut certe simillima aliqua, eaque constanter humana. Petavius plurimos eam in rem affert Patres, quos, si vis, consule in eo loco, quem ad paginae calcem cito, expresse allegatos 17 . Ego paucissimos seligam, Lectorem ad eumdem Petavium amandans.
 
 
-[0845B] {#pl.10.0845b}
+[845B] {#pl.10.845b}
 29. Tertullianus adversus Praxeam disputans (cap. 7) de Sermone ac Verbo divino rerum creationem exsequente 18 haec ait: « Tunc igitur etiam ipse Sermo speciem, et ornatum suum sumit, sonum, et vocem, cum dicit Deus: Fiat lux . . . At ego nihil dico de Deo inane, et vacuum prodire potuisse, ut non de inani, et vacuo prolatum; nec carere substantia, quod de tanta substantia processit, et tantas substantias fecit; fecit enim et ipse quae facta sunt per illum. Quale est, ut nihil sit ipse, sine quo nihil factum est? Ut inanis solida, et vacuus plena, et incorporalis corporalia sit operatus? Nam etsi potest aliquando quid fieri diversum ejus, per quod fit, nihil tamen potest fieri, per id quod vacuum, et inane est. Vacua et inanis res est Sermo Dei, qui Filius dictus est, qui ipse Deus cognominatus est: Et Sermo erat apud Deum, et Deus erat Sermo? Scriptum est: Non sumes nomen Dei in vanum. Hic certe est, qui in effigie Dei constitutus, non rapinam existimavit esse se aequalem Deo. In qua effigie Dei? Utique in alia, non tamen in nulla . . . Quaecumque ergo substantia Sermonis fuit, illam dico personam, et illi nomen Filii vindico, et dum Filium agnosco, secundum a Patre defendo. »
 
 
-[0845D] {#pl.10.0845d}
+[845D] {#pl.10.845d}
 Judice itaque Tertulliano, Verbum divinum cum res creavit, speciem et ornatum sumpsit, id est exteriorem quamdam, et visibilem, eamque elegantissimam speciem, et formam. Quam quidem speciem, et formam humanam fuisse indicat ille et hic ( in qua effigie: utique in alia (id est alterius generis, neque enim carnem natam assumpserat), non tamen in nulla): et saepe alibi. Sed apertissime id docet adversus Marcionem disputans: etenim haec eloquitur (lib. II, cap. 27) : « Nam et profitemur Christum semper egisse in Dei Patris nomine, ipsum ab initio conversatum, ipsum congressum cum Patriarchis, et prophetis, filium creatoris, sermonem ejus, quem ex semetipso proferendo filium fecit . . . in haec quoque dispositus est a patre, quae ut humana reprehenditis, Edicens jam inde a primordio jam inde hominem, quod erat futurus in fine. Ille est qui descendit, ille qui interrogat, ille qui postulat, ille qui jurat, etc. » Si ab initio conversatus est, si a primordio jam inde homo, quod erat futurus in fine; in creatione utique ipsa Mundi (si Tertullianum audis) homo erat. At homo propterea dici non potest, quod a primordio humanam carnem assumpserit: etenim eam sumpsit in fine temporum, Maria Sanctissima illi carnem ministrante; ergo propterea homo dici potest, quod a primordio in humana forma seu specie apparuit, in qua etiam deinceps, si Tertullianum audis, apparuit: Abrahamo scilicet, Jacobo, et patriarchis reliquis, Moysi quoque, et caeteris prophetis.
 
 
-[0846B] {#pl.10.0846b}
+[846B] {#pl.10.846b}
 30. In eumdem sensum Prudentius generatim haec docet 19 : Sed tamen et Patris specimen, quo cernere fas sit Humanis aliquando oculis concurrere promptum, Quod quamvis hebes intuitus speculamine glauco, Humentique acie potuit nebulosus adire, Quisque hominum vidisse Deum memoratur, ab ipso Infusum vidit natum, nam Filius hoc est, Quod de Patre micans se praestitit inspiciendum, Per species, quas posset homo comprehendere visu: Nam mera majestas est infinita, nec intrat Obtutus, aliquo ni se moderamine formet. Deinceps vero 20 : Quin potius scrutare Dei signacula in ipso Fonte vetustatis, percurras scrinia primi Scriptoris, quem non bardus Pater, aut Avus Augur, Fabula nec veteris famae, nec garrula nutrix, Nec sago clangore loquax, et stridula cornix Rem docuere Dei, sed coram proditus ipse, Ipse Deus trepidum mortalem mitis amico Imbuit alloquio, seque, ac sua summa retexit. Nimirum meminit Scriptor doctissimus illo Orbis principio non solum, nec sine Christo Informasse Patrem facturae plasma novellae. Fecit, ait, condens hominem Deus, et dedit olli Ora Dei, quidnam est aliud, quam dicere, solus Non erat? atque Deo Deus adsistebat agenti, Quum Dominus faceret Domini sub imagine plasma. Christus forma Patris, nos Christi forma et imago: Condimur in faciem Domini bonitate paterna. Venturo in nostram faciem post saecula Christo.
 
 
-[0846D] {#pl.10.0846d}
+[846D] {#pl.10.846d}
 31. An vero ad haec respicit Ecclesia, cum hymnum hunc canendum praecipit 21 ? Rex sempiterne Coelitum, Rerum creator omnium, Aequalis ante saecula Semper Parenti Filius. Nascente qui Mundo Faber Imaginem vultus tui Tradens Adamo, nobilem Limo jugasti spiritum. Seu, ut olim expressius legebatur: Rex sempiterne Domine, Rerum creator omnium, Qui eras ante saecula Semper cum Patre Filius. Qui Mundi in primordio Adam plasmasti hominem, Cui tuae imagini Vultum dedisti similem.
 
 
-[0847A] {#pl.10.0847a}
+[847A] {#pl.10.847a}
 32. Sed cum de his agimus, cur Leonem Magnum praetermittimus, qui generatim docet, Christum antiquissimis Patribus, ideoque Adamo Patriarcharum antiquissimo, in specie humana apparuisse, et hujus ipsius rei rationem affert elegantem? « Potuerat, inquit ille (Epist. XIII, in edit. Quesnellii XXVII, cap. 2) , omnipotentia Dei sic ad docendos, justificandosque homines apparere, quomodo et Patriarchis, et Prophetis in specie carnis apparuit, quum aut luctamen iniit, aut sermonem conseruit, cumve officia hospitalitatis non abnuit, vel etiam appositum cibum sumpsit. Sed illae imagines hujus hominis erant indices, cujus veritatem ex praecedentium Patrum stirpe sumendam, significationes mysticae nuntiabant. Et ideo Sacramentum reconciliationis nostrae ante tempora aeterna dispositum nullae implebant figurae; quia nondum supervenerat Spiritus Sanctus in Virginem, nec virtus Altissimi obumbraverat ei, ut intra intemerata viscera aedificante sibi Sapientia domum, Verbum caro fieret, et forma Dei, ac forma servi in unam conveniente personam, creator temporum nasceretur in tempore, et per quem facta sunt omnia, ipse inter omnia gigneretur. »
 
 
-[0847B] {#pl.10.0847b}
+[847B] {#pl.10.847b}
 33. Leoni adjungamus Cassianum haec tradentem (lib. IV, De incarn. cap. 9) : « Hic ergo unus est ad Patriarchas loquens, in Prophetis manens, ex Spiritu conceptus, natus ex Virgine Maria, in Mundo visus, inter homines conversatus, affigens ligno Crucis chirographum peccatorum, triumphans in semetipso, adversarias nobis inimicasque virtutes morte occidens, resurgendi fidem omnibus tribuens, gloria sui corporis corruptionem humanae carnis interimens. »
 
 
-[0847C] {#pl.10.0847c}
+[847C] {#pl.10.847c}
 34. Horum Patrum, atque in primis Prudentii vestigia premere videtur Steuchus noster Eugubinus, quem summi nominis virum norunt omnes, cum haec ait (in Cosmop. edit. Ven. Nicoli pag. 159) : « Accessit ergo Filius, ac Verbum Dei ad creationem humanam in forma, imagine, habituque humano, gerens speciosissimam divinissimamque formam, et jucundissimam, omnium humanarum formarum pulchritudinem superantem. Quam videntem, et intuentem generis nostri principem censendum est amore insanisse, creatoremque omnibus foeminis speciosiorem pene deperisse. Hanc speciem, divinamque pulchritudinem, clementissimus, formosissimusque assumens, quam erat post multa tempora usque ad carnem et ossa assumpturus, creabat hominem largiens ei speciem hanc tantam ipse primus archetypus, speciosissimus ipse, speciosissimae prolis creator. Quantam, qualemve credas fuisse primi hominis illius venustatem? quantum in ore decus, quas gratias insedisse? »
 
 
-[0848A] {#pl.10.0848a}
+[848A] {#pl.10.848a}
 35. Quid de horum opinione sentiendum sit, meum non est nunc definire. Illud certe constat, alterutra harum solutionum dissolvi quaecumque ex asperioribus illis locutionibus, quas in titulo ipso praeposui, desumuntur.
 36. Dum tamen haec moneo, nolo quemquam nostris temporibus iis uti. Etenim si quis iis uteretur, is suspicionem praeberet, ne servum putaret eum, qui jubetur, ut monitis utar vetusti illius Scriptoris, qui a multis Gregorius Thaumaturgus dicitur 22 . Hinc Nyssenus (in lib. X) Eunomium reprehendit, quod dixerit, « Filium jussione Patris fecisse quae facta sunt; dum ea pro potestate creavit. »
 
 
-[0848B] {#pl.10.0848b}
+[848B] {#pl.10.848b}
 37. Augustinus quoque dici vetat (in lib. II de Gen. ad lit. cap. 6) « juberi Filium a Patre, cum ipse sit principale Verbum Patris, per quod facta sunt omnia. Deinde quia non convenit, ut Filius quasi jussus fecisse intelligatur. » Alibi etiam haec protulit (in lib. contra Sermon. Arian. cap. 38) : « Jussum vero obaudisse Filium, antequam acciperet carnem, unde isti existiment, nescio. »
 38. Similiter Idatius (lib. III contra Varimundum) Nyssenum, cujus nuper meminimus, plane secutus, negat Filium jubente Patre fecisse quae facta sunt, cum pro potestate creaverit.
 
@@ -292,352 +291,352 @@ DISSERTATIO III. Ad verba illa cap. V (num. 100, etc.) : CONCESSIT ETIAM, UT HOM
 An non haec expressissime Ovidius protulit (lib. I Metam.) ? Sanctius his animal, mentisque capacius altae Deerat adhuc, et quod dominari in caetera posset. Natus homo est, sive hunc divino semine fecit Ille opifex rerum Mundi melioris origo, Sive recens tellus, seductaque nuper ab alto Aethere cognati retinebat semina coeli, Quam satus Japeto mixtam fluvialibus undis Finxit in effigiem moderantum cuncta Deorum.
 
 
-[0848D] {#pl.10.0848d}
+[848D] {#pl.10.848d}
 2. Et in hac quidem significatione videtur locutus Cicero, cum Paulum induxit Dei vocabulo hominem honestantem. « Deum igitur, inquit Paulus (in Somn. Scip. ), te esse scito: si quidem est Deus, qui viget, qui sentit, qui meminit, qui providet, qui tam regit, et moderatur, et movet id corpus, cui praepositus est, quam hunc mundum ille princeps Deus. »
 3. Nos ut ordine progrediamur, ad suprema quaedam capita quaestionis summam revocabimus. Primo scilicet inquiremus, an ea imago ac similitudo, quam sui nobis indidit Deus, sint duo quaedam a se diversa, an unum tantum. Quaeremus secundo, in quo posita sit haec imago et similitudo. Quibus constitutis, sequetur veluti corollarium solutio tertiae quaestionis, in qua hominis parte posita sit imago haec, et similitudo; an scilicet in corpore, an in anima. Sequetur quoque solutio quartae quaestionis, an soli homini, seu, ut expressius dicam, an soli viro, an foeminae etiam imaginem, de qua disserimus, et similitudinem indiderit Deus. Sequetur denique solutio quintae, an Angelus etiam ad similitudinem, et imaginem Dei factus sit.
 
 ### QUAESTIO PRIMA. An ea imago, et similitudo, quam nobis indidit Deus, sint duo quaedam a se diversa, an unum tantum.
 
 
-[0849A] {#pl.10.0849a}
+[849A] {#pl.10.849a}
 QUAESTIO PRIMA. An ea imago, et similitudo, quam nobis indidit Deus, sint duo quaedam a se diversa, an unum tantum.
 4. Ii, quibus placet unicam tantum modo rem hic indicari, non duas, ad hunc modum disputant. Recitemus, obsecro, statim verba ea, super quibus constituitur quaestio. Genes. I Deus Adamum creaturus haec ait (v. 26, 27) : Faciamus hominem ad imaginem, et similitudinem nostram: et praesit piscibus maris . . . Et creavit Deus hominem ad imaginem suam: ad imaginem Dei creavit illum: masculum, et foeminam fecit eos. Porro, cum haec narratio recolitur, aut similitudinis tantum, aut imaginis mentio fit, nec deinceps ea junguntur, seu repetuntur. Cur porro? nisi quia necesse non erat expressam utriusque mentionem fieri, cum unica tantummodo res sit. An de antecedente, seu assumpto dubitas? Illud statim ostendimus. Similitudinis tantummodo mentio fit versiculo I capitis V; in quo quidem loco recoluntur ea, quae versiculis 27 et 28 cap. I dicta erant. Scilicet haec in eo, quem diximus, capitis V versiculo legimus: Hic est liber generationis Adam. In die, qua creavit Deus hominem, ad similitudinem Dei fecit illum: masculum, et foeminam creavit eos, et benedixit illis. Contra Genes. cap. IX, 6, Ecclesiastici cap. XVII, et alibi etiam imago tantummodo memoratur. Sic porro habet is, quem primum allegavi, Scripturae locus, videlicet versiculus sextus capitis IX Genesis: Quicumque effuderit humanum sanguinem, fundetur sanguis illius: ad imaginem quippe Dei factus est homo. En autem ea, quae dixi, Ecclesiastici verba (cap. XVII, 1, 2) : Deus creavit de terra hominem, et secundum imaginem suam fecit illum. Et iterum convertit illum in ipsam, et secundum se vestivit illum virtute. Similiter epist. I ad Corinthios (cap. XI, 7) : Vir quidem non debet velare caput suum, quoniam imago, et gloria Dei est. Rursus in Epist. ad Coloss. cap. III (v. 10) : et induentes novum eum, qui renovatur in agnitionem, secundum imaginem ejus, qui creavit illum.
 
 
-[0849D] {#pl.10.0849d}
+[849D] {#pl.10.849d}
 5. Quid? quod expressissime in Scripturis tametsi imago, et similitudo jungantur, non aliud tamen iis vocabulis denotatur, nisi praestans quaedam similitudo. Audi, num vera eloquar. Vixit autem Adam (en quae habemus in Genesi) centum triginta annis, et genuit ad imaginem et similitudinem suam, vocavitque nomen ejus Seth (Gen. V, 3) .
 
 
-[0850A] {#pl.10.0850a}
+[850A] {#pl.10.850a}
 6. Quod si Patres adjungi vis, libenter adjungimus. Praeeat Augustinus haec tradens (Quaest. IV in Deuter.) : « Quid intersit inter similitudinem, et imaginem, quaeri solet. Sed hic non video, quid interesse voluerit, nisi aut duobus istis vocabulis unam rem significaverit, etc. »
 Alibi etiam eam imaginem Dei pro eo usurpat, quod vulgo similitudini imputant, ut deinceps dicam; haec quippe ait (in tract. in ps. LVII, n. I) : « Omnes facti ad imaginem Dei, nisi terrenis cupiditatibus conterant, quod ille formavit. . . . . (num. 3) . Et quare imaginem Caesaris creatori vestro ostendebatis, et ejus imaginem in vestris cordibus delebatis? »
 
 
-[0850B] {#pl.10.0850b}
+[850B] {#pl.10.850b}
 7. Severianus quoque Gabalitanus in eumdem sensum: « Quid est, inquit, 23 secundum imaginem? Deus est sanctus. Si nos sancti sumus, ad imaginem sumus Dei. Sancti enim, inquit, estote, quia ego sanctus sum. Deus est justus. Si justitiam persequimur, imago Dei sumus. »
 8. Similiter Ambrosius imaginem, et similitudinem Dei nobis inditam in supernaturalibus, ac moralibus virtutibus collocat (In Ps. CXVIII octon. 22) , sed ita ut similitudo ab imagine minime differat.
 9. Petrus item Chrysologus (Serm. 120) : « Ubi, inquit, delictorum morbis imago ipsa ablata conditoris . . . . . . Apostolus Paulus ad similitudinem revocat Christi, et totam ( formam ) reducit ad imaginem conditoris: » idque probat ex Apostolo dicente (Rom. XII, 2) : Nolite configurari huic saeculo, etc. Alios si optas ejusdem sententiae Patres, eos tibi praebebit Petavius (De Opif. II, 2, 10, 13) a quo sane Cyrillus Alexandrinus in eamdem sententiam affertur 24 . Joannes item Philoponus, et Origenes (De opificio sex dierum lib. II, cap. 2, n. 13) . Quibus positis concludit, « probabilius esse Mosem ambo ista nomina pro uno eodemque sumpsisse, atque ἐκ παραλλήλου, ut posterior prioris sit explicatio. »
 
 
-[0850C] {#pl.10.0850c}
+[850C] {#pl.10.850c}
 10. Praeiverat horum monita Philo (De Opific., p. 14, edit. Lugdun. ann. 1561) : quippe haec ait: « Sed quoniam non quaevis imago refert exemplar archetypum, suntque multae dissimiles; post haec verba, juxta imaginem, additum est significantius, et similitudinem, ut intelligatur exactum sigillum formam habens evidentissimam. »
 
 
-[0850D] {#pl.10.0850d}
+[850D] {#pl.10.850d}
 11. Contra sentiunt alii, monentque hoc inter eam, de qua agimus, imaginem, et similitudinem apparere discrimen: vel quod expressiorem atque exactiorem similitudinem exposcat imago, id innuente Augustino 25 , et expressissime tradente Hieronymo Areno 26 : vel quod imago corpus spectet, similitudo animam, ut opinatur Irenaeus (Lib. V, cap. 6) : vel quod naturalia dona Adamo collata imago indicet, similitudo vero supernaturalia. Hinc imaginem, si hos audimus, retinuit admisso peccato; at similitudinem Adamus amisit. Ut in veteribus Patribus consistamus, Chrysostomum, Severianum Gabalitanum, Cyrillum Alexandrinum, Augustinum denique libro VI de Gen. ad litteram cap. 27 allegat Calmetus (In locum hunc Geneseos) . Addere poterat tum alios multos, tum certe Origenem, et Scriptorem nostrum, quos deinceps adducemus; Paulinum quoque Nolanum, Nyssenum, Maximum Martyrem, aliosque non paucos, quos recenset, eorum loca allegans Petavius (De Opif., lib. II, cap. 2, n. 13) . In primis id copiosissime exsequitur auctor libri de Spiritu, et Anima 27 , qui exstat inter opera Augustini. Nec praetereas volo Alchuvinum, qui luculenter ipse quoque ea de re agit 28 .
 
 ### QUAESTIO SECUNDA. In quo posita sit haec, de qua agimus, imago, et similitudo.
 
 
-[0851B] {#pl.10.0851b}
+[851B] {#pl.10.851b}
 QUAESTIO SECUNDA. In quo posita sit haec, de qua agimus, imago, et similitudo.
 12. Quam vetusta sit quaestio haec, pariterque quam difficilis sit ad solvendum, ex iis, quae tradit Epiphanius, facile assequimur. Scilicet tam in libro, in quo adversus haereses disputat 29 , quam in Ancorato ea de re agit, et doctorum sententias ea super controversia summatim exponit, illud concludens, « non esse ullo modo definiendum, aut affirmandum, quanam in parte imago illa consistat: sed tamen fatendum esse inesse in homine, ne divinum beneficium tollamus e medio, ac Dei auctoritati diffidamus (Haeres. 70 n. 2) . » Hinc, eo judice, Audiani eam, de qua agimus, imaginem in corpore collocantes, « cum in hac parte majore, quam par sit, contentionis studio ducantur, ab Ecclesiastica traditione ac doctrina recedunt. Quae cum omnes homines, Dei ad imaginem creatos esse fateatur, nullam tamen partem definit, in qua istius modi imaginis ratio collocanda videatur. » Rejicit deinde eos, « quibus placet, nec in anima, nec in corpore sitam imaginem, sed sola virtute contineri: » eos quoque, « qui non virtutem, sed baptismum, et quae in ea confertur gratiam esse aiunt. » Et haec demum statuit: « Ita porro credendum est, imaginem in homine reperiri, ut in toto maxime, nec simpliciter resideat. Caeterum ubinam illa maxime sit, et qua parte compleatur, quod dictum est, ad imaginem, Deus novit, qui singulari hoc imaginis suae beneficio hominum genus afficere voluit. »
 
 
-[0852A] {#pl.10.0852a}
+[852A] {#pl.10.852a}
 13. Epiphanii opinio paucis placuit, ideoque diligentius exquisierunt, in quo consultius videretur imaginem eam, et similitudinem collocare. In superiore quaestione diximus, nonnullos Patres eamdem imaginem in donis naturalibus nobis tributis constituisse, similitudinem vero in supernaturalibus. His adjungite non modo eum, quem illustramus, Scriptorem; etenim manifesto id tradit in iis, quae dissertationi huic praeposui, verbis: « Concessit etiam, ut homo Dei imaginem portaret in terris, daturus post ea similitudinem, si imago servaretur illaesa, » etc.; verum etiam Origenem, quem plane sequi videtur scriptor noster; quippe haec litterarum monumentis tradidit 30 : « Hoc namque indicat Moyses ante omnes, cum primam conditionem hominis enarrat dicens: et dixit Deus: Faciamus hominem ad imaginem, et similitudinem nostram. Tunc deinde addit: Et fecit Deus hominem, ad Dei imaginem fecit illum, masculum et foeminam fecit eos, et benedixit eos. Hoc ergo quod dixit, ad imaginem Dei fecit eum, et de similitudine siluit, non aliud indicat, nisi quod imaginis quidem dignitatem in prima conditione percepit, similitudinis vero perfectio in consummatione servata est: scilicet ut ipse sibi eam propriae industriae studiis ex Dei imitatione conscisceret, cum possibilitate sibi perfectionis in initiis data per imaginis dignitatem, in fine demum per operum expletionem perfectam sibi ipse similitudinem consummaret. Sed apertius haec, et evidentius ita se habere, Joannes Apostolus definit hoc modo pronuntians: Filioli, nondum scimus, quid futuri simus: si vero revelatum nobis fuerit de Salvatore, sine dubio dicetis: similes ei erimus. Per quod certissime indicat et finem omnium, quem adhuc sibi dicit ignotum, et similitudinem Dei sperandam, quae promeritorum perfectione praestabitur. Ipse quoque Dominus in Evangelio haec eadem non solum futura, verum etiam sui intercessione futura, designat, dum ipse hoc a Patre discipulis suis impetrare dignatur dicens: Pater, volo, ut ubi ego sum, et isti sint mecum, et sicut ego, et tu unum sumus, ita et isti in nobis unum sint. In quo jam videtur ipsa similitudo (si dici potest) proficere; et ex simili unum jam fieri, pro eo sine dubio quod in consummatione, vel fine omnia, et in omnibus Deus est. »
 
 
-[0853A] {#pl.10.0853a}
+[853A] {#pl.10.853a}
 14. Volunt itaque hi duo Scriptores, similitudinem, de qua loquimur, esse beatitudinem per virtutum exsecutionem in coelis obtinendam, qua quidem, si jus spectes, se privavit peccando Adam; quamquam divina pietate excitatus, illud ipsum jus deinceps recuperavit.
 15. Alii porro (quod jam dixi (Quaestione I, n. 11) ) hanc ipsam similitudinem, non in beatitudinis post mortem assecutione, verum in virtutibus, quas in hac ipsa possidemus, collocant: quod rigidior Scholasticus suorum vocabulorum libertate usus his verbis facile exprimeret: « Similitudinem Dei nobis inditam non consistere in beatitudine ultimata, et in patria: sed inchoata, et in via; seu, si vis, in semine coelestis beatitudinis » (sic enim virtutes appellant), non in ipsa beatitudine, veluti in fructu. Sed hi ipsi non omnino conveniunt: aliqui enim (quod ante ex Epiphanio notavimus) in virtute (id est in morali, et naturali virtute 31 , alii in baptismo, et in gratia in eo collata, ideoque in supernaturali virtute, collocant 32 . Quin etiam nonnulli similitudinem hanc angustioribus limitibus coarctare videntur, dum eam restringunt ad virtutum genus, quod negativum Scholastici appellant, id est ad illud, quod malorum fugam sibi statuit pro objecto; illud vero virtutum genus, quod bona prosequitur, imagini vindicant. Ad hunc certe modum interpretantur nonnulla verba illa Ambrosii (De bono mortis cap. 5, n. 17) : « Fugiamus ergo haec mala, et transformemus animam nostram ad illam imaginem Dei, et similitudinem. Fuga malorum similitudo Dei est, et virtutibus imago Dei acquiritur. Ideo qui nos pinxit, quasi auctor pinxit virtutum coloribus. »
 
 
-[0853C] {#pl.10.0853c}
+[853C] {#pl.10.853c}
 16. In virtutibus quoque supernaturalibus eamdem similitudinem statuit Chrysostomus, cujus locum in paginae calce noto. 33 . Severianus quoque 34 , et auctor libelli, qui instructio Sacerdotis inscribitur, sive Bernardus is sit, sive alius probatissimus sane auctor: etenim haec litteris commendavit 35 : « Creavit te, cum non esses; recreavit, cum perditus esses: creavit, ut esses particeps beatitudinis suae; recreavit, ne post lapsum permaneres exsors patriae, et exsors felicitatis aeternae: creavit te ad imaginem, et similitudinem suam; ad imaginem, conferens tibi naturalia; ad similitudinem, largiens gratuita, ut mente excelleres, et omnia irrationalia ratione vinceres: Pronaque cum spectent animantia caetera terram, Os homini sublime dedit, coelumque videre Jussit, et erectos ad sidera tollere vultus;
 
 
-[0853D] {#pl.10.0853d}
+[853D] {#pl.10.853d}
 « Ut semper respiciens sursum, creatorem tuum in mente haberes, et originem tuam incessanter ad animum revocares. Fecit enim te, ut dictum est, ad imaginem suam, et similitudinem Deus: ad imaginem, ut haberes memoriam, intellectum, discretionem, et caetera naturalia; ad similitudinem, ut haberes innocentiam, justitiam, et alia gratuita; ad imaginem in cognitione veritatis, ad similitudinem in amore virtutis. Vel certe factus es ad imaginem Dei collatis tibi omnibus istis; ad similitudinem secundum essentiam deitatis factus es immortalis, et indivisibilis. »
 
 
-[0854A] {#pl.10.0854a}
+[854A] {#pl.10.854a}
 17. Ex quibus postremis verbis palam assequeris, approbare illum quidem sententiam eorum, qui imaginem Dei homini impressam in naturalibus donis collocant, similitudinem vero in supernaturali virtute; non eorum tamen improbare sententiam, qui in alia re statuunt. At priorem illam sententiam apertissime Bernardus excipit (si tamen Bernardo Meditationum librum tribuis), dum haec ait 36 : « Utere igitur te ipso velut Dei templo propter illud, quod in te est simile Deo. Honor siquidem Deo summus est, illum venerari, et imitari. Imitaris, si pius es, » etc.
 
 
-[0854B] {#pl.10.0854b}
+[854B] {#pl.10.854b}
 18. Allegatos videbis in hanc sententiam nonnullos Scripturae locos, veluti illum Levitici (Cap. XI, 44) ; Sancti estote, quoniam ego Sanctus sum, aliosque etiam. Sed praestare mihi videtur locus ille Matthaei (cap. V, 44, 45) : Diligite inimicos vestros; benefacite his, qui oderunt vos: et orate pro persequentibus, et calumniantibus vos; ut sitis filii Patris vestri, qui in coelis est; id est, ut recte interpretatur Petavius (De Opific. lib. II, 2, 10) , « ut sitis similes Patris vestri, qui in coelis est. »
 
 
-[0854C] {#pl.10.0854c}
+[854C] {#pl.10.854c}
 Et in hanc quidem opinionem ii omnes fere consentiunt, qui similitudinem ab imagine Dei nobis impressa separant.
 19. Ut ad imaginem Dei nobis inditam veniam, sex ea de re opinionum genera, et veluti suprema capita video. Nonnulli scilicet in corporeo aliquo eam imaginem positam voluere. Alii in attributo aliquo spirituali, quo homo cum Deo conveniat, eaque de causa ad imaginem illius sit. Id designare dum student, explicareque, in varias sententias abeunt, e quibus potissimas deinceps expendam. Alii in similitudine expressiori collocant, quam hominem inter, et Deum sive in sua natura inspectum, sive quatenus trinus est, aut quatenus expers peccati est, aut demum quatenus beatus est, statuunt. Alii in eo, quod sicut Deus perfectissimum ens est, ita homo perfectissima creatura. Alii imaginem hanc in Christo perquirunt; monentque, ideo Adamum Deo similem, et ad illius imaginem fuisse dictum, quia conditus est similis Christo, ideoque Deo non in sua natura spirituali inspecto, sed quatenus carnem assumpsit, aut apparentem, quum hominem condidit, illique deinceps, et Patriarchis, et prophetis apparuit; aut realem, ac substantialem, cum in purissimo Mariae Virginis utero incarnatus est. Alii demum hanc imaginem fatentur quidem in homine esse, sed in quo posita sit, se ignorare asserunt.
 
 
-[0855A] {#pl.10.0855a}
+[855A] {#pl.10.855a}
 20. Ut a primo sententiarum capite exordiamur, Audiani, referente Epiphanio (Haeres. 70 num. 2) , « quod ad imaginem Dei creatus Adamus dicitur, praefracte referendum ad corpus existimabant. Cum enim scriptum sit: Faciamus hominem ad imaginem nostram, et similitudinem, statim illud subjicitur: Deum sumpto de terra pulvere hominem fabricasse. Cum igitur hominem de terra formatum asserat, vides totum illud e terra conflatum verissime hominem vocari. Ex quo sequitur de terreno illo praedictum, fore, ut ad imaginem Dei conderetur.
 
 
-[0855B] {#pl.10.0855b}
+[855B] {#pl.10.855b}
 Audianos hac in re secuti sunt Anthropomorphitae ea similitudine innixi, quam divinum inter, et humanum corpus inesse fingebant.
 21. Sed haec quis ferat? An Deus in humano corpore sui imaginem imprimet, qui prorsus spiritualis est, et corporea quavis mole carens? Ea quae adversus Anthropomorphitas Theologi disputant, sententiam hanc tam vehementer evertunt, ut in ea refellenda consistere non sit opus. Tantummodo itaque hic Augustinum afferam, ne videar Optimi Doctoris auctoritatem contemnere: « Vos autem fratres, inquit ille (Enarrat. in ps. XLVIII, n. 11) , considerate vos homines factos ad imaginem, et similitudinem Dei. Imago Dei intus est, non est in corpore, non est in auribus istis, quas videtis, et oculis, et naribus, et palato, et manibus, et pedibus; sed est facta tamen; ubi est intellectus, ubi est mens, ubi ratio investigandae veritatis, ubi est fides, ubi est spes vestra, ubi charitas vestra, ibi habet Deus imaginem suam. »
 
 
-[0855C] {#pl.10.0855c}
+[855C] {#pl.10.855c}
 Et alibi (Enarrat. in ps. LIV, n. 3) : « Porro autem, Charissimi, meminisse debemus, ad imaginem Dei nos esse factos, nec alibi quam in ipso intellectu. Nam in multis rebus a bestiis superamur: ubi autem homo ad imaginem Dei factum se novit, ibi aliquid in se agnoscit amplius esse, quam datum est pecoribus. Consideratis vero omnibus rebus, quas habet homo, invenit se eo proprie discretum a pecore, quod ipse habeat intellectum. » Sed et illam opinionem adversus Audianos disserens Epiphanius a verisimilitudine remotissimam ostendit (Haeres. 70, n. 2) . Id quoque peragit Theodoretus (Quaest. 20 in Genes.) , et brevissime Zeno (lib. II, tract. 19, 20, pag. 206, 207 Edit. Veron. Ballerin.) . Posse tamen aliquo modo etiam corpus humanum ad imaginem Dei factum videri, docet Petavius (De Opif. lib. II, 2, 3) , et vadem Augustinum affert, cujus verba deinceps adducam (n. 47) , ac Damascenum (Eclog. litter. A, n. 72) .
 
 
-[0856A] {#pl.10.0856a}
+[856A] {#pl.10.856a}
 22. Ut ad eos gradum faciam, qui eamdem imaginem in attributo aliquo spirituali, quo homo cum Deo conveniat, eaque de causa illi similis sit, sitam volunt, eam in virtute non pauci collocant, atque in hanc opinionem facile eos deduces Patres, quos allegat Petavius, numero 10 et 11 capitis 2 libri II de opificio sex dierum. Sunt porro Ambrosius (De bono mortis cap. 5, n. 17) tum in eo, quem jam allegavi (n. 15) , loco, tum etiam alibi haec tradens (In cap. XII Lucae lib. X) : « Solus enim Christus est plena imago Dei, propter expressam in se paternae claritudinis unitatem. Justus autem homo ad imaginem Dei est, si propter imitandam divinae conversationis similitudinem, mundum hunc Dei cognitione contemnat; voluntatesque terrenas verbi perceptione despiciat, quo alimur in vitam; unde et corpus Christi edimus, ut vitae aeternae possimus esse participes: » Chrysostomus, Severianus Gabalitanus (Orat. V de mundi creatione n. 4, pag. 484 tom. VI edition. Montfaucon.) , auctor homiliae, quae sic inscribitur: quod homo imaginem Dei per peccatum abjecit, Cyrillus Alexandrinus, et Gelasius historiae Nicaeni Concilii auctor 37 . Diligentissime porro, et copiose eamdem sententiam exponit, et approbat Theodoretus, quem legas opto (Quaest. XX in Genesim) .
 
 
-[0856B] {#pl.10.0856b}
+[856B] {#pl.10.856b}
 23. His adjunge Hieronymum Aretinum, quem antea etiam allegavi. En vero quae tradit 38 hic auctor, ut nobis persuadeat, imaginem Dei in remotione a peccatis, et, ut ipsis hujusce auctoris verbis utar, in munditia esse positam. Explicans verba illa Christi: beati mundi corde, quoniam ipsi Deum videbunt; haec de imagine Dei homini impressa docet: « Munditia cordis sexto loco ponitur, quia sexto die homo conditus est ad imaginem Dei; haec enim munditia est imago Dei, qua clare Deum omnibus perturbationibus remotis, et omni caligine vitiorum remota videmus; quoniam illi dicuntur mundo corde, qui exutis omnibus medullis 39 secularium rerum, intuitum mentis in solo Deo contemplando figunt. Haec imago obtenebrata erat in homine per culpam, sed modo reformata est per gratiam Dei. Et nunc in sexta die, id est in sexta aetate iterum factus est homo ad imaginem Dei. Haec contemplatio, Dei imago est, quia per eam nobis Deum imaginamur, et quasi per imaginem videmus Deum, quando merito plus aliis sequimur; quia nisi praecedat mundum cor in homine, non creatur ( imago ). » Sententiam hanc minime improbo: etenim in iis quaestionibus, in quibus multum ambiguitatis in voce ipsa, illiusque usurpatione inest, significationes valde dissitas eidem voci tribuere possumus. Hoc tamen videtur explicatio illa habere incommodi, quod imagini tribuit, quod Viri clarissimi, adeoque ipse Hieronymus Aretinus, Similitudini tribuunt. Et paucos sane invenies, qui Dei imaginem ab initio homini impressam, per peccatum abolitam affirment.
 
 
-[0857A] {#pl.10.0857a}
+[857A] {#pl.10.857a}
 Hinc Augustinus quod in capite 27 et 28 lib. VI de Genesi ad litteram de imagine Dei per peccatum deperdita dixerat, ad hunc modum imminuit, et veluti emendat (lib. II retract. c. 24) : « In sexto libro quod dixi, Adam imaginem Dei, secundum quam factus est, perdidisse peccato, non sic accipiendum est, tanquam in eo nulla remanserit, sed quod tam deformis ut reformatione opus haberet. »
 Rationem vero hujusce suae persuasionis adducit, cum monet in aliquo perenni, et semper duraturo eam, de qua agimus, imaginem esse collocandam (lib. XIV de Trinit. cap. 3, num. 4) : « Absit autem, inquit, ut cum animae natura sit immortalis, nec ab initio quo creata est, unquam deinceps esse desistat, id quo nihil melius habet, non cum ejus immortalitate perduret. Quid vero melius in ejus natura creatum est, quam quod ad sui Creatoris imaginem facta est? Non igitur in fidei retentione, contemplatione, dilectione, quae non erit semper, sed in eo quod semper erit, invenienda est, quam dici oporteat, imaginem Dei. »
 
 
-[0857B] {#pl.10.0857b}
+[857B] {#pl.10.857b}
 24. Sed alii non in accidentalibus, ut ita appellem, qualitatibus his collocant, sed in essentialibus; differunt autem, dum hoc ipsum definire student, et stabilire. Atque in spiritu ipso, seu anima hominis non pauci eam imaginem statuunt. At minime conveniunt, num in intelligentia, num in voluntate, num in utroque eadem imago sit collocanda.
 
 
-[0857C] {#pl.10.0857c}
+[857C] {#pl.10.857c}
 Haec docet, Gelenio interprete, Philo (De opific. pag. 13 edit. Lugdun. anni 1561) : « Dicitur imago juxta mentem rectricem animae: ad illud enim singulare, ceu archetypum in unoquoque mens effigiata, est quodammodo Deus ejus, qui ipsam circumfert. » Philonem sequi videtur Clemens Alexandrinus (lib. VI Strom.) « hominem monens ad Dei imaginem esse factum, non propter structurae suae figuram, sed quoniam uti Deus ratione molitur omnia, sic homo qui perfecta cogitatione praeditus est, ex rationali facultate bonas, et honestas actiones exsequitur. » Affinia tradit Zeno (lib. II, tra. 19, 20) .
 25. Eidem opinioni accedit Augustinus (lib. XII de Civitate cap. 23) ; quippe postquam retulit verba illa: « fecit ergo Deus hominem ad imaginem, et similitudinem suam, » haec subjicit: « talem quippe illi animam creavit, qua per rationem atque intelligentiam omnibus esset praestantior animalibus terrestribus, et natatilibus, et volatilibus, quae mentem hujusmodi non haberent.
 
 
-[0857D] {#pl.10.0857d}
+[857D] {#pl.10.857d}
 Alibi brevius, sed non minus expresse (Tract. III in Joan.) : « Non distas a pecore, nisi intellectu: noli aliunde gloriari . . . . Unde ergo melior es? Ex imagine Dei. Ubi imago Dei? In mente, in intellectu. »
 
 
-[0858A] {#pl.10.0858a}
+[858A] {#pl.10.858a}
 26. Prudentium, quem deinceps allegabimus, in eamdem sententiam merito adduces; Theodoretum quoque, seu, ut aptius loquar, eos, quos Theodoretus allegat, qui collocabant in potestate judicandi homini tributa, eam, de qua disputamus, imaginem. Nimirum si penitus eorum sensa perpendas, facile ad intelligentiam, seu ad intelligendi, discernendique potestatem ac vim opinio ea deducitur. Quod si pronuntiat Theodoretus, non esse plane similem Divinae intelligentiae humanam intelligentiam 40 , quis ea de re ambigat? Sed aliud est esse utcumque Deo similem in intelligentia ipsa hominem, aliud esse prorsus similem. Postremum hoc, quod merito rejicit Theodoretus, et nos rejicimus; primum facile admittimus. Sed quaecumque senserit Theodoretus, eam sane, quam hic proposuimus opinionem si quis alterius, nec recentis, nec contemnendi Scriptoris auctoritate confirmare cupiat, atque illustrare, adeat, obsecro, quae auctor libri de Spiritu, et Anima ea de re tradit (cap. 36) . Consulat autem rogo editionem Patrum S. Mauri (In append. tomi VI Augustin. pag. 35) ; nam in margine capitis 36, quod allego, citata inveniet nonnulla Bernardi loca, ex quibus Scriptor iste exscripsisse videtur quae ea de re docet.
 
 
-[0858B] {#pl.10.0858b}
+[858B] {#pl.10.858b}
 27. In Voluntate porro constituunt eamdem imaginem qui in libertate collocant. Atque his favet Tertullianus haec docens (lib. II contra Marcion. cap. 5) : « Liberum, et sui arbitrii, et suae potestatis invenio hominem a Deo institutum: nullam magis imaginem, et similitudinem Dei in illo animadvertens, quam ejusmodi status formam. » Et deinceps (cap. 6) : « Oportebat imaginem, et similitudinem Dei liberi arbitrii, et suae potestatis institui, in qua hoc ipsum imago, et similitudo Dei deputaretur; arbitrii scilicet libertas, et potestas. »
 
 
-[0858C] {#pl.10.0858c}
+[858C] {#pl.10.858c}
 28. Hieronymus quoque haec scribens 41 : « Solus Deus est, in quem peccatum non cadit. Caetera cum sint liberi arbitrii (juxta quod et homo ad imaginem, et similitudinem Dei factus est), in utramque partem, suam possunt flectere voluntatem. »
 Titus Bostrensis similiter haec elocutus (lib. II contra Manich.) : « Hominem Deus honoravit, fabricans eum ad imaginem suam: ut sicut ipse libertate naturae bonus est, sic homo libertate propositi imitator Dei esset, non abstinens a peccato, quia desit naturae ipsi potestas, sed libertate propositi virtutem honorans. »
 
 
-[0858D] {#pl.10.0858d}
+[858D] {#pl.10.858d}
 29. An non vero imaginem Dei, de qua disserimus, in libertate statuit Macarius, quando haec docet (Hom. 15) ? « Tu vero propterea es ad imaginem, et similitudinem Dei, quoniam uti Deus sui juris, ac potestatis est, et quod vult facit . . . . . ita etiam tu potestatis es tuae, » etc.
 30. Marius Victor horum numero sociandus est: quippe haec Deum loquentem inducit: Nunc hominem faciamus, ait, qui regnet in orbe, Et sit imago Dei: similem decet esse creanti Liber ad arbitrium fruitur qui mente creatis.
 
 
-[0859A] {#pl.10.0859a}
+[859A] {#pl.10.859a}
 31. Hos sequuntur Damascenus, et Bernardus. Horum primus haec ait (Lib. III de fide Orthod. cap. 12) : « Cum ad imaginem beatae, et supersubstantialis divinitatis homo sit factus, sit autem divina natura per se libera, suique juris, ac voluntate praedita, consequens est hominem velut ipsius imaginem liberum esse natura sua, et voluntate praeditum. » Bernardus vero (de Grat. et Lib. arbitrio cap. 9, num. 18) monet, in libertate arbitrii imaginem Dei esse positam.
 32. In intelligentia porro potissimum; sed et in libertate etiam eamdem imaginem ponere videtur Ambrosius haec scriptis mandans (Hexam. cap. 8, alias n. 45) : « Non ergo caro potest esse ad imaginem Dei, sed anima nostra, quae libera est, et diffusis cogitationibus, atque consiliis huc atque illuc vagatur, quae considerando spectat omnia. Ecce nunc sumus in Italia, et cogitamus ea, quae ad Orientales, aut Occidentales partes spectare videntur, et cum illis versari videmur, qui in Perside sunt constituti, et illos videmus, qui degunt in Africa, si quos cognitos nobis ea terra susceperit: sequimur proficiscentes, inhaeremus peregrinantibus, copulamur absentibus, alloquimur separatos, defunctos quoque ad colloquium resuscitamus, eosque, ut viventes, complectimur, et tenemus, et vitae officia his, usumque deferimus. Ea igitur est ad imaginem Dei, quae non corporeo aestimatur, sed mentis vigore: quae absentes videt, transmarina visu obit, percurrit adspectu, scrutatur abdita, huc, atque illuc uno momento sensus suos per totius Orbis fines, et mundi secreta circumfert: quae Deo jungitur, Christo adhaeret, descendit in Infernum, atque adscendit, libera versatur in coelo. Denique audi dicentem: nostra autem conversatio in coelis est. »
 
 
-[0859C] {#pl.10.0859c}
+[859C] {#pl.10.859c}
 In eamdem opinionem facile deduces auctorem instructionis sacerdotis, sive Bernardus is sit, sive alius quispiam, quem num. 16 allegavi. Ad imaginem, ut haberes memoriam, etc.
 33. In eximia exsistendi in corpore, illudque animandi, et praeclarissime agendi ratione eamdem imaginem invenit auctor libri de Spiritu, et Anima, qui pridem Augustino tribuebatur. Atque illius quidem ingeniosa monita referre placet, ut ea scilicet expendat lector, conferatque cum iis scriptoribus, quos in hujus opusculi margine PP. S. Mauri allegant (Cap. 35) . « Nec ob hoc solum quidem, quod ad consilium sanctae Trinitatis sic excellenter a Conditore conditus homo est, sed etiam quod ad imaginem, et similitudinem suam Creator omnium eum creavit, quod nulli alteri ex creaturis donavit. Quae imago diligentius in interioris hominis dignitate, et nobilitate est consideranda. Primo quidem quod sicuti Deus unus semper ubique totus est, omnia vivificans, movens, et gubernans, sicut Apostolus ait (Actor. cap. XVII, 28) , quod in eo vivimus, movemur, et sumus, sic anima in suo corpore ubique tota viget, vivificans illud, movens, et gubernans. Nec enim in majoribus corporis sui membris major est, et in minoribus minor; sed in minimis tota est, et in maximis tota. Sic infusa est corpori, ut non per membrorum partes partibus sit divisa. Nam in quolibet loco pars corporis percutitur, tota dolet. Miro autem modo una eademque vivificatione membris praesidens, cum ipsa per naturam non sit diversa, per corpus tamen agit diversa. Ipsa quippe est, quae per oculos videt, audit per aures, per nares odoratur, per os gustat, per membra omnia tangit; et tangendo, lene ab aspero discernit; et cum non sit diversa, per sensus tamen operatur diversa. Ex qua re intelligitur, quod ita est anima secundum suum modum in suo corpore, sicut Deus est in suo Mundo. Interius siquidem, et exterius; superius, et inferius est: regendo superior, portando inferior, replendo interior, circumdando exterior. Sic est intus, ut extra sit; sic circumdat, ut penetret; sic praesidet, ut portet; sic portat, ut praesideat. Et sicut Deus nec crescentibus creaturis crescit, nec decrescentibus decrescit: sic anima nec minutis membris minuitur, nec adauctis augetur. Haec est imago, sive similitudo omnipotentis Dei, quam anima habet in se. »
 
 
-[0860C] {#pl.10.0860c}
+[860C] {#pl.10.860c}
 34. Eadem prorsus monuit auctor libri de dignitate conditionis humanae, qui diu Ambrosius creditus est, dum haec scriptis tradidit 42 : « Sicut Deus unus semper ubique totus est, omnia vivificans, omnia movens, et gubernans: sic anima in suo corpore ubique tota viget, vivificans, movens illud, et gubernans. »
 35. Aeternitatem animae, dum alios recenset titulos, aut ipsissimos scilicet, quos antea descripsimus, aut iis prorsus affines, in quibus etiam eam quam dicimus, imaginem statuit, commemorat Prudentius, haec scriptis mandans 43 : Est similis saeclis quod non consumitur ullis, Quod sapiens, justique capax, reginaque rerum Imperat, antevidet, perpendit, praecavet, instat, Verborum, morumque opifex, instructaque mille Artibus, et coelum sensu percurrere docta: His animam similem sibi conditor effigiavit.
 
 
-[0860D] {#pl.10.0860d}
+[860D] {#pl.10.860d}
 Atque cum laude quidem, ac merito haec junxit Prudentius. Etenim si unumquodque horum attributorum seorsum sumpseris, minime videntur idonea, ut Dei imaginem in anima constituant. Et sane si haec attendas, Deo similiorem Angelum prae homine dices, quippe clarius elucent ista in Angelo, quam in homine. Tamen num Angelo impressa sit ea, de qua agimus, Dei imago, merito dubitatur. Quid? quod, si de aeternitate disputamus, non ea est hujusmodi, ut per se sola Dei similem faciat. An non materiam, qua empyreum constat, aeternum duraturam facimus? Quis tamen Dei similem illam dicat, aut Dei imaginem in ea collocet? Daemones ipsi, et animae quae in inferis cruciantur, perpetuo perstabunt. An similes propterea Deo?
 
 
-[0861A] {#pl.10.0861a}
+[861A] {#pl.10.861a}
 Atque haec quidem ipsa adhibe, si vis, si forte quispiam Fausti Regiensis, et Maximi martyris auctoritate suffultus 44 , eam, quam dicimus, Dei imaginem in aeternitate collocet.
 36. In potentia construendi stabiliendique aedificia alii collocarunt: quorum sententiam et expositam, descriptamque, et rejectam pariter vidi ad hunc modum 45 : » Reperiuntur et alia, in quibus homo Deum imitatur. Siquidem ad imitationem Dei Creatoris homo construit domos, parietes, civitates, portus, naves, navalia, currus, et alia infinita, veluti imagines, et figuras coeli, solis, lunae, et stellarum, item hominum, et animalium irrationalium formas; infinita tamen est in ratione condendi diversitas. Nam Deus omnium ex iis, quae sunt, et non sunt, creat, idque sine labore, et tempore: quia simul atque voluerit, producit quod ei placuerit. Homo vero materia opus habet, indiget instrumentis, consilio, tempore, et labore, ac solidis artibus ad opus construendum. Siquidem architectus indiget fabro aerario, faber autem aerarius metallis, et carbonibus: similiter et omnes qui ligna caedunt, iis qui plantas, aut terram excolunt. Atque hoc pacto ars unaquaeque ab aliis artibus usum earum mutuatur: verumtamen homo, dum ita quippiam construit, imitatur quodammodo creatorem, velut imago archetypum. Imago enim archetypi figuram habet: verum quum membrorum speciem habeat, actiones tamen non habet. Caret enim anima, per quam movetur corpus. »
 
 
-[0861C] {#pl.10.0861c}
+[861C] {#pl.10.861c}
 37. Collocant alii in similitudine cum Trinitate Sanctissima. At quum eamdem similitudinem studiosius designare contendunt, aliquantum dissident. Nonnulli qui Damascenum allegant 46 (quam recte, viderint alii), alias quidem rationes afferunt, sed hanc pariter, quod divinas processiones Adam sit imitatus: et quod ipse non sit genitus, Abel genitus, Heva processerit. Auctor vero libri de Spiritu, et Anima, quem antea etiam allegavi, paulo aliter rem proponit, monetque duas imagines Sanctae Trinitatis posse in anima considerari: primam in eo, quod sicut Deus est, vivit, et sapit, ita anima secundum suum modum est, vivit, et sapit. (Qua in re convenit prorsus auctor libelli de Dignitate conditionis humanae, haec expressissime docens: Sicut Deus est, vivit, et sapit, ita anima secundum suum modum est, vivit, et sapit. ) Secundam in variis convenientiis, quas habet anima cum Trinitate Sanctissima. Postremum hoc, quod fusius auctor ille prosequitur, iisdem verbis exponere placet, quibus ille enarrat (cap. 35) : « Quamdam etiam sanctae Trinitatis habet imaginem: primo in eo quod sicut Deus est, vivit, et sapit, ita anima secundum suum modum est, vivit, et sapit. Est quoque et alia Trinitas in ea; quia ad imaginem perfectae quidem, et summae Trinitatis, quae est in Patre, et Filio, et Spiritu Sancto, condita est. Et licet unius sit naturae anima, tres tamen in se vires habet, id est intellectum, voluntatem, et memoriam; quod idem, licet aliis verbis, in Evangelio designatur, cum dicitur: diliges Dominum Deum tuum ex toto corde tuo, et ex tota anima tua, et ex tota mente tua; id est ex toto intellectu tuo, et ex tota voluntate tua, et ex tota memoria tua. Nam sicut ex Patre generatur Filius, et ex Patre, Filioque procedit Spiritus Sanctus, ita ex intellectu generatur voluntas, et ex his ambobus procedit memoria, sicut facile a sapiente quolibet potest intelligi. Nec enim anima perfecta potest esse sine his tribus, nec horum trium aliquod sine aliis duobus integrum constat, quantum ad suam pertinet habitudinem. Et sicut Deus Pater, Deus Filius, Deus Spiritus Sanctus; non tamen tres Dii, sed unus Deus, et tres personae; ita anima intellectus, anima voluntas, anima memoria, non tamen tres animae in uno corpore, sed anima una, et tres vires. Atque in his tribus divinam imaginem gerit mirabiliter in sua natura noster interior homo, et ex his quasi excellentioribus animae viribus jubemur diligere Conditorem, ut in quantum intelligitur, diligatur, et in quantum diligitur, semper in memoria habeatur. Nec solum sufficit de eo intellectus, nisi fiat in amore ejus voluntas. Imo nec haec duo sufficiunt, nisi memoria addatur, qua semper in mente intelligentis, et diligentis maneat Deus: Ut sicut nullum potest esse momentum, quo homo non utatur, vel fruatur Dei bonitate, et misericordia; ita nullum sit momentum, quo praesentem non habeat eum in memoria. Et ideo mihi juste videtur dictum, nostrum interiorem hominem esse imaginem Dei. » In hac ipsa postrema descriptione congruit auctor libelli, qui de Dignitate hominis inscribitur, et aliquando Ambrosio (quod jam diximus) tributus est. De cujus quidem libelli auctore vide quae ad num. 34 tradidimus.
 
 
-[0862D] {#pl.10.0862d}
+[862D] {#pl.10.862d}
 38. Augustinus autem, et Theodoretus diu ante hos Scriptores idem ipsum argumentum persequuntur. In eo vero illam, de qua agimus, animae cum Trinitate Sanctissima similitudinem collocat Augustinus 47 , ut divinis Personis haec tria respondeant, mens, amor, et notitia, seu cognitio. Vel memoria, intelligentia, voluntas.
 39. Eam, de qua agimus, similitudinem, per similitudinem, quam habet homo cum Trinitate Sanctissima, pariter explicat Hieronymus Aretinus 48 , et eadem fere, atque Augustinus, proponit. En quae tradit ille (In serm. in Domin. XX post Pentecost.) : « Cum autem dixit similitudinem, hic addit nostram, referens similitudinem ad Trinitatem, quoniam in homine est quaedam similitudo Trinitatis: creavit namque Deus tria in homine, memoriam, intellectum, voluntatem, per quam cum Trinitate individuam quamdam habet similitudinem. Patri namque per memoriam assimilatur: Filio per intellectum conformatur: Spiritui Sancto per voluntatem compaginatur. Nam sicut Pater a nullo est, sed ab eo est Filius, sic memoria cum sit vis animae, a nulla earum est, sed ab ea est intellectus. Sicut vero Spiritus Sanctus a Patre procedit, et a Filio; sic voluntas a memoria, et intellectu: nisi enim memoria rem prius attingeret, nec intellectus eam caperet, nec eam voluntas consequenter appeteret. Ecce quomodo factus est homo ad similitudinem Dei. »
 
 
-[0863B] {#pl.10.0863b}
+[863B] {#pl.10.863b}
 Non absimilis est Theodoreti sententia; haec quippe ait (Quaest. XX in Genesim) : « Habet enim ipsa ( anima humana ) facultatem rationalem, et vitalem in se: et mens quidem producit sermonem, concurrit autem cum sermone spiritus, non generatus quidem quemadmodum sermo, sed perpetuo consequens sermonem, et cum eo, dum editur, concurrens. »
 Demascenus porro aliam invenit inter humanam animam, et Trinitatem Sanctissimam convenientiam: et haec est (Orat. III de Imagin., n. 20) : « Sicuti Pater, qui est mens, et Filius Verbum, et Spiritus Sanctus unus Deus sunt: sic mens verbum, et Spiritus unus homo. » Atque haec quidem, quae, uti notavi, desumuntur ex oratione III de Imaginibus, fere repetuntur in Opusculo inscripto: Quomodo imago Dei impressa sit homini.
 
 
-[0863C] {#pl.10.0863c}
+[863C] {#pl.10.863c}
 40. An haec rigorose sumimus? Nihil minus. Enim vero si primam explicationem inquisitioni subjicimus, aliqua occurrunt, quae difficultati non levi subsunt. Profecto quaecumque ea fuerit, sive imago, sive similitudo, sive utrumque horum, non ea erat desitura in Adamo, sed ad illius posteros producenda, si in nocens perstitisset. Non ergo in eo collocari illa poterit, quod ipse non sit genitus. Quod si rigorose sumimus nomen genitus, quis genitum a Deo dicet Adamum? Profecto vox illa rigorose sumpta consubstantialem indicat. An consubstantialis Deo Adamus est? Ad haec: si animam spectas, a Deo creatus dicitur Adam, non genitus: si vero corpus, non genitus, sed formatus Adamus dicitur, quippe ex corpore constat, quo non constat Deus, ipsaque illius anima spiritus est Deo longe inferior, utpote creatus, et mutabilis, et a divina substantia infinito intervallo distans. An itaque Adamus divini Verbi generationem exprimit? Quam si tamen omnino adhuc vis exprimere, advertas, obsecro, quam pulchre exprimat. An non Filium Adamus habuit, postquam ex illius costa formata est Heva? An vero Filium habet Pater, postquam Spiritus Sanctus processit? Cujus quidem processionem per eductionem Hevae ex costa Adami indicari vis; quamquam, ut caetera omittam, formata est Heva ex costa Adami; Spiritus Sanctus vero formatus non est, sed ineffabili modo, et plane divino procedit. III. Adamus filium habet ex muliere, non ex se tantum. An id exprimit divini Filii generationem? IV. Filios plurimos habuit Adam, eosque et mares, et foeminas, et probos, et improbos. An imago ea est generationis Unigeniti Dei? v. filium habuit Adamus ex Heva, quae ex eo formata est, atque hujus quidem formatio Spiritus Sancti processionem innuere dicitur. An filium habet Pater ex Spiritu Sancto? Hactenus in filii generatione perstitimus.
 
 
-[0864A] {#pl.10.0864a}
+[864A] {#pl.10.864a}
 41. Processio porro Spiritus Sancti felicius non exprimitur per processionem, seu productionem Hevae ex Adami costa. Etenim, ut id omittam, quod ante de eadem processione dixi, sane Spiritus Sanctus per spirationem procedit, nec ex solo Patre, verum etiam ex Filio procedit, atque ex amore Patris, et Filii procedit. An haec similitudinem, seu imaginem aliquam in processione, seu potius in formatione Hevae ex costa Adami habent? Restat itaque (quod jam dixi) ut latissime accipiatur, non rigorose similitudo, atque imago illa Trinitatis, quam n. 37, ex aliena sententia descripsimus. Neque vero haec in Damasceno, quem in hanc explicationem allegatum vidi, expresse invenis. Num id ex eo fiat, quod codices alios ab iis, quos habuit le Quien, cujus editione utor, diversos ii citent, nescio: Sed haec tantum in eo leguntur, quae recitare hic libet (Et Orat. III de Imagin. n. 20) : « Tertium genus imaginum est eorum, quae per imitationem a Deo facta sunt: puta homo . . . . Nam veluti Pater, qui mens est, et Filius item verbum, et Spiritus Sanctus unus Deus sunt; sic mens, verbum, et spiritus unus homo sunt. Tum etiam propter arbitrii libertatem, et imperandi auctoritatem Deum imitatur: ait quippe: Faciamus hominem ad imaginem, et similitudinem nostram: subditque: Et dominamini piscibus maris, » etc. In opusculo vero, quod inscripsit: quomodo ad imaginem Dei homo sit, magnam partem eorum repetit, quae modo attulimus, tum haec subjicit (Pag. 573 tomi I edit. Venet.) : « Quando de Deo sermo est, unus Deus celebratur, et adoratur in tribus hypostasibus, unaque deitas, una natura, una vis, et potentia, voluntas una: tres personae, et tres hypostases, unaquaeque cum sua proprietate. Nam proprietas Patris est innascibilitas: proprietas Filii, nativitas: et proprietas Spiritus, processio. Deus est Pater, qui caret initio: Deus est Filius, qui perinde initium non habuit, quamlibet sit ex Patre: Deus Spiritus Sanctus, utriusque coaeternus, simulque initii expers: ex Patre prodiens, non Filii more, ut genitus sit, uti Filius, sed processione. Unum tria est deitate, inque tribus hypostasibus. »
 
 
-[0864D] {#pl.10.0864d}
+[864D] {#pl.10.864d}
 42. Aliae explicationes, quas praebent auctor libri de Spiritu et Anima, auctor quoque libelli de Dignitate conditionis humanae, Augustinus, ac Theodoretus, eae minus latae videntur, et excipi commode possunt, dummodo primo ad hominem minime coarctes, sed Angelo communes facias: secundo fatearis processionum ordinem minutius servatum minime fuisse aliquando a praeclarissimis his doctoribus. Tertio, ex duabus, quas explicavimus ex Augustino, et Theodoreto, similitudinibus, minus latam esse eam, quae in mente, notitia, et amore, quam quae in intelligentia, voluntate, et amore collocatur, aut in affini alio. Et sane Theodoretus ipse de illa, quam num. 38 attulimus, opinione judicium hoc profert: « Sed hujusmodi adsunt homini tanquam imagini: quam ob rem nec sermo, nec spiritus per se subsistit. At in Sanctissima Trinitate tres intelligimus hypostases, easque sine confusione unitas, et per se subsistentes. Nam ante secula genitus est a Patre Deus Verbum, inseparabilis autem est a genitore: Et proficiscitur a Deo et Patre Spiritus Sanctus, qui et intelligitur in propria hypostasi. » Ea porro, quam ex Hieronymo Aretino subjecimus, explicatio hoc insuper habet incommodi, quod dum memoriam reliquis duabus potentiis anteriorem facit, a communi philosophorum omnium, et Theologorum persuasione recedit (statuunt enim omnes intellectum memoria priorem esse), et plus aequo veterum Platonicorum, aliorumque Ethnicorum philosophorum placitis accedit, qui scilicet statuebant memoria animam, antequam corpori infunderetur, praeditam esse, et luculenta, multarum rerum, quas jam didicerat, notitia praedivitem. An Catholicus haec proponet?
 
 
-[0865C] {#pl.10.0865c}
+[865C] {#pl.10.865c}
 43. An vero imaginem Dei homini impressam dices, quod sicut Pater, qui mens est, et Filius Verbum, et Spiritus Sanctus unus Deus sunt, sic mens, verbum, et spiritus sint unus homo? An haec, quae in homine agnoscimus, seu, ut expressius loquamur, in anima hominis, tres hypostases sunt, et una substantia, seu essentia, sicut Pater, Verbum, et Spiritus Sanctus tres hypostases sunt, et unus Deus? Si hujusmodi convenientia sufficeret ad imaginem Dei in homine stabiliendam, haud aegre utique in humano corpore eam collocares. Scilicet corpus ad essentiam hominis pertinet, nec sine corpore percipi homo potest, sicut nec sine tribus divinis personis Sanctissima Trinitas. Quis tamen in corpore humano eam imaginem collocet? Constat itaque hujusmodi similitudines, seu, si appellare ita vis, imagines, minime rigorosas esse, sed latissimas: quod si tibi satis est, ego utique Sanctissimae Trinitatis imaginem in anima impressam esse fatebor, propter eam etiam, quam ex Damasceno attulisti, rationem.
 
 
-[0865D] {#pl.10.0865d}
+[865D] {#pl.10.865d}
 44. Qui imaginem, de qua agimus, in beatitudine collocant, qua demum potiturus est homo, cum in coelis Deum videbit facie ad faciem 49 , haec Ambrosii verba afferunt (Hexaem. lib. VI cap. 8, n. 45) . « Non est ergo ad imaginem Dei, in qua Deus semper est? sed audi, quia ad imaginem est Dei: dicit enim Apostolus (II Corinth. III, 18) : Nos itaque omnes revelata facie gloriam Dei speculantes, ad eamdem imaginem reformamur a gloria in gloriam, sicut a Domini spiritu. »
 
 
-[0866A] {#pl.10.0866a}
+[866A] {#pl.10.866a}
 45. Ego porro minime vereor fateri, in beatitudine collocari posse imaginem aliquam; quam tamen similitudinem potius, quam imaginem appellare libuit Origeni, et Scriptori, quem illustramus (Recole n. 13) . Sed praeter eam, quam vitae alteri servavit Deus, aliam adhuc in hac, quam vivimus, vita, imaginem homini impressam fuisse a Deo, plerique sentiunt. Quamobrem si concedam, id quo contendunt, Ambrosii verbis (tametsi nonnihil obscura ea sint) significari, non continuo fateor ad aliam, quae mortem nostram subsecutura est, vitam, eam, de qua agimus, imaginem protrahi debere. Et revera ut in Ambrosio ipso consistam, paulo ante Ambrosii sententiam allegavi ex eo ipso, quem citaverunt, numero 45 desumptam, in qua quidem animae nostrae, quae libera est, et diffusis cogitationibus, atque consiliis huc atque illuc vagatur, imaginem, de qua hic disserimus, inditam docet.
 
 
-[0866B] {#pl.10.0866b}
+[866B] {#pl.10.866b}
 46. Estne porro aliud, in quo eamdem imaginem colloces? Est utique. Quodnam porro si exposcas, statim indicabo.
 Ac primum quidem imago Dei dici utcumque poterit homo, quatenus sicut Deus entium omnium, causarumque perfectiones, atque excellentias in se complectitur; quam ob rem causa causarum appellatus est a philosophis: ita homo perfectiones, atque excellentias creaturarum omnium in se complectitur; quam ob rem microcosmus, seu parvus Mundus, et creatura omnium perfectissima est appellatus. Et de Deo quidem id, quod dixi, indubitatum est. Restat itaque, ut quod de homine tradidi, paucis ostendam. Spectemus primo hominem, ut ita loquar, particulatim. Humanum corpus quam praestans sit, et brutorum animantium speciem, ac formam quanto intervallo superet, viri praestantissimi jam pridem ostenderunt, e quibus hic indico Lactantium, quem legas opto (lib. I de Opificio) . Diu porro ante Lactantium Cicero (lib. I de Offic.) : « Nobis, inquit, personam imposuit ipsa natura cum excellentia, praestantiaque animantium reliquarum, » Et ipse profecto aspectus ac vultus hominis, quantum ille reliquas animantes excellentia vincat, ac dignitate, manifesto ostendit. Scilicet si easdem animantes intueris (Boet. de Consolat. lib. V, 5) : . . . . . Variis videas licet omnia discrepare formis. Prona tamen facies hebetes valet ingravare sensus. Unica gens hominum celsum levat altius cacumen, Atque levis recto stat corpore, despicitque terras.
 
 
-[0866D] {#pl.10.0866d}
+[866D] {#pl.10.866d}
 47. Pertractat hoc argumentum Augustinus (lib. I de Genesi contra Manich. cap. 17, n. 28) , quippe qui innuere non veretur, posse aliquo modo etiam corpus humanum ad imaginem Dei factum videri, quod indicet nos meliores esse, quam bestias: « Omnium enim animalium corpora, sive quae in aquis, sive quae in terra vivunt, sive quae in aere volitant, inclinata sunt ad terram, et non sunt erecta, sicut hominis corpus. Quo significatur etiam animum nostrum in superna sua, id est in aeterna spiritualia erectum esse debere. Ita intelligitur per animum maxime, adtestante etiam erecta corporis forma, homo factus ad imaginem, et similitudinem Dei. »
 
 
-[0867A] {#pl.10.0867a}
+[867A] {#pl.10.867a}
 Idem alibi his verbis repetit (lib. LXXXIII quaestionum, quaest. 51, n. 2, 3) : « Quomodo autem non sit incongruum, quod dicitur etiam corpus factum ad similitudinem Dei, facile intelligit, qui diligenter attendit quod dictum est: Et fecit Deus omnia bona valde (Gen. III, 1) . Nemo enim dubitat, quin ipse primitus sit bonus. Corpus quoque hominis, quia solum inter animalium terrenorum corpora non pronum in alium prostratum est, cum sit visibile, sed ad intuendum coelum erectum . . . etiam quia tale est, ut ad contemplandum coelum sit aptius, magis in hoc ad imaginem, et similitudinem Dei, quam caetera corpora animalium, factum videri potest. »
 
 
-[0867B] {#pl.10.0867b}
+[867B] {#pl.10.867b}
 48. Quin et Potho Prumiensis (lib. I de statu domus Dei, sub finem tom. IX Biblioth. Patr. edit. Paris. pag. 569) id ipsum innuit, quatenus pulcritudinem corporis ita commendat, ut testetur opus sapientiae per officia corporis diversa monstrari.
 49. Sed cur Damascenum non allegamus? quippe ex antiquo Scriptore, quem Methodium in libro de resurrectione, esse ait P. le Quien, haec docet 50 : « Quis duram ossium substantiam compegit? quis membra colligavit, ut nervis tenderentur, et circa juncturas inflexa laxarentur? Quis humores, mollemque ex humo carnem, sanguine eam perfundendo fermentavit? Solus plane praestantissimus artifex Deus, qui hominem, id est ratione praeditam, et animatam imaginem suam, nos, inquam, fabricavit, et ex humido, et perexiguo semine in vulva matris, velut e cera conformavit. Ecquis enim est, qui providet, ne foetus humoris copia, et compressione vasorum obrutus, intus praefocetur? Aut quis, postquam gestatus utero est, et tandem in lucem editus, ex imbecillo, et pusillo magnum, pulchrum, et robustum reddidit, nisi idem ipse, quem modo dicebam, praestantissimus conditor Deus, qui potentiae suae efficacitate, instar pictoris cujusdam, formas in diversum mutat? Deus immortalitatis est, vita, et incorruptio: opus autem Dei, homo . . . At de homine non item dixit, Producat; sed: Faciamus hominem ad imaginem nostram, et similitudinem. Et assumpsit Deus pulverem de terra, et effinxit eum. » Affinia tradit in parallelis in eo loco, quem in calce paginae allego 51 , quem Lector consulat opto.
 
 
-[0867D] {#pl.10.0867d}
+[867D] {#pl.10.867d}
 50. Quod si animum hominis attendis, inter hominem (ut rursus verbis Ciceronis utar) (de Officiis lib. IV, 11) « et belluam, hoc maxime interest, quod haec tantum, quantum sensu movetur, ad id solum quod adest, quodque praesens est, se accommodat, paululum admodum sentiens praeteritum, aut futurum. Homo autem, quod rationis est particeps, per quam consequentia cernit, causas rerum videt, earumque progressus, et quasi antecessiones non ignorat, similitudines comparat, et rebus praesentibus adjungit, atque annectit futuras: facile totius vitae cursum videt, ad eamque regendam praeparat res necessarias. Eademque natura vi rationis hominem conciliat homini ad orationis, et ad vitae societatem: ingeneratque in primis praecipuum quemdam amorem in eos, qui procreati sunt: impellitque, ut hominum coetus, et celebrationes et esse, et a se obiri velit. »
 
 
-[0868A] {#pl.10.0868a}
+[868A] {#pl.10.868a}
 51. His adde, ne multos afferam, quae docet hoc super argumento Augustinus (de diversis quaestion. LXXXIII, quaest. 51, n. 3) . Pauca seligo: « Non immerito, inquit ille, et iste homo particeps dicitur similitudinis Dei, non solum quia vivit, quod etiam in bestiis apparet; sed amplius quod ad mentem convertitur se regentem, quam illustrat sapientia, quod in bestiis non potest ratione carentibus. » Recole quae ex Philone, Clemente Alexandrino, aliisque Patribus, n. 24 et 26, et rursus n. 32 ex Ambrosio attulimus.
 
 
-[0868B] {#pl.10.0868b}
+[868B] {#pl.10.868b}
 52. Conjunctio porro ipsa animae et corporis, quamquam homini, postquam in peccatum decidit, ideoque postquam a praeclarissimo illo innocentiae statu, in quo conditus est, corruit, nonnihil incommoda sit, quoniam corpus, quod corrumpitur, aggravat animam, cum utilissima futura fuisset, si in antiqua dignitate, Deo obediens, perstitisset: suis tamen adhuc non caret emolumentis. Scilicet beatitudinis cumulatissimae participem tandem aliquando faciet hominem, qua nimirum ille potietur, si corpore ad eum usum utetur, propter quem conditus homo est; ut scilicet divinis jussibus obsequatur, et pareat. An non istud corpus, quod seminatur in corruptione, surget in incorruptione? . . . Et quod seminatur animale, surget corpus spiritale (I Corinth. XV, 42, 44) ? Effundetur scilicet in corpus ipsum egregia quaedam, et vere coelestis voluptas, ac suavitas, qua illud imbutum, ac veluti absorptum, non modo nihil ex mole ipsa, ac, si vocare ita sinis, corpulentia sua patietur incommodi, verum etiam jucundissimam ac plane mirificam ex ea percipiet oblectationem. Hoc de argumento cum alii multi, tum praesertim disserit egregius vir Cardinalis Bellarminus in eo libello, quem de Sanctorum felicitate inscribit, de quo quidem libello pronuntiat Vindelinus (in praefat. ad physic. particularem) (eruditus, fateor, ingeniosusque philosophus, sed Bellarmini, atque adeo Catholicorum omnium acerrimus hostis) plus eum veritatis continere, quam grandes illos controversiarum libros: quo quidem judicio dum malevolum adversus Catholicos animum profert, eum tamen, de quo agimus, libellum mirifice commendat.
 
 
-[0868D] {#pl.10.0868d}
+[868D] {#pl.10.868d}
 53. His constitutis, mirum non est primo, si homini amplae ac magnificae laudes tribuantur, dicaturque aliquando a Scriptoribus 52 , quod antea dixi, parvus mundus, aliquando creaturarum omnium perfectissima, aliquando totius creaturae epilogus, aliquando etiam creatura omnis, quod ita postea explicant, quod vel creaturarum omnium perfectiones formaliter habeat, vel saltem eminenter. Nimirum parvus mundus propterea dicitur, quod quiquid per reliquas creaturas diffusum est, complecti in se unus videtur, eamque ob causam omnis creaturae epilogus etiam dicitur. Perfectissimam vero creaturarum omnium propterea appellari volunt, quia inanimas sane sua praestantia, ac spiritu, quo vivificatur, superat; Angelo vero praestat ea ipsa de re, quam modo exposuimus, conjunctione scilicet animae, et corporis; qua quidem de causa ampliorem in coelis beatitudinem assequetur.
 
 
-[0869B] {#pl.10.0869b}
+[869B] {#pl.10.869b}
 54. Quod vero de perfectionibus vel formaliter, vel eminenter ab eo possessis dixi, ita explicant, ut sicut Deus perfectiones omnes vel formaliter habet (eas scilicet quae statim suam praestantiam produnt, nec in eis aliquid imperfectionis involvitur), vel eminenter (eas quippe perfectiones eminenter possidere dicitur, quae conjunctum in sua notione habent aliquid imperfectionis, cujusmodi est perfectio Creaturarum; nam has omnes possidet, sed seposita, qualibet imperfectione): ita homo perfectiones omnes, quas Creatura assequi potest, vel re ipsa, ac formaliter habet, uti animam spiritualem, eximium, ac nobile corpus; vel eminenter, id est ita habet, ut superet, vel certe involvat perfectionem illam, quam in caeteris creaturis admiraris, vel illi saltem aequivaleat. Hinc bonitatem, seu perfectionem sibi convenientem habet formaliter (id est expresse, atque ipsam), reliquarum autem animantium eminenter. Perfectior nimirum, et excellentior ob ingenii, et animi vires est animantibus, quas ingenio, ut diximus, et arte superat, si fortitudine superatur: hinc multo melius est hominem esse, quam leonem, ursum, aut aliam quamlibet animantem brutam. Habet pariter egregiam generi suo convenientem pulchritudinem, ut si eam diligentius perpendas, illam ipsam superet, quam habet ager, et si qua sunt alia egregia specie praedita. Haec quae Scholasticorum more hactenus sum prosecutus, vetusti Patres interdum indicant: veluti Augustinus (de quantit. animae cap. 33, n. 70) , Damascenus ( in libello inscripto: quomodo homo ad imaginem Dei), et copiosius Gregorius Magnus, cujus verba referre hic placet 53 : « Numquid, fratres mei, Sanctum Evangelium vel insensatis rebus, vel brutis animalibus fuerat praedicandum, ut de eo discipulis dicatur: praedicate omni creaturae? Sed omnis creaturae nomine signatur homo. Sunt namque lapides, sed nec vivunt, nec sentiunt: sunt herbae, et arbusta; vivunt quidem, sed non sentiunt. . . . Angeli etenim sunt, vivunt, sentiunt, et discernunt. Omnis autem creaturae aliquid habet homo. Habet namque commune esse cum lapidibus, vivere cum arboribus, sentire cum animalibus, intelligere cum Angelis. Si ergo commune habet aliquid cum omni creatura homo, juxta aliquid omnis creatura est homo. Omni ergo creaturae praedicatur Evangelium, quum soli homini praedicatur, quia ille videlicet docetur, propter quem in terra cuncta creata sunt, et a quo omnia per quamdam similitudinem aliena non sunt. »
 
 
-[0870A] {#pl.10.0870a}
+[870A] {#pl.10.870a}
 55. Id ipsum porro ante doctores nostros Christiana fide instructos subodorati sunt veteres Philosophi, ac poetae. Ovidium omitto, cujus notissimi versiculi (lib. XV metamorph.) , Nos quoque pars Mundi, quoniam non corpora solum, Verum etiam volucres animae sumus, id ipsum, quod diximus, comprobare creduntur; quatenus innuunt hominem ( nos ) praestantissimam, et partes reliquas complectentem Mundi esse partem. Ovidium, inquam, omitto, ut expressiora vetustorum Scriptorum loca afferam. An non perspicue tibi videtur locutus Cicero, dum haec ait ( De universitate ): « Deus animal unum spectabile hominem, in quo omnia animalia continerentur, effecit. »
 
 
-[0870B] {#pl.10.0870b}
+[870B] {#pl.10.870b}
 56. Quid vero clarius his Manilii monitis (Lib. IV Astronom.) : . . . . . . Quid mirum noscere mundum Si possunt homines, quibus est et mundus in ipsis, Exemplumque Dei quisque est in imagine parva? quibus quidem versibus haud obscure indicat, imaginem Dei, ratione duce, ac veluti doctrice, in ea,de qua agimus, hominis excellentia, et perfectionum omnium complexione jure ac merito collocari.
 
 
-[0870C] {#pl.10.0870c}
+[870C] {#pl.10.870c}
 An non etiam, ut ad praeclarissimos Hebraeorum scriptores sermonem quoque convertamus, id ipsum tradit Philo, quem Judaeorum disertissimum appellat Hieronymus (De Viris illustrib. cap. 2) , dum ea hoc super argumento tradit, quae cum alibi retulerim, hic repetere non est necesse? Ea tamen recolat Lector.
 57. His constitutis mirum non est, si cuncta homini subdiderit, aut certe obsequentes, subsidiumque, atque opem familiarem (pene dixeram) deferentes creaturas reliquas esse jusserit, atque ea ipsa in re sui similem esse voluerit. An ea de re dubitas? Audi Dominum ipsum haec eloquentem (Genes. I, 26) . « Faciamus hominem ad imaginem, et similitudinem nostram, et praesit piscibus maris, et volatilibus coeli, et bestiis, universaeque terrae, omnique reptili, quod movetur in terra. » Ad quae verba Chrysostomus (Homil. 8 in Gen. n. 3) haec scribit: « Neque enim cum dicit: Faciamus hominem secundum imaginem nostram, et secundum similitudinem, hic sermonem finivit, sed per ea, quae adjungit, manifestum nobis facit, quo sensu nomen imaginis posuerit. Quid enim dicit? Et dominetur piscibus maris, et volatilibus coeli, omnibus reptilibus super terrram. Imaginem ergo dixit de principatu, et dominio, non de aliquo alio: Quia Deus fecit hominem principem omnium, quae sunt super terram, et nihil super terram homine majus est, et omnia sub potestate illius sunt. »
 
 
-[0871A] {#pl.10.0871a}
+[871A] {#pl.10.871a}
 Et rursus (Homil. 10, n. 4) : « Postquam nos docuit per praecedentia, quid sit secundum imaginem Dei fecit eum: et ut ne impudentem quidem defensionis praetextum relinquat Ecclesiae dogmata impugnare volentibus, paululum progressus idem iterum docet, quod ideo imaginis nomine usus sit, quod imperaturus, et sub se creaturas omnes habiturus esset. »
 Et paucis interpositis (n. 5) : « Vidisti inenarrabilem potestatem? Vidisti principatus magnitudinem? Vidisti condita omnia sub hujus potestatem redacta? Nihil posthac mediocre de rationali hoc animali imagineris, sed cogita honoris magnitudinem, et Domini erga illud benevolentiam, obstupescens illius immensam, et inenarrabilem benignitatem. »
 
 
-[0871B] {#pl.10.0871b}
+[871B] {#pl.10.871b}
 Atque id ipsum alibi repetit (lib. I ad Stagir.) , monens « voluisse Deum hoc esse in terris hominem, quod ipse erat in coelis. » Vide etiam quae eam in rem tradit homilia II in Epistolam ad Hebraeos (n. 2) .
 58. Nyssenus Chrysostomum ea in explicatione praecesserat; subsequuntur autem Severianus Gabalitanus, et Theodoretus. Nyssenus scilicet tum alibi (Dialog. III, tom. I Biblioth. Path. Graeco latinae, cap. 4) , tum etiam in libro de hominis opificio uberi oratione hoc, de quo agimus, persequitur, haec praesertim monens: « Ut in hac vita artifices instrumentum ea forma moliuntur, quae usui sit apta: ita tanquam vas quoddam ad regni administrationem idoneum naturam nostram praestantissimus fabricavit artifex: ac tum animae dotibus, tum figura ipsa corporis talem designavit hominem, ut ad regnum esset aptissimus. » Atque id ipsum, quod hic attingit, copiosa, uti diximus, deinceps, atque eleganti ratione persequitur. Quod attinet ad Severianum Gabalitanum, eum consule, quem in calce paginae designo, locum, idque, de quo agimus, traditum invenies 54 .
 
 
-[0871C] {#pl.10.0871c}
+[871C] {#pl.10.871c}
 59. Theodoretus vero in eamdem sententiam haec tradit (In Caput XI Epistolae I ad Corinth.) : « Homo est Dei imago, neque quoad corpus, neque quoad animam, sed tantum quod attinet ad principatum et imperium: ut cui ergo omnium, quae sunt in terra, imperium est creditum, Dei imago appellatur; mulier autem, ut quae sit in potestate viri, est viri gloria, et veluti imago imaginis: nam ipsa etiam aliis imperat, sed viro subjecta esse, et ei parere jussa est. »
 
 
-[0871D] {#pl.10.0871d}
+[871D] {#pl.10.871d}
 60. Sed ne Graecos tantum videamur afferre, ecce tibi Ambrosium haec de homine tradentem 55 : « Hoc mentis vigore et externa subigit, et separata, ac distantia videt, et validiora viribus animalia subjicit, et tantam caeteris venerationem sui infundit, ut certatim quasi regi obediant, et voci ejus obsecundent: et cum sint irrationabilia, rationem agnoscant, et disciplinam eam imprimant, quam natura non tribuit. Denique videntes ferae ejus mansuetudinem, ejus imperio mansuescunt. Saepe suspenderunt morsus suos, revocante sono vocis humanae. Videmus innoxio canum dente lepores sine vulnere capi: leones quoque ipsos, si vox hominis resultaverit, praedam dimittere: pardos, atque ursos incitari, ac revocari vocibus: equos plausu hominum fremere, silentio mollire cursum: denique saepe sine verbere praetereunt verberatos: ita vehementius illos incitat linguae flagellum. »
 
 
-[0872A] {#pl.10.0872a}
+[872A] {#pl.10.872a}
 61. Ecce item Marium Victorem, latinum scilicet, et vetustum Patrem. Haec nempe loquentem in hominis creatione Deum inducit (De Origine mundi) : Nunc hominem faciamus, ait, qui regnet in orbe, Et sit imago Dei: similem decet esse creanti, etc. Et deinceps: Ergo hunc praepositum rebus cum conjuge jussit Crescere per sobolem, terrasque replere vacantes. Rursus quoque: Primus enim meritis, postremus in ordine toto Factus homo, ut sese rebus praestare creatis Nosset, et hinc laudes Domino persolveret aequas.
 
 
-[0872B] {#pl.10.0872b}
+[872B] {#pl.10.872b}
 62. In eamdem sententiam Alcimus Avitus ipse quoque haec de homine loquentem Deum facit: Nunc formetur homo, summi quem tangit imago Numinis, et nostram celso donatus honore Induat interius formosa mente figuram. Hunc libet erectis sublimem incedere plantis, Qui regat aeterno subjectum pondere mundum, Bruta domet, legem cunctis, ac nomina ponat, Astra notet, coelique vias, et sidera norit, Discat et inspectis discernere tempora signis; Subjiciat pelagus saevum, ingenioque tenaci Possideat quaecumque videt: cui bestia frendens Serviat, et posito discant mansueta furore Imperium jumenta pati, jussique ligari Festinent trepidi consueta in vincla juvenci. Quoque etiam natura hominis sublimior exstet, Incipiat rectos in coelum tollere vultus, Factorem quaerat proprium, cui mente fideli Impendat famulam longaevo in tempore vitam.
 
 
-[0872C] {#pl.10.0872c}
+[872C] {#pl.10.872c}
 63. Sed quis Augustinum non referat, qui haec ait (De Genesi contra Manich., lib. I, cap. 17, n. 28) : « Quod homo ad imaginem Dei factus dicitur, secundum interiorem hominem dicitur, ubi est ratio, et intellectus: unde etiam habet potestatem piscium maris, et volatilium coeli, et omnium pecorum, et ferarum, et omnis terrae, et omnium repentium, quae sunt super terram: cum enim dixisset, faciamus hominem ad imaginem, et similitudinem nostram, addidit continuo: Et habeat potestatem piscium maris, et volatilium coeli, et caetera: ut intelligeremus, non propter corpus dici hominem factum ad imaginem Dei, sed propter eam potestatem, qua omnia pecora superat. Omnia enim animalia caetera subjecta sunt homini non propter corpus, sed propter intellectum, quem nos habemus, et illa non habent. »
 
 
-[0872D] {#pl.10.0872d}
+[872D] {#pl.10.872d}
 64. Hic recense, si vis, Patres eos qui peccatum Daemonis in eo collocant, quod inviderit homini summam eam in res omnes potestatem ac dominatum, quem sibi conferendum fuisse putarat. Hos porro nec contemnendos sane, nec paucos equidem recenserem, nisi laborem meum anticipasset praeclarissimus Petavius, cujus locum in calce paginae a me indicatum obsecro consulas (De Angelis III, 2, 8) . Adde, si vis, auctoritatem Rabbi Saadiae, collacontis scilicet eam, de qua agimus, imaginem in imperio, et dominatione (Refert ex Aben Hezra Petav. de Opific. II, 3, 2) .
 
 
-[0873A] {#pl.10.0873a}
+[873A] {#pl.10.873a}
 65. Quamquam necesse non est hac in re in Patrum, et Hebraeorum testimoniis diu laborare, adeo scilicet id perspicuum est, ut illud quoque vetustis ipsis et inter idololatriae tenebras positis Scriptoribus innotuerit. Id porro multorum quidem opinione denotant illa Tullii monita (lib. II de finibus) : « Eadem ( hominis ) ratio habet in se quiddam amplum, atque magnificum, ad imperandum magis quam ad parendum accommodatum. Expressius porro Ovidius (I Metamorph.): Sanctius his animal, mentisque capacius altae Deerat adhuc, et quod dominari in caetera posset. Natus homo est, etc.
 
 
-[0873B] {#pl.10.0873b}
+[873B] {#pl.10.873b}
 66. Hinc edomitas ab homine videmus crudeles belluas: atque id cum caeteri eleganter describant, descripsit sane Martialis nobili illo epigrammate (fere habetur lib. I, n. 104) , quod ad hunc modum incipit: Picto quod juga delicata collo Pardus sustinet, improbaeque tigres Indulgent patientiam flagello. quod quidem epigramma integrum legas velim: elegans quippe valde est, venustissimum, et id, de quo agimus, mirifice comprobat.
 
 
-[0873C] {#pl.10.0873c}
+[873C] {#pl.10.873c}
 67. Ante Martialem argumentum hoc copiosissime pertractarat Philo: cujus verba si referam, vereor ne aequo sim longior: locum ubi jacent consulat lector (de Opific. Gelen. interprete pag. 16 et 17 editionis Gryph. anni 1561) .
 68. Quid? quod pisces ipsi, tametsi ab hominum consortio remotissimi, non raro Et norunt dominum, manumque lambunt . . . . . Et ad magistri Vocem quisque sui venit citatus. quod ego ipse saepe vidi, dum virum pietate, et comitate praestantem D. Fulgentium Musianum ex ordine Carthusiensium, quique Bononiensium Religiosorum familiae nunc praeest, Deo et hominibus dilectus, convenirem: familiarissimos enim habebat pisces, quique voce illius acciti statim accurrebant, ut cibum ex illius manu sumerent.
 
 
-[0873D] {#pl.10.0873d}
+[873D] {#pl.10.873d}
 69. Hic, si vis, recole quae dissertatione I statuimus; nimirum hominis causa sensibilia cuncta creata esse. Homini quoque Angelos ipsos ministerium praestare is fatebitur, qui assentitur D. Thomae et Scholasticis pene omnibus docentibus, coelorum astrorumque cursum ab iisdem Angelis dirigi perficique. Etenim cum cursus iste homini inserviat, homini sane ministerium praestabunt, qui ipsum dirigunt perficiuntque. Quid? quod iidem Angeli nobis tutelae ac praesidio sunt, sicut ab Apostolo Paulo (Hebrae. I, 14) « Ministratorii spiritus appellentur propter eos missi, qui haereditatem capiunt salutis. » Quo de argumento plura hic dicerem, nisi peculiari libello ea de re copiose disputassem (Degli Angeli custodi). Consule, si vis, Petavium (de Angel. II, 6, 7 et seq.) .
 
 
-[0874A] {#pl.10.0874a}
+[874A] {#pl.10.874a}
 70. Eam ob rem non verentur multi inditam homini Dei imaginem in eo ponere, quod sicut Deus rerum omnium finis est, seu causa finalis, ita et homo, eo tantummodo hac in re Deum inter et hominem discrimine posito, quod Deus rerum omnium finis ultimus sit, homo vero ad Deum ipsum dirigi debeat, et ad eum contendere, in quo quiescat, et ad cujus gloriam ipse quoque sit conditus. Sed hoc de argumento cum luculentius alibi egerim (Dissert. I) , eum locum recolat lector.
 
 
-[0874B] {#pl.10.0874b}
+[874B] {#pl.10.874b}
 71. At jam vertendus est sermo ad eorum opinionem, qui censent eam, de qua disserimus, imaginem, sic explicandam esse, ut propterea dictus sit Adam ad Dei imaginem, quod homo donatus sit natura ea, cujus speciem induerat Deus, ut hominem conderet; qua etiam specie tum eidem Adamo apparuit, tum reliquis Patriarchis et Prophetis. Sed de hoc quoque argumento cum satis alibi disseruerimus, in secunda scilicet dissertatione, ad eum locum lectorem allego.
 72. Sed quid de illorum opinione dicendum est, qui putant propterea ad Dei imaginem appellatum fuisse Adam, quod eam naturam, ac formam a Deo receperit, quam habiturus erat Unigenitus Dei, cum ad homines eorum caput, Dominus ac redemptor venturus erat. Id sane proposuit Tertullianus tum in libro contra Praxeam 56 , tum etiam in libro de resurrectione carnis haec scribens (cap. VI) : « Quodcumque enim limus exprimebatur, Christus cogitabatur homo futurus, quod et limus, et caro sermo, quod et terra tunc. Sic enim praefatio Patris ad filium: Faciamus hominem ad imaginem et similitudinem nostram. Et fecit hominem Deus: id utique quod finxit, ad imaginem Dei fecit illum, scilicet Christi. Et sermo enim Deus, qui in effigie Dei constitutus, non rapinam existimavit pariari Deo. Ita limus ille jam tunc imaginem induens Christi futuri in carne, non tantum Dei opus erat, sed et pignus.
 
 
-[0874D] {#pl.10.0874d}
+[874D] {#pl.10.874d}
 73. Eadem tradit Prudentius, haec elocutus ( in Apotheosi ): Christus forma Patris, nos Christi forma et imago, Condimur in faciem Domini bonitate paterna, Venturi in nostram faciem post saecula Christi. Adde quae alibi hoc de argumento diximus (Disserta. II, n. 29 et seqq.) .
 74. At Petavius (De Opific. II, 2, 4) opinionem hanc propterea rejicit, quod si vera esset, Deus Pater, qui haec elocutus esse censetur: Faciamus hominem ad imaginem et similitudinem nostram; nostram utique non dixisset, sed tuam (o Fili). Num haec animadversio opinionem eam satis refutet, alii viderint. Consule, obsecro, Petavium ipsum cap. VII libri II de Trinitate (n. 4) .
 
 
-[0875A] {#pl.10.0875a}
+[875A] {#pl.10.875a}
 Ex hactenus dictis dijudicet Lector, quid de postrema opinione sentiendum sit, eorum scilicet, qui fatentur in homine quidem extare eam, de qua agimus, similitudinem et imaginem: sed in quo posita ea sit, minime apparere. Si quid scilicet probabile hactenus diximus, tam et si stabilire certo non possimus, in quo haec posita sit; tamen Patrum ea in disquisitione posita studia effecerunt, ut verisimile aliquid invenerimus, in quo hanc collocemus. Ea de re minime dubitabis, si ea expenderis, quae a numero decimo tertio ad hunc usque locum copiose tradidimus.
 
 ### QUAESTIO III et IV. In qua hominis parte posita sit haec, de qua agimus, imago et similitudo. Et: An soli viro, an etiam foeminae eamdem imaginem et similitudinem indiderit Deus.
 
 
-[0875B] {#pl.10.0875b}
+[875B] {#pl.10.875b}
 QUAESTIO III et IV. In qua hominis parte posita sit haec, de qua agimus, imago et similitudo. Et: An soli viro, an etiam foeminae eamdem imaginem et similitudinem indiderit Deus.
 75. Si ea expendimus, quae in superiori quaestione diximus, facile constabit, in corpore poni minime posse eam, de qua agimus, Dei imaginem, nisi forte in ea significatione id dicatur, quam praeeunte Augustino n. 47 proposuimus. In anima vero poni posse, minime dubito. At num in animae substantia, num in illius potentiis, num alia quapiam ratione, tum demum asseres, cum aliquam ex antea explicatis opinionibus amplecteris. Qui enim in spiritu eam imaginem collocant, in animae substantia collocant. Qui in intellectu, voluntate, libertate, aliisque hujus modi, in potentiis ponunt. Qui vero in eximia hominis perfectione, et excellentia, atque in dominio, quod supra creaturas exercet, aliisque affinibus sitam volunt, alia addant necesse est, tametsi in anima (si loqui ita volumus) fundamentum habeant, et, uti scholastici fere aiunt, adhaesionem et subjectum. Et de III quaestione hactenus.
 
 
-[0875C] {#pl.10.0875c}
+[875C] {#pl.10.875c}
 76. Quod itaque ad quartam attinet, desumitur illius solutio a solutione primae, ac secundae quaestionis, sed secundae praesertim. Etenim si in anima, illiusque potentiis, ac qualitatibus, aut, si vis, in virtutibus collocas, quis ab ea dignitate foeminas arceat? Alcimus Avitus foeminas hujusce excellentiae compotes profecto facit, cum haec ait (Ad Fuscinam sororem lib. I) : Ecce vides sexu ut careat coelestis imago, Interior sortitus homo quam mente retentat, Nec sexum acceptat.
 77. Marius item Victor foeminas ejusdem praestantiae participes videtur facere, cum Deum haec eloquentem inducit (lib. I in Genesim) : Nunc hominem faciamus, ait, qui regnet in orbe, Et sit imago Dei: similem decet esse creanti, Liber ad arbitrium fruitur qui mente creatis.
 78. Si vero in perfectione eximia, quam supra caeteras creaturas habet homo, eam similitudinem colloces; foeminam ad Dei imaginem factam neges necesse est. Etenim mulieri praestat vir, illiusque caput est. Expressissime Chrysostomus 57 : « Ut enim scias humana forma praeditum non esse numen, audi Paulum dicentem: Vir quidem non debet velari, cum sit imago et gloria Dei: Mulier autem gloria viri est, propterea debet, inquit, velum habere supra caput. Enimvero si hoc loco imaginem id appellavit, aequalem divinae omni ex parte formae similitudinem significans, et idcirco Dei imago vocatur homo, quia Deus hoc pacto figuratus est. Igitur secundum illos non virum tantum ad imaginem factum dici oportebat, sed etiam mulierem; mulieris enim virique figura, et forma, et similitudo est una. Quam igitur ob causam imago Dei vir dicitur, mulier vero non item? Quia nimirum non de imagine mentionem facit, quae in forma sita sit, sed de imagine, quae in dominatu, quam solus homo habet, non autem mulier. Nam hic quidem nemini subditus est, illa huic subdita, quemadmodum inquit Deus: Ad virum tuum conversio tua, et ipse tui dominabitur. Idcirco Dei quidem imago est vir, quia sublimiorem nullum habet, quemadmodum Deo sublimior est nullus, sed omnibus dominatur. Mulier vero gloria viri est, quia viro subjecta est. »
 
 
-[0876B] {#pl.10.0876b}
+[876B] {#pl.10.876b}
 79. Imitatur, et tantum non totum exscribit Chrysostomum Theodoretus 58 haec docens: « Homo est Dei imago, neque quoad corpus, neque quoad animam, sed tantum quod attinet ad principatum et imperium: ut cui ergo omnium, quae sunt in terra, imperium est creditum, Dei imago appellatur. Mulier autem ut quae sit in potestate viri, est viri gloria et velut imago imaginis: nam ipsa etiam aliis imperat: sed viro subjecta esse, et ei parere jussa est. » Deinde aliam rationem adjungit, ut hujusce praestantiae foeminam exortem faciat: « Non enim vir, inquit, ex muliere est, sed mulier ex viro. Ergo etiam ratione creationis viri primas partes obtinent. Etenim non est creatus vir propter mulierem, sed mulier propter virum. Hoc etiam sufficit ad ostendendum, virum jure principatum tenere: non enim hic propter illius usum, sed ipsa propter ejus usum producta est. » Eadem tradiderat quaestione XX in Genesim ( in veteri editione, interprete Joanne Pico ). Et de duabus his quaestionibus satis.
 
 ### QUAESTIO QUINTA. An Angelus ad similitudinem et imaginem Dei factus sit.
 
 
-[0876D] {#pl.10.0876d}
+[876D] {#pl.10.876d}
 QUAESTIO QUINTA. An Angelus ad similitudinem et imaginem Dei factus sit.
 80. Hujus quoque quaestionis solutio a I et II quaestionis ac secundae praesertim solutione derivatur. Si enim similitudinem et imaginem in gratiae donis colloces, quis ad similitudinem et imaginem Dei factos esse Angelos neget, cum hi in ipsa creatione uberrimis amplissimisque gratiae donis ditati sint: et ea de causa Filii Dei appellati 59 ? Ad imaginem Dei pariter factos dices, si imaginem in spiritu, illiusque potentiis, ac sublimibus qualitatibus pones. Nam haec procul dubio non modo in Angelis sunt, verum etiam in his excellunt, et praestant. Hac, ut arbitror, de causa non modo Angelum ad imaginem Dei factum, verum etiam excellentiori quadam ratione ad eamdem imaginem factum docet Gregorius Magnus, cujus verba referre hic placet (lib. XXXII Moral. cap. 18) . Scilicet ad diabolum referens quod Ezechiel de rege Tyrio ait: Tu signaculum similitudinis Dei, haec subjicit: « De sigillo quippe anuli talis similitudo imaginaliter exprimitur, qualis in sigillo eodem essentialiter habetur. Et licet homo ad Dei similitudinem creatus sit, Angelo tamen quasi majus aliquod tribuens, non eum ad similitudinem Dei conditum, sed ipsum signaculum Dei similitudinis dici, ut quo subtilior est natura, eo in illo similitudo Dei plenius credatur expressa. »
 
 
-[0877B] {#pl.10.0877b}
+[877B] {#pl.10.877b}
 81. At si vel in ea perfectione, et excellentia collocas, quam numero 46, et subsequentibus exposui, vel expresse in dominio supra caeteras creaturas, procul dubio ab Angelis ea arcenda est, ideoque imago Dei, de qua agimus.
 
 
-[0878A] {#pl.10.0878a}
+[878A] {#pl.10.878a}
 Sane Theodoretus (quaest. XX in Gen.) in eo totus est, ut eam imaginem ab Angelis arceat, et in solo homine statuat. Ad quem quidem finem cum alias rationes afferat, tum hanc sane, quod Angelus in creaturas reliquas nullam exercet potestatem, quam tamen maximam exercet homo. Sed ipsa Theodoreti verba referre praestat, ex quibus scilicet ea, quae diximus, lector per se percipiat, « Quidam ad imaginem Dei hominem creatum esse arbitrantur secundum potentiam animae invisibilem, non intelligentes, quod et Angelus invisibilis est, sicut et Daemon . . . . Quod si solus homo ex omnibus creaturis imago Dei est, peculiarem quamdam rationem hujusce denominationis oportet esse, etc. »
 
 
-[0878B] {#pl.10.0878b}
+[878B] {#pl.10.878b}
 Atque hic III dissertationi finis sit.
 
 
-[10] {#pl.10.10}
+[10] {#pl.10.10.2}
 Cap. 3, p. 39. Lactant. de divino praemio (qui quidem liber septimus est Instit. ) cap 7. Lib. II Physic. cap. 2. Et lib. I Metaph. cap. 2. Et Polit. cap. 5. Interprete Gelenio, pag. 15 edit. Lugd. anni 1561. Contra Celsum, lib. IV, n. 20, pag. 523 tomi I editionis Caroli de la Rue. Libro de diversis quaestionibus octoginta tribus, quaest. XXX. Theolog. Astronom. praefat., pag. 26 et 30 editionis Italicae. Vide obsecro quae hoc super argumento docet Augustinus l. I de Gen. adversus Manich.c.18, n. 29. Ignatius Martyr in Epistola ad Rom. n. 4; Euseb. hist. lib. VIII, cap. 7; Acta S. S. Tarachi, Probi, etc., n. 10, apud Ruinart, pag. 392 editionis Veronensis. Euseb. de Martyribus Palestinae, cap. XI (apud Ruinart n. 42: Quorum sacrosancta cadavera, etc.) Acta S Vincentii, cap. X (apud Ruinart., edit Veron., pag. 328) . Atque id ipsum, quod in Actis, legitur etiam in Prudentii Hymno de S. Vincentii Martyrio inscripto, strophe 99, 100, etc. Lib. VIII de Histor. animal. cap. 1: Sed adeo de inanimatis paulatim, sensimque ad animata natura transit ut continuatione ipsa lateat eorum confinium, et medium utriusque sit extremum. Contra Celsum lib. II, n. 9, pag. 393 tomi I edit. p. Caroli de la Rue. Tom. I edit. Venet. Concilior. Labbei pag. 867. De Rerum creatione. Perquisivi diu locum istum, nec tamen inveni. At Petavius, lib. II de Trin. 77, aliique eum allegant. Quis porro hos temere id fecisse putabit? In lib. contra Sermon. Arianor. cap. 3, alias n. 4. Ex interpretatione editionis Patr. S. Mauri, lib. de Spiritu Sancto, ad Amphilochium, cap. 8, n. 19. Lib. VIII de Trinitate, cap. 2, n. 5, et seq. toto capite. Quod de Verbo divino res mundanas creante sermonem habeat Tertullianus, haec paulo praecedentia ejusdem Tertulliani verba declarant: Ut primum Deus voluit ea, quae cum Sophiae ratione et sermone disposuerat, intra se in substantias, et species suas edere (cap. 6 ejusdem libri) . In Apotheos. Contra haeresim, quae Patrem passum affirmat, poemat. I, V. 18, etc. Contra Unionitas, id est Sabellianos haereticos, poemat. II, V. 117. Ad Matut. Domini: tempore Pasch. In exposit. fidei: quam tamen a Thaumaturgo abjudicant Petavius lib. II de Trinit. cap. 7, n. 8, Tillemontius, tom. IV Histor. Eccl. in Gregor. Thaumat. art. 2, et alii etiam. Orat. v de Mundi Opificio n. 4, pag. 284 tomi VI Oper. Chrysost. editionis Montfauconii. Ex lib. contra Anthropomorphitas, et ex Catena manuscripta. Ubi imago, continuo et similitudo est. Non autem si fit similitudo, continuo fit et imago, etc., quaest. IV in Deuteron. In iis Sermonibus, quos nondum editos exscribi jussi ex vetusto codice: haec enim docet in sermone in Dominican. XX post Pentecostem. « Sacra quoque Scriptura narrat, Deum fecisse hominem ad imaginem, et similitudinem suam. Plus autem est imago, quam similitudo. Est enim imago expressa rei similitudo, et dicitur imago, quasi vera imitago. Similitudo est rerum aliqua repraesentatio, velut illud: Videbam homines velut arbores ambulantes. Filius itaque Dei imago est Patris, quia per omnia Patri similis, et in nullo Patri dissimilis. Sicut Paulus ait: qui est Imago Dei invisibilis. Nam qualis Pater, talis Filius. Omnipotens Pater, omnipotens Filius, et sic de reliquis, quae praedicantur in substantia. Est ergo Filius vere imago, id est expressa Dei Patris similitudo. Unde dictum est: Faciamus hominem ad imaginem nostram. Sed hominem ad imaginem, quia solus Christus est imago, sed homo ad imaginem, id est ut tendat ad imaginem. » Porro Hieronymum Aretinum ne ignotum putes. Ea consule, quae Ughellus, tomo I Italiae Sacrae pag. 467, et ex eo Cave ad annum 1144 pag. 222 tomi II tradunt. Cap. 35. Porro hunc librum in editione Patrum S. Mauri invenies pag. 35 et seq. appendicis tomi IV. In eo opusculo, quod ad hunc modum inscribitur: dicta B. Albini Levitae super illud Geneseos: faciamus hominem, etc., pag. 54 Operum Alchuvini. Atque (ut obiter notem, licet id ante me adverterint PP. S. Mauri pag. 611 Appendicis tom. II Ambrosii) eadem plane exstant cap. tertio libri qui inscribitur de dignitate conditionis humanae, qui liber olim tribuebatur Ambrosio. Haeresi LXX, quae est Audianorum, n. 2 et 3, et in Ancor. n. 55. Lib. III Peri archon, seu de Principiis, n. 1, pag. 152 tomi I editionis P. Caroli de la Rue. Afferri solet Plato de legibus post medium, et in Theaeteto. Vide ejus loca apud Petavium de Opific. lib. II, 2, 10. Paulinus Nolanus sane, ut reliquos omittam, in supernaturali virtute collocat epist. ad Sever. olim 2, nunc 24, n. 9, nam idcirco, etc. Numero 3 homiliae in illud: Domine, non est in homine, tom. VI editionis Montfauc., pag. 163. De mundi Creatione hom. V, n. 4, pag. 484 tom. VI Chrysost. Part. I, cap. 1, pag. 585 tomi III Editionis Venetae Oper. S. Bernardi anni 1727. Meditat. de cognitione humanae conditionis cap. 6, pag. 371 tomi II editionis Ven. anni 1727. In locis ab eodem Petavio allegatis, cap. 2 lib. II de Opific., n. 10, 11. In Sermone in festivitatem omnium Sanctorum. In codice: midull., quae quidem vox quid denotet, prorsus ignoro: sed fortasse sordes denotat. Rursum ad instar Dei omnium conditoris, regnat homo, et judicat. Verum Deus accusatoribus, aut testibus minime indiget, quando judicat. Sic enim Cain condemnavit tanquam sceleris ejus inspector. Homo vero in judicando testibus opus habet, et accusatoribus, quum ignoret ea, quae perpetrata sunt. In epist. olim 146. In editione Veronensi Ep. 21 ad Damasum n. 40. In libro de Dignit. condit. humanae, cap. 2. Vide, obsecro, quae de hoc Scriptore docent PP. S. Mauri, pag. 612 appendic. tomi II Ambrosii. Illud certum est, haec, aliaque hujus opusculi verba eodem spectantia exstare in opusculo illo Alchuvini, qui inscribitur: dicta B. Albini Levitae super illud Genesis: Faciamus hominem, etc., adeo ut constet opusculum de Dignitate hominis inscriptum, esse potissimum ex Alchuvino consarcinatum. In Apotheos. sub titulo de natura animae, v. 21. Lege Petav. de Opif., lib. II, 2, 14. Theodoret. quaest. XX in Genesim, Joanne Pico interprete. Ex eo libro, quem inscripsit: quomodo ad imaginem facti Dei sumus. Tomo I editionis le Quien, pag. 573. Lib. IX de Trinit., cap. 4, et seq. Rursus, lib. XII, et capite postremo lib. XIV. Vide quae de eo diximus ad num. 11. Hanc imaginem in similitudine expressiori collocant, quam hominem inter, et Deum, quatenus beatus est, statuunt. Recole n. 19. In Eclog. seu parall. litt. A, titul. VIII, edit. le Quien, tom. II, pag. 310. Pag. 760 (per errorem 748) tomi II editionis P. le Quien. Si possent homines, quibus est et mundus in ipsis. Exemplumque Dei quisque est in imagine parva. Manil. IV Astron. Homil. 29 in Evangelia, ad verba illa: praedicate Evangelium omni creaturae. Marc. XVI. Orat. V. de mundi Creatione n. 4, pag. 484, tom. VI Op. Chrysost. edit. Montfauconii. In quo est ratio imaginis? in potestate, etc. Lib. VI, epist. XXXVIII, alias classe I, epist. XLIII, Horontiano. Cap. XII. Erat autem ad cujus imaginem faciebat; ad filii scilicet, qui homo futurus certior ac verior. Sermon. II in Genesim n. 2, pag. 653 Tomi IV editionis Montfauconii. In Commenta. in Episto. Pauli I ad Cor. cap. XI, ad verba illa: Vir non debet velare caput suum (interprete Gentiano Herveto). Factum est autem, cum quadam die venissent filii Dei, et starent coram Domino. Job. II, 1. Cum jubilarent astra matutina, et me laudarent omnes filii Dei. Job. XXXVIII, 7. Ad haec, Paulus haec scribit, I Cor. VIII, 5: Nam etsi sunt, qui dicantur filii Dei, sive in coelo, sive in terra: quo quidem in loco Angelos innuere videtur. Qui enim sunt filii Dei in coelo, si Angeli non sunt? Tamen quia Jobi loca aliter a nonnullis vertuntur, et Pauli locus accipi secus potest, mirum non est, si Chrysostomus palam neget, filios Dei Angelos aliquando appellari. Homines quidem, inquit ille, filii Dei dicti sunt, Angeli autem nunquam. Homil. XXII in Genes. n. 2, pag. 195 Tomi IV editionis Montfaucon.

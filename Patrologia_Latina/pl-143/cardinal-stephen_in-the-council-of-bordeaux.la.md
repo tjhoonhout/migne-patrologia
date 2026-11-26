@@ -1,17 +1,17 @@
 ---
-id: pl.143.8437
-sigla: pl.143.in-the-council-of-bordeaux
+id: pl.143.8437.la
+work: pl.143.8437
 title: "In the Council of Bordeaux"
-work: "In the Council of Bordeaux"
 creator: "Cardinal Stephen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8437.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # In the Council of Bordeaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Cardinal Stephen  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 In concilio Burdegalensi
 IN CONCILIO BURDEGALENSI Stephanus cardinalis, sedis apostolicae legatus, cellam S. Clementis de Credonio monachis Vindocinensibus asserit. (Edidit dom. MARTENE Thes. Anecd., t. IV, col. 635, ex chartario Vindocinensi.)

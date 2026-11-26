@@ -1,17 +1,17 @@
 ---
-id: pl.147.295
-sigla: pl.147.sermon-on-the-gospel
+id: pl.147.295.la
+work: pl.147.295
 title: "Sermon on the Gospel"
-work: "Sermon on the Gospel"
 creator: "Alphanus of Salerno"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/295.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Sermon on the Gospel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Alphanus of Salerno  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Sermo super evangelium
 SERMO ALPHANI Super evangelium: Cum transiret Jesus per civitatem suam, vidit hominem sedentem in telonio, Matthaeum nomine, et ait illi: Sequere me, etc.(UGHELLI, Italia sacra, tom. X, col. 79.)

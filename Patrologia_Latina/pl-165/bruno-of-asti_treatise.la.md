@@ -1,17 +1,17 @@
 ---
-id: pl.165.3385
-sigla: pl.165.treatise
+id: pl.165.3385.la
+work: pl.165.3385
 title: "Treatise"
-work: "Treatise"
 creator: "Bruno of Asti"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 165"
+authority-type: father
+edition: "PL 165"
 columns: "165"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3385.xml)"
 status: current
-anchors: "sigla.reference — {#pl.165.colN}"
+anchors: "migne-column — {#pl.165.colN}"
 ---
 
 # Treatise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.165.colN}"
 **Author**: Bruno of Asti  
 **Series**: PL 165  
 **Columns**: 165  
-
 [165] {#pl.165.165}
 Tractatus
 INCIPIUNT TRACTATUS S. BRUNONIS ASTENSIS.
@@ -82,39 +81,29 @@ De consecratione ecclesiae.
 
 ### Quid aqua significet.
 
-### What water signifies.
-
 
 [1092A] {#pl.165.1092a}
 Manifestum est itaque quod haec aqua baptismum significet, cujus aspersione ecclesia consecratur, et quodammodo baptizatur.
 
 ### Quid significet ecclesia.
-
-### What the church signifies.
 Ipsa vero ecclesia eam utique Ecclesiam designat, quae in ea continetur, id est multitudinem: unde etiam ecclesia vocatur, eo quod Ecclesiam contineat. Haec enim figura a grammaticis metonymia dicitur, quando id quod continet, ponitur pro eo quod continetur. Quale est illud, quod in Evangelio Dominus ait: « Jerusalem, Jerusalem, quae occidis prophetas (Matth. XXIII, 31) : » cum utique non ipsa Jerusalem, sed ejus habitatores prophetas occiderint. Sic etiam dicere solemus: Illa domus bona est, eo quod bonos habeat habitatores; et illa mala est, eo quod mali habitatores habitent in ea. Secundum hanc igitur significationem, haec ecclesia ex lignis, lapidibusque constructa, eam Ecclesiam designat, quae ex vivis lapidibus aedificatur; cujus lapides non calce, sed charitate junguntur et uniuntur; cujus fundamentum Christus est; cujus portae apostoli sunt; cujus columnae episcopi sunt et doctores, in quo unusquisque lapis tanto amplius rutilat, quanto fidelior et melior est.
 
 
 [1092B] {#pl.165.1092b}
 
 ### Quid sal significet.
-
-### What salt signifies.
 Quia igitur dictum est quid aqua, et quid domus significet, dicamus etiam cur haec aqua sale misceatur. Cum enim Salvator noster de baptismo loqueretur, nullam salis fecit mentionem; non enim dixit, Nisi quis renatus fuerit ex aqua salsa, vel sale mixta, vel aliquid hujus modi; sed quid dixit? « Nisi quis renatus fuerit ex aqua et Spiritu sancto, non intrabit in regnum Dei (Joan. III, 5) . » Idipsum autem et de oleo, et de chrismate dici potest; sed de his alias: interim de sale dicamus. 597 Sal enim in divino eloquio frequenter pro sapientia ponitur; unde est illud: « Sermo vester sale sit conditus (Coloss. IV, 6) . » Et Dominus discipulis: « Habete, inquit, sal in vobis, et pacem habete inter vos (Marc. IX, 43) . » Itemque: « Vos estis sal terrae; quod si sal infatuatum fuerit, in quo condietur? » (Matth. V, 13.) Hinc etiam secundum legem (Levit. II, 23) nulla hostia sine sale offertur, sed in omni sacrificio ponitur. Unde manifestum est, quod sal 15 pro sapientia ponitur. Sic est enim sapientia condimentum omnium virtutum, sicut sal est condimentum omnium ciborum. Sed quae sapientia? Non utique sapientia mundi, quae « stultitia est apud Deum (I Cor. III, 19) , » sed illa sapientia, de qua Dominus ait: « Confiteor tibi, Pater Domine coeli et terrae, quia abscondisti haec a sapientibus, et prudentibus, et revelasti ea parvulis (Luc. X, 11) . » Sed vis audire quae sit ista sapientia, quam simplex, quam facilis ad discendum? Veniat modo aliquis ad hanc aquam; veniat nunc aliquis ad baptismum, audiat hanc sapientiam, gustet de hoc sale, neque enim prius baptizatur aliquis, quam sale cibetur; hoc enim omnibus notum est; ad litteram dico. Infantibus ad fidem venientibus statim in ore ponitur sal: 16 ut quod actu habere non possunt, habeant vel significatione sacramenti. Interrogo igitur modo aliquem hominem baptizandum: « Credis in Deum Patrem omnipotentem, Creatorem omnium visibilium et invisibilium? » dicit: « Credo.--Credis et in Jesum Christum Filium ejus, unicum Dominum nostrum natum et passum? » Inquit: « Credo-- Credis et in Spiritum sanctum, sanctam Ecclesiam catholicam, sanctorum communionem, carnis resurrectionem, et vitam aeternam? » Ait ille: « Credo. » Bene instructus est iste, sapiens est, et sufficienter sale cibatus. Hoc est igitur sal, quod miscetur aquae; haec sunt prima fidei rudimenta: sine his non valet baptismus 17 . Sive enim tollas aquam, sive tollas haec verba, non est baptismus. Hoc autem dum dico, nullum praejudicium facio infantibus, et nondum intelligentibus, qui non sua, sed aliorum fide baptizantur et salvantur. Salvantur utique, si vel prius obierint, vel ad aetatem venientes fidem pro eis promissam fideliter crediderint, et custodierint; alioquin non valet baptismatis aqua, quia non est condita 18 . Dictum est itaque quid aqua, quid sal, et quid domus dedicanda significet. Nunc autem superest ut de hyssopo dicamus, cum quo ecclesiae parietes supradicti aqua asperguntur.
 
 
 [1093C] {#pl.165.1093c}
 
 ### Quid hyssopus significet.
-
-### What the hyssop signifies.
 Hyssopus naturaliter in petra nascitur: « Petra autem, ait Apostolus, erat Christus (I Cor. X, 4) . » Bona herba hyssopus, quae nascitur, et renascitur, et radicatur in Christo. Per hanc enim etsi tota fidelium multitudo intelligi possit, praecipue tamen illi per hyssopum figurantur, qui in Christi fide radicati et fundati, ab ejus amore divelli et separari non possunt. Per quod quid melius, quam episcopos et presbyteros intelligere possumus, qui 19 quanto majorem in Ecclesia obtinent dignitatem, tanto firmius Christi fidei inhaerere debent? Et per hos quidem spargitur aqua: per hos et ab his baptizantur fideles: his datum est perficere baptismatis sacramenta. Nec illud quidem praetereundum est, quod ter episcopus ecclesiam circumit, et ter parietes aqua aspergit.
 
 
 [1094A] {#pl.165.1094a}
 
 ### Quid in circuitu eundo significet.
-
-### What going in a circuit signifies.
 Apparet etiam in hoc figura baptismatis. Audi igitur quid suis discipulis Dominus dicat: « Ite, inquit, docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus sancti (Matth. XXVIII, 19) . » Hinc est igitur quod sacri canones ter in aquam mergi praecipiunt eos qui baptizantur 20 . Quia itaque Ecclesia non potest mergi in aquas, ter ab episcopo circumeunte aspergitur aqua Vides ergo, quam bene omnia, quae superius dicta sunt, baptismi conveniant sacramentis? Hinc autem illud quoque videamus, quod ter cum virga pastorali ecclesiae januas episcopus percutit.
 
 
@@ -127,64 +116,48 @@ Quid enim virga pastoralis, nisi sermo divinus, et praedicatio evangelica intell
 [1094C] {#pl.165.1094c}
 
 ### Quid litterae.
-
-### What the letters.
 Expositis igitur omnibus, quae in ecclesiae dedicatione exterius episcopus agit, hinc etiam quid interius faciat, videamus. Ingressus enim in ecclesiam, bis totum alphabetum scribit in pavimento. Per quod vel utrumque Testamentum, vel duplex sanctarum Scripturarum intelligentia figuratur. In his etiam paucis litteris omnis scientia continetur, quae semel in synagoga, et bis in ecclesiae pavimento scribuntur; Judaei enim unum 21 tantummodo recipiunt Testamentum; quod non dupliciter, ut nos, sed simpliciter tantum, et ad solam litteram interpretantur. At vero Ecclesiae filii, et utrumque recipiunt, et utrumque dupliciter, id est ad litteram, et spiritualiter intelligunt. Bis igitur in pavimento corporis nostri alphabetum scribitur, si utrumque Testamentum suscipimus, et utrumque dupliciter intelligimus. Hinc est enim, quod illa animalia immunda dicuntur, quae neque ruminant, neque ungulam findunt: illa enim animalia, quae ruminant (notum est valde quod dico) bis eumdem cibum comedunt. Cibus animae est lectio sacra; hanc autem bis comedimus, quia semel ad litteram, et iterum spiritualiter eam exponimus et intelligimus. Ungulam quoque findere, est sacram Scripturam dupliciter interpretari: quae ideo quidem ungula dicitur, quia in via bonorum operum pedes nostros firmat et munit.
 
 
 [1095B] {#pl.165.1095b}
 
 ### Quid quod in modum crucis scribitur.
-
-### What it means that it is written in the form of a cross.
 Sed quid est, quod non in directum, sed in obliquum, et in modum crucis hae litterae scribuntur? nisi quia sacrarum Scripturarum intelligentiam pertingere non valet, qui crucis mysterium non recipit, et Christi passione non credit se esse salvatum. Soli enim Christiani hanc intelligentiam habent, qui crucis signaculo insigniti sunt: quibus « vicit leo de tribu Juda, radix David aperire librum, et solvere septem signacula ejus (Apoc. V, 5) . » In Christi namque passione 22 verum templi scissum est, et revelata sunt Sancta sanctorum 23 . Caetera videamus.
 
 
 [1095C] {#pl.165.1095c}
 
 ### Quid aqua interius benedicta.
-
-### What the water blessed inwardly.
 Post haec autem episcopus aliam item aquam benedicit, cui non tantum sal, sicut priori, de quo supra diximus, sed vinum quoque cum cinere 24 miscet. Haec autem aqua Spiritum sanctum significat, sine cujus afflatione nihil unquam sanctificatur, et sine cujus gratia non fit remissio peccatorum. Quod autem Spiritus sanctus aqua vocetur, ipsa Veritas ostendit, dicens: « Qui credit in me, sicut dicit Scriptura, flumina de ventre ejus fluent aquae vivae (Joan. VII, 38) . » Quod quid significet, mox Evangelista exponens ait: « Hoc autem dixit de spiritu, quem accepturi erant credentes in eum (ibid., 39) . » Aqua igitur Spiritus sanctus. Et vide ordinem sacramenti: exterius aqua, interius Spiritu sancto consecratur. Hoc est enim, quod Dominus ait: « Nisi quis renatus fuerit ex aqua, et Spiritu sancto (Joan. III, 5) . » Ecce aqua, ecce Spiritus. In baptismatis igitur sacramento nec aqua sine Spiritu, nec Spiritus sine aqua, quod quidem ipse Spiritus significabat, qui in prima mundi creatione « ferebatur super aquas (Gen. I) . » Hac igitur aqua et ipsum altare, et totum interius templum aspergitur. De sale autem, quod ei additur, superius dictum est. Diximus enim, quod prima fidei rudimenta significet. Poterant ista sola sufficere ad baptismi sacramentum; sed sancti Patres nostri, qui Spiritu 599 Dei ista constituerant, voluerunt nobis satisfacere, non solum in his quae pertinent ad virtutem sacramenti, verum etiam in illis quae pertinent ad significationem: sufficit enim aqua, et Spiritus ad baptismi perfectionem: caetera vero, quae adduntur, ad significationem pertinent. Non enim oleum, vel chrisma habuit Philippus apostolus, quando eunuchum baptizavit. Haec tamen jam nunc praetermittenda non sunt, quae ad significandum aliquid, sanctorum diligenti expositione, addita sunt 25 .
 
 
 [1096A] {#pl.165.1096a}
 
 ### Quid vinum significet.
-
-### What the wine signifies.
 Dicamus igitur quid vinum significet. Vinum enim in hoc loco majorem, et spiritualem divinae legis intelligentiam designat. Unde ad nuptias vocatus Salvator noster in vinum aquas convertit, quatenus majori intelligentia nos erudiret, et spiritualis novaeque doctrinae nectare satiaret. Divina namque Scriptura, ad litteram intellecta, aqua est sine sapore et jucunditate; quae si spiritualiter intelligatur, vinum fit, et quidem miri saporis, magnaeque suavitatis. Quod enim interest inter aquam et vinum, hoc interest inter litteram et spiritum; unde Apostolus inquit: « Littera occidit, spiritus autem vivificat (I Cor. III, 6) . » Hoc autem vinum Psalmista olim promittens ait: « Inebriabuntur ab ubertate domus tuae, et torrente voluptatis tuae potabis eos (Psal. XXXV, 9) . » Itemque: « Calix tuus mebrians, quam praeclarus est! » (Psal. XXII, 5.) Et iterum: « Hunc humiliat, et hunc exaltat, quia calix Domini vini meri plenus misto (Psal. LXXIV, 8, 9) . » Humiliat enim Dominus Judaeum, exaltat gentilem. Quare? quia ille litteram sequitur, quae occidit: hic merum vinum et spiritualem intelligentiam bibit. Tota enim perditio Judaeorum in hoc est, quod litterae creduli spiritualem intelligentiam recipere nolunt. Unde Psalmista: « Fiat mensa eorum coram ipsis in laqueum, et in retributionem, et in scandalum, obscurentur oculi eorum, et dorsum eorum semper incurva (Psal. LXVIII, 23) . » Haec enim mensa divina Scriptura est: de cujus deliciis animae nutriuntur, de quibus quodcunque animal comederit, vel biberit, nisi ruminaverit, non vivet. Bonum est igitur hoc vinum, sed illis bonum, qui bene, et fideliter Deo utuntur. Ad hoc enim bibendum in Canticis canticorum ipse Dominus nos invitat, dicens: « Comedite, amici mei, et inebriamini, charissimi. Ego dormio, et cor meum vigilat (Cant. V, 1, 2) . » Nunc igitur nos inebriari Dominus jubet, cum alibi de ebrietate fugienda dicat: « Videte ne corda vestra graventur in crapula et ebrietate (Luc. XXI, 34) . » Est igitur et bona, et mala ebrietas; neque enim potest esse nisi bonum, quod Dominus jubet; et iterum non potest esse nisi malum, quod Dominus prohibet. Bona est enim ebrietas mentis 26 . Et de vino quidem quid significet, sufficienter dictum est.
 
 
 [1097A] {#pl.165.1097a}
 
 ### Quid cinis significet.
-
-### What the ash signifies.
 Restat nunc ut de cinere dicamus. Sed quid cinis, nisi poenitentia? Sedere namque in cinere, cilicio indui, poenitentium est. Hinc est enim quod de Ninivitis poenitentibus dicitur: « Quia rex ipse surrexit de solio suo, et indutus est sacco, et sedit in cinere (Jon. III, 6) . » Hinc et David: « Quia cinerem, inquit, tanquam panem manducabam, et potum meum cum fletu temperabam (Psal. CI, 10) . » Hinc et Abraham: « Loquar ad Dominum meum, cum sim pulvis et cinis (Gen. XVIII, 27) . » Hinc et peccanti homini dicitur: « Quid superbis, terra et cinis? » (Eccli. X, 9.) Babyloniae quoque Dominus per prophetam loquitur 27 : « Descende, inquit, sede in pulvere, virgo filia Babylonis, non est solium ultra tibi (Isa. XLVII, 1) . » Unde et consuetudo in Ecclesia inolevit, ut per singulos annos in initio quadragesimae capita nobis cinere aspergamus. His autem et similibus facile ostenditur, quia per cinerem poenitentia designatur. Quia igitur dictum est, quid aqua, quid sal, quid vinum, et quid cinis significet, dicamus modo quare simul misceantur, ut eorum aspersione ecclesia consecretur. Puto enim, quod sine his, quod si vel unum defuerit, populus Domini, quod est Ecclesia, neque sanctificatur, neque solvitur a peccatis. Et de aqua quidem manifestum est: Quia « nisi quis renatus fuerit ex aqua, et Spiritu sancto, non intrabit in regnum coelorum (Joan. III, 5) . » De sale quoque non dubium est, quia sine fidei condimento, quod in sale significatur, nemo unquam salvari poterit, etiamsi aqua baptismatis aspergatur. Sed quid dicam de vino, per quod spiritualis intelligentia designatur. Quo qui aspersus non fuerit, quicunque de eo non biberit, vel propinantibus non crediderit, ad vitae aeternae beatitudinem non perveniet. Cineris quoque aspersio, per quam poenitentia intelligitur, 600 tam necessaria est, ut sine ea non fiat remissio peccatorum 28 : per ipsam enim pervenitur ad baptismum, ipsa est unicum et singulare refugium peccatoribus post baptismum. Unde et non immerito baptismus vocatur, dicente Evangelio de Joanne: « Quia venit in universam regionem Galilaeae praedicans baptismum poenitentiae in remissionem peccatorum (Luc. III, 3) . » Dicebat enim: « Poenitentiam agite, appropinquavit enim regnum coelorum (Matth. III, 2) . » Sic coepit praedicatio Joannis, sic coepit praedicatio Christi. In his autem omnibus soli parvuli excipiuntur, et caeteri, qui intelligentiam non habent. Haec est igitur causa, quare haec omnia, id est aqua, sal, vinum, et cinis simul misceantur, quia, ut diximus, si vel unum defuerit parvulis, nihil caetera prosunt 29 . Quibus ita permistis accedit episcopus ad altare, et accepto fasciculo hyssopi, hac supradicta aqua aspergit, atque sanctificat ecclesiam, et altare.
 
 
 [1098A] {#pl.165.1098a}
 
 ### Quid altare.
-
-### What the altar.
 Sed quid altare in templo significat? Apostolus enim dicit: « Templum Dei sanctum est, quod estis vos (I Cor. III, 17) . » Si ergo templum Dei sumus, et altare habemus; altare cor nostrum est: hoc enim cor in homine, quod est altare in templo. In hoc enim altare fit sacrificium laudis, et jubilationis 30 ; unde Psalmista: « Sacrificium Deo spiritus contribulatus, cor contritum et humiliatum Deus non spernit (Psal. L, 19) . » In hoc altari fit commemoratio corporis et sanguinis Christi. Hinc preces ascendunt in coelum, quia ad cor respicit Deus. Hoc igitur altare aspergitur aqua, quando corda hominum evangelica praedicatione mundantur a peccatis.
 
 
 [1098B] {#pl.165.1098b}
 
 ### Aqua est praedicatio.
-
-### Preaching is water.
 Nam et praedicatio aqua est, secundum illud: « Omnes sitientes, venite ad aquas (Isa. LV, 2) . » Itemque: « Aqua profunda verba ex ore viri (Prov. XVIII, 4) . » Et item 31 : « Reputetur ut pluvia eloquium tuum (Deut. XXXII, 2) . » Hac igitur aqua, id est evangelica praedicatione, et a S. Spiritus sanctificatione cordis altare, et totus homo mundatur et sanctificatur. Ecce altare aspersum est, aquis baptizatum est. Restat igitur ut confirmetur, et chrismate liniatur. Hoc enim in hominibus ipsis fieri videmus. Prius enim baptizantur, et sic postea chrismate confirmantur.
 
 
 [1098C] {#pl.165.1098c}
 
 ### Quid oleum.
-
-### What the oil is.
 Dicamus igitur quid oleum, et chrisma significet. Non enim sine causa jam baptizati, et a peccatorum sorde mundati oleo unguntur, et chrismate. Oleum enim misericordiam designat quam qui non habet, id ipsum amisit, quod baptizatus est. Unde ipsa 32 Veritas ait: « Si non remiseritis hominibus peccata eorum, nec Pater vester dimittet vobis peccata vestra (Matth. VI, 15) . » Hinc est quod servus ille damnatus, qui centos denarios conservo suo dimittere noluit, dicente Domino: « Serve nequam, omne debitum dimisi tibi, quoniam rogasti me: nonne ergo oportuit et te misereri conservi tui, sicut et ego tui misertus sum? » (Matth. XVIII, 32.) . Bene autem oleum misericordiam significat, quia sicut illud in liquoribus, ita et misericordia in bonis operibus superior est. Quemcunque enim liquorem in oleum fundas, oleum semper desuper natat. De misericordia quoque scriptum est: « Suavis Dominus universis, et misericordia ejus super omnia opera ejus (Psal. XIV, 5) . » -- « Superexaltat enim misericordia judicium (Jac. II, 13) . » Hinc est etiam quod Dominus ait: « Misericordiam volo, et non sacrificium (Matth. IX, 13) . » Multa sunt, quae de misericordia dici possunt. Siquidem « Misericordia Domini plena est terra (Psal. XXXII, 5) . » -- « Sed quis sapiens, et custodiet haec, et intelliget misericordias Domini? » (Psal. CVI, 43.) Hac igitur ungatur, hoc oleo liniatur altare cordis nostri, ut semper misericordiae memores, aquae aspersionem, et baptismi regenerationem non amittamus. Quid enim prodest, quod hyssopo aspersi, et a sacerdotibus baptizati sumus, si Pater noster, qui in coelis est, non dimiserit nobis peccata nostra 33 ? Semper igitur in misericordiae oleo natent corda nostra, quatenus nobis dimittantur peccata nostra. Haec autem de oleo.
 
 
@@ -197,16 +170,12 @@ Si huic balsamum addamus, fit chrisma quo reges unguntur et sacerdotes, balsamum
 [1099C] {#pl.165.1099c}
 
 ### Quid significet consecratio chrismatis et olei.
-
-### What the consecration of chrism and oil signifies.
 Nunc autem dicendum est cur in olei et chrismatis consecratione ter super eam episcopus halat. Legimus enim in Evangelio quod Dominus in discipulos insufflaverat, dicens: « Accipite Spiritum sanctum: quorum remiseritis peccata remittuntur eis, et quorum retinueritis, retenta sunt (Joan. XX, 22) . » Hic igitur halitus illam insufflationem significat, qui ideo ter quidem fit, quia Spiritus sanctus a Patre Filioque procedit, et a seipso non venit. Poterat enim Salvator noster sine omni insufflatione dare Spiritum sanctum, quem ideo insufflando dedit, ut ab ipso quoque, sicut et a patre ejus procedere intelligamus. Quamvis enim nesciamus, quomodo Spiritus sanctus a Patre Filioque procedat (hoc enim in hac vita, in qua non videmus nisi per speculum et in aenigmate, nulli revelatur), certissime tamen scimus, et nullatenus dubitamus eum procedere a Patre et Filio, id est de substantia Patris et Filii. Hoc enim ei proprium est et de nulla alia substantia procedit, a nullo alio mittitur et a nullo alio datur Spiritus sanctus. Datur enim officio sacerdotum, sed non a sacerdotibus: sic enim adest virtus Christi per insufflationem, quae fit a sacerdotibus in honorem significationis Spiritus sancti, per verba quae dicuntur in nomine suo 34 .
 
 
 [1100A] {#pl.165.1100a}
 
 ### Quid cerei.
-
-### What the candles are.
 Duodecim autem cerei duodecim apostoli sunt, quorum doctrina fugatae sunt tenebrae, quorumque praedicatione illuminatus est mundus. Lapis autem altaris non solum Christum, sed Christi quoque membra significat. De quo lapide scriptum est: « Erexit Jacob lapidem in titulum fundens oleum desuper (Genes. XXVIII, 18) . » De quo et Psalmista: « Speciosus forma prae filiis hominum, diffusa est gratia in labiis tuis. Dilexisti justitiam et odisti iniquitatem, propterea unxit te Deus, Deus tuus, oleo laetitiae prae consortibus tuis (Psal. XLIV, 3) . » Ergo non solum ipse, sed et consortes ejus per ipsum oleo laetitiae uncti sunt. Unde manifestum est, quia in illo lapide et ipse significatur et membra ejus.
 
 
@@ -217,8 +186,6 @@ Quia vero sanctorum reliquiae in altari ponuntur, altare quoque cordis nostri si
 [1100C] {#pl.165.1100c}
 
 ### De ritu in conferendo baptismate.
-
-### Concerning the rite in conferring baptism.
 His igitur ita dispositis, dicendum est qualiter haec sacramenta suscipiet qui ad fidem noviter venit; is enim, qui ad Ecclesiam venit, prius de fide interrogatur. Qui postquam se credere respondet, sacerdos ei in faciem insufflat, ut Spiritus sanctus ingrediatur et a Spiritu sancto malignus spiritus ejiciatur 35 . Adest enim, ut modo diximus, Spiritus sanctus, non solum verbis, quae dicuntur in nomine suo, verum etiam significationibus, quae fiunt in honore suo. Deinde in Ecclesiam introducitur et fidelium populo sociatur; ac sacerdos ei salem ponit in ore, per quod quid significetur superius diximus. Hoc enim sal prima fidei documenta significat, sine quorum condimento insulsus est omnis homo. Postmodum vero ejus nares et aures cum saliva tangit, quod ipse Dominus et Salvator 602 noster tunc nobis exposuit, quando exiens de finibus Tyri et veniens per Sidonem ad mare Galilaeae sanavit hominem surdum et mutum: expuens enim tetigit linguam ejus, et ponens digitos suos in auricula ejus dicit: « Epheta, quod est adaperire, et statim, » ut ait evangelista, « apertae sunt aures ejus, et solutum est vinculum linguae ejus, et loquebatur recte (Marc. VII, 35) . » Saliva igitur Christi, dulce do est verborum defluentium ex ore Christi, et ipsa divinitas Christi non sanat. Nares itaque ei tanguntur, ut divinam veritatem suscipiat, qua bonum a malo discernat, odorem et sanam doctrinam separare valeat a fetore haereticae pravitatis. Hinc enim Ecclesiae dicitur: « Nasus tuus sicut turris Libani, quae respicit contra Damascum (Cant. VII, 4) . » Tanguntur autem et aures, ut verbis evangelicis pateant, et vanas, et inutiles fabellas a se repellant. « Corrumpunt enim bonos mores colloquia prava (I Cor. XV, 35) . » Deinde ad baptismum veniens prius in pectore, et inter scapulas oleo ungitur, quatenus intelligat, sine misericordiae oleo, etiamsi baptizatur, se tamen Deo placere non posse. Et de oleo quidem superius diximus. Bene autem quidem in pectore ungitur, ubi est cor, memoria, et ratio, et intellectus: quatenus semper misericordiam in corde habeat et nunquam pietatis et misericordiae obliviscatur. Sed quia non sufficit ut misericordia in mente solummodo habeatur, nisi et corpore exerceatur, ungitur etiam et inter scapulas, ut audiat Apostolum dicentem: « Alter alterius onera portate, et sic adimplebitis legem Christi (Galat. VI, 2) . » In scapulis, et super humeros feruntur onera. Hoc enim ipse Dominus ostendit, dicens de Pharisaeis: « Qui alligant onera gravia et importabilia, et imponunt in humeros hominum (Matth. XXIII, 4) . » Oleum igitur a corde transfertur ad scapulas, quando misericordia, quae mente concipitur, opere perficitur. De baptismo autem satis superius dictum est.
 
 
@@ -229,32 +196,24 @@ Postquam autem baptizatus est homo, suscipit vestem candidam, per quam interiori
 [1102A] {#pl.165.1102a}
 
 ### De confirmatione.
-
-### Concerning confirmation.
 Nunc autem sola confirmatio restat, quae ab episcopis fieri jubetur, in qua totius Christianorum religionis mysterii plenitudo completur. In baptismo namque per Spiritum sanctum datur remissio peccatorum. Hic autem ipse Spiritus invitatur ut veniat, et domum ipsam quam sanctificavit, defendere et habitare dignetur. Nam et ipsi apostoli post baptismum acceperunt Spiritum sanctum, quem utique in ipso baptismo jam acceperant in remissionem peccatorum. Neque enim credendum est eos baptizatos non fuisse 36 , qui et alios baptizabant, et ipsum Dominum dixisse audierant: « Nisi quis renatus fuerit ex aqua et Spiritu sancto, non intrabit in regnum Dei (Joan. III, 5) . » Acceperunt autem iterum Spiritum sanctum, quo ligarent et solverent a peccatis. « Insufflavit enim Dominus in eos, » ut ait evangelista, « et dixit: Accipite Spiritum sanctum: quorum remiseritis peccata, remittuntur eis, et quorum retinueritis, retenta sunt (Joan. XX, 22) . » Receperunt et iterum in die Pentecostes, ad totius virtutis et scientiae perfectionem. Ad cujus utique similitudinem et significationem haec ultima confirmatio fieri jubetur. In quo manifestum est quod hoc sacramentum non iteratur, siquidem propter aliud, et aliud datur. 37 Quamvis enim prius in vertice et postea in fronte chrismate ungatur, non tamen iteratur chrismatis sacramentum, quia ut superius ostendimus propter aliud, et aliud fit, sicut et baptismum iterari non dicimus cum toties aqua aspergamur. Ibi enim reiteratur sacramentum, ubi idipsum datur propter idem ipsum. Veluti si quis baptizatus iterum in aquis baptismatis mergeretur, 603 quatenus ab originali et aliis peccatis solveretur; aliter enim non rebaptizatur, etsi multoties aliquis baptismatis aquis mergatur. Haec autem ultima consignatio 38 ideo quidem in fronte fit, quia perfectorum est, non in occulto, sed palam, et in manifesto Christi nomen semper habere 39 . Hinc est, quod Joannes apostolus ait: « Vidi supra montem Sion agnum stantem, et cum eo centumquadraginta quatuor millia, habentes nomen ejus, et nomen Patris ejus scriptum in frontibus suis (Apoc. XVI, 1) . » Stare enim, et in monte stare, et cum agno stare perfectorum est. Ipsi enim apostoli, antequam ungerentur, nondum stabant, nondum perfecti erant, adhuc timebant et nondum Christi nomen in fronte gerebant 40 .
 
 
 [1103A] {#pl.165.1103a}
 
 ### De vestibus episcopalibus: quid significent vestimenta episcopalia 41 .
-
-### Concerning episcopal vestments: what the episcopal vestments signify 41 .
 Expositis omnibus, quae superius dicta sunt, de vestibus sacerdotalibus, et quid sandalia, quid amictus et ephod, quid cinctorium et subcinctorium, quid orarium et tunica, quid dalmatica et planeta, quid pallium et acus, quid mitra, quid manipulus significent, videamus. Legimus in Evangelio Christi discipulos sandaliis calceatos a Domino missos (Marc. VI, 9) : calceatos utique in praeparatione Evangelii pacis. Si enim calceati non essent, quomodo supra serpentes et super scorpiones calcare potuissent. Respiciant igitur sandalia episcopi, respiciant calceamenta apostolica, cogitent cur ita calceati sint, imitentur eorum exempla, quorum imitantur calceamenta; instent praedicationi, quatenus et ipsi calceati sint in praeparatione Evangelii pacis. Haec calceamenta non sunt honoris, sed laboris; non ad quiescendum, sed ad iter agendum calceantur, qui calceantur. Haec est igitur causa cur sandaliis episcopi utantur.
 
 
 [1103B] {#pl.165.1103b}
 
 ### De amictu et ephod.
-
-### Concerning the amice and ephod.
 Amictus autem, et ephod, et caetera indumenta sacerdotalia, quae ex lino conficiuntur, pene eamdem significationem habent. Significant enim, utriusque hominis castitatem et puritatem, quae quia prae caeteris candida sunt et frequentius abluuntur. Eamdem significationem habent in Novo, quam habuerunt in Veteri Testamento. Et amictus quidem, quo et collum stringitur et pectus tegitur, interioris hominis castitatem designat; tegit enim cor, ne cogitet vanitates; stringit collum, ne inde ad linguam transeat mendacium. His enim duobus, id est cogitationibus et mendacio corrumpitur anima; his amittit castitatem et incipit fornicari. Unde ipse Dominus ait: « Quae autem ex corde exeunt, haec sunt, quae coinquinant hominem; ex corde enim exeunt cogitationes malae, adulteria, furta, perjuria, homicidia, et similia: haec sunt, quae coinquinant hominem: non lotis manibus manducare non coinquinat hominem (Matth. XV, 18-20) . » Sentiat igitur cor lineum amictum et candidum indumentum, quo premitur et intelligat quod in eo significatur; et sic semper castitatis, et munditiae amor luxuriosis, et iniquis cogitationibus non corrumpatur; quod si aliquando corruptum fuerit, ne male tamen cogitata foris erumpere valeant, lineus amictus collum cingit et stringit. Semper igitur collum episcopi lineo stringatur amictu, quatenus eloquia ejus sint eloquia casta, et inde mendacium transire non valeat. Similiter autem et per ephod castitas corporis figuratur; quod in renibus quidem cinctorio stringitur, quia ibi praecipue luxuria dominatur 42 . Unde ipsa Veritas ait: « Sint lumbi vestri praecincti (Luc. XII, 15) . » Lumbos enim praecingere est luxuriae impetus castitatis imperio refrenare. Hinc et de diabolo dicitur: « Virtus ejus in lumbis ejus, et fortitudo illius in umbilico ventris sui (Job IV, 11) . » Necesse est igitur, et ephod, id est virtus, et fortitudo castitatis illis in locis stringatur, et figuratur, in quibus maxima luxuria dominatur. Cinctorium enim significat legem et justitiam, quia sicut cinctorium substentat vestes, ne a stercore terrae tangantur; sic lex et justitia constringunt fideles, ne vergant 604 animam ad mundi hujus delicias. Ab hoc autem cingulo, sive cinctorio duplex subcinctorium pendet, quia duo sunt, quibus castitas roboratur et sine quibus difficile conservatur, id est oratio et jejunium. Attendant igitur ad subcinctorium episcopi, instent jejunio et orationi: his armis se defendant ab impetu libidinis et spiritu fornicationis: « Hoc etenim genus non ejicitur, nisi in oratione, et jejunio (Matth. XVII, 11) . » Domini verba sunt.
 
 
 [1104B] {#pl.165.1104b}
 
 ### De orario.
-
-### Concerning the orarium.
 
 
 [1104C] {#pl.165.1104c}
@@ -264,92 +223,68 @@ Sed quid per orarium intelligimus, nisi id quod Dominus ait: « Tollite jugum me
 [1104D] {#pl.165.1104d}
 
 ### De tunica.
-
-### Concerning the tunic.
 Tunica autem in Veteri Testamento hyacinthina solummodo erat et alterius coloris non erat, per quam angelica vita et coelestis conversatio designatur. Coeli namque colorem habent hyacinthi 43 . Et tali quidem tunica Apostolus indutus dicebat: « Nostra conversatio in coelis est (Philip. III, 20) . » Ad hanc igitur tunicam respiciat episcopus, totusque mente et desiderio ad coelestia transferatur. Si enim candida fuerit, significat, quod omnes, qui Scripturarum cibos Ecclesiae subministrant, candidi esse debent et immaculati. Si autem alterius coloris tunica fuerit, sit et alterius significationis.
 
 
 [1105A] {#pl.165.1105a}
 
 ### De dalmatica.
-
-### Concerning the dalmatic.
 Dalmatica 44 vero magis ad ornatum quam ad significationem pertinere videtur, quae et post alia indumenta sacerdotalia inventa esse probatur. Fimbriae tamen, quae in dalmaticis a sinistro latere pendent, hujus vitae impedimenta, superfluitates et sollicitudines significare possunt; quae, quoniam in altera vita non sunt, merito neque fimbriae in dextero latere ponuntur: per dexteram namque, et sinistram utramque vitam significari usitatissimum est, unde et illud: « Laeva ejus sub capite meo, et dextera illius amplexabitur me (Cant. II, 6) . » Qui igitur dalmatica induitur, utriusque vitae recordetur, eligat meliorem, illam videlicet quae impedimenta, superfluitates, curas et sollicitudines non habet.
 
 
 [1105B] {#pl.165.1105b}
 
 ### De planeta.
-
-### Concerning the chasuble.
 Sed quid planeta, quae et casula vocatur, nisi charitatem significat 45 ? Unde et merito superior est. Siquidem Deus charitas est. Haec enim vestis omnia alia vestimenta intra se claudit et continet, sicut et in charitate omnia legis et prophetarum mandata continentur, dicente Apostolo: « Plenitudo legis charitas est (Rom. XIII, 10) 46 » , et Dominus in Evangelio: « Diliges Dominum Deum tuum ex toto corde tuo, et proximum, sicut teipsum: in his duobus mandatis universa lex pendet, et prophetae (Matth. XXII, 37 et seqq) . » Quia igitur planeta omnia alia vestimenta continet intra se, merito illam virtutem significat, quae omnia legis et prophetarum mandata continet in se.
 
 
 [1105C] {#pl.165.1105c}
 
 ### Quid pallium significet.
-
-### What the pallium signifies.
 Restat nunc ut de pallio dicamus, per quod simul utrumque et superhumerale et rationale 47 intelligimus. Quia enim super utrumque pontificis humerum jacet, superhumerale dicitur. Quia vero inde descendens in ipso pontificis pectore jungitur, rationale vocatur. Habebat enim Aaron superhumerale et rationale, quae catenulis aureis simul jungebantur; et superhumerale quidem ab humero usque 605 ad humerum extendebatur. Rationale vero quadrangulum erat et duplex, sicut et pallium duplex est. Habebat autem mensuram palmi tam in longitudine quam in latitudine, quae mensura pectori pontificis ornando et operiendo sufficeret. Habet igitur pallium eamdem cum superhumerali et rationali significationem, quamvis eamdem non habeat compositionem. Dicamus itaque quid superhumerale et quid rationale significet, et hoc breviter, quia de his sufficienter in Exodo diximus. Quid enim superhumerale, quo humeri episcopi ornantur et onerantur, nisi episcopalis dignitatis onus significat? Magnum onus est dignitas episcopalis: isti humeri totius Ecclesiae onera ferre, et oves languidas et populi peccata ferre debent. Illi episcopi superhumerale non habent, qui aliorum onera ferre recusant: quales erant illi de quibus Dominus ait: « Alligant onera gravia, et importabilia, et imponunt in humeris hominum, digito autem suo nolunt ea movere (Matth. XXIII, 4) . » Summus autem Pontifex ille noster tali superhumerali ornatus erat, qui relictis ovibus nonaginta novem, unam, quae perierat, quaerere venit, quam inventam propriis humeris imposuit et ad pascua reduxit. Rationale vero quid significet, et nomine ipso et loco super quem ponitur, intelligi potest. Ponitur enim super pectus pontificis, ad cordis thesaurum et sapientiae secretarium custodiendum. Hoc enim rationale super pectus habet ille, qui dicebat: « In corde meo abscondi eloquia tua, ut non peccem tibi (Psal. CXVIII, 2) . » Ubi est enim rationale, ibi est ratio, et sapientia, et scientia; hoc enim rationale significat. In quo igitur pectore et corde ista non fuerint, ibi rationale poni non debet: si enim ponitur, inutile est et quasi sigillum nihil custodiens. Dicitur autem rationale judicii; ut qui eo utitur rationabiliter judicet, sapienter judicet, vera judicet, nihil temere, nihil incaute, nihil inordinate judicet. Haec autem de rationali et superhumerali dicimus, quatenus per haec, quid pallium significet intelligatur. Est autem pallium in sinistra duplex, quia quandiu in hac vita sumus, quae per sinistram significatur, duplicitate carere non possumus, siquidem nunc prosperis extollimur, nunc adversis frangimur; nunc terrena petimus, nunc coelestibus adhaeremus; nunc carni, nunc menti servimus. In dextera vero pallium duplex non est, quia in altera vita duplicitas nulla est; ibi enim est prosperitas sine adversitate, gaudium sine tristitia, felicitas sine miseria; illa igitur vita caret duplicitate, non habens maculam neque rugam. Fit autem pallium ex lana, vili scilicet materia, ut habeat pretium non a se, sed in eo quod significatur in se, ut non oculis, sed mente spectabile sit, ut non ad ornandum, sed ad aliquid significandum indui intelligatur.
 
 
 [1106D] {#pl.165.1106d}
 
 ### De vittis.
-
-### Concerning the ribbons.
 Vittas autem, quae in pallio positae ante, et retro, rationale et superhumerale ad inferiora trahunt, hujus vitae curas et sollicitudines significare putamus, quibus et cor et humeri pontificis sic saepissime gravantur et impediuntur, ut a proprio statu eum avertant, et vana quaedam et transitoria eum cogitare et portare compellant. Has igitur vittas inspiciat episcopus, et earum iniquo gravamine cor humerosque excutiat.
 
 
 [1107A] {#pl.165.1107a}
 
 ### De acu.
-
-### Concerning the pin.
 Acus autem non ad pungendum, id est non propter vitae hujus punctiones, ut quidam putant, sed ad planetam palliumque jungendum inventae sunt. Quaedam ansulae antiquitus in planeta positae erant, quibus acus inferebantur et pallium simul cum planeta firmabant, ne a suo loco pallium moveretur. Possumus autem per acus, quia tres sunt, fidem, spem et charitatem intelligere, sine quibus pallium ab episcopo teneri non potest. Qui igitur habet pallium, habeat et acus, quibus liget et stringat, et teneat pallium. Et de pallio quidem tantum nos dixisse sufficiat.
 
 
 [1107B] {#pl.165.1107b}
 
 ### De mitra.
-
-### Concerning the mitre.
 Mitra autem, quia linea est 48 , castitatis candorem munditiamque significat, sicut et amictus et ephod, de quibus superius dictum est. Bene autem totus a capite usque ad pedes lino 606 episcopus operitur, quia omnis ejus honor et gloria, castitas et munditia est. Hoc autem ornamentum multum erat capiti necessarium, quia ibi sunt quinque corporis sensus, quibus corruptis facile castitas violatur. Unde Psalmista: « Averte, inquit, oculos meos, ne videant vanitatem (Psal. CXVIII, 37) . » Et beatus Job: « Pepigi, » inquit, « foedus cum oculis meis, ne cogitarem de virgine (Job XXXI, 1) . » Ne igitur sensus episcopi violentur, merito mitra castitatis ejus caput ornatur et operitur.
 
 
 [1107C] {#pl.165.1107c}
 
 ### De manipulo.
-
-### Concerning the maniple.
 Sed quid per manipulum, nisi bona opera intelligamus? Unde et illud: « Euntes ibant, et flebant mittentes semina sua, venientes autem venient cum exsultatione portantes manipulos suos (Psal. CXXV, 6) . » Cogitet igitur episcopus quid in ejus manu sinistra manipulus significet, ne quando bonae operationis in praesenti vita, quae per sinistram significatur, obliviscatur. Nisi enim aliquid significaret, ridiculum quoddam videretur esse in manu manipulum ferre. « Est igitur hoc, sicut scriptum est, signum aliquod de manu nostra, et quasi appensum quid ante oculos nostros (Exod. XIII, 16) 49 . »
 
 
 [1108A] {#pl.165.1108a}
 
 ### De chirotecis.
-
-### Concerning the gloves.
 Quaeris fortasse cur manus quoque chirotecis induantur? Breviter respondeo: ut castae sint, mundae sint, et ab omni sorditate immunes et nitidae sint.
 
 ### De annulo.
-
-### Concerning the ring.
 Annulus quoque in digito episcopi quoddam signum esse videtur, per quod Christi vicarius esse intelligitur, ut ejus sponsam, quae est Ecclesia, regat et custodiat. De hoc enim sponso et sponsa Joannes loquitur, dicens: « Qui habet sponsam sponsus est (Joan. III, 29) ; » amicus autem sponsi quis? . . . Est igitur episcopus et amicus, et vicarius sponsi: quod si vicarius est, et ipse quodammodo sponsus est.
 
 
 [1108B] {#pl.165.1108b}
 
 ### De summo pontifice.
-
-### Concerning the Supreme Pontiff.
 Summus autem pontifex propter haec et regnum portat (sic enim vocatur) et purpura utitur, non pro significatione, ut puto, sed quia Constantinus imperator olim beato Silvestro omnia Romani imperii insignia tradidit 50 . Unde et in magnis processionibus omnis ille apparatus pontifici exhibetur, qui quondam imperatoribus fieri solebat. Haec autem de vestibus sacerdotalibus dicta sint.
 
 ### De consecrationibus episcoporum.
-
-### Concerning the consecrations of bishops.
 Nunc autem dicendum est quid in episcoporum consecrationibus Evangeliorum liber humeris impositus, et capitis, et manuum unctio designet. Haec enim sub figura fieri videntur; non autem ad sortes quaerendas, ut stulti opinantur. Evangeliorum liber ejus, qui consecratur humeris imponitur, ut per hoc intelligatur cui labori et oneri subjicitur 51 , et ut pondus praedicationis eum circumquaque ferre non pigeat. Et quia non solum episcopus, sed et rex in Ecclesia constituitur, secundum antiquorum consuetudinem, ejus caput ungitur ejusque corona chrismate consecratur. De hoc enim unguento scriptum est: « Sicut unguentum in capite, quod descendit in barbam, barbam Aaron (Psal. CXXXII, 2) . » Firmissime autem credendum est, quod hac unctione, et Christi benedictionem et Spiritus sancti majorem gratiam suscipiat. Unguntur autem et manus, ut quaecunque benedixerint benedicantur, et quaecunque sanctificaverint, sanctificentur. Haec autem unctio in episcopo otiosa esse non debet. Ungitur exterius, ungatur et interius: 607 ungitur in capite, ungatur et in mente; nam et mens caput est; caput utique, sed melioris et interioris hominis. De hoc enim capite Dominus ait: « Tu autem cum jejunas, unge caput tuum (Matth. VI, 17) . » Unge, inquit, sed quo oleo? non olivae, sed misericordiae. Ungatur igitur mens pietatis et misericordiae oleo, ut bonae vitae et sanctae conversationis longe circumquaque cunctis suavem et delectabilem spargat odorem. Quae enim mens tali oleo uncta fuerit, omnium miserebitur et super omnes cordis compassione movebitur. Sed quia non sufficit mente tantum et voluntate misereri, unguntur et manus, ut misericordia, quae mente concipitur, manibus quoque exerceatur. Ungantur igitur manus episcopi pietatis et misericordiae oleo; nemini claudantur, omnibus aperiantur. Audiat quid de Ecclesia dicitur: « Manum suam aperuit inopi, et brachium suum extendit ad pauperem (Prov. XXXI, 20) . » Manus arida, manus avara, manus tenacitate contracta non potest aperiri. Ungatur igitur et sanetur; ungatur et aperiatur, et indigentibus eleemosynas largiatur.
 
 
-[165] {#pl.165.165}
+[165] {#pl.165.165.2}
 Contra est doctrina D. Thomae docentis I p., q. 64, art. 1, irremissibile fuisse peccatum angelorum, non ex gravitate culpae, sed ex conditione naturae, seu status, ubi affert illam Damasceni sententiam: « Hoc est hominibus mors, quod angelis casus. » Si vero illis verbis; « ipsam naturam angelicam recuperare disposuit, » intellexit S. Bruno cogitasse Deum salvare tot homines, quot angeli in superbiae peccatum prolapsi perierant, consonans est cum caeteris Patribus ejus doctrina. Docet S. Thom., III p., q. 4, art. 2, Deum potuisse novam producendo angelicam naturam, copulare eam sibi in unitate personae. Vid. D. Thom., III p., q. 3, art. 8, ubi probat pluribus rationibus, convenientissimum fuisse personam Filii incarnari. Apertius autem mens S. doct. declaratur a cardinali Gotti tom. XII, q. 3, De conven, et necessit. Incarnat., lib. I, § 2. « Teneamus firmissime quod fides habet fundatissima auctoritate firmata quia Christus . . . . apud inferos fuit. » D. Aug. Ep. 164, al. 99, c. 5, n. 24. Ita sensit idem S. Aug. qui « quod scriptum est, solutis doloribus inferni non in omnibus, sed in quibusdam accipi potest, quos ille dignos ista liberatione judicabat. » Ead. ep. c. n. 4, 5. « Cum legitur de Domino, quando corpus suum de pane fecit, quia accepit panem, et benedixit, non additur azymum vel fermentatum. Certum tamen est quia azymum benedixit, forsitan non quia res quae fiebat hoc exigebat, sed quoniam coena in qua hoc factum, hoc exigebat. » Anselmus Cantuar. tract. De azymo et fermentato, cap. 1. Hanc eamdem objectionem diluit S. Anselmus cap. 3. « Cum ergo, inquit, nos panem azymum sacrificamus, non ut per azymi figuram talem Dominum lesum futurum significemus; sed ut ipsum panem in corpus ejus, divina virtute sacrificemus. nequaquam in hoc legis vetustatem servamus, sed Evangelii veritatem celebramus. » Hanc ut genuinam non agnoscunt eruditi. Hanc inscriptionem secundum clarissimum Carolum Sebastianum Berardi tradimus, qui part. II, tom II, p. 116, emend. Grat. ejus episcopi mentionem habet, non secundum erratam editionem Taurinensem, ferentem: Dilectissimo fratri Galterio Magalensi episcopo; quae etiam in Marchesio, aliisque editoribus legitur. In edit. Taurin. deest hic titulus, quem codd. et edit. Rom. afferunt. Apud Dacherium legitur expositio De consecratione ecclesiae. D. Philippus Zazzera epistolam S. Brunonis ad episcopum Magalonensem omisit. Lucas Dacherius habet: Postea vero quid significent, exponemus. Idem auctor, januas claudit. Haec periocha deest in edit. Venet. Lugd. et Taurin. Alia est cod. Vatic. lectio: Sed prius quaerendum est cur aqua benedicatur, qua lapides et parietes aspergantur, cur etiam potius lapides et parietes ipsi per se non benedicuntur; cur sine aqua non sanctificantur; cur eadem ipsa benedictio, quae aqua datur, lapidibus non datur? Hoc totum significatio est. In aliquibus differt Dacherius: Sed prius, ait, quaerendum est cur aqua benedicatur, qua lapides et parietes asperguntur? Cur enim potius lapides isti et parietes prece non benedicuntur? cur sine aqua non sanctificantur. In reliquis concordat. Edit. Rom. addit sal, quod deest in aliis editionisbus. Videndus Theodulphus in libello De ordine baptismi cap. 5 apud Menardum in nott. ad Sacramentarium S. Gregorii M. col. 364, et ipse Menardus ad illud cap. 377, et seqq. In hunc locum optime haec adnotavit clar. Philippus Zazzera: « Non quod validus, inquit, non sit baptismus, ubi materia, formaque a Christo praescripta administretur, sed quod, si justitiae et salutis gratiam spectemus, frustra suscipitur ab adulto, qui praeter baptismi voluntatem, et fidem, male ante actae vitae poenitentiam, et firmum abstinendi a peccatis propositum non afferat. » Vid. Catech. Rom. De sac. bapt. n. 35 et seqq., et D. Thom., III p., q. 68, art. 6 et seqq. Nempe, et si baptismum susceperunt, ad aeternam vitam minime perveniunt, ex defectu operum, quae fidem consequi debent. Cod. Arch. Vat., quia. Utrum trina immersio sit de necessitate baptismi agit D. Thom., III p., q. 66, art. 8, et ex auctoritate S. Gregorii docet non esse necessarium, sed simplicem aquae ablutionem sufficere: « Quia unica immersione significatur unitas mortis Christi, et unitas deitatis; per trinam autem immersionem significatur triduum sepultura Christi; et etiam Trinitas personarum. » Dacherius habet, vetus. Cod. archiv. Vatic.: In Christi enim morte. Cod. Vat., revelata sanctorum corpora. Cod. archiv. Vat., et cinerem. Ita definivit Tridentina synodus sess. VII de Sacramentis, can. 13, Ecclesiae ritus in sacramentorum administratione omnino esse observandos. In editionibus desunt quae habet Cod. Vat., mala est ebrietas ventris. Haec in Cod. Vat. desunt, non autem in Cod. Archiv. Vat. Hic intelligendus est S. Bruno loqui de adultis, quibus ad baptismum accedentibus necessaria est poenitentia, quemadmodum etiam docet D. Thom. 3 p. q. 68, art. IV et V., et Catechis. Rom. De sacram. bapt. n. 40. Cod. Vat. legit parum vel nihil. Editiones omnes, nihil caetera prosunt. Dacherius, sacrificium laudis et tribulationis. Cod. Vat. et Cod. Arch. Vat. habent: Exspectetur. Vulgata tamen ex vers. LXX legit: Fluat ut ros eloquium tuum. In Codd. Vaticanis ipsa non legitur. Haec quae in utroque Cod. Vat. habentur in Dacherio desunt. Cod. Vat. editus a cl. Zazzera habet: Quae fit a sacerdotibus in honore et Spiritus sui sanctificatione, sicuti per verba quae dicuntur in honore suo. Cod. Vat.: Ut spiritus superbus pellatur, et a S. Spiritu, etc. S. Aug. in epist. 265 al. 108, ad Selencianam de baptismo et poenit. Petri n. 4, tom. II, col. 897, edit. Paris. haec habet: Scriptum est, quando baptizatus sit apostolus Paulus, et scriptum non est, quando baptizati sint alii apostoli: verumtamen etiam ipsos baptizatos intelligere debemus, quemadmodum scriptum est, quando baptizatae sint plebes Ecclesiarum in Jerusalem et Samaria, quando autem baptizatae sint aliae plebes gentium, quibus apostoli epistolas miserunt, non est utique scriptum, et tamen etiam ipsas baptizatas utique minime dubitamus propter illam sententiam: « Nisi quis renatus fuerit ex aqua, et Spiritu sancto non intrabit in regnum coelorum. » D. Thom. III, p. q. 72. art. 1, ita confirmationema baptismo distinguit: Vitam spiritualem homo accipit per baptismum, qui est spiritualis regeneratio. In confirmatione autem homo accipit quasi quamdam perfectam aetatem spiritualis vitae. Cod. Vat., confirmatio. Quare in administranda confirmatione unctio chrismatis fiat ab episcopo in fronte, vid. D. Thom. III, p. q. 72, art. 9, in corp. Id. cod. Vat. perfectiorem lectionem habet: « Ipsi enim apostoli antequam ungerentur, antequam, Spiritu sancto confirmarentur, nondum stabant, nondum perfecti erant; adhuc timebant, et nondum Christi nomen in frontibus gerebant. Haec autem confirmatio septem diebus observari debet, propter septiformem gratiam Spiritus sancti. » Post. S. Brunonem Signiensem plures sunt scriptores, qui de vestibus pontificalibus, seu sacerdotalibus egerunt, quos Philippus Zazzera recenset pag. 379. S. episcopus ergo lumen caeteris praetulit, ut quae in ritu sacrorum vestimentorum mystice continentur, explicarent. Ephod significat indumentum sacerdotale, quod in Exodo et in Levitico dicitur superhumerale, quasi sit indumentum. Cod. Vat., hyacinthinum. Cod. Vat. his incipit hujusmodi explicationem: « Per dalmaticam, quae candida duabus lineis coccineis ante, et retro, a summo usque deorsum decoratur, mentis munditia eum utriusque Testamenti praedicatione, et Dei, et proximi designatur dilectione, quibus fulgere debet sacerdos et diaconus. Fimbriae, » etc. Edit. Venet. Lugdu. et Dacherius habent designat. Plenitudo ergo legis est dilectio. Ita D. Paulus ad Rom. XIII, 10. Cod. Vat., significatur. De Mitra linea Josephus Catalanus in Prolegom. in Pont. Rom. cap. 19, de Mitra tom. I, pag. 24. Mitrae usus, inquit Caeremoniale episcoporum, lib. I, cap. 17, § 1, antiquissimus est, ut ejus species triplex est; una quae pretiosa dicitur, quia gemmis, et lapidibus pretiosis, vel lamnis aureis, vel argenteis contexta esse solet, altera auriphrygiata sine gemmis et sine laminis aureis, vel argenteis, « sed vel ex aliquibus parvis margaritis composita, vel ex serico albo, auro intermisto, vel ex tela aurea simplici sine laminis et margaritis. Tertia simplex vocatur sine auro, ex simplici serico Damasceno, vel alio; aut etiam linea, ex tela alba confecta rubeis laciniis, seu frangiis et vittis pendentibus. » Vid. plura loco cit. art. 13. His locum hunc illustravit cl. Zazzera pag. 396. « Priscis temporibus sudarium quoque appellabatur: tunc enim sudarium seu linteolum in laeva gestabant ad sudorem vel lacrymas extergendas, et praecipue ad vasa polienda. » Ita Zazzera. His, quae ex Brunone decerpsit auctor explicationis divinorum officiorum a Philippo Zazzera editus, hanc idem apponit adnotationem pag. 396. Dominicus Georgius de Liturgia Roman. pontif. cap. 27, tom. I, pag. 240, haec habet: « Vulgus scriptorum originem hujus regni gestandi deducendum ab ementita Constantini donatione putat, adeoque primum S. Silvestrum usum fuisse. Daniel Papebrochius hanc originem minime referendam esse spuriae Constantini donationi acriter contendit, licet exordia deferendae tiarae S. Silvestro adscribat, qui propria electione pileum sumpserit Romano more, seu libertatis symbolum eumque auro phrygio, seu diademate exornavit, qua ad caput accedit ad regale sacerdotium; sacerdotum omnium maximo collatum a Christo significandum. A Bonificio vero VIII aliam coronam additam, ut regni spiritualis ac temporalis praerogativam exprimeret; tertiam vero mystici numeri causa ab Urbano V additam. » Cod. Vat., ut per hoc intelligut cui labori et oneri subjiciatur.

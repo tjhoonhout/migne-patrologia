@@ -1,25 +1,24 @@
 ---
-id: pl.012.918
-sigla: pl.12.readings-concordant-with-greek-codices
+id: pl.012.918.la
+work: pl.012.918
 title: "Readings Concordant with Greek Codices"
-work: "Readings Concordant with Greek Codices"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
-columns: "12–0900D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 12"
+columns: "12–900D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/918.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Readings Concordant with Greek Codices
 
 **Author**: Uncertain author  
 **Series**: PL 12  
-**Columns**: 12–0900D  
-
+**Columns**: 12–900D  
 [12] {#pl.12.12}
 Concordantes lectiones cum Graecis codicibus
 CONCORDANTES LECTIONES. EVANGELIARII QUADRUPLICIS CUM DECEM GRAECIS CODICIBUS MSS. ROMAE ASSERVATIS.
@@ -28,7 +27,7 @@ CONCORDANTES LECTIONES. EVANGELIARII QUADRUPLICIS CUM DECEM GRAECIS CODICIBUS MS
 S. MATTHAEUS.
 
 
-[0895C] {#pl.12.0895c}
+[895C] {#pl.12.895c}
 CAP. I.
 10. Ms. 1, τὸν Ἄμος, cum Cor.
 25. Ms. 1, ἕως οὗ ἔτεκεν υἱὸν καὶ ἐκάλεσε, cum Veron. et San-Ger.
@@ -37,7 +36,7 @@ CAP. IV.
 24. Ms. 1, καὶ ἐξῆλθεν ἡ ἀκοή. San-Ger., fama.
 
 
-[0896C] {#pl.12.0896c}
+[896C] {#pl.12.896c}
 CAP. V.
 22. In ms. 9, habetur vox εἰκῆ, cum Verc., Veron., Corb. et Brix, sine causa.
 47. Mss. 9, τοὺς φίλους ὑμῶν, cum Brix.
@@ -45,7 +44,7 @@ CAP. VI.
 4 et 6. In mss. 9 legitur, ἐν τῶ φανερῶ. In Verc. et San-Ger., in palum (sed in San-Ger. se- mel tantum); in Veron., in pala; in Brix., in manifesto.
 
 
-[0897A] {#pl.12.0897a}
+[897A] {#pl.12.897a}
 7. Ms. 1, ὥσπερ μὲν ὑποκριταὶ, cum Brix.
 CAP. VII.
 19. Mss. 3, πᾶν οὖν δένδρον, cum Veron. et Brix.
@@ -65,7 +64,7 @@ CAP. XVI.
 3. Mss. 3, τῶν καιρῶν οὐ συνίετε. Verc. legit, temporum non potestis nosse? Veron., temporum non potestis cognoscere?
 
 
-[0897B] {#pl.12.0897b}
+[897B] {#pl.12.897b}
 CAP. XVII.
 4. Ms. 1, ποιήσω ὧδε σκηνὰς τρεῖς. Veron., faciam hic tria tabernacula. Cor., faciam tria tabernacula.
 CAP. XVIII.
@@ -82,7 +81,7 @@ CAP. XXII.
 CAP. XXIII.
 
 
-[0897C] {#pl.12.0897c}
+[897C] {#pl.12.897c}
 5. Mss. 9 addunt τῶν ἱματίων αὐτῶν. Brix., vestimentorum suorum.
 CAP. XXIV.
 14. Mss. 2, καὶ κηρυχθήσεται τὸ εὐαγγέλιον, cum Verc.
@@ -102,7 +101,7 @@ CAP. XXVIII.
 ### S. JOANNES.
 
 
-[0897D] {#pl.12.0897d}
+[897D] {#pl.12.897d}
 S. JOANNES.
 CAP. I.
 16. Ms. 1, ὅτι ἐκ τοῦ πληρώματος. Verc., quia. Veron., quoniam de plenitudine.
@@ -121,7 +120,7 @@ Ms. 1, ἃ ἐποίησε σημεῖα, cum Verc.
 15. Mss. 4, βασιλέα, ἀνεχώρησεν. Veron. et Brix. legunt, regem, secessit.
 
 
-[0898A] {#pl.12.0898a}
+[898A] {#pl.12.898a}
 Ibid. Mss. 9 legunt, ἐκεῖνο, εἰς ὃ ἐνέβησαν οἱ μαθηταὶ αὐτοῦ. Veron., llud . . . Verc. . . . in qua ascenderant discipuli Jesu.
 55. Ms. 1, ἀληθής ἐστι βρῶσις, καὶ τὸ αἷμά μου ἀληθής ἐστι πόσις. Mm. legit, verus cibus . . . verus est potus.
 CAP. VII.
@@ -133,7 +132,7 @@ Duo mss. codd. praetermittunt undecim integros versus VIII capitis (videlicet ab
 42. Mss. 3 non legunt οὖν, ergo; quod pariter deest in Verc. et Veron.
 
 
-[0898B] {#pl.12.0898b}
+[898B] {#pl.12.898b}
 59. Mss. 9 addunt διελθὼν διὰ μέσου αὐτῶν, καὶ παρῆγεν οὗτως. Brix., transiens per medium eorum. Et ibat.
 CAP. IX.
 16. Ms. 1, καὶ σχίσματα ἦν ἐν αὐτοῖς. Verc. habet, et dissentiones erant inter illos.
@@ -150,7 +149,7 @@ CAP. XIV.
 17. Mss. 2, ὅτι ἐν ὑμῖν μένει, καὶ ἐν ὑμῖν ἐστι. Verc. habet, quia vobiscum manet, et in vobis est. Brix., quia apud vos manet, et in vobis est. Veron. et Cor., quia apud vos manet, et vobiscum est.
 
 
-[0898C] {#pl.12.0898c}
+[898C] {#pl.12.898c}
 CAP. XV.
 14. Ms. 1, ὃ ἐγὼ ἐντέλλομαι ὑμῖν. Verc. legit, quod praecipio vobis.
 CAP. XVIII.
@@ -169,7 +168,7 @@ CAP. I.
 50. Mss. 3, εἰς γενεάν, καὶ γενεὰν. Corb. et Brix. legunt, in progeniem, et progeniem. Ms. 1, εἰς γενεὰς καὶ γενεάς.
 
 
-[0898D] {#pl.12.0898d}
+[898D] {#pl.12.898d}
 CAP. II.
 40. Mss. 9 addunt, πνεύματι. Et ita Brix., spiritu.
 CAP. III.
@@ -184,7 +183,7 @@ CAP. VI.
 10. Mss. 1, πάντας αὐτοὺς ἐν ὀργῆ εἶπεν αὐτῶ. Verc. habet, omnes illos esse in ira; dixit homini; Veron. et Cor., illis omnibus in ira, dixit homini; Brix., illos omnes, dixit homini.
 
 
-[0899A] {#pl.12.0899a}
+[899A] {#pl.12.899a}
 10. Mss. 9 addunt, ὑγιὴς ὡς ἢ ἄλλη; Veron., sicut alia; Brix., sicut altera, absque ὑγιὴς, sana.
 CAP. VII.
 11. In mss. 9. est ἱκανοί. In Veron. multi.
@@ -199,7 +198,7 @@ CAP. IX.
 54. Mss. 9 legunt, ὡς καὶ Ἢλίας ἐποίησεν· similiter Brix.; at Verc. et Veron. habent, sicut Helias fecit, absque, etc.
 
 
-[0899B] {#pl.12.0899b}
+[899B] {#pl.12.899b}
 57. In mss. 9 est, Κύριε; et ita in Veron, et Brix.
 CAP. X.
 11. Ms. 1 additt, ἐκ τῆς πόλεως ὑμῶν εἰς τοὺς πόδας, cum Verc.; at Verc., Brix., Mm. et Vind. legunt, in pedibus.
@@ -214,7 +213,7 @@ CAP. XII.
 30. Ms. 1, χρήζετε τούτων ἁπάντων. Ver., horum omnium indigetis. Mm., his omnibus (Brix., omnibus his) indigetis. Verc., haec omnia opus sunt.
 
 
-[0899C] {#pl.12.0899c}
+[899C] {#pl.12.899c}
 48. Mss. 2, ἀπαιτήσουσιν αὐτόν; et ita Vind. repetent ab illo.
 CAP. XIII
 35. Mss. 5 non legunt ἔρημος, nec Vind.
@@ -232,7 +231,7 @@ CAP. XXI.
 CAP. XXII.
 
 
-[0899D] {#pl.12.0899d}
+[899D] {#pl.12.899d}
 57. Mss. 4, ὁ δὲ ἢρνήσατο λέγων, cum Verc., Ver. et Brix.
 61. Mss. 2, φωνήσαι σήμερον, ἀπαρν. Veron. et Corb. habent, negabis hodie.
 CAP. XXIII.
@@ -245,7 +244,7 @@ CAP. XXIV.
 ### S. MARCUS.
 
 
-[0900A] {#pl.12.0900a}
+[900A] {#pl.12.900a}
 S. MARCUS.
 CAP. III.
 5. Mss. 9 legunt ὑγιὴς ὡς ἡ ἄλλη. Gat., sanitati sicut altera. Verc. et Veron., sicut et (in Veron. deest et) alia.
@@ -261,7 +260,7 @@ CAP. VI.
 2. Mss. 2, ὅτι καὶ δυνάμεις τοιαῦται. Brix. legit, quod virtutes tales.
 
 
-[0900B] {#pl.12.0900b}
+[900B] {#pl.12.900b}
 11. Mss. 9 concorditer legunt ita: Ἀμὴν λέγω ὕμῖν, ἀνεκτότερον ἔσται Σοδόμοις ἢ Γομόῤῥοις ἐν ἡμέρα κρίσεως, ἢ τῆ πόλει ἐκείνη. Verc et Brix., Amen dico vobis remissius (Brix., tolerabilius) erit Sodomis, et (Brix, aut) Gomoris in die judicii, quam civitati illi (Brix., illi civitati) .
 20. Mss. 2, καὶ ἀκούων αὐτοῦ, cum Veron. et Vind.
 23. Mss. 8, ὃ ἐάν με αἰτήσης. Verc. legit quidquid a me petieris.
@@ -272,7 +271,7 @@ CAP. VII.
 33. Mss. 6, καὶ ἀπολαβόμενος. Brix. habet, et adsumens. Veron. atque Vind., et suscipiens.
 
 
-[0900C] {#pl.12.0900c}
+[900C] {#pl.12.900c}
 CAP. VIII.
 17. Mss. 2, πῶς οὔπω συνίετε. Vind. habet, quia . . . nondum intelligitis.
 CAP. IX.
@@ -289,7 +288,7 @@ CAP. XII.
 CAP. XIII.
 
 
-[0900D] {#pl.12.0900d}
+[900D] {#pl.12.900d}
 2. Mss. 3, οὐ μὴ ἀφεθῆ ὦδε. Verc. et Ver., non relinquetur hic.
 CAP. XIV.
 2. Ms. 1, ἔλεγον γὰρ, cum Verc. et Vind.

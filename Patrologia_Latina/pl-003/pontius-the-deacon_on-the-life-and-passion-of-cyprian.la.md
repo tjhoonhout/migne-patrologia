@@ -1,17 +1,17 @@
 ---
-id: pl.003.7716
-sigla: pl.3.on-the-life-and-passion-of-cyprian
+id: pl.003.7716.la
+work: pl.003.7716
 title: "On the Life and Passion of Cyprian"
-work: "On the Life and Passion of Cyprian"
 creator: "Pontius the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1498C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7716.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # On the Life and Passion of Cyprian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Pontius the Deacon  
 **Series**: PL 3  
 **Columns**: 3–1498C  
-
 [3] {#pl.3.3}
 De vita et passione Cypriani
 DE VITA ET PASSIONE SANCTI CAECILII CYPRIANI EPISCOPI CARTHAGINENSIS ET MARTYRIS, PER PONTIUM DIACONUM.

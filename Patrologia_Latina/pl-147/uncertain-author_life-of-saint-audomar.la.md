@@ -1,17 +1,17 @@
 ---
-id: pl.147.2011
-sigla: pl.147.life-of-saint-audomar
+id: pl.147.2011.la
+work: pl.147.2011
 title: "Life of Saint Audomar"
-work: "Life of Saint Audomar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2011.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life of Saint Audomar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Uncertain author  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Vita S. Audomari
 VITA S. AUDOMARI EPISCOPI TERWENNENSIS, Scripta ab auctore anonymo, qui ante Normannorum cladem vixisse videtur: apud Surium contracta, et interpolata fortasse à Folcardo monacho Sithivensi saeculo XI; restituta ad apographum Corbeiense. (Apud MABILL. Acta SS. ord. S. Bened., Saec. II, pag. 559.)
@@ -88,5 +87,5 @@ INCIPIT VITA.
 15. Est ergo aliud miraculum quod per B. Audomari merita factum fuisse non dubitatur, quodque usque ad praesentem diem, divina operante potentia, certis declaratur indiciis. Quadam forte die dum de Terwanensi urbe ad vicina pergeret loca, cumque meridianis diei horis parvum pausandi spatium suo voluisset indulgere corpusculo, sub quadam jacuit arbore non longe a villa quae Orneacus vocatur. Dum vero vir venerabilis evigilasset, ligneam statim dolavit crucem, et eam in praedicta sub qua jacuit arbore fixit; in sequenti vero nocte in eodem loco in quo agius Christi confessor jacuit, immensum apparuit lumen, omnesque in illius loci circuitu habitantes, hoc videntes miraculum dicebant: « Hic etiam locus idcirco tali nunc lumine fulget, quia ex B. Audomaro in praecedente die ibidem paulisper pausante fuit consecratus atque benedictus 13 . » Et usque ad praesentem diem multi infirmi in eodem loco sanitatem recipiunt, largiente Domino nostro Jesu Christo, cui est honor et gloria cum Patre et Spiritu sancto per aeterna saecula. Amen.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 S. Audomari consanguineus dicitur qui popularis ejus fuit S. Bertinus; qua de re in Actis S. Bertini saeculo insequenti. Addit Joannes de Ipra seu Iperius abbas Sithivensis in Chron. ms. quod ad annum 1295 perduxit, Audomarum in quodam instrumento Caroli Magni consanguineum ab ipso imperatore appellari. Bononia, alias Bolonia, Boulogne, haud procul ab Oceano ad Elnam fluvium, sedes episcopalis Morinorum, uti et Tarvenna quondam civitas, ad Legiam fluviolum, a Carolo V imp. anno 1553 excisa. Episcopus olim pro temporum occasione in alterutra civitate sedebat. Morinorum sedes modo tripartita, Bononiae. Audomaropoli et Ipiae attributa est. Posthaec in apographo Fuliensium Parisiensium recitatur tentatio carnis, quam S. Audomarus, exemplo S. Benedicti, urticarum et spinarum aculeis superasse dicitur. Ebertramnus fuit postea abbas monasterii S. Quintini apud Augustam Veromandorum; de aliis infra. Adroaldus (scribit Iperius) voluit donationem suam litterarum attestatione firmari, ut futuris temporibus validior permaneret. Sic ergo ea incipit: Dominis sanctis Patribus Bertino, Mummelino, etc. Facta donatio VIII Id. Septemb., anno XI, regni domini nostri Chlodovei regis. Actum in Sithiu villa dominica. Et tamen apud Miraeum, Donat. piar. cap. 3, legitur: Actum Ascio villa dominica. Annus XI Chlodovei anno Christi 648 respondet. Surius legit vetus temptum. Iperius: Jussu, inquit, B. Audomari tres viri sancti praedicti ecclesiolam construxerunt et cellam in territorio ejusdem villae, in loco qui adhuc et propter hoc Vetus vocatur monasterium super fluvium Agniona anno 626. (lege anno circa 649.) In eo loco supradicti viri sancti quasi in eremitorio sederunt cum conventiculo parvo constricti annis 14, etc. Monasterium Sithivense, alias Ulterense, dictum a fluvio Ultro (qui et Agnio, Agniona, Enneno, nunc Aa vocatur) modo S. Bertini appellatur, vel ipso nomine celeberrimum, de quo in Actis S. Bertini fusius agemus. Nempe post Eligium, qui, cum Chlodovei II anno tertio, Christi 640, ordinatus sit episcopus, praefueritque Ecclesiae Noviomagensi et Tornacensi annis decem ac novem, anno 649 locum fecit Mummoleno, qui ob equum sancti viri subreptum abbati basilicae S. Eligii correptus dicitur in Vita ipsius Eligii, lib. II, cap. 44, ubi S. Audoenus Mummolenum virum apostolicum vocat. Decessit proinde Mummolenus anno 684, die 16 Octob. quo die in Martyrologiis Benedictino et Gallicano celebratur. Ejus corpus in majori ecclesia Noviomagensi, pars capitis in monasterio Sithivensi adservantur. In ejus Actis mss. nihil praeter ista occurrit, nisi quod a Chlothario Chlodovei filio promotus ad episcopatum legitur. Et tamen Bertino primum locum in catalogo abbatum Sithivensium tribuit Iperius, Mummolino prorsus expuncto. In Vita S. Vedasti Alcuinus scribit Audomarum S. Vedasti translationi interfuisse: In qua translatione, inquit, perhibetur B. Audomarus lumen recepisse oculorum, sed illico precibus eamdem quam ultroneus ferebat reimpetrasse caecitatem. Quod etiam Fulbertus in Actis S. Autberti testatur. Nimirum in villa Waurantis (Wauvrant ) quae a Sithiu tribus fere distat millibus, inquit Iperius, quo in loco S. Austreberta velum ab ipso Audomaro accepisse dicitur. Interpolator ita scribit: Translatum est autem corpus ejus a reverendissimo abbate Bertino ac choro monachorum, et sepultum cum gloria in monasterio Sithiu, in basilica quam ipse praeclarus pontifex in honore sanctae Dei genitricis Mariae ad tumulanda monachorum corpora construxerat. Lege Vitam S. Bertini. Iperius in Chron., cap. 11, § 1 scribit Fridogisum abbatem saecularem Sithivensis monasterii in capella sanctae Dei Genitricis, quam B. Audomarus ad sepeliendos monachos dedicaverat, expulsis quadraginta monachis, triginta canonicos saeculares instituisse. Nunc est ecclesia cathedralis Audomaropolitana. Interpolator alia refert S. Audomari miracula, de reo prope basilicam in qua S. Audomarus jacebat, ejusdem S. meritis soluto; de quodam vineae Sithivensis praedatore punito et sanato; de puero e putei lapsu reducto incolumi. Aliis omissis sic Vitam concludit: Rexit autem Ecclesiam per spatia triginta annorum, atque his expletis, ultima depopositionis hora, circumstante flentium discipulorum multitudine, V Idus Septemb. plenus Spiritu sancto migravit ad Christum: cujus corpus translatum est (id est delatum) a S. Bertino, et sepultum in monasterio Sithio, regnante, etc. Proinde S. Audomari ordinationem ad annum circa 647, qui Dagoberti penultimus fuit, mortem vero anno circa 647 collocamus. Hinc in telligas Audomarum abbatis nomine concilio Rothomagensi sub Ansberto non subscripsisse, ut quidam post Baronium aiunt. Audomarus Waldetrudem sacerdotio, Austrebertam et Waldetrudem velo consecrasse in propriis istorum sanctorum Actis dicitur. Commendatur in sincero Usuardi Martyrologio V Id. Septemb. his verbis: In territorio Tarvennensi S. Autmari episc. et conf. Et apud Adonem: Natalis S. Audomari Tarwannensis episcopi, cujus gloriosa conversatio miraculorum praeconio collaudatur. Corpus ejus in ecclesia Sithivensis monasterii habetur, praefer caput et ossa quaedam, quae in B. Mariae ecclesia Audomaripolitana servantur. De ejus variis translationibus, ad Vitam S. Bertini agemus Saeculo insequenti.

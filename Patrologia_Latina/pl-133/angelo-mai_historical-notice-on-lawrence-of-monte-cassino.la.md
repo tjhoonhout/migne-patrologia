@@ -1,17 +1,17 @@
 ---
-id: pl.133.6625
-sigla: pl.133.historical-notice-on-lawrence-of-monte-cassino
+id: pl.133.6625.la
+work: pl.133.6625
 title: "Historical notice on Lawrence of Monte Cassino"
-work: "Historical notice on Lawrence of Monte Cassino"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
+authority-type: father
+edition: "PL 133"
 columns: "133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6625.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Historical notice on Lawrence of Monte Cassino
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.133.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 133  
 **Columns**: 133  
-
 [133] {#pl.133.133}
 Notitia historica
 NOTITIA HISTORICA.(Apud Mai, Spicilegii Romani tom. V.)

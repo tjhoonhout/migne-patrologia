@@ -1,25 +1,24 @@
 ---
-id: pl.090.2145
-sigla: pl.90.on-the-astrolabe
+id: pl.090.2145.la
+work: pl.090.2145
 title: "On the Astrolabe"
-work: "On the Astrolabe"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
-columns: "90–0958D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 90"
+columns: "90–958D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2145.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # On the Astrolabe
 
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
-**Columns**: 90–0958D  
-
+**Columns**: 90–958D  
 [90] {#pl.90.90}
 De astrolabio
 BEDAE PRESBYTERI LIBELLUS DE ASTROLABIO.
@@ -28,23 +27,23 @@ In compositione Astrolabii tres primum circuli scribuntur. Primus et major Capri
 ### Ad circulos in Astrolabio inveniendos.
 
 
-[0957B] {#pl.90.0957b}
+[957B] {#pl.90.957b}
 Ad circulos in Astrolabio inveniendos.
 Figura inveniendorum circulorum, medius qui aequinoctialis dicitur, ex arbitrio artificis componatur. Hunc eumdem duabus lineis ex transverso ductis per centrum, in quatuor partes aequaliter divide; et has partes quaternis signata litteris a b c d, et lineam quae de a et c transit ultra circulum, longe utrobique porrige. His ita dispositis, unam quartam id est, a d, in XC partes divide; quo facto, in vicesima quarta parte versus a, i litteram pone, immotoque uno pede circini vertit in aliam partem a, et ubi circulum tangat, e litteram infige. Postea duc lineam de d in l, et vide diligenter ubi diametrum idem quae de a vadit ad c tangat, ibique signum pone, positoque pede uno circini in centro quod est f, alio ubi linea lineam tangit, circumvolve, et habebis circulum minorem. Rursus duc lineam de d per e, donec diametrum tangat, et ibi punctum imprime, et ut prius pone unum circini pedem in centro supra dicto, alium ubi linea lineam tangit, circumvolvens habebis circulum majorem.
 
 ### De dispositione climatum.
 
 
-[0957C] {#pl.90.0957c}
+[957C] {#pl.90.957c}
 De dispositione climatum.
 Nostrum volens disponere clima c b, in XC divide, et in quadragesimo nono gradu pone litteram e, et ex alia parte quod est a b, tantumdem spatii tolle, ibique h mitte; deinde quod est inter h et e in XVIII partire. In hoc diviso, diligenter observa, ut unum caput regulae a semper subjaceat; aliud de notula in notulam, quas medio circulo inscripsimus, move; et ubicunque meridianam tangat lineam, punctum pone, usque dum ultima linea de a incipiens, per medium h transiens, supradictam meridianam lineam longe extra maximum circuium tangat. Quae dum sub oculis habeas, spatiumque quod in extremos est punctos per medium divide, fixoque uno pede circini in medio alium infra circulos dum circumvolvis, primum almucantarat te invenisse laetaberis. Aliud invenire dum quaeris, idem fac de punctis qui altrinsecus positi sunt sub extremis. Quod si caute de punctis omnibus feceris, omnia tibi almucantarat succedere videbis. Post haec spatium maximi et minimi circuli, quod primo almucantarat superjacet, in XII ordines divide, extensoque circino ad primi almucantarat mensuram, ejus unum pedem alicubi pone et eumdem de loco ad locum tandiu move, usquedum alter pes primos punctos de XII maximi minimique circuli tangat. Quod dum fit de puncto ad punctum circinum volvens, primam horam invenies. Eadem circini mensura servata, de puncto ad punctum lineam trahens, duodenas horas reperies.
 
 ### De reticuli mensura.
 
 
-[0958A] {#pl.90.0958a}
+[958A] {#pl.90.958a}
 De reticuli mensura.
 
 
-[0958D] {#pl.90.0958d}
+[958D] {#pl.90.958d}
 Restat de reticuli mensura dicere, quod scriptis exsequi nimis est difficile, ipsum zodiacum sic invenies. Ad superiorem respiciens figuram, meridianam lineam de n in o, per medium divide. Hacque medietate unum circini pedem pone; alium, dum circumducis, signiferi lineam habebis: hunc eumdem signiferum in XII partes divide, non per seipsum, sed per exteriorem umbonem, quarum partium quandoque secundum quinque partita intervalla, quae aercae tabulae sculpta vides, partire.

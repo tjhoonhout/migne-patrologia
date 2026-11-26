@@ -1,17 +1,17 @@
 ---
-id: pl.156.4431
-sigla: pl.156.preface
+id: pl.156.4431.la
+work: pl.156.4431
 title: "Preface"
-work: "Preface"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4431.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: The Editors  
 **Series**: PL 156  
 **Columns**: 156  
-
 [156] {#pl.156.156}
 Praefatio
 GUIBERTI OPERA

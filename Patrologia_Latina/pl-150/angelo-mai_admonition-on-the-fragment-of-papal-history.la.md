@@ -1,17 +1,17 @@
 ---
-id: pl.150.6612
-sigla: pl.150.admonition-on-the-fragment-of-papal-history
+id: pl.150.6612.la
+work: pl.150.6612
 title: "Admonition on the Fragment of Papal History"
-work: "Admonition on the Fragment of Papal History"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6612.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Admonition on the Fragment of Papal History
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Admonitio
 IN FRAGMENTUM SUBSEQUENS ADMONITIO.(MAI, Spicil. Rom. VI, 273.)

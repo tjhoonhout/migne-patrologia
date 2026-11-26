@@ -1,17 +1,17 @@
 ---
-id: pl.011.8671
-sigla: pl.11.dedicatory-letter
+id: pl.011.8671.la
+work: pl.011.8671
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Valerius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8671.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Valerius  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Epistola nuncupatoria
 AUGUSTINI VALERII CARDINALIS EPISCOPI VERONENSIS EPISTOLA NUNCUPATORIA AD SIXTUM V PONTIFICEM MAXIMUM PRAEMISSA EDITIONI VERONENSI ANNI 1586.

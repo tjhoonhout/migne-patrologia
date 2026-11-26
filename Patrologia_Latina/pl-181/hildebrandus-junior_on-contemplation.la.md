@@ -1,17 +1,17 @@
 ---
-id: pl.181.5758
-sigla: pl.181.on-contemplation
+id: pl.181.5758.la
+work: pl.181.5758
 title: "On Contemplation"
-work: "On Contemplation"
 creator: "Hildebrandus junior"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181–1704B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5758.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # On Contemplation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: Hildebrandus junior  
 **Series**: PL 181  
 **Columns**: 181–1704B  
-
 [181] {#pl.181.181}
 De contemplatione
 MAGISTRI HILDEBRANDI LIBELLUS DE CONTEMPLATIONE.(MARTENE Ampliss. Collect., tom. IX, p. 1237, ex codice ms. Himeradensi annorum circiter 500.)

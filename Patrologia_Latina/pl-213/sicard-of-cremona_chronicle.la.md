@@ -1,25 +1,24 @@
 ---
-id: pl.213.8304
-sigla: pl.213.chronicle
+id: pl.213.8304.la
+work: pl.213.8304
 title: "Chronicle"
-work: "Chronicle"
 creator: "Sicard of Cremona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 213"
-columns: "213–0539D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 213"
+columns: "213–539D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8304.xml)"
 status: current
-anchors: "sigla.reference — {#pl.213.colN}"
+anchors: "migne-column — {#pl.213.colN}"
 ---
 
 # Chronicle
 
 **Author**: Sicard of Cremona  
 **Series**: PL 213  
-**Columns**: 213–0539D  
-
+**Columns**: 213–539D  
 [213] {#pl.213.213}
 Chronicon
 SICARDI CREMONENSIS EPISCOPI CHRONICON.
@@ -32,13 +31,13 @@ Sed et illic spes mea frustrata est; nam dum gravi bello cedere, ac solum verter
 Sed quod me in eam sententiam vehementius induxit, Gualvaneus de la Flamma in Manipulo Florum non semel Sicardi Chronicon laudat. Ad annum 390 sunt ejus verba: Hic, idest in ista civitate Mediolanensi, Virgilius natione Mantuanus togam secundum Sicardum suscepit. Potuisset Gualvaneus hujus rei testem afferre Eusebii Chronicon a S. Hieronymo Latinitate donatum, a quo haec Sicardus sumpsit; verum sat illi fuit, vetustissimo scriptore dimisso, Sicardum recentem commemorare, a quo revera haec produntur cap. 1. Rursus idem Galvaneus cap. 37 auctor est, Maximianum Augustum Mediolani imperialem purpuram deposuisse secundum Sicardum. Eadem exhibet et Chronicon Estense. Ad haec Gualvaneus cap. 49 ejusdem Manipuli scribit: Isto tempore fuit bellum de Rivolta; et ipso tempore secundum Sicardum apud Cremam totus populus Cremonensis ductus fuit Mediolanum in carceribus. Exhibentur haec ipsa in Chronico nostro ad annum 1139. Denique, ut alia loca praetermittam, Gualvaneus cap. 205 Mediolanensium praelium atque victoriam in bello adversus Fridericum Aenobarbum referens ait: Unde clamat Sicardus: « O rota fortunae, quae quondam humiliavit Mediolanenses, et nunc exaltavit; imo Dominus, qui pauperes fecit Mediolanences, et modo ditavit, superbum deponens de sede. » Eadem verba repetit Corius Mediolanensis historicus sub nomine Aicardi scriptoris eorum temporum, Sicardum memorare volens: quem errorem si in typographos rejicere velis. non impedio. Sunt et alii veteres qui a Sicardo exclamationem hanc mutuati in suas historias intulerunt. Atqui eamdem totidem verbis habet Chronicon Atestinum ad annum 1176. Quam concordiam rerum ubi perspexi, etsi chronologi nomen non appareret, hunc tamen alium a Sicardo esse non posse tandem statui.
 
 
-[0439] {#pl.213.0439}
+[439] {#pl.213.439}
 Quamobrem litteris denuo supra laudatum eruditissimum Caesareae bibliothecae praefectum Gentilottum, nunc amplissimum Tridentinum episcopum, conveni, simulque Estensis Chronici exemplar ad eum misi, ut perspiceret utrum cum Vindobonensi codice paria complecteretur. Ille eumdem scriptorem utrobique deprehendit, quanquam inter se in nonnullis codices discreparent. Quare ut est in omnia humanitatis officia pronus, venia facta ab Augustissimo Romanorum imperatore Carolo VI, hujusce Collectionis meae patrono clementissimo, Caesareae bibliothecae codicem a tempore Caroli Magni usque ad finem describendum curavit, et ad me continuo misit, quo mihi in promptu esset de hoc argumento lectores commonefacere tutius. En ergo quae animadverti. Vindobonensis codex purum putum Sicardi Chronicon exhibet, deductum a creatione mundi ad annum 1221. Prologi titulus, miniatis litteris efformatus, ab hisce verbis exordium sumit: Incipit Prologus super Chronicam, quae est a domno Syghardo Cremonensi episcopo edita. Rerum Creator omnium et opifex earumdem genus humanum in ea sorte locavit, ut sibi vicissim vivant, etc. Tum Chronici initium ita se habet: Adam nomina rebus imposuit, de cujus costa formata est Eva, de qua genuit Cain, etc. Exinde breviarium exhibet tum sacrae, tum profanae historiae usque ad tempora Caii Julii Caesaris, quae tamen omnia, utpote nullius aevo nostro usus, perlibenter suis in tenebris jacere sum passus. Postea uterque codex, videlicet Caesareus ac Estensis, pari concordia breves Romanorum imperatorum Vitas, atque iisdem verbis, complectuntur ad annum usque 1213, in quem desinit Estensis. Haec autem inter eos differentia intercedit, quod codicis Estensis Chronicon eodem saeculo, quo Sicardus e vivis excessit, interpolatum est ab anonymo quodam, quem patria Regiensem puto; aliqua enim intermiscuit, fabulosa plene atque exsibilanda; ac praeterea quaedam ad reges Longobardos, et alia postremo loco ad civitatem Regiensem spectantia, ac potissimum nomina consulum ac potestatum illius urbis adjecit. Quod pleraque haec additamenta praeciderim, lectores, ut puto, facile mihi ignoscent; putidas enim fabulas nemo sani capitis amet. Quae vero ad Regium Lepidi pertinent, infra loco suo, hoc est in altero Chronico, a me Lector accipiet.
 Sed illud in primis animadvertendum est in hoc discrepare inter se codices istos, quod nonnulla in Atestino desiderentur quae in Caesareo occurrunt; et vicissim haberi in Estensi multo plura quae frustra in Caesareo requiras. Atque id potissimum perspicias in iis quae Sicardus Estensis narrat de gestis suo tempore in Oriente a crucesignatis. Haec eumdem Sicardum habere auctorem qui peregrinantibus in eam regionem sese adjunxerat. At iis de rebus ne γρύ quidem complectitur Sicardus Vindobonensis. Unde autem effluxerit dissimilitudo ista inter ejusdem Chronici exemplaria, si quis petat, conjecturam hanc meam responsum habeat. Ut infra edisseram, duplex Chronicon post se reliquit Sicardus. Caesareus codex unum tantummodo complectitur, quale ab hoc auctore procusum est, hoc est sine ullo prorsus additamento. Contra Estensis codicis scriptor, quippe qui, ut conjicio, non amanuensis, sed auctoris gloriam consectaretur, in usum suum, praeter paucas aliorum historias, illud ipsum Sicardi Chronicon magnam partem in suam invexit Historiam, ac praeterea ex altero ejusdem Chronico lacinias aliquot decerpsit, suoque operi immiscuit. En igitur quare uberior interdum ac ditior videatur historicus noster in codice Estensi quam in Caesareo. Dixi geminum Chronicon videri mihi a Sicardo fuisse conscriptum; hujus enim rei idoneum testem laudare possum Gualvaneum de la Flamma supra memoratum, qui circiter annum Christi 1325 florebat, ac Manipulum Florum, sive Mediolanensis historiae Breviarium concinnabat. Ita ille ad annum 1214 scribit: Isto anno Sicardus episcopus Cremonensis, qui Mitrale et Chronicam pulcherrimam composuit, in Domino moritur. Rectius fecisset Gualvaneus, si in subsequentem annum 1215 Sicardi obitum rejecisset. Sed quod nunc quaerebamus, vides, Sicardum duo diversa opera contexuisse, alterum Chronicae seu Chronici titulo distinctum; alterum vero Mitrale nuncupatum. Non minus istud quam illud historica fuisse complexum, mihi perquam verisimile est 1 ; tum quod Mitrale, non pontificum, sed imperatorum alibi a Gualvaneo appellatur, tum etiam quod ab eodem Gualvaneo Mitrale, non secus ac Chronicon, ut liber historicus citatur atque adhibetur. Fortassis in uno ex iis libris Vitas imperatorum, in altero vero Romanorum pontificum Vitas, atque historiam potissimum ecclesiasticam fuerit persecutus.
 Itaque in edendo hoc opere hujusmodi ratione sum usus. Dimissis quae nativitatem Domini praecedunt, utpote superfluis, codicis Estensis textum produco ab ejus exordio usque ad Caroli Magni imperium. Commenta ibi sparsa atque, ut puto, a Regiensi consarcinatore adjecta, sustuli; reliquis autem additamentis, si qua sunt, peperci, aut quod minime videbantur a Sicardi calamo aliena, aut quod non inutilia scitu duxi. In eodem autem codice Estensi ms. ac membranaceo alterum Chronicon habetur, hactenus ineditum cujus mentionem feci in Praefatione ad Godefridum Viterbiensem 2 . Illius titulum accipe: Incipit Liber de temporibus, et aetatibus. Breve compendium collectum ex variis chronicis, et per ordinem digestum de temporibus, in quibus sederunt certi pontifices Romani, et imperatores imperaverunt, reges regnaverunt, sederunt Regini pontifices, consules et potestates. Civitatem Reginam rexerunt, etc. quam postremam partem, hunc titulum praeferentem Memoriale potestatum Regiensium, ut nuper sum pollicitus, edere suo loco constitui. Exordium autem ducit haec Historia ab ortu Christi, et fere tota versatur in Vitis Romanorum pontificum, quas tamen easdem esse deprehendi ac vulgatae sub Anastasii Bibliothecarii nomine, sed plerumque breviatas. In ora codicis historica quaedam additamenta apponuntur, ad martyrum praecipue aliorumque sanctorum memoriam servandam, inter quae nonnulla mihi e Sicardo desumpta fuisse videbantur. Rem uno exemplo ostendam. Ad Vitam Damasi I papae haec in margine adjiciuntur: His temporibus Damasi papae, Valentiniano et Valente imperatoribus, anno secundo Valentiniani, Damasus, et paulo post Ursinus diaconus Romae fuerunt episcopi; sed praevaluit Damasus. Hic damnavit Liberium, et annullavit omne quod fecerat. Anno V Valentiniani Hilarius Pictaviensis moritur. Anno VII, Eusebius Vercellensis moritur. Anno XI, Ambrosius, cum esset catechumenus, Mediolani ad sacerdotium postulatus, multipliciter fugiens, a Valentiniano legitur audivisse « Noli timere, quia Deus, qui elegit te, ipse te adjuvabit; et ego adjutor et defensor tuus semper existam. » Post haec consecratur episcopus. Ex tunc Italia ad fidem convertitur, et Aquileienses clerici quasi chorus sanctorum habentur. Temporibus quoque Valentiniani Athanaricus rex Gothorum Christianos persecutus est. Eunomius, discipulus Arii, fidem impugnavit, sicut et Apollinaris Laodicenus, qui, etc. Haec auctorem habere Sicardum Cremonensem, testis est mihi locuples Andreas Dandulus in Chronico, lib. IV, cap. 13, ad annum 368, ubi haec leguntur: Dicit autem Sicardus episcopus quod Aquileienses clerici hoc tempore quasi chorus sanctorum habebantur. Verum quae Sicardi sint in eo Chronico, quaeve aliorum scriptorum, tuto discernere nemo, ut censeo, possit; ac propterea ab iis edendis supersedi. Cum vero ad Caroli Magni imperium Sicardi Historia venit, tunc Vindobonensis Caesareae bibliothecae codice uti incipio, simulque Estensi, ita ut quae plura habet hic noster, pone subjiciam, sed semper indicato alterutro codice, unde sumpta sit narratio. Quae vero exigui momenti variantia sunt, subdam ad instar notarum. Hac ratione quidquid potui de Sicardi reliquiis colligere, erit in posterum eruditae genti ad manus.
 
 
-[0441] {#pl.213.0441}
+[441] {#pl.213.441}
 Reliquum est ut nunc de hoc ipso Sicardi labore quid ego sentiam atque sentiendum judicem, studio omni deposito, edicam. Quae ille congessit usque ad tempora Caroli Magni, modico usui futura sunt eruditis iis quibus curae est a fontibus, non autem a rivulis, historiae veritatem haurire. Attamen ibi quoque nonnulla mihi videre videor quae alibi frustra perquiras, deperditis nempe ante haec tempora historiis, quibus ille suo tempore utebatur. Quod si illic te laedat fabulosum aliquid, aut male consutum, quod resecare ego ausus non fuerim, tu aut illud Regiensi scriptori Sicardum sarcienti tribue, aut Sicardo ipsi, aevo parum critico degenti, ignosce. Nam et ille in ea Historiae parte quae eum procul dubio Auctorem agnoscit, non satis sibi cavit a fabulis atque erroribus vulgarium chronologorum. Cujus rei exemplum petenti ejusdem Caroli Magni Vita statim occurrat; eum quippe Sicardus tradit peregrinatum in Palaestinam, et per duodecim praecipuos pugnatores bella gessisse (nos Paladini appellamus) inter quos Rolandus, Uliverius, etc. Haec a Romanensibus fabulis desumpta. Ita ille quatuor nobis Berengarios Italiae reges obtrudit, quem errorem in Historia plurimi subinde propagarunt. Sed quod plus mirere, etiam domi suae hospitem se prodit Sicardus. Si ei credimus, sub Ottone I Augusto Luyso Cremonae fuit episcopus, qui corpus beati Hymerii transtulit. Imperante vero Ottone II Liutprandus Cremonae fuit episcopus. Sed veniam det Sicardus: ex uno episcopo duos illos incaute fecit; neque enim a Liuzone alius est Liutprandus, uti jam diu recte adnotavit Ughellus, atque ego in Praefatione ad Chronicon ejusdem Liutprandi tom. II Rer. Italic. satis evicisse me puto 3 . Quare jam intelligas quam facile rudibus iis saeculis caespitarent historici, quoties de eventibus ab aetate sua remotis res erat, et eos deficiebant coaevi scriptores. Attamen quae hactenus attuli, nihil obstant, quominus Sicardi fetus, aliis antiquioribus additus, suum quoque praesidium eruditioni praebere possit, ac potissimum ubi sui aut proxime praeteriti temporis acta enarrat. Si non alia ipsum nobis commendarent (commendant autem plura) hoc unum ejus laudem, et quidem non exiguam, statuere queat. Eleganti enim sermone supra saeculi sui morem singula describit, atque ita Friderici I Augusti expeditionem postremam in Orientem, et subsecuta crucesignatorum gesta ob oculos ponit, ut fortasse, quod est ad res eorum temporum Orientales, plerosque alios scriptores post se relinquat. Adde, neminem ex nostris tot nobis quot Sicardus monumenta reliquisse de inclyta progenie marchionum Montisferrati, eorumque praeclaris in Oriente gestis. Atque hinc est cur doleam quod utilissimi scriptoris lucubrationes aliquot jam exciderint, neque omnes educere in omnium conspectum queam. In his etiam quae nunc prodeunt, optassem ut emendatiores codices mihi praesto fuissent; abundant enim vitiatis lectionibus tam Caesareus Vindobonensis quam Estensis. Sed quando nec plura, nec meliora exhibere licet, erit honesti Lectoris haec quae dare possum, sibi ac aliis bonarum litterarum amatoribus gratulari, mihi vero in reliquis proniorem fortunam precari.
 
 ### SICARDI CHRONICON.
@@ -48,126 +47,126 @@ SICARDI CHRONICON.
 De Ptolemaeo Dionysio, et de gestis, quae fuerunt suo tempore, et de aliis baronibus, et gestis Pompeii, et de morte dicti Pompeii.
 
 
-[0441A] {#pl.213.0441a}
+[441A] {#pl.213.441a}
 Ptolemaeus Dionysius apud Aegyptum regnavit annis XXX. Apud Judaeos Alexandra, mortuo viro, regnavit an. IX, quae primogenitum Hircanum declaravit pontificem. Temporibus Dionysii orta est haeresis Pharisaeorum. Apud Romanos Albanorum civitas capta est occasione civilis belli, et bellum gladiatorum fuit in Campania. Post haec nova bella consurgunt in Hispania, in Pamphilia, in Macedonia et in Dalmatia: de omnibus triumphaverunt Romani. Nicomedes rex Bithyniae populum Romanum haeredem instituit. Lucullus Mithridatem virum insanientem, Byzantium quae nunc est Constantinopolis, fugavit et oppressit. Interea novum bellum in Italia oritur, non levius bello Annibalis. Lucullus, victa Armenia, et Mesopotamia, et Nisibi capta primus imperator est appellatus. Alter Lucullus capta Bile, et caeteris urbibus de Haesis triumphavit usque ad Danubium, et de profugis in Rhodopaeis montibus et multis aliis. Confecto bello Macedonico, adhuc manente Mithridatico, Creticum reparatur, ad quod Metellus missus cepit universam Provinciam, unde Creticus est appellatus. His temporibus Marcus Pontius Cato Stoicus philosophus agnoscitur. Defuncta Alexandra Hircanus filius Alexandri et Alexandrae sedit in sede pontificali apud Judaeos annis XXXIV, quem multum persecutus est Aristobulus frater ejus. Sed tunc Hircani consiliarius erat Antipater Idumaeus, cujus consilio fugit Hircanus ad Aretam regem Arabum, qui venit in Judaeam, et obsedit Hierusalem. Audiens Pompeius, qui erat in Armenia, dissensionem fratrum, ascendens Hierusalem, cepit eam, et templum profanavit, et equos, ut dicitur, in porticibus stabulavit: ob quam rem dicitur, quod qui fuerat in praeliis fortunatissimus prius, post haec fuit infortunatus. Pompeius itaque Hierosolymis tributum imposuit, Hircanum pontificem confirmavit, Aristobulum captivavit, et rediens Romam, Syriae administrationem et Judaeae Scauro commisit. Hic est, qui Hispaniam, Albaniam, Armeniam, Asiam, Syriam, Lusitaniam, Piratas, Mithridatem et Judaeam subjugavit, unde et imperator est appellatus. Sed et Catilina contra patriam conjuravit, qui demum in agro Piceno cum suis confossus est. Postmodum Gabinius Scauro succedit; gentem Judaeorum per pentarchias, id est quinque conventus, divisit. Sub Gabinio militabat Marcus Antonius. Gabinio successit Crassus, factus praeses Syriae; qui ut Parthos comprimeret, templum auro exspoliavit, quare merito auro in os infuso interiit; cui successit Cassius. Julius vero Caesar de Germanis, Gallis, Britannis triumphavit, et omnes inter Rhenum, et Rhodanum, et Alpes usque ad Oceanum subjugavit. Appius rex Romano populo Lybiam testamento concessit. Eisdem temporibus Virgilius in pago, qui dicitur Andos, juxta Mantuam nascitur, qui postea Cremonae studuit, Mediolani togam sumpsit, et inde Romam venit. Horatius Venusii nascitur. Apollodorus Graecus, Titus Livius historicus, et Curio promptus orator, claruerunt. Rediens Julius de Gallia victor Romam, exercitu dimisso apud Ariminum, quaesivit alterum consulatum; sed contradictum est a Pompeio, Marcello et Catone: ideoque Julius Caesar solvit Aristobulum Romae ligatum, et mittens cum exercitu sperabat obtinere victoriam; sed ab amicis Pompeii occisi sunt Aristobulus, et Alexander filius ejus. Alius vero filius Antigonus fugit ad quemdam Ptolemaeum, qui accepit sororem Antigoni uxorem, et genuit Lysaniam, qui post fuit Abilinae tetrarcha. Et reversus Julius ad exercitum contra patriam se armavit. Pompeius autem, et omnis senatus, et universa nobilium multitudo de Urbe aufugit, et in Graeciam transivit, et contra Caesarem bellum paravit. Caesar utique vacuam Urbem ingressus, se dictatorem fecit. Inde vadens in Hispaniam, exercitum Pompeii superavit. Inde transiens in Graeciam cum Pompeio in Aemathia dimicavit. Unde Lucanus: Bella per Aemathios plus quam civilia campos. Pompeius victus fugit in Alexandriam, ut a Ptolemaeo rege Aegypti peteret auxilium. Sed et Ptolemaeus occidit eum, et caput et annulum misit ad Caesarem. Caesar autem Alexandriam ivit, et cum Ptolemaeo navali certamine dimicavit, cujus corpus in lorica aurea fuit inventum. Eo mortuo, regnum Cleopatrae sorori ejus, cum qua consuetudinem stupri habuerat, dedit. Regnavit annis XXII et fuit dicta Cleopatra soror et uxor dicti Ptolemaei. Haec a serpente periit, et sic regnum Ptolemaeorum, vel Lagidum, defecit, quod stetit per annos CCXCV. Antipater autem fuerat cum Pompeio; sed eo mortuo Caesar adhaesit, et Aegyptios ad obsequendum Caesari sua prudentia inclinavit. Ejus ergo gratia Caesar pontificatum confirmavit Hircano. Fecit Hircanum regem et Antipatrum judicem procuratorem. Postmodum in Thessalia, Africa, Hispania cum Pompeii fautoribus de omnibus triumphavit. Romam rediens singulare imperium obtinuit.
 
 ### De Julio Caesare, et de ejus gestis, et de morte ejus.
 
 
-[0444A] {#pl.213.0444a}
+[444A] {#pl.213.444a}
 De Julio Caesare, et de ejus gestis, et de morte ejus.
 Julius Caesar regnavit apud Romanos annis IV, mensibus VII. Fuerat ante Romae imperatum sub septem regibus annis 243. Postea vero sub consulibus res acta est annis 464. Coepitque Julius imperare anno primo Cleopatrae, et anno post pontificatum Hircani. Cum igitur honores ex sua voluntate praestaret, et senatui ad se venienti non assurgeret, conjuratum est contra eum, et viginti tribus vulneribus, dolo Bruti et Cassii, confossus est. Vir, quo nullus unquam felicius in bellis enituit, nam quinquagies dimicavit; quo nullus celerius scripsit, nemo velocius legit: quaternas epistolas simul dictavit; tantae fuit bonitatis, ut quos armis subegerat, clementia magis vinceret. Ab hoc Caesare principes Romanorum Caesares appellati sunt. Julius Caesar Idibus Martii occisus est in curia a senatoribus. Obiit autem anno aetatis suae LVI. Cujus corpus combustum est, et tumulatum in columna, quae Julia nuncupatur. Ante mortem ejus fulmen cecidit in foro, quod de nomine ejus statuae superposito C litteram capitalem abrupit; et fenestrae thalami ejus tanto strepitu sunt apertae, quod domum rupturam crederent. Eadem die datae fuerunt ei, cum iret in Capitolium, litterae mortis indices, quae in manu occisi nondum solutae fuerunt inventae. Post mortem ejus tres soles apparuerunt in oriente, convenientes in unum corpus solare, significantes quod trium potestates redirent in monarchiam, vel significantes quod notitia trini et unius Dei toti orbi imminebat futura. Romae Basilica Julia dedicatur. Antonius mensem Quintilem Julium nominavit, quia in eo mense Julius natus est. His temporibus boves in suburbano Romae ad aratorem locuti sunt, frustra se urgeri dicentes, magis defuturos homines quam frumenta. Nota, Pompeium in Aegypto a Ptolemaeo rege Aegypti occisum esse, cum Pompeius ad eum confugeret. Unde Caesar eum persecutus occidit Ptolemaeum, pro eo quod ausus fuerit principem Romanorum occidere. His temporibus, Servius Sulpicius jurisperitus, et Publius Servilius Isauricus claruerunt. Cassius in Judaea templum exspoliat.
 
 ### De Octaviano imperatore, et de gestis et actibus, quae fuerunt suo tempore.
 
 
-[0444D] {#pl.213.0444d}
+[444D] {#pl.213.444d}
 De Octaviano imperatore, et de gestis et actibus, quae fuerunt suo tempore.
 Octavianus Caesar Augustus regnavit apud Romanos annis LVI et mensibus V. Annis XII cum Antonio, XLIV solus. Anno ab Urbe condita 710, quidam dicunt 700 minus 8, Antonius Caesaris occisores persequebatur, quos senatus fovebat. Ergo contra Antonium missi sunt duo consules, et cum eis tertius, scilicet Octavianus adolescens sexdecim annorum, natus Patre Octaviano senatore, maternum genus trahens per Juliam familiam nepos Julii. Caesar suum dedit nomen, et haereditatem testamento reliquit. Igitur hi profecti contra Antonium, juxta Mutinam vicerunt eum. Et ecce rursus civilia bella. Sed post duo consules mortui sunt, et illi exercitus Caesari paruerunt; qui cum Antonio pacem fecit, et cum exercitu et Antonio Romam rediit. Item Antipater mortuus est bibendo venenum. Quatuor habebat filios, scilicet Phasaelum procuratorem Judaeorum, Herodem procuratorem Galilaeae, Josephum, Pheroram, et filiam Salomam. Itaque reversi sunt Antonius et Octavianus. Mortem Caesaris vindicantes, occiderunt Ciceronem oratorem, et multos nobiles, et post haec Brutum et Cassium. Dimicantes obtinuerunt, diviseruntque inter se Rempublicam. Octavianus Hispaniam, Galliam et Italiam; Antonius Asiam, Pontum, Syriam et Orientem, qui Phasaelum et Herodem procuratores tetrarchas effecit. Sed rex Parthorum Hierusalem obsedit et Antigono regnum restituit, tradens ei Hircanum et Phasaelum. Herodes autem fugiens venit Romam, et coronatus est in regem super Judaeam. Rediens Herodes cum Romanis cepit Hierusalem, et Antonius occidit Antigonum, et confirmavit Herodi regnum. Ad haec Antonius, repudiata sorore Caesaris Octaviani, cujus bajulus post mortem Caesaris remanserat, nitebatur multo certamine ei auferre imperium; et duxit in uxorem Cleopatram reginam Aegypti potentissimam in auro et argento et lapidibus pretiosis, et populo. Cumque Antonius et Cleopatra cum magno apparatu navium et populi contra Romam venire coepissent, hoc Romae auditum est. Octavianus vero cum ingenti apparatu obviam ivit, et aggressus est eos ad Epyrum, et sic orta est pugna; in qua pugna navis reginae, quae tota erat deaurata, coepit declinare. Quod Antonius videns declinavit, quem insecutus est usque Alexandriam, qui irruit in ferrum et se ipsum occidit. Cleopatra autem videns conservatam se pro triumpho, ornata auro, et lapidibus pretiosis voluit sua pulchritudine Octavianum decipere, et sicut caeteros ad libidinem specie provocare. Sed non est flexus; imo eam custodiri praecepit. Videns igitur se despectam intravit ita ornata mausoleum viri sui, et posuit ad mamillas duas Persinas, quod est genus serpentis. Octavianus autem tulit inde infinitam pecuniam ex illa victoria, et triumphavit Alexandriam et Aegyptum, et totam regionem Orientis, et ita victoriosus reversus est Romam. Et susceperunt eum senatores et omnis populus Romanus cum magno triumpho. Et quia victoria ista fuit in Sextilibus Kalendis, posuerunt ei mensi nomen Augustus, ab augendo Rempublicam. Statuerunt, ut omni anno in Kalendis Augusti tota civitas hanc festivitatem illius victoriae ad honorem Octaviani Caesaris, et tota Urbs floreat et gaudeat in tanta festivitate.
 
 ### Additamentum posterioris, sed antiqui scriptoris ad chronicon Sicardi in codice Estensi.
 
 
-[0445D] {#pl.213.0445d}
+[445D] {#pl.213.445d}
 Additamentum posterioris, sed antiqui scriptoris ad chronicon Sicardi in codice Estensi.
 Hic ritus perduravit usque ad Arcadii viri Eudoxiae tempora, quae mortuo ejus marito remansit cum filio suo Theodosio parvulo, quae viriliter regebat imperium, ac si vir ejus Arcadius viveret. Haec inspirante divino nutu, et negotio reipublicae, ivit Hierosolymam, sepulcrum Domini, et alia sanctuaria visitatura. Inter multa negotia reipublicae comprovinciales detulerunt ei ingentia munera, inter quae catenas beati Petri apostoli. Et cogitavit non alibi eas catenas poni, nisi ubi beati Petri corpus requiescit in pulvere. Veniens autem Romam in Kalendis Augusti vidit illum antiquissimum ritum paganitatis a populo Romano celeberrime fieri in Sextilibus Kalendis, quem nullus Romanorum pontificum removere potuit. Aggressa est papam Pelagium, et senatores et populum, quatenus hoc munus, quod petere vellet, ei concederetur. Cui diligenter condonare promiserunt. Regina vero dixit: Video vos tam sollicitos in Sextiles festivitates in honorem imperatoris mortui Octaviani pro victoria, quam fecit contra Aegyptios. Rogo vos, ut mihi donetis honorem imperatoris mortui Octaviani ad honorem imperatoris coelestis, et apostoli Petri, cujus catenas a Hierosolymis adduxi. Et sicut ille liberavit nos ab Aegyptiaca servitute, ita ille imperator coelestis liberet vos a servitute daemonum. Et volo facere ecclesiam ad honorem Dei et beati Petri, ibique ponere catenas; quam ecclesiam et domnus apostolicus dedicet in Kalend. Augusti, et vocetur Sanctus Petrus ad Vincula, ubi domnus apostolicus annualiter in hac ecclesia missarum solemnia celebret. Et sicut beatus Petrus ab angelo fuit a vinculis absolutus, ita Romanus populus cum benedictione a peccatis absolutus incedat. Quod populus audiens, gravissime suscepit: tandem papae et reginae concessit, quae fabricavit ecclesiam, quam domnus papa dedicavit in Kalend. Augusti, sicut Eudoxia Christianissima imperatrix proposuerat; ubi posuit catenas beati Petri praelibatas, et catenas beati Petri Neronianas, et beati Pauli, ut ibi populus Romanus in hoc die Kalendarum Sextilium confluat, et salutet catenas apostolorum Petri et Pauli.
 
 
-[0446C] {#pl.213.0446c}
+[446C] {#pl.213.446c}
 Anno XLI Octaviani Augusti natus est Joannes Baptista, qui exsultavit in utero matris, et natus solvit linguam patris. Praedixerat enim angelus Zachariae sacerdoti seni, quod de Elisabeth sterili et sene filium generaret, quod quia discredidit, factus est mutus. In sexto vero mense missus est Angelus Gabriel in civitatem Nazareth ad virginem Mariam desponsatam Joseph, dicens: Ave Maria, gratia plena, Dominus tecum, etc., ut in Evangelio continetur (Luc. I) . His temporibus Octaviani, fontem olei manasse de Transtiberi usque in Tiberim, et e taberna meritoria per totam diem; significans gratiam Christi ex gentibus. Et circulus ad speciem coelestis arcus circa solem apparuit, ejusdem gratiae significativus. Temporibus Caesaris Octaviani Augusti Falcidius legem tulit, quae Falcidia nominatur. Virgilius, Horatius, Ovidius Naso, Varrus et Nicea, Aemilius Veronensis, Quinctilius Cremonensis poetae, et Cornelius, Sallustius historici, Artorius medicus Augusti, Varro philosophus, Albucius Novariensis, et Messala Corvinus rhetores fuerunt. Aegyptus itaque Romano imperio per Octavianum subacta est anno XV regni ejus, apud quam regnatum fuerat post Alexandrum per duodecim reges annis 295. His temporibus, Herodes contra regem Arabum ab Antonio missus fuerat; sed rediens in gratiam Caesaris admissus est, et amplians ei regnum, tradidit ei Trachonitidem, et Myrrhaeam, et totam maritimam usque ad Pyrgum Simeonis; deditque ei Caesar CCCC Galatas satellites, qui postea vocati sunt Herodiani. Eodem tempore, ut ait Tertullianus, vel potius XLII anno imperii Caesaris Augusti, et XXXII regni Herodis, Maria peperit filium primogenitum. Hic est finis quintae aetatis, quae senectuti comparatur, eo quod in hac plebs Hebraea in multis malis oppressa est, et continet generationes XIV. Fuerunt anni ab Adam usque ad Christum anni 5199, a diluvio 3300 minus 43, ab Abraham 2015, a David 1046. A transmigratione Babylonis 589; alii dicunt, 586. Ab Urbe condita 752; quidam dicunt, 33. Nota. Ad cujus tempus elucidandum, aliquot annos, qui ad rem pertinent, singulariter et evidentius declaremus.
 
 
-[0447B] {#pl.213.0447b}
+[447B] {#pl.213.447b}
 Anno igitur Octaviani Augusti X defecit pontificatus Judaeorum. Anno XI Herodes alienigena, filius Antipatri Ascalonitae, et matris Epyridis Arabicae, suscepit, ut praediximus, a Romanis Judaicum regnum. Cujus principatus modo per duces, modo per reges, modo per pontifices fuerat hactenus a Judaeis obtentus. Imminente vero Christi nativitate ad alienigenam translatum est, ut adimpleretur illud Propheticum: Non deficiet princeps, vel non auferetur sceptrum de Juda, nec dux de femore ejus, donec veniat qui mittendus est, et ipse est exspectatio gentium (Gen. XLIX) . Sed Herodes combussit libros genealogiae gentis Judaeorum, ut deficientibus probationibus crederetur ad eum pertinere regnum. Hic complentur 69 anni hebdomadae Danielis, qui faciunt 483. Defecit etiam successio generis sacerdotalis, cum emeretur sacerdotium a Romanis. Anno Octaviani Augusti XLVII et regni Herodis XXXVII scatentibus e corpore vermibus miserabiliter Herodes mortuus est; qui fuit in aliis fortunatissimus, sed in domesticis infelicissimus. Qui multas civitates construxit, scilicet Caesaream, quae Turris Stratonis antea vocabatur; Samariam reparans, Sebasten, id est Augustam, nominavit. In Hierusalem multas domos aedificavit, et turrim, quam ad honorem Antonii vocavit Antoniam, sed nunc dicitur Turris David. Construxit et aquilam auream super Speciosam Portam templi; et ad honorem posuit Romanorum, quam Judaei dejecerunt in morte ipsius. Fecit et in Ascalone domum regiam, unde Ascalonita vocatus est. Fecit et templa multa ad honorem Caesaris, sed et templum Domini decoravit. In Syriae singulis urbibus opera multa construxit; sed homicidia et parricidia multa commisit. Nam Hircanum, et filium ejus, et sororem suam, uxorem cum duobus filiis, et socrum, et duos viros sororis unum post alium fecit occidi. Jussit quoque Sileam nobiliores in morte sua Judaeos occidere ut, eo mortuo, plangeretur ab universa Judaea saltem invita. Et cum de novem uxoribus numerosam genuisset prolem, tres jussit occidi, Antipatrum, Alexandrum et Aristobulum. Tres autem superstites exstiterunt, Archelaus, Herodes Antipas et Philippus. Aristobulus vero reliquit filium suum Herodem Agrippam et filiam Herodiadem. Mortuo Herode, orta est inter fratres de regno seditio; inter quos, cum Romae coram Caesare litigassent, Caesar regnum divisit, medietatem Archelao, aliam medietatem inter Herodem Antipam et Philippum. Archelao quidem Judaeam tradidit et Idumaeam. Herodi regionem trans flumen, et Galilaeam, Philippo Ituraeam et Trachonitidem. Factus est Archelaus dinarchus, sed quandoque monarchus, intellige secundum opinionem vulgi, vel promissionem Augusti, vel jactantiam sui. Herodes autem et Philippus facti sunt tetrarchae. Anno XLVIII regni Augusti, et primo Archelai, et septimo fugae Christi, monitus est Joseph per Angelum, ut rediret in terram Hierusalem. Sed audiens, quod Archelaus regnaret in Judaea, noluit illuc venire, sed veniens in Galilaeam cum matre et puero habitavit in Nazareth. Anno Augusti LIV, cum esset puer Jesus duodecim annorum, ascendit Hierosolymam cum parentibus ad diem festum, et sedit in templo in medio doctorum, audiens et interrogans (Luc. II) . His temporibus, censu Romae agitato, inventa sunt hominum nonagies et trecenta et sexaginta millia. Romam veniens Archelaus, cum accusaretur, a Caesare damnatus est, et apud Viennam in exsilium relegatus. Sol eclipsim patitur, et Augustus moritur, cum regnasset XIV annis post Nativitatem Domini. Aiunt quidam, quod regnavit annis LVI, mensibus VI, diebus X.
 
 ### De Tiberio Caesare filio Octaviani adoptivo et genero; et de Pontio Pilato, quem dictus Caesar procuratorem Judaeae instituit. Et de gestis et actis, quae fecit, et fuerunt suo tempore.
 
 
-[0448C] {#pl.213.0448c}
+[448C] {#pl.213.448c}
 De Tiberio Caesare filio Octaviani adoptivo et genero; et de Pontio Pilato, quem dictus Caesar procuratorem Judaeae instituit. Et de gestis et actis, quae fecit, et fuerunt suo tempore.
 
 
-[0448D] {#pl.213.0448d}
+[448D] {#pl.213.448d}
 Tiberius Augustus filius adoptivus fuit Octaviani Caesaris. Apud Romanos regnavit annis XXIII. Hic vivente Augusto sub eo de Rhaetis, Vindelicis, Armenis et Pannoniis triumphavit; ideoque Augustus adoptavit eum in filium. Fuit enim privignus ejus, et gener. Similiter adoptavit et Agrippam, id est Herodem. Tiberius adoptatus Darmatas seu Sarmatas in Romanam redegit potestatem. Factus imperator multos reges ad se per blanditias vocatos non remisit, inter quos Cappadocem Archelaum retinens, cujus regnum in provinciam vertitur, et Mazaram civitatem, caput regni, Caesaream appellavit. Hic Tiberius vino indulsit, unde cum nomen haberet Claudius Tiberius Nero, joculatores vocabant eum Caldius Biberius Mero. Apud Judaeos relegato in exsilium Archelao, missi sunt procuratores unus post alium: Coponius, Marcus Annius Cuphus, Valerius, qui saepe vendidit sacerdotium. Anno XII Tiberii Caesaris Philippus tetrarcha Paneadem Caesaream Philippi vocavit, constituens in ea plurimas aedes, et Sephorim aliam civitatem Juliam vocavit. Anno XIII Valerio Romam reverso Tiberius Pontium Pilatum Judaeae procuratorem instituit, qui Hierusalem veniens statuas Caesaris erexit; et cum Judaei supplicassent de statuis amovendis, minatus est eis mortem; at illi potius mortem eligebant, quam leges patrias profanarent. Admirans itaque Judaeorum constantiam in legalibus institutis, statuas jussit auferri. Anno XIV Tiberii Herodes tetrarcha Tiberiadem condidit, et Libyadem. Anno XV imperii Tiberii Caesaris, procurante Pontio Pilato Judaeam, tetrarcha autem Galilaeae Herode, Philippo autem fratre ejus tetrarcha Itureae et Trachonitidis regionis, et Lysania Abilinae tetrarcha, sub principibus sacerdotum Anna et Caipha, praedicatur baptismus poenitentiae in remissionem peccatorum. Et veniens omnis Judaea in Betharam regionem trans Jordanem baptizabatur ab eo. Erat autem Joannes vestitus pilis camelorum, et zona pellicea circa lumbos ejus: locustas et mel silvestre comedebat, in deserto inhabitans (Matth. III) . Eo tempore erant tres sectae Judaeorum, a communi vita et opinione distantes. Pharisaei phylacteria, scilicet pictacia chartarum, quibus Decalogus erat inscriptus, in brachiis et in fronte gerebant, et spinas in fimbriis. Animas defunctorum dicebant transire in alia corpora usque ad resurrectionem. Sadducaei negabant resurrectionem, putantes animas cum corporibus interire. Essaei, vita quasi monachi, dicebant animas omnes a principio creatas, pro temporibus incorporari. Eodem tempore dicti Tiberii Caesaris exierunt Scathoarii de Scanadabia insula in mari Oceano posita; qui venientes juxta Rhenum, fecerunt Burgos, ideoque dicti sunt Burgundiones. Cujus tempore primi habitatores dicebantur Allobroges. Et cum regnasset Tiberius annis V post passionem Domini mortuus est. Eodem tempore Sudarium Veronicae deportatum fuit Romam de Hierusalem, et liberatus fuit Tiberius a lepra; et vindicta Christi facta fuit de Judaeis propter mortem Christi; et mortui et destructi fuerunt principes sacerdotum, et venditi per Titum et Vespasianum; et Pilatus in navi vivus deductus fuit Romam.
 
 ### De Caio Caligula, et de Herode tetrarcha, qui occidi fecit Joannem Baptistam, et de gestis, quae fecit, et fuerunt suo tempore.
 
 
-[0449D] {#pl.213.0449d}
+[449D] {#pl.213.449d}
 De Caio Caligula, et de Herode tetrarcha, qui occidi fecit Joannem Baptistam, et de gestis, quae fecit, et fuerunt suo tempore.
 Anno ab Incarnatione Domini 38, Caius Caligula regnavit apud Romanos annis IV, mensibus X. Hic fuit sceleratissimus. Nam cum sororibus suis stupra commisit: post eas exsilio condemnavit. Hic anno primo imperii sui Agrippam, id est Herodem, de vinculis liberavit, et Judaeae regem instituit, et apud Judaeos regnavit annis VII. Herodem vero tetrarcham apud Lugdunum exsilio condemnavit, ubi cum Herodiade adultera extrema mortuus est egestate, anno ab Incarnatione Domini 38. Anno 17 vel secundum quosdam 16, Imperii Tiberii Caesaris, Herodes tetrarcha jussit decollari Joannem Baptistam: caput datum est puellae in disco, et humatum est corpus in Hierosolymis: Discipuli sepelierunt in Sebaste. Audivit autem Herodes famam de Jesu, et dubitabat an esset Joannes, qui resurrexisset a mortuis, et quaerebat eum videre. Tempore Caii Caligulae Pontius Pilatus incidens in multas calamitates, demum se propria manu occidit. Caius Caligula jussit in templo et synagogis Judaeorum, et suas et Jovis imagines erigi, et se Dominum vocari.
 
 ### De Claudio et de morte beati Jacobi fratris Joannis, et de gestis, quae fecit et fuerunt suo tempore.
 
 
-[0450B] {#pl.213.0450b}
+[450B] {#pl.213.450b}
 De Claudio et de morte beati Jacobi fratris Joannis, et de gestis, quae fecit et fuerunt suo tempore.
 Anno ab incarnatione Domini nostri Jesu Christi 43, Claudius patruus Drusi, qui apud Maguntiam sepultus est, regnavit apud Romanos annis XIV, mensibus VII, diebus XXVIII. Hic de Britannis triumphavit, et Orcades insulas Romano adjunxit imperio. Rex Agrippa (alio nomine dictus Herodes) occidit Jacobum, fratrem Joannis, gladio; sed is, qui eum obtulerat ad martyrium, capite punitus est quia confessus, se esse Christianum. Petrum quoque misit in carcerem; sed angelus Domini eripuit eum de manibus Herodis. Anno IV descendens Herodes vel Agrippa in Caesaream, sedens pro tribunali gloriabatur, et post mortem inter deos relatus est, et divus appellatus. Cujus temporibus descriptio facta est; Romae sexaginta octo centena quadraginta quatuor millia; alibi dicitur: sexagies mille millia nongenta quadraginta unum millia hominum inventa sunt. Eisque temporibus triginta millia virorum in die Paschae constipatione populi in foribus templi necantur, ut dies festus converteretur in luctum. Anno VI Claudii tanta fames fuit Romae, quod imperator vix furorem plebis evaserit. Post haec Claudius Agrippae filium Agrippam substituit in regnum Judaeorum, et regnavit apud Judaeos annis XXXVI. Eodem tempore Felix quemdam Aegyptium falsum prophetam, qui multa millia virorum congregaverat, ut irruerent in Hierusalem, de quo Acta apostolorum faciunt mentionem, in fugam convertit. Cum itaque Paulus coram Felice fuerit accusatus, Felix liberam concessit ei custodiam. Anno IX Judaeos tumultuantes Roma ejecit.
 
 ### De Nerone imperatore, qui multa mala fecit et fieri fecit suo tempore, quia interfecit matrem, amitam, et uxorem, fratrem et magistrum suum Senecam. Et de morte beati Jacobi, Marci, Petri et Pauli, et Lucani, et aliis gestis.
 
 
-[0450D] {#pl.213.0450d}
+[450D] {#pl.213.450d}
 De Nerone imperatore, qui multa mala fecit et fieri fecit suo tempore, quia interfecit matrem, amitam, et uxorem, fratrem et magistrum suum Senecam. Et de morte beati Jacobi, Marci, Petri et Pauli, et Lucani, et aliis gestis.
 Anno ab Incarnatione Domini 58, Nero apud Romanos regnavit annis XIV, mensibus VII, diebus XXVIII. Hic fuit similis Caligulae avo suo, et eo pejor, quia matrem, amitam, uxorem, fratrem et magistrum suum Senecam occidit, qui fuit de civitate Cordubensi, patruum Lucani. Et civitatem incendit, ut similitudinem ardentis Trojae videret. In re militari nil ausus, fere Britaniam perdidit, et Armeniam. Qui tantae fuit luxuriae, ut retibus aureis et funibus purpureis piscaretur. Romae Thermas aedificavit. Anno VII imperii Neronis Jacobus frater Domini Hierosolymitanus episcopus de pinnaculo templi pertica fullonis jactatus et mortuus est. Anno secundo imperii sui Festum Felici substituit praesidem Palaestinae, a quo Paulus Caesarem appellavit. Cui Festus: Caesarem appellasti: ad Caesarem ibis. Cum rex Agrippa venisset Caesaream ad salutandum Festum, indicavit Festus regi de Paulo, coram quo Paulus etiam comparuit. De morte beati Marci evangelistae multipliciter est scriptum.
 
 ### Additamentum posterioris, sed antiqui scriptoris ad chronicon Sicardi in codice Estensi.
 
 
-[0451B] {#pl.213.0451b}
+[451B] {#pl.213.451b}
 Additamentum posterioris, sed antiqui scriptoris ad chronicon Sicardi in codice Estensi.
 In passione sua legitur, quod imperantibus Gaio et Junio (alibi, quod primo Neronis anno, quidam octavo) mortuus est. Hic Petri in baptismate filius, et in sermone discipulus fuit. Hic Evangelium in Italia scripsit rogatu Romanorum, ut quod Petrus docuerat verbo, litterati in memoria conservarent. Post haec in tota regione Aegypti baptizatis ordinavit episcopum. Multos quoque varios infirmos sanavit, leprosos mundavit, daemoniacos liberavit. Demum ecclesia constructa per fratres in loco, qui Buculus nominatur, insidiatores in mense Pharmuthi, id est Aprili et festivitate septiplica fune trahentes eum, dicebant: « Trahamus bubalum de Buculi. » Sanctus vero Domini gratias agebat Domino Jesu Christo, dicens: « In manus tuas Domine, commendo spiritum meum. » Et tunc cum gentiles reliquias ejus comburerent, factae sunt tenebrae, tempestas et imber. Posuerunt ergo justi corpus ejus in Alexandria in loco lapidis excisi cum gloria, venerantes memoriam ejus. Quod longo tempore post Venetias creditur esse translatum, ubi colitur et veneratur. Et merito ad Italiam translatum est, ubi ejus Evangelium primo praedicatum. Cujus discipulus fuit Hermagoras Aquileiensis. Hermagoras vero Syrus, et Inventius Papiensis claruerunt. Eodem tempore Neronis, discipuli Pauli fuerunt Dionysius Areopagita, qui apud Athenas sacerdotium adeptus est, et Crescens, et Trophimus, qui ad Gallias profecti sunt; et Lucas, qui ad ejus doctrinam scripsit Evangelium, et ad ejus sequelam Actus apostolorum.
 
 
-[0451D] {#pl.213.0451d}
+[451D] {#pl.213.451d}
 Demum vero cum a Romanis quaereretur ad poenam, quia magnam partem senatus occiderat, a senatu fugatus est et occisus. Dicitur quod se ipsum occidit, et in eo omnis Augusti familia consumpta est. Temporibus Neronis Lucanus claruit, qui deprehensus in conjuratione quadam, brachium ad secandas venas praebuit, Horatius rhetor, qui et Thebaidos appellatur. Eo tempore terrae motus Romae et in Asia fuerunt. Fulmen cecidit ante mensam Neronis. Ejus tempore Cornutus poeta magister Persii claruit. Sed Cornutum Nero misit in exsilium. Eodem tempore, an. XII Neronis et XXXVI post passionem Domini, et LXX ab Incarnatione (alibi dicitur XIV Neronis, et XXXVIII Dominicae passionis) Nero Petrum occidit crucis patibulo, capite deorsum, sicut elegit, verso; et sepultus est in Vaticano juxta viam Triumphalem; et eodem die Paulum occidit gladio. Hic fuit Judaeus Gamalielis discipulus, qui XIV scripsit Epistolas, sed propter stylum de ultima dubitatur, et creditur esse Barnabae, et Lucae, vel Clementis. Et cum ad Paulum Seneca scripsisset epistolas, Paulus quoque scripsit ad eum. Est autem sepultus in Via Ostiensi, anno XXVII, ut quidam aiunt, post passionem Domini. Hi duo, sicut ait Clemens, habuerunt uxores. Nam Petrus, cum uxorem vidit duci ad passionem, gavisus ait: O conjux, memento Domini. Paulus negat se suam circumducere, ut expeditius posset praedicationi vacare.
 
 ### De Galba, et Ottone, et Vitellio, et Vespasiano, et aliis gestis.
 
 
-[0452B] {#pl.213.0452b}
+[452B] {#pl.213.452b}
 De Galba, et Ottone, et Vitellio, et Vespasiano, et aliis gestis.
 Anno ab Incarnatione Domini 72, post mortem Neronis Galba in Hibernia, Otto Romae, Vitellius in Germania, Vespasianus in Palaestina electi sunt ad imperium. Nero namque contra Judaeos Vespasianum miserat. Sed Galba septimo mense capite truncatur. Hujus temporibus fuit Linus papa, Otto levi praelio victus se ipsum occidit; Vitellius a ducibus Vespasiani occiditur. Itaque Vespasianus exercitum filio Tito commendans, Romam venit, et confirmatus regnavit annis IX, mensibus XI, diebus XXII. Qui moderatissime rexit imperium: erat enim justus, largus, laetus, patiens, immemor offensarum. Ecclesia, quae Hierosolymis congregata fuerat, responso accepto, transivit ad castrum, Pellam nomine, trans Jordanem. Ablatis justis viris Titus anno secundo imperii patris sui Judaeam et Hierusalem diebus Azymorum subvertit, diebus merito, quibus Dominum occiderunt. Alii occiderunt gladio, alii fame, usque adeo quod matres illios comederent. Alii vero igne combusti sunt, alii venumdati, alii captivati, usque ad decies centena millia. Hic est igitur ille, secundum Prophetam, Aper de silva, qui devastavit eam (Psal. LXXIX) . Fuerunt autem a prima aedificatione templi, quod fuit sub Salomone, usque ad hanc ruinam anni 3102, alii dicunt 3089. A secunda, quae fuit sub Dario 590, a captivitate sub Antiocho 238, a Passione Domini 39 vel potius 40 (supra Isaiam legitur 42) . Hanc ruinam prodigia praecesserunt, scilicet cometes stella similis gladio, et immensum fulgur repentinum in templo, et voces dicentes: Transmigremus hinc; et janua ferreis vectibus munita, sponte patefacta: currus et quadrigae, armatorum cohortes in aere, et vitula in sacrificiis agnum enixa; et prophetia cujusdam rustici clamantis, et nil aliud in ore habentis, quam verba haec: Vox ab oriente, vox ab occidente, vox a quatuor ventis, vox super Hierusalem et templum, vox super sponsam et sponsum: vae Israelitis! et divisio civium, quia pars templum, pars tenuit arcem, pars reliquam civitatem. Unde Isaias (Cap. LXVI) : Vox populi de civitate, vox de templo. Post excidium Judaeorum ex diversis locis convenientes in unum Apostoli, caeterique discipuli, qui supererant, elegerunt Simonem Cleophae filium, et Jacobo substituerunt. Temporibus Vespasiani Achaia, Lycia, Rhodus, Byzantium, Samos, Thracia, et multae aliae regiones, quarum quaedam liberae, quaedam sub regibus degebant, amissis regibus sub Romano imperio rediguntur, capitolium incenditur, et aedificari incipit.
 
 ### De Vespasiano, et de vindicta, quam fecit de Judaeis, et de pestilentia Judaeorum, fame et mortalitate eorum, et aliis gestis. Et de Josepho.
 
 
-[0453A] {#pl.213.0453a}
+[453A] {#pl.213.453a}
 De Vespasiano, et de vindicta, quam fecit de Judaeis, et de pestilentia Judaeorum, fame et mortalitate eorum, et aliis gestis. Et de Josepho.
 
 
-[0453B] {#pl.213.0453b}
+[453B] {#pl.213.453b}
 Refert Josephus, quod propter peccatum mortis Jacobi Justi factum sit excidium Hierusalem, et dispersio Judaeorum. Sed non solum ob mortem Jacobi, sed etiam ob mortem Domini praecipue haec destructio facta est, secundum quod Dominus dicit: Non relinquetur inde lapis super lapidem, eo quod non cognoveris tempus visitationis meae (Matth. XXIV) . Sed quoniam Dominus non vult mortem peccatoris (Ezech. XXXIII) , et ut ipsi excusationem non haberent, per XL annos poenitentiam eorum expectavit, et per apostolos, maxime per Jacobum fratrem Domini, inter eos continue praedicantem, eos ad poenitentiam revocabat. Sed, cum per admonitionem eos non posset revocare, voluit eos saltem prodigiis exercere. Nam in his XL annis, sibi ad poenitentiam datis, multa monstra et prodigia, sicut refert Josephus, evenerunt: Nam stella praefulgens gladio per omnia similis visa est civitati desuper imminere, ac per totum annum exitialibus flammis ardere. In quodam festo Azymorum hora noctis nona tantus fulgor aram templi circumdedit, ut omnes diem clarissimum putarent. In eadem festivitate vitula ad immolandum adducta, inter ministrorum manus agnum subito est enixa. Post aliquot dies prope solis occasum visi sunt currus, et quadrigae in omni regione per aerem fieri, et armatorum cohortes misceri nubibus, et urbem circumdare agminibus improvisis. In alio die festo qui Pentecostes appellatur, noctu sacerdotes in templum ingressi ad ministeria ex more complenda, motus quosdamque strepitus senserunt, ac voces subitas audierunt dicentes: « Transeamus ab his sedibus. » Ante quartum etiam annum belli, vir quidam nomine Jesus, Ananiae filius in festo Tabernaculorum repente clamare coepit: « Vox ab oriente, vox ab occidente, vox a quatuor ventis, vox super Hierusalem, et super templum: vox super sponsos et sponsas, vox super Hierusalem universam. » Praedictus igitur vir capitur, caeditur, verberatur; sed ille aliud dicere nequiens, quanto plus verberabatur, tanto eadem fortius clamitabat. Ad Judicem igitur adducitur; tormentis diris afficitur; usque ad putredinem ossium laniatur. Sed ille nec preces nec lacrymas effundebat, sed cum quodam ululatu per singula pene verbera eadem proferebat, addens etiam hoc: « Vae, vae Hierosolymis. » Haec Josephus.
 
 
-[0454A] {#pl.213.0454a}
+[454A] {#pl.213.454a}
 Cum autem Judaei nec admonitionibus converterentur, nec tantis prodigiis terrerentur, post XL annum Dominus Vespasianum et Titum Hierusalem adduxit, qui ipsam civitatem funditus destruxerunt. Vespasianus namque Romam adiit, et destruendi Judaeam et Hierusalem a Tiberio licentiam impetravit. Per annos igitur plures exercitum congregavit, et Hierusalem cum copioso exercitu Vespasianus advenit; et in die Pachae Hierusalem per circuitum potenter obsedit, ibique infinitam multitudinem, quae ad diem festum venerant, conclusit. Per aliquod autem tempus, antequam Vespasianus Hierusalem adveniret, fideles, qui ibi erant, a Spiritu sancto admonentur, ut inde recedant, et in quodam oppido trans Jordanem, quod Pellam vocant, secedant, ut ablatis ab urbe sanctis viris coelesti vindictae fieret locus, tam de urbe sacrilega, quam de populo scelerato.
 
 
-[0454B] {#pl.213.0454b}
+[454B] {#pl.213.454b}
 Quamdam autem civitatem Judaeae nomine Jonaparam, in qua Josephus princeps et dux erat, primo omnium est aggressus. Sed Josephus cum suis viriliter resistebat. Taudem Josephus videns imminere excidium civitatis, assumptis undecim Judaeis, subterraneam domum intravit, ubi quatriduana fame jacuerunt afflicti. Judaei vero consentiente Josepho malebant ibidem mori quam Vespasiani se subjicere servituti. Volebant se mutuo interficere, et sanguinem suum in sacrificium Deo offerre. Et quoniam Josephus inter eos erat dignior, volebant eum primitus occidere, ut ejus effusione sanguinis Deus citius placaretur; vel ut Chronica dicit, ideo mutuo se interficere volebant, ne darentur in manibus Romanorum. At vir prudens Josephus et mori nolens, judicem mortis et sacrificii se constituit; et quis prior alio occisurus esset, inter binos et binos sortem mittere jussit. Missis itaque sortibus, sors nunc unum, nunc alium morti tradidit, donec ventum est ad ultimum, cum quo Josephus sortes missurus fuit. Tunc Josephus homo strenuus et agilis gladium illi abstulit, et quid magis eligeret, vitam scilicet aut mortem, requisivit, et ut sine dilatione eligeret, praecepit. Et ille timens respondit: Vivere non recuso, sed gratia tui vitam conservare valeo. Tunc Josephus uni familiari Vespasiani, et sibi etiam familiari, latenter locutus est; et ut sibi vita donaretur, petiit; et quod petiit, impetravit. Cum autem ante Vespasianum Josephus esset adductus, dixit ei Vespasianus: Mortem meruisses, si hujus petitionibus liberatus non esses. Josephus: Si quid perperam actum est, in melius commutari potest. Et Vespasianus: Qui victus est, quid facere potest? Et Josephus: Aliquid facere potero, si dictis meis aures tuas demulsero. Et Vespasianus: Concedatur, ut verbis inhaereas; et quidquid boni dicturus es, pacifice audiatur. Et Josephus: Imperator interiit, et senatus imperatorem te fecit. Et Vespasianus: Si propheta es, quare non es vaticinatus huic civitati, quod meae subjicienda sit ditioni? Et Josephus: Per quadraginta dies hoc eis praedixi. Interea legati Romanorum venerunt. Vespasianum imperatorem sublimatum asserunt, eumque venerati sunt. Haec supradicta Chronica testatur, quod scilicet Josephus Vespasiano praedixit tam de imperatoris morte, quam de sua sublimatione. Reliquit autem Vespasianus Titum filium suum in obsidione Hierusalem.
 
 
-[0455A] {#pl.213.0455a}
+[455A] {#pl.213.455a}
 Titus autem, ut in Historia apocrypha legitur, audiens patrem suum in imperium sublimatum, tanto gaudio et exsultatione repletur, quod nervorum contractione ex frigiditate corripitur, et altero crure debilitatus paralysi torquetur. Josephus autem audiens infirmitate laborare, causam morbi, et morbum, et tempus morbi diligenter inquirit. Causa nescitur; morbus ignoratur. De tempore autem, quoniam audita patris electione hoc sibi accidit, aperitur. Josephus autem vir sapiens et providus ex paucis multa conjecit, et ex tempore morbum et causam invenit. Sciens quod gaudio et laetitia superabundanti debilitatus fuit, animadvertens itaque quoniam contraria contrariis curantur; sciens etiam quidquid amore conquiritur, dolore frequenter amittitur, quaerere coepit, an aliquis esset, qui principis inimicus obnoxius teneretur. Et erat ibi servus adeo molestus Tito, ut sine vehementi conturbatione nullatenus in eum posset respicere, nec etiam nomen ejus audire. Dixit itaque Tito: Si curari desideras, omnes, qui in meo comitatu venerint, salvos efficias. Cui Titus: Quicunque in tuo comitatu venerint, securus habeatur et salvus. Tunc Josephus cito prandium fieri praecepit, et mensam suam mensae Titi oppositam locavit, et servum a dextris suis sedere fecit. Quem Titus respiciens, molestia conturbatus infremuit; et qui prius gaudio infrigidatus fuerat, accessione furoris incaluit, nervosque distendens curatus fuit. Post haec Titus et servum in sui gratiam, et Josephum in sui amicitiam accepit.
 
 
-[0455C] {#pl.213.0455c}
+[455C] {#pl.213.455c}
 Biennio igitur a Tito Hierusalem obsessa, inter caetera mala, quae obsessos graviter perurgebant, tanta fames omnes tenuit, quod parentes filiis, et filii parentibus, viri uxoribus, et uxores viris cibos non tantum ex manibus, sed etiam ex ipsis dentibus rapiebant. Juvenes etiam aetate fortiores velut simulacra per vias oberrando palam exanimes cadebant. Qui mortuos sepeliebant, saepe super ipsos mortuos mortui cadebant. Fetorem autem cadaverum non ferentes, ex publico sumptu ipsa sepeliebant; sed deficiente sumptu et vincente cadaverum multitudine, de muro cadavera praecipitabant. At Titus circuiens cum videret valles cadaveribus repletas, et totam patriam ex eorum fetore corruptam, manus suas cum lacrymis ad coelum levavit: Deus, tu vides, quia ego haec non facio. Tanta ibi fames erat quod calceamenta sua et corrigias comedebant. Matrona etiam genere et divitiis nobilis, sicut legitur in Historia ecclesiastica, cum praedones ejus domum intrantes eam omnibus exspoliassent, nec sibi ulterius quod comederet remansisset, parvulum filium suum lactantem tenens in manibus, ait: Infelicis matris infelicior fili! In bello, in fame, in direptione cui te reservabo? veni ergo nunc, o mi nate, esto matri cibus, praedonibus furor, saeculis fabula. Et his dictis, filium jugulavit et coxit; et dimidium comedens, partem alteram occultavit. Et ecce confestim praedones odorem carnis coctae sentientes in domum irruunt, et nisi carnes prodat, mortem minantur. Tunc illa detegens infantis membra: Ecce, inquit, vobis partem optimam reservavi. At illos tantus horror invasit, quod nec loqui potuerunt. Et illa: Meus est hic filius, meum est peccatum, securi edite, quia prior ego comedi quod genui. Nolite fieri aut matre religiosiores, aut feminis molliores. Quod si vicit vos pietas, et horretis, ego totum comedam, quae dimidium jam comedi. Illi vero trementes et territi discesserunt.
 
 
-[0456B] {#pl.213.0456b}
+[456B] {#pl.213.456b}
 Tandem secundo anno imperii Vespasiani Titus Hierusalem cepit, et captam subvertit, templumque funditus destruxit. Et sicut Judaei Christum triginta denariis emerant, sic et ipse uno denario triginta Judaeos vendidit. Sicut autem narrat Josephus, nonaginta septem millia Judaeorum venditi sunt, et undecies centena millia fame et gladio perierunt.
 
 ### Additamentum antiqui interpolatoris ad chronicon Sicardi in codice Estensi.
 Additamentum antiqui interpolatoris ad chronicon Sicardi in codice Estensi.
 
 
-[0456C] {#pl.213.0456c}
+[456C] {#pl.213.456c}
 Legitur quoque, quod Titus intrans Hierusalem, quemdam murum densissimum vidit, ipsumque perforari praecepit, factoque foramine quemdam intus senem aspectu et canitie venerabilem invenerunt. Qui requisitus, qui esset, respondit se esse Joseph ab Arimathia Judaeae civitate, seque a Judaeis ibidem inclusum et muratum fuisse, eo quod Christum sepelisset; addiditque quod ab illo tempore usque nunc coelesti sit cibo pastus, et divino lumine confortatus. In Evangelio tamen Nicodemi dicitur quod, cum Judaei ipsum reclusissent, Christus resurgens eum inde eripuit, et in Arimathiam duxit. Potest dici, quia cum eductus a praedicatione Christi non cessaret, a Judaeis iterum est inclusus.
 
 
-[0456D] {#pl.213.0456d}
+[456D] {#pl.213.456d}
 Mortuo quoque Vespasiano imperatore, Titus filius ejus eidem in imperio successit, qui fuit vir clementissimus et multae liberalitatis, tantaeque bonitatis fuit, sicut ait Eusebius Caesariensis in Chronica, et testatur Hieronymus, quod dum quodam sero recordatus fuisset, quod illo die nil boni egisset, aut nihil dedisset, ait: Diem perdidimus.
 
 ### De origine Josephi, et nativitate, et cujus filius fuit; et de compositione librorum, quos fecit.
@@ -177,73 +176,73 @@ Operae pretium sane est post ista noscere, quis fuerit hic Josephus, et unde vel
 ### Prologus de libris quos Josephus composuit contra Appionem.
 
 
-[0457B] {#pl.213.0457b}
+[457B] {#pl.213.457b}
 Prologus de libris quos Josephus composuit contra Appionem.
 Neque igitur innumera, inquit, apud nos habentur volumina inter se invicem discordia; sed duo tantum et viginti sunt libri, qui omnium temporum seriem continent, qui et juste creduntur divinitus inspirata. Ex quibus quinque sunt Moseos, continentes legem vitae, et successionis humanae prosapiam, usque ad ipsius Moseos terminum protendentem; qui paulo minus trium millium annorum continentiam gerunt. A morte vero Moseos usque ad Artaxerxem, qui regnavit apud Persas, quae gesta sunt, prophetae quinque per ea tempora tredecim voluminibus conscripserunt. Reliqui vero quatuor libri, hymnos in Deum, et vitae instituta ac monita mortalibus tradunt. Ab Artaxerxe vero usque ad nostrum tempus singula quidem conscripta, non tamen priori simili fide sunt habita, pro eo quod non exstiterit prophetarum jugis et certa successio. Rebus ergo ipsis constat, quod nos venerabiliter utamur Scripturis nostris. Nam, quamvis tot saecula intercesserunt, neque addere quis unquam, neque auferre aut permutare quid ausus est. Sed omnibus gentis nostrae hominibus insita haec quodammodo, atque ingenita fides est, credere, haec Dei esse consulta, et his jugiter inhaerere, ac pro ipsis, si ita res poposcerit, libenter et animam ponere. Sit etiam haec pars historiographi his in locis a nobis, ut arbitror, non incompetenter inserta. Est adhuc ejus aliud elegans satis volumen: quod animus sit, qui imperium teneat in nobis. Quem libellum quidam Machabaeorum attitulaverant, pro eo quod certamina inibi et agones pro pietate a Machabaeis fratribus desudata contineat. Sed et in fine vicesimi Antiquitatum libri significat idem ipse, composuisse quatuor volumina comprehensura secundum fidem et religionem patriam De Deo, et de substantia ejus, ac legibus, et cur quaedam apud eos liceant, quaedam non liceant. Sed et alia nonnulla opuscula a se dicit esse composita. In fine etiam supradicti vicesimi Antiquitatum libri, Justum quemdam ex Tiberiade, qui conatus sit hoc idem opus, quod ipse explicuerat, aggredi, arguit falsitatis per haec verba: Sed non ego te imitatus in his, quae conscripseram. Ipsis enim imperatoribus obtuli libros meos, cum adhuc ipsa, quae gesta sunt, pene in oculis haberentur; quippe qui conscius mihi essem, servare in omnibus veritatem, nec me dictorum testimonio fefellit opinio. Sed et aliis pluribus obtuli, quorum multi etiam ipsis interfuere bellis, sicut Agrippa rex, et nonnulli ejus propinqui. Imperator quidem Titus in tantum probavit, ex istis debere libris ad omnes homines rerum gestarum notitiam pervenire, ut manu subscriberet publice ab omnibus eos legi debere. Rex vero Agrippa sexaginta duabus epistolis de Operis nostri veritate testatus est, ex quibus et duas inserui. Sed de his satis. Nunc ad narrationis nostrae seriem redeamus.
 
 ### De Tito Vespasiani filio imperatore.
 
 
-[0458B] {#pl.213.0458b}
+[458B] {#pl.213.458b}
 De Tito Vespasiani filio imperatore.
 Anno ab Incarnatione Domini 82, Titus Vespasiani filius regnavit apud Romanos annis II et mensibus II. Qui fuit Graeca et Latina lingua disertissimus, facundus, pius, largus; dicens, nullum debere tristem ab imperatore discedere; unde cum quadam die recordatus fuisset in coena; se nil illo die cuiquam praestitisse, ait: Amici, hanc diem perdidi. Hujus temporibus Cletus, quem Petrus presbyterum fecit, successit post Petrum papam.
 
 ### De Domitiano imperatore filio Vespasiani.
 
 
-[0458C] {#pl.213.0458c}
+[458C] {#pl.213.458c}
 De Domitiano imperatore filio Vespasiani.
 Anno ab Incarnatione Domini 84, Domitianus filius Vespasiani, et frater Titi junior regnavit apud Romanos ann. XV. Hic superbissimus fuit, ut se Deum et Dominum jusserit appellari, et aureas et argenteas statuas in Capitolio sibi erigi, mensem Octobrem Domitianum suo nomine quoque vocari. Verumtamen Romae multa opera fecit, Capitolium, Forum, Porticus Divorum, Isium, et Serapium, Horrea, Praeparatoria, et Pantheon, et Stadium, et multa alia. De Dacis et Germanis triumphavit. Eunuchos fieri prohibuit. Philosophos et mathematicos de urbe ejecit. Christianos persecutus est, et Joannem apostolum in ferventis olei dolio posuit, et cum inde illaesus exisset, in Pathmos insula relegavit, ubi Apocalypsim scripsit. Eodem tempore Domitiani, Josephus a Vespasiano jam captus Romam venit, et multa conscripsit, praesertim XXIV. Antiquitatum libros ab exordio mundi usque ad XIV annum hujus Domitiani, unde statua Romae donatus est. Et eodem tempore Quinctilianus Romae scholam habuit, et salarium de Fisco primum accepit. Eodem tempore omne genus et regnum Hebraeorum, et praecipue regis David omnino deletum fuit a Domitiano imperatore, exceptis quibusdam, qui dicebant non deberi sibi terrenum imperium, sed coeleste, quos ad voluntatem eorum liberos abire permisit; demum cum multos nobiles de senatu occidisset, suorum conjuratione occisus est.
 
 ### De Nerva imperatore.
 
 
-[0459A] {#pl.213.0459a}
+[459A] {#pl.213.459a}
 De Nerva imperatore.
 Anno ab Incarnatione Domini 99, Nerva apud Romanos regnavit ann. I et mens. IV. Vir fuit strenuus et modestus, qui missos in exsilium per Domitianum solvit. Idem creditur de Joanne apostolo, qui reversus est Ephesum. Ista est metropolis Asiana. Audi fabulam de Joanne. Cuidam episcopo quemdam juvenem commisit. Episcopo absente, juvenis princeps latronum effectus est. Cum repeteret eum Joannes, ait episcopus: Mortuus est. Cui Joannes: Bonum te custodem fratris animae reliqui! Demum per Joannem ad poenitentiam revocatus est.
 
 ### De Trajano imperatore.
 
 
-[0459B] {#pl.213.0459b}
+[459B] {#pl.213.459b}
 De Trajano imperatore.
 Anno ab Incarnatione Domini 100, Trajanus regnavit apud Romanos ann. XIX et mens. VI, et diebus XV. Hic fuit tantae civilitatis et fortitudinis, ut omnibus praecedentibus principibus merito praeferatur; nam cum alii imperium defendissent, iste nobiliter ampliavit. Nam Asia et Babylonia capta usque ad Indiae fines accessit. De Dacis et Scythis triumphavit. Hymbrios, Sauromatas, Arabas, et Boffotanos in fidem accepit. In mari Rubro classem instituit, ut fines Indiae subjugaret. Armeniam, Assyriam, Mesopotamiam subjugavit, et provincias fecit. Nil elegit injustum ad augendum fiscum. Sed persecutor fuit Christianorum. Nam cum Plinius cujusdam provinciae procurator eum consuluisset, si Christianos occideret, cum nil mali in eis reperiret, praeter obstinationem non sacrificandi, et antelucanos coetus ad canendum cuidam Christo, ut Deo; respondit quod nullus Christianus inquireretur; si quis tamen incidenter praeveniretur, puniri oporteret. Demum Trajanus apud Seleuciam Isauriae, ut dicitur, mortuus est, cujus ossa in urna aurea in Foro delata super columnam sunt. Solus omnium intra urbem in foro sepultus est. In his diebus Anacletus papa Romae sedit. Post eum successit Evaristus papa Romae.
 
 ### De Adriano imperatore.
 
 
-[0459C] {#pl.213.0459c}
+[459C] {#pl.213.459c}
 De Adriano imperatore.
 Anno ab Incarnatione Domini 120, Adrianus regnavit apud Romanos ann. XXI. Hic cognominatus est Aelius. Facundissimus fuit et diligentissimus circa aerarium, et militum disciplinam. In utraque lingua peritus. Pater Patriae dictus. Tributa urbis relaxavit. Alexandriam a Romanis subversam publicis instauravit expensis; et ad instaurandam civitatem Nicomediae, quae in terrae motu corruerat, de publico dedit expensas. Atheniensibus sibi petentibus de libris Draconis et Solonis jura composuit. Contra Sarmatas bellum gessit. Judaeos secundo, Romano imperio rebellantes anno secundo imperii sui cepit. Sixtus papa Romae sedit. Sixto successit Telesphorus.
 
 ### De Tito Antonino imperatore.
 
 
-[0459D] {#pl.213.0459d}
+[459D] {#pl.213.459d}
 De Tito Antonino imperatore.
 
 
-[0460A] {#pl.213.0460a}
+[460A] {#pl.213.460a}
 Anno ab Incarnatione Domini 142, Titus Antoninus regnavit apud Romanos ann. XXII, et mens. III qui Pius propter clementiam dictus est; Pater Patriae, quia accusationibus incensis debita relaxavit, Aerarium opulentum servavit; regibus amicis non minus venerabilis. Eodem tempore Galenus medicus claruit, qui Pergami natus claruit. Eodem tempore sedit Romae Hyginus papa. Post eum successit Anicius: post eum successit Pius in episcopatu. His temporibus Hygini papae, Valentinus, et Cerdo, et Marcion haeretici Romam venerunt. Valentinus dicebat, duo esse principia, profundum, et silentium, et ex his triginta saecula. Cerdo et Marcion, duo principia, bonum et malum. Ambo resurrectionem carnis negabant, animae tamen salutem promittebant. In Alexandria vero Basilides suam doctrinam evomuit, dicens CCCLXV coelos secundum numerum dierum anni. Hoc autem nomen Abrasas commendabat, quia numerum istum contineat. Cujus discipuli se Gnosticos nominabant ad praesumptionem excellentioris scientiae. Sed ab aliis dicebantur Bothonitae, id est coenosi, a turpitudine, quam in mysteriis exercebant, contra quem scripsit doctus Agrippa.
 
 ### De Marco Antonino Vero, cum fratre Lucio Aurelio imperatoribus.
 
 
-[0460B] {#pl.213.0460b}
+[460B] {#pl.213.460b}
 De Marco Antonino Vero, cum fratre Lucio Aurelio imperatoribus.
 Anno ab Incarnatione Domini 165, Marcus Antoninus Verus cum fratre Lucio Aurelio regnavit apud Romanos ann. XIX, et mens. I. Usque ad hoc tempus singulares fuerunt Augusti. Hinc primum bini. Hi Seleuciam ceperunt, de Parthis triumphaverunt. Contra Germanos et Sarmatas, Marcomannos, Quados, Dacos, Vandalos, Suevos, Pannonios dimicarunt. Et cum suus exercitus aestuaret, quibusdam militibus Christianis, qui sub eo militabant, orantibus, contra spem largissimus imber effusus est in exercitu, sed in hostes fulgur et ignis. Marcus, defuncto fratre, filium suum Commodum regni consortem fecit, et multis multa largitus est, ita quod aerarium exhauserit; pecuniam, quae debebatur, tabulis incensis remisit. Et ne quid bonitati deesset, seniores leges novis constitutionibus temperavit. Adeo magnificus fuit, ut centum simul leones exhibuerit. Cumque Smyrna civitas Asiae corruerit terrae motu, per decennium ad ipsius instaurationem tributa remisit. Octavo anno Marci Antonini Soter Romae fit papa.
 
 ### De Commodo Marci filio imperatore.
 
 
-[0460D] {#pl.213.0460d}
+[460D] {#pl.213.460d}
 De Commodo Marci filio imperatore.
 Anno ab Incarnatione Domini 184, Commodus Marci filius regnavit apud Romanos ann. XIII. Nihil paternum habuit, nisi quod contra Germanos dimicavit. Septembrem a suo nomine Commodum nominari voluit. Thermas Romae fecit. Uxoris poculo est occisus. Adeo nequam fuit, quod etiam mortuus humani generis diceretur inimicus, quia multos nobiles interfecit. Victor Eleutherio in apostolica sede successit. Hisque temporibus fuerunt Cataphrygae, a Phrygia dicti haeretici, qui secundas nuptias condemnabant, quorum auctor fuit Montanus, qui se Paracletum nominabat, habens secum duas mulieres, Priscam, et Maximillam insani spiritus, quae se prophetissas esse jactabant.
 
 ### De Helvio Pertinace imperatore.
 
 
-[0461A] {#pl.213.0461a}
+[461A] {#pl.213.461a}
 De Helvio Pertinace imperatore.
 Anno ab Incarnatione Domini 197, Helvius Pertinax regnavit apud Romanos mensibus VI. Hic septuagenario major cum praefecturam urbis ageret, ex senatus-consulto imperare jussus est; et quia pertinaciter resistebat, Pertinax dictus est; quem, cum senatus rogaret quod uxorem suam vocaret Augustam, respondit: Quod sufficeret, quod regnaret invitus. Pertinax Juliani scelere occiditur.
 
@@ -254,21 +253,21 @@ Anno ab Incarnatione Domini 197, Julianus apud Romanos regnavit mensibus VII, qu
 ### De Severo imperatore.
 
 
-[0461B] {#pl.213.0461b}
+[461B] {#pl.213.461b}
 De Severo imperatore.
 Anno ab Incarnatione Domini 198, Severus regnavit apud Romanos ann. XVII. Hic fuit oriundus ex Africa, philosophus, civilibus studiis clarus, sed parcus. Multa bella feliciter gessit, nam Parthos, Arabas, Britannos superavit; et quemdam Claudium Albinum, qui fuerat in morte Pertinacis, et se caesarem in Gallia fecit, apud Lugdunum occidit. Receptas provincias vallo cingi fecit a mare ad mare per CXXII millia passuum, et mansiones fecit. Christianos persecutus est. Demum Eboraci moritur in Britannia.
 
 ### De Antonino Severi filio imperatore.
 
 
-[0461C] {#pl.213.0461c}
+[461C] {#pl.213.461c}
 De Antonino Severi filio imperatore.
 Anno ab Incarnatione Domini 217, Antoninus Severi filius, proprio nomine Bassianus, regnavit apud Romanos ann. VII, mens. VI, dictus cognomento Caracalla a genere vestis, qua utebatur, et ejus nomine vocata est. Thermas Romae fecit, quae dictae sunt Antonianae. Impatiens libidinis fuit usque adeo, quod novercam duxit uxorem. Nihil memorabile praeter quod diximus fecit. Hujus temporibus fuit Zephyrinus papa, cui successit Calixtus papa. Et Antonini Severi filii hujus tempore Quinta Editio inventa est Hierosolymis, cujus auctor non apparuit. Ammonius Alexandrinus canones evangeliorum compesuit. Hierosolymis Alexander, adhuc vivente Narcisso episcopo ordinatur propter aetatem; habebat enim CXVI annos, et cum eo pariter Ecclesiam rexit. Sed Tertullianus sanctam impugnavit Ecclesiam; et persecutio magna fuit Christianorum.
 
 ### De Macrino imperatore.
 
 
-[0461D] {#pl.213.0461d}
+[461D] {#pl.213.461d}
 De Macrino imperatore.
 Anno ab Incarnatione Domini 223, quidam imperator nomine Macrinus regnavit apud Romanos ann. I, mens. II. Nihil dignum memoriae fecit.
 
@@ -280,7 +279,7 @@ Anno ab Incarnatione Domini 224, Marcus Aurelius Antoninus regnavit apud Romanos
 De Alexandro Aurelio imperatore.
 
 
-[0462A] {#pl.213.0462a}
+[462A] {#pl.213.462a}
 Anno Domini 228, Alexander Aurelius regnavit apud Romanos ann. XIII. Hic Xerxem regem Persarum vicit, et disciplinae militaris tam severus corrector fuit, ut quasdam legiones tumultuantes exauctoraverit. Ulpianum, Paulum, Papinianum jurisperitos assessores habuit. Thermas aedificavit, eunuchos reprobavit, dicens esse tertium genus hominum, nec videndum, nec usu habendum. Et demum apud Maguntiam decollatus est. Eodem tempore Romae sedit Urbanus papa.
 
 ### De Maximino imperatore.
@@ -290,21 +289,21 @@ Anno Domini 241, Maximinus regnavit apud Romanos ann. III. Hic ex corpore milita
 ### De Gordiano imperatore.
 
 
-[0462B] {#pl.213.0462b}
+[462B] {#pl.213.462b}
 De Gordiano imperatore.
 Anno Domini 244, Gordianus regnavit apud Romanos ann. VII, quo Romam ingresso Pupienum et Albinum, qui imperium arripuerant, interfecit. Hic Parthos, Persas et Medos superavit. Fraude Philippi occisus est. Post Gordianum Philippus cum filio suo imperavit ann. XII. Hic Philippus Christianus per Origenem efficitur. Ambos Decius occidit. Eodem tempore sedit Romae Fabianus papa, qui per columbam Spiritus sancti electus est; qui statuit singulis annis chrisma renovari et vetus comburi. Hic martyrio coronatur. Eodem tempore supervenit Novatus ex Africa, et separavit de Ecclesia Novatianum, et quosdam confessores, postquam Moyses in carcere defunctus est, qui fuit ibi menses XI, et sic multi fugerunt. His temporibus fuerunt haeretici dicentes, animas cum corporibus interire simul, et cum corporibus iterum suscitandas. Item et alii nomine Elcesaitae, qui licet de Novo et Veteri Testamento, quibus voluerant, testimoniis uterentur, tamen multa refutabant, ut Apostolum; et dicebant se habere librum de coelo lapsum.
 
 ### De Philippo imperatore.
 
 
-[0462D] {#pl.213.0462d}
+[462D] {#pl.213.462d}
 De Philippo imperatore.
 Anno Domini 250, Philippus apud Romanos regnavit annis XII. Qui filium suum sibi aequivocum regni consortem effecit, et urbem sui nominis in Thracia constituit; et primus omnium de Romanis imperatoribus in Christum credidit, et, ut dicitur, Christianus effectus est. Cui, cum vellet in Paschali solemnitate communicare, rogavit episcopus, donec peccata confessus esset, staret inter poenitentes; quod patienter fecit. Hic thesauros beato Sixto donavit. Philippus severus fuit, et a Decio ambo occisi sunt.
 
 ### De Decio imperatore.
 
 
-[0463A] {#pl.213.0463a}
+[463A] {#pl.213.463a}
 De Decio imperatore.
 Anno Domini 257, Decius apud Romanos, regnavit ann. I, mens. III. Hic de Pannonia natus fuit. Civile bellum compressit. Filium caesarem fecit: et cum Philippos patrem et filium occidisset, in odium eorum Christianos persecutus est, et beatos Laurentium et Hippolytum interfecit. Decius a diabolo et ab hostibus interficitur.
 
@@ -315,7 +314,7 @@ Anno ab Incarnatione Domini 258, Gallus cum filio suo Volusiano, regnavit apud R
 ### De Aemiliano imperatore.
 
 
-[0463B] {#pl.213.0463b}
+[463B] {#pl.213.463b}
 De Aemiliano imperatore.
 Anno Domini 258, Aemilianus natione Maurus, regnavit apud Romanos mens. II, tertio namque mense luit poenam tyrannidis occupatae.
 
@@ -326,18 +325,18 @@ Anno Domini 258, Valerianus, et Gallienus Valeriani filius, regnavit apud Romano
 ### De Claudio imperatore.
 
 
-[0463D] {#pl.213.0463d}
+[463D] {#pl.213.463d}
 De Claudio imperatore.
 Anno Domini 274, Claudius regnavit apud Romanos ann. I, mens. IX. Hic parcus fuit, modestus, justus, et regendae reipublicae idoneus; qui Gothos Illyricum et Macedoniam vastantes praelio vicit; Alamannos apud Lacum Benacum superavit. Ob quae clypeus aureus et aurea statua fuit ei in Capitolio collocata, et post mortem divus appellatus est. Eodem tempore Dionysii papae, Claudii, et Valeriani, et Gallieni ejus filii, Paulus Samosatenus haereticus exstitit, qui Christum solum hominem confitebatur. Et Manes, a quo Manichaei, qui fuit de Perside, qui nunc dicebat se Christum, nunc Paracletum: et fecit duodecim discipulos ad instar Christi. Et praedictus Claudius morbo obiit. Post Quintilius frater Claudii imperator eligitur.
 
 ### De Quintilio fratre Claudii.
 
 
-[0464A] {#pl.213.0464a}
+[464A] {#pl.213.464a}
 De Quintilio fratre Claudii.
 
 
-[0464B] {#pl.213.0464b}
+[464B] {#pl.213.464b}
 Anno Domini 276, Quintilius frater Claudii a senatu imperator eligitur; sed XVI die sui imperii apud Aquilegiam occiditur.
 
 ### De Aureliano imperatore.
@@ -347,7 +346,7 @@ Anno Domini 276, Aurelianus regnavit apud Romanos ann. V, mens. VI. Vir in bello
 ### De Floriano.
 
 
-[0464C] {#pl.213.0464c}
+[464C] {#pl.213.464c}
 De Floriano.
 Anno Domini 282, Florianus regnavit apud Romanos mens. II, diebus XXIII. Nil egit memoria dignum. In Tharso occiditur.
 
@@ -355,7 +354,7 @@ Anno Domini 282, Florianus regnavit apud Romanos mens. II, diebus XXIII. Nil egi
 De Tacito imperatore.
 
 
-[0464D] {#pl.213.0464d}
+[464D] {#pl.213.464d}
 Anno Domini 282, Tacitus regnavit apud Romanos mens. VI. Vir egregius. Sed nihil potuit, morte praeventus.
 
 ### De Probo.
@@ -365,7 +364,7 @@ Anno Domini 283, Probus regnavit apud Romanos ann. VI, mens. III. Vir militaris 
 ### De Caro cum filiis suis Numeriano et Carino.
 
 
-[0465A] {#pl.213.0465a}
+[465A] {#pl.213.465a}
 De Caro cum filiis suis Numeriano et Carino.
 Anno Domini 289, Carus apud Romanos regnavit ann. II, cum filiis Numeriano et Carino, quos caesares instituit. Carus vero cum Parthos et Persas vicisset, super Tigridem fulmine percussus interiit. Numerianus per insidias, Carinus in praelio brevi tempore occiduntur. Quorum tempore Caius Romae sedit episcopus, qui fuit de genere Diocletiani imperatoris.
 
@@ -376,117 +375,117 @@ Anno Domini 290, Diocletianus regnavit apud Romanos ann. XX. Hic Herculium Maxim
 ### De Constantio et Galerio.
 
 
-[0465D] {#pl.213.0465d}
+[465D] {#pl.213.465d}
 De Constantio et Galerio.
 Anno Domini 310, Constantius et Galerius, qui prius caesares erant, creantur augusti, et diviserunt orbem; et Constantius Italiam, Gallias et Africam, Galerius vero Illyricum, Orientem et Asiam obtinent. Sed Constantius vir egregius et civilis fisco divitias non accumulans, dicens, publicas opes melius a privatis haberi quam intra unum claustrum servari, solum Galliis voluit esse contentus. Amicus fuit Christianorum, quos in sua religione vivere concessit. Obiit autem Eboraci, et inter divos relatus est. Reliquit vero tres notandos filios, scilicet Constantinum de Helena concubina, et Constantium, et Dalmatium de Theodora uxore legitima. Dalmatius genuit alium Dalmatium. Constantius vero Gallum et Julianum. Et Constantinus concubinae filius successit ei, rex in Britannia factus. Galerius vir militaris Illyrico moratus, duos caesares fecit. Maximinum, quem praefecit Orienti, et Severum, cui dedit Italiam. Sed interim Maxentius filius Herculii Maximiani Romae apud Romanos Augustus appellatur. Veniens ergo Severus in Italia a Galerio missus, urbem obsedit; sed a militibus desertus est, et fugiens Ravennam, interfectus est. Aspiravit Herculius Maximianus ad resumendum fastigium, intendens nudare filium; et profectus est ad Constantinum, cui Faustam filiam suam dederat in uxorem; sed et cum eum interficere vellet, detectis insidiis per filiam, quae viro detexit, fugit Herculius Massiliam, ubi et mortuus est. Per idem tempus Galerius fecit Licinium imperatorem imperii sui consortem. Sicque Galerio defuncto respublica a quatuor imperatoribus regebatur, Constantino, Maxentio, Licinio, et Maximino. Maximinus persecutionem in Christianos molitus, moritur apud Tarsum; sicque Licinius solus obtinuit Orientem. Constantinus autem cum jam regnasset quinque annis, affectavit totius orbis imperium; et cum sollicitus esset, quod Romam haberet civitatem, in sexto anno regni sui, congregata multitudine barbarorum supra Danubium contra eum, vidit in somno crucis figuram in coelo splendere, et audivit dici sibi Graece en to auto nica, quod Latine sonat: In hoc vince. Jussit igitur hoc signum ex auro et pretiosis lapidibus fabricari in vexillo et armis suis. Igitur hoc signo, et sacerdotum consilio, qui dicebant, quod Christus in hoc signo vicit mortem, et diabolum, et infernum, et victoriosus coelos ascendit, audacter ingressus est bellum, et obtinuit: veniensque Romam movit bellum adversus Maxentium, et vicit eum, et occidit apud Pontem Milvium; et ita Constantinus Romae positus est in solio, ut ille. Adhuc Diocletianus vivebat, et in villa sua moritur; et solus privatorum inter deos refertur. Licinius Orientis imperator Christianos persequitur, sub quo Basilius Ponti episcopus martyrio coronatur; sed demum Thessalonicae a privatis occiditur. Constantinus ergo monarcha effectus est, qui tres filios habebat, scilicet Constantinum, Constantium, et Constantem, et caesares instituit, qui praeessent Galliae, Orienti et Italiae. De Gothis, Cimbris, et multis aliis triumphavit. Multas leges composuit, sed uxorem Faustam occidit.
 
 
-[0466D] {#pl.213.0466d}
+[466D] {#pl.213.466d}
 Constantini temporibus Eusebius Romae sedit episcopus, sub quo, ut quidam aiunt, inventa est crux Domini nostri Jesu Christi, et baptizatus est Judas frater beati Stephani, et Quiriacus vocabatur. Eusebius Constantinum catechizavit. Eusebio successit Melchiades. Timotheus Romae pro Christo patitur, cujus martyrium sanctus papa Melchiades dedicavit. Sed et hic Melchiades martyrio coronatus est. Omnes pontifices praeter. . . . . . hucusque martyrio coronati exstiterunt. Post hunc Romae Silvester fit episcopus, qui propter persecutionem in monte Soracte latebat; quo latente, Constantinus, qui variis curis implicitus distulerat baptizari, lepra percussus est. Qui cum ei consultum fuisset, ut in puerorum sanguine lavaretur, audiens maternos fietus, ait: Dignitas Romani imperii de fonte nascitur pietatis. Et sic pietas imperatoris pii jussit matribus filios reddi; propter quam pietatem proxima nocte misit Dominus Jesus apostolos suos Petrum et Paulum ad eum, qui suaserunt, ut per Silvestrum baptismum acciperet, et per orbem ecclesias restauraret. Citatus ergo Silvester ad eum veniens monuit, ut per hebdomadam jejunaret, templa idolorum clauderet, incarceratos relaxaret, eleemosynas faceret. Quibus peractis, baptizavit eum. Coram quo, et Cratone philosopho, Zenone philosopho, et illustribus judicibus superavit undecim Judaeos, de fidei nostrae articulis disputantes, probans, quod tres sunt personae, et unus Deus, et quod Christus Deus est, et quod ipse sit, qui a prophetis praenuntiatus est. Duodecimum vero indocilem superavit, vivificando Taurum, quem verbo Judaei occiderunt.
 
 
-[0467B] {#pl.213.0467b}
+[467B] {#pl.213.467b}
 Ad haec igitur Helena mater Augusti, quae judaizare incoeperat, ad fidem conversa est, et ad majorem nostrae fidei affectationem cujusdam draconis ora conclusit. Proinde Christiana religio brevi tempore multiplicata est, et per orbem usquequaque diffusa; et quae hactenus in latebris convenit, ex nunc auctoritate principum res publica fuit, uti et Christus, et Ecclesiae sacramenta. Nam edicto Constantini templa gentilium subvertuntur, ecclesiae constituuntur. Nam et ipse ecclesiam Sancti Petri, terram ipsemet fodiens, et alias patriarchales, et alias Romae construxit. Refugientibus ad ecclesiam impunitatem permisit. Decimas ad dedicationem ecclesiarum censuit offerendas, et per judices exigendas. Dominicae diei vacationem indixit. Crucis patibulum prohibuit. Signum crucis in numismate figurari praecepit. Possessiones ecclesiis concessit. Nam et regalia Silvestro dedit: et statuit, ut omnes episcopi subsint Romano pontifici; et ut Ecclesia in tranquillitate maneret, Byzantium secessit, quam fabricis et honoribus ad tantum fastigium provehere molitus est, ut Romae faceret aemulam, et secunda Roma diceretur, quae a Constantino Constantinopolis appellatur.
 
 
-[0467D] {#pl.213.0467d}
+[467D] {#pl.213.467d}
 Silvester itaque Romae sedens auctoritate pontificali publice usus est, qui statuit, ne Romanus praesul ab aliquo judicetur, et ne presbyter nisi XI testibus condemnetur, et ne major a minore accusetur, et ne clericus ante laicum judicetur. Praeterea nomina dierum in ferias commutavit, et in quarta, et sexta feria, et Sabbato jejunium diffinivit propter Dominicam sepulturam. In Dominica vero die solemnizatum propter resurrectionem, et in quinta feria propter ascensionem. Qui quoque statuit, quod presbyter chrismate liniat baptizatum in vertice. Et praecepit in Ecclesia uti dalmatica semiplena, quae potius collobii nomine est appellanda. His temporibus Arius presbyter Alexandrinus multos suae associavit impietati, dogmatizans, Patrem et Filium et Spiritum sanctum non esse unius essentiae; contra quem Nicaena fuit synodus congregata CCCXVIII episcoporum, ubi cum de fide tractaretur, imperator ait ad sacerdotes: Deus dedit vobis potestatem de nobis judicandi. Vos autem non potestis ab hominibus judicari. Item, vos estis dii (Psal. LXXXI) . Non est conveniens, ut homo judicet deos; sed ille solus, de quo dicitur: « Deus stetit in synagoga deorum (ibid.) . » Ubi Symbolum apostolorum fidei est exaratum, et multa praeterea per episcopos constituta. Donatus quoque impie dogmatizavit, baptizatos rebaptizans, et Filium minorem Patre, et Spiritum sanctum minorem Filio docens. Aiunt quidam, ut in Tripartita historia legitur, quod Constantinus ultimo suae aetatis anno baptizatus sit ab Eusebio Nicomediensi episcopo. Distulerat enim tanto tempore baptizari, desiderans hoc in Jordane fluvio promereri. Alii, quod baptizatus a Silvestro, rebaptizatus ab isto Ariano, eo quod in dogma declinaverat Arianum. Quod si verum est, usus bono principio, malo concluditur fine. Sed abhorret a vero, ut catholica indubitanter credit Ecclesia. Demum cum Constantinus bellum pararet in Persas, juxta Nicomediam mortuus est, anno aetatis suae LVI, regni XXXI, cujus mortem crinita stella praenuntiavit. Cujus temporibus Alexander Alexandriae fit episcopus, fortissimus Evangelii praedicator. Paphnucius confessor et Aegypti episcopus. Quirinus episcopus, et Sisinius martyrio coronatur. Methodius episcopus, qui fuit Tyri episcopus, multa composuit, qui ad extremum temporibus Constantini, vel, ut quidam aiunt, Decii et Valeriani, martyrio coronatus est. Juventius presbyter Hispanus Evangelia versibus dictavit heroïcis. Spiridion Cyprorum fuit episcopus. Cujus caulibus cum adhuc essent fures accedentes, nullo ligante subito ligabantur. Cui filia defuncta de quodam deposito interroganti respondit. Cujus horreum cum fideliter in victualibus occurreret plenum, cuidam fraudatori exinanitum apparuit. Qui quoque cibis aliis deficientibus, cuidam peregrino defecto carnes porcinas obtulit in Quadragesima comedendas, et ne peregrinus comedere vereretur, ipse prius comedit. Helena Constantini mater pergens Hierusalem, locum Dominicae Passionis ubi erectum erat simulacrum Veneris, expurgavit, ubi tres cruces invenit; quarum una fuit Dominica; quae, orante Macario episcopo, sic discernitur, quia tactu ejus mortuus suscitatur, mulier ab aegritudine liberatur. Praeterea clavos invenit, partem quorum in galea filii, partem in freno posuit. Sicque adimpletum est illud Zachariae: Erit quod in freno est equi sanctum Domino. Ligni quoque pars est in tiara sacerdotali. Pars dicitur in statua Constantini.
 
 ### De Constantino, Constantio et Constante.
 
 
-[0468D] {#pl.213.0468d}
+[468D] {#pl.213.468d}
 De Constantino, Constantio et Constante.
 Anno Domini 341, Constantinus, et Constantius, et Constans filii Constantini, quos praedictus pater eorum caesares instituit, regnaverunt apud Romanos ann. XXIV. Jusserat autem Constantinus pater supradictorum, quod Dalmatianus nepos, Dalmatii fratris filius, cum filiis imperaret. Sed factione interemptus est. Constantinus apud Aquileiam occisus est. Constans aliquando consulte regnavit, qui Francos domuit; sed Arianus effectus est: militibus intolerabilis, factione Magnentii tyranni, non longe ab Hispaniae partibus interfectus est. Constantii fuit diversa fortuna. Nam a Persis multa perpessus est, Sapore rege Persarum Mesopotamiam vastante, et Nisibi civitatem obsidente. Magnentium Tyrannum, qui Gallias, Hispaniam, Africam et Italiam obtinuerat, vicit, qui apud Lugdunum se propria manu occidit; et Decentius frater ejus, quem ad tuendas Gallias Caesarem miserat, audita morte fratris, Senonis laqueo se suspendit. Cuidam quoque Veternioni circa Illyricum electo regium insigne detraxit. Ad haec Gallum filium patrui caesarem fecit, et Orienti praefecit. Gallus autem Judaeos oppressit, et multos nobiles Antiochiae interfecit. Demum a Constantio propter invidiam occisus est. Silvanus etiam, qui res novas in Galliis moliebatur, exstinctus est. Solus ergo Constantinus princeps et Augustus in Romano fuit imperio. Qui Julianum Galli fratrem caesarem fecit, et Constantiam sororem sibi dedit in uxorem, eumque ad Gallias misit, ubi multa per ipsum egregia facta sunt. Demum Julianus, barbaris fugatis a militibus augustus appellatus est. Cumque adversus Constantium arma levaret, Constantius nimia cogitatione inter Asiam et Cappadociam mortuus est. Eisdem temporibus Marcus Silvestro successit, Marco Julius, et post Julium Liberius Romae sedit episcopus. Successit Felix papa.
 
 ### De Juliano monacho et apostata.
 
 
-[0469C] {#pl.213.0469c}
+[469C] {#pl.213.469c}
 De Juliano monacho et apostata.
 Anno Domini 264 Julianus monachus et apostata regnavit apud Romanos ann. II, mens. VIII. Hic liberalibus disciplinis exstitit eruditus, et utraque lingua peritus. Hic coquos, tonsores et eunuchos exosos habuit. Coquos, quia cibis simplicibus utebatur, ut philosophus; tonsores, quia unus multitudini sufficiebat; eunuchos, quia uxor ejus obierat. Scriptores vero antiquae fortunae restituit, eisque salarium instituit. Et ut sine contradictione obtineret imperium, simulata religione jussit episcopos de vinculis Constantii penitus relaxari. Sed cum fuerit ab initio Christianus, et, ut dicitur, monachus, factus imperator, ad idola rursus reversus, factus est Christianorum proditor et persecutor. Qui Galilaeos, id est Christianos (sic enim prius nominabantur) poetarum et philosophorum prohibuit legere disciplinas, dicens: Nostris telis vulneramur, quia Christiani nostris scriptis armati contra nos bella suscipiunt. Qui dum in odium Christi Judaeis templum Hierosolymitanum reparandi licentiam tribuisset, eis repurgationem facientibus terra de valle crescebat, eisque reparantibus subito fit terrae motus, saxa discutiuntur, et igneo globo ab interiori templo egresso aedificatores prosternuntur incendio. Sed ne crederetur hoc casu factum, in vestibus cunctorum crucis apparuit signum. Qui quoque signum de publicis imaginibus jussit auferri; et Jovis et Martis, et similium formas imprimi. Ut ubicunque ritus paganorum et sacrificia devotius servarentur, praecepit ut sacerdotes paganismi ritus imitarentur Christianorum, et sanctimoniam sacerdotum. Denique Julianus de Parthis victor remeans, in Persas profectus, conto ilia perfossus interiit, et a paganis inter divos relatus est. Utrum vero ab homine, vel ab angelo sit occisus penitus ignoratur; cujus mortem praesens spiritu, sed absens corpore quidam religiosus agnovit. Post dictum Julianum successit Jovianus imperator.
 
 
-[0470B] {#pl.213.0470b}
+[470B] {#pl.213.470b}
 His temporibus, Liberii papae et Juliani fuit Hilarion monachus: et multi martyres pro Christo passi sunt, ut Gordianus et Epimachus; Romae Joannes, et Paulus, et Donatus. Theodulus in Phrygia, qui dum cremaretur, ait ad carnificem: Altera latera igni suppone; ne dum comburere coeperis, semicrustas invenias. Basilius presbyter vitam martyrio finivit. Ossa beati Joannis Baptistae combusta, et in pulverem dispersa. Athanasius, Eusebius Vercellensis, Osius Cordubensis concilium Alexandriae celebrant, ubi Patrem, Filium, et Spiritum sanctum Trinitatem nominaverunt, et his nominibus substantia et subsistentia utendi licentiam tribuerunt contra eos, qui dicebant non esse utendum, quia substantia diffinitur, Deus vero diffiniri non potest, et Evagrius ait: Quod ineffabile est, ratione taciturnitatis adoretur. Nota quod praedicti papae Liberii, et Constantii filii quondam Constantini tempore fuit Maximianus Treverorum episcopus, qui Athanasium cum honore suscepit; sed postmodum Athanasius Alexandriam ad litteras Constantii reversus est. Eusebius quoque Vercellensis episcopus martyr et episcopus natione Sardus, et Dionysius Mediolanensis episcopus, et Romanus presbyter nomine Pancratius, damnantur exsilio, qui contradicebant Ario. Serapion multa conscripsit. Joannes cognomento Sappes Persarum episcopus, et Eusebius presbyter Romanus confessor et martyr, Martinus presbyter, et Archelaus diaconus claruerunt, cujus corpus Cremonam episcopus Lando portavit. Hilarius vero Pictaviensis multa de Christiana religione composuit, qui fuit lucifer Romanorum, lucerna Ecclesiarum, lapis pretiosus, qui ad quaecunque sermone pulchro ascendit, aureoque ore locutus est. Sed synodus apud Seleuciam, Ariminium et Mediolanum celebratur, in quibus damnatur fides nostra, quia omnes toto orbe polluebantur Ecclesiae Ariana impietate. Sed quidam Audeus, a quo Audiani, qui et Antropophormitae dicti fuerunt, Deum conformem humanae imagini dogmatizabant, quia dixit: Faciamus hominem ad imaginem, et similitudinem nostram (Gen. I) . Macedonius etiam auctor erroris, Spiritum sanctum creaturam esse docebat, unde ejus discipuli Macedoniani, vel Pneumatici, vel Semiariani, quia ex parte consentiebant eis, dicebantur. Photinus praeterea negabat, Christum ante saecula natum. Acacius fuit novi erroris inventor, seu verius imitator. Aetius vero pro suis categoriis et syllogisticis praelectionibus ab Ecclesia pellitur. Apostoli namque nos fidem, non dialecticam docueruut. Cujus discipuli non dicebantur Aetiani; sed vocati sunt Eunomiani ab Eunomio discipulo ejus. Eudoxius etiam Patrem dixit Asebis, et Filium Eusebis, quae vocabula cum active et passive ponantur, ab Ecclesia cum auctore sunt repudiata. Asebis enim non colens vel non cultus; Eusebis, bene colens, vel bene cultus interpretantur. His temporibus, Sapor rex Persarum in Christianos saeviens Antiochiam venit. Sed orationibus Jacobi episcopi praevalere non potuit, cujus precibus ciniphes et culices exercitum confuderunt, ejus animalia violantes et fugere compellentes. Macarius discipulus Antonii eremiticam vitam duxit. Plures autem fuerunt Macarii sanctimonia commendandi. Donatus magister Hieronymi grammaticam docuit. Victorinus rhetor statuam in foro promeruit. Reliquiae Timothei discipuli Apostoli Constantinopoli inveniuntur. Ossa beati Andreae apostoli et Lucae evangelistae, qui obierat in Bethania, a Constantinopolitanis miro favore de Achaia translata suscipiuntur.
 
 ### De Joviano imperatore.
 
 
-[0471B] {#pl.213.0471b}
+[471B] {#pl.213.471b}
 De Joviano imperatore.
 
 
-[0471C] {#pl.213.0471c}
+[471C] {#pl.213.471c}
 Anno Domini 367, Jovianus regnavit apud Romanos mens. VIII. Hic cum ab exercitu fuit electus, ait, se Christianum non posse praeesse paganis. Cui exercitus: Et nos per Julianum Christi nomen abjecimus: Christiani tecum esse volumus; quibus auditis imperii sceptra suscepit. Qui cum Sapore rege Persarum rerum necessitate compulsus pacem fecit, sed ignobilem; quia Nisibin, et magnam partem Mesopotamiae sub certis finibus ei tradidit; quod ab urbe condita nunquam accidit, ut licet legiones Romanae sub jugo immitterentur, sicut accidit in Numidia, et Numantia, et Hispania: nihil tamen finium tradiderunt. Demum repente mortuus est, et inter deos relatus est. Cujus tempore synodus Antiochiae celebratur, qua Macedonius damnatus est. Et quidem res ecclesiastica sub eo disposita bene fuisset, nisi mors talem principem hominibus abstulisset. Eodem tempore praedicti Joviani fuit beatus Geminianus episcopus Mutinensis; et eodem tempore fuit Liberius papa, et beatus Severus archiepiscopus Ravennae, qui electus fuit per columbam Spiritus sancti.
 
 ### De imperatoribus Valentiniano, et Valente.
 
 
-[0471D] {#pl.213.0471d}
+[471D] {#pl.213.471d}
 De imperatoribus Valentiniano, et Valente.
 Anno Domini 368, Valentinianus et Valens frater ejus regnavit apud Romanos ann. XIV et mens. V. Pater horum fuit quidam Gratianus, genere Pannonicus, officio funarius, cui venalitium funem portanti filio Valentiniano quinque milites nequierunt extorquere; quo merito allectus est ad militiam et inde ad praefecturam millenariam. Cum sub Juliano militaret, et Christianam fidem gereret, jussus ab imperatore, aut idolis immolare, aut a militia discedat, discessit. Sed mortuis Juliano et Joviano, qui in Christo millenarium perdiderat tribunitium, in locum persecutionis accepit imperium. Qui fratrem Valentem in regni consortium assumit, sed et filium germanum de uxore Severa genitum, necdum puberem fecit augustum. Valentinianus Saxones oppressit, et Burgundionum plus quam octoginta millia, qui non multo post tempore Christiani effecti sunt. Demum cum bellum contra Sarmatas pararet, apud Burguionem apoplexia mortuus est. Anno secundo Valentiniani Damasus, et paulo post Ursinus diaconus Romae fuerunt episcopi, sed praevaluit Damasus. Valens imperator fautor Arianonorum ecclesiam quamdam a Catholicis abstulit, et Arianis dedit. Ad quem accedens Basilius ait: Imperator, scriptum est: « Honor regis judicium diligit (Psal. XCV) , » et iterum: « Judicium regis justitia. » Et cur cor tuum imperavit, ut Catholici de ecclesia ejicerentur, et Arianis daretur? Cui imperator: Iterum ad contumelias reverteris, o Basili. Non decet te. Et ille: Decet me pro justitia etiam mori. Tunc Demosthenes praefectus epularum imperatoris, fautor Arianorum, et loquens pro eis, fecit barbarismum; cui ait Basilius: Tuum est de pulmentariis regis cogitare, non dogmata divina decoquere. Qui mox confusus tacuit. Dixit imperator Basilio: Vade, et judica inter eos, sed non secundum immoderatum amorem populi. Abiens ergo dixit coram Catholicis et Arianis, ut fores ecclesiae clauderentur, et utriusque partis sigillo munirentur; et ad quorum orationes aperirentur, sua esset. Quod cum omnibus placuisset, orantibus Arianis tribus diebus et noctibus, et venientibus ad fores ecclesiae, non sunt apertae. Tunc Basilius, processione ordinata, venit ad ecclesiam, et facta oratione, levi ictu de baculo pastorali fores tetigit, dicens: Tollite portas, principes, vestras, et elevamini portae aeternales, et introibit rex gloriae (Psal. XXIII) . Et continuo sunt apertae. Et intrantes, Deo gratias reddiderunt, et reddita est ecclesia Catholicis. Fecit autem imperator promitti multa Basilio, si sibi consentiret. Pueris, ille respondit, ista conveniunt, nam qui divinis saginantur eloquiis, corrumpere de divinis dogmatibus, nec unam syllabam patiuntur. Tunc imperator indignatus dum de ejus exsilio sententiam vellet scribere, primus, secundus, tertius calamus fractus est, unde indignatus chartam fregit. Tum temporis Romae sedebat Felix papa. Post eum successit Liberius secundo.
 
 ### De Gratiano imperatore.
 
 
-[0472D] {#pl.213.0472d}
+[472D] {#pl.213.472d}
 De Gratiano imperatore.
 Anno Domini 382, Gratianus post mortem Valentis regnavit apud Romanos ann. VI. Hic fuit litteris mediocriter instructus, parcus libidinis, cibi et somni, imperii sui; qui templa Domino dedicavit; qui ut Orthodoxos pastores exsulantes ad ovilia redirent, procuravit. Hic Valentinianum fratrem parvulum socium assumpsit imperii, quem pater de Justina genuerat. Nam Severam uxorem legitimam matrem Gratiani repudians, pulchritudine captus cujusdam Justinae virginis, Valentinianus eam duxit uxorem, de qua genuit Valentinianum: genuit, et Justam, et Gallam. Gratianus praeterea Theodosium filium Theodosii in consortem assumpsit imperii, sibique tenens Hispaniam, Theodosio regnum tradidit Orientis. Vidit in somnis, quod Meletius Antiochensis episcopus se chlamidem vestiret episcopalem, corona caput ornaret. Veniens Constantinopolim, praecipiensque, ut congregarentur episcopi, Meletium ex praecedenti visione cognovit. Gratianus cum videret sibi hostes in Galliis imminere, fretus Christi patrocinio, impari numero se in hostem dedit, quos incredibili felicitate confecit. Sed quidam Maximus in Britannia imperator efficitur, contra quem, cum ad Gallias venisset, Gratianus accessit; sed fugiens, Lugduni captus, et occisus est. Maximus ultra procedens Valentinianum Augustum de Italia expulit, et Victorem filium suum regni consortem effecit. Valentinianus igitur in Orientem ad Theodosium fugit. Interim Theodosius omnem suam fiduciam ad opem Christi conferens, Alanos, Hunnos, Gothos incunctanter aggressus vicit, et cum Athalarico rege Gothorum foedus iniit. Athalaricus ergo Constantinopolim veniens, et videns magnalia imperatoris et urbis, ait: Imperator, es Deus terrenus. Cumque apud Constantinopolim naturae concesserit, Theodosius condignae tradidit sepulturae. Unde Gothi benignitatem Theodosii considerantes, se Romano dederunt imperio. Parthi quoque, caeteraeque barbarae nationes, prius Romanis inimicae, ultro legatos ad Theodosium miserunt, et cum eo foedus inierunt. His temporibus, Damasus papa, et post Damasum Syricius papa.
 
 ### De Theodosio et Valentiniano.
 
 
-[0473C] {#pl.213.0473c}
+[473C] {#pl.213.473c}
 De Theodosio et Valentiniano.
 Anno Domini 388, Theodosius et Valentinianus regnaverunt apud Romanos ann. VII, et postea solus ann. III. Theodosius ergo cum Thracias liberasset ab hoste, Arcadium filium suum, quem fecit Augustum, Constantinopoli derelinquens, contra Maximum se armavit, eumque major fide, sed longe minor bellico apparatu, apud Aquileiam cepit et occidit. Filium quoque Victorem interfecit. Theodosius Romam veniens, Valentinianum restituit, et Constantinopolim remeavit. Valentinianus itaque restitutus Italiae potitur imperio. Sed cum in Galliam transisset, dolo Arbogastis comitis, et Eugenii Grammatici eloquentissimi, apud Viennam strangulatus est. Arbogastes igitur Eugenium elegit imperatorem nomine, ipse actu imperator. Theodosius hoc audiens, fultus prophetia cujusdam Joannis monachi, imo auxilio Dei, Arbogasti et Eugenio qui, cum Mediolanum exirent, dixerunt, quod si victores redirent, in Ecclesia stabularent, et clericos sub armis ponerent, bellum intulit. Sed a suis quasi destitutus, signo crucis et oratione obtinuit. Ventus enim flavit ex parte Theodosii, qui spicula hostium repellebat, et sua fixius infigebat. Captus est igitur Eugenius, et occisus. Arbogastes se ipsum occidit, unde. O nimium dilecte Dei! tibi militat aether; Et conjurati veniunt ad classica venti. Cum itaque Theodosius in pace regeret solus, templa gentilium omnino destruxit, leges instituit, lascivias in commessationibus prohibuit, consobrinarum nuptias interdixit. Hujus quanta fuerit apud Dominum et homines devotio, praesenti patet exemplo. Nam, cum apud Mediolanum ecclesiam vellet intrare, prohibitus est ab Ambrosio, nisi publice poeniteret, quia multa millia hominum Thessalonicae fecit occidi. Qui prohibitionem humiliter pertulit, satisfactionem non erubuit. Rursus cum inter cancellos post oblationem moram faceret, ait Ambrosius: Egredere, quia purpura imperatores efficit, non sacerdotes. Imperator patiens obedivit. Hujus uxor fuit Placidia, quae curam habebat pauperum, visitans xenodochia, ollas eorum propriis manibus tergens, jus degustans et offerens, et similia faciens, quae mos est famulis operari; quae marito dicebat: Cogita quid fuisti et quid sis, et Creatori non eris ingratus. Quae precibus obtinuit, ne imperator cum Eunomio sermonem haberet; timebat enim, ne calliditate ipsius in ejus errorem incurreret. De hac genuit Theodosius Arcadium et Honorium. Qua defuncta, Gallam filiam Valentiniani senioris et Justinae duxit uxorem, de qua genuit Placidiam, cui postea matris nomen accessit. Mortuus est Theodosius apud Mediolanum, cujus corpus Constantinopolim translatum est. Utramque rempublicam filiis Arcadio et Honorio quietam reliquit. Regnavit autem Theodosius partim cum Valentiniano, partim solus cum filiis ann. XVII.
 
 ### De Arcadio et Honorio.
 
 
-[0474C] {#pl.213.0474c}
+[474C] {#pl.213.474c}
 De Arcadio et Honorio.
 Anno Domini 398, Arcadius cum jam cum patre regnasset ann. XII, post mortem patris regnavit cum fratre Honorio ann. XIII. Arcadius in Oriente, Honorius in Occidente. Interea Gildo comes Africae Africam usurpavit, cujus frater Maselzer perfidiam perhorrescens in Italiam venit. Gildo filios duos occidit. Maselzer sciens per Theodosium, quantum valeat oratio pro fide Christi, dies aliquot cum sanctis in jejuniis continuavit. Vidit itaque noctu beatum Ambrosium, paulo ante defunctum, sibi victoriam et modum, diem et locum indicantem. Pergens ergo cum quinque millibus, octoginta millia hostium sine bello in deditionem accepit. Gildo in Africam rediens strangulatus interiit. Maselzer superbia tumens ecclesiam Dei temerare ausus est; nam quosdam inde extraxit, de quo sacrilegio punitus est. Radagaysus rex Gothorum cum ducentis millibus Gothis repentino Italiam inundavit impetu. Invadit illico Romam. Clamatur a cunctis, se haec ideo perpeti, quod neglexerint sacra deorum. Blasphematur Christus. Sed non sinit Deus suam potentiam minorem infidelium virtute videri. Capitur Radagaysus, et tanta Gothorum multitudo in monte Faesulano, quod singuli singulis aureis venderentur. Arcadius autem cum a Roma rediret, Theodosium filium relinquens Constantinopoli, moritur. Cujus temporibus Anastasius papa; post Anastasium Innocentius papa. Anastasius Acacium haereticum voluit occulte revocare, et percussus ab angelo interiit.
 
 ### De Honorio cum Theodosio filio fratris sui Arcadii.
 
 
-[0475A] {#pl.213.0475a}
+[475A] {#pl.213.475a}
 De Honorio cum Theodosio filio fratris sui Arcadii.
 Anno Domini 410, Honorius cum Theodosio filio fratris sui Arcadii regnavit apud Romanos ann. XV. Honorius circa initia imperii sui Romanis bellum gladiatorum interdixit. Contra quem Gothi armantur, et Alarico duce anno ab urbe condita 1164, Romam invadunt; ex parte incendunt, et a sexto die quo ingressi fuerant, depraedata urbe fuerunt egressi. Ecce igitur altera Babylon. Sicut enim Babylon post 1164 annos a sui conditione vastata est a Medis, et ab Arbace rege ipsorum, sic post totidem annos a sui conditione, Roma vastatur a Gothis et ab Alarico rege ipsorum: praecepto prius dato, ut quantum possent, a sanguine temperarent, et si quis in sacra loca, praesertim sanctorum Petri et Pauli basilicas, intraret, securus maneret. Tunc Alarico defuncto, Athaulphum regem constituentes Gothi Romam redeunt, ut si quid residui fuerat, more locustarum erodant, auferentes inde Placidiam, quam sibi Athaulphus duxit uxorem. Interea Stilico, qui fuerat tutor Honorii, ut filium substitueret imperio, Suevos, Alanos, Wandalos, Burgundiones ad arma commovit. Quo cognito, pater et filius occiduntur. Constantinus etiam tyrranus in Britannia imperator electus, misit in Hispaniam filium Constantem nomine. Contra quem Honorius Constantium comitem strenuum et bellicosum misit ad Gallias, qui Constantinum apud Arelatem occidit. Filius etiam Constans apud Viennam peremptus est. Athaulphus praeterea Gothorum imperator effectus a Constantio capitur. Hos et multos alios tyrannos Honorius industria Constantii superavit. Itaque Walia rex Gothorum effectus Placidiam honeste servatam fratri restituit, et pacem cum eo fecit; quam Honorius Constantio dedit uxorem, de qua genuit Valentinianum. Praeterea illum in consortem suscepit imperii. Sed evolutis sex mensibus mortuus est. Post haec Honorius exercitum in Britanniam misit, ad defendendum eam a Scotis et Pictis. Similiter et in Hispanias ad defendendum eas a Wandalis et Alanis. Placidia vero vidua a fratre Honorio repulsa, ivit in Orientem cum filiis Honorio et Valentiniano, quae a Theodosio Arcadii filio honeste recepta est. Honorius autem cum regnasset cum patre annis duobus, et cum fratre annis XIII et cum nepote XV pacatam relinquens urbem, apud Romam moritur, et juxta martyrium Petri apostoli sepelitur, cui soboles nulla remansit. Licet enim duas Stiliconis filias, unam post alteram, habuisset, Dei tamen judicio virgines decesserunt. Quo mortuo, quidam Joannes invasit imperium fultus auxilio Casticii magistri militiae et Aetii. Cujus tempore sedit Romae Zosimus; post eum successit Bonifacius papa. Post Bonifacium Coelestinus papa.
 
 ### De Theodosio II imperatore.
 
 
-[0476A] {#pl.213.0476a}
+[476A] {#pl.213.476a}
 De Theodosio II imperatore.
 Anno Domini 426, Theodosius apud Romanos regnavit anno XXV. Hic usque adeo fuit sapiens, quod inter confabulantes experimentum omnium videretur habere causarum; usque adeo patiens et clemens, ut nullum se laedentium morti subjiceret, dicens: Utinam ad vitam possem mortuos revocare! Quarta et sexta feria Christianitatis studio jejunabat. Sacris litteris eruditus philosophiam operibus exercebat. Regalia ejus sicut monasterium erant; iram, tristitiam et libidinem sicut inimicos superabat. Cujus uxor Eudoxia Christianissima plurimum litterata. Theodosius itaque Valentinianum filium amitae suae, scilicet Augustae Placidiae, caesarem facit, et cum militibus et matre mittit eum contra Joannem ad recipiendum imperium. Venientes igitur mira felicitate Joannem opprimunt et regnum victores accipiunt. Et quia Ravennates Joanni faverant, eos depopulati sunt. Quibus, sicut mare Rubrum patuit Moysi, sic terra paludosa et invia, adibilis et pervia facta est. Castinum exsilio damnaverunt, Aetio venia data, quia ejus studio Hunni ad propria remearunt. Ad haec Valentinianus de caesare fit augustus. Post haec Bonifacius intra Africam rebellis efficitur, qui ad auxilium suum Wandalos et Alanos intromisit, Africam, rapinis et ferro, flammaque vastantes. Sed, pace facta, venit Bonifacius ad Italiam, ubi morbo exstinctus est. In pace illa data est Wandalis in Africa portio ad inhabitandum; ubi Gensericus rex eorum, volens Catholicam fidem Ariana impietate subvertere, quosdam episcopos de civitatibus suis ejecit, suaeque haeresi constituit; nolentes diversis suppliciis afflictos occidit. Postea dolo pacis Carthaginem cepit, et loca divini cultus in habitacula privata convertit. Est autem Carthago a Wandalis capta anno Domini 585, postquam coepit Romanae ditioni parere. Item Gensericus Siciliam graviter affligit. Theodosius imperator contra Wandalos exercitum cum magna classe direxit; sed magis fuere Siciliae oneri, quam praesidio. Genserico Carthaginem reverso, Hunnis Illyricum et Thracias devastantibus, exercitus Theodosii ad defensionem Orientalium revertitur provinciarum. Postmodum inter Valentinianum et Gensericum pax firmata est, et Africa inter eos certis spatiis divisa est. Interim Aetius Patritius effectus est. Gundicarium Burgundionum regem bello contrivit. Interim Gothi quoque Narbonenses infestant; contra quos, Hunnis auxiliantibus, bellum geritur, cum quibus etiam pax facta est humilius quam ante praelium poposcissent. Wandalis et Gothis ita furentibus, Theodosius ad Valentinianum Constantinopolim vadit, et filiam ejus nomine Eudoxiam in uxorem accepit. Rursus Britannia incursionibus Scotorum et Pictorum premitur. Piratae partem insulae invaserunt, quibus Angli societatem promittunt; sed ex adjutoribus impugnatores fiunt. Piratae quoque Siciliam vastaverunt. Demum Theodosius Constantinopoli moritur, et sepelitur; qui dicitur habuisse cursorem nomine Palladium, qui terminos Romani pertransibat imperii; unde quidam ait de ipso: Iste vir, cum sit lata Romana respublica, eam parvulam sua velocitate demonstrat. Eodem tempore Romae sedit supradictus Coelestinus, et post eum Sixtus papa, et post eum successit Leo papa.
 
 ### De Martiano imperatore.
 
 
-[0477A] {#pl.213.0477a}
+[477A] {#pl.213.477a}
 De Martiano imperatore.
 Anno Domini 452, Martianus regnavit apud Romanos ann. VII. Valentiniano adhuc in Occidente regnante. Fuit autem Martianus vir gravissimus, non solum reipublicae, sed et Ecclesiae necessarius: contra quem, et Valentinianum, gravissimum oritur bellum. Nam Attila rex Hunnorum, qui Blenda fratrem suum regni consortem occiderat, Thracias et Macedoniam, Pannonias, et Daciam, Turcos, et Rugos, et caeteras nationes, Aquilonis in finibus commanentes, cum suis regulis sibi parere coegit. Ad demoliendum etiam Occidentale imperium aspiravit. Igitur non minori fultus sagacitate, quam armorum fortitudine, amicitiam petebat Gothorum contra Romanos, et Romanorum contra Gothos, ut si hos divideret, utrosque facilius subjugaret. Cujus astutias Actius praevidens, cum Theoderico rege Gothorum foedera fecit. Occurrit igitur Aetius Attilae, fueruntque Aetio in auxilio Gundicarius rex Burgundionum, et Theodoricus rex Gothorum, Franci, Saxones, et Alani, et alii multi. Convenere ex utraque parte in campos Catalaunicos: congrediuntur, et 280 millia hominum occiduntur. Ibi rex Gothorum occubuit. Utrique parti fuit lacrymabilis pugna. Neuter cessit exercitus, sed tamen Attila superatur. Torismundus Theodorici filius de paterno funere dolens, statuit Attilam obsidione coarctare usque ad internecionem. Sed Aetius timens, si Attila occideretur, ne Romani a Gothis opprimerentur, suasit Torismundo redire domum, ut susciperet regnum. Quo reverso, Attila reintegratis viribus, et majori collecto exercitu, Italiam furibundus per Pannonias introivit, Aquileiam aggressus, quam obsedit triennio. Demum cum ciconiae uno impetu ex urbe volarent, et pullos rostris forinsecus exportarent, hoc augurio fultus Attila urbem expugnavit et cepit.
 
 ### De Leone imperatore.
 
 
-[0477D] {#pl.213.0477d}
+[477D] {#pl.213.477d}
 De Leone imperatore.
 Anno Domini 459, Leo Major regnavit apud Constantinopolim ann. XV, apud Romam vero quidam Avitus imperator efficitur. Quo defuncto, Majorianus apud Ravennam invadit imperium: quo juxta Tarraconam occiso, quidam Severus apud Ravennam eligitur. Cujus tempore Sogor rex Alanorum in Italiam venit, sed a Ricimere praeside Liguriae superatus, et juxta Pergamum occisus est. Severo successit Anthemius; cujus temporibus Gensericus rediens in Italiam, navali certamine superatus est. Servandus praefectus Galliarum, et Romanus Patricius aspirantes ad imperium, capti sunt. Ricimer, qui Mediolani morabatur, insidias paravit Anthemio; et licet sanctitate pollens Epiphanius episcopus Ticinensis pacem composuisset, Ricimer tamen foedus violans, urbem invadit. Roma dividitur: pars illum, pars sequitur istum. Bilimer rector Galliarum veniens in auxilium Anthemii, a Ricimere superatur et occiditur. At post mensem tertium languoribus cruciatus interiit. Quidam quoque Olybrius regiam dignitatem adeptus est septem menses, et occubuit.
 
 ### De Zenone imperatore.
 
 
-[0478A] {#pl.213.0478a}
+[478A] {#pl.213.478a}
 De Zenone imperatore.
 Anno Domini 464, Zeno apud Constantinopolim regnavit ann. XVIII. Mater autem pueri Leonis, timens impetum Zenonis, puerum occulte clericum fecit, qui in clericatu permansit usque ad tempora Justiniani. Zenone puerum exigente, mater alium similem obtulit. Apud Romam quidam Augustulus in Italiam veniens, fugato nepote Patritio, qui regnum invaserat, imperium invasit et obtinuit. Mox Odoacer cum multitudine Herulorum et Thuringorum ab extremis Pannoniae finibus in Italiam venire contendit, qui transiens per rura Noricorum, audita fama Severini servi Dei, ad eum petiturus benedictionem accessit. Cui benedictione data Severinus ait: Vade nunc ad Italiam Odoacer, vilissimis pellibus indutus, multis cito plura largiturus. Ingresso Italiam patritius Orestes occurrit, sed intra Ticinum recepit se. Odoacer vero civitatem fortiter expugnatam ingreditur, gladius saevit, omnia ignis assumpsit, Orestes capitur, et apud Placentiam detruncatur. Ad haec Odoacer multas civitates solo aequavit; totam Italiam subjecit; regiam dignitatem arripuit; adimpleta est Severini prophetia. Augustulus videns universam Italiam subdi viribus Odoacris, cum rempublicam vix undecim mensibus tenuisset, imperialem deposuit majestatem: et ita venerabile Romanorum imperium, et Augustalis illa sublimitas, quae ab Augusto, scilicet Octaviano, incepit apud Romam, cum hoc Augustulo periit. Anno ab Incarnatione Domini 475 Odoacer Romam ingressus per XIV annos quiete possedit regnum Italiae. Sed post Theodoricus filius Theodemir regis, rex et ipse Ostrogothorum, qui gratiam Zenonis imperatoris habebat in tantum, quod eum consularibus apud Constantinopolim fascibus sublimasset, eique statuam aeream equestrem ante palatium erexisset, conquerentibus Ostrogothis, quod imperialia sibi stipendia non sufficerent, ad imperatorem accedens suorumque penuriam exponens, Italiam sibi petiit. Annuit imperator, et Italiam ei concessit, populumque Romanum commendavit. Proficiscens, primo Gepidorum regem, et regem Bulgarorum prostravit. Demum juxta Sontium flumen Aquileiae castrametatus est; ubi Odoacer sibi occurrens fugatus est. Exinde cum Theodoricus Veronam accederet, Veronae Odoacer occurrit, cujus exercitus in fugam conversus ex magna parte in Athesi mergitur. Theodericus Veronam invadit. Odoacer Romam rediit, sed obseratis portis exclusus, Ravennam reversus est, cujus munitionum obstacula fecit. Theodoricus vero pertransiens Mediolanum accessit, ubi multitudo militum ad eum pervenit. Sed Odoacris exercitus crevit, ideoque Theodoricus se apud Ticinum munivit. Interim Gundubaldus rex Burgundionum Liguriam ingressus multa diripuit, et captivos abduxit. Theodoricus Ravennam accessit, et pene per triennium obsedit. Tandem Odoacrem in fide susceptum occidit. Post beatissimum Epiphanium ad Gundubaldum pro redimendis captivis nuntium misit, cui, exceptis illis, pro quibus pretium dedit, sex millia captivorum concessa sunt. Igitur Theodoricus Romam profectus, a Romanis magno gaudio suscipitur, quibus singulis annis ad subsidium concessit centum viginti millia tritici modiorum. Et sic tertio anno sui ingressus in Italiam, totius Italiae adeptus est ditionem; nisi quod Gothis Ticinum ingressis, mox Rugi civitatem invadunt, et per biennium depopulantur. Theodoricus iste, licet illitteratus, fuit tamen sapientissimus, qui dicebat, quod Qui habet aurum, et daemonem, celare non potest. Hic cuidam sponsae metu sponsi filium proprium deneganti ait: Non habebis virum, nisi hunc, quem tu negas filium: quo audito, statim confessa est suum esse filium. Et ecce alius Salomon. Hic Veronae, Ravennae, Ticini palatia fecit, cujus tempore felicitas maxima fuit, pax et abundantia magna. Hic ut sui regni vires stabiliret, Chlodovici regis Francorum filiam accepit uxorem. Sorores suas et neptes tradidit, unam regi Wandalorum, aliam regi Thuringorum, aliam regi Wisigothorum, alios aliis, ita ut gens non praetermitteretur, quae Theodorico vel pactionis foedere, vel affinitate non fuerit sociata. Dum haec apud Italiam aguntur, apud Britanniam Saxones et Britones hinc inde confligunt; et nunc hi, nunc illi palmam habuerunt. Sed tandem Saxones potiores totum per longum insula potiuntur. Apud Africam Hunnericus successit Genserico Arianus; CCC et ultra capit episcopos catholicos; multis manus et linguas abscidit, nec tamen catholicae confessionis loquelam eripuit. Ecclesias clausit; sed, Zenone imperatore supplicante, reserantur, et episcopi reconciliantur. Apud Orientem Thracia a Bulgaris devastatur. Constantinopolis incenditur. Cujus temporibus Simplicius papa sedit. Post eum successit Felix papa; et post eum successit Gelasius papa.
 
 ### De Anastasio imperatore.
 
 
-[0479D] {#pl.213.0479d}
+[479D] {#pl.213.479d}
 De Anastasio imperatore.
 Anno Domini 492 Anastasius regnavit apud Constantinopolim an. XXVI qui Eutychianam sapuit haeresim, dicens in Christo duas naturas deitatis et humanitatis. Hujus temporibus sedit Anastasius papa Romae, a cujus communione multi clerici discesserunt, eo quod communicasset Photino, qui communicaverat Acacio. Post quem duo papae fuerunt electi, Symmachus et Laurentius. Unde post multa facta homicidia Symmachus obtinuit et firmavit, in festis cantari Gloria in excelsis Deo, etc., et habitacula pauperibus instituit.
 
@@ -494,24 +493,24 @@ Anno Domini 492 Anastasius regnavit apud Constantinopolim an. XXVI qui Eutychian
 De Justino imperatore seniore.
 
 
-[0480A] {#pl.213.0480a}
+[480A] {#pl.213.480a}
 Anno Domini 519 Justinus senior regnavit apud Constantinopolim annos IX. Ad hunc quoque misit Hormisda papa virum sanctitate praecipuum Germanum Capuanum episcopum pro fidei reintegratione, qui digne susceptus est, et fidem consolidavit. Hoc tempore apud Africam catholica reformatur Ecclesia. Nam, defuncto Thrasimundo Ariano, successit Hildericus filius ejus ex captiva filia Valentiniani principis ortus, quem pater moriens voluit astringere, ne catholicae faveret Ecclesiae; at ipse priusquam regni jura susciperet, universos episcopos in exsilium missos restituit, et catholicam Ecclesiam in Africa reformavit, quae LXXIV annis fuerat destituta. Justinus similiter apud Orientem coepit saevire, ut haereticorum nomen exstingueretur. Quod cum Theodoricus rex adhuc in Italia vivus, Ariana labe pollutus, audivit, Joannem papam, qui Hormisdae successerat, ad Justinum dirigit, intimans, quod nisi haereticis suas redderet Ecclesias, universos Italiae populos occideret. Joannes Constantinopolim ingrediens, turbis occurrentibus ei, in conspectu populi caeco lumen reddit supplicanti. Hic itaque de sua suorumque salute sollicitus, magnis fletibus Justino supplicat, ut suae legationis seriem, licet injustae, accipiat, ut Italiae periturae consulat. Annuit imperator.
 
 ### De Justiniano imperatore.
 
 
-[0480B] {#pl.213.0480b}
+[480B] {#pl.213.480b}
 De Justiniano imperatore.
 Anno Domini 527 Justinianus apud Constantinopolim regnavit an. XXXVIII. Justinianus ab Augusto quinquagesimus primus sumpsit imperium, regnantibus in Francia adhuc filiis Clodoici. Iste Christianissimus imperium quasi jam mortuum prudentissime suscitavit; rempublicam reparavit. De Persis per Belisarium patricium magnifice triumphavit. Leges ante editas nimietate diffusas in compendium conformavit, atque correxit; nam omnes Constitutiones principum, quae utique in multis voluminibus habebantur, intra duodecim libros coarctavit, idemque volumen Codicem Justiniani appellari praecepit; cursumque singulorum magistratuum, sive judicium leges, quae usque ad duo millia pene libros erant extensae, intra quinquaginta librorum numerum redegit, eumque codicem Digestum, sive Pandectarum vocabulo nuncupavit. Quatuor etiam Institutionum libros, in quibus breviter universarum legum textus comprehenditur, noviter exposuit. Novas quoque leges, quas ipse statuerat, in unum volumen redactas eumdem codicem Novella nuncupari sancivit. Nam per Belisarium Wandalorum gentem, capto eorum rege Gelismero, usque ad internecionem delevit, Africamque totam post annos nonaginta et sex Romano imperio restituit. Rursumque Belisarii viribus Gothorum in Italia gentem, capto Witige eorum rege, superavit. Mauros quoque post haec Africam infestantes, eorumque regem Antalam per Joannem exconsulem mirabili virtute protrivit. Pari etiam modo et alias gentes belli jure compressit. Quam ob causam propter horum omnium victorias ut Alamannicus, Gothicus, Francicus, Germanicus, Alanicus, Wandalicus, Africanusque diceretur, habere agnomina meruit. Exstruxit quoque idem princeps intra urbem Constantinopolim ecclesiam Sanctae Sophiae, id est Sapientiae divinae, quae est Christus Filius Dei; insuper alia infinita ecclesiarum beneficia miro opere et ornamento construxit. Regem Herulorum nomine Craten convertit, et baptizavit. Tunc etiam rex Hunnorum nomine Garda, et cum eo quaedam mulier vidua ex principibus Hunnorum, et alii gentis illius, centum millia baptismi gratiam receperunt. Rex itaque Atalaricus cum matre sua Eudoxia in tuitionem Justiniani imperatoris suscipitur. Atalarico post pauca a suis occiso, mater ejus Theodatum in regnum suscipit, qui postea ingratus et perfidus eam in balneo strangulavit. Justinianus, Wandalis ab Africa eliminatis, Africam in Romanam provinciam reformavit. Theodatus traditor et strangulator uxoris, poenas Justiniani metuens, Agapitum papam ad imperatorem pro petenda indulgentia et pace transmittit; qua impetrata, fecit se ab ipso pontifice ad fidem catholicam revocari. Ubi et ipse pontifex diem suum functus, dum per portam regiae urbis feretrum portaretur, caecus quidam tacto feretro fuit illuminatus. Post haec Belisarius patricius Theodatum ob commissum in uxorem scelus occidit, et Witegisium post Theodatum regnum invadentem captum ad imperatorem transmisit; atque totum regnum Gothorum, quod Jordanis auctor eorum per duo millia annorum et amplius stetisse commemorat, tunc finivit, atque per eum sub Justiniano tam Wandalis ab Africa, quam Gothis ab Italia exstirpatis, utrasque provincias in pristinam Romanorum subjectionem reduxit. Hucusque Jordanis episcopus natione Gothus, ut ipse testatur sua Chronica, Gothorum Historias protelavit. Belisarius patricius cum Theodeberto filio Chlodovici fratre Lotharii, qui cum ducentis millibus Italiam invaserat, bellum commisit, et rogantibus Francis pacem concessit. Interea Parthi totam Syriam et urbem Antiochiam invadunt et depopulantur, quibus occurrens Belisarius patricius, Wandalorum et Gothorum triumphator, vicit, et a terminis Romanorum repressit. His diebus Gothi cum rege suo Totila tumultuantes in Italiam deferuntur. Eisdem temporibus gens Langobardorum, quae ab insula Scantia, quam alii vocant Scandinaviam, a qua etiam primi Gothi egressi fuerunt, cum Alboino rege suo in Pannonia habitabant; qui non multo post Italiam occupaverunt. Belisarius patricius in Italia manens, praecepto Theodorae Augustae Silverium papam invitus in exsilium misit. Vigilio quoque successori suo similiter fecit. His quoque temporibus sedit sanctus Agapitus papa; et post eum Silverius papa; et post Silverium Vigilius papa; cui successit Pelagius papa, et post eum Joannes papa.
 
 ### De regibus Longobardorum et gestis eorum, quae fecerunt, et fuerunt suis temporibus.
 
 
-[0481D] {#pl.213.0481d}
+[481D] {#pl.213.481d}
 De regibus Longobardorum et gestis eorum, quae fecerunt, et fuerunt suis temporibus.
 
 
-[0482A] {#pl.213.0482a}
+[482A] {#pl.213.482a}
 Primus rex Longobardorum vocabatur Agelmundus filius Agionis, et regnavit annis XXXIII et gubernavit, et rexit Longobardos per idem tempus, et adoptavit in suum filium, qui postea fuit secundus rex Longobardorum.
 Secundus rex Longobardorum fuit Lamissio post Agelmundum, et regnavit annis XL.
 Tertius rex Gildeoth filius Letech regnavit XXIV annis.
@@ -519,35 +518,35 @@ Quartus rex Gildeothot rex Longobardorum regnavit et rexit XXI annis.
 Quintus rex Gedeus, sub quo in Ruglanda provincia Rugorum temporibus Odoacri, de quo praediximus, habitabant, in quam multis bellis et laboribus venerant fatigati.
 
 
-[0482B] {#pl.213.0482b}
+[482B] {#pl.213.482b}
 Sextus rex Claffo filius Gedeonis regnavit XXVIII annis.
 Septimus rex Walterus regnavit annis VII.
 Octavus rex Vacco dux super aliquantis Longobardicae gentis principatus est, et ex filia filium suscipiens, eum Walterium nominavit.
 Nonus rex Andolin, qui Longobardos in Pannoniam duxit, et fuit pater Alboin. Rodelindam in matrimonium habuit, quae ei Alboin, virum bellis aptum et per omnia strenuum, peperit. Mortuus est itaque Andolin, et regnavit annis XXI. Ac deinde in regnum jam decimus Alboin ad regendam patriam cunctorum votis accessit.
 
 
-[0482C] {#pl.213.0482c}
+[482C] {#pl.213.482c}
 Alboinus decimus rex Longobardorum sedes proprias, hoc est Pannoniam, amicis suis Hunnis contribuit, eo scilicet ordine, ut si quo tempore Longobardis necesse esset reverti, sua rursus arva repeterent. Igitur Longobardi, relicta Pannonia, cum uxoribus et natis, omnique supellectile Italiam properant possessuri. Habitaverunt autem in Pannonia annis XLII de qua egressi mense Aprili per indictionem primam alio die post sanctum Pascha, cujus festivitas eo anno juxta calculi rationem ipsis Kalendis Aprilis fuit, cum jam anni a Domini Incarnatione 568 essent evoluti.
 Clepus undecimus rex, nobilissimus vir, quem Liguriae provinciae regem statuerunt et fecerunt, regnavit duobus annis et mensibus sex. Post mortem ipsius regis sub judicibus fuerunt per decem annos. Postea elegerunt alium regem.
 
 ### De Justino minore imperatore, nepote Justiniani.
 
 
-[0482D] {#pl.213.0482d}
+[482D] {#pl.213.482d}
 De Justino minore imperatore, nepote Justiniani.
 Anno Domini 567 Justinus minor apud Constantinopolim regnavit ann. XII. Hic fuit nepos Justiniani. Vir in omni avaritia deditus, contemptor pauperum, senatorum spoliator; cui tanta fuit cupiditas et rabies, ut arcas juberet ferreas fieri, in quibus ea, quae rapiebat, auri talenta congereret. Quem etiam ferunt in haeresim Pelagianam delapsum. Hic cum a divinis mandatis aurem cordis averteret, justo Dei judicio, amisso rationis intellectu, amens effectus est. Hic Tiberium caesarem ascivit, qui ejus palatium, vel singulas provincias gubernaret.
 
 ### De Tiberio imperatore.
 
 
-[0483A] {#pl.213.0483a}
+[483A] {#pl.213.483a}
 De Tiberio imperatore.
 Anno Domini 578. Tiberius Constantinus regnavit apud Romanos annis VIII. Huic Sophia Augusta paravit insidias, volens Justinianum filium suum sublimare. Sed spe sua cassata est. Hic Persas debellavit et vicit, et magnam praedam cum XX pariter elephantis adduxit. Demum Mauritium virum strenuum una cum filio Sophiae elegit in imperium, filiamque suam sibi tradidit, dicens: Sit tibi imperium cum hac puella concessum; utere eo felix, memor semper, ut aequitate et justitia delecteris. Iste Tiberius fuit homo justus, utilis, et strenuus, eleemosynarius, in judiciis aequus, in victoriis clarus, et quod his omnibus superavit, verissimus Christianus. Eodem tempore fuit Benedictus papa primus, et post eum Pelagius papa secundus.
 
 ### De Mauritio imperatore.
 
 
-[0483B] {#pl.213.0483b}
+[483B] {#pl.213.483b}
 De Mauritio imperatore.
 Anno Domini 585 Mauritius Cappadox primus ex Graecorum genere in imperium confirmatur; regnavit annis XX. Hic quinquaginta millia soldorum misit Oldeberto regi Francorum, ut Lombardos impugnaret, et de Italia exterminaret.
 Autharum filium Delfonis Longobardi elegerunt in regem, et fuit duodecimus rex Longobardorum, qui regnavit annis VII et destruxit civitatem Birsiliae positam super ripam fluminis Padi, et modo dicitur Bersellus.
@@ -556,86 +555,86 @@ Agiluf tertius decimus rex Longobardorum, qui sicut Authari assumpsit regiam dig
 ### De Phoca imperatore.
 
 
-[0483C] {#pl.213.0483c}
+[483C] {#pl.213.483c}
 De Phoca imperatore.
 Anno Domini 606 Phocas regnum invasit apud Constantinopolim, qui regnavit annis VIII. Cujus anno secundo beatus Gregorius cum sedisset annis XIII, et mensibus VI, et diebus X, migravit ad Christum. Eodem tempore Prasini et Veneti per Orientem et Aegyptum bella moverunt. Agiluf pacem cum Phocate composuit annualem. Persae Romanis Hierosolymam et multas provincias abstulerunt, et sancta profanantes, etiam vexillum Dominicae crucis abducunt. Contra Phocatem Heraclianus, qui tunc Africam regebat, bellum movit, eumque regno et vita privavit, tradens regnum Heraclio filio suo. Eodem tempore sedebat Romae beatus Gregorius papa primus, et post eum successit Sabinianus papa primus, et post eum successit Bonifacius papa tertius, cui successit Bonifacius papa quartus, qui impetravit a Phocate imperatore templum, quod Pantheon vocabatur, quod idem imperator eidem Bonifacio dedit et concessit. Et ibi dictus papa fecit Ecclesiam in honorem Beatae Mariae et Omnium Sanctorum in Kalendis Novembris. Et tempore praedicti Bonifacii papae fuit Mahometh.
 
 ### De Heraclio Heractiani filio.
 
 
-[0483D] {#pl.213.0483d}
+[483D] {#pl.213.483d}
 De Heraclio Heractiani filio.
 
 
-[0484A] {#pl.213.0484a}
+[484A] {#pl.213.484a}
 Anno Domini 614, Heraclius Heracliani filius apud Constantinopolim regnavit annis XXXII, alii dicunt annis XLVIII. Hic fuit Christianissimus qui, crucem Domini Hierosolymas reportavit. Hic duos filios habuit, Heracleonem et Constantinum. Agiluf cum Heraclio, et cum Francis pacem composuit. Sed Avares Forum-Julii capiunt ad proditionem Romildae uxoris Gisulfi ducis Fori-Juliani, quam rex Avarum promisit accipere in matrimonium. Sed Longobardis peremptis et captis, rex una nocte habuit eam in matrimonio; alia nocte tradidit duodecim Avaribus, qui sibi succedentes eam libidine satiarent. Novissime jussit eam ligari ad palum, inquiens: Talem te dignum est habere virum in maritum, quae potius libidini, quam civium et consanguineorum saluti prospicere voluisti. Hujus ducissae duae filiae, ne Avaribus contaminarentur, carnes pullorum crudorum mamillis fasciis alligaverunt, ut putrefactae feterent. Cum igitur Avares eas contingerent, putantes eas naturaliter fetere, dicebant omnes Lombardas fetidas. Quarum postea nupsit una regi Alamannorum, alia principi Bajoariorum. Ad haec cum regnasset Agiluf XXV annis, diem clausit extremum, cujus filius fuit Adaloald rex.
 
 
-[0484B] {#pl.213.0484b}
+[484B] {#pl.213.484b}
 Adaloald filius Agiluf quartus decimus rex Longobardorum cum Theodelinda matre sua successit, et tunc fuerunt Ecclesiae restitutae. Cumque regnasset Adaloald annis X et mente insaniret, a Longobardis ejectus est.
 
 
-[0484C] {#pl.213.0484c}
+[484C] {#pl.213.484c}
 Arioald substitus est rex quintusdecimus Longobardorum, et regnavit annis XII.
 Rotharus sextusdecimus rex Longobardorum, qui fuit fortis et justus, sed arianus; et tunc fere in qualibet civitate Longobardorum erant duo episcopi, unus catholicus et alter arianus. In civitate Ticinensi apud basilicam Sancti Eusebii Anastasius arianus episcopus resedit, sed postea ad fidem catholicam est conversus, et tunc erat alter episcopus catholicus. Codicem composuit Rotharus legum, quae Longobardae vocantur, anno LXVII, ab introitu Longobardorum in Italiam. Multa subjugavit; et cum regnasset annis XVI, regnum Longobardorum Rodoaldo filio suo reliquit.
 
 
-[0484D] {#pl.213.0484d}
+[484D] {#pl.213.484d}
 Rodoaldus decimus septimus rex Longobardorum regnavit annis V. Cujus uxor Godiperga ecclesiam apud Ticinum Sancti Joannis construxit. Interim Simsebinus princeps Gothorum multas in Hispania urbes sibi subjecit, et Judaeos sui regni ad fidem convertit. Heraclio successit Heracleonus filius, qui regnavit annis II, deinde frater ejus Constantinus, qui regnavit mensibus VI. Cui successit filius aequivocus, Constans etiam nominatus. Hisque temporibus fuit Romae papa Deusdedit; cui successit Bonifacius papa quintus. Post eum successit Honorius papa primus; post quem successit Severinus papa; et post eum Joannes papa quartus; et post eum Theodorus papa primus.
 
 ### De Constantino, qui et Constans.
 De Constantino, qui et Constans.
 
 
-[0485A] {#pl.213.0485a}
+[485A] {#pl.213.485a}
 Anno Domini 649 Constantinus, qui et Constans, apud Constantinopolim regnavit annis XXVIII, qui fuit haereticus. Cujus temporibus Martinus papa fuit primus, quem, quando missarum solemnia celebrabat, Spatarius quidam occidere voluit, sed percussus aorasia eum non vidit. Demum Constantinus eum misit in exsilium, ubi migravit ad Dominum, et miraculis coruscavit. Cui successit Eugenius papa primus, canonum scientia plurimum eruditus. Et post eum Vitalianus, qui cantum composuit, quo hodie Romani utuntur. Hujus Constantini temporibus regina Persarum, nomine Caesara, privato habitu Constantinopolim venit, et baptismum, quem desiderabat, accepit, quam Augusta de fonte levavit. Quod audiens rex Persarum, legatos ad Augustum pro uxore direxit. Legati reginam petunt. Imperator se reginam ignorare fatetur, sed mulierem noviter baptizatam ostendit. Quam legati cognoscentes venerantur, supplicant, ut revertatur; quae respondit: Nuntiate regi vestro, nisi crediderit in Christum, me ulterius consortem habere non poterit. Quid plura? Rex cum sexaginta millibus hominum Constantinopolim venit, et cum omnibus baptizatur, ab Augusto de fonte levatus. Cum uxore remittitur honoratus.
 
 
-[0485B] {#pl.213.0485b}
+[485B] {#pl.213.485b}
 Aripertus decimus octavus rex Longobardorum, qui successit Rodoaldo, et condidit oraculum Sancti Salvatoris apud Ticinum; et cum regnasset annis novem, regnum duobus filiis Bertarith et Gondiperto reliquit. Gondipertus Ticini, Bertarith sedit Mediolani. Sed Grimoald dux Beneventanus Gondipertum fraudulenter occidit; quo audito, fugit Bertarith Mediolanensis, et stetit in exsilio.
 
 
-[0485C] {#pl.213.0485c}
+[485C] {#pl.213.485c}
 Grimoaldus decimus nonus rex Longobardorum regnavit, qui Francos in Italiam venientes multa caede prostravit juxta civitatem Astensem. Constantinus igitur, ut Italiam a Longobardorum manibus eriperet, Athenas venit, et mare transiens, Tarentum applicuit, et quemdam eremitam consuluit, si gentem Longobardorum posset viriliter superare. Qui respondit, quod gens Longobardorum modo superari non posset, quia beatus Joannes Baptista pro eis continue intercedit, eo quod regina basilicam ejus in Moedicia construxit. Progrediens inde, Nuceriam civitatem destruxit. Ageruntiam civitatem sane capere nequivit. Beneventum obsedit, ubi Romoald Grimoaldi regis filius ducatum habebat. Romoaldus itaque Grimoaldo patri suo nuntium direxit, auxilium petiit. Rex festinavit. Imperator Neapolim se recepit, et inde bello cum suo damno peracto, Romam perrexit. Cui papa Vitalianus cum clero devote occurrit et populo. Imperator beato Petro pallium obtulit auro contextum; et cum mansisset Romae diebus XII, ornamenta civitatis et ecclesiarum, et Sanctae Mariae, ubi fuerat Pantheon, et tecta aenea deposuit, et civitatem auro exspoliavit. In Siciliam regressus est, et ibi per quinquennium mansit; et tales Calabriae, Siciliae, Africae, Sardiniae afflictiones indixit, quod nulli spes vitae remaneret. Sed in balneo apud Syracusas occiditur.
 
 ### De Constantino, Constantini vel Constantis Augusti filio.
 
 
-[0486A] {#pl.213.0486a}
+[486A] {#pl.213.486a}
 De Constantino, Constantini vel Constantis Augusti filio.
 Anno Domini 677, Constantinus, Constantini vel Constantis Augusti filius apud Constantinopolim regnavit annis XVII. Cujus temporibus Theodorus archiepiscopus, et Adrianus abbas a Vitaliano papa missi sunt ad informationem ecclesiarum. Ad quod Theodorus iste, ut quidam aiunt, librum poenitentialem composuit. Vitaliano successit Adeodatus papa; post quem Donus papae, qui paradisum ante basilicam Beati Petri candidis marmoribus mirifice statuit. Post Dono papae successit Agatho papa, qui causa componendae pacis inter imperatorem et Longobardos, Constantinopolim ivit, et osculum in porta civitatis cum cuidam leproso dedisset, illico sanatus est. Apud Longobardos quoque Grimoald cum regnasset annis IX, in basilica Sancti Ambrosii mortuus et sepultus est, quam apud Ticinum construxit.
 
 
-[0486B] {#pl.213.0486b}
+[486B] {#pl.213.486b}
 Bertarith vicesimus rex Longobardorum tunc profugus, ut redeat in Italiam voce divina monetur. Reversus in regem sublimatur; cujus uxor Rodelinda basilicam Sanctae Mariae ad Perticas aedificavit. Ipse vero ecclesiam Sanctae Agathae, et Portam Palatinam apud Ticinum construxit, et martyrum Primi et Feliciani corpora condidit. Cumque regnasset XV annis, Cuniperto filio suo regnum reliquit, quem Alachis dux Tridentinus contra fidelitatem, adnitentibus ei Aldone et Agrasone Brixianis civibus, regno et palatio Ticinensi privavit. Hic Alachis clericos odio habuit; qui quodam Thoma diacono ad se veniente, ait: Veniat, si habet femoralia munda. Ad quem diaconus ait: Dicite illi, quia Deus potest in meis causis reprehensionem invenire: ipse non potest. Sed per Dei gratiam misit in auxilium regis. Rex de Alachis et exercitu ejus victoriam habuit. Hic Cunipertus uxorem suam audiens Theodotem puellam de pulchritudine commendare, eam cognovit; et in monasterio, quod ejus nomine appellatur, apud Ticinum collocavit. Franci ante venerabile corpus beati Benedicti pernoctare simulantes, in castro Cassini ossa beati Benedicti et sanctae Scholasticae furati sunt, et in suam patriam portaverunt. Agathoni successit Leo papa secundus; et post eum successit Benedictus papa secundus; et post eum successit Joannes papa quintus, qui composuit librum De pallii dignitate tempore infrascripti Justiniani Minoris filii Constantini.
 
 ### De Justiniano minore Constantini filio.
 
 
-[0486D] {#pl.213.0486d}
+[486D] {#pl.213.486d}
 De Justiniano minore Constantini filio.
 Anno Domini 697, Justinianus Constantini filius apud Constantinopolim regnavit annis X. Hic Africam a Sarracenis recuperavit, et cum eis pacem fecit terra marique. Similiter provincia Africa redacta est sub Romano imperio. Hujus tempore fuit supradictus Joannes papa; cui successit Sergius papa quem misso Zacharia spatario suo jussit Constantinus imperator deportari, quia synodo, quam Constantinopoli fecerat, subscribere nolebat. Sed militia Ravennae, vicinarumque partium Zachariam contumeliose repulit. Hunc Justinianum Leo regno privavit, et in Ponto in exsilio reposuit. Et regnavit is cum Tiberio annis septem. His diebus facta est synodus Aquileiae. Justinianus, post imperium recuperatum, Leonem et Tiberium occidit, et quando reuma de naso tergebat, unum de Leonis fautoribus jugulari praecipiebat. Gallicinum quoque patriarcham Constantinopolitanum, qui ei contrarius fuerat, erutis oculis, Romam misit, Cyrum abbatem, qui eum in Ponto aluerat, patriarcham fecit.
 
 
-[0487A] {#pl.213.0487a}
+[487A] {#pl.213.487a}
 Cunipertus vicesimus primus rex Longobardorum, cum regnasset ann. XII. Regnum Liuperto filio suo reliquit, eique tutorem Asprandum instituit. Sed Ariperth puerum occidit, tutorem fugavit, regnum invasit, Laudum et Pergamum cepit. Hic Ariperth, hac illac pergens, quid de se diceretur, et qualem justitiam judices facerent, privato habitu explorabat. Hic Ariperth Alpes Cotias Ecclesiae Romanae donavit vel restituit. Sed Gisulphus dux Beneventi Campaniam invasit. His temporibus Benedictus Mediolanensis archiepiscopus Romae causam habuit pro Ecclesia Ticinensi, sed victus est. Joanni papae successit Sisinnius, et Sisinnio Constantinus; quem Constantinum papam Justinianus Augustus ad se Constantinopolim venire fecit, et in platea civitatis ejus pedibus advolutus veniam impetravit; eumque honorifice suscepit et remisit, et privilegia renovavit. Cujus Constantini temporibus duo Saxonum reges Romam orationis causa venere, et ambo mortui sunt. Demum Justiniani exercitus in Pontum contra Philippicum missus, eum fecit imperatorem, qui Constantinopolim veniens, Justinianum occidit. Cujus temporibus in urbe Roma fames facta est magna per annos tres, post quos tanta fuit ubertas, ut fertilitas inoptata oblivioni mandaretur.
 
 ### De Philippico imperatore.
 
 
-[0487C] {#pl.213.0487c}
+[487C] {#pl.213.487c}
 De Philippico imperatore.
 Anno Domini 717 Philippicus apud Constantinopolim regnavit ann. I, mens. VI, qui Cyrum ad monasterium suum remisit; Constantino papae litteras pravi dogmatis direxit; quas papa respuit, et hujus rei causa gesta VI synodorum in porticu Sancti Petri fecit pingi; statuitque populus Romanus, ne charta, vel effigies, aut nomen imperatoris reciperetur haeretici, nec pro eo ad missarum solemnia oratio fieret specialis. Hunc Philippicum Anastasius, qui Anthemius dictus, oculis et regno privavit.
 
 ### De Anastasio imperatore.
 
 
-[0487D] {#pl.213.0487d}
+[487D] {#pl.213.487d}
 De Anastasio imperatore.
 Anno Domini 718 Anastasius apud Constantinopolim regnavit ann. III. Constantino papae litteras direxit, quibus se fautorem catholicae fidei declaravit. Hic classem contra Sarracenos in Alexandriam misit; sed urbem reversus exercitus Theodosium imperatorem elegit, et coactum imperio confirmavit.
 
 
-[0488A] {#pl.213.0488a}
+[488A] {#pl.213.488a}
 Aripertus vicesimus secundus rex Longobardorum, cum regnasset ann. XII et fugeret a facie hostium suorum, in Ticino flumine suffocatus est. Regnavit Asprandus mens. III vicesimus tertius rex Longobardorum, qui successit Liutprandus filius ejus. His temporibus claruit beatus Leonardus monachus.
 
 ### De Theodosio imperatore.
@@ -647,28 +646,28 @@ De Leone imperatore.
 Anno Domini 722, Leo apud Constantinopolim regnavit ann. XXV. Hic apud Constantinopolim imagines sanctorum incendit, et mandavit Gregorio III ut idem Romae faceret. Sed pontifex hoc contempsit, et imperatorem excommunicavit. Exercitus quoque Ravennae, Venetiarumque unanimiter elegissent alium imperatorem, nisi pontifex restitisset. Augustus ad pejora progreditur, quia Salvatoris et Genitricis ejus imagines concremari fecit; et quia plerique Constantinopoli resistebant, aliqui sunt capite truncati, alii aliter mutilati. Et tunc passa est sancta Theodosia. Patriarcha sceleri non consentiens, propria sede expulsus est. His quoque temporibus Sarraceni Constantinopolim per continuum triennium obsederunt; sed fame et pestilentia confusi sunt; et revertentes subita tempestate contritis navibus perierunt. Intus Constantinopolim CCC millia pestilentia interierunt.
 
 
-[0488C] {#pl.213.0488c}
+[488C] {#pl.213.488c}
 Liutprandus vicesimus tertius rex Longobardorum, qui fuit tantae audaciae, quia cum jurassent aliqui eum occidere, cum eis silvam ingrediens, evaginato gladio dicebat: Facite, quae cogitatis. Et tantae fuit pietatis, quod eis cuncta confessis protinus dimittebat. Et cum Liutprandus regnum obtineret Longobardorum, et equitaret per districtum Mediolani, homines illarum partium ad ejus praesentiam accedentes conquerebantur, ei, quod non habebant mensuram, et quod unus alterum in mensura decipiebat. Qui posuit pedem super quemdam lapidem magnum et spatiosum, volens in eo signum fieri ad modum pedis sui, ad quod emere et vendere deberent. Sed Dei potentia signum pedis ejus in ipso lapide fuit sculptum signo, et signatum, quod usque in praesentem diem ibi apparet, et dicitur Pes Liutprandus; ad cujus mensuram usque in hodiernum diem vendunt et emunt. Tantae fuit potentiae, quod Bononiam, Auximum, Subtriam, Spoletum, et alia plurima subjugavit. Ravennam obsedit, et classem destruxit. Sed et contra Romanos multa praelia gessit. Cum Romam obsideret, misit Gregorius III Carolo Martello claves confessionis Sancti Petri, rogans ut urbem liberaret et Ecclesiam defenderet a Longobardis. Sed tantae fuit devotionis, quod Alpes Cotias Romanae confirmavit Ecclesiae. Ossa beati Augustini, cum Sarraceni fuissent Sardiniam depopulati, transtulit in Ticinum, et collocavit ea in ecclesia Sancti Petri ad Velum aureum, quam ipse construxit. Aedificavit praeterea in monte Bardonis ecclesiam Berceti. In Olonna ecclesiam Sancti Anastasii. In palatio ecclesiam Sancti Salvatoris, ubi clericos instituit; et sic per singula quaeque loca, in quibus degere volebat. Tantae fuit sapientiae quod magis confidebat in orationibus, quam in armis. Pacis fuit amator qui Francorum pacem et Avarum custodivit; castus, largus, sed litterarum ignarus; qui, cum regnasset annis XXXI et mensibus VI, mortuus est.
 
 
-[0489A] {#pl.213.0489a}
+[489A] {#pl.213.489a}
 Hildeprandus, vicesimus quartus rex Longobardorum, successit Luitprando regi. Hildeprandus regnavit mensibus VI.
 
 
-[0489B] {#pl.213.0489b}
+[489B] {#pl.213.489b}
 Ratchius, vicesimus quintus rex Longobardorum, regnavit annis IV, mensibus IX. His temporibus Gregorio successit Zacharias in apostolica sede, Graeca Latinaque lingua peritus. Qui pacem cum Longobardis fecit, et filios compatrum in matrimonio copulari prohibuit. Bonifacius Maguntinus archiepiscopus, qui Werdensem ecclesiam fecit, et Beda presbyter venerabilis, qui multa conscripsit, et Petrus episcopus Ticinensis claruerunt. Leonis anno primo mortuus est Carolus Martellus, qui apud Francos major in regia domo erat. Hic regnum Francorum a longis retro temporibus intueamur.
 Post Trojae destructionem multa millia Trojanorum sub Priamo et Antenore Ravennam applicuerunt, et Paduam aedificaverunt, ubi sepultus est Antenor. Postea vero in Scythica regione civitatem Sicambriam constituerunt. Deinde occupaverunt Germaniam, et dicti sunt Germani. Sed quia tempore Valentiniani imperatoris, ejus mandato vicerunt Alanos, vocavit eos Francos, id est feroces. Post transierunt in Thuringiam sub principibus Marcomede et Simone. Sed Simone defuncto, Marcomedis filium Faramundum regem fecerunt, et leges per quemdam sapientem, nomine Salagustum, habere coeperunt, a quo lex Salica dicta est, qua Franci utuntur. Hinc Roma decrevit, et Francia crevit. Nam, transito Rheno, coeperunt fugare Romanos, qui habitabant ibi; et cepere Agrippinam, quae nunc Colonia dicitur ex novo incolatu eorum, et Tornacum, et Cameracum, et Rhemis, et Treverim, et Suessonam, Aurelianis, et pene totam Galliam et Germaniam ab Aquitania usque Baguciam vindicaverunt. Inter reges Francorum fuerunt Miroveus, a quo postea reges nominati sunt Mirovei; et Chlodoveus, qui Glodosindam filiam regis Burgundionum Christianam accepit uxorem; ad cujus orationes et exhortationes baptizatus est a sancto Rhemigio, angelo de coelis oleum ministrante, quo adhuc Franci reges unguntur. Iste Chlodoveus vovit equum suum se Beato Martino daturum, si triumpharet in Gothos. Triumphavit, solvit votum; sed redimere volens centum solidos transmisit; sed equus stetit immobilis; ideoque misit alios centum solidos, et sic equus secutus est, unde Chlodoveus ait: Sanctus Martinus est bonus auxiliator, sed charus negotiator. Hujus Chlodovei filii, nepotes et pronepotes postea regnaverunt, scilicet Lotharius filius ejus, et filii ejus Lotharii, qui regnum diviserunt. Aribertus Parisius, Guntramus Aurelianis, Hilpericus Senonis, Sichipertus Metis obtinuit. Sed ad tantam imbecillitatem reges devenere Francorum, quia regibus adhuc nomine solo manentibus, major in domo regia, regni erat administrator, ut venerabilis Arnulfus, Metensis episcopus, vitae sanctitate perspicuus, et post Anchisus filius ejus ab Anchise Trojano denominatus, post quem Pippinus Grossus. Post hunc Carolus Martellus Pippini Grossi filius ex concubinatu Alpheidae ducissae. Qui Bagueram, Sueviam, Guasconiam, Saxoniam, Frisiam vicit, CCCLXXXV millia Sarracenorum in Hispania interfecit, eosque, bellum Narbonae committens, maxima caede prostravit. Et post cum Sarraceni Arelate cepissent, legatos cum muneribus mittens ad Liutprandum regem Longobardorum, contra Sarracenos auxilium postulavit. Quo in adjutorium properante, Sarraceni fugerunt. Illam quoque Provinciam subjugavit, in qua est Parisius, quae tunc Gaudiana vocabatur. Et vocavit eam Franciam lingua latina, Theotonice Karlinguiam. Terra vero, quae Franconia dicitur, a quodam Francone duce, ut quidam asserunt, appellata est. Primus consensu decimas Zachariae papae militibus dedit in feudum pro ecclesiarum necessitate. Cum itaque regnum Francorum tam feliciter per XXVII annos administrasset, sicut praemisimus, anno primo Leonis diem clausit extremum, tribus relictis filiis, Carlomanno, Pippino Nano, et Graffone, qui regni diviserunt administrationem. Sed Graffo iniquus a fratribus ejectus apud Averniam in quodam Castello permansit. Carlomannus habuit Theotoniam, Pippinus Franciam. Sed post annos quatuor Carlomannus per Zachariam papam factus est monachus in monte Syrath; postea transivit ad montem Casinum, ubi etiam porcos aliquando custodivit. Pippinus itaque Nanus solus exstitit regni administrator, Hyldrico rege nomine solo manente. Sed quia rex erat ignavus et inutilis, auctoritate Zachariae papae Pippinus in regem a Bonifacio Maguntino, aliisque principibus electus est, et Hyldrico in monte Casino monacho facto auctoritate Stephani papae, qui Zachariae successit, a fidelitate Hyldrici cum omnibus principibus est absolutus, et in regem unctus, ubi regnum Merovingorum finem accepit, et regnum Carolorum incepit.
 
 ### De Constantino Leonis filio.
 
 
-[0490D] {#pl.213.0490d}
+[490D] {#pl.213.490d}
 De Constantino Leonis filio.
 Anno Domini 742, Constantinus Leonis filius apud Constantinopolim regnavit ann. XXXV, qui fuit patre pejor, quia sacrificia daemonibus immolavit.
 Astulphus vicesimus sextus rex Longobardorum regnavit annis VIII, qui Dei Ecclesiam molestavit, et civitates ad jus beati Petri pertinentes invasit; unde Pippinus Nanus rex Francorum rogatu Stephani papae in Italiam venit, et Astulphum jurare coegit, quod Ecclesiam Romanam ulterius non molestaret. Deinde Pippinus Romam veniens honorifice susceptus est. Et eo in Franciam reverso, Astulphus nihil promissorum servavit. Unde Pippinus rediens, Ravennam et quasdam alias civitates numero viginti cepit, et Ecclesiae Romanae donavit, et Astulphum arctius obligavit. Mortuus est anno XIV regni sui, duos derelinquens filios, scilicet Carolum Magnum et Carlomannum, qui regnum diviserunt. Stephano papae successit Paulus, qui saepe monuit Constantinum pro imaginibus restaurandis; post quem Constantinus adhuc laicus sedem invasit apostolicam; post alius Stephanus, et postmodum Adrianus. Post Astulphum regem Longobardorum successit Desiderius rex Longobardorum.
 
 
-[0491B] {#pl.213.0491b}
+[491B] {#pl.213.491b}
 Iste Desiderius Ecclesiam Romanam impugnans, primo cepit Faventiam, et Ferrariam, seu Comachium de Ravennate, abstulit exarchatu.
 Anno Domini 755 tempore Astulphi regis et VIII anno domni et Silvestri papae primi translatum est corpus beati Silvestri Nonantulam.
 Anno Domini 774, regnum Longobardorum a Carolo rege subjugatum est, per quos regnatum fuerat, postquam Italiam intraverant, annis CCVI. Deinde Carolus reversus in Franciam subjugavit Saxoniam.
@@ -676,28 +675,28 @@ Anno Domini 774, regnum Longobardorum a Carolo rege subjugatum est, per quos reg
 ### Additamentum ad chronicon Sicardi secundum codicem Estensem.
 
 
-[0491C] {#pl.213.0491c}
+[491C] {#pl.213.491c}
 Additamentum ad chronicon Sicardi secundum codicem Estensem.
 Reperitur in Legenda Beatae Juliae virginis et martyris de Desiderio rege Longobardorum: Postea autem tempore praecedente quidam nobilis vir civitatis Brixiae fidelis et devotus, Desiderius nomine, cum quodam tempore apud Ticinum barones et potentiores Longobardorum regem creaturi essent, Desiderius alloquitur Ansam uxorem suam, dicens: « Proficiscar Ticinum, ubi principes Longobardorum convenerunt, ut faciant sibi regem. » Uxor vero ejus subridens ait: « Vade: forte eligent te in suum regem. » Proficiscens devenit igitur prima die in quemdam locum, qui usque in hodiernum diem appellatur Lenum, et ponens ibi se ad quiescendum sub quadam arbore, cum obdormisset, ecce quidam serpens, qui surrexit subito, et venit ad caput ejus, et astringens caudam cum capite, fecit in modum serti coronam in capite ejus. Serviens autem suus haec videns, noluit eum excitare, timens ne serpens laederet eum. Et dum haec agerentur in somnis, videbatur Desiderio quod diadema regis Longobardorum poneretur super caput ejus. Excitatus autem, et serpente recedente, nulla molestia illata sibi dixit servienti suo: « Surge: eamus, quia vidi somnium, per quod puto me regem futurum. » Et dum essent in via, famulus suus confessus est ei quod sibi acciderat de serpente. Intrans autem aulam, in qua erat multitudo, atque exspectans, et scire volens, quem electores eligerent in regem, cum plurimis diebus instassent electioni, et nulla ratione convenire possent in unum: qui in aula exspectabant, Desiderio dixerunt: « Vade, Desideri; intra ad eos, et dic ad eos, quia omnes taedio afficimur, exspectantes tanto electionem eorum. » Qui ingressus secure ad eos, narravit murmurationem omnium exspectantium regis electionem. Illi autem videntes Desiderium, de quo nulla mentio apud eos facta fuerat, dixit unus ex eis coram omnibus: « Ecce Desiderius vir nobilis est, quamvis non multum in rebus dives, strenuus in armis. Eligamus ipsum in regem. » Breviter Dei nutu omnes concordant in eum. Et adimpletum est in eo, quod dictum est: « Insuspicabile portabit diadema. » Et vocato eo in conclavi, insignia regalia imposuerunt super eum. Quod cum divulgatum esset in aula, omnes laetari coeperunt. Ipse autem non immemor de loco illo, ubi serpens cinxerat ejus caput, et ubi etiam fixerat signum, ad honorem Domini nostri Jesu et sancti Benedicti confessoris construxit monasterium ingens et nobile, ubi copiosa monachorum multitudo in sancta religione Domino devotissime deservivit, quod etiam privilegiis, villis et terris plurimis dotavit. Ansa vero uxor ejus devotissima regina, vestigia sequens mariti, intra civitatem monasterium aeque nobile locuples de suo peculio fecit fieri, quod dotavit magnifice villis, terris, pratis, molendinis, fontibus, servis, mancipiis tam in episcopatu Brixiae, quam Cremonae, et Placentiae, et Regii, et pluribus aliis locis. Dona etiam largissima contulit ecclesiae dicti monasterii, aurum, argentum, lapides pretiosos, thuribula, phialas, cruces, textus Evangelii, et alia pallia samita, et sericas vestes, sicut decebat reginam Longobardorum, et tanto plus quanto ex magno affectu et pia devotione hoc agebat. Et constituit ut, de his quae donaverat monasterio, conventus magnus haberetur sanctimonialium et virginum, quae die ac nocte devotum obsequium Domino exhiberent. Post haec misit devota regina gentis Longobardorum nuntios solemnes et fide dignos, ac devotos in insulam Corsicam, et mandavit ut corpus beatissimae martyris Juliae cum omni sollicitudine deferretur ad monasterium, quod ipsa construxerat; qui fideliter et devote mandata complentes, corpus dictae virginis ad civitatem Brixiae detulerunt, et in praedicti monasterii ecclesia honorabiliter locaverunt, ubi per ejus merita et orationes multis multa beneficia conferuntur, praestante Domino nostro Jesu Christo, qui cum Patre, et Filio, et Spiritu sancto vivit et regnat in saecula saeculorum. Amen. Iste rex Desiderius fuit ultimus rex Longobardorum
 
 ### De Leone imperatore.
 
 
-[0492D] {#pl.213.0492d}
+[492D] {#pl.213.492d}
 De Leone imperatore.
 Anno Domini 777, Leo apud Constantinopolim regnavit annis VI. Post venit imperium in manus uxoris Leonis nomine Irene.
 
 ### De Irene uxore Leonis.
 
 
-[0493A] {#pl.213.0493a}
+[493A] {#pl.213.493a}
 De Irene uxore Leonis.
 Anno Domini 783, Irene regnavit apud Constantinopolim cum filio suo Constantino ann. X. Cujus temporibus, scilicet anno Domini 786, Crucis signum repente in vestibus apparuit, et sanguis de coelo profluxit. Hanc Irenem, quia Carolo nubere voluit, Graeci monasterio intruserunt, et Nicephorum elegerunt.
 
 ### De Nicephoro imperatore, et filio ejus Stauratio.
 
 
-[0494A] {#pl.213.0494a}
+[494A] {#pl.213.494a}
 De Nicephoro imperatore, et filio ejus Stauratio.
 Anno Domini 794, Nicephorus apud Constantinopolim regnavit ann. VIII, post quem Stauratius filius ejus regnavit mensibus IV. Apud Romam his temporibus fuit Adrianus papa I, cui successit Leo papa III. Hic Leo papa synodum celebravit, in qua damnavit haereticos dicentes Christum Dei filium adoptivum.
 Quae sequuntur desumpta sunt ex ms. codice Augustae Caesareae Vindobonensis bibliothecae, simulque ex ms. cod. bibliothecae Estensis. Variantia inter eos aut in ipso textu, aut in suppositis notis, indicabuntur.
@@ -705,24 +704,24 @@ Quae sequuntur desumpta sunt ex ms. codice Augustae Caesareae Vindobonensis bibl
 ### De Carolo Magno imperatore.
 
 
-[0493] {#pl.213.0493}
+[493] {#pl.213.493}
 De Carolo Magno imperatore.
 
 
-[0493B] {#pl.213.0493b}
+[493B] {#pl.213.493b}
 Anno Domini 700, anno ab Urbe condita 1552, Carolus cum jam regnasset in Francia annis XXXIII a Leone papa III, unctus est in imperatorem Romanorum, et imperavit annis XIV, mense uno, diebus XIII. Hic confirmavit Ecclesiae Romanae quae donaverat ei Pippinus pater suus, et adjunxit ei ducatum Spoletanum et Beneventum, et alias etiam ecclesias possessionibus ampliavit. Hic cum Michaele, qui post Stauratium apud Constantinopolim regnavit annis duobus, et post cum Leone successore, pacem perpetuam hoc modo firmavit, ut alter alterius frater nominetur, et alter ab altero semper juvetur. Graecus imperator habeat Orientem et Constantinopolim, et Carolus et successores habeant Romam et Occidentem. Abhinc igitur gesta Orientalium Graecis chronographis relinquentes, quae apud nos gesta sunt, Occidentalia prosequamur. His in pace compositis, Carolus Hierusalem causa orationis per Constantinopolim ivit, et per Siciliam, et Calabriam, et Apuliam Romam rediit, et Aquisgranis reversus est, ubi sedem regni constituit, et finem vitae suscepit anno Domini 814, anno regni sui et imperii XLVI subactae Italiae XLIV, aetatis suae LXXII. Cujus duodecim fuerunt praecipui pugnatores. Ronlandus 4 , et Volmarius cum sociis suis. Duos reliquit filios Ludovicum regem Aquitaniae, et Pippinum 5 secundum regem Italiae. Hujus temporibus claruerunt Alcuinus, Caroli capellanus, Stephanus venerabilis vitae Cremonae episcopus, qui cum Pippino rege Italiae transtulit corpus sancti Zenonis ad ecclesiam, quam aedificaverunt, et multis possessionibus dotaverunt.
 
 ### De Ludovico filio Caroli.
 
 
-[0493D] {#pl.213.0493d}
+[493D] {#pl.213.493d}
 De Ludovico filio Caroli.
 Anno Domini 814, Ludovicus Caroli filius apud Romanos cum Lothario filio suo regnavit annis XXV. Auditaque 6 morte patris, de Aquitania veniens, Aquisgrani per consensum principum adeptus est imperii principatum. Apud quem Leo papa de impositis criminibus per nuntios se purgavit. Apud Constantinopolim vero cum Leo regnasset annis VIII et mensibus VI, successit alius Michael, qui regnavit annis VIII et mensibus IX. Cui substitutus est Theophilus filius ejus, qui post mortem patris regnavit annis XIV et mensibus III. Leoni papae successit Stephanus, qui Ludovicum, ut quidam dicunt, inunxit. Huic Ludovico Italiam ingresso beatus Joannes Baptista in visione apparuit in territorio Sabinensi, praecepitque ut aedificaret ei ecclesiam, quam fecit, ubi dicitur Argentilla. Hic regnum potenter obtinuit usque ad Pharum. Hic tres filios habuit, Lotharium, quem consortem fecit imperii; Carolum, quem ducem fecit Aquitaniae; Ludovicum, quem ducem instituit Bavariae. Hic Ludovicus Augustus, ut nobiles alliceret ad clericatum, clericis licentiam dedit vestibus pretiosis indui, uti et divisas domos habendi. Hujus temporibus Heroldus rex Danorum cum suo populo venit ad fidem. Ejusque temporibus, scilicet anno Domini 823 corpus Beati Marci translatum est de Alexandria Venetias. Stephano papa successit Paschalis, qui 7 potestatem Lothario, cum in Italiam venisset, super Romanum populum, vivente patre, concessit. Post Paschalem Eugenius, qui Librum Poenitentiarum composuit, et in Franciam misit. Post Eugenium Valentinus. Post quem Gregorius, qui ecclesiam Beati Marci, quam tempore sui sacerdotii regendam habuit tempore sui pontificatus a fundamentis renovavit. Hujus Ludovici temporibus episcopus Cremonensis fuit Atto.
 
 ### De Helena imperatrice, et Niceto, Lothario, et Michaele Curipale.
 
 
-[0494D] {#pl.213.0494d}
+[494D] {#pl.213.494d}
 De Helena imperatrice, et Niceto, Lothario, et Michaele Curipale.
 Hisque temporibus Constantinopoli Helena sola imperavit annis V. Nicetus imperavit annis IX. Romae Lotharius annis X. Constantinopoli Michael Curipale imperavit annis II.
 
@@ -730,24 +729,24 @@ Hisque temporibus Constantinopoli Helena sola imperavit annis V. Nicetus imperav
 De Lothario Ludovici filio.
 
 
-[0495A] {#pl.213.0495a}
+[495A] {#pl.213.495a}
 Anno Domini 840, Lotharius Ludovici filius apud Romanos regnavit annis XV. Ad hunc Theophilus imperator Constantinopolitanus legatos misit, promittens dare filiam suam Ludovico filio suo; sed dum ista geruntur, naturae Theophilus iste concessit. Lotharius autem ab imperiali benedictione Roma reversus, a fratribus, scilicet Carolo Aquitaniae, et Ludovico Bavariae ducibus, regnare volentibus, impugnatus est. Divisit igitur cum eis imperium: Carolo cessit Francia, Britannia; Ludovico Bavaria, Alamannia; Lothario vero Italia, Provincia et Lotharingia, a quo etiam sic denominata est. Ecce magnus defectus imperii. Cum enim Carolus quasi per medium cum Graeco divisisset imperium, hic Lotharius nepos Caroli tertiam duntaxat partem habuit medietatis imperii. Qui cum tres filios habuerit, Ludovicum, Lotharium, et Carolum, quibus regnum concesserat 8 , eis divisit, Ludovico Italiam cum nomine imperatoris, Lothario Lotharingiam, Carolo Provinciam. Et ecce major defectus imperii, quia devenit ad tertiam partem duntaxat tertiae partis 9 . Demum Lotharius imperator factus est monachus. His temporibus Gregorio successit Sergius in apostolatu, cujus temporibus Sarraceni vastaverunt Italiam. Cremonae vero Quemcroardus sedit episcopus, Attonis praedicti successor.
 
 ### De Ludovico Lotharii filio.
 
 
-[0495B] {#pl.213.0495b}
+[495B] {#pl.213.495b}
 De Ludovico Lotharii filio.
 Anno Domini 855, Ludovicus, Lotharii filius, apud Romanos regnavit annis XVIII. Hunc papa Sergius coronavit. Sergio successit Leo, qui aedificavit civitatem, quae suo nomine Leoniana dicitur, et ciborium Sancti Petri, et ecclesiam quae dicitur Sancta Maria nova. Post quem Benedictus 10 . Postea Nicolaus, qui duos reges excommunicavit, Michaelem propter patriarchae depositionem, et Lotharium propter pellicis copulationem. Hic enim papa Nicolaus de matrimonio Lothario juniori, regi scilicet Lotharingiae, cum Gualdrada et Teuberga rescripsit. His temporibus Sarraceni Beneventum invadunt, ideoque Ludovicus fratrem suum Lotharium in suum auxilium invitavit; sed is apud Placentiam mortuus est; unde regnum ejus Lotharingiam Carolus patruus rex Galliarum invasit. Sed adveniens imperator Ludovicus ipsum regnum Lotharingiae, cum Carolo patruo rege Galliarum regna Franciae et Britanniae ita divisit, quod sedem sibi Aquisgrani retinuit. Ad haec Beneventanus dux Adalgisus Ludovico imperatori fit rebellis, ideoque imperator in Italiam rediens, Campaniam, Lucaniam et omnes civitates Samnii cepit. His temporibus, Nicolao successit Adrianus, et Adriano Joannes. Cremonae vero fuit episcopus Benedictus.
 
 ### De Carolo Ludovici Senioris filio, et patruo junioris, agnomine Calvus.
 
 
-[0495D] {#pl.213.0495d}
+[495D] {#pl.213.495d}
 De Carolo Ludovici Senioris filio, et patruo junioris, agnomine Calvus.
 
 
-[0496A] {#pl.213.0496a}
+[496A] {#pl.213.496a}
 Anno Domini 874, Carolus, Ludovici senioris filius, et patruus junioris, regnavit anno uno et mensibus IX. Hic enim, cum esset rex Franciae, Romam venit, et imperium per Joannem papam inunctus obtinuit. His diebus, frater ejus Ludovicus rex Bavariae et Alamanniae apud Francfurt mortuus tres filios dereliquit, Carlomannum, Ludovicum et Carolum, qui diviserunt inter se regnum Theotonicum. Carlomannus filium habuit Arnolphum nomine de nobili femina, sed non legitimum.
 
 ### De Carolo juniore.
@@ -757,19 +756,19 @@ Anno Domini 875, Carolus junior 11 , Lotharii filius, apud Romanos regnavit anni
 ### De Arnolpho.
 
 
-[0496C] {#pl.213.0496c}
+[496C] {#pl.213.496c}
 De Arnolpho.
 Anno Domini 882, Arnolphus, Carlomanni filius non legitimus, cum esset rex tertiae partis Theutoniae, regnavit apud Romanos annis XII. His temporibus Adriano successit Stephanus; postea Formosus. Arnolphus igitur a Formoso coronatus imperator effectus est; qui Pergamum cepit, et totam Italiam subjugavit. His temporibus Franci perdiderunt imperium, quod apud eos fuerat circiter CXII annis. Fuit enim imperium a pluribus, multis annis, multipliciter usurpatum, de quorum successionis ordine prosequamur. Papae vero Formoso successerunt sequentes ordine dispositi: Bonifacius, Stephanus, Romanus, Theodorus, Joannes, Benedictus, Leo, Christophorus, qui de papa factus est monachus.
 
 ### De Ludovico filio Arnulphi.
 
 
-[0496D] {#pl.213.0496d}
+[496D] {#pl.213.496d}
 De Ludovico filio Arnulphi.
 Anno Domini 902, Ludovicus regnavit annis IV apud Teutonicos. Post Ludovicum regnavit Henricus Saxo, sed diadema capiti non imposuit. His temporibus Hungari depopulantur Italiam, scilicet anno Domini 906, VIII Kalend. Octobris: posteaque de anno in annum saepe reversi sunt et depraedati.
 
 
-[0497A] {#pl.213.0497a}
+[497A] {#pl.213.497a}
 Ludovico successit Conradus nequissimus fortunatorum et ecclesiarum devastator. Ideoque sustulit eum Deus. Cui successit Henricus Saxoniae dux ad regnum vocatus.
 
 ### De Berengario primo.
@@ -779,7 +778,7 @@ Anno Domini 907, Berengarius primus regnavit annis VI. Cujus tempore sedit 13 An
 ### De Berengario secundo
 
 
-[0497B] {#pl.213.0497b}
+[497B] {#pl.213.497b}
 De Berengario secundo
 Anno Domini 913, Berengarius secundus regnavit annis VI.
 
@@ -794,7 +793,7 @@ Anno Domini 931, Berengarius tertius regnavit annis VIII. His temporibus Joanni 
 ### De Lothario.
 
 
-[0497C] {#pl.213.0497c}
+[497C] {#pl.213.497c}
 De Lothario.
 Anno Domini 944 Lotharius regnavit annis duobus.
 
@@ -805,24 +804,24 @@ Anno Domini 947 Berengarius regnavit annis XI. Qui regnum Italiae cum imperio ad
 ### De primo Ottone imperatore.
 
 
-[0497D] {#pl.213.0497d}
+[497D] {#pl.213.497d}
 De primo Ottone imperatore.
 
 
-[0498A] {#pl.213.0498a}
+[498A] {#pl.213.498a}
 Anno Domini 961 primus Otto apud Romanos regnavit annis VI, qui Joanni papae Leonem substituit, eo quod cum Adelberto convenit. Ejecto Leone, Joannes a Romanis restituitur, cui defuncto Benedictus substituitur. Sed imperator Benedictum deposuit, et Leonem restituit, et filium suum sibi aequivocum ab eo coronari obtinuit. Hic Leo papa donationes factas a Justiniano imperatore, Ariberto rege, Pippino, et Carolo Ecclesiae Romanae, de consensu cardinalium, episcoporum, presbyterorum, diaconorum et totius cleri et populi Romani, imperatori Ottoni remisit, et sibi suisque successoribus concessit et largitus est, ut regnum Italicum ab invasionibus liberarent et perpetuo tuerentur. Hujus majoris Ottonis temporibus Luyso Cremonae fuit episcopus, qui corpus Beati Hymerii de oppido sancti Flaviani sito in episcopatu Immeliensi Cremonam transtulit.
 
 ### De Ottone secundo imperatore.
 
 
-[0498B] {#pl.213.0498b}
+[498B] {#pl.213.498b}
 De Ottone secundo imperatore.
 Anno Domini 961, secundus Otto apud Romanos regnavit annos XXVIII. Hujus temporibus Leoni papae succesit Joannes, qui a praefecto urbis captus et in Campaniam in exsilium missus fuit. Sed imperator a persecutoribus supplicium sumens et apostolicum restituens vindicavit. Joanni successit Benedictus, qui quoque a Thuicio Theodori filio captus in castro Sancti Angeli retrusus et strangulatus est. Benedicto successerunt Donus et Benedictus et Joannes, qui in castro Sancti Angeli fame afflictus mortuus est. Rursus Joannes, itemque Joannes, Silvester, Joannes, aliusque Joannes. Hisque temporibus Liutprandus Cremonae fuit episcopus.
 
 ### De tertio Ottone imperatore.
 
 
-[0498C] {#pl.213.0498c}
+[498C] {#pl.213.498c}
 De tertio Ottone imperatore.
 Anno Domini 994 tertius Otto apud Romanos regnavit annis VI. Cujus temporibus terrae motus per decem dies totam Italiam agitavit. Ejusque temporibus venerabilis Odericus Cremonae fuit episcopus, qui arcam Beato Himerio fabricavit, et corpus sancti Gregorii martyris Cremonam de Spoleto portavit, et ecclesiam Sancti Laurentii quondam capellam foris muros civitatis aedificans in monasterium etiam ditavit.
 
@@ -830,17 +829,17 @@ Anno Domini 994 tertius Otto apud Romanos regnavit annis VI. Cujus temporibus te
 De Henrico Claudo duce Noricorum.
 
 
-[0498D] {#pl.213.0498d}
+[498D] {#pl.213.498d}
 Anno Domini 1001, defunctis Ottonibus absque haeredibus, Henricus Claudus dux Noricorum, id est Baguariorum, eiigitur a principibus. Qui regnavit annis XXIV. Imperavit autem XI, qui 14 multa praelia vicit. Cujus temporibus Joanni papae successerunt hoc ordine Sergius, Benedictus, Joannes et Benedictus, qui ejectus fuit de papatu, et Silvester substitutus. Sed et hoc dejecto Benedictus restituitur, quo rursus ejecto, Gregorius substitutus est, quem imperator Henricus deposuit, et ultra montes transportavit, et Clementem substituit. Hujus temporibus Henrici, capellanus ejus, nomine Landolphus Cremonae fuit episcopus, qui monasterii Sancti Laurentii et Cremonensis populi fuit acerrimus persecutor. Quocirca populus ipsum de civitate ejecit, et palatium turribus et duplici muro munitum destruxit. Proinde licet episcopio multa conquisierit, tamen multa per superbiam, multa per inertiam perdidit. Hujus etiam Henrici temporibus luna tribus diebus sanguinea facta est. Sol defecit, et fames valida fuit. Ejusque temporibus, scilicet anno Domini 1005, Simeon eremita migravit ad Dominum, cujus corpus jacet ad Sanctum Benedictum inter Padum et Lironem.
 
 ### De Conrado.
 
 
-[0499A] {#pl.213.0499a}
+[499A] {#pl.213.499a}
 De Conrado.
 
 
-[0499B] {#pl.213.0499b}
+[499B] {#pl.213.499b}
 Anno Domini 1026 Conradus 15 apud Romanos regnavit annis XVI, cujus temporibus successit Clementi Damasus in papatu. Aribertus Mediolanensis fuit archiepiscopus, et Baldus Cremonae fuit episcopus; qui quoque monasterium Sancti Laurentii persecutus est, et apud Lacum Obscurum impugnatus est. Defuncto Conrado vacavit imperium.
 
 ### De Henrico secundo.
@@ -850,52 +849,52 @@ Anno Domini 1040, Henricus Conradi filius apud Romanos regnavit XVII annis; cuju
 ### De Henrico tertio
 
 
-[0499C] {#pl.213.0499c}
+[499C] {#pl.213.499c}
 De Henrico tertio
 
 
-[0500A] {#pl.213.0500a}
+[500A] {#pl.213.500a}
 Anno Domini 1063, Henricus apud Romanos regnavit annis XVI quem filius ejus usque adeo persecutus est, quod ei regalia resignavit. His temporibus Robertus Guiscardus invasit Apuliam, et etiam Romam impugnare praesumpsit. Hierusalem a paganis capitur. Nicolao successerunt Alexander, qui cum Cadulo Parmense episcopo sub contentione fuit electus, sed obtinuit; et Gregorius, qui captus est a quibusdam Romanis apud sanctum Altare nocte Natalis Domini. Sed eodem die dimissus, et in suo statu receptus 17 est. Arnolphus autem Cremonae fuit episcopus. His quoque temporibus, scilicet anno Domini 1070, civitas Astensis capta fuit ab Adalasia. Demum sequentibus temporibus sequentia provenerunt. Anno Domini 1083, Nonantulam obsedit comitissa Mathildis. Anno Domini 1084, valida fames Italiam occupavit. Anno Domini 1096, multitudo peregrinorum per Cremonam transeuntium mare transivit, qui, transactis annis tribus, Hierusalem Dei gratia recuperaverunt. Anno Domini 1098, primo coepit guerra de Cremona, frixorium Cremonensium. Anno Domini 1100, Paschalis papa creatur, quem quidam ex Romano clero adeo persecuti sunt, quod tres papalia insignia induentes eos in summos pontifices eligere praesumpserint. Sed demum ab eodem Paschali confusi et prostrati sunt. Anno Domini 1102, Ferrariam obsedit comitissa Mathildis. Anno 1107, Cremonenses, Laudenses, Papienses incenderunt Burgum Terdonae in mense Augusto.
 
 ### Quae sequuntur, habet codex Estensis, usque ad cap. De Henrico quarto. Paucula vero ex his subinde repetuntur in Codice bibliothecae Caesareae, ut infra perspicies.
 
 
-[0500C] {#pl.213.0500c}
+[500C] {#pl.213.500c}
 Quae sequuntur, habet codex Estensis, usque ad cap. De Henrico quarto. Paucula vero ex his subinde repetuntur in Codice bibliothecae Caesareae, ut infra perspicies.
 Anno Domini 1084, his temporibus sancta civitate Hierusalem tandiu a gentibus possessa, cum mercatores Christiani venirent ad eam, et aurum pro tributo in Porta porsolverent, sed non haberent, nisi cum gentilibus, ubi caput reclinarent, mercatores Amelphitani plateam vacuam ante portam ecclesiae dicti Sepulcri a civitatis principe impetrantes, asylum de suo communi aedificant juxta monasterium eorumdem, quod usque hodie Sancta Maria de Latina vocatur, in quo possent Christiani manere, cum contingeret eos accedere, posueruntque custodes, qui deberent Christianos recipere. Venientibus itaque multis peregrinis causa devotionis, venit quidam sacerdos Francigena nomine Petrus, officio eremita, qui videns Sancta profanari, festinus rediens Christianis suasit, ut ad liberandum Sanctam civitatem ab infidelibus festinarent. Concurrunt itaque peregrini; sed plus quam centum millia Christianorum, per Constantinopolim transeuntium, quia in Dominum peccaverunt, a Turcomannis miserabiliter occiduntur. Rediens itaque Petrus, nihilominus viriliter agens, ad papam accessit Urbanum secundum.
 
 ### De obsidione civitatis Antiochenae.
 
 
-[0501B] {#pl.213.0501b}
+[501B] {#pl.213.501b}
 De obsidione civitatis Antiochenae.
 Anno Domini 1098, Franci Antiochiam mense Octobris obsessam, in Junio feliciter obtinuerunt, Francis per chordarum scalas super muri apicem intromissis, operante quodam Turco, cui per somnium imperavit Christus dicens: Quid dormis? redde Antiochiam Christianis. Et apparente eis sancto Georgio milite super equum album sedente, albis vestibus induto, totaque nocte clamante: Venite post me: intremus civitatem, obsederunt eam; Sarraceni vero tanta inopia famis confecti sunt, quod equos, asinos, et camelos, canes, et mures, et grana in stercoribus reperta comederent. De hac victoria dictum est: Cum fuit urbs capta tam nobilis Antiochena, Undecies centum si subtrahis inde bis unum, Tunc tot erunt anni Domini de Virgine nati. Deinde Soldanus de Perside cum ingenti exercitu civitatem obsedit, et usque adeo Francos arctavit, quod multi fugerent. Sed cuidam clerico fugienti Dominus ait: Revertere, et dic populo ut poeniteat, et salvi fient. Commiscuerunt enim se cum mulieribus Turcorum. Cum itaque poenitentiam egissent, civitatem in Julio exierunt, et timore Domini misso in hostes, eos viriliter fugaverunt. Fugit ipse soldanus cum XXX principibus; fugit et Corogath nimis ferus, et nimium taediosus. Antiochiam itaque Boamundus, cujus machinatione civitas fuerat acquisita, princeps obtinuit. Eodem anno fuit prima guerra de Crema, quae est usque in hodiernum diem, non solum Cremonensium, sed etiam aliorum frixorium Longobardorum.
 
 ### De captione per Phoenicem, Sidonem, et Tyrum, Acon, Capham, et Caesaream, et Hierusalem.
 
 
-[0501D] {#pl.213.0501d}
+[501D] {#pl.213.501d}
 De captione per Phoenicem, Sidonem, et Tyrum, Acon, Capham, et Caesaream, et Hierusalem.
 Anno Domini 1099, Franci progressi per Phoenicem, Sidonem, et Tyrum, Acon, Capham, Caesaream, et Hierusalem pervenerunt, et circum circa quotidie processionem nudis pedibus facientes, eam virtute magna ceperunt. Anno milleno centeno quo minus uno Virginis a partu, Domini qui claruit ortu, Hierusalem Franci capiunt virtute potenti, Quindecies Julio jam Phoebi lumine tacto. Quippe Godefredo patre, mox principe facto, Post quadringentos viginti circiter annos. Est recuperata, ex quo sub Heraclio secunda vice a Sarracenis capta fuit, et deinde possessa. Capta quidem urbe quamdam crucis particulam in secreto loco repositam invenerunt, quam ad sepulcrum Domini retulerunt. Audiens haec rex Babylonis, ut Francos in Hierusalem caperet, acceleravit. Sed Franci usque ad Ascalonam viriliter obviantes, eum viriliter impugnarunt, de quorum divitiis Franci ditati gloriose Hierusalem rediere. Sed Robertus Normanniae comes, et Robertus Flandriae comes per Constantinopolim ad propria remearunt. Raymundus comes Laudiciam accessit. Dux autem Godefredus, Tancredo secum retento, Hierosolymitanum obtinuit principatum. Audientes Boamundus princeps Antiochiae, et Balduinus frater Godefredi praedicti princeps Edissae, victoriam sociorum, maximo cum labore Hierusalem pervenerunt, et Daiberto Pisano archiepiscopo in patriarcham constituto, ad suos principatus, perfecto peregrinationis itinere, feliciter redierunt. Et fuit tempore Urbani papae secundi.
 
 ### De Boamundo.
 
 
-[0502B] {#pl.213.0502b}
+[502B] {#pl.213.502b}
 De Boamundo.
 Anno Domini 1100, Boamundus a Turcis captus est, et Godefredus Balduini frater electus est: qui Edissam Balduino comiti cognato suo committens, Hierusalem per multos labores pervenit, et modico tempore terram ultra Ascaloniam et partes Arabiae, ut suae ditioni subjiceret, perlustravit. Eodem anno papa Paschalis creatur, quem quidam ex Romano clero usque adeo persecuti sunt, quod tres papalia insignia induentes eos in summos pontifices erigere praesumerent. Sed demum ab eodem Paschali confusi, prostrati sunt.
 
 ### De Balduino.
 
 
-[0502C] {#pl.213.0502c}
+[502C] {#pl.213.502c}
 De Balduino.
 Anno Domini 1101, Balduinus in Bethlehem coronatur in regem, quod frater ejus recusaverat dicens, neminem debere coronari in regno, vel de regno regis Christi. Sed consultius sapientibus visum est, ut quod Christo fecerunt ad ignominiam, Christiani faciant ad honorem et gloriam. Simile est de rasura Petri, et nostra. Nondum Christiani plus quam CCC milites habebant, et tot de peditibus, qui Hierusalem, Joppem, Ramulam, et castrum Caphae custodirent, nullumque Portum praeter Joppem Caetera Sarraceni. Tunc temporis Januensium stolus advenit, convenitque inter regem, et eos, ut quicunque civitatem Sarracenorum caperent, tertiam partem haberent. Primo itaque ceperunt oppidum Assur; deinde urbem Caesaream Palestinae, ubi archiepiscopum constituunt. Tempore procedente rex cum paucis contra ducem Babylonensis militiae prope Ascalonam dimicavit, eumque et immensum illius exercitum superavit.
 
 ### De captione Tortosae, et obsidione Ferrariae.
 
 
-[0503A] {#pl.213.0503a}
+[503A] {#pl.213.503a}
 De captione Tortosae, et obsidione Ferrariae.
 Anno Domini 1102, alius Francorum exercitus superveniens labores multos et damna perpessus est, sed postmodum Tortosam ceperunt; inter quos fuit comes Pictaviensis, et comes Burgundiae, et comes Blesensis, cum quibus, et vix CC. militibus rex viginti Sarracenorum millia expugnavit infra Ramulam; aliaque vice Joppem, quam prehendiderant, gratia Salvatoris obtinuit. Eodem anno in Italia Ferrariam civitatem obsedit comitissa Mathildis.
 
@@ -906,7 +905,7 @@ Anno Domini 1103, Boamundus a Turcorum carcere liberatus est, et sicut princeps 
 ### De obsidione Acon.
 
 
-[0503B] {#pl.213.0503b}
+[503B] {#pl.213.503b}
 De obsidione Acon.
 Anno Domini 1104, rex obsedit Acon, et auxilio Januensium impugnavit, eamque per deditionem obtinuit. Eodem anno Boamundus juxta Charram, quae est prope Eufratem, contra Turcos pugnavit magna strage suorum. Dein Franciam properans filiam regis Philippi Constantiam accepit uxorem, principatu Tancredo relicto.
 
@@ -917,7 +916,7 @@ Anno Domini 1105 pugnavit Tancredus Antiochiae princeps contra Sarracenos, eosqu
 ### De cometa, et duobus solibus, et stellis.
 
 
-[0503C] {#pl.213.0503c}
+[503C] {#pl.213.503c}
 De cometa, et duobus solibus, et stellis.
 Anno Domini 1106, cometa magnus, rutilus et niveus, incipiens in Februario L diebus apparuit mundo. Et duo quoque soles apparuerunt, et stellae de coelo pluries visae sunt. Ugo Magnus, qui Tiberiadi praesidebat, Damascenos superavit; sed in alia expeditione interiit.
 
@@ -925,7 +924,7 @@ Anno Domini 1106, cometa magnus, rutilus et niveus, incipiens in Februario L die
 De militibus Joppitis, et Boamundo.
 
 
-[0503D] {#pl.213.0503d}
+[503D] {#pl.213.503d}
 Anno Domini 1107 milites Joppitae quingentos milites, et M. pedites inter Joppem et Hierusalem latitantes in latibulis superarunt. Eodem anno Boamundus, qui de Francia in Apuliam venerat cum quinque millibus militum, et quadraginta millibus peditum, Duratium obsedit, eo quod Alexius Constantinopolitanus peregrinis erat infestus.
 
 ### De pace Boamundi cum Alexio.
@@ -939,7 +938,7 @@ Anno Domini 1109, rex Tripolim auxilio Januensium cum Bertramo comite cepit, et 
 ### De captione civitatis Beryti, et obsidione a Balduino rege.
 
 
-[0504A] {#pl.213.0504a}
+[504A] {#pl.213.504a}
 De captione civitatis Beryti, et obsidione a Balduino rege.
 Anno Domini 1110, rex Balduinus Berytum civitatem obsedit, et cepit; et Edissenis, qui a Sarracenis obsidebantur, cum Tancredo principe Antiocheno illuc adiens, annonae auxilium dedit. Deinde Hierusalem reversus, auxilio Gernani regis Norvegensium, qui cum LX navibus venerat peregrinis, Sidonem civitatem obsedit et cepit. Eodem anno civitas Novariae destructa est.
 
@@ -950,7 +949,7 @@ Anno Domini 1111, rex Balduinus adivit principatum Antiochenum, et Tancredo cont
 ### De morte Tancredi.
 
 
-[0504B] {#pl.213.0504b}
+[504B] {#pl.213.504b}
 De morte Tancredi.
 Anno Domini 1112, Tancredus moritur, successitque Rogerius cognatus ipsius.
 
@@ -961,21 +960,21 @@ Anno Domini 1113, sol passus est eclipsim, et terrae motus in Hierosolymitano re
 ### De multitudine locustarum
 
 
-[0504C] {#pl.213.0504c}
+[504C] {#pl.213.504c}
 De multitudine locustarum
 Anno Domini 1114, multitudo locustarum, ab Arabiae partibus advolans, Hierosolymitanas segetes dissipaverunt. Maximus terrae motus in Antiochenis partibus fuit; domos et munimina multa subvertit, ante quem muscae tecta non introibant.
 
 ### De castrametatione, quam fecerunt Turci inter Antiochiam et Damascum. Et de subversione civitatis a terrae motu. Et de obitu comitissae Mathildis.
 
 
-[0504D] {#pl.213.0504d}
+[504D] {#pl.213.504d}
 De castrametatione, quam fecerunt Turci inter Antiochiam et Damascum. Et de subversione civitatis a terrae motu. Et de obitu comitissae Mathildis.
 Anno Domini 1115, castrametati sunt Turci inter Antiochiam et Damascum. Doldequinus itaque rex Damascenorum pacem cum rege Balduino et principe Rogerio composuit. Conveneruntque simul adversus eos. Interim Ascalonitae Joppem obsederunt. Regibus igitur ad suas reversis, soli Antiocheni Turcos animositate valida superarunt. Eodem anno subversa est Mamistria terrae motu. Eodem anno rex Balduinus in quodam monte Arabiae, qui est inter montem Abarim, in quo Dominus Moysem sepelivit, Jor et Synai, castrum aedificavit, et Montem nominari praecepit. Et eodem anno comitissa Mathildis obiit.
 
 ### De rege Balduino, et comitissa Adelaide.
 
 
-[0505A] {#pl.213.0505a}
+[505A] {#pl.213.505a}
 De rege Balduino, et comitissa Adelaide.
 Anno Domini 1116, rex Balduinus dimisit Adelaidam, comitissam quondam Siciliae, quam, sua vivente, apud Edissam injuste duxerat in uxorem.
 
@@ -990,28 +989,28 @@ Anno Domini 1118, rex Balduinus universae carnis debitum solvit, cum regnasset a
 ### De Gelasio papa II et de pestilentia principis, et de militia et exordio militum Templi.
 
 
-[0505B] {#pl.213.0505b}
+[505B] {#pl.213.505b}
 De Gelasio papa II et de pestilentia principis, et de militia et exordio militum Templi.
 Anno Domini 1119, Gelasius papa II, qui Paschali papae successit, cum in urbe concorditer fuisset electus, et in sede locatus, fugiens imperatoris Henrici festinum adventum, apud Capuam consecrationis benedictionem accepit. Imperator autem Mauritium Bracharum archiepiscopum immisit, quem populus Romanus Burdinum vocavit. Gelasius vero per Pisas et Januam transiens, apud Sanctum Aegidium applicuit, et Cluniacum usque perveniens, ibi viam universae carnis ingressus est, et sepultus. Eodem anno Antiochenorum contra Turcos prope Artesium oppidum, quod est prope Anthiochiam, dimicantium septem millia occiderunt propter luxuriam principis et magnatum suorum. Sed post, cum rex Balduinus accessisset ibidem prope, juxta oppidum Sardonis, vel Sardarium, est dimicatum, in qua pugna, licet sanguinolenta, Christiani consecuti sunt victoriam. Eodem anno militia Templi sumpsit exordium.
 
 ### De Calixto papa II et aliis gestis, quae suo tempore fuerunt, et maxime in Lombardia, et ultra mare et Antiochia.
 
 
-[0505D] {#pl.213.0505d}
+[505D] {#pl.213.505d}
 De Calixto papa II et aliis gestis, quae suo tempore fuerunt, et maxime in Lombardia, et ultra mare et Antiochia.
 Anno Domini 1120 Calixtus papa II creatur, apud Cluniacum electus, qui cum esset ex patre Burgundiae comite natus, sicut inter saeculares clarissimus, sic inter ecclesiasticos fuit eximius. Qui cum ad urbem et sedem apostolicam festinaret, ecclesiam Pisanam consecravit; Sutriumque accedens, Burdinum cepit intrusum, qui pro palafredo camelo insidiens in transverso, et pro freno caudam manibus tenens, et pro pallio rubeo pilosa pelle vestitus, urbem rediens in comitatu pontificis praecedebat; et sic multipliciter illusus, in Cavensi monasterio intrusus vitam finivit. Eodem anno rex Hierusalem et Antiochiam visitavit, et Turcis viriliter restitit prope Caliptum, et remisit omnem exactionem omnibus Sarracenis, Hierusalem causa vendendi triticum et hordeum et legumina ingressuris. Eodem anno fuit in Italia inter Cremonenses et Parmenses clades bellica, qua Cremonenses cum Parmensibus in Parmensi glarea conflixerunt.
 
 ### De rege Balduino, qui destruxit castrum Jaret.
 
 
-[0506A] {#pl.213.0506a}
+[506A] {#pl.213.506a}
 De rege Balduino, qui destruxit castrum Jaret.
 Anno Domini 1121, rex Balduinus castrum, quod Doldequinus rex Damasci XVI milliario juxta Jordanem construxerat, obsedit, et obtinuit, et ad solum usque destruxit. Cujus nomen Jartam incolae nominabant. Fuit olim civitas Gerasa in Arabia sita.
 
 ### De rege Hierusalem.
 
 
-[0506B] {#pl.213.0506b}
+[506B] {#pl.213.506b}
 De rege Hierusalem.
 Anno Domini 1122, rex Hierusalem Antiochiam ivit, et gentem Parthicam ab infestatione compescuit.
 
@@ -1022,35 +1021,35 @@ Anno Domini 1122, videns imperator Henricus quia non est scientia, non est poten
 ### De captione Balduini a Turcis.
 
 
-[0506C] {#pl.213.0506c}
+[506C] {#pl.213.506c}
 De captione Balduini a Turcis.
 Eodem anno Turci Balduinum ceperunt, pro quo Eustachius, qui Caesaream possidebat, terrae custos praeficitur. Ad haec Joppem obsederunt; sed demum juxta Azotum gens perfida fugatur, et trucidatur, et vincitur, et Dei potentia superatur. Ad haec Venetica potentissima classis, quae iter ad terrae sanctae subventionem arripuerat, inde propitiante Domino acceleravit, et immensam Turcorum classem, quae ad obsidionem venerat, apprehendit. Ad haec Gonselinus comes Edissenus, qui diu inibi fuerat, de carcere liberatur: quod etsi callide factum fuerit, nec calliditatem scribimus, nec calliditati ascribimus, sed misericordiae et potentiae Dei.
 
 ### De Christicolis Veneticis, qui Tyrum obsederunt.
 
 
-[0506D] {#pl.213.0506d}
+[506D] {#pl.213.506d}
 De Christicolis Veneticis, qui Tyrum obsederunt.
 Anno Domini 1124, Christicolae Hierosolymitani Tyrum cum Veneticis obsederunt. Sed iterum Ascalonitae cum sua jactura Hierusalem infestant; et Balach cum innumerabili exercitu Antiochenos invadit, quem Gonselinus Edissenus comes viriliter expugnavit, eique caput abscidit. Et sic adimpletum est somnium ejus, quod viderat, quod sibi oculos Gonselinus erueret. Igitur in mense Junio Tyrus capitur a Christianis, et in Dei nomine possidetur. Ubi ut quondam archiflamen, sic et nunc instructus est archiepiscopus, qui patriarchae Hierosolymitano constat de facto subesse, quamvis submurmuret Antiochenus, antiquo jure Graecorum munimine fultus. Ad haec tertia pars Tyri Venetis haereditario jure conceditur, duabus sub regia potestate relictis. Eodem anno fuit Honorius papa III, et sedit annis VI, mense I, diebus XXVIII.
 
 ### De liberatione Balduinide carceribus.
 
 
-[0507A] {#pl.213.0507a}
+[507A] {#pl.213.507a}
 De liberatione Balduinide carceribus.
 Anno Domini 1125 rex Balduinus, cum fere duobus annis vinculis compeditus fuisset, de carcere liberatus Hierosolymam venit, et festinanter Antiochiam rediit. Veneti redeuntes Tondum, et Mothonem, et Samum, et Chium, imperatoris Graeci insulas invadentes pro velle moenia destruxerunt, personas captivarunt, res omnimodas abstulerunt. Rex autem Balduinus habens milites mille, et duo millia peditum, quindecim millia militum Borsequini et regis Damasci fugavit juxta castrum Hasar, et occidit, apprehendit, et sauciavit. Post haec aedificavit castrum juxta Berytum in monte Graviano, sic dicto quasi a gladiando, quod ibi rei gladiabantur, id est damnandi judicabantur. Deinde versus Damascum duxit exercitum, ubi praedam maximam conquisivit. Postmodum contra Ascalonem, ubi hostes impulit, et intrusit.
 
 ### Sequitur codex MS. Vindobonensis.--De Henrico quarto.
 
 
-[0507B] {#pl.213.0507b}
+[507B] {#pl.213.507b}
 Sequitur codex MS. Vindobonensis.--De Henrico quarto.
 Anno Domini 1110, Henricus, Henrici filius, apud Romanos regnavit annis XV, qui Romam hoc anno, scilicet 1090 pro sua consecratione veniens Paschalem papam cepit, et in vinculis duobus mensibus et ultra tenuit, eo quod patrem prohibuerat sepeliri, ita quod per quinque annos jacuit in feretro. Et quia nolebat consecrare, nisi juramento firmaret quod de investituris ecclesiarum, episcoporum et abbatum se ulterius non intromitteret; demum, reconciliatione facta, coronatus est. Modus autem reconciliationis hic fuit, scilicet quod apostolicus invitus et coactus privilegium imperatori de investituris dedit ecclesiarum, episcoporum et abbatum; et quod electus non consecretur nisi prius a rege laudetur et investiatur. Sed post idem papa synodum in Lateranensi basilica celebravit, in qua cassatum est id privilegium, potius pravilegium appellandum, per violentiam regis extortum. Hujus Henrici temporibus Gualterus Cremonae fuit episcopus, cui Hugo successit electus. Ejusque temporibus, scilicet anno Domini 1090 fuit bellum inter Mediolanenses et Cremonenses apud Brixianorum, Cremonensibus perniciosum. Eodem anno civitas Laudensis capta est a Mediolanensibus, et destructa. Anno Domini 1113 praedicta fuit synodus celebrata, et Cremona incendio concremata. Anno Domini 1115 comitissa Mathildis moritur, et apud ecclesiam Sancti Benedicti inter Padum et Lironem, quam ditaverat, sepelitur; quam Teudaldus avus construxerat, et Bonifacius pater ejus possessionibus ampliaverat. Anno Domini 1116, terrae motus magnus in Januario fuit, propter quem Ecclesia major Cremonensis corruit, et corpus confessoris Himerii diu latuit sub ruina. Anno Domini 1119, Gelasius Paschali successit, qui cum in Urbe concorditer fuisset electus, et in sede locatus, fugiens imperatoris Henrici festinum adventum, apud Capuam consecrationis benedictionem accepit. Imperator autem Mauritium Bracharum archiepiscopum intrusit, quem populus Romanus Burdinum vocavit. Gelasius vero per Pisas et Januam transiens, apud Sanctum Aegidium applicuit, et Cluniacum usque perveniens, ibi viam universae carnis ingressus, et sepultus est. Anno Domini 1120, Calixtus papa creatur, apud Cluniacum electus, qui cum esset ex patre Burgundiae comite natus, sicut inter saeculares clarissimus fuerat, sic inter ecclesiasticos fuit eximius. Qui cum ad urbem et sedem apostolicam festinaret, Pisanam Ecclesiam consecravit; Sutriumque accedens, Burdinum cepit intrusum, qui pro palafredo camelo insidens in transverso, et pro freno caudam manibus tenens, et pallio rubeo pilosa pelle vestitus, Urbem rediens in comitatu pontificis praecedebat, et sic multipliciter illusus in Cavensi monasterio vitam finiit intrusus. Videns igitur imperator, quia non est scientia, non est potentia contra Dominum, rediit ad pacem Ecclesiae, remittens omnem investituram, et quidquid spiritualium privilegio violenter extorserat, et concedens canonicam fieri electionem, et consecrationem sic ait: In nomine sanctae et individuae Trinitatis, ego HENRICUS, etc. Anno quoque Domini 1120, fuit prima guerra de Parma, qua Cremonenses cum Parmensibus in Parmensi glarea conflixerunt.
 
 ### De Lothario.
 
 
-[0508C] {#pl.213.0508c}
+[508C] {#pl.213.508c}
 De Lothario.
 Anno Domini 1126, Lotharius apud Romanos regnavit annis XII, qui progeniem Henricorum nimis acriter persequebatur. Contra eum Conradus electus est, sed eo per compositionem cessante, Lotharius confirmatus est.
 
@@ -1059,13 +1058,13 @@ Haec adduntur in codice Estensi.
 Hoc anno 1126, rex Balduinus versus Damascum direxit expeditionem, et pervenerunt Tiberiadem; deinde, Jordane transito, pervenerunt Caveam Roob, et ultra Meddam turrim quamdam praecipitaverunt. Deinde ad castrum Solome, et inde ad prataria Sophar (ubi Paulus apostolus colaphum accepit a Domino, per tres dies visione privatus), audaci fortitudine processerunt. Post cum filio Doldequini regis pugnantes, victoriam adepti sunt, et Hierusalem cum triumpho reversi, duabus turribus in reversione destructis. Postea invitatus a comite Tripolitano Raphaneam civitatem obsedit, ubi Sabbaticus fluvius sex diebus siccum exhibet alveum, a septimo fluit abundanter. Cumque cepissent eam, comiti tradidit praesidendam. Ad haec cum contra Turcos Antiochiam properasset, Babylonii portus nostros navali certamine tentaverunt, sed nihil proficientes, damna perpessi sunt. Et ecce post multos labores, multaque pericula Bojamundus adolescens, filius quondam Bojamundi majoris, de Apulia venit in Antiochiam, ubi rex eum honorifice recepit, et unam ei de filiabus suis tradidit in uxorem, et cum filia regnum sibi haereditario jure tradendum. Eodem anno visus est in partibus orientis, inter orientem et septentrionem, cometa, qui nascens ante lucanum, versus nonam, radium emittebat.
 
 
-[0509A] {#pl.213.0509a}
+[509A] {#pl.213.509a}
 Eodem anno 1126, civitas Cumana capta est a Mediolanensibus in Augusto: eodemque anno ita gelavit Eridanus, ut super glaciem currus et equi discurrerent. Lotharii temporibus sedit Honorius in papatu; qui cum fuisset electus sub contentione Theobaldi presbyteri cardinalis, humiliter mantum deposuit. Fratres itaque videntes humilitatem ipsius, unanimiter ei obedientiam praestiterunt. Hic cum descenderet in Apuliam, ut cum Rogerio dimicaret, investigans fraudem baronum, saniori consilio Rogerium de ducatu Apuliae investivit. Hic per Petrum presbyterum cardinalem, patriarcham Aquileiensem, et Venetum deposuit. Huic Innocentius papa successit, qui quoque sub contentione cum Petro, Petri Leonis presbytero cardinali, cui Anacletus nomen imponitur, fuit electus. Innocentio clerus, sed Anacleto praeter Fragepanos Romanum vulgus adhaesit. Anacletus crucifixum aureum, aureasque coronas, et ecclesiarum thesauros accipiens, in Apuliam se recepit, et Rogerium regem esse concessit. Innocentius vero navigio Pisas pervenit, et inter Pisanos et Januenses treugas posuit; inde proficiscens apud Sanctum Aegidium concilium celebravit. Transiens in Franciam a Ludovico rege Francorum, et Henrico rege Anglorum honorifice susceptus est. Progrediens in Lotharingiam, a rege Lothario promissionem accepit, quod eum ad Beati Petri sedem reduceret. Rediens itaque Rhemis secundum, et apud Placentiam tertium concilium celebravit. Reversus Pisas inter Pisanos et Januenses pacem composuit, et recolens beneficia sibi a Pisanis et Januensibus collata, Pisanae concessit Ecclesiae primatum Sardiniae, et tres episcopatus in Provincia Corsicae. Januensem vero exemit a subjectione Ecclesiae Mediolanensis, eamque metropolim faciens, subjecit ei Bobiensem, et quosdam Corsicanos episcopos. Dum haec agerentur, ecce rex Lotharius festinus promissor advenit. Rex igitur et pontifex Urbem pariter adierunt, ubi pontifex sedem Lateranensis Ecclesiae, et rex imperiale obtinuit diadema. Post haec imperator in Alamanniam, et pontifex revertitur ad civitatem Pisanam, ubi quartum concilium celebravit. Et quoniam Rogerius Petrum haeresiarcham agnomine Anacletum adhuc in errore fovebat, Christianissimus imperator, Ecclesiae Catholicae advocatus, de Alamannia rediens, cum summo pontifice Apuliae fines invasit, et totam potentis fortitudinis brachio subjugavit. Rogerius autem in Siciliam fugit. Pontifex igitur et imperator Rainonem ducem fecerunt Apuliae. Sicque pontifex ad Urbem, et imperator in Teutoniam cum gloria remearunt. Petrus vero haeresiarcha in errore computruit, et defunctus est; cujus sectatores alium elegerunt, quem Romani Carnicorvum nominabant. Demum ad pedes summi pontificis veniam postulantes, misericorditer recepti sunt. Auctoritate hujus summi pontificis Compostellana ecclesia facta est metropolis. Hic pontifex Tiburtum cum Romanis obsedit; sed multi capti sunt, et occisi; demum reversi Romani de Tiburtinis cum victoria triumpharunt. Lotharii temporibus Obertus Cremonae fuit episcopus, qui sancti Himerii, quod diu latuerat, corpus invenit, et anno Domini 1129, in scrineo ferrato recondidit. Hic Lotharius anno Domini 1132, Cremam cum Cremonensibus per mensem obsedit. Sequenti anno, scilicet 1133, constructum est castrum vicecomitum, seu viscontonum. Demum Cremonenses imperialem defenderunt majestatem. Anno Domini 1135, idem victoriosus imperator Bassianum, caeterasque terras circum depopulatus invasit, et legem de feudis condidit edictalem.
 
 ### Haec adduntur ex codice Estensi.--De multitudine soricorum.
 
 
-[0510B] {#pl.213.0510b}
+[510B] {#pl.213.510b}
 Haec adduntur ex codice Estensi.--De multitudine soricorum.
 Anno Domini 1127, in regione Palaestinorum multitudo soricorum ebullivit, quae boves et alia animalia devorabat, et sata penitus devastabat; quibus in vallestribus Tyriorum cataclysmo depulsis, regio illa putore corrupta est.
 
@@ -1073,7 +1072,7 @@ Anno Domini 1127, in regione Palaestinorum multitudo soricorum ebullivit, quae b
 De Boamundo et de gestis quae fuerunt suo tempore.
 
 
-[0510C] {#pl.213.0510c}
+[510C] {#pl.213.510c}
 Eodem anno Boamundus Antiochenus oppidum Caphardam, quod est prope Apalmiam vel Eufemiam, obsedit, et habitatores licet se multo redimere volentes occidit. Sed orta est inter eum et Gonselinum comitem Edissenum immensa discordia, ut usque ad Antiochiae muros diriperet universa.
 
 ### De destructione Syracusae.
@@ -1087,14 +1086,14 @@ Anno Domini 1128, rex Balduinus oppidum Blahasam, quod a Sidone quatuor milliari
 ### De Conrado rege.
 
 
-[0511A] {#pl.213.0511a}
+[511A] {#pl.213.511a}
 De Conrado rege.
 Anno Domini 1139, Conradus apud Romanos regnavit annis XII. Hic est Conradus, qui cum Lothario successit electus 18 : cujus temporibus in papatu sederunt Coelestinus papa II et Lucius papa II qui armata manu ascendit Capitolium; sed Romani inde ejecerunt eum. Tum successit Eugenius qui, cum esset abbas Sancti Anastasii, ex insperato concorditer electus est. Qui papa metu civium fugit in arcem Monticelli, et inde ad monasterium Farfense, ubi gratiam consecrationis accepit. Verum quamvis ab initio fuissent ei cives infesti, tamen, auctore Deo, qui spirat ubi vult, quia potens erat in opere et sermone, conversi sunt ad pastorem et episcopum animarum suarum, et eum cum gaudio magno et solemni processione receperunt in Urbe. Conradi regis temporibus, scilicet anno Domini 1139, magna pars Cremonensium a Mediolanensibus apud Cremam capta carceralibus est vinculis mancipata 19 . Anno Domini 1142, Innocentius, quem praediximus, Tiburtum obsedit. Anno 1146, pestis erucarum invaluit super terram, et bona terrae consumpsit: unde sequenti anno fames nonnullos maceravit egentes. Tamen eodem anno 1147, rex Conradus zelo Dei accensus insignitus crucis munimine transmeavit, et cum eo pariter Ludovicus rex Galliarum 20 , in quo exercitu Fredericus, Frederici ducis Suevorum filius, super omnes exstitit strenuus et gloriosus; id quod ei fuit occasio, ut postmodum a principibus vocaretur ad regnum. Anno vero Domini 1149, Placentini apud Thabianum capti fuerunt.
 
 ### De Frederico imperatore.
 
 
-[0512A] {#pl.213.0512a}
+[512A] {#pl.213.512a}
 De Frederico imperatore.
 Anno Domini 1142, Fredericus apud Romanos regnavit annis XXXVII, qui fuit miles strenuus, et magnanimus, mitis, affabilis, illitteratus, sed morali experientia doctus: Qui mores hominum multorum vidit, et urbes. Cujus temporibus multa et varia sequentia evenerunt. Nam eodem anno, scilicet Domini 1152, Medexena capta est a Cremonensibus et Placentinis, penitus et destructa.
 
@@ -1103,24 +1102,24 @@ Haec addit codex Estensis.
 Anno Domini 1153, Ascalona capta est a Christianis, eam Balduino rege, qui quasi alter exstitit Machabaeus, viriliter expugnante. Cui, tempore procedente, proh dolor! viam universae carnis ingresso, et sobolem non relinquenti, cum frater Aimericus succedere debuisset, dilatum est, eo quod propter incestas nuptias excommunicatum non decebat inungi. Igitur affine uxore dimissa, ex qua tamen genuit filium et filiam, Balduinum videlicet, et Sibillam, coronatur in regem, et aliam ducens uxorem, genuit ex ea filiam nomine Isabellam. Hic Aimericus Aegyptios subjugavit, Damascenos saepe contrivit. Qui demum Balduinus suscepit regnum qui, licet ab infantia lepra percussus fines tamen regni Hierosolymitani viriliter conservavit, et Saladinum, Christi fidei inimicum, apud montem Gizardum mirabiliter contrivit; et dum vixit, magnifice triumphavit. Sed dum haec felicia in Hierosolymitano regno per multorum sequentium curricula annorum fiunt, multa infelicia, odibilia Deo, et ab hominibus improbanda in Italico imperio committuntur.
 
 
-[0512C] {#pl.213.0512c}
+[512C] {#pl.213.512c}
 Anno Domini 1154, rex Fredericus primo in Italiam venit, qui civitatem cepit Astensem, turres et muros destruens civitatis. Anno Domini 1153 Anastasius papa IV creatur. Arnoldus haereticus auctoritate Frederici regis comburitur. Terdonam rex idem et Spoletum cepit, et funditus destruxit. Deinde Romam festinans multos subjugavit hostes. Anno Domini 1154, Adrianus papa IV creatur, qui regem Fredericum inunxit, et imperiali diademate coronavit. Imperator autem Romanos impugnavit, nolentes ei fidelitatem et jus debitum exhibere, in quorum acrimoniam et imperialem ultionem Tiburtinum censuit municipium restaurari. Post haec in Alamanniam cum triumpho rediit imperiali, et hospitatus est super fluvium Rheni. Anno Domini 1157, Mediolanenses castrum Papiensium nomine Vegevalum destruxerunt, et Terdonam civitatem reaedificaverunt. Anno Domini 1158 imperator in Italiam rediens, Brixienses impugnavit, Laudam civitatem fundavit, Mediolanum obsedit; sed foedere facto discessit, et regalibus resignatis, pacem cum Lombardis composuit, et legem in Ronchalibus condidit. Anno Domini 1159, turres Placentinorum et munimina urbis destruxit. Eodem anno Cremam cum Cremonensibus obsedit, et VI Kalend. Februarii dissipavit. Eodem quoque anno Obertus Cremonensis episcopus corpus sancti Gregorii martyris transtulit in ecclesiam Sancti Michaelis. His temporibus Alexander papa creatur, qui sub contentione fuit electus cum Octaviano, qui cognominatus est Victor. Quo schismatis in errore defuncto, Guido de Crema Paschalis nominatus accessit; cui similiter in errore defuncto Joannes de Struma, Calixtus agnominatus, in schismate fuit similiter substitutus. Hos tres haeresiarchas imperator manutenuit, et schisma per XVII annos in Ecclesia fovit. Et quia dignum est, quod qui in sordibus est, sordescat adhuc, medio tempore multa mala intulit, multa quoque perpessus est. Anno Domini 1159, cum Mediolanensibus apud Carcanum pugnavit, et utrisque fuit adversa fortuna. Sed anno Domini 1162 Mediolanum cepit et destruxit, inquilinis in quatuor burgis partiens incolatum. Demum in omnibus Lombardiae civitatibus pro sua voluntate constituit potestates. His itaque victoriose peractis in Alamanniam rediit imperator victoriis gloriosus. Tempore procedente Romanis Tusculanum impugnantibus et cancellariis in fortitudinis brachio eam defendentibus, cum Romanorum multa millia cecidissent 21 , anno Domini 1167, festinus imperator venit ad urbem, et Paschalem haeresiarcham apud Sanctum Petrum in sedem apostolicam inthronizavit. Et cum Romani Sancti Petri ecclesiam incastellassent, non perferens patienter, Atrium profanando combussit. Propterea nutu Dei, qui nullum malum praeterit; impunitum, omnes pene suos mortalitate pestilentiae perdidit. Sed contra eum eodem anno 1167 civitates Italiae conspirarunt, Mediolanum reaedificantes. Proh dolor! Etiam illa non fuit exspers conjurationis, quam in summo constituerat aliarum. In se vertit manum, cum pestiferum sibi malleum proprio malleo reincudit. Sed divina ultio 22 , et ultionis augmentum, ut filius patrem, libertus patronum, famulus Dominum, aut quivis, de quo fuerat meritus, praesumendo jamjam hostis improvisus feriat venerandum amicum. Redeuntem igitur Fredericum in patriam, itinere per planitiem intercluso, per abrupta et invia montium transire oportuit, quousque ad Alamannica regna pervenit.
 
 
-[0514A] {#pl.213.0514a}
+[514A] {#pl.213.514a}
 His temporibus fuit presbyter nomine Cremonensis electus, qui licet aliis meritis, et scientia dignus, tamen propter schisma dejectus est. Et ut adimpleatur, quod vulgo in proverbiis dicitur: Cui accidit una non erit illa sola.
 
 ### Adduntur haec in codice Estensi. De Manuele imperatore
 
 
-[0514B] {#pl.213.0514b}
+[514B] {#pl.213.514b}
 Adduntur haec in codice Estensi. De Manuele imperatore
 Eodem anno imperator Manuel Constantinopolitanus maximam Venetorum multitudinem per totam Graeciam dispersorum in unius diei spatio cepit, sicut aves ab absconso venatorio laqueo capiuntur. Eo quod in caeteros Latinos in imperatoris gratiam constitutos insultum zelo invidiae fecerunt, et plagis affectos reliquerant semivivos. Quocirca Veneti cum multitudine magna virorum, et centum galeis Romaniae insulas intrantes quasdam ceperunt. Sed apud Chio hiemantes peste fere omnes mortui sunt. Qui autem superstites redierunt, ducem proprium occiderunt.
 
 ### Sequuntur haec in utroque codice ms
 
 
-[0514C] {#pl.213.0514c}
+[514C] {#pl.213.514c}
 Sequuntur haec in utroque codice ms
 Sequenti anno, scilicet 1168, Lombardi coloniam, vel novam colonorum habitationem facientes, eam ab Alexandro papa Alexandriam vocaverunt. Alii Civitatem Novam; Papienses vero Paleam usque in hodiernum diem appellant. Eodem quoque anno Romani vires resumentes Albanum expugnaverunt, et exspoliantes bonis omnibus, incenderunt.
 
@@ -1131,11 +1130,11 @@ Anno Domini 1172, Christianus archicancellarius, qui erat archiepiscopus Magunti
 ### Haec in utroque codice.
 
 
-[0514D] {#pl.213.0514d}
+[514D] {#pl.213.514d}
 Haec in utroque codice.
 
 
-[0515A] {#pl.213.0515a}
+[515A] {#pl.213.515a}
 Sequenti anno 1169, civitas Cremonae coepit murorum munimine cingi. Demum rediens imperator Italiam anno Domini 1174, Segusiam destruxit, Paleam obsedit, sed non messuit, nec quidquam in horrea reportavit. Eodem anno ad invocationem sancti confessoris Himerii omnipotens Dominus multa mirabilia fecit. Anno Domini 1175, cum Lombardi contra imperatorem apud Castesium congregati fuissent, eos redditis gladiis subjugavit, et in deditionem imperio dignam recepit.
 
 ### Addit codex Estensis.
@@ -1143,20 +1142,20 @@ Addit codex Estensis.
 Circa haec tempora victoriis gloriosis magnificus, quamvis leprosus, Balduinus rex Hierosolymitanus Guilielmo primogenito marchionis Guilielmi de Monteferrato filio sororem suam tradidit in uxorem. Erat enim specie decorus, vir militaris, miles strenuus, virtutibus armatus, viribus approbatus. Cui cum rex infirmus et elephantiosus coronam vellet imponere, Guilielmus renuit, Joppensem tenens jure successorio comitatum; sed in custodia regnum tenuit universum, et filium genuit elegantem nomine Balduinum, qui avunculo rege patreque defunctis, in regem postmodum coronatus est, licet aetate minor; qui in tutela fuit Templariorum. Ad regni tutelam Raymundus comes Tripolitanus a baronibus vocatus est.
 
 
-[0515B] {#pl.213.0515b}
+[515B] {#pl.213.515b}
 Eodem anno fulgur cecidit in ecclesia Cremonensi. Anno Domini 1176, apud Lignianum dimicans exercitus imperatoris a Lombardis vincitur. O rota fortunae, quae nunc humiliat, nunc exaltat! Imo non fortuna, sed Dominus, qui mortificat, et vivificat, deducit ad inferos, et reducit. Dominus pauperem facit et ditat, humiliat, et sublimat (I Reg. II) ; videns igitur imperator, quia non in fortitudine sua roborabitur vir (ibid.) , videns quia Deus exaltat humiles, et deponit potentes (Luc. I) , et considerans quod Ecclesiam suam fundavit supra firmam petram, ut portae inferi non praevaleant adversus eam (Matth. XVI) : anno Domini 1177, humiliavit se sub potenti manu Dei, et pacem composuit apud Venetias cum Alexandro summo pontifice; et cum segregatus fuisset a gremio matris Ecclesiae, reconciliatus est Ecclesiae universali. Ubi et cum Lombardis ad VI annos, et cum rege Siculo ad XV annos treugam fecit 23 . Quo anno Christiani cum Sarracenis ultra mare pugnaverunt et obtinuerunt, quia septem millia Christianorum triginta duo millia discum fecerunt Sarracenorum. Imperator igitur in Alamanniam rediit, et apostolicus Romam adiit, ubi anno Domini 1179, universale concilium celebravit, in quo canones constituit et promulgavit. Et tunc Offredus ordinator meus, vir simplex, mansuetus et Deo devotus Cremonae fuit episcopus. Anno Domini 1181, Lucius papa creatur, qui pro Tusculano Romanos acriter impugnavit.
 
 ### Haec ex codice Estensi.
 
 
-[0516A] {#pl.213.0516a}
+[516A] {#pl.213.516a}
 Haec ex codice Estensi.
 Circa tempora ista Constantinopolitanus imperator marchioni Guilielmo de Monteferrato mandavit, ut unum de suis filiis Constantinopolim mitteret, cui filiam in matrimonio copularet. Tunc temporis Conradus et Bonifacius uxores habebant; Fredericus clericali cingulo militabat, qui postmodum fuit Albensis 24 episcopus; sed magnanimiorem effecit prosapia generis, quam ordo exigeret episcopalis. Misit igitur Constantinopolim aetate minorem adolescentem Raynerium, specie decorum et aspectu venustum, cui Manuel filiam suam Kyramariam in uxorem tradidit, eumque regem Thessalonicae coronavit.
 
 ### De Manuele et Alexio.
 
 
-[0516B] {#pl.213.0516b}
+[516B] {#pl.213.516b}
 De Manuele et Alexio.
 Successit Manueli Constantinopolitano puer Alexius filius ejus, quem post Almaton de principis filia genuit Antiocheni. Hunc, cum duobus regnasset annis, occidit Andronicus, et regnavit tribus annis; qui quoque initiata iniquitate et imperatricem matrem pueri, et Raynerium imperatoris generum cum uxore occidit. Denique multos Graecos nobiles interfecit, sed et plurimos excaecavit.
 
@@ -1167,156 +1166,156 @@ Anno Domini 1185, imperator in Italiam veniens Cremam in odium Cremonensium reae
 ### Haec ex Caesareo Vindobonensi codice.
 
 
-[0516C] {#pl.213.0516c}
+[516C] {#pl.213.516c}
 Haec ex Caesareo Vindobonensi codice.
 Anno Domini 1183, imperator cum Lombardis pacem apud Constantiam fecit. Anno Domini 1184, papa Lucius Veronam venit, qui me anno praecedente subdiaconum ordinaverat, et pro hoc adventu ad imperatorem direxerat. Anno vero Domini 1185, imperator in Italiam rediens Cremam in odium Cremonensium reaedificavit. Quo anno ego Sicardus praesentis operis compilator et scriba, Cremonae, licet indigne, electus sum ad episcopale officium. Eodem quoque anno Urbanus, cardinalis et Mediolanensis archiepiscopus, papa creatur. Eodem quoque anno terrae motus modicus in Italia fuit. Anno Domini 1186, imperator quoddam castrum Cremonensium, quod Manfredi nomine vocabatur, omnino destruxit. Sed auctore Domino per meum ministerium facta est inter imperatorem et cives meos reconciliatio. Anno Domini 1187, Hierusalem a Saladino capta est, et terra Domini ab infidelibus occupata.
 
 ### Haec adjiciuntur in codice Estensi.
 
 
-[0517A] {#pl.213.0517a}
+[517A] {#pl.213.517a}
 Haec adjiciuntur in codice Estensi.
 Causa hujus invasionis fuit iniquitas Christianorum. Cum enim inter Saladinum et Hierosolymitanum regem pax firmata fuisset, eam Christiani jussu Raynaldi principis Montisregalis et domini Vallis Hebron, caravanas Sarracenorum capientes, nequiter violarunt. Alia causa discordia fuit regis Guidonis et Boamundi comitis Tripolitani. Causa vero discordiae fuit invidia vel indignatio, quia Sibilia regina, defuncto marito, Guidoni Pictaviensi nupserat, et, defuncto filio, coronam dederat peregrino praeter ipsius comitis assensum et aliorum baronum. Modus occupationis hic fuit. Saladinus terram ingrediens, primo Tabariam, vel Tiberiadem obsedit. Rex Guido in Mascalia castrametatur. Audi praesagium vicinae cladi indicativum. Cum ea nocte Heraclio patriarchae sub tentorio in matutinis lectio legeretur, locus occurrit de Arca Foederis, quae olim capta fuit a Philisthaeis. Mane facto pugnavit. Comes Tripolitanus aufugit. Rex, et Sancta Crux, et saepe dictus marchio Guilielmus Senior de Monteferrato, qui causa peregrinationis et pro nepotis custodia terram sanctam adierat, caeterique barones unanimiter et populus capiuntur. Christianorum arces superantur, deinde Tabaria capitur. Raynaldus praedictus, actor sceleris, Saladini jussu decollatur; sed et multi alii capite detruncantur. Ad haec et Acon, et Sidon, et Berytus, et Biblum capiuntur. Interea nutu Dei marchio de Monteferrato Conradus a Constantinopoli sepulcrum Domini visitaturus advenit, et cognoscens Acon ab infidelibus occupatum, secundo vento apud Tyrum applicuit, quem cives velut acephali gratanter excipiunt, se, et civitatem ejus moderamini supponentes. Saladinus itaque de Beryto Tyrum accedens, marchionem Guilielmum Conradi patrem, quem bello ceperat, secum adduxit, ut pro redemptione patris redditionem filii haberet et urbis; et per patrem filio significavit, ut pro ipsius et quorumdam aliorum liberatione redderet civitatem. Cui Conradus respondit quod nec unum lapidem civitatis daret. Appropians Saladinus minatus et patrem spiculis transfigendum, et Conradus, se primum sagittam in patrem missurum. O felix impietas, quae pro Christianorum salute patrem telis barbarorum expositum, filiali omissa reverentia, se jactat transfixurum! Sed o memoranda pia impietas, quae amori patris amorem Dei judicat praeferendum! Sed ejusdem patris hortatu patrem reputat contemptibilem, et quasi senem nullo pretio redimendum. Tyro itaque septem diebus obsessa, rediit Saladinus Aconem; indeque subjugatis Neapoli, et Nazareth, Capha, Caesarea Palaestinae, Joppe et Azoto, Gaza simul et Ascalone, aliisque locis Jerusalem aggregatis, eam deditione tributaria subjugavit. Templum Domini prius a Christianis irreverenter profanatum, suo more sanctificans et sanctificatum custodiens; sepulcrum autem Domini, et Bethlehem custodiae Surianorum commisit. Ad haec plus centum Christianorum millia subjugata abire permisit, et illos usque Tripolim perduci. Sed a Tripolitanis et Antiochenis exspoliati pedestres et abjecti Armeniam intraverunt; et usque ad Iconium dispersi, fame, frigore et nuditate justo Dei judicio ad nihilum redacti sunt, luentes poenam, posteaquam polluerunt Dei haereditatem. Et vide quod per Heraclium imperatorem crux fuit recuperata; sed sub Heraclio eodem fuit postea Hierusalem a Machumetinis invasa; et nunc sub Urbano papa recuperata, nunc sub Urbano per eosdem barbaros est subjugata.
 
 
-[0518A] {#pl.213.0518a}
+[518A] {#pl.213.518a}
 Interea magnanimus de Monteferrato Conradus Tyrensis dominus navali bello bis victoriam obtinuerat, et galeas et naves nonnullas, etiam de Aconensi portu Pisanorum auxilio viriliter eductas, et virilius obtentas; et victualia sufficienter civibus conquisierat. Sed et barbacanam fortius construxerat, exspectans victoriosi impetus inimici. Igitur in mense Novembrio Saladinus ad Tyri obsidionem secundam accessit; sed et nocte perveniente murorum Barbacanae quadraginta cubiti corruere. Memores itaque Tyrii Hiericho, plurimum timuerunt. Sed marchio non dormiens, viris ac mulieribus arenam, et lapides in gremiis etiam asportantibus, die proxima per caementarios restauravit. Saladinus arcatores praemisit. Marchio Pisanos Aconem direxit, faciens mulieres in specie virorum muros ascendere, ut civitas populo videretur plena. Redierunt Pisani cum victoria, duas naves conducentes onustas. Impugnavit itaque Saladinus Urbem terra marique, praesertim quia cum crederet marchionem velle pariter et Pisanos aufugere, custodiam galeis indixit, ex quibus quinque captis, viris nobilibus et piratis, armis et victualibus onustis, Saladinus dolore commotus, terrestri bello Barbacanam invasit, impugnans eam petrariis et manganis, gattis, spiculis, sagittis et telis. Cumque nimium marchio gravaretur, suis a navali victoria revocatis, terrestri praelio dimicavit, afficiens Sarracenos multiplici damno sine detrimento suorum. Videns itaque Saladinus, quod navali bello nequaquam proficeret, jussit IX galeas deduci Berytum, quas Christiani viriliter persequentes, usque adeo coarctarunt, quod octo ex illis igne proprio Saladinus comburi fecit agresti, nona littore Sidoniensi confracta. Ergo stolio Saladini destructo, cernens quod in obsidione proficere non valeret, machinis universis combustis, pridie Kalend. Januarii ab obsidione recessit; et in signum moeroris caudam equo proprio, quem equitabat, fecit abscindi, ut sic suos ad vindicandum injuriam incitaret.
 
 ### Sequitur uterque codex.
 
 
-[0518D] {#pl.213.0518d}
+[518D] {#pl.213.518d}
 Sequitur uterque codex.
 Eodem anno portae civitatis Cremonae fuerunt aedificatae. Eodem quoque anno Gregorius apud Ferrariam papa creatur. Hic vir fuit religiosissimus, cujus mundus in maligno positus non fuit praesentia dignus; et ideo cum sedisset vix duobus mensibus, sustulit eum Deus. Hic hortabatur plurimum Christianos crucis signum sumere, et ad recuperandum civitatem Sanctam Hierusalem, crucem et sepulcrum Domini festinare.
 
 
-[0519A] {#pl.213.0519a}
+[519A] {#pl.213.519a}
 Imperator igitur victoriosus Italiam sibi et inter se pacatam relinquens, in Alamanniam rediens, signaculo crucis suscepto, honorabiles nuntios magnanimos ad Saladinum direxit, monens et invitans, ut terram desereret, quam invaserat Christi. Tunc temporis Gregorio successit Clemens in papatu. Nos autem rogatu civium nostrorum in Teutoniam ivimus, ut ab imperatore castrum Manfredi reaedificandi licentiam impetraremus. Sed spe cassata redeuntes, anno Domini 1188, castrum Leonis felicius inchoavimus. Anno vero 1189, Bursam Cremonae, quam fecimus fabricari, ultra mare pro terrae subventione, personis et rebus misimus oneratam.
 
 ### Codex Estensis sequentia interserit. De obsidione Azoti.
 
 
-[0519B] {#pl.213.0519b}
+[519B] {#pl.213.519b}
 Codex Estensis sequentia interserit. De obsidione Azoti.
 Anno Domini 1188, cum Tyrenses lignatum, vel herbulatum exire, Sarracenis occursantibus, non auderent, fame valida coarctati, jussu marchionis stolio navali, cui praeerat Ugo Tiberiadis, Azotum invadunt, ubi admirandum, qui regem Guidonem ceperat, capiunt, Christianos quadraginta de carcere liberantes, et quingentos captivos milites, et pergentes cum immensa pecunia Tyrum, copiam victualium abducunt. Pro hujus admirandi commutatione recuperavit marchio patrem. Ad haec naves peregrinorum adventare coeperunt; sed et Margaritus, regis Siculorum admiratus, Tyro applicuit cum stolio suo, cujus cum Tyrios piratae male tractarent, Tyrum exire compulsi, Tripolim applicuerunt, ubi fame pereuntes poenas promeritas receperunt. Eodem anno Saladinus Tripolim accedens, vidensque se nihil proficere posse, in Antiochenum principatum vertit habenas, subjiciens Gabulum, et Laudiciam, Saonam, et Guardiam, Trapessacum, et Guasconum, et alia plura. Postea reversus in Galilaeam, Belvedere castrum munitissimum, quod fines Jordanis custodiebat, vias Tiberiadis, Neapolim et Nazareth angustabat, per inediam compulit ad deditionem. Ad haec duo comites Guilielmi Siculi regis cum quingentis militibus et quinquaginta galeris, Tyrum applicuerunt. Advenerunt et alii multi quidem peregrini cum venerabili G. archipraesule Ravennatae, Romanae sedis legato. Cum his itaque marchio Sarracenorum Sidonis multitudinem forti manu prostravit. Eodem anno comitem Henricum de Deti magnanimus imperator consuetudine imperiali ad Saladinum direxit, monens et monitans, ut terram desereret, quam invaserat Jesu Christi. mos enim est imperii, ut inimicis bellum indicat, quia nullum occulte bello consuevit invadere.
 
 ### De peregrinatione Ubaldi archiepiscopi cum atiis peregrinis ultra mare.
 
 
-[0520A] {#pl.213.0520a}
+[520A] {#pl.213.520a}
 De peregrinatione Ubaldi archiepiscopi cum atiis peregrinis ultra mare.
 Anno Domini 1189, Ubaldus Pisanus archiepiscopus, similiter apostolicae sedis legatus, et de omni occidentali provincia peregrini Tyrum applicuerunt. Et cum eos Tyrus capere non valeret, inter diversos diversa fuere, usque adeo quod de introitu regis Guidonis a Tripoli venientis in Urbem, et prohibitione marchionis, seditio peperit scandalum et civile bellum. Inter peregrinorum multiplicia vota, Acon eligitur obsidenda. Invadunt igitur eam in mense Augusti, et obsident. Sed et ipsi a Saladino similiter obsidentur. Adeo impugnantur, quod nulla erat eis spes evadendi. Sed ex insperato XL naves applicuerunt, et post eos innumeri milites et barones. Saladinus itaque Christianos diu noctuque sine intermissione affligebat. Propterea marchio, et archiepiscopus Ravennas, qui nec ad obsidionem venerant, nec ad veniendum approbaverant, ab obsessis suppliciter per Nenorensem episcopum, et Thuringiae Langravium, ut ad eorum succursum veniant, invitantur. Venerunt, sed invito marchione, qui Turcorum versutias cognoscebat. Francigenae de se praesumentes, ad pugnam approbant exeundum. Pugnatur, et Templarii, et peregrinorum circiter septem millia prosternuntur. Sequenti die Saladinus fecit corpora eviscerari, et in fluvium ad . . . . exaggerandum, et ad corruptionem aeris et aquae, demergi. Post haec Lombardi marchiones, et comites, et plures quingentis milites applicuerunt, inter quos Bursa Cremonensis, quae Cremonae fuit fabricata, et ultra mare pro terrae sanctae subventione, personis et rebus missis onerata. Ad haec peregrini consilia inierunt, ut Sarracenis prohiberent civitatis ingressum pariter et egressum, qui libere a monte Muscardo patebat. Et cum non invenirentur, qui vellent illic castrametari, marchio ad omnia promptus et audax ibi castrametatus est, ideoque et a Saladino acrius impugnatus. Scopulos itaque jussit incidi marinos, ut portus ibi fieret, vasa Tyrensia recepturus, qui usque in hodiernum diem portus dicitur marchionis. Muniunt se peregrini fossatis ab intus, in circuitu et foris effossis, ut in medio constituti se ab alterutrius facilius tuerentur incursibus. Duces etiam, sive rectores, ut omnis amoveretur controversia, praefecerunt, ut Francigenae suis, et qui de imperio, imperialibus obedirent. Et ecce XLV galeae, quae veniunt ex Aegypto in festo Sancti Stephani, in portu applicant Aconensi. Stupefacti ergo peregrini, terra marive conclusi, elegerunt potius pugnando mori quam sine certamine subjugari. Quos marchio ad praelia doctus exanimes factos sermonibus animat, universis asserens, quod galeas Sarracenorum penitus conculcaret. Adiit itaque Tyrum in modico galeone, quamvis illa nocte centies ad mortem cruciatu ventorum afflictus. Cum itaque Tyriis necessitates exercitus aperuisset, et eos ad armandum galeas animasset, dixerunt: Parati sumus tecum vivere, et in mortem ire. Et ecce marchio in exitu Februarii cum stolio viriliter in portu exstitit Aconensi, exonerans Sarracenorum vasa victualibus onusta pacifice eorumdem: ad haec cum civitas castellis capienda procul dubio superaretur, econtrario castella igne a Sarracenis comburuntur agresti. Sed et duae Sarracenorum galeae navali certamine capiuntur.
 
 ### Pergit uterque codex, sed non paucis variantibus, additisque ex cod. Esten.
 
 
-[0521A] {#pl.213.0521a}
+[521A] {#pl.213.521a}
 Pergit uterque codex, sed non paucis variantibus, additisque ex cod. Esten.
 Eodem anno felicissimus imperator quinque habens filios, Henricum inter caeteros primogenitum, quem fecerat Caesarem, Fredericum Suevorum ducem, Ottonem comitem, Conradum et Philippum ducem, Atheleitam Christo nuptam, se et caeteros cum regno et regalibus Caesari commendavit, et Occidentale relinquens imperium pacatissimum et ordinatum, partes, his comitibus, et hoc, ut scribimus ordine, adiit Orientis 25 . Exiens de Alamannia intravit in Hungariam, ubi dicitur habuisse nonaginta millia pugnatorum, et ab Hungariae rege honorifice receptus Hungariam pertransivit, misitque ad imperatorem Constantinopolitanum, episcopum Monasteriensem et comitem Robertum de Nassau, qui eos detinuit, et tres exercitus ad introitum Bulgariae, ut transitum impedirent, praemisit. Erat autem ibi nemus itineris quatuor dierum, cujus viam arctissimam praeses Bulgariae dissipavit, et in exitu nemoris munitionem faciens, praeparavit se cum exercitibus Caesarem impugnare. Sed nemore magno cum labore et difficultate pertransito, dux Suevorum, qui exercitum praecedebat, munitionem destruxit, et magnam illorum multitudinem interfecit 26 . Demum Graecus imperator maximum Graecorum, et Turcorum exercitum contra Romanum imperatorem direxit, contra quos dux Suevorum filius ejus acriter dimicans eos superavit et fugavit, et intra quaedam moenia recipientes se, maxima vi cepit, et omnes occidit. Duodecim vero Turcos in quadam munitione, ubi se receperant, viriliter resistentes igne cremavit. Tunc Graecus imperator ad Romanum imperatorem misit honorabiles nuntios numero XVI permittens securum transitum et indemnem. Licet igitur magnanimus imperator in vindictam praedictorum, quae nequiter Graecus commiserat imperator, vellet Constantinopolim impugnare, victus tamen consilio principum suadentium, ut ad terram sanctam ad Christianorum festinaret auxilium, obsides petiit, et obtinuit; qui eum Gallipolim perducentes, transitum navigio procuraverunt. Transivit igitur Augusti exercitus quinque diebus; dux prior, pater posterior. Cumque pertransissent 27 venerunt Philadelphiam. Dux Philadelphiae forum negans, ad pugnandum se armavit; sed demum videns non posse resistere, promisit forum, et imperatori cum paucis concessit civitatis introitum. Postmodum propter caristiam contentio fit inter Graecos et Teutonicos. Bellum initur, et absque imperatoris voluntate per duos dies et noctes continuo decertatur. Demum victi Graeci se in civitatis munitionem recipientes pactum inierunt, et forum tolerabile concesserunt, commercia cum funibus in sportis porrigentes, et eodem modo pretia recipientes. Ad haec cum imperator Philadelphiam civitatem exiret, dux ei nuntium pro ducatu concessit, qui exercitum per devia et invia, montana et nemorosa deduxit, ubi victualia per duos dies nullatenus invenerunt 28 . In exitu vero nemoris Graeci quidam et Armeni forum eis pro posse pacifice tribuerunt.
 
 
-[0522C] {#pl.213.0522c}
+[522C] {#pl.213.522c}
 Ad haec Turcomanni de Betia 29 homines agrestes, qui nullius domantur imperio, qui non in moenibus vel municipiis, sed morantur in agris, infinitum et innumerabilem exercitum 30 congregantes, exercitum Christianum noctu dieque per quatuor hebdomadas impugnarunt, ita quod exercitus Christianus semper incedebat armatus. Sed tamen eorum multitudinem interfecit cum quodam admirato, militiae suae magistro. Restanus vero dominus illorum cum magno exercitu in strictura montium transitum prohibebat, dicens, quod non transirent, nisi centum summarios auro et argento oneratos darent. Imperator autem respondit, se libenter dare, sed non nisi menolatum unum. Interim nuntii soldani, qui fraudulenter ducebant eum, dicebant, quod cito intrarent terram soldani, in qua gens illa sibi ulterius non noceret. Tunc quia Deus non dimittit sperantes in se, quidam admiratus, coelesti gratia inspiratus 31 , imperatori adeo fraudem detexit, et praelium mane futurum praedixit; faciensque eum planitiem, in qua intrare coeperat, devitare, eum per montana deduxit. Occurritur in montanis: hinc inde pugnatur; sed cum relictis sarcinis et alimentis, dux de monte viriliter descendisset, descendit et imperator, qui victoriose hostes impugnant, et superant inimicos: in qua pugna dux petra percussus duos dentes amisit. Ab hinc ductores a soldano delegati fugerunt, timentes ne detectae fraudis imperator faceret ultionem. Christianus vero exercitus confisus in Domino, qui deduxit Israel per desertum, quindecim diebus per quamdam planitiem progressus, carnem equinam comederunt. Agrestes vero Turci, de quibus praediximus, eos fame defecisse penitus existimantes, rursus in bellum assurgunt prope civitatem Pholomenam magna manu militum peditumve caterva, quos invictissimus imperator devicit. Et cum maxima multitudo se in quadam clausura coacti recepissent, combusserunt Teutonici universos; et extunc agrestes illi Turcomanni non fuerunt exercitum ulterius persecuti 32 . Sed altera die Melectinus soldani filius venit obviam cum exercitu, et ad imperatorem misit nuntios, dicens: Revertere: quid enim facere putas, cum habeam plura vexilla quam tu milites? Et cum pervenisset imperator ad quemdam pontem Turci fugerunt ante et retro. Sed dux anteriores devicit, et imperator posteriores in parte maxima interfecit; et sic pontem exercitus pertransivit universus. Demum maxima et infinita Turcorum multitudo ex omni parte circuunt exercitum Christianorum, ita quod eundo per quatuor hebdomadas die noctuque acriter impugnabant, et Christianis praeter carnes equinas victualia deficiebant. Cumque non invenissent aquam per diem et noctem, Turco quodam capto docente, aquam salsam sitibundi et famelici repererunt. Altera vero die castrametati sunt in viridario leonii, civitatis Isauriae, unde soldanus imperatori mandaverat, quod male intraverat terram suam. Imperator autem remisit quaerens, si forum tribueret, an non. Soldanus respondit, se daturum; sed cum nimis carum offerret, Christiani se ad pugnandum armarunt. Et cum feria sexta Quatuor Temporum immineret, Godefredus Herbipolensis episcopus asseverans se vidisse beatum Georgium contra hostes pro Christianis fortiter propugnantem, indicta pugna, et carnium edendarum data licentia, processerunt ad bellum. Et dux quidem civitatem expugnans, eam viriliter obtinuit, et fere omnes rebelles occidit. Imperator quoque 33 filium soldani post terga pugnantem vicit, ac ex eis innumerabilem multitudinem interfecit.
 
 
-[0524B] {#pl.213.0524b}
+[524B] {#pl.213.524b}
 Urbe capta potenter, soldanus se in munitionem fortissimam, quae erat in Urbe, recipiens, misit ad imperatorem dicens, se velle forum dare, et quidquid vellet recipere. Imperator obsides petiit, et propter fetorem cadaverum (erant enim domus et viae cadaveribus plenae) ab Urbe descendens in pomoeriis castrametatus est. Dedit itaque soldanus obsides, dedit et forum et victualia equorum. Sed quoniam equos ipse nimium caros vendere satagebat, equum pro centum marchis videlicet offerentes, a Teutonicis econtra dolum dolo compensantibus pro marcha Ferronem recipiebant. Quod audiens soldanus, misit ad imperatorem conquerens, quod sui pretio deciperentur. Cui respondit imperator: Si bonum forum darent bonam acciperent marcham. Constituti sunt igitur hinc inde justitiarii taxatores. Ad haec procedens Christianus exercitus a quibusdam agrestibus Turcomannis, qui non sunt de potestate soldani, multas pertulit molestias, quousque 34 ad Armeniae montana pervenit. In montibus autem Armeniae Graecos et Armenos invenit forum alacriter exhibentes. De montibus vero descendens Calephi flumen reperit, per cujus ripam duobus diebus progressus, tertia luce pausavit in locis amoenis.
 
 
-[0525A] {#pl.213.0525a}
+[525A] {#pl.213.525a}
 Et cum esset aestus magnus valde, imperator in flumen descendit cum duobus militibus, volens se balneare; cumque natare coepisset, demersus est. Proh dolor! En humidum suffocat elementum, quem ignea bella nequiverunt vincere: invictus duritiae ferri, fluidi mollitie vincitur elementi. Portantes igitur eum ad civitatem Salaphim, aromatibus condiderunt. Et Duce super exercitu constituto domino, pervenerunt Tharsum. Deinde Levoni de Montanis obviantes, ab eo magnifice recepti, et cum triumpho magno ad civitatem Mamistriam sunt deducti; ubi cum dux infirmaretur, visitavit eum Catholicus Armeniensis. Deinde profecti sunt Thegio; deinde per quamdam Portae stricturam venerunt ad castrum, quod Gastorium nominatur, quod cum a Saladino detineretur, Christianus exercitus a sagittariis impeditus est. Et tunc patriarcha et princeps Antiochiae occurrentes, ducem et exercitum cum triumpho Antiochiam deduxerunt. 35 Ubi de consilio principis et patriarchae moram fecit, quousque marchionem Conradum de Monteferrato ad se vocaret, qui tunc in Aconensi erat obsidione. Qui, vocatione audita, baronum communicato consilio, Antiochiam festinus adivit, transiens per Tyrum, ubi comitem Henricum de Campania tunc applicantem maximo suscepit honore. Transiensque per Tripolim viduas et orphanos et nobiles auro et argento sustentavit egenos. Et applicans ad Portam Sancti Simeonis, a patriarcha et principe et duce magno cum triumpho receptus, civitatem ingressus est. Cui se et exercitum dux omnino commisit paternis asseverans obedire velle praeceptis. Audiens hoc Saladinus, misit exercitum sub Rachaadino fratre et Mirrhalino filio militantem, ut districtum occuparet Baruti. Quod dux et marchio percipientes, ad Aconensem obsidionem navigio pervenerunt. Quis fuerit, quantusque marchio Conradus, retro seriem percurramus. Guillelmus itaque, marchio Montisferrati, uxorem accepit dominam sororem domini Conradi regis Romanorum, et domini Frederici ducis Suevorum, de qua genuit filios quinque, Guillelmum Spadam-Longam, Conradum, Bonifacium, Fredericum et Reynerium. Iste fuit ordo nativitatis eorum, quorum diversa fuerunt dona fortunae. Nam Guillelmum Spendetorem, virum militarem, viribus armatum, virtutibus approbatum, patriarcha et rex Hierosolymitanus, et ejus regni principes astruerunt, ut regis sororem acciperet in uxorem. Et cum rex infirmus nomine Baldoinus ei coronam vellet imponere, Guillelmus coronam renuit; sed in custodia regnum tenuit universum; et filium forma genuit elegantem qui, avunculo rege patreque defunctis, in regem coronatus est, licet aetate minor, cujus custodiam mater regia diligenter observabat. Ad haec Emmanuel imperator Constantinopolitanus majori Guillelmo, scilicet marchioni, mandavit, ut unum de filiis suis Constantinopolim destinaret, filiam suam, et regnum Salonich accepturum. Quia ergo Conradus, et Bonifacius uxores habebant, Fredericus clericali cingulo militabat, Raynerium adolescentem decorum aspectu Constantinopolim misit, qui promissam imperialem filiam pariter cum Salonicensi corona suscepit. Sed modico tempore diademate regali fruentes ambo de hoc saeculo migraverunt. Fredericus vero praedicti marchionis filius Albensis 36 fuit episcopus, quem magnanimiorem effecit prosapia generis, quam ordo exigeret episcopalis. Nunc de Conrado historiam prosequamur.
 
 ### Subsequuntur haec in codice Estensi.
 
 
-[0527A] {#pl.213.0527a}
+[527A] {#pl.213.527a}
 Subsequuntur haec in codice Estensi.
 Et in Septembrio mense, in campo Aconis Theotonici castrametati sunt; tuncque archiepiscopus Cantuariensis applicuit. Deinde Christiani castra exeuntes dimicantes proposuerunt, et Saladinum, more Lombardorum vexillum in carrocia deducentem, usque Saphoream et Recortanam, ubi Aconis fluvius oritur, insecuti sunt; cum de loco ad eorum insecutionem castra mutaverint, postmodum ac campum illaesi reversi sunt. Adveniente Novembrio mense valida fames Christianos invasit, ut carnes equinas, charissimis emptas commerciis, edere arctarentur, sicque per totam hiemem fame, frigore, gladio macerantur. Tuncque Isabella, quondam regis Aymerici filia, regni haereditatem, sorore defuncta, jure successorio petens a Sighifredo Turonensi, cui nupsit, episcoporum sententia separata est, quam barones marchioni matrimonio copulantes, eum in regem et dominum elegerunt. Hic igitur ut largus et magnanimus et galeas in mari tenuit, et exercitum frumento et hordeo refocillavit adveniente, XL navibus commerciis applicantibus. Modius una die a centum Bisanciis ad octo descendit, et in contiguo declinavit usque ad annum.
 
 ### De Philippo comite Flandriae, et de rege Francorum, et duce Burgundiae, et comite de Niverte, et comite de Baro, et aliis gestis.
 
 
-[0527C] {#pl.213.0527c}
+[527C] {#pl.213.527c}
 De Philippo comite Flandriae, et de rege Francorum, et duce Burgundiae, et comite de Niverte, et comite de Baro, et aliis gestis.
 Anno Domini 1191, Philippus comes Flandriae, et postea rex Francorum et dux Burgundiae, comes de Nivers et comes de Baro venerunt. Rex igitur ante turrim Maledictam castra regalia fixit, et palatium lapideum fabricavit, Malvicinum rationabiliter appellatum, ut Maledicta turris mali vicinitate palatii lapidum ictibus verum sui nominis sortiretur effectum. Mangana erigi fecit, Gattos et Cletas apparari, et propter ignem agrestem laminis plumbeis operiri. Comite vero Flandriarum in brevi defuncto, rex a Flandrensibus fidelitate recepta, turri Maledictae frequentius Manganis maledixit, et civitatem Acriam acrius impugnavit. Nam instrumentis ejus combustis omnibus, ad jussum regis vehementer irati peregrini scalis appositis ascendunt muros, sed angustia caloris et fumi denique depelluntur. Albericus autem marescalcus regalis intra moenia urbana descendens, sicut leo rugiens saeviebat, et cum bipenni, quae et ascia nominatur, plurimos unus occidens, occisus est. Cujus caput a Sarracenis ad collegas Mangano pro saxo trajicitur. Muro perforato, duo Sarraceni civitatem egressi postularunt in Christi nomine baptizari, qui renati, fideles in operibus inventi sunt. Mangana marchione praeside reparantur, qui regi tradidit Tyrum, observans quod promiserat, se scilicet coronato primitus venienti de civitate omnifarie redditurum. Rex autem suis hominibus communivit. Interea Richardus rex Anglorum sibi Cyprum insulam subjugavit; Isaachium, qui se imperatorem nominabat, capiens, et immensas divitias et victualia et animalia deducens. Qui a Cypro pelago sulcans, navem Sarracenorum a Beryto proficiscentem, et Aconem properantem invenit, in qua erant septingenti viri ad bella fortissimi cum sufficientia stipendiorum, et omni genere armorum, et igne agresti, et serpentibus, et crocodilis, et internecioni nequiter deputatis. Hanc igitur cum viginti quatuor galeis, cum quibus in retroguardia suarum navium accedebat, impugnavit ter et quater cum magno detrimento suorum. Post haec regis improperiis et blandimentis, minis et praemiis promissis armantur, et navem impugnando perforant, et submergunt, duobus e naufragio tantum superstitibus reservatis; quorum unum, cum venisset in campum, ad Saladinum, alterum misit in urbem. Ad haec rex Francorum, licet rege Angliae dissentiente, pugnam indixit. Pugnatur et muri securi inciduntur, Sarracenis Saladino mandantibus, ut in eorum succursum studeat accelerare. Adveniente nocte marchioni custodia denegatur, a que Mostubus consensu regis Franciae de colloquio datam securitatem accepit. Adveniente die coram regibus, aliisque baronibus colloquium celebratur, in quo Mostubus civitatem reddere cum omnibus rebus, dummodo personae abire permitterentur illaesae promisit; Christiani vero sanctam crucem, captivos omnes, et regnum repetunt universum. Mostubus Saladinum asserit consulendum. Obsidibus ergo datis consulitur; qui promisit crucem reddere pariter et Aconem, mille quingentos Christianos, et centum milites, et ducenta millia Bizantiorum.
 
 
-[0528C] {#pl.213.0528c}
+[528C] {#pl.213.528c}
 Dum haec agerentur, rex Angliae murum aggreditur. Per deditionem civitas obtinetur IV Idus Julii, anno Domini 1191; positisque a regibus in portis custodibus, solis Francigenis et Anglicis patebat ingressus, caeteris sive de Romano imperio, sive aliunde, licet per biennium laborassent, opprobriose rejectis. Nam intrare volentibus, colaphis et verberibus caedebantur. Sed et tredecim ex * polinis pede truncati sunt. Cum igitur prope quinquaginta millia hominum praeter mulieres et parvulos et aliorum multitudinem, quae vix numerari poterat, et ampullas ignis agrestis, et galeas cum Salandris, et galeonibus septuaginta, et caeteras divitias, quarum non est numerus, reges in suis manibus habuissent, inter se omnia diviserunt. Judicet Ecclesia, et secutura posteritas, si quae sanguine caeterorum, et hiemalibus fuerant parta laboribus, decuerit culmen regalis honoris ad suas manus omnino devolvere, qui non erubescebant vix tribus mensibus insudasse. Non enim sibi victoriam, sed Domino ascribere debuerunt. Sed cum sibi ascribere praesumpsissent, reminisci debuerant aliorum, quorum ossa campus sanctus incinerat, vel praesens vita libera tolerabat. Nam archiepiscopus Ravennas, Langravius Thuringiae, Fredericus dux Suevorum, et multi de imperio comites et barones in Domino mortui fuerunt; sed et universitatis defunctorum numerus peste, fame, gladio pereuntium est incertus. Haud tantum dubium est, quod in obsidione ferme praeter principes, ducenta millia hoc saeculo migraverunt. Ad haec rex Franciae conabatur marchionem in regem promovere; rex Angliae Guidonem restituere. Demum interposita pactione Tyrus, Sidon, et Baruth marchioni cum medietate Ascalonis et Joppae jure successorio pervenerunt. Praeterea medietas Aconis et totius regni acquisiti et acquirendi alia Guidonis; sic tamen in vita alterius, quod neuter diademate uteretur. Post haec rex Franciae assoldatis pro se quingentis militibus et armis, quae sibi obvenerant, templo et hospitali, et marchioni distributis, repatriavit cum opprobrii tamen immenso ubique in faciem acclamato: Vah, qui fugis, et terram Domini derelinquis! Rex autem Angliae, cum pecunia promissa non solveretur, captivos omnes contra fas et licitum interfecit, qui debuerant potius servari, et in servitutem redigi, praeter Monostobium et Carcosam, et quosdam alios milites, quos pro pecunia relaxavit. Verumtamen Saladinus Christianis captivis malum pro malo non reddidit. Rex Angliae exinde terra marique recuperat Capham, et Caesaream; et cum accessisset Azotum, Jacobus de Avena occiditur. Deinde Joppem proficiscentes in Rama, Lydda, Turone militum, et Berthenubilo hiemantes, Ascalonem accedunt, et videntes muros diruptos, fleverunt super illam, muros et turres in brevi reaedificantes. Interim inter regem Angliae et ducem Burgundiae, caeterosque barones Franciae, discordia vehemens orta est, eo quod vilipendit eos. Redeunt ergo Tyrum, progredientes ad marchionem, et cum eis quingenti electi milites; cum quibus Sarracenorum casalia cursitando plurimum proficiebant.
 
 ### Progrediuntur hic ambo codices. De Henrico VI imperatore.
 
 
-[0529D] {#pl.213.0529d}
+[529D] {#pl.213.529d}
 Progrediuntur hic ambo codices. De Henrico VI imperatore.
 Anno Domini 1190 Henricus VI, Frederici I filius, apud Romanos regnavit post patrem annis VII. 37 Hunc Coelestinus papa, qui Clementi successerat, unxit Anno 1191, et imperiali diademate coronavit. Eodem anno imperator apostolico dedit Tusculanum, et apostolicus Romanis. Romani vero civitatem destruxerunt et arcem, Tusculanos alios excaecantes, et alios deformiter mutilantes. Eodem anno imperator cum Augusta nomine Constantia, filia quondam Rogerii regis Siculi 38 , in Apuliam descendit, ut regnum sibi, quod jure successorio 39 debebatur, et quidam regulus invaserat, obtineret. Sed Augustam quidam pirata nomine Margaritus apud Salernum capiens, eam regalem ad urbem, Panormum scilicet, usque deducens, honestate Augusta dignissima conservavit. Imperator vero Neapolim obsidens pene suis omnibus pestilentiae morte peremptis 40 , vix in Alamanniam reversus est. Eodem anno fuit infortunium, quod Malamort a Cremonensibus appellatur, eo quod apud civitatem Pergamensium tuentes castrum contra Brixienses cum Pergamensibus congregati, divino judicio in se ruentes alii in oleo praecipitantes, alii capti, mutilatique, alii mortui sunt. Sed captos rediens de Apulia imperator e carcere liberavit. Eodem anno imperator Cremonensibus Cremam concessit, et privilegio confirmavit. Eodem anno rex Franciae et rex Angliae cum mare transissent, Acharonem ab infidelibus occupatam, et diu a Christianis obsessam, viriliter impugnando ceperunt. Posteaque rex Angliae cum Saladino pugnavit, et Ascalonem destruxit. Qui quoque, cum mare transisset, in Sicilia quasdam civitates in deditionem receperat, insulam Cypri triumphaliter obtinuerat, et naves Saladini submerserat plenas serpentibus internecioni Christianorum nequiter deputatis. Eodem quoque anno Conradus marchio ab assassinis occisus est, vir militaris, et in re militari peritus, cautus et strenuus, fortis et audax, superbus, magnanimus et devotus, humillimus. Anno 1192, imperator regem Angliae peregrino habitu redeuntem, a duce Austriae captum, detinuit in custodia, eo quod contra eum praesconsisse ( sic ) quaedam in regno Siciliae videretur, et necem Conradi marchionis credebatur nequiter machinatus.
 
 ### In codice Estensi haec adduntur. De rege Angliae et aliis gestis, quae fuerunt suo tempore.
 
 
-[0530C] {#pl.213.0530c}
+[530C] {#pl.213.530c}
 In codice Estensi haec adduntur. De rege Angliae et aliis gestis, quae fuerunt suo tempore.
 Anno Domini 1192, rex Angliae apud Ascalonem de reditu suo et regimine terrae sollicitus, ab universo quaesivit exercitu, cui terram committeret conquisitam securius, et conquirendam. Post vota diversa, quidam namque Guidonem inunctum, quidam marchionem invictum, quidam comitem Campaniae praeferebant, marchio eligitur, et in facie exercitus approbatur. Igitur a rege citatur, ut properet, regales infulas accepturus et sceptra. Octavo Kal. Maii litterae praesentantur. Eodem die ab assassinis occiditur, clamantibus: Non eris marchio! non eris rex! quorum unus combustus est; alius, cum decoriaretur, confessus est, se a sene domino suo transmissum hoc fecisse imperio regis Angliae. Tertia die comiti Henrico illuc venienti uxor gravida copulatur invita. Redit festinus Acon, civitatem obtinuit, et ingressum Guidoni prohibuit. Itaque rex Guidoni Cypricum tradidit regnum, viginti Byzantiorum millibus emptum. Post haec Joppem obsedit Saladinus, in qua patriarcha Rodulphus electus treguas obtinuit a Saladino, qui si usque ad biduum non haberet succursum, redderet municipium; et cum alium non haberet, se ipsum pro ovibus obsidem dedit. Duobus diebus transactis rex navigio cum Pisanis applicuit, et Sarracenos castrum expugnantes viriliter exterminavit, cui equus a castellano paratur. Hunc solum militem pedites comitantur, et extra civitatem in Turcorum faciem castrametatur. Stupent Turci unius militis incursione fugati. Timuerunt plurimum Turci, ne rex tam ferus invadere velit Aegyptum. Igitur utroque exercitu fugato ad triennium treguae pro induciis componuntur, Ascalone destruenda, et a parte neutra possidenda. Sed et in hoc rex peccavit, quia patriarcham obsidem compeditum non liberavit. Adeunt igitur Christiani sepulcrum, et inveniunt ibi Aethiopem nudum in Christianorum ignominiam oblationum libamina colligentem. Rex autem sub manu perfidi constitutum sepulcrum accedere noluit adoratum, sed festinavit ad reditum. Cum de morte marchionis suspectus haberetur, sub habitu ministri Templariorum et Hospitaliorum usque in Austriam, suis aliunde remissis, pervenit incolumis. Ubi, dum gallinas assaret, deprehenditur, capitur, et duci Austriae praesentatur. Audiens igitur imperator regem Angliae servili habitu redeuntem a duce Austriae captum, eum detinuit in custodia, eo quod contra eum praesumpsisse quaedam in regno Siciliae videretur, et necem Conradi marchionis credebatur nequiter machinatus. Denique ipsum pactione sibi placita relaxavit.
 
 ### Progreditur uterque codex.
 
 
-[0531C] {#pl.213.0531c}
+[531C] {#pl.213.531c}
 Progreditur uterque codex.
 Anno Domini 1194, imperator in Italiam rediens, et ad inferiora descendens, Apuliam, et Calabriam, et Siciliam subjugavit, et omnia potenter obtinens bona terrae in Alamanniam, thesaurosque regni portavit, Margaritum 41 excaecans ipsum, et quos voluit captivavit. Anno Domini 1196, corpora sanctorum martyris Archelai et confessoris Himerii in arca lapidea posuimus, altare XVII Kalend. Julii consecrantes, et processionem solemniter cum CXXX vexillis ecclesiasticis facientes. Anno Domini 1197, reversus imperator in Italiam, in Sicilia mortuus est et sepultus. His temporibus quidam exstitit Joachim Apulus abbas, qui spiritum habuit prophetandi, et prophetavit de morte imperatoris Henrici, et futura desolatione Siculi regni, et defectu Romani imperii: quo manifestissime declaratum est. Nam regnum Siciliae multo tempore est perturbatum, et imperium per schisma divisum.
 
 
-[0532A] {#pl.213.0532a}
+[532A] {#pl.213.532a}
 ( In margine codicis Caesarei a recentiore quodam apposita est haec adnotatio: « Plus dixisset hic auctor si vixisset et vidisset depositionem Frederici, et successus strenuos regis Caroli in regno Siciliae. » )
 
 
-[0532B] {#pl.213.0532b}
+[532B] {#pl.213.532b}
 Eodem anno castrum Jovis-altae, quod a primo lapide inchoavimus ad honorem et utilitatem palatii Cremonensis, feliciter consummavimus.
 Anno Domini 1198 42 , facta est in regno de imperatoris electione seditio. Nam imperator Henricus pupillum de Augusta relinquens, a principibus obtinuerat de pupillo electionem, et jam pupillo fecerant fidelitatem. Inter Philippum quoque Frederici filium, Henrici fratrem, patruumque pupilli, nec non et Ottonem ducis quondam Henrici Saxoniae filium, ad imperium aspirantes, in Teutonicorum regione certatur; nam et uterque a principibus electus est. His temporibus Innocentius papa creatur, qui ut pupillo esset adjutor, et Ecclesiae jura defenderet, adversus quemdam Marquoardum, qui se quoque pupilli jura tueri, nescio quo spiritu, fatebatur, utroque gladio dimicans, eum viribus debilitavit. Sed tamen adhuc Apulia, Calabria et Sicilia vario voto vacillarunt. In Alamannia quoque varietas fuit votorum; sed concertantium nec aequa justitia, nec aequa potestas votorum. His quoque temporibus fuit quidam Cremonae vir simplex, fidelis plurimum, et devotus, nomine Homobonus, ad cujus obitum, et ejus intercessione Dominus huic mundo multa miracula declaravit. Eapropter 43 peregre proficiscens, praesentiam summi pontificis adii, et canonizationem, quam petebam, obtinui. Anno Domini 1199, Mediolanenses et Placentini venerunt ad burgum Sancti Domnini, et postmodum ad Castrum Novum in faucibus; adversam suam jacturam dolentes reversi sunt. Sed Veronenses Mantuanos discumfecerunt, ex eis innumeram multitudinem captivantes. Anno Domini 1200, Mediolanenses et Brixienses obsederunt castrum Suncini, sed evanuerunt in superbia sua. Nam Papienses discumfecerunt Mediolanensium exercitum ad Rosatum, Cremonenses et Placentinos ad Sanctum Andream juxta Bussetum. Eodem anno facta est inter Cremonenses et Mantuanos, inter quos diu seditio fuit, pax et concordia, et obsequiorum in osculo pacis vicissitudo. Sed inter milites Brixienses, et plebem, quam Bruzellam appellant, civilis discordia orta est, eis plurimum utrisque damnosa. Nam, teste Domino, omne regnum in se divisum desolabitur, et domus super domum cadet. Bruzella quippe partem militum dissipavit. Milites autem cum Cremonensibus confoederati sunt; et plebeios, quibus comes Narrisius praeerat, arctaverunt. Romani vero Bitervienses in forti brachio subjugarunt.
 
 
-[0533B] {#pl.213.0533b}
+[533B] {#pl.213.533b}
 Anno Domini 1201, Cremonenses cum Brixiensibus congregati militibus, Bruzellam Brixiensium captivarunt, eorumque currum in forum, seu plateam Cremonensium deduxerunt. Deinde facta est pax inter Cremonenses, Pergamenses, Comenses et Brixienses, inter quos fuerat tanta seditio, quod nec gladio parcerent, nec incendio. Sicut enim multa mala oriuntur ex bonis nuntiis, sic Deus ex malo elicit aliquod bonum. Eodem anno Mediolanenses ceperunt castrum Papiensium, Regenale dictum. Anno Domini 1202, inter Cremonenses et Placentinos pacis foedera componuntur. Quo anno quasi Jubilaeo fere in tota Lombardia treugae vinculantur in lustro. In quo lustro 44 maximus fuit motus peregrinorum euntium ultra mare. Inter quos fuere praecipui Balduinus comes Flandrensis, et Ludovicus comes Blesensis, et Bonifacius marchio Montis-ferrati, qui omnes apud Venetias congregati convenientes, Zadram municipium Venetis nimis infestum destruxerunt. Interea filius imperatoris Isachii, de carcere liberatus, Philippum, cognatum suum, regem Alamanniae adiit, supplicans, ut sibi auxilium impertiret. Anno 45 Domini 1203 dux Venetorum, caeterique barones adolescentem Alexium unanimiter assumentes ad Illyricum pervenerunt. Et primo Duratium puero subjugarunt, caeterisque maritimis subjugatis Constantinopolim pervenerunt. Interea in Venetos, caeterosque Latinos Constantinopoli morantes Graecorum et Warangorum desaevit atrocitas, eos impugnans, capiens et occidens. Cum cives admoniti legitimum dominum recipere recusarent, irruentes Latini viriliter in urbem ipsam, ceperunt, et palatium obsederunt, et comprehenderunt 46 . Deinde capta urbe et populata ex magna parte, et combusta, tyrannus effugit Isachius; restituitur et Alexius adolescens, in mense Julio in ecclesia Sanctae Sophiae magnifice coronatur. Postea cum Graeci Latinos publice injuriis multis afficerent, et privatim occiderent, Latini urbem combusserunt, et praedam maximam exportaverunt. Ad haec cum se tyrannus Andrinopolim recepisset, imperator juvenis collecto exercitu cum baronibus eum fugavit, et Thraciam sibi subjugavit. Sed cum peregrini magnis remunerandi promissis instarent, beneficiorum ingratus, clam et palam beneficis adversatur. Igitur inter eum et Latinos zizaniis seminatis, Graeci habentes eum exosum, quemdam Constantium 47 imperatorem efficiunt. Populus autem Alexium Mursuflium coronavit, in qua contentione praepotens fuit Alexius ille Mursuflius. Adolescens vero Alexius cum vix regnasset mensibus VII 48 suffocatur; pater ejus Isachius moritur. Mursuflius tyrannus de solutione pecuniale a peregrinis impetitus, solvere diffitetur. Quapropter Veneti pariter et peregrini civitatem unanimiter aggrediuntur, universam regionem in circuitu depopulantur, et Mursuflium quadam die, dum in nemorosis lateret insidiis, effugant, fratrem ejus, et vexillum, et iconam regiam capientes.
 
 ### Adduntur et haec alia in cod. Estensi.
 
 
-[0535A] {#pl.213.0535a}
+[535A] {#pl.213.535a}
 Adduntur et haec alia in cod. Estensi.
 Econtra de suis Graeci viribus praesumentes, linguae potius contumeliis armati quam audacia cordi [cordis?], rebellant. Eodem anno rex Armeniae Antiochiam obsedit, et licet eam cum exercitu in troierit, non tamen obtinuit. Eodem anno magister Petrus cardinalis apostolicae sedis legatus apud . . . . Ciliciae municipium Armeno Catholico, et XIV episcopis mitras et baculum, me praesente, in praesentia regis Armeni tribuit pastoralem, recipiens ab eo debitam Sanctae Romanae Ecclesiae fidelitatem.
 
 
-[0535B] {#pl.213.0535b}
+[535B] {#pl.213.535b}
 Anno Domini 1204, Graecorum verbis contumeliosis, et superbia increbrescente, Veneti ad bellum cum baronibus accinguntur, et urbem aggressi salo soloque viritim excertant; machinis, telis et spiculis a Graecis resistitur; sed fatiscentibus eis, a militibus impetuose itur in urbem. Murzuflius in fugam vertitur. Alius ad imperium, scilicet Ascari, a civibus infatuatis eligitur. Sed adveniente luce a Latinis Blacherna et Bucca-Leonum palatia occupantur. Quid plura? Graecorum strage data, gens illa spiritu consilii destituta, quondam prudentiae filia, nunc sine prudentia, sicut pulvis disperiit, sicut fumus evanuit, sicut fenum exaruit; et Latinorum gens urbem Constantinopolitanam in mense Aprili victoriose obtinuit. Ad haec barones Balduinum Flandriae comitem in imperatorem diademate coronarunt, Venetis cum Januensibus votis conniventibus imperium sortientes. Nam quarta imperatoriae majestati tribuitur, quartarum medietas cessit Venetis, et caetera peregrinis. Bonifacius vero marchio, qui Margaritam imperatricem, quondam Isachii, sororem Aymerici regis Hungari, sibi in matrimonio copulavit, Thessalonicam vindicavit. Murzuflius autem Alexium tyrannum adiens, et intendens bellum blanditiis, et alicujus spei seducere verbis, lumine privatus est; rediensque ad urbem, a Latinis misericordiam impetravit. Sed cum rursus proditionis moliretur insidias, de Columna Tauri per sententiam praecipitatus est, ut sicut praesumpserat ascendere in altum, sic de alto rueret in praecipitium. Ascari quoque trans Hellespontum fugato, Latini victoriosi fere monarchiam Graecorum abtinebant.
 
 ### Haec eadem in Caesareo Vindobonensi codice ita describuntur.
 
 
-[0535D] {#pl.213.0535d}
+[535D] {#pl.213.535d}
 Haec eadem in Caesareo Vindobonensi codice ita describuntur.
 Anno Domini 1254, Veneti cum baronibus ceperunt urbem Constantinopolim. Mursuflius, qui se imperatorem putabat, fugit de urbe. Alius ad imperium, scilicet Astari, a civibus facilius eligitur. Sed veniente luce, a Latinis Blacherna et Buccaleonum palatia occupantur. Quare plurima Graecorum strage data multorum, gens Latinorum urbem Constantinianam in mense Aprili victoriose obtinuit. Ad haec barones Balduinum, Flandriae comitem, imperatorem diademate coronarunt, votis convenientibus imperium sortientes. Nam quarta cessit imperatoriae majestati, trium quartarum medietas cessit Venetis, et caetera peregrinis. Marchio vero Bonifacius obtinuit Thessalonicam. Mursuflius autem Alexium tyrannum adiens, et intendens aliquos seducere, lumine privatus, rediensque in urbem a Latinis veniam impetravit. Sed rursus cum proditionis moliretur insidias, de Columna Tauri praecipitatus est. Astari quoque trans Hellespontum fugato, Latini victores fere totam Graecorum monarchiam obtinebant. Eodem anno Graeci quoque excitati, Latinis expulsis, se in Andrinopolim receperunt.
 
 ### Quae sequuntur, habet Estensis codex.
 
 
-[0536B] {#pl.213.0536b}
+[536B] {#pl.213.536b}
 Quae sequuntur, habet Estensis codex.
 Adimpleta est prophetia, quam mathematicus quidam praedixit Achivus: Gaudete septem montes, sed non mille annos: nondum enim a Constantino millesimus advenerat annus, quando Septem-solium, id est Constantinopolis, a summo gaudio tristitiae ruit ad ima. Eodem anno cometa magna aerem illustravit. Eodem anno venerabiles viri domnus Soffredus, et magister Petrus, presbyteri cardinales, apostolicae sedis legati, de Syria Constantinopolim adiverunt, ubi ab imperatore, civibusque Latinis, et Graecis apud Sanctam Sophiam honorifice recepti fuerunt. Qui ibidem spiritualia negotia tam inter Graecos quam Latinos, diffinierunt. Et divina officia, me assistente, solemniter celebrantur. Nam et ego ad mandatum praedicti cardinalis magistri Petri in Sabbato quatuor temporum ante Nativitatem Domini in templo Sanctae Sophiae solemniter ordines celebravi. Quia et ipse pro amore Domini crucifixi peregrinans in Syriam, sicut prius, ut ei assisterem, in Armeniam, sic et post in Graeciam fueram comitatus eumdem. Eodem anno Graeci excitati quasi se, Latinis expulsis, in Andrinopolim receperunt.
 
 ### Pergit uterque codex.
 
 
-[0536C] {#pl.213.0536c}
+[536C] {#pl.213.536c}
 Pergit uterque codex.
 
 
-[0536D] {#pl.213.0536d}
+[536D] {#pl.213.536d}
 Anno Domini 1205, Balduinus imperator Constantinopolitanus Graecos in Andrinopoli congregatos obsedit. Sed a Blatis forinsecus congregatis et Cumanis ipse imperator cum quibusdam baronibus suis captus est et occisus 49 . Exercitus autem illaesus reversus est Constantinopolim, cui praefuit Henricus frater imperatoris, duce Venetiae jam mortuo. Marchio quoque Bonifacius, qui regnavit in Thessalonica, a Graecis et Blatis multa passus est. Fuit hoc anno Graecis arridens et blanda, sed Latinis adversa fortuna.
 
 ### Prosequitur codex Estensis.
 
 
-[0537A] {#pl.213.0537a}
+[537A] {#pl.213.537a}
 Prosequitur codex Estensis.
 Quam mathematici praedixerunt Achivi. Verumtamen invictus marchio vinctum, quem ceperat, Alexium, quondam imperatorem, cum uxore misit in Lombardiam, ut in custodia servaretur, et a tyrannide, quam saepius exercuerat, arceretur.
 
@@ -1325,69 +1324,69 @@ Sequentia in utroque codice ita se habent.
 Anno 1206, et in Orientali et Occidentali imperio apud Antiochiam praedictis ex causis inter praedictos certatur illustres. Anno 1207, Bonifacius marchio Montisferrati occiditur in praelio, filios relinquens Guilielmum in Italia, et Demetrium apud Thessalonicam successores. Anno 1208, sopita est seditio regni de Occidentis imperio concertantium. Nam Philippo in thalamo nequiter occiso successit feliciter Otto, de quo noctu praeviderat in somno se dicentem futura, et his versibus prophetatum, scilicet: Insufflo, da terrae, rex Otto, rex errat Adolfus. Proh dolor! Otto tibi suspice: finit ibi 50 .
 
 
-[0537B] {#pl.213.0537b}
+[537B] {#pl.213.537b}
 Anno 1209, Innocentius papa coronavit regem Ottonem. Coronatus contra patrem coronatorem suum, et contra matrem Ecclesiam, et contra regem Siciliae pupillum, cui praeter Ecclesiam non erat adjutor, sese confestim armavit. Propterea sequenti anno, scilicet 1210, papa Innocentius jam dictum imperatorem excommunicavit. Ipse vero nihilominus marchionem cum exercitu misit in Apuliam; post vero Thusciam iter faciens, quaedam loca per vim, quaedam per deditionem obtinuit. Deinde properans in Capua hiemavit.
 
 
-[0537C] {#pl.213.0537c}
+[537C] {#pl.213.537c}
 Anno 1211, progrediens per Apuleam civitates et loca per deditionem usque Policornu suscepit. Dum haec agerentur, principes Alamanniae Fredericum regem Siciliae, quondam imperatoris Henrici filium, de quo praediximus, imperatorem elegerunt, citantes eum, ut in Alamanniam properaret. Quo audito, imperator festinans rediit, qui apud Laudam curiam quoque celebravit inanem. Estensis enim marchio jam cum Papiensibus et Cremonensibus et Veronensibus consensit summi pontificis foedus inire contradictionis Inglorius igitur Alamanniam intravit.
 
 
-[0538A] {#pl.213.0538a}
+[538A] {#pl.213.538a}
 Anno 1212, praedictus rex Siciliae Romam veniens, a summo pontifice et a Romanis magnifice receptus est. Deinde navigio Januam attingens, per eorum manus, et Guilielmi marchionis Montisferrati usque Papiam ductus est, cui 51 Cremonenses ad Lambrum alacriter occurrentes, eum Cremonam cum tripudio, et hastiludio deduxerunt 52 . Inde Mantuam et Veronam, atque Tridentum feliciter transiens, in similibus urbibus exstitit gloriosus. Exinde per curiam intravit Alamanniam, et cum principibus de die in diem solemnem curiam celebrans, a rege Bohemiae, et ab aliis multis principibus fidelitates accepit. Eodem anno scilicet 1212, Almeramomeley rex Mauritanus veniens in Hispanias cum infinita multitudine Sarracenorum minabatur non solum Hispaniam, sed et Romam, imo Europam capere universam. Sed auxiliante gratia et virtute Domini nostri Jesu Christi, et sancti domini papae Innocentii, reges Aragonum, et Navarrae, et Castellae occurrerunt paganis, et eos de finibus ex parte fugaverunt VII Kalend. Augusti. Eodem anno quidam minus decem annorum infans cum infinita multitudine pauperum venit de Teutonia, asserens sine nave transiturum mare, et Hierusalem recuperaturum.
 
 ### Quae ita narrantur in cod. Esten.
 
 
-[0539A] {#pl.213.0539a}
+[539A] {#pl.213.539a}
 Quae ita narrantur in cod. Esten.
 Eodem anno 1212, sub ductu puerorum quasi duodecim annorum, qui se visionem vidisse dicebant crucis signaculum assumentium, in partibus Coloniae pervasit multitudo innumera pauperum utriusque sexus et puerorum, Theotoniam peregrinantium, et cruce signatorum, in Italiam accessit, unanimi corde et una voce dicentium, se per siccum maria transituros, et terram sanctam Hierusalem in Dei potentia recuperaturos. Sed demum quasi evanuit universa. Eodem anno fuit fames adeo valida, praecipue in Apulia et Sicilia, ut matres etiam pueros devorarent.
 
 ### Pergit uterque codex.
 
 
-[0539B] {#pl.213.0539b}
+[539B] {#pl.213.539b}
 Pergit uterque codex.
 Anno 1213, die sancto Pentecostes, qui fuit eo anno in festo sanctorum Marcellini et Petri, scilicet secundo die intrante Junio 53 , Cremonenses in auxilium Papiensium, quorum multi in transitu regis de Papia ad Cremonam capti fuerant, apud castrum Leonis cum carrocio convenerunt, non habentes in auxilio nisi CCC milites Brixienses. Et ecce factus est repente sonitus Mediolanensium cum suo carrocio velocius et fortius quam poterant adversus Cremonenses festinantium, in quorum auxilio convenerant Placentini milites, sagittarii Laudenses, et Cremenses milites, et pedites Novarienses, et Cumani milites, et de Brixiensibus totidem aut plures. Circa horam tertiam inceptum est praelium. Pugnatur fortiter et viriliter ab utraque parte usque in horam nonam. Circa vero nonam Cremonenses impetum facientes in eos, straverunt ex eis multitudinem copiosam, et captum est carrocium eorum, et multa millia pugnatorum introduxerunt in castrum Leonis.
 
 ### Additamenta continuatoris in cod. Caesareo.
 
 
-[0539C] {#pl.213.0539c}
+[539C] {#pl.213.539c}
 Additamenta continuatoris in cod. Caesareo.
 Anno 1215, obiit praesul Sicardus mense Junii, hujus praesentis operis compilator. Eodem anno mense Novembris dominus Innocentius papa apud Lateranum celebravit concilium.
 Anno 1217, Cremonenses et Parmenses ingressi sunt episcopatum Placentinorum, multas eorum villas combusserunt; et in eodem reditu soli Cremonenses ceperunt Pontenurum, et fugatis Placentinis usque ad Montale cum multa praeda et multis captivis ad castrum redierunt. Secundo vero die cum Mediolanensibus et Placentinis inter Fontana et Caurcium pugnaverunt; et licet magna pars Cremonensium et Parmensium jam reversa fuisset domum, tamen postremi qui remanserant, viriliter pugnantes eis omnino restiterunt, et inimicis pluribus prostratis, denique cum gaudio et exsultatione remearunt. Eodem anno obiit dominus Innocentius papa apud Perusium mense Junii, cui Honorius papa substitutus fuit.
 
 
-[0540A] {#pl.213.0540a}
+[540A] {#pl.213.540a}
 Anno Domini 1218, Mediolanenses viribus resumptis cum infinita multitudine, Placentinorum videlicet et Papiensium, Vercellensium, Novarensium, Terdonensium, Cumanorum et Alexandrinorum, Laudensium, atque Cremensium, et aliorum multorum, ad petitionem Placentinorum praesumpserunt ire ad burgum Sancti Damiani, dicentes se velle et posse tradere illud in manibus Placentinorum. Quibus viriliter Cremonenses, et Parmenses cum reginis et Mutinensibus juxta castrum praedictum castrametati, in manu forti se illis opposuerunt. Et ita sua opinione iniqua Mediolanenses moverunt castra sua, et applicuerunt ea inter castrum quoddam Zubellum et locum, qui dicitur Altisvillis. Cremonenses cum praedictis in eodem loco velociter occurrerunt. Die Jovis sexto intrante Junio commissum est inter eos praelium, quod duravit a nona hora usque ad solis occasum, in quo praelio Mediolanenses cum suis potenter sunt debellati atque fugati, et multis ex eis interfectis, et tractis duobus carrociis Mediolanensium et Placentinorum vix a periculo ereptis, cum confusione et ignominia magna conversi sunt ad propria. Eodem anno imperator Otto est mortuus, cui dominus Fredericus successit, ab omnibus principibus Alamanniae concorditer electus.
 
 
-[0540C] {#pl.213.0540c}
+[540C] {#pl.213.540c}
 Anno 1221, primo coronatur dominus Fredericus in Romanorum imperatorem Romae apud Sanctum Petrum. Mille ducentis atque viginti, Christe, duobus, Postquam sumpsisti carnem, currentibus annis, Talia fecisti miracula, rex benedicte. Stella comis variis Augusti fine refulsit. Septembris lubia vites submersit et uvas. Destruxitque Deus fluvii de monte rapacis. Lunaque passa fuit eclipsin mense Novembri. Christi Natali media quoque luce diei Terra dedit gemitus rugiens, fremuitque frequenter, Tecta cadunt, urbes quassantur, templa ruerunt: Exanimes dominos fecerunt moenia multos. Brissia praecipue pressit ruinosa colonos. Flumina mutarunt cursum, repetentia fontes.
 
 
-[0540D] {#pl.213.0540d}
+[540D] {#pl.213.540d}
 Sit laus tibi, Christe, quia finis est hujus libri.
 
 
-[213] {#pl.213.213}
+[213] {#pl.213.213.2}
 Post editum supra Sicardi Mitrale, Muratorium hic omnino falsum esse nemo non videt. [EDIT.] Vide Patrologiae tom. CXCVIII. Vide Patrologiae tom. CXXXVI, col. 785. Ex Codice Estensi: Rolandus, Uliverius, et Turpinus archiepiscopus cum sociis suis. Ex codice Estensi: et Pippinum regem Italiae. Ex codice Estensi: audita namque morte patris. Qui potestatem usque ad concessit, desiderantur in codice Estensi. Ex codice Estensi: quod sibi cessit, eis divisit, scilicet. Ex codice Estensi: tertiae partis medietatis. Ex codice Estensi: Benedictus, cui successit Paulus papa II. Post Paulum Stephanus papa V. Cui successit Nicolaus papa I. Post eum Adrianus. Ex codice Estensi: Carolus minor Ludovici filius. Ex codice Estensi: fecit de libertateclericorum. Ex codice Estensi: Cujus tempore sedit Sergius papa III, qui Christophoro fuerat substitutus, et in papam electus. Cui successit Anastasius papa III, in papatu: cui successit Lando I. Post cum successit Joannes papa qui filius fuit Sergii papae. Cod. Estensis: qui anno 1014, imperator factus est, qui multa praelia vicit, qui apud Babenibergam catalogo sanctorum annumeratus est. Codex: Estensis Conradus quidam dux Francorum successit Henrico secundo, qui neptem Sancti Henrici duxit uxorem, et regnavit apud Romanos annos XIII qui eodem anno intravit Italiam. Cujus temporibus Clementi II successit Damasus II. Anno Domini 1033, apud Constantinopolim Michael successit in imperium, et regnavit annos IV; nam, evulsis oculis de regno a Theodora imperatrice ejectus est. Successitque Constantinus, qui monomachus factus est, et regnavit annos III. Anno Domini 1139, Conradus moritur, et Henricus filius substituitur. Codex Estensis: Ejusque temporibus anno Domini 1045, aedificata est Hierosolymis ecclesia Sanctae Resurrectionis; et anno Domini 1054, Luprandus, apostolicae sedis Legatus, Michaelem Constantinopolitanum patriarcham excommunicavit, quod damnaret Latinos Azymitas. Anno Domini 1056, defuncto Constantino monomacho, Theodora imperatrix per biennium Constantinopolitanum rexit imperium; cui successit Michael Onricas, qui regnavit annos II et ejectus ab Isachio factus est monachus. Successitque Isachius, qui regnavit annos II. Anno Domini 1056, Henricus moritur, cujus corpus ultra montes translatum est. Et permansit vacuum regnum annos XXVI. Codex Estensis: Sed fugiens imperatoris insidias, quem de electionibus arguebat episcoporum, in Apuliam pervenit, ubi a Roberto Guiscardo honorifice receptus est, sed apud Salernum sepultus est. Anno Domini 1088, imperante Henrico, his temporibus Robertus Guiscardus invasit Apuliam, et etiam Romam impugnare praesumpsit. Hierusalem a Paganis et Turcis capitur. Quidam etiam Turcomanni Orientalia regna ceperunt, qui sic dicti a Turco duce ipsorum. Homines agrestes sunt, non habentes manentem civitatem, migrantes, omnia sua bona secum portantes de loco ad locum. Anno Domini 1070, civitas Astensis capta fuit ab Adleida. Constantinopoli vero Constantinus Ducas contemporaneus regnavit annis VIII, et post obitum ejus Esidechia uxor ejus VI menses rexit imperium, et nupsit Diogeni Romano, qui regnavit annis IV, mensibus III, et captus est a Turcis in praelio in Oriente. Cujus postmodum oculis evulsis a Graecis per consensum Michaelis imperatoris, et Ducas praedicti filii Constantini, regnavit Michael per annos VI, quem Nicephorus nominatus a Graeco dejecit imperio, et eo monacho facto, sponsam ejus duxit uxorem, et regnavit annis III. Sed et hunc Alexius regno privavit, et monachicum habitum induere fecit. Anno Domini 1083, eodem tempore Gregorii papae VII, praedictus Henricus regnabat apud Romanos. Apud Constantinopolim regnavit Alexius tum solus, tum cum filio suo Kalojanno, annis XXXVII, mensibus V. Eodem anno obsessa fuit Nonantula a comitissa Mathilde. Codex Estensis: Cujus soror marchioni Guilielmo de Monte Ferrato, nomine Julitta, fuit matrimonio copulata, ex qua quinque filios genuit eximiis meritis, hac serie rescribendos, scilicet Guilielmum, Conradum, Bonifacium, Fredericum et Raynerium, quorum diversa fuere dona fortunae, sicut inferius calamus declarabit. Codex Estensis: Anno Domini 1142 Innocentius cum Romanis Tiburtum obsedit, de quibus multi capti sunt et occisi. Sed demum reversi Romani victoriam triumpharunt. Codex Estensis: Et comes Provincialium, qui apud Constantinopolim pertransierunt. Et tunc Manuel, qui patri successerat, licet Conradus neptem haberet uxorem, eos tamen perdidit, faciens per loca deserta et inaquosa deduci, ubi maxima parte fame gladioque perempta, Satelliam vix reliquiae pervenerunt; quae cum navigio Ptolemaidem applicuissent, scutariis salutatis una cum rege Balduino Fulconis primogenito, qui patri successerat in regno, Templiotis pariter et Hospitaliotis, contra Damascum animantur acies, et diriguntur, et proficiscuntur. Rege itaque Balduino cum Templariis et Hospitalariis in Jordane Damasci castrametato, adveniens magna nimis et fortis . . . . . . . . . . . . . . . . . fontibus obturatis, aquarum penuriam videns, in multitudinem, quae civitatem exierat, Sarracenorum invehitur. Cumque pedestris in propria persona duos ferocissimos singulari certamine occidisset, caeteris terga vertentibus, ante portam Damasci fluminis in ripa castrametatus est. Potuit ea tempestate civitas illa facillime capi, si venatores suis laqueis non illaqueasset iniquitas. Nam rex Balduinus, et praedicti collegae aut invidia stimulati, aut pecunia corrupti, socios falsos defraudantes, redierunt, merito et ipsi falsa pecunia defraudati. In hoc exercitu Fredericus Frederici ducis Suevorum fratris regis filius prae cunctis exstitit strenuus et gloriosus, quod fuit demum regni occasio adipiscendi. Codex Estensis: Infra quod tempus Theotonici, qui apud Tusculanum pro imperatore morabantur, Romae apud Montem-Portum invadunt, et tot a Nona usque ad Vesperas occiderunt, ut nunquam ex Romanis tot millia sint caesi, licet tempore Annibalis tot occisi sint, ut tres cophinos annulorum, quos de digitis procerum occisorum idem Annibal extrahi fecit, Carthaginem destinarit. Quorum multi apud Sanctum Stephanum sepulti sunt, et habent hoc epitaphium: Mille decem decies et sex decies quoque seni. Cod. Estens.: Sed ultione divina plasmatus malleus adversus plasmantem jam improvisus hostis ferit Cod. Estens. addit: et tunc fames in Italia fuit. Galbensis habet ms. Estens Cod. Estens. Et in festo Sancti Georgii arripuit iter. Et exiens de Alamannia, a Ratispona descendit navigio ad partes Austriae, exercitu per terram cum equis et curribus comitante. Deinde per Pannoniam hospitali pro pauperibus infirmis instituto, ei hospitalariis et necessariis assignatis, introivit in Hungariam, ubi dicitur habuisse XC millia pugnatorum, in quibus erant XII millia militum. Et a Bela Hungaro apud Strigonium honorifice receptus, Hungariam pertransiit; praemisitque ad imperatorem Isachim, etc. Cod. Estens. Cum Nisam civitatem appropinquaret, comites Serviae gratanter subjici affectarunt; sed serenissimus imperator pacem affectans, eos suscipere recusavit. Deinde IX Kal. Septembris civitatem, quae Philippis dicitur, impugnantes eam ceperunt. Est autem civitas metropolis Macedoniae. Alias nobis innotuit, quod non Philippis, sed Philippolim adierunt. Ibi certificatus est imperator de nuntiorum captione suorum, ibique misit litteras imperator Isachius imperatori, fastu et arrogantia plenas, dicens: Ysachius a Deo constitutus imperator sanctissimus, excellentissimus, potentissimus, sublimis, Romanorum moderator, Augustus, haeres coronae magni Constantini, dilecto fratri imperii sui maximo principi Alamaniae gratiam suam et fraternam et puram dilectionem. Tunc erat continentia litterarum indignatio de praesumptuoso imperatoris adventu in Graeciam. Deinde Graecus imperator maximam, etc. Codex Estensis: Post multos labores, et ardua multa urbem Tyachitum, et urbem Lyciae, scilicet Aegeam, ubi Cosmas et Damianus fuere martyrio coronati, deinde Sardos pervenerunt, et Philadelphiam. Codex Estensis: Pertransierunt quoque Hierapolim civitatem, ubi passus est beatus Philippus. Codex Estensis: De Becia, qui et Oebeduini vocantur. Codex Estensis: Exercitum plus quam centum millium. Codex Estensis: Inspiratus, aut quia forte in nostrorum manus inciderat, metu mortis imperatorem adiit, etc. Codex Estensis: Sed defecerunt a facie imperatoris sicut pulvis, quem projicit ventus a facie terrae. Anno Domini 1190, Melichinus soldani filius venit obviam cum exercitu quingentorum millium equorum, et ad, etc. Codex Estensis: In filium soldani post terga pugnantem victrices aquilas dirigens, praedicta millia Turcorum et Turcomannorum exterminavit, et ex eis, etc.
 
 
-[0523D] {#pl.213.0523d}
+[523D] {#pl.213.523d}
 Codex Estensis: Quousque ad Laurendam civitatem, quae dividit Armeniam a Lycaonia, et ad Armeniae montana pervenit, ubi noctis conticinio auditur ex improviso armorum strepitus et tumultus: qui cum nullus fuisset, inde conjecturatum est vicini augurium infortunii. In montibus autem Armeniae Graecos et Armenos invenit forum alacriter exhibentes. Cum ad aures Saladini hae victoriae pervenissent, expavit; et die Sancto Pentecostes Saladinus cum tanta suorum multitudine montes et colles et planitiem operientes, quanta nusquam simul creditur apparuisse, Christianos potenter invasit, sperans omnia tentoria usurpare, et Christianos miseros captivare. Sed evanuit cogitatio ejus, quia Christiani viriliter resistentes, ei laesionem magnam per balistas non modicam intulerunt. Cedens itaque Saladinus magnam exercitus partem ad resistendum imperatori transmisit. Sed, heu! paucis diebus elapsis, et mors imperatoris innotuit, et rumor superveniens de morte Siculi regis exercitum Christianum plurimum conturbavit. De montibus imperator descendens, Salephy fluvium reperit, per cujus ripam duobus diebus progressus, tertia luce pausavit in locis amoenis. De morte imperatoris Frederici primi.
 
 
-[0524D] {#pl.213.0524d}
+[524D] {#pl.213.524d}
 Et cum esset aestus magnus valde, imperator descendit in flumen cum duobus militibus, se cupiens balneare. Cumque natare coepisset impingens in scopulum natando vitam amisit. A militibus igitur apprehensus, ad ripam semivivus ducitur, accepta poenitentia et corpore Domini, eo die mortuus est. Proh dolor! humidum suffocat elementum, quem ignea bella vincere nequiverunt. Invictus duritia ferri, fluidi mollitie vincitur elementi. Adimpleta est eo die prophetia in turri circa flumen constructa Chaldaicis litteris exarata, scilicet: Melior hominibus, et potentior omnibus in aquis Salephycis suffocabitur. Propter quam Manuel imperator Constantinopolitanus inde transiturus fecit inibi pontem aedificari. Portantes igitur eum ad civitatem Selaphim, aromatibus condiderunt. Et duce super exercitu domino constituto, pervenerunt Tharsum Ciliciae civitatem, ubi imperatoris carnem condiderunt. Deinde Levoni de Montanis obviantes, ab eo magnifice recepti, et cum triumpho magno ad civitatem Mamistriam sunt deducti, ubi fluvius defluit, qui Geon ab incolis appellatur, cujus fons aut potius scaturigo in Quadragesima duntaxat tanta per singulos annos repletur piscium multitudine, quod ea die religiosi sufficienter reficiantur Armeni, pisces ulterius in Quadragesima non comesturi. Ubi cum dux infirmaretur, visitavit eum Catholicus Arminiensis. Quo proinde Antiochiam navigio perveniente, Christianus exercitus progressus est per Portellam, ubi Darius dicitur esse sepultus, et thesaurus Alexandri absconsus. Deinde per quamdam portae structuram pervenit ad castrum, quod Guasconum ab incolis nominatur, quod cum a Saladino detineretur, Christianus exercitus a sagittariis impeditus est. Codex Estensis: Et carnem imperatoris honorifice sepelierunt, ubi de consilio principis et patriarchae moram fecit, quousque marchionem de Monteferrato ad se vocaret, qui tunc in Achonensi erat obsidione. Qua vocatione baronum, communicato consilio Antiochiam festinus adivit. In cujus absentia cum pedites exercitus Achonensis a nullo refrenarentur, in festo S. Jacobi vagantium plus quam octo Saracenorum impetu occiduntur. Marchio vero transiens per Tyrum, comitem Henricum de Campania tunc applicantem maximo suscepit honore, qui ad exercitum veniens, dux est ab omnibus approbatus. Transiens marchio per Tripolim, viduas, orphanos et nobiles auro et argento sustentavit egenos. Deinde applicuit ad portum Sancti Simeonis, qui quoque Soldinus ab incolis appellatur: juxta quem est Montanea nigra, quam multitudo inhabitat eremitarum, diversis linguis et moribus Deum laudantium. Unde patriarcha principe et duce magno cum triumpho receptus ad civitatem usque deductus ingressus est, cui se et exercitum dux omnino commisit, ei ut paternis asseverans se obedire velle praeceptis. Audiens Saladinus haec misit exercitum sub Rachahadino fratre et Marahalino filio militantem, ut districtum occuparet Bariti. Quod dux et marchio percipientes, cum ab Antiochia usque Tripolim pervenissent, a Sarracenis, et Audocras, et aliis multipliciter infestati, a Tripoli Tyrum navigio pervenerunt, ubi ossa imperatoris arcae tumulo commendarunt. Ms. Caesar, habet Galbensis. Cod. Estens.: Annis VIII. Cod. Estens.: Siculi, et soror Guillelmi regis. Cod. Estens.: Successorio, fratre defuncto, debebatur, obtineret. Sed Tancredus jam substitutus, apud Panormum fuerat coronatus. Cum itaque Salernum adierit imperatrix, eam Salernitani cives nequiter capientes, Messanam ad Tancredum regem miserunt, qui eam in Panormitano palatio, et honestate, etc. Cod. Estens.: Peremptis, sua spe propositove cassatus est, et vix, etc. Codex Estens. addit: Reginam et filium ejus, qui patri successerat, et quos voluit captivavit. O quam digna retributio Dei, qui nullum malum praeterit impunitum! Primates, qui sederunt in insidiis cum divitibus in occultis, mensura qua mensi fuerant metiuntur, et judicio quo judicaverant judicantur. Philippus autem frater imperatoris filiam Isachii imperatoris Constantinopolitani, quae Rogerio Tancredi filio nupserat primogenito, viduam viro defuncto, in Panormitano invenit palatio, et inventam sibi in conjugio copulavit legitimo. Sed eumdem Isachium imperatorem Alexius frater excaecans, et Alexium filium ejusdem incarcerans, imperium usurpavit. Cod. Estens.: Obiit imperator Henricus, filius quondam Frederici imperatoris in festivitate Sancti Michaelis in regno Siciliae; et facta est, etc. Cod. Estens.: Eapropter Romam peregre proficiscens eodem anno, scilicet 1199, praesentiam summi pontificis adii, et ut in Catalogo sanctorum annumerarentur auctoritate ecclesiastica, per divinam misericordiam feliciter impetravi. Anno, etc. Haec ita efferuntur in codice Estensi: Merito dixerim Jubilaeo, quo et in remissione peccatorum maxima Hierusalem tendentium peregrinorum accingitur multitudo. Inter quos fuere praecipui Balduinus comes Flandrensis, Ludovicus comes Blesensis, nec non et Bonifacius marchio Montisferrati. Eodem anno fuit terrae motus magnus in Syria, quo civitates et oppida nutaverunt; etiam ipsa Tyrus fere corruit universa, et stellarum visa est in eadem provincia maxima dimicantium pugna, quarum Septentrionales de Orientalibus victoriam obtinebant. Quod non est ambiguum futuri excidii praesagium exstitisse. Nam praedicti peregrini apud Venetias congregati, cum Venetis iter arripientes, primo Zadram municipium Dalmatiae munitissimum in sinu Adriatico situm, Venetis nimis infestum, auctorante venerabili viro Henrico Dandalo duce, et stolio Venetorum, invadunt; quod non diu obsessum Veneti destruxerunt. Interea filius imperatoris Isachii praedictus puer Alexius de carcere liberatus, Philippum cognatum suum adiit Alamanniae regem supplicans, ut sibi auxilium impertiret. Codex Estens. addit: Anno Domini 1203, tanta fuit locustarum multitudo, quod germinantia destruxerunt universa. In cod. Estens. haec ita describuntur: Et cum palatium Blachernae obsederunt, oclighita, id est beatae Virginis icona, ab evangelista Luca Virgini conformata, ad confusionem hostium moenibus superponitur, sed a Latinis reverentius adoratur. Deinde basilographia, id est regalis scriptura cujusdam prophetae Danielis Achivi, qui de imperatorum Constantinopolitanorum successionibus aenigmata scripsit, producitur in medio; ubi cum legeretur, quod natio flava caesarie ventura esset urbis excidio, urbemque gravi expugnatura praelio, tamen ad ultimum, (quod in ipsos decidat) peritura, hoc facto confisi Achivi repente irruunt in Latinos. Demum urbe terra marique viriliter impugnata, et ex magna parte combusta, tyrannus aufugit. Ad haec Isachius restituitur, et Alexius adolescens in mense Julio in ecclesia Sanctae Sophiae magnifice coronatur. Postea cum Graeci Latinos publice injuriis multis afficerent, et privatim occiderent, Latini arma sumentes, rursus urbem combusserunt, et praedam maximam exportarunt. Ad haec cum tyrannus se Andrinopolim recepisset, imperator juvenis eum collecto exercitu cum baronibus effugavit, et sibi terram subjugavit. Sed cum, etc. Cod. Estens.: Constantinum. Cod. Estens.: Mensibus VI. Cod. Estens. addit: Ideoque recedens ab obsidione confusus Latinorum exercitus, tamen rediit in urbem Constantinianam illaesus, cui frater imperatoris, Henrico Venetorum duce defuncto, praefuit, Henricus nomine, vir audax et exercitio militaris. Marchio quoque Bonifacius, qui Thessalonicae regnans, circumquaque provincias subjugaverat, a Graecis et Blactis, etc. Codex Estensis addit: Aenigmatis hoc anno sententia declaratur. Insufflo, id est spiro. Da terrae, dic terrenis, quod rex Otto, rex Romae dolet. Et qui errat Adolfus, electus Coloniensis. Proh dolor! Otto tibi; expositio est clausulae praecedentis. Suspice finit ibi; ostendit enim visio praevisori temporis determinatum hunc annum in pariete pictum, litteris adnotatum. Codex Estensis: et gloriose receptus, per eos ad Lambrum usque deducitur.
 
 
-[0537C] {#pl.213.0537c}
+[537C] {#pl.213.537c.2}
 In Cod. Estens. haec ita describuntur:
 Sed ex Papiensibus militibus dum reverterentur, multi a Mediolanensibus capti sunt. Rex vero Mantuam, et Veronam, atque Tridentum felicissime transiens, in singulis civitatibus exstitit gloriosus. Exinde per Curiam introivit in Alamanniam, et a principibus de die in diem fidelitatem accipiens, apud Magonciam coronatur. Postmodum apud Ratisponam solemnem curiam celebrans, a rege Bohemiae, et ab aliis multis principibus fidelitates accepit. Eodem anno Almiramomelinus rex Mauritaniae veniens in Hispaniam cum infinita multitudine Sarracenorum, minitabatur non solum Hispanias, sed et Romam, imo Europam capere universam. Sed Innocentius papa III. Christianorum signaculo crucis insignitorum fecit contra illos multitudinem congregari. Qui prima facie Malagon castrum ceperunt, deinde Colatravam, Alarcos, Benaventum, Petrabona occupantes. Ad Portum Muradal fixere tentoria. Portus autem arctus erat, ut ducenti homines quasi toti mundo transitum prohiberent. Nostris igitur haesitantibus, ecce duo Christicolae sub specie venatorum; quibus praecedentibus ex alio montis latere contra spem Sarracenorum totus montem pertransiit Christianorum exercitus, die Sabbati non longe a castris inimicorum Christi tentoria figens. Die lunae, diluculo, dispositis aciebus in campo XVII Kalend. Augusti congressi sunt Christiani, et inimici Christi. Et per gratiam Salvatoris, Christianissimis regibus Aragonum, et Navarrae, et Castellae trucidantibus hostes terga verterunt; quorum infinita millia Christicolarum gladius devoravit. Nam per quinque leugas fugati sine numero corruerunt. Deinde nostri habita victoria procedentes Ubendam civitatem viriliter occuparunt, in qua sexaginta millia utriusque sexus gentilium ceciderunt. Demum Christianus exercitus ad propria remeavit, agens gratias Salvatori, cui est honor et gloria in saecula saeculorum. Amen. Eodem anno dicitur, rex Franciae cum comite Montisfortis et quod aliis hominibus Cruce-signatis, et de praelio et exercitu, qui fuit in Hispania, quando apud Amuradal imperator Sarracenorum devictus fuit, qui quinquaginta reges habebat, a tribus regibus Hispanis, scilicet Castellae, Navarrae, Arragonense, cum adjutorio Portugallensium, de quibus undecim millia prima acie mortui fuerunt, et cum adjutorio Portugallensium. Eodem tempore et anno, et mense Novembris papa Innocentius apud Lateranum celebravit concilium in anno 1215.
 
 
-[0539D] {#pl.213.0539d}
+[539D] {#pl.213.539d}
 In Cod. Estens. eadem ita narrantur:
 Intrantis Junii, Cremonenses in auxilio Papiensium, quorum multi, ut praediximus, a Mediolanensibus in transitu regis de Papia ad Cremonam capti fuerunt, apud castrum Leonis unanimiter cum carrocio convenerunt, non habentes in auxilio nisi trecentos milites Brixienses. Et ecce factus est repente sonus Mediolanensium cum suo carrocio, sicut sagittae volantes, et sicut fulgur festinantium. In quorum auxilio convenerant Placentini milites et arcarii, Laudenses et Cremonenses milites et pedites, Novarienses et Cumani milites, et de Brixiensibus totidem aut plures, quot in Cremonensium auxilium praediximus advenisse. Ii omnes unanimiter uno clamore et furore, imo spiritu et impetu Cremonenses, caeterosque milites forinsecos impetunt, et impugnant, fugant, capiunt et expugnant. Sed Cremonenses habuerunt victoriam de dictis Mediolanensibus, et de exercitu, et conduxerunt carrocium supradictorum Mediolanensium per vim cum magna victoria, et laetitia in civitatem Cremonae. Hactenus Codex Estensis.

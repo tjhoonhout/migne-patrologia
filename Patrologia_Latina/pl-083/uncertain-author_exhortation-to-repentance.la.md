@@ -1,17 +1,17 @@
 ---
-id: pl.083.1149
-sigla: pl.83.exhortation-to-repentance
+id: pl.083.1149.la
+work: pl.083.1149
 title: "Exhortation to Repentance"
-work: "Exhortation to Repentance"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1149.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Exhortation to Repentance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83  
-
 [83] {#pl.83.83}
 Exhortatio poenitendi
 APPENDIX XVI. EXHORTATIO POENITENDI CUM CONSOLATIONE ET MISERICORDIA DEI, AD ANIMAM FUTURA JUDICIA FORMIDANTEM.

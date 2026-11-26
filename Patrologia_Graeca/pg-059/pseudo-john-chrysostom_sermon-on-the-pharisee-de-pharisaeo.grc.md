@@ -1,17 +1,17 @@
 ---
-id: pg.059.3352
-sigla: pg.59.sermon-on-the-pharisee-de-pharisaeo
+id: pg.059.3352.grc
+work: pg.059.3352
 title: "Sermon on the Pharisee (De pharisaeo)"
-work: "Sermon on the Pharisee (De pharisaeo)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 59"
+authority-type: father
+edition: "PG 59"
 columns: "589–591"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3352.xml)"
 status: current
-anchors: "sigla.reference — {#pg.59.colN}"
+anchors: "migne-column — {#pg.59.colN}"
 ---
 
 # Sermon on the Pharisee (De pharisaeo)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.59.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 59  
 **Columns**: 589–591  
-
 [589] {#pg.59.589}
 
 ### Εἰς τὸν Φαρισαῖον ὁμιλία.

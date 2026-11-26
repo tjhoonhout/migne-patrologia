@@ -1,17 +1,17 @@
 ---
-id: pl.083.1209
-sigla: pl.83.glosses-on-holy-scripture
+id: pl.083.1209.la
+work: pl.083.1209
 title: "Glosses on Holy Scripture"
-work: "Glosses on Holy Scripture"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1320A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1209.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Glosses on Holy Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1320A  
-
 [83] {#pl.83.83}
 Glossae in sacram Scripturam
 APPENDIX XXII. GLOSSAE IN SACRAM SCRIPTURAM. Ex Codice veteri 1 archivii Vaticani.
@@ -430,16 +429,16 @@ LIBER II REGUM.
 114 III. Canis caput. Dum me omnes odio habebant causa tui. Sira. Nomen cisternae est. Tenens fusum. Sic molles et mulier. ( Desiderantur reliqua. )
 
 
-[1301D] {#pl.83.1301d}
+[1301D] {#pl.83.1301d.2}
 GENESIS.--CAP. I. De his glossis consule Isidoriana, cap. 65, num. 38 et seqq. Incipit Codex: Dei ferebatur; fortasse deinde legendum providens qualiliter. Scriptum erat creasse pro creasset. Interpunctum erat verbum suum. Fecit mane.
 II. In Vulgata est plantaverat pro patrarat. Fortasse legendum unus terrenus . . . alter coelestis. Glossae lignum vitae, etc., possent aliter ordinari, seu transjici. Vulgata habet bdellium; sed apud scriptores medii aevi reperitur bidellium. Prius fieri deberet mentio Hevilath, ut est in Vulgata, seu Evilat, quam bdellii.
 
 
-[1302D] {#pl.83.1302d}
+[1302D] {#pl.83.1302d.2}
 IV. In Vulgata, maledictus eris super terram, nisi haec verba ex cap. III huc translata sint, ubi Vulgata habet, vers. 17: Maledicta terra in opere suo. Ex vers. 9 cap. IV desumitur num, scilicet Num custos, etc.
 
 
-[1303C] {#pl.83.1303c}
+[1303C] {#pl.83.1303c.2}
 VI. Scriptum nominata pro nominati. Non apparet quo pertinent verba habitavit . . . instabilis. Obscurum est nodus in compendio litterarum. Mox fortasse legendum limpidatis. De voce tristega, vide Ducangium.
 IX. Exaratum erat vegetati. Pro ejecti mallem geniti. Transpositae sunt glossae; vegetat pertinet ad vers. 13; dilatet, etc., ad vers. 27.
 XIII. Restitui in oppidis, pro in opis, in Ms. Discrimen tamen aliquod notari solet inter castrum, castellum et oppidum.
@@ -454,7 +453,7 @@ XXVI. In Vulgata scribitur accersito. In Codice legitur modicum aliquid. Ab inep
 XXVII. Sic legendum theca, vel thecam, pro tega, in vet. Cod. Indomitus fortasse mendum est.
 
 
-[1304C] {#pl.83.1304c}
+[1304C] {#pl.83.1304c.2}
 XXIX. Pro septem annis, mallem septenarium.
 XXX. Glossam de mandragoris huc transtuli, quae in vet. Ms. reperitur inter cubitum et vallaverunt, scilicet cap. XIX. Quae de mandragoris dicuntur, conferenda sunt cum Etymol., cap. 9, l. XVII, et cum dict. Bibl., et comment. Calmeti, et diction. Valmontis de Bomare. Pleraque enim sunt fabulosa. Vox bidulaneus non obvia est. In Actis 11 Julii, t. II, Vit. Sancti Uldarici: Concidit sibi baculum de ligno bidullaneo. In additionibus ad Ducangium conjicitur legendum betulaneus, seu betulaceus, a betula. Ex nostris glossis vera significatio eruitur.
 XXXI. In vet. Ms. Fetos, portantes. Mox, pro vastati scribendum fuisset vastaverunt. Sed multa hujusmodi ad medium aevum pertinent.
@@ -470,7 +469,7 @@ XLI. Restitui in culmo pro in culmine.
 XLVII. Non reperitur verbum solo in Vulgata; exstat in Bibliis Gothicis, pro terrae loco. Vide prolegom., cap. 65. Fortasse, in thesaurum. Vox hemina nescio, unde in hunc locum advecta fuerit. Celebris est controversia de libra panis, et vini hemina in regula sancti Benedicti, de qua videri potest Ducangius, in Dict. Confer etiam l. XVI Etym., c. 26.
 
 
-[1305C] {#pl.83.1305c}
+[1305C] {#pl.83.1305c.2}
 EXODUS.--CAP. I. Scriptum videtur Ellesmoth; in Etymol., l. VI, cap. 1, in hoc eodem nostro Codice Elesmoth. Apud alios, Veellesemoth.
 
 
@@ -484,7 +483,7 @@ XII. Vet. Cod. ritu observantium, et postea, vel ibi qui.
 XVI. Forte, sextarios. Reposui ephi pro aephi, quamvis in Bibliis Gothicis Toletanis ita sit scriptum aephi.
 
 
-[1306C] {#pl.83.1306c}
+[1306C] {#pl.83.1306c.2}
 XVII. In Vulg. legitur jurgatus et paululum, pro pauxillum. In Bibliis Gothicis etiam est pauxillum, et fortasse etiam jurgata; nam ibi est lapidabii pro lapidabunt.
 XX. Deest glossa pro voce zelotes, quae in Ms. unitur verbo, sive glossae conjurare. In Roberti glossis, zelotes, aemulator, ulciscens.
 
@@ -497,7 +496,7 @@ XXVI. Libenter legam strincas, vel fiblas; hinc Itali stringa, fibbia. Mox misce
 XXIX. Verbum latinum est axungia; sed fortasse medio aevo scribebatur exungia, ex quo Hispani enjundia. Confer Ducangium, verb. exudia. Explicatio mensurae hin obscura est in vet. Ms.; eam restitui ex aliis glossariis, sed in glossis Roberti de Sorbona mendose legitur 8, pro VIIII, ut est in nostro Ms.
 
 
-[1307C] {#pl.83.1307c}
+[1307C] {#pl.83.1307c.2}
 XXX. Pro liba, Vulgata refert libamina. Biblia Gothica Toletana cum glossis retinent liba. Rectius erit scrupulus semis, vel semiscrupulus. Vide lib. XVI Etym., cap. 25. Pro zmirnae Vulgata exhibet myrrhae; glossae Roberti de Sorbona, Zmirrhae cum interpretatione: alii calami, alii myrrhae resinam esse volunt. Supellectilem, diversae res.
 XXXIV. Vet. Cod., dictus et quod; forte, dictus eo quod. Infra legi poterit melius spopondi.
 
@@ -509,7 +508,7 @@ LEVITICUS.--CAP. I. Vet. Cod., Vagecra, ut in l. VI Etym., c. 1; alii scribunt V
 II. In vet. Cod. est turres. In Bibliis Gothicis, torres. In Vulgata, torrebis.
 
 
-[1308C] {#pl.83.1308c}
+[1308C] {#pl.83.1308c.2}
 III. De nebula pro cibo plura Ducangius.
 XI. Nomina choerogrylli, et haliaeeti expressi ex Vulgata, nam in vet. libr. corrupta apparent. De voce cavannus consulendus Ducangius. Codex exhibet avis qui, avem album. Deest etiam aliquid in explicatione Porphyrionis. Glossae Roberti de Sorbona referunt: Porphyrion, avis purpurei coloris, ut nomen significare videtur; alii autem albam similem cygno, alii pelicanum esse dicunt. Glossa stellionis ab interpolatore addita est. Deinde pro calva surric conjeci, talpa -sorex. Vespertilionis fit mentio supra vers. 19, ac fortasse mutilus sic locus est: Stellio . . . Vespertilio . . . Talpa. In glossis Roberti de Sorbona pro chytropodes, sive, ut ibi legitur, sertropodes, explicatio est coquendi vasa fictilia cum tribus pedibus. Aliter Calmetus, in Dict. bibl.
 
@@ -548,7 +547,7 @@ XXIX. Cod. ms., adsumat pro absumat, et culturam pro cultura.
 PRAEF. IN JOSUE LIBRUM.--Editi exhibent postliminio, quod est jus amissae rei recipiendae ab extraneo, et in antiquum statum restituendae. Glossae Roberti de Sorbona cum nostris etiam faciunt.
 
 
-[1311C] {#pl.83.1311c}
+[1311C] {#pl.83.1311c.2}
 JOSUE LIBER.--CAP. VII. Fortasse, vel in globum collecti. Reposui lablelli pro lablegi, quod Cod. ms. refert. De voce lablellus, sive labellus, agit Ducangius. In Vulgata exstat regulam auream; retinui tamen ex Ms. legulam, quae est ima auriculae pars, quae etiam lamina dicitur, quasi ligula; nisi malis ita legere ligulam pro lingula, ut minus bene nonnulli efferunt. Confer Forcellinum. Interpretes sacrae Scripturae regulam auream exponunt virgulam auream instar linguae, vel laminam auream; quod cum legulam, vel ligulam, mirifice convenit.
 
 
@@ -561,7 +560,7 @@ IV. Forte, ferrum, quod.
 V. Vulgata, sibilos gregum.
 
 
-[1312C] {#pl.83.1312c}
+[1312C] {#pl.83.1312c.2}
 VII. Vulgata, et hydrias confregissent; neque deinde verbum confodio occurrit, sed complodere, vers. 19.
 VIII. In vet. Cod. est pondus pro pondo, quod absolute positum pro libra accipitur; sed utrumque nomen de auro et ferro, et de aliis rebus dicitur. Hoc cap. VIII occurrit pondus, cap. seq. pondo, pro quo glossa scripta est, ut videtur. Nescio quid lateat in glossa fidelis pro monilibus.
 XXI. Vulgata, ad ducendos choros.
@@ -619,10 +618,10 @@ XXVII. Fortasse addendum in diebus antiquis. In Ms. erat que gentis pro quod gen
 XXVIII. Forte haec recapitulatio est. Deest glossa pro magos et ariolos.
 
 
-[1319A] {#pl.83.1319a}
+[1319A] {#pl.83.1319a.2}
 LIBER II REGUM.--CAP. I. Obscurum est ob adulationem.
 II. In Ms. erat venerunt usque ad collem, quia aquaeductus in ipso colle aquaeductus monitu fuit lustrata.
 
 
-[1320A] {#pl.83.1320a}
+[1320A] {#pl.83.1320a.2}
 III. Obscura est conjunctio et ante mulier. Forte sic mollis ut mulier.

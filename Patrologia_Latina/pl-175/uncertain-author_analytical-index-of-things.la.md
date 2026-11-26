@@ -1,17 +1,17 @@
 ---
-id: pl.175.1344
-sigla: pl.175.analytical-index-of-things
+id: pl.175.1344.la
+work: pl.175.1344
 title: "Analytical index of things"
-work: "Analytical index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 175"
+authority-type: father
+edition: "PL 175"
 columns: "175–1166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1344.xml)"
 status: current
-anchors: "sigla.reference — {#pl.175.colN}"
+anchors: "migne-column — {#pl.175.colN}"
 ---
 
 # Analytical index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.175.colN}"
 **Author**: Uncertain author  
 **Series**: PL 175  
 **Columns**: 175–1166  
-
 [175] {#pl.175.175}
 Index rerum analyticus
 INDEX RERUM ANALYTICUS.

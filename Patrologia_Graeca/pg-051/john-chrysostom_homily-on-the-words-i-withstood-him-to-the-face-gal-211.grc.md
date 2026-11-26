@@ -1,17 +1,17 @@
 ---
-id: pg.051.2839
-sigla: pg.51.homily-on-the-words-i-withstood-him-to-the-face-gal-211
-title: "Homily on the Words: "I Withstood Him to the Face" (Gal. 2:11)"
-work: "Homily on the Words: "I Withstood Him to the Face" (Gal. 2:11)"
+id: pg.051.2839.grc
+work: pg.051.2839
+title: "Homily on the Words: \"I Withstood Him to the Face\" (Gal. 2:11)"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 51"
+authority-type: father
+edition: "PG 51"
 columns: "371–393"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2839.xml)"
 status: current
-anchors: "sigla.reference — {#pg.51.colN}"
+anchors: "migne-column — {#pg.51.colN}"
 ---
 
 # Homily on the Words: "I Withstood Him to the Face" (Gal. 2:11)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.51.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 51  
 **Columns**: 371–393  
-
 [371] {#pg.51.371}
 
 ### IN FACIEM EI RESTITI. inter ambos inito, cum se a gentibus segregasse Petrum, ne in Judæorum offensionem incurreret, tum Paulum ei in faciem restitisse, illo non reluctante, quia amborum ea mens erat, ut legis jugum gentibus non imponeretur. Cæterum Chrysostomi opinio, quæ ab Origene manasse creditur, ab Hieronymo primum propugnata, ab Augustino refutata est, asserente veram nec simulatam fuisse Pauli reprehensionem, ita ut ejus argumentis cederet vel ipse Hieronymus. Non desunt tamen, qui priorem sententiam, quæ Petrum ab apostolo alium asserit, nec qui posteriorem a Chrysostomo propugnatam hodieque defendant. Interpretatio Latina est Frontonis Ducæi.

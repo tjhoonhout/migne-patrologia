@@ -1,17 +1,17 @@
 ---
-id: pl.149.8891
-sigla: pl.149.letters
+id: pl.149.8891.la
+work: pl.149.8891
 title: "Letters"
-work: "Letters"
 creator: "Willelmus Conquestor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1291A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8891.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Willelmus Conquestor  
 **Series**: PL 149  
 **Columns**: 149–1291A  
-
 [149] {#pl.149.149}
 Epistolae
 WILLELMI CONQUESTORIS EPISTOLAE.

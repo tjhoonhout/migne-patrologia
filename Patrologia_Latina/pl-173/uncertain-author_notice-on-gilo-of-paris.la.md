@@ -1,17 +1,17 @@
 ---
-id: pl.173.1579
-sigla: pl.173.notice-on-gilo-of-paris
+id: pl.173.1579.la
+work: pl.173.1579
 title: "Notice on Gilo of Paris"
-work: "Notice on Gilo of Paris"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1579.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Notice on Gilo of Paris
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Uncertain author  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Notitia
 NOTITIA( Histoire littéraire de la France, t. XII, p. 81.)
@@ -36,5 +35,5 @@ Notre auteur avait passé de l' état monastique à l' épiscopat lorsqu' it ent
 On doit, sur le témoignage de Guilla ume de Tyr 8 , présumer aussi favorablement des lettres qu' il écrivit au clergé d' Antioche pendant sa légation en Palestine. Le temps nous les a enviées 9 , et nous ne les connaissons que par les éloges que cet historien en fait. Elles avaient pour objet d' engager ce clergé et son patriarche à restituer à l' archevêque de Tyr plusieurs églises que ce prélat revendiquait. Ces lettres eurent leur effet; c' est la meilleure preuve de l' éloquence du légat.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Duches. Hist. des card. fr. t. I, p. 98. Will. Tyr. Hist. l. LXXIII, c. 23. Helinand. p. 187; Bibl. PP. Cist. t. VII. Mab. Ann. t. VI, l. LXXVII, IIo 137. Ibid. no 4. Ital. sacra, t. I, p. 264. Boll. t. III Apr. 29, p. 655. Guill. Tyr. Hist. l. LXXIII, c. 23, p. 847. Vide infra.

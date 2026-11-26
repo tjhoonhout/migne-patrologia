@@ -1,17 +1,17 @@
 ---
-id: pg.039.476
-sigla: pg.39.title-page
+id: pg.039.476.grc
+work: pg.039.476
 title: "Title Page"
-work: "Title Page"
 creator: "PG 39 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 39"
+authority-type: father
+edition: "PG 39"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/476.xml)"
 status: current
-anchors: "sigla.reference — {#pg.39.colN}"
+anchors: "migne-column — {#pg.39.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.39.colN}"
 **Author**: PG 39 (anthology)  
 **Series**: PG 39  
 **Columns**: 5  
-
 [5] {#pg.39.5}
 
 ### ΔΙΔΥΜΟΥ ΤΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΤΑ ΣΩΖΟΜΕΝΑ ΠΑΝΤΑ.

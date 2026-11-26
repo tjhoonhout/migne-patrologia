@@ -1,17 +1,17 @@
 ---
-id: pl.090.2186
-sigla: pl.90.proverbs
+id: pl.090.2186.la
+work: pl.090.2186
 title: "Proverbs"
-work: "Proverbs"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90–1114A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2186.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Proverbs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
 **Columns**: 90–1114A  
-
 [90] {#pl.90.90}
 Proverbia
 VENERABILIS BEDAE PRESBYTERI PROVERBIORUM LIBER.
@@ -92,7 +91,7 @@ Ante conversionem praecedit turba peccatorum, post conversionem sequitur turba t
 Alterius virtutis ope virtus indiget omnis.
 
 
-[1092A] {#pl.90.1092a}
+[1092A] {#pl.90.1092a.2}
 Amare recta non poteris, nisi pro Christo humilieris.
 Ad humilitatem non potes pervenire, nisi magna utriusque hominis contritione.
 Ardua fides robustos exigit annos.

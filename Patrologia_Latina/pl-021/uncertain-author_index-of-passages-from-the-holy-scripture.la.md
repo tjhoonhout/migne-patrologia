@@ -1,17 +1,17 @@
 ---
-id: pl.021.1320
-sigla: pl.21.index-of-passages-from-the-holy-scripture
+id: pl.021.1320.la
+work: pl.021.1320
 title: "Index of passages from the Holy Scripture"
-work: "Index of passages from the Holy Scripture"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1320.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Index of passages from the Holy Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Index locorum ex sacra scriptura
 INDEX LOCORUM EX SACRA SCRIPTURA QUI IN RUFINI OPERIBUS SPARSIM LAUDANTUR, AUT EXPLICANTUR. (In hoc Indice revocatur lector ad numeros in Rufini Operibus et in Appendice ad Rufinum crassiori charactere expressos.)
@@ -81,5 +80,5 @@ II. PETRI.
 APOC. Cap. II. Quales oportet nos esse in sanctis conversationibus, exspectantes adventum Domini, etc. Ap. 554 III. Christus est in dextera Dei sedens in coelis. 94 II. Quia Christus mortificatus carne, vivificatus autem spiritu, qui in ipso habitat, eis qui in carcere conclusi erant descendit spiritibus praedicare, qui increduli fuere in diebus Noe. 89 Cap. II. Quando coeli ardentes magno impetu transibunt: et elementa ignium ardoribus decoquentur. Ap. 493 Cap. IV. Et requiem non habebant die ac nocte, dicentes Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth, qui erat et qui est, etc. 61 XVII. Aquae multae, etc. Ap. 6
 
 
-[21] {#pl.21.21}
+[21] {#pl.21.21.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

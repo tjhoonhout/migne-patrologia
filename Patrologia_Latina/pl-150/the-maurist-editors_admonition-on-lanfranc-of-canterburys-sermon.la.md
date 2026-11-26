@@ -1,17 +1,17 @@
 ---
-id: pl.150.6916
-sigla: pl.150.admonition-on-lanfranc-of-canterburys-sermon
+id: pl.150.6916.la
+work: pl.150.6916
 title: "Admonition on Lanfranc of Canterbury's Sermon"
-work: "Admonition on Lanfranc of Canterbury's Sermon"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6916.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Admonition on Lanfranc of Canterbury's Sermon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Monitum
 DE OPUSCULO SUBSEQUENTI MONITUM.( Hist. litt. de la France, VIII, 293.)

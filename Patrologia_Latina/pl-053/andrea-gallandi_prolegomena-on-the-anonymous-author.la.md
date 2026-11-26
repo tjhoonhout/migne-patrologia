@@ -1,17 +1,17 @@
 ---
-id: pl.053.5016
-sigla: pl.53.prolegomena-on-the-anonymous-author
+id: pl.053.5016.la
+work: pl.053.5016
 title: "Prolegomena on the Anonymous Author"
-work: "Prolegomena on the Anonymous Author"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5016.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Prolegomena on the Anonymous Author
@@ -19,27 +19,26 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Prolegomena de anonymo auctore
 PROLEGOMENA. GALLANDII PROLEGOMENON DE ANONYMO AUCTORE PRAEDESTINATI. (Galland. Vett. Patrum Biblioth. tom. X.)
 
 
-[0579C] {#pl.53.0579c}
+[579C] {#pl.53.579c}
 I. Quisnam fuerit auctor Praedestinati, complures feruntur eruditorum conjecturae quas multis referre singillatim instituti nostri ratio haud sinit. Verum ne officio nostro prorsus deesse videamur, ea tantum in medium adducemus quae quid de auctore ipso quidve de illius opere censendum sit satis prodant. Sirmonius qui nostrum anonymum scriptorem primus in lucem extulit, cum codex vetus, optimae caeteroqui notae, auctoris nomen haud exploratum haberet, ne inscriptione captus omnino liber prodiret, adscititium fingens titulum, Praedestinati nomine opus praenotavit. Deinde conjecturis indulgens, libri auctorem Arnobium Juniorem cujus exstant in Psalmos Commentarii, ob styli sententiarumque affinitatem auguratus est. Quapropter ad Praedestinati calcem Arnobiana excerpta subjecit; quae deinceps Sirmondianorum editor aliis viginti circiter locis ex iisdem Arnobii Commentariis, sibi ab Harduino indicatis, auxit. Sirmondi conjectationem probatam quoque Petavio novimus. Postquam enim animadvertit 1 , Praedestinati auctorem Fausto Reiensi antiquiorem videri; eumque dum S. Augustini partes contra Praedestinatos ac Pelagianos tueri velle praeseferebat, manifeste praevaricatum fuisse, quippe qui multa intexuerit quae Pelagianismum redoleant, tandem concludit 2 : « Non dissimilis notae ac genii est Arnobius Junior in Commentario ad psalmum CXLVII..... ut ab eodem auctore utraque profecta videri possint: quod merito viri docti suspicantur. » Atque haec eadem sententia tum Tillemontio 3 , tum vero in primis Historiae litterariae Gallicae auctoribus arrisisse comperitur 4 .
 
 
-[0581A] {#pl.53.0581a}
+[581A] {#pl.53.581a}
 II. In aliam sententiam abiit Holstenius. Is namque, ut refert Baunius 5 , Roma Sirmondo nuntiavit, in bibliothecae Barberinae veteri codice Praedestinati opus Primasio ascribi; cujus codicis auctoritatem testimonio quoque Isidori praesulis Hispalensis confirmari existimavit, qui tradit 6 Primasium Africanum episcopum composuisse sermone scholastico de haeresibus libros tres directos ad Fortunatum episcopum. Neque aliter censuit Rigaltius, qui semel iterumque Praedestinati librum sub Primasii nomine laudat 7 . Quin et Mabillonius in Augiensi bibliotheca se inspexisse testatur 8 Sirmondi Praedestinatum cum hoc titulo qui dilutiori tantisper atramento scriptus est, sed antiqua manu: Opus sancti Primasii discipuli Augustini de haeresibus num. XC. Verum tum ex Isidori verbis probe intellectis, tum etiam ex litteris quas ad Holstenium Sirmondus rescripsit, ab editore Sirmondianorum in aditu Praedestinati appositis, alios prorsus anonymi nostri libros ab iis fuisse quos a Primasio conscriptos memorat Isidorus, satis constat. Praeterea de Praedestinati opere quaestionem historico-theologicam accuratam evulgavit Piccinardus, simulque putavit illius auctorem fuisse aut Vincentium quemdam presbyterum natione Gallum, cujus meminit Gennadius 9 , aut potius Vincentium Victorem contra quem libros de Anima et ejus Origine scripsit S. Augustinus. Verum quid de illius placitis sentiendum sit viri eruditi prodidere 10 . Aliorum porro conjectationes de hujusce operis auctore nihil moror, sive Harduini qui a Reginbaldo monacho Benedictino ante annos 850 fuisse librum exaratum, nullo teste in medium prolato, fidenter affirmat 11 , sive Oudini qui ejusdem scriptorem fuisse Vincentium Lerinensem sibi persuadet 12 : quem propterea Historiae litterariae Gallicae auctores solide prae caeteris refutarunt 13 . Sed hac de re tantilla satis multa.
 
 
-[0581C] {#pl.53.0581c}
+[581C] {#pl.53.581c}
 III. Jam vero ad opus ipsum quod attinet, virorum doctorum verbis utimur 14 , quibus illud penitius lectores agnoscant. « Auctor itaque, quisquis demum is fuerit, opus suum in tres libros dispertivit. Et in primo quidem nonaginta haeresum catalogum contexuit, quas ex Hygino, Polycrate Africano et Heliodoro, quos haeresum scriptores nominavit ante hunc nemo, dicit excerptas; nec Augustinum memorat, ex cujus libro de Haeresibus exscribit quidquid recitat quod sit bonum; reliqua enim vel ex ingenio videntur conficta, et toti antiquitati sunt prorsus ignota; vel si ad vivum resecentur, dubia esse aut falsa inveniuntur. Secundo libro opusculum exhibet, quod Praedestinatianorum errores complectitur. Hoc Augustino a Praedestinatianis scribit attributum, ut tanti doctoris nomine suae sententiae patrocinarentur: quod tamen, inquit, cum Coelestinus legisset, ita exhorruit, ut illud juberet perpetuo damnari silentio. Pater Piccinardus Evodium Uzalensem hujus libelli suspicatur auctorem 15 ; hunc enim Praedestinatianam haeresim quam in Adrumetino monasterio exortam cum Sirmondo censet, coluisse conjicit. Porro huic Evodii libro in Gallias delato Augustini nomen inscriptum, et ex eo Vincentianas objectiones, quibus satisfecit S. Prosper, sumptas autumat: aliaque ejus generis non pauca deducit, quae neque nobis neque cuiquam probatum iri existimamus. Nam monachos Adrumetinos a Praedestinatianorum haeresis suspicione satis purgat Norisius 16 ; Evodius autem qui Augustini doctrinam probe tenuit, in eam reprehensionem adduci infirmissimis conjecturis non debet; caetera vero quae his fundamentis nituntur, non minus sunt imbecilla, ut ne sit opus refellere. Hunc librum a Semipelagianis suppositum credimus: qui si diabolicum errorum indiculum, teste Prospero, confinxerunt, eosque ascripserunt Augustino quidni hunc librum erroribus redundantem eosdem scripsisse, et Augustini nomine edidisse suspicemur? Auctor vero Praedestinati, cum hunc librum Coelestino oblatum et ab eo damnatum narrat, non minus videtur finxisse; quippe S. Coelestinus hac de re nihil attigit in epistola quam sub vitae finem in Prosperi Hilariique defensionem exaravit. Praeterea nec S. Prosperum, nec reliquos S. Augustini discipulos fideique catholicae vindices, eum librum qui tantam Augustino calumniam, tantum fidei periculum inferebat, nunquam, ut Augustini fideique doctrinam vindicarent, refellisse incredibile est 17 . Tandem tertius liber dum praedictum opus rejicit, plures Pelagianorum ac Semipelagianorum errores inculcat. Eamdem cum Pelagio gratiam praedicat; fidem ac bonae voluntatis initium cum Semipelagianis voluntati tribuit; concupiscentiam, non secus ac Julianus, appellat bonam; iisdemque pene verbis utitur, quae in Juliani fragmentis leguntur. Ex quo patet auctorem Pelagianis ac Semipelagianis haereticis coaptandum. » Huc usque viri eruditi. Neque omittendus hac de re Tillemontius 18 .
 
 
-[0582D] {#pl.53.0582d}
+[582D] {#pl.53.582d}
 IV. Praedestinatum edidit Sirmondus Parisiis anno 1643. Insequente autem anno 1644, ibidem prodiit Gallice peracris hujusce operis censura sic inscripta: Censure du Praedestinatus du P. Sirmond, par le sieur Auvray: quae deinceps, Latine reddita in Hollandia una cum Praedestinato anno 1645, prelo commissa perhibetur. Sub eo nomine Dn. Auvray alii Arnaldum, alii vero Blondellum, ut Grotio visum 19 , latere existimarunt. Sed verum censurae auctorem fuisse comperimus 20 Dn. de Barcos, Joannis Vergerii famosi abbatis San-Cyrani nepotem. Hinc causa et occasio Sirmondo Historiae Praedestinatianae scribendae, quam libris Praedestinati subjecimus. Quo de opere varia circumferuntur virorum doctorum judicia. Eos qui eamdem Historiam suis suffragiis comprobarunt, recenset Sirmondianorum editor 21 . Verum aliter censuit eminentissimus scriptor, qui de hacce Historia hujusmodi judicium tulit 22 : « Quae de haeresi Praedestinatiana edisseruit Sirmondus, ea scripsit effeta aetate, octogenario major. In quibus tam longe a veritate deflexit, ut ejusdem Historia a Gilberto Maguino V. C. Galliarum regi a consiliis, et in sacra ac profana historia versatissimo, fabula ignominiae causa fuerit nuncupata. Hic autem scriptor adeo solide ac nervose tria priora capita Historiae Sirmondianae de Praedestinatianis confutat, ut Ludovicus Cellotius in historia Gotteschalcana in qua Maguinum refellendum suscepit, libro II, cap. 2, ubi de Praedestinatianis agit, ne verbum quidem pro suo Sirmondo eidem Maguino reponere potuerit. » Hactenus V. C. In eamdem porro sententiam Tillemontius 23 .
 
 
-[53] {#pl.53.53}
+[53] {#pl.53.53.2}
 Petav., Theol. dogm., tom. IV, part, II, lib. XIII, cap. 6, § 3. Id., ibid., § 11. Tillem., Mém. eccl., tom. XVI, pag. 21. Hist. littér. de la France, tom. II, pagg. 349-351. Baun., praefat. ad tom. I Opp. Sirmond., § 7. Isid. Hisp., de Seript. eccl., cap. 9. Rigalt., ad Cypr. epistt. 49 et 55. Mabill., Iter Germ., inter Analect. pag. 15, edit. in-fol. Gennad. de Vir. illustr., cap. 80. Baun., praefat. ad tom. I Opp. Sirmond., § 7; Balter., Observ. lib. II, cap. 10, ad tom. IV Noris. pag. 922. Hard., Dissert. de Bapt., § 13, inter opp. select., p. 235. Oudin., de Script. eccl., tom. I, pag. 1247. Hist. littér. de la France, tom. II, pag. 313 seqq. Baller., I. c., pag. 921 seq. Vid. Baun. praefat. ad tom. I Opp. Sirmond., § 7. Noris., Hist. Pelag. lib. II, cap. 15, tom. I Opp. Noris., pag. 441. Vid. Pagium ad ann. 490, § 13. Tillem., Mem. eccl. tom. XVI, pag. 20. Grot., part. II, epist. 699. Hist. littér. de la France, tom. II, pag. 350. Baun., praefat. ad tom. IV, § 5. Noris., Hist. Pelag. lib. II, cap. 4, Opp. tom I, pag. 440. Tillem., Mem. eccl., tom. XVI, pag. 19.

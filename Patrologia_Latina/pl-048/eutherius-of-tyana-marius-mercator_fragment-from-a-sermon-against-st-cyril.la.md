@@ -1,17 +1,17 @@
 ---
-id: pl.048.4607
-sigla: pl.48.fragment-from-a-sermon-against-st-cyril
+id: pl.048.4607.la
+work: pl.048.4607
 title: "Fragment from a sermon against St. Cyril"
-work: "Fragment from a sermon against St. Cyril"
 creator: "Eutherius of Tyana; Marius Mercator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4607.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Fragment from a sermon against St. Cyril
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Eutherius of Tyana; Marius Mercator  
 **Series**: PL 48  
 **Columns**: 48  
-
 [48] {#pl.48.48}
 Fragmentum ex sermone adversus S. Cyrillum
 III. EUTHERIUS THYANENSIS.
@@ -40,7 +39,7 @@ Sed jam supradicti Eutherii versuta pravitas, et nihil apud fideles ulterius val
 ### FRAGMENTUM Ex Eutherii Nestoriani sermone adversus S. Cyrillum, interprete Mario Mercatore.
 
 
-[1086A] {#pl.48.1086a}
+[1086A] {#pl.48.1086a.2}
 FRAGMENTUM Ex Eutherii Nestoriani sermone adversus S. Cyrillum, interprete Mario Mercatore.
 
 
@@ -64,7 +63,7 @@ Cur autem et Dominus aiebat: Spiritus promptus est, caro autem infirma (Matth. X
 EPILOGUS.
 
 
-[1087] {#pl.48.1087}
+[1087] {#pl.48.1087.2}
 Haec interim cursim, ne modum libri supergredi videamur, expressimus, plurimorum virulenta contagia simplicitatem fidelium [ Baluz. add. simplici teste] fallentium, congruo tempore, favente Deo, diffusius prodituri.
 
 
@@ -77,5 +76,5 @@ Dic, o haeresis ingrata, crudelis, et impia, cui Christi Domini nostri voluntari
 [ 8 Sed ne solita calumnia Nestorii sectatores et 9 Eutychianos criminentur qui suo dogmati nefario reluctantur. Est enim hoc haeresibus utriusque concretum, ut contra quamlibet earum catholicus disputator assurgat, neutri crimen suspicionis effugiat, dum nos Eutychianam refellentes insaniam Nestorianos appellare non desinant, et e contra Nestorii complices catholica veritate convicti refutatores suos Eutychianos existere mentiantur; necessarium profecto credidimus utramque pravitatem sua per plurimos ignorantia serpentem beatissimi Patris Joannis Tomitanae urbis episcopi provinciae Scythiae, 10 sermonibus prodere.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 De ipsius cum persona tum libris dissertationem addemus in appendice ad auctarium Theodoreti; haec in antecessum. Fuit ille Thyanorum metropolita, Constantinopolitanae dioecesis, Nestorio imprimis addictus: subscripsit septimo quidem loco relationi Nestorii de prima actione concilii Ephesini; vigesimo autem sexto, depositioni Cyrilli et Memnonis. Fit etiam ipsius mentio in sacra imperatoris ad Ephesinum concilium, in conciliabulo Joannis Antiocheni per Joannem sacrarum comitem lecta, et omnibus in locis in quibus catholici schismaticorum nomina recensent. Inter conditiones pacis Ecclesiarum disceptandas, pugnatum est ab Orientalibus pro ipsius Helladiique Tarsensis, et Himerii Nicomediensis, ac Dorothei Martianopolitani restitutione; sed repugnarunt acriter Alexandrini, atque ita homines illi quatuor pacis beneficio gavisi non sunt. Vide epistolam a Cyrillo ad Donatum, post sedatas Ecclesiarum turbas scriptam. In hunc usque diem sermones qui in secundo tomo Operum Athanasii inscribuntur in varias haereses, Sculteto interprete, auctore incerto vulgati sunt; alii Athanasio, alii Maximo martyri, alii ignoto alicui tribuendos putarunt. Verum parentem demonstrat eo certius Mercator, quo insigne fragmentum sermonis adducit. Sed de sermonibus Eutherii longe plura in dissertatione mox appellata. Restituimus, quantum conjectura ex antecedentibus et consequentibus facta sinit, ea quae in manuscriptis codicibus desiderantur, ipsaque idcirco alio charactere distinximus, ne fortasse quispiam suppositionis vitium nobis objiceret. Hanc Cyrillus sententiam protulit tum in epistola tertia ad Nestorium, aliisque passim in locis, tum in scholiis, eamque in defensione duodecimi anathematismi adversus Orientales innuit, auctoritate magni Basilii dicentis Deum impassibiliter per carnem morti esse conjunctum, τὸν Θεὸν διὰ σαρκὸς συμηλακῆναι τῶ θανάτω ἀπαθῶς. Apud Theodoretum, in impassibili, Eranistes hanc loquendi formulam quasi communem apud catholicos admittit: Impatibiliter ipsum passum esse dicimus. Quod dictum Theodoretus velut ridiculum traducit: Quis compos mentis ridiculas istas verborum ambages ferat? Impatibilem enim passionem nemo umquam audivit, nec mortem immortalem. Quod enim est impatibile, passum non est, et quod passum est, impatibile non manet. Riserat prius et istam Cyrilli sententiam, Verbum carne passum est, ut inde non obscure pateat Eranistae nomine non Eutychem, quae multorum credulitas, sed Cyrillum reipsa significari. Observa porro curiose Theodoretum ex libro Ambrosii de Incarnatione, et quidem ex capite quinto, testimonium decerpsisse, quo uteretur ad rem suam; nec ea tamen verba attulisse quae Mercator, quamvis faciant plurimum ad discernendas in Christo naturas, non alia procul de causa quam quia isto capite admirabilis continetur locus ad rem qua de agitur, ipsumque Theodoretum, aut certe Nestorium, convincendum. Adversus omnes (haereses) generalis ista est fides, quia Christus est Dei Filius, et sempiternus ex Patre, et natus ex Virgine. Quem quasi gigantem sanctus David propheta describit, eo quod biformis geminaeque naturae unus sit consors Divinitatis et corporis, qui tamquam sponsus procedens de thalamo suo, exsultavit tamquam gigas ad currendam viam; sponsus animae secundum Verbum, gigas terrae, quia usus nostri officia percurrens, cum Deus semper esset aeternus, incarnationis sacramenta suscepit; non divisus, sed unus, quia utrumque unus, et unus in utroque, hoc est, vel Divinitate, vel corpore. Non enim alter ex Patre, alter ex Virgine; sed idem aliter ex Patre, aliter ex Virgine. Generatio generationi non praejudicat, nec caro Divinitati, quia nec pignus Patri, nec voluntas passioni, nec passio voluntati. Lusoria disciplina. Sic restituimus ex codice Vaticano pro eo quod ex Bellovacensi ediderat Garnerius, luxuria et disciplina. Sic alibi lusoria aliquando scriptum fuisse pro luxuria ostendimus in notis ad caput 21 Lactantii de Mortibus peccatorum. Porro istam emendationem probant verba Graeca istius fragmenti, quae exstant in tomo II Opp. S. Athanasii p. 305; et inde in auctario Operum Theodoreti p. 701. [BALUZ.] Id est, loquamur. [BALUZ.] Desunt apud Garnerium haec uncinis inclusa. Restituimus ex Baluzio, qui sic exagitat omissionem Garnerii: « Ista exciderunt in editione Garnerii. Exciderunt, inquam: nam ipse in praefatione generali p. VI ( Sup. col. 15-16) eorum partem refert, et his claudi librum scribit. Sunt autem omnia ista magni momenti. » [EDIT.] Hinc colligi potest ista scripta esse a Mercatore aliquanto post tempora concilii Chalcedonensis.[BALUZ.] Sequebantur ergo postea excerpta ex operibus Joannis Tomitani, quae interciderunt. [BALUZ.]

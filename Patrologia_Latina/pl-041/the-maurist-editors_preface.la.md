@@ -1,25 +1,24 @@
 ---
-id: pl.041.6982
-sigla: pl.41.preface
+id: pl.041.6982.la
+work: pl.041.6982
 title: "Preface"
-work: "Preface"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 41"
-columns: "41–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 41"
+columns: "41–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6982.xml)"
 status: current
-anchors: "sigla.reference — {#pl.41.colN}"
+anchors: "migne-column — {#pl.41.colN}"
 ---
 
 # Preface
 
 **Author**: The Maurist Editors  
 **Series**: PL 41  
-**Columns**: 41–0011  
-
+**Columns**: 41–11  
 [41] {#pl.41.41}
 Praefatio
 IN TOMUM SEPTIMUM Praefatio.
@@ -30,7 +29,7 @@ Volumina prima hujus operis non plus tria viderat Macedonius Africae vicarius, c
 Eximium hoc opus Marcellini studio debemus. Quanquam enim Augustinus civitatis coelestis charitate satis adduceretur ad scribendum, fecit tamen etiam provocatus a Marcellino, cujus haec ea de re in epistola ad Augustinum exstat postulatio: « Ego vero ad haec omnia, . . . . . . . . . , libros confici deprecor, Ecclesiae; hoc maxime tempore, incredibiliter profuturos » (Epist. 136, n. 3) . Cui rescribens Augustinus initio quidem significat cupere se de his agere « non librorum negotio, sed epistolari, si potest sat esse, colloquio: » postea tamen quam ibi Paganorum quaestiones enodavit, si quid contra moveat, « vel epistolis, vel libris, » ad omnia responsurum se pollicetur (Epist. 137, nn. 1, 20) .
 
 
-[0011] {#pl.41.0011}
+[11] {#pl.41.11}
 Hanc ad Marcellinum epistolam, in qua de edendis contra Paganos « vel epistolis, vel libris, » adhuc deliberandum relinquit, scripsit anno Christi 412. Quapropter discedere nos Oportet a Baronii opinione, qui hos libros ideo ponit anno 411 inchoatos, quia Romanae claeis, quae anno 410 contigit, occasione prodierunt. Coeptos itaque non arbitramur nisi paulo ante Marcellini caedem, quam anni 413 mense septembri factam observamus in epistola ad Caecilianum (Epist. 151, n. 6, nota a) : nam et ab exordio secundi libri deinceps ad ipsum, cujus nomini omnes dedicati sunt, Marcellinum nunquam sermo dirigitur. Duos libros, quartum et quintum, in epistola ad Evodium sub anni 415 finem scripta, memorat sanctus Doctor se tribus aliis adjunxisse (Epist. 169, n. 1) , hoc ipso anno 415 inchoatos et perfectos. Undecimum, editis jam ante aliis decem, scribebat circiter annum 416, teste Orosio in praefatione ad Historiarum opus eo fere anno inchoatum. Quarti decimi meminit ipse Augustinus in libro contra Adversarium Legis et Prophetarum primo, quem circa annum 420 edidit. Tandem immensum hoc opus, quo se per aliquot annos detentum dicit, non multo post anni 426 finem absolutum esse probant Retractationes: in quibus, anno certe 426 aut 427 perfectis, libro secundo, capite quadragesimo primo, citatur liber de Civitate Dei postremus. Nec referendum hic quod in eam rem ad caput octavum libri vigesimi secundi adnotamus, necnon in fine libri decimi octavi, ubi Baronii et Coquaei, qui libros de Civitate Dei posteriores non ante annum 429 scriptos putant, sententia discutitur.
 De nostro jam labore nihil interest mentionem injicere. Certe quidem haud nos poenitet tam multa exemplaria, quorum Syllabum infra habes, evolvisse ac perlegisse: quippe qui hos libros propter reconditiorem doctrinam, Graecasque ac Romanas antiquitates passim inspersas, collatione veterum codicum indigere prae caeteris, non solum eruditorum admonitione, sed etiam usu nostro ac experientia didicimus. Capitulorum cum argumentis suis distinctionem, quam improbare voluit nonnemo, habent codices ante nongentos annos scripti, et digna est profecto quae Augustini opera aut jussu adjecta credatur ad juvandos lectores, sed absoluto jam opere, quemadmodum in sacris Libris olim factum erat.
 Postremo quod ad Commentarios hujus operis attinet, quos virorum prudentum et litteratorum consilio ac auctoritate adducti praeterimus, eos perlustravimus diligenter, et excerptas ex iis in loca difficilia observationes illustriores huc transferendas curavimus.

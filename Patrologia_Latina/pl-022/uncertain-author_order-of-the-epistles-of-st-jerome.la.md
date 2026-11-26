@@ -1,17 +1,17 @@
 ---
-id: pl.022.1716
-sigla: pl.22.order-of-the-epistles-of-st-jerome
+id: pl.022.1716.la
+work: pl.022.1716
 title: "Order of the Epistles of St. Jerome"
-work: "Order of the Epistles of St. Jerome"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1716.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Order of the Epistles of St. Jerome
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Uncertain author  
 **Series**: PL 22  
 **Columns**: 22  
-
 [22] {#pl.22.22}
 Ordo epistolarum S. Hieronymi
 ORDO EPISTOLARUM SANCTI HIERONYMI CUM ANTIQUIS EDITIONIBUS ET BENEDICTINA COMPARATUS.
@@ -30,5 +29,5 @@ ORDO Veterum editionum. Epist. ORDO HUJUS EDITIONIS. EPIST. ORDO Benedictinae Ed
 Epistola quae in veter. Edit. sub n. XL. habetur, heic non apponitur inter Hieronymianas, utpote quae urbem Leges memorat, atque alia recentioris aevi argumenta, ideoque inter supposititias in tomum ultimum conjecta est.
 
 
-[22] {#pl.22.22}
+[22] {#pl.22.22.2}
 This index refers to the Epistolae S. Hieronymi between columns 325 and 1224 of this volume.

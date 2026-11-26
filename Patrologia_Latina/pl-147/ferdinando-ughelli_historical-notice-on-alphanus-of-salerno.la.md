@@ -1,17 +1,17 @@
 ---
-id: pl.147.8634
-sigla: pl.147.historical-notice-on-alphanus-of-salerno
+id: pl.147.8634.la
+work: pl.147.8634
 title: "Historical notice on Alphanus of Salerno"
-work: "Historical notice on Alphanus of Salerno"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147–1220C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8634.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Historical notice on Alphanus of Salerno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 147  
 **Columns**: 147–1220C  
-
 [147] {#pl.147.147}
 Notitia historica
 NOTITIA HISTORICA.(UGHELLI, Italia sacra, t. VII, p. 380.)

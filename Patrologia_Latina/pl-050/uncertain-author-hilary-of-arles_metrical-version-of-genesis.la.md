@@ -1,17 +1,17 @@
 ---
-id: pl.050.2292
-sigla: pl.50.metrical-version-of-genesis
+id: pl.050.2292.la
+work: pl.050.2292
 title: "Metrical Version of Genesis"
-work: "Metrical Version of Genesis"
 creator: "Uncertain author (Hilary of Arles?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2292.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Metrical Version of Genesis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Uncertain author (Hilary of Arles?)  
 **Series**: PL 50  
 **Columns**: 50  
-
 [50] {#pl.50.50}
 Metrum in Genesim
 METRUM IN GENESIM, AD LEONEM PAPAM, Quod Hilarii Arelatensis episcopi opusculis a Quesnelio subjectum fuit.

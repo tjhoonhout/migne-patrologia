@@ -1,17 +1,17 @@
 ---
-id: pl.152.7451
-sigla: pl.152.to-saint-bruno
+id: pl.152.7451.la
+work: pl.152.7451
 title: "To Saint Bruno"
-work: "To Saint Bruno"
 creator: "Theodorus Petreius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 152"
+authority-type: father
+edition: "PL 152"
 columns: "152"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7451.xml)"
 status: current
-anchors: "sigla.reference — {#pl.152.colN}"
+anchors: "migne-column — {#pl.152.colN}"
 ---
 
 # To Saint Bruno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.152.colN}"
 **Author**: Theodorus Petreius  
 **Series**: PL 152  
 **Columns**: 152  
-
 [152] {#pl.152.152}
 Divo Brunoni
 DIVO BRUNONI CARTHUSIANORUM FUNDATORI PRO P. THEODORO PETRAEO CAMPENSI EJUSDEM ORDINIS APUD UBIOS PROFESSO.

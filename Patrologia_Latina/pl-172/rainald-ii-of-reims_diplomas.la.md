@@ -1,17 +1,17 @@
 ---
-id: pl.172.7871
-sigla: pl.172.diplomas
+id: pl.172.7871.la
+work: pl.172.7871
 title: "Diplomas"
-work: "Diplomas"
 creator: "Rainald II of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7871.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Rainald II of Reims  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Diplomata
 RAINALDI II ARCHIEPISCOPI REMENSIS DIPLOMATA.
@@ -164,5 +163,5 @@ Testes de capitulo:
 Guiricus decanus, Helyas, Obertus, Hugo de Manso, Tebaldus Linotet, Odardus Hairicus, Thebaldus Guichardus, Robertus, Enaldus de Melphi, Pontius de Tilia, Nicolaus.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Lege XXIV aut XXV. Quae sic pergit: « Circa ecclesiam, et duae partes decimae de Selincuria, et tres partes ejusdem decimae quas tenebant Joannes de Boiasvile, Radulphus Haleus, Aluricus de Poiz, et tertia pars decimae de Worluis, quae omnia Drogo et filius ejus ecclesiae libere concesserunt; et tertia pars decimae de Tenceneul-maisnil quam dedit Rogerus de Selincuria; decimae etiam omnium animalium et hortorum ejusdem loci, quas concessit domnus Frumaldus prior et universum capitulum ecclesiae Beati Martini Ambianensis fratribus ibidem Deo servientibus, et decima totius terrae Ernoldi sacerdotis fratrisque ejus Clari, et tertia pars decimae quae pertinet ad altare d' Estruisuiz, et decima terrae Valteri Wastel et filii ejus Radulphi. Terra etiam de Teneulmaisnil, quam Rogerus Claboldus, Eustachius et Walterus Bonardus eidem ecclesiae dederunt, concedente Drogone de Selincuria a quo tenebant, e t decima quam dedit Bernardus le Wales; terra quoque de Curia de Gislebert-maisnil, quae est a via quae ducit ad Vilers, usque ad viam quae tendit ad Broecort, et pratum quod est juxta eamdem viam, quae omnia Guillelmus Bisete suique homines, scilicet Ingerannus de Belnay et Renoldus de Gislebert-maisnil quidquid in eis possidebant eidem ecclesiae concesserunt, et tertia pars decimae ejusdem terrae quam Radulphus de Gislebert-maisnil et filii ejus dederunt. Tertia vero pars decimae altaris et curia libera, quae domnus Guarinus episcopus et domnus Symon archidiaconus eidem ecclesiae concesserunt, et campus quem dedit supradictus Renoldus, cujus terragium et decimam sibi retinuit; pars etiam molendini quae fuit Guillelmi conversi ecclesiae sancti Judoci, quam abbas omnisque conventus sancti Judoci eidem ecclesiae concesserunt. »

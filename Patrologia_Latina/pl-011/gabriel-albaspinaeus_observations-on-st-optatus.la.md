@@ -1,17 +1,17 @@
 ---
-id: pl.011.214
-sigla: pl.11.observations-on-st-optatus
+id: pl.011.214.la
+work: pl.011.214
 title: "Observations on St. Optatus"
-work: "Observations on St. Optatus"
 creator: "Gabriel Albaspinaeus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11–1179B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/214.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Observations on St. Optatus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Gabriel Albaspinaeus  
 **Series**: PL 11  
 **Columns**: 11–1179B  
-
 [11] {#pl.11.11}
 Observationes in S. Optatum
 GABRIELIS ALBASPINAEI EPISCOPI AURELIANENSIS OBSERVATIONES IN SANCTUM OPTATUM EPISCOPUM MILEVITANUM.

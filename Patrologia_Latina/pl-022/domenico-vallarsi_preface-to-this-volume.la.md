@@ -1,17 +1,17 @@
 ---
-id: pl.022.8678
-sigla: pl.22.preface-to-this-volume
+id: pl.022.8678.la
+work: pl.022.8678
 title: "Preface to this volume"
-work: "Preface to this volume"
 creator: "Domenico Vallarsi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22–XLVII"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8678.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Preface to this volume
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Domenico Vallarsi  
 **Series**: PL 22  
 **Columns**: 22–XLVII  
-
 [22] {#pl.22.22}
 Praefatio hujus tomi
 Praefatio HUJUS TOMI.

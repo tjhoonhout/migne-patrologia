@@ -1,17 +1,17 @@
 ---
-id: pl.112.7845
-sigla: pl.112.preface-to-the-questions-on-penitential-canons
+id: pl.112.7845.la
+work: pl.112.7845
 title: "Preface to the Questions on Penitential Canons"
-work: "Preface to the Questions on Penitential Canons"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112–1333"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7845.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Preface to the Questions on Penitential Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112–1333  
-
 [112] {#pl.112.112}
 Praefatio in De quaestionibus canonum poenitentialium
 DE QUAESTIONIBUS CANONUM POENITENTIALIUM LIBRI TRES.

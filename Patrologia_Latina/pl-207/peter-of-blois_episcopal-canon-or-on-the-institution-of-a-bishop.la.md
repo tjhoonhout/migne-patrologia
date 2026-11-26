@@ -1,17 +1,17 @@
 ---
-id: pl.207.7478
-sigla: pl.207.episcopal-canon-or-on-the-institution-of-a-bishop
+id: pl.207.7478.la
+work: pl.207.7478
 title: "Episcopal Canon or On the institution of a bishop"
-work: "Episcopal Canon or On the institution of a bishop"
 creator: "Peter of Blois"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7478.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Episcopal Canon or On the institution of a bishop
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Peter of Blois  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Canon episcopalis sive De institutione episcopi
 CANON EPISCOPALIS ID EST TRACTATUS DE INSTITUTIONE EPISCOPI.
@@ -62,5 +61,5 @@ Illud nihilominus absurdum detestandumque dicitur, quod effracta ecclesiarum imm
 Duo sunt, justititia et libertas, pro quibus quisque fidelis usque ad sanguinem stare debet. Si ergo res exegerit, pro justitia et libertate Ecclesiae, non dubites facultates tuas raptoribus, famam ludibrio, fortunam periculis, et caput hostilibus gladiis objectare. Delectabile spectaculum est angelis, si sit homo pro justitia opprobrium abundantibus et despectio superbis 129 . Apostolus non verebatur vitam suam periculis exponere pro subjectis. Et ego, inquit, superimpendar pro animabus vestris 130 . Cum Dei beneficiis etiam angeli se impares fateantur, quid ei retribuere potes pro omnibus quae tibi ejus gratia praerogavit 131 ? Pro te posuit ad mortem animam suam, quid ergo vereris pro eo ponere vitam brevem, fragilem et incertam, quam lex mortis in proximo exactura est, et nunc eam salubrius posset offerre devotio? Utinam daret voluntas, quod necessitas extorquebit, et quod tunc solvetur ex debito, nunc offeretur ex voto; testimonio Veritatis 132 , qui vitam suam perdiderit, eam custodiet, et qui eam custodierit, perdet; longe consiliosius est perdere illam, ut custodias, quam custodire ut perdas. Si ergo Christi discipulus es, ignoscat zelus tuus, exsurgat episcopalis auctoritas, nec inveniaris in magnis minimus, qui magnus in minimis exstitisti. Si longa est manus regis, longior debet esse manus episcopi. Arripiat judicium manus tua. Si dixeris, plaga magna est, et curari non potest, scias quia major est divina misericordia, quam humana miseria. Spera et confide in eo qui posuit adjutorium super potentem 133 , cui non erit impossibile omne verbum. Stabulario dictum est: Curam illius habe 134 . Curam habere et non curare praeciperis. Cura ergo et labora; nam si aegrotum non curaveris, implesti tamen medici vices, si nihil ex contingentibus omisisti. Apostolus non dicit plus profui, sed plus omnibus laboravi 135 . Deus autem mercedem laborum sanctorum, non ex proventu laboris, sed ex labore metitur. Ideo Paulus non in plurima obventione laborum, sed in pluribus laboribus gloriatur 136 . Annuntia populo scelera eorum, si obduratae frontis sunt, et tu e diverso frontem tuam obdura, frontem duram fronte duriore obtundas, ut dicat tibi Dominus, quod legitur quandoque dixisse prophetae 137 : Dedi frontem tuam duriorem frontibus eorum. Sufficit, si cum Apostolo secura conscientia dicere merearis: Contestor vos hodie, quia mundus sum a sanguine omnium vestrum. Non enim subterfugi, quominus annuntiarem vobis omne consilium Dei 138 . Sicut beatus Hieronymus scribit 139 : Maluit Joannes periclitari apud regem, quam divinae legis silere justitiam. Elias contra Achab et Jezabel, et Joannes contra Herodem et Herodiadem missi sunt. Vide, si et tu a Deo missus es, ut magnates terrae arguas, Achab et Herode pejores. Constat enim Achab Judaeum, et Herodem proselytum fuisse; damnabilius autem est in Christiano quodlibet crimen, quam in proselyto vel Judaeo. Sic ergo studeas implere pontificem, ut in Domino vivas, et in Domino moriaris. Verbum Apostoli est: Sive vivimus, sive morimur, Domini sumus 140 . Vita quidem confessorem, causa martyrem facit; ubi autem persecutionis causa non imminet, pia in se ipsum crudelitas et desiderium patiendi vicem martyrii recompenset. Vale.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 Appellabatur hic Joannes de Constantiis, qui ex decano Ecclesiae Rothomagensis factus est episcopus Wigorniensis in Anglia. De eo vide quae diximus in notis ad epist. 121. Ruth 2. I Cor. 13. III Reg. 17. Exod. 16. Matth. 13. Sap. 7. Coloss. 2. Psal. 118. Matth. 23. Apoc. 10. I Thess. 4. Loquitur de Waltero de Constantiis Rothomagensi archiepiscopo, de quo videnda quae dicta sunt ad epist. 124. I Petr. 2. Psal. 119. Apoc. 4. Deut. 11. I Cor. 4. Ibid. Matth. 24. Coloss. 3. Philipp. 4. Rom. 1. Prov. 8. Eccli. 32. Prov. 25. Eccli. 14. Gen. 24. Eccli. 1. Psal. 48. I Joan. 4. Prov. 12. Prov. 16. Luc. 14. Rom. 8. I Cor. 7. I Cor. 9. Gal. 1. II Thess. 2. Gal. 1. Luc. 1. Sen. ep. 83. I Cor. 4. Cap. 1. Joan 5. Matth. 6. Joan. 8. I Cor. 15. Luc 10. II Cor. 12. Psal. 130. Job. 10. Psal. 142. Phil. 3. Ibid. II Cor. 11. Gal. 6. II Cor. 11. Eccle. 1 Psal. 37. Phil. 2. Marc. 10. I Petr. 50. Job. 14. Jer. 38. Prov. 1. II Cor. 12. Psal. 118. Ibid. Ruth, 1. Isai. 18. Isai. 65. Matth. 22. Psal. 72. Ose. 8. Gen. 46. Joan. 10. Jer. 1. I Cor. 6. Isai. 11. Psal. 145. Joan. 8. Gen. 18. Isai. 33. Matth. 10. Gen. 14. I Reg. 12. Psal. 118. Thren. 1. I Tim. 1. I Joan. 5. Psal. 36. Joan. 21. II Tim. 4. I Cor. 3. Sumitur scacarium pro aerario regio, sive pro curia regia, vel tribunali in aula Westmonasteriensi, ubi de rebus et reditibus fiscalibus barones quatuor definiunt, ex Glossario Matthaei Parisiensis. Videndus Guillelmus Somnerus in Glossario, et Vossius De vitiis sermonis, lib. II, cap. 17, et lib. III, cap. 44. Matth. 6. Matth. 23. Rufin. l. X Hist. c. 2; Greg. l. IV, ep. 75. Psal 38. Isai. 56. Psal. 77. Psal. 9. Psal. 65. Psal. 74. Isai 5. Cap. 5 et 9. I Cor. 11. Prov. 6. Lev. 20. Inst. § Item lex Jul. de adult. de pub. jud. Sueton. in Octavio, c. 65. Rom. 13. Rom. 2. Psal. 10. Prov. 18. I Reg. 18. Joan. 18. Luc. 23. Cap. 1. Psal. 79. Psal. 126. Psal. 149. Psal. 118. Luc. 22. Psal. 33. Jer. 26. Jer. 3. Psal. 122. II Cor. 12. Psal. 115. Matth. 10. Psal. 88. Luc. 10. I Cor. 15. II Cor. 11. Baruc. 8. Act. 20. In c. XI Matth. Rom 14.

@@ -1,17 +1,17 @@
 ---
-id: pl.106.4725
-sigla: pl.106.historical-notice-on-agnellus-of-ravenna
+id: pl.106.4725.la
+work: pl.106.4725
 title: "Historical notice on Agnellus of Ravenna"
-work: "Historical notice on Agnellus of Ravenna"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 106"
+authority-type: father
+edition: "PL 106"
 columns: "106"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4725.xml)"
 status: current
-anchors: "sigla.reference — {#pl.106.colN}"
+anchors: "migne-column — {#pl.106.colN}"
 ---
 
 # Historical notice on Agnellus of Ravenna
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.106.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 106  
 **Columns**: 106  
-
 [106] {#pl.106.106}
 Notitia historica
 NOTITIA HISTORICA IN AGNELLUM.(Apud Fabricium, Bibl. med. et inf. Lat.)

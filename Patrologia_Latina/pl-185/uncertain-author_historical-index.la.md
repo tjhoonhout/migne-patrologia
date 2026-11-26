@@ -1,17 +1,17 @@
 ---
-id: pl.185.1294
-sigla: pl.185.historical-index
+id: pl.185.1294.la
+work: pl.185.1294
 title: "Historical index"
-work: "Historical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1294.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Historical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Index historicus
 INDEX HISTORICUS VITAE SANCTI BERNARDI.
@@ -74,5 +73,5 @@ V
 W Tartense virginum monasterium ord. Cisterc. 1089, n. 1277. TESCELINUS pater S. Bernardi, 1060, 1061, n. 1062, 1073. Ejus elogium, 1062, 1235, 1275. TESCELINUS Nascardus, conversus Clarae-Vallensis, 1289. Teutonicorum cantica ad miracula S. Bernardi, 1182. Thau palatium Remense, 1322. THEOBALDUS comes Campaniae, in religiosos quam beneficus, 1113 et seq. Ejus elogium, 1114 et seq. Bernardi utitur consilio, 1113, 1114. Praesmonstratenses duos suis eleemosynis praeponit, 1114. A rege vexatus liberatur, 1114 et seq. De eo item, 1104, 1115, 1118, 1147, 1203 1274, 1277. THEODORICUS abbas Campensis, 1175, n. 1176 Tolosa civitas, 1193, 1267, 1267, 1268. Tornetae, nundinae exsecrabiles, 1084. Tornodorense castrum, 1189. Trajectum sedes episcopalis a S. Servatio translata, 1181. Transubstantiari, 1198. Trecae civitas, 1187. Treviris civitas, 1190. Triangulum castrum, 1147. Oppidum, 1188 Trium-Fontium monasterium in dioecesi Catalaunensi ordinis Cisterciensis, 1087, 1146. Tuillium castrum, 1066, 1238. Tullum civitas, 1192. Dicta urbs Leucorum, 1153. Tungris sedes a sancto Servatio Trajectum translata, 1181. Tunica S. Bernardi, 1130. Turegum urbs, 1171. Ulricus frater Guidonis de Acro-Monte, 1060. Unctio extrema. V. Viaticum. Ursi-Campus monasterium ord. Cist. 1292. Usuum Cisterciensium liber, 1189, n. Valcella monasterium ord. Cisterc, 1185. Valencenae oppidum grande et populosum, 1184. Vallis S. Petri, monasterium ord. Carthusiensis, 1231. Vallis-Aquae monasterium ord. Cist. 1124. Vallis-Regis monasterium, 1165. Viaticum extremae unctioni praemissum, 1283. Viatico praemissa extrema unctio, 1272. VICTOR antipapa, post Anacletum Innocentio reconciliatur, 1111. Viennae comes, 1288. Villare monasterium ord. Cisterc. in Brabantia, 1183 Vinea Clarae-Valli proxima excommunicata, 1288. Vino raro usi sunt primi Cistercienses, 1288, n. Virdunum civitas Lotharingiorum, 1134. Viride-Folium castrum, 1140. Ubi sedes est Satanae, 1195. Vita-Scholae ordinis Cisterc. monasterium in Dacia, 1221. VOLMARUS Constantiensis, monachus Clarae-Vallensis, 1175, 1177. WALTEBIUS de Monte-Mirabili infans S. Bernardi manum osculatur, 1084. WALTERIUS ejus avunculus, 1084. Wanda, vicus, 1187. WARNERIUS de Sumbernone, 1060. Weinterthur locus, 1171. WOLFO dux, 1185. Wormatia urbs, 1177.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type between columns 225 and 596

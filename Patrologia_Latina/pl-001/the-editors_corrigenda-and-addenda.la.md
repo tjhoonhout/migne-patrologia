@@ -1,17 +1,17 @@
 ---
-id: pl.001.3913
-sigla: pl.1.corrigenda-and-addenda
+id: pl.001.3913.la
+work: pl.001.3913
 title: "Corrigenda and Addenda"
-work: "Corrigenda and Addenda"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 1"
+authority-type: father
+edition: "PL 1"
 columns: "1–1135"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3913.xml)"
 status: current
-anchors: "sigla.reference — {#pl.1.colN}"
+anchors: "migne-column — {#pl.1.colN}"
 ---
 
 # Corrigenda and Addenda
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.1.colN}"
 **Author**: The Editors  
 **Series**: PL 1  
 **Columns**: 1–1135  
-
 [1] {#pl.1.1}
 Corrigenda et addenda
 CORRIGENDA ET ADDENDA.

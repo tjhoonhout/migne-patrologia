@@ -1,17 +1,17 @@
 ---
-id: pl.194.5145
-sigla: pl.194.book-against-two-heresies
+id: pl.194.5145.la
+work: pl.194.5145
 title: "Book against two heresies"
-work: "Book against two heresies"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5145.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Book against two heresies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Liber contra II haereses
 VEN. GERHOHI PRAEPOSITI REICHERSPERG. LIBER CONTRA DUAS HAERESES.(Eruit ex cod. ms. inclytae canoniae Reichersperg. adm. reverendus, et clarissimus Pater Felix Wirtenberger, ord. serv. B. M. V. theologus, et in monasterio Schonpihlensi in Austria prior; edidit D. B. Pezius Anecdot. t. I, parte II, p. 281.)
@@ -106,5 +105,5 @@ CAPUT VI. Non est Christi corpus, quod schismaticus, et officio sacerdotali priv
 Sed haereticus, vel schismaticus, ac presbyter depositus, cum non sit minister Ecclesiae, dum praesumit ministrare, habens quidem sacramentum, sed non sacramenti officium, speciem corporis Christi habet visibilem, sed essentia, res, et effectus longe est ab illo; quia, ut papa Pelagius dicit: Non consecrat, sed dissecrat, et sacrilega divisione speciem a sua essentia et re separat: unde reus efficitur corporis et sanguinis Christi, omnino illis consimilis, qui Christum occidendo vitam a vivificato separaverunt. Quemadmodum namque illis caro Christi mortua non profuit, apud quos, et quorum scelere mortuus in corde terrae fuit: sic istis non prodest species vita carens. Imo valde obest non solum sic ministrantibus, verum etiam illis scienter communicantibus post Ecclesiae interdictum, quam, qui non audit, erit sicut ethnicus et publicanus. Hinc sanctus Gregorius in registro suo capite ducentesimo quadragesimo partis secundae, damnatum sacerdotem pristini officii usurpatorem perpetua excommunicatione percutit, ita ut vix ei viaticum in fine vitae concedat. Hinc sancti Patres, in Antiocheno concilio capite quarto, cuilibet damnato, si aliquid de sacramentorum ministerio attingeret, omnem spem restitutionis vel locum satisfactionis penitus denegaverunt, omnesque ei intra damnationem communicantes sub communicatione damnaverunt. In Ecclesia vero ministrantibus digne, vel indigne his, qui habent officium, ratum est sacramentum, et salubre sacrificium his duntaxat qui rem cum effectu percipiunt, sive manducent corpus Christi secundum essentiam visibiliter communicando, sive abstineant a visibili et sacramentali manducatione, solius rei et effectus contenti participatione, vel communicatione, dummodo visibilem et sacramentalem non contemnant, vel ex neglectu dimittant suo tempore illud attendentes, quod Christus dicit: Nisi manducaveritis carnem Filii hominis, et biberitis ejus sanguinem, non habebitis vitam in vobis (Joan. VI, 54) . Quod tam de visibili, quam de invisibili manducatione dictum intelligitur, ut neutra negligatur. Porro si quis non ordinatus praesumit sacrificare, quia exorbitat a ritu ecclesiastico, neque speciem sacramenti habere dicendus est, ad cujus utique formam pertinet, ut nonnisi consecratus consecret. Unde Augustinus in lib. II contra Donatistas: « Sacramenta, quae schismatici, vel haeretici non aliter habent, nec aliter agunt, quam vera Ecclesia, cum ad nos veniunt, non emendamus, sed approbamus. » Colligi sane potest ex opposito, non esse approbanda pro sacramentis, quae contra Ecclesiasticum ritum sive intus sive foris aguntur a non ordinatis personis, quoniam aliter agunt quam vera Ecclesia, quae non judicat sacramenta dicenda, nisi quae ab ordinatis fuerint acta, non aliter quam agit ipsa. His autem, quae dicta sunt, caute pensatis, et perspectis in promptu est, eas auctoritates determinare, quae de sacramentis agendo videntur dissonare, dum aliae tam intra, quam extra Ecclesiam docent indifferentiam sacramentorum, aliae differentiam. Nam quae docent indifferentiam, asserendo, quod sacramenta ubicunque sunt, eadem ipsa sunt, respiciunt ad speciem visibilem pari modo intus et extra bonis et malis indifferentem in baptismate, in ordinatione, in missarum celebratione. Quae autem docent sacramentorum differentiam, respiciunt ad rem, et ejus efficientiam, quae foris non obtinetur, quaeque intus a malis non habetur, quanquam tamen corporis Christi essentia indifferenter tam apud malos quam apud bonos ministros inveniatur, a quibus, Ecclesia non contradicente, missa celebratur; quam qui carentes officio celebrant, si nunquam ordinati fuerunt, nec speciem sacramenti habere dicendi sunt, quae ordinatis et officio privatis denegari non potest propter officii sacramentum, quod auferri non potest etiam his quibus aufertur officium. Cum ergo dicit auctoritas: non est Christi corpus, quod schismaticus efficit, subintelligendum est, quantum ad essentiam, rem et efficientiam, quod tamen quoniam specietenus, et sacramentotenus dici potest corpus. Judicium sibi manducant, qui tales existendo celebrant, vel talibus scienter communicant in officiis interdictis, et ecclesiastico judicio cassatis ac praedamnatis. Ubi vero intus a malis ministris non interdictis missa celebratur, quia species et essentia corporis Christi apud eos est, nihil officit eorum malitia simpliciter communicantibus et rem percipientibus, quibus nunquam salutaris effectus deesse poterit, etiamsi malus minister sit, per quem visibilis sit administratio invisibilis gratiae, quae desursum est descendens a Patre luminum (Jac. I, 17) per mediatorem Dei, et hominum Jesum Christum, cui una cum Patre ac Spiritu sancto sit gloria et honor per omnia saecula saeculorum. Amen.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 In Edit. Vulg. sic legitur: Nunquid non coelum et terram ego impleo? Eid. Vulg. ita habet: De plenitudine ejus, etc. Unxit eum Deus Spiritu Sancto et virtute. In Vulgata sic legitur: Propter quod et Deus, etc., et donavit illi nomen, etc. In Vulgata habetur: Sed et pro eis, etc., per verbum eorum in me, etc. Vulgata sic legit: Omnes enim nos manifestari oportet ante tribunal Christi, ut referat unusquisque propria corporis, prout gessit, etc. Sic legitur Vulgata: In una domo comedetur, etc. Vulgata ibidem versu 48, sic habet: Si quis autem circumcisus non fuerit, non vescetur ex eo. In Vulgata legitur: Inhabitat. In Vulgata legitur: Novissima autem inimica, etc, qui ei subjecit omnia, cum autem, etc., qui subjecit sibi omnia. Textus Vulgatae sic se habet: Et cum essemus mortui peccatis, etc. ( cujus gratia estis salvati), et conresuscitavit, et consedere fecit in coelestibus, etc. Legitur in Vulgata: Et minister meus erit. Ex canone Missae. Vulgata habet loco Christi ejus. Vulg. autem legit: Si commortui sumus, et convivemus. Ibidem 12, legit: Si sustinebimus, etc. Vulgata legit: Quod et datur.

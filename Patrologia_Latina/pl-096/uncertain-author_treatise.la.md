@@ -1,17 +1,17 @@
 ---
-id: pl.096.1960
-sigla: pl.96.treatise
+id: pl.096.1960.la
+work: pl.096.1960
 title: "Treatise"
-work: "Treatise"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1960.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Treatise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Tractatus
 IV. TRACTATUS Utrum animae de humanis corporibus exeuntes mox deducantur ad gloriam vel ad poenam, an exspectent diem judicii sine gloria et poena. (Ex Maio, Script. vett. Nova Collectio.)
@@ -59,5 +58,5 @@ Hic deest folium unum.
 Haec ille de justis atque perfectis. Quid vero de iniquis? « Quia esse, inquiens ad praedictum collocutorem suum, sanctorum animas in coelo sacri eloquii satisfactione credidisti, oportet ut per omnia esse credas et iniquorum animas in inferno; quia ex retributione internae justitiae, ex qua justi gloriantur, necesse est per omnia ut et injusti crucientur. Nam sicut electos beatitudo laetificat, ita credi necesse est quod a die exitus sui ignis reprobos exurat. » Quae nimirum cuncta idem veracissimus doctor non solum verborum sententiis, verum etiam rerum ostendit exemplis. Idem certe in praefato libro narravit, quod anima Germani episcopi in sphaera ignea ab angelis fuerit in coelum sublata. Idem quod sancti Benedicti per viam palliis stratam ad supernam regionem perducta. Idem quod servuli hospitalis paralytici ab internis coelorum laudibus suscepta, ac super altissimos eorum cardines evecta. Idem quod sacrae virginis Scholasticae ad aethereum thalamum in columbae specie perducta. Idem quod venerabilis Romulae ad perennem vitam coelestibus exsequiis assumpta. Idem quoque dixit quod spiritus Gordianae amitae ejus gehennae incendiis fuerit mancipatus. Quod Hilliricianus monachus ad inferorum loca deductus, hujus saeculi potentes ac divites in medio flammarum viderit suspensos. Sufficit, satis est. Quis fidelium de hac re ultra dubitare potest? Multum idoneus et iste testis est, contra cujus sententias ire nefas est. Quapropter admonitos vos esse volo, quoscunque imperitissimus ille mendaciorum anfractibus a coelesti sapientia deviare conatus est, ut ad procinctum fidei tendentes non quasso ranunculi stridore a coepto itinere deviemini, sed clarissime resonantem supernae civitatis tubae clangorem sequamini. Haec est mea pro vobis ad Deum deprecatio, haec etiam ad vos mea salutatio. Amen.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Tractatum hunc ex antiquissimo codice Rom. Casanatensi, anno 812 scripto, sumpsisse se adnotavit Laur. Zacagnius, qui prelo commissurus erat, nisi morte fuisset interceptus. Arsenii cujusdam, quem alterum Jeremiam vocat, meminit Paschasius Ratb. De corp. et sang. Dom., in prologo. [ZACAGNIUS.] Nempe quod attinet, vel ad patiendi modum, vel ad stationem inferam justis injustisque communem. Hic est Gennadius de ecclesiasticis Dogmatibus, inter sancti Augustini Opera, cui perperam tribuitur, editus. Exstat adhuc in Vaticanae bibliothecae codice 5845 Dionysii Exigui collectio canonum, cum appendice antiqua usque ad tempora Caroli Magni, cujus aevo scriptus etiam est ille codex: in ea autem appendice legitur inter alia Gennadius de ecclesiasticis Dogmatibus sub nomine sancti Augustini: unde colligi potest cur hic auctor anonymus, et Carolo Magno coaevus, affirmet hunc Gennadii librum per orbem universum ab omnibus recipi, quia nimirum in collectionibus canonum, quae tunc temporis potissimum vigebant, insertus fuerit. [ZACAGNIUS.]

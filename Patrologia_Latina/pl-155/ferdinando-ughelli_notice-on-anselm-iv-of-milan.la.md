@@ -1,17 +1,17 @@
 ---
-id: pl.155.8625
-sigla: pl.155.notice-on-anselm-iv-of-milan
+id: pl.155.8625.la
+work: pl.155.8625
 title: "Notice on Anselm IV of Milan"
-work: "Notice on Anselm IV of Milan"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8625.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Notice on Anselm IV of Milan
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Notitia
 NOTITIA(UGHELLI, Italia sacra, tom. IV, col. 116)
@@ -43,5 +42,5 @@ Caeterum cum Gothifredus Bulonius sancta civitate Jerusalem, ejectis barbaris, f
 Anselmus igitur, e Syria Mediolanum regressus, mox illa sanctae Trinitatis ecclesia in honorem Dominici sepulcri renovata, eamdem Idibus Julii ann. 1100 consecravit. Deinde Kalendis Augusti Genua discessit una cum ea Genuensi classe de qua Ubertus Folieta Genuensis historiae lib. I. In Syriam profectus, a Saracensis fugatus, Constantinopoli exspiravit eodem anno 1100, Kalendis Octobris 1 , sepultus in Divi Nicolai aede, posteris immortalis nominis sui fama relicta; sic enim diserte asserunt Chalcus, Acta Ecclesiae Mediolan., et Landulphus de S. Paulo, cap. 2, a Turcis, ait, et Saracenis fugatus in gravi luctu Constantinopoli exspiravit.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 Anselmus ex Catalogo sedit an. III, mens. X, dies XXVIII; obiit II Kal. Octob., sepultus Constantinopoli ut peregrinus in monasterio S. Nicolai. Anselmus autem ex isto calculo sedere coepit an. 1097, die 3 Novembris, feria tunc tertia post vacationem mens. I, dierum 8, et vixit usque 3 Septemb. anni 1101. Erravit igitur Ughellus, quando ipso saeculari anno mortuum Anselmum hunc scribit, qui dicto anno adhuc Mediolani consistens celebraverat dedicationem ecclesiae S. Sepulcri, cujus dedicationis insigne monumentum refert idem Ughellus. [PAPAEBROCHIUS.]

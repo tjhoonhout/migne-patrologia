@@ -1,17 +1,17 @@
 ---
-id: pl.147.4596
-sigla: pl.147.letter-to-berengar
+id: pl.147.4596.la
+work: pl.147.4596
 title: "Letter to Berengar"
-work: "Letter to Berengar"
 creator: "Eusebius Bruno"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4596.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Letter to Berengar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Eusebius Bruno  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Epistola ad Berengarium
 EUSEBII BRUNONIS EPISTOLA AD BERENGARIUM MAGISTRUM De sacramento Eucharistiae. (Edidit Franciscus DE ROYE, antecessor Andegavensis, in libro cui titulus: Vita, Haeresis et Poenitentia Berengarii. Andegavi, 1656.)
@@ -30,5 +29,5 @@ Fratri et sincerae dilectionis cultu amplectendo consacerdoti B. E. salutem.
 Scripsistis ad vos pervenisse relatu credibilium testium Gaufridum Martini summa ope et praeconio publico ineptiae atque insaniae Lanfranci suffragari, et quibusdam interpositis obtestati estis, ut vos et ipsum sub judice audiri faciam, in libro B. Ambrosii De sacramentis. Super quod quid responsi, quidve consilii mihi vobis, quae (si dignaremini) habeam, patienter aequanimiterque advertite. Veritatis asserendae an famae quaerendae gratia, nescio, Deus scit, haec orta motaque quaestio, postquam Romani orbis maximam pene partem peragravit, ad ultimum nos cum infami longinquorum et vicinorum redargutione acerrime pulsavit. Contra quod, quamvis humili hebetique meo sed et doctorum et me meliorum consilio tale responsionis elegi temperamentum quod a veritatis tramite nullo erroris diverticulo deviaret, et universalis Ecclesiae sublimioribus et dignitate et eruditione personis, super hac re commotis offensionis scandalum jure incutere minime deberet, quod et simpliciores fide attingere inevitabiliter oporteret, et eruditiores quosque fastu aliquo transcendere non liceret. Quod quidem relictis turbulentis disputationum rivulis de ipso veritatis fonte sincerissima abundantia perfluenti, et singulari singularitate salubri, et nobis ipsis necessarium ducimus haurire, et omnibus quibus placeret nobiscum proponere, quod est: Dominus Jesus pridie quam pateretur, accipiens panem in sanctas ac venerabiles manus suas, elevatis oculis in coelum, benedixit, fregit, dedit discipulis, dicens: Accipite et manducate ex hoc omnes: hoc est enim corpus meum. Simili modo accipiens praeclarum calicem, item gratias agens benedixit, deditque discipulis suis, dicens: Accipite et bibite ex eo omnes; hic est enim calix sanguinis mei, novi et aeterni testamenti, mysterium fidei, quod pro vobis et pro multis effundetur in remissionem peccatorum. Haec quotiescunque feceritis in mei memoriam facietis. Hujus verbi, per quod omnia facta sunt, virtute et effectu panem post consecrantis in haec verba sacerdotis sacrationem, verum corpus Christi, et vinum eodem modo verum sanguinem esse credimus et confitemur. Quod si quis hoc qualiter fieri possit inquirat, non ei secundum naturae ordinem, sed secundum Dei omnipotentiam respondemus: Et hoc et omnia quaecunque voluit fecit Deus in coelo et in terra, in mari et in omnibus abyssis. Neque enim qualiter secundum naturae ordinem Verbum Deus, in principio apud Deum, de Spiritu sancto et Virgine concipi, et quomodo post resurrectionem verum corpus Domini Jesu ad discipulos clausis januis intromitti et palpari potuit, quaelibet verborum affluentia disserere potest, et tamen secundum Dei omnipotentiam in veritate facta esse firmissime et fidelissime credi necessarium est. Si vero aliquis qui de hac re Patres doctoresque nostri senserint quidve scriptum reliquerint a nobis requisierit, ad eorum libros, si ad hoc idoneus est, eum mittimus, ut quid ibi invenerit diligenter legat, pure intelligat, et quod accommodatius evangelicae veritati senserit, cum gratiarum actione et studio fraternae concordiae sibi eligat. Porro nos non Patrum scripta contemnentes, sed nec illa qua Evangelium legentes (neque enim ipsi viventes et scribentes hoc voluerunt et in suis opusculis ne id fieret voluerunt) eorum sententiis, salva quae eis debetur reverentia in tantae rei disceptatione abstinemus, ne si Patrum sensa aut aliquo eventu depravata, aut a nobis non bene intellecta, aut non plene inquisita inconvenienter protulerimus, scandalum illud, quod tantopere fugimus, incurramus, et cum unus de pusillis Christi scandalizator mole asinaria ad collum suspendio et in profundum maris praecipitio judicetur dignus, nos totius Ecclesiae scandalum jure meritoque exhorrescimus, nec timere ob hoc nos frustra periclitari dissimulamus, cum salubriter et cum quiete pacis Christianae contenti vivere possimus sacrosanctorum illorum verborum Christi, quae superius posita sunt, simplici compendio et sufficienti sanctae fidei firmitate, quantum nos sentimus et multos nobis satis superiores viros sentire cognoscimus. Hoc consilio querimonia, quae in praesentia Domini Geraldi, tunc legati apud Turonum, emersit, sedata est. Hoc consilio eodem tumultus qui in audientia domini Eldebrarini in eadem civitate efferbuit sopitus est; hac veridica confessione exactioni principis hujus nostri, in capellula cujus in vestra epistola mentionem fecistis, satisfactum est, et rediviva pestis, quae nescio quorum improbitate exagitata caput extulerat, domini Bisonticensis archiepiscopi et eruditorum qui adfuerunt auctoritate calcata est. Ac nullam aliam de hac re disputationem vel controversiam, nec accusatores, nec defensores, nec testes, nec judices, nec causidicos, nec auditores, me quaerere, procurare, congregare aliquando sciatis. Omnibus vero pro hac re, me volente, quod si parum est, quamvis parvipendatur, contradicente conventum publicum aggregare volentibus, consensum non tribuam, confluentibus humilitatis meae personam subtraham, confligentibus audientiam, perseverantibus communionem, est enim causa ter provinciae nostrae judicio terminata, quarto sedis apostolicae synodi sententia exstincta. Valete E. 1 .
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Epistola illa docet omnino quam magna fuerit Eusebii fides, quam pia simplicitas, dum ex solis Christi verbis mordicus asserit in sacrosancta Eucharistia verum esse Christi corpus et sanguinem, dum ita intellectum suum captivat in obsequium sanctissimae illius fidei, ut de ea nec disputare, nec controversiam movere, nec alibi quaerere velit praeterquam in verbis Christi. Et tantum abest ut Berengario adhaeserit, quin potius eum fugerit nec voluerit audire aut admittere ad congressum aut colloquium. Undenam igitur ea suspicio in nostrum hunc Brunonem? an quod Berengarium Turonibus evocatum statim elegerit archidiaconum? sed sanae mentis erat eo tempore. An quod aemulos virtutibus offenderet? nam et piissimus erat et doctissimus, ut statim docet auctor Galliae Christianae. An quod a Remensi concilio rediens (cui adfuit inter palmares) gloria vicerit invidiam? Hinc forte quidam verberones in eum non satis bene animati inverecundo vultu sparserunt in vulgus Brunonem adhaerere Berengario. Nec viderunt illud anathema: Homo quicunque fecerit superbiam in sacerdotem morietur (Deut. XVII) , nec etiam illud: Cum Samuel sperneretur a Judaeis, ait Dominus: Non te spreverunt sed me (Reg. VIII, 7) . Unde et sacri canones non patiuntur episcopum a plebe aut vulgaribus hominibus argui aut accusari, ne temere macula ponatur in electo, can., Non est II, q. 7. Ex quibus omnibus Bruno ab ea suspicione vindicandus videtur.

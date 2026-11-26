@@ -1,17 +1,17 @@
 ---
-id: pl.148.8842
-sigla: pl.148.epistle
+id: pl.148.8842.la
+work: pl.148.8842
 title: "Epistle"
-work: "Epistle"
 creator: "Waleran of Neubourg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148–1444A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8842.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Waleran of Neubourg  
 **Series**: PL 148  
 **Columns**: 148–1444A  
-
 [148] {#pl.148.148}
 Epistola
 EPISTOLA WALTRAMI SEU WALRAMI.

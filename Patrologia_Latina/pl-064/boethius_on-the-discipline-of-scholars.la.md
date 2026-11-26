@@ -1,17 +1,17 @@
 ---
-id: pl.064.3281
-sigla: pl.64.on-the-discipline-of-scholars
+id: pl.064.3281.la
+work: pl.064.3281
 title: "On the Discipline of Scholars"
-work: "On the Discipline of Scholars"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64–1234D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3281.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # On the Discipline of Scholars
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Boethius  
 **Series**: PL 64  
 **Columns**: 64–1234D  
-
 [64] {#pl.64.64}
 De disciplina scholarium
 AN. MANL. SEV. BOETII DE DISCIPLINA SCHOLARIUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.151.5502
-sigla: pl.151.diplomas
+id: pl.151.5502.la
+work: pl.151.5502
 title: "Diplomas"
-work: "Diplomas"
 creator: "Henry I of France"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5502.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Henry I of France  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Diplomata
 DIPLOMATA
@@ -190,5 +189,5 @@ XII. Henricus rex abbatiolam S. Germani in Laia Ecclesiae Parisiensi concedit. (
 Cum vere gaudia immortalitatis sanctorum procul dubio neque aliis virtutum acquirantur obsequiis, et exhibitionibus eleemosynarum ad profectum perveniatur animarum; cumque regiae dignitatis semper requirat officium sanctae matris Ecclesiae, si quod imminet, exterminare periculum, ipsiusque longeque propagare beneficium defunctorum patrum pietate collatum, nullomodo aeterni vitare supplicii speramus incendium, si in quantum nostrae permittitur facultati, divinum cessamus explere ministerium. His igitur accensus monitis ego Henricus princeps licet non idoneus in regnum Francorum, Deo volente, constitutus, tam domini Imberti Parisiorum praesulis acquievi petitionibus, quam Christicolis omnibus tam futuris quam praesentibus reverentiam Christianae religionis debita nec non condigna veneratione colentibus. Sanctae matris supradictae feliciter a cunabulis educatis uberibus innotescere decrevi, ut abbatiolam quamdam in silva quae Lea dicitur, patris mei Rodberti clementia in honore S. Germani fabricatam, S. Parisiacensi Ecclesiae concederem. Quod, quia dignum videbatur annuens, oretaque corde benigno suscipiens, cum consensu ac voluntate episcoporum atque abbatum, seu omnium comitumque militum meorum S. Dei Genitrici cum omnibus quae ad eam pertinent, ipsam abbatiolam contuli, ut quandiu loci illius praesides vivent, teneant, regant, nulloque nostrorum successorum auferente possideant, videlicet terram Filiolicurti et in pago Pinciaco altare Aureae vallis et in pago Valcasino altare Treci, in pago Belvacensi altare Borreti, et ecclesiam S. Marinae in insula Parisii, item praefato praesuli quae ad ecclesiam ipsam non pertinent in suburbio Parisii quatuor arpennos vinearum. Sed ut hoc nostrae clementiae donum nostris futurisque temporibus firmum habeatur, placuit nobis quatenus exinde praeceptum fieri juberemus, videlicet ut nec nostris, nec reliquis post futurisque temporibus, aliquis hominum quodlibet ei impedimentum de iisdem rebus inferre praesumat. Et ut haec nostri praecepti auctoritas firmior habeatur, manu nostra subterfirmavimus, et sigilli nostri impressione signavimus.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Sequitur in chartulario charta Widonis comitis Pontivi concedentis coenobio sanctorum confess. Salvii et Wingaloei omnes bannos et omnes de quibuscunque forfacturis justitias, quas antecessores sui tenuerunt, etc., an. MC Romanae sedis praesidente domno papa Raynero, cognominato Paschasio, Remensis ecclesiae archiepiscopatum tenente Manasse, sanctae Ambianis ecclesiae Perrevino [ l. Gervino] pontifice, Normanno hujus loci abbate, Philippo rege cum filio Ludovico anno XL. Francorum sceptra tenente. Ego Wido Pontivorum comes, etc. Sig Agnetis meae filiae. In chartario scriptum erat, anno incarnati Verbi millesimo quadragesimo nono; at reponendum septimo, si indictio hic recte scripta est, ducto calculo Henrici regni ab ejus coronatione, anno 1027 facta. Confer placitum Philippi regis contra Albericum Cauciacensem. Hic extra ordinem signum Henrici regis positum est, quod primum esse debuerat. Aliquam hujus diplomatis partem edidit Mabillonius in Annalibus Benedictinis, tom. IV: integrum hic damus. Locus S. Bartholomaei est monasterium S. Theoderici prope Remos, cujus ille apostolus primarius patronus hactenus agnoscitur. Haud dubium Leonis papae IV, quando Remos accessit, et in ecclesia S. Remigii, quam consecraverat, concilium celebravit. Hanc Nivernensem S. Victoris ecclesiam Willelmus, Nivernensium comes, anno 1085 subjecit monasterio Beatae Mariae de charitate ad Ligerim subscribente Hugone III Nivernensi episcopo. Annus XXVII regni Henrici et annus Christi 1060 non conveniunt, error est praeterea in indictione quae non XV ut in charta, sed XIII anno 1060 numerabatur.

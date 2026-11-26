@@ -1,17 +1,17 @@
 ---
-id: pl.196.7968
-sigla: pl.196.on-the-erudition-of-the-inner-man
+id: pl.196.7968.la
+work: pl.196.7968
 title: "On the Erudition of the Inner Man"
-work: "On the Erudition of the Inner Man"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1365A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7968.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Erudition of the Inner Man
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1365A  
-
 [196] {#pl.196.196}
 De eruditione hominis interioris
 DE ERUDITIONE HOMINIS INTERIORIS LIBRI TRES. Occasione accepta ex somnio Nabuchodonosor apud Danielem.

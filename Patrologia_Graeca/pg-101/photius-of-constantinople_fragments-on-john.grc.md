@@ -1,17 +1,17 @@
 ---
-id: pg.101.2051
-sigla: pg.101.fragments-on-john
+id: pg.101.2051.grc
+work: pg.101.2051
 title: "Fragments on John"
-work: "Fragments on John"
 creator: "Photius of Constantinople"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 101"
+authority-type: father
+edition: "PG 101"
 columns: "1231–1233"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2051.xml)"
 status: current
-anchors: "sigla.reference — {#pg.101.colN}"
+anchors: "migne-column — {#pg.101.colN}"
 ---
 
 # Fragments on John
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.101.colN}"
 **Author**: Photius of Constantinople  
 **Series**: PG 101  
 **Columns**: 1231–1233  
-
 [1231] {#pg.101.1231}
 
 ### FRAGMENTA IN JOANNEM.
@@ -31,7 +30,7 @@ anchors: "sigla.reference — {#pg.101.colN}"
 
 ### VERS. 20. Patres nostri in monte hoc adoraverunt, et vos dicitis, quia Jerosolymis est locus, ubi adorare oportet.
 
-### Οἱ πατέρες ἡμῶν ἐν τῷ ὄρει τούτῳ προσεκύνησαν,  καὶ ὑμεῖς λέγετε, ὅτι ἐν Ἱεροσολύμοις ἐστὶν ὁ τόπος, ὅπου δεῖ προσκυνεῖν.
+### Οἱ πατέρες ἡμῶν ἐν τῷ ὄρει τούτῳ προσεκύνησαν, καὶ ὑμεῖς λέγετε, ὅτι ἐν Ἱεροσολύμοις ἐστὶν ὁ τόπος, ὅπου δεῖ προσκυνεῖν.
 Φωτίου. Οἱ Ἰουδαῖοι παχυτέρας ἔτι τὰς περὶ τῆς θείας τε καὶ ἀσωμάτου φύσεως διαλήψεις δεχόμενοι, ἐν μόνοις τοῖς Ἱεροσολύμοις χρῆναι προσκυνεῖσθαι τὸν ἐπὶ πάντας Θεὸν διετείνοντο, ὡς ἅπαξ ὅλης τῆς ἀῤῥήτου καὶ ἀκαταλήπτου φύσεως καταλυούσης ἐκεῖ, καὶ περιγραφομένης. Διὸ δὴ καὶ λίαν ἀσυνετοῦντες ἐπὶ τούτῳ διὰ τῆς τῶν προφητῶν ἠλέγχοντο φωνῆς, τοῦ Θεοῦ λέγοντος· Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου. Ποῖον οἶκον οἰκοδομήσετέ μοι, λέγει Κύριος; Ἤ τίς ὁ τόπος τῆς καταπαύσεώς μου; Σαμαρεῖται δὲ πάλιν οὐ πόῤῥω τῆς Ἰουδαίων ἀμαθίας κείμενοι, χώραν τε ὁμοῦ καὶ ἀπαιδευσίαν ὅμορον ἔχοντες, ἐν ὄρει τῷ Γαριζεὶν, οὕτω καλουμένῳ, καὶ προσεύχεσθαι δεῖν καὶ προσκυνεῖν οἰόμενοι, τὸ γελᾶσθαι δικαίως οὐ διαφεύγουσι. Γέγονε δὲ καὶ αὐτοῖς τῆς ἀνοίας ἡ πρόφασις, τὸ δεδόσθαι τὴν εὐλογίαν ἐν ὄρει Γαριζεὶν, καθὼς ἐν Δευτερονομίῳ γεγραμμένον εὑρίσκομεν. Ταύτην ἡ γυνὴ τῷ Σωτῆρι τὴν ζήτησιν, ὡς δυσκατάληπτον πρόβλημα προΐσχεται, λέγουσα, ὅτι Οἱ πατέρες ἡμῶν ἐν τῷ ὄρει τούτῳ προσεκύνησαν, καὶ τὰ ἑξῆς. Πρὸς ὅ φησιν ὁ Σωτὴρ, Οὐκέτι ζητήσεται τόπος ἐν ᾧ δὴ κυρίως οἰήσονται κατοικεῖν τὸν Θεὸν, ἀλλ’ ὡς πάντα πληροῦντι, καὶ συνέχειν ἰσχύοντι, προσκυνήσωσι τῷ Κυρίῳ, ἕκαστος ἐκ τοῦ τόπου αὐτοῦ, καθάπερ τίς φησι τῶν ἁγίων προφητῶν. Ὥραν δὲ καὶ καιρὸν τῆς τῶν τοιούτων ἐθῶν μεταστάσεως, τὴν ἑαυτοῦ μετὰ σώματος ἐπιδημίαν ἐκ κόσμῳ φησίν.
 
 ### CAP. XVII. VERS. 13..... Dicens : Ut habeant gaudium meum impletum, ostendit clare, quod volens illos a multa liberare afflictione, præcedenter

@@ -1,17 +1,17 @@
 ---
-id: pl.124.5548
-sigla: pl.124.verses-to-hildebold
+id: pl.124.5548.la
+work: pl.124.5548
 title: "Verses to Hildebold"
-work: "Verses to Hildebold"
 creator: "Heric of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5548.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Verses to Hildebold
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Heric of Auxerre  
 **Series**: PL 124  
 **Columns**: 124  
-
 [124] {#pl.124.124}
 Versus ad Hildeboldum
 HERICI VERSUS Ad HILDEBOLDUM Antissiodorensem episcopum IN COLLECTANEA SUA.

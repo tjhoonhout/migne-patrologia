@@ -1,17 +1,17 @@
 ---
-id: pl.184.973
-sigla: pl.184.on-the-twelve-gates-of-jerusalem
+id: pl.184.973.la
+work: pl.184.973
 title: "On the Twelve Gates of Jerusalem"
-work: "On the Twelve Gates of Jerusalem"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/973.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Twelve Gates of Jerusalem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 De duodecim portis Jerusalem
 SERMO DE DUODECIM PORTIS JERUSALEM. Hic Sermo in manuscripto Carthusiae Coloniensis (ex quo eum eruit Horstius) praefert nomen S. Bernardi abbatis, cui tamen non videtur tribuendus.
@@ -46,5 +45,5 @@ SERMO DE DUODECIM PORTIS JERUSALEM. Hic Sermo in manuscripto Carthusiae Colonien
 6. Sequitur: Et ab aquilone portae tres. Aquilonaris plaga, per quam designatur misericordia, tres portas habet: quarum una est exterior, altera interior, tertia posterior, id est, ultima. Exterior est in eleemosynarum distributione: quia mundi hujus amatores Christum duntaxat in fundamento habentes, quamvis rerum temporalium lucris toto mentis desiderio inserviant, et per omnia carnis suae voluptatibus obedire non timeant, hora mortis instante, dum peccatorum suorum respectu, et sempiternae ultionis metu introrsum concutiuntur; quae injuste acquisierant, et illicite possederant, pro salute animarum suarum egenis et pauperibus Deoque famulantibus erogant. Credendum est itaque eos qui ejusmodi sunt, sanctae Ecclesiae suffragiis, atque etiam fidelium beneficiis multum juvari, dum ab eis recipiunt opem intercessionis, quos secundum Domini praeceptum sibi fecerant amicos de mammona iniquitatis, ut ab eis reciperent aeterna, quibus largiti sunt temporalia. Interior porta dicitur oris confessio: quia hoc habet fides catholica et pietas christiana, quoniam peccatorum quisque, quamlibet immundus, quamlibet sit sceleratus, si instante mortis periculo per veram confessionem emundatur, poenas aeterni incendii nullatenus est intraturus; quia si omnia in confessione lavantur, profecto confitentes a regno misericordiae non excluduntur. Dicit enim propheta: Delictum meum cognitum tibi feci, et injustitiam meam non abscondi. Dixi: Confitebor adversum me injustitiam meam Domino, et tu remisisti impietatem peccati mei (Psal. XXXI, 5) . Posterior misericordiae porta vocatur contritio cordis; quia cum respectu summae clementiae cor peccatoris compungitur, oculis divinae pietatis quasi sacrificium vespertinum offertur. Ille quoque, cujus natura pietas, cujus opus misericordia est, multos de talibus salvare creditur. Haec porta idcirco posterior appellatur, quia post omnes alias succurrere probatur. Nam si largitio elemosynarum non adsit, et oris confessio desit; Deus tamen qui absconditorum est cognitor, cor contritum et humiliatum non spernit, sed spiritus humiliati sacrificium quandoque libens suscipit, juxta quod sancti Spiritus organum ait: In quacunque hora ingemuerit peccator, salvus erit (Ezech. XVIII) .
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Scilicet de S. Benedicto, Dialog. S. Greg. lib. 2, cap. 1.

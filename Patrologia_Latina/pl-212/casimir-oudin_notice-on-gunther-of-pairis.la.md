@@ -1,17 +1,17 @@
 ---
-id: pl.212.7281
-sigla: pl.212.notice-on-gunther-of-pairis
+id: pl.212.7281.la
+work: pl.212.7281
 title: "Notice on Gunther of Pairis"
-work: "Notice on Gunther of Pairis"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 212"
+authority-type: father
+edition: "PL 212"
 columns: "212"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7281.xml)"
 status: current
-anchors: "sigla.reference — {#pl.212.colN}"
+anchors: "migne-column — {#pl.212.colN}"
 ---
 
 # Notice on Gunther of Pairis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.212.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 212  
 **Columns**: 212  
-
 [212] {#pl.212.212}
 Notitia
 NOTITIA.(OUDIN, Commentarii de scriptoribus et scriptis eccles., II, 1651.)

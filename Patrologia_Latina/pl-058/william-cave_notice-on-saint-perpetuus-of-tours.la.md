@@ -1,17 +1,17 @@
 ---
-id: pl.058.3522
-sigla: pl.58.notice-on-saint-perpetuus-of-tours
+id: pl.058.3522.la
+work: pl.058.3522
 title: "Notice on Saint Perpetuus of Tours"
-work: "Notice on Saint Perpetuus of Tours"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3522.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Notice on Saint Perpetuus of Tours
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: William Cave  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Notitia
 NOTITIA EX CAVE.

@@ -1,17 +1,17 @@
 ---
-id: pl.146.6405
-sigla: pl.146.charter-on-the-establishment-of-regular-canons
+id: pl.146.6405.la
+work: pl.146.6405
 title: "Charter on the establishment of regular canons"
-work: "Charter on the establishment of regular canons"
 creator: "Lietbert of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1486A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6405.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Charter on the establishment of regular canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Lietbert of Cambrai  
 **Series**: PL 146  
 **Columns**: 146–1486A  
-
 [146] {#pl.146.146}
 Charta de constituendis canonicis regularibus
 LIETBERTI CHARTA De constituendis canonicis regularibus in ecclesia S. Autberti Cameracensi. (Anno 1066.)( Actes de la province ecclésiastique de Reims, II, 77.)

@@ -1,32 +1,31 @@
 ---
-id: pl.042.690
-sigla: pl.42.admonition-on-augustines-on-the-trinity
+id: pl.042.690.la
+work: pl.042.690
 title: "Admonition on Augustine's On the Trinity"
-work: "Admonition on Augustine's On the Trinity"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
-columns: "42–0817"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 42"
+columns: "42–817"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/690.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Admonition on Augustine's On the Trinity
 
 **Author**: Uncertain author  
 **Series**: PL 42  
-**Columns**: 42–0817  
-
+**Columns**: 42–817  
 [42] {#pl.42.42}
 Admonitio
 ADMONITIO IN LIBROS DE TRINITATE.
 Prolixum de Trinitate opus per annos non paucos in manibus habuit Augustinus; cum illud, ut ipse ad Aurelium scribit, juvenis inchoarit, senex ediderit. Quippe id facile intermittebat, quoties alii cuipiam incumbendum erat operi, quod pluribus profuturum existimabat; ratus istud operosius et minus utile quam pleraque alia, quod res minus necessarias et a paucioribus intelligendas contineret. Hunc laborem suscepit in eorum potissimum gratiam, qui fidei auctoritatem non recipientes, mysteriorum veritatem ratione demonstrari sibi volebant. Cum enim in sacrarum rerum meditatione, cui se maxime deditum Vir sanctus in lib. 1, cap. 3, profitetur, plura in dies et altiora divino illustratus lumine detegeret, non patiebatur charitas ipsum, quae ex Dei dono accepisset, aliis denegare. Sperabat siquidem fore, ut aliis ministrando quae legerent, ipse quoque proficeret; ac aliis cupiens respondere quaerentibus, etiam ipse id quod quaerebat inveniret. Ergo suscepi, ait, lib. 1, cap. 5, haec, jubente atque adjuvante Domino Deo nostro, non tam cognita cum auctoritate disserere, quam ea cum pietate disserendo cognoscere. Testatur in tertii libri exordio, stilum se perlibenter fuisse suppressurum, si res hujusmodi a Latinis invenirentur explicatae, aut Graeci qui de iis rebus tractarunt, essent latine redditi, aut alii denique curam respondendi quaestionibus ipsi propositis, quas, ait, pro persona mea quam in servitio Christi gero, necesse est me pati, vellent suscipere.
 
 
-[0815] {#pl.42.0815}
+[815] {#pl.42.815}
 Argumentum suum variasque propositas circa id quaestiones et difficultates hoc ordine pertractat. In libro I summae Trinitatis unitatem et aequalitatem demonstrat ex Scripturis: earum testimonia quae contra Filii aequalitatem perperam objectantur, quomodo interpretanda sint secundum catholicam fidem, ostendit.
 II. Eamdem Trinitatis aequalitatem asserit, probans nihil obstare quae de Filii missione ac Spiritus sancti, deque variis Dei apparitionibus dicuntur in Scripturis. Trinitatem enim totam in sua natura immutabilem, invisibilem, ubique praesentem, in missione qualibet vel apparitione inseparabiliter operari.
 III. Quaerit an in praedictis Dei apparitionibus corporea tantummodo creatura formata sit, in qua Deus humanis ostenderetur aspectibus; an Angeli jam ante existentes ita sint missi, ut ex persona Dei loquerentur, sive per corporalem speciem de corporea creatura assumptam, sive per suum ipsorum corpus in quas vellent species conversum: ita ut ipsa Dei essentia nunquam per se ipsam visa fuerit.
@@ -41,7 +40,7 @@ XI. Etiam in exteriori homine Trinitatis aliqua vestigia, veluti in corporali vi
 XII. Praemissa distinctione sapientiae a scientia, ostendit in ea quae proprie scientia dicitur, quamdam trinitatem: quae licet ad interiorem hominem jam pertineat, nondum tamen imago Dei sit appellanda.
 
 
-[0817] {#pl.42.0817}
+[817] {#pl.42.817}
 XIII. Repertam in scientia trinitatem exponit per commendationem fidei christianae.
 XIV. De sapientia hominis vera dicit, qua videlicet meminit, intelligit, et diligit Deum: ostendit quod in eo ipso sit homo imago Dei secundum mentem; quae quidem hic renovatur in agnitione Dei, tunc vero erit in ea imagine perfecta Dei similitudo, quando Dei perfecta erit visio.
 XV. Quidquid in superioribus exposuit, compendiario sermone complectitur: ac postremo Trinitatem, in cujus perfecta visione nobis beata vita promittitur, ostendit a nobis hic videri tanquam per speculum et in aenigmate, dum videtur per imaginem Dei quod nos sumus.

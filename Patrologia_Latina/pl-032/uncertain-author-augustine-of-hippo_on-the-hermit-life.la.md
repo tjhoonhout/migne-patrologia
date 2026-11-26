@@ -1,17 +1,17 @@
 ---
-id: pl.032.2109
-sigla: pl.32.on-the-hermit-life
+id: pl.032.2109.la
+work: pl.032.2109
 title: "On the Hermit Life"
-work: "On the Hermit Life"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2109.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # On the Hermit Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 De vita eremitica
 DE VITA EREMITICA, AD SOROREM LIBER.
@@ -415,5 +414,5 @@ Haec tibi, soror, de beneficiorum praeteritorum Christi memoria, de praesentium 
 Versus notabiles. Dulcia sunt animae solatia, quae tibi mando. Nam prosunt minime, nisi serves haec operando. Si quis igitur in hujus libelli locutione 13 profecerit, hanc labori meo vel studio vicem impendat, ut apud Salvatorem meum quem diligo, apud remuneratorem meum quem exspecto, apud judicem meum, quem timeo, pro peccatis meis intercedat.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Lov. uti PP. Benedictini ferunt, Quid. Hic est absque dubio lacuna; auctor enim omnes enumerationis praenuntiatae partes, scilicet quid, quibus et quomodo, non explicatione complectitur, sed unam negligit, scilicet quid. [M.] Reliqua pars hujus libri est inter opera S. Anselmi Meditatio XV-XVII. Apud Anselm., fuerit absque cogitationum tumultu. Apud Anselm., Virginis filium. Apud Anselm., et oscula genibus. Ac paulo post, tuas interpone preces. Apud Anselm. sexdecim circiter lineae hic loci interponuntur. Apud Anselm., sponsum virginem. Apud Anselm., invitata. Apud Anselm.: O mira et inexstinguibilis Christi benignitas! Quam condemnare juste potuit, adverte quam pie et quam caute liberavit. Cum enim omnes sententia trivisset. Apud Anselm., quod ad speciale amicitiae privilegium quo illi . . . . dictum nemo est qui ambigat. Apud Anselm., atque inter caeteros magis dilectus. Apud Anselm., pii amoris: et mox, tanta fruendi copia. Sic in B. et Lov.; forte melius diceretur, lectione. [M.]

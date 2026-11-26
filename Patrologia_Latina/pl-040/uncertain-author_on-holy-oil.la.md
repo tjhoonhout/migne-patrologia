@@ -1,17 +1,17 @@
 ---
-id: pl.040.1007
-sigla: pl.40.on-holy-oil
+id: pl.040.1007.la
+work: pl.040.1007
 title: "On Holy Oil"
-work: "On Holy Oil"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1007.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Holy Oil
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De oleo sancto
 SERMO DE EO QUOD NEOPHYTIS EX OLEO SANCTO AURES ET NARES A SACERDOTIBUS ILLINIANTUR.
@@ -40,5 +39,5 @@ Unde et in Evangelio idem Dominus, de coelestis regni mysterio cum loqueretur, d
 Illud autem non otiose, nec absque certa ratione mysterii factum putetis, quod 6 nares quoque vestras oleo benedictionis adunximus. Quod idcirco fieri intelligitur, ut hi, qui ad Baptismum veniunt, admoneantur tanti mysterii sacramentum usque ad mortem inviolatum atque integrum custodire: ut quamdiu spiritum vitae hujus naribus suis attrahunt, a Christi Domini nostri cultura et servitio non recedant. Unde et Job vir sanctus loquitur, Vivit Dominus, qui abstulit judicium meum; et Omnipotens, qui ad amaritudinem adduxit animam meam: quia donec superest halitus in me, et spiritus Dei in naribus meis, non loquentur labia mea iniquitatem, nec lingua mea loquetur mendacium. Absit a me, ut justos vos judicem: donec deficiam, non recedam ab innocentia mea, justificationem quam semel tenere coepi, non deseram (Job XXVII, 2-6) . Sed adhuc subtilior intellectus in hac narium unctione signatur. Illius enim olei odor, quod in Christi nomine et virtute benedictum est, ad odoratum vos provocat spiritualem: ut non corporis, sed mentis sensibus Christum inaestimabili suavitate sentire possitis, et delectati notitia odoris ejus, ipsius vestigia subsequentes, dicere valeatis illud, quod ad Deum credentium chorus loquitur, Post te in odorem unguentorum tuorum currimus (Cant. I, 3) . Hunc odorem commendat Apostolus Christianis, cum dicit, Deo autem gratias, qui triumphat nos in Christo Jesu, et odorem notitiae suae manifestat per nos in omni loco; quia Christi bonus odor sumus Deo (II Cor. II, 14 et 15) . Considerate quantum Apostoli profecerint sentiendo odorem Christi et cum 7 praedicationis instantia et sanctitate vitae etiam caeteris praeferendo, qui dum odorem suavifragrantiae Christi ubique diffundunt, ipsi quoque bonus Deo odor effecti sunt. Quod etiam in vobis, fratres dilectissimi, cupimus impleri: ut cum ipsi bonum odorem Christi notitiae ceperitis, suavissimus Deo odor etiam ex vestrae vitae sanctitate ascendat. Per Dominum.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Haec Augustini nomine citat Ivo de Baptismo, cap. 193. Apud Ivonem, suppliciter. Leidradus de Baptismo, cap. 2, in tomo tertio Veterum Analectorum. Et haec citat Ivo ubi supra. Ivo de Baptismo, cap. 193. Leidradus de Baptismo, cap. 2, in tomo 3 Vet. Analectorum. Forte, eum.

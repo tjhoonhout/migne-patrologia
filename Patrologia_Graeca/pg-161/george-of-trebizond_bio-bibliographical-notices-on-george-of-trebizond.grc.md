@@ -1,17 +1,17 @@
 ---
-id: pg.161.2793
-sigla: pg.161.bio-bibliographical-notices-on-george-of-trebizond
+id: pg.161.2793.grc
+work: pg.161.2793
 title: "Bio-Bibliographical Notices on George of Trebizond"
-work: "Bio-Bibliographical Notices on George of Trebizond"
 creator: "George of Trebizond"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 161"
+authority-type: father
+edition: "PG 161"
 columns: "745–767"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2793.xml)"
 status: current
-anchors: "sigla.reference — {#pg.161.colN}"
+anchors: "migne-column — {#pg.161.colN}"
 ---
 
 # Bio-Bibliographical Notices on George of Trebizond
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.161.colN}"
 **Author**: George of Trebizond  
 **Series**: PG 161  
 **Columns**: 745–767  
-
 [745] {#pg.161.745}
 
 

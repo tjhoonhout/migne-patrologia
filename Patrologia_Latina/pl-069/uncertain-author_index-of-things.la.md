@@ -1,17 +1,17 @@
 ---
-id: pl.069.1336
-sigla: pl.69.index-of-things
+id: pl.069.1336.la
+work: pl.069.1336
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 69"
+authority-type: father
+edition: "PL 69"
 columns: "69"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1336.xml)"
 status: current
-anchors: "sigla.reference — {#pl.69.colN}"
+anchors: "migne-column — {#pl.69.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.69.colN}"
 **Author**: Uncertain author  
 **Series**: PL 69  
 **Columns**: 69  
-
 [69] {#pl.69.69}
 Index rerum
 INDEX RERUM, VERBORUM ET SENTENTIARUM, QUAE IN HOC TOMO CONTINENTUR.
@@ -106,5 +105,5 @@ X
 Z Virtutibus fama tollitur, si earum merita in hominibus nesciantur, 138. V. Labor. Virtutis genus est propriam substantiam non amare, 24. Visorum major semper affectus est, 170. Vita illa vere hominum est, quae juris ordine continetur, 92. Illum honores glorificant, quem commendat et vita, 103. Quidquid ad simplicem pertinet vitam adunationis gratiam non refutat, 138. Sub incerta vita certa militia est, 184. Vitalis episcopus Antiochiae, 214. Vitigis Gothorum rex eligitur, 169, 424. Pacem a Justiniano imp. petit, 170. Se Romanis dedit, 424. Vitium. Indocilis est animi ad vitia trahi, 44. Tanto gravius grassantur vitia, quanto magis probantur interna, 150. Horre vitium, et principis mereris affectum, 111. Voluntas. Iniquum est hominis vitio deputetur, quod ejus voluntate non regitur, 62. Vota hominum perficere. divinae virtutis est, 85. Ipsius quodammodo res agitur, cujus in alterum vota complentur, 176. Vulcaniae insulae describuntur, et quare ignis perpetuus viscera terrae non consumit, 54. Vulcanii peritia in fabrili arte, 78. Vulnera in praeliis suscepta gloriosa, 128. Vulphilas Gothicarum litterarum inventor, 328. Gothorum minorum pontifex, 420. Corrumpitur a Valente, 329. Vulturis pietas, 30. Vultus naturam animi prodit, 42. Walemir moritur, 421. Wandalorum regum series, 412. Wandali cum Alanis Gallias intrant, 393. A Gothis ab Hispania pulsi, in Africam transeunt, 394. Varia eorum praelia, ibid. Pauci Pannoniam inhabitant, 407. Xenodochia Julianus aedificari jubet, 294. V. Ecclesia. Xenophontis Helladicorum libri, 374. Zenonis martyrium, 286. Zeno apud Gazam floruit, 352. Zeugmatis locus, 309. Zeugmatius caecus vir mirabilis, 326.
 
 
-[69] {#pl.69.69}
+[69] {#pl.69.69.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

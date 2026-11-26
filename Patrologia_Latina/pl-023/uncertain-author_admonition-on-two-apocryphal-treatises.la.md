@@ -1,17 +1,17 @@
 ---
-id: pl.023.683
-sigla: pl.23.admonition-on-two-apocryphal-treatises
+id: pl.023.683.la
+work: pl.023.683
 title: "Admonition on Two Apocryphal Treatises"
-work: "Admonition on Two Apocryphal Treatises"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/683.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Admonition on Two Apocryphal Treatises
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Admonitio
 ADMONITIO IN DUOS SEQUENTES TRACTATUS.

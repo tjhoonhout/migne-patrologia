@@ -1,17 +1,17 @@
 ---
-id: pl.156.5358
-sigla: pl.156.on-the-incarnation-against-the-jews
+id: pl.156.5358.la
+work: pl.156.5358
 title: "On the Incarnation against the Jews"
-work: "On the Incarnation against the Jews"
 creator: "Guibert of Nogent"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5358.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # On the Incarnation against the Jews
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Guibert of Nogent  
 **Series**: PL 156  
 **Columns**: 156  
-
 [156] {#pl.156.156}
 De incarnatione contra Judaeos
 VEN. GUIBERTI ABBATIS TRACTATUS DE INCARNATIONE CONTRA JUDAEOS.
@@ -29,41 +28,41 @@ AUCTORIS EPISTOLA NUNCUPATORIA.
 264 Patri et domino sanctae Suessionensis Ecclesiae decano BERNARDO indignus admodum praenomine suo.
 
 
-[0489A] {#pl.156.0489a}
+[489A] {#pl.156.489a}
 Petitionem tuae sanctitatis biennio distuli, sed jam nunc nescio si digne paruerim. Fateor enim tibi Dominum, quem communem testor, multum me hujus postulationis puduit, dum tuam de me opinionem majorem sentio quam merui. Scientiae enim imbecillitatem expaveram, et dum inexperta, et quae Gregorios Hieronymosque terrere poterant, exigor, sub assumpto turpiter fasce veritus casum, quantum licuit, urgentem te dilationibus hucusque suffugi. Inauditas plane et male subtiles quae nostrae intenduntur fidei controversias refellere, perspicacissimi animi postulat puritatem. Dominicae namque Incarnationis illa sinceritas oculo vestigatur nonnisi a quibusdam imaginationibus lautiore, quibus cum me noverim acerrime praepeditum, nimirum valde cum id aggredi cogerer, aestuabam. Si enim id facerem, et res vilipensioni pateret, (cogitabam secundum hominem) hoc mei honoris posse fieri detrimento, imo, quod magis verendum est, tepide tractare de talibus Ecclesiae poterit officere documento. Attamen pensans quod tantopere orationem praemittere me rogasti, ad eum qui omnia mea hactenus coepta juvisset, cor appuli, demumque, si qua possem, super tuo negotio elaborare tentavi. Si quid in eo bene potui, in hoc tibi ascribo, quia tuae summae humilitati humiliter obtemperare proposui. Cum puer essem et sub paedagogo agerem, accidit me quasdam admodum saeculares litterulas dictitasse 1 ; quod cum magister idem aegre tulisset, dormienti astitit cano persona capite, dicens: Volo mihi rationem de litteris reddas, verumtamen manus quae scripsit non est illius personae quae scripsit. Quod cum esset mihi ab ipso relatum, animadverti quod aliquid mihi internae lucis impenderet Deus, ut manus mea piis serviret operibus.
 
 ### LIBER PRIMUS. DE CONCEPTIONE FILII DEI INTRA VIRGINEM.
 
 
-[0490B] {#pl.156.0490b}
+[490B] {#pl.156.490b}
 LIBER PRIMUS. DE CONCEPTIONE FILII DEI INTRA VIRGINEM.
 
 ### CAPUT PRIMUM.
 
 
-[0489] {#pl.156.0489}
+[489] {#pl.156.489}
 CAPUT PRIMUM.
 
 
-[0489B] {#pl.156.0489b}
+[489B] {#pl.156.489b}
 Cur tractatum fuerit aggressus rationem reddit auctor. Tolerabile utcunque est, cum ab his fidei nostrae detrahitur qui ejus nequaquam dogmata susceperunt. At cum hi qui Christi reconciliati videntur gratia adversus eamdem controversiarum dentes et linguae macheras exacuunt, omnium bonorum animi pie aemuli tali auditione tabescunt. Etsi Judaica inertia de Filii Dei intra Virginem conceptione submurmurat, nimirum res est inolita genti, et pudendum quiddam sibi aestimat incuti, cum a suis Deum, qui sibi Salvator advenerat, progenitoribus traditum audit cruci. Porro Christianus, qui hoc ipso censeri nomine non refutat, qui, quamvis miser et tepidus, ecclesias tamen intrat 2 ; altaria aliquoties et sacerdotes honorat, dum Eucharistiae fidelium et peccatorum confessioni communicat 3 ; qui Dominicae memorias passionis adorat, et interdum etiam eleemosynarum largitiones affectat. Is, inquam, quare Judaicis sermonibus se inclinat? Quare eorum adversum nos contentiones assumit ac roborat? Susurria eorum qui per se grunnire non audent, suo, quo Deo judice brevi florebit, potentatu sustentat; et quod illi in faucibus vix loquuntur, iste promulgat, et, o mirum! verborum suorum superstitionis arguitur, aegre fert, vix tolerat, sese Christianum inclamitat. Et quis furor est, ut qui Judaeum aut paganum se haberi aut vocari respuit, eorum caeremonias tueatur, et instituta defendat, in leges odium Christianas exerceat, imo idipsum vituperet quod adorat? Dum cum Judaea quadam facetissima de hoc ipso colloquerer, extremae, ait, dementiae est sui quas dicit Salvatoris imagines hominem adorare, et idem mox quod adoravit, postquam recesserit, subsannare.
 
 
-[0490C] {#pl.156.0490c}
+[490C] {#pl.156.490c}
 Plane hunc non incongrue Neutericum novo vocabulo dicam, qui neutrum sectatur, dum ea quae laudat jura non prosequitur, et quae videtur prosequi Christiani studii jura non laudat. Haurit ergo homo nequissimus ex Hebraeorum confabulatione verba nefaria, et quae sint nostrae pudicae fidei non modo dictu, sed vel auditione gravissima. Certe credideramus hactenus, quia legeramus Virginem illam unicam, sine exemplo Deiferam, in universo mundo interemisse pravitates haereticas. Sane ex ea Natus capita confregit inimicorum suorum (Psal. LXVII, 22) , ipsa sunt capita draconis dati in escam populis Aethiopum (Psal. LXXIII, 14) . Et unde huic valentissimae dominae accedet impotentia? quin etiam conterat verticem capilli in delictis suis perambulantium (Psal. LXXVII, 22) . Quisquis contra Virginis partum disputat, in Spiritum sanctum blasphemat. Nemo autem sanus dubitat quin felix eadem fuerit Spiritu sancto fecunda: non est ergo blasphemia haec remissiva.
 
 
-[0491B] {#pl.156.0491b}
+[491B] {#pl.156.491b}
 Audieramus beatitudinem mundicordium, quod hujusmodi visuri sint Deum (Matth. V, 8) . Joannes, qui nemini secundus in natis est mulierum; solvendae calceamenti Jesu corrigiae se profitetur indignum (Luc. III, 16) . Hi agni carnes coquunt aqua, et foede nimium ab eis dissipatur calceamenti corrigia, qui genituram Salvatoris discrepare non aestimant ab aliis, nec habere mysteria. Omnium a saeculo sanctorum, et qui ante gratiam praevidere fiendum, et sub gratia tractavere de facto, super hujus consideratione sacramenti puritas intellectualis emarcuit. Ubi etsi scintillam momentaneae intentionis pius quilibet contemplator habuit, ad id tamen quod comprehendi non poterat, oratione caruit. Meritoque super hoc hominum perspicacitas siluit, ubi totius eorum naturae exemplum defuit. Ad hoc itaque capiendum nulla subtilitas spiritualis evaluit: Generationem enim ejus, ait propheta, quis enarrabit (Isa. LIII, 8) . Nunquid etiam dicet homo: Homo natus est in ea, et ipse fundavit eam Altissimus (Psal. LXXXII, 5) .
 
 
-[0491C] {#pl.156.0491c}
+[491C] {#pl.156.491c}
 Si ergo nulli mundicordes, si nec uterinus cognitor Baptista Joannes, si neque propheta, neque apostolus quidpiam super tanto praesumpsere negotio, quid sapiet, precor, animus, impudicitiis enormibus sordens, apud quem flagitiosa commercia nihil residui habuerunt? Si Paulus nec ad tertium raptus coelum ausus est quidquam tale, optime congruit modo de his hominem turpissimum disputare? Si ipse ex affectu laudaret, laus ejus in se deficeret; in ore enim peccatoris nequaquam speciosa laus esset (Eccli. XV, 9) , ne dum omnium spurcissimus cum nostrae exordia salutis exprobret, et partus coelo ac terra digniores infamet. Dissererem de ejus genere et moribus, nisi mihi per sequentia sese largior aperiret locus. Certo autem nobis constat certius quia continuis ingentium facinorum libidinumque motibus in supremae hujus blasphemiae venit casus. Sed jam aliqua maledictorum ejus proponamus, quibus, quia ex putidissimo Judaeorum fonte prolata sunt, ita respondeamus ut impuri dogmatis susurrones cum suo promulgatore claudamus. Mariae vero erit, si sui supplices secundos exitus habeamus.
 
 ### CAPUT II.
 
 
-[0492A] {#pl.156.0492a}
+[492A] {#pl.156.492a}
 CAPUT II.
 
 ### QUAESTIO JUDAEI.
@@ -71,7 +70,7 @@ QUAESTIO JUDAEI.
 « Nullus, inquiunt, nisi qui desipiat, credit Deum ad uteri feminei sese dimittere voluisse vilitatem, et consuetudinarii incrementi pertulisse moras. Illud potissimum horrori est ut is, qui Deus diceretur, per mulieris virginalia funderetur. Isdem quoque natus, cum non dissimilia humanitati membra haberet, et feminalibus usus est, et edendi ac bibendi necessitati subjacens, his etiam quae consequuntur aerumnis addictus est. Unde prorsus ridiculum est ut is talis Deus habeatur qui in nullo a miseriis discrepare communibus videatur. Porro si dicatur quia de Virgine natus fuit, falsissimum est, quia homo, tanta infirmitate depressus, contra leges naturae nasci non potuit. Maximum denique huic sententiae robur accessit quia cum latronibus ipse et latronum morte decessit. Et unde malum se potuit resuscitare, qui non praevaluit tam putendi exitii facta vitare? »
 
 
-[0492B] {#pl.156.0492b}
+[492B] {#pl.156.492b}
 Haec ille. Nos autem:
 
 ### SEQUITUR QUAESTIONIS SOLUTIO.
@@ -81,18 +80,18 @@ Deus incomprehensibilis, continens et implens omnia, corporalibus pollui non pot
 ### INTERROGATIO.
 
 
-[0492D] {#pl.156.0492d}
+[492D] {#pl.156.492d}
 INTERROGATIO.
 Deus creaturas condidit bonas. --Subinde interrogatio subsequatur: Utrum bona an mala Deus fecerit quae creavit? 264 Haud dubium plane quin bona et valde astruat (Gen. I, 31) . Licet enim post hominis creationem solita Moyses verba tacuerit scilicet Deus vidit quod esset bonum (Gen. I, 10) , quod constat non sine mysterio factum, tamen esset omnimoda absurditate plenissimum, si humiles creaturae hominum subsidio factae, valde dicerentur bonae, et is qui ad Dei imaginem est conditus inferior fieret bonitate. Imo valenter excellit; nam praepostere Conditor ordinasset, si bruta intellectualibus praetulisset. Si ergo bona a Deo est condita natura mortalium, quod utique est, quid aspernaris quod creaturae conditionaliter bonae pius auctor illapsus est?
 
 
-[0493A] {#pl.156.0493a}
+[493A] {#pl.156.493a}
 De originali peccato. Circumcisio et sacrificia per fidem profuere Judaeis. --Quod si de originalis peccati contagio, de quo tamen apud Judaeos silentium est, agitur, dicemus quia quiqui hoc remedio eguerunt, fide sua potius, ut parentum, quam circumcisione, seu caeremoniis mundati sunt. Verbi gratia, feminae apud Judaeos quondam fideles recens natae et mortuae, nec etiam ad templum cum hostiis delatae, nunquid iere perditum? Certe fides non per sacrificia, sed sacrificia valuere per fidem; et locus in feminis circumcisioni non erat. Respexit enim Deus Abel, inde [al., et ad] ejus munera (Gen. IV, 4) . Ergo quicunque vel in circumcisione, seu praeputio, tunc temporis salvabantur, fide meruerunt sua parentumve salvari. Non immerito itaque in Actibus apostolorum dicitur: Fide mundans [al., purificans] corda eorum (Act. XV, 9) : licet nostris hostibus confutandis, haec minime susceptibilis apud ipsos nequaquam Scriptura conveniat. Sine fide etiam in baptismo caetera sacramenta cassantur. Virgo igitur paritura Deum, fide sibi munditiam, ubi Deum susciperet, comparavit. Sed jam ad susceptam seriem redeamus.
 
 ### CAPUT III.
 
 
-[0493C] {#pl.156.0493c}
+[493C] {#pl.156.493c}
 CAPUT III.
 
 ### QUAESTIO SEQUITUR.
@@ -100,28 +99,28 @@ QUAESTIO SEQUITUR.
 Creditur a vobis Deus omnipotens. Et certe omnipotens non fuit, si ad hominem, quem bene fecerat, pro redimendo suscipiendum pietate duci non potuit. Peccare enim, est impotentia; pietate superari, potentia. In hac enim quam dicitis infirmitate plus potuit. Fecit enim quod debuit. Specialiter sane Deus misericordiarum debitor est. Cur nobis non proponitis quod vos continua murmurationum, et querelarum obstinatione rebelles, quasi aquila pullos in deserto circumtulit, multimoda idololatriarum repetitione damnatos in terra promissionis tamen fovit. In lege et prophetis vestris non modo misericors, quod est in natura, aut miserator, quod est in efficientia, sed ipsa essentialis misericordia vocitatur, etsi ipse aliter se egisset, seipsum profecto negasset.
 
 
-[0493D] {#pl.156.0493d}
+[493D] {#pl.156.493d}
 Dicitis igitur quia feminei ventris humilitas divinae sublimitati non congruit. Quare, inquam? Quia tot sunt praesertim in sexu femineo fragilitates ut ipsa sibi plerumque natura sordescat. Et cum sibi ipsa humanitas ob frequentes quibus obsita est miserias indignetur, ignavum est credere quod his divinitas unquam implicari pateretur.
 
 ### SOLUTIO.
 SOLUTIO.
 
 
-[0494A] {#pl.156.0494a}
+[494A] {#pl.156.494a}
 Quare humanam Deus potius quam angelicam assumpsit naturam. --Bene sensa sunt haec. Debuerat ergo Deus propter evitandos carnis fetores, angelicos sibi uteros praeparare. Hos forsitan aptiores conceptioni ipsius poteritis judicare. Minime gentium. Non legistis quia coeli non sunt mundi in conspectu ejus (Job XV, 15) . Et: In angelis suis reperit pravitatem? (Job IV, 18.) Si de dignitate agitur, nil Creatori in creatura dignum. Et cum sit tanta Conditoris puritas, ut conditorum omnium justitiae habeant unde displiceant, illam rationalem, quae videbatur infirmior, naturam congruentissima sibi ratione connexuit, ubi praeter ullam meriti spem sola gratia dignationis apparuit. Nam si angelos apprehendisset, supparilitas quaedam videri, quia incorporei sunt, ex assumptione contigua potuisset. Unde et in libris vestris, rebus crebro indignissimis comparatio divina subjicitur, ut quidquid apud homines dignius aestimatur, in Dei comparatione prematur, et ubi Deo bonis indignae hominibus similitudines dantur, nullatenus ei conferenda quae sunt hominibus pretiosa putentur. Hinc est: Stridebo subter vos sicut plaustrum onustum feno (Amos II, 13) . Et: Excitatus est tanquam dormiens Dominus, tanquam potens crapulatus a vino (Psal. LXXVII, 65) .
 
 
-[0494B] {#pl.156.0494b}
+[494B] {#pl.156.494b}
 Fragilitas bifariam accipitur. --Quid de fragilitate causaris? haec bifariam solet accipi. Quia et cibi, potusque, ac somni necessitas, et peccandi labilitas consuevit appellari. Plane in paradiso peccati adhuc fragilitate et morte suspensa, ex necessitate vescendi, bibendi dormiendique fragiles erant illi generis nostri principes. Quod pareret eis fragilitas illa peccatum, si contigisset non praeterire mandatum? Ex libro tuo habes: De omni ligno paradisi comede (Gen. II, 16) . Et: Quia misit Dominus soporem in Adam (Ibid., 21) . Haec dicebantur ei. Haec in eo cum esset immunis a peccato fiebant. Quid horret Deus in homine? non naturam utique, quam ipse condidit, sed malum quod homo addidit. Quod si horreret, facturam utique suam justissime detractioni exponeret. Nam si ipse quod statuit, exauctorando ac vilipendendo destituit, praevaricatorem se constituit.
 
 
-[0494C] {#pl.156.0494c}
+[494C] {#pl.156.494c}
 Sed absistat haec vecordia. Celeberrimum est in libris tuis Deum et filios et deos homines saepius appellare. Ne corruptionem carnis et uteri fetores attendas. Non aestimes Deo quidpiam praeter peccata fetere. Non habet Deus nares tibi pares. Legisti Noe altari post diluvium fabricato holocaustum de avibus obtulisse, et Deum odorem suavitatis hausisse (Gen. VIII, 21) . Et quae in tali vapore voluptas? Forsitan tu Deum aestimas nebulonem, ut patinis fumantibus delectetur, et assarum carnium flagrantiam libenter absumat. Certe sobriis hominibus idipsum quod usui praeparatur, et nidor displicet coquinarum, ne dum Deo placeat putor avium exustarum. Putasne quia quod hominibus est putidum, Deo suave redoleat? Depone suillum caput, et sensum rejice carnis. Spiritualibus spiritualia compara. Deus spiritus est, et solius virtutis haurit odorem, et sola morum vitia sibi sordent. Ubi ergo Deus bona animae universa congesserat, nullatenus in virgine fragilitatem corpusculi horrere debuerat.
 
 ### CAPUT IV.
 
 
-[0495A] {#pl.156.0495a}
+[495A] {#pl.156.495a}
 CAPUT IV.
 
 ### QUAESTIO.
@@ -131,116 +130,116 @@ Pro Filii Dei incarnatione nequeunt homines dignas grates rependere. --Quis vero
 ### SOLUTIO QUAESTIONIS.
 
 
-[0495B] {#pl.156.0495b}
+[495B] {#pl.156.495b}
 SOLUTIO QUAESTIONIS.
 Humana specie Deus apparuit. Inde concludit haud absurdum, Deum corpus humanum induisse. --Nonne Deus in veteri tua lege sub humana specie in convalli Mambre Abrahae apparuit? (Gen. XVIII, 1.) Et qui vestiri nostra ad horam imagine unius causa hominis voluit, id facere quandoque veraciter pro suae imaginis salute non debuit? Tantum sane praecellere specialem debuerat utilitas generalis. Nonne illi tuo quem dicis Deo azymus panis, butirum cum vitulinis illata sunt carnibus. Deinde legitur comedisse, et discumbenti Abraham astitisse (Gen. 6-8) . Et ne dicas angelum fuisse. Lege Deum verbo ad Abraham habito abiisse (Ibid., 33) ; et duos angelos nominatim Sodomam contendisse (Gen. VII, 1) . Perpende igitur Deum necdum corporatum corporalibus cibis ac potibus indulsisse. Et si tu Deum credis fuisse, nihil quantum ad humilitatem spectat, minus ego eum perpendo fecisse quam quod postmodum visus est hominem induisse. Creditur enim ille secundum opinionem tuam Deus corpus ex aere perfunctorium assumpsisse. Si ergo credis Deum incorporeum ad horam corporaliter manducasse, cur discredis pro tanto salutis humanae negotio corpus aliquandiu suscipere voluisse. An personae illi, licet expertissimae fidei, pro filii denuntiatione plus debuit quam saeculorum salvationi. Porro in semine ejus benedicendae erant omnes gentes (Gen. XXII, 18) . Quod vos non intelligitis, quia non creditis.
 
 ### CAPUT V.
 
 
-[0495D] {#pl.156.0495d}
+[495D] {#pl.156.495d}
 CAPUT V.
 Quid quod indignamini per feminae puerperia fusum? Cogor insolita loqui, et cum pudore maximo, sed ut B. Gregorii verbis utar: « Hanc ipse verecundiam in me reprehendo. » Qui enim tantas pii Redemptoris injurias non aegerrime fert, qui inaudita integerrimae Matris probra non acerbissima animadversione refellit, qui haec aequanimis audit, patet quia Christianus non sit, multoque rectius isti dicitur quod impius hic fueris, si pius esse velis. Quare zelo vehementi non efferar 4 , cum videam, eos qui conjugia pulcherrima et honesta deserunt, et anus etiam sub maritis agentes, jamque rugosissimas assectantur, in quarum quoque abusione germanorum suorum rivalitati non parcunt, qui nulla desponsata Deo verentur, qui nullo studio fidei, sed perjurii et proditionis aguntur, quorum patres et ex quibus isti maternae Ecclesiae, destructionibus institerunt, sacri ordinis caedes amarunt. Hi, inquam, ad reprobi sensus augmentum de divina disputant genitura, et assumpto Judaeorum patrocinio, cum lingua eorum in terra transierit, in coelum jam posuerunt ora sua (Psal. LXXII, 9) , et secundum usitatas sordes metiuntur divina mysteria, et cum putores exercitatae libidinis fastidire coeperit, ex se victa nequitia flagitiorum suorum crapulam in Christianas, imo in rerum coelestium nauseant puritates.
 
 
-[0496B] {#pl.156.0496b}
+[496B] {#pl.156.496b}
 Nec mirum si Deo, quem non vident, derogent, cum id genus in sese alterutrum implacabiliter hostes existant. Est tamen qui dicat aliquando: Existimasti, inquam, quod ero tui similis, arguam te, et statuam contra faciem tuam (Psal. XLIX, 21) . Interrogo itaque eos qui, dum turpissimos usus attendunt, virgineae et impassibilis munditiae gloriam non agnoscunt. Adam et Eva quare, post transgressionem mandati, foliis pudenda texerunt? Antea nudi erant, et non erubescebant. Unde pudor? Justum fuit ut quandiu Deo obedirent corpora rationi, concupiscentialiter rebellia non haberent: at, ubi Deum postponerent, foedis illico in se motibus aestuarent. Hi sunt motus, qui in animas et corpora eorum qui gignuntur, peccatum originale trajiciunt. Conqueritur se proinde David in iniquitate conceptum (Psal. L, 7) . Merito itaque erubuerunt, qui jam membrorum suorum dominos se non esse senserunt.
 
 
-[0496C] {#pl.156.0496c}
+[496C] {#pl.156.496c}
 Quare pudenda corporis membra velantur. --Quaeritur proinde a quibusdam quid causae sit, quod tantopere ea membra velamus, cum nullas corporis nostri partes ea intentione tegamus. Non enim ea sola celamus, sed etiam propinqua eis loca, uti sunt umbilicus et crura videri vix patimur. Quare hoc? Cum moventur digitus meus, oculi mei, labia mea, meo nutu, mea voluntate moventur; et quia placide sub meo agunt imperio, nullum mihi pudorem incutiunt (Rom. VII, 23) . At quia partes, de quibus agimus, contra jura totius rationis effreni quadam libertate feruntur, et quasi quaedam diversa lex est, juxta Apostolum, in membris nostris repugnans 264 legi mentis nostrae, et captivos nos ducens in lege peccati, quae est in membris nostris (Ibid.) ; idcirco juste erubescimus, quia velimus, nolimus, turpiter haec erigi ex desiderii passione videmus. Verbi gratia, habe servum alias utilem, sed protervum, coram extraneis ei quidpiam imperare, aut sermonem cum eo miscere dissimulo, et quantum possum contego, quia si superbe se erigit, contemptum meum reputo. Jure ergo et virtute, et vestibus res contumax operitur, quia ad plurimam et carnis et spiritus contumeliam suscitatur. Sed ad rem redeamus.
 
 ### CAPUT VI.
 
 
-[0497A] {#pl.156.0497a}
+[497A] {#pl.156.497a}
 CAPUT VI.
 In statu innocentiae pudor nullus. Utrum generationi intendissent primi parentes, si in obedientia perstitissent. --Adam igitur et Eva, ante praevaricationem, his vacantes motibus, beatissime impudentes fuerunt. Cui rei simillimum est quod infantulos et impubes plerumque pueros conspicimus sine verecundia nudos incedere, qui, si titillationes aliquas paterentur, aut seipsos utique aut eos qui possent occurrere vererentur. Beatus ergo primus primorum hominum status. Felix etiam ignorantia parvulorum, quia dum impassibilitatis moenibus circumdatur, angelica securitate laetatur.
 
 
-[0497B] {#pl.156.0497b}
+[497B] {#pl.156.497b}
 Sed quaerendum est, si obediendo persisterent, utrum duo soli paradisum incolerent, an de posteritate, imo de prole curarent. Posteritas namque dici non potest, ubi decessor non est; sed nisi procrearent, numerum non facerent; nisi numerum facerent, ad id pro quo facti fuerant, non sufficerent. Tractandum igitur est quem modum generandi haberent, cum alter agendi, altera patiendi nulla unquam incentiva sentirent. Peccati immunitas utrobique constiterat. Peccatum autem concupiscentia est. Quod si sine concupiscentia, cum et caetera omnia mala vacarent, miror, sed definire non audeo, si non et utriusque virginitas indemnis foret. Virginitas enim bonum est: virginitatem igitur deperire malum esset. Jesu bone! licet majora per te meruerimus, quid munditiae, quid tranquillitatis in primo parente perdidimus?
 
 
-[0497C] {#pl.156.0497c}
+[497C] {#pl.156.497c}
 Voluptates virginitatis ingerunt contemptum. --Jactitant itaque sordidis rictibus hostes deificae nativitatis verba putentia. Dicam, et astruam certe digniora fuisse illa membra, quae illi tunc partui deservissent, quam sint ora spurcissima, quae se quotidianis fraudibus et luxuriis imbuunt, et vivifica sacramenta derident. Quid, quaeso, displicet in his membris, nisi foedae voluptatis expletio? Aufer libidinis suspicionem, non erit quod horreas, sed quod venereris. Vos qui turpitudines amatis, juste damnabimini, qui ea ipsa quae vos turpes efficiunt membra damnatis. Deus omnipotens, quid gratius, quid bonae menti suavius esse potest quam vera virginitas et illibatus animus? Nos audieramus ex Osee quia vinum et ebrietas aufert [al., auferunt] cor (Osee IV, 11) . Et Joel de tuis loquitur: stupra potationi communicans: Puerum, inquit, posuerunt in prostibulo, et puellam vendiderunt pro vino, ut biberent (Joel III, 3) . Dic mihi quod vinum est germinans virgines (Zach. IX, 17) , cum soleant facere pudicitiarum caetera vina jacturam? Scio quia nescis; et ego adhuc inferam, quia illud idem est vinum, quod in libro Judicum Deum laetificare et homines dicitur (Jud. IX, 13) . An Deum aliquando bibisse putas, cum juxta litteram sensu deficias? Exponam tua tibi; interim si vis, garri.
 
 
-[0498A] {#pl.156.0498a}
+[498A] {#pl.156.498a}
 Quid vinum laetificans Deum et homines, ac germinans virgines. --Vinum quod laetificat Deum et homines, Spiritus sanctus est qui Patrem Filiumque amore conjungit, Deoque subjungit homines. Quid autem amor nisi gaudium? et quod gaudium nisi in amore? hoc vinum, is scilicet spiritualis fervor, germinat virgines, quia nunquam nisi per coelestis flammam desiderii mitigari poterunt carnis ardores. Si hoc Dei bonum, hoc pulchrum ejus est, ut nihil penes Deum melius pulchriusque putetur. Quis est qui horrere audeat virginis uterum? quis virginalis partus causetur egressum? Si velis hoc ob naturales detestari meatus, o, quoties hiremarum carnium pridianas crapulas ore fetentissimo vomuisti? Quoties tetros vomices, et horribiliora flegmata, quam sit liquor ille, jecisti? Sensui tuo respondeo. At Deo talium auctori nihil dedecens praeter peccata scio.
 
 
-[0498B] {#pl.156.0498b}
+[498B] {#pl.156.498b}
 Quod Deus nullam in utero Virginis labem contraxerit. --Habes ergo in primis parentibus formam impassibiliter generandi, quam quis [ f., quamvis] qui ad effectum ducere poterat, si perseverassent, in propria matre resculpsit; licet autem sufficere debuerit Deum humanis nullo modo attingi sordibus, accipe adhuc. Solem, ut aestimo, credis natura mundissimum. Quotidie vides per publicos sterquiliniorum aggeres radios ejus progredi, putida quaelibet, ac visibus ipsis indigna lustrare, putas ex his, quae praetervolat, aliquam eum sibi labem contrahere, insaniae esset. Amplius: si oleum aut balsamum aquae injicias, neutrum aquae confunditur, sed per se ipsam solida utraque natura subsistit. Habe iterum: Mens mea recogitans, et res quas viderit uspiam crebra imaginatione retractans, cum meminerit leprosi cruentis ulceribus extuberati, aut ex cadavere lacero scaturientium examina vermium, seu recordetur passim jacentium stercorum; quid, quaeso, maculae rotabundus per haec animus sibi rapit, nisi quantum si pulcherrima feminarum seu marium corpora simplici revolutione percurreret, aut splendidi operis metalla reviseret; atris aurum claude ruderibus, licet putris terra sordescat, tamen auri minime natura deficiet. Disce, miser, de materialibus qualiter spiritualia metiaris, et cum in rebus habeas exempla terrenis, perpende quid valeat Divinitas in aeternis.
 
 ### LIBER SECUNDUS. DEUS OMNIA HOMINIS UTRUM SUSCEPERIT AN NON?
 
 
-[0498D] {#pl.156.0498d}
+[498D] {#pl.156.498d}
 LIBER SECUNDUS. DEUS OMNIA HOMINIS UTRUM SUSCEPERIT AN NON?
 
 ### CAPUT PRIMUM.
 
 
-[0499] {#pl.156.0499}
+[499] {#pl.156.499}
 CAPUT PRIMUM.
 
 
-[0499A] {#pl.156.0499a}
+[499A] {#pl.156.499a}
 265 Membra, cum abest peccatum, sancta sunt. --Porro Dei Filius in carnem veniens, si competentia corpori membra habuit, membrorum compositio non nocuit. Frustraque non pudeat quod ipsum non puduit. Et quid eum puderet, ubi nihil non sanctum fuit! Si quidquid est, bonum est, nisi ubi peccatum est, membra quae per se bona sunt, cum peccatum non est, sancta sunt. Membra nostra imbecillitati nostrae sunt administratoria, et cum aures, ora vel nares superfluis capitum egerendis inserviunt, caetera quid mali faciunt, quae inferius intestinorum pondus exponunt?
 Hominis Deus omnia suscepit. --Interroga, putidissime et nequam, de Domino nostro, si spuerit, si nares emunxerit, si pituitas oculorum vel aurium digitis hauserit, et intellige quia qua honestate superiora haec fecerit, et residua peregerit. Aut dic mihi, ille tuus, qui Abrahae apparuit Deus, ea quae comedit in quem alium [ f., alvum] deposuit? quomodo etiam, aut si factum est, quod consequens fuit? Contremisco dum de his disputo; sed vos, filii diaboli, me cogitis. Deus a vobis exigat, qui novit quo affectu id ago. Breviter accipite Deum humiliter omnia hominis suscepisse, et nihil hominis veritum praeter peccata fuisse. Si velitis ex ratione percipere, poterunt, ut reor, vobis ratiocinia superius habita satis esse; si vobis quod patribus vestris; si vos, inquiam, non credideritis non intelligetis.
 
 ### CAPUT II.
 
 
-[0499B] {#pl.156.0499b}
+[499B] {#pl.156.499b}
 CAPUT II.
 Rationes quomodo Virgo peperit. --At vero tractaturus illud quod restat de beatae Mariae virginitate capitulum, quod dicitur contra naturam virgo parere nequivisse, juste insanus judicer, qui cum insanis ratiocinari sic videar. Ratio tamen ea mihi est ut, si a dementibus ridear, saltem ab his qui minus me sapiunt, et quos addiscere libet, fidei intellectum habere aliquantisper inveniar. Ipsa, quae vere Dei Mater est, contra suos nobis hostes praebere virtutem potest. Quid de natura disputas? An natura fuit quod Adam de limo subito plasmatus emersit? natura fuit, quia tunc homo de humo originem sumpsit? Natura non fuit, quantum ad naturae usum, quo ex homine homo procedit. Credes ergo creationi quam non vidisti, et cujus inter homines tibi minime exempla praebentur. Credes plane non tam Deo quam Moysi tuo. Costam etiam in mulierem aedificatam non diffiteris. Et hoc de natura non fuit. Age ergo, poterisne credere quidquam nasci nisi congruenti illato semine. Certe cattas ex nepeta 5 , et capellas 6 ex vervena, et vultures absque coitu concipere et parere comperimus. Dei Filius per sanctum Spiritum concipi non potuit, ob hoc solum quia invidia vestra noluit? Apiculae ex opusculorum semine fetus creant, cum minores musculae crebris sibi irruant coitibus. Ergo, Deus Pater Filio, et Filius sibi fuit impotens parare conceptum, qui tot etiam minusculis rebus sine suo praebuit semine propaginis incrementum?
 
 
-[0500A] {#pl.156.0500a}
+[500A] {#pl.156.500a}
 Deus in utero Virginis praeparavit semen. Judaei tunc temporis ab Christi coaevis discrepant. --Sed dicitis: Deus quidem id sibi, et cuilibet facere poterat, sed is, cui mater sine maris semine per Spiritum, ut asseritis, fecundanda erat, nec Deus, nec Dei filius erat; ideo nec Deus ei fecit, nec ipse sibi poterat facere. Mentimini. Dicite mihi: Isaias postquam gentium populum, qui ambularat in tenebris, lucem vidisse magnam, et habitantibus in regione umbrae mortis lucem dixit exortam (Isa. IX, 2) , quis est ille parvulus, qui, inquit, natus est nobis, et filius datus est nobis (Ibid., 6) , de quo post aliqua loquitur? Scio vos dicturos, sicut et dixistis dum quibusdam vestrum super hoc verbo confligerem: Qui filius, qui natus dicitur, homo est. Et vobis intuli cum haec de Messia agi diceretis. Messias, secundum vestram opinionem, purus homo erit. An Deus et homo? absit, aistis, ut ei qui homo sit, divinitas ascribatur! Homo erit prudens, tempore aliquo regnaturus, finem postmodum regni et corporis habiturus. Ecce quanta desipientia est, imo hebetudo in modernis Judaeis, ad eorum comparationem, qui Domini Jesu contemporanei fuerunt. Illi dicebant: Nos audivimus ex lege, quia Christus manet in aeternum (Joan. XII, 34) ; hi ei metas mortis consciscunt. Attendite, inquam, infelices, quam absurde sentitis.
 
 
-[0500C] {#pl.156.0500c}
+[500C] {#pl.156.500c}
 Prosequimini quae sequuntur. Et factus est, ait, principatus super humerum ejus, et vocabitur nomen ejus Admirabilis, Consiliarius, Deus, Fortis, Pater futuri saeculi, Princeps pacis (Isa. IX, 6) . Qui superius et natus, et filius, et nobis datus asseritur, nunc Deus, nunc Pater futuri saeculi appellatur. Et ne deitas ipsa, ut aliquorum perfunctoria putaretur, (ut est illud: Applica illum diis (Exod. XXII, 8) ; vel: Constitui te Deum Pharaonis (Exod. VII, 1) additur perpetuitas potestatis, quod est, Pater, scilicet non Dominus, futuri saeculi (Isa. IX, 6) . Ibi plane sapientia, quae modo attingit a fine usque ad finem fortiter, disponet omnia suaviter (Sap. VIII, 1) . Denique post imperii multiplicationem, post pacis perennitatem, post solii David in judicio, et justitiae confirmationem, 266 rursum ejus indefectibilitas praedicatur: Amodo, inquit, et usque in sempiternum (Isa. IX, 7) . Poteritne iste talis sibi loculum in utero praeparare, et qui dominatur futuro saeculo, non valebit sibi praebere tantillum in isto? Cogor ad pervicaciam vestram comprimendam de vilissimis dare rebus exempla. Tradunt physici et historiographorum veritas in quadam provincia equas vento concipere. Ergo sancto Spiritui natura praevaluit, imo Dei vires locorum et aerium privilegia transcenderunt.
 
 ### CAPUT III. Item unde supra.
 
 
-[0501A] {#pl.156.0501a}
+[501A] {#pl.156.501a}
 CAPUT III. Item unde supra.
 Probat ex Veteri Testamento virgineum conceptum. --Negatis adhuc Virginem? agnoscite ejusdem Isaiae prophetae illud: Ecce virgo concipiet, et pariet filium, et vocabitis nomen ejus Emmanuel (Isa. 7, 14) . Sed vos dicitis, quia halma, nomen Hebraicum, apud vos non virginem, sed adolescentulam significet; et adolescentula plane potest esse non virgo. At Hieronymus (In Isa., lib. III, cap. 7, post med.) , quem vos scientissimum testari consuevistis interpretem, et quo vestrum quidam mecum disceptaturus perhibuit, quod in confligendo nullatenus exorbitare de ejus translationibus vellet, non modo praefatum verbum virginem sonare, quod betulam dicitis, asserit; sed illam proprie virginem exprimere, quae virorum conspectibus maneat semper abscondita. Sed vos veteris pertinaciae memores, illud quod est amphibolicum, id est juvenculam, retinetis. Nam si assentiremini, multum vos videretur vox haec sola subigere.
 
 
-[0501C] {#pl.156.0501c}
+[501C] {#pl.156.501c}
 Ponamus itaque adolescentulam ibi esse: dicite mihi quid est quod praemittitur: Ecce Dominus dabit vobis signum (Ibid.) , mox supposito: Ecce virgo concipiet; nullo praemisso, de quo adolescentula conciperet. Et jam si virgo non esset quae conciperet, quia per se conciperet signum esset. Sed objecit mihi quidam eorum lapide veterior, quod haec eadem adolescentula uxor prophetae erat; et hanc esse quam in sequentibus longe commemorat. Adhibui, inquit, mihi testes fideles Uriam sacerdotem, et Zachariam filium Barachiae, et accessi ad prophetissam, quae concepit, et peperit filium (Isa. VIII, 2, 3) . Prophetissas in nostris voluminibus sub gratia reperi, uti Annam filiam Phanuelis (Luc. II, 36) , et filias Philippi virgines, quae prophetissae (Act. XXI, 9) , non quia conjuges prophetas habuerint, sed quia per se prophetaverint, appellantur. Nam Holdam liber Regum sub rege Josia non prophetissam, sed prophetam vocat (IV Reg. XXII, 14) . In libris veteribus si alias uspiam legerim hoc vocabulum nescio. Sellum tamen Holdae maritum non vocari prophetam scio (Ibid.) . Ponamus, quaeso, iterum et hanc uxorem fuisse prophetae, cum certo certius sciam, sicut apud nos neque abbatissa, neque diaconissa, uxor abbatis, aut diaconi est; nec virgo, nec vidua si comitatum regeret, comitissae nomen amitteret; sic prophetissa ex solo suo officio, quod sic vocatur habet. Sed hoc eis diverticulum permittamus, unde eos ad tempus inconveniens compellamus. Quid est ergo quod sub duobus fidelibus testibus accessit ad uxorem, ut dicitis, suam? Accessus Hebraica consuetudine pro concubitu solet poni, ut est in Ezechiele: Ad mulierem, inquit, menstruatam non accesseris (Ezech. XVIII, 6) . Si igitur dicatis quia sub oculis testium fidelium Zachariae, ac Uriae Isaias cum uxore, id est prophetissa, coierit, et illa conceperit, et impraesentiarum sub momento pepererit, quorum non ore conspuendi estis, quibus non stercoribus lapidandi, qui hinc viro sanctissimo dedecus ignominiosissimum irrogatis, et praepotens mendacium illinc astruitis.
 
 
-[0502A] {#pl.156.0502a}
+[502A] {#pl.156.502a}
 Si itaque stare non potest, concedamus saltem, secundum vos, ut adolescentula conciperet, quare non est appositum de cujus semine eadem id quod conciperetur, exciperet. Quod tamen si fieret, profecto signum quod spondebatur, signum jam non esset. Ergo aut pater enuntiandus est, aut virgo, sive adolescentula si conceperit, peperitque, signum est. Si autem signum est, contra usum naturae est. Igitur quoniam id, quod conceptum et partum est, vocatur Emmanuel, id est nobiscum Deus, quod et pro signo generali domui David, id est Ecclesiae, praestat Deus, intelligite aut convincimini nequam, quia, velitis, nolitis, paravit sibi quod voluit in natura, etiam praeter naturam, ipse auctor et dispositor naturae Deus. Et ipse qui disposuit, ipse qui natus est in ea et ipse eam fundavit, non eligere potuit, nisi quod mundius fuit. Ideo constat quia non adolescentula, non virgo, sed supra solitam hominum puritatem virgo pudicissima fuit. Et is quem genuit, in signum, ut propheta prosequitur, populorum stetit (Isa. XI, 10) , quia nullus, nisi qui ad eum respexit, salutem meruit.
 
 
-[0502C] {#pl.156.0502c}
+[502C] {#pl.156.502c}
 Dicite mihi qui affectatis magisteria vestrae legis, quae consonantia est rationis, ut is puer nutriendus butyrum et mel comedat, quatenus reprobare malum, et eligere bonum sciat (Isa. VII, 15) . Nunquid ut singulis singula referamus, ideo butyrum comeditur, ut totius malignitatis odium subsequatur; et in animam mellis esus sic transeat, ut boni electione nos imbuat? Fateor, butyrum hucusque oderim, melque minus curaverim, a modo 267 utraque avida fauce diripiam, cum ea docueritis eam habere vim. Scio, quia loco in hoc, vestro more cornicabimini. Audite, etsi aversi, quod verum est. Butyrum ex carne est, mel ex rore coelesti conficitur. Per butyrum ergo humanitas Salvatoris accipitur, cujus lenitate peccatorum nostrorum asperitas temperatur. Mel, divinitas designatur, cujus sapientia nostrae rationis intelligentia dulcoratur. Haec benedictus Puer ille comedit, quia in se uno utramque substantiam Dei ac hominis adunavit. Per humanam ergo naturam, qua virtutum exempla praebuit, scivit, id est, nos fecit scire criminum feditatem, et per divinitatis haustum internae dulcedinis intimavit charitatem. Sed haec quae dixi, risui vestro exposita sunt.
 
 ### CAPUT IV.
 
 
-[0503A] {#pl.156.0503a}
+[503A] {#pl.156.503a}
 CAPUT IV.
 Instat, et prosequitur Isaiae vaticinium --Sequitur idem propheta post plurima: Egredietur, inquit, virga de radice Jesse; et flos de radice ejus ascendet (Isa. XI, 1) . Quare virga? quia recta, singularis et unica puritatis omnimodae, subtilitate porrecta. Dicite mihi, qui licet in quinque libris Moysi nullas recipere allegorias velitis, propheticos tamen libros mysteriis plenissimos non negatis? Dicite, inquam, quae sit virga? Quid sit egredi? Quis flos non de ramo, sed de radice conscendens? Certe haud dubium quin de nostro dictum Messia putetis. Peto igitur, ut ea qua proposui a vobis distributione dicatur. Si Messiam dicitis virgam, quis erit flos? Attendite, an quod dixero vel veri simile habeatur. Si virgae pluraliter dicerentur, de quibus flos oriretur, conjugales significare personas merito putarentur. At quoniam virga est, simplicitatem innuere videtur. Si patrem sine sua jugali intelligas, scimus quia juxta naturam per se nil agit masculus. Si matrem sine patre, nihil secundum opinionem tuam; aliquid vero est secundum meam, imo propheticam. Haec egressa est, quia praeeminens, et sine exemplo in toto humano genere ostensa est. Si dixisset: Egredietur virga, de cujus ramo flos ascendet, forsitan aliquis maritum, et costam ejus lateralem videlicet suam crederet; at non de ramo, non de pari, ascendit, sed de virgae radice, de solo concretus per Spiritum sanctum Virginis matris sanguine. Sed quare flos? propter omnium odorem virtutum, et quia speciosus est prae filiis hominum (Psal. XLIV, 3) , et quia de flore fructus exsurgit. Ipse enim est lignum secus decursus aquarum plantatum, quod fructum suum in tempore suo dedit (Psal. I, 3) .
 
 
-[0503C] {#pl.156.0503c}
+[503C] {#pl.156.503c}
 Totius divinitatis in Christo inhabitat plenitudo, caeteris vero hominibus secundum mensuram virtutis.--Super hunc, inquit, florem requiescet spiritus Domini (Isa. II, 2) , etc. Quoniam convenit inter nos et vos, ut haec de Christo dicta intelligantur, Christum autem certo vos tempore victurum, certo desiturum credatis, quem et de mari et femina ut caeteros dicitis nasciturum, aestimare non possum quod alicui puro homini tanta inesse valeat opulentia, et continuatio gratiarum, praesertim cum non affutura, sed asseratur requietura super eum. Etsi namque spiritus Eliae super Elisaeum requievisse scribitur, aliud est tamen spiritum hominis in hominem devenisse, quem et duplicem legitur meruisse, aliud est totius divini muneris plenitudinem habuisse. De servis plane dicitur: Quia dedit illis bona sua, unicuiqae tamen secundum propriam virtutem (Matth. XXV, 15) . De Christo autem non ad mensuram dat Deus spiritum. At quia nostrarum Scripturarum exempla non recipitis, intendite quae sequuntur, quia plusquam humana videntur. Non secundum, inquit, visionem oculorum judicabit, neque secundum auditum aurium arguet (Isa. XI, 3) . Quis unquam homo juste judicat, nisi de his solis agat quae visus et auditus approbat? Et unde in lege vestra tres aut duos testes, sub quorum testimonio stat omne verbum, esse jubentur (Deut. XVII, 6) , nisi de iis quae audiuntur et videntur. Est itaque sensus: Homines judicant de his quae sensibus comprehenduntur, minus interna curantes; iste interius, dum et judicat humiles, id est discernit juste merita singulorum, sua cuique distribuens, et arguit pro mansuetis terrae in aequitate, dum flagellat quos amat, ut bonitatem, et disciplinam doceat, terramque faciat, non pulverem quem ventus tollat, potum dando in lacrymis in mensura.
 
 
-[0504A] {#pl.156.0504a}
+[504A] {#pl.156.504a}
 Et percutiet terram virga oris sui, et spiritu labiorum suorum interficiet impium (Isa. XI, 4) . Christus, quem nos et vos hic intelligimus, terram virga oris sui quomodo percutit, si purus homo existit? Virga oris terram caedere, est aut famem super terram vocare, aut quibuslibet aliis correctionibus hominum peccata punire. Virga oris terram percutere, est sui virtute sermonis delinquentium animos perterrere. Spiritu labiorum suorum interficit impium (Ibid.) , dum propheticae intelligentia locutionis, a statu peccati destruit temetipsum. Quod si juxta illud Job: Tu non es impius: quis ergo est? Labia autem Christi, prophetae sunt. Spiritus eorum, interior sensus est: tu enim corpus sequeris, id est litteram. Spiritu quoque labiorum suorum interficit impium (Ibid.) , illum videlicet quem pro Messia, praestolaris Antichristum; nam per illustrationem sui adventus destruet illum (Ibid., 5) . Haccine videtur tibi humanitus quisquam agere posse? Et quomodo etiam justitia, et fides cinctorium 268 renum ejus fieri poterit, quod in materialibus ad materialia admistio nulla sit. Est itaque ac si diceret: Quidquid in illa Dei et hominis persona carnale putatur, totum spirituali virtute ambitur. Lumbi autem et renes quae voluptatis loca noscuntur, recte pro carnalitate ponuntur. Rides fortasse meam; tuam, quaeso, pro me sententiam, sed nullatenus dici poterit, quod hoc totum pure homini conveniens sit; haec enim terrena potentia terram ore percutiet, aut respiciendo tremere faciet, non impium spiritu perimet, non fide, non justitia, lumbos cinget.
 
 
-[0504D] {#pl.156.0504d}
+[504D] {#pl.156.504d}
 Inferiora quae sequuntur de contrariarum substantiarum cohabitationibus attexerem, nisi supervacaneum aestimarem. Si quis enim velit in his, horumque similibus Christum praenuntiatum amica ratione colligere, facile poterit illa quae pacifice convenit diversa videre, quod totum est: Omnes gentes quascunque fecisti venient, et adorabunt coram te, Domine (Psal. LXXXV, 9) . Et: Populus quem non cognovi servivit mihi (Psal. XVII, 45) .
 
 ### CAPUT V. Item de virginitate.
@@ -248,291 +247,291 @@ CAPUT V. Item de virginitate.
 De virginitate ergo beatae Mariae quid quaeritur, cum aperte sciatur, quia ubi Christus filius delegit nasci, mundissime ac superexcellenter debuit apparari. Certe uterus idem tanto fuit mundior quanto impassibilior. Multum digna est virginitas, etiam quae tentationibus perurgetur, sed longe gloriosior, si evictis ac sopitis universis motibus, primorum parentum primo statui comparetur. Creditis plane Dei spiritum sanctos quondam inhabitasse viros, et eos non modo ad bene vivendum, verum etiam ad prophetandum saepius animasse. Is quoque, quia Deus est, lege minime stringebatur, quin quos vellet etiam malos imbueret, et prophetia acueret. Si enim Saulem, quem dudum spiritus pravitatis obsederat, et apparitores ejus qui ad trucidandum David venerant, eversa priori vecordia, idem spiritus immutavit, ut perfidus rex cum prophetis nudus interdiu et nocte praecineret; quid contra naturam factum super conceptu Virginis disputare molimini. Quid magis contra naturam, quam auctorem Deum munditiae sordidis illabi pectoribus. Certe multos in vestra vetustate viros sanctos habuisse vos scitis, quibus angelos nunquam apparuisse legistis, cum Danielem omni modo caelibatu dignissimum ex visione, ni fallor, Gabrielis, per dies plurimos elanguisse et aegrotasse legatis. Asinam vero, angelo sibi conspicabiliter apparente, ne ad modicum quidem claudicasse noveritis. An dignior asina quam propheta? An brutum animal sanctius illis sanctis, qui nil tale videre, hominibus? Taceo quia locuta est, quod natura non est, illud dicam quod omni irrationali creaturae res intellectuales, et angelicas agnoscere multo magis natura non est.
 
 
-[0506A] {#pl.156.0506a}
+[506A] {#pl.156.506a}
 Desistite, pertinaces, verbositas vestra vacet, quia ratio tota jacet. Qui furtis aut fenoribus corda convolvitis, causas Dei sacramentorum et sacramenta causarum quomodo pervidetis? An tantillum illud humani seminis, Dei omnipotentiae, aut voluntati praeponderat, ut nisi illud praeeat, nihil Deus efficere queat, ac si auctor naturae, naturae adminiculis egeat? Frustra in obstinaciam vestram nitor, quia nisi hunc credideritis, quem credimus Christum, tractatum contra nos nunquam omittere poteritis istum, nec de matre bene sentietis, qui Filium exhorretis. Verumtamen quod vobis non proderit, fidelibus scisse non oberit. Jam ergo ad alia transeamus.
 
 ### LIBER TERTIUS.
 
 
-[0506B] {#pl.156.0506b}
+[506B] {#pl.156.506b}
 LIBER TERTIUS.
 
 ### CAPUT PRIMUM.
 
 
-[0505] {#pl.156.0505}
+[505] {#pl.156.505}
 CAPUT PRIMUM.
 
 
-[0505C] {#pl.156.0505c}
+[505C] {#pl.156.505c}
 De humana in terris Christi conversatione. --Quid de Domini Jesu Christi diutina inter homines conversatione loquimini, qui Deum ipsum vestrum quadraginta vobiscum annis habitasse fatemini? In David plane legitur: Quadraginta annis proximus fui generationi illi (Psal. IX, 10) . Et in libro Regum: Ambulabam, inquit, in tabernaculo, et in tentorio per cuncta loca, quae transivi, cum omnibus filiis Israel (II Reg. VII, 6) . In Deuteronomio quoque: Habebis, inquit, locum extra castra ad quem egrediaris ad requisita naturae, gerens paxillum in balteo. Cumque sederis, fodies per circuitum, et egesta humo fossa operies, quo relevatus es, Dominus enim Deus tuus ambulat in medio castrorum, ut eruat te, ut sint castra tua munda, et nihil in eis appareat foeditatis (Deut. XXIII, 12-14) . Qui ergo tandiu Deum inter vos habitasse jactatis, ut castra vestra regeret, vosque de terra in terram duceret, absurdum vobis unde videbitur Deum Dei Filium, ut gentes Dei notitiae repararet, et vos ad spiritualiora vocaret, humanitatis et contubernii communis pertulisse fastidium?
 
 
-[0505D] {#pl.156.0505d}
+[505D] {#pl.156.505d}
 Quod si sordem cohabitationis objicitis, quia quondam palos in balteis ferebatis, et egesta humo fossa tegebatis, ut castra nitida Deo ambulanti pararetis, certe parvuli vestri, et conjuges a palorum circumlatione vacabant, nec minus tamen alvos urinis stercoribusque levabant. Deus itaque, qui 269 subitis circumquaque movebatur occursibus, aut minime ista videbat, aut spurcitias marium aegre ferebat, femineis ac infantilibus nullatenus gravabatur. Quid, quod peculia inibi ac armenta manebant? Quare non bonorum parentum vestrorum vigil solertia, post vestigia gregum cadentes a podicibus caprarum, et ovium pilulas colligebat, et spuria, ut ita dicam, vitulamina sepulcro condebat, ne dum Deus oberrans iret, fimo vaccae pluris pretii calceos macularet. Profecto et in crepitaculis incontinentias scimus infantum, et matres, aut asseculae hujusmodi eluebant illuvies. Quis dicere poterit quoties ostio, ubi haec fierent, Deus minime feriatus astitit. Illae etiam lues, quae in penetralibus cubiculorum agi solent, nunquid fieri Deo circumeunte destiterant. Miserrimi hominum, qui Deum, qui spiritus est, hos corporum aestimatis haurire putores! Mirumne fuit si Filius Deus corporatus ista sustinuit, quae vos incorporeum Deum nequaquam per quadraginta annos apud vos tolerasse negotia? Nihil sane Deus homo gravius tulit quam Deus vester vestra tunc murmuratione sustinuit. Ipse revera vos uti aquila pullos suos portavit in humeris, quos victualia e coelestibus missa, miraculaque frequentia, et Dei legationes assiduae, et futurorum denuntiationes bonorum a querela cohibere non poterant. Facilius scimus Deo nostro suam portasse carnem, imo potius crucem, quam illi vestro vestram inquietudinem. Cum enim occideret vos, quaerebatis eum; ore eum diligentes, corde mentiti. Jam ergo aliqua de ejus passione attingamus.
 
 ### CAPUT II. De Christi passione.
 
 
-[0507A] {#pl.156.0507a}
+[507A] {#pl.156.507a}
 CAPUT II. De Christi passione.
 Ingloriosus, ait Isaias, aspectus ejus inter viros, et forma ejus inter filios hominum (Isa. LII, 14) . Aspectus et forma, qua speciosus est prae filiis hominum, adhuc contemnitur a Judaeis, dum opera divina premuntur, et carnis communio, mortisque proponitur. Iste aspergit multas gentes (Ibid., 15) . Unde asperget, vel quid? Hyssopo plane illo, qui nascitur in pariete, quo David aspergi se vult, et mundabitur, quo leprosi aspergebantur in lege. Asperget vero sanguinem, sed suum (Levit. XIV, 7) : multas, inquit, gentes, non omnes, novit enim Dominus qui sunt ejus. Super ipsum continebunt gentes [al., reges] os suum (Isa. LII, 15) . Nullus namque eorum licet sanctissimorum, qui ad integrum regunt seipsos, dispensationis ejus mysteria temerare ausus est; quibus non est narratum de eo, viderunt. Nos sumus qui videmus, quia in eum credimus, licet aliquoties ipsius fidei plenam intelligentiam non habeamus, Patrum tamen fidem tenaciter prosequimur, et quasi sine praedicatore complectimur. Et qui non audierant, contemplati sunt, ante oculos enim mentis nostrae credulitatis amore praescriptus est, quem etsi pene nullus annuntiat, pietas tamen affectat, vel hoc totum est: Multi reges et prophetae voluerunt videre quae vos videtis, et non viderunt, et audire quae auditis, et non audierunt (Luc. X, 24) : et utraque tamen habuerunt, quia in venturum crediderunt. Unde idem propheta: Utinam dirumperes coelos et venires (Isa. LXIV, 1) ! Coelos quippe dirumpit, qui in effectum prophetica de se promissa produxit.
 
 
-[0507C] {#pl.156.0507c}
+[507C] {#pl.156.507c}
 Sequitur vox credentium conquesta de vobis: Quis credidit auditui nostro, et brachium Domini cui revelatum est (Isa. LIII, 1) ? Iis, inquiunt, quae audivimus, id est intelleximus, vix credere quidam volunt, et in hominis infirmitate nequaquam Dei fortitudo cognoscitur. Et ascendet sicut virgultum (Ibid., 2) , quia humilis apparuit, sed coram eo (Ibid.) , quia ipse est in quo Patri complacuit. Ascendit etiam quasi radix de terra sitienti (Ibid) , quia se passus est tarde cognosci. Ipse plane vivum granum solum pene mansit; mortuum, multum fructum attulit (Joan. XII, 24) . Vel ascendit tanquam radix de terra arida, quia ipse sibi origo in Maria, cui nulla se infudit humani seminis unda.
 
 
-[0507D] {#pl.156.0507d}
+[507D] {#pl.156.507d}
 Non est species ei neque decor. Vidimus eum, et non erat aspectus, et desideravimus eum despectum et novissimum virorum, virum dolorum, et scientem infirmitatem, et quasi absconditus vultus ejus, et despectus, unde nec reputavimus eum (Isa. LIII, 2, 3) . In iis verbis, ubi non personae ejus, sed humanarum in persona passionum despicabilitas sic notatur; illud quaestioni patet, quod, quem dicit desideratum, post pauca refert nec reputatum. Desiderabatur, ut puto, cum ei dicebatur: Quousque animam nostram tollis? Si tu es Christus, dic nobis palam (Joan. X, 24) . Non reputabatur, cum vorator et bibitor, daemoniacusque vocaretur, aut in cruce rideretur. Putavimus, inquit, eum quasi leprosum, et percussum a Deo, et humiliatum (Isa. LIII, 4) , et Judaeorum voce a Deo non esse, et peccator esse, quia Sabbatum non custodierat, clamabatur, et pro arrogantia, quia Dei Filium se dixerat, percussus: Ipse vulneratus est propter iniquitates nostras, et attritus propter scelera nostra. Vere languores nostros ipse tulit, et dolores nostros ipse portavit. Disciplina pacis nostrae super eum (Ibid., 4, 5) . Ipse enim docuit et fecit modum reconciliationis ad Deum. Et livore ejus sanati sumus (Ibid., 5) .
 
 
-[0508A] {#pl.156.0508a}
+[508A] {#pl.156.508a}
 Quid prosequor, de alienis mea verbis interficiens? Cui ascribis, Judaee, quae praetuli, 270 et quae subsequuntur? quis est ille, in quo posuit Deus iniquitatem omnium nostrum. Qui oblatus est, quia voluit, osque suum non aperuit, quasi ovis ad occisionem ductus, qui ut agnus coram tondente obmutuit (Ibid. 7) , qui de angustia et de judicio sublatus (Ibid. 8) , tantam habet generationem quae enarrari non possit. Ipse secundum opinionem vestram abscisus de terra viventium, dabit tamen impios pro sepultura (Ibid., 8, 9) , ut eos in baptismo sibi consepeliendo ab impietate distrahat; et divitem (Ibid. 9) , scilicet diabolum, pretio suae mortis occidat. Quis est, precor, ut plurima eorum quae sequuntur omittam: Qui cum sceleratis reputatus est (Ibid., 12) , qui peccatum multorum tulit, qui pro transgressoribus oravit (Ibid.) , ut non perirent. Nunquid Messias ille, quem vos praestolamini feliciter regnaturum, a vobis hic significatus putabitur? Non hoc ei attribuitis, ut credatis purum hominem dolores vestros, et peccata laturum, non minus voluntarie, quam simpliciter moriturum, cum sceleratis deputandum, pro transgressoribus, ne pereant, oraturum.
 
 
-[0508C] {#pl.156.0508c}
+[508C] {#pl.156.508c}
 Simplex homo pro peccatis satisfacere nequibat. --Et cum secundum vos non hoc ei pertineat, tanta quae in uno eo convenere, miseria pariter ac potestas, in quam videbitur concessisse personam? Qui enim tantus est ut, Deo transponente, omnium peccata supportet, ut puto, non homo, sed Deus est. Si enim coram Deo non est, nec infans unius diei, si sit vita ejus super terram, mundus, praesertim cum sit de immundo conceptus semine, cum dicat David, quem Deus invenerat secundum cor suum: Si iniquitates observaveris, quis sustinebit, Domine? (Psal. CXXIX, 3.) Et Isaias: Omnes justitiae nostrae quasi pannus menstruatae in conspectu tuo (Isa. LXIV, 6) . Et ipse Moyses, qui aliorum deprecabatur exitia, nec aliis impetravit, et culpa exigente, terra promissionis caruit. Si, inquam, omnes propriis sunt praepediti reatibus, quis est qui idoneus omnium peccati portare sit pondus? Si enim verum est quia vae laudabili vitae hominum, si remota pietate, judicetur; in conspectu enim Dei omnis vivens non justificatur (Psal. CXLII, 2) , quomodo de paucorum, non dicam universorum malis penes Deum acturus est, qui sibi soli insufficiendus est? Si autem de peccatorum quantitate agitur, solerter astruimus nullum parvum dici posse peccatum, quod ad Dei dignoscitur fieri contemptum. Qua igitur satisfactione quis luat, nisi eum quem offenderit pium apud se interpretem habeat?
 
 
-[0509A] {#pl.156.0509a}
+[509A] {#pl.156.509a}
 Justum itaque erat, ut is pro hominibus ageret, qui, secundum quod homo, mori pro homine poterat; peccati tamen exsors, hominum peccata portaret; et secundum quod Deus erat, Deo et sibi, quia unum sunt, eumdem reconciliaret. Vide ergo quorsum, Judaee nequam, propheta tuus intendat, ubi nec etiam propheticis ambagibus evagatur, sed veluti historialiter narrat; et si praeteritum quempiam cui congruat nescis, et futurum ignoras, eum cui innitimur tene, in quo quod praelibatum est luce evidentius completum constat. Discute Evangelia, discute quod credimus, prophetae nobis sensum aperuit factis Christus.
 
 ### CAPUT III. Utrum Christus mori potuit, an non.
 
 
-[0509B] {#pl.156.0509b}
+[509B] {#pl.156.509b}
 CAPUT III. Utrum Christus mori potuit, an non.
 Christus Deus et homo est sine confusione utriusque naturae. Quare hominem Deum pro omnibus mori necesse erat. --Quod si quia eum dici Deum audis, ideo de morte causaris, mori enim Deo non convenit, scire debes quia Deus, qui hominem suscepit, Deum nequaquam humanitati confudit, nec hominem Deo miscuit, sed in se stabiliter utraque consistente natura, una ex duabus, et in duabus substantiis exstitit ipse persona. Qua ergo parte hominem, ea merito se praebuit ipse mortalem, ut quia mors ex peccato obvenerat, ipse peccati expers, cum sponte se morti addiceret (quam tamen, quia non peccaverat, indebite ferret), omnes obnoxios illi miserae conditioni absolveret. Natura namque nulla alia praeter eam, quae peccaverat, pro eadem satisfacere poterat. Congruum tamen non esset, ut quod humanitas commisisset, de angelico quispiam ordine expiaret. Juste itaque homo, qui omnium causas apud Deum insumeret, sed sine culpae ullius macula fuit. Nam quia nil debuit, et a diabolo impetitus coactus est solvere quae non rapuit, eum qui se impetiverat, sed injuste, corripuit, et ab humani generis possessione submovit. Cum ergo se moriens homine, et diabolum domino [ f., dominio] exuit; et unde secundum tuam opinionem infirmus fuit, superbia hostis sua, ut par erat, humilitate confusa, nobis virtus accrevit.
 
 
-[0509D] {#pl.156.0509d}
+[509D] {#pl.156.509d}
 Dicis forsitan: Qui Deus erat, non potuit, nisi moreretur, id facere? Potuit, inquam, et Deus tuus, cum Abrahae in convalli apparuit, et jejunus in coelum redire. Si dicas mihi causas prandii, multo clariores polliceor me causas dicere posse supplicii. Si diceres mihi: Deus vester, qui si vellet, ut dicitur, fabas aurum faceret, cur praeceperit ut super auro, et argento, ac vestibus fraus inferretur Egyptiis? Et quare agni sanguine vestris illito postibus angelus ultor pepercerit primogenitis? ego occasiones tibi luculentissime disseram passionis. Scio autem quia nisi cor fidei admoveris aequanimiter, ejus rei quam exosam habeas rationem 271 suscipere non poteris.
 
 
-[0510A] {#pl.156.0510a}
+[510A] {#pl.156.510a}
 Danielis de Christo prophetia expenditur. --Et quia propheticis te oraculis compellare jam coepimus, et tuorum tibi voluminum innovare memoriam, argutius enim aliorum carmina discutere solemus, quam nostra, audi Danielem ipsos eventus, et eventuum contempora declarantem. Septuaginta hebdomades abbreviatae sunt super populum tuum, et super urbem sanctam tuam, ut consummetur praevaricatio, et finem accipiat peccatum, et deleatur iniquitas, et adducatur justitia sempiterna, et impleatur visio et prophetia, et ungatur Sanctus sanctorum (Dan. IX, 24) . Intellige angelum prophetae loquentem, ac si diceret: Quoniam de populi tui abductione et dispersione conquereris, spatia adhibendi remedii Deum factum propitium contraxisse noveris, ut populus quidem de justitiis carnis ad spiritualem sese transferat cultum, et urbs illa, jam Christi sanguine sancta, novis vetustatem mutabit honoribus, ut praevaricatoris Adae culpa fatiscat, et illud, quod antonomastice peccatum est, idololatria infidelitasque deficiat. Et quidquid absque aequitate ad proximum geritur, sopiatur, et quiescat, et adducatur non sanctum, ut ait Apostolus, saeculare (Hebr. IX, 1) , sed justitia sempiterna; hanc enim erigendam domum decet sanctitudo in longitudinem dierum, ut visionum, ac prophetarum effectui mancipata reveletur impletio. Et hoc totum fiet quando oleo laetitiae prae participibus suis Sancti sanctorum celebrabitur unctio.
 
 
-[0510C] {#pl.156.0510c}
+[510C] {#pl.156.510c}
 Scito, inquit, et animadverte: Ab exitu sermonis ut iterum aedificetur Jerusalem, usque ad Christum ducem, hebdomades septem, et hebdomades sexaginta duae erunt (Dan. IX, 25) . Ab exitu sermonis quo a Dario jussa est restitui civitas, et templum, habes numerum annorum usque ad Christum specialiter ducem. Hebdomades autem non dierum, sed annorum intellige. Qualiter autem septem primae hebdomades, et residuae sexaginta duae vigilanter adeo subdistinctae sunt intelligendae, lector apud Hieronymum (Expos. in Daniel. lib. I, cap. 9) , quamplurium inibi auctorum compilatione facta, requirat. Ut breviter vero cognoscat, septuaginta, nisi fallor, hebdomades, quadringentos nonaginta continent annos. Et post hebdomades sexaginta duas occidetur Christus, et non erit ejus populus, qui eum negaturus est, et civitatem et sanctuarium dissipabit populus cum duce venturo, et finis ejus vastitas, et post finem belli statuta desolatio (Ibid., 26) . Hac, inquit, exacta annorum serie, ipsae vocaturae [ f., vacaturae], et essentialiter Christus occidetur, et populus qui dicturus est: Non habemus regem nisi Caesarem (Joan. XIX, 15) , conclamabit Pilato: Noli scribere: Rex Judaeorum (Ibid., 21) . Cui contra in Psalmis tituli inscriptionem ne corrumpas. Ex patre diabolo erit, non ejus, quapropter? Quia non cognovit tempus visitationis suae (Luc. XIX, 44) ; et urbem, et sanctuarium dissipabit populus Romanus cum duce Vespasiano, cujus rei finis perennem inibi habitationis Judaicae pariet vastitatem.
 
 
-[0511A] {#pl.156.0511a}
+[511A] {#pl.156.511a}
 Et post belli finem (Dan. IX, 26) , fixum faciens quod dixit, ingeminat: Exterminium idem statuta desolatione firmabitur. Confirmabit autem pactum multis hebdomada una: et in dimidio hebdomadis deficiet hostia et sacrificium: et in templo erit abominatio desolationis, et usque ad consummationem et finem perseverabit desolatio (Ibid., 27) . Quae est enim hebdomas, qua confirmat multis pactum, nisi quod alias dicitur, Tempus, et tempora et dimidium temporis (Apoc. XII, 14) , tres videlicet anni, et dimidius praedicationis Dominicae, et tres cum dimidio subsequentes, in quibus potissimum cuneus apostolicus, cum omni discipulatu pariter se cum Judaeis exercuit et multos ab errore diduxit. Quorum tamen omnium doctrina Jesu Domini seminarium fuit. In cujus dimidio hebdomadis sacrificium defecit et hostia, quia corpore, quod est Christus, exhibito, vitulorum et taurorum jam nihil profuit umbra. In templo fuit abominatio desolationis, quia ubi Deus non est, neque ullum bonum est omen, neque habitari dici potest, ubi nullus est. Quia enim diabolus non vere est, ubi vera essentia non est, misera solitudo est: Ecce, inquit, relinquetur vobis domus vestra deserta (Matth. XXIII, 38; Luc. XIII, 35) . Etenim umbra quomodo esse poterat absque corpore? Ergo nil inibi non supervacuum erat.
 
 
-[0511B] {#pl.156.0511b}
+[511B] {#pl.156.511b}
 Et ut certo certius teneremus quod mille et amplius annis jam perstitisse videmus, tertio sententiam desolationis inculcat. Perseverabit, inquit, desolatio (Dan. IX, 27) , dum et consummatio et finis videlicet saeculorum deveniat. Dicite, profanum et pertinax vulgus, cuinam ista judicabitis pertinere? Forsitan ad Hircanum, quem extremum cum pontifico [ f., pontifice, vel pontificio] regem habueritis. Sed quid ista ad illum? nunquid populus, qui ejus erat, negavit? nunquid non parchi ejus desecuerant, non ferro, sed dentibus aures, ut sacerdotio damnaretur? Neque enim a populo aut vita, aut regno privatus est. Velim plane a vobis nosse, quae sit post abbreviationem septuaginta hebdomadum consummatio praevaricationis et peccati, unde tunc finis, quae iniquitatis delectio, quis tunc adduxerit justitiam sempiternam. Conferte, mendaces, et certe nequaquam reperire poteritis, quod aliquid horum illi ullo modo tempori valeat convenire. Imo sub novis regibus bellorum ac caedium plurima, secundum historias, excrementa saevisse.
 
 
-[0511D] {#pl.156.0511d}
+[511D] {#pl.156.511d}
 De visione et propheta quid sentiant miror, quia nihil novi secundum quod opinantur, 272 illis diebus acciderit. Et cum annorum adeo evidenter praefixus sit terminus, ut temporum notitia vacillare non possit, et ipsi non aliquid propheticum, visionive conveniens, eo loci tunc evenisse testentur: quae erit illius, quaeso, Sancti sanctorum unctio? Si Sanctus sanctorum est, sanctorum omnium praecipuus est; quem vos hunc sentiatis ignoro. Hoc tamen scio, quia si sic eminens est. non alius quam Christus est. Quod si Christus est. et is occisus talis temporis diffinitione probatur, cui aversio populi atque negatio, civitatis denique ac sanctuarii dissipatio ad integrum congruit cum duce praefato. Pacti quoque, quod non est aliud quam promissio, regni coelestis confirmatio. Agite, ait, poenitentiam, appropinquabit [al., appropinquavit] enim regnum coelorum (Matth. III, 2) . Et in dimidio hebdomadis, cum Christus se Patri obtulit, hostiae sacrificiique defectio, ad ultimum loci ab habitatoribus tripliciter repetita damnatio. Quid dicetis, qui neminem cui conveniat nisi hunc inferre potestis? Aut ergo vestras mihi Scripturas exponite, ut a praetaxata serie explanatio vestra non discrepet, aut intellectui Christiano acquiescite, a quo prophetica intentio non abhorret.
 
 
-[0512B] {#pl.156.0512b}
+[512B] {#pl.156.512b}
 Si tibi minus perspicua haec sunt, accipe evidentius quiddam: Aspiciebam, ait idem, in visu noctis, et ecce in nubibus coeli quasi filius hominis veniebat, et usque ad Antiquum dierum pervenit, et in conspectu ejus obtulerunt eum: et dedit ei potestatem, et honorem, et regnum, et omnes populi, tribus, et linguae servient ei (Dan. VII, 13, 14) . Antiquum dierum haud dubium quin ipsum Deum intelligatis; sed quis est filius hominis, qui pervenit ad illum? Nunquid comparabitur homo Factori suo? Potestas enim, honor et regnum in aeternitate illa nemini datur, nisi ei, qui Deus habeatur. Populi, tribus, et linguae ibi nulli serviunt, nisi quem transcendere totius jura humanitatis sciunt. Ideo hunc in conspectu Dei offerunt, quia eum quique fideles solum Patri conspicabilem, Patri specialiter placitum credunt. Nemo enim novit Filium nisi Pater, neque Patrem quis nisi Filius, et cui voluerit Filius revelare? (Matth. IX, 27.) Ipse etiam subjungit ibidem: Omnia mihi tradita sunt a Patre meo (Ibid.) . Et: Data est mihi omnis potestas in coelo et in terra (Matth. XXVIII, 18) . Sic pervenit ad Antiquum dierum, quia qui in sole posuerat tabernaculum, qui tanquam sponsus de thalamo suo egressus fuerat, qui plusquam homo, ideo gigas, ad currendam exsultaverat viam, cujus egressus a summo coelo exstitit, occursus quoque ad summum ejus, ad Patrem videlicet fuit (Psal. XVIII, 5) .
 
 
-[0512C] {#pl.156.0512c}
+[512C] {#pl.156.512c}
 Is per visum noctis quasi Filius hominis veniebat in nubibus (Dan. VII, 13) . Quia obscure omnino venturus praedicabatur in propheticis locutionibus quasi homo purus; vel quasi filius hominis, hoc est revera filius hominis; quod non est aliud quam Virginis. Ut est illud: Quasi Unigeniti a Patre (Joan. I, 14) . Sequitur: Potestas ejus potestas aeterna, quae non auferetur, et regnum ejus, quod non corrumpetur (Dan. VII, 14) . Si filius hominis est, et potestas ejus potestas aeterna, immobilis, incorruptibilisque est, ergo Deus et homo est. Ipse est homo sine adjutorio inter mortuos liber (Psal. LXXXVII, 6) .
 
 
-[0512D] {#pl.156.0512d}
+[512D] {#pl.156.512d}
 Quis est etiam apud hunc ipsum prophetam lapis ille abscisus de monte sine manibus, qui terrae omnia regna comminuit? (Dan. II, 34, 35.) nonne in sequentibus cum explanaret, adjungit? Suscitabit Deus coeli regnum quod in aeternum non dissipabitur, et regnum ejus populo alteri non tradetur. Comminuet et confringet universa haec regna, et ipsum stabit in aeternum (Ibid., 44) . Si omnes homines mortales non negas, et omnia quae corpus habent transitoria credis, quae erit ulli regni aeternitas? Illumne lapidem stolidum aliquid putas? Quod si mons magnus factus est, adeo ut impleret universam terram, ubi ergo commanebunt homines? vides te rejici ab historia, et typum apertissime parturiri. Accipe itaque quia alias non poteris Christi nomen, quia ipsum est, quod penitus obliterari non valebit per externam religionem. Ipse sine manibus abscisus, nullis venereis operibus procreatus. Regna comminuit, quoniam ipse est qui in omnibus gentibus haereditavit. Regnum non dissipatur, nec alteri populo traditur, quia justitia, quae per Sanctum sanctorum infertur, sempiternitate firmatur. Nec aliena scilicet haereseos alicujus traditione corrumpitur, quod alteri populo traderetur, qui superveniente perfidia mutaretur. Domum enim Domini decet sanctitudo in longitudinem dierum (Psal. XCII, 5) .
 
 
-[0513B] {#pl.156.0513b}
+[513B] {#pl.156.513b}
 Videtis, o ingenia omni tortiora falce, his paucis testimoniis evidentiam fidei Christianae, quae non ideo sunt pauca, ut in vestris voluminibus habeantur rara, sed tam multiplicia, ut iis retexendis sufficiat nullius scientia, omnium retundantur eloquia. Si illum qui bonos in terram rectam deducit Spiritum haberetis, certe ea, quae idem per suos prophetas locutus est, ejusdem condimento indubie saperetis. At quia nil plane aliud quam furta, et foenora cogitatis, nihil plane ad piam subtilitatem pertinens affectatis. Si verum est, quia quod voluit Dominus fecit in coelo et in terra (Psal. CXXXIV, 6) , et caeteris, qui Deus probabiliter existens hominem assumpsit, quid scrupuli habet, quaeso, et quod hominem non absque salubri mysterio humiliari siverit, quoque voluerit postmodum provexerit?
 
 
-[0513C] {#pl.156.0513c}
+[513C] {#pl.156.513c}
 Exponite quod contemporaneis Jesus 273 Dominus ipse proposuit. Dixit Dominus Domino meo, sede a dextris meis (Psal. CIX, 1) , et caetera psalmi, quae valde vestro sunt errori contraria. Perspicacitas etiam vestra aut dicat, aut discat quid sibi velit Davidicum illud: Dominus dixit ad me: Filius meus es tu, ego hodie genui te. Postula a me, et dabo tibi gentes haereditatem tuam, et possessionem tuam terminos terrae (Psal. II, 7, 8) . Et si enim David, quomodo Filius Dei? Ego hodie genui te, quem sensum a vobis habeat, rogo. Gentes quoque an a Patre utrum a matre haereditas ejus erant, et possessio termini terrae multa a vobis mente disquiro. Licet contigua plane sibi loca Palaestinorum aut Ammonitarum tributaria fecerit, abhorret tamen a vero, quod haereditari gentes et possessive non tributarie terminos terrae tenuerit. Illud quoque: Eripies me, ait, de contradictionibus populi, constitues me in caput gentium. Populus quem non cognovi servivit mihi et reliqua usque vivit Dominus (Psal. XVII, 44, 46) : certe et si contradictiones habuit, non populi sed filii Absalon res novas molientis. Sed esto ubi constitutus est in caput gentium? Non dicam sane gentium, sed nec unius gentis. An dicetis quod cum ad Abimelech Philisthinorum regem Saulis timidus concessisset, sit caput gentium institutus? Sed nec eorum decimae partis. Quis fuit populus quem non cognovit? Certe Philisthaeos, et omnia eorum ipse cognoverat. Et unde tanta eorum obedientia commendatur, ut in auditu auris obtemperasse dicantur? nonne Abimelech contra Israelem pugnaturo dixerunt satrapae ejus ad ipsum: Non egredietur David nobiscum, non enim melius placare poterit Dominum suum, quam in capitibus nostris? (I Reg. XXIX, 4) . Non sunt haec verba membrorum de capite. Filii alieni mentiti sunt mihi (Psal. XVII, 46) . Nunquid filii alieni secundo replicantur, inveterati et claudicantes appellantur, quia os suum, et caro sua, mortuo Absalon, ab ipso vocantur?
 
 
-[0514B] {#pl.156.0514b}
+[514B] {#pl.156.514b}
 Deficite, quaeso, quia ratio vobis deficit. Quis ergo caput gentium? Christus profecto: Non auferetur sceptrum de Juda, et dux de femore ejus, donec veniat qui mittendus est, et ipse erit exspectatio Gentium (Gen. XLVI, 10) . Ipse est qui stat in signum populorum, quem gentes deprecabuntur (Isa. II, 10) . Lege Isaiam, recole Psalmos, quid aliud quam vocationem gentium sonant? in nomine Christi gentes speraturas? Dicendum in nationibus quia Dominus regnavit: A solis ortu usque ad occasum nomen Domini futurum laudabile, ipsumque super gentes excelsum (Psal. CXII, 3, 4) . Et deficientibus jam in templo vestro sacerdote et hostia, Malachias infert: Ab ortu solis usque ad occasum magnum est nomen meum in gentibus, et in omni loco sacrificatur et offertur nomini meo oblatio munda, quia magnum est nomen meum in gentibus (Mal. I, 11) . Vos autem cum a nobis interrogamini quare templo, pontificio, et ara careatis, illico de terra in qua habitatis immunda causamini, sed praedictus in hoc propheta non favet vobis.
 
 
-[0514C] {#pl.156.0514c}
+[514C] {#pl.156.514c}
 Quid praeterea Balaam ille ariolus: Orietur, inquit, stella ex Jacob, et consurget virga de Israel, et confringet omnes duces Moab, vastabitque omnes filios Eth; et erit Idumea possessio ejus. Haereditas Seir cedet inimicis suis. Israel vero fortiter aget (Num. XXIV, 17, 18) . Quae est stella? Maria a vero sole illuminata, et de qua exorta est in tenebris lumen rectis corde, miserator et misericors et justus (Psal. III, 4) . Exinde virga consurgit, totius videlicet rectitudinis singularitas ipse Christus emergit. Vide in his exemplis quae de tuis assumpta est libris, quam pure sine ulla patris aut seminis memoria enuntietur origo. Audi stellam quae sine sui detrimento lumen illud emiserit. At quia lumen oculis non videbatur infirmis, partus stellae mutatur in virgam, quae devios dirigat, superbos deprimat, imbecillibus sustentaculum fiat. Haec confringit a rigore nequissimo duces Moab, gentilium utique qui sine lege sunt, patremque habent diabolum. Moab namque ex patre vel exlex dicitur. Eth autem interpretatur stupens. Qui sunt stupentes, nisi Judaei qui nescierunt neque intellexerunt, et in tenebris ambulant? Hi sunt filii, sed mentiti, sed alienati. Hos virga vastat, quia legis scientiam, quam falso Judaea usurpat, gentili Christus populo veraciter dat. Calix enim in manu Domini vini meri plenus misto, et inclinavit ex hoc in hunc populum. Verumtamen faex ejus non est exinanita, bibent omnes peccatores terrae (Psal. LXXIV, 8, 9) . Idumaea ejus possessio est, quia tanto castigatius quaeque mens ad Deum convertitur, quanto terrenior est. Sicut mons Sion, ita et latera aquilonis civitas Regis magni; ubi enim abundat peccatum superabundat gratia. Seir pilosus dicitur: pili superfluunt corpori, significantque substantiam saeculi. Quae est haereditas Seir, nisi lex, aut ipsum regnum Judaeorum, quae jam possidet plebs Christianorum; sed hic sensus apud vos quomodo se capit ad litteram? nil enim in Pentateucho significativum accipietis. In terris sane illis Assyriorum, Parthorum, Arabum, Francorumque nuperrime alternante victoria, gentium istarum ne ipsa quidem nomina resedere. Messias ergo vester quid faciet? sequitur:
 
 
-[0515B] {#pl.156.0515b}
+[515B] {#pl.156.515b}
 Israel vero fortiter aget (Num. XXIV, 18) . Israel dicitur 274 directus cum Deo. Et quis cum Deo dirigitur, nisi qui fidei regulam sequitur? Is fortiter agit, qui fidem Christianam etiam inter atrocia tormenta defendit. De Jacob erit qui dominetur et perdat reliquias civitatis (Ibid., 19) . Quod est dicere: Licet inter gentes martyrum fortitudo laudetur, de Jacob tamen, id est de Judaeis, qui Esau, id est gentes, se per acceptionem legis supplantasse gaudebant, Christus Dominus oritur. Unde superius stella ex Jacob, virga de Israel est. Maria enim de Judaeis quidem ducit originem, sed gentium populus cum Christo specialiter directus, Christi praecipue ostendit fortitudinem. Perdit autem reliquias civitatis, quia licet homo ex femina oriundus, ex virtute tamen Deitatis quos a Dei civitate judicabit extorres, perpetuis poterit punire suppliciis.
 
 
-[0515C] {#pl.156.0515c}
+[515C] {#pl.156.515c}
 Quod totum est dicere? Ille, qui Judaici induet generis vilitatem, tantam habebit Domini, quod ad impios pertinet, quantitatem (paternitas enim ad pios) ut quos suae viderit urbanitatis indignos, eos in ignes potens sit perdere sempiternos. Pater enim non judicat quemquam, sed judicium omne dedit Filio (Joan. V, 12) . Est autem Jerusalem, quae aedificatur ut civitas (Psal. CXXI, 3) . Miror quas hic vestras beatitudines intelligatis ad litteram. Quod si ita fallimini, attendite quae post pauca sequuntur. Assumpta iterum Balaam parabola ait: Heu! quis victurus est, quando ista faciet Deus? (Num. XXIV, 23) : ubi praemisit heu, spopondit utique se dolenda dicturum. Venient, inquit, in trieribus de Italia, superabunt Assurios, vastabuntque Hebraeos (Ibid., 24) . Hanc quam iste praeconatus est vobis vastitatem, annorum jam mille continuatione probastis.
 
 ### CAPUT IV.
 
 
-[0516A] {#pl.156.0516a}
+[516A] {#pl.156.516a}
 CAPUT IV.
 De Christi resurrectione. --Habentes igitur rationes ac exempla de humanitatis assumptione in Deo, de passione, resur rectione, et ascensione, tanta profecto ut eorum copia inopiam dicendi pariat, quorum multiplicitatem, et minus eruditi ad manum habent, et Ecclesia cantitat, ea sola protulisse collibuit quae Deum in homine demonstrarent. Quod si Deus aeternus aperta Scripturarum vestrarum astipulatione probatur, quid magnum fecit, si corpus passum vitae restituit, cum et Elisei cadaver id egerit? Audis David cum de pressurarum nimietate quereretur, quae solent apud homines provocare vigilias: Dormivi, ait, et soporatus sum, et exsurrexi (Psal. III, 6) , fossas alibi manus et pedes asserens (Psal. XXI, 17) ; apud Osee, mortem se mortis Deo exhibente futurum (Ose. XIII, 44) . Rursusque in psalmo ascendisse in jubilatione Deus, et in voce tubae (Psal. XLVI, 6) : Aliasque, ascendisse in altum, et captivam duxisse captivitatem, ac hominibus dona dedisse dicitur (Ephes. IV, 8) . Cum certo, juxta Apostolum constet, neminem ascendere nisi quem descendisse constiterit (Ibid., 9) .
 
 
-[0516B] {#pl.156.0516b}
+[516B] {#pl.156.516b}
 De vocatione gentium. --Cum ubique Scripturarum tuarum testimonia hujusmodi in modum scintillarum emicent, illud summopere claret quod gentium vocatio libris passim celebrata propheticis, indubie completa videtur. In omnem terram jam exivit sonus praedicatorum, et in fines orbis terrae verba eorum (Psal. XVIII, 4) . In quo nobis objicere nemo potest quarumdam gentium apostasiam, sicut nec Isaiae qui Judaeos, gentem peccatricem, semen nequam, filios sceleratos vocaverat (Isai. I, 4) . Postmodum ait: Audi, Israel, serve meus, et rectissime, quem elegi (Isa. XLIV, 1) . Si enim semen nequam, gensque peccatrix, quomodo rectissimus quem elegerat? Sed totum pro parte, partemque pro toto in Scripturis vestris ac nostris, solere accipi non dubium vobis est, ut est illud: Ad te omnis caro veniet (Psal. LXIV, 2) , quod non aliter intelligimus, quam si diceret: Ad te de omni carne veniet. Illi enim de morte surrecturo dicitur: Surge, Deus, judica terram, quoniam tu haereditabis, non omnes gentes, sed in omnibus gentibus (Psal. LXXXI, 8) . Et cum Elias quereretur solum se relictum (III Reg. XIX, 10) , audit de septem millibus, qui non curvaverant genua Baal (Ibid., 18) . Si enim populus Dei quondam dicebamini, licet maxima vestrum pars aberraret, non tamen bonae partis intuitu quod vocabimini, perdebatis. Itaque etsi mundi plurimum retro abiit, in hoc tamen Christi potentiam ex sua retrogradatione non minuit.
 
 ### CAPUT V.
 
 
-[0516D] {#pl.156.0516d}
+[516D] {#pl.156.516d}
 CAPUT V.
 Judaeos alloquitur. --Igitur quoniam aliqua in vos auctoritatibus et ratiocinatione contulimus, jam vos pauculis rogationibus compellabo.
 
 
-[0517A] {#pl.156.0517a}
+[517A] {#pl.156.517a}
 Legem illam adeo carnaliter qua intentione tenetis? Scio vos dicturos: Et quomodo legem a Deo de coelis praebitam, imo ipsius digito exaratam, vocum terroribus, lampadum fulgoribus et montis exhalationibus promulgatam, nulli genti a saeculo datam mutare poterimus? Et si leges hominum constant, quis Dei praecepta destituet.
 Respondet Judaeis, probatque Deum legem abrogasse, auctoritatibus Scripturae. --Ad haec inferam: Quidquid horroris, quidquid magnificentiae extrinsecus legis dandae constat adhibitum, non magni penditur; haec enim in minoribus saepe negotiis 275 expenduntur. Plane Samuel cum causaretur Judaeos regium fastigium affectantes. Nonne, inquit, messis tritici est hodie? Invocabo Dominum et dabit voces et pluvias: et scietis quia grande malum feceritis (I Reg. XII, 17) . Certe et Osias rex sacerdotalis aemulus infulae, cum sancta ingredi usurpasset, motibus terrae ingentibus factis, quorum Amos meminit, terrae quoque hiatus praeruptissimi patuerunt. Nihil sane ibi accidit quod non uspiam facilius accidisset. Si Moyses quadraginta distulit diebus inediam, et itidem leviori ex causa fecisse scimus Eliam. Si cum Domino Moyses loquebatur facie ad faciem, et Isaias profitetur Dominum Sabaoth suis se vidisse oculis, quem viderat solium excelsum sedentem, idipsum et alii ex prophetis quidam. Quid quod etiam Balaam ariolo et apparuisse, et saepius occurrisse Deus dicitur? Tonitrua hujusmodique clangores ex aerum importunitate contingunt. Cum etiam per provincias alias hieme, alias aestate proveniant. Sin aliter, monstrum exhibeant.
 
 
-[0517C] {#pl.156.0517c}
+[517C] {#pl.156.517c}
 Id igitur solum in causa versetur, quia Deus ea mandata praebuerit. Quae si ideo immutabilia judicentur, videamus ab ipsis saeculorum primordiis quae instituerit, quae quoque instituta locis, temporibus, personisque mutaverit. Certe in primorum hominum illorum creatione, cum praelatos eos terrenis, aquatilibusque Scriptura dixisset, Deum pariter dixisse subnexuit: Ecce dedi omnem herbam afferentem fructum super terram, et universa ligna quae habent in semetipsis sementem generis sui, ut sint vobis in escam (Gen. I, 29) . At cataclysmi exacta pluvia, cum Noe et filiis ejus secundo ejusdem praelationis verba fudisset, addidit: Omnes pisces manui vestrae traditi sunt, et omne quod movetur et vivit erit vobis in cibum, excepto quod carnem cum sanguine non comedetis (Gen. IX, 2, 3) . Habes Deum mutasse sententiam, ut de graminibus ad carnium edulia nos laxaret. Denique sub Moyse cum de esuum discretione tractaret, quasi oblito quod annuerat istis, omne scilicet quod movetur et vivit, in munera, comedi vetuit.
 
 
-[0517D] {#pl.156.0517d}
+[517D] {#pl.156.517d}
 Adam quoque uxore sibi exhibita: Relinquet, inquit, homo patrem, et matrem, et adhaerebit uxori suae (Gen. II, 24) . Non dixit: Homo, Deo tunc et sapientia plenus, adhaerebit uxoribus, sed uxori, cum in sequentibus ob plura connubia diluvium inundasse legamus, et tamen Abraham ex latere Sarae Agar, Deo etiam aliquoties eam procurante, habuisse. Jacob quoque, et Moysen, multosque sub lege probatissimos, numerum conjugum sine legis contradictione cognovimus. Adae autem dicta indubie pro Dei verbis ponimus; quem paradisicolam Dei fuisse tunc intimum scimus. Jesus etiam Dominus haec Deo verba ascribit.
 
 
-[0518A] {#pl.156.0518a}
+[518A] {#pl.156.518a}
 Mulieri dixerat Deus quae virum inobedire suaserat: Sub viri potestate eris, et ipse dominabitur tui (Gen. III, 16) . Ipse idem Abrahae loquitur: Omnia quaecunque dixerit tibi Sara, audi vocem ejus (Gen. XXI, 12) . Ecce quantum, quamque spectabilem mulieri addixerit, quem per se docere potuerat.
 Cain et Seth, filii Adae, unde conjugia sibi contraxerint nosti, ex sua germanitate profecto. Poterat vero eis Deus aliunde creare uxores; at ipse fecit ut sic necessario fieret. Quod etiam de amitis, materteris penitus idem est. Et haec siquidem omnia Dei, qui ea primo sic fecerat jussu, et edicto Moysaico asperrime postmodum vetita sunt. Quid quod unam illam quam viro costam detraxerat, inque mulierem aedificaverat, in tot dividi brevi post ipse permisit, ut jam non duo sed plures admodum fierent in carne una? Agar ancillam, a domina Sara pulsam, angelus reperit, redire ac humiliari sub hera suasit. Denique Isaac jamdudum nato, et grandiusculo Ismaele, cum Sara lusus eorum aegre tulisset, invito Abraham, jubetur muliercula cum prole repelli. Cui controversiae vox divina, quae superius eam dominae reconciliari praeceperat, intulit, et quasi pristini oblita consilii, postposito Abraham, Sarae mandat in omnibus obediri.
 
 
-[0518C] {#pl.156.0518c}
+[518C] {#pl.156.518c}
 Praecepit praeterea Deus ne sculptile, ne conflatile, ne qua similitudo, ne quod signum in terra vestra erigeretur, et tamen in tabernaculo Cherubim, Domino jubente, sunt sculpta. Quid dicam de aeneo serpente ignitis objecto serpentibus, ad quem toto exercitui eminentem, qui percussus respiceret, salvaretur? Num signum, num similitudo fuit? Et certe, libro Regum teste, usque ad Ezechiae tempora eum coluere thura cremando Judaei; et plane non nesciebat Deus illius institutor ostenti, istud eorum ad idola proclivium magno valiturum errori. Hoc, inquam, contra sua, si dicere audeam, scita jussit Deus.
 
 
-[0518D] {#pl.156.0518d}
+[518D] {#pl.156.518d}
 Tabernaculum vero ipsum, quod ab imis ad suprema proprio Deus orditus est ore, Salomon nova aedificatione destituit, in tantum ut sacrilegio, imo idololatriae duceretur, si quis post templi dedicationem ea loca cultu aliquo respectasset. Unde et in calumniam illud crebro dicitur: Adhuc populus immolabat in excelsis (IV Reg. XIV, 4) . Cui tamen templo, et ante, et post aedificationem favor divinus haud defuit.
 Aurum, argentum, vasa, et vestes Aegyptiorum mutuo Deus ab eis accipere vos jusserat, 276 quae humane vobis praestita, inhumane, ut videtur, satis, Deo tamen permittente, tulistis, unde dicitur, quia dedit vobis gratiam coram Aegyptiis Deus (Exod. XII, 35, 36) . Postmodum cum ipse legis illius censuras ediceret, furtum, fraudem, concupiscentiamque prohibuit.
 
 ### CAPUT VI.
 
 
-[0519A] {#pl.156.0519a}
+[519A] {#pl.156.519a}
 CAPUT VI.
 Etsi immutabilis Deus, verum, ut mutabilitati hominum se aptet, sententias mutare videtur. Quod et rationibus confirmatur. --Habetis, ut aestimo, pleraque divinarum sententiarum mutationis exempla, in quibus conjicere potestis Deum, etsi immutabilem, mutabilitati hominum, pro ipsorum erudiendis novitatibus, mutabiles dedisse sententias. Sicut enim videtis puerulos aliis in infantia rudimentis, aliis, cum adoleverint, documentis imbui; at postquam permaturuerint modo eos severiore disponi, cum senibus vero profundissima quaeque tractari, ita intelligite Deum, cum hujus saeculi processibus operatum. Nam veluti parvulum assiduis gerulorum, ac nutricum confabulationibus, ad rudimenta loquelae convenit informari, et succrescentem acriori jam paedagio a licentia infantiae cohiberi, a puerilibus etiam aevo pubescente omnino restringi, juventam vero ad integrum eruditam sua sponte, propria gravitate, remota ferula, ex virtutis amore jam regi. Ita recens Deus saeculum primo suis, et angelorum vocibus assuevit, et quasi suorum forma sermonum balbutientia mundi labra correxit. Ut quod optimis modo non sit, tunc etiam improbissimis, et ipsis quoque animalibus praestaretur. Paulo evectum, uti Noe Abrahaeve temporibus, paucis licet in rebus castigare, et signis sibi denotare inciperet. Sub Moyse vero quasi adolescentem a pristinis vilitatibus aliquantulum sublevare, et aliqua de viro sentire compelleret.
 
 
-[0519C] {#pl.156.0519c}
+[519C] {#pl.156.519c}
 Aetas perfecta incoepit a Christo. Vetus lex temporalia, Christi vero aeterna docet appetere. --Porro sub Redemptoris gratia quasi ponderosiori jam animo, et intelligentiarum capaci totius suae divinitatis, ac si interni sui consilii praerupta detegeret; iis enim qui solo dominis famulantur amore, eorum facilius solent enuntiare secreta: Jam non dicam, inquit, vos servos; quia servus nescit quid faciat dominus ejus; vos autem dixi amicos, quia omnia quae audivi a Patre meo nota feci vobis (Joan. XV, 14) . In lege vestra quae vobis Deus praemia pollicetur? Possessiones, ventrium plenitudines, uxores ac filios, longaevitates, et nulla nisi iis contraria comminatur. De aeternis silentium est. Coeli praemia, tartari tormenta tacentur. Sicut sola intentatur virgo juvenculo libidinibus aestuanti, et ei dehoneste sermo fit surdus, ita cruciatibus, aut morte absterrebantur a vitiis, ad bona qualiacunque, non affectu, non monitis, sed talium munerum lenocinio trahebantur.
 
 
-[0519D] {#pl.156.0519d}
+[519D] {#pl.156.519d}
 Mentior, nisi lex ipsa testetur idipsum: Introduxit, inquit, vos Dominus in terram fluentem lac et mel, ut mandata scilicet ejus observetis, et ut lex Domini semper sit in ore vestro (Exod. XXXIII, 3) . Psalmus quoque: Dedit illis, inquit, regiones gentium, et labores populorum possederunt, ut custodiant justificationes, et legem ejus requirant (Psal. CIV, 44) . Librorum vestrorum quibusque peccantibus comminationes: Non inferetur, inquiunt, corpus tuum in sepulcrum patrum tuorum (III Reg. XIII, 22) . Et: Quia humiliatus est Achab coram me, non inducam mala in diebus ejus (III Reg. XXI, 29) . Multi philosophorum gentilium, quae vobis promittebantur duxere contemptui; et habita, ut Diogenes, abjecerunt. Et cum orbis summa aliquibus incumberet, ut Octavianus Caesar, parvipenderunt. Quid dicam vobis? An bona lex est, cujus praemia nil stabile pollicentur? Quid victimarum millia ponderatis? Audite Dominum in Isaia: Plenus, inquit, sum. Holocausta arietum, et hircorum nolui (Isa. I, 11) . Subditque causas: Manus vestrae sanguine plenae sunt (Ibid., 15) . Quid autem velit extemplo prosequitur: Lavamini; mundi estote: auferte malum cogitationum vestrarum ab oculis meis: quiescite agere perverse (Ibid., 16) , et sequentia. Non in sacrificiis, ait alter, Arguam te, quia holocausta tua meo subjacent arbitrio. Non accipiam de domo tua vitulos. Nunquid manducabo carnes taurorum? Sed immola Deo sacrificium laudis, redde Altissimo vota super sacrificiis (Psal. XLIX, 8-14) . Idem utique ait: Holocaustis non delectaberis. Sacrificium autem Deo spiritus contribulatus (Psal. L, 18, 19) .
 
 
-[0520B] {#pl.156.0520b}
+[520B] {#pl.156.520b}
 Super circumcisione tua etiam pone nugas. Nonne lex, nonne prophetae pariter tibi cantant, ut auferas praeputium cordis tui? Quod si cordis et sensuum tibi circumcisionem inclamitant, illam quae pellium est figuram solummodo interioris notant.
 
 
-[0520C] {#pl.156.0520c}
+[520C] {#pl.156.520c}
 Quid de jejuniis agis, in quibus litigia caedesque videntur? Quo contra propheta: Solve, ait, colligationes impietatis fasciculos deprimentes (Isa. LVIII, 6) , et caetera, quae ibi Deus appretiari jejunando dignoscitur.
 In diligentiis Sabbatorum multa vobis solertia. Sed Deum forsitan creditis vestro otio, spectaculisque gaudere. Nec longe est super hoc idem propheta quid sentiat: Si averteris a Sabbato pedem tuum non facere voluntatem tuam in die sancto meo, et vocaveris Sabbatum delicatum, et glorificaveris, dum non facis vias tuas (Ibid., 13) .
 277 Pedem avertere a Sabbato fortassis aestimas continentias ab itinere faciendo. Quid super voluntate restringenda tractabis? Quod si ad actionarias te converteris voluntates, audi sequentia: Et non invenitur voluntas tua, ut loquaris sermonem (Ibid.) . Nulla lex imminet Sabbatis a colloquio feriari, in quo ad id jam necessitate compellimur, ut delicatum in eo solo Sabbatum computemus, si a malis spiritualiter subtilius, quae lege non sunt vetita, linguam ac animum dispescamus.
 
 
-[0520D] {#pl.156.0520d}
+[520D] {#pl.156.520d}
 Perpende igitur clarissimos tuae legis auctores, quantum a tuo discrepent intellectu, qui nihil corporeas exercitationes habentes solum medullis spiritualibus intenderunt. Sola namque in iis observationibus carnis vexatio est; his tamen, qui non aliquid de spiritualitate senserunt. Etsi enim in lege tua dicitur: Qui haec fecerit vel illa mandata, vivet in eis (Levit. XVIII, 5) , nunquam tamen est, quantum ad animam, quisquam vixisse credendus, qui non amore et fide caeremoniis illis inhaeserit. Unde apud Ezechielem legitur: cum enim improperaret eis praevaricationes ab eis in deserto factas, idololatriarum incursus, Sabbatorumque incurias, ad extremum intulit Deus: Ergo et ego dedi eis praecepta non bona, et judicia in quibus non vivent, et pollui in muneribus suis, cum offerrent omne quod aperit vulvam propter delicta sua (Ezech. XX, 25, 26) . Quare non bona, cum, juxta apostolum nostrum, lex sit sancta, et mandatum et justum et bonum? (Rom. VII, 12.) Corticem et ossa rodentibus non bona; interiora carpentibus utilis, utentibusque medulla. Hi sunt inimici in psalmo, qui terram lingunt (Psal. LXXI, 9) . Pollui eos in muneribus, etiam cum legalia ipsa praecepta complerent, offerendo videlicet omne quod aperit vulvam, cum in ipsis eos ostendi pollutos muneribus, dum nihil offerunt pro internis. sed pro exterioribus. Unde est: Oratio ejus fiat in peccatum (Psal. CVIII, 8) . Lucrum utique petat a Deo temporale, non Deum. In ipsis plane mandatis vita esset, si Deum quis ex toto corde diligeret: uti si proximum curaret, si furtum et mendacium caveretur, frausque non fieret. At cum, iis posthabitis, inanium illorum rituum superstitio celebratur, sine fructu mentium caro vexatur.
 
 
-[0521B] {#pl.156.0521b}
+[521B] {#pl.156.521b}
 Quoniam ergo prosequebamini omnes conspicabile corpus et nihili pendebatis animam, quae latebat, voluit tandem Deus nobis, imo si voluissetis vobis, non jam exemplaria verorum, sed ipsa vera, et saluti viciniora producere; ipse enim per praedictum prophetam praestillaverat vobis. Ecce, inquit, dies veniunt, dicit Dominus, et feriam domui Israel, et domui Juda foedus novum, non secundum pactum quod pepigi cum patribus eorum, in die qua apprehendi manum eorum, ut educerem eos de terra Aegypti, pactum quod irritum fecerunt; sed hoc erit pactum quod feriam cum domo Israel: Post dies illos dabo legem meam in visceribus eorum, et in corde eorum scribam eam, et non docebunt ultra vir proximum suum, et vir fratrem suum dicens: Cognosce Dominum; omnes enim cognoscent me a minimo usque ad maximum, quia propitiabor iniquitatibus eorum, et peccati eorum non ero memor amplius (Jer. XXXI, 31-35) . Ubi novum foedus a Deo cum domo Israel percuti dicitur, in veteri jam a vobis foedere noto vivitur; ut enim nostri Apostoli verbis utar, ubi dixit: Novum veteravit prius, quod autem antiquatur et senescit prope interitum est (Hebr. VIII, 13) . Sed quare vetus dicitur, nisi quia caduca et mature peritura, visibilia videlicet, repromittit?
 
 
-[0521D] {#pl.156.0521d}
+[521D] {#pl.156.521d}
 Illud autem jure novum, quia incorruptibilia, et solis immortalibus oculis conspicua, nullis usibus atterenda, promittit. Nec secundum illud est, quod cum vestris in eremo pactum est patribus, quia ibi minis et terroribus ad singula praecepta, Ego Dominus, inclamatur, hic vero Pater noster appellandus praedicatur (Matth. VI, 9) . Hic Spiritus sanctus, qui amor est, pro magistro adhibetur. Hic non in lapide lex, sed cordibus, visceribusque inscribitur; quia, ut idem alias propheta testatur, cor jam carneum, sublato lapideo, spiritu novo imbuitur (Ezech. XXXVI. 26) . Tanta vero per Dei gratiam fidei nostrae jam est evidentia, ut non sit instruendus jam quispiam de incarnati Dei Filii notitia. (Jam enim rudes aeque ut docti norunt quia ipse est qui ad omnium venit abluenda crimina.) Sed jam passim de corrigendis operibus et moribus sit doctrina.
 
 ### CAPUT VII.
 
 
-[0522A] {#pl.156.0522a}
+[522A] {#pl.156.522a}
 CAPUT VII.
 Ex Vetere item Testamento ostendit Christi adventum. --Translato igitur, non obruto, tuis olim dato patribus testamento, ad sanioris observantiae intellectus, quid mihi porcum, leporem et ostream, quibus vescimur, nequam Judaee, objicis? Templi tui vestigia nulla supersunt, pontificia subsedere, ut idem fere genus constet abolitum gentis tuae, ubique terrarum dispersiones oberrant. Sanctuario itaque, sacerdotio, regno, ipsaque pene gente vacantibus, imo destructis, quis restat legis tenor! Tota enim ferme lex in diligentia templi ac sacerdotii pendet. Postquam hanc universae legis summam, non alter quam Deus ipse subruit, quid de caeterorum praeceptorum minutiis dices? Audis novi sideris [ f., foederis] pactionem, cujus superventu nemo adnihilari dubitat vetustatem. Cuine imputas quod dicitur: 278 Tu es sacerdos in aeternum secundum ordinem Melchisedech? (Psal. CIX, 4.) Cujus ad Deum loqui in psalmo personam putas? Sacrificium, inquit, et oblationem noluisti, aures autem perfecisti mihi. Holocaustum et pro peccato non postulasti, tunc dixi, Ecce venio? (Psal. XXXIX, 7, 8.) Si ad David verba haec referas, cui Deus ideo aures effecerit, id est obedientiam dederit, quia sacrificia neglexerit, aequipollens illi sententiae erit: Melior est scilicet obedientia quam victimae (I Reg. XV, 22) . Si ad Messiam, quem inaniter praestolaris tuum, falsum est, quia eum aestimas subjectissime iis caeremoniis serviturum.
 
 
-[0522C] {#pl.156.0522c}
+[522C] {#pl.156.522c}
 Porro si ad Christum, ipse singulariter plane ex iis quae passus est didicit obedientiam (Hebr. V, 8) , quia holocaustis, et pro peccato nullatenus placari didicerat Patrem. Cum multi fuerint sacerdotes, quis eorum exstitit in aeternum? Quis vero aeternus, nisi Deus? Deum autem sacerdotem dici nusquam, ut reor. invenies, nisi Christum intelligas. Christus ergo in hoc solo sacerdos qui dixit: Ecce venio (Psal. XXXIX, 8) , quia se victimam Patri detulit pro peccato. Quia, inquit, de futili causaris sacrificio, jam tibi, Pater, me litaturus venio. Ego enim sum, de quo in capite libri scriptum est, ut facerem voluntatem tuam (ibid., 9) . Jam a persona David iste sensus exorbitat. Quid est caput libri hujus? Beatus vir qui non abiit, et sequentia, usque ad omnia quaecunque faciet prosperabuntur (Psal. I, 1, 4) . Quis est cui concinat praesens versus, ut secundum sui typum non abierit, non steterit, non sederit? Quod si tertio hoc quispiam purus homo fortasse carere poterit, duum praemissorum alterutro quisquam homo vivens immunis esse non valuit. Quis est qui die ac nocte, id est indesinenter, in Dei lege meditatus sit? nonne idithum cantat, Quia universa vanitas omnis vivens; et, In imagine pertransiens, frustra conturbatur? (Psal. XXXVIII, 6, 7.)
 
 
-[0523A] {#pl.156.0523a}
+[523A] {#pl.156.523a}
 Ipsum Christum, velis nolis, accipies; quidquid istic supra hominem habes. Ipse non in decursu aquarum, sed secus nascitur; quia non in natura per peccatum fluida propagatur, sed in sola carnis peccati similitudine conspicitur. Et recte non stagnum, sed decursus virgo generans potest intelligi, ubi videlicet nulla subsistit illuvies, quod benedictionis plantarium dedit fructum, sed suum, in tempore, sed suo. Quisque bonus dat fructum, sed non suum, sine Deo enim nil potest quisquam facere. Is vero praebuit proprie suum, quia quod fecit, facere non poterat nisi Deus; et ex se habuit quod fecit. Tempus quoque suum fuit, quia qui quando voluit natus est, quando voluit quoque occubuit. Tempus suum fuit, cum plenitudinis adventu caeco mundo suae notitiae lumen tribuit. Folium ejus non defluet, quia licet coelum et terra transeant, verbum tamen ejus non transibit (Matth. XXIV, 35) . Facta ejus prosperabuntur omnia, deducet enim eum mirabiliter dextera sua. His excurrisse per excessum sufficiat.
 
 ### CAPUT VIII.
 
 
-[0523B] {#pl.156.0523b}
+[523B] {#pl.156.523b}
 CAPUT VIII.
 Ecce habes, impurissime, prophetas tuos, imo per Deum tuis observantiis obviantes in tantum, ut sacrificans, et canem excerebrans pariter conferantur. Quid mihi sues grunnire tuas, et lepores stridere facis? Quid ora ruminantia, et divisiones replicas ungularum, qui pontificium et templum, de quibus totae tuae legis vires emergunt, et in quibus ejus versatur intentio, adeo evidentissime videas adnullari? Quam vim putas, infelicissime, habitura sunt infima membra, ubi caput praecisum est? Exaudi, si minus adhuc habeas hinc testium, quod superius paulo libasse videmur. Loquitur Deus in Isaia cum rejectione carnalium spiritualia bona consciscens: Ad quem, inquit, respiciam, nisi ad humilem et contritum spiritum, et trementem sermones meos? Qui immolat bovem, quasi qui interficiat virum; qui mactat pecus, quasi qui excerebret canem; qui offert oblationem, quasi qui sanguinem suillum offerat; qui recordatur thuris, quasi qui benedicat idolo (Isai. LXVI, 2, 3) . Sed dicis: Certe negari non potest quin Deus porcum mandi vetuerit; plane, inquam, non minus constat quia tauros et arietes et caeteros sacrificari praeceperit, haecque postmodum ore proprio, ut ex prophetis audis, irrita duxerit. Sed forsitan sacrificio temploque repulsis, porcorum carnibus abstinere praeponderat. Si porcinarum carnium esum nobis, quibus nil jussum est, improbatis, fimbrias hyacinthinas in quatuor palliorum vestrorum angulis quare non fertis? Qui suem praecepit non edi, ipse idem Deus mandavit et fimbrias ferri (Num. XV, 38) . Longe alia ratione porcum comedimus, quam vos fimbrias abrupistis.
 
 
-[0524A] {#pl.156.0524a}
+[524A] {#pl.156.524a}
 Praevaricatores ergo estis, qui vobis evidenter jussa negligitis. Nos nil praeterimus, qui nulla inde mandata suscepimus. Furtis intenditis, foenora cumulantes cervicibus egenorum. Deum ex corde diligere, et proximum ut seipsum, et caetera utilia seponentes, circa nugas rotamini. Nunquid illud quod dicitur: Si ambulans per viam, in arbore, vel in terra nidum avis inveneris, et matrem pullis vel ovis incubantem, non tenebis eam cum filiis, sed abire patieris, captos tenens filios, ut bene sit tibi, et longo vivas tempore (Deut. XXII, 6-7) ; eo quo exterius sonare videtur modo accipitis? Nunquid Deus illius ad Noe mandati oblitus est: 279 Omne quod movetur, et vivit, erit vobis in cibum, quasi olera virentia tradidi vobis omnia (Gen. IX, 3) . Ut modo bene nobis et longam vitam spondeat, si manus nostra pullorum matribus parcat? Quid rationis habet quod palum in balteo gestare jubemini (Deut. XXIII, 13) , quod egesta contegere, ne quid sordium Dei valeat oculis apparere? Si ego hominum minimus in publico tale aliquid proferrem, auditores forsitan mei non facile crederent, quod inaniter, aut sine intelligentia latenti ista contexerem. Etsi ego nullius aut gravitatis aut momenti ab aliquibus tanti pendor, ut verba mea expertia ponderis non esse putentur, Deum poteritis aestimare choraulam, ut dicta illius garrulitate vanescant. Quanto igitur humanae minus rationi eloquia divina concordant, tanto magis subtilitate intellectualitatis exuberant.
 
 
-[0524C] {#pl.156.0524c}
+[524C] {#pl.156.524c}
 Resipiscite, victi tanto testimoniorum ac testium aggere tandem; et carne discussa sanctae interioritatis estote capaces. Venite cum Osee propheta, et revertamur ad eum, quem vos sequi putantes diffugitis Dominum, quia ipse a saeculi origine, praedestinatione, et promissionibus cepit et in fine temporum passionis suae efficientia nos salvabit, percutiet, id est animarum nostrarum doctrinis nobis potentibus vulnera pandet. Percussos denique cruore, et latice curare non differet. Vivificavit nos post duos dies: in die tertia suscitabit nos: et vivemus in conspectu ejus: sciemus, sequemurque ut cognoscamus Dominum. Quasi diluculum praeparatus est egressus ejus (Ose. VI, 1-3) , etc. Sed his sufficienter, ut putamus, edictis, alia prosequamur.
 
 ### CAPUT IX.
 
 
-[0524D] {#pl.156.0524d}
+[524D] {#pl.156.524d}
 CAPUT IX.
 Confutantur Judaei insimulantes Christianos idololatriae. --Impetitis nos etiam quod crucifixi Domini Jesu imagines, vel ipsius crucis lignum adoremus, ut veluti cujusdam idololatriae insimulatis, quasi quod a vestra constet lege prohibitum. Nos econtra nil nisi ipsam Dei substantiam adorandam ducimus: etsi aliqua extrinseca venerari perspicimur, non id quod videtur colimus, sed quae ex visis colligimus. Certe Nathan propheta David regem pro Salomone petens apud vos adorasse legitur (III Reg. I, 23) , in quo aliquid eum divinitatis sensisse credere nefas creditur. Josue a civitatensibus Hai Israelem conspiciens fugientem, et caesum, coram arca Domini pronus decumbendo (Jos. VII, 6) , diem dicitur in libro Judicum continuasse vigiliis. Nunquid arca Dea erat, aut Deus, sive Dei pars quaelibet in ea delituerat? Daniel, celebrato regis edicto ne quis deorum peteretur a quoquam, fenestris in coenaculo suo patentibus, tribus contra Jerosolymam temporibus, genua flectebat interdiu, et adorabat, et confitebatur Deo suo (Dan. VI, 11) . Nunquid Jerusalem aut templum, cujus obtentu illa fiebat inflexio, Deus fuerat, quia illorsum sic adorare decreverat? Nunquid omnia, quae adorata apud vos referuntur. divinis cultibus dignata creduntur?
 
 
-[0525A] {#pl.156.0525a}
+[525A] {#pl.156.525a}
 Qua ratione imagines adorant Christiani. --Adoramus itaque in visibilibus signis, quae significantur, invisibilia, imo vagabundum animum picturarum repentino contuitu, quasi quodam commonitorio ad interna cohibemus. Quare vobis aeneus ille anguis propositus est, quem postea coluistis, nisi ut quid sibi vellet ejusmodi prodigium quaereretis? Nec Cherubim otiosa in templo, et in tabernaculo eminentia claruerunt. Boves quoque et leones non sine re inibi singulariter exsculpi meruerunt; sed idoneas inquisitionum vobis occasiones dederunt. Ridete, si placet, nos dissolutum et exsanguem quasi hominem Jesum in patibulis adorare, videlicet quisque qui sapit, quam magis fide ridiculi vestri fuere parentes, qui Beelphegor, idolum scilicet tentiginis, quod est Priapus, adoravere. Ridendi, imo flendi et vos quod plerique vestrum dogmatis Christiani veritatem plene intelligunt, nec tamen ab errore desistunt. Sciatis tamen quia nobis, quibus Deus Scripturarum notitiam indidit, et, remota etiam imaginatione, fidei et contemplationis contulit alam, species sculpturarum necessaria non sit, sed his solis qui idiotae et hebetes, quod litteris non attingunt, juvamentis hujusmodi addiscunt quod sciendum sit.
 
 ### CAPUT X.
 
 
-[0525C] {#pl.156.0525c}
+[525C] {#pl.156.525c}
 CAPUT X.
 Auctor tres Deos a Christianis ostendit haud coli. Probat in Deo trinitatem. --Restat ultima quaestio, quae a vobis proponitur ventilanda. Tres deos nos colere dicitis, quia Patrem, et Filium, et Spiritum sanctum, sub distinctione nos triplici, pronuntiare cognoscitis. Ex superiori testimoniorum congerie satis probatum est quod Deus Filium habeat, hunc humanatum constet. Spiritum vero sanctum ubique paginarum vestrarum dici in promptu est. Ergo sicuti nos tres personas proferimus, ita de cultura trium deorum a vobis patenter arguimur. Deumne incircumscriptum incomprehensibilemque creditis? Quod si forsitan, quid trium cathedras personarum, quid membra imaginando compingitis? Si Deum spiritum pensitatis, et Filius, ut credimus, ei est, filius esse non potest, nisi quod pater est; alioquin Deus non est. Potest in homine esse quod non est homo, in Deo vero nihil quod non sit Deus. Nam 280 si justus, pius et sapiens quis sit: aliud haec sunt, aliud homo; et sine iis enim est homo: haec vero cum in Deo esse dicuntur, non accidentaria, sed substantialiter Deus accipiuntur.
 
 
-[0526A] {#pl.156.0526a}
+[526A] {#pl.156.526a}
 Voluntas Patris Filius, virtus Spiritus sanctus. --Si ergo Filium accipitis, non quasi quem extra genuerit intelligite, sed quod gignitur in ipso conspicite. Accipite igitur Filium ac si voluntatem Patris; quae voluntas quasi ad effectus evidentiam venit, cum carni ille se indidit. Sed haec voluntas. quae a Deo ad nos intenditur, virtutem necesse est habeat, per quam quae velit queat, et haec sit Spiritus sanctus, qui eidem corpus in Virgine creat. Voluntas enim hominum otiosa est, nisi posse succedat. Voluntatem ergo Patris possibilitas comitatur. In Scripturis nempe sicut amor, ita et virtus idem Spiritus appellatur, ut est: Virtus Altissimi obumbrabit tibi (Luc. I, 32) . Et: Virtus Dei operatur omni credenti in salutem (Rom. I, 16) . Patris igitur voluntas per virtutem hoc modo mancipatur effectui, et inde qui effectus est, nostrae traditus est cognitioni.
 
 
-[0526B] {#pl.156.0526b}
+[526B] {#pl.156.526b}
 De Deo cuiquam disputare fas non est. Sed cum de his quae circa nos sunt exempla praebentur, ad hoc fit ut tria aliqua indisparabiliter cohaerere sibi posse monstrentur. Quod cum fit, « fides, ut legitur, jam non habet meritum, cui humana ratio praebet experimentum (S. GREGOR. hom. 26) . » Haec siquidem Trinitas vocative potius quam substantialiter in hoc a nobis saeculo dictitatur, in quo necessario ad nostram intelligentiam de personis instruendam per momenta et syllabas, quia aliter non possumus, earum vocabula conjugamus. At cum vitae fontem hauserimus, et in lumine lumen, Deum in Deo videbimus, nulla in his nominandis gradatione sermonis egebimus. Si os nostrum, lingua, et spiritus in usum locutionis pariter nullo horum vacante, aut praestante, moventur, maximae insaniae est diffiteri Patrem et Filium et Spiritum sanctum esse, et posse, ac indivisibiliter operari. Si enim tres Deos diceremus, eorum plane cuique partem mundani regiminis traderemus, nec summus quisque eorum esse posset, qui pares actu ac nomine quoquo pacto haberet. Et dum modo huic, nunc illi pro partium alternationibus faveremus, quemlibet forsitan cujus regnum minus putaretur accommodum, aut minus appretiaremur, aut apertis derogationibus urgeremus. Nil tamen apud nostra dogmata experiri vos contigit, nec diu vobiscum super isto tractabimus, quia dum de iis agimus, obduratis animis risus efficimus. Deliberantibus enim credere auctores non deerunt qui potuerunt erudire.
 
 
-[0526D] {#pl.156.0526d}
+[526D] {#pl.156.526d}
 Vere resurrexit Dominus. --Illud, velitis, nolitis, audite, quia Redemptor noster, quem putruisse mentimini, vivit, et in novissimo die, quod et vos creditis, de terra surrecturi sumus. In carne quoque nostra Deum videbimus, Jesum videlicet, quem interpretamini Salvatorem. An in carne constitutus quis Deum videre poterit, licet jam corruptionem excesserit, quod vix angelicis spiritibus scintillando licebit? In eum enim desiderant angeli prospicere. Desiderium autem efficientiam quaerit. Quo modo ergo videbit? In carne utique existens, poterit intueri carnalem, Dei quippe Filium, in eo jam quod incorruptibiliter resurrexerit, immortalem. Utraque etenim, et homo per se et Deus, Dei sunt Filius. Cum hoc careat nomine, nec mortuus nec sepultus.
 
 
-[0527A] {#pl.156.0527a}
+[527A] {#pl.156.527a}
 Perlucide etiam valet intelligi quod in carne sua, hoc est in eadem, qua est ipse humana natura, constitutum Job suum Salvatorem se visurum spondeat. Mortalis quoque ac rationalis naturae individuum signans, quod dixit inculcat: Quem visurus sum, inquit, ego ipse, et non alius (Job. XIII, 27) . Qui alius procul dubio quodam modo esset, si hominem exuens, spiritus remaneret. Tertio denique id replicat: Et oculi mei conspecturi (ibid.) . Ubi oculos adeo vigilanter expressit, corpus plane Dei futurum, quod visurus esset, innotuit. A corpore autem divinitatem videri fas non est.
 
 
-[0527B] {#pl.156.0527b}
+[527B] {#pl.156.527b}
 Ecce contra Dei hostes, contra inimicum et defensorem arma praesumpsimus; quibus egimus quod potuimus, non quod debuimus. Multa suppressimus, quia ambigua de eorum voluminibus ponere testimonia supersedimus. Nil enim agit exemplum, quod litem lite resolvit. Si perfidis ac derisoribus videtur inane quod fecerim, fidelibus, qui talia ventilare non audent, aut nesciunt, non immerito fortassis placuerim, quia si non valde utiliter, valde tamen fideliter quae injuncta fuere compleverim. Si quid infamiae pro hoc ipso, sive laudis acquiritur, merito tibi, Pater, qui id imperasti, ascribitur. Si enim bene, fidei et precum tuarum fructus est; sin male, inconsideratus utrobique ausus est. Nemo me arguat, errores improbissimos, cum sim tenuis et stolidus, objurgantem. Meminerit asinam prophetae insipientiam castigantem. Melior enim sum, licet malus homo, quam bona asina.
 
 ### CAPUT XI.
 
 
-[0527C] {#pl.156.0527c}
+[527C] {#pl.156.527c}
 CAPUT XI.
 
 
-[0528A] {#pl.156.0528a}
+[528A] {#pl.156.528a}
 Sed post hanc qualemcunque disputationem, cujusdam mihi Judaei relatio non tacenda videtur, quae omni conflictatione 281 verborum potentior aestimetur. Erat, ut testatur, Lauduni, et in quadam domo, quemdam cum Judaeo aliquo clericum disceptantem adhuc puerulus audiebat. Cumque clericus perfidi illius resistere ventositati non posset: « In nomine, inquit, Jesu Domini titionem flammantem ea parte qua ardet apprehendam nuda manu, et extra ostium domus efferam. » (Focus autem propter [ f., prope] erat.) Nec Judaeus obnititur, in fide Jesu sui utrum ureretur opperiens. At clericus mirabili crudelitate fervescens candentem accipit dextra reustum, et longius, qua voluit morositate, deportat, et projecto illaesam monstrat ab igne manum. Miratur ille nequam, sed ad fidem miraculo non pulsatur. Id ipsum etiam ab eo qui mihi retulit non nisi praestigiis comparatur.
 
 
-[0528B] {#pl.156.0528b}
+[528B] {#pl.156.528b}
 Dicite, miserrimi, nonne nomen deitatis est, cui elementa obtemperant? Sed vos dicitis quia in terra positus se nunquam dixerit Deum. Cum enim an Deus esset sciscitanti, intulit: Tu dicis (Matth. XXVII, 11) , Est ut dicitis, ac si diceret: Tu quidem dicis, sed ego non dico. O vecordes! attendite quod sequitur: Amodo videbitis Filium hominis sedentem a dextris Dei et venientem in nubibus coeli (Matth. XXVI, 64) . Nempe et proditori significando idem dixit: Dicenti namque, nunquid ego? ait Tu dicis (Matth. XXVI, 25) . Subaudis rem quae est. Taceo de caeteris, qui corporaliter gestis intendunt. Joannem legite, in quo nihil pene aliud quam de sua cum Patre consubstantialitate proloquitur. Creditis, inquit, in Deum, et in me credite (Joan. XIV, 1) . Ego in Patre, et Pater in me est. Qui credit in me, videt et Patrem (Joan. IX, 10) , et millia horum similia.
 
 
-[0528C] {#pl.156.0528c}
+[528C] {#pl.156.528c}
 FINIS.
 
 
-[156] {#pl.156.156}
+[156] {#pl.156.156.2}
 De his fuse in Vita sua. Joannem hic comitem Suessionensem intelligit. Vita Guib., lib. III, cap. 15, infra. De his in Vita sua pluribus agit Guibertus. Seu nepetha herba calaminthae genus. Seu vanellos aves: sed hic pro quadrupe desumitur.

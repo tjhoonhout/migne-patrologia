@@ -1,17 +1,17 @@
 ---
-id: pl.089.8630
-sigla: pl.89.historical-notice-on-saint-benedict-crispus
+id: pl.089.8630.la
+work: pl.089.8630
 title: "Historical notice on Saint Benedict Crispus"
-work: "Historical notice on Saint Benedict Crispus"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8630.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Historical notice on Saint Benedict Crispus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Notitia historica
 NOTITIA HISTORICA IN S. BENEDICTUM CRISPUM.(Ughelli, Ital. Sacr. tom. IV.)

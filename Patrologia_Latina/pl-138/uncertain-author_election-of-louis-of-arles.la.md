@@ -1,17 +1,17 @@
 ---
-id: pl.138.1089
-sigla: pl.138.election-of-louis-of-arles
+id: pl.138.1089.la
+work: pl.138.1089
 title: "Election of Louis of Arles"
-work: "Election of Louis of Arles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1089.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Election of Louis of Arles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Electio Ludovici Arelatensis
 LUDOVICI REGIS ARELATENSIS ELECTIO. ( An. 890. Aug. exeunte. )

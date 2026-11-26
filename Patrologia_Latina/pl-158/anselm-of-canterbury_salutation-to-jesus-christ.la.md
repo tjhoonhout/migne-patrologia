@@ -1,17 +1,17 @@
 ---
-id: pl.158.462
-sigla: pl.158.salutation-to-jesus-christ
+id: pl.158.462.la
+work: pl.158.462
 title: "Salutation to Jesus Christ"
-work: "Salutation to Jesus Christ"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/462.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Salutation to Jesus Christ
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Salutatio ad Jesum Christum
 S. ANSELMI SALUTATIO AD DOMINUM JESUM CHRISTUM.

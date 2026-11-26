@@ -1,17 +1,17 @@
 ---
-id: pl.074.1380
-sigla: pl.74.index-of-sacred-scripture
+id: pl.074.1380.la
+work: pl.074.1380
 title: "Index of Sacred Scripture"
-work: "Index of Sacred Scripture"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1380.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Index of Sacred Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Index sacrae scripturae
 INDEX SACRAE SCRIPTURAE.
@@ -102,5 +101,5 @@ JOANNIS PRIMA. II, 6. Qui dicit se in Christo manere Ibid., 24 . Omnis caro fenu
 APOCALYPSIS JOANNIS. III, 11 . Tene quod habes, ne alius accipiat coronam tuam, 991 . V, 18 . Suadeo tibi emere a me aurum ignitum probatum, ut locuples fias, et vestimentis albis induaris, ut non appareat confusio nuditatis tuae, 212 . XIX, 16 . Rex regum, ac Dominus dominantium, 298 , 302 . XXII, 9. Conservus enim tuus et omnium fratrum tuorum ego sum, 234 .
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

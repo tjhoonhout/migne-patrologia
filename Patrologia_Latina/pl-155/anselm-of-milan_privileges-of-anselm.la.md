@@ -1,17 +1,17 @@
 ---
-id: pl.155.478
-sigla: pl.155.privileges-of-anselm
+id: pl.155.478.la
+work: pl.155.478
 title: "Privileges of Anselm"
-work: "Privileges of Anselm"
 creator: "Anselm of Milan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/478.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Privileges of Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Anselm of Milan  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Anselmi privilegia
 ANSELMI PRIVILEGIA.
@@ -58,5 +57,5 @@ In nomine Filii Dei, qui est summa veritas, ANSELMUS, sola Dei misericordia Medi
 Convenit nostro Christiano moderamini pia religione ac benevola compassione alacri mente poscentium animis assensum impertire. Idcirco ad nostram auctoritatem pertinet cunctos nostrae Ecclesiae filios paterno affectu diligere et optatae pietatis opem non denegare. Ex hoc enim lucri potissimum premium apud Deum omnium conditorem promeremur. Quapropter omnibus nostris fidelibus tam praesentibus quam et futuris notum fieri volumus quod nos in nostra Mediolanensi ecclesia cum nostris cardinalibus de nostrarum animarum salute disputantes, nostrorum fidelium, scilicet Arialdi et Lanfranci fratrum ac Alonis eorum consanguinei de Meregnano imploratu, Sanctae Mariae ecclesiam de Calvenzano, quam ex nostra ecclesia tenebant longo tempore, cum terra ac eorum, scilicet Arialdi et Lanfranci, proprii praedii decimis quas ad praesens concesserunt, et omnibus bonis quae nunc habet et in perpetuum adipisci potuerit, sanctae Cluniacensi ecclesiae concessimus. Insuper volumus et laudamus quod si quis eorum haeredum vel alias quilibet homo de ecclesiis supra eorum praedium aedificatis vel aedificandis, aut eorum decimis, eo inspirante qui ubi vult spirat, praetaxatae ecclesiae conferre voluerit, conferat cum Dei benedictione et hac nostra concessione, eo scilicet ordine ut nostra praefata ecclesia de Calvenzano amodo absque penditio et conditione libera libere Cluniacensi coenobio deserviat, et nullius alterius ecclesiae ditioni in aliquo per infinita saecula subjaceat. Quod si quis nostrorum successorum vel aliqua magna parvaque persona huic nostrae saluberrimae concessioni contrarius exstiterit, sit anathema maranatha, non habeat partem cum illo qui pro nobis crucifixus est in Golgotha, donec resipiscens ad satisfactionem et congruam poenitentiam venerit, et sanctae Cluniacensis ecclesiae abbati et monachis qui pro tempore fuerint, satisfecerit. Quod ut verius firmiusque credatur, et a nostris posteris firmum et inconvulsum in perpetuum habeatur, hanc praesentem paginam ad testimonium propria manu firmavimus, et nostro Heriprando cancellario nostro sigillo, ut moris est, insigniri jussimus. + Ego Anselmus, Dei gratia archiepiscopus, ad confirmandum subscripsi. Gothefridus archipresbyter subscripsi. Ato archidiaconus subscripsi. Arnulfus diaconus subscripsi. Bonifatius presbyter subscripsi. Tedaldus diaconus subscripsi. Albertus presbyter subscripsi. Rozo diaconus subscripsi. Landulphus presbyter subscripsi. Odelricus presbyter subscripsi. Landulphus diaconus subscripsi. Gualbertus diaconus subscripsi. Ariprandus cancellarius sanctae Mediolanensis Ecclesiae
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 De hujus ocumenti fide dubitat Muratorius in Anecd. tom. I, pag. 244.

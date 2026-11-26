@@ -1,25 +1,24 @@
 ---
-id: pl.107.858
-sigla: pl.107.catalogue
+id: pl.107.858.la
+work: pl.107.858
 title: "Catalogue"
-work: "Catalogue"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 107"
-columns: "107–0132A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 107"
+columns: "107–132A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/858.xml)"
 status: current
-anchors: "sigla.reference — {#pl.107.colN}"
+anchors: "migne-column — {#pl.107.colN}"
 ---
 
 # Catalogue
 
 **Author**: Uncertain author  
 **Series**: PL 107  
-**Columns**: 107–0132A  
-
+**Columns**: 107–132A  
 [107] {#pl.107.107}
 Catalogus
 CATALOGUS Operum Rabani Mauri in sex tomis editionis COLVENERII comprehensorum.
@@ -39,7 +38,7 @@ In librum Judicum libri II. In librum Ruth liber I. In quatuor libros Regum libr
 ### TOMO QUARTO:
 
 
-[0131B] {#pl.107.0131b}
+[131B] {#pl.107.131b}
 TOMO QUARTO:
 In Jeremiam prophetam, comprehensis ejusdem Lamentationibus, libri XXX, ex impresso. In Ezechielem prophetam libri XX. In duos libros Machabaeorum.
 
@@ -50,6 +49,6 @@ Rabani Mauri Homiliae super Epistolas et Evangelia, a Natali Domini usque ad vig
 ### TOMO SEXTO:
 
 
-[0132A] {#pl.107.0132a}
+[132A] {#pl.107.132a}
 TOMO SEXTO:
 Ad Reginaldum de Disciplina ecclesiastica libri III, quorum primus est de sacris Ordinibus; secundus de Catechismo et sacramentis divinis; tertius de agone Christiano, agens de virtutibus et vitiis.-- De clericorum Institutione et Caeremoniis Ecclesiae libri tres, ad Heistulphum archiepiscopum, ex impresso Coloniensi. Ad Giotmarum de sacris Ordinibus, sacramentis divinis, et vestimentis sacerdotalibus liber unus.-- Hic in multis idem est cum primo libro de Instit. clericorum ejusdem Rabani, sed epistola praemissa est diversa, et alia quaedam. In duobus prioribus sunt aliquot capita, quae conveniunt cum libris de Institut. clericorum, uti in margine notatur. Ad Bonosum abbatem libri III: primus de videndo Deo; secundus de puritate cordis; tertius de modo poenitentiae. Ad Heribaldum de Quaestionibus canonum poenitentialium libri III: primus continet regulas de ministris Ecclesiae, si deviaverunt, cum adjunctis epistolis Hormisdae papae, Isidori et aliorum; secundus, de poenitentiae satisfactione; tertius de poenitentiis laicorum. De vitiis et virtutibus, de peccatorum satisfactione et remediis, sive de poenitentiis libri III. Ad Otgarium archiepiscopum Poenitentium liber unus, qui veluti praecedentium justum quoddam compendium est. Quota generatione licitum sit matrimonium, Epist. ad Humbertum episcopum, ex impresso Coloniensi. De consanguineorum nuptiis, et de magorum praestigiis ad Bonosum liber unus, ex impresso Coloniensi. De Anima, et virtutibus, ad Lotharium regem opusculum, ex impresso Coloniensi. De Ortu, Vita et Moribus Antichristi tractatus, ex impresso Coloniensi. Rabani Mauri Martyrologium, ex tomo VI Antiquae Lect. Henr. Canisii. Poemata de diversis, per Christophorum Browerum, cum ejusdem scholiis edita Mogunt. Commentaria in Regulam S. Benedicti. Glossae Latino-Barbaricae de partibus humani corporis, ex tom. II. Rerum Alemannicarum, Francofurti edito anno 1606. Item de inventione linguarum ab Hebraea usque ad Theodiscum, ex eodem.

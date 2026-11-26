@@ -1,25 +1,24 @@
 ---
-id: pl.210.199
-sigla: pl.210.against-heretics
+id: pl.210.199.la
+work: pl.210.199
 title: "Against Heretics"
-work: "Against Heretics"
 creator: "Alain de Lille"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
-columns: "210–0402D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 210"
+columns: "210–402D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/199.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Against Heretics
 
 **Author**: Alain de Lille  
 **Series**: PL 210  
-**Columns**: 210–0402D  
-
+**Columns**: 210–402D  
 [210] {#pl.210.210}
 Contra haereticos
 ALANI DE INSULIS DE FIDE CATHOLICA CONTRA HAERETICOS SUI TEMPORIS, PRAESERTIM ALBIGENSES, LIBER QUATUOR.
@@ -29,47 +28,47 @@ PROLOGUS. AD PRINCIPEM MONTISPESSULANI.
 201 Amantissimo 1 domino suo Willelmo, Dei gratia Montispessulani principi, quem non solum generosi generis titulus insignit, verum etiam generosior mentis generositas praeinsignit, Magister Alanus in omnibus et per omnia suus, opus suum.
 
 
-[0306A] {#pl.210.0306a}
+[306A] {#pl.210.306a}
 Cum inter universos hujus mundi principes te videam specialiter indutum armis fidei Christianae, nec naviculam Petri inter tot tumultuantes hujus saeculi procellas deserere; hoc De fide catholica scriptum, tuae discretioni devoveo consummatum.
 
 
-[0307A] {#pl.210.0307a}
+[307A] {#pl.210.307a}
 Quamvis fides catholica non solum divinarum rationum, verum etiam humanarum fundamentis innixa praefulgeat, et auctoritatibus theologicis velut irrefragabilibus maximis invicta consistat 2 , tamen propter novos haereticos novis, imo veteribus et novissimis haeresibus debacchantes, philosophicis 3 speculationibus deditos, sed sensuum speculis destinatos; cogor disertis rationibus de fide rationabili reddere rationem 4 , qui in hoc ab antiquis haereticis differunt, quod illi humanis rationibus fidem nostram expugnare conati sunt; isti vero nulla ratione humana vel divina freti, ad voluntatem et voluptatem suam, monstruosa confingunt. Olim vero diversi haeretici diversis temporibus, diversa dogmata et adversa somniasse leguntur, quae generalis Ecclesiae publicis edictis damnata noscuntur: nostris vero temporibus, novi haeretici, imo veteres et inveterati, veterantes dogmata, ex diversis haeresibus, unam generalem haeresim 202 compingunt, et quasi ex diversis idolis unum idolum, ex diversis monstris unum monstrum; et quasi ex diversis venenatis herbis unum toxicum commune conficiunt.
 
 
-[0308A] {#pl.210.0308a}
+[308A] {#pl.210.308a}
 Sed quia antiqua sunt dogmata, non novis elaborandum est inventis, sed rationibus obviandum authenticis, quae impia dogmata a praeclari ingenii viris, et in omni disciplina exercitatis, deleta fuisse traduntur, ut ab Augustino, Hilario, Hieronymo, et caeteris Patribus orthodoxis. Sed quia eadem haeresum semina pullulant rediviva, eisdem antiquorum Patrum sunt objicienda munimenta, et si nova aliqua emerserit haeresis, infirmanda orationibus firmis 5 . Et quia te, princeps strenuissime, specialem fidei filium et defensorem intueor, tibi hoc opus devoveo, et a te hujus operis examen exspecto. Hoc autem opus quatuor voluminum distinctionibus separatur 6 ; quorum primum contra haereticos; secundum, contra Waldenses; tertium, contra Judaeos; quartum, contra paganos editum esse cognoscitur.
 
 ### LIBER PRIMUS.
 
 
-[0308B] {#pl.210.0308b}
+[308B] {#pl.210.308b}
 LIBER PRIMUS.
 
 ### 203 CAPUT PRIMUM. De collatione gentilium et Christianorum, in materiali et spirituali strenuitate.
 
 
-[0307] {#pl.210.0307}
+[307] {#pl.210.307}
 203
 CAPUT PRIMUM. De collatione gentilium et Christianorum, in materiali et spirituali strenuitate.
 
 
-[0307C] {#pl.210.0307c}
+[307C] {#pl.210.307c}
 Sicut in antiquorum tractatibus legitur, quod proci et proceres gentium, humanam venantes gloriam, generose diversa monstrorum genera deleverunt; ut Hercules Antheum, Theseus Minotaurum, Jason Taurum ignivorum, Meleagre inaestimabilem Aprum, Chorebus stygiale monstrum, Perseus Marinum portentum 7 ; sic generosi sanctae Ecclesiae proceres diversorum haereticorum et haeresum monstra leguntur armis spiritualibus expugnasse. Et sicut Antheus resumptis a terra viribus, fortior factus est; hydra damno capitum facta locupletior 8 ; sic exstirpatis antiquis et antiquatis haeresibus, eaedem in novitate repullulant. Sed in hoc magna est differentia; quod Anthei fortitudo deleta, hydra funditus exstirpata; sed non sunt inter modernos, qui innovatis haeresibus obvient, repullulantes exstirpent. Ego tamen inter filios Jesse minimus de post fetantes assumptus, tentabo Goliam proprio gladio trucidare, et Aegyptium Hebraeis insultantem occidere.
 
 ### CAPUT II. Quibus auctoritatibus muniti haeretici, dicunt esse duo rerum principia.
 
 
-[0307D] {#pl.210.0307d}
+[307D] {#pl.210.307d}
 CAPUT II. Quibus auctoritatibus muniti haeretici, dicunt esse duo rerum principia.
 
 
-[0308C] {#pl.210.0308c}
+[308C] {#pl.210.308c}
 Aiunt haeretici temporis nostri quod duo sunt principia rerum, et principium lucis, et principium tenebrarum.
 Principium lucis dicunt esse Deum, a quo sunt spiritualia, videlicet animae et angeli; principium tenebrarum, Luciferum, a quo sunt temporalia. Hoc autem nituntur probare auctoritatibus et rationibus; auctoritatibus sic: Arbor bona non potest facere fructum malum, nec arbor mala fructum bonum (Matth. VII) . Ergo cum Deus summe bonus sit, mala ab ipso non sunt; sed cum mala sint, et ab ipso Deo non sint; ergo ab alio sunt quam ab ipso Deo. Ergo cum Deus sit principium bonorum, aliud est principium malorum. Item in principio Geneseos legitur quod tenebrae erant super faciem abyssi (Gen. I) , et sic mundus habuit initium a tenebris. Mundi itaque creator fuit principium tenebrarum, et sic malus fuit auctor mundi, qui 9 suae creationis initium coepit a tenebris. Item: Christus ait in Evangelio: Venit princeps mundi hujus, et in me non habet quidquam (Joan. XIV) . Ibi Luciferum vocat principem mundi potius quam se, et ita potius erat auctor mundi quam Christus. Et alibi dicitur: Nemo potest duobus dominis servire (Matth. VI) , scilicet Deo et mammonae. Ibi Christus vocat se et mammonam, id est diabolum, dominos; sed Christus non dicitur Dominus, nisi ratione creationis; ergo et diabolus 204 dicitur dominus a simili ratione creationis. Item ait: Vos ex patre diabolo estis (Joan. VIII) . Item Apostolus: Non ego operor illud, sed qui habitat in me, id est in carne mea, peccatum (Rom. VII) . Si peccatum habitat in carne, et a carne est, et caro sine peccato esse non potest, caro malum est, et ita a Deo non est. Item: Sentio aliam legem in membris meis, repugnantem legi mentis meae, et captivantem me in lege peccati, quae est in membris meis (ibid.) .
 
 
-[0309B] {#pl.210.0309b}
+[309B] {#pl.210.309b}
 Si lex carnis lex peccati est et mortis videtur caro mala esse, et ideo a Deo non esse. Item idem ait: Caro pugnat adversus spiritum, spiritus autem adversus carnem (Gal. V) . Si caro semper rationi contradicit, caro mala est, et sic a malo est.
 
 ### CAPUT III. Quibus rationibus muniti haeretici dicunt esse duo rerum principia.
@@ -79,54 +78,54 @@ His etiam rationibus opinionem suam probant haeretici: Si Deus ista visibilia fe
 ### CAPUT IV. Solutio catholicorum ad praedictas auctoritates haereticorum de duobus principiis.
 
 
-[0309C] {#pl.210.0309c}
+[309C] {#pl.210.309c}
 CAPUT IV. Solutio catholicorum ad praedictas auctoritates haereticorum de duobus principiis.
 His auctoritatibus respondentes, dicimus, quod illa auctoritas: Arbor bona, etc. (Matth. VII) intelligenda est de intentione bona vel mala, ex bona enim intentione non procedit nisi opus bonum, ex mala intentione non nisi malum. Dicimus etiam, quod hoc nomen, malum, aliquando supponat actionem malam, aliquando ipsius actionis deformitatem; ut cum dicitur: Non est malum in civitate quod Deus non faciat; id est non est actio mala, quam fieri non sinat, ipsam vero malitiam, id est actionis deformitatem, secundum quod dicitur malum, nihil est, nec ipse facit. Ipsa enim deformatio actionis, quae actio dicitur mala, nihil est. Prout ergo hoc nomen supponit actionem malam, malum dicitur esse aliquid, et esse a Deo, non in eo quod est malum, sed in eo quod est. Prout vero supponit malitiam, nec esse aliquid, nec esse a Deo dicetur; potius enim notat privationem esse, quam rei positionem 11 . Dicimus etiam quod hoc nomen, tenebrae, potius notat lucis carentiam, quam rei existentiam, et ideo mundus initium non habuit a tenebris. Sed est sensus: Tenebrae erant super faciem abyssi (Gen. I) , id est non erat lux. Diabolus etiam non dicitur princeps mundi, quia mundum 205 creavit, sed princeps mundi, id est mundanorum hominum, quia in cordibus eorum principatur, et regnat per appetitum terrenorum. Eadem ratione dicitur dominus mundi. Quod autem mundus dicantur mundi amatores, in Joanne legitur, ubi dicitur: Et mundus eum non cognovit (Joan. I) , id est mundi amatores. Et alibi in Evangelio: Regnum meum non est de hoc mundo (Joan. XVIII) , id est amatores hujus mundi non sunt regnum meum; id est in eis non regno, diabolus autem dicitur pater hominum, non ratione creationis, sed ratione imitationis, quia per prava opera eum imitantur 12 . Peccatum autem dicitur habitare in carne hominis, id est fomes peccati, seu concupiscentia, quae in carne habitat non ratione substantiae, sed ratione circumstantiae. Ex quo enim Adam peccavit, facta est caro prona ad concupiscendum, id est homo ex infirmitate carnis. Quamvis ergo concupiscentia maneat in carne occasionaliter, non tamen caro est mala, id est vitiosa, sed vitiata, seu infirma, nec ideo minus est a Deo. Sicut homo, quamvis infirmus sit, tamen a Deo existentiam habet.
 
 
-[0310C] {#pl.210.0310c}
+[310C] {#pl.210.310c}
 Simili modo sequens exponitur auctoritas; quamvis enim lex peccati et mortis, id est concupiscentia in membris et a membris fit occasionaliter, id est ex infirmitate membrorum, tamen ipsa membra quamvis vitiata, id quod sunt, a Deo sunt, sed vitiata, id est infirma, a Deo non sunt.
 Quod autem caro dicatur pugnare adversus spiritum, non est intelligendum de ipsa carne sed de carnis carnalitate: caro enim, id est carnalitas, semper contradicit spiritui, id est rationi.
 
 ### CAPUT V. Refelluntur rationes haereticorum, de duobus principiis.
 
 
-[0310D] {#pl.210.0310d}
+[310D] {#pl.210.310d}
 CAPUT V. Refelluntur rationes haereticorum, de duobus principiis.
 Ad rationes sic respondetur: Quamvis Deus mundum potuerit facere immutabilem actu et non fecit, invidus non fuit; bonitatis enim summae fuit quod mundum fecit, sapientiae vero, quod mutabilem esse permisit, ut per mutabilem in immutabilem mutaremur. Omne enim mutabile insinuat aliquid esse immutabile; omne mobile insinuat aliquid esse quietum 13 . Ideo dico, immutabile actu, quia non potuit facere aliquid quod esset immutabile natura; quia omnis res creata, ex eo quod creata est, habet principium suae existentiae: eadem ratione finem habet actu vel natura, omnis enim res duobus clauditur terminis. Praeterea non sequitur, quod si causa sit immutabilis, effectus sit immutabilis. Alia est causa efficiens, alia formalis. Efficiens causa est, quae movet et operatur ad hoc ut res sit; ut artifex est causa efficiens operis sui, illudque movet, et operatur ad hoc ut sit; nec tamen sequitur, quod si aliquid praedicatur de artifice, quod etiam de ejus opere vel contra. Contingit enim opus esse diuturnum, et non artificem. A simili, cum Deus sit summus artifex omnium rerum, et efficiens causa, ipse immutabilis est, non tamen res ab eo creatae immutabiles sunt; imo impossibile est res ab eo creatas non esse mutabiles; quia quidquid habet principium, naturaliter habet finem. Omne quod est genitum, tendit ad interitum.
 
 
-[0311B] {#pl.210.0311b}
+[311B] {#pl.210.311b}
 De formali autem causa, verum est, ut si ipsa sit immutabilis, effectus sit 206 etiam immutabilis, et contra, ut si albedo sit mutabile, album etiam sit mutabile. Sic quia humanitas quae est natura substantialis hominis, et causa formalis, mutabilis est, mutabilis est et effectus ejus, id est facere hominem. Cum ergo Deus non sit causa formalis, sed efficiens, quamvis ipse sit immutabilis, non ideo res immutabiles 14 .
 
 
-[0311C] {#pl.210.0311c}
+[311C] {#pl.210.311c}
 Et quamvis multa in hoc saeculo casu agi videantur, tamen contra Dei ordinationem non fiunt 15 , qui novit quomodo et qualiter singula fiant. « Nulla » namque « res est, » ut dicit philosophus, « cujus ortum legitima causa et ratio non praecedat. » Unde Christus in Evangelio ait, quod nec unus passer cadit in terram sine Deo (Matth. X) .
 Sequenti rationi haec datur responsio: Multa sunt quae in peccato fiunt, et mediante peccato, et tamen peccata non sunt, et a Deo sunt; ut scientia quam iste acquirit mala intentione, scilicet intuitu favoris humani, vel terreni emolumenti, mediante peccato habetur ab isto, et tamen est a Deo. Similiter, potestas quam iste acquirit Simoniace, in peccato et per peccatum acquiritur, et tamen a Deo est. Similiter pecunia quae per usuram acquiritur, in peccato et per peccatum habetur.
 
 
-[0311D] {#pl.210.0311d}
+[311D] {#pl.210.311d}
 A simili quamvis caro humana occasionaliter originem habeat ex peccato, id quod est a Deo est. Praeterea, nulla creatura est quae ad aliquam utilitatem creata non sit; quaedam namque creata sunt a Deo in esus hominum, quaedam in alios usus, ut jumenta. Quaedam ad humiliandum, ut animalia venenosa, ut homo considerans quod haec muta animalia usque ad mortem sibi nocere possunt, humilietur sub manu creatoris Dei et quid et a quo sit recognoscat. Quaedam ad intelligendum Creatorem, ut per ea quae facta sunt invisibilia Dei intellecta conspiciantur; quaedam ad puniendum, ut poenae gehennales, et aliae puniendi causae instrumentales, quaedam ad exercitium, ut quaedam nociva per quae homo excitatur ad bonum per patientiam, quaedam ad delectandum. Nihil ergo in hoc mundo creatum est, quod ad aliquem bonum usum creatum non sit.
 
 ### CAPUT VI. Quibus auctoritatibus probatur, quod Deus bonus creavit mundum.
 
 
-[0312B] {#pl.210.0312b}
+[312B] {#pl.210.312b}
 CAPUT VI. Quibus auctoritatibus probatur, quod Deus bonus creavit mundum.
 Post auctoritatum determinationem 16 et rationum infirmationem, quibus haeretici suum videntur confirmare errorem, ad auctoritates et rationes quae eis objiciantur 17 stylum vertamus. Ait enim de Christo Joannes: Omnia per ipsum facta sunt (Joan. I) . Haec universitas, aut colligit simul visibilia et invisibilia, aut non 18 ; si non omnia, aut visibilia tantum, aut invisibilia, aut quaedam visibilia, et quaedam invisibilia; quod ipsi non concedunt. Si invisibilia tantum, quare potius invisibilia quam visibilia, cum major sit multitudo visibilium quam invisibilium, quae potius spectant ad universitatem. Unde sequitur: Et sine ipso factum est nihil (Ibid.) . Id est nulla res facta est sine ipso.
 
 
-[0312C] {#pl.210.0312c}
+[312C] {#pl.210.312c}
 Fortasse dicent haeretici, quod hoc nomine, nihil, designatur res corporalis quae corrumpitur, et ad nihilum tendit; sed multa corporalia sunt quae nec corrumpuntur, nec ad nihilum tendunt, ut sol, et aliae stellae; de terra autem dicitur, quod in aeternum stat. Si dicant, quod stellae variantur secundum ortum et occasum, secundum augmentum et 207 detrimentum luminis; eadem ratione animae variantur, et ad nihilum tendunt; mutantur enim secundum dolorem et gaudium, secundum ignorantiam et scientiam, secundum peccatum et justitiam.
 
 
-[0312D] {#pl.210.0312d}
+[312D] {#pl.210.312d}
 Qua ergo ratione hoc nomine, nihil, designatur omne corporale quia variabile, eadem designabitur omnis spiritus, quia variabilis 19 . Item in eodem Evangelio: In propria venit, et sui eum non receperunt (ibid.) . Quae per propria designantur, nisi ista visibilia et mundana, in quae venit Christus, per assumptam humanitatem? quae dicuntur propria Christi, non tam ratione possessionis, quam ratione creationis et auctoritatis. Si dicunt, propria esse Christi ratione possessionis, ergo possessio diaboli possessio etiam est Dei; quia si sint creata a diabolo, potius possidentur ab ipso quam a Deo, et tamen nulla est conjunctio Christi ad Belial (II Cor. VI) . Item in eodem Evangelio: In mundo erat, et mundus per ipsum factus est (Joan. I) . Item in apostolico Symbolo, legitur: Creatorem coeli et terrae. Item Christus in Evangelio: Nonne duo passeres asse vaeneunt, et unus ex illis non cadit in terram sine Patre vestro? (Matth. X.) Quid est, passerem non cadere super terram sine Patre vestro, nisi passerem esse sub Dei potestate? Item in Evangelio ait, quod Deus vestit lilia agri (Matth. VI) ; quid est Deum vestire lilia agri, nisi eis dare elegantem naturam, et ita naturam lilii a Deo esse? Item Apostolus in Epistola ad Colossenses (cap. I) , ait de Christo loquens: In quo universa condita sunt, visibilia et invisibilia. Item in Epistola ad Hebraeos (cap. I) : Multifarie, multisque modis, olim Deus loquens patribus in prophetis, novissime diebus istis locutus est nobis in Filio, quem constituit haeredem universorum, per quem fecit et saecula. Item in eadem Epistola, auctoritate David, probat Deum creasse coelum et terram, in hunc modum: Initio tu, Domine, terram fundasti, et opera manuum tuarum sunt coeli (Psal. CI) . Item in Actibus apostolorum (cap. XVII) , Paulus ait Atheniensibus: Hunc Deum ignotum cui hanc aram fecistis, nuntio vobis: Hic est Deus qui fecit hunc mundum, et omnia quae in eo sunt, in quo vivimus, movemur et sumus. In Luca (cap. III) etiam ubi texitur Christi genealogia, legitur: Qui fuit Seth, qui fuit Adam, qui fuit Dei. Adam autem dicitur fuisse filius Dei ratione creationis, et ita fuit a Deo, et non a diabolo. Item Christus in Evangelio ait ad Judaeos: Vos inhonorastis me, Pater autem meus glorificat me 20 , de quo dicitis, quia Deus vester est (Joan. VIII) . Si ergo Judaei dicebant Deum Patrem esse Deum suum, diabolum non credebant esse Deum suum. De iis haereticis contra quos loquimur, ait Apostolus ad Timotheum: Spiritus dixit, in extremis temporibus recedent quidam a fide, intendentes spiritibus erroris, et doctrinis daemoniorum, in hypocrisi loquentium mendacium; prohibentium nubere, et abstinere a cibis quos Deus creavit (I Tim. IV) . Nonne praefati haeretici in ultimis temporibus recedunt a fide; a fide, inquam, quam tenet generalis Ecclesia? Non enim a fide Judaeorum recedunt, quia fidem non habent, nec a fide Saracenorum, quia fide carent; a fide ergo Christianorum recedunt. Hi sunt qui intendunt doctrinis daemoniorum, et fingentes se justos esse, in hypocrisi loquuntur mendacium. Ipsi prohibent nubere, quia nuptias damnant; ipsi jubent abstinere a cibis quos Deus creavit. Item in Matthaeo introducitur Dominus loquens in hunc modum: Qui fecit hominem ab initio, masculum et feminam fecit eos (Matth. XIX) ; et alibi: Sic Deus dilexit mundum, ut Filium suum unigenitum daret (Joan. III) . Paulus etiam in Epistola ad Corinth. ait: Posuit Deus membra, unumquodque eorum in corpore sicut voluit (I Cor. XII) . Item Petrus: Deus Abraham, Deus Isaac, Deus Jacob, suscitavit Filium suum Jesum (Act. XXXVI) .
 
 ### 208 CAPUT VII. Quibus auctoritatibus probatur quod Deus omnipotens mundum creavit.
 
 
-[0314A] {#pl.210.0314a}
+[314A] {#pl.210.314a}
 208
 CAPUT VII. Quibus auctoritatibus probatur quod Deus omnipotens mundum creavit.
 Auctoritatibus etiam gentilium philosophorum, errores praedicti confunduntur 21 ; dixit enim Apostolus, quod per ea quae facta sunt, invisibilia Dei conspiciuntur (Rom. I) , a philosophis; quia per rerum magnitudinem intellexerunt philosophi Dei potentiam, per rerum pulchritudinem ejusdem sapientiam, per earumdem ordinem, divinam bonitatem. Unde Plato de Deo loquens ait: Genitorem universitatis tam invenire difficile est, quam inventum digne profari 22 . Boetius etiam in libro Consolationis ait: O, qui perpetua mundum ratione gubernas, Terrarum coelique sator.
@@ -134,40 +133,40 @@ Auctoritatibus etiam gentilium philosophorum, errores praedicti confunduntur 21 
 ### CAPUT VIII. Quibus rationibus probatur, quod Deus omnipotens fuerit creator tam visibilium quam invisibilium.
 
 
-[0314B] {#pl.210.0314b}
+[314B] {#pl.210.314b}
 CAPUT VIII. Quibus rationibus probatur, quod Deus omnipotens fuerit creator tam visibilium quam invisibilium.
 
 
-[0314C] {#pl.210.0314c}
+[314C] {#pl.210.314c}
 Idem variis rationibus asseritur: Si diabolus est auctor visibilium, quaeritur an initium habuerit an non? Quod initium habuerit, Christus insinuat dicens, « Hic ab initio homicida fuit 23 , » ergo initium habuit (Joan. VIII) . Si ab aeterno fuerit 24 , duo fuerunt auctores rerum coaeterni; et ita duo coaeterni rerum creatores; et per consequens, duo dii, cum omnis scriptura Veteris et Novi Testamenti clamet, unum solum Deum esse. Item cum diabolus mutabilis sit et variabilis, aliqua est in eo 25 compositio, saltem proprietatis ad subjectum; cum mutatio nihil aliud sit, quam accessus unius proprietatis ad subjectum alterius, et recessus alterius; omne autem compositum habet suae existentiae principium.
 Item, si duo sint rerum principia, aut unum fuit imperfectum, aut alterum superfluum.
 
 
-[0314D] {#pl.210.0314d}
+[314D] {#pl.210.314d}
 Item diabolus aut malitia ductus mundum creavit, aut bonitate; sed bonitate non, quia auctor mali et summe malus, non potest facere aliquid nisi ex malitia; sed si ex malitia mundum creavit, quomodo ita singula ordinavit, ut ipsa sic eleganter succederent 26 , luna et stellae deservirent nocti, sol diei, cum potius elucescat in istis 27 summa bonitas quam malitia? Item, si diabolus ab aeterno fuit, scilicet Lucifer, quaeritur, utrum alii daemones fuerint coaeterni vel non? Si dicant quod non fuerit nisi unus solus daemon 28 scilicet Lucifer, convincuntur auctoritate evangelica testante, quod diabolus respondens Christo quaerenti, quod esset nomen ejus, dixit: Legio est nomen mihi (Marc. V) , quasi dicat: Non est hic unus solus daemon, sed plures. Et alibi legitur de Christo dixisse Judaeos: In Beelsebub, principe daemoniorum, ejicit daemonia (Luc. XI) . Quaeritur ergo, utrum alii daemones fuerint Lucifero coaeterni, si coaeterni fuerint, ergo multa fuerunt Deo coaeterna. Item, cum boni spiritus et mali sint ejusdem naturae; sicut boni spiritus habuerunt initium, ita et mali 29 . Item, si alii daemones fuerint Lucifero coaeterni, quaeritur, utrum potuerint creare mundum sicut Lucifer, cum essent ejusdem naturae cum eo. Si vero alii daemones initium habuerunt, quaeritur, a quo? manifestum est enim quod neque 209 se composuerunt, neque casu esse potuerunt 30 . Sed si a Lucifero initium habuerunt, Lucifer non solum auctor fuit corporalium, sed etiam spiritualium. Sed si a Deo, Deus fuit auctor eorum. Item, cum omnes creaturae sint mutabiles, oportet unam causam esse immutabilem, a qua omnia mutabilia procedant; cum ergo Lucifer mutabilis sit, ab immutabili, scilicet Deo, est. Si a Deo est, aut malus fuit a Deo creatus, aut bonus; sed absit quod malus, quia mala natura a Deo non est; quia nulla creatura in eo quod est, mala est. Et ita Lucifer a Deo creatus est bonus, et si postea fuit malus, per peccatum malus esse incepit. Sed si a Deo creatus est, et post creationem, visibilia ab eo facta sunt; aut existens malus ea creavit, aut existens bonus. Sed si existens bonus ea creavit, creatura creaturam creavit; sed quomodo genitum a genito creari potuit, vel creatum a creato? necessarium etenim est, quod illud quod creat, increatum sit: si enim ab alio crearetur, aut illud esset creatum aut non; si creatum esset, creaturarum occurreret infinitas. Oportet ergo Creatorem increatum esse; nec est ratio quare una potius creatura creet aliam, quam alia aliam. Si vero malus existens, ex malitia mundum creavit, sicut dictum est, inordinate potius omnia essent facta, quam ordinate. Liquet ergo omnia esse facta a Deo, et non a Lucifero; quia si duo essent rerum principia, et alterum esset principium bonorum, alterum malorum. Sicut principium bonorum esset summe et summum bonum; ita principium malorum esset summe et summum malum. Sicut ergo in summo bono nulla malitia est, ita in summo malo, nulla bonitas. Item, si diabolus creavit corpus hominis, Deus vero animam, quaeritur, qua auctoritate anima sit conjuncta corpori, et corpus animae? Si dicunt diabolum et Deum ad hoc convenisse, aliqua fuit conventio Christi ad Belial. Absit etiam ut dicamus Deum animam ad hoc creasse, ut uniret eam malae naturae, quia secundum hoc, posset anima causam peccati sui ad Deum retorquere.
 
 ### CAPUT IX. Opinio quorumdam haereticorum, qui dicunt quod non sunt in corporibus humanis aliae animae, nisi angeli apostatae, qui de coelo ceciderunt .
 
 
-[0316A] {#pl.210.0316a}
+[316A] {#pl.210.316a}
 CAPUT IX. Opinio quorumdam haereticorum, qui dicunt quod non sunt in corporibus humanis aliae animae, nisi angeli apostatae, qui de coelo ceciderunt 31 .
 Quidam autem praedictorum haereticorum suae ignorantiae quaerentes auxilium, negant singulis diebus animas creari, et corporibus infundi; asserentes solos angelos apostatas qui de coelo ceciderunt 32 corporibus humanis infundi Dei permissione, ut ibi valeant poenitentiam agere. De quibus etiam dicunt, quod unus spiritus potest successive octo corporibus infundi, ut si poenitentiam non egit in uno, agat in alio. Praeterea dicunt, quod nullus alius est spiritus hominis, nisi angelus apostata, et quod in coelo non sunt spiritus, quia omnes spiritus qui in coelo erant, cum Lucifero ceciderunt. Hoc conantur illi probare hac auctoritate: Non sum missus nisi ad oves quae perierunt domus Israel (Matth. XV) . Domum Israel vocant conventum angelorum, qui in coelo creati sunt, ad hoc ut viderent Deum, sed per peccatum lapsi sunt. Alia etiam auctotarite dicunt, quod Nemo ascendit in coelum, nisi qui de coelo descendit, Filius hominis qui est in coelo (Joan. III) .
 
 ### 210 CAPUT X. Quibus rationibus et auctoritatibus probatur, quod anima est in corpore humano, et non daemones.
 
 
-[0316C] {#pl.210.0316c}
+[316C] {#pl.210.316c}
 210
 CAPUT X. Quibus rationibus et auctoritatibus probatur, quod anima est in corpore humano, et non daemones.
 Juxta hanc opinionem, cum Christus ejiciebat spiritum malignum a corpore humano, cum nullus alius spiritus esset in eo corpus remanebat exanime. Item, si corpus hominis a diabolo, et spiritus hominis diabolus, homo totus quasi essentialiter malus est, et ita bonum agere non potest, nec mereri vitam aeternam.
 Item, variae clamant auctoritates, animam esse in homine non angelum. Ait enim Christus: Nolite timere eos qui occidunt corpus, animam autem non possunt occidere; sed potius eum timete, qui potest corpus et animam mittere in gehennam (Matth. X) . Et alibi ait: Quid prodest homini si lucretur universum mundum, animae vero suae detrimentum patiatur? (Matth. XVI; Marc. VIII.) Item idem ait: Qui odit animam suam in hoc mundo, in vitam aeternam custodit eam (Joan. XII) .
 
 
-[0316D] {#pl.210.0316d}
+[316D] {#pl.210.316d}
 Forsitan objiciet haereticus, quod in Actibus apostolorum, angelus spiritus hominis dicitur, ubi fideles in uno loco congregati, Petro pulsante, dixerunt: Angelus ejus est (Act. VII) , id est angelus qui spiritus ejus est; quasi dicant: Spiritus Petri est et non Petrus.
 
 
-[0317A] {#pl.210.0317a}
+[317A] {#pl.210.317a}
 Ad quod dicimus, quod ibi vocatur angelus Petri, angelus deputatus Petro ad custodiam; frequenter namque angeli deputati hominibus ad custodiam, in eorum specie apparuisse leguntur, vel animam Petri vocaverunt angelum Petri, putantes Petrum esse occisum, et animam ejus apparere, et aliquid de Petro velle nuntiare, ergo quia nuntiantis gerebat officium, angelum vocaverunt; angelus enim interpretatur nuntius.
 
 ### CAPUT XI. Qua ratione dicunt haeretici, daemones in corporibus humanis puniri.
@@ -175,11 +174,11 @@ CAPUT XI. Qua ratione dicunt haeretici, daemones in corporibus humanis puniri.
 Dicunt etiam praedicti haeretici, quia angeli peccaverunt in spirituali natura, voluit eos Deus punire in corporali substantia, et ibi poenitentiam agere; non enim est eis ablata, ut dicunt, libertas arbitrii, nec potentia poenitendi; aliter, injuste ageretur cum eis.
 
 
-[0317B] {#pl.210.0317b}
+[317B] {#pl.210.317b}
 Ad hoc dicendum quia ex superbia peccaverunt, et ut dicit auctoritas, ita indurati sunt, ut poenitere non possint et hoc est ex eorum indurata malitia, non ex Dei injustitia; sicut boni angeli per gratiam confirmati peccare non possunt. Item, si daemones diversa intrant hominum corpora ut poenitentiam agant, cur usque ad VIII et XVI corpora conceditur illius introitus, et non amplius? Praeterea, qui hoc asserunt in errorem Pythagoricum cadunt, qui asseruit animam hominis merito peccati post mortem intrare in corpus alterius hominis vel bruti animalis.
 
 
-[0317C] {#pl.210.0317c}
+[317C] {#pl.210.317c}
 Item, si daemones volunt salvari, unus vult salutem alterius, aliter bonam voluntatem non haberet, nec salvari vellet 33 . Sed diabolus non vult salutem proximi sui; quia suggerit malum spiritui hominis, et ita inter se daemones diversi sunt, et sic desolabuntur: Omne enim regnum, ut ait Christus, in se ipsum divisum, desolabitur (Luc. XI) .
 
 ### 211 CAPUT XII. Quibus auctoritatibus et rationibus probatur, quod daemones non salvabuntur .
@@ -188,70 +187,70 @@ CAPUT XII. Quibus auctoritatibus et rationibus probatur, quod daemones non salva
 Quod autem daemones 35 damnabuntur, videtur Dominus insinuare in Evangelio ubi ait: Ite, maledicti, in ignem aeternum, qui paratus est diabolo et angelis ejus (Matth. XXV) . Item qua ratione aut auctoritate dicunt haeretici daemones esse spiritus hominum, vel intrare corpora diversa ubi agatur ab eis poenitentia? Ubi autem nec adest auctoritas, nec ratio, non est probabilis opinio. Item qua ratione dicunt alios daemones 36 humanis corporibus infundi, coguntur asserere ipsum Luciferum, ut poeniteat, alicui corpori debere uniri.
 
 
-[0317D] {#pl.210.0317d}
+[317D] {#pl.210.317d}
 Fortasse dicent infundendum corpori Antichristi, juxta illam auctoritatem quae ait, quod Lucifer corporaliter habitabit in Antichristo. Sed hoc non ad essentiam, sed ad potestatis plenitudinem refundendum est, ut sit sensus: habitabit in eo corporaliter 37 , id est plenarie possidebit eum, ad omnem voluntatem suam explendam. Item si veritas humanae naturae in hoc consistit, scilicet in corpore et spiritu maligno 38 , Christus verus homo non fuit, quia nec spiritum malignum habuit, nec sibi univit; sed verus homo fuit ex eo quod corpus et animam habuit, ergo vel alii homines veri homines non sunt, vel corpus et animam habent 39 .
 
 ### CAPUT XIII. Quibus auctoritatibus probatur, quod aliqui spiritus angelici remanserint in coelo.
 
 
-[0318A] {#pl.210.0318a}
+[318A] {#pl.210.318a}
 CAPUT XIII. Quibus auctoritatibus probatur, quod aliqui spiritus angelici remanserint in coelo.
 Quod autem aliqui spiritus angelici remanserint in coelo, insinuat Joannes in Apocalypsi dicens, quod draco traxit secum tertiam partem stellarum (Apoc. XII) . Draconem vocat Luciferum; stellas, angelos in empyreo coelo creatos. Non autem omnes traxit, sed tertiam partem. Fuerunt enim inter angelos quidam superbientes, ut Lucifer et alii quidam majores; alii, pravae eorum voluntati consentientes; alii non contradicentes, et omnes istos Lucifer traxit ad se ipsum, per pravum consensum.
 
 
-[0318B] {#pl.210.0318b}
+[318B] {#pl.210.318b}
 Dominus etiam in Evangelio de parvulis loquens, ait quod: Angeli eorum in coelis, semper vident faciem Patris vestri qui in coelis est (Matth. XVIII) . Hoc de malis angelis intelligi non potest, videre enim faciem Patris, est divina visione perfrui, quod malis angelis convenire non potest; de bonis ergo intelligendum est. Sed ubi sunt qui vident faciem Patris nisi 40 in coelo? ergo aliqui spiritus sunt in coelo. Item: Angelus Domini descendit de coelo, et accedens revolvit lapidem, et sedebat super eum (Matth. XXVIII) . Item Apostolus ait: Si angelus de coelo vobis aliter dixerit, vel praedicaverit, anathema sit (Gal. I) .
 
 ### 212 CAPUT XIV. Quibus rationibus probatur quod non omnes angeli ceciderint de coelo.
 
 
-[0318C] {#pl.210.0318c}
+[318C] {#pl.210.318c}
 212
 CAPUT XIV. Quibus rationibus probatur quod non omnes angeli ceciderint de coelo.
 Eadem ratione sic probatur: Angeli omnes a Deo creati fuerunt in coelo; si ergo omnes per peccatum lapsi essent de coelo 41 injustitiae posset redargui Dominus vel impietatis, si sciens omnes angelos esse lapsuros, eos creasset. Opportunum fuit, ut sicut in aversis 42 apparuit Dei justitia, ita appareret in conversis Dei misericordia.
 
 
-[0318D] {#pl.210.0318d}
+[318D] {#pl.210.318d}
 Sed forte objicient adversarii: Si plures angeli remanserunt in coelo, non videtur homo esse factus ad supplendum numerum angelorum.
 Ad quod dicimus: Etiamsi angelus non cecidisset, tamen homo creatus fuisset, quia plures salvabuntur homines, quam sint angeli qui ceciderunt; et ita, non propter supplendam ruinam tantum, sed potius ad coelestem Hierusalem exornandam, et ex diversorum graduum civibus, quasi ex diversis parietibus, componendam, homo creatus est. Decens enim fuit, ut tam corporea quam incorporea natura divinae bonitatis particeps fieret, et ea frueretur, et feliciter viveret 43 . Forsitan dicent, quod quidam angeli boni sunt, sed de coelo cum aliis lapsi sunt; sed quomodo passi sunt lapsum, qui non sunt lapsi in peccatum?
 
 ### CAPUT XV. Opinio haereticorum, qui dicunt quod animae sanctorum, cum Christo non ascenderunt in coelum, et quod Christus non descendit ad infernum.
 
 
-[0319A] {#pl.210.0319a}
+[319A] {#pl.210.319a}
 CAPUT XV. Opinio haereticorum, qui dicunt quod animae sanctorum, cum Christo non ascenderunt in coelum, et quod Christus non descendit ad infernum.
 
 
-[0319B] {#pl.210.0319b}
+[319B] {#pl.210.319b}
 Eadem ratione dicunt, quod animae sanctorum cum Christo ascendente, in coelum non ascenderunt, quia manifeste hoc ex Evangelio non habent. Dicunt etiam Christum ad inferos non descendisse, nec animas ab inferno liberasse; quia asserunt animas omnium illorum qui ante adventum Christi decesserunt, aeternaliter damnatas esse. Sed in hac contrarii sibi esse videntur, quia dicunt Joannem Baptistam ideo damnatum, quia dubitavit de adventu Christi ad infernum. Unde mittens duos discipulos ad Christum ait: Tu es qui venturus es, an alium exspectamus (Luc. VII) ? quasi diceret: Descendes tu ad inferos? ut sim praeco tui in inferno, sicut fui in mundo? Forsitan dicent, Joannem non super 44 hoc dubitasse, sed utrum Christus esset ille mittendus in mundum ad redimendum genus humanum.
 
 ### CAPUT XVI. Quibus auctoritatibus et rationibus probatur, quod Christus descendit ad inferos, et quod animas sanctorum ab inferis liberavit.
 
 
-[0319C] {#pl.210.0319c}
+[319C] {#pl.210.319c}
 CAPUT XVI. Quibus auctoritatibus et rationibus probatur, quod Christus descendit ad inferos, et quod animas sanctorum ab inferis liberavit.
 Contra hanc opinionem ait Joannes: Ecce Agnus Dei, ecce qui tollit peccata mundi (Joan. VII) . Et alibi: Qui post me venit, ante me factus est (Joan. I) . Sed 45 qui dicunt Joannem damnatum esse, 213 obviant verbis Christi qui de Joanne ait: Inter natos mulierum non surrexit major Joanne Baptista (Luc. VII) . Et alibi: Quid existis in desertum videre? Arundinem vento agitatam? Sed quid existis videre? Prophetam? imo plus quam prophetam (ibid.) . Sed et ipse pro defensione justitiae, capitalem subiit sententiam. Ipse etiam in utero matris exsultavit in adventu Virginis. Ipse etiam in utero sanctificatus, prius propheta quam natus fuit. Merito cujus, et mater prophetavit, et loquela patri restituta fuit. Nec dubitavit de Christo, quia Dei Filius esset, vel utrum ad inferos descensurus esset, cum hoc in prophetis legisset. Sed discipuli ejus dubitaverunt, quos ad Christum misit, ut certificarentur de Christi adventu.
 
 
-[0320A] {#pl.210.0320a}
+[320A] {#pl.210.320a}
 Vel Joannes sub forma dubitationis, expressit affectum pietatis et compassionis, cum ait: Tu es qui venturus es? (ibid.) , quasi dicat: Tu qui talis ac tantus es, jam te humiliasti, ut nostram infirmitatem 46 assumeres, et ad inferos descensurus es. Manifestum est ergo Christum ad inferos descendisse et animas sanctorum ab inferis liberasse. Unde Christus in Evangelio ait: Cum fortis armatus custodit atrium suum, in pace sunt ea quae possidet, cum autem fortior supervenerit, et vicerit eum, universa arma illius auferet 47 et distribuet (Luc. XI) . Item in Symbolo apostolorum legitur: Descendit ad inferos. Item Apostolus ad ostendendum Christum animas ab inferis liberasse, utitur auctoritate David dicentis: Captivam duxit captivitatem, dedit dona hominibus (Ephes. IV) . Et alibi dicit Christum descendisse ad inferiores partes terrae (ibid.) .
 
 
-[0320B] {#pl.210.0320b}
+[320B] {#pl.210.320b}
 Item alibi dicit, quod ille qui dubitando ait descendit, revocat Christum ab inferis.
 Sed si descendit ad inferos, ad quid descendit, nisi ut captivos liberaret? non enim gratia sui meriti descendit, sed ad liberandum eos quos diabolus in inferno injuste detinebat. Item auctoritas dicit, quod multa corpora sanctorum qui dormierant, surrexerunt (Matth. XXVII) . Nonne et illi cum Christo ascenderunt? quia si postea iterum incinerati sunt, veri testes resurrectionis esse non videntur 48 . Item, animae illae quae ab inferis liberatae sunt, si cum Christo ascenderunt, ubi remanserunt? In terrestri paradiso? non, quia ille locus est corporalium, non spiritualium.
 
 ### CAPUT XVII. Qualiter intelligenda sit haec auctoritas: « Non sum missus nisi ad oves quae perierunt domus Israel (Matth. XV) . »
 
 
-[0320C] {#pl.210.0320c}
+[320C] {#pl.210.320c}
 CAPUT XVII. Qualiter intelligenda sit haec auctoritas: « Non sum missus nisi ad oves quae perierunt domus Israel (Matth. XV) . »
 Quod autem dicunt de angelis malis esse intelligendum quod dicitur: Non sum missus nisi, etc., stare non potest. In sacra enim Scriptura, per domum Israel, non solet intelligi nisi Synagoga, per generationem descendens a Jacob, qui dictus est Israel; vel Ecclesia nunc videns Deum per speculum 49 in futuro visura per speciem. Item, quomodo 50 Christus vocare potest domum Israel, conventum malignorum spirituum, cum maligni spiritus longe relegati sunt a visione Dei? Item, si mali angeli salvandi sunt, quomodo homo creatus est ad supplendam ruinam angelorum, si lapsus angelorum in ipsis est reparandus? Item ex ipso sensu verborum potest intelligi, quod Christus per domum Israel intellexerit Judaeos, non angelos. Mulier enim Chananaea, quae gentilis erat, clamabat post ipsum; ipse autem respondit: Non sum missus nisi ad oves quae perierunt domus Israel (Matth. XV) ; quasi dicat: Principaliter missus sum, ut primo praedicem Judaeis, et eos ad fidem convertam, inter eos miracula faciam, infirmos eorum sanem.
 
 ### 214 CAPUT XVIII. Qualiter intelligatur haec auctoritas: « Nemo ascendit in coelum, nisi qui, etc. (Joan. III.) »
 
 
-[0321A] {#pl.210.0321a}
+[321A] {#pl.210.321a}
 214
 CAPUT XVIII. Qualiter intelligatur haec auctoritas: « Nemo ascendit in coelum, nisi qui, etc. (Joan. III.) »
 Quod autem Christus de se ait: Nemo ascendit in coelum, etc., sic intelligendum est, quod terminus exclusionis adjunctus nomini totius, non excludit partem; ut si dicam: Solus Socrates vester, non excluditur corpus Socratis. Unde, si dicam: Socrates est rationalis, non excluditur anima ejus. A simili, si dicitur: Nemo ascendit, etc., quod de solo Christo dicitur, quod ascendit in coelum, non excluditur ejus corpus spirituale 51 , id est ejus Ecclesia; est enim sensus: Ego solus qui descendi per assumptam humanitatem, ascendam in coelum, per humanae naturae glorificationem, qui sum in coelo per divinitatem, et fit suppositio pro persona, non pro natura. In qua suppositione, non excluditur Ecclesia, quae unum cum Christo est 52 . Item si corpus est opus diaboli, homo bene facere non potest, quia arbor bona non potest facere fructum malum, nec arbor mala fructum bonum (Matth. VII) . Item, si quodlibet corpus est opus diaboli, Filius Dei corpus non assumpsit, quia opus diaboli sibi non univit; et ita verum corpus non habuit, nec verus homo fuit. Quod quidam haeretici concedunt.
@@ -259,59 +258,59 @@ Quod autem Christus de se ait: Nemo ascendit in coelum, etc., sic intelligendum 
 ### CAPUT XIX. Opinio haereticorum qui dicunt Christum non assumpsisse verum corpus, nec comedisse aut bibisse.
 
 
-[0321C] {#pl.210.0321c}
+[321C] {#pl.210.321c}
 CAPUT XIX. Opinio haereticorum qui dicunt Christum non assumpsisse verum corpus, nec comedisse aut bibisse.
 Dicunt etiam quidam haeretici, Filium Dei praesentasse hominibus umbram humanae naturae, non veritatem, sicut legitur in Evangelio, discipulis suis apparuisse in alia effigie, et se in monte Thabor transfigurasse (Matth. XVII) , repraesentando glorificatam naturam, quam non habebat. Item, si corpus habuit, quomodo clauso utero de Virgine exivit? quomodo siccis pedibus super mare ambulavit? (Matth. XIV.) Dicemus etiam, Filium Dei vere mortuum esse, et dolorem sustinuisse in cruce 53 , cum tamen Hilarius dicat, quod nulla passio, nullus dolor fuit in Christo. Apostolus etiam de Christo ait: Habitu inventus ut homo (Phil. II) ; non ait: Habitu inventus est homo. Quem dixit esse Deum, non ut Deum, eumdem dixit esse ut hominem; non, esse hominem. Ut ibi veritatem divinitatis, hic umbram humanitatis insinuaret 54 . Item, cum Christus legatur corpus suum dedisse discipulis, si verum corpus fuit, quomodo eis ad comedendum dedit? Eadem ratione nec vere comedit, nec vere bibit, nec vere crucifixus fuit, nec vere a mortuis resurrexit. Dicunt etiam quidam haeretici, nec vere ipsum natum de Virgine, nec conceptum.
 
 ### 215 CAPUT XX. Solutio praemissorum, et quod Christus verus homo fuerit.
 
 
-[0322A] {#pl.210.0322a}
+[322A] {#pl.210.322a}
 215
 CAPUT XX. Solutio praemissorum, et quod Christus verus homo fuerit.
 Ad has objectiones respondentes, dicimus quod Christus non apparuit in alia effigie, sed videbatur discipulis quod appareret in alia effigie 55 forte percussi erant aurisia 56 , id est quadam specie caecitatis, qua ab eis non videbatur quod oculis praesentabatur.
 Naturam autem humanam vere glorificatam ostendit discipulis Christus in monte Thabor, non ejus similitudinem. Potuit enim Deus miraculose glorificationem corporis ostendere in corpore suo. A simili miraculose factum est, quod verum corpus Christi de utero Virginis clauso, et quod siccis pedibus super mare ambulavit.
 
 
-[0322B] {#pl.210.0322b}
+[322B] {#pl.210.322b}
 Ipse etiam vere dolores nostros tulit, unde Apostolus ait: Christus pro nobis passus est, vobis relinquens exemplum, ut sequamini vestigia ejus (I Petr. II) . Et alibi: Si tamen compatimur; ut et conglorificemur (Rom. VIII) . Nisi ergo vere Christus passus esset, non recte diceremur compati. Et alibi: Christus factus est pro nobis obediens Patri usque ad mortem, mortem autem crucis (Phil. II) . Et ipse Christus demonstrans suum sanguinem, ait: Hic est sanguis qui pro multis effundetur (Matth. XXVI) . Quomodo autem in medium afferunt auctoritatem Hilarii, cum auctoritatibus sanctorum Patrum fidem non habeant? Possumus tamen dicere, quod Hilarius hoc retulit non ad poenam, sed ad poenae causam, id est culpam 57 . Christus enim non habuit in se causam passionis, vel mortis, id est culpam. Tamen Claudianus, in libro De anima, de Hilario ait: Pictavensis Hilarius inter nobilissima disputationum 58 suarum genera in duobus errasse dicitur 59 : in uno, quod dixit animam esse, ex aliquo 60 ; et in hoc quod asseruit Christum nullum dolorem sensisse in patibulo; qui quamvis in vita sustinuerit reprehensionis stylum, in morte tamen poenitentia ductus, non sensit detrimenta meritorum.
 
 
-[0322D] {#pl.210.0322d}
+[322D] {#pl.210.322d}
 Sequenti objectioni haec datur responsio quod haec conjunctio, ut, non semper est nota improprietatis, vel similitudinis, sed aliquando est expressivum veritatis, ut ibi, ut putabatur filius Joseph (Luc. III) . Et hoc adverbium, quasi, aliquando est nota proprietatio aliquando similitudinis, aliquando expressivum veritatis, ut ubi: Et vidimus gloriam ejus, gloriam quasi unigeniti a Patre (Joan. I) . Similiter, haec conjunctio, ut, hic expressiva est veritatis, ut sit sensus: Habitu inventus ut homo (Phil. II) , id est verus homo. Christus etiam corpus suum mortale dedit discipulis suis, hoc autem miraculosum fuit, quod per angustiam oris, corpus spatio diffusum intravit. Hac autem ratione asserunt Christum 61 non bibisse, nec comedisse, quia non decebat Filium Dei ad consueta naturae secedere, quoniam ipse ait: Omne quod in os intrat, in secessum emittitur (Matth. XV) . Sed nos malumus esse cum Hieronymo agrestes catholici, quam cum Manichaeo, curiales haeretici. Fides autem catholica astruit, Christum omnes defectus humanae naturae assumpsisse, praeter ignorantiam et peccatum; decuit enim illum assumere nostros defectus, qui nos a defectibus erat liberaturus.
 
 ### 216 CAPUT XXI. Quibus auctoritatibus et rationibus probatur, quod Christus veram carnem assumpsit.
 
 
-[0323B] {#pl.210.0323b}
+[323B] {#pl.210.323b}
 216
 CAPUT XXI. Quibus auctoritatibus et rationibus probatur, quod Christus veram carnem assumpsit.
 Quod autem 62 veram carnem Filius Dei assumpsit, multiplex ostendit auctoritas et ratio. Ait enim Apostolus in Epistola ad Romanos, de Christo: Qui factus est ex semine David secundum carnem (Rom. I) . Item in Matthaeo legitur, de conceptione gloriosae Virginis: Antequam convenirent, inventa est in utero habens de Spiritu sancto (Matth. I) . Et angelus ad Joseph ait: Quod enim in ea natum est, de Spiritu sancto est (ibid.) . Et in Luca legitur (cap. I) , quod angelus ad Mariam ait: Ecce concipies in utero. Et Joannes (cap. I) ait: Verbum caro factum est. Si ergo in Virgine aliquid conceptum est, quid conceptum est, nisi corpus humanum?
 
 
-[0323C] {#pl.210.0323c}
+[323C] {#pl.210.323c}
 Rationibus probatur idem in hunc modum: Christus in hoc quod in humana natura apparuit, humanam naturam redemit: ergo, si vere naturam humanam redemit, vere naturam humanam assumpsit. Oportuit enim ut sicut per hominem facta est humani generis perditio, ita per hominem fieret ejusdem redemptio. Ergo per hominem facta est hominis liberatio; purus autem homo redimere non potuit; si enim purus homo esset, tabe humanae naturae infectus esset. Oportuit ergo ut Deus esset et ratione divinitatis purus esset, et peccare non posset.
 
 
-[0323D] {#pl.210.0323d}
+[323D] {#pl.210.323d}
 Sic ergo oportuit ut Deus homo fieret, hoc ut modo hominem redimeret. Si autem Christus corpus non habuit, eadem ratione et anima caruit. Sed ipse in Evangelio ait: Potestatem habeo ponendi animam meam, et iterum sumendi eam (Joan. X) . Et alibi in Evangelio legitur: Tristis est anima mea usque ad mortem (Matth. XXVI) . Item: Si Christus verus homo non fuit, nec vere resurrexit; et si vere non resurrexit, nec nos vere resurgemus. Sed auctoritas dicit, quod Christus fuit primitiae dormientium (I Cor. XV) . Et Paulus ait: Christus resurgens ex mortuis, jam non moritur, mors illi ultra non dominabitur (Rom. VI) .
 
 ### CAPUT XXII. Quod Christus vere comederit et biberit.
 
 
-[0324A] {#pl.210.0324a}
+[324A] {#pl.210.324a}
 CAPUT XXII. Quod Christus vere comederit et biberit.
 Quod autem Christus comederit et biberit, multiplex probat auctoritas. In Matthaeo legitur: Venit Joannes neque comedens neque bibens, et dicunt: Daemonium habet: venit Filius hominis comedens et bibens, et dicunt: Ecce homo vorax et potator vini (Matth. XI) . Et alibi: Vespere autem facto, discumbebat Jesus cum discipulis suis, et edentibus illis dixit: Amen dico vobis, quod unus vestrum me traditurus est: et contristati coeperunt singuli dicere: Nunquid ego sum, Domine? At ille respondens ait: Qui intingit mecum manum in paropside, hic me tradet 63 (Matth. XXVI) . Et Lucas (cap. XI) : Extollens vocem quaedam mulier de turba dixit illi: Beatus venter qui te portavit, et ubera quae suxisti.
 
 
-[0324B] {#pl.210.0324b}
+[324B] {#pl.210.324b}
 Item alibi: Factum est autem cum intraret in domum cujusdam principis Pharisaeorum, Sabbato manducare panem, et ipsi observabant eum 64 (Luc. XIV) . Et alibi: Cum facta esset hora, discubuit, et duodecim apostoli cum eo 65 , et ait illis: Desiderio desideravi hoc pascha manducare vobiscum antequam patiar (Luc. XXII) .
 Et post resurrectionem: Habetis hic aliquid quod manducetur? at illi obtulerunt ei partem piscis assi, et favum mellis. Et cum manducasset coram eis sumens reliquias dedit eis (Luc. XXIV) .
 
 ### 217 CAPUT XXIII. A quo glorificabuntur corpora sanctorum in die judicii.
 
 
-[0324C] {#pl.210.0324c}
+[324C] {#pl.210.324c}
 217
 CAPUT XXIII. A quo glorificabuntur corpora sanctorum in die judicii.
 Praeterea quaeritur a praedictis haereticis, si omne corpus humanum a diabolo est, a quo glorificabuntur corpora sanctorum in die judicii? a diabolo non, nec etiam, ut apparet, a Deo, Deus enim malam naturam non glorificabit; et ita videtur quod sancti non resurgent in corporibus glorificatis 66 . Si dicant quod in corporibus alterius generis resurgent, quae a Deo benigno noviter creabuntur, aliis corruptibilibus incineratis; Christus in Evangelio obviat, dicens: Capillus de capite vestro non peribit (Luc. XXI) ; quasi dicat: Etiam capillus resurget 67 . Et Paulus ait: Corruptibile hoc induet incorruptionem (I Cor. XV) .
@@ -319,114 +318,114 @@ Praeterea quaeritur a praedictis haereticis, si omne corpus humanum a diabolo es
 ### CAPUT XXIV. Quibus rationibus probatur quod corpora nostra resurgent.
 
 
-[0324D] {#pl.210.0324d}
+[324D] {#pl.210.324d}
 CAPUT XXIV. Quibus rationibus probatur quod corpora nostra resurgent.
 Rationibus idem probatur: Anima quae mortaliter peccaverit, aeternaliter punietur; eadem ratione et illa caro in qua, et per quam ipsa peccaverit: injustum namque esset, ut nova caro crearetur, quae puniretur, et in qua anima puniretur, et non illa 68 resurgeret, in qua et secundum quam anima peccavit, ut in illa puniretur. Eadem enim ratione qua nova caro, creabitur et novus spiritus. Apostolus enim probans resurrectionem, hac utitur similitudine: Stulte, non vivificabitur quod seminatur, nisi prius moriatur (I Cor. XIII) ; a simili, corpus hominis nisi prius moriatur, per resurrectionem non vivificabitur. Item, cum corpus et anima sint principales partes hominis, quare, si homo non resurgat in illis principalibus partibus ex quibus constat, videtur quod nullus homo resurget. Quod fortasse quidam concedent, consentientes haeresi Sadducaeorum. Contra hanc haeresim multae clamant auctoritates. Ait enim Christus in Evangelio: Nolite mirari hoc, quia venit hora in qua omnes qui in monumentis sunt audient vocem Filii Dei, et qui audierint vivent (Joan. V) . Item Paulus in Epistola ad Corinthios: Si autem Christus praedicatur quod resurrexit a mortuis, quomodo dicunt quidam in vobis, quod resurrectio mortuorum non est? Si autem resurrectio mortuorum 69 non est, nec Christus resurrexit. Si autem Christus non resurrexit, inanis est praedicatio nostra, inanis est et fides nostra (I Cor. XV) . Item Apostolus: Omnes quidem resurgemus (ibid.) . Item: Et mortui resurgent incorrupti (ibid.) . Et si omnes mortui resurgent, ergo et Petrus et alii apostoli in carne resurgent, quia scilicet spiritu non obierunt. Item Christus in Evangelio ait: De resurrectione autem mortuorum, non legistis quod dictum est a Deo dicente vobis: Ego sum Deus Abraham, Deus Isaac, et Deus Jacob? et non est Deus mortuorum, sed vivorum (Matth. XXII) . Item: Nisi breviati fuissent dies illi, non fieret salva omnis caro; sed propter electos breviabuntur dies illi (Matth. XXIV) . Item in Symbolo apostolorum legitur: Carnis resurrectionem.
 
 
-[0325C] {#pl.210.0325c}
+[325C] {#pl.210.325c}
 Huic articulo fidei de resurrectione mortuorum, et carnis propriae resurrectione, alia possumus afferre argumenta. Legitur Christus in Evangelio 70 corpora suscitasse et illa quae prius animata fuerant, postea 71 privata sunt anima. Qua ergo ratione illa suscitata sunt, et nostra corpora a quibus separabuntur animae, in die judicii 218 suscitabuntur. Particulares enim suscitationes, generalis resurrectionis sunt testes.
 
 
-[0325D] {#pl.210.0325d}
+[325D] {#pl.210.325d}
 Legitur etiam, quod multa corpora sanctorum quae dormierant, surrexerunt (Matth. XXVII) . Christus etiam, cujus resurrectio nostrae resurrectionis est testis, in proprio corpore resurrexit 72 . A simili, sancti in proprio corpore resurgent.
 
 ### CAPUT XXV. Quibus auctoritatibus et rationibus probent haeretici, quod caro illa quae redigitur in cinerem, non resurget.
 CAPUT XXV. Quibus auctoritatibus et rationibus probent haeretici, quod caro illa quae redigitur in cinerem, non resurget.
 
 
-[0326A] {#pl.210.0326a}
+[326A] {#pl.210.326a}
 Hunc fidei articulum haeretici variis auctoritatibus et rationibus expugnare conantur: Sic ait Apostolus: Caro et sanguis regnum Dei non possidebunt (I Cor. XV) , ergo caro nostra non glorificabitur. Item, dicit Joannes: Ecce nova facio omnia (Apoc. XXI) . Si omnia fient nova in die judicii, ergo et caro humana. Item legitur: Coelum et terra transibunt (Matth. XXIV) . Eadem ratione et corpus humanum. Si enim firmiora desinent esse, quod iterum non incipient esse, multo magis et corpora humana, quae omni corruptioni sunt obnoxia. Et alia auctoritas ait: Vidi coelum novum, et terram novam (Apoc. XXI) . Item Christus in Evangelio: In resurrectione neque nubent neque nubentur, sed erunt sicut angeli in coelo (Matth. XXII) . Et ita non erunt corporales, sed spirituales.
 
 
-[0326B] {#pl.210.0326b}
+[326B] {#pl.210.326b}
 Praeterea, cum caro semper appetat mala, et non bona, quomodo ergo glorificabitur? Et illud quod incineratum est, quomodo in effigie corporis humani iterum formabitur? Item: Corpus hominis post dissolutionem omnino desinit esse, et si remaneat, manet in cinere. Ergo cum in die judicii corpus humanum formabitur, in multis dissimile erit ab isto, et omne quod in singulari numero desinit esse, non potest iterum incipere 73 . Videtur quod illa corpora quae erunt in die judicii, non erunt illa quae sunt incinerata. Quod possumus probare per simile: Ecce albedo desit esse in Socrate, et post decem annos quaedam albedo incipiet esse in Socrate, dicemus quod ita sit vel possit esse illa quae a decem annis desiit esse in Socrate? absit! Praeterea, per similitudinem quam affert Apostolus (I Cor. XV) ad probandum resurrectionem, de grano mortificato, possumus dicere, aliud esse corpus quod incineratur, aliud quod in die judicii animabitur. Sicut enim granum quod in terra mortificatur, non est idem cum eo quod ex illo egreditur, seu nascitur, sic corpus quod incineratur non erit illud quod in die judicii suscitabitur.
 
 ### CAPUT XXVI. Responsio ad praedictas auctoritates et rationes. Et quod vere caro illa resurget.
 
 
-[0326C] {#pl.210.0326c}
+[326C] {#pl.210.326c}
 CAPUT XXVI. Responsio ad praedictas auctoritates et rationes. Et quod vere caro illa resurget.
 
 
-[0326D] {#pl.210.0326d}
+[326D] {#pl.210.326d}
 Ad praedicta haec datur responsio: Dicimus quod Apostolus cum ait: Caro et sanguis regnum Dei non possidebunt (I Cor. XV) , non intellexerit de substantia carnis et sanguinis, sed de circumstantia, id est de corruptione, ut sit sensus: Caro et sanguis regnum Dei non possidebunt, id est corruptio carnis et sanguinis. Unde in consequentibus ait: Neque corruptio incorruptionem 74 possidebit (ibid.) .
 Quod autem legitur, quod Deus in die judicii omnia faciet nova, sic intelligendum est: omnia innovabit, quia et tempora innovabuntur, et terra innovabitur, quantum scilicet ad exteriores qualitates, quia terra erit marmore planior et crystallo clarior. 219 Sic caetera elementa erunt nova, id est innovata; sicut pannus dicitur novus, quando per reparationem est innovatus. Et homo dicitur filius novus per poenitentiam innovatus 75 . A simili, caro nostra erit nova, id est per glorificationem innovata.
 
 
-[0327A] {#pl.210.0327a}
+[327A] {#pl.210.327a}
 Eodem modo intelligendum est quod dicit Joannes in Apocalypsi: Vidi coelum novum et terram novam (Apoc. XXI) , id est terram innovatam, et aerem innovatum. Hic enim nomine coeli intelligitur aer, juxta illud: Aves coeli comedent illud (Marc. IV, Luc. VIII) . In die autem resurrectionis, aer non alterabitur amplius secundum diversas qualitates, sicut modo alteratur. Quod autem dicitur: Coelum et terra transibunt (Matth. XXIV) , intelligendum est de transitu accidentali, non de substantiali: non enim intelligendum est, coelum et terram ita transitura, quod desinant esse, vel 76 mutentur in aliud; qui transitus substantialis est; sed transibunt secundum exteriores qualitates, ut jam dictum est.
 
 
-[0327B] {#pl.210.0327b}
+[327B] {#pl.210.327b}
 Quod autem Christus ait: In resurrectione non nubent neque nubentur (Matth. XXII) , non est sic intelligendum, quod sancti futuri non sint corporales, sed solum spirituales, sed ratione incorruptionis hoc intelligendum est, 77 omni relegata corruptione; non enim in corporibus sanctorum poterit esse aliqua corruptio, vel veneris 78 vel vulneris vel alterius passionis.
 
 
-[0327C] {#pl.210.0327c}
+[327C] {#pl.210.327c}
 Rationibus etiam ita respondemus: Dicimus quod caro ex sui natura non sit prona ad malum, sed potius ex sui infirmitate, quam contraxit ex peccato Adae. Ante peccatum enim Adae, caro non pugnabat adversus spiritum, nec spiritus contra carnem. Ergo in die judicii caro resurget in sui substantia, non in sui circumstantia; ipsa enim corruptio quae impellit ad peccandum, non resurget.
 Ad sequentem objectionem, dicimus, quod ille qui omnia creavit ex nihilo, et, corpus humanum plasmavit de limo, corpus incineratum in pristinum, imo in meliorem statum potest reformare; sicut figulus ollam male formatam et fractam, reducit in terram, et eamdem ex eadem materia reformat in statum meliorem. Argentarius etiam ex terra immunda et foeda, multiplici decoctione elicit argentum, non mutata tamen terrae materia. Sic generalis ignis purgabit terram et aera. Summus vero artifex sua auctoritate in meliorem statum reformabit humana corpora. Dicimus etiam quod illud singulare corpus quod est incineratum, resuscitabitur, quia et materia corporis remanet, et substantia ipsius. Quamvis enim corpus humanum exuat humanam effigiem, tamen non desit esse substantiale corpus 79 nec aliud substantialium quae ad corpus pertinent amittit 80 . Et ita, illud singulare corpus in die judicii glorificabitur, et humanam recipiet effigiem, quod modo redactum est in cinerem; cum nec materia pereat nec substantia. Similitudo autem quae affertur de albedine, non valet, albedo enim omnino desinit esse, quia ipsa nec materiam habet nec formam, nec in materia remanet nec in forma. De grano autem mortificato in terra, dicimus, quod ex illo diversa producuntur grana, non unum quod sit illud; nec substantia grani tota transit in substantiam alterius grani, sed partim in substantiam aristae, partim in substantiam stipulae, partim in substantiam folliculorum et radicum, sed totum illud corpus humanum quod incineratum est, erit illud totale corpus quod in die judicii resurget. Totum dico, secundum veritatem humanae naturae.
 
 ### 220 CAPUT XXVII. Responsio haereticorum, qui dicunt quod anima perit cum corpore.
 
 
-[0328B] {#pl.210.0328b}
+[328B] {#pl.210.328b}
 220
 CAPUT XXVII. Responsio haereticorum, qui dicunt quod anima perit cum corpore.
 Hi autem volunt dicere, ideo resurrectionem non futuram, quia anima perit cum corpore, sicut nostri temporis multi falsi Christiani, imo haeretici dicunt. Multae rationes et auctoritates eis contradicunt; quamvis errorem suum auctoritatibus et rationibus conentur asserere. Ait enim, ut inquiunt, Salomon: Unus est interitus hominis et jumentorum, et aequa utriusque conditio (Eccle. III) . Sicut homo moritur, ita et ipsa moriuntur.
 
 
-[0328C] {#pl.210.0328c}
+[328C] {#pl.210.328c}
 Hic videtur velle Salomon, quod totaliter perit homo sicut jumentum: unde sicut in bruto anima perit cum corpore, ita in homine pereat. Moyses etiam dicit animam esse in sanguine; et sic videtur, quod pereunte sanguine, pereat anima; et quod existentia sanguinis sit existentia animae. Alia etiam auctoritas dicit, quod: Spiritus hominis est vadens, et non rediens (Psal. LXXVII) , vadens in morte, et non rediens ad vitam 81 .
 Rationibus idem probatur hoc modo: Spiritus bruti animalis, aut corporalis est aut incorporalis 82 . Si incorporalis est, sicut spiritus humanus, qua ratione perit cum corpore, et non spiritus hominis? Qua enim ratione aut vi conservabitur potius anima humana in corpore, quam anima bruti 83 ? Quod autem spiritus bruti incorporeus 84 sit, multipliciter probatur; hoc genus substantia dividitur in haec duo genera, corpus et spiritus; haec autem differentia, corporeum, adjuncta huic generi, substantia, faciet hoc genus, corpus: similiter, haec differentia, incorporeum, adjuncta huic generi, substantia, faciet hoc genus, spiritus 85 . Igitur, cum haec differentia, incorporea, sit constitutiva hujus generis, spiritus, omnis spiritus incorporeus est. Ergo spiritus bruti non est spiritus aut incorporeus est. Quod autem spiritus sit, sic probatur; habet omnes vires spiritus, ut potentiam percipiendi sensibilia, potentiam imaginandi; quae potentiae et a spiritu sunt, et in spiritu sunt.
 
 
-[0329A] {#pl.210.0329a}
+[329A] {#pl.210.329a}
 Boetius etiam hanc ponit divisionem spirituum, alius rationalis, et alius irrationalis; et sic spiritus bruti est species generis, spiritus 86 . Quis enim spiritus est irrationalis nisi spiritus bruti? Igitur incorporeus est. Item, omne corpus habet qualitates perceptibiles aliquo sensu, sed qualitates animae non sunt tales; ergo anima non est corpus. Item, corpus subjacet sensui vel sensibus, non autem sic anima. Item, omne corpus animatum vel inanimatum est; si autem est animatum, tunc ab aliqua alia anima est, sic est anima habens animam, et ita in infinitum. Si autem corpus est inanimatum, ergo non vivificat, nam quod non vivit, vivificare non potest. Item si brutum animal constat ex spiritu qui sit corpus in suo proprio corpore, illa duo corpora ad quem communem tertium copulantur 87 ? Item, spiritus bruti totus est in singulis partibus corporis, sicut spiritus hominis, ergo incorporeus est; hoc enim incorporei est, et non corporei. Alio etiam modo probatur animam hominis perire cum corpore: sicut post mortem bruti nullum apparet vestigium animae, ita post mortem hominis, nullum vestigium animae remanet.
 
 ### 221 CAPUT XXVIII. Solutio ad praedictas auctoritates et rationes, ostenditur quod anima non perit cum corpore.
 
 
-[0329C] {#pl.210.0329c}
+[329C] {#pl.210.329c}
 221
 CAPUT XXVIII. Solutio ad praedictas auctoritates et rationes, ostenditur quod anima non perit cum corpore.
 Contra praedictas auctoritates, hanc damus solutionem: Quod Salomon ait: Unum esse interitum hominis et jumenti (Eccle. III) , referendum est ad spiritum physicum, non ad spiritum rationalem.
 Est namque in homine duplex spiritus, spiritus rationalis et incorporeus, qui non perit cum corpore; et alius qui dicitur physicus sive naturalis, quo mediante anima rationalis unitur corpori, et hic spiritus est subtilior aere, et etiam igne 88 , quo mediante fit sensus et imaginatio: et ille perit cum corpore. Talis spiritus naturalis est in corpore bruti animantis, et illud vegetat, et perit pereunte corpore. Et secundum hoc ait Salomon, quod unus est interitus hominis et jumentorum, quantum ad corpus et spiritum physicum 89 . Quod autem anima dicitur esse in sanguine, non ad animam referendum est, sed ad vitam animalem 90 , hic enim sumitur hoc nomen, anima, in designatione vitae temporalis, quae penes sanguinem consistit. Unde et in Evangelio legitur: Majorem charitatem nemo habet, quam ut animam suam ponat quis pro amicis suis (Joan. XV) 91 . Quod autem dicitur: Spiritus hominis vadens et non rediens (Psal. LXXVII) , sic intelligendum est, vadens in peccatum per se, et non rediens ad bonum per se.
 
 
-[0330A] {#pl.210.0330a}
+[330A] {#pl.210.330a}
 Rationibus ita respondemus: Dicimus quod spiritus bruti animalis corporeus est et penes corporalitatem corruptio; spiritus vero rationalis qui est in homine, incorporeus est, et ideo incorruptibilis, quia penes incorporeitatem incorruptio, sicut in sequentibus ostendetur. Quod autem spiritus bruti animalis sit corporeus, multipliciter probatur; ut naturalis testatur ratio, spiritus bruti animalis originem habet ex secunda digestione quae sit in hepate, et nihil aliud est quam tenuis fumus qui ex illa digestione nascitur, qui dicitur naturalis in hepate, vitalis in corde, animalis in capite. Praeterea, eo 92 mediante, anima rationalis unitur corpori hominis. Oportet ergo quod spiritus ille habeat aliquam affinitatem cum anima rationali, quoad subtilitatem scilicet et agilitatem, cum corpore, corporeitatem 93 . Praeterea, ad spiritum incorporeum propter subtilitatem et perspicacitatem, pertinent quinque potentiae, ut, sensus, imaginatio, ratio, intellectus et intelligentia. In spiritu vero bruti 94 , non habent locum nisi duae potentiae, quae circa corporalia versantur 95 . Videtur ergo quod et ipse spiritus sit corporalis, cum in eo non vigeant nisi potentiae percipiendi corporalia. Item, si duo spiritus incorporei sint in corpore hominis 96 , videtur quod corpus sit animatum duabus animabus, vel quod alter superfluat spiritus.
 
 
-[0330C] {#pl.210.0330c}
+[330C] {#pl.210.330c}
 Dicimus etiam quod alia significatione illud quod vegetat corpus bruti dicitur spiritus, scilicet a spiratione, in corporea subjecta; in incorporea autem substantia dicitur spiritus a spiritualitate, quia spiritualis naturae est. Spiritus vero bruti dicitur spiritus, quia est spirantis naturae, quia brutum animal facit spirare. Vegetabile etiam, quo corpus bruti vegetatur, sub hoc genere spiritus continetur, quia spiritualis naturae non est; et quamvis quaedam potentiae spiritus conveniant illi vegetabili, non tamen sequitur 222 quod idem sit spiritus. Sic multae proprietates bruti animalis conveniunt homini, ut grossibilitas, mortalitas, etc., non tamen ideo brutum animal est homo, vel humanae naturae est.
 
 
-[0331A] {#pl.210.0331a}
+[331A] {#pl.210.331a}
 Cum autem Boetius hanc ponit divisionem spirituum, ut alius sit rationalis, alius irrationalis, non sumit hoc nomen, spiritus, in designatione spiritualis naturae, sed potius, vegetabilis, quae facit spirare, ut sit sensus: Spirituum, id est vegetabilium spirare facientium; alius rationalis, alius irrationalis est. Potest etiam illud vegetabile quod vegetat corpus bruti, dici spiritus, comparative, respectu grossiorum 97 corporum, quia subtilius corpus est quam quaedam alia animata corpora. Unde aer solet dici spiritus, et quaedam consonantes dicuntur mutae, non quia nullum faciant sonum, sed quia minorem quam vocales et semivocales.
 
 
-[0331B] {#pl.210.0331b}
+[331B] {#pl.210.331b}
 Ad sequentem objectionem, dicimus quod spiritus bruti habet qualitates sensu perceptibiles in sui natura, sed tantae est subtilitatis quod sensus perceptionem subterfugit, sicut aer.
 Cum ergo aere subtilior sit, non est mirum si ipse non ostenditur 98 , etsi ipse sensibus non subjacet actualiter, tamen natura sensibilis est 99 . Et sicut sensus deficit circa maxima et minima, ita circa minus subtilia 100 . Quod autem omne corpus dicitur animatum vel inanimatum, falsum est; lapis enim nec est animatus, nec inanimatus. Illa namque corpora dicuntur inanimata quae naturaliter possunt animari, et quibus debetur animatio, etsi non animantur. Dicimus ergo quod spiritus bruti, etsi corpus sit, nec animatus est nec inanimatus. Vel dicere possumus quod omne corpus est animatum vel inanimatum, et quod spiritus bruti est corpus inanimatum, animans tamen aliud corpus, nimirum corpus bruti. Quamvis autem duo corpora conveniant in constitutione bruti, non est tamen necesse ut copulentur ad communem terminum 101 ; hoc enim convenit partibus continuis. Spiritus autem bruti physicus venit in constitutionem bruti animalis per infusionem, vel per unionem, et non per continuationem. Spiritus etiam bruti non est totus in singulis partibus, sed secundum diversas sui partes in diversis.
 
 
-[0331C] {#pl.210.0331c}
+[331C] {#pl.210.331c}
 Dicimus etiam quod multa vestigia remaneant animae rationalis. Legitur enim in sacris Scripturis animas post mortem apparuisse multis (Matth. XXVII) . Et Christus in Evangelio ait quod anima Lazari post mortem delata est ab angelis in sinum Abrahae; dives vero, id est anima divitis sepulta est in inferno (Luc. XVI) .
 
 ### CAPUT XXIX. Quibus auctoritatibus theologorum probatur quod anima humana sit immortalis.
 
 
-[0331D] {#pl.210.0331d}
+[331D] {#pl.210.331d}
 CAPUT XXIX. Quibus auctoritatibus theologorum probatur quod anima humana sit immortalis.
 
 
-[0332A] {#pl.210.0332a}
+[332A] {#pl.210.332a}
 Quod autem humana anima sit immortalis, tam auctoritatibus theologorum et philosophorum, quam etiam rationibus probatur, ut supra diximus. Christus in Evangelio contra Sadducaeos probans animam non perire cum corpore, ait: Non legistis: Ego sum Deus Abraham, Deus Isaac et Deus Jacob, Deus vivorum et non mortuorum (Marc. XII) . Malis etiam in die judicii, ut idem protestatur, dicetur: Ite, maledicti, in ignem aeternum (Matth. XXV) . Illi quibus hoc dicetur, punientur in anima et corpore, et aeternaliter. Ergo anima est superstes post mortem. Paulus etiam ait, quod sancti rapientur obviam Christo in aera, et sic semper cum Domino erunt (I Thess. IV) . Et Joannes in Evangelio ait: Et procedent qui bona fecerunt in resurrectionem vitae; qui vero mala egerunt, in resurrectionem judicii (Joan. V)
 
 ### 223 CAPUT XXX. Quibus auctoritatibus gentilium philosophorum probatur quod anima humana sit immortalis.
 
 
-[0332B] {#pl.210.0332b}
+[332B] {#pl.210.332b}
 223
 CAPUT XXX. Quibus auctoritatibus gentilium philosophorum probatur quod anima humana sit immortalis.
 Et quia fere quaelibet summula 102 Novi Testamenti hoc clamat, ad auctoritates gentilium philosophorum stylum vertamus, ut erubescant Christiani illam veritatem diffiteri 103 , quam confessi sunt philosophi gentiles.
@@ -435,55 +434,55 @@ Ait Mercurius in Asclepia: Omnis enim immortalis est anima 104 . In Aphorismis e
 ### CAPUT XXXI. Quibus rationibus probatur quod anima humana sit immortalis.
 
 
-[0333A] {#pl.210.0333a}
+[333A] {#pl.210.333a}
 CAPUT XXXI. Quibus rationibus probatur quod anima humana sit immortalis.
 Quidquid corrumpitur, aut corrumpitur ex dissonantia partium, ut corpus, aut fluxu materiei, ut proprietas. Omnis enim proprietas in se immutabilis est, quod autem desinat, ex fluxu materiei in qua est, habetur. Unde Boetius in prologo super Arithmeticam 109 ait: Sapientia est speculatio 110 earum rerum qui sui immutabilem sortiuntur substantiam, id est proprietatem: anima autem non est substantia corporea. Ergo ex substantia partium corrumpi non potest, quia simplex est, proprietas autem sine forma non est, quia substantia est, et ex fluxu materiei corrumpi non potest, quia in materia non est. Ergo incorruptibilis est. Quod autem incorporea sit, multiplici ratione probatur, verbi gratia, hoc genus, spiritus, continet sub se has species, animam et angelum. Ergo angelus incorporeus non est, vel anima est etiam incorporea. Item, anima non suscipit dimensiones corporis; ergo corporea non est. Item anima vel a se, vel ab alio habet, comprehendere spiritualia et incorporea, sed non ab alio; ergo a se, et ex propria vi; ergo spiritualis est et incorporea, quod enim homo incorporea percipit, non habet ex se, sed ex anima.
 
 
-[0333C] {#pl.210.0333c}
+[333C] {#pl.210.333c}
 Praeterea quae corporea voluntate moventur et sensitiva, non habent ex 224 hoc quod sunt corpora, quia si hoc esset, omnia corpora convenirent in hoc. Item, si ipsa corpora habent sentire et movere ex seipsis, tunc sunt ipsa causa sui motus et sensus. Et si hoc esset, nunquam quiescerent a voluntario motu; quandiu enim causa est secundum quod est causa, nunquam cessat effectus? ergo corpus non habet moveri a voluntario motu et sensu, sed movetur ab anima, ergo anima est incorporea 111 . Item nullum corpus aliquid agit ex hoc quod est corpus, alioquin ageret illud. Sed multae sunt actiones corporis, nullam igitur earum agit corpus ex hoc quod est corpus, sed omnis actio agente, quia non est res per se existens. Ergo aliud praeter corpus, est causa actionum corporis. Item, corpora sunt continua et composita ex partibus, continuatio autem non fit nisi per motum partium compositi, et per retractionem aliarum ab aliis, et per uniuscujusque earum in suo loco retentionem. Sed non est ex partibus, se conjungi 112 , cum earum potius sit natura, ire in diversas partes. Necesse est igitur ut sit ibi in essentia, praeter corpus, quae id faciat. Item, possumus intelligere, id quod vegetat corpus 113 , non intellecta corporeitate. Ergo non est corpus, si enim substantialiter esset corpus, sine corporeitate intelligi non posset. Ex praedictis patet animam esse incorpoream et ita incorruptibilem, quia si anima est incorporea, est sicut angelus, qua ratione anima est immortalis, et anima. Item, ad idem probandum possumus uti ea insinuatione qua usus est quidam religiosus contra philosophum 114 qui negabat animam esse immortalem. Ait enim: Aut anima est mortalis, aut immortalis: Si mortalis est anima, et credis eam esse immortalem, nullum tibi inde provenit incommodum; si autem est immortalis, et credis eam esse mortalem, aliquod potest tibi inde provenire incommodum. Ergo melius est ut credatur immortalis quam mortalis. Quia, ut ait Aristoteles, in libro De eligendis duobus propositis, si istius est consecutivum malum, et illius est consecutivum bonum, magis est illud eligendum cujus est consecutivum bonum, quam aliud cujus est consecutivum malum. Item in Aphorismis de essentia summae bonitatis, legitur, quod res destructibiles 115 sunt ex corporeitate, non ex incorporeitate. Item, exsufflabimus omnia merita sanctorum tam Veteris quam Novi Testamenti, si dicamus meritis eorum post mortem nulla esse reddenda praemia. Quia si hoc esset, testante Apostolo, sancti miserabiliores essent omni creatura (I Cor. XV) .
 
 ### CAPUT XXXII. Quibus auctoritatibus et rationibus probatur quod Christus vere fuerit Filius Dei.
 
 
-[0334C] {#pl.210.0334c}
+[334C] {#pl.210.334c}
 CAPUT XXXII. Quibus auctoritatibus et rationibus probatur quod Christus vere fuerit Filius Dei.
 Patet ex praemissis Christum veram carnem assumpsisse, et verum hominem fuisse, vere passum resurrexisse a mortuis, veram futuram mortuorum resurrectionem, et in propria carne. Propter praedictas rationes dicunt quidam haeretici Christum veram quidem carnem habuisse, sed Filium Dei non fuisse: absurdum enim judicant asserere Filium Dei assumpsisse carnem. Sed, quod Christus vere Filius Dei fuerit, et auctoritas clamat, et ratio. Ait enim Christus: Ego et Pater unum sumus (Joan. X) . Sed absit Christum mentitum fuisse! Ergo vel Pater non erat Deus, vel Christus erat Deus. Sed Deum vocat Patrem suum, ergo ipse erat Filius Dei. Erubescant ergo haeretici hoc diffiteri 116 quod daemones etiam coacti sunt confiteri dicentes: Jesu Fili Dei vivi, utquid venisti ante tempus torquere nos? (Matth. VIII.) Et Joannes evangelista clamat eum esse Deum dicens: Et Deus erat Verbum (Joan. I) . Et Paulus in Epistola ad Hebraeos, ait de Christo: Qui cum sit splendor gloriae, et figura substantiae ejus (Hebr. I) . Item Joannes in Epistola canonica: Tres sunt qui testimonium 225 dant in coelo, Pater, Verbum, et Spiritus Sanctus, et hi tres unum sunt. Et tres sunt qui testimonium dant in terra, spiritus, aqua, et sanguis (Joan. V) . Hic insinuat Joannes Christum verum fuisse hominem, et verum Deum et verum Dei Filium. Item per opera miraculosa quae ipse fecit, quae nemo alius facere potuit, probari potest, ipsum necessario fuisse Deum. Unde et ipse ad Judaeos ait: Si verbis non creditis, operibus credite (Joan. X) . Item ipse ait: Satanam se vidisse de coelo cadentem tanquam fulgur (Luc. X) . Sed hoc factum est in mundi initio. Ergo Christus fuit in initio mundi: sed tunc non fuit homo, vel alia creatura, ergo Creator. Item ipse ait: Antequam Abraham fieret, ego sum (Joan. VIII) . Item Joannes ait per ipsum esse factam omnem creaturam, ergo non est pura creatura, per quem facta est omnis creatura.
 
 ### CAPUT XXXIII. Opinio quorumdam haereticorum, qui dicunt quod Christus assumpsit corpus coeleste, et quod beata Maria in coelo fuit creata, et quod nec patrem nec matrem habuit.
 
 
-[0335B] {#pl.210.0335b}
+[335B] {#pl.210.335b}
 CAPUT XXXIII. Opinio quorumdam haereticorum, qui dicunt quod Christus assumpsit corpus coeleste, et quod beata Maria in coelo fuit creata, et quod nec patrem nec matrem habuit.
 Alii vero haeretici dogmatizant Christum corpus coeleste assumpsisse, et beatam Virginem in coelo creatam fuisse, et de coelesti natura; et ita Christum de beata Virgine carnem coelestem assumpsisse: quod variis modis probare conantur. Ait Apostolus: Qui de terra, terrenus est, qui de coelo coelestis (I Cor. XV) . Hic videtur insinuare Apostolus quod sicut corpus Adae de terra plasmatum, ita corpus Christi de coelo formatum sit. Unde dicunt illum coelestem hanc substantiam in monte Thabor discipulis ostendisse, quando transfiguratus est (Matth. XVII) . Hoc etiam affirmant, quod in nulla canonica Scriptura invenitur, beatam Virginem patrem vel matrem habuisse.
 
 
-[0335C] {#pl.210.0335c}
+[335C] {#pl.210.335c}
 Et quia Christus tam subtilem naturam assumpsit, de clauso utero exire potuit, et etiam super mare siccis pedibus ambulare potuit. Propter hoc, dicunt Christum non comedisse: non enim coelestis natura alimonia indigebat: potius enim natura spiritualis erat quam animalis.
 
 ### CAPUT XXXIV. Solutio praemissorum, quod Christus vere carnem humanam assumpserit, et quod B. Maria patrem et matrem habuerit.
 CAPUT XXXIV. Solutio praemissorum, quod Christus vere carnem humanam assumpserit, et quod B. Maria patrem et matrem habuerit.
 
 
-[0335D] {#pl.210.0335d}
+[335D] {#pl.210.335d}
 Praedictis respondentes, dicimus quod Christus vere fuit coelestis, quia coelestem vitam ducens; coelestis, quia coelitus natus: coelestis, quia Deus. Nec ideo 117 fuisse dicitur de coelo, quia de coelesti substantia corpus acceperit; sed quia de coelo descendit, id est de immensitate Patris, et coelesti ejus natura egrediens, in mundum venit.
 Adam vero de terra vere plasmatus, et vere terrenus, quia terrenis intentus 118 . Quod autem immensitas Patris vel ipsius natura dicatur coelum frequenter in sacra Scriptura reperitur. Ut ibi: Qui de terra est, de terra loquitur; qui de coelo venit, super omnes est (Joan. III) . Et Joannes: Tres sunt qui testimonium dant in coelo (Joan. V) , id est coelesti naturae Christi, id est divinae. Et alibi: Nemo ascendit in coelum, nisi qui descendit de coelo (Joan. III) . Et, ut supra dictum est, ostendit illam humanae carnis glorificationem 119 , quam sancti cum Christo sunt habituri. Si coelestem naturam assumpsit, quomodo in illa passus? quomodo crucifixus? Praeterea, si in monte Thabor coelestem naturam ostendit quam in se habebat, quomodo antea velaverat, vel velaturus erat? 226 carne nostra, vel non? Si carne nostra, ergo duplicem naturam habuit, coelestem et humanam. Si non carne nostra, qua alia substantia? Si nulla alia, quare non apparebat coelestis natura?
 
 
-[0336B] {#pl.210.0336b}
+[336B] {#pl.210.336b}
 Quod autem B. Virgo patrem et matrem habuit, et ita nostrae naturae fuerit, ex sacra Scriptura manifestum est. Ait enim angelus ad Mariam: Ecce Elizabeth cognata tua, et ipsa concepit filium in senectute sua (Luc. I) . Ergo si beata Maria cognatam habuit, vel ex parte patris, vel ex parte matris cognata 120 ejus fuit. Item in Joanne legitur: Erat autem juxta crucem mater Jesu, et Maria soror matris ejus, et Maria Cleophae (Joan. XIX) . Eadem ratione qua sororem habuit, verum est patrem et matrem habuisse. Alibi etiam in Evangelio fit mentio de sororibus Mariae matris Jesu (Matth. XV) . Praeterea, Jacobus filius Alphaei, dicitur frater Domini, id est, cognatus, quia mater ejus et Mater Jesu erant sorores. In Epistola etiam Pauli ad Romanos, habetur: Qui factus est ei ex semine David secundum carnem (Rom. I) . Si Christus descendit e semine secundum carnem, et non descendit nisi mediante beata Virgine; ergo gloriosa Virgo fuit de semine David; et fuit nostrae naturae, non coelestis.
 
 
-[0336C] {#pl.210.0336c}
+[336C] {#pl.210.336c}
 Si dicant David habuisse duos filios, unum bonum, et alium malum, et de bono per Mariam Christum descendisse, non minus erit evidens Mariam de Davide descendisse, et ita aut beata Maria nostrae naturae fuit, aut David, sicut ipsa, coelestem naturam habuit, et similiter illi qui de David descenderunt.
 
 
-[0336D] {#pl.210.0336d}
+[336D] {#pl.210.336d}
 Quod autem de David qui fuit homicida et adulter, Christus secundum carnem descendit, manifeste ostendit Paulus in Epistola ad Romanos, dicens: Solus Deus verax, omnis homo mendax, sicut scriptum est: Tibi soli peccavi, et malum coram te feci, etc. (Rom. III.)
 In his verbis ostendit Apostolus Deum veracem esse in promissis, quia quamvis David peccaverit in homicidio et adulterio, tamen voluit Deus implere quod ipsi promisit, quod de semine ejus nasceretur Christus, quod et factum est, quia peccatum David dimisit, et de semine ejus descendit Christus.
 
 
-[0337A] {#pl.210.0337a}
+[337A] {#pl.210.337a}
 Quod autem de clauso utero Christus exivit, non fuit ex subtilitate naturae, sed potius factum est miraculose, sicut et supra dictum est. Similiter, quod siccis pedibus supra mare ambulavit. Quia qui omnia fecit ex nihilo, exire potuit clauso utero et super mare ambulare sicco pede.
 Quod autem Christus comederit, superius satis diligenter probatum est.
 Praeterea, cum Christus legatur multos suscitasse, probabile est quod ejus fuit creare, cujus fuit suscitare. Haec omnia inconvenientia sequuntur illos, qui dicunt esse duo rerum principia. Praeterea, si quis hoc confitetur, tenetur concedere quod ipse sit servus diaboli, et quod teneatur obedire diabolo, et facere voluntatem ejus, et non voluntatem Dei.
@@ -491,110 +490,110 @@ Praeterea, cum Christus legatur multos suscitasse, probabile est quod ejus fuit 
 ### CAPUT XXXV. Quibus auctoritatibus et rationibus conentur probare haeretici quod lex Mosaica data sit a diabolo.
 
 
-[0337B] {#pl.210.0337b}
+[337B] {#pl.210.337b}
 CAPUT XXXV. Quibus auctoritatibus et rationibus conentur probare haeretici quod lex Mosaica data sit a diabolo.
 Nunc ad secundum haereseos articulum transeamus. Praefati religionis Christianae hostes asserunt a principe tenebrarum, id est a deo maligno legem Mosaicam esse datam; a principe vero lucis, id est a Deo benigno, legem evangelicam, ut sicut duo principia rerum, ita ab eis duo sint tradita Testamenta. Quod autem dator Veteris Testamenti malignus fuit, multipliciter volunt asserere, ut hoc modo: Malignus fuit qui colligentem ligna in Sabbato, sine omni misericordia lapidari praecepit (Num. XV) . Item, quomodo bonus esse potuit, qui in multis homicidium exercuit 121 ? Item, quae justitia fuit, quod David homicidae, 227 perjuro, adultero, superbo pepercit (II Reg. XII) , et Saul quia regem Amalechitarum ad vitam servaverat, reprobavit (I Reg. XV) ? Item, lex Mosaica, lex mortis, lex peccati dicitur; ergo mala fuit 122 . Item Apostolus ait: Lex subintravit ut abundaret delictum (Rom. V) . Et alibi ait quod lex neminem ducit ad perfectionem (Hebr. VII) 123 . Item, si lex Mosaica bona, quare deleta? Item, si aliquis legem Mosaicam observaret, mortaliter peccaret, ergo lex Mosaica modo mala est. Ergo et mala fuit, vel ea quae fuit bona, incepit esse mala.
 
 ### CAPUT XXXVI. Praedictarum auctoritatum et rationum infirmatio; et quod lex Mosaica a Deo benigno data sit.
 
 
-[0337D] {#pl.210.0337d}
+[337D] {#pl.210.337d}
 CAPUT XXXVI. Praedictarum auctoritatum et rationum infirmatio; et quod lex Mosaica a Deo benigno data sit.
 Ad haec dicimus quod quamvis Deus omnipotens veteris legis fuerit institutor, non ideo injustus fuit, quod colligentem ligna in Sabbato lapidari praeceperit: sed hoc ideo jussit, ut refrenaret superbiam filiorum Israel, qui dicebant: Non deest qui impleat, sed deest qui jubeat: et ut cognoscentes infirmitatem suam in honore legis, non de se praesumerent, ad gratiam Dei consurgerent. Dicimus etiam quod Dei justitia multos occidit, qui ita erant durae cervicis, quod nullo modo corrigi poterant. Rationaliter ergo puniti sunt, ut poena quorumdam esset metus aliorum. Et etiam ad nostram instructionem, ut sciamus 124 nos gravius esse puniendos, qui gratiam Christi accepimus, si erraverimus, quam illos. Attestante namque Apostolo: Omnia quae in Veteri Testamento scripta sunt, ad nostram doctrinam scripta sunt (Rom. XV) . Multi etiam illorum qui puniti sunt temporaliter, ad hoc temporali poena puniti sunt, ut aeternaliter non punirentur.
 
 
-[0338A] {#pl.210.0338a}
+[338A] {#pl.210.338a}
 In hoc misericorditer etiam Deus egit cum eis, quod citius de medio rapti sunt, quia, si diutius viverent, magis peccarent, et sic gravius punirentur. Dicimus etiam, insanum esse de Dei judiciis disputare.
 
 
-[0338B] {#pl.210.0338b}
+[338B] {#pl.210.338b}
 Praeterea, David de peccatis suis poenituit, et ideo Deus ei pepercit: in hoc ergo misericors fuit. Saul vero, quanto magis peccabat, tanto magis contra Deum superbiebat, et de die in diem in majus peccatum descendebat.
 Lex Mosaica non dicitur lex peccati, vel mortis, quod esset efficiens causa peccati, vel efficiens causa mortis temporalis vel aeternae, sed quia fuit occasio peccati, vel mortis, quia Nitimur in vetitum semper, cupimusque negata 125 . (OVID. Amor., III, IV, 17.) Concupiscentia enim aliquantulum sopita erat, per legis traditionem magis excitata fuit, et contra 126 legis traditionem incanduit, et ita lex peccati occasio fuit, non tamen ideo vituperanda est, sed potius hominis concupiscentia. Lex enim data est a bono, et non a malo. Sicut medicina, quae datur isti aegroto ad bonum, et non ad malum, si aegrotus inobediens fuerit, erit in perniciem, non in salutem: non tamen ideo medicina vituperanda est, sed hominis inobedientia.
 
 
-[0338C] {#pl.210.0338c}
+[338C] {#pl.210.338c}
 Similiter dicebatur lex mortis, quia praecipiebat transgressorem temporaliter puniri, et juste; vel si non puniebatur pro transgressione legis, puniebatur aeternaliter. Eadem ratione dicit Apostolus: Lex subintravit, ut abundaret delictum (Rom. V) . Ipsa enim lex manifestavit peccatum, quia ante legis traditionem, quaedam peccata putabantur non esse peccata, vel non putabantur tanta esse 228 quanta erant. Ideo dicitur quod lex neminem duxerit ad perfectum, quia bonum opus quod erat in homine ex legis observatione, in morte hominis non perficiebatur, quia praemium non consequebatur; meritum enim perfici 127 , nihil aliud est quam praemium consequi. Tempore enim veteris legis qui decedebat, propter legis observationem non consequebatur aeternam remunerationem, quia clausa erat janua paradisi, et ante eam rhomphaea posita. Dicimus etiam quod lex non est deleta quia mala, sed minus bona; minus enim bona, magis bonis cedere debent. Praeterea, lex vetus erat promissionis, lex evangelica solutionis. Soluto ergo promisso, debet cessare promissio; et veniente veritate, debet umbra cessare. Dicimus etiam quod lex ad tempus data est, non ad permanendum; ergo, quia venit veritas, cessat umbra. Non ideo tamen aliquis peccaret, qui legem observaret, quia lex mala esset, sed quia lex vetus modo locum non habet.
 
 
-[0339A] {#pl.210.0339a}
+[339A] {#pl.210.339a}
 Quod autem lex Mosaica bona fuit, et a Deo data, cum auctoritatibus clamant rationes. Ait namque Apostolus: Lex quidem bona, justa, et sancta (Rom. VII) . Idem in principio Epistolae ad Romanos: Paulus servus Jesu Christi, vocatus apostolus, segregatus in Evangelium Dei, quod ante promiserat per prophetas suos in Scripturis sanctis de Filio suo, qui factus est ei ex semine David secundum carnem (Rom. I) . Ecce Scripturas Veteris Testamenti vocat sanctas; et sic Scripturae Veteris Testamenti bonae sunt, et a bono Deo editae. Item, idem ait in Epistola ad Hebraeos: Multifarie multisque modis olim Deus loquens patribus in prophetis, novissime diebus istis locutus est nobis in Filio, quem constituit haeredem universorum, per quem fecit et saecula (Hebr. I) . Hic insinuat Apostolus Deum Patrem locutum fuisse in prophetis a simili in Moyse: et sic innuit Scripturas Veteris Testamenti a Deo Patre esse editas. Item in Matthaeo legitur: Non veni legem solvere, sed adimplere. Amen dico vobis, donec transeat coelum et terra, iota unum, aut unus apex non praeteribit a lege, donec omnia fiant (Matth. V) . Et alibi: Omnia quae vultis ut faciant vobis homines, et vos facite illis, haec est enim lex et prophetae (Marc. VII) . Et alibi: Ecce unus accedens ait illi: Magister bone, quid faciam ut habeam vitam aeternam? Et ait illi: Quid me interrogas de bono? Unus est enim bonus, Deus. Si autem vis ad vitam ingredi, serva mandata. Dicit illi: Quae? Jesus autem dixit: Non homicidium facies: Non adulterabis: Non furtum facies: Non falsum testimonium dices: Honora patrem et matrem tuam: Dilige proximum tuum sicut teipsum (Matth. XIX) . Item in Actibus apostolorum, introducitur Paulus loquens in hunc modum: Viri Israelitae, et qui timetis Deum, audite: Deus plebis Israel, elegit patres nostros, et plebem exaltavit ut essent incolae Aegypti, et in brachio excelso eduxit eos ex ea (Act. XIII) .
 
 
-[0339D] {#pl.210.0339d}
+[339D] {#pl.210.339d}
 Item Stephanus in Actibus apostolorum: Facta est ad Moysen vox Domini dicens: Ego sum Deus patrum tuorum, Deus Abraham, Deus Isaac, et Deus Jacob (Act. VII) . Item Petrus ait: Hoc primum intelligentes quod omnis Scripturae prophetia propria interpretatione non fit 128 : non enim voluntate humana alluta est aliquando prophetia, sed Spiritu sancto inspirati, locuti sunt sancti Dei homines (II Petr. I) . Item Petrus: Habemus firmiorem propheticum sermonem, cui bene facitis attendentes quasi lucernae lucenti in caliginoso loco (ibid.) . Item: Omnis Scriptura divinitus inspirata, utilis est ad docendum, ad corripiendum, ad erudiendum, ut perfectus sit homo Dei ad omne opus bonum instructus (II Tim. III) . Et Petrus de Joele inducit testimonium dicens: Erit in novissimis diebus, effundam de spiritu meo super omnem carnem, prophetabunt filii vestri et filiae vestrae (Act. II) . Et Dominus in Evangelio ait: Non in solo pane vivit homo, sed in omni verbo quod procedit de ore Dei (Matth. IV) . Item: Si crederetis Moysi, crederetis forsitan et mihi, de me enim scripsit: quod si litteris illius non creditis, quomodo verbis meis 229 credetis? (Joan. V.) Item: Habent Moysen et prophetas, audiant illos. Si Moysen et prophetas non audierint, neque si quis ex mortuis resurrexerit, credent (Luc. XVI) . Sed Christus resurrexit a mortuis; ergo qui non audit Moysen et prophetas, non credit Christo, si verum sit illud evangelicum, quod impossibile est, non est verum. Item: Incipiens a Moyse et omnibus prophetis (Luc. XXIV) . Item: O stulti et tardi corde ad credendum in omnibus quae locuti sunt prophetae (ibid.) . Item: Oportet impleri omnia quae scripta sunt de me in lege, et prophetis, et psalmis (ibid.) . Item in Evangelio: Quem scripsit Moyses et prophetae, invenimus Jesum a Nazareth (Joan. I) . Item Lucas: Postquam impleti sunt dies purgationis Mariae secundum legem Moysi, tulerunt puerum Jesum in Jerusalem, ut sisterent eum Domino, sicut scriptum est in lege Domini (Luc. II) .
 
 
-[0340C] {#pl.210.0340c}
+[340C] {#pl.210.340c}
 Ecce habes legem Moysi legem Domini: ergo qui contradicit legi Moysi, contradicit Domino. Item Paulus: Maledictus omnis qui non permanserit in omnibus quae scripta sunt in libro legis, ut faciat ea (Gal. III) . Item Paulus: Spiritum nolite exstinguere, prophetiam nolite spernere (I Thessal. V) . Et Petrus in Actibus apostolorum: Huic omnes prophetae testimonium perhibent, remissionem peccatorum accipere per nomen ejus, omnes qui credunt in eum (Act. X) . Item Petrus: Deus autem qui praenuntiavit per os omnium prophetarum pati Christum suum, implevit sic (Act. III) . Item Jacobus: Qui autem totam legem servaverit, offendat autem in uno, factus est omnium reus (Jac. II) . Item Paulus in Epistola ad Hebraeos, inducit auctoritatem de Gedeone, Barac, Samsone, Jephte, David, Samuele, et aliis prophetis (Hebr. XI) 129 . Item Paulus: Sic deservio Deo Patri meo, credens omnibus quae in lege et prophetis scripta sunt (Act. XXIV) . Et quatuor evangelistae interponunt prophetas, Isaiam, Jeremiam et caeteros prophetas. Et Dominus in Evangelio David inducit et alios prophetas in testimonium.
 
 
-[0341A] {#pl.210.0341a}
+[341A] {#pl.210.341a}
 Praeterea, quomodo negabitur lex esse bona, cum praecepta quae in ipsa continentur, sint bona et sancta, ut praecepta Decalogi: Honora patrem tuum et matrem tuam: Non occides: Non moechaberis: Non furtum facies, et similia? Item, si diabolus praecepta dedisset, non dedisset praecepta ad vitandum malum, sed potius ad faciendum malum quam bonum. Praeterea, lex Mosaica prohibet malum, et praecipit bonum: ergo bona est. Item, ex trangressione legis peccabat quis mortaliter: ergo ex observatione ejus merebatur. Item, Christus etiam suscepit sacramenta legis: ergo ipsa erant bona: et sic, lex bona erat.
 
 ### CAPUT XXXVII. Quibus auctoritatibus et rationibus probant haeretici Patres Veteris Testamenti malos fuisse, et esse damnatos.
 CAPUT XXXVII. Quibus auctoritatibus et rationibus probant haeretici Patres Veteris Testamenti malos fuisse, et esse damnatos.
 
 
-[0341B] {#pl.210.0341b}
+[341B] {#pl.210.341b}
 Dicunt similiter Patres Veteris Testamenti fuisse malos, quod multipliciter probare conantur. Dicunt enim Moysen propter peccatum a terra promissionis alienatum, quia scilicet de potentia Dei dubitavit, quia homicida fuit, quia Aethiopissam duxit (Exod. II) , quia exercitum in humani generis necem duxit. Aaron etiam afferunt damnatum, quia vitulum conflatilem fecit (Exod. XXXII) , quia ad aquas contradictionis cum Moyse dubitavit (Num. XX) 130 , et ideo terram promissionis non intravit. Abraham damnant, quia proprium filium suum immolare voluit (Gen. XXII) , in quo legi naturae obviavit, hoc enim benignus Deus non imperavit, sed malignus. Similiter Isaac damnant, quia uxorem suam mentitus est sororem suam esse (Gen. XXVI) ; sicut et Abraham pater ejus fecerat (Gen. XXI) . Jacob etiam damnant, quia primogenita fratri subripuit, patrem per mendacium 230 decepit, dicens: Ego sum primogenitus tuus Esau (Gen. XXVII) . Noe quoque reprobatur, quia inebriatus est, et femora sua turpiter denudavit (Gen. IX) . Similiter Enos filium Seth damnant, quia primus idola invenit (Gen. IV) . Nec ab hac damnatione Enoch excipiunt: dicunt enim eum propter enormitatem culpae de medio raptum esse, et damnatum (Gen. V) . Josue quoque damnant, quia sine ordine judiciario innumerabiles morti addixit (Josue II, VII, etc.) . Similiter et Samson, quia alienigenam duxit, fornicator fuit, et seipsum occidit (Judic. XIV) . Jephte quoque condemnant, quia propriam filiam immolavit (Judic. XI) . Similiter et Gedeon, qui contra Dei praeceptum, proprium sibi tabernaculum fecit, et se sacerdotem instituit (Judic. VI) . Ob eamdem causam reprobant Lot, quia inebriatus proprias filias cognovit (Gen. XIX) . Similiter et David, quia fuit adulter et homicida (II Reg. XI) . Job etiam, quia se injuste punitum asseruit (Job III) . Et quid opus narrare per singula? Omnes Patres Veteris Testamenti aeternae subjiciunt damnationi 131 , quia propter enormitatem peccati ad inferos descendisse credunt, qui praeter alia peccata, legem a diabolo traditam observabant 132 . Idem suis rationibus probant, dicentes: Ad quid Patres Veteris Testamenti descendebant ad infernum, nisi propter enorme peccatum? In inferno autem nulla est redemptio (Offic. Eccles. ). Ipsi ergo redempti non sunt, ergo damnati. Scriptum est etiam in lege: Maledictus qui non impleverit universa quae scripta sunt in libro hoc (Deut. XXVII) . Petrus etiam ait: Hoc est onus quod neque nos, neque patres nostri portare potuerunt (Act. XV) 133 . Et Paulus ait Patres Veteris Testamenti subjectos fuisse maledicto legis (Gal. III) ; et ita maledicti fuerunt, quia transgressores, et ita damnati.
 
 ### CAPUT XXXVIII. Objectorum infirmatio: et quod Patres Veteris Testamenti non sunt damnati.
 
 
-[0342B] {#pl.210.0342b}
+[342B] {#pl.210.342b}
 CAPUT XXXVIII. Objectorum infirmatio: et quod Patres Veteris Testamenti non sunt damnati.
 Praedicta hoc modo infirmamus, dicentes, quod sicut lex Mosaica a Deo data fuit, et bona, ita illi qui eam ex charitate impleverunt, vitam aeternam meruerunt: nam omne opus quod ex charitate fit, vitae aeternae meritorium est. Unde Augustinus 134 : « Habe charitatem, et fac quidquid vis. » De Moyse dicimus quod ideo punitus est temporaliter, ut non aeternaliter puniretur. Et si de potentia Dei dubitavit, videns tamen Deum ipsum pro peccato punivisse, de eodem peccato poenituit. Quod hominem interfecerit, hoc divina inspiratione factum fuit, quia ille qui interfectus est mortem meruit. Quod vero Aethiopissam duxerit, divina voluntate factum est, vel de hoc poenituit. Quod autem exercitum duxit in necem humani generis, non sua factum est auctoritate, sed divina. Patet autem quod ipse Moyses Deo placuerit. Legitur namque in Evangelio quod, Christo transfigurato, apparuerunt Moyses et Elias loquentes cum eo (Matth. XVII; Marc. IX; Luc. IX) . Si Moyses reprobatus fuisset, cum Christo loquens post mortem non appareret. Praeterea, si reprobatus fuisset Moyses, Christus non dixisset in Evangelio: Si crederetis Moysi, forsitan et mihi crederetis (Joan. V) .
 
 
-[0342D] {#pl.210.0342d}
+[342D] {#pl.210.342d}
 Paulus etiam in Epistola ad Hebraeos multipliciter eum commendat, dicens quod magis elegerit affligi cum populo Dei, quam in aula regis jucunditatem habere (Hebr. XI) 135 . Legitur etiam in Epistola Judae quod Michael altercatus est 231 cum diabolo de corpore Moysi, sed ipse auctoritate divina diabolum repulit (Jud. IX) . Si Moyses reprobatus esset, Michael nunquam de ipsius corpore altercatus fuisset. Haec autem altercatio sic est intelligenda: Diabolus volebat corpus Moysis sepeliri in terra promissionis, ut illud Israelitae adorarent, et sic idololatrae fierent, sicut serpentem aeneum adoraverunt, et ideo perierunt: Michael vero qui praeerat Israelitis, volebat corpus Moysis sepeliri in monte extra terram promissionis, ut sic Moyses temporaliter puniretur in corpore pro peccato, et ne Judaeis daretur errandi occasio. De Aaron quoque dicimus, quod non habuit animum faciendi vitulum conflatilem, sed credens quod Israelitae ob suam avaritiam inaures et alia ornamenta sibi negarent, ab eis exegit 136 et tradita, cum indignatione in ignem projecit (Exod. XXXII) , et sicut cum Moyse dubitavit, cum eodem poenituit, et pro peccato temporaliter cum eo punitus fuit.
 
 
-[0343A] {#pl.210.0343a}
+[343A] {#pl.210.343a}
 De Abraham vero dicimus quod ad praeceptum Dei filium immolare voluit, sed idem Deus revocavit, cui revocationi Abraham consensit. Nec hoc praecepit Deus ut Abraham filium immolaret, sed ut ejus voluntatem probaret. Neque in hoc malignus fuit Deus, sed benignus. Unde et in textu legitur: Tentavit Deus Abraham, etc. (Gen. XXII.) Apostolus quoque commendans eum dicit: Credidit Abraham Deo et reputatum est ei ad justitiam (Rom. IV) . Et alibi etiam ait Deum ei promisisse, quod in semine ejus benedicerentur omnes gentes (Gen. XXII) . Et de eodem Christus ait: Abraham vidit diem meum et gavisus est (Joan. VIII) . Si Abraham per inspirationem Christi adventum praevidit, potius justus quam malus fuit. Legitur etiam in Evangelio quod anima Lazari delata est in sinum Abrahae (Luc. XVI) , sed per sinum Abrahae intelligitur requies. Isaac vero non intentione fallendi, sed incolarum timens malignitatem, uxorem suam dixit esse sororem, ne propter eam mortem incurreret. Et hoc forsitan inspiratione divina factum est. De Isaac autem ait Christus quod: Multi ab Oriente et Occidente venient, et recumbent cum Abraham, Isaac, et Jacob in regno coelorum (Matth. VIII) . Item de Isaac ait Apostolus quod Dominus ait Abrahae (Exod. XXI) : In Isaac vocabitur tibi semen (Rom. IX) .
 
 
-[0343C] {#pl.210.0343c}
+[343C] {#pl.210.343c}
 Si Jacob, patre nolente, sed fratre volente, primogenita ejus emit, in quo peccavit? nec patrem sine causa decepit, quia cum ipse Jacob justus esset, Esau vero reprobus, potius ei debebatur extrema benedictio quam Esau. Si Noe vini virtutem ignorans, inebriatus est, quae culpa in eo? De Enos 137 vero dicimus, quod imagines non invenit, sed quasdam spirituales orationes ad invocandum Deum. Enoch vero non dicitur fuisse raptus de medio, id est mortuus, sed potius in paradisum terrestrem aut alium locum nobis occultum, a Deo ductus est. De Josue vero idem judicium dandum est, quod de Moyse datum est, scilicet quod usus fuerit divina inspiratione, et illi quos occidit, morte digni erant, et ad justum judicem pertinebat, ut per ministros eos occideret, quos morte temporali dignos esse noscebat. De Samsone dicimus, quod divina inspiratione se interfecit, et peccatum quod antea forte fecerat, per mortem expiavit. Jephte quoque quoniam eum Apostolus commendat, similiter per poenitentiam se a peccato liberavit.
 
 
-[0344A] {#pl.210.0344a}
+[344A] {#pl.210.344a}
 Gedeon quadam naturali pietate excusari potest, et si peccavit, punitus est in filiis, et se peccasse recognovit. Lot peccasse dicimus per ebrietatem et incestum, sed ei per poenitentiam remissum est peccatum: quod si reprobus fuisset, non ei angeli apparuissent, nec a Sodomis liberassent, nec propter hospitalitatem Deo placuisse legeretur.
 De David, superius data est solutio. Job Deum non redarguit, quamvis prima verborum facies hoc insinuare videatur. Sed haec ad Christum referenda sunt, ut Gregorius testatur. Hos omnes de quibus facta est mentio, 232 Evangelia et caeteri Novi Testamenti libri justos fuisse asserunt, sicut superius variis auctoritatibus probatum est. Nec Patres Veteris Testamenti ideo descenderunt ad infernum, quod aeternae damnationi propter peccata deputati essent, imo vitam meruerunt aeternam, sed propter peccatum primi parentis, imo propter quaedam accidentia peccati originalis, et ejusdem effectum 138 , juxta dictum divinae sapientiae 139 , paradisi janua erat eis clausa. Ad horam quoque in infernum descendebant 140 , ubi non puniebantur materiali poena, sed carentia visionis Dei, felici spe consolati; nec ad profundum inferni descendebant, de quo dicitur: In inferno quis confitebitur tibi? (Psal. VI.) Et alibi: In inferno nulla est redemptio (Offic. Eccles. ). Unde et Apostolus ait quod Christus mortuus est propter peccata nostra, et resurrexit propter justificationem nostram (Rom. IV) . Mortuus enim est ut eos qui detinebantur in tenebris pro effectu peccati originalis, liberaret; et resurrexit ut nobis justitiam conferret. Superius etiam probatum est Christum ad hoc ad infernum descendisse, ut sanctos Veteris Testamenti ab inferni tenebris liberaret. Quod autem in lege dictum est: Maledictus qui non implevit omnia quae sunt in libro hoc (Deut. XXVII) , sic est intelligendum: maledictus, id est speciali opprobrio subjectus. Improperabatur autem apud Judaeos alicui, si de praeceptis legis aliquod transgrederetur. Vel sic: Maledictus qui non implevit omnia, ad quae scilicet implenda tenetur. Quod autem dixit Petrus, verum est, quia nullus omnia implevit, nec tamen transgressor aliquis fuit, si ea ad quae tenebatur implevit. In hoc omnes, secundum Apostolum, maledicto legis fuerunt subjecti (Gal. III) , quia nullus omnia implevit, et ita, quilibet spirituali legis opprobrio subjectus fuit.
 
 ### CAPUT XXXIX. Opinio quorumdam, qui dicunt baptismum parvulis non prodesse, et quod parvuli non habent peccatum.
 
 
-[0344D] {#pl.210.0344d}
+[344D] {#pl.210.344d}
 CAPUT XXXIX. Opinio quorumdam, qui dicunt baptismum parvulis non prodesse, et quod parvuli non habent peccatum.
 
 
-[0345A] {#pl.210.0345a}
+[345A] {#pl.210.345a}
 Praedicti haeretici sacramentis ecclesiasticis obviant: dicunt enim baptismum non valere homini ante annos discretionis. Sed super hunc haereseos articulum, diversi haereticorum diversa sentiunt. Dicunt enim quidam parvulos non habere peccatum, et ideo parvulis baptismum non esse necessarium. Alii dicunt parvulos habere peccatum, sed remissionem peccati, vel virtutem baptismi non habere locum sine fide. Primi, suam sententiam his rationibus astruere conantur. Primo, ponatur quod parentes sine peccato sint, dum carnaliter coeunt; nec peccat qui generat, nec peccat qui creat, nec peccat qui generatur; per quas ergo rimulas ingreditur peccatum in parvulos? Item, penes velle et nolle consistit omne meritum; sed in parvulis non est velle vel nolle, ergo in parvulis non est meritum boni vel mali. Item, ubi est necessitas, ibi deest libertas: sed ubi non est libertas, ibi non est peccatum. Sed parvuli necessitate concipiuntur in concupiscentia; ergo non tenentur peccato ex eo quod concupiscentialiter generantur 141 . Item, anima ex creatione vel ex seipsa non est immunda, ergo non est immunda 142 , vel aliunde est immunda, ex eo scilicet quod infunditur corpori, contrahit maculam, et ita videtur injuste puniri pro macula quam non contrahit ex se, sed aliunde. Item, anima contrahit originale peccatum a se, vel a corpore; sed in corpore non est peccatum; ergo non videtur contrahi peccatum a corpore. Si vero contrahit peccatum 233 ab anima, videtur anima esse ex anima, et ita ex traduce.
 
 ### CAPUT XL. Responsio ad praemissas objectiones, et quod parvuli habeant originale peccatum.
 
 
-[0345C] {#pl.210.0345c}
+[345C] {#pl.210.345c}
 CAPUT XL. Responsio ad praemissas objectiones, et quod parvuli habeant originale peccatum.
 Contra primam objectionem dicimus quod alto Dei decreto statutum est ut, post primam primi hominis praevaricationem, omnes qui descenderent ab ipso Adam lege concupiscentiae, tenerentur obnoxii peccato originali. Deus a prima mundi creatione naturam creavit 143 , secundum quam, similia ex similibus produxit. Cum ergo Deus, mediante natura, res procreaturus esset, propter peccatum Adae noluit mutare legem naturae. Haec enim fuit lex naturae ab origine, ut ex similibus similia procrearentur, ut de homine homo, de rationali rationalis. Oportuit ergo ut post peccatum Adae, quia Adam infirmitati fuit subjectus, omnes qui ab eo descenderent, infirmi essent, et sicut ipse reus erat, omnes qui ab eo descenderent lege concupiscentiae, rei tenerentur. Quia ergo quilibet homo concipitur in fetore libidinis, quod peccatum est, reus nascitur.
 
 
-[0346A] {#pl.210.0346a}
+[346A] {#pl.210.346a}
 Ad secundam objectionem, dicimus quod omne peccatum actuale penes velle et nolle est, sed non peccatum contractum, id est originis. Dicit tamen Augustinus quod originale voluntarium est, non voluntate originis, seu quod originalem voluntatem comitem habeat, sed ab origine voluntatis, quia hoc peccatum originaliter contractum a voluntate est primi parentis: prava enim voluntas primi hominis fuit occasio peccati originalis 144 . Dicimus etiam quod ubi non est libertas, ibi non est actuale peccatum, potest tamen ibi esse contractum per originem, sive originale. Imo necessarium est parvulum, quia concipitur vitiosa lege nascendi, obnoxium esse originali peccato. Dici tamen etiam posset quod originale peccatum penes arbitrii libertatem consistat, quantum ad libertatem arbitrii Adae, ex quo occasionaliter processit.
 
 
-[0346B] {#pl.210.0346b}
+[346B] {#pl.210.346b}
 Anima quoque ex se non est immunda, sed quia pars est illius personae quae concipitur in fetore libidinis, sicut ipsa persona est rea, sic anima quae est personae pars 145 . Non est igitur Deo imputandum quod rea est, vel quod punitur, sed vitiosae legi concupiscendi. Itaque, homo non contrahit originale vel ex corpore, vel ex anima, sed, ut jam dictum est, ex lege vitiosa concupiscendi. Et licet anima contraheret maculam a corpore, non tamen adhuc sequeretur quod illa esset in corpore; sicut aliquis contrahit febrem ex anguilla quam comedit, non tamen febris est in anguilla, sed ipsa praebet occasionem febricitandi. Similiter, corpus corruptum est occasio cur in anima sit macula.
 
 
-[0346C] {#pl.210.0346c}
+[346C] {#pl.210.346c}
 Quod autem peccatum sit in parvulo, patet per David qui ait: Ecce enim in iniquitatibus conceptus sum, et in peccatis concepit me mater mea (Psal. L) . Dicit etiam Paulus quod per unum hominem peccatum intravit in mundum, et per peccatum mors, et ita in omnes homines mors pertransit (Rom. V) . Et, quod per unius praevaricationem, omnes facti sunt rei (ibid.) . Et in Evangelio Joannis, ostenditur, quod parvulus in peccato nascitur, ubi dicitur: Rabbi, quis peccavit, hic an parentes ejus, ut caecus nasceretur (Joan. IX) ? Hic innuitur quod ex peccato concepti poterat provenire ut caecus nasceretur.
 
 ### 234 CAPUT XLI. Opinio haereticorum qui dicunt quod nulli prodest baptismus ante annos discretionis.
 
 
-[0346D] {#pl.210.0346d}
+[346D] {#pl.210.346d}
 234
 CAPUT XLI. Opinio haereticorum qui dicunt quod nulli prodest baptismus ante annos discretionis.
 Alii haereticorum dicunt, quod parvuli peccatum habent, sed eis non prodest baptismus ante discretionis annos, quia fidem non habent.
@@ -603,70 +602,70 @@ Quod probare volunt auctoritate quae ait: Qui crediderit et baptizatus fuerit, s
 ### CAPUT XLII. Solutio praemissorum, et quod baptismus prodest ante annos discretionis.
 
 
-[0347B] {#pl.210.0347b}
+[347B] {#pl.210.347b}
 CAPUT XLII. Solutio praemissorum, et quod baptismus prodest ante annos discretionis.
 Ad haec dicimus quod prima auctoritas, scilicet Qui crediderit, etc. (Marc. XVI) , non solum pertinet ad adultos, sed etiam ad parvulos, dicuntur autem parvuli fidem habere non a sacramento fidei, sed a fide sacramenti. In Evangelio vero non fit mentio nisi de adultis quibus praedicatur Evangelium, et ideo ad eos solos est referendum quod dicitur: Qui crediderit et baptizatus fuerit. Praecepta enim in jure civili non dantur parvulis et indiscretis, sed adultis et discretis. Quod in baptismo fides exigitur a parvulis, non ideo fit ut tunc habeant, sed ut habeant tempore congruo.
 
 
-[0347C] {#pl.210.0347c}
+[347C] {#pl.210.347c}
 Unde patrinus respondet pro parvulo, Credo, id est fidem despondeo, quam habiturus est tempore determinato. Dicimus quoque quod si gentilis adultus est ita fatuus quod invincibili ignorantia nullum mortale addit originali 146 , si baptizetur, originale remittitur.
 Et licet alia sacramenta non soleant parvulis exhiberi, tamen quia baptismus institutus est contra vulnus originalis peccati, sine cujus remissione nec parvulis nec adultis est salus, ideo tam parvulis quam adultis est necessarius. In baptismi autem institutione, quia adhuc vigebat circumcisio, quae originale peccatum delebat, non oportebat parvulos baptizari, cum jam circumcisi essent. Adulti autem baptizabantur, ut inde vim regenerativam aquis inesse intelligerent 147 , et alios ad baptisma invitarent. Christus autem sicut alia sacramenta tradidit in annis discretionis, ita et baptizari voluit in annis discretionis, ut exemplum baptizandi illis traderet. Catechismus autem proponitur parvulis, non ut tunc instruantur, sed quomodo in annis discretionis instrui debeant, ostendatur.
 
 
-[0348A] {#pl.210.0348a}
+[348A] {#pl.210.348a}
 235 Quod autem parvulis valeat baptismus, illa auctoritate Joannis probatur: Nisi quis renatus fuerit ex aqua et Spiritu sancto, non potest intrare in regnum Dei (Joan. III) . Hic nullus excluditur, parvulus vel adultus: igitur baptismus omnibus est necessarius. Item, quidam inter innocentes ab Herode occisos, fuerunt unius vel duorum dierum (Matth. II) : eis autem est remissum peccatum originale, quia salvati sunt 148 . Sed non est remissum per circumcisionem, quia haec non fiebat citra diem octavam. Qua ergo virtute dimissum est, nisi baptismo sanguinis, quia aequivalet baptismo fluminis 149 ? Etenim triplex baptismus, fluminis, flaminis et sanguinis. De primo dicitur: Euntes in mundum, docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus sancti (Matth. XXVIII) . De secundo dicitur: Ille baptizabit vos in Spiritu sancto et igne (Matth. III; Marc. I) . De tertio dicitur: Baptismo habeo baptizari, etc. (Luc. XII) . Item, circumcisio in Veteri Testamento fiebat octavo die ad delendum originale peccatum, eamdem vim obtinet baptismus in Novo Testamento: ergo eadem ratione valet baptismus parvulis, qua valebat circumcisio. Forte dicent haeretici, nullius efficaciae vel sanctitatis fuisse circumcisionem. Sed quid dicent de Christo, qui octavo die fuit circumcisus, quam non suscepisset, nisi ut in se legem adimplendam ostenderet. Negabunt forsitan Abraham circumcidisse filium suum Isaac. Sed hoc attestatur apostolus Paulus, et eamdem antiquitus profuisse suscipientibus asserit. Item Dominus praecipiens omnes gentes baptizari, non exclusit parvulum vel adultum. Item Christus ait: Sinite parvulos venire ad me; talium est enim regnum coelorum (Marc. X) . Sed non possunt venire ad Christum, nisi per baptismum, quia sine hoc salvari non possunt. Sunt ergo baptizandi ut ad Deum veniant, et salventur. Per multa quoque similia potest ostendi quod puer salvari potest in fide alterius, per baptismum. Nam in Evangelio legitur quod puer centurionis, merito ejus a Domino sanatus est (Matth. VIII) . Filia etiam archisynagogi defuncta, ad preces ejus suscitata est (Marc. V) . Item, offerentium meritis sanatus est paralyticus (Matth. IX) ; et ad intercessionem mulieris Chananaeae filia ejus a daemonio liberata est (Matth. XV) . Si ergo multi aliorum meritis sanati sunt in anima et corpore, quanto magis parvuli salvari possunt in fide aliorum per baptismum? Item, si puer ante baptismum damnandus erat pro peccato alieno, scilicet Adae, cur post baptismum non erit salvandus in fide aliena, scilicet fide patrini vel Ecclesiae? Alias injuste ageretur cum parvulis, cum non habeant liberum velle vel nolle, si baptismi sacramentum in fide aliorum eis prodesse non posset. Apostolus etiam conferens 150 delictum Adae gratiae Christi, ostendit non sic esse delictum sicut et donum (Rom. V) , quia plus valet donum quam delictum. Quia, si unum delictum processit in omnes occasionaliter, gratia Christi delevit et originale et actuale. Et sicut originale peccatum transfusum est in posteros, sive parvulos, ita donum, id est gratia, collata est parvulis per baptismum. Aliter, non esset donum amplius quam delictum. Item si nullo modo potest remitti parvulis peccatum, cur est eis imputandum?
 
 ### CAPUT XLIII. Opinio haereticorum qui dicunt quod baptismus nullam habet efficaciam, vel in parvulis, vel in adultis.
 
 
-[0349B] {#pl.210.0349b}
+[349B] {#pl.210.349b}
 CAPUT XLIII. Opinio haereticorum qui dicunt quod baptismus nullam habet efficaciam, vel in parvulis, vel in adultis.
 Sunt qui dicunt sacramentum baptismi quod celebratur in Ecclesia Dei, nullam habere efficaciam in parvulis vel adultis. 236 Asserunt enim penes hominis voluntatem, non penes rem extrinsecam esse omne meritum. Hoc autem multipliciter asserere nituntur. Et primo sic: Iste accedens ad baptismum, poenitet vel non. Si non poenitet, non prodest ei baptismus; si poenitet, jam justificatus est, et omne peccatum est ei remissum: ergo non habet baptismus in eo efficaciam remittendi peccatum; et sic, non est necessarius baptismus aquae quantum ad peccati dimissionem. Apostolus etiam ait: Neque qui plantat, neque qui rigat est aliquid, sed qui incrementum dat Deus (I Cor. III) . Quasi dicat: Nec praedicatione, nec baptismo remittitur peccatum, sed sola divina gratia. Item, si sacramenta instituta sunt ad peccati remissionem, quare non ab initio generis humani sunt instituta, ut antiqui Dei gratia magis indigentes, per haec peccatorum remissionem consequerentur? Item, quae est haec vis aquae, ut corpus tangat, et mentem abluat?
 
 ### CAPUT XLIV. Solutio praedictorum, et quod baptismus efficaciam habeat in parvulis et in adultis.
 
 
-[0349C] {#pl.210.0349c}
+[349C] {#pl.210.349c}
 CAPUT XLIV. Solutio praedictorum, et quod baptismus efficaciam habeat in parvulis et in adultis.
 
 
-[0349D] {#pl.210.0349d}
+[349D] {#pl.210.349d}
 Primam objectionem sic infirmamus: Dicimus quod penes voluntatem est omne meritum. Non excludimus tamen 151 bonum opus vel sacramentum. Et si forte alicui ante baptismum remittatur omne peccatum, tenetur tamen adhuc suscipere baptismi sacramentum; tum ad implendum divinum mandatum, tum etiam ad pleniorem remissionem culpae et poenae, ac gratiae collationem in anima; quia baptismus non exigit gemitum vel planctum 152 . Ex praedicta solutione infirmata est secunda objectio, quia in baptismo non remittitur peccatum solum originale, verum et alia, etiam venialia, si in poenitente sunt dum baptizatur, et, ut dictum est, gratia additur. Ad hoc quod Apostolus ait, dicimus quod neque baptismus, neque praedicatio ex vi sua confert aliquid, nisi per gratiam divinam. Ad aliud dicimus, quod sicut in fide quaedam processio fuit, et in Dei manifestatione, et in sanctorum multiplicatione, ita in sacramentorum collatione. Nam ante legis traditionem sufficiebat alicui credere Deum unum, remuneratorem bonorum, et punitorem malorum, cum observatione naturalium praeceptorum. Deinde, ipsa fides processum habuit tempore Veteris Testamenti, quia majores tenebantur credere, Deum trinum et unum, et quae in sacramentis continebantur. Tempore vero gratiae, ad plura credenda tenentur fideles. Secundum ergo processum fidei, processum habuit Dei cognitio, et fidelium multiplicatio, et sacramentorum traditio. Decuit ergo quod in adventu Domini qui erat redemptor generis humani, multiplicaretur gratia, et sacramenta gratiarum collativa.
 
 
-[0350B] {#pl.210.0350b}
+[350B] {#pl.210.350b}
 Vim illam aquae qua mens purgatur hominis, confert Verbum coeleste, id est Dei Filius, juxta illud: « Accedit verbum ad elementum, et fit sacramentum, non quod dicitur, sed quod creditur. » Quid est ergo illud quod creditur, nisi Dei Filius 153 , cujus virtute consecratur baptismus?
 
 
-[0350C] {#pl.210.0350c}
+[350C] {#pl.210.350c}
 Quod autem omnes teneantur ad baptismi susceptionem, multis auctoritatibus probatur. Ait enim Christus: Nisi quis renatus fuerit ex aqua et Spiritu sancto, non potest intrare in regnum Dei (Joan. III) . Et alibi: Ite, praedicate Evangelium omni creaturae; baptizantes eos, etc. (Marc. XVI) . Item Petrus ait: Poenitentiam agite, et baptizetur unusquisque vestrum (Act. II) . Item: Qui crediderit, et baptizatus fuerit, salvus erit (Marc. XVI) . Item, quare cum tanta solemnitate baptizatus est Christus, nisi ut significaretur 237 magis baptismi virtus? In baptismo enim Christi, coeli aperti sunt, vox Patris audita est, Spiritus sanctus apparuit in columbae specie (Matth. III) . Sed forte dicent Christum fuisse baptizatum, hoc sic astruere volentes: Christus non indiguit baptizari, cum a peccato liber esset 154 ; ad quid ergo baptizaretur? Praeterea, quanta esset praesumptio, si Joannes Christum baptizaret?
 
 
-[0350D] {#pl.210.0350d}
+[350D] {#pl.210.350d}
 Ad hoc dicimus quod non ideo Christus baptizatus est, quod baptismo indiguerit, sed ut aquis vim regenerativam conferret, et baptizandi exemplum aliis praeberet.
 Et sicut circumcisus est ut legis praeceptum impleret, sic et baptismi sacramentum suscepit, ut supremum humilitatis gradum impleret, ab inferiori suscipiendo baptismum. In Joanne quoque non fuit praesumptio 155 , si Christum baptizavit, quia Christo ita placuit. Unde in Matthaeo legitur: Venit Jesus a Galilaea ad Joannem in Jordane, ut baptizaretur ab eo. Joannes autem prohibebat eum dicens: Ego a te debeo baptizari, et tu venis ad me? Respondens autem Jesus dixit: Sine modo; sic enim decet nos implere omnem justitiam. Tunc dimittit eum. Baptizatus autem Jesus, confestim ascendit de aqua (Matth. III) . Hic dicitur quod Jesus baptizatus fuit. Et in Marco legitur: Veniens Jesus a Nazareth Galilaeae, baptizabatur a Joanne in Jordane (Marc. I) . Voluit ergo Jesus Christus baptizari, ut baptismum confirmaret, et aliis exemplum praeberet, et specialiter Joannis baptismo 156 , in quo peccata non dimittebantur, ut ostenderet se absque peccato esse, et non indigere remissione originalis vel actualis, cum neutrum habuit 157 . In baptismo namque Joannis, tantum corpora exterius lavabantur, nec peccata remittebantur; quod exinde patet, quia quos Joannes baptizaverat, hos postea Christus baptizavit. Unde idem Joannes: Ego baptizavi vos aqua, ille vero baptizabit vos Spiritu sancto (Matth. III; Marc. I) .
 
 ### CAPUT XLV. Opinio haereticorum qui dicunt quod baptismus non prodest sine manus impositione.
 
 
-[0351B] {#pl.210.0351b}
+[351B] {#pl.210.351b}
 CAPUT XLV. Opinio haereticorum qui dicunt quod baptismus non prodest sine manus impositione.
 Fuerunt qui dicerent baptismum non prodesse sine manus impositione; quia in Actibus apostolorum legitur quod apostoli manus imponebant baptizatis, et sic accipiebant Spiritum sanctum (Act. VIII) . Sed tunc primo Spiritus sanctus datur quando peccatum remittitur: ergo ante manus impositionem non dimittitur peccatum; et sic baptismus non valet sine manus impositione.
 
 
-[0351C] {#pl.210.0351c}
+[351C] {#pl.210.351c}
 Dicunt etiam iidem haeretici quod omne peccatum, quantumcunque fuerit, per manus impositionem remittitur, praesertim si unus ex ipsis haereticis quos perfectos vocant, manus imposuerit. Et sic hac occasione multos ad peccata invitant, spem in manus impositione ponentes, qui per diversa peccata diffluunt. Hi etiam distinguunt inter consolatos et perfectos: Consolatos vocant eos qui nuper ad eorum haeresim venerunt, et nondum in ea sunt confirmati; sed hi potius dicendi sunt desolati quam consolati. Perfectos vero dicunt eos, qui in haeresi sunt confirmati; sed hi potius in defectu quam perfectione consistunt.
 
 ### 238 CAPUT XLVI. Solutio praedictorum.
 
 
-[0351D] {#pl.210.0351d}
+[351D] {#pl.210.351d}
 238
 CAPUT XLVI. Solutio praedictorum.
 Praedictam eorum objectionem sic refellimus: Cum legitur in Actibus apostolorum, quod quidam qui baptizati erant, non acceperant Spiritum sanctum, sic intelligendum est: acceperant eum in peccati remissionem, sed non in significationem 158 . Nam in primitiva Ecclesia quodam speciali signo significabatur Spiritus sancti descensus in baptizatos, vel quod statim loquebantur variis linguis, vel alio speciali miraculo. Cum ergo dicitur quod aliqui baptizati nondum acceperant Spiritum sanctum, sic est intelligendum: nullo visibili signo significatus erat descensus Spiritus sancti in eos. Sed postquam apostoli manus super eos imposuerunt acceperunt Spiritum sanctum, id est descensus Spiritus sancti in eos quodam visibili signo demonstratus est. Non legitur tamen quod omnibus baptizatis imposita fuit manus.
 
 
-[0352B] {#pl.210.0352b}
+[352B] {#pl.210.352b}
 Nec etiam usque reperitur quod eunucho qui a Philippo baptizatus est (Act. VIII) , fuerit imposita manus. Nec centurioni, quem Petrus baptizavit (Act. X) . Sine ergo manus impositione peccatum deletur, et gratia confertur.
 Dicitur autem Spiritus sanctus accipi multis modis, scilicet quantum ad peccati remissionem, vel justitiae collationem, vel donorum divisionem, vel ad virtutum robur.
 
@@ -675,15 +674,15 @@ CAPUT XLVII. Opinio haereticorum qui dicunt quod post remissionem peccatorum qua
 Alii haeretici asserunt quod post remissionem quae fit in baptismo, non habet locum alia quae fit per poenitentiam: quod nituntur probare variis auctoritatibus. Dicunt etiam illud esse peccatum in Spiritum sanctum, quod sit post peccati remissionem in baptismo factam, quia specialis sit injuria gratiae Spiritus sancti, cum post acceptam gratiam redit quis ad culpam. Unde dicunt quod hoc peccatum nec hic, nec in futuro dimittetur.
 
 
-[0352C] {#pl.210.0352c}
+[352C] {#pl.210.352c}
 Unde si quis illorum peccaverit, postquam illorum baptisma susceperit, sine omni injuria 159 ejicitur ab eorum consistorio. Quod videtur haberi ab Apostolo 160 in Epistola ad Hebraeos. Ait enim 161 : Impossibile enim est eos qui semel sunt illuminati, gustaverunt etiam coeleste donum, et participes facti sunt Spiritus sancti, gustaverunt nihilominus bonum Dei verbum, virtutesque futuri saeculi, et prolapsi sunt, renovari rursus ad poenitentiam (Hebr. VIII) . Idem in eadem: Voluntarie peccantibus nobis post acceptam notitiam veritatis, jam non relinquitur pro peccati hostia. Terribilis autem est quaedam justitia 162 , et ignis aemulatio, quae consumpta est [consumptura est] contra adversarios (Hebr. X) .
 
 
-[0352D] {#pl.210.0352d}
+[352D] {#pl.210.352d}
 Conantur etiam idem rationibus probare quod sicut baptismus, vel ordo, vel confirmatio iterari non debet, sic nec poenitentia. Item, qui semel de peccatis suis poenitet, omnibus diebus vitae suae de eisdem poenitere tenetur; ut ait auctoritas: ergo si incidat in peccatum, cassa et frustratoria est illa poenitentia.
 
 
-[0353A] {#pl.210.0353a}
+[353A] {#pl.210.353a}
 Unde et auctoritas ait: « Poenitere est 239 peccata deflere, et flenda iterum non committere. » Augustinus etiam velle dicitur, quod poenitentia iterari non possit: ergo si prima poenitentia debet continuari usque in finem, secunda locum habere non videtur.
 
 ### CAPUT XLVIII. Objectorum solutio, et cur poenitentia iteretur, et non baptismus, et quaedam alia sacramenta.
@@ -691,33 +690,33 @@ CAPUT XLVIII. Objectorum solutio, et cur poenitentia iteretur, et non baptismus,
 Ad primam auctoritatem dicimus quod Apostolus loquitur ibi contra quosdam qui dicebant baptismum posse iterari ad poenitentiam peccati 163 . Negat ergo iterationem baptismi, dicens 164 quod impossibile est eos qui semel acceperunt quod ibi legitur 165 , rursus per baptismum renovari lapsos ad poenitentiam (Hebr. VIII) .
 
 
-[0353B] {#pl.210.0353b}
+[353B] {#pl.210.353b}
 Secunda sic est intelligenda: Jam non relinquitur hostia pro peccato (Hebr. X) , subaudi in Novo Testamento, sicut in Veteri Testamento datum est saepius offerri hostiam pro peccato. Non enim est Christus iterum immolandus pro peccato, quod semel factum est, et secundo non est opus. Sed magis opus est manere in fide et veritate, quod si non feceris 166 , judicium te exspectat, nisi per poenitentiam renoveris. Ideo subditur: Terribilis autem, etc. (ibid.) . Sed in hoc non excludit poenitentiam, sed baptismum secundum. Nam non dixit, non est ultra poenitentia vel remissio, sed, hostia, id est crux secunda 167 , quia unica sufficit. Hoc dicit ne ultra hic exspectemus, sed poeniteamus.
 
 
-[0353C] {#pl.210.0353c}
+[353C] {#pl.210.353c}
 Dicimus etiam quod baptismus vel confirmatio, vel ordo iterari non possunt. Nam baptismus Christi passionem repraesentat, sicut ipse semel est oblatus, semel est passus, ita passionis repraesentatio iterari non debet propter dignitatem. Similiter ordo, qui est sacramentum dignitatis iterari non debet propter sui dignitatem: a simili, sacramentum confirmationis, ratione propriae dignitatis; poenitentia vero est quasi secunda post naufragium tabula.
 Primum enim naufragium est in originali peccato, contra quod valet baptismus; secundum naufragium est in actuali peccato, contra quod est secunda tabula, scilicet poenitentia. Et si pluries occurrat peccatum, pluries debet occurrere poenitentiae remedium. Unde dicitur quod quis toto tempore vitae suae poenitere tenetur, quia nimirum per totam vitam suam peccat. Si quis autem de peccato poenitet, et patitur peccati recidivum, praemissa poenitentia est frustratoria 168 , quia non est aeternae beatitudinis consecutiva. Si tamen iterum de peccato poenitet, sequens poenitentia efficax est et fructuosa. Quod autem dicitur: « Poenitentia est peccata deflere, et flenda iterum non committere, » sic est intelligendum, ut non ad diversa tempora, sed ad idem referatur, ut scilicet tempore quo deflet commissa, non committat, proposita voluntate 169 , flenda. Vere autem sic describitur poenitentia: « Poenitentia est anteacta peccata deflere, et deflenda iterum nolle committere. » Verba autem Origenis 170 quibus videtur velle quod poenitentia iterari non possit, haec sunt: « Si nos aliqua culpa morari venit, quae non est in crimine mortali, vel in blasphemia fidei, sed in sermonis vel morum vitio consistat, haec culpa semper potest reparari 171 , nec interdicitur 172 pluries poenitentiam agere; sed de gravioribus 173 tantum semel conceditur poenitentiae locus. » Ambrosius etiam ait: « Reperiuntur, qui saepe poenitentiam agendam putant, qui luxuriantur in Christo; nam si veram poenitentiam agerent in Christo, iterandam postea, non peccarent, quia sicut unum baptisma, ita una poenitentia. » Sed quod Origenes 174 ait, de solemni poenitentia intelligendum est, quae palam fuit 240 extra ecclesiam, in cinere et cilicio, quae pro gravioribus horrendisque peccatis tantum imponitur: et illa non est iteranda, pro reverentia sacramenti, et ne vilescat, et hominibus contemptibilis fiat. Similiter et illud Ambrosii, et etiam illud quod alibi ait: « Poenitentia semel usurpata, nec vere celebrata, et fructum prioris aufert, et usum sequentis amittit; » de solemni poenitentia intelligendum est.
 
 ### CAPUT XLIX. Quibus auctoritatibus et rationibus probatur, quod poenitentia potest iterari.
 
 
-[0354C] {#pl.210.0354c}
+[354C] {#pl.210.354c}
 CAPUT XLIX. Quibus auctoritatibus et rationibus probatur, quod poenitentia potest iterari.
 Quod poenitentia non tantum semel, sed saepius iteretur, et per eam frequenter venia praestetur, exemplis, rationibus et auctoritatibus probatur. Legimus Petrum saepius peccasse. Nonne etiam antequam ad Christum veniret (Marc. III) , peccaverat? Unde mutatio nominis significavit mutationem status mentis, cum dictum est: Tu es Petrus (Matth. XVI) . Et quando facta est contentio inter discipulos, quis eorum videretur esse major (Luc. XXII) , nonne tunc Petrus peccavit, si de principatu litigavit?
 
 
-[0354D] {#pl.210.0354d}
+[354D] {#pl.210.354d}
 Similiter quando Christum instruere voluit, dicens: Absit a te, Domine! (Matth. XVI.) Et Christus ait ei: Vade retro, Satanas (ibid.) . Et forsitan, quando ex quadam praesumptione ait: Etsi oportuerit me mori tecum, non te negabo (Matth. XXVI) . Item, quando Malchi auriculam abscidit (Joan. XVIII) , et quando Christum negavit (Matth. XXVI) . Sed sicut in Petro iterata sunt peccata, sic per iteratam poenitentiam ei dimissa. Unde legitur, quod sui peccati recordatus, flevit amare (Luc. XXII) . Similiter caeteris apostolis ante Christi resurrectionem saepe peccantibus, per iteratam poenitentiam peccata sunt dimissa. Et si Veteri Testamento fidem adhibent, posset idem astrui exemplo David, qui legitur frequenter peccasse, et frequenter poenituisse. Augustinus etiam scribens contra quosdam haereticos, qui dicebant peccantibus post baptismum, semel tantum utilem esse poenitentiam, ait: « Ita adhuc perfidi, quoniam 175 plus quam oportet sapiunt, non sobrii, sed excedentes mensuram, dicunt quod etsi semel post baptismum valet poenitentia, non tamen saepe peccantibus prodest iterata, alioquin remissio esset ad peccatum incitatio; quis enim peccare cessaret, si semper redire posset? » Dicunt etiam Deum esse incitatorem ad malum, si semper peccata dimitteret, vel poenitentibus subveniret, eique placere peccata, cum semper praesto esset remittere. Errant autem; constat enim ei displicere vitia, qui semper praesto est destruere illa: si illa amaret, non illa semper destrui curaret 176 . Dicit etiam Joannes Chrysostomus, de reparatione lapsi: « Talis est erga homines Dei pietas, nunquam spernit poenitentiam, si ei sincere offeratur 177 . Etiamsi ad summum quis venerit malorum, et inde reverti velit ad veritatis viam, sufficit 178 , amplectitur libenter, et omnia facit quatenus ad priorem revocet statum, quodque adhuc praestantius est 179 , etiamsi non potuit quis explere omnem satisfactionis ordinem, quantulamcunque tamen, et quantumlibet brevi tempore gestam non respuit poenitentiam. Suscipit namque ipsam, nec patitur, quamvis exiguae conversionis 180 , perdere mercedem. » Rationibus etiam idem probatur. Iste post baptismum peccavit, non potest ei subvenire poenitentia vel aliud sacramentum, ad peccati remissionem. Ergo in eo periit libertas arbitrii, ita quod non possit bene operari, vel per poenitentiam peccatum delere: non est ergo imputandum ei, si non bene operatur, cum ex necessitate permaneat in peccato.
 
 
-[0355C] {#pl.210.0355c}
+[355C] {#pl.210.355c}
 Item, iste dolet de peccato quantum debet dolere, et conteritur, peccatum confitetur, pro ipso satisfacit; ergo injuste cum eo agitur, si non ei remittitur peccatum.
 
 ### 241 CAPUT L. Opinio haereticorum qui dicunt poenitentiam non valere ad peccati remissionem.
 
 
-[0355D] {#pl.210.0355d}
+[355D] {#pl.210.355d}
 241
 CAPUT L. Opinio haereticorum qui dicunt poenitentiam non valere ad peccati remissionem.
 Sunt alii asserentes nullam poenitentiam valere ad peccati remissionem. Quod sic probare conantur: Deus remittit peccata gratis, ergo non bonis meritis, ergo nec per poenitentiam. Si enim per poenitentiam dimittitur peccatum, merito poenitentiae dimittitur. Item, auctoritas ait: Non ex operibus quae fecimus nos, sed ex sola gratia salvos nos fecit (Tit. III) . Item: Non est volentis neque currentis, sed miserentis Dei (Rom. IX) . Item, prima gratia quam Deus operatur in homine, est peccati remissio, quam operatur sine homine. Ergo non mediante poenitentia remittitur culpa 181 .
@@ -725,108 +724,108 @@ Sunt alii asserentes nullam poenitentiam valere ad peccati remissionem. Quod sic
 ### CAPUT LI. Praemissorum solutio, et quod poenitentia valet ad peccati remissionem.
 
 
-[0356A] {#pl.210.0356a}
+[356A] {#pl.210.356a}
 CAPUT LI. Praemissorum solutio, et quod poenitentia valet ad peccati remissionem.
 Praedicta refellimus dicentes quod per solam Dei gratiam remittitur peccatum, nec poenitentia est causa efficiens remissionis peccati, sed tantum gratuita Dei voluntas. Est tamen causa sine qua non, quia nisi homo poeniteat, non dimittitur a Deo peccatum. Sic sol domum illuminat quia fenestra aperitur, non tamen apertio fenestrae est causa efficiens illuminationis, sed occasionalis tantum, sed ipse sol est causa efficiens illuminationis.
 
 
-[0356B] {#pl.210.0356b}
+[356B] {#pl.210.356b}
 Quod autem dicitur: Non ex operibus quae fecimus nos, etc. (Tit. III) , sic est intelligendum, quod opera non excludant gratiam, nec gratia, opera, quia ex gratia sunt opera, et ipsa gratia est causa salutis efficiens.
 Similiter gratia non excludit poenitentiam, nec poenitentia gratiam quia poenitentia est quaedam gratia. Similiter intelligendum est: Non est volentis, etc. (Rom. IX) , quamvis cursus, id est bona operatio, vel bona voluntas sit salutis occasio, causa tamen efficiens est Dei misericordia. Concedimus etiam quod Deus primam gratiam in nobis operatur sine nobis, juxta praedictam intelligentiam.
 
 ### CAPUT LII. Opinio haereticorum qui dicunt quod sufficit soli Deo confiteri.
 
 
-[0356C] {#pl.210.0356c}
+[356C] {#pl.210.356c}
 CAPUT LII. Opinio haereticorum qui dicunt quod sufficit soli Deo confiteri.
 Sunt alii haeretici qui dicunt sufficere soli Deo confiteri, quod sic probare conantur; ait Ambrosius super Lucam: « Ideo flevit Petrus, quia culpa subrepsit ei 182 : non invenio quid dixerit, invenio quod flevit, lacrymas ejus lego, satisfactionem non lego: quod defendi non potest, ablui potest: lacrymae lavant delictum, quod voce pudor est confiteri; et veniae fletus consulit et verecundiae. » Hoc etiam dicit Maximus episcopus. Item Joannes Chrysostomus, super Epistolam ad Hebraeos: « Non tibi dico ut te prodas in publicum, neque te apud alios accuses, et obedire te volo Prophetae dicenti: Revela viam tuam ante Dominum (Psal. XXXVI) : ergo confitere peccata tua apud verum judicem cum ratione 183 , delicta tua pronuntia non lingua, sed conscientiae tuae memoria; et tunc demum spera misericordiam consequi posse. Si habueris peccata tua in mente quotidie, nunquam malum adversus proximum tuum in corde tenebis. » Item idem: « Peccata tua dicito ut deleas illa, sed si confunderis alicui dicere, dicito ea quotidie in anima tua. Non dico ut confitearis ea servo tuo 184 , ut tibi exprobret, sed dicito Deo, qui curat ea. Nec enim si non dixeris, ignorat ea; cum faciebas, praesto erat; cum admitteres ea, cognoverat. »
 
 ### 242 CAPUT LIII. Solutio, et quod homo tenetur confiteri peccata sua.
 
 
-[0357A] {#pl.210.0357a}
+[357A] {#pl.210.357a}
 242
 CAPUT LIII. Solutio, et quod homo tenetur confiteri peccata sua.
 Praedicta sic solvimus: Illud Ambrosii: « Lacrymae lavant delictum, etc.; » ad publicam poenitentiam referendum est. Ibi enim virtutem lacrymarum et confessionis ostendens, innuere voluit quod lacrymae occultae, secreta confessio soli sacerdoti facta, lavant delictum, quod pudet aliquem publice confiteri. Quod autem dicit se Petri lacrymas legisse, non confessionem vel satisfactionem, per hoc neutrum excluditur: multa enim facta sunt quae scripta non sunt. Vel forte, nondum facta erat illa institutio confessionis quae nunc est. Vel sic intelligi potest, « lacrymae lavant delictum, » id est fletu purgantur ubi pudor est in confitendo, quia nisi in confessione fuerit verecundia, non deletur culpa 185 .
 
 
-[0357B] {#pl.210.0357b}
+[357B] {#pl.210.357b}
 Illud Joannis Chrysostomi non est sic intelligendum, ut liceat alicui, si opportunitatem habeat, sacerdoti non confiteri, sed quia sufficit, ubi crimen occultum est, soli Deo per sacerdotem dicere, et semel, nec oportet publicare coram multis, quod est occultum, sicut ipse notavit dicens: « Non tibi dico ut te prodas in publicum, » etc. Sicut enim publica noxa publico eget remedio, ita occulta, secreta confessione et occulta satisfactione purgatur.
 
 
-[0357C] {#pl.210.0357c}
+[357C] {#pl.210.357c}
 Nec est opus ut quod sacerdoti semel confessi sumus, iterum confiteamur. Attamen non tantum lingua carnis, verum etiam lingua cordis apud verum judicem confiteri debemus, si peccata nobis remitti velimus. Unde idem Joannes Chrysostomus ait 186 : « Si tuorum peccatorum recorderis, et frequenter in conspectu Dei pronunties, et pro eis depreceris, citius ea delebuntur. Si vero obliviscaris, tunc eorum recordaberis nolens, quando publicabuntur, et in conspectu proferentur omnium inimicorum, et amicorum, et sanctorum angelorum. »
 
 ### CAPUT LIV. Quibus auctoritatibus probatur quod poenitentia valet ad remissionem peccati.
 CAPUT LIV. Quibus auctoritatibus probatur quod poenitentia valet ad remissionem peccati.
 
 
-[0357D] {#pl.210.0357d}
+[357D] {#pl.210.357d}
 Quod poenitentia valeat ad remissionem peccatorum, multiplex auctoritas monstrat. Ait enim Joannes: Poenitentiam agite, appropinquavit enim regnum coelorum (Matth. III) . Idem ait Christus. Et Petrus in Actibus apostolorum ad eos, qui ad ejus praedicationem compuncti fuerant corde: Poenitentiam agite, et baptizetur unusquisque vestrum (Act. II) . Item Petrus: Poenitentiam agite, ut deleantur peccata vestra (Act. III) . Quae considerantur in poenitentia, exiguntur ad peccati remissionem, scilicet, cordis contritio, confessio, satisfactio. Quod tamen haeretici negant.
 
 ### CAPUT LV. Quibus auctoritatibus probatur quod contritio valeat ad remissionem peccati.
 
 
-[0358A] {#pl.210.0358a}
+[358A] {#pl.210.358a}
 CAPUT LV. Quibus auctoritatibus probatur quod contritio valeat ad remissionem peccati.
 Quod contritio valeat ad remissionem peccati, patet per Evangelium, ubi legitur quod recordatus est Petrus verbi quod dixerat ei Jesus: Priusquam gallus cantet, ter me negabis. Et egressus foras, flevit amare (Matth. XXVI) . Ecce quomodo corde compunctus et mali praeteriti recordatus, currit ad lacrymas. Praeterea, quomodo 243 remittetur homini peccatum nisi volenti? sed cum homo vult sibi remitti peccatum, vult non habere peccatum: vult ergo se non esse in peccato; ergo conteritur de peccato. Si jam praedicti haeretici crederent prophetis, per eos probari posset, contritionem valere ad peccati remissionem. Ait enim auctoritas: Quacunque hora peccator ingemuerit, omnium iniquitatum ejus non recordabor (Ezech. XVIII) . Et Joel: Scindite corda vestra, et non vestimenta vestra (Joel. II) . David etiam ait: Cor contritum et humiliatum, Deus, non despicies (Psal. L) . Contritio enim est cumpunctio cordis, quae nascitur ex recordatione praeteritorum malorum, cum intentione non relabendi, malens omnia mortis subiisse pericula, quam tali laborasse culpa.
 
 ### CAPUT LVI. Quibus auctoritatibus probatur quod confessio valet ad remissionem peccatorum.
 
 
-[0358B] {#pl.210.0358b}
+[358B] {#pl.210.358b}
 CAPUT LVI. Quibus auctoritatibus probatur quod confessio valet ad remissionem peccatorum.
 
 
-[0358C] {#pl.210.0358c}
+[358C] {#pl.210.358c}
 Similiter oris confessio ad peccati deletionem exigitur, licet hoc ipsum etiam haeretici negent. Ait enim in canonica Epistola Jacobus: Confitemini alterutrum peccata vestra (Jac. V) . Non dixit soli Deo, ut ipsi dicunt, sed alterutrum 187 . Item Paulus: Corde creditur ad justitiam, ore autem confessio fit ad salutem (Rom. X) . Christus etiam praecepit iis quos a lepra sanaverat, ut se ostenderent sacerdotibus, per hoc insinuans, quod ille qui vult a lepra peccati mundari, debet se per confessionem ostendere sacerdoti. Pluribus etiam sanctorum auctoritatibus potest idem astrui; sed forsitan non iis assentirentur Christianae fidei adversarii. Fortasse etiam dicent aliqui quod sola contritione remittitur peccatum; ad quid ergo exigitur peccati confessio ad ejusdem remissionem? Ad hoc dicimus, quod ille qui conteritur 188 confitendi propositum habere tenetur: nisi enim hoc proponat, peccatum non remittitur 189 . Tenetur ergo ad confitendum multiplici de causa scilicet ratione propositi et ratione poenitendi, magna enim poenitentia est, erubescentia de confessione. Cum enim ob alias causas instituta sit peccati confessio, instituta est etiam ut erubescentia pro peccato cedat in poenam, ratione etiam quandoque satisfaciendi, quia nisi peccator sacerdoti revelaverit, ipse per injunctam satisfactionem non poterit eis mederi.
 
 ### CAPUT LVII. Opinio haereticorum qui negant panem transsubstantiari in corpus Christi.
 
 
-[0359A] {#pl.210.0359a}
+[359A] {#pl.210.359a}
 CAPUT LVII. Opinio haereticorum qui negant panem transsubstantiari in corpus Christi.
 Dicunt etiam praefati haeretici, panem non transsubstantiari in corpus Christi per sancta 190 verba quae a sacerdote dicuntur in missa. Et hoc sic probare conantur: Si singulis diebus panis in corpus Christi mutaretur, illud in infinitum augeretur.
 Quaerunt etiam utrum ille panis desinat esse. Si desinit esse, annihilatur, et ita etiam corrumpitur. Item quaerunt, corpus tantae quantitatis quomodo intrat per os hominis. Item, si corpus Christi comeditur, dentibus atteritur, et ita in partes dividitur; item panis fit corpus Christi, ergo erit corpus Christi, et ita aliud quam sit. Item panis fiet corpus, ergo de pane fiet corpus Christi, et sic panis erit materia corporis Christi 191 . Item post transsubstantiationem, remanent accidentia, ergo in alio subjecto, vel in aere, sed si in aere, aliqua pars aeris est rotunda, sapida, alba, et secundum quod illa forma 192 defertur per diversa loca, mutant accidentia subjectum. Item in eadem parte aeris manent illa accidentia, et ita soliditas est in aere, cum illa sint solida, et sic aer solidus est. Ex his videtur quod accidentia illa non sint in aere, sed nec in corpore Christi sunt, nec est assignare aliud corpus in quo sint, ergo non videntur remanere accidentia. Item, cum forma illa sub qua latet corpus Christi dividatur in partes, sub illa forma desinit corpus Christi. Quomodo ergo sub singulis portionibus illius hostiae datur corpus Christi?
 
 
-[0359C] {#pl.210.0359c}
+[359C] {#pl.210.359c}
 244 Item, si Christi corpus latet sub illa exigua forma, ubi est Christi caput vel pes? et ita indistincta sunt membra illius. Item Christus dedit suum corpus discipulis ante passionem: sed dedit eis mortale vel immortale: si mortale dedit, sed tunc erat mortalis: ergo quando erat mortalis immortalis erat, quod est impossibile 193 . Item ponatur quod aliquis celebraverit divina tempore passionis Christi; corpus existens Romae passum fuisset Romae, quia ubicunque erat, patiebatur tempore passionis; et sic non patiebatur tantum in Jerusalem, sed in multis aliis locis. Item, ponatur quod mus accedat ad pixidem in qua est Christi corpus; mus aliquid comedit, ergo aera, vel accidens, vel corpus Christi. Sed quod comedat aera vel accidens, absurdum est, et magis absurdum quod comedat corpus Christi. Item, cum sanguis Christi glorificatus sit, nec faciat localem distantiam 194 , videtur quod calice, repleto sanguine, alius liquor possit infundi. Item, Christus ait in Evangelio: Omne quod in os intrat, in secessum emittitur (Matth. XV) . Ergo Christi corpus non intrat in os quando ad manducandum datur, vel in secessum emittitur.
 
 ### CAPUT LVIII. Praemissorum solutio, et quod panis transsubstantiatur in corpus Christi.
 
 
-[0360A] {#pl.210.0360a}
+[360A] {#pl.210.360a}
 CAPUT LVIII. Praemissorum solutio, et quod panis transsubstantiatur in corpus Christi.
 Ad primam objectionem dicimus quod mutationum alia est alteratio 195 , alia est alteritas, alia transsubstantiatio. Alteratio dicitur illa mutatio quae fit secundum varietatem accidentium in eodem subjecto, ut cum aliquod subjectum primo est album, post incipit esse nigrum. Secundum hanc mutationem, concedimus has: Album erat nigrum, album incipiet esse nigrum, et fiet nigrum. Hanc autem negamus, De albo fiet nigrum, ne album intelligatur esse materia nigri 196 : nam, de, materiam notat. In hac mutatione manet subjectum, manent et substantialia, sed non manent quaedam accidentalia. Alteritas vero est illa species mutationis, in qua manente eadem materia, non manent substantialia: quae mutatio facta est in Cana Galilaeae, quando aqua mutata est in vinum (Joan. II) . Ibi enim materia mansit, quia eadem materia aquae et vini, sed mutata sunt quaedam substantialia; nam illud substantiale quod aqua erat, desiit esse aqua et illud quod vinum est, vinum esse incoepit. Quaedam etiam accidentalia mutata sunt. Juxta mutationem hanc dicitur quod de aqua factum est vinum, et quod aqua mutata est in vinum. Sed, nec aqua fuit vinum, nec coepit esse vinum, nec fuit futura vinum. Transsubstantiatio est illa species mutationis, secundum quam et mutatur materia, et substantialis forma, sed remanent accidentia. Unde dicitur, transsubstantiatio, quia nihil de substantia remanet, vel quantum ad materiam, vel quantum ad substantialem naturam 197 . Talis mutatio fit in consecratione panis. Panis enim ita mutatur in corpus Christi, quod nihil de materia panis remaneat: nec substantialia remanent; sed quaedam accidentalia, ut rotunditas, albedo, sapor. Et quia tota substantia mutatur in corpus Christi, non augetur, quamvis multoties panis in Christi corpus mutatur, non remanet in corpore Christi, nec remanet corpus Christi; et ideo nec corpus Christi augetur. Sunt enim duae augmenti, seu augmentationis species 198 , una quae fit per partium extensionem, alia per additionem. Juxta primam, crescit virgula in horto 199 , juxta secundam, crescit acervus, cum ei aliquid additur 200 . Quod primo modo augetur, verbi gratia virgula, non crescit quod aliquid in ea addatur, sed quia mediante calore et humore, extenduntur ejus partes. Secundum hanc augmenti speciem, multiplicati sunt panes illi, quibus Dominus 245 refecit quinque millia hominum (Matth. XVI) . Quia ergo nihil Christi corpori additur, nec ejus partes extenduntur, dicimus quod Christi corpus non augetur.
 
 
-[0361A] {#pl.210.0361a}
+[361A] {#pl.210.361a}
 Secundum hanc mutationem transsubstantiationis, dicendum est quod panis mutatur seu convertitur in corpus Christi. Concedimus etiam alia verba mutationem significantia, ut panis fiet corpus Christi, non tamen incipiet esse corpus Christi. Dicimus etiam quod panis desinit esse, nec tamen corrumpitur; non enim desinit esse per naturalium infirmationem, sed per miraculum.
 
 
-[0361B] {#pl.210.0361b}
+[361B] {#pl.210.361b}
 Non est etiam mirum, si corpus Christi aliquantae quantitatis intret per os hominis, cum jam sit glorificatum, nec aliquam in loco distantiam faciat. Hoc tamen negamus quod de pane fiet corpus Christi, quia denotat materiam, et panis non est, nec erit materia corporis Christi. Dicimus etiam quod licet corpus Christi comedatur, semper tamen incorruptibile et indivisibile remanet. Cum autem corpus Christi dicitur dividi vel frangi, potius ad formam panis refertur quam ad corpus Christi; fractio enim illa vel divisio non est in corpore Christi, sed in forma panis. Non est etiam mirum, si ille qui fecit omnia ex nihilo, faciat accidentia esse sine materiali subjecto 201 . Ad hoc quod dicunt, quod in altari adhuc est panis post consecrationem, quia ibi prius fuit panis, et adhuc est forma panis; respondemus, quod vere ibi fuit panis, sed mutatus est in corpus Christi, et forma remanet, sub qua latet corpus Christi. Et hoc fit multiplici de causa. Prima est, quia « fides non habet meritum, cui humana ratio praebet experimentum; » alia, ne Christianus abhorreat comedere Redemptorem suum, ne, inquam, animus horreat quod oculus cernit: non enim est in usu carnem crudam comedere; tertia, ne haeretici insultarent nobis, dicentes: Vos comeditis Dominum vestrum. Videmus etiam, quod quaedam res mutantur in alias, et tamen quaedam proprietates rei mutatae remanent, ut, quando vinum mutatur in acetum, remanet ibi liquiditas 202 . Sub forma unius saepe latet alia, unde frequenter angeli leguntur latuisse sub humana forma; non tamen humana forma erat in angelo. Similiter corpus Christi est in altari, sed sub alia forma, scilicet sub forma panis. Et accidentia quae remanent sunt sine subjecto, ut dictum est, quia qui ea creavit ut in subjecto essent, potest facere ut sine subjecto sint; quod enim hoc modo vel alio sint, a Deo est. Possumus tamen dicere, quod color et sapor sunt in forma panis, et ita, miraculose accidens sit in accidente.
 
 
-[0362A] {#pl.210.0362a}
+[362A] {#pl.210.362a}
 Sed similiter hic quaeri posset, de ipsa forma, in quo sit, cum et ipsa forma sit accidens.
 Dicunt quidam, nulla accidentia ibi esse post transsubstantiationem, sed videri esse, cum non sint. Unde non dicunt ibi esse albedinem vel rotunditatem, sed talia ibi videri in sacramento; nec dicunt ibi esse praestigium, sed sacramentum.
 Sunt enim multae species fallaciae visus: Una est, quando non videmus quod oculis praesentatur, quae dicitur aurisia 203 , id est avidentia, qua percussi fuerunt qui Elisaeum quaerebant (IV Reg. VI) ; alia est quae dicitur praestigium, quando arte magica ita praestigiuntur oculi 204 , ut videatur aliquid esse quod non est, nec videatur quod est: hoc autem fit a magis ad decipiendum; alia vero est, quae fit ad instruendum, et in sacramentum; juxta quod videbatur prophetis videre, quod non videbatur. Unde, Jeremias videbatur videre ollam succensam ab aquilone, cui dictum est: Ab aquilone pandetur omne malum super habitatores Jerusalem (Jer. I) .
 
 
-[0362B] {#pl.210.0362b}
+[362B] {#pl.210.362b}
 Similiter, sapor et color videntur esse in sacramento altaris, nec tamen ibi est praestigium, quia hoc non fit ad decipiendum, sed potius ad instruendum, et in sacramentum. Sed, quid ire volumus per verborum anfractus? unica est ad haec responsio, quod in miraculo, non est quaerenda ratio. Dicimus etiam quod quando forma illa dividitur in partes, sicut prius Christi corpus totum et integrum latebat sub integra forma, postea 246 sub singulis portionibus hostiae fractae latet idem corpus integrum et totum, sicut in speculo integro apparet aliqua imago et integra, eo autem fracto, in singulis portionibus eadem forma apparet. Dicimus etiam quod sub illa exigua forma, latet totum Christi corpus, quia cum jam sit glorificatum, tantae subtilitatis est, quod non facit distantiam aeris ad aera, et ideo 205 latere potest in parvo loco, et tamen membra ejus distincta sunt. Corpus quoque suum discipulis dedit tale, quale habuit, id est mortale 206 ; miraculosum autem fuit, quod corpus tantae quantitatis intravit per os comedentis angustum. Quo enim miraculo natus est clauso utero Virginis, et quomodo super aquas ambulavit siccis pedibus, eodem miraculo intravit in os comedentis.
 
 
-[0362D] {#pl.210.0362d}
+[362D] {#pl.210.362d}
 Dicimus etiam, quod si quis celebrasset sacramentum eucharistiae Romae, in die passionis, Christus Romae existens pateretur in Jerusalem, sed non Romae pateretur, sicut dum aliquid incipit esse, in hoc momento incipit esse.
 De mure accedente ad pixidem, dicimus quod non comedit corpus Christi, sed formam illam panis, quae miraculose cedit in ejus nutrimentum, ac si esset panis substantia. Nec mirum, cum in naturalibus contingat, quod aliquis inebriatur solo odore vini. Legimus etiam quod quidam populi pascuntur solo odore pomorum. Sunt tamen qui dicunt quod nihil comedit, sed videtur quod comedat, et sic miraculose saturatur ac si ederet. Calice autem pleno sanguine Christi, alius liquor non potest infundi illo manente, quamvis sanguis non faciat distantiam aeris ad aera: Species enim vini sub qua latet sanguis, implet locum et implet calicem sic miraculose, sicut miraculose glorificatum corpus locum non implet. Quod autem Christus ait: Omne quod in os intrat, etc. (Matth. XV; Marc. VII) , intelligendum est de cibo materiali, non spirituali: sicut enim materialis cibus vadit in secessum, ita spiritualis in mentis excessum. Ille enim est cibus ventris, hic mentis.
 
 ### CAPUT LIX. Utrum sit articulus fidei, panem transsubstantiari in corpus Christi.
 
 
-[0363B] {#pl.210.0363b}
+[363B] {#pl.210.363b}
 CAPUT LIX. Utrum sit articulus fidei, panem transsubstantiari in corpus Christi.
 Quaerunt etiam haeretici utrum sit articulus fidei Christianae panem transsubstantiari in corpus Christi, cum de hoc non fiat mentio in aliquo symbolo. Non enim in symbolo Apostolico, scilicet: Credo in Deum; vel in Nicaeno: Credo in unum, etc.; vel in symbolo Athanasii: Quicunque vult, etc. Cum in his symbolis, de omnibus articulis Christianae fidei fiat mentio, cur non fit mentio de illo ineffabili sacramento, cui magis videtur obviare humana ratio 207 .
 Ad hoc dicunt quidam, quod in primitiva Ecclesia ita omnibus patebat transsubstantiari panem in corpus Christi, quod nulli dubium erat, cum Christus hoc esset in Evangelio testatus. Nec super hoc in primitiva Ecclesia ulla haeresis pullulavit, ad quam reprimendam opus esset mentionem fieri de hoc in aliquo symboli articulo. Unde, quia in primitiva Ecclesia de Trinitate pullulavit haeresis apud Arium et Sabellium; de Spiritu sancto apud Macedonium; de Incarnatione apud Eutychen et Nestorium; de resurrectione apud alios, ut testatur Apostolus in Epistola ad Corinthios (I Cor. XV) , de his articulis fit mentio in symbolis. Dici tamen potest, quod in Apostolico symbolo fiat mentio de eucharistia, cum dicitur, sanctorum communionem. In hoc enim spiritualiter communificant sancti, dum recipiunt corpus Christi, non solum sacramentaliter, sed etiam spiritualiter.
@@ -834,110 +833,110 @@ Ad hoc dicunt quidam, quod in primitiva Ecclesia ita omnibus patebat transsubsta
 ### 247 CAPUT LX. Quibus auctoritatibus probatur quod Christus corpus suum dedit discipulis suis.
 
 
-[0363D] {#pl.210.0363d}
+[363D] {#pl.210.363d}
 247
 CAPUT LX. Quibus auctoritatibus probatur quod Christus corpus suum dedit discipulis suis.
 Quod Christus dedit corpus suum discipulis, Matthaeus aperte in evangelio declarat, inquiens: Caenantibus autem eis, accepit Jesus panem, benedixit et fregit, deditque discipulis suis, et ait: Accipite et comedite, hoc est corpus meum: et accipiens calicem et gratias agens dedit illis dicens: Bibite ex hoc omnes. Hic est enim sanguis novi testamenti, qui pro multis effundetur in remissionem peccatorum (Matth. XXVI) . Item Lucas: Accepto pane, gratias egit et fregit, et dedit eis dicens: Hoc facite in meam commemorationem. Similiter et calicem, postquam caenavit, dicens: hic est calix novi testamenti in sanguine meo, quod pro vobis effundetur (Luc. XXII) . Item Dominus in Evangelio: Amen, amen dico vobis, nisi manducaveritis carnem Filii hominis, et biberitis ejus sanguinem, non habebitis vitam in vobis (Joan. VI) . Item: Qui manducat meam carnem, et bibit meum sanguinem, habet vitam aeternam; et ego resuscitabo eum in novissimo die. Caro enim mea vere est cibus, et sanguis meus vere est potus: Qui manducat meam carnem, et bibit meum sanguinem, in me manet et ego in illo. Sicut misit me vivens Pater, et ego vivo propter Patrem, et qui manducat me, ipse vivet propter me. Hic est panis qui de coelo descendit, non sicut manducaverunt patres vestri manna, et mortui sunt; qui manducat hunc panem, vivet in aeternum (ibid.) Propter haec verba 208 , quidam de discipulis ejus dixerunt: Durus est hic sermo, quis potest eum audire? et ideo multi abierunt retrorsum, et amplius cum eo non ambulabant (ibid.) . Quorum imitatores sunt praedicti haeretici.
 
 
-[0364B] {#pl.210.0364b}
+[364B] {#pl.210.364b}
 Apostolus etiam in epistola ad Corinthios prima: Ego enim accepi a Domino quod et tradidi vobis, quoniam Dominus Jesus Christus in qua nocte tradebatur, accepit panem, et gratias agens fregit et dixit: Accipite et manducate; hoc est corpus meum quod pro vobis tradetur; hoc facite in meam commemorationem. Similiter et calicem, postquam coenavit, dicens: Hic calix novi Testamenti est in meo sanguine. Hoc facite, quotiescunque bibetis in meam commemorationem. Quotiescunque enim manducabitis panem hunc, et calicem bibetis, mortem Domini annuntiabitis donec veniat (I Cor. XI) . Item: Quicunque manducat panem, et bibit calicem Domini indigne, reus erit corporis et sanguinis Domini (ibid.) .
 
 ### CAPUT LXI. Opinio haereticorum qui dicunt quod Christus dicens: Hoc est corpus meum, demonstraverit seipsum, et non corpus quod sub forma latebat.
 
 
-[0364C] {#pl.210.0364c}
+[364C] {#pl.210.364c}
 CAPUT LXI. Opinio haereticorum qui dicunt quod Christus dicens: Hoc est corpus meum, demonstraverit seipsum, et non corpus quod sub forma latebat.
 
 
-[0364D] {#pl.210.0364d}
+[364D] {#pl.210.364d}
 Praeterea, dicunt haeretici, quod cum Christus ait, Accipite, hoc est corpus meum, non demonstravit corpus quod sub forma latebat in fine prolationis verborum, sed seipsum. Quasi dicat: Ego sum qui do; hoc est, corpus meum est quod vobis do, non hunc panem, et ideo dignius quam panis est quod do.
 Ad hoc dicimus quod istud stare non potest, si verborum series diligenter attendatur. Ait enim evangelista: Accepit Jesus panem et benedixit, ac fregit, et dedit discipulis suis, dicens: Accipite, hoc est corpus meum (Matth. XXVI) , quasi dicat: Hoc quod offero vobis, est corpus meum. Praeterea, ad quid seipsum ostenderet, cum ipse, et corpus ejus discipulis appareret? Item, quid de sanguine dicent 209 ? 248 Legitur enim in Evangelio, Accipiens Jesus calicem, gratias egit, et dixit illis; bibite ex hoc omnes 210 ; hic est sanguis novi Testamenti, qui pro multis effundetur in remissionem peccatorum (ibid.) . Hic non possunt dicere quod ostenderet sanguinem suum, nisi quem in calice porrigebat, quem discipulis suis dabat dicens: Hic est sanguis meus, etc.
 
 ### CAPUT LXII. Quare Christus sub aliena forma dederit corpus suum.
 
 
-[0365A] {#pl.210.0365a}
+[365A] {#pl.210.365a}
 CAPUT LXII. Quare Christus sub aliena forma dederit corpus suum.
 
 
-[0365B] {#pl.210.0365b}
+[365B] {#pl.210.365b}
 Quaeritur etiam ab haereticis, cum tot auctoritates clament panem mutari in corpus Christi, quare negent tantum sacramentum? Si dicant quod est contra naturam, eis possumus respondere, quia qui fecit omnia ex nihilo, potest unum mutare in aliud. Et, si Filius Dei sub forma humana latet, quid mirum si corpus Christi sub forma panis latens non apparet? Quia sicut ratio fuit, ut sub humanitate lateret divinitas, ita ut sub forma panis lateret humanitas. Sicut enim divinitas sine velamine nobis apparere non potuit, ita glorificata humanitas, nisi mediante aliena forma, nobis mortalibus et infirmis apparere noluit 211 . Decens etiam fuit ut qui ab hominibus recesserat per praesentiam carnis, sedens ad dexteram Patris, nos aliquando visitaret, quamvis sub aliena forma lateret. Maxima quoque gratia nos privare contendunt qui Christum in altari esse per virtutem sacramenti non credunt. Quam enim majorem gratiam potuit nobis conferre, quam sacramentum eucharistiae? Unde ipse ait: Vobiscum sum usque ad consummationem saeculi (Matth. XXVIII) . Quamvis enim hoc intelligatur de praesentia spirituali, potest tamen etiam intelligi de corporali.
 
 
-[0365C] {#pl.210.0365c}
+[365C] {#pl.210.365c}
 In horum haereticorum confusionem, in pluribus ecclesiis celebratur miraculum, quo in hostia species carnis visa est. Longum etiam esset referre miracula 212 , quae propter infirmitatem quorumdam fiunt circa eucharistiam. Stultissimum etiam est diffiteri quod Christus confessus est, quod apostoli testantur, quod omnes sancti attestantur, in qua fide videmus tot viros religiosos vitam finire.
 
 ### CAPUT LXIII. Opinio illorum haereticorum qui dicunt nuptias damnabiles esse.
 
 
-[0365D] {#pl.210.0365d}
+[365D] {#pl.210.365d}
 CAPUT LXIII. Opinio illorum haereticorum qui dicunt nuptias damnabiles esse.
 Praedicti etiam haeretici nuptias damnant. Dicunt enim quidam eorum quod omnibus modis se homo debet purgare ab eo quod habet a principe tenebrarum, id est a corpore, et ideo passim et qualitercunque fornicandum esse, ut citius liberetur a mala natura.
 
 
-[0366A] {#pl.210.0366a}
+[366A] {#pl.210.366a}
 Et ideo nuptias damnant, quae fluxum luxuriae coarctant. Unde, ut fertur, in conciliabulis suis immundissima agunt. Hi dicuntur Cathari, id est diffluentes per vitia, a catha, quod est fluxus; vel cathari, quasi casti, quia se castos et justos faciunt. Vel Cathari dicuntur a cato, quia, ut dicitur, osculantur posteriora catti, in cujus specie, ut dicunt, apparet eis Lucifer. Quod autem nuptiae damnabiles sint, auctoritatibus et rationibus probare conantur. Et primo sic: Nisi exsecrabiles essent nuptiae, Dominus Joannem evangelistam non revocasset a fluctivaga nuptiarum tempestate. Et quia conjugium non consummatur nisi carnali coitu, et ita in peccato, dicunt conjugium exsecrabile esse, ac si amatores essent castitatis, cum potius sint sectatores incestus 213 et luxuriae.
 
 
-[0366B] {#pl.210.0366b}
+[366B] {#pl.210.366b}
 249 Dicunt etiam conjugium obviari legi naturae, quia lex naturalis dictat omnia esse communia 214 : conjugium vero appropriat, quod commune debet esse ex jure naturali. Item, si bonum est nubere, quare dicit Apostolus: Volo vos omnes esse sicut ego sum (I Cor. VII) , id est continentes? Dicunt etiam quod conjugium est causa maximi peccati, id est adulterii, quia nisi conjugium praecederet, non sequeretur adulterium.
 
 ### CAPUT LXIV. Objectorum solutio, et quod nuptiae non sint damnabiles.
 CAPUT LXIV. Objectorum solutio, et quod nuptiae non sint damnabiles.
 
 
-[0366C] {#pl.210.0366c}
+[366C] {#pl.210.366c}
 Praedictis respondemus, quod non ideo Christus Joannem revocavit a nuptiis, quod nuptiae essent exsecrabiles, vel malae, sed ut ad majus bonum invitaret, id est ad virginitatem: melior est enim virginitas, id est expeditior et ad majus bonum promptior, quam castitas conjugalis. Conjugalis enim status multis negotiis implicatur, quibus acquiruntur necessaria vitae, per quae idem status minus promptus est ad bonum. Concedimus etiam conjugium non posse consummari sine carnali coitu, verum carnalis coitus non semper peccatum est: nam per conjugii sacramentum fit, ut carnale commercium aut grave non sit peccatum, aut omnino peccatum non sit. Quot enim non caderent in fornicationis periculum, nisi esset conjugium? Excipitur autem in honestate conjugali, fornicationis peccatum 215 . Unde Apostolus invitans ad fornicationem vitandam, ait: Propter fornicationem autem 216 , unusquisque uxorem suam habeat, et unaquaeque virum suum (I Cor. VII) . Et cum carnis commercium sit de jure naturali, non in hoc conjugium naturali juri obviat, sed potius exornat. In hoc enim jus naturale et carnis commercium exornatur, quod homo passim diversas non cognoscat, sed unam sibi assumat; quod et in brutis animalibus liquet, quae ducta naturali jure, non gaudent paris pluralitate, sed unitate.
 
 
-[0367A] {#pl.210.0367a}
+[367A] {#pl.210.367a}
 Ad ultimam objectionem dicimus quod Apostolus non ideo volebat eos quibus scribebat, esse solutos a conjugio et continentes esse, quod conjugium sit malum, sed ideo quia virginalis status vel vidualis expeditior. Conjugium enim sanctum est, unde et ipsi gentiles in tanta veneratione habuerunt conjugium, quod filios qui nati non erant de conjugio, illegitimos judicabant.
 
 ### CAPUT LXV. Quibus auctoritatibus et rationibus probatur quod conjugium bonum et sanctum sit.
 CAPUT LXV. Quibus auctoritatibus et rationibus probatur quod conjugium bonum et sanctum sit.
 
 
-[0367B] {#pl.210.0367b}
+[367B] {#pl.210.367b}
 Quod autem conjugium bonum et sanctum sit, quod naturale commercium per bona conjugii excusetur, variis rationibus et auctoritatibus probari potest. Ait enim Apostolus: Unusquisque uxorem suam habeat propter fornicationem, et unaquaeque virum suum. Uxori vir debitum reddat, similiter et uxor viro (I Cor. VII) . Item: Mulier sui corporis potestatem non habet, sed vir; similiter et vir sui corporis potestatem non habet, sed mulier (ibid.) . Item Apostolus in prima ad Timotheum: Volo juniores viduas nubere, filios procreare, matres familias esse (I Tim. V) . Audiant etiam haeretici attestantem Apostolum quod neque vir, neque mulier continere potest, nisi uterque consenserit. Item Paulus: Nolite fraudare invicem, et nisi forte ex consensu ad tempus ut vacetis orationi, et iterum revertimini in idipsum, ne tentet vos Satanas propter incontinentiam vestram (I Cor. VII) . Ecce, quomodo debeat esse utriusque consensus. Item Paulus: Dico autem innuptis 250 et viduis: Bonum est illis si sic permaneant, sicut et ego; quod si se non continent, nubant: melius est enim nubere quam uri. Iis autem qui matrimonio juncti sunt, praecipio, non ego, sed Dominus, uxorem a viro non discedere, et vir uxorem non dimittat (ibid.) . Item: Si quis habet uxorem infidelem, et haec consentit habitare cum illo, non dimittat illam; sanctificatus est enim vir infidelis per mulierem fidelem, et mulier infidelis per virum fidelem: alioquin, filii vestri immundi essent, nunc autem mundi sunt (ibid.)
 
 
-[0367D] {#pl.210.0367d}
+[367D] {#pl.210.367d}
 Sed forte haeretici objicient nobis illud Apostoli: Qui habent uxores, sint tanquam non habentes (ibid.) , quod sic intelligendum est; potius servientes Deo quam carnis commercio. Item, qui matrimonio jungit virginem suam, bene facit, et qui non jungit melius facit (ibid.) . Ecce, quomodo Apostolus commendat utrumque, conjugium scilicet et virginitatem, licet virginitatem praeferat. Item Paulus: Mulier altigata est viro, quanto tempore vivit; quod si dormierit, liberata est, cui vult nubat, tantum in Domino (ibid.) . Objiciunt etiam illud Apostoli: Viri diligite uxores vestras, sicut Christus Ecclesiam (Ephes. V) . In quo putant continentiam inter conjugatos, ab Apostolo, velut praeceptum, commendari, quod absit! Non enim hoc ait Apostolus propter continentiam, sed ad confirmandum sincerae dilectionis vinculum, ut, si necesse fuerit, virum aliquid pro uxore pati non recuset, sicut Christus pro desponsata sibi Ecclesia, mortem subire non recusavit. Item, Paulus ad Romanos: Nam quae sub viro est mulier, vivente viro alligata est legi viri, si autem mortuus fuerit vir ejus, soluta est a lege viri: Igitur vivente marito, vocabitur adultera, si fuerit cum aliquo 217 (Rom. VII) . Item, Dominus in Evangelio, cum interrogaretur, si liceret homini dimittere uxorem suam quacunque ex causa, dixit: Non legistis quia qui fecit hominem ab initio, masculum et feminam creavit eos, et benedixit eis dicens: Crescite et multiplicamini (Matth. XIX) . Et dixit Adae: Propter hoc relinquet homo patrem et matrem suam et adhaerebit uxori suae, et erunt duo in carne una. Itaque jam non sunt duo, sed una caro. Quod ergo Deus conjunxit, homo non separet (ibid.) Item, objiciunt haeretici: Quicunque reliquerit domum, aut fratres aut sorores, aut patrem, aut uxorem, etc., centuplum accipiet, et vitam aeternam possidebit (Luc. XVIII) . Dicunt autem quod juxta hanc auctoritatem, Deus praecepit dimittere uxores. Sed intellectus verborum is est: Praecepit Deus, ut intuitu divinae dilectionis, omnem creaturam postponamus 218 Creatori 219 . Item quomodo conjugalis copula Zachariae et Elisabeth, adulterium fuit, quorum genitura, scilicet S. Joannes, repletus est Spiritu sancto adhuc in utero matris? et si Spiritu sancto repletus est, ergo sanctificatus; et si sanctificatus, ergo ab omni peccato mundatus, ergo non ex adulterio conceptus, ergo Zachariae et Elisabeth copula non fuit adulterium.
 
 
-[0368C] {#pl.210.0368c}
+[368C] {#pl.210.368c}
 Sed forsitan dicent ipsum Joannem non esse filium Zachariae. Sed audiant quid dixit angelus ad Zachariam: Nascetur tibi filius (Luc. I) . Item: Octavo die venerunt circumcidere puerum, et vocabant eum nomine patris sui Zachariam (ibid.) . Insuper: Manus Domini erat cum illo, et Zacharias pater ejus repletus est Spiritu sancto, et prophetavit, etc. (Ibid.) Et alibi: Et factum est verbum Domini super Joannem Zachariae filium, in deserto (Luc. III) . Item, sacramentum conjugii in paradiso institutum est a Deo, quando formavit mulierem de costa viri, et instituens unam esse unius, ait: Crescite et multiplicamini, et replete terram (Gen. I) . Item, ad commendandum conjugii sacramentum voluit Christus de conjugata nasci. Et ad idem commendandum interfuit nuptiis et miraculum ibi fecit (Joan. II) . Legimus et de Petro, quod habuit uxorem: quam non duxisset, si credidisset peccatum. Etiam cum per conjugium arctetur fluxus luxuriae, potius videtur esse bonum quam malum, cum apud Deum et homines ignominiosum sit, nasci de non conjugatis. Maxime etiam contradicunt effectui misericordiae Dei 220 , qui conjugium damnant: in hoc enim maxime apparet effectus misericordiae Dei, quod conjugii sacramentum 251 ad hoc instituerit, ut qui continentes esse non possunt, ab incontinentiae peccato excusarentur.
 
 ### CAPUT LXVI. Opinio haereticorum qui dicunt, quod confirmatio nullam habet efficaciam.
 
 
-[0369A] {#pl.210.0369a}
+[369A] {#pl.210.369a}
 CAPUT LXVI. Opinio haereticorum qui dicunt, quod confirmatio nullam habet efficaciam.
 Sunt etiam haeretici qui derogant aliis quibusdam sacramentis, ut confirmationi, ordini et extremae unctioni. Dicunt enim nullam esse virtutem sacramenti confirmationis, cum nec in Evangelio, nec in aliis libris Novi Testamenti legatur esse instituta a Christo, vel ab ejus discipulis.
 
 
-[0369B] {#pl.210.0369b}
+[369B] {#pl.210.369b}
 Ad hoc dicimus quod ubi Christus insufflavit in apostolos, dans eis Spiritum sanctum ad robur, insinuavit eis confirmationis sacramentum. Illa enim virtus quae ab apostolis dabatur per manus impositionem, datur fidelibus per confirmationem. Nec legitur hoc sacramentum in primitiva Ecclesia fuisse datum, nisi ab apostolis. Unde etiam postea non est collatum hoc sacramentum alicui, nisi apostolorum vicariis, qui apostolorum habent vicem. Et si ab aliis praesumptum fuerit, irritum habetur et vacuum, nec inter ecclesiastica reputabitur sacramenta. Virtus autem sacramenti hujus est donatio Spiritus sancti ad robur, qui datus est 221 in baptismo ad remissionem peccatorum. Cum ergo ipsi haeretici judicent 222 magnum esse sacramentum, manus impositionem, cujus vicem retinet hoc sacramentum confirmationis, inique 223 derogant huic sacramento. Quomodo etiam audent derogare auctoritati omnium sanctorum apostolos sequentium, qui maximum testantur esse hoc sacramentum? Quod etiam tantae est dignitatis, quod iterari non debet; sine quo etiam nullus adultus et discretus sine periculo discedit; quod etiam a jejunis tradi debet, nisi aliter cogat necessitas.
 
 ### CAPUT LXVII. Opinio illorum qui dicunt quod ordo non sit sacramentum.
 
 
-[0369C] {#pl.210.0369c}
+[369C] {#pl.210.369c}
 CAPUT LXVII. Opinio illorum qui dicunt quod ordo non sit sacramentum.
 
 
-[0369D] {#pl.210.0369d}
+[369D] {#pl.210.369d}
 Dicunt etiam fidei catholicae inimici, ordinem 224 , ut diaconatum vel sacerdotium, non esse sacramentum quod sic probare conantur: non legitur in aliqua canonica Scriptura apostolos ordinatos fuisse in sacerdotes, cur ergo eorum vicarios sic ordinari oportet 225 ? Item, apostoli, qui majores sacerdotes dicti sunt, non leguntur uncti fuisse chrismate, cur ergo unguntur eorum vicarii? Praeterita merita faciunt et suffragantur 226 ut quis sit dignus aliquo officio; quid ergo confert ordo 227 ?
 
 
-[0370A] {#pl.210.0370a}
+[370A] {#pl.210.370a}
 Ad hoc dicimus quod Christus apostolos instituit sacerdotes, quando dans eis corpus suum, ait: Hoc facite in meam commemorationem (Luc. XXII; I Cor. XI) . Multa etiam reliquit apostolis ordinanda, quae ipse non ordinavit, ut de ordinum collatione, sacerdotum consecratione. Praeterea si ordo nihil conferret ad consecrationem, relinquitur ut laici etiam possint consecrare, ut sacerdotes, quod absurdum videtur. Legitur etiam in Actibus apostolorum quod apostoli septem ordinaverunt diaconos (Act. VI) : a simili intelligendum est ab apostolis alios ordinatos esse sacerdotes. Legitur quoque Jacobum Alphaei ab apostolis ordinatum fuisse Hierosolymorum episcopum. Item, Paulus Timotheum ordinavit episcopum. Item in Epistola ad Corinthios ait: Deum in Ecclesia ordinasse quosdam apostolos, quosdam prophetas, alios doctores, quosdam sacerdotes (I Cor. XII) . Similia habet in Epistola ad Ephesios (Ephes. IV) . Quid ergo absurdius, quam ecclesiasticum destruere ordinem, quem instituerunt sancti Patres, et mater Ecclesia tanta veneratione celebrat. An magis credendum est simplicibus et idiotis, imo a fide Catholica alienis, quam viris prudentibus et religiosis? 252 Quid magis rationabilius est 228 , quam illos esse praeditos quadam spirituali dignitate, qui conficiunt sacramentum eucharistiae? Nonne Christus apostolis et eorum vicariis hanc contulit dignitatem, quae nunc vicariis apostolorum in eorum consecratione confertur?
 
 ### CAPUT LXVIII. Opinio eorum qui dicunt, extremam unctionem non esse sacramentum.
 
 
-[0370C] {#pl.210.0370c}
+[370C] {#pl.210.370c}
 CAPUT LXVIII. Opinio eorum qui dicunt, extremam unctionem non esse sacramentum.
 Dicunt etiam extremam olei unctionem quae datur infirmis, nec esse sacramentum, nec aliquem habere effectum, quia hoc sacramentum unctionis infirmorum ab apostolis institutum non legitur.
 Nos autem dicimus quod sacramentum untionis infirmorum ab apostolis institutum legitur: « Subscripsit in hoc Alanus, Hugoni de Sancto Victore, lib. II De Sacramentis, p. 15 cap. 2; Altisiodorensi, lib. IV Summae, tract. 7, c. 1; Magistro, in 4 dist. 23; sancto Bonaventurae, a. 2, q. 2, et pluribus aliis antiquioribus theologis, qui pariter docuerunt, sacramentum hoc a B. Jacobo fuisse institutum, intelligendo nimirum, non de institutione prima, qua lex aliqua legislatoris auctoritate primo conditur; sed de promulgatione, qua sanctus Jacobus omnium primus sacramentum hoc promulgavit, non quomodocunque, sed prius scripto tradens, et commendans illud posteritati, quo sensu, non absurde ipsum instituisse dicitur: Sic enim etiam legimus, a diversis pontificibus plura fuisse instituta, quae tamen constat, divinae aut apostolicae esse institutionis. Sed quia a pontificibus lege scripta promulgata sunt, aut neglecta ad usum revocata, ab iis institutae dicuntur. Atque ita auctores hos intelligendos et exponendos esse vide apud S. Thomam, Supplem. quaest. 29 a. 3, ad secundum. Et Guil. Estium, in 4, p. 2, dist. 23, § 3, lit. C. Et antea, dist. 1, § 16, ubi etiam expresse docet, adhuc post concilium Tridentinum, a Catholicis disputari, utrum omnia sacramenta a Christo instituta sint immediate? Item, ferendam esse illorum opinionem, qui dicunt, aliqua sacramenta instituta esse ab apostolis. » Ait enim Jacobus apostolus in Canonica sua: Infirmatur quis ex vobis? inducat presbyteros Ecclesiae, et orent super eum, ungentes eum oleo, in nomine Domini, et alleviabit eum Dominus, et si in peccatis sit, dimittentur ei (Jac. V) . In quo ostendit, duplici ex causa sacramentum hoc institutum fuisse, ad peccatorum remissionem, et ad corporalis infirmitatis alleviationem. Unde constat eum qui hanc unctionem fideliter 229 susceperit, tam in anima quam in corpore alleviari 230 , si tamen expediat ut in utroque allevietur. Si autem corporis valetudinem forte illi habere non expedit, illam quae animae est sanitatem in hoc sacramento acquirit.
@@ -945,27 +944,27 @@ Nos autem dicimus quod sacramentum untionis infirmorum ab apostolis institutum l
 ### CAPUT LXIX. Opinio quorumdam, qui dicunt quod locus materialis non est dicendus Ecclesia.
 
 
-[0371C] {#pl.210.0371c}
+[371C] {#pl.210.371c}
 CAPUT LXIX. Opinio quorumdam, qui dicunt quod locus materialis non est dicendus Ecclesia.
 Non desunt qui dicant Locum materialem non esse Ecclesiam, sed conventum fidelium tantum, quia, ut aiunt, locus ad orationem non pertinet: Sicut enim ubique est Deus, sic ubique adorari vel orari potest. Hoc autem probare nituntur auctoritate Christi dicentis Samaritanae: Mulier, crede mihi, venit hora, quando nec in monte hoc, nec in Hierosolymis adorabitis Patrem. Sed venit hora et nunc est, quando veri adoratores adorabunt in spiritu et veritate (Joan. IV) . Item si locus facit ad orationem, cur eremitae antiquitus in abditis locis habitantes, ecclesias non habebant? Cur etiam sacramenta effectum suum habent, etsi non celebrentur in loco qui dicitur ecclesia? Item, quid operantur parietes ad supplicandum ei qui ubique est, cum in illo loco non magis sit quam in alio? 253 Christum etiam in montibus et locis desertis legimus fructuosior orasse, non in locis orationi dedicatis 231 . Item estne oratio fructuosior quae fit in templo, quam illa quae fit in agro, si par fuerit devotio?
 
 ### CAPUT LXX. Praedictorum infirmatio, et ad quid sit institutus locus qui dicitur ecclesia.
 
 
-[0371D] {#pl.210.0371d}
+[371D] {#pl.210.371d}
 CAPUT LXX. Praedictorum infirmatio, et ad quid sit institutus locus qui dicitur ecclesia.
 
 
-[0372A] {#pl.210.0372a}
+[372A] {#pl.210.372a}
 Dicimus, locum vel tempus non esse de substantia orationis, sed circumstantiam. Duo vero sunt de substantia, intentio bona et finis debitus. Nam ut oratio sit meritoria, oportet ut fiat bona intentione, pie et perseveranter, et fine debito, id est pro aeterna salute. Unde Christus ait: Veri adoratores adorabunt Patrem in spiritu et veritate (Joan. IV) ; in spiritu, id est bona intentione, in veritate, hoc est pro veritate 232 , scilicet pro aeterno bono, quod vere verum est bonum, quia immutabile. Locus autem de substantia orationis non est, sed tamen ad orationem institutus est, ut ratione loci ad hoc destinati, ad orandum excitetur humana devotio. Et etiam, institutus ad significandum, quia templum materiale significat templum spirituale, quod est Ecclesia. De quo templo dicit Apostolus: Templum Dei sanctum est, quod estis vos (I Cor. III) . Similiter, nec tempus est de substantia orationis; quia quolibet tempore 233 potest orari Deus. Sunt tamen quaedam horae specialiter orationi deputatae, et non sine ratione; ut media noctis hora, quia illa hora captus est Christus. Hinc David: Media nocte surgebam ad confitendum tibi (Psal. CXVIII) . Prima hora diei similiter orationi deputata est, quia tunc Christus a Judaeis traditus fuit Pilato; eadem etiam hora a mortuis resurrexit, eadem hora Mariae Magdalenae apparuit. Hora quoque tertia orationi deputata est, quia tunc linguis Judaeorum Christus crucifixus est et flagellatus. Eadem quoque hora Spiritus sanctus in die Pentecostes apostolis datus fuit. Similiter, sexta hora, qua Christus crucifixus est; qua etiam hora in die ascensionis cum discipulis discubuit (Act. I) . Similiter, hora nona, quia eadem clamans emisit spiritum, et sanguis de latere fluxit (Joan. XX) . In vespera, de cruce depositus fuit, et antea eadem hora cum discipulis suis in coena discubuerat: hac etiam hora in die resurrectionis, duobus discipulis suis euntibus Emmaus, in fractione panis cognitus fuit (Luc. XXIV) . In completorio, pro discipulis suis Patrem oravit. Eadem hora in sepulcro positus fuit. Propter has rationes, praedictae horae specialiter deputatae sunt orationi.
 
 
-[0372D] {#pl.210.0372d}
+[372D] {#pl.210.372d}
 Quod autem de eremitis objiciunt, non obest, quia nec locus de substantia orationis est, et ipsi eremitae causa humilitatis in solitudinibus et locis abditis latebant.
 Ex his patet aliarum objectionum solutio. Christus enim ideo in locis desertis oravit, ut insinuaret quod homo a tumultu saecularium cogitationum debet animum secludere, dum orat Deum. Unde ipse ait: Cum oraveris, intra in cubiculum, et clauso ostio ora Patrem in abscondito, etc. (Matth. VI) .
 
 
-[0373A] {#pl.210.0373a}
+[373A] {#pl.210.373a}
 Oravit etiam ideo in desertis, ut per hoc insinuaret quod ubique potest orari Deus. Dicimus etiam, quod sola devotio operatur ad meritum orationis, locus tamen excitat ardorem devotionis.
 
 ### CAPUT LXXI. Quibus auctoritatibus probatur quod materialis locus dicatur domus Dei et orationis.
@@ -975,44 +974,44 @@ Quod locus materialis dicatur domus Dei, ad quam conveniunt fideles ut orent, va
 ### CAPUT LXXII. Quibus auctoritatibus et rationibus dicant haeretici quod orationes sanctorum non prosunt vivis; nec vivorum orationes defunctis, et quod sancti non orent pro vivis.
 
 
-[0373C] {#pl.210.0373c}
+[373C] {#pl.210.373c}
 CAPUT LXXII. Quibus auctoritatibus et rationibus dicant haeretici quod orationes sanctorum non prosunt vivis; nec vivorum orationes defunctis, et quod sancti non orent pro vivis.
 Dicunt etiam haeretici quidam orationes sanctorum non prodesse vivis, nec vivorum orationes mortuis. Probare etiam videntur, quod sancti non orant pro vivis, quia sciunt qui sint salvandi vel damnandi; pro illis autem quos sciunt salvandos, non orant, quia superflua esset oratio, quia sive orent sive non, salvabuntur: Si vero orarent pro damnatis, non assequerentur quod petunt, et ita, beati non essent; beatus enim est cui omnia optata succedunt. Item, quilibet judicabitur secundum opera sua, et non aliena merita, nec pro alienis meritis reddetur ei. Et ideo, orationes sanctorum non prosunt vel quantum ad meritum, vel quantum ad praemium, quia non augent merita vel praemia. Item, sancti non sunt in loco merendi, sed recipiendi, ergo orationibus nec aliis bonis merentur sibi vel aliis. Item in Evangelio Lucae legitur, quod Abraham dixit animae divitis quae erat in inferno: Magnum chaos firmatum est inter nos et vos (Luc. XVI) . Ubi chaos nihil aliud vocavit, nisi dissimilitudinem bonorum et malorum, tantam, ut etiam sancti damnatis non compatiantur. Si vero non compatiuntur, nec orant pro eis.
 
 ### CAPUT LXXIII. Praedictorum determinatio.
 
 
-[0374A] {#pl.210.0374a}
+[374A] {#pl.210.374a}
 CAPUT LXXIII. Praedictorum determinatio.
 Ad praedicta dicimus, quod et vivi orant pro mortuis, et mortuis prodest; et animae defunctorum, ut verbi gratia, Petri et Pauli 234 pro vivis, et eis prodest. Nisi enim sancti qui sunt in paradiso pro nobis orent, frustratoria esset quotidiana Ecclesiae oratio, quae fit 235 ad sanctos, ut pro nobis orent, nec locum haberent litaniae. Quis autem dicere audeat Dei Ecclesiam in his decipi, et suis orationibus frustrari? Cum unusquisque habeat angelum sibi ad custodiam deputatum, nonne verum est angelos velle eorum salutem, et interpellare pro eis? Paulus etiam dicit 236 , Christum pro nobis interpellare apud Patrem, et si caput interpellat, nonne et membra, id est sancti? Alia iterum auctoritas dicit, quod angeli repraesentant Deo nostras orationes. Quid autem est hoc, nisi angelos pro nobis orare, et nostras orationes Deo offerre, ut nostri misereatur? De anima quoque divitis, legitur quod oravit pro fratribus vivis, ne venirent in 255 locum tormentorum (Luc. XVI) . Si ergo in inferno damnatus et malitia depravatus, oravit pro salute suorum, multo magis sancti qui praediti sunt misericordia, orant pro salute vivorum. Nonne ipsi compatiuntur miseriae vivorum? et si in illis est compassio, et voluntas 237 , et si volunt eorum salutem, videntur pro eis orare.
 
 
-[0374C] {#pl.210.0374c}
+[374C] {#pl.210.374c}
 Dicimus etiam quod sancti vivorum futuram salutem vel damnationem nesciunt, sed solus Deus: sic nec diem judicii sciunt. Et quia nesciunt salutem vel damnationem vivorum, promptiores sunt ad bonum quam ad malum, magisque flectuntur ad salutem quam ad damnationem: et sic volunt vivorum salutem et pro eis orare videntur. Sed Gregorii auctoritas qua dicitur: « Quid non vident, qui videntem omnia vident? » huic opinioni obviare videtur; sed hujus auctoritatis sensus est: « Quid non vident, » subaudi, de iis quae pertinent ad eorum salutem, quasi dicat: Omnium cognitionem habent quae pertinent ad eorum salutem. Non quod omnia sciant, sed ea quae scire est de eorum salute, ut haec universitas sit accommoda, non vaga 238 . Objiciunt etiam haeretici: Si sancti orant pro salute viventium damnandorum, non assequuntur quod petunt, et ita beati non sunt, quia beatus est cui omnia optata succedunt. Sed ad hoc dicimus quod, licet non assequantur omnia quae petunt vel volunt pro aliis, non minus ideo beati sunt: sic enim intelligendum est quod dicitur: Beatus cui omnia optata succedunt, subaudi, sibi, etsi non aliis. Si enim scirent damnationem alicujus, non pro eo rogarent. Unde illi qui sunt in patria, non orant pro iis qui sunt in gehenna, quorum damnatio aeterna est 239 . Item, quamvis quisque judicetur secundum propria merita 240 , tamen orationes sanctorum prosunt viventibus, ut eis infundatur gratia remissionis peccatorum, et justificentur, et sic sua justitia mereantur. Si enim in vita aliquis potest mereri primam gratiam 241 , vel majorem gratiam, multo magis sancti per suas orationes et preces, possunt vivis mereri gratiam, vel eam facere majorem 242 : quia et hoc sancti meruerunt in vita 243 , ut viantibus prodessent eorum orationes in patria existentium. Deus enim ab aeterno praevidit, ut ad orationes sanctorum quibusdam conferret, vel peccatorum remissionem, vel gratiae multiplicationem, aut alia corporis vel animae commoda. Et quamvis sancti jam in patria non mereantur sibi, in via tamen existentes, hoc meruerunt, ut orationes eorum in patria existentium viatoribus prodessent. Quod autem Abraham dixit magnum chaos firmatum esse (Luc. XVI) , sic intelligitur: Sancti non compatiuntur his qui sunt in inferno, quia certa est eorum damnatio, sed iis tantum compatiuntur, qui ad utrumque se habent. Vivorum etiam orationes aliis prosunt. Unde in Actibus apostolorum legitur quod Petrus oratione sua paralyticum curavit (Act. IX) , et Tabitham suscitavit a mortuis. (Ibid.) Et Jacobus Apostolus ait: Multum valet deprecatio justi assidua (Jacob. V) . Christus etiam ait Petro: Oravi pro te ut non deficeret fides tua (Luc. XXII) . Ecclesia etiam pro schismaticis et haereticis orat, ut Deus convertat eos ad poenitentiam: quod non faceret, nisi crederet orationes posse iis prodesse. Christus etiam pro suis persecutoribus oravit (Luc. XXIII) . Stephanus pro suis lapidatoribus intercessit (Act. VII) ; quorum multi postea ad fidem sunt conversi. Palam 244 etiam est quod orationes vivorum prosunt mortuis, cum tota Ecclesia Dei oret pro defunctis, ut vel poena sit tolerabilior, vel citior liberatio. Si sancti ut Petrus et Paulus habent potestatem ut suscitent mortuos orationibus suis, multo magis videntur habere potestatem subveniendi mortuis in purgatorio, ut citius liberentur.
 
 
-[0375D] {#pl.210.0375d}
+[375D] {#pl.210.375d}
 Hoc autem clamant omnes auctoritates sanctorum, quibus contraire irreligiosum est, Augustinum videlicet et alios mendaces fuisse asserendo. Et si libros Machabaeorum reciperent, apertam auctoritatem ibi invenirent super hoc ubi videlicet dicitur: « Vir fortissimus Judas, collatione facta, duodecim millia drachmas misit Jerosolymam, offerri pro 256 peccatis mortuorum sacrificium (II Mach. XII) . » Sancti etiam nonne possunt hoc mereri bonis operibus apud Deum, ut orationibus et aliis benefactis subveniant animabus amicorum suorum?
 
 ### CAPUT LXXIV. Opinio haereticorum, qui dicunt quod non debemus carnes comedere.
 
 
-[0376A] {#pl.210.0376a}
+[376A] {#pl.210.376a}
 CAPUT LXXIV. Opinio haereticorum, qui dicunt quod non debemus carnes comedere.
 Asserunt praefati haeretici, carnibus vesci esse mortale peccatum. Quod sic probare conantur: Legitur Deus maledixisse terrae (Gen. III) , et in maledictione terrae, maledixisse animalibus quae vivunt de terra, et ideo, quibus maledixit Deus non est utendum. Item, caro descendit a carne sensitiva 245 , immunditia, per luxuriam; immundis autem non est utendum 246 . Item, caro praebet fomentum luxuriae, et ideo a carnibus abstinendum est, quia ab omnibus quae praebent incitamenta peccati, abstinendum est. Praeterea, non legitur quod Christus carnes comederit, et ideo non comedit, ut nobis exemplum abstinendi a carnibus praeberet, et ita ab eis cavendum insinuavit. Sancti etiam leguntur abstinuisse a carnibus, et non sine causa 247 ; ergo et nobis abstinendum est.
 
 ### CAPUT LXXV. Praemissorum determinatio, quod non est malum comedere carnes.
 
 
-[0376B] {#pl.210.0376b}
+[376B] {#pl.210.376b}
 CAPUT LXXV. Praemissorum determinatio, quod non est malum comedere carnes.
 
 
-[0376C] {#pl.210.0376c}
+[376C] {#pl.210.376c}
 Ad haec dicimus, quod non ideo abstinendum est a carnibus, quod terrae maledixit Deus, quia simili ratione abstinendum esset a fructibus. Terrae autem maledici nihil aliud fuit, quam eam sterilitati subjici. Nam quae ante peccatum Adae fertilis erat 248 ad omnes fructus sponte ferendos, post peccatum, et pro peccato sterilitate damnata est, ita ut raros faciat fructus, nec sine labore hominum 249 , spinas et tribulos germinans (Gen. III) . Non tamen ideo damnata est caro, ut ea non sit licitum uti, quamvis propter peccatum Adae sit infirmata. Et quamvis ex traduce producatur caro ex carne, mediante luxuriae pruritu 250 , non tamen est immunda quantum ad esum. Quid enim prohibet ad comedendum quod concepta est per pruritum 251 ? quae immunditia ex hoc in carne ut prohibeatur a comestione? Nihil apud Deum reputatur immundum, nisi ratione peccati; cum ergo bestiarum caro non sit peccato subjecta, cur prohibetur ab esu hominum? Bonum dicimus a carnibus abstinere, non quia sint malae, sed quod carnali concupiscentiae praestant fomenta, non tamen est peccatum edere. Quia ut ait Apostolus: Omnia mihi licent, sed non omnia expediunt (I Cor. VI) ; quod intelligitur de esu carnium. Item, quamvis non legeretur quod Christus comederit carnes, non est tamen verum quod non comederit: multa enim fecit Christus quae scripta non sunt. Christus autem comedit agnum paschalem cum discipulis suis, de quo non est dubium, cum in Evangelio legatur: Ubi vis paremus tibi comedere Pascha? (Matth. XXVI) . Ibi per pascha agnus paschalis intelligitur.
 
 
-[0377A] {#pl.210.0377a}
+[377A] {#pl.210.377a}
 Sancti autem a carnibus abstinuerunt, non quod malae essent, vel edere malum esset, sed ne fomentum concupiscentiae eis praeberent.
 
 ### 257 CAPUT LXXVI. Quibus auctoritatibus et rationibus probatur quod non tenetur abstinere a cibis quos Deus creavit.
@@ -1020,79 +1019,79 @@ Sancti autem a carnibus abstinuerunt, non quod malae essent, vel edere malum ess
 CAPUT LXXVI. Quibus auctoritatibus et rationibus probatur quod non tenetur abstinere a cibis quos Deus creavit.
 
 
-[0377B] {#pl.210.0377b}
+[377B] {#pl.210.377b}
 Isti errori multis auctoritatibus et rationibus obviari potest. Probatum est superius omnia a Deo creata esse; sed nihil a Deo creatum est immundum. Ergo nec caro est immunda. Ergo abstinendum non est a carne propter ejus immunditiam. Item, qua ratione dicunt abstinendum esse a carnibus, et non ab ovis, cum ova magis praebeant fomentum luxuriae quam carnes? Cur etiam non abstinent a piscibus, qui etiam quadam seminativa ratione nascantur, et quidam etiam delicati pruritum excitent libidinis. Praeterea, quare etiam utuntur leguminibus, ut fabis, et pisis, quae magis ventositatem faciunt et libidinem succendunt? Legitur quoque in Actibus apostolorum dictum esse Petro: Quod Deus creavit, immundum ne dixeris (Act. X) . Apostolus etiam reprehendit haereticos illos, qui prohibent nubere et abstinere a cibis quos Deus creavit (Tim. IV.) Dominus etiam mittens discipulos suos ad praedicandum, ait: In quamcunque domum intraveritis, manete, edentes et bibentes quae apud illos sunt (Luc. X.) Idem Dominus, ut praeostensum est, comedit pascha, id est agnum paschalem. Item Christus ait: Omne quod in os intrat, non coinquinat hominem (Matth. XV) . Ergo nec caro. Item Apostolus: Omne quod de macello venit, manducate, nihil interrogantes propter conscientiam (I Cor. X) . Idem: Omnis creatura Dei bona est, et nihil rejiciendum quod cum gratiarum actione percipitur: sanctificatur enim per verbum Dei et orationem (Tim. IV) . Item ad Titum: Omnia munda mundis, coinquinatis et infidelibus nihil est mundum (Tit. I) . Sed objiciunt haeretici quod Apostolus prohibet comedere carnes et bibere vinum, dum dicit: Bonum est homini non comedere carnes, et non bibere vinum (Rom. XIV) . Sed dicimus quod Apostolus non prohibet hic usum carnis vel vini, sed dat consilium abstinendi. Haec contra haereticos praedictos dicta sufficiant. Nunc ad illos qui Waldenses dicuntur, stylum vertamus.
 
 ### LIBER SECUNDUS. CONTRA WALDENSES.
 
 
-[0378B] {#pl.210.0378b}
+[378B] {#pl.210.378b}
 LIBER SECUNDUS. CONTRA WALDENSES.
 
 ### 258 CAPUT PRIMUM. Quibus auctoritatibus et rationibus probatur quod nullus debeat praedicare, nisi sit a majore praelato missus.
 
 
-[0377] {#pl.210.0377}
+[377] {#pl.210.377}
 258
 CAPUT PRIMUM. Quibus auctoritatibus et rationibus probatur quod nullus debeat praedicare, nisi sit a majore praelato missus.
 
 
-[0377C] {#pl.210.0377c}
+[377C] {#pl.210.377c}
 Sunt quidam haeretici qui se justos esse fingunt, cum sint lupi veste ovina induti. De quibus Dominus in Evangelio dicit: Attendite a falsis prophetis qui veniunt ad vos in vestimentis ovium, intrinsecus vero sunt lupi rapaces (Matth. VII) . Hi Waldenses dicuntur, a suo haeresiarcha, qui vocabatur Waldus, qui suo spiritu ductus, non a Deo missus, novam sectam invenit, scilicet ut sine praelati auctoritate, sine divina inspiratione, sine scientia, sine litteratura 252 praedicare praesumeret. Sine ratione philosophus, sine visione propheta, sine missione apostolus, sine instructore 253 didascalus, cujus discipuli, imo, muscipuli, per diversas mundi partes, simplices seducunt, a vero avertunt 254 , non ad verum convertunt. Qui potius ut satient ventrem quam mentem 255 , praedicare praesumunt, et cum non velint laborare propriis manibus ut acquirant victum, malunt otiose vivere et falsa 256 praedicare, ut venentur cibum (I Cor. IV) ; cum Paulus dicat: Qui non laborat, non manducet (II Thess. III) . Qui primo, in hoc navigant contra divinam auctoritatem, et contra sacrae Scripturae praeconia, quod praedicant non missi a superiori praelato, aut a Deo; nam a Deo missos esse non probant eorum opera, nec miracula comprobant. Missio enim a Deo facta, et operibus probatur bonis, et miraculis comprobatur. Nec etiam legimus aliquem sanctum praedicasse nisi missum. Nam et Christus a Patre missus est, nec venit ad praedicandum nisi secundum Patris beneplacitum. Hoc idem patet in prophetis et apostolis, eorumque vicariis. Jonam 257 a Deo missum legimus (Jon. I) Et ad Jeremiam ait Dominus: Priusquam te formarem in utero, novi te, et antequam exires de vulva, sanctificavi te, prophetam in gentibus dedi te (Jer. I) . Amos etiam dicit se missum esse a Deo cum esset pastor ovium (Amos I) . Et Spiritus sanctus introducitur in Malachia ad Patrem ita loquens de Joanne Baptista: Ecce mitto Angelum meum ante faciem tuam (Malac. III, Matth. II) . Isaias etiam legitur a Deo missus (Isa. I) . Et quid opus singulos recensere? Omnes prophetas Veteris Testamenti legimus a Deo missos fuisse. Similiter et discipuli Christi dicti sunt apostoli, quasi super alios missi 258 . Similiter et eorum vicarii missi sunt. Per hoc etiam quod Christus misit apostolos et alios ad praedicandum, signatum est, quod minores in Ecclesia Dei praedicare non debent, nisi a majoribus mittantur. Et cum in Ecclesia Dei distribuantur ordines per majores 259 , ita praedicandi officium, cum sit maximum in Ecclesia Dei. Et sicut nullus promoveri debet 259 ad sacerdotium, nisi eo modo quo Aaron, hoc est, ut sibi non usurpet, sic nec aliquis ad officium praedicatoris sua auctoritate accedere debet. Unde Core, sicut legitur in Numeris, cum sociis, quia alienum officium usurpavit, igne periit (Num. XVI) . Legitur etiam in libro quarto Regum, quod Ozias rex quia sacrificandi officium sibi usurpavit, lepra percussus est (IV Reg. XV; II Paral. XXVI) . Similiter, lepra spirituali, id est peccato mortali percutitur, qui praedicatoris officium sibi usurpat. Apostolus etiam ad Romanos ait: Quomodo praedicabunt nisi mittantur? (Rom. X.) Quia non sunt veri apostoli nisi missi 260 . Item, in Epistola secunda ad Corinthios, pseudopraedicatores arguit 261 , quia missi non erant, sed sua auctoritate praedicabant (II Cor. XI) . Ipse vero missus fuit a superiori, id est a Christo. Nam etiam ad Romanos, de Christo loquens, ait: Per quem accepimus gratiam et apostolatum (Rom. I) 262 . Quomodo etiam praedicabunt illitterati qui Scripturas non intelligunt 263 ? nonne eorum praedicatio potius est in ruinam multorum quam resurrectionem? Item, quomodo litteras noverunt, qui non didicerunt? Videmus etiam sanctiores iis non praedicare, qui intellectum sacrae Scripturae habent, ut multos Cistercienses, quia nimirum missi non sunt. Si sapientibus et sanctis periculosum 264 est praedicare, periculosissimum est idiotis, qui nesciunt quod praedicandum, quibus praedicandum, quomodo praedicandum, quando praedicandum, ubi praedicandum. Ipsi etiam obviant Apostolo 265 , in hoc quod mulierculas secum ducunt, et eas in conventu fidelium praedicare faciunt, cum Apostolus dicat in Epistola prima ad Corinthios: Mulieres in ecclesia taceant: non enim permittitur eis loqui, sed subditas esse, sicut et lex dicit: si quid autem volunt discere, viros suos domi interrogent; turpe enim est mulierem in ecclesia loqui (I Cor. XIV) . Item Apostolus in Epistola prima ad Timotheum: Mulier in silentio discat cum omni subjectione; docere autem mulieri non permitto, neque dominari in virum (I Tim. II) . De his haereticis ait etiam Apostolus in Epistola secunda ad Timotheum: Hoc autem scito, quod in novissimis diebus instabunt tempora periculosa, et erunt homines seipsos amantes, cupidi, elati, superbi, blasphemantes, parentibus inobedientes, ingrati, scelesti, sine affectione, sine pace, criminatores, incontinentes, immites, sine benignitate, proditores, protervi, tumidi, voluptatum amatores magis quam Dei, habentes speciem quidem pietatis, virtutem autem ejus abnegantes; et hos devita: ex his enim sunt qui penetrant domos, et captivas ducunt mulierculas, oneratas peccatis, quae ducuntur variis desideriis, semper discentes, et nunquam ad veritatis scientiam pervenientes (II Tim. III) . Haec omnia maxime conveniunt Waldensibus, qui elati sunt, praelatis Ecclesiae detrahentes; superbi, propria opera jactantes; blasphemi in Deum per haereses, parentibus carnalibus et spiritualibus inobedientes 266 , quia negant obedientiam praelatis suis; scelesti, quia suas animas et alias pravis dogmatibus interficiunt; sine affectione ad aliquem 267 , sine pace, alios inquietantes, criminatores, quia aliis crimina imponunt; incontinentes tamen in conciliabulis suis gulae indulgent et luxuriae intendunt, ut testantur illi qui a consortiis eorum recedunt; immites, exercendo lites; sine bonitate, quia subvenire aliis nolunt; proditores, quia secreta aliorum revelant; tumidi corde inflati, profana religione protervi et procaces, speciem quidem pietatis habentes, virtutem autem ejus abnegantes, quia extrinsecus religionem praetendunt, intrinsecus autem sunt lupi rapaces; caeci non intelligentes quid loquuntur, nec de quibus agunt; voluptatum amatores, carnales laetitias spiritualibus praeponentes 268 . Isti sunt qui penetrant domos viduarum et eas decipiunt; hi sunt qui semper laborant in gymnasiis suis, ut addiscant, et nunquam ad scientiam veritatis pervenient.
 
 ### 260 CAPUT II. Quibus auctoritatibus et rationibus muniti Waldenses, dicunt neminem debere alicui obedire nisi Deo.
 
 
-[0380C] {#pl.210.0380c}
+[380C] {#pl.210.380c}
 260
 CAPUT II. Quibus auctoritatibus et rationibus muniti Waldenses, dicunt neminem debere alicui obedire nisi Deo.
 
 
-[0380D] {#pl.210.0380d}
+[380D] {#pl.210.380d}
 Isti Waldenses asserunt neminem debere obedire alicui homini, sed soli Deo. Quod probare nituntur auctoritate Petri et Joannis, qui ni in Actibus apostolorum legitur, ad Scribas et Pharisaeos loquens ait: Vos ipsi judicate an potius obediendum sit Deo praecipienti, an vobis prohibentibus (Act. 4 et V) . Quasi dicat: Erratis, prohibentes quae Deus praecipit, nec estis audiendi: ubi enim superior praecipit, et inferior contradicit, non est inferior audiendus. Dicunt etiam quod si homini obediendum est, propter Deum obediendum est, et non propter hominem, et sic soli Deo obediendum est. Item, si homini homo obediret in quibus obediendum non est, peccaret, quia in hoc non obediret Deo. Item, Samuel ad Saul: Species ariolandi est nolle obedire (I Reg. XV) . Species ariolandi est, quodammodo Deum negare per inobedientiam; sed nolle obedire homini, non est ariolari, sed non velle obedire Deo. Deo igitur obediendum est, et non homini, quia per hoc quod non obedimus homini, non ariolamur, sed per hoc quod negamus obedientiam Deo.
 
 ### CAPUT III. Solutio praemissorum, et quod Deo et hominibus obediendum est.
 
 
-[0381B] {#pl.210.0381b}
+[381B] {#pl.210.381b}
 CAPUT III. Solutio praemissorum, et quod Deo et hominibus obediendum est.
 His respondendum est quod Deo et homini obediendum est, sed Deo magis quam homini: homini tamen etiam, quia est super homines potestas ordinata a Deo, quia ut ait Apostolus: Non est potestas nisi a Deo (Rom. XIII) 269 . Unde Christus ad Pilatum: Non haberes in me potestatem, nisi tibi datum esset desuper (Joan. XIX) . Si ergo Pilatus, qui ab imperatore Romano potestatem terrenam acceperat, eam super Christum habebat, longe fortius 270 et alius homo super alios homines. Christus etiam patri putativo et Matri obediens fuit (Luc. II) . Petrus autem et Joannes, per hoc quod dicunt potius esse obediendum Deo praecipienti quam hominibus (Act. V) , non negant homini esse obediendum, sed potius Deo quam homini. Homini tamen nunquam est obediendum in malis, sed tantum in bonis: et in hoc quod quis obedit homini in bono, obedit Deo. Quod autem Samuel ait, species ariolandi est nolle obedire (I Reg. XV) , intelligitur in eo casu, quando ex praecepto divino, vel inspiratione divina quispiam alicui aliquid injungit; sicut Samuel ex inspiratione divina, vel praecepto divino injunxerat Sauli ut exspectaret eum ad offerendum sacrificium. In eo igitur quod non exspectavit, Deo inobediens fuit, et non tantum homini; et haec inobedientia quodammodo species ariolandi fuit.
 
 ### 261 CAPUT IV. Auctoritates quibus probatur quod hominibus obediendum est, maxime praelatis.
 
 
-[0381D] {#pl.210.0381d}
+[381D] {#pl.210.381d}
 261
 CAPUT IV. Auctoritates quibus probatur quod hominibus obediendum est, maxime praelatis.
 Quod autem hominibus, et maxime praelatis obediendum sit, manifeste ostendit Apostolus in Epistola ad Romanos, dicens: Omnis anima potestatibus sublimioribus subdita sit; non est enim potestas nisi a Deo: quae autem sunt a Deo, ordinata sunt. Itaque qui resistit potestati, Dei ordinationi resistit (Rom. XIII) . Et infra: Ideo et tributa praestatis; ministri enim Dei sunt, in hoc ipsi deservientes (ibid.) . Petrus etiam in Epistola canonica ait obediendum esse dominis suis, non solum modestis sed etiam dyscolis (I Petr. III) . Dicit etiam Dionysius in Hierarchia, quod angeli invicem obediunt, minores scilicet majoribus. Bruta quoque animalia sibi invicem obediunt; quod apparet etiam in minimis animalibus, id est apibus; nam et apes regem habent.
 
 
-[0382A] {#pl.210.0382a}
+[382A] {#pl.210.382a}
 Potestates ergo tam ecclesiasticae quam saeculares ordinatae sunt a Deo; ut superiores inferiores rogant, et ut subditi laudem 271 habeant ex illis si bene agant; vel, si male, puniantur 272 . Debent subditi suis obedire praelatis, sive boni sint, sive mali, in bonis tamen, et non in malis. Obedientia enim est animi deliberantis, honestae et justae jussionis effectus; quia in his debemus obedire praelatis quae juste deliberant et juste imperant. Sunt autem quaedam sine quibus non est salus, ut adimpletiones praeceptorum moralium, in quibus omnino tenemur obedire praelatis.
 
 
-[0382B] {#pl.210.0382b}
+[382B] {#pl.210.382b}
 Sunt aliae in quibus non est salus, ut mortalia peccata, in quibus agendis, nulli est obediendum. Sunt et alia media, cum quibus est salus, et sine quibus est salus, ut carnes comedere, vel non comedere. Praedicare autem laico non licet, et ei periculosum est 273 , quia non intelligit quod dicit, nec Scripturas intelligit quas exponere praesumit 274 . Ergo si praelatus ei injungat ut taceat, tenetur tacere; et si non tacet, mortaliter peccat.
 
 
-[0382C] {#pl.210.0382c}
+[382C] {#pl.210.382c}
 Unde, si sub poena excommunicationis prohibet ei praedicare, si praedicet, sententiae excommunicationis subjacet. Quare, isti Waldenses qui contra praeceptum domini papae praedicant, imo contra totam Ecclesiam, huic sententiae subjacent. In concilio etiam Lateranensi in eos sententia excommunicationis lata est. Unde eis etiam communicandum non est, cum sententia apostolica ab Ecclesia praecisi sint. Ideo autem excommunicati sunt, quia officium non suum usurpant contra fidem et quidem verbis Ecclesiam praedicant, cui factis derogant, et os in coelum ponunt, Romanae curiae detrahentes, cum instar sacrilegii sit, de facto summi pontificis disputare. Quibus etiam magis credendum est, idiotis, an sapientibus Ecclesiae universis? Si ergo in his quae non sint periculosa, sed indifferentia, ut, abstinere a carnibus vel a vino, obedimus majoribus et praelatis Ecclesiae, multo magis tenentur praedicti haeretici praelatis Ecclesiae obedire in his quae periculosum est facere; cum praelati sententia (testante Gregorio) sive justa sit sive injusta, non solum timenda, sed etiam tenenda sit.
 
 ### CAPUT V. Ovinio eorum qui dicunt quod bonis praelatis tantum sit obediendum eorumque refutatio.
 
 
-[0382D] {#pl.210.0382d}
+[382D] {#pl.210.382d}
 CAPUT V. Ovinio eorum qui dicunt quod bonis praelatis tantum sit obediendum eorumque refutatio.
 
 
-[0383A] {#pl.210.0383a}
+[383A] {#pl.210.383a}
 Forte dicent quidam haeretici, quod bonis praelatis obediendum est, qui apostolorum vicarii sunt vita et officio; non vero iis qui apostolorum vitam non habent, nec 262 officium eorum retinent, quia hi mercenarii sunt, non pastores.
 Verum his obviat beatus Clemens, dicens: « Sacerdotes et reliqui ministri Ecclesiae, omnisque plebs, episcopos suos diligere debent, eorumque praeceptis obedire; etiamsi ipsi aliter agant (quod absit), nisi in fide erraverint. » Item Eusebius papa: « Oves quae suo pastori commissae sunt, eum reprehendere non debent, nisi a fide exorbitaverit, » nec ullatenus accusare possunt; quia facta pastoris, gregis gladio ferienda non sunt 275 .
 
 ### CAPUT VI. Auctoritate probare conantur haeretici quod tantum apostolorum imitatoribus obediendum est.
 
 
-[0383B] {#pl.210.0383b}
+[383B] {#pl.210.383b}
 CAPUT VI. Auctoritate probare conantur haeretici quod tantum apostolorum imitatoribus obediendum est.
 Quod autem illis solis potestas ligandi et solvendi data sit, qui doctrinam simul et vitam apostolorum servant, variis conantur auctoritatibus probare. Ait enim Augustinus, in libro De Baptismo: « Remissionem peccatorum per seipsum facit Deus, vel per columbae membra. » Dicit etiam idem Augustinus, peccata vel commissa dimitti a sanctis.
 Idem super Exodum, ubi de lamina aurea sacerdotis loquitur, quae semper erat in fronte sacerdotis. « Haec, inquit, significat fiduciam bonae vitae, quam qui vere, perfecteque, non tantum significatione, sed veritate sacerdos habet, solus potest peccata auferre. » Item Gregorius: « Illi soli habent in carne positi 276 , ligandi et solvendi potestatem sicut sancti apostoli, qui illorum exempla simul cum doctrina tenent. » Item ex dictis Gregorii: « Haec soli Petro concessa est potestas, et imitatoribus Petri, nam quicunque Petri vestigia imitantur, habent hanc ligandi et solvendi potestatem. » In Malachia etiam legitur: Maledicam benedictionibus vestris (Malach. II) . Et alibi: Vae illis qui vivificant animas quae non vivunt, et mortificant animas quae non moriuntur (Ezech. XIII) . Si enim maledicit Dominus benedictionibus eorum, et si animae quas vivificant, non vivunt, quomodo per eos gratia benedictionis datur 277 ?
@@ -1100,30 +1099,30 @@ Idem super Exodum, ubi de lamina aurea sacerdotis loquitur, quae semper erat in 
 ### CAPUT VII. Praemissorum determinatio. Quod omnes sacerdotes habent ligandi et solvendi potestatem.
 
 
-[0383D] {#pl.210.0383d}
+[383D] {#pl.210.383d}
 CAPUT VII. Praemissorum determinatio. Quod omnes sacerdotes habent ligandi et solvendi potestatem.
 Ad hoc dicimus, quod omnes sacerdotes habent potestatem ligandi et solvendi, sed illos solos digne ac recte hac potestate uti, qui praediti sunt vita et doctrina apostolica, et ad hoc referendae sunt praedictae auctoritates, quae dicunt injustos sacerdotes nec ligare nec solvere, id est nec digne, nec recte. Absolute tamen per illos qui sancti non sunt, fit remissio vel retentio peccatorum. Dat enim Deus benedictionem digne petenti, etiam per indignum ministrum. Quod autem in Malachia legitur: Maledicam benedictionibus vestris (Malach. II) , sic intelligitur, Benedictionibus vestris, id est iis quae nostris benedictionibus non possidetis, maledicam, quia me vos deserente, vobis cedent in malum. Vel sic: et si benedicunt sanctis, non hoc faciunt ex vero corde; et sic, benedictio vertitur eis in maledictionem. Vel sic: quod a vobis benedicitur, a me maledicitur, quia male agentibus benedicunt, adulanturque peccantibus, dummodo sint divites 278 . Vel intelligatur hoc dici contra haereticos ab Ecclesia praecisos et excommunicatos, quorum benedictiones 263 sunt maledictiones, qui eorum sequuntur errores. Illud autem, Vae illis qui vivificant animas, id est se vivificare dicunt, intelligitur de his qui absque clave scientiae et forma bonae vitae, ligare vel solvere praesumunt.
 
 
-[0384B] {#pl.210.0384b}
+[384B] {#pl.210.384b}
 Quod vero potestatem ligandi et solvendi habeant omnes sacerdotes, testatur Hieronymus super illum locum Evangelii, ubi Dominus ait Petro: Tibi dabo claves regni coelorum, etc. (Matth. XVI) . « Habent eamdem judiciariam potestatem caeteri apostoli, habet et omnis Ecclesia in episcopis et presbyteris, sed ideo Petrus eam specialiter accepit, ut omnes intelligant quod quicunque ab unitate fidei et societate Ecclesiae se separaverit, nec a peccatis solvi, nec coelum potest ingredi. » Item quod sacerdos etiam si malus sit, gratiam tamen transfundat pro suae dignitatis officio, Augustinus ostendit dicens: « Dictum est a Domino, in Numeris, ad Moysen et Aaron sacerdotes: Vos ponite nomen meum super filios Israel, ego Dominus benedicam eos (Num. VI) . » Ut gratiam per ministerium ordinati transfundat hominibus, nec voluntas sacerdotis obesse vel prodesse potest, sed meritum benedictionem poscentis. Quanta autem sit dignitas sacerdotalis officii et ordinis, hinc advertimus. Augustinus dicit in libro Quaestionum Veteris et Novi Testamenti: « Dictus est de nequissimo Caipha, inter caetera: Hoc autem a semetipso non dixit, sed cum esset pontifex anni illius, prophetavit (Joan. II) , » per quod ostenditur spiritum gratiarum personam 279 non sequi indigni vel digni, sed ordinem traditionis, ut, quamvis aliquis boni meriti sit, non tamen possit benedicere, nisi fuerit ordinatus, ut nihil ministrorum officium exhibeat 280 . Dei autem est officium 281 tribuere benedictionis.
 
 ### CAPUT VIII. Opinio illorum qui dicunt quod officium vel ordo nihil confert ad consecrandum, vel benedicendum, ad ligandum et solvendum.
 
 
-[0384D] {#pl.210.0384d}
+[384D] {#pl.210.384d}
 CAPUT VIII. Opinio illorum qui dicunt quod officium vel ordo nihil confert ad consecrandum, vel benedicendum, ad ligandum et solvendum.
 
 
-[0385A] {#pl.210.0385a}
+[385A] {#pl.210.385a}
 Aiunt etiam praedicti haeretici quod magis operatur meritum ad consecrandum vel benedicendum, ligandum et solvendum, quam ordo vel officium. Unde ipsi quamvis ordinati non sint, quia se justos esse fingunt et merita apostolorum habere, modo sacerdotali benedicere praesumunt. Dicunt etiam se posse consecrare, ligare et solvere, quia meritum dat potestatem, non officium: et ideo qui se dicunt apostolorum vicarios, per merita debent habere eorum officia. In quo maxime contra Ecclesiam navigant, et se contra demonstrant esse. Istum autem errorem fulcire conantur auctoritate N. 282 , dicentis: « Sacerdotes non propria virtute benedicunt, sed quia figuram Christi gerunt, et propter eum qui in ipsis est, benedictionis plenitudinem tribuunt. » Itaque, non solum is qui sacerdotium sortitus est, sed quicunque Christum in seipso habet, et ejus figuram gerit per conversationem bonam, sicut Moyses idoneus est, ut benedictionem praestet. Ad hoc etiam notandum, aiunt, quod Apostolus in Epistola ad Romanos, dicens, per quem accepimus gratiam et apostolatum (Rom. I) , praeposuit gratiam apostolatui 283 .
 
 
-[0385B] {#pl.210.0385b}
+[385B] {#pl.210.385b}
 Praedictis autem respondemus, quod alia est benedictio quae congruit solis sacerdotibus, alia quae ab omnibus communiter exhibetur. Denique sacerdotes in quibus Christus habitat, benedictionis 264 plenitudinem tribuere dicuntur, non quia illi soli gratiam transfundant, sed quia illi soli licite et digne id agant 284 . Nec subditos mala vita sacerdotis laedit, si vere faciunt quod ille dicit.
 
 
-[0385C] {#pl.210.0385c}
+[385C] {#pl.210.385c}
 Unde Gregorius: Multi dum plus vitam sacerdotis quam suam discutiunt, in erroris foveam dilabuntur, minus considerantes, quod non eos vita sacerdotum laederet, si humiliter bonis sacerdotum admonitionibus aures accommodarent 285 .
 
 ### CAPUT IX. Infirmatio illorum qui dicunt quod non tenetur quis confiteri sacerdoti, si praesto sit laicus.
@@ -1133,109 +1132,109 @@ Praefati etiam dicunt haeretici quod non est necesse hominem confiteri peccata s
 ### CAPUT X. Quod in necessitate potest homo confiteri peccata sua proximo, vel socio suo, si desit sacerdos.
 
 
-[0386C] {#pl.210.0386c}
+[386C] {#pl.210.386c}
 CAPUT X. Quod in necessitate potest homo confiteri peccata sua proximo, vel socio suo, si desit sacerdos.
 Ex praedictis patet quod non sufficit confiteri Deo sine sacerdote; nec est vere humilis et poenitens, nisi desideret ac studiose requirat sacerdotis judicium. Si tamen sacerdotis habere non possit copiam, socio vel proximo sufficit confiteri. Unde Augustinus, in libro De poenitentia: « Tanta est vis confessionis, ut si desit sacerdos, confiteatur proximo. » Saepe enim contingit quod poenitens non 265 potest verecundari coram sacerdote. Et quoniam desideranti nec tempus, nec locus offert, etsi ille cui confitebitur, ligandi et solvendi potestatem non habeat, fit tamen dignus venia, ex sacerdotis desiderio, qui crimen confitetur socio. Mundati enim sunt leprosi dum irent orare, vel ostendere se sacerdotibus, antequam ad eos pervenirent. Unde patet, Deum ad eorum corda respicere, qui non possunt ad sacerdotes pervenire 289 (Luc. XVII) .
 
 
-[0386D] {#pl.210.0386d}
+[386D] {#pl.210.386d}
 Objiciunt autem nobis in hunc modum: Si peccatum omnino remissum est a Deo per cordis contritionem, ex quo poenitens habuit voluntatem confitendi 290 , quid postea dimittitur a sacerdote? Video enim quo vinculo eum ligat, scilicet temporali poena, sed non a quo eum absolvat. Ante poenitudinem enim cordis, anima rei maculam habet, et fetorem peccati, et aeternae ultionis vinculo ligata existit. Si vero ante confessionem, per contritionem cordis, Deus per seipsum sine ministerio sacerdotis, et debitum omnino relaxat, et animam interius purgat a contagio, et fetore peccati, quid igitur mundat, quid dimittit sacerdos?
 
 
-[0387A] {#pl.210.0387a}
+[387A] {#pl.210.387a}
 Ad hoc dicimus quod homo, quando peccat, delinquit contra Deum et contra proximum: Contra Deum, quia facit contra ejus praeceptum, contra proximum, per pravum exemplum. Cum ergo penitus remittitur ei peccatum quoad reatum, id est quantum ad debitum poenae aeternae, remissum est quoad Deum: Sed quia peccavit etiam contra proximum, restat poena temporalis ei injungenda. Praeterea quia nemo certus est utrum revera habeat veram contritionem per quam ei omnia peccata remissa sint; ideo datum est a Deo officium sacerdotibus, ut poenitentibus sacramentum absolutionis impendant, et secundum quod viderint illos dispositos, majorem aut minorem injungant satisfactionem. Itaque sacerdos solvit per culpae et poenae relaxationem, et quando per reconciliationem, in Ecclesiam inducit; ligat, quando sententia excommunicationis subditos ferit 291 .
 
 ### CAPUT XI. Opinio eorum qui dicunt, quod generales absolutiones quae fiunt ab episcopis in variis officiis, non sint ratae.
 
 
-[0387C] {#pl.210.0387c}
+[387C] {#pl.210.387c}
 CAPUT XI. Opinio eorum qui dicunt, quod generales absolutiones quae fiunt ab episcopis in variis officiis, non sint ratae.
 Praedicti etiam haeretici nituntur probare, quod absolutio quae fit ab episcopis in consecratione Ecclesiarum, vel in aliis officiis, non sit habenda rata. Aiunt enim: Iste tenetur ad satisfactionem trium annorum, unus episcopus in consecratione unius ecclesiae dimittit ei tertiam partem, secundus relaxat aliam tertiam partem, et tertius reliquam relaxat tertiam, quia tantam potestatem relaxandi habent secundus et tertius quantam et primus. Quod si est pro tribus obolis et nummis, relaxabitur poenitentia triennis. Item, indiscreta videtur esse illa relaxatio, nec aequa satisfactionis recompensatio, si pro uno obolo vel nummo, relaxetur unius anni satisfactio.
 
 
-[0387D] {#pl.210.0387d}
+[387D] {#pl.210.387d}
 Verum ad praedicta dicimus, quod ille cui injungitur satisfactio, charitatem habet vel non. Si charitatem non habet, nihil ei ab episcopo relaxatur: Si vero charitatem habet, aut sit in charitate, hoc dictat ei charitas, ut perficiat poenitentiam sibi injunctam, nec seipsum palpet, corporalem declinans poenam, quin injunctam sibi poenitentiam peragat, si potest. Quia ipsa charitas reddit hominem paratum, ut non solum illam, verum etiam majorem compleat, si ei injungeretur. Talis, si implet illud, pro quo facta est relaxatio ab episcopo, non relaxandae poenae intentione, sed ex charitatis fervore, et decedit ante peractam poenitentiam, remittetur ei tantum de poena purgatoria, quantum in praesenti saeculo ei relaxavit episcopus 266 . Dicimus etiam quod liceat spiritualem poenam commutari in corporalem, vel pecuniariam, quae in plerisque longe gravior corporali 292 . Nec isti, qui ex charitate accedit 293 , fit commutatio poenae quantum ad ipsum, quia non hac intentione facit illud pro quo sit relaxatio, scilicet ut relaxetur ab injuncta poenitentia, sed solo intuitu charitatis. Nec vult ut relaxetur, sed habeat propositum perficiendi poenitentiam, si Deus concesserit vitam. Quia igitur proponit eam perficere, nec in ipso remanet quin perficiat, si priusquam perficiat, decedit, et ipse episcopus hac intentione relaxat, ut in purgatorio ei aliquid de poena relaxetur: isti, si fuerit morte praeventus, tantum de poena purgatorii relaxabitur, quantum in hoc saeculo de poena temporali relaxatum esse videbitur.
 
 ### CAPUT XII. Opinio illorum qui dicunt suffragia illa quae fiunt ab illis qui sunt in peccato mortali, non prosunt mortuis.
 
 
-[0388B] {#pl.210.0388b}
+[388B] {#pl.210.388b}
 CAPUT XII. Opinio illorum qui dicunt suffragia illa quae fiunt ab illis qui sunt in peccato mortali, non prosunt mortuis.
 Dicunt etiam praedicti haeretici quod orationes vel suffragia eorum qui sunt in mortalibus peccatis 294 , animabus mortuorum non prosunt. Nam quomodo potest aliis prodesse qui sibi non potest prodesse? Item, oratio quae fit in orantis perniciem, quomodo erit in alterius salutem? hoc autem probare nituntur auctoritatibus et rationibus. Dicit enim auctoritas: « Si is displicet qui ad intercedendum mittitur, irati judicis animus ad deteriora provocatur. » Item: « Qui indevote orat, judicium sibi postulat. » Sed qui sibi in oratione postulat judicium, quomodo aliis postulat remedium? Item: Oratio ejus fiat in peccatum (Psal. CVIII) . Quomodo ergo ad salutem aliorum? Item ille qui meretur offensam apud Deum quia orat, quomodo pro alio perorabit? Peccatori enim dixit Deus, quare tu enarras justitias meas, et assumis testamentum meum per os tuum? (Psal. XL.) Item et rationibus probare conantur: Sacerdos in mortali peccato existens, dum celebrat divina, aut orat, actio illa mala est, et per hanc sibi meretur poenam aeternam, ergo eadem non meretur alii relaxationem poenae: nulla enim actione potest quis mereri bonum et malum. Item, dicit auctoritas quod illius sacerdotis missa audienda non est, de quo indubitanter constat quod habeat concubinam. Alia etiam clamat auctoritas, quod ille qui in mortali peccato est nec in ecclesia orare, nec populum docere debet 295 .
 
 ### CAPUT XIII. Praemissorum solutio, et quod oratio quae fit ab Ecclesia, a quocunque proferatur, prosit mortuis et vivis.
 
 
-[0389A] {#pl.210.0389a}
+[389A] {#pl.210.389a}
 CAPUT XIII. Praemissorum solutio, et quod oratio quae fit ab Ecclesia, a quocunque proferatur, prosit mortuis et vivis.
 His facile potest responderi. Verum enim est quod is qui ad intercedendum mittitur, Deo per mortale peccatum displicet, ex eo quod praesumit orare pro alio. Deterior etiam fit sua conditio divina celebrando; maxime si fuerit in notorio crimine, quia et in eo peccat quod praesumit, et quod aliis occasio scandali sit, sed tamen quia orat in persona Ecclesiae 296 , dicens: Oremus, ipsum significatum orationis, seu ipsa orationis significatio 297 prodest aliis, non ex virtute orationis orantis, sed ex virtute Ecclesiae, ad hoc orationem instituentis, ut prosit vivis vel mortuis. Peccat ergo qui in mortali peccato praesumit celebrare; prodest tamen oratio 267 quantum ad vim significationis, non quantum ad actionem orantis.
 
 
-[0389B] {#pl.210.0389b}
+[389B] {#pl.210.389b}
 Sciendum etiam quod duplex est devotio, scilicet naturae et gratiae: Devotio naturae est, quando quis ex naturali pietate orat, et ex quadam humilitate, quamvis sit in peccato. Talis si oret, ex eo quod orat non peccat, quia non indevote orat quantum ad devotionem naturae; hujus oratio ipsi oranti non obest et illi pro quo orat potest prodesse quantum ad virtutem orationis. Devotio gratiae est, quando aliquis ex charitate orat. Est ergo sensus: qui indevote orat, id est sine devotione naturae vel gratiae, judicium sibi postulat, id est peccat. Ille autem qui peccato notorio laborat, et aliis praebet scandalum, oratio ejus fit in peccatum illi, et non aliis pro quibus orat; actio, inquam, orantis, et non virtus orationis. Licet igitur apud Deum mereatur offensam actione prava, tamen pro alio virtus orationis perorat. Cum autem dicitur: Peccatori autem dixit Deus, etc. (Psal. XIX.) Peccator dicitur ille, qui gloriatur cum male fecerit, quia laborat publico crimine, vel qui convictus vel confessus est in jure: Talis, si in publico id est in ecclesia orat, vel praedicat, vel psalmos cantat, peccat, ut dictum est. Item, si talis divina celebret, quantum in se est, peccat; virtus tamen orationis alios adjuvat. Si vero haereticus ab Ecclesia divisus, pro aliis orat, jam non orat in persona 298 Ecclesiae, nec ipsi nec aliis prodest oratio.
 
 
-[0389D] {#pl.210.0389d}
+[389D] {#pl.210.389d}
 Ex praemissis patet quod peccatoris obstinati actio qua orat, mala est, nec ei nec aliis prodest, sed ipsa significatio orationis, quia ab Ecclesia Dei ad hoc est instituta ut prosit, prodest aliis, et ita non est mala, sed bona. Quod autem dicitur, quod talis sacerdotis missa non est audienda, de quo indubitanter constat quod habeat concubinam, intelligendum est de sacerdote qui convictus vel confessus est in jure, seu in judicio; cujus missa audienda non est, non quod sit mala, sed quod hoc faciendum est in verecundiam et confusionem sacerdotis, ut sic peccatum suum cognoscat et poeniteat.
 
 ### CAPUT XIV. Quibus auctoritatibus et rationibus probatur quod orationes ab Ecclesia institutae, sive a bono vel malo sacerdote proferantur, prosunt.
 
 
-[0390A] {#pl.210.0390a}
+[390A] {#pl.210.390a}
 CAPUT XIV. Quibus auctoritatibus et rationibus probatur quod orationes ab Ecclesia institutae, sive a bono vel malo sacerdote proferantur, prosunt.
 Quod autem orationes ab Ecclesia institutae prosint, si in persona 299 Ecclesiae proferantur, seu a malo, seu a bono, rationaliter probatur. Si merita ministrorum non augent vel minuunt vim Sacramentorum, videtur quod nec vim orationis. Sed patet quod vis baptismi vel eucharistiae vel alterius sacramenti, non augetur vel minuitur a quocunque detur: a simili, nec vires ecclesiasticarum orationum; habent enim in se quamdam vim sacramentalem. Praeterea, si merita ministrorum augerent vel minuerent vim orationum, unitas Ecclesiae non staret, imo schisma fieret; quia quidam sequerentur sacerdotem quem crederent meliorem, et fugerent alium quem putarent deteriorem; rursus, alii illum, alii alium sequerentur.
 
 
-[0390B] {#pl.210.0390b}
+[390B] {#pl.210.390b}
 Paulus etiam contra illos qui gloriabantur de baptistis, dicit unum esse baptismum, et unum qui baptizat (I Cor, I) . A simili, nemo debet gloriari de orationibus hujus vel illius: tanta enim est vis orationis prolatae ab isto quam ab alio, quantum ad ipsius orationis significationem 300 , licet non quantum ad devotionem orantis 301 ; devotio enim 268 orantis poterit esse efficacior quanto major, sed oratio, quantum in se est, non erit fructuosior: Verbis enim inesse virtutem clamant Scripturae tam divinae quam humanae. Nonne vis est in his verbis: Baptizate in nomine Patris, et Filii, et Spiritus sancti? Hoc est corpus meum: Hic est calix Novi Testamenti, quare in ecclesiasticis orationibus manet vis, si proferantur in persona Ecclesiae 302 , non quantum ad proferentem, sed quantum ad instituentem?
 
 ### CAPUT XV. Opinio illorum qui dicunt quod omne mendacium est peccatum mortale.
 
 
-[0390C] {#pl.210.0390c}
+[390C] {#pl.210.390c}
 CAPUT XV. Opinio illorum qui dicunt quod omne mendacium est peccatum mortale.
 
 
-[0390D] {#pl.210.0390d}
+[390D] {#pl.210.390d}
 Est et alius praedictorum error, quod asserant quod omne mendacium est peccatum mortale. Quod sic probare conantur: Ait enim auctoritas: Perdes omnes qui loquuntur mendacium (Psal. V) . Et alibi: Os quod mentitur, occidit animam (Sap. I) . Item: Sit sermo vester, est, est, non, non; quod autem amplius est, a malo est (Matth. V; Jac. V) . Ac si dicat auctoritas: Simpliciter tantum affirmate quod verum est, falsum negate. Si hoc est praeceptum, ergo si quis mendacium asserit, mortaliter peccat. Item, quidquid fit contra conscientiam, aedificat ad gehennam, ergo mortale peccatum est. Item, cum dicitur in Decalogo: Non falsum testimonium dices (Exod. XX; Matth. XIX) , ex parte intelligitur totum. Ergo tibi prohibetur mendacium; ergo qui mentitur contra prohibitionem facit. Ergo mortaliter delinquit.
 
 ### CAPUT XVI. Praedictorum solutio, et quod non omne mendacium est peccatum mortale,
 
 
-[0391A] {#pl.210.0391a}
+[391A] {#pl.210.391a}
 CAPUT XVI. Praedictorum solutio, et quod non omne mendacium est peccatum mortale,
 Ad hoc dicendum est, quod quoddam mendacium est peccatum mortale, quoddam veniale, quod penes se habet causam excusationis 303 , ut quando prodest alicui, et nulli obest. Quam mendaciorum differentiam manifeste insinuat Augustinus (in Psal. V) , dicens: Tria sunt mendaciorum genera; nam sunt mendacia pro salute vel commodo alicujus, non malitia, sed benignitate dicta, ut obstetrices in Exodo fecisse leguntur 304 , quae dixerunt Pharaoni falsum pro filiis Israel servandis (Exod. I) . Est et aliud mendacii genus, quod fit joco, quod non fallit, sed sola placendi vel delectandi voluntate profertur, et ille cui dicitur, scit, quod causa joci dicatur. Haec duo genera mendaciorum non sunt sine culpa, sed non cum magna. Tertium genus est, quod ex malignitate et duplicitate procedit, cunctis cavendum valde. Ad illam ergo speciem mendaciorum, quae peccatum mortale est, refertur illud quod dicitur: Os quod mentitur occidit animam (Sap. I) . Et illud: Perdes omnes qui loquuntur mendacium (Psal. V) . Quod autem dicitur: Sit sermo vester, est, est, non, non (Matth. V; Jac. V) , non est praeceptum sed consilium, et specialiter dicitur contra juramentum. Monet enim sacra Scriptura, ne juremus sine causae cognitione: superflua enim juramenta perniciosa sunt. Unde sequitur, quod amplius est, scilicet juramentum, a malo est, non quidem a malo jurantis, seu juramenti, sed a malo 269 jurare cogentis 305 . Quod autem dicitur, quidquid fit contra conscientiam, id intelligitur de mortali peccato, quia si conscientia dictat 306 alicui, aliquod opus esse peccatum mortale, et tamen facit 307 , seipsum aedificat ad gehennam, et aeterna morte dignum reddit. Mendacium vero quod est veniale, etsi hoc modo fiat contra conscientiam, scilicet quod conscientia dictet tale opus esse peccatum, tamen quia veniale est ex causa non aedificat ad gehennam, nec sic mentienti dictat conscientia, quod tale mendacium sit mortale. Si enim dictaret conscientia quod tale mendacium esset mortale, et faceret, peccaret mortaliter. Cum autem dicitur: Non falsum testimonium, etc. (Matth. XIX) , dicimus quod tantum prohibetur genus mendacii quod est mortale.
 
 ### CAPUT XVII. Utrum in aliquo casu licitum sit mentiri.
 
 
-[0392A] {#pl.210.0392a}
+[392A] {#pl.210.392a}
 CAPUT XVII. Utrum in aliquo casu licitum sit mentiri.
 Quaerunt etiam haeretici utrum aliquo casu licitum sit mentiri, vel non. Si licitum est, ergo aliquo casu mentiri non est malum; quod falsum est. Ad hoc dicimus quod aliquid dicitur licitum duobus modis, uno modo dicitur licitum illud, quod potest fieri sine aliquo peccato; juxta quam acceptionem ait Apostolus: Omnia mihi licent, sed non omnia expediunt (I Cor. VI) . Alio modo dicitur aliquid esse licitum, quod quamvis non possit fieri sine peccato veniali, tamen sine mortali aliquando fit, et secundum hoc licitum est mentiri in aliquo casu, et non aliter.
 
 
-[0392B] {#pl.210.0392b}
+[392B] {#pl.210.392b}
 Verum quod aliquis in aliquo casu non solum possit, sed etiam teneatur mentiri, videtur posse probari hoc modo. Ecce aliqui insequuntur aliquem ut eum occidant, ille fugiens abscondit se apud alium, insequentes quaerunt ab illo a quo absconditus est, de abscondito, ubi sit. Ille autem vehementer opinatur absconditum esse in peccato mortali, et taliter moriturum si nunc occideretur. Ergo quia proximus ejus est, tenetur eum servare ad vitam corporis et animae, sed maxime animae, ergo videtur ad hoc teneri, ut dicat absconditum non esse ibi, et ita tenetur mentiri. Ad hoc dicimus quod non tenetur mentiri, nec falsum dicere, sed potest verum tacere. Et si forte mentitur ad servandam vitam proximi, venialiter peccat; quia hoc non facit intentione fallendi aliquem, sed intentione conservandi aliquem ad vitam. Ubicunque ergo intentio mentientis non tendit ad malum, veniale est mendacium; sed ubi intentio tendit ad malum, non ad bonum, vel potius ad malum quam ad bonum, mendacium mortale est. Nullo ergo modo mentiri bonum est; sed asserere quod omne mendacium sit peccatum mortale, stultum est.
 
 ### CAPUT XVIII. Opinio illorum qui dicunt quod nullo modo est jurandum.
 
 
-[0392C] {#pl.210.0392c}
+[392C] {#pl.210.392c}
 CAPUT XVIII. Opinio illorum qui dicunt quod nullo modo est jurandum.
 Asserunt etiam praedicti haeretici nullo modo esse jurandum, quod auctoritatibus multis et rationibus probare videntur. Dicit enim Christus: Sit autem sermo vester, est, est, non, non, etc. (Math. V) . Alibi etiam 270 dicit in Evangelio: Nolite jurare omnino, neque per coelum, quoniam sedes Dei est; neque per terram, quia scabellum pedum ejus est; neque per capillum capitis vestri, quia non potestis unum facere album, vel nigrum (Math. V) .
 
 
-[0392D] {#pl.210.0392d}
+[392D] {#pl.210.392d}
 Ad hoc dicimus quod jurare, in se neque bonum neque malum est, sed indifferens; aliquando tamen malum est, aliquando non. Sponte enim et sine necessitate jurare, vel falsum jurare, grande peccatum est; ex necessitate autem jurare, scilicet ad asserendam innocentiam, vel ad foedera pacis confirmanda, vel ad persuadendum auditoribus quod eis utile est 308 malum non est, est enim necessarium. Unde Augustinus, De sermone Dom. in monte: « Juramentum faciendum est in necessariis, cum homines pigri sunt credere quod eis utile est; licet enim juratio non sit bona, non est tamen mala quando necessaria est. » Item Augustinus sup. Epist. ad Gal.: « Non est contra Dei praeceptum juratio, sed ita intelligitur Dominus prohibuisse a juramento, ut quantum in ipso est, quis non jurat; quod multi faciunt, in ore habentes jurationem, tanquam aliquid magnum et suave: » Apostolus enim novit praeceptum Domini et juravit tamen (Rom. I) 309 . Prohibemur ergo jurare, cupiditate vel delectatione jurandi 310 . Item Augustinus in eodem Serm.: « Quod ergo ait Christus in Evangelio: Ego dico vobis, nolite jurare omnino, intelligitur praecepisse ne quisquam tanquam bonum appetat juramentum, et assiduitate jurandi, labatur in perjurium. » Quod vero additur: Sit autem sermo vester, est, est; non, non, bonum est, et appetendum; quod autem amplius est, id est si jurare cogeris, scias de necessitate venire infirmitatis eorum quibus aliquid suades, quae infirmitas utique malum est, unde nos quotidie liberari precamur, dicentes: Libera nos a malo (Matth. VI) . Itaque, non dixit, quod amplius est, malum est; tu enim non facis malum, quia bene uteris juratione; sed a malo illius est, qui aliter non credit, id est ab infirmitate, quae aliqua poena est 311 , aliquando etiam poena et culpa. Ibi ergo Dominus prohibuit malum, suasit bonum, indulsit necessarium. Quod autem Dominus in Evangelio praecipit: Nolite jurare omnino, neque per coelum, neque per terram, neque per creaturam aliquam. Hoc ideo factum est, ne Judaei qui quasi parvuli sensu erant, jurantes per angelos et elementa, creaturas divino venerarentur honore, hoc enim melius erat Deo exhibere quam creaturis. Infirmis ergo prohibuit 312 , sanctis vero qui in creaturis Creatorem venerabantur, non prohibuit. Unde Joseph per salutem Pharaonis juravit, Dei judicium in eo veneratus quo positus erat quasi Salvator Aegypti; infirmis vero Christus ita per creaturas jurare prohibuit, ne vel aliquid divinum in eis inesse crederetur, pro quo eis reverentia deberetur, vel ne per eas homines falsum jurantes, se non teneri juramento putarent 313 .
 
 
-[0393D] {#pl.210.0393d}
+[393D] {#pl.210.393d}
 In illa etiam auctoritate quae est in Epistola canonica, Ante omnia, etc., non prohibetur juratio, sed pronitas et praecipitatio ad jurandum.
 
 ### CAPUT XIX. Quod in quibusdam casibus liceat jurare.
 
 
-[0394A] {#pl.210.0394a}
+[394A] {#pl.210.394a}
 CAPUT XIX. Quod in quibusdam casibus liceat jurare.
 Praedictis auctoritatibus Evangelii 314 , manifestum est licitum esse jurare, ex causae cognitione; quod et aliter 315 probari potest. Dicit enim Apostolus 271 in Epistola ad Hebraeos: Omnis controversiae finis est juramentum (Hebr. IV) .
 Ille igitur qui suspectus est de aliquo crimine, cum ejus simplici verbo non sit credendum quomodo cogetur ad purgationem, nisi per sacramentum, cum aliae purgationes ab Ecclesia sint prohibitae, ut, judicium aquae frigidae, et ferri candentis, aut ignis? hoc enim modo se purgare, est Deum tentare. Dominus etiam Abrahae per semetipsum juravit 316 quod eum benediceret et multiplicaret. Unde Apostolus ad Hebraeos: Abrahae namque promittens Deus, quoniam non habuit majorem per quem juraret (Hebr. VI) . Et infra: Volens Deus abundantius pollicitationis haeredibus immobilitatem consilii sui, interposuit jusjurandum (ibid.) 317 . Super hunc locum dicit auctoritas: Condescendit consuetudini hominum, ut certos faceret. Item in Psalmo: Juravit Dominus, et non poenitebit eum (Psal. CIX) . Et alibi: Quibus juravi in ira mea (Psal. XCIV) . Legitur et in Apocalypsi quod angelus juravit per viventem in saecula (Apoc. X) . Apostolus etiam in Epistola ad Romanos, jurat in hunc modum: Testie mihi est Deus (Rom. I) . Quid autem aliud est Deum in testem inducere, quam per eum jurare? Quomodo etiam faciet quis fidelitatem Domino suo, nisi per juramentum 318 ?
@@ -1243,14 +1242,14 @@ Ille igitur qui suspectus est de aliquo crimine, cum ejus simplici verbo non sit
 ### CAPUT XX. Opinio illorum qui dicunt quod nullo modo homo est occidendus.
 
 
-[0394C] {#pl.210.0394c}
+[394C] {#pl.210.394c}
 CAPUT XX. Opinio illorum qui dicunt quod nullo modo homo est occidendus.
 Asserunt etiam praedicti haeretici, et hostes Ecclesiae, in nullo casu et nulla occasione, nulla causae ratione, hominem esse occidendum. Dicunt enim Deum prohibuisse homicidium, dicens in lege: Non occides (Exod. XX; Matth. V) . Etiam in Evangelio: Omnis qui acceperit gladium gladio peribit (Matth. XXVI) . Item Augustinus ad Marcellinum comitem, pro quibusdam sceleratis 319 : « Imple, Christiane judex, pii Patris officium, sic succendendum iniquitati memineris, ut non peccatorum 320 atrocitatibus exerceas ulciscendi libidinem, sed peccatorum vulneribus curandi adhibeas voluntatem. » Et infra: « Poena illorum quamvis de tantis sceleribus confessorum, rogo te ut praeter supplicium mortis sit, propter conscientiam nostram, et propter catholicam mansuetudinem commendandam. Quod etsi quibusdam de nostris atrocitate commotis, videtur indignum, et quasi dissolutionis et negligentiae simile 321 , transactis tamen motibus animorum, qui pro factis recentioribus turbulentius 322 solent excitari, egregie luculenta bonitas apparebit » Idem: « Ex occasione terribilium judicum et legum, ne aeterni judicii poenas luant, corrigi eos cupimus, non necari » Item, Gregorius: « Reos sanguinis defendat Ecclesia, ne effusionis sanguinis particeps fiat. » Item Dominus ait: Nolo mortem peccatoris, etc., (Ezech. XVIII) . De Judaeis etiam in Evangelio prohibetur ne occidantur, quia capsarii 323 nostri sunt, et cedunt in argumentum 324 fidei nostrae. Unde in Psalmo legitur: Ne occidas eos, nequando obliviscantur populi mei (Psal. LVIII) . Augustinus etiam, ubi legitur, quod Absalon intravit ad concubinas patris (II Reg. XVI) , dicit, quod per concubinas intelliguntur haeretici, qui occidendi non sunt, sed in carcerem detrudendi, et frequenter admonendi, ut ad Christianae fidei redeant veritatem. Ovis etiam errabunda occidi non debet, sed ad caulas reduci. Similiter haeretici qui characterem habent Christianum, cogendi sunt verbis et verberibus, ut ad Ecclesiae redeant unitatem.
 
 ### 272 CAPUT XXI. Idem rationibus probare conantur.
 
 
-[0395B] {#pl.210.0395b}
+[395B] {#pl.210.395b}
 272
 CAPUT XXI. Idem rationibus probare conantur.
 Multiplici ratione idem sic probare conantur; si haec fuit legis Mosaicae severitas, ut fur cogeretur restituere furtum, in duplum vel in quadruplum (Exod. XXII) , quid est quod tempore Evangelii quod praedicat misericordiam, fur pro furto morte plectitur? Nonne misericordia Evangelii debet praejudicare austeritati legis? Apud legem magna judicabatur austeritas esse in legis talione quando dens pro dente, oculus pro oculo solvebatur (Exod. XXI; Matth. V) , in tempore vero Evangelii multo major videtur esse severitas, cum pro abscissione unius pedis, morte damnetur alius (Matth. XVIII) . Quae est haec misericordia, quae homicidium approbat, leges exasperat? praeterea, qui hominem occidit legi obviat naturali, quae dicit: Quod tibi non vis fieri, alteri ne feceris (Matth. VII; Luc. VI) . Nemo ergo debet velle alium occidi, vel occidere, cum id nolit fieri de se. Item: Aliquis videt alium esse in mortali peccato 325 nec poenitere, et ita dictat ei conscientia, quod si modo moreretur, damnaretur. Si ergo eum occidit, occidit eum in anima et corpore, et ita reus est damnationis illius. Et tamen, cum proximus ejus sit, tenetur eum diligere sicut se ipsum, et sic ad vitam aeternam, et consequenter, ejus temporali saluti providere, ut provideat aeternae. Si vero dicatur, quod judex hoc faciat, qui minister 326 est legis, Domino contradicitur qui ait: Mihi vindictam, et ego retribuam (Deut. XXXII; Rom. XII; Hebr. XIII) . Item, si quis objiciat et dicat: Nonne licet injurias hostium repellere? Ad hoc dicunt, quod « licet vim vi repellere, sed cum moderamine inculpatae tutelae, » defendendo scilicet se, sed non alium occidendo, sive ut inimicos nostros capiamus, vel fugemus, non vero occidamus. Si enim occiderimus, contra hoc praeceptum Domini navigavimus: Diligite inimicos vestros, et bene facite his qui vos oderunt (Matth. V) .
@@ -1258,30 +1257,30 @@ Multiplici ratione idem sic probare conantur; si haec fuit legis Mosaicae severi
 ### CAPUT XXII. Ad praedicta responsio, et quod homicidarum et sacrilegorum punitio non est effusio sanguinis, sed legum ministerium.
 
 
-[0396A] {#pl.210.0396a}
+[396A] {#pl.210.396a}
 CAPUT XXII. Ad praedicta responsio, et quod homicidarum et sacrilegorum punitio non est effusio sanguinis, sed legum ministerium.
 His objectionibus sic respondemus: Quando judex, dictante justitia 327 , praecipit aliquem occidi, ipse non occidit, sed lex. Judex enim minister est legis, imo Dei, in exsequendis judiciis. Quod autem dicitur in Evangelio, qui gladium acceperit, etc. (Matth. XXVI) . Sic intelligendum est: Qui judiciaria potestate abusus fuerit; vel injuste, sua auctoritate, sibi usurpaverit; vel qui ex odio vel superbia gladium acceperit, gladio peribit, hoc est condemnabitur. Quod autem Augustinus pro sceleratis intercessit, de misericordia fuit, non de rigore justitiae. De justitia enim poterat eos comes temporali morte punire; ad judicem autem ecclesiasticum non pertinet sanguinis effusio. Quod autem Gregorius ait: « Reus sanguinis, » etc., sic intelligendum est quod ad judicem ecclesiasticum non pertinet sanguinis effusio, sed ad judicem saecularem, qui gladium quo puniat corpus portat; judex vero ecclesiasticus, potius animam quam corpus suo gladio punit. Et sicut judex terrenus non debet usurpare officium ecclesiastici, ita nec ecclesiasticus terreni. Ecclesiam ergo defendere sanguinis reos, nihil aliud est quam eos non debere corporali poena punire, sed potius pro eis apud terrenum judicem intercedere. Cum autem Dominus 273 ait: Nolo mortem peccatoris (Ezech. XVIII) , non intelligitur de morte corporis, sed de morte animae: non vult enim animae mortem, sed potius ut convertatur, et vivat spiritualiter. De Judaeis autem dicimus, quod non sunt occidendi. Si 328 tamen laborent illis criminibus, pro quibus lex dictat hominem occidendum, judex potest eos occidere, ut in hoc deserviat legi. Similiter, haeretici propter haeresim non sunt occidendi, sed propter characterem Christianum quem habent, ad caulam Ecclesiae reducendi sunt. Si tamen illis peccatis laborant quibus mors temporalis debetur, a judice saeculari puniri possunt, si tamen eos puniat intuitu justitiae, non ex ira, vel animi rancore. De fure dicimus quod ordinarie, propter furtum non debeat occidi, sed cogi ad furti restitutionem, et verberibus corrigi. De latrone vero qui viatoribus insidiatur, secus judicandum est, quia talis de jure interimi potest. Nec intelligitur homicida 329 esse, qui hunc interimit de praecepto principis, sicut legis minister; nec ipse hoc dicitur facere, sed lex ipsa. Dicimus etiam, quod in veteri lege nulla poterat fieri dispensatio circa reos, quos lex judicabat morte puniendos. Ille etiam qui ignoranter aliquem occidebat, non erat tutus nisi confugeret ad aliquam civitatem refugii. Sed in Novo Testamento 330 , nullus ignoranter occidens morte punitur, imo quomodocunque occidat, si ad ecclesiam confugerit, salvus erit; majorem enim immunitatem praestat ecclesia in Novo Testamento, quam civitas refugii in Veteri. Judex etiam ecclesiasticus nullum debet punire poena corporali, imo pro damnatis apud saecularem judicem intercedere. Puniuntur tamen rei a saeculari judice, ut poena unius sit metus multorum: multoties etiam parcitur reis; cum tamen in veteri lege nulla posset fieri dispensatio, sed sine omni misericordia reus damnabatur. Hoc autem non judicamus justum, ut si quis alicui membrum amputaverit, ideo morte corporali plectatur: de rigore tamen justitiae, potest recipere talionem, imo majori poena puniri, ex causae cognitione. Dicimus etiam quod judex non 331 obviat legi naturali, quando praecipit homicidam interfici, quia non ipse, sed lex ipsa hoc facit. Debet etiam judex occidendum, quem credit esse in mortali peccato, diligenter admonere ut poeniteat, nec de contingentibus aliquid omittere, et ita liberat animam suam, nec tenetur reus, pro morte ejus temporali vel aeterna, si juxta legem puniat. Qui vero juxta legem non habet potestatem occidendi, et scienter occidit, peccat mortaliter 332 . Miles cum obediens potestati sub qua legitime constitutus est, aliquem occiderit, nulla suae civitatis lege reus homicidii est; imo, nisi fecerit, reus erit deserti et contempti imperii: quod si sua sponte et auctoritate fecisset, in crimen effusi sanguinis incidisset. Itaque, unde punitur si fecerit injussus, inde punietur si non fecerit jussus. Multorum autem est opinio, non licere homini occidere hominem, ne ab eo occidatur. Unde Augustinus ad Publicolam: De occidendis hominibus, ne ab eis quisquam occidatur, non mihi placet consilium. Tenetur enim homo ante mortem sustinere temporalem, quam sustineat aeternalem; debet enim suum bonum aeternale praeferre suo bono temporali, et prius mortem sustinere temporalem, quam occidendo fratrem, mortale peccatum incurrere 333 . Cum autem judex exercet vindictam, ipse Deus dicitur eam exercere. Unde Apostolus: Non sine causa, id est non sine auctoritate Dei, gladium portat; Dei enim minister est, vindex in iram (Rom. XIII) , id est propter iram Dei vindicandam, vel ostendendam. Cum ergo dicitur a Domino: Mihi vindictam, et ego retribuam (Deut. XXXII) , inhibetur ne homo sua auctoritate se vindicet, sed vindictam relinquat judici vel legi. 274 Concedimus etiam, quod « vim vi repellere licet cum moderamine inculpatae tutelae, » nec licet repellendo injurias, hominem occidere ex deliberatione, si tamen intuitu se defendendi, occiderit alium, non intendendo eum occidere, non peccabit mortaliter. Judex quoque si homicidam vel sacrilegum occidit ad aliorum correctionem 334 , ut puniatur temporaliter, ne puniatur aeternaliter, non debet dici illum odire quem occidit, sed potius diligere. Ad hoc enim punit, ut poena temporali correptus, in ipsa poena poeniteat 335 , et sic poenam vitet aeternam.
 
 
-[0398B] {#pl.210.0398b}
+[398B] {#pl.210.398b}
 Sed objiciunt: Deus non judicat bis in ipsum (Nahum. I, juxt. LXX) . Ergo si quis temporali morte punitur, non debet aeterna puniri; vel si punitur aeterna, non debet puniri temporali: alioquin, si duplici morte punitur, injuste cum eo agitur, qui bis in idipsum judicatur. Ad hoc dicimus, quod homicida vel sacrilegus peccat in Deum, et in proximum; secundum quod peccat in Deum, si non poeniteat, punitur aeternaliter; secundum quod peccat in proximum, punitur temporaliter. Ergo non judicatur bis in idipsum, quia nec secundum idipsum sic punitur, imo, secundum aliud, quia secundum quod in Deum peccavit, punitur aeternaliter, secundum quod in proximum, temporaliter, ad correctionem et cautelam aliorum. Unde, si peccatum remittitur quoad Deum, per poenitentiam, restat tamen, quoad proximum, puniendum poena temporali.
 
 ### CAPUT XXIII. Quod in multis casibus homines interficiendi sint.
 
 
-[0398C] {#pl.210.0398c}
+[398C] {#pl.210.398c}
 CAPUT XXIII. Quod in multis casibus homines interficiendi sint.
 Quod autem in multis casibus homines interficiendi sint, videtur velle Hieronymus, super Isaiam, dicens: « Non est crudelis qui crudelem jugulat, sed crudelis patientibus esse videtur. » Nam latro suspensus in patibulo, crudelem putat esse judicem. Item super Ezechielem: « Qui malos percutit in eo quod mali sunt, et habet causam interfectionis, scilicet, ut occidet pessimos, Dei minister est. » Et super Joannem 336 : « Homicidas et sacrilegos, et veneficos punire, non est effusio sanguinis, sed legum ministerium. » Item Augustinus, De libero arbitrio: « Si homicidium est hominem interficere vel occidere, potest aliquando occidi sine peccato; nam et miles hostem, et judex vel ejus minister nocentem. » Item Cyprianus, in nono genere abusionis: « Rex debet furta cohibere, adulteros punire 337 impios de terra perdere, parricidas et perjures non sinere vivere, filios non sinere impie agere.
 
 ### CAPUT XXIV. Opinio illorum qui dicunt quod praedicatores non debent laborare manibus.
 
 
-[0399A] {#pl.210.0399a}
+[399A] {#pl.210.399a}
 CAPUT XXIV. Opinio illorum qui dicunt quod praedicatores non debent laborare manibus.
 Dicunt etiam praedicti haeretici quod nullo modo debeant propriis manibus laborare, sed ab illis quibus praedicant, necessaria accipere; quod conantur variis auctoritatibus confirmare. Ait enim Apostolus in Epistola ad Corinthios: Quis militat suis stipendiis unquam? quis plantat vineam, et de fructu ejus non edit? quis pascit gregem, et de lacte ejus non manducat? nunquid secundum hominem hoc dico? Scriptum est enim in lege Moysi: Non alligabis os bovi trituranti (Deut. XXIII) . Nunquid Deo cura est de bobus, an propter nos hoc dicit? nam propter nos haec scripta sunt. Quoniam qui arat, in spe debet arare, et qui triturat, in spe percipiendi fructus, triturat. Si nos vobis spiritualia seminavimus, magnum est si carnalia vestra metamus? (I Cor. IX.) Et infra: Nescitis quoniam qui in sacrario operantur, quod quae de sacrario sunt edunt, et qui altari deserviunt, de altari participant (ibid.) . Ita et Dominus iis, qui Evangelium annuntiant, ordinavit ut de Evangelio vivant.
 
 
-[0399B] {#pl.210.0399b}
+[399B] {#pl.210.399b}
 Item Apostolus ait: Nemo militans Deo, implicet se negotiis saecularibus (II Tim. II) .
 
 ### 275 CAPUT XXV. Solutio praedictorum.
@@ -1290,75 +1289,75 @@ CAPUT XXV. Solutio praedictorum.
 Ad haec dicimus, quod licitum est praedicatoribus in necessitate, a subditis necessaria sumere. Sed isti pseudopraedicatores sunt, et ut in otio vivant, a simplicibus victum emungunt, cum tamen auctoritas dicat: « Semper aliquid operis facito, ne diabolus otiosum te inveniat. » Paulus etiam propriis manibus laborabat, ne sua praedicatio iis, quibus praedicabat, esset onerosa. Unde ait: Cum apud vos essem et egerem, nulli onerosus fui (II Cor. II) . Et ibidem. Gratis Evangelium evangelizavi vobis (II Cor. VII) . Si ergo habeat praedicator unde sustentetur, sumptus exigere non debet 338 . Isti autem qui spiritualia non seminant, qua ratione temporalia metent? Ad hoc ergo spectant omnes praemissae auctoritates, quod licitum est praedicatoribus in necessitate, sumptus accipere, non tamen debent ab opere manuum vacare. Unde Apostolus ait ad Thessalonicenses: Qui non vult operari, non manducet (II Thessal. III) . Item ad Ephesios: Qui furabatur, jam non furetur, magis autem laboret, operando manibus suis quod bonum est, ut habeat unde tribuat necessitatem patienti (Ephes. IV) . Item in Epistola prima ad Thessalonicenses: Ut vestrum negotium agatis, et operemini manibus vestris, sicut praecepimus vobis (I Thess. IV) . Hic dicitur in glossa, quod opus manuum facit nos quietos esse, et malum curiositatis quod ex otio venit, tollitur.
 
 
-[0400B] {#pl.210.0400b}
+[400B] {#pl.210.400b}
 Praedicti ergo qui propriis manibus laborare nolunt, hic suae ignaviae auxilium quaerunt. Illa vero auctoritas: Nemo militans Deo (I Tim. II) , etc., sic est intelligenda: Nemo saeculum relinquens, ut Deo militet; implicet se saecularibus negotiis (ibid.) , id est non debet intendere curis saecularibus. Praedicti itaque haeretici, et puri mercenarii per mundum discurrentes 339 , fingunt se praedicatores, ut a simplicibus victualia emungant, et sic malunt turpiter otiari quam manibus operari, cum Psalmista dicat: Labores manuum tuarum manducabis, etc. (Psal. XVII.) Item, dicant ipsi pseudopraedicatores cur laborare nolunt, estne peccatum, vel a lege prohibitum? nonne melius est proprio labore victualia acquirere, quam inverecunde ab aliis exigere? Nonne et praedicatoribus hoc exemplum dedit Doctor gentium, qui proprio labore sibi acquirebat victum? (Act. XX) Ipsi sunt similes pseudopraedicatoribus, quos arguebat Apostolus, qui ut laborem fugerent, ab his quibus praedicabant, sumptus ultra necessitatem sumebant.
 
 ### LIBER TERTIUS. CONTRA JUDAEOS.( Bibliotheca Scriptorum sacri ordinis Cisterciensis, etc., opere et studio D. Caroli de VISCH, prioris coenobii S. Mariae de Dunis, etc., editio secunda, ab auctore recognita, etc. Coloniae-Agrippinae, apud Joannem Busaeum.--Anno M.DC.LVI, in-4o.)
 
 
-[0400C] {#pl.210.0400c}
+[400C] {#pl.210.400c}
 LIBER TERTIUS. CONTRA JUDAEOS 340 .( Bibliotheca Scriptorum sacri ordinis Cisterciensis, etc., opere et studio D. Caroli de VISCH, prioris coenobii S. Mariae de Dunis, etc., editio secunda, ab auctore recognita, etc. Coloniae-Agrippinae, apud Joannem Busaeum.--Anno M.DC.LVI, in-4o.)
 
 ### CAPUT PRIMUM. Rationes quibus Judaei, pluralitatem personarum divinarum impugnant.
 
 
-[0399] {#pl.210.0399}
+[399] {#pl.210.399}
 CAPUT PRIMUM. Rationes quibus Judaei, pluralitatem personarum divinarum impugnant.
 
 
-[0399D] {#pl.210.0399d}
+[399D] {#pl.210.399d}
 Dicunt Judaei unum Deum esse, sed pluralitatem personarum esse negant. Nunc ad perversam Judaeorum mendicitatem, quae adhuc cum Asino exspectat ad pedem montis, nec adhuc in Moysi faciem potest intueri, nostrum convertamus sermonem; et primo, quid de auctore omnium sentiant, videamus. Dicunt enim eumdem esse Deum, et universorum creatorem, sed tres personas esse in deitate, non credunt, nec quid sic esse personas in Trinitate attendere volunt. Unitatem quidem essentiae credunt, sed personarum pluralitatem non concedunt. Hoc autem rationibus et auctoritatibus sic probare conantur. Si unus est Deus, sicut clamat sacra Scriptura, quomodo asserit Christianus, tres res inter se distinctas, scilicet, Patrem, et Filium, et Spiritum sanctum, unius esse Deitatis? quia si plures sunt, etiam plures dii, et non unus Deus esse videntur. Quomodo enim singularis natura unius personae ab aliis distinctae, esset natura alterius personae? Sic ita triplex Deus esse videtur, non unus. Sed Dominus ad Israel per Moysen ait: Audi, Israel: Dominus Deus noster, Dominus unus est (Deut. IX) . Non ergo triplex, sicut Christiani dicunt hic, nugantes, Deus est Pater, Deus est Filius, Deus est Spiritus sanctus. Alius item Pater, alius Filius, alius Spiritus sanctus, et interim negant tres deos esse. Quae est haec monstruositas, ut in Trinitate sit unitas, et in unitate sit Trinitas? Quomodo unus solus Deus est, si plura sint Deus? Qui hoc dicunt, deos constituunt alienos, contra praeceptum Domini qui ait: Non habebis deos alienos (Exod. XXX) . Qui unum quidem et solum esse Deum dicunt, et plures tamen esse asserunt. Si Deus voluisset ut Judaei crederent tres personas esse unum Deum et Trinitatem esse in unitate, eis explicuisset sicut caetera ad fidem pertinentia explicuit; quia, ut Christianus ait, sicut ad fidem pertinet unitas, ita et trinitas; sed de hac nec patriarchae, nec prophetae mentionem fecisse leguntur. Item, si Pater genuit Filium, necesse est igitur gignentem tempore praecessisse genitum, et aliquam particulam de substantia gignentis decisam fuisse. Item: Nulla pluralitas potest esse in Deo, ubi est summa et perfecta simplicitas. Item: Quod omnifarie simplex est, nihil de se gignere potest.
 
 ### CAPUT II. Solutio praedictorum, et quod vere unitas est in essentia, et pluralitas in personis.
 
 
-[0401C] {#pl.210.0401c}
+[401C] {#pl.210.401c}
 CAPUT II. Solutio praedictorum, et quod vere unitas est in essentia, et pluralitas in personis.
 Ad primam objectionem sic respondemus; cum dicitur unus, vel unius naturae Deus est, nulla trium personarum excluditur, quia ipsae sunt unus Deus, et unius naturae, veluti dici potest de his vocibus adjectivis, albus, alba, album; qui profert enim unam, nullam aliarum vocum excludit, quia sunt unum nomen; nam, licet istae voces plures sunt, non tamen sunt plura nomina, sed unum, et unius institutionis nomen. Similiter tres personae sunt unus et unius essentiae Deus. Quamvis enim in naturalibus verum sit, tot esse substantias vel naturas, quot sunt subsistentes personae; tamen qui naturam creavit, naturae subjectus non est; licet enim tres sint personae, unius tamen sunt naturae; quia si pluralitas esset naturarum, plura dicerentur esse rerum principia, quod abhorret fides catholica. Et quamvis Deus sit trinus, non tamen est triplex, nam triplex notat partium, vel naturarum pluralitatem; in Deo autem, tres personae non sunt quasi tres partes quae Deum constituant; quia si hoc esset, Deus simplex non esset, et sic non esset suae essentiae principium; nam omne compositum est genitum. Non sunt ibi etiam plures naturae, quia sic plures essent dii, vel unus Deus triformis esset, quod Christiana abhorret religio. Dicimus ergo, quod alius est Pater, alius Filius, alius Spiritus sanctus, non tamen alius Deus est Pater, alius Deus est Filius, alius Deus est Spiritus sanctus, sicut haec vox, albus, est alia quam haec vox, alba, non tamen aliud nomen. Dicimus etiam: quod juxta fidem catholicam non est aliqua monstruositas, sed demonstrata veritas, haec est, demonstrata ratione, et modo probabili. Dicimus quoque, unitas est in trinitate, et trinitas in unitate, et tres esse unum Deum, non tamen constituimus Deum alienum, cum illae tres personae sint unus Deus, et unius naturae. Ideo autem hoc mysterium Deus Judaeis in veteri lege figuris velavit, sicut et alia ad fidem pertinentia, ut secundum temporis accessum, Christianae religionis fides haberet progressum. Nam ante legem Mosaicam sufficiebat alicui credere quod unus esset Deus, idemque remunerator esset bonorum, et punitor malorum, ita tamen ut rectitudo vivendi responderet rectitudini fidei. In Veteri tamen Testamento, seu tempore legis Mosaicae, majores quibus revelatum erat, credebant Deum trinum et unum; simplices vero, venerabantur ipsos majores, credentes quod ipsi credebant, et in hac fide salvabantur. Postquam vero apostoli Trinitatis fidem praedicaverunt, ubique omnes adulti et discreti tenentur credere Deum trinum et unum.
 
 
-[0403A] {#pl.210.0403a}
+[403A] {#pl.210.403a}
 Nec oportet, si Pater genuit Filium, quod ibi facta sit decisio: cum enim Pater omnifariam simplex sit, de se Filium non genuit per substantiae decisionem, sed secundum naturae integritatem, ita ut tota substantia Patris sit substantia Filii; quod autem Pater Filium genuerit, probabitur infra. In Trinitate vero secundum aliquid attenditur pluralitas, et secundum aliquid identitas; quia in personis pluralitas, in natura et essentia, identitas.
 Dicimus etiam quod in naturalibus, nullum simplex ex se aliquid gignere potest; unde nec anima animam, nec spiritum spiritus; in divinis autem, ratio longe alia pactum reformat, nec divina generatio humanae respondet; quia sicut natura Dei omnem superat naturam, sic Dei generatio superat humanam. Unde Isaias: Generationem ejus quis enarrabit? (Isa. LIII.)
 
 ### 276 CAPUT III. Quibus auctoritatibus philosophorum et theologorum, et quibus rationibus, et similitudinibus locorum, ostenditur quod tres sunt personae divinae, et una earum natura.
 
 
-[0403B] {#pl.210.0403b}
+[403B] {#pl.210.403b}
 276
 CAPUT III. Quibus auctoritatibus philosophorum et theologorum, et quibus rationibus, et similitudinibus locorum, ostenditur quod tres sunt personae divinae, et una earum natura.
 Quod autem tres sint personae divinae, et una earum natura, auctoritatibus et rationibus, et similitudinibus variis potest ostendi. Nec solum auctoritatibus theologorum, verum etiam philosophorum. In principio Geneseos, secundum Hebraicam veritatem, legitur, Heloym, ubi nos habemus, Deus; el alibi; eloah enim est singulare nomen hujus nominis, Heloym, sicut Deus singulare hujus nominis, dii. Ergo, ubi nos habemus: In principio creavit Deus coelum et terram (Gen. I) , Hebraei habent: In principio creaverunt dii, vel domini coelum et terram. Sed quos vocat Moyses deos vel dominos, nisi tres personas divinas? Non angelos, quia angeli non creaverunt coelum et terram, imo, creati sunt. Unus autem Deus est qui creavit coelum et terram. Cum ergo Moyses dixerit pluraliter, deos vel dominos, illa pluralitas aut ad divinam naturam refertur, aut ad personam; sed non ad divinam naturam, ergo ad personam; ergo tres insinuavit personas divinas, quae sunt unus Deus. Consequenter etiam introducitur Deus loquens in hunc modum: Faciamus hominem ad imaginem et similitudinem nostram (ibid.) . Cum ergo Deus hic introducatur loquens, quaeritur, ad quem, vel ad quos loquatur, cum dicit, faciamus. Ad angelos videtur nullo modo loqui; non enim una est imago vel similitudo Dei et angelorum juxta quam factus sit homo. Restat ergo ut Deus Pater loquatur ad Filium, et ad Spiritum sanctum; vel sit communis vox trium personarum juxta quarum imaginem factus est homo. Una autem est imago Patris et Filii, et Spiritus sancti, quia una natura. Ubi etiam diabolus loquitur ad Evam, dicit: Eritis sicut dii, scientes bonum et malum (Gen. III) . Quid per deos intelligit ibi divina Scriptura, nisi tres personas divinas? Angeli enim hoc nomine non intelliguntur. Ut enim dicit Scriptura, in hoc voluit Deo esse similis Eva, quod appetiit esse praedita divina scientia. In Isaia etiam legitur, quod angeli clamabant: Sanctus, sanctus, sanctus, Dominus Deus Sabaoth (Isa. VI) . Sed quid insinuat illa trina nominis repetitio, nisi personarum trinitatem? id est Patrem et Filium, et Spiritum sanctum? ut sit sensus; sanctus Pater, sanctus Filius, sanctus Spiritus sanctus. Et ut insinuetur naturae unitas, sequitur in singulari numero: Dominus Deus Sabaoth. De Abraham legitur in Genesi, quod tres vidit, et unum adoravit (Gen. XVIII) . Per quod insinuatur, quod in tribus qui apparuerunt, intellexit trinitatem; et quia unum adoravit, intellexit in Trinitate unitatem; et ita intelligitur adorasse Deum trinum et unum. De Filio etiam David ait: Dixit Dominus Domino meo: Sede a dextris meis (Psal. CIX) . Si Dominus dixit Domino, alius fuit qui dixit, alius cui dixit; sed Deus Pater haec dixit; ergo alius fuit cui dixit; sed eum David vocat dominum suum, ergo vel Deum vel angelum: sed non angelum; angelo enim non dixit Deus, Sede a dextris meis, sed potius pertinet hoc ad Filium, qui existens Deus, sedet a dextris Domini, id est aequalis est Patri. Aequales enim sedere solent a dextris principum. In alio Psalmo legitur: Dominus dixit ad me: Filius meus es tu, ego hodie genui te (Psal. II) . Exquisite praesens conjunxit praeterito; nam praesens in se habet recentiam, et praeteritum in se habet fluxum, et futurum in se habet exspectationem. Unde, nihil proprie fuisse dicimus, nisi quod esse desiit; nec in praesenti aliquid esse, nisi quod recenter incipit; nec futurum esse, nisi quod nunquam fuit, nec est. Ut, paries fuit albus, et modo est niger, et cras erit flavus. Comparatione tamen illorum quod simul durat cum eo quod jam praeteriit, et adhuc durat cum eo quod modo incipit, et duraturum cum eo quod non est, sed erit; dicimus ipsum fuisse, et esse, et futurum esse. Ut scilicet, fuit homo, et est, et erit. Noluit ego auctor iste dicere, ego hodie gigno te, ne conjungendo duas notas praesentis, innueret recentiam generationis. Nec dixit, olim genui te, ne dum duas notas praeteritionis conjungeret, generationis fluxum innueret. Ideo dixit: Ego hodie genui te, ut recentiam removeat apponendo praeteritum, et apponendo praesens removeat fluxum. Nabuchodonosor etiam qui erat gentilis, dixit se in fornace vidisse quartum similem Filio Dei (Dan. III) . Et Mercurius philosophus in Esclepia, ait: « Deus aeternus facit deos aeternos. » Quid per Deum intellexit, nisi Patrem? quid per deos aeternos, nisi Filium et Spiritum sanctum? qui dicuntur dii, id est divinae personae, et vere aeternae. Fecit autem posuit, pro genuit, dum lapsus sermone, ait, fecit deos aeternos. Idem Mercurius in libro qui inscribitur, Logostileos, id est verbum perfectum, ait: « Deus summus secundum fecit Deum, et eum dilexit tanquam Filium suum unigenitum, vocavitque eum, Filium benedictionis aeternae. » O quam eleganter dixisset Hermes Mercurius, si pro fecit, posuisset genuit.
 
 
-[0405A] {#pl.210.0405a}
+[405A] {#pl.210.405a}
 Jesus etiam Filius Sirac, qui inter Judaeos magnus reputatus est, in suo libro, qui liber Sapientiae inscribitur, Filium Dei in hunc modum introducit loquentem: Ego in altissimis habitavi, et thronus meus in columna nubis (Eccli. XXIV) . Et alibi: Antequam quidquam faceret ab initio, eram cum eo, cuncta disponens (Prov. VIII) . Quis loquitur hic nisi Filius, qui cum Patre ab aeterno cuncta disposuit? Et alibi ait: Et ego parturiebar (ibid.) . Quis fuit qui ante mundi initium parturiebatur, nisi Filius Dei, quem ab aeterno genuit sine initio? De Spiritu sancto mentionem fecit liber Geneseos, ubi dicitur: Spiritus Dei ferebatur super aquas (Gen. I) . Et in Psalmo: Flavit spiritus, et fluxerunt aquae (Psal. CXLVII) . Et in alio psalmo: Spiritum sanctum tuum ne auferas a me (Psal. L) . Et in Isaia: Requiescet super eum spiritus timoris Domini (Isa. XI)
 
 ### CAPUT IV. Idem rationibus probatur.
 
 
-[0405B] {#pl.210.0405b}
+[405B] {#pl.210.405b}
 CAPUT IV. Idem rationibus probatur.
 Idem rationibus potest probari. Quod legitur de numeris, ad numerata referendum est, quia quod dicitur de proprietatibus subjectorum, ad ipsa subjecta referendum est. Unde, cum in arithmetica dicatur, quod « sola unitas indivisibilis simplex est origo omnis pluralitatis, » ad res subsistentes istud videtur referendum: sed in creaturis illum existens subsistens invenitur actu et natura simplex et indivisibile, quod non sit aliqua specie compositionis compositum. Ergo in alio existente oportet nos invenire illam ineffabilem simplicitatem: restat ergo et hanc esse in Creatore, cum in creatura inveniri non possit. Quia sicut ab unitate indivisibili omnis procedit pluralitas quae divisibilis est, ita a Creatore invariabili omne procedit variabile, quia Ipse manens stabilis dat cuncta moveri. Et sicut in unitate et numero resultant Creatoris et creaturae imago, ita et Trinitatis similitudo: in proprietate enim unitatis quodam modo resultat vestigium Trinitatis, quia, ut apud arithmeticum legitur, unitas gignit se ipsam. Inter unitatem autem genitam et gignentem quaedam invenitur aequalitas. In quo ergo subsistente hoc poterimus invenire, nisi in Deo? Deus enim gignit Deum, et non alium Deum a Deo gignente, imo genuit illum qui est idem Deus cum gignente; et est ibi perfecta aequalitas gignentis et geniti, sive convenientia, seu connexus, qui dicitur Spiritus sanctus, in quo Pater et Filius conveniunt. Unde et philosophus ait: « Monas gignit monadem, et in se suum reflexit ardorem ( Mercurius Trismegistus ). » Ergo aut in nullo subsistente invenies quod de unitate dicitur, aut in unitate et trinitate divina reperitur. Praeterea, sicut Deus ab aeterno fuit sapiens, ita sapientia sua fuit ab aeterno quae ab ipso procedit, et ita Sapientia Patris a Patre nascitur, et sic est proles Patris: ergo Filius Patris. Notio enim illa qua Deus et se, et universa novit a se condita, alia ab ipso est, quia ex ipso et in ipso, quae, quia non est aliud in substantia ab eo ex quo est, Filius nominatur ea similitudine, quia sicut in naturali generatione filius a patre in persona alius est, substantiae tamen ejusdem; ita Dei et ex ipso productae notionis una est existentia, et tamen alia persona, quia, sicut diximus, eadem non potest esse ex se ipsa. Hoc tamen interest in dicta similitudine quae data est, quod in humana generatione patris et filii una est substantia specie, non singularitate, Dei vero et suae notionis, singularitate una est essentia.
 
 
-[0406A] {#pl.210.0406a}
+[406A] {#pl.210.406a}
 Sic igitur quod in theologicis Filius appellatur quia est ex Deo, non idem personaliter esse potest, in ipso autem est tantum una deitas, ergo diversorum personaliter est una essentia, vel illa notio qua Deus novit omnia, non est Deus de Deo. Deus autem notionem suam diligit. Quis autem est nexus et convenientia Patris et Filii, nisi Spiritus sanctus, qui ab utroque procedit? Nonne de hujus processione dicit Psalmista: Emitte spiritum tuum et creabuntur (Psal. CIII) . Quae est enim illa Spiritus sancti emissio nisi Spiritus sancti a Deo processio.
 
 ### CAPUT V. Similitudinibus sic.
 
 
-[0406B] {#pl.210.0406b}
+[406B] {#pl.210.406b}
 CAPUT V. Similitudinibus sic.
 Similitudinibus idem probatur: vestigium enim Trinitatis apparet in anima. Mens humana meminit sui, diligit se, varie intelligit se. Hoc si cernimus, nondum quidem Domini Trinitatem, sed imaginem Dei cernimus. Hic enim quaedam apparet trinitas, memoriae, intelligentiae et amoris. Haec igitur tria potissimum tractemus, memoriam, intelligentiam, voluntatem: haec tria non sunt tres vitae, sed una vita, nec tres mentes, sed una mens, una essentia. Memoria vero dicitur ad aliquid; et intelligentia, et voluntas, sive dilectio, similiter ad aliquid dicitur; vita vero ad se ipsam, et mens et essentia. Haec igitur tria eo sunt unum, quo una vita, una mens, una essentia, et quidquid aliud, ad se ipsa singula dicuntur, et simul non pluraliter, sed singulariter dicuntur. Eo vero tria sunt, quo ad se invicem referuntur; ista tria sunt in mente hominis, et sunt una mens, nec tamen intelligentia est memoria, nec memoria voluntas, nec voluntas intelligentia, aut memoria.
 
 
-[0406D] {#pl.210.0406d}
+[406D] {#pl.210.406d}
 Alia etiam similitudine idem probatur: sunt duae candelae sibi unitae, sibi similes, sibi aequales; si accendantur, unam habent lucem, nec major, nec magis unius lux quam alterius. Sed trium est lux una et individua, sicut in una Trinitate sunt tres personae, nec una persona major quam alia, nec unius major vel alia natura quam alterius. Pater autem spiritualiter dicitur lux, Filius splendor, Spiritus sanctus flamma. Ideo Pater dicitur lux, quia lucet a se ipso, non ab alio, et quia ab eo lucet lux illuminans, id est Filius, et lux inflammans, id est Spiritus sanctus. Filius ideo dicitur splendor, quia sicut splendor procedit a luce et splendore, ita Spiritus sanctus a Patre et Filio: et sicut flamma tria facit, urit, splendescit, succendit; sic Spiritus sanctus urit vitia, splendescit peccata, succendit gratiam. Similiter in sole considerantur tria: Solis substantia, radius a sole procedens, calor ab utroque exiens. Ista tria in sole considerantur, et sunt in una solis substantia; sol ad nullum, radius de sole nascitur, calor ab utroque progreditur: tam radius quam calor coaevus est soli. Tres ergo sunt, sol, radius, calor; in una tamen substantia sunt. Similiter Pater et Filius, et Spiritus sanctus sunt in una deitatis substantia, Pater a nullo, Filius a Patre, Spiritus sanctus ab utroque; Pater aeternus, Filius et Spiritus sanctus coaeterni Patri.
 
 ### 277 CAPUT VI. Opinio Judaeorum qui dicunt quod lex Mosaica non est abolita, sed adhuc est observanda.
 
 
-[0407B] {#pl.210.0407b}
+[407B] {#pl.210.407b}
 277
 CAPUT VI. Opinio Judaeorum qui dicunt quod lex Mosaica non est abolita, sed adhuc est observanda.
 Intendunt etiam probare legem Mosaicam non esse abolitam, sed adhuc esse observandam in hunc modum: Si lex bona est, et a Deo data est, observanda est; nullum enim alias decretum observandum, si Dei mandatum non observandum. Quod si partem Christiani excipiunt, et aliam observandam esse dicunt, dent nobis consilium quomodo illud effugiemus maledictum: Maledictus homo qui non permanserit in omnibus quae scripta sunt in lege (Deut. XXVII) . Legislator nihil excipit, sed universaliter omnia mandata observari praecipit; Christiani autem ad suum arbitrium legis et mandatorum observantiam determinant.
@@ -1366,112 +1365,112 @@ Intendunt etiam probare legem Mosaicam non esse abolitam, sed adhuc esse observa
 ### CAPUT VII. Determinatio praemissorum.
 
 
-[0407C] {#pl.210.0407c}
+[407C] {#pl.210.407c}
 CAPUT VII. Determinatio praemissorum.
 Ad haec primo respondemus legem esse bonam, et a Deo datam dicimus, ac ideo quidquid in ea scriptum est, divino sensu intellectum, suis temporibus observatum et observandum esse sentimus; ea vero divino intellectu intelligenda erant, quae si ad litteram accipimus, multa sibi repugnantia videmus. Cum enim Moyses dicat: Vidit Deus cuncta quae fecerat, et erant valde bona (Gen. I) , quid est quod in lege quaedam dicantur munda, quaedam immunda? Ad litteram quidem non est immundum, quoniam est valde bonum: nec solum ea prohibentur in lege, quae sui natura nociva sunt homini ad vescendum, verum etiam quae gestu jucunda, et aeque salubria ad comedendum existunt. Aliquid ergo sacramenti haec in se continent, quae, licet a Deo dicta sint, tamen a se invicem ad litteram omnino dissident. In exordio autem, inter alia praecepta, de faciendo altari Dominus Moysi ibi ita praecipit: Altare de terra facietis mihi (Exod. XX) ; in sequentibus autem legitur sic: Fecit itaque Moyses altare thymiamatis de lignis setim (Exod. XXXVII) . Et alibi: Fundavit bases aeneas in introitu tabernaculi (Exod. XXVI et XXVII) . Multum itaque adversum videtur, ut aliud et aliter quam Dominus per Moysen jubet, ab ipso Moyse agatur. Aliter ergo quam littera sonat hoc accipi oportet.
 
 
-[0408A] {#pl.210.0408a}
+[408A] {#pl.210.408a}
 Item, ad litteram quomodo stare potest, quod Deus prohibet: Ne homo aret in bove et asino? (Deut. XXII.) Onus aliud quodcunque tibi placet asino imponere, non vetat lex, et ponere jugum cum asino, quasi non licet, cum ad pascua bovem cum asino ducere licet, in pascuis simul esse, et compasci permittit lex, et arare simul prohibet, et interdicit. Si auctor propterea haec vetat, quia hoc animal immundum esse perhibetur, cur non etiam arare bovem cum equo vel alio animali immundo prohibetur in lege? Hanc non solum in iis quae dicta sunt mandatis, sed etiam in pluribus aliis legalibus caeremoniis contrarietatem videmus, nisi ea competenti sensu intellexerimus. Discreto itaque et divino sensu haec intelligenda sunt et discutienda. Si vero legem debito sensu accipimus, omnia legis mandata debita observatione observare poterimus; quaedam ad litteram et sine ullo figurarum velamine dicta esse accipiendo, quaedam ad figuram et profundo velamine obumbrata esse intelligendo: quaedam ad tempus observari jussa sunt, quaedam sine ulla temporum determinatione. Quae enim alicujus sacramenti praenuntiativa erant, et veritatis figuram faterentur, suo tempore, manifestata rei atque veritatis praesentia, oportuit ut eorum non remaneret praenuntiatio et figura. Nam sicut ipso suo loquendi sensu utimur verborum vicissitudinibus, dicendo, erit, quandiu futurum est ipsum quod erit; prorsus omittentes in praesenti, et assumendo, est; cumque ipsum jam praeteriisse significantes, utimur, fuit: sic in rebus praenuntiativis alicujus sacramenti, ubi praesens manifestatur sacramentum, ejus jam superflue servaretur figura, seu signum. Quae alicujus mysterii significativa non erant, sed seu fidei veritatem insinuant, seu charitatis aedificationem commendant, et a Judaeis et Christianis, non ad tempus, sed in perpetuum servanda sunt, eorumque transgressio nullatenus potest mala non esse.
 
 ### CAPUT VIII. Opinio Judaeorum, qui dicunt quod divinae sanctiones ut tunc non sunt mutandae.
 
 
-[0408C] {#pl.210.0408c}
+[408C] {#pl.210.408c}
 CAPUT VIII. Opinio Judaeorum, qui dicunt quod divinae sanctiones ut tunc non sunt mutandae.
 Item Judaei sic opponunt: si sermo Dei ad tempus servandus est, eoque sermone annihilato, alius alio tempore observandus est, sicque per temporum vicissitudines divinae sanctiones mutantur, quo pacto ratum erit quod dicitur: In aeternum, Domine, permanet verbum tuum? (Psal. CXVIII.) Et illud: Coelum et terra transibunt, verba autem mea non transibunt? (Marc. XIII; Matth. XXIV.) Quid autem interest, cur Deus hoc animal immundum judicet, illud autem mundum? Hoc uti permittit, illo uti prohibeat? Quis enim audivit sensum Domini, aut quis consiliarius ejus fuit (Isa. XL) , ut illud agi permittat, illud fieri prohibeat? Jussis obsequendum est, et ei obsequi summa virtus est: prohibuit fieri, ergo non licet, ideoque si postea fiat, peccatum esse, ac dignum poena debita puniendum. Ut ergo servemus litteram, figuras contemnamus; litteram, ut servemus alterum. Quae ratio ergo est damnare alterum? Servemus ergo litteram, servemus et litterae figuram: maneat parvo sensu nostro littera, maneat etiam et addatur spiritualis (si concessa sit nobis a Deo) mysterii latentis intelligentia. Abstineamus a porco, quia lex jubet (Levit. XI) , abstineamus et ab eo, si quid est quod per porcum significatur peccatum; non aremus in bove et asino, quia legislator prohibuit, et si aliqua intellexerimus per asini et bovis copulam, fas est vitare, imo peccatum est non evitare. Ita et de caeteris. Ita enim lex adimplenda esse censetur, et adimpletur.
 
 ### CAPUT IX. Solutio praemissorum.
 
 
-[0409A] {#pl.210.0409a}
+[409A] {#pl.210.409a}
 CAPUT IX. Solutio praemissorum.
 Ad haec dicimus quod sermo divinus nullo modo annihilatur, divinae sanctiones non mutantur, quia Christus non venit solvere legem, sed adimplere (Matth. V) . Unde ipse ait: Amen dico vobis, iota unum, aut unus apex non praeteribit a lege, donec omnia fiant (ibid.) . Non igitur vult eam solvere, sed adimplere. Lex prohibet homicidium, Christus iram et odium: lex prohibet adulterium carnis, Christus et ipsum appetitum cordis. Nobis lex prohibet uti carne porcina, et ea tunc abstinentia nobis necessaria erat, quoniam veritatis futurae figura erat, et figura servanda erat donec adesset ipsa veritas. Nunc autem nobis necessaria non est, quando ipsa veritas figurae jam praesens adest, quamvis abstinere liceat, et multi nostrorum abstineant non solum ab ea, sed ab omni carne, et uno et eodem judice se nostrum quisque tuetur. Moyses carnem suillam appellavit immundam (Levit. XI) , uti ea prohibet, et propterea dicitis; uti ea non licet. Moyses non alius, sed idem ipse carnem suillam dicit mundam et valde bonam, et eam ad vescendum sicut caetera; scribit Deum fecisse bonam, et ideo dicimus quia uti ea licet. Postquam enim denuntiavit Deum fecisse omnia, et pisces maris, et volucres coeli, et cuncta animantia terrae, in quibus est anima vivens, non longe infra subdidit: Vidit Deus cuncta quae fecerat, et erant valde bona (Gen. I) . Quod valde bonum est, nulla ex parte malum est; quod vero nulla ex parte malum est, quomodo malum et immundum est? Quidquid ergo in carne suilla est, non malum aut immundum, sed mundum et valde bonum est, atque uti licet. Quia vero per hoc animal voluptas et immunditia figuratur, immundum propter hoc animal esse judicatur, et ea immunditia uti non licet. Si ergo mundum et immundum esse animal intelligitur, et eo uti, et non uti nobis permittitur. Eadem ratione licet et asino arare, et prohibetur ne aremus in bove et asino. Qui ergo terram colit, aret in bove et asino, si melius non potest, quia Deus permittit, qui haec omnia humanis usibus creavit. Sed bos qui ungulam findit et ruminat, ad excolendam terram omnino idoneus, rectorem Ecclesiae signat discretum, in his quae agit sensum habentem, qui mandata Dei meditatur, ac meditando apud se ruminat die ac nocte, non solum sibi utilem, sed etiam aliis. Huic non est associandus alter moribus indiscretus, sensu idiota, et litteris imperitus, quia non solum verbo est inutilis, sed suo pravo exemplo aliis nocivus existit.
 
 ### CAPUT X. Quibus auctoritatibus et rationibus probatur quod lex, quantum ad litteram, mortua sit.
 
 
-[0410A] {#pl.210.0410a}
+[410A] {#pl.210.410a}
 CAPUT X. Quibus auctoritatibus et rationibus probatur quod lex, quantum ad litteram, mortua sit.
 Quod aut vetus lex in desuetudinem abierit, auctoritatibus et rationibus potest probari. Ait enim Dominus per prophetam: Consummabo testamentum novum super domum Juda, et super domum Israel (Baruch. II) . Quid vocavit novum testamentum, nisi legem Evangelicam? qua superveniente, vetus dicitur cessare, quia simul servari non potest utraque: adveniente enim veritate, dicitur umbra cessare. Item, David ait in Psalmo: Quoniam si voluisses, sacrificium dedissem utique, holocaustis non delectaberis (Psal. L) . Et Isaias: Sacrificia vestra odivit anima mea (Isai. I) . Item: Sacrificium et oblationem noluisti, aures autem perfecisti mei. Holocaustum et pro peccato non postulasti, etc. (Psal. XXXIX) . Et alibi: Non in sacrificiis tuis arguam te, holocausta, etc. (Psal. XLIX) . Non accipiam de domo tua vitulos, neque de gregibus tuis hircos (ibid.) . Videmus etiam apud Judaeos in magna parte cessare quae ad legem pertinent: non enim est apud Judaeos sacrificium, vel hostia, non propheta, non lex, non sacerdos, non templum, non locus sacrificii, et, quid opus ire per singula? in maxima parte abolita est lex: Videtur ergo quod lex locum non habeat. In Sehale etiam loquitur Elias, quod mundus duraturus est per sex millia annorum, et duo millia fuisse vanitatis, quod refertur ad tempus quod fuit ante legem Mosaicam, duo vero millia legis Mosaicae, sequentia duo millia, Messiae. Sed manifestum est, plus quam quatuor annorum millia transiisse; ergo manifestum est legem transiisse, et Messiam venisse.
 
 ### CAPUT XI. Quibus rationibus muniti Judaei probant Messiam non venisse.
 
 
-[0410C] {#pl.210.0410c}
+[410C] {#pl.210.410c}
 CAPUT XI. Quibus rationibus muniti Judaei probant Messiam non venisse.
 Probant etiam Judaei Messiam non venisse, in hunc modum: Ait Isaias: Erit in novissimis diebus mons domus Domini praeparatus in vertice montium, et fluent ad eum omnes gentes. Venite et ascendamus ad montem Domini, et ad domum Dei Jacob (Isa. II) . Si autem jam Christus venit, ubi in toto orbe terrarum nisi apud gentem pauperculam Judaeorum, dicitur, ascendamus ad montem Dei Jacob? Alii enim dicunt: Eamus ad domum Petri; alii, ad domum Pauli; alii etiam, ad domum Martini; sed nullo modo ad domum Dei Jacob. Audiant adhuc Christiani de adventu Christi sequentia: Et conflabunt gladios suos in vomeres, et lanceas suas in falces: non levabit gens contra gentem gladium, nec exercebuntur ultra ad praelium (ibid.) . Nunquid ordo militaris jam conflat gladios suos in vomeres, et lanceas suas in falces? vix fabri sufficiunt, vix ferrum sufficit armis militaribus fabricandis. Ubi terrarum inveniri potest, non levabit gens contra gentem gladium? gens contra gentem, effusis viribus, praeliatur, regnum adversus regnum excitatur, ab ineunte ipsa puerilitate quisque ad praelium exercetur. Constat ergo quod Christiani aliter longe de Christo et de adventu ejus quam verum sit, credant.
 
 ### CAPUT XII. Solutio Christianorum.
 
 
-[0411A] {#pl.210.0411a}
+[411A] {#pl.210.411a}
 CAPUT XII. Solutio Christianorum.
 Ad haec respondentes, dicimus quod jam venerunt illi dies novissimi, in quibus praeparatus est mons Domini in vertice montium (Isai. II) . Mons ille Christus est, in quem jam universi fines terrae credunt, jam adorant in conspectu ejus universae familiae gentium, et una concordi voce dicunt: Eamus ad montem Domini, et ad domum Dei Jacob (ibid.) , id est ad domum Dei quem coluit Jacob, quem coluit Aaron; ideo ostenditur unum Deum esse et eorum qui ante legem fuerunt fidelium, et eorum qui sub lege exstiterunt, et eorum qui nunc existunt credentium in Deum. Quod autem arguunt nos super hoc quod dicimus, eamus ad domum Petri, ad domum Pauli, ad domum Martini; nullus qui sane sapit, hoc ita dictum intelligit: nullam quippe domum Petro vel Paulo facimus, sed in honore atque memoria Petri seu Pauli, eam Deo dedicamus, nec ulli pontifici dicere fas est in consecratione ecclesiarum: Tibi Petro vel Paulo hanc domum consecramus; sed potius dicitur Deo consecrari. Et quamvis universae ecclesiae Deo consecrentur, tamen una est domus Dei, una Dei Ecclesia, quae est omnium fidelium conventus.
 
 
-[0411C] {#pl.210.0411c}
+[411C] {#pl.210.411c}
 Ad hanc domum Dei accedit qui de unitate Ecclesiae est; in hac domo Dei adoratur mons montium, et Christus, Sanctus sanctorum. Hic peccata remittuntur; non solum homicidium prohibetur, verum etiam ira et odium tollitur; uti gladio et lancea non permittitur, quia qui renuntiat irae et odio, fas illi est ut renuntiet lanceae et gladio: multo quippe facilius est conflare gladium suum in vomerem et lanceam suam in falcem, quam timore cordis submisso, humilem fieri ex superbo, servum ex libero, abnegare uxorem, domum, filios, agros, arma, equos, et omnia quae possidet, ad haec, ut se ipsum abneget. In hac domo Dei adimpletur quod per Isaiam dicitur: Vitulus, leo, ovis, simul morabuntur, et puer parvulus minabit eos (ibid.) . Parvulus leonem et ursum minat cum agno cum in domo Dei pastor, id est praelatus, nobili et ignobili, potenti et impotenti, forti et infirmo imperat, puer non sensu, sed malitia parvulus.
 
 
-[0411D] {#pl.210.0411d}
+[411D] {#pl.210.411d}
 278 Quod autem Christus jam venit, variis auctoritatibus probatur. Ait Jacob: Non auferetur sceptrum de Juda, nec dux de femore ejus, donec veniat qui mittendus est; et ipse erit exspectatio gentium (Gen. XLIX) .
 Sensus est, quod reges vel duces Israelitici populi de tribu Juda descendentes, duraturi erunt usque adventum Christi, qui est exspectatio gentium. Reges fuerunt in Israel de tribu Juda, a David usque ad Josiam, postea duces usque ad nativitatem: sed tempore nativitatis Christi, regnavit alienigena Herodes, nec postea ducem vel regem habuerunt Judaei de tribu Juda. Ergo Messias venit.
 
 
-[0412A] {#pl.210.0412a}
+[412A] {#pl.210.412a}
 Idem manifeste ostenditur ex verbis Danielis, in illo enim capitulo ubi introducitur Gabriel loquens ad Danielem in hunc modum: Septuaginta Hebdomades abbreviatae sunt super populum tuum, et super urbem tuam sanctam, ut consummetur praevaricatio, et finem accipiat peccatum, et deleatur iniquitas, et adducatur justitia sempiterna, et impleatur visio, et prophetia, et ungatur Sanctus sanctorum. Scito, et animadverte ab exitu sermonis, ut iterum aedificetur Jerusalem usque ad Christum ducem, hebdomades septem, et hebdomades sexaginta duae erunt (Daniel. IX) . His verbis, Christi incarnationem designat angelus, qui legem et prophetas implevit, peccata tulit, et justitiam adduxit, et unctus est oleo laetitiae prae consortibus suis (Psal. XLIV) ; et proponit hebdomadas non dierum, sed annorum, ut septem anni sint hebdomada una; abbreviatas vero dicit, ut intelligamus annos lunares, qui breviores sunt solaribus, undecim diebus. Septuaginta ergo hebdomadae annorum solarium, faciunt annos quadringentos septuaginta quinque. Et vero, ab exitu sermonis ut reaedificetur Jerusalem, usque ad Christum ducem, fluxerunt anni lunares quadringenti nonaginta; numerantur autem, a vicesimo anno Artaxerxis, in quo Nehemias pincerna ejus impetravit ab eo, ut restituerentur muri Jerusalem, et restituit eos in multa angustia. Ab illa, inquam, licentia a rege accepta, et usque ad Christi passionem, fluxerunt anni lunares quadringenti nonaginta; et haec summa annorum computatur, secundum annos regum qui descenderunt, usque ad octavum decimum Tiberii Caesaris, et statim desolatio (Dan. IX) . Intercidit Daniel modicum de aedificatione facta per Nehemiam, dicens, et rursus aedificabitur platea, et muri in angustia temporum (ibid.) , de septuaginta Hebdomadis superavit Daniel ultimam, dicens: Confirmabit autem pactum hebdomada una (ibid.) , quod intelligendum est, de tribus annis et dimidio quibus praedicavit Christus, et quod patribus promiserat confirmavit. Nam jam tres anni et dimidium unius hebdomadis novissime praeterierant, quando baptizatus est Dominus, et in dimidio ejusdem hebdomadis residuo, circa finem, deficiet hostia et sacrificium (ibid.) , id est, veniente veritate, cessabunt umbrae, et in templo erit abominatio desolationis (ibid.) , id est abominanda et desolanda erunt sacrificia post mortem Christi, et usque ad finem mundi durabit haec desolatio (ibid.) . Supra posuit Daniel tempus mortis Christi, dicens: Et post hebdomades septuaginta duas (subaudi, et septimam et novissimam, quam in duas partes divisimus) occidetur Christus, et non erit populus qui eum negaturus est (Dan. IX) . Dixerunt enim: Non habemus regem, nisi Caesarem (Joan. XV) . Et alibi, hunc nescimus unde sit. Quod vero sequitur: Et civitatem et sanctuarium Dei dissipabit populus (Dan. IX) , ad septuaginta hebdomades non pertinet, sed propheta tempore adventus et mortis Christi prophetavit, quid venturum erat populo qui noluit eum recipere, dicens: Et dissipabit civitatem et sanctuarium populus Romanus cum duce suo venturo, et finis erit vastitas, et post finem belli, statuta a Deo in aeternum desolatio. Ex his manifestum est Christum jam venisse.
 
 
-[0413A] {#pl.210.0413a}
+[413A] {#pl.210.413a}
 Quaero etiam a Judaeis pro quo peccato in tanta miseria sint constituti, et in tam diuturna captivitate detenti. Antiquitus enim captivitas eorum vel per septuaginta annos, vel paulo amplius legitur prolongata fuisse, peccatis eorum exigentibus; sed poenitentia ducti, a captivitate liberabantur. At, post passionem Christi, in captivitate continue detenti sunt, jam per mille annos et amplius; sed pro quibus peccatis tam diuturna captivitate detinentur, cum non transgrediantur modo legales observantias, sicut olim transgrediebantur, nec leguntur unquam melius legem observasse, quam modo observant. Restat, quod pro peccato quod commiserunt in Christum, modo puniantur.
 
 ### CAPUT XIII. Quibus auctoritatibus probant Judaei Christum non fore Deum.
 
 
-[0413B] {#pl.210.0413b}
+[413B] {#pl.210.413b}
 CAPUT XIII. Quibus auctoritatibus probant Judaei Christum non fore Deum.
 Probant etiam Judaei Christum non fore Deum, auctoritatibus, sic: Non assumes nomen Dei tui in vanum (Exod. XX) . In vanum nomen Dei assumit, qui homini nomen et cultum divinitatis attribuit; nam si vanitas est omnis homo (Psal. XXXVIII) , qui hominem Deum credit et Deum appellat, homini nomen cultumque divinitatis attribuit. Item, in lege scriptum est: Qui fecerit se Deum, occidatur (Deut. XIII) . Nullus ergo homo est Deus. Praeterea, si nulla est apud Deum transmutatio, nec vicissitudinis obumbratio (Jacob. I) , quomodo penes eum potest fieri tanta rerum alteratio, ut Deus homo fiat, Creator creatura, et incorruptibilis credatur esse factus corruptela? Quomodo accipitur: In principio, Domine, terram fundasti, et opera manuum tuarum sunt coeli; ipsi peribunt, tu autem permanes, et omnes sicut vestimentum veterascent; tu autem idem ipse es, et anni tui non deficient (Psal. CI) . Quomodo idem Deus ipse est, si alteratus, homo potest fieri? Si Deus est immensus, quomodo parva humanorum divisione membrorum potuit dimensus circumscribi? Si Deus est immensus, et incircumscriptus, quo argumentationis genere dicitur, quia dimensione corporea circumscriptus totus sub angusto uno Matris utero potuit comprehensus teneri? Adhuc, si Deus est quo nihil majus vel sufficientius cogitari potest, qua necessitate coactus, humanae calamitatis particeps, tantorum factus est consors malorum? Denique, si Deus factus homo, quomodo stabit quod ipse locutus est ad Moysen Non me videbit homo et vivet? (Exod. XXXIII.) Multum repugnare videtur, ut Deus homo factus sit, et ab homine, vel ipsa matre sua videri non potuit. Absit enim ut aliquid phantasticum circa Deum fuisse credatur!
 
 ### CAPUT XIV. Solutio Christianorum.
 
 
-[0414A] {#pl.210.0414a}
+[414A] {#pl.210.414a}
 CAPUT XIV. Solutio Christianorum.
 Ad haec dicimus quod necessitas maxima fecit ut Deus homo fieret, et per humanitatis suae mysterium nos redimeret: rationabile enim fuit, ut sicut per peccatum hominis genus humanum perierat, ita per hominem reduceretur ad vitam. Sed purus homo humanum genus redimere non poterat, ut supra dictum est, quia hominis non est opus bonum, sed Dei; bonum enim quod fit in homine, a Deo est, non ab homine. Ad hoc ergo ut bonum ageret ex se, oportuit eum esse divinae naturae. Ex hoc ergo quod Deus homo fuit, bonum opus facere potuit, et non solum actione, sed etiam auctoritate, quo genus humanum potuit redimere. Homo igitur factus est, non id desinens esse quod erat, sed assumens quod non erat, non conversione divinitatis in carnem, sed assumptione humanitatis in Deum, dicimus hominem factum. Et sicut anima rationalis et caro propter unitatem personae, unus est homo, quamvis alterius naturae sit anima, alterius caro: nec anima convertitur in carnem, nec caro in animam, sed manente utraque natura, personae conservatur unitas: ita Deus et homo per unitatem personae, unus est Christus, quamvis Deus nec in hominem conversus fuerit, nec homo in Deum; sed divisa sit hominis et Dei natura, indivisa Dei et hominis persona, conservetur et adoretur unitas: neque enim omnia quae ab aliquo modo fiunt aliud quam erant, desinunt id esse quod erant. In accidentium enim quorumdam alteratione, cum homo niger fit albus, seu albus niger, superveniente altero, perit omnino alterum; et cum sit ex inermi factus armatus, vel ex nudo indutus, seu ex induto nudus, nihil prorsus in se sic alteratus homo vel accipit vel amittit. Suscepit ergo Deus hominem in unitate personae, ingenita bonitate sua, non nostra, ex multa necessitate, non sua, sed nostra. Ergo Deus immutabilis secundum quod Deus, mutabilis secundum quod homo; incircumscriptus in divinitate, circumscriptus in humanitate, invisibilis secundum divinitatem, visibilis secundum humanitatem. Et sic non assumitur nomen Dei in vanum, quia Christus non tantum est homo, sed Deus, cui nomen cultusque divinitatis ascribitur. Nec est recens vel recenter Deus, quia aeternus Deus et ab aeterno Deus, nec ipse fecit se ipsum Deum, quia substantialiter est Deus. Ille enim facit se Deum, qui fingit se esse Deum, cum non sit. Nec est Deus alienus, qui vere est Deus; dii vero gentium alieni dii dicuntur, qui falso dii nuncupantur.
 
 ### CAPUT XV. Quibus auctoritatibus probatur Christum esse Deum.
 
 
-[0414D] {#pl.210.0414d}
+[414D] {#pl.210.414d}
 CAPUT XV. Quibus auctoritatibus probatur Christum esse Deum.
 Christum autem esse Deum, multae probant auctoritates. Ait enim Jeremias: Hic est Deus noster, et non aestimabitur alius ante eum: hic adinvenit omnem viam disciplinae, et dedit illam Jacob puero suo, et Israel dilecto suo; in terris visus est, et cum hominibus conversatus est (Baruch III) . Item Michaeas ait: Et tu Bethlehem Ephratha, nequaquam minima est in millibus Judae; ex te enim egredietur dux qui regat populum meum Israel, et egressus ejus ab initio a diebus aeternitatis (Mich. V) . De eodem ait Amos: Praeparare, Israel, in occursum Domini Dei tui (Amos IV) . Et alibi de eodem Isaias ait: Et vocabitur nomen ejus, admirabilis, consiliarius, Deus, fortis, pater futuri saeculi, princeps pacis (Isai. IX) . Et alibi: Propter scelus quidem populi mei percussi eum (ibid.) ; non propter suum, ac si dicat Pater: Permisi quidem Christum pati, non propter peccatum suum, sed propter populi dilectum, quia ut Isaias testatur: Ipse peccatum non fecit, nec inventus est dolus in ore ejus (ibid.; I Petr. II) . Si ergo verum est quod B. Job testatur 341 : Non est homo qui non peccet, nec infans cujus est vita unius diei super terram. Si verum est quod David testatur: Omnis homo mendax (Psal. CXV) ; et alibi: Non justificabitur in conspectu ejus, omnis homo vivens (Psal. CXLII) ; plus quam homo est, qui peccatum non fecit. Dictus est Christus Emmanuel, id est nobiscum Deus, hoc est, Deus manens in natura nostra.
 
 ### CAPUT XVI. Quibus auctoritatibus muniti dicunt Christum non esse conceptum de Virgine.
 
 
-[0415B] {#pl.210.0415b}
+[415B] {#pl.210.415b}
 CAPUT XVI. Quibus auctoritatibus muniti dicunt Christum non esse conceptum de Virgine.
 Conantur etiam praedicti asserere Christum non esse conceptum de Virgine. Ait enim auctoritas: Rorate, coeli, desuper, et nubes pluant justum, aperiatur terra, et germinet Salvatorem (Isai. XLV) . Quid per terram significatur, nisi Maria mater Christi? quae est hujus terrae apertio, nisi Mariae defloratio? In Ezechiele etiam legitur, quod clausa porta aperietur principi (Ezech. XLIV) . Quid per principem intelligitur, nisi Christus, filius Joseph? Et de ipso Christo, mater ejus ait: Ego et pater tuus dolentes quaerebamus te (Luc. II) . Praeterea, quomodo potest aliqua concipere vel parere, nisi viro cognita? Ubi autem Christiani dicunt: Ecce virgo concipiet et pariet filium (Isai. VII) , textus Hebraeus non habet virgo, sed potius abscondita, vel occulta.
 
 ### CAPUT XVII. Solutio Christianorum ad praedicta.
 
 
-[0415D] {#pl.210.0415d}
+[415D] {#pl.210.415d}
 CAPUT XVII. Solutio Christianorum ad praedicta.
 His auctoritatibus respondendo dicimus, quod per apertionem non intelligitur defloratio, vel libidinis foeditas, sed conceptionis fecunditas: aperta fuisse dicitur quantum ad Christi ingressum, non aperta per virum, sed sicut fenestra vitrea dicitur aperiri radio solis, non per fracturam vel per divisionem aliquam, sed quia radius eam intrat secundum sui subtilitatem naturae. Hoc modo, imo subtiliori, dicitur porta clausa aperta esse principi, quia Christus uterum Virginis, per virginitatem clausum, intravit ineffabili modo. Christus autem dicitur fuisse filius Joseph (Luc. III) , quantum ad hominum opinionem, et quantum ad educationem. Secundum quam acceptionem, illi qui alios nutriunt, eorum patres dicuntur. Verum est quod sine cognitione viri lege naturae nulla potest concipere vel parere, sed in miraculis non est quaerenda lex naturae. Illud autem quod Judaei negant scriptum esse in Isaia: Ecce virgo concipiet et pariet, etc. Septuaginta interpretes, viri fide et scientia approbati, ita interpretati sunt, et ita interpretari voluit ipse propheta, dicendo et scribendo, ecce, abscondita, dicunt, concipiet, et pariet filium; sed si communi sensu abscondita, id est domi reclusa intelligitur, et nihil aliud, quid mirum, quid novum, in eo concepti? et ejus mysterii signum esse voluit cum ait: Propter hoc dabit Dominus ipse vobis signum: Ecce abscondita concipiet, etc. Haec igitur nisi subtilius intelligantur, puerili omnino sensu et inani dicta esse a propheta considerantur; quod quia credi et dici absurdum est, sensus est abscondita, id est ab amore virili et omni contagione peccati conservata, concipiet. In Syro etiam idiomate, quod affine est Hebraico, alma interpretatur virgo et ubi habemus virgo, in Hebraeo habetur alma.
 
 ### CAPUT XVIII. Quibus auctoritatibus et rationibus probatur quod B. Virgo manens intacta, Christum concepit.
 
 
-[0416B] {#pl.210.0416b}
+[416B] {#pl.210.416b}
 CAPUT XVIII. Quibus auctoritatibus et rationibus probatur quod B. Virgo manens intacta, Christum concepit.
 Quod autem gloriosa Virgo manens virgo concepit, et sine virili semine, multiplex insinuat auctoritas, et multiplex etiam ratio. In Ezechiele legitur: Et dixit Dominus ad me: Porta haec clausa erit, et non aperietur, et vir non intrabit per eam, quoniam Dominus solus ingressus est per eam, et erit clausa principi, princeps ipse sedebit in ea, ut comedat panem coram Domino, per viam vestibuli portae ingredietur, et per viam ejus egredietur (Ezech. XLIV) . Hoc, ad litteram nemo potest explere; nam Dominus Deus qui per prophetam loquitur, ait: Coelum mihi sedes est, terra autem scabellum pedum meorum (Isai. LXVI) . Et alibi: Coelum et terram ego implebo (Jer. XXIII) . Si, inquam, Dominus Deus Israel totus ubique est, unde ingressus est per portam illam, et quo ingressus est, si Deus incircumscriptus? Quomodo eum in porta sedere ad litteram accipi oportet? Quomodo clausa erit principi, si princeps ipse Dominus Deus Israel ingressus est per eam, et sedebit in ea, ut comedat panem coram Domino, quem panem, vel cujusmodi panem? unde factum est, vel unde delatum est? Comedet Dominus Deus Israel, et coram Domino, quis est alius ipse Dominus, ut comedat coram eo panem Dominus Deus Israel? Quia ergo ad litteram haec accipi non possunt, per portam, aliud intelligi oportet, ut omnia considerentur, et considerata fieri posse videantur. Dominus ergo Deus Israel ingressus est per portam illam, ad nos egressus exiit, quia Deus homo factus in utero Virginis ex carne Virginis (non aliter ab originali peccato foret immunis) sicut in Psalmo dicitur: Tanquam sponsus procedens de thalamo suo (Psal. XVIII) , ad nos homo exiit, atque Jeremia testante: In terris visus est, et cum hominibus conversatus est (Baruch. III) . Porta haec erit clausa, quia viro clausa erit, nec vir transibit per eam; clausa principi servabitur, ut per eam ingrediatur, quia Dominus Deus Israel ingressus est per eam: neque enim ante conceptionem et partum mater ejus viro cognita fuit, quoniam clausa porta erit, et vir non transibit per eam: neque post conceptionem et partum Christi, mater ejus viro cognita fuit, quoniam clausa erit, et clausa servabitur principi, quoniam et totum hoc Dominicae incarnationis mysterium sola virtute divina, sine humano contagio peractum est. Quod dicit Isaias: Rorate, coeli, desuper, et nubes pluant Justum (Isai. XLV) . Rore, inquit, et nube coelesti, hoc est sola creatione et operatione Dei, sicut paulo post subdit: Ego Dominus creavi eum (Isai. XLVI) . Aperta est terra, id est uterus Virginis, et protulit Salvatorem. Princeps ipse sedebit in ea, quoniam in ea quoque humanitate quam Christus pro nobis assumpsit, omnia sibi subdita accepit. Item Isaias ait: Generationem ejus quis enarrabit? (Psal. L.) Si ea lege nascendi natus est Christus, qua alius homo, cur generatio dicitur inenarrabilis? Per hoc ergo quod inenarrabilis dicitur, alius modus nascendi in Christo fuisse intelligitur, secundum quem ipse conceptus est sine virili semine, Spiritus sancti operatione; et sic, mater Christo virgo permanens, Christum concepit. Item, si Christus conceptus est de virili semine, et seminibus patris et matris conceptus est, in pruritu libidinis conceptus est, et sic in peccato natus, quia omnis in concupiscentia natus, peccato est obnoxius. Unde David loquens in persona humani generis, ait: Ecce enim in iniquitatibus conceptus sum, et in peccatis concepit me mater mea (Exod. XLVIII) . Et in lege praeceptum fuit, ut octava die puer circumcideretur, ut ab originali peccato liberaretur. Unde scriptum in lege: Homo qui octava die circumcisus non fuerit, peribit de populo suo (Levit. XII) , subaudi, aeternaliter. Et alia auctoritas dicit, quod infans unius diei non est sine peccato (Job XIV juxta LXX) . Sed, si Christus sicut quilibet alius in iniquitatibus conceptus esset, et in peccatis mater eum peperisset, quid ab alio differret? quomodo liber inter mortuos existeret solus? quomodo generatio ejus inenarrabilis diceretur? Sed generationem ejus ideo obstupuit, et inenarrabilem dixit Isaias, quia neque in iniquitate mater eum concepit, neque in peccatis peperit; et ideo inter mortuos liber solus exstitit (Psal. LXXXVII) : ergo, quia sine peccato conceptus est, sine virili semine conceptus est, et sic mater ejus eum sine peccato concepit, ergo cum virum in concipiendo non cognovit, in concipiendo, virgo permansit. Et ideo quia Christus fuit sine peccato, hominem potuit liberare a peccato. Et quia omnis homo obnoxius erat peccato originali et pro praevaricatione primi parentis alto Dei decreto, post mortem, anima descendebat ad inferos, opportunum erat, ut per Christum ab inferis liberaretur genus humanum, et per Christum in coelum reverteretur.
 
 ### 278 bis CAPUT XIX. Quibus auctoritatibus probatur quod omnes ante Christi adventum ad inferos descendebant, et quod necessarium fuit ad reducendum genus humanum, ut Deus hominem assumeret, et sibi mortem subjiceret.
 
 
-[0418A] {#pl.210.0418a}
+[418A] {#pl.210.418a}
 278
 bis CAPUT XIX. Quibus auctoritatibus probatur quod omnes ante Christi adventum ad inferos descendebant, et quod necessarium fuit ad reducendum genus humanum, ut Deus hominem assumeret, et sibi mortem subjiceret.
 Quod autem omnes animae ante Christi adventum, ad infernum descendebant, multiplex probat auctoritas. Ait Jacob: Descendam ad inferos lugens filium meum (Gen. XXXVII) . Et alibi ad filios suos ait: Deducetis canos meos cum dolore ad inferos (Gen. XLII) . Unde B. Job, cui, Domino teste, non erat vir similis in terra (Job II) : Infernus domus mea est, et in tenebris stravi lectulum meum (Job XVII) . Tamen, liberationis spe erectus, paulo post addidit: Scio quod Redemptor meus vivit, et in novissimo de terra surrecturus sum, et in carne mea videbo Deum Salvatorem meum (Job XIX) . Qui Redemptorem testatur, venundatum sive captivatum sese, et redemptum esse non inficiatur, audi et beatum David: Deus redimet animam meam de manu inferi, cum acceperit me (Psal. XLVIII) , et acceptam ab inferno animam, et redimendam dicit ab inferno. Unde et alibi exsultans, dicit: Domine, eduxisti ab inferno animam meam, salvasti me a descendentibus in lacum (Psal. IX) . Cui dicit, eduxisti, sanasti me, nisi ei de quo in alio psalmo dicit: Iter facite ei qui ascendit super occasum, Dominus nomen illi? (Psal. XCVII) et quoniam solus super occasum ascendere noluit, audi quid subditur: Ascendisti in altum, cepisti captivitatem, dedisti dona hominibus (ibid.) . Ezechias quoque moriturus ait: Ego dixi: In dimidio dierum meorum vadam ad portas inferi (Isai. XXXVIII) . Et postea subdit: Tu autem eruisti animam meam ut non periret (ibid.) . Haec, inquam, spes justorum erat tunc morientium. Nemo ergo in coelum ascendebat, sed omnes qui tunc moriebantur descendebant ad infernum. Ne ergo homo in aeternum periret, restitui hominem oportebat; restitui autem non poterat, nisi Deus hominem assumeret, necessitatem nostram subiret, contra adversarium causidicus noster existeret, et nostrae actionis negotium agens in suadendo, justae rationis judicio adversarium excutiens, causam nostram finiret. Restituendus itaque Deo erat homo, ac per hominem, qui Deo semetipsum abstulerat. Quis autem de communi massa restitueret, vix enim sibi justitia cujusque sufficit, quanto magis et proximo? non est immunis a peccato infans cujus vita est unius diei super terram (Job XIV, juxta LXX) . Quod si novus, vel aliunde natus homo, seu angelus factus homo, hominem liberaret, non sic ad pristinum ingenitae dignitatis statum restitui posset, cum angelis homo par creatus esset, non natura, sed rationis, et concessa libertatis gratia. Ergo quia soli Deo creatori obnoxius erat, ad eumdem libertatis statum, seu per hominem seu per angelum restitui non valebat. A quo enim quis a servitute redimitur, ei ad serviendum obnoxius esse judicatur. Quia ergo per alium plena hominis restitutio fieri non valebat, necesse fuit ut Creator creaturae subveniret, creaturam Creator subiret, ut per ipsum Creatorem homo restitutus, soli Creatori ad serviendum obnoxius esset, et hostis jurisdictionem supra humanum genus amitteret. Nihil ergo in Christo suum hostis invenerat, qui neque in iniquitatibus conceptus erat, neque in peccatis partus fuerat, neque ullam prorsus peccati maculam vivendo contraxerat. Quia ergo praesumptio fuit injusta, cum mors invasit eum in quo nihil reperit, et in quo nihil omnino juris habebat, jure amisit eam jurisdictionem, quam peccato primi parentis, in hominem primum, ejusque posteritatem obtinuerat. Mors itaque Christi, peccati originalis apud Patrem hostia et propitiatio fuit. Primo, quod humani generis plena et integra restitutio exstitit, reseratus est in ejus obitu paradisi aditus, remotus est ille gladius versatilis et flammeus, cum in crucis patibulo moriens, et affixus, ait ad latronem: Hodie mecum eris in paradiso (Luc. XXIII) . Tunc quoque adimpletum est quod dictum est in Osea: O mors, ero mors tua; morsus tuus ero, inferne (Ose. XIII) . Igitur illius restitutionis nostrae sacramentum in prophetis habebamus promissum, aliquando per rerum figuras, aliquando per verborum aenigmata; aliquando evidenti et aperta promissione. Primis illis temporibus loquens Deus ad Abraham de hoc sacramento, ait: In semine tuo benedicentur omnes gentes terrae (Gen. XXVI) . Quando nimirum universum genus humanum sub maledictione primi parentis oppressum, per eum ab illo maledicto absolvitur, et benedictioni atque gratiae priori restituitur: nam in Isaac gens benedicta non est ulla, nulla gens ditioni ejus subjecta fuisse legitur. In David vero et Salomone, qui regibus terrae illius fortiores et potentiores exstiterunt, quomodo gentes benedicentur, cum omnes circumquaque, praeter Judaicam, eis adversae, et contra eos semper dimicantes fuere? De successoribus eorum regno fugatis, captivatis, exhaeredatis, frustra mentio ulla haberetur. In Christo jam restat ut haec intelligantur, et intellecta omnibus modis adimpleantur. Alibi etiam dicit auctoritas: « Qui eduxisti vinctos de lacu in quo non erat aqua. »
@@ -1479,104 +1478,104 @@ Quod autem omnes animae ante Christi adventum, ad infernum descendebant, multipl
 ### CAPUT XX. Quibus auctoritatibus probatur quod Christus passus sit ad nos liberandum, et peccata nostra delendum.
 
 
-[0419D] {#pl.210.0419d}
+[419D] {#pl.210.419d}
 CAPUT XX. Quibus auctoritatibus probatur quod Christus passus sit ad nos liberandum, et peccata nostra delendum.
 Quod autem Christus passus sit ad nos liberandum, et peccata nostra delendum, multae asserunt auctoritates. Legitur enim in Psalmo: Dominus regnavit a ligno (Psal. XCV) . Hoc lignum vocatur crux Dominica, per quam Christus in nobis regnavit per gratiam. Isaias etiam ait: Et ascendet sicut virgultum coram eo, et sicut radix de terra sitienti, et non est ei neque decor, unde nec reputavimus eum: vere languores nostros ipse tulit, et dolores nostros ipse portavit; ipse enim vulneratus est propter delicta nostra, attritus est propter scelera nostra; disciplina pacis nostrae super eum, livore ejus sanati sumus omnes nos, sicut oves erravimus, unusquisque nostrum in viam suam declinavit, et Dominus posuit in eo iniquitatem omnium nostrum; oblatus est quia ipse voluit, et non aperuit os suum. De angustia et de judicio sublatus est. Generationem ejus quis enarrabit? propterea dabit impios pro sepultura, et divites pro morte sua, eo quod iniquitatem non fecit, nec inventus est dolus in ore ejus, et voluntas ejus in manu Domini dirigetur (Isai. LIII) . Hoc totum ad Christum refertur. Ascendebat Christus tanquam virgultum, quando proficiebat aetate et sapientia apud Deum et homines (Luc. II) . Vere languores nostros ipse tulit, id est abstulit, et dolores nostros ipse portavit, id est asportavit. Ipse enim vulneratus est propter delicta nostra, attritus est propter scelera nostra. Et quoniam universa haec propria voluntate non coactus pertulit, idcirco adjecit: Oblatus est quia ipse voluit, et non aperuit os suum. Hoc idem assumpta hominis esse videtur, caetera quae sequuntur, hominem excedunt, et solius Dei sunt: De angustia et de judicio sublatus est, quia mortuus, ab ipsa morte detineri non potuit, cujus generatio est inenarrabilis. Quomodo enim Deus consubstantialem Filium ex se gignat ante tempora, et semper, quis enarrabit? quomodo praedestinatis temporibus ex matre sine virili semine homo creatus sit, et eum Deus assumpserit in unitate personae, quis enarrabit? Propter scelus quidem non suum, sed populi mei, percussi eum. Quid enim sceleris admisit, qui peccatum non fecit, nec inventus est dolus in ore ejus? Et in Psalmo legitur: Foderunt manus meas et pedes meos, dinumeraverunt omnia ossa mea (Psal. XXI) .
 
 ### CAPUT XXI. Quibus auctoritatibus probatur quod Christus vere resurrexit a mortuis, et ad coelos ascendit.
 
 
-[0420C] {#pl.210.0420c}
+[420C] {#pl.210.420c}
 CAPUT XXI. Quibus auctoritatibus probatur quod Christus vere resurrexit a mortuis, et ad coelos ascendit.
 De resurrectione etiam Christi multa a sacra Scriptura habemus testimonia. Ait Oseas: Duobus diebus vivificabit nos, et post duos dies suscitabit nos (Ose. VI) . Quod apertius testimonium de passione et morte Christi, et resurrectione? Item in Psalmo introducitur Filius loquens ad carnem suam: Exsurge, gloria mea, exsurge, psalterium et cithara, etc. (Psal. LVI) . Gloriam suam vocat Christus humanam naturam suam, in qua glorificatus est, in qua gloriosa egit. Eamdem vocat psalterium, quantum ad carnis glorificationem, et ascensionem, quia psalterium resonat a superiori. Eamdem vocat citharam, propter passiones quas humana Christi natura sustinuit, quia cithara resonat ab interiori. Et in Psalmo ait Christus: Quoniam non dabis sanctum tuum videre corruptionem (Psal. XV) . Et alibi: Et refloruit caro mea (Psal. XXVII) . De ejus ascensione legitur: Ascendit in altum, captivam duxit captivitatem (Ephes. IV) . Hic insinuatur, quod Christus ascendit in coelum et duxit secum animas sanctorum, quae prius captivatae tenebantur in inferno. De eadem Christi ascensione alibi legitur: A summo coelo egressio ejus, et occursus ejus usque ad summum ejus (Psal. XVIII) . Et in dialogo Isaiae, ubi introducuntur angeli admirantes Christi ascensionem: Quis est iste qui venit de Edom, tinctis vestibus de Bosra? (Isai. LXIII.) Et in Psalmo: Quis est iste Rex gloriae? Dominus fortis et potens, Dominus potens in praelio (Psal. XXIII) . Haec contra Judaeorum errores dicta sufficiant.
 
 ### LIBER QUARTUS. CONTRA PAGANOS SEU MAHOMETANOS.
 
 
-[0422A] {#pl.210.0422a}
+[422A] {#pl.210.422a}
 LIBER QUARTUS. CONTRA PAGANOS SEU MAHOMETANOS.
 
 ### 278 ter CAPUT PRIMUM. Quibus auctoritatibus et rationibus dicunt pagani, seu Mahometani, Christum conceptum fuisse de flatu Dei communi.
 
 
-[0421] {#pl.210.0421}
+[421] {#pl.210.421}
 278
 ter CAPUT PRIMUM. Quibus auctoritatibus et rationibus dicunt pagani, seu Mahometani, Christum conceptum fuisse de flatu Dei communi.
 
 
-[0421B] {#pl.210.0421b}
+[421B] {#pl.210.421b}
 Nunc contra Mahometi, discipulos styli vestigium vertamus. Cujus Mahometi monstruosa vita, monstruosior secta, monstruosissimus finis, in gestis ejus manifeste reperitur; qui maligno spiritu inspiratus, sectam abominabilem invenit, carnalibus voluptatibus consonam; et ideo, multi carnales ejus secta illecti, et per errorum varia principia dejecti, miserabiliter perierunt, et pereunt; quos communi, vulgo, vocabulo, Saracenos vel paganos nuncupant; qui cum Christianis, in hoc consonant, quod unum Deum, universorum creatorem affirmant; in hoc tamen cum Judaeis conveniunt, quod in divina unitate trinitatem abnegant. Ad quos confutandos, quae contra Judaeos de unitate et trinitate diximus, dicta sufficiant. Illi non in omnibus Mosaicae legi concordant, sed ad suum nutum, ab utraque quaedam excipiunt, quae observanda esse asserunt; non ratione ducti, sed voluntate tracti. Illi asserunt Christum natum de Virgine, et Mariam Virginem permansisse, et Christum de Spiritu Dei, id est de flatu Dei conceptum fuisse. Spiritum autem Dei non intelligunt tertiam in trinitate personam, sed potius naturalem flatum, quem reperimus in homine, et in omni alio animante. Dicunt etiam Deum insufflasse in Beatam Virginem, et ita de illo flatu Virginem concepisse. Quod volunt auctoritate et ratione probare. Ait enim auctoritas: Flabit Spiritus ejus, et fluent aquae (Psal. CXLVII) . Spiritum istum dicunt naturalem Dei flatum. Et in Genesi legitur: Inspiravit in faciem ejus spiraculum vitae (Gen. II) . Hoc sic intelligunt: Deus flatu suo inspiravit, vel insufflavit in corpus Adae, et ita creatus est spiritus in Adam illo flatu divino. Et de eodem flatu intelligunt quod legitur in Evangelio: Insufflavit Christus in discipulos suos, et ait: Accipite Spiritum sanctum (Joan. XX) . De eodem item intelligunt, quod dicit Gabriel ad Mariam: Spiritus sanctus superveniet in te (Luc. I) . Et illud, quod Christus dicitur esse conceptus de Spiritu sancto, ex Virgine Maria. Ratione etiam idem volunt astruere: Virgo Maria per se (alio non mediante) Christum non genuit, nec de virili semine eum concepit, nec divina substantia; ergo de quodam medio inter rationalem creaturam et Deum; sed quid est illud medium supra hominem, et infra Deum, nisi flatus divinus, quo insufflata peperit virgo Maria. Si flatus materialis impraegnat terram, et facit eam germinare, quid mirum, si flatus divinus fecundavit Mariam?
 
 ### CAPUT II. Solutio Christianorum ad praemissa.
 
 
-[0422B] {#pl.210.0422b}
+[422B] {#pl.210.422b}
 CAPUT II. Solutio Christianorum ad praemissa.
 Ad hoc respondemus, quod illi qui haec conantur asserere, indigent sensu et poena, ideo enim materialis flatus non est, quia ipse in incorporea substantia est, nec habet instrumenta flandi ut fauces, etc. Si enim corporeus esset, variabilis esset nec in omni loco incircumscriptibilis esset. Quod autem incorporeus sit, probatione non indiget, cum omnis ratio tam humana quam divina hoc irrefragabiliter affirmet. Flatus ergo Dei, sive Spiritus Dei, dicitur Spiritus sanctus, qui procedit a Patre et Filio, de quo dicitur in Genesi: Spiritus Domini ferebatur super aquas (Gen. I) , et Christi spiritus ubi vult spirat (Rom. VIII) . Si Spiritus sanctus animi voluntas est, rationalis est et materialis flatus non est. Item Apostolus ait, quod Spiritus (sanctus scilicet) postulat pro nobis gemitibus inenarrabilibus (ibid.) . Christus etiam ait: Ite, praedicate evangelium omni creaturae, baptizantes in nomine Patris, et Filii, et Spiritus sancti (Matth. XXVIII) . Hic Spiritus Dei comparatur Patri et Filio, et ita est una in Trinitate persona. De hoc Spiritu dicitur: Flabit spiritus ejus, et fluent aquae (Psal. CXLVII) . Quando enim Spiritus sanctus per gratiam inspiratur peccatoribus, qui dicuntur aquae per fluxum peccatorum, aquae fluunt, id est peccatores convertuntur, fluunt per fluxum lacrymarum, per poenitentiae lamentum. Quod autem dicitur Dominus inspirasse spiraculum vitae in corpore Adae, sic intelligendum est, spiritum hominis creando eum corpori hominis infudit. Per hoc autem Christus materialiter insufflavit in apostolos, signatum est, quod gratiam Spiritus sancti infundebat in eos. Supervenit autem Spiritus sanctus in Virginem gloriosam, quia ei infudit suam gratiam. Eadem ratione, dicitur concepisse de Spiritu sancto, id est opere Spiritus sancti, non de substantia ipsius; ipsa enim virgo sola Dei auctoritate, de sua carne Christum concepit, sine alterius rei commistione. Nec alius intelligitur flatus, ut jam dictum est, materialis a Deo procedens, rationalem creaturam excedens; quia si alius materialis flatus procederet a Deo, aut esset ejusdem naturae cum Deo, aut non, si esset ejusdem naturae, ergo esset Deus, et ita de divina natura concepit Virgo, quod dictu et intellectu horribile est asserere. Si ille flatus non est divinae naturae, quaeritur, cujus naturae sit? si incorporeae naturae est, et non divinae, angelus vel anima est, cum spiritus sit; et ita B. Virgo de angelo vel de anima concepit. Si corporalis est, non alius quam aerem esse videtur, et ita absurdum est quod sequitur, ut dicamus B. Virginem ex aere concepisse. Quaeritur etiam, utrum ex solo flatu facta sit illa conceptio? Si ex solo flatu factus est Christus, vel ipse flatus factus est homo, fuit ille flatus vel anima Christi, vel unitas animae Christi: si fuit unitus animae Christi, physicus fuisse videtur; corpus etiam quod Christus habuit, fuit de carne Virginis aut non? Si non fuit de carne Virginis, Filius Virginis non fuit. Unde ergo originem habuit? Si de Virgine habuit, fuit ille flatus unitus carni, ut ex illis duobus fieret conceptio, et illo flatu animaretur caro, ad hoc ut Christus fieret homo.
 
 
-[0423C] {#pl.210.0423c}
+[423C] {#pl.210.423c}
 Adhuc nobis objiciunt veritatis inimici, in hunc modum: quomodo Christus fuit Filius Dei, si non fuit conceptus de substantia divina vel de flatu Dei?
 Ad hoc dicimus, quod Christus secundum humanam naturam, fuit Filius Virginis, secundum divinam, Filius Dei, ab aeterno natus a Patre secundum divinitatem; in tempore de Virgine secundum humanitatem. Quod autem Christus fuit Deus et homo, supra, contra haereticos et Judaeos probatum est diligenter, et ideo ad praesens his supersedendum est. Non ergo secundum quod homo, Filius Dei, nisi per gratiam, secundum quod Deus, Filius Dei secundum naturam. Si enim de divina natura secundum quod homo conceptus fuisset, nullo modo variabilis esset, nec alius in eo defectus fuisset.
 
 ### CAPUT III. Opinio paganorum, qui dicunt quod Christus fuit impassibilis et immortalis.
 
 
-[0423D] {#pl.210.0423d}
+[423D] {#pl.210.423d}
 CAPUT III. Opinio paganorum, qui dicunt quod Christus fuit impassibilis et immortalis.
 Praedicti pagani asserunt Christum immortalem, impassibilem fuisse, quia conceptus est de Dei flamine, et ideo dicunt, ipsum non fuisse passum, vel mortuum, nec a mortuis suscitatum; sed asserunt, loco sui alium hominem posuisse, cum Judaei vellent eum cruci affigere; quod ita nituntur asserere; si Christus de flatu divino conceptus est, sicut flatus divinus incorruptibilis est, ita Christus impassibilis. Praeterea, indecens esset Christum de flatu divino conceptum, et sic quodam modo Dei Filium crucis subire patibulum.
 
 ### CAPUT IV. Solutio praemissorum.
 
 
-[0424A] {#pl.210.0424a}
+[424A] {#pl.210.424a}
 CAPUT IV. Solutio praemissorum.
 Ad hoc dicendum quod Christus, secundum quod Dei Filius est, nec passus, nec mortuus, nec suscitatus est, sed secundum infirmitatem humanae naturae, quam assumpsit de Virgine. Quia ipse si carnem assumpsit, aut passibilem habuit aut impassibilem? si impassibilem, unde eam assumpsit, cum omnis caro passibilis esset; si passibilem assumpsit, pati et mori potuit, et ex divinitatis virtute a mortuis resurgere. Sed caro Virginis passibilis erat, et ex illa passibili carnem assumpsit, et sic passibilis fuit. Quod autem Christus Dei Filius fuerit, et secundum hoc immortalis; et Filius Virginis, et secundum hoc mortalis, diligenter superius probatum est; et quod Christus passus, mortuus, suscitatus, superius variis probavimus auctoritatibus; et sic Christus quod mortem subiit secundum carnis infirmitatem, non hoc reputavimus Christi miseriam, sed dignationem, ex summa Dei misericordia et dignatione fuit, quod Christus carnem assumpsit: mortem subiit, non quod hoc meruisset, sed ut a morte nos per mortem redimeret. Si enim rex alius misertus servi sui jacentis in luto, lutum intraret, ut servum liberaret, non hoc ascriberetur miseriae regis, sed dignationi.
 
 ### CAPUT V. Opinio paganorum, qui dicunt homines in aeterna beatitudine cibo et potu materiali reficiendos esse.
 
 
-[0424B] {#pl.210.0424b}
+[424B] {#pl.210.424b}
 CAPUT V. Opinio paganorum, qui dicunt homines in aeterna beatitudine cibo et potu materiali reficiendos esse.
 
 
-[0424C] {#pl.210.0424c}
+[424C] {#pl.210.424c}
 Dicunt etiam praedicti pagani, in aeterna beatitudine homines materiali cibo et potu reficiendos esse; quod auctoritatibus conantur probare; aiunt enim Deum Judaeis, si bene agerent, promisisse terram fluentem lacte et melle; sed hoc intelligi non potest de materiali terra promissionis, quia non manat lacte et melle, ergo referendum est ad paradisum, in quo beati reficientur lacte et melle. Et Christus promittens suis aeternam refectionem, ait: Ut edatis et bibatis supra mensam meam in regno Patris mei (Luc. XXII) . Christus etiam legitur post resurrectionem favum mellis comedisse, ut per hoc insinuetur, quod homines post resurrectionem reficientur melle.
 
 ### CAPUT VI. Solutio ad praemissa.
 
 
-[0424D] {#pl.210.0424d}
+[424D] {#pl.210.424d}
 CAPUT VI. Solutio ad praemissa.
 Ad hoc dicendum, quod in aeterna beatitudine, non erit materialis refectio, sed spiritualis quia homines spiritualia corpora habebunt, non potu vel cibo indigentia. Quia, sicut attestante Christo, homines in paradiso neque nubent, neque nubentur, sed erunt sicut angeli Dei (Rom. XIV) , materialibus alimentis non reficientur, sed erunt sicut angeli Dei, cibo et potu non indigentes. Et Apostolus ait, quod esca et potus non sunt regnum coelorum; caro etiam et sanguis regnum Dei non possidebunt (I Cor. XVI) , id est alimenta carnis et sanguinis, in regno Dei locum non habebunt.
 
 
-[0425A] {#pl.210.0425a}
+[425A] {#pl.210.425a}
 Ad litteram etiam de terra promissionis intelligi potest, quod de terra manante lacte et melle dictum est; terra enim illa fertilissima est. Vel, per terram manantem lacte et melle, paradisus coelestis intelligitur, qui manare lacte et melle dicitur, propter aeternae et internae refectionis dulcedinem. Mensam etiam suam quae erit in regno Patris sui, vocat Christus spiritualem beatorum refectionem. Quae spiritualis refectio nihil aliud erit, quam divina fruitio. Unde in Psalmo: De torrente voluptatis tuae potabis eos (Psal. XXXV) .
 Quae autem major insania, quam asserere haec esse beatorum praemia, esum mellis et potum lactis? Sustinuerunt martyres tot persecutiones, ut ad has pervenirent refectiones? voluit Laurentius uri, in craticula, ut ad haec perveniret gaudia? Suspensus est Vincentius in aculeo, ut hoc frueretur cibo? Certe, si Deus daturus esset suis materialia fercula, credo quod elegantiora daret eis cibaria. Christus autem post resurrectionem non ideo comedit, ut per hoc insinuaret resuscitatis necessaria esse cibaria, sed ut per hoc probaretur ejus resurrectio vera.
 
 ### CAPUT VII. Quod pagani asserunt, quod licitum est eis plures habere simul uxores.
 
 
-[0425B] {#pl.210.0425b}
+[425B] {#pl.210.425b}
 CAPUT VII. Quod pagani asserunt, quod licitum est eis plures habere simul uxores.
 Dicunt etiam praedicti licitum esse eis plures simul habere uxores. Quod nituntur probare auctoritate Patrum Veteris Testamenti, qui duas uxores habuisse leguntur, ut Jacob, David et alii multi. Qua enim ratione eis licitum fuit simul habere plures uxores, et non modernis? Sed hoc non asserunt nisi ut luxuriae satisfaciant: tota enim vita eorum in fetore luxuriae est. Itaque, sit.
 
 ### CAPUT VIII. Solutio praedictorum.
 
 
-[0425C] {#pl.210.0425c}
+[425C] {#pl.210.425c}
 CAPUT VIII. Solutio praedictorum.
 Ad hoc dicimus, quod una dicitur esse unius; unde et Dominus unam dedit Adae uxorem, et non plures, quod etiam sacramento deservit; per hoc enim significatur, quod una est Sponsa Christi, id est Ecclesia. Unde et Lamech mortaliter peccavit, qui primus plures uxores habuit. In Veteri autem Testamento, licitum erat alicui plures habere uxores ad multiplicandum genus humanum, ad divinum cultum; tunc terram replebat fecunditas, nunc autem in Novo Testamento, coelum debet replere castitas: A tempore enim Joannis Baptistae, regnum coelorum vim patitur, et violenti rapiunt illud (Matth. XI) . Hinc, ut ait Apostolus: Quandiu vivit mulier, alligata est viro, ut non possit alii nubere; similiter vir mulieri, ut non possit aliam ducere (I Cor. VII) ; unde vir si plures habet, adulter est; et sicut una mulier non potest simul habere plures viros; sic unus vir nec plures mulieres simul. Item dicit Apostolus, quod vir non habet potestatem sui corporis, sed mulier (ibid.) , et sic, vir, vivente uxore sua, non potest accedere ad aliam. Cum ergo praedicti pagani dicant Christum fuisse magnum prophetam, quomodo audent verbis ejus contradicere, qui dixit mulierem non esse derelinquendam nisi causa fornicationis; ipsi autem multis aliis de causis relinquunt uxores.
 
 
-[0426A] {#pl.210.0426a}
+[426A] {#pl.210.426a}
 Sunt etiam quidam inter eos, qui dicunt mulierem relictam a marito, non debere ad eum regredi, donec alter cum ea conveniat, et sic praevaricatores legis et Evangelii facti sunt. In lege enim scriptum est ut si quis uxorem suam qualibet ex causa dimiserit, et voluerit ad eam quandoque regredi, in ipsius fit arbitrio, si tamen alter eam non foedaverit; si alter eam tetigerit, ab illo in perpetuum prohibita est (Deut. XXIV) . In Evangelio tamen licitum non est homini uxorem suam sine culpa fornicationis dimittere; et qui dimissam alterius in uxorem acceperit, adulter et moechus judicatur (Matth. V) . Item, si Christum tantum fuisse prophetam credunt, et de Virgine natum, et de flatu divino conceptum, cur non celebrant ejus conceptum, vel ortum?
 
 ### 278 quater CAPUT IX. Opinio illorum, qui dicunt quod sola ablutio corporis per aquam sufficit ad remissionem peccati.
 
 
-[0426B] {#pl.210.0426b}
+[426B] {#pl.210.426b}
 278
 quater CAPUT IX. Opinio illorum, qui dicunt quod sola ablutio corporis per aquam sufficit ad remissionem peccati.
 Affirmant etiam praedicti, solam corporis ablutionem per aquam factam, sufficere ad peccati remissionem; quod volunt multiplici auctoritate probare. Ait enim Ezechiel: Effundam super vos aquam mundam, et mundabimini ab omnibus inquinamentis vestris (Ezech. XXXVI) . Et Joannes fuit baptizans in aqua tantum (Marc. I) . Naaman etiam ablutus in Jordane, liberatus fuit a morbo leprae (IV Reg. V) , per quod signatum est quod aliquis per solam aquae ablutionem liberatur a peccati sorde. Praefati pagani his auctoritatibus ducti, asserunt quodlibet mortale peccatum homini remitti per solam aquae ablutionem, sine contritione vel confessione.
@@ -1584,36 +1583,36 @@ Affirmant etiam praedicti, solam corporis ablutionem per aquam factam, sufficere
 ### CAPUT X. Responsio Christianorum.
 
 
-[0426C] {#pl.210.0426c}
+[426C] {#pl.210.426c}
 CAPUT X. Responsio Christianorum.
 Ad hoc dicimus quod sufficit discreto et adulto corporis ablutio, sine contritione et confessione; puero vero, non sine Trinitatis invocatione, sicut superius in tractatu contra haereticos multipliciter probatum est: Ezechiel autem aquam illam vocat mundam, quod sanctificetur per verbum, juxta illud: Accedit verbum ad elementum, et fit sacramentum. Joannes autem non baptizavit in peccati remissionem, vel sanctificationem, sed in significationem, nec peccata Joannis baptismo remittebantur. Ablutio vero aquae qua Naaman purgatus est a lepra signat baptismum Christi, quo quis liberatur a culpa. Ablutio aquae qua fit peccati remissio in baptismo, iterari non debet, quia significat passionem Christi et mortem, quae iteranda non est, nec sacramento baptismi debet fieri injuria. Semel ergo valet aquae ablutio, id est baptismus, puero vel adulto, iterata vero non prodest. Errant ergo pagani qui singulis ablutionibus corporum suorum credunt sibi remitti peccatum mortale. Si enim hoc esset, videretur esse peccati incentivum. Isti etiam multa in lege veteri observant, et ita quodammodo judaizant, quia porcum non comedunt, plures uxores simul ducunt; sed superius contra Judaeos diligenter probavimus, jam legem abolitam esse: et hoc Paulus multipliciter probat, et eum esse quasi idololatram, qui legem Moysi observat ad litteram; quia veniente veritate, debet umbra cessare, et veniente signato, cesset figura. Christus etiam ostendit eam esse consummatam, et in se esse impletam, cum dixit: Consummatum est (Joan. XIX) .
 
 ### CAPUT XI. Opinio Judaeorum et Saracenorum contra Christianos, quia Christiani habent imagines in ecclesiis.
 
 
-[0427A] {#pl.210.0427a}
+[427A] {#pl.210.427a}
 CAPUT XI. Opinio Judaeorum et Saracenorum contra Christianos, quia Christiani habent imagines in ecclesiis.
 Nobis etiam insultant pagani cum Judaeis, quia habemus imagines in ecclesiis nostris, et sculptilia, in quo videmur obviare praecepto divino, quod ait: Non facies tibi sculptiles, nec omnem similitudinem quae est in coelo vel in terra, vel in aquis, vel sub terra (Exod. XX; Deut. V) . Et Propheta ait: Confundantur omnes qui adorant sculptilia, etc. (Psal. XCVI) . Christiani autem effigiant Deum sublimi sedentem solio, manuque porrecta signantem, et circa eum magno dignitatis praestigio, aquilam, hominem, vitulum et leonem, has effigies exsculpant, fabricant et depingunt; unde possunt et ubi possunt, adorant et colunt.
 
 ### CAPUT XII. Solutio praemissorum.
 
 
-[0427B] {#pl.210.0427b}
+[427B] {#pl.210.427b}
 CAPUT XII. Solutio praemissorum.
 Ad hoc dicimus, quod si lex Mosaica prohibuit nullo modo fieri sculptile, peccavit Moyses qui fecit imagines cherubim, et posuit in templo: in corona etiam aurea, quae in terra Philistiim detenta est, ut aiunt Hebraei, sculptae erant imagines regum. A simili videtur, quod possunt depingi imagines sanctorum, et imago Christi, ut homines per ea quae vident ad invisibilia invitentur, et per signantia, significata venerentur; quia, sicut scriptae litterae sunt clericorum, ita picturae laicorum. Legimus etiam in Isaia, Isaiam Dominum sedentem vidisse super solium excelsum, et seraphim stabat super illud (Isai. VI) . Si Isaias quod vidit imaginaria vel materiali visione, vel corporali, voluit repraesentare, non videtur absurdum esse, ut redigeret in picturam, quod redegerat in scripturam.
 
 
-[0427D] {#pl.210.0427d}
+[427D] {#pl.210.427d}
 Similiter, legitur Ezechiel (cap. I) vidisse similitudines quatuor animalium, scilicet, hominis, leonis, vituli, et aquilae: quod ergo legitur Ezechiel vidisse et scripsisse, non potest Christianus ad memoriam pingere? Competenter ergo mandatum legis accipiendum est, imo sicut ipse legislator declaravit, intelligendum est: Non, inquit, facies sculptile, et causam demonstrat, non adorabis ea neque coles. Exclusa igitur perfidi cultus idololatria, facta sunt ab eis, et fieri possunt a nobis sculptilia. Caelaturas facimus et sculpturas, sed divino cultu nec adoramus, nec colimus eas, nec ipsam crucem factam dicimus quod in se, vel ex se habeat virtutem, sed postquam benedictione pontificali sanctificatur in memoriam Dominicae passionis, jam crucem, non divino, sed debito venerationis cultu attollimus et colimus. Alio enim modo homo adorat Deum, quam crucem. Deum adorat propter ipsius divinitatem; crucem veneratur, propter passionem Crucifixi. Ut ergo paucis ac breviter includam verbis, nullam omnino Christianus divino cultu rei alicujus adorat effigiem; debito tamen honoris cultu sacras sanctorum adorat effigies et picturas. In hoc etiam nobis insultant, quod dicunt nos plures facere deos, quia plures adoramus sanctos, ut, Petrum et Paulum, etc., nulla enim debetur adoratio, nisi Deo; qui enim cultum divinum creaturae attribuit, idololatra est. Ad illud dicendum, quod illam speciem adorationis quae debetur Deo, et Graece, dicitur latria, Christianus non exhibet creaturae, sed eam quae Graece dicitur dulia, quae debetur homini et angelo. Illa quae debetur Deo consistit in dilectione, oratione, glorificatione, oblatione, ut Deum diligat homo super omnia, offerat ei, tanquam Creatori, se et sua, hunc cultum nemo exhibet creaturae. Sed homo tenetur diligere proximum tanquam se, ei exhibere reverentiam, aliquando ut majori, aliquando ut pari, benignitatem, aliquando ut minori. Non ergo plures deos constituimus, sed unum Deum divino cultu adoramus.
 
 ### CAPUT XIII. Opinio paganorum, quod neminem debent salutare, nisi fuerit ejusdem sectae cum eis.
 
 
-[0428B] {#pl.210.0428b}
+[428B] {#pl.210.428b}
 CAPUT XIII. Opinio paganorum, quod neminem debent salutare, nisi fuerit ejusdem sectae cum eis.
 
 
-[0428C] {#pl.210.0428c}
+[428C] {#pl.210.428c}
 Illi etiam de quibus sermo praecessit, dicunt nullum salutandum esse, nisi fuerit ejusdem sectae cum eis. Dicunt enim, quod cum eis non debeant habere participium salutationis, cum quibus non sunt habituri communionem salutis: Si enim excommunicatis non est offerenda salutatio, multo minus illis, cum quibus nulla habetur communicatio.
 
 ### CAPUT XIV. Refellitur praemissa opinio.
@@ -1621,17 +1620,17 @@ CAPUT XIV. Refellitur praemissa opinio.
 Sed ipsi sibi contrarii sunt; dicunt enim sibi licitum esse alterius legis uxorem ducere, quod et antiqui Patres fecisse leguntur, ut David, qui gentilem duxit uxorem, matrem videlicet Absalonis, et Salomon, filiam regis Aegypti. Si enim eis licitum est uxores ducere alienigenas, multo magis licitum est salutare, vel pro eis orare. Isti colunt culicem, et deglutiunt camelum. In multis etiam aliis sibi sunt contrarii. Quaedam enim ex veteri lege suscipiunt, quaedam excipiunt: similiter, ex Evangelio, et sibi multipliciter contrarii sunt. Hae sunt vulpeculae Samsonis, quae in caudis fuerunt conjunctae, in facie disjunctae et divisae. Illi enim dicunt Christum tantae fuisse dignitatis et sanctitatis, ac Mahometum, vel etiam majoris, quandoquidem dicant Christum non fuisse mortuum, Mahometum autem asserant defunctum, et etiam manifestum est Mahometum fuisse mortuum, et a canibus devoratum.
 
 
-[0428D] {#pl.210.0428d}
+[428D] {#pl.210.428d}
 Si Christus non est mortuus, ubi dicent eum esse, in coelo, vel in terra? In terra manifestum est eum non esse; relinquitur ergo, quod in coelo. Sed quando ascendit in coelum, cum passus, vel mortuus, vel suscitatus, secundum eos, non sit?
 
 
-[0429A] {#pl.210.0429a}
+[429A] {#pl.210.429a}
 Quaeritur etiam ab eis, utrum Christus judicaturus sit mundum? Nonne legitur in libro Danielis (cap. VII) , quod libri conscientiarum aperientur in die judicii, et vetustissimus dierum sedebit, et singulos judicabit? Haec autem innuit in via, ut hoc judicium consequeretur in patria.
 Dicant etiam, opinio sua quibus notetur miraculis? Apud eos fiunt miracula per antiphrasim. Relinquitur ergo falsam esse eorum opinionem, quae non munitur ratione vel auctoritate.
 Conclusio hujus operis
 
 
-[0430A] {#pl.210.0430a}
+[430A] {#pl.210.430a}
 Erubescant ergo haeretici de falso errore, Waldenses de excogitato dogmate, Judaei de legis Mosaicae observatione, pagani de abominabili errore. Convertantur haeretici ad catholicam unitatem, abrenuntiantes pravis dogmatibus; Waldenses pravis persuasionibus, Judaei observantiis carnalibus, pagani superstitiosis opinionibus, ut sic ad veram unitatem perveniant, et a vera unitate fidei, ad veram aeternae beatitudinis unitatem ascendant. Quod nobis praestare dignetur Jesus Christus Dominus noster, qui cum Patre et Spiritu sancto vivit et regnat unus Deus, per omnia saecula saeculorum. Amen.
 Explicit quadripartita Magistri Alani editio contra haereticos, Waldenses, Judaeos et paganos.
 Inferius habebatur:
@@ -1639,18 +1638,18 @@ Fideliter extractum ex manuscripto in Bibliotheca Cisterciensi asservato. XVIII 
 Franciscus du CHEMIN prior Cistercii.
 
 
-[210] {#pl.210.210}
+[210] {#pl.210.210.2}
 Exemplaria mss. Bonae Spei et Parcense, pro Amantissimo, habent Reverendissimo. Exemplar impressum praecedentia sic legit: Auctoritatibus theologicis valde irrefragabilibus maxime munita praemineat. Impress. habet, propheticis. Impress. omittit verbum fide. Ms. Exemplar habet infringenda. Impress. sic habet: Hoc opus duorum voluminum distinctionibus separatur. Quia nimirum in codice Papirii Massoni, unde exemplar impressum desumptum est, non nisi duo priores libri continebantur, cum tamen revera auctor scripserit 4, ut passim testantur alia ms. Impress. habet, mammum portentum, sed male. In ms. sic: Ex sui resecatione fecundior. In codice impresso, praecedentia omnino confuse leguntur ita: mundus habuit initium a tenebris mundi, Creator itaque fuit principium terrae, et sic malus fuit auctor mundi, quia, etc. Sed correctius ut jam ex ms. reposuimus. Impress. habet: ad nullam utilitatem tendunt. Praecedentia in codice impresso omnia habentur confusa, hoc modo: prout supponit malitiam, non esse a Deo, nec esse a Deo dicitur, potius cum notat, etc. At recte hic ex ms. Impress. legit: Perpetua opera eum imitantur. Impresso his mira est confusio, quam non opus hic referre. Impressus codex in praecedentibus rursus totaliter est confusus, ultima verba sic legit: non tamen res immutatur. In impresso sic: omnia fiunt Dei ordinatione, id est fiunt quia, etc. Impress. male legit: auctoritates determinationum. Impress. obviant. In impresso, praecedentia rursus omnia confusa. In impresso habentur haec ita: Ergo et omnes species, quia omnis species carnis variabilis. Praecedens periodus in impresso omittitur, unde sensus ibidem relinquitur mutilus. Impress. habet, confundunt, sed perperam. Impress. proferri. Impresso habetur hominum, sed melius in ms. sic: Hic ab initio homicida fuit, ergo initium habuit. Hoc in impresso male omittitur. Impressum male habet; aliquando est in eo, etc. Impressum ita: Ut tempora sic eleganter succedant. Impressum habet; justis pro in istis. Impress. male Deus. In impresso sic: Sicut boni spiritus habent bonum initium, etc. In impresso, causa esse potuerunt. Titulus codicis impressi habet: Et quod omnes angeli ceciderunt de coelo. Impress. descenderunt, sed male. Codex ms. habet: potest. Codex ms. habet, damnabuntur. In impresso male habetur, homines. In codice impresso pro verbo daemones, male legitur homines. In impresso: in eo corpore. In impresso omittitur verbum maligno, sed debere addi patet ex contextu. In impresso textus hic omnino confusus est. Codex impressus hic omittit verbum, nisi. Impress. habet, a Deo. Impress. adversis, sed male. Impressum habet: felix fieret. Impressus codex vitiose habet, semper. In impresso perperam legitur, sunt. Impress. humilitatem. Impress. conferet. Procedentia in codice impresso omnia confusa. In impresso legitur, speciem. In impresso, quod. In impresso habetur, spiritualiter. In impresso omittitur tota praecedens periodus. In impresso pro cruce habetur compositione. Tota periodus praecedens confusa et sine sensu est in exemplari impresso. Praecedentia non habentur in impresso. Verbum aurifia habetur in impresso. In impresso, per errorem positum est contrarium hoc modo, ad poenam, non ad poenae causam. In impresso habetur, dispositionum. In impresso, legitur. In impresso deest, ex aliquo, relictus est autem locus vacuus. In impresso vitiose legitur, Christiani. In impresso vitiose legitur, ideo. Impress. variat hunc textum Scripturae, substituens textum S. Marci. Praecedentia omnia in impresso omissa sunt, estque hic textus omnino confusus. Hic iterum in impresso quaedam omissa sunt. Praecedentia in exemplari impresso, omnia sunt confusa. In impresso iterum omnia confusa hoc modo: quod dicit, capillus resurget. Impress. habet, in illa, sed male. Impress. mortis. In impresso vitiose habetur, Christum in Evangelia. In impresso, praeterea, sed male. Impressum hic iterum absurdissime habet resurget. Quaedam hic omissa in impresso. In impresso habetur, incorruptibilia. Haec periodus in impresso deest. In impresso erronee legitur, licet. In impresso hic nonnulla desunt, quae sensum imperfectum relinquunt. In impresso omissa sunt. Impressum habet, corpus vel substantia. Impress. admittit. Omnia praecedentia ab initio capitis deerant in exemplari ms. In impresso habetur, corpus, aut incorpus. In impresso, sensus hic etiam confusus. Pro incorporeus in impresso iterum habetur incorpus, uti etiam in aliis pluribus locis. Praecedentia hic etiam mire confusa in impresso, uti etiam et immediate sequentia. Hic etiam in impresso, quaedam omissa sunt et reliqua sine sensu. In impresso hic rursus quaedam omissa sunt. In impresso haec omnia confusa sunt. Hic rursus omnia confusa in impresso. Impressum habet, spiritualem. Praecedens periodus deest in ms., optime tamen hic quadrat. Duo haec verba desunt in impresso. In impresso hic habetur corpore corporatur, sine ullo prorsus sensu. In impresso omissum est verbum, bruti. In impresso sic: quia contra corporalia verterentur. In impresso sic. spiritus in corpos, sunt in corpos homines. In impresso pro grossiorum absurde habetur religiosorum. In impresso, si sensus non offendit. In impresso iterum vitiose tamen non sensibilis est. Ultimum hoc verbum iterum omissum est in impresso. In impresso hic rursus omnia confusa, et quaedam etiam omissa. In impresso habetur syllaba. In impresso, diffinire. Ms. hic addebat: Sed non uniformiter cuncti. Ms. sequentia omnia tribuebat Tullio. In impresso haec clarius sic: Anima est in horizonte aeternitatis, id est in tempore perpetuitatis. Impress. mors. Impressum habet cedere poenis. Impressum habet, Aristotelem. Impress. speculum. Impressum vitiose habet, in corpore. In impresso habetur, per se conjungi. In impresso omittitur corpus, sed male. Impressum habet, Philippum. Impress. deflectibiles. In impresso male, diffinire. In impresso habetur omnino; nostra tamen lectio convenientior. In impresso, terrenus interitus. In impresso male, illam habere carnis glorificationem. Impressum cognatio. Impressum: perpetravit. Impress. a malo fuit. Ms., et bene, ad perfectum. In impresso, sentiamus. In impresso vitiose, eaque negant. In impresso male praetermissum est verbum, contra. In impresso, hic omnia confusa, et sine sensu. In impresso haec aliter habentur, verum lectio nostra textui conformis est. Impressum, pro Gedeone, habet, Hedora, forte dicere volens, Debora. In impresso omnia hic confusa hoc modo: ad aquas contradixit, mox dubitavit. Impressum habet, addicunt. In impresso sic: qui decepti aliis peccatis, legem a Deo traditam observabant. Ms. potuimus. Impressum habet, Apostolus. In impresso sic: quam regis dignitate florere. Praecedentia omnia, in impresso, totaliter sunt confusa, et sine sensu. Impressum, Enoch. In impresso habetur, propter quaedam originalia, effectum. In impresso, pro sapientiae, habetur sententiae. In impresso sic, et ad ora inferni descendebant. In impresso habetur in concupiscentia, pro concupiscentialiter. In impresso hoc ultimum praetermissum est. In impresso, matrimonium creavit. In ms. pro occasio, habetur origo. In impresso, totus hic discursus sine ullo ponitur sensu. In impresso praecedentia omnia imperfecta sunt. In impresso quaedam hic praetermittuntur, quae sensum relinquunt imperfectum. In impresso perperam hic additur circumcisione. Sed et immediate sequentia nullum admittunt sensum perfectum. In impresso habetur flaminis. In impresso pro conferens, male habetur consensus. In impresso voluntas non excludit. In impresso pro vel, male habetur sed. In impresso habetur sic: Quod est ergo illud verbum quod creditur? Haec ultima verba in impresso praetermissa sunt. In impresso omissum est verbum non, unde absurdissime contrarius causatur sensus. In impresso pro Joannis baptismo, habetur Joanni baptistae, cum insigni rursus confusione sensus. In impresso habetur amisit, sed perperam. In impresso additur in Justi significationem. In impresso habetur misericordia, et bene. In impresso quod videtur insinuare Apostolus. In impresso cum ait. In impresso pro justitia, habetur exspectatio judicii. In impresso in remissionem peccatorum. Impress. insinuans. Impressum in supra dicta auctoritate legitur. In impresso, verbum, feceris, praetermissum est. Hoc ultimum in impresso est praetermissum, omnino tamen ponendum est. In impresso, frustratarium remedium. In impresso, pro proposita voluntate, habetur, vel opere vel voluntate. In impresso, Hieronymi. In impresso, reprobari. In impresso male habetur intelligitur. In impresso additur criminibus. In impresso habetur Hieronymus. In impresso habetur ad hoc instant perfide. In impresso, non semper defleret. Impressum addit sincere et simpliciter. Ms. suscipit. Impressum addit et eminentius. In impresso, absurdissime, pro conversionis, habetur perditionis. In impresso, per totam hanc periodum nullus est sensus, sed omnia confusa. Impressum habet obrepsit. Impressum cum oratione. Impress. conservo. In impresso pro deletur, habetur dicitur. In impresso habetur Joannes evangelista, sed perperam, quia verba Chrysostomi sunt, non Joannis evangelistae. In impresso desunt haec ultima verba. In impresso male habetur convertitur. In impresso nisi proponat confiteri. Male in impresso pro sancta habetur secunda. In imp. confuse sic, panis erat materia corpus Christi. In imp. farina. In imp., in discursu praecedenti, pro immortalis, ubique habetur immortale. In imp. additur distantiam a materia. In imp. sic: Alia est mutatio, alteratio, etc. sed lectio nostra retinenda est. In imp. vitiose legitur nigra, sed et in sequentibus quaedam praetermissa sunt quorum occasione, caetera quoque sensu carent. In imp. pro naturam, habetur materiam. In imp. pro augmenti, habetur argumenti. Haec in impresso praetermissa sunt substitutis aliquot punctis. Hic rursus plura omissa sunt, punctis substitutis. In impresso pro materiali subjecto, habetur aliquo subjecto. In impresso vitiose pro liquiditas, habetur siccitas. In impresso acrisia. In impresso praestringuntur. In impresso errore crasso ponitur non, pro ideo. In impresso, pro mortale, habetur miraculosum, non sine crasso errore. In impresso sic: cui magis videtur obligari anima rationalis, nostra tamen lectio retinenda. In impresso, pro propter, male habetur praeter. In impresso male sic: Item quoque dicent de sanguine. In impresso, hic rursus omnia confusa: nam pro bibite, etc, habetur hoc est corpus meum. In impresso, apparere non valuit. In impresso omnia confuse sic: Longa etiam possem referre miracula, quae per infirmitatem. In impresso, incastitatis. In impresso absurdissime pro communia, habetur convivia. In impresso sine sensu, sic. Excipitur honestate conjugali, ut sit peccatum. In ms. post verba haec, propter fornicationem autem subjungitur inclusum parenthesi (subaudi vitandam). Textus Scripturae habet, cum alio viro. In impresso vitiose pro postponamus, habetur proponamus. Impress. respectu Creatoris. In impresso omissa sunt haec duo verba, misericordiae Dei. In impresso, quo donatus est. In impress. dicunt. In impress. injusto judicio. In imp. confuse habetur Catholicae fidei ordinem. In imp. deest haec interrogatio. In imp. absurde sic: Multa eorum suffraganei faciunt. In imp. pro confert, habetur constat. In impresso, quasi rationabilius est. In impresso devote. Ibidem, et in corpore et in anima. In impresso sic: In loco orationi dedicato, vel in templo. In impresso pro veritate, habetur prosperitate. In impres. qualibet hora. In impresso confuse sic: Et animae defunctorum ut precentur palam pro vivis, et eis prodest. In impr., funditur. In impresso sic: Ideone etiam Paulus praedicat. In impresso vitiose ergo voluntas salus eorum. In impresso pro universitas, habetur universis. Ms. melius, quorum damnatio certa est. In impresso judicabitur. In impresso additur alteri mereri primam gratiam, et bene. In impresso quaedam hic omissa sunt. Via. In impresso, manifestum. In ms. pro sensitiva, habetur seminativa, et bene. hoc totum deest in impresso. In impresso sic: ergo ratio est qua abstinendum. In impresso, uberrime fertilis. Deest ultima periodus in impresso. In impresso, pro pruritu, habetur principatu, sed male. Rursus hic pro pruritu, male habetur per peccatum. In impresso habetur, sine conscientia, sine littera. In impresso, instructione. In impresso, a via seducunt. Satientur ventre quam mente. In impresso similia praecinere. In impresso male pro Jona, habetur Joannes. In impresso, super alios, et alios missos missi. Auctoritate majoris. Hoc ultimum deest in impresso. reprehendit. Totum hoc deest in impresso. In impresso sic: qui sacramentum Scripturae non intelligunt. In impr., periculum. In impresso, contra Apostolum in hoc praesumunt. In impresso, deest carnalibus. In impresso, sine affectione animae. Plura ex praecedentibus desunt in impresso. Hoc ultimum deest in impresso. In impresso multo magis. Impressum habet gratiam. In impresso, si male operantur, poenam sustineant. In impresso omnia hic sunt confusa, et pro periculosum est, habetur periculosum non est. In impresso, promisit. In impresso, omnino contrarie, sic: Pastoris gladio oves feriendae non sunt. Verum, lectionem nostram retinendam esse, quilibet facile collegerit. In impresso sic: in hac causa positi. In impresso, pro, datur, habetur transfunditur. Sequentia omnia in impresso desunt. In impresso, partem. In impreso ita, ut officium ministri exhibeant. In impresso pro officium habetur effectum. Nomen auctoris in impresso desiderabatur, in ms. autem legere nequivi, quantum autem conjicere potui, erat, Esitii: hujus vero loco, exemplar impressum substituerat, auctoritas eventu dicentis. Tota haec periodus deest in imp. In impresso sic, sensu contrario, non quia illi soli licite et digne id agant. In impr. adhiberent. Plura hic desiderantur in impresso. In impresso, sacerdotum. Caetera desiderantur in impresso. In impresso sic sine sensu, dum necessitate te prohibent sacerdotes praevenire. In impresso, votum confitendi. Praecedentia omnia in impresso habebantur hinc inde aliter, et valde obscure: sed et in ms. vix sensus aliquis colligi potuit. Ms habebat, nam in pecuniarum, quae tamen plerumque gravior est corporali. In impresso sic, sine sensu, isti cui ex charitate accedit. In impresso, qui in morte sunt. In impresso sic, nec psalmos dicere debet. In impresso pro persona, vitiose habetur propria ecclesia. In impresso omnia hic sunt confusa, et sine sensu. In impresso, praesentia. In impresso, praesentia. In impresso, ab orationis significatione. In impresso pro orantis, habetur orationis, sed perperam. In impresso, non sine crasso errore, pro persona Ecclesiae, habetur, parochia ecclesiastica. In impresso, errore intolerabili, pro excusationis, habetur excommunicationis. In impresso iterum perperam, loquuntur. In impresso pro jurare habetur jure. In impresso, dicat. Omnia hic in impresso confusa, hoc modo: tamen facere ipsum ad gehennam, et dignum est aeterna morte. In impresso sic: Ad persuadendum aliquid quod alicui est utile. In impresso male pro juravit habetur jurare prohibens. In impresso, ergo jurare intellexit. In ms. pro aliqua, habetur aliquando. In impresso, sequentia omnia confusa sunt et hinc inde quaedam omissa, locis relictis vacuis, et punctis respersis. Sequentia etiam omnia omnia desunt in impresso. In impresso pro Evangelii, habetur Augustini. In imp., aliis modis. In impresso, huic sententiae praeponuntur sequentia, auctor etiam universorum in multis locis sacrae Scripturae legitur jurasse. De his et sequentibus nihil in impresso. In impr. additur, vel sacramentum. Hoc verbum in impr. praetermissum est. In peccatorum. In impr., silere. In impr., tribuentibus. In impr., fratres. Augmentum. In impresso iterum hic quaedam est confusio, dum ita legitur. Videt alium esse juniorem in mortem peccatoris. In impr., magister. In impresso, pro dictante justitia, habetur sententia. In impresso, male habetur sed. In impresso hic iterum confusio intellectus. In impresso pro, novo testamento, corrupte legitur infra notabitur. In impresso omittitur, non, unde contrarius causatur sensus, valde absurde. In impresso hic sine ullo sensu, ullave ratione, subjunguntur sequentia verba: Unde Jeremia in Jona propheta. Praecedentia hic etiam Augustini verba valde imperfecte allegata sunt, quibusdam etiam omissis, quibus sensus confunditur. In impr. pro correctionem, habetur cor recidendum. Item. In ipsa morte puniatur. Ms. habet Jeremiam. In impr. pro adulteros, vel adulteria, habetur ad ultima. In superioribus multa omissa sunt, et caetera confusa, in exemplari impresso. In impresso diffugientes.
 
 
-[0399] {#pl.210.0399}
+[399] {#pl.210.399.2}
 Alani Tractatus contra haereticos duos tantum priores libros cum tribus primis libri tertii capitulis ediderat D. Carolus Vischius inter Opera Alani anno 1654 Antuerpiae in lucem emissa. Hanc lacunam postea supplevit ad calcem Bibliothecae Scriptorum Cisterc., editionis secundae, quae anno 1656 Coloniae-Agrippinae apud Joannem Busaeum prodiit. En ipsius verba quibus ad hoc supplementum praefatur:
 
 
-[0401D] {#pl.210.0401d}
+[401D] {#pl.210.401d}
 AD LECTOREM.
 « Opuscula haec, partem constituunt Operis quadripartiti Mri Alani de Insulis, de fide Catholica; hoc est, contra haereticos sive Albigenses, Waldenses, Judaeos et paganos, seu Mahometanos. Ex quibus, priora quidem duo opuscula (scilicet contra Albigenses et Waldenses ) jam a biennio 1653, cum aliis pluribus ipsius Alani operibus, in lucem emisi, prout illa repereram in antiquo ms. codice abbatiae Parcensis, juxta Lovanium; posteriora vero haec duo, quantumvis studiose, per nominatissimas quasque Bibliothecas, longe lateque quaesita, tunc reperire nequivi; at nuper (evulgatis jampridem aliis operibus) in archicoenobii nostri Cisterciensis Bibliotheca reperta, per venerabilem loci illius priorem (D. Franciscum Du Chemin, S. Theol. doctorem) mihi transmissa fuerunt, quae operae pretium judicavi, hic nunc publicare, congruam forte, occasionem aliam haud facile habiturus eadem publicandi. Certe, auctore suo digna sunt, nec sine fructu, Lector, ea evolves. Vale.
 
 
-[0402D] {#pl.210.0402d}
+[402D] {#pl.210.402d}
 « F. Carolus de VISCH, prior Dunensis. » Job XIV, secundum versionem LXX. Vid. Cyprianum, serm. 1 contra Judaeos, et S. Leonem. serm. De nativitate.

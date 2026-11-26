@@ -1,25 +1,24 @@
 ---
-id: pl.220.4078
-sigla: pl.220.index-on-virgins
+id: pl.220.4078.la
+work: pl.220.4078
 title: "Index on virgins"
-work: "Index on virgins"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0714"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–714"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4078.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on virgins
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0714  
-
+**Columns**: 220–714  
 [220] {#pl.220.220}
 Index de virginibus
 CLIX. INDEX DE VIRGINIBUS.
@@ -35,7 +34,7 @@ Virginitas gratia constat, Tertullianus, I, 1287; II, 903 , 915 .--Jam in terris
 ### II.-- Quibus virgines comparantur.
 
 
-[0709] {#pl.220.0709}
+[709] {#pl.220.709}
 II.-- Quibus virgines comparantur.
 Flos est ille ecclesiastici germinis, S. Cyprianus, IV, 443 .--Dei imago respondens ad sanctimoniam Domini, ibid. --Christi lilia sunt virgines, S. Ambrosius, XVI, 327 ; XV, 1732 .--Quae non nubunt, et qui uxores non ducunt, sicut angeli in terris sunt, ibid., 342.--Apibus comparantur virgines, ibid., 200.--Horti conclusi, ibid., 201.--Sunt sicut lilia myrrha plena, candorem integritatis et mortificatae corporalis illecebrae gloriam praeferentes, ibid., 1361 ; S. Petrus Chrysol., LII, 476.--Virgines utriusque sexus significantur per quadrigam equorum alborum, Rupertus Tuit., CLXVIII, 740.--Sicut in abundantia roris vel imbris temporanei et serotini, germen arridet horti bene culti, vernantibus rosis et candentibus liliis, ita per orbem universum spectantur virgines, 775.--Virginitas flos horti, cui familiaris verecundia est, S. Bernardus, CLXXXIII, 1000 .--Libano comparata est virginitas, id., CLXXXIV, 89 , 90 .--Quis decor comparabitur tuae florenti virginitati, quae est tuum lilium verum et speciale? ibid., 690 .
 De institutione, et origine virginitatis.
@@ -48,14 +47,14 @@ Dantur etiam virgines inter ethnicos, apud Romanos, apud Aegium oppidum in Afric
 ### IV.-- De consecratione virginum.
 
 
-[0710] {#pl.220.0710}
+[710] {#pl.220.710}
 IV.-- De consecratione virginum.
 Quae semel virginitatem professae sunt, non debent iterum cogi ut eam profiteantur de novo, S. Optatus, XI, 1071 et seqq. --Puellas adolescentulas virginitatem profiteri posse, S. Ambrosius, XVI, 276 .--Sacerdotalis cautionis esse debet, ut non temere puella veletur, ibid. --Matres filias suas virginitatem profiteri prohibentes arguantur, ibid., 205 .--Illud gloriosius si virgines reluctantibus parentibus virginitatem amplectentur, ibid., 206 .--Memorabile factum nobilis cujusdam ac piae virginis reluctantibus parentibus virginitatem profiteri volentis, ibid., 206 .--Virgo castitatem professa publice, ibid., 382 .--Crinem sacro offerens velamine consecrandum, ibid., 331 .--Die Paschae velabantur virgines, ibid., 348 .--Quibus verbis Ambrosius virginem sacram ad altare Deo offerat, ibid., 372 .--Populus virginis professioni subscribit, dicens: Amen, ibid --Quae se spopondit Christo, et sanctum velamen accepit, jam nupsit, jam immortali juncta est viro, ibid., 373 .--Virgo consecrata professione, si voluerit nubere communi lege conjugii, adulterium perpetrat, ancilla mortis efficitur, ibid. --Virgines sacrandae veniunt de Placentino, de Bononiensi veniunt, de Mauritania veniunt, ut Mediolani velentur, ibid., 204 et seqq. --Quantas Alexandrina totiusque Orientis et Africana Ecclesiae virgines sacrare consueverint, ibid., 275 .--Virginum tantus numerus, ut plebem pudoris, populum integritatis, concilium virginitatis constituant, ibid., 975 .--Virginitas inde honorata quia Deo dicata, S. Augustinus, XL, 400 .--Votum virginitatis, ibid., 412 .--Virginitatis consignatio, id., XXXIII, 229 .--Virginitatem ab ineunte aetate quidam vovent, XXXVI, 967 .--Virginitatem voventium amplior in Ecclesia gradus, XXXV, 1459 .--Virginalis professionis laus, XXXIII, 645 .--Quanta cura probarentur puellae, antequam ad virginitatem Deo dicandam admitterentur, S. Nicet., LII, 1086 .--Quaenam aetas requirebatur in puellis ut ad virginitatis propositum emittendum admitterentur, ibid., 1094 .--In velatione solemni sita erat virginalis propositi publica et plena professio, ibid., 1097 .--Quid velatio virginum indicaret; et unde sumpta haec velationis in virginibus caeremonia, ibid. --Velationis virginum monumenta primi et secundi saeculi in Ecclesia Romana, ibid., 1098 , 1099 .--Virginum velamen sacrum ac sanctum appellavit antiquitas, et unde illius sanctitas veniebat, ibid., 1099 .--Plura de hoc velamine virginali traduntur, quae formam illius, materiam, qualitatem usumque respiciunt, ex quodam potissimum Tertulliani textu, ibid., 1099 , 1100 .--Virginum velatio, consecratio antiquitas dicebatur; et ita semper appellata fuit, ibid., 1100 .--Haec vero ad divinum altare peragebatur, ac maxime die sancta Dominicae Resurrectionis, ibid., 1000 , 1001 .--Die quoque Natali Salvatoris nostri agebatur haec solemnitas; cui demum aliae quoque festivitates praestitutae fuerunt, ibid. --Virginum oblationes ad sacrum altare, S. Leo Magnus, LV, 49 , 50 .--Ad ipsum altare earum nomina recitata, ibid. --Earum benedictio, ibid., 129 .--Virgines quibus diebus velandae, LVI, 697.--Qua aetate consecrandae, ibid., 868 .--Virginitatis professio, et quid de praevaricantibus, ibid., 441, 544 , 700.--Nondum velatae quae in proposito virginitatis se permanere simulaverant, si postea nubere voluerint, subjiciendae sunt poenitentiae, ibid., 526.--Virgines Deo sacrari, antiquus mos est Christianorum, S. Gregorius Magnus, LXXVIII, 428 .--Episcopi est virgines consecrare, ibid., 173 .--Presbyter, inconsulto episcopo, virgines non consecret, ibid. --Quibus diebus virgines consecrari jubeantur, ibid. --Olim virgines Deo sacratae pulla veste induebantur, ibid., 173 .--Velatio virginis, qua aetate fiat, LXXVIII, 429 .--Professio virginitatis, quo fiat anno aetatis, ibid. --Olim virgines Deo sacrae solemni ritu velabantur, ibid., 174 .--In partibus Aegypti et Syriae olim sanctimoniales, seu virgines, seu viduae tondebantur, ibid., 431 .--Postea apud Latinos et Graecos tonsio sanctimonialium venit in usum, ibid. --Quae aetas requiratur in consecrandis virginibus, S. Petrus Damianus, CXLV, 373 .--Virginibus velandis sacrum velamen non ponatur, nisi aut in Epiphania aut in aliis Paschalibus, laut in apostolorum Natalitiis et non ante viginti quinque annos, Ivo Carnot., CLXI, 1175 .--Virgines quae plurimis annis in monasteriis aetatem egerunt, nubere prohibentur, 1178 .
 
 ### V.-- Officia virginum.
 
 
-[0711] {#pl.220.0711}
+[711] {#pl.220.711}
 V.-- Officia virginum.
 Virgines quae se ex fide dicaverunt Christo castae perseverent, S. Cyprianus, IV, 366 .--Virgines cum masculis habitare non debent, ibid., 365 .--Trepidare virginum est, et ad omnes viri ingressus pavere, omnes viri allectus vereri, S. Ambrosius, XV, 1555 .--Nosse debet Christum quem diligit atque omne in eo, et ingenitae divinitatis, et assumptae mysterium incorporationis agnoscere, id., XVI, 201 .--Insistat orationibus, et vultus ejus assidua obsecratione pallescat, ibid., 357 .--Os ejus resonet laudem Domini, gratiam Sponsi, crucis confessionem, cum Symbolum recenset, psalmos in cubiculo concinit, ibid., 353 .--Multae cum studium castitatis profiteantur, affectant adminicula pulchritudinis plus quam sacras Domini decet, ibid., 360 .--Virginem prius gravitas sua nuntiet, pudore obvio, gradu sobrio, vultu modesto, ibid., 223 .--Ne ipsam quidem liberiorem laetitiam in virginibus decet esse, ibid., 358 .--Visi ationes in virginibus junioribus esse parciores volo, ibid., 222 .--Conviviorum devitandae celebritates fugiendae salutationes, ibid. --Pro integritate servanda, mori virgines sunt paratae, ibid., 272 .--Virgo devota virginitatem publice protessa ab hominum saecularium usu et familiaritate deterretur, id., XVII, 881 .--Virgines oblata sub specie pietatis munuscula virorum debent recusare, ibid., 703 .--Virgo debet fugere matronarnm consortium, S. Hieronymus, XXII, 403 .--Rarus sit egressus in publicum, ibid., 404 .--Virgines elegantiore vestitu placere hominibus studentes reprehenduntur, S. Augustinus, XL, 415 .--Virgines Sponsum toto corde ament, ibid., 427 , 428 .--Virgini nec ad dextram nec ad sinistram deflectendum, S. Fulgentius Rusp., LXV, 331 .--Virgo quae virginitatem vovit, si nupserit, damnationem habebit, Ivo Carnot., CLXI, 1175 .--Virgines et viduae a proposito virginitatis et viduitatis discedentes, damnantur, ibid., 1178 .--Virgines quae plurimis annis in monasteriis aetatem egerunt, hubere prohibentur, ibid., 1179 .--Virgines sacrae non debent interesse nuptiis, Rupertus Tuit. CLXIX, 278.
 
@@ -67,7 +66,7 @@ Quae debeant esse virginis virtutes, S. Ambrosius, XVI, 330 .--Sit in corde ejus
 VII.-- Virginitatis praerogativae et praemium.
 
 
-[0712] {#pl.220.0712}
+[712] {#pl.220.712}
 Regno Dei virginitas destinatur, S. Cyprianus, IV, 444 .--Magna vos merces manet, praemium grande virtutis, munus maximum castitatis, ibid., 461 .--Angeli propter intemperantiam suam in saeculum ceciderunt de coelo, virgines propter castimoniam in coelum transierunt de saeculo, S. Ambrosius, XVI, 203 .--Meretur angelorum praesidium castitas virginalis, quorum vitam meretur, ibid., 202 .--Per virum et mulierem caro ejecta de paradiso per Virginem juncta est Deo, ibid., 1198 .--Nulli uberiora quam virginitati Christus deputavit munera, ibid., 317 .--Virgines habent in coelo praemia caeteris praestantiora, ibid., 341 .--Praemium virginitatis quale, Sulpicius Severus, XX, 228 .--Merces virginum et pudicitiae, S. Hieronymus, XXII, 424 .--Virginitas post mortem incipit coronari, id., XXIII, 241 .--Nuptiae terram replent, virginitas paradisum, ibid., 235.--Virginum gloria futura major et propria quaedam in coelis gaudia, S. August., XL, 410 .--Sequi Agnum quocunque ierit, proprium est virginum, ibid., 411 .--Virginum canticum quod nemo alius potest dicere, ibid., 410 .--Virgines fructum sexagesimum referunt, id., XXXV, 1325 .--A Christo decoratur sancta virginitas, ut permaneat pulchra, et coronatur ut regnet gloriosa, S. Fulgentius Rusp., LXV, 326 .--Christus sanctae virginitatis fructus, decus et munus, ibid. --Virginitatis merces magna futura est, ibid., 331 .--Virgines singulariter Agno cantant canticum, S. Greg. Magnus, LXXVII, 106; Taio Caesaraug., LXXX, 859.--Quantam in coelestibus beatitudinem virginitas sancta possideat, Amalarius Met., CV, 954 .--Virginitas res sancta, specialem in regno Dei habens coronam, Rabanus Maurus, CX, 72.--Virginum tres praerogativae, Hildebertus Cenom., CLXXI, 629 .--Virginitatis praerogativae in praesenti et in futuro, S. Bernardus, CLXXXII, 257 .
 
 ### VIII.-- De conservatione et amissione virginitatis.
@@ -81,7 +80,7 @@ Prima sententia crescere et generare praecepit, secunda continentiam suasit, S. 
 ### X.-- Objectiunculae contra virginitatem solutae.
 
 
-[0713] {#pl.220.0713}
+[713] {#pl.220.713}
 X.-- Objectiunculae contra virginitatem solutae.
 Virginitatis statum nec improbum, nec novum esse probatur, S. Ambrosius, XVI, 273 .--Nec esse inutilem, ibid., 275 .--Arguantur qui virginitatem ab Ecclesia Dei arcebant, ibid., 269 .--In eos qui putant continentiam non prodesse nisi ad praesentem vitam, S. August., XL, 401 .--Errores duo contrarii de virginitate et conjugio, ibid., 405 .--Objectio de denario omnibus reddendo, contra diversitatem praemiorum, ibid., 410 .--Objectiunculis in virtutem pudicitiae fieri solitis, occurritur, Guibertus de Novigento, CLVI, 600 .
 
@@ -103,7 +102,7 @@ Epistola de virginitatis custodia, S. Hieronymus, XXII, 394 .
 Epistola ad Demetriadem de servanda virginitate, S. Hieronym., XXII, 1107 .
 
 
-[0714] {#pl.220.0714}
+[714] {#pl.220.714}
 De sancta virginitate liber unus, S. Augustinus, XL, 396 .
 Sermo de decem virginibus, S. Augustinus, XXXIX, 1892 .
 Sermo in festivitate virginum, S. Augustinus, XXXIX, 2164 .

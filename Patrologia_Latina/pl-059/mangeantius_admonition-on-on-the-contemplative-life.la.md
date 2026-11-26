@@ -1,50 +1,49 @@
 ---
-id: pl.059.6638
-sigla: pl.59.admonition-on-on-the-contemplative-life
+id: pl.059.6638.la
+work: pl.059.6638
 title: "Admonition on On the Contemplative Life"
-work: "Admonition on On the Contemplative Life"
 creator: "Mangeantius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 59"
-columns: "59–0414D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 59"
+columns: "59–414D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6638.xml)"
 status: current
-anchors: "sigla.reference — {#pl.59.colN}"
+anchors: "migne-column — {#pl.59.colN}"
 ---
 
 # Admonition on On the Contemplative Life
 
 **Author**: Mangeantius  
 **Series**: PL 59  
-**Columns**: 59–0414D  
-
+**Columns**: 59–414D  
 [59] {#pl.59.59}
 Admonitio
 ADMONITIO LIBRIS DE VITA CONTEMPLATIVA A MANGEANTIO PRAEFIXA IN SUA S. PROSPERI AQUITANI PARISIENSI EDITIONE.
 In appendicem rejicimus primo loco libros duos de Vita contemplativa, opus licet elegans et pene omnium laudibus celebratissimum, atque ab annis octingentis ad nostram usque aetatem sancto Prospero assertum. Ab octavo namque saeculo medio scriptores inventi sunt qui sub auctoris nostri nomine opus istud laudavere. Chrodogangus enim Metensis episcopus, qui illo saeculo florebat, et studio regularis disciplinae, cui canonicos Ecclesiae suae subdi voluit, admodum commendabilis exstitit, in regula canonicorum, Prosperum librorum de Vita contemplativa auctorem agnovit. Idem praestat Jonas Aurelianensis episcopus, qui floruit sub pontificatu Eugenii II et Gregorii III, imperantibus Ludovico Pio et Carolo Calvo, id est saeculo sequenti, in libro de laicali Institutione, qui primum editus est in lucem a doctissimo viro D. Luca Acherio monacho Sangermanensi, ordinis S. Benedicti congregationis S. Mauri in tomo I sui scriptorum veterum Spicilegii. Tum concilium Aquisgranense sub eodem Ludovico Pio in causa ejusdem canonicorum institutionis celebratum anno 818 huic opinioni favere videtur, cum hosce tractatus ut Prosperianos usurpat, non secus ac concilium Parisiense sextum sub eodem imperatore post annos tredecim coactum. Quin etiam huic operi inscriptum legitur. Prosperi nomen in manuscriptis codicibus ejusdem aetatis, et in editis antiquioribus habetur insertum. Ita denique creditum, nullo refragante, ob omnibus posterioris aevi scriptoribus. Nihilominus tamen hodie constat inter eruditos non esse Prosperi hocce opus de Vita contemplativa, nec iis religio fuit tam antiquis tamque idoneis testibus fidem derogare, et libros proxime subjiciendos parenti alteri ascribere; Juliano scilicet cui cognomen erat Pomerio, natione Mauro, qui Arelate rhetoricam cum magna famae laude docuit, auditoremque habuit Caesarium Magnum ejusdem urbis postea episcopum, ut testatur ejusdem sancti pontificis Vitae liber.
 
 
-[0412B] {#pl.59.0412b}
+[412B] {#pl.59.412b}
 Hujus porro sententiae probationes suppetunt non paucae. Nam, 1o ut ex ipsiusmet auctoris testimonio argumentum primum ducamus, auctor iste (quod solerter ante omnes observavit Jac. Sirmondus in notis ad Aquisgranense concilium) Hilarii Arelatensis, qui obiit anno 449, laudes contexit, lib. II, cap. 9, quasi ejus quem longe ante diem supremum obiisse supponit: quod certe aequalis Hilario Prosper asserere nequivisset. Addes etiam, si libuerit, eam rationem quam urget H. Norisius, quod nempe Prosper non ita liberaliter eum laudasset, quem ipse in litteris ad Augustinum testatur in sancti doctoris gratiae doctrinam minus propensum; et si alias meritis clarum, praecipuae auctoritatis, et spiritualium studiorum virum fuisse profiteatur.
 
 
-[0412C] {#pl.59.0412c}
+[412C] {#pl.59.412c}
 Aliae insuper suppetunt rationes, quae dum opus vero auctori restituunt, necessario illud deinceps a Prosperi operibus omnino secernunt. Ac primum S. Isidorus libro de Scriptoribus ecclesiasticis, cap. 12, explicate libros illos Juliano Pomerio ascribit, his verbis: « Alios quoque tres libros edidit de futurae vitae Contemplatione, vel actualis conversatione, nec non etiam de Vitiis et Virtutibus: » qua certe recensione omnis operae distributio et totius tractatus istius argumentum describitur, ut ex libri tertii praefatione clarius perspicietur. 2o Laudatus jam Sirmondus codicem ms. vidisse se testatur qui fuerat alias S. Salvatoris vicecomitis, postea vero fuit illustrissimi doctissimique archiepiscopi Tolosani Caroli de Montchal, in quo libri illi, Juliani Pomerii nomine praetitulantur. Et eodem fide dignissimo assertore, in Collectione canonum codicis Andegavensis, sancto Pomerio, sic enim vocat, rursus ascribuntur tractatus illinostri. Alterum subinde nactum se testatur P. Quesnellus in bibliotheca abbatiae beatae Mariae de Trappa, quae ex obscuro monasteriolo in numerosissimum sanctissimumque asceterium derepente evadens religiosissimi abbatis studio ac pietate, suum aetate nostra Gallicanae Ecclesiae Bernardum, suam Bernardo reddidit Claram Vallem. Duobus hisce oculatis testibus addere liceat tertium non minoris auctoritatis testem, scilicet doctissimum et clarissimi nominis auctorem Bibliothecae novae auctorum ecclesiasticorum, qui tomi sui tertii parte secunda monet, audiisse se (a fide dignis procul dubio) asservari etiamnum in bibliotheca capituli insignis Ecclesiae Bellovacensis, pervetustum ms. in quo tres libri de Vita contemplativa Juliani Pomerii ut certi auctoris nomine insigniuntur.
 
 
-[0413B] {#pl.59.0413b}
+[413B] {#pl.59.413b}
 Nec forte alterius operis Pomerii meminisse censendus est Gennadius in Catalogo de viris illustribus, seu de ecclesiasticis scriptoribus, cum recensito opere in quo auctor ille interrogantibus et rogantibus Juliano episcopo et Vero presbytero, dialogorum more respondens; arte dialectica et sermone ingenio apto composuit de Natura animae et Qualitate ejus, etc., libros octo; subdit Gennadius: « Memini legisse me olim ejus dictatum ad quemdam nomine Principium, etc., et alium, de Vitiis et Virtutibus praetitulatum. »
 
 
-[0413C] {#pl.59.0413c}
+[413C] {#pl.59.413c}
 Nec inutile erit hic aliquid etiam de Juliani Pomerii fama fortunisque breviter praefari. Fuit porro hic Julianus Pomerius, dum haec scripsit, ex rhetoricis disciplinis ad ecclesiasticos gradus provectus: neque enim credere par est Julianum episcopum, cujus jussu stylum arripuit, auctorem illi fuisse, ut de clericorum officiis tractaret antequam eo gradu auctus esset, cui Ecclesia magisterium, et aliorum institutionem permittit. Sed et Gennadius hunc presbyterum ordinatum tradit. Hunc Ennodius Ticinensis episcopus exquisite laudat lib. II, epist. 6, quam ipsi inscribit, ubi haec sub finem: « Nunc vale, mi domine, et circa me ecclesiasticae disciplinae magis exerce fautorem, » etc. Ad eumdem etiam duas epistolas transmisisse legitur Ruricius Lemovicensis. Nam et ipse Aeonium Arelatensem rogat, lib. II, cap. 8, ut Pomerium ad se venire jubeat. Hunc autem cum tunc abbatem appellet, argumento est eum ab Aeonio monasterii regimini, post adeptum sacerdotalem ordinem fuisse praepositum, quemadmodum ipsemet pontifex Caesarium jam factum presbyterum monasterii abbatem pariter constituerat. Dum vero dicitur Caesarium religiosae sodalitati defuncti abbatis loco suffectum, non inani forte conjectura inferemus illum Juliano magistro quondam suo hoc in munere successorem electum: quem quidem hoc tempore jam annis gravem existimare consequens erit. Quod etiam ipse innuit Gennadius in Catalogo cap. 98, quem concinnans aut amplificans circa annum 494, ait: « Scripsisse et alia dicitur, et adhuc scribere . . . . . vivit usque hodie conversatione Deo digna, apta professioni et gradui. » Quibus verbis postremis, et monachatum illius et sacerdotium designasse jure credetur.
 
 
-[0414A] {#pl.59.0414a}
+[414A] {#pl.59.414a}
 Inscripti sunt autem libri illi Juliano episcopo, sed incertum cujus sedis fuerit episcopus. Observatur sane hujus nominis pontifex Carpentoratensis in Epaonensi concilio anni 517 subscriptus, cui ut hoc opus dicatum judicetur non videtur obstare tum ratio temporis, tum regionum distantia: sed ut erat hoc nomen his saeculis commune, alii etiam esse potuere Juliani, quorum alteri lucubrationes suas nuncupasset Pomerius. Nam, si fides auctori Vitae S. Honorati quae circumfertur, sedit inter Forojulienses hujus nominis pontifex: quem cum iste ejusdem Honorati et Caprasii ex Italia reducum hospitem narret; auctor dissert. de Initiis Forojuliens. Ecclesiae, eumdem cum Quillinio, ad quem datae exstant Leporii retractationis litterae, fuisse conjecerat: at quia consarcinatoribus solemne est remotiores temporum epochas conjungere, vel conjunctas distrahere, potuit ille Julianum episcopum inter haec tempora deprehendisse; post Victorinum utique, qui anno 506 Agathensi concilio interfuit: cujusque exstat epistola ad Ruricium Lemovicensem, et istius ad Victorinum. Isto autem Forojulii sedente, Julianum provinciae regiones collustrasse, et cum provincialibus necessitudines contraxisse singulares probatur in Secretis Lirinensibus. Ex hac autem ejus in his partibus consuetudine, haud dubie afflatam illi opinationem suspicari promptum est, qua ex citati Isidori testimonio discimus, eum in octo libris de Natura animae quos conscripsit, secundum Tertulliani erroribus labefactasse, dum eam corpoream fallacibus etiam argumentis astruere contendit. Nam tum magna famae laude celebrabatur Faustus monasterii Lirinensis, in Forojuliensi territorio post Maximum Reiensem tum episcopum, abbas; qui quidem sententiae pene consepultae cineres suscitare non detrectans, eam etiam scriptis libris acriter defendisse perhibetur: contra quem ex adverso stetit Claudianus Viennensis Ecclesiae presbyter, litisque arbitrium se legit Praefectorium Patricium, doctissimum virum, et opt. C. Sollium Sidonium: his enim nominibus, in epistola libris suis praefixa illum convenit. Arbitrum illum autem statuit Fausto licet amicissimum, sed qui amiciorem sibi veritatem satis cumulate testatus esse videtur, dum libros illos, tot exquisitis praeconiis celebravit in sua tertia ad Claudianum epist. lib. IV.
 
 
-[0414D] {#pl.59.0414d}
+[414D] {#pl.59.414d}
 Caeterum suos de Anima libros Pomerius, ad ejusdem Juliani episcopi, cui libros de Vita contemplativa inscripsit, petitionem digessit, eodem assertore Gennadio, qui alium presbyterum nomine Verum memorat hujus operis edendi cum Juliano promotorem. Atque de hoc Vero cum huc usque vix quidquam deprehendatur animadversum, non forte infeliciter conjectum ab auctore dissertationis septimae de suppositis S. Prospero scriptis et tractatibus, Verum istum ab eo non diversum esse, quem tam exquisitis praeconiis commendat Salvianus in epistola sua septima, eidem et Apro inscripta: quae quidem tanto majorem viri celebritatem arguunt, quanto major ipse Salvianus, et in his etiam laudibus parcior fuisse videtur. Sed haec rursus, seu Julianum, seu Verum extra provinciam, vel ejus viciniam quaerendos non esse satis arguerent. At pro Vero illud etiam majus occurrit, quod inter haec tempora in Arausicanorum praesulum serie, nominis hujus observetur praesul, quem ab isto nostro diversum esse vix credibile; non illo quidem, cujus nomen inscriptum legimus epistolae provincialium episcoporum ad Leonem pro instauratione jurium Arelatensis episcopi (cum constet Eutropium Arausicanum episcopum Veri decessorem saeculi quinti mediam partem praetergressum, ut qui ab Hilaro pontifice maximo nec non a Sidonio jam episcopo litteras susceperit), sed illo Vero, qui post Eutropium sedit, hoc exeunte saeculo, cujus et Vitam scripsit, teste Sigeberto. Istius enim optime concurrit tempori, epoche cum Juliani ac Salviani, a quibus laudatur gestis. Et haec quidem in librum proxime subjiciendum et doctissimorum criticorum scriptis inserta sufficiant.

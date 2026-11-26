@@ -1,17 +1,17 @@
 ---
-id: pl.166.1571
-sigla: pl.166.notice-on-john-of-michaelis
+id: pl.166.1571.la
+work: pl.166.1571
 title: "Notice on John of Michaelis"
-work: "Notice on John of Michaelis"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1571.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Notice on John of Michaelis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA( Hist. litt. de la France, XI, 67)
@@ -28,9 +27,9 @@ Pour ce qui est du second passage, il porte bien que le concile de Troyes ordonn
 Mais ce qui démontre sans réplique que la règle des Templiers ne peut ètre l' ouvrage de saint Bernard, c' est la différence qu' il y a entre le style de cette Règle et celui du saint abbé de Clairvaux. La Règle est remplie de termes barbares, et de la plus basse latinité; on n' y voit rien de cette élévation d' esprit, de cette noblesse de style, de ce goût pour la piété, de cette onction, qui règnent dans tous les écrits de saint Bernard, et caractérisent ses véritables productions. Nous ne nous arrêterons pas davantage à combattre un sentiment qui se détruit par lui-même; et il suffit de jeter les yeux sur l' ouvrage en question pour se convaincre qu' il n' est point de saint Bernard. Il est bien vrai que le concile de Troyes, pour entrer dans les vues du pape Honorius II et du patriarche de Jérusalem, voulant dresser une Règle pour les Templiers, jeta les yeux sur saint Bernard comme étant plus capable que tout autre de le bien faire. Mais le saint abbé s' en déchargea sur Jean Michaelensis qui la dressa pendant le concile même, puisqu' elle y fut lue et approuvée, comme l' assure l' auteur. Mais il y a eu depuis plusieurs additions. Elle consiste en soixante et douze chapitres, autant qu' il y en a dans la Règle de saint Benoît, dont l' auteur a emprunté plusieurs choses. Le but de cette Règle est d' allier la vie monastique avec la profession des armes. Il y est défendu de recevoir des enfants, de crainte qu' il ne vinssent dans la suite à se repentir de leurs engagements; les chevaliers du Temple n' étaient encore en l' an 1128 qu' au nombre de neuf, dont six se présentèrent au concile de Troyes, ayant à leur tête Hugues des Payens leur premier grand maître: il est à présumer, qu' ils emportèrent avec eux en Palestine, où ils retournèrent l' année suivante, la Règle qu' on leur avait dressée. Elle a été publiée dans différents recueils. André Favin l' a donnée dans son Théâtre d' honneur et de chevalerie (lib. IV, p. 16; 4, 1659) , imprimé à Paris, chez Robert Foüet en 1620, in-4o. L' éditeur l' attribue à saint Bernard, quoique de son propre aveu, elle ne se trouve point parmi ses oeuvres. Elle a été imprimée dans le Nécrologe de l' ordre de Cîteaux, avec une lettre de Baudouin, roi de Jérusalem, par laquelle ce prince prie saint Bernard de donner une Règle aux chevaliers du Temple: dans le Fasciculus sanctorum ordinis Cisterciensis de Chrysostome Henriquez, dans le dixième volume des conciles des Pères Labbe et Cossart, etc.
 
 
-[0855] {#pl.166.0855}
+[855] {#pl.166.855}
 M. Le Boeuf (Diss. sur l' hist. de Paris, t. II, p. 119) parlant des compositeurs de chant ecclésiastique dans le XIIe siècle, cite un certain Michalus fort vanté par le docteur Alain, comme ayant corrigé les erreurs commises dans cet art: Musica laetatur Michalo doctore, suosque Corrigit errores tali dictante magistro. Y aurait-il de la témérité à conjecturer que ce Michalus pourrait être le même que notre Jean Michaelensis. Du reste, ce musicien nous est absolument inconnu.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 (1) « Sane autem prorsus, licet nostri dictaminis auctoritatem permaximus numerus religiosorum Patrum qui in illo concilio divina admonitione convenerunt, commendat; non tamen debemus silenter transire, quibus videntibus et veras sententias proferentibus, ego Joannes Michaelensis praesentis paginae, jussu concilii ac venerabilis abbatis Claraevallensis, cui creditum ac debitum hoc erat, humilis scriba esse divina gratia merui. »

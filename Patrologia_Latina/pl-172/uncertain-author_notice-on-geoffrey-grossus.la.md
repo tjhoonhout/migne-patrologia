@@ -1,17 +1,17 @@
 ---
-id: pl.172.1578
-sigla: pl.172.notice-on-geoffrey-grossus
+id: pl.172.1578.la
+work: pl.172.1578
 title: "Notice on Geoffrey Grossus"
-work: "Notice on Geoffrey Grossus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1578.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Notice on Geoffrey Grossus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Uncertain author  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Notitia
 NOTITIA HISTORICA IN GAUFRIDUM( Hist. litt. de la France, t. XII, p. 163)
@@ -34,5 +33,5 @@ L' histoire de la Vie du B. Bernard est une des mieux écrites et des plus avér
 Il y a dans le 52e chapitre de l' édition de Souchet un passage qui a donné la torture à ce critique. et que les Bollandistes ont en vain essayé d' éclaircir en le corrigeant 2 . Parlant de la célébrité de son héros, l' auteur dit: Unde factum est ut non solum Gallicanae regionis partes proximas impleverit (illius fama), verum etiam Burgundionum, Alanorum, Aquitanorumque ultimos fines pertransierit. Souchet, dans une note sur ce mot Alanorum, disserte fort au long sans rien expliquer. Les Bollandistes, avouant que la leçon de Souchet est conforme à tous les manuscrits, prétendent qu' on doit substituer Catalanorum ou Alamannorum au terme Alanorum, sur la supposition qu' il n' est plus parlé des Alains dans les Gaules depuis qu' ils eurent passé en Espagne, et de là en Afrique, c' est-à-dire vers les commencements du ve siècle. Mais il y a preuve dans la Vie de saint Germain d' Auxerre par Constance, et dans la Chronique de Prosper, qu' après l' émigration de ce peuple, il en était resté une colonie dans la partie méridionale des Gaules; et rien ne prouve qu' ils se soient confondus avec les Francs avant le XIIe siècle.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Tabl. crit., 14 avr. Liron. Sing. hist. t. I, p. 45-46.

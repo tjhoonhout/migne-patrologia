@@ -1,25 +1,24 @@
 ---
-id: pl.006.6321
-sigla: pl.6.dissertation-on-the-divine-institutes
+id: pl.006.6321.la
+work: pl.006.6321
 title: "Dissertation on the Divine Institutes"
-work: "Dissertation on the Divine Institutes"
 creator: "Le Nourry, Nicolas"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
-columns: "6–0884C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 6"
+columns: "6–884C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6321.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Dissertation on the Divine Institutes
 
 **Author**: Le Nourry, Nicolas  
 **Series**: PL 6  
-**Columns**: 6–0884C  
-
+**Columns**: 6–884C  
 [6] {#pl.6.6}
 Dissertatio de Divinis institutionibus
 DISSERTATIO DE SEPTEM DIVINARUM INSTITUTIONUM LIBRIS, AUCTORE D. NIC. LE NOURRY, O. S. B.
@@ -32,499 +31,499 @@ ARTICULUS PRIMUS. Analysis libri primi.
 Librum hunc Lactantius satis longa inchoavit praefatione, qua suscepti operis causas in oculis conspectuque omnium exponit. Narrat autem (cap. 1) plures magno et excellenti ingenio viros, abjectis omnibus privatis facultatibus, et actionibus publicis, totos se ad inquirendae veritatis studium contulisse, sed oleum prorsus perdidisse et operam. Nam veritas, inquit, ut pote Dei summi arcanum, nullis potest solius humani ingenii viribus comprehendi. Deus tamen hominis tanto studio eam inquirentis misertus, non passus est illum diutius oberrare: sed ei sapientiae lumen et immortalitatis consequendae viam monstravit. Verum quoniam illa summis adhuc difficultatibus obsita est, idcirco pauci hoc coelesti munere utuntur. Quapropter Lactantius his putavit esse succurrendum; ut et doctos ad veram sapientiam dirigat, et indoctos ad veram religionem. Quod quidem Graecorum oratorum philosophorumque exemplo docet esse longe utilius et gloriosius, quam oratoriam artem, in qua diu ipse versatus, juvenes non ad virtutem, sed ad argutam plane malitiam erudiebat. Non diffitetur tamen se hac exercitatione id assecutum, quo veritatis causam majore dicendi copia et facultate, sine qua tamen defendi potest, nunc tueatur ac peroret.
 
 
-[0823C] {#pl.6.0823c}
+[823C] {#pl.6.823c}
 Declarat itaque sibi de religione rebusque divinis eo potiori jure instituendam disputationem, quo maximi oratores supremo vitae suae tempore molestiorem in philosophiae studio laborem, frustra et inutiliter consumpserunt. Ad haec vero, si quidam ad civium dissidentium lites componendas edidere Institutiones civilis juris, quanto potius litteris mandari debent divinae Institutiones, quibus mortiferae superstitiones erroresque turpissimi sopiantur atque extirpentur.
 Si variis autem manuscriptis et editis codicibus fides, Constantinum Magnum auctor noster ibi allocutus est, eumque ob restitutum veri Dei cultum laudat, ipsique et filiis ejus dandam a Deo felicitatem haud dubitanter pollicetur. Nostrae porro religionis veritatem a se septem voluminibus breviter quidem pro argumenti copia, sed ita clare et perspicue asserendam ac illustrandam esse sperat, ut mirum sit eam hominibus, ac praesertim sapientibus sive philosophis obscuram videri. Ubi vero illam agnoverint, tum eos mittet ad uberrimum doctrinae fontem, cujus haustu, dummodo superstitionibus suis pertinacius non inhaerescant, omnia facilia et manifesta ipsis fient. Omnes autem facile tunc agnoscent hanc verae religionis esse summam: Ut neque religio ulla sine sapientia suscipienda sit, nec ulla sine religione probanda sapientia.
 
 
-[0824A] {#pl.6.0824a}
+[824A] {#pl.6.824a}
 Praemissa autem hac praefatione, palam declarat visum sibi non fuisse hujus operis ab ea quaestione initium sumere, quae prima videtur, utrum providentia rebus omnibus consulat, vel fortuito casu, quemadmodum Epicurei somniaverunt, facta sint, aganturque omnia (cap. 2) . Horum enim error aut atheorum, aut insipientium est, ab aliis gentilibus philosophis, praesertim vero Stoicis, ipsoque Cicerone, etsi Academico, satis confutatus, in hisce libris passim refelletur. Exordium itaque ducit ab alia quaestione, quae priori tamen proxima est, utrum mundus unius Dei, aut multorum gubernetur potestate. Primum igitur Lactantius variis argumentis, a naturali ratione petitis, demonstrat hunc mundum ab uno Deo creatum, illius regi providentia, et opposita adversariorum sophismata evertit (cap. 3) . Eamdem dehinc sententiam probat prophetarum auctoritate, quam quidem, etiamsi ab ethnicis non possit rejici, propter illorum nihilominus caecitatem ac pervicaciam brevius perstringit (cap. 4) . Acrius vero illos urget (cap. 5) , ipsorummet, quos laudabant, gentilium suorum auctorum testimoniis; ac praecipue quidem poetarum Orphei, Homeri, Hesiodi; deinde philosophorum Thaletis, Pythagorae, Anaxagorae, Antisthenis, Cleanthis, Anaximenis, Chrysippi, Aristotelis, Ciceronis, et Senecae; denique vatum divino, uti iidem ethnici opinabantur, spiritu afflatorum, Mercurii, cognomento Trismegisti, quem Aegyptii Thoyth vocabant (cap. 6) , et alii uti deum venerabantur, ac Sibyllarum, de quarum nomine, auctoritate, numero, et asservatis carminibus multa praemittit, pluraque subinde, aliis omissis, profert illarum carmina, quibus subjungit aliquod venditatum Apollinis Delphici oraculum, quod a Trismegisto confirmatur (cap. 7) .
 
 
-[0824C] {#pl.6.0824c}
+[824C] {#pl.6.824c}
 Tum iis, qui ab illo post Ciceronem quaesituri fortasse erant, quae esse queat unius Dei beata solitudo, respondet Deum, ut scribit Seneca, genuisse regni sui ministros, nimirum angelos, qui dii non sunt noluntque coli aut deos vocari. Ethnici vero venerandum divinitatis nomen fictitiis suis numinibus tribuebant, falso decepti testimonio Apollinis, qui se aliquando in angelorum numerum aggregavit, quamvis alibi se daemonem esse confiteretur. Quocirca eosdem ethnicos hortatur, ut, depositis erroribus, verum agnoscant Deum, cujus nec virtus aestimari, nec magnitudo perspici, nec principium comprehendi potest (cap. 8) . Apollinis autem, Sibyllae, et Platonis id testimonio confirmat. Nulli ergo alii, quam sibi satis ille notus est, qui infinita potestate creavit omnia.
 
 
-[0825A] {#pl.6.0825a}
+[825A] {#pl.6.825a}
 Ad gentilium deos inde delapsus, falsam commentitiamque eorum divinitatem propterea explodit, quod dicebantur ex mare et femina orti, atque idcirco nec incorporei nec immortales, qualis, ut ait Sibylla, verus Deus esse debet. Nec sibi objici patitur Deum, ut ministros habeat, sexu indigere. Nam si ille quibusdam animantibus, id est, apibus dedit, ut ex floribus natos sibi ore legant, quanto magis ipse omnipotens sine permixtione sexus ministros aliosque, pro libito creare potest.
 
 
-[0825B] {#pl.6.0825b}
+[825B] {#pl.6.825b}
 Praeterea longiori inductione ibi manifestum Auctor noster omnibus facit ridiculum deorum gregem componi iis hominum regibus qui subditis suis ob egregia facinora, aut collata beneficia, chari fuerant (cap. 9) . Agmini autem illorum praeposuit Herculem, qui ex Alcmenae adulterio natus, stupris suis et adulteriis orbem terrae inquinavit. Nihil ergo in eo potuit esse divinum; nisi forte varii ejus labores et certamina, quae hic singillatim recensentur. Verum haec, teste etiam Cicerone, fortissimum quidem virum, minime vero deum fuisse demonstrant. Quid vero, quod imbecillitas ac nequitia in eo clarissime patebat, qui indigne regi Erythraeo, et turpius impudicae mulieri Omphalae servivit. Nec est sane, quod dicat aliquis nullam poetis, qui haec finxerant, habendam fidem. Nam alii scriptores proferri non poterant, qui haec aut negaverint, aut tradiderint quid in diis suis sit admirabile et divinum.
 
 
-[0825C] {#pl.6.0825c}
+[825C] {#pl.6.825c}
 Quid enimvero Aesculapius, Apollinis flagitio natus, dignum egit divinis honoribus? Num quia sanavit Hippolytum? Sed ob id ipsum fulmine percussus est (cap. 10) . Ortum vero ipsius ex incertis parentibus, aliaque humana facta narrat Tarquitius, sicuti Tullius sepulcrum ejus indicat. Nec melior ipsius pater Apollo, qui gregem pavit alienum, Laomedonti muros exstruxit, violavitque puerum. Mars autem homicida et Veneris adulter, ac Castor et Pollux raptores sponsarum, a poetis decantantur alternis viventes, et ab Homero dicuntur sepulti. Mercurius etsi fur et nebulo, propterea tamen quod ferebatur lyram invenisse, ac docuisse palaestram, numero adscriptus est deorum. Libero idem delatus honos ob expeditionem in Indiam, sed insano mulieris amore exarsit.
 
 
-[0825D] {#pl.6.0825d}
+[825D] {#pl.6.825d}
 Quin etiam Jupiter, quem optimum, maximum, et omnium patrem vocant, a pueritia impius fuit, patrem expulit regno, victisque Titanibus vitam egit tot tamque horrendis flagitiis infamem, ut numquam in terra, multo minus in coelo, regnare debuerit (cap. 11) . Non insulse igitur quidam poeta cecinit illum ante currum triumphantis Cupidinis catenatum duci. Urget Lactantius eum ab ethnicis omnibus invocari tamquam Deum, qui tamen a Saturno, uti aiebant, et Rhea genitus, sola abstinuit Thetide, ne aliquem patre suo majorem haberet, qui jurabat per Stygiam paludem, qui fato Parcarumque vi paruit, qui ideo Ζεὺς appellatur, quod primus ex Saturni liberis servatus vixerit.
 
 
-[0826A] {#pl.6.0826a}
+[826A] {#pl.6.826a}
 Atque ibi Lactantius eos rursum refellit, qui objectabant haec poetarum esse commenta et mendacia. Non enim res ipsas gestas, sicut ille variis exemplis comprobat, poetae finxerunt, sed poetica licentia iis plura addiderunt; ut haec non de hominibus, sed de diis se narrasse persuaderent. Deinde vero, si poetae mentiti sunt, cur ethnici tales deos suos colunt, talesque repraesentant, quales ab illis fuerant figurati? Praeterea ethnici negare non poterant ab Euhemero conscriptam esse veram deorum historiam, quam Ennius postea interpretatus est. Sed quia poetae inde ad carminum leporem plura in deos transtulerant, idcirco quidam eos mendacii insimulaverunt. Variis autem id ille probat exemplis, ex quibus concludit vera esse quae loquuntur poetae, sed obtentu aliquo specieque relata. At philosophi cum falsa haec esse agnoscerent, duos quidem, sed non minori errore, Joves finxerunt, naturalem unum, alterum plane fabulosum. Nec erat profecto quod quis responderet se Jovis nomine verum intelligere, ac colere Deum. Jupiter enim, ait Lactantius, nec sine conjugis filiaeque contubernio coli solet, nec nomen ejus divinam, sed humanam dumtaxat vim designat. Denique jam supra citatis Ennii, Sibyllae, ac Ciceronis testimoniis plane convincit hunc Jovem in Creta insula mortuum sepultumque fuisse, ac Capitolium inane illius esse monimentum. At gentiles probare numquam potuerunt haec esse poetarum commenta.
 
 
-[0826C] {#pl.6.0826c}
+[826C] {#pl.6.826c}
 Nihil quoque in Saturno, pergit Lactantius, Dei majestate dignum. Quamvis enim aureum saeculum ab eo invectum venditarent, certius tamen erat illum ex Coelo et Terra genitum fuisse, quemadmodum alii dii vel ex montibus et fluviis orti, vel ab illis maria nomen suum accepisse ferebantur. Ex Trismegisto namque et Ennio discimus patrem ejus fuisse Uranum, cui Jupiter, ara in monte posita, sacrificavit primus, Coeloque nomen illius dedit. Neque hoc tantummodo, fecit sacrificium, sed aliud etiam in littore, cum ex Naxo insula, ut ait Aglaosthenes, adversus Titanas proficisceretur. Sed is ipse Coelus, sive Uranus in Oceano, sicuti Euhemerus perhibet, mortuus est, et in oppido Aulatia sepultus.
 
 
-[0826D] {#pl.6.0826d}
+[826D] {#pl.6.826d}
 Recte ergo ex his ita enarratis Lactantius colligit Saturnum non fuisse Deum, ut pote qui homo impius, patris genitalia abscidit, filiosque suos, ex Rhea seu Ope susceptos, excepto Jove, matris suae et Corybantum fraude sublato, voravit (cap. 12 et 13) . Rursus vero Stoicorum ibi explodit responsionem, qui hanc fabulam ad physicam rationem traducere conabantur (cap. 13) . Saturnus enimvero non memoratis tantum criminibus hominem se esse probavit, sed etiam quia spoliatus imperio, et profugus, navigio in Italiam venit. Ibi vero cum latuisset, exceptus est a Jano, ac primus aut certe ab Urano secundus regnavit. Manifestum autem auctor noster facit haec a variis, quos nomine suo appellat, cum historicis scriptoribus, tum poetis tradita fuisse. Sed quoniam ab illis paululum discrepabat Ennius, ea idcirco paucis describit, quae de Saturni gestis ab illo et Sibylla eodem fere modo commemorantur (cap. 14) .
 
 
-[0827B] {#pl.6.0827b}
+[827B] {#pl.6.827b}
 Data autem ubi occasione, narrat quam censet fuisse idololatriae originem (cap. 15) . Saturni hujus tempore, inquit, rudes adhuc homines regem suum, totamque ejus progeniem sive ob miraculum virtutis, sive in praesentis potentiae adulationem, sive ob beneficia accepta, deos appellaverunt. Tum deinde alii simulacra mortuorum regum suorum aut in solatium luctus, aut acuendae virtutis gratia fabricarunt. Hinc Herculis, Castoris, Pollucis, Aesculapii, et Liberi ficta divinitas. Hinc Aegyptii Isidem, Mauri Jubam, Macedones Cabyrum, Poeni Uranum, Romani Quirinum Caesaresque suos. Hinc alii alios, tamquam veros deos coluerunt.
 
 
-[0827C] {#pl.6.0827c}
+[827C] {#pl.6.827c}
 Praeterea quidam falsa pietate ducti, uti Aeneas, Liber, Pan, Mercurius et Apollo, divinum parentibus suis honorem habuerunt, suoque exemplo alios in eumdem induxerunt errorem. Sed hoc scelus ab iis postea auctum est, qui poetarum figmentis, et panegyricis mendacibus decepti, suscepta a se impia omnino sacra aliis tradidere gentibus, sed a Sibylla acriter castigantur. Unus autem ex iis fuit Cicero, qui quidem cum post Platonem deos gentilium suorum, homines fuisse praedicaret, mortuae nihilominus filiae suae, non secus ac si dea fuisset, imaginem se consecraturum professus est. At certe si aliquid iis tam acerbe moerentibus indulgendum, nulla certe potest haec serio credentibus venia concedi. Quid enim dementius, quam Julium Caesarem, quia scelerato Antonio placuit, et Quirinum sive Romulum, quia Proculus pejeravit, deos renuntiare ac venerari (cap. 16) ? Horum vero caeterorumque gentilium, hujusmodi deos colentium, insaniam inde adhuc redarguit, quod mares et feminas eos esse asseverabant. Nam si in eis est diversitas sexus, ergo coeunt, suscipiuntque liberos, ergo domos et urbes incolunt, ergo victus causa colunt agros, ac proinde non dii sunt, sed mortales infirmaeque creaturae. Huc accedit, quod sexus femineus masculino est infirmior. Atqui in verum Deum neque haec, neque alia ulla cadit infirmitas.
 
 
-[0827D] {#pl.6.0827d}
+[827D] {#pl.6.827d}
 Quae quidem postquam Lactantius (cap. 17) noster Ciceronis testimonio stabilivit, commentitiam illorum divinitatem, a Stoicis cum rerum naturalium ratione conjunctam, funditus subvertit designata in eorum imaginibus uniuscujusque aetate et morte, decantatis ipsorum aerumnis, verbi gratia Isidis, Cereris, Latonae et Junonis, ac divulgatis sceleribus, stupris, adulteriis Veneris, quae artem meretriciam instituit, itidem Vulcani, Minervae, Aesculapii, aliorumque plurium, quos nominatim recenset (cap. 18) . Nec minus evidenter demonstrat eos desipere, qui ob corporis fortitudinem, aut propter frugum, aut vini, aut artium quarumdam inventionem, deos factos esse opinabantur (cap. 19) . Neque dicendum iis aliquam saltem venerationem et cultum deberi. Fieri etenim nequit, ut qui hos colit, verum Deum colat. Deinde Maro illos omnes apud inferos esse cecinit. At hic aliique poetae etsi in deorum nomine, non tamen in enarrandis variis illorum facinoribus, bellis, adulteriis, vulneribus, et morte falluntur.
 
 
-[0828B] {#pl.6.0828b}
+[828B] {#pl.6.828b}
 Ad proprias Romanorum religiones Lactantius inde accedit, ac palam utique facit ab illis in deorum numero reponi scorta et meretrices, ac praesertim lupam Romuli nutricem, sicuti prius ab Atheniensibus leaenam (cap. 20) . Sed major proculdubio fuit illorum impietas, qui in lupae honorem et diem festum et Larentinalia constituerunt. Faulam quoque Herculis scortum venerabantur, ac meretricem Floram, in cujus memoriam obscenissimos agebant ludos Florales. Quid vero quod Tatius Cloacinam, Tullus Hostilius Pavorem et Pallorem, Marcellus Honorem ac Virtutem, Mentem vero senatus, ac, quod pejus est, alii Rubiginem et Febrem tamquam veros deos consecraverunt, colueruntque. Quid plura? Quemadmodum Lacedaemonii simulacrum Veneri armatae, ita iidem Romani Veneri Calvae aedem, atque eodem tempore Jovi Pistori aram exstruxerunt. Denique divina apud ipsos numina erant Fornax, Muta, sive Lara, Caca et Cunina; deus Sterculius et Terminus, atque alia mille caecae errantisque humanae mentis portenta.
 
 
-[0828C] {#pl.6.0828c}
+[828C] {#pl.6.828c}
 Si tanta igitur erat gentilium in diis suis creandis amentia, major certe illa fuit in sacris illorum solemnibus instituendis et celebrandis (cap. 21) . Quid enim insanius et crudelius humanis hostiis, quae Jovi, Dianae, Haeso, Teutati, ac Saturno immolabantur? Sacra vero Matris deum, Virtutis seu Bellonae, et Aegyptiacae Isidis solebant aut virilium abscissione, aut fuso cruore humano, aut deglabrato corpore, et pectoris percussione fieri. Et quia Osiridis in iisdem sacris quaesiti nomen mutatum fuerat, Lactantius ibi variis exemplis probat deorum nomina post eorum mortem immutata fuisse. Sed pergamus, si placet. Cereris, inquit, Eleusinae mysteria non sine summa agebantur obscenitate, quam ille pro merito exagitat, atque ibidem ostendit Herculis et Jovis sacra mero esse sacrilegia. Sallustium porro aliosque refellit, qui volebant haec ingeniose interpretari. Pontificum namque scriptis et Furii Bibuculi exemplo demonstrat quanta credulitate, turpitudine, impietate haec omnia ab ethnicis celebrabantur.
 
 
-[0829A] {#pl.6.0829a}
+[829A] {#pl.6.829a}
 Harum autem vanitatum auctor apud Romanos fuit Sabinus rex, id est, Numa Pompilius, qui ut populos securius deciperet, finxit se cum Egeria, sicut olim Minos cum Jove, habere colloquium (cap. 22) . Sed fraudulenti regis malitiam retexerunt libri de jure pontificio, diu post ejus mortem inventi, quibus impius rex omnes religiones dissolvebat. Quamvis autem senatusconsulto hi libri cremati fuerint, non idcirco tamen abolita, sed potius commendata est posteris facti hujus memoria. Antea vero Faunus in Latio nefaria Saturno avo sacra praescripsit, diisque annumeravit Picum patrem suum, et sororem Fatuam Faunam, cujus ridicula mysteria ibi Lactantius enarrat. His adjecit ab Orpheo introducta in Graeciam sacra Liberi patris, inquiritque utrum ille Fauno sit antiquior. Planum deinde nobis facit quae fuerint Didymi et Euhemeri de idololatriae origine opiniones, et quomodo templa Jovi Atabyrio, Labradeo, Laprio, Molioni, et Cassio aedificata sint. Postremo ex Theophili Antiocheni scriptis colligit frustra ethnicos de deorum sacrorumque suorum antiquitate gloriari, quandoquidem Saturnus omnium deorum sator ante annos 1800 nec amplius ortus fuerat, quam hi libri juris facti sint publici (cap. 23) .
 
 ### ARTICULUS II. Analysis libri secundi.
 
 
-[0829B] {#pl.6.0829b}
+[829B] {#pl.6.829b}
 ARTICULUS II. Analysis libri secundi.
 Ad foetidum planeque corruptum erroris, quo homines in idololatriam lapsi sunt, aperiendum fontem, summamque unius Dei majestatem asserendam, hoc Lactantius in libro aggreditur (cap. 1) . Ac primo quidem miratur homines in tantam et Dei et sui ipsius venisse oblivionem, ut, negata Dei providentia, mortuos ei praeferrent, animamque suam crederent esse mortalem. Mentibus siquidem eorum, inquit, adeo insita est veri Dei notitia et praesentia; ut jurantes, optantes, gratiam agentes, ac potissimum rebus in adversis, eum solum non alios deos nominent. Verum caeci homines, elapso periculo, vel in secundis rebus ad deorum templa, instigante diabolo, alacres concurrebant, sacrificabant his diis falsis, eosque coronabant. Sed obliti fuerant homines nefarii se erecta in coelum statura, atque ἄνθρωπος nomine admoneri, ut Deum agnoscerent, nec ad simulacra conversi, digitorum suorum opera timerent aut venerarentur.
 
 
-[0829D] {#pl.6.0829d}
+[829D] {#pl.6.829d}
 Quam absurda autem sit haec superstitio, hinc perspicue auctor noster demonstrat, quod illa simulacra absentes mortuosque olim homines repraesentent, omnique careant sensu (cap. 2) . Manibus itaque efficta hominum hos potius colere, quam ab illis coli deberent. Nullam enimvero accipiunt potestatem ab artifice, qui eam, quam habet videndi, audiendi, loquendi, aut se ipsum movendi facultatem, dare illis non potest. Neque tamen indoctorum tantummodo hominum hanc Lactantius ostendit fuisse de simulacrorum cultu opinionem, sed doctorum etiam, ac praecipue Ciceronis, qui etiamsi multa ad evertendas eorumdem ethnicorum religiones suis passim in libris congesserit, Socratis nihilominus carcerem veritus, haec negat vulgo esse disputanda (cap. 3) . At hunc ineptum tanti oratoris, contra conscientiam suam agentis, timorem auctor noster jure merito redarguit. Minus itaque illum, et alios ipsi similes, venia dignos esse pronuntiat, quam vulgus imperitorum, qui simulacrorum specie capiuntur. Sana tamen si mens his fuisset, intelligere utique debebant mortale revera esse quidquid oculis cernimus, nec illud proinde divinum et colendum. Multo autem minus fas illis erat se vertere ad lapidem, eumque, velato capite et corpore prostrato, adorare, ipsi caedere victimas, votaque facere penitus inutilia.
 
 
-[0830A] {#pl.6.0830a}
+[830A] {#pl.6.830a}
 Tum vero postquam auctor noster evidentissime convicit falsas religiones a prudentioribus recte impugnari sed veram, quam solus Deus edocere potest, ab eis non esse inventam, simulacra deorum rursus exagitat (cap. 4) . In homunculi enimvero potestate situm fuit, ut ea, vel aliud aliquid, vel nihil faceret. Cum autem facta sunt, in eis aves insident, nidificant, suisque illa inquinant stercoribus. Praeterea haec simulacra perire possunt et cremari. Plerumque etiam in cinerem redacta sunt; aut furibus cesserunt in praedam. Frustra igitur ethnici illa auro, ebore, gemmis et pretiosis vestibus exornabant. Nihil quippe aliud erant, quam pupae iis, quas puellae Veneri, dicabant, grandiores. Huc accedit quod illa a Dionysio Siciliae tyranno, et ab impio Verre impune sunt irrisa, spoliata, sublata. At ibi Lactantius urget in primis ablatum ab eodem Verre Cereris Catanensis vel Ennensis simulacrum.
 
 
-[0830C] {#pl.6.0830c}
+[830C] {#pl.6.830c}
 Impios itaque illos cultus deserendos esse concludit, et oculos ad coelum tollendos; ut illius rerumque omnium creatorem agnoscamus et honoremus (cap. 5) . Variis autem argumentis probat falsam esse opinionem philosophorum, qui elementis, ac nominatim Stoicorum, qui astris aut mundo tribuebant animam et divinitatem. Eos insuper corripit qui elementorum figuras, humana specie repraesentatas, ornatasque auro, ebore, et gemmis non solum colebant, sed iis quoque consecrabant manubias rapinasque suas (cap. 6) . Tanta tamen pertinacia absurdas illas superstitiones tuebantur, ut eas investigare scelus esse clamiarent. At Romuli et Numae exemplo probat auctor noster non iniqua traditione, aut alienis erroribus, sed ingenio et sapientia quaerendam veritatem (cap. 7) .
 
 
-[0830D] {#pl.6.0830d}
+[830D] {#pl.6.830d}
 Verum ethnici arbitrabantur validissimum ad retinendas religiones suas argumentum duci ex prodigiis, somniis, auguriis et oraculis, quibus deos majestatem suam omnibus manifestam fecisse asserebant. Non magno enim, inquiebant, sine miraculo Accius Navius cotem novacula dissecuit; Castor et Pollux visi sunt pugnare, ac renuntiare reportatam de Perse rege victoriam. Simulacra etiam Fortunae muliebris, et Junonis Monetae locuta sunt. Claudia Quintia navim, qua simulacrum Matris Idaeae vehebatur, traxit cingulo. Aesculapius Romae pestem sedavit. Claudius Censor propter sua in deos sacrilegia excaecatus est, Fulvius mente captus interiit, Turullius occisus fuit, Pyrrhus fecit naufragium, et Alexandri milites oculorum privati lumine. Quin etiam Attinius, qui Jovi, per somnum viso, morem non gesserat, correptus est, ac sua tandem obedientia pristinam recepit valetudinem. Denique Artorii somnio Augustus Caesar ex periculo evasit. Ethnici ergo ex his omnibus prodigiis ac miraculis, quae sine deorum suorum auxilio fieri non potuisse opinabantur, inde illos revera existere et omnipotentes esse concludebant.
 
 
-[0831A] {#pl.6.0831a}
+[831A] {#pl.6.831a}
 Verum Lactantius respondet haec omnia neutiquam deorum illorum potestate, sed daemonum facta fuisse praestigiis (cap. 8) . Quod quidem ut manifestum omnibus faceret, rem ab ipsa sua origine sic repetit. Deus ab mundi, inquit, principio produxit similem sibi spiritum, et alium fecit qui, invidia ex bono malus factus, diaboli nomen accepit. Variis autem rationum momentis, ac veterum testimoniis auctor noster contra Epicurum probat nec mundum nec materiam ab aeterno exstitisse, sed ex nihilo facta a Deo, qui eorum creationi suum praefecit Filium. Omnium autem creaturarum ultimus conditus est homo, cujus non est arcana rimari, quae Deus occulta esse voluit, sed summa sapientia ejus est hunc verum agnoscere Deum, a quo illa omnia facta sunt (cap. 9) . Tantum vero opus a coelo, luminibus astrorum distincto orditus est, ac contrarias constituit terrae partes, orientem videlicet occidenti oppositum, et septentrioni meridiem. Ab oriente autem noster oritur dies, et nox ab occidente, atque haec diaboli, sicut ille Dei est. Quatuor vero illis terrae partibus tribuuntur calor et frigus, variaeque temporis vicissitudines; igni autem et aquae rerum omnium generatio. At inde proculdubio quidam philosophi docuerunt omnia formari ex concordia discordi, vel ex igne, quemadmodum Heraclitus: vel ex aqua, ut Thales Milesius. Caeterum materia corporis animantium in humore, animae vero in igne est. Sed animantes aqua, ac solus homo igne utitur.
 
 
-[0831C] {#pl.6.0831c}
+[831C] {#pl.6.831c}
 Varii autem generis animantes Deus creavit, et cum statuisset innumerabiles creare animas, hominem sibi similem fecit ex humo, unde ille nomen traxit suum (cap. 10) . Merae ergo sunt poetarum fabulae, quibus homo dicitur fictus a Prometheo, patre Deucalionis, quem solum a diluvio servatum commenti sunt. At verum est, inquit Lactantius, ab eodem Prometheo profectam artem statuas et simulacra fingendi, et ejus tempore primum constructa templa, ac invectos falsorum deorum cultus. Hermetis etiam auctoritate iterum confirmat hominem a Deo procreatum, atque insulsos explodit errores philosophorum, qui garriebant animantes sine ullo artifice ex terra ortas, aut mundum semper fuisse, aut semper futurum. Fusius autem ibi insectatur Lucretium, qui nugas suo more vendit, dum canit animalia et homines non modo alimenta sua, sed ortum quoque duxisse ex folliculis terrae, tamquam illorum uteris (cap. 11) . Fortuito enim casu quia haec fieri non potuerunt, ab eodem poeta, etiam invito, divina providentia, qua homo, Tullio Sibyllaque attestantibus, revera conditus est, agnosci debuit.
 
 
-[0832A] {#pl.6.0832a}
+[832A] {#pl.6.832a}
 Postquam vero Deus formavit hominis corpus, eique infudit animam, tum feminam figuravit, ut ex utroque proles propagaretur (cap. 12) . Quamvis autem falsa omnino non sit Trismegisti et Empedoclis opinio hominem quatuor elementis componi, contendit tamen Lactantius haec ad duo reduci, ignem et aquam, hancque corpore, illum anima concludi. Itaque homo corpore et anima, quae coeli et terrae effigies sunt, sic constat; ut anima, quae est a Deo, corporis dominium et superiorem partem; corpus vero, quod diaboli est, inferiorem teneat. Duobus itaque illis repugnantibus rebus cum homo compositus sit, mutuus in ipso est illarum, sicut lucis et tenebrarum, vitae et mortis conflictus, quo quidem si anima vicerit, fiet immortalis, sive beata fruetur immortalitate; si autem victa sit, morte secunda, hoc est, aeternis suppliciis, afficietur.
 
 
-[0832B] {#pl.6.0832b}
+[832B] {#pl.6.832b}
 Sic igitur factus homo in paradiso est collocatus, ut omnis laboris expers Deo serviret. Sed quia datam ab eodem Deo legem prima mulier, instigante diabolo, ac deinde homo perfregerunt, eos e paradiso ejectos mors secuta est. Vita autem hominum ad mille, atque iis omnibus posthaec diluvio ob scelera extinctis, ad centum et viginti annos fuit prorogata (cap. 13) . Post illud autem diluvium Noe, et nequaquam Bacchus, manu sua sevit vineam, cujus inebriatus fructu, jacuit nudus; atque Chamum filium suum, qui nuditatem ejus non texerat, abdicavit. Is autem profugus in ea terrae parte sedem demum fixit, quae Chananaea dicta est. Posteri vero ejus Chananaei cultum veri Dei, qui penes Hebraeos remansit, primi omnium reliquerunt. Postea Aegyptii coeperunt sidera, ac deinde portentosas animalium figuras adorare. Caeteri, per terram dispersi, elementa sine ullis imaginibus et templis honorantes, sacrificia ipsis in aperto faciebant, donec processu temporis potentissimis regibus templa construxerint.
 
 
-[0832C] {#pl.6.0832c}
+[832C] {#pl.6.832c}
 Porro autem cum Deus ab initio dedisset diabolo terrae potestatem; ne homines, qui multiplicari coeperant, corrumperet, ad eorum custodiam misit angelos (cap. 14) . Sed hi, diabolo suadente, cum mulieribus congressi, tantum ob scelus cecidere in terram, et ejusdem diaboli facti sunt satellites. Ex illis vero procreati sunt plurimi immundi spiritus, qui mediam inter angelos et homines naturam habent, ac sub principe suo diabolo malorum omnium auctores sunt, et a poetis ac philosophis agnoscuntur. Multa porro, sed non omnia sciunt, atque ideo ambigua interrogantibus dant responsa. Custodes praeterea hominum se videri cupiunt, ut ab iis colantur, sed eos fallunt magicis artibus. Ut autem illos facilius deducant in errorem, per omnem terram, assumpto geniorum nomine, vagantur, ac spiritus sui tenuitate sese insinuant corporibus hominum, quos morbis affligunt, terrentque somniis.
 
 
-[0833A] {#pl.6.0833a}
+[833A] {#pl.6.833a}
 Nec dicendum eos colendos, ne noceant. Non enim nocent, nisi idolorum cultoribus, et iis a quibus timentur (cap. 15) . Contra vero metuunt cultores veri Dei, cujus nomine adjurati fugantur, ac qui ipsi sint, etiam inviti, proclamant. Quin etiam Hermes et Asclepius olim testati sunt eosdem veri Dei cultores ab eorum incursionibus esse tutos. Ab illis autem, ait Lactantius, astrologia, aruspicina, auguratio, necromantia, aliaeque malae artes inventae sunt; iisque omnibus dolis se deos esse mentiuntur, et invecta idololatria, hominibus illudunt (cap. 16) . Magi tamen execranda sua arte illos veris suis nominibus cient. Verumtamen vagi illi et incesti spiritus sic omnia turbant, ac cum veris falsa miscent; ut quamvis alii sancti immortalesque angeli deos se dici nec velint nec patiantur, hi tamen spiritus nequissimi nomen cultumque deorum sibi saepissime vindicaverint.
 
 
-[0833B] {#pl.6.0833b}
+[833B] {#pl.6.833b}
 Atque ex his ita explicatis auctor noster eam solvit, quam superius proposuimus, argumentationem, qua ethnici ex memoratis prodigiis, somniis, auguriis, oraculis deos suos existere, et colendos esse perperam inferre moliebantur. Nam haec facta esse asseverat iis, quae enarravimus, malis daemonum artibus, praestigiis, dolis, et fraudibus, quibus se in templis occultant, atque impiorum praesto sunt sacrificiis. Quod quidem ille repetitis et examinatis singulatim objectis omnibus, uti aiebant, prodigiis et miraculis, cuilibet planum utique facit ac manifestum.
 Cur ergo, inquiebant ethnici, haec Deus fieri permittit? Ut mala, respondet Lactantius, cum bonis pugnent, et Deus, cujus perfecta patientia et ira est, piis et impiis hominibus sempiterna, post mundi finem persolvat, aut praemia aut supplicia (cap. 17) . Denique facta eorum, quae in hoc libro scripserat, brevi repetitione concludit Deum nec in terra, nec in simulacris, quae nihil nisi simulatum et falsum exhibent, quaerendum, sed in coelo, unde animarum nostrarum origo est. Tum proposito ibi sequentis libri argumento, hunc absolvit.
 
 ### ARTICULUS III. Analysis libri tertii.
 
 
-[0833C] {#pl.6.0833c}
+[833C] {#pl.6.833c}
 ARTICULUS III. Analysis libri tertii.
 Lactantius hoc in libro contra gentiles philosophos disputaturus, optat aliquam Tullianae eloquentiae proximam facultatem, qua philosophiae philosophorumque vanitatem facilius demonstret (cap. 1) . Veritatis tamen, quae se ipsam sua claritate prodit, potentia fretus, sperat fore ut certissimis argumentis convincat tam falsas esse illorum philosophorum opiniones, quam vera est eorumdem ipsorum de sua ignoratione confessio.
 
 
-[0833D] {#pl.6.0833d}
+[833D] {#pl.6.833d}
 Primum itaque argumentum ducit a philosophiae nomine, sive sapientiae studio, quo Pythagoras, illius auctor, tametsi paulo plus aliis saperet, significavit nullo humano studio posse ad veram sapientiam perveniri (cap. 2) . Philosophi enim sapientiae revera studiosi dici non possunt; quippe qui post longissimum per tot saecula studium, illam non sunt consecuti.
 
 
-[0834A] {#pl.6.0834a}
+[834A] {#pl.6.834a}
 Tres autem sunt philosophiae partes, physica, logica, ethica, quae vel scientia, vel opinatione constare debent (cap. 3) . At in physica quae scientia esse potest, cum rerum naturalium causas perspicere nequeamus? Cui namque plane exploratum umquam fuit quantum solis, et quale lunae sit corpus, quis stellarum status, quanta terrae crassitudo? Jure igitur merito Socrates et Academici omnibus philosophis scientiam sustulerunt. Sola itaque opinatio in hac prima philosophiae parte habetur (cap. 4 et 5) . Atqui opinatio nihil affert certi, nosque dubios ita reddit, ut nihil pro utravis parte asserere liceat. Recte ergo a Zenone et Stoicis haec ipsa opinatio repudiata est. Falluntur itaque qui in physica aliquod sapientiae studium esse jactitarunt.
 
 
-[0834B] {#pl.6.0834b}
+[834B] {#pl.6.834b}
 Ad haec vero, philosophi in tot tamque a se invicem discrepantes sectas divisi sunt, defensoresque illarum sic inter se digladiantur; ut mutuis vulneribus se ipsos totamque secum philosophiam jugulent ac conficiant. Ex his autem concertationibus emersit Arcesilaus, qui asseverabat nihil omnino posse sciri. Sed hic aliorum opiniones evertendo, suam non firmius, quam alii, stabilivit. Multa quippe sicut ignoramus, ita et plura alia perspecta habemus (cap. 6) . Neque enim putandum nos omnia scire, quod Dei est, neque omnia nescire, quod est pecudis. Homo itaque habet scientiam cum ignoratione conjunctam. Haec a corpore, illa oritur ab animo. Tota ergo errant via physici qui omnia scire se posse garriebant, et Arcesilaus decipitur, cum Academicis, qui nihil sciri posse arbitrabatur.
 
 
-[0834C] {#pl.6.0834c}
+[834C] {#pl.6.834c}
 Transit inde Lactantius ad alteram philosophiae partem, quam ethicam nuncupant, et in qua longe majori periculo erratur (cap. 7) . Quantum tamen in ea philosophi a veritate recesserint, ille evidenter ostendit ex variis illorum opinionibus de summo bono, in quo totius sapientiae cardo vertitur. Quot autem fuerint hinc conjice, quod non eas quidem omnes, sed decem praecipuas singillatim recenset ac refellit (cap. 8) . Anaxagoram deinde castigat, qui summum bonum in eo situm esse somniaverat, quod coeli ac solis videndi causa natum se esse crederet (cap. 9) . Nascitur siquidem homo, ut coeli rerumque omnium conditorem contempletur, honoret, et illi soli serviat. Ex iis porro auctor noster concludit summum bonum ab iis dumtaxat agnosci, qui veri Dei cultum et veram religionem profitentur (cap. 10) . Quibusdam insuper, nec sane invalidis, rationum momentis evincit summum illud bonum non posse ab aliis comparari, quam cultoribus verae religionis, quae ab omnibus idcirco suscipienda est. Neque etiam negabant philosophi veram religionem suscipi debere: sed quia nesciebant illam a sapientia non posse separari, non perspexerunt quae ea sit, ex qua requirendum est summum illud bonum, quod nec in voluptate, nec divitiis, nec regno, nec gioria positum esse potest (cap. 11) . Nam virtus, qua nihil est pulchrius, et honestius, caduca haec et fragilia quaelibet bona contemnit, atque adversus illicitas cupiditates ac vitia pugnat; ut, iis superatis, homo fiat immaculatus, beatamque assequatur immortalitatem (cap. 12) .
 
 
-[0835A] {#pl.6.0835a}
+[835A] {#pl.6.835a}
 In hac autem ipsa immortalitate situm esse illud bonum probat Lactantius auctoritate Euclidis, Senecae, Stoicorum et Anaxagorae, variisque rationibus asserit. Quin etiam Menecaeus, uti ille subjungit, Codrus, Curtius, et Mures spe immortalitatis mortem constanter obierunt. At certe philosophis, qui animam censent esse immortalem, nisi erroribus nimia obstinatione adhaesissent, illud plane probari debuit. Alii vero, qui summum bonum in scientia aut virtute posuere, tenuerunt quidem viam veritatis, sed non pervenerunt ad verum summum bonum. Etenim situm illud est in hac, ad quam virtus ducit, felici immortalitate, quae solis verae religionis cultoribus conceditur.
 
 
-[0835B] {#pl.6.0835b}
+[835B] {#pl.6.835b}
 Tum Lactantius dilata de animae immortalitate quaestione, docet aliam philosophiae partem, quae logica appellatur, ad divinam eruditionem comparandam non desiderari; quia non in verbis, sed in rebus et corde sapientia est (cap. 13) . At si haec philosophiae pars, atque etiam physica, quae beatum facere nequeunt, necessariae non sint; si in hac, atque ethica ad quam Socrates se contulit, tanti, ut dictum est, sint errores, quid aliud restat, nisi concludamus falsam et inanem esse gentilium philosophiam.
 Falluntur ergo, qui philosophiam putant esse sapientiam, atque in primis Cicero, qui dixerat eam vituperari non posse, ac virtutis et justitiae esse magistram. Majoris siquidem hoc ipso inconstantiae quam Lucretius redarguitur. Nam hic poeta principem sectae suae Epicurum nimiis et insulsis quidem, sed iisdem semper laudibus extollit. At Cicero quos laudat et sequitur Graecos, intolerandae numquam non accusat levitatis (cap. 14) . Philosophiam quoque vitae parentem vocat, negat tamen ullum umquam fuisse sapientem. Saepe vero gloriatur se diligenter studuisse philosophiae: sed Academicorum partes secutus, nihil profecto certi tanto studio assequi potuit.
 
 
-[0835C] {#pl.6.0835c}
+[835C] {#pl.6.835c}
 Errante autem Cicerone, quis unquam veritatem se obtinuisse certo asseverabit? Non sane quidem Seneca, qui perperam definivit philosophiam esse recte et honeste vivendi rationem, aut artem, aut scientiam (cap. 15) . Falsa siquidem illa est, varia, multiplex, et sibi ipsi contraria. Boni insuper absque philosophia sunt homines. Philosophi e contrario sunt iracundi, cupidi, libidinosi, arrogantes; idque Lactantius demonstrat Ciceronis, Cornelii Nepotis, Aristippi, Cynicorum, et ipsiusmet etiam Senecae exemplis.
 
 
-[0835D] {#pl.6.0835d}
+[835D] {#pl.6.835d}
 Quid plura? Philosophi non in virtutum operibus. sed in eloquentiae studio vitam agebant (cap. 16) . Ex ipsa vero philosophia non quaerebant utilitatem, sed oblectationem. Denique Cicero, Lucretius et Seneca fatentur recentem esse philosophiae originem. Persius vero eam posteriori aetate Romam cum pipere et palmis advectam cecinit. At sapientia coepit cum homine, multisque aetatibus praecessit ethnicorum philosophiam.
 
 
-[0836A] {#pl.6.0836a}
+[836A] {#pl.6.836a}
 Gradum inde Lactantius facit ad ipsos philosophos, ac praecipua illorum documenta funditus evertit. Ab Epicuro autem, cujus celebrior caeteris erat disciplina, exorsus ostendit illum unicuique, quod ingenio magis congruebat, indulsisse, sibique inepte contradixisse, cum voluptatem summum bonum esse contendebat. Dehinc auctor noster exponit qua ille ratione negaverit providentiam, et pluribus argumentis hunc expugnat errorem. Similibus rationum momentis radicitus evellit aliam, quam ille a Leucippo et Democrito acceperat non minus absurdam opinionem, nimirum omnia fortuito atomorum concursu fieri, eique adulantem Lucretium adhuc insectatur. Denique falso falsius esse asserit, quod impius homo praedicabat, mortales esse nostras animas.
 
 
-[0836B] {#pl.6.0836b}
+[836B] {#pl.6.836b}
 Nec magis tolerandos esse censet Pythagoricos et Stoicos, qui docebant animas quidem insinuari in corpus, sed de uno migrare in aliud (cap. 18) . Qui vero eas, inquit, immortales suspicabantur, sibi ipsis, tanquam in coelum migraturis, cruentas manus intulerunt, uti Cleanthes, Chrysippus, Zenon, Empedocles, et Cato, quos Democritus, tametsi alia opinione duceretur, et Ambraciotes, lecto Platonis de animae immortalitate libro, imitati sunt. At quae, amabo te, major quam horumce homicidarum deliratio, insania et furor?
 
 
-[0836C] {#pl.6.0836c}
+[836C] {#pl.6.836c}
 In eos etiam, atque in Ciceronem in primis Lactantius invehitur, qui docebant vitam esse malam, et mortem bonam, aut primum hominis bonum esse non nasci, et citius mori secundum (cap. 19) . Non levi autem brachio hunc errorem concutit, ac recte concludit mortem ex vitae praeteritae actibus aut bonam esse aut malam. Nec magis sapiebat Plato, qui Pythagorae animarum transmigrationem, seque Euphorbum fuisse stulte praedicantis, errorem amplexatus, gratias naturae agebat, quod homo, quod masculus, quod Atheniensis, quod Socratis tempore vixerit. Nonne enim Alcibiades et Critias Platonem assidue audierunt? At ille tamen hostis patriae fuit, hic tyrannus.
 
 
-[0836D] {#pl.6.0836d}
+[836D] {#pl.6.836d}
 Non diffitetur tamen Lactantius Socratem aliis paulo esse cordatiorem philosophis, qui asseverabant rerum naturam ingenio posse comprehendi (cap. 20) . Nam hi proculdubio sceleratiores erant illis nimium curiosis hominibus, qui contra vetitum in aedem Vestae, aut Bonae Deae, aut Cereris intraverunt. Contendit tamen ille multa Socratis dogmata reprehensione esse dignissima, atque illud in primis effatum: Quod supra nos, nihil ad nos. Laudandus quidem est si hoc pronuntiato publicas ethnicorum religiones subvertere voluit: sed in hoc, sicut Aegyptii, fuit superstitiosus, quod dejerabat per canem et anserem, atque ante mortem jusserit Aesculapio gallum, quem voverat, pro se sacrari.
 
 
-[0837A] {#pl.6.0837a}
+[837A] {#pl.6.837a}
 Ad Platonem vero quod attinet, quid, quaeso, magis pudori, fidei conjugali, humanae societati, et justitiae repugnat, quam illius placitum, quo statuebat communia esse debere matrimonia? Sic enim humanam vitam ad belluarum similitudinem redegit (cap. 21 et 22) . Numquid etiam sanus erat, qui cum videret earumdem belluarum, seu marium, seu feminarum communia esse officia, inde intulit a nostris etiam mulieribus, arma tractanda, atque magistratum, et imperium suscipiendum? Quidni enim pari jure attribuit viris et lanam et infantium gestationes?
 Nonne etiam inter minores philosophos desipiebat Democritus, qui agros suos pascua fecit publica (cap. 23) ? Nonne illo insanior is fuit qui patrimonium, in nummos redactum, projecit in mare? Certe ea uterque, uti Tuditanus, spargere populo, aut egentibus potius largiri debebat. Nonne irridendus quoque Zeno, qui docebat paria esse peccata, et inter vitia et morbos ponebat misericordiam? Quid alteri philosopho facias, qui nivem asserebat esse nigram? Quid Xenophani, qui putavit lunae globum duodeviginti partibus esse terra majorem, eamque ab aliis, quam hujusce terrae hominibus inhabitari? Quid tandem facias Senecae, qui dubitavit utrum in globo solis quidam incolae essent populi?
 
 
-[0837B] {#pl.6.0837b}
+[837B] {#pl.6.837b}
 A vero etiam eos Lactantius aberrare existimat, qui asseveranter affirmabant esse antipodas, et pendulos, ut ille loquitur, homines (cap. 24) . Nam hi, inquit, majorem nobis admirationem movere debuissent, quam horti pensiles ab omnibus tam multo sermone olim celebrati.
 
 
-[0837C] {#pl.6.0837c}
+[837C] {#pl.6.837c}
 Ad philosophiam inde revertitur, quam Cicero declarat fugere multitudinem, et a doctis tantum comparari (cap. 25) . Non illa ergo, ait Lactantius, est sapientia, quae hominibus sine ullo discrimine data, ab omnibus percipi potest. Stoici quidem contra Ciceronis sententiam servis et mulieribus, Epicurus vero rudibus philosophandum, et Plato civitatem sapientibus componendam esse censuerunt. Sed nemo ex illis id perduxit ad exitum. Nam prius discenda est grammatica, rhetorica, geometria, musica, et astrologia. Atqui has scientias et artes discere nec mulieribus, nec rudibus concessum est. Quamobrem nulla mulier praeter Themisten, nullus servus praeter Phaedonem, nemo barbarus praeter Anacharsim coluere philosophiam. Plato autem et Diogenes, qui operam ei dederunt, non servi, quemadmodum nonnulli opinantur, fuerunt, sed illis evenit servitus.
 
 
-[0837D] {#pl.6.0837d}
+[837D] {#pl.6.837d}
 Contra vero omnes doctrinam coelestem, in christiana religione traditam, facile consequuntur; atque illius, quae sola sapientia est, servatis decretis ex hominibus improbis et injustis fiunt justi et boni (cap. 26) . Uno enim, quod gratis datur, lavacro omnis aboletur malitia, positoque vetere homine, novus redditur.
 Fatetur quidem Lactantius multa esse praecepta philosophorum; sed tam parvi, inquit, sunt momenti, ut nullus idcirco illis obtemperet (cap. 27) . Ibi autem Stoicos, qui sola virtute beatam vitam effici, et Epicurum, qui sapientem etiam in tormentis beatum praedicabant, plane refellit, tum quia non quaelibet tormenta, sed ea tantum, quae pro fide, justitia, et Deo tolerantur, beatum efficiant; tum etiam quia solus Deus dare potest debitum virtuti praemium, videlicet immortalitatem felicitatemque aeternam. Philosophi igitur, qui hanc appetunt, nec veram religionem tenent, virtutis vim, et mercedem prorsus ignorant.
 
 
-[0838A] {#pl.6.0838a}
+[838A] {#pl.6.838a}
 Hac porro verae religionis, unius summi Dei, et cultus ei debiti ignoratione iidem philosophi in maximos lapsi sunt errores (cap. 28) . Inde finxerunt naturam esse omnium matrem, aut fortunam esse deam. Hinc Empedocles queritur angustas esse nostrorum sensuum semitas. Inde Anaxagoras somniavit omnia tenebris circumfusa, Democritus veritatem in puteo esse demersam, Academici nihil posse sciri. Sed Lactantius has omnes convellit falsas opiniones, atque eam potissimum, qua fortunam deam omnibus dominari garriebant, illiusque defensorem Tullium plane confutat (cap. 29) . At christiani, inquit, probe noverunt nullam esse ejusmodi fortunam, sed spiritum pravum, hostem justitiae, omnium bonorum insidiatorem, qui ut hominem exerceat ad virtutem, non statim a Deo detrusus est ad poenam. Denique facta eorum, quae in hoc libro dixerat, repetitione, atque exposito superiorum ac subsequentis libri argumento, huic finem imponit.
 
 ### ARTICULUS IV. Analysis libri quarti.
 
 
-[0838B] {#pl.6.0838b}
+[838B] {#pl.6.838b}
 ARTICULUS IV. Analysis libri quarti.
 
 
-[0838C] {#pl.6.0838c}
+[838C] {#pl.6.838c}
 Miratur Lactantius, ac deplorat caecitatem hominum, qui relicto veri Dei cultu, fictitios plures alios, eorumque simulacra venerari coeperunt (cap. 1) . Inde enimvero prodierunt injustitia, impietas, dissidia, fraudes, scelera, caligo et tenebrae. Septem tamen, sublata sapientia, de rebus naturalibus disputaverunt, qui per antonomasiam cognominati sunt sapientes. Sed parvus horum, ab aliis arrogantiae et inscientiae condemnatorum, numerus insipientiam caeterorum omnium redarguebat. Alii autem post eos philosophi frustra ubi quaesierunt sapientiam, ubi non erat (cap. 2) . Pythagoras enim et Plato illius et veritatis indagandae causa accesserunt ad Aegyptios, Magos et Persas, minime vero ad Judaeos, apud quos solos illa remanserat. Arbitratur autem Lactantius illos inde divina providentia aversos, ne scirent veritatem, quam Deus constituerat, appropinquante ultimo tempore, per Ducem magnum patefacere. Quod quidem in hoc libro demonstrandum aggreditur, postquam ostenderit sapientiam non posse a religione divelli.
 
 
-[0838D] {#pl.6.0838d}
+[838D] {#pl.6.838d}
 Manifestum itaque prius id facit, quod jam in libro primo demonstraverat, sapientiam non inveniri in multorum deorum cultu, sed in vera religione, qua unus dumtaxat Deus colitur, nec idcirco a sapientia separari potest (cap. 3) . Plurium siquidem deorum cultus et rationi et naturae adversatur, quia sicut unius hominis unus pater, et unus dominus, ita et unus tantum Deus est. Quin etiam sicut matrimonium verum esse non potest, ubi una mulier multos viros habet, sic nec religio vera est quae multos deos veneratur. Sapientia igitur jubet ut unum tantum Deum amemus, sicut patrem, et religio ut eum timeamus, tamquam Deum (cap. 4) . Neutra itaque potest a se invicem separari. Quamobrem philosophi, filiis abdicatis aut servis fugitivis similes, non accipient haereditatem coelestis regni, quia verum sapientiae et individuae comitis ejus religionis fontem Deum ignoraverunt. Neque respondeas hanc a Platone et Tullio agnitam. Non enim eum uni veroque Deo cultum reddiderunt, qui debetur omnium soli patri, domino, rectori, ac vitae et necis potestatem habenti.
 
 
-[0839A] {#pl.6.0839a}
+[839A] {#pl.6.839a}
 Nobis autem hanc sapientiam et religionem patefecit Deus verus, de quo et operibus ejus antequam auctor noster disputet, sacrorum prophetarum nostrorum, qui plura de illo praenuntiarunt, aetatem breviter explanandam esse censuit (cap. 5) . Ex hac quippe narratione omnes facile intelligent primo illos graecis scriptoribus esse antiquiores: secundo vera esse, quae de Christo vaticinati sunt, quandoquidem haec quomodo praedixerant completa vidimus.
 
 
-[0839B] {#pl.6.0839b}
+[839B] {#pl.6.839b}
 Quibus praemissis, narrat Deum, antequam mundi opus adoriretur, genuisse spiritum, patria virtute pollentem, quem filium suum et Deum appellavit (cap. 6) . Ab omnibus autem sive profanis, sive sacris vatibus hanc generationem annuntiatam fuisse comprobat, ac nominatim Trismegisti, Sybillae et Salomonis testimonio. Tametsi vero nomen filii Dei, qui sua potestate ac prudentia mundum condidit, soli ipsi et Patri suo sit cognitum, ille nihilominus Jesus vocatur ab hominibus (cap. 7) . Varias autem reddit rationes cur neutiquam propria, sed potestatis et regni nuncupatione cognominetur Christus, non vero Chrestus, quemadmodum ignari quidam dictitabant.
 
 
-[0839C] {#pl.6.0839c}
+[839C] {#pl.6.839c}
 Ad haec vero, ille luculenter ostendit non primam tantum aeternamque Christi generationem, sed secundam quoque, qua homo factus est, ab Hieremia semel et iterum renuntiari (cap. 8) . Sed quia duplex illa generatio non minimas animis plerorumque hominum, ac quorumdam quoque christianorum obduxerat tenebras, priorem sic explicat: Filius Dei a suo Patre solo sine feminae permixtione genitus fuit. Quo autem modo genitus sit, etiamsi nemo scire, aut enarrare homo queat, ex sacris tamen litteris discimus eum Dei esse sermonem et rationem. Is vero spiritus est, quem Deus Pater ex Deo Deum, non tacite, sicut angelos, sed de ore suo vocalem, non utero, sed mente concepit et generavit. Quamobrem jure merito sermo et verbum Dei dicitur, manetque in aeternum. Quod quidem Auctor noster clarius enucleare conatur facta cum angelorum creatione et hominum voce comparatione; ac prophetarum Davidis, Salomonis, et Johannis evangelistae verbis stabilit ac confirmat. Quia vero ille vox et sapientia Dei est, Graeci idcirco ipsum melius λόγον, quam Latini verbum sive sermonem appellavere. Addit Lactantius λόγον hunc Zenoni et Trismegisto non fuisse penitus incognitum (cap. 9) .
 
 
-[0839D] {#pl.6.0839d}
+[839D] {#pl.6.839d}
 Suprema porro Dei dispositione oportuit eum, appropinquante saeculi termino, in terram, non in virtute angeli (ipsa Auctoris nostri verba sunt), aut potestate coelesti, sed in figura hominis et conditione mortali descendere, ut homines doceret justitiam, et templum, id est, Ecclesiam Deo constitueret (cap. 10) . Ut omnes autem facilius agnoscant in hac sola Ecclesia, seu religione, sapientiam inveniri, demonstraturum se esse pollicetur ea suum sortitum esse effectum oracula, quibus sacri prophetae praenuntiaverunt fore ut Filius Dei nasceretur sicut homo, mirabilia faceret, cultum Dei per totam terram disseminaret, patibulo figeretur, et tertia die resurgeret.
 
 
-[0840A] {#pl.6.0840a}
+[840A] {#pl.6.840a}
 Rem itaque a prima origine sic repetit. Majores nostri principes Hebraeorum, relictis propter sterilitatem patriis sedibus, in Aegyptum migraverunt. Sed quia intolerabili servitutis jugo premebantur, inde, duce Moyse, post annos 430, educti, cum eo transierunt per divisos mirabiliter Rubri maris fluctus. Cum vastissimas dehinc solitudines peragrarint, miraculis ab eodem Moyse patratis minime commoti, profanos susceperunt Aegyptiorum ritus. Quamobrem gravissimas tam ingrati animi, tantorumque scelerum dederunt poenas, missique sunt sub legis Mosaicae jugum. Postea vero cum in quadam Syriae parte consedissent, haec terra Judaea, et ipsi Judaei appellati sunt. Ibi sub judicibus ac deinde regibus constituti, ob peccata, et susceptas pravas religiones vexati sunt bellis, et variis servitutis generibus, quarum ultima Babylone contigit. Exinde tetrarchas habuerunt usque ad Herodem, et quintum decimum Tiberii imperatoris annum, quo Christum crucis affecerunt supplicio.
 
 
-[0840C] {#pl.6.0840c}
+[840C] {#pl.6.840c}
 Itaque posteaquam Judaei ita ad impios deorum cultus descivissent, ac sibi a Deo missos, qui ad meliorem frugem hortabantur, sacros prophetas sprevissent occidissentque, tum Deus, quemadmodum Hieremias, Esdras, Helias, Malachias, David, Isaias praedixerant, Filium suum, opificem rerum, et suum consiliatorem misit, ut sanctam religionem transferret ad gentes (cap. 11) . At is tamen Dei Filius, ut liberam iisdem Judaeis Deum sequendi faceret potestatem, ex eorum gente virginem elegit, ejusque se insinuavit utero, quemadmodum a Salomone, Isaia, Davide et Daniele longe antea praenuntiatum fuerat (cap. 12) . Jure igitur merito illos Auctor noster propterea coarguit, quod alium Messiam expectent Christum quippe verum esse Messiam, ex hac virgine natum, et verum hominem factum, aliis adhuc Danielis, Davidis, et Isaiae verbis plane convincit. Praeterea hunc prima generatione ab aeterno Patre sine matris, sicuti secunda sine patris officio a matre sua ortum esse verum Deum et hominem, non modo facta ejus comprobarunt, sed citata etiam a Lactantio Isaiae, Hieremiae, Davidis, Moysisque verba, imo etiam Apollinis Milesii, tametsi iste de illius divinitate obscurius loquatur (cap. 13) .
 
 
-[0840D] {#pl.6.0840d}
+[840D] {#pl.6.840d}
 Planum dehinc ille facit eosdem prophetas oraculis suis praemonstrasse fore ut Christus ex Davidis familia nasceretur. Nam hoc significant Isaiae et Nathan verba, quae Judaei praepostere ad Salomonem detorquere moliti sunt. Nec minori evidentia docet sacerdotium ejusdem Christi in fundata ab illo Ecclesia praedictum fuisse divinis Davidis, et auctoris primi Regum libri, ac Zachariae oraculis; quae Judaei de Josue aut sacerdote Jesu, filio Josedech, explicare frustra conabantur (cap. 14) .
 
 
-[0841A] {#pl.6.0841a}
+[841A] {#pl.6.841a}
 Ad praecantata ab iisdem sacris vatibus miracula Christi inde delabitur, postquam demonstravit ab illis pariter praenuntiatam vocem in ejus baptismate auditam (cap. 15) . Eo quippe lavacro ablutus, innumeris miraculis, quae ab Apolline portentificae virtutes appellantur, paralyticos, claudos, caecos, mutos, surdos, leprosos et quolibet morborum genere afflictos, non manu aut medicamentis, sed solo verbo sanavit pluresque mortuos revocavit ad vitam. Ad haec vero, quinque millia hominum quinque panibus et duobus piscibus in deserto saturavit, sedavit tempestates, et super mare siccis ambulavit pedibus. Ostendit autem Lactantius haec antea annuntiata fuisse, aut prophetarum nostrorum vaticiniis, aut Sibyllarum carminibus, quorum auctoritatem elevare gentiles tum perperam moliebantur.
 
 
-[0841B] {#pl.6.0841b}
+[841B] {#pl.6.841b}
 At plurimi his longe iniquiores objectabant hominem infami mortis supplicio interemptum, ab aliis hominibus sine insania coli non posse (cap. 16) . Verum praeterquam quod nemo credidisset Christum esse Deum, aut divino honore dignum, si felicissimam in hoc mundo vitam vixisset; mortis certe illius genus, magna et divina virtute susceptum, pluribus ante saeculis David et Salomon vaticinati fuerant. Judaei vero ira et invidia obcaecati, ideo cruci illum suffixerunt, quod nescirent duos fore ejus in hunc mundum adventus, quorum prior sicut David, Isaias, et Sibylla praedixerant, non sine dedecore et ignominia esse debuit.
 
 
-[0841C] {#pl.6.0841c}
+[841C] {#pl.6.841c}
 Urgebant tamen Judaei Christum hominem fuisse impium; quippe qui abrogavit Moysis legem, suillae carnis interdictum ac circumcisionem (cap. 17) . Sed nequidquam, ait Lactantius. Nam sicut Michaeas, Sibylla, et ipsemet Moyses, ita Isaias; idemque Moyses, et Jesus Nave Christi typus, praecinerant ferendam esse novam legem, qua vetus, ac circumcisio tolleretur. Quid vero, quod illa circumcisio Judaica praenotabat annuntiatam a prophetis sanctam cordis et spiritus circumcisionem, quemadmodum suillae carnis interdictio demonstrabat a peccatis, et foedis actibus esse abstinendum?
 
 
-[0841D] {#pl.6.0841d}
+[841D] {#pl.6.841d}
 Praeterea Christus Judae proditionem ac necem suam praedixerat, nec anticipato tempore, Pilatus illum falso accusatum tradidit Judaeis (cap. 18) . Ab his autem, quemadmodum Isaias, Sibyllae et David praenuntiaverant, flagellis caesus, deformatus sputis, felle et aceto potatus, tamquam agnus obmutuit, et ductus ad victimam lignoque crucis suspensus, ultro mortem obiit Gaviana crudeliorem, et, quae nulla eloquentiae vi satis deplorari potest. Porro autem illam Christi mortem, et quae postea contigerunt ab Esdra, Isaia, Davide, Hieremia, Moyse, Amos, et Sibylla scriptis prius tradita legimus (cap. 19) .
 
 
-[0842A] {#pl.6.0842a}
+[842A] {#pl.6.842a}
 Nec minus perspicue sacri prophetae nostri dudum antea enuntiaverunt Christum tertia post mortem die ad vitam revocandum. Ex his autem auctor noster citat Davidem, Oseam, ac Sibyllam (cap. 20) . Tum ille narrat quomodo Christus redivivus in Galilaeam profectus sit, ubi non Judaeis, ne eos in poenitentiam adduceret, sed discipulis suis videndum se praebuit, eisque patefecit sacrae Scripturae arcana, quae huc usque a nemine poterant perspici. Sacra autem haec Scriptura Vetus Testamentum vocatur, a Novo minime distinctum. Illius quippe hoc adimpletio est, et in utroque idem testator Christus, qui morte sua Christianos, rejectis Judaeis, fecit, Hieremia teste, aeterni regni haeredes.
 
 
-[0842B] {#pl.6.0842b}
+[842B] {#pl.6.842b}
 Tandem ille quadragesimo post mortem die in coelum, uti antea scripserat Daniel, conscendit (cap. 21) . Discipuli vero illius per totum mundum postea dispersi, magna peneque innumerabilia miracula fecerunt, posueruntque Ecclesiae fundamenta. Ex his Petrus et Paulus Romae praedicantes, a Nerone occisi sunt. Extat autem, ait Lactantius, ea Petri praedicatio, quae Judaicae gentis ruinam, Vespasiano imperante, futuram praenotavit.
 Contra tamen christianae religionis hostes instabant fieri non posse, ut quid unquam de natura immortali decedat, Deoque indignum, ut qui homines docturus erat, fieret homo, infirmitatibus carnis nostrae et morti subjectus (cap. 22) . Nonne enim Christus homines majori et efficaciori auctoritate docuisset, si venisset ut Deus?
 
 
-[0842C] {#pl.6.0842c}
+[842C] {#pl.6.842c}
 Nequaquam, ait Lactantius. Doctor enim et praeceptor debet tradita a se morum vitaeque praecepta non verbo tantum docere, sed implere etiam exemplo (cap. 23) . Quod sane post mundum conditum solus Christus, utpote Deus et homo, exsecutus est. Terrenus namque doctor summam doctrinam et virtutem capere non potest, nisi ab aliis doceatur (cap. 24) . Coelestis vero magister, nisi homo, non potest hominibus praeire exemplo, ac quid agendum sit praemonstrare. Debuit ergo Christus ex virgine nasci, et simul homo esse et Deus; ut inter Deum et homines mediator sive, ut aiunt Graeci, μεσίτης constitutus, Ecclesiam conderet, doceret homines, eosque ad immortalitatem perduceret (cap. 25) .
 
 
-[0842D] {#pl.6.0842d}
+[842D] {#pl.6.842d}
 Cur autem cruci affixus mori voluerit, duplicem Lactantius profert rationem (cap. 26) . Primo quia hoc necis illius genus a prophetis fuerat praenuntiatum. Secundo, sicut edita a Christo miracula, quae auctor noster singulatim enarrat, ita etiam aceti potus, spinea corona, et alia quae pertulit tormenta, magnum aliquid significabant. Denique tot tantisque cruciatibus, tamque crudeli morte, homines et patientiam docuit, et mortis contemptum.
 At, inquiebant, cur supplicio crucis potius, quam alia honestiori morte vitam finire maluit? Respondet Lactantius, ut infirmis et humilibus opem ferret; ut praeberet omnibus exemplum; ut corpus ejus integrum, et ad resurgendum habile servaretur; ut mors ejus omnibus innotesceret; ut ostenderet ex omni terrarum orbe congregandum sub alas suas populum, qui signum crucis erat suscepturus. Adjecit ille figuram mortis Christi fuisse agnum, qui a Judaeis ex Aegypto exeuntibus immolatus est.
 
 
-[0843A] {#pl.6.0843a}
+[843A] {#pl.6.843a}
 Ostendit deinde miram esse potentiam signi crucis, quo quidem, ac Christi nomine daemones expelluntur, nec consulti possunt dare responsa (cap. 27) . Neque dicendum id ab iis non metu, sed odio fieri. Christianos quippe, hoc crucis signo munitos, potius punire quam fugere deberent. Ad haec vero, si daemones, qui gentilium dii revera erant, christianis, crucis signum praeferentibus, nocere non possint, et ab iis vincantur, vera profecto et victrix est christiana religio. At hosce daemones eosdem esse, ac ethnicorum deos, variis Lactantius probat argumentis, atque eo potissimum, quod illi necromantiae artibus evocati, de se, et de Deo respondebant quidem, sed non aliunde, quam ab inferis, ubi Christus biduo tantum fuit.
 
 
-[0843B] {#pl.6.0843b}
+[843B] {#pl.6.843b}
 Trismegistus autem plura locutus est de illo, et Deo Patre ejus, quem agnoscere, et cui servire omnino tenemur (cap. 28) . Atque inde religio, id est, a pietatis vinculo, quo religati sumus, non a religendo, uti opinabatur Cicero, nomen sortita est. At sicut religio veri Dei, sic superstitio, quae a voce superstes nomenclationem habet, falsorum deorum impius est cultus.
 Post haec docet Lactantius Christum, Dei Filium, unum et ejusdem cum summo Patre suo substantiae esse Deum (cap. 29) . Ab illo siquidem tamquam a fonte rivus, et radius a sole procedit, nec potest ab eo separari. Quod quidem quibusdam exemplis explicatum, duplici confirmat Isaiae testimonio. Ex quibus concludit summum Patrem Deum cum Filio colendum.
 
 
-[0843C] {#pl.6.0843c}
+[843C] {#pl.6.843c}
 Veram autem hanc doctrinam non solum infensissimi christianae religionis inimici gentiles atque Judaei impugnabant; sed haeretici quoque, uti praedictum fuerat, labefactare nitebantur (cap. 30) . Quidam etenim ex his, qui lubrica fide, erroribusque suis fecerunt ecclesiasticae unitatis dissidium, augendis opibus et honori studebant, maximumque affectabant sacerdotium; vel credebant aut esse incongruum, aut fieri neutiquam posse; ut Deus carne humana indueretur, vel falsorum tandem prophetarum vaticinatione decepti sunt. Singulos autem haeresum auctores, ut ab iis diligentius caveamus, nominibus suis Lactantius appellat, palamque facit quae vera sit catholica Ecclesia. Spondet denique se contra omnes haereticos peculiari in opere disputaturum, nobisque hujus et sequentis libri argumentum proponit.
 
 ### ARTICULUS V. Analysis libri quinti.
 
 
-[0843D] {#pl.6.0843d}
+[843D] {#pl.6.843d}
 ARTICULUS V. Analysis libri quinti.
 In hujus libri prologo Lactantius declarat nullum sibi esse dubium, quin homines inepte religiosi, vix lecto fortasse ejus aliorumque principio, illos statim projiciant et exsecrentur, (cap. 1) . Ab his tamen humanitatis jure postulat, ut eos prius legant, quam condemnent. Sed fatetur se hoc ab illis non impetraturum, qui christianos, inaudita causa, quibuslibet suppliciis excarnificatos trucidabant. Sperat tamen se non omnem prorsus operam perditurum. Nutantes enimvero christianos confirmabit, aut saltem gaudebit se in veritatis luce versari. Neque etiam omnino desperandum fore ominatur, ut orationis dulcedo et suavitas mentes sanas ad ipsum audiendum alliciat. Ethnici siquidem sacris nostris scriptoribus ob rudem impolitumque loquendi modum non crediderunt. Sapientia itaque et christianae religionis veritas idoneis praeconibus cum indigeat, nec qui hactenus ad eam tuendam, uti Minucius Felix, Tertullianus, et Cyprianus se contulere, ejus suffecerint defensioni, plures idcirco ausi sunt contra ignotam sibi veritatem scribere.
 
 
-[0844B] {#pl.6.0844b}
+[844B] {#pl.6.844b}
 Duos autem ex illis eosque sibi notissimos ac coaevos memorat, quorum alter philosophi officium professus, disputationes suas corruptissimis moribus destruxit (cap. 2) . Tribus vero in libris, quos contra religionem christianam evomuit, tam in propugnando deorum cultu, quam in nostra religione impugnanda, vanus apparuit, ineptus, et ridiculus. Alter autem e numero judicum, atque in primis faciendae persecutionis auctor, duos composuit libellos, graeco φιλαληθεῖς nomine inscriptos, quibus nisus est demonstrare sacram Scripturam sibi esse contrariam; Paulum et Petrum aliosque Christi discipulos fuisse piscatores, rudes, indoctos, et fallaciarum disseminatores; Christum a Judaeis fugatum, ac collecta nongentorum hominum manu, furta fecisse et latrocinia; ab Apollonio vel paria vel majora, quam ab illo, edita miracula; ac tandem hunc Apollonium qui divinitatem sibi non arrogavit, Christo fuisse modestiorem (cap. 3) . Sed his omnibus tam invicte quam breviter infirmatis funditusque eversis, nos auctor noster admonet se impiis sacrilegorum horumce Scriptorum divulgatis commentationibus stimulatum, manum his admovisse libris conscribendis, in quibus christianae religionis veritatem plenius et uberius, quam Tertullianus in Apologetico, ac Cyprianus in sua ad Demetrianum oratione, tuebitur et demonstrabit (cap. 4) . Suo autem si hortatu et exemplo praemonstratam viam docti homines inierint, non dubitat, quin brevi tempore pravae religiones evanescant, solaque supersit christiana religio.
 
 
-[0844D] {#pl.6.0844d}
+[844D] {#pl.6.844d}
 Finita hac praefatione, venit ad propositam de justitia disputationem (cap. 5) . Summa vero, inquit ille, virtus aut virtutis fons est haec justitia, quam poetae et philosophi frustra quaesitam finxerunt e terris migrasse in coelum. Saturno siquidem regnante, cultus veri Dei, pax summa, et temperantia ubique regnabant. At Jupiter postquam regnum eidem Saturno patri suo eripuit, terrore insolentissimae potestatis homines a Deo abduxit, ut ipsum adorarent (cap. 6) . Tum vero sublatus est veri Dei cultus, et ignorantia, caecitas, error, vitium, avaritia, idololatria, malaque omnia postea ita inundaverunt, ut nullum amplius exstiterit justitiae vestigium. Verum Deus indulgentissimus suum, ultimo appropinquante tempore, misit nuntium, qui hancce justitiam, quae ipsa Dei unici pia et religiosa cultora est, ad nos tandem reduxit (cap. 7) .
 
 
-[0845A] {#pl.6.0845a}
+[845A] {#pl.6.845a}
 Cur ergo, inquies, illam non omnibus pariter dedit? Quamvis Lactantius huic quaestioni jam fecisset satis, rursus tamen respondet Deum non exclusisse penitus mala, eaque permisisse, ut virtus suum, sine quo constare nequit, adversarium haberet, ac christianorum fides et constantia exerceretur. Falluntur ergo, qui putabant a mundo abesse justitiam. Ante eorum enim oculos erat, et ab omnibus facile suscipi potest, si verum Deum colere et praecepta illius implere voluerint. Si rite enim observarentur, nulla plane forent bella, nullae dissensiones, insidiae, fraudes, rapinae, nulla stupra, adulteria, aliaque crimina; nullus esset extra generandi cupiditatem concubitus, ac per totum terrarum orbem mansuetudo, pietas, pax, innocentia, aequitas, temperantia, fides vigerent. Universa siquidem mala impius deorum cultus secum invexit (cap. 8) .
 
 
-[0845B] {#pl.6.0845b}
+[845B] {#pl.6.845b}
 Nulla igitur apud falsorum deorum cultores poterat esse justitia, quippe qui innocentes christianos, atque ut ipsi fatebantur, justorum imitatores, quibuscumque horrendis suppliciis vexando, et occidendo, belluas feritate superabant (cap. 9) . Tantam autem crudelitatem, tantumque odium pepererat veritas, christianorumque pietas, et sanctimonia, quibus solent malorum hominum scelera argui et condemnari. Tam pii enimvero erant christiani, quam impii gentiles, uti auctor noster longa scelerum et criminum, in quibus hi quotidie volutabantur, enumeratione, atque Senecae et Lucilii testimonio convincit. Quid vero, quod Aeneae exemplo ostendit tum etiam eos esse maxime impios, cum vellent pii omnibus videri (cap. 10) .
 
 
-[0845C] {#pl.6.0845c}
+[845C] {#pl.6.845c}
 Pro impietatis itaque merito gravioribus saepe vexabantur malis, quae illi fortunae perperam tribuebant. Offenso etenim vero Deo, poenas hi aliique, qui apud illos religiosi et natura boni videbantur, jure meritissimo solverunt. Jovem namque colebant, et Venerem, aliosque deos detestandis infames sceleribus. Quae quidem omnia ut eorum cultores possent impune imitari, in theatris repraesentare non erubescebant.
 
 
-[0845D] {#pl.6.0845d}
+[845D] {#pl.6.845d}
 Itaque ea fuit illorum impietas, et crudelitas, ut immanissimam, dictuque plane horrendam, quam Lactantius graphice depingit, in christianos commoverint persecutionem (cap. 11) . Quin etiam sceleratissimi homines sacrilegas et a Domitio collectas leges condiderunt; ut scirent omnes quibus poenis christianos multari oporteret. Sed hos imitari debebant ethnici, si sapientes fuissent, si vero stulti, illos spernere et irridere, vel suam illis relinquere stultitiam (cap. 12) . Quis enimvero, nisi stultissimus, stulto invideat? At iidem ethnici cum in christianos tam crudeliter saeviunt, fatentur quidem illos non esse stultos, sed metuunt ne, invalescente in dies illorum justitia, ipsi cum diis suis narinosis deserantur. Et certe christianorum numerus nec tormentis, nec morte imminutus, semper crescebat (cap. 13) . Quis autem non virorum tantum, sed mulierum etiam et puerorum invictam ubique gentium in immanissimis et horrendis suppliciis patientiam, auctumque semper eorum numerum considerando, confestim non intelligebat et illos minime stultos, et veram esse eorum religionem?
 
 
-[0846A] {#pl.6.0846a}
+[846A] {#pl.6.846a}
 Nec sibi objici Lactantius patitur quosdam cessisse suppliciis. Data enimvero sibi facultate, et Ecclesiis pace, ad christianam professionem protinus rediere, et acta peccati poenitentia, firmior facta est eorum fides. Nostri porro martyres illatam sibi immanissimis cruciatibus mortem cum facillime vitare possent, eam longe gloriosius, quam Mutius et Regulus, sponte sua oppetierunt. In iss itaque martyribus vera, quae ab Horatio et Seneca laudatur, virtus et sapientia, quemadmodum mera, ut canunt Sibyllae, in gentililibus, fictitios deos colentibus, impietas et stultitia fuit.
 
 
-[0846B] {#pl.6.0846b}
+[846B] {#pl.6.846b}
 Cur vero christianos tametsi sapientes, ab ethnicis stulti dicerentur, hanc Lactantius reddit rationem, quia justitia quamdam prae se fert stultitiae speciem (cap. 14) . Sed antequam id ille Carneadis Academici, ab Cicerone et Lucilio plurimum laudati, duplici pro justitia, et contra justitiam oratione ostendat, manifestum nobis utique facit duas justitiae esse partes pietatem et aequitatem. Pietas autem est Dei cognitio et cultus. Aequitas vero seu aequabilitas, omnes homines aequos et pares facit. Atqui ethnici Deum verum neque cognoscunt neque venerantur. Apud ipsos quoque erant pauperes et divites, ac diversae omnino hominum conditiones, sicut et diversi honorum dignitatumque gradus. Nulla igitur apud illos fuit pietas et aequitas, ac proinde nulla justitia. Omnes vero christiani verum Deum colunt, ac quamvis corporum conditione diversi, spiritu nihilominus, et sincera animi demissione, seu humilitate, rerumque humanarum contemptu, opum atque utilitatum communicatione, pares erant et aequales (cap. 15) . Tum deinde orationis a Carneade contra justitiam, quam philosophi nec invenire nec defendere potuerunt, habitae hanc summam exhibet (cap. 16) . In ea Carneades justitiam in civilem et naturalem divisit. Utramque vero subvertere eo conatus est, quod civilis sit quidem sapientia, sed justitia non sit, naturalis autem sit justitia, sed non sapientia. Plurima enim, inquiebat ille, quae sapienter acta videbantur, injusta plane crant, uti patet exemplo hominis, qui vel venalis domus celat vitia, vel ut vitae suae consulat, tabulam alteri secum naufragium facienti, vel equum alteri secum in communi certamine ab hostibus vulnerato cripit. Verum tota haec Carneadis oratio, cui doctiores ethnici respondere non poterant, ab auctore nostro firmis rationibus, dataque vera sapientiae et stultitiae definitione confutatur, penitusque destruitur (cap. 17) .
 
 
-[0847A] {#pl.6.0847a}
+[847A] {#pl.6.847a}
 Altera Carneades pro justitia oratione probare nititur ideo eam ab hominibus coli, et comparari, quia honor est debita virtuti merces (cap. 18) . Sed hanc quoque orationem refellit Lactantius, quia Academicus ille homo sibi absurde contradixit, nec compertum habuit quod sit virtutis praemium. Ab solo siquidem illud dari potest Deo vero, qui voluit virtutem sub stultitiae specie esse celatam. Nec minus clare auctor noster ostendit ab ethnicis dementibus christianos in stultorum numero propterea censeri, quod torqueri et interfici mallent, quam tribus digitis thura falsis diis incendere.
 Inexpiabilis autem facinoris reos esse probat, qui hujuscemodi diis, sive potius daemonibus, quorum nec originem nec nomen noverant, impie servientes, Deum verum ab aliis coli non patiuntur (cap. 19) . Prius siquidem quam christianis vim inferrent, probare utique debebant, qui qualesve sint eorum dii, quo cultu honorandi, et utrum illorum providentia mundus regatur. Religio enim cogi, inquit, non potest: non vi et armis, non scelere et saevitia, non cruciatibus et caede, sed invictis rationum momentis, patientia et spontanea morte defendi persuaderique debet. Voluntaria autem idcirco est, quia Deus nec amat nisi amantem, nec audit, nisi ex animo precantem. Atqui ethnicorum religio tota est in ritibus externis, quibus falsos deos, christianorum vero tota in animo, quo verum Deum adorant ac precantur.
 
 
-[0847B] {#pl.6.0847b}
+[847B] {#pl.6.847b}
 Qui ergo deos non colit nullam illis facit injuriam, aut si quam faciat, haec ab ipsismet diis, non vero ab aliis propulsanda erat (cap. 20) . Neque etiam christianos ad sacrificia illis facienda cogere ulli licebat. Exsecratio namque est, non sacrificium, quod ab invito extorquetur: nec illud aut volentibus diis, aut christianis nolentibus prodesse poterat.
 
 
-[0847C] {#pl.6.0847c}
+[847C] {#pl.6.847c}
 At objiciebant ethnici puniendos esse, qui religionem evertunt. Sed christiani, reponit Lactantius, eam minus destruebant, quam Aegyptii, qui bestias et dictu pudenda venerabantur; quam alii ethnici, qui deos suos in templis adorabant, et deridebant in theatris: quam philosophi, qui docebant aut nullos esse deos, aut omnia sua sponte vel fortuitu fieri: quam alii tandem, qui venditabant deos de terrenis rebus nullam habere curam, nec unquam ira aut gratia commoveri, nec ab ullo homine timendos. Verum insani revera gentiles, et furore a daemonibus inspirato excaecati christianos, fictis diis sacrificare recusantes, quibuslibet atrocissimis suppliciis enecabant (cap. 21) .
 
 
-[0847D] {#pl.6.0847d}
+[847D] {#pl.6.847d}
 Verum hi ab iisdem christianis sciscitabantur cur illorum Deus patiatur suos cultores non solum cruciari, sed pauperes esse, miseros et inhonoratos (cap. 22) . Sed huic quaestioni facile respondet Lactantius. Proposita etenim patientiae, quam virtutem maximam esse negare nemo potest, definitione, evidentissime ostendit haec a Deo permitti; quia non ad fragilia corporis, sed ad perpetua animi bona respiciendum est. Deinde Deus sinit christianos his adversis tentari, ne rebus prosperis corrumpantur, ut illorum probet fidem ac devotionem, ut eorum numerus augeatur, et plurimi relicto tandem deorum cultu, illorum sequantur exemplum. Neque tamen tyranni, qui in illos tanta inhumanitate saeviebant, id ferent impune, sed in extremo judicio punientur. Recte ergo hinc concludit dandam ab omnibus hominibus justitiae, patientiae, aliisque virtutibus operam; ut finito hujus vitae decursu, aeternam mercedem accipiant.
 
 ### ARTICULUS VI. Analysis libri sexti.
 
 
-[0848A] {#pl.6.0848a}
+[848A] {#pl.6.848a}
 ARTICULUS VI. Analysis libri sexti.
 Docet in hoc libro Lactantius quo ritu, quove sacrificio Deum coli oporteat, ac quis sit verus in quo summa rerum consistit, Dei cultus (cap. 1) . Nullus autem, inquit, alius hic est, nisi innocentia, quam solam Deus ab homine desiderat. Tota itaque via ethnicos errasse demonstrat, qui deos suos hostiis, sacrificiis, libationibus, aliisque externis ritibus, tamquam iis indigerent, colendos censebant (cap. 2) . Verus etenim Dei cultus est, quo mens colentis se ipsam illi immaculatam hostiam sistit. Quomodo autem id praestandum sit, deinceps a se auctor noster dicit esse patefaciendum, ut ad justitiam, qua, teste Cicerone, nihil melius, homines erudiantur. Primo autem docet duas esse humanae vitae vias, quarum una virtutis est, et ducit ad coelum; altera vitiorum, et ad inferos deprimit (cap. 3) . Nobis autem enucleate explicat quam incogniti philosophis, poetisque fuerint utriusque viae exitus, quantumque illi in utraque explicanda a christianis dissideant. Dehinc ostendit tam planam, facilem et jucundam esse vitiorum viam, quam virtutum iter difficile, spinosum et asperum; sed finem illius sempiternam esse poenam, et hujus beatam immortalitatem (cap. 4) . Nam haec aeterna felicitas maximis tantum laboribus, in hac vita constanter toleratis, conceditur. Quapropter Deus voluit communem hominibus esse adversarium, qui eis omni dolo et arte insidietur, coneturque illos ad peccatum allicere atque avocare a recta virtutum semita.
 
 
-[0848C] {#pl.6.0848c}
+[848C] {#pl.6.848c}
 Ad singulas autem virtutes exponendas priusquam ille veniat, rejicit ac refellit datas a poeta Lucilio virtutis descriptiones, ex quibus Cicero vivendi officia, suis in libris explicata, traxerat (cap. 5 et 6) . Planum dehinc facit virtutem praecise positam non esse, uti putabant, in boni et mali scientia, vel in augenda re familiari, vel opibus quaerendis, vel pretio divitiis persolvendo; aut bonorum malorumve defensione, aut commodis patriae parandis. Lucilium porro aliosque in tradendis virtutis definitionibus ideo deceptos esse colligit; quia cum nemo, nisi a Deo cruditus, quae vera sit virtus, scire queat, hi umbram tantum et imagines ejus consectati sunt (cap. 7) . Huc accedit, quod falsa virtutis et sapientiae specie delusi, non animadverterunt varios vitiorum et inferni tramites, quibus diabolus homines pro sua cujusque animi propensione ad perniciem inducit ac pertrahit. Neque etiam magis compertum ipsis fuit unicam esse virtutis et veritatis semitam, cultum videlicet veri Dei, quo solo in salutis portum penetrare possumus.
 
 
-[0849A] {#pl.6.0849a}
+[849A] {#pl.6.849a}
 Tum docet Lactantius suscipiendam esse Dei legem, mirum in modum a Cicerone laudatam, sed cujus ille nunquam agnovit praecepta (cap. 8) . Illorum primum, caputque est Deum nosse, colere, eique obtemperare soli. Quamobrem illius ignoratio summum est malum. Jus vero civile, aliasque peculiares gentium leges utilitas invenit (cap. 9) . Qui eas igitur divinae legis ignarus sequitur, is justus fieri non potest. Quorum etiam, uti Cimonis, quaecumque virtutes, naturali ingenio, et sine cognitione veri Dei comparatae videntur, horum supervacua sunt et inania bona opera, ac similia humano corpori capite carenti. Vera itaque pietate caret quisquis Deum non agnovit, omnesque ejus, quae bonae apparent, actiones in mortifera et tenebrarum via inveniuntur. Qui autem Deum agnoscit, et vivit injuste, hic tamquam animal quoddam vitiosum, ac debile est, sed potest sanari. Ut perfecte autem sanus homo juste vivat, huic cognitio Dei, sicut corpori caput, et virtutes, ut eidem corpori membra plane necessaria sunt. Primum ergo justitiae officium, in quo salus hominis et summa rerum versatur, est verum Deum agnoscere, et illum debito cultu prosequi, semper ei parere, devotissime servire, et in illo promerendo omnem collocare operam.
 
 
-[0849B] {#pl.6.0849b}
+[849B] {#pl.6.849b}
 Sicut autem primum justitiae officium est conjungi cum Deo, et hoc vocatur religio: ita secundum est cum homine consociari, et illud appellatur misericordia vel humanitas (cap. 20) . Propria vero justorum haec virtus continet vitae communis societatem. Deus enim homines ideo inermes creavit, instruxitque sapientia, ut sese invicem diligant, ac mutuis officiis tueantur. Quocirca tollendae sunt, uti Deus jubet, inimicitiae, et aliis semper benefaciendum. Plautum itaque et Ciceronem recte Lactantius castigat, qui opem negabant egentibus ferendam, et alios refellit misericordiae osores, qui nolebant hominem alteri etiam mox perituro succurrere (cap. 11) . Cicero tamen postmodum poenitentia quasi actus, confessus est idoneis hominibus indigentibus de re familiari aliquid impertiendum. Sed hunc confutat Lactantius, quia idoneorum nomine homines intelligit, qui possint gratiam referre. Fatetur quidem melius esse largiri tribulibus suis, sed contendit verum misericordiae et largitionis officium esse egentes et inutiles alere, aliisque in necessitate opitulari, sed sine ulla spe aut humanae gloriae aucupandae, aut foenoris ullius recipiendi. Bene enimvero alteri facientes, mercedem a solo Deo exspectare debent.
 
 
-[0849D] {#pl.6.0849d}
+[849D] {#pl.6.849d}
 Dehinc auctor noster contra eumdem Ciceronem disputat de hospitalitate, de redemptione captivorum, de pupillorum, viduarum et aliorum auxilio destitutorum defensione, de cura aegrorum ac de peregrinorum et pauperum sepultura: quod quidem ultimum misericordiae officium ab ethnicis praetermissum fuerat (cap. 12) .
 
 
-[0850A] {#pl.6.0850a}
+[850A] {#pl.6.850a}
 Tum variis ille rationibus ethnicos redarguit, qui objiciebant his pietatis et misericordiae officiis una die exhauriri unius hominis patrimonium. Variis siquidem rationibus evincit non timendam hujusmodi paupertatem, atque ea saltem, quae superfluunt, eroganda.
 Magnam autem docet esse mercedem misericordiae, ob quam Deus homini pollicetur, si tamen non peccandi deinceps propositum adsit, omnia se peccata remissurum (cap. 13) . Neque ulli fas est animum praetexere nullius peccati conscium. Nam praeterquam quod is inde majorem justitiae operam impendere deberet, nullus profecto est ab omni prorsus cujuslibet peccati labe vacuus et purus. In sola porro justitia, qua qui eget, pauper est, collocandae divitiae. Et vero si ethnici in fabricandis exornandisque deorum simulacris opes consumunt, quanto aequius est illas hominibus egenis, qui viva ac spirantia sunt Dei simulacra, liberaliter impertiri.
 
 
-[0850B] {#pl.6.0850b}
+[850B] {#pl.6.850b}
 Post haec Lactantius insectatur impugnatque Stoicos, qui misericordiam, omnesque alios animi affectus ab homine tollendos esse opinabantur (cap. 13 et 14) . Perspicue autem ostendit singulos mutis animalibus singulis, et universos homini a natura insitos esse, hancque Stoicorum opinionem recidere in errorem Peripateticorum qui vitia, quoniam, uti inquiebant, tolli non possunt, medietate temperanda esse somniaverant (cap. 15 et 16) . Nam contendit ille nec immerito fugienda vitia etiam mediocria. Ad haec vero, in maximis quemadmodum in minimis affectibus potest esse vitium et virtus. Praeterea nec morbus, nec vitium est ira, libidine et cupiditate moveri, sed esse iracundum, libidinosum et cupidum. (cap. 17.) Quin etiam metus aliquando summa fortitudo est. Nonne enim Dei timor invictos in horrendis crudelissimisque cruciatibus ac ipsa morte facit. Non evellendus ergo timor, ut stoici, neque moderandus, sicut Peripatetici arbitrabantur, sed in veram viam dirigendus. Similiter cupiditas vitium non est, si non terrena, sed coelestia concupiscamus. Stoicos itaque rursus refellit, qui haec non cupiditate, sed voluntate fieri, et homines, ad immobilem mentis stuporem sive ἀπάθειαν deduci posse garriebant. Nam vis et ratio animi est in motu, ac sicut cogitatio est mentis agitatio, ac vita actuosa, ita mors est quieta. Sed illorum error inde ortus erat, quod ignoraverint praescriptos virtutis limites. Non virtus quippe est mortem more philosophorum quorumdam contemnere, sed eam constanter sustinere, cum aliqui ad Deum relinquendum, aut veram fidem prodendam, adigere nos volunt. Ciceronis autem ac Senecae testimonio id Lactantius asserit et corroborat.
 
 
-[0850D] {#pl.6.0850d}
+[850D] {#pl.6.850d}
 Redit inde ad explicanda alia Dei praecepta, quibus prohibetur, ne quis fragilem boni operis gloriam captet, vel mentiatur, vel accipiat creditae pecuniae usuram, aut aliquod a paupere munus, aut maledicenti nisi benedicendo respondeat; aut culpa sua alium hominem faciat sibi inimicum, aut injuriam ulli faciat, aut illatam ferat impatienter (cap. 18) . Ibi autem Cicero recte corripitur, qui decernit poenas ab eo, qui nos lacessivit, posse merito jure reposci. Qui enim poenas a laedente repetit, jam victus est. Ad haec vero Deus prohibet, ne sol super iram nostram occidat. Nec immerito Cicero Caesarem in hoc potissimum laudat, quod nihil nisi injuriarum soleret oblivisci.
 
 
-[0851A] {#pl.6.0851a}
+[851A] {#pl.6.851a}
 In Peripateticos ibi auctor noster adhuc recidit, eosque propterea inscitiae condemnat, quia docebant iram esse virtutis fomitem, qua fortius adversus hostes dimicetur (cap. 19) . Ira enimvero, cupiditas, et libido, unde fictae a poetis tres furiae, hominem in omnia peccata praecipitem agunt; nisi earum limites a Deo constituti recte serventur. At sicuti gentiles eos praetergressi sunt, sic qui intra illos se continet is patiens est, fortis et justus.
 
 
-[0851B] {#pl.6.0851b}
+[851B] {#pl.6.851b}
 Gradum inde facit ad quinque corporeorum sensuum voluptates, quae coerceri debent, aut quemadmodum animi affectus, ad rectam rationem revocari (cap. 20) . In belluis autem unam tantummodo, quae ad generandum pertinet, esse arbitratur; infinitas vero in homine sed virtute comprimendas. Una ex iis est oculorum, quam nonnulli philosophi jure merito proscribunt, nisi publica probarent spectacula, iisque delectarentur. Ludos vero circenses, ac nominatim spectacula gladiatorum vetita esse docet generali Dei lege, qua quodlibet homicidium facere, aut videre, aut filios recenter natos exponere omnibus omnino interdicitur. Nec minori severitate improbat comoedias, tragoedias, venationes Saturno dicatas, scenicos ludos Libero, memoratos circenses Neptuno consecratos, caeterasque ejuscemodi ludorum celebrationes.
 
 
-[0851C] {#pl.6.0851c}
+[851C] {#pl.6.851c}
 Neque etiam minus, inquit, vitiosa est aurium voluptas, quae ex suavitate vocis, sermonis et cantus maxime in scena et theatro percipitur (cap. 21) . Eam sane ob causam voluit Deus divinas scripturas simplici sermone conscribi. Si cui autem homini voluptati sint cantus et carmina, huic, ait Lactantius laudes Dei canere et audire debet esse jucundum.
 Gustatus autem et odoratus oblectamenta similiter cavenda sunt (cap. 22) . Turpe siquidem bono sapientique viro est, si ventri et gulae serviat, aut floribus incedat coronatus. Voluptatum praeterea illecebrae arma diabolo subministrant, quibus titillat animas, earumque virtutem expugnare conatur.
 
 
-[0851D] {#pl.6.0851d}
+[851D] {#pl.6.851d}
 Fatetur quidem Lactantius voluptatem tactus esse totius corporis sensum: sed de sola libidine disserit (cap. 23) . Quamvis autem haec in hominibus longe major et ardentior, quam in caeteris animantibus sit; eam tamen diabolus variis modis, ac maxime lupanaribus, palam et impune constitutis, acuit et inflammat. Contra ejus itaque impetus maxima virtute armari debemus. At si quis ejus affectus fraenare non possit, illam intra legitimi thori contineat praescriptum. Nulli enim viro plures mulieres, neque ulli mulieri plures viros ullo plane modo simul habere licet. Ab utroque autem conjuge servanda est conjugii fides, ac nefas omnibus legitima illius voluptate uti, nisi suscipiendae sobolis causa. Vitandum itaque non tantum omne adulterium, sed prava cogitatio, ita ut nullus alienam mulierem videndo, illam animo concupiscat. Neque objiciendum difficile esse fraenos injicere voluptati. Plurimi etenim, ait auctor noster, beatam et incorruptam corporis integritatem retinuerunt. At hoc continentiae genus, quod Deus non praecipit, sed dumtaxat consulit, est virtutis tamquam consummatio, qua homo ipsi Deo fit similis.
 
 
-[0852A] {#pl.6.0852a}
+[852A] {#pl.6.852a}
 Si quis porro libidine, cupiditate, aut alio quovis modo peccaverit, non desperanda peccati venia, quam Deus sincere vereque poenitenti concedit. Nec est sane quod quis sibi de peccato occulto blandiatur. Nam nihil, uti ibi Lactantius variis Senecae Ciceronisque verbis confirmat, est Deo absconditum. Omni itaque peccati labe expurganda est conscientia, illique soli aperienda, qui eam sanare potest (cap. 24 et 25) .
 
 
-[0852B] {#pl.6.0852b}
+[852B] {#pl.6.852b}
 Quisquis autem virtute omni praeditus, Dei praeceptis paret et obedit, hic verus illius cultor est, ac vere illi sacrificat. Non enim Deus verbenas, fibras, cespitem, ebur, aut ullum texturae ac picturae opus, non immolationes, et sanguinem pecudum, non magnifica templa exigit, sed puram mentem, castam innocentemque vitam, laudes, hymnos et gratiarum actiones, quae, uti Trismegistus memorat, vera dona sunt, et sacrificia, quae Deus ab homine, ad justitiam, sicut ait Tullius, nato postulat. Hac porro justitia et virtute constat verus Dei cultus, veraque religio. Caeterum ab omnibus misericordia Dei imploranda est, petenda venia peccatorum, et ipse Deus in corde nostro consecrandus.
 
 ### ARTICULUS VII. Analysis libri septimi.
 
 
-[0852C] {#pl.6.0852c}
+[852C] {#pl.6.852c}
 ARTICULUS VII. Analysis libri septimi.
 Hujus libri initio Lactantius palam declarat instituendam a se disputationem de divino perpetuae felicitatis praemio, quod variis sacrarum Scripturarum testimoniis, et argumentis probabilibus se demonstraturum esse confidit (cap. 1) . Sed antea probandum esse putavit quam ob causam factus sit mundus, ac refellendam opinionem Platonis, qui eum semper mansurum, et Aristotelis, qui semper fuisse, ac semper futurum praedicavit. Veriorem quidem esse existimat sententiam Epicuri, qui auctore Democrito, mundum et ortum esse, et periturum asseverat. Sed nec ille, nec alii, inquit, philosophi veritatem leviter odorati, rationem reddere potuerunt cur mundus resolvetur. Quin etiam hi vitiis et cupiditatibus irretiti, ea numquam vera esse intellexerunt, quae a christianis traduntur.
 
 
-[0852D] {#pl.6.0852d}
+[852D] {#pl.6.852d}
 Tot vero tantorumque errorum praecipua procul dubio origo fonsque fuit, quod propriis ingenii viribus ea comprehendere voluerint, quae ab homine, nisi a Deo edoctus fuerit, non possunt intelligi (cap. 2) . Stoicos vero nominatim corripit, qui modo naturam dividebant in duas partes, efficientem et effectam, quarum una non possit esse sine altera: modo asserebant Deum esse mentem mundi, et mundum Dei corpus (cap. 3) . Plato quidem eis praeiverat, qui docuit mundum a Deo factum, et ejus providentia gubernari: sed is non explicat cur et cujus gratia factus sit. Stoici vero praedicabant illum esse conditum hominum causa. Verum Epicurus hanc opinionem rejecit, asseruitque illum ortum sponte sua, ac fortuito atomorum concursu. Sed se nescire fatebatur quam factus sit ob causam. Omnes itaque errores illos auctor noster impugnat et destruit (cap. 4) . Variis autem rationibus demonstrat mundum creatum a Deo fuisse, non quidem propter illum ipsum, neque propter se, qui eum creavit, et sine illo esse potest, sed animantium causa, et animantes propter hominem. Cur ergo, inquiebant philosophi et cum eis Cicero, creata est pestiferarum bestiarum et natricum tanta multitudo? Respondet Lactantius homini sapientia praedito bona et mala esse proposita, ut haec vitaret, et illis uteretur. Quam quidem responsionem postquam Asclepiadis testimonio corroboravit, docet utique propter ipsummet Deum creatum fuisse hominem, ut opera ejus intelligat, miretur, praedicet et illum tamquam verum patrem suum colat ac veneretur (cap. 5) . Atque hinc facile satisfacit Epicuro perperam roganti quae ex hominis creatione Deo utilitas.
 
 
-[0853B] {#pl.6.0853b}
+[853B] {#pl.6.853b}
 Urgebat vero impius ille philosophus hominem, si haec vera sint, non debuisse mortalem, et tot morbis obnoxium creari. At priusquam Lactantius tam frivolae argumentationi, jam in superioribus libris eversae respondeat, rursus mundi creationem breviter exponit, aitque hominem post caeteras omnes creaturas mortalem conditum; ut infinita vis, sive multitudo gigneretur animarum, et ipse homo laborum malorumque tolerantia summum immortalitatis bonum, non naturae, sed virtuti tribuendum consequatur. Mortalis itaque primum nascitur, et postea fit immortalis, et immortali felicitate donabitur, si tamen justitiam, veri Dei cultu contentam, et coelesti lavacro acceptam, spretis terrestribus bonis, ac sanctis operibus sartam tectam et integram servaverit.
 
 
-[0853C] {#pl.6.0853c}
+[853C] {#pl.6.853c}
 Errant igitur, qui plures deos colunt, garriuntque mundum nulla ratione, sed voluptatis nostrae causa factum, nulla Dei providentia administrari, et animam hominis cum corpore interituram (cap. 6) .
 
 
-[0853D] {#pl.6.0853d}
+[853D] {#pl.6.853d}
 Quamvis autem coelestis hujus doctrinae summam non intellexerint philosophi gentiles; nulla tamen eorum fuit secta, quae veri aliquid non viderit; sed quod ejus fautores vitio suo, et studio contradicendi corrupisse convincuntur (cap. 7) . Plato enimvero recte mundum a Deo, alii pessime sponte sua vel ex atomis factum dixerunt. Recte stoici illum hominis causa creatum praedicabant; Democritus pessime homines nulla ratione, nulloque auctore, instar vermiculorum ex terra effossos putavit. Recte Aristoteles asseruit hominem ad virtutem, pessime Aristarchus ad voluptatem capessendam natum. Recte Zenon docuit esse inferos, pessime Epicurus id tanquam poetarum figmentum repudiavit.
 
 
-[0854A] {#pl.6.0854a}
+[854A] {#pl.6.854a}
 Ad probandam dehinc animae humanae immortalitatem Lactantius accedit. Eam autem Plato inde demonstrat, quia illa per se ipsam sentit, et semper movetur (cap. 8) . Ne vero eamdem immortalitatem mutis animalibus daret, huic perpetuo, quem homo per se habet, motui optime adjecit sapientiam. In eadem sententia fuerunt et Pythagoras, et Pherecydes, quam frustra Dicaearchus, Democritus, Epicurus, atque etiam Cicero dubiam et incertam facere conati sunt.
 Nec objiciendum est animam post corporis mortem non videri amplius. Nam vox, ventus, odor, et ipsemet Deus, etsi sub oculos nostros non cadant, mentis tamen nostrae acie, atque ex eorum effectibus cernuntur. Quapropter nemo urgere debebat intellectu esse difficile quomodo anima sine corporeis organis sensum retinere possit. Non enim facilius intelligitur quomodo Deus vigeat sine corpore. Quid vero quod ethnici credere utique cogebantur deos suos exsistere, tametsi eos corporis expertes esse praedicarent (cap. 9) .
 
 
-[0854B] {#pl.6.0854b}
+[854B] {#pl.6.854b}
 Aliis vero argumentis Lactantius immortalitatem animae demonstrat. Ac primo quidem quia nullum est aliud praeter hominem animal, quod teneat Dei notitiam, cultum et religionem. Secundo, quia homo igne, qui coeleste atque lucis et vitae elementum est, solus ex animalibus utitur. Tertio, quia virtus, inquit, soli homini data, magno argumento est immortales esse animas. Ea enim virtute homo dulces et jucundas hujus vitae voluptates contemnit, immo adversus illas usque ad mortem pugnat. At hujus pugnae et victoriae debetur, et a Deo dabitur aliquod praemium, quod aliud esse nequit, nisi beata post hanc vitam immortalitas.
 
 
-[0854C] {#pl.6.0854c}
+[854C] {#pl.6.854c}
 Quarto, vitia, et quae ex eis percipitur voluptas, finem accipiunt, virtus vero perpetua esse debet (cap. 10) . Ergo ejus merces, et humanus animus, qui illam solus inter animantes cupit, debet, uti ait Cicero, esse immortalis. Quinto, qui virtutem et justitiam sequuntur, quia in hac corporali vita plerumque miseri sunt, debent in altera, sicut ipse Deus, qui aeterna bona tribuit, esse in aeternum beati. Sexto, sicut corporis opera caduca et mortalia sunt; ita animi aeterna esse debent, quemadmodum ingeniorum ac praeclare actorum monimenta sempiterna esse nemo non videt (cap. 11) . Septimo, corpus nihil penitus, nisi temporale aliquid, anima vero multa nec corporea, nec fragilia, sed aeterna desiderat. At non frustra illi insitum est hoc desiderium. Ergo aeterna esse debet. Denique visui ac tactui corpus subjacet, anima autem non potest aut tangi aut videri. Ergo sicut illud mortale, ita haec immortalis est.
 
 
-[0854D] {#pl.6.0854d}
+[854D] {#pl.6.854d}
 Posthaec Lactantius opposita Lucretii argumenta infirmat, planeque diluit (cap. 12) . Objiciebat enim ille: Anima cum corpore nascitur: ergo cum illo in tereat necesse est. Fatetur quidem Lactantius nasci corpus, utpote solidum, terrenaque concretione formatum: sed contendit animam, quae tenuissima est, nec ullum sub corporis sensum cadit, a coelesti subtilitate, ut alibi ipse Lucretius cecinit, deduci, sive a Deo creari. Falsum vero est corpus interire simul atque discedit anima. Per multos etenim dies postea integrum manet, ac certis quibusdam aromatibus conditum, durat perquam diutissime.
 
 
-[0855A] {#pl.6.0855a}
+[855A] {#pl.6.855a}
 Instabat Lucretius: Sensus in pueris crescit, viget in juvenibus, in senibus minuitur. Ergo sensus, sive anima mortalis est. Respondet Lactantius aliud esse mentem, qua vivimus; et aliud animam, qua cogitamus. At mens, inquit, sive intelligentia in homine pro aetate augetur et minuitur. Anima vero in eodem semper permanet statu. Praeterea si memoria scientiaque aliquid accipiant incrementi aut detrimenti, vel si plane deficiant, non animi, sed corporis est vitium.
 
 
-[0855B] {#pl.6.0855b}
+[855B] {#pl.6.855b}
 Urgebat idem Epicureus animam dolori et fuctui, atque idcirco fragilitati et morti esse obnoxiam. Quin immo, ait auctor noster, anima moerorem repellit sapientia et virtute, quae immortalitatis est fabricatrix.
 Eadem facilitate illud diluit, a Lucretio additum, animam morbo et oblivione cum corpore suo affici. Virtus enim propterea, inquit, adhibenda est, ne mens, non autem anima ullo frangatur corporis dolore, et oblivionem sui patiatur.
 Nec hilum quidem proficiebat Lucretius rursum objiciendo animam esse corporis partem, quae ab illo separata non magis sentit, quam oculus a corpore avulsus. Negat siquidem Lactantius, ac pernegat animam esse corporis partem; sicuti omnes recte inficiantur id, quod in vase aut domo continetur, illius esse partes.
 
 
-[0855C] {#pl.6.0855c}
+[855C] {#pl.6.855c}
 Caeteris autem omnibus imbecillius futiliusque illud esse censet, quod rursum opponit Epicureus ille poeta animam paulatim ex morientibus corporis partibus emigrare. Nam anima in his, qui uno momento interficiuntur, e corpore statim erumpit. Ex frigescentibus vero aliorum, diuturno morbo laborantium, membris si paulatim se explicare videatur, illud non animae, sed corporis defectu accidit.
 Ridet porro Lactantius Lucretium qui demum urget ridiculum animae sese dissolvi conquerentis commentum. Quis enim animae ullius etiam Epicurei morientis audivit aliquando ejuscemodi querimoniam? Quae etiam potest esse hominis mortui querela? Denique morientes plurimi se exire potius et proficisci, quam mori, voce aut gestu significant.
 
 
-[0855D] {#pl.6.0855d}
+[855D] {#pl.6.855d}
 Poterat quidem auctor noster Epicureis opponere Pythagoreorum de animae transmigratione opinionem. Sed eam praetermittit, utpote quae absurda, nec commemoratione, aut confutatione digna sit. Veram autem de animae immortalitate sententiam stabilit et confirmat non solum Trismegisti, Apollinis Milesii et Sibyllarum testimoniis, sed quia etiam nullus eam negare auderet coram mago quodam homine, qui novit animas suis carminibus evocare. Neminem vero censet esse magis insulsum et fatuum, quam Aristoxenum, qui cum nullam esse animam diceret, se vivere, et mentem, qua id cogitaverat, se habere non intellexit (cap. 13) .
 
 
-[0856A] {#pl.6.0856a}
+[856A] {#pl.6.856a}
 Quando autem et quomodo post corporis mortem homines impii poena aeterna mulctandi, et justi beata immortalique mercede remunerandi sint, ut explicet Lactantius, haud dubitanter asseverat appropinquare judicii tempus, ac mundum, quem quidam philosophi a multis saeculorum millibus extitisse somniaverant, expletis ab ejus ortu annis sex millibus consumendum: sed hanc ille opinionem rationibus ex quadam tantummodo convenientia petitis stabilire nititur (cap. 14) .
 Plura tamen signa, inquit, hanc extremam mundi cladem praecurrent (cap. 15) . Ubique enim quaelibet calamitates, miseriae, impietas, et omnium vitiorum illuvies terram obruent. Aegyptus sanguine tamquam flumine operietur. Romanum imperium, cujus varias aetates Seneca descripsit, subvertetur, quemadmodum a Prophetis, ac Sibylla et Hystaspe praedictum est (cap. 16) . Post bella siquidem civilia decem reges illud inter se partientur, donec ex extremis septemtrionis finibus oriatur rex potentissimus, qui tres ex his decem regibus delebit, ac princeps omnium constituetur. Quae autem quantaque, eo regnante, mala et prodigia futura sint, auctor noster enucleate recenset.
 
 
-[0856B] {#pl.6.0856b}
+[856B] {#pl.6.856b}
 Addit ille mittendum a Deo prophetam magnum, qui editis pluribus miraculis, multos ad Dei cultum convertet (cap. 17) . Sed hic propheta ab alio rege, ex Syria oriundo, occidetur, ac sine sepultura relictus, post diem tertium reviviscet, rapieturque in coelum. Impius autem ille rex, et mendaciorum propheta, se ipsum constituet ac vocabit deum, atque ut adoretur, signa faciet et prodigia. Templum vero Dei diruere conabitur, jubebit sectatores suos non secus ac pecudes signari, immanissima crudelitate vastabit orbem terrae, et montem, in quem veri Dei cultores confugient, obsidebit. Sed Deus eorum precibus exoratus, mittet ex coelo regem magnum, qui illos liberabit, impiosque omnes disperdet. Quae quidem omnia Hystaspis testimonio, et prolatis a se tam Hermetis, quam Sibyllarum verbis praenuntiata esse arbitratur (cap. 18) .
 
 
-[0856C] {#pl.6.0856c}
+[856C] {#pl.6.856c}
 Porro autem rex ille magnus, postquam ceciderit gladius, de coelo noctu descendet, ipso paschatis pervigilio, ac comitantibus Angelis, qui tradent in manus justorum impios montem obsidentes (cap. 19) . His vero deletis, et monte exciso, solus fugiet impius Antichristus, qui quarto postea praelio debellatus, scelerum suorum cum principibus et tyrannis luet poenas. Demum exstincta malitia, requiescet orbis, atque simulacra deorum, et omnis idololatria penitus exstinguetur.
 
 
-[0856D] {#pl.6.0856d}
+[856D] {#pl.6.856d}
 Postea resurgent mortui, et a magno rege, Dei filio cultores veri Dei judicabuntur, ac singuli pro meritis aut mercedem accipient aut poenam (cap. 20) . Ibi autem Lactantius explicat quomodo et quo igne animae improborum homnium, tametsi immortales ac spirituales, revera cruciabuntur. Quin etiam addit justos etiam igne examinandos (cap. 21) .
 
 
-[0857A] {#pl.6.0857a}
+[857A] {#pl.6.857a}
 Neque haec, inquit, mera sunt, ut quidam putant, poetarum, caeteris scriptoribus antiquiorum figmenta. Nam hi veram de hominum resurrectione doctrinam, assiduis prophetarum nostrorum concionibus praedicatam, non satis intelligentes, aut immutarunt, aut corruperunt. Maronis autem testimonio id confirmat, atque insuper ostendit certissimum illud documentum a nemine posse ideo labefactari aut infirmari, quia post tot saecula nullus ab inferis vivus remeavit (cap. 22) .
 Falsos itaque illos esse pronuntiat, qui docuerunt animas aut renasci, vel de corporibus in alia corpora migrare. Nam mortui reipsa resurgent, quando eorum animae, uti a Chrysippo et Sibylla traditum, corporibus suis rursum a Deo induentur. Nec putat curiosius inquirendum quomodo id fieri possit. Nulla enim operum Dei etsi ratio reddi queat; credere tamen debemus ab illo veterem hominem inenarrabili modo restituendum, qui novum creavit (cap. 23) .
 
 
-[0857B] {#pl.6.0857b}
+[857B] {#pl.6.857b}
 Post maximum autem, ait ille, judicium, et justos ad vitam revocatos, Christus mille annis regnabit inter homines, ac cum eis versabitur (cap. 24) . Nos autem admonet se breviter ea enarrare, quae opinabatur per id tempus eventura, ac quale futurum hominum vivendi genus. Propter varias autem de elapso ab ortu mundi annorum numero opiniones, dictu fatetur esse difficile, quando complebuntur sex illa annorum millia, quibus finitis, mundi, sicuti superius dixerat, fiet lapsus et ruina. Putat tamen annos ab eo, quo haec scribebat, tempore non amplius superesse quam ducentos (cap. 25) .
 
 
-[0857C] {#pl.6.0857c}
+[857C] {#pl.6.857c}
 Tum deinde nostros ille ante oculos ponit quanta mala, finiente millenario Christi regno, princeps daemonum cum suis asseclis facturus sit, quomodo cum iis penitus interibit, ac solus per septem annos permanebit Dei populus (cap. 26) . His tandem expletis, mundus, inquit, renovabitur, homines transformabuntur in angelorum similitudinem, injusti resurgent, ut cum daemone et ministris ejus igne cruciatuque sempiterno torqueantur. Porro autem ille declarat hanc esse sanctorum prophetarum doctrinam, quam quidem quia christiani abscondebant, exsecrandas opiniones illis ethnici falso ascripserunt. Posthaec in quibusdam tantum editionibus subjungitur epilogus, quo Lactantius Constantini Magni laudat pietatem, ac de restituta christiana religione gratulatur. Sed haec in melioribus codicibus praetermissa tam spuria et supposita videntur, quam certum est auctorem nostrum omnes adhortari ad suscipiendam veram religionem, ad fragilia caducaque bona contemnenda, ad dandam semper justitiae aliisque virtutibus operam, ut possint promissum a Deo sempiternae felicitatis praemium consequi (cap. 27) .
 
 ### CAPUT II. De horum librorum auctore, titulo, argumentis, numero, divisione in capita, ac quas ob rationes in lucem editi sint.
 
 
-[0857D] {#pl.6.0857d}
+[857D] {#pl.6.857d}
 CAPUT II. De horum librorum auctore, titulo, argumentis, numero, divisione in capita, ac quas ob rationes in lucem editi sint.
 
 ### ARTICULUS PRIMUS. De horum librorum auctore, ac titulo, quid Institutionum divinarum nomine intelligatur, de totius Operis, singulorumque librorum titulis, argumentis, numero, atque in capita divisione.
@@ -532,132 +531,132 @@ ARTICULUS PRIMUS. De horum librorum auctore, ac titulo, quid Institutionum divin
 Lactantium horum septem de divinis Institutionibus librorum esse verum auctorem tantus tamque unanimis omnium semper fuit consensus, ut nulla, ne minima quidem ea de re controversia haberi posse videatur. Nihil itaque necesse est infinita propemodum illorum, atque in primis recentiorum, quibus id probetur, testimonia a nobis congeri. Unum tamen instar omnium testem omni exceptione majorem appellabimus Hieronymum, qui disertissime asseverat ab Lactantio nostro compositos: Institutionum divinarum adversum Gentes libros septem (Hieronym. Catalog. script. Eccl. § 80, pag. 121) . In sua quoque ad Magnum oratorem epistola: « Septem, inquit, libros adversus Gentes Arnobius edidit, totidemque discipulus ejus Lactantius, qui de Ira quoque et Opificio Dei duo volumina condidit, quos si legere volueris, Dialogorum Ciceronis in eis ἐπιτομὴν reperies (Epist. 83, ad Magn. pag. 656) . Et rursum in alia epistola, ad Pammachium et Oceanum haec scribit: Quis mihi interdicere potest, ne legam Institutionum ejus, Lactantii, libros, quibus contra Gentes scripsit fortissime (Epist. 41 ad Pamm. et Ocean., pag. 345) ?
 
 
-[0858C] {#pl.6.0858c}
+[858C] {#pl.6.858c}
 Visne aliud adhuc certius tibi dari testimonium? Ecce praesto est ipsiusmet testificatio Lactantii, qui alio in opere, ubi impios falsorum deorum cultores exagitat, haec totidem verbis scripsit: Sed imperitiam horum jam coarguimus in secundo divinarum Institutionum libro (Lactant. lib. de Ira Dei, cap. 2) . Postea vero alios castigat de Christo domino prave sentientes: Quos, inquit, ex parte jam refutavimus in quarto supradicti operis libro. Ubi quoque notat peripateticorum de ira temperanda opinionem: Quibus, ait ille, in sexto libro Institutionum respondimus (Ibid. cap. 17) . Quid plura? Ille rursus eadem in commentatione: Satis, ait ut opinor, ostendimus in nostris Institutionibus deos multos esse non posse (Ibid. cap. 11) . Manifestum denique fecimus in hisce divinarum Institutionem libris ab illo suum de Opificio Dei librum citari. Ab ipso itaque et hunc et alios a se compositos significat. Ratum igitur certumque omnino est Lactantium nostrum esse horum librorum auctorem ac parentem.
 
 
-[0858D] {#pl.6.0858d}
+[858D] {#pl.6.858d}
 Nec minus ex jam citatis illius et Hieronymi verbis constans fixumque esse debet non alium his, de quibus agimus libris, ab Lactantio praefixum titulum, quam Institutionum divinarum. Cur autem eo titulo illos inscripserit, ex his colligere possumus ipsius verbis: Si quidam prudentes, et arbitri aequitatis, institutiones civilis juris compositas ediderunt, quibus civium dissidentium lites contentionesque sopirent; quanto melius nos et rectius divinas institutiones litteris persequemur, in quibus non de stillicidiis, aut aquis arcendis, aut manu conserenda, sed de spe, de vita, de salute, de immortalitate, de Deo loquemur; ut superstitiones mortiferas erroresque turpissimos sopiamus (lib. I Institut. cap. 1) . Quemadmodum igitur plurimi, uti ex eorum operibus liquet, aliique summi, uti ait Cicero (Cic. lib. I de Legib.) , viri libros de Jure civili et Legibus, atque ut ejusdem Ciceronis verbis utamur, de stillicidiorum, ac de parietum jure, aut de stipulationum et judiciorum formulis componendis, a se editos, institutiones civilis juris appellavere, sic longe melius rectiusque Lactantius putavit hos libros suos, in quibus de evertendo falsorum deorum, et stabiliendo veri Dei cultu agitur, Institutionum divinarum nomine et titulo esse inscribendos.
 
 
-[0859B] {#pl.6.0859b}
+[859B] {#pl.6.859b}
 Quid autem institutionum nomine significetur, si roges, respondebimus visum quibusdam eos designari libros, quibus prima docendae alicujus artis, seu scientiae elementa ita explicantur, ut rudes adhuc et indocti homines illam gradatim assequi possint. Verum Lactantius ampliori significatu nomen illud adhibuit. Palam siquidem profitetur se hoc in opere de omnibus christianae religionis institutis, falsisque gentilium superstitionibus, multo plenius et uberius disputavisse, quam caeteri sua usque ad tempora christianae religionis defensores disceptaverunt. Quapropter Institutionum divinarum nomine plenam et integram de enucleandis ac vindicandis, ejusdem christianae religionis praeceptis et institutis, ac de ethnicorum impiis cultibus coarguendis designat disputationem. Ubi itaque hos ille libros aut alii solo citant Institutionum nomine, id brevitatis causa factum, nullus, ut opinor, diffitebitur.
 
 
-[0859C] {#pl.6.0859c}
+[859C] {#pl.6.859c}
 Quamvis autem generalis sit ille totius operis titulus, singulis tamen libris suam, quemadmodum in antiquissimis editionibus legitur, peculiarem inscriptionem videtur praeposuisse. Nos quidem non fugit hasce inscriptiones in recentioribus nonnullis editionibus fuisse aliquando immutatas. Verum illas sine his correctionibus ab ipsomet Lactantio profectas esse nobis facile persuadebitur. Nam illae non solum in antiquis illis editionibus, sed in manuscriptis etiam codicibus cum recentioribus tum antiquis, eodem modo sub cujusque libri fine, et sequentis initio, repraesentantur. Quid vero, quod et illud ex ipso Lactantio colligi potest? In fine enim libri tertii titulum et argumentum libri quarti sic explicat: Quae religio, et quae sapientia vera sit, liber proximus indicabit (lib. III Inst., cap. 30) . Simili etiam modo librum quartum sic absolvit: Sequitur, ut, quoniam satis de religione vera, et sapientia locuti sumus, in proximo libro de justitia disseramus. (lib. IV, cap. 30) . Si quis tamen inde aliquem, antiquissimis codicibus scribendis praefectum, inde singulis libris titulos inscribendi sumpsisse occasionem contendat, in sua manere potest sententia, ac si id rite probaverit, nos illico cedemus.
 
 
-[0859D] {#pl.6.0859d}
+[859D] {#pl.6.859d}
 Quod de diversis et operis totius, et cujusque libri inscriptionibus diximus, idem de illorum argumentis dicendum. Toto enim in opere unum et generale, ac singulis in libris singulare aliquod argumentum tractatur. Commune enim, libris omnibus, his a Lactantio proponitur verbis: De religione nobis, rebusque divinis instituitur disputatio (lib. I Instit., cap. 1) . Duae vero sunt illius disputationis partes; quarum prima ille falsas gentilium religiones tribus prioribus libris funditus evertit: secunda vero christianae religionis veritatem et sanctitatem in aliis sequentibus asserit, stabilit ac demonstrat (lib. IV, cap. 30) .
 
 
-[0860A] {#pl.6.0860a}
+[860A] {#pl.6.860a}
 Singulare quoque uniuscujusque libri nobis exhibet argumentum. In primo enim, quem primam institutionem appellat, falsas, sicuti ipse loquitur, deorum religiones retegit. In secundo fontem causasque patefacit, quibus homines primitus crediderunt plures esse deos, et in pravo eorum cultu postmodum perseveraverunt (lib. I, cap. 23; lib. II, cap. 1) . Vanam dehinc in tertio (cap. 1, 2, 25, 30) explodit ethnicorum philosophiam. Quarto (cap. 3, cap. 30) in libro ostendit quae vera sit sapientia et religio. At in eo contra Judaeos potissimum de Christo Domino disputat. Cum gentilibus vero speciatim in libro quinto (cap. 1) congressus disserit de justitia. In libro sexto (cap. 1, cap. 2 cap. 3) docet quis verus sit cultus, sive, ut ipse ait: « quo ritu, quove sacrificio Deum coli oporteat: » ac quae sint virtutes, earumque formae ac termini. Denique libri septimi (cap. 1) argumentum est « Divinum, » quemadmodum Lactantius ipse dixit, « praemium beatitudinis perpetuae; » vel, sicut alibi, « Quid virtus mercedis a Deo mereat, » et brevius alio in loco: « De vita beata. » Quo autem modo argumentum illud tractaverit, ex his accipe illius verbis: « Satis et huic parti satisfaciemus, cum testimoniis divinarum litterarum, tum probabilibus argumentis. » Post hoc ultimum verbum in antiquissimo codice Bononiensi additum notatur vatum. At si vera genuinaque sit haec lectio, ibi vatum nomine debent procul dubio intelligi Hystaspis, Hermetis, ac potissimum Sibyllarum decantata oracula, quae hocce in libro frequentius citantur (lib. VI, cap. 3; lib. III, cap. 13; lib. I, cap. 1) .
 
 
-[0860C] {#pl.6.0860c}
+[860C] {#pl.6.860c}
 Totum porro divinarum Institutionum opus in hos septem, nec plures libros ab ipsomet Lactantio distributum fuisse citatus a nobis paulo ante Hieronymus apertissime testificatur. Quamvis autem id penitus tacuisset, quid, quaeso, clarius his ipsiusmet Lactantii verbis: « Nullus suavior animo cibus est, quam cognitio veritatis, cujus (mss. duo antiquissimi regiae bibliothecae, cui ) asserendae atque illustrandae septem volumina destinavimus. » (lib. I Inst., cap. 1) . Praeterea ille libro primo (cap. 23) finem se imposuisse his verbis significat: « Sed jam libro facere finem decrevi, ne modum excedat. » Similiter libro tertio (cap. 30) : « Planius quae religio . . . liber proximus indicabit: » et quarto (cap. 30) : « In proximo libro de justitia disseremus. » Ab ipso autem libri secundi initio (cap. 1) : « Quamquam, inquit, primo, libro religiones deorum falsas esse monstraverim. » In eodem libro (cap 3) : alios quatuor posteriores hunc designat in modum: « Scientiae veritatis explicandae, quatuor posteriores libri servient, » et in septimo priores libros memorat. Huc accedit, quod ab uno libro nos mittit ad alium. Nam praeter illa quae paulo ante annotavimus, ipse in his libris nos remisit a tertio et quarto ad secundum; a sexto ad tertium, a septimo ad secundum, ac denique postquam variis in locis septimum Institutionum librum ultimum fore saepius dixisset, haec in illius epilogo totidem verbis scripta legimus: « Decursis propositi operis septem spatiis, ad metam provecti sumus. »
 
 
-[0861A] {#pl.6.0861a}
+[861A] {#pl.6.861a}
 Quam verum itaque et manifestum est hocce opus a Lactantio ipso septem in libros fuisse divisum, tam certum profecto omnibus esse debet horum librorum in capita divisiones, eorumdemque capitum argumenta non a Lactantio esse composita, sed ab alio scriptore, eoque admodum recente, qui primae illorum editionis aetatem non longo temporis intervallo superavit. Neque enim in antiquis codicibus manuscriptis, quos videre licuit, haec habentur, sed tantum in recentioribus.
 
 ### ARTICULUS II. Quibus rationibus Lactantius ad hos libros conficiendos adductus sit, et utrum Minucius Felix, Tertullianus ac Cyprianus non plene suscepto defendendae christianae religionis muneri satisfecerint.
 
 
-[0861B] {#pl.6.0861b}
+[861B] {#pl.6.861b}
 ARTICULUS II. Quibus rationibus Lactantius ad hos libros conficiendos adductus sit, et utrum Minucius Felix, Tertullianus ac Cyprianus non plene suscepto defendendae christianae religionis muneri satisfecerint.
 Varias Lactantius reddit rationes, quibus ad hos libros edendos ac publicandos adductus est. Testatum enim primo facit se his scribendis ideo animum appulisse, ut illustrandae veritati daret operam, ac doctis hominibus veram sapientiam, et indoctis veram religionem ostenderet, ac singulorum mentes coelestibus praeceptis imbutas, ad verum divinae majestatis cultum posset dirigere (lib. I Inst., cap. 2) .
 
 
-[0861C] {#pl.6.0861c}
+[861C] {#pl.6.861c}
 Praeterea si maximi oratores sub vitae finem sese vanae gentilium philosophiae tradiderunt, ac jurisconsulti quasdam composuerunt juris civilis institutiones, ipse multo aequius, consultius, et utilius esse putavit has divinas institutiones litteris consignando, ad veram, piam, divinamque sapientiam, quasi ad portum aliquem tutissimum, se conferre, « in quo omnia, inquit, dictu prona sunt, auditu suavia, facilia intellectu, honesta susceptu. » Neque tamen suum dumtaxat propter peculiare commodum propriosque usus tantum opus aggressus est; sed, ut superstitionibus mortiferis, turpissimisque erroribus sopitis, ac penitus exstinctis, veritatem christianae religionis demonstraret. Septem itaque volumina huic asserendae atque illustrandae destinavit, ut ethnici ea informentur, nec obdurati, aut pervicaciores contra se ipsos, et contra ipsa Solis luce clariora rectae rationis lumina amplius pugnent, ac tandem ab inveteratis erroribus liberentur. Si qui vero pertinacissimi adhuc aures claudant, sperat non defuturos sanae mentis homines, quibus veritas, non insuavi prorsus et impolito sermone tradita placeat. At si nemo adhuc ex illis, quod difficile est, ad sanam mentem, et viam salutis redire velit; nutantes saltem christianos scriptis suis confirmabit. Denique si nemini, quod credibile non videtur, sibi certe scripta sua proderunt, gaudebitque in veritatis lumine versari (lib. IV, cap. 5, et lib. V, cap. 1) .
 
 
-[0862A] {#pl.6.0862a}
+[862A] {#pl.6.862a}
 Una autem in primis horum librorum conficiendorum ratio et occasio auctori nostro ea fuit, quod persuasum habuerit idoneos peritosque ad suam usque aetatem defuisse doctores, qui vehementer, qui acriter redarguerint publicos gentilium errores, et integram christianae religionis causam ornate ac perfecte defenderint (lib. V, cap. 2) . Duo vero potissimum ethnici scriptores, de quibus paulo post, hac strenuorum pugilum penuria stimulati, christianam religionem, ipsomet Lactantio praesente ac dolente, ausi fuerant sacrilegis litteris lacessere et impugnare. Tam superba ergo impietate et veritatis conscientia ille incitatus, ac coactus, hos conscripsit libros, quibus vanos illorum impetus frangeret, perfectamque et omnibus numeris absolutam exhiberet ejusdem christianae religionis defensionem. Sed necesse est haec a nobis paulo fusius explicari.
 
 
-[0862B] {#pl.6.0862b}
+[862B] {#pl.6.862b}
 Mirum enimvero multis videri potest qua Lactantius ratione idoneos christianae religionis defensores suum usque ad tempus defuisse tanta confidentia asseveret, nisi de iis tantum, qui sibi noti fuerunt, expresse loqueretur. At mirabilius quibusdam illud videbitur, quod in horum numero posuerit Minucium Felicem, Septimium Tertullianum, ac Cyprianum; Arnobium vero praeceptorem suum altissimo silentio praeterierit. Non enim hic magis perfecte, quam illi, christianae religionis egit causam. Sed tanti silentii causa fortassis fuit praeceptoris dignitas. Forte etiam incognitae illi fuerunt Arnobii lucubrationes, quas nuper in Africa ediderat. Inde quippe Lactantius junior egressus, tamque longe positus, quid in ea ab magistro suo scriptum fuerat, potuit ignorare. Sed quidquid sit de Arnobio, quid, inquiet aliquis, tribus aliis celeberrimis scriptoribus, a Lactantio memoratis, defuit; quominus tam praeclaro christianae religionis defensorum munere fungerentur? Respondet libere Lactantius Minucium Felicem se totum ad id studium non contulisse, id est, non plenam, et integram, sicut facile poterat, instituisse de tuenda christianae religionis veritate disputationem. At nos ea de re in nostra de illius libro dissertatione jam egimus (Dissert. in Minuc. Octav., cap. 2, art. 1) .
 
 
-[0862D] {#pl.6.0862d}
+[862D] {#pl.6.862d}
 Duo autem in Tertulliani pro christiana fide Apo logetico Lactantius desiderat, et doctrinae christianae institutionem, et sermonis elegantiam atque claritatem: « In eloquendo, verba Lactantii sunt, parum facilis et minus comptus, et multum obscurus fuit. » (lib. V, cap. 1) . Neque ab hac opinione multum recessit Hieronymus, qui ad Paulinum haec scripsit in verba: « Tertullianus creber est in sententiis, sed difficilis in loquendo. » (Hieronym. Epist. 49 ad Paulin., pag. 567) . At quantavis, inquient alii, sit sermonis illius barbaries, et obscuritas; utraque tamen recte compensatur maxima sane argumentorum vi, robore et pondere.
 
 
-[0863A] {#pl.6.0863a}
+[863A] {#pl.6.863a}
 Verumtamen quod ad stabiliendam nostram doctrinam spectat, Lactantius fatetur Tertullianum in eo libro recte quidem absurdis ethnicorum accusationibus respondisse, sed negat satis ab eo explicata, aut probata fuisse nostrae religionis documenta: « Aliud tamen est, inquit, accusantibus respondere, quod in defensione aut negatione sola positum est, aliud instituere, quod nos facimus, in quo necesse est doctrinae totius summam contineri. » (Lact. lib. V, cap. 4) .
 Sed Tertulliano non aliud in suo Apologetico propositum fuit; nisi ut evidenter omnibus ostenderet christianos omnium etiam gravissimorum criminum accusatos, sed numquam auditos, multoque minus convictos ab ethnicis plane immerito condemnari. Quamobrem suo in Apologetico nihil aliud probandum in se suscepit, nisi manifestissimam omnibus facere veram christianorum doctrinam, innocentiam, summam vitae et morum integritatem, ac gentiles eorumdem criminum revera esse reos, quorum falsissime illos accusabant. Atqui ille haec omnia suo in libro luculentissime perfecit, quamvis non omnia, sed praecipua tantum christianae religionis documenta tam sincere exponat, quam breviter, sed evidentissime demonstret. Proposito itaque suo cum cumulate satisfecerit, nec illi, nec ulli cuilibet auctori vitio verti debet quod plura non dixerit, quam ad institutam disputationem conducere arbitrabatur. At volebat proculdubio Lactantius susceptam a Tertulliano christianorum defensionem tam arctis finibus non coerceri (Dissert. in Tertullian. cap. 4, art. 4) .
 
 
-[0863C] {#pl.6.0863c}
+[863C] {#pl.6.863c}
 Major est illius de Cypriano conquestio. Quanto enim magis laudat illius ingenium et eloquentiam, tanto magis illum redarguit, quod in sua adversus Demetrianum, christianae religioni oblatrantem, disputatione « sacramentum ignorantibus, » id est, gentilibus, « placere ultra verba » non possit (Lactan. lib. IV, cap. 2 et cap. 4) . Rationem ab eo si postules, respondet: « Quoniam mystica sunt, quae locutus est, et ad id praeparata ut a solis fidelibus christianis audiantur. » Quae vero illa mystica sint, postea sic explicat: « Non enim Scripturae testimoniis, quam ille, Demetrianus, utique vanam commentitiamque putabat, sed argumentis et ratione refellendus erat. » Quin etiam palam, et vix ulla absque excusatione narrat eum non modo a doctis hujus saeculi viris ea propter irrisum, sed se etiam audivisse quemdam sane disertum hominem, qui Cyprianum, « immutata una littera, Coprianum vocaret, quasi quod elegans ingenium, et melioribus rebus aptum, ad aniles fabulas contulisset » (ibid. cap. 1) . Et certe nomen Coprianus, seu Copreus, et Coprea, sive, ut alii, apud Suetonium legunt Coprias, a verbo graeco κοπρία etκοπρίον derivatum est, quod scurram, rabulam, sycophantam, vilemque significat hominem, qui magna quidem de se praedicare, sed aniles et ineptas fabulas venditare solebat (Sueton. in Vit. Neron. § 6, et in Claudii § 8) .
 
 
-[0864A] {#pl.6.0864a}
+[864A] {#pl.6.864a}
 Nulli quidem mirum videri debet, si gentiles Cyprianum, eorum religionis hostem infensissimum, dicteriis, irrisionibus et contumeliis vexare tentarunt. Sed admirationem plurimis movebit Lactantius, qui eas his solum repulit verbis: « Raptus, inquit, eximia eruditione divinarum litterarum, ut iis solis contentus esset, quibus fides constat » (lib. V Inst., cap. 4). Censuit itaque Cyprianum in sua adversus Demetrianum disputatione debuisse prius humana philosophorum et historicorum, quam divina scripturae sacrae afferre testimonia. Quoniam enim haec ille « nondum, » ut ait Lactantius, « capere non poterat, debuit suis potissimum refutari auctoribus. » Non male forsitan, si haec prima fuisset Cypriani cum Demetriano de christianae religionis veritate concertatio. Sed plures antea se habuisse significat ab ipso orationis suae exordio, ubi Demetrianum sic alloquitur: « Cum ad me saepe studio magis contradicendi, quam voto discendi venires, et clamosis vocibus personans, malles tua impudenter ingerere, quam nostra patienter audire. »
 
 
-[0864B] {#pl.6.0864b}
+[864B] {#pl.6.864b}
 Nonnulli itaque respondent citata a Cypriano sacrarum Scripturarum loca, ex prophetarum desumpta esse testimoniis, quae validissimum, uti videbimus, adversus ethnicos pro firmanda religione christiana argumentum suppeditant. Sed ad Cypriani defensionem illud magis facit, quod hac in commentatione refellendam suscepit calumniam Demetriani et aliorum gentilium, qui christianos omnium quibus mundus concutiebatur, malorum causam esse clamitabant. Atqui eam evertit iis Sacrae Scripturae testimoniis, quibus haec mala in scelerum ab ethnicis commissorum vindictam futura praenuntiabantur. At quia haec evenerunt sicuti longe antea praedicta fuerant, iidem gentiles negare non poterant divinam esse horum oraculorum, et totius sacrae nostrae Scripturae auctoritatem. Quibusdam insuper nec infirmis sane rationibus insulsam Demetriani criminationem refellit.
 
 
-[0864C] {#pl.6.0864c}
+[864C] {#pl.6.864c}
 Denique de illa Lactantii censura haec Hieronymus ad Magnum oratorem scripsit verba: Cyprianus vir eloquentia pollens et martyrio, Firmiano narrante, mordetur, cur adversus Demetrianum scribens, testimoniis usus sit prophetarum et apostolorum, quae ille ficta et commentitia esse dicebat, et non potius philosophorum et poetarum quorum auctoritati, ut ethnicus, contraire non poterat (Hieronym. Epist. 93, ad Magn. pag. 655) . Quid autem, amabo te, eo verbo mordetur indicare voluit? Nonne detractionem aliquam, nec prorsus aequam reprehensionem? Eo enim significatu a Terentio scriptum legimus: Invidere omnes mihi, mordere clanculum (Terent. Eunuch, act. 3, scen. 1, v. 20) . Ab ipsomet quoque Hieronymo illud eodem sensu usurpari non inepte forsitan quis colliget ex subsequentibus illius verbis: Cyprianus quod idola dii non sint, qua brevitate, qua historiarum omnium scientia, quorum verborum et sensuum splendore perstrinxit perstrixit (Hieronym. loc. cit. pag. 657) . Nonne autem his verbis significat Cyprianum rite suo defensoris christiani munere functum, si non in sola, uti putavit Lactantius, adversus Demetrianum, in aliis saltem, adversus ethnicos orationibus?
 
 ### ARTICULUS III. De duobus philosophis gentilibus, quorum impiis scriptis Lactantius ad hos libros divulgandos impulsus est, et utrum ab ipso christianae religionis causa perfectius quam ab aliis, ac qua ratione defendatur.
 
 
-[0865A] {#pl.6.0865a}
+[865A] {#pl.6.865a}
 ARTICULUS III. De duobus philosophis gentilibus, quorum impiis scriptis Lactantius ad hos libros divulgandos impulsus est, et utrum ab ipso christianae religionis causa perfectius quam ab aliis, ac qua ratione defendatur.
 Lactantius ambos illos philosophos, qui ipsum, ut paulo antea dicebamus, ad conscribendos hosce Institutionum divinarum libros compulerunt, nativis coloribus, suppresso tamen nomine, depinxit. Testatum autem nobis facit illos tum exstitisse, cum ipse in Bithynia oralorias litteras doceret, et templum Dei everteretur (Lib. V Inst., cap. 2) .
 
 
-[0865B] {#pl.6.0865b}
+[865B] {#pl.6.865b}
 Primus autem profitebatur philosophiam, sed omnibus infamis erat vitiis, quae capillis et pallio, id est, philosophica professione, ac divitiis tegere nitebatur. Aliorum enim accusator acerrimus, pravis moribus suas de virtute disputationes destruebat. Tres vero libros adversus christianam religionem evomuit, cum in illam tyranni crudelissime grassarentur. Verum imprudens ille homo, ac quid oppugnaret, et quid loqueretur, plane ignorans, adeo hisce in libris ineptus, vanus et ridiculus apparuit, ut ab omnibus tam contemptus quam derisus fuerit.
 Alter e numero judicum, et persecutionis in christianos, quorum fidem aliquando amplexatus esse videbatur, excitandae auctor, duobus libris, quos fallaci titulo φιλαληθεῖς inscripserat, conatus est Sacrae Scripturae, tamquam sibi esset tota contraria, arguere falsitatem. Deinde vero ostendere connisus est paria vel etiam majora ab Apollonio, quam a Christo edita fuisse miracula (Lactant. ibid. et Caecil. lib. de Mort. persecut., cap. 16) .
 
 
-[0865C] {#pl.6.0865c}
+[865C] {#pl.6.865c}
 Non alius autem secundus hic philosophus esse videtur, nisi Hierocles, quem Eusebius libro, post illius Demonstrationem Evangelicam, et alibi, typis edito, confutavit. Eamdem enim Eusebius indicat operis inscriptionem: Ταῦτα ῥήμα σι αὐτοῖς Ἱεροκλεῖ τῶ τὸν καθ ἡμῶν ἐπιγεγραφότι φιλαλἢθη λόγον εἴρηται. Haec ipsius Hieroclis verba sunt in oratione contra nos scripta, cui titulus Philalethes. (Euseb. lib. contr. Hierocl. pag. 513) . Ab ipso praeterea libri primordio eumdem titulum memorat, additque Hieroclem eo devenisse impudentiae, ut Apollonium Tyanaeum, sicuti Lactantius dixerat, cum Salvatore nostro Christo componere non dubitaverit. Ad haec vero, descripsit Eusebius Hieroclis verba, quibus Petrum, et Paulum, aliosque Christi discipulos, tamquam mendaces, indoctos, et impostores propterea redarguit; quia nimium extulerant res a divino praeceptore suo gestas. Atqui similiter Lactantius noster: « Praecipue, inquit, Paulum Petrumque laceravit, caeterosque discipulos, tamquam fallaciae seminatores, quos eosdem tamen rudes et indoctos fuisse testatus est. (Lactant. lib. IV Instit., cap. 2.)
 
 
-[0866A] {#pl.6.0866a}
+[866A] {#pl.6.866a}
 Nescii quidem non sumus quosdam opinari Eusebium Caesariensem non esse hujus libri auctorem, sed ejusdem nominis alterum qui, teste Photio, refellerat libros ab Hierocle circa Theodosii junioris tempora de fato et providentia editos. Sed hi non videntur animum satis ad ea advertisse, quae idem Photius litteris antea mandaverat: Ἀνεγνώσθη Ε ὐσεβίου τοῦ Παμφίλου ἀνασκλευαστικὸν βιβλιάριον πρὸς τοὺς ὑπὲρ Ἀπολλονίου τοῦ Τυανέως Ἱεροκλέως λόγους. Lecta est Eusebii Pamphili confutatio brevis librorum Hieroclis de Apollonio Tyanaeo. Nec est quod quis nobis objiciat duos tantum libellos a Lactantio memorari, et septem ab Eusebio confutatos. Nam ille non unius tantum Hieroclis, sed etiam Philostrati libros impugnat. Verum de hoc Hierocle alius disserendi locus dabitur.
 
 
-[0866B] {#pl.6.0866b}
+[866B] {#pl.6.866b}
 Dictu porro longe difficilius quis fuerit primus scriptor, et philosophus, qui a Lactantio compellatur. Opinio autem Baronii fuit hunc esse Porphyrium, infestissimum christianae religionis hostem, qui anno Christi 302, Diocletiani vero Imperatoris 19, sexagesimum nonum aetatis suae agebat, vitamque ad extremam usque senectutem produxit. (Baron. ad ann. 302, § 51.) Nam is Porphyrius, quemadmodum citatus a Lactantio scriptor, philosophi officio ante omnia functus, antistitem se philosophiae profitebatur. (Lib. V Inst., cap. 2.) Ab Augustino etiam Porphyrius appellatur doctissimus et nobilissimus, philosophorum, et christianorum acerrimus inimicus, qui gloriabatur se virtutis et sapientiae esse amatorem. (August. lib. XIX de Civit., cap. 22, et lib. XXII, cap. 3; lib. X, cap. 28.) Nec Baronium id moratur, quod Lactantius tres tantum ab eo, quem citat, libros, et Suidas quindecim a Porphyrio compositos fuisse dixerint. Censet enim doctissimus Annalium scriptor tres primum a Porphyrio separatim editos, ac postea duodecim subsequentes.
 
 
-[0866C] {#pl.6.0866c}
+[866C] {#pl.6.866c}
 Sed huic opinioni plura videntur repugnare. Nulla enim ratione probari potest hos libros separatim divulgatos fuisse. Quis etiam facile sibi persuadeat Porphyrium septuagenarium iis libidinis et gulae vitiis contaminatum, quae Lactantius philosopho suo aperte palamque exprobravit? Si quis vero respondeat illum, non secus ac plures libidinosos senes, his vitiis potuisse inquinari, dicemus id nobis adhuc esse probandum.
 
 
-[0866D] {#pl.6.0866d}
+[866D] {#pl.6.866d}
 Praeterea Eusebius et Hieronymus haud dubitanter tradiderunt libros a Porphyrio adversus christianam religionem tum editos, cum ille in Sicilia degeret. (Euseb. lib VI Hist. Eccl., cap. 19; Hieronym. Catalog. script. Eccl., § 81.) Atqui Lactantius affirmat, se ipso praesente, quando in Bithynia Oratorias litteras docebat, hunc et alium de quo egimus, philosophum « suas explicasse sacrilegas litteras. » (Lib. V Inst., cap. 2 et 4.)
 Respondet quidem Baronius Hieronymum ideo credidisse Porphyrium eos in Sicilia perfecisse, quia Roma illuc migraverat. Verum in Sicilia illos ab eo compositos fuisse, non Hieronymus solus, sed citatus etiam a nobis Eusebius palam asseverat. Deinde vero debebat Baronius nobis tempus indicare, quo Porphyrius in Siciliam secessit, et quamdiu ibi commoratus est. (Baron. ad ann. 302, § 57.)
 
 
-[0867A] {#pl.6.0867a}
+[867A] {#pl.6.867a}
 Denique ex jam citatis Lactantii verbis haud absurde confici potest utrumque illum philosophum ab illo omnium primo confutatum fuisse. At si res ita se habeat, inde colligi poterit alium ab eo, quam Porphyrium designari. Discimus enim ab Hieronymo alios adversus hunc Porphyrium confectos fuisse a Methodio, qui uti ille ait: Ad extremum novissimae persecutionis, sive, ut alii affirmant, sub Decio et Valeriano in Chalcide Graeciae martyrio coronatus est (Hieronym. in Catal. script. Eccl. § 83, Apol. advers. Jovin. advers. Rufin. lib. II, Epist 83, ad Magn.) . Duas autem ibi refert opiniones de tempore, quo sanctissimus ille martyr morte pro Christi fide occubuit. Prima illorum est, qui eum sub Decio et Valeriano, id est, intra annum 250 et 260 mortuum arbitrabantur. Secunda aliorum, qui existimabant illum ex hac vita migrasse ad extremum excitatae a Diocletiano novissimae persecutionis, hoc est, circa annum Christi 311. Prima autem opinio stare nequit cum editis a Methodio libris adversus Porphyrium, qui anno Christi 263, trigesimum aetatis suae annum agebat. Nondum enim hos, quos Methodius confutavit, libros publicam in lucem emisisse videtur. Si verior sit secunda opinio, certe Lactantius, qui paulo post annum 311, divinas Institutiones composuit, tunc Methodii adversus Porphyrium libros non legisse dicendus est. In his enim Institutionibus illum a se omnium primo confutatum esse significat. Quia vero vix prorsus credibile est incompertam illi fuisse Methodii Apologiam, nonne inde sequitur ab ipso alium quam Porphyrium denotari?
 
 
-[0867C] {#pl.6.0867c}
+[867C] {#pl.6.867c}
 Utriusque porro partis haec sunt argumenta, quae pro more officioque nostro examinata omnium ob oculos ponimus, ut suam quilibet de iis ferat sententiam, et quam putaverit veriorem, amplectatur. Nobis autem si quis certo probaverit hunc, de quo Lactantius loquitur, non esse Porphyrium, in suam eo facilius nos pertrahet sententiam, quo persuasum magis habemus nullam esse rationem cur Lactantius, Porphyrii libros refellendo, illius nomini pepercerit.
 
 
-[0867D] {#pl.6.0867d}
+[867D] {#pl.6.867d}
 Quidquid autem de hoc, cujus neque scripta, neque fortassis nomen ad nos pervenere, philosopho statuatur, certum esse debet Lactantium ideo hos Institutionum divinarum composuisse libros, ut illius, atque alterius impii scriptoris divulgatas adversus christianam religionem commentationes confutaret, et plenius ac perfectius, quam alii hactenus christianae religionis defensores, illius demonstraret veritatem. Utrum autem huic proposito ipse penitus satisfecerit, quaestio, nec minima quidem, esse potest. Nam Hieronymus ad Paulinum de illo haec scripsit in verba: Lactantius quasi quidam fluvius eloquentiae Tulianae, utinam tam nostra affirmare potuisset, quam facile aliena destruxit. (Hieronym. epist. 49, ad Paulin.) Quid autem haec verba aliud sonant, nisi Lactantium in illud ipsum vitium incidisse, quod aliis objecit, et quod se emendaturum pollicitus est? Aliena, inquit Hieronymus, id est, ethnicorum errores facile destruxit, sed nostra, nimirum documenta, non potuit eadem facilitate adstruere, probare, stabilire. Certum tamen est in his divinarum Institutionum libris dogmata et instituta nostrae religionis longe fusius, quam in citatis ab illo Minucii Felicis, Tertulliani, ac Cypriani commentationibus, non solam contra gentiles, sed etiam adversus Judaeos asseri et confirmari. Utrum autem ea bene aut male, utrum plane ac perfecte, aut jejune et exiliter asseruerit, postea expendemus. At Hieronymus non videtur alia ratione illud, quod memoravimus, de his libris judicium tulisse, nisi quia oppositos sincerae fidei nostrae dogmatibus errores in eis se animadvertisse arbitratus est. Sed quicumque, de quibus postea agendum, illi fuerint, palam tamen asseverat eos nulli unquam impedimento sibi fuisse, quominus hosce divinarum Institutionum libros legeret, quibus, inquit, contra gentes Lactantius scripsit fortissime (Hieronym. epist. 41, ad Pammach. et Ocean., Hieronym. Comment. in Eccl.) . Alio autem in libro praeclarum vocat Institutionum divinarum opus, in quo Lactantius de vitiis et virtutibus plenissime disputavit.
 
 
-[0868B] {#pl.6.0868b}
+[868B] {#pl.6.868b}
 Quod porro addidit Hieronymus Lactantium esse quasi quemdam fluvium eloquentiae Tullianae, id sane verum esse facile omnes concedunt, et Hieronymo lubenter suffragantur. At de Lactantii eloquentia jam disputavimus.
 
 
-[0868C] {#pl.6.0868c}
+[868C] {#pl.6.868c}
 Denique Hieronymus in sua ad Magnum epistola scribit in divinarum Institutionum, et de Opificio Dei libris reperiri dialogorum Ciceronis ἀπιτομὴν (Hieronym. epist. 83 ad Magn.) . Sed quo sensu id ille dixerit, a nobis supra observatum est. Quamobrem id tantummodo adjiciemus Ciceronem saepe saepius a Lactantio refelli, atque ibi potissimum, ubi de sacris christianae religionis et moralis disciplinae documentis agitur.
 
 ### CAPUT III. De horum librorum aetate, ac variis fragmentis, quae videntur inepte iis inserta, et de erroribus Lactantio adscriptis.
@@ -666,181 +665,181 @@ CAPUT III. De horum librorum aetate, ac variis fragmentis, quae videntur inepte 
 ### ARTICULUS PRIMUS. Quo tempore Lactantius hos libros scripserit, et utrum duas divulgaverit eorum editiones.
 
 
-[0868D] {#pl.6.0868d}
+[868D] {#pl.6.868d}
 ARTICULUS PRIMUS. Quo tempore Lactantius hos libros scripserit, et utrum duas divulgaverit eorum editiones.
 Quo tempore Lactantius suos divinarum Institutionum libros in lucem emiserit, quidam ominantur his ipsis indicari illius verbis: Ab excidio Trojanae Urbis colliguntur anni 1470. Ex hac temporum ratione manifestum est ante annos non amplius 1800, natum esse Saturnum, qui et sator omnium deorum fuit (Lactant. lib. I Inst., cap. 23) . Isaeus siquidem opinatur hinc posse confici Lactantium anno Christi 302, hos libros edidisse. Nam secundum accuratam, inquit, Glareani ad Livium chronologiam, ab excidio Trojano ad Urbem conditam anni 432 elapsi fuerunt; ab Urbe condita ad Christi ortum, anni 751; quibus si addas annos 302 ipsa annorum 1485, summa conficitur. Verum si vera sit haec annos computandi ratio, ex ea sequitur probabiliorem esse rejectam ab Isaeo Baronii opinionem, qui eosdem Lactantii libros anno 316 compositos esse arbitratur. Ex tota enim summa anni 317 numerandi sunt. Quamobrem Isaeus fateri cogitur tam varias esse chronologorum ea de re sententias; ut certi nihil statui queat. Addit deinde, quod utique verum est, Lactantium non multum curare de tradenda certa aliqua annorum computandorum ratione. Et vero non aliud ibi probandum suscipit, nisi Saturnum deorum patrem, juxta ipsam ethnicorum chronologiam, non ante annos circiter 1800 natum, atque eos proinde frustra de impiorum suorum rituum antiquitate gloriari. Quocirca in subsequenti libro, sic de Jovis aetate loquitur: « Qui ante annos mille septingentos natus. » (Idem, lib. II, cap. 5) . Numquid ergo Jupiter Saturni filius centum annis patre suo junior fuit? Constat itaque nihil ex his omnibus elici posse, quo horum librorum aetas certo definiatur.
 
 
-[0869B] {#pl.6.0869b}
+[869B] {#pl.6.869b}
 Quanquam autem id fateatur Isaeus, putat tamen illos ipso Christi anno 302 fuisse revera compositos. Testatum enimvero Lactantius facit se cum in Bythynia artem profiteretur oratoriam, et templum Dei everteretur, impiis duorum ethnicorum, de quibus nos paulo ante, scriptis se fuisse stimulatum, ut suas divinas Institutiones ederet (lib. V. Inst., cap. 2) . Atqui eversum est illud templum anno 302, quo videlicet Diocletianus, data lege, omnia christianorum templa destrui jusserat. Nemini autem, ait Isaeus, probabile fiet Lactantium, non minus tanta horum gentilium impietate et audacia provocatum, quam summo verae religionis tuendae ardore incensum, post quatuordecim tantum, ut minus, annos suam in his libris, quibus eos confutaret, conscribendis impendisse operam. Nec eum moratur Lactantii ad Constantinum oratio, quibusdam in libris exhibita. Hanc enim, de qua infra agendum, ut spuriam et suppositam plane rejicit ac repudiat.
 
 
-[0869C] {#pl.6.0869c}
+[869C] {#pl.6.869c}
 Sed huic alii respondent mirum penitus non esse, si Lactantius non statim, quod scriptoribus saepe usu venit, impia confutaverit ethnicorum Scriptorum commenta, tametsi passim scriptis publicis sparsa et disseminata fuissent. Quis enim asserere audeat utrum in potestate ejus positum fuerit, ut per tempus, quo christiani variis ac violentissimis vexationum tempestatibus concutiebantur, libros adversus gentiles publicaret? Aliae etiam causae nemini cognitae accedere potuerunt, ob quas opportuniorem scribendi occasionem expectandam esse existimaverat. Quidquid sit, persuasum habent validioribus sane argumentis probari posse hos libros longe post annum 302 publicam venisse in lucem.
 
 
-[0869D] {#pl.6.0869d}
+[869D] {#pl.6.869d}
 Verum hi duas adhuc scinduntur in partes. Nam Baronius illos ipso Christi anno 316 a Lactantio editos fuisse arbitratur (Baron. ad ann. 315, § 20 et 21, et ad ann. 316 § 55) . Contra vero alii non ante annum 321 ab eo scriptos fuisse autumaverunt. Suam autem sententiam eminentissimus ille Cardinalis duabus potissimum rationibus firmare conatus est. Primam inde ducit, quod Lactantius his conficiendis libris operam dederit, cum Licinius vexabat Ecclesiam, et Constantinus expeditionem contra illum parabat. Auctor quippe noster illi in hujus operis praefatione victoriam ab eo reportandam vaticinatur. Secundum vero hinc petit, quod Arianae haereseos, quae caput anno 315 extulerat, tanquam notae, et ubique jam vulgatae, facta sit ab eodem auctore nostro mentio (Lib. I Inst. cap. 1, lib. IV Inst., cap. 30, pag. 449) .
 
 
-[0870B] {#pl.6.0870b}
+[870B] {#pl.6.870b}
 Sed respondent alii in dubium vocari, utrum illa praefatio, et nomen Ariani in Lactantii textum ab aliquo male feriato scriptore intrusa non fuerint. Deinde vero tametsi omnino constaret haec ab Lactantio esse profecta, nihil inde Baronius, nisi adversus suam opinionem posset conficere. Certis siquidem, inquiunt, et invictis rationum momentis potest demonstrari Licinii persecutionem non ante annum Christi 319 esse exortam. Si Lactantius ergo hujus persecutionis meminit, non anno Christi 316, sed post annum 319, hos libros composuisse dicendus est.
 Tota igitur quaestio in hoc sita est, utrum Lactantius de Licinii persecutione loquatur, ac quo tempore excitata sit. Quod ad primum autem spectat, utriusque opinionis fautores fatentur factam revera ab eo persecutionis illius mentionem: Scribebat, inquit Baronius, hoc anno, quo persecutio Licinii vexabat Ecclesiam (Baron. ad ann. 316, § 55) . Non eam igitur ille mox orituram, sicuti quidam putant, sed jam ortam haud obscuris verbis pronuntiat.
 
 
-[0870C] {#pl.6.0870c}
+[870C] {#pl.6.870c}
 Et certe Lactantius Diocletiani in christianos saevientis immanem crudelitatem, et eo imperante illata christianis horrenda atque hactenus inaudita supplicia depinxit, ut jam praeterita, et quorum nonnulla ipsemet viderat (lib. V Inst., cap. 11) . Ast alia his plane similia aut prorsus eadem adhuc, cum hos libros exararet, inflicta sic alibi memorat: Cultores Dei summi, hoc est, justos homines, nimirum christianos, torquent, interficiunt, exterminant, nec causas odiorum reddere ipsi possunt, qui tam vehementer oderunt; quia ipsi errant. Irascuntur iis, qui veram viam sequuntur, et cum corrigere se possent, errores suos insuper crudelibus factis coacervant, innocentium cruore maculantur, et dicatas Deo mentes, evisceratis corporibus, extorquent. Cum talibus nunc congredi et disputare contendimus. Postea vero: Ecce in eo errore est civitas, vel potius ipse orbis totus, ut bonos et justos viros, tanquam malos et impios persequatur, excruciet, damnet, occidat . . . . . Cur enim tam crudeliter saeviunt; nisi quia metuunt, ne in dies invalescente justitia, cum diis suis narinosis relinquantur (Lib. V Instit. cap. 12) . Rursus autem alio in libro. Spectatae sunt, pectanturque adhuc per orbem terrae poenae cultorum Dei, in quibus excruciandis nova et inusitata tormenta excogitata sunt. Nam de mortis generibus horret animus recordari, cum immanium bestiarum ultra ipsam mortem carnificina saevierit (lib. VI, cap. 17) . Denique plura in rem confessam, et postea adhuc tractandam, nunc non congeremus, quibus palam ille facit christianorum numerum tot tamque crudelibus tormentis et caedibus non modo non minui, sed semper augeri. Ex citatis quippe Lactantii verbis satis aperte intelligitur duplicem ab illo memorari persecutionem, unam a Diocletiano motam, et a Licinio alteram (lib. V. cap. 12) .
 
 
-[0871A] {#pl.6.0871a}
+[871A] {#pl.6.871a}
 Definiendum itaque superest quo tempore haec secunda persecutio incoeperit. At Boronius illud consignat anno Christi trecentesimo decimo quarto, cum obortis Constantinum inter et Licinum simultatibus, Cibalensi hic fusus victusque fuit praelio, quod in Eusebiano chronico et aliis scriptoribus eodem anno 314 assignatur. Sed alii Licinianae persecutionis initium anno decimo nono supra trecentesimum factum fuisse arbitrabantur. Ab ejusdem enim Eusebiani chronici auctore, quemadmodum a Theophane et Cedreno, Licinius dicitur, anno 319 aut 320, christianos ex suo expulisse palatio. Atqui eos procul dubio inde ejecit, ubi primum coepit in christianam religionem palam saevire. Ad haec vero, in eodem chronico anno 321, Basileus Amasiae Ponticae episcopus coronam martyrii sub Licinio retulisse perhibetur. Theodorus quoque eamdem, teste Nicephoro, coronam adeptus est sabbato, septimo mensis Februarii die, sicut in martyrii ejus Actis, a Bollando editis, legimus. Atqui sabbatum die Februarii septima in annum Christi 319, dominicati littera D. notatum, non vero in annum 316, incidit. Lactantius igitur non ante hunc annum 319 divinarum Institutionum libros edidit.
 
 
-[0871C] {#pl.6.0871c}
+[871C] {#pl.6.871c}
 Nonne autem roboris ac firmamenti aliquid huic posteriori opinioni inde accedit, quod Lactantius significare videtur se ex Bithynia, unde a Diocletiano, sicut diximus, vocatus fuerat, prius secessisse, quam hos divinarum Institutionum libros emisisset in lucem? (lib. V Inst., cap. 2.) Non enim prorsus inepte colligi inde potest eos ab illo compositos, postquam se contulisset in Gallias atque ibi Crispus in ejus traditus fuisset disciplinam. At id anno 318 aut paulo post contigit.
 
 
-[0871D] {#pl.6.0871d}
+[871D] {#pl.6.871d}
 Quidam vero recentiores critici has utriusque et Baronii et aliorum sententiae difficultates sustulisse sibi videntur, dum dicunt factam fuisse a Lactantio duplicem horum librorum editionem. Opinantur enim illum primam his conscribendis manum admovisse, cum persecutione in christianos furente, in Bithynia degeret; deinde vero illos, data Ecclesiae pace, ab eo secunda manu retractatos, et auctos, publicam prolatos fuisse in lucem. Posteriorem vero hanc editionem vulgatam esse existimant longe post Cibalense bellum, et cum Lactantius apud Crispum Caesarem commorabatur in Galliis, ubi eam Constantino Magno nuncupavit. Nec parum forsitan huic opinioni favere videtur magna codicum manuscriptorum, ac praecipue in fragmentis quibusdam exhibendis varietas.
 
 
-[0872A] {#pl.6.0872a}
+[872A] {#pl.6.872a}
 At quid, quaeso, prohibet, quominus haec discrepantia in male feriatum et improbum quemdam veterum librorum corruptorem refundatur? Praeterea Lactantius, sicuti paulo ante annotabamus, satis aperte significat se hos libros non composuisse, quamdiu in Bithynia remansit.
 Urgebit fortasse aliquis a Lactantio, post publicatos divinarum Institutionum libros, editam fuisse eorum epitomen. Cur autem eam confecit, nisi maximam propter utilitatem, quam plurimi ex his libris perceperunt? Nonne ergo eamdem ob causam potuit ille secundam eorumdem librorum editionem divulgare, prima ut fieri solet, magis accuratam, atque idcirco altera magis utilem? Inficias quidem non ibimus, hoc fieri potuisse: sed utrum revera factum sit, nulla satis certa firmaque ratione stabilitur. Testis siquidem nobis est Hieronymus primam ac majorem hujus epitomes partem, a suo jam tempore fuisse amissam, quae quidem paucis abhinc annis, quemadmodum dicemus, reperta et edita est. At cur, quaeso, in tota illa epitome, cujus conficiendae laborem ab illius initio deprecatur, nullam duplicis divinarum Institutionum editionis, fecit mentionem? Neque etiam secundae horumce librorum editionis, ullum plane, nisi incertissimum omninoque fallax vestigium in ea, quam habemus, deprehenditur. Ergo aut nunquam haec secunda ab eo facta est, aut illius jacturam fecimus.
 
 
-[0872C] {#pl.6.0872c}
+[872C] {#pl.6.872c}
 Quae porro ex his diversis de horum librorum aetate sententiis verior sit, judicet aequus rerum aestimator, et eam amplectatur. Sed quodcumque judicium feratur, fatendum est hos libros editos fuisse intra annum 316 et 322. Atqui illud sex tantummodo annorum intervallum non tanti momenti pluribus videbitur, ut longius propterea disputationis filum trahatur. Interim expendamus utrum hi libri Constantino Magno, quod ad cognoscendum eorum tempus conducere potest, revera nuncupati fuerint.
 
 ### ARTICULUS II. Utrum Lactantius hos libros Constantino Magno nuncupaverit eumque una et altera oratione allocutus sit.
 ARTICULUS II. Utrum Lactantius hos libros Constantino Magno nuncupaverit eumque una et altera oratione allocutus sit.
 
 
-[0872D] {#pl.6.0872d}
+[872D] {#pl.6.872d}
 Duo potissimum in his divinarum Institutionum libris occurrunt loca, ubi Lactantius Constantinum Magnum compellat, hocque opus fausto nominis ipsius auspicio incohatum fuisse testificatur. Horum autem in priore auctor ejus perspicue asserit illum ex Romanis imperatoribus primum fuisse, qui repudiatis gentilium erroribus, verum Deum coluit, ac restitutam a se veram, scilicet Christi, religionem amplexus est (Lactant., l. I, c. 1) . Quamobrem ei pollicetur fore ut Deus felicitatem ei tribuat, quandiu imperii moderabitur gubernaculum, atque illud senex liberis tradat suis, quod ipse juvenis a patre accepit. Nec minus asseveranter promittit fore ut pro tam egregio pioque facinore dignam a Deo mercedem accipiat, et alii in aliis terrarum partibus, adversum Christianos tum adhuc saevientes, tanti sceleris poenas persolvant.
 
 
-[0873A] {#pl.6.0873a}
+[873A] {#pl.6.873a}
 In secunda vero, quae priore longior est, Constantino imperatori rursum gratulatur, quod ad humani generis tutelam, et restituendam Christianam religionem a Deo excitatus, nemo amplius ne Christiani quidem nomen ulli exprobrare auderet, ac exstinctis omnibus tyrannis, pericula quam plurima vitaverit, solusque totius mundi teneat imperium. Addit porro omnes Deum precari, ut ab eo protectus et custoditus, in ejus amore perseveret (Lact., l. VII, c. 26) .
 At Isaeus ac postea Thomasius variis rationibus primam orationem spuriam omnino et supposititiam esse existimant. Primo enim ea abest a septem Vaticanis, aliisque bene multis diversa manu exaratis, et aliis impressis codicibus, ac potissimum ab omnium antiquissimo manuscripto sancti Salvatoris Bononiensis exemplari. Deinde vero haec, inquit, oratio pugnat cum genuinis Lactantii libris, quibus significat christianos tum adhuc per totum terrarum orbem ab gentilibus et tyrannis crudelissime divexari. Audisti jam recitata a nobis superius ejus verba: neque haec minus perspicua videntur: « Nemo hujus tantae belluae immanitatem potest pro merito describere, quae uno loco recubans, tamen per totum orbem dentibus ferreis saevit, et non tantum artus hominum dissipat, sed et ossa ipsa comminuit, et in cineres furit, ne quis exstet sepulturae locus » (l. V, c. 11) . Atqui in illa ad Constantinum Magnum oratione tyranni non ubique, sed in quibusdam tantum orbis terrae partibus in Christianos saevire dicuntur.
 
 
-[0873C] {#pl.6.0873c}
+[873C] {#pl.6.873c}
 Verum haec specie verboque tenus repugnantia, non multum alios morantur. A nobis siquidem jam observatum est duplicem a Lactantio denotari Christianorum acerbissimam vexationem, unam a Diocletiano, alteram a Licinio excitatam, ac priorem quidem praeteritam, posteriorem vero praesentem. Si ergo alicubi, ut in citato loco, de illa etiam uti adhuc praesente loquatur, ibi non historici, sed oratoris sequitur morem, a quo res praeteritae tamquam praesentes non raro exhibentur. Sufficit autem ad utramque recte distinguendam, ut unius elapsum, alterius praesens indicetur tempus. Nihil porro vetat, quominus Liciniana persecutio, non ubique saeviens, designari potuerit.
 
 
-[0873D] {#pl.6.0873d}
+[873D] {#pl.6.873d}
 Minoris procul dubio ponderis illud est, quod urget Isaeus Lactantium, ubi celeberrimos memorat Christianae religionis defensores, nullum Arnobii praeceptoris sui, qui eodem ac ille tempore causam Christianorum agebat, habuisse sermonem. Rationes enim reddidimus, cur Arnobium praetermiserit, vel, si velis, pepercerit nomini ejus, ac venerandae semper magistri dignitati (supra, c. 3, art. 2) .
 Neque etiam validius videtur aliud ejusdem Isaei argumentum, inde petitum, quod varii scriptores, atque in primis Hieronymus, qui Lactantii opera sedulo recensuit, nullibi dixerint hosce Divinarum Institutionum libros Constantini Magni inscriptos fuisse nomini, aut illum in eis compellatum. Nam idem ipse Hieronymus simili silentio praeterivit cui pulcherrimus, ut ipse ait, Lactantii de Ira Dei liber, et alius de Persecutione, inscripti nuncupatique fuerint.
 
 
-[0874A] {#pl.6.0874a}
+[874A] {#pl.6.874a}
 Nec erat sane quod instaret Isaeus Lactantium ad hos edendos libros compulsum fuisse, cum Christianorum templum anno Christi, sicut diximus, 302 funditus dirutum vidisset; atque idcirco illorum editionem ad illud usque distulisse tempus, quo Constantinus Magnus pacem ecclesiis reddidit. Quid enim mirum est, si tempus ille exspectaverit magis opportunum, quo videlicet piissimus ille imperator, victo Licinio, tantum favebat Christianis, quantum Licinius ille adversus eos in quibusdam provinciis furebat ac bacchabatur?
 
 
-[0874B] {#pl.6.0874b}
+[874B] {#pl.6.874b}
 Major itaque ac tota pene difficultas posita videtur in manuscriptorum codicum auctoritate. Constantini quippe nomen, et verba quibus Lactantius eum alloquitur, penitus omissa sunt in antiquissimo Bononiensi, et aliis diversae aetatis manuscriptis codicibus, ac pluribus etiam editis, sed in aliis tamen non minori numero inveniuntur. Nam ut quinque Vaticanos, aliosque aut prius, aut posterius exaratos praetereamus, haec omnia exhibentur in Floriacensis olim monasterii, nunc regiae bibliothecae codice, qui ibi numero 3735 notatur, et ab annis 900 videtur exaratus. In altero autem quondam Claudii Puteani, jam vero regiae ejusdem bibliothecae numero 3736 ab annis circiter 800 descripto, ea Lactantii ad Constantinum allocutio non quidem occurrit, sed in illo hic legitur libri secundi titulus: « Incipit liber secundus Lactantii Caecilii Firmiani, de Origine erroris, ad Constantinum. » Neque id temere ab amanuensi librario scriptum putaveris. In eodem etenim codice idem Constantini nomen sic initio libri tertii praefigitur: « Vellem mihi, Constantine imperator, quoniam veritas, etc. » Similiter et quarti initio: « Cogitanti mihi, Constantine imperator, et cum animo, etc. » Rursus vero quinti exordio: « Non est apud me dubium, Constantine imperator, quin hoc opus, etc. » Longioris et fortasse parum utilis operae pretium foret alios omnes enumerare codices, in quibus ea omnia leguntur. Nam et horum codicum major est numerus, sed non plures diu ante vulgatas typis editiones scripti sunt.
 
 
-[0874D] {#pl.6.0874d}
+[874D] {#pl.6.874d}
 In hisce porro editionibus, ubi Constantini nomen, et Lactantii ad eum sermo reperiuntur, prior nominanda est, quae Romae ex domo Petri de Maximo, anno 1468, prodiit. Legitur quoque in editione Betuleii anno 1563 et aliis plerisque omnibus. Thomasius vero in illius, quam anno 1570 publici juris fecit, notis observat hanc Lactantii ad Constantinum orationem ab duobus Bononiensibus et quinque Vaticanis abesse, quam idcirco Isaeus, quemadmodum Constantini nomen, ex Lactantii textu postea abstulit.
 
 
-[0875A] {#pl.6.0875a}
+[875A] {#pl.6.875a}
 Non dubium itaque est quin tanta manuscriptorum codicum discrepantia suspensum teneat plurimorum animum, ne in unam citius inclinet, quam in alteram partem. Et certe si major Bononiensis codicis antiquitas aliis praeponderare videatur, aliorum tamen in Galliis descriptorum aetas, quae uno vel altero tantum saeculo posterior est, suum habet pondus, suamque auctoritatem. Huc accedit, quod nulla videatur ratio cur ea Lactantii oratio, et Constantini nomen his libris aut adjicerentur aut tollerentur. Nihil quippe haec conducunt ad Lactantii propositum, atque iis additis aut deletis, nec minus integri sunt ejus libri, nec meliores aut pejores. Postremo non ignobiles critici Lactantianum stylum agnoscunt in ea oratione, quae tolli facilius potuit, quam adjici.
 
 
-[0875B] {#pl.6.0875b}
+[875B] {#pl.6.875b}
 Verum majoris forsitan ponderis forent haec argumenta, si plura non essent alia fragmina, quae fraudulenter iisdem Divinarum Institutionum libris inserta videntur. Praeter alia quippe plura de quibus mox agendum, altera certe Lactantii ad Constantinum oratio, priore, uti animadvertimus, longior, sub finem totius operis in quibusdam editionibus tamquam genuina legitur, et in quibusdam aliis rejecta est ad marginem (l. VII Inst., c. 26) . Sed eam Isaeus neque in duobus manuscriptis Bononiensibus, neque in duodecim Vaticanis, neque in caeteris quos ipsi videre licuit, se invenisse profitetur. Neque alii etiam, posterioribus in Anglia, Cantabrigiae, et Oxonii editionibus praefecti, illam in iis, quibus usi fuerant, manuscriptis Anglicanis repererunt. Abest quoque a Romana editione, divulgata anno 1468, et ab eo, quem nos accurate recensuimus, codice manuscripto regiae bibliothecae, numero 3736, ab annis, ut diximus, circiter 800 exarato. De altero autem antiquiore ejusdem bibliothecae exemplari nihil statui potest; quando quidem ultima ejus folia post medium caput nonum libri septimi avulsa aut deperdita fuere.
 
 
-[0875C] {#pl.6.0875c}
+[875C] {#pl.6.875c}
 Cum itaque haec oratio sive allocutio tot antiquiorum codicum auctoritate destituatur, nonne inde haud incerto confici potest illam omnino spuriam esse et adulterinam? At si haec notha est, et conficta ab aliquo nugatore, cur non et alia prior? Sed par omnino non videtur ratio. Secunda etenim haec oratio longe majores suppositi additamenti notas prae se fert, quam prima. Haec quippe in multis, uti jam observavimus, exstat tam antiquioribus, quam recentioribus manuscriptis, illa in paucissimis, iisque aetatis ultimae. Deinde vero posterior non tantum huic priori, sed ipsimet genuino Lactantii textui adversatur. In illa quippe, uti observatum est, scriptor dixit christianos in magna saltem mundi parte horrendis suppliciis torqueri, caedi et necari: in hac e contrario, qui Dei nomen vitio verteret Christianis, esse neminem. In prima tyranni et Christianae religionis hostes infensissimi tum imperasse dicuntur: in altera asseritur eos, datis scelerum suorum poenis, jacere profligatos, solumque Constantinum summa rerum potiri. Nonne autem inde concludi haud absurde potest hanc secundam orationem supposititiam esse, ac vero Lactantii textui tam praepostere insutam, quam altera genuina, atque ab ipso reapse profecta haud immerito videtur? Quod si res ita se habeat, dicendum erit hos divinarum Institutionum libros a Lactantio, uti diximus, editos esse anno 320 aut 321, quo tempore jam susceptae erant Licinium inter et Constantinum inimicitiae ac simultates, et ille in christianos saeviebat. Verumtamen quia falsarii et vetustissimorum codicum corruptores tanta temeritate nefarias manus libris Lactantii inferre ausi sunt, quid de his orationibus statui debeat, expendas velim, et pronunties. Interim vero alia borum librorum loca examinanda sunt, quae similiter spuria, aut etiam depravata, et adulterata fuisse perhibentur.
 
 ### ARTICULUS III. De fragmentis pluribus quae spuria videntur, et Lactantii textui praepostere inserta.
 
 
-[0876B] {#pl.6.0876b}
+[876B] {#pl.6.876b}
 ARTICULUS III. De fragmentis pluribus quae spuria videntur, et Lactantii textui praepostere inserta.
 Omnibus scripta Lactantii legentibus obviam multa veniunt, quae in illius textum perperam intrusa plurimis non prorsus immerito jure videntur. Primum illud est: « Sicut mater sine exemplo genuit auctorem suum, sic ineffabiliter pater genuisse credendus est coaeternum. De matre natus est, qui ante jam fuit; de patre, qui aliquando non fuit. Hoc fides credat, intelligentia non requirat. Ne aut non inventum putet incredibile, aut repertum non credat singulare » (Lactant., l. II, c. 8 et 9). Multi autem haec ab insulsissimo quodam scriptore praepostere omnino addita existimant. Nam Isaeus nos admonuit ea deesse in antiquissimo Bononiensi, octo Vaticanis, aliisque optimis codicibus. Alii vero annotarunt illa quoque ab iis abesse, quos ad castigandam horum Lactantii librorum editionem prae manibus habebant. Desiderantur etiam in duobus vetustioribus regiae bibliothecae exemplaribus ab annis 900 et 800 exaratis.
 
 
-[0876C] {#pl.6.0876c}
+[876C] {#pl.6.876c}
 Deinde vero quisquis ea, quae fragmentum antecedunt et sequuntur, vel levissime legerit, confestim comperiet eo Lactantii sermonem plane turbari. Apertam insuper animadvertimus in hoc tametsi brevissimo additamento repugnantiam. Nam ibi Filius Dei Patri suo coaeternus, et nihilominus aliquando non fuisse, sive non coaeternus asseritur. Scimus quidem a Betuleio observatum in secunda editione Romana legi: « Qui aliquando non defuit. » Sed quis non videat hanc emendationem a scriptore aliquo oculatiore factam, ut tolleretur tam evidens contradictio? Recte ergo verba illa in aliis editionibus stellulis inclusa, melius in aliis ex textu ad marginem rejecta, in notis spuria esse animadvertuntur. Non desunt tamen docti quidam viri, qui haec genuina esse ac catholico sensu dicta existimant. Sed illorum rationes infra examinabimus, ubi de Filii Dei divinitate agemus.
 
 
-[0876D] {#pl.6.0876d}
+[876D] {#pl.6.876d}
 Nec multo post, ubi Lactantius de rerum omnium creatione disputare incipit, adjecta similiter videtur haec periodus: Fecit in principio bonum et malum, id plane quid sit, apertius explicabo; ne quis me ita loqui arbitretur, ut poetae solent, qui res incorporales quibusdam figuris quasi visibilibus comprehendunt, cum praesertim ipsum adhuc nihil esset. Tota enimvero haec periodus plane inconcinna, et Lactantio prorsus indigna, ab plerisque omnibus editionibus rejecta est; tum quia in manuscriptis Bononiensibus, undecim Vaticanis, aliisque quamplurimis non invenitur; tum quia Manichaei errores redolere pluribus visa est. Nos tamen illam legimus in antiquiore manuscripto codice regiae bibliothecae, qui numero 3735, sed non in altero, qui sequenti numero notatur. At inde nihilominus colligitur jam a longo tempore eam Lactantii nostri textui fuisse inepte adjectam. Neque immerito quidem. Nam haec verba ibi Lactantii sermonem perturbant et confundunt. Nonnulli praeterea addunt his verbis significari Deum fecisse bonum et malum, non modo ante creationem mundi, sed etiam ante Filii sui generationem. Si res ita sit, nihil profecto doctrinae Lactantii, ut postea ostendemus, magis contrarium fingi poterat.
 
 
-[0877B] {#pl.6.0877b}
+[877B] {#pl.6.877b}
 Paulo post in vetustiore codice regio media inter haec verba: Tam etiam charus est, et ista: Hunc ergo ex bono per se malum effectum, Graeci διάβολον, haec interjecta fuere: Etiam charus est. De quo nunc parcius, quod alio loco et virtus ejus, et nomen, et ratio enarranda nobis erit. Interim de hoc uberius, ut dispositio divina noscatur; quia nec bonum intelligi sine malo potest, nec malum aeque sine bono, et sapientia boni malique notitia est. Hunc ergo malum spiritum, Graeci διάβολον, etc. Sed haec neque in aliis manu exaratis codicibus, nec in editis pluribus occurrunt, nec ullus scriptor alicubi se ea legisse annotavit. Si ergo genuinum est hoc fragmentum, peccarunt profecto ii, a quibus avulsum aut omissum fuit. Si spurium et nothum, multo nequiores sunt, qui illud, data opera, textui Lactantiano inserere ausi sunt.
 
 
-[0877C] {#pl.6.0877c}
+[877C] {#pl.6.877c}
 Paucissima vero post verba, et ante haec: Exorsus igitur Deus, etc. interpositum est aliud additamentum, caeteris multo grandius, et cujus longitudo illud integrum a nobis describi non sinit. Ibi autem scriptis traditum legimus mundum a Deo creatum, ut rebus contrariis sibique repugnantibus constaret; factos etiam duos spiritus, unum bonum, pravum alterum, ut in illorum potestate essent, quae in mundo sibi invicem adversantur. Similiter Deus, uti ibidem asseritur, hominem creaturus, bonum fecit et malum, ut virtus esse posset. Quia tamen fas non est malum a Deo proficisci, ille constituit spiritum pravum malorum inventorem, deditque illi ad mala excogitanda ingenium et astutiam, ut in eo esset et voluntas prava, et perfecta nequitia. Ambos autem illos spiritus ad certamen sic composuit; ut alterum praeposuerit bono, et malo alterum. Postea creavit multos angelos repugnantis naturae, qualis deorum, quorum pars post mundum conditum a coelestis substantiae vigore descivit. Omnes porro angelos, quorum principes erant illi duo spiritus, fuisse in principio pares, et ejusdem apud Deum conditionis.
 
 
-[0878A] {#pl.6.0878a}
+[878A] {#pl.6.878a}
 Et haec quidem in hoc longiori sane additamento enarrantur. Sed Isaeus asserit illud non reperiri in antiquissimo Bononiensi codice, neque in duodecim Vaticanis, aliisque plurimis. Spark. vero notat illud etiam abesse ab Anglicanis, quorum copiam habuit, excepto tamen Bulliosensi. Deest quoque in editione Romana anno 1568 divulgata, et aliis emendatioribus, quemadmodum et in pervetusto regio exemplari numero 3736. Fatemur quidem illud a nobis inventum in altero antiquiori numero 3735, sed hoc ad marginem addito carmine: Qui legis haec, lector, foveas laqueosque caveto.
 Putavit itaque librarius, aut codicis emendationi praepositus, in hoc fragmento venenum propinari Manichaeorum, qui duo principia, unum bonum, et malum alterum imperite praedicabant. Eadem fuit opinio Isaei, qui in notis suis observat impium illud dogma numquam alibi clarius adstrui. Spark. tamen Betuleium castigat, quod in suis ad hunc locum commentariis scripserit Lactantium ibi pugnare contra errorem Origenistarum et Manichaeorum, qui Deum mali auctorem esse voluerunt. Caeterum Betuleius hoc additamentum asteriscis voluit includi, quia illud aut adulterinum, aut saltem plane dubium esse arbitrabatur. In eo autem mortiferum aliquod Manichaeorum virus versute et subtiliter insinuari inde colligi potest, quod illius auctor aperte pronuntiat Deum fecisse bonum et malum. Sed quoniam duriora videri poterant haec verba, ut ea corrigeret, aut mitigaret, paulo post addidit: Et quoniam fas non erat ut a Deo proficisceretur malum (neque enim contra se ipse faceret), illum constituit malorum inventorem, quem cum faceret, dedit illi ad mala excogitanda ingenium et astutiam; ut in eo esset et voluntas prava, et perfecta nequitia, et ab eo contraria virtutibus suis voluit oriri, eumque secum contendere, utrumne ipse plus bonorum daret, an ille plus malorum. Verum quid hac, inquiet aliquis, subdola emendatione voluit sibi versipellis ille scriptor? Nonne legerat quae paulo ante ab ipso Lactantio nostro vere scripta sunt, a Deo factum alterum spiritum, in quo indoles divinae stirpis non remansit: Itaque suapte invidia, inquit, tamquam veneno infectus est, et ex bono ad malum transcendit, suoque arbitrio, quod a Deo illi liberum datum fuerat, contrarium sibi nomen adscivit. Unde apparet cunctorum malorum fontem esse livorem. Nonne haec uti orthodoxa, ita satis clara et perspicua erant? Quid opus erat obscura et malitiosa aliqua interpretatione ibidem paucas post lineas adjecta? Quantumvis autem illa bono aliquo sensu explicari possit, cui, amabo te, credibile fiet omnia haec plane inutiliter ab Lactantio fuisse adjuncta?
 
 
-[0878D] {#pl.6.0878d}
+[878D] {#pl.6.878d}
 Praeterea in hoc additamento duo spiritus, quos Lactantius a Deo primum creatos memorat, dicuntur angelorum principes. Atqui in libro quarto, ad quem illius additamenti auctor nos mittit, prior spiritus a Lactantio appellatur verus Dei Filius (lib. IV, cap. 6 et 7) . Ad haec vero, angeli in eodem fragmento finguntur non unius, sed repugnantis naturae, qualis deorum. Sed ubi, quaeso, Lactantius ita umquam locutus est? Quid etiam quod scriptor ille ab Lactantiani sermonis imitatione ita recessit ut duas intra lineas haec verba, exorsus est fabricam mundi, repetantur. Denique quantum hoc additamento male interrumpitur oratio Lactantii, tantum illo sublato, tota sibi cohaeret, et aptissime connectitur.
 
 
-[0879A] {#pl.6.0879a}
+[879A] {#pl.6.879a}
 Aliud porro fragmentum, praecedente longius in libro septimo exhibetur (lib. VII, cap. 5) . Auctor autem illius declarat in aliis libris, et paulo antea se iis respondisse, qui objiciebant culpam hominis refundendam in Deum, qui malum sicuti et bonum fecit. Praeterea nulla, inquit, posset esse virtus, nisi Deus diversa fecisset. Sublato enim malo, bonum etiam tollitur. Fecit igitur Deus bonum et malum, ut virtutem exercitatione, et de malorum conflictatione redderet perfectam. Nulla enim sine hoste et certamine victoria est. Quemdam vero contra argumentantem sic inducit: Si bonum sine malo esse non potest, quomodo primum hominem dicis ante offensum Deum in solo bono fuisse, aut postea in solo bono futurum? Huic itaque continuo respondet se hanc quaestionem in prioribus libris praetermisisse; ut ibi opportuniori loco illa discuteretur. Quapropter ut eam nunc solvat, docet primo hominem constare corpore terreno, et anima tenui, sed aeterna; quae cum sibi contraria sint, necesse est hominem bono et malo esse obnoxium: Animae autem, inquit, adscribitur bonum, quia indissolubilis est; corpori autem malum, quia fragile est. Quamobrem bonum et malum separari non possunt, nisi anima a corpore separetur. Porro autem boni malique notitia simul primo homini data est: sed cum esset in bono tantum, id ipsum bonum esse ignorabat. Ast ubi primum percepit boni et mali intelligentiam, de beatitudinis loco in communem orbem relegatus est; ut experiretur bonum et malum, quorum naturam agnoverat. Unde apparet homini, ut bonum a malo discernat, datam esse sapientiam, quae sine malo stare non potest.
 
 
-[0879C] {#pl.6.0879c}
+[879C] {#pl.6.879c}
 Primus autem homo, pergit ille, quamdiu fuit in solo bono, vixit sicut infans boni et mali nescius. Sed non potest esse sapiens, et sine ullo malo beatus ante animae corporisque separationem. Tunc enim sicut corpus ita et malum concidet, atque solum bonum cum anima beata semper permanebit. Sic ergo Deus hominem in hac vita medium inter utrumque posuit, ut haberet boni vel mali sequendi licentiam. Sed quia mala bonis, et bonis mala apparentia permixta sunt, officium sapientiae desideratur; quo plus mente videamus, quam corpore. Cum autem id difficile et rarum sit, ideo sapiens, qui fragilia bona contemnit; et Christianus, qui pro fide nec tormenta nec mortem recusat, pro stulto habetur. Homo ergo a Deo factus est mortalis, et malis subjectus, ut virtutem caperet, eique virtus daret immortalitatem.
 
 
-[0879D] {#pl.6.0879d}
+[879D] {#pl.6.879d}
 Atque ita disputat auctor hujus fragmenti. At illud spurium, et Lactantio suppositum esse inde conficitur, quod illud Isaeus in codicibus Bononiensibus, duodecim Vaticanis, et aliis, Spark. vero in omnibus Anglicanis affirmant non inveniri. Neque a nobis etiam repertum est in vetusto codice regio numero 3736. De alio autem antiquiore nihil statui potest, quia ibi decurtatum mutilatumque fuit. Omittitur quoque in antiquis editionibus Romana, Florentina, Antuerpiensi et aliis melioribus. Betuleius vero suspicatus est illud a Gryphio omnium primo typis editum.
 
 
-[0880A] {#pl.6.0880a}
+[880A] {#pl.6.880a}
 Quapropter a plurimis repudiatur tamquam adulterinum. Quidam vero suspicantur illud fabricatum esse a veteratore quodam, ingenioso aeque ac callido, qui Lactantii stylum recte imitatus est. Sed hoc procul dubio non fuit difficile homini, qui sua dicta ex variis ipsiusmet Lactantii libris collegerat. Nobis tamen facile non persuadebitur tot uno in loco adhibitas a Lactantio comparationes, quot iste ingessit in primam hujusce fragmenti partem. Multo autem minus putamus eumdem Lactantium illa usum fuisse, quae desumitur ex Circo, contra quem tam vehementer, et jure tam merito declamat. Praeterea ille non obscure significat, quae in prima fragmenti illius parte disputantur, jam satis a se fuisse tractata: At enim, inquit, jam saepe dictum est virtutem nullam fuisse futuram, nisi haberet, quae opprimeret (Lact. cap. 22) . Auctor vero hujus additamenti palam declarat, aut potius fingit se haec leviter attigisse, quamvis ea quae ibi scripsit, ex quinto ac praecipue ex sexto Divinarum Institutionum libro delibaverit (lib. V, cap. 7 et 21; lib. VI, cap. 15; lib. II, cap. 12; lib. VII, cap. 4 et 5; lib. de Ira Dei, cap. 15) . Nec potiori ratione dicere poterat quaestionem de homine, qui sine malo esse non potest, in superioribus libris fuisse praetermissam. Quae enimvero ibi protulit, haec pleraque omnia ex secundo et septimo Institutionum, atque ex libro de Ira Dei excerpta fuisse quivis facile cognoscere poterit. Scimus quidem librum de Ira Dei a Lactantio, ut fusius infra ostendemus, editum fuisse post septem Divinarum Institutionum libros, ubi hoc additamentum legimus. At certe si ibi ab eo scriptum fuisset, et tanta cura hanc solvisset quaestionem, certe in libro de Ira Dei, ubi eam retractavit, non omisisset nos solito suo more ad hunc locum mittere, aut aliquam illius facere mentionem.
 
 
-[0880C] {#pl.6.0880c}
+[880C] {#pl.6.880c}
 Porro autem etiamsi Isaeus illud, sicut superiora fragmenta rejecerit, nec passus sit ea in Lactantii textu typis mandari, solius tamen Bononiensis codicis auctoritate fretus haec, ubi Lactantius de Cypriano disserit, illius inseruit textui: Unde apparet disertissimo et doctissimo viro, quantum ad sacrilegos attinet refellendos, non facultatem dicendi, sed consilium defuisse in eo praecipue, quod Demetrianum veritatis expertem, non ratione prudentiae humanae, qua uti in principio debuit, sed auctoritate coelestium praeceptorum, quorum ille se hostem fatebatur, exstinxit (lib. V, cap. 1) . At ibi solita Isaei desideratur diligentia, qui nobis expresse non edisseruit quo in manuscripto Bononiensi, an in vetustissimo, aut altero recentiore haec scripta sint. Tametsi vero in priore exstarent, numquid illius solius auctoritas prae caeteris omnibus valere debebit? Nonne et in eo sunt aliqua, sicut in aliis, librarii errata? At illud alicujus scriptoris esse additamentum inde patet, quod eadem de Cypriano postea et elegantius dicantur. Vero autem simile non est Lactantium censuisse repetenda esse haec injuriosa verba, quae de tam eximio scriptore non jure prorsus merito dicta vidimus. Nonne ergo multo verisimilius, ne dicam certius, est hanc repetitionem oscitanti librario esse adscribendam? (Lact. cap. 4.)
 
 
-[0881A] {#pl.6.0881a}
+[881A] {#pl.6.881a}
 Denique vir cl. Stephanus Balusius (Balus. lib. II, Miscell. pag. 46) aliud breve de extremo judicio fragmentum edidit, quod quidem in codice 1095 Colbertinae Bibliothecae post septem Divinarum Institutionum libros, et ante librum de Ira Dei descriptum invenerat. Codicis autem hujus auctoritate fultus, existimavit illud a Lactantio revera profectum fuisse. Balusium secutus est Thomas Spark., qui illud postea ex duobus Anglicanis codicibus in editione Oxoniensi typis excudi curavit. Nos vero duos alios, de quibus paulo post agendum, in Colbertina bibliotheca vidimus, ubi etiam idem fragmentum eodem modo reperitur. Verum quomodo fieri potuit, ut illud in his tantum, quae profecto recentissima sunt, exemplaribus, non autem in aliis longe pluribus et antiquioribus occurrat? Cur etiam in hisce manu tam recenti scriptis libris suo in loco descriptum non fuit? Nonne inde concludi potest nullam esse rationem, cur illud ex Lactantii nostri potius quam alterius auctoris libris transcriptum dicatur? Ut ut sit, tanti breve hoc fragmentum non est momenti, ut in illius inquirendo parente diutius detineamur. Nihil novi enim nobis suppeditat, nisi Heliae Thespitis nomen, qui, ut ibi traditur, fide (mss. duo Anglicani, fidem) Judaeorum Antichristum persecutus est. Sed vereor, ne et haec verba cum iis non convenire possint, quae Lactantius et in libro septimo Institutionum, et in epitome de Judicio extremo scriptis tradidit.
 
 
-[0881C] {#pl.6.0881c}
+[881C] {#pl.6.881c}
 At mirum sane quanta confidentia recentior quidam criticus (Simon. Epist. XXV select. Roterodami, anno 1704) in una ex selectis suis epistolis asseruit haec omnia fragmenta, de quibus hactenus disputavimus, genuina esse ac sincera, atque a Lactantii textu ab iis fuisse amputata, qui in monasteriis olim codicum veterum praeerant emendationi. Nos vero ibidem monitos esse voluit fore ut in altera epistola, ne in hac longior esset, eadem tantummodo fragmenta examinet. An fidem liberaverit, nobis est incompertum. In citata autem epistola fatetur ea additamenta, in quibus Manichaeorum errores deprehenduntur, in meliorum codicum manuscriptorum parte non inveniri. Sed audacter affirmat a multis saeculis emendatores horum codicum ex auctorum textu haec et alia plura sustulisse, quae sibi orthodoxa non videbantur. Denique haud dubitanter asseverat Lactantium, qui theologicis dogmatibus nostris non perfecte imbutus fuerat, potuisse falsis Manichaeorum, a Gnosticis oriundorum, infici opinionibus.
 
 
-[0881D] {#pl.6.0881d}
+[881D] {#pl.6.881d}
 Sed vide, quaeso, insolitam plane hominis, cui critici nomen tanto in amore et deliciis est, sagacitatem, novumque profecto argumentandi genus. Lactantius, ait vir ille criticus, potuit Manichaeorum erroribus coinquinari; ergo his revera coinquinatus est; ergo illa, de quibus agitur, scripsit fragmenta; ergo monachi codicum emendatores illa amputaverunt. O dignam certe tanto critico argumentationem! Sed ut tanti sceleris monachos accusaret, prius ipsi probandum erat Lactantium his Manichaeorum erroribus revera fuisse contaminatum, deinde scripta esse a Lactantio illa additamenta, ac quando a monachis avulsa, aut in posterioribus non descripta codicibus. At haec nunquam sane probabit, aut ullus alius probare poterit. Praeterea vero pluribus rationibus demonstravimus notha et spuria esse ea omnia additamenta, atque ea potissimum quae Manichaeorum virus venenumque redolere videntur. Nec minus clare ac perspicue ostendimus plerisque iisdem fragmentis orationem Lactantii praepostere turbari, atque oppositos ejus doctrinae propugnari errores. Sed pudet longiorem operam perdere in refellendis calumniis, quibus neotericus ille scriptor non solum fidem monachorum, sed vetustissimorum etiam scriptorum doctrinam in suis passim scriptionibus infamare frustra conatus est. Parcendum tamen homini, qui antequam animam anno 1712 ageret, veniam ab iis, quos tam graviter, quam immerito offenderat, publice petiit, obiitque in catholicae Ecclesiae sinu. Unum certe optandum, ut ad meliora animum eruditionemque suam convertisset.
 
 ### ARTICULUS IV. De variis erroribus Lactantio adscriptis.
 
 
-[0882B] {#pl.6.0882b}
+[882B] {#pl.6.882b}
 ARTICULUS IV. De variis erroribus Lactantio adscriptis.
 Si quae in additamentis, hactenus recensitis, sint Lactantii errata, haec non Lactantio nostro, ut vidimus, sed aliis otio suo abutentibus, tribuenda esse plerique omnes haud plane immerito arbitrantur. Ad ipsummet vero Lactantium spectant plurimae falsae opiniones, omnisque prorsus generis errores, quos multi sane sibi visi sunt in ejus passim scriptis deprehendisse. Tantus vero eorum est numerus, ut vix unquam alius scriptor tam saepe in paucis libris errasse videatur. Aliqui enim centum et septuaginta illius errata olim numerabant, alii ea postmodum ad quatuor supra nonaginta, alii vero ad minorem numerum redegerunt. Major autem illorum pars ad fidem orthodoxam, minor ad moralem disciplinam, minima ad res physicas pertinet. Sed quo major fingitur eorum numerus, eo facilius omnes intelligunt plura ex notatis locis sana esse, nec digna plane quibus illa censoriae severitatis nota inuratur. Quamobrem in Romana Operum Lactantii editione, anno 1468 divulgata, frater Antonius Raudensis Theologus, sicut ibi scriptum legimus, a fratre Adamo Genuensi his versibus redarguitur: Hic male corripuit stolidis Antonius ausis Auctorem, in variis causa pianda locis. Non erat in tenebris errantis imaginis astrum Dicere, vel nitidum luce carere jubar. Denique cum sanctae Ecclesiae pia lumina constet Obsequio ex tanto conticuisse viro: Tu vero eloquio lingua interdicta latino I cubitum; nam te pensitat elleborum.
 
 
-[0883A] {#pl.6.0883a}
+[883A] {#pl.6.883a}
 Verumtamen non defuerunt postea inter recentiores heterodoxos non pauci, qui Lactantium vel aliorum adhuc errorum accusaverint, vel ipsum eorum, quae defendere frustra conantur, falsorum dogmatum fecerint conscium et fautorem. Sed tantam temeritatem postea opportuniori loco, ne eadem repetantur, duximus esse castigandam.
 Gravioris procul dubio momenti debet esse testimonium Damasi Papae, qui in sua ad Hieronymum epistola hoc de Lactantii nostri epistolis tulit judicium: Fateor tibi eos, quos mihi jam pridem Lactantii (duo mss. Lectitanti) dederas libros, ideo non libenter lego; quia et plurimae epistolae ejus usque ad millia spatia versuum tenduntur, et raro de nostro dogmate disputant: quo fit, ut et legenti fastidium generet longitudo, et si quae brevia sunt, scholasticis magis sint apta, quam nobis, de metris, et regionum situ, et philosophis disputantibus, plures mss. et edit. disputandis, alii disputantia. At his Damasus verbis: Raro de nostro dogmate, nihil aliud significare videtur; nisi eas quas Hieronymus proposuerat, de quibusdam sacrae Scripturae locis quaestiones. Deinde vero haec Damasi censura spectare tantum videtur Lactantii, si nomen ejus ibi scriptum sit, epistolas, non autem divinarum Institutionum libros, in quibus, sicut in aliis, plura sane, uti ex illorum analysi, et aliis infra fusius dicendis, facile dignosci potest, de nostris dogmatibus et placitis nec jejune, nec indocte disputat. Quid vero, quod Hieronymus, ad quem scripsit Damasus, sic de iisdem Lactantii libris loquitur: Firmianus quoque noster in praeclaro Institutionum suarum opere, Y litterae meminit, et de dextris et sinistris, hoc est, de vitiis et virtutibus, plenissime disputavit (Hieronym. Comment. in Eccles. pag. 770) . De ipsius autem epistolis nihil possumus certo definire; quandoquidem nullae ad nos pervenerunt.
 
 
-[0883C] {#pl.6.0883c}
+[883C] {#pl.6.883c}
 At saltem Gelasius primus, inquiet aliquis, in concilio Romano, opera Lactantii, cum aliis, quae catholica et apostolica romana Ecclesia non recipit, his rejecit verbis: Opuscula Lactantii apocrypha. At plures olim dubitaverunt utrum ea verba genuina germanaque sint. Nos vero certo certius scimus illa in omnibus antiquioribus et melioris notae manuscriptis codicibus reperiri. Sed non minus compertum habemus hoc Gelasii papae decreto plura veterum Ecclesiae Patrum, uti Tertulliani, Eusebii Pamphili, et aliorum scripta, tamquam apocrypha amandari, quae nihilominus sana et orthodoxa esse omnes ultro fatentur. Eo itaque nomine notata fuerunt, vel propter alias eorumdem scriptorum lucubrationes, erroribus infectas; vel propter quaedam errata, quibus alicubi asperguntur. Nemo autem negare potest Lactantium nostrum hos divinarum Institutionum libros conficiendo, in plures impegisse errorum scopulos, atque in eum in primis, quem Chiliastae de millenario Christi post extremum judicium in terris regno finxerant. Nonne autem is solus error praedictae Damasi censurae locum dare potuit? Nos autem de illo egimus, et infra adhuc aliquid dicemus.
 
 
-[0884A] {#pl.6.0884a}
+[884A] {#pl.6.884a}
 Alios porro sive veros, sive adscriptos illi errores solito candore nostro sic suo loco exponemus, ut, iis ulla absque dissimulatione explicatis, palam omnibus faciamus, quid in illis reprehensione dignum sit. Verum eadem ingenuitate alios eluemus, qui ei a quibusdam inconsiderantia, aut malevolentia adscribuntur. Nihil quippe nonnullis recentioribus magis cordi est, quam ut veterum Ecclesiae Patrum lapsus erroresque augeant et muliplicent. Nonnunquam tamen versuti illi homines simulant se illos aliquantulum excusare; quia errare humanum est, aut quia vetustis scriptoribus, ex ethnicorum ad Christi religionem venientibus, nondum satis explorata fuerant sacra nostra documenta. Sed hac subdola fraudulentaque excusatione nihil aliud agunt, quam ut illorum, et antiquae ac semper venerandae traditionis infirment eleventque auctoritatem.
 
 
-[0884C] {#pl.6.0884c}
+[884C] {#pl.6.884c}
 Caeterum qualescumque sint Lactantii naevi, aut errores, nos certe paulo post ostendemus Christianae religionis veritatem validissimis ab illo demonstrari rationum momentis. Negari quoque non potest in ejus libris plura christianae fidei de sacra Scriptura, de Deo, de Christo Domino, de veteri et nova lege, hujusque praeceptis et institutis documenta recte ab eo explicari, asseri et confirmari. Sed haec clarius et fusius traduntur in Divinarum Institutionum libris. Quapropter him rito censentur praecipuum esse illius opus, magna cura, animique contentione elaboratum. Neque tamen illud ea sola sacra, sed profana quoque et varia ac multiplici eruditione refertissimum est.

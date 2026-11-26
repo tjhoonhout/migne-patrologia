@@ -1,30 +1,29 @@
 ---
-id: pl.129.6672
-sigla: pl.129.historical-notice-on-pope-formosus
+id: pl.129.6672.la
+work: pl.129.6672
 title: "Historical notice on Pope Formosus"
-work: "Historical notice on Pope Formosus"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
-columns: "129–0824B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 129"
+columns: "129–824B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6672.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Historical notice on Pope Formosus
 
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 129  
-**Columns**: 129–0824B  
-
+**Columns**: 129–824B  
 [129] {#pl.129.129}
 Notitia historica
 NOTITIA HISTORICA.(Apud Mansi, Conciliorum amplissima Collectio.)
 Formosus religione, morum integritate atque doctrina laudatissimus, electione tumultuaria, elevante se contra eum Sergio diacono, anno Domini 791 creatus est pontifex, vere optimus, ut constat ex Luitprando. Eumdem Stephano V immediate subrogatum fuisse, praeter Luitprandum et Flodoardum libro quarto capite primo, asserunt omnes antiqui Romanorum pontificum scriptores, omniaque veterum Graecorum antiqua monumenta. Nam in codice Columnensi Graeco supra saepius citato, ubi redarguitur pseudosynodus Photiana, successorumque Nicolai et Adriani Romanorum pontificum series texitur, haec habentur: Post Adrianum hunc Joannes; post Joannem Marinus; post Marinum Adrianus; alter deinde Stephanus V, deinde Formosus: post hunc alii quatuor, videlicet Bonifacius, Stephanus, Romanus, et Theodorus: et post hos Joannes, qui haec scripsit. Quod igitur Leo Ostiensis Historiae Cassinatis libro primo, capite quadragesimo octavo, Formosum Adriano subjungit, et Stephano V anteponit, nisi fortasse intermediis omissis de Stephano VII qui vulgo sextus nuncupatur, intelligi velit, erroneum est. Marianus vero et Sigebertus, eorumque imitatores recentiores historici, nonnisi per somnum excogitasse videntur, quod Agapetum et Basilium duos imaginarios pontifices nunquam visos vel auditos Stephano ejusque posteris anteponunt. Hunc Anastasius in Nicolao magnae sanctitatis episcopum nominat. Hincmarus Rhemensis archiepiscopus, teste Flodoardo libro tertio historiae Rhemensis capite 20, eidem scripsit, collaudans ejus quam audierat sanctitatis et scientiae famam, quaerensque ejus habere familiariatem: et ut ipse pro se dignaretur orare, vicem rependere spondens, et quaedam ei munera mittens, ut sui memoriam in orationibus habeat. Episcopatum Portuensem multo tempore pie et sancte administravit, adeo ut judicio sanctissimi Nicolai papae I dignus habitus fuerit, qui ad Bulgaros fide orthodoxa imbuendos apostolus mitteretur: cumque ibidem annis plurimis degisset, gentemque illam ad Christi fidem convertisset, majorem sibi inde gloriam comparavit. Hunc Joannes papa VIII, qui magno suo dedecore res suorum praedecessorum bene dispositas visus est aversari (nam Photium Constantinopolitanum et Zachariam Anagniae episcopum, quos Nicolaus et Adrianus praedecessores Joannis saepius damnaverant, vixque ad poenitentiam vel laicam communionem recipiendos esse juste statuerant, ille non tantum restituit, verum etiam ipsum Zachariam Anagninum honorifico munere bibliothecarii apostolicae sedis auctum, consiliarium suum fecit, eique legationes plures credidit), episcopatu depositum, degradatum, et ad sortem laicorum redactum ab urbe relegavit, purareque coegit, se nunquam episcopatum suum repetiturum, sed laica communione contentum deinceps quieturum. Qua de causa Joannes in eum hac ratione animadverterit, non constat: nisi quod fortasse ob res male gestas, a Formoso correptus, et admonitus, ipsum velut rebellem ex albo episcoporum eradendum esse putaverit. Marinus, Joannis papae successor, virum meritis supra recensitis insignem apostolatus honore condecoratum, hac ignominia obrutum, ut par erat, erexit, erectumque haud dubie a juramento per vim et metum extorto absolvit, et pristinae dignitati restituit. Obtemperans et sententiae et mandato pontificis Formosus, episcopatum resumpsit. Cumque hoc potissimum tempore pessimorum tyrannorum invasione Romana Ecclesia gravissime affligeretur, ipse vero Formosus Portuensis episcopus toto terrarum orbe, ut supra ex Flodoardo et Luitprando ostendimus, sanctissimus simul et doctissimus haberetur et coleretur: bono totius Ecclesiae catholicae, prout saepius factum fuerat, ex episcopo Portuensi ad moderandas habenas totius orbis catholici translatus est ad episcopatum et pontificatum Romanae Ecclesiae: cujus initio, epistolam illam, quam Stylianus destinaverat ad Stephanum V, priusquam Romam afferretur defunctum, accepit, aliamque infra exstantem reddidit. Valde sollicitus fuit ut Carolum Simplicem filium Ludovici Balbi legitimum Galliarum regni haeredem in regno stabiliret, ut videre est ex epistolis, quas hac de re apud Fulconem. Widonem qui ante 15 annos sibi nomen imperatoris usurpaverat, ut ex quodam antiquo diplomate docet Baronius, anno pontificatus sui 2, filium vero ejusdem Widonis Lambertum sequente anno, Occidentis imperatores legitime creavit, unxit et coronavit. Quare non aliter quam per subreptionem, ut Acta concilii Romani sub Joanne IX testantur, accidisse potuit, quod idem pontifex Formosus anno pontificatus sui sexto et ultimo Arnulphum vocaverit, eique coronam imperii occidentalis imposuerit. Corrigendus est igitur communis error choronographorum, qui contra praescriptum sacrorum canonum, et auctoritatem sedis apostolicae, post Carolum Calvum, Widone et Lamberto omissis, in serie Occidentalium imperatorum enumerant Arnulphum, qui legitime nunquam electus et coronatus, imperatoris titulo nunquam condecorandus erat. Per electiones et coronationes supra enarratas civium Romanorum invidiam et odium maximum incurrit; eorumque vivens simul et mortuus gravissimas injurias, contumelias ac sacrilegia sustinuit. De iis quae a Romanis civibus passus est vivens, Luitprandus lib. I, cap. 8, his verbis enarrat: Hoc in tempore Formosus papa religiosus a Romanis vehementer afflictabatur, cujus et hortatu rex Arnulphus Romam advenerat. In cujus ingressu ulciscendo papae injuriam multos Romanorum principes obviam sibi properantes decollari praecepit. Quas injurias, quaeve probra successores illius Stephanus VI et Sergius III vel per facti ignorantiam, vel per summum sacrilegium eidem pontifici intulerit, quomodo exhumatus et tribus digitis mutilatus sit, iteratis et repetitis ordinibus eorum quos Formosus ordinaverat, dicam infra ad Stephanum VI.
 
 
-[0824B] {#pl.129.0824b}
+[824B] {#pl.129.824b}
 Anno Domini 896 pontificem a scriptoribus hujus temporis valde commendatum obiisse, postquam sex annis sedem pontificiam tenuisset, testantur Regino, Luitprandus et Adamus Bremensis. Errant ergo recentiores qui anno 895, anno pontificatus sui quinto, eumdem ex hac vita decessisse scribunt. (BARON. tom. X Annalium.)

@@ -1,17 +1,17 @@
 ---
-id: pl.046.4248
-sigla: pl.46.new-order-compared-with-the-old-order
+id: pl.046.4248.la
+work: pl.046.4248
 title: "New Order Compared with the Old Order"
-work: "New Order Compared with the Old Order"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 46"
+authority-type: father
+edition: "PL 46"
 columns: "46"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4248.xml)"
 status: current
-anchors: "sigla.reference — {#pl.46.colN}"
+anchors: "migne-column — {#pl.46.colN}"
 ---
 
 # New Order Compared with the Old Order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.46.colN}"
 **Author**: The Editors  
 **Series**: PL 46  
 **Columns**: 46  
-
 [46] {#pl.46.46}
 Ordo novus comparatus cum ordine veteri
 S. AUGUSTINI EPISCOPI OPERUM ORDO NOVUS CUM ORDINE VETERI COMPARATUS.

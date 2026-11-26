@@ -1,17 +1,17 @@
 ---
-id: pl.184.1402
-sigla: pl.184.rhythmic-jubilus
+id: pl.184.1402.la
+work: pl.184.1402
 title: "Rhythmic Jubilus"
-work: "Rhythmic Jubilus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1320"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1402.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Rhythmic Jubilus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1320  
-
 [184] {#pl.184.184}
 Jubilus rhythmicus
 JUBILUS RHYTHMICUS, DE NOMINE JESU.

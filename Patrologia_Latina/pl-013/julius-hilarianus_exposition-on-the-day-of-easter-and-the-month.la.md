@@ -1,17 +1,17 @@
 ---
-id: pl.013.6250
-sigla: pl.13.exposition-on-the-day-of-easter-and-the-month
+id: pl.013.6250.la
+work: pl.013.6250
 title: "Exposition on the Day of Easter and the Month"
-work: "Exposition on the Day of Easter and the Month"
 creator: "Julius Hilarianus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6250.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Exposition on the Day of Easter and the Month
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Julius Hilarianus  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Expositum de die Paschae et mensis
 QUINTI JULII HILARIANI EXPOSITUM DE DIE PASCHAE ET MENSIS.
@@ -94,5 +93,5 @@ Universa, Deo favente, decurrentes explicuimus, quidquid ad rationem Paschae fue
 Quintus Julius Hilarianus explicuit, emendavit die III nonarum Martiarum Caesario et Attico consulibus.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 Vid. supra Prolegom. cap. 9, §§ 1 et 2. Hoc Expositum legitur apud Gallendium in appendice tomi ex quo Hilariani Ms. tertiu. Ms. Quartu. Ms. die. Ms. quintu decimu. Ita saepius quoque in sequentibus ista exprimit codex ms. Legendum affabre. Ms. Moysen. Scilicet, quod mensis primus nobis sit determinandus. Ms. Januaris. Scil. factam et ubi. Ms. enarravimus. Ms. Die. Ms. Die. Ms. is ut saepe. Ms. definisse. Ms. epagomenos. Vacivi. Leg. forte vacui, ut paulo ante. Sic et paulo post. Ms. epagomenos. Veris scilicet. Ms. detrimentaque. Ms. mensum. Ms. eomeia. Ms. detrimenta. Lege veris. Ms. mensuum. Ita sane in ms. apparet legendum esse dodrantem. In sequentibus eadem ratione scriptum inveniemus. Ms. exitum. Ms. abscessu. Ms. ebdomadum. Ita et in seq. Ms. vesperae. Ita et in seq. Ms. alia vespera. Lege mensium. Ms. dedicavis. Ms. plena. Ms. ei. Ms. ratione. Ms. intelligimus. Leg. diem. Ms. die. Ms. Istrael. Sic et saepe alibi. Leg. vesperam. Ms. vespera. Leg. celebrari. Scil. esse ut passim. Ms. pro verbo faciunt habet signum id significans, ut apparet. PFAFF.--Numerus CCCLIV quinquies multiplicatus reddit CICDCCLXX, ut proinde littera quam refert ms. pro CIC accipienda videtur. Editori autem seu typothetae exciderit hujusmodi nota CIC millenarii. Quod quidem meus Galliciolius probe advertit. Faciunt non exstat in ms. Ms. Caesariis. Ms. puritatem. Ms. Consulatu Arcadi.

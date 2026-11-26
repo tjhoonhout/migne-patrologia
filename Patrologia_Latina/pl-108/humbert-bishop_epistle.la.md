@@ -1,17 +1,17 @@
 ---
-id: pl.108.5982
-sigla: pl.108.epistle
+id: pl.108.5982.la
+work: pl.108.5982
 title: "Epistle"
-work: "Epistle"
 creator: "Humbert, Bishop"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 108"
+authority-type: father
+edition: "PL 108"
 columns: "108–1107B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5982.xml)"
 status: current
-anchors: "sigla.reference — {#pl.108.colN}"
+anchors: "migne-column — {#pl.108.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.108.colN}"
 **Author**: Humbert, Bishop  
 **Series**: PL 108  
 **Columns**: 108–1107B  
-
 [108] {#pl.108.108}
 Epistola
 EPISTOLA HUNBERTI EPISCOPI AD RABANUM.

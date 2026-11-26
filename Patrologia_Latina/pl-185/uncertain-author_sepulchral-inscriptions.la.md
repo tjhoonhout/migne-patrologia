@@ -1,17 +1,17 @@
 ---
-id: pl.185.1959
-sigla: pl.185.sepulchral-inscriptions
+id: pl.185.1959.la
+work: pl.185.1959
 title: "Sepulchral Inscriptions"
-work: "Sepulchral Inscriptions"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1959.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Sepulchral Inscriptions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Tituli sepulcrales
 DESCRIPTION DES TOMBEAUX ET SÉPULTURES QUI EXISTAIENT AUTREFOIS DANS L' ABBAYE DE CITEAUX.( Voyage littér. de deux Bénéd. Paris, 1717, iu-4,, pag. 198.-- Mém. de l' Acad. des Inscript. et Belles-Lettres, t. IX, Paris, 1736, p. 193,--Ms. 357 de la biblioth. publ. de Dijon.)
@@ -249,5 +248,5 @@ Le P. Martène a traduit ainsi ces vers: Quam barbara manus manum Praecursoris P
 L' abbaye de Cîteaux portait semé de France, en coeur un écusson de Bourgogne ancien, bandé d' or et d' azur de six pièces à la bordure de gueules.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 M. de Mautour passait les vacances, pendant sa jeunesse, dans un ancien domaine de famille, à Brazey en Plaine (Côte-d' Or). Il visitait souvent l' Abbaye de Cîteaux, qui n' était éloignée de Brazey que de deux lieues. Depuis lors il y était retourné trois foïs: son dernier voyage eut lieu en 1721. Le ms. 357 de la bibliothèque publique de Dijon renferme les remarques de Dom Cotheret, et la première rédaction de M. de Mautour. Hist. de l' image miraculeuse de N.-D. de Bon-Espoir, Dijon, 1733, 1777 et 1823. On voyait la devise TANT L. VAUT dans tous les châteaux de Philippe Pot, dans toutes les chambres, sur toutes les cheminées, et sur tous les vitraux. Duo désigne f' Ancien et le Nouveau Testament, et septem les sept arts libéraux.

@@ -1,17 +1,17 @@
 ---
-id: pl.040.2858
-sigla: pl.40.book-of-sentences
+id: pl.040.2858.la
+work: pl.040.2858
 title: "Book of Sentences"
-work: "Book of Sentences"
 creator: "Augustine of Hippo; Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2858.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Book of Sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo; Various authors  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Liber sententiarum
 VIGINTI UNIUS SENTENTIARUM SIVE QUAESTIONUM LIBER UNUS.
@@ -35,7 +34,7 @@ Cum Apostolus dicat, omnia in figura contigisse Judaeis (I Cor. X, 11) , umbras 
 ### SENT. III.-- De quaestione fati et fortunae.
 
 
-[0726] {#pl.40.0726}
+[726] {#pl.40.726}
 SENT. III.-- De quaestione fati et fortunae.
 Quia tuum animum non leviter moveri, et cum praesens essem adverti, et nunc tuis litteris gratius certiusque cognovi, rescriptum tibi non parvi voluminis debeo, etc. Ero tamen alacrior si et saepe commemorare me litteris tuam non pigeat Charitatem, et quid de hac epistola sentias, rescripto edocueris 6 .
 
@@ -46,7 +45,7 @@ Non oportet moveri, cum magicis artibus miracula fiunt plerumque similia miracul
 ### SENT. V.-- De piscibus centum quinquaginta tribus.
 
 
-[0727] {#pl.40.0727}
+[727] {#pl.40.727}
 SENT. V.-- De piscibus centum quinquaginta tribus.
 Potest etiam si numerus iste consideretur, occurrere ad Ecclesiae sanctitatem, etc. . . . . ubi peccatores, qui ad sinistram pertinent, non inveniuntur 8 .
 
@@ -61,7 +60,7 @@ Excepto eo quod omni fide dignum est, nihil Deum non posse, tali etiam ratiocina
 ### SENT. VIII.-- De fide, spe et charitate.
 
 
-[0728] {#pl.40.0728}
+[728] {#pl.40.728}
 SENT. VIII.-- De fide, spe et charitate.
 Fides sine spe et charitate est, si dicas: Credo vera esse ad quae me vocas; sed ego ea capere non possum, nec volo. Fides sine spe cum charitate est, si dicas: Credo vera esse ad quae me vocas, et volo ea consequi; sed non possum. Fides cum spe sine charitate est, si dicas: Credo vera esse ad quae me vocas, et ea possum assequi si velim; sed nolo. Charitas sine spe et fide est, si quis dicat, vehementer se velle sine illecebris corporis sui vivere in aeternum; sed neque credere esse vitam aeternam, nec, si sit, eam se posse assequi. Cum fide sine spe charitas est, si et desiderare se vitam aeternam, et credere esse quis dicat; sed se posse assequi neget. Spes autem sine fide quomodo esse possit, non invenio. Nemo enim sperat se posse assequi quod esse non credit. Oportet ergo inesse animo omnia tria, fidem, spem et charitatem; ut et credat vera esse ad quae vocatur, et speret se posse assequi, et omnino ea diligat.
 
@@ -77,7 +76,7 @@ Antequam peccasset Adam, anima erat rationalis, perfecta et beata: corpus habens
 SENT. XI.-- De casu peccantis.
 
 
-[0729] {#pl.40.0729}
+[729] {#pl.40.729}
 Casum peccantis ex arbitrio libero venientem, quem nulla inopia, neque cupiditas perurgebat, quaerimus. Suspicari autem videor qualitate materiae factum. Sed occurrit Dei opus, Dei perfectio, a quo talis ac tantus fieri meruit; et omnes nobis rationes confundit, ne Deus meliore consilio de illa desperans materia, ideo liberum arbitrium dederit, ut si peccatum obreperet, recte alienus a culpa esset.
 
 ### SENT. XII.-- Cavendum ne putetur quidquam esse verius quam omne quod est ex eo quod per se ipsum est.
@@ -103,7 +102,7 @@ Modo, si placet, auribus aequis atque mente pura Operum accipe prima Dei: quae t
 ### SENT. XVII.-- Quod notitia evidentior boni, mali est experimentum.
 
 
-[0730] {#pl.40.0730}
+[730] {#pl.40.730}
 SENT. XVII.-- Quod notitia evidentior boni, mali est experimentum.
 Item non esse bona dulcia, si non paterentur adversa. Item bonum quod obtemperando minus diligebat, ardentius diligit comparando. Non erit magnus, magnum putans si cadunt ligna, lapides, et moriuntur mortales 26 . Quod si artifex de tali materia faciat aliquid quod melius illo est, nonne melius se ipso aliquid fabricavit? Nullo modo: quia non solum melior, sed ne par quidem arti potest esse materia. Sic enim materia est subjecta artifici: si subjecta est, inferior sit necesse est.
 
@@ -114,14 +113,14 @@ De Filio. De semper nato. De Unigenito. De Verbo. Mensura unum potest intelligi.
 ### SENT. XIX.-- De ideis.
 
 
-[0731] {#pl.40.0731}
+[731] {#pl.40.731}
 SENT. XIX.-- De ideis.
 Omnis transitus de loco in locum per lineam fit; quoniam omne latum linea sibi conjungitur, et omne corpus linea sibi conjungitur, quae linea utique corpus non est: ita et omnis transitus in anima, id est, mutatio vel affectio, qua modo stulta, modo sapiens, per quasdam utique lineas, id est, per quosdam transitus medios fit, quomodo ipsa de nihilo facta est. Homo si verum sciat, pene Deus est: Deus si verum nescit, non pene, sed bene lapis est. Mens autem hominis quam optimo motu ferri debet. Quo igitur circuitu movenda est? Est autem optimus mentis circuitus rationalis cogitatio, quae ab eo quod quaeritur profecta, per succedentium argumentorum circulum certior redit in locum. Ideoque etiam similitudines intellectui idoneae sunt, quod per ipsum motum quem natura desiderat, animo exhibeantur. Nam quasi auferunt animos ab eo quod agitur, et illo iterum referunt: sed quod efferunt, contra pigritiem fit; quod referunt, contra errorem. Unde placuit etiam priscis sapientibus quasdam res imaginibus signare fabularum, ut cum ad eas fertur intentio, referturque ad id quod significant, motu suo mens etiam cum ludit, exerceatur in disputatione. Praevidendum ne quis mentiatur. Omnis anima affectibus mutatur: nam et in officiis mutabilis est. Deus est enim solus immutabilis, et Angeli: ergo semper immutabiles sunt, cum officia impendunt. Vermis de morte natus, et mortem consumens: de putredine natus, putredinem consumens. Omnia mutabilia etiam puncto temporis mutantur, et maxime corpora quae penitus non manent, sed aetatibus sine intermissione moventur. Nam omnis res aetates suas habet, ut ad brevem aetatem aetas omnis major quasi aeternitas sit: cum etiam adhuc viventes mortes quasdam patiantur ipsarum aetatum, et ultima mors major quodam modo mors sit, ut ipsa crementa aetatum mortes patiantur. Et montes cum ruunt, et insulae cum ruunt et nascuntur, quasi mortes fiunt in universitate, ut ultima mors sit etiam mundo quae dicitur conflagratio. Nam tria sunt: unum semper immutabile, ut Deus; semper mutabile, ut corpus; medium quoddam, ut anima, ut mutabilis esse possit, possit et immutabilis. Sed post commutationem corpus non mutatur. Ea demum vera et sincera libertas est, qua fit ut ubicumque sis, bene sit tibi. Deus autem est solus, nusquam absens ab eis quibus solus 28 voluptas est. Pater autem misericors mortalia illis vincula faciebat 29 . Descensus animae talis est, ut cum putat se aliquid appetere quod sibi prosit, ad alia huic rei necessaria trahatur: ac si id quod volebat 30 in multis implicetur, et dicat, Praeveni nolens quod volebam 31 ; redit autem per gratiam Dei. Tria sunt genera virtutum: primae civiles politicorum, etc.
 
 ### SENT. XX.-- De malo.
 
 
-[0732] {#pl.40.0732}
+[732] {#pl.40.732}
 SENT. XX.-- De malo.
 Notitia enim evidentior boni, mali est experimentum iis quibus potentia interior est, ut per disciplinam malum ante experimentum sciant. Non essent bona dulcia, si non paterentur adversa. Item bonum quod observando minus diligebat, ardentius diligit comparando. Non erit magnus, magnum putans si cadunt ligna, lapides, et moriuntur mortales. Utrum secundum tempus, an secundum excellentiam Deus ante tempora. Non enim secundum tempus ante tempora: alioquin incipit tempore praecedere tempora, et non jam praecedit tempora qui tempore illa praecedit.
 
@@ -130,5 +129,5 @@ SENT. XXI.-- De libero arbitrio.
 Nos autem Deo jubente ea quae volumus agimus, quoniam quae possumus volumus, bona duntaxat. Nam mala in potestate sunt quae in voluntate esse non debent. Idque est et plurimum et solum in libero arbitrio, plenissime velle omne quod recte agere possis 32 : si quod recte vis agere non potes, fac velis agere quod recte potes. Manifestum est in Spiritum Sanctum peccantem, veniam habere non posse; nam vindicatur. Cum enim affligitur, in ipsa poenitentia punit factum, et solvit vindictam. Non ergo dimittitur, quia punitur.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Editi alii, epulatur. Editi alii, ingentis. Ms. et Er., probatione. Picridiae sunt olera amara, lactucae agrestes. Ms. et Er., Christi corporis sacramenti cibi. Epist. 246 Augustini ad Lampadium. Ms., divino; omissa voce, providentiae. Ex quaest. 57, inter Quaest. 83. Lov., subsistentibus. Er., Est quod summe. [M.] Ex lib. de Duabus Animabus, cap. 10. Ms., quod ima. Editi alii, unum. Editi alii, bona. Editi alii, numeros. Ms., alta. Editi alii, his. Ms., liquescit quid aquarum. Lov., frigora. Editi alii, ex. Ms., et temperari vespere. Ms., orbi alma, Aura. Ms., aestatisque moventia. Ms., flammicerata. Ms., atque intus alta summis concordat. Possid., in Vita Aug., cap. 28. Editi alii, ex parte. Lov., sola. Plotini dictum, ex lib. 9 de Civit. Dei, cap. 10. Ms., ac si id quo volebat. Ms., quo nolebam. In Ms., ad marginem additur, et nihil nolle quod vitare non possis.

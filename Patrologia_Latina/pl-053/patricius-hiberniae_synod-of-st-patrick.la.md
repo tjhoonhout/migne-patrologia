@@ -1,17 +1,17 @@
 ---
-id: pl.053.7359
-sigla: pl.53.synod-of-st-patrick
+id: pl.053.7359.la
+work: pl.053.7359
 title: "Synod of St. Patrick"
-work: "Synod of St. Patrick"
 creator: "Patricius Hiberniae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7359.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Synod of St. Patrick
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Patricius Hiberniae  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Synodus S. Patricii
 SYNODUS S. PATRICII
@@ -31,7 +30,7 @@ De eo quod mandastis, de habitatione cum fratribus peccatoribus, audite Apostolu
 ### CAPUT II. De oblationibus eorum.
 
 
-[0819A] {#pl.53.0819a}
+[819A] {#pl.53.819a}
 CAPUT II. De oblationibus eorum.
 1 Contentus tegmento et alimento tuo, caetera dona iniquorum reproba (Eccli. XXXIV, 23), quia non sumit lucerna nisi quod alitur.
 
@@ -46,7 +45,7 @@ Audi Dominum dicentem: Si tibi non audierit, sit tibi velut gentilis et publican
 ### CAPUT V. De suspectis causis.
 
 
-[0819B] {#pl.53.0819b}
+[819B] {#pl.53.819b}
 CAPUT V. De suspectis causis.
 Audi Dominum dicentem: Sinite utraque crescere usque ad messem (Matth. XIII, 30), hoc est, donec veniet qui manifestabit consilia cordium (I Cor. IV, 5), ne judicium ante diem judicii facias. Vide Judam ad mensam Domini, et latronem in paradiso.
 
@@ -57,7 +56,7 @@ Audi item Dominum dicentem: Qui effuderit sanguinem 3 innocentem, sanguis ipsius
 ### CAPUT VII. De baptismatis incertis.
 
 
-[0819C] {#pl.53.0819c}
+[819C] {#pl.53.819c}
 CAPUT VII. De baptismatis incertis.
 Statuunt ne rebaptizati (sint) qui symboli 5 traditione a quocunque acceperunt, quia non inficit semen seminantis iniquitas. Sin vero, non est rebaptizare, sed baptizare. Non absolvendos autem lapsos a fide credamus, nisi per impositionem manus 6 accepi.
 
@@ -72,14 +71,14 @@ CAPUT IX.
 ### CAPUT X. De lapsis post gradum.
 
 
-[0819D] {#pl.53.0819d}
+[819D] {#pl.53.819d}
 CAPUT X. De lapsis post gradum.
 Audi canonica instituta: Qui cum gradu cecidit, sine gradu surgat: contentus nomine tantum, amittat ministerium, nisi qui tantum a conspectu Domini peccans non recessit.
 
 ### CAPUT XI. De separatione sexuum post lapsum.
 
 
-[0820A] {#pl.53.0820a}
+[820A] {#pl.53.820a}
 CAPUT XI. De separatione sexuum post lapsum.
 Consideret unusquisque in conscientia sua si amor et desiderium cessavit peccati; quia corpus mortuum non inficit corpus alterius mortui. Sin vero, separentur.
 
@@ -91,7 +90,7 @@ Audi Apostolum dicentem: Est autem peccatum ad mortem, non pro illo dico, ut rog
 CAPUT XIII. De sacrificio.
 
 
-[0820B] {#pl.53.0820b}
+[820B] {#pl.53.820b}
 In nocte paschae, si fas est ferre foras. Non foras fertur, sed fidelibus deferatur. Quid aliud significat, quod in una domo sumitur agnus, quam sub uno fidei culmine creditur et communicatur Christus?
 
 ### CAPUT XIV. De abstinenti...... a cibis.
@@ -105,7 +104,7 @@ Docenda patria prius per exemplum Domini, et derelinquenda postea, si non profic
 ### CAPUT XVI. De falsis episcopis.
 
 
-[0820C] {#pl.53.0820c}
+[820C] {#pl.53.820c}
 CAPUT XVI. De falsis episcopis.
 Qui non secundum Apostolum electus est ab altero episcopo, est damnandus; et deinde ad reliquam plebem declinandus et degradandus.
 
@@ -116,7 +115,7 @@ Monachi sunt qui solitarii sine terrenis opibus habitant sub potestate episcopi 
 ### CAPUT XVIII. De tribus seminibus Evangeliorum.
 
 
-[0821A] {#pl.53.0821a}
+[821A] {#pl.53.821a}
 CAPUT XVIII. De tribus seminibus Evangeliorum.
 Centesimum (Matth. XIII, 8, 23) episcopi et doctores, qui omnibus omnia sunt; sexagesimum, clerici et viduae qui continentes sunt; trigesimum, laici qui fideles sunt, qui perfecte Trinitatem credunt. His amplius non est in messe Domini; monachos vero et virgines cum centesimis jungimus.
 
@@ -127,7 +126,7 @@ Octavo die catechumeni sunt, postea solemnitatibus Domini baptizantur, id est, P
 ### CAPUT XX. De parochiis.
 
 
-[0821B] {#pl.53.0821b}
+[821B] {#pl.53.821b}
 CAPUT XX. De parochiis.
 Cum monachis non est dicendum quorum malum est inauditum, qui unitatem vero plebis non incongrue suscepimus.
 
@@ -138,7 +137,7 @@ Unusquisque fructum suum in Ecclesia in qua imbutus est perfruatur, nisi causa m
 ### CAPUT XXII. De sumenda Eucharistia post lapsum.
 
 
-[0821C] {#pl.53.0821c}
+[821C] {#pl.53.821c}
 CAPUT XXII. De sumenda Eucharistia post lapsum.
 Post examinationem carceris sumenda est, maxime autem in nocte Paschae, in qua qui non communicat, fidelis non est. Ideo brevia sunt et stricta apud eos spatia, ne anima fidelis intereat tanto tempore jejuna medicinae, Domino dicente: Nisi manducaveritis carnem Filii hominis, non habebitis vitam in vobis (Joan. VI, 54).
 
@@ -149,14 +148,14 @@ Non jurare omnino (Matth. V, 34). De hoc consequente lectionis series docet, non
 ### CAPUT XXIV. De contentione duorum absque testibus.
 
 
-[0821D] {#pl.53.0821d}
+[821D] {#pl.53.821d}
 CAPUT XXIV. De contentione duorum absque testibus.
 Statuunt ut per quatuor sancta Evangelia, ante quam communicet, testatur quid probatur, et deinde sub judice fama relinquatur.
 
 ### CAPUT XXV. De toro fratris defuncti
 
 
-[0822A] {#pl.53.0822a}
+[822A] {#pl.53.822a}
 CAPUT XXV. De toro fratris defuncti
 Audi decreta synodi super istis. Frater torum defuncti fratris non ascendat, Domino dicente: Erunt duo in carne una (Gen. II, 24). Ergo uxor fratris soror tua est.
 
@@ -167,7 +166,7 @@ Audi Dominum dicentem: Qui adhaeret meretrici, unum corpus efficitur (I Cor. VI,
 ### CAPUT XXVII. De voluntate virginis vel patris, in conjugio.
 
 
-[0822B] {#pl.53.0822b}
+[822B] {#pl.53.822b}
 CAPUT XXVII. De voluntate virginis vel patris, in conjugio.
 Quod vult pater, faciat virgo, quia caput mulieris vir (I Cor. XI, 3). Sed requirenda est a patre voluntas virginis, dum Deus relinquit hominem in manibus consilii sui (Eccli. XV, 14).
 
@@ -175,7 +174,7 @@ Quod vult pater, faciat virgo, quia caput mulieris vir (I Cor. XI, 3). Sed requi
 CAPUT XXVIII. De primis vel secundis votis.
 
 
-[0822C] {#pl.53.0822c}
+[822C] {#pl.53.822c}
 Eadem ratione observanda sunt prima vota, et prima conjugia, 10 aut secundis prima non sint irrita, nisi fuerint adulterata.
 
 ### CAPUT XXIX. De consanguinitate in conjugio.
@@ -189,11 +188,11 @@ Nunquam 11 vetitus licet: verum observandae sunt leges jubilaei, hoc est quinqua
 ### CAPUT XXXI. De gentilibus qui ante baptismum credunt, quam poenitentiam habeant.
 
 
-[0822D] {#pl.53.0822d}
+[822D] {#pl.53.822d}
 CAPUT XXXI. De gentilibus qui ante baptismum credunt, quam poenitentiam habeant.
 Remittuntur quidem omnium peccata in baptismo; sed quia cum fideli conscientia 13 infidelem tempor.... vixit, ut fidelis peccator judicandus est.
 Finit Patricii synodus.
 
 
-[53] {#pl.53.53}
+[53] {#pl.53.53.2}
 Ad hunc locum videsis Cotelerium ad Constit. Apost. lib. IV, cap. 8, not. 5. Forte venia. [WAR]. Qui hunc textum suggessit, forte legebat in Graecoαἷμα ἀθῶον, pro αἷμα ἀνθρώπου, non bene percipiens scripturam in compendium deductam. COTEL. ad Constit. Apost. lib. II, cap. 42, not. 6 Forte, Dictator autem. [WAR]. Leg. traditionem. ID. Leg. accipi. Cotelerius, Monum. Eccl. Gr. tom. I, pag. 812, hunc locum sic emendat: Statutum, ut Christi adventus, sponsi, nullas ratas leges inveniat jejunii. Forte ulterius. [WAR]. An discutere? Forte ut. [WAR]. Forte vetitum. ID. Locus corruptus. ID.--Forte omnis negotiatio. Forte infidelis temporarius. [WAR].

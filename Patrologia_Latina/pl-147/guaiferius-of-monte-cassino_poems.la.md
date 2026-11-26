@@ -1,17 +1,17 @@
 ---
-id: pl.147.5337
-sigla: pl.147.poems
+id: pl.147.5337.la
+work: pl.147.5337
 title: "Poems"
-work: "Poems"
 creator: "Guaiferius of Monte Cassino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5337.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Guaiferius of Monte Cassino  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Carmina
 CARMINA GUAIFERII CASINENSIS MONACHI( Partim primus edidit, partim edita recognovit domnus OZANAM in libro supra laudato: Documents inédits, etc., pag. 272-287.)
@@ -80,5 +79,5 @@ VI. In laudem sancti Martini episcopi.
 Gemma sacerdotum, votis assiste tuorum, Ut resonent meritis cantica digna tuis. Facta triumphorum celebrantur ubique tuorum, Cum rutilas primo sub fidei titulo. Quem tegis in terris tuus est super aethera testis: Pars chlamydis Dominum foenerat aethereum. Fit latro praelatus virtutum praeco tuarum, Coelestem profitens ad tua verba fidem. Praevalidus fortem sermo procul effugat hostem, Ellebori clades vi precis omnis abest. Quod fuerit latro teterrima pandit imago, Cui datur obsequium martyris atque decus. Maxima ter barathrum virtus evicerat atrum, Criminibus pressos suscitat atque reos. Dum crucis arma moves, stat plebs ut saxea moles, Nec nisi quando voles quolibet ire potest. Te subeunte, suam pinus vertendo ruinam, In qua parte fuit non ruitura, ruit. Ignea vis refugit, dum flammis obvius exis; Ardet et his solis, est ubi jussa, locis. Plebe reluctanti, coelestibus obsitus armis Daemonicae totum diruis aedis opus. Te quoque dum gladio petit unus et alter iniquo, Ille ruit, gladium perdit hic e manibus. Quot prece das salvos morbis et daemone captos! Leprosum curant oscula sola tua. Innumeros pellit languores fimbria vestis: Febres charta fugat sunt ubi scripta tua. In nimium diris confractus membra ruinis, Illitus unguento sospes es angelico. Uteris angelicis, hominum parcendo, loquelis, Vultibus aethereis ac tibi conspicuis. Quod facit invitus hostis tibi prodit iniquus: Non te facta latent, saepe futura patent. Cum trahitur tunicae tibi forma videnda fugosae ( sic ), Mox evanescit: ars simulata perit. Purpureo Christum mentitur ut hostis amictu, Notus, ut umbra, tuis labitur ex oculis. Magna sacramenti dum tractas dona superni, Divino proprium emicat igne caput. Dum sacer expansas sustollis ad aethera palmas, Cernuntur gemmis brachia nuda tegi. Hunc tibi virtutum cumulum fert copia morum, Quos liquet humanum transiluisse modum. Unde potes, moriens, prope dicere solus in hostem: « In me funestum nil reperire vales. » Te canit in coelis, de corpore quando recedis, Sanctorum numerus angelicusque chorus. Obvia tota venit coelestis curia Regis, Et datur ipse Deus, palma decora, decus. Nobilis in terris accedit gloria membris, Quae solis superant irradiando jubar. Sic sacer, ornatus, sic omni parte beatus, Hic et in excelsis praemia digna metis. Quaesumus inde, Pater, quibus es spes, esto juvamen; Et quibus ipse times, hos refovendo vide. Non piget aetatis, non taedet in orbe laboris, Vivere si liceat, te duce dum vigeant. Velle sit in coelis tibi nos, Martine, tueri, Mox ubi quaeque voles absque labore potest.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Carmen de S. Secundino jam ediderat Ughelli Italiae sacrae tom. I, col. 1341. Exstat apud Ughelli l. l. col. 1342.

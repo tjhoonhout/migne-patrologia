@@ -1,17 +1,17 @@
 ---
-id: pl.132.8432
-sigla: pl.132.letters-and-privileges
+id: pl.132.8432.la
+work: pl.132.8432
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Stephanus VII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8432.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Stephanus VII  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Epistolae et privilegia
 STEPHANI PAPAE VII EPISTOLAE ET PRIVILEGIA.
@@ -102,5 +101,5 @@ Richarius Leodicensis episcopus subscripsit, amen.
 Stephanus Cameracensis episcopus subscripsit, amen.
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Vera suppositane sit bulla haec mutila, in tanta litterarum inopia difficile cognitu est; nec tamen effugere suspicionem potest, cum monasterium Vulturnense sciamus falsariis non caruisse. [JAFFE.]

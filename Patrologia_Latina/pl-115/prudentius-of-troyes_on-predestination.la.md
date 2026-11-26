@@ -1,17 +1,17 @@
 ---
-id: pl.115.7774
-sigla: pl.115.on-predestination
+id: pl.115.7774.la
+work: pl.115.7774
 title: "On Predestination"
-work: "On Predestination"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7774.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # On Predestination
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 De praedestinatione
 SANCTI PRUDENTII TRECENSIS EPISCOPI DE PRAEDESTINATIONE CONTRA JOANNEM SCOTUM COGNOMENTO ERIGENAM SEU Liber Joannis Scoti correctus a Prudentio, sive a caeteris Patribus, videlicet, a Gregorio, Hieronymo, Fulgentio atque Augustino.
@@ -1786,7 +1785,7 @@ CORRECTIO.
 JOANNES SCOTUS.
 
 
-[1203A] {#pl.115.1203a}
+[1203A] {#pl.115.1203a.2}
 (Cap. 15, num. 3, sect. 3.) Θ Simili modo ab omni coelesti paternitate abdicato, quasi filio inter filios Dominus dicebat: Nolite vocare vobis patrem in terra, unus est enim Pater vester, qui in coelis est (Matth. XXIII, 9) ; ac si sapienti inter sapientes donum intelligentiae concessum videtur, dum apostolis dicitur: Vobis datum est nosse mysteria regni (Marc. IV. 11) .
 
 ### CORRECTIO.
@@ -3896,5 +3895,5 @@ DEF. LXXVII ET ULT., EPIL. SECT. 3.
 + Respondemus: Tibi potius convenire, qui veritatem judiciorum Dei tantisper impugnas, fidem dictorum veracium negas, sensa Patrum per omnia reverendorum fidelissima depravas, et ea insuper novus falsitatum inventor enuntias, quae nullus ante hac dixisse vel scripsisse ullatenus reperitur.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 In prima pagina codicis manuscripti hujus operis, qui in monasterio Altivillarensi servatur, haec reperitur observatio: Hic liber, qui quasi ad defensionem fidei contra infidelitatem loquitur, et testimonia Scripturarum et catholicorum nomina profert, caute legendus est, et in ejus lectione Apostoli est sequenda sententia, qua dicit: Omnia probate, quod bonum est tenete. Nam compositor ejus Prudentius de quibusdam ecclesiasticis dogmatibus non sensit catholice, sicut alia ejus scripta demonstrant. » Sed hoc judicium tanti viri sanctimoniam limatamque et sanam doctrinam minuere non debet, ex alicujus fortasse capite profectum, cujus non erat ea doctrinae capacitas, ut operibus D. Prudentii perlegendis pervidendisque sufficeret, quae mysteriis ex reconditissimis theosophiae adytis ac penetralibus petitis refertissima sunt, quod perspicue palam erit, cum memoratus liber e tenebris in lucem prodierit. --[NIC. CAMUSAT. TRICASSINUS], in Promptuario antiquitatum Tricassinae dioecesis, fol. 163. Quae sequuntur hac sect. et seq. integra non sunt in textu, sed in margine forsan addita. Additio marginalis. Additio in calce paginae. Hoc fabulosum. Hic scissum folium integrum deest in ms. cod., sed residuum sententiae S. Augustini repositum, cum pericope Joannis Scoti quae in sequentibus corrigitur. Hic scissum folium integrum deest in ms. cod., sed residuum sententiae S. Augustini repositum, cum pericope Joannis Scoti quae in sequentibus corrigitur. Haec a Lovanensibus praetermissa, quasi in textum male irrepserint. Hoc verbo saepius usus est D. Augustinus, epistola 95 ad Innocentium, de Gratia, c. 2. Vide Cellotium in Gottescalcho, pag. 133.

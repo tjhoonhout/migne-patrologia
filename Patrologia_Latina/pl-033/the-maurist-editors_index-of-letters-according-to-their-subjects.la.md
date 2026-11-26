@@ -1,17 +1,17 @@
 ---
-id: pl.033.6910
-sigla: pl.33.index-of-letters-according-to-their-subjects
+id: pl.033.6910.la
+work: pl.033.6910
 title: "Index of letters according to their subjects"
-work: "Index of letters according to their subjects"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
+authority-type: father
+edition: "PL 33"
 columns: "33–1176"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6910.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Index of letters according to their subjects
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.33.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 33  
 **Columns**: 33–1176  
-
 [33] {#pl.33.33}
 Epistolarum index secundum argumenta earum
 S. AUGUSTINI EPISCOPI EPISTOLARUM INDEX SECUNDUM PRAECIPUA EARUM ARGUMENTA DIGESTUS. Numericae notae Epistolam designant.

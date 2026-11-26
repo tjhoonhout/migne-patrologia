@@ -1,17 +1,17 @@
 ---
-id: pl.131.6676
-sigla: pl.131.historical-notice-on-pope-benedict-iv
+id: pl.131.6676.la
+work: pl.131.6676
 title: "Historical notice on Pope Benedict IV"
-work: "Historical notice on Pope Benedict IV"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6676.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Historical notice on Pope Benedict IV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Notitia historica
 NOTITIA HISTORICA.(Apud Mansi, Conciliorum amplissima Collectio.)

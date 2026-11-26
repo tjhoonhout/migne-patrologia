@@ -1,17 +1,17 @@
 ---
-id: pl.048.3772
-sigla: pl.48.scholia-on-the-incarnation-of-the-only-begotten
+id: pl.048.3772.la
+work: pl.048.3772
 title: "Scholia on the Incarnation of the Only-Begotten"
-work: "Scholia on the Incarnation of the Only-Begotten"
 creator: "Cyrillus Alexandrinus; Marius Mercator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3772.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Scholia on the Incarnation of the Only-Begotten
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Cyrillus Alexandrinus; Marius Mercator  
 **Series**: PL 48  
 **Columns**: 48  
-
 [48] {#pl.48.48}
 Scholia de incarnatione unigeniti
 SANCTI CYRILLI EPISCOPI ALEXANDRIAE SCHOLIA DE INCARNATIONE UNIGENITI.
@@ -603,5 +602,5 @@ Ergo etsi per prophetas sanctos dicat: Dorsum meum posui in flagella; maxillas a
 Haec ita sentientes servabimus pietatem, et per rectas cogitationes euntes et sensus, ad coelestis vocationis palmam perveniemus in Christo, per quem, et cum quo, Deo et Patri gloria cum Spiritu sancto in saecula saeculorum. Amen.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 Baluz.: Discessit, sed nobiscum fuit; qui, etc. [EDIT.] Baluz.: Non amittens humanitatis naturam in sua ratione perfectam. [EDIT.] Baluz., et numquam passionis fiet umquam capax. [EDIT.] Baluz., cum Deo simul et Patre. [EDIT.] Autbertus versionem Mercatoris emendare voluit ex Graeco, Hoc fragmentum iisdem ferme verbis refert Facundus lib. XI, cap. 7. Facundus, passionum corporis et naturalium et quae extrinsecus accidunt; quod melius est. [BALUZ.] Facundus, ut timendo. [BALUZ.] Hic iterum interpolavit Autbertus Mercatoris versionem, ut et in sequentibus, quorum textum Graecum habuit. Et hunc quoque locum ex ista versione citat Facundus in eodem loco. Hunc quoque locum ex eadem versione citat Facundus ibidem. Citat etiam Leontius Byzantius in fine libri primi adversus Eutychianos. Ita vetus editio scholiorum Cyrilli et codex Vaticanus. Bellovacensis, deprehensa. Lectionem Vaticanam confirmant ista ex reprehensionibus Orientalium adversus anathematismos Cyrilli supra pag. 267 (Cyril. Apol. anath. 12, resp. haer.) : Quomodo is qui carnem parumper deprimi morte concedit, etc. et pag. 268 (Ibid.) : ut in se deprimeret eum qui est impassibilis per naturam. Item in scholio octavo Cyrilli pag. 379: Et si forte a suo corpore deprimatur aut torqueatur. [BALUZ.] Baluz., omnia novissimis facta temporibus. [EDIT.] Baluz., Humana corpora nominat, affirmat autem, etc. [EDIT.] Videtur aliquid hic deesse; id, opinor, quod Anastasius Sinaita memorat de statere in tributum pensitato. Baluz., est non similis aliorum sanctorum homo theophorus, sed, etc. [EDIT.] Id est, quae viri amplexibus inquinata non fuisset. Nubendi enim vocabulum saepe reperitur in obscenis. Hinc illud ex Evangelio D. Marci: Neque nubent, noque nubentur. Et lib. VI, Capitularium cap. 209: Si ipse tamen innuptus vel innupta permanserit. [BALUZ.] Quae sequuntur, usque ad luctam Jacobi cum angelo eaque verba, cap. 31, latitudinem femoris ejus, desunt in editionibus vulgatis, et nunc primum eduntur.--Baluz., Cerne autem mihi divinum Evangelistam totam sapienter naturam hominum coronare. Ait, etc. [EDIT.] Baluz., Qui vidit me, vidit eum qui, etc. [EDIT.] Quae sequuntur, desunt in editionibus vulgatis. Hic locus habetur descriptus in libro primo Leontii Byzantini adversus Eutychianos sub finem.[BALUZ.] Baluz., licet incontigua sit omnium salvatori, Utar, etc. [EDIT.]

@@ -1,17 +1,17 @@
 ---
-id: pl.022.8675
-sigla: pl.22.epistle-to-clement-xii
+id: pl.022.8675.la
+work: pl.022.8675
 title: "Epistle to Clement XII"
-work: "Epistle to Clement XII"
 creator: "Domenico Vallarsi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22–VII"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8675.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Epistle to Clement XII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Domenico Vallarsi  
 **Series**: PL 22  
 **Columns**: 22–VII  
-
 [22] {#pl.22.22}
 Epistola Clementi XII
 SANCTISSIMO DOMINO NOSTRO CLEMENTI XII, PONTIFICI OPTIMO MAXIMO.

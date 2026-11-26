@@ -1,17 +1,17 @@
 ---
-id: pl.113.8763
-sigla: pl.113.song-of-songs
+id: pl.113.8763.la
+work: pl.113.8763
 title: "Song of Songs"
-work: "Song of Songs"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113–1166D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8763.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 113  
 **Columns**: 113–1166D  
-
 [113] {#pl.113.113}
 Canticum Canticorum
 CANTICUM CANTICORUM.

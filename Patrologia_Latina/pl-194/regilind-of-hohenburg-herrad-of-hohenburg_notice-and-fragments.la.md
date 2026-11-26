@@ -1,17 +1,17 @@
 ---
-id: pl.194.7913
-sigla: pl.194.notice-and-fragments
+id: pl.194.7913.la
+work: pl.194.7913
 title: "Notice and fragments"
-work: "Notice and fragments"
 creator: "Regilind of Hohenburg; Herrad of Hohenburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7913.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Notice and fragments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Regilind of Hohenburg; Herrad of Hohenburg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Notitia et fragmenta
 NOTITIA ET FRAGMENTAP. ZIEGELBAUER, Historia litteraria ordinis S. Benedicti, Aug. Vind. et Herbipoli, 1754, in-fol., 4 vol., t. III, p. 508)
@@ -110,5 +109,5 @@ NOTITIA IV.
 Meminit Herradis Mabillonius in Annalibus Benedictinis his verbis: « Herradis abbatissa Montis Sanctae Odiliae scripsit Latina lingua Hortum deliciarum (sic librum ipsius vocant) ac virginibus Montis Sanctae Odiliae dicavit. » Vid. Mabillon. Annal. tom. II, p. 58, etc.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Brusch. in Mon. Germ. Chronol., pag. 97 et 154. Exstat tom. II Scriptor. Rer. Austriac., pag. 188. Vid. Bern. Pezii Dissert. Isag. in tom. IV Anecd., pag. 11, n. 2.

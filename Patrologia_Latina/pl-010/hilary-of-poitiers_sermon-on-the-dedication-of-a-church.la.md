@@ -1,17 +1,17 @@
 ---
-id: pl.010.5717
-sigla: pl.10.sermon-on-the-dedication-of-a-church
+id: pl.010.5717.la
+work: pl.010.5717
 title: "Sermon on the Dedication of a Church"
-work: "Sermon on the Dedication of a Church"
 creator: "Hilary of Poitiers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5717.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Sermon on the Dedication of a Church
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Hilary of Poitiers  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Sermo de dedicatione ecclesiae
 SERMO B. HILARII DE DEDICATIONE ECCLESIAE CUMPTUS PICTAVIS IN ECCLESIA IPSIUS IBIDEM CONSECRATA.

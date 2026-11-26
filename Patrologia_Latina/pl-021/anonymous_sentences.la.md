@@ -1,17 +1,17 @@
 ---
-id: pl.021.3647
-sigla: pl.21.sentences
+id: pl.021.3647.la
+work: pl.021.3647
 title: "Sentences"
-work: "Sentences"
 creator: "Anonymous"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3647.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Anonymous  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Sententiae
 SENTENTIAE COELESTII.

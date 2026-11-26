@@ -1,17 +1,17 @@
 ---
-id: pl.045.703
-sigla: pl.45.admonition-on-the-treatise-on-predestination-and-grace
+id: pl.045.703.la
+work: pl.045.703
 title: "Admonition on the treatise On Predestination and Grace"
-work: "Admonition on the treatise On Predestination and Grace"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/703.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Admonition on the treatise On Predestination and Grace
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Uncertain author  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 Admonitio
 ADMONITIO IN SUBSEQUENTEM LIBRUM.

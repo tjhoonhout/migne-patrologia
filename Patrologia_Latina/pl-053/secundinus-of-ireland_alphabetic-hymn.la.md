@@ -1,17 +1,17 @@
 ---
-id: pl.053.8277
-sigla: pl.53.alphabetic-hymn
+id: pl.053.8277.la
+work: pl.053.8277
 title: "Alphabetic hymn"
-work: "Alphabetic hymn"
 creator: "Secundinus of Ireland"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8277.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Alphabetic hymn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Secundinus of Ireland  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Hymnus alphabeticus
 HYMNUS ALPHABETICUS IN LAUDEM S. PATRICII TUM VIVENTIS SECUNDINO EPISCOPO ASCRIPTUS.

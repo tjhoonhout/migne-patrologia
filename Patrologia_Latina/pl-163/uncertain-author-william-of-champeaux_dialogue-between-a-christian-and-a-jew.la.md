@@ -1,17 +1,17 @@
 ---
-id: pl.163.2265
-sigla: pl.163.dialogue-between-a-christian-and-a-jew
+id: pl.163.2265.la
+work: pl.163.2265
 title: "Dialogue between a Christian and a Jew"
-work: "Dialogue between a Christian and a Jew"
 creator: "Uncertain author (William of Champeaux?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2265.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Dialogue between a Christian and a Jew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Uncertain author (William of Champeaux?)  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Dialogus inter Christianum et Judaeum
 DIALOGUS INTER CHRISTIANUM ET JUDAEU DE FIDE CATHOLICA.( Bibl. Patr. saec. XII, Pars I, vol. II, p. 1885.)
@@ -321,5 +320,5 @@ CHRIST. Recte judicasti: simili ergo modo collige quod diabolus qui primum homin
 Hoc opus fideliter exscriptum est ex antiquo manuscripto bibliothecae Catalaunensis per P. Robertum Desgyves, canonicum regularem congregationis Gallicanae, praepositum majoris Domus Dei Belvacensis.
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Nota quod quando ait naturalem legem vel omnino deletam per peccata, vel totam cecidisse; debet intelligi quantum ad applicationem principiorum generalium legis naturalis ad particularia agibilia.

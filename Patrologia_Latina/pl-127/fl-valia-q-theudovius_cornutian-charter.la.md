@@ -1,36 +1,35 @@
 ---
-id: pl.127.8570
-sigla: pl.127.cornutian-charter
+id: pl.127.8570.la
+work: pl.127.8570
 title: "Cornutian Charter"
-work: "Cornutian Charter"
 creator: "Fl. Valia Q. Theudovius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
-columns: "127–0998C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 127"
+columns: "127–998C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8570.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Cornutian Charter
 
 **Author**: Fl. Valia Q. Theudovius  
 **Series**: PL 127  
-**Columns**: 127–0998C  
-
+**Columns**: 127–998C  
 [127] {#pl.127.127}
 Charta Cornutiana
 CHARTA CORNUTIANA.
 Exemplar authenticae chartae, unde colligere eam potuimus, ecclesiae Cornutianae, videlicet, ut divino ministerio subjecti, competentem possint et de loco cui serviunt habere substantiam. Illico quoque decorum putamus ut luminaribus templum quotidie divinae religionis ornetur, et ingruentibus prae temporum prolixitate, artis (sartum) tectum, reparationique sumptus hoc nostro munere collatus deesse non possit. Quibus rebus congruas procuramus expensas, ut obsequium nostrum possit propitiationem divinitatis mereri. Qua consideratione permotus, largior tenore praesentis paginae ecclesiae Cornutanensi massae juris nostri a me ipso Dei favore et juvamine constitutae, atque fundatae, id est fundum paternum, Maranum, fundum montem paternum, fundum casam Martis, fundum vegetem, qui est casa Projectici, et fundum Batilianum (excepta sigillosa filia Anastasii, et Pice ( imo picae ) Colonorum, quam juri nostro retinuimus atque retinemus). Provincia Picini ( Piceni ) Tiburtino territorio constitutos, purae ac directae liberalitatis titulo possidendos cum omnibus ad se pertinentibus, et cum omni jure instructo atque instrumento suo, sicut ipse possideo, cum omni scilicet onere professionis suae, vel necessitate, quam certum est formesia ( formensia ) praedia sustinere. Donamus etiam eidem ecclesiae solum in quo constituta est, cum area sua, et a praedicti Praetorii jure separamus, et ad faciendos hortos vel habitacula clericis custodibusque largimur, id est a cava arcus, qui mittitur ad Praetorium, et deinde per parietes, qui contra Praetorium redeuntes arcam ecclesiae claudunt, usque trans apsida, et de parietibus ipsis per sepem, quae hortos inquilinorum, qui in Praetorio commanent, videtur munire, quae sepis descendit per regam ante ad viam cavam, sive ad Torum, quae redit usque ad arcum supra scriptum; ut inter sepem et viam cavam post apsida, supradicti clerici hortos possint habere. Praeterea eadem largitate offero fundos, id est fundum Callicianum, casam novam, casam Prati, casam Marturi, casam Crispini, fundum Boaricum, et casam pressam in provincia Picini Tiburtino territorio constitutos. Retineo usum fructum in vita mea, eidem Ecclesiae catholicae proprietatem hujus epistolae largitione transcribens, ea lege et conditione, ut cum etiam fructus post obitum meum capere coeperit, ac sibimet vindicare; non solum solemnem modo agnoscat fiscalium functionem, verum etiam propagationem formarum, quae ab omnibus dominis hujusmodi praediorum dependi consuevit. Impendo argentum quoque ad ornatum ejusdem ecclesiae, vel celebritatem suprascripti mysterii sacrosancti, in his scilicet speciebus, id est patenam argenteam, calicem argenteum majorem I, calices argenteos minores II, urceum argenteum, hamulam oblatoriam, colum, thimiamatorion, pharum, cantharum argenteum cum catenis et delphinis XVIII, coronas argenteas IV, cum catenulis suis et delphinis VIII, cicindelas argenteas V cum catenulis suis. Stantarea (στηδάρεα) argentea, et in confessione ostrea argentea II, cum clavi sua: quae omnes species appensatae habent ad stateram urbicam argenti pondo quinquaginta quatuor uncias. Septem pharos aereos: duos habentes delphinos octonos et hermorias: cantharos aereos majores sex minores XII, et lilia aerea II, et stantaria (στηδάρια) aerea XIII, nec non et in palliis pallium holosericum agnaphum auroclavum I. Item pallium holosericum tetraphorum I, mafortem tramosericum, rhodomelinum aquilatum. Item mafortem e teleoporphyro tramosericum opus marinum; item alium ( pallium ) holosericum luritatum ( luricatum ); pallium Cassioticum, item pallium lineum Aquitanicum, et alia pallia linea quatuor.
 
 
-[0995A] {#pl.127.0995a}
+[995A] {#pl.127.995a}
 Et pro arae ora, vela tramoserica alba auroclava II, vela blattea auroclava paragaudata II, vela holoserica alba auroclava orthopluma II, vela tramoserica prasinopurpura II, vela tramoserica leucorhodina II, vela tramoserica leucoporphyra II, vela holoserica coccoprasina II. Item alia paratura holoserica vela blattea auroclava orthopluma II, vela tramoserica aquilata coccoprasina II, vela tramoserica holoblattea II, vela loricata (luricata) melinoporphyra uncinata duo, vela holoserica holoblata II, vela apoplacia (apoblacia sive ad ploblatea); coccoprasina cancellata rosulata duo; item vela aploblattea coccoprasina cantharata V. Item alia paratura, vela linea auroclava clavatura quadra, duo vela linea auroclava paragaudata clavatura rotunda II, vela linea paragaudata Persica clavatura coccomelina prasina II, vela linea paragaudata Persica clavatura leucorhodina II, vela linea blatoserica paragaudata II, vela linea blatoserica orthopluma II. Item vela linea pura XIV. Item ante regias basilicae, vela linea plumata majora fissa numero tria. Item vela linea pura tria. Ante consistorium velum lineum purum I. In pronao velum lineum purum I, et intra basilicam proporticia ( pro porticibus ) vela linea rosulata VI, et ante secretarium vel curricula vela linea rosulata pensilia habentia arcus II. Item codices, Evangelia IV, Apostolum, Psalterium, et Comitem. Illico ante omnia cautione prospiciens ne mecum (quod absit) observatio cultusque ecclesiae Cornutianensis videatur occidere, ut legem et conditionem ponerem donationi meae, ne unquam cuilibet antistitum presbyterorum sibimet succedentium, vel clericorum quidquam ex his praediis, vel hortis, vel speciebus argenteis, seu vestibus a me supra designatis, alienare in aliam quolibet titulo unquam liceat, aut certe sub occasione cultus divini ad alterius ecclesiae ornatum qualicunque ex hac occasione transferre. Quod etiam in his observari eadem conditione volo, quae futuro tempore fuerint provocatione nostrae devotionis adjecta, quoniam largitatis nostrae praesentis perpetuam praefatae Ecclesiae cupio pertinere substantiam. Quod si quidquam de alienatione a me prohibita fuerit forte tentatum, tunc ego, vel haeres haeredesque sui, vel successor successoresve mei, vel qui illis deinceps successerint, universa quae hujus donationis sunt tenore comprehensa, ad suum jus proprietatemque reducant: quoniam quod a nobis cogitatione venerandae religionis oblatum, secundum legem et conditionem positam, licere non debet cuicunque personae vel alterius ecclesiae, vel praediis cujuslibet deputare. Hanc autem scripturam donationis Feliciano notario meo scribendam dictavi, eique relectae a me sine dolo malo manu propria subscripsi et gestis allegari propria voluntate mandavi, stipulantibusque venerabili viro presbytero, diaconibus universisque clericis memoratae ecclesiae de omnibus supradictis spopondi. Subscripta XV Kal. Maiarum, domno Leone PP. Augusto quat. PROBIANO V. C. coss. Fl. Valia. Q. Theudovius V. C. et Inl. et comes et magister utriusque militiae huic donationi a me dictatae et mihi relectae praediorum omnium suprascriptorum argenti et vestium, servata et in perpetuum custodita lege et conditione quam eidem donationi imposui, consensi et subscripsi, salvo scilicet usufructu suprascriptorum agrorum, quem supra eadem mihi scriptura servavi.
 
 
-[0999] {#pl.127.0999}
+[999] {#pl.127.999}
 Imago Beati Petri Principis Apostolorum Aetate Sancti Silvestri in Ecclesia Romana asservata ut in Epistola Hadriani I ad Carolum M. quam ita expreessam in Musivis Basilicae Liberianae a Sixto III, ac in Tit. SS. Praxedis, et Caeciliae a Paschali I, et a Pontificibus Successoribus per vetustas icones, et Bullarum signacula, diligenter delineavit et incidit Petrus Rotari Nobilis Veronensis Romae anno MDCCXXVIII.
 
 
@@ -38,44 +37,44 @@ Imago Beati Petri Principis Apostolorum Aetate Sancti Silvestri in Ecclesia Roma
 Imaginis S. Pauli Apostoli Aetate B. Silvestri in Ecclesia Romana custoditae ut ex Epistola Hadriani I lecta in Syn. Nicaena II lineamenta peraeque expressa in Musivis Liberianae Basilicae sub Xysto III ac Titulorum S. Praxedis et S. Caeciliae sub Paschali I aliisque vetustissimis iconibus, et Bullis Pontif. accurate consectatus incidit Petrus Rotari Nobilis Veronensis Romae anno MDCCXXVIII.
 
 
-[0995C] {#pl.127.0995c}
+[995C] {#pl.127.995c}
 Hanc chartam, quae primum a Josepho Maria Suaresio ex archivo Tiburtino publicata est, hic denuo visum est recudere, et in capite omnium veterum instrumentorum apponere, tanquam antiquissimum monumentum, quod Leone PP. (id est perpetuo) Aug. quartum et Probiano V. C. coss., id est anno Christi 471 conditum est, ut ex Cassiodoro, Marcellino Comite aliisque fastis constat. In multis observatu dignis non leviter praeterire licet id quod legitur de Libro Comite; qui Hieronymo ascribitur ante annos octingentos; certe auctorem Hieronymum aequalem, aut supparem habet, ex hac charta. [MABILL.]
 
 
-[0995D] {#pl.127.0995d}
+[995D] {#pl.127.995d}
 Visum est aliquot voces ex oblatis vasis ac vestibus hujusce donationis interpretari, quae in Bibliothecario frequentes cum legantur, lexici vices supplere possunt ad Vitas Anastasianas. In textu occurrunt juxta sequentes numeros.
 I. Hamulam oblatoriam. Hamula sive amula diminutivum vocis Hama seu ama, indicat sequioris aevi scriptoribus urceolum, nostris vero ritualibus in libris adhibetur saepius ad illum exprimendum, in quo aqua ad oblationem sacrificii vino admiscenda ministratur per subdiaconum; licet sumi etiam possit pro utroque urceolo vinum et aquam oblationis servante. Illius figuram ex veteri argenteo sacris imaginibus opere anaglypho exstantibus decorato, dedi in notis ad S. Urbanum, quas vide. Videndi quoque Altaserra et Bencinius in notis ad S. Sylvestrum, necnon Cangius in Glossario Med. et Inf. Latin. Panvinius in interpr. vocum obscurarum ecclesiasticarum, edita una cum ejusdem supplemento ad Platinam de Vitis Pontificum, observat amulam et omam eadem significatione adhiberi etiam a vulgato interprete sacrorum Bibliorum in vertenda Graeca voce φυάλας tertio Regum cap. VII, vers. 40. Quin etiam a Columella in cultu hortorum hamulam legi pro vase ad aquas continendas adhibito. Aut habilem lymphis hamulam Bacchique lagenam.
 
 
-[0996D] {#pl.127.0996d}
+[996D] {#pl.127.996d}
 Quare non tantum mediae et infimae, sed etiam germanae Latinitatis vocabulum habendum et aquarium vas indicare.
 II. Colum. « Hoc erat vasculum quoddam (ait Panvinius loco laudato ) subtilissimis foraminibus ab imo perforatum, quo vinum ex hamulis in calicem refundebatur. » Idcirco ex lamina tenui ducebatur, quemadmodum etiam nunc in officinis aromatoriorum et similibus, ut per illa foramina exigua trajectus liquor omnem deponeret faecem, ne scilicet materies liquoris in calice offerendi quidplam faeculentum contineret. Ordo Romanus probat antiquitus adhibitum, tunc certe necessarium pro disciplina communicandi sub utraque specie, quae copiosam materiem cum requireret ad consecrandum, cavendum erat ne in tanta affusione liquoris illaberetur in calicem quidpiam extraneum, animalcula, etc. Eadem de causa adhibebantur calices majores ac minores hic etiam memorati. Vide figuram colatorii seu coli in notis nostris ad S. Urbanum, num. 3 et 4, ex antiquo cimelio expressam.
 
 
-[0997A] {#pl.127.0997a}
+[997A] {#pl.127.997a}
 III. Pharum, etc. Lampadem cui per catenulas inferne suspensus erat cantharus argenteus latior, ne scilicet ex lampade commota oleum excideret in pavimentum. Catenae autem cantharum istum adnectentes lampadi per delphinum sigilla affabre elaborata eleganter sustinebantur, quemadmodum etiam catenulae coronarum lampadis in morem appensarum ita infibulantur: coronas argenteas IV cum catenulis suis et delphinis VIII. Coronarum suspensio visitur in diptychis consularibus apud Cangium dissert. de inf. aevi numismatibus, et ante thronum episcopi in musivo Ravennati aliisque.
 
 
-[0997B] {#pl.127.0997b}
+[997B] {#pl.127.997b}
 IV. Cicindelas argenteas. Species lampadum diversarum Panvinius recognoscit in hisce pharis, cantharis, cerostotis, coronis, etc. Ita enim scribit in lexico memorato sui additamenti ad Platinam: « Phara Damasus et Bibliothecarius Romanorum pontificum, et praesertim S. Silvestri Vita, phara canthara, cerostata, coronas, delphinos, lychnos, et lynochos pro diversi generis lampadibus et lucernis in ecclesiis ardentibus acceperunt. Et multis erudite collatis ad illustrandam voce pharorum, addit. « Cur autem pharus cantharus dicatur, haud certo scio, nisi in formam vasis magni factus fuerit in extrema parte. Nam poculum fuit quod Baccho tribuebatur, sicut scyphus Herculi dictus a cantharo, quod erat navigii genusi Plinius lib. XXXIII, cap. 11, refert Marium post victoriam Cimbricam cantharis potasse Liberi Patris exemplo. Virgilius: Et gravis attrita pendebat cantharus ansa.
 
 
-[0997C] {#pl.127.0997c}
+[997C] {#pl.127.997c}
 Ulpianus tradit cantharos esse per quos aquae saliunt. » Haec Panvinius. Recte: nam patulis vasis utrobique liquor excipitur.
 Cantharos igitur ansatos candelabro impositos constituisse pharacanthara ex veteribus anaglyphis arguimus passim occurrentibus in zophoris templorum ad illustrandas aedes non solum ceris, sed etiam odorata mistura aliarum specierum flammam nutrientium, aromatum, balsami stactis, etc.
 Pinguiori vero materie et ingrati odoris succo refertis vasis hodie passim collustrantur viae in festis publicae laetitiae, vulgo dictis padellae, quae loco pharacanthari adhibentur sub dio.
 Cicindelas quod attinet hic enuntiatas, Cangius ostendit, ex Festo, cicindelas appellari insecta illa parvula alata muscarum instar, quae noctu per aestatem collucent, dicta etiam noctilucas. Ex illarum igitur similitudine ellychnia in vitreis lampadibus oleo innatantia cicindela dicta sunt, ac nomen communicarunt ipsis lampadibus et vasculo metallico quibus istae lampades vitreae includuntur.
 
 
-[0998A] {#pl.127.0998a}
+[998A] {#pl.127.998a}
 Stantarea. Stantarea a stando denominata juxta eumdem sunt candelabra per se stantia.
 In confessione ostrea. Recte idem auctor putat corrigendum esse mendum amanuensis, ac legendum ostia, valvas scilicet ad confessionem, sive in ingressu presbyterii appositas, nam sequitur cum clavi sua.
 Et in palliis. Ab enumeratione vasorum sacri ministerii progreditur ad vestes et primum recenset sacerdotales, pallia scilicet et mafortes. Deinde vela quae praetenduntur altari, et regiis basilicae foribus, et consistorio, et in pronao, et ante secretarium. Facile constat legenti illarum vestium differentias ac nomina peti vel ex materia serica, linea, aurea, unde intexuntur, vel ex texturae forma, sive addito clavo seu limbo purpureo, aureo, sive ex figura ejusdem clavi quadrata aut rotunda, modo ex regionibus unde afferebantur: quare dicuntur pallia Aquatanica, et Cassiotica, et vela Persica; sive ex coloribus quibus imbuebantur, albo, rosaceo, seu rhodomelino, et leucorhodino, blatteo seu purpureo (namβλαγτιον Graecis est conchilii genus, notantibus Cangio et Macro), prasino et coccoprasino, coccomelino, aquilato, ac similibus. Quid sit paragaudis dixi supra col. 993 occasione icunculae aeneae institis seu fasciis praecinctae, quae numisma. Constantini Maximi praefert pectori affixum, esse scilicet fasciam latiorem seu clavum aureum pro regio more aptatum tunicae, pallio nec non aliis vestibus ac velis, unde paragaudis nomen illis quandoque obvenit. Nec dissentiunt lexicographi. Macer. Paragaudis, fascia sive laticlavi species serico et auro contexta, qua vestium extremitates ornabantur: ex Cod.
 
 
-[0998B] {#pl.127.0998b}
+[998B] {#pl.127.998b}
 Paragaudes purpureas violacei coloris albo pallio et albae tunicae rite adjunctas ostendit imago Melchisedech regis et sacerdotis a S. Sixto tertio in musivo Liberianae basilicae expressa, cujus typum infra damus in notis ad ejus Vitam. In ejusdem basilicae musivo arcus triumphalis per eumdem Sixtum pariter efformato scribae Judaeorum et sacerdotes, qui Herodi interroganti de loco ubi Christus nasceretur Scripturas prophetarum ostendunt indicantes Bethlehem, pallia pura praeferunt, nullis assutis clavis, sed tantum pectori affibulata, ut in ejus musivi icone per nos ibidem allata spectandum exhibemus.
 
 
-[0998C] {#pl.127.0998c}
+[998C] {#pl.127.998c}
 Pauca haec indicata occasione chartae Cornutianae satis fortasse fuerint ad obsoletas illas voces vasorum ac vestium in hisce Vitis memoratorum intelligendas, aut saltem ad cognoscendum nullum admodum in Bibliothecario occursurum ex hujusmodi vocabulis, cujus significatio in Lexicis Cangii ac Macri non reperiatur. Quare nec Panvinianum recudere necesse ducimus, nec diutius his immorari. BLANCHINI.

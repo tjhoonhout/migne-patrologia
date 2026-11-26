@@ -1,17 +1,17 @@
 ---
-id: pl.139.8860
-sigla: pl.139.dissertation-on-aelfric
+id: pl.139.8860.la
+work: pl.139.8860
 title: "Dissertation on Aelfric"
-work: "Dissertation on Aelfric"
 creator: "Henry Wharton"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1470A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8860.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Dissertation on Aelfric
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Henry Wharton  
 **Series**: PL 139  
 **Columns**: 139–1470A  
-
 [139] {#pl.139.139}
 Dissertatio de Aelfrico
 DISSERTATIO DE AELFRICO SEU ELFRICO ARCHIEPISCOPO CANTUARIENSI. Utrum fuerit Aelfricus Grammaticus. (Henr. WHARTON, Anglia sacra, I, 125.)

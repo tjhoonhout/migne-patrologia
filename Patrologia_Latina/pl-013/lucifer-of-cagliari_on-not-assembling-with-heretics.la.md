@@ -1,17 +1,17 @@
 ---
-id: pl.013.6466
-sigla: pl.13.on-not-assembling-with-heretics
+id: pl.013.6466.la
+work: pl.013.6466
 title: "On Not Assembling with Heretics"
-work: "On Not Assembling with Heretics"
 creator: "Lucifer of Cagliari"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6466.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # On Not Assembling with Heretics
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Lucifer of Cagliari  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 De non conveniendo cum haereticis
 S. P. N. LUCIFERI EPISCOPI CALARITANI DE NON CONVENIENDO CUM HAERETICIS, AD CONSTANTIUM IMPERATOREM LIBER UNUS.

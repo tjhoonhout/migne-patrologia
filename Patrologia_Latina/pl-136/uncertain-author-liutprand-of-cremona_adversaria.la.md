@@ -1,17 +1,17 @@
 ---
-id: pl.136.2330
-sigla: pl.136.adversaria
+id: pl.136.2330.la
+work: pl.136.2330
 title: "Adversaria"
-work: "Adversaria"
 creator: "Uncertain author (Liutprand of Cremona?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136–1167D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2330.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Adversaria
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Uncertain author (Liutprand of Cremona?)  
 **Series**: PL 136  
 **Columns**: 136–1167D  
-
 [136] {#pl.136.136}
 Adversaria
 LIUTPRANDI ADVERSARIA.
@@ -893,11 +892,11 @@ Subscriptio Patrum.
 301. 15 Decem legati ex Hispaniis venerant Jerusalem, ex gentilibus quinque, ex Judaeis quinque, ad apostolos.
 
 
-[136] {#pl.136.136}
+[136] {#pl.136.136.2}
 3. Aquae Quintianae, etc. Vide Ortelium verbo Aquae Quintiae, cujus sunt verba: « Aquae Quintiae, sive Quintianae, ὕδατα κουΐντινα, Ptolemaeo Seurorum in Hispania Tarraconensi oppidum. Aquecaldes, Molezio dicitur. » 16. S. Vitalis, quem a fonte, etc. De S. Vitali, patre S. Natalis, et sanctorum Justi et Pastoris Complutensium martyrum, vide Martyrologium Romanum 2 die Julii; suffragatur ad id, omnibus indiciis inter se convenientibus, Flavius Dexter anno 290, num. 1, his verbis: « In Campania Italiae S. Vitalis Hispanus, ex oppido Thermeda in Carpetania, pater sanctorum martyrum ad Complutum passorum, Justi et Pastoris, conversus ad fidem monitis sancti Sebastiani, cum aliis patitur, » ubi noster Bivarius, qui adducit Valderedi Caesaraugustani episcopi epigramma, Pro sancto Vitali. Iterum planius et plenius Luitprandus inf. num. 154 et 155, et num. 154, S. Natalem agnoscit filium S. Vitalis martyris, uti etiam num. 155, nepotemque S. Natalis confessoris Romani. Unde venit corrigendus Juliani contextus anno 290 num. 125: nam ibi facili litterarum ductus conversione, scioli exscriptoris vitio, Filius Natalis martyris legitur; cum sit legendum, Vitalis Martyris, cujus erat filius sanctus Natalis, et nepos S. Natalis confessoris. 24. Populis Tamaricis. De Fontibus Tamaricis idem Plinius lib. XXX, cap. 2, et doctissimus Ludovicus Nonnius in sua Hispania, cap. 44, nostraeque laus Hispaniae. 32. Cum Lusitaniam pertransissem, publica Saracenorum fide, vidi non longe procul Aeminio, in campo Osensi, vetus et miraculosum stagnum. Cum Luitprando oculato teste convenit M. Maximus in Chronico anno 550: « Prope Osset, oppidum Lusitaniae, in dioecesi Pacis Augustae, fontes baptismatis in pervigilio Paschatis exsiccantur, » lego, excitantur. S. Gregorius Turonensis secundas fert lib. VI hist. Franc. cap. 43: « Habito ergo tractatu, de multis virorum milibus trecentos viros elegit armatos, et intra castrum Osset, in cujus ecclesia fontes divinitus complentur, includit » [Hermenegildum]. Ex obsidione D. Hermenigildi clare convincitur, Osset oppidum, in quo aquae illae miraculosae baptismales, Lusitaniae fuisse, si verba M. Maximi anno 581 penitius attendamus; haec sunt: « Leuvigildus iterum Hermenegildum filium obsidet apud Osset oppidum Lusitaniae, captumque Toletum ducit. » De hisce fontibus idem Turonensis lib. V hist., cap. 7; Baronius anno Christi 548, pag. 589. Morales lib. II, histor. cap. 54. Illustrat rem totam vetus inscriptio, quam apud Emmanuelem de Faria et Sousa in epitome histor. Lusitan. part. II, cap. 1, pag. 165, inveni, ubi Aeminii et Osset mentio, quorum Luitprandus meminit.
 
 
-[1138C] {#pl.136.1138c}
+[1138C] {#pl.136.1138c.2}
 IMPER. CAES. D. AVG. INTER. DIV. REL. COHORT. PRAESID. VACE. OSCEL. LANCO. CALEN. AEM. LEG. X. FRETENS. EJVS. NVM. SPECTACVLA. ET LVD. GLADIAT. E. V. VRBES. LVSITA. L. A. EXP. ET. HECATOMB. D. D. Unde non Osset, sed Oscel forte legendum in Maximo, Luitprando et Turonensi. Ex lapide vero, Aeminiensem et Oscellensem cohortem spectacula et ludos gladiatorum August. imp. edidisse demonstratur. De Aeminio fluvio Plinius Nat. hist. lib. IV, cap. 22. Et de hac re brevi in lucem emittet excursum, doctum sane et laboriosum, P. Franciscus Bivar in eruditissimis Comment. ad M. Maximum. Non tamen nego in Baetica Osset oppidum reperiri; constat ex M. Maximo anno 506 et anno 556 et aquas has divas in eo erupisse, qui electissimum legit opusculum doctissimi religiosissimique viri D. Joseph de sancta Maria ordinis Carth. credat forsitan: tot tantasque sui judicii (summi quidem) adducit conjecturas et testimonia.
 
 
@@ -914,7 +913,7 @@ An ejus epistola encyclica in tuas manus venerit. De encyclicis litteris communi
 Puteolos, aut Putealia. De hoc oppido a Mauris diruto, temporeque regis Alfonsi VI reparato, et de altero in Italia condito, Julianus in adversariis num. 296: « Iscadia civitas in Carpetania in via Toleto Complutuum, distans Toleto XXXII M. pass., ubi conductus profundissimus, a centum foraminibus quasi centum puteolis distinctus; et ibi Iscadia. Post Puteoli, centum (a Puteolanis Italiae aiunt conditam) me vivo reparatur, quae fuerat a Saracenis destructa. » 37. S. Potamioena, etc. De S. Potamioena virgine et martyre fit mentio in Martyrologio Romano 28 Junii. 48. Extrenam carmine laetus adit. Externam vocat, quam prius ex Celtiberia oriundam dixerat; sed tamen tunc ex Asia in Hispanias advecta Hispano auctori extera videbatur. De patria origine Luitprandi consule censuram Bivarii ad finem, et quae diximus in Chronici notis num. 62. 66. Locus in originali corruptus.
 
 
-[1153B] {#pl.136.1153b}
+[1153B] {#pl.136.1153b.2}
 131. Comitem Scantiarum Fonsam. Comitis Scantiarum notissimum Augustae domus officium. Is poculis praefectus erat; apud nos Copero major. Sic interpretatur Julianus noster in variorum carmimum collectione pag. 145, agens de Evantio, Cindasuinthi regis Scantiarum comite, his verbis: « Evantii, fratris Luciae et Evantiae, ac Eugenii celebris mentio est in donatione Cindasuinthi monasterio Benedictinorum Complutensi in Asturiis, data aera DCLXXXIV, quae erat anno 646, [sic legendum ex ipsiusmet privilegii autographo], ubi confirmat Evantius comes Scantiarum, id est, a poculis. Firmat, licet non certo pede, illustrissimus archiepiscopus Garsias de Loaysa, ad concilium VIII. Toletanum pag. 459, uti P. Pantinus De officiis Gothorum, his verbis: Hunc ( comitem Scantiarum ) nonnulli poculis, alii universis epulis regis praefectum esse contendunt. » Imo domui praefectum, non infimae notae auctores appellant, ut refert doctor Salazar de Mendoça lib. III, De officiis et dignitatibus Hispan. cap. 5, pag. 95, col. 3. Apud Gallos vero pincerna, seu pocillator, échanson dicitur. Vox deducta varie a variis. Alii a congio derivari asseverant, i littera in k facili mutatione conversa, et pro congiare, dicendum canciare affirmant. Hispani eadem voce, parce detorta, et retexta escanciar utimur; quando vinum ex uno poculo ampliori in aliud transfertur et large bibitur; alias iarrear vocamus. Neque id Graecis insolens; κεράω, miscere significat; quia pocula ex cornu, aut ad effigiem cornu facta: poculum vero κέρας dicitur. Athenaeus sic lib. IV Dipnosophist., ubiκέρατα pocula appellat. Verbumque Latinum misceo a Graeco κεράω est Plutarcho in Symposiacis, lib. VIII, quaest. 6. Καὶ τὸ κεράσαι Μισκῆραι κατὰ Ὅμηρον.
 
 
@@ -922,7 +921,7 @@ Puteolos, aut Putealia. De hoc oppido a Mauris diruto, temporeque regis Alfonsi 
 Ab insula Scantia trahunt alii, quae est circa polum Arcticum; ubi propter frigidam brumam, et frequentes densasque nives, vino non sobrie utuntur ejus incolae. Non pauci a vino uvarum Scantiarum, Plinii auctoritate allecti, lib. XIV, cap. 4, et lib. XV, cap. 14, quarum ibi meminit. Ad Arabiam transiliunt multi; a vasculo Arabum, cancia dicto, escanciar potare significasse. Ad Thusciam alii transiliunt, ubi schenth, vas Thuscum inveniunt. Cumulat omnia Sebastianus de Covarruvias in Thesauro linguae Hispanae verbo Escanciar. Gothicum scribit verbum esse P. Joannes de Mariana lib. V histor. Hispan., cap. 1, pag. 196, col. 2, visitatum etiam a Lusitanis, Duarte Nuñez in libello De origine linguae Lusitan. Hebreaeis fontibus refert Claudius Duretus in etymologia linguarum, et Caesar Oudin in Dictionario Gallico a schaka, id est propinare. Utcunque tamen sit, comitis Scantiarum mentio frequens apud auctores declinantis aevi. Julianus in Chronico num. 100 de Juliano comite Scantiarum refert magnificentissimum templum aedificasse Eborae. In conciliis ii comites passim confirmant, inque diplomatibus regiis. Vide Toletanum concilium VIII, in quo tertio in loco confirmat Adulfus comes Scantiarum et dux. Notat docte illustrissimus Garsias de Loaysa archiepiscopus Toletanus pag. 459, examinatque regium diploma Complutense, quod in lucem edidit exantlatae curae auctor P. Antonius de Tespes tom. II Histor. Benedict. anno Christi 646, fol. 174, col. 3, et in appendice diplomate 13, pag. 10. Meminit et officii et privilegii Ambrosius de Morales lib. XII, cap. 13, tom. II, pag. 143. B. Exaravi, levi tamen brachio, ad Julianum in variorum carminum collectione pag. 146 et 148, prope operis finem. Nec praetereundum, hac arrepta occasione, censeo, ut quoties ibi inveneris Blaesillam, sororem Cindasuinthi, reponendum cures Blitissam, idque ex Archetypo P. Hieronymi della Higuera, « Nicolaus duxit uxorem Blaesillam [ lege Blitissam] filiam vel sororem Cindasuinthi. » Denique Andreas Burcus Suecus in sua Republica, de Suecorum regis dominiis et opibus pag. 67, ut Gothos, qui in Hispania firmarunt imperium, ab Scanzia venisse probet, in hujus rei testimonium firmissimum adducit, eos habuisse comites Scantiarum, quasi familiaritate cum illius provinciae accolis inita, ex ea in domo Augusta comites habitasse, et Toletana concilia subscripsisse. Falso quidem, ut et fallitur Wolfgangus Lazius lib. X De migratione gentium pag. 572, ex quo id desumpsit. Quos refellit, docte sane, Licentiatus Antonius de Leon, in nostro senatu regio Indiarum a relationibus, in sua peninsula septentrionali brevi lucem bono publico litterarum visura.
 
 
-[1161C] {#pl.136.1161c}
+[1161C] {#pl.136.1161c.2}
 204. Vir doctissimus Flavianus, etc. Paucis multa comprehendit Luitprandus: primo, virum doctum fuisse Flavianum, et ad eum scripsisse Symmachum, floruisseque sub Theodosio; secundo, quod huic miserit Symmachus gentilis gentilem panegyricum, in Theodosii laudem compositum, habitumque in senatu; tertio, quod eidem Flaviano Avienus libellum suum De Stellis inscripserit.
 1. Rufinus in Historia ecclesiastica, lib. II, cap. 33, Flavianum, praefectum appellat, agnoscitque magnam illius in sapientia praerogativam, et in rebus politicis prudentiam. Convenit cum Rufino Sozomenus, eadem fere referens lib. VII Historiae ecclesiasticae, cap. 22. Praefectum vero fuisse praetorio indicat Symmachus lib. II, epist. 27 et 75, et praefectum praetorio Illyrici et Italiae sub Gratiano, Valentiniano et Theodosio, inscriptio legis 6 De contrahenda emptione, et legis 26 De poenis in C. Theodosiano. Cumulat in id plura Franciscus Juretus ad Symmachum in notis epistolae B. Ambrosii Eugenio imperatori missae, pag. 333; exstatque integer liber secundus Epistolarum Symmachi ad Flavianum, et in Auctario alia, uti frequentes ad Theodosium, sub quo Symmachum, Flavianum et Avienum coaevos vixisse inde constat.
 
@@ -943,7 +942,7 @@ Ab insula Scantia trahunt alii, quae est circa polum Arcticum; ubi propter frigi
 Floruit aetate Theodosii imperatoris, ut ex D. Hieronymo facile colligitur, qui super epistolam ad Titum, cap. I, cum Arati verba a B. Paulo usurpata exponeret: « Hemistichium, » ait, « in Phaenomenis Arati legitur, quem Cicero in Latinum sermonem transtulit, et Germanicus Caesar, et nuper Avienus. » Unde id constare affirmat Gyraldus, et Joannes Vossius de Historicis Latinis, lib. II, cap. 9. Atque id astrui potest ex Macrobio, qui vixit etiam Theodosii tempore: et in suorum Saturnalium lib. I, cap. 4 et seqq. Dialogi interlocutorem Avienum inducit: praeterquam quod eidem imperatori ipsiusmet Fabularum libellus exstat dicatus. Quamvis Crinitus sibi argumenta non deesse crediderit, quibus Avienum ad Diocletiani imperium referendum existimet. Prae caeteris audiendus est M. Maximus, locum et tempus quibus floruerit, designans, dum inquit: « In regione Oppidana et in Oretania [ sic legit Carus ] Hispaniae floruit olim sub Castino, episcopo Toletano, Rufus Magnus Festus Avienus, qui scribit de oris Hispanis et situ orbis, vario carminum genere. » Mendose Castino legitur: is enim usque ad annum Christi 450 cathedram non ascendit, ipso Maximo teste. Confirmat idem iis verbis, olim floruisse; ejus mentione facta anno Christi 460. Quo sane loquendi modo, non significatur tantum decem annorum spatium intercalare ab anno 450 usque ad annum 460. At Majorino reponendum ducerem, ni annus apud Juliani Chronicon reclamaret num. 216, ubi refert anno 436 Majoranum seu Majorinum in sede Toletana successisse Hesychio. Unde pro Castino substituendum reor Audentio aut Gregorio, Toletanis pontificibus, qui Theodosio Magno coaevi fuerunt.
 
 
-[1164A] {#pl.136.1164a}
+[1164A] {#pl.136.1164a.2}
 Sed jam non precariis documentis opus. Palam facit omnia noster Luitprandus hic, dum primo Hispanum agnoscit Avienum; secundo, patrium indicat solum; proponit tertio, religionem; assignat quarto, sepulturam; et tandem quinto, sub quo obierit praesule cujus in nomine anceps et dubius versor; nam pro Majorino autumo ex eodem Juliano num. 216, in Chronico exarandum Hesychio. Floruit Audentio, aut Gregorio, pontificibus Toletanis; obiit vero Hesychio. Et cum D. Augustinum vitam duxisse suam constet anno Domini 420, de quo anno mentionem fecit idem Augustinus in epistola ad Hesychium; insuperque appareat ex D. Prosperi Chronico, Honorio imperante obiisse anno salutis 433 satis comprobari videntur quae de Avieni temporibus observavimus; Theodosii nimirum aetate vixisse, qua etiam vixit D. Hieronymus, ut testatur de se in libro De ecclesiasticis scriptoribus ad finem. Et sibi similis Luitprandus, numero superiori hanc veritatem manifestam reddit, coaevos enumerans Avienum et Flavianum. Vossius multus est in varia Avieni nominis ratione, dum Avienum, et Avianum, aut Abidnum, recenset appellatum, sicuti Morales in scholiis ad D. Eulogii Vitam num. 19. Utcunque sit, poeta fuit eruditus et elegans, ut Criniti verba usurpem, magna doctrina ac multiplici scientia praeditus.
 
 

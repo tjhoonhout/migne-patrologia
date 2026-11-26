@@ -1,17 +1,17 @@
 ---
-id: pl.083.960
-sigla: pl.83.on-the-conflict-of-vices-and-virtues
+id: pl.083.960.la
+work: pl.083.960
 title: "On the Conflict of Vices and Virtues"
-work: "On the Conflict of Vices and Virtues"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1143D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/960.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # On the Conflict of Vices and Virtues
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1143D  
-
 [83] {#pl.83.83}
 De conflictu vitiorum et virtutum
 APPENDIX VII. DE CONFLICTU VITIORUM ET VIRTUTUM.
@@ -260,52 +259,52 @@ APPENDIX VII. DE CONFLICTU VITIORUM ET VIRTUTUM.
 Num. 1. In Isidorianis, cap. 84, n. 20 et seqq., de hoc libro disserui, quem alii sancto Joanni Chrysostomo, alii sancto Augustino, alii sancto Ambrosio, alii sancto Isidoro, alii sancto Leoni Magno, alii Ambrosio Autperto ascribunt. Cajetani monitum ad hunc librum descripsi, Editiones et Codices mss. recensui. Pro Editione Grialii Cyprianus Suarez opus emendavit, sed nullas notas aut varias lectiones apposuit. Maurini inter appendices operum sancti Augustini libellum hunc reposuerunt, discrepantia lectionis alicubi notata. De titulo libri videri possunt commentarii nostri ad Psychomachium Prudentii, ejusdem argumenti et tituli carmen egregium.
 
 
-[1133D] {#pl.83.1133d}
+[1133D] {#pl.83.1133d.2}
 2. Mortalis; alii, materialis.
 3. Opponens; al., oppugnans.
 4. Eliminavit; al., exterminavit; al., minavit. Pro collisa, al., consilia.
 6. Per quemdum sapientem. Ita etiam infra. Quam locutionem Ambrosii Autperti propriam Maurini existimant.
 
 
-[1134D] {#pl.83.1134d}
+[1134D] {#pl.83.1134d.2}
 11. Tibi conveniat; al., te conveniat. Et mox, mercedem suam ab hominibus laudes, quas amaverunt. Attende, etc. Infra, post Corona exsultationis, alii alia addunt ex eodem loco Ecclesiastici, quae plures omittunt.
 
 
-[1135D] {#pl.83.1135d}
+[1135D] {#pl.83.1135d.2}
 15. Ad marginem: Elatio objicit; al., inobedientia dicit.
 16. A Deo ordinata; al., cum Vulgata, Rom. XIII, 1, A Deo ordinatae.
 21. Per Salomonem et apostolos; al., per Salomonem apostolum.
 
 
-[1136D] {#pl.83.1136d}
+[1136D] {#pl.83.1136d.2}
 23. Egregius praedicator. Hoc quoque Ambrosii Autperti proprium Maurini agnoscunt. Nonnulli contra Mss. addunt Paulus.
 29. Ille enim, etc. Sic Autpertus, l. I in Apoc., cap. 7, ut notarunt Maurini.
 
 
-[1137D] {#pl.83.1137d}
+[1137D] {#pl.83.1137d.2}
 30. Invenitur; al., innuitur.
 31. De cordibus vestris; al. omittunt.
 36. Et amabit te. Apud sanctum Ambrosium nonnulla hic adduntur.
 38. Qui Christiano nomine censiti; apud sanctum Augustinum, qui Christiana fide censentes, et supplent Maurini idolum nihil esse. Quod non placet. Alii, qui Christianae fidei consentientes; apud sanctum Leonem, qui Christianam fidem censentes.
 
 
-[1138D] {#pl.83.1138d}
+[1138D] {#pl.83.1138d.2}
 40. Forte moerori locus.
 42. Apud sanctum Augustinum, discute corporis inertiam . . . violenti, vimque facientes. Maurini conjiciunt, excute pro discute.
 
 
-[1139D] {#pl.83.1139d}
+[1139D] {#pl.83.1139d.2}
 45. Consequi. Ita etiam alii passive.
 46. Peccatorum sordibus. Al., fornicationum sordibus.
 48. Dent locum. Apud Ambrosium, non dent locum. Maurini observant, dent esse pro cedant. Pro verbis In quocunque die, etc., laudatur Ezech. XVIII, 21, et LIII, 11. Vide notam ad cap. 14 libri de Ordine creaturarum, num. 12.
 
 
-[1140D] {#pl.83.1140d}
+[1140D] {#pl.83.1140d.2}
 54. Apud Augustinum, audi quid: Nudus . . . illuc; audi quid, subintellecto utrobique proderunt.
 55. Absque pecunia al., absque penuria; sed illud retinendum.
 
 
-[1141D] {#pl.83.1141d}
+[1141D] {#pl.83.1141d.2}
 57. Quo contra. Modum hunc loquendi Ambrosio Autperto familiarem esse Maurini animadvertunt.
 63. Laedere; al., illudere.
 64. Quod habet; al., qui habet, vel quid habet.
@@ -313,11 +312,11 @@ Num. 1. In Isidorianis, cap. 84, n. 20 et seqq., de hoc libro disserui, quem ali
 73. Alii, ille potius, qui rara et mala dicere probatur.
 
 
-[1142D] {#pl.83.1142d}
+[1142D] {#pl.83.1142d.2}
 74. Inchoata; al., inchoans, Maurini observant congruere regulae sancti Benedicti, cap. 6, quod hic dicitur, ab ipsis nonnunquam utilibus verbis parcendum.
 
 
-[1143D] {#pl.83.1143d}
+[1143D] {#pl.83.1143d.2}
 79. Vita aeterna; al., vita futura.
 81. Unde et per beatum Job; al. Quo contra per beatum Job, ut supra, n. 57.
 83. Et botris; al., et botrionibus; al., et in bonis.

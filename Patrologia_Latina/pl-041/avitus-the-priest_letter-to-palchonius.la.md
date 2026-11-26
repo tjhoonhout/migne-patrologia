@@ -1,17 +1,17 @@
 ---
-id: pl.041.2901
-sigla: pl.41.letter-to-palchonius
+id: pl.041.2901.la
+work: pl.041.2901
 title: "Letter to Palchonius"
-work: "Letter to Palchonius"
 creator: "Avitus the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 41"
+authority-type: father
+edition: "PL 41"
 columns: "41"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2901.xml)"
 status: current
-anchors: "sigla.reference — {#pl.41.colN}"
+anchors: "migne-column — {#pl.41.colN}"
 ---
 
 # Letter to Palchonius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.41.colN}"
 **Author**: Avitus the Priest  
 **Series**: PL 41  
 **Columns**: 41  
-
 [41] {#pl.41.41}
 Epistola ad Palchonium
 EPISTOLA AVITI AD PALCHONIUM, DE RELIQUIIS SANCTI STEPHANI, ET DE LUCIANI EPISTOLA A SE E GRAECO IN LATINUM VERSA.

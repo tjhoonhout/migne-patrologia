@@ -1,17 +1,17 @@
 ---
-id: pl.123.2838
-sigla: pl.123.on-the-manner-of-veneration-due-to-the-holy-martyrs
+id: pl.123.2838.la
+work: pl.123.2838
 title: "On the Manner of Veneration Due to the Holy Martyrs"
-work: "On the Manner of Veneration Due to the Holy Martyrs"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 123"
+authority-type: father
+edition: "PL 123"
 columns: "123"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2838.xml)"
 status: current
-anchors: "sigla.reference — {#pl.123.colN}"
+anchors: "migne-column — {#pl.123.colN}"
 ---
 
 # On the Manner of Veneration Due to the Holy Martyrs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.123.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 123  
 **Columns**: 123  
-
 [123] {#pl.123.123}
 Quo genere cultus SS. Martyres venerandi sunt
 QUO GENERE CULTUS SANCTI MARTYRES VENERANDI SUNT. Ex Libris B. Augustini episcopi (lib. XX contra Faustum. cap. 21.)

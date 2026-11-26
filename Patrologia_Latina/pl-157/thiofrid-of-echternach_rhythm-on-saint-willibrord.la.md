@@ -1,17 +1,17 @@
 ---
-id: pl.157.8577
-sigla: pl.157.rhythm-on-saint-willibrord
+id: pl.157.8577.la
+work: pl.157.8577
 title: "Rhythm on Saint Willibrord"
-work: "Rhythm on Saint Willibrord"
 creator: "Thiofrid of Echternach"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8577.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Rhythm on Saint Willibrord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Thiofrid of Echternach  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Rhythmus de S. Willibrordo
 RHYTHMUS DE S. WILLIBRORDO(Dom GERBERT, Script. de musica, II, 121.)

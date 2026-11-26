@@ -1,17 +1,17 @@
 ---
-id: pl.018.1468
-sigla: pl.18.admonition-on-the-following-sermons-of-saint-ambrose
+id: pl.018.1468.la
+work: pl.018.1468
 title: "Admonition on the Following Sermons of Saint Ambrose"
-work: "Admonition on the Following Sermons of Saint Ambrose"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1468.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Admonition on the Following Sermons of Saint Ambrose
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Uncertain author  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Monitum
 MONITUM IN S. AMBROSII SERMONES SEQUENTES.

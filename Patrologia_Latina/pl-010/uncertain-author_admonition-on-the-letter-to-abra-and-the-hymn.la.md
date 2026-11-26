@@ -1,17 +1,17 @@
 ---
-id: pl.010.740
-sigla: pl.10.admonition-on-the-letter-to-abra-and-the-hymn
+id: pl.010.740.la
+work: pl.010.740
 title: "Admonition on the Letter to Abra and the Hymn"
-work: "Admonition on the Letter to Abra and the Hymn"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/740.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Admonition on the Letter to Abra and the Hymn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Uncertain author  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Admonitio in epistolam et hymnum
 ADMONITIO IN EPISTOLAM SEQUENTEM ET SUBJUNCTUM EI HYMNUM.

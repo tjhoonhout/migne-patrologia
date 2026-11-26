@@ -1,17 +1,17 @@
 ---
-id: pl.162.7617
-sigla: pl.162.concord
+id: pl.162.7617.la
+work: pl.162.7617
 title: "Concord"
-work: "Concord"
 creator: "Peter of Sully; Robert of Arbrissel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1090B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7617.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Concord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Peter of Sully; Robert of Arbrissel  
 **Series**: PL 162  
 **Columns**: 162–1090B  
-
 [162] {#pl.162.162}
 Concordia
 CONCORDIA Inter monasterium Sancti Sepulcri Sulliensis et coenobium Fontis Ebraldi. (Anno 1114.)(PAVILLON, Vie de Robert d' Arbrissel, p. 609.)

@@ -1,17 +1,17 @@
 ---
-id: pl.034.6900
-sigla: pl.34.on-the-subsequent-work
+id: pl.034.6900.la
+work: pl.034.6900
 title: "On the Subsequent Work"
-work: "On the Subsequent Work"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 34"
+authority-type: father
+edition: "PL 34"
 columns: "34"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6900.xml)"
 status: current
-anchors: "sigla.reference — {#pl.34.colN}"
+anchors: "migne-column — {#pl.34.colN}"
 ---
 
 # On the Subsequent Work
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.34.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 34  
 **Columns**: 34  
-
 [34] {#pl.34.34}
 De subsequenti opere
 DE SUBSEQUENTI OPERE

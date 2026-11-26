@@ -1,17 +1,17 @@
 ---
-id: pl.194.5135
-sigla: pl.194.letter-to-eberhard
+id: pl.194.5135.la
+work: pl.194.5135
 title: "Letter to Eberhard"
-work: "Letter to Eberhard"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1072D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5135.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Letter to Eberhard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194–1072D  
-
 [194] {#pl.194.194}
 Epistola ad Eberhardum
 VEN. GERHOHI PRAEPOSITI REICHERSPERGENSIS EPISTOLA AD EBERHARDUM BABENBERGENSEM EPISCOPUM. Quomodo secundum S. Hilarium glorificaturus Filium Pater major; glorificatus autem Filius minor non sit; cum in Symbolo Athanasii Filius aequalis Patri secundum divinitatem: minor Patre secundum humanitatem dicatur.(D. B. PEZIUS, Thes. Anecdot. tom. I, parte II, p. 315, ex cod. ms. inclytae canoniae Claustro-Neoburgensis ord. Can. Reg. S. Aug. in Austria, studio et benevolentia adm. rev. et cl. D. Eugenii Purcklbauer, eiusdem loci canonici et bibliothecarii.

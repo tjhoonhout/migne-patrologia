@@ -1,17 +1,17 @@
 ---
-id: pl.123.8395
-sigla: pl.123.protestation
+id: pl.123.8395.la
+work: pl.123.8395
 title: "Protestation"
-work: "Protestation"
 creator: "Jean-Baptiste Soller"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 123"
+authority-type: father
+edition: "PL 123"
 columns: "123"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8395.xml)"
 status: current
-anchors: "sigla.reference — {#pl.123.colN}"
+anchors: "migne-column — {#pl.123.colN}"
 ---
 
 # Protestation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.123.colN}"
 **Author**: Jean-Baptiste Soller  
 **Series**: PL 123  
 **Columns**: 123  
-
 [123] {#pl.123.123}
 Protestatio
 PROTESTATIO R. P. SOLLERII.

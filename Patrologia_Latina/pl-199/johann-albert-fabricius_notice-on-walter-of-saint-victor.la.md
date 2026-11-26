@@ -1,17 +1,17 @@
 ---
-id: pl.199.4669
-sigla: pl.199.notice-on-walter-of-saint-victor
+id: pl.199.4669.la
+work: pl.199.4669
 title: "Notice on Walter of Saint-Victor"
-work: "Notice on Walter of Saint-Victor"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4669.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Notice on Walter of Saint-Victor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Notitia
 NOTITIA(FABRIC., Bibiblioth. med. et inf. Lat., ed. Mansi, t. III, p. 118.)

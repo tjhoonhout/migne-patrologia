@@ -1,17 +1,17 @@
 ---
-id: pl.021.1899
-sigla: pl.21.selected-variant-readings
+id: pl.021.1899.la
+work: pl.021.1899
 title: "Selected variant readings"
-work: "Selected variant readings"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1899.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Selected variant readings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Selectae variantes lectiones
 SELECTAE VARIANTES LECTIONES IN RUFINI ECCLESIASTICAM HISTORIAM, EX MS. TABULARII CAPITULARIS FOROJULIENSIS.
@@ -88,5 +87,5 @@ Cap. XXXIII. v. 11. ab init. cap. secuturam Eugenio pro securam, etc. et vers. 1
 EXPLICIT LIBER HISTORIAE ECCLESIASTICAE FELICITER.
 
 
-[21] {#pl.21.21}
+[21] {#pl.21.21.2}
 Lectorem monitum volumus nos, in hoc Variantium indice, nostrorum versuum columnarumque distinctionem arithmeticam fuisse secutos. [EDIT.]

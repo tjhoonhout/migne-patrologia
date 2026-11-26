@@ -1,17 +1,17 @@
 ---
-id: pl.067.3414
-sigla: pl.67.rule-for-monks
+id: pl.067.3414.la
+work: pl.067.3414
 title: "Rule for Monks"
-work: "Rule for Monks"
 creator: "Caesarius of Arles"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3414.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Rule for Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Caesarius of Arles  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Regula ad monachos
 S. CAESARII REGULA AD MONACHOS.
@@ -106,5 +105,5 @@ XXVI. Haec licet minus idonei bellatores arma vobis spiritualia contra ignitas d
 Gaudete et exsultate in Domino, venerabiles filii, et gratias illi jugiter uberes agite, qui vos de tenebrosa saeculi hujus conversatione ad portum quietis et religionis attrahere et provocare dignatus est. Cogitate jugiter unde existis, et ubi pervenire meruistis. Reliquistis fideliter mundi tenebras, et lucem Christi feliciter videre coepistis. Contempsistis libidinis incendium, et ad castitatis refrigerium pervenistis; respuistis gulam, et abstinentiam elegistis; repudiastis avaritiam atque luxuriam, et charitatem vel misericordiam tenuistis. Et quamvis vobis usque ad exitum vitae non deerit pugna, tamen Deo donante securi sumus de vestra victoria. Sed rogo vos, venerabiles filii, ut quantum estis securi de praeteritis, tantum sitis solliciti de futuris. Omnia enim crimina vel peccata cito ad nos revertuntur, si non quotidie bonis operibus expugnantur. Audite apostolum Petrum dicentem: Sobrii estote, et vigilate, quia adversarius vester diabolus, tanquam leo rugiens, aliquid devorare quaerens, circuit (I Petr. V) . Quandiu in hoc corpore vivimus, die noctuque Christo adjutore vel duce, contra diabolum repugnemus. Sunt enim aliqui, quod pejus est, negligentes et tepidi, qui de solo Christianitatis vocabulo gloriantur, et putant quod illis sufficiat vestem mutasse, et religionis tantum habitum suscepisse; nescientes illud propheticum: Fili, accedens ad servitutem Dei, sta in justitia et timore, et praepara animam tuam ad tentationem (Eccli. II) ; nec sententiam Psalmistae considerantes: Propter verba labiorum tuorum, ego custodivi vias duras (Psal. XVI) . Et illud quod Apostolus dixit: Per multas tribulationes oportet nos intrare in regnum coelorum (Act. XIV) . Vestes enim saeculares deponere, et religiosas assumere, unius horae momento possumus; mores vero bonos jugiter retinere, vel contra male dulces voluptates saeculi hujus, quandiu vivimus, Christo adjutore, laborare debemus. Quia non qui incoeperit, sed qui perseveraverit usque ad finem, hic salvus erit (Marc. XIII) .
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Hanc regulam monachorum S. Caesarii describit Cointius in Annalibus ecclesiasticis Francorum ad ann. 536, § 124, tom. I, pag. 489 seqq., ejusque accuratam init collationem cum Regula monialium, eodem Caesario auctore, quae pone sequitur, notisquo simul illustrat. Ingrediantur. Qui remoto loco est ] In omnibus editis corruptus est hic locus, atque ita corrigendus: ingrediantur. Praeter eum qui, etc. COINT., l. c., pag. 491. Vigilias ] Vigiliae, nocturnum est officium quod hodie matutinum vocatur. COINT., ibid., p. 492. Missas ] Cave ne missae nomine sacrosanctum missae sacrificium hic significari putes. Missarum nomine significantur lectiones quae fiunt cum ex utroque Testamento, tum ex passionibus martyrum. In hoc sensu Caesarius mox, infra, cap. XXI: Omni dominica sex missas facite. Prima missa semper Resurrectio LEGATUR. Hac itaque sanctione tria praecipit Caesarius: ut lector sedens legat; ut pro singulis lectionibus tria folia legat; ut in fine cujusque lectionis orent monachi aliquantisper, donec is qui synaxi praeest, dato signo, jubeat lectionem denuo fieri. ID., ibid., pag. 493 seq. Matutinos ] Hodie laudes vocamus. ID., ibid., pag. 492. Directaneum, etc.] Hinc observa duplicem psallendi formam, alteram directanee sive in directum, alteram cum antiphona sive in antiphonam. Psalmi dicuntur directanee, sive in directum, cum sine modulatione dicuntur, et aequali tenore vocis absque ascensu vel descensu pronuntiantur: dicuntur vero cum antiphona sive in antiphonam, cum duo chori alternatim cum modulatione concinunt, et vicissim reciprocando melodiarum cantus alternant: ἀντιφωνεῖν enim est ex adverso reciproce et alternatim seu vicissim canere. ID., ibid., pag. 495. Benedictionem ] Id est, canticum Trium Puerorum, Benedicite, omnia opera Domini, Domino. ID., ibid., p. 498. Capitellum ] Seu capitulum. Capitula sunt lectiunculae, ex sacra Scriptura desumptae, vocanturque collectiones cap. 30 concilii Agathensis, cui praefuit idem sanctus Caesarius. ID., ibid., p. 499. Missus ] In bibliotheca Patrum, missas vero in jejunio tres. Holstenius, expuncta voce missas, restituit missus, omnium mendosissime: quid enim sibi vult haec sermonis textura: Missus vero in jejunio tres? Sanctus Aurelianus, qui sancti Caesarii vestigiis inhaeret, ordinem convivii quem Regulae monachorum subjecit, sic auspicatur: Cibaria quotidie ad refectionem tria, ad prandium duo, ad coenam duo. Quia et ipsemet sanctus Caesarius in appendice Regulae monialium subjecta, ordinem convivii sic inchoat a cibariis: Cibaria omnibus diebus in jejunio tria, in prandio bina tantummodo praeparentur. Hinc colligimus initium praeceptionis de cujus depravatione querimur ita esse corrigendum: Cibaria vero in jejunio tria, etc. ID., ibid., pag. 500 et seq. Binas biberes ] Ita Holstenius, nec male: nam sancti Benedictus, Aurelianus et Donatus in suis regulis eodem vocabulo utuntur, nec non Evethelmus in Vita sancti Popponis apud Bolland. die 25 Januarii. Biberes apud Bollandum in notis l. c. et apud Vossium in Vitiis sermonis, scyphos vini significant; sed melius Holstenius in Indiculo sumit pro cujuslibet liquoris haustu seu sorbitione. ID., ibid., p. 500.

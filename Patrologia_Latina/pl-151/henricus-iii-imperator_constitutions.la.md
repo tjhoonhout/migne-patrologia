@@ -1,17 +1,17 @@
 ---
-id: pl.151.5509
-sigla: pl.151.constitutions
+id: pl.151.5509.la
+work: pl.151.5509
 title: "Constitutions"
-work: "Constitutions"
 creator: "Henricus III imperator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5509.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Constitutions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Henricus III imperator  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Constitutiones
 HENRICI III IMP. CONSTITUTIONES(PERTZ, Monumenta Germaniae historica, Leg. tom. II, p. 41.)
@@ -83,5 +82,5 @@ Alia constitutio Heinrici de vasallo qui unum ex dominis refutavit.
 Imperator Heinricus. Si contigerit, feudum incuria aut fidelis 53 neglectu consortibus applicari, nullum 54 ex eo levamen detrusus excipiat, ne senioris sui contemptus illusus fiat, ob quem feudum jure dimiserat. Sane qui aliter fecerint quam quod mens saluberrimae nostrae constitutionis exposcit, beneficio se carituros esse cognoscant; ita ut eis amplius sperare non liceat; seniori danda licentia, tam 55 ab ipsis eorumque posteris quam ceteris detentatoribus praedictum beneficium vendicandi.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Hanc constitutionem edimus ope codicum saeculi XI Londinensis, Vindobonensis et Vindobonensis II (Juris civilis n. 39) , tum Veronensis saec. XI aut XII ineuntis, et Estensis apud Muratorium pag. 178. Occurrit et in Collectione decretalium Bernardi Papiensis a papa quodam Honorio II (vel potius Victore II) laudata, ibique die III (alii codd. IV) mensis Aprilis, a d. III (alii IV) Nonas April. Arimini edita fuisse dicitur. Cod. Lond. versus praemittit: Rex Heinricus patriae pater atque maritus. Ne jurent clerici lex praecipit ista secundi Regis Heinrici. aug. Quoniam in omnibus l. V II. Marco augusto est constitutum propterea de Const. VII. Marco augusto constitutum est, propterea quia de Const. edd. in marg. V. alii Marci.--Marci constitutionem V II. et edd. jurare decreverat V II. in marg. Vn. ut in Nov. h. c. in primo capite (i. e. Jul. 119, c. 1. Nov. 131 c. 1. BLUME). invenitur V II. Leges in eo conventu promulgatas, tum generales tum Langobardicas, ope codicum Londinensis, Vindobonensis, Vindobonensis II (Juris civilis n. 39) Veronensis, Estensis apud Muratorium proponimus, addita lege contra contemptores imperatoris, quae nonnisi in codicibus Vindobonensi et Veronensi exstat. p. est L. in regi V. tu regni. Vn. in regni edd. et codex bibl. Brancaccianae Neapol. legum Langobb. i. principum V II. deest V II. instituunt V II. et si super est etiam V II. scil. legaliter glossa V. reliqua exciderunt in Londinensi. ita codices nostri; editi econtra: e. amittant facultatem et medietas propinquis parentibus hereditario jure et altera medietas ad fiscum deveniat. Haec Heroldus ita effert: Omnem decoris ac solertiae imperialis ac praesentiae contemptorem, capitali damnare sententia convenit. Lex tamen deest in codice Vindobonensi II. longobardis L. V. Vn. et sic sollicitari erga praesenciam V II. recompensat V II. excediat V II. c. esse q. V II. beneficio V II. ita et infra. tu regi V. tu regi corr. in regni Vn. deest L. praemium L. ejusdem L.? adhuc V II. deest L. ita L. V. Vn. E. --nisi se defenderit ut diximus desunt in V II. Fragmentum utrumque a Jacobo de Ardizone in Summa juris Feudorum servatum indeque in librum Jacobi Alvaroti super Feudis transcriptum, tum a Cujacio libro V Feudorum, c. 2, 3, insertum, ope editionum Coloniensis a. 1563, in 8o, et Lugdunensis a 1535, in fol. et editionis Spangenbergianae iterum proponimus. Fragmentum primo loco positum Heinrico III deberi, ex inscriptione sequi videtur, nec dicendi ratio adversatur, praeter tamen vocem dominus cujus vice senior eo tempors plurimum adhibebatur. Glossatorum sententias textui insertas, inde rursus depromere conatus sum. Fragmentum alterum, ab iisdem glossatoribus servatum, atque a Cujacio libro V Feud., c. 3, insertum adhibitis editionibus supra laudatis et textu qualem Spangenbergius ex Cujacio accepit, addimus. Cujus quidem de auctore plurimum dubitatur; nos, ponderatis iis quae viri doctissimi ea de re disputarunt (Cf. EICHHORNS Deutsche Staats-und Rechtsgeschichte, ed. IV, 1835, t. II, p. 280. Dieck Litterargeschichte des Longobardischen Lehnrechts, 1828, p. 168. LASPEYRES uber die Libri Feudorum 1830, p. 224-297) , ratione vocis senior, quae inde ab antiquis temporibus usque ad Chuonradum II obtinet, et ultima vice anno 1136 in constitutione Lotharii III occurrit, Eichornio accedimus vocem feudum saeculo XI insolitam, quaeque ut hic cum beneficium alternans primo in constitutionibus Lotharii III occurrit, fortasse Jacobo de Ardizone deberi, opinati. Hic vox una vel plures exciderunt. eam Ard. Alv. deest Alv. Usu vero curiali solus defendat. Feud dicimus Ard. Alv. fecerit quod Alv. b. non amittat Alv. Curiali tamen usu id redimere potest pro medietate quantum voluerit. Feud. ita Ard. Alv. noluerit Sp. ita Ard Alv. serviisse Sp. Usu tamen curiali solus jurare conceditur. Qualiter autem juret, an solus an cum aliis, nihil interest, dum tamen servitia nominet. Feud. domino Alv. ita correxi. dicimus Ard. Alv. Sp. habuerit Alv. ut Ard. Alv. probare Ard. Alv. scilicet Alv. estimatione Alv. emendat Ard. Alv. n. f. Sp. nullus Ard. Alv. deest Alv.

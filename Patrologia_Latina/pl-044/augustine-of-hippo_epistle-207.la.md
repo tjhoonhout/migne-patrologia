@@ -1,17 +1,17 @@
 ---
-id: pl.044.2810
-sigla: pl.44.epistle-207
+id: pl.044.2810.la
+work: pl.044.2810
 title: "Epistle 207"
-work: "Epistle 207"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2810.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Epistle 207
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 Epistola CCVII
 AUGUSTINI EPISTOLA CCVII.

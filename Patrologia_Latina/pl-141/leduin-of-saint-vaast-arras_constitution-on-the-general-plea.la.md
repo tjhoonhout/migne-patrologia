@@ -1,17 +1,17 @@
 ---
-id: pl.141.6332
-sigla: pl.141.constitution-on-the-general-plea
+id: pl.141.6332.la
+work: pl.141.6332
 title: "Constitution on the general plea"
-work: "Constitution on the general plea"
 creator: "Leduin of Saint-Vaast, Arras"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6332.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Constitution on the general plea
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Leduin of Saint-Vaast, Arras  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Constitutio de placito generali
 LEDUINI ABBATIS SANCTI VEDASTI ATREBATENSIS CONSTITUTIO DE PLACITO GENERALI.(MARTEN. Ampl. Collect. I, 381.)
@@ -53,5 +52,5 @@ IX. Hanc ego 1 Leduinus, abbas ecclesiae Beati Vedasti, rationem sive constituti
 Actum est autem tempore comitis Balduini Pulchrae-Barbae 2 .
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Iste Leduinus etiam abbas Marcianensis post restaurationem monasterii exstitit. Balduinus Pulchra-Barba seu Barbatus dictus obiit anno 1036, postquam regnasset in Flandria, annis octo et quadraginta.

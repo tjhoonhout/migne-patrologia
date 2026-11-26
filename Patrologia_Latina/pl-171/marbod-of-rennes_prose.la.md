@@ -1,17 +1,17 @@
 ---
-id: pl.171.6724
-sigla: pl.171.prose
+id: pl.171.6724.la
+work: pl.171.6724
 title: "Prose"
-work: "Prose"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6724.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Prose
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Prosa
 MARBODI REDONENSIS EPISCOPI PROSA De duodecim Lapidibus pretiosis in fundamento coelestis civitatis positis (Apoc. XXI, 19.) ( E ms. S. Vict. n. 905. Nusquam edita. )

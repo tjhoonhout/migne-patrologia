@@ -1,17 +1,17 @@
 ---
-id: pl.057.1354
-sigla: pl.57.index-of-things-and-memorable-sentences
+id: pl.057.1354.la
+work: pl.057.1354
 title: "Index of things and memorable sentences"
-work: "Index of things and memorable sentences"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 57"
+authority-type: father
+edition: "PL 57"
 columns: "57"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1354.xml)"
 status: current
-anchors: "sigla.reference — {#pl.57.colN}"
+anchors: "migne-column — {#pl.57.colN}"
 ---
 
 # Index of things and memorable sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.57.colN}"
 **Author**: Uncertain author  
 **Series**: PL 57  
 **Columns**: 57  
-
 [57] {#pl.57.57}
 Index rerum et sententiarum memorabilium
 INDEX RERUM ET SENTENTIARUM MEMORABILIUM QUAE IN TEXTU CONTINENTUR.

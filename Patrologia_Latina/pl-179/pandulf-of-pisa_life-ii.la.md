@@ -1,17 +1,17 @@
 ---
-id: pl.179.7327
-sigla: pl.179.life-ii
+id: pl.179.7327.la
+work: pl.179.7327
 title: "Life II"
-work: "Life II"
 creator: "Pandulf of Pisa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7327.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Life II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Pandulf of Pisa  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Vita II
 VITA SECUNDA AUCTORE PANDULPHO PISANO.

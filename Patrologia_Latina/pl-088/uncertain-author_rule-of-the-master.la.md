@@ -1,17 +1,17 @@
 ---
-id: pl.088.1869
-sigla: pl.88.rule-of-the-master
+id: pl.088.1869.la
+work: pl.088.1869
 title: "Rule of the Master"
-work: "Rule of the Master"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88–1051C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1869.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Rule of the Master
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Uncertain author  
 **Series**: PL 88  
 **Columns**: 88–1051C  
-
 [88] {#pl.88.88}
 Regula Magistri
 AD MONACHOS MAGISTRI REGULA.
@@ -31,70 +30,70 @@ O homo, primo tibi qui legis, deinde et tibi qui me auscultas dicentem, dimitte 
 ### INCIPIT THEMA.
 
 
-[0946B] {#pl.88.0946b}
+[946B] {#pl.88.946b}
 INCIPIT THEMA.
 
 
-[0945] {#pl.88.0945}
+[945] {#pl.88.945}
 Propheta dicit: Aperiam in parabolis os meum (Psal. LXXVII) . Et dicit iterum: Factus sum illis in parabolam (Ibid LXVIII) . De utero matris Evae terrae nati, et de patre Adam in excessibus concupiscentiae generati, in saeculi hujus descendimus viam; et peregrinae vitae temporale jugum suscipientes, perambulamus iter viae hujus, per ignorantiam bonorum actuum, et incertum mortis experimentum. Multum enim nobis negligentiae viaticum peccatorum saeculi peregrinatio carricaverat: et humeris nostris lassatis de ponderosis sarcinis, vicinam sibi mortem jam lapsus laboris sudor invenerat; et aestuosa sitis in interitum anhelabat. Subito a dextra orientis conspicimus non speratum fontem aquae vivae: et festinantibus nobis ad eam divina exinde vox magis nobis in obviam venit, clamans ad nos et dicens: Qui sititis, venite ad aquam (Isai. LV) . Et cum vidisset nos venientes oneratos sarcinis gravibus, repetivit dicens: Venite ad me, omnes qui laboratis et onerati estis, et ego vos reficiam (Matth. XI) . Nos vero audientes hanc piam vocem, projectis in terra sarcinis nostris, arguenti nos siti avidi ad fontem prosternimus; bibentesque diu surgimus renovati. Et post resurrectionem stetimus stupidi nimio gaudio, disputatione intuentes jugum viae tam sancti laboris, vel sarcinas nostras, quae nos suo pondere usque ad mortem per ignorantiam fatigaverant. Dum haec intuentes diu consideramus, iterum audimus vocem de fonte, qui nos recreaverat, dicentem: Tollite jugum meum super vos, et discite a me quia mitis sum, et humilis corde: et invenietis requiem animabus vestris. Jugum enim meum suave est, et onus meum leve (Matth. XI) . Nos audientes haec, dicamus jam invicem nobis: non revertamur post recreationem tanti fontis, et Domini invitantis nos voce, ad sarcinas peccatorum, quas projecimus; hoc est, quae abrenuntiamus euntes ad fontem baptismi: quae sarcinae peccatorum nos ante per ignorantiam sacrae legis, vel cognitione ignorati baptismi: desperatos nos suo pondere in mortem fatigaverant. Nunc vero sapientiam Dei accipientes, et qui fueramus peccatorum sarcinis aggravati, Domini sumus voce ad requiem invitati. Renuntiemus ergo peccatorum pristinis sarcinis: habeat vias saeculi in negligentibus suorum pondere delictorum. Nos matrem nobis jam non de limo terrae Evam, sed divinam nos vocantem ad requiem Christianam legem sentimus. Similiter et patrem jam non in arbitrio peccatorum Adam quaerimus, sed in voce Domini invitantis nos: et desideriis nostris meritis non audemus, tamen in renativitate nostra sacri fontis tui, ubi sis jam te invenimus.
 
 
-[0946C] {#pl.88.0946c}
+[946C] {#pl.88.946c}
 Pater noster qui es in coelis. Videte ergo, fratres, si invenimus jam matrem Ecclesiam, et Patrem ausi sumus Dominum vocare de coelis. Ergo jam juste a nobis relinquendus est pater terrenus, et mater carnalis: ne binis obtemperantes parentibus, non solum vicibus offendantur; sed velut adulteri de duobus parentibus nasci, si carnales non dimittimus, judicemur. Per lignum enim offensionis natio nostra de paradiso in uterum; de utero in mundum; de mundo usque in infernum descenderat: nisi denuo renati per baptismum, et per crucis lignum iterum reparati, Domini passio ageret ut resurgat, et illa redeat in paradisum generatio per gratiam, unde cum libero arbitrio ceciderit per offensam. Contrivit enim in nobis Dominus mortis, quae regnabat, aculeum; quando refugium crucis suae nobis contulit Christus. Et postquam nos gratiae suae restituit adoptionis, ad regna coelorum insuper nos non desinit invitare. Unde vox Dominica dicit: Si observaveritis mandata mea, ego ero vobis in patrem, et vos eritis mihi in filios. Unde et nos, quamvis indigni, tamen propter agnitionem ejus baptismi, in oratione audemus eum patrem vocare; ideoque oportere nos passionis ejus esse participes, ut mereamur effici ejus gloriae cohaeredes. Dicentes ergo, Pater noster qui es in coelo, jam tales nos exhibeamus fratres, quales nos cupit filios Deus habere; et digne in nobis divinitas filiorum inseret nomen, cum voluntate dissimile. Nam ipse est verus filius, qui non solum vult, sed et moribus similari patri. Cum ergo meruissemus jam dixisse: Pater noster qui es in coelis, sequimur deinde in oratione dicentes:
 
 
-[0947A] {#pl.88.0947a}
+[947A] {#pl.88.947a}
 Sanctificetur nomen tuum. Non quod noviter optemus sanctificari nomen ejus quod est ab aeterno et usque in aeternum sanctissimum; sed in bonis actibus filiorum magis ipse sanctificet: ut et pater et Dominus in mentibus nostris tabernaculum suum, et inhabitatorem faciat Spiritum sanctum: ut adjuvet corda ipsa Deus, ut vos custodiatis ea semper per gratiam suam. Deinde dicitur:
 
 
-[0947B] {#pl.88.0947b}
+[947B] {#pl.88.947b}
 Adveniat regnum tuum Videte, fratres, ecce optamus advenire regnum Domini, et judicium ejus accelerari ultro rogamus; et rationes nostras adhuc paratas non habemus. Sic ergo a nobis omni hora agendum est, ut Dominus et pater postea nos ita suscipiat, et bonis coram eo actibus quotidie complacentes sequestrans nos ab haedis, a dextris suis in aeternis introducens nos regnis. Agnoscamus nobis in futuro judicio propitium judicem, quem in praesenti saeculo ausi vocaverimus patrem. Deinde dicimus:
 Fiat voluntas tua sicut in coelo et in terra. In hoc ergo verbo, fratres, pertinet in nobis liberi status arbitrii; et quidquid suasio antiqui serpentis nocive nobis ingerit, si volumus, amputatur, cum Domini voluntas in nobis reparando perficitur: sicut dixit Apostolus: ut non quaecunque vultis illa faciatis (Gal. V) . Exigit enim Spiritus ut voluntas in nobis Domini fiat: ut jam non perficiat anima, quidquid cum prava carne concupiscens sibi suaserat. Oramus ergo, ut voluntas in nobis Domini fiat. Si ergo a nobis sua voluntas semper perficiatur, non ergo erit propria; quae discussa de suis malis in die judicii condemnetur. Voluntas enim Domini sancta est, novit dare, non timere judicium: quae voluntas sua quibus impleta fuerit, promittitur etiam iis angelos judicare. Hanc sanctam voluntatem et Salvator noster per formam faciendi in se liberam, ut amputet in nobis carnis arbitrium, demonstrat nobis dicens: Non veni facere voluntatem meam, sed ejus qui me misit (Joan. VI) . Et iterum in sancta sua passione dicit: Pater, si possibile est, transeat a me calix iste (Matth. XXVI) . Haec vero in Domino vox timoris erat carnis indutae, ostendens nobis actus vitae semper debere bene tractari, si mors adveniens debet timeri. Et iterum erat interrogatio Domini apud Patrem, si quod a nobis in nobis volumus, potest impleri, aut quod nolumus potest nobis contra desiderium nostrum juste imponi. Unde subsequitur fidei forma, qua Dominus Patris committitur voluntati, dicens: Sed tamen non sicut ego volo, sed sicut tu vis (Ibid.) . Et iterum subsequitur: Si non potest auferri a me calix iste, nisi ut bibam illum, fiat voluntas tamen tua (Ibid.) . Videte ergo quia quidquid a voluntate nostra eligimus, injuste agnoscitur: et quidquid nolentibus nobis a juventute imponitur, juste proficit rationi. Nam quomodo versis in se oculis suis vultum suum respicere homo non potest; sic judex sui sibi ipsi esse non potest; nisi juste quod videtur ab alio judicetur. Si ergo vultum suum videre potest nemo, voluntatem suam justam probare quomodo potest, nisi in omnibus quod videtur ab alio judicetur? Et ecce fratres, quantam reparationi nostrae Dominus contulit pietatem, et qualem errori nostro salutis viam ostendit: ut in unigenito Filio suo demonstraret, quod in servis suis quaerebat perficere. Fiat voluntas tua sicut in coelo et in terra. In coelo, quod dixit, possumus bene agnoscere fratres; quia sicut ab angelis in coelis sancte perficitur, ita et in terra ipsa per prophetas et apostolos praeceptorum Dei, et in carnalibus hominibus exoptatur ut fiat; ut secundum sanctam Scripturam dicentem in utrisque elementis, hoc est, in coelo et in terra, in beneplacitis suis regnet, et in nobis Dominus: et sit unus Pastor, et unus grex. Similiter et illud spiritaliter intelligere possumus, quod dixit: Fiat voluntas tua sicut in coelo; hoc est, in Domino, sicut in filio ejus. Quia coelestis dum descendit voluntas Patris perficitur, dicente ipso Domino: Non veni facere voluntatem meam, sed ejus qui me misit (Joan. VI) . Vides ergo si ipse Dominus Salvator ostendit, se ideo venisse, ut voluntatem suam non faceret, sed jussa Patris impleret; quomodo malus servus jussa mea neglexit, et meam facere voluntatem? de quo dicit et Apostolus: Quis est qui ascendit, nisi qui et descendit in inferiora terrae? (Ephes. IV.) Ita ergo et in terra dixit, hoc est, corporis nostri machina de terrae limo formata; cui sententia Dei dictum est: Terra es, et in terram ibis (Gen. III) . Similiter effici justitiam nobis Domini voluntas exposcitur, ut dum quotidie in nobis voluntas Domini fuerit operata, non inveniatur propria, quae in futuro judicio condemnetur ad poenam: sed sit in nobis voluntas Domini, quae coronetur ad gloriam. Deinde sequimur in oratione dicentes:
 
 
-[0948C] {#pl.88.0948c}
+[948C] {#pl.88.948c}
 Panem nostrum quotidianum da nobis hodie. Ergo, fratres, cum supradicta Domini voluntas inculpabiliter a nobis quotidie fuerit adimpleta, et in timore Domini omnia fuerint mandata explicita; digne operariis suis rogatur annonam ut tribuat, qui digno mercenario mercedem non negat. Deinde dicimus:
 
 
-[0948D] {#pl.88.0948d}
+[948D] {#pl.88.948d}
 Et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. Fratres, hoc orantes amplius timeamus, ne ad haec verba precum nostrarum respondeat nobis Dominus dicens: Judicio quo judicatis, judicabitur de vobis; et mensura qua mensi estis, remetietur vobis (Matth. VII) . Et vide qui hoc petis, si quod tibi noluisti fieri alio non fecisti. Ergo antequam has voces Domini audiamus fratres, prius scrutemur corda nostra: si juste et nos petimus a Domino, quod et a nobis est petentibus non negatum. Nos petimus, Dimitte nobis debita nostra: audit Deus, et cupit dimittere, sed si ante nos petentibus relaxemus. An dubito miser ego homo, ne benefactis meis divina non retribuat vices? Respice, agnosce, et considera, o miser homo, nunquid magis tu pius quam Deus? qui ut tibi aliqua justitiae, aut agenda ingerat pietatis, post mercedem vel dona ipsius, tibi proficit ipsi et quod agit. Nihil enim Dominus minus habet in sua potentia, nec aliquid tuum indiget in virtute, aut deest et in gloria: solummodo nostra illi opus est salus, quam pro nobis providet gratia ejus; quamque per nostram negligentiam illi de nobis possidet minus. Deinde dicimus:
 
 
-[0949A] {#pl.88.0949a}
+[949A] {#pl.88.949a}
 Et ne nos inducas in tentationem. Satis nos admonent, fratres, verba ista esse sollicitos: ideoque rogandus est Dominus, et crebris gemitibus tundenda sunt nobis corda atque pectora, ne patiatur Dominus servos suos sine suo adjutorio aliqua nos hora consistere; ut non habeat potestatem neque aditum, per quod adversarius noster diabolus, qui circuit nos ut leo quotidie, quaerens aliquem nostrum devorare; et pravis suasionibus suis quaerit corda nostra inficere (I Petr. V) . Ergo incessabiliter est precandum ad Dominum; ut dignetur adjutorii sui custodia muro nos suae gratiae circumdare, et tentationum in nobis aditus sua munitione obstruere; ut non patiatur plasma facturae suae captivum fieri, et servitutibus cedere inimici. Si tamen supradicti hostis tentationibus non ultro nostrum tradamus assensum, et velut nosmetipsos ipsi nos captivantes, hostem nostrum incipiamus magis desiderare, quam fugere. Sequimur deinde complentes orationem, dicentes:
 
 
-[0949C] {#pl.88.0949c}
+[949C] {#pl.88.949c}
 Sed libera nos a malo. Amen. Fratres sanctissimi, ante hoc Deus in nobis cupit perficere, quam rogetur: quia potens est, et nihil est ei difficile, sed si nos hoc mereamur: nec enim vult machinam cadere nostram, quam manibus suis ipse construxit. Festinat enim eruere nos de laqueo, si sensum nostrum non ultro tradamus suasionibus inimici: sed rogantes incessabiliter Dominum, ut attributo nobis suae gratiae adjutorio, digne dicamus: Quoniam a dextris est nobis Dominus ne commoveamur (Psal. XV) ; et securi de Domino iterum repetamus: Non timebo mala quoniam tu mecum es (Psal. XXII) . Ut qui in principio hujus orationis ostendit nobis per gratiam, Dominum Patrem audere dicere, iterum ipse in fine orationis a malo dignetur nos liberare. Amen.
 
 
-[0949D] {#pl.88.0949d}
+[949D] {#pl.88.949d}
 Ergo, fratres, finita ad Dominum oratione, ipso juvante agamus nunc de caetero de nostri servitii opere: ut qui nos jam in filiorum dignatus est numero computare, non debeat aliquando de malis nostris actibus contristari. Ita enim ei omni hora de bonis suis in nobis parendum est, ut non solum iratus Pater suos nos aliquando filios exhaeredet; sed metuendus Dominus irritatus a malis nostris, ut nequissimos servos perpetuo tradat in poenam, qui eum sequi noluerunt ad gloriam. Exsurgamus tandem aliquando ut pigri, excitante nos Scriptura ac dicente: Jam enim hora est nos de somno surgere (Rom. XIII) ; et apertis oculis nostris ad lumen deificum, attonitis auribus audiamus quae divina quotidie clamans nos admonet vox, dicens: Qui habet aures audiendi audiat, quid Spiritus dicat Ecclesiis (Apoc. II) . Qui dicit: Venite, filii, audite me, timorem Domini docebo vos (Psal. XXXIII) . Currite dum lumen vitae habetis, ne tenebrae mortis vos comprehendant, et quaerens Dominus in multitudine populi cui haec clamat operarium suum auditorem, iterum reclamat dicens: Quis est homo qui vult vitam, et cupit videre dies bonos? (Ibid.) tu qui audis responde: Ego. Et Dominus tibi dicit: Si vis habere veram et perpetuam vitam, prohibe linguam tuam a malo, et labia tua ne loquantur dolum; diverte a malo, et fac bonum; inquire pacem, et sequere eam (Ibid) . Et cum haec feceritis oculi mei super vos justos, et aures meae in preces vestras. Et antequam me invocetis, dicam vobis: Ecce adsum. Quid dulcius nobis ab hac voce Domini invitantis nos, fratres? Ecce pietate sua demonstrat nobis Dominus vitae viam. Succinctis ergo per fidem vel observantiam bonorum actuum lumbis nostris, per ducatum Evangelii pergamus itinera ejus; ut mereamur eum, qui nos in regnum suum vocavit, videre: in cujus regni tabernaculo si volumus habitare, nisi illuc bonis actibus curratur, minime pervenitur. Sed interrogemus cum Propheta Dominum, dicentes ei: Domine, quis habitabit in tabernaculo tuo, aut quis requiescet in monte sancto tuo? (Psal. CXIV.) Post hanc interrogationem, fratres, audiamus contra nos Dominum iterum respondentem et ostendentem nobis viam ipsius tabernaculi, dicendo: Qui ingreditur sine macula, qui loquitur veritatem in corde suo; qui non egit dolum in lingua sua; qui non fecit proximo suo malum; qui opprobrium non accepit adversus proximum suum (Ibid.) : qui malignum diabolum aliqua suadentem sibi cum ipsa suasione a conspectibus cordis sui respuens, deduxit ad nihilum, et parvulos cogitatus ejus tenuit, et allisit ad Christum petram. Qui timentes Dominum, de bona observantia sua non se reddunt elatos; sed ipsa in se bona non a se posse, sed a Domino fieri aestimantes, operantem in se Dominum magnificant, illud cum Propheta dicentes: Non nobis, Domine, non nobis; sed nomini tuo da gloriam (Psal. CXIII) . Nec Paulus apostolus de praedicatione sibi aliqua imputavit, dicens: Gratia Dei sum id quod sum (I Cor. XV) . Et iterum dicit ipse: Si gloriari oportet, non expedit mihi (II Cor. XII) . Ergo subsequitur Dominus viam vitae beatae per monita sua dicens: Qui jurat proximo suo, et non decipit eum; qui pecuniam suam non dedit ad usuram, qui munera super innocentes non accepit (Psal. XIV) . Et subsequitur nobis Dominus in Evangelio dicens: Qui audit haec verba mea, et facit ea, non movebitur in aeternum (Matth. VII) . Et nos interrogemus eum, dicentes: Quomodo, Domine, non movebitur in aeternum? Respondit nobis iterum Dominus: Quomodo? quia similabo eum viro sapienti, qui aedificavit domum suam supra petram. Venerunt flumina, flaverunt venti et impegerunt in domum illam, et non cecidit; fundata enim erat super petram (Ibid.) . Haec complens Dominus tacet, spectans nos quotidianis sanctis suis monitis factis nos respondere debere, ideo quotidie nobis propter emendationem malorum hujus vitae dies ad inducias relaxantur, dicente Apostolo: An nescitis quia patientia Dei ad poenitentiam nos adducit? (Rom. II.) Nam pius Dominus dicit: Nolo mortem peccatoris, sed ut convertatur et vivat (Ezech. XXXIII) . Cum ergo interrogassemus Dominum, fratres, de habitatore tabernaculi ejus, audivimus habitandi praeceptum; sed si compleamus habitatoris officium. Ergo praeparanda sunt corda nostra et corpora sanctae praeceptorum obedientiae militanda: et quod minus habet in nos natura possibile, rogemus Dominum, ut gratiae suae jubeat nobis adjutorium ministrare. Et si fugientes gehennae poenam ad vitam volumus perpetuam pervenire, dum adhuc vacat, et in corpore sumus, et haec omnia per hanc lucis vitam vacat implere, currendum et agendum est modo, quod in perpetuo nobis expediat. Constituenda est ergo a nobis Dominici schola servitii, ut ab ipsius nunquam magisterio discedentes, et in hujus doctrina usque ad mortem in monasterio perseverantes, passionibus Christi per patientiam mereamur esse participes, ut et regni ejus Dominus nos faciat cohaeredes.
 
 ### INCIPIT DE GENERIBUS, VEL POTIUS DE ACTU ET VITA MONACHORUM IN COENOBIIS.
 
 
-[0952A] {#pl.88.0952a}
+[952A] {#pl.88.952a}
 INCIPIT DE GENERIBUS, VEL POTIUS DE ACTU ET VITA MONACHORUM IN COENOBIIS.
 
 ### CAPUT PRIMUM. De quatuor generibus monachorum.
 
 
-[0951] {#pl.88.0951}
+[951] {#pl.88.951}
 CAPUT PRIMUM. De quatuor generibus monachorum.
 
 
-[0951B] {#pl.88.0951b}
+[951B] {#pl.88.951b}
 Monachorum quatuor esse genera manifestum est: Primum coenobitarum, hoc est, monasteriale, militans sub regula vel abbate. Deinde secundum genus est anachoretarum, id est, eremitarum; horum qui non conversionis fervore novitio, sed monasterii probatione diuturna, didicerunt contra diabolum multorum solatio jam docti pugnare, et bene instructi fraterna ex acie ad singularem pugnam eremi, secuti jam sine consolatione alterius, sola manu, vel brachio contra vitia carnis vel cogitationum cum Deo et spiritu repugnare sufficiunt. Tertium vero monachorum deterrimum genus est sarabaitarum, quod melius adhuc laicum dixissem; si me propositi sancti non impediret tonsura: qui nulla regula approbati, et experientia magistra, sicut aurum fornacis; sed in plumbi natura molliti, adhuc factis servantes saeculo fidem, mentiri Deo per tonsuram noscuntur. Qui bini aut terni, aut certe singuli, sine pastore non Dominicis, sed suis inclusi ovilibus, pro lege eis est desideriorum voluptas: cum quidquid putaverint, vel elegerint, hoc dicunt sanctum; et quod noluerint, hoc putant non licere: et dum in proprio arbitrio quaerunt habere cellas, arcellas et recellas, ignorant quia perdunt suas animellas. Simul et ii, qui nuper conversi immoderato fervore eremum putant esse quietem, et non putantes insidiari et nocere diabolum, singularem cum eo pugnam indocti et securi invadunt, sine dubio inducti lupi faucibus occursuri. Quartum vero genus est monachorum nec nominandum; quod melius tacere, quam de talibus aliquid dicere, quod genus nominatur gyrovagum: qui totam vitam suam per diversas provincias ternis aut quaternis diebus per diversorum cellas et monasteria hospitantes; cum pro hospitum adventu a diversis volunt quotidie noviter suscipi; et pro gaudio supervenientium exquisita sibi pulmentaria apparari, et animantia pullorum sibi curant quotidie a diversis hospitibus pro adventu cultello occidi, gravare se ita diversos non credunt, commutando quotidie hospites, pro adventu novitatis sub importuna charitate diversos cogant sibi praeparare diversa, et velut ab invito a diversis hospitibus exigentes praeceptum Apostoli, in quo dicit: Hospitalitatem sectantes (Rom. XII) : per occasionem praecepti cum inquietos sibi pedes post viam fomentari expostulant, per occasionem itineris intestinas suas latiori coena vel prandio inquinatas, infinitis poculis magis quam pedes desiderent. Et post exinanitam a famelico hospite mensam, et miculas ipsas panis post viam detersas, sitim suam sine verecundia hospiti ingerentes, si calix hoc casu defuerit, rogatur hospes in ipsa patella ut misceat. Et postquam ex utraque parte nimietate cibi et potus percalcati usque ad vomitum fuerint, totum laboriosae vitae imputant, quod gula lucravit: et antequam novus lectus lassatum magis a potionibus, vel ab escis quam a via, hospitem suscipiat, laborem suae vitae pro magno hospites enarrantes, dum mercedem repausationis largioribus pulmentariis, et infinitis poculis hospitem sibi cogunt largire, rationem erroris sui per peregrinationem, et captivitatem celando excusant, et mox de vicinis monachis aut monasterii positione interrogant; ubi cum inde levaverint, ponant vel applicent velut lassi. Et quasi quibusdam universus clausus sit mundus, et ex toto eos nec loca, nec silvae, nec latus ipse Aegypti eremus capiat, nec universa monasteria ad servitium Dei eos suscipiant; et eos, ut diximus, totus mundus non capiat; inde se dicunt juste errare, et ex toto locum repausationis, et refrigerium animae, et integram se observationem disciplinae nusquam posse invenire. Quasi dicant se ita multum sapientes, ut totum ipsis solis displiceat, quidquid Deo et hominibus placet. Ideoque magis eligunt ambulare, et noviter per diversos quotidie hospites mutatas et varias refectiones, et per occasionem sitientes viae repropinata pocula sumunt. Hoc ergo agunt, ut gulae suae magis quotidie peregrinari videantur quam animae. Et cum eis post biduum ad unum hospitem apparatus ipse in pulmentariis jam minuendo subducitur; et mane alia die facto, cum non ad refectionem coquendam, sed ad laborem cellulae suae viderint hospitem occupari; mox quaeri sibi alium hospitem placet. Et adhuc non venit, et jam vadit. Tunc vale festinant avaro jam hospiti dicere: et cum migrare de tali hospitali satagent, orare post egressum suum hospitem postulant. Sic festinant, quasi ab aliquo impellantur; quasi eos jam exspectent aliorum hospitum prandia praeparata. Et non longe ab ipso monasterio, si invenerint cellulam monachi, repausantes dicunt se porro a finibus advenire Italiae: et noviter aliquid de peregrinatione, aut de captivitate, et ipsi hospiti quasi humili et inclinato capite mentientes, cum pro pietate longi itineris cogunt pii hospitis totam paupertatem in cacabis et in mensa exinaniri: sine dubio et ipse hospes nudus et a gluttonibus exinanitus post biduum relinquendus. Et cum post triduum et ipse, et cella ejus, et mores, et ejus displicuerit disciplina: et cum subducta eis post biduum ab eo minus exhibuerit mensa, mox et ipse reconsignare bisaccias cogitur, quas diversorum hospitum jam panes tosti impleverant: cum in diversorum hospitaliis, in mensis recentes sumunt, illos servatos cogunt per avaritiam mucidare. Ergo postquam eis bisacciae consignantur, mox et de pastura miser asinus revocatur, cui post recentes viae labores misero pastura placuerat, si domino ejus hospitale non displicuisset in biduo: et noviter restratus, et diversis tunicis et cucullis resarcinatus, quas aut importunitas a diversis exegerat, aut inventa occasio fraudis diversos hospites nudaverat, et ut alios petant, fingunt se pannos advestiri: et vale et ipsi hospiti dicentes, adhuc non venerunt, et jam vadunt, cum ad alia jam hospitalia in animo invitantur. Caeditur, pungitur, ustulatur, lordicat miser asellus; et non vadit: vapulant aures ejus, postquam clunes defecerint. Ideo miser perocciditur, et manibus lassus impingitur; quia festinatur et satagitur, ut ad alterius monasterii prandium occurratur. Et cum pervenerint ad alterius monasterii aut monachi regias, ita hilari et clamosa voce de foris, Benedicite, clamant; et quasi jam illum calicem in manum acceperint, quem mox ingressi monasterium pro siti sunt petituri: et intrantes regias, adhuc non renuntiati et suscepti, excarricant; et quasi pro aliquo debito, aut ex alicujus delegatione ibi adveniant, ante intus bisacciae porriguntur, quam ipse hospes suscipitur. Et non prius ad oratorium festinatur, nisi pro labore desiderandi vini per occasionem viaticae sitis: ut tu pro charitate hospiti vinum porrigas, ab illo sic mane aqua exposcitur. Hi enim tales cum ipsi jejunia ambulando ignorant, et ad quoscunque supervenerint jejunantes, aut pro superventu hospitali cogunt eos jejunia frangere; aut non erubescunt sua voce eis hoc dicere, magis eos propter avaritiam jejunare, ut non hospitem velint recreare post viam; et per vagam suae consuetudinis gulam cogunt perseverantium jejunia violari: cum illi laborioso itineri imputant quidquid praesumunt, et nesciunt, quia ut eis non liceat jejunare, aut abstinere, aut aliquo nesciant aliquando loco stare, non eos aliqua ambulare compellit necessitas, sed gulae cogit voluntas: cum securi et supervenientes alieni laboris quaerant panes comedere, et diversorum lectis peregrinis straminibus sudores suos amant abstergere. In quibus straminibus cum indigesti prae crapula cibi et potus cupiunt satisfacere somno; vel cum quidam occupatione gulosae ambulationis, Psalmos aliquando neglexerint meditari, ipsorum ore respondent, se lassis post viam ossibus non posse de lectulo surgere, cum visi fuerint sani in mensa serotina manducare. Mox matutinorum expleto opere Dei surgunt velut gementes et lassi. Sic primo mane calefacti mero, petito panis fragmento ficti aegroti succos desiderantes; monasteria ipsa aut cellulas false exeunt, lordicando de ficta infirmitate, absconse securi, quod sanitatis gressus sint ab ipso limine reformantes. Nam sibi nolunt sub imperio monasterii abbatem de omnibus necessariis cogitare, vel ipsi alicubi suo viventes arbitrio facta cellula persistendo, vel ipsi sibi necessaria vitae debuerant cogitare. Et si nostra illis displicet vita, vel suam nobis ostenderent formam. Unde nunquam persistentes acti sunt quotidie ambulando mendicare, sudare et gemere; quam uno loco stando laborare, et vivere: et quotidie noviter diversorum cellas ut humiles intrent hospites; solo capite inclinati: deinde superbi et velut ingrati post biduum migraturi, et veluti quibus diversorum vita et actus, et omnium monasteriorum disciplina non placeat, eligunt magis ambulare, quam sistere. Qui per diversa semper vagando ignorant apud quem taedia sua suscipiant: et quod est ultimum, nesciunt ubi suam constituant sepulturam. Unde ergo magnum existimantes primum genus coenobitarum, cujus militia vel probatio voluntas est Dei, ad ipsorum regulam revertamur.
 
 
-[0954C] {#pl.88.0954c}
+[954C] {#pl.88.954c}
 Fratres, clamat nobis quotidie Dominus dicens: Convertimini ad me, et ego convertar ad vos (Zach. I) . Conversio ergo nostra ad Deum, fratres, non aliud est nisi a malis reversio, dicente Scriptura: Diverte a malo, et fac bonum (Psal. XXX) . A quibus autem malis cum avertimur, Dominum intuemur; et ille nos statim suo illuminans vultu, donans nobis adjutorium suum, mox gratiam suam petentibus tribuit, quaerentibus ostendit, pulsantibus patefacit. Haec tria Domini dona concessa ipsis conveniunt, qui Dei voluerint, non suam facere voluntatem. Quia aliud nobis Dominus in spiritu imperat, aliud caro cogit in anima: et quis a quo victus fuerit, ipsius et servus est. Ecclesiae suae namque Dominus secundum Trinitatis nomen tres gradus doctrinae constituit; primum prophetarum, apostolorum secundum, doctorum tertium: sub quorum imperio vel doctrina Christi regerentur Ecclesiae et scholae; ut pastorum vice sanctis ovilibus divinas oves et cludant et doceant, dicente Domino per Isaiam prophetam: Dabo vobis pastores secundum cor meum, et pascent vos pascentes cum disciplina (Joan. XV) , et ipso Domino dicente: Simon Joannis, pasce oves meas: docentes eas servare ea quae mandavi vobis. Et ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi (Matth. XXVIII) . Ideoque omnes, quibus adhuc insipientia mater est, expedit sub unius esse potestate majoris: ut doctoris arbitrio ambulantes, iter voluntatis propriae discant nescire. Per doctorem enim nobis imperat Dominus: quia, sicut dixit superius, cum ipsis doctoribus est semper omnibus usque ad consummationem saeculi: sine dubio non aliud, nisi nos aedificaturus per eos, dicente ipso Domino discipulis suis, doctoribus nostris: Qui vos audit, me audit, et qui vos spernit me spernit (Matth. X) . Ergo si quae a doctoribus audivimus, et facimus, non jam quae volumus exercemus: ut in die judicii nihil habeat in nobis quod secum diabolus vindicet in gehennam, quia in nobis hoc semper egit Dominus, quod judicaret ad gloriam.
 
 ### CAPUT II.
 
 
-[0955B] {#pl.88.0955b}
+[955B] {#pl.88.955b}
 CAPUT II.
 
 ### INTERROGATIO DISCIPULI.
@@ -108,14 +107,14 @@ Abbas, qui praeesse dignus est monasterio, semper meminere debet quod dicitur, e
 ### CAPUT III.
 
 
-[0957B] {#pl.88.0957b}
+[957B] {#pl.88.957b}
 CAPUT III.
 
 ### INTERROGATIO DISCIPULI SEQUENTER.
 INTERROGATIO DISCIPULI SEQUENTER.
 
 
-[0957C] {#pl.88.0957c}
+[957C] {#pl.88.957c}
 Quae est ars sancta, quam docere debet abbas discipulos in monasterio?
 
 ### RESPONDET DOMINUS PER MAGISTRUM.
@@ -123,13 +122,13 @@ RESPONDET DOMINUS PER MAGISTRUM.
 Quae haec est ars sancta? primo credere, confiteri et timere Deum Patrem, et Filium, et Spiritum sanctum, unum Deum in Trinitate, et trinum in unitate; trinum in una deitate, solum et unum in trina majestatis potentia. Ergo hunc ex toto corde et ex tota anima diligere, et proximum tanquam seipsum. Deinde non occidere, non adulterare, non facere furtum, non concupiscere, non falsum testimonium dicere; honorare patrem et matrem: et quod sibi quis non vult fieri, alii ne faciat. Abnegare semetipsum, ut sequatur Christum; corpus pro anima castigare, delicias fugere, jejunium amare, pauperes recreare, nudum vestire, infirmum visitare, mortuum sepelire, in tribulatione subvenire, dolentem consolare, mutuum dare indigenti: a saeculi actibus se facere alienum: nihil amori Christi praeponere, iram non perficere; iracundiae tempus non reservare; dolum in corde non tenere; de conscientia pacem falsam non dare, fratri fidem servare; non amare detrahere; promissum complere, et non decipere, charitatem non derelinquere; non amare jurare, ne forte perjuret; veritatem ex corde et ore proferre; malum pro malo non reddere; injurias non facere, sed et factas patienter sufferre; inimicos plusquam amicos diligere; maledicentes se non remaledicere, sed magis benedicere; persecutionem pro justitia sustinere, non esse superbum, non vinolentum, non multum edacem, non somnolentum, non pigrum, non murmuriosum, spem suam Deo committere: bonum aliquid in se cum viderit, a Deo factum magis quam a se existimet; malum a se factum judicet, et sibi et diabolo imputet: desideria sua a Deo perfici optare: substantiam suam non in solo labore manuum suarum, sed plus a Deo sperare: diem judicii timere, gehennam expavescere: vitam aeternam et Jerusalem sanctam desiderare: mortem quotidie ante oculos suspectam habere: actus vitae suae omni hora custodire: in quovis loco a Deo se respici pro certo scire; cogitationes malas cordi suo advenientes ad Christum mox allidere debere: os suum a malo vel pravo eloquio custodire; multum loqui non amare; verba vana aut risui apta non ex toto loqui; risum multum aut excussum non amare; lectiones sanctas libenter audire; orationi frequenter incumbere; mala sua praeterita cum lacrymis vel gemitu Deo confiteri in oratione quotidie: de ipsis malis de caetero emendare: desideria carnis non perficere: voluntatem propriam non audire: obedientiam admonitione abbatis parere: non cupere dici se sanctum antequam sit, sed prius esse quod verius dicatur, et sic dici debere. Praecepta Dei factis quotidie adimplere; castitatem amare; nullum odire; zelum non habere; invidiam non exercere; contentionem non amare: ante solis occasum cum inimico redire in gratiam; omnibus bonis ex toto corde obedire; et de Deo nunquam desperare.
 
 
-[0958C] {#pl.88.0958c}
+[958C] {#pl.88.958c}
 Ecce haec ars est sancta, quam ferramentis debemus spiritalibus operari: quae ars sancta cum fuerit a vobis die noctuque incessabiliter adimpleta, et cum unusquisque in diem judicii Domino Deo futurorum et factorum suorum opera signaverit, tunc haec ars, quae ex Dei voluntate descendit, cum a nobis perfecta et inculpabiliter Domino fuerit in die judicii reconsignata, illa merces nobis a Domino repensetur, quam nobis fidelis Dominus promittit, quae praeparatur sanctis, et Deum timentibus, et haec praecepta factis implentibus; habitandi in perpetuo terram, septies argento lucidiorem: de cujus camera coeli non istius solis vel lunae, non stellarum candor, sed ipsius Dei perpetua majestas lucebit. In cujus terrae fulgore mellis et lactis, vini et olei flumina in aeternum currentia praeparantur. In quorum ripis diversarum fructus arborum varios et diversos duodecies in annum nascentes, non cultura hominis, sed abundantia Deitatis, qui non fame delectant ad vescendum, vel esurie appetuntur ad manducandum, sed postquam oculi nostri ipso visu fuerint saginati, insuper unicuique hoc sapit in os quo fuerit delectatus. Sonant ibidem jugiter super ripas illorum fluminum posita organa hymnorum: quae ad laudem regis ab angelis psallentibus simul sanctis archangelis decantantur: quarum dulcedine vocum ita sanctorum delectantur auditus, ut ipsa modulatione canoris nimia delectatione garrula mens plus libeat exsultare: cum in duplici fulgore coeli terraeque diviniter radiantis, in ipso candore terreni luminis ornata auro vel gemmis Jerusalem civitas diversarum margaritarum rutilatione coruscet. Cujus muri vel portae, plateae, vel vici canorae vocis suavi modulamine personant Alleluia. In qua exsultatione sancti in imagine coelesti fulgentes, gaudebunt se de perditione saeculi liberatos, has divitias coelestes a Deo in perpetuum meruisse. Unde quo tramite ad talia perveniendum sit, ad textum superioris paginae recitamus.
 
 ### CAPUT IV.
 
 
-[0959A] {#pl.88.0959a}
+[959A] {#pl.88.959a}
 CAPUT IV.
 
 ### INTERROGATIO DISCIPULI CONSEQUENTER.
@@ -140,7 +139,7 @@ Quae sunt ferramenta spiritalia, cum quibus operari possumus artem divinam?
 RESPONDET DOMINUS PER MAGISTRUM.
 
 
-[0959B] {#pl.88.0959b}
+[959B] {#pl.88.959b}
 Quae? fides, spes, charitas, pax, gaudium, mansuetudo, humilitas, obedientia, taciturnitas; prae omnibus castitas corporum, conscientia simplex, abstinentia, puritas, simplicitas, benignitas, bonitas, misericordia; prae omnibus pietas, temperantia, vigilantia, sobrietas, justitia, aequitas, veritas, dilectio, mensura, modus, et perseverantia usque in finem.
 
 ### CAPUT V.
@@ -154,7 +153,7 @@ Quae est materies vel causa malorum, quae in fornace timoris Dei excoqui debet? 
 RESPONDET DOMINUS PER MAGISTRUM.
 
 
-[0959C] {#pl.88.0959c}
+[959C] {#pl.88.959c}
 Cavenda nobis vitia haec sunt: Primo superbia, deinde inobedientia, multiloquium, falsitas, avaritia, cupiditas, zelus, invidia, iniquitas, odium, inimicitia, ira, rixa, contentio, fornicatio, ebrietas, voracitas, murmuratio, impietas, injustitia, pigritia, furtum, detractio, scurrilitas, levitas, immunditia, vaniloquium, risus multus, vel excessus; subsannatio, concupiscentia, dolus, ambitio, vacatio. Haec omnia non sunt a Deo, sed opera sunt diaboli: quae in die judicii a Deo meritum suum, perpetui ignis gehennam, merentur.
 
 ### CAPUT VI.
@@ -167,7 +166,7 @@ Quae est officina divinae artis, vel operatio spiritalium ferramentorum?
 ### RESPONDET DOMINUS PER MAGISTRUM.
 
 
-[0959D] {#pl.88.0959d}
+[959D] {#pl.88.959d}
 RESPONDET DOMINUS PER MAGISTRUM.
 Officina vero monasterium est; in qua ferramenta cordis in corporis clausura reposita opus divinae artis diligenti custodia perseverando operari potest.
 
@@ -185,7 +184,7 @@ Primus humilitatis gradus est obedientia sine mora. Sed haec forma paucis conven
 ### CAPUT VIII.
 
 
-[0962D] {#pl.88.0962d}
+[962D] {#pl.88.962d}
 CAPUT VIII.
 
 ### INTERROGATIO DISCIPULI.
@@ -199,7 +198,7 @@ Humani generis machina nostrum est corpusculum: et cum sit mensura parvum, et in
 ### CAPUT IX.
 
 
-[0964B] {#pl.88.0964b}
+[964B] {#pl.88.964b}
 CAPUT IX.
 
 ### INTERROGATIO DISCIPULI.
@@ -213,7 +212,7 @@ Cum de malis tanquam de bonis eloquiis freno taciturnitatis constringuntur disci
 ### CAPUT X.
 
 
-[0966B] {#pl.88.0966b}
+[966B] {#pl.88.966b}
 CAPUT X.
 
 ### INTERROGATIO DISCIPULI.
@@ -225,44 +224,44 @@ RESPONDET DOMINUS PER MAGISTRUM.
 Clamat nobis Scriptura divina, fratres, dicens: Omnis qui se exaltat, humiliabitur, et omnis qui se humiliat exaltabitur (Luc. XIV) . Cum haec ergo dicit, ostendit nobis omnem exaltationem genus esse superbiae. Quod se cavere Propheta indicat, dicens: Domine, non est exaltatum cor meum, neque elati sunt oculi mei (Psal. CXXX) . Et item repetit: Neque ambulavi in magnis, neque in mirabilibus super me. Sed quid? Si non humiliter sentiebam, sed exaltavi animam meam, sicut ablactatus est super matre sua, ita retributio in animam meam. Unde, fratres, si summae humilitatis volumus culmen attingere, et ad exaltationem illam coelestem, ad quam per praesentis vitae humilitatem ascenditur, volumus velociter pervenire; actibus nostris ascendentibus scala illa erigenda est, quae erecta in coelum in somnio Jacob apparuit, per quam ei descendentes et ascendentes angeli monstrabantur. Non aliud sine dubio descensus ille et ascensus a nobis intelligitur, nisi exaltationem descendere et ascendere humilitatem ostendit. Scala vero ipsa erecta, nostra est vita in saeculo; quae humiliato corde et capite suo in praesenti hoc tempore exaltatum a Domino mortis exitum erigat ad coelum: latera enim ejus scalae certissime credimus nostrum esse corpus. In qua latera diversos gradus humilitatis vel disciplinae evocatio divina ascendendos inseruit.
 
 
-[0966D] {#pl.88.0966d}
+[966D] {#pl.88.966d}
 Primum itaque humilitatis gradum in scala coeli ascendit discipulus, si timorem Dei sibi ante oculos semper ponens oblivionem omni hora fugiat, semper sit memor omnium quae praecepit Deus: ut quomodo et gehenna contemnentes Deum de peccatis incendat; et vitam aeternam, quae timentibus Deum praeparata est, animo suo semper revocet: et custodiens se omni hora a peccatis et vitiis, id est, cogitationum linguae, manuum, pedum vel voluntatis propriae, sed et desideria carnis. Aestimet se discipulus a Deo semper de coelis respici omni hora, et facta sua omni loco ab aspectu divinitatis videri, et ab angelis omnia renuntiari quotidie. Demonstrat nobis hoc Propheta, cum in cogitationibus nostris ita Deum semper esse praesentem ostendit, dicens: Scrutans corda et renes Deus (Psal. VII) . Et item dicit: Dominus novit cogitationes hominum quia vanae sunt (Ibid) . Et item dicit: Intellexisti cogitationes meas a longe (Psal. XCIII) . Et item dicit: Quia cogitatio hominis confitebitur tibi (Psal. CXXXVIII) . Et, cor regis in manu Dei (Psal. LXXV) . Nam ut sollicitus sit adversus cogitationes cordis sui perversas, dicat sibi semper vilis frater in corde haec: Tunc ero immaculatus coram eo, si observavero me ab iniquitate mea (Prov. XXI) . Ad linguae vero eloquia ita nobis agnoscimus Deum semper praesentem, cum dicit per Prophetam vox Domini: Qui loquitur iniqua non dixerit in conspectu oculorum meorum (Psal. XVII) . Et item dicit Apostolus: De verbo vano reddetis rationem. Quia mors et vita in manibus linguae posita est (Psal. C; Prov. XIV) . In opere vero manuum nostrarum ita agnoscimus Deum nobis esse praesentem, cum dicit Propheta: Imperfectum meum viderunt oculi tui (Psal. CXXXVIII) . In gressu vero pedum nostrorum ita agnoscimus Deum nobis esse praesentem, cum dicit Propheta: Sine iniquitate cucurri, et dirigebam, exsurge in occursum mihi (Psal. LVIII) . Et item dicit: Quo ibo a spiritu tuo? et quo a facie tua fugiam? Si ascendero in coelum, tu illic es, si descendero in infernum, ades. Si sumpsero pennas meas ante lucem, et habitavero in postremis maris: etenim illuc manus tua deducet me, et tenebit me dextera tua (Psal. CXXXVIII) . Voluntatem vero propriam ita praesente Domino facere prohibemur, cum dicit Scriptura nobis: Et a voluntatibus tuis avertere (Eccli. XVIII; Matth. IV) . Et item rogamus Dominum in oratione Dominica, ut fiat illius voluntas in nobis. Docemur ergo merito nostram non facere voluntatem; cum cavemus illud quod dicit sancta Scriptura: Sunt viae quae ab hominibus putantur rectae, quarum finis usque ad profundum inferni demergit (Prov. XVIII) . Et cum iterum cavemus illud quod de negligentibus dictum est: Corrupti sunt et abominabiles facti sunt in voluntatibus suis (Psal. XIII) . In desideriis vero carnis ita nobis credamus Deum semper esse praesentem, cum dicit Propheta: Domine, ante te omne desiderium meum (Psal. XXXVII) . Cavendum vero ideo malum desiderium, quia mors secus introitum delectationis posita est: unde Scriptura praecipit dicens: Post concupiscentias tuas non eas (Eccli. XVIII) . Ergo si oculi Domini speculantur bonos et malos, et Dominus de coelo semper respicit super filios hominum, ut videat, si est intelligens, aut requirens Deum (Psal. XXXIII) ; et si a deputatis angelis nostris quotidie die noctuque Domino factorum nostrorum opera nuntiantur; cavendum ergo est omni hora, fratres, sicut dicit in psalmo tertio decimo Propheta (Psal. XIII) ; ne nos declinantes in malum, et inutiles factos aliqua hora aspiciat Dominus; et parcendo nobis in hoc tempore, quia pius est, exspectat nos converti in melius, dicat nobis in futuro judicio: Haec fecisti, et tacui (Psal. XLIII) .
 
 
-[0968A] {#pl.88.0968a}
+[968A] {#pl.88.968a}
 Deinde secundum humilitatis gradum in scala coeli ascendit discipulus, si propriam non amans voluntatem, desideria sua non delectetur implere: sed vocem illam Domini factis imitetur dicentis: Non veni facere voluntatem meam, sed ejus qui me misit (Joan. VI) . Et iterum dicit Scriptura: Voluntas habet poenam, et necessitas parit coronam.
 Deinde tertium humilitatis gradum in scala coeli ascendit discipulus, si postquam nihil suo judicio praesumens eligat quae non expediant, dicente Scriptura: Sunt viae quae videntur hominibus rectae; quarum finis usque ad profundum inferni demergit (Prov. XIV) . Et item dicit David: Corrupti sunt, et abominabiles facti sunt in voluntatibus suis (Psal. XIII) . Item dicit Apostolus: Omnia licent, sed non omnia expediunt. Omnia mihi licent, sed ego sub nullius redigar potestate (I Cor. VI) . Ergo non solum cavens haec discipulus, sed et omni obedientia se subdat majori; imitans Dominum, de quo dicit Apostolus: Factus obediens usque ad mortem (Phil. II) . Et item vox Domini laudat de hac obedientia populum gentilium, dicens: Obauditu auris obedivit mihi (Psal. VII) . Et sub abbate sibi nos Dominus obaudire demonstrat, cum dicit doctoribus nostris: Qui vos audit, me audit; et qui vos spernit, me spernit (Luc. X) .
 
 
-[0968C] {#pl.88.0968c}
+[968C] {#pl.88.968c}
 Deinde quartum humilitatis gradum in scala coeli ascendit discipulus, si in ipsa obedientia duris et contrariis rebus, vel etiam quibuslibet irrogatis injuriis tacite patientiae constantiam amplectatur, et sustinens non lassescat, vel discedat, dicente Scriptura: Qui perseveraverit usque in finem, hic salvus erit (Matth. X) . Et item de tali re hortatur nos Propheta, dicens: Confortetur cor tuum, et sustine Dominum (Psal. XXVI) . Et ostendens fidelem pro Domino universa etiam contraria sustinere debere per sufferentium dicit Propheta personas: Propter te morte afficimur tota die: aestimati sumus ut oves occisionis (Psal. XLIII) . Et securi de spe retributionis divinae subsequuntur gaudentes ac dicentes: Sed in omnibus his superamus, propter eum qui dilexit nos (Rom. VIII) . Et item in alio loco Scriptura ex ipsorum persona dicit: Probasti nos Deus, igne nos examinasti, sicut igne examinatur argentum. Induxisti nos in laqueum; posuisti tribulationes in dorso nostro (Psal. LXV) . Et ut ostendat nos sub majore esse debere, subsequitur dicens: Imposuisti homines super capita nostra (Matth. V) : sed et praeceptum Domini in adverso, et in injuriis per patientiam adimplentes, qui percussi in maxillam praebent aliam; sublata tunica dimittunt et pallium: angariati milliario vadunt et duo: cum Paulo apostolo falsos fratres sustinent, et persecutionem sufferunt, et maledicentes se magis benedicunt (II Cor. XI) .
 
 
-[0969A] {#pl.88.0969a}
+[969A] {#pl.88.969a}
 Deinde quintum humilitatis gradum in scala coeli ascendit discipulus, si omnes cogitationes malas cordi suo advenientes, vel mala a se absconse commissa, per humilem linguae confessionem abbati non celaverit suo. Hortans nos de hac re Scriptura dicit: Revela Domino viam tuam, et spera in eum (Psal. XXXVI) . Et item dicit: Confitemini Domino, quoniam bonus est, quoniam in saeculum misericordia ejus (Psal. CV) . Et Propheta Domino dicit: Delictum meum cognitum tibi feci, et injustitias meas non operui. Dixi pronuntiabo adversum me injustitias meas Domino: et mox: Tu remisisti impietatem cordis mei (Psal. XXXI) .
 
 
-[0969B] {#pl.88.0969b}
+[969B] {#pl.88.969b}
 Deinde sextum humilitatis gradum in scala coeli ascendit discipulus, si omni vilitate vel extremitate contentus sit; et ad omnia quae sibi praebentur velut operarium malum se judicet, et indignum; dicens sibi cum Propheta: Ad nihilum sum redactus, et nescivi; ut jumentum factus sum apud te, et ego semper tecum (Psal. XCII) .
 Deinde septimum humilitatis gradum in scala coeli ascendit discipulus, si omnibus se inferiorem et viliorem, non solum sua lingua pronuntiet, sed etiam intimo cordis credat affectu: humilians se et dicens: Ego autem sum vermis, et non homo: opprobrium hominum, et abjectio plebis (Psal. XXI) . Exaltatus sum, et humiliatus sum, et confusus (Psal. LXXXVII) . Et item semper dicat talis frater Domino: Bonum mihi est, Domine, quia humiliasti me, ut discam mandata tua (Psal. CXVIII) .
 
 
-[0969C] {#pl.88.0969c}
+[969C] {#pl.88.969c}
 Deinde octavum humilitatis gradum in scala coeli ascendit discipulus, si nihil agat, nisi quod communis monasterii regula vel majorum cohortantur exempla; dicens cum Scriptura: Quia lex tua meditatio mea est (Psal. CXVIII) . Et cum interrogat patrem suum, annuntiabit ei; seniores suos, et dicent ei: id est per suam doctrinam abbas.
 Deinde nonum humilitatis gradum in scala coeli ascendit discipulus, si linguam ad loquendum prohibeat, et taciturnitatem habens usque ad interrogationem non loquatur, monstrante Scriptura, quia in multiloquio non effugies peccatum (Prov. X) . Et quia: Vir linguosus non dirigetur super terram (Psal. CXXXIX) .
 
 
-[0969D] {#pl.88.0969d}
+[969D] {#pl.88.969d}
 Deinde decimum humilitatis gradum in scala coeli ascendit discipulus, si non sit facilis ac promptus in risu, quia scriptum est: Stultus in risu exaltat vocem suam (Eccles. XXI) . Et, sicut spinarum crepitantium sub olla vox, ita et risus hominis (Eccl. VII) .
 Deinde undecimum humilitatis gradum in scala coeli ascendit discipulus, si cum loquitur, leniter et sine risu, humiliter cum gravitate, vel pauca verba et sancta loquitur: et non sit clamosus in voce, scriptum est: Sapiens verbis innotescit paucis.
 Deinde duodecimum humilitatis gradum in scala coeli ascendit discipulus, si non solo corde, sed etiam ipso corpore humilitatem videntibus se semper indicet: quod est, in opere Dei, in oratorio, in monasterio, in horto, in via, in agro, vel ubicunque sedens, ambulans, vel stans, inclinato semper capite, defixis in terra aspectibus, reum se omni hora de peccatis suis existimans, jam se tremendo judicio repraesentari existimet: dicens sibi in corde semper illud, quod publicanus ante templum stans fixis in terra oculis dixit: Domine, non sum dignus, ego peccator, levare oculos meos ad coelum (Luc. XVIII) . Et item cum Propheta dicat sibi talis discipulus: Incurvatus sum, et humiliatus sum usquequaque (Psal. CXVIII . Ergo his omnibus humilitatis gradibus a discipulo perascensis, vitae hujus in timore Dei bene persubitur scala; et mox ad charitatem illam perveniet, quae perfecta foris mittit timorem. Per quam universa, quae prius non sine formidine observabat, absque ullo labore, velut naturaliter, ex consuetudine incipiat custodire; non jam timore gehennae, sed amore ipsius consuetudinis bonae, et delectatione virtutum: quae Dominus jam per operarium suum mundum a vitiis et peccatis a Spiritu sancto dignabitur demonstrare.
 
 
-[0970B] {#pl.88.0970b}
+[970B] {#pl.88.970b}
 Quibus ergo perascensis gradibus, post exitum vitae sine dubio talis anima ad illam retributionem animi introitura est, quam demonstrat Apostolus dicens: Non sunt condignae passiones hujus saeculi ad superventuram gloriam quae revelabitur in nobis (Rom. VIII) . Illam vitam aeternam tales animae recepturae sunt, quae in sempiterna laetitia et exsultatione permanet, et ulterius finiri non novit. In qua est flos purpureus rosarum nunquam marcescens: in qua nemora florida perpetua viriditate vernant: ubi prata recentia semper melleis affluunt rivis; ubi croceis gramina floribus redolent, et halantes campi jucundis admodum odoribus pollent aurae. Ibi vitam aeternam habentes nares aspirant: lumen ibi sine umbra, serenitas absque nubilo, et absque tenebris nocturnis perpetuam diem oculi perfruuntur. Nulla ibi impediuntur occupatione deliciae; nulla penitus sollicitudine ibi securitas conturbatur. Mugitum, ululatum, lamentum et luctum nunquam illic auditum vel nominatum est: foedum, deforme, tetrum, nigrum, horrendum aliquid, aut sordidum, nunquam ibi penitus visum. Pulchritudo in amoenitate nemorum; splendor in aere jucundo; et formositatem atque omnem elegantiam sine intermissione patentes oculi perfruuntur; et nihil omnino quod conturbet mentem, auribus datur. Sonant enim ibidem jugiter organa hymnorum; quae ad laudem Regis ab angelis et archangelis decantantur. Amaritudo et fellis asperitas ibi locum non habet. Tonitrua ibi nunquam audita sunt; fulgura et coruscationes nunquam apparuerunt. Cinnamomum illa virgulta gignunt, et balsamum arbusta prorumpunt. Odor aeris delectationes per omnia membra diffundit. Esca ibi nulla stercora conficit: sicuti enim bono nuntio aures et bono odore nares, et bono aspectu oculi saginantur; et ipsa refectio non potest in digestionem prorumpere: quia non in esca et potu, sed in aspectu, odoratu, et auditu constat delectationis saginatio; ita illic refectio, quam os susceperit, melliflua in gustu hoc unicuique sapit in os, quod fuerit delectatus: statim denique quod concupierit anima, concupiscentiae ejus paratissimus servit effectus. In qua delectatione vero vel laetitia, nec aetas senectutem, nec vita terminum, nec suspectam ulterius mortem tales deliciae reformidant. Nec in his perennium divitiarum usibus possessor desinit, et haeres succedit: cum nesciant ulterius mortem, qui benefacti pretio vitam aeternam semel moriendo emerunt. Haec est sanctorum coelestis patria. Beati qui in hac regione perenni, et per scalam praesentis temporis observantiae gradibus humilitatis ascensis, potuerint elevari; ut in perpetua cum Deo exsultatione laetentur: quam praeparavit Deus his qui diligunt eum, et custodiunt mandata ejus, et mundo sunt corde.
 
 
-[0971B] {#pl.88.0971b}
+[971B] {#pl.88.971b}
 [Explicit actus militiae cordis pro timore Dei, quomodo effugiantur peccata. Incipit ordinatio monasterii, modus, observatio, gradus, continentia, custodia, et mensura: in quibus diversis haec monasterii regula dictante nobis, et dictata discutiente Domino, nuncupatur.]
 
 ### CAPUT XI.
@@ -279,7 +278,7 @@ Superioribus hujus regulae paginis, fratres, actus justitiae nobis Dominus ordin
 ### CAPUT XII.
 
 
-[0976A] {#pl.88.0976a}
+[976A] {#pl.88.976a}
 CAPUT XII.
 
 ### INTERROGATIO DISCIPULI.
@@ -293,7 +292,7 @@ In his omnibus supradictis si quis frater contumax, aut superbus, aut murmurans,
 ### CAPUT XIII.
 
 
-[0976B] {#pl.88.0976b}
+[976B] {#pl.88.976b}
 CAPUT XIII.
 
 ### INTERROGATIO DISCIPULI.
@@ -307,7 +306,7 @@ Cum suggestum fuerit a praepositis abbati meritum inobedientis, jam non dicendus
 ### CAPUT XIV.
 
 
-[0978C] {#pl.88.0978c}
+[978C] {#pl.88.978c}
 CAPUT XIV.
 
 ### INTERROGATIO DISCIPULI.
@@ -321,14 +320,14 @@ Cum hora officii in oratorio exercetur; id est, cum expleto psalmo ab omnibus or
 ### CAPUT XV.
 
 
-[0981A] {#pl.88.0981a}
+[981A] {#pl.88.981a}
 CAPUT XV.
 
 ### INTERROGATIO DISCIPULI.
 INTERROGATIO DISCIPULI.
 
 
-[0981B] {#pl.88.0981b}
+[981B] {#pl.88.981b}
 De prodendo cogitato malo praepositis vel abbati a minoribus fratribus.
 
 ### RESPONDET DOMINUS PER MAGISTRUM.
@@ -338,7 +337,7 @@ Fratres tunc rami arboris mundi sunt, si lignum ejus a radice purgetur. Nec enim
 ### CAPUT XVI.
 
 
-[0983A] {#pl.88.0983a}
+[983A] {#pl.88.983a}
 CAPUT XVI.
 
 ### INTERROGATIO DISCIPULI.
@@ -352,7 +351,7 @@ Fratres, omnis opera pretium habet: quia digno mercenario mercedes debentur; et 
 ### CAPUT XVII.
 
 
-[0985A] {#pl.88.0985a}
+[985A] {#pl.88.985a}
 CAPUT XVII.
 
 ### INTERROGATIO DISCIPULI.
@@ -366,13 +365,13 @@ Ferramenta monasterii in uno contineantur cubiculo, et uni fratri, cujus diligen
 ### CAPUT XVIII.
 
 
-[0985C] {#pl.88.0985c}
+[985C] {#pl.88.985c}
 CAPUT XVIII.
 
 ### INTERROGATIO DISCIPULI.
 
 
-[0985D] {#pl.88.0985d}
+[985D] {#pl.88.985d}
 INTERROGATIO DISCIPULI.
 De septimanariis coquinae.
 
@@ -383,7 +382,7 @@ Superius diximus decadam fratrum sub sua cura duos praepositos continere: qui de
 ### CAPUT XIX.
 
 
-[0986B] {#pl.88.0986b}
+[986B] {#pl.88.986b}
 CAPUT XIX.
 
 ### INTERROGATIO DISCIPULI.
@@ -397,7 +396,7 @@ Introituri fratres in hebdomadam, post primam in oratorio dictam adducantur a pr
 ### CAPUT XX.
 
 
-[0987C] {#pl.88.0987c}
+[987C] {#pl.88.987c}
 CAPUT XX.
 
 ### INTERROGATIO DISCIPULI.
@@ -411,7 +410,7 @@ Cum foris pro omni congregatione solliciti hebdomadarii in coquinae servitio occ
 ### CAPUT XXI.
 
 
-[0988B] {#pl.88.0988b}
+[988B] {#pl.88.988b}
 CAPUT XXI.
 
 ### INTERROGATIO DISCIPULI.
@@ -425,7 +424,7 @@ Nam cum ad communionem in oratorio ante abbatem statur, omnibus in pace acceptis
 ### CAPUT XXII.
 
 
-[0989A] {#pl.88.0989a}
+[989A] {#pl.88.989a}
 CAPUT XXII.
 
 ### INTERROGATIO DISCIPULI.
@@ -439,7 +438,7 @@ Post abbatis communionem communicet et praepositus, quem vice sua fecerit secus 
 ### CAPUT XXIII.
 
 
-[0989C] {#pl.88.0989c}
+[989C] {#pl.88.989c}
 CAPUT XXIII.
 
 ### INTERROGATIO DISCIPULI.
@@ -450,13 +449,13 @@ Post egressionem abbatis de oratorio quomodo debeant hebdomadarii servire mensis
 RESPONDET DOMINUS PER MAGISTRUM.
 
 
-[0989D] {#pl.88.0989d}
+[989D] {#pl.88.989d}
 Egressa omni congregatione cum suo pastore de oratorio, post versus et orationem abbas in suae mensae cathedra sedeat; mox omnis congregatio respondeat: Deo gratias; et omnibus adhuc ad suas mensas stantibus canister supra mensam abbatis pendens truchleae fune descendat, ut a coelo videatur operariis Dei annona descendere. Statim ubi canister descenderit, signans universum panem abbas, frangens et tollens sibi prius annonam suam a Domino benedicendam, elevet manum, et ponens ante se, stantibus ad mensam suam his qui cum eo manducaturi sunt, eroget eis. Statim ut acceperint, osculentur abbatis manum, et sedeant tacentes. Deinde vocatis unius mensae praepositis, det eis totius mensae suae annonas: quibus dimissis, vocatis aliis tradat et ipsis. Jam si, Domino juvante, multa fuerit congregatio, sic faciat omnibus mensis. Qui praepositi cum annonas tam suas quam suorum fratrum accipiunt, pro honore majoris, manus osculentur abbatis: item cum ipsi in suis mensis fratribus osculentur: et postquam quis acceperit, sedeat tacitus. Post omnium vero sessionem levet se hebdomadarius lectionis mensalis, et ipse accipiens annonam suam osculetur manum dantis, et commendet eam cellario, et resideat in sella cum codice; donec ingrediantur hebdomadarii coquinae cum cellario, et ipsi accipientes annonas suas a praepositis suis osculentur manus eorum: simul et cellarius, quia sub nullius decadae numero continetur, de manu abbatis accipiat annonam suam; qui cum acceperit, osculetur et ipse manum dantis, et ponet mensae suae. Mox primo abbati, deinde omnibus, simul sibi et ultimis singulos meros porrigant. Statim euntes hebdomadarii ministrent in primo mensae abbatis. Deinde allata diversarum mensarum ab inferioribus fercula offerantur abbati signanda. Sic etiam signetur omne quod apponitur, tam coctum quam crudum in mensis. Qui signat cruce, sic dicat ore: Benedic, Domine, quidquid ex hinc accepturi sumus. Ut forte quod non est opus, aut purgatur, aut cadet, aut illud quod victui non proficit, sine benedictione jactetur in terra, et pedibus conculcetur: ne res benedicta videatur pati injuriam. Quae ergo fercula signata singulas ponantur per mensas: et cum ministraverint, sedeant una cum cellario ad mensam praepositi sui, et manducent cum congregatione communiter. Quibus expletis surgant hebdomadarii; unus levet fercula, alius concham cum aqua prius abbatis ponat in mensam, ad lavandas sibi ab ipsis fratribus manus; unde levata diversas singillatim ponatur per mensas: at cum ibi ab omnibus lotae fuerint manus, reponatur in parte. Statim secundum numerum mensae prioris in uno galletae vase mensuratae potiones ab eis calida misceatur, et ventigiata a calice potione petita benedictione adsaporet qui miscuit, si aequali est temperie mistum; et sic in prima mensa omnibus eroget. Quibus praerogatis accedentes ad secundam, et ipsius numerus remisceatur, et petita item benedictione saporatum propter aequalitatem et ipsis erogetur. Et cum ventum fuerit ad mensam ubi sedent ipsi hebdomadarii et cellarius, addant et suas potiones in numerum, et post omnes petita benedictione bibant et ipsi. Quod vas semper cum miscetur, antequam adsaporetur aut erogetur, offeratur abbati signandum. Quod si abbas absens fuerit, per singulas mensas illata sibi fercula, et mista cum potionibus vasa vicibus in suis mensis signent praepositi. Nam si cuicunque temperatum fuerit in calice, aut certe adjuncta fuerit calida, cum bibere voluerit, iterato dicat, Benedicite: ut et illud quod adjungitur a Domino petatur benedici. Expleto ministerio potionum, exeant foris hebdomadarii pulmentum aliud allaturi; et cum detulerint, sedeant suis locis taciti, et manducent; et post, expleto pulmento, surgant hebdomadarii, et levent. Et item secundum suum numerum unicuique mensae signato item ab abbate vase, et cum benedictione adsaporato, mistum ministrent, et ipsi in ultimo similiter bibant:· et postquam hoc fuerit adimpletum, mox cocta ab eis fercula surgens cellarius accipiat, et crudum cellarii quodcunque fuerit, inferat missum; et prolatis, et signatis, vel in mensis positis suis locis resideant taciti, et manducent: quibus levatis mox hebdomadarii micas panis prius de mensa abbatis, deinde diversarum mensarum, cum reverentia mundent. Quae micae cum per singulas mensas mundando levantur, una voce hebdomadarii dicant: Deo gratias. Quas quotidie in unum, ut diximus, vas collectas hebdomadarii cellario consignent reverenter servandas. De quibus in exitum hebdomadae suae patellae coquantur, quomodo sequens titulus demonstrabit. Quibus ergo mundatis micis mox consueta potionum mensura ab hebdomadariis, ut constitutum est, erogetur: similiter petita benedictione ultimi bibant et ipsi. Ideo enim diximus, hebdomadarios et cellarium interesse mensis communiter, ut nullus penitus semote aut infrunite absconse foris manducet: sed sit omnibus temperantiae et sobrietatis mensura communis. Quia quidquid absconse manducatur, fraudulenter agitur; et ut gulae satisfaciat, sine mensura peccat. Quibus ergo mensae expletis actibus, cum levante se abbate omnes surrexerint, statim omnis congregatio una cum hebdomadariis vel cellario dicant: Deo gratias. Mox vero dicto omnes adsint ad agendas Deo gratias per orationem: et ne quis desit, requirant in numero praepositi decadas suas; ut quomodo mensae omnes fuerunt communes, sic et orationi videantur praesentes. Omnem enim cibum et potum cum versibus aperiat et claudat oratio. Qui vero frater ad versum primum mensae dicendum non adfuerit, non sedeat ad mensam cum fratribus, sed semote in scutella sine data benedictione manducet non signatum, et potio ei non signata tradatur semote mista; et usque dum se levet, nullus cum eo loquatur. Jam si spiritalis est, doleat ei sine Deo reficere. Qui vero ad versum posteriorem mensae finitae non adfuit, in sequenti refectione et ipse a mensa sequestratus non signata manducet et bibat. Quae excommunicationes tandiu in eis permaneant, quandiu in satisfactione humiliati ad genua capitis, emendatio majori fuerit repromissa. Ergo hebdomadarii cum servitium mensarum exercent, si forte ad ministrandum omnibus non occurrerint, insinuent hoc ipsum suis praepositis; a quibus mox ordinatus de eadem decada unus frater in eorum solatio adjungatur: quotiesque hebdomadarii in servitio mensarum negligenter mensis deservierint, alia die hora refectionis levet se abbas, et cum uno de praepositis, aut duobus, si grandis fuerit congregatio, ipsi facient servitium ad omnes mensas: ut et doceat eos quomodo faciant, quod non possunt implere; et agnoscentes omnes fratres erubescant, in communi natura hominum, vel pari servitio Dei, aequalem non mereri divinae sapientiae gratiam cum utilibus fratribus invenire.
 
 ### CAPUT XXIV.
 
 
-[0992A] {#pl.88.0992a}
+[992A] {#pl.88.992a}
 CAPUT XXIV.
 
 ### INTERROGATIO DISCIPULI.
@@ -470,13 +469,13 @@ In aestatis vel hyemis utroque tempore, cum ad sextam vel nonam horam reficitur,
 ### CAPUT XXV.
 
 
-[0993D] {#pl.88.0993d}
+[993D] {#pl.88.993d}
 CAPUT XXV.
 
 ### INTERROGATIO DISCIPULI
 
 
-[0994A] {#pl.88.0994a}
+[994A] {#pl.88.994a}
 INTERROGATIO DISCIPULI
 De patella micarum ab hebdomadariis septimo die coquenda.
 
@@ -487,7 +486,7 @@ Micae panis, quae quotidie de mensis mundando levatae in uno vase servantur, ab 
 ### CAPUT XXVI.
 
 
-[0994C] {#pl.88.0994c}
+[994C] {#pl.88.994c}
 CAPUT XXVI.
 
 ### INTERROGATIO DISCIPULI.
@@ -498,13 +497,13 @@ De mensura ciborum.
 RESPONDET DOMINUS PER MAGISTRUM.
 
 
-[0994D] {#pl.88.0994d}
+[994D] {#pl.88.994d}
 Sufficere namque credimus ad refectionem quotidianam tam sextae, quam nonae omnibus mensibus cocta duo pulmentaria, et tertium quodcunque fuerit crudum cum pomis. Medius panis pensans libram singulis fratribus in die sufficiat, secundum formam divinae dispensationis, cum medium panis coelestis corvus Paulo servo Dei quotidie vescendum paraverit. Quando ergo ad sextam horam tempore aestivo vel aliis temporibus reficiunt, tertia quadra ipsius Dominici panis a cellario per omnium annonas in cellario subtracto sera ante illud crudum pulmentarium inferendum mensis ponatur. Et ideo in cellario diximus eas quadras de omnium annonis antecessus subtrahi; ne forte cum integrae annonae in mensis fuerint positae, et ne forte adveniens frater novitius, nesciens adhuc mensuram regulae, putet sibi iterato ad coenam reponi, ad prandium explicet totum, et sera cum pomis habeat nihil; aut frater multum edere amans, quamvis mensuram noverit regulae, cum petenti gulae vult satisfacere, ad horam totum eligat manducare, et ad seram putet se esse contentum. Quae omnes quadrae cum fuerint in cellario reservatae, sera ejectae et in mensa abbatis positae et ab eo signatae, sicut consuetudo ostendit, prius sibi vel mensae suae tollat, et residuae in canistro a cellario levatae per singulas mensas ponantur tollentibus, ut ipsae solae partes cum cruda quocunque pulmentario misto cum pomis, vel si quid de pulmentariis prandii remanserit, fratrum coenae sufficiat. Nam Dominico die, vel aliis festis diebus, sed et propter extraneas advenientes personas, quovis die quidquid addere abbas in cibo voluerit, utpote majori conceditur, vel dulciorum aliqua; secundum testimonium quod legitur in Vitis Patrum: ubi pro diebus festis delicatum petierunt a Domino cibum, et apparuit eis cum favo angelus. Tantum est, ut consideret aequalitatem, et fugiat corruptibilem nimietatem. Minoribus vero duodecim annis minus a libra panis in die sufficiat
 
 ### CAPUT XXVII.
 
 
-[0995B] {#pl.88.0995b}
+[995B] {#pl.88.995b}
 CAPUT XXVII.
 
 ### INTERROGATIO DISCIPULI.
@@ -515,13 +514,13 @@ De mensura potus.
 RESPONDET DOMINUS PER MAGISTRUM.
 
 
-[0995C] {#pl.88.0995c}
+[995C] {#pl.88.995c}
 Mox cum sederint ad mensas fratres, antequam comedant, singulos meros accipiant. Quos meros accipientes, singulis porrigant abbati sibi signandos; et per alias mensas suis fratribus, suis signent praepositi vicibus. In quibus omnibus mensis in suos meros quisquis frater de suo pane ternas sibi, non amplius, buccellas intinguant: ideo non amplius, ne frater multum ibi panem expendens, cum in pulmentariis non habuerit, voracitatis suae causa, in panis sui mensura aliorum fratrum aspectum in se provocet detrahentem. Post ergo primos meros aestivo tempore ad refectionem tam sextae quam nonae, caldi omnibus quaterni sufficiant, extra illum merum. In eodem vero tempore, cum ad sextam reficitur, ternae sera omnibus sufficiant potiones. Quibus completis tam in refectione sextae, quam nonae, vel coenae, stans in medio mensarum clara voce cellarius dicat: Qui sitit fiducialiter indicet. Post hanc vocem qui fuerit sitiens mox de mensa sua respondeat: Benedic; statim temperata in uno vase pusca calida, aut, si voluerint fratres, cum jutta: quae semper amplius propter sitientes fieri debet in pulmentariis fortioribus, aut galleta, aut calices sitientibus porrigantur. Nam et his aestatis diebus, cum ad nonam horam reficitur, sera antequam compleant, binae omnibus sufficiant potiones: ita tamen ut antequam bibant, orent; et postquam biberint, reorent. Item in his aestatis diebus, cum ad sextam reficitur, post dictam nonam quotidie exiens abbas de oratorio, in sua sedeat cathedra, et circumastantibus ante eum in ordine omnibus, ejecto a cellario vino, misceantur ab hebdomadariis in consueto vase per singulas mensarum decadas omnium singulae potiones, secundum numerum congregationis et suum. Statim surgens abbas oret cum omnibus; et post orationem antequam sedeat, oblatum sibi vas cum misto signet eum. Mox secum omnes ad mensas suas jubeat, sicut consueverunt, sedere; et bibens prius ipse, deinde singillatim mistum per mensas singulas omnibus faciat propinari. Quibus expletis surgant iterato, et orent; et post orationem redeant universi ad opera quae dimiserant facientes. Ergo quivis sitiens post nonam mox bibat: jam si introierit de decima, nemo bibat usque post vesperam. Si vero frater amplius sitierit in ipsa nona, antequam veniat, ut diximus, decima, et bibere si voluerit, aquam non ab urceo uno haustu, sed ad calicis, aut galletae, aut cancelli bibat mensuram, quia quod extra mensuram est, hoc est nimium et injustum, et desiderii satisfactionem ad corruptelam videbitur adimplere. Nam secundum sententiam illam quae dicit, Ne quid nimis, potest et nimia aqua deebriare sensum in phantasiis somniorum, et corpus necessitatibus occupare: id est, in venis flatus, in medullis frigus, in superciliis gravitas, in capite gyrus, in oculis somnus, in naribus sternutus assiduus. In hiemis vero tempore in sextae et nonae horae refectione omnibus caldos ternos sufficiant; quia aestus non est qui provocet sitim. Illis vero diebus in hieme in quibus sexta reficiunt, sera penitus nihil coenetur, nisi singulos caldos omnibus sufficiant: ita tamen ut antequam bibant, orent; et postquam biberint, reorent. Post nonam vero illa petio quae quotidie de cellario in aestate proferebatur sitientibus, in hieme non detur: quia nec sitis suppeditatur, nec longe restat in refectione in vesperam. Illis vero diebus, in quibus in hieme ad nonam reficitur, post dictam vesperam non amplius quam singulos caldos accipiant: ita tamen ut antequam bibant, orent; et postquam biberint, reorent. In illis vero diebus a Pascha usque ad Pentecosten, in quibus ad sextam reficitur, absque quinta feria et Dominica, aliis diebus nihil aliud ad seram nisi binos caldos propter dies accipiant: absque Paschae octavorum octavas, in quibus jugiter coenent. Nam ideo supradictis diebus, absque quinta feria et Dominica, usque in Pentecosten coenas subduximus, ut una refectio in his diebus custodiatur; et quamvis non sua hora, consueti tamen jejunii videatur causa servari; et, quamvis non sua hora, cum coenae eorum mutantur in prandia. Quinta vero feria et Dominica hoc coenent ad seram, quod supra de cibis taxavimus: addito tamen uno pulmento quotidie in prandio; vel si Paschae restiterit merces, potio cujuslibet. Calix vero, aut galletae, per quem erit in diversis vicibus ministrandum, talis sit, qui tertius impleat mistam heminam. Sed ejus aequalitatem mensurae, aut duo aut tres oportet calices aut galletas mensarum ministerio deservire; ut per multa pocula universis citius erogetur. Infantuli vero intra duodecim annos agentes in hieme binos caldos accipiant, a sera singulos: aestatis vero tempore ternos ad refectionem, et sero binas accipiant potiones, propter aetatis qualitatem. Nam sicut superius de cibis constituimus, ita et de potionibus permittimus. Dominica, vel diebus festis, vel propter extraneas advenientes personas, quidquid aptum duxerit addere abbas, utpote majori conceditur: scilicet propter charitatem et laetitiam sanctorum dierum vel amicorum addat mercis cujus voluerit potionem: tantum est ut memor sit sobrietatis et fugiat vinolentiae ebrietatem. Quia nisi sobrium fuerit corpus, ad opus Dei vigilare non potest, et anima cogitationes libidinis non carescit. Jam si aliquis discipulorum de constituta mensura potus aut panis sui, remanente fragmento recusare aliquantulum ad mensam voluerit, spiritum plus agnoscitur amare, quam carnem, et frenum castitatis imponet luxuriae. Nam cum hoc ipsum recusat abstinens frater, levanti cellario dicat lente: Suscipe, et hoc quod negatum est carni, proficiat Deo. Mox semote in uno vase a cellario hoc ipsum mittatur Deo feliciter profuturum et pro aliquo munere adjunctum eleemosynae monasterii mendicanti pauperi a cellario porrigatur in manum. Haec omnis mensura de inthicis monasterii, nam si quid transmissum deforis congregationi suae apparuerit Dominus, gratanter suscipiatur transmissum Domini donum; et si placet abbati mensis addatur, quippe quod nisi apparatione Domini non venisse intelligatur.
 
 ### CAPUT XXVIII.
 
 
-[0997C] {#pl.88.0997c}
+[997C] {#pl.88.997c}
 CAPUT XXVIII.
 
 ### INTERROGATIO DISCIPULI.
@@ -535,7 +534,7 @@ Omni tempore in septimanae duobus diebus ad sextam reficere debent, hoc est, qui
 ### CAPUT XXIX.
 
 
-[0999A] {#pl.88.0999a}
+[999A] {#pl.88.999a}
 CAPUT XXIX.
 
 ### INTERROGATIO DISCIPULI.
@@ -545,14 +544,14 @@ De tempore dormitionis eorum, vel qualiter debeat esse locus, vel quo ordini dor
 ### RESPONDET DOMINUS PER MAGISTRUM.
 
 
-[0999B] {#pl.88.0999b}
+[999B] {#pl.88.999b}
 RESPONDET DOMINUS PER MAGISTRUM.
 Aestivo tempore dicta sexta, aut in jejunio, aut post refectionem, omnes repausent; ut noctibus ipsis brevibus sobrii a somno fratres divino operi et orationi leves consurgant. Nam in uno atrio, vel in triclinio lecta in ordine circuitu ordinent: in quo circuitu lectum abbas in medio habeat, ut omnem taciturnitatem vel reverentiam in circuitu considerans, omnium ovium suarum gregem intra unum ovile collectum, quasi diligens vel sollicitus pastor attendat. In quo atrio pendeat cicendelus, qui quotidie a cellario factus, ab hebdomadariis ad seram ante completorios incendatur, ut videant diversi quomodo se collocent; et postquam se omnes percollocaverint, a supradictis tutetur, si forte indigentia olei in monasterio sentiatur.
 
 ### CAPUT XXX.
 
 
-[0999C] {#pl.88.0999c}
+[999C] {#pl.88.999c}
 CAPUT XXX.
 
 ### INTERROGATIO DISCIPULI.

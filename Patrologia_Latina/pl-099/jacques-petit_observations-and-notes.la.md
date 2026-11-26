@@ -1,17 +1,17 @@
 ---
-id: pl.099.7447
-sigla: pl.99.observations-and-notes
+id: pl.099.7447.la
+work: pl.099.7447
 title: "Observations and Notes"
-work: "Observations and Notes"
 creator: "Jacques Petit"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7447.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Observations and Notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Jacques Petit  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Observationes et notae
 AD POENITENTIALE THEODORI OBSERVATIONES ET NOTAE.
@@ -590,5 +589,5 @@ CAPUT XIV. De reconciliatione.
 Romani reconciliant hominem intra absidem. Concilium Carthag. II, can. 32: « Cujuscunque autem poenitentis publicum et vulgatissimum crimen est, quod universa Ecclesia noverit, ante absidem manus ei imponatur. » Cum Theodorus dicat, intra absidem, necesse est absidem non solum interpretari de sede et throno episcopi, sed potius de spatio illo quod propinquum est arae majori, et cancellis separatum est a reliqua ecclesia: sicut erudite animadvertit Stephanus Baluzius in suis notis ad Reginonem, et probat testimonio Anastasii in Vita Leonis III.
 
 
-[99] {#pl.99.99}
+[99] {#pl.99.99.2}
 Vide hujusce voluminis col. 927. Saepius hic auctor suas propositiones non definit. Gregorius I, lib. III, epist. 26, ad Januarium episcopum Caralitanum: « Sed si omnino hac de re aliqui contristantur, ubi episcopi desunt, ut presbyteri etiam in frontibus baptizatos chrismate tangere debeant concedimus. »

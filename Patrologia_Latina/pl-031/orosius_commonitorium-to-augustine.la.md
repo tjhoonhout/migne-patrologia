@@ -1,17 +1,17 @@
 ---
-id: pl.031.7221
-sigla: pl.31.commonitorium-to-augustine
+id: pl.031.7221.la
+work: pl.031.7221
 title: "Commonitorium to Augustine"
-work: "Commonitorium to Augustine"
 creator: "Orosius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7221.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Commonitorium to Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Orosius  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Commonitorium ad Augustinum
 OROSII AD AUGUSTINUM CONSULTATIO SIVE COMMONITORIUM DE ERRORE PRISCILLIANISTARUM ET ORIGENISTARUM.( Non habetur in ed. Havercampi haec Consultatio, quam excerpsimus cum notis ex Gallandii Biblioth. tom. IX.)
@@ -42,5 +41,5 @@ Beatissimo patri AUGUSTINO episcopo OROSIUS.
 4. Hoc, sicut retinere potui, breviter expositum est, ut perspectis omnibus morbis medicinam adhibere festines. Est veritas Christi in me (II Cor. XI, 10) , quia propter venerabilem reverentiam sanctitatis tuae esse impudens non auderem, nisi evidenti judicio et ordinatione Dei ad illius tanti et talis populi, cui sicut peccanti plaga imposita est, sic post plagam cura debetur, remedia proferenda te electum, me missum esse cognoscerem. Memor mei, beatissime Pater, multorumque qui mecum velut ros eloquium tuum ut super eos descendat exspectant, esse dignare.
 
 
-[31] {#pl.31.31}
+[31] {#pl.31.31.2}
 Forte, presbyter. Vaticani codices, qua possis dispositione studium adhibere virtutis. Editi, in sincera cultura exhibet, si eamdem anno illo recondito apud te mandando. Castigantur subsidio ms. Sigiramnensis, seu S. Cigiranni. Editi, dilectum dominum meum. At mss., dilectam dominam meam: patriam scilicet, ad quam reverti cupit. Ita Vaticani mss. At editi, adoratu. Sola editio Lov., quae. In Vaticanis mss., sublato et Patre, Filium, etc. In iisdem codicibus, solutione satis sobria, omnia haec, etc. Vir doctissimus Franciscus Florius in Dissertatione 1, ad Bachiarium, § 3, pag. 24, hic legendum conjicit, quia voluntas DEI NIHIL esse non possit. Ad confirmandam lectionis restitutionem observat idem V. C. sanctum Augustinum quaestionem sibi ab Orosio propositam excutientem, acute probare luculenterque, ex eo quod anima dicatur ex nihilo facta, minime consequi, voluntatem Dei qua facta est, nihil esse. Sancti Doctoris verba ejusmodi sunt lib. contra Priscillianistas et Origenistas, cap. 3. Cui dicitur, inquit, Subest enim tibi, cum voles, posse (Sap. XII, 18) , sive adsit unde fiat, sive non adsit; sat est voluntas, ubi summa est potestas. Quomodo ergo in eo quod de nihilo creatur, VOLUNTAS CREANTIS NIHIL ESSE perhibetur; cum propterea de nihilo creari aliquid possit, quia voluntas creantis etiam sine materia sibi sufficit? Vaticani codices, usque adhuc manet. Sic mss. At editi, ut nunc per intelligunt, Edit. Amerbachii et Erasmi, specie crassius se hac passione, etc. Vaticani mss. cum Ar. et Er., usquam fuisse. Am. et Er., intellectam esse.

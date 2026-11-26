@@ -1,17 +1,17 @@
 ---
-id: pl.052.4423
-sigla: pl.52.order-of-things-contained-in-this-volume
+id: pl.052.4423.la
+work: pl.052.4423
 title: "Order of things contained in this volume"
-work: "Order of things contained in this volume"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52–1254"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4423.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Order of things contained in this volume
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: The Editors  
 **Series**: PL 52  
 **Columns**: 52–1254  
-
 [52] {#pl.52.52}
 Ordo rerum quae in hoc tomo continentur
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

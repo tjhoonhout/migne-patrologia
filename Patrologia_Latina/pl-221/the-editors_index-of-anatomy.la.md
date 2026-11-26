@@ -1,32 +1,31 @@
 ---
-id: pl.221.3939
-sigla: pl.221.index-of-anatomy
+id: pl.221.3939.la
+work: pl.221.3939
 title: "Index of anatomy"
-work: "Index of anatomy"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0528"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–528"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3939.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of anatomy
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0528  
-
+**Columns**: 221–528  
 [221] {#pl.221.221}
 Index anatomices
 CCXVIII. INDEX ANATOMICES. ALPHABETICE EXPONENS QUIDQUID CIRCA ILLAM SCIENTIAM COMPLECTITUR PATROLOGIAE CURSUS.
 TERTULLIANUS.
 
 
-[0527] {#pl.221.0527}
+[527] {#pl.221.527}
 Anatomia, veteribus nota, II, 662, 692.
 Caro nihil aliud est quam terra conversa in figuras, suas, II, 771.--Terrena materia est, I, 1280 .--Carnis nomen, quid, II, 97 .
 Corpus hominis quid, II, 844 .--Corpus est quod amittit animam, et moriendo fit mortuum, 491 .--Nullius corporis sanguis esse potest, nisi carnis, 461.--Membrorum corporis mira dispositio, 882 .--Pro dispositione, membrorum ordo vitiorum, 953 .
@@ -45,7 +44,7 @@ Jecur.--De ejus natura, VII, 60 .
 Lingua.--Unde dicta, VII, 43 .
 
 
-[0528] {#pl.221.0528}
+[528] {#pl.221.528}
 Manus.--De earum structura, VII, 45 , 46 .--Quales laudatae a veteribus, ibid.
 Mentum.--De ejus forma, VII, 45 .
 Pulmo.--De ejus natura, VII, 48 .--Quare folli comparatus, ibid.

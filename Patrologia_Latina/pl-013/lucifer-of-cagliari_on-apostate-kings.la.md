@@ -1,17 +1,17 @@
 ---
-id: pl.013.6468
-sigla: pl.13.on-apostate-kings
+id: pl.013.6468.la
+work: pl.013.6468
 title: "On Apostate Kings"
-work: "On Apostate Kings"
 creator: "Lucifer of Cagliari"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6468.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # On Apostate Kings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Lucifer of Cagliari  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 De regibus apostaticis
 S. P. N. LUCIFERI EPISCOPI CALARITANI DE REGIBUS APOSTATICIS, AD CONSTANTIUM IMPERATOREM, LIBER UNUS.

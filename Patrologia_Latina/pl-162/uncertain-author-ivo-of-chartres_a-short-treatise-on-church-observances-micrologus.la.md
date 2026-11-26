@@ -1,17 +1,17 @@
 ---
-id: pl.162.2317
-sigla: pl.162.a-short-treatise-on-church-observances-micrologus
+id: pl.162.2317.la
+work: pl.162.2317
 title: "A Short Treatise on Church Observances (Micrologus)"
-work: "A Short Treatise on Church Observances (Micrologus)"
 creator: "Uncertain author (Ivo of Chartres?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2317.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # A Short Treatise on Church Observances (Micrologus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author (Ivo of Chartres?)  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Micrologus
 MICROLOGUS DE ECCLESIASTICIS OBSERVATIONIBUS.

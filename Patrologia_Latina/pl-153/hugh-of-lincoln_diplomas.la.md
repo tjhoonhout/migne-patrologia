@@ -1,17 +1,17 @@
 ---
-id: pl.153.5910
-sigla: pl.153.diplomas
+id: pl.153.5910.la
+work: pl.153.5910
 title: "Diplomas"
-work: "Diplomas"
 creator: "Hugh of Lincoln"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153–1122D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5910.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Hugh of Lincoln  
 **Series**: PL 153  
 **Columns**: 153–1122D  
-
 [153] {#pl.153.153}
 Diplomata
 BEATI HUGONIS DIPLOMATA.

@@ -1,17 +1,17 @@
 ---
-id: pl.162.1564
-sigla: pl.162.notice-on-franciscus-camenus
+id: pl.162.1564.la
+work: pl.162.1564
 title: "Notice on Franciscus Camenus"
-work: "Notice on Franciscus Camenus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1564.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Notice on Franciscus Camenus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Notitia
 NOTITIA(FABRIC. Biblioth. med. et inf. Lat., II, 194)

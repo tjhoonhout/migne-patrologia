@@ -1,37 +1,36 @@
 ---
-id: pl.221.3954
-sigla: pl.221.index-of-authors-who-wrote-in-verse
+id: pl.221.3954.la
+work: pl.221.3954
 title: "Index of Authors Who Wrote in Verse"
-work: "Index of Authors Who Wrote in Verse"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0082"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–82"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3954.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of Authors Who Wrote in Verse
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0082  
-
+**Columns**: 221–82  
 [221] {#pl.221.221}
 Index auctorum qui stricto sermone scripserunt
 CXCVI. INDEX ALPHABETICUS OMNIUM AUCTORUM QUI STRICTO SERMONE SCRIPSERUNT, ET QUORUM OPERA VEL ETIAM OPUSCULA IN PATROLOGIAE LATINAE CURSU REPERIUNTUR.
 ABBO, Sangerman. abbas (saec. X).--De Bello Parisiaco libri tres, CXXXII, 721 et seq.
 
 
-[0069] {#pl.221.0069}
+[69] {#pl.221.69}
 ABBO (S.), Floriacensis abbas, (saec. X).--Carmen acrostichum ad Ottonem imperat., CXXXIX, 519 .
 ABAELARDUS Petrus (saec. XII).--1. Monita ad Astrolabium, CLXXVIII, 1759 .--2. Hymni et sequentiae per totum anni circulum ad usum Virginum monasterii Paraclitensis, 1766 et seq.--3. Hymnus in Annuntiatione B. Mariae Virginis, 1815 .--4. Rhythmus de S. Trinitate, 1817 .--5. Planctus varii, ibid.
 
 
-[0071] {#pl.221.0071}
+[71] {#pl.221.71}
 ADALBERO, Laudunensis episc. (saec. XI).--Carmen ad Robertum regem Francorum, CXLI, 772 et seq.
 ADEMARUS, S. Cibardi monach. (saec. XI).--Carmen acrostichum ad Rohonem episcopum Engolismensem, CXLI, 114 et seqq.
 ADSO, Dervensis monach. (saec. X).--Metrum in laude S. Mansueti pontificis ubilibet concinnendum, CXXXVII, 619 .
@@ -49,7 +48,7 @@ AMBROSIUS (S.), Mediolan. episc. (saec. IV).--Hymni, XVI, 1409 et seq., XVII et 
 AMOENUS (saec. V).--1. Enchiridion Veteris et Novi Testamenti, LXI, 1075 .--2. Carmen de Aegyptio, 1079 .--3. In Leontium episcopum redditum Burdegalensi Ecclesiae Acrostichis, ibid.
 
 
-[0072] {#pl.221.0072}
+[72] {#pl.221.72}
 ANAMODUS, subdiacon. Ratispon. (saec. IX).--Versus Anamodi. CXXIX, 899 .
 ANGILBERTUS, abbas Corbeiens. (saec. IX).--Versus ad Ludovicum regem Francorum Carolomanni fratrem, CXXIX, 784 .
 ANGILBERTUS, abbas Centulens. (saec. IX).--1. Angilbertus, abbas, ad SS. Richarium et Eligium, XCIX, 849 .--2. Carmen inscriptum deintus turris S. Richardi in Centulensi monasterio, 851 .--3. Carmen in pavimento ecclesiae S. Richardi depictum, ibid. --4. Carmen ad Pippinum, ibid. --5. Epitaphia, 853 et seq.
@@ -72,7 +71,7 @@ BERNOWINUS, Claromontan. episc. (saec. IX).--1. Carmen primum, CV, 445 .--2. Car
 BERTARIUS (S.) abbas Cassin. (saec. IX).--Carmen de S. Benedicto, CXXVI, 975 et seq.
 
 
-[0073] {#pl.221.0073}
+[73] {#pl.221.73}
 BOETIUS (saec. V).--De Consolatione philosophiae, LXIII, 580 et seq.
 BONIFACIUS, Mogunt. archiep. (saec. VII).--Aenigmata de virtutibus quae misit S. Bonifacius ad sororem suam, LXXXIX, 887 .
 BRAULIO (S.) Caesaraug. episc. (saec. VII).--Hymnus de S. Aemiliano, LXXX, 713 .
@@ -95,7 +94,7 @@ DUDO DECANUS, S. Quintini Viromand. (saec. XI).--De gestis Normanniae ducum, CXL
 DUNGALUS RECLUSUS (saec. IX).--1. Carmina de Carolo Magno, XCVIII, 1443.--2. Versus ad Ecclesiam, CV, 529 .--3. Versus ad fontes, ibid. --4. Versus ad fenestram, ibid. --Versus ad ostium, ibid. --6. Versus ad ministerium, ibid. --7. Epitaphium Folradi abbatis S. Dionysii, 530 .--8. Epitaphium Fardulfi abbatis S. Dionysii, ibid. --9. Epitaphium Pippini regis Italiae, 531 .--10. Varia epitaphia, ibid.
 
 
-[0074] {#pl.221.0074}
+[74] {#pl.221.74}
 DURANDUS, abbas Troarnensis (saec. XI).--Liber de corpore et sanguine Christi contra Berengarium et ejus sectatores, Prooemium, CXLIX, 1375 .
 EADMERUS, Cantuariensis monachus, S. Anselmi discipulus (saec. XII).--Miracula S. Anselmi, CLVIII, 120 .
 EBBO, Rhemensis episc. (saec. IX).--1. Inscriptio quam Ebbo praefixit ecclesiae S. Petri, CXVI, 21 .--2. Epitaphium matris Ebbonis, 23 .
@@ -116,7 +115,7 @@ FRIDEGODUS, monach. Benedictinus (saec. X).--De vita S. Wilfridi Eborac., CXXXII
 FROUMUNDUS, coenobita Tegernseensis (saec. XI).--1. In imaginem Christi, CXLI, 1291 .--2. Ad Pabonem, ibid. --Pro caligis hirsutis, quantumvis vilibus ad abbatem, ibid. --4. Pro Pachone infirmo,. ibid. --5. In eos qui Froumundum ad suscipiendum presbyterii ordinem urgebant, 1292 .--6. In Gerhardum, saxo atrociter puerum ferientem, 1293 .--7. Ad Liutoldum episcopum Augustanum, ibid. --8. Epitaphium Elisae matris, ibid. --9. In adventum Henrici ducis Bajoariae, 1294 .--10. Ad S. Henricum et fratrem ejus Brunonem, 1295 .-- 11 . De eodem carmen votivum, 1296 .--12. In duodecim apostolos Domini, 1297 .--13. In natali Domini et baptisma, ibid. --14. Ad S. Godehardum abbatem Tegernsensem, cui cum caeteris fratribus bene precatur, 1298 .-- 15 . In filium viduae Naimiticae, a Christo ad vitam resuscitatum, ibid. --16. In hydropicum a Christo die sabbati sanatum, 1299 .-- 17 . In Christum, paralyticum sanantem, ibid. -- 18 . Ad Peringerum abbatem Tegernsensem, 1300 .-- 19 . Ad Meginhelmum adversus superbos, 1301 .-- 20 . Ad Christum servatorem mundi de caede SS. Innocentum, 1301 .-- 21 . Epitaphium Rithkeri, 1302 .-- 22 . Apologia pro schola Wirtzburgensi ejusque magistro adversus quemdam calumniatorem, 1303 .
 
 
-[0075] {#pl.221.0075}
+[75] {#pl.221.75}
 FRUCTUOSUS (S.) Bracarensis episc. (saec. VII).--1. Carmen in laudem episcopi Narbonensis, LXXXVII, 1129 .--2. Carmen in Sisenandum regem, 1129 .--3. Carmen ad quemdam diaconum, ibid.
 FULBERTUS (S.) Carnotens. episc. (saec. XI).--1. Hymni et carmina ecclesiastica, CXLI, 339 et seq. --2. Versus de uncia et partibus ejus et de scrupulo, 354 .--3. Laus vitae monasticae, 373.
 FULCOIUS Bellovacens., subdiac. Meldens. (saec. XI).--1. Epistola ad Hugonem abbatem Cluniacensem, CL, 1555 .--2. Fragmenta in quibus sancti dioecesis Meldensis enumerantur, ibid. --3. Epitaphium Otgeri et Benedicti militum, 1558 .
@@ -141,7 +140,7 @@ GUILLELMUS Apulus (saec. XI).--Guillelmi Apuli historicum poema de rebus Normann
 GUNTHERUS Cisterciensis (saec. XIII).--Ligurinus, sive de rebus gestis imper. Caes. Frederici August. cognomento Aenobardi, libri decem, CCXII, 327 et seq.
 
 
-[0076] {#pl.221.0076}
+[76] {#pl.221.76}
 HARMOTUS, Sangallensis abbas (saec. IX).--Inscriptiones in templo S. Othmari, CXXVI, 989 et seq.
 HARTMANNUS, S. Galli monach. (saec. VII).--1. Versus ante Evangelium canendi, LXXXVII, 29 .--2. De natali Innocentium, ad processionem, 31 .--3. Ejusdem Hartmanni litaniae, ad processionem, diebus Dominicis, 32 .--4. Versus Hartmanni ad suscipiendum regem, 43 .--5. Rescripta Hartmanni ad epistolam Notkeri sibi prolatam, 70 .
 HELPIDIUS Rusticus (saec. VI).--1. Carmen Rustici Helpidii in historiam Testamenti Veteris et Novi, LXII, 543 .--2. Rustici Helpidii de Christi Jesu beneficiis carmen, 545 .
@@ -163,7 +162,7 @@ HROTSUITHA, sanctimonialis Gandersheimensis (saec X).--1. Comoediae sex, CXXXVII
 HUCBALDUS, monach. (saec. X).--1. Hymnus de S. Theodorico, CXXXII, 826 .--2. Ecloga Hucbaldi monachi de laudibus calvitii, 1042.--3. Epistola metrica ad Carolum Calvum imperatorem, 1047 .--4. Epitaphium Milonis monachi, 1049 .
 
 
-[0077] {#pl.221.0077}
+[77] {#pl.221.77}
 INGELRAMNUS, monach. (saec. XI).--Vita S. Richarii abbatis Centulensis primi, CXLI, 1422 .
 ISIDORUS (S.) Hispal. (saec. VII).--Carmina S. Isidoro ascripta:--1. De poetis profanis et Christianis, LXXXIII, 1108 .--2. Carmen de eclipsi lunae, 1112 .--3. Hymnus S. Isidori de S. Torquato et sociis, XXXI, 154 .--4. Exhortatio poenitendi cum consolatione et misericordia Dei ad animam futura judicia formidantem, LXXXIII, 1251 .--5. Lamentum poenitentiae, 1255 .
 JOANNES DE GARLANDIA (saec. XI).--1. Opus synonymorum, CL, 1578.--2. Fragmentum ex libro de aequivocis, 1590 .--3. Fragmentum ex libro de mysteriis Ecclesiae, 1592.--4. Fragmentum libri de orthographia, ibid.
@@ -189,7 +188,7 @@ MEROBAUDES Scholasticus (saec. V).--Carmen de Christo, LXI, 971 .
 MILO, monach. S. Amandi (saec. IX).--Vita S. Amandi, libri quatuor, CXXI, 930 et seq. --2. Carmen de conflictu veris et hiemis, CXXI, 983 .--3. Epitaphium Pippini et Drogonis, ibid.
 
 
-[0078] {#pl.221.0078}
+[78] {#pl.221.78}
 NOTKERUS Balbulus, S. Galli monach. (saec. IX).--1. Liber Sequentiarum, CXXXI, 1005 et seq. --2. Litania rhythmica, LXXXVII, 42 .--3. Hymnus de S. Columbano, 43 .--4. Hymnus de una Virgine, 48 .--5. Hymnus de S. Othmaro, 49 .--6. Hymnus de omnibus sanctis, 57 .--7. Hymni de S. Stephano, 58 et seq.
 ODORANNUS, monach. S. Petri Vivi (saec. XI).--Epitaphia Senonensia, CXLII, 829 .
 ODILO (S.), abbas Cluniacensis. (saec. XI).--1. Hymni quatuor in vigilia beati Majoli, CXLII, 962 .--2. Epitaphium Ottonis magni imperatoris, 967 .--3. Carmina sacra et preces, 1035 .
@@ -212,7 +211,7 @@ PROSPER Aquitanus (saec. V).--1. Carmen de ingratis, in quatuor partes distribut
 PRUDENTIUS Aurelius, (saec. V).--Liber Cathemerinon: Hymnus ad gallicinium, LIX, 775 . Hymnus matutinus, 785 .--Hymnus ante cibum, 796 . Hymnus post cibum, 811 . Hymnus de novo lumine Paschalis Sabbati, 818 . Hymnus ante somnum, 831 . Hymnus jejunantium, 841 . Hymnus post jejunium, 856 . Hymnus omni hora, 862 . Hymnus circa exsequias defuncti, 875 . Hymnus VIII Kalendas Januarias, 888 . Hymnus de Epiphania, 901 .--2. Apotheosis, LIX, 921 .--3. Hamartigenia, 1011 .--4. Psychomachia, LX, 20 et seq. --5. Dittochaeum, LX, 89 . Testamentum vetus, ibid. Testamentum novum, 101 .--6. Contra Symmachum libri duo, LX, 112 et seq. --7. Liber Peristephanon, hymni varii, LX, 275 et seq. --8. Epilogus, 591 .
 
 
-[0079] {#pl.221.0079}
+[79] {#pl.221.79}
 RADBODUS, (S.), Trajectens. ad Rhenum episc. (saec. X).--1. Epigramma ad sanctum Martinum, CXXXII, 557 .--2. Epitaphium sive encomium de viatico Christi, ibid. --3. Carmen allegoricum pro S. Swilberto, ibid. --4. Ecloga pro S. Lebwino, 559 .
 RADULPHUS Cadomensis (saec. XII).--Monumenta de bello sacro. Gesta Tancredi, CLV, 542 et seq; 561 , 570 .
 RATPERTUS, Sangall. monach. (saec. IX).--1. Litania Ratperti ad processionem diebus dominicis, LXXXVII, 39 .--2. Ad Eucharistiam sumendam, 40 .--3. Versus ad regem suscipiendum, ibid. --4. Versus ad reginam suscipiendam, 41 .--5. Ad descensum fontis, ibid. --6, Versus de festivitate S. Galli, 35 .--7. Versus ad solemnem per campos et montes processionem de reliquiis S. Galli 46 . (vid. tom. CXXVI, 1079 ) .
@@ -240,7 +239,7 @@ THEODERICUS, Metensis episc. (saec. X).--1. Rhythmi in honorem Theodorici, CXXXV
 THEODERICUS, monach. S. Audoeni (saec. XI)--Fragmenta vitae metricae S. Audoeni, CL, 1190 .
 
 
-[0080] {#pl.221.0080}
+[80] {#pl.221.80}
 THEODULFUS, Aurelianensis episc. (saec. XI).--Theodulfi carmina, libri sex, CV, 283.
 THIETMARUS, Merseburgensis episc. (saec. XI).--Prologus Thiet mari in gesta Saxonum chronicon, CXXXIX, 1183 , 1199 , 1225 , 1281 , 1305 , 1361 .
 THIOFRIDUS, abbas Efternacensis (saec. XII).--1. Thiofridi versus de floribus epitaphii sanctorum, CLVII, 313 .--2. Rhythmus de S. Willibrordo, 413.
@@ -268,10 +267,10 @@ SAEC. VIII.--De morte Doctrulfi et quali epitaphio honoratus est, XCV, 520 .
 SAEC. IX.--Carmen incerti auctoris de Carolo Magno et Leonis pontificis maximi ad eumdem Carolum adventu, XCVIII, 1433 .--Versus de Carolo Magno, 1443.--Epitaphium Caroli Magni, 1445 .--Poeta Saxo, Annalium de gestis B. Caroli Magni libri quinque, XCIX, 684.--S. Adalliardi epitaphium, CV, 549 .--Vita S. Neonis, CVI, 517 , 518 , 519 .--Vita S. Maximiani, CVI, 606 .--Vita S. Victoris, CVI, 600 , 601 .--Aevi Carolini carmina, CXXX, 1195 et seq.
 
 
-[0081] {#pl.221.0081}
+[81] {#pl.221.81}
 SAEC. X.--Versus asclepiadei, quibus finitur Codex Gothicus Vigilanus seu Abeldensis dictus, 1221.--Hucbaldi epitaphium duplex, CXXXII, 1049 .--Rhythmi in honorem Theodorici, CXXXVII, 361 .--Carmen de S. Frodoberto, Trecensi abbate, 599.--Carmen de monasterio Gemmeticensi, CXXXVIII, 393 .
 SAEC. XI.--Epitaphium Adalberonis, CXXXIX, 1575.--Epitaphia Senonensia, CXLII, 829 .--Hymnus de S. Odilone, CXLII, 1041 .--Epitaphium Willelmi, ducis Northmannorum et regis Anglorum, CXLIX, 1271.--Epitaphium S. Willelmi, abbatis monasterii Hirsaugiensis, CL, 921 .--Hymnus in honorem S. Willelmi, 923 .--Opusculum de septem artibus, CLI, 729.--Rhythmi veteres, 756.--Rhythmus militum Mutinensium, 802 .--Carmen de Joseph patriarcha, 805 .--Hymnorum ecclesiasticorum collectio antiqua, CLI, 813 .--Panegyricus Berengarii imperatoris, auctore anonymo, CLI, 1284 .
 
 
-[0082] {#pl.221.0082}
+[82] {#pl.221.82}
 SAEC. XII.--Tituli funebres memoriae S. Brunonis, Carthusianorum institutoris, dedicati, CLII, 555 , 560 .--Brevis narratio belli sacri, CLV, 1089 .--Lamentum lacrymabile super his qui in expeditione Hierosolymitana diversis mortibus interierunt, CLV, 1095.--Carmen in laudem S. Anselmi, CLVIII, 135 .--Epicedion in obitum ejusdem, 137 .--S. Anselmi epitaphium triplex, 141 .--Miracula S. Benedicti, CLX, 1239 .--Hymnus de S. Thoma, CXC, 369 .

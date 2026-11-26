@@ -1,17 +1,17 @@
 ---
-id: pl.189.6974
-sigla: pl.189.literary-notice-on-wibald-of-stavelot
+id: pl.189.6974.la
+work: pl.189.6974
 title: "Literary notice on Wibald of Stavelot"
-work: "Literary notice on Wibald of Stavelot"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6974.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Literary notice on Wibald of Stavelot
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 189  
 **Columns**: 189  
-
 [189] {#pl.189.189}
 Notitia litteraria
 NOTITIA LITTERARIA.( Histoire littéraire de la France par des religieux bénédictins, tom. XII, p. 555.)
@@ -75,5 +74,5 @@ Finissons cet article par la traduction d' une lettre de Frédéric à notre abb
 Nous quittons avec regret ce beau recueil, que nous regardons, en ce qui concerne l' histoire, comme une mine précieuse et abondante où l' on n' a presque pas encore fouillé. Les lettres de Wibaud ont, sur toutes celles qu' il renferme, cet avantage que les anecdotes historiques, quoique très-intéressantes, n' en font que le moindre mérite. Elles portent de plus, en caractères bien gravés, l' empreinte d' une âme forte vigoureuse, élevée, non moins ferme dans l' adversité que modérée dans la prospérité; d' un coeur noble et religieux; d' un sens droit et d' un discernement exquis; d' un génie étendu, fécond en ressourees et propre à les mettre en oeuvre; d' un esprit doué d' une grande facilité naturelle et cultivé par de bonnes études. Quoique la plupart écrites à la hâte, elles n' ont ni la sécheresse ni la négligence du style ordinaire des dépêches. La diction en est correcte, agréable, fleurie, semée de sentences tantôt tirées du fond de l' auteur, tantôt empruntées des livres saints ou des ouvrages soit ecclésiastiques soit profanes de l' antiquité et toujours employées avec goût.
 
 
-[189] {#pl.189.189}
+[189] {#pl.189.189.2}
 Leibnitz, Script. Brunsw. t. II, Introd., art. 43. Henri mourut l' an 1150. Welfon prétendait au duché de Bavière, dont l' empereur avait dépouillé son frère Henri le Superbe, pour le donner au marquis d' Autriche. Sur la fin de cette lettre on voit les vers suivants, qui expriment les voeux des Romains: Rex valeat, quidquid cupit obtineat super hostes, Imperium teneat, Romae sedeat, regat orbem Princeps terrarum, ceu fecit Justinianus, Caesaris accipiat Caesar, quae sunt sua praesul, Ut Christus jussit, Petro solvente tributum. Alors du diocèse de Liége, aujourd' hui celui de Namur. Conrad mourut, comme on l' a déjà dit, le 15 février 1152, à Bamberg.

@@ -1,25 +1,24 @@
 ---
-id: pl.219.3986
-sigla: pl.219.index-on-the-holy-spirit
+id: pl.219.3986.la
+work: pl.219.3986
 title: "Index on the Holy Spirit"
-work: "Index on the Holy Spirit"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0494"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–494"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3986.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the Holy Spirit
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0494  
-
+**Columns**: 219–494  
 [219] {#pl.219.219}
 Index de Spiritu Sancto
 LXX. INDEX DE SPIRITU SANCTO. DE ILLIUS DIVINITATE, ATTRIBUTIS, DONIS, OPERATIONIBUS, ORDINE REFERENS ANALOGICO VARIAS DE ISTIS PATRUM SENTENTIAS.
@@ -32,24 +31,24 @@ In hoc Indice tractamus vicissim: I, de divinitate Spiritus sancti; II, de illiu
 I.-- De divinitate Spiritus sancti.
 
 
-[0487] {#pl.219.0487}
+[487] {#pl.219.487}
 Spiritus sanctus tertia est persona SS. Trinitatis. Tertullianus, II, 163.--Tertium nomen Divinitatis, et tertius gradus majestatis, ibid., 196 .--Ejusdem est cum Patre et Filio naturae, ibid. --Spiritus sanctus habens unam substantiam, virtutem, deitatem, majestatem voluntatemque Patris et Filii. S Zeno, XI, 428 .--Spiritus sancti divinitatem impugnantes refelluntur, ibid., 17 , adn. 52 .--Sic est Spiritus Dei, ut sit ejusdem substantiae cum Patre et Filio. Faustinus presbyter, XIII, 77 .--Unde apertissimum est Spiritum sanctum non esse creaturam, ibid., 78 .--Quod etiam per hoc ipsum Deus probatur Spiritus sanctus, per quod ostenditur non esse creatura, ibid., 79 .--Ubi operatio aliqua divina, aut Patris, aut Filii, aut Spiritus designatur, non solum ad sanctum Spiritum, sed etiam ad Patrem refertur et Filium. S. Ambrosius, XVI, 712 .--Quis ergo audeat dicere creatam Spiritus sancti esse substantiam. ibid., 726 .--Quis igitur de divinitate sancti Spiritus dubitet, cum ubi Spiritus gratia sit, ibi species divinitatis appareat, ibid., 738 .--Spiritum sanctum a Patris divinitate non separandum, ibid., 748 .--Spiritus sancti divinitas inde probatur, quod templum habeat, ibid., 798 .--Spiritus sancti divinitas ex ejus missione probatur, ibid., 732 .--Spiritus sanctus omnia probatur habere, quae Deus habet, nempe divinitatem, etc., ibid., 810 .--Objectio haereticorum contra divinitatem Spiritus sancti ex verbis Amos prophetae de flatu ventorum desumpta, solvitur, ibid., 753 .--Objectio haereticorum contra divinitatem Spiritus sancti, petita ex verbis Apostoli: ex quo omnia . . . per quem omnia, solvitur, ibid., 761 .--Spiritus sanctus Deus esse probatur. id., XVII, 200 , 201 , 1010 .--Deficiet mihi pagina, deficiet tempus, si cuncta quae ad probandum divinitatem Spiritus sancti scripta sunt, ibid., 1011 .--Si Spiritus sanctus Deus sit. Zacchaeus Christ., XX, 1110 .--Contra Sabellianos, qui Spiritum sanctum negant Deum, ibid., 1133 .--Ejusdem naturae Spiritum esse cum Filio, et cum Patre. S. Hieronym,, XXIII, 121 . Spiritus sancti divinitas adstruitur. S. Augustin., XXXIII, 1046 .--Spiritum sanctum Deum esse monstravit Petrus, id., XXXIV, 616 .--Spiritus sanctus verus Deus Patri ac Filio aequalis, id., XLII, 788 , 827 , 828 , 927 .--Spiritus sanctus Patri et Filio consubstantialis et coaeternus, id., XXXV, 1826 ; XLII, 928 .--Divinitas Spiritus sancti probatur. S. Maximus Taurin., LVII, 629 , 631 , 637 .--Spiritus sanctus est Patri et Filio consubstantialis. Victor Vitens., LVIII, 225 .--Objectio Macedonii, qua impie Spiritum sanctum excellentiorem asserit creaturam. Paschasius diaconus, LXII, 27 .--Deus Spiritus sanctus. S. Fulgentius Rusp., LXV, 499 .--Spiritus sanctus Deus est. S. Gregorius Magnus, LXXVI, 824 .--Si me interrogaveris quid est Spiritus sanctus? ego dicam: Deus et Dominus. Venantius Fort., LXXXVIII, 588.--Spiritus namque sanctus verus Deus, vere et proprie Spiritus sanctus est. S. Paulinus Aquil., XCIX, 293 .--Spiritus sanctus, etsi Paracletus, id est advocatus, tamen est Deus, ibid., 377 .--Spiritus sanctus Deus in natura exsistens. Theodulfus Aurel., CV, 243 .--Teneamus Patrem et Filium, et Spiritum sanctum esse naturaliter Deum, ibid., 257 .--Cur Spiritus sanctus praedicatur Deus. Rabanus Maurus, CXI, 23 .--Omnis Scriptura Veteris ac Novi Testamenti divinitus inspirata, hoc insinuat quod Pater, et Filius, et Spiritus sanctus, unus sit Deus, ibid., 26 .--An ignoras quia Pater unus Deus est, et Filius unus Deus est, et Spiritus unus Deus est? Aeneas Parisiens., CXXI, 691 .--Spiritus sanctus est Deus. S. Anselmus Cant., CLVIII, 289 .--Quod Spiritus sanctus Patri et Filio consubstantialis Deus ac Dominus sit. Rupertus Tuit., CLXVII, 1573 .--Spiritus sancti divinitas probatur, id., CCIII, 753 .
 
 ### II.-- De processione Spiritus sancti, et ejus missione.
 
 
-[0488] {#pl.219.0488}
+[488] {#pl.219.488}
 II.-- De processione Spiritus sancti, et ejus missione.
 
 
-[0489] {#pl.219.0489}
+[489] {#pl.219.489}
 Hoc mihi et in tertium gradum dictum sit, quia Spiritum non aliunde puto, quam a Patre per Filium. Tertullianus, II. 159 .--Spiritus sancti processio. S. Hilarius, X, 250 --An id ipsum sit a Filio accipere quod a Patre procedere, ibid., 251 .--Non in incerto reliquit Dominus a quo sit, ibid., 250 .--Libertas relinquitur intelligentiae utrum ex Patre, an ex Filio sit, ibid. --Etsi non sensu, tamen conscientia tenemus quod Spiritus Dei sit ex Patre per Filium, ibid., 470 .--Spiritus sanctus non est creatus, ibid., 468 .--Non genitus, ibid., 469.--Non sumpsit de creaturis Spiritus sanctus, ibid., 340 .--Sed de Patris et Filii rebus, ibid. --Ex Patre et Filio accipit, ibid., 656 .--Alter in altero exsultat cum Spiritus sancti plenitudine una originali coaeternitate renitens. S. Zeno, XI, 392 .--Filius a Patre procedit, et Spiritus ab ipso procedit. S. Ambrosius, XIV, 1170 .--Quae Filius accepit a Patre per unitatem naturae, ex ipso per eamdem unitatem accepit et Spiritus S. id., XVI, 771 .--Spiritus sanctus a Patre et Filio non ex tempore sed ab aeterno inseparabiliter procedit, id., XVII, 675 , 947 , 1015 .--Spiritus sanctus de Patre procedens Deus. S Augustinus, XXXVIII, 1071 ; XL, 258 , 634 , 684; XLII, 697 , 703 , 722, 742 , 752 , 790 ; XLIII, 378 .--Spiritus sanctus non a Patre et Filio factus est, sed procedit, id., XXXIII, 749 .--Utrum a Filio procedat Spiritus sanctus, id., XXXV, 1888 , 1889 .--Spiritus sanctus a Filio cur procedit, id., XLII, 902 .--Spiritus sanctus cur procedere dicitur, non vero nasci, ibid., 770 .--Spiritus sancti processio a Patre et Filio est sine tempore, nec amborum Filius dici potest, ibid., 1094 .--Spiritus sanctus a Patre et Filio procedit utrique aequalis. S. Augustinus, XL, 648 .--Spiritus sanctus cur non sit genitus et quomodo a Patre ac Filio procedat, id., XLII, 1092 .--Spiritus sanctus de Patre et Filio procedit. S. Fulgentius Rusp., LXV, 696 .--Spiritus sanctus sic procedit a Filio, sicut procedit a Patre, ibid., 418 .--Proprium est Spiritus sancti quod de genitore genitoque procedit, ibid., 575 .--A Patre et Filio procedit Spiritus sanctus. Cassiodorus, LXX, 23 .--Spiritus sanctus a Filio procedit. S. Gregorius Magnus, LXXV, 541 .--A Patre et Filio. S. Gregorius Magnus. LXXVI, 534, 1198 .--Quod Spiritus sanctus Deus est ex Patre Filioque procedens. S. Hildefonsus Tolet., XCVI, 134 .--Quod Spiritus sanctus nec genitus dicitur nec ingenitus, sed procedens tantum, ibid., 135 .--Quid interest inter nascentem Filium et procedentem Spiritum sanctum, ibid. --Spiritus sanctus a Patre et Filio aequaliter procedit. Alcuinus, C, 844 .--Multa testimonia SS. Patrum de processione Spiritus sancti referuntur. Theodulfus Aurel., CV, 239 et seqq. --Spiritus sanctus unde procedat. Rabanus Maurus, CXI, 23 .--Ratherius Veron., CXXXVI, 225 , 247; S. Petrus Damianus, CXLV, 636 .--De processione Spiritus sancti contra Graecos. S. Anselmus Cant., CLVIII, 285 et seqq. --Spiritus sancti processio a Patre Filioque affirmatur. S. Bruno Ast., CLXIV, 359 .--Rupertus Tult., CLXIX, 14 et seqq. --Hildebertus Cenom., CLXXI, 590 , 591, 1078 .--Spiritus sancti duplex processio. S. Bernardus Claraevall., CLXXXIII, 323 .--Spiritus sancti processionem a Filio Graeci negant et refutantur. S. Petrus Pictav., CCXI, 914 .--Spiritus sancti processio a Patre et Filio, id., CCXIII, 754 .--Spiritus sanctus non est innascibilis, siquidem missus est a Filio. S. Hilarius, X, 519 .--Cur dicatur mitti a Patre, cum a Filio mittatur, ibid. --Spiritus sanctus missus est ut credentes instrueret, doceret, sanctificaret, ibid., 489 .--Spiritus datus et missus, sicut Filius; atque in hoc utique unitatem divinitatis habent. S. Ambrosius, XVI, 778 .--Spiritus sanctus propter societatem unitatemque naturae a Filio mittitur, id., XVII, 520.--Spiritus sanctus a Patre et Filio missus. S. Augustinus, XLII, 686 , 697 .--Spiritui sancto quid sit mitti, ibid., 908 .--Spiritus sancti missio quomodo intelligenda, ibid., 850 .--Spiritus sanctus quando missus, ibid., 179 .--Spiritus sanctus missus ut impleretur Lex, id., XXXVIII, 1239 , 1249 .--Sicut lex data est quinquagesimo die ab occisione agni, sic Spiritus sanctus venit die quinquagesimo a passione Christi, id., XXXVII, 1167.--Spiritus sanctus cur decimo post ascensionem die venerit, id., XXXVIII, 1239 .--Ab utroque, scilicet a Patre et Filio missus dicitur. S. Maximus Taurin., LVII, 640 ; S. Fulgentius Rusp., LXV, 783 .--Hildebertus Cenom., CLXXI, 590 , 591.--De missione Spiritus sancti, quae fit duobus modis, visibiliter et invisibiliter Petrus Lombardus, CXCII, 562 , 564 , 566 .
 
 ### III.-- De variis attributis Spiritus sancti.
 III.-- De variis attributis Spiritus sancti.
 
 
-[0490] {#pl.219.0490}
+[490] {#pl.219.490}
 Natura propria Spiritus sancti sanctitas est. Tertullianus, II, 933.--Spiritum sanctum sempiternum esse probatur. S. Ambrosius, XVI, 728 .--Spiritum sanctum esse omnipotentem probatur ex Scriptura, ibid., 846 .--Sicut Pater et Filius, ita etiam Spiritus sanctus immaculatus et omnipotens est, ibid., 815 .--Spiritus sanctus sicut Pater et Filius creator est omnium, ibid., 749 , 755 .--Spiritus sanctus bonus est, fons principiumque bonitatis, ibid., 720 et seqq. --Spiritus sanctus unus est, qui efferbuit in prophetis, insufflatus est apostolis, etc., ibid., 717 , 718 .--Spiritus sanctus verus Deus Patri ac Filio aequalis. S. Augustinus, XLII, 788 , 827 , 828 , 927 .--Spiritus sanctus Patri et Filio consubstantialis et coaeternus. id., XXXV, 1826 ; XLII, 928 .--Spiritus sanctus creator cum Patre et Filio, id., XLII, 783 .--Spiritus sanctus est creator. Cassiodorus, LXX, 739 .--Immensus Spiritus sanctus. S. Fulgentius Rusp., LXV, 263 , 786.
 
 ### IV.-- De variis nominibus Spiritus sancti et figuris quibus apparuit.
@@ -63,7 +62,7 @@ Spiritus sancti dona. S. Hilarius, X, 258.--Ea neque emere licet neque vendere, 
 ### VI.-- Errores circa Spiritum sanctum.
 
 
-[0492] {#pl.219.0492}
+[492] {#pl.219.492}
 VI.-- Errores circa Spiritum sanctum.
 Spiritus sancti divinitatem impugnantes refelluntur. S. Zeno, XI, 267, adn. 52 .--Qui divinitatem sancti Spiritus negaverunt, vel Arianorum sunt Judaei, vel Ariani Judaeorum. S. Ambrosius, XVI, 820 ,--Objectio haereticorum contra divinitatem Spiritus sancti ex verbis Amos prophetae de flatu ventorum desumpta, solvitur, ibid., 752 et seqq. --Objectio haereticorum contra divinitatem Spiritus sancti, petita ex verbis Apostoli: ex quo omnia per quem omnia solvitur, ibid., 761 .--Spiritum sanctum conditum blasphemant haeretici. S. Hieronymus XXIII, 369 .--Error circa Spiritum sanctum, id., XXVI, 375 .--Ariani, Eunomiani, Macedoniani, Photiniani, Judaei peccabant in Spiritum sanctum. S. Augustinus, XXXIII, 814 .--Spiritum sanctum quidam haeretici prorsus negant, alii creaturam esse volunt; qui illi sint, id., XXXVIII, 448 ; XLII, 44 .--Quomodo erraverunt circa Spiritum sanctum Sabelliani, Ariani, Manichaei, Cataphryges, Donatistae. XXXV, 2099 ; XLII, 30 .--Spiritum sanctum negabant Sadducaei, id., XXXVIII, 447 .--Spiritum sanctum Patri et Filio aequalem, ejusdemque cum eis substantiae nolebant agnoscere Macedoniani, id., XLII, 797 .--De Spiritu sancto quid senserint Ariani, XLII, 680 , 681 , 736 .--Spiritum sanctum Christo subjectum dicebant ibid., 714 , 716 .--De Spiritu sancto errores Arianorum, Eunomianorum, etc., id., XXXVIII, 448 .--Spiritum sanctum deitatem esse Patris et Filii haeretici quidam opinati sunt, XL, 191 .--Macedonianorum error de Spiritu sancto. S. Leo Magnus, LIV, 206 , 400 .--Eum Ariani et Macedoniani Patre et Filio esse minorem blasphemant. Gennadius, LVIII, 1013 .--Contra errorem Graecorum de processione Spiritus sancti. S. Petrus Damianus. CXLV, 633 .--Quod Graeci non recte dicant S. Spiritum procedere de Patre per Filium per quem sunt omnia, etc., S. Anselmus Cant., CLVIII, 307 .--Fuerunt haeretici, nempe Macedoniani, qui credebant in Patrem, et Filium, sed non admittebant Spiritum sanctum, eum Deum negantes; quos damnavit Ecclesia in concilio Constantinopolitano. S. Bruno Sign, CLXIV, 238 .--Spiritus sancti processionem a Filio Graeci negant et refutantur. Petrus Pictav., CCXI, 914 .
 
@@ -79,7 +78,7 @@ De Spiritu sancto. Taio Caesarang., LXXX, 737 .
 Libellus de processione Spiritus sancti ad Carolum Magnum. Alcuinus, CI, 64 .
 
 
-[0493] {#pl.219.0493}
+[493] {#pl.219.493}
 De Spiritu sancto. Theodulfus Aurel., CV. 239 .--Rabanus Maurus, CXI, 23 .
 Contra Graecorum opposita, de Spiritu sancto. Ratramnus Corb., CXXI, 226 .
 Liber adversus Graecos, de Spiritu sancto. Aeneas Paris., CXXI, 686 .
@@ -90,7 +89,7 @@ Liber de septem donis Spiritus sancti. Drogo Ast., CLXVI, 1553.
 De operibus Spiritus sancti. Rupertus Tuit., CLXVII, 1571 .
 
 
-[0494] {#pl.219.0494}
+[494] {#pl.219.494}
 De processione Spiritus sancti, ibid., CLXIX, 13 et seqq., CLXX, 270 .
 De donis Spiritus sancti libellus. Ernaldus Bonaev., CLXXXIX, 1590.
 De sancto Spiritu, ibid., 1671.

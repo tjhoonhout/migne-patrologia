@@ -1,17 +1,17 @@
 ---
-id: pl.192.5925
-sigla: pl.192.life-of-st-adjutor
+id: pl.192.5925.la
+work: pl.192.5925
 title: "Life of St. Adjutor"
-work: "Life of St. Adjutor"
 creator: "Hugh of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192–1351B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5925.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Life of St. Adjutor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Hugh of Rouen  
 **Series**: PL 192  
 **Columns**: 192–1351B  
-
 [192] {#pl.192.192}
 Vita S. Adjutoris
 VITA SANCTI ADJUTORIS MONACHI TIRONENSIS Auctore HUCONE archiepiscopo Rothomagensi, hujus nominis tertio, ipsi Adjutori coaevo.(Ex ms. codice Tironensi edidit Marten. Anecdot. t. V, col. 1012.)

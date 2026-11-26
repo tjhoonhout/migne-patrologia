@@ -1,17 +1,17 @@
 ---
-id: pg.125.2384
-sigla: pg.125.argument-of-the-first-epistle-of-saint-peter-argumentum-epis
+id: pg.125.2384.grc
+work: pg.125.2384
 title: "Argument of the First Epistle of Saint Peter (Argumentum Epistolae I S. Petri, cum capitulis ejusdem)"
-work: "Argument of the First Epistle of Saint Peter (Argumentum Epistolae I S. Petri, cum capitulis ejusdem)"
 creator: "Theophylact, Archbishop of Bulgaria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 125"
+authority-type: father
+edition: "PG 125"
 columns: "1189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2384.xml)"
 status: current
-anchors: "sigla.reference — {#pg.125.colN}"
+anchors: "migne-column — {#pg.125.colN}"
 ---
 
 # Argument of the First Epistle of Saint Peter (Argumentum Epistolae I S. Petri, cum capitulis ejusdem)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.125.colN}"
 **Author**: Theophylact, Archbishop of Bulgaria  
 **Series**: PG 125  
 **Columns**: 1189  
-
 [1189] {#pg.125.1189}
 
 ### ΘΕΟΦΥΛΑΚΤΟΥ ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΒΟΥΛΓΑΡΙΑΣ ΤΗΣ ΤΟΥ ΑΓΙΟΥ ΠΕΤΡΟΥ ΠΡΩΤΗΣ ΕΠΙΣΤΟΛΗΣ ΕΞΗΓΗΣΙΣ.

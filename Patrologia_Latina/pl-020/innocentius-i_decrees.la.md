@@ -1,25 +1,24 @@
 ---
-id: pl.020.5989
-sigla: pl.20.decrees
+id: pl.020.5989.la
+work: pl.020.5989
 title: "Decrees"
-work: "Decrees"
 creator: "Innocentius I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
-columns: "20–0628C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 20"
+columns: "20–628C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5989.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Decrees
 
 **Author**: Innocentius I  
 **Series**: PL 20  
-**Columns**: 20–0628C  
-
+**Columns**: 20–628C  
 [20] {#pl.20.20}
 Decreta
 DECRETA EX EPISTOLIS S. INNOCENTII I EXCERPTA.(Coll. Concil. Mansi tom. III.)
@@ -31,7 +30,7 @@ In vetusta collectione illa Lucensi, de qua non semel egi, in epitome plurimorum
 ### DE EPISTOLA INNOCENTII PAPAE I EX CONCILIO NICAENO.
 
 
-[0623D] {#pl.20.0623d}
+[623D] {#pl.20.623d}
 DE EPISTOLA INNOCENTII PAPAE I EX CONCILIO NICAENO.
 I. Qui se absciderit non ingrediatur in clero.
 II. Gentilis qui conversus fuerit et baptizatus, non tacito promoveatur in clero.
@@ -40,14 +39,14 @@ IV. Episcopus ab omnibus episcopis ordinetur, vel a tribus cum metropolitani con
 V. Episcopus alterius episcopi clericum non accipiat, vel excommunicatum. Duas vices in annum concilia fiant propter diversorum querimonia.
 
 
-[0624C] {#pl.20.0624c}
+[624C] {#pl.20.624c}
 VI. Alexandrinus et Romanus papae primatum habeant.
 VII. Plurimorum episcoporum consensu, maxime metropolitani consensu eligantur presbyteri (forte tamen scriptum est episcopi ).
 VIII. Hierosolymitanus episcopus primatum habeat, salvo privilegio metropolitani.
 IX. Cathari, id est Novatiani conversi clerici recipiantur in clero. Episcopus vero in presbyterii locum recipiatur.
 
 
-[0624D] {#pl.20.0624d}
+[624D] {#pl.20.624d}
 X. In una civitate duo episcopi non sint.
 XI. Si post ordinationem sacerdotii detectus fuerit, deponatur; simili modo est de lapsis.
 XII. Lapsi sine tormentis septem annos poenitentiam agant.
@@ -55,7 +54,7 @@ XIII. Post militiam si conversus fuerit, et iterum militaverit, XIII annos poeni
 XIV. Si in necessitate acceperit communionem, supervixerit, teneat poenitentiam.
 
 
-[0625A] {#pl.20.0625a}
+[625A] {#pl.20.625a}
 XV. Catechumeni si lapsi fuerint, tres annos poenitentiam agant.
 XVI. Episcopus, vel reliqui ordines de civitate in civitatem non abeant.
 XVII. Vagus clericus non recipiatur ab alio in communionem.
@@ -63,7 +62,7 @@ XVIII. Alienum clericum nullus promoveat in honore.
 XIX. Clerici nec usura, nec renovo dent ( sic ).
 
 
-[0625B] {#pl.20.0625b}
+[625B] {#pl.20.625b}
 XX. Diaconi presbyteris non praeferantur, vel sedeant, nec illi presbyteris Eucharistiam tradant; absentibus vero illis dividant.
 XXI. Paulianeste baptizentur ( sic ).
 XXII. Diaconessas inter laicae habeantur ( sic ).
@@ -74,20 +73,20 @@ DISSSERTATIO In sequentem Epitomen epistolae Innocentii.
 Novas Innocentii I epistolas, quamvis nullas habeo promendas, non abs re tamen puto cum lectoribus meis communicari oportere ea quae breviarium nostrum canonum in ms. codice Lucensi annorum nongentorum exhibet. Exstant in eo canones e nonnullis Innocentii epistolis expressi, et in epitomen redacti. In ea vero quae ex epistola ad Exsuperium exprimitur epitome deest canon 3, de iis, qui post baptismum magistratum agentes, in causa sanguinis sententiam tulerunt. Cujus omissionis nullam aliam rationem excogitare possum, nisi quod Pontifex ea in re nihil judicat decernendum. Qui succedit canon 4, qui in nostra epitome est 3, male expressus est; neque enim communione privantur uxorati, si adulteraverint, sed innocens ab adultero segregatur. Caetera cum epistola congruunt. Non est negligendum additamentum illud de Lamentationibus Jeremiae, quod ab uno nostro manuscripto suppeditatur, nec in editis legitur.
 
 
-[0625C] {#pl.20.0625c}
+[625C] {#pl.20.625c}
 Post hanc epitomen altera succedit epistola Innocentii ad episcopos Toletanos. Nonnulla plane in ea digna sunt animadversione. Primo enim in nostro breviario perinde ac in omnibus antiquis codicibus, teste Harduino, legitur Tolosanos, non Toletanos.
 
 
-[0625D] {#pl.20.0625d}
+[625D] {#pl.20.625d}
 Sequitur epistolae Innocentii ad Victricium ( Victorium habet codex noster) synopsis, in qua omnia plana sunt, et cum editis congruunt, unam si excipias canonis 3 partem secundam, in qua edita quidem epistola audiendas statuit causas ecclesiasticorum in suis singulas provinciis, sine praejudicio tamen appellationis ad Romanam ecclesiam, vel nisi causae gravitas ad sedem apostolicam judicium referat. Haec edita. Codex vero ms. non ita, sed: Romani clerici ad alios episcopos non audeant dicere causas suas. Longe profecto haec duo inter se distant, ut ex altero et altero codice petita videantur. Verum ea quae in editis leguntur Innocentii I papae esse nemo jure ambiget, cum a Nicolao I in gemina epistola in concilio Romano VII, apud Labeum, tom. X, legenda, tamquam ex Innocentio laudentur. Cum vero nec ex epistola ad Victricium accepisse se illa scribat Nicolaus, nec breviator noster usque adeo semper in sensu canonum reddendo sit felix, alterutrum consequi necesse est; vel canon iste, prout in editis, ex alia quadam epistola Innocentii cum hac ejus ad Victricium male assutus est, uti aliis veterum Pontificum epistolis accidisse constat: vel anonymus noster Pontificis mentem minime est assecutus.
 
 
-[0626A] {#pl.20.0626a}
+[626A] {#pl.20.626a}
 In epitome canonis 8, edicitur de monachis in clero non admittendis; id vero non mandat Innocentius, sed monet, ne ad altiorem gradum promoti modestiam, et virtutes reliquas quas in monasterio coluerant, abjiciant. Quare breviatoris nostri oscitantia castiganda est.
 Epistolae Innocentii ad Decentium synopsis plane barbara est, sed ejus primum caput veterem quemdam liturgicum ritum exprimit, quem edita non tangunt, quamvis in sensu cum editis congruit. Vetat Pontifex canone 1, ne pax ante finem detur. Id vero anonymus noster ita expressit, Ordo missae ad pacem dare post quartam orationem. Quartae orationis nomine designari hic censeo illam quam ordo Romanus vetus apud Mabillonium Musaei Ital. tom. II orationem ad complendum appellat. In missa enim oratio prior ea erat quae ante Apostolum, id est ante epistolam legebatur. Succedebat altera super oblata. Dein oratio Dominica tertia loco erat; quarta tandem oratio ad complendum habebatur. En ergo breviator noster cum Innocentio conciliatus.
 
 
-[0626B] {#pl.20.0626b}
+[626B] {#pl.20.626b}
 Canon hujus epistolae quintus cur in duos sectus sit, cum praesertim ambo illi in unum et idem redeant, non aliam assignarem rationem, nisi breviatoris nostri oscitantiam. Reliqua plana sunt.
 Postrema omnium legitur epitome litterarum Innocentii ad Aurelium (utique Carthaginiensem) episcopum. Exstat in collectione Labbeana num. 12, Innocentii ad Aurelium epistola, ad quam ea referri possunt, quae in hac synopsi habentur.
 
@@ -95,7 +94,7 @@ Postrema omnium legitur epitome litterarum Innocentii ad Aurelium (utique Cartha
 I. EX EPISTOLA INNOCENTII AD EXSUPERIUM.
 
 
-[0626C] {#pl.20.0626c}
+[626C] {#pl.20.626c}
 I. Presbyter et diaconus incontinentes deponantur.
 II. Qui continentes sunt omni tempore viaticum accipiant, et communionem per misericordiam.
 III. Uxorati si adulteraverint excommunicentur.
@@ -104,7 +103,7 @@ V. Qui dimiserit uxorem, et aliam duxerit, excommunicetur; similiter et mulier.
 VI. Libri qui recipiendi sunt:
 
 
-[0626D] {#pl.20.0626d}
+[626D] {#pl.20.626d}
 Moysi lib. V: Genesis, Exodus, Leviticus, Deuteronomium; Jesu Nave I; Judicum I; Regum IV; Ruth I; Prophetarum XVI; Salomonis V; Psalterium I; Job. I; Tobiae I; Esther I; Judith I; Machabaeorum II; Esdrae II; Chenib, id est Lamentationes Jeremiae. Paralipomenon II; Novi Testamenti; Evangelia IV; Pauli apostoli XIV; Joannis IV; Petri II; Jacobi I; Actus Apostolorum, Apocalypsis Joannis.
 
 ### II. EX EPISTOLA INNOCENTII AD UNIVERSOS EPISCOPOS IN TOLOSA.
@@ -114,14 +113,14 @@ Episcopus in aliena ecclesia episcopos non ordinet. Hispanos detrahet de militia
 ### III. INNOCENTII AD VICTORIUM EPISCOPUM.
 
 
-[0627A] {#pl.20.0627a}
+[627A] {#pl.20.627a}
 III. INNOCENTII AD VICTORIUM EPISCOPUM.
 I. Sine metropolitani consensu episcopus non ordinetur.
 II. Qui cingulum militiae saecularis habuit ad clericatus officium non veniat.
 III. Inter clericos episcopus audiat. Romani clerici ad alios episcopos non audeant dicere causas suas.
 
 
-[0627B] {#pl.20.0627b}
+[627B] {#pl.20.627b}
 IV. Mulierem viduam clericus non ducat uxorem.
 V. Alienum clericum nullus suscipiat.
 VI. Novatiani vel Montenses per manus impositionem suscipiantur. Qui de nostris ad illos fuerunt, et revocantur, longe poeniteant.
@@ -130,7 +129,7 @@ VIII. Monachus in clero non veniat, nec uxorem accipiat.
 IX. Curiales clerici non ordinentur.
 
 
-[0627C] {#pl.20.0627c}
+[627C] {#pl.20.627c}
 X. Velata si erraverit non accipiat poenitentiam.
 XI. Consecratae Domino non velatae si nupserint poeniteant.
 
@@ -142,11 +141,11 @@ II. Qui ante baptismum uxorem habuit, et post baptismum aliam duxerit, bigamus e
 ### V. INNOCENTII AD DECENTIUM.
 
 
-[0627D] {#pl.20.0627d}
+[627D] {#pl.20.627d}
 V. INNOCENTII AD DECENTIUM.
 
 
-[0628A] {#pl.20.0628a}
+[628A] {#pl.20.628a}
 I. Ordo missae ad pacem dare post quartam orationem.
 II. Nomina recitentur post commendationem offerentium.
 III. Non consignent infantes presbyteri nisi episcopi.
@@ -155,7 +154,7 @@ V. Teneant presbyteri missam in urbe praesente episcopo.
 VI. Sine jussu episcopi presbyter missae teneat, in urbe praesente episcopo.
 
 
-[0628B] {#pl.20.0628b}
+[628B] {#pl.20.628b}
 VII. Sine jussu episcopi vel alii manum ponant inergumeno.
 VIII. Omnes poenitentes V feria de pascha reconcilientur.
 IX. Presbytero liceat visitare infirmum, et ungere chrisma, poenitentem aegrotum non liceat ungere de chrisma.
@@ -164,7 +163,7 @@ IX. Presbytero liceat visitare infirmum, et ungere chrisma, poenitentem aegrotum
 VI. INNOCENTII AD AURELIUM EPISCOPUM.
 
 
-[0628C] {#pl.20.0628c}
+[628C] {#pl.20.628c}
 Facile non imponatur manus Episcopo, ex laico non ordinetur.
 
 ### OBSERVATIO PHILLIPPI LABBEI S. J.

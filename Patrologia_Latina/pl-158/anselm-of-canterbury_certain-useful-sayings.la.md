@@ -1,17 +1,17 @@
 ---
-id: pl.158.460
-sigla: pl.158.certain-useful-sayings
+id: pl.158.460.la
+work: pl.158.460
 title: "Certain Useful Sayings"
-work: "Certain Useful Sayings"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/460.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Certain Useful Sayings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Quaedam dicta utilia
 309-310 QUAEDAM DICTA UTILIA
@@ -63,5 +62,5 @@ Magister Anselmus super versum illum: Decebat enim eum per quem omnia et ex quo 
 Deus omnipotens si nullam penitus creaturam fecisset, in seipso plene beatus esse potuit, quippe nullo indigens, sed sibimet usquequaque sufficiens. Volens autem ea summa bonitate creaturam beatificari, quod ipsius tantum cognitione et amore futurum erat, angelicas creaturas fecit a quibus laudaretur, non ut ei de laude eorum aliquid accresceret, sed ipsis. Porro eadem bonitate, ut laus imperfecta non esset, corpoream creaturam condidit ac beatificare voluit. Hac de causa spiritum rationalem corpori indidit, qualiter bene regendo ipsum, simul cum corpore in Deo beatificaretur; et ita laus Dei ab omni creatura plena esset. Inde est quod omnia laudare Deum dicuntur, dum rationales creaturae, angeli scilicet et homines, miram Dei potentiam et bonitatem tam in se, quam in caeteris creaturis nitantur et laudant. Sic ergo Apostolus ait: Propter eum omnia , scilicet laudandum et glorificandum, et per eum omnia nihil , scilicet superflue. Quod si verum est, imo quia verum est, hominem ad gloriam duci necesse est: quae cum necessitas non aliunde quam ex maxima Dei, quam praediximus, bonitate descendit, homo a peccato suo perditus est. Ergo ad gloriam non ducitur, ergo ipse non laudat; consequenter igitur corporea creatura non laudat; otiose igitur facta est. Quod si ita est, ergo nec ipsi angeli plene laudant, cum numerus eorum sit diminutus. Ut autem haec omnia inconvenientia ab ipso quo procedunt fonte supprimamus hominem perditum ad gloriam duci constituamus, cujus gloriosae salvationis ordinem, ipso auctore adjuvante, videamus. Deus hominem ipsum sic in medio condidit, ut si obediens ei existeret, paracta obedientia, sine interposita morte de mortali immortalis fieret, sin autem de mortali in mortem praecipitaretur. Persuasus ergo a diabolo, juxta terribilem Dei comminationem de mortali mortuus factus est, et juste a diabolo possessus cui sponte consenserat. Voluit tamen eum Deus requirere, quia licet sponte, aliena tamen cecidit persuasione. Diabolus vero requiri non debuit, quia in naturae suae firmitate per se ipsum, nulla extrinsecus persuasione cecidit. Oportuit ergo ut auctorem salutis haberet, per quem justa ratione ad Deum rediret. Videamus ergo quis ille auctor esse potuerit. Si Deus simpliciter esset, poterat quidem diabolum vincere, hominem eripere; sed haec sola jam esset potentia, non ratio justitiae, si diabolo, qui mortis habebat imperium, sicut ait Apostolus, quamvis rem alienam injuste invasisset, tamen sponte assentientem juste obtinenti hominem sic subditum auferret. Si homo simplex esset, quomodo in natura corrupta resisteret, qui in meliori statu positus, tam facile succubuit? Hic notandum est quia gratia Dei vim non infert libero arbitrio. Rursus, si hanc pugnam angelus insumeret, quare propterea diabolus victus etiam hominem amitteret, ratio non esset. Sed nec angelus in homine hoc poterat, quia si in sua simplici et forti natura infirmus inventus est, multo magis infirmae huic naturae, humanae videlicet, admistus debilis inveniretur. Oportet ergo ut auctor ille salutis Deus in homine sit, qui ex hoc quod Deus est, possit; ex hoc quod homo, debeat congruo multum ordine; ut sicut diabolus mala fraude primum rem invasit alienam, ita Deus bona, ut ita dicamus, fraude rem suam efficeret per gratiam: et sicut homo ille propria libertate succubuit, ita homo iste ex arbitrii libertate diabolo resisteret: quem et pati oportuit, ut diabolus in eo peccaret in quo culpam non reperit illum puniendo. Hunc quippe, sicut et caeteros, omni genere tentationis aggressus est, blandis primum, ut draco, deinde asperis, ut leo: ad ultimum occidit; et sic justissime omne suum in homines dominium perdidit, dum se ultra licitum extendit. Unde adhuc lex communis habet, ut debitum perdat qui plus quam debitum exigit. Sicut ergo in ipsum qui ei non consensit, jus amisit, ita in omnes filios ejus qui ejus innocentiam imitantur. Nunc vero iste in morte remanere non debuit, quia hoc modo nec sibi nec alteri profuisset. Per passionem ergo consummandus erat, ut ita suos sequaces consummaret; et hoc est quod Apostolus ait: Decebat , etc. Singulos passus nota. Decebat multos filios in gloriam adducere eum , scilicet Patrem, propter quem , scilicet laudandum et glorificandum, facta sunt omnia; et hoc dando auctorem salutis, scilicet Christum, et hunc dando passioni, et sic consummando. Quem ordinem si diligenter attendis, videbis hominem debuisse salvari, etiamsi nullus angelus cecidisset.
 
 
-[158] {#pl.158.158}
+[158] {#pl.158.158.2}
 Le dernier éditeur de S. Anselme a publié dans l' appendice (p. 545-547), un petit recueil de quelques sentences tirées de ses écrits, et intitulées Quaedam dicta utilia , etc. C' est, suivant toute apparence, le même recueil qui, dans un manuscrit de Thomas Digbey (Bib. Angl. ms. par. I, n. 1759), porte pour titre Sententiae Anselmi . Il est marqué dans ce qu' on en a imprimé que ce fut un copiste qui le recueillit des discours qu' Anselme faisait de vive voix, Ce copiste au reste pourrait fort bien être Alexandre, d' abord moine du Bec, puis de Cantorbéry, à qui Wion et Possevin attribuent un semblable recueil. Après tout, la dernière partie de ce qu' on en trouve dans l' appendice n' est autre chose mot pour mot que la dernière des homélies de saint Anselme sur un endroit de l' Eprître aux Hébreux, de sorte qu' on pourrait réunir ce petit recueil aux ouvrages sincères de notre saint, puisqu' il ne contient que ses propres paroles.

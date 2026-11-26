@@ -1,17 +1,17 @@
 ---
-id: pl.064.1008
-sigla: pl.64.on-two-unpublished-short-works
+id: pl.064.1008.la
+work: pl.064.1008
 title: "On Two Unpublished Short Works"
-work: "On Two Unpublished Short Works"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1008.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # On Two Unpublished Short Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Uncertain author  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 De opusculis duobus ineditis
 DE BOETII OPUSCULIS DUOBUS INEDITIS ET DE COMMENTARIO AD NONNULLA BOETII CARMINA.
@@ -38,5 +37,5 @@ Age vero nobilis, et fortasse unicus, qui haec duo opuscula conservat codex, pag
 Insuper scrutanti mihi Boetianos, ut dixi, codices mentem prae caeteris pervetustus quidam defixit, saeculo ferme X scriptus, codex de Philosophiae Consolatione, non tam ob egregia et vetera ad id opus scholia notabilis (nam haec saepenumero in mss. occurrunt) quam ob prolixum quemdam et doctum ad aliquot Boetiani operis carmina commentarium, Bovoni antistiti missum, typorumque luce, ut mea fert opinio, plane dignum. Tres autem fuerunt saeculo decimo Bovones abbates monasterii novae Corbeiae ad Visurgim flumen in Saxiona, ut Mabillonius in Actis sanctorum Benedictinorum t. VII, p. 706, diligenter narrat. Jam secundi Bovonis tempore floruit Brunus in nova Corbeia monachus. Quia vero commentarius, de quo loquimur, Bovoni ab auctore B. inscribitur, valde suspicor Brunum esse commentarii parentem, Bovonem autem evasisse deinde episcopum. Praeterea, quod in commentario mentio fit barbaricarum incursionum, id apprime aetati illi convenit. Namque apud praedictum Mabillonium t. VI, p. 489, Adamus Bremensis tractum quemdam historiae (quae jam intercidit) recitat auctore Bovone Corbeiensi abbate, qui de rebus sui temporis scribens, sic aiebat: Cum modernis temporibus gravis barbarorum irruptio in omni pene Francorum regno debaccharetur.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 Hunc commentarium infra in appendice dabimus. [EDIT.]

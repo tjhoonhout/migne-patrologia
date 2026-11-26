@@ -1,17 +1,17 @@
 ---
-id: pl.188.5916
-sigla: pl.188.letters
+id: pl.188.5916.la
+work: pl.188.5916
 title: "Letters"
-work: "Letters"
 creator: "Hugh Metellus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1276A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5916.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Hugh Metellus  
 **Series**: PL 188  
 **Columns**: 188–1276A  
-
 [188] {#pl.188.188}
 Epistolae
 HUGONIS METELLI EPISTOLAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.066.6273
-sigla: pl.66.notice-on-laurentius-archbishop-of-milan
+id: pl.066.6273.la
+work: pl.066.6273
 title: "Notice on Laurentius, Archbishop of Milan"
-work: "Notice on Laurentius, Archbishop of Milan"
 creator: "Marguerin de La Bigne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 66"
+authority-type: father
+edition: "PL 66"
 columns: "66"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6273.xml)"
 status: current
-anchors: "sigla.reference — {#pl.66.colN}"
+anchors: "migne-column — {#pl.66.colN}"
 ---
 
 # Notice on Laurentius, Archbishop of Milan
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.66.colN}"
 **Author**: Marguerin de La Bigne  
 **Series**: PL 66  
 **Columns**: 66  
-
 [66] {#pl.66.66}
 Notitia
 Notitia Margarini de la Bigne.

@@ -1,0 +1,30 @@
+---
+id: pg.005.58.la
+work: pg.005.58
+title: "Preface of Isaac Vossius (Isaaci Vossii Praefatio)"
+creator: "Isaac Vossius"
+language: la
+original-language: yes
+authority-type: father
+edition: "PG 5"
+columns: "32–34"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/58.xml)"
+status: current
+anchors: "migne-column — {#pg.5.colN}"
+---
+
+# Preface of Isaac Vossius (Isaaci Vossii Praefatio)
+
+**Author**: Isaac Vossius  
+**Series**: PG 5  
+**Columns**: 32–34  
+[32] {#pg.5.32}
+
+### ISAACI VOSSII PRÆFATIO IN EPISTOLAS S. IGNATII Quas primus in lucem extulit Amstelodami, anno 1646, in-4, ex codice ms. bibliothecæ Medicæ.
+Ita est, lector humanissime, quod et tu et ego sæpius animadvertimus; omnia illa, quæ vel natura effinxerit, vel arte sint fabricata, illam habent conditionem, ut quæ in genere suo sint perfectiora, quanto diutius et attentius contemplemur, tanto pulchra magis et artificiosa, intuentium oculis sese offerant. Simile quid mihi evenit in Ignatio, cujus nunquam Epistolas relegi, quin semper aliquid novi, quo magis sese mihi probarent, in iis deprehenderim : quoties, inquam, illas in manus resumpsi, toties aliquid apparuit, unde genuinum potuerim agnoscere scriptorem; nunc elegans illa simplicitas, et sæculo quo vixit convenientissima, nunc rerum et verborum passim et ubique congruentia ac veritas; nunc zelus et martyrii fervor, qui cum alibi, tum maxime in Epistola ad Romanos elucet; omnia denique auctorem suum testabantur. Quo magis miror fuisse, qui non tantum negarent epistolas has esse Ignatii sed nec dubitarent affirmare illum nullas omnino scripsisse. Non alio id argumento persuadere conabantur, quam eo quod dicerent neminem veterum, ante Eusebium, earum meminisse. Nam sententias quæ apud Irenæum et Origenem exstarent, eas ore pronuntiasse, non autem ex epistolis ejus esse petitas : non attenderunt viri doctissimi ad eum Origenis locum, qui exstat homil. vi in Lucam : Unde eleganter in cujusdam martyris epistola reperi, Ignatium dico episcopum Antiochiæ, post Petrum secundum; qui in persecutione Romæ pugnavit ad bestias : « Principem sæculi hujus latuit virginitas Mariæ, » etc. Sed ad antiquiora veniamus, quo magis appareat antiquitas et veritas Ignatii nostri, et error eorum qui contrarium statuunt. Primus itaque qui earum meminerit is est Polycarpus martyr in Epistola ad Philippenses; cujus verba hæc sunt; Τὰς ἐπιστολὰς Ἰγνατίου τὰς πεμφθείσας ἡμῖν ὑπ' αὐτοῦ, καὶ ἄλλας ὅσας εἴχομεν παρ' ἡμῖν, ἐπέμψαμεν ὑμῖν, καθὼς ἐνετείλασθε, αἵτινες ὑποτεταγμέναι εἰσὶ τῇ ἐπιστολῇ ταύτῃ, ἐξ ὧν μεγάλα ὠφεληθῆναι δυνήσεσθε. Περιέχουσι γὰρ πίστιν καὶ ὑπομονὴν, καὶ πᾶσαν οἰκοδομὴν τὴν εἰς τὸν Κύριον ἡμῶν ἀνήκουσαν. Nemo jam possit dubitare quin Polycarpus iste Ignatii habuerit epistolas, cui etiam unam ex illis septem inscripsit, quod ipse 32A testatur, cum ait: Ἐγράψατέ μοι καὶ ὑμεῖς, καὶ Ἰγνάτιος. Supervixit autem Ignatio Polycarpus annis plus minus sexaginta. Hic jam, rogo, quænam veri est similitudo ut, Polycarpo vivente, veræ istæ Ignatii epistolæ fuerint suppressæ, et aliæ suppositæ? Numquid eas perdidit Polycarpus, ut opus fuerit alias excogitare? Non puto quemquam ita fore ridiculum, ut talia probet. Jam pergo : Si Polycarpus eas habuerit, utique easdem habuit Irenæus, ejus discipulus, qui illas citavit. Irenæum excipit Origenes, cujus jam verba vidimus. Nemo autem, puto, sit, qui existimet diversas fuisse Ignatii epistolas quibus usus est Origenes, ab illis quas citat Eusebius. Eusebium sequuntur Athanasius, Hieronymus, Chrysostomus, Theodoretus, Antiochenus, Damascenus, Photius, et innumeri alii; 32B qui omnes usi sunt testimonio Ignatii, et ita quidem, ut nunquam a quoquam inter apocryphos sit relatus : quod tamen ne novi quidem Fœderis libri effugere omnes potuerunt. Cum itaque hic non interruptam habeamus seriem eorum, qui has epistolas approbaverunt : non video quo argumento opinionem suam confirmare possint, qui aliud sentiunt. Lectæ sunt hactenus Ignatii epistolæ, prout ab interpolatore fuerant corruptæ : et tamen non defuere, qui judicii acrimonia etiam verum in illis deprehendere potuerint. Ostendit hoc satis superque vir summus Andreas Rivetus. Veras jam exhibeo et genuinas, et testimoniis antiquorum ubique congruentes; eo jam confugiunt, ut negent martyrem illum epistolas scripsisse. Sed fruantur illi opinione sua, certus sum paucos omnino fore qui cum ipsis sentiant, qui vero id cum ratione faciat, neminem.
+Quod autem pura germanaque jam legere possis scripta hæc Ignatiana, benevole lector, bibliothecæ Medicæ debes: debes serenissimo principi Ferdinando II, magno Etruriæ duci, cujus incredibili erga studia amore, inclytæ ejus bibliothecæ mihi contigit usura, et per hanc Ignatianus ille, quem damus, Thesaurus. Utinam vero sic alii quoque principes animati forent, nec plerique avari adeo iis pretium statuerent, quasi aliquid suis de opibus detraheretur, si libri publice potius utiles forent quam
+
+
+[34] {#pg.5.34}
+blattis et tineis absumendi relinqueretur; hi enim, non suæ quidquam gloriæ adimerent, si serenissimi principis exemplum æmularentur. Atque hic ejus ardor magis eluxit, postquam, ut mihi relatum est, Laurentianæ suæ præfecit Joannem Baptistam Donium, virum nobilem, dignissimum Petri Victorii successorem, nec ipsum modo litteratissimum, sed ea præditum prudentia, ut nemo judicio majori ad ea sacraria sit admissurus quemquam. Post tantum imperitanti principem, majori etiam dignissimum, tacere non debeo beneficia viri summi Paganini Gaudentii, qui favore suo, eo me apud principem suum loco collocavit, ut quam diutissime bibliotheca hac bono, et meo, et publico, frui liceret. Sed de ejus erga me viri meritis, dabitur, spero, commodius posthac loquendi tempus. Nunc hæc attingere satis putavi, ut, licet me debitis non absolvam, beneficiis tamen non videar indignus. Nec video cur ulterius te detineam, lector. Occurrunt animo et alia, nec ab instituto aliena: sed aliis iis dabitur convenientior locus. Vale igitur, pluraque in dies a me exspecta.

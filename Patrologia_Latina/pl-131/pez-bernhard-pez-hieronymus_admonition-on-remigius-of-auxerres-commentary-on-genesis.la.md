@@ -1,17 +1,17 @@
 ---
-id: pl.131.7660
-sigla: pl.131.admonition-on-remigius-of-auxerres-commentary-on-genesis
+id: pl.131.7660.la
+work: pl.131.7660
 title: "Admonition on Remigius of Auxerre's Commentary on Genesis"
-work: "Admonition on Remigius of Auxerre's Commentary on Genesis"
 creator: "Pez, Bernhard; Pez, Hieronymus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7660.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Admonition on Remigius of Auxerre's Commentary on Genesis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Pez, Bernhard; Pez, Hieronymus  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Monitum
 MONITUM IN OPUS SUBSEQUENS.(Apud Pez., Thesaurus Anecdot. novissimus.)

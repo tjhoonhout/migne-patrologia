@@ -1,25 +1,24 @@
 ---
-id: pl.003.3681
-sigla: pl.3.acts
+id: pl.003.3681.la
+work: pl.003.3681
 title: "Acts"
-work: "Acts"
 creator: "Concilium Carthaginense"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
-columns: "3–0862A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 3"
+columns: "3–862A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3681.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Acts
 
 **Author**: Concilium Carthaginense  
 **Series**: PL 3  
-**Columns**: 3–0862A  
-
+**Columns**: 3–862A  
 [3] {#pl.3.3}
 Acta
 CONCILIA CARTHAGINENSIA TEMPORE CORNELII I PAPAE IN CAUSA LAPSORUM SUB S. CYPRIANO CELEBRATA.
@@ -31,12 +30,12 @@ Carthaginense concilium hoc habitum est Carthagine post Pascha, anno Domini 254 
 ### ANNO DOMINI CCLII. CONCILIUM CARTHAGINENSE SUB CYPRIANO SECUNDUM IN CAUSA SCHISMATICORUM FELICISSIMI ET NOVATIANI.(Ex collect. Concil. edit. Mansi. t. I.)
 
 
-[0850C] {#pl.3.0850c}
+[850C] {#pl.3.850c}
 2 ANNO DOMINI CCLII. CONCILIUM CARTHAGINENSE SUB CYPRIANO SECUNDUM IN CAUSA SCHISMATICORUM FELICISSIMI ET NOVATIANI.(Ex collect. Concil. edit. Mansi. t. I.)
 Hoc concilium anno Domini 255. Idibus Maii Carthagine in Africa celebratum est, in causa duorum schismaticorum, Felicissimi nimirum, et Novatiani, quorum ille omnes omnino lapsos absque poenitentia mox suscipi debere pertinaciter defendebat. Novatianus vero in alterum extremum nimis declinans, neminem eorum qui lapsi essent in Ecclesiam recipiendum esse non minore pertinacia asserebat. Ad hanc ergo controversiam determinandam, auctoritate Cypriani episcopi, quadraginta duo episcopi Africanae Ecclesiae congregantur, qui, media via incedentes, definiverunt lapsis reditum ad Ecclesiam postulantibus, pacem et reconciliationem concedendam esse, si impositam sibi poenitentiam adimplevissent: idque ordinarie observari constituerunt, nisi vel vitae extremae periculum imminens, vel instans tyrannorum persecutio, quam futuram esse Spiritus sanctus Cypriano revelaverat, poenitentiarum injunctarum, aut etiam injungendarum, indulgentiam, relaxationem et dispensationem postularet. Privatus, veterator haereticus, ut causam suam ageret, ad hanc synodum ipse cum suis introire tentavit quidem, sed quia antea saepe damnatus fuisset, repulsus est: qua de causa ille, sociis quibusdam collectis, Fortunatum quemdam profugum et abstentum, adversus Cyprianum, pseudo-episcopum creat, et postea statim per Felicissimum, et magnam schismaticorum catervam ad Cornelium papam ablegatam, ut schismatis et haerseos suspicionem averterent, apostolicae Sedis communionem sollicite admodum appetunt. Verum cum Romam adnavigassent, et a pontifice Cornelio aliquoties audiri et recipi postulassent, eique contra Cyprianum querelas offerre tentassent, ab eoadem protinus rejecti sunt: quippe qui per litteras a Cypriano scriptas, hos schismatis atque haereseos auctores et propugnatores, profugos et absentes, jam satis cognovisset. Vide Baronium anno 255, num. 5, sequentibus. Synodica epistola ad Cornelium transmissa exstat apud Cyprianum, inter suas 54, quam huc transtulimus commode.
 
 
-[0852B] {#pl.3.0852b}
+[852B] {#pl.3.852b}
 CARTHAGINENSIS, CYPRIANI. ( Ex libello synodico. ) 3
 Συνόδος θεία καὶ ἱερὰ τοπικὴ, καὶ Καρθαγένη τῆ Νεαπόλει τῆς Ἀφρικῆς καλουμένη, συναθροισθεῖσα ὑπὸ τοῦ ἱερομάρτυρος Κυπριανοῦ, γενομένου αὐτῆς ἐπισκόπου, καὶ ἑτέρων ὀγδοήκοντα τεσσάρων ἐπισκόπων,ἀπομηρύξασα Ναύατον, ὡς τὴν μετανοίαν τοῖς πταίουσι κλεῖοντα.
 Synodus divina et sacra provincialis, Carthagine, nova Africae civitate dicta, collecta a sacro martyre Cypriano, qui ejus erat episcopus, aliisque octoginta quatuor episcopis: quae Novatum, utpote poenitentiam lapsis negantem, abdicavit.
@@ -45,118 +44,118 @@ Synodus divina et sacra provincialis, Carthagine, nova Africae civitate dicta, c
 4 EPISTOLA SYNODICA S. CYPRIANI, CARTHAGINENSIS EPISCOPI, ET COLLEGARUM AD S. CORNELIUM PAPAM DE LAPSIS.
 
 
-[0851B] {#pl.3.0851b}
+[851B] {#pl.3.851b}
 ARGUMENTUM.-- Persecutionem imminentem crebris ostensionibus a Deo praemonstrari: ideoque se iis, qui poenitentiam agere non destiterunt, pacem non differendam censuisse Cornelio episcopi Afri exponunt.
 
 
-[0851C] {#pl.3.0851c}
+[851C] {#pl.3.851c}
 Cyprianus, Liberalis, Caldonius, Nicomedes, Caecilius, Junius 5 , Marrutius 6 , Felix, Successus, Faustinus, Fortunatus, Victor, Saturninus, alius Saturninus, Rogatianus, Tertullus, Lucianus, Eutyches, Amplus, Sattius, Secundinus, alius Saturninus, Aurelius, Priscus, Herculanus, Victoricus, Quintus, Honoratus, Montanus, Hortensianus, Verianus, Iambus, Donatus, Pompeius 7 , Polycarpus, Demetrius, alius Donatus, Privatianus, alius Fortunatus, Rogatus et Monulus 8 Cornelio fratri salutem.
 
 
-[0852C] {#pl.3.0852c}
+[852C] {#pl.3.852c}
 9 I. Statueramus quidem pridem 10 , frater charissime, participato invicem nobiscum consilio, ut qui in persecutionis infestatione supplantati ab adversario et lapsi fuissent, et sacrificiis se illicitis maculassent, agerent diu poenitentiam plenam, et si periculum infirmitatis urgeret, pacem sub ictu mortis 11 acciperent. Nec enim fas erat 12 aut permittebat paterna pietas et divina clementia, Ecclesiam pulsantibus cludi 13 , et dolentibus ac deprecantibus spei salutaris subsidium denegari, ut de saeculo recedentes sine communicatione et pace ad Dominum dimitterentur; 14 quando permiserit ipse 15 et legem dederit 16 , ut ligata in terris, et iu coelis ligata essent (Matt. XVI, 19) , solvi autem possent illic, quae prius in Ecclesia solverentur. Sed enim 17 cum videamus diem rursus alterius infestationis appropinquare coepisse, et crebris atque assiduis ostentionibus admoneamur, ut ad certamen quod nobis hostis indicit 18 , armati et parati simus; plebem etiam nobis de divina dignatione commissam exhortationibus nostris paremus 19 , et omnes omnino milites Christi, qui arma desiderant, et praelium flagitant, intra castra dominica 20 colligamus: necessitate cogente censuimus, eis qui de Ecclesia Domini non recesserunt, et poenitentiam 21 agere et lamentari ac Dominum deprecari a primo lapsus sui die non destiterunt, pacem dandam esse; et eos ad praelium, quod imminet, armari et instrui oportere.
 
 
-[0855B] {#pl.3.0855b}
+[855B] {#pl.3.855b}
 II. Obtemperandum est namque ostensionibus atque admonitionibus justis, ut a pastoribus oves in periculo 22 non deserantur; sed grex omnis in unum congregetur, et exercitus Domini ad certamen militiae coelestis armetur. Merito enim trahebatur dolentium poenitentia tempore longiore, ut infirmis in exitu subveniretur, quamdiu quies et tranquillitas aderat, quae differre diu plangentium lacrymas, et subvenire sero morientibus in infirmitate pateretur. At vero nunc non infirmis, sed fortibus pax necessaria est: nec morientibus, sed viventibus communicatio a nobis danda est: ut quos excitamus et hortamur ad praelium, non inermes et nudos relinquamus, sed protectione sanguinis et corporis Christi muniamus 23 : et cum ad hoc fiat Eucharistia, ut possit accipientibus esse tutela; quos tutos esse contra adversarium volumus 24 , munimento dominicae saturitatis armemus. Nam quomodo docemus aut provocamus eos in confessione nominis sanguinem suum fundere, si eis militaturis Christi sanguinem denegamus? aut quomodo ad martyrii poculum idoneos facimus, si non eos prius ad bibendum in Ecclesia poculum Domini jure communicationis admittimus?
 
 
-[0856B] {#pl.3.0856b}
+[856B] {#pl.3.856b}
 III. Interesse debet, frater charissime, inter eos qui vel apostataverunt, et ad saeculum cui renuntiaverant reversi, gentiliter vivunt; vel ad haereticos transfugae facti, contra Ecclesiam parricidalia quotidie arma suscipiunt: et inter eos qui ab Ecclesiae 25 limine non recedentes, et implorantes jugiter ac dolenter divina et paterna solatia, nunc se ad pugnam paratos esse, et pro Domini sui nomine, ac pro sua salute stare fortiter et pugnare profitentur. Hoc in tempore pacem nos non dormientibus, sed vigilantibus damus; pacem non deliciis, sed armis damus; pacem non ad quietem, sed ad aciem damus. Si, secundum quod eos audimus et optamus et credimus, fortiter steterint, et adversarium nobiscum in congressione prostraverint, non poenitet pacem concessisse tam fortibus, immo episcopatus nostri honor grandis et gloria est, pacem dedisse martyribus, ut sacerdotes, qui sacrificia Dei 26 quotidie celebramus, hostias Deo et victimas praeparemus. Si autem, quod Dominus avertat a fratribus nostris, aliquis lapsorum fefellerit, ut pacem subdole petat, et impendentis praelii tempore communicationem non praeliaturus accipiat; se ipsum fallit et decipit, qui aliud corde occultat, et aliud voce pronuntiat. Nos, in quantum nobis et videre et judicare conceditur, faciem singulorum videmus; cor scrutari, et mentem perspicere non possumus. De his judicat occultorum scrutator et cognitor cito venturus, et de arcanis cordis atque abditis judicaturus. Obesse autem mali bonis non debent, sed magis mali a bonis adjuvari. Nec ideo martyrium facturis pax neganda est, quia sunt quidam negaturi; cum propter hoc pax danda 27 sit omnibus militaturis, ne per ignorantiam nostram ille incipiat praeteriri, qui habet in praelio coronari.
 
 
-[0858A] {#pl.3.0858a}
+[858A] {#pl.3.858a}
 IV. Nec quisquam dicat, qui martyrium tollit, sanguine suo baptizatur: nex pax illi ab episcopo necessaria est, habituro gloriae suae pacem, et accepturo majorem de Domini dignatione mercedem. Primo idoneus esse non potest ad martyrium, qui ab Ecclesia non armatur ad praelium: et mens deficit, quam non recepta 28 Eucharistia erigit et accendit 29 . Dominus enim in Evangelio suo dicit: Cum autem vos tradiderint, nolite cogitare 30 quid loquamini; dabitur enim vobis in illa hora quid loquamini: non enim vos estis qui loquimini, sed Spiritus patris vestri qui loquitur in vobis (Matth. X, 19) . Quando autem dicat in 31 traditis atque in confessione nominis 32 constitutis Spiritum Patris loqui: quomodo potest ad confessionem paratus aut idoneus inveniri, qui non prius pace accepta receperit Spiritum Patris, qui corroborans servos suos ipse loquitur et confitetur in nobis? Tunc deinde si relictis omnibus rebus suis fugerit, et in latebris atque in solitudine constitutus in latrones forte incurrerit, aut in febribus et in languore decesserit; nonne nobis imputabitur, quod tam bonus miles, qui omnia sua dereliquit, et contempta domo, et parentibus, aut liberis, sequi Dominum suum maluit, sine pace et sine communicatione decedit 33 ? Nonne nobis vel negligentia segnis vel duritia crudelis adscribetur in die judicii; quod pastores creditas et commissas nobis oves nec curare in pace, nec in acie voluerimus armare? Nonne ingeretur nobis a Domino quod per Prophetam suum clamat et dicit: Ecce lac consumitis, et lanis vos tegitis, et quod crassum est interficitis, et oves meas non pascitis; quod infirmatum est 34 non confortastis, et quod male habuit non corroborastis, et quod contribulatum est non consolati estis (Ezech. XXXIV, 3, etc.) , et 35 quod errabat non revocastis, et quod periit non inquisistis, et quod forte fuit, confecistis labore: et dispersae sunt oves meae, eo quod non sint pastores, et factae sunt in comesturam 36 omnibus bestiis agri: et non fuit qui inquireret, neque qui revocaret. Propterea haec dicit Dominus: Ecce ego super pastores, et inquiram oves meas de manibus eorum, et avertam eos ut non pascant 37 oves meas et jam non pascent eas, et extraham oves meas, 38 de ore eorum, et pascam eas cum judicio (Ibid. 10, etc.) .
 
 
-[0860A] {#pl.3.0860a}
+[860A] {#pl.3.860a}
 V. Ne igitur ore nostro, quo pacem negamus, quo duritiam magis humanae crudelitatis 39 , quam divinae et paternae 40 pietatis opponimus, oves nobis commissae a Domino reposcantur: placuit nobis, sancto Spiritu suggerente, et Domino per visiones multas et manifestas admonente, quia hostis nobis imminere 41 praenuntiatur et ostenditur, colligere intra castra milites Christi, et examinatis singulorum causis, pacem lapsis dare, immo pugnaturis arma suggerere: quod credimus vobis quoque paternae misericordiae contemplatione placiturum. Quod si de collegis aliquis exstiterit, qui urgente certamine, pacem fratribus et sororibus non putat dandam, reddet ille rationem in die judicii Domino vel importunae censurae, vel inhumanae duritiae suae. Nos, quod fidei et charitati et sollicitudini congruebat, quae erant in conscientia 42 nostra protulimus, diem certaminis appropinquasse, hostem violentum cito contra nos exsurgere, et pugnam 43 non talem qualis fuit, sed graviorem multo et acriorem venire; hoc nobis divinitus frequenter 44 ostendi; de hoc nos providentia et misericordia Domini saepius admoneri 45 : de cujus ope et pietate, qui in eum confidimus, possumus esse securi, quia qui in pace militibus suis futuram praenuntiat pugnam, dabit militantibus in congressione victoriam. Optamus te, frater charissime, semper bene valere.
 
 
-[3] {#pl.3.3}
+[3] {#pl.3.3.2}
 Doctissimus Pagi qui Cornelium summum Pontificatum adeptum statuit an. 251, quarto die junii, hoc primum Carthaginense sub Cypriano concilium incoeptum autumat mense maio ejusdem ann. 251, ante Cornelii P. ordinationem et ad mensem augustum usque prorogatum. [COLETI.]
 
 
-[0849C] {#pl.3.0849c}
+[849C] {#pl.3.849c}
 Anno Domini 255. Anno potius 252, idibus maii, juxta exactiorem Pagi chronologiam, quem consule ad ann. 252, n. 8. [COLETI.]
 
 
-[0849D] {#pl.3.0849d}
+[849D] {#pl.3.849d}
 Carthaginense concilium, etc. Carthaginense quidem, quod primum vocant, concilium sub initia hujus saeculi, dum episcopus Carthagine sedebat Agrippinus, ab Africae et Numidiae episcopis de rebaptizandis haereticis antea fuerat celebratum. De primo autem sub Cypriano Concilio nonnulla exstat mentio mox infra ad initium sequentis epistolae, quae quidem epistola ad hoc Concilium, quod dicitur Secundum, pertinet. In qua Synodo secunda Cyprianica edenda, tum in quinque illis, quae sequuntur. editionem operum S. Cypriani Benedictinam, seu Baluzianam, nisi ubi de variata lectione lectorem monui, semper secutus sum, quippe cum eadem a Baluzio post visam ab eo, ut ex notis ejus constat, J. Harduini Conciliorum editionem, adornata fuerit. Mortuus est autem Baluzius, ut supra ostendi ad CORNELII Fragmenta pag. 18. ante editum anno 1727 a Benedictinis monachis Cyprianum octo annos, atque interea prodiit Coustantii opus, qui anno 1721 Epistolas Pontificum Romanorum edidit, in quibus duas ex epistolis his Synodicis primam et quintam reposuit. Quod ad aliud quoddam concilium attinet praeter septem ista Cyprianica, ad octavum istud duas epistolas Cyprianicas, scil. LXV et LXVI, sive III et I, pertinere censet post alios Emmanuel a Schelstrate, Eccles. African. Dissert. III, cap. 1, p. 121. Refragati autem fuerant huic sententiae tam Pearsonius in Annalibus Cypr. quam Fellus ad Cyprianum ipsum, dum monent clarissimi praesules, verba, Collegae, qui praesentes aderant, sacram synodum apud Cyprianum semper signare non solere; ac porro solenne fere esse Cypriano in epistolis Synodicis nomina episcoporum apponere, quae quidem ibi non comparent. Itaque ea quidem de causa potiore jure inter Synodicas epistolas recensenda foret illa LXII, aliter, IV, ad Pomponium de virginibus synisactis, cujus fronti nomina episcoporum, qui aderant, inscripta sunt. Sed in ea epistola contineri rite coactum concilium haud facile dicerem. [ROUTH.] The Latin and Greek versions of the following text are printed in parallel in Migne.
 
 
-[0851C] {#pl.3.0851c}
+[851C] {#pl.3.851c.2}
 EPIST. SYNOD. E concilio scripta est, quod Carthagine anno 252, idibus maiis, ut ex epistola sequenti comperimus, habitum fuit. In mss. inscribitur de lapsis, quia in illa de decreto, quod in eorum gratiam mox dictum concilium sanxit, disseritur. Cum enim superiore anno in altero Carthaginensi concilio severius quid de lapsis constitutum esset, atque idem decretum Cornelius Romana in synodo firmasset: cur nunc cum iisdem mitius agendum duxerint Afri, Cornelio exponunt. [COUSTANT.]
 
 
-[0851D] {#pl.3.0851d}
+[851D] {#pl.3.851d}
 Cyprianus, Liberalis, etc. Omnes fere libri veteres et omnes veteres editiones praeferunt nomina omnium episcoporum. Quare valde miror Pamelium illa omisisse in sua et Rigaltium maluisse ea referre in suis observationibus tamquam rem novam, professus se ea addere ex codice Corbeiensi. Melius Angli, qui ea posuerunt in contextu. Porro inter se in illis scribendis variant vetera exemplaria et veteres editiones. Inutile esset referre varias lectiones. Itaque nos credidimus ea sufficere quae in codice Thuano, quo Rigaltius quoque usus est, inveniuntur. Caeterum illud quoque admonemus, in uno codice regio desiderari nomina episcoporum et in titulo istius epistolae scriptum esse simpliciter: Cyprianus Cornelio fratri salutem. At in codice sancti Arnulphi legitur: Cyprianus cum fratribus numero XLI, Cornelio fratri salutem. [STEPH. BALUZIUS.] Cum in hoc concilio scriptas fuisse sexaginta sex episcoporum ad Fidum litteras, quas, tamquam si concilii Cyprianici tertii fuerint, proxime post subjunxi, idcirco opinatus sit eruditus Cellier, Hist. générale des auteurs sacrés, quod eaedem litterae anno 252, non 253, collocari ex sententia sua deberent, hoc est, ante factum decretum de indulgentia lapsis supplicibus concedenda, ideo erratum esse in hoc numero XLI idem vir statuit, nisi pauciores pluresve praesules diversis adfuisse temporibus in concilio censendi sint. Vid. eum in vol. III, pag. 588, et Marani Vit. Cypriani, pag. 94. Certe in loco ab eodem Celliero ad pag. 108 excitato, numerum episcoporum, qui in litteris illis ad Fidum comparet, S. Augustinus his verbis confirmavit, In Epistola autem quam scripsit (Cyprianus) ad episcopum Fidum cum sexaginta sex coepiscopis suis a quo fuerat consultus propter circumcisionis legem, etc. lib. IV, ad Bonifac., cap. 8, tom. X, p. 481. [ROUTH.] Junius. Haec et quae sequuntur addita ex Pem. Voss. Corb. Lam. Ebor. Lin. Marruscius Corb. Pomponius Colb. Montulus Colb.
 
 
-[0853A] {#pl.3.0853a}
+[853A] {#pl.3.853a}
 Quidem. In vulgatis, jam pridem, quod abest a mss. Corb. In Colbertino autem tantum exstat pridem. Hic memoratur quod anno superiore, statim atque persecutione sopita pax Ecclesiae reddita est, ut in epistola XI, n. 6, exponitur, statutum fuerat. [COUSTANT.]-- Statueramus quidem jampridem, etc. Primi istius Concilii sub Cypriano, quod anno superiore, hoc est, anno 251, adversus Felicissimum schismaticum, et in causa lapsorum fuerat habitum, notitiam colligendam ait Harduinus in indice tomi I Conciliorum ex Epistola Cypriani II ad plebem, XLII ad Cornelium, LII ad Antonianum, et LIV et LV ad Cornelium. Numeri epistolarum sunt Pameliani. Porro memorat eamdem synodum his verbis auctor Synodici: Σύνοδος θεῖα καὶ ἱερὰ τοπικὴ, ἐν Καρταγένη τῆ Νεαπόλει τῆς Ἀφρικῆς καλουμένη. συναθροισθεῖσα ὑπὸ τοῦ Κυπριάνου γενομένου αὐτῆς ἐπισκόπου, καὶ ἑτέρων ὀγδοήκοντα τεσσάρων ἐπισκόπων, ἀποκηρύξασα Ναύατον, ὡς τὴν μετανοίαν τοῖς πταίουσι κλεῖοντα. pag. 10 ed. Argentorat. [ROUTH.]--Mense maio, cum jam episcopi post paschae solemnia, quibus apud se cum fratribus demorati sunt, Carthaginem se contulissent, habitum est concilium Carthaginense II et quidem idibus maiis, ut clare patet ex Epist. Cypriani quinquagesima nona, in qua et hujus meminit, et alterius etiam quod anno priore celebratum est. In hac autem synodo relaxatio quaedam facta est decreti quod in superiori constitutum est; quod lapsi scilicet agerent diu poenitentiam plenam, etsi periculum infirmitatis urgeret, pacem sub ictu mortis acciperent. Loco igitur illius decreti aliud in hunc modum condiderunt. Eis qui de ecclesia Domini non recesserunt, sed poenitentiam agere et lamentari, ac Dominum deprecari a primo lapsus sui die non destiterunt, pacem dandam esse. Quod synodus tunc censuit, non tantum ut Ἐπιείκειαν Lapsis vere poenitentibus praestarent, sed necessitate cogente; quia crebris atque assiduis ostentionibus admonebantur, diem alterius persecutionis jam appropinquare coepisse: unde lapsos vere poenitentes ad praelium, quod tum imminebat, armari et instrui oportere putabant. Facto hoc decreto, synodica epistola missa est ad S. Cornelium Romae episcopum, quae est LVII in qua et decretum ipsum ponitur, et rationibus multis asseritur atque defenditur. Scripsit etiam Cyprianus de omnium collegarum concilio, misitque Cornelio nomina episcoporum qui integri et sani in ecclesia catholica tunc fratribus praefuerunt, ut ipse et collegae scirent quibus scribere, et litteras mutuo a quibus eos accipere oporteret. In Annal. Cyprian. ad an. 252, sect. VII. [PEARSON.]
 
 
-[0853D] {#pl.3.0853d}
+[853D] {#pl.3.853d}
 Agerent diu poenitentiam plenam. Non recipiendi ante tempus quod praescribebatur expletum, nisi sub ictu mortis. Sic Fellus quidem. Anglicus vero S. Cypriani interpres, cl. Marshallus, de transitu per omnes poenitentiae stationes poenitentiam plenam exponit. Sed dubium videtur, an istae stationes tum temporis ubique in ecclesia bene notae ac distinctae fuerint. Porro quid sit Cypriano aliisque auctoribus plena poenitentia disputans Albaspinaeus de Vet. Eccles. Ritibus, lib II, c. 30, ex hoc ipso loco recte fortasse colligit, non eam esse, quae tempore definito, sed quae indiciis, id est, lacrymis, fletibus, jejuniis, animi dolorem patefaciat. Et in Epist. XXVIII, al. XXXIII, Cyprianum video ita scribentem, ut vera poenitentia et gemitu et dolore pleno Dominum deprecentur. Aliquod tamen tempus poenitentiae olim praefinitum fuisse, verba epistolae, quam proxime post attuli, satis ostendunt; ut ante legitimum et plenum tempus satisfactionis . . . pax ei concederetur, p. 74. De alia autem re quadam haud pariter consentientem me habet doctus ille Albaspinaeus. Statuit enim lib. II, cap. 12, et alibi, poenitentiam istam ad vitae etiam exitum fuisse productam, et non nisi ipso mortis obeundae tempore absolutos fuisse lapsos, cum ante Cypriani atque Cornelii decretum in perpetuum excommunicationis vinculo lapsi constricti fuissent; ita ut ne ipsa quidem in morte expedirentur, aut absolutione fruerentur. At vero, an adeo severa fuerit ante istaec tempora universae ecclesiae praxis seu consuetudo, quidquid durius nonnulli tum statuerint, merito dubites; nec porro poenitentiam lapsorum ad vitae extremum usque diem etiam a Cypriano fuisse productam, argumenta Albaspanaei ad probandum idonea mihi videbantur, contra vero id satis confutari hac ipsa epistola, atque praeclara illa ad Antonianum, existimabam. Etenim diu ante Cyprianum, ut supra ex verbis Lugdunensium et Viennensium vol. I, p. 330, ostendi, dissidia super communicatione lapsorum orta sunt, aliis severius, aliis lenius, in hac re agentibus. Immo, monente Pearsonio, Vindic. Ignat. part. II, cap. 8, quem vidi, postquam haec et reliqua omnia huc pertinentia scripseram, contra Albaspinaeum de hac ipsa re disputantem, constat, Dionysium Corinthiorum episcopum omnes per poenitentiam vel gravissimo crimine oneratos suscipiendos esse docuisse. Nam in Epistola ad Amastrianos, teste Euseb. lib. IV, cap. 23, vel ad pag., vol. mei I, p. 171, Πολλὰ περὶ γάμου καὶ ἁγνείας τοῖς αὐτοῖς παραινεῖ, καὶ τοὺς ἐξ οἵας δ οὖν ἀποπτωσέως, εἴτε πλημμελείας, εἴτε μὴν αἱρετικῆς πλάνης ἐπιστρέφοντας, δεξιοῦσθαι προστάττει. Porro, quis fuerit Ecclesiae usus et consuetudo in lapsis tractandis, expositum est in Cypriani Epistola XI, al. XV, quam quidem, antequam ipse et collegae ejus quidquam de hac re statuissent, scriptam esse novimus. Audio, inquit, quosdam de presbyteris nec Evangelii memores, nec quid ad nos martyres scripserint, cogitantes, nec episcopo honorem sacerdotii sui et cathedrae reservantes, jam cum lapsis communicare coepisse, et offerre pro illis, et eucharistiam dare, quando oporteat ad haec per ordinem perveniri. Nam cum in minoribus delictis quae non in Deum committuntur, poenitentia agatur justo tempore et exomologesis fiat, inspecta vita ejus qui agit poenitentiam, nec ad communicationem venire quis possit, nisi prius illi ab episcopo et clero manus fuerit imposita, quanto magis in his gravissimis et extremis delictis caute omnia et moderate secundum disciplinam Domini observari oportet? Confer et Epist. X, al. XVI, ubi haec sunt: . . . . illi contra Evangelii legem . . . . ante actam poenitentiam, ante exomologesin gravissimi atque extremi delicti (solemnem et publicam, exponente Fello) factam, ante manum ab episcopo et clero in poenitentiam impositam, offerre pro illis et eucharistiam dare, id est, sanctum Domini corpus profanare audent. Haec profecto non solum demonstrant, in morte subvenire solitum esse lapsis ante Cypriani tempora, quod negat Albaspinaeus, verum etiam probare videntur, moris fuisse eos absolvere poenitentia completa. Palam autem est, ipso eodem judice viro docto, nihil durius a Cypriano postea cum lapsis actum fuisse, quam mos antea tulisset. [ROUTH.] Jam pridem Vulg. Impr. Sub ictum Corb. Veritas erat Corb. Claudi Impr.
 
 
-[0855C] {#pl.3.0855c}
+[855C] {#pl.3.855c}
 Permiserit ipse qui legem dedit. Promiserit ipse et legem dederit, plurimi mss. a Fello et Coustantio memorati, quod etiam in textum recepit Coustantius. Caeterum notat cl. Marshallus, Anglicus interpres, exponendum esse ex Cypriani saltem sententia de censuris ecclesiasticis ipsarumque relaxatione S. Matthaei locum. [ROUTH.]
 Diem rursus alterius infestationis. Lapsis in persecutione Deciana, reditum in ecclesiam importune urgentibus, Ep. XIX respondit Cyprianus, tempus ipsum plus quam peterent largiri, quodque, qui differri non potest, potest coronari: quae multum videntur distare ab iis quae hic dicuntur de pace lapsis necessaria; frustra doceri et provocari in confessione nominis sanguinem fundere, si eis militaturis Christi sanguinem denegemus. Sed optime cohaerent utrobique dicta. Primo aliter se habuit lapsorum status durante persecutione Deciana, et ipsa cessante. Nam qui in judicium vocatus mendacio se defendebat, erat fortasse obstrictus eo ipso in loco, coram iisdem judicibus, et circumstante populo crimen retractare, et publice verum profiteri: quod finita cognitione praestare minus tenebatur. Et ideo lapsus ad duras istas conditiones non erat etiamnum adigendus, ad quas dum praelium adhuc gerebatur cogi debebat. Secundo, in difficillimo lapsorum casu nihil erat ex privatis auspiciis innovandum; et ideo fas non fuit ex arbitrio singularis episcopi lapsos admittere; sed postquam ex concilii decreto pax iis erat concessa, nihil prohibebat temporis moram, interveniente utique concilii auctoritate, ob causam etiam idoneam, exspectatam scilicet persecutionem, aliquantum contrahi. Tertio, lapsi jam per idoneum temporis decursum in poenitentia positi, sui specimina fecerunt, quod prius non fecissent. Porro notandum, quod lapsorum commoda cedere debebant utilitati ecclesiae; et utcumque optandum fuerit illis dominica saturitate perfrui, et ita ad passionem armari; haec in considerationem non veniebant donec disciplinae ecclesiasticae, per poenas in delinquentes irrogatas, fuisset satisfactum. Immo lapsorum commodis tam crudo et importuno tempore non conduceret ut mortiferos idolorum cibos adhuc pene ructantes, exhalantibus etiam scelus suum faucibus, et funesta contagia redolentibus, Domini corpus invaderent. Verba sunt Cypriani lib. de Lapsis. Sed expectandum, et ut I Cor. XI, 28, jubet Apostolus, homo se probet, et sic de pane edat et de calice bibat. [FELLUS.]
 
 
-[0856C] {#pl.3.0856c}
+[856C] {#pl.3.856c}
 Crebris atque assiduis ostentionibus. Sub finem Epistolae: Hoc nobis divinitus frequenter ostenditur. Idem commemorat Epistola ad Thibaritanos, quos etiam de persecutione gravissima admonet [RIGALTIUS.]
 Infirmis. Erasmus addidit, si qui essent. Quod in nullo eorum veterum exemplarium quibus utor reperi, neque in aliis editionibus. [BALUZIUS.]
 
 
-[0856D] {#pl.3.0856d}
+[856D] {#pl.3.856d}
 Protectione sanguinis et corporis Christi. In sequentibus docet, Eucharistia recepta fideles erigi et accendi. Jure id quidem. Nam a convivio Dominico, memores Dominici sanguinis, sumpto sacramento, quemadmodum suprema illa nocte praeceperat Dominus, ut conjurati prodibant alacres, mortemque fortiter oppetebant quam Dominus pro ipsorum salute obierat. [RIGALTIUS.]
 Si verum sanguinem pro Christo a Martyribus fundi nemo neget; verum Christi sanguinem iisdem Martyribus pro pinatum hic a Cypriano praedicari cur negetur? [COUSTANT.] Promiserit ipse et legem Bod. 1, 2. NC. 1, 2. Ebor. Lin. Vict. Ver. Benev. Sic Bod. 1, 2. Ebor. Lin. NC. 1, 2. Ver. Qui legem. dedit Oxon. Lips. Sed cum Foss. Vict. Inducit Bod. 3. Praeparamus Bod. 1. Foss. Vict. Sic Pem. Ben. Voss. 2. Lam. Ebor. Bod. 3. Lin. NC. 1, 2. Thu. Foss. Vict. Mich. Domini Impr. Sed poenitentiam Oxon. In periculum Thu. Pastore oves in periculo Bod. 2. Lam. Nominis Christi Lam. NC. 2. Sic Lam. Pem. Bod. 1, 2. Voluimus Oxon.
 
 
-[0857C] {#pl.3.0857c}
+[857C] {#pl.3.857c}
 Ac dolenter. Haec desunt in quatuor antiquis exemplaribus. In meo legitur dolentes. Sic etiam codex sancti Arnulphi. [BALUZIUS.]
 Et optamus et credimus. Haec quidem habentur in septem codicibus antiquis. Sed desunt in aliis octo. Erasmus primus posuit. Nam desiderantur in antiquis editionibus. [BALUZIUS.] Primus Morellius, teste Pamelio, verba haec addidit. Neque enim Erasmus neque etiam Manutius ea exhibuerant. Editio Romana anni 1471, cujus exemplar penes me est, habet, nec male, audivimus pro audimus. [ROUTH.]
 Sacrificia Dei. Sacrificium Deo ms. noster. [HARDUIN.] Sacrificia Dei; ita certe habet codex Corbeiensis. Et tamen Rigaltius annotat in illo scriptum esse Deo [BALUZIUS.] Designatur ab Harduino ms. Bibliothecae Jesuitarum Collegii Ludovici M. Parisiis. [ROUTH.]-- Quotidie celebramus. In libro de Oratione Dominica, pag. 209: Eucharistiam quotidie ad cibum salutis accipimus. Tertullianus, lib. II ad Uxorem: Nesciet maritus quid secreto ante omnem cibum gustes; et si sciverit panem, non illum credit esse qui dicitur. Vide cap. Quotidie apud Gratianum dist. 2 de Consecratione. [BALUZIUS.]
 
 
-[0857D] {#pl.3.0857d}
+[857D] {#pl.3.857d}
 Qui martyrium tollit. Sic Luc. IX, 23, ἀράτω τὸν σταυρὸν αὐτοῦ. Rigaltius ait, qui dignatione divina martyrium obtinet; martyrium tollit, ut infra, arma tollentes. [FELLUS.]
 Sanguine suo baptizatur. Cavendum ne istud inficiari Cyprianus putetur. Nam et postea epist. LXXIII, ad Jubianum scripsit, catechumenos fidei causa mortem subeuntes nec privari Baptismi sacramento, utpote qui baptizentur gloriosimo et maximo sanguinis Baptismo . . . sanguine autem suo baptizatos et passione sanctificatos consummari, et divinae pollicitationis gratiam consequi. Antea qui martyrium tollit, id est qui martyrii palmam reportat. Ut autem subnexa cum his cohaerere intelligatur, recolendum est Eucharistiae perceptione non carnem nudam, sed carnem vivam ac spiritu Christi animatam recipi, adeoque corpus Christi percipientes, simul spiritum ejus recipere. Ita etsi caro per se non prodest quidquam, multum tamen prodest, quia secum habet spiritum qui vivificat. [COUSTANT.]-- Sanguine suo baptizatur, Rigaltius ait. Tota paradisi clavis, sanguis tuus est, inquit Tertull. vid. Epist. LVIII. (al. LVI). [FELLUS.] Epist. LXXIII, pag. 136, Utpote qui baptizentur gloriosissimo et maximo sanguinis Baptismo. Et mox addit sanguine suo baptizatos et passione sanctificatos consummari et divinae pollicitationis gratiam consequi. Vide Tertullianum in libro de Baptismo et in libro de Pudicitia. Passio sanctarum Perpetuae et Felicitatis, a sanguine ab obstretice ad retiarium latura post partum Baptismo secundo. Vide dissertationem 13 Henrici Dodwelli, quae est de secundo martyrii Baptismo. [BALUZIUS.]
 
 
-[0858C] {#pl.3.0858c}
+[858C] {#pl.3.858c}
 Idoneus esse non potest. Ista in speciem pugnare videntur cum his quae idem praesul, cum nonnullos praepropere et importune pacem et communionem postulare a presbyteris ac diaconis suis didicisset, Epist. XIV, rescripsit: Qui si nimium properant, habent in sua potestate quod postulant, tempore quod postulant largiente. Acies adhuc geritur, et agon quotidie celebratur: si commissi vere et firmiter poenitet, et fidei calor praevalet, qui differri non potest, potest coronari. Verum hic non omnem iis, quibus Eucharistiae perceptio non conceditur, martyrii subeundi potestatem, sed facilem tantum et expeditam qua paratiores fiant, negari inde conficitur. Neque etiam his in locis secum pugnare vigilantissimus pastor censendus est, sed diversa diversis temporibus remedia sapienter adhibere. Cum poenitentibus communionem differri volebat, in id unum intendebat, ne lapsis omnino necessarium probatae poenitentiae remedium cum multorum exitio sperneretur. Nunc vero ubi Eucharistiam concedit, eo spectat ut persecutione saevissima imminente, potentissimo ejus praesidio armati milites Christi fortiter certare et inimicis fidei invictis animis resistere tutius valeant. Denique ubi ait: Habent in sua potestate quod postulant, ibi adjuvante Domino supplendum esse manifestum est ex his libri ipsius de Mortalitate: Non est in tua potestate, sed in Dei dignatione martyrium. Immo etiam ubi de eo, qui communionem differri sibi aegre patitur, ait: Qui differri non potest, potest coronari, caute praemittit, si fidei calor praevalet. [COUSTANT.] Sacrificia Deo Corb. Pax donata Bod. 3. Quam non accepta Lam. Erigit et accingit Lin. NC. 2. Nolite cogitare quomodo aut quid Lam. Ebor. Bod. 2.
 
 
-[0859C] {#pl.3.0859c}
+[859C] {#pl.3.859c}
 In confessione nominis. Uno ms. hic additur sui: quod alienum non est a mente Cypriani, sed ab ejus usu. Ipsi nempe familiare est Dei seu Christi confessionem simpliciter confessionem nominis appellare, ut in epistolam XIII, nota penultima probaturi sumus.[COUSTANT.]
 Decedit. Corb. ms. a secunda manu cum uno Anglic. discedit. Existimandus non est Cyprianus de horum salute dubius et anceps exstitisse. Mentem suam ea de re Epist. LVI, seu 58, aperit his verbis: Etsi fugientem in solitudine ac montibus latro oppresserit, fera invaserit, fames aut sitis aut frigus afflixerit, vel per maria navigantem tempestas ac procella submerserit: spectat militem suum Christus ubicumque pugnantem, et persecutionis causa pro nominis sui honore morienti praemium reddit, quod daturum se in persecutione promisit. Nec minor est martyrii gloria non publice et inter multos perisse, cum pereundi causa sit propter Christum perire. At quemadmodum culpandi essent fideles, si non omnem dedissent operam, ut hinc non sine viatico tam necessario migrarent; ita et pastores, si illi eorum negligentia tanto munere privati fuissent. [COUSTANT.]
 
 
-[0859D] {#pl.3.0859d}
+[859D] {#pl.3.859d}
 Consolati estis. Quod contribulatum est non consolidastis. Librarii vocem hanc in vulgari tribulationis sive aerumnae notatione intelligebant; et ideo consolationem melius respondere crediderunt; contra sacri textus mentem. LXX, legunt κατεδήσατε. Colligastis Tertul. [FELLUS.] Fellinam edit. secutus sum, in qua sic restitutum est ex scriptis, opinor, codicibus pro non consolati estis, quod habent impressi. Harduinus notavit, ms. Societatis suae exhibere non consolati estis, sed memoravit Baluzius in codice Sorbonico scriptum esse non consolidati estis. Vulgata Interp. habet, quod confractum est, non reduxistis. [ROUTH.]
 
 
-[0860C] {#pl.3.0860c}
+[860C] {#pl.3.860c}
 Comesturam. Codex Remigianus comestionem, Corbiensis depraedatione, Turonensis de praedicatione. [BALUZIUS.] Vulgata habet, in devorationem. [ROUTH.]
 Et jam non pascent eas. Haec desunt in antiquis editionibus et in novem libris antiquis. Defuisse etiam in tribus a se visis testatur Pamelius. [BALUZIUS.] Sed verba agnoscunt LXX. Vulgata habet post cod. Hebraeum, nec pascant amplius pastores semetipsos. [ROUTH.]
 Pascam eas cum judicio. Βοσκήσω αὐτὰ μετὰ κρίματος. Haec desumpta sunt ex versu 16. Ipse Deus singulis ovibus, pascua sua designabit. [FELLUS.]
 Duritiam magis humanae crudelitatis. Ipse Epist. LX. Magis philosophiae secularis pravitate durus, quam philosophiae Dominicae lenitate pacificus. Pacianus Epist. II, dixit, Inobsecrabilem asperitatem, cui opponit gratuita Domini bona, et coelestis clementiae titulos. [RIGALTIUS.]
 
 
-[0860D] {#pl.3.0860d}
+[860D] {#pl.3.860d}
 Paternae pietatis. Erasmus edidit, paternae pietatis dulcedinem opponimus. Verum vocem dulcedinem ego nuspiam reperi in libris antiquis. [BALUZIUS.] Cum vero constet ex Var. Lectt. in edit. Oxon. positis habere Codicem Coll. Nov. 2, quam dulcedini divinae, pro quam divinae, vocem dulcedinem ante divinae addendam esse censeo. [ROUTH.]
 Nobis imminere. Pronomen nobis ex edd. ante Baluzianam, seu Benedictinam, revocavi; similiterque particulam et ante examinatis. [ROUTH.]
 Vobis quoque. Cornelio Romanisque suis. [ROUTH.]
 Quod si de collegis aliquis. Quamquam in synodo convenerit lapsis ob ingruentem persecutionem pacem maturius dandam esse, tamen cum penes episcopum erat judicare de lapsi poenitentia, res haec in ejus arbitrio usque permansit. Aut fortassis respicit episcopos eos, ad quos provinciae Africae synodi decreta non pertinebant. [FELLUS.] Confessione sui nominis NC. 2. Communicatione discedit Lam. Decidit Foss. Vict. Sic Ver. Quod contritum Ben. Bod. 2. Ebor. NC. 1. Consolidati Oxon. Comestionibus Lamb. In depraedatione Corb. Ut non pascam eas, et extraham oves Lam. De manibus Lam. Ebor. NC. 1. Bod. 2. Inhumanae crudelitatis Pem. Quam dulcedini divinae NC. 2. Ut quia hostes Lam. Ebor. Bod. 1, 2. Lin. NC. 1, 2.
 
 
-[0861A] {#pl.3.0861a}
+[861A] {#pl.3.861a}
 Graviorem multo. Certe Cypriano erat gravior; qui post exilii taedia, taudem hac persecutione capite plectebatur. Sed Prophetae, visorum suorum non semper fidi interpretes. Donum prophetias interpretandi, prorsus erat distinctum a prophetiae charismate. Vid. I Cor. I, 10, [FELLUS.] Cornelio quidem gravior fuit haec Galli vexatio, ut Fellum corrigens Anglicus ait interpres, non Cypriano, qui Valeriano Imp. nonnullis post annis martyrium passurus erat. [ROUTH.]
 
 
-[0862A] {#pl.3.0862a}
+[862A] {#pl.3.862a}
 Ostendi . . . . admoneri. In aliquot mss. post nobis additur scimus opera librarii, qui verbum sequens ostendi ad superius protulimus referendum esse non animadvertit. In vulgatis autem mox obtinet ostenditur, pro ostendi, et subinde admonent pro admoniti. Optimae notae codex Colb. cui et Corb. aliique favent, siliceram lectionem asservavit. [COUSTANT.] Quem quidem virum eruditum hoc loco seculus sum. Edit. Benedictina habet ostenditur et admonemus. Edit. Oxon. ostenditur et admonent. Sed diu ante Coustantium in Manutiana edit. duo isti infinitivi exstiterant ostendi et admoneri. [ROUTH.] Sic Bod. 1. Voss. 2. Et omiser. alii. Hoc nobis scimus divinitus frequenter ostendi Pem. Bod. 1, 2. NC. 1. Sic Lin. Ebor. Lam. NC. 1, 2. Admonemur alii impr.

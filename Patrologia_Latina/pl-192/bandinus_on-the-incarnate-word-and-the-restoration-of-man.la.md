@@ -1,17 +1,17 @@
 ---
-id: pl.192.2976
-sigla: pl.192.on-the-incarnate-word-and-the-restoration-of-man
+id: pl.192.2976.la
+work: pl.192.2976
 title: "On the Incarnate Word and the Restoration of Man"
-work: "On the Incarnate Word and the Restoration of Man"
 creator: "Bandinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2976.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # On the Incarnate Word and the Restoration of Man
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Bandinus  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 De verbo incarnato et hominis restauratione
 MAGISTRI BANDINI DE VERBO INCARNATO ET HOMINIS RESTAURATIONE LIBER, QUI EST SENTENTIARUM TERTIUS.
@@ -294,5 +293,5 @@ An postrema haec includantur prioribus. --Sed videntur haec duo praecepta superi
 Finis libri de Verbo incarnato et hominis reparatione, qui est Sententiarum Bandini tertius.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 In expositione fidei catholicae. Lib. III De orth. fide, c. 6. In Moralibus, l. XVIII, c. 27. Lib. III De fide orthodoxa, c. 2. In epistola ad Hieron. Aug. Lib. de natura et gratia, c. 36. Lib. XII De Trin. Orthod. fidei lib. III, cap. 6. De fide ad Pet. In glossa ad Rom. I. Origenes super Epistolam ad Rom. Aug. ad Felicianum. Lib. III De orthod. fide, c. 8. Ex sermone Domini, Non turbetur. Dist. X in VIII continetur. Lib. I De Trinit. Lib. I De Trin., cap. 6. Lib. II De Trinit. Lib. I De Trinit., c. 13. In glossa citatur nomine Gregorii, sed est Bedae homilia 11 super Lucam. Lib. De incarnationis Dominicae sacra. cap. 7. In quodam serm. Alias Beda hom. 23 super Lucam. In glossa tamen citatur sub nomine Amb. et Bedae. Lib. III De libero arb., cap. 18. Super illud psal. XXI: Clamabo et non exaudies. Lib. X De Trin., ante me. Super Matth. cap. 26. Super psal. XXXIII. Lib. X De Trin. Super illa verba Christus factus est pro nobis obediens. Super Epistolam ad Heb. Super illud Joan. X: Ego ponam animam meam. In expositione XXI psal., Deus, Deus meus. Contra Felicianum. Lib. III De Spiritu sancto. Aug. super Joan. Lib. De nuptiis et concupiscentia, cap. 2. Lib. De doct. chr., cap. 30. Lib. I De doctrin. Christ. c. 23, 24 et 26. Lib. De doctrin. Christ. Sermone De ascens. Domini. Lib. De doctrin. Christ. Lib. De doctr. Christ. Super illud Canticum 1. In Ench. cap. 73. Super c. 9 ad Rom. Super Exod. XXVI. Lib. I De Spiritu sancto, c. 20 et ultimo. Super parabolas Proverb. I. Super psal. V. Super Epistolam Joan. IV, hom. 9. Super Isai. X. Lib. VI De Trinit. cap. 4. Aug. super illum locum. In Enchirid. c. 18. Aug., ad Publicolam epist. 4. Aug. in serm. De perjuriis.

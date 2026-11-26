@@ -1,17 +1,17 @@
 ---
-id: pl.162.2419
-sigla: pl.162.continuation-of-the-chronicle-of-saint-benignus
+id: pl.162.2419.la
+work: pl.162.2419
 title: "Continuation of the Chronicle of Saint Benignus"
-work: "Continuation of the Chronicle of Saint Benignus"
 creator: "Uncertain authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2419.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Continuation of the Chronicle of Saint Benignus
@@ -19,136 +19,135 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain authors  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Chronici S. Benigni continuatio
 CHRONICI ABBATIAE S. BENIGNI CONTINUATIO.
 Non autem a nobis hujus antiqui sacrique divi Benigni modernis monasterii cultoribus praetermittenda sunt, et oblivioni tradenda, quae ad decus et ornatum hujus ecclesiae totiusque congregationis commodum fecerunt, seu concesserunt supradictorum abbatum, benefactorumque praeclarissimi successores. Quis enim digne venerabilium Patrum Jarentonis, Odonis, Hugonis, Roberti, aut Alexandri, sive illius maximi nostri benefactoris domni Claudii de Charmis benefacta enarrare valebit; aut eadem potius nixu toto discere non desiderabit? Itaque quoniam (ut ait quidam) plus movent exempla, quam verba, utque illorum exemplo bene vivere sancteque in congregatione hac conversari satagamus, cupiamusque, ad ipsorum balbutientes licet nobilissima praeclarissimaque gesta explicanda calamum (Deo concedente) adaptare audebimus, atque curabimus.
 
 
-[0847D] {#pl.162.0847d}
+[847D] {#pl.162.847d}
 De vigilantissimo pastore Jarentone.
 Jarento igitur hujus coenobii venerabilis post Halynardum tertius abbas electus (praefuerant enim Joannes et Adalbero, de quorum gestis nihil prorsus nobis reperiri potuit) ad hoc veniens monasterium illud ferme destitutum invenit: nam et forinsecus possessiones factione pravorum principum annullatae pene fuerant, interius autem observantia regularis, fervorque religionis tepefactus omnino videbatur. Sed ipsius venerandi Patris diebus satis amicabiliter, placide, et benigne hanc Ecclesiam visus est Deus respexisse, cum aliquantis antea temporibus ipsam miserabiliter visus fuerit (ut hoc modo loquar) despexisse. Is namque venerabilis pastor divino fultus auxilio, et religionis cultum in pristinum statum restituit, et non paucas possessiones amissas recuperavit, ac nunquam prius habitas sua prudentia acquirere meruit. Nam quia erat profundus scientia et eloquio, prudens consilio, principibus tam ecclesiasticis quam saecularibus valde placebat. Et quoties illos adisset, maximum in eorum curiis locum habebat, et ab ipsis magnifice muneratus redibat. Porro illi non satis erat per vicina sibi loca ecclesiae sibi commissae commoda parquirere, sed ad exteras et remotas regiones, in Hispaniam scilicet, atque Angliam pergendo, aurum, argentum, pallia, aliquanta autem et ecclesiastica ornamenta undecunque huc convehebat. Et ut fidelis minister quae sibi a fidelibus tradita fuerant, domus suae fideliter utilitatibus impendebat. Unde et contigit divina favente clementia, ut in diebus ejus tam religionis gratia, quam externarum rerum affluentia, super omnes sibi vicinas haec Ecclesia caput extulerit. Verum de possessionibus per cum recuperatis vel etiam acquisitis aliqua memoranda referamus. Hic venerabilis Pater sua industria cellam sanctae Mariae Cabilonensis recuperavit, necnon et cellam de Sarcophagis. Tuntardus 1 Valentinensis episcopus hortatu praefati Patris Jarentonis dedit nobis ecclesias quas in Valentinensi territorio habemus.
 
 
-[0849B] {#pl.162.0849b}
+[849B] {#pl.162.849b}
 Hugo quoque Bisuntinensis archiepiscopus favore ipsius Patris Jarentonis nobis contulit capellam de Logia novella. Necnon et Agano Eduensis episcopus etiam nobis dedit ecclesiam sancti Jacobi de Arneto. Ipso etiam interveniente duo nobiles viri sub eo conversi, dederunt alodium suum de Hischino, et S. Benigno de Bosco. Per ejus siquidem ac monachorum illius industriam habitari et reaedificari coeperunt villae istae: videlicet, Casnedus major et minor, Marcennarius, Varescis, et Misiniacus: ex quibus duas, Casnedum scilicet et Marcenniacum, ad anniversarium suum faciendum deputavit
 Hujus autem jam dicti Patris tempore venerandus Ecclesiae Bajocensis praesul, Odo vocatus, a suorum progenitorum Northmanniae comitum, qui hanc Divionensem Ecclesiam affectu unico dilexerunt, eamque rebus et possessionibus plurimum provexerunt, tramite salutari minime degenerans, imo potius imitator eorum perfectus existens, affectum ipsorum suo tempore studuit renovare, ut et sua et illorum memoria apud nos semper nova merito debeat perdurare. Cujus devotionis indicia, ut ex parte tangamus, cum vice quadam Urbanum papam intra Gallias constitutum expeteret, Divionem veniens a jam dicto Patre Jarentone, et fratribus hujus loci, tanta honorificentia exceptus est, ut sibi nimis incompetens videretur, si tanto eorum obsequio aequali vicissitudine non responderet, et suum erga eos affectum perenni testimonio comprobaret. Unde adhortante ipsum Willelmo Bajocensis Ecclesiae decano, pariterque Richardo Rothomagensi archidiacono, dedit sancto Benigno hujus Ecclesiae Divionensis protectori, per manum supra memorati abbatis Jarentonis, monasterium sive prioratum Sancti Vigoris extra urbem Bajocensium in monte Cirismatis situm, cum omnibus appenditiis suis, videlicet plenariam decimam totius villae in qua monasterium situm est, tam in hominibus et territorio quam in caeteris. Dedit et Burgenses quatuor, duos in campo Florido, et reliquos apud pontem Olberti, cum terra et consuetudinibus eorum. Dedit et plenariam decimam de villa Tur, cum terra presbyteri. Item ecclesiam de Olferes, ecclesiam de Cruceyo, et ecclesiam de Colgrino cum plenariis earum decimis, et terris ad ipsas pertinentibus, ac terris presbyterorum. Dedit et plenariam decimam de tota Crecavilla, cum terra presbyteri, ea videlicet quae ad ecclesiam pertinet. Constituit praeterea praesul supra nominatus ibidem fieri suam et omnium post futurorum pontificum, canonicorumque Bajocensium sepulturam. Verum quia haec omnia, et quae supra retulimus Divionensi ecclesiae in Galliis positus dederat, ipsam eamdem donationem post modum apud Bajocas in manu praefati abbatis, laude et testimonio clericorum suorum tradidit. Et charta facta non solum quae dederat confirmavit, sed insuper plura addidit: pecuniam scilicet multam, domos segetibus diversis refertas, animalium etiam promiscui generis greges, centenarium numerum excedentes.
 
 
-[0850B] {#pl.162.0850b}
+[850B] {#pl.162.850b}
 Multa Robertus episcopus. Lingon. tribuit S. Benigno. Jarento diem extremum clausit. Ademarus abbas. --Domnus Robertus, Ecclesiae Lingonensis episcopus, qui celsa regum Franciae ac ducum Burgundiae stirpe progenitus erat, postquam divina favente gratia pontificatus suscepit regimen, antecessorum suorum pontificum, qui hanc ecclesiam materno semper coluerunt affectu, ita se studuit informare exemplo, eorumque in se transferre animum, ut, quoad vixit, miro semper amore hunc locum dilexerit, et libertate munifica donis ingentibus cumulare studuerit. Denique Dei sanctique Benigni amore succensus, praefatique abbatis Jarentonis frequenti exhortatione commonitus, dedit nobis ecclesiam de Noant, cum capella sive sacello ejusdem castri, et omnibus tam ecclesiis quam altaribus ad ipsas pertinentibus. Dedit etiam ecclesiam de Claromonte, ecclesiam de Magnomonte, ecclesiam de Icio, ecclesiam de Casnedo, ecclesiam de Spaniaco, ecclesiam de Vareso, ecclesiam de S. Lupo, ecclesiam de Germani villare, ecclesiam de Riviaco, ecclesiam de Occeio, et ecclesiam de pago Adeleni curtis. Addidit praeterea ingens erga hunc locum suae benevolentiae documentum. Capella namque Wangionisrivi, juris erat Ecclesiae Divionensis, sed clericis illam tenentibus nullus inde veniebat profectus: unde frequenter a praedicto Patre Jarentone super hoc compulsus precibus, Guydonis etiam ejusdem castri nobilissimi domini crebra exhortatione commonitus, clericis inde remotis, tradidit eamdem capellam monachis cum omnibus quae ad ipsam pertinebant, ecclesiam videlicet de Sariscaco, cum omnibus ad eam pertinentibus, dimidiam capellam de Roecurte, et medietatem decimarum, ipsius ecclesiae de Masnili decimam totam: altare ecclesiae de Hericurte; terram de Grincurte: medietatem quoque decimarum de Columbeiaco, ubi sunt duae ecclesiae.
 
 
-[0850D] {#pl.162.0850d}
+[850D] {#pl.162.850d}
 Constituit etiam supradictus praesul Robertus, ut ecclesias Sancti Joannis et Philiberti, quae intra Divionem sitae sunt, liberius et quietius possideremus. Et ut presbyteri in eis celebrarent, aut subrogarentur, vel removerentur ad nutum abbatis, sive hujus loci monachorum, ipsosque presbyteros ab omni exactione presbyterii, episcopi vel archidiaconi immunes esse decrevit. Praecepit etiam praedictus episcopus ut totus panis qui in eisdem ecclesiis offerri consuevit, in refectorio fratribus apponi debeat: ut saepius dum corpora inde reficerent, largitoris animam ipsi quoque suis precibus recrearent. Suos autem dies in Domino clausit extremos praefatus Pater noster Jarento, migrans ad Dominum anno a Dominica Incarnatione millesimo centesimo quinto. Cui successit in regimine pastoralis officii Ademarus. Hic inter hujus ecclesiae benefactores connumerari meruit.
 
 
-[0851B] {#pl.162.0851b}
+[851B] {#pl.162.851b}
 Abbates S. Benigni. Hugo, Petrus, Petrus, Philippus. --Eo autem defuncto, huic congregationi praefuit in regimine Henricus: post quem Hugo, Petrus, et alius nomine Petrus, abbates successerunt. His decedentibus praefuit huic ecclesiae domnus Philippus abbas, qui inter praecipuos computatur, et reliquit eximiam in die obitus sui procurationem, pro ejusque anniversario plurima habemus bona.
 Joannes, Haymo, Petrus. --Circa haec tempora domui contulit huic quidam miles, nomine Richardus Bigot, quatuor jugera vineae, sita in campo Bertrand, cum tribus heminis frumenti. Odo etiam miles, ejusdem Richardi filius, dedit nobis tria jornalia vineae existentia in territorio Descolonges, pro anniversario suo singulis annis celebrando. Hi autem ambo in hoc loco sepulturam meruere. Dedit etiam nobilis femina Aglantina, uxor Bartholomaei militis de Villa Comitis, quadraginta solidos annualis redditus: quae et in hac ecclesia cum praefato conjuge, ac etiam filio tumulata est. Praefuerunt tunc huic monasterio Joannes et Aymo abbates, qui pauca gesserunt in regimine existentes. Petrus autem illis succedens in pastorali cura, multa ad ornatum et commodum suae ecclesiae dicitur gessisse.
 
 
-[0851C] {#pl.162.0851c}
+[851C] {#pl.162.851c}
 Nivaldus, Galterus, Adam, Gilebertus, Stephanus, Petrus, Richardus, Aymo, Hugo. --Successerunt huic subsequentes Patres: Nivaldus videlicet, Galterus, Adam, Gilebertus, qui de praecipuis hujus abbatiae benefactoribus est unus. Rainaldus 2 ejus successor pro anniversario procurationem fecit. Stephanus Raymundus Loys nobis plurima contulit bona. Hic ergo cum praecipuis meruit adscribi. Ipsius tempore (ut creditur) Otto dominus de Grandissono contulit huic monasterio, pro una missa quotidie in altari Sancti Stephani celebranda, triginta tres libras annualis reditus, et sexaginta solidos pro anniversario suo quotannis celebrando. Praefato venerabili Patre Stephano ad Christum migrante, electus est pro pastore venerandus Petrus. Hic fertur plurima nobis bona contulisse, quamvis a nobis nil per scripturas repertum sit: et ideo cum praecipuis adscriptus est: et habet in refectorio duodecim praebendas. Post hunc praefuerunt huic abbatiae Richardus et Aymo, qui et duodecim praebendas habent. Hujus autem diebus quidam Jacobus nomine dedit hujus loci monachis centum solidos Divionenses annui reditus sive census. Praemisso Aymone ad Christum properante, exsurrexit e medio venerandus prae cunctis Hugo de Arcu, honestissimae conversationis Pater, bonisque moribus adornatus. Hujus autem tempore contigit in hoc monasterio res terribilis atque miranda: turris namque lapidea in medio antiquae ecclesiae super bases lapideas summopere stabilita, dimensione longitudinis, latitudinis, et altitudinis copiosa, nobilique fabrica constructa, horribiliter corruit. Sed (o miranda res!) theca lignea, quae in inferiori parte ecclesiae pretiosissimas reliquias continebat, super duas columnulas lapideas stabilita, majus ruinae pondus sustinuit. Quae quidem theca omnino illaesa diruptis duabus columnulis nullo alio visibili supposito, per seipsam miro modo subsistebat. Lampades etiam quae in loco dictae thecae continuo in veneratione sanctarum reliquiarum ardebant, nec propter tantas ruinas, tamque terribilem flatum et sonitum, nec propter pulveris inexcogitatum turbinem exstinctae sunt.
 
 
-[0852B] {#pl.162.0852b}
+[852B] {#pl.162.852b}
 Hugo abbas aedificat ecclesiam S. Benigni. --Quid igitur isthaec praenuntiabant nisi novae reaedificationis istius templi divinam dispositionem, exaltationisque sanctarum reliquiarum futuram ordinationem designarent? Nam sicut sancto David a Deo fuit prohibitum aedificare domum Dei in Hierusalem, eo quod vir sanguinum esset, quod Salomoni ejus filio permissum est; sic etiam sanctis Patribus in hoc monasterio degentibus, ex aliquo Spiritus sancti consilio speciali, non fuit permissum domum Domini his reaedificare, sanctas reliquias exaltare; huic autem Salomoni Pacifico, praedicto videlicet Patri Hugoni, ex gratia privilegii specialis reservatum est. Et quoniam melior est obedientia victimis, ideo venerabilis supradictus Pater inspirationi divinae non recalcitrans, sed devotissime obtemperans, celeriter operi fabricae hujus ecclesiae (ut impraesentiarum est) porrexit dexteram. Quae quidem fabrica quantis excogitata vigiliis, quantisque sumptibus laboriosis exstructa fuerit, ipsamet loquitur et satis demonstrat. Completa autem anteriori parte jam dictae fabricae, quae juxta vulgare idioma presbyterium nuncupatur, saepedictus Pater secundum diu ante conceptum propositum aggreditur opus dulcissimum atque amantissimum; thecam videlicet argenteam decentissima textura conceptam, auro et argento, gemmisque compositam fabricare, in qua sanctae reliquiae, quae diu in imo latitaverant, honorifice conderentur. Qua completa, illius fretus adjutorio qui perficit et solidat omnia, convocavit praedictus Pater barones, archiepiscopos, episcopos, abbates, aliosque praelatos, dissimilitudine officiorum graduumque uni Domino famulantes, cum cleri et populi multitudine copiosa. Congregatoque tam nobili coetu pretiosissimas patroni nostri Christi athletae Benigni de loco ubi annis plurimis quieverant, reliquias amoventes, infra dictam thecam sive capsam, post majus altare decenter atque sumptuose in alto stabilitam, in hymnis et confessionibus Dominum benedicentes, cum maximo cleri populique gaudio condiderunt, anno a Christiana nativitate millesimo ducentesimo octogesimo octavo, quarto Kalendas Novembris.
 
 
-[0853A] {#pl.162.0853a}
+[853A] {#pl.162.853a}
 Hujus autem venerabilis Patris tempore, multi ex ejus progenie et alii multi extranei, huic ecclesiae et ejus habitatoribus multa bona contulerunt. Inter quos praecipuus fuit Hugo, dominus de Arcu, miles, et Marguareta ejus uxor. Qui quidem Hugo nobis dedit sexaginta solidos Viennenses, sitos et assignatos super homines Disier, recipiendos in die anniversarii sui per monachos hujus loci, quotannis celebrandi. Humbertus etiam de Arcu dedit tres heminas frumenti pro procuratione. Dedit etiam nobis quaedam nobilis domina, dicta Isabella de Pesinis, pro anniversario quadraginta solidos Turonenses, in die obitus sui annuatim percipiendos: haec autem moriens intus suam elegit sepulturam.
 
 
-[0853B] {#pl.162.0853b}
+[853B] {#pl.162.853b}
 Abbates Girardus, Henricus, Millo, Joannes, Otto, Petrus. --Plurimis denique in pastorali cura transactis annorum curriculis saepe memorato Hugoni venerando, atque plangendo Patri, ad aeterna gaudia feliciter migranti successit abbas Girardus. Post quem praefuit huic ecclesiae Henricus, deinde Millo. Quorum tempore pauca nobis benefacta reperiuntur exhibita. Sed his ad coelestia regna vocatis, successit venerabilis abbas nomine Joannes. Hic in die anniversarii sui procurationem fecit. Circiter haec tempora contulit nobis quidam presbyter motus devotione erga beatum patronum nostrum Benignum, Galterus de Boux nominatus, sex modios vini singulis annis pro suo anniversario. Imaginem quoque praedicti nostri protectoris Benigni nobis. libere donavit. In hoc loco post praefatum Joannem praefuit Otto, qui nihil ad suae ecclesiae ornatum reperitur gessisse. Cui successit Petrus, qui et praedecessori consimilis exstitit.
 
 
-[0853D] {#pl.162.0853d}
+[853D] {#pl.162.853d}
 Petrus alter, Joannes, Guillelmus, Petrus. --Post hos surrexit alius nomine Petrus qui cum praecipuis benefactoribus nostris scribi meruit. Hic (ut a quibusdam fide dignis audivi) a domno Hugone tunc Burgundiae comite ob sanctitatem qua fulgebat, morumque nobilitatem, a fratribus hujus loci cum humillimis precibus est expetitus, ut videlicet ipse Pater secum beati Jacobi ecclesiam quae est in Gallicia visitare dignaretur. Quod cunctis annuentibus monachis, feliciter complevit. Tandem autem Domino spiritum commendans, successores habuit Joannem, Guillelmum, et Petrum hujus loci abbates.
 Vladislaus dux Poloniae monachus. --Horum diebus licet pauci huic ecclesiae benefecisse reperiantur, unus tamen Joannes hujus loci monachus, qui faciendum curavit calefactorium dormitorii, fundavitque ligna huic necessaria, est inter caeteros annumeratus. Hugo de Ray prior Sancti Apollinaris cum Huot patre suo, et Marguareta matre ipsius, nobis contulerunt viginti francos, praeter domum de la Tannarie. Necnon vir illustrissimus ac nobilissimus nomine Voladislaus, qui prius fuerat dux Albus de Polonia; deinde in hoc loco monachus, sed sobole deficiente per papam dispensatus habitum relinquens, donec haeredem regni sibi successorem haberet. Tandem autem occumbens, hicque sepulturam eligens, huic coenobio contulit duo millia et quingentos florenos pro duobus anniversariis.
 
 
-[0854B] {#pl.162.0854b}
+[854B] {#pl.162.854b}
 Alexander de Monte-Acuto abbas. --Sed ut ad laudem venerabilis Alexandri de Monte-acuto, praedicti Petri successoris, quidquam enarremus, minime remittendus est calamus. Hic etenim hujus insignis Ecclesiae constitutus abbas, ipsam magnopere intus et foris continuo studuit adornare. Vascula namque argentea, necnon et pannos aureos, cum plurimis sericeis ornamentis, ac quidquid in ipsa ecclesia tunc decora erant, nobis contulit. Fundavit calefactorium refectorii, et similiter anniversarium suum, necnon eleemosynam tredecim pauperum in eadem die faciendam quarto Kalendas Maii. Hic praeterea venerandus Pater religionem in hoc loco prudentissime reformavit, manutenuitque et in nullo tepescere permisit quandiu vixit. Totum etiam monasterium strenue gubernavit, reparavit, et in multis decoravit. Dereliquit interea memoratus Pater Alexander successori suo Joanni circiter sex millia aureorum, praeter caetera bona. Et ut summatim de eo perstringam, ei non credimus aequalem huic loco praefuisse usque ad abbatem Hugonem, qui (ut supra meminimus) ecclesiam thecamque argenteam fabricavit. Hic etiam Alexander dicare fecit ecclesiam hujus monasterii; in crastino autem ejusdem dedicationis annuatim solemne anniversarium sibi ab hujus loci conventu libere concessum. Hic fecit bis refundi magnam campanam quae Benigna nuncupatur. Justitiam supradicti nostri monasterii, quam pene amittebamus, recuperavit, ac solemnia aresta parlamenti Parisiensis super ea obtinuit.
 
 
-[0854D] {#pl.162.0854d}
+[854D] {#pl.162.854d}
 Joannes abbas. --Hujus reverendi nostri pastoris tempore quidam vocatus Joannes, qui in hac domo conversus erat, nobis donavit pro anniversario suo singulis annis per hujus loci fratres celebrando quatuor viginti francos, et multa alia nobis fecit. Insuper faciendum curavit crucifixum qui in angulo claustri depingitur. Praenominatus autem venerabilis Pater Alexander, postquam pluribus annorum curriculis abbatiam de Flaviniaco (prius enim illic abbas fuerat) ac etiam praesens coenobium devotissime gubernavit, a Christo evocatus est, anno ab ipsius Domini nostri millesimo quadringentesimo decimo septimo, die quinta mensis Septembris, nobis relinquens successorem, quem praenominamus Joannem de Marcha, abbatem.
 
 
-[0855A] {#pl.162.0855a}
+[855A] {#pl.162.855a}
 Stephanus. --Eo autem die obeunte, huic loco abbas fuit nomine Stephanus. In cujus diebus quidam Renaudotus vocatus, ducis Burgundiae cubicularius, ac in hoc loco bastonarius, perpetuo fundavit missam in altari Sancti Pauli, quod de novo aedificavit, ipsum dotando quadraginta libris. De quibus viginti quatuor dantur cantori et refectoriario, eam celebrantibus, reliquum vero conventui remanet. Dedit etiam praefatus Renaudotus in fine vitae suae ducentos aureos pro duorum anniversariorum fundatione.
 
 
-[0855B] {#pl.162.0855b}
+[855B] {#pl.162.855b}
 Petrus, Hugo de Monte Cuniculo. --Petro autem abbate post praemissum Stephanum regiminis hujus Ecclesiae curam gerente, Joannes de Laudona cognominatus hujus coenobii eleemosynam dedit nobis, viginti solidos redditus annui, assignatos supra domum quamdam sitam in castro de Jusseio. Dederunt etiam nobis Joannes de Visen consiliarius domini ducis Burgundiae, et Joanneta uxor ejus, vas argenteum, in quo repositum est os brachii sancti Laurentii martyris. Tandem migranti ad Dominum Petro supramemorato Patri successit venerabilis Hugo de Monte Cuniculo. Cujus tempore frater Joannes Broissandi hujus coenobii camerarius, reaedificari fecit aulam conventus, situatam juxta domum Camerarii, ac domum Albani, cum torculari sitam ante ecclesiam Sancti Philiberti. Hic etiam fundavit pictantiam carnium, quae ter in hebdomada a Pascha usque ad Ascensionem Domini fratribus in refectorio distribuitur. Item fundavit dietam carnium faciendam in festo beatae Mariae Magdalenae. Fundavit etiam lampadem cum oleo jugiter ardentem ante altare beatae Mariae in navi ecclesiae. Etiam fundavit luminare in festivitatibus ejusdem beatae Virginis, ut fit in festis apostolorum; ac etiam luminare duorum anniversariorum suorum, ut mos est facere in aliis praecipuis. Andreas de Mommoreto in hoc loco infirmarius, tunc nobis dedit imaginem sancti Blasii argenteam, auroque amplissime decoratam, cum una ditissima cappa aurea. Pro anniversario suo Jacobus etiam praedicti Andreae frater, subprior de Lareyo dedit Conventui centum libras Turonenses manualiter tradendo, cum cappa de colore quem vulgariter dicunt cramoisi, pro suo anniversario. Femina quaedam dicta Agnes de Cyterneio, nobis etiam donavit triginta solidos, sitos ac assignatos supra quamdam domum sitam in Coemeterio.
 
 
-[0855D] {#pl.162.0855d}
+[855D] {#pl.162.855d}
 Humbertus de Saulbiez. --Praemissus autem Pater Hugo pro fundatione unius anniversarii nobis contulit ducentos aureos, cum quatuor libris Turonensibus. Fecit etiam fieri campanas sive tympana in hac ecclesia. Dedit praeterea sex viginti francos pro facienda procuratione in translatione sancti Patris Benedicti. Migravit autem ad Dominum anno ipsius Incarnationis millesimo quadringentesimo sexagesimo septimo. Post hunc praefuit in hujus Ecclesiae pastorali cura domnus Humbertus de Saulbiez, qui fieri jussit expensis propriis magnam vitream ad introitum ecclesiae existentem. Hujus diebus prior de Arneto, nominatus Guillelmus d' Aguilly, dedit hujus monasterii habitatoribus viginti libras Turonenses annui census, redimibiles pretio trecentarum librarum.
 
 
-[0856A] {#pl.162.0856a}
+[856A] {#pl.162.856a}
 Walterius de Falerenco, Ludovicus de Tintavilla. --Huic Humberto successit Walterius de Falerenco cognominatus. Hic septingentos aureos (ut dicunt) conventui distribuit. Imo pro ejus intentione dici debet in missa de beata Maria, collecta Inclina: et post praedictam missam (quae scilicet dicitur in veteri ecclesia) quotidie dici debet antiphona de praedicta beata Virgine, cum collecta de eadem; et Deus cui proprium, pro ipso Patre. Morientem autem subsecutus est in regimine venerandus Pater Ludovicus, qui de Tintavilla vocatus est: sed pauca gessisse repertus est.
 
 
-[0856B] {#pl.162.0856b}
+[856B] {#pl.162.856b}
 Circiter haec tempora religiosus quidam, nominatus Benignus de Chemilli, in hac domo camerarius, fundavit missam de beata Dei Genitrice, singulis diebus Sabbati celebrandam, et in omnibus solemnitatibus ejusdem beatae Virginis eamdem missam dici quoque instituit. Guillelmus Regnandiu, hujus domus prior claustralis, manualiter nobis dedit centum libras Turonenses pro uno anniversario. Godefridus etiam cognominatus Domboys, hujus loci camerarius, contulit huic monasterio tres heminas frumenti, singulis annis per nos recipiendas.
 
 
-[0856C] {#pl.162.0856c}
+[856C] {#pl.162.856c}
 Claudius de Charmis. Ejus morum probitas. --Post praemissos autem omnes venerabiles pastores, nobis Deus veram in Ecclesia sua lucernam suscitare voluit, vigilantissimum videlicet gregis sui pastorem, venerandumque Patrem ac dominum, dominum Claudium de Charmes, sacri hujus coenobii abbatem meritissimum, qui ex nobilissima Divionensium procerum prosapia exortus, a puerilibusque diebus in hoc loco sacro beatissimi Patris nostri Benedicti habitu vestitus, cum primum ad annos pervenisset discretionis, primo coepit in vinea Domini florere, ac magis magisque pullulare. Fuit namque ob praeclaram, qua praefulgebat, prudentiae modestiam, ac piam in omnes benignitatem, morum quoque honestatem, hac in domo subcellerarius, eleemosynarius etiam constitutus est. Quodam vero futurae praesagio sublimitatis, hic etiam sacristiae certis temporibus habere meruit officium. Et ut paucis perstringam, sicut de venerabili Patre Halinardo supra tactum est, omnia hujus Ecclesiae ferme officia solerter et sedulo prudenterque exercuisse visus est.
 
 
-[0856D] {#pl.162.0856d}
+[856D] {#pl.162.856d}
 Tandem autem defuncto reverendo Patre Ludovico de Tintavilla (cujus supra meminimus) hujus loci abbate, non vi armorum, equorumve strepitu, neque etiam ob nobilitatis, qua praepollebat, celsitudinem, imo potius probis id exposcentibus suis moribus, ob bonamque vitae per omnia jam cognitae famam, ac divina, ut pie creditur, hoc concedente voluntate, ad pastorale hujus Dominicae domus electus est officium. Hic autem in dominico agro ut sedulus cultor, ac fidelis dispensator, talentum sibi creditum, non in terram fodiens, aut abscondens, sed ad decus honoremque ac utilitatem et ornatum Domini sui et sponsae sanctae matris Ecclesiae totis viribus explicare decrevit.
 
 
-[0857A] {#pl.162.0857a}
+[857A] {#pl.162.857a}
 Quae contulerit beneficia describuntur. --A capite namque incipiens praefatus Pater in hac domo campanile seu tympanibulum mirando quidem ac prae caeteris excolendo opere constitui, plumbeisque laminis ac magnifice collocatis cooperiri jussit, prout cunctis ad hunc locum accedentibus facillime perspicitur. Ipsam quoque ecclesiam propriis expensis dealbari fecit, ornatiusque quam antea fuerat, decoravit. Fecit etiam praefatus abbas refundi magnum signum, sive tympanum aut cymbalum, quod in benedictione beati Benedicti nomen assumere voluit, multasque metalli libras in eo addidit. Crucem quoque quae ante majus altare erigitur, deaurari fecit.
 
 
-[0857B] {#pl.162.0857b}
+[857B] {#pl.162.857b}
 Anno praeterito centesimo quinquagesimo et uno, die quarta mensis Januarii, donavit, et manualiter tradidit praefatus venerabilis Pater, ipsum fervida monente devotione, priori et conventui hujus supra nominati monasterii, summam trium millium librarum Turonensium, pro acquirendis censibus et redditibus. Ea videlicet intentione quod in praefato monasterio pro se suisque omnibus parentibus, familiaribus, benefactoribus vivis ac defunctis, pro spe salutis et incolumitatis suae, singulis diebus, perpetuisque temporibus per fratres ipsius monasterii celebrentur et dicantur duae missae. Prima scilicet alta voce, cum diacono et subdiacono in majori altari hujus praedicti monasterii, forma et modo quibus consueverunt aliae missae conventuales in ipsa ecclesia celebrari. Secunda autem submissa voce celebrabitur per unum fratrem monasterii praedicti, in loco, et modo, et tempore fundationis earumdem super hoc confectis litteris plenius declaratis.
 
 
-[0857D] {#pl.162.0857d}
+[857D] {#pl.162.857d}
 Praefatus nihilominus Pater venerabilis Claudius de suprascriptis nobis a se libere collatis beneficiis minime contentus, sed devotionis ampliori fervore tactus, acceptantibus praenominatis priore et conventu, dedit manualiterque tradidit priori et conventui summam duorum millium et quatuor centum librarum Turonensium, intentione qua supra, acquirendi census et redditus, pro solutione servitiorum divinorum quae fieri cupiebat et intendebat. Instituit namque praefatus abbas ultra supra declarata suffragia, ut singulis quatuor temporibus, die videlicet Mercurii, celebrentur per tres priores hujus praedicti coenobii, tres magnae missae in jam dicto majori altari, et centum parvae, quae nullibi dicantur nisi in praedicti S. Benigni ecclesia per fratres ipsius monasterii, vel alios religiosos, aut saeculares, prout in jam dictis litteris declaratur. Dici etiam debent per praedictos fratres die Martis praecedente dictam Mercurii quatuor temporum diem, post prandium alta voce et solemniter, vigiliae pro defunctis cum novem psalmis et novem lectionibus.
 
 
-[0858A] {#pl.162.0858a}
+[858A] {#pl.162.858a}
 Item intendit saepedictus Pater, ut per praedictos fratres ipsius monasterii singulis diebus Adventus, et Quadragesimae, hora secunda post meridiem, dicantur etiam integraliter, solemniter, et alta voce vigiliae defunctorum novem psalmorum, et novem lectionum, exceptis Dominicis diebus in quibus non dicuntur. Quae scilicet suffragia sive servitia divina qui dixerint, et ipsis interfuerint, summas in supra dictis litteris ad hoc confectis declaratas, ab hujus dicti monasterii pitanciario erunt recepturi. Non tantum autem praedictas pecunias nobis contulit praememoratus abbas Claudius, imo etiam plurima donavit ecclesiae ornamenta aurea et serica. Dedit namque ad ornatum suae ecclesiae divinumque cultum exaltandum, unam pretiosissimam ac ditissimam casulam cum dalmatica atque tunica. Quae videlicet ornamenta auro fulgentissimo abundanter sunt conserta ac composita. Dedit insuper cuppam argenteam, in qua reconditur Dominicum corpus, multo auro copiosissime decoratam. Deinde fieri fecit armariola ad sinistram partem majoris altaris novae ecclesiae statuta; quorum partes interiores ferreae sunt in modum trilicis sive fenestrellularum quarumdam fabricatae, auroque magnifice deauratae, ut inibi decentius reverentiusque reconderentur sacrae ac pretiosae ipsius ecclesiae reliquiae: et maxime cervices sive capita sanctorum, videlicet Benigni Patris nostri, Gregorii Lingonensis episcopi nostri fundatoris, et Radegundis Francorum reginae. Quae scilicet Gregorii et Radegundis capita ipse dominus Pater Claudius multo argento auroque sicuti exstant ornavit, munivit et decoravit amplissime. Pilas etiam sive columnas, aut si mavis pilaria, ex aurichalco conflata ante praedictum altare, ac ad ipsius altaris ornatum, sex numero construi fecit. Quae desuper sex angelorum Christi passionis insignia repraesentantium imagines sustinent; auroque ditissime decorata et insignita, cunctis facilius cernentibus apparere possunt.
 
 
-[0858D] {#pl.162.0858d}
+[858D] {#pl.162.858d}
 Urbs Divio obsidetur. --Circa annum Dominicae incarnationis millesimum quingentesimum decimum tertium, christianissimo rege Ludovico duodecimo in Francia triumphante, in hac autem domo praesidente memorato reverendo Patre, gens Suevorum, sive, ut eos quidam nominant, Helvetiorum, gens quidem fera et avara, de Germaniae partibus egrediens, non quae domini sui sunt, sed propria sectans, ad jussum (ut dicebant) Maximiliani tunc imperatoris Divionem obsedit, vastassetque ac depopulata fuisset, si non sanctissimi protectoris nostri Benigni, ad quem confugiebant, sacrorumque in hac Divionensi oppido quiescentium sanctorum precibus, ac prae meritis esset liberata. Divino enim nutu, pacto inter nos et ipsos super maxima pecuniae summa ipsis danda facto, ad propria remigrarunt. Sed non sine praedicti Patris, totiusque congregationis gravi infortunio. Tunc etenim combusta fuere S. Nicolai suburbia; necnon divi Petri ac sancti Spiritus. Ex quibus plurimi nobis singulis annis proveniebant census et redditus. Apud Sanctum Appollinarem omnia vastarunt, gravissimumque tunc detrimentum sustinuit illius loci prioratus. Alii quoque vicinorum locorum habitatores multa perdiderunt: excedebant enim praefati hostes ultra quadraginta quinque millium hominum numerum. Dederunt autem pro nostri ereptione coenobii ab ipsorum hostium manibus tam memoratus abbas quam etiam conventus, duo millia librarum argenti, ultra jam dicta gravissima incommoda. Inde autem ob devotionem quam ad beatum Urbanum Lingonensis Ecclesiae episcopum, hic olim sepultum, nunc quoque quiescentem, habebat praefatus venerabilis abbas, fecit fabricari capsam argenteam auroque plurimo decoratam, ut ibidem sanctae pretiosaeque praesulis reliquiae conderentur honorifice. His temporibus quaedam femina, Guillemeta nomine, mater Stephani, mulier quondam mercatoris, qui sub theca seu capsa beatissimi patroni Benigni sensum precibus ejusdem recuperavit, migravitque in pace ad Dominum, pro anniversario ipsius nobis dedit summam centum librarum, quam manualiter tradidit conventui. Joannes Callot, magister camerae, nobis donavit pro suo anniversario singulis annis per nos celebrando etiam summam centum librarum Turonensium; Joannes Moreaul hujus monasterii infirmarius, ad nostrae ecclesiae ornatum, et ad divinum officium reverentius peragendum, dedit unam cappam auream amplam valde, ac miro modo compositam. His etiam diebus Theobaldus Demipont cognominatus, nobili prosapia ortus, et in hoc loco monachus devotione praemotus, fundavit et instituit luminare in die solemnitatis corporis Christi, et per octavas. Pro quo debent duo cerei ante armariola lapidea, in quibus reconditur praedictum sacramentum, continuo diu noctuque lucere. Recepitque thesaurarius pro hoc singulis annis unum francum monetae. Frater Joannes conversus apud Lariacum moram trahens, nobis pro suo anniversario manualiter tradidit quadraginta francos.
 
 
-[0859D] {#pl.162.0859d}
+[859D] {#pl.162.859d}
 Praefatus denique venerabilis Pater cum supra scriptis ornamentis huic loco per eum concessis, nobis dedit duas pulcherrimas ac ditissimas aureas cappas, arte quidem praeclarissima compositas. Contulit etiam nobis ornamenta majoris altaris viridia, compositione sericea, una cum duabus cappis, casula, dalmatica, etiam viridibus.
 
 
-[0860A] {#pl.162.0860a}
+[860A] {#pl.162.860a}
 Hic autem reverendissimus Pater, velut omnibus charus erat, ab omnibusque amabatur, suosque potenter tuebatur, ita ab omnibus expetebatur. Gregis enim Dominici apud Sanctum Germanum Autissiodorensem custos electus fuit; illiusque multis annis prudentissime cunam gessit. Sed tandem honore postposito, tradito quoque onere religiosissimo viro domino Francisco de Bello joco, qui ejus consanguineus erat, litterisque ac scientia, morum etiam probitate pollens, hujus loci camerarius annis multis exstiterat, eum abbatem instituendo. Alias denique abbatias recusavit, Sancti scilicet Joannis Reomensis, Sanctique Sequani. Quas ambas humili prece ipsi de ejus bona conversatione certiores facti obtulerunt illarum cultores: cui per resignationem successit quidam vocatus abbas.
 
 
-[0860B] {#pl.162.0860b}
+[860B] {#pl.162.860b}
 Oremus igitur cuncti, qui sub eorum protectione degimus, uti ille qui cuncta sub pedibus videt, moderaturque, et nutu proprio gubernat, ambos nobiscum diu vivere permittat sanos et incolumes; praestet sibi commissum gregem moribus et verbis instruere, ac docere concedat, et inspiret: quatenus post hujus aerumnarum vallis diuturnos labores, eos cum familia credita in aeterna sua tabernacula, perpetuamque haereditatem suscipere dignetur Dominus Jesus Christus, qui cum Genitore, sacroque Flamine vivit et gloriatur per aeterna saecula.
 Multa autem huic sacro collata coenobio beneficia fuerunt, praesenti nunc inserenda pagina: verum quoniam prolixum foret cuncta recensere, precantes ut haec lectori satisfaciant, operi finem imponimus.
 
 ### Ad insignis praeclarique Patris, ac domini domini Claudii de Charmis, sacri, divi Benigni Divionensis coenobii abbatis optime meriti, laudem conditum subsequitur exile carmen.
 
 
-[0860C] {#pl.162.0860c}
+[860C] {#pl.162.860c}
 Ad insignis praeclarique Patris, ac domini domini Claudii de Charmis, sacri, divi Benigni Divionensis coenobii abbatis optime meriti, laudem conditum subsequitur exile carmen.
 Clarus in hoc claram claro cum nomine vitam Ducens coenobio, Claudius abba fuit. Protulit illustris praecelsa Divio prole, Sed voluit nobis hunc Deus esse Patrem. Aeneas Teucris, Samson quae fecit Hebraeis, Quae Solymis Salomon, contulit ipse suis. Exaltata bonis haec est ecclesia multis, Subsidioque hujus facta decora Patris. Ille suos tutus semper protexit, et omni Nixu commissas multiplicavit oves. Nestoreos illi dones Deus ipse per annos Vivere; Phoenicis compleat hicque dies. Parcaque cum tenerum distraxerit aspera filum, Spiritus aethereos expetat (oro) lares.
 
 
-[0860D] {#pl.162.0860d}
+[860D] {#pl.162.860d}
 Amen.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Tuntardus. Acherius emendat, Gontardus. Rainaldus. Alias, Raymundus.

@@ -1,17 +1,17 @@
 ---
-id: pg.046.629
-sigla: pg.46.notes-of-various-authors
+id: pg.046.629.grc
+work: pg.046.629
 title: "Notes of Various Authors"
-work: "Notes of Various Authors"
 creator: "Gregory of Nyssa"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 46"
+authority-type: father
+edition: "PG 46"
 columns: "1181–1249"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/629.xml)"
 status: current
-anchors: "sigla.reference — {#pg.46.colN}"
+anchors: "migne-column — {#pg.46.colN}"
 ---
 
 # Notes of Various Authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.46.colN}"
 **Author**: Gregory of Nyssa  
 **Series**: PG 46  
 **Columns**: 1181–1249  
-
 [1181] {#pg.46.1181}
 τὸν, πρὸς δεύτερον γάμον μὴ ἔλθητε. Οὕτω γὰρ μακαριώτερον ἔσεσθαι Παῦλος ὑμᾶς περὶ τούτου διαβεβαιοῦται. Προσαγάγωμεν καὶ ἡμεῖς ἐπὶ τὸ ἄνω θυσιαστήριον ὡς ζεῦγος τρυγόνων τὴν τῆς ψυχῆς καὶ τοῦ σώματος καθαρότητα· ἢ ὡς δύο νεοσσοὺς περιστερῶν τὸ προνοεῖσθαι καλὰ, οὐ μόνον ἐνώπιον Κυρίου, ἀλλὰ καὶ ἐνώπιον ἀνθρώπων, ἵνα πάντα καὶ ἡμεῖς πνευματικῶς κατὰ τὸν θεῖον νόμον τελέσαντες, ἐν σοφίᾳ τε καὶ χάριτι προκόπτοντες, καὶ εἰς μέτρον ἡλικίας τοῦ πληρώματος τοῦ Χριστοῦ φθάνοντες, καὶ τὸν ἔσω ἄνθρωπον τελειούμενοι, καὶ Πνεύματος ἁγίου γινόμενοι ἐνδιαίτημα, ὑποστρέψωμεν εἰς τὴν πατρίδα ἡμῶν τὴν ἀληθινὴν, τὴν ἐπουράνιον Ἱερουσαλὴμ, ἐν ᾗ καταξιωθείημεν τῆς μακαρίας καὶ διηνεκοῦς εὐφροσύνης τε καὶ βασιλείας ἀπολαύειν ἐν Χριστῷ Ἰησοῦ, ᾧ δόξα καὶ κράτος σὺν τῷ Πατρὶ καὶ τῷ ἁγίῳ Πνεύματι, νῦν καὶ ἀεὶ καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.
 

@@ -1,25 +1,24 @@
 ---
-id: pl.083.6041
-sigla: pl.83.questions-on-the-old-and-new-testament
+id: pl.083.6041.la
+work: pl.083.6041
 title: "Questions on the Old and New Testament"
-work: "Questions on the Old and New Testament"
 creator: "Isidore of Seville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
-columns: "83–0206D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 83"
+columns: "83–206D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6041.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Questions on the Old and New Testament
 
 **Author**: Isidore of Seville  
 **Series**: PL 83  
-**Columns**: 83–0206D  
-
+**Columns**: 83–206D  
 [83] {#pl.83.83}
 Quaestiones de Veteri et Novo Testamento
 SANCTI ISIDORI HISPALENSIS EPISCOPI DE VETERI ET NOVO TESTAMENTO QUAESTIONES.
@@ -28,7 +27,7 @@ SANCTI ISIDORI HISPALENSIS EPISCOPI DE VETERI ET NOVO TESTAMENTO QUAESTIONES.
 QUAESTIO PRIMA.
 
 
-[0201A] {#pl.83.0201a}
+[201A] {#pl.83.201a}
 249 1 1. Dic mihi, quid est inter Novum et Vetus Testamentum? Respondit: Vetus est peccatum Adae; unde dicit Apostolus: Regnavit mors ab Adam usque ad Moysen (Rom. V, 14) , et reliqua. Novum est Christus de Virgine natus.
 2. Unde Propheta dicit: Cantate Domino canticum novum: quia homo novus venit; nova praecepta attulit, id est, Novum Testamentum.
 
@@ -38,14 +37,14 @@ QUAESTIO II.
 4. Vetus est, quando res alienas tollit homo; Novum, quando propria largitur. Vetus est, quando malum pro malo redditur, unde dicitur: Oculum pro oculo, dentem pro dente, et caetera, quae ad vindictam pertinent. Novum est inimicos diligere. Dominus dixit in Evangelio: Diligite inimicos vestros; benefacite his qui oderunt vos (Matth. V, 44) .
 
 
-[0201B] {#pl.83.0201b}
+[201B] {#pl.83.201b}
 250 3 5. Vetus est, peccatores in infernum descendere; Novum est, conversos in regnum Domini introire. Et Vetus erit omnes peccatores et impios ad diem judicii in infernum descendere, ubi semper manebunt. Novum est omnes justos in regnum Domini introire; unde sanctus Petrus dicit: Novus homo, et nova terra (II Petr. III, 13) ; et nova erunt in memoria priora.
 4 6. Et Vetus erit in igne purgatorio pro minutis peccatis purgari; Novum, quando purgatus exinde fuerit in regnum Domini.
 
 ### QUAESTIO III.
 
 
-[0201C] {#pl.83.0201c}
+[201C] {#pl.83.201c}
 QUAESTIO III.
 5 7. Dic mihi, liber quibus modis dicitur. Respondit: Quatuor: libri dicuntur ad legendum, vel liberandum. Codex dicitur ad condiendum. Volumen dicitur ad volvendum.
 
@@ -53,7 +52,7 @@ QUAESTIO III.
 QUAESTIO IV.
 
 
-[0202A] {#pl.83.0202a}
+[202A] {#pl.83.202a}
 6 8. Dic mihi, prima littera a pro quo accepit nomen a? De angelis, de ante saecula, de Adam, de anima.
 
 ### QUAESTIO V.
@@ -69,7 +68,7 @@ QUAESTIO VII.
 7 11. Dic mihi, pro quo dixit Dominus ad Abraham: Exi de 251 terra tua, et de cognatione tua, et de domo patris tui (Gen. XII, 1) ? Abraham personam Christi gerebat. Sicut Abraham dimisit terram, et cognationem, et domum patris sui; venit in terram, quam ignorabat: ita et Christus dimisit gentem suam, hoc est, Judaeorum.
 
 
-[0202B] {#pl.83.0202b}
+[202B] {#pl.83.202b}
 8 12. Ita eximus de terra nostra nos, quando de divitiis hujus mundi, et de facultatibus contemnimus, et de cognatione nostra, hoc est, vitiis, et de domo patris nostri, hoc est, de memoria hujus mundi.
 
 ### QUAESTIO VIII.
@@ -83,14 +82,14 @@ QUAESTIO IX.
 ### QUAESTIO X.
 
 
-[0202C] {#pl.83.0202c}
+[202C] {#pl.83.202c}
 QUAESTIO X.
 15. Dic mihi, clerus in cujus lingua dicitur? Respondit: In Graeca; in Latina sors Domini interpretatur.
 
 ### QUAESTIO XI.
 
 
-[0203A] {#pl.83.0203a}
+[203A] {#pl.83.203a}
 QUAESTIO XI.
 16. Dic mihi, abba qua lingua dicitur? Hebraice, Graece pater, Latine genitor.
 
@@ -109,7 +108,7 @@ QUAESTIO XIV.
 ### QUAESTIO XV.
 
 
-[0203B] {#pl.83.0203b}
+[203B] {#pl.83.203b}
 QUAESTIO XV.
 11 20. Dic mihi, quibus modis creditur Deus? Respondit: Tribus sive quatuor, id est, Deus bonus, perfectus, omnipotens, sempiternus debetur credi, quia sine his dici non potest Deus.
 
@@ -124,7 +123,7 @@ QUAESTIO XVII.
 ### QUAESTIO XVIII.
 
 
-[0203C] {#pl.83.0203c}
+[203C] {#pl.83.203c}
 QUAESTIO XVIII.
 13 23. Dic mihi, cur Adam accepit mandatum? Respondit: Ne se Deum putaret, sed subditum.
 
@@ -139,14 +138,14 @@ QUAESTIO XX.
 ### QUAESTIO XXI.
 
 
-[0203D] {#pl.83.0203d}
+[203D] {#pl.83.203d}
 QUAESTIO XXI.
 15 26. Dic mihi, cur circumcisus est Dominus, et circumcidere non debent homines? Respondit: Quia circumcisionem ad finiendum Vetus Testamentum fecit, baptismum vero ad incipiendum Novum.
 
 ### QUAESTIO XXII.
 
 
-[0204A] {#pl.83.0204a}
+[204A] {#pl.83.204a}
 QUAESTIO XXII.
 27. Dic mihi, cur esuriit Salvator? Ut illuderet Satanam.
 
@@ -162,7 +161,7 @@ QUAESTIO XXIV.
 QUAESTIO XXV.
 
 
-[0204B] {#pl.83.0204b}
+[204B] {#pl.83.204b}
 254 16 30. Dic mihi, cur dictum est: Oculum pro oculo, dentem pro dente, et reliqua quae ad vindictam pertinent? Respondit: Ut esset timor in populo, ne quidquam liceret quod sibi nolebat.
 
 ### QUAESTIO XXVI.
@@ -176,7 +175,7 @@ QUAESTIO XXVII.
 ### QUAESTIO XXVIII.
 
 
-[0204C] {#pl.83.0204c}
+[204C] {#pl.83.204c}
 QUAESTIO XXVIII.
 18 33. Dic mihi, quid intelligitur in hoc quod dicitur: Da partes VII, necnon et VIII. Respondit: Judaei non dederunt partes VIII, denegantes resurrectionem diei Dominicae; sed dederunt partes VII, credentes Sabbato. Tu vero crede et honora utrumque, id est, nova et vetera legis, ut non sis Judaeus, neque gentilis.
 
@@ -191,11 +190,11 @@ QUAESTIO XXX.
 ### QUAESTIO XXXI.
 
 
-[0204D] {#pl.83.0204d}
+[204D] {#pl.83.204d}
 QUAESTIO XXXI.
 
 
-[0205A] {#pl.83.0205a}
+[205A] {#pl.83.205a}
 36. Dic mihi, quantos, vel quales spiritus creavit omnipotens Deus? Respondit: Tres: unum, qui carne non tegitur, id est, angelorum; alium, qui carne tegitur, et non cum carne morietur, id est, hominum; tertium, qui carne tegitur, et cum carne morietur, id est, jumentorum et brutorum animalium. Homo itaque sicut in medio creatus est, ut esset inferior angelorum, superior jumentorum.
 
 ### QUAESTIO XXXII.
@@ -206,7 +205,7 @@ QUAESTIO XXXII.
 ### QUAESTIO XXXIII.
 
 
-[0205B] {#pl.83.0205b}
+[205B] {#pl.83.205b}
 QUAESTIO XXXIII.
 39. Dic mihi, regnum Dei quibus modis intelligitur? Respondit: Quinque: id est, Christus, fides, Evangelium, Ecclesia praesens, vel ipsum regnum coelorum. Non fuit poenitentia praedicata ante Joannem, quia ipse dixit: Poenitentiam agite; appropinquavit enim regnum coelorum (Matth. III, 2) .
 
@@ -217,7 +216,7 @@ QUAESTIO XXXIV.
 ### QUAESTIO XXXV.
 
 
-[0205C] {#pl.83.0205c}
+[205C] {#pl.83.205c}
 QUAESTIO XXXV.
 24 41. Dic mihi, quomodo, vel quando implevit Christus septem gradus? Respondit: Primus gradus lector, quando aperuit librum Isaiae prophetae, et dixit: Spiritus Domini super me (Luc. IV, 18) .
 25 42. Secundus gradus exorcista, quando ejecit VII daemonia de Maria Magdalene.
@@ -225,7 +224,7 @@ QUAESTIO XXXV.
 27 44. Quartus gradus diaconus, quando lavavit pedes discipulorum suorum.
 
 
-[0206A] {#pl.83.0206a}
+[206A] {#pl.83.206a}
 28 45. Quintus gradus presbyter, quando benedixit panem, et fregit, dedit discipulis suis. Istos quinque gradus ante passionem implevit Christus.
 29 46. Sextus gradus ostiarius, quando dixit: Tollite portas, principes, vestras, et elevamini, portae aeternales (Psalm. XXIII, 7) .
 257 30 47. Septimus gradus episcopus, quando levavit manum suam super capita discipulorum suorum, et benedixit eos.
@@ -235,7 +234,7 @@ QUAESTIO XXXVI.
 31 48. Dic mihi, quid est hoc quod dixit Dominus in Evangelio: Facilius est camelum per foramen acus transire, quam divitem in regnum Dei introire? Respondit: Quid per camelum, nisi gentiles homines significat? quia antequam Christus veniret, tortuosi, et gembrosi erant, idola adorando, vel colendo.
 
 
-[0206B] {#pl.83.0206b}
+[206B] {#pl.83.206b}
 49. Quid per illud foramen, nisi incarnatio Christi in utero sanctae Mariae describitur? Quid per illum divitem, nisi Judaei, qui de legis littera se divites sperabant?
 32 50. Tria refugia Domini habebant, id est, in monte, in deserto, et in mare. Exemplum nobis ad altiorem justitiam ascendere tanquam in monte; contemplativa sectari, tanquam in deserto; fugere, tanquam in mare.
 
@@ -246,7 +245,7 @@ QUAESTIO XXXVII.
 ### QUAESTIO XXXVIII.
 
 
-[0206C] {#pl.83.0206c}
+[206C] {#pl.83.206c}
 QUAESTIO XXXVIII.
 34 52. Septem sunt modi praedicationis, id est, docendo, persuadendo, increpando, arguendo, terrendo, mulcendo et promittendo: hoc est, docendo discipulos, persuadendo personis, increpando superbos, arguendo contrarios, terrendo trepidos, mulcendo iracundos, 258 promittendo pravis et bonis, pravis tormenta, bonis vitam aeternam.
 
@@ -257,7 +256,7 @@ QUAESTIO XXXIX.
 ### QUAESTIO XL.
 
 
-[0207A] {#pl.83.0207a}
+[207A] {#pl.83.207a}
 QUAESTIO XL.
 54. Dic mihi, infans parvulus quantas virtutes habet? Respondit: IV: Non laesus meminit; non perseverat in ira; non delectatur pulchra femina; non aliud cogitat vel aliud loquitur.
 
@@ -265,18 +264,18 @@ QUAESTIO XL.
 QUAESTIO XLI.
 
 
-[0208A] {#pl.83.0208a}
+[208A] {#pl.83.208a}
 55. Dic mihi, quare fuit diluvium super terra? Respondit: Filii Dei acceperunt filias hominum ex omnibus quas sibi elegerant; natique sunt ex eis filii. Illi fuerunt gigantes, et multa mala fecerunt in terra, et non placuit Domino. Propterea delevit eos Dominus per aquas diluvii.
 
 
-[0201C] {#pl.83.0201c}
+[201C] {#pl.83.201c.2}
 Num. 1. De hoc opere, et de rationibus quae persuadent fetum esse genuinum sancti Isidori, quamvis adhuc publicam lucem non viderit, abunde disputavi in Isidorianis, cap. 64. In eo autem describendo ita librarii errores correxi, ut nonnunquam aperta vitia intacta reliquerim, ex quibus genius scribentis colligi possit. Pro respondit, quod est in Ms., reponi posset respondet, aut respondetur.
 3. Ms., lex Moysi. Libros Veteris et Novi Testamenti eodem modo septuaginta duos Isidorus numerat in Prooemiis, initio.
 5. Verba sancti Petri sunt: Novos vero coelos et novam terram, secundum promissa ipsius, exspectamus.
 6. In Ms. pro minuta peccata; sic passim occurrit nominativus pro ablativo: ac fortasse legendum erit in regno Domini, nisi aliquod verbum desit. Numeri 4, 5, 6, videntur collocari debere ante num. 3.
 
 
-[0202C] {#pl.83.0202c}
+[202C] {#pl.83.202c.2}
 7. Forte a legendo . . . a condendo, etc.
 8. Ms., pro quid; sic etiam num. 11. Forte propter quid.
 11. In Vulgata: Egredere de terra, etc.
@@ -284,7 +283,7 @@ Num. 1. De hoc opere, et de rationibus quae persuadent fetum esse genuinum sanct
 14. Sanctus Augustinus, de Civit. Dei, c. 19: Intelligat, non se esse episcopum, qui praeesse dilexerit, non prodesse. Vide etiam Quaestionum dialogum sub Augustini nomine quaest. ultim.
 
 
-[0203D] {#pl.83.0203d}
+[203D] {#pl.83.203d.2}
 18. Legi potest Dominus pro Deus; et mox angeli; in Ms. est angelos et reliquas . . . creaturas.
 20. Cod., credetur . . . Deum bonum, etc., debetur credere.
 21. Melius videretur quia adoratur, etc. Et iterum ac tertio, quia pro qui.
@@ -292,7 +291,7 @@ Num. 1. De hoc opere, et de rationibus quae persuadent fetum esse genuinum sanct
 25. Verba Apocalypsis: Accipe librum, et devora illum . . . et erat in ore meo tanquam mel dulce, et cum devorassem eum, amaricatus est venter meus.
 
 
-[0204D] {#pl.83.0204d}
+[204D] {#pl.83.204d.2}
 26. Forte circumcidi non debent omnes; prius fuit homnes.
 30. Forte licere pro liceret.
 32. In Ms. lecit pro licet, et tenit pro teneat.
@@ -301,7 +300,7 @@ Num. 1. De hoc opere, et de rationibus quae persuadent fetum esse genuinum sanct
 35. Forte eo quod subvenit homini miserum cor.
 
 
-[0205D] {#pl.83.0205d}
+[205D] {#pl.83.205d}
 37. Cod., consistent pro consistunt, et secunda, quarta, pro secundum, quartum.
 38. In Ms., potemus pro poterimus.
 40. Praestabit legere, ut aquas Joannis sanctificaret; nam i facile vertitur in e.
@@ -313,7 +312,7 @@ Num. 1. De hoc opere, et de rationibus quae persuadent fetum esse genuinum sanct
 46. Censent alii ostiariatum ante passionem a Christo institutum fuisse inchoative, et denotative, ut aiunt, cum ementes et vendentes ejecit de templo; completive, cum in ultima coena primam sacerdotii potestatem discipulis suis contulit.
 
 
-[0206D] {#pl.83.0206d}
+[206D] {#pl.83.206d}
 47. Episcopatum verum esse ordinem a presbyteratu distinctum, tenent jam cum canonistis plerique recentiores theologi.
 48. Forte et gibbosi erant. Alii camelum de fune explicant.
 50. Videtur id pertinere ad aliam quaestionem, cujus desit initium.

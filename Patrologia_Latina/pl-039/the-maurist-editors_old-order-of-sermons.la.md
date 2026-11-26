@@ -1,17 +1,17 @@
 ---
-id: pl.039.6988
-sigla: pl.39.old-order-of-sermons
+id: pl.039.6988.la
+work: pl.039.6988
 title: "Old Order of Sermons"
-work: "Old Order of Sermons"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 39"
+authority-type: father
+edition: "PL 39"
 columns: "39"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6988.xml)"
 status: current
-anchors: "sigla.reference — {#pl.39.colN}"
+anchors: "migne-column — {#pl.39.colN}"
 ---
 
 # Old Order of Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.39.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 39  
 **Columns**: 39  
-
 [39] {#pl.39.39}
 Sermonum ordo vetus
 S. AUGUSTINI EPISCOPI SERMONUM ORDO VETUS CUM ORDINE NOVO COMPARATUS.
@@ -52,6 +51,6 @@ EX APPENDICE SIRMONDI. Ordo novus.CCLXX 1 Haec maxime regula.CCLXXXVIII 2 Sensum
 ADDITI A VIGNERIO.
 
 
-[39] {#pl.39.39}
+[39] {#pl.39.39.2}
 IN PARTE I SUPPLEMENTI.
 IN PARTE II SUPPLEMENT. Ordo vetus. CXXXVII CLXXXVI CC CCCLXXX CCXI CXXIX CXXX CCLXXII CCXXVII CCXXVII Ordo novus. 3 Dies Epiphaniorum. App.CCLXXXIX 4 Perpetui muneris. Ib.CCXCI 5 Imperator coeli. Ib.CCCLXXIX 6 Quietis et parva vox.CCXCIII 13 Decimo die. App.CCCLXXXI 14 Dies calendarum. Ib.CCIV 15 Omne peccatum. Ib.CCLXXXV 16 Hoc quod videtis.CCCLXXV 17 Dilectissimi fratres. App.XC 18 Delectat videre campos Ib.CXLII 1 Adhuc moerens. (In tomo sexto.)IX 2 (Pars est Serm. 292.)CXLVI 3 Causa hodiernae.LXXXIII 4 Quem Diem celebramus.CCCXC 5 Beatus Joannes.CCXV 5 b. Sancti Joannis.CCXXVIII 6 Petri et Pauli apostolorum.CXVI 7 Ante paucos dies.CCXLVI 8 Supplicio, fratres. App.CLXX 9 Epiphania latine.CCXLIX 10 Illud, fratres. App.CCL 11 (Ex Serm. 142 App.)CLXXII 12 Isaac, inquit Scriptura. App.CCCLXXVIII 13 Superiore Dominica. Ib.CLXXXVII 14 Jam dies jejunii. Ib. 15 Ad eleemosynas faciendas. 16 Sacro sancti martyrii. 17 Post laborem noctis.CCCLXV 18 Apparuit Dominus.CCLXXIX 19 Multis modis Dominus.CCCXXVI 20 In horto voluptatis. App.LXIV 21 Audivimus Evangelium.CCXXV 22 Dominus Jesus.CCCXXIX 23 Ecce fratres. App. 24 Grata est Deo solemnitas.CCLXXXIII 25 In superiobus. App.CCCI 26 (Pars est Serm. 336.)CCLXXXVIII 27 (Ex Enarr. 2 in Psal. 31, t. 4.)CCLXXV 27b. (Ad Fratres in Eremo 73.)CCXCVI

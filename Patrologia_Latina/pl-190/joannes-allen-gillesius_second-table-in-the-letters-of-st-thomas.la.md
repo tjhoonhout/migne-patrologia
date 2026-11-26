@@ -1,17 +1,17 @@
 ---
-id: pl.190.5196
-sigla: pl.190.second-table-in-the-letters-of-st-thomas
+id: pl.190.5196.la
+work: pl.190.5196
 title: "Second Table in the Letters of St. Thomas"
-work: "Second Table in the Letters of St. Thomas"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1498"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5196.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Second Table in the Letters of St. Thomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 190  
 **Columns**: 190–1498  
-
 [190] {#pl.190.190}
 Tabula secunda in epistolis S. Thomae
 TABULA SECUNDA IN EPIST. S. THOMAE, Secundum editionem Lupi, quae in quinque libros distributa est, ordinata.

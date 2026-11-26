@@ -1,17 +1,17 @@
 ---
-id: pl.151.3590
-sigla: pl.151.constitutions
+id: pl.151.3590.la
+work: pl.151.3590
 title: "Constitutions"
-work: "Constitutions"
 creator: "Chuonradus II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1041D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3590.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Constitutions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Chuonradus II  
 **Series**: PL 151  
 **Columns**: 151–1041D  
-
 [151] {#pl.151.151}
 Constitutiones
 CHUONRADI II CONSTITUTIONES(D. PERTZ Monumenta Germaniae historica, Leg. tom. II, p. 38.)
@@ -66,7 +65,7 @@ Imperator CHUONRADUS 54 Augustus 55 Romanis judicibus 56 .
 Audita 57 controversia quae hactenus inter vos et Langobardos judices 58 versabatur, nulloque termino quiescebat, sancimus ut quaecunque admodum 59 negotia mota 60 fuerint 61 , tam inter Romanae urbis menia quam etiam de foris in Romanis pertinentiis, actore Langobardo 62 vel reo 63 , a vobis duntaxat Romanis legibus terminentur, nulloque tempore reviviscant 64 .
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Prodit jam prima vice ex tabulario regio Hannoverano, ubi inter chartas episcopatus Verdensis authenticum sigillo imperiali insignitum asservatur Apographum ejus exstat in Copiario Verdensi, ubi tamen Chuonradi loco Heinricus scribitur.
 
 

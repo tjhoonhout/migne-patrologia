@@ -1,17 +1,17 @@
 ---
-id: pl.173.7085
-sigla: pl.173.preface
+id: pl.173.7085.la
+work: pl.173.7085
 title: "Preface"
-work: "Preface"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173–1431C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7085.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 173  
 **Columns**: 173–1431C  
-
 [173] {#pl.173.173}
 Praefatio
 PRAEFATIO LUDOVICI ANTONII MURATORII.

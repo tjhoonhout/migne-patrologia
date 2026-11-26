@@ -1,17 +1,17 @@
 ---
-id: pl.171.6720
-sigla: pl.171.passion-of-st-maurice
+id: pl.171.6720.la
+work: pl.171.6720
 title: "Passion of St. Maurice"
-work: "Passion of St. Maurice"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6720.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Passion of St. Maurice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Passio S. Mauritii
 PASSIO SANCTI MAURITII ET SOCIORUM EJUS.(Recensita ad mss. Turonensem, Elnonensem regium et edit. Redonensem, an. 1524.)

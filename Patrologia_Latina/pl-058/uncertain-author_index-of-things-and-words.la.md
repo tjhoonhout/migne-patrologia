@@ -1,17 +1,17 @@
 ---
-id: pl.058.1357
-sigla: pl.58.index-of-things-and-words
+id: pl.058.1357.la
+work: pl.058.1357
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1357.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM MEMORABILIUM.
@@ -74,5 +73,5 @@ V
 Z Stephanus Gobarus ait primam resurrectionem fore justorum, secundam peccatorum, 123. Substantiis duabus saltem constat homo, 134. Suidas male angelos incircumscriptos facit, 139. Sylvanus Deum statuit solitarium absque Filio, 120. Symbolum apostolorum nemo debet ignorare, 149. Tacianus immundos putat cibos carnium, 163. Tertullianus Deum statuit corporeum, 118. In creature aliquid esse putat ex Trinitatis essentia deductum, 120. Animam ex traduce esse asseverat, 131. Per mille annos sanctos regnaturos cum Christo in terris vanissime finxit, 155. Theologi scholastici dicunt abortivos fetus non resurrecturos, quoniam non vixerunt, 123. Infernum quadruplicem statuunt, 180. Parvulos non regeneratos aeterna beatitudine privant, 169. Theopaschitae Divinitati passionem ascribunt, 112. Timothiani aiunt duas naturas in Christo in unam resolutas esse massam, 106. Tnetopsychitae animam dicunt cum corpore mori, 132. Trinitatis in essentia nihil divisum aut discretum est, 2, 3, 101, 102. Nihil serviens et creatum, 117. Nihil inaequale, nihil anterius posteriusve, 4, 118. Nihil ex ea ad creaturarum naturam deductum, 119. Trinitas S. ὁμοούσιος dicitur quia omnes tres personae illius sunt ejusdem substantiae, 102, 103. Tritheitae tres deos colunt, 98. Ὑδροπαράσταται haeretici sola aqua utuntur in euchari tia, 174. Una persona duaeque naturae in unigenito Dei Filio Christo, 105. Unigenitus Christus dicitur, 2, 105. Unus natura in sancta Trinitate Deus pater, Filius, et Spiritus sanctus, 2, 98, 103. Urbicus Potentinus dicit Spiritum sanctum esse Patrem, aut Filium, aut creaturam, 208. Usurarius non potest esse clericus, 38, 166. Illi non datur communio, 152. Vadianus dicit Deum humana figura et membris constare, 119. Valentinus haereticus ait Christum non fuisse verum hominem, sed inane duntaxat spectrum, 3, 109. Verbi et carnis unam credidit esse naturam, 108. Christum corpus secum de coelo detulisse, non a Maria assumpsisse, impio ore garrit, 108. Duo principia et duo baptismata introducit, 141, 148. Venustiani haeretici dicunt diabolum condidisse corpus hominis, 176. Verbum caro factum est, manente Verbo in sua substantia et homine in sua natura, 107. Victorinus rhetor Romae publice fidem profitetur suam, 174. Vigilantius haereticus contemnit martyrum reliquias, et Christianos qui eas suspiciunt cinerarios et idololatras appellat, 168. Vigilius martyr male refert passionem ad naturae Verbi proprietatem, 112. Vini usus in sacrificio missae, 175. Virginitas praefertur nuptiis, 36, 161, 164. Virgo Maria genitalibus integris peperit Salvatorem, 164. Vivi dicuntur qui in corpore erunt in adventu Domini, 127. Zenon ait animam durare post mortem, esse tamen obnoxiam corruptioni, 10, 133. Zwinglius etiam illis qui ab Ecclesia Christi alieni sunt, vitam aeternam pollicetur, 177.
 
 
-[58] {#pl.58.58}
+[58] {#pl.58.58.2}
 In his indicibus revocatur lector ad numeros crassiori charactere in nostra editione expressos, a col. 979 ad col. 1054. [EDIT]. These indexes refer only to the works of Gennadius Massiliensis on columns 979 to 1054 of this volume. In these indexes, Arabic numbers refer to column numbers printed in the text in bold type.

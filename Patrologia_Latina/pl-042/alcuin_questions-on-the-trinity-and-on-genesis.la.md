@@ -1,17 +1,17 @@
 ---
-id: pl.042.253
-sigla: pl.42.questions-on-the-trinity-and-on-genesis
+id: pl.042.253.la
+work: pl.042.253
 title: "Questions on the Trinity and on Genesis"
-work: "Questions on the Trinity and on Genesis"
 creator: "Alcuin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/253.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Questions on the Trinity and on Genesis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Alcuin  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Quaestiones de Trinitate et de Genesi
 QUAESTIONES DE TRINITATE ET DE GENESI, EX ALCUINO DESCRIPTAE.
@@ -76,5 +75,5 @@ XXXII. INT. Cur summi angeli peccatum insanabile fuit, et hominis sanabile? RESP
 XXXIII. INT. Cur homo suae potestatis creatus auctor est? RESP. Ut ipse sibi auctor esset ad vitam, sive ad mortem. Si vero necessitati esset subjectus, tunc nec boni operis haberet gloriam, nec mali poenam, sed esset quasi unus ex pecoribus.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Alcuini de Trinitate Quaestiones 28 ad Fredegisum. Reliquae sunt ejusdem Alcuini in Genesim.

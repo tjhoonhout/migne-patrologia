@@ -1,17 +1,17 @@
 ---
-id: pl.090.2170
-sigla: pl.90.on-substances
+id: pl.090.2170.la
+work: pl.090.2170
 title: "On Substances"
-work: "On Substances"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90–1126C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2170.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # On Substances
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
 **Columns**: 90–1126C  
-
 [90] {#pl.90.90}
 De substantiis
 VENERABILIS BEDAE PRESBYTERI DE SUBSTANTIIS LIBER.

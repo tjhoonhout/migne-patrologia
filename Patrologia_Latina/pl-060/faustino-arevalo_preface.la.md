@@ -1,17 +1,17 @@
 ---
-id: pl.060.534
-sigla: pl.60.preface
+id: pl.060.534.la
+work: pl.060.534
 title: "Preface"
-work: "Preface"
 creator: "Faustino Arevalo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 60"
+authority-type: father
+edition: "PL 60"
 columns: "60"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/534.xml)"
 status: current
-anchors: "sigla.reference — {#pl.60.colN}"
+anchors: "migne-column — {#pl.60.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.60.colN}"
 **Author**: Faustino Arevalo  
 **Series**: PL 60  
 **Columns**: 60  
-
 [60] {#pl.60.60}
 Praefatio
 PRAEFATIO.

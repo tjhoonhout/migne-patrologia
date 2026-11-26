@@ -1,17 +1,17 @@
 ---
-id: pl.163.6688
-sigla: pl.163.historical-notice-on-pope-callistus-ii
+id: pl.163.6688.la
+work: pl.163.6688
 title: "Historical notice on Pope Callistus II"
-work: "Historical notice on Pope Callistus II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1075B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6688.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Historical notice on Pope Callistus II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 163  
 **Columns**: 163–1075B  
-
 [163] {#pl.163.163}
 Notitia historica
 NOTITIA HISTORICA(MANSI, Concil. XXI)

@@ -1,17 +1,17 @@
 ---
-id: pl.175.5943
-sigla: pl.175.note-on-the-book-of-ruth
+id: pl.175.5943.la
+work: pl.175.5943
 title: "Note on the Book of Ruth"
-work: "Note on the Book of Ruth"
 creator: "Hugh of St Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 175"
+authority-type: father
+edition: "PL 175"
 columns: "175"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5943.xml)"
 status: current
-anchors: "sigla.reference — {#pl.175.colN}"
+anchors: "migne-column — {#pl.175.colN}"
 ---
 
 # Note on the Book of Ruth
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.175.colN}"
 **Author**: Hugh of St Victor  
 **Series**: PL 175  
 **Columns**: 175  
-
 [175] {#pl.175.175}
 Adnotatiuncula in librum Ruth
 ADNOTATIUNCULA IN LIBRUM RUTH.

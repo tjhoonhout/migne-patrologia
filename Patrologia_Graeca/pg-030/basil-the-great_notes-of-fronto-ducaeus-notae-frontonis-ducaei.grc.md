@@ -1,17 +1,17 @@
 ---
-id: pg.030.390
-sigla: pg.30.notes-of-fronto-ducaeus-notae-frontonis-ducaei
+id: pg.030.390.grc
+work: pg.030.390
 title: "Notes of Fronto Ducaeus (Notae Frontonis Ducaei)"
-work: "Notes of Fronto Ducaeus (Notae Frontonis Ducaei)"
 creator: "Basil the Great"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 30"
+authority-type: father
+edition: "PG 30"
 columns: "969–1113"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/390.xml)"
 status: current
-anchors: "sigla.reference — {#pg.30.colN}"
+anchors: "migne-column — {#pg.30.colN}"
 ---
 
 # Notes of Fronto Ducaeus (Notae Frontonis Ducaei)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.30.colN}"
 **Author**: Basil the Great  
 **Series**: PG 30  
 **Columns**: 969–1113  
-
 [969] {#pg.30.969}
 
 
@@ -35,7 +34,7 @@ Ibid. B 8. Declinationes. Basiliens., στηριγμοὺς καὶ ἀποκλ�
 Col. 13 A 6. Ὑπέρχρονος. Ita duo RR. non ut Basiliens., ὑπερχρόνιος. Quanquam utrumque usitatum, ut ἰσόχρονος et ἰσοχρόνιος. Subinde, « quod semper urgetur. » Interpres verterat : « Accedens semper et more fluentis aquæ recedens, nec unquam a cœpto cursu restitans aut conquiescens. » Cornarius propius ad mentem auctoris : « Festinans semper ac præterfluens, ac nusquam a cursu quiescens. Nos Eustathium secuti sumus. »
 Col. 15 A 3. Principium viæ. Locus est Proverbior. xvi, 5. Paulo post, κρηπὶς καὶ βάθρον, « fun-
 damentum et gradus. » Eustathius melius expressit, » munimentum et fulcimentum, » et Cornarius, « basis ac fundamentum. » Βάθρον hic non κλῖμαξ est, sed θεμέλιος, ἢ ἕδρασμα, « firmamentum, aut fundamentum. » Sic in hac ipsa homilia et pagina, θεμέλιοί τινες καὶ κρηπῖδες προκατεβλήθη.
-Col. 18 A 5. In summa. Eustathius : « Summatim, id est, brevi, subitoque. » Cornarius : « In summa fecit Deus, hoc est, coacervatim et brevi. » Κεφάλαιον hic summam numeri vel temporis sonat, qua notione sæpe voces Hebrææ ראשית et ראש accipiuntur in Scriptura, et a LXX nunc κεφάλαιον, nunc ἀρχή, nunc συλλογισμός vertuntur, quemadmodum et ab Aquila, Theodotione et Symmacho, quos hic designare videtur Basilius, Nu-  mer. iv, 2 : Λάβε τὸ κεφάλαιον τῶν υἱῶν Καάθ · Accipe summam filiorum Caath . Vulgata quoque Latina « summam » vertit, et interpres Origenis, « numerum ; » Numer. i, 2 : Λάβετε ἀρχὴν πάσης συναγωγῆς · Accipite summam omnis congregationis ; Exodi xxx, 12 : Ἐὰν λάβῃς τὸν συλλογισμὸν τῶν υἱῶν Ἰσραήλ · Cum accipies computationem filiorum Israel. Sic inferius Basilius dixit : ἐν κεφαλαίῳ παραδεδόσθαι οὐρανοῦ καὶ γῆς ποίησιν. At Ecclesiastici xviii, 1, scriptum est : Ὁ ζῶν εἰς τὸν αἰῶνα , ἔκτισε τὰ πάντα κοινῇ · Qui vivit in æternum, creavit omnia simul. Hoc est, pariter vel communiter, inquit Jansenius : ne quis ex hoc colligat omnia simul eodem tempore esse condita, quemadmodum ex eodem loco intellexit S. Augustinus, omnia opera creationis, quæ  sex diebus facta commemorantur, simul unoque tempore facta esse, lib. iv De Genesi ad lit. cap. 33, neque « simul » temporis identitatem hic designat, sed universa sine exceptione comprehendit. Sed faveret Augustini sententiæ hæc illorum interpretum ἔκδοσις, cujus videtur habuisse notitiam Acacius in hoc Catenæ Græcorum in Genesim loco, qui perperam apud Franciscum Zephyrum Theodoreto tribuitur. Sic enim textus Græcus se habet in codice illustrissimi cardinalis Joesæi : Ἐρωτητέον πάλιν αὐτούς, πότερον ἅμα πάντα δεδημιούργηται, ἢ τάξει καὶ ὁδῷ. Καὶ εἰ μὲν τὸ πρῶτον εἴποιεν, δῆλον, ὅτι ἅπαντα δημιουργήσας κατέπαυσε πάλαι ποτὲ, καὶ ὅσον ἐν αὐτοῖς νῦν ἀργός ὢν τυγχάνει. Εἰ δὲ τὸ δεύτερον ἐροῦσι, τὸ τάξει καὶ ὁδῷ δημιουργεῖν, και-  ρὸς αὐτοὺς μεμνῆσθαι τοῦ ἐξ ἀρχῆς ὡμολογημένου, ὡς οὐκ ἂν εἴη ἄπειρα τὰ δεδημιουργημένα, « Rursus interrogandi sunt, num omnia simul facta sint, an deinceps et consequenter. Ac si prius quidem dixerint, nemini dubium est, quin Deus omnibus creatis jampridem quieverit, vitam nunc, quantum ad eos attinet, otiosam degens. Sin posterius dixerint, et ordinem ac progressum quemdam in creatione rerum agnoscant, jam meminisse debent, quod initio pro comperto dedere, creata non esse infinita. »
+Col. 18 A 5. In summa. Eustathius : « Summatim, id est, brevi, subitoque. » Cornarius : « In summa fecit Deus, hoc est, coacervatim et brevi. » Κεφάλαιον hic summam numeri vel temporis sonat, qua notione sæpe voces Hebrææ ראשית et ראש accipiuntur in Scriptura, et a LXX nunc κεφάλαιον, nunc ἀρχή, nunc συλλογισμός vertuntur, quemadmodum et ab Aquila, Theodotione et Symmacho, quos hic designare videtur Basilius, Nu- mer. iv, 2 : Λάβε τὸ κεφάλαιον τῶν υἱῶν Καάθ · Accipe summam filiorum Caath . Vulgata quoque Latina « summam » vertit, et interpres Origenis, « numerum ; » Numer. i, 2 : Λάβετε ἀρχὴν πάσης συναγωγῆς · Accipite summam omnis congregationis ; Exodi xxx, 12 : Ἐὰν λάβῃς τὸν συλλογισμὸν τῶν υἱῶν Ἰσραήλ · Cum accipies computationem filiorum Israel. Sic inferius Basilius dixit : ἐν κεφαλαίῳ παραδεδόσθαι οὐρανοῦ καὶ γῆς ποίησιν. At Ecclesiastici xviii, 1, scriptum est : Ὁ ζῶν εἰς τὸν αἰῶνα , ἔκτισε τὰ πάντα κοινῇ · Qui vivit in æternum, creavit omnia simul. Hoc est, pariter vel communiter, inquit Jansenius : ne quis ex hoc colligat omnia simul eodem tempore esse condita, quemadmodum ex eodem loco intellexit S. Augustinus, omnia opera creationis, quæ sex diebus facta commemorantur, simul unoque tempore facta esse, lib. iv De Genesi ad lit. cap. 33, neque « simul » temporis identitatem hic designat, sed universa sine exceptione comprehendit. Sed faveret Augustini sententiæ hæc illorum interpretum ἔκδοσις, cujus videtur habuisse notitiam Acacius in hoc Catenæ Græcorum in Genesim loco, qui perperam apud Franciscum Zephyrum Theodoreto tribuitur. Sic enim textus Græcus se habet in codice illustrissimi cardinalis Joesæi : Ἐρωτητέον πάλιν αὐτούς, πότερον ἅμα πάντα δεδημιούργηται, ἢ τάξει καὶ ὁδῷ. Καὶ εἰ μὲν τὸ πρῶτον εἴποιεν, δῆλον, ὅτι ἅπαντα δημιουργήσας κατέπαυσε πάλαι ποτὲ, καὶ ὅσον ἐν αὐτοῖς νῦν ἀργός ὢν τυγχάνει. Εἰ δὲ τὸ δεύτερον ἐροῦσι, τὸ τάξει καὶ ὁδῷ δημιουργεῖν, και- ρὸς αὐτοὺς μεμνῆσθαι τοῦ ἐξ ἀρχῆς ὡμολογημένου, ὡς οὐκ ἂν εἴη ἄπειρα τὰ δεδημιουργημένα, « Rursus interrogandi sunt, num omnia simul facta sint, an deinceps et consequenter. Ac si prius quidem dixerint, nemini dubium est, quin Deus omnibus creatis jampridem quieverit, vitam nunc, quantum ad eos attinet, otiosam degens. Sin posterius dixerint, et ordinem ac progressum quemdam in creatione rerum agnoscant, jam meminisse debent, quod initio pro comperto dedere, creata non esse infinita. »
 Col. 18 B 14. Συνυπαρχεῖν. Emendandum ex duobus Regiis mss. συνυπάρχειν, et παρ’ αὐτοῦ συνεχώρησαν. Porro illud, αὐτομάτως παρυποστῆναι,
 
 

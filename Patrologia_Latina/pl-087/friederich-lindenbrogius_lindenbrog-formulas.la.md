@@ -1,17 +1,17 @@
 ---
-id: pl.087.6407
-sigla: pl.87.lindenbrog-formulas
+id: pl.087.6407.la
+work: pl.087.6407
 title: "Lindenbrog Formulas"
-work: "Lindenbrog Formulas"
 creator: "Friederich Lindenbrogius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6407.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Lindenbrog Formulas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Friederich Lindenbrogius  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Formulae Lindenbrogii
 FORMULAE LINDENBROGII, SIVE ALTERA EDITIO FORMULARUM MARCULFI A FRIDERICO LINDENBROGIO IN PUBLICUM EMISSA.
@@ -29,14 +28,14 @@ Incipiunt exemplaria de diversis conditionibus, qualiter regales vel cartae page
 I. De episcopatu.
 
 
-[0807B] {#pl.87.0807b}
+[807B] {#pl.87.807b}
 Ille rex viro apostolico, etc. (Marculf., l. I, c. 5.)
 
 ### II. Indiculus regis ad episcopum ut alium benedicat.
 II. Indiculus regis ad episcopum ut alium benedicat.
 
 
-[0807C] {#pl.87.0807c}
+[807C] {#pl.87.807c}
 Domino sancto sede apostolicae dignitatis colendo in Christo Patri, etc. (Ibid., c. 6.)
 
 ### III. Concessio civium pro episcopatu.
@@ -50,7 +49,7 @@ Dum, juxta Apostoli dictum, omnis potestas sublimatur a Domino (Sirmond., Conc. 
 ### V. Carta de magna re, qui vult xenodochium aut monasterium construere.
 
 
-[0808C] {#pl.87.0808c}
+[808C] {#pl.87.808c}
 V. Carta de magna re, qui vult xenodochium aut monasterium construere.
 Domino vere sancto, etc. (Marculf., l. II, c. 1.)
 
@@ -61,14 +60,14 @@ Maximum regni nostri augere credimus munimentum si beneficia oportuna locis eccl
 ### VII. Confirmatio de emunitate
 
 
-[0809A] {#pl.87.0809a}
+[809A] {#pl.87.809a}
 VII. Confirmatio de emunitate
 Ille rex Francorum vir inlustris. Quotiescunque petitionem sacerdotum vel ancillarum Dei ad effectum perducimus, regiam consuetudinem exercemus, et nobis ad mercedem vel ad stabilitatem regni nostri in Dei nomine pertinere confidimus. Ideoque dominis viris sanctis ac venerabilibus apostolicis in Christo patribus omnibus episcopis, vel omnibus abbatibus, seu inlustribus atque magnificis viris, ducibus, comitibus, vicariis, centenariis, vel omnibus vassis nostris, vel omnibus missis nostris discurrentibus. Cognoscatis quod inlustris abbas ille de monasterio illo in pago illo, in loco qui dicitur ill. in honorem sancti ill. constructo, una cum monachis vel Dei ancillis ad laudem Christi canendum sub religionis norma conversantibus, clementiae regni nostri suggestionem intulit eo quod gloriosus dominus et genitor noster ill. quondam rex per suam praeceptionem, sua manu roboratam, talem emunitatem ad ipsam casam Dei sancti ill. vel monasterii ill. vel ipsi abbati habuisset concessam atque indultam, ut nullus judex publicus vel quislibet judiciaria potestate accinctus in cortes vel villas ipsius monasterii nullum debuisset habere introitum, nec ad causas audiendas, nec ad fredam exigendam, nec fidejussores tollendos, nec mansiones aut paradas requirendas, nec ullas retributiones exactandas; quod fiscus noster exinde habere poterit, nullatenus exactetur, nec requiratur. Unde et confirmationes anteriorum regum parentum nostrorum nobis in praesente protulit relegendas; petiitque celsitudinem nostram ut circa ipsum monasterium nostra haec deberet auctoritas generaliter confirmare. Quod nos beneficium gratanti animo pro mercedis nostrae augmento non solum confirmantes, sed etiam novum sub emunitatis nomine concedentes, per hoc praeceptum specialius decernimus atque omnino jubemus, quod in perpetuum absque ullis obstaculis et refragationibus volumus esse mansurum, ut absque introitu episcopi aut archidiaconi ad orationem aut praedicationem lucrandam nullus judex publicus in curtes vel villas ipsius monasterii ullum debeat habere ingressum, nec ad causas audiendas, nec fredam exigendam, nec fidejussores tollendos, nec mansiones aut paradas requirendas, nec ullas retributiones exactandas; quod fiscus noster exinde habere poterit, nullatenus exactetur nec requiratur. Nisi, ut diximus, pro mercedis nostrae augmento, sicut ab antecessoribus regibus parentibus nostris, seu et domno glorioso genitore nostro ill. quondam rege, moderno tempore fuit concessum atque indultum, ita nostris oraculis plenius confirmamus, quod in perpetuum volumus esse mansurum. Et ut haec praeceptio firmior habeatur, et per tempora melius conservetur, manus nostrae signaculis subter eam decrevimus roborare, et annulo nostro subter sigillavimus.
 
 ### VIII. Confirmatio de omni corpore facultatis monasterii.
 
 
-[0809D] {#pl.87.0809d}
+[809D] {#pl.87.809d}
 VIII. Confirmatio de omni corpore facultatis monasterii.
 Ille rex illi patricio, etc. (Marculf., l. I, c. 31.)
 
@@ -76,7 +75,7 @@ Ille rex illi patricio, etc. (Marculf., l. I, c. 31.)
 IX. Ut causas auctorum adsumendi aliquis licentiam habeat.
 
 
-[0810A] {#pl.87.0810a}
+[810A] {#pl.87.810a}
 Malorum necesse est, etc. (Ibid., c. 36.)
 
 ### X. Indiculus regis de privilegio.
@@ -94,7 +93,7 @@ Ille rex Francorum viris inlustribus patriciis, comitibus, telonariis, vel omnib
 ### XIII. Epistola donationis.
 
 
-[0810C] {#pl.87.0810c}
+[810C] {#pl.87.810c}
 XIII. Epistola donationis.
 Mundi terminum ruinis crebrescentibus adpropinquare indicia certa manifestant, etc. (Marculf., l. II, c. 3) .
 
@@ -110,7 +109,7 @@ Si aliquid de rebus nostris locis sanctorum, etc. (Marculf., l. II, c. 6.)
 XVI. Cessio a die praesente ad ecclesiam.
 
 
-[0810D] {#pl.87.0810d}
+[810D] {#pl.87.810d}
 Dum fragilitas humani generis pertimescit ultimum vitae tempus, e.c. (Ibid., c. 4.)
 
 ### XVII. Item alia cessio.
@@ -120,28 +119,28 @@ Ego ille cogitans Dei amorem vel aeternorum bonorum retributionem, ideo cedo a d
 ### XVIII. Donatio ad casam Dei.
 
 
-[0811B] {#pl.87.0811b}
+[811B] {#pl.87.811b}
 XVIII. Donatio ad casam Dei.
 Ille bene possidet res in seculo qui sibi de terrenis seu de caducis rebus comparat praemia sempiterna. Quapropter ego in Dei nomine ille, necnon et conjux mea, ambo pariter cogitantes de Dei timore vel aeterna retributione, propterea donamus, tradimus aliquas res nostras ad monasterium quod dicitur ill., quod dedicatum esse dinoscitur in honorem sancti illius, ubi venerabilis vir ille rector praeesse videtur. Donamus igitur et donatum in perpetuo esse volumus, hoc est, in pago ill. nuncupato ill. fluvio ill. mansos tantos, cum hominibus ibidem commanentibus vel aspicientibus ill. vel ill. cum domibus, aedificiis, curtiferis, cum wadris, campis, terris, tam cultis quam et incultis, silvis, pratis, pascuis, farinariis, cum inviis, perviis, aquis, aquarumque discursibus, mobilibus et immobilibus, praesidiis, peculiis, pecoribus, omne et ex omnibus, quicquid in ipso loco nostra videtur esse possessio vel dominatio, rem exquisitam, totam et ad integrum, tam de alode quam et de comparato seu de quolibet adtractu, quicquid ad nos ibidem noscitur pervenisse, de nostro jure in jus et dominationem jam dicti monasterii per hanc chartulam donationis sive per festucam atque per andelangum a die praesente donamus, tradimus, atque perpetualiter in omnibus transfirmamus. In ea vero ratione ut pars praedicti monasterii ab hac die hoc habeat, teneat, atque possideat, vel quicquid exinde facere voluerit, liberam ac firmissimam, Christo propitio, in omnibus habeat potestatem. Et si quis deinceps, quod futurum esse non credimus, si nosmetipsi, quod absit, aut ullus quislibet de heredibus nostris, seu ulla quaelibet extranea persona contra hanc donationem venire aut eam calumniari praesumpserit, si se exinde non correxerit, a liminibus sanctae Ecclesiae excommunicatus et sequestratus appareat, et insuper ante tribunal Christi hac de causa se judicatum iri cognoscat. Cui vero calumniam intulerit, auri uncias tant. argenti libras tant. coactus exsolvat, et quod repetit nullo modo evindicare praevaleat; sed praesens donatio haec nostris et nobis rogantibus bonorum hominum manibus roborata, quorum nomina vel signacula subter tenentur inserta, stipulatione nostra posita, diuturno tempore maneat inconvulsa. Actum. Et reliqua.
 
 ### XIX. Precaria ad casam Dei.
 
 
-[0811D] {#pl.87.0811d}
+[811D] {#pl.87.811d}
 XIX. Precaria ad casam Dei.
 Domino venerabili et in Christo patri ill. episcopo de monasterio illo, quod est constructum infra muros illius civitatis juxta fluvium ill. etc. Igitur ego in Dei nomine ille. Dum non est incognitum qualiter omnem rem portionis meae in pago ill. in loco nuncupato ill. super fluvio ill. et in alio loco qui dicitur ill. id est mansos tantos, cum domibus, aedificiis, curtiferis, cum wadris, silvis, terris arabilibus, campis, pratis, pascuis, cum inviis, perviis, et mancipiis ibidem commanentibus vel adspicientibus, quantacunque in ipsis locis mea fuit possessio vel dominatio, vobis ad ipsum monasterium superius nominatum ad opus sancti ill. tradidi atque transfirmavi. Sed postea mea fuit petitio, et vestra non denegavit voluntas, ut ipsam rem, dum advixero, per vestrum beneficium usufructuario mihi praestitissetis ad habere. Quod ita et fecistis. Simili etiam modo expetivi a vobis aliquam rem vestram in pago illo, in loco nuncupato ill. super fluvio illo, illam videlicet rem quam quondam ille homo per vestrum beneficium tenere visus est, ut eam mihi in usum concedere dignaremini. Et pro ipso usu censivi vobis annis singulis denarios seu solidos tantos, ut ipsos ad festivitatem sancti illius, die mensis illius, exolvere facerem. Et si de ipso censu tardus aut negligens apparuerim, fidem exinde faciam, et contra ipsam casam Dei componere debeam. Et sic nobis complacuit atque convenit ut ipsas res nec vendere, nec donare, nec concambiare, nec in ullum quodlibet naufragium imponere licentiam non habeam, nisi tantum, dum advixero, usitare et meliorare faciam. Et post meum ex hac luce discessum, filius meus nomine ill. in ipsa precaria vel in ipso censu adstare debeat. At post ejus discessum ipsas res cum omni supraposito, quicquid ibidem adtractum emelioratumque repertum fuerit, vel transitus ejus ibidem dereliquerit, absque ullius contradictione vel judiciaria consignatione, revocare faciatis in vestrum dominium. Et ut haec precaria firmior habeatur, de quinquennio in quinquennium sit renovata, quatenus sic semper permanere valeat in effectum, stipulatione interposita. Actum. Et reliqua.
 
 ### XX. Praestaria ad casam Dei.
 
 
-[0812B] {#pl.87.0812b}
+[812B] {#pl.87.812b}
 XX. Praestaria ad casam Dei.
 Ego in Dei nomine ille, abba de monasterio illo quod est constructum in honore sancti illius, dilecto amico nostro nomine ill. et uxori suae nomine ill. Dum non est incognitum qualiter aliquas res vestras in pago illo, in loco nuncupato illo, super fluvio illo, hoc est, mansos tantos, cum domibus, aedificiis, curtiferis, cum wadris, campis, terris, pratis, pascuis, cum inviis, perviis, et mancipiis ibidem commanentibus vel adspicientibus his nominibus ill. et ill. vel quantacunque in ipso loco vestra fuit possessio vel dominatio, nobis ad jam dictum monasterium ad opus sancti ill. tradidistis atque confirmastis. Sed postea vestra fuit petitio, et nostra non denegavit voluntas, ut ipsas res, dum advixeritis, usufructuario jure praestitissemus ad habere. Quod ita et fecimus. Et pro ipso usu censistis nobis singulis annis denarios tantos, ut ipsos ad festivitatem sancti ill. die mensis ill. exolvere faciatis. Et si de ipso censu tardi aut negligentes apparueritis, fidem exinde faciatis, et contra ipsam casam Dei componere debeatis. Et sic nobis complacuit atque convenit, ut ipsas res nec vendere, nec donare, nec alienare, nec concambiare, nec in ullum quodlibet naufragium ponere licentiam non habeatis; nisi tantum, dum advixeritis, usitare et meliorare faciatis; et post vestrum amborum discessum ipsas res emelioratas absque ullius contradictione vel judicaria assignatione revocare faciamus in nostrum dominium. Et haec praestaria de quinquennio in quinquennium sit renovata, quatenus permanere valeat in effectum, stipulatione composita, diuturno tempore inconvulsa. Actum. Et reliqua.
 
 ### XXI. Donatio ad casam Dei.
 
 
-[0812D] {#pl.87.0812d}
+[812D] {#pl.87.812d}
 XXI. Donatio ad casam Dei.
 Domino vere sancto ac reverendissimo monasterii illius, etc. (Marculf., append., c. 40.)
 
@@ -152,14 +151,14 @@ Dominis vere sanctis monasterii in honorem sanctae Mariae et sancti Petri et san
 ### XXIII. Praestaria.
 
 
-[0813B] {#pl.87.0813b}
+[813B] {#pl.87.813b}
 XXIII. Praestaria.
 Dulcissimae feminae ill. ego illa abbatissa. Dum non est incognitum qualiter tu ante hos dies rem proprietatis tuae in pago ill. in loco qui dicitur ill. ad monasterium sanctae Mariae adfirmasti, unde precariam a nobis vel ab ipso monasterio petiisti, propterea has litteras in te adfirmavimus, ut dum advivis usualiter ipsam rem tenere et dominare debeas, et aliubi ipsam alienare pontificium non habeas, et si hoc conatus eris facere, ipsam rem a die praesente perdas. Et ut has litteras firmiores obtineas, manu nostra subter adfirmavimus, cum stipulatione subnexa. Actum. Et reliqua.
 
 ### XXIV. Traditoria de terra.
 
 
-[0813C] {#pl.87.0813c}
+[813C] {#pl.87.813c}
 XXIV. Traditoria de terra.
 Notitia qualiter et quibus praesentibus veniens homo aliquis advocatus sancti illius, etc. (Marculf., append., c. 43.)
 
@@ -170,24 +169,24 @@ Domino venerabili in Christo Patri domno ill. abbati de monasterio ill. vel omni
 ### XXVI. Sequitur praestaria.
 
 
-[0814A] {#pl.87.0814a}
+[814A] {#pl.87.814a}
 XXVI. Sequitur praestaria.
 
 
-[0814B] {#pl.87.0814b}
+[814B] {#pl.87.814b}
 In Dei nomine ille abba et omnis congregatio fratrum nostrorum aut monachorum in monasterio ill. Domino deservientium, in Christo filio illo. Dum tua fuit petitio vel supplicatio, et nostra decrevit voluntas, ut praestitum beneficium de rebus nostris tibi facere deberemus, quod ita et fecimus, quae sunt in pago ill. in condita illa, in loco qui vocatur sic, quem tu aut ill. per epistolam donationis a die praesente ad jam dictum monasterium nostrum ille confirmavit, id est, mansum cum casa, vel alias terras, vel quantum ipsa epistola continere videtur, ut quandiu advixeris, aut ad V, aut X, aut XV, annos ipsas res usualiter habere et possidere vel excolere debeas, at nihil exinde minuendi, aut alienandi, vel detrahendi, aut in pejus vertendi non habeas potestatem, neque transferendi quicquam, quod si feceris, aut in alio contrario aut iniquo ingenio vel contrarietate aut tu ipse, aut aliquislibet homo de ipsis rebus adesse aut adstare conatus fuerit in primis ipsas res amittas vel perdas, et alias tantas vel tales partibus jam dicti monasterii componere et solvere facias. Et censuimus de annis singulis pro ipsis rebus in festo sancti ill. ceram aut argentum tant. partibus ipsius monasterii solvere facias. Et si de ipso sensu negligens fueris, ipsum duplum reddas; et haec praestaria nostra usque ad eum placitum firma permaneat, stipulatione subnixa. Acta ibi. Et reliqua.
 
 ### XXVII. Alia precaria.
 
 
-[0814C] {#pl.87.0814c}
+[814C] {#pl.87.814c}
 XXVII. Alia precaria.
 Domino sancto et apostolica sede colendo domno et in Christo patri ill. ego ill. et conjux mea illa. Pluribus non est incognitum qualiter propter nomen Domini ad ecclesiam illam in honorem sancti illius villam nostram nuncupatam ill. sitam in pago ill. per epistolam cessionis visi fuimus concessisse, etiam vos ad partes suprascriptae ecclesiae recepisse. Sed dum postea nostra fuit petitio, et vestra benevolentia et pietas, ipsam villam, dum advivimus, aut qui parte sua ex nobis superstes fuerit, dum advivit, nobis ad beneficium usufructuario ordine excolendam tenere permisistis, ea scilicet ratione ut nihil exinde penitus de qualibet re alienandi aut minuendi pontificium non habeamus, sed absque ullo praejudicio suprascriptae ecclesiae vel vestro eam tantummodo excolere debeamus, ideo hanc precariam vobis emittimus, ut nullo unquam tempore nostra possessio, etiamsi spatium vitae nobis Dominus prolongaverit, nullum praejudicium aut diminutionem aliquam de ipsa villa vobis generare non debeat; nisi usu tantum, dum advivimus, habere debeamus. Et post nostrum amborum discessum, cum omni re meliorata, quicquid ibidem undique adtrahere aut meliorare poterimus, per hanc precatoriam, ac si semper per quinquennium renovata fuisset, absque umus judicis aut heredum nostrorum exspectata traditione vos et successores vestri aut agentes ecclesiae in vestram eam faciatis dominationem revocare perpetualiter possidendam vel quicquid exinde facere elegeritis, sicut nostra continet epistola, ad profectum praefatae ecclesiae domni illius liberum habeatis arbitrium. Facta precaria ibi. Et reliqua.
 
 ### XXVIII. Venditio ad monasterium.
 
 
-[0815A] {#pl.87.0815a}
+[815A] {#pl.87.815a}
 XXVIII. Venditio ad monasterium.
 Venerabili in Christo patri illi abbati de monasterio sancti illius, etc. (Formulae Bignonianae, c. 19) .
 
@@ -203,7 +202,7 @@ In Christo venerabilis abbas ille de monasterio illo, quod est in pago illo, etc
 XXXI. Praeceptum de clericatu.
 
 
-[0815B] {#pl.87.0815b}
+[815B] {#pl.87.815b}
 Si eis qui se ad onus clericatus transferre deliberant, licentiam non negamus, etc. (Marculf., l. I, c. 19.)
 
 ### XXXII. Carta de ducatu et patritiatu vel comitatu.
@@ -225,7 +224,7 @@ Ille rex omnibus agentibus. Dum et nos in Dei nomine apostolico, etc. (Marculf.,
 ### XXXVI. Carta de causa suspensa.
 
 
-[0815C] {#pl.87.0815c}
+[815C] {#pl.87.815c}
 XXXVI. Carta de causa suspensa.
 Cognoscat magnitudo seu utilitas vestra dum et nos ad praesens apostolico viro ill., etc. (Ibid., c. 23.)
 
@@ -240,7 +239,7 @@ Ille rex vir inluster domnis sanctis ac venerabilibus in Christo patribus omnibu
 ### XXXIX. Ut leudesamia promittantur regi.
 
 
-[0816A] {#pl.87.0816a}
+[816A] {#pl.87.816a}
 XXXIX. Ut leudesamia promittantur regi.
 Ille rex comiti illi. Dum et nos una cum consensu procerum nostrorum, etc. (Marculf., l. I, c. 40.)
 
@@ -251,7 +250,7 @@ Repromitto ego quod ab isto die inantea fidelis ero domno Karolo piissimo impera
 ### XLI. Commutatio cum rege.
 
 
-[0816B] {#pl.87.0816b}
+[816B] {#pl.87.816b}
 XLI. Commutatio cum rege.
 Ille rex illi regi. Nemo sibi quicquam cernitur minuere quicquid e contra recipit in augmento. Dum inter nos, etc. (Marculf., l. I, c. 30.)
 
@@ -266,7 +265,7 @@ Quicquid in praesentia nostra agitur, vel per manum nostram videtur esse transvu
 ### XLIV. Prologi de cessionibus regalibus.
 
 
-[0816C] {#pl.87.0816c}
+[816C] {#pl.87.816c}
 XLIV. Prologi de cessionibus regalibus.
 Merito largitatis nostrae munere sublevantur, etc. (Ibid., c. 14.)
 Item. Perspicue compendiis regalibus illud adscribitur, etc. (Ibid.)
@@ -286,7 +285,7 @@ Rectum est ut qui nobis fidem pollicentur inlaesam, nostro tueantur auxilio. Et 
 ### XLVIII. Praeceptum donationis inter virum et uxorem.
 
 
-[0816D] {#pl.87.0816d}
+[816D] {#pl.87.816d}
 XLVIII. Praeceptum donationis inter virum et uxorem.
 Dum Dominus omnipotens, Creator coeli et terra, permisit, juxta quod legitur in principio, etc. (Ibid., c. 12.)
 
@@ -301,7 +300,7 @@ Quandoquidem Deus voluerit inter virum et uxorem, ad pacis vinculum atque concor
 ### LI. Obnoxiatio a patre in filios facta.
 
 
-[0817C] {#pl.87.0817c}
+[817C] {#pl.87.817c}
 LI. Obnoxiatio a patre in filios facta.
 Dulcissimis filiis meis illis. Omnibus non habetur incognitum qualiter ante hos annos, etc. (Marculf., l. II, c. 9.)
 
@@ -317,7 +316,7 @@ Ego in Dei nomine ille. Amore Domini nostri Jesu Christi, ut veniam delictis mei
 LIV. Charta cum in locum filiorum nepotes instituuntur ab avo.
 
 
-[0817D] {#pl.87.0817d}
+[817D] {#pl.87.817d}
 Dulcissimis nepotibus meis illis, ego ille. Quicquid filiis vel nepotibus de facultate pater cognoscitur ordinasse, voluntatem ejus, etc. (Formulae veteres, c. 22.)
 
 ### LV. Alia de eadem re.
@@ -327,7 +326,7 @@ Ego in Dei nomine ille et conjux mea illa dilectissimis nepotibus nostris necnon
 ### LVI. Carta cum quis nepoti aliquid meliorare voluerit.
 
 
-[0818B] {#pl.87.0818b}
+[818B] {#pl.87.818b}
 LVI. Carta cum quis nepoti aliquid meliorare voluerit.
 Dulcissimo nepoti meo illi. Quicquid pater unumquemque de filiis vel nepotibus plus habere voluerit, hoc sibi secundum legis ordinem sine consortis repetitione defendat, nec praesumat aliquis contra voluntatem patris agere. Igitur ego in Dei nomine ille, dum et me jam senectus adgravat, et necessitates ut oportet procurare non valeam, etc. (Marculf., l. II, c. 11.)
 
@@ -338,21 +337,21 @@ Dulcissimis nepotibus meis illis, necnon et neptibus meis illis, ego in Dei nomi
 ### LVIII. Traditio respectualis, sive epistola qualiter extraneus in locum filiorum adoptetur.
 
 
-[0818D] {#pl.87.0818d}
+[818D] {#pl.87.818d}
 LVIII. Traditio respectualis, sive epistola qualiter extraneus in locum filiorum adoptetur.
 Domino fratri illi, ego in Dei nomine ille. Dum igitur et peccatis meis facientibus procreationem filiorum minime habere videor, et me paupertas vel infirmitas corporis assidue opprimere videtur, ideo complacuit mihi atque convenit ut in locum filiorum vel filiarum te adoptare deberem, quod ita et per hanc epistolam visus sum fecisse. Dono igitur tib omnes res proprietatis meae, quascumque de parte paterna seu de materna adquisisse videor, id est, in pago illo, in loco nuncupato illo, hoc est, mansos tantos cum aedificiis suprapositis, curtiferis, cum wadris, silvis, terris arabilibus, campis, pratis, pascuis, adjacentiis, seu et mancipiis ibidem commanentibus, cum omni supellectili domus meae, quicquid ibidem praesenti tempore possidere videor, in tuam transfirmo dominationem. Similiter et in alio loco qui dicitur ill. in ipso jam dicto pago, id est, mansos tantos, cum aedificiis suprapositis, curtiferis, silvis, campis, pratis, pascuis, communiis, et mancipiis ibidem commanentibus vel adspicientibus, id est, quantumcumque in ipso loco mea videtur esse possessio vel dominatio, totum et ad integrum per hanc chartulam cessionis, sive per festucam atque per andelangum de meo jure in jus et dominationem tuam perpetualiter transfirmo. In ea vero ratione ut, quandiu advixero, victum mihi, potum, et vestimenta, et calciamenta in omnibus sufficienter procurare debeas, ut exinde mihi omnibus diebus vitae meae nihil deficiat; quod si hoc non feceris, ipsas res, quas tibi delegavi, ad integrum perdas. Propterea hanc epistolam tibi fieri vel firmari rogavi, ut nullo unquam tempore aliquis de heredibus meis seu proheredibus hanc convenientiam inter nos factam immutare vel refragare non possit, sicut superius continetur. Ea scilicet ratione ut, quandiu advixero, meam necessitatem in omnibus procurare debeas in cibo et potu, in vestimentis seu calciamentis; et post meum discessum ipsae res, quas tibi tradidi, in tua dominatione permaneant, vel quicquid ibi deinceps facere volueris, liberam in omnibus habeas potestatem. Et si ullus quislibet, quod fiendum esse non credo, si aliquis de propinquis meis, vel quaelibet alia persona hoc emutare vel temerare praesumpserit, inferat tibi tantum quantum ipsae res valuerint, et insuper ad partem fisci auro uncias tant. argento libras tantas coactus exsolvat, et quod repetit nihil evindicet, sed praesens haec epistola adoptionis omni tempore firma et stabilis permaneat, cum stipulatione subnexa. Actum. Et reliqua.
 
 ### LIX. Alia de eadem re.
 
 
-[0819C] {#pl.87.0819c}
+[819C] {#pl.87.819c}
 LIX. Alia de eadem re.
 Ego in Dei nomine ille. Dum peccatis meis facientibus orbatus sum filiis meis, placuit ut te illum, una cum consensu patris tui, in civitate illa cum curia publica et defensore de potestate patris naturalis descendentem et in meam potestatem venientem in locum filiorum adoptarem, quod ita et feci. Ea vero ratione ut, quandiu advixero, victum et vestitum, tam in dorso quam in lecto, seu calciamento, mihi in omnibus sufficienter impertias et procures, et omnes res meas, quascunque habere videor, tam in manso, vinea, prato, peculio, seu reliqua suppellectili domus, salvo jure meo, diligenter excolas. Post obitum quoque meum, sicut a me generatus fuisses, ita in omni hereditate mea per hanc epistolam adoptionis statim sis successurus, vel quicquid de supradictis rebus meis, quantascunque moriens dereliquero, facere volueris, jure proprietario, absque repetitione heredum meorum, liberam et firmissimam in omnibus habeas potestatem. Quod si aliquis hoc temere emutare voluerit, inferat tibi tant., et quod repetit vindicare non valeat, sed praesens epistola omni tempore firma permaneat. Et reliqua.
 
 ### LX. Donatio ad filios naturales.
 
 
-[0819D] {#pl.87.0819d}
+[819D] {#pl.87.819d}
 LX. Donatio ad filios naturales.
 Gesta lex et consuetudo exposcit ut quaecunque persona naturales filios habuerit, et alios plures non habuerit, si eos voluerit in sua instituere hereditate, faciendi id liberam habeat potestatem. Ideoque ego ille, etc. (Marculf., append., c. 52.)
 
@@ -363,7 +362,7 @@ Justissimis nostris sublevantur muneribus qui nobis fideliter et instanti famula
 ### LXII. Charta hereditaria.
 
 
-[0820A] {#pl.87.0820a}
+[820A] {#pl.87.820a}
 LXII. Charta hereditaria.
 Dulcissima filia mea illa. Dum non est incognitum, sed per populum divulgatum et patefactum, quod ego ex ancilla mea nom. ill. te generavi, etc. (Marculf., append., c. 47.)
 
@@ -382,7 +381,7 @@ Magnifico amico meo illi, ego ille. Cognita justa injunctione tua, ut per tuum m
 ### LXVI. Charta ut filiae cum fratribus in paterna succedant alode.
 
 
-[0820B] {#pl.87.0820b}
+[820B] {#pl.87.820b}
 LXVI. Charta ut filiae cum fratribus in paterna succedant alode.
 Dulcissima filia mea illa, ego ille. Diuturna sed impia inter nos consuetudo tenetur ut de terra paterna sorores cum fratribus portionem non habeant, etc. (Marculf., l. II, c. 12.)
 
@@ -401,7 +400,7 @@ Auxiliante Domino nostro Jesu Christo, placuit atque convenit inter illum et ger
 ### LXX. Aliud pactum divisionis inter fratres.
 
 
-[0820C] {#pl.87.0820c}
+[820C] {#pl.87.820c}
 LXX. Aliud pactum divisionis inter fratres.
 Pactum divisionis inter fratres, id sunt ille et ille, heredes illius et illius quondam, qualiter inter se alodem, etc. (Formul. Bignon., c. 18.)
 
@@ -416,12 +415,12 @@ Regnante in perpetuo Domino nostro Jesu Christo, anno illo illius regis, sub die
 ### LXXIII. Gesta juxta consuetudinem Romanorum, qualiter testamenta allegentur.
 
 
-[0821D] {#pl.87.0821d}
+[821D] {#pl.87.821d}
 LXXIII. Gesta juxta consuetudinem Romanorum, qualiter testamenta allegentur.
 Anno illo regnante rege illo, sub die illo, in civitate illa, adstante viro illo laudabili defensore et omni curia publica, vir magnificus ille prosecutor, etc. (Marculf., l. II, c. 37.)
 
 
-[0822A] {#pl.87.0822a}
+[822A] {#pl.87.822a}
 Textus mandati.
 Domino magnifico fratri illi, ille. Peto et supplico atque tuae caritati injungo, ut in vicem meam civitatem illam adeas, et donationem illam quam ego partibus illius de locis nostris nuncupatis illis sitis in pago illo per meum legitimum instrumentum confirmavi, prosequi et gestis municipalibus coram curia publica et defensore facias allegari. Propterea tibi hoc mandatum conscripsimus, etc. (Ibid., c. 38.)
 Post recitationem mandati, vir honestus ille defensor dixit. Mandatum quidem recitatum est, sed suprascriptum testamentum, quod prae manibus habere dicis, amanuensis accipiat, et nobis praesentibus recitetur, et ut postulas gestis publicis firmetur. Qui statim accipiens, per ordinem illud recitavit. Post recitationem vero ille persecutor dixit. Quia petitiones meas laudabilitas vestra per ordinem implere dignata est, rogo ut publica monumenta suscipiat. Vir laudabilis ille defensor et curiales dixerunt. Testamentum quod recitatum est, gestis publicis inseratur, et quod ille persecutor velit et petit, gesta ei publice dentur. Ille persecutor dixit: Sufficit mihi bone defensor, si testamenti, quod recitatum est, mihi gesta, ut mos est, tradere jubeatis. Defensor et ordo curiae dixerunt: Quia testamentum et mandatum inde conscriptum per ordinem conditum et bonorum hominum manibus roboratum atque signatum manifeste cognovimus, aequum est ut gesta ex hoc conscripta et a nobis subscripta tibi ex more tradantur, et in archiis publicis serventur, ut facilius quod superius insertum est diuturno tempore maneat inconvulsum. Edatur ordine et mandatum et totus testamenti textus, et postea defensor et curiales civium et reliqui subscribant atque signent.
@@ -429,11 +428,11 @@ Post recitationem mandati, vir honestus ille defensor dixit. Mandatum quidem rec
 ### LXXIV. Epistola qualiter pupilli recipiantur.
 
 
-[0822B] {#pl.87.0822b}
+[822B] {#pl.87.822b}
 LXXIV. Epistola qualiter pupilli recipiantur.
 
 
-[0822C] {#pl.87.0822c}
+[822C] {#pl.87.822c}
 Lex Romana constringit ut qui tutores noluerint esse parvulorum, si forte cesserit luctuosa hereditas, in ea ipsi habeantur extranei. Propterea ego in Dei nomine ille, judex provinciae illius, etc. (Formul. veteres, c. 21.)
 
 ### LXXV. Libellus dotis.
@@ -443,7 +442,7 @@ Dulcissima atque amantissima sponsa mea nomine illa, ego in Dei nomine ille. Igi
 ### LXXVI. Alius libellus dotis.
 
 
-[0823A] {#pl.87.0823a}
+[823A] {#pl.87.823a}
 LXXVI. Alius libellus dotis.
 Quod bonum, faustum, felix, prosperumque eveniat desponsandis maritandisque ordinibus ac procreationi liberorum, etc. (Marculf., l. II, c. 15.)
 
@@ -454,49 +453,49 @@ Quod bonum, felix, faustumque. Et reliqua. Dono itaque ego ille honestae puellae
 ### LXXVIII. Alio modo.
 
 
-[0823B] {#pl.87.0823b}
+[823B] {#pl.87.823b}
 LXXVIII. Alio modo.
 Lex et consuetudo exposcit ut quicquid inter sponsum et sponsam de futuris nuptiis fuerit definitum vel largitum, aut ex consensu parentum vel ipsorum, si sui juris sunt, scripturarum solemnitate firmetur. Idcirco ego ille, dum multis habetur percognitum quod te illa una cum consensu parentum vel amicorum nostrorum tua spontanea voluntate sponsavi, mihi complacuit, ut aliquid de rebus meis per hunc titulum libelli dotis ante diem nuptiarum tibi confirmare deberem. Quod ita et feci. Ergo dono tibi donatumque esse volo locellum proprietatis meae nuncupatum illum situm in pago illo, cum terris. Et reliqua. Totum et ad integrum, sicut a me praesente tempore videtur esse possessus, et in fabricaturis aurum tantum, argentum tantum, vestimenta. Et reliqua. Haec omnia, sicut jam superius dictum est, per hunc titulum libelli dotis, cum dies nuptiarum advenerit, tibi sum impleturus vel traditurus, ita ut, dum advixeris, secundum legis ordinem teneas atque possideas, nostrisque qui ex nobis procreati fuerint filiis derelinquas. Si quis vero aut ego ipse, aut ullus quislibet persona fuerit qui contra hanc donationem aliquid agere vel calumniam generare praesumpserit, illud quod repetit non vindicet, et insuper cui litem intulerit solidos centum componat, et haec donatio meis vel bonorum hominum manibus roborata, cum stipulatione subnexa, firma permaneat.
 
 ### LXXIX. Constitutio dotis.
 
 
-[0823C] {#pl.87.0823c}
+[823C] {#pl.87.823c}
 LXXIX. Constitutio dotis.
 Cum constet fecunditatem humanae prolis a protoplasto Domino praecipiente crevisse, Crescite, inquiente, et multiplicamini, atque ob adjutorium mulier de latere sumpta sit viri, dicente Domino, Faciamus ei adjutorium simile sibi, et idcirco relinquet homo patrem et matrem, et adhaerebit uxori suae, et erunt duo in carne una, et ut certius humana fragilitas possit dignoscere bonum atque a Deo constitutum esse conjugium, ipse auctor redemptionis Christus Dei Filius invitatus ad nuptias venit, ibique aquas in vinum mirabile convertit, ideoque ego in Dei nomine Gaufridus, praecedentium patrum vestigia sequens, una cum consensu virorum illustrium propinquorum meorum, visum est mihi legibus copulare legitimum conjugium ad procreationem filiorum, atque in dotis titulum dare sponsae meae nomine Hisdemei, filiae quondam Wtardi atque Osbrenae, decrevi in praesentia virorum nobilium agere, studuique ut ejus temporibus inconvulsum permanere queat. Quod ita et feci. Ergo dono tibi donatumque secundum legem Salicam in tua dote a die praesenti jure legitimo in perpetuum esse volo, et de meo in tuum jus et dominationem trado atque transcribo, hoc est, mansum juris mei indominicatum, cum aliis quatuor mansis servilibus seu adspicientibus simul curtiferis, vineis arpennorum quatuor, silvis, viridigariis, pratis, campis cultis vel incultis, pascuis, perviis, exitibus et regressibus, et reliquis adjacentiis, mobilibus et immobilibus, cum mancipiis utriusque sexus, quorum haec sunt nomina. Giofredus et uxor sua donavit eam infantibus Geroldo et Abdone, necnon et Poppa. Magewardus et uxor ejus Adalburgis cum filio suo nomine Burando, Isembertus, Aimbertus, Petitus, Ultegerius, Alboinus, Olfardus, Lanceri et uxor sua Sicberta, Airmannus, et conjux ejus Adalburgis, et filia eorum Ingeltrudis, Cathindes, Megewardus, Pucellita, et Albutius. Qui praescriptus mansus cum omnibus appendiciis est in pago Carnotense, in vicaria Ganegiacense, in loco qui dicitur Sicheri villa. Haec omnia superius comprehensa die praesenti tibi sum daturus vel traditurus, totum et inexquisitum, ut quicquid exinde facere volueris, liberam et firmissimam in omnibus habeas potestatem faciendi. Dono etiam tibi in praefixo pago vel in eadem vicaria, in loco qui dicitur Bonervilla, omnem medietatem, tam ex mancipiis quam ex alode, quam ibi videor habere, hoc est, mansum unum cui adspiciunt mansi serviles quatuor cum mancipiis quorum haec sunt nomina, Galastus, Ergarius, Pascarius, Marlinus, Polita, et Amelberga, vineis arpennorum quatuor, pratis, silvis, aquis, aquarumve decursibus, terris cultis et incultis, exitibus et regressibus, vel quicquid ibi adspicit, omnem medietatem, tam in terris quam in mancipiis, id est, mansum unum cum mansis quatuor ibi adspicientibus, cum pratis arpennorum duorum, et medietatem Ecclesiae Dei.
 
 ### LXXX. Traditio ad sponsam.
 
 
-[0824B] {#pl.87.0824b}
+[824B] {#pl.87.824b}
 LXXX. Traditio ad sponsam.
 Dum multis habetur percognitum qualiter ego ille puellam aliquam, nomine illam, una cum consensu parentum vel amicorum nostrorum legibus sponsavi et aliquid de rebus meis ei donare ante diem nuptiarum disposui, ideo placuit mihi ut de ipsis rebus misso ipsius puellae nomine illi traditionem vel introductionem locorum secundum legem Romanam facere deberem. Quod ita et feci. Ergo trado ei et tradidisse me constat locellum proprietatis meae nuncupatum illum, situm in pago illo, cum terris, aedificiis, accolabus, mancipiis, et caetera quae sequuntur, aurum, argentum, vestimenta. Haec omnia superius jam dicta tibi ill. ad vicem sponsae meae trado, ita ut tempore nuptiarum in jam dictae sponsae meae veniant potestatem, ita ut secundum legis ordinem teneat atque possideat. Et si contra hanc traditionem aliquis refragare voluerit, partibus ipsius puellae sol. tant. componat, et haec traditio firma permaneat.
 
 ### LXXXI. Si quando masculus et femina in raptum consenserint, et infra quinquennium litigetur.
 
 
-[0824C] {#pl.87.0824c}
+[824C] {#pl.87.824c}
 LXXXI. Si quando masculus et femina in raptum consenserint, et infra quinquennium litigetur.
 Notitia sub quorum praesentia ibi veniens ille ante illum vel eos qui subter tenentur inserti, accusabat aliquem hominem nomine illum eo quod etc. (Formul. veteres, c. 32.)
 
 ### LXXXII. Charta compositionis, si aliquis puellam invitam traxerit
 
 
-[0824D] {#pl.87.0824d}
+[824D] {#pl.87.824d}
 LXXXII. Charta compositionis, si aliquis puellam invitam traxerit
 Dulcissimae atque amantissimae conjugi meae nom. ill. ego ill. maritus tuus. Licet ergo ut ego rapto scelere absque voluntate parentum tuorum te mihi in conjugium visus sum sociasse, unde vitae periculum incurrere potui, nisi intervenissent sacerdotes vel reliquae plures illustres personae, qui nos ad pacis concordiam vel unanimitatem visi sunt revocasse. Qua de re convenit nobis ut de rebus proprietatis meae tibi aliquid donationis causa condonare deberem. Quod ita et feci. Ideoque per hanc epistolam compositionis, sive per festucam et andelangum, dono tibi et donatum in perpetuo esse volo, id est, aliquam portiunculam meam in pago illo, in loco nuncupato illo, super fluvio illo, hoc est, mansos tantos cum hominibus ibidem commanentibus vel adspicientibus utriusque sexus, cum terris arabilibus, silvis, campis, pratis, cum inviis, perviis, omnia et ex omnibus, quicquid in ipso loco possidere praesenti tempore visus sum, totum et ad integrum tibi per hanc chartulam compositionis dono, trado, atque transfirmo. Similiter dono tibi in auro vel argento solidos francos tantos. In tali vero tenore ut haec omnia superius nominata a die praesente habeas, teneas, atque possideas, posterisque nostris ad possidendum relinquas, vel quicquid exinde facere volueris, liberam in omnibus habeas potestatem. Et si aliquis contra hanc epistolam compositionis venire aut eam irritam facere voluerit, inferat tibi tantum et aliud tantum quantum eo tempore ipsa portiuncula valuerit. Et insuper publico fisco auri uncias tantas, argenti libras tantas coactus exsolvat, et quod repetit nullatenus evindicet; sed praesens haec epistola compositionis omni tempore firma et stabilis permaneat, stipulatione subnexa. Actum. Et reliqua.
 
 ### LXXXIII. Alia charta compositionis.
 
 
-[0825A] {#pl.87.0825a}
+[825A] {#pl.87.825a}
 LXXXIII. Alia charta compositionis.
 Viventibus patribus inter filios familias sine voluntate eorum matrimonia non legitime copulantur. Idcirco in Dei nomine ille, dulcissima, etc. (Marculf., l. II, c. 16; Formul. vet., c. 16.)
 
 ### LXXXIV. Libellus repudii.
 
 
-[0825B] {#pl.87.0825b}
+[825B] {#pl.87.825b}
 LXXXIV. Libellus repudii.
 Certis rebus et probatis causis inter maritum et uxorem repudiandi locus patet. Idcirco dum inter illum et conjugem suam illam non caritas, etc. (Marculf., culf., l. II, c. 30; Formul., vet., c. 19.)
 
@@ -510,7 +509,7 @@ Omnibus non habetur incognitum qualiter servum meum nomine illum voluntaria secu
 LXXXVI. Alia charta agnationis.
 
 
-[0825C] {#pl.87.0825c}
+[825C] {#pl.87.825c}
 Omnibus non habetur incognitum qualiter te per voluntatem tuam servus juris mei nomine ille ad conjugium sociavit uxorem, etc. (Marculf., append., c. 18.)
 
 ### LXXXVII. Conculcatoria quam abba facit ad hominem suum.
@@ -524,7 +523,7 @@ Ego in Dei nomine ille cogitans de Dei timore vel aeterna bona retributione, pro
 ### LXXXIX. Ut pro nativitate regis ingenui relaxentur.
 
 
-[0826A] {#pl.87.0826a}
+[826A] {#pl.87.826a}
 LXXXIX. Ut pro nativitate regis ingenui relaxentur.
 Ille rex viro inlustri illi comiti. Dum et nobis divina pietas juxta votum fidelium et procerum nostrorum, de nativitate filii nostri, etc. (Marculf., l. I. c. 39.)
 
@@ -533,7 +532,7 @@ XC. Epistola ingenuitatis
 Ego in Dei nomine ille domesticus, acsi indignus, gloriosi domni illius regis super villas ipsius illas ex familia dominica illa. Dum generaliter ad omnes domesticos regis ordinatio processit pro nativitate domnicilli nostri, etc. (Marculf., l. II, c. 52.)
 
 
-[0826B] {#pl.87.0826b}
+[826B] {#pl.87.826b}
 INGENUITATES DIVERSO MODO FACTAE.
 
 ### XCI. Ingenuitas a die praesente.
@@ -551,7 +550,7 @@ Dilecto suo illi aut illi. Pro respectu fidei ac servitii tui, quo mihi famulari
 ### XCIV. Item alio modo ingenuitas.
 
 
-[0826C] {#pl.87.0826c}
+[826C] {#pl.87.826c}
 XCIV. Item alio modo ingenuitas.
 Si aliquos ex servientibus nostris a jugo servitutis absolvimus, mercedem in futurum nobis ex hoc retribui confidimus. Igitur ego ille propter nomen Domini et retributionem aeternam, etc. (Ibid., c. 34.)
 
@@ -566,14 +565,14 @@ Qui debitum sibi nexumque servum [Al., servitium] relaxat, praemium ex hoc Domin
 ### XCVII. Alia ingenuitas.
 
 
-[0826D] {#pl.87.0826d}
+[826D] {#pl.87.826d}
 XCVII. Alia ingenuitas.
 Quoniam sanctissimi Hludouvici imperatoris pictas, quam habet in animo, ea quaerere et indagare non cessat quae Dei potissimum congruant voluntati, etc. (Marculf., append., c. 8.)
 
 ### XCVIII. Alia ingenuitas.
 
 
-[0827A] {#pl.87.0827a}
+[827A] {#pl.87.827a}
 XCVIII. Alia ingenuitas.
 Secundum legem Romanam, nullatenus revocetur. Itaque sub die illo, regnante domno nostro illo rege, indictione illa, vir venerabilis ille diaconus testatus est, etc. (Ibid., c. 56.)
 
@@ -588,14 +587,14 @@ Domino invictissimo atque glorioso regi illi: sancta Lingonensis Ecclesia praese
 ### Cl. Libertas civium Romanorum.
 
 
-[0827B] {#pl.87.0827b}
+[827B] {#pl.87.827b}
 Cl. 2 Libertas civium Romanorum.
 Auctoritas ecclesiastica patenter admonet, insuper et majestas regia canonicae religioni assensum praebet, ut quemcunque sacros ad ordines ex familia propria promovere ecclesia quaeque delegerit, in praesentia sacerdotum, canonicorum simul et nobilium laicorum, ejus qui subjectus est manumissio sub libertatis testamento solemniter roboretur. Idcirco ego in Dei nomine ille episcopus quendam Ecclesiae nostrae famulum nomine illum sacris ordinibus dignum, ad altaris cornu, nobilium virorum in praesentia, civem Romanum per hoc auctoritatis testamentum statuo, ita ut ab hodierno die et tempore bene ingenuus atque ab omni servitutis vinculo securus permaneat, tanquam si ab ingenuis parentibus fuisset procreatus vel natus, eam denique pergat partem quamcunque volens canonice elegerit, habensque portas apertas, ita ut deinceps nec nobis neque successoribus nostris ullum debeat noxiae conditionis servitium neque aliquod libertinitatis obsequium; sed omnibus diebus vitae suae sub certa plenissimaque ingenuitate, sicut alii cives Romani, per hunc manumissionis atque ingenuitatis titulum bene semper ingenuus atque securus existat. Suum vero peculiare quod habet, aut quod abhinc assequi potuerit, faciat inde secundum canonicam auctoritatem libere quicquid voluerit. Et ut hoc testamentum atque ingenuitatis auctoritas inviolabilem intervulsamque obtineat firmitatem, manu propria firmavi. Sacerdotes quoque et canonicos necnon et laicos nobiles praesentes similiter subter firmare rogavi.
 
 ### CII. Denariale praeceptum.
 
 
-[0827D] {#pl.87.0827d}
+[827D] {#pl.87.827d}
 CII. Denariale praeceptum.
 Ille rex Francorum vir inluster. Quia fidelis noster nomine ille veniens ante nos vel procerum nostrorum praesentiam jactante denario secundum legem Salicam servum suum nomine illum dimisit ingenuum, etc. (Marculf., l. I, c. 22.)
 
@@ -606,7 +605,7 @@ Dominus inquit in Evangelio: Dimittite, et dimittetur vobis. Ideoque in Dei nomi
 ### CIV. Relatio pagensium ad regem directa.
 
 
-[0828B] {#pl.87.0828b}
+[828B] {#pl.87.828b}
 CIV. Relatio pagensium ad regem directa.
 Suggerendum piissimo atque praecellentissimo domno illo rege et majore domus illius a servis vestris pagensibus illis quorum vel subscriptiones vel signacula subter tenentur inserta. Principalitatis vestrae circumspecta clementia, etc. (Marculf., l. I, c. 34.)
 
@@ -621,7 +620,7 @@ Mos nobilium Romanorum adsuevit, et ratio jure deposcit, ut si cujuscunque domus
 ### CVII. Confirmatio civium in eo qui ab hostibus est depraedatus vel ab igne concrematus.
 
 
-[0828C] {#pl.87.0828c}
+[828C] {#pl.87.828c}
 CVII. Confirmatio civium in eo qui ab hostibus est depraedatus vel ab igne concrematus.
 Consuetudine hujus loci vel etiam legis terrenae justitia constat esse prospectum ut quicunque ab incendiis vel hostibus seu a latronibus perpessus est dispendium, etc. (Formul. vet., c. 28.)
 
@@ -632,7 +631,7 @@ Suggerendum domino piissimo et praecellentissimo illi glorioso regi, nos servien
 ### CIX. Prologus de judicio regis ubi duo causantur.
 
 
-[0828D] {#pl.87.0828d}
+[828D] {#pl.87.828d}
 CIX. Prologus de judicio regis ubi duo causantur.
 Cui Dominus regendi curam committit, cunctorum jurgia diligenti examinatione rimari oportet, ut juxta propositiones vel responsiones aliqua inter alter utrum salubris donetur sententia, etc. (Marculf., l. I c. 25.)
 
@@ -640,7 +639,7 @@ Cui Dominus regendi curam committit, cunctorum jurgia diligenti examinatione rim
 CX. Commonitorium ad episcopum.
 
 
-[0829A] {#pl.87.0829a}
+[829A] {#pl.87.829a}
 Domino sancto et apostolica sede colendo domno et in Christo patri illi episcopo ille rex. Deo propitio, fidelis noster ille, etc. (Ibid., c. 26.)
 
 ### CXI. Indiculus ad laicum.
@@ -658,7 +657,7 @@ Ille rex vir inluster illi comiti. Fidelis eo propitio noster ille ad praesentia
 ### CXIV. De divisione ubi missus est regis.
 
 
-[0829B] {#pl.87.0829b}
+[829B] {#pl.87.829b}
 CXIV. De divisione ubi missus est regis.
 Dum et divisio et exaequatio inter illum et illum seu consortes eorum de alode illo aut de agro illo celebrari debet, etc. (Ibid., c. 20.)
 
@@ -673,7 +672,7 @@ Quoniam imperialibus sanctionibus cautum est ut absentes, contra quos actiones e
 ### CXVII. Editio legibus comprehensa.
 
 
-[0829C] {#pl.87.0829c}
+[829C] {#pl.87.829c}
 CXVII. Editio legibus comprehensa.
 Lex Romana pro utilitate humani generis exposcit ut si quando cujuscunque injusta appellatio comprobatur, sumptus quos post appellationem adversarium suum accusator compulit sustinere, etc. (Formul. vet., c. 29.)
 
@@ -689,7 +688,7 @@ Auctoritate legis praeceptum est ut in toto litis termino requiratur per quem or
 CXX. Breve sacramenti.
 
 
-[0829D] {#pl.87.0829d}
+[829D] {#pl.87.829d}
 Sacramentum qualiter ingressus est ille in ecclesiam sancti illius in loco nuncupato illo sub praesentia illius judicis vel bonorum virorum qui subter tenentur inserti, etc. (Ibid., c. 31.)
 
 ### CXXI. Securitas pro homicidio facto, si se pacificaverit.
@@ -707,14 +706,14 @@ Non minima sed maxima vertente discordia inter ill. et ill. veniens in locum ill
 ### CXXIV. Alia securitas.
 
 
-[0830A] {#pl.87.0830a}
+[830A] {#pl.87.830a}
 CXXIV. Alia securitas.
 Dum et plerisque vel omnibus non habetur incognitum qualiter homo aliquis nomine ille hominem illius episcopi sive abbatis nomine illum, instigante diabolo, peccatis facientibus, malo ordine interfecit, unde vitae periculum incurrere debuit. Sed postquam venit isdem homicida coram ipso pontifice, vel coram illo comite, seu quampluribus magnificis viris, quorum nomina subter tenentur inserta, percunctati sunt ab eo utrum ille hoc quandoque perpetratum haberet, an non. Isdem vero homo, qui ex hoc inquirebatur, praesens aderat, et hanc causam nullatenus denegabat; sed magis exinde confessus fuit, scilicet quod hominem ipsius episcopi vel illius abbatis, unde inquirebatur, interfecisset. Hac igitur de causa judicatum est ei ab ipso comite vel ab ipsis scabinis et pagensibus loci illius ut illam leudem, quod sunt solidi tanti, pro suo wadio ponere deberet. Quod ita et fecit. Postea vero necesse fuit ut ipsi homini, qui ipsam leudem ponere visus est, talem epistolam securitatis per manus eorum firmatam ab ipso pontifice, vel ab ipso comite, seu ab aliis illius loci pagensibus accipere deberet, ut in postmodum de illo homidicio, quod tunc componere visus est, securus valeat residere. Et si postea aliquis exstiterit, quaecunque libet persona, qui ipsum hominem de hoc remallare voluerit, ipsi fratres vel successores ipsius, seu agentes ejus, qui hanc compositionem accipere visi sunt, ipsum hominem contra quemlibet defensare debeant; et si hoc facere non potuerint, restituere debeant tantum quantum dedit. Complacuit itaque tam ipsi pontifici, quam ipsi comiti, seu aliis quampluribus magnificis viris ut talem securitatem ipsi homini facerent, sicuti et fecerunt. Et si aliquis postmodum eum de compositione remallare voluerit, ut ipse episcopus vel successores ejus, seu agentes, ipsum hominem de hac causa omnino defensare debeant, aut restituere ei debeant tantum quantum dedit. Actum. Et caetera.
 
 ### CXXV. Alia securitas.
 
 
-[0830C] {#pl.87.0830c}
+[830C] {#pl.87.830c}
 CXXV. Alia securitas.
 Cum resedisset inluster vir ille comes in illo mallo publico ad universorum causas audiendas vel recta judicia terminanda, ibique veniens, etc. (Formul. Bignon., c. 8.)
 
@@ -729,7 +728,7 @@ Magnifico in Christo fratri illi emptori, ego venditor ille. Constat me tibi non
 ### CXXVIII. Venditio de villa.
 
 
-[0831A] {#pl.87.0831a}
+[831A] {#pl.87.831a}
 CXXVIII. Venditio de villa.
 Domino fratri illi, ego ille. Licet empti venditique contractus sola pretii adnumeratione et rei ipsius traditione consistat, etc. (Marculf., l. II, c. 19.)
 
@@ -740,7 +739,7 @@ Domino sancto et apostolico Domino et patri illi episcopo. Constat me nullius co
 ### CXXX. Venditio de terra.
 
 
-[0831B] {#pl.87.0831b}
+[831B] {#pl.87.831b}
 CXXX. Venditio de terra.
 Domino magnifico fratri illi emptori, ego in Dei nomine ille venditor. Constat me non imaginario jure, nec ullius coactum imperio, sed propriae voluntatis meae arbitrio tibi vendere, etc. (Formul. Bignon., c. 3.)
 
@@ -751,7 +750,7 @@ Magnifico fratri illi, ego ille. Constat me tibi vendidisse, et ita vendidi, inf
 ### CXXXII. Venditio de servo.
 
 
-[0831C] {#pl.87.0831c}
+[831C] {#pl.87.831c}
 CXXXII. Venditio de servo.
 Domino magnifico fratri illi emptori, ego in Dei nomine ille venditor. Constat me non imaginario jure, nec ullo cogentis imperio, etc. (Formul. Bignon., c. 2.)
 
@@ -767,7 +766,7 @@ Domino semper meo illi, ego ille. Placuit mihi ut statum ingenuitatis meae in ve
 CXXXV. Qui in servitium alterius se obnoxiat.
 
 
-[0831D] {#pl.87.0831d}
+[831D] {#pl.87.831d}
 Domino mihi proprio illi, ille. Dum instigante adversario, fragilitate mea praevalente, in casus graves cecidi, unde mortis periculum incurrere poteram. Sed dum vestra pietate me, etc. (Marculf., l. II, c. 28.)
 
 ### CXXXVI. Alia obnoxiatio.
@@ -777,7 +776,7 @@ Domino fratri ill. et ill. Omnibus non habetur incognitum qualiter me gravis nec
 ### CXXXVII. Alia obnoxiatio
 
 
-[0832A] {#pl.87.0832a}
+[832A] {#pl.87.832a}
 CXXXVII. Alia obnoxiatio
 Domino meo semper, ego ille. Non est incognitum qualiter instigante parte adversa mihi contigit quod ego caballum ab homine aliquo, etc. (Marculf., append., c. 58.)
 
@@ -792,7 +791,7 @@ Inter quos caritas inlibata permanserit, pars parti beneficia opportuna praestat
 ### CXL. Commutatio de terra.
 
 
-[0832B] {#pl.87.0832b}
+[832B] {#pl.87.832b}
 CXL. Commutatio de terra.
 Inter quos caritas inlibata permanserit, pars pari suo opportuna et congrua beneficia non denegabit. Ideoque, auxiliante Domino nostro, placuit atque convenit inter illum et illum, etc. (Marculf., append., c. 17.)
 
@@ -807,7 +806,7 @@ Domino mihi propitio illi. Dum ad meam petitionem, necessitatem meam supplendo, 
 ### CXLIII. Item alia.
 
 
-[0832C] {#pl.87.0832c}
+[832C] {#pl.87.832c}
 CXLIII. Item alia.
 Domino suo illi. Constat me a vobis accepisse, et accepi, debere et debeo, hoc est, solidos tantos. Pro quibus solidis spondeo me, quandiu post me ipsos retinuero, annis singulis per singulos solidos singulos triantes, etc. (Ibid., c. 26.)
 
@@ -822,7 +821,7 @@ Domino fratri illi. Ad petitionem meam mihi non denegasti, nisi ut in summa nece
 ### CXLVI. Alia.
 
 
-[0832D] {#pl.87.0832d}
+[832D] {#pl.87.832d}
 CXLVI. Alia.
 Magnifico fratri illi, ego ille. Ad meam petitionem vestra decrevit voluntas ut mihi beneficium de rebus vestris illis in annos tantos facere juberetis, etc. (Formul. vet., c. 13.)
 
@@ -838,7 +837,7 @@ Domino fratri illi. Omnibus non habetur incognitum qualiter ante hos annos solid
 CXLIX. Alia evacuatoria.
 
 
-[0833A] {#pl.87.0833a}
+[833A] {#pl.87.833a}
 Fratri illi. Omnibus non habetur incognitum quod ego ad petitionem tuam solidos tantos ad praestitum beneficium in manu tua tibi praestiti, etc. (Marculf., append., c. 36.)
 
 ### CL. Si aliquis rem alterius, quam excolit, ad proprietatem sacire vult, sed non potest, et postea eam precariaverit.
@@ -848,7 +847,7 @@ Domino inlustri illi et mihi propitio Domino illi. Dum per malorum hominum consi
 ### CLI. Cessio.
 
 
-[0833B] {#pl.87.0833b}
+[833B] {#pl.87.833b}
 CLI. Cessio.
 Latorum legum auctoritas et principum decreta sanxerunt ut unusquisque, dum manet in corpore, de propria quam possidet facultate si quid alteri concesserit, voluntatem suam gestibus aut testibus aut scriptura profiteatur, ut perennibus temporibus inviolata permaneat. Igitur ego in Dei nomine ille tibi fideli nostro cedo a die praesente, etc. (Formul. vet., c. 4.)
 
@@ -859,7 +858,7 @@ Latores legum sanxerunt ut qui de jure proprio alicui aliquid tradere voluerit, 
 ### CLIII. Traditoria de terra
 
 
-[0833D] {#pl.87.0833d}
+[833D] {#pl.87.833d}
 CLIII. Traditoria de terra
 Veniens homo aliquis nomine ille in pago illo, in loco qui dicitur ille, ante bonos homines qui subter firmaverunt, terram illam, id est, etc. (Marculf., append., c. 19.)
 
@@ -871,7 +870,7 @@ Notitia qualiter et quibus praesentibus veniens homo aliquis nomine ille missus 
 CLV. Alia traditio.
 
 
-[0834A] {#pl.87.0834a}
+[834A] {#pl.87.834a}
 Notitia loco traditionis, qualiter vel quibus praesentibus ante eos qui subter firmaverunt, ibique veniens homo aliquis nomine ille illas res vel villas illas, quas ipse ante hos dies per suam epistolam donationis ad monasterium illud in honorem sanctorum illorum constructum, ubi dominus ille abba praeesse videtur, a die praesente ad integrum concessit et confirmavit (jam nomina ill.) per portas et per ostia, et dictam donationem ad missum de supradicto monasterio vel dicti abbatis nomine illum visus fuit per omnia et in omnibus, quantum illa epistola commemorat et insertum est, consignavit, tradidit, et vestivit, et per durpilum et festucam sibi foras exitum alienum vel spoliatum in omnibus esse dixit, et omnia, wirpivit, his praesentibus. Actum fuit ibi. Et reliqua.
 
 ### CLVI. Alia traditoria.
@@ -881,7 +880,7 @@ Notitia traditionalis, vel quibus praesentibus venit homo aliquis nomine ille ad
 ### CLVII. Carta audientialis.
 
 
-[0834B] {#pl.87.0834b}
+[834B] {#pl.87.834b}
 CLVII. Carta audientialis.
 Cum in nostra vel procerum nostrorum praesentia homo nomine ille hominem aliquem nomine illum interpellasset, dum diceret quod servo suo nomine illo una cum rauba sua, etc. (Marculf., l. I, c. 38.)
 
@@ -896,7 +895,7 @@ Ille rex Francorum vir inlustr. Cum nos in Dei nomine in palatio nostro ad unive
 ### CLX. Notitia de homine mortudo.
 
 
-[0834C] {#pl.87.0834c}
+[834C] {#pl.87.834c}
 CLX. Notitia de homine mortudo.
 Notitia qualiter et quibus praesentibus veniens homo aliquis nom. ill. in pago illo, in loco qui dicitur ille, in mallo publico, ante ipsum comitem, etc. (Ibid., c. 29.)
 
@@ -912,7 +911,7 @@ Notitia qualiter vel quibus praesentibus veniens magnificus vir ille die illo in
 CLXIII. Notitia de colonitio
 
 
-[0834D] {#pl.87.0834d}
+[834D] {#pl.87.834d}
 Notitia qualiter et quibus praesentibus veniens homo aliquis nomine ille in pago illo in mallo publico ante virum ill. comitem vel reliquos, etc. (Marculf., append., c. 32.)
 
 ### CLXIV. Notitia de colono evindicato.
@@ -927,7 +926,7 @@ Notitia qualiter vel quibus praesentibus veniens homo aliquis nomine ille advoca
 CLXVI. Sacramentale.
 
 
-[0835A] {#pl.87.0835a}
+[835A] {#pl.87.835a}
 Veniens advocatus sancti illius de monasterio illo, seu et illius abbatis de praedicto monasterio illo, in mallo publico ante inlustrem virum illum comitem, etc. (Ibid., c. 2.)
 
 ### CLXVII. Judicium evindicationis de colono.
@@ -941,28 +940,28 @@ Ille rex vir inlustris. Veniens ante nos homo nomine ille tibi in palatio nostro
 ### CLXIX. Judicium seu notitia.
 
 
-[0835B] {#pl.87.0835b}
+[835B] {#pl.87.835b}
 CLXIX. Judicium seu notitia.
 Dum resideret comes ille in mallo suo publico ad universorum causas audiendas vel recta judicia definienda, ibique veniens advocatus illius episcopi aliquem hominem nomine illum interpellabat, dum diceret eo quod de capite suo legibus esset servus ipsius Ecclesiae vel ipsius episcopi, et propter hoc de ipso servitio negligens atque jectivus adesse videretur quod genitor suus vel genitrix sua aut avus suus aut avia sua fecerunt. Sed ipse vir praefatus in praesente adstabat, et hanc causam in omnibus denegabat, quod nec ipsi episcopo nec ipsi ecclesiae Dei secundum legem nullum servitium agere deberet, eo quod de parte paterna aut de materna secundum legem ingenuus esse videretur. Sed ipsi scabini, qui tum ibidem aderant, ei visi fuerunt judicasse ut supra noctes quadraginta cum duodecim Francis, sex de parte paterna, et sex de materna, in Ecclesia illa jurare debuisset quod de parte paterna aut de materna secundum legem Salicam ingenuus esse videretur. Ipsis vero noctibus expletis, venientes utique ad ecclesiam illam, visus est ipse homo esse jectivus, eo quod non potuit ipsum sacramentum explere sicut ei fuit judicatum.
 
 ### CLXX. Notitia de terra evindicata.
 
 
-[0835C] {#pl.87.0835c}
+[835C] {#pl.87.835c}
 CLXX. Notitia de terra evindicata.
 Notitia qualiter vel quibus praesentibus veniens venerabilis vir ille abba de monasterio illo, die illo, in loco illo, ante illustres viros magnificos, etc. (Marculf., append., c. 7.)
 
 ### CLXXI. Indiculus si quis in praesentia regis auctor fuerit.
 
 
-[0835D] {#pl.87.0835d}
+[835D] {#pl.87.835d}
 CLXXI. Indiculus si quis in praesentia regis auctor fuerit.
 Ille rex illi comiti. Veniens ille aut missus ipsius in persona sua ibi in palatio nostro, clementiae regni nostri suggessit quod homo aliquis nomine ille villam suam illam in pago illo, quicquid ibidem visus fuit tenuisse, per venditionis titulum accepta pecunia sua eidem visus est distraxisse, et ea ad praesens possidere videtur. Sed dum et ipse ille ad praesens adstabat, interrogatum est ei a nobis vel a proceribus nostris si ipsam venditionem, quam ipse ille de suprascripta re in praesente proferebat, de nomine ejus fecisset, aut memoratam rem vendidisset, aut auctor eidem esse voluisset. Sed taliter in nostra praesentia memoratus ille professus est, quod et ipsam venditionem fecerat, et pretium de suprascripta re, quod ipsa venditio continebat, acceperat, et auctor eidem ex hoc et ad praesens et inantea, si ei necessitas contigisset, et erat et esse volebat. Ideo dum taliter coram nobis professus est, per praesens jubemus ac decernimus praeceptum ut memoratus ille ipsam villam in jam dicto loco in integritate, et quicquid per ipsam venditionem accepisset, absque contrarietate vel repetitione illius aut heredum suorum quieto ordine debeat possidere, vel quicquid exinde facere ipse aut heredes sui decreverint, libero potiatur arbitrio.
 
 ### CLXXII. Notitia de cruce evindicata.
 
 
-[0836A] {#pl.87.0836a}
+[836A] {#pl.87.836a}
 CLXXII. Notitia de cruce evindicata.
 Dum et omnibus non est incognitum qualiter veniens homo aliquis nomine ille ante vicarium inlustris viri illius comitis, etc. (Formul. Bignon., c. 12.)
 
@@ -973,7 +972,7 @@ Notitia qualiter et quibus praesentibus veniens homo aliquis nomine ille in pago
 ### CLXXIV. Notitia de herbis maleficis.
 
 
-[0836B] {#pl.87.0836b}
+[836B] {#pl.87.836b}
 CLXXIV. Notitia de herbis maleficis.
 Notitia qualiter et quibus praesentibus veniens femina aliqua nomine illa in pago illo in mallo publico, in basilica sancti illius, ante illos et illos et alios quamplures bonos homines, etc. (Ibid., c. 34.)
 
@@ -988,14 +987,14 @@ Ille rex Francorum vir inlustr. magnifico comiti illi. Cognoscas quia iste praes
 ### CLXXVII. Item alius indiculus.
 
 
-[0836C] {#pl.87.0836c}
+[836C] {#pl.87.836c}
 CLXXVII. Item alius indiculus.
 Dominis sanctis in Christo Patribus omnibus episcopis, seu et venerabilibus omnibus abbatibus, atque inlustribus viris, seu et viris magnificis domesticis, vicariis, centenariis, etiam paribus et amicis nostris, seu et missis nostris discurrentibus, ille rex Francorum vir inluster. Cognoscatis quod iste praesens ille ad nos venit, et nostram commendationem expetivit habere, et nos ipsum gratanti animo recepimus vel retinemus. Propterea omnino vos rogamus atque jubemus ut neque vos, neque juniores, neque successores vestri ipsum vel homines suos, qui ad ipsum legitime spectare videntur, inquietare, nec condemnare, nec de rebus suis in ullo abstrahere, nec dismannire praesumatis, nec facere praecipiatis. Et si talis causa adversus eum surrexerit aut orta fuerit ( . . . et ibidem adimpletis vos absque eorum in quo dispendio minime definita fuerit, quod ante nos separare vel reservatas . . . ) et talis causa ante nos finitivam accipiat sententiam. Et ut certius credatis, manu nostra subter firmavimus, et de anulo nostro sigillavimus.
 
 ### CLXXVIII. Mandatum.
 
 
-[0836D] {#pl.87.0836d}
+[836D] {#pl.87.836d}
 CLXXVIII. Mandatum.
 Domino fratri illi. Precor et supplico dominationi vestrae, dum et causam pro alode (aut qualemcumque) cum homine nomine illo in palatio aut ubilibet habere videor, etc. (Marculf., l. II, c. 31.)
 
@@ -1006,7 +1005,7 @@ Magnifico fratri illi, ego ille filius illius. Rogo, supplico, atque tuae carita
 ### CLXXX. Mandatum qualiter maritus negotium uxoris prosequatur.
 
 
-[0837A] {#pl.87.0837a}
+[837A] {#pl.87.837a}
 CLXXX. Mandatum qualiter maritus negotium uxoris prosequatur.
 Dum et humana prodit utilitas, et lex Romana exposcit, ut quicunque uxoris suae negotium fuerit prosecutus, quamvis maritus sit, nihil aliud agat, etc. (Formul. vet., c. 20.)
 
@@ -1021,22 +1020,22 @@ Legibus institutum est et consuetudine per tempora conservatum ut quicunque advo
 ### CLXXXIII. Aliud mandatum.
 
 
-[0837B] {#pl.87.0837b}
+[837B] {#pl.87.837b}
 CLXXXIII. Aliud mandatum.
 Magnifico fratri illi, ego ille. Omnibus non habetur incognitum quam me gravis aegritudo domet, ut eleemosynam meam minime valeam procurare. Propterea rogo caritatem tuam ut propter Deum de rebus meis in vice mea eleemosynam facere vel dispensare debeas. Pro hoc trado tibi a die praesente omnes res meas in pago illo, in loco cujus vocabulum est ille, id est, terris, mansis, domibus, aedificiis, quantumcunque visus sum tenere, totum et ad integrum, quicquid dici aut nominari potest, tam de alode, aut de comparato, vel de quolibet adtractu, in quibuscunque pagis aut territoriis visus sum habere, totum et ad integrum, rem inexquisitam, per meos wadros aut andelangos, per hoc mandatum ad meam eleemosynam faciendam in pauperes vel sacerdotes tibi trado, ut quicquid exinde egeris gesserisve, apud me in omnibus et ex omnibus ratum et aptum atque transactum definitumque esse cognoscas. Et, quod nec fieri credo, si ego ipse aut aliquis. Et reliqua.
 
 ### CLXXXIV. De formatis epistolis .
 
 
-[0838A] {#pl.87.0838a}
+[838A] {#pl.87.838a}
 CLXXXIV. 3 De formatis [epistolis ].
 Graeca elementa litterarum numeros exprimere nullus qui tenuiter Graeci sermonis notitiam habet ignorat (Sirmond., Conc. Gall., tom. II, p. 663, 664) . Ne igitur in faciendis epistolis canonicis, quas mos Latinus formatas vocat, aliqua fraus falsitudinis temere praesumeretur, hoc a Patribus CCCXVIII Nicaeae congregatis saluberrime inventum est et constitutum, ut formatae epistolae hanc calculationis seu supputationis habeant rationem; id est, ut adsumantur in supputationem prima Graeca elementa Patris et Filii et Spiritus sancti, hoc est, Π. Υ. Α. quae elementa octogenarium quadragentesimum et primum significant numerum. Petri quoque apostoli prima littera, id est, Π, qui numerus octoginta significat; ejus qui scribit epistolam, prima littera; cui scribitur, secunda littera; accipientis, tertia littera; civitatis quoque de qua scribitur, quarta; indictionis quoque, id est, temporis qui fuerit numerus adfirmatur. Atque ita his omnibus litteris Graecis, quae, ut diximus, numeros exprimunt, in unum ductis, quaecunque collecta fuerit summa, epistola teneat, hanc qui suscipit, omni cautela requirat expresse. Addat praeterea separatim in epistola etiam nonagenarium et nonum numerum, ( 4 qui secundum Graeca elementa significatur.
 
 
-[0838B] {#pl.87.0838b}
+[838B] {#pl.87.838b}
 Litterae commendatitiae.
 Sancto et Deo amabili Magnoni (Sirmond., Conc. Gall., t. II, p. 665) , dono Dei archiepiscopo ex Senonica urbe. Ego enim in Dei nomine Ebroinus, dono Dei archiepiscopus ex Biturige urbe, etc. (Marculf., append., c. 12) .
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Lindenbrogius CLXXXV formulas quas publicavit, Marculfo attribuit, quippe qui in fronte praefationem hujus auctoris praefixerit. Verum eae duntaxat Marculfo tribuendae, quae exstant in Editione Bignoniana. Cum pleraeque Lindenbrogianae formulae eaedem sint ac illae quae jam supra editae sunt, eas tantum damus quae alibi non reperiuntur. Burchard., lib. II, cap. 26; Regino, lib. I, cap. 301. Hanc formulam de modo conficiendarum epistolarum formatarum tribuit Attico episcopo Philippus Labbeus, tomo VIII Concil., pag. 1892. Illam correximus ad Editionem Labbei. In Sirmondo quae includuntur intra parentheses, sic leguntur: « . . . qui, secundum Graeca elementa, significat ΑΜΗ Ν. » Videnda est Nota Sirmondi in numeros qui in formatis observabantur (Concil. Gall., tom. II, p. 664.)

@@ -1,115 +1,114 @@
 ---
-id: pl.127.3259
-sigla: pl.127.preface-to-volume-iii
+id: pl.127.3259.la
+work: pl.127.3259
 title: "Preface to Volume III"
-work: "Preface to Volume III"
 creator: "Francesco Bianchini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
-columns: "127–0120A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 127"
+columns: "127–120A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3259.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Preface to Volume III
 
 **Author**: Francesco Bianchini  
 **Series**: PL 127  
-**Columns**: 127–0120A  
-
+**Columns**: 127–120A  
 [127] {#pl.127.127}
 Praefatio ad tomum III
 EJUSDEM FRANCISCI BLANCHINI PRAEFATIO AD TERTIUM TOMUM EDITIONIS ROMANO-VATICANAE
 1. Professus fueram in praefatione initio operis praefixa numero 10 acturum me generatim de origine, auctoritate ac fide historiae in hisce Vitis expressae, tum de illius documentis et probationibus. Originem vero primam esse arcessendam a catalogis, praesertim a duobus illis antiquitate praestantibus supra caeteros, quorum prior sub Liberio papa refertur ad quartum aerae Christianae saeculum, alter vero sub Felice IV ad primum trientem saeculi sexti, nempe ad annum circiter 530. De utroque catalogo satis egimus tum concise in praefatione tomi I, tum fusius in prolegomenis secundi, ubi catalogorum fontes ac documenta aperuimus in genuinis Romanae Ecclesiae monumentis; et exempla vetustiora utriusque illius, nec non aliorum catalogorum probatiora, et universorum correctiones ac supplementa protulimus. Satis igitur consultum fuisse videretur huic etiam tomo per prolegomena secundi, quae illustrant aetatem ab utroque catalogo definitam; si ultra Felicem IV non procederent Vitae huic tertio tomo includendae. Verum cum illae excurrant ultra metas catalogi Feliciani ad finem ferme saeculi sexti, a nobis exigunt ut hic afferatur quidquid peculiare suppetit post catalogum Felicis IV ad illustrandam chronologiam, historiam ac documenta gestorum a pontificibus aetatis inde consecutae. Haec vero digeram partim in praefatione, partim in prolegomenis, partim in notis, quemadmodum in superiori tomo praestitum fuit.
 
 
-[0109B] {#pl.127.0109b}
+[109B] {#pl.127.109b}
 2. Observo igitur primum non desiisse cum Felice IV curam complurium Romanae Ecclesiae ministrorum in colligendis et in epitomen contrahendis Vitis pontificum, quemadmodum fieri perceperant ab auctoribus utriusque catalogi, Liberiani ac Feliciani, usque ad annum 530. Vitae ipsae subsequentes, a bibliothecariis sanctae Romanae sedis pro tempore concinnatae, et posteriores catalogi, ad decimum et undecimum Christi saeculum perducti, abunde manifestant hujus consuetudinis prosecutionem non intermissam. Duo tamen afferam peculiaria documenta, quae comprobant, non modo ad Magnum Gregorium, in quo desinit tertius hic tomus, quin et ad duodecimum Christi saeculum, ad quod nonnulli ex catalogis in superioribus tomis editi pertingunt, sed etiam ad inferiora tempora, imo et ad nostram aetatem identidem viguisse, et adhuc vigere viros tenaces antiqui illius moris, qui sive privato studio, sive publico testimonio documenti omnium oculis expositi complecterentur summam gestorum a maximis pontificibus editorum.
 
 
-[0110A] {#pl.127.0110a}
+[110A] {#pl.127.110a}
 3. Fraudare non debeo communione hujus laudis saeculum Christi decimum tertium: cujus monumentum plane egregium et nostro argumento in primis idoneum nuper effossum in tabula marmorea ex ruderibus suburbanis vineae non longe ab Urbis moenibus via Aurelia constitutae in collibus Vaticanis lubentius dabo, cum elogium pontificis Maximi Nicolai tertii litteris capitalibus in illo marmore incisum ita accedat ad stylum compendiosae Vitarum complexionis in catalogis usurpatae, ut portio quaedam catalogi videri possit, nisi conspectus lapidis et litterarum Gothici ductus, ac forma illius aetatis propria demonstraret fuisse inscriptionem muro Urbis olim affixam in ea parte pomoerii Vaticani, quam legimus etiam apud Ptolemaeum Lucensem, Jordanem et Platinam fuisse a Nicolao III fundatam aut reparatam. Suspicor autem una cum antiquis moenibus dejectam fuisse, et in adjacentes vineas temere perlatam a caementariis, quando novae munitiones cum propugnaculis juxta leges architecturae militaris hodiernae constructae fuerunt sedente Urbano octavo, et diruti veteres muri cum suis turribus, qui civitatis Leoninae et Vaticani palatii ambitum antea constituebant. Marmor mihi feliciter indicatum, et a scalpris lapicidarum exemptum, quibus jamjam admovebatur in frusta excidendum, vel fornaci calcariae misere destinatum, numerato pretio quantocius redemi, et offerendum esse duxi Urbano magistratui, ut in Capitolinis aedibus inposterum praeservetur una cum caeteris summorum pontificum monumentis, quae posthac evenerit e sua sede divulsa reperiri. Tanto enim potiori jure ibi debent nostrorum pontificum memoriae retineri, et ab injuriis temporum vindicari prae caeteris antiquae vel recentis Urbis principum et magistratuum nominibus ac fastis; quanto regale Christi sacerdotium per beati Petri sedem in urbe omnium domina dedicatum superat rerum humanarum subjecta fastigia. Velim attamen, ut incitamento sit praescripta mihi Romanarum antiquitatum ab excidio ac oblivione vindicandarum cura, et obsequentissimum studium erga Urbem tot nominibus universarum gentium amorem promeritam, quas benigne complectitur, alit, fovet, honestat, unica parens ac patria exteris offerens non modo reipublicae suae munera etiam suprema, sed quidquid coelo terrisque pretiosissimum est, et per eam erogandum Deus Optimus Maximus mortali generi indulsit, velim, inquam, ut incitamento sit grata haec in communem parentem ac debita animi devotio, ut praeservetur beneficentissimae matri ac magistrae veritatis quidquid illa suis e visceribus depromit antiqui praesertim operis et scripturae ad rerum gestarum suorumque dominorum et civium, sanctorum martyrum in primis et summorum pontificum, Caesarum deinde, regum, dictatorum, consulum, praefectorum Urbi, aliorumque magistratuum, legum, triumphorum, et insignium gestorum, memoriam posteris ingerendam. Verum haec alias, nec tamen inopportuna, dilectissimae mihi matris pietas et suorum monimentorum cum publico bono arcta necessitudo ac nexus adegit adprecari.
 
 
-[0111B] {#pl.127.0111b}
+[111B] {#pl.127.111b}
 Auspicato igitur contigit ut haec tabula nobis ostenderet praeservatum aetati nostrae documentum optimi pontificis ex inclyta gentis Ursinae sobole Nicolaum ejus nominis tertium, cum haec ipsa, quam feliciter degimus, aetas glorietur sanctissimum Patrem ac dominum nostrum BENEDICTUM XIII ex eadem stirpe progenitum Ecclesiae bono pontificem divinitus datum, et diu sospitem ac florentem praeesse flagitet quo uberiora ac diuturna seris posteris ejus virtutum exempla transmittat. Sed huic praesertim operi jure merito praeservabatur Nicolai pontificis rediviva memoria, nempe illius antistitis, qui, decessorum suorum monimentis ad posteros derivandis impense addictus, Seriem pontificum Romanorum in basilicis patriarchalibus sanctorum Petri et Pauli ex vetustissimis exemplis seriei sub Leone Magno superne pictis una cum chronologia annorum, mensium ac dierum sedi uniuscujusque tribuenda ibidem expressa, iterari jussit cum imaginibus eorumdem pontificatum sub epistyliis columnarum: quemadmodum exposui in prolegomenis tomi secundi ex folio LXXII ad LXXX, quod etiam forma ipsa et figura characterum manifestat. Nam veteres illi Leonianae seriei tam in musivo quam in picturis et inscriptionibus pontificum quadrati sunt, non secus ac in epigrammatibus marmori incisis quarto Christi saeculo sub Damaso, aut labente quinto sub Coelestino, Sixto, Leone Magno, Hilaro, etc., in serie autem a Nicolao III addita figura litterarum non recta observatur, et quadrata aut circularis sed oblonga et Gothica inflexione curvata: qualem spectamus in tabula marmorea sub ejusdem Nicolai pontificatu insculpta, quam hic fideliter reddo.
 
 
-[0112B] {#pl.127.0112b}
+[112B] {#pl.127.112b}
 NICOLAI PP. III inscriptio, hoc anno MDCCXXVII reperta, et in Capitolinas aedes translata cum sequenti Epipraphe ex S. C.
 
 
-[0111] {#pl.127.0111}
+[111] {#pl.127.111}
 NICOLAI III PONTIFICIS MAXIMI De augmento Divini cultus Christianae Reipublicae pace Italiae libertate et securitate ditionis Ecclesiasticae juribus ac de Urbis tranquillo statu optime meriti antiquam epigraphen pomerii Vaticani muris olim affixam in suburbano Viae Aureliae praedio nuper inventum.
 
 
-[0112B] {#pl.127.0112b}
+[112B] {#pl.127.112b.2}
 SEDENTE SS. D. N. BENEDICTO PAPA XIII non tam Gentis Ursinae decori quam Patriae ornamento futuram Capitolinis Fastis apponendam curarunt Paulus March. de Maccaranis Cons. Camillus Capranica Cons. Prosper March. de Caffarellis Cons. Lotharius March. de Lotteriis Prior Cap. Reg. Idibus Decembris MDCCXXVII. Obtulit Capitolio Franciscus Blanchinus Veronensis SS. D. N. papae Praelo Domest.
 4. Unusquisque facile intelligit auctorem hujusmodi inscriptionis prae oculis habuisse stylum veterum catalogorum et biographorum aetatis Anastasianae dum haec dictaret rudi Minerva, quemadmodum infelicis illius saeculi conditio ferebat. Sicut enim illi, imo et vetustiores scribere consueverant, Vigilius, natione Romanus, ex patre Joanne consule; Pelagius, natione Romanus, ex patre Vicariano; Gregorius, natione Romanus, ex patre Gordiano; Nicolaus II, natione Romanus, ex patre Theodoro regionario, ita et epigraphis nostrae auctor consignandum esse duxit, Nicolaum tertium fuisse natione Romanum, ex patre domini Matthaei cui Rubei agnomen superadditum, de domo Ursinorum. Scripserant veteres illi de Felice quarto: Hic fecit basilicam sanctorum Cosmae et Damiani, et basilicam S. Saturnini a solo refecit, et de Leone III civitatis Leoninae ab eo denominatae [utpote conditore] memorat secundo anno sui pontificatus [sectiones 33] coepisse construere; sexto autem anno magnis ac mirabilibus fabricis opus consummasse. Ita et recentior Nicolai tertii laudator fieri fecit, inquit, palatia et aulam majora, et capellam, et alias domos antiquas amplificavit pontificatus sui anno primo, et anno secundo pontificatus sui fieri fecit et circuitum murorum pomerii hujus. Apparet igitur satis viguisse pluribus etiam saeculis, post utrumque catalogum Liberianum et Felicianum sero consecutis imitationem styli veteris catalogorum et biographorum sedis apostolicae, perinde annotantibus patriam, ac patrem pontificum singulorum, et summam gestorum, quemadmodum in matutinis lectionibus sanctorum pontificum recitare consueverat Romanus clerus. Mihi autem facile persuasum est ab aliquo ex clero ejusmodi lectionibus assueto dictatam fuisse Nicolai tertii quam retulimus inscriptionem. Unde etiam intelligitur ipsos veteres titulos, et epigraphes operum a summis pontificibus constructorum aut reparatorum, non materiem modo, sed etiam verba quandoque ministrasse posteris, producentibus suos catalogos et breviaria Vitarum ad propriam aetatem.
 
 
-[0113C] {#pl.127.0113c}
+[113C] {#pl.127.113c}
 5. Accessit biographis et breviatoribus aliud promptuarium proxime post catalogum Liberianum, unde peterent fida et publica documenta compendiariae chronologiae, genealogiae, et historiae uniuscujusque pontificis. Nam beatus Damasus, proximus successor Liberii, cum versibus exornaret plerasque memorias martyrum aliorumque sanctorum, quin etiam privatorum fidelium cineres ita aliquando condecoraret, pro ea charitate qua piissimus Pater prosequebatur filios Ecclesiae sibi concreditos, exempla intulit moris inde continuati, apponendi scilicet ad sepulcra successorum pontificum epigraphes metro alligatas, in quibus eorumdem praesulum gesta potiora et chronologia plerumque significantur. Exempla hujusmodi epigraphum leguntur passim in Baronii Annalibus, et in appendice thesauri Gruteriani, necnon in descriptione basilicae Vaticanae Benedicti Canonici, edita a Petro de Angelis. Harum complures descriptae fuerunt a comitatu Caroli Magni, quin etiam ab ipsomet Carolo: qui non modo eruditos secum ducebat, verum et ipse suopte marte procudit elegans illud epigraphium S. Adriani papae I tumulo affixum, uti cognoscimus ex collectione veteris codicis bibliothecae Einsildensis in tomo quarto Analectorum Mabillonii, et eruditis in eamdem collectionem notis. Patebat igitur seges non modica documentorum scriptoribus prosecuturis catalogos ac Vitas summorum pontificum, dum perlustrabant ejusmodi titulos, ut inde colligerent sua spicilegia. Multo autem pleniores fontes historiae illis aperiebantur in eorumdem pontificum epistolis, et conciliorum Actis, uti observatum jam pridem fuit in praefationibus primi ac secundi tomi nostrae editionis.
 
 
-[0114A] {#pl.127.0114a}
+[114A] {#pl.127.114a}
 6. His autem breviter indicatis, praeterire non debeo alterum caput documentorum compendiariorum, quae non modo praeteritis aetatibus usurpabantur, sed etiam hac nostra vigent, et referunt brevitatem et ordinem catalogorum et biographorum. Nam in funere Romani pontificis curando medici et chirurgi, qui defuncti cadaver a sacerdotibus poenitentiariis basilicae Vaticanae lotum, balsamo et aromatibus condiendum suscipiunt, ita praeparatum et purgatum sacris ministris tradunt, pontificalibus indumentis ornandum: quod subinde a canonicis et clero Vaticano delatum ad exsequias novemdiales de more persolvendas, postquam triduo expositum pio studio populi accurrentis, et oscula suprema pedibus viri apostolici venerabiliter libantis patuit, includunt arcae cupressinae: cui aliam capsam plumbeam superinducunt. In hujus autem operculo brevem epigraphen disponunt, aeneis litteris exstantibus compactam, quarum singulae acutis processibus clavorum more assurgentibus infiguntur et arcte statuminantur cum plumbi lamina, ne excidant aut perturbentur; sed distincte per eas legatur nomen, patria, aetas et epochae vitae ac pontificatus defuncti praesulis. Quartus supra quadragesimum annus jam labitur ex quo, Deo dante, ad Urbem feliciter accessi, Romanam cathedram insidente venerabilis memoriae pontifice Innocentio XI, quo ex humanis rebus exempto pridie Idus Augusti 1689, Feria VI, ad ejus corpus includendum paratae plumbeae capsae operculo infixam vidi aeneis characteribus exstantibus hanc inscriptionem, quam in Ephemeride sua retulit sacrarum caeremoniarum magister pontificius Candidus basilicae S. Mariae Transtiberim canonicus Cassina.
 
 
-[0114C] {#pl.127.0114c}
+[114C] {#pl.127.114c}
 + D. O. M. INNOCENTIUS XI. PONTIFEX MAXIMUS ANTEA BENEDICTUS ODESCALCHUS COMENSIS OBIIT DIE XII. AUGUSTI MDCLXXXIX. AETATIS SUAE ANN. LXXVIII. MENS. II. DIEB. XXIV. VIXIT IN PONTIFICATU ANN. XII. MENS. X. DIES XXI.
 
 
-[0114D] {#pl.127.0114d}
+[114D] {#pl.127.114d}
 Exceperunt venerabilem Dei servum proximi successores S. M. Alexander VIII, Innocentius XII, Clemens XI, quorum in me beneficentiae si vicem reddere scribendo nitar, arrogans plane et supra vires praesumere et aggredi velle coarguar. Non tamen culpabor, si consuetudinem in his quoque tumulandis [quemamodum in Innocentio] servatam testis oculatus asseram, quippe qui a domesticis obsequiis Alexandri et Clementis ipsorum dignatione delectus, supremis in eos officiis deesse non debui. Addo igitur, praeter epigraphen illam plumbeo loculo infixam, peculiarem alteram ex aerea lamina inclusam fuisse Alexandri pontificis capsae ab eminentissimo ac reverendissimo nepote Petro card. Otthobono S. R. E. vicecancellario, nunc etiam episcopo Sabinensi, dum magni patrui optime de se meriti corpus transferret ad cellam magnifici monumenti, regio sumptu a se excitati, quod inter praecipua basilicae Vaticanae ornamenta suspicimus. In illa pariter tabella aenea veterum catalogorum moderatio servata est, breviter indicans nomen, patriam, genus, et praecipuas vitae ac munerum in Romana Ecclesia ab eodem pontifice gestorum epochas ita complexa, praefixo Dominicae crucis signo de more.
 
 
-[0115B] {#pl.127.0115b}
+[115B] {#pl.127.115b}
 + D. O. M. ALEXANDRO VIII. PONT. MAX. PETRO OTTHOBONO MARCI EQUITIS VENETAE REIP. MAGNI CANCELL. FILIO EX VICTORIA TORNIELA CONIUGE VENETIIS NATO XXII. APRIL. MDCX. INTER CARDINALES COOPTATO MDCLII. AD ROMANAM SEDEM EVECTO PRID. NONAS OCTOBR. MDCLXXXVIIII. IN CHRISTO QUIESCENTI KAL. FEBR. MDCLXXXXI. PETRUS CARD. OTTHOBONUS S. R. E. VICECANC. FRATRIS NEPOS PATRUO MAGNO OPTIMO PRINCIPI POSUIT ANNO IUBIL. MDCC.
 
 
-[0115C] {#pl.127.0115c}
+[115C] {#pl.127.115c}
 Clementi vero XI eminentissimus ac reverendissimus D. Annibal card. Albanus S. R. E. camerarius in hypogaeo chori basilicae Vaticanae, quod solummodo patuit industri ejus pietati ad ornandum pro dignitate ac studio tanti pontificis tumulum, vetante ipso ne moles magnifica sibi demortuo excitaretur, praeter inscriptionem arcae plumbae de more affixam, brevem hanc et antiqui moris tabulae marmoreae commendavit.
 CLEMENTI XI. PONT. MAX. OLIM. IO FRANCISCO ALBANO CAROLI FILIO. ANNIBAL CARD. ALBANUS S. R. E. CAM. ET VATIC. BASILICAE ARCHIPR. PATRUO BENEFICENTISSIMO P. ANNO SAL. MDCCXXII.
 
 
-[0115D] {#pl.127.0115d}
+[115D] {#pl.127.115d}
 Ponuntur et aliae brevissimae inscriptiones Romanis pontificibus supremum diem in Urbe claudentibus, quando eorum praecordia in curando et aromatibus condiendo cadavere e corpore exempta in sacro loco honorifice reconduntur. Si enim in palatio Vaticano contigerit pontificem mori, illa in secretario basilicae S. Petri locum obtinent in pavimento prope altare in aedicula seu cappella ad sanctorum reliquias asservandas constructa. Sin autem in Quirinali obierit (quod plerisque evenit ex quo palatium incolunt ibi a Paulo V fundatum), deferuntur praecordia ad ecclesiam parochialem SS. Vincentii et Anastasii, ubi prope aram maximam ex latere Evangelii in pavimento reconduntur, brevissimis inscriptionibus e marmore impositis in hanc sententiam, quarum duas transcribam e pluribus ibi legendis.
 
 
-[0116A] {#pl.127.0116a}
+[116A] {#pl.127.116a}
 D. O. M. PRAECORDIA. CLEMENTIS X. P. M. OBIIT IN QUIRINALI DIE XXII. JULII MDCLXXVI.
 D. O. M. PRAECORDIA. INNOCENTII XIII P. M. OBIIT IN QUIRINALI DIE VII. MART. MDCCXXIV.
 7. Videmus itaque, neque in Liberii saeculo, neque in Felicis quarti aetate consuetudinem desiisse stylum catalogorum servandi in brevibus ac publicis hujusmodi monumentis; sed illum fuisse in Romana Ecclesia constanter ad nos transmissum partim in sacris diptychis, partim in catalogis et breviariis Vitarum, necnon in marmoreis tabulis et metallicis usque ad nostram aetatem, ita ut ratum apud omnes haberi debeat, constare fidem chronologiae ac historiae pontificum Romanorum his etiam ex documentis, post catalogos Liberii et Felicis quarti aetate collectos, ex monumentis non dissimilibus diptychorum, inscriptionum, et Actorum publice signatorum, tam vita eorum constante in conciliis, ordinationibus, dedicationibus gestisque pluribus in pontificatu, quam ipsorum in funere ac tumulatione.
 
 
-[0116C] {#pl.127.0116c}
+[116C] {#pl.127.116c}
 8. Erant igitur in praefatione attingendae hujusmodi consuetudines apud nos vigentes, quae generatim probant origines ac fontes consecuti operis Anastasiani post duplicem catalogum sub Liberio et Felice IV editum, cum indicent pium officium non intermissum signandi nomen, genus, ac tempora singulorum beati Petri cathedrae successorum. Generatim, inquam, praefatio nostra debuit attingere has probationes, nam caetera peculiaria quae singillatim demonstrant uniuscujusque pontificis characteres chronologicos, et potiorum gestorum indicationes, illa reservantur notis ad sectiones singulas de more afferendis.
 9. Perfuncta cum sit praefatio nostra hoc priori munere, quod versari diximus circa indicationem originum operis consecuti a termino aetatis utroque catalogo ex duobus antiquioribus definitae, contendit ad aliud officium praestandum, nempe ut proponat opuscula, quae censui esse in Prolegomenis proferenda. Tria vero huic tomo sufficere judicavi.
 
 
-[0116D] {#pl.127.0116d}
+[116D] {#pl.127.116d}
 In longa serie pontificum implentium tria ferme saecula a beato Silvestro ad Gregorium Magnum, qui hoc tomo exhibentur sub Christianis principibus, ut plurimum, in pace florens Ecclesia videbatur offerre sui regiminis ministerium facilius summis pontificibus eam moderantibus potestate Christi in terris vicaria; cum vis aperta persecutorum jam non impeteret sacerdotalis ordinis viros, quemadmodum impetebat sub Decio et Diocletiano. Verum ubi decumanae illius persecutionis procella deferbuit, et Petri navim cum navarcho absorbere jam non contendit, intestinus haeresum motus et schismatum navigantes concussit, et e clavo deturbare moderatorem ipsum connisus est. Tumultus illius auctores justa expulsione, ut par erat, e coetu fidelium projecti, degenerarunt ex sociis itineris in piratas. Haeresiarchae extra Ecclesiam ejecti hostiles animos manifestant, intruduntur saepe a principibus, secum in errorem pertractis, ad occupandos eosdem thronos, a quibus fuerant depositi. Inde autem detonant contra Romanam fidem ac sedem: quod in Constantinopolitanis non semel contigit: freti potentia saeculi catholicae religionis dogma subvertere et apostolica jura convellere ac subruere connituntur. Infractus interim animus Petri successorum concreditam sibi auctoritatem tuetur, et ad fidei constantiam retinendam, et unitatis ac disciplinae ordinem servandum alios episcopos firmat. In variis aetatum vicibus aequalis ac sibi constans Romanorum praesulum vigor promissam sibi divinitus vim manifestat, et petrae illius firmitatem, contra quam portae inferi non praevalebunt. Hujusmodi autem soliditatis aequalis in tanta varietate discriminum per tria illa saecula a quarto ad sextum aerae Christianae, quae Romanum imperium misere dilacerarunt ac everterunt, percelleret minus evidenter lectoris animum, si membratim, ut ita dicam, dissecta in textu ac in notis solummodo per partes exhiberetur. Colligenda erat continuata quadam delincatione veluti in unum corpus historiae: quod cum praestiterit ill. ac rev. D. archiepiscopus Caesareensis Joan. Claudius Sommier in praefatione ad tomum secundum suae Historiae dogmaticae S. Sedis, curavimus in prolegomenis hujusce tomi primum ex opusculis edi num. 1. Illud ex Gallico idiomate in Latinum transtulit V. C. D. Cajetanus Cenni, ab hujusmodi labore me revelans, caetoroqui occupatum in notis ex ejusdem praesulis libro Latine reddendis, et in chronologia continuanda, quae postremum locum in prolegomenis tenet.
 
 
-[0117C] {#pl.127.0117c}
+[117C] {#pl.127.117c}
 10. Primum igitur opusculum illud pertinet ad dilucidandum conspectum Historiae. Caetera in prolegomenis collecta referuntur ad comprobationem gestorum quae in eadem Historia seu Vitis pontificum memorantur. Gesta vero praecipua versantur vel in statuendis regulis fidei ac morum, vel in legibus decernendis de ritu divini cultus accurate exercendo, et causis, et judiciis pertinentibus ad eumdem cultum: quo in censu veniunt electiones, ordinationes, et consecrationes sacerdotum majorum ac minorum, ac ministrorum, fundationes, dotationes, dedicationes sacrarum aedium, totiusque divini ministerii canon et ordo ad ea peragenda.
 
 
-[0117D] {#pl.127.0117d}
+[117D] {#pl.127.117d}
 Et illa quidem quae pertinent ad regulas fidei ac morum vel in conciliis constituta per summos pontifices indictis et approbatis, vel extra concilium in decretalibus eorumdem epistolis, non indigent elucidatione aut probatione ulla in prolegomenis: cum prae manibus omnium sint Collectiones canonum veteres, praesertim Latinae: quarum collectionum exordia plerique scriptores aetatis nostrae referunt ad quintum saeculum Christi, et augmenta reperiunt in sexto per Dionysium cognomento Exiguum, aut in proximis aetatibus curata per Cresconium et Isidorum. Sed et recentiores illustratores juris canonici abunde cumularunt veterum diligentiam in amplissimis operibus, acri judicio subactis et castigatis: quod perinde evenit in colligendis decretalibus epistolis, ac inter eas secernendis genuinis et veris ab apocryphis et supposititiis; ita ut pars haec gestorum pontificalium nullius opusculi indiga videatur.
 
 
-[0118A] {#pl.127.0118a}
+[118A] {#pl.127.118a}
 11. Quod autem pertinet ad partem alteram pontificii muneris, et ad praxim divini cultus rite praestandam per fundationes sacrorum locorum ac coetuum, eorumque dotationes ac dedicationes, necnon per institutiones et ordinationes sacerdotum, et seriem ministerii decenter ab iis obeundi, haec omnia utiliter admittunt delectum opusculorum aliquot his prolegomenis inserendorum ad illustrationem aut comprobationem historiae in Vitis digestae. Annis enim ferme tercentis ab aetate Constantini et Sylvestri ad Magnum Gregorium et ad imperium Phocae proxime numeratis, quae materies est hujus tomi, occurrunt praecipuae fundationes, ac dotationes Ecclesiarum, sacrae supellectilis genera aedibus Deo dicatis illata, atque instrumenta reliqua divini cultus, antiquis nominibus hic indicata per bibliothecarios pro tempore: quae vocabula neque ante admiserant Latinae linguae scriptores, nec posteri ad hanc aetatem retinuerunt. Erat igitur illustranda haec obscuritas ope nomenclatoris eruditi, qui facem opportune praeferret. Praetulerat vero providus historiae reparator Panvinius, dum opusculum conderet transmissum Laurentio Celso, editumque typis cum Platina de Vitis pontificum Coloniae apud Scholinum anno 1574, cui titulus praefixus est: Interpretatio vocum ecclesiasticarum quae obscurae vel barbarae videntur. Animum induxeram, ut hoc ipsum Panvinii opusculum hic recuderem tanquam fontem primum Hierolexicorum, et opportunum satis ad voces Anastasii elucidandas, illudque non nimis obvium prae raritate exemplorum. Verum cum jam prodierint in lucem lexica, multo ampliora, et omnis aevi eruditione referta, Macri praesertim et Cangii, quae iteratis impressionibus jam non difficulter parantur, temperavi a Panvinii opusculo, aliisque similibus inter prolegomena recensendis. Visum mihi est praestare, ut afferrem aliquot publica documenta illius aetatis de qua hic agimus, in quibus ecclesiarum fundatio ac dotatio sociaretur cum expressione sacrae suppellectilis, obscuris ac barbaris vocibus bibliothecarii etiam in textu enuntiatae.
 
 
-[0118D] {#pl.127.0118d}
+[118D] {#pl.127.118d}
 12. Praeferenda vero fuit caeteris charta illa Tiburtini archivi Cornutiana appellata a scriptoribus diplomaticis: quae primum in lucem producta fuit a V. C. Josepho Suaresio, tunc erudito adolescente, postmodum illustrissimo episcopo Vasionensi, deinde recusa a rei diplomaticae omnium consultissimo Mabillonio, et caeteris chartis in opere illo plane incomparabili collectis jure praemissa. Satis enim fuerit ex hujusmodi documento illius aetatis de qua hic agimus, et in publicas tabulas relato Leone Augusto quartum et Probiano Coss. (nempe aerae Christianae anno 471), satis, inquam, erit inde ostendere consuetudinem donationum ac dotationum sacris aedibus praestitarum, et vocabula complura generum ac specierum sacrae supellectilis, in textu Bibliothecarii et in charta Cornutiana perinde occurrentia. Contenti autem erimus illo quasi specimine illustrare prolegomena tertii hujus tomi, cum alia prolata sint ex inscriptionibus vetustis in praefatione ad tomum primum numero 45 et seqq.
 
 
-[0120A] {#pl.127.0120a}
+[120A] {#pl.127.120a}
 13. Hisce igitur opusculis prolegomena nostra cum instruxerimus, eadem complebimus adjecta chronologia pontificia, Caesarea et consulari trium saeculorum huic tomo commendatorum: quam adornandam curavi ad instar praecedentis tomo secundo dispositae per annos singulos cum documentis monimentorum veterum eamdem comprobantium: ut deinde ad sectiones textus bibliothecarius, et ad earum notas ingressus de more pateat, et regia muniatur via.

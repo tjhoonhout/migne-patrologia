@@ -1,17 +1,17 @@
 ---
-id: pl.204.5106
-sigla: pl.204.revelation-concerning-the-deposition-of-william-of-trahinac
+id: pl.204.5106.la
+work: pl.204.5106
 title: "Revelation concerning the deposition of William of Trahinac"
-work: "Revelation concerning the deposition of William of Trahinac"
 creator: "Gerard Itherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204–1179B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5106.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Revelation concerning the deposition of William of Trahinac
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Gerard Itherius  
 **Series**: PL 204  
 **Columns**: 204–1179B  
-
 [204] {#pl.204.204}
 Revelatio de depositione Willelmi de Trahinaco
 REVELATIO CUJUSDAM FRATRIS DE DEPOSITIONE WILLELMI DE TRAHINACO GRANDIMONTENSIS PRIORIS. Circa annum 1180.(MARTEN., Anecd., tom. I, col. 604, ex ms. Vindocinensi annorum circiter 500.)

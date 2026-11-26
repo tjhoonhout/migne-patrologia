@@ -1,25 +1,24 @@
 ---
-id: pl.088.8698
-sigla: pl.88.life-of-st-martin
+id: pl.088.8698.la
+work: pl.088.8698
 title: "Life of St. Martin"
-work: "Life of St. Martin"
 creator: "Venantius Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
-columns: "88–0426D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 88"
+columns: "88–426D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8698.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Life of St. Martin
 
 **Author**: Venantius Fortunatus  
 **Series**: PL 88  
-**Columns**: 88–0426D  
-
+**Columns**: 88–426D  
 [88] {#pl.88.88}
 Vita S. Martini
 DE VITA SANCTI MARTINI LIBRI QUATUOR
@@ -30,68 +29,68 @@ PROLOGUS FORTUNATI PRESBYTERI IN VITAM SANCTI MARTINI.
 2 Domno sancto atque apostolico piissimo in Christo et peculiari patri Gregorio papae, Fortunatus.
 
 
-[0363A] {#pl.88.0363a}
+[363A] {#pl.88.363a}
 Apud pietatis animum, quod opere minus inscribitur, dilectionis intuitu dilatatur. Nam Ε ΠΙΧΕ ΙΡΗ ΜΑΤΑ, ΛεΖΙΣ, ΔΙΑΙΡΕ ΣΙΣ, ΠΑΡΑΙΝΕ ΣΙΣ, et reliqua oratoribus et dialecticis permittantur, apud quos caeterae artes perplexis florent artibus: ista satagent suis affectare 3 sirmatibus quae soliti sunt adsuere, vel proferre . . . Vos date pietatis et charitatis animo veniam, postposita pro parte metrica periti censura. Quia quidquid in his vel stropha veterum, vel praesentium sophisma plerumque dissertat, totum nobis tu praestabis, quod minus novimus: quod in opere messium, id est in ipsa messe, ut praesens explicare portitor poterit, nec expedire licuit, nec tentare singula. Quapropter sanctae coronae ac dulcedini vestrae me peculiariter et instanter commendans, et ut pro humili tuo jugiter orare digneris, exspectans suggero. Cum jusseritis autem ut opus illud, Christo praestante, intercessionibus domni Martini, quod de suis virtutibus explicuisti, versibus debeat digeri, id agite ut ipsum mihi relatum jubeatis trans mitti. Nam pietate Domini concedente, quod de vita ejus vir disertus domnus Sulpicius sub uno libello prosa descripsit, et reliquum, quod dialogi more subnectit, primum quidem opus a me duobus libellis et dialogus subsequens aliis duobus libellis complexus est; ita ut brevissime et juxta modulum paupertatis nostrae in quatuor libellis, totum illud opus versu, inter hoc bimestre spatium, audax magis, quam loquax, nec efficax, cursim et impolite inter frivolas occupationes sulcarim. Quos libellos domno meo, et pio domno Martino, si ipse commeatum obtinet, in quaternionibus, quos direxistis, ipsi per vos oblaturus conjunctim et confestim transcribendos curabo, illud certe postulans, ut ejus a vobis pietas reparata pro nobis humilibus et suis peculiaribus intercedere non desistat. Date [Al. Dato], pater dulcis, veniam, quia lituram tantam in messe scribenti pluvia superlapsa suffudit, Ora pro me domne sancte, et mihi dulcis pater.
 
 ### PRAEFATIO IN EOSDEM LIBROS.
 
 
-[0364B] {#pl.88.0364b}
+[364B] {#pl.88.364b}
 PRAEFATIO IN EOSDEM LIBROS.
 4 Nauta rudis, tumido cum vult dare vela profundo, Atque procellosas nescius intrat aquas, Raucisono latrante salo, cum perstrepit aequor, Et vaga terrifico murmurat unda freto: Exsiliens pelagus colles ubi volvit aquosos, Planaque dorsa maris mobile rupe timet: Naufragii cumulos capiens per confraga, Pontus, Qua crepitat rapidus, monte natante, liquor: Certatim implicitam quatiunt vada caerula cymbam, Cum liquidi campi pensile transit iter: Si fera crescat hiems, ut spumis verberet auras, Et mare caeruleum tollat ad astra caput: Fluctibus excussus per nubila navita currit, Intrat et aerias pendula prora vias. Pars subit una ratis, pars altera vergit arenis, Nutat et in dubio lubrica libra freto. 5 Nunc sursum inspicitur pelagi furibunda ruina, Pontus et iratas desuper armat aquas. Nunc quoque prosiliens zephiri pelagique repulsu, Fluctibus eximiis evolat acta ratis. Afficitur tremulis temerarius arbiter undis, Et stupet, implicitas quas petat arte vias. Attonitus, trepidus, hebetans, vagus, anxius, anceps, Confuso ingenio mox ope nauta caret. Jamque gubernaclum amittens ratione gerendi, Pondere victus aquae, nescius arte jacet. Sic ego de modicis minimus, venerabilis Agnes, Cum Radegunde sacra, quos colo sorte pia: Tendere pollicitum quia cogor ad ardua gressum, Imperiis tantis viribus impar agor. Fluctuat ingenium, cui non natat unda camoenae Sensus arenosus non rigat ore lacus. Nam celsum meritis Martinum ad sidera notum, Cum sint vota, mihi non valet arca loqui. Poscendum est vobis, ne naufraga prora laboret, Flatibus ille suis sed mea vela juvet. Credere tunc potero ad portum mea carbasa ferri Aspirante fide, si sua labra favent. Ferte precanter opem, et de verbo poscite verba, Si fons ille rigat, rivulus iste meat. Vos date quod vobis cum fenore reddat alumnus, Addam ut thesauris parva talenta suis.
 
 ### LIBER PRIMUS.
 
 
-[0366A] {#pl.88.0366a}
+[366A] {#pl.88.366a}
 LIBER PRIMUS.
 6 Altithronus postquam repedavit ad aethera Christus, Carne triumphali victricia signa reportans, Inclytus inferni spoliato carcere dives, Tartarei reprimens feralia jura tyranni, Et Stygis omnipotens adamantina claustra revellit, Sede fera populi, longa caligine tecti, Captivum retrahens portis bipatentibus agmen, Millibus ereptis, ergo est ut redditus astris, Et Patris in solio sedit, sua dextera, dexter, Quae conversatus dedit ad miracula terris, Multa evangelici reserante volumine libri, Hebraicus cecinit stylus, Atticus, atque Latinus, Prosaico digesta situ, commune rotatu. Primus enim docili distinguens ordine carnem, Majestatis opus metri canit arte Juvencus. Hinc quoque conspicui radiavit lingua Seduli, Paucaque perstrinxit florente Orontius ore, Martyribusque piis sacra haec donaria mittens, Prudens, prudenter Prudentius immolat actus. Stemmate, corde, fide pollens Paulinus et arte, Versibus explicuit Martini dogma magistri. Sortis apostolicae, quae gesta vocantur, et actus, Facundo eloquio vates sulcavit Arator. Quod sacra explicuit serie genealogus olim, Alcimus egregio digessit acumine praesul. Ast ego sensus inops, Italae quota portio linguae, Faece gravis, sermone levis, ratione pigrescens, Mente hebes, arte carens, usu rudis, ore nec expers, Parvula grammaticae lambens refluamina guttae, Rhetoricae exiguum praelibans gurgitis haustum, 7 Cole ex juridica, cui vix rubigo recessit. Quae prius addidici, dediscens, et cui tantum Artibus ex illis odor est in naribus istis. Non praetexta mihi rutilat toga, pennula nulla. Jam mea nuda fames superest de paupere lingua, Scilicet inter tot sanctorum culmina vatum, Fulmina doctorum, et gemmantia prata loquentum, Nullo flore virens ego tendam texere sertum, Mellis et irrigui haec austera absinthia miscam. Quod tamen ut facerem, fieri res illa coegit, Quo minus ipse reus pro crimine redderer amplo Convenienter enim ratio quia vera poposcit, Hujus pontificis solvi praeconia verbis, Cujus causa fuit hac me regione venire. Ergone dignus ero Martini gesta beati, Pannoniae geniti, qua clara Sabaria vernat, Attrectare manu, trepida vel pangere lingua? Non eget ille meis tenebris, quia luce coruscans Gallica celsa pharus fulgorem extendit ad Indos. Qui puer in teneris vix pubescentibus annis, Frigore sub gelido, terras crispante pruina: Cum undas tristis hiems freno glaciale ligasset, Et vaga libertas fluviorum inclusa lateret, Asperiore gelu de se sibi vincula nectens, Plus aqua frigidior, tunica vestita rigoris: Occurrenti igitur portae Ambianensis egeno Qui sibi restiterat chlamydis partitur amictum, Et fervente fide, membris algentibus, offert. Frigoris iste capit partem, capit ille teporis, Inter utrosque inopes partitur fervor et algor, Et nova mercandi fit nundina; frigus et aestus Unaque paupertas satis est divisa duobus. Hac se veste tamen tectum obtulit ipse Creator, Martinique chlamys texit velamine Christum: Nulla Augustorum meruit hunc vestis honorem, Militis alba chlamys plus est quam purpura regis; Prima haec virtutum fuit arrha, et pignus amoris. Post fera barbaries peteret cum Gallica claustra, Ac prope Vangionum premeret loca fervidus hostis, Militiae sanctus cuncta emolumenta recusat. Hic cum Caesareas fremuit Julianus in iras, Imperat ut clausum teneat custodia justum; Ac veniente die primus properaret in agmen. Quo tamen ante aciem sacer ire fatetur inermis. Venerat ergo dies belli, pacem expetit hostis, Atque orante uno cecidit furor omnibus armis; Innumerasque acies solus sine sanguine vicit. Hinc loca latronum incedens, ratus ire per Alpes, Vinctis post tergum manibus, deductus ab uno, Tempore sub mortis, hostis compendia tractans, Credit latro Deum, dum praedicat iste, colendum; Et dare qui voluit mortem, capit ore salutem. Ducitur ille ferox a relligione ligatus, Atque suus praedo Martini praeda fit ultro: Quam bonus ille isti! sed plus pius hic fuit illi. Servantur simul, ille fide, hic corpore vivens, Ambo valent, dum nemo cadit, sic vivit uterque. Hinc loca praeteriens pulcherrima Mediolani. Florea rura terens, per amoena vireta viator, Obvius occurrit vetus et temerarius hostis; Mentitus speciem humanae sub imagine formae, Falsiloquax, pereunte fide, male doctus in arte, Quod peteretur iter quaerit: cui cominus ille Huc properare refert, qua se Deus ire vocaret; Cui ferus hostis ait: Quocunque accedere tentes, Tecum pergo nocens, vota in contraria currens. Voce prophetali sanctus cui protinus infit: Est meus adjutor Dominus, mala nulla verebor, Ne timeam timidum, timor est Deus, arma timentum, Tutus in adversis gradior, rectore superno: Insidiis via nulla patet sub tegmine divo. 8 Haec ait, et validi transfixus cuspide verbi Daemon abest; sic umbra fugit quam Christus obumbrat. Interea matrem gentili errore resolvens, Illa istum mundo, hic illam generavit Olympo, Decrepitamque senem sancto facit amne renasci, Et meliore sinu generant sua viscera matrem. Dogmaque, sacrilego quod fuderat Arrius ore, Tempestate gravi totum populaverat orbem, Per magis Illyricum male naufraga lingua natabat. Hinc quoque coeperunt nasci nova praelia justo, Fortior ut fieret reparatis belliger armis; Ad virtutis opus per multa pericula crescens. Vir pius ergo sagax, fideique fidelis athleta, Sparsa venena heresis reprimens, dum dimicat hostis, Suppliciis lacerus, flagris datus, urbe repulsus: Nam Patris ac Geniti aequalem, vel Flaminis almi Vim, genus, et specimen, virtutem, lumen, honorem, Unum velle trium, sua per tormenta, fatetur. Dulcia membra viri per amara flagella cavantur, Et Christi juvenem veterata piacula torquent: Sed gravior fit poena levis per nomen amantis. Et quia summus apex fidei, virtutis, honoris, Hilarius famae radios jaculabat in orbem, Rite sacerdotis penetralia jura gubernans, Buccina terribilis, tuba legis, praeco Tonantis, Pulchrior electro, ter cocto ardentior auro, Largior Eridano, Rhodano torrentior amplo, Uberior Nilo, generoso sparsior Histro: Cordis inundantis docilis ructare fluenta, Fontibus ingenii sitientia pectora rorans Mens Evangelii bis bini plena libelli, Quattuor ore suo manans nova flumina mundo Ornatum Ecclesiae, pollens diadema coruscum In membris Christi capitis velut infula fulgens Pectore belligerans, adamantinus arte topazos Ad virtutis opus mens inconcussa palaestris, Gemmifer eloquiis, radiantior ore lapillis: Doctor apostolicus, vacuans ratione sophistas Dogmate, luce, fide, informans virtute sequaces Hostibus hic quoniam gravis insuperabilis esset Ducitur exsilio, quia longa silentia tendit, Regis et auxilio petit hic sua praemia miles. Cujus in abscessu, errori vaga Gallia cedit, Et regio titubat, tanta se turre movente. Hoc ubi praepropere Martinus comperit inde, Constituit cellam sub vertice Mediolani, Expulit unde virum tum Auxentius, auctor iniquus Hinc prius exsul adit qua Gallinaria turget Insula, frugis inops, pascens radicibus herbae, Ergo venenatum elleborum mox sumpsit ab ore Incipit inde mori queis vivere credidit escis. Sed prave virus agens oratio sola fugavit, Et vivente viro intra se sua mortua mors est. Rursus ut Hilario redeundi est facta facultas. Excurrit properus sua per vestigia justus. Excipit hic cupidum cupiens, et amator amantem, Fitque monasterium Pictava cominus urbe. Jungitur inde sacro catechumenus ore docendus, Atque absente viro, rapuit grave funus amicum. En subito Martinus adest, qui defuit absens. Ecce redit pietas, redit et simul arca salutis. Ergo ubi conspexit gelidum de febre cadaver, Flet, gemit, accurrit, dolet, ejulat, uritur, angit, 9 Conspiciensque fidem, cella omnes jussit abire. Exclusitque foras foribus, sine teste relictus; Tunc super algentis corpus prosternitur ardens Judicis exactor, revomant ut Tartara functum. Interea geminis spatio remorante sub horis, Ecce redit facies, saliunt per membra vapores, Stat rubor inde genis, oculos pupilla repingit; Rursus et insertus renovat specularia visus, Vena tumet rivis animato fonte cruoris. Paulatim assurgit, fabrica titubante, columna: Erigiturque jacens pariter domus et suus hospes, Ipse iterum post se vivens idem auctor et haeres, Qui redivivus, ait, se judicis ante tribunal, Ductum damnandum, Martino orante, reductum. Lupicini demum celerans dum praeterit agrum, Comperit, heu! famulum crudeli funere raptum, Elidendo suum fera per suspendia collum; Accessitque ubi sic mala pendula praeda jacebat, Expulit hinc cunctos, solus solita arma requirens, Incubuit super exanimis pallentia membra, Et premit arca sacri, ne hunc deprimat arca sepulcri, Mox tamen ore precem ut viventis misit in aurem, Mors pede versa retro, praedam fugitiva reliquit, Evomuitque vorax avida de fauce rapinam: Protinus exsiliit lento conamine functi, Jam levior se terra movens, animata calore; Languida colla levans, oculosque ex morte soporos Vix reserans, gravido vigilantia lumina visu, Mortis odore et adhuc remanente in naribus illis: Sed praestante manu totos simul erigit artus; Et stetit intrepidis membrorum machina plantis; Vivificatus enim, gressum meditando rediscens, Reddidit obsequium vitae pro munere sancto, Usque ad vestibulumque domi illum ducere tendens Defunctum eripuit subito qui ex limine mortis, Pro mercede manens, haec compensatio justo. Gloria, Christe, tibi, facis haec qui mira per orbem. Accidit ut Turonum praesul peteretur ad urbem, Nec tamen educi posset de limine cellae; Ruritius quidam, simulata febre jugalis, Obtinet egressum sancti ad vestigia supplex. Urbibus ex reliquis nova conciliabula currunt Laetificata simul sanctam se ferre rapinam. Ne tamen effugiat, justum custodia vallat. Interea paucis tunc obsistentibus, insons Eligitur, trahitur, sacratur, et arce locatur; Aemulus unus erat, defensor episcopus, obstans, Ne Martinus oves pastor curaret alendas. Nec mora, judicio Domini lectore canente, Versiculo Psalmi Defensor sponte notatur. Ex ore infantum et lactentum perfice laudem, Nunc defensorem qui sic bene destruis, inquit. Mox fragor astra petit, clamor vagus atria complet Et docet ille favor de Defensore reatum, Addictusque vir est, se judice, teste propheta. Inde monasterium sibi condit rupe sub alta, Vir monachus perstans in pontificatus honore. Plurima conveniunt ubi sancta examina fratrum. Ergo aderat proprius locus, et celeberrimus olim Ampla vetustatis cum tempora transiluissent: Martyris esse pium spargebat opinio cultum: Quo sacer exorans tumulo salit umbra sepulcri Laeva ex parte loquens, meritis res ipsa sinistra Imperat ut nomen fateatur imago, vel actum, Latronem se voce refert, pro crimine caesum; Nil cum martyribus se participare beatis. His quia palma manet, nam se mala poena teneret Omnibus auditur, Martino cernitur uni Ista superstitio tali sub sorte vetatur, Sic altare simul removetur, larva fugatur. 10 Post iter arripiens, comitatu relligioso Exsequiis subito gentilibus obvius exit, Dum putat inde vehi cultu simulacra profano, Pingit in adversos signum crucis, illa cucurrit Ante virum, sua bella gerens, pietatis amica. Obvia turba riget gressuque extorpuit aegro, Atque immota gradu, vertigine rapta rotatur, Additur illud onus, deponunt colla cadaver, Nec jam ferre valent, et mors in pondere crescit, Tunc sacer inspiciens opus hoc esse exsequiarum, Jussit abire procul, digitis crucis arma repingens, Unde ligavit iter, miseratus et inde resolvit, Una eademque manu mandata per aera mittens, Hoc mirum faciens de suspicione sacerdos. Protinus antiquum cupiens exurere fanum, Jussit et acclivem propius succidere pinum. Obvia congreditur cui rustica concio pugnax Ne succidatur res nata et debita flammis; Proinde paciscuntur hac lege excidere pinum, Si Martinus eam valeat retinere ruentem, Annuit hoc populus, hoc spondet sponte sacerdos. Mollia subduntur rigido sub stipite membra, Et suspectatur pini peritura ruina. Interea rapidis sonat icta bipennibus arbor, Atque subincrepitans, casura, cacumine nutat. Paulatim inclinans jam victa secure ruebat, Turbati monachi spectant extrema magistri, Credentes ramis transfigere viscera justi. Vir tamen intrepidus perstat, pinoque cadenti Obtulit arma crucis, cumulans sua bella triumphis. Extimuit fugitiva virum repedabilis arbor, Et ruitura procul suspendit in aera lapsum, Excutiens, retro versa, comas, sine more caducum Continuit saltum sese per inania librans. Contra naturam succisa, et curva repugnans, Mox petit illud iter qua non sua pondera torquent. Hinc ad ruriculas vertigo infesta rotatur, In montem exsiliens vindex ut puniat hostes, Resque parata neci fuit ultro facta saluti. Fit fragor in partes, monachi per gaudia deflent, Gentiles stupidi nova per miracula pallent, Judicio ligni est hominum mollita voluntas. Expetit arma crucis conversa, errore relicto, Et timor hic pini Martinum fecit amari, Majorem generans fructum, cum decidit arbor. Hinc jubet alterius succendere culmina fani, Vicinamque domum cum flammea lingua voraret, Viribus ardor agens, totis laxatus habenis, Obvius ipse volat, qua tunc globus igneus ibat, Scandens tecta domus; hic verba precantia mittit, Mox tota in ventos revoluta incendia fervent, Et contra Boream Vulcanius ardor anhelat. Seditione movent elementa domestica rixas, Adversis Zephyris videas pugnare favillas, Hinc furor australis premit, hinc velocibus alis Flamma volans borinas mordebat in aera pennas, Obluctata diu, tandemque evicta per auras, Quas armare solent, fugiebant flamina flammas, Conditione nova satis haec res mira per orbem. Flabra timent ignem, timet ignis ligna vorare, Atque avidae flammae sua nutrimenta pavescunt; Paulatimque foci se languida lingua resorbet, Urere qui solet, a se ipso consumitur ignis: Martinique fides sine nubibus intulit imbres. Rursus ut hinc aliud cuperet subvertere templum, Rustica turba vetat divelli fana profana: Unde repulsus adit loca proxima, sed biduano Contectus cinere, et setis jejunia ducens, Numinis auxilium ad templa imminuenda precatur. Militiae angelicae coram duo protinus adsunt, Siderei proceres, hastas et scuta tenentes, Cominus hic sanctum compellant vocibus ultro: Praesidiis, Martine, tuis delabimur astris, Squallidus ipse sedes, sed fit tua cura Tonantis: Suffragiisque tuis coeli fremit arduus axis, Belliger et totis conspirat Olympus in armis, Ut coepta efficias, per nos tibi militat aether, Mittimur a Domino gemini, tua castra regentes; Hac pro parte duces melior qua causa laborat. Nunc, age, rumpe moras, neu rustica turba rebellet, Arma ministra vides: nostrum est superare superbos. Irrue, ne trepides, ope nostra, ad templa ruenda, Nec titubare decet, favor est tibi Numinis almi. Tunc sacer aggrediens properus dissolvere templum, Idola exstinxit, fana exuit, obruit aras; Totaque sublimis jacuit sub pulvere moles, Rusticitas, inimica prius, favet ipsa ruinae, Instat et excidio, quae defendebat iniquum, Idola ejiciens, numen confessa Tonantis; Uno eodemque ictu hoc respuit, eligit illud. 11 Post Heduorum dum templum divellere tentat, Obstant inculti cultores ruricolares Ne colerent melius, sua si cultura periret; Ex quibus audaci nixu male fortior unus, Aggreditur gladio caput obtruncare sacratum, Cui nuda cervice pater sese obtulit ultro. Ast ubi mente ferox totas collegerat iras, Exacuens rabiem, sed cordis acumine tonsus, Acrius insiliens totos suspenderat artus: Bis furor armatus juguli ruiturus in ictum, Tam gravius feriens, quantum alte educitur ensis, Astrictis capulo digitis, dum temperat ungues, Noxius, horrifica meditatus vulnera dextra, Mortis amicus, amans facinus, crudeliter ausus: Jam ferro incumbens, capiti mucrone reducto, Sternitur ipse solo qui sic pendebat in ictum: Ac resupinus humi, qui pronior ibat in ausum, Mittit et ore precem, cum membra superba jacerent. Justo stante cadens, quo credit stare cadente, Dum vice diversa stat inops, ruit ille superbus, Rursus opus peragens, idola evertit: et ecce, Vir quidam tractans Martini de nece, cultrum Dum rapit, eripitur rapienda rapina rapaci, Excussumque fugit sine more volatile ferrum, Jam leviore via, neque post comparuit usquam, Sic cultro ablato, manibus latro exstitit insons; Redditur et mitis postquam fit nudus ab armis, Nec furor ante animi periens, nisi tela perissent; Invita haec pietas quae perdidit unde noceret. Saepe beatus item, contradicentibus ipsis Agricolis, praestante fide, se orante, jubebat, Ut male culta suis caderent fera fana ministris; Sic quoque pontificem soliti impugnare rebelles, Dum templa evertunt, ipsi sunt arma beato, Hostilique manu Martini bella geruntur. Partibus atque suis alieno milite vincit. Tunc etiam fuerit curatio quanta patrono, Quanta medelifero manavit gratia tactu, Laudibus in tantis muta est facundia mundi. Quem cunctis vidisse fuit meruisse salutem, Est satis ipse suus generosus testis et auctor. Qui quondam ingrediens Trevirorum moenia mitis, Qua resoluta diu per viscera fluxa, rigebat Turbida paralysis, gelido languore, puella, Flatibus extremis quasi jam de funere vivens, Cujus erant oculi vigilis custodia mortis, Funeris exsequias reddentia lumina membris, Solvere festinans animatae vincula carnis, Spiritus arcano vix mobilis ibat anhelo, Fine trahens dubio perituram naribus auram: Pes, manus, ora, genae, recubabat imago sepultae, Nec tumulata quidem, sed portio tota sepulcri, Cujus amore pio patris exanimata senectus, Dilacerata genis, niveis male compta capillis, Cum impatiens ageret, nec adesset cura medellae, Comperit ut sanctum advectum dignanter ad urbem, Advolat inde senex vitulis juveniliter armis, Impiger exsiliens, cursu sua tempora vincens. Pontificum vallante choro, populoque frequente, Irruit in medios clamoribus inverecundus; Nam dolor insignis non respicit arma pudoris. Corruit ergo senex sancti ad vestigia pronus, Genua, manus plantasque per oscula mollia lambens. Vix gemitu laxante, loqui sic incipit aeger: Vir Martine Dei, populari nate saluti, Vir cunctis bonitate parens, tibi suggero luctus, Nec miseri pereant lacrymae, pietatis amice. Quem mea causa trahit, loca tam longinqua venire, Ut labor iste viae tribuat compendia vitae, Est mihi nata domi, decumbens vulnere morbi, Exsequiis vicina suis, sine sorte medelae. Quae quondam incolumis stabat, mea sola voluptas, Obsequiis intenta piis, placabilis, in qua Vita meam haec mihi dulcis erat solando senectam, Ecce perit secumque trahit mea viscera letho, Canitiemque patris miseranda in tartara ducit. Ire sed ipse prior cuperem, si forte liceret. Quaenam vita seni, vel quo mihi vota parenti, Spe pereunte patris, cum nomine prolis ademptae? Qua nubente viro, per dona futura nepotum, Aridus in ramis poteram revirescere prolis; Cum magis haec reputem praesentis damna salutis, Me spectante, rapi natam mea lumina luci, Ordine deposito melius cui causa placeret, Ut senis illa patris oculorum clauderet orbes. Unde sacer dignare avidam suspendere mortem, Atque minister opis, rapiendae occurre puellae: Si mora sit, mea causa perit, succurre duobus: Nam me cura necat, si illi curatio cessat. Qua sacer erubuit confusus voce sacerdos, Indignum sese tali virtute ministrum. Sed pater instabat, compellens vocibus iisdem: Debitus insanis medicus venis, exere curas. Sentiat adventum medici purgatio morbi. His impulsus adit qua lassa puella jacebat, Turba astante foris faceret quid pastor ovili. Hinc sua bella gerens, orator ad arma recurrit, Sternens membra solo; sensu super astra reducto, 12 Hinc ubi consurgens, faciem respexit alumnae, Illico vox rediit, peregrinis aedibus hospes. Et rediviva suae cecinerunt organa linguae; Paulatimque artus liquor ut penetravit olivae, Vivificata, pedum geminis stetit arca columnis, Et fundata suo viguerunt culmina gressu. Post quoque Tetradii famulus proconsulis expes, Mancipium alterius sub hospite daemone factus, Dentibus ut rabies alienis frenderet armis, Nec sua, sed hostis fieret se milite pugna: Quem Dominus famulum supplex purgare precatur, Sed duci ad sanctum vetuit ferus hospes et hostis Tetradius, rursus justi vestigia lambens, Supplicat ut pergant ubi saevus latro latebat, Sed sacer ipse domum gentilis adire recusat: Spondet Tetradius humilis cum fascibus altis, Si eripiat hosti famulum, se credere Christo. Imposita ergo manu puero, fera larva recedit, Et mala jucundum pastorem bestia fugit. Tetradius pariter catechumenus esse meretur, Atque salutiferi baptismatis amne novatur. Sic puer et dominus maculis purgantur ademptis, Iste hostis laqueis, erroribus ille solutis, Ille carens animae poenis, hic carnis erinnis. Liber uterque manens gemino micuere triumpho: Conditio famuli libertas facta patroni; Accipit iste fidem, cum de illo perfidus exit. Nec longo spatio sub eodem tempore sanctus Forte domum ingrediens, in limine substitit ipso, Terribilem referens se cernere daemonis umbram, Arreptoque coco vexat fera bellua praedam, Dentibus armatis lacerans se sive sodales; Terga dabant socii, nec quisquam ire obvius audet, Vix loca tuta fugae capientes praepete saltu, Hoc satis esse suum, vel se subducere morsu, Martius ergo chalybs, Martinus belliger armis, Nec pede diffugit, nec sivit abire fugacem; Pestem stare jubens: acuit qui fauce molares, Cui digitos vir sanctus in os cum mitteret, infit: Si potes, ecce vora oblatam, lupe noxie, praedam. Quam peteres alibi, datur ultro dentibus esca. Quo dicto fauces geminae revocantur utrinque, Ne violet digitos, suspendit bellua rictus, Et manibus tangi timuit, qui dente voraret, Qui dum intra obsessum poenis ageretur acerbis, Nec tamen ob digitos exire per ora liceret, Foeda ministerii, foedus, vestigia linquens. Sordibus egreditur, qua sordibus est via fluxu, Tale iter arreptum sic te decet ire, viator. Hinc cum barbariem sparsisset fama per urbem, Proventumque trucem crudelia semina ferrent, Pastor adesse jubet quemdam ex grege daemonis, illi Imperat ut prodat, si nuncia vera vagarent, Tortus ut ore reus, veluti sub judice missus, Gressibus humanis advectus, larva fatetur: Hanc famam in populos bisquino daemone fusam Ut cogente metu Martinus abiret ab urbe. Barbara tempestas tranquilla lege quiescit, Formidanda tibi nulla est irruptio gentis, Nec causam armorum verearis, pacis amator. Martino praesente, aditum fallacia perdit; Mendax vera refert; et certum nuntiat error. Insatiata malis, quae sic fremit ore cruento, Bestia, bella movens, revocavit munera pacis Inde Parisiacam sacer intrans concite portam Obviat in faciem leprosum versus euntem, Qui sibi dispar erat, nec jam a se cognitus, ibat, Vir maculis varius, cute nudus, vulnere tactus Tabe fluens, gressu aeger, inops visu, asper amictu Mente hebes, ore putris, lacerus pede, voce refrictus Induerat miserum peregrino tegmine pallor. Improvisus enim hunc sanctus sua ad oscula traxit Astringensque virum fuso medicamine laxat. Nam simul ut tetigit benedictas ore salivas, Effugit unguiferum languoris sarcina tactum, Mersa figura redit, faciem cutis advena vestit, Ad speculum remeat peregrina fronte character, Et deleta diu describitur oris imago, Virtutum quam celsa fides, ubi concite sancti Pacis ab officio perierunt praelia morbi! Complexu res dira fuit, languoris iniqui Peste cadente, novam gesserunt oscula pugnam. Inclita relligio Martini, cujus honore, Foedera fida fides formosat, foeda fidelis. Felix relligio, sancti pede, lumine, tactu Illustris, lustrante viro loca, lustra, ligustra, Urbes, rura, domus, templa, oppida, moenia, villas, Quaeque viri insignis tam insignia signa mereris, Cujus ab ore sacro, magnalia caetera vincens, Leprosi ad curam Jordanis in oscula fluxit, Et fontem fluidae maculae lavat unda salivae.
 
 ### LIBER SECUNDUS.
 
 
-[0378D] {#pl.88.0378d}
+[378D] {#pl.88.378d}
 LIBER SECUNDUS.
 13 Pendula jam dudum laxavi carbasa pinu, Dum pelagus componit iter, dum nauta resumit, Et restricta semel levius se sarcina ducit, Me quoque jam primi finita parte libelli, Ad cursum levis aura vocat; paro lintea ventis: Spiritus altevolans imple mea vela secundans, Ne trepidam classem contraria fiabra flagellent; Martinum mea prora vehat, sancta emptica nautae, Dulcis apex, spes fida ratis, leve pondus amantis, Mercis onus suave est, et sive haeretur in ulnis, Qui tetigit quodcunque manu, vel tactus ab illo est, A digitis salit alta salus, fluit unguem ab ungue. Fimbria quin etiam quod nobilis attigit unquam, Sparsit abundantem modica de veste salutem: Fontis et hujus aquae restricta est unda cruoris, Siccavitque suo refluamina fluxa fluento. Sumens aeger opem per furta salubria fili: Dum nescit medicus, finit discrimina morbus. Arbiter Arborius, vir praefectorius idem, Quartano genitam graviter cruciante camino, Plurima dum faceret, neque cura mederet alumnae; Missa beata viri restrinxit epistola febrem, Quae super imposita charta recubante puella, Mox sudoris aquas ubi littera sicca rigavit, Febris ab internis extracta est arida membris, Axe serenato madidans sine vellere nimbi, Rore atramenti restincta est flamma camini: Israelitarum veluti Moysiticus alter, Ne vapor excutiat, protendit pagina nubem. Quam mirum artificem dantem per scripta salutem! Sic operabatur praesens, ubi noverat ipse. Quae patre ab Arborio Martino offertur opimo. Consecranda manu qua salvificata sit ipsa. Quam bene bis sanam cum virginitate puellam. Reddit ipse patri proprio pater ille superno? Sic meruit geminam, solo curante, medellam Dum charam sobolem morti subduxit utraeque Paulinique oculum tetra caligine mersum, Impositis manibus, radius penetravit acutus, Atque serena dies, detersa nube, refulsit, Lumen et emicuit facies non lusca gemellum Martini digitis oleo manante lucernae, Cuncta salutifero supernans collyria tactu. Ipse etiam casu scalarum vertice lapsus, Dinumeransque cadendo gradus, capite, ore relisus, Attritus membris, descendens saltibus amplis, Multorum medicus, quamplurima vulnera portans, Dum cellae recubat graviter sub nocte sopora, Pervigilis Domini venit angelus aere fusus, Ulcera quaeque viri tractans, dum singula palpat, Tangens membra manu, solidat vestigia gressu, Excutiturque lues, fugitivo tabida saltu, Et sudibus laceros rediit cutis una per artus, Crastinus incolumi processit corpore comptus: Angelicamque fidem testes praesentia fecit. Nec perferre pium longinqua flagella decebat, Quando flagellari graviter non pertulit ullum. Praetereunda mihi neque sunt haec maxima rerum. Maximus Augustus, nece regis, maximus armis, Imperium nactus, civili clade superbus, Dum regit insolitas frenorum infrenus habenas: Pontificum cui tunc adulatio laxa favebat, Principis et nutu, cleri cum circulus ibat, Martino veniente, tamen rex ipse precatus Ut sanctum ad mensam habeat; qui saepe repulsus, Tandem promeruit fieri conviva beati. Imperio plaudente simul sedet, urbe favente, Convivam coeli quod terrena excipit aula. Conveniunt proceres, praefectus, consul, honores Certatim acciti, regalia festa colentes, 14 Principe postposito miraturi acta sacrati. Augusti obsequiis fremit undique concitus orbis: Divitias pariter producens, deliciasque, Quas habet Indus, Arabs, Geta, Thrax, Persa, Afer, Hiberus: Quod fert meridies, arctos, occasus et ortus, Quod Boreas, Aquilo, Libs, Circius, Auster et Eurus. Quod Geon et Phison, Tigris Euphratesque redundant, Rhenus, Arar, Rhodanus, Tibris, Padus, Hister, Orontes, Quod mare, terra, polus, pisce, alite, fruge ministrat, Emblema, gemma, lapis, toreumata, thura, falerna, Gazaque, Creta, Samos, Cyprus, Colophona, Sareptis, Lucida perspicuis certantia vina lapillis, Vix discernendis crystallina pocula potis, Inde calix niveus variat per vina colores, Hinc mentita bibunt, patera fucante, falerna, Hinc abacum picto bombycina flore decorant, Arte laborata, vel qualia pensat aragne; Serica purpureis sternuntur vellera villis, Illita blatta toris, aurumque intermicat ostro. Totaque permistis radiant velamina gemmis. Inde pari pariter rutilant aetate ministri, In cunctis varius habitus, nitor omnibus unus, Quod valet ore loqui, potuit sub principe ferri. Ordine Caesareo, Martino haec pompa paratur, Qui modicis contentus erat, satiandus in uno. Accubat interea princeps, simul ordo, senatus. Presbyter inde toro veneranda acclinat in ulna. At juxta regem sella sacer assidet arcta: Porrigit hinc regi mox pocula prima minister, Qui sancto jubet ante dari, quo possit ab ipso Augustus calicem excipere, et potare secundus. Martinus patera oblata ut bibit ore parumper, Divino sitiens potius se fonte rigari, Principe postposito, partem libaminis imam, Presbytero tribuit, noscens quod dignior esset Miratur princeps, proceres, conviva, ministri, Judicioque suo se pensavere minores. Illico percurrit res gesta, palatia complens, Hoc, quod apud sanctum fuit ordine presbyteratus Augustus conviva minor, vox una per urbem Martinum fecisse canit, sub principis ora, Judicis in minimi mensa quod nemo valeret Erubuitque aliud hinc dicere turba, satelles. Si quid enim voluit pro supplice forte precari, Induperatori Martinus et imperat ipsi. Qui tamen Augusto praedixit sorte futura, Prospera quae meteret, quae mox contraria ferret. Motibus Italiae pugnante Valentiniano, Maximus ut cecidit, post bella secunda, tyrannus, Qui grave succubuit Aquileia protinus urbe, Martini dictis et verbo libra pependit. Coetibus angelicis visus saepe, atque locutus Miscuit humanas turmis coelestibus aures, Voce salutatus, vel nutibus ipse salutans Aligeros proceres, tenuata per aera lapsos, Mitibus alloquiis ageret quid saepe moverent, Quid coelo expeterent, terrena sede, parentem, Et consanguineum quasi longa in saecula civem, Voce requirentes, et amore perenne vocantes, Quid faceret terris anima haec tam libera culpis? Ut subeat coelis peregrinus, et hospes ab arvis. Daemonicas etiam species, falsasque figuras, Quaslibet in formas se verteret inficiator, Perspicuas habuit penetralis acumine visus: Martinique oculos neque falsa fefellit imago, Nam quamvis varia tegeretur larva figura, Sancto nuda fuit, cum non se absconderet umbra. Et quod a perfidiis illusio nulla valebat, Prensus in arte ferox, jaculabat probra beatum: Et cum fraus cessat, hostis convicia jactat. Tempore nam quodam cornu bovis ecce cruentum Ipse cruentus habens, infert ad tecta sacrati 15 Irruit in cellam, causamque exponit iniquam: Quo virtus, Martine, tua est? Hoc aspicis, inquit, Unum namque tuum nuper hac caede peremi, Et mihi praeda jacet, pecuali capta ministro, Injunctumque nefas sceleris bos armiger implet. Damno cresco tuo, congaudens ubere fletu. Protinus his dictis fratres sacer advocat omnes, Et pater ore refert quidquid ferus indicat hostis. Sollicitus ne quid lupus abripuisset ovili. Perquirunt socios monachi, numerumque recensent: Sed grege de niveo modicus neque defuit agnus. Conductus mercede tamen deest rusticus unus: Ligna trahenda focis nemorum vectore bubulco, Quo propero jubet ire gradu, causamque requirit, Semianimum inveniunt missi, supremo gementem, Indicat atque necem, dum adhuc super halitus errat, Quod sua laxato taurus foret inguina cornu, Explicataque fide, vitam cum voce reliquit. Nec sanctum hoc errare facit quod fecerat error. Additur hinc etiam rerum mirabilis ordo, Mille nocendi artes dum perfidus exerit hostis, Nunc Jovis in faciem, nunc se mentitus Anubem, Saepe habitu Veneris, saepissime fronte Minervae: Sedulus insidiis sancto sua seria rumpens, Diversis formis, ut terror cresceret, offert; Et varius generet, specie variante, timorem, Qui virtute nequit, superatus ut arte rebellet. Sed tamen intrepidus persistit, inania temnens, Semper in adversos jaculans crucis arma beatus, Belliger hoc clypeo hostilia tela relidens, Qua penetrante acie, se machina falsa resolvit. Saepe etiam in sanctum vacuos acuere tumultus, Inficiatores, falso minitante flagello. Sed fremitus fragilis per inania cymbala tinnit, Oppositisque minis interritus ipse resistit, Nec fundata decet contra evacuata moveri. Hinc quoque lethiferi suffusus felle veneni, Perfidus, horribilis, trux, lubricus, invidus anguis, Ore cruentatus Martinum provocat armis: Cur habeat monachos, oneroso crimine pressos: Cur maculosa cohors habitet pia septa magistri? Ne rea turba malis violet consortia justi: Morbida neu reliquos vitii contagia fricent, Qui male polluerint lavacri venerabilis undam, Ac sua perdiderint baptismata crimine mersi, Nec via sit veniae, periit quibus orbita lapsis, Cum semel in foveam vix est revocare ruentem, Ac neque restitui vastato in corpore florem; Nec redeat miseris ultra indulgentia Christi. Tunc Martinus ait haec contra daemonis iram: Perfide, decipiens, quia non tua commoda cernis: Hostis inique tibi, tibi jam noxa pereunte, Si nunc poeniteas, si nunc resipiscere velles, Praecipitare animas ut jam per crimina nolles Nec tua saevirent alienae tela ruinae, Erroresque tuos damnares, ultime judex, De pietate Dei fidens, promittere possim, Ut tibi tam misero misereri Christus haberet, Et cito donaret scelerata piacula cnlpae. Ob hoc arce poli descendit ad arva Redemptor; Perdita ut eriperet, peritura nec ipsa perirent, Immaculatus enim maculas detergere venit, Vulneribusque suis curaret ut ulcera mundi. Funeris ordo sui nostrae fuit arrha salutis: Sputa, flagella, chlamys, fel, acetum, lancea, clavi, Crux pia, mors, tumulus, lapis, inferus, umbra, tyrannus Victa simul triduo premit, et redit auctor ad astra, Descensusque suus meus est ascensus in altum, Nec peccatoris mortem magis eligit ultor, Quando suis poenis nobis dedit arma salutis. Sic pius indomitam pestem mansuescere tentat, Promisitque lupo bona pastor ovilia reddi. Quanto magis homini reserari praemia Christi, Propter quem ipse Deus homo fit, jacet atque resurgit? O pietas et celsa fides, praesumptio dulcis, Quae promittit opem deceptori et perituro! Explicuit votum, si non valet ire juvandum, Cui minus in posse est, satis ostendere velle. Nam totum impendit qui non abscondit amorem. 16 Hinc Clarus, placidus adolescens moribus, expers, Martinum amplectens patrem, et sua cuncta relinquens, Tempore quique brevi micuit virtute fideque, Cum prope pontificem habitacula constituisset, Ac sua complures peterent consortia fratres, Huic se tunc monachus socians Anatolius addit: In commune prius humilis censura, sodalis, Qui rudis ingenii, versuto illusus ab hoste, Post ait, ad sese quod coelitus angelus iret, Ac reserare sibi mysteria clausa Tonantis, Et cito siderea volitent sua nuntia penna, Atque remissa viri responsio nubila tangat, Inter se et Dominum memorans iter esse propinquum, Ac sibi contigui jactat confinia coeli, Se secreta Dei noscendo jam esse prophetam. Sed Clarum, ut credat, nec opinio falsa movebat. Tunc sine more furens Anatolius asserit audax. Quo sibi de coelo Dominus transmittat amictum. Induat et vestem delatam nocte silenti, Ut signis stupeant cujus modo verba cavillant. Elevat hinc varium monachorum turba tumultum, Et suspensa tenet spectatio vana sodales. Interea medias quasi nox transcurrerat horas, Et rota flexa aequo gyrabat cardine metam: Fit subito strepitus, quatitur locus, arma moventur: Et concussa simul vario fremit aula susurro, Murmure raucisono frangente lepore loquelas. Credas pugnaces volitare per astra phalanges, Et videas rapidas discurrere turbine turmas. Hic ubi concussis redierunt otia turbis, Motaque tempestas tranquilla silentia sumpsit, Advocat ex monachis confestim Anatolius unum, Cominus et tunicam ostentat jactantior albam, Qui vacuo tumidus falso umbrabatur honore, Candidus exuviis, sed nigri daemonis arte. Inde ciet reliquos, occurrit Clarus et ipse, Palpat mollitiem vestis candore nivali, Serica confingunt tenuato stamina filo, Nec contacta manu discerni vellera possunt. Ducitur interea monachis nox pervigil hymnis Et compacta choris Davidica canna resultat, Ut coram Altithronus velamina visa revelet. Jam spumabat equis aurorae auriga rubores, Sol quoque lucifluas circumflectebat habenas, Atque renata dies revocabat in arva labores, Mox Clarus monachum Martino ostender tendit, Noscens pontificem phantasmata nulla latere. Cum sancti ante oculos vario fuit una figura, Decipulamque suam deceptor perdit in illum. Coeperat his demens Anatolius ergo reniti, Interdicta sibi Martini occurrere ovili, Dum tamen invitis traheretur passibus haerens, Tegmina falsiloqui vanescunt alba nigelli, Et male destituunt monachum vaga pallia nudum; Nec stat imagineis simulatilis umbra figuris, Territa Martini sic nomine larva refugit. Hostis iners majora suis dehinc viribus audens, Perfidus et totiens elisus, nec sibi credens, Debilis arma movens, et degener ardua tentans, Ut sua laus fieret vel sollicitasse potentem, Cresceret et titulis, fortem pulsasse sagittis: Denique cum sanctus recubaret in aggere fusus, Insinuando preces Domino pro plebe sacerdos, Constitit ante oculos deformis forma rebellis, Sulphurea sub luce micans radiatilis umbra, Lumine mentito tenebrosus, et atra vorago; Fulgidus exuviis, regali veste satelles, Tectus bracteolis, vacuo diademate pulcher; Ordine gemmarum numerosa luce coruscus, Falsa veste potens; cui calceus illitus auro, Latior et tumido jactans se pompa triumpho, Cujus ad aspectum sanctus habet ora repressa, Mutuaque ambo diu tenuere silentia fastu; Mirans ille virum, dum despicit iste superbum. Quem prior alloquitur reus, et temerarius hostis: Quae dudum, Martine, cupis penetrante precatu, Jam pia vota tenes: ego sum gloria tua Christus, Exigis ut veniam validos recreare labores, Et sudata tuis ut soler bella triumphis? 17 Debita militiae dare oportet munera regem, Descensurus enim ad terras huc dirigo gressum, Ut tua sollicitis requiescant pectora curis. Hic sacer intrepidus, nolens responsa referre, Despicit, et reticet, tractat, neque verba relaxat. Mens solidata manens, rimans alta atque profunda, Cardine nec tremulo. vento neque flante rotatur. Lubricus hinc repetit mordacia sibila serpens: Credere quid dubitas, proprio quod lumine cernis? Et ego sum Christus, tecum qui confero voces, Et loquor haec secreta palam dignando futura. Nec de me trepides, testis mihi fulgida lux est, Spiritus ut verax Martini ignivit acumen, Ac patefecit iter, ne clausa venena laterent, Hostis et anguinei posset discernere fraudem, Libertate potens, sanctis sermonibus inquit: Non ita se Dominus venturum dixit in orbem, Se neque purpureum, nec sic diademate fultum, Pandit apostolicis, voce insinuante, columnis, Cum sua carnalis raperetur ad astra figura, Atque piis plantis straverunt flamina pennas, Cum pede pressa sacro servirent aera regi, Angelicis vectus manibus, celer aethera calcans, Ingrediens teneras, neque frangens gressibus auras, Pendula planta volans cum nubila finderet intrans, Remige pennigero qua non facit ala sigillum, Cum Galilaeis tunc spectantibus angelus astans, Sic ait: Altithronum rediturum, qualiter ire Vidistis, coetumque supra vestigia ferre. Unda probanda probo, reprobo reprobantia probra, Non sunt signa mei regis, sed castra tyranni. Ast ego tranfixas clavis nisi videro palmas, Atque beata crucis tum stygmata carne gerentem, Ac latus, effossas trajecto missile costas, Unde cruentati pariunt baptismata rivi, Et sacra purpureo malas lavat unda fluento; Quae dedit in pretio generosa talenta Redemptor; Inde crucis trutina, pretii numismata pensans, Totum auctor redimens thesauro corporis orbem, Cum gemma una fuit, quae cuncta in vasa valeret, Hac nisi veste tegi videam qua pertulit auctor, Indicio sine hoc Christum venisse negabo. Nam decet ut victor doceat per signa triumphum, Plagaque fixa potest laude accumulare tropaei. Mox inimicus iners, vibratus verbere vitae, Pestifer aerius tenuata per aera lapsus, In propriam speciem rediens ad inane solutus, Effugit ex oculis liquidas quasi fumus in auras, Et levis umbriferae volitavit imago figurae, Visibus exclusus, cellam pedore cruminans, Agnitus indiciis, sua per vestigia sordens, Et fetore sibi comitante satellite fugit: Martinique fidem neque fulgida forma fefellit, Nec radium mentis delusit splendor inanis, Luce superfusa, qua se nox tetra tegebat. Nunquid non poterat humilis superare superbum? Aut non dejiceret tam mente benignus iniquum? Pacificis armis, doctus domitare rebelles, Cujus dulcis erat favor et honor altus amoris, Non solum abluere alterius, sed lambere plantas, Hospitis atque novi vestigia tergere lingua. Semper aquam manibus tribuens venientibus ipse, Coelestis cupiens homini servire minister, Et manus alma pedes de peccatore luebat: Cum sua porrigeret vel fimbria tacta salutem. Qui illecebras mundi fugiendas instituebat, Et saeclo sua lucra dari, nil quaerere terris, Ut censum fugeret qui ascendere vellet olympum, Ut grave pondus agri, vel nummi nullus haberet, 18 Nec retineret opes, qui coelo occurreret haeres, Namque onus ascensum vetat, et descendere praestat, Imum versa tranunt, nec in altum pondera ducunt, In montem gradiens titubat sub fasce columna, Deficit et fragilis valido sub pondere planta: Mergit in undosum cumulatam sarcina proram, Ut petat ad portum, rerum facit emptica jactum. Qui pater illustris Paulini gesta beabat, Floruit Italiae quo post antistite Nola, Qua regio Campana sedet rectore supremo: Dives agris, opulens, famulis, locupletus acervis, Vir censu vastus, lare celsus, et ore rotundus; Ditior ipse fide, pro Christo fit sibi pauper, Et dedit innumeros redimentes crimina nummos, Cujus sparsa solo migravit ad astra facultas; Fecit et in coelum pigras ascendere terras, Uno stando loco, et dant bruta ad sidera saltum. Ergo evangelicum Paulino implente relatum, Martinus monitat cunctis talem esse sequendum, Tramite difficili potuit qui pergere dives, Depositoque onere ascendit qui liber in arcem, Exemploque monens vocat altius ire sequaces; Jam quoque Martini quae fabula fluxerit ore, Quae gravitas fuerit, quam acer de lege disertus. Quaestio nec latuit coelesti jure peritum, Vir reserare valens quodcunque aenigma negaret; Ingenii dulcis prudentia larga redundans; Fonte perenne bibens quod rivulus ille rigaret; Sermo pius, promptus, placidus, catus, aptus, amandus, In tantis animis coeli possessor in arvis, Pervigil orator, mandando negotia Christo, Judicis in vultus inopum querimonia pandens, Doctus in arte sacra, miserorum exponere causas, Assertor validus, superans fora, jura, togatos, Nobilis astructor, facundus concionator, Qui prece profusa Domini vadimonia placans, Quantum voce valens viduis atque orphanatrophis, Cujus et ipsa polum taciturna silentia pulsant? Mens fundata Deo, sine fuco proxima coelo Otia nulla terens, et nulla negotia carnis: Quidquid agendum esset, totum velociter implens, Sed mora Christus erat, famulans sibi nocte dieque, Nam cibus et somnus, nisi quod natura necessat, Tardus edax, velox vigilans, sopor, esca sub ictu, Nec faceret, nisi quod sine his caro vivere nescit; Tempus utrumque dicans causis repetendo duabus, Lectio nunc resonans, sibi nunc oratio currens, Cujus erat requies tantum mutare labores, Si foris isset, erat homo jugiter intimus orans, Coelo non carnis, sed tendens lumina cordis. Nec dolus inclusus latuit, nec ab ore refluxit, Vir sine mundanis, Domini possessio munda, Nullum judicio damnans, mala nulla repensans; Haec sua forte fuit, si facta injuria fratri est, A minimis laeso non unquam erat ultio dulcis; Deque gradu proprio neque reppulit officialem. Charus et adversis, pius aequis, blandus iniquis, Ira, tumor, risus, moeror stetit exsul ab illo, Non in fronte tenens nubem, nec in ore cachinnum. Idem semper erat facie, cute, corde, colore. Nec variabat opus, vir adhuc in corpore constans, Immortale aliquid mortali ab imagine promens, Ora Deus, sensum pietas, pax corda tenebat, Pro se parva gerens, aliena misertus agebat, Naturae ut seriem postponens angelus esset, Alta supergrediens, mente ultra nubila tendens, Liber ab humanis intrabat sidera curis, Inclyta signa gerens, et multa futura prophetans, Stabat adhuc terris, coelestibus intimus haeres, Noscens clausa Dei, quasi conciliator amici, Cum sua participat caro se certa clienti, Vir cui Christus amor, Christus honor, omnia Christus, Flos, odor, esca, sapor, fons, lux gloria et Christus. Hujus in affectu insertus, solidatus, adultus: Ac velut arbor agri, secus est ubi cursus aquarum, Floricomis foliis, et fluctu perpete gaudens, 19 Ornata aeternae fert poma perennia vitae Inter apostolicas acies, sacrosque prophetas, Martyriique choros, atque agmina fulgida coeli, Rege sub invicto, qua exercitus ille coruscat, Per turmas, proceres, legiones atque cohortes, Milite, seu comite, et gradibus duce, consule crescens, Lacteus iste toga, rutilus micat ille corona, Hunc praetexta nitens, illum diadema facetat. Hos chlamys, ast illos armilla topaza decorat: Balteus huic radiat, huic infula crine coruscat. Alter palmatae, trabeae nitet alter honore, Pingit et ornatum gemma, aurum, purpura, byssus, Nec videt hoc oculus quod habet super astra senatus. His frueris, Martine, bonis, sub principe coeli, Coetibus angelicis sociabilis, et patriarchis Compar apostolicis, meritis aequande prophetis, Addite martyribus, queis rubricat unda cruoris: Fulgide confessor, candentia lilia vincens, Lumine purpureo redimite, decore, corusce, Liberius gradiens per celsa palatia regis. Vir transcripte, potens, aeterna in saecula civis, Signifer arma crucis fers nobilitate triumphi, Dulcis, adorande, et mihi pectore, voce colende, Cujus prosaicus cecinit prius acta Severus, Versibus intonuit Paulinus deinde beatus, Aequiparare valens illustris uterque relator, Materia victi sed et ipsi carmine cedunt. Luminibus tantis ego nubilus inseror audax, De minimis minimus, de magnis maxima tentans, Qui pede subtitubo, balbutio faucis anhelo, Et rudis eloquio carpo quod condere certor. Da veniam quia te cecinit rea lingua relatu. Fer pietatis opem misero, miserando misertor, Rector ut Altithronus cum venerit arbiter orbis, Tum memor obtineas delicti oblivia nostri, Inter me ac Dominum mediator adesto benigne, Quem sua culpa ligat, tua ut interventio solvat, Spes Fortunati sit fida salutis egeni, Suppliciter humilem tibi se stravisse, patrone, Qui leprae maculas medicata per oscula purgas, Mortis et extremae revocas in origine finem; Carnis adhuc fragilis quondam sub imagine constans, Nunc opus ut mites pietas tua commodet aures, Nam prece posse vales apud illum, cujus haberis, Quod peto tu poteris, quia totum praestat amicis, Sic tibi quaeque petis tribuat praesentia regis.
 
 ### LIBER TERTIUS.
 
 
-[0392B] {#pl.88.0392b}
+[392B] {#pl.88.392b}
 LIBER TERTIUS.
 20 Hactenus in bibulis fixa stetit anchora terris, Otia lenta trahens, et inerti dente quiescens, Leniter alludens, dum sibilat aura soporem, Et nos umbra tegit, viridante crepidine ripae, Ecce serena dies rutilata crepuscula profert, Et pelagus rate nauta petit, jam solvo rudentes, Littus arundineum liquens, levo carbasa ventis, Ante per Adriacas spumas daret vela videbar, Turbine raptus aquae per murmura rauca fragoris, Cum duce Sulpitio, bene cujus ab ore venusto, Martini sacros dulcis stylus edidit actus: Quos ego sub geminis, claudo pede, curro libellis, Infimus egregii contexens gesta patroni. Rursus in Oceani videor mihi tendere fluctus: Majus iter gradiens, ubi se vada glauca relidunt, Et crescit terrore timor, rate, nube, profundo. Dum tamen alta peto, resonet mihi Gallus in aure, Gesta beata viri, qua mitigat unda tumorem, Et sermone viam relevet sale fabula dulcis. Deferor, ecce, freto, fugiunt et littora visum. Remiget hic Gallus, Martinus vela gubernet, Flamina Christus agat, portum quibus unda reducat, Nunc quoque gesta sacri, dum navigo nauta, loquatur. Mensibus hibernis, dum Bosphorus alligat undas, Et liquidos campos vetat imber arare carinis, 21 Oceanusque negat commercia ferre Britannis: Cum sata sub rigido sua germina frigore celant, Ac penetrante gelu riget unda, et herba liquescit, Astitit ante fores orans vestem aeger egenus, Lingua ligata gelu, ne solveret ore loquelas. Ut tegeretur inops sacer imperat ergo ministro, Ipse remota petens, populi caret arte tumultu. Comperit ut sanctus nihil accepisse trementem, Exuitur tunica, algentemque obtexit amictu; Quam sine teste dedit latitans, et abire coegit. Ecce minister adest, rogitans procedere sanctum; Sed sacer ante monet vestiri tegmine nudum. Hoc memorante pio, stupidus hebet archidiacon: Quid faceret, nudum dum non ibi cerneret ullum? Noscere nec poterat, residente antistite, nudum, Qui tunicae interius non aspiciebat amictum, Amphibali exterius dum membra obtecta laterent, Angit in ancipiti quod hoc aenigma beati; Quaestio tanta ligat, neque problema solvit egeni. Tunc ait ipse sacer, mihi tegmen defer abollae, Nec pauper desit, qui vestibus indiget illis, Succensus graviter, tegmen fert vile minister, Ante pedes jactans, ait: En sine paupere vestem. Induitur sanctus hirsuta bigerrica palla, Vix cui digna foret stola lactea, et aurea fulva, Processit tum summus honor, sed pauper amictu, Despectus tunica, coelesti in sede senator. Interea populis cerimonia sancta retractans, Cum holocausta sacrae manibus benediceret arae, Protinus a capite emicuit globus ignis amici, Lambens colla comasque, et flamma benigna volabat, Tactu mollis, honore potens, splendore coruscans, Crinem ornans, meritum prodens, pro tegmine fulgens; Praebuit obsequium, minus impendente ministro; Gesta occulta index in lucem lumine mittens. O dives pauper, tunica contente nec una, Qui nec habes aliam, neque vis retinere vel ipsam, Dum superesse putas vestitum simplicis usus, Cui gravis est vel palla levis, dum clamat egenus: Tegmine pro nudi cupiens procedere nudus; Nec partiris opem, sed totum cedis egenti: Haec tua sola putans, petitus si nulla negasses, Ut magis esses inops, inopi dum cuncta dedisses, Nec puduit, verecunde pater, sine veste sedentem. Sed nihil erubuit pietas impensa fidelis, Nec minimam retinens, fieret quo major honore. Est mihi velle loqui speciosa negotia nudi, Sed rapiunt avidum reliquarum insignia rerum. Dum recubaret homo fluitans Evantius aeger, Fessus et extremus cum jam super halitus iret, Pontificem precibus celer evocat, ut properaret, Et via coepta sacri fieret sibi vita reducti. 22 Nec cunctatur iter Martinus adire viator. Vix medio spatio emensus gradiente senecta, Ante salutis opem misit quam visus adesset, Atque medela aegro data nuntiat ire beatum. Significans etiam cursor medicina sequentem: Dum pede tardat heros, praecessit cura volatu, Adventusque pii fert aura salubris odorem; Ut cito succurrant, unguenta per aera tranant. Sol veluti radiis dat longius ore calores; Sic Martinus opem, et quo non est, exhibet arte. Admiranda nimis res est, ubi peste fugata. Antea quam medicus pulsum tenet, exilit aeger. Obvius occurrens sancto, obsequiumque rependit: Duxit et ipse domum, qui se sibi luce reduxit, Nunc alacer saltu, recubans paulo ante grabato, Interea miris Evantius actibus expers, Supplicat incolumis, Domini ut mora crastina tardet, Hospitis et tanti tenet una diecula vultum, Sed mora tum fuit haec occasio danda salutis. Illico percutitur puer atro dente chelydri, Membraque percussi distenderat ira veneni. Cum spatium vitae mors importuna negaret, Flebile et in toto regnaret corpore virus, Exposuit puerum ante pedes Evantius almi, Omnia confisus Martinum posse mereri. Sanctus enim tactu mox singula membra pererrat, Atque manu medica morientia viscera palpat; Inde super vulnus, qua bestia fixerat ictum, Ut posuit digitum, fluit undique vena veneni, Et repedavit iter, dederat qua vipera virus. Hinc sacer inspiciens collecta tabe tumorem, Pollice subducto, quam fuderat ulcere serpens, Cuncta veneni vis per hiatum vulneris exit, Sanguine concreto stillans velut ubere caprae. Turgida plaga necem vomuit de vulnere filans; Concretam saniem vena saliente relaxans: Effert virus iners, refluente canale liquorem, Et data lethiferum revocat retro fistula rivum, Expugnante fide, morsus vim perdidit anguis; Et quia non perimunt, perierunt arma veneni. Stat puer incolumis, remanet neque pallor in ore; Miratur famulum dominus, stupet et domus omnis Currere servitio quem crederet ire sepulcro. Hinc pius antistes, loca singula more requirens, Hispidus occurrit rhedae fiscalis amictu: Quo jumenta, sacri dum pallia pendula cernunt, Fervida subductum rapuere per invia currum. Dimissis auriga rotis, et miles habenis, Martinum flagris et fustibus urget iniquis, Sed de caede viri pecudis datur ultio tristis; Ipse tamen patiens, jaculorum grandine pressus, Atque flagellantum dum debacchatur erinnys, Vulnera nulla refert manibus, nec ab ore susurros. Hinc gravius cruciat caedens ignobilis ira: Hic quia dum tolerat, se irrideri putat alter; Et magis iste furit dum sustinet ille libenter. Interea ad rhedam redeunt grassante querela. Dum satiat vindicta famem limphatilis irae, Mulas ire movent, qua publicus advocat agger, Voce premunt et fuste dolant, lacerantque flagello: Sed neque compulsae rapiunt juga, lora quadrigae: Fixa manent, nec fessa movent velut aerea signa, Ceu liquefacta novo se glutine terra ligasset, A putre ut credas animalia pulvere nexa. Agnovere viri se numinis arte teneri: Accurrunt celeres, inquirunt nomen euntis; Martinum inveniunt a se crudeliter actum; Confuse flentes, rubicante pudore reclini, Ante pedes sancti sternuntur, et ore precantur, Ut veniam errori tribuat, sinat ire ligatos. Quos tamen ante sacer praedixerat esse retentos. Rem probat, ulcus amat, veniam dat abire perorat; Quos virtus vinxit, pietas mollita resolvit, Ore pependit iter, verba arctant, verba relaxant; Et juga, frena, rotas, mulas auriga recepit. Carnotus hinc etiam dum praetereunda veniret, Ethnica per campos passim obvia turba fluebat, 23 Excita amore sacri, licet hoc non crederet ipsi, Ad speculare novum concurrens undique visum; Cum nec dum his Christi radiaret honore character, Nec sacra verbigenae flueret super unda Tonantis. At Martinus ovans, Domino reserante profunda, Sensit adesse locum quo fertile surgeret arvum. Incipit alloquiis fera pectora cultor arare, Ore sacer nitido, dumosa novalia purgans, Proscindens iterans, bis terque quaterque resulcans, Paulatim ad fructus stupidos animaverat agros. Hinc rudibus populis Christi nova semina jactat, Sensibus humanis lactantia germina surgunt, Leniter et rigidis coalescunt gramina sulcis. Quid faceret sanctus, turbis coeuntibus amplis. Messe in tam multa veniens operarius unus? Excolit, includit, serit, inserit, alligat, ambit. Interea mulier defuncto pendula nato Brachia distendens offert ante ora cadaver, Funeris increpitans misero fera cantica planctum, Dum dolor ad lacrymas trahit, haec vix explicat ore: Fortis amice Dei, toto venerabilis orbe, Quem semper lamenta movent, pietate propinqua: Ardens quid cupiam, corpus tibi nuntiet algens. Ecce obiit miserae mihi filius, ubere raptus, In quo mater eram; nec spes, neque restitit haeres; Occubuit genitus, cecidit domus, et mihi fructus. Nulla remanserunt uteri solatia duri, Nec superest quod dulce vocem, quo fessa reclinem, Ubere quod recreem, totus perit ordo parentis, Qui restas, precor, affer opem medicamine verbi, Redde genus, nec sit matris mihi nomen inane, Ni soboles redeat, secum mea funera ducat. Adjuvat hanc populus clamans: Sacer, annue votis, In cunctis vox una tonat: Miserere precanti. Tunc pius antistes, genibus profusus in arvis, Sternitur ante oculos Domini, pro plebe satagens, Ut mereretur ovem, per quam grex plurimus esset. Annuit Omnipotens; famulo dans culmen honorum. Mox bonus ore preces orator misit in aures: Ordine deposito, postquam se oratio complet, Erigitur senior, simul infans vivificatur, Porrigiturque suae populo sub teste mamillae. Fit fragor, et populi nova pectore vota volutant, Mirantes hominem laete mutasse vigorem; Et qui in morte manet, morti sua jura tulisse. Inde catervatim Christum, Dominumque, Deumque, Confessi, exorant fieri se lege beatos. Fit subito in campos populus catechumenus omnis. Non templa exspectat, nec claustra dicata sacelli, Ecclesiaeque typum campus generosior explet, Quodque solet tectis, pratis adhibetur apertis. Unica mors pueri sic vitae parturit agmen, Dumque unus terrae rediit, plebs astra recepit; Sub duce Martino felix exercitus hic est. Dum regeret princeps data jura Valentinianus, Romuleis opibus mundo famulante, superbus, Tum pia causa sacrum ad comitatum compulit ire, Quem quia praesensit se posci talia Caesar, Quae nollet praestare viro, jubet arce repelli, Et vetat a foribus, penetrare palatia justum. Instat ad haec uxor, cui tunc erat Arrius auctor. Sed sacer ut vidit tali se fraude repelli, Hinc aula exclusus, redit arma domestica sumens, Contegitur setis, respergitur atque favillis, Ordine miles agens, removet potumque cibumque, Nocte dieque vacans orandi jugiter usu. Septimus ergo dies aderat, quo sanctus amore, Fortia castra movens, his desudabat in armis. Angelus assistens jubet ire palatia justum, Fretus in auxilio Martinus pergit ad arcem, Limine nullus obest, ad principis ora perintrat, Qui sanctum inspiciens quod adesset, frenduit ore, Atque astante pio, solio neque surgit ab alto. Regalem sellam mox ignibus ardor oberrat, Et vaga flamma natat, qua molle sedile coruscat, Undique fusa, furens, sed culpae Caesaris utrix, 24 Cervicis durae solvens ardore rigorem. Inde flagella coquunt, hinc regem incendia caedunt. Vapulat et rapinis flammis augusta potestas; Hinc celer exsiliit rapiens se Caesar, et ardens, Martini genua amplectens pedibusque volutans. Sicque superbum hominem se agnoscere poena coegit, Vilia regna probans, et celsa cacumina curvans, Imperiale caput sancti ad vestigia subdens. Nec spectare preces patitur reverentia justi; Praestitit ante tumens quam supplex danda rogasset; Regia rite parans convivia saepe beato; Obtulit inde favens abeunti munera princeps: Paupertate potens sed reppulit omnia sanctus, Donaque despiciens, meruit plus principe ab ipso, Tantum maius habens quantum minus ambit avarus. Omnia sunt soli qui nulla requirit habendi. Hinc quoque Romuleam regeret cum Maximus arcem, Vir capiens apicem per publica gesta triumphis: Saepius hic sanctum per celsa palatia duxit; Hoc toto sermone loquens de luce futura: Quis sit honor justis laus gloria, palma, corona; Nec regina pedes cessat lacrymosa rigare, Sternens membra solo, suspendens gaudia voto: Inde precatur ovans, convivia ut ipsa pararet; Obtinet hoc bonitas quod non valet alta potestas: Ipsa manu sellam posuit, mensamque paravit, Dans manibus lymphas, rursus regina ministrat Laeta, modesta suis palmis quas coxerat escas: Quo residente sacro, stetit illa immobile planta: Fercula subducens, et pocula porrigit ipsa, Una ministra viro suffecit ad omnia soli. Coenula finitur, sed adhuc regina satagit, Fragmina, reliquias, crustas, et frusta recondens; Omnia praeponens haec imperialibus escis. Hoc Martinus agit, quo clausos carcere laxet, Exsilio ductos, laribusque reducat avitis, Sed tibi, sancte pater, minus est, Augusta quod explet, Hoc magis obsequio crevit regina peracto. Est locus in Turonum fine et confine Biturgum, Incola quem vicum vocitavit Claudiomagum, Mansio forte fuit Martino praetereunti, Ecclesiae Domini qua secretaria pollent; Virgineisque choris sancto abscedente, requirunt, Quo stetit, aut sedit, jacuit genua atque reflexit; Lambunt cuncta simul, vel ad oscula singula ducunt. Divisere sui veneranda stramina lecti, Atque leves paleas virtutis pondere pensant, Quam tetigit stipulam sanctus, non ibat inanis. Denique post fragilis confregit fortia culmus. Nam graviter quemdam rabies invaserat hostis, Et truculentus agens erroris spiritus iret, Dum rapiendo rotat vesano cardine praedam, Hunc suspensa viri collo festuca fugavit, Immanemque hostem palearis arista removit. Tibia, fruge ferax, larvam jaculata, sagittat, Et stipula exilis, quasi dura phalarica fixit. Nec sic ullius ferri expavisset acumen, Spicula nec tantum timuisset, missa per arcum, Lubrica pennigero venientia tela volatu, Parthica seu timidum si transfodisset arundo, Plaga ut vicino gravius lacerasset ab ictu, Stramina sic metuit trepidans adamantinus hostis, Ac velut ex stipulis coqueret se flamma camini, Vir stetit incolumis, fugiente volucriter umbra Deserit et praedam lupus ingens, et leo frendens Inde revertenti Trevirorum ex urbe beato, Obvia forte datur medio fera buccula campo; Quam daemon dorso incumbens agitabat anhelo, Pendulus aerio quatiens auriga flagello, Pestifer arte nova, cursu bove nempe verendo, Cornigeri pecudis propulsor mulio tristis 25 Exagitatur iners, residens per terga bubulcus. Hic ubi millimodas animalis adegerat iras, Ibat ubique ferus, furibunda juvenca ministro, Sub tortore gravi per curva, per invia cursans, Accessit propius sancto furiatile cornu, Elataque manu pecudem consistere mandat: Quae stetit affixo, minus improba, buccula gressu; Quem sacer instantem mox vidit, comminus, inquit, Perge ferox, fuge saeve, redi male, cede cruente, Innocuam pecudem desiste agitare nocive. Tunc animalis enim linquit fera bellua tergum; Et recipit proprium mitissima buccula sensum. Sternitur ante pedes sancti, veneranter adorans, Flexit et ipsa genu quae non habet intellectum, Contra naturam discernens gesta beati. Obsequiumque dedit meriti quae nescit honorem, Inde magis humilis, quia libera colla gerebat. Ante ligata tumens, a peste soluta reclinis; Quae stetit ore fremens, cecidit post vincula supplex, Et sine voce favet, armo jactata priore. Tum sacer antistes pecudem praecepit abire; Moxque gregem repetit, pastoris voce revincta. Id gestum est illo sub tempore, quando beati Per medias flammas nec fimbria senserat ignis. De minimis etiam referantur maxima rerum. Tempore nam quodam, dum vicos ambulat almus; Obvia, venandi studio, volat agmen equorum, Nare sagace canum, fit praeda, reperta frutetis: Transiliunt campos equites et voce sequuntur: Intendunt leporem fugitivum agitare molossi, Saltibus excussi, latratu et dente minaci, Diffusi excurrunt, celeres in amore rapinae, Alter in alterius miscent vestigia saltus; Iste sequax tacitus, petit hic clamoribus auras, Hic frutice in vacuo delusus odore rotatur, Motibus arboreis saltu suspenditur alter, Captu ex unius cunctorum frendet hiatus, Saepe super leporem morsu deceptus inani, Unguibus injectis dum praeda volubilis exit. Ac se turba premit, sic lubrica bestola fugit. Non erat interea quo calle lepusculus iret; Mons, vallis, petra, sylva, frutex defecerat omnis, Per patulos campos, fugienti tegmine nudo, Poplite defecto, pede lasso, nare recliva: Totus ab ore canis, per singula murmura, pendens, Sensit adesse tamen Martini signa beati, Flexit iter trepidus hirsutas fraude per herbas, Auribus acclivis, vagus, exagitatus, anhelus; Corruit ante pedes titubans lepus, advena supplex, Si non voce potest, flatu pro voce precatur, Sic fera parva jacet, Martini tegmine tuta, Et recubat dulci defensa sub arboris umbra. Tunc sacer ex solito miseratus more salubri, Imperat ut catuli cessent, abeunte fugace. At sacer ille canum mox sermo cucurrit in aures. Torpescunt habiles, verbo figente, lyciscae, Gressibus instabiles, pendentes saltibus ipsis, Et rediere canes quasi per vestigia cancri; Effugit incolumis per aperta lepusculus arva, Et cane seposito, tutus terit alta viator. Hic fugit, ille redit, nullus perit, ecce salutem; Sic quoque bestiolis pacem sacer intulit ipsis; Debilitasque canum facta est pietatis imago, Qui potius vetito didicerunt parcere morsu; Et quia defuerant homines, ubi mira facessit, Nil de laude perit, miracula bestia sensit. Quanta etiam sancti sermonis gratia fulsit? Qui cum nuper ovem vidisset vellere tonsam, Haec Evangelii, dicens, mandata peregit: Namque duas tunicas gestans, unam obtulit insons Et nudata suo de tegmine texit egentem. Inspiciens itidem sanctus per rura subulcum, Nudum pellicea tantum sub veste trementem, Ecce Adam, quondam paradisi sede repulsus: Exsul ab Elysio, pascit gregis ora suilli: Deposito veteris Adam carnalis amictu, Adam nempe novi nos induere instar oportet. Hinc iterum cernens vernantia prata beatus, Pars pastus, pars fossus erat, pars floreus agger. Sed sue confossus, bove pastus, flore comatus. Comparat ergo tribus sanctus tria nomina rebus: Turpis adulterii species est fossa carectis: Herbaque conjugii retinet detonsa figuram. 26 Est par virginibus violis quae vernat imago, Herbis luxurians, feno apta, et flore decora. Digna Deo, gemmis grata, et radiantior ostro. Miles autem monachum professus, singula linquens, Conjuge cum propria cuperet quia degere vitam, Mutavit, meliore via, transcurrere metam, Jure sacerdotis monitor, hoc ordine discens: Belligeratori valeat ne femina jungi? Sola aciem melius componit mascula virtus, Debilior teneat murorum claustra caterva, Et sexus fragilis sese intra septa recondat: Hoc satis, ut mulier timeat, res ipsa timori. Miles ad arma potens pergat galeatus in agmen, Loricae triplicis squamma radiante coruscus, Thoraca ex humeris indutus, nixus in hasta: Assuetus clypeo, transmittens vulnus ab arcu. Hinc capulum vibrans, hinc torquens missile telum, Ferratae tunicae rivos sub pondere sudans. His dictis mulcens juvenem resipiscere cogit, Conjuge postposita, et repetit eremita coronam: Jugiter interea quia falsa et sancta canebat, Nec serie recipi, neque possunt scripta teneri. Quaenam vita sacri fuerit, quis singula currat? Quanta fides animi, quam celsa et pura voluntas, Ad quem non solum homines longo orbe venirent, Verum etiam coelestis honor visebat amanter, Angelicusque chorus properabat ad ora frequenter, Colloquiis placidis ut fessum animaret amicum, Et quasi complexum recreet per verba parentem: Res probat ista sequens, quae gesta priora renarrat. Concilium allectum fuerat synodale Nemausum, Quo sacer antistes mediator adesse recusat. Ergo ratem scandens celerem, parat ire per amnem, Coetibus in mediis habitans eremita remotus, Ipse in puppe sedens: cunctos sua prora sequestrat, Angelus ecce tamen Domini venit aliger alto, Ipsa nempe die qua se conventus abegit, Quidquid pontifices celebrabant ordine narrans, Pro vice Martini peragens synodalia praesens, Atque sui cura longinqua per aera tranat: Quem, pendente via, nec in aera penna fatigat, Sed natat ala celer, donec nova nuntia portet. Quae mandat Dominus nihil absconsurus amico, Utque prius retulit sacer, haec post cuncta probavit: Nec frangunt praedicta fidem, neque prodita fallunt. Accidit hinc demum, foribus sedente Severo, Compare cum Gallo, doctis et amore ministris; Murmure multivago completur cella beati: Ostia clausa tenens, diei geminante sub hora, Audivere loqui, sed quid? nescire fatentur: Senserunt strepitum, neque verba loquacia norunt, Pars fuit haec meriti, vel sic sensisse superna. Agnita si non sunt, satis est audita mereri. Post sacer egrediens cellam, majore Severo Sulpitio poscente diu, quae gesta fuissent, Vix motus precibus, tandem rem ex ordine pandit: Indicat hic Agnem, Teclam Mariamque locutam, Sanctarum exponens vultus habitumque beatus, Quae facies, oculi, gena, pes, manus, arca, figura, Lumine tam puro vidit saepe ora sororum. Quis color atque decus, quae forma et gratia quanta, Et sermone pari placidam dixisse salutem. Hic petit ad fratres, illae petiere sorores: Sed redit iste gradu, illae nam rediere volatu. Culmen apostolicum, celsas et honore columnas, Saepe Petrum meruit Paulumque videre licenter. Daemonicas etiam tolerans saepissime pugnas, Nomine quemque suo increpitans cogebat abire, Maxime Mercurium infestum referebat adesse, Brutum namque Jovem et hebetem memorabat haberi. O sinceri oculi, nulla caligine pressi, Mens radiata sopho, retinens sine nube serenum! Inspicis aeriam carnali lumine Teclam: Atque vides Agnem, redimita fronte corona, 27 Cernis et egregiam pretiosa luce Mariam. Vidisti templum Domini diademate fultum, Vidisti thalamum sponsi, super omnia pulchri, Compositum gemmis, auroque, ostroque decorum; Qualis jaspis erat pedibus, laterique topazus. Qui digitis anuli, viridi fulgore venusti? Quales armillae, dextra ardescente hyacintho? Quanta zona die lapidum radiabat honore? Cycladis aut qualis cataclistis effora rasis? Quae palla ex humeris, mixto chrysopraso beryllis? Quodve monile decens collo rutilabat in illo? Forsan erat niveis amethystina vitta capillis, Sculptilis impressis et inauribus alta sigillis; Luminis ac varios spargens diadema virores. Quae frons, ora, oculi, facies, gena, pes, manus, ulna, Inde repercussis florebant gramina gemmis? Sic bone pastor, ovi quae fabula vestra cucurrit? Quid rogo, quando Petrum ac Paulum tam saepe videbas, Prima ministerii radiantia vasa superni, Aurea, pulchra nimis, gemmata, venusta, corusca Illa putas quanto radiabant ora sereno? Dogmata quae Christi totum sparsere per orbem, Quae dixere prius: Tu es Christus Filius almi, Altithronique Dei dominantis, et omnipotentis, Ac super hac petra fundata Ecclesia regnat, Quam nec flabra movent, neque vertit turbo procellae, Nec trahit undivagam pluvialibus imber arenam. Haec quia viva tenet petra fundamenta salutis; Contra quam portae inferni nunquam arma valebunt. Quid sacer ille simul Paulus, tuba gentibus ampla? Per mare, per terras Christi praeconia fundens, Europam, atque Asiam Lybiam sale, dogmate complens; Et qua sol radiis tendit, stylus ille cucurrit, Arctos, meridies, hinc plenus vesper et ortus: Transit et Oceanum, vel qua facit insula portum; Quasque Britannus habet terras, atque ultima Thyle, Buccina concrepuit regiones una per omnes; Dogmate tantorum, Christi data munera pangit, Hebraeus, Graecus, Romanus, Barbarus, Indus, Israelita canit, simul Atticus, atque Quiritis? Principibus geminis fidei sub principe Roma, Carnis apostolicae quo sunt duo celsa sepulcra. Prima tenet terris, et utrique priora supernis, Dogmatis ore pares, et sedis honore curiles; Ambo triumphantes spargunt nova dona per orbem, Una nempe die quos passio sancta beavit, Et sacra sic geminus signavit tempora consul: Queis splendor paribus rutilabat ab ore coruscus. Lucifer in radiis premeretur vultibus illis, Quippe nec ipsa micat tantum rota fulgida solis. O dulces oculi, facies cernendo Beatas, Vidistis Sion, speciosas ordine portas; Vidistis Sion, ternas quater ordine portas; Quas amat omnipotens ultra omnia culmina Jacob, Gemmarum vario redimitas lumine valvas, Sculptas bracteolis, inscriptas arte smaragdis, Chrysolithis rutilas, niveas stillantibus albis; Quidquid amor potuit, quo totum gratia fudit. Omnicolorque decens et in omnibus una topazus: Per quas huic populi genus illud nobile regni, Intrat sideream, meritorum gressibus, urbem, Et sine fine manent conscripti in saecula cives; Inter quos proceres, et culmina celsa potentum, Patriciis mixtus generosis, consulibusque, Proximus et regi resides, Martine, senator. Cui dedit arma fides, et cui fiducia rex est; Miles amore cliens, et factus honore cohaeres, Qui potes ore, mei veniam deposce reatus: Et vitiata tibi quod lingua remurmurat, audi, Ut de fonte pio fluat indulgentia laeso, Ac te orante, sacer, redeat medicata cicatrix.
 
 ### LIBER QUARTUS.
 
 
-[0408A] {#pl.88.0408a}
+[408A] {#pl.88.408a}
 LIBER QUARTUS.
 28 Post mare fluctivagum repetens ad littora portum, Floribus albicomis dum lilia pollice carpo, Ungue recido rosas et per violaria curro, Ruris amoeniferi varios situs inter odores, Obripit inde sopor; fessus quoque colla reclino, Fultaque gramineo jacuerunt membra grabato, Sed redit ecce dies, et jam lucescit, eundum est, Dum matutino nos ore salutat hirundo, Ac se nocte brevi celerata crepuscula rumpunt, Quo torpore natent quamvis mea lumina, surgam; Evigilansque oculis detergam pollice somnum, Et quod iter repeti Gallus vocat, ibo, sodales. Fluctibus in trifidis ignarus nauta libellis, Ac velut ambiguas inter Symplegadis undas Jonii Aegei, Maleique sequace procella; Me tamen in bibulis ne mergeret Auster arenis, Summa gubernavit Martini vita patroni, Quam nitor scabridis indignus carpere verbis, Rusticus, arte rudis, tentans formare monile, Quod nec lima polit, nec malleus addit acumen, Non incudo terit, fornaxque examinat igne, Nec mordax gemino forceps trutinavit obunco, Sed magis incomptum profert mea lingua metallum; Res tamen illa juvat sine qualibet ullius arte, Quod per se pulchram praefert sua gratia gemmam, Attamen officii quae restant debita solvam; Et cui magna nimis modo debeo, parva rependo, Carnotis interea genitam pater anxius aegram, Ex utero mutam profert, sacro ore medendam: Sex geminos graviter hebetem sine voce per annos. Nec differt Martinus opem pietatis amicam; Sternitur ergo solo, tacitus prece sidera pulsans, Corpore fusus humi, volitans super aethera sensu; Sensit ut effectum fidei meruisse precatu, Sanctificaturum ferri sibi poscit olivum, Infunditque ori benedictum fruge liquorem; Atque tenens digito linguam miserando puellae, Ipse patris nomen geniale requirit alumnae; Mox resoluta movet faucis lyra tinnula plectrum. Atque insueta canit camerati concha palati, Dente relisa cavo producens verba fritillo, Responditque patris nomen pia filia dulce. Ventre prius genita, hic visa est quasi voce renata; Reddit adulta, vetus lactantes ore susurros, Incipiens tenero proscindere verba rotatu; Motu pigra rudi decurrens lingua gradatim, Implicito sonitu, rauca novitate, cicuta, Donec plena suo cecinit symphonia flatu. Tum genitor genua amplectens veneranda beati, Vociferans, et voce data, sua gaudia plorans, Laetitiae voto reboat praeconia Christo. Judicis inde feri conjux aegra Avitiani, Dirigit ad sanctum, morbi sperando medellam, Vas olei vitreum, lance aequa dimidiatum, Unde salutifero depelleret unguine morbum. Mox super ampullam fecit crucis ipse sigillum, Surgit ad ora liquor, spumansque exaestuat unguem, Ubertate nova vitreo sub cortice obortum, Et vase in sicco generosus nascitur humor; Currit in ascensum, qui vergere novit ad imum, Fluxibus et liquidis olei petit alveus altum; Sed quem non genuit radix oleagina succum, Nec Syrabracha dedit merito virtutis adulto, Crescit et ad summum, patulo qua clauditur ore, 29 Nec contentus agit liquor ut vas expleat illud, Nam cumulata olei mox defluit unda superne, Nec sese urna capit; tanta est benedictio dextrae, Exundansque omnes pueri madefecit amictus. Et digiti de fonte rigans manavit olivum: Ac postquam irrigue fluviali more cucurrit, Vas plenum fidei merito matrona recepit. Nec minus inde subit rerum admiratio facti, Idem vas vitreum benedictum nobile reddens, Cum puer incautus posuisset in ore fenestrae, Ut pote carbaseo venerans velamine tectum, Lintea dum retrahit fluitantia nescius alter, Lapsa pavimento ampulla stat marmore tenso, Sed nec saxa vitrum perdunt nec vasa liquorem: Integra servatur, volitans quasi pensile pluma. Aut subvecta levis geminis descenderet alis; Nullaque rima patet, nec facta in vase cicatrix, Sic liquor interius facit exteriora tueri, Et quem tutari decuit, sua tegmina texit, Ne vitra depereant, olei custodia servat, Inclususque humor proprium defendit amictum, Ac fragmen fragile statuit benedictio forte. Cujus discipuli pariter dum comminus irent, Et canis horrificus latratu insisteret amplo; Unus amore pio, Martini in nomine, dicit, Praecipio, taceas, nec nos clamore fatiges, Mox praecisa canis rabidi vox ore pependit, Clamoremque vagum media de fauce resorbet; Et fragor ille ferox avido sub gutture obhaesit, Stans rictu stupido frenata voce molossus, Cum furor urgeret, quia se nec hiare liceret, Sic redit incluso tremula sine voce susurro, Profuit et nomen sancti, quo defuit ore. Ergo iter incoeptum lento pede pergere tendam, Dum licet ire viam, dum me vocat aura salubris Et trahit hora dies vestigia tarda moventem. Moribus ut tumidus comes Avitianus agebat, Terribile officio Toronos suffultus adivit. Agmina conveniunt, et longa catena reorum, Accrescente coma, quorum caro tota fluebat: Et consumpta arctum laxabat brachia ferrum, Confecta macie vix declarante figuram, Poenarum genus ipse jubet plus more parari; Deflentem videas populum spatiare per urbem, Indixitque nefas processu ad triste tribunal, Unde truces oculi spectarent membra cremari, Comperit ut sanctus feralia jussa satagi, Tempore sub noctis saeva ad praetoria tendit, Et pietatis iter solus parat ire viator. Pervenit ut senior gressu miseranter anhelo; Sternitur ante fores, per limina dira benignus, Qua recubat judex, torpente sopore sepultus. Angelus interea penetrat mox aliger aulam, Intonat et comiti dormitanti ore minaci: Te sopor hic retinet, Martinus stat foris, inquit, Tu requie frueris, et sustinet ille labores: Molliter ipse toro, jacet ille in marmore diro. Excutitur trepidus mox ex somno Avitianus, Martinum exclamans, foribus recubare sacratum: Imperat et famulis reserent ut claustra beato, Ne servum Christi venerandum injuria vexet. Hinc famuli illudunt domino, crepitante cachinno, Dicentes stupidi se somnia vana videre: Pro foribus nullum residere vel esse virorum. Rursus praecipiti premitur somno Avitianus; Angelus inde virum violentior excitat urgens, Concutit et graviter ne cederet ipse sopori; Territus hinc judex, ultra neque credulus ulli, Postpositis famulis, celer ad sua limina pergit: Atque ibi Martinum reperit, ceu senserat olim, Tunc ferus alloquitur sanctum, his vocibus, ultro: Quid Martine, mihi facis hoc, venerande sacerdos? Non mecum aequali, fateor, certamine pugnas, Absolvendo reos venis, et me verbere torques. An me pro cunctis poenas absolvere mavis, Eligis aut facinus, mea per tormenta pacisci? Sub tortore novo mutantur tempora caedis: Poena diurna reos cruciat, me nocte fatigas. Serve Dei, patuit, quam sit tibi celsa potestas, Quando flagellatur graviter, te judice, judex. Hinc tamen ipse probas, mecum sit qualiter actum: Cum per me venio, nec amicum, nec rogo servum; Non patitur differre moras, quem poena coercet: Nil opus est verbis tacito te, nosco quod optas; Cede, precor, discede loco, concede quod oro, Nec tua me graviter cito puniat ultio vindex. Haec ait, et propero pede, discedente patrono, Avitianus, inops animi, vocat officiales, Et reserare jubet tormenta, ergastula, claustra, Cumque relaxasset, procul ipse recessit ab urbe. 30 Et gravis ira fugit, sibi fit timor ipse timori; Ordine perverso et pacem fuga judicis auget, Ac sine caede lupum, salvo grege, pastor abegit. Quique monasterio quotiens properaret ad urbem, Sive pedem cellae foris adveniendo tulisset, Agmina larvarum trepidabant ore, rotatu, Et cum nescirent populi adventare patronum, Designabatur gemitu quoque daemoniorum. Propitiante sacro, pendentia membra videres, In sublime procul sublata per aera duci. Ast alios, pedibus superactis, vertit in altum, Et caput inferius, veluti de nube ruentes: Nec tamen his vestes fluerent, verecunda tegentes: Crimina vel merita edentes, sub judice missi, Et sua praecipites examine facta fatentes: Ille Jovem stolidum, hic se fateatur Anubem, Vasa ministerii se daemonis esse nefandi: Sed tortore pio feritas cruciata fugatur. Nunc etiam Senonum pago quid gesserit, edam. Cum compacta gelu premeret sata grando quot annis. Cultoremque seges defraudaretur inanis. Nec messoris opus flavescens spica rogaret, Agricolaeque manum tritura vetaret adempta, Incola maturis totiens deceptus aristis, Cum jejuna suo torperent jugera sulco, Ac lapidata cibum populis seges aegra negaret, Mittitur ad sanctum legatio fida precatu, Ut removeret humo furibunda procella flagellum; Celsa viri quae mox oratio sola peregit. Nam statim atque preces fudit bonus ore sacerdos, Tempestate graves siccarunt nubila nimbos, Et viduae segetes se fertilitate maritant. Quaeque quater quinos, per quos super exstitit annos, Intemerata sacri viguerunt dona patroni. Vir tamen ipse Dei ut sublatus ad astra recessit, Oblitae incubuit rediviva procella rapinae, Praesule subducto vastat fera clades agellum, Ac male captivas imber populatur aristas: Defensorque obit, et mox praedam grando requirit, Martini abscessu repetunt elementa flagellum. Vir quoque justus item cum occurreret Avitiano, Aspicit instantem huic saevi daemonis umbram, Horrificam faciem, truculentam corpore pestem; Quam procul intendens sanctus, flatu oris abegit. Judex dum in seipsum putat exsufflasse beatum. Cur, bone pastor, ait, tua nos injuria vexat, Indignosque facit despectio flatilis aurae? Quem pater egregius responso affatur amico; Haec tibi non facimus probrosi sorte reatus, Sed, male quae incubuit cervici, flavimus umbrae; Mox tamen illa fugit subsellia larva, satelles, Et cervice sedens invasa sedilia liquit, Libertate nova surgunt colla Avitiani. Exoneratus enim judex revocatur honori, Mitior atque fuit, gravis, implacabilis olim. Mirum aliud vico quod contigit Ambaciensi. Idola turrito fuerant educta metallo, Eximie saxis moles onerata politis, In sublime thronum procedens aede superba, Falsa superstitio, deceptio vera precantum, Grande opus ad facinus, faciens nihil esse colentes; Quod dum sanctus ovans mandasset rite, ruendam, Humanis opibus neque hoc avelleret ullus, Tum sacer antistes assueta per arma recurrens, Pervigil insistens nocturnis excubat horis, Alloquiis Domini taciturna silentia rumpens. Sed cum mane recens auroram spargeret orbi, Tenderet et croceum per nubila Phoebus amictum, Ecce repens oritur, variante fragore, procella, Stridula sidereo volitatu, et multa tumultu, Auxiliis fremebunda tuis, Martine, satagens, Et tua castra movens, armata ferocibus austris: Quae fanum ut tetigit, rapidae vertiginis ictu, Impulit ac fabricam, furibundo impacta rotatu, Idola comminuit, molemque in pulvere solvit; 31 Altaque turrigero ceciderunt moenia fastu. O sacer antistes, dulce et memorabile nomen, Quis se non subdat tibi, pro quo et nubila pugnant? Haec quoque mira loquar, parili virtute peracta. Stabat celsa, rigens, informis, forma columnae. Immanis habitu, tractu insuperabilis amplo; Quae superimpositum simulacrum hostile gerebat. Quam pius ut voluit, valuit neque solvere molem, Rursus ad orandi victricia signa cucurrit; Belliger eliciens ad se arma potentia coelis. Stratus humo recubans, precibus supra astra relatus, Quo exorante diu, multoque in pulvere fuso, Coelitus est oculis descendere visa columna, Molliter aerio disulcans nubila lapsu, Quae molem oppositam ut vibrato perculit ictu, Fragmine dissiluit compago soluta columnae; Laxaque disperso fregit simulacra metallo; Et mentita novo feriuntur numina telo, Falsa quidem veram sumentia numinis iram: Quae subversa suis genuerunt lucra ruinis, Ac resoluta feris creverunt templa favillis. Pandere quin etiam decet illud honore beati. Pallida cum mulier stillante rubore cruoris, Cujus se irriguo siccarunt viscera fluxu, Naufraga membra trahens secum vaga sanguinis unda, Tempestate suae pluviae defessa laborans, Ipsa sibi generans secreti turbinis imbres, Fluctibus et propriis jam submersura ruebat, Nec super ullus erat portus sibi, norma salutis; Cui semel ut tacta est benedicti fimbria fili, Nobilis ac summi palpantur stamina panni, Exsilit inde salus, digitos prius unguine complens, Transit in arcanum fiducia tanta medelae; Protinus irrigui siccatur origo fluenti, Prona etiam patulos damnantur fistula cursus, Et restricta fluens redit insonti unda cruoris. Assidui fluxus fugiens cava vana meatus, Veste sacra medici solidantur glutine rivi, Et virtute viri senserunt frena liquores, Incolumisque redit de furto femina felix, Atque salutis opem, medico ignorante, resumpsit, O Martine sacer, nescis, et munera donas. Inde procul gressum celerans antistes abibat; Obvius ecce venit serpens adnando per amnem, Pectoris impulsu sulcans vaga remige cauda, Squammea terga movens, spiris vada caerula findens; Quem sacer inspiciens, ait haec in nomine Christi: Impero dira tibi, pete cursum, bestia, retro. Quae procul in fluvium sinuamina lenta reflexit, Atque retorsit iter mox sarcina tanta veneni, Inde petit bibulas ripae ulterioris arenas, Gurgite lapsa natans, totasque renavigat undas, Obsequiis famulans, et vipera perdidit iras, Imperiis justi nec iniqua venena repugnant. Forte dies aderant paschalia festa gerentes, In quibus antistes partem quoque piscis edebat, Addebatque bonus tum fercula, reptile gustu, Sollicitat monachos si copia piscis adesset; Respondit, cui cura foret commissa, minister, Se toto piscante die captura negasse: Nil valuisse hamum, setis ab arundine jactum; Nec potuisse aliquam vel retia ducere praedam. Cui constanter ais, placido moderamine pastor, Perge modo ad fluvium, tibi nec captura negatur. Artificem spes certa movet, petit impiger amnem, Implentur pariter monachorum examine ripae, Ut sacra Martini spectarent dicta prophetae, Quem scirent non cassa loqui, neque verba refelli; Projicit ut fluvio cassem de puppe magister, Molliter ac vitreo Ligeri trahit humida lina, Mox ingentem esocem modico sub rete coercet; Et trahitur cognatus aquis ad littora piscis, Non rete artificis, sed Martini ore ligatus; Usibus et sancti se praeda natatilis offert, Tali morte magis vitae pro munere currens. Nobile quin etiam ex praefecto Arborius effert: Signum, quod vidit, se teste, fidelis in urbe: Immaculata Deo cum dona imponeret arae, Et pater attonitus ceremonia diva sacraret, Munera vel Christi benediceret ore sacerdos, Imposita altari rata corporis atque cruoris, Emicuit subito manus alma decore superbo, Nobilium vario lapidum splendore coruscans. Undique visa rotae spargens radiatile lumen, Brachia purpureis vibrantia fulgura gemmis, Lumen et ad solis radians, lux fulva metallis, 32 Credula quo potius fierent miracula rerum. Vir simul ipse potens se tunc Arborius inquit, Gemmarum gravium crepitantem audisse fragorem; Sic geminante fide justi via dextera fulsit, Inque loco manicae micuit translata smaragdus. O Martine decens, lapidum velamine compte, Quam nova palla tibi, cujus textura coruscans, Trama topazus erat rutilans, et stamen jaspis, Et tunicae insignes currunt pro vellere gemmae. Quae manus artificis cataclistica fila rotavit? Quis fuit hic opifex, ubi lana hyacinthina currit? Quis potuit rigidas torquere ad licia gemmas? Haec venerando magis poterunt quam fando referri. Quid secreta petis, nec in abdita luminis intras? Est, homo, quod stupeas, ubi nectit gratia telas. Historiae nobis oritur hic longior ordo; Sed breviore via data per compendia curram. Maximus imperii moderans quasi rector habenas, Praecipit Itachium tum armorum jure tueri; Ne quis eum peteret damnandum lege forensi, Accusatorem veterati Prisciliani; Mittit ad Hispanos armata sorte tribunos, Reliquias heresis qui quaerant, et bona tollant, Inventosque pares capitali crimine damnent; Sic tamen, ut cunctos occasio saeva feriret. Pluribus ergo malis bonitas impulsa beati, Leucadio pariter pro praeside prompta precatrix, Occurrit Treviros, aliis quoque mota querelis. Pontifices adeunt praedicti principis aures, Ne Martinus eat, synodi nisi pace recepta. Sed sacer asseruit Christi se in pace manere, Qua prius abstinuit sanctus sic coetibus illis. Pontifices iterum occurrunt ad Caesaris aulam, Cogat ut innocuum se participare nocivis. Provocat alloquio quem molliter induperator, Ut sociaretur reliquis communio justi; His Theonistum etenim solum descisse querelis, Cui non complacuit communio noxia fratrum. Hinc quia non valuit flecti vehementia sancti, Abripit ex oculis se principis alta potestas, Mox percussores, gladio minitante, relaxat, Qui semel offensos, jaculo figente, trucident. Comperit ut sanctus reserandae fraudis amictum, Pollicitus regis se participare ministris, Et pietate calens, deponit amore rigorem, Mens rea cujus abest, par fit communio culpae. Hinc se proripiens propere Martinus abegit, Aestuat interea gradiens, gravis, anxius, augens, Cur vel ad horale spatium consensit iniquis. Inde iter emensum per vasta silentia ducens, Progressis sociis ibi se Andethanna propinquat. Ecce viro insigni sacer obvius angelus astat, Praesenti alloquio confessus publice vultus, Atque revelata facie sic comminus infit: Quam merito, Martine, loco compungeris isto, Nec properas exire aliter, nisi jussa facessis: 33 Inter utrumque nefas mercatus acerba doloris Nunc age constanter repara virtutis honorem, Et tibi te revoca trepidum, ne noxia frangant; Gloria ne pereat, neu prospera lubrica perdant, Utere more tuo, te deinde rediisse, magister, Fortis athletae animos casus non obruit unus, Acrius insequitur hostem manus icta dolore; Plagaque fixa solet mentes armare viriles; Atque pudore recens crescit diro ulcere virtus, Ac datur armigero victoria vulnere crebro. Fraterno alloquio sic angelus explicat ore, Et vice germani monitis animavit amantem, Tanta est cura Dei, Martinum avellere lapsu. Ulterius synodo nec se permiscuit insons, Virtutisque suae damnis nova lucra paravit. Res probat ipsa tamen, sacro venerabilis actu. Namque ad pseudoforum cellae dum accederet aeger, Quem male vexabat nimium fera daemonis ira, Ingenioque gravi torquebat iniquior umbra, Ante monasterii qua limina tangeret almi, Martini faciem refugit ferus hospitis hostis, Et benedicta viri terror fuit ora videri, Non sufferre valens res obscurissima lumen, Nec vaga constantem, fugit infida corde fidelem, Saeva bonum, furiosa pium, truculenta benignum, Sic quoque nigranti retinetur janua lucis; Haec medicina sacri satis unica, cujus opimum Hospitium vidisse, fuit meruisse salutem; Sanctus in aede latet, foris exit origo medelae; Et cura ante datur medici quam forma videtur. Nec satis est mirum dederit quid corpore praesens, Nomine sub cujus sparguntur dona per orbem. Navita cum quidam Tyrrhenum curreret aequor, Fert iter ad Romam quod velificante volatu, Turbinis impatiens oritur violentia venti, Exsiliunt fluctus, feriunt cava vela rudentes: Nutat pinus iners, rapiuntur signa ceruchis, Levis et antennae coeuntia cornua frendent; Artis inops stupidus resilit de puppe magister, Stant undae, armatura cadit, fragor aequoris urget, Prora bibit, dum nauta vomit; perit ars, jacet usus, Spes fugit, ira premit, rapitur lux, morsque minatur; Casibus in dubiis certi vergente salute, Dum trepidant omnes, Aegyptius haec ait unus, Qui nec dum Christi charismata senserat exsors: Martini Deus, eripe nos; mox dira procella Corruit, et pelagi tumor altus ad ima resedit: Sternitur unda rati, liquidi stetit area campi: Atque immota loci jacuerunt murmura ponti; Gurgitis optati trabe curritur aequor amicum, Littoris ora legunt flabris data vota secundis; Atque petens portum, vada, complet nauta celeuma, Sic bene pro meritis famulo dat Christus honores, Cujus eunte fide, terras, mare, sidera supplet. Pangere gesta libet reliquo veneranda relatu. Indolis a patribus generosae Lycontius olim, Clarus honore, fide locuples, ab origine currens, Cumque domum propriam lues exitialis adisset, Cunctaque tabifluus penetrasset acumine morbus, Quo miserabilium famulorum, sive clientum Una strages erat, divisa per ulcera languens, Dicere quo posses prostrata cadavera telis: Res extrema etenim nil nobilitatis honorat: Praesidii spes sola manet, Martinus in orbe. Mittitur ad sanctum veneranter epistola cursu, Auxilium rogitans, hoc corde, hoc flagitat ore, Ni cito subveniat, rapit omnia pestis acerba, Per spatium ferale trahens in tartara cunctos, Et grassata diu, quid agant contagia perdunt; Qui potes affer opem pendenti in morte catervae, Desperata salus solatia fida requirit. Quae prius ut sensit divino illata flagello, 34 Sed nec posse timet facili exorare precatu; Attamen excipiens votum miserantis amici, Septem nempe dies, totidem sub sidere noctes, Pervigil incubuit, jejunia nulla relaxans, Continuata trahens per tempora multa precatus, Nec prius absistit, nisi supplicis illa Lyconti Vota recepta daret, domuique medela rediret, Et rediviva salus fugitivum expelleret ulcus. Qui tamen ut didicit sancti obtinuisse laborem, Advolat, et grates devoto corde rependit, Exceptaque domo sua gaudia munere pensat, Pro merito fidei donum, vice centurionis, Israeli Dominus quem praetulit ore potenti, Et prius hausit opem genitae quam intraret in aedem, Denique sancto offert argenti pondera magna, Ter tricena decem super addita merce patroni; Addit et has voces, recreato pectore supplex: Quid tibi, celse pater, vitae pro munere solvam? Cum pretio non possit emi haec lux, neque vendi. Unius aut animae mercari vita valebit? Cum vero illa meae domui lues una noceret, Nec superesset opis reliquum quod redderet ullum, Praesidio ecce tuo mihi nempe tot agmina vivunt, Sexus et aetatis numerosa caterva meorum; Cum stupeam solidae revocata cadavera vitae, Et quibus obsequerer morientibus, ecce ministrant. Nam statim ut tua vox penetralis ad astra volavit, Et visa est meritis curvare cacumina coeli, Quo vicina tibi fierent oracula Christi, Expositaeque preces ante ora fuere Tonantis, Ac recitata fuit pia vox dominantis in aurem, Mox bonitas indulsit, ope praesente, medelam, Corpora deseruit membratim tabida clades, Qui potuere mori, subitae rediere saluti, Et viguerunt spe, pede, viscere, lumine, voce, Ac languor moritur, viventi in carne sepultus, Unde pater modicum pro vivis sume tributum, Fenore vel minimo tolerans, dum debita solvo: Sed neque suscepit, neque reppulit ille quod offert; Ante monasterii sed quam bene limen adiret, Captivis tribui redimendis pondera jussit. Sic uno ex casu fert dona gemella beatus, His libertatem, dedit illis unde salutem, Ut modo captivis duris laxantia poenis, Ac concordi animo cecinerunt gaudia plausu. Hoc idem est mirum niteant si verba relatu. Occurrit cellae cum quidam e fratribus algens, Carbone injecto ardebat fornacula sancti. Considet ergo celer, rapiens quasi lucra vaporis, Inguine nudato, pede jacto, poplite panso. Vir sacer inclusus de cella protinus inquit: Quis foris incestat nudus habitacula nostra, Corpore detecto, puro genu, et inguine nudo? Quid fuit hoc, docti vos dicite, quaeso, sophistae: Martini ante oculos paries quasi lintea luci, Aut quasi filo agiles contexit aranea telas, Retia vel nexis per rara foramina filis? Unde hic tam tenuis structura patescit hiulca? An se saxa levant, aut reddunt scissa fenestram? Seu duri lapides lento se glutine solvunt, An casa materiae vitreo se margine pandit? An speculare dedit, quo sanctus lumine transit? An levior paries revoluto cessit in arcu? Et stetit incolumis rapido suspensus in ictu? Nobilis aut acies oculorum et marmora transit, Clarior ac visus per cuncta obstacula pergit? Penniger an clausi volitavit ad ora minister, Ac per opertum aperit, et in invia nuntius intrat? An quia lumen erat, totum foris, intus habebat? Carne sedente, loco velox an spiritus ibat? Pandite, doctiloqui, comprehendite clausa diserti, Qui numeris, atomis, ratione potestis, et ore. Hic fugit ars oculos, nisi Christum, nulla videtis. Quanta Dei virtus, Martini est gratia quanta, Hac ope mirificus homo complet, quod homo nescit, Explicat hac, fidei merito, quod et obstet origo. Quod superest etiam, memoretur honore patroni, Consummanda suo properat quia pagina textu Forte sacer residens per dura sedilia ligno, Prospicit hinc claras pendenti rupe gemellas, Tegmine pullatas, tristi terrore severas, Fraude laborantes, jaculantes spicula fellis, Nequitiae artifices, rebus gravia arma sinistris, Voce venenata verba haec anguina rotabant: Quid valet ira tumens, eia te, Brictio, monstres Hoc iterum repetunt, donec male Brictio motus Irruptis foribus, sancto et convicia vergit; Jurgia multa movens, turbata mente, satelles, Se meriti melioris ovans quam sanctus haberet. Sic gestu rabidus, neque se agnoscebat amarus Vitae gesta suae temerarius arbiter inflans, Intolerabilium per inania bombica jactans, Vento motus iners simulans foliatilis umbrae, Excussa cervice rigens, levitate rebellis, Exagitans animum, pede jacto, pectore tenso, Irrationalis, tumido gliscente cothurno, Nec se mente capax, sensu spatiante vacillans; Inque sacerdotem truculenter acerba redundans. Sed quid in abjectum Martinum haec turbida volvit? Quid humili, placido tam dira, superba minatur, 35 Cur animae nimium dulci tot amara ministrat? Non decet haec audire pium, neque ferre benignum. Errant hi graviter qui melli absynthia miscent. Ille tamen, pietate calens, nihil intulit hosti, Excipit iratum placatus amanter amarum, Oblectans rapidum, et per mollia famina mulcens, Et nescit non esse pater sine felle vel hosti: Qui tamen, exorante viro, larvisque fugatis, Dum redit ad mentem furiosus Brictio pridem: Pontifici occurrit voto, prece, corpore supplex. Sed bonitate pii celer indulgentia flexit. Non apud hunc opus esse diu lacrymando rogari: Aut prece multiplici veniam sperare nocenti, Qui magis expetiit culpas donare reatus, Credidit et damnum, quidquid non praestitit ultro; Haec sua lucra putans dimittere debita noxae, Obvius occurrens quaerenti munera pacis, Irasci nulli cupiens, ignoscere cunctis, Foedera sola ligans celer, et delicta relaxans; Effugiens ne quando sibi daret ultio damnum; Rem pietatis agens; satis est clementia vindex Quae pia dona metens, fieri non indiget ultrix, Omnibus aucta bonis, cui dos et gloria pax est. Vir tamen ipse sacer, pietatis ab agmine miles, Foedera semper amans, et pacis in arma triumphans. Supplicis ad vocem miserantia viscera laxat, Inque sinu veniae trepidum mulcendo reduxit, Atque reum solita patria pietate, recepit. Haec tua, dulcis, erant holocausta, sacraria, templa, Haec tibi divitiae, thesauri, regna, talenta, Flos, odor, esca, sapor, mera, cinnama, balsama, thura; Haec sacer omnis erat, haec tota, haec unica cura. Christum corde pio, Christum meditarier actu, Reddere nolle vicem, misereri et parcere culpae, Criminis indultor, veniae memor, ara reorum. Spes miserabilium, fuga larvarum, arma sequentum, Praeda catervarum, errantum via, cura medentum, Omnibus una salus, amor omnibus, unus amator, Quis tibi digna loqui valeat, quem mundus honorat? Quid, pie vir, satis est, cui laudis debitor orbis? Quaeque referre volens, neque totus id explicat axis. Jugiter amplexu Christum corde, ore, retentans, Nec sine te patiens dominum discedere quoquam, Tecum semper habens vinctum pietate Tonantem; Astrictus precibus neque se solvebat amator, Cujus amica fides tantum tibi contulit arcis, Ut solem radiis et lunam cursibus aeques, Quis splendore nitens, pulcher, quasi lucifer axis, Ab fulgore Dei vir fulgidus ipse coruscas, Tegmine vir niveus, miro diademate fulvus: Supplicis ergo memor, famuli exauditor opime, Fortunati inopis, trepidi sibi sorte reatus, Morbida cui rabie circum sua crimina latrant, Et fera delicti penetraliter ulcera mordent; Intercede, precor, veniam, vir adepte coronam. Eripe, pastor, ovem, ne clauda, vel extera restet; Porrige, celse, manum, rege gressum, dirige sensum, Excessusque graves leviori examine penses, Ac potius pietas dives miserando precetur. Mitis et exsortes placident fomenta medelae; Inter et ipse Deum, atque reum mediator adesto, Defixis genibus, tensis ad sidera palmis, Vocibus inclusis, animis penetrantibus auras, Obtineas meritis; judex cum venerit orbis, Tu quoque jussus eris dextro residere sedili, Arbiter in populos, tribuum pavor ante tribunal: Qualiter effugiam, flamma stridente, caminum; Tunc precor, ut fragilem sacro velamine celes, Et tua me trepidum defendat ab igne lacerna. Nam scio posse reum quemvis tibi cedere Christum, Quem sociat proprio, mansura in saecula, regno; Sis precor in Domino famuli memor, alme per ipsum, Cujus erit tibimet lumen sine fine videndum. Da veniam, dulcis, pie, blande, benigne patrone, Condere dum volui, quia laesi carmine flores. Sed tua laus nullo breviabitur ampla relatu, Quam Deus in terris pariterque tetendit et astris. Pone, libelle, modum, tepido verecunde relatu, Multiplices faciens diffuso stamine rugas, Nec bene fila ligans, nodo subit aspera tela, Hispida, cameli rigido quasi vellere texta, 36 Serica cum decuit Martini pallia duci, Aut praetexta micans, auro sub tortile, necti, Vel toga permixtis hyacinthina curreret albis, Pingere seu variam rosa, lilia, gemma coronam. Marcida lingua tacet, veniam tibi posce, libelle: Contentus tantum, Turonum pete moenia supplex: Qua Martinus habet veneranda sepulcra sacerdos; Cujus honor tumuli faciat sua rura tueri; Qui pietatis opem tribuat, nam largus ubique. Scit nil esse meum, sua sed sibi dona recurrunt: Sic tamen urgebis, ut adhuc temerarius intres. Inde Parisiacam placide properabis ad arcem: Quam modo Germanus regit, et Dionysius olim, Si pede progrederis, venerato sepulcra Remedi, Atque pii fratris complectere templa Medardi. Si tibi barbaricos conceditur ire per amnes, Ut placide Rhenum transcendere possis et Histrum, Pergis ad Augustam, quam Vindo Lycusque fluentant. Illic ossa sacrae venerabere martyris Afrae. Si vacat ire viam, neque te Bajoarius obstat, Qua vicina sedent Breonum loca, perge per Alpem, Ingrediens rapido qua gurgite volvitur Oenus. Inde Valentini benedicti templa require; Norica rura petens, ubi Byrrus vertitur undis; Per Drauum itur iter, qua se castella supinant. Hic montana sedens in colle superbit Aguntus, Hinc pete rapte vias, ubi Julia tenditur alpes, Altius assurgens, et mons in nubila pergit. Inde Foro Juli de nomine principis exi, Per rupes, Osope, tuas, qua labitur undis, Et super instat aquis Reunia Tiliamenti, Hinc Venetum saltus, campestria perge per arva, Sub montana quidem castella per ardua tendens. Aut Aquilejensem si fortasse accesseris urbem, Cantianos Domini nimium venereris amicos, 37 Ac Fortunati benedictam martyris urnam: Pontificemque pium Paulum cupienter adora Qui me primaevis converti optabat ab annis Si petis illud iter, qua se Concordia cingit, Augustinus adest pretiosus Basiliusque. Qua mea Tarvisus residet, si molliter intras, Illustrem socium Felicem, quaeso, require, Cui mecum lumen Martinus reddidit olim Per Cenetam gradiens, et amicos Duplavenenses, Qua natale solum est mihi, sanguine, sede parentum, Prolis origo patrum, frater, soror, ordo nepotum, Quos colo corde, fide, breviter, peto, redde salutem, Si Patavina tibi pateat via, pergis ad urbem; Hic sacra Justinae, rogo, lambe sepulcra beatae, Cujus habet paries Martini gesta figuris: Quove salutis opus celso depende Joanni, Atque suis genitis sociis per carmina nostris. Hic tibi Brinta fluens, iter est Retenone secundo; Ingrediens Athesim Padus excipit inde phaselo, Mobilis unde tibi rapitur ratis amne citato. Inde Ravennatum placitam pete dulcius urbem, Pulpita sanctorum per religiosa recurrens, Martyris egregii tumulum Vitalis adora, Mitis et Urcisini; Pauli sub sorte, beati; Rursus Apollinaris pretiosi limina lambe, Fusus humi supplex, et templa per omnia curre. Et pete Martini loculum, quo jure sacelli, Jam desperatum lumen mihi reddidit auctor, Munera qui tribuit; saltem, rogo, verba repende. Est ubi basilicae culmen Pauli atque Joannis, Hic paries retinet sancti sub imagine formam. Amplectenda ipso dulci pictura colore. Sub pedibus justi paries habet arte fenestram, Lychnus adest, cujus vitrea natat ignis in urna. Huc ego dum propero, valido torquente dolore, Diffugiente, gemens, oculorum luce fenestris; Quo procul ut tetigi benedicto lumen olivo, Igneus ille vapor marcenti fronte recessit, Et praesens medicos blando fugat unguine morbos, Non oblita mihi mea lumina, munera sancti, Nam redit ante oculos oculorum cura fidelis, Et memor illud ero, dum luce et corpore consto. Promptius affectu, precor inde require sodales; Si sociis loqueris, veniam pietate mereris, Porrigo materiam quibus hanc ego, ut ore rotundo, Martini gestis florentia carmina pangant; Et claro ingenio texant spargenda per ortum. Vir radians meritis licet ille nec indiget istis, Gratia cujus ovans ac fama iter occupat orbis, Arva capax, pelagus intrans, super astra coruscans, Distribuens miras populis pro stipe medelas, Qui Domino famulando suo capit omnia dono, Et quo Christus habet nomen, Martinus honorem.
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 [Hac in epistola Fortunatus se Gregorio excusat quod minus concinne et apte libros de Miraculis S. Martini elucubraverit et perpoliverit: ac ejus rei causam obtendit messis tempus ac rustica negotia, quibus distentus fuerat. Idem se paratum declarat qui opus a Gregorio concinnatum de virtutibus S. Martini versibus exprimat. Postremo operis sui rationem reddit, ac quatuor libris, quidquid de eodem S. Martino Sulpicius scripserat, se complexum affirmat: idque intra spatium bimestre: quos quidem libros ipsi S. Martino per Gregor. Tur. nuncupandos et consecrandos, quam celerrime missurum profitetur.] Deest haec epistola in Ven. Edit., in qua reperiuntur seqq. quatuor libri de Mir. S. Martini. In tribus Codd. Vat., quibus huc usque usi sumus, desunt libri de Mir. S. Martini, ac proinde vel haec epistola. In uno Cod. Bibl. Vat. tantummodo reperiuntur: in eodem ipso, unde excerpsimus poema sextum lib. VIII, de quo in notis ad idem poema sumus locuti. In eodem legitur haec epistola, sed mutila nonnullis verbis. Syrma est genus vestis tragicae, vel cauda, sive tractus vestis muliebris: quod vocabulum ductum est a Graeco verbo σύρω, quod sonat trahere, ut notissimum est. De hoc Martialis lib. XII, ep. 74: Aptasti longum tu quoque syrma tibi Ac rursus lib. IV, epigr. 37: Musa nec insano syrmate nostra juvet. Sumitur vero syrma pro longa tragicae orationis serie, ad extremum usque suum tenorem protrahente.
 
 
-[0363C] {#pl.88.0363c}
+[363C] {#pl.88.363c}
 [In this note, numbers refer to lines.]
 6. Cod. Vat. rupe tument: quod tenendum.
 7. Cod. Vat. rapiens per confraga.
 12. Edit. Ven. tollat. ad astra chaos.
 
 
-[0365A] {#pl.88.0365a}
+[365A] {#pl.88.365a}
 [In this note, numbers refer to lines.]
 25. Ed. Ven. ratione gerendum: quod placet.
 32. Ed. Ven. Musarum cujus non rigat ore lacus.
 
 
-[0365B] {#pl.88.0365b}
+[365B] {#pl.88.365b}
 36. Cod. Vat., Ut mea vela.
 38. Cod. Vat. et in Ven. Ed., si sua flabra; quod tenendum.
 
 
-[0365C] {#pl.88.0365c}
+[365C] {#pl.88.365c}
 [In this note, numbers refer to lines.]
 9.Ed. Ven., sua dextera dextrae; quod placet.
 10. Ed. Ven., dedit haec miracula.
@@ -99,18 +98,18 @@ LIBER QUARTUS.
 17. Orontius. Ms. Orentius.
 
 
-[0365D] {#pl.88.0365d}
+[365D] {#pl.88.365d}
 20. Paulinus. Hunc fuisse non Paulinum illum Aquitanum, postea Nolae episcopum, qui vivebat Martini aetate, sed Paulinum quemdam Petrocoriensem (Petricordiae autem nomine Vesunna civitas Petrocoriensium venit, vulgo Perigueux ) inter caeteros ostendit et evincit cl. Ruinart in notis ad Greg. Tur., cap. 2, lib. I, de Mir. S. Martini. Haec vero profert ejus rei argumenta. Nam primo is qui libros sex scripsit de virtutibus S. Martini Miraculorum indiculum se accepisse prae se fert a Perpetuo, episcopo Turon., eumque laudat initio et fine libri sexti, quod certa miracula omnique digna fide sibi narrasset. At Perpetuus sextus fuit episcopus Turon. ac tertius post S. Martinum, cum inter ipsum et S. Martinum sederint Briccius et Eustochius, quorum alter sedit annos 47, alter septemdecim, uti refert Greg. Turon. lib. X Hist. Franc., cap. 31. Secundo idem auctor Paulinum Nolanum episcopum saepe laudat, ac de ipso loquitur, tanquam de alieno. Tertio in Ms. Codicibus legitur Paulinus Petricordiae. Gregorius Tur. tamen laudato loco diserte asserit hunc fuisse Paulinum, Nolanum episcopum: deceptus, inquit cl. Ruinart, Severi Sulpicii loco Dial. 3, ubi Posthumianus monetur ut Paulinum Nolanum adeat eique narrata communicet, ut sicut jam de priore libello fecerat, et alios etiam per Italiam et Illyricum divulgaret. Idem Gregorii error videtur hic Fortunato esse communis ex iis notis scilicet et characteribus quibus eumdem Paulinum illustrat. Sed tamen (ut subdit Ruinart) cum S. Paulinus plura passim de S. Martini laudibus scripserit, huc Fortunati verba revocari possunt. Vide et notas Sirmondi ad ep. 11 lib. VIII Sidonii Apoll.
 
 
-[0366D] {#pl.88.0366d}
+[366D] {#pl.88.366d}
 23. Cod. Vat., sulcavit vates Arator.
 24. Ed. Ven., quo sacra.
 25. Alcimus. Alcimus videlicet Avitus, Viennensis episcopus, Genesim versibus expresserat, quam vide tom. XI Bibl. Patrum.
 26. Ed. Ven., mentis inops. Legesis quae de Fortun. diximus in ejus Vita, n. 18 et 19.
 
 
-[0367C] {#pl.88.0367c}
+[367C] {#pl.88.367c}
 [In this note, numbers refer to lines.]
 32. Ed. Ven., dediscens plurima, cuique.
 35. Ed. Ven., Famave, nuda fames.
@@ -121,16 +120,16 @@ Ibid. Miscam. Ms., miscens.
 46. Sozomenus de S. Martino scribens lib. III. cap. 14, ait: Μαρτίνος ἀπὸ Σαβωρίας τῆς Παννονίας ἐπίσημος ἦν τὸ γένος, Sabaria autem hodie, ut putant, oppidum est Hungariae Szombatel, dictum alias Stain am Angern in comitatu Castriferrensi. Cluverius tamen existimat Sabariam antiquam olim exstitisse, ubi hodie est castrum Sarwar, quod Germani Rothenturn appellant, tribus leucis infra praedictum oppidum, ad confluentes Sabariae fluvii in Arrabonem. Haec cl. Ruin. in notis ad Greg. Tur. lib. I Hist. cap. 34.
 
 
-[0367D] {#pl.88.0367d}
+[367D] {#pl.88.367d}
 52. Edit. Ven., Cum undas fortis freno glacieque ligasset.
 69. Vangionum Vangiones Germaniae populi erant, de quibus Caesar et Tacitus Ann. l. XII, c. 27. Constantius horum sibi barbarorum auxilia adversus Magnentium adjunxerat, nec tamen ab iis adjutus fuit. Ipsi deinde urbes ac regiones Romano subjectas imperio peragrantes devastabant, et in Galliam irruentes Argentoratum, Rothomagum, Tabernas, Salisonem, Nemetas, Vangionas et Maguntiacum sibi subjecere: quos vicit ac profligavit Julianus, Caesar declaratus a Constantio: is qui postea Augustus fuit. Lege Socratem lib. III Hist. Eccl. cap. 1, et Ammianum Marcel. lib. XVI.
 
 
-[0368C] {#pl.88.0368c}
+[368C] {#pl.88.368c}
 70. Cod. Vat., stipendia emolumenta cuncta recusat. Martinus videlicet credebat sibi vetitum postquam baptismo initiatus fuerat, sumere arma et decertare. Cui Julianus cum exprobrasset metum crastini praelii, Martinus se ante primam aciem inermem constiturum affirmavit. Hinc Julianus vinciri hominem jubet ne aufugeret, ac crastino die in praelio quo ipse dixerat loco pugnaturus collocaretur. Factum autem divinitus est ut postero die hostes legatos miserint, pacem postulaturi.
 
 
-[0368D] {#pl.88.0368d}
+[368D] {#pl.88.368d}
 71. Cod. Vat., Hic sibi Caesareas.
 79. Martinus, cum in latrones: incidisset atque ex his unus securim ejus cervici jam infligeret, retentus ab altero est. Inde uni exspoliandus traditur, quem Martinus felicius lucratus est, ad Christum convertens, ut narrat Sulp. in Vita S. Martini, cap. 4.
 87. Edit. Ven., sic vicit uterque.
@@ -140,7 +139,7 @@ Ibid. Miscam. Ms., miscens.
 95. Tentes. Ms., tendes.
 
 
-[0369C] {#pl.88.0369c}
+[369C] {#pl.88.369c}
 [In this note, numbers refer to lines.]
 104. Martinus de industria (ut narrat Sulp. cap. 4) iter in patriam susceperat, ut parentes suos, adhuc idololatriae superstitionibus deditos, Christiana religione imbueret.
 107. Edit. Ven., et meliore sinu vegetant.
@@ -153,7 +152,7 @@ Ibid. Cod. Vat., mala naufraga.
 131. Sitientia. Male in edit. Lugd. PP., sitientibus.
 
 
-[0369D] {#pl.88.0369d}
+[369D] {#pl.88.369d}
 132. Cod. Vat., Mens evangelici.
 142. Cod. Vat., Qua longa Seleucia tendit; quod placet.
 143. Cod. Vat., Petit hinc sua praemia.
@@ -161,13 +160,13 @@ Ibid. Cod. Vat., mala naufraga.
 149. Gallinaria. Insulae Gallinariae situm ac descriptionem habes apud eumdem Sozom., lib. III, cap. 14, ubi idem de Martino narrans quod hic Fortunatus, ait: Καὶ ἐπὶ τινα χρόνον, ῥίζαις βοτανῶν ἀρκούμενος, νῆσον ὤκησεν ἣν Γαλληναρίαν καλοῦσι· μικρᾶ δὲ αὕτη καὶ ἀνοίκητος ἐν τῶ Τυῤῥηνικὼ πελάγει κειμένη Varro l. III de Re rustica, c. 9, et Columella lib. VIII, cap. 2, tradunt a copia gallinarum rusticarum, sive sylvaticarum, eo nomine fuisse appellatam. Varro sic de ea insula: « Ab his gallinis (sylvaticis) dicitur insula Gallinaria appellata, quae est in mari Thusco, secundum Italiam contra montes Ligusticos, etc. »
 
 
-[0370C] {#pl.88.0370c}
+[370C] {#pl.88.370c}
 152. Cod. Vatic., quae vivere credidit.
 153. Ed. Ven., sed grave virus agens; quod tenendum.
 155. Hilarius rursus ab Oriente, ubi exsul degebat, in Galliam reverti jubetur, non quod absolutus tanquam ab exsilio revocaretur, sed quod Arianae factioni in Oriente multo incommodior quam in Galliis deprehenderetur; ut refert Sulp. l. II, Hist. Martinus igitur cum Romam venisset, ut reversum ab Oriente Hilarium conveniret, atque reperisset inde profectum, ejus iter diligenter prosecutus, non multo post assecutus est. Idem Sulp., c. 51 Vitae S. Martini.
 
 
-[0370D] {#pl.88.0370d}
+[370D] {#pl.88.370d}
 156. Cod. Vat., sua post vestigia
 158. Hoc monasterium, quod prope Pictavum exstruxit S. Martinus, Locociacum, vulgo Ligugé, celebre jam miraculis erat tempore Gregor. Turon., ut ipse testatur l. IV de Mir. S. Martini, cap. 30. Distabat ab urbe Pictaviensi quasi stadiis quadraginta, ut ibidem refert Greg. Turon.
 161. Cod. Vat., Qui fuerat absens.
@@ -175,14 +174,14 @@ Ibid. Cod. Vat., mala naufraga.
 163. Cod. Vat., Ululat, uritur.
 
 
-[0371C] {#pl.88.0371c}
+[371C] {#pl.88.371c}
 [In this note, numbers refer to lines.]
 165. Edit. Ven., concipiensque fidem; quod placet.
 175. Corpus scilicet; et hospes corporis, anima. Unde idem auctor et haeres, quod redivivus id repeteret quod testamento aliis legaverat.
 179. Lupicini. Lupicinus hic vir honoratus secundum saeculum nominatur a Sulp. Cuspinianus, Comment. in Chron. Cassiodori, censet hunc eumdem esse qui consul fuit cum Jovino sub Valentiniano imp. an. 370, de quo ait: « Lupicinus olim magister equitum fuit, et Jovinus magister armorum, ut Marcellinus tradit, adjuncti Valenti profecturo in Orientem, etc.
 
 
-[0371D] {#pl.88.0371d}
+[371D] {#pl.88.371d}
 183. Hinc Ms., hic.
 194. Praestante manu. Scilicet Martini apprehensa dextera, ut narrat Sulpicius, in pedes constitit.
 198. Cod. Vat., usque ad vestibulum domus.
@@ -191,7 +190,7 @@ Ibid. Cod. Vat., mala naufraga.
 214. Narrat Sulpicius quod cum lector cui eo die egendi erat officium, interclusus a populo, adesse non potuisset, atque hinc perturbatio ac tumultus esset exortus, unus ex his qui aderant Psalterium arripuit, et eo aperto casu in eum psalmi versiculum incidit: Ex ore infantium et lactentium perfecisti laudem, propter inimicos tuos, ut destruas inimicum et defensorem. Quod a populo pro bono omine acceptum est, quo repelleretur quidam nomine Defensor episcopus, qui opponebat sese ne Martinus episcopus Turonensis crearetur.
 
 
-[0372D] {#pl.88.0372d}
+[372D] {#pl.88.372d}
 220. Hoc monasterium postea Majus appellatum est, ut refert Greg. Tur., l. X Hist. cap. 31, n. 3. In eo Martinus exaedificavit basilicam in honorem SS. Petri et Pauli. Duobus fere passuum millibus aberat a Turonensi urbe, vasto et deserto in loco, sub praecisa et impendente rupe positum.
 221. Scilicet (ut de eodem scribit Sulpicius) episcopus creatus nihil de pristinae vitae more ac severitate remisit. Edit. Ven. legit: vir monachus praestans.
 222. Octoginta discipuli illuc ad S. Martinum convenerant, inter quos multi nobilitate conspicui: e quibus deinde plures episcopi facti sunt, ut habet Sulp., lib. I, cap. 7.
@@ -200,7 +199,7 @@ Ibid. Cod. Vat., mala naufraga.
 234. Cod. Vat., Sic altar pariter removetur.
 
 
-[0373D] {#pl.88.0373d}
+[373D] {#pl.88.373d}
 [In this note, numbers refer to lines.]
 236. Martinus videlicet iter faciens, cum funebrem pompam eminus spectasset, ac linteamina cadaveri imposita, vento inflata ac volitantia, illam sibi suspicionem injecissent quod sacrificium gentilium ageretur, in quo simulacra, candidis linteis obtecta, circumferri solebant, facto crucis signo, turbam illam consistere jussit, quo eidem vertigo et artuum rigor immissus est. Cum autem funus esse illud comperisset, rursus facto crucis signo, eamdem liberavit ac dimisit.
 240. Ed. Ven., gressuque extorpuit aegra.
@@ -208,7 +207,7 @@ Ibid. Cod. Vat., mala naufraga.
 271. Ruricolas. Paganos scilicet, qui adversa ex parte, edito in loco, tanquam in tuto constiterant, eventum spectaturi: in quos arbor, veluti abrepta vortice, ruinam suam et casum vertit.
 
 
-[0374D] {#pl.88.0374d}
+[374D] {#pl.88.374d}
 273. Cod. Vat., fuit ultio facta saluti.
 276. Judicio. Ms., indicio.
 277. Cod. Vat., Errore repulso.
@@ -223,7 +222,7 @@ Ibid. Tentat. Ms. vellet.
 Ibid. Cod. Vat., templum dum avellere vellet.
 
 
-[0375D] {#pl.88.0375d}
+[375D] {#pl.88.375d}
 [In this note, numbers refer to lines.]
 328. Cod. Vat., Audaci nisu.
 329. Dum cuperet gladio.
@@ -235,7 +234,7 @@ Ibid. Cod. Vat., templum dum avellere vellet.
 383. Pontificum. Forte pontificem.
 
 
-[0376D] {#pl.88.0376d}
+[376D] {#pl.88.376d}
 Ibid. Cod. Vat., populoque fremente.
 391. Edit. Ven., pietatis amicae.
 398. Cod. Vatic., vita mihi haec dulcis erat, etc.
@@ -244,7 +243,7 @@ Ibid. Cod. Vat., populoque fremente.
 423. In Cod. Vat., faciem conspexit alumnae.
 
 
-[0377D] {#pl.88.0377d}
+[377D] {#pl.88.377d}
 [In this note, numbers refer to lines.]
 426. Cod. Vat., Penetravit olivi. Scilicet oleum benedictum Martinus ori puellae infuderat, ut habet Sulpic., cap. 16.
 431. Cod. Vat., Dentibus ut rabiens.
@@ -254,7 +253,7 @@ Ibid. Cod. Vat., populoque fremente.
 474. Cod. Vat., e grege daemoniaco.
 
 
-[0378D] {#pl.88.0378d}
+[378D] {#pl.88.378d.2}
 Ibid. Sulpicius narrat daemonem, tortum a S. Martino, fuisse confessum a sexdecim malis spiritibus rumorem illum confictum ac disseminatum fuisse; quo cognito, urbs ad tranquillitatem revocata est.
 490. Edit. Ven., vulnere tectus.
 494. Cod. Vat., sanctus ad oscula.
@@ -262,13 +261,13 @@ Ibid. Sulpicius narrat daemonem, tortum a S. Martino, fuisse confessum a sexdeci
 506. Ven. edit., formam dat foeda.
 
 
-[0379C] {#pl.88.0379c}
+[379C] {#pl.88.379c}
 [In this note, numbers refer to lines.]
 6. Cod. Vat., vela secundus.
 8. Emptica, navis oneraria, seu mercatoria. Gloss. Graeci Latini ms. ἀγόραστος, empticus; ut habet Dufres. in Gloss. Si metri ratio pateretur (subdit Brow.), forte dixisset: Emporetica. Eadem voce paulo post utitur Fortun. in hoc versu: Ut petat ad portum, rerum facit emptica jactum.
 
 
-[0379D] {#pl.88.0379d}
+[379D] {#pl.88.379d}
 10. Edit. Ven., erretur in ulnis.
 11. Illo. Ms., ullo,
 Ibid. Quodcunque. Ms. quocunque.
@@ -281,24 +280,24 @@ Ibid. Quodcunque. Ms. quocunque.
 38. Erat hic Paulinus vir consularis, ac postea Nolanus episcopus, amicissimus S. Martini: quem hic, amplum patrimonium relinquentem pro Christo atque ei se ac sua omnia devoventem, solebat discipulis tanquam egregiae pietatis exemplum proponere.
 
 
-[0380C] {#pl.88.0380c}
+[380C] {#pl.88.380c}
 59. Maximus hic, Gratiano imp. occiso, a militibus proclamatus Augustus, postea a Theodosio et Valentiniano victus est, ac tertio ab Aquileia lapide capite plexus fuit an. 388, 6 Kal. Septemb.
 
 
-[0380D] {#pl.88.0380d}
+[380D] {#pl.88.380d}
 60. Cod. Vat., Imperio indeptus.
 63. Edit. Ven., cleri tunc circulus ibat; quod tenendum.
 69. Sulpicius recenset his verbis eos qui ad regiam mensam sedebant: Convivae aderant veluti ad diem festum evocati, summi atque illustres viri, praefectus idemque consul Evodius, vir quo nihil unquam justius fuit; comites duo, summa potestate praediti, frater regis, et patruus.
 
 
-[0381C] {#pl.88.0381c}
+[381C] {#pl.88.381c}
 [In this note, numbers refer to lines.]
 74. In Ven. Edit., Geta trux.
 78. Ed. Ven., Rhenus, Atax; item in Cod. Vat.
 81. Sareptem. Sidonius etiam Sareptem vini feracem ostendit scribens ad Ommatium, carm. 17, his versibus: Vina mihi non sunt Gazetica, Chia, Falerna, Quaeque Sarepteno palmite missa bibas. Quem ad locum Sirmondus, Gazetum vinum Isidoro, inquit, e regione, unde defertur, hoc est a Gaza Palestinae, ut Sareptanum a Sarepta Sidoniorum, quod Σερεφθῖνον οἶνον appellat Alexander Trallianus. Utrumque celebrant Corippus lib. III, et Fortunatus l. IV (lege II) de Vita S. Martini. Gazetum vero Greg. Tur. de Gloria Conf., 65, et Senator XII Variar. XII.
 
 
-[0381D] {#pl.88.0381d}
+[381D] {#pl.88.381d}
 82. In Ven. Edit., certantia vina libellis.
 87. Ed. Ven., Pensat Aragus; corrupte.
 88. In Cod., Vat., vellera, velis.
@@ -310,12 +309,12 @@ Ibid. Quodcunque. Ms. quocunque.
 107. Ed. Ven., indicioque suo.
 
 
-[0382C] {#pl.88.0382c}
+[382C] {#pl.88.382c}
 109. Ed. Ven., et in Ven. Edit., ordine presbyterali.
 118. Valentinianus scilicet, adventu Maximi cognito, e Mediolano profugiens, in Illyricum se contulerat, Theodosii auxilium imploraturus. Idem postea una cum Theodosii copiis Maximum superavit.
 
 
-[0382D] {#pl.88.0382d}
+[382D] {#pl.88.382d}
 126. Cod. Vat. et Ven. Edit., saepe monerent.
 127. Quid. Forte qui.
 129. Ven. Edit., voce requirentes, junctique et amore perenni.
@@ -326,7 +325,7 @@ Ibid. Quodcunque. Ms. quocunque.
 Ibid. Edit. Ven., ad tecta beati.
 
 
-[0383D] {#pl.88.0383d}
+[383D] {#pl.88.383d}
 [In this note, numbers refer to lines.]
 146. Ed. Ven., Pecorali capta.
 160. Ed. Ven., Explicitaque fide; quod tenendum.
@@ -336,13 +335,13 @@ Ibid. Edit. Ven., ad tecta beati.
 193. Ed. Ven., Perfide despiciens.
 
 
-[0384D] {#pl.88.0384d}
+[384D] {#pl.88.384d}
 194. Ed. Ven., Hostis inique tibi, [tibi noxie, te pereunte.
 206. Ed. Ven., Fuitarca salutis.
 215. Reserari. Ms., reserantur.
 
 
-[0385D] {#pl.88.0385d}
+[385D] {#pl.88.385d}
 [In this note, numbers refer to lines.]
 222. Hic Clarus a Sulpicio refertur nobilissimo e genere fuisse, cap. 25 Vitae S. Martini; isque postea sacerdos initiatus omnibus vitutibus in monasterio enituit.
 225. Non longe scilicet a Martini monasterio (ut ibidem narrat Sulpicius) tabernaculum suum, sive cellam Clarus constituerat; quod fere moris erat veteribus monasteriis, ut cellis hac illac dispersis coalescerent; uti legitur in Vita S. Antonii, c. 10, n. 58, erant in monte monasteria, tanquam tabernacula: quod item de aliis Aegypti monasteriis fuisse legitur apud Hier., epistola 108, quae est praef., in translationem regularum SS. Pachomii, Theodori, et Oresiesis.
@@ -351,7 +350,7 @@ Ibid. Edit. Ven., ad tecta beati.
 260. Ed. Ven. in Ven. Edit., manu dissolvi.
 
 
-[0386D] {#pl.88.0386d}
+[386D] {#pl.88.386d}
 264. Ed. Ven., et jam spumat equis.
 272. Cod. Vat. occurrat ovili.
 280. Ed. Ven., Et degenera ardua.
@@ -362,7 +361,7 @@ Ibid. Edit. Ven., ad tecta beati.
 300. Cod. Vat., bella tropaeis.
 
 
-[0387D] {#pl.88.0387d}
+[387D] {#pl.88.387d}
 [In this note, numbers refer to lines.]
 304. Edit. Ven., his sacer.
 309. Edit. Ven. et Cod., Vat., lumine cernas.
@@ -377,7 +376,7 @@ Ibid. Edit. Ven., ad tecta beati.
 345. Cod. Vat., Verbere verbi.
 
 
-[0388D] {#pl.88.0388d}
+[388D] {#pl.88.388d}
 346. Cod. Vat., per aethera lapsus.
 349. In Cod. Vat., Umbriferam . . . imago figuram.
 350. Mss. libri (ait Browerus) sic finiere versum: pedore cruminans. Sacculi quippe genus apud Plautum est crumina; unde cruminare prisci festive traxerunt ad eam corporis partem qua operari naturae solemus. An forte hoc loco cruminare idem valet ac replere, sicuti in crumenam aut sacculum nummi congeruntur? Itaque et Ven. Edit. habet: cellam pedo [F. pedore] replevit.
@@ -386,7 +385,7 @@ Ibid. Edit. Ven., ad tecta beati.
 364. Edit. Ven., pedes de corpore saepe luebat.
 
 
-[0389D] {#pl.88.0389d}
+[389D] {#pl.88.389d}
 [In this note, numbers refer to lines.]
 379. Cod. Vat., rectore superno.
 380. Edit. Ven., locuples et acervis.
@@ -400,7 +399,7 @@ Ibid. Edit. Ven., ad tecta beati.
 413. Cod. Vat., sopora esca, forte sapora, corrupte.
 
 
-[0390D] {#pl.88.0390d}
+[390D] {#pl.88.390d}
 419. Cod. Vat., In Cod. Vat., coelo nunc carnis, nunc tendens; quod placet.
 423. Cod. Vat., Haec sua namque fuit.
 424. Non unquam. Ms., nonnunquam. Non unquam ego reposui. Narrat quippe Sev. Sulp. quod a minimis etiam clericis, cum ipse esset sacerdos injuria laesus, nunquam de ulciscendo cogitabat.
@@ -408,7 +407,7 @@ Ibid. Edit. Ven., ad tecta beati.
 445. Fluctu. Ms. fructu.
 
 
-[0391B] {#pl.88.0391b}
+[391B] {#pl.88.391b}
 [In this note, numbers refer to lines.]
 455. Cod. Vat., Balteus hinc radiat hinc.
 462. Ib., Martyribus rubricat quibus unda
@@ -416,11 +415,11 @@ Ibid. Edit. Ven., ad tecta beati.
 475. Edit. Ven., balbutio fauce, et anhelo.
 
 
-[0392B] {#pl.88.0392b}
+[392B] {#pl.88.392b.2}
 476. Ibid., quod condere certo.
 
 
-[0391D] {#pl.88.0391d}
+[391D] {#pl.88.391d}
 [In this note, numbers refer to lines.]
 4. Edit. Ven., et noctem umbra tenet, viridante.
 12. Fortunatus duobus superioribus libris ea complexus est quae Sulpicius narraverat in lib. de Vita S. Martini: duobus vero sequentibus ea carmine exprimit quae idem Sulpicius in suis Dialogis de virtutibus ejusdem S. Martini edisseruerat.
@@ -428,11 +427,11 @@ Ibid. Edit. Ven., ad tecta beati.
 17. Hic Gallus non alius certe videtur esse quam is qui a Sulpicio discipulus S. Martini appellatur; quique ipsius S. Martini virtutes narrans ac depraedicans inducitur suis in Dialogis ab eodem Sulpicio. Nescio igitur quid in mentem venerit cl. viro Josepho Lirutio, qui in Vita Fortunati Gallum de quo hic mentio fit esse affirmat Paulinum Petricoriensem, quem Fortunatus vocarit Gallum, ut alius a Paulino Nolano esse intelligeretur.
 
 
-[0392D] {#pl.88.0392d}
+[392D] {#pl.88.392d}
 18. Edit. Ven., qua contigit unda tumorem.
 
 
-[0393C] {#pl.88.0393c}
+[393C] {#pl.88.393c}
 [In this note, numbers refer to lines.]
 29. Vestem. Ms., veste.
 33. Scilicet mendicus ille, quem archidiacono induendum jusserat Martinus, in secretarium, siveπαραπέτασμα, ubi, secretus a populo, Martinus consederat, donec ad rem sacram faciendam evocaretur, penetraverat, se nihil ab archidiacono accepisse conquerens.
@@ -443,7 +442,7 @@ Ibid., Archidiacon. Cod. Vat., arse diacon.
 39. Martinus scilicet nudum obtegendum praecipiebat, atque ita se vestiendum esse significabat, quippe qui tunica sibi detracta, qua egenum indueret, illa nudus fuisset relictus. Archidiaconus vero, cum Martini nuditas nulla appareret, quippe qui sedebat, ecquid loqueretur non assequebatur.
 
 
-[0393D] {#pl.88.0393d}
+[393D] {#pl.88.393d}
 41. Non aspiciebat. Cod. Vat., non inspiciebat.
 42. Amphibali. Ms., Amphibole. Amphibalum (quod vocabulum usurpat etiam Sulpicius, dialog. II, cap. 1) erat vestis ex utraque parte villosa: quo vocabulo vel Gregor. Turon. utitur lib. de Glor. Confess., c. 59, narrans de S. Trajano: Si novum, ut assolet, amphibolum induisset cum quo processurus dioecesin circumiret, fimbriae hujus vestimenti a diversis diripiebantur. Quem ad locum subdit cl. Ruinart: Amphibalus, seu birrus, vestis erat villosa quae assutum habebat capitium.
 43. Edit. Ven., angit et ancipitem.
@@ -451,14 +450,14 @@ Ibid., Archidiacon. Cod. Vat., arse diacon.
 45. Edit. Ven., tegmen defer, amice. Porro obolla genus erat tunicae senatoriae, quasi a bulla dictae, quod undique bullis esset conspersa. Prudentius, lib. I adversus Symmachum, scribit: Quin et Olybriaci, generisque, et nominis haeres, Adjectus fastis, palmata insignis abolla, etc. Alii malunt eam fuisse duplicem vestem. Erat etiam obolla vestis militaris et qua utebantur philosophi.
 
 
-[0394C] {#pl.88.0394c}
+[394C] {#pl.88.394c}
 46. Cod. Vat., nec pauper defit.
 47. Succensus. Ms., succensens.
 Ibid. Tegmen. Cod. Vat., Tegimen fert.
 Ibid. Tegmen fert vile minister. Narrat Sulpicius quod archidiaconus, succensens Martino, ad vicinas tabernas accurrit, indeque bigerrigam vestem, brevemque, atque hispidam, quinque comparatam argenteis, rapit, ac defert ad Martinum. Porro bigerrica, seu bigera, ut est in Gloss. Isidori, erat vestis gufa, vel villata; sic appellata (ut subdit Dufres.) a Bigerris, seu Bigerronibus Galliae ad Pyrenaeos celeberrimis populis, quorum Caesar ac Plinius meminerunt: quibus etiamnum in more est: Capas, breves, villosas, et hispidas, ex crassiore lana confectas, adversus aeris intemperiem deferre, ut ait idem Dufresne. Similia fere et Brow., qui et Paulinum citat in epist. 4 ad Ausonium, sic scribentem: Dignaque pellitis habitas deserta Bigerris. Paulinus vero Petric., lib. III, de Vita S. Martini sic exprimit hunc locum: Tum vestem octava solidi vix parte coemptam, Nodosis textam setoso vellere filis, Ante pedes sancti stomachatus projicit ille.
 
 
-[0394D] {#pl.88.0394d}
+[394D] {#pl.88.394d}
 51. Edit. Ven., processit sic summus.
 56. Edit. Ven., Lambens colla, comas, et . . . Narrat Sulpicius quod cum inde Martinus processisset ad aram, inter faciendam rem sacram, globus ignis visus sit de capite illius micare, ita ut in sublime contendens, longius collum, crinesque flamma produceret.
 67. Edit. Ven., Putans, ne pauca petita negares.
@@ -466,7 +465,7 @@ Ibid. Tegmen fert vile minister. Narrat Sulpicius quod archidiaconus, succensens
 Ibid. Evantius. Hic Evantius avunculus suus a Sulpicio fuisse dicitur dial. II c. 3.
 
 
-[0395D] {#pl.88.0395d}
+[395D] {#pl.88.395d}
 [In this note, numbers refer to lines.]
 78. Cod. Vat., nec cunctatus iter.
 80. Edit. Ven., opem misit, dum vita maneret.
@@ -479,7 +478,7 @@ Ibid. Evantius. Hic Evantius avunculus suus a Sulpicio fuisse dicitur dial. II c
 131. Cod. Vat., Caedentem ignobilis.
 
 
-[0396D] {#pl.88.0396d}
+[396D] {#pl.88.396d}
 132. Cod. Vat., Computat alter; invito metro.
 136. Publicus . . . agger. Sulpicius quoque per aggerem publicum iter illud narrat fuisse. Giselinus, in notis ad Sev. Sulpic., suspicatur indicari aggerem illum qui pons longus apud Tacitum nominatur.
 138. Quadrigae. Ms., quadripae.
@@ -488,7 +487,7 @@ Ibid. Evantius. Hic Evantius avunculus suus a Sulpicio fuisse dicitur dial. II c
 153. Carnotus. Cod. Vat., Carnutis. Edit. Ven., Carnotis hic etiam, dum praetereundo veniret. Sulpicius quod hic narratur a Fortunato contigisse dicit cum Martinus oppidum Carnotum peteret, ac confertissimo in vico substitisset.
 
 
-[0397D] {#pl.88.0397d}
+[397D] {#pl.88.397d}
 [In this note, numbers refer to lines.]
 156. Edit. Ven., undique visu.
 163. Edit. Ven., saepius, atque iterans.
@@ -499,19 +498,19 @@ Ibid. Evantius. Hic Evantius avunculus suus a Sulpicio fuisse dicitur dial. II c
 211. Sacrum ad comitatum. Ib. in Ven. ed., Forte ad se sacrum comitatum. Comitatum pro ipsa imperatoris curia usurpari solitum testis est Ammianus, lib. XXVIII, ubi dicit ad principis comitatum Maximinus accitus, etc., et Sulpic., lib. II Dial., c. 6, de hoc ipso facto Martini disserens, eodem fere tempore, inquit, quo episcopus datus est, fuit et necessitas adire comitatum. Comites videlicet appellabantur intimi augusti consiliarii. Sed legesis Dufres. ad hanc vocem in Gloss.
 
 
-[0398D] {#pl.88.0398d}
+[398D] {#pl.88.398d}
 215. Uxor. Ariana haec, uxor Valentiniani senioris. Justina fuit, Arianae factionis patrona et fautrix, de qua, uti scribit Socrates, lib. V, c. 11, et Sozom. l. VII, c. 13, erat τὰ Ἀρειανὼν φρονοῦσα. De eadem plura Eccl. scriptores.
 218. Scilicet, ut de ipso scribit Sulpicius: Cilicio obvolvitur, cinere conspergitur, cibo potuque abstinet orationes diebus noctibusque perpetuat.
 223. Cod. Vat., Quo angelus adsistens.
 
 
-[0399C] {#pl.88.0399c}
+[399C] {#pl.88.399c}
 [In this note, numbers refer to lines.]
 245. Edit. Ven., tanta, majus.
 249. Cod. Vatic., palatia ducit. Maximi pietas laudatur a Sulpic., Dial. II, c. 3, excipiens quibus se admiscuit civilia dissidia.
 
 
-[0399D] {#pl.88.0399d}
+[399D] {#pl.88.399d}
 251. Cod. Vat., Quid sit honor justi.
 259. Edit. Ven., stetit illa immobilis, atque.
 262. Edit. Ven., regina sategit.
@@ -521,7 +520,7 @@ Ibid. Evantius. Hic Evantius avunculus suus a Sulpicio fuisse dicitur dial. II c
 272. Idem, dial. II, cap. 1, aperte declarat duo secretaria in ecclesiis exstrui consuevisse: quae hinc inde ab apside solebant poni. Horum usum nobis ostendit Paulinus epist. 32, in qua scribens ad Severum versiculos mittit, in basilica sancti Felicis, a se constructa, diversis in locis inscriptos: in secretariis vero (subdit) duobus, quae supra dixi circa apsidem esse, hi versus indicant officia singulorum:
 
 
-[0400D] {#pl.88.0400d}
+[400D] {#pl.88.400d}
 A dextra apsidis: Hic locus est veneranda penus, qua conditur, et qua Promitur alma sacri pompa ministerii.
 A sinistra ejusdem: Si quem sancta tenet meditanda in lege voluntas, Hic poterit residens sacris intendere libris.
 273. Edit. Ven., Virgineique chori. Narrat Sulpicius, cap. 8, quod ibi erat: ecclesia celebris religione sanctorum, nec minus gloriosa sacrarum virginum multitudo.
@@ -530,7 +529,7 @@ A sinistra ejusdem: Si quem sancta tenet meditanda in lege voluntas, Hic poterit
 295. Edit. Ven., lupus egens; mendose.
 
 
-[0401D] {#pl.88.0401d}
+[401D] {#pl.88.401d}
 [In this note, numbers refer to lines.]
 302. Edit. Ven., Exagitator iners; quod tenendum.
 304. Edit. Ven. et Cod. Vat., ibat ubique fero.
@@ -540,7 +539,7 @@ A sinistra ejusdem: Si quem sancta tenet meditanda in lege voluntas, Hic poterit
 325. Hoc incendium, quo non arsit Martinus, fusius describit Sulpicius in epistola ad Eusebium presbyterum, quod paucis complector. Cum Martinus ad dioecesim quamdam invisendam, hiberno tempore perrexisset, et clerici eidem lectum in secretario ecclesiae stravissent, multo stramine aggesto; nec non ignem in pavimento ad nocturnum frigus temperandum posuissent, Martinus, cum se mollius quam solebat curbare sensisset, subjectum stramen ejicere coepit ac dispergere; quod cum in proximum ignem decidisset, inde flamma succensa est, qua procul dubio Martinus deflagrasset, nisi ad preces confugisset. Qui cum primo ad ostium accurrisset, ut ex illo incendio se eriperet, diu cum pesulo luctatus, tandiu ignis sensit ardorem, vel cum vestis suae detrimento, donec, in se reversus, Deo supplicare coepit. Tunc vero mediis consedit in flammis, quin vel leviter ab iis laederetur.
 
 
-[0402D] {#pl.88.0402d}
+[402D] {#pl.88.402d}
 Ibid. Ignis. Ms., ignem.
 327. Cod. Vat., vicos circuit almus.
 341. Bestola. Ms., bestiola. Cod. Vat., bistola, edit. Ven., biscola.
@@ -552,7 +551,7 @@ Ibid. Ignis. Ms., ignem.
 384. Edit. Ven., conjugii detinet.
 
 
-[0403D] {#pl.88.0403d}
+[403D] {#pl.88.403d}
 [In this note, numbers refer to lines.]
 386. Edit. Ven., Feno apto.
 387. Edit. Ven., Et radiantior auro.
@@ -564,21 +563,21 @@ Ibid. Edit. Ven., hoc ordine dicens; quod tenendum.
 418. Martinus scilicet navigans: procul a caeteris in remota navis parte solus residebat, ut narrat Sulpic. cap. 15.
 
 
-[0404D] {#pl.88.0404d}
+[404D] {#pl.88.404d}
 422. Cod. Vat., celebrarant ordine. Narrat Sulpicius quod cum Martini discipuli postea rem exquisissent diligenter, et eodem ipso die synodum celebratam, et caetera evenisse omnia sicut a Martino didicerant comperiere.
 428. Cod. Vat., rettulit ut prius.
 433. Edit. Ven., ostia clausa die retinent geminante.
 Ibid. Mercurium. Daemon videlicet Martino sub variis idolorum aspectibus sese ostendebat. Ut enim de eodem scribit Severus Sulpicius, cap. 20 Vitae S. Martini: Frequenter diabolus, dum mille nocendi artibus sanctum virum conabatur illudere, visibilem ei se formis diversissimis ingerebat . . . Nam interdum in Jovis persona, plerumque Mercurii, saepe etiam se Veneris ac Minervae transfiguratum vultibus offerebat.
 
 
-[0405C] {#pl.88.0405c}
+[405C] {#pl.88.405c}
 [In this note, numbers refer to lines.]
 465. Edit., dextrae adjacente hyacintho.
 466. Edit., Quanto zona die.
 467. Edit., cataclysis effora rasis. Ad hunc Fortun. locum Browerus: Verborum haec monstra, ait, quaedam sunt: Vetus liber Treviris: cataclistis. Idem Browerus vult hic a poeta cycladem describi efforatam, e qua cataclisti, certis locis conspicui, eminerent. Citat alium locum Fortunati lib. IV de Vita S. Martini, ubi dicit: Quae manus artificis cataclistica fila rotavit? Dufresne in Gloss. quid cataclistus, sive cataclitus sit, inquirens, censet vestes cataclistas fuisse vestes Phrygio opere confectas: in quibus insertae gemmae, quasiκατακλεισθεῖσαι, includebantur: quod et de calicibus quibus eodem modo gemmae erant inclusae, dicebatur. Hinc Gregorius Tur. lib. de Gl. Confess., c. 63, ait: Verumtamen calicem non comminuit, quia cataclyza in ipso fuerant solidata; qui locus illustratur ex eo quod ait Arnobius junior in conflictu cum Serapione, lib. I, unum diadema video, sed in ipso diademate, cataclyzomatis arte sunt gemmae constructae. Idem Dufresne refert hos versus Fortunati e Codice litteris Longobardicis exarato (qui, ut ipse refert, asservatur in bibliotheca monasterii S. Germani Parisiensis) exscriptos, qui sic habent: Vidisti thalamum sponsi, super omnia pulcri, Compositum gemmis, auroque, ostroque decorum: Quanto zona die lapidum radiabat honore, Cyclades aut quales cataclysis effera (F. effora) rasis: Quae palla ex humeris mixto Chryso Phara beryllis, Quodve monile decus collo radiabat in illo? Porro rason vestis erat monachorum adhuc novitiorum, qui proinde a Graecis ῥασοφόροι nominabantur.
 
 
-[0406D] {#pl.88.0406d}
+[406D] {#pl.88.406d}
 470. Edit. Ven., aptissima vitta.
 471. Alta. Forte, alba.
 Ibid. Edit. Ven., et in auribus aura sigilli.
@@ -589,7 +588,7 @@ Ibid. Edit. Ven., et in auribus aura sigilli.
 518. Huic. Ms., hinc.
 
 
-[0407C] {#pl.88.0407c}
+[407C] {#pl.88.407c}
 [In this note, numbers refer to lines.]
 7. Hic locus respondet iis Sulpicii verbis, Dial. III, cap. 1, Lucescit, o Galle, surgendum est, etc.
 13. Cod. Vat., in trifidis tribus nauta libellis; corrupte.
@@ -597,16 +596,16 @@ Ibid. Edit. Ven., et in auribus aura sigilli.
 31. Narrat Sulpicius quod Martinus, cum adessent episcopi Valentinianus sive Valentinus et Victricius, cessit ipse de loco, ut ii potius puellam sanarent, tanquam se digniores; sed renuentibus his et exorantibus ut ipse puellae mederetur, non cunctatus ultra (utrumque praeclarum, et ostendendo humilitatem, nec differendo pietatem) sperata praestitit.
 
 
-[0407D] {#pl.88.0407d}
+[407D] {#pl.88.407d}
 39. Cod. Vat., tinnile plectrum. Ed. Ven., inutile plectrum. At Browerus: quod mendose, ait, legebatur, inutile plectrum, id optime correxit Sidonii interpres lyra tinnula. Idem Brow. profert locum Alcimi Aviti, quem secutus videtur Fortunatus. Is vero hic est: Flexilis arctatur recavo sic lingua palato, Pressus ut in cameram, pulsantis verbere plectri, Percussus resonet, modulatus in aera, sermo, Porro frixillus (subdit idem) pyrgus, aut pyxis erat, in quam tesserae mittebantur et jaciebantur in abacum: de quibus C. Sollius in Narbone: Hic promens teretes pilas, trochosque, Hic talos crepitantibus fritillis. Hinc Joan. de Janua, ut legitur apud Dufresne: Fritellum, ait, ponitur etiam pro vase perforato, per quod solent projici taxilli, ne fiat ibi fraus. E rumore itaque illo quem edunt tesserae in hunc alveolum conjectae ducta similitudo est ad voces humanas, quae ore funduntur et lingua. Quo in sensu Milo in Vita S. Amandi episcopi: Qui docuit puerum, quis sensus, quaeso, suasit, Hebraico sonitu, ignotos proferre fritillos?
 
 
-[0408D] {#pl.88.0408d}
+[408D] {#pl.88.408d}
 52. De Avitiani feritate et crudelitate deinceps erit sermo.
 63. Syrabracha. Ms., Syrabara; Cod. Vat. et Edit. Ven., nec syra bacca dedit merito virtutis adultum, quod placet. Veteres libri (ait Browerus) Syrobara pro unguenti exotici pretiosi liquoris specie, accipiunt.
 
 
-[0409D] {#pl.88.0409d}
+[409D] {#pl.88.409d}
 [In this note, numbers refer to lines.]
 100. Dies. Forte diem.
 101. Avitianus. Hic Avitianus idem forte fuit qui sub Juliano vicarius Africae fuisse dicitur, ut constat ex Cod. Theod. l. 15, de curs. publ., l. I, de Indul. debitor., et l. 2, de itin. muniendo. Ejus mentionem facit et Ammian. Marcellinus lib. XXVII sub Valentiniano et Valente, quem ex vicario appellat, si modo idem est qui a Sev. Sulpic. comes Avitianus appellatur.
@@ -615,7 +614,7 @@ Ibid. Edit. Ven., et in auribus aura sigilli.
 109. Haec respondent iis quae referuntur a Sev. Sulp., c. 5, Dial. 3, disponens (Avitianus) postera die, attonita civitate, ad opus tam triste procedere, etc. mallem hic legere: Indixitque, nefas! processum, etc.
 
 
-[0410D] {#pl.88.0410d}
+[410D] {#pl.88.410d}
 111. Edit. Ven., jussa tyranni.
 124. Cod. Vat., reserent et claustra.
 139. Cod. Vat., poenas exsolvere.
@@ -623,12 +622,12 @@ Ibid. Edit. Ven., et in auribus aura sigilli.
 154. Cod. Vat., Ipse recedit ab urbe.
 
 
-[0411C] {#pl.88.0411c}
+[411C] {#pl.88.411c}
 [In this note, numbers refer to lines.]
 164. Cod. Vat. Adpropiante sacro; quod tenendum. Refert enim Sulpicius quod clerici tunc intelligebant adventare Martinum, cum daemonum gemitus, quibus energumeni obsessi tenebantur, audiebant: et illud habebant indicium quod Martinus e domo egressus ad basilicam accederet.
 
 
-[0411D] {#pl.88.0411d}
+[411D] {#pl.88.411d}
 165. Cod. Vat., actis versus in altum. Energumeni scilicet aliqui a daemone suspensi in aere tenebantur, capitibus deorsum versis, cum interea rigescerent vestimenta, ne ad caput defluentia quod verecunde tegitur revelarent. Sulpic. c. 6.
 167. Nec. Ms. Ne.
 170. Fateatur. Ms. fatebatur.
@@ -639,18 +638,18 @@ Ibid. Cod. Vat. Hic se testatur Anubem.
 209. Hic versus: mitior atque, etc., deest in Vat. Cod.
 
 
-[0412C] {#pl.88.0412c}
+[412C] {#pl.88.412c}
 210. Ambaciensi. Oppidum istud, vulgo Amboise, jacet ad confluentes Ligeris et Amatissae, etiam nunc celebre, ut refert cl. Ruinart. in notis ad Greg. Tur., lib. II Histor. Franc., cap. 35. Hujusce oppidi mentionem facit Gregor. Tur. loco citato, inquiens: conjunctique (Chlodoveus et Alaricus, rex Gothorum), in insula Ligeris quae erat juxta vicum Ambaciensem territorii urbis Turonicae, etc.
 
 
-[0412D] {#pl.88.0412d}
+[412D] {#pl.88.412d}
 212. Sulpicius ita hanc fabricam describit cap. 9: Politissimis saxis moles turrita surrexerat, quae in conum sublime procedens, superstitionem loci, operis dignitate, servabat.
 216. Edit. Ven., rite ruendum; quod seq. Narrat Sulp. quod Martinus molitionem illam presbytero ejus loci diruendam mandaverat; sed is nihil fuerat exsecutus, causatus nonnisi vi armati militis et publicae multitudinis numero id praestari posse.
 225. Edit. Ven., Fremebunda tui, Martine, precatus.
 229. Edit. Ven., Illico comminuit.
 
 
-[0413D] {#pl.88.0413d}
+[413D] {#pl.88.413d}
 [In this note, numbers refer to lines.]
 236. Idolum scilicet summae columnae impositum stabat.
 346. Edit.Ven., lapsaque disperso.
@@ -664,7 +663,7 @@ Ibid. Cod. Vat., pereunt simulacra metallo.
 286. Edit. Ven., edebatque bonus; quod placet.
 
 
-[0414D] {#pl.88.0414d}
+[414D] {#pl.88.414d}
 288. Monachus scilicet, quem Sulpicius ait doctum fuisse piscari.
 292. Edit. Ven., cui constanter ait.
 298. Edit. Ven., Projicit in fluvio.
@@ -672,7 +671,7 @@ Ibid. Cod. Vat., pereunt simulacra metallo.
 305. Hunc Arborium virum praefectorium nominat supra Fortunatus lib. II de Vita S. Martini. An hic ex eadem familia fuit qua Aemilius Magnus Arborius, Ausonii avunculus, filius Caecilii Argicii Arborii, de quibus exstant carmina scripta ab Ausonio III et IV Parentalium?
 
 
-[0415C] {#pl.88.0415c}
+[415C] {#pl.88.415c}
 [In this note, numbers refer to lines.]
 319. Edit. Ven. et Cod. Vat., justi pia dextera; quod tenendum.
 325. Cataclistica. Ibid., Cataclysa fila. Vide quae diximus supra in notis ad lib. III Vitae S. Martini, pag. 405.
@@ -681,33 +680,33 @@ Ibid. Tum. Edit. Ven., cum.
 340. Sulpicius haec narrat cap. 15: Nec dubium quin sanctorum etiam maximam turbam tempestas ista depopulatura esset, parvo discrimine inter hominum genera. Etenim tum solis oculis judicabatur, cum quis pallore potius aut veste, quam fide, haereticus aestimaretur; et Hist. lib. II: Hic (Ithacius) stultitiae eo usque processerat, ut omnes etiam sanctos viros, quibus aut studium inerat lectionis, aut propositum erat certare jejuniis, tanquam Priscilliani socios aut discipulos in crimen accerseret.
 
 
-[0415D] {#pl.88.0415d}
+[415D] {#pl.88.415d}
 341. Id etiam agebat Martinus, ne haeretici supremo supplicio multarentur: Scilicet (ut ait Baronius ad an. 386, n. 33) in Ecclesia catholica usu receptum est, cum quis expetit a saecularibus magistratibus opem adversus haereticos, ne Ith cianae partis consors, et sectator esse videatur, contestationem illam consulte praemittere; nimirum sic se correptionem expetere incorrigibilium delinquentium, ut tamen citra poenam sanguinis puniantur.
 342. Refert Sulpicius quod Martinus laborabat praecipue pro Narsete comite et Leucadio praeside, quorum ambo Gratiani partium fuerant pertinacioribus studiis . . . . . iram victoris emeriti.
 344. Episcopi Ithacii partibus faventes convenerant Treviris. Cognito Martini ad urbem accessu, adversus illum cum Maximo consilium ineunt, ut, missis officialibus, vetaretur accedere propius, nisi se prius pacem cum episcopis habiturum polliceretur, qui Treviris pro Ithacii causa convenerant. Quos ille deludens, se in Christi pace mansurum asseveravit.
 
 
-[0416C] {#pl.88.0416c}
+[416C] {#pl.88.416c}
 347. Edit. Ven., quo prius.
 352. Imperator videlicet dixerat ad Martinum: Theognistum odio potius, quam causa, fecisse dissidium, eumdemque tamen solum esse qui se a communione interim separavit; a reliquis nihil novatum. Sulpic. cap. 16. Hic Theognistus prius absolverat Ithacium, postea condemnarat. Sulpic. ibid.
 356. Scilicet imperator cum non impetrasset a Martino ut communicaret Ithacianis, jusserat ut percursores mitterentur in eos pro quibus Martinus veniam et liberationem rogaverat.
 361. Edit. Ven. et Cod. Vat., pars fit.
 
 
-[0416D] {#pl.88.0416d}
+[416D] {#pl.88.416d}
 363. Cod. Vat., anxius, angens; quod tenendum. Postero die (inquit Sulpicius) Martinus se inde (Treviris) proripiens, cum revertens in via moestus ingemisceret, se vel ad horam noxiae communioni fuisse permixtum, haud longe a vico, cui nomen est Andethanna, qua vastas solitudines sylvarum secreta patiuntur . . . . . subsedit, etc. Browerus laborat in assignando hujusce vici situ; deducitur vero eo ut credat, Andethannam in Epternaco ponendam, quod apud Suram, ait, inclytum est in Treviris cum vico monasterium, tredecim millibus passuum circiter ab urbe dissitum: facili mutatione (subdit), ut ex Antonnaco factum Andernachum, ita Andethanna in Echterna, ut in proprio idiomate sonat, conversa.
 371. Cod. Vat., nec poteras exire; quod tenendum.
 Ibid. Edit. Ven., nisi jussa facesses; quod tenendum.
 
 
-[0417C] {#pl.88.0417c}
+[417C] {#pl.88.417c}
 [In this note, numbers refer to lines.]
 376. Edit. Ven., te deinde redisce, magister; quod placet.
 380. diro ulcere. Ms., de vulnere.
 385. Martinus post id temporis sexdecim vixit annos, ac nullam postea synodum adiit, ab omnibus conventibus episcoporum se removit. Sulpic. cap. 15.
 
 
-[0417D] {#pl.88.0417d}
+[417D] {#pl.88.417d}
 388. Pseudophorum, seu pseudothyrum Ammianus l. XXIV, c. 4, latentem portam appellat, id est, januam, latentem a parte aedium posteriore; quo sensu Horatius ait, scribens ad Torquatum, ep. 5, lib. 1. Atria servantem postico falle clientem. Vide Dufr. in Gloss. ad hanc vocem.
 391. Ven. Edit., Ante monasterii, quam; quod tenendum.
 404. Edit. Ven. et Cod. Vat., Denique cum quidam Tyrrhenum.
@@ -715,7 +714,7 @@ Ibid. Edit. Ven., nisi jussa facesses; quod tenendum.
 408. Ceruchi pro antennis usurpantur, uti notat Sirmondus in notis ad carm. 7, l. I M. Felicis Ennodii. Ita, ut idem ait, Lucanus, Flaccus, Apuleius ceruchos accipiunt pro antennis, quasi cornigeris: κεροῦχος quippe corniger sonat. Unde antennae κεραῖαι appellantur. Quod magis explicans seq. versu Fortunatus inquit: Levis et antennae coeuntia cornua frendent. Quanquam Isidorus in Gloss. ceruchos, sive cerachos, navium funes interpretatur. An quod hi antennas, id est κεραίας ἔχωσι, seu nexi teneant? M. Ennodius loco supra citato: Lintea nam summis dum crispant nexa ceruchis, etc.
 
 
-[0418D] {#pl.88.0418d}
+[418D] {#pl.88.418d}
 409. Levis. Ms., Lenis.
 422. Ven. edit. et Cod. Vat., data vela secundis.
 426. Lycontius. Hic Lycontius ex vicariis, seu qui jam vicarii munere fuerat perfunctus, nominatur a Sulpicio c. 18.
@@ -724,7 +723,7 @@ Ibid. Perdunt. Ms., produnt.
 443. Martinus scilicet divinitus admonitus fuerat, Lycontii domum divino judicio ac manu clade illa fuisse vexatam, sive ut verbis utar Sulpicii, spiritu sentiebat, domum illam divino numine verberari.
 
 
-[0419D] {#pl.88.0419d}
+[419D] {#pl.88.419d}
 [In this note, numbers refer to lines.]
 448. Edit. Ven., per tempora mille precatus.
 458. Sulpicius refert quod Lycontius centum argenti libras obtulit.
@@ -734,13 +733,13 @@ Ibid. Perdunt. Ms., produnt.
 519. Quod. Ms., quid.
 
 
-[0420D] {#pl.88.0420d}
+[420D] {#pl.88.420d}
 Ibid. Quod et obstet. Ed. Ven., quod obstat.
 522. Cod. Vat., sedilia ligni.
 523. Cod. Vat. Prospicit hinc larvas; quod tenendum.
 
 
-[0421D] {#pl.88.0421d}
+[421D] {#pl.88.421d}
 [In this note, numbers refer to lines.]
 528. Brictio. Hic Brictio a S. Martino educatus in Monasterio a puero, et postea sacerdos factus cum sibi compararet equos, et pueros, et puellas elegantiores, graviter propterea a S. Martino objurgabatur. Is ergo quodam die venit ad Martinum plenus furoris et insaniae, atque illum probris et maledictis petens, parum abfuit quin et manus eidem injiceret: se jactans eodem sanctiorem esse, quippe qui a puero vixisset in monasterio, nec, uti Martinus, militiae sordibus juvenis obsolevisset, nec senex visis et fabulis anilibus distineretur. Vide Sulpic. Dialog. l. III, c. 20.
 535. Cod. Vat., intolerabiliter; quod placet.
@@ -748,7 +747,7 @@ Ibid. Quod et obstet. Ed. Ven., quod obstat.
 537. Edit. Ven., levitate rebellem.
 
 
-[0422D] {#pl.88.0422d}
+[422D] {#pl.88.422d}
 538. Edit. Ven. Pede juncto.
 543. Edit. Ven., Quid humilem, placidum tam.
 546. Cod. Vat., dirus erat graviter qui.
@@ -762,7 +761,7 @@ Ibid. Quod et obstet. Ed. Ven., quod obstat.
 621. Cod. Vat., trepido verecunde; quod sequendum
 
 
-[0423B] {#pl.88.0423b}
+[423B] {#pl.88.423b}
 [In this note, numbers refer to lines.]
 632. Cod. Vat., Facit hic sua rura.
 635. Edit. Ven., si tamen, urgeres, Cod. Vat., si tamen urgueris.
@@ -771,37 +770,37 @@ Ibid. Quod et obstet. Ed. Ven., quod obstat.
 639. S. Medardus, Noviomi episc., sepultus fuerat Suessione, ibique basilica in ejus memoriam incoepta a Chlotario, perfecta est a Sigiberto; de qua videsis c. 20, l. II.
 
 
-[0423C] {#pl.88.0423c}
+[423C] {#pl.88.423c}
 642. Augustam. De Augusta agit Valserus Rerum August. l. I sub finem: cujus inter caetera haec verba sunt: Locus in latissima planitie clementer editus prope Vindonis et Lyci confluvium, Danubio ad commoditates vicinus, nec expositus nimia propinquitate ad pericula Germanicarum incursionum, Vindeliciae meditullio, nomen Augustae inditum, Vindelicorum cognomen additum, differentia aliarum urbium, quae eodem nomine appellatae, etc. Vide Cluv. in Ger. Ant. Vindeliciae et Norici cap. 4, ubi plura disserit de Augusta, et citatum Valseri testimonium expendit.
 Ibid. Vindo. Cod Vatic., quam Virdo et Licca fluentant. Paul. Diac. item Virdo nominat, describens iter Fort. in Galliam l. II Hist. Long., c. 13.
 643. Afrae. Edit. Ven., virginis Afrae.
 645. Breonum. Ibid., Qua vicina sedent Breorum; corrupte. Legesis quae diximus in notis ad c. 1 l. I. Oper. Fortun.
 
 
-[0423D] {#pl.88.0423d}
+[423D] {#pl.88.423d}
 647. Valentini. Browerus hunc esse illum interpretatur qui S. Severino, Noricorum apostolo, coaevus ab Aegippio scribitur, ex abbate lectus episcopus Raetiarum, puta Batavis. Unde pulsus, in Alpibus postea sancte vixit: in castro Magiensi vel Maiis VII idus Januar. depositus. Ejus Vita exstat apud Surium tom. IV, quam vide ad diem 4 Aug.
 648. Birrus amnis (ait Cluv. Italiae antiquae lib. I, cap. 20) , nunc Aicha, in Aisacum apud vicum Pyrhach confluens, etc. Paulus Diac. hujusce fluvii mentionem facit Hist. Longobar. l. II, c. 13.
 650. Edit. Ven., superbit Aminthus. Cod. Vat., Avuntus. Cluverius corrigit Aguntus. Porro Aguntus (subdit Brow.) eo flexu jacet quo Lugdunus, Toletus et Mediolanus, oppidum in Noricis, Plinio, Ptolomaeo, Antonino celebratum; cujus et Paul. Diac. mentionem facit in Hist. Lang. Cluverius in Germ. Antiq. Vindelici et Norici c. 4, haec ait: Inde ab oppido Lientz, quod Antonino est Loncium, XXII millia in occidentem solis Hiberni versus progredienti, conspicitur oppidum Doblach, quod Plinii, Ptolomaei atque Antonini interpretor Aguntum.
 
 
-[0424B] {#pl.88.0424b}
+[424B] {#pl.88.424b}
 651. Julia. Vide quae adnotavimus ad c. 1 l. I.
 653. Foro Juli. Forum Julii Romanorum colonia fuit, hodie vulgo Cividad, sive Cividal del Friuli: quod vocabulum corrupte idem sonat ac Civitatem fori Julii. Cujus nominis originem et causam afferens Paul. Diac., l. II, cap. 14, hujus Venetiae, inquit, Aquileia civitas exstitit caput, pro qua nunc Forum Julii, ita dictum quod Julius Caesar negotiationis forum ibi statuerat, habetur.
 
 
-[0424C] {#pl.88.0424c}
+[424C] {#pl.88.424c}
 Ibid. Cod. Vat., Domine principis; corrupte. In Ven. edit. posthac alii desunt versus, alii corruptissime leguntur.
 654. Per rupes, Osope, tuas. Vulgo, mendosissime, per rupes, gelidisque tuas. Osopum, sive Osopium, castellum est ad fluvium Tiliamentum, haud procul a Ventionis vico, in Venet., et Austriae Carinthiaeque finibus.
 Ibid. Labitur. Cod. Vat., lambitur; quod tenendum.
 655. Reunia Tiliamenti. Ex Cluverio sic correximus corruptissima vocabula Reunatilia montis. Cui correctioni vel Cod. Vat. addit auctoritatem, qui legit Reunia Teliamentis. Veneta quoque editio accedit prope, habens: Renuta Teliamentis. Porro Reunia, ex eodem Cluverio, est oppidum, sive castellum, quod vulgo Ragonia vocatur in Tilavempti sinistra ripa, cujus meminit Paulus l. IV, c. 38, et l. VI, c. 3. Leander in Fori Julii Descript. ita loquitur de Reunia referente Brow.: Oppidum est Rheuna Tiliamento impositum ea parte qua mons imminens, et collis Princianus amnem stringunt, nomenque hoc loci lingua Celtica vadum significabat.
 
 
-[0424D] {#pl.88.0424d}
+[424D] {#pl.88.424d}
 658. Cod. Vat., si forte accesseris; quod tenendum.
 659. Cantianos. Canitus, Cantianus, Cantianilla martyres qui cum essent ex illustri Aniciorum progenie Aquilejae, sub Diocletiano et Maximiano impp., capite plexi sunt, ut habet ad diem XXI Maii Caesar card. Baronius. Eorum acta feruntur sub Ambrosii nomine. De his et cl. Ruin. in praef. ad Acta sincera Martyr n. 22.
 
 
-[0425C] {#pl.88.0425c}
+[425C] {#pl.88.425c}
 [In this note, numbers refer to lines.]
 661. Paulum. Vide quae de Paulo pontifice Aquil. diximus in Vita Fortun., n. 15.
 666. Felicem. Lege quae de Felice diximus, ib. n. 24.
@@ -810,11 +809,11 @@ Ibid. Labitur. Cod. Vat., lambitur; quod tenendum.
 677. Retenone. Ms., Retinone. Retenonis fluvii situm inquirit Cluverius l. I Italiae Antiquae, c. 18, ac opinatur ex narratione Aeliani Hist. anim l. XIV, c. 8, antiquum illum Eretenum esse amnem qui Vicentiam inter ac Roveretum, paribus hinc inde intervallis, exoriens, vulgari appellatione, il Lagno, sive la Lagna, nominatur; qui a quatuor haud amplius millibus passuum (ait) Vicentiam praeterfluens, Montaniana, oppido abluto, duosque lacus transgressus, apud Anguillariam tandem oppidum, in Athesim confluit.
 
 
-[0425D] {#pl.88.0425d}
+[425D] {#pl.88.425d}
 678. Idem Cluverius vult ita esse legendum hunc Fortunati locum: Si Patavina tibi pateat via, pergis ad urbem. Hinc tibi Brinta fluens, iter est, Retenusque secundus, Ingrediens Athesim; Padus excipit inde Phaselo: Mobilis unde tibi rapitur ratis amne citato. Quis enim crederet, inquit, Padum ingredi Athesim? --Idem Cluverius narrat, eos qui scripsere Retenone secundo existimasse hunc amnem de quo hic Fortun. esse fluvium Renonem, qui in ipsa urbe Vicentia, in Meduacum minorem, qui vulgo nunc il Bachiglione dicitur, transit. Verum non mihi haec opinio improbanda videtur, cum Meduacus minor, in quem Reno influit, ex testimonio Cluverii et ut ipsi novimus, ad Patavium sese Brintae admisceat, et cum ipsa in Adriaticum sinum se evolvat, ut proinde recte dixerit Fortun.: Hic tibi Brinta fluens, etc. Quod vero subditur: ingrediens Athesim, etc., malim ita dictum accipere ac si diceretur: ingrederis Athesim; ut non de fluvio Pado sermo sit, qui Athesim ingrediatur, sed ad libellum omnis dirigatur oratio. Et vero Fortunatus in oratione struenda licentior aliquando fuisse deprehenditur quam non solum metri, sed nec grammaticae leges ferre videantur. Ita idem Fortunatus sic loquitur l. IV, c. 14. Nam quotiens monachus peccati est vulnere fixus, Missus ad artificem, certa medela fuit. et in carm. de Virgin., pag. 268, ad illum versum: Hanc Deus ingrediens, etc., pari modo construitur oratio.
 
 
-[0426D] {#pl.88.0426d}
+[426D] {#pl.88.426d}
 683. Pauli sub. Cod. Vatic., parili sub.
 686. Et pete. Ms., expete.
 695. Fenestris. Ms., fenestrae.

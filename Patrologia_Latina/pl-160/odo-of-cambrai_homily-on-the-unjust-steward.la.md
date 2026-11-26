@@ -1,17 +1,17 @@
 ---
-id: pl.160.7171
-sigla: pl.160.homily-on-the-unjust-steward
+id: pl.160.7171.la
+work: pl.160.7171
 title: "Homily on the Unjust Steward"
-work: "Homily on the Unjust Steward"
 creator: "Odo of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1126B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7171.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Homily on the Unjust Steward
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Odo of Cambrai  
 **Series**: PL 160  
 **Columns**: 160–1126B  
-
 [160] {#pl.160.160}
 Homilia de villico iniquitatis
 HOMILIA DE VILLICO INIQUITATISIN ILLUD LUCAE, CAP. XVI: Homo quidam erat dives qui habebat villicum, etc.

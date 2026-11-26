@@ -1,17 +1,17 @@
 ---
-id: pl.139.3634
-sigla: pl.139.a-second-notice-on-pope-benedict-viii
+id: pl.139.3634.la
+work: pl.139.3634
 title: "A second notice on Pope Benedict VIII"
-work: "A second notice on Pope Benedict VIII"
 creator: "Charles Cocquelinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1579A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3634.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # A second notice on Pope Benedict VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Charles Cocquelinus  
 **Series**: PL 139  
 **Columns**: 139–1579A  
-
 [139] {#pl.139.139}
 Notitia altera
 NOTITIA ALTERA.(COCQUELINES, Bullarum, privileg. ampliss. Collect. I, 317).

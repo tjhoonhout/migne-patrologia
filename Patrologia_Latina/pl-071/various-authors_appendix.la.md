@@ -1,17 +1,17 @@
 ---
-id: pl.071.2473
-sigla: pl.71.appendix
+id: pl.071.2473.la
+work: pl.071.2473
 title: "Appendix"
-work: "Appendix"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2473.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Various authors  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Appendix
 APPENDIX AD OPERA SANCTI GREGORII TURONENSIS, COMPLECTENS ANTIQUA MONUMENTA QUAE AB EO LAUDANTUR, AUT EJUS OPERA ILLUSTRANT.
@@ -714,5 +713,5 @@ Ex placito sub Pippino rege.
 Pippinus rex, etc. Anno octavo regni nostri [Id est, an. 759) . . . . . venientes Agentes sancti Dionisio, et Follerado abbate . . . intendebant et ostendebant praeceptum Dagoberti regis, qualiter ipsum mercatum stabilisset, in ipso pago, et postea ipsum cum omnes teloneos ad partem sancti Dionysii delegasset ac firmasset. Et ipse domnus rex Pippinus adfirmabat quod semper a sua infantia ipsos teloneos partibus sancti Dionisii habere et colligere vidisset, etc.
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Hanc appendicem ex integro recudere non sumus veriti, etsi nonnulla in aliis Patrologiae locis edita jam vel edenda contineat. Lectori enim gratissimum fore duximus, si uno tenore suo oculos haberet Gregorii opera necessariumque eorum supplementum.[EDIT.] Vid. lib. I de Gloria martyrum c. 38, in fine.[ EDIT.] Vide lib. I de Gloria martyrum, cap. 39, not. h col. 74.[ ED.] Forsan, Antiquitus. Vide lib. X Hist. Franc. cap. 31, in fine num 6, col. 567. [ED.] Vidimus nuper in bibliotheca cathedralis ecclesiae Turonensis codicem litteris Saxonicis ante annos mille scriptum, quem occasione, ut conjicere licet, hujus loci aiunt manu sancti Hilarii exaratum fuisse. At tantae antiquitatis non esse praeter characteris formam probat inscriptio codici praefixa, quae codicis tempus videtur designare. In ea quippe laudatur sancti Innocentii ex Thebaeorum legione martyris inventio, quae, ut ex Surio ad diem 22 Septembris patet, contigit tempore Protasii Octodurensis seu Sedunensis episcopi, qui concilio Cabilonensi anno circiter 650 interfuit. Quin et in Codicis fine scriptor nomen suum prodit. Sic habet prima inscriptio litteris majusculis exarata: Deus, innocentiae verus amator, longe post passionem sacratissimae legionis Innosensii, undas Rodani fluminis famulante, revelavit martyris Innosentii inclyta membra. In fine autem: Ego Holaindus, mihi Trinitas misereator, amen. Precor vos omnes Christiani, ut pro me communionem Domini diprecemini peccatur, etc. Ex hoc autem Codice patet Protasium Sedunensem, Domitianum Genavensem et Gratum Augustanum, qui sancti Innocenti inventioni interfuisse memorantur, in vulgatis harum sedium catalogis extra suum ordinem locatos esse. Hodieque superest haec ecclesia Ambaciensis ( Amboise ) sancto Dionysio sacra, cum parochiali titulo et prioratu, monasterio sancti Juliani Turonensis subjecta. Vide Greg. Vit. Patr. cap. 3, in fine. [ED.] Id est, Persiae. Mediolanum. Euphrates ex Eden paradiso fluit. Vide sancti Gregorii Historiam Francorum lib. II, cap. 30. [ED.] Vide ibid., cap. 31. [ED.] Vide ibid., cap. 34, col. 230, not. h. [ ED.] Vide sancti Gregorii Historiam Francorum, lib. II, cap. 32. [ED.] Vide sancti Gregorii Historiam Francorum, lib. II., cap. 31., in fine.[ ED.] Ibid., cap. 37. [ED.] Ibid., [ED.] Ibid., lib. VI, cap. 31, not. c col. 397. [ED.] Vide sancti Gregorii Historiam Francorum, lib. IV, cap. 20. [ED.] Ibid., lib. VII, cap. 23. Vide sancti Gregorii Historiam Francorum, lib. III, cap. 25, notamque f col. 261.[ ED.] Vide sancti Gregorii lib. de Vitis Patrum, cap. 17, in fine, notamque e col. 1080. [ED.] Vide sancti Gregorii lib. IV Hist. Franc., c. 3. [ED.] Galland., ipse imperator suis. [ ED.] Gallandus legit interrogative: Quomodo . . . . denuntiant? [ ED.] Gallandus uno tenore legit, reliquias eorum furtim tollunt. [ED] Galland., perducat ut ibidem. [ED.] Galland., illnminari. [ED.] Vide S. Gregorii Hist. Franc. lib. VII, cap. 17. [ED] Vide lib. de Gloria martyr. cap. 14, notamque d col. 719. [ED.] Vide lib. X Hist. Franc. cap. 2, not. a col. 531.[ ED.] Vide ibid. [ED.] Vide Fredegarii Curonicum, cap. 42, notamque f col. 633. [ED.] Vide lib. de Gloria martyr., cap. 75, notamque f col 771. [ED.] Vide lib. I de Gloria martyr. cap. 86, notamque a col. 781. [ED.] Vide lib. de Miraculis sancti Martini, lib. IV cap. 32. [ED.] Vide Fredegarii Scholastici Chronicum, cap. 79, notamque f, col. 656; item lib. de Gloria martyr, cap. 72, notamque h, col. 768. [EDIT.]

@@ -1,17 +1,17 @@
 ---
-id: pl.042.2785
-sigla: pl.42.on-the-nature-of-the-good
+id: pl.042.2785.la
+work: pl.042.2785
 title: "On the Nature of the Good"
-work: "On the Nature of the Good"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2785.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # On the Nature of the Good
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 De natura boni
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE NATURA BONI CONTRA MANICHAEOS Liber unus.
@@ -31,14 +30,14 @@ Deus summum bonum et incommutabile, a quo caetera omnia bona spiritualia et corp
 ### CAPUT II.
 
 
-[0552] {#pl.42.0552}
+[552] {#pl.42.552}
 CAPUT II.
 Quomodo id possit ad corrigendos Manichaeos sufficere. Propter eos autem, qui cum intelligere non possunt omnem naturam, id est, omnem spiritum et omne corpus naturaliter bonum esse, moventur spiritus iniquitate et corporis mortalitate, et ob hoc aliam naturam maligni spiritus et mortalis corporis, quam Deus non fecerit, conantur inducere: sic arbitramur ad eorum intellectum, quod dicimus posse perduci. Fatentur enim omne bonum non esse posse, nisi a summo et vero Deo: quod et verum est, et ad eos corrigendos, si velint advertere, sufficit.
 
 ### CAPUT III.
 
 
-[0553] {#pl.42.0553}
+[553] {#pl.42.553}
 CAPUT III.
 Modus, species et ordo generalia bona in rebus a Deo factis. Nos enim catholici Christiani Deum colimus, a quo omnia bona sunt, seu magna seu parva; a quo est omnis modus, seu magnus seu parvus; a quo omnis species, seu magna seu parva; a quo omnis ordo, seu magnus seu parvus. Omnia enim quanto magis moderata, speciosa, ordinata sunt, tanto magis utique bona sunt: quanto autem minus moderata, minus speciosa, minus ordinata sunt, minus bona sunt. Haec itaque tria, modus, species et ordo, ut de innumerabilibus taceam, quae ad ista tria pertinere monstrantur; haec ergo tria, modus, species, ordo, tanquam generalia bona sunt in rebus a Deo factis, sive in spiritu, sive in corpore. Deus itaque supra omnem creaturae modum est, supra omnem speciem, supra omnem ordinem: nec spatiis locorum supra est, sed ineffabili et singulari potentia, a quo omnis modus, omnis species, omnis ordo. Haec tria ubi magna sunt, magna bona sunt: ubi parva sunt, parva bona sunt: ubi nulla sunt, nullum bonum est. Et rursus ubi haec tria magna sunt, magnae naturae sunt: ubi parva sunt, parvae naturae sunt: ubi nulla sunt, nulla natura est. Omnis ergo natura bona est.
 
@@ -57,7 +56,7 @@ Naturam quae corrumpi non potest, summum bonum; quae potest, aliquod bonum esse.
 ### CAPUT VII.
 
 
-[0554] {#pl.42.0554}
+[554] {#pl.42.554}
 CAPUT VII.
 Rationalium spirituum corruptio alia voluntaria, alia poenalis. Creaturis autem praestantissimis, hoc est, rationalibus spiritibus, hoc praestitit Deus, ut si nolint, corrumpi non possint; id est, si obedientiam conservaverint sub Domino Deo suo, ac sic incorruptibili pulchritudini ejus adhaeserint: si autem obedientiam conservare noluerint, quoniam volentes corrumpuntur in peccatis, nolentes corrumpantur in poenis. Tale quippe bonum est Deus, ut nemini eum deserenti bene sit: et in rebus a Deo factis tam magnum bonum est natura rationalis, ut nullum sit bonum quo beata sit nisi Deus. Peccantes igitur in suppliciis ordinantur: quae ordinatio quia eorum naturae non competit, ideo poena est; sed quia culpae competit, ideo justitia est.
 
@@ -76,7 +75,7 @@ Naturae corruptibiles, quia ex nihilo factae. Omnes igitur naturae corruptibiles
 ### CAPUT XI.
 
 
-[0555] {#pl.42.0555}
+[555] {#pl.42.555}
 CAPUT XI.
 Noceri nec Deo potest, nec alii naturae nisi ipso permittente. Quapropter nec naturae Dei noceri omnino potest, nec alicui naturae sub Deo noceri injuste potest: quia et cum peccando injuste aliqui nocent, voluntas injusta eis imputatur; potestas autem qua nocere permittuntur, non est nisi a Deo, qui et ipsis nescientibus novit quid illi pati debeant, quibus eos nocere permittit.
 
@@ -99,7 +98,7 @@ In simiae corpore pulchritudinis bonum inesse, licet minus. Sed ut quod dicimus 
 ### CAPUT XVI.
 
 
-[0556] {#pl.42.0556}
+[556] {#pl.42.556}
 CAPUT XVI.
 Privationes in rebus decenter a Deo ordinatae. Quae tamen etiam privationes rerum sic ordinantur in universitate naturae, ut sapienter considerantibus non indecenter vices suas habeant. Nam et Deus certa loca et tempora non illuminando, tenebras fecit tam decenter quam dies. Si enim nos continendo vocem, decenter interponimus in loquendo silentium; quanto magis ille quarumdam rerum privationes decenter facit, sicut rerum omnium perfectus artifex? Unde et in hymno trium puerorum, etiam lux et tenebrae laudant Deum (Dan. III, 72) ; id est, ejus laudem in bene considerantium cordibus pariunt.
 
@@ -114,7 +113,7 @@ Hylen, quae rerum informis materies antiquis dicebatur, non esse malum. Neque en
 ### CAPUT XIX.
 
 
-[0557] {#pl.42.0557}
+[557] {#pl.42.557}
 CAPUT XIX.
 Esse vere, proprium Dei. Magnifice igitur et divine Deus noster famulo suo dixit, Ego sum qui sum; et, Dices filiis Israel, Qui est misit me ad vos (Exod. III, 14) . Vere enim ipse est, quia incommutabilis est. Omnis enim mutatio facit non esse quod erat: vere ergo ille est, qui incommutabilis est; caetera quae ab illo facta sunt, ab illo pro suo modo esse acceperunt. Ei ergo qui summe est, non potest esse contrarium nisi quod non est: ac per hoc sicut ab illo est omne quod bonum est, sic ab illo est omne quod naturaliter est 7 ; quoniam omne quod naturaliter est, bonum est. Omnis itaque natura bona est, et omne bonum a Deo est: omnis ergo natura a Deo est.
 
@@ -129,7 +128,7 @@ Modica a modo dicta. Ideo quippe et parva atque exigua jam communi loquendi usu 
 ### CAPUT XXII.
 
 
-[0558] {#pl.42.0558}
+[558] {#pl.42.558}
 CAPUT XXII.
 Modus an aliqua ratione Deo ipsi conveniat. Deus autem nec modum habere dicendus est, ne finis ejus dici putetur. Nec ideo tamen immoderatus est, a quo modus omnibus tribuitur rebus, ut aliquo modo esse possint. Nec rursus moderatum oportet dici Deum, tanquam ab aliquo modum acceperit. Si autem dicamus eum summum modum, forte aliquid dicimus; si tamen in eo quod dicimus summum modum, intelligamus summum bonum. Omnis enim modus in quantum modus est, bonus est: unde omnia moderata, modesta, modificata, dici sine laude non possunt; quanquam sub alio intellectu modum pro fine ponamus, et nullum modum dicamus, ubi nullus est finis: quod aliquando cum laude dicitur, sicut dictum est, Et regni ejus non erit finis (Luc. I, 33) . Posset enim dici etiam, Non erit modus, ut modus pro fine dictus intelligeretur: nam qui nullo modo regnat, non utique regnat.
 
@@ -144,7 +143,7 @@ Testimoniis Scripturae probatur Deum esse incommutabilem. Filium Dei esse genitu
 ### CAPUT XXV.
 
 
-[0559] {#pl.42.0559}
+[559] {#pl.42.559}
 CAPUT XXV.
 Illud Evangelii, Sine ipso factum est nihil, male intellectum a nonnullis. Neque enim audienda sunt deliramenta hominum, qui nihil hoc loco aliquid intelligendum putant, et ad hujusmodi vanitatem propterea putant cogi posse aliquem, quia ipsum nihil in fine sententiae positum est. Ergo, inquiunt, factum est; et ideo quia factum est, ipsum nihil aliquid est. Sensum enim perdiderunt studio contradicendi, nec intelligunt nihil interesse utrum dicatur, Sine illo factum est nihil; an, Sine illo nihil factum est: quia et si illo ordine diceretur, Sine illo nihil factum est; possent nihilominus dicere, ipsum nihil aliquid esse, quia factum est. Quod enim revera est aliquid, quid interest utrum ita dicatur, Sine illo facta est domus; an, Sine illo domus est facta: dum intelligatur aliquid sine illo factum, quod aliquid domus est? Ita quia dictum est, Sine illo factum est nihil; quoniam nihil utique non est aliquid, quando vere et proprie dicitur: sive dicatur, Sine illo factum est nihil; sive, Sine illo nihil factum est, vel, nihil est factum; nihil interest. Quis autem velit loqui cum hominibus, qui hoc ipsum quod dixi, Nihil interest, possunt dicere, Ergo interest aliquid, quia ipsum nihil aliquid est? Hi autem qui sanum habent cerebrum, rem manifestissimam vident, hoc idem intelligi cum dixi, Nihil interest, quod intelligeretur si dicerem, Interest nihil. At isti si alicui dicant, Quid fecisti? et ille respondeat, nihil se fecisse: consequens est ut ei calumnientur dicentes, Fecisti ergo aliquid, quia nihil fecisti; ipsum enim nihil aliquid est. Habent autem et ipsum Dominum in fine sententiae ponentem hoc verbum, ubi ait: Et in occulto locutus sum nihil (Id. XVIII, 20) . Ergo legant, et taceant.
 
@@ -155,7 +154,7 @@ Creaturas ex nihilo factas esse. Quia ergo Deus omnia quae non de se genuit, sed
 ### CAPUT XXVII.
 
 
-[0560] {#pl.42.0560}
+[560] {#pl.42.560}
 CAPUT XXVII.
 Ex ipso et De ipso non idem significare. Ex ipso autem non hoc significat, quod De ipso. Quod enim de ipso est, potest dici ex ipso: non autem omne quod ex ipso est, recte dicitur de ipso. Ex ipso enim coelum et terra, quia ipse fecit ea: non autem de ipso, quia non de substantia sua. Sicut aliquis homo si gignat filium, et faciat domum, ex ipso filius, ex ipso domus: sed filius de ipso, domus de terra et ligno. Sed hoc quia homo est, qui non potest aliquid etiam de nihilo facere: Deus autem ex quo omnia, per quem omnia, in quo omnia, non opus habebat aliqua materia, quam ipse non fecerat, adjuvari omnipotentiam suam.
 
@@ -174,7 +173,7 @@ Bona etiam minima et terrena esse a Deo. Quia vero et minima bona, hoc est, terr
 ### CAPUT XXXI.
 
 
-[0561] {#pl.42.0561}
+[561] {#pl.42.561}
 CAPUT XXXI.
 Punire ac donare peccata peraeque ad Deum pertinere. Item quia cuique culpae qualis et quanta debeatur poena, divini judicii est, non humani, sic scriptum est: O altitudo divitiarum sapientiae et scientiae Dei! quam inscrutabilia sunt judicia ejus, et investigabiles viae ejus (Rom. XI, 33) ! Item quia bonitate Dei donantur peccata conversis, hoc ipsum quod Christus missus est, satis ostendit; qui non in sua natura qua Deus est, sed in nostra quam de femina assumpsit, pro nobis mortuus est: quam Dei bonitatem circa nos et dilectionem sic praedicat Apostolus: Commendat, inquit, suam charitatem Deus in nobis, quoniam cum adhuc peccatores essemus, Christus pro nobis mortuus est: multo magis nunc justificati in sanguine ipsius, salvi erimus ab ira per ipsum. Si enim, cum inimici essemus, reconciliati sumus Deo per mortem Filii ejus; multo magis reconciliati, salvi erimus in vita ipsius (Id. V, 8-10) . Quia vero etiam cum peccatoribus poena debita redditur, non est iniquitas apud Deum, sic dicit: Quid dicemus? Numquid iniquus Deus, qui infert iram (Id. III, 5) ? Uno autem loco et bonitatem et severitatem ab illo esse breviter admonuit, dicens: Vides ergo bonitatem et severitatem Dei: in eos quidem qui ceciderunt, severitatem; in te autem bonitatem, si permanseris in bonitate (Id. XI, 22) .
 
@@ -189,7 +188,7 @@ Angelos malos non a Deo, sed peccando factos esse malos. Quia vero et ipsi mali 
 ### CAPUT XXXIV.
 
 
-[0562] {#pl.42.0562}
+[562] {#pl.42.562}
 CAPUT XXXIV.
 Peccatum non est malae naturae appetitio, sed melioris desertio. Item quia peccatum vel iniquitas non est appetitio naturarum malarum, sed desertio meliorum; sic in Scripturis invenitur scriptum, Omnis creatura Dei bona est (I Tim. IV, 4) : ac per hoc et omne lignum quod in paradiso Deus plantavit, utique bonum est. Non ergo malam naturam homo appetivit, cum arborem vetitam tetigit: sed id quod melius erat deserendo, factum malum ipse commisit. Melior quippe Creator, quam ulla creatura quam condidit: cujus imperium non erat deserendum, ut tangeretur prohibitum, quamvis bonum; quoniam deserto meliore, bonum creaturae appetebatur, quod contra Creatoris imperium tangebatur. Non itaque Deus arborem malam in paradiso plantaverat; sed ipse erat melior, qui eam tangi prohibebat.
 
@@ -204,7 +203,7 @@ Nulla creatura Dei mala, sed ea male uti est malum. Nam quis ita desipiat, ut De
 ### CAPUT XXXVII.
 
 
-[0563] {#pl.42.0563}
+[563] {#pl.42.563}
 CAPUT XXXVII.
 Malis peccantium Deus bene utitur. Proinde si custodiant omnes naturae modum, et speciem, et ordinem proprium, nullum erit malum: si autem his bonis quisque male uti voluerit, nec sic vincit voluntatem Dei, qui etiam injustos juste ordinare novit; ut si ipsi per iniquitatem voluntatis suae male usi fuerint bonis illius, ille per justitiam potestatis suae bene utatur malis ipsorum, recte ordinans in poenis, qui se perverse ordinaverint in peccatis.
 
@@ -227,28 +226,28 @@ Quanta bona Manichaei ponant in natura mali, et quanta mala in natura boni. Quod
 ### CAPUT XLII.
 
 
-[0565] {#pl.42.0565}
+[565] {#pl.42.565}
 CAPUT XLII.
 Manichaeorum de Dei natura blasphemiae. Quid istis blasphemiis comparari potest? Nihil omnino, sed 22 si aliarum perversarum sectarum considerentur errores: si autem iste sibi error ex parte altera, de qua nondum diximus, comparetur, adhuc etiam multo pejus et exsecrabilius in Dei naturam blasphemare convincitur. Dicunt enim etiam nonnullas animas, quas volunt esse de substantia Dei et ejusdem omnino naturae, quae non sponte peccaverint, sed a gente tenebrarum, quam mali naturam dicunt, ad quam debellandam non ultro, sed patris imperio descenderunt, superatae et oppressae sint, affigi in aeternum globo horribili tenebrarum. Ita secundum eorum sacrilega vaniloquia, Deus se ipsum in quadam parte a magno malo liberavit, et rursus se ipsum in quadam parte damnavit, quam liberare ab hoste non potuit, et tanquam de ipso hoste devicto insuper triumphavit. O scelestam et incredibilem audaciam, talia de Deo credendi, talia loquendi, talia praedicandi! Quod cum defendere conantur, ut in pejora irruant clausis oculis, dicunt 23 malae naturae commixtionem facere ista, ut bona Dei natura tanta mala patiatur: nam ipsam apud se ipsam nihil horum pati potuisse vel posse. Quasi inde laudanda sit natura incorruptibilis, quia ipsa sibi non nocet, et non quia nihil ei noceri ab aliquo potest. Deinde si natura tenebrarum nocuit naturae Dei, et natura Dei nocuit naturae tenebrarum; duo ergo mala sunt quae sibi invicem nocuerunt, et meliore animo fuit gens tenebrarum, quia et si nocuit, nolens nocuit: neque enim nocere, sed frui voluit bono Dei. Deus autem illam exstinguere voluit, sicut Manichaeus apertissime in epistola ruinosi sui Fundamenti delirat. Oblitus enim quod paulo ante dixerat, Ita autem fundata sunt ejusdem splendidissima regna supra lucidam et beatam terram, ut a nullo unquam aut moveri, aut concuti possint; postea dixit: Lucis vero beatissimae Pater, sciens labem magnam ac vastitatem quae ex tenebris surgeret, adversus sua sancta impendere saecula, nisi aliquod eximium ac praeclarum et virtute potens numen opponat 24 , quo superet simul ac destruat stirpem tenebrarum, qua exstincta perpetua quies lucis incolis pararetur. Ecce timuit labem ac vastitatem impendentem saeculis suis. Certe sic erant fundata super lucidam et beatam terram, ut a nullo unquam moveri aut concuti possent? Ecce a timore nocere voluit vicinae genti, quam destruere et exstinguere conatus est, ut perpetua quies lucis incolis pararetur. Quare non addidit, Et perpetuum vinculum? An illae animae quas in globo tenebrarum in aeternum configit, non erant incolae lucis, de quibus aperte dicit, quod errare se a priore lucida sua natura passae sint? ubi et nolens coactus est dicere, libera eas voluntate peccasse, qui non vult peccatum ponere nisi in necessitate naturae contrariae: ubique nesciens quid loquatur, et tanquam ipse jam inclusus sit in tenebrarum globo quem finxit, quaerens qua exeat, et non inveniens. Sed dicat quod vult seductis et miseris, a quibus multo amplius quam Christus honoratur, ut hoc pretio tam longas et tam sacrilegas eis fabulas vendat. Dicat quod vult, includat in globo tanquam in carcere gentem tenebrarum, et forinsecus affigat naturam lucis, cui de hoste exstincto quietem perpetuam promittebat: ecce pejor est poena lucis quam tenebrarum, pejor est poena divinae naturae quam gentis adversae. Illa quippe etsi in tenebris intus est, ad naturam ejus pertinet in tenebris habitare: animae autem quae hoc sunt quod Deus, non poterunt recipi, sicut dicit, in regna illa pacifica, et a vita ac libertate sanctae lucis alienabuntur, et configentur in praedicto horribili globo: unde et adhaerebunt, inquit, iis rebus animae eaedem quas dilexerunt, relictae in eodem tenebrarum globo, suis meritis id sibi conquirentes. Certe non est liberum voluntatis arbitrium? Videte quomodo insaniens quid dicat ignorat, et contraria sibi loquendo pejus bellum contra se gerit, quam contra deum ipsius gentis tenebrarum. Deinde si propterea damnantur animae lucis, quia dilexerunt tenebras; injuste damnatur gens tenebrarum, quae lucem dilexit. Et gens quidem tenebrarum lucem ab initio dilexit, quam etsi violenter, tamen possidere voluit, non exstinguere: lucis autem natura in bello tenebras exstinguere voluit; eas ergo victa dilexit. Quod vultis eligite: utrum necessitate compulsa ut diligeret tenebras, an voluntate seducta. Si necessitate, quare damnatur? si voluntate, quare Dei natura in tanta iniquitate deprehenditur? Si necessitate Dei natura coacta est diligere tenebras, victa est ergo, non vicit: si voluntate, quid jam miseri dubitant peccandi voluntatem tribuere naturae quam Deus ex nihilo fecit, ne tribuant eam luci quam genuit?
 
 ### CAPUT XLIII.
 
 
-[0566] {#pl.42.0566}
+[566] {#pl.42.566}
 CAPUT XLIII.
 Mala ante mali commixtionem multa tribui naturae Dei a Manichaeis. Quid, si etiam ostendimus, ante commixtionem mali, quam fabulose confictam dementissime crediderunt, in ipsa lucis natura, quam dicunt, magna mala fuisse? quid ad istas blasphemias addi posse videbitur? Illic enim fuit antequam pugnaretur, dura et inevitabilis pugnandi necessitas: ecce jam magnum malum antequam bono misceretur malum: dicant hoc unde, cum adhuc nulla esset facta commixtio. Si autem necessitas non erat, voluntas ergo erat: unde et hoc tam magnum malum, ut Deus ipse naturae suae nocere vellet, cui noceri ab hoste non poterat, mittendo eam crudeliter miscendam, turpiter purgandam, inique damnandam? Ecce quantum malum perniciosae et noxiae et immanissimae voluntatis, antequam ullum malum de gente contraria misceretur. An forte nesciebat hoc eventurum membris suis, ut diligerent tenebras et inimicae existerent sanctae luci, sicut ipse dicit, hoc est, non tantum Deo suo, sed etiam Patri de quo erant? Unde ergo hoc in Deo tam magnum ignorantiae malum, antequam ullum de gente contraria misceretur malum? Si autem hoc futurum sciebat, aut sempiterna in illo erat crudelitas, si de suae naturae futura contaminatione et damnatione nihil dolebat; aut sempiterna miseria, si dolebat: unde et hoc tantum malum summi boni vestri ante ullam commixtionem summi mali vestri? Ipsa certe particula naturae ipsius, quae in illius globi aeterno vinculo configitur, si hoc sibi imminere nesciebat, etiam sic erat in natura Dei sempiterna ignorantia; si autem sciebat, sempiterna miseria: unde hoc tantum malum, antequam ullum de gente contraria misceretur malum? An forte magna charitate gaudebat, quia per ejus poenam perpetua quies caeteris lucis incolis parabatur? Hoc quam nefas sit dicere qui videt, anathemet 25 . Sed si hoc saltem ita faceret, ut ipsa luci inimica non fieret, posset fortasse non tanquam Dei natura, sed tanquam aliquis homo laudari, qui pro patria sua vellet mali aliquid pati, quod quidem malum ad tempus posset esse, non in aeternum: nunc vero et illam in globo tenebrarum confixionem dicunt aeternam, et non cujusque rei, sed naturae Dei; et utique iniquissimum et exsecrabile et ineffabiliter sacrilegum gaudium erat, si Dei natura gaudebat se tenebras dilecturam, et luci sanctae inimicam futuram. Unde hoc tam immane et scelestum malum, antequam ullum ex gente contraria misceretur malum? Quis tam perversam et tam impiam ferat insaniam, summo malo tribuere tanta bona, et summo bono, quod Deus est, tanta mala?
 
 ### CAPUT XLIV.
 
 
-[0567] {#pl.42.0567}
+[567] {#pl.42.567}
 CAPUT XLIV.
 Turpitudines incredibiles a Manichaeo excogitatae in Deo. Jam vero quod ipsam partem naturae Dei dicunt ubique permixtam in coelis, in terris, sub terris, in omnibus corporibus, siccis et humidis, in omnibus carnibus, in omnibus seminibus arborum, herbarum, hominum, animalium: non potentia divinitatis sine ullo nexu incoinquinabiliter, inviolabiliter, incorruptibiliter omnibus rebus administrandis regendisque praesentem, quod nos de Deo dicimus; sed ligatam, oppressam, pollutam, quam solvi, liberari, purgarique dicunt, non solum per discursum solis et lunae, et virtutes lucis, verum etiam per Electos suos: hoc genus nefandissimi erroris quam sacrilegas et incredibiles turpitudines eis suadeat, etiamsi non persuadeat, horribile est dicere. Dicunt enim virtutes lucis transfigurari in masculos pulchros, et opponi feminis gentis tenebrarum; et easdem rursus virtutes lucis transfigurari in feminas pulchras, et opponi masculis gentis tenebrarum; ut per pulchritudinem suam inflamment spurcissimam libidinem principum tenebrarum, et eo modo vitalis substantia, hoc est, Dei natura, quam dicunt in eorum corporibus ligatam teneri, ex eorum membris per ipsam concupiscentiam relaxatis, soluta fugiat, et suscepta vel purgata liberetur. Hoc infelices legunt, hoc dicunt, hoc audiunt, hoc credunt, hoc in libro septimo Thesauri eorum (sic enim appellant scripturam quamdam Manichaei, ubi istae blasphemiae conscriptae sunt) ita positum est: Tunc beatus ille Pater, qui lucidas naves habet diversoria et habitacula seu magnitudines, pro insita sibi clementia fert opem, qua exuitur et liberatur ab impiis retinaculis et angustiis atque angoribus suae vitalis substantiae 26 . Itaque invisibili suo nutu illas suas virtutes, quae in clarissima hac navi habentur, transfigurat, easque parere facit adversis potestatibus, quae in singulis coelorum tractibus ordinatae sunt. Quae quoniam ex utroque sexu masculorum ac feminarum consistunt, ideo praedictas virtutes partim specie puerorum investium parere jubet generi adverso feminarum, partim virginum lucidarum forma generi contrario masculorum: sciens eas omnes hostiles potestates, propter ingenitam sibi letalem et spurcissimam concupiscentiam facillime capi, atque iisdem speciebus pulcherrimis quae apparent mancipari, hocque modo dissolvi. Sciatis autem hunc eumdem nostrum beatum Patrem hoc idem esse, quod etiam suae virtutes, quas ob necessariam causam transformat in puerorum et virginum intemeratam 27 similitudinem. Utitur autem his tanquam propriis armis, atque per eas suam complet voluntatem. Harum vero virtutum divinarum, quae ad instar conjugii contra inferna genera statuuntur, quaeque alacritate ac facilitate id quod cogitaverint, momento eodem efficiunt, plenae sunt lucidae naves. Itaque cum ratio poposcerit ut masculis appareant eaedem sanctae virtutes, illico etiam suam effigiem virginum pulcherrimarum habitu demonstrant. Rursus cum ad feminas ventum fuerit, postponentes species virginum, puerorum investium speciem ostendunt. Hoc autem visu decoro illarum ardor et concupiscentia crescit, atque hoc modo vinculum pessimarum cogitationum 28 earum solvitur, vivaque anima quae eorumdem membris tenebatur, hac occasione laxata evadit, et suo purissimo aeri miscetur; ubi penitus ablutae animae ascendunt ad lucidas naves, quae sibi ad vectationem 29 atque ad suae patriae transfretationem sunt praeparatae. Id vero quod adhuc adversi generis maculas portat, per aestus atque calores particulatim descendit, atque arboribus caeterisque plantationibus ac satis omnibus miscetur, et caloribus diversis inficitur 30 . Et quo pacto ex ista magna et clarissima navi figurae puerorum ac virginum apparent contrariis potestatibus, quae in coelis degunt, quaeque igneam habent naturam; atque ex isto aspectu decoro, vitae pars quae in earumdem membris habetur, laxata deducitur per calores in terram: eodem modo etiam illa altissima virtus, quae in navi vitalium aquarum habitat, in similitudine puerorum ac virginum sanctarum per suos angelos apparet his potestatibus, quarum natura frigida est atque humida, quaeque in coelis ordinatae sunt. Et quidem his quae feminae sunt, in ipsis forma puerorum apparet: masculis vero, virginum. Hac vero mutatione et diversitate divinarum personarum ac pulcherrimarum, humidae frigidaeque stirpis principes masculi sive feminae solvuntur, atque id quod in ipsis est vitale fugit: quod vero resederit, laxatum deducitur in terram per frigora 31 , et cunctis terrae generibus admiscetur. Quis hoc ferat? quis hoc credat, non dico ita esse, sed vel dici potuisse? Ecce qui docentem timent anathemare Manichaeum, et non timent credere haec facientem et haec patientem Deum!
 
 ### CAPUT XLV.
 
 
-[0569] {#pl.42.0569}
+[569] {#pl.42.569}
 CAPUT XLV.
 Turpitudines quaedam nefariae de ipsis Manichaeis non immerito creditae. Per Electos autem suos purgari dicunt eamdem ipsam commixtam partem ac naturam Dei, manducando scilicet et bibendo, quia eam in alimentis omnibus dicunt ligatam teneri; quae cum ab Electis velut sanctis in refectionem corporis manducando et bibendo assumuntur, per eorum sanctitatem solvi, signari et liberari. Nec attendunt miseri, quam non incongrue de illis creditum sit, quod frustra negant, nisi eosdem libros anathemaverint, et Manichaei esse destiterint. Si enim, sicut dicunt, in omnibus seminibus est ligata pars Dei, et ab Electis manducando purgatur; quis non digne credat eos facere, quod inter virtutes coelorum et principes tenebrarum fieri in Thesauro suo legunt; quandoquidem et carnes suas de gente tenebrarum esse dicunt, et in eis ligatam teneri vitalem illam substantiam, partem Dei, credere atque affirmare non dubitant? Quae utique si solvenda est, et manducando purganda, sicut eos fateri cogit funestus error ipsorum; quis non videat, quis non exhorreat, quanta turpitudo et quam nefaria consequatur?
 
@@ -259,17 +258,17 @@ Epistolae Fundamenti nefaria doctrina. Nam et a quibusdam principibus gentis ten
 ### CAPUT XLVII.
 
 
-[0570] {#pl.42.0570}
+[570] {#pl.42.570}
 CAPUT XLVII.
 Turpitudines horribiles cogit perpetrare. O monstrum scelestum! o exsecranda perditio et labes deceptarum animarum! Omitto quid sit, de natura Dei quod sic ligetur 36 , haec dicere. Hoc saltem attendant miseri decepti et errore mortifero venenati, quia si per coitum masculorum et feminarum ligatur pars Dei, quam se manducando solvere et purgare profitentur, cogit eos hujus tam nefandi erroris necessitas, ut non solum de pane et oleribus et pomis, quae sola videntur in manifesto accipere, sed inde etiam solvant et purgent partem Dei, unde per concubitum potest, si feminae utero concepta fuerit, colligari. Hoc se facere quidam confessi esse in publico judicio perhibentur, non tantum in Paphlagonia, sed etiam in Gallia, sicut a quodam Romae christiano catholico audivi: et cum interrogarentur, cujus auctoritate scripturae ista facerent, hoc de Thesauro suo prodidisse, quod paulo ante commemoravi. Isti autem cum hoc eis objicitur, solent respondere, nescio quem inimicum suum de numero suo, hoc est, Electorum suorum descivisse, et schisma fecisse, atque hujusmodi spurcissimam haeresim condidisse. Unde manifestum est, quia hoc etiam si isti non faciunt, de ipsorum libris hoc faciunt quicumque faciunt. Abjiciant ergo libros, si crimen exhorrent, quod committere coguntur, si libros tenent; aut si non committunt, mundius vivere contra suos libros conantur. Sed quid agunt, cum eis dicitur, Aut purgate lumen, de quibus potueritis seminibus, ut nec illud recusetis, quod vos non facere asseritis; aut Manichaeum anathemate, qui cum dicit in omnibus seminibus esse partem Dei, et concumbendo ligari; quidquid autem luminis, hoc est, ejusdem partis Dei ad escas Electorum pervenerit, manducando purgari: quid vobis suadeat videtis, et eum adhuc anathemare dubitatis? Quid agunt, inquam, cum hoc eis dicitur? Ad quas tergiversationes se convertunt, cum aut tam nefaria doctrina sit anathemanda, aut tam nefaria turpitudo facienda, in cujus comparatione jam illa omnia mala quae intolerabilia paulo ante commemorabam, eos de natura Dei dicere, quod necessitate oppressa sit ut bellum gereret, quod aut sempiterna ignorantia secura erat, aut sempiterno dolore et timore sollicita, quando sibi veniret corruptio commixtionis et vinculum aeternae damnationis, quod denique gesto bello sic fuerit captivata, oppressa, polluta, quod post falsam victoriam sic futura sit in horribili globo in aeternum confixa et ab originis suae felicitate separata, tolerabilia videantur, cum per se ipsa, si considerentur, sustineri non possint?
 
 ### CAPUT XLVIII.
 
 
-[0571] {#pl.42.0571}
+[571] {#pl.42.571}
 CAPUT XLVIII.
 Orat Augustinus pro Manichaeorum resipiscentia. O magna patientia tua, Domine misericors et miserator, longanimis et multum misericors, et verax (Psal. CII, 8) ; qui facis oriri solem tuum super bonos et malos, pluis super justos et injustos (Matth. V, 45) ; qui non vis mortem peccatoris, quantum ut revertatur et vivat (Ezech. XXXIII, 11) ; qui partibus corripiens, das locum 37 poenitentiae, ut relicta malitia credant in te, Domine (Sap. XII, 2) ; qui patientia tua ad poenitentiam adducis, quamvis multi secundum duritiam cordis sui et cor impoenitens thesaurizent sibi iram in die irae et revelationis justi judicii tui, qui reddis unicuique secundum opera sua (Rom. II, 4-6) ; qui in qua die conversus fuerit homo a nequitia sua ad misericordiam et veritatem tuam, omnes iniquitates ejus oblivisceris (Ezech. XVIII, 21) : praesta nobis, dona nobis, ut per nostrum ministerium, quo exsecrabilem et nimis horribilem hunc errorem redargui voluisti, sicut jam multi liberati sunt, et alii liberentur, et sive per sacramentum sancti Baptismi tui, sive per sacrificium contribulati spiritus et cordis contriti et humiliati (Psal. L, 19) , in dolore poenitentiae, remissionem peccatorum et blasphemiarum suarum, quibus per ignorantiam te offenderunt, accipere mereantur. Tantum enim valet praepollens misericordia et potestas tua et veritas Baptismi tui, clavesque regni coelorum in sancta Ecclesia tua, ut nec de illis desperandum sit, quamdiu in hac terra per tuam patientiam vivunt, qui etiam scientes quantum malum sit talia de te sentire vel dicere, propter aliquam temporalis et terrenae commoditatis consuetudinem vel adeptionem in illa maligna professione detinentur, si ad tuam ineffabilem bonitatem saltem increpati tuis correptionibus fugiant, et omnibus carnalis vitae illecebris coelestem vitam aeternamque praeponant 38 .
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Scriptus post annum 404. Collocatur in Retractationibus proxime post libros de Actis cum Felice, qui sub finem anni 404 conscripti sunt. IN OPUSCULUM SUBSEQUENS, Vide lib. 2, cap. 9, Retractationum, tom. 1, col. 634, a verbis, Liber de Natura Boni, usque ad verba, Deus est M. Liber de Natura Boni recognitus est ad veteres codices quatuor Vaticanos, Gallicanos novem, Victorinum, Sorbonicum, Corbeiensem, Fossatensem, Cisterciensem, Casalensem, Bigotianum, Laudunensem majoris Ecclesiae, ad unum Augustinensium majoris conventus Parisiensis, ad variantes lectiones ex Belgicis codicibus descriptas per Lovanienses, et ad editiones Am. Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess., t. 1, memoratas. M. Er. Lugd. et Ven., et hoc est omnis. Lov., et haec omnia. [M.] Ita Mss. At in editis, sanitas. Mss. hoc tantum loco, quod naturale est. In Mss., restitit. Sic Mss. Editi autem, resistit. Minus bene. Sic Mss. Editi vero, tanquam ea quae sunt. Editi, per suam munditiam. At Mss. juxta vulgatam, propter, etc. In Mss., trudens. Loco, poenaliter, in Mss. legitur, poena. Editi, in filios. At Mss., in filiis. Graece est, en uioîs. Editi, conterendos. Verius Mss., conterendo. Er. Lugd. Ven. Lov. sic habent hunc locum: Aeternus autem ignis, non sicut Deus aeternus dicitur proprie, quia propterea ignis aeternus est quod sine fine sit, non est tamen sine initio. [M.] Sic Mss. Editi autem, perpetuis. Plures Mss., fecunditatis. Sola editio Lov. hic omittit, lumen. Cisterciensis Ms., aut sitirent. Quatuor Vaticani, aut servirent. In Mss., sine aliqua satietate. Vox, sed, abest ab Er. Lugd. Ven. Lov. [M.] Editi, ne in pejora irruant, clausis oculis dicunt. Emendantur ex Mss. Plerique Mss., lumen opponat. Am. et Er.: Hoc quam nefas sit dicere, naturae Dei sic subveniri, quicumque audit, anathematizaret, etc. Lov., Hoc quam nefas sit dicere, naturae Dei a natura Dei sic subveniri, quicumque audit, anathematizaret, etc. At melioris notae Mss., omisso, naturae Dei a natura Dei sic subveniri, habent: Hoc quam nefas sit dicere qui videt, anathemet. Sed si hoc saltem ita faceret: supple, illa particula naturae Dei. Aliquot Mss., sua vitalis substantia. Tres Vaticani Mss., intemperatam. Duo Mss., passivarum cogitationum. In B., evectationem. Er. Lugd. Ven. Lov. secuti sumus. [M.] Plerique Mss., et coloribus diversis infigitur. Aliquot probae notae Mss., prae frigore. Er. Lugd. Ven.: Quapropter mihi vobis opus est. Aequum est id quod, etc. [M.] Vaticanus codex, facto. In Mss., lumen idem. Plures Mss., mente. Am. et Er., legitur. Lov., legetur. Castigantur ex Mss. Editi, partis corripiens, dans locum. At Mss., partibus corripiens, das locum: ut in sacris Bibliis, Sap. cap. 12. In Mss. additur, Amen.

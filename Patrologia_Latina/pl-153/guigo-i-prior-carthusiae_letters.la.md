@@ -1,17 +1,17 @@
 ---
-id: pl.153.5388
-sigla: pl.153.letters
+id: pl.153.5388.la
+work: pl.153.5388
 title: "Letters"
-work: "Letters"
 creator: "Guigo I prior Carthusiae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5388.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Guigo I prior Carthusiae  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Epistolae
 GUIGONIS I CARTHUSIAE MAJORIS POST S. BRUNONEM PRIORIS QUINTI EPISTOLAE.
@@ -28,65 +27,65 @@ GUIGONIS I CARTHUSIAE MAJORIS POST S. BRUNONEM PRIORIS QUINTI EPISTOLAE.
 I. Ad Durbonenses 1 fratres.--De supposititiis beati Hieronymi epistolis. (MABILL. Analect. nov. edit., p. 464.)
 
 
-[0593B] {#pl.153.0593b}
+[593B] {#pl.153.593b}
 Amicis et fratribus in Christo dilectissimis. LAZARO Durbonensi priori, et caeteris in eadem eremo Deo famulantibus, Carthusiae prior vocatus GUIGO, aeternam a Domino salutem.
 Inter caetera catholicorum virorum, quae ad eruditionem fidelium elaboraverunt opera, quae nostra quoque parvitas congregare studuit vel emendare; etiam epistolas beati Hieronymi, quotquot potuimus, undecunque quaesitas, et pro concessa a Deo facultate mendaciis expurgatas, in unum grande volumen redegimus. Abscidimus autem ab eis quasdam, quas vel ex aliorum doctorum scriptis, vel ex styli sententiarumque distantia, titulo tanti viri comperimus indignas: ex quibus illa est cujus est titulus ad Demetriadem, hoc habens initium: Si summo ingenio parique fretus scientia. Hanc quippe beatus Augustinus in opere contra Pelagium De gratia Christi et de peccato originali, ejusdem Pelagii esse dicit, quaedam ipsius frustra tractatui suo interferens atque redarguens. Huic adduntur et istae, ad Titatium de morte filiae, cujus initium tale est: Charitatis tuae scripta percepi. Ad Oceanum consolatoria, tale habens initium: Diversorum opprobria, tribulationes multiplices. Ad viduam, quae sic incipit: Magnam humilitati nostrae fiduciam scribendi. Ad virginem, sive ad filiam Mauricii (dupliciter quippe intitulata reperitur) exordium istud accipiens: Quantam in coelestibus beatitudinem. Item de lapsu virginis, sive de poenitentia, ad Susannam: uterque enim titulus in diversis codicibus invenitur. Quae tam diversis titulatur auctoribus, ut eorum nullius sit decoranda vocabulo, cujus hoc est in quibusdam libris initium. Puto leve esse crimen. In aliis istud: Quid agis, anima? quid cogitationibus aestuas? Ad Desiderium de XII lectoribus a nescio quo in irrisionem doctorum composita. Ad Celantiam sicincipiens. Veteris scripturae celebrata sententia est. Haec stylo quidem nobiliore est scripta, sed nec sic beato Hieronymo digna. Postrema est de origine animae disputatio, quasi inter beatos Hieronymum et Augustinum, ubi licet multa ex eorum scriptis ponantur, falsa tamen est: tum quia praefati doctores nunquam inter se praesentialiter sunt locuti, tum quia eadem quaestio nec apud eos, nec apud caeteros fidei catholicae sectatores adhuc usque potuit liquido definiri. Hujus disputationis tale reperitur principium: Cum apud vos coelestis eloquentia purissimi fontis. Ne autem praedicti doctoris epistolae sine rationabili causa apud imperitos suo videantur numero diminutae, has nostrae parvitatis litteras in principio collocate. Valete. Orate pro nobis.
 
 ### II. Ad Petrum Venerabilem, Cluniacensem abbatem. ( Bibliotheca Cluniacensis, p. 653.)
 
 
-[0594B] {#pl.153.0594b}
+[594B] {#pl.153.594b}
 II. Ad Petrum Venerabilem, Cluniacensem abbatem. ( Bibliotheca Cluniacensis, p. 653.)
 Domino et Patri in Christo reverentissimo abbati Cluniacensi PETRO, dignationis ejus servus et filius, Carthusiensium pauperum inutilis GUIGO famulus, perpetua pace gaudere per Christum.
 
 
-[0594C] {#pl.153.0594c}
+[594C] {#pl.153.594c}
 Crucifixum, crucifixus et ipse, crucifigendis misistis. Gratias itaque reddimus, pro qualitate muneris, charitati muneratoris. Verumtamen vestra in litteris quas misistis expressa charitas, nostrae etsi magnam praestat consolationem infirmitati, non minorem tamen humilitas confusionem ingerit extremitati. Unde petimus per eam, qua in nos indignos vestra fervent viscera, dilectionem, ut quando nostrae exiguitati vestra scribere dignatur serenitas, ita de propria cogitetis aedificatione ut infirmitatem nostram periculosa non infletis elatione. Et illud prae omnibus et super omnia quaesumus, et defixis in terram genibus obsecramus, ne vilitatem nostram Patris nomine dignam ulterius aestimetis. Satis et super satis est, si frater, si amicus, si filius appelletur, qui nec servi nomine dignus habetur. Valete. Salutate reverendos Patres et dominos nostros, quibus paternam curam impenditis, quorum pariter et vestris precibus nostram illuminari caecitatem, roborari infirmitatem et aboleri petimus iniquitatem. Domni Arberti majoris prioris infirmitatibus, tanquam antiqui ac familiaris amici, nostro dolore compatimur. Domnum quoque Petrum, vestris litteris specialiter inditum, specialiter et ipsi salutamus. Pro visitatione etiam quam nobis vir egregius prior claustrensis et domnus Hugo de Creceio nuper exhibuere, paternitati vestrae gratias agimus. Incolumem vos assiduo virtutum profectu, ad nostrum et totius Ecclesiae gaudium, clementia divina conservet. Apud fratres nostros nostra commendatione non indigetis. Ipsemet enim vestris meritis vestrisque litteris eorum visceribus vestram memoriam insolubiliter alligastis.
 
 ### III. Ad Hagmericum cardinalem et cancellarium.--Monet duos esse hostes quibuscum maxime sit pugnandum, et contra Ecclesiae adversarios non armis corporalibus, sed humilitate et poenitentia utendum. (Opp. S. Bern. edit. MABILL., vol. II, p. 1051.)
 
 
-[0595A] {#pl.153.0595a}
+[595A] {#pl.153.595a}
 III. Ad Hagmericum cardinalem et cancellarium.--Monet duos esse hostes quibuscum maxime sit pugnandum, et contra Ecclesiae adversarios non armis corporalibus, sed humilitate et poenitentia utendum. (Opp. S. Bern. edit. MABILL., vol. II, p. 1051.)
 1. Domino et amico in Christo reverendissimo, sedis apostolicae cancellario HAYMERICO, amici (si tamen dignum est) ejus, et sui Carthusienses fratres, terrena despicere, et amare coelestia.
 Quam grata fuerit nobis vestra praesentia recordatione sentimus unde, quaesumus, sic agite ut cum ab his diebus qui secundum Apostolum mali sunt, et secundum Psalmistam sicut umbra deficiunt, ad dies bonos et annos aeternos transieritis, non de nostra (quid enim nos vel sumus vel erimus?) sed de illius visione et societate cum sanctis omnibus laetemini, propter quem nostram et obscuritatem nosse, et necessitatem supplere, et, quod longe pluris ducimus, tot et tantis ecclesiasticis, quibus nunquam caretis, interpositis negotiis, latebras nostras, non solum humiliter, sed et laboriose penetrare, nosque ipsos oculo ad oculum invisere, et ore ad os loqui, non est dedignata vestra sublimitas; a quo solo summo beneficio et bono, societate scilicet et visione Dei, non spatiis locorum aut temporum (semper enim est et ubique, et in ipso vivimus, movemur et sumus) sed meritis sejungimur peccatorum, sicut scriptum est: Non est abbreviata manus Domini, ut salvare nequeat; neque aggravata auris ejus, ut non exaudiat: sed peccata vestra diviserunt inter vos et Deum vestrum (Isa. LIX, 1) . Quae quoniam pene cuncta de mentis elatione aut de carnis veniunt voluntate, quorum nobis alterum cum belluis, alterum cum angelis est commune, sed reprobis, nitendum summopere est ut et mentis superbia prematur humilitate, et carnis luxuria sobrietate. Hinc Dominus: Videte, inquit, ne graventur corda vestra in crapula, et ebrietate, et curis hujus vitae (Luc. XXI, 34) . Itemque: Discite a me quia mitis sum et humilis corde (Matth. XI, 29) .
 
 
-[0595D] {#pl.153.0595d}
+[595D] {#pl.153.595d}
 2. Non ergo in multa nostra diffundatur intentio. Duo sunt tantum adversus quae nobis totis est viribus dimicandum: elatio in mente, voluptas in corpore. His superatis, nil remanebit vincendum, nil supererit metuendum. Cupiditas enim rerum exteriorum non ob aliud inflammatur, nisi ut his modis omnibus serviatur. Contra quae si nostrum sentimus non satis esse conatum, divinum imploremus auxilium; sed imploremus humiliter, imploremus devote, corde, ore, actu, habitu. Dictum quippe Israelitico, cum peccasset, est populo: Jam nunc pone ornatum tuum. Deposuerunt ergo ornatum suum de monte Oreb (Exod. XXXIII, 5) . Itemque alias luxit populus, et nullus eorum indutus est ex culto suo. Sicut et Ninivitarum rex, homo gentilis, ad unius hominis ignoti vocem et naufragi, descendit de solio suo, et abjecit vestimenta sua a se, et indutus est sacco, et sedit in pulvere, et clamavit ad Dominum (Jon. III, 6) ; eamdem austeritatem non solum omnis aetatis et sexus homines, sed jumenta subire compellens. Et nos itaque Dominici corporis, quod est Ecclesia, cruentam scissionem, quam nonnisi nostris evenisse credendum est meritis, nec immotis visceribus, nec siccis aspiciamus oculis; alioquin pretiosis ornati vestibus, herminiis et griseis confoti pellibus, numerosis et exquisitis refecti dapibus, plumis instar Sardanapali non tam impositi quam immersi mollibus, divinam indignationem quomodo nostris putamus placandam precibus? et non magis metuimus ne tum prophetica contra nos dirigatur invectio, dicaturque: Vae qui opulenti estis in Sion, et confiditis in monte Samariae, optimates, capita populorum, ingredientes pompatice domum Israel! qui comeditis agnum de grege, et vitulos de medio armenti, qui dormitis in lectis eburneis, et lascivitis in stratis vestris! (Amos VI, 10.) de quibus concluditur, et nihil patiebantur super contritione Joseph.
 
 
-[0596B] {#pl.153.0596b}
+[596B] {#pl.153.596b}
 3. Erubescamus ad hoc, dulcissime, sero cognite, brevi conspecte, cito rapte, et corporalibus oculis nunquam deinceps forte conspiciende: ab amoris tamen nostri complexibus nullis casibus, nullis avellende temporibus. Erubescamus ad hoc, nosque ipsos, si possumus, defleamus, quod et Judaicam et gentilem videamur superasse duritiam, dum illi divinam severitatem media ciborum et vilitate simul atque asperitate mitigant vestium, nos in peccatis multis atque periculis, nec gloriae modum damus, neque deliciis. Neque enim agnum jam de grege, aut vitulos tantum de medio armenti, sed greges integros et armenta tota consumimus. In modum quippe Amalech, cum innumera multitudine hominum et jumentorum supervenientes ecclesiis cuncta complemus, quidquid tetigerimus, devastantes; nec his contenti, tabulas, cruces, calices, et sacras spoliamus imagines, Et ut quid hoc? forte ut pauperes sustententur, monasteria construantur, captivi redimantur? Non ita: sed potius ut ad interficiendos Christianos et sagittarii, et ballistarii, equites et lancearii conducantur; et his eripiant res et animas, pro quibus debuerunt ponere suas. Proh dolor! a summis hodie pontificibus, et per totum pene orbem, exemplo sedis apostolicae, frater in fratrem, id est Christianus in Christianum, sacra pecunia conducitur et armatur; et talibus triumphis Ecclesia mater gratulatur, et post haec totis manibus cruenta conscientia divina pergitur ad sacrificia. Si hoc ferendum, quid reprehendendum?
 
 
-[0596D] {#pl.153.0596d}
+[596D] {#pl.153.596d}
 4. At regalia, aiunt, haec sunt, et de imperatoris sumpta palatio. Non negamus. Atque utinam in palatiis mansissent semper, non in sacrariis, imo magis nec in palatiis unquam fuissent, nec in ecclesiis! Quanto enim melius Eeclesiae palatiis leges, quam palatia darent Ecclesiis? nunquid enim Ecclesiae palatiis, et non potius palatia docenda commissa sunt Ecclesiis? aut palatia Christum Ecclesiis, non Ecclesiae dedere palatiis? Quanto ergo rectius a nobis reges cilicia, quam nos ab eis purpuras sumeremus! Quanto utilius ipsi nostram paupertatem, nostra jejunia susciperent, atque humilitatem, quam nos eorum avaritias, delicias atque elationem? Quod si quis in Ecclesiis vel ecclesiasticis tentaverit quid horum arguere personis, nonne statim respondebitur hoc agentibus: Quid agis? Quid me meis, contra evangelicam sententiam, meliorem vis facere magistris? Nunquid non Ecclesia Romana variis, griseis, herminiis, marturinis, jugulatis, et lumbatis 2 , nec non et sericis abutitur indumentis? Nunquid Ecclesia Romana convivia respuit, exercitum non conducit, bella non conficit? Non est autem discipulus supra magistrum, neque apostolus major eo qui misit illum; sed potius perfectus omnis erit, si sit sicut magister ejus. Quid ad haec dicetur? Videtis in quam arcto constituti sumus. Aut enim quod malum est, bonum dicere, aut Deo regente prorsus non faciemus; aut apostolicam sedem (quod quis audeat?) reprehendere; aut, quod forte tutius est, omnino tacere compellimur. Et o apostolorum tempora infelicissima, in quibus ad Dei regnum, nisi per famem et sitim, frigus et nuditatem aditus non patebat! O viros illos ignorantiae tenebris involutos, et omni miseratione dignissimos! qui ut ad vitam quoque pertingerent, propter verba labiorum Dei, tam duras vias custodiebant, et haec nostra compendia nesciebant.
 
 
-[0597C] {#pl.153.0597c}
+[597C] {#pl.153.597c}
 5. Haec non doctoris aut reprehensoris auctoritate, sed dolentis et lamentantis affectu fuderimus, zelo domus Dei, cujus diligimus decorem, rodente viscera nostra, rogantes et obsecrantes, si non in caeteris, in vobis saltem nonnihil proferant fructus. Si, inquam, hi cum quibus conversamini, saluti suae aut nullam, aut parvam, aut non sufficientem adhibent curam, vos tamen, vestri non immemores, animam vestram nolite negligere. Scriptum est enim: Custodi temetipsum et animam tuam sollicite (Deut. IV, 9) ; et iterum: Miserere animae tuae placens Deo (Eccli. XXX, 24) ; itemque: Omni custodia conserva cor tuum (Prov. IV, 23) ; et Dominus: Quid prodest, ait, homini, si mundum universum lucretur, animae vero suae detrimentum patiatur? aut quam commutationem dabit homo pro anima sua? (Luc IX, 25.) Non igitur ejus vobis curam eripiat aut favor principum, aut nitor ornamentorum, aut frequentia negotiorum, aut gloria pomparum, aut deliciae conviviorum, aut oblatorum quantitas ulla donorum. Semper et ubique vestro versetur in animo, quia nescitis in tremendo Christi judicio cum quibus futuri sitis, utrum cum illis quibus dicitur: Ite, maledicti, aut cum illis qui audient: Venite, benedicti. Valete. Deus Pater, qui eduxit de mortuis Pastorem magnum ovium in sanguine Testamenti aeterni, Dominum nostrum Jesum Christum, aptet vos in omni bono, ut faciatis voluntatem ejus faciens in vobis quod placeat coram se, per Jesum Christum, cui est gloria in saecula saeculorum, amen. Nobis autem misereatur idem ipse omnipotens Deus, per vestras et totius Ecclesiae Romanae intercessiones et opera sacra, exhilarans corda nostra fragrantissimis et saluberrimis odoribus famae vestrae, et continuis in veritate profectibus. Iterum valete. Salutate nobis reverendos Patres Albanum scilicet et Ostiensem episcopos [Matthaeum et Albericum]: et si quos alios vestrae visum fuerit discretioni. Valete tertio. Habetote, quaesumus, domum istam in mente vestra, sicut ipsa vos reclusit in sua.
 
 ### IV. Ad Hugonem S. militiae priorem.--Docet qua ratione bellum spirituale sit agendum.
 
 
-[0598B] {#pl.153.0598b}
+[598B] {#pl.153.598b}
 IV. Ad Hugonem S. militiae priorem.--Docet qua ratione bellum spirituale sit agendum.
 Dominis et amicis in Christo charissimis ac reverendissimis, HUGONI, sanctae militiae priori, et omnibus qui reguntur ejus consilio, servi et amici Carthusiae fratres, spiritualium simul et corporalium Christianae religionis hostium victoriam plenariam, et pacem per Christum Dominum nostrum.
 1. Quoniam in revertendo, sicut in veniendo, praesentiae vestrae gratissima allocutione frui nequivimus, visum est nobis ut per litteras vobiscum saltem pauca colloqueremur. Ad corporea quidem bella pugnasque visibiles dilectionem vestram exhortari nequaquam novimus; ad spiritualia vero, in quibus et quotidie versamur, etsi excitare idonei non sumus, admonere saltem desideramus. Frustra quippe exteriores hostes impetimus, si non prius intimos superamus. Et pudendum nimis est et indignum quorumlibet velle ditioni nostrae subjicere agmina, si non prius nostra nobis subjecta fuerint corpora. Quis enim ferat exterius in amplas terras extendere velle nos dominationem, et exiguis cespitibus, id est carnibus nostris, ignominiosam perpeti vitiorum servitutem? Acquiramus itaque, dilectissimi, prius nosmetipsos, ut secure deinceps ad exteros pugnemus inimicos; mentes nostras prius a vitiis, dehinc terras purgemus a barbaris.
 
 
-[0598C] {#pl.153.0598c}
+[598C] {#pl.153.598c}
 2. Non igitur regnet peccatum in nostro mortali corpore ad obediendum desideriis ejus, nec exhibeamus membra nostra arma iniquitatis peccato, sed exhibeamus nos Deo, tanquam ex mortuis viventes, et membra nostra arma justitiae Deo, et si caro concupiscit adversus spiritum indomabiliter. Haec enim, inquit Apostolus, sibi invicem adversantur, ut non quaecunque vultis faciatis. Vellemus namque omni, si fieri posset, carere concupiscentia Sed si in hac vita, quae tota tentatio est, concupiscentia ad plenum carere non possumus, concupiscentiis saltem non serviamus. Ad quod quia viribus nobis parum sufficientes sumus, confortemur in Domino et in potentia virtutis ejus, induamusque armaturam Dei, ut possimus stare adversus insidias diaboli. Non enim, sicut ibidem sequitur, colluctatio nobis est adversus carnem et sanguinem, sed adversus principes et potestates, adversus mundi rectores tenebrarum, contra spiritualia nequitiae in coelestibus, id est contra vitia et eorum incentores nequissimos spiritus. Qui si (quod et David rogat) nostri domiminati non fuerint, tunc immaculati erimus, et emundabimur a delictis maximis.
 
 
-[0599A] {#pl.153.0599a}
+[599A] {#pl.153.599a}
 3. Stemus ergo succincti lumbos nostros in veritate, et calciati pedes in praeparatione Evangelii pacis, in omnibus sumentes scutum fidei, in quo possimus omnia tela nequissimi ignea exstinguere; caput galea salutis obtectum, dexteram gladio salutis munitam habentes. Curramus, non quasi in incertum; pugnemus, non quasi aerem verberantes: sed castigemus corpus nostrum, et subjiciamus servituti, quia hic est hominis, id est animalis ad Dei imaginem conditi, status ordinatissimus, cum et caro servit spiritui, et spiritus subditur Conditori. In hoc bello tanto erit quisque robustior, tantoque, regente et protegente Deo, numerosis prostratis hostibus triumpho gloriosiore sublimior, quanto per omnia sategerit esse humilior; tantoque econtra ad omnia bona infirmior et inconstantior, quanto voluerit esse superbier. Deus enim resistit superbis. Non ergo opus est ut ad debellandos eos aliunde quaeratur pugnator, quibus omnipotens resistit praeliator. Quos contra David dicit: Custodiens parvulos Dominus; atque idipsum expertus in seipso subjunxit: Humiliatus sum et liberavit me. Utamur exemplo, si simili cupimus uti remedio. Faciamus quod fecit, si desideramus quod accepit; humiliemur, ut a malis omnibus liberemur. Apostolus etiam de Domino Jesu Christo: Humiliavit, inquit, semetipsum, factus obediens usque ad mortem, mortem autem crucis. Nec incassum. Propter hoc enim, ait, et Deus exaltavit illum, et donavit illi nomen, quod est super omne nomen, ut in nomine Jesu omne genu flectatur, coelestium, terrestrium, et infernorum; et omnis lingua confiteatur quod Dominus Jesus Christus est in gloria Dei Patris. Et hinc quoque vel maxime sumamus exemplum, si ardemus ad praemium. Faciamus quod fecit, ut sequamur quo praecessit. Sectemur viam tantae humilitatis, ut perveniamus ad gloriam Dei Patris. Omnis enim qui se humiliat exaltabitur, et qui se exultat, humiliabitur, testante eodem Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat Deus, per omnia saecula saeculorum. Amen. Omnipotentissima misericordia, et misericordissima omnipotentia Dei, tam in spiritualibus, quam etiam corporalibus praeliis faciat vos semper et felicissime pugnare et gloriosissime triumphare. Optamus vos bene valere, et in sacris quae tuemini locis, nostri, cum oratis, memoriam habere, charissimi et praestantissimi, et meritis insignissimi fratres. Has litteras per duos diversos nuntios transmisimus, ne quo impedimento (quod absit) non quirent pervenire, quas petimus, ut cunctis fratribus exponi faciatis.
 
 ### V. Ad Innocentium papam II.--Consolatur summum pontificem adversus schismatis molestias.
 
 
-[0600A] {#pl.153.0600a}
+[600A] {#pl.153.600a}
 V. Ad Innocentium papam II.--Consolatur summum pontificem adversus schismatis molestias.
 Domino et Patri charissimo ac reverendissimo apostolicae sedis summo pontifici INNOCENTIO, servi et filii Carthusiae pauperes, illam quam mundus dare non potest pacem, suaeque paternitatis devotam servitutem, et non necessarium licet obsequium.
 Multas ad vestri apostolatus sacratas aures, etc. Vide in Innocentio II, ad an. 1143.
@@ -95,10 +94,10 @@ Multas ad vestri apostolatus sacratas aures, etc. Vide in Innocentio II, ad an. 
 VI. Hugonis Gratianopolitani episcopi, Guigonis et Carthusiensium fratrum epistola ad Patres in synodo I Otrensi congregatos propter necem Thomae, Sancti Victoris Parisiensis prioris, ab impiis crudeliter occisi. (LABBE, Concil., X, col. 975.)
 
 
-[0600B] {#pl.153.0600b}
+[600B] {#pl.153.600b}
 Dominis et Patribus in Christo reverendissimis, archiepiscopis, episcopis et caeteris religiosis personis in praesentem locum defendendae justitiae gratia congregatis, HUGO, Gratianopolitanae Ecclesiae vocatus episcopus, et filii ejus, Carthusiensium pauperum servus inutilis GUIGO, et qui secum sunt fratres, agenda cognoscere, cognita viriliter adimplere per Christum Dominum nostrum.
 Quod homines sumus, ad naturam; quod justi, ad meritum; quod episcopi, vel presbyteri, vel archidiaconi, vel aliquid hujusmodi, ad ecclesiasticum pertinet officium. In primo existimus, in secundo salvamur, in tertio providendi aliis quae subtiliora sunt, potestatem accipimus. Duo ergo priora ad nos, tertium refertur ad proximos. Quod si manifestum fuerit, juxta illud ficulneae evangelicae exemplar, quae tandiu exspectata fructum non attulit, officium nos inutiliter habere susceptum, nulla justa cur in eo relinquamur remanebit occasio. Quid ergo si non solum inutiles Ecclesiae, sed etiam perniciosi, vel verbis vel exemplis exstiterimus? Nonne non solum dejici, sed etiam digni sumus puniri? Etsi igitur beati Thomae, et caeterorum qui recenter lotis in sanguine Agni stolis suis ad coelestia demigrarunt, in conspectu Domini mors pretiosa mundana ultione non egeat, tamen si Ecclesiam Dei, sine qua nec publicae res salvae sunt nec privatae, utilitate careat disciplinae, rogamus supplices et obsecramus, quatenus armatura fidei protecti, et rectitudinis zelo succensi, et sanctorum Mosis, Phinees, Mathathiae, beatorum quoque apostolorum Petri et Pauli adversus Simonem, Ananiam et Barjesu pie desaevientium, maximeque ipsius Domini venditores de templo caedendo proturbantis, exemplis animati, in sacrilegos homicidas ecclesiastici rigoris intrepide gladium producatis, eosque, si fieri potest, omnibus sacrorum officiis privetis et beneficiis, quatenus omnis Israel audiens timeat, et nequaquam ultra quispiam faciat simile. Ipsi enim magis quam homicidae, in quorum cruentas delicias, vota complenda, et odia satianda, sanctorum sunt corpora laniata. Qui nisi tantae nequitiae non solum fructu caruerint, sed et poenam senserint, omnibus apud nos justitiae defensoribus similia sunt metuenda. Valete. Orate pro nobis, et, sacris elevatis dextris super partem mundi in qua siti sumus, benedictionem et obsecrationem profundite. Iterum valete. Participes nos faciat Deus sanctorum operum vestrorum, gestorum et gerendorum. Valete tertio cum reverendis principibus Blesensi et Nivernensi.
 
 
-[153] {#pl.153.153}
+[153] {#pl.153.153.2}
 Carthusia Durbonensis in Provincia, dioecesis Vapincensis. Lumbatae sunt braccae modicae et breves.

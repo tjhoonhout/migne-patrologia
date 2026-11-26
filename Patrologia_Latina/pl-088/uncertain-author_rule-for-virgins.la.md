@@ -1,17 +1,17 @@
 ---
-id: pl.088.1874
-sigla: pl.88.rule-for-virgins
+id: pl.088.1874.la
+work: pl.088.1874
 title: "Rule for Virgins"
-work: "Rule for Virgins"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88–1070C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1874.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Rule for Virgins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Uncertain author  
 **Series**: PL 88  
 **Columns**: 88–1070C  
-
 [88] {#pl.88.88}
 Regula ad virgines
 INCIPIT REGULA CUJUSDAM PATRIS AD VIRGINES.

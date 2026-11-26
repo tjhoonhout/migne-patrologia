@@ -1,17 +1,17 @@
 ---
-id: pl.119.7115
-sigla: pl.119.appendix
+id: pl.119.7115.la
+work: pl.119.7115
 title: "Appendix"
-work: "Appendix"
 creator: "Nicolaus I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 119"
+authority-type: father
+edition: "PL 119"
 columns: "119"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7115.xml)"
 status: current
-anchors: "sigla.reference — {#pl.119.colN}"
+anchors: "migne-column — {#pl.119.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.119.colN}"
 **Author**: Nicolaus I  
 **Series**: PL 119  
 **Columns**: 119  
-
 [119] {#pl.119.119}
 Appendix
 APPENDIX. DECRETA SEU RESCRIPTA NICOLAI PAPAE I EX GRATIANI VOLUMINE Per JOANNEM COCHLAEUM in unum collecta et in viginti titulos distributa. (Apud Mansi, Concil. general. tom. XV.)
@@ -380,5 +379,5 @@ IV. (23, quaest. 8, Si nulla. Ad consulta Bulgarorum.) Si nulla urget necessitas
 V. (24, quaest. 3, Illi qui. Omnibus episcopis.) Illi qui peregrinos vel oratores cujuscunque sancti, sive clericos, sive monachos, vel feminas, aut inermes pauperes depraedati fuerint, vel bona eorum rapuerint, vel in malum eis obviaverint, anathematis vinculo feriantur, nisi digne emendaverint. Pax vero illa, quam 3 treguam Dei dicimus, fideliter observetur, sicut ab archiepiscopis et episcopis uniuscujusque provinciae constituta est. Qui autem eam infregerit excommunicationi subdatur.
 
 
-[119] {#pl.119.119}
+[119] {#pl.119.119.2}
 Deest aliquid. Vide cap. 104 Respons. ad Consult. Bulgar., seu epist. 97. Ob hunc canonem Magdeburgenses Nicolaum I erroris redarguunt, sed valde imperite; cum ille docuerit in nomine Christi baptizare posse eadem ratione qua apostoli Act. II, VIII, X, XI et XIX de falso baptizarunt. Ita Suarez, tomo III de Sacramentis, disputatione 21, sectione 3. Bellarminus lib. IV de Romanis Pontificibus, cap. 12, Nicolaum falsae et erroneae sententiae non aliter quam privatum doctorem adhaesisse ait. Quam sententiam omnes communiter doctores amplectuntur. [SEV. BIN.] Haec non videntur hujus aetatis.

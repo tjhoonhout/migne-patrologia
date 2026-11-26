@@ -1,17 +1,17 @@
 ---
-id: pl.127.1523
-sigla: pl.127.names-of-the-roman-pontiffs-in-order
+id: pl.127.1523.la
+work: pl.127.1523
 title: "Names of the Roman Pontiffs in Order"
-work: "Names of the Roman Pontiffs in Order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1523.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Names of the Roman Pontiffs in Order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Uncertain author  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Nomina pontificum Romanorum per ordinem
 INCIPIUNT Nomina pontificum sanctae Romanae Ecclesiae per ordinem.( Ex ms. codice Vaticano 1353, qui descriptus est sub Paulo II ex vetusto codice 800 annorum ecclesiae Pergamensis. )

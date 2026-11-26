@@ -1,29 +1,28 @@
 ---
-id: pl.116.5469
-sigla: pl.116.poems-of-hartmann
+id: pl.116.5469.la
+work: pl.116.5469
 title: "Poems of Hartmann"
-work: "Poems of Hartmann"
 creator: "Hartmann of Saint Gall"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 116"
-columns: "116–0023"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 116"
+columns: "116–23"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5469.xml)"
 status: current
-anchors: "sigla.reference — {#pl.116.colN}"
+anchors: "migne-column — {#pl.116.colN}"
 ---
 
 # Poems of Hartmann
 
 **Author**: Hartmann of Saint Gall  
 **Series**: PL 116  
-**Columns**: 116–0023  
-
+**Columns**: 116–23  
 [116] {#pl.116.116}
 Carmina Hartmanni
 CARMINA HARTMANNI.
 
 
-[0023] {#pl.116.0023}
+[23] {#pl.116.23}
 ( Vide Patrologiae tom. LXXXVII, col. 30 et seq. )

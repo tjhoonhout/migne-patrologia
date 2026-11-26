@@ -1,17 +1,17 @@
 ---
-id: pl.142.3211
-sigla: pl.142.admonition-on-berno-of-reichenaus-prologue-to-the-tonary
+id: pl.142.3211.la
+work: pl.142.3211
 title: "Admonition on Berno of Reichenau's Prologue to the Tonary"
-work: "Admonition on Berno of Reichenau's Prologue to the Tonary"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3211.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Admonition on Berno of Reichenau's Prologue to the Tonary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Monitum
 MONITUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.151.8412
-sigla: pl.151.privilege-granted-to-the-proto-abbey-of-st-martin
+id: pl.151.8412.la
+work: pl.151.8412
 title: "Privilege granted to the proto-abbey of St. Martin"
-work: "Privilege granted to the proto-abbey of St. Martin"
 creator: "Stephen I of Hungary"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1256B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8412.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Privilege granted to the proto-abbey of St. Martin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Stephen I of Hungary  
 **Series**: PL 151  
 **Columns**: 151–1256B  
-
 [151] {#pl.151.151}
 Privilegium concessum protoabbatiae S. Martini
 SANCTI STEPHANI PRIVILEGIUM PROTOABBATIAE S. MARTINI PANNONIAE CONCESSUM (Anno 1001.)( Acta sanctorum Bolland. Septembr. t. I, p. 494.)

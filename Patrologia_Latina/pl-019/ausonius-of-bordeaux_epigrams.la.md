@@ -1,17 +1,17 @@
 ---
-id: pl.019.2876
-sigla: pl.19.epigrams
+id: pl.019.2876.la
+work: pl.019.2876
 title: "Epigrams"
-work: "Epigrams"
 creator: "Ausonius of Bordeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 19"
+authority-type: father
+edition: "PL 19"
 columns: "19"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2876.xml)"
 status: current
-anchors: "sigla.reference — {#pl.19.colN}"
+anchors: "migne-column — {#pl.19.colN}"
 ---
 
 # Epigrams
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.19.colN}"
 **Author**: Ausonius of Bordeaux  
 **Series**: PL 19  
 **Columns**: 19  
-
 [19] {#pl.19.19}
 Epigrammata
 EPIGRAMMATA.
@@ -31,7 +30,7 @@ Phoebe potens numeris, praeses Tritonia bellis, Tu quoque ab aerio praepes Victo
 ### II. De fera a Caesare interfecta.
 
 
-[0825C] {#pl.19.0825c}
+[825C] {#pl.19.825c}
 II. De fera a Caesare interfecta.
 Cedere quae lato nescit fera saucia ferro, Armatique urget tela cruenta viri, Quam grandes parvo patitur sub vulnere mortes, Et solam lethi vim probat esse manum! Mirantur casusque novos, subitasque ruinas: Quaeritur, et fallit lumina plaga recens. Nec contenta ictos lethaliter ire per artus, Conjungit mortes una sagitta duas. Plurima communi pereunt si fulminis ictu, Haec quoque de coelo vulnera missa putes.
 
@@ -42,7 +41,7 @@ Illyricis regnator aquis, tibi, Nile, secundus, Danubius laetum profero fonte ca
 ### IV. Idem eumdem alloquitur.
 
 
-[0826B] {#pl.19.0826b}
+[826B] {#pl.19.826b}
 IV. Idem eumdem alloquitur.
 Danubius penitis caput occultatus in oris, Totus sub vestra jam ditione fluo. Qua gelidum fontem mediis effundo Suevis, Imperiis gravidas qua seco Pannonias. Et qua dives aquis Scythico solvo ostia ponto: Omnia sub vestrum flumina mitto jugum. Augusto dabitur, sed proxima palma, Valenti. Inveniet fontes hic quoque, Nile, tuos.
 
@@ -57,7 +56,7 @@ Quod leo tam tenui patitur sub arundine lethum, Non vires ferri, sed ferientis a
 ### VII. De matre Augusti.
 
 
-[0826C] {#pl.19.0826c}
+[826C] {#pl.19.826c}
 VII. De matre Augusti.
 Ante omnes alias felix tamen hoc ego dicar: Sive deum peperi femina, sive virum.
 
@@ -68,7 +67,7 @@ Fama est fictilibus coenasse Agathoclea regem, Atque abacum Samio saepe onerasse
 ### IX. De suis poematis.
 
 
-[0826D] {#pl.19.0826d}
+[826D] {#pl.19.826d}
 IX. De suis poematis.
 Est jocus in nostris, sunt seria multa, libellis; Stoicus has partes, has Epicurus agit. Salva mihi veterum maneat dum regula morum; Ludat permistis sobria Musa jocis.
 
@@ -79,21 +78,21 @@ Toxica zelotypo dedit uxor moecha marito; Nec satis ad mortem credidit esse datu
 ### XI. Echo ad pictorem.
 
 
-[0827A] {#pl.19.0827a}
+[827A] {#pl.19.827a}
 XI. Echo ad pictorem.
 Vane, quid affectas faciem mihi ponere, pictor, Ignotamque oculis sollicitare deam? Aeris et linguae sum filia, mater inanis Indicii, vocem quae sine mente gero. Extremos pereunte modos a fine reducens, Ludificata sequor verba aliena meis. Auribus in vestris habito penetrabilis Echo: Et si vis similem pingere, pinge sonum.
 
 ### XII. In simulacrum Occasionis et Poenitentiae.
 
 
-[0827B] {#pl.19.0827b}
+[827B] {#pl.19.827b}
 XII. In simulacrum Occasionis et Poenitentiae.
 Cujus opus? Phidiae, qui signum Pallados, ejus Quique Jovem fecit, tertia palma ego sum. Sum dea quae rara, et paucis OCCASIO nota. Quid rotulae insistis? Stare loco nequeo. Quid talaria habes? Volucris sum. Mercurius quae Fortunare solet, tardo ego, cum volui. Crine tegis faciem. Cognosci nolo; sed heus tu Occipiti calvo es. Ne tenear fugiens. Quae tibi juncta comes? Dicat tibi. Dic rogo quae sis. Sum dea cui nomen nec Cicero ipse dedit. Sum dea quae facti non factique exigo poenas. Nempe ut poeniteat, sic METANOEA vocor. Tu modo dic quid agat tecum? Si quando volavi, Haec manet, hanc retinent quos ego praeterii. Tu quoque, dum rogitas, dum percontando moraris, Elapsam dices me tibi de manibus.
 
 ### XIII. De lepore capto a cane marino.
 
 
-[0827C] {#pl.19.0827c}
+[827C] {#pl.19.827c}
 XIII. De lepore capto a cane marino.
 Trinacrii quondam currentem in littoris ora Ante canes leporem caeruleus rapuit. At lepus: In me omnis terrae pelagique rapina est, Forsitan et coeli, si canis astra tenet.
 
@@ -104,7 +103,7 @@ Tam segnis scriptor quam lentus, Pergame, cursor, Fugisti, et primo captus es in
 ### XV. In eumdem Pergamum.
 
 
-[0827D] {#pl.19.0827d}
+[827D] {#pl.19.827d}
 XV. In eumdem Pergamum.
 Pergame, non recte punitus: fronte subisti Supplicium lentae quod meruere manus. At tu, qui dominus, peccantia membra coerce. Injustum falsos excruciare reos. Aut inscribe istam, quae non vult scribere, dextram, Aut profugos ferri pondere necte pedes.
 
@@ -115,7 +114,7 @@ Laidas et Glyceras, lascivae nomina famae, Conjux in nostro carmine cum legeret,
 ### XVII. Ad uxorem suam.
 
 
-[0828A] {#pl.19.0828a}
+[828A] {#pl.19.828a}
 XVII. Ad uxorem suam.
 Uxor, vivamus, quod viximus, et teneamus Nomina quae primo sumpsimus in thalamo; Nec ferat ulla dies, ut commutemur in aevo; Quin tibi sim juvenis, tuque puella mihi. Nestore sim quamvis provectior, aemulaque annis Vincas Cumanam tu quoque Deiphoben; Nos ignoremus quid sit matura senectus. Scire aevi incertum, non numerare decet.
 
@@ -126,14 +125,14 @@ Qui primus, MEROE, nomen tibi condidit, ille Thesidae nomen condidit Hippolyto. 
 ### XIX. Nemesis e Graeco.
 
 
-[0828B] {#pl.19.0828b}
+[828B] {#pl.19.828b}
 XIX. Nemesis e Graeco.
 Me lapidem quondam Persae advexere, tropaeum Ut fierem bello; nunc ego sum NEMESIS. At sicut Graecis victoribus adsto tropaeum, Punio sic Persas vaniloquos Nemesis.
 
 ### XX. De varietate fortunae, e Graeco.
 
 
-[0828C] {#pl.19.0828c}
+[828C] {#pl.19.828c}
 XX. De varietate fortunae, e Graeco.
 Thesauro invento, qui limina mortis inibat, Liquit ovans laqueum quo periturus erat. At qui, quod terrae abdiderat, non repperit aurum, Quem laqueum invenit, nexuit, et periit.
 
@@ -148,7 +147,7 @@ Excipis adverso quod pectore vulnera septem; Arma superveheris quod, Thrasybule,
 ### XXIII. De Lacaena matre.
 
 
-[0828D] {#pl.19.0828d}
+[828D] {#pl.19.828d}
 XXIII. De Lacaena matre.
 Mater Lacaena clypeo obarmans filium, Cum hoc, inquit, aut in hoc redi.
 
@@ -159,7 +158,7 @@ Quidam superbus opibus et fastu tumens, Tantumque verbis nobilis, Spernit vigent
 ### XXV. Antisthenes, Cynicus philosophus.
 
 
-[0829A] {#pl.19.0829a}
+[829A] {#pl.19.829a}
 XXV. Antisthenes, Cynicus philosophus.
 Inventor primus Cynices ego. Quae ratio isthaec? Alcides multo dicitur esse prior; Alcida quondam fueram doctore secundus, Nunc ego sum Cynices primus, et ille deus.
 
@@ -170,7 +169,7 @@ Discipulus nulli melior, meliorve magister, Ε ἰς ἀρετὴν συνέβη
 ### XXVII. Libero patri.
 
 
-[0829B] {#pl.19.0829b}
+[829B] {#pl.19.829b}
 XXVII. Libero patri.
 Αἰγύπτου μὲν Ὄσιρις ἐγὼ, Μυσῶν δὲ Φανάκης, Βάκχος ἐνὶ ζωοῖσιν, ἐνὶ φθιμένοις Ἀϊδωνεὺς, Πυρογενὴς, δίκερως, Τιτανολέτης Διόνυσσος.
 
@@ -181,7 +180,7 @@ Ogygia me Bacchum vocat; Osirin Aegyptus putat; Mysi Phanacen nominant; Dionyson
 ### XXIX. In Corydonem marmoreum.
 
 
-[0829C] {#pl.19.0829c}
+[829C] {#pl.19.829c}
 XXIX. In Corydonem marmoreum.
 Αἲξ, χίμαρος, πήρη, ποιμὴν, ῥαβδοῦχος, ἐλαίη, Ε ἷς λίθος ἐκ πάντων λιτὸς ἐγὼ Κορύδων.
 
@@ -200,14 +199,14 @@ Si tineas, cariemque pati te, charta, necesse est, Incipe versiculis anteperire 
 ### XXXIII. De nomine cujusdam Lucii, sculpto in marmore.
 
 
-[0830A] {#pl.19.0830a}
+[830A] {#pl.19.830a}
 XXXIII. De nomine cujusdam Lucii, sculpto in marmore.
 Lucius una quidem, geminis sed dissita punctis Littera: praenomen sic L nota sola facit. Post M incisum est: puto sic M non tota videtur. Dissiluit saxi fragmine laesus apex. Nec quisquam, Marius, seu Marcius, anne Metellus Hic jaceat, certis noverit indiciis. Truncatis convulsa jacent elementa figuris, Omnia confusis interiere notis. Miremur periisse homines? monumenta fatiscunt, Mors etiam saxis, nominibusque venit.
 
 ### XXXIV. De Sabina uxore.
 
 
-[0830B] {#pl.19.0830b}
+[830B] {#pl.19.830b}
 XXXIV. De Sabina uxore.
 Sive probas Tyrio textam subtegmine vestem: Seu placet inscripti commoditas tituli: Ipsius hoc dominae concinnat utrumque venustas, Has geminas artes una Sabina colit.
 
@@ -222,7 +221,7 @@ Licia qui texunt et carmina; carmina Musis, Licia contribuunt, casta Minerva, ti
 ### XXXVII. De Chresto et Acindyno fratribus.
 
 
-[0830C] {#pl.19.0830c}
+[830C] {#pl.19.830c}
 XXXVII. De Chresto et Acindyno fratribus.
 Χρηστὸς, Ἀκίνδυνος, εἰσὶν ἀδελφεοὶ, οἰκτρὰ δὲ τέκνα, Moribus ambo malis, nomina falsa gerunt. Οὐδ οὗτος χρηστὸς, οὐδ οὗτος ἀκίνδυνός ἐστιν. Una potest ambos littera corrigere. Αἴκεν Χρηστὸς ἕλη, Ἀκίνδυνος ἄλφ ἀπολέσση· Κίνδυνος hic fiet; frater Ἄχρηστος erit.
 
@@ -237,7 +236,7 @@ Emptis quod libris tibi bibliotheca referta est; Doctum, et grammaticum te, Phil
 ### XL. In statuam Rufi, rhetoris semiviri, et elinguis.
 
 
-[0830D] {#pl.19.0830d}
+[830D] {#pl.19.830d}
 XL. In statuam Rufi, rhetoris semiviri, et elinguis.
 Rhetoris haec Rufi statua est. Nil verius. Ipsa est. Ipsa adeo linguam non habet, et cerebrum. Et riget, et surda est, et non videt. Omnia Rufi. Unum dissimile est. Mollior ille fuit.
 
@@ -248,7 +247,7 @@ Elinguem quis te dicentis imagine pinxit? Dic mihi, Rufe. Taces. Nil tibi tam si
 ### XLII. De eadem tabula.
 
 
-[0831A] {#pl.19.0831a}
+[831A] {#pl.19.831a}
 XLII. De eadem tabula.
 HAEC Rufi tabula est. Nil verius. Ipse ubi Rufus? In cathedra. Quid agit? Hoc, quod et in tabula.
 
@@ -267,7 +266,7 @@ Rufus vocatus rhetor olim ad nuptias, Celebri (ut fit) convivio, Grammaticae ut 
 ### XLVI. Imago Rufi rhetoris.
 
 
-[0831B] {#pl.19.0831b}
+[831B] {#pl.19.831b}
 XLVI. Imago Rufi rhetoris.
 ORE pulchro, et ore muto. Scire vis quae sim? Volo. Imago Rufi rhetoris Pictavici. Diceret sed ipse, vellem, Rhetor hoc mi. Non potest. Cur? Ipse rhetor est imago imaginis.
 
@@ -282,7 +281,7 @@ Pera, polenta, tribon, baculus, scyphus, arcta supellex Ista fuit Cynici: sed pu
 ### XLIX. De Croeso, et eodem Diogene.
 
 
-[0831C] {#pl.19.0831c}
+[831C] {#pl.19.831c}
 XLIX. De Croeso, et eodem Diogene.
 Effigiem, rex Croese, tuam, ditissime regum, Vidit apud manes Diogenes Cynicus. Constitit utque procul, solito majore cachinno Concussus, dixit: Quid tibi divitiae Nunc prosunt, regum rex o ditissime, cum sis Sicut ego solus, me quoque pauperior? Nam quaecumque habui, mecum fero: cum nihil ipse Ex tantis tecum, Croese, feras opibus.
 
@@ -293,7 +292,7 @@ Daedale, cur vana consumis in arte laborem? Me potius clausae subjice Pasiphaae.
 ### LI. Eadem de se.
 
 
-[0831D] {#pl.19.0831d}
+[831D] {#pl.19.831d}
 LI. Eadem de se.
 Errasti, attendens haec ilia nostra, juvence. Non manus artificis lac dedit uberibus.
 
@@ -308,7 +307,7 @@ Me vitulus cernens, immugiet. Irruet in me Taurus amans. Pastor cum grege mittet
 ### LIV. De eadem Myronis bucula.
 
 
-[0832A] {#pl.19.0832a}
+[832A] {#pl.19.832a}
 LIV. De eadem Myronis bucula.
 Aerea mugitum poterat dare vacca Myronis: Sed timet artificis deterere ingenium. Fingere nam similem vivae, quam vivere, plus est; Nec sunt facta dei mira, sed artificis.
 
@@ -323,7 +322,7 @@ Necdum caduco sole, jam sub vespere, Ageret juvencas cum demum pastor suas, Suam
 ### LVII. De eadem bucula.
 
 
-[0832B] {#pl.19.0832b}
+[832B] {#pl.19.832b}
 LVII. De eadem bucula.
 Unam juvencam pastor forte amiserat, Numerumque jussus reddere, Me defuisse conquerebatur, sequi Quae noluissem caeteras.
 
@@ -334,14 +333,14 @@ Vallebanae (nova res, et vix credenda poetis: Sed quae de vera promitur historia
 ### LIX. De Achilla, qui dissecuit calvariam.
 
 
-[0832C] {#pl.19.0832c}
+[832C] {#pl.19.832c}
 LIX. De Achilla, qui dissecuit calvariam.
 Abjecta in triviis inhumati glabra jacebat Testa hominis, nudum jam cute calvitium. Fleverunt alii: fletu non motus Achillas, Insuper et silicis verbere dissecuit. Eminus ergo icto rediit lapis ultor ab osse: Auctorisque sui frontem oculosque petit. Sic utinam certos manus impia dirigat ictus, Auctorem ut feriant tela retorta suum.
 
 ### LX. De Alcone medico, et Diodoro haruspice.
 
 
-[0832D] {#pl.19.0832d}
+[832D] {#pl.19.832d}
 LX. De Alcone medico, et Diodoro haruspice.
 Languenti Marco dixit Diodorus haruspex, Ad vitam non plus sex superesse dies. Sed medicus divis fatisque potentior Alcon: Falsum convicit illico haruspicium, Tractavitque manum victuri, ni tetigisset. Illico nam Marco sex periere dies.
 
@@ -352,7 +351,7 @@ Alcon hesterno signum Jovis attigit. Ille, Quamvis marmoreus, vim patitur medici
 ### LXII. In Eunomum medicum.
 
 
-[0833A] {#pl.19.0833a}
+[833A] {#pl.19.833a}
 LXII. In Eunomum medicum.
 Languentem Caium moriturum dixerat olim Eunomus: evasit fati ope, non medici. Paulo post ipsum videt, aut vidisse putavit Pallentem, et multa mortis in effigie. Quis tu? Caius, ait. Vivisne? Hic abnuit. At quid Nunc agis hic? Missu Ditis, ait, venio. Ut, quia notitiam rerumque hominumque tenerem, Accirem medicos. Eunomus obriguit. Tum Caius: Metuas nihil, Eunome; dico ego et omnes, Nullum qui saperet, dicere te medicum.
 
@@ -363,7 +362,7 @@ Latratus catulorum, hinnitus fingis equorum, Caprigenumque pecus, lanigerosque g
 ### LXIV. Ex Graeco, ἀρχὴ τὸ ἥμισυ παντός.
 
 
-[0833B] {#pl.19.0833b}
+[833B] {#pl.19.833b}
 LXIV. Ex Graeco, ἀρχὴ τὸ ἥμισυ παντός.
 Incipe. Dimidium facti est, coepisse. Supersit Dimidium. Rursum hoc incipe: et efficies.
 
@@ -374,7 +373,7 @@ Gratia, quae tarda est, ingrata est. Gratia namque Cum fieri properat, gratia gr
 ### LXVI. Idem.
 
 
-[0833C] {#pl.19.0833c}
+[833C] {#pl.19.833c}
 LXVI. Idem.
 Si bene quid facias, facias cito; nam cito factum Gratum erit: ingratum gratia tarda facit.
 
@@ -389,7 +388,7 @@ Daphnen et Nioben saltavit simius idem, Ligneus ut Daphne, saxeus ut Niobe.
 ### LXIX. Dodralis potio.
 
 
-[0833D] {#pl.19.0833d}
+[833D] {#pl.19.833d}
 LXIX. Dodralis potio.
 Dodra ex dodrante est. Sic collige: jus, aqua, vinum, Sal, oleum, panis, mel, piper, herba, novem.
 
@@ -408,7 +407,7 @@ Doctus Hylas caestu, Phegeus catus arte palaestrae, Clarus Olympiacis et Lycus i
 ### LXXIII. De Narcisso, qui sui ipsius amore captus erat.
 
 
-[0834A] {#pl.19.0834a}
+[834A] {#pl.19.834a}
 LXXIII. De Narcisso, qui sui ipsius amore captus erat.
 Si cuperes alium, posses, Narcisse, potiri. Nunc tibi amoris adest copia: fructus abest.
 
@@ -419,7 +418,7 @@ Quid non ex hujus forma pateretur amator, Ipse suam qui sic deperit effigiem?
 ### LXXV. In Echo dolentem propter mortem Narcissi.
 
 
-[0834B] {#pl.19.0834b}
+[834B] {#pl.19.834b}
 LXXV. In Echo dolentem propter mortem Narcissi.
 Commoritur, Narcisse, tibi resonabilis Echo, Vocis ad extremos exanimata modos. Et pereuntis adhuc gemitum resecuta querelis, Ultima nec etiam verba loquentis amat.
 
@@ -438,7 +437,7 @@ Delia, vos miramur: et est mirabile, quod tam Dissimiles estis, tuque sororque t
 ### LXXIX. In Venerem anadyomenen.
 
 
-[0834C] {#pl.19.0834c}
+[834C] {#pl.19.834c}
 LXXIX. In Venerem anadyomenen.
 Emersam pelagi nuper genitalibus undis Cyprin Apellei cerne laboris opus: Ut complexa manu madidos salis aequore crines Humidulis spumas stringit utraque comis. Jam tibi nos, Cypri, Juno inquit et innuba Pallas, Cedimus, et formae praemia deferimus.
 
@@ -449,7 +448,7 @@ Dum dubitat natura, marem, faceretne puellam: Factus es, o pulcher, pene puella,
 ### LXXXI. De quodam Silvio Bono, qui erat Brito.
 
 
-[0834D] {#pl.19.0834d}
+[834D] {#pl.19.834d}
 LXXXI. De quodam Silvio Bono, qui erat Brito.
 Silvius ille Bonus, qui carmina nostra lacessit, Nostra magis meruit disticha Brito Bonus.
 
@@ -468,7 +467,7 @@ Nemo bonus Brito est: si simplex Silvius esse Incipiat, simplex desinat esse Bon
 ### LXXXV. De eodem.
 
 
-[0835A] {#pl.19.0835a}
+[835A] {#pl.19.835a}
 LXXXV. De eodem.
 Silvius hic Bonus est. Sed Brito est Silvius idem. Simplicior res est, credite, Brito malus.
 
@@ -483,7 +482,7 @@ Pars te Furippum vocitat, pars vero Furippum, Altera producens, altera corripien
 ### LXXXVIII. Epicuri opinio.
 
 
-[0835B] {#pl.19.0835b}
+[835B] {#pl.19.835b}
 LXXXVIII. Epicuri opinio.
 Quod est beatum, morte et aeternum carens, Nec sibi parit negotium, nec alteri.
 
@@ -498,21 +497,21 @@ Illo ego sum Dido vultu, quem conspicis, hospes, Assimilata modis pulchraque mir
 ### XCI. In Faustulum staturae brevis Anicii Probini.
 
 
-[0835C] {#pl.19.0835c}
+[835C] {#pl.19.835c}
 XCI. In Faustulum staturae brevis Anicii Probini.
 Faustulus insidens formicae, ut magno elephanto, Decidit, et terrae terga supina dedit. Moxque idem ad mortem est mucltatus calcibus ejus, Perditus ut posset vix retinere animam. Vix tamen est fatus: Quid rides, improbe Livor, Quod cecidi? cecidit non aliter Phaeton.
 
 ### XCII. In Medaeae imaginem.
 
 
-[0835D] {#pl.19.0835d}
+[835D] {#pl.19.835d}
 XCII. In Medaeae imaginem.
 Medaeam vellet cum pingere Timomachi mens, Volventem in natos crudum animo facinus, Immanem exhausit rerum in diversa laborem, Fingeret affectum matris ut ambiguum. Ira subest lacrymis, miseratio non caret ira. Alterutrum videas, ut sit in alterutro. Cunctantem satis est; nam digna est sanguine mater Natorum; tua non dextera, Timomache.
 
 ### XCIII. In eamdem.
 
 
-[0836A] {#pl.19.0836a}
+[836A] {#pl.19.836a}
 XCIII. In eamdem.
 Quis te pictorum simulavit, pessima Colchis, In natos crudum volvere mente nefas? Usque adeone sitis puerorum haurire cruorem, Ut ne picta quidem parcere caede velis? Numnam te pellex stimulat? numne alter Iason, Altera vel Glauce, sunt tibi causa necis? Quin ne picta quidem sis barbara? namque tui vim Cera tenax zeli concipit immodicam. Laudo Timomachum, matrem quod pinxit in ense Cunctantem, prolis sanguine ne maculet.
 
@@ -523,7 +522,7 @@ Insidens caeco graditur pede claudus utroque. Quo caret alteruter, sumit ab alte
 ### XCV. Idem.
 
 
-[0836B] {#pl.19.0836b}
+[836B] {#pl.19.836b}
 XCV. Idem.
 Ambulat insidens caeco, pede captus utroque: Atque alterna subit munia debilitas. Nam caecus claudo pede commodat: ille vicissim Mutua dat caeco lumina pro pedibus.
 
@@ -538,7 +537,7 @@ Intemerata procis, et tot servata per annos, Oscula vix ipsi cognita Telemacho. 
 ### XCVIII. In Grammaticum.
 
 
-[0836D] {#pl.19.0836d}
+[836D] {#pl.19.836d}
 XCVIII. In Grammaticum.
 Felix grammaticus non est: sed nec fuit umquam: Nec quisquam est felix nomine grammaticus. At si quis felix praeter fatum exstitit umquam: Is demum excessit grammaticos canonas.
 
@@ -549,7 +548,7 @@ Arma virumque docens, atque arma virumque peritus Non duxi uxorem, sed magis arm
 ### C. De Auxilio Grammatico.
 
 
-[0837A] {#pl.19.0837a}
+[837A] {#pl.19.837a}
 C. De Auxilio Grammatico.
 Emendata potest quaenam vox esse magistri, Nomen qui proprium cum vitio loquitur? Auxilium te nempe vocas, inscite magister, Da rectum casum: jam Solicismus eris.
 
@@ -560,7 +559,7 @@ Nec Stygiis lucis ineunt sua foedera fratres Oedipodionidae, de misero ah miseri
 ### CII. De ingratis ex Menandro.
 
 
-[0837B] {#pl.19.0837b}
+[837B] {#pl.19.837b}
 CII. De ingratis ex Menandro.
 Nil homine terra pejus ingrato creat. Vicinus, hospes, notus, ignotus, cliens, Et si qua genera civium sunt id genus, Si quid petenti promptus opis impertias, Ut misereare, gratia actutum perit.
 
@@ -571,7 +570,7 @@ Discere si cupis, a doctis quam multa licebit. Quae nosti, meditando velis inole
 ### CIV. De fortunae varietate.
 
 
-[0837C] {#pl.19.0837c}
+[837C] {#pl.19.837c}
 CIV. De fortunae varietate.
 Fortuna numquam sistit in eodem statu. Semper movetur: variat, et mutat vices, Et summa in imum vertit, ac versa erigit.
 
@@ -590,14 +589,14 @@ Puer, notarum praepetum Solers minister, advola. Bipatens pugillar expedi, Cui m
 ### CVIII. Ausonius Hesperio filio salutem.
 
 
-[0838B] {#pl.19.0838b}
+[838B] {#pl.19.838b}
 CVIII. Ausonius Hesperio filio salutem.
 Ignota aeternae ne sint tibi tempora Romae, Regibus, et patrum ducta sub imperiis, Digessi Fastos, et nomina perpetis aevi: Sparsa jacent Latiam si qua per historiam. Sit tuus hic fructus, vigilatas accipe noctes. Obsequitur studio nostra lucerna tuo. Tu quoque venturos per longum consere Janos. Ut mea congessit pagina praeteritos. Exemplum jam patris habes: ut protinus et te Aggreget Ausoniis purpura consulibus.
 
 ### CIX. Supputatio ab urbe condita in consulatum nostrum.
 
 
-[0838C] {#pl.19.0838c}
+[838C] {#pl.19.838c}
 CIX. Supputatio ab urbe condita in consulatum nostrum.
 Annis undecies centum conjunge quaternos, Undecies unumque super trieterida necte: Haec erit aeternae series ab origine Romae.
 
@@ -608,10 +607,10 @@ Urbis ab aeternae deductam rege Quirino Annorum seriem cum, Procule, accipies: M
 ### CXI. In fine ejusdem libri additi.
 
 
-[0838D] {#pl.19.0838d}
+[838D] {#pl.19.838d}
 CXI. In fine ejusdem libri additi.
 Hactenus ascripsi Fastos. Si sors volet, ultra Adjiciam. Si non, qui legis, adjicies. Scire cupis, qui sim? titulum qui quartus ab imo est Quaere; leges nomen Consulis Ausonii. 1
 
 
-[19] {#pl.19.19}
+[19] {#pl.19.19.2}
 NOTA. In hisce postremis quatuor epigrammatibus animadverti potest auctorem fastorum a se digestorum meminisse. Quod autem opusculum deperditum est.

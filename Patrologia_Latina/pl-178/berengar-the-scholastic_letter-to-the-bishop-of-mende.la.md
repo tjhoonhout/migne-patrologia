@@ -1,17 +1,17 @@
 ---
-id: pl.178.3093
-sigla: pl.178.letter-to-the-bishop-of-mende
+id: pl.178.3093.la
+work: pl.178.3093
 title: "Letter to the Bishop of Mende"
-work: "Letter to the Bishop of Mende"
 creator: "Berengar the Scholastic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3093.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Letter to the Bishop of Mende
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Berengar the Scholastic  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Epistola ad episcopum Mimatensem
 EPISTOLA EJUSDEM BERENGARII, AD EPISCOPUM MIMATENSEM.
@@ -46,5 +45,5 @@ Damnaverat Abaelardum praeceptorem meum, virum fidei buccinam, legis armarium, i
 1 Tunc, inquiunt, non percussisti quando dixisti: « Apud religiosos patella psalmus est, et pinguis refectio alleluia? » Fratres, indulgete, nihil laesi vos. In incerto locutus sum. Indeterminate garrivi. Nullum specialiter flagellavi. Ut Apollo cassum oraculum emisi, quasi aerem verberans. Sed, ut video, quidquid dicam, aut erit, aut non. Cur alienam vobis sarcinam imposuistis? Cur jaculo non ad vos destinato munditiam vestram exulcerastis? Dixi: « Apud religiosos patella psalmus est, et pinguis refectio alleluia. » Quid ad vos? Et Magalonenses religiosi sunt, et canonici beati Rufi religiosi. Apollo coelum [ f. jaculum] contorsit in aera, et ne cadat incassum spontaneos vulneri vos offertis. Quis unquam vidit os aperire, ut sagittam reciperet? Ego quidem, fratres, alias arcum intenderam, sed vos ferrum volatile retinuistis. Renui, ferre volebam; sed vos charitate commoti, vulnera ejus in vestram trahitis sanitatem. Credite mihi, non adeo fui plenus agave, id est furore, ut in vos emitterem filiam pharetrae meae. Ergo ignoscite innocenti. Et aliud inquiunt. « Cur Cyclopas conduximus, ut fulmina fabricent in caput tuum? » Quid, quaeso? Tunc, inquiunt, dixisti: « Episcopus vester non Mimatensium, sed mimorum est episcopus. » Libet exclamare cum Jeremia propheta: Vae tibi, mater mea, quare genuisti me virum rixae et doloris in universa terra? (Jer. XV.) Ubi et quando, quaeso, talia eructavi? Tunc forsitan quando extra mundum nundinas celebravi, tales blasphemias vestro episcopo imprimebam. Nam vere fateor, in nullo de eo talia delatravi. « Aliud est, inquiunt, cur te nostro inebriemus aceto. » Quid est? De nobis, inquiunt, dixisti: « Donatus vester vulgus est. » Terretis me, fratres, novitatibus vestris; et contra portenta quae fingitis frontem cruce signabo: In nomine Patris, et Filii, et Spiritus sancti. Quid est quod dicitis? Ultra Sauromatas fugere hinc libet et glacialem Oceanum . . . . Vera est utique prophetia illa: « Fictio veritatem in exsilium mittet. » Hoc, fratres, fingere potuistis? Sed ut majori auctoritate in aures publicas prodeant, me talium facitis inventorem. Jurem me non dixisse? Sed quasi mons pariat murem, ridebitis. Recognoscam? Sed virtutem crucis statim sentiam experimento. Quid igitur faciam? Veniam rogo innocens; et, si magis placet, veniam postulo reus. Ad cumulum autem satisfactionis sextarium mei sanguinis offero vobis. Parcite igitur, fratres, parcite; et criminatione nostrae personulae ora vestra nolite foedare. Lingua enim vestris laudibus militat, et ecclesiae vestrae pius sum praedicator ubique. Hanc humilitatem absens vobis praesenti pagina mitto, quam praesens una [ f. viva] voce, et si vita comes fuerit, praesens exhibebo.
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Hoc invenitur in prologo cujusdam tractatus, quem fecit de incarnatione Christi, ad Benedictum canonicum.

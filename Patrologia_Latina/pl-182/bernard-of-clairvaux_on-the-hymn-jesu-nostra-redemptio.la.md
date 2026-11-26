@@ -1,17 +1,17 @@
 ---
-id: pl.182.3189
-sigla: pl.182.on-the-hymn-jesu-nostra-redemptio
+id: pl.182.3189.la
+work: pl.182.3189
 title: "On the Hymn: Jesu, nostra redemptio"
-work: "On the Hymn: Jesu, nostra redemptio"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182–1134"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3189.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # On the Hymn: Jesu, nostra redemptio
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182–1134  
-
 [182] {#pl.182.182}
 Super hymnum: Jesu, nostra redemptio
 SUPER HYMNUM: JESU NOSTRA REDEMPTIO.

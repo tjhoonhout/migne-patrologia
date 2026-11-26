@@ -1,17 +1,17 @@
 ---
-id: pl.074.1338
-sigla: pl.74.index-of-things
+id: pl.074.1338.la
+work: pl.074.1338
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1338.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Index rerum
 INDEX RERUM.
@@ -105,5 +104,5 @@ X
 Z Zachaeus monachus regio morbo inficitur, 136. Tota vita pane et sale fuit con eutus, ibid. Ejus in laboribus et dolore manuum patientia, 136, 137. Signat se cruce cubitum iturus, 137. Nannum ejus dolor medicina angetur, 137. Anno integro se deflet, ibid. Ejus biduana jejunia, ibid. Moritur, ibid. Zachaeus abbas futura praevidet, 902. 930. Voluptates mundi cum amaritudine digeruntur, 299. Voluptates aeternarum rerum praesentibus anteponendae, idque longa et pulchra oratione docetur, 299. Voluptatibus imperandum, 323. Voluptatibus servire est Pharaoni obnoxium esse, 903. Votum concipit Pachomius sub conditione, 114. Vetum castitatis, 315. Votum vitae monasticae septennis emittit Euphraxia, 253. Votum monasticae vitae cum conditione emittens, periculo eripitur, 857. Votum Petri peregrinandi in montem Sina, 891. Item Alexandriam ad sanctum Menam, ibid. Item Jerosolymam ad sepulcrum Christi, ibid. Votum abstinendi a carnibus violanti caro lapidescit, 852. Voti violatrix a daemone possidetur, 127. Voti violationem Pachomius in spiritu cognoscit, ibid. Vota persolvere gestit Josaphat, 328. Vovetur puer a parentibus Deo, 840. Vulcanus non est Deus, 306. Vultus Abraham eremitae sanctitatis imago, 145. Xenia nec dant nec accipiunt religiosi se visitantes, 124. Xenodochium exstruit Claudia mater Eugeniae, 346. Xenodochium in monte Nitriae prope ecclesiam, 713. Xenodochia aedificat Joannes Eleemosynarius, 203. Zeno imperator ob gravius delictum divinitus puniendus per eleemosynas punitionem evadit, 914, 915.--Zeno Basilii discipulus in sepulcro, degit, 827. Utensilia nulla habet, ibid. Pane et aqua vivit, ibid. Non bibit aquam Caesarea pestem precibus suis avertit, ibid. Zacharias Joannis Eleemosynarii discipulus in pauperes multum liberalis, 180. Zacharias abbas, 562. Monachum censet, qui seipsum necessitatibus subjecerit, ibid. Zacharias discipulus Moysis, 513, 623, 668. Palii conculcatione vetum monachum declarat, ibid. Zardan monet Josaphat, de Barlaam extero homine ablegando, 289. Eo audiente exponitur summa doctrinae Christianae, 290. Ejus mentem explorat Josaphat, atque ad fidem suscipiendam hortatur, 290. A Josaphat discedit, 292. Morbum simulat, ibid. Abenner regem adit, eique omnia quae filio ejus Josaphat evenerant aperit, 293. Zareas magus putatur a Christo missus, 341. Heliopoli cum sancto Heleno disputat, ibid. Ab eodem in testimonium missionis ad ignem provicatur, 342. Reluctans et invitus a populo igni traditur, ibid. Semiustus a sancto Heleno eripitur, et a populo a regione illa ejecitur, ibid. Zebinas etiam senex instituti tenax, 845. Assiduus in oratione, ibid. Hospitalis, 846. Varii ad sepulcrum ejus curantur, ibid. Zelus animarum Pachomii Aprionem Tenty orum episcopum ut ecclesiam in viro quodam pene deserto exstrueret inducentis, in eaque lectoris officio fungentis, 122, 123. Basilii, praeceptorem, condiscipulos et alios ad fidem perducere conantis. 155. Monachi cujusdam, ut sororem meretricem converteret, e solitudine ad civitatem properantis, 532. Ubi Zelus adversum te, illic non subsistas, 601. nisi suo labore allatam, 827. Cognoscitur ex modestia, ibid. Benedictionem ab illo petit Theodoretus, ibid. XL annis in monastica disciplina versatus, ibid. Diligens verbi Dei auditor et mensae Dominicae participator, ibid. Ejus oratione Isauris caligant oculi, et ab angelis pelluntur, 828. Facultates suas per Alexandrum episcopum curat distribui, ibid. Feliciter moritur, ibid. Zenon humilia sectanda docet, 592. Item Deum solum esse mundum, 598. Zolius emit Petrum Telonearium triginta numismatibus, 190. Zoili lectoris varia pietatis exercitia, 913. Zosimas monachus in monasterio Palaestinorum, 382. Ejus perfectio, 382. Frequenter psallit et meditatur, visionesque habet, ibid. Ab ulnis matris monasterio traditus, ibid. Tentatur superbia perfectionis suae, ibid. Monetur divinitus exire, 383. Monasterium ad Jordanem situm petit ex divina monitione, ibid. Admittitur ab abbate, ibid. Monasterii mores et abstinentiam monachorum cognoscit, 383, 384. Quadragesimae tempore per desertum vagatur, ibid. Orat certis horis ab itinere quiescens, 384. Signat se ad spectri ut putabat occursum, 384. Mariam Aegyptiacam fugientem insequitur, ibid. Mutuam benedictionem petunt, 385. Mutuas orationes postulant, 383. Mariam spiritum esse putans, ab eadem corrigitur, ibid. Redit ad monasterium, 390. Aegrotus remanet in monasterio, ibid. Assumpta Eucharistia ad Mariam properat, 390, Tertio pergit ad Mariam, 391. Invenit corpus ejus exanime, ibid. --Zosimas haereticus, 382. Zosimus Cilix episcopatum renuens ad cellulam suam redit, 899. Babylonis episcopatum ei deferendum divinitas indicatur, ibid.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

@@ -1,17 +1,17 @@
 ---
-id: pl.205.8141
-sigla: pl.205.notice-on-peter-the-chanter
+id: pl.205.8141.la
+work: pl.205.8141
 title: "Notice on Peter the Chanter"
-work: "Notice on Peter the Chanter"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 205"
+authority-type: father
+edition: "PL 205"
 columns: "205"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8141.xml)"
 status: current
-anchors: "sigla.reference — {#pl.205.colN}"
+anchors: "migne-column — {#pl.205.colN}"
 ---
 
 # Notice on Peter the Chanter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.205.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 205  
 **Columns**: 205  
-
 [205] {#pl.205.205}
 Notitia
 NOTITIA( Gallia Christiana, nov. edit., t. VII, col 78.)

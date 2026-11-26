@@ -1,17 +1,17 @@
 ---
-id: pl.124.4738
-sigla: pl.124.historical-notice-on-adrevald-of-fleury
+id: pl.124.4738.la
+work: pl.124.4738
 title: "Historical notice on Adrevald of Fleury"
-work: "Historical notice on Adrevald of Fleury"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4738.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Historical notice on Adrevald of Fleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 124  
 **Columns**: 124  
-
 [124] {#pl.124.124}
 Notitia historica
 NOTITIA HISTORICA IN ADREVALDUM.(Apud Fabricium, Biblioth. med. et inf. Lat.)

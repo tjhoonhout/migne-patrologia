@@ -1,17 +1,17 @@
 ---
-id: pl.219.4088
-sigla: pl.219.disciplinary-index
+id: pl.219.4088.la
+work: pl.219.4088
 title: "Disciplinary Index"
-work: "Disciplinary Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219–1340"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4088.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Disciplinary Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219–1340  
-
 [219] {#pl.219.219}
 Index disciplinaris
 CXIX. INDEX DISCIPLINARIS. ANALOGICE SCILICET, VEL VARIIS SUB TITULIS, EXHIBENS QUIDQUID AD DISCIPLINAM TUM ECCLESIASTICAM TUM MONASTICAM ATTINET, ET IN ANALOGIA ORDINEM SERVANS ALPHABETICUM.

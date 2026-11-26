@@ -1,17 +1,17 @@
 ---
-id: pl.115.7781
-sigla: pl.115.verses
+id: pl.115.7781.la
+work: pl.115.7781
 title: "Verses"
-work: "Verses"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7781.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Verses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Versus
 VERSUS SANCTI PRUDENTII. (Apud Camuzat., Promptuarium ant. Tricass. dioecesis.

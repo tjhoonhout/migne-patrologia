@@ -1,17 +1,17 @@
 ---
-id: pl.184.2210
-sigla: pl.184.on-the-words-of-micah-chapter-6-verse-8
+id: pl.184.2210.la
+work: pl.184.2210
 title: "On the Words of Micah, Chapter 6, Verse 8"
-work: "On the Words of Micah, Chapter 6, Verse 8"
 creator: "Uncertain author (Bernard of Clairvaux?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1135A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2210.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Words of Micah, Chapter 6, Verse 8
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author (Bernard of Clairvaux?)  
 **Series**: PL 184  
 **Columns**: 184–1135A  
-
 [184] {#pl.184.184}
 In verba Michaeae, cap. VI, v. 8
 SERMO In illud Michaeae, cap. VI, V\ 8: « Indicabo tibi, o homo, quid sit bonum, » etc. Tribuitur Bernardo in Spirensi codice impresso anno 1501, non recte inscriptus, De trina qualitate lacrymarum.

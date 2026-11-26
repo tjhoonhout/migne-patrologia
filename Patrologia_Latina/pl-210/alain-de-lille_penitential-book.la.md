@@ -1,17 +1,17 @@
 ---
-id: pl.210.208
-sigla: pl.210.penitential-book
+id: pl.210.208.la
+work: pl.210.208
 title: "Penitential Book"
-work: "Penitential Book"
 creator: "Alain de Lille"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
+authority-type: father
+edition: "PL 210"
 columns: "210"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/208.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Penitential Book
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.210.colN}"
 **Author**: Alain de Lille  
 **Series**: PL 210  
 **Columns**: 210  
-
 [210] {#pl.210.210}
 Liber poenitentialis
 MAGISTRI ALANI AB INSULIS LIBER POENITENTIALIS SIVE METHODUS DIGNE ADMINISTRANDI ET SUSCIPIENDI SACRAMENTUM POENITENTIAE.
@@ -29,7 +28,7 @@ AD LECTOREM PRAEFATIO.
 181 Joannes Trithemius, Lib. De Scriptoribus, Antonius Possevinus in Apparatu sacro, altique plures, opera recensentes Magistri Alani de Insulis, inter ea referunt Libros quatuor de Poenitentia, ad Bituricenses quorum initium sit: Dei gratia Bituricensi, etc. Hujus vero libri non meminerunt. At, prius quidem opus per celebriores quasque totius Belgii bibliothecas, insuper et aliquot externarum provinciarum, studiose quaesitum, reperire nequivi; hoc autem praesens (auctoris etiam nomine insignitum) pluribus in locis offendi: nam in primis, bibliothecam eximii domini Georgii Colvenerii, in alma universitate Duacensi S. Theolog. (nuper) primarii professoris, idem illum continere, testatur ejusdem bibliothecae catalogus, quem nuper mihi transmissum, brevi impressum exhibebit tertia pars bibliothecae Ms. Belgicae, Antonii Sanderi, Iprensis canonici 1 .
 
 
-[0281] {#pl.210.0281}
+[281] {#pl.210.281}
 Aliud exemplar reperi in domestica nostra Dunensi bibliotheca ms. perantiquum, in pergameno exaratum. Tertium ex bibliotheca Sancti Gisleni, ordinis Sancti Benedicti in Hannonia mihi (de licentia Abbatis sui) perhumaniter submisit reverendus dominus Simon Guillemot, ejusdem coenobii bibliothecarius, plane vetustissimum, et nihilominus, cum Dunensi nostro per omnia conveniens, exceptis paucis hinc inde verbis quae in marginibus adnotavi.
 182 Porro, utrum Alanus hoc opusculum a se primo conscriptum, postea auxerit, vel aliud ab hoc omnino diversum composuerit, quod Bituricensi archiepiscopo dedicaverit, me latet. Interim, operae pretium duxi, pro confessariorum et poenitentium instructione, opusculum hoc publici juris facere ascriptis in margine locis sententiarum sacrae Scripturae, quae in eodem citantur; quippe, quod bonam et succinctam continet methodum, digne administrandi et suscipiendi poenitentiae sacramentum; ideoque doctissimorum virorum judicio luce dignum. Circa quod tamen praemonitum volui lectorem, Magistrum Alanum dum agit de circumstantiis peccatorum in confessione explicandis, illam sequi sententiam, quae asserit, confitendas esse circumstantias aggravantes intra eamdem speciem, etiam subinde non valde notabiliter aggravantes; cujus contrariam licet jam fere communiter moderna sequatur praxis, Alani tamen sententiam plurimi olim docuerunt auctores antiqui, et etiamnum defendunt recentiores non pauci, viri doctrina clarissimi, quos magno satis numero citat Diana, parte prima, tract. sexto, res. prima. Quinimo doctissimus Franciscus Sylvius, in Comment. ad quaest. 9. Supplementi divi Thomae, articulo secundo quaest. 1. materiam hanc pertractans bene demonstrat, utiliter etiam subinde in confessione exprimi non solum circumstantias aggravantes, verum etiam minuentes. Lege illum, et non miraberis si in Alano nostro similia reperias.
 F. Carolus de VISCH. P. Dunensis.
@@ -41,292 +40,292 @@ INCIPIT LIBER POENITENTIALIS.
 183 A, a, a, Domine Deus, quoniam puer ego sum, et nescio loqui (Jer. I) . Si Jeremias ab utero sanctificatus, a Domino propheta electus, a criminali macula alienus, divina inspiratione edoctus, timens officium praedicationis assumere, et verba Dei resonare, se confessus 2 est puerum, se confessus est blaesum; quomodo nostri temporis homines ab utero immundi, a Domino reprobati, criminalibus nodis impliciti, a divina visitatione deserti, audent sacerdotii culmen ascendere, arcana coelestia balbutire, cum non tantum sint infantes sapientia, et pueri sapiendo, sed senes desipiendo? cum non sint tantum blaesi ad praedicandum, sed muti ad loquendum? 3 . Si Jeremias qui eloquens erat, ad praedicandum Deum, se mutum confitetur, quomodo sacerdos mutus, ad loquendum de Deo se eloquentem fatetur 4 ?
 
 
-[0281B] {#pl.210.0281b}
+[281B] {#pl.210.281b}
 Sacerdotes nostri temporis senes sunt et pueri, de quibus dicitur: « Maledictus elementarius senex 5 . »
 
 
-[0282A] {#pl.210.0282a}
+[282A] {#pl.210.282a}
 Et alibi: Maledictus 6 puer centum annorum (Isa. LXV) . Senes quidem, morum desipientia, pueri lascivia; senes animi imbecillitate, pueri animi instabilitate; senes divini caloris defectu, pueri adulterini caloris effectu. Si tales ad ordines paupertas impellit, Ecclesiae necessitas astringit, superiorum auctoritas cogit, clament A, quia impellit paupertas; clament, A, quia Ecclesiae necessitas astringit; clament, A, quia superiorum auctoritas cogit. Ante sustineant paupertatis insultum, quam periculose aggrediantur sacerdotii onus. Si tamen necessitas ingruit, si rationabiliter superioris auctoritas injungit, se ad ordines dignos praeparent, et dignis moribus se decenter adornent 7 , ut sic sacerdotii onus suscipiant, ut honorem honori impendant; seque reputantes indignos, clament cum Jeremia: A, a, a, Domine Deus, quia sumus pueri, et nescimus loqui; quia ad sapiendum infantes, blaesi ad loquendum, claudi ad operandum.
 
 
-[0283A] {#pl.210.0283a}
+[283A] {#pl.210.283a}
 Sacerdotum quidam sunt blaesi, alii taciturni, alii muti. --Et vere, quidam sacerdotum nostrorum sunt blaesi, quidam taciturni, quidam muti. Blaesi sunt, qui male verba formant; hi sunt, sacerdotes qui divina praedicant, sed vim praedicationis suae in terrenorum emolumentum inclinant. Taciturni sunt, qui raro loquuntur; hi sunt, sacerdotes a quibus rarius arcana coelestia praedicantur; quos aut negligentia retrahit, aut amor avertit, aut timor repellit. Hos negligentia facit torpentes, amor desipientes, timor pusillanimes. Muti vero sunt, qui aut praedicare nesciunt, aut scire contemnunt. De quibus dicitur: Vae vobis, canes muti non valentes latrare (Isa. LVI) . Non valentes, quia nescitis; non volentes, quia contemnitis. Omnes isti clament: A, a, a, quia infirmi ad operandum, quia fragiles ad sciendum, quia tepidi ad diligendum. Istae enim tres miseriae sacerdotibus congruunt; hae tres imbecillitates sacerdotes istos invadunt; scilicet impotentia in bene operando, ignorantia in sciendo, negligentia in Deum diligendo.
 
 
-[0283B] {#pl.210.0283b}
+[283B] {#pl.210.283b}
 Muri inter Deum et sacerdotes, sunt, impotentia, ignorantia, negligentia.--Impotentiae murus perfoditur quatuor modis.--Idem de muro ignorantiae.--Murus quoque negligentiae quatuor modis perforatur.--Muri praedicti totaliter subinde destruuntur. --Isti tres muri sunt inter sacerdotes et Deum positi, ne Deum videre possint per cognitionem; ne ad Deum possint gradi per bonam operationem: et ne ad Deum pervenire queant per charitatem. His tribus muris quidam inclusi clauduntur, a quibus iidem muri perforantur; quidam plenarie muros destruunt; quidam coelesti scala transcendunt. His muris impediuntur, qui ad bene operandum, tardantur impotentia; ad Deum cognoscendum, impediuntur ignorantia; ad Deum diligendum, offenduntur negligentia; 184 hi, ligatis manibus et pedibus, projicientur in tenebras exteriores, ubi erit fletus, et stridor dentium (Matth. XXII) . Quidam muros perforant, quia conantur infirmitatem infirmare, ignorantiae tenebras expellere, negligentiae torporem excutere. Isti quadruplici machina murum impotentiae perfodiunt, et in eo quatuor fenestras constituunt, dum per eleemosynarum largitionem, per jejuniorum austeritatem, per vigiliarum continuationem, per orationis devotionem, quasi per quatuor fenestras sic Deum respiciunt, ut eos respiciat, sic ad Deum orant, ut eos Deus exaudiat; sic ad eum veniunt, ut ipse adveniat. De his fenestris legitur in Cantico amoris: Ecce, sponsus stat post parietem, aspiciens per fenestras, respiciens per cancellos (Cant. II) . Istae tamen fenestrae aliquando ab allophilis obturantur, id est praedictae operationes per quas respicimus Deum, a vitiis impediuntur; dum eleemosynam exstirpat avaritia, jejunium crapula, vigiliam somnolentia, orationem acedia. In secundo muro, scilicet ignorantiae, quatuor sunt fenestrae, dum per creaturas Deus agnoscitur: per ea enim quae facta sunt, invisibilia Dei comprehenduntur (Rom. I) . Dum ratio ad Deum intelligendum 8 movetur; dum homo inspiratur 9 divina inspiratione, dum divina Scriptura disquiritur: dum sic quadruplici investigatione homines Deum inquirunt, quasi per quatuor fenestras eum aspiciunt. Sed hae fenestrae frequenter obturantur, dum in creaturis Creator non legitur, dum homo a divina illustratione 10 deseritur, dum ratio sensualitati ancillatur, dum sacra Scriptura contemnitur. Tertius vero murus scilicet, negligentiae, quadruplici fenestratur foramine; dum Deum diligimus supra nos, proximum juxta nos, corpus infra nos, animam intra nos. Sed has fenestras obturamus, dum Deum postponimus, nosque ipsos negligimus, proximos contemnimus, dum corpora nostra nimis delicate nutrimus. Praedictos vero muros plenarie destruunt, qui jam in aeterna tabernacula recepti, aeternaliter vivunt, qui nec impotentia curvantur, nec ignorantia turbantur 11 , nec charitatis negligentia laxantur.
 
 
-[0284B] {#pl.210.0284b}
+[284B] {#pl.210.284b}
 Muros hos quidam transcendunt. --Illi vero hos muros coelesti scala transcendunt, qui quamvis in carne positi, tamen septiformi gratia praediti, ad divinam contemplationem evadunt, ubi potentia in interna operatione, scientia in contemplatione, charitas in devotione. Hi muri sacerdotes nostros impediunt, iter concludunt, visum impediunt, intentionem offendunt.
 
 
-[0284C] {#pl.210.0284c}
+[284C] {#pl.210.284c}
 Sacerdotes comparantur pueris. --Clament igitur sacerdotes nostri; A, a, a, Domine Deus, nescimus loqui, quia pueri sumus, et nescimus solidioribus cibis uti. Hae enim tres imbecillitates humanae, imminent pueritiae, pueri namque gradi nequeunt, loquendo balbutiunt, solido cibo uti non possunt. In hoc ergo sacerdotes nostri sunt pueri, quia in gradiendo, id est in bene operando aut retrogradi fiunt, dum ad posteriora, id est ad terrena respiciunt, vel ad scandalum criminalium peccatorum offendunt, vel in abyssum obstinationis ruunt. Loqui vero nesciunt, quia aut fatua eructant, aut terrena plusquam coelestia commendant, aut vera tacent 12 , aut plenarie silent.
 
 
-[0284D] {#pl.210.0284d}
+[284D] {#pl.210.284d}
 Corpus Dominicum cibus est quibusdam salubris, aliis insalubris. --Solidiori vero cibo uti non possunt, quia ad deglutiendum vel masticandum infirmi sunt. Cibus solidus et grandium, est corpus Dominicum, quod parvulos sensibus enecat, provectos vivificat, graviter aegrotantibus est ad ruinam, sanis ad sanitatis tutelam. Cibus tamen iste, aegrotantibus est medicina, si sumatur cum debitae considerationis cautela, ut aegrotus culpa, ducatur 13 poenitentia ut coelesti medico promittat obedientiam, morbi vitare causa. Idem cibus, sanis est refectio, id est justis provectio. In hoc ergo sacerdotes nostri pueris sunt comparabiles, quia sicut pueri cibo solido non valent uti, quia manus habent invalidas ad tenendum, os ad manducandum, stomachum ad recipiendum; sic, sacerdotes manus habent invalidas ad tractandum coelestes escas, quia manus 185 quas injuste porrigunt ad pecuniam, consequenter extendunt ad eucharistiam; manus quibus illicita palpant, divina mysteria pertractant.
 
 
-[0285A] {#pl.210.0285a}
+[285A] {#pl.210.285a}
 Os etiam habent invalidum et immundum ad capiendum coelestem cibum. Indignum enim est, ut os coelesti pane saginetur, quod multorum ciborum crapula suffocatur. Indignum certe est, ut in os illud introeat veritas, per quod eructatur falsitas. Stomachus etiam mentis terrenorum appetitu refectus, coelestes respuit apparatus, et mens amplectens terrenorum cibum, coeleste respuit 14 viaticum. Malo ergo sacerdoti ingruit praedicta vox lamentationis, A, a, a, etc.; bono vero sacerdoti congaudet illa vox exsultationis. Euge serve bone, et fidelis, quia super pauca fuisti fidelis, sapientiam dispensando, supra multa te constituam (Matth. XXV) , Deum diligendo. In die vero judicii, imminebit malis sacerdotibus vox illa timenda et tremenda. Vae, vae, vae, quia pueri fuimus, et loqui nescivimus. Et vere nescierunt loqui in praedicando, praedicationem retorquentes in terrena. Nescierunt loqui in orando, orantes indebita; nescierunt loqui subditis consulendo, loquentes incongrua 15 . Quos enim debent mundare a vitiis, male consulendo, magis deturpant; quos debent ad superna erigere, magis in terrena incurvant: quos debent sanare, profundius vulnerant.
 
 
-[0285C] {#pl.210.0285c}
+[285C] {#pl.210.285c}
 Sacerdotes sunt spirituales medici.--Peccator spiritualis aegrotus est.--Quomodo ad confessionem inducendus. --Sacerdos etenim debet vicem gerere spiritualis medici, subditus debet vicem gerere spiritualis aegroti; sicut enim materialis physicus accedens ad aegrotum, primo verbis mulcet aegrum, compatiens aegroto, se conformat infirmo, verbis blanditur, salutem pollicetur, ut aeger confitenter morbi detegat quantitatem, doloris acredinem; percepta vero morbi quantitate, doloris acredine, consequenter inquirit tempus, quando morbus inceperit, locum ubi morbus eum arripuerit; aetatem cujus aetatis sit. Disquirit quoque causam morbi, et originem, morbi diuturnitatem, minuendi consuetudinem 16 , personae statum, pulsus impetum, corporis gestum, faciei habitum. Bene cognitis morbi circumstantiis, accidentibus infirmitatis, medicus secundum quantitatem morbi, diaetam magis aut minus attenuat, quosdam cibos vetat, alios imperat; aegro vero pejora promittit, nisi injuncta custodiat; consequenter, contraria contrariis curat. Sic sacerdos quasi spiritualis medicus, dum ad eum accedit peccator spiritualis aegrotus, primo debet peccatorem verbis allicere, blandimentis mulcere, ut facilius detegat morbum, detegat peccatum ut melius post peccati detectionem, cum prius praeposuerit blandimenti verba, concludat satisfactionis verba: monens ne erubescentia ductus, suos diffiteatur reatus; ne coram homine fateri crimina vereatur, quia non homini sed Deo confitens loquitur. Nec apud judicem poli confessus pro condemnato tenebitur, sed pro absoluto habebitur: hoc ostendens auctoritate multiplici, quod reatus deletur confessione peccati. Ait enim Auctoritas: Confitemini alterutrum peccata vestra (Jac. V) . Et alibi Dixi confitebor, etc., et tu remisisti impietatem peccati mei (Psal. XXXI) . Item Christus decem leprosis sanatis praecepit ut se ostenderent sacerdotibus (Luc. XVII) . Per quod significatur, quod ille qui laborat lepra spirituali debet se ostendere sacerdoti per confessionem delicti. Praeterea, docens, quod peccatum illud quod in praesenti detegitur, in die judicii tegetur; quod vero in praesenti velatur, in futuro revelabitur. Consequenter, ut reus minus vereatur confiteri peccata, si sacerdos videt eum duci erubescentia, inquirat ab eo in generali utrum hac vel illa laboraverit culpa? ut reus inquisitus, confiteatur quod primum dicere verebatur, verbi gratia: Quaerit utrum illicito coitu laboraverit, vel furto, vel rapina? et sic de aliis.
 
 
-[0286C] {#pl.210.0286c}
+[286C] {#pl.210.286c}
 In peccatis carnis non debent inquiri nimis minuta. --Si vero confessus fuerit, se coitu illicito laborasse, quaerat de specie, utrum fuerit fornicatus, vel adulteratus, vel incestu laboraverit, vel in peccato contra naturam exorbitaverit? Sed non debet ad minutias descendere, quia descendentem ad individua peccatorum, jubet Christus 186 quiescere, ne peccati incogniti inquisitio, det peccandi occasionem, quia qui nimis emungit, elicit sanguinem (Pro. XXXIX) . Et cum jam in omnem terram exierit sonus praedicatorum, hujusmodi minutias investigare, dicimus otiosum; cum hujusmodi inquisitio soleat esse erroris occasio; quia, Nitimur in vetitum semper, cupimusque negata. Unde et de lege veteri dicitur: Lex subintravit ut abundaret delictum (Rom. V) . Cui per legis traditionem quaedam esse peccato innotuerunt, et tunc magis homines in ea exarserunt. Cesset ergo nimis subtilis inquisitio. Exempli causa: Si quis confiteatur se aliquam cognovisse, non quaeram utrum eam cognoverit ante vel retro vel hujusmodi. Similiter de aliis inquirendum est.
 
 
-[0286D] {#pl.210.0286d}
+[286D] {#pl.210.286d}
 17 Bene cognito morbo, detecto peccato, investigare debet tempus, utrum scilicet sit perpetratum peccatum in die festo quando specialiter feriandum est a servili opere, id est peccato. Gravius enim est quod fit diebus festivis.
 
 
-[0287A] {#pl.210.0287a}
+[287A] {#pl.210.287a}
 Praeterea utrum hora deputata orationi peccaverit, vel alia? gravius enim errat, qui vacat amplexibus tempore orationi deputato, quam alio.
 Similiter, circumstantiae temporis considerandae sunt circa alia peccata, per quas aggravantur vel minorantur culpae 18 .
 Status quoque loci considerandus est, utrum subditus peccaverit in loco sacro, an profano? in loco publico, an secreto: gravius enim errat, qui in oratorio peccat, quam in loco profano, similiter, qui in loco publico, quam secreto.
 Inquirenda est quoque aetas, utrum reus sit senex an puer? gravius enim peccat senex, qui rerum habet experientiam, quam puer qui nullam. Considerandus est et sexus, utrum scilicet sit vir vel mulier; quia secundum hoc quod sexus est magis firmus, vel imbecillior, est culpa minor vel gravior.
 
 
-[0287B] {#pl.210.0287b}
+[287B] {#pl.210.287b}
 Praeterea, confitenda est origo peccati, et causa, ut si forte fornicatus fuerit reus, inquirendum erit, utrum deceptus fuerit pecunia, vel peccati dulcedine, vel ebrietate; gravius enim peccat si odore lucri, vel dulcedine blandimenti, quam si ebrietate decipitur. Simili modo, de causa et origine alterius peccati inquirendum est.
 Peccati quoque diuturnitas consideranda est, quia secundum hoc quod peccatum magis duravit vel minus grave est vel gravius.
 
 
-[0287C] {#pl.210.0287c}
+[287C] {#pl.210.287c}
 Debet quoque considerari consuetudo vivendi, utrum reus sit detentus vitio pravae consuetudinis.
 Considerandus etiam quandoque est personae status, utrum peccator dives fuerit vel non; nam magis peccat dives, si furetur, quam pauper, quia majorem causam habet impulsivam pauper ad furtum, quam dives.
 Debet quoque considerari conditio, utrum laicus sit, vel clericus, utrum majoris ordinis sit, vel minoris; quia secundum quod gradus est altior tanto casus gravior.
 Complexio etiam consideranda est, secundum quod signis exterioribus perpendi potest; quia secundum diversas complexiones, unus magis impellitur ad aliquod peccatum, quam alius, quia si cholericus est, magis impellitur ad iram, si melancholicus, magis ad odium; si sanguineus, vel phlegmaticus, ad luxuriam.
 
 
-[0287D] {#pl.210.0287d}
+[287D] {#pl.210.287d}
 Considerandum quoque est, utrum reus passus sit recidivum in aliquo peccato; quia si quis contritus fuerit de aliquo peccato, et iterum incidat in illud, gravius tenetur quam prius.
 Vultus animi figura. --Considerandus est etiam corporis gestus, vel faciei habitus, ut per exteriora comprehendantur interiora, utrum nimirum intensus sit motus mentis ad continendum, vel remissus; quia cum vultus sit quasi animi signaculum, et figura, per vultum, utcunque, potest perpendi quae sit voluntas interna; quia si vultus est in terram demissus, fletibus irriguus, internas contritionis signat cruciatus: si vero facies fuerit erecta, et nulla vestigia gerens tristitiae minor videtur esse poenitentia.
 
 
-[0288A] {#pl.210.0288a}
+[288A] {#pl.210.288a}
 Peccata corporalia et spiritualia.--Spiritualia graviora sunt corporalibus. --Non solum peccantis considerandus est status, verum quoque peccati. Considerandum enim est utrum peccatum sit corporale, an spirituale, utrum scilicet sit natum ex infirmitate carnis an ex vitio animae. 187 Corporalia autem dicuntur peccata, quae ex infirmitate carnis nascuntur, ut, luxuria, crapula, etc. Spiritualia vero, quae ex vitio animae nascuntur, ut, invidia, avaritia, superbia. Caeteris autem circumstantiis relegatis, gravius est peccatum spirituale, quam corporale. Ut etenim testatur Gregorius: « Peccatum carnale est majoris infamiae, et minoris culpae; peccatum Spirituale majoris est culpae, et minoris infamiae. »
 
 
-[0288B] {#pl.210.0288b}
+[288B] {#pl.210.288b}
 Considerandum est quoque, utrum peccatum sit de genere venialium, vel mortalium, quia secundum hoc, major vel minor satisfactio injungenda est.
 Praeterea, inquirendum est, utrum scienter factum sit, vel ignoranter; quia scientia culpam aggravat, ignorantia alleviat; et, cui datum est donum majoris scientiae, transgressor majori subjacebit culpae.
 
 
-[0288C] {#pl.210.0288c}
+[288C] {#pl.210.288c}
 Investigari quoque oportet, utrum peccatum sit tantum voluntatis, an voluntatis et operis? gravius est enim peccatum voluntatis et operis, quam voluntas tantum. Item, utrum peccatum sit tantum in delectando, an etiam in volendo.
 Praeterea, attendendus est diversus status rei in quam reus peccavit, verbi gratia: si cognovit aliquam, utrum fuerit soluta vel non, aut ille qui cognovit, conjugatus, vel non: Si conjugatus non est, minus peccatum est; si conjugatus, majus. Si vero conjugatus aliam alii copulatam cognoscat, gravissime peccat; si vero solutus solutam cognoverit, inquirendum est, utrum eam defloraverit, an non, quia gravius peccavit, si eam defloraverit, quam si eam cognoverit corruptam. Inquirendum etiam est, quoties eam cognoverit. Praeterea, utrum vi oppresserit eam, vel non, quia magis delinquit qui vi opprimit, quam qui spontaneam cognoscit.
 
 
-[0288D] {#pl.210.0288d}
+[288D] {#pl.210.288d}
 Oportet quoque investigare, utrum ejus sit consanguinea, vel affinis. Item, utrum sit simplex, vel astuta; gravius enim peccat qui decipit simplicem, quam qui astutam,
 Similiter observandum est, utrum peccaverit peccato contra naturam, vel non; quia simplici fornicatione gravius peccatum est adulterium, adulterio incestus, incestu peccatum contra naturam
 
 
-[0289A] {#pl.210.0289a}
+[289A] {#pl.210.289a}
 Peccata contra temperantiam. --Eodem modo, si in cibo vel potu peccaverit, inquirendum est, utrum in abstinentia ductus, tempus comedendi praeoccupaverit? vel immoderantia seductus, in appetendo cibum vel potum, mensuram excesserit; vel inhonestate deceptus, nimis delicata fercula exquisierit, et eis operam dederit.
 De mendacio. --Utrum etiam inverecundia fractus, in turpia verba proruperit? Utrum mentitus sit, et si mendacium locutus est, utrum joco mentitus sit, vel naturali pietate ductus, ut obstetrices quae mentitae sunt Pharaoni (Exod. I) , ad conservandam vitam filiorum Israel; vel ita, ut nulli profuerit, et alicui obfuerit, vel decipiendi libidine, vel placendi cupiditate, quia secundum hos status, majora vel minora sunt mendacia.
 
 
-[0289B] {#pl.210.0289b}
+[289B] {#pl.210.289b}
 De homicidio. --Similiter, si quem interfecerit, utrum ex subitaneo irae motu, vel rancore animi inveterato, vel vindicta, vel spe pecuniae, vel vim vi repellendo, vel injurias sibi illatas vindicando, vel repellendo, vel timore vel alterius prece, aut amore? hae et aliae circumstantiae, circa res in quibus, vel in quas peccavimus, sunt considerandae.
 Et haec de circumstantiis dicta sufficiant. Prudentis enim lectoris erit, ex his alias conjectare.
 Confessarii prudentia in satisfactionibus injungendis. --Hoc modo a peccatore detectis morbis, spiritualis medicus pro diversis peccatis, diversas debet injungere satisfactiones, quasi diversas medicinas, et diversas diaetas, primo ostendens comminando et terrendo, in quantis peccatis reus jacebat; quantaeque poenae debeantur iis, si cum eis decederet; a quantis liberabitur, si per poenitentiam doleat: afferens in exemplum, David, qui per contritionem cordis a peccato est liberatus homicidii et adulterii (II Reg. II) . Mariam Magdalenam per poenitentioe lamenta, a septem daemoniis liberatam (Luc. VII-VIII) . Latronem, cui in cruci pendenti dictum 188 est: Hodie mecum eris in paradiso (Luc. XXIII) . Deus enim non vult mortem peccatoris, sed ut convertatur et vivat (Ezech. XVIII) . Et alibi: Quacunque hora ingemuerit peccator, omnium iniquitatum ejus non recordabor amplius (Ezech. XXXIII) .
 
 
-[0289D] {#pl.210.0289d}
+[289D] {#pl.210.289d}
 Contritio excitanda.--Praxis excitandae contritionis. --Moneat quoque, ut vera sit contritio, et non sophistica, nec sophisticae sint lacrymae, sed a fonte cordis manantes, docens quod tria debeant esse in cordis contritione, cordis contritio, oris confessio, operis satisfactio. Moneat quoque ut peccator scrutetur angulos conscientiae, ut nullum peccatum quod non confiteatur, praetermittat, quod in memoria habeat; quia non valet particularis confessio, sicut nec contritio. Si vero confiteatur reus peccata, sed se nolle poenitere dicat, nec posse a peccato abstinere, multipliciter eum admoneat, multipliciter absterreat, ostendens, quomodo peccatores Deus non solum in futuro, sed etiam in praesenti puniat; ostendens quomodo humanum sit peccare, sed diabolicum perseverare. Poenae acredinem ante oculos ejus proponat, quae ipsos impoenitentes exspectat, ut sic saltem servili timore compunctus, ducatur ad poenitentiam; et tunc, servilis hic timor introducat charitatem, quasi seta filum.
 
 
-[0290A] {#pl.210.0290a}
+[290A] {#pl.210.290a}
 Peccatum peccato punitur. --Doceat quoque quomodo viscus pravae consuetudinis, hominem in pejus trahat, quia crimina criminibus vindicantur. Justum enim est, ut qui in sordibus est, sordescat adhuc (Apoc. XXII) : et peccatum quod per poenitentiam non diluitur, suo pondere ad aliud trahit. In exemplum ponendo Saul, qui per peccatum inobedientiae, de quo non poenituit, in idololatriam et avaritiam incidit (I Reg. XV, XXVIII) . Judas, quia de proditione non poenituit, laqueo se suspendit (Matth. XXVII) . Debet quoque sacerdos vultum compatientis reo exhibere, ut sic reus saltem verecundia ductus, ad poenitentiam invitetur. Lacrymae admonentis, lacrymas excitent poenitentis.
 
 
-[0290B] {#pl.210.0290b}
+[290B] {#pl.210.290b}
 Reus impenitens quomodo tractandus. --Instruere quoque debet reum nimis de misericordia Dei confidentem, ne peccet in spe; quia hoc est peccare in Spiritum sanctum, et maledictus homo qui peccat in spe. Si vero reus nullo modo poenitentia duci velit, eum sacerdos suo consilio omnino privare non debet, imo admonere debet, ne a piis precibus, eleemosynis, et jejuniis desistat, ut sic Deus cor illius ad poenitentiam convertat. In hoc tamen quodammodo sine consilio debet eum relinquere, ut nec admoneat eum in tali proposito corpus Christi sumere, nec injungat abstinere; sed in hoc eum instruat, quod si in hoc statu manens, sumpserit, judicium sibi manducabit (I Cor. XI) . Si vero in tali statu permanens reus ad sacerdotem accedat ut Eucharistiam sumat, exactorem admonere debet, prohibere non potest.
 
 
-[0290C] {#pl.210.0290c}
+[290C] {#pl.210.290c}
 Satisfactio ordinarie semper injungenda. --Si vero reus, prout sacerdoti videbitur, sufficienter poeniteat, juxta peccati statum satisfactionem injungat. Posset tamen perpendi tanta contritio, quod nulla deberet sequi satisfactio; sicut Christus videns in Maria Magdalena contritionis quantitatem, et in latrone poenitentiae virtutem, illi dixit: Vade, et amplius noli peccare (Luc. XII) . Huic vero: Hodie mecum eris in paradiso (Luc. XXIII) .
 
 
-[0290D] {#pl.210.0290d}
+[290D] {#pl.210.290d}
 Contritio autem aliquando est sufficiens, quando sufficit ad deletionem culpae, et non poenae.
 Contritio subinde per se sufficiens est ad culpae deletionem, imo et poenae.--Satisfactio commensuranda est culpae. --Aliquando plena, ut quando delet et poenam et culpam; aliquando vero abundans, quando non solum deletur poena et culpa, sed augetur quoque corona. Raro tamen relaxanda est poena, nisi immensae contritionis manifesta sint exterius signa, ne peccator facilius relabatur in culpam, cum nullam sentiat satisfactionis vindictam; quia in augmenta facinorum, impunita solet redundare iniquitas. Ideo etiam maxime contrito injungenda est satisfactio, ad cautelam, et humilitatem conservandam; quia sicut juxta quantitatem morbi, dispensanda est diaeta, et juxta vires aegri, adhibenda est medicina; ita secundum quantitatem peccati, mensuranda est satisfactio, juxta infirmitatem et facultatem rei, minuenda vel augmentanda poena, eaque juxta quantitatem contritionis commensuranda. 189 Quanto enim gravius fuerit peccatum, tanto magis debet excedere 19 satisfactionis augmentum; quanto culpa levior, tanto satisfactio minor. Quando autem necessarium erit satisfactionem injungere majorem, moneat reum ne poenitentiae gravitatem abhorreat, ostendendo quod gravitas peccati majorem exigat poenitentiam, sed commensurare velit eam juxta humanae fragilitatis impotentiam. Verbi causa: Si satisfactionem vult injungere pro peccato luxuriae, quamvis magnam infligat satisfactionem, ne scandalizetur peccator, debet ei significare quod major debeatur satisfactio tali culpae, sed remittendum sit de poena, considerata humanae fragilitatis impotentia. Unde consequenter significare debet, quod maximum sit peccatum luxuria, et quammaxime vitandum; quia corpus enervat, inficit, et exanimat 20 , nominem infamat, animam vitiat, et aeternaliter damnat. Sic etiam pro aliis peccatis poenitentias injungendo, significare debet, quae poenae talibus peccatis debeantur; ne peccator scandalizetur pro quantitate satisfactionis.
 
 
-[0291C] {#pl.210.0291c}
+[291C] {#pl.210.291c}
 In satisfactionibus injungendis, considerari subinde debet status personae. --Juxta vires quoque ipsius rei, debet poena 21 compensari, ut si reus potens est ad sustinendum, austeritates jejuniorum, et labores vigiliarum; si vero imbecillis est ad hos labores sustinendos, redimat hoc remedio orationum; ut, si jejunare non potest, saltem oret, orationes quoque condiat eleemosynis. Si vero pauper est, ad orationes confugiat, limina sanctorum, si potest, visitet peregrinando, sicque vicaria necessitudine substituantur sibi operationes bonae. Ut, si deest eleemosyna, succedant jejunia; si deest jejunium, oratio suppleat defectum. Quanquam ne aliquis ab eleemosyna se per paupertatem excuset, Deus non attendit quantum, sed, ex quanto. Tantum immisit 22 vidua ponens duo minuta in gazophylacium (Marc. XII) , quantum divites, qui ex abundantia multa offerebant. Unde Dominus ait: Qui potum dederit vobis calicem aquae in nomine meo (quia Christi estis) amen, amen dico vobis, non perdet mercedem suam (Matth. IX) . Unde Apostolus ait, ne quis se paupertate excuset: Nolite errare, Deus non irridetur, quod enim seminaverit homo, hoc et metet (Gal. VI) ; nec solum juxta quantitatem morbi conformanda est poena, sed etiam juxta qualitatem, ut sicut medicina vel materialis medicus, contrariis contraria curat; sic spiritualis medicus, contrariis contraria excludat. Ut, si reus peccato crapulae irretitus fuerit, injungantur ei jejunia, ut per jejunium 23 deleatur reatus peccati. Si seductus ebrietate per vinum, invitetur ad aquae potum.
 
 
-[0292A] {#pl.210.0292a}
+[292A] {#pl.210.292a}
 Quia vero consanguineae sunt, crapula et luxuria (nam venter mero aestuans facile despumat in libidinem) sicut jejunium facit contra crapulam, ita militat contra luxuriam. Unde pro luxuriae peccato, reus affligendus est jejunio, quia jejunium corpus castigat, et in servitutem redigit (I Cor. IX) .
 Juxta ergo quantitatem contritionis, injungatur poena satisfactionis; ut quod minus est in contritione, plus sit in satisfactione; vel quod plus est in contritione, minus sit in satisfactione.
 
 
-[0292B] {#pl.210.0292b}
+[292B] {#pl.210.292b}
 Reus quomodo excitandus ad poenitentiae admissionem. --Sed caveat sacerdos, ne vel odio ductus satisfactionem augeat, vel amore tractus, debitam minuat; vel pecunia illectus, poenitentiam remittat. Moneat quoque peccatorem, ut si digne de peccatis aliquando poenituerit, et satisfactionem fecerit, et postmodum in aliquod eorum inciderit, confiteatur non solum illud, sed etiam praeterita de quibus contritus est, quia clamare videtur sacra Scriptura (Matth. V) , quod peccata ratione contemptus redeunt; securius est ergo confiteri, quam non confiteri. Si confiteatur illa, sacerdos non debet ei injungere tantam poenitentiam, quantam, si in actu eorum esset, injungeret.
 
 
-[0292C] {#pl.210.0292c}
+[292C] {#pl.210.292c}
 Usurariis et furibus quid injungendum. --Si vero reus confessus fuerit peccatum usurae, consulat ei sacerdos, ut ea quae per usuram rapuit, restituat, 190 si restituendi facultas adsit; aliter enim non esset ei salus. Auctoritas: « Quia non datur venia, nisi restituantur ablata. » Si vero facultatem restituendi non habeat, voluntatem offerat, quia sufficit affectus, ubi deest effectus, iis autem spiritualiter reddat quibus rapuit; si desunt, eorum proximis, si nec proximi inveniantur, erogetur pauperibus. Eleemosyna tamen de rapina facta, si supersint ii quibus rapuit, et reddere noluerit, non valet. Qui enim de rapina pauperis sacrificium Deo offert (Eccli. XXXIV) , ut ait auctoritas, idem facit, ac si victimet filium in conspectu Patris. Abominabilis est nempe Deo, impiorum oblatio (Prov. XXI) .
 
 
-[0292D] {#pl.210.0292d}
+[292D] {#pl.210.292d}
 Similiter si per falsum patrocinium in causa, vel per falsum judicium, si per violentiam, vel qualemcunque exactionem violentam, vel qualemcunque negotiationem fraudulentam, aliqua extorscrit, ea reddat, quia sine eorum solutione non est salus
 Simoniaci de quibus admonendi. --Similiter, si Simoniace aliqua acquisierit, ordinans vel ordinatus, ea reddere tenetur. Sed praelatus, si aliqua Simoniace a subditis extorserit, solvere tenetur; at non iis a quibus habuit, sed potius ecclesiae relinquantur, vel pauperibus erogentur; subditus vero qui Simoniace praebendam acquisivit canonicam, eam relinquat, et de Simonia poenitentiam agat, et ususfructus, si potest, Ecclesiae reddat. Si vero infra annos discretionis de canonica investitus fuerit Simoniace, interventu pecuniae amicorum, cum ad annos discretionis venerit, et hanc Simoniam intellexerit, canonicae abrenuntiet, et usum fructum reddat, si potest, Ecclesiae.
 
 
-[0293A] {#pl.210.0293a}
+[293A] {#pl.210.293a}
 Sed quia de poena 24 fecimus mentionem, videamus quare antiqui Patres tam onerosas satisfactiones pro peccatis injunxerint, et utrum temporibus nostris de rigore illo antiquo aliquid remittendum sit, juxta statum peccatorum, et diversitates peccantium; an idem rigor sit retinendus, qui ab antiquis patribus est ordinatus.
 
 
-[0293B] {#pl.210.0293b}
+[293B] {#pl.210.293b}
 Poenitentiae olim multo rigidiores injungebantur quam modo.--Districtionis ratio. --In primitiva Ecclesia, cum majori charitate fideles quodammodo astringerentur, si quis incidebat in mortale peccatum, ad majorem cautelam, in poenitentiae injunctione districtus rigor tenebatur, ut peccatores districtione poenae arctati, cautius sibi providerent in evitatione peccati. Sicut imperator, cum primum legem promulgat, ut populus in observatione cautior sit, transgressoribus legis districtiorem poenam infligit; sic imperator coeli et terrae, in prima legis suae promulgatione, voluit transgressores dictae legis gravius puniri, ut sic sollicitiores 25 essent ad cavendas transgressiones praecepti.
 
 
-[0293C] {#pl.210.0293c}
+[293C] {#pl.210.293c}
 Unde, et in praesentia Petri, Ananias cum Saphira morte percussus fuit (Act. V) , quia partem possessionis suae retinuit, ut sic alii magis timerent, et a simili peccato caverent. Sed multiplicata Ecclesia Dei, invaluerunt peccatorum morbi, et quia numerus defendit eos, oportuit remitti de poenae districtione, ne poenae districtio potius esset in offensam, quam medicinam.
 Poenitentiae modo temperandae. --Remittendum ergo fuit de poena, ut vocarentur per indulgentiae pietatem, qui revocari non poterant per rigorem. Unde, cum quidam modernorum, jejunia et vigilias ferre non possent, injunctae sunt oblationes, orationes, peregrinationes. Ideo quoque remittendum est de rigore poenitentiarum antiquitus injunctarum, quia olim natura humana robustior erat ad ferendum poenitentiae onera, quam modo, et ideo temperanda est poenitentia. Sicut materialis physicus, potiones antiquitus excogitatas, cum homines robustiores erant, modo naturae temperant, propter imbecillitatem infirmitatis humanae.
 
 
-[0293D] {#pl.210.0293d}
+[293D] {#pl.210.293d}
 Poenitenti acquiescendum in poenitentiae injunctione. --Temperandae ergo sunt poenitentiae, ut si poenitens majora ferre non possit, vel de injunctis nulla ferre velit vel implere possit, quaeratur 191 ab eo, quid ferre valebit, et secundum ejus responsionem sacerdos poenitentiam injungat, nec illum omnino sine poenitentiae consilio relinquat; quia ex tanta charitate poterit adimplere minora, nec succumbet minori sarcinae, qui premeretur majori onere. Sacerdos ergo tanquam bonus dispensator, cibaria discrete distribuat, ut juxta verbum Apostoli, qui infirmus est, olus manducet (Rom. XIV) .
 
 
-[0294A] {#pl.210.0294a}
+[294A] {#pl.210.294a}
 Videndum ergo, quae fuerint satisfactiones antiquae, et quomodo secundum tempus modernorum, et status peccantium, videatur de rigore remittendum aliquid.
 « Canon poenitentialis, de homicidio voluntario. --Legitur in poenitentialibus quod si quis, homicidium fecerit voluntate, et non ex necessitate, non in hostem, sed per suam cupiditatem, quadraginta dies poeniteat continuos, quod vulgus carenam vocat, ita, ut consuetudo est, in pane et aqua jejunans, et septem annos sequentes sic observans; primum annum post illos XL dies, totum deducens sine potu qui inebriare possit, a carne abstinens et sanguine et caseo, et ab omni pingui pisce, nisi illis festis diebus qui in illo episcopatu 26 a cuncto populo celebrantur; et nisi sit in magno itinere, vel in tali comitatu, ut abstinere non possit, vel aliqua infirmitate detentus, tunc liceat ei, uno denario, vel pretio unius denarii, aut tres pauperes pascendo, tertiam feriam 27 , et quintam, et Sabbatum redimere, ut vino vel medone, aut cerevisia utatur; ita tamen, ut postquam domum venerit, et sanitati fuerit restitutus, nullam habeat licentiam redimendi.
 
 
-[0294C] {#pl.210.0294c}
+[294C] {#pl.210.294c}
 « Completo anni circulo, in ecclesiam introducatur, et pacis ei osculum concedatur. In secundo autem anno, et tertio similiter jejunet, nisi quod tertia feria, et quinta, et Sabbato, potestatem redimendi praenominato pretio, ubicunque sit, habeat. Caetera omnia diligenter observet ut in primo anno.
 « Canon alius rigidior. --Per singulos quatuor annos qui remanent, tres quadragesimas per legitimas ferias debet jejunare, primam ante Pascha, cum caeteris Christianis. Aliam, ante festum Sancti Joannis Baptistae, et si aliquid remanet, post festum impleatur. Tertiam ante nativitatem Domini. Quibus temporibus a vino et ab omni alio potu qui inebriare possit, et a carne, et caseo, et pinguibus piscibus abstineat. Et ut non sit sine poenitentia quandiu vivat, in omni vita sua, omnes sextas ferias in pane et aqua poeniteat, et si redimere voluerit, potestatem habeat uno denario redimendi, vel pascat tres pauperes. Hoc secundum misericordiam videtur concedi, non secundum canonicam censuram; quia canones sic praecipiunt. Si quis per industriam et cupiditatem, homicidium fecerit, saeculum relinquat, et ingrediatur monasterium, et ibi Deo jugiter serviat. »
 
 
-[0295A] {#pl.210.0295a}
+[295A] {#pl.210.295a}
 Ecce, una istarum poenitentiarum videtur injungi ex rigore, alia ex mansuetudine: Utraque tamen temporibus nostris, nimium videtur afferre rigorem.
 Ut ergo magis elucescat, quomodo poenitentiae aut remittendae sint, aut augendae 28 , videndum est primo, quot modis dicatur poenitentia? secundo, in qua acceptione hic teneatur? tertio quot sint modi poenitentiarum? 29 quarto, quare sub septenario numero frequentius poenitentiae injungantur? quinto, quomodo secundum diversos status exaggerandae vel remittendae sint poenitentiae?
 Poenitentiae variae acceptiones.--Poenitentia interior. Poenitentia exterior. --Poenitentia aliquando dicitur, cordis contritio, qua quis deflet delicta, nolens amplius iterare commissa. Secundum hoc, dicit auctoritas, quod poenitere est peccata deflere, et nolle amplius deflenda committere. Poenitentia etiam dicitur, satisfactio poenitentiam comitans; quae dicitur poenitentia, quasi poena tenens hominem. Haec dicitur exterior, praedicta vero interior. De interiori dicit 192 Petrus in Actibus apostolorum (cap. II) : Poenitentiam agite, et baptizetur unusquisque vestrum. De exteriori vero poenitentia Ambrosius ait, super Epistolam ad Romanos: Gratia Dei in baptismate non requirit gemitum vel planctum.
 
 
-[0295B] {#pl.210.0295b}
+[295B] {#pl.210.295b}
 Poenitentiae civiles, solemnes, privatae, ecclesiasticae.--De carena. Casuum reservationem approbat.--Carena non est infligenda clericis. --Poenitentiarum aliae sunt civiles, aliae ecclesiasticae; civiles sunt, quae hominibus infliguntur juxta civilium legum decreta, quarum aliae sunt solemnes, aliae privatae. Solemnes sunt, quae pro majoribus flagitiis publice infliguntur; privatae vero sunt, quae secreto infliguntur. Hae autem poenitentiae civiles, diversis de causis vel emolliuntur, vel exasperantur, et potius dicendae sunt poenae, quam poenitentiae. Satisfactiones ecclesiasticae, proprie poenitentiae dicuntur, quia ex interiori poenitentia frequenter procedere solent. Ecclesiasticarum autem, alia solemnis, alia privata. Solemnis est, quae pro majoribus criminibus, vel notoriis, vel pro his criminibus quae quis confessus est, vel de quibus quis convictus est, infligitur, quae carena solet appellari: et sicut est de majoribus criminibus, sic ad majores praelatos Ecclesiae pertinet hanc infligere. Quamvis enim minores sacerdotes habeant potestatem ligandi atque solvendi, tamen specialiter ad eos pertinet pro minoribus ligare vel solvere, sed majoribus praelatis tanquam peritioribus et dignioribus, majora reservantur. Et, nota quod illa solemnis poenitentia quae carena dicitur, et laicis infligitur, clericis non est infligenda, propter clericalis status dignitatem, et quia maxime peccata clericorum sunt velanda, ne promulgata laicis sint in exemplum, et in scandalum, ne propter eos, nomen Dei 30 blasphemetur inter gentes. Quaedam tamen publica poenitentia clericis pro majoribus et publicis peccatis infligenda est, sed non talis qualis laicis, sed, ut non sint in choro cum aliis psallentibus, nec in mensa cum prandentibus. Illa vero solemnis poenitentia quae laicis infligitur, iterari non debet, propter ipsius poenitentiae solemnitatem; ne ex iteratione vilipendatur. Unde, Augustinus ad Macedonium, dicit: « Caute et subtiliter 31 provisus est 32 locus illius humillimae poenitentiae, ut semel in tantum ecclesia concedatur, ne medicina vilis minus utilis esset aegrotis, quia tanto magis salutaris est, quanto minus contemptibilis fuerit, » etc.
 
 
-[0296B] {#pl.210.0296b}
+[296B] {#pl.210.296b}
 Absolvendus est qui solis nutibus absolutionem petiit.--Etiamsi tempore absolutionis usu sensuum careat. --Hi autem qui solemni poenitentia poenitent, solent a sacramento altaris tempore poenitentiae arceri, et a quibusdam aliis. Si tamen articulus mortis ingruit, nulla iis negari debent, imo, circa eos solemniter omnia celebrari. Quin etiam, si quis in criminali peccato existens, si instante necessitate praesidium poenitentiae postulaverit, impetrare debet quod petit, nec ei denegetur poenitentia, nec communionis gratia, etiamsi amisso vocis officio, certis nutibus quaerere probetur 33 . Unde Leo episcopus ait: « His qui tempore necessitatis, et periculi urgentis instantia, praesidium poenitentiae, et mox reconciliationem implorant, nec satisfactio interdicenda est, nec reconciliatio deneganda, quia misericordiae Dei mensuram non possumus ponere, nec tempora diffinire, apud quem nullas patitur moras veniae concessio. » Ita ergo necessitati auxiliandum est, ut nec illi actio poenitentiae, nec communionis gratia denegetur, si quis eam, amisso vocis officio, per indicium integri sensus quaerere comprobetur. Quod si ita aliqua aegritudine fuerit aggravatus, ut quod paulo ante poscebat, sub praesenti signare non valeat, testimonium illi fidelium circumstantium prodesse debet, similiterque beneficium poenitentiae et reconciliationis consequetur.
 
 
-[0296C] {#pl.210.0296c}
+[296C] {#pl.210.296c}
 Quales poenitentiae infirmis injungendae. --Ecce, habemus quod in periculo constituto, non debet poenitentia denegari, non tamen simpliciter et praecise 193 ei poenitentia injungenda est, sed hoc modo ei poenitentia est praetaxanda, ut eam adimpleat, si Deus vitae spatium ei concesserit. Ipsi etiam aegrotanti, quasi pro poenitentia injungendum est, ut cum patientia et animi devotione sustineat flagellum Dei Patris. Unde et illis qui ad poenam trahuntur pro delictis, pro poenitentia injungendum est, devote sustinere supplicium. His tamen communionis gratia, vel Eucharistia solet denegari; non propter reatum peccati, sed propter dignitatem sacramenti.
 
 
-[0297A] {#pl.210.0297a}
+[297A] {#pl.210.297a}
 Quod autem in solemni poenitentia constituto, si necessitas ingruit, Eucharistia denegari non possit, ostendit Nicolaus papa, de matricida loquens: « Latorem praesentium matricidam esse cognovimus, cui praecipimus, ut sub jugo poenitentiae permaneat, ita ut per annum integrum ecclesiam non ingrediatur, sed ante fores basilicae stans, orans et deprecans Deum, perseveret. Completis autem trium annorum circulis, sacrae communionis gratia illi concedatur. Si autem ante annum tertium finis vitae illius appropinquaverit, corporis et sanguinis Domini particeps fiat. »
 Ex praemissis patet etiam quibus de causis detur solemnis poenitentia, et quibus; et, quae sit poenitentia solemnis, et quae publica, non tamen poenitentia solemnis est, quae et clericis et laicis infligi potest.
 
 
-[0297B] {#pl.210.0297b}
+[297B] {#pl.210.297b}
 Poenitentiarum diversitas pro eodem peccato. Ex his etiam liquet, quae sit poenitentia privata, quae pro minoribus et occultis peccatis infligitur. Cum ergo in poenalibus reperiatur poenarum pro simili peccato diversitas, intelligimus illam diversitatem, secundum quod uni solemnis, alii privata, alii publica injungitur poenitentia; vel hanc intelligamus datam ex rigore, illam ex mansuetudine; vel secundum diversum statum Ecclesiae, vel peccati, vel personae.
 Quaeritur autem, quomodo intelligendum sit, quod dicitur de injunctione solemnis 34 poenitentiae; fac tres annos in pane et aqua, et 35 fac tres quadragenas in singulis annis; an intelligendum sit, quod jejunare debeat omnem diem, vel inter diem et diem?
 
 
-[0297C] {#pl.210.0297c}
+[297C] {#pl.210.297c}
 Ad hoc, sic respondemus, non altiori intellectui praejudicantes, quod canonicae censurae rigor ostenditur, quando in pane et aqua jejunare per tres annos praecipitur, quod a quibusdam sic intelligitur 36 , ut per tres annos non tota hebdomada comedatur panis et aqua, sed tantum per tria illa jejunia supra dicta. Quod dicitur, fac tres quadragenas in singulis annis, id est in tribus illis jejuniis; non sic dicitur, quod pariter abstinendum sit in illis tribus jejuniis (nisi forte solemniter poenitentibus) sed quod in illis tribus jejuniis, et sua scelera confiteri debeat sacerdoti, et juxta arbitrium sacerdotis, secundum quantitatem culpae, quantitatem satisfactionis recipere.
 
 
-[0297D] {#pl.210.0297d}
+[297D] {#pl.210.297d}
 Poenitentiae arbitrariae sunt sacerdoti, confessiones audienti. Est enim semper, ut diximus in arbitrio sacerdotis, poenitentiae modus rationabilis statuendus. Unde Hieronymus: « Mensuram temporis in agenda poenitentia idcirco non satis aperte praefigunt canones pro unoquoque crimine, ut de singulis dicant quomodo emendandum sit, sed magis in arbitrio sacerdotis intelligentis relinquendum statuunt; quia apud Deum non tantum valet mensura temporis, quantum doloris, nec tantum abstinentia ciborum, quantum mortificatio vitiorum. » Quidam tempora poenitentiae pro fide et conversatione poenitentium abbrevianda praecipiunt, et pro negligentia protelanda existimant. Tamen pro quibusdam culpis, modi poenitentiae sunt positi.
 
 
-[0298A] {#pl.210.0298a}
+[298A] {#pl.210.298a}
 Ecce, habes quod poenitentiae arbitrariae sunt. Sed nota, quod ait: « Sacerdotis intelligentis. » Si enim sacerdos minus discretus fuerit, ut nesciat discernere inter lepram et lepram, id est inter peccatum et peccatum, nec inter medicinam et medicinam, id est poenitentiam et poenitentiam, sacerdos debet ad peritiorem recurrere, eumque consulere, vel confitentem ad peritiorem mittere.
 
 
-[0298B] {#pl.210.0298b}
+[298B] {#pl.210.298b}
 Septennis poenitentia cur olim communis? Notandum vero quod frequenter septennis injungitur poenitentia; non 194 statuerunt sancti Patres ex proprii arbitrii electione, sed potius ex sententia divini judicii 37 . Nam legitur quod Maria soror Aaron, prophetissa, dum dissensionis 38 adversus Moysen incurrisset delictum, illico lepra percussa est (Num. XII) ; cumque peteret Moyses ut emundaretur, praecepit eam Deus extra castra egredi septem diebus, et post emundationem rursus intra castra admitti.
 Ad imitationem quoque illius Dominicae sententiae, David de homicidio et adulterio reprehensus (II Reg. XII) , unius hebdomadae jejunium in satisfactionem commissi, Deo legitur obtulisse. Hinc quoque ecclesiasticae consuetudinis jura statuunt, ut majorum criminum poenitentia, annorum septem spatio concludatur. Nisi vel officii excellentia, vel criminum magnitudo vulgarem consuetudinem excellens 39 (veluti dum contra naturam humanae societatis, parentibus vel liberis, vel aliis hujusmodi personis, impudice adhaeremus; vel relicto naturali usu, dum contra naturam fornicamur) praemissum spatium transcendere cogat.
 
 
-[0298C] {#pl.210.0298c}
+[298C] {#pl.210.298c}
 Septem modis fit remissio peccatorum. Ideo quoque septennis poenitentia injungitur, quia septem modis fit peccatorum remissio: scilicet baptismo, eleemosyna, martyrio, conversione fratris, remissione injuriae peccantis in nos, fletu, satisfactione pro peccato, et communione corporis et sanguinis Domini. Vel, quia per septiformem gratiam deletur quidquid in septenario hujus vitae committitur.
 
 
-[0298D] {#pl.210.0298d}
+[298D] {#pl.210.298d}
 Confessarius suam complicem audire non debet. Poenitentiae pars est erubescentia. Sed quamvis hoc ita sit, poenitentia tamen augeri vel minui debet secundum praedictas circumstantias, ne vel infirmum gravior deprimat, vel nimis laxa ad contemptum moveat contumacem. Summopere autem sacerdoti cavendum est, ne si ipse parochianam suam vel aliam cognoverit, et illa ei confiteri velit, eam audiat, sed moneat eam ut ad alium sacerdotem accedat, ut ei confitendo peccatum suum magis erubescat.
 
 
-[0299A] {#pl.210.0299a}
+[299A] {#pl.210.299a}
 Pars enim poenitentiae est erubescentia de confessione. Cum enim aliis de causis instituta sit peccati confessio, propter hoc quoque est instituta, ut cedat in poenam erubescentia pro peccato.
 Religiosi saeculares audire non possunt. Si vero alterius sacerdotis parochianus ad alium accedat, ille ad quem accedit, si hoc sciat, ad proprium sacerdotem remittat; si vero cognoscat eum proprio sacerdoti confessum fuisse, ejus confessionem non respuat. Claustralibus autem non licet parochianorum audire confessiones, nec poenitentias injungere, nisi alicui per parochiae ministrum, aut a majori praelato specialiter fuerit injunctum.
 
 
-[0299B] {#pl.210.0299b}
+[299B] {#pl.210.299b}
 Post injunctam poenitentiam, pro poenitente sacerdos tenetur orare. In his tribus consistit spiritualis potestas solvendi quam habet sacerdos: quod absolutionem impendat a peccato, quod teneatur pro poenitente orare, et quod potest remittere de poena.
 Conscientia quomodo examinanda. Huc usque dictum de officio sacerdotis, quomodo se gerere debet consulendo peccatori; restat agere, de statu poenitentis, quomodo scilicet debeat confiteri peccata sua. Sicut materialis aegrotus causas doloris sui, et locum pro posse suo disquirere debet, ut accedenti medico, de statu suo sciat respondere; sic peccator tanquam spiritualis aegrotus, antequam accedat ad medicum suum, id est sacerdotem proprium, scrutari debet angulos conscientiae suae, quae peccata in angulis eisdem lateant, inquirens quomodo se habuerit in singulis aetatibus suis, in pueritia, ad adolescentiam, et aliis aetatibus suis; in uno loco et in alio; in hac societate, et in alia: quid a convictu illorum vel aliorum contraxerit, et sic, in quo secundum diversos status, Deum offenderit, disquirere debet.
 
 
-[0299C] {#pl.210.0299c}
+[299C] {#pl.210.299c}
 Si autem in nullo conscius sibi fuerit, ut cum Apostolo dicere possit: Nihil mihi conscius sum (I Cor. IV) , oret Deum, dicens: Domine Deus, nihil mihi conscius sum, sed tamen, delicta quis intelligit? ab occultis meis munda me, Domine (Psal. XVIII) .
 
 
-[0299D] {#pl.210.0299d}
+[299D] {#pl.210.299d}
 Nullius peccati conscius, ad confessarium accedere debet in Paschate. Et quamvis in generali confessione occulta peccata remittantur, tamen 195 consilium est, ut ad sacerdotem accedat, ne regulam ecclesiasticae institutionis praetermittere videatur, dicens sacerdoti se nullius peccati conscium sibi esse, sed quia in multis offendimus omnes (Jacob. III) , et justus septies cadit in die (Prov. XXIV) , se miserum et peccatorem dicat, poscens a sacerdote alicujus satisfactionis injunctionem, qua purgentur peccata, etsi non aperta, tamen occulta si quae sint. Si autem ea nulla purgentur peccata, cum nulla sint, tamen satisfactio ad majoris coronae meritum valebit.
 
 
-[0300A] {#pl.210.0300a}
+[300A] {#pl.210.300a}
 Confiteri nemo debet quae non fecit. Sed caveat ne ex falsa humilitate se dicat esse reum hujus peccati quod non est, quia ex hoc ipso se reum ejusdem peccati constituit, quod eo se irretitum dicit.
 Venialia disponunt ad mortale. Ad confessionem tria requiruntur. Si item quis se peccatis venialibus tantum impeditum cognoverit, non nimium de venia confidat, quia aliquando venialium multitudo proxime disponit ad criminale; quare sacerdotem super his consulat. Attamen frequenter in generali confessione delentur, quia saepe a memoria elabuntur. Peccator ergo peccata sua memorando colligens, et de singulis poenitendi et non relabendi animum habens, ad sacerdotem accedat, et cum multo dolore et lacrymis et gemitu confiteatur suos excessus; quia si manet in voluntate peccandi, fatur quidem, sed non confitetur. Ad hoc enim ut sit confessio, tria concurrunt; cordis contritio, oris confessio, non relabendi intentio. Si autem aliquod istorum defuerit, si adesse potuerit, non erit vera confessio. Quod enim oporteat de peccato dolere, et atteri, probatur auctoritate multiplici. Ait enim Augustinus, in libro De poenitentia: « Poenitentia est quaedam dolentis vindicta, puniens in se quod dolet commisisse. » Idem Augustinus: « Poenitentiam agis: genua flectis 40 , et rides? subsannas patientiam Dei: si poenitentiam agis, poenites; si non poenites, poenitens non es. »
 
 
-[0300C] {#pl.210.0300c}
+[300C] {#pl.210.300c}
 Contritio interior necessaria. Ecce habes quod ad hoc ut sit vera poenitentia concurrit mentis contritio, nec sufficit exterior contritio, vel crebra lacrymarum perfusio, nisi ex fonte procedat. Unde Isidorus: « Quosdam accipere lacrymas ad poenitentiam cernimus, sed affectum poenitentiae non habere quia inconstantia mentis, non recordatione peccati lacrymas fundunt. »
 Confessionis necessitas. Confessio praefigurata (Gen. III) . Oportet quoque confiteri peccatum, quia non sufficit cordis attritio, nisi sequatur confessio, si tempus habeat confitendi. Ad ostendendum enim quod de plenitudine poenitentiae est confessio, insinuat Dominus qui praecepit leproso sanato ostendere se sacerdoti (Matth. VIII) , per quod significatur quod spiritualis leprosus, id est peccator, debeat peccata 41 sacerdoti per confessionem declarare. Quod confessio ad deletionem culpae 42 concurrat, a principio humani generis argumentum sumere licet. Primi enim parentes post culpam a Domino sunt requisiti de culpa ut peccatum quod transgrediendo commiserant, confitendo delerent (Gen. III) . Serpens autem requisitus de culpa non est, quia per confessionem non revocatur ad vitam. Cain autem cum primae praevaricationi addidisset fratricidium, similiter a Domino requisitus est de culpa, dum dicitur: Ubi est frater tuus? (Gen. IV) sed quia superbus noluit peccatum suum confiteri, sed potius negando Dominum fallere conatus est, dicens: Nunquid custos fratris mei sum ego? (ibid.) indignus venia judicatus est. Augustinus etiam ait super illum locum: Non absorbeat me profundum: « Puteus, profunditas humanae iniquitatis est, in quem si cecideris non claudet super te os suum, si tu non claudas os tuum 43 ; ergo, confitere et dic: De profundis clamavi ad te, Domine (Psal. CXXIX) . » Unde Propheta: Introite portas ejus in confessione (Psal. XCIX) .
 
 
-[0301A] {#pl.210.0301a}
+[301A] {#pl.210.301a}
 Satisfactio contritionem firmat. Quod etiam exterior satisfactio ad contritionem valeat, multiplex auctoritas insinuat. Quamvis enim sacerdos confitenti poenitentiam non injungeret, vel quia indiscretus, vel naturali pietate ductus, vel quia superabundantem in confitente conjectavit contritionem, deberet tamen adhuc poenitens redimere peccata sua eleemosynis, jejuniis, vigiliis, 196 orationibus. Et si parochianus sacerdotem suum scit esse indiscretum, licentia ab eo accepta, peritiorem consulat, vel prius sacerdoti suo confitens, consequenter peritiorem consulat. Satisfactionem autem exteriorem valere, ostendit Joannes in Evangelio, ubi ait: Facite fructus dignos poenitentiae (Matth. III) . Ninivitae quoque quos Dominus in Evangelio commendat, poenitentiam egerunt in praedicatione Jonae (Matth. XII; Luc. XI) , et ex misericordia Domini indulgentiam consecuti subversionis interitum evadere 44 meruerunt. Evidentius autem nobis testimonium dat rex ille (scilicet Achab) qui sui sceleris immanitate perturbatus, poenituit, et cilicio circumdatus, facinus suum flevit, atque ita erga se misericordiam Dei provocavit, ut a cunctis eum absolveret peccatis. Sic enim ait Dominus ad Eliam: Vidisti quomodo compunctus est Achab a facie mea? et quia flevit in conspectu meo, non inducam mala in diebus ejus (III Reg. XXI) . Pro minoribus ergo peccatis, minor requiritur satisfactio, pro majoribus major.
 
 
-[0301C] {#pl.210.0301c}
+[301C] {#pl.210.301c}
 Per orationem dimittuntur venialia peccata. Quod autem pro venialibus satisfaciat oratio, insinuat Augustinus, ita inquiens in Enchiridio: « De quotidianis et levibus peccatis, sine quibus haec vita non ducitur, quotidiana fidelium oratio satisfacit; eorum enim est dicere: Pater noster qui es in coelis. Delet haec oratio minuta et quotidiana peccata. Delet etiam illa quibus vita fidelium est scelerate gesta, sed poenitendo in melius commutata descendit 45 . »
 
 
-[0301D] {#pl.210.0301d}
+[301D] {#pl.210.301d}
 Eleemosyna est, ignoscere iis qui nos laeserunt. Ut autem veraciter dicatur: Dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris (Matth. VI) , fiat quod dicitur; quia hoc ipsum eleemosyna est, scilicet poenitentibus veniam concedere.
 
 
-[0302A] {#pl.210.0302a}
+[302A] {#pl.210.302a}
 Contritio requiritur etiam pro venialibus. Ex his jam facile est intelligere, quae pro venialibus exhibenda sit satisfactio; sufficit enim Dominica oratio cum jejunio aliquo, et eleemosynis; sic tamen ut praecedat contritio aliquantula, et addatur confessio si adsit facultas. Pro gravioribus vero peccatis, haec etiam in satisfactione adhibenda sunt, sed multo vehementius, atque districtius; quia ut ait Augustinus: « Ad agendum poenitentiam, non sufficit mores in melius commutare, et a malis factis recedere, nisi et de his quae facta sunt, satisfaciat Deo per poenitentiae dolorem, per humilitatis gemitum, per contritionem cordis 46 . »
 Ex praemissis liquet, quomodo tria concurrunt ad veram poenitentiam, scilicet, contritio, confessio et satisfactio, ac propositum non relabendi; quia poenitentia est, peccata deflere, et nolle amplius committere. Unde Pius papa: « Nihil prodest homini jejunare et orare, et alia opera religionis facere, nisi mens ab iniquitate revocetur. » Item Isidorus: « Irrisor est et non poenitens, qui adhuc agit quod poenitet; nec videtur Deum poscere subditus, sed subsannare superbus. »
 
 
-[0302B] {#pl.210.0302b}
+[302B] {#pl.210.302b}
 Igitur, cum poenitens teneatur peccatum confiteri, studeat peccatum revelare sacerdoti, et ita per sacerdotem Deo; quia sacerdotibus concessit Deus potestatem ligandi atque solvendi, et ideo, quibus ipsi dimittunt, et Deus dimittit 47 . Si tamen desit sacerdos, proximo vel socio facienda est confessio, studiose tamen requirendus est sacerdos. Unde Augustinus 48 : « Tanta vis confessionis est, ut si desit sacerdos, confiteatur laico. » Etsi enim ille cui confitebitur, potestatem absolvendi non habeat, sit tamen poenitens dignus venia ex sacerdotis desiderio. Mundati enim sunt leprosi, dum irent ostendere se sacerdotibus (Luc. XVII) . Caveat autem confitens, ne ita confiteatur de uno, quod non de alio; ne ita unum confiteatur, quod aliud abscondatur, quia hujusmodi poenitentia sophistica est, et non vera.
 
 
-[0302C] {#pl.210.0302c}
+[302C] {#pl.210.302c}
 Sicut enim a Deo non potest fieri semiplena 197 remissio, ita non valet semiplena contritio. Unde Gregorius: « Poenitere, est anteacta peccata deflere, et deflenda non committere; nam qui sic alia deplorat, ut alia iterum committat, adhuc poenitentiam agere aut ignorat, aut dissimulat. » Quid enim prodest, si peccata luxuriae defleat, et adhuc avaritiae aestibus anhelat? Ait enim Augustinus: « Sunt plures quos poenitet peccasse, sed tamen omnino reservantes sibi quaedam in quibus delectantur, non animadvertentes Dominum similiter mutum et surdum a daemonio liberasse; per quod docet nos nunquam nisi de omnibus sanari. » Item: « Quaedam impietas est infidelitatis, ab illo qui justus et justitia est, dimidiam sperare veniam. » Praeterea cavendum est peccatori, ne diu in peccato jaceat, sed cito de peccato poeniteat, ne quasi quatriduanus jacens in prava consuetudine, feteat; ne visco pravae consuetudinis detentus, difficilius resurgat. Quia ut dicit auctoritas: « Peccatum quod non statim abluitur poenitentia, suo pondere ad graviora trahit; crimina enim criminibus vindicantur; justum namque est, ut qui in sordibus est, sordescat adhuc (Apoc. XXII) . » Quod autem repentina post peccatum debeat esse contritio, nobis poenitentia David in exemplo sit, qui repentine, postquam peccatum adulterii et homicidii recognovit, ad poenitentiae remedium se contulit, et de solio descendens, in cinere et cilicio sedit (II Reg. XII) .
 
 
-[0303B] {#pl.210.0303b}
+[303B] {#pl.210.303b}
 Eleemosynae sine poenitentia peccata non remittunt. Eleemosynarum varia genera. Nec blandiantur sibi peccatores in crimine manentes, volendo peccata sua redimere per eleemosynas, quia non valent eleemosynae ad consecutionem veniae, nisi interventu poenitentiae. Non diffiteor tamen, quin eleemosynae peccantibus valeant, ut caetera bona opera, ut citius convertat Deus cor eorum ad bonum, vel ut tolerabilius sit damnatorum supplicium, non tamen per eas fit peccati remissio, nisi adsit cordis contritio. Unde Augustinus: « Sunt quidam qui scelerate vivunt, nec curant talem vitam moresque corrigere, et inter ipsa facinora, eleemosynam frequentare non cessant; sed frustra sibi ideo blandiuntur, quia Deus ait: Date eleemosynam et ecce omnia munda sunt vobis (Luc. XI) , hoc enim cum late pateat, non intelligunt. » Multa enim genera sunt eleemosynarum, quae cum facimus, adjuvamur. Non enim solum qui dat esurienti cibum, potum sitienti, et hujusmodi, sed etiam qui dat veniam petenti, eleemosynam dat; et qui emendat verbere, in quem potestas datur, vel coercet aliqua disciplina, aut orat ut ei aliquod peccatum dimittatur, eleemosynam dat, quia misericordiam praestat. Multa enim bona invitis praestantur, quando eorum consulitur utilitati, et non voluntati. Sed haec major est, qua ex corde dimittimus, quando in nos quisquam peccavit: maxima autem, erga eum etiam esse benevolum, qui multum mali tibi fecit.
 
 
-[0303D] {#pl.210.0303d}
+[303D] {#pl.210.303d}
 Peccata dimissa per contemptum redeunt. Dubia confitenda tanquam dubia. Cogitet etiam peccator, utrum passus sit recidivum in aliquo peccato, quia ut multiplex ait auctoritas, peccata dimissa per contemptum redeunt; dum autem quis frequenter in idem relabitur, videtur pro praeteritis ratione contemptus teneri. Tutius est ergo peccata ante acta confiteri, quam non confiteri. Unde Ambrosius ait: « Donate invicem si alter in alterum peccat, alioquin Deus repetet dimissa. » Si enim in his contemptus fuerit, sine dubio, sententiam revocabit; sicut in Evangelio de servo nequam legitur (Matth. XVIII) , qui conservi sui misertus non fuerat. In quod Rabanus: « Nequam servum tradidit dominus tortoribus, quoad universum redderet debitum, quia non solum peccata quae post baptismum homo egit, verum etiam peccata originalia quae in baptismo sunt dimissa, repetit. » Si quis vero incertus sit, utrum hoc vel illud peccatum alias adhuc fecerit, disquirat apud se diligenter, utrum fecerit vel non; si vero certificari non possit, in dubitatione permanens, non dicat sacerdoti se hoc fecisse, sed se dubitare utrum fecerit vel non. Secundum hoc autem sacerdos dispensat de poenitentia, ut aliquantulam injungat satisfactionem.
 
 
-[0304B] {#pl.210.0304b}
+[304B] {#pl.210.304b}
 Cautum quoque sit apud peccatorem, ne peccata sua revelet sacerdoti, cujus notorium est crimen, confitentium sibi peccata revelare; sed si suus sacerdos sit, cum ejus licentia accedat 198 ad alium. Si vero crimen occultum sit, sufficit uni soli revelare; si autem notorium est, ut publica laboret infamia, potest pluribus revelare, ut majori puniatur verecundia.
 Innocentem accusatum quomodo juvare debeat is qui culpabilis est. Si peccator videat aliquem infamia criminis laborare, quo ipse irretitus sit, non ille; omnibus modis debet illum ab infamia liberare, non tamen se accusare. Si vero quis irretitus sit aliquo flagitio, pro quo accusetur ante judicem, et cogatur ad judicium monomachiae, consilium est, ut peccatum prius confiteatur, quam judicium ingrediatur, quia in omni confessione non est periculum animae, sed salus; in judicio vero, et animae damnatio, et vitae temporalis est periculum. Si autem sacerdos parochianum accuset de aliquo crimine quo ipse parochianus irretitus est, consilium est ei non confiteri, sed alteri. Si vero parochianam suus sacerdos cognoverit, consilium est, ut alium consulat. Si fur, vel foenerator fuerit, vel hujusmodi raptor, consilium est, ut ea quae rapuit, reddat, si potest, quia sine hoc vera poenitentia esse non potest. Si vero Simoniacus sit, vel in dando, vel in accipiendo, datum reddat, acceptum relinquat. Et haec de officio spiritualis medici, et modo spiritualiter curandi aegrotum, dicta sufficiant.
 
 
-[210] {#pl.210.210}
+[210] {#pl.210.210.2}
 Joannes Bunderius in indicibus librorum Mss. Belgii, etc., testatur se hunc libellum reperisse in multis bibliothecis, in diversis exemplaribus, intitulatum, Correctorem et Medicum. Professus. Aliud exemplar hic interserit sequentia: Si Jeremias puer malitia, onus praedicationis abhorruit, quomodo sacerdos puer scientia, sacerdotii honorem invadit? Confitetur. Seneca, lib. V epis. Textus Scripturae habet: morietur loco maledictus. Exornent. Exemplar Dunense habet: Ad divina intelligenda. Illustratur. Visitatione. Tenebrantur. Dissimulant. Angatur. Fastidit. Indebita. Vivendi consuetudine. De hac, et sequentibus pluribus circumstantiis, vide quae supra ad finem praefationis adnotavimus. Legi etiam utiliter poterit, Cominck, De poenitentia, q. 7, dub. 3, et Sayrus lib. XXI, c. 3. Exemplar Dunense habet: Excrescere. Contaminat. Poenitentia. Meruit. Poenam jejunii. Poenitentia. Solertiores. In exemplari Dunensi habetur episcopio. Ibidem deest, feriam tertiam, solumque habetur feriam quintam et Sabbatum. In alio exemplari legitur exaggerandae. Species poenitentiarum. Verbum Dei. Salubriter. In alio exemplari sic: Provisum sit, ut locus illi humillimae poenitentiae semel in ecclesia concedatur. Exemplar Dunense, videatur. Exemplar Dunense: septennis. Pro et habet vel. Hic interseruntur sequentia, et bene: Ut per tres annos in qualibet hebdomada ter abstineat. A quibusdam vero aliis, sic, ut per, etc. Aliud exemplar, Dominici. Detractionis. Excedens. Figis. Ulcera peccatorum. Peccati. Aliud exemplar legit: Claudet super te os suum, si tu non confitendo, claudas os tuum. Subterfugere. Discedit. Aliud exemplar habebat: Contriti cordis sacrificium cooperantibus eleemosynis. Hoc olim in usu erat, ad majorem humilitatem, nunquam tamen fuit in praecepto; mos iste dudum exsolevit, olim autem in usu erat, vid. D. Thomam, in Supplem. q. 8, art. 2. Liber de vera et falsa poenitentia (c. 10) qui hic citatur, non est Augustini, quia cap. 17, citatur ibidem ipse Augustinus. Vid. Sylvium, ad quaest. 8, suppl. A, 2 conc. 3.

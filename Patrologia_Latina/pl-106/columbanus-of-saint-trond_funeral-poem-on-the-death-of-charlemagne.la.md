@@ -1,17 +1,17 @@
 ---
-id: pl.106.3667
-sigla: pl.106.funeral-poem-on-the-death-of-charlemagne
+id: pl.106.3667.la
+work: pl.106.3667
 title: "Funeral Poem on the Death of Charlemagne"
-work: "Funeral Poem on the Death of Charlemagne"
 creator: "Columbanus of Saint-Trond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 106"
+authority-type: father
+edition: "PL 106"
 columns: "106"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3667.xml)"
 status: current
-anchors: "sigla.reference — {#pl.106.colN}"
+anchors: "migne-column — {#pl.106.colN}"
 ---
 
 # Funeral Poem on the Death of Charlemagne
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.106.colN}"
 **Author**: Columbanus of Saint-Trond  
 **Series**: PL 106  
 **Columns**: 106  
-
 [106] {#pl.106.106}
 Carmen lugubre de obitu Caroli Magni
 CARMEN LUGUBRE DE OBITU REGIS CAROLI MAGNI.(Apud Georg. Colvenerium, Opp. B. Rabani Mauri.)

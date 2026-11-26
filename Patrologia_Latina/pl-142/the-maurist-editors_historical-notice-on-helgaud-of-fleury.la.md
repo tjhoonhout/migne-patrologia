@@ -1,17 +1,17 @@
 ---
-id: pl.142.6944
-sigla: pl.142.historical-notice-on-helgaud-of-fleury
+id: pl.142.6944.la
+work: pl.142.6944
 title: "Historical notice on Helgaud of Fleury"
-work: "Historical notice on Helgaud of Fleury"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6944.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Helgaud of Fleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA IN HELGAUDUM.( Histoire littéraire de la France, tom. VII, pag. 405.)
@@ -58,5 +57,5 @@ L' écrit d' Helgaud, tel qu' il est venu jusqu' à nous, a été d' abord impri
 Vossius (Hist. Lat., l. II, c. 44, p. 116, 2) attribue à Helgaud la Vie de saint Abbon, abbé de Fleuri. Mais cette opinion, qui est particulière à ce critique, se trouve dénuée de toute vraisemblance. L' ouvrage appartient à Aimoin, disciple d' Abbon, comme on l' a vu à son article.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Possevin (App. t. I, p. 720) le nomme Helgacitus, ou Helgalcidus, suivant la leçon de Vossius (Hist. Lat. l. II, c. 44, p. 116, 2) , mais c' est par corruption.

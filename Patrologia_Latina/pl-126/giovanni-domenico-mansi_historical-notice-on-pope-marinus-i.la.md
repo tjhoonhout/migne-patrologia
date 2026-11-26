@@ -1,17 +1,17 @@
 ---
-id: pl.126.6671
-sigla: pl.126.historical-notice-on-pope-marinus-i
+id: pl.126.6671.la
+work: pl.126.6671
 title: "Historical notice on Pope Marinus I"
-work: "Historical notice on Pope Marinus I"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6671.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Historical notice on Pope Marinus I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 Notitia historica
 NOTITIA HISTORICA(Apud Mansi, Sacrorum Concil. ampl. Coll.)

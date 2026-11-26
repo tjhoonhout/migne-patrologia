@@ -1,17 +1,17 @@
 ---
-id: pl.040.6889
-sigla: pl.40.admonition-on-two-sermons-on-the-consolation-of-death-and-th
+id: pl.040.6889.la
+work: pl.040.6889
 title: "Admonition on Two Sermons on the Consolation of Death and the Resurrection"
-work: "Admonition on Two Sermons on the Consolation of Death and the Resurrection"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6889.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Admonition on Two Sermons on the Consolation of Death and the Resurrection
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Admonitio
 ADMONITIO IN SERMONES DUOS PROXIME SUBSEQUENTES.

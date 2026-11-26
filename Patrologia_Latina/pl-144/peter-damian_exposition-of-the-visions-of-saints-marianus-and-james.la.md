@@ -1,17 +1,17 @@
 ---
-id: pl.144.7588
-sigla: pl.144.exposition-of-the-visions-of-saints-marianus-and-james
+id: pl.144.7588.la
+work: pl.144.7588
 title: "Exposition of the Visions of Saints Marianus and James"
-work: "Exposition of the Visions of Saints Marianus and James"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 144"
+authority-type: father
+edition: "PL 144"
 columns: "144–1034D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7588.xml)"
 status: current
-anchors: "sigla.reference — {#pl.144.colN}"
+anchors: "migne-column — {#pl.144.colN}"
 ---
 
 # Exposition of the Visions of Saints Marianus and James
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.144.colN}"
 **Author**: Peter Damian  
 **Series**: PL 144  
 **Columns**: 144–1034D  
-
 [144] {#pl.144.144}
 Expositio visionum SS. Mariani et Jacobi
 EXPOSITIO VISIONUM SS. MARTYRUM MARIANI ET JACOBI. (30 Aprilis.) Horum sanctorum Vitam ab auctore oculato teste conscriptam Henschenius inter Acta sanctorum ad diem 30 Aprilis vulgavit et illustravit adnotationibus. Sacra eorum corpora in Eugubina asservantur ecclesia, quae ipsorum titulo est insignita; ipsorum autem martyrium circa annum Christi 259 accidisse traditur.

@@ -1,17 +1,17 @@
 ---
-id: pl.016.375
-sigla: pl.16.hymns
+id: pl.016.375.la
+work: pl.016.375
 title: "Hymns"
-work: "Hymns"
 creator: "Ambrose of Milan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/375.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Hymns
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Ambrose of Milan  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 Hymni
 SANCTI AMBROSII MEDIOLANENSIS EPISCOPI HYMNI.
@@ -77,5 +76,5 @@ HYMNUS XII.
 Fit porta Christi pervia, Referta plena gratia, Transitque Rex, et permanet, Clausa, ut fuit, per saecula. Genus superni luminis, Processit aula virginis, Sponsus, redemptor, conditor, Suae gigas Ecclesiae. Honor matris et gaudium, Immensa spes credentium, Per atra mortis pocula, Resolvit nostra crimina.
 
 
-[16] {#pl.16.16}
+[16] {#pl.16.16.2}
 Breviarium Cisterciense huic hymno primam strophen, quae nusquam alibi reperitur, sic exhibet: Intende quis Regis Israel, Super Cherubim qui sedes: Et pare Ephrem coram, excita Potentiam tuam et veni. Sed unde id sumptum sit, quis divinare poterit? Faustus Regiensis: Procede de thalamo suo.

@@ -1,17 +1,17 @@
 ---
-id: pl.150.7850
-sigla: pl.150.charters
+id: pl.150.7850.la
+work: pl.150.7850
 title: "Charters"
-work: "Charters"
 creator: "Radbod of Tournai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7850.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Radbod of Tournai  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Chartae
 RADBODI CHARTAE.
@@ -59,5 +58,5 @@ Actum Tornaci anno Dominicae Incar. 1094, indictione II, regnante rege Philippo 
 Ego Wido cancellarius subter firmavi.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 L' abbaye de Saint-Martin de Tournay avait été fondée en 652 par saint Eloi, qui y plaça des religieux sous la règle de saint Colomban. L' invasion des Normands au IXe siècle chassa les religieux et l' abbaye demeura déserte jusqu' en 1092; alors Radbod y établit des chanoines réguliers, qui deux ans après embrassèrent la règle de saint Benoît, et récupérèrent les biens qui avaient été envahis.

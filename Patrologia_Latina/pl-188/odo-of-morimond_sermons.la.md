@@ -1,17 +1,17 @@
 ---
-id: pl.188.7185
-sigla: pl.188.sermons
+id: pl.188.7185.la
+work: pl.188.7185
 title: "Sermons"
-work: "Sermons"
 creator: "Odo of Morimond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1657C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7185.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Odo of Morimond  
 **Series**: PL 188  
 **Columns**: 188–1657C  
-
 [188] {#pl.188.188}
 Sermones
 ODONIS SERMONES.(COMBEFISIUS, Bibliotheca concionatoria, t. I, p. 25, 259, 797; t. VI, p. 311; t. VIII, p 121.)

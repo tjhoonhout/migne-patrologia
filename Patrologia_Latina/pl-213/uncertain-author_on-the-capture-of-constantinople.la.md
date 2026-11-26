@@ -1,17 +1,17 @@
 ---
-id: pl.213.953
-sigla: pl.213.on-the-capture-of-constantinople
+id: pl.213.953.la
+work: pl.213.953
 title: "On the Capture of Constantinople"
-work: "On the Capture of Constantinople"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 213"
+authority-type: father
+edition: "PL 213"
 columns: "213–1044B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/953.xml)"
 status: current
-anchors: "sigla.reference — {#pl.213.colN}"
+anchors: "migne-column — {#pl.213.colN}"
 ---
 
 # On the Capture of Constantinople
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.213.colN}"
 **Author**: Uncertain author  
 **Series**: PL 213  
 **Columns**: 213–1044B  
-
 [213] {#pl.213.213}
 De capta urbe Constantinopolitana
 EPISTOLA ANONYMI TESTIS OCULATI DE CAPTA URBE CONSTANTINOPOLITANA. (Anno 1204.)MARTEN., Thes. Anecdot., I, 784, ex ms. Dunensi.

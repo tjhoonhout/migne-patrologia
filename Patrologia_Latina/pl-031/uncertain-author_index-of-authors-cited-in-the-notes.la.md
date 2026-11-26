@@ -1,17 +1,17 @@
 ---
-id: pl.031.1273
-sigla: pl.31.index-of-authors-cited-in-the-notes
+id: pl.031.1273.la
+work: pl.031.1273
 title: "Index of Authors cited in the Notes"
-work: "Index of Authors cited in the Notes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1273.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Index of Authors cited in the Notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Uncertain author  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Index auctorum qui in notis citantur
 INDEX AUCTORUM VETERUM QUI IN NOTIS CITANTUR, ILLUSTRANTUR ET EMENDANTUR.

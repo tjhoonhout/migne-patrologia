@@ -1,17 +1,17 @@
 ---
-id: pl.171.6733
-sigla: pl.171.metrical-life-of-theophilus
+id: pl.171.6733.la
+work: pl.171.6733
 title: "Metrical Life of Theophilus"
-work: "Metrical Life of Theophilus"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6733.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Metrical Life of Theophilus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Vita Theophili metrica
 HISTORIA THEOPHILI METRICA, AUCTORE, UT CREDITUR, MARBODO EPISCOPO REDONENSI
@@ -55,5 +54,5 @@ CAPUT IV. Theophilo peccata remissa; chirographum restitutum; ejus obitus.
 Tunc homo commotus tremit hoc affamine totus. Ac ibi perstabat triduo, precibusque vacabat, Fletibus infundens faciem, loca sanctaque tundens; Nec quam dilexit oculos ab imagine flexit. Astat rursus ei blandae Virgo faciei, Quem solans dicit: Tua jam constantia vicit, Ut tibi Salvator parcat vere miserator, Commissis veniam propter me dando Mariam. Hanc igitur serves, mala nec rursus coacerves, Sit felix obitus pro fine boni tibi ritus. Constat opus fine, quod quisque metet sine fine. Ne cedas igitur, quia cedens quisque feritur Turpius a tergo; pugnans ne cesseris ergo. Ille refert: Utique, mi sancta, Deoque tibique Me voveo totum, firmet tua gratia votum. Te duce, te comite, regar usque sub ultima vitae. 1515 Non est spes alia praeter te, sancta Maria; Humani generis sortem tu prima tueris. Nemo speravit frustra, te nemo vocavit. Salvas quaerentes, exaudis quoque petentes. Me credo soli tibi, tu me spernere noli. Sitque mei cura tibi sectantis tua jura. Et quod adhuc restat, quod adhuc me valde molestat, Membranam dico, data quae prius est inimico, Qua teneor strictus, qua mente reverberor ictus; Haec fac reddatur, quia mens hinc excruciatur. Sic iterans plorat, iterum se sternit, et orat, Ut reddatur ei proscriptae charta fidei. Rursus postridie splendens persona Mariae, Porrigit in somno testamentum vicedomno, Cera signante munitum, ceu fuit ante. Experrectus at is tremit hoc signo novitatis, Ex nimia quem laetitia stupor, ut solet, angit. Exsiluit, tum quae monuit spes carmina pangit, Carmina talia, quae magnalia testificantur. O sapientia, quae regit omnia, quaeque creantur, Magnificentia, summa potentia quam comitantur! Indignos vocat, unde duces locat Ecclesiarum, Dans sua foedera, dans quoque munera justitiarum, Sacro numine praestruit ordine quos animarum; Haec veneretur, glorificetur, magnificetur. Ergo die, quae pro requie Domino feriatur, Turba frequens, pia jura sequens, ad templa gregatur: Officiorum cumque sacrorum laus celebratur, Haud tulit ille moram, sed stratus praesule coram, Omnia quae gesta fuerant fecit manifesta: Artibus ut magicis, sese credens inimicis, Deceptus fuerit, dum mundi gaudia quaerit. Quomodo jurarit hosti, Dominumque negarit, Scripserit et pactum, signando per hoc scelus actum Et quia compunctus sit abhinc, fideique rejunctus Per matrem Christi, quae chartam reddidit ipsi. Chartaque monstratur cunctis; petit, illa legatur. Haec legitur: lecta postquam, sunt gesta retecta. Illico quam pangit populus laus aethera tangit. Praesul et ipse pius praecentor carminis hujus, Sic ait: Audite, cunctique videre venite Quae Dominus fecit; fecit magnalia quae scit: Magna potens fecit, animam lassamque refecit. Imo quam stravit fera mors, hic vivificavit. Hinc exsultate, Dominoque Deo jubilate, Quem peccatoris mortem sic nolle probate. Nam revocans movet, et solita fovet hunc pietate, Datque pium sanctis socium, vitaeque beatae. Ista videntes, ista stupentes glorificate: Talia munera, tam pia viscera magnificate. Qualis et enitet hic qui poenitet, ecce notate. Fructiferarum vim lacrymarum considerate. Nam lacrymis tumor ex animis plagaeque medentur Harum flumine pectora crimine lota foventur. Hoc medicamine pro relevamine quaeque fruentur. Morbida, sordida, turgida, lurida sic abolentur; Poenaque vindicis, iraque judicis effugientur, Quas miseratio, sive remissio vera sequentur. Promeritus dolor, interitus, lacrymis removentur. Per gemitus, lacrymas, reditus super astra merentur. Ergo mirari non sufficit, et venerari, Non enarrari, non laudibus aequiparari, Quae sapientia, quae patientia Cunctipotentis, Quae compassio, quae dilectio sit miserentis Circa peccantes, et criminibus famulantes. 1516 Sed jam signorum vestigia cerno priorum; Nam Moyses lator legis sacer, et mediator Inter parentum populum, Dominumque jubentem, Escis et rebus dum quadraginta diebus Abstinet, atque vacat precibus, Dominum bene placat Iratum populo; legem meruitque secundo. Exemplo simili pius hic vir mente virili, In templo Jesu matris, sine corporis esu, Explevit numerum totidem lacrymando dierum, Ipsum placatum dum redderet ante negatam Propitiante pia, nec non mediante Maria. Talia praestantem, lapsos quoque sponte vocantem, Summum laudemus, veneremur, glorificemus, Ipsius et matrem, restauravit quia fratrem: Quae lucis fons est, quae lucis ad atria pons est, Quae fovet afflictos, peccati turbine victos. Ipsa levat fessos, vitiorum pondere pressos. Haec desperatis spes, praestat opem bonitatis, Porta Dei, portis haec est contraria mortis, Mentis sincerae precibus quae sueta patere, Per se tendentes, se suppliciterque petentes, Cunctos admittit, Dominoque poloque remittit. Ad quam pulsamus, oculos et corda levamus; Ad quam pulsamus humiles, aditumque rogamus; Ad quam clamamus animis, precibus vigilamus; Ad quam clamamus, exclusi ne maneamus. Haec nos confortet, ut vult, et sicut oportet. Haec nos tutetur, haec et nostri memoretur, Nosque sui memores det per placitos sibi mores, Jugi conatu gaudere suo famulatu. Quod det possimus, det quo cum posse velimus. Nam cui servimus, hac si spernente perimus? Hanc nos expetimus, cujus praeconia scimus, Ad quam confugimus, quo non fugisse nequimus. Conspicimus siquidem per eam qua frater hic idem Clade sit ereptus, meritum super haec et adeptus. Ex hoc gratatur Pater, et bonus ille profatur: Jam ritu festo sint annulus et stola praesto, Velenturque pedes; vituli pinguis quoque caedes Nos convivari, gaudere det, ac epulari. Namque tibi, Christe, peccans frater reus iste, Vivere desivit, sed jam post funera vivit. Ac est inventus, sub perditione retentus. Hinc quid dicamus, his cum non sufficiamus? Sed formidamus, vindictam si taceamus, Ergo nunc flentes dulci pro carmine mentes, Hoc suspiremus, quod non proferre valemus. Haec gaudens cecinit praesul sacer: Ac ubi finit, Surgit humi stratus vicedomnus, eumque precatus Est, ne servetur, sed charta nefando cremetur. Utque cremabatur, laus a populis iteratur, Et Kyrie eleison, est missarum quoque Canon Ordine perfectus; sacramentisque refectus In virtute Dei vicedomnus, per faciei Fulsit splendorem, rutilo non sole minorem. Cuncti mirantur haec, et trepidi venerantur. Plausibus hymnidicis sic ad templum Genitricis Est Christi ductus, post praeteritos ubi luctus, Corpore jam mutans aegro, tamen illa salutans Jugi, devota prece, spe, loca, signaque nota, Per triduum durat, nec jam mortalia curat. Cumque salutasset fratres, et quod superesset Ex rebus, servis Christi, miserisque catervis Ut dispertivit, sine fine beatus obivit. Quaeque prius stratus, fovet haec loca nunc tumulatus. Qua collaudatur, qua virtutes operatur, Praestans solamen justis precibus Deus. Amen.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Non quidem S. Cyprianus Carthaginensis episcopus, et martyr, sed Cyprianus olim magus, et tantum martyr, cum Justina martyre, quorum festum celebratur 26 Septembris.

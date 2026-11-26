@@ -1,17 +1,17 @@
 ---
-id: pl.112.7819
-sigla: pl.112.on-seeing-god-on-purity-of-heart-and-on-the-manner-of-penanc
+id: pl.112.7819.la
+work: pl.112.7819
 title: "On Seeing God, on Purity of Heart, and on the Manner of Penance"
-work: "On Seeing God, on Purity of Heart, and on the Manner of Penance"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112–1329C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7819.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # On Seeing God, on Purity of Heart, and on the Manner of Penance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112–1329C  
-
 [112] {#pl.112.112}
 De videndo Deum, de puritate cordis et modo poenitentiae
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI, DE VIDENDO DEUM, DE PURITATE CORDIS ET MODO POENITENTIAE LIBRI TRES, AD BONOSUM ABBATEM.

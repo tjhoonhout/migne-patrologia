@@ -1,17 +1,17 @@
 ---
-id: pl.008.6756
-sigla: pl.8.against-arius
+id: pl.008.6756.la
+work: pl.008.6756
 title: "Against Arius"
-work: "Against Arius"
 creator: "Marius Victorinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8–1061D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6756.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Against Arius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Marius Victorinus  
 **Series**: PL 8  
 **Columns**: 8–1061D  
-
 [8] {#pl.8.8}
 Adversus Arium
 VICTORINI ADVERSUS ARIUM
@@ -545,7 +544,7 @@ XXXII. Nunc quid assertum est, quid probatum? Deum patrem, filium Deum ὁμοο
 XXXIII. Haec viris fidelibus satis probata sunt, et ante carnem fuisse, et in carne eumdem filium fuisse, illum qui ante saecula est genitus, illum qui ascendit in coelum, et inde descendit, illum qui nobis de coelo panis est: illum qui in carne dicit (Joan. XVII, 5) : Redde mihi, pater, honorem meum, quem habui apud te: utique supra coelos, et ante carnem, illum: λόγος est, et (Joan. I, 13) in principio λόγος, et juxta Deum λόγος, et qui λόγος Deus est, et per quem λόγον facta sunt omnia, et sine quo factum est nihil; illum (Joan. I, 9) qui illuminat hominem in hunc mundum venientem; illum (Joan. I, 14) qui λόγος caro factus est. Audisti in principio, λόγος, audisti quod λόγος ipse caro factus est: audi quod ipse Dei filius sit, et de patre genitus, sit illa quam diximus supra generatio. Dicit evangelista (Joan. I, 18) : Deum nemo vidit unquam, nisi unigenitus solus filius, qui est in sinu patris. Melius autem dicemus gremio. Graeci ἐν κόλπω id est in gremio. Sed vel hoc verbum, vel illud significat et genitum filium, quod est foris esse, tamen cum patre esse, cum dictum est: Qui est in sinu patris. Omnibus lectionibus ita esse diligens et fidelis quaesitor intelliget. Jam vero Spiritum sanctum alio quodam modo ipsum esse Jesum Christum occultum, interiorem, cum animis fabulantem, docentem ista, intelligentiasque tribuentem, et a patre per Christum genitum, et in Christo: quippe cum unigenitus filius Christus sit, multis nos libris exposuimus; et quod exemplis plurimis approbavimus, satis clarum est. Hoc modo atque hac intelligentia ut pater et Deus cum filio ὁμοούσιον, et filius quod ipse vita est cum eo. Quia autem ipse intelligentia est Christus, et Spiritus sanctus ὁμοούσιον intelligitur: unde juncto patri filioque accepto, quod sit idem quod Spiritus sanctus, eo quidem modo, quo filius idem est quod pater; ita tamen, ut quomodo pater et filius unum cum sint, sic tamen Pater sit etiam filius, existentia unusquisque sua, sed ambo una eademque substantia: sic Christus et Spiritus sanctus cum ambo unum sint, existit tamen Christus sua existentia, et Spiritus sanctus sua: sed ambo una substantia, ex quo omnes, id est, tota Trinitas una, atque eodem modo juncto patre cum filio, filioque cum Spiritu sancto. Atque ista ratione patre cum Spiritu sancto per Christum juncto, singulis quidem existentibus unum, omnis Trinitas sit, atque existet illud ὁμοούσιοσ, cum sit omnibus una eademque simul ex aeternitate substantia. Haec nobis salus est, haec liberatio, haec totius hominis plena salvatio, sic patrem omnipotentem Deum credere, sic Jesum Christum filium, sic Spiritum sanctum. Amen.
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 Ipse praestet. Aut praestat, aut cum ipse praestet, legendum videtur.
 
 
@@ -559,5 +558,5 @@ Quod ipse facit, et faciet omnia. Legendum videtur. Quod ipse facit: respicit en
 Misit Christus Deus. Edit. Basil. misit Christum Deus. Id est quod est. Sic edit. Paris. et Lugd. at Basil. in id quod est. Et statim: sanctus autem Spiritus operans, operatio in id quod est regenerare.
 
 
-[1061D] {#pl.8.1061d}
+[1061D] {#pl.8.1061d.2}
 Convictum. Forte confictum, aut nunc factum. (1) Heic videtur deesse significationem, denominationem, vel quid simile. (1) Metu. Forte motu. (2) Sed. Forte si. (1) Omni. Forte omnia. (1) Forte ταυτότες et ἑτερότες. (1) Fit. Forte sic. (1) Haec. Forte deest cum.

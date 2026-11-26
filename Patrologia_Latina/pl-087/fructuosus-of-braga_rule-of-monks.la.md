@@ -1,17 +1,17 @@
 ---
-id: pl.087.4932
-sigla: pl.87.rule-of-monks
+id: pl.087.4932.la
+work: pl.087.4932
 title: "Rule of Monks"
-work: "Rule of Monks"
 creator: "Fructuosus of Braga"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87–1130A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4932.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Rule of Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Fructuosus of Braga  
 **Series**: PL 87  
 **Columns**: 87–1130A  
-
 [87] {#pl.87.87}
 Regula monachorum
 SANCTI FRUCTUOSI BRACARENSIS EPISCOPI REGULA MONACHORUM.

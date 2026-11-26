@@ -1,17 +1,17 @@
 ---
-id: pl.051.2359
-sigla: pl.51.confession
+id: pl.051.2359.la
+work: pl.051.2359
 title: "Confession"
-work: "Confession"
 creator: "Uncertain author (Prosper of Aquitaine?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2359.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Confession
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Uncertain author (Prosper of Aquitaine?)  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Confessio
 CONFESSIO Quae dicitur S. PROSPERI AQUITANI.

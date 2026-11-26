@@ -1,17 +1,17 @@
 ---
-id: pl.040.1031
-sigla: pl.40.on-sobriety-and-chastity
+id: pl.040.1031.la
+work: pl.040.1031
 title: "On Sobriety and Chastity"
-work: "On Sobriety and Chastity"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1031.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Sobriety and Chastity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De sobrietate et castitate
 DE SOBRIETATE ET CASTITATE LIBER UNUS, INCERTI AUCTORIS.
@@ -68,5 +67,5 @@ Quare ut finem libri faciam, summatim cuncta perstringam. Per vinum enim castita
 Nos tamen in hoc opere propterea sacerdotibus et levitis vituperationem simul et admonitionis initium fecimus, ne ab hac infectione, qua cunctos huic vitio deditos de dominica correptione confundimus, immunes forte clericos aut Dei ministros facere videremur: quibus magis convenit, ut qui populum a diversis culpis abstinere docent, ne in aliquod vitium aut culpam cadant, cauta observatione procurent, et eos justa increpatione Apostolus objurget dicens, Aestimas autem, o homo, qui judicas eos qui talia agunt, et facis ea, quoniam tu effugies judicium Dei? Item: Qui alium doces, te ipsum non doces; qui abominaris idola, sacrilegium facis (Rom. II, 3, 21 et 22) : et caetera, quibus arguit eos qui a vitiis, quibus prohibent, ipsi se non abstinent; et in quo alios judicant, se ipsos condemnant. Quare omnibus clericis et laicis in diversis hujusmodi dignitatibus constitutis hunc libellum frequentius lectitandum suademus: ot cum moribus bonis et sobrietate Deo gratus quis profecerit, de correptione nostra in Domino Deo laetus semper exsultet, agens Deo gratias per Dominum nostrum Jesum Christum, cui honor et gloria in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 forte, honestis. Ms. Regius, materiae. Ms. Regius, male sana debilitatio. Supple, curet, aut quid simile. Er., lassabunda.

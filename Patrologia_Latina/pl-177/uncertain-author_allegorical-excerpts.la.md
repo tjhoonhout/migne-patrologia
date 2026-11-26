@@ -1,17 +1,17 @@
 ---
-id: pl.177.1143
-sigla: pl.177.allegorical-excerpts
+id: pl.177.1143.la
+work: pl.177.1143
 title: "Allegorical Excerpts"
-work: "Allegorical Excerpts"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 177"
+authority-type: father
+edition: "PL 177"
 columns: "177"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1143.xml)"
 status: current
-anchors: "sigla.reference — {#pl.177.colN}"
+anchors: "migne-column — {#pl.177.colN}"
 ---
 
 # Allegorical Excerpts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.177.colN}"
 **Author**: Uncertain author  
 **Series**: PL 177  
 **Columns**: 177  
-
 [177] {#pl.177.177}
 Excerptiones allegoricae
 EXCERPTIONUM ALLEGORICARUM LIBRI XXIV Cum scholiis domini Thomae Garzonii a Bagnacaballo coenobii S. Victoris Parisiensis theologi
@@ -31,100 +30,100 @@ Accipe, charissime frater, Excerptionum munus quod postulasti. Invenies in eo mu
 ### PARS PRIMA CONTINENS ORIGINEM ET DISCRETIONEM ARTIUM, SITUM TERRARUM ET SUMMAM HISTORIARUM.
 
 
-[0191] {#pl.177.0191}
+[191] {#pl.177.191}
 PARS PRIMA CONTINENS ORIGINEM ET DISCRETIONEM ARTIUM, SITUM TERRARUM ET SUMMAM HISTORIARUM.
 
 ### LIBER PRIMUS. Tractat de origine et divisione artium et continet capitula 25.
 
 
-[0193] {#pl.177.0193}
+[193] {#pl.177.193}
 LIBER PRIMUS. Tractat de origine et divisione artium et continet capitula 25.
 
 ### CAP. I. De conditione creaturae rationalis.
 CAP. I. De conditione creaturae rationalis.
 
 
-[0193A] {#pl.177.0193a}
+[193A] {#pl.177.193a}
 Deus summe bonus, et immutabiliter bonus, sciens suam beatitudinem communicari posse, et minui omnino non posse, fecit creaturam rationalem, ut eam faceret suae beatitudinis esse participem. Fecit autem eam ad imaginem et similitudinem suam secundum dilectionem; ad imaginem suam, secundum cognitionem veritatis; ad similitudinem suam, secundum amorem veritatis; ad imaginem suam, secundum intellectum; ad similitudinem suam, secundum affectum. Sic opifex fecit Deus creaturam rationalem ad imaginem et similitudinem suam, ut per hoc quod facta esset ad imaginem Dei, Deum cognosceret, et per hoc quod facta esset ad similitudinem Dei, Deum diligeret, et cognoscendo et diligendo Deum possideret, et possidendo beata esset. Sicut enim in uno elemento, scilicet igne duo sunt inter se diversa, et a se prorsus remota, scilicet splendor et calor, nec splendor est calor, nec calor splendor, quia splendor lucet, et videtur, et calor ardet, et sentitur, nec splendor ardet aut aliter quam visu sentitur, nec calor lucet aut videtur. Ita in spirituali creatura imago Dei et similitudo Dei inter se diversa sunt, et a se quodammodo remota. Nam secundum illud originale bonum, quo facta est ad imaginem Dei, ipsa spiritualis creatura elucet ad cognitionem; et secundum illud bonum, quo facta est ad similitudinem Dei, calet ad dilectionem. Jussit autem Conditor ipsius partem ejus in sua simplici puritate subsistere, scilicet naturam angelicam, partem vero illius luteis corporibus inesse, naturam videlicet humanam 1 .
 
 ### CAP. II. De tribus bonis primordialibus et duobus externis homini datis.
 
 
-[0194A] {#pl.177.0194a}
+[194A] {#pl.177.194a}
 CAP. II. De tribus bonis primordialibus et duobus externis homini datis.
 Tria bona primordialia dedit Deus homini in creatione. Primum bonum fuit quod eum Deus fecit ad imaginem suam; secundum, quod eum fecit ad similitudinem suam; tertium bonum fuit immortalitas corporis, si perstitisset homo in obsequio Conditoris. Ista tria bona fuerunt homini in conditione divinitus data, et naturaliter et originaliter insita. Fuerunt et alia duo bona hominis quasi extra eum, unum subtus eum, alterum supra eum. Subtus eum mundus, supra eum Deus. Mundus visibile bonum et transitorium, Deus invisibile bonum et aeternum. In isto fuit homo creatus, in illo beatificandus. Sub Deo fuit homo conditione, supra mundum dignitate, de inferiori bono recessurus, ad superius bonum perventurus. Sunt itaque tria primordialia bona hominis, homini scilicet in conditione data, et substantialiter insita, imago Dei, similitudo Dei, immortalitas corporis, si perseverare voluisset in obsequio Creatoris 2 .
 
 ### CAP. III. De tribus malis principalibus.
 
 
-[0195A] {#pl.177.0195a}
+[195A] {#pl.177.195a}
 CAP. III. De tribus malis principalibus.
 Sunt autem tria mala principalia, quae corrumpunt tria bona praecedentia: Ignorantia, concupiscentia, infirmitas. Ignorantia boni, concupiscentia mali, infirmitas corporis humani. Per primum malum corruptum est primum bonum; per secundum, secundum; per tertium, tertium. Per ignorantiam namque corrupta est in nobis divina imago. Per concupiscentiam divina similitudo. Per infirmitatem immortalitas corporis. Facta est itaque via hominis tenebrae et lubricum, et angelus Domini persequens eum (Psal. XXXIV) . Tenebrae per ignorantiam, lubricum per concupiscentiam, et angelus Domini, id est, infirmitas corporis corpori ad vindictam immissa, persequens eum per mortalitatem, donec in terram revertatur de qua sumptus est. Solet autem, secundum quosdam, hoc quod hic concupiscentiam nominamus, specialiter vitium dici, ut dicantur tria mala sic: ignorantia, vitium, infirmitas, per quae tria mala praecedentia bona sunt corrupta 3 .
 
 ### CAP. IV. De tribus remediis contra dicta tria mala.
 
 
-[0195B] {#pl.177.0195b}
+[195B] {#pl.177.195b}
 CAP. IV. De tribus remediis contra dicta tria mala.
 Tria sunt remedia principalia contra tria praedicta mala, ut per tria remedia tria mala repellantur, tria bona reformentur. Sunt autem haec: sapientia, virtus, necessitas. Sapientia contra ignorantiam, virtus contra vitium, necessitas contra infirmitatem. Sapientia est comprehensio rerum, prout sunt. Virtus est habitus animi in modum naturae rationi consentaneus. Est autem habitus qualitas veniens per applicationem subjecti difficile mobilis, sicut dispositio est qualitas veniens per applicationem subjecti facile mobilis. Subjectum dicimus animum, qui ad ipsam suscipiendam qualitatem applicatur. Necessitas est sine qua vivere non possumus, sed felicius viveremus. Sunt itaque ista tria remedia, sapientia, virtus, necessitas, contra tria supradicta mala, ignorantiam, vitium, infirmitatem 4 .
 
 ### CAP. V. De tribus scientiis.
 
 
-[0195C] {#pl.177.0195c}
+[195C] {#pl.177.195c}
 CAP. V. De tribus scientiis.
 Propter autem ista tria remedia inventa est omnis ars, et omnis disciplina. Propter inveniendam namque sapientiam, inventa est theorica; propter invemendam virtutem, inventa est practica; propter inveniendam necessitatem, inventa est mechanica. Theorica ignorantiam expellens sapientiam illuminat. Practica vitium excludens virtutem roborat. Mechanica penuriam cavens vitae praesentis defectum temperat. Theorica in omni quod est et non est, verum scrutari eligit. Practica modum vivendi recte et disciplinae formam secundum virtutum institutionem disponit. Mechanica, res defluentes administrans, humano corpori necessaria providere satagit. Omnium enim humanarum actionum seu studiorum, quae ratio moderatur, finis et intentio ad hoc spectare debet, ut vel naturae nostrae reparetur integritas, vel defectuum, quibus praesens subjacet vita, temperetur necessitas. Reparatur autem naturae nostrae integritas sapientia, ad quam pertinet theorica, et virtute, ad quam pertinet practica, et temperatur necessitas administratione temporalium ad quam pertinet mechanica. Novissima autem omnium inventa est logica causa eloquentiae, ut sapientes, qui praedictas principales disciplinas investigarent et unirent, rectius, veracius, honestius illas tractare, et disserere de illis scirent: rectius per grammaticam, veracius per dialecticam, honestius per rhetoricam. Logica namque facundiae rectitudine veritatem, venustatem administrat. Theorica interpretatur contemplativa; practica, activa, mechanica, adulterina; logica, sermocinalis 5 .
 
 ### CAP. VI. De philosophia et partibus ejus.
 
 
-[0196B] {#pl.177.0196b}
+[196B] {#pl.177.196b}
 CAP. VI. De philosophia et partibus ejus.
 Quatuor igitur sunt scientiae, in quas omnis philosophia dividitur: theorica, practica, mechanica, logica. Philosophia est amor sapientiae, quae, nullius indigens, vivax mens, et sola primaeva rerum ratio est. Philosophia est amor sapientiae, hoc magis ad etymologiam nominis pertinet. Quod autem additur nullius indigens, vivax mens, hoc significat quod divina sapientia nihil minus continet, sed semel et simul omnia intuetur praeterita, praesentia et futura. Vivax mens, quia quod semel in divina fuerit ratione. nulla unquam oblivione aboletur. Primaeva rerum ratio est quia ad hujus similitudinem cuncta formata sunt. Item philosophia est disciplina omnium rerum humanarum atque divinarum rationes probabiliter investigans 6 .
 
 ### CAP. VII. De theorica et partibus ejus.
 
 
-[0196D] {#pl.177.0196d}
+[196D] {#pl.177.196d}
 CAP. VII. De theorica et partibus ejus.
 
 
-[0197A] {#pl.177.0197a}
+[197A] {#pl.177.197a}
 Theorica dividitur in theologiam, physicam et mathematicam. Aliter theorica dividitur in intellectibilem, physiologiam, intelligibilem. Aliter theorica dividitur in divinalem, naturalem, doctrinalem. Eadem namque est theologia, intellectibilis et divinalis. Eadem est physica, physiologia naturalis. Eadem est mathematica, intelligibilis, doctrinalis. Theologia tractat de invisibilibus invisibilium essentiis. Physica tractat de invisibilibus visibilium causis. Mathematica tractat de visibilibus visibilium formis. Theologia est, quando aut ineffabilem Dei naturam, aut spirituales creaturas ex aliqua parte profundissima qualitate disserimus. Physica est, quae causas rerum ex suis effectibus, et effectus ex causis deprehendit. Unde tremor terris, qua vi maria alta tumescunt. Herbarum ac lapidum vires, irasque ferarum. Omne genus nantum, volucrum quoque reptiliumque.
 
 
-[0197B] {#pl.177.0197b}
+[197B] {#pl.177.197b}
 Mathematica est, quae abstractam considerat quantitatem. Abstracta autem quantitas nihil est aliud quam forma visibilis secundum lineamentarem dimensionem animo impressa. Omnis autem forma visibilium in quantitate consistit. Quantitatis autem alia est discreta, quae multitudo appellatur, ut grex, populus; aut contigua, quae magnitudo dicitur, ut arbor, lapis. Rursum multitudinis, alia est discreta per se, ut duo, tria, quatuor; alia distracta ad aliquid, ut sesquialterum, sesquitertium. Magnitudinis alia est immobilis, ut sphaera terrae; alia mobilis, ut sphaera firmamenti. Multitudo discreta per se materia est arithmeticae. Multitudo discreta ad aliquid materia est musicae. Magnitudo immobilis materia est geometriae. Magnitudo mobilis materia astronomiae 7 .
 
 ### CAP. VIII. De mathematica et partibus ejus.
 
 
-[0197C] {#pl.177.0197c}
+[197C] {#pl.177.197c}
 CAP. VIII. De mathematica et partibus ejus.
 Quatuor sunt itaque species mathematicae: arithmetica, musica, geometria, astronomia. Arithmetica tractat de numero, musica de sonorum proportione, geometria de locorum spatio, astronomia de astrorum motu. Elementum arithmeticae est unitas. Elementum musicae est unisonum. Elementum geometriae est punctum. Elementum astronomiae est instans. Arithmetica est numerorum scientia. Musica est plurium sonorum dissimilium in unum redactorum concordia. Geometria est disciplina magnitudinis immobilis, formarumque descriptio contemplativa, per quam uniuscujusque rei termini declarari solent. Astronomia est disciplina magnitudinis mobilis, et investigans spatia, motus, et reditus coelestium corporum certis temporibus 8 .
 
 ### CAP. IX. De arithmetica.
 
 
-[0198A] {#pl.177.0198a}
+[198A] {#pl.177.198a}
 CAP. IX. De arithmetica.
 Arithmeticam scriptores saecularium litterarum inter disciplinas mathematicae ideo primam esse voluerunt, quia ipsa ut sit nulla alia indiget disciplina. Musica autem, et geometria, et astronomia quae sequuntur, ut sint atque subsistant, istius indigent auxilio. Prima ergo est arithmetica, quia in proportione, spatio et motu numerus invenitur, sed non e diverso. In numero semper proportio, aut spatium, aut motus inesse cernitur. Unde arithmetica et una de quatuor, et aliarum trium instrumentum esse probatur 9 .
 
 ### CAP. X. De musica et partibus ejus.
 
 
-[0198B] {#pl.177.0198b}
+[198B] {#pl.177.198b}
 CAP. X. De musica et partibus ejus.
 Musicarum alia mundana, alia humana, alia instrumentalis. Mundanarum, alia in elementis, alia in planetis, alia in temporibus. Earum quae in elementis, alia in pondere, alia in numero, alia in mensura consistit. Quae in planetis, alia in situ, alia in motu, alia in natura. Quae in temporibus, alia in annis, ut in mutatione veris, aestatis, autumni, et hiemis; alia in mensibus, ut in incrementis, decrementisque lunaribus; alia in diebus, ut in vicissitudine lucis et noctis. Musica humana alia in corpore, alia in anima, alia in connexu utriusque. In corpore alia in vegetationibus, alia in humoribus, alia in operationibus. Prima convenit omnibus nascentibus, secunda sensibilibus, tertia rationabilibus. Musica in anima, alia in potentiis, ut sunt ira et ratio; alia in virtutibus, ut sunt justitia et fortitudo. Musica in connexu utriusque est illa naturalis amicitia, qua anima corpori non corporeis vinculis alligata tenetur. Musica instrumentalis alia in pulsu, ut in tympanis et chordis; alia in flatu, ut in tibiis et organis; alia in voce, ut in carminibus et cantilenis 10 .
 
 ### CAP. XI. De geometria et partibus ejus.
 
 
-[0198C] {#pl.177.0198c}
+[198C] {#pl.177.198c}
 CAP. XI. De geometria et partibus ejus.
 
 
-[0199A] {#pl.177.0199a}
+[199A] {#pl.177.199a}
 Geometria tres habet species, planimetriam, altimetriam, cosmimetriam, Planimetria longum et latum metitur, et extenditur antorsum et retrorsum, dextrorsum et sinistrorsum. Altimetria metitur altum et profundum, et extenditur sursum et deorsum. Cosmimetria sphaerica metitur, id est rotunda 11 .
 
 ### CAP. XII. De astronomia et astrologia.
@@ -134,21 +133,21 @@ Astronomia in mathematica non solum est ordine postrema, sed et loco sublimior, 
 ### CAP. XIII. De practica, et partibus ejus.
 
 
-[0199C] {#pl.177.0199c}
+[199C] {#pl.177.199c}
 CAP. XIII. De practica, et partibus ejus.
 Practica divitur in solitarium, privatam, et publicam. Aliter practica dividitur in ethicam, oeconomicam, et politicam. Aliter, practica dividitur in moralem, dispensativam, et civilem. Eadem est solitaria, ethica, moralis; eadem est privata, oeconomica, dispensativa; eadem est publica, politica, civilis. Prima mores instituit, secunda familiam disponit, tertia urbes regit. Prima pertinet ad singulos, secunda ad patres familias, tertia ad rectores urbium. Ethica est quae sui curam gerens cunctis sese erigit, exornat augetque virtutibus, nihil in vita admittens, quo non gaudeat, nihil faciens poenitendum. Oeconomica est, quae familiaris officii curam mediocri componens dispositione distribuit. Publica est, quae reipublicae curam suscipiens, cunctorum saluti suae prudentiae solertia, et justitiae libra, et fortitudinis stabilitate, et temperantiae patientia medetur 13 .
 
 ### CAP. XIV. De mechanica et partibus ejus.
 
 
-[0200A] {#pl.177.0200a}
+[200A] {#pl.177.200a}
 CAP. XIV. De mechanica et partibus ejus.
 Mechanica septem habet species: lanificium, armaturam, navigationem, agriculturam, venationem, medicinam, theatricam. Ad hanc omnium rerum fabrica concurrere videtur. Ad hanc enim pertinent universa, quae humanis necessitatibus inveniuntur grata, commoda, necessaria, et quaecunque sub praedictis septem speciebus ejus comprehendi comprobantur 14 .
 
 ### CAP. XV. De lanificio.
 
 
-[0200B] {#pl.177.0200b}
+[200B] {#pl.177.200b}
 CAP. XV. De lanificio.
 Lanificium est prima species mechanicae. Ad hanc pertinet omnis opera nendi, retorquendi, consuendi, quidquid fit instrumento, colo, fuso, acu, pectine, calamistro, girgillo, allibro, subula; in materia lini, lanae, canabis, et suberis; omnis usus floccorum, filtrorum, sagorum, sagmatum, matularum, et sportarum 15 .
 
@@ -159,14 +158,14 @@ Armatura duas habet species architectonicam et fabrilem. Architectonica dividitu
 ### CAP. XVII. De navigatione.
 
 
-[0200C] {#pl.177.0200c}
+[200C] {#pl.177.200c}
 CAP. XVII. De navigatione.
 Navigatio tertia species est mechanicae. Ad hanc pertinet omnis industria vendendi, et emendi. Haec invisa littora adit, pacem et familiaritatem cum exteris nationibus componit, et privata bona communia facit 17 .
 
 ### CAP. XVIII. De agricultura.
 
 
-[0201A] {#pl.177.0201a}
+[201A] {#pl.177.201a}
 CAP. XVIII. De agricultura.
 Agricultura quatuor habet species agrorum, arvum, id est, agrum, qui aratur, et sationibus deputatur; consitum, qui deputatur nemoribus, ut sunt pomaria, vineta, oliveta: pascuum, qui pascuis deputatur, ut sunt prata, tempe, tesqua; et floridum, qui floribus addicitur, ut sunt horti, rosaria, apiaria 18 .
 
@@ -177,7 +176,7 @@ Venatio tres habet species, ferinam, aucupium, piscaturam. Ferina fit multis mod
 ### CAP. XX. De medicina.
 
 
-[0201B] {#pl.177.0201b}
+[201B] {#pl.177.201b}
 CAP. XX. De medicina.
 Medicina continet occasiones et operationes. Occasiones sunt sex: aer circumdans nos, cibus et potus, somnus et vigiliae, motus et quies, inanitio et repletio et accidentia animae. Operationes fiunt intus et foris. Intus ut ea, quae intromittuntur per os, per annum, ad excitandas sternutationes, vomitiones, purgationes. Foris, ut amplastra, incisio, ustio 20 .
 
@@ -188,127 +187,127 @@ Theatrica continet ludos. Ludorum autem alii fiebant in theatris, alii in gabuli
 ### CAP. XXII. De logica et partibus ejus.
 
 
-[0201C] {#pl.177.0201c}
+[201C] {#pl.177.201c}
 CAP. XXII. De logica et partibus ejus.
 Logica dividitur in grammaticam, et rationem disserendi. Grammatica dividitur in litteram, syllabam, dictionem, et orationem. Ratio disserendi dividitur in probabilem, necessariam et sophisticam. Probabilis dividitur in dialecticam et rhetoricam. Necessaria pertinet ad philosophos, sophistica ad sophistas. Grammatica est scientia recte loquendi. Dialectica disputatio acuta, verum a falso distinguens. Rhetorica est disciplina ad persuadendum quaeque idonea 22 .
 
 ### CAP. XXIII. Quomodo legendae sint artes.
 
 
-[0202A] {#pl.177.0202a}
+[202A] {#pl.177.202a}
 CAP. XXIII. Quomodo legendae sint artes.
 In legendis artibus talis est ordo servandus. Prima omnium comparanda est eloquentia, et ideo expetenda logica, deinde per ethicam purificandus oculus mentis, et sic ad rhetoricam transeundum. Aegyptus mater est artium, de Aegypto venerunt in Graeciam, de Graecia in Italiam. Sola physica tractat de rebus, caeterae omnes de intellectibus rerum, sed logica tractat de rebus secundum praedicamentalem constitutionem. Mathematica secundum lineamentalem dimensionem, et ideo logica aliquando pura intelligentia utitur. Mathematica nunquam sine imaginatione est. Sciendum est autem quod aliquando physica large accipitur aequipollens theoricae. Ethica quoque aequipollens practicae, et tunc philosophia in tres tantum scientias dividitur, physicam, ethicam, logicam. Sciendum quoque est quod mechanica secundum rationem sui sub philosophia continetur, non secundum administrationem. Verbi gratia, ratio agriculturae pertinet ad philosophum, administratio ad rusticum 23 .
 
 ### CAP. XXIV. De inventoribus artium.
 
 
-[0202B] {#pl.177.0202b}
+[202B] {#pl.177.202b}
 CAP. XXIV. De inventoribus artium.
 
 
-[0202C] {#pl.177.0202c}
+[202C] {#pl.177.202c}
 Theologus primus apud Graecos Linus fuit, apud Latinos Varro, et nostris temporibus Joannes Scotus De decem in Deum categoriis. Physicam naturalem Thales Milesius, unus de septem sapientibus, invenit. Arithmeticam Pythagoras invenit, Boetius transtulit. Musicae repertorem divina historia commemorat Jobal; Graeci, et alii alios. Geometriam Graeci invenerunt; astrologiam, Abraham. Neharot autem astronomiam, cujus etiam nomine inscribitur. Ethicam Socrates docuit. Usum lanificii fertur Minerva Atheniensibus tradidisse. Ninus primus omnium bella movit. Usum navigii Pelasgi invenerunt. Ceres frumentum dicitur invenisse. Usum quoque deliciarum coquinae Aptius. Medicinae inventor putatur Apollo. Ludos Lydi invenerunt, qui de Lydia quondam egressi in Etruria consederunt, et ibi inter caetera superstitionum suarum genera ludos instituerunt. Unde Romani accersitis magistris ludos Romae fecerunt. Abraham invenit litteras Syrorum, Phoenix Graecorum, Isis Aegyptiorum, Moyses Hebraeorum, Carmentis Latinorum. Alcmon quidam fabulas dicitur invenisse. Parmenides dicitur dialecticam in rupe quadam excogitasse, Demosthenes rhetoricam invenisse 24 .
 
 ### CAP. XXV. De magica, et partibus ejus.
 
 
-[0203A] {#pl.177.0203a}
+[203A] {#pl.177.203a}
 CAP. XXV. De magica, et partibus ejus.
 Magica sub philosophia non continetur, sed est foris, falsa professione de vero mentiens, et veraciter laedens, homines seducit a religione divina, culturam daemonum suadet, et ad omne nefas suos sequaces impellit. Haec quinque genera maleficiorum continet, manticem, mathematicam, maleficia, sortilegia, praestigia. Mantice interpretatur divinatio. Haec quinque species habet, necromantiam, geomantiam, hydromantiam, aeromantiam, pyromantiam. Prima fit in mortuis, secunda in terra, tertia in aqua, quarta in aere, quinta in igne. Mathematica in multis est vanitas. Haec tres habet species, Haruspicinam (aruspicinam), augurium, horoscopicam. Haruspicina dicitur ab inspectione hararum (ararum), haec fit quando in fibris animalium, quae animalia in haris, id est cubilibus ponuntur, facta quaeruntur. Augurium dictum est ab avibus, hoc aliquando pertinet ad aures, et dicitur augurium ab avium garritu, aliquando ad oculos, et dicitur auspicium ab avium inspectatione. Horoscopica in constellationibus constat, maleficia fiunt per incantationes; sortilegia, per sortes; praestigia, per phantasticas illusiones. Magicam Zoroastres rex Bactrianorum invenit, et post longa tempora Democritus ampliavit. Hydromantiam Persae feruntur invenisse. Auguria Phriges; Praestigia Mercutius. Aruspicinam quidam puer Hetruscus, nomine Tages 25 .
 
 ### LIBER SECUNDUS. Qui tractat de materia mundanae scripturae atque divinae; et quod mundana divinae subserviat, cum adjectione quorumdam continens decem capitula.
 
 
-[0204B] {#pl.177.0204b}
+[204B] {#pl.177.204b}
 LIBER SECUNDUS. Qui tractat de materia mundanae scripturae atque divinae; et quod mundana divinae subserviat, cum adjectione quorumdam continens decem capitula.
 
 ### CAP. I. De materia mundanae scripturae et divinae.
 
 
-[0203] {#pl.177.0203}
+[203] {#pl.177.203}
 CAP. I. De materia mundanae scripturae et divinae.
 
 
-[0203C] {#pl.177.0203c}
+[203C] {#pl.177.203c}
 Sane scriptura saecularis materiam habet opus conditionis. Divina Scriptura materiam habet opus restaurationis. Duo quippe sunt Dei opera: opus conditionis, et opus restaurationis. Opus conditionis est quo factum est ut essent quae non erant; opus restaurationis est quo factum est ut melius essent quae perierant. Opus conditionis est creatio mundi cum omnibus elementis suis. Opus restaurationis incarnatio Verbi est cum omnibus sacramentis suis. Opus conditionis in sex diebus factum est. Opus restaurationis non nisi sex aetatibus perfici potest. Sex tamen sunt contra sex, ut idem cognoscatur esse Redemptor, qui et Creator.
 
 ### CAP. II. Quare tria visibilia mundi, tria invisibilia Dei demonstrant.
 CAP. II. Quare tria visibilia mundi, tria invisibilia Dei demonstrant.
 
 
-[0203D] {#pl.177.0203d}
+[203D] {#pl.177.203d}
 Nec praetermittendum quod per opus conditionis tria invisibilia Dei demonstrantur. Invisibilia enim ipsius a creatura mundi per ea, quae facta sunt intellecta conspiciuntur (Rom. I) . Tria sunt invisibilia Dei, potentia, sapientia, benignitas. Ab his tribus omnia, in his tribus consistunt omnes, per haec tria reguntur omnia. Potentia creat, sapientia gubernat, benignitas conservat. Quae tamen tria sicut in Deo ineffabiliter unum sunt, ita in operatione separari non possunt. Potentia per benignitatem sapienter creat. Sapientia per potentiam benigne gubernat. Benignitas per sapientiam potenter conservat. Potentiam manifestat creaturarum immensitas, sapientiam decor, bonitatem utilitas. Immensitas creaturarum constat in multitudine et magnitudine. Multitudo in similibus, in diversis, in permistis. Magnitudo est in mole et spatio. Moles est in massa et pondere. Spatium est in longo et lato, profundo et alto, Decor creaturarum est in situ et in motu, in specie et qualitate. Situs est in compositione et ordine. Ordo est in loco, et tempore, et proprietate. Motus est quadripertitus, localis, naturalis, animalis, rationalis. Localis est antorsum et retrorsum, dextrorsum et sinistrorsum, sursum et deorsum, et circum. Naturalis est in incremento et decremento. Animalis est in sensibus et appetitibus: Rationalis est in factis, et consiliis. Species est forma visibilis, quae oculo discernitur, sicut colores et figurae corporum. Qualitas est proprietas interior, quae caeteris sensibus percipitur, ut melos in sono auditu aurium, dulcor in sapore gustu faucium, fragrantia in odore olfactu narium, levitas in corpore tactu manuum. Utilitas creaturarum constat in grato, et apto, et commodo, et necessario. Gratum est quod placet, aptum quod convenit, commodum quod prodest, necessarium sine quo quid esse non potest.
 
 ### CAP III. De Scripturae divinae triplici modo tractandi.
 
 
-[0205A] {#pl.177.0205a}
+[205A] {#pl.177.205a}
 CAP III. De Scripturae divinae triplici modo tractandi.
 Tractat de materia sua triplici modo divina Scriptura, secundum historiam, secundum allegoriam, et secundum tropologiam. Historia est rerum gestarum narratio, quae in prima significatione litterae continetur. Allegoria est, cum per id quod factum dicitur, aliud factum sive in praeterito, sive in praesenti, sive in futuro significatur. Tropologia est, cum per id quod factum legimus quid nobis sit faciendum agnoscimus, et in hoc valde excellentior est divina Scriptura scientia saeculi, quod in ea non solum voces, sed et res significativae sunt. Sicut igitur in eo sensu, qui est inter voces et res, necessaria est cognitio vocum, sic in eo sensu qui inter res et facta vel facienda mystica versatur, necessaria est cognitio rerum. Cognitio vocum in duobus consistit, in pronuntiatione et significatione. Ad solam pronuntiationem pertinet grammatica, ad solam significationem pertinet dialectica. Ad pronuntiationem simul et cognitionem pertinet rhetorica. Cognitio rerum est in forma et natura. Forma est in exteriori dispositione; natura, in interiori qualitate. Omnis autem dispositio vel in numero est, ad quam pertinet arithmetica; vel in proportione, ad quam pertinet musica; vel in situ, ad quem pertinet geometria; vel in motu, ad quem pertinet astronomia. Ad interiorem qualitatem physica spectat.
 
 ### CAP IV. Quod scriptura mundana subserviat divinae.
 
 
-[0205C] {#pl.177.0205c}
+[205C] {#pl.177.205c}
 CAP IV. Quod scriptura mundana subserviat divinae.
 Omnes itaque artes subserviunt divinae sapientiae, et inferior scientia recte ordinata ad superiorem conducit. Sub eo igitur sensu qui inter voces et res versatur, continetur historia, et ei subserviunt tres scientiae, dialectica, rhetorica, grammatica. Et sub eo sensu qui inter res et facta mystica versatur, continetur allegoria. Et sub illo qui est inter res et facienda mystica, continetur tropologia. Et his duabus subserviunt arithmetica, musica, geometria, astronomia et physica.
 
 ### CAP. V. De significatione vocum et rerum.
 
 
-[0205D] {#pl.177.0205d}
+[205D] {#pl.177.205d}
 CAP. V. De significatione vocum et rerum.
 Voces non plus quam duas aut tres habent significationes. Res autem tot possunt habere significationes, quot habent proprietates. Hae autem res primae, res secundas significantes sex circumstantiis discretae considerantur, quae sunt hae, res, persona, numerus, locus, tempus, gestum. Res autem hic intelligitur in materia quacunque, vel substantia inanimata coelestium, sive terrestrium constituta, ut sunt lapides, ligna. Res duobus modis significat, natura et forma. Natura, ut nix, quia frigida est, exstinctionem designat libidinis. Forma, quia candida est, munditiam designat boni operis. Persona significat, ut Isaac significat Deum Patrem, Jacob gentilium populum. Numeri significant novem modis in divino eloquio. Secundum ordinem positionis, ut unitas, qui prima est in numeris, rerum omnium principium significat. Binarius, quia secundus est, et primus ab unitate recedit, peccatum significat, quo a primo bono deviatum est. Secundum qualitatem dispositionis, ut idem binarius, qui sectionem recipit, et in duo dividi potest, corruptibilia et transitoria significat. Ternarius vero, quia unitate media interveniente sectionem non recipit, ut in duo aequa dividatur, incorruptibilia significat. Secundum modum porrectionis, ut septenarius ultra senarium, requiem post operationem; secundum formam dispositionis, ut denarius, quia in longum tenditur, rectitudinem fidei significat; centenarius, quia in latum expanditur, amplitudinem charitatis; millenarius, quia in altum levatur, altitudinem spei. Secundum computationem, ut denarius perfectionem quia in eo porrectio computationis finem facit; secundum multiplicationem, ut duodenarius universitatem significat, quia ex ternario et quaternario invicem multiplicatis perficitur, quoniam quaternarius corporalium, ternarius spiritualium forma est. Secundum partium aggregationem, ut senarius forma est perfectionis, propterea quod ejus ternarius, binarius, et unitas, aggregatae simul totum complent, et nec ultra exuberant, nec infra subsistunt, secundum multitudinem, ut binarius propter duas unitates charitatem Dei, et proximi significat, ternarius propter tres Trinitatem; secundum exaggregationem, quale est illud in Levitico: Addam correptiones vestras septuplum propter peccata vestra (Levit. XXVI) . Ubi nihil aliud, quam multiplicitas signatur poenae expressa per septenarium. Loca significant, ut Jericus significat defectionem mundanam; stabulum, ecclesiam; Jerusalem, vitam aeternam. Tempus significat, ut quod leguntur facta encaenia Jerosolymis, et hiems erat. Hiems in hoc loco frigidam infidelitatem designat Judaeorum. Gestum significat, ut venit Jesus in Bethaniam, et suscitavit Lazarum. Bethania dicitur domus obedientiae, et ad obedientem venit Christus, ut resuscitet Lazarum, id est animam mortuam in peccatis.
 
 ### CAP. VI. Quare Scriptura primum ponat opera conditionis.
 
 
-[0206D] {#pl.177.0206d}
+[206D] {#pl.177.206d}
 CAP. VI. Quare Scriptura primum ponat opera conditionis.
 Sicut supradictum est, scriptura saecularis materiam habet opus conditionis. Sacra vero Scriptura materiam habet opus restaurationis. Primum factum est ut stanti homini subesset. Secundum factum est ut lapsum erigeret. Et sacra quidem Scriptura, ut ad materiam suam tractandam competentius accedat, primum opus conditionis commemorat. Sicut namque spiritus humanus propter Deum, et sicut corpus propter spiritum, ita factus est mundus propter corpus, ut mundus serviret corpori, corpus spiritui, spiritus Creatori. Nec posset eloquium sacrum reparationem hominis sine lapsu, nec ejus lapsum, sine ejus creatione, nec ejus creationem, sine totius mundi conditione declarare, et ideo voluit prius opus conditionis commemorare.
 
 ### CAP. VII. De creatione mundi, et operibus sex dierum.
 
 
-[0207A] {#pl.177.0207a}
+[207A] {#pl.177.207a}
 CAP. VII. De creatione mundi, et operibus sex dierum.
 De creatione mundi sic refert Scriptura, dicens: In principio creavit Deus coelum et terram (Genes. I) . Coelum vocat tria elementa, ignem, aerem, aquam, quae erant in una confusione permista, sive in una permistione confusa circa quartum, quod est terra, fluctuantia; quae terra in medio, et in uno trium suo pondere librata subsidebat. Deinde vocat Scriptura sacra tria elementa, quae simul erant permista, aquas, tenebras; deinde aquas, ubi dicit: Spiritus Domini ferebatur super aquas (Ibid.) ; tenebras ubi ait: Tenebrae erant super faciem abyssi (Ibid.) . Coelum propter suspensionem, aquas propter mobilitatem et fluctuationem, tenebras propter confusionem. Abyssus est concavitas terrae, quae receptaculum inferiorum futura erat aquarum. In principio itaque creata sunt coelum et terra, id est quatuor simpla elementa omnium faciendorum materia; deinde subinfert Scriptura: Dixit autem Deus: Fiat lux, et facta est lux (Ibid.) . Lux illa primaria eo in loco creditur facta quo sol modo quotidie oritur, et per eamdem viam per quam sol creditur gyrasse, ac sic vespere et mane peregisse, et hoc fuisse opus primae diei. Secunda die firmamentum factum est in medio, id est in medio confusionis illius trium elementorum, quae in principio coelum, deinde aqua, deinde tenebrae vocata dignoscitur; et hic in opere secundae diei aquarum vocabulo nominatur. Factum est autem firmamentum in medio aquarum, ita ut partem earum concluderet intra, et haberet sub se, partem vero excluderet a se, et haberet supra se. In massa enim universitatis id, quod est intimum, est infimum; quod est extremum, est supremum. Verbi gratia: terra in rebus corporalibus omnium est intimum, et ipsa est omnium infimum. Aquae, quae supra firmamentum sunt, sunt extrema, et ipsae omnium sunt suprema. In rebus vero mediis quaecunque sunt interiora, ipsa sunt inferiora, et quaecunque sunt exteriora ipsa sunt superiora. Firmamentum vero ex stellis sibi infixis esse volubile comprobatur, sed de qua materia factum sit ignoratur. Terra die jussu divino moles aquarum, quae spatium illud quod inter coelum et terram est occupatum tenebat, deorsum versa in abyssum descendit, et sic aer in medio purus et serenus permansit. Deinde jussit Deus ut terra herbas et arbores secundum species suas germinaret, et germinavit. Quarta die fecit luminaria, quae in firmamento probantur esse fixa, exceptis septem planetis, quorum ista sunt nomina: Luna, Mercurius, Venus, Sol, Mars, Jupiter, Saturnus. Quinta die fecit de aqua pisces et aves, sed pisces in aqua dimisit, avibus vero in aere mansionem habere constituit. Sexta die fecit bestias in terra. Mundo igitur creato, disposito, ornato, et eo, quod esset humano corpori necessarium, commodum, gratum parato, fecit Deus hominem possessorem omnium, dominum universorum, qui, quamvis tempore posterior, causa tamen prior, dignitate superior invenitur. Fecit autem Deus corpus humanum de limo rubrae terrae, et inspiravit in faciem ejus spiraculum vitae, et factus est homo in animam viventem. Plantaverat autem Dominus Deus paradisum voluptatis a principio (Gen. II) . Paradisus locus est in Orientis partibus, pro nunquam, propter magnam aeris temperiem, frigus vel aestus attingit, sed perpetuus Marius, vernalisque jucunditas, atque serenitas perseverat. In quo erat lignum vitae, de quo quandiu homo comederet, nunquam infirmaretur, nunquam senesceret, sed, peracta obedientia, sicut modo per mortem, ita tunc sine morte ad consortium angelorum transferretur. In quo erat etiam lignum scientiae boni et mali, per quod homo debuit experiri bonum si de eo non comederet, malum si comederet. In hoc itaque loco posuit Deus hominem quem fecerat, lignum scientiae boni et mali illi tantummodo interdicens; deinde cunctis animantibus ad Adam adductis, et omnibus ab eo nominibus impositis, fecit Deus Evam, quam dedit viro, de quo facta erat, sociam: Viditque Deus cuncta quae fecerat, et erant valde bona (Gen. I) . Et requievit die septimo ab omni opere quod patrarat (Gen. II) .
 
 ### CAP. VIII. De quatuor operibus Dei.
 
 
-[0208B] {#pl.177.0208b}
+[208B] {#pl.177.208b}
 CAP. VIII. De quatuor operibus Dei.
 Sed quid est quod hic dicitur Deus ab omni opere requievisse, cum Christus in Evangelio dicat: Pater meus usque modo operatur, et ego operor? (Joan. V) . Sciendum est itaque quod operatio Dei quadrifariam discernitur. Primum opus Dei est opus conditionis, secundum opus dispositionis, tertium opus propagationis, quartum opus gubernationis. Primum fecit Deus ante omnem diem secundum in sex diebus et ab hoc in septimo die requievit; tertium a principio usque ad finem saeculi facit, quartum in aeternum facere non cessabit. Taliter accedit sacra Scriptura per opus conditionis ad materiam suam, id est ad opus restaurationis, de qua materia tripliciter tractat, sicut supradictum est, secundum historiam, secundum allegoriam, secundum tropologiam. Sed priusquam narrationem historicam ingrediamur, oportet ut de situ terrarum nonnulla dicamus. Primum namque summam historiae non solum divinae, sed et mundanae perstringere proponimus, ac deinceps mysteria allegoriae et tropologiae pro posse nostro declarabimus.
 
 ### CAP. IX. De duobus Testamentis.
 
 
-[0208D] {#pl.177.0208d}
+[208D] {#pl.177.208d}
 CAP. IX. De duobus Testamentis.
 Omnis divina Scriptura in duobus Testamentis continetur, Veteri videlicet et Novo. Utrumque Testamentum tribus ordinibus distinguitur, Vetus Testamentum continet legem, et prophetas et agiographos. Novum autem: Evangelia, Apostolos, Patres. Primus ordo Veteris Testamenti, id est, lex quam Hebraei Torath nominant, Pentateuchum, id est quinque libros Moysi continet hoc ordine: Primus est Bresith, id est Genesis; secundus Hessesmot, id est Exodus; tertius Vagethra, qui est Leviticus; quartus Vagedaber, qui est Numeri; quintus Adabarim, qui est Deuteronomion. Secundus ordo est Prophetarum. Hic continet octo volumina: Primum, Josue Hennum, id est filium, Num, qui et Josue, et Jesus Nave, et Jesus nuncupatur; secundum, Soptim, qui est liber Judicum; tertium, Samuel, qui est primus et secundus Regum; quartum, Malachim, qui est tertius et quartus Regum; quintum, Isaiam; sextum, Jeremiam; septimum, Ezechielem; octavum, Thareastra, qui est liber duodecim prophetarum. Tertius ordo est agiographorum. Hic continet novem libros. Primus est Job; secundus Psalterium; tertius Maslot, qui Graece Parabolae, Latine Proverbia sonat; quartus Celeth, qui est Ecclesiastes; quintus Sira sirim, id est Cantica canticorum; sextus Daniel; septimus Dabreniamin, qui est Paralipomenon; octavus Esdras; nonus Esther. Omnes vero numero viginti quatuor. Sunt praeterea et alii libri, ut Sapientia Salomonis, liber Jesu filii Sirach, et liber Judith, et Tobias, liber Machabaeorum, qui leguntur quidem, sed non scribuntur in Canone. His libris viginti duobus Veteris Testamenti octo adduntur Novi. In primo ordine Novi Testamenti sunt quatuor Evangelia, quae scripserunt Matthaeus, Marcus, Lucas, Joannes. In secundo similiter quatuor, Actus apostolorum, Epistolae Pauli numero quatuordecim sub uno volumine, canonicae Epistolae, Apocalypsis. In tertio ordine primum locum obtinent decreta, quae canones appellamus; deinde sanctorum Patrum scripta, id est Hieronymi, Augustini, Gregorii, et aliorum, quae infinita sunt. Haec tamen scripta Patrum in textu divinarum Scripturarum non computantur, quemadmodum in Veteri Testamento, ut diximus, quidam libri sunt, qui non scribuntur in Canone, et tamen leguntur, ut Sapientia Salomonis, et caeteri dicti. Textus ergo divinarum Scripturarum quasi totum corpus, principaliter triginta libris continetur. Horum viginti duo, sicut supra diximus in Veteri Testamento, et octo continentur in Novo.
 
 ### CAP. X. Unde dicatur Testamentum.
 
 
-[0210A] {#pl.177.0210a}
+[210A] {#pl.177.210a}
 CAP. X. Unde dicatur Testamentum.
 Testamentum dicitur sacra Scriptura, humana consuetudine dante occasionem. Antiquitus enim qui carebant liberis, adoptabant liberos, et cum constituebant illos haeredes, testes vocabant, et scribebant chirographum, non tamen ita ratum, quin posset mutari vivente testatore. Similiter Deus, unum Filium habens ex natura, multos voluit adoptare ex gratia, et primitus unum elegit Abraham cui praecepit exire de cognatione sua, et promisit ei terram Palaestinam (Genes. XII) . Posthaec eductis filiis Israel de Aegypto eamdem repromisit, et ne dubitarent, fecit testamentum in certitudinem promissae haereditatis, scilicet legem, quae per Moysen data est. Sed quia Deus non poterat mori, et testamentum morte testatoris confirmandum erat, interfectus est pro eo agnus mysticus, cujus sanguine respersus est liber, et totus populus in confirmationem promissae haereditatis. Eodem modo Dominus Jesus Christus, vocans ad aeternam haereditatem non unum hominem, sed omnes gentes, fecit testamentum, scilicet Evangelium. In cujus confirmationem non agnus ille antiquus occiditur, sed ipse (quia homo erat, et mori poterat) mortem subiit. Et sicut Deus ad Vetus Testamentum dandum vocavit testes, Aaron scilicet, et Mariam sororem ejus, et Ur, ita Christus, quia majora promisit plures vocavit testes, videlicet apostolos et martyres. Vetus dicitur Testamentum primum, quia prius datum est, vel quia de rebus veterascentibus institutum est. Novum dicitur quia de immutabilibus et semper novis loquitur.
 
 ### LIBER TERTIUS. De situ terrarum. Cum Adnotationibus domini Thomae Garzonii, theologi. Octo continet capitula.
 
 
-[0210C] {#pl.177.0210c}
+[210C] {#pl.177.210c}
 LIBER TERTIUS. De situ terrarum. Cum Adnotationibus domini Thomae Garzonii, theologi. Octo continet capitula.
 
 ### CAP. I. De tribus partibus mundi.
 
 
-[0209] {#pl.177.0209}
+[209] {#pl.177.209}
 CAP. I. De tribus partibus mundi.
 
 
-[0209D] {#pl.177.0209d}
+[209D] {#pl.177.209d}
 Tres sunt partes mundi, Asia, Europa, Africa. Quarum Asia illam medietatem terrae, quae est ad orientem, tenet. Aliae duae illam, quae est ad occidentem: et mari magno ab invicem dividuntur 26 .
 
 ### CAP. II. De Asia et partibus ejus.
@@ -318,65 +317,65 @@ Habet Asia provincias multas et regiones quarum nomina et situs breviter expedia
 ### CAP. III. De Africa et partibus ejus:
 
 
-[0212B] {#pl.177.0212b}
+[212B] {#pl.177.212b}
 CAP. III. De Africa et partibus ejus:
 Africae regiones ab Oriente ad Occidentem porriguntur sic: Aethiopes, Nadaberes, Garamantes, Lybia Cyrenensis, Tripolitana, Futhensis, Zeugis, Getulia, Numidia, Tingitania, Mauritania. Syrtes autem a mari Mediterraneo exeuntes usque ad oceanum Atlanticum in obliquum ductum porrectae dividunt Zeugin, Numidiam, et Mauritaniam a desertis Africae, ultra quae sunt Aethiopes. Nadal eres a Nadaber loco vocantur. Garamantes quoque a Garamo oppido nominantur. Lybia Cyrenensis a Cyrene civitate dicta est. Tripolitana a tribus civitatibus suis. Futhensis autem a Futla putatur cognominata. Porro in Zeugi est Carthago, Getulia, ut fertur, piscatores non habet: Numidia ab incolis per pascua vagantibus nemen trahit. Nam lingua eorum Numidae incertae sedes vocantur. Tingitania a Tingi metropoli nomen habet. Mauritania a mauro, quod est nigrum, nominatur 28 .
 
 ### CAP. IV. De Europa, et partibus ejus.
 
 
-[0212D] {#pl.177.0212d}
+[212D] {#pl.177.212d}
 CAP. IV. De Europa, et partibus ejus.
 Hae sunt regiones Europae, et gentes, a fluvio Tanai secus littus Oceani ad Occidentem porrectae. Scythae inferiores, Daci, Gothi, Alani, Gepidae, Rugi, Bulgari, Unni, vel Hungari, Nores, Sclavi, Germania, Alemania, Gallia, Aquitania, Hispania. Germania dicta est propter fecunditatem gignendorum populorum. Gignit etiam aves hercinias, quarum pennae nocte lucent, bisontes feras, crystallum lapidem. Alemania gleba uberi, ad usum animalium est apta. Gallia a candore populi nuncupata est. Hanc ab oriente juga Alpium tuentur, ab occidente Oceanus includit. A meridie praerupta montis habet Pyrenaei; a septentrione Rheni fluenta, atque Germaniam. Aquitania ab obliquis aquis Ligeris nomen habet. Hispania, ab Hibero flumine prius Hiberia, deinde ab Hispalo rege Hispania dicta est, terra omnium frugum generibus ditissima, gemmarum, metallorumque copiis plena. Inter Danubium et mare Mediterraneum sub Euxino et Hellesponto sunt Mesia, Histria, Macedonia, et sub Macedonia ab aquilone ad austrum, Arcadia, Hellada, Thessalia, Achaia. Mesia dicitur a messium perventu. Histria ab Histro, id est, Danubio. Thraciae Thyras filius Japhet nomen dedisse perhibetur. Macedonia a Macedone dicta est, patria Alexandri Magni. Arcadia olim Syciona vocabatur; habet albestum lapidem, qui semel accensus nunquam exstinguitur, habet et candidas merulas. Hellada ab Hellene rege dicta est. In ipsa fuerunt Athenae civitas, philosophorum nutrix. Thessalia a Thessalo rege dicta est. In hac inventus est usus domandorum equorum. Achaia ab Achaeo dicta est rege. Hujus metropolis Corinthus. Post transmisso sinu Dalmatico inter Alpes et mare Mediterraneum, sunt Campania, Apulia, Tuscia, Calabria, Liguria, Italia quae et Latium, Umbria. Porro Italia ab Italo rege vocata est, terra omnibus in rebus pulcherrima, soli fertilitate seu ubertate gratissima, gignit gemmas, sertitem, ligurium, corallium, boam serpentem, lyncem feram, diomedias aves. Inter Alpes coccias et montem Apenninum est Longobardia, Valeria. Inter Thyrrenum sinum et montes Pyrenaeos est provincia 29 .
 
 ### CAP. V. De montibus in toto orbe insignibus.
 
 
-[0213C] {#pl.177.0213c}
+[213C] {#pl.177.213c}
 CAP. V. De montibus in toto orbe insignibus.
 Supra oceanum Indicum in parte australi est Calidargamera, ad aquilonem Samara. In Scythia Imaus, Caucasus, Parapamsades, Taurus, Oscabares, Parcan, Memarmoli, Ariobarzanes, Acroceraunus, Caucasus. In Armenia Parcoatras, in Cilicia Taurus, in Borea Riphaei montes, in Phoenicia Libanus, in Arabia Nyseus, in deserto Arabiae mons Phasga, mons Scorpion, mons Sina, mons Hor, mons Abarim. In Idumaea mons Seur, in Judaea mons Hermon, Carmelus, Gelboe. In Thessalia Olympus, Pindus, Ossa. In Phocide Parnassus. In Macedonia Athos. In Sicilia Aethna. In Italia Apenninus, et Alpes. Inter Galliam et Italiam, Licabantus. Inter Aquitaniam et Hispaniam, Pyrenaeus. In Hispania Solurius, Calpe. In Africa Atlas 30 .
 
 ### CAP. VI. De fluminibus in toto orbe insignibus.
 
 
-[0214A] {#pl.177.0214a}
+[214A] {#pl.177.214a}
 CAP. VI. De fluminibus in toto orbe insignibus.
 Ganges fluvius insignis est in India. Indus ab occidente ejus. In Parthia Tigris. Bactrus in Bactria. Tigris item inter Assyriam et Mesopotamiam. Euphrates inter Mesopotamiam et Syriam. Nilus in Aegypto, Jordanis in Judaea. Cygnus in Cilicia. Araxes in Armenia. Timaus in inferiori Scythia. Pactolus, et Hermus, et Meander in minori Asia. Hebrus in Thracia, et Eurotas in Thessalia. Inacus in Achaia. Padus et Tiberis in Italia. Danubius et Rhenus in Germania. Rhodanus, Arar, Mosa, Sequana, Ligeris in Gallia. Hiberus in Hispania. Mineus in Gallicia. Tagus et Bagrada in Carthagine 31 .
 
 ### CAP. VII. De insulis mundi.
 
 
-[0214B] {#pl.177.0214b}
+[214B] {#pl.177.214b}
 CAP. VII. De insulis mundi.
 In oceano Orientali ab austro ad aquilonem sunt Taprobane, Tyle, Argyria, Chrysa. In oceano Septentrionali ab oriente in occidentem insula Phanesiorum, Albatia, Hyperborea, Apolitana, Gangania, Glossaria, Northmannia, Orcades, Tyle, Scotia, Brittania, Hybernia. In oceano Occidentali Fortunatae Hesperidum Gorgades. In oceano Australi Gauleum, Ichthyophagorum, Adamus, Coneus, Malicus. In eo mari, quod dividit Europam et Africam ab occidente in orientem, sunt Gades, Baleares, Storchades, Sardinia, Corsica, Sicilia, Cephalonia. In mari Magno sunt Cyclades, Rhodos, Tenedos, Carpathos, Cythera, deinde Cyprus, Sidon, Creta. In mari Syrico est Pathmos 32 .
 
 ### CAP. VIII. De civitatibus et urbibus insignibus.
 
 
-[0214C] {#pl.177.0214c}
+[214C] {#pl.177.214c}
 CAP. VIII. De civitatibus et urbibus insignibus.
 Babylon est in Chaldea, Ninive in Assyria, Nysa in India, Media in Media, Persepolis et Susa in Perside, Ctesiphon in Parthia, in Mesopotamia Carra, Edesse, Calamiae. Haec est Seleucia, Philadelphia. In Scythia Hortogoria, Samarcam, Aripti, Alexandria, Scythopolis, vicus Saphiri. In Syria Antiochia, Damascus, Seleucia. In Phoenicia Tyrus, et Sidon. In Cilicia Tarsus. In Asia minori Nicomedia, Nicaea, Chalcedonia, Sardis, Ilium, Ephesus, Pergamus Tijatire. In Samaria Bethaniae, Samaria, Caesaria. In Galilaea Nazareth, Chorozaim, Bethsaida, Tiberias, Cana, Capharnaum, Naim. In Judaea Jerusalem, Bethlehem, Jerichus et Hebron. In Thracia, Constantinopolis, Panisus, Nicopolis. In Macedonia Philippi. In Aegypto Thebe, Taphnes, Memphis, Heliopolis, Pelusium, Alexandria. In Libya Cyrenensi, Cyrene, Parthemium, Beronice, Appollonia, Ptolemais, Adrimetum. In Italia Roma, Alba, Capua, Beneventum, Sipontus, Neapolis, Tibur, Ostia, Luna, Janua, Ancona. In Longobardia Mediolanum, Ticinum, seu Papia, Brixia, Verona, Vicentia, Patavium, Bononia, Ravenna, Mantua, Cremona. In Valeria Aquileia. In Calabria Tarentum. Istae sunt civitates transalpinae. Colonia, Magunciacus, Salzeburgus Ratisbona [Ratispona], Herbipolis, Argentina, Basilea Treveri, Senones, Parisius, Lugdunum, Rothomagus, Remi, Arelas, Vienna, Parentasia, Ebredunum, Bituri, Turoni, Burdegala, Tolosa, Narbona. In Hispania sunt Pampilonia, Osca, Barzinona, Tarracona, Tortosa, Carthago, Hippus, Megala, Caesarea, Leptis, Bysantium, Cliphea. Duodecim Alexandriae: Alexandria bucephala, Alexandria montuosa, Alexandria apud Porum, Alexandria in Scythia, Alexandria apud Babylonem, Alexandria in Aegypto, Alexandria apud Massagetas, Alexandria apud Orgalas, Alexandria apud Granicum, Alexandria apud Troadam, Alexandria juxta Tigrim, Alexandria apud Xanthum, His igitur de situ terrarum breviter expeditis, ad sequentia transeamus 33 .
 
 ### LIBER QUARTUS. Tractat de historia ab Adam usque ad Christum; continet tredecim capitula.
 
 
-[0216B] {#pl.177.0216b}
+[216B] {#pl.177.216b}
 LIBER QUARTUS. Tractat de historia ab Adam usque ad Christum; continet tredecim capitula.
 
 ### CAP. I. Per quae sequens currat narratio.
 
 
-[0215] {#pl.177.0215}
+[215] {#pl.177.215}
 CAP. I. Per quae sequens currat narratio.
 
 
-[0215C] {#pl.177.0215c}
+[215C] {#pl.177.215c}
 Sane sciendum est quod tota ista series et porrectio temporis dividenda est in duos status, veterem et novum, et tria tempora, naturalis legis, et scriptae, et gratiae; et sex aetates, quarum prima est ab Adam usque ad Noe; secunda a Noe usque ad Abraham; Tertia, ab Abraham usque ad David; quarta, a David usque ad transmigrationem Babylonis; quinta a transmigratione Babylonis usque ad adventum Christi; sexta, ad abventu Christi usque ad finem mundi. Item quinque praecedentes aetates ab Adam usque ad Christum per quatuor successiones dividuntur. Prima successio patriarcharum fuit ab Adam usque ad Moysen; secunda Judicum, a Moyse usque ad David; tertia Regum, ab David usque ad transmigrationem Babylonis; quarta Sacerdotum, a transmigratione Babylonis usque ad Christum. Igitur per istarum quatuor successionum viros eximios ab Adam usque ad Christum sermonem extendo, deinde ab adventu Christi usque ad tempora nostra, primum per imperatores Romanorum, deinde per reges Francorum narrationem deduco.
 
 ### CAP. II. Patriarchae sunt hi.
 
 
-[0215D] {#pl.177.0215d}
+[215D] {#pl.177.215d}
 CAP. II. Patriarchae sunt hi.
 Adam, Seth, Enos, Cainam, Malaleel, Jared, Enoch, Mathusalem, Lamech, Noe, Sem, Arphaxad, Sale, Heber, Phaleg, Reu, Sarug, Nachor, Thare, Abraham, Isaac, Jacob, Levi, Caath, Amram.
 
@@ -387,7 +386,7 @@ Moyses, Josue, Othoniel, Aoth, Debora, Gedeon, Abimelech, Thola, Jair, Jepthe, A
 ### CAP. IV. Reges qui.
 
 
-[0216C] {#pl.177.0216c}
+[216C] {#pl.177.216c}
 CAP. IV. Reges qui.
 Saul, David, Salomon, Roboam, Abia, Asa, Josaphat, Joran, Azarias, Athalia, Joas, Amasia, Ozias, Joathas, Achas, Ezechias, Manasses, Amon, Josias, Joatham, Joachim, Sedecias.
 
@@ -402,178 +401,178 @@ Parentes itaque primi praeceptum obedientiae transgressi de paradiso sunt ejecti
 ### CAP. VII. Historia a Moyse usque ad Josue.
 
 
-[0217D] {#pl.177.0217d}
+[217D] {#pl.177.217d}
 CAP. VII. Historia a Moyse usque ad Josue.
 Mortuo autem Jacob, et Joseph mortuo, in Aegypto multiplicati sunt filii Israel nimis, et surrexit alius rex qui ignoravit Joseph, et coepit affligere filios Israel in aedificatione urbium, Phiton et Ramesses. Vidit autem Deus laborem eorum, et clamorem exaudivit, et misit Moysen et Aaron, et eduxit de terra Aegypti, decem plagis Aegypto flagellata. Prima rubens unda, tabes ranaeque secunda. Inde culex tristis, post musca nocivior istis. Quinta pecus stravit, vesicas sexta creavit. Pone subit grando, post brucus dente nefando. Nona tegit solem, primam necat ultima prolem.
 
 
-[0218A] {#pl.177.0218a}
+[218A] {#pl.177.218a}
 Sed quia Scriptura a Moyse et deinceps rerum summam non secundum patriarcharum generationem, sed secundum principum narrat successionem, generationem ipsius Moysi a Jacob ponemus, et sic deinde sub ipso et sub sequentibus eum duobus, gesta summatim comprehendemus. Jacob itaque genuit Levi, et Levi genuit Caath, et Caath genuit Amram, et Amram genuit Moysen. Sub istius ducatu fecit multa magnalia in mari Rubro, et deserto. Aegyptum namque decem supradictis plagis flagellavit, mare Rubrum coram filiis Israel divisit. In deserto aquas amaras dulcoravit, et manna de coelo pluit, quo filios Israel annos quadraginta pavit. Aquam de petra produxit, populum Amalec superavit, Legem in monte Horeb dedit, et tabernaculum foederis et arcam testimonii fieri, et Aaron et filium ejus in sacerdotium et clerum sibi consecrari jussit. His ita transactis cum filii Israel, Moyse duce, columna praecedente de monte, recessissent, denuo Deus eos cothurnicum carnibus satiavit; Dathan et Abiron contra Moysen contendentes, terra eos deglutientes damnavit; et virgam Aaron contra naturam frondere, florere, fructificare fecit; filios Israel murmurantes ignis coelestis conflagratione punivit, et ignitos serpentes eis immisit, et eos a laesione eorum respectu aenei serpentis sanavit. Eos quoque ad reditum duodecim exploratorum murmurantes, annis quadraginta in deserto detinuit. In quibus annis omnes illi murmuratores et increduli mortui sunt, et filii eorum interim creverunt, qui postea terram promissionis possederunt. Og regem Basam, et Seon regem Amorrhaeorum, militantibus filiis Israel, Dominus delevit, et Balach, et populum ejus stravit. Mortuus est autem Aaron in deserto, et sepultus est in monte Hor, completis quoque annis quadraginta mortuus est et Moyses in monte Abarim jubente Domino, et successit ei Josue filius Num.
 
 ### CAP. VIII. Historia ab Josue usque ad Saulem regem.
 
 
-[0218C] {#pl.177.0218c}
+[218C] {#pl.177.218c}
 CAP. VIII. Historia ab Josue usque ad Saulem regem.
 Josue populum Dei in terram promissionis introduxit, et gentes Chananaeorum, reges triginta et unum in terra illa interfecit, et terram victori populo divisit. Josue successit Othoniel; hic liberavit Israel de manu Cusamzachaim regis Mesopotamiae, et quievit terra quadraginta annis. Post hunc fuit Aoth de stirpe Gemini, qui utraque manu utebatur pro dextra. Hic liberavit Israel de manu Eglon regis Moab. Cum enim ferret munera populi Israel regi Eglon, cui tunc populus ille serviebat, sociis cum reverteretur dimissis, reversus ad Eglon, secreto eum interfecit, et congregato populo suo Moab expugnavit, et Israel liberavit. Post cujus mortem Debora [Delbora] cum Barach perrexit ad pugnam contra Sisaram principem Jabim Asor, et perterruit Dominus Sisaram coram Barach, et desilivit de curru suo, et fugiens pervenit ad tentorium Jahel uxoris Haber Cynaei; quae cum operuisset eum pallio, tulit clavum, et defixit in ejus tempora, et mortuus est. Post Deboram surrexit Gedeon, qui liberavit Israel de manu Madian, et percussit Oreb, et Zeb, et Zebee, et Salmana. Porro deinde, mortuo Gedeone, Abimelech filius Jerobaal, quem peperit ei concubina ejus de Sichem, interfecit omnes fratres suos septuaginta viros, excepto minimo Jonatha, qui evasit. Constitueruntque viri Sichem principem Abimelech. Post haec misit Deus spiritum pessimum inter Abimelech et viros Sichem, et ipse multos illis interfecit, et tandem fragmine molae, quod jecit mulier super caput ejus, excerebratus interiit. Post hunc surrexit Thola, et post Tholam Jair, et post Jair Jephte. Denique Jephte liberavit Israel de manu filiorum Ammon. Cumque iret ad bellum, vovit Deo quod ei immolaret quod sibi primum revertenti occurreret, si victoriam obtineret. Revertentique occurrit ei unica filia sua, quam immolavit, et votum quod fecerat implevit. Post Jephte judex fuit Abessen; et post hunc Ahialon [Achialon], et post Abdon [Labdon]: et post hunc Samson. Hic leonem interfecit, uxorem de Thamnata accepit, segetes Philisthinorum caudis vulpium junctis facibus accensis, succendit, mille viros mandibula asini stravit. Portas Gazae super montem portavit. Tandem autem Dalilae mulieri quod in capillis tantam fortitudinem haberet, aperuit, et ipsa rasis capillis ejus, Philisthaeis eum tradidit, qui eruentes oculos ejus molere eum fecerunt. Cumque crevissent capilli ejus, et coram Philisthaeis convivia celebrantibus luderet, concussis columnis domus, eos qui in ea erant occidit, et ipse occubuit. Samson successit Heli, sub quo Samuel propheta claruit, arca foederis capitur, et Ophni et Phinees sacerdotis filii occiduntur. Denique Heli, audito quod capta esset arca Domini, cecidit retrorsum de sella, et fractis cervicibus mortuus est. Et percussit Dominus Philisthaeos in secretiori parte natium, et nascebantur in agris mures, qua plaga coacti remiserunt arcam Dei; Heli autem successit Samuel.
 
 ### CAP. IX. Historia a Saule usque ad Ezechiam.
 
 
-[0219C] {#pl.177.0219c}
+[219C] {#pl.177.219c}
 CAP. IX. Historia a Saule usque ad Ezechiam.
 Cum autem senuisset Samuel petierunt filii Israel regem. Quod Domino displicuit; dedit eis tamen regem Saulem filium Cis, qui bonum habens initium defendit Israel, sed finem malum habuit, quia Domino in bello quod fecit contra Amalec inobediens fuit. Reprobatus itaque, a spiritu malo vexabatur. Unctus est autem David pro eo in regem. Post haec ductus est David in domum Saulis, et quandocunque arripiebat spiritus Domini malus Saulem, psallebat David cithara et levius habebat. Postquam autem David percussit Philisthaeum, amovit eum Saul a se, et fecit eum tribunum super mille viros. Jonathas vero filius Saulis, dilexit David quasi animam suam. Cumque Saul ipsum David suspectum haberet de regno, tetendit ei multas insidias ut interficeret eum, sed non tradidit eum Dominus in manus ejus. Denique David fugit ad Achis regem Geth. Mortuo autem Saule ascendit in Hebron, et regnavit super tribum Juda. Deinde post mortem Abner regnavit super omnem Israel. Gad, Nathan et Asath prophetaverunt. Porro tempus, quo regnavit David, quadraginta anni sunt. Post David regnavit Salomon filius ejus. Hic aedificavit templum Domini; qui bonum quidem initium, sed finem habuit non bonum, quia deos coluit alienos. Unde iratus Dominus scidit regnum de manu filii ejus Roboam, et tradidit illud servo ejus Jeroboam. Cum enim postularet populus ut allevaret jugum patris sui, respondit ei dure. Constitueruntque decem tribus regem sibi Jeroboam filium Nabath. Porro Jeroboam populum idolorum cultu contaminavit. Cucurrit autem regnum Israel per annos trecentos et quadraginta, et per reges decem novem, quorum ista sunt nomina: Jeroboam, Nadab, Baasa, Ela, Jamri, Amri, Acha, Ochozias, Joram, Hieu, Johath, Joas, Jeroboam, Zacharias, Sellum, Manahen, Faceia, Facee, Ozee. In diebus Ozee regis Israel, et in diebus Ezechiae regis Juda transtulit Salmanasar rex Assyriorum decem tribus, et posuit in urbibus Medorum, et introduxit Cuseos in Samariam. Isti sunt Samaritani, quibus non coutebantur Judaei. Igitur post Salomonem regnavit in Judaea Roboam: et post Roboam Abia. Hic ambulavit in peccatis patris sui. Post Abiam regnavit Asa; cor autem Asa erat rectum cum Deo, et bellum habuit cum Baasa rege Israel, quo mortuo regnavit Josaphat. Hic fecit quod rectum fuit coram Domino, et perrexit ad bellum cum Achaz contra regem Syriae. His diebus prophetavit Elias. Post Josaphat regnavit Joram, ambulavitque in viis regum Israel. In diebus illis recessit Edom, ne esset sub Juda, tunc recessit et Lobna, et dormivit Joram cum patribus suis, et regnavit Azarias filius Athaliae pro eo. Descendit autem Azarias invisere Joram regem Israel, quem vulneraverunt Syri, et occidit ambos Iheu. Porro Athalia fuit filia Amri regis Israel, qui, videns esse mortuum filium suum, interfecit omne semen regium. Tulit autem soror Azariae Joas filium Azariae, et servavit eum sex annis, quibus regnavit Athalia super terram. Anno vero septimo convocavit Joiada sacerdos centuriones, et ostendit eis filium regis, constitueruntque regem, et Athaliam interfecerunt. In diebus illis voluit rex Syriae pugnare contra Jerusalem, deditque ei Joas ea quae obtulerant patres ejus in thesauros Domini, et recessit: denique servi Joas interfecerunt eum, et regnavit Amasis filius ejus pro eo. Iste provocavit regem Joas ad bellum, et fugit Amasias, et ascendit Joras rex Israel in Jerusalem, et tulit inde aurum et vasa aurea quae inventa fuerunt in domo Domini. Facta est autem conjuratio contra Amasiam, et interfectus est in Lachis, et regnavit Ozias filius ejus pro eo. Porro, instante insigni solemnitate, induit se Ozias veste sacerdotali, et intravit in templum oblaturus incensum, statimque lepra percussus est; unde postmodum extra urbem vitam exegit privatam, Joatha filio ejus regni negotia procurante. Olympias a Graecis instituitur. Mortuo deinde Ozia regnavit Joathas filius ejus pro eo; aedificavit autem Joathas portam domus Domini, quae speciosa vocabatur. Romulus nascitur. Defuncto Joatha regnavit Achas filius ejus pro eo. In diebus illis ascendit Rasim rex Syriae, et Facee filius Romeliae ad praeliandum contra Jerusalem, et conduxit Achas Teglafalasar regem Assyriorum, qui interfecit Rasim, et liberavit Achas. Roma conditur. Mortuus est autem Achas, et regnavit Ezechias filius ejus pro eo.
 
 ### CAP. X. Historia ab Ezechias usque ad reditum de Babylonia.
 
 
-[0221A] {#pl.177.0221a}
+[221A] {#pl.177.221a}
 CAP. X. Historia ab Ezechias usque ad reditum de Babylonia.
 In diebus Ezechiae conatus est Sennacherib transferre Judam, sed non permisit eum Dominus; percussit autem in castris Assyriorum centum octoginta millia virorum. Post haec interfecerunt ipsum Sennacherib filii sui in templo Dei sui. Post Ezechiam regnavit Manasses filius ejus, fecitque malum juxta ritum Gentium, et adoravit omnem militiam coeli; et traduxit filium suum per ignem, et fecit malum super omnes reges, qui fuerunt ante eum in Jerusalem. Locutusque est Dominus per manus servorum suorum Prophetarum dicens: Quia fecit Manasses abominationes istas, delebo Jerusalem, et tradam eam in manus inimicorum ejus. Mortuo Manasse, regnavit Amon filius ejus pro eo. Hic ambulavit in via patris sui, et interfecerunt eum servi sui. Regnavitque Josias pro eo. Ambulavitque Josias in via David patris sui, et non declinavit ab ea ad dexteram neque ad sinistram, et fecit mundari templum, et celebrari Phase quale non fuit a diebus Judicum usque ad tempus illud. Destruxit quoque altare, quod fecerat Jeroboam in Bethel, et combussit in eo ossa sacerdotum qui obtulerant super illud incensum. Verumtamen non est aversus Dominus a furore suo, quem locutus est contra Judam. Josias denique congressus cum Nechar rege Aegypti occisus est in campo Magendo, et regnavit Joatham tribus mensibus, quibus expletis memoratus Nechar coepit eum, et duxit in Aegyptum, et constituit regem pro eo Eliachim filium Josiae, quem vocavit Joachim. Condemnavit etiam Judam centum talentis argenti, et talento auri. Annoque Joachim undecimo venit Nabuchodonosor in Jerusalem, et exegit ab eo tributum, quod Aegyptiorum regi solvere solebat, quod ille tribus annis reddere non erubuit, tertio anno audiens Aegyptios contra Babyloniam dimicaturos solvere distulit, unde sicut rebellem eum Nabuchodonosor interfecit, et ad tria millia viros de Juda captivos duxit, et constituit pro eo regem Joachim, qui Jechonias nominatur. Quem Jechoniam non multis interjectis diebus, obsedit Nabuchodonosor, et venientem sibi obviam cum matre et quibusdam de populo cepit, et duxit in Babylonem, et constituit pro eo Sedechiam patruum ejus. Sed et hic Sedechias non multo post contra Nabuchodonosor rebellare coepit, et tunc secundo reversus Nabuchodonosor duxit eum in Babyloniam captivum, et murum civitatis evertit, et templum exussit, et vasa sancta asportavit, et posuit in templo Dei sui. Vixitque Nabuchodonosor post eversionem templi viginti quinque annis. Et hoc recedente, regnavit Evilmerodach: et post hunc Labosordac, et post hunc Egesar, et post hunc Balthasar, quo regnante completi sunt anni septuaginta quibus prophetaverat Jeremias Judaeorum captivitatem esse solvendam. Igitur his diebus Cyrus Babyloniam expugnavit, et Judaeorum captivitatem relaxavit, sicut scriptum est in libro Esdrae Prophetae. In anno primo Cyri regis Persarum, ut impleretur verbum Jeremiae, suscitavit Dominus spiritum Cyri regis Persarum, et traduxit vocem in universo regno suo per scripturam dicens. Omnia regna mundi dedit mihi Deus coeli, et ipse praecepit mihi, ut aedificarem ei domum in Jerusalem, quisquis in vobis est de universo populo ejus, sit Dominus Deus cum eo, et ascendat.
 
 ### CAP. XI. Historia a Cyro usque ad Judam Machabaeum.
 
 
-[0222B] {#pl.177.0222b}
+[222B] {#pl.177.222b}
 CAP. XI. Historia a Cyro usque ad Judam Machabaeum.
 Cyrus igitur relaxata Hebraeorum captivitate, ferme quinquaginta hominum millia regredi in Judaeam permisit. Josedech quoque de genere Aaron sacerdotem, qui fuit cum patribus abductus, redire mandavit, ut ritus veteris solemnitatis per assueti sacerdotis scientiam reformaretur. Cujus fidelis Jesus post eum populum rexit. Itaque per summos sacerdotes post reversionem de Babylone rerum summa agebatur. Illi autem qui venerunt de Babylone statim fundaverunt templum, et fundato templo obtulerunt sacrificium, steteruntque sacerdotes in ornatu suo et Levitae, et laudabant Deum Israel, et facta est laetitia magna in populo. Mortuo deinde Cyro rege Persarum detulerunt Samaritae accusationem adversus Judaeos ad filium ejus, qui Cambyses, et Assuerus, et Artaxerces est nominatus. Intermissum est igitur opus, donec consummaretur sub Dario, anno secundo regni ejus. Et hujus Darii anno secundo, obtinente Zorobabel duce, completa est aedificatio templi, quadragesimo sexto anno postquam coepit aedificari. Unde Judaei Domino in Evangelico sermone dixisse referuntur: Quadraginta et sex annis aedificatum est templum istud, etc. Dario successit Xerxes filius ejus. Cujus regni anno septimo Esdras scriba legis Dei, ascendit de Babylone; qui Aegypti referens ad templum Domini pecunias sacras, argenti talenta sexcenta quinquaginta, et vasa argentea talentorum centum, et vasa aurea talentorum viginti, qui et celebravit solemnitatem scenophegiorum. Remeavit etiam Nehemias ipsius regis pincerna de Susis castro, anno ejusdem vigesimo qui muros civitatis reaedificavit. Praefatus etiam Esdras Bibliothecam Veteris Testamenti, post incensam legem a Chaldaeis divino afflatus spiritu, reparavit; cuncta legis, ac prophetarum volumina, quae fuerunt a gentibus corrupta, correxit, totumque Vetus Testamentum in viginti duos libros constituit, ut tot libri essent in lege, quot habentur et litterae. Nehemias quoque misit nepotes sacerdotum illorum qui, in transmigratione sacrum ignem in puteo sicco servaverant. At illi non invenerunt ignem, sed aquam crassam, quam jussit Nehemias aspergi super ligna et holocausta, et accensus est ignis ex aqua illa, et mirati sunt omnes. Tabernaculum vero foederis, et arca, et altare incensi, quae Jeremias propheta in monte Abarim abscondit, in eodem monte sunt usque in praesentem diem. Porro Jesu, successit Joachim et Joachim Heliasib, et Heliasib Judas, et Judae Joannes, et Joanni Jaddus, denique Jaddi temporibus Alexander Magnus regem aggressus est Persarum expugnare, mandavitque Jaddo ut fidelitatem, quam Dario regi Persarum promiserat, et eo usque servaverat, ipsi deinceps observaret. Respondit Jaddus se Dario fidem jurasse, et quod hoc ipse peteret donec ille viveret, nequaquam facere posse. Unde iratus Alexander comminatus est quod urbem Jerusalem subverteret. Extimuit itaque Jaddus, et convoca o clero et populo intimavit eis rem. Oblatum est sacrificium, et preces fusae ad Dominum. Quibus peractis pontifex omnes dimisit, et ipse solus remansit, statimque sopore depressus vidit visionem, dictumque est ipsi: Ne timeas Alexandrum, sed indueris veste sacra, et sacerdotes induentur stolis suis, et cum venerit exibitis, et suscipietis eum cum honore; nihil enim robis mali facturus est Alexander. Interea Magnus Alexander magnis viribus Jerosolymam properabat. Cumque appropinquaret civitati, exivit pontifex cum omni populo et clero. Putabant Alexandrini, quod eos statim interficeret, et urbem deleret. Sed cum vidisset summum pontificem salutavit, miratique sunt omnes Alexandri milites vehementer. Cumque regem de hac re interrogare dubitarent, unus, qui illi erat caeteris familiarior, interrogavit eum, dicens: Quare rex istum prae omnibus salutasti? Respondit rex: Cum essem adhuc in terra mea vidi istum in somnis dicentem mihi quod regnum possem obtinere Persarum, ideo eum prae omnibus salutavi. Summus itaque pontifex cum pompa cleri, et frequentia populi regem ad templum deduxit, oblatumque est pro eo sacrificium. Denique recedens Alexander promisit quod locum illum deinceps diligeret, honoraret et exaltaret. Porro Jaddo successit Onias, et Oniae Simon justus, et Simoni justo Eleazarus. Iste misit septuaginta interpretes Ptolemaeo Philadelpho, qui secundus post Alexandrum regnavit in Aegypto. Eleazaro successit Manasses, et Manassae Onias, et Oniae Simon, et Simoni Onias (cui frater Jesus) qui et Jason eripere sacerdotium cupiens, coepit Judaicae legis jura non in occulto violare, sed palam omnibus destruere, quasi sacerdotium quod affectabat aliter quam scelere consequi non valeret. Ausus est enim sub ipsa templi arce gymnasium construere, et optimos quosque Epheborum in lupanaribus ponere, eosque qui erant Jerosolymis, Antiochenos scribere. Sed hoc impii, et non sacerdotis Jasonis nefarium et inauditum scelus ultio divina consecuta est. In leges quippe divinas impie agere non cedit impune; unde post triennium ipse Jason, qui jura violaverat Dei, et proprium germanum captivaverat, jussu regis Antiochi expulsus in Amanitidem est regionem, et Menelaus quidam de tribu Benjamin sacerdotium obtinuit. Unde hujus Menelai factione Onias pius pontifex interemptus est per quemdam regis suffectum Andronicum, et non multo post Menelaus mortuus est, sacerdotio succedente fratre ejus Lysimacho. Sed cum nec sic malis desisteret, tandem dejectus de turri quinquaginta cubitorum infelicem exhalavit animam. Lysimachus quoque jam multo templi auro exportato plebeio concursu secus aerarium lapidatus interiit. Post haec Antiochus rex Syriae ascendens Jerosolymam, intravit in sanctuarium cum superbia, et tulit altare aureum et candelabrum, mensam propositionis, et velum, et caetera templi ornamenta et abiit. Demum vero praecepit omnibus regni sui gentibus, ut esset unus populus, et prohibuit in templo Domini fieri holocausta, et Judaeos escis coinquinari immundis.
 
 ### CAP. XII. Historia ab Juda Machabaeo usque ad Christum.
 
 
-[0224B] {#pl.177.0224b}
+[224B] {#pl.177.224b}
 CAP. XII. Historia ab Juda Machabaeo usque ad Christum.
 In illis diebus Judas Machabaeus secesserat in desertum, et ibi inter feras vitam cum suis agebat, ne particeps esset coinquinationis. Sed quamvis pauci essent, qui cum eo erant, ita tamen duces regis Antiochi bellis contriverunt. ut et templum quod erat Jerosolymis recuperarent, et leges, quae abolendae erant, eorum felici pertinacia restituerentur. Mortuo denique Antiocho regnavit Demetrius, ad quem accessit sceleratissimus Alchimus, et coepit regem inflammare adversus Judam; dicebat enim regi: Judas et qui cum eo sunt bella nutriunt, nec patiuntur regnum esse quietum. Unde ego fraudatus parentum gloria (dico autem summo sacerdotio) veni ad te primum quidem utilitatibus regis fidem servans, secundo etiam civibus consulturus. Tunc misit rex Jerosolymam Nicanorem, ut et Judam comprehenderet, et Alchimum summum sacerdotem constitueret. Alchimus autem, belluae animum gerens, cum venisset Jerosolymam, jussit destrui muros domus sanctae interioris. Sed horum criminum poenas miser diu vitare non potuit. Subito enim obtusum est os ejus, et loqui non potuit. Sed dissolutus paralysi miserabiliter expiravit. Sicque deficientibus sacerdotibus de genere Aaron, et Juda Machabaeo pro patriae legibus decertante sorte bellica jam defuncto, Jonathas frater ejus adeptus est principatum Judaeorum, simulque sacerdotium. Porro gesta Judae et fratrum ejus quia multa sunt valde, et in libris Machabaeorum scripta continentur, nolui praesenti brevitati inserere. Jonathae vero Simon frater ejus successit. Post Simonem autem pervenit sacerdotium ad Joannem filium ejus, qui adversum Hircanos dimicans Hircani nomen accepit. Joanni Hircano successit Aristobolus. Aristobolus autem factus est rex et sacerdos, et Aristobolo successit rex pariter et sacerdos Alexander. Alexander vero moriens reliquit superstites filios duos, Aristobolum et Hircanum. Sed donec adolescerent pueri, Alexandram conjugem suam temperamento regali praeesse voluit, simul arbitram statuens cuinam potissimum illorum summum sacerdotium committeret. Illa Hircanum patri in sacerdotio substituit propter senioris aetatis praerogativam, Aristobolo fratri nihil publicorum committens officiorum. Post Alexandrae mortem Aristobolus invasit regnum, et demum Hircanus sacerdotium ei dimisit. Postea vero idem Hircanus excitatus ab Antipatro, patre Herodis, primum ad Arabiae regem se contulit facti poenitens, ac demum Pompeio Romanorum duci, qui in Syriam Tigranem regem debellaturus advenerat, querimoniam detulit. Qua occasione idem Pompeins consul Romanorum urbem Jerosolymam expugnavit, et templum polluit, et Aristobolum pontificem vinctum cum liberis Romam misit. Hircano vero pontificatum reliquit, et memoratum Antipatrum procuratorem totius regni constituit. Sicque deinceps gens Judaeorum tributaria Romano facta est imperio, et ita, sicut dictum est, Hircanus et Aristobolus fratres inter se dimicantes primi occasionem praebuere Romanis ut Judaeam invaderent.
 
 ### CAP. XIII. De Herode et genere ejus.
 
 
-[0225B] {#pl.177.0225b}
+[225B] {#pl.177.225b}
 CAP. XIII. De Herode et genere ejus.
 Praedicti Hircani pontificis tempore quidam latrunculi ab Jerosolymis egressi circa Ascalonem praedas egerunt, ubi inter caeteros captivos Antipater quidam juvenis cujusdam Herodis genere Idumaei, qui in Ascalone templi Apollinis sacerdos exstitit, filius, Jerosolymam captivus ductus est. Hic itaque Antipater in domo Hircani aliquot annis serviens, industria ac probitate spectabilis eidem Hircano domino suo gratiosus exstitit, in tantum ut ei universam domum regendam committeret. Antipater autem antiquae gratiae non immemor erga Hircanum benignus exstitit, tantaque modestia injunctum officium exercuit, ut tam Judaeis quam Romanis complaceret. Genuit autem filium Herodem nomine, qui post mortem patris, tum merito propriae virtutis, tum etiam gratia paternae devotionis, a Romanis coronam accepit. Qui cum irrepsisset contra jus, et fas Judaicae gentis in honorem indebitum, coepit in sacerdotium indignissimos et ignobiles quosque substituere, quos ei voluntas aut casus dedisset. Vestem quoque summi pontificis occlusam sub suo tenebat signaculo, nec unquam ejus usum potestatemve permisit pontificibus sui temporis, et ut suam sobolem regio Judaeorum generi commisceret abjecta uxore Deside, quam privatus acceperat, copulavit sibi Mariannan regis Aristoboli filiam, et Hircani summi pontificis Judaeorum neptem. Sed hujus mulieris expetita societas, sicut post declarabitur, ejus potentiam potius inclinabit quam extulit, et domesticis affecit doloribus. Nam dum sequitur nobilitatem, incidit in perturbationem, quasi domus propria non conveniret. Verum unctione legitima Judaicae gentis cessante, imminebat secundum sermonem propheticum expectatio gentium Dominus noster Jesus Christus, qui verus rex et sacerdos de regum atque pontificum genere carnem assumens, venit mundo salutarem afferens fidem, in qua populum gentilem atque Judaicum sanctificando sibi connecteret et uniret. Natus est sua ordinatissima distributione anno memorati regis Herodis tricesimo primo, qui est secundum Hebraeos ab origne mundi annus quater millesimus nongentesimus et quinquagesimus primus. Porro sicut beatus Maximus in sermone de Pascha testatur, et quemadmodum Graeci calculatores computant, est quinquies millesimus quadringentesimus septimus.
 
 ### LIBER QUINTUS. Tractat de regnis mundi a tempore quo post diluvium exorta sunt, usquequo in potestatem Romanorum devenerunt, continens capita 21 adnotatiunculis domini Thomae Garzonii, theologi.
 
 
-[0226C] {#pl.177.0226c}
+[226C] {#pl.177.226c}
 LIBER QUINTUS. Tractat de regnis mundi a tempore quo post diluvium exorta sunt, usquequo in potestatem Romanorum devenerunt, continens capita 21 adnotatiunculis domini Thomae Garzonii, theologi.
 
 ### CAP. I. De regnis mundi
 
 
-[0225] {#pl.177.0225}
+[225] {#pl.177.225}
 CAP. I. De regnis mundi
 
 
-[0225D] {#pl.177.0225d}
+[225D] {#pl.177.225d}
 Modo narrabo quomodo ab initio regna mundi cucurrerunt usque ad adventum Christi. Post diluvium quatuor primum in humano genere excellentia regna exorta sunt. Scytharum ab aquilone, ubi Tanus. Assyriorum ab oriente, ubi Belus. Aegyptiorum a meridie, ubi Mineus. Sicyoniorum ab occidente, ubi Aegialeus, primi regnaverunt. Sed de regno Scytharum, et de regno Sicyoniorum rara in Scripturis memoria fit, eo quod regnum Scytharum longe remotum fuit, et regnum Sicyoniorum cito decidit.
 
 ### CAP. II. De regno Scytharum.
 CAP. II. De regno Scytharum.
 
 
-[0226D] {#pl.177.0226d}
+[226D] {#pl.177.226d}
 Scytharum igitur gens antiquissima sub septentrione posita, non minus illustria principia quam imperia habuit, nec virorum magis quam feminarum virtutibus claruit. Scythae per incultas solitudines errare soliti non agrum exercent, sed uxores et liberos secum in plaustris vehunt, coriis imbrem et hiemis asperitatem evitantes, armenta et pecora secum pertrahunt. Lacte et melle vescuntur; gens laboribus et bellis aspera, vires corporum immensae. Scytharum regnum sub Ragan putatur exortum 34 .
 
 ### CAP. III. De regno Assyriorum.
 
 
-[0227A] {#pl.177.0227a}
+[227A] {#pl.177.227a}
 CAP. III. De regno Assyriorum.
 Assyriorum regnum sub Belo primo rege exortum, ab anno vicesimo quinto Sarug proavi Abraae usque ad annum septimum Oziae regis Judae cucurrit. Alii a Nino filio Beli regnum Assyriorum inchoant, propter hoc quod sub eo primum in exteras gentes dilatatum est. Post mortem Nini, Semiramis uxor ejus timens committere regnum Nino filio suo, quia infra regnandi annos erat, nec ipsa ausa regnum tractare, filium in thalamo sedere fecit, et quia similis erat filio, induta veste virili, sexum mentita, finxit pro femina puerum, pro uxore Nini filium, et sic regnum tenuit, et multum dilatavit, et quamplurima viriliter egit. Adulto filio regnum ei tradidit, et tandem accensa in concupiscentiam ejus, eum ad turpem coitum compulit; unde tempore postmodum, dolore correptus, eam interfecit. Cucurrit autem regnum Assyriorum per annos mille trecentos et duos, et per reges triginta septem usque ad Sardanapalum, postquam ad Medos translatum est. Reges Assyriorum hi fuerunt: Belus, Ninus, Semiramis, Zameis qui et Ninias, Arius, Aralius, Xerxes qui et Baleus, Armamitres, Belochus, Balens, Altadas, Mamintus, Machaleus, Sparreus, Mamillas, Sparretus, Ascatades, Amintes, Belochus, Bellopares, Lamprides, Sosares, Lampares, Pamas, Sosarinus, Mitraeus, Tautories, Theutheus, Tineus, Pergilius, Eupales, Laosthenes, Piorithiades, Offrateus, Offratenes, Acrazepes, Thonos, Conolores, qui Graece dicitur Sardanapalus. Porro isti sunt reges qui post Sardanapalum in Assyria regnasse creduntur, sicut refert divina historia: Ful, Teglat, Falasar, Salmanasar, Sennacherib. Caeterum praefatus Sardanapalus fuit vir muliere corruptior. Semper enim inter feminarum conturbernia versabatur, ad quem admitti cum die quadam praefectus Medis Arbastus, qui et Arbaces vocabatur, obtinuisset, invenit eum inter scortorum greges purpuram colo nentem, et inter virgines pensa dividentem. Quo viso reversus ad socios, quae viderit refert, negat se illi prorsus parere posse, qui se malit esse feminam quam virum, moxque fit conjuratio Medorum contra Assyrios, et indicitur bellum Sardanapalo. At Sardanapalus cum resistere tot rebellantibus non valeret, in regiam se recepit, ubi accensa pyra se, suasque divitias igne concremavit. Sicque regnum Assyriorum ad Medos translatum est 35 .
 
 ### CAP. IV. De regno Medorum.
 
 
-[0227D] {#pl.177.0227d}
+[227D] {#pl.177.227d}
 CAP. IV. De regno Medorum.
 Regnum Medorum sub Arbace primo rege exortum, ab anno septimo regis Oziae usque ad annum decimum nonum migrationis Babylonis cucurrit per annos ducentos et quinquaginta octo, et reges octo, quorum ista sunt nomina: Arbaces, Sosarinus, Medus, Cardiceas, Diocles Phaartes [Phraortes], Arsaces, Astyages. Denique Cyrus nepos Astyagis, cum adolevisset. Astyagi bellum indixit, et facta congressione exercitum ejus fudit, et ipsum Astyagen cepit, sed nihil ei praeter regnum abstulit. Itaque Cyrus iste dignitatem Medorum ad Persas transtulit.
 
 ### CAP. V. De regno Persarum.
 
 
-[0228A] {#pl.177.0228a}
+[228A] {#pl.177.228a}
 CAP. V. De regno Persarum.
 Regnum Persarum sub Cyro primo rege exortum cucurrit per annos ducentos decem et octo, et per reges quatuordecim, quorum ista sunt nomina: Cyrus, Cambyses, Fratres magi, Darius, Xerxes, Artabanus, Artaxerxes qui et Longimanus, Xerxes secundus, Sogdianus, Darius nothus, Artaxerxes qui et Mnemon, Artaxerxes qui et Ochus, Arses Ochi filius, Darius Arsynii. Cyrus itaque Persarum rex primus apud Persas educatus postquam monarchiam obtinuit, Syriam, Scythiamque totam sibi subjugavit. Quibus patratis, Babyloniam obsedit, urbem tunc caeteris cunctis urbibus fortiorem. Hujus enim ambitus circumveniebatur [circumibatur] stadiis quadringentis et octoginta sex. Erat in campi planitie sita, et castrorum facie moenibus paribus per quadrum disposita. Murorum enim latitudo erat cubitorum quinquaginta, habens altitudinem quater tantum. A fronte murorum erant centum portae aereae. Per medium autem hujus Euphrates fluvius transcurrebat, et extrinsecus per circuitum fossa late patens vice amnis circumfluebat. Arx autem, quae intus eminebat, fuit turris illa, quae post diluvium a Nemrod gigante coepit aedificari. Advenerat illuc Croesus rex Lydorum, ut auxiliaretur Babyloniis, et cum septimum decimum Balthasar complesset regni sui annum, irritam putans prophetiam Jeremiae qua praedixerat ad annum septuagesimum captivitatem Judaeorum esse solvendam, exhiberi fecit in mensa sua vasa sacrae templi Domini, et contra jus et fas bibit in eis, sed hujus criminis poenas confestim luit; nam antequam illuceret exstinctus est, et Croesus rex cum aliis regibus multis, qui illuc convenerant fugit, sicque Cyrus urbem intravit. Post haec Cyrus regem Lydorum Croesum expugnavit, et regnum ejus obtinuit. Deinde Scythis bellum intulit, ubi eum Tomyris [Tamaris] regina insidiis compositis interfecit; regina enim ubi Cyrum adesse compererat, filium suum cum exercitu ad persequendum eum destinavit. Sed Cyrus Scythiam ingressus, vinum et epulas praeparavit, astuque quasi territus statim epulas dereliquit. At illi venientes, et castra Cyri grandi apparatu referta invenientes procumbunt, quasi ad epulas invitati. Statimque revertente Cyro pariter obtruncantur. Tomyris autem regina simulavit diffidentiam desperatione cladis illatae, et hostem victoria superbum ad se evocat, sicque in valle insidiis compositis ducenta Persarum millia subita irruptione delevit. Quibus patratis, jussit Cyri caput amputari, et in utrem humano sanguine plenum inferri, ita inquiens: Satia te sanguine, quem sitisti. Regnavitque Cambyses, qui et Artaxerxes et Assuerus dictus est, filius ejus pro eo. Porro Cambyses Aegyptum subjugavit, opus templi inhibuit, ipse secundus Nabuchodonosor a Judaeis appellatur, et sub eo quod in Judith historia continetur factum esse putatur, quo decedente regnaverunt duo magi. Et iis interemptis Darius, Antipatri filius, rex est constitutus, qui Cyri regis filiam in matrimonium suscepit, et regalibus nuptiis regnum sibi firmavit, ita ut non tam in extraneum regnum translatum, quam in familiam Cyri videretur reversum. Cui successit Xerxes, qui in exercitu suo septingenta millia armatorum, et de auxiliis trecenta millia Graeciam expugnaturus legitur habuisse. Naves etiam rostratas mille ducentas et onerarias ad tria millia; sed tanto agmini dux defuit, nam semper in praelio postremus, et in fuga primus Xerxes apparuit. Unde ante experimentum belli opibus magnis fretus, montes in planum exaequabat, et maria pontibus onerabat, et immensas aquarum voragines permeabiles faciebat, sed ubi ad angustias Thermopylarum pervenit, qua introitus Graeciam patet, turpiter est devictus, et cum deinde fuisset terrestri navalique praelio superatus, etiam suis contemptui esse coepit. Deficiente itaque quotidie regia in eo majestate, Artabanus praefectus ejus eum interfecit. Artabano Artaxerxes, qui et Longimanus, successit. Ipse est Assuerus, sub quo factum est quod in Esther historia continetur. Porro Artaxerxi Longimano successit Xerxes secundus, et Xerxi secundo Sogdianus, et Sogdiano Darius nothus. Denique post haec Aegyptus a Persis recessit, et proprios reges habere coepit. Dario notho successit Artaxerxes qui et Mnenon, et post hunc Artaxerxes qui et Ochus. Post haec Ochus Nechao Aegypti rege in Aethiopiam pulso, Aegyptum recuperavit, et exinde usque ad Alexandrum Magnum Persae in Aegypto regnaverunt, sic Ochus, Atses Ochi filius, Darius Arsis filius, Alexander Magnus. Sed antequam ad Persicum bellum, et gesta Alexandri narranda accedam, prius ortum regni Macedoniae in qua primum ipse Alexander regnavit, paucis expedire curabo 36 .
 
 ### CAP. VI. De regno Macedonum.
 
 
-[0229D] {#pl.177.0229d}
+[229D] {#pl.177.229d}
 CAP. VI. De regno Macedonum.
 Regnum Macedonum sub Cranao primo rege exortum ab anno tertio decimo Oziae regis Judae usque in annum nonum Oniae pontificis, qui et Menelaus dictus est, cucurrit per annos sexcentos et triginta sex, et per reges triginta novem. Ante Alexandrum isti fuerunt reges: Craneus, Crenus, Tyriminas, Perdiccas, Argus, Philippus, Europus, Alcetas, Amyntas, Alexander Magnus. Igitur Magnus Alexander, cum vicesimum aetatis ageret annum, regnum adorsus est expugnare Persarum, habens in exercitu peditum triginta millia, et equitum quatuor millia quingentos. Et horum agminum ordines nemo nisi sexagenarius duxit, ut si principia castrorum cerneres, senatum te cernere non militiae duces existimares. Nemo denique illorum in praelio fugam, sed victoriam cogitavit, nec in pedibus cuiquam spes, sed in lacertis fuit. Porro rex Darius fiducia virium, non hostem a finibus Persarum arcere, sed intra regni sinum recipere gloriosius ratus, flumen Euphratem, et montem Ciliciae murum illum sine impedimento transire permisit, ac demum in campis Adrasti dirigit aciem adversus cum. Habuit itaque Darius in ea congressione sexcenta millia militum. Sed tam numerosus exercitus mox terga vertit, superatus non minus Alexandri arte, quam Macedonum virtute. Magna caedes Persarum in eo praelio fuit; de exercitu vero Alexandri novem tantum cecidere pedites, et centum viginti equites. Post hanc victoriam major pars Asiae statim ad Alexandrum defecit. Denique plurima gessit bella cum praefectis Darii, quos jam non tam armis quam nominis sui terrore superavit. Jam enim milites Alexandri Persicum aurum, et totius Orientis opes quasi suam praedam ducebant, nec belli periculorumque, sed divitiarum meminerant. Posthaec autem Darius cum quadringentis millibus peditum, et centum millibus equitum in aciem procedit. Occurrit ei Alexander, et committitur praelium ingentibus animis. In eo praelio uterque rex vulneratur, et tandiu tamen anceps fuit quoad fugeret Darius. Exinde magna caedes Persarum secuta est, caesa enim sunt sexaginta millia et unum peditum, et equitum decem millia, capta quadraginta millia. E Macedonibus cecidere pedites centum et triginta, et equites centum quadraginta. In castris Persarum multum auri et caeterarum opum inventum est, et inter castrorum captivos capta est Darii mater, et uxor, ejusdemque soror, et duae Darii filiae, quarum redemptionem, oblata etiam dimidia regni parte, Darius non obtinuit. Illas tamen Alexander haberi apud se ut reginas praecepit, filiabus non sordidius matrimonium dignitate patris sperare jussit. Post haec autem Darius in gratiam victoris Alexandri aureis vincitur catenis a cognatis suis. Et vinctus pariter cum Persarum regno vitam finivit. Cujus corpus Alexander more regio sepelivit. Sicque Persarum regnum cessit in potestatem Macedonum, postquam steterat per annos ducentos triginta unum
 
 
-[0230D] {#pl.177.0230d}
+[230D] {#pl.177.230d}
 Interea vero Tyrum florentissimam urbem Alexander expugnavit, et Alexandriam super amnem Tanaim aedificavit, et Indiam expetiit, ut ultimo Oceani limbo imperii sui fines terminaret. Ubi cum Poro ipsius gentis rege fortissimo equo vectus singulari certamine dimicavit, sed occiso dejectus equo concursu satellitum suorum mortem evasit. Subactis deinde omnibus Orientis gentibus usque ad flumen Indum et ad Oceanum, statuit remeare retrorsum. Verum, cum Darium regem annis duntaxat quinque supervixisset, et Babyloniam reversus fuisset, suorum insidiis in eadem urbe, in ipso aetatis et victoriarum flore, vitam veneno finivit, vitae videlicet suae anno tricesimo secundo, regni vero sui duodecimo. Quo defuncto successores ejus orbem universum, qui Macedonum viribus subactus fuerat, inter se partiti sunt, sed postea varia bellorum sorte confligentes ad paucos potestas collecta est. Prima partitio talis fuit: Ptolomaeus accepit Aegyptum, Africam, Arabiam; Laius Militenus Syriam, Philotas Ciliciam, Philo Illiricos, Acropatus Mediam majorem, Sother Mediam minorem, Schynus Suzanianam gentem, Antigonus Philippi Phrygiam majorem, Nearchus Lyciam et Panphiliam, Cassander Cariam, Menander Lydiam, Leonatus Phrygiam minorem, Lysimachus Thraciam et Pontum, Eumenus Cappadociam et Paphlagoniam, Seleucus summam castrorum, Cassander Antipatri stipatores et satellites regis, Traxiles Seres inter Hydaspem et Indum, Phiton Agenoris colonias in Indis conditas, Oxiarches Paropamenos in fine Caucasi, Subitores Aracusios et Chedros, Statanor Drancheos et Areos, Amyntas Athrianos, Sicheusita Sogdianos, Canor Parthos, Philippus Hircanos, Frataphanes Armenios, Tlepolemus Persas, Peucestes Babylonios, Arthous Pelassos, Archesilaus Mesopotamiam. Post haec, ut supra, dictum est, ad paucos potestas collecta est. Et Philippus quidem, qui et Arideus dictus est, tandem obtinuit Macedoniam, Seleucus Syriam, Antigonus Asiam minorem, Ptolemaeus Lagi filius Aegyptum. Isti sunt igitur reges qui post Alexandrum Magnum in Macedonia regnaverunt, Philippus qui et Arideus, Cassander, Antigonus et Alexander Cassandri fili, Demetrius, Pyrrhus, Lysimachus, Ptolemaeus Ceraunos, Meleagrus, Antipater, Sosthenes, Antigonus, Philippus, Perses. Post haec finitum est regnum Macedoniae. Romani enim, interfecto Persa, Macedones, Illyrios et Galatas liberos esse jusserunt 37 .
 
 ### CAP. VII. De regnis Syriae.
 
 
-[0231D] {#pl.177.0231d}
+[231D] {#pl.177.231d}
 CAP. VII. De regnis Syriae.
 Porro isti sunt reges Syriae, qui post Alexandrum Magnum in ea regnaverunt: Seleucus, Nicanor, Antiochus Sother, Antiochus Theos, Seleucus Gallinicus, Seleucus Cerannos. Antiochus iste relaxavit sacerdotes et scribas, et cantores templi Domini a tributis, et a regio vectigali, et ab illis oneribus multis. Post hunc regnavit Seleucus Philopator filius ejus; iste est Seleucus, qui Heliodorum Jerosolymam misit ad spoliandum aerarium, quod erat in templo Domini. Sed Heliodorus, divino correptus judicio, infecto negotio ad regem est reversus. Denique Seleucus successorem reliquit Antiochum fratrem suum, qui Epiphanes, id est illustris, nobilis sive praeclarus est appellatus. Iste est Antiochus, qui radix peccati in principio primi libri Machabaeorum nominatur, qui tot abominationes fecit in Jerusalem. Quo mortuo regnavit Antiochus Eupator filius ejus annis duobus. Et post hunc Demetrius Seleuci filius egressus ab urbe Roma venit in Syriam, in regnum videlicet patris sui. Cujus adventum comperto exercitus, qui cum Antiocho Epiphane fuerat, ejusdem Antiochi filium, hoc est Antiochum Eupatorem, qui jam regnare coeperat, interfecit; sicque Demetrius Seleuci filius, qui et Sother dictus est, regnum obtinuit. Alexander vero filius Antiochi Eupatoris cum venisset, exercitum collegit, oppressoque Demetrio regnum recepit. Post, Demetrius filius Demetrii, fugato Alexandro, potestatem ad se revocavit. Deinde Triphon quidem parvum Alexandri ejusdem filium Antiochum adolescentem, quem nutriendum acceperat, occidit, sed illo tandem oppresso regnum in progenie Seleuci permansit. Porro Demetrio Antiochus Cyprius successit, et huic Antiocho Antiochus Cyzicenus, et Antiocho Cyziceno Philippus. Tertio decimo anno post mortem Alexandri Magni Seleucus in Syria regnare coepit, in Asiam autem quadragesimo. Cucurritque regnum usque ad praefatum Philippum per reges decem septem, et annos ducentos viginti. Post haec Syria in ditionem Romanorum venit. Antiochus enim in Parthos fugiens Pompeio se tradidit, postquam Philippus captus est a Gabino.
 
 ### CAP. VIII. De regno Asiae.
 
 
-[0232C] {#pl.177.0232c}
+[232C] {#pl.177.232c}
 CAP. VIII. De regno Asiae.
 In Asia minore post Alexandrum Magnum regnavit Antigonus annis decem novem. Post hunc autem regnavit Demetrius Poliorcetes decem septem annis. Post hunc Demetrius Seleuco regi Syriae se tradidit, et regnavit Seleucus in Asia et Syria. His igitur breviter exsecutis, ad sequentia transeamus. Sed priusquam de Ptolemaeo Lagi filio, qui post Alexandrum magnum in Aegypto regnavit, dicam, exordium regni Aegypti, cujus supra memini, cursumque ejus usque ad haec tempora paucis expedire curabo 38 .
 
 ### CAP. IX. De regno Aegypti.
 
 
-[0232D] {#pl.177.0232d}
+[232D] {#pl.177.232d}
 CAP. IX. De regno Aegypti.
 Quidam in Aegypto primum deos sive heroas quosdam regnasse ferunt sic: Festus primus annis sexcentis octoginta. Sol secundus septuaginta septem. Sosinosiros tertius trecentis viginti. Orontoliarchus quartus decem octo. Tiphon quintus qua draginta quinque. Post haec Mirtheorum regna sic. Procaanubes annis octoginta tribus. Apion sexaginta septem. Vera autem narratio habet quod a nativitate Abraae sexta decima dynastia, quam Aegyptii summam potestatem vocant, Thebaeorum apud Aegyptios initium accepit, currens per annos centum nonaginta. Quindecim enim dynastiae in regno Aegyptiorum jam transactae fuerant, et sextadecima ut diximus, qua Thebaei regnabant exorta est. Dynastia igitur decima sexta, regnaverunt Thebaei annis centum nonaginta. Dynastia decima septima, pastores octo. Dynastia decima octava Diapolitanorum Amasis primus. Hic fuit tempore famis, sexto anno ejus regnare incipiens, Chebron secundus, Menophis, Mephres, Miffar, Mutosis, Theutemosis, Amenophis, Ortus, Achencheres, Achoris, Ebencres, hic submersus est. Acherres, Cherres, Armeus qui et Danaus, Ramesses qui et Aegyptus, Menophis. Dynastia decima nona, Zetus, Rampses, Amenophis, Ammenephus, Thuores, qui et Polybus. Ad hunc Menelaus cum Helena post excidium Trojanorum divertit. Dynastia vigesima, Diapolitanorum. Dynastia vigesima prima, Sinendis, Psusennes, Nefercheres, Amenophis, Osochor, Psinaces, Psusennes.
 
 
-[0233B] {#pl.177.0233b}
+[233B] {#pl.177.233b}
 Dynastia vigesima secunda Sesonchosis, Osorton, Tacelosis. Dynastia vigesima tertia Petubas, Orsochon, Psannios. Dynastia vigesima quarta, Bochoris. Dynastia vigesima quinta Sabachon, Aethios, Sobicus, Tharacus, Aethiops. Dynastia vigesima sexta, Merres, Aethiops, Stephinatis, Neheompos, Nechao Psammeticus, Nechao secundus, qui et Necepsos, Psammites, qui et Psammeticus, Vafres, Amasis. Dynastia vigesima septima Persarum annis centum et undecim. Cambyses, fratres magi, Darius, Xerses Darii filius, Artabanus, Artaxerses, Xerses secundus, Sogdianus, Darius nothus. Post haec Egyptus a Persis recessit, et proprios reges habere coepit, sicut subjectum est. Dynastia vigesima octava, Amarcheus, Saites. Dynastia vigesima nona, Nephrites, Achoris, Psammites, Nephrites, Nectanebus. Post haec Artaxerses qui et Ochus, Nectabo rege Aegypti in Aethiopiam pulso, Aegyptum obtinuit, et ex inde usque ad Alexandrum Magnum Persae dynastiam Aegypti tenuerunt ab anno decimo septimo Ochi usque ad septimum Alexandri: et nunc Aegyptus in potestatem Graecorum venit. Hac praeterea tempestate, qua praefatus Ochus in Perside regnavit et in Aegyptio, Brennus, qui apud urbem Senonensem regnabat, cum trecentis millibus Gallorum in Italiam venit, et eam usque ad Senogalliam supra mare Adriaticum sitam occupavit, et ibi ab invicem separati sunt, quorum ad centum millia Delphos adeuntes Graecorum gladiis perierunt. Alia vero centum millia in Italia remanserunt, Ticinumque, Mediolanum, Bergamum, et Brixiam constituentes, Cisalpinae Galliae nomen dederunt. Unde Gallia Transalpina, quae ultra Alpes respectu Italiae habetur, et Gallia Cisalpina, quae cis Alpes est, vocitatur. Et haec de Brenno, Gallis, et Gallis pauca dixisse sufficiat. Porro Ocho successit Arxes filius ejus, et Arxi Darius Arxis filius, et Dario, ut supradictum est, Alexander Magnus, cujus imperii anno septimo Aegyptus in potestatem Graecorum venit. Post Alexandrum denique Magnum regnavit Ptolemaeus Lagi filius in Alexandria Aegypti.
 
 ### CAP. X. De regno Aegyptiorum post Alexandrum Magnum
 
 
-[0234A] {#pl.177.0234a}
+[234A] {#pl.177.234a}
 CAP. X. De regno Aegyptiorum post Alexandrum Magnum
 
 
-[0234B] {#pl.177.0234b}
+[234B] {#pl.177.234b}
 Sciendum autem quod omnes reges Aegypti communi vocabulo primum Pharaones sunt dicti, ab Alexandro vero magno usque ad Cleopatram Ptolemaei sive Lagidae; a Ptolemaeo Lagida Lagi filio. Cucurrit itaque regnum Alexandriae usque ad Octavianum [Octavium] Augustum per reges duodecim, quorum ista sunt nomina: Ptolemaeus Lagida. Iste Jerusalem dolo cepit, et Judaeos captivavit. Ptolemaeus Philadelphus. Iste Vetus Testamentum de Hebraeo in Graecum transferri fecit, et Judaeorum captivitatem relaxavit. Ptolemaeus Evergetes, Ptolemaeus Philopator, Ptolemaeus Epiphanes, Ptolemaeus Philometor. Ptolemaeus Evergetes, Ptolemaeus Phiscon, qui et Sother. Ptolemaeus Alexander, Ptolemeus qui a matre dejectus est, Ptolemaeus Dionysius, Cleopatra. Post haec Aegyptus in potestatem Romanorum venit, cujus regnum semper mollitiem est secutum, et tandem in femina prostratum, cujus finem inferius explicabo 39 .
 
 ### CAP. XI. De regno Sicyoniorum
 
 
-[0234C] {#pl.177.0234c}
+[234C] {#pl.177.234c}
 CAP. XI. De regno Sicyoniorum
 Regnum Sicyioniorum, sub Aegialeo primo rege exortum, ab anno vigesimo quarto Nachor avi Abraae usque in annum decimum septimum Heli sacerdotis et judicis Israel, cucurrit per annos noningentos sexaginta et unum, et per reges triginta unum, quorum ista sunt nomina: Aegialeus, Europs, Felchim, Apis, Telon, Aegiorus, Thurimachus, Leucippus, Mesaspus, Eratus, Plemeus, Orthopolis, Marathias, Maratus, Echireus, Chorax, Epopeus, Laomedon, Sichon, Polibus, Inachus, Phestus, Adrastus, Polyphides Pelasgus, Zeuxippus. Post haec sacerdotes Carnii praefuerunt annis viginti octo, quorum ista sunt nomina: Archelaus, Antomidus, Mecludutus, Heuneus, Theonaus, Amphicius, Caridus. Post haec finitum est regnum Sicyoniorum 40 .
 
 ### CAP. XII. De regno Argivorum.
 
 
-[0235A] {#pl.177.0235a}
+[235A] {#pl.177.235a}
 CAP. XII. De regno Argivorum.
 Regnum Argivorum sub Inacho primo rege exortum, usque ad novissimum Acrisium cucurrit per annos quingentos quadraginta quatuor ab anno primo Jacob patriarchae usque ad annum duodecimum Deborae et Barach judicum Israel. Reges igitur Argivorum sunt Inachus, Phoroneus, Apis, Argus, Criasus, Phorbas, Triopas, Crotopus, Sthelenus, Danaus, Lynches, Abas, Proetus, Acrisius. Post haec in Mycenas imperium est translatum. Perseus, Acrisio non sponte interfecto, migravit ab Argis. Reges Mycenarum sunt Perseus, Sthelenus, Earisteus Stheleni filius, Atreus et Thyestes, Agamemnon, Egystus, Orestes, Thisamenus, Pentilus, Comethes 41 .
 
 ### CAP. XIII. De regno Atheniensium.
 
 
-[0235B] {#pl.177.0235b}
+[235B] {#pl.177.235b}
 CAP. XIII. De regno Atheniensium.
 Regnum Atheniensium a Cecrope rege primo exortum, ab anno vicesimo secundo Moysi, hoc est quadragesimo quinto ante egressionem Israel de Aegypto usque in annum vigesimum nonum Manassae regis Juda, cucurrit per annos noningentos quinquaginta tres. Reges igitur sunt, Cecrops, Cranaus, Amphiction, Ericthonius, Pandion, cujus filiae Progne et Philomena, Erictheus, Cecrops Ericthei, Pandion Cecropis, Aegeus Pandionis, Theseus Aegei, Menesteus, Demophoon Thesei, Oxintes, Aphicitas, Thimotes, Melanthus, Codrus Melanthi. Hucusque reges; posthaec autem principes sunt constituti, quorum singuli principatum usque ad finem vitae tenuerunt, Medrus Codri, Acastus, Archippus, Theusippus, Phorbas, Mezades, Diognetus, Pheredus, Ariphron, Thespieus, Agamestor, Aeschilus, Almeon, Carops, Aesimedes, Elidicus, Hippomenes, Leocrates, Absander, Eurixias. Post haec annui principes Athenis constituti sunt novem ex nobilibus civitatis 42 .
 
 ### CAP. XIV. De regno Lacedaemoniorum.
 
 
-[0235C] {#pl.177.0235c}
+[235C] {#pl.177.235c}
 CAP. XIV. De regno Lacedaemoniorum.
 Regnum Lacedaemoniorum sub Eurystheo primo rege exortum, ab anno septimo Samuelis judicis Israel usque in annum quadragesimum nonum Oziae regis Juda, cucurrit per annos trecentos viginti quinque, et reges novem, quorum ista sunt nomina: Eurystheus, Agis, Echestratus, Labores, Doristeus Agesilaus, Archilaus, Thelectus, Alcamenes 43 .
 
 ### CAP. XV. De regno Corinthiorum.
 
 
-[0236A] {#pl.177.0236a}
+[236A] {#pl.177.236a}
 CAP. XV. De regno Corinthiorum.
 Regnum Corinthiorum sub Alethe primo rege exortum, ab anno octavo Samuelis judicis Israel usque in annum primum Joatham filii Oziae, cucurrit per annos trecentos viginti. Reges fuerunt: Alethes, Trion, Agilaus, Primiras, Bacis, Agelas, Eudemus, Aristomedes, Agemon, Alexander Thelestes, Pritanis 44 .
 
@@ -584,25 +583,25 @@ Regnum Lydorum sub Ardiso primo rege exortum, ab anno quadragesimo octavo Oziae 
 ### CAP. XVII. De regno Parthorum.
 
 
-[0236B] {#pl.177.0236b}
+[236B] {#pl.177.236b}
 CAP. XVII. De regno Parthorum.
 Parthi postquam a Seleuco rege defecerunt, proprios reges habere coeperunt, quorum ista sunt nomina: Arsaces, Arsaces, Priapacius, Phrahates, Mithridates, Phrahates, Artabanus, Mithridates, Orodes. His temporibus, Crassus, Romanum assecutus consulatum, per Mesopotamiam tendens in Parthiam, Euphratem fluvium, contra foedus Luculli et Pompeii, consulum Romanorum, transivit, et Carras usque pervenit, ubi a Parthis circumventus exercitum amisit, et ipse est exstinctus. Porro Orodi successit Pacorus, et Pacoro Mithridates magnus, et Mithridati magno Pharnaces filius ejus. Hic est Pharnaces, qui in bello Pharsalico Pompeio auxilium tulit, quem post mortem Pompeii Julius Caesar in Ponto devicit.
 
 ### CAP. XVIII. De regno Numidiae.
 
 
-[0236C] {#pl.177.0236c}
+[236C] {#pl.177.236c}
 CAP. XVIII. De regno Numidiae.
 Reges Numidiae, sunt Gala: Masinissa, Mycipsa, Adherbal, Hiempsal, Jugurtha.
 
 ### CAP. XIX. De regibus Babyloniae.
 
 
-[0236D] {#pl.177.0236d}
+[236D] {#pl.177.236d}
 CAP. XIX. De regibus Babyloniae.
 
 
-[0237A] {#pl.177.0237a}
+[237A] {#pl.177.237a}
 Reges Babyloniae sunt Merodach, Baladam, Nabuchodonosor. Nabuchodonosor, Evilmerodach, Egesar, Labosordach, Balthasar. Isti sunt reges Chaldaeorum, qui, quamvis gestis fuerint insignes, in numero tamen regum illustrium non computantur.
 
 ### CAP. XX. De regno Latinorum.
@@ -612,74 +611,74 @@ Regnum Latinorum sub Jano, ut dicunt, primo rege exortum ab anno septuagesimo se
 ### CAP. XXI. De Julio Caesare primo imperatore Romano, et Pompeio Magno.
 
 
-[0237D] {#pl.177.0237d}
+[237D] {#pl.177.237d}
 CAP. XXI. De Julio Caesare primo imperatore Romano, et Pompeio Magno.
 
 
-[0238A] {#pl.177.0238a}
+[238A] {#pl.177.238a}
 Julius itaque Caesar Gallorum gentem ferocissimam multis praeliis expugnavit. Navibus denique in Britanniam transvectus, Romanum imperium ultra terrae limitem dilatavit, mare videlicet Oceanum, quod totum intra decennium consummavit. Quo transacto, decerni sibi a senatu Romano postulavit alterum consulatum; contradictum est a Marcello ter consule, adnitente Pompeio. Deinde decretum est a senatu, ne in Urbem nisi dimisso veniret exercitu. Quod Caesar graviter tulit, et contractis undique viribus, Romam hostiliter contendit, et Rubicone fluvio transmisso, Ariminium cepit, et Ravennam se contulit. At Pompeius, et omnis Romanorum senatus, crescentibus Caesaris viribus trepidi, tanquam Italia pulsi Graeciam adierunt, Dyrrachium gerendi belli sedem eligentes. Caesar autem, cum jam adversus Pompeii duces multa peregisset certamina, tandem Romam intravit, et ex aerario publico fractis januis pecuniam tulit, quam suis militibus erogavit. Interea vero apud Dyrrachium multi reges Orientis ad Pompeium cum auxiliis devenere; quod audiens Caesar, agmine comparato, per Epirum in Thessaliam venit. Pompeius octoginta et octo cohortes ordine triplici collocavit, fueruntque in exercitu ejus peditum quadraginta millia, et equites in sinistro cornu sexcenti, et in dextro quingenti. Inter quos erant reges multi, senatoresque et equites Romani plurimi. Contra Caesar similiter octoginta cohortes triplici ordinavit dispositione. In exercitu Caesaris fuere minus quam triginta millia peditum, et equites mille; sed dum utrinque certaretur, tandem universus Pompeii fugit exercitus. Caesa sunt in eo praelio Pompeianorum duodecim millia, et centuriones triginta quatuor. Pompeius fugiens onerariam navim nactus, in Asiam properavit, et inde per Tyrum in Aegyptum transiit. Ibique statim ut littus attigit, jussu Ptolemaei adolescentis, in gratiam Caesaris victoris, occisus est. Pompeio interfecto, Caesar, Syriam pervagatus, Alexandriam venit, ubi Alexandrinis petentibus praefatum Ptolemaeum adolescentem Alexandriae regno donavit; qui tamen illico contra Caesarem rebellavit, et bellum instruxit. In quo bello referuntur caesa hominum viginti millia, et duodecim millia septuaginta navibus dedita. Unde territus Ptolemaeus scapham ascendit ut fugeret, sed multis post eam in eamdem scapham insilientibus mersus, necatusque est. Cujus dum corpus ad littus devolutum fuisset, indicio loricae aureae cognitum fuit, quem cum Caesar Alexandriam praemisisset, Alexandrinos desperatione ad deditionem coegit. Quibus patratis rursus regnum Aegypti Cleopatrae dedit. Demum vero Syriam pervagatus, Pharnacem in Ponto devicit. Indeque Romam secundo regressus dictator et consul est appellatus; deinde in Africam transiens, omnes magni Pompeii duces atque nepotes debellavit. Conflixit apud Mundam civitatem adversum Pompeii duces, Labienum atque Accium Varrum, et superavit. Sed et filiam Pompei Pompeiam, Faustum, et Syllam, Affranium et Petreium interfecit. Cato vero apud Uticam sese interemit. Indeque reversus Romam, rerum summam ac potestatem solus sibi praesumpsit, quam Graeci monarchiam vocant; sed dum ibi reipublicae statum contra morem malorum clementer instaurat, auctoribus Bruto et Cassio, in curia viginti quatuor vulneribus confossus interiit, post annos tres et menses sex quam imperare incoeperat. In hac conjuratione ducentos sexaginta conscios fuisse ferunt. Romanus vero populus dolore stimulatus capitolium cum auctoribus caedis incendere voluit. Apud quos etiam post modum memorabilis factus est, ut omnes post illum imperatores, Caesares nuncupentur. Breviter itaque ortus, cursus et occasus regnorum mundi, quae a tempore, quo post diluvium disseminatum est genus humanum super terram, exstiterunt, usque ad tempus Hircani pontificis, declaravi 47 .
 
 ### LIBER SEXTUS. Tractat de imperatoribus Romanis, a nativitate Christi, id est ab Octavio, usque ad Trajanum; continet capita tredecim.
 
 
-[0240A] {#pl.177.0240a}
+[240A] {#pl.177.240a}
 LIBER SEXTUS. Tractat de imperatoribus Romanis, a nativitate Christi, id est ab Octavio, usque ad Trajanum; continet capita tredecim.
 
 ### CAP. I. De concordia agitur praecedentium et sequentium.
 
 
-[0239] {#pl.177.0239}
+[239] {#pl.177.239}
 CAP. I. De concordia agitur praecedentium et sequentium.
 
 
-[0239B] {#pl.177.0239b}
+[239B] {#pl.177.239b}
 Deinceps conabor regnorum ac regum seriem, et nomina simili ordine, quomodo ab incarnatione Verbi usque ad tempora nostra cucurrerunt explicare. Lineam namque computationis qua praesentis saeculi cursum metimur, in geminas partiti sumus partes; superiorem ejus partem ab exordio saeculi usque ad incarnationem Verbi porrigentes; subteriorem atque posteriorem ab incarnatione Verbi deorsum ad nos usque extendimus. Post tempora consulum monarchae in Romana republica imperium obtinuerunt, primo Julio Caesare corripiente imperium, repetitusque est Romae mos uni parendi, anno ab Urbe condita septingentesimo vigesimo secundo, ab exactis vero regibus quingentesimo octogesimo; pro rege, imperatore, vel sacratiore nomine post Augusto appellato.
 
 ### CAP. II. De Octaviano secundo monarcha et de nativitate Christi.
 
 
-[0239C] {#pl.177.0239c}
+[239C] {#pl.177.239c}
 CAP. II. De Octaviano secundo monarcha et de nativitate Christi.
 
 
-[0239D] {#pl.177.0239d}
+[239D] {#pl.177.239d}
 Secundus Romanorum monarcha, interfecto Julio Caesare, Octavianus [Octavius] exstitit. Hic Illyricum et Pannoniam occupavit, et Sicambros, et Artures Hispaniae populos superavit, et moribus informavit. Norici, Dalmatae, Moesi, Bosphorani, Thraces, Daci, Sarmatae, ducum ejus sunt superati virtute. Sed antequam regni monarchiam obtinuisset ipse, Augustus Italiam, et Galliam, et Hispaniam, Antonius vero Asiam Pontumque possidebat. Porro Antonius, cum esset socer ejus, repudiata Augusti sorore, Cleopatram Aegypti reginam sibi copulavit, et Augusto bellum indixit. Sed ubi ventum est ad praelium, Antonius imperatorem sustinere non valens, propria manu se interfecit, Cleopatra vero admotis sibi serpentibus morte sopita est. Tunc Augustus, potitus Alexandria urbe opulentissima, Romam triumphans ingressus est. Quibus patratis, Parthi inclyti nominis gloria territi, Romana signa quae Crasso interfecto diripuerant, ei ultro reddiderunt, et obsidibus datis foedus ab eo suscipere meruerunt. Ad hunc quoque Indi, Garamantes, Aethiopes legatos cum donis miserunt. Venit ad eum et Herodes rex Judaeae deposito diademate, et insignibus regni sequestratis, eo quod fuisset de amicis Antonii. Venit, inquam, humili habitu, sed regia mente. Cumque coram imperatore fidem, quam Antonio servaverat, elegantissime perorasset, Caesar fidem et bonitatem admiratus in homine: Salve, inquit, et nunc magis utere regno tuo, quoniam non invidemus virtutibus, sed delectamur. Et haec dicens, imposuit coronam capiti ejus, ampliavitque regnum ejus dans ei Gaddaram et Hyponam, Samariam et Joppen, Turrim quoque Stratonis. Ex quibus Herodes Turrim quoque Stratonis aulicis aedificiis venustavit, et Caesaream jussit appellari. Pacatis igitur omnibus per universum orbem regionibus: Exiit edictum a Caesare Augusto, ut describeretur universus orbis. Haec descriptio prima facta est a praeside Syriae Cyrino. Ascendit autem Joseph a Nazareth Galilaeae in Bethlehem Juda, eo quod esset de familia David, ut profiteretur et ipse cum Maria desponsata sibi uxore praegnante (Luc. II) . Anno igitur imperii Octaviani Augusti quadragesimo secundo, regni Herodis trigesimo primo, Olympiadis centesimae nonagesimae tertiae, cum per orbem terrarum firmissima pax vigeret, Jesus Christus Filius Dei in Bethlehem Judae nascitur secundum fideles promissiones. In cujus ortu angeli exsultantes cecinerunt: Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis (Luc. II) . Magi quoque venerunt ab Oriente adorare eum, offerentes ei munera, aurum, thus et myrrham (Matth. II) . Herodes autem mala suspicione perterritus, occidit omnes pueros, sperans inter coaetaneos Christum interficere. Praeterea agebatur funestus Herodes suspicione mala per multa flagitia, et ne ignobilis videretur, copulavit sibi Mariannem Aristoboli filiam. Deinde copulavit sibi novem mulieres, sed inter omnes pollebat Marianne excellentissimi gratia decoris, unde diligebat eam Herodes, nec offensam. volebat. Verum in Mariannem scena adulterii contexitur, quod Antonio imaginem suam destinasset, ut pulchritudine sua perstrictam excitaret in se viri non sobriam mentem; quod audiens Herodes jussit eam interfici. Sed non multo post secuta est facti poenitentia. Itaque Marianne illi audiri et videri videbatur, et interdum consistere cum illa et confabulari. Addebantur illi stimuli ab aliis, qui ei a filiorum insidiis cavendum denuntiabant, asserentes quod ultrices materni exitii manus in eum armarent. Tandem igitur ad urbem Sebasten Alexander, et Aristobolus (sic enim vocati sunt) perducti, patris imperio strangulati sunt. Fecit occidi etiam Antipatrum filium suum Herodes. Denique morbo intercutaneo depressus lecto decubuit, et tandem morte pessima vitam finivit. Successit igitur Herodi Archelaus filius ejus, majestate quidem minor, sed vitiis non inferior. Florebant per idem tempus Romae Virgilius, Sallustius, Terentius, Horatius, Livius, Hortensius. Porro Augustus Caesar erat ad recipiendas amicitias parcus, sed ad retinendas constantissimus. Fuit mitis, gratus, civilis animi et lepidi, corpore toto pulcher, sed oculis magis. Auxit Romam aedificiis multis, illo glorians dicto: Urbem inveni lateritiam, relinquo marmoream. Nolae morbo obiit, et Tiberium suum privignum sibi successorem reliquit.
 
 ### CAP. III. De Claudio Tiberio Caesare.
 
 
-[0241C] {#pl.177.0241c}
+[241C] {#pl.177.241c}
 CAP. III. De Claudio Tiberio Caesare.
 Claudius Tiberius ad imperium sublimatus, imperavit circiter viginti duos annos. Iste tantae modestiae fuit primum, ut diceret boni pastoris esse pecus tondere, non deglubere. Apud hunc denique rex Archelaus de insolentia accusatus Viennam Galliae urbem exsilio relegatus est, et ad minuendam regni Judaici potestatem, fratres Archelai tetrarchae sunt constituti, Lysanias, Philippus, Herodes. Anno autem duodecimo Tiberii Caesaris Pilatus Judaeae praeses est designatus. Annoque quinto decimo Tiberii Caesaris, procurante Pontio Pilato Judaeam, et praedictis filiis Herodis regiones sibi commissas procurantibus, factum est verbum Domini super Joannem Zachariae filium in deserto. Et venit in omnem regionem Jordanis, praedicans baptismum in remissionem peccatorum (Luc. III) . Eodem anno Dominus noster Jesus Christus evangelicam doctrinam inchoavit, et duodecim apostolos elegit. Deinde elegit septuaginta duos discipulos. Herodes autem tetrarcha abstulit fratri suo Philippo uxorem suam Herodiadem. Cumque argueret eum Joannes Baptista, vinxit eum, trusitque in carcerem, ac demum fecit eum decoliari apud castellum quod Macheronta dicitur. Porro, eodem anno quo capite caesus est sanctus Joannes, passus est Dominus noster Jesus Christus, et resurrexit tertia die. Mos autem erat Romanis antiquitus, ut provinciarum judices, si quid novi in illis quas regebant provinciis contigisset, senatui scripto nuntiarent. Pilatus ergo scripsit epistolam ad Tiberium de his quae in Dominum nostrum Jesum Christum perpetrata fuerant, significans ei quod ipse esset vere Salvator mundi. Tunc Tiberius cum suffragio magni favoris retulit epistolam ad senatum, postulans ut Christus Deus haberetur. Porro senatus Christum recusavit, indignans quod non sibi secundum morem prius epistola delata fuisset. Ab illa itaque die coepit immutari laudatissima prius Caesaris modestia in poenam contradictoris senatus. Interea apostoli Jerosolymis Matthiam ordinaverunt (Act. I) , ac demum septem diaconos, quorum ista sunt nomina: Stephanus, Philippus, Procorus, Nicanor, Timon, Parmena, et Nicolaus Antiochenus (Act. VI) . Ab hoc orta est haeresis Nicolaitarum. Per idem tempus Philippus descendens in Samariam praedicavit ibi verbum Dei, et crediderunt multi. Sed et Simon Magus, qui eamdem urbem magicis artibus dementaverat, baptizatus est. Cunque pervenissent illuc Petrus et Joannes, et Simon videret per manus eorum impositionem Spiritum sanctum dari credentibus, obtulit eis pecuniam, postulans ut sibi ista potestas concederetur, sed verbis Petri graviter confutatus abscessit. Circa hos denique dies Paulus Apostolus eligitur, et Stephanus Jerosolymis lapidatur, et Jacobus Alphaei patriarcha constituitur. Apostoli quoque, cum jam Judaea verbum Dei repulisset, singulas provincias adierunt. Petrus Cappadociam et Antiochiam, Joannes Asiam, Paulus Graeciam, Andraeas Achaiam, Matthaeus Aethiopiam, Philippus Scythiam, Simon et Judas Persidem, Bartholomaeus Indiam minorem, Thomas Indiam majorem. Porro illi, qui ad fidem convertebantur, discipuli, non Christiani vocabantur. Sed florentissima apud Antiochiam Ecclesia congregata, prima coepit credentes in Christum Christianos appellare. Praeterea Caesar, cum jam suos et extraneos pariter puniret, resolutis in urbe Roma militiae artibus, Armenia a Parthis, Moesia a Dacis, Pannonia a Sarmatis, Gallia a finitimis gentibus direptae sunt. Demum vero insidiis Caii Caligulae exstinctus est.
 
 ### CAP. IV. De Caio Caligula.
 
 
-[0242D] {#pl.177.0242d}
+[242D] {#pl.177.242d}
 CAP. IV. De Caio Caligula.
 Tradidit igitur Caius Caligula imperator creatus regnum Judaeae Agrippae Herodi, filio Aristoboli filii Herodis magni et Mariannes. Tradidit igitur illi Caius Philippi, Lysaniae, et Herodis tetrarcharum tetrarchias, et Herodem incestum una cum Herodiade in Hispanias aeterno damnavit exsilio. Filiam quoque Herodiadis, quae in decollatione sancti Joannis saltaverat, vivam terra deglutivit. Praeses etiam Pilatus non remansit impunitus, sed apud Viennam exsulans propria manu se interfecit. Hac praeterea tempestate Matthaeus Evangelium scripsit. Interea Caesar profectus quaerere hostem viribus otiosis, Germaniam Galliamque percurrens, Bellinum Britannorum regis filium in deditionem suscepit. Et sic est Romam reversus. His quoque diebus Judaei apud Alexandriam commota seditione, caede profligati, exponendarum querelarum causa Philonem quemdam eloquentissimum ad Caesarem mittunt. Sed Caesar sprevit ejus legationem. Demum vero jussit templum quod erat Jerosolymis profanari, et se ut Deum adorari. Obscenitate denique morum suorum omnibus odibilis factus, a praetorianis militibus est occisus.
 
 ### CAP. V. De Claudio Caligulae patruo.
 
 
-[0243A] {#pl.177.0243a}
+[243A] {#pl.177.243a}
 CAP. V. De Claudio Caligulae patruo.
 
 
-[0243B] {#pl.177.0243b}
+[243B] {#pl.177.243b}
 Claudius itaque Tiberius, Caligulae patruus, imperator creatus est. Hic in Britanniam transvectus partem illius insulae in deditionem suscepit, et Orcades insulas Romano imperio adjecit; sicque Romam reversus filio suo Britannici nomen imposuit. His diebus misit praefatus Herodes rex manus ut affligeret quosdam de Ecclesia; occidit autem Jacobum fratrem Joannis gladio, et apprehendit Petrum, et misit eum in carcerem, ut produceret eum post Pascha populo (Act. XII) ; sed non permisit hoc divina providentia. Herodes denique cum spectacula in honorem Caesaris celebraret, et a populo pro splendore deauratarum vestium acclamaretur Deus et non homo, in superbiam elatus ab angelo percussus est, et concepta infirmitate mortuus est. Et successit ei Agrippa filius ejus. Igitur primus alienigenarum apud Judaeos regnavit Herodes magnus. Post hunc Archelaus filius ejus, et post hunc Herodes tetrarcha frater Archelai. Post hunc quoque Agrippa Herodes filius Aristoboli, et novissime Agrippa filius Agrippae Herodis. Hic usque ad extrema templi excidia perduravit Romanis semper amicus, et ab illa Judaeorum seditione tutissimus. Hoc quoque tempore Petrus Romam adiit, et Marcus Evangelium scripsit. Verum Claudius Caesar Britannicum filium suum exsortem imperii fecit, et Neronem filiae suae Octovianae maritum sibi successorem reliquit.
 
 ### CAP. VI. De Nerone.
 
 
-[0243C] {#pl.177.0243c}
+[243C] {#pl.177.243c}
 CAP. VI. De Nerone.
 Nero igitur Romanum consecutus imperium quinquennio valde molestus exstitit, et imperii sui anno secundo Festum Judaeae praefecit, apud quem Paulus, causa dicta, vinctus Romam dirigitur, et ibidem per biennium in libera custodia redactur. Inde post relaxatus Hispanias adiit, sed inde Romam reversus iterum tenetur et ligatur. Per idem quoque tempus Festo Judaeae procuratori successit Albinus, et Albino, Florus. Florus autem iste, praesente Bernice [Beronice] regis Agrippae sorore, honorabiles viros Judaeos Jerosolymis in die solemni flagellis verberavit, et patibulis fixit. Quod non ferentes Judaei contra Romanos rebellare coeperunt, ad quos domandos mittitur a Caesare Vespasianus magister militiae cum Tito filio. Circa hos dies denique Simon Magus populum Romanum ita dementare coepit, ut ante missis imaginibus suis adoraretur ut Deus. Sed cum Petrus adolescentem propinquum Caesaris quem Simon magicis artibus suscitare non valebat, in nomine Jesu Christi suscitasset, confusus Simon offensum se dixit a Galilaeis, relicturumque se urbem minatur, et diem quo supernis sedibus inveheretur pollicetur. Cum volaret, orante Petro, corruit, et confractus mortuus est. Sed Nero Caesar super haec indignatus jussit comprehendi Petrum, cumque fletibus fidelium victus, urbem se egressurum promisisset Petrus, vidit occurrentem sibi Christum Dominum, et eum adorans ait: Domine, quo vadis? Cui Dominus, Venio, inquit, Romam iterum crucifigi. Intellexit igitur Petrus hoc dictum de passione sua, et reversus et tentus crucifixus est. Paulus quoque apostolus capite caesus est. Caeterum tempore Neronis Evangelium a Luca scribitur, et Jacobus patriarcha Jerosolymis pertica fullonis excerebratur. Porro Caesar Nero hostis justitiae, primus persecutionem in Christianos excitavit. Matrem quoque suam, sororem, uxorem, et omnes propinquos suos pene interemit. Occidit poetam Lucanum, et Senecam praeceptorem suum. Sed cum haec et multa alia mala faceret, Galba in Hispania imperator est creatus, Nero autem desertus ab omnibus ab Urbe fugit, et seipsum interfecit. Per idem tempus floruerunt Romae poetae Lucanus, Ovidius, Satirici Juvenalis et Persius, et Seneca tragicus, et alter philosophus, Musonius, atque Plutarchus.
 
 ### CAP. VII. De Galba Caesare.
 
 
-[0244C] {#pl.177.0244c}
+[244C] {#pl.177.244c}
 CAP. VII. De Galba Caesare.
 Galba post mortem Neronis Romam veniens imperavit mensibus sex, et diebus totidem, et adoptavit sibi Pisonem adolescentem, sed hos ambos Otho in medio foro interfecit et imperium invasit.
 
@@ -694,14 +693,14 @@ Vitellius igitur imperium adeptus, imperavit mensibus octo. Interea Vespasianus 
 ### CAP. X. De Vespasiano et destructione Jerosolymorum.
 
 
-[0245A] {#pl.177.0245a}
+[245A] {#pl.177.245a}
 CAP. X. De Vespasiano et destructione Jerosolymorum.
 Vespasianus igitur ad imperium sublimatus anno Incarnationis Dominicae septuagesimo primo, imperavit annis novem, mensibus undecim, diebus viginti. Interea cum apud Judaeos corrupta essent jura legis, et violata religio, deseruit eos divina Providentia, et non solum urgebant Romani, sed et ipsi inter se domesticis seditionibus laborabant. Omnis seditionis erant duo principes, quorum unus erat quidam Joannes, vir levis, populi lues, doli callidus, fallendi artifex, qui fallaciam virtutem putaret, elegantiae duceret charissimos circumvenire. Alter erat Simon, non dispar crudelitate, quamvis inferior opum quantitate. Porro Titus exsecutor triumphi paterni cum valida manu ab Alexandria ad obsidionem Jerosolymorum est reversus. Obsedit eam igitur die solemni Paschae, quo frequens eo turba Judaeorum convenerat justo Dei judicio, ut qui in die Paschae Salvatorem nostrum interemerant, in ipso velut in uno carcere conclusi, feralis poenae exitium, quod merebantur, exciperent. Denique cohortati sunt factionum viri conspirantibus studiis patriam defendere. Joannes in castro cui nomen Antonia praeliabatur. Simon ad Joannis sepulcrum vicem tuendae urbis suscepit. Judaeis itaque audaciam desperatio dabat; Romanis gloriae cupiditas virtutem addebat. Titus monebat militem consilio pugnare, et eam solam dicebat virtutem cui comes esset providentia. Caesi sunt itaque multi mortales. Arietibus autem quatientibus, paulatim cadebat murus, et soluta parte prima murorum Judaei ad murum secundum concesserunt. Fugientibus ergo Judaeis, Romani introierunt et murum exteriorem diruerunt. Erat civitas plena horroris. Ubique luctus, ubique pavor, clamor mulierum, ejulatus senum, morientium gemitus, viventium desperatio. Denique Caesar admovere arietem ad murum secundum jubet. Tandemque vi insistentis Caesaris solutus est murus secundus. Unus murus supererat, hic est tertius, cum jam Titus temperare militem jubet, suadet Judaeis ne se incendiis urbis involverent; quae jam armis teneretur, se veniam praestiturum, si modo vel sibi vel patriae consulerent. Igitur triduo expleto, quia nihil a Judaeis pacificum afferebatur, Titus moenia aggreditur. Interea clausis infuderat se mirabilis fames. Itaque jam in occultis mandebant incocta cibaria, miserabilis esca, lacrymabilis cibus, parentes filiis, filiique parentibus de ipsis faucibus cibum eruerant. Sed quid opus etiam pondus hujus famis explicare? Cum ibi gestum sit facinus, quale nec apud Graecos, nec apud Barbaros ullus accepit auditus. Manebat in civitate mulier quaedam infelix, quae infantem suum necavit, assavit et comedit. Sed dum assaretur nidor incensi ad principes seditionis pervenit, quem fame cogente secuti, hospitium mulieris ingressi sunt. Compertum est itaque quod factum fuerat. Replevit continuo totam urbem tanti sceleris nefas, et unusquisque ante oculos positum parricidalis convivii cibum perhorrescebat. Sed et plerique horrore perterriti, ad hostem confugerunt. Quo comperto, Caesar exsecratus infelicis terrae contagium, manusque elevans ad coelum, talia protestabatur: Ad bellum quidem, o commilitones, venimus, sed adversus homines belluis crudeliores decertamus. Ferae diligunt fetus suos, quos etiam in fame nutriunt. Hoc est ultra omnem acerbitatem, ut membra quae genuit mater devoret. Ab hoc contagio me tibi mundus absolvo, quaecunque in coelo potestas es. Scis enim quod pacem frequenter obtuli. O infelix civitas, in qua talis officina taleque ministerium est! Operiant eam ruinae suae, et abscondant hujus mundi contagium, ne sol videat, et ne stellarum spectet globus, aut maculentur aurarum spiracula. Thyestaeas dapes fabulam putabamus, flagitium videmus, cernimus veritatem tragoediis atrociorem. Maturius igitur bellum conficiamus, et exeamus terram exsecrabilem et perniciosam. Et his dictis admovere muro arietes jubet. Evoluto igitur biennio postquam obsessa est civitas, victor Titus machinis et aliis bellicis instrumentis muros ejus irrupit, non tamen sine suorum sanguine. Rupto muro, solito terribilior increpuit sonitus tubae. Titus audito fragore muri, et clangore tubae exercitum suum jubet ad arma concurrere. Et jam hostes irruerant, jam cuncta turbaverant, fiunt vulnera super vulnera, gladius obtunditur ferri rigore. Cerneres sanguine tanquam fluvio inundari terram: ubique strages, ubique luctus, ubique periculum, ubique clamor, ubique desperatio. Verum nocte superveniente uterque requievit exercitus. Mane facto praecepit Caesar januas templi argento opertas succendi. Volebat autem Titus templum reservare, sed cum principes dicerent radices rebellionis funditus evertendas, quidam de Romanis admovit ignem portae templi, quae vocabatur Speciosa, et liquefactus auri rigor lignum nudavit, ac deinde furor ignis ingrediens in penetrabilia templi sese proripuit. Flamma jam depascebat templi conclavia, et accurrit Titus cupiens cujusmodi aedes essent inspicere, cujus gratia motus praecellentiorem fuisse operibus templorum suorum fatebatur, et quia tam honestum non nisi summi Dei domicilium crederetur. Mirabatur saxorum magnitudinem, metalli nitorem, venustatem operis, gratiam pulchritudinis. Interea unus ex sacerdotibus sese dedit, et quaedam vasa, lucernas duas, mensas, crateras, phialas aureas, et peripetasmata templi. Phinees quoque custos gazophylacii comprehensus, ostendit sacerdotum purpuram multam, coccum, et cinnamomum, et thymiamata, et aromata, et vasa, et vestem sacratam summi pontificis. Denique Joannes Tito se tradidit, et Simon a Rufo Terentio comprehensus, Tito est praesentatus. Concremata est igitur civitas, et murus ad solum usque dejectus. Denique Vespasianus et Titus magnificum de Judaeis reportantes triumphum Romam ingressi sunt, et continuo in toto Romanorum regno pacem pronuntiaverunt. Itaque Vespasianum respublica Romana fato quodam ne penitus rueret assecuta est. Verum anno vitae suae septuagesimo seriis joca, quibus delectabatur, admiscens interiit. Nam cum ventris eluvie fessus surrexisset: Stantem, ait, imperatorem excedere terris decet. Sicque exanimatus est, cui successit Titus filius ejus.
 
 ### CAP. XI. De Tito Vespasiani filio.
 
 
-[0247B] {#pl.177.0247b}
+[247B] {#pl.177.247b}
 CAP. XI. De Tito Vespasiani filio.
 Titus ad imperium sumptus imperavit annis duobus. Hic fuit omni genere virtutum mirabilis, et morum imperialium floribus adornatus. Qui in tantum facundissimus fuit, ut causas Latino poemate peroraret, tragoedias Graece componeret. Verum assumptae dominationis decurso biennio cum ingenti suorum luctu apud Sabinos exanimatus est febre.
 
@@ -709,13 +708,13 @@ Titus ad imperium sumptus imperavit annis duobus. Hic fuit omni genere virtutum 
 CAP. XII. De Domitiano.
 
 
-[0248A] {#pl.177.0248a}
+[248A] {#pl.177.248a}
 Domitianus, Titi frater junior, imperavit annis quindecim, et mensibus sex. Iste Cattos et Germanos devicit, et Romae multa aedificia construxit. Ipse aedificavit templum Pantheon, quod nunc in honorem omnium sanctorum est consecratum. Domitianus autem atrox factus multos illustres viros occidit, multos in exsilium misit. Inter quos et Joannem apostolum in Pathmos insulam relegavit exsilio. Porro Domitiani temporibus Clemens papa in Galliam viros ad praedicandum destinavit: Lugdunensibus Photinum, Narbonae Paulum, Turonis Gratianum, Cenomanis Julianum. Verum Domitianus cum crudeliter populum in urbe Flaviarum, exercitum foris hostes caederent, a senatu interfectus est, corpusque ejus caruit sepultura.
 
 ### CAP. XIII. De Nerva.
 
 
-[0248B] {#pl.177.0248b}
+[248B] {#pl.177.248b}
 CAP. XIII. De Nerva.
 Nerva ad imperium sublimatus primo edicto suo cunctos exsules revocavit, quos Domitianus exsilio damnaverat. Unde et beatus Joannes Ephesum rediit. Porro per Asiam pullulaverunt haereses multae Cerinthi, et Ebionis, et aliorum qui negant Christum in carne venisse. Quos apostolus Antichristos vocat. Igitur contra eorum pravitatem praefatus apostolus rogatu multorum scripsit Evangelium. Denique Nerva Caesar reipublicae multum consuluit, dum Trajanum virum strenuum sibi in filium adoptavit.
 
@@ -725,41 +724,41 @@ LIBER SEPTIMUS. Tractat de imperatoribus a Trajano usque ad Constantinum Magnum;
 ### CAP. I. De Trajano Caesare.
 
 
-[0247] {#pl.177.0247}
+[247] {#pl.177.247}
 CAP. I. De Trajano Caesare.
 
 
-[0247C] {#pl.177.0247c}
+[247C] {#pl.177.247c}
 Trajan usigitur, genere Hispanus, apud Agrippinam urbem insignia imperii suscepit. Moxque Germaniam, et trans Danubium gentes multas superavit, et nationes trans Tigrim et Euphratem in provincias redegit, et usque ad Indiae fines post Alexandrum Magnum accessit. Erat ei domi sanctitas, et in armis fortitudo. Hujus temporibus Joannes apostolus requievit. Ejusque temporibus ebulliente persecutione, Clemens papa in mare praecipitatus est, Simon filius Cleophae crucifixus, Ignatius bestiis traditus et papa Alexander martyrio coronatus. Verum Plinius secundus, orator et historiographus, scripsit imperatori, praeter confessionem Christi et honesta conventicula, Christianos nihil contrarium Romanis legibus facere, moxque Dei nutu Caesar temperavit edictum. Hic Caesar Trajanus denique apud Seleuciam, Isauriae urbem, profluvio ventris exstinctus est.
 
 ### CAP. II. De Aelio Adriano.
 
 
-[0247D] {#pl.177.0247d}
+[247D] {#pl.177.247d}
 CAP. II. De Aelio Adriano.
 Aelius Adrianus, imperium adeptus, imperavit annis viginti uno. Hic erat musicus, geometra pictor, fictorque ex aere, atque facetus, id est acerrimus ad provocandum, et respondendum serio, joco, maledictis. Hic edoctus per Quadratum et Aristidem scripsit epistolam ad Minutium proconsulem Asiae nemini licere Christianum sine criminis objectione et probatione damnare. Judaeos denique, provinciam Palaestinam quondam suam depopulantes, ultima caede perdomuit, et Jerosolymam reaedificavit, et Aeliam de suo nomine appellavit. Cujus opera factum est ut loca sancta Dominicae passionis, et resurrectionis quondam extra urbem jacentia, nunc urbis muro septentrionali circumdentur. Denique praecepit ne quis Judaeus eam intraret, Christianis tantum urbe permissa. Floruit per idem tempus Aquila orator, et Aquila interpres.
 
 ### CAP. III. De Antonio Pio.
 
 
-[0248C] {#pl.177.0248c}
+[248C] {#pl.177.248c}
 CAP. III. De Antonio Pio.
 
 
-[0248D] {#pl.177.0248d}
+[248D] {#pl.177.248d}
 Antonius Pius proinde, ab Adriano adoptatus in filium, imperium est adeptus. Hunc Justinus philosophus benignum erga Christianos reddidit. Porro Antonius ita tranquillus exstitit, ut merito Pius sit appellatus. Erat autem carens gloriatione et ostentatione. Ad hunc Indi, Bactriani et Hircani legatos miserunt, justitia tanti imperatoris comperta. Decessit autem anno imperii sui vigesimo secundo. Floruerunt per idem tempus Galenus insignis medicus, et Justinus martyr, et Justinus philosophus.
 
 ### CAP. IV. De Marco Aurelio et Aurelio Commodo.
 
 
-[0249A] {#pl.177.0249a}
+[249A] {#pl.177.249a}
 CAP. IV. De Marco Aurelio et Aurelio Commodo.
 Marcus Aurelius Antonius imperium consecutus, imperavit annis novemdecim, mensibus undecim. Ascivit autem ad imperii partem Aurelium Commodum propinquum suum. Hi ambo de Parthis triumphaverunt. Hac praeterea tempestate quarta persecutio in Christianos distillavit. Verum persecutionem lues magna est secuta, quae multas provincias vastavit, maxime Italiam. Ab armis denique nulla usquam quies, sed per omnem Orientem, Illyricum, Italiam, Galliam, bella fervebant. Sed Aurelius Commodus dum cum fratre veheretur in vehiculo, morbo, quem Graeci apoplexian vocant, suffocatus est. Marcus autem Antonius novis conditionibus severiores leges temperavit. His denique diebus Marcomani, Quadi, Vandali, Sarmatae, et omnes pene Germaniae populi Quadorum finibus exercitum Romanum circumvallaverunt. Coarctatus igitur Romanus exercitus siti et hostis periculo in preces effusus, ad invocationem nominis Christi tantum inde pluviae obtinuit, ut largissime reficeretur. Barbari vero fulminum ictibus perterriti, in fugam versi sunt. Floruerunt per idem tempus Hegesippus historiographus, et Theodotion interpres. Praeterea imperator in Pannonia constitutus obiit, cui successit Lucius Aurelius Commodus filius ejus.
 
 ### CAP. V. De L. Aurelio Commodo.
 
 
-[0249C] {#pl.177.0249c}
+[249C] {#pl.177.249c}
 CAP. V. De L. Aurelio Commodo.
 Aurelius Commodus imperavit annis tredecim. Hic luxuriae deditus occidit plurimos senatorum. Imperatoris flagitia urbis poena subsecuta est. Nam Capitolium fulmine ictum est, quod Romanam bibliothecam concremavit. His diebus facta est quaestio de Paschate, ut de celebrato concilio apud Caesaream Palaestinae statutum fuit ut in die Dominico celebretur. Porro Commodus cunctis incommodus, in domo Vestali strangulatus interiit.
 
@@ -770,7 +769,7 @@ Aelius Pertinax a senatu imperator creatus, imperavit mensibus sex, quibus vix e
 ### CAP. VII. De Juliano.
 
 
-[0249D] {#pl.177.0249d}
+[249D] {#pl.177.249d}
 CAP. VII. De Juliano.
 Julianus imperavit mensibus septem. Is apud pontem Milvium civili bello exstinctus est. His temporibus Africanus historiographus floruit.
 
@@ -781,7 +780,7 @@ Severus igitur imperator creatus, natura saevus, multis praeliis lacessitus, for
 ### CAP. IX. De Aurelio Antonino Bassiano.
 
 
-[0250A] {#pl.177.0250a}
+[250A] {#pl.177.250a}
 CAP. IX. De Aurelio Antonino Bassiano.
 Aurelius Antoninus Bassianus, Severi filius, imperium adeptus, imperavit annis septem; hic fuit libidine intemperantior patre, qui etiam novercam suam duxit uxorem. His temporibus Symmachus haereticus praedicabat Christum ex Joseph semine esse natum et legem Judaico ritu custodiendam. Caesar denique Aurelius Antoninus Bassianus contra Parthos egressus apud Edissam occisus est, cui successit nulla voluntate senatus Macer Macrinus, palatii praefectus.
 
@@ -792,7 +791,7 @@ Macer igitur Macrinus post Antonium invasit imperium, sed emenso anno interfectu
 ### CAP. XI. De Marco Aurelio Antonino.
 
 
-[0250B] {#pl.177.0250b}
+[250B] {#pl.177.250b}
 CAP. XI. De Marco Aurelio Antonino.
 Marcus igitur Aurelius Antoninus Gabalus imperio potitus nullam sui, nisi obscoenitatis memoriam dereliquit. Hic tumultu militari Romae exorto cum matre interfectus est.
 
@@ -803,7 +802,7 @@ Alexander Mammeas, senatus et militum voluntate imperium adeptus, in Persas expe
 ### CAP. XIII. De Maximo Julio.
 
 
-[0250C] {#pl.177.0250c}
+[250C] {#pl.177.250c}
 CAP. XIII. De Maximo Julio.
 Maximus Julius, qui et Maximinus, imperium assecutus, propter Mammeam et Christianam Alexandri familiam, persecutionem in sacerdotes et clericos excitavit. Anno autem imperii sui tertio a Pupeieno tyranno Aquileiae interfectus est. Pupeienus quoque cum imperium cum Balbino fratre suo usurparet, ambo in palatio caesi sunt.
 
@@ -814,7 +813,7 @@ Gordianus, Romanum sublimatus in regnum, postquam adversus Parthos feliciter dim
 ### CAP. XV. De Philippo qui et M. Julius et ejus filio.
 
 
-[0250D] {#pl.177.0250d}
+[250D] {#pl.177.250d}
 CAP. XV. De Philippo qui et M. Julius et ejus filio.
 Philippus qui et Marcus Julius dicitur appellatus, imperator constitutus, anno ab Incarnatione Domini ducentesimo trigesimo septimo imperavit annis septem. Hic Philippum filium suum sui consortem fecit imperii, et primus imperatorum Romanorum exstitit Christianus. Verum ambo imperatores fraude Decii circumventi sunt et occisi.
 
@@ -825,42 +824,42 @@ Decius, Romanum postquam invasit imperium, ad prosequendos Christianos, unus pos
 ### CAP. XVII. De Gallo Hostiliano, et Volusiano filio ejus, et Aemiliano tyranno.
 
 
-[0251A] {#pl.177.0251a}
+[251A] {#pl.177.251a}
 CAP. XVII. De Gallo Hostiliano, et Volusiano filio ejus, et Aemiliano tyranno.
 Gallus Hostilianus cum Volusiano filio suo imperium adeptus, cum floreret in initio, sanctos viros, qui pro pace regni ejus supplicabant, persequi coepit. Sed exorta persecutione, exorta est etiam ultio violati nominis Christiani. Nam nulla fere provincia Romana, nulla civitas, nulla domus fuit, quae pestilentia evacuata non sit. Hac igitur sola pernicie insignes Gallus et Volusianus dum contra Aemilianum novis rebus studentem civile bellum moliuntur, occisi sunt. Aemilianus quoque tertio mense invasae tyrannidis exstinctus est. Porro circa hos dies Origenes defunctus est.
 
 ### CAP. XVIII. De Valeriano, et Galieno.
 
 
-[0251B] {#pl.177.0251b}
+[251B] {#pl.177.251b}
 CAP. XVIII. De Valeriano, et Galieno.
 Valerianus ab exercitu in Rhetia imperator creatus est. Assumpsit autem Galienum quemdam nomine in consortem imperii. Porro Valerianus ita primum sanctos Dei venerabatur, ut domus ejus Dei esse Ecclesia crederetur. Sed depravatus postmodum per quemdam magum, fidem Christianorum detestari coepit. Octavus denique a Nerone, adigi per tormenta Christianos ad idololatriam jussit. Verum persecutionis hujus non est impunitate gavisus. Nam postquam Christianos interfici jussit, subito solutae barbarae gentes laxatis habenis fines Romanorum ingrediuntur. Graecia et Macedonia, Pontus et Asia Gothorum invasione perduntur. Germani Ravennam usque perveniunt. Alemanni Gallias ingrediuntur. Quadi et Sarmatae Pannoniam depopulantur. Parthi Mesopotamiam auferunt. Posthumius in Gallia tyrannidem invasit, quam decem annos tenuit. Sed postea suorum seditione militum peremptus est. Ad extremum vero Valerianus a rege Persarum Sapore captus, donec vixit, hanc infamis officii poenam tulit, ut acclivis humi, non manu, sed dorso regem ascensurum in equum attolleret. At Galienus, tam claro Dei judicio territus, solus rerum summam assecutus lenius agere coepit, et pacem Ecclesiis condonavit. Statimque ira Dei in misericordiam versa est; et Aemilianus tyrannus, cum apud Maguntiacum res novas moliretur, occisus est; et Marius, qui in Galliis Posthumi post mortem imperium invaserat, interfectus est; et Victorinus, Caesar a Gallis creatus, oppressus est. In Oriente quoque per Odenatum victi Persae, et defensa Syria, et recepta etiam Mesopotamia. Denique Galienus imperator Claudio succedente defunctus est.
 
 ### CAP. XIX. De Claudio et Quintilio.
 
 
-[0251D] {#pl.177.0251d}
+[251D] {#pl.177.251d}
 CAP. XIX. De Claudio et Quintilio.
 Claudius, vir strenuus et moribus probus, imperator creatus, Gothos, jam per annos quindecim Illyricum Macedoniamque vastantes, magna strage coercuit. Unde illi in curia clypeus aureus, et statua simul equestris erecta est. His diebus Paulus quidam haereticus indigna de Christo sentiens praedicabat eum hominem communis naturae fuisse, et de terra initium sumpsisse. Verum Claudio imperatore defuncto, Quintilius frater ejus ab exercitu est electus, et in solio sublimatus, sed septimo die imperii sui interfectus occubuit.
 
 ### CAP. XX. De Aurelio, seu Aureliano, et Tacito, et Floriano imperatoribus.
 
 
-[0252A] {#pl.177.0252a}
+[252A] {#pl.177.252a}
 CAP. XX. De Aurelio, seu Aureliano, et Tacito, et Floriano imperatoribus.
 Aurelius, vir industriae militaris experientissimus, imperium adeptus, Gothorum gentem diris praeliis profligavit, ditionemque Romanam antiquis terminis stabilivit, et Syriam totam et receptam sibi vindicavit. His diebus apud Antiochiam celebre est concilium aggregatum, in quo praefatus Paulus convictus, et damnatus est. Verum cum exire de domo Ecclesiae nollet, interpellatus est Aurelianus, qui eum vi publica praecepit expelli. Nondum enim erat Aurelianus pravis depravatus consiliis, quibus processu temporis bonum propositum mutavit. Sed cum piorum sanguinem impiissimus funderet Aurelianus, inter Constantinopolim et Heracliam divinitus est exstinctus. Quo defuncto Tacitus imperavit mensibus sex. Et hoc in Ponto interfecto, Florianus Romanum adeptus est imperium. Qui et ipse imperii sui tertio mense apud Tarsum est occisus.
 
 ### CAP. XXI. De Probo.
 
 
-[0252B] {#pl.177.0252b}
+[252B] {#pl.177.252b}
 CAP. XXI. De Probo.
 Probus, denique, sortitus imperium, Gallias jamdudum a barbaris occupatas, per multa bella tandem deletis hostibus liberavit. Egit duo civilia bella, unum in oriente, quo Saturnum tyrannum oppressit, et alterum quo Proculum et Bonosum apud Agrippinam coloniam interfecit. Hac praeterea tempestate quidam Manes, genere Perses, acer ingenio, vita et moribus barbarus, Paraclitum se nominabat. Ab hoc diffusa est haeresis Manichaeorum. Hic asserebat duo esse principia, unum boni, et alterum mali. Porro Probus imperator apud Sarmium militari tumultu necatus est.
 
 ### CAP. XXII. De Caro Narbonensi, et Numeriano.
 
 
-[0252C] {#pl.177.0252c}
+[252C] {#pl.177.252c}
 CAP. XXII. De Caro Narbonensi, et Numeriano.
 Carus Narbonensis potitus imperio, cum filios suos duos consortes regni fecisset, ad bellum Parthicum profectus, in castris fulmine ictus interiit. Numerianus vero, qui cum patre profectus fuerat, inde rediens Apri soceri sui fraude necatus est.
 
@@ -871,143 +870,143 @@ Diocletianus igitur ab exercitu imperator electus, Numeriano perempto, anno Inca
 ### LIBER OCTAVUS Tractat de imperatoribus a Constantino Magno usque ad Zenonem; continet capitula XIV.
 
 
-[0254B] {#pl.177.0254b}
+[254B] {#pl.177.254b}
 LIBER OCTAVUS Tractat de imperatoribus a Constantino Magno usque ad Zenonem; continet capitula XIV.
 
 ### CAP. I. De Constantino inquam Magno.
 
 
-[0253] {#pl.177.0253}
+[253] {#pl.177.253}
 CAP. I. De Constantino inquam Magno.
 
 
-[0253C] {#pl.177.0253c}
+[253C] {#pl.177.253c}
 Constantinus igitur Magnus, Constantii moderatissimi, et egregii principis filius, in Britannia Dei nutu imperator constitutus, imperavit annis triginta duobus. In Orientis autem partibus regnabat Maximianus Galerius adhuc Augustus; Romae autem a praetorianis militibus Maxentius, Maximiani Herculei filius, imperator erat constitutus; qui postea in tanta fece vitiorum versabatur, ut nihil diri facinoris ab ejus vita vel actibus esset alienum. Igitur cum septimum annum in imperio suo perageret Constantinus, adversus Maxentium conspirante secum collega suo Licinio bellum paravit. Et cum multa de imminentis belli necessitate pertractaret, vidit per soporem in coelo signum sanctae crucis το ταυ, id est Thau, et angelos sibi assitentes, et dicentes; In hoc signo vinces. Et evigilans signum, quod viderat, in vexillo depinxit militari, et cum non procul a ponte Milvio castra posuisset, Maxentius furia instigatus ab Urbe per pontem navigiis compositum egressus, hostiliter ei occurrit. Cumque utrinque acriter pugnaretur, et exercitus Maxentii virtute sanctae crucis prosterneretur, ad Urbem fugiendo remeare volens Maxentius, pontem quem diximus navigiis compositum, ascendit, et continuo subsedere naves, et ipse lapsu equi, in profundo alvei demersus interiit. Tunc Constantinus Romam triumphans ingreditur et ita totius Occidentis imperium, cum ad Constantinum, tum ad Licinium pervenit. Tamen adhuc regnabat in Orientibus partibus Maximianus, vir impius, et mente ferox, quem Licinius Roma digressus expugnare paravit. Et cum jam ferro Licinii cecidisset exercitus Maximiani, pars quae supererat Licinio se subdidit, et Maximianus turpiter fugit. Verum dum reparasset exercitum, et secundo vellet cum hoste confligere, dolore internorum viscerum correptus est, ac demum luminibus morbo amissis vivendi finem fecit. Interea Constantinus valida squaloris lepra perfunditur, et cum a medicis curari non posset, sacerdotes Capitolii dixerunt illi debere fieri piscinam in Capitolio, et impleri sanguine innocentum, et calente eo lotum posse sanari. Sed aggregatis innocentibus, dum pius princeps matrum lacrymas vidit, et ejulatum audivit, illico facinus exhorruit, et propitiatus earum pueros jussit restitui matribus suis. Transacta autem die, apparuerunt ei in somnis apostoli Petrus et Paulus dicentes ei ut advocaret de monte Soracte Sylvestrum papam, quia ipse et ostenderet piscinam, in qua lavaretur et sanaretur. Advocatus itaque papa fidem Christi illi exponit, et credentem baptizavit, et egrediens de fonte Constantinus lepra corpore et animae pariter est curatus. Constantinus igitur Magnus, Christianus effectus, per totum Romanum imperium, publico praecepit edicto ut templa idolorum clauderentur et Ecclesiae aedificarentur. Denique incredibile est memoratu quam brevi ejus studio sancta late per totum orbem creverit Ecclesia. Porro Licinius invidia stimulatus dissidium moliebatur, hoc in querelam revocans, quod non ita pro se sicut pro Constantino Christiani solemnibus orationibus excubarent. Sed postquam intelligit molimina sua parum prodesse, manifeste imperatori bellum indixit. Factaque congressione, in Bithynia circa Chrysopolim victus est Licinius et comprehensus, atque apud Thessalonicam capite truncatus. Sicque Constantinus Dei nutu soliditatem Romani imperii solus obtinuit. Post haec aedificavit Constantinus Byzantium maritimam urbem, vocavitque Constantinopolim de nomine suo; Urbem vero Romam cum palatio suo, quod Lateranense dicitur, concessit apostolis Petro et Paulo, et sancto papae Sylvestro, et Constantinopolim imperialem sedem constituit; dignitate tamen Romani imperatores appellati sunt successores usque ad tempus illud, quo Romanum imperium ad reges Francorum translatum est. Postea enim ii, qui apud Constantinopolim imperabant, Graecorum potius imperatores sunt vocati. Exinde namque series temporum per reges Francorum supputatur. Porro Constantinus sancivit ut omnia quae ad ecclesiasticum ordinem pertineant, Romani episcopi judicio dispositionem accipiant. Helena quoque mater ejus magnificentia singularis, divinis admonita visionibus, Jerosolymam petiit, lignum Dominicae crucis exquisivit, et mirifice per mortui cujusdam ad vitam revocationem invenit. Sed et Constantinus prohibuit lata lege crucis supplicium, quod apud Romanos erat in usu, et figuratione solidorum illud jussit inscribi. Erat per idem tempus apud Antiochiam haereticus quidam presbyter, nomine Arius, qui praedicabat Filium in divinis creaturam esse, et Spiritum sanctum ab eo creatum. Addebat etiam quod erat tempus quando Filius ipse non erat. Quod audiens Constantinus coadunari fecit synodum apud Nicoeam Bythiniae urbem anno Incarnationis Dominicae trecentesimo decimo sexto, conveneruntque eo trecenti decem novem episcopi. In qua synodo definitum est Filium Patri esse consubstantialem, et Arius damnatus est, et ab Ecclesia segregatus. Floruit per idem tempus inter caeteros anachoritas seu eremicolas Panutius in Aegypto homo Dei. Sanctus quoque Evurtius Romanae Ecclesiae subdiaconus, qui in Galliam perquirendorum germanorum suorum causa tunc forte venerat, in Ecclesia Aurelianorum coram clero et omni populo tertio per columbam demissam coelitus, qui in episcopum eligeretur, designatus, eidem Ecclesiae contifex consecratur. Porro saepe nominatus Constantinus anno aetatis suae sexagesimo quinto defunctus est. Qui donec vixit habitum suum gemmis, et caput suum perpetuo exornavit diademate. Nutrivit praeterea semper bonas artes, sed praecipue litterarum studia, legebat et ipse, scribebat, et meditabatur. Cui successerunt tres filit sui, Constantinus Romae, Constantius Constantinopoli, Constans Antiochiae. Isti sunt autem, qui post Constantinum Magnum diviso imperio Romae et Constantinopoli regnaverunt. Romae Constantinus, Julianus Apostata; Romae et Constantinopoli Jovinianus. Romae et Constantinopoli Valentinianus, Gratianus, Theodosius. Romae et Constantinopoli Honorius, Valentinianus, Maximianus, Avitus, Majoranus, Athemius, Olybrius, Glycerius, Nepos, Augustulus, Odoacer, Theodericus, Athalaricus, Theodoadus, et Vitigis, Totila. Constantinopoli Constantinus, Julianus Apostata. Constantinopoli et Romae Valens, Valentinianus, Theodosius. Constantinopoli et Romae Arcadius, Theodosius, Martianus, Leo primus, Leo secundus, Zenon, Anastasius, Justinus, Justinianus.
 
 ### CAP. II. De Constantio, Constantino et Constante fratribus.
 
 
-[0256B] {#pl.177.0256b}
+[256B] {#pl.177.256b}
 CAP. II. De Constantio, Constantino et Constante fratribus.
 Constantius igitur, post patris obitum Romanum adeptus imperium, imperavit annis viginti quatuor. Hic, ut factus est imperator, depravatus est per necessarios suos a catholica fide; cujus praesidio fulti Arianorum episcopi prosperitatem Ecclesiae domestica turbatione vastaverunt, et plerosque catholicos viros sibi viriliter pro fidei justitia resistentes exsilio damnaverunt. Denique Constantinus Constantinopolitanus Augustus in suburbio Nicomediae defunctus est. Constans quoque frater ejus, dum se intolerandis vitiis tradidisset, Magnetii tyranni dolo necatus est. Mortuo vero Constante, advocavit Constantius Augustus Julianum quemdam nepotem Magni Constantini, et constituit eum Caesarem Galliarum. Julianus itaque factus Caesar devicit Gallos mira felicitate, et cum militibus esset gratus, appellatus est ab eis Augustus. Quo nomine spreto Constantio Augusto, Italiam et Illyricum pervasit. Quod audiens Constantius expeditione belli Parthici derelicta, venit contra illum. Sed in itinere defunctus est anno vitae suae quadragesimo quinto. Quo defuncto, Julianus Constantinopolim veniens factus est imperator. Hac praeterea tempestate nata est haeresis Anthropomorphitarum. Cujus auctor Andes quidam exstitit, qui dixit formam habere divinitatem, et corporis partibus Deum esse distinctum, quod catholicae contrarium est doctrinae.
 
 ### CAP. III. De Juliano Apostata.
 
 
-[0256D] {#pl.177.0256d}
+[256D] {#pl.177.256d}
 CAP. III. De Juliano Apostata.
 Julianus igitur Apostata, factus imperator, reseravit templa gentilium, et factus est Christianorum caeteris persecutoribus callidior persecutor. Porro militiae cingulum, et procurationem provinciarum, officium juris dicendi, Christianis non debere committi dicebat, ut pote quibus lex propria gladio uti vetuisset. Unde militibus publico postmodum praecepit edicto, ut aut idolis sacrificarent, aut militiae cederent. Verum quidam catholici officium militiae quam fidem zelo Dei deserere maluerunt. Peridem tempus Valentinianus, qui postea factus est imperator, zelum, quem proprietate habuit, non celavit. Quadam namque die dum templum ingrederetur Augustus, et minister aqua ingredientes aspergeret, Valentinianus, videns guttam unam in chlamyde sua, pugno ministrum percussit, dicens se illa aspersione potius maculatum quam mundatum. Quod cernens Julianus, jussit eum in custodiam recipi, ac demum ad eremum destinari. Sed cum annus et pauci pertransissent dies, ille pro mercede confessionis imperium recipit. Denique Julianus, impudenter baptisma diluens sanguine sacrificiorum, cuncta faciebat quibus daemones placari solent. Ipse quoque in Athanasium persecutionem fecit, sed eum Dei nutu comprehendere nequivit. His praeterea diebus passi sunt Romae Joannes et Paulus martyres Christi, sed et apud Sebasten Palaestinae urbem sancti Joannis Baptistae sepulcrum populus paganorum funestis manibus effregit, et ejusdem martyris reliquias concremavit, et pulveri immistas per agros sparsit. Adfuere tamen quidam peregrini de Jerosolymis, qui pauca ossa incendio furtim subtraxere, et secum redeuntes devexere. Denique Julianus ad bellum Parthicum profecturus, amplius effrenata rabie in Christi cultores desaevire coepit. Sed cum a Ctesiphonte castra movisset, et jam pugnaturus exercitum ordinaret, incertum a quo ventre sauciatus, punitur et dum moreretur, coepit Christum Deum blasphemare, dicens: Vicisti, Galilaee, vicisti. Atque in his verbis scelestus exspiravit.
 
 ### CAP. IV. De Joviano.
 
 
-[0257C] {#pl.177.0257c}
+[257C] {#pl.177.257c}
 CAP. IV. De Joviano.
 Jovianus imperium consecutus imperavit mensibus octo, qui cum violenter post Juliani necem a militibus ad imperium traheretur, dixit non se velle paganis hominibus imperare, cum ipse esset Christianus. Cumque vox omnium proclamasset, dicentium se quoque esse Christianos, suscepit imperium. Pepigitque foedus cum Sapore rege Persarum, et Nisibim oppidum, partemque superioris Mesopotamiae ei concessit. Moxque Persarum rex forum venalium rerum illi in deserto praeparari fecit. Et ita Jovinianus de medio hostium Romanum exercitum eduxit illaesum. Verum cum ad Illyricum per Galatiam remearet, in quoddam cubiculum novum sese recepit, ubi calore prunarum, et nidore parietum nuper calce illitorum praegravatus et suffocatus, octavo mense imperii sui vitam finivit. Et tam pia atque tam laeta principia mors immatura corrupit.
 
 ### CAP. V. De Valentiniano Magno.
 
 
-[0257D] {#pl.177.0257d}
+[257D] {#pl.177.257d}
 CAP. V. De Valentiniano Magno.
 Valentinianus Magnus, cujus supra meminimus, voluntate militum apud Nicaenam urbem imperator creatus, imperavit annis undecim. Iste Valentem fratrem suum sibi in consortium regni assumpsit, et sibi quidem occiduas retinuit, fratri vero suo orientales partes regendas concessit. Verum Valens conjugis suae seductus est alloquio in haeresim Arianorum, cum esset ante fide Catholicus et secundo baptizatus est ab Eudoxio episcopo Ariano, qui Constantinopolitanae urbis tabernacula tenere videbatur. Qui ipso baptismate jurejurando obligavit miserum Valentem, ut in impietate permaneret, et contraria sapientes expelleret. Sed malignam insectationem diu texit, nec vivente fratre voluntati potestatem admiscuit, illius auctoritate compressus. His diebus Auxentius Ariani dogmatis assertor, qui Mediolanensium diu tenuerat praesulatum, sero defunctus est. Cui Ambrosius adhuc cathecumenus vir consularis per vocem infantis in concione designatus subrogatur. Interea Valentinianus, Christi cultor, Saxonum gentem virtute terribilem oppressit, et Alanos adeo contrivit, ut eam Meotidas paludes expetere compelleret. Sed rursus eos illuc insecutus, dum situ et difficultate locorum impediretur, Trojanos, qui Sicambriam inhabitabant, sibi in auxilium evocavit. Quibus decennio tributa, si auxiliarentur, indulsit. Qua promissione animati, cum essent locorum gnari, eos facile a palude perturbaverunt. Quorum virtutem admiratus Augustus, Francos a ferocitate eos appellavit. Quorum originem vel successionem inferius latius explicabo. Floruit per idem tempus sanctus Martinus Turonensium episcopus. Denique Valentinianus Augustus anno regni sui undecimo apud Brigitionem oppidum defunctus est. Quo vita privato, milites Italiae assumentes Valentinianum filium ejus quam tenerrimum, ad imperium provexerunt, fratre ejus Gratiano superstite et Valente eorum avunculo.
 
 ### CAP. VI. De Valente.
 
 
-[0258B] {#pl.177.0258b}
+[258B] {#pl.177.258b}
 CAP. VI. De Valente.
 
 
-[0258C] {#pl.177.0258c}
+[258C] {#pl.177.258c}
 Valens ergo, Deo odibilis imperator, post decessum fratris cum nepotibus suis Gratiano et Valentiniano minore imperavit annis quatuordecim. Porro Justina, hujus Valentiniani mater, Ariana, malignam sectam, quam Valentiniano marito suo vivente celaverat, eo defuncto detexit, et orthodoxos laedere coepit. Tentavit denique sanctum Ambrosium in exsilium mittere. Sed dum ille indicto reginae exire de Ecclesia nollet, coepit Justina populum adversus eum inflammare. Sed et populo tanta erga Ambrosium fuit observantia et in charitate perseverantia, ut animas quam episcopum mallent amittere. Unde illa sibi injuriam factam existimata, apud filium coepit conqueri. Tunc adolescentulus, querimonia matris inflammatus, exercitum misit qui ecclesiam obsideret, ut eam nemo catholicus ingrederetur. Sed omnipotens Deus corda militum ad ecclesiae munimentum convertit; egredi quidem non sinebant, ingredi vero non prohibebant. Ambrosius vero cum orthodoxis, qui intra Ecclesiam tenebantur inclusi, jejuniis et continuis vigiliis Deo vacabat. Qua occasione vigiliae, hymni et antiphonae in Ecclesia Mediolanensi primum coeperunt celebrari, cujus celebritatis consuetudo inde per omnes provincias emanavit.
 
 
-[0258D] {#pl.177.0258d}
+[258D] {#pl.177.258d}
 Sed dum haec in Italia geruntur, Valens, Deo odibilis imperator in Orientis partibus crudeli praecepit edicto, ut monachi militarent, et nolentes jussit interfici. Qua persecutione furente, multa sanctorum agmina monachorum pro Christo caesa referuntur. Et cum pene omnes Orientis Ecclesias pastore nudasset, in Caesaream Cappadociae venit, ubi Basilium Magnum ejusdem urbis episcopum et per se et per praefectum suum promissis et terroribus ad Arianam perfidiam tentavit inclinare. Sed cum cum a rectitudine fidei flectere non valeret, in exsilium cum mittere decrevit. Cumque legem, quam de ejus exsilio scribi praeceperat, manu propria roborare voluisset, tertio in manibus ejus calamus est confractus. Tunc ejus animo terrore completo, ambabus manibus chartam rupit. Verum anno imperii Valentis decimo tertio, quatuor Scythiae gentes, id est Gothi, Hypogothi, Gippedes, et Vandali una lingua utentes, et nihil aliud nisi tantum nomen mutantes, bipartito agmine Danubium transierunt. Siquidem gens Hunnorum eos ab antiquis eorum sedibus expulerat. Praeerant his gentibus duo duces, Frigidernus et Athalicus. Qui cum inter se dissiderent ac bello desaevirent, Athalicus ad Valentem confugium fecit. Valens autem memorato Athalico adversus Frigidernum auxilium tulit. Itaque Valentis Augusti fretus auxilio Frigidernum Athalicus superavit. Cujus beneficii gratia Gothi simplices poposcerunt, ut eis episcopi, a quibus regulam fidei discerent, mitterentur. Tunc Valens usus maligna pravitate doctores Ariani dogmatis misit eis, a quibus prima rudimenta fidei susceperunt. Sed et Vulfida quidam eorum episcopus, cujus episcopi verba quasi leges immobiles conservabant, Gothicas litteras adinvenit, et utrumque Testamentum in linguam propriam transtulit, et secundum Arianorum sectam depravavit. Ipsi denique Gothi post modicum intervallum avaritia Maximi ducis fame compulsi, a Valente defecerunt, et per Thraciam sese diffuderunt. Contra quos Valens egressus de Antiochia bellum instructissimum paravit. Ubi statim primo congressionis impetu, conturbatae equitum turmae nuda peditum deseruere praesidia. Moxque legiones eorumdem peditum equitatu hostium undique cinctae, sagittarum nubibus obrutae perierunt. Ipse vero imperator sauciatus cum in cujusdam villulae casa lateret absconditus, ab insequentibus hostibus deprehensus, subjecto igne casae consumptus est decimo quinto imperii sui anno.
 
 ### CAP. VII. De Gratiano et Valentiniano.
 
 
-[0259D] {#pl.177.0259d}
+[259D] {#pl.177.259d}
 CAP. VII. De Gratiano et Valentiniano.
 Gratianus, Valentiniani filius, Valente defuncto imperavit cum fratre suo juniore Valentiniano annis sex. Iste fuit vir catholicus, et modestus, et admodum litteratus, parcus quoque cibi, et libidinis victor. Sed cum exercitum suum negligeret, et Romanis militibus paucos ex Alanis, quos auro sibi devinxerat, anteferret, in Africae partibus Firmus quidam excitatis erga se Maurorum gentibus purpuram sumpsit, et Africam et Mauritaniam devastare coepit. Caesaraugustam etiam Hispaniae civitatem nobilissimam dolo captam barbaris in praedam dedit. Quod audiens Gratianus Augustus, et considerans afflictum et desolatum reipublicae statum, accersivit ab Hispania Theodosium virum moribus et aetate maturum, et militia strenuum. Iste siquidem nuper, a Valentiniano Magno ad Hispaniam destinatus, effusas Maurorum gentes per Africam et Mauritaniam multis praeliis edomuerat. Hunc igitur virum propria virtute nominatissimum Gratianus contra Firmum ordinavit imperatorem. Theodosius autem, mox ut factus est imperator, subactis barbarorum gentibus in Oriente, Thraciam ab omni bellorum strepitu liberavit. Sed et Gratianus Hunnos et Gothos magnis praeliis superavit, et urbem Constantinopolim victor intravit. Interea vero in Britanniae partibus Maximus quidam, vir strenuus et imperio dignus, si non contra rempublicam aspirasset, tyrannidem arripuit. Cujus praefectus Andragatus Gratianum dolo et insidiis interfecit. At Valentinianus, fratris nece comperta, fugit in Illyricum, dicens quod hoc malum matris causa, quae Ariana erat, sustineret. Theodosius vero Archadium suum filium apud Constantinopolim imperatorem relinquens, ad vindictam Gratiani properavit. Et dum ad Italiam venit, occurrit ei Valentinianus. Quem Theodosius paterna pietate suscepit, ac demum Alpes transmeavit, et Maximum cepit et occidit. Andragatus vero, Maximi nece comperta, praecipitem sese in undas dedit. Igitur Valentinianus junior in regno constitutus, exstincto Maximo, ejusdem filio victo, quem imperatorem Gallis Maximus reliquerat, ipse in Gallias se recepit, ubi cum tranquillam rempublicam in pace ageret, apud Viennam dolo Arbogastis comitis sui, ut ferunt, strangulatus est. Mortuo igitur Valentiniano Augusto, Arbogastes Eugenium tyrannum mox imperatorem creare ausus est. Legit itaque hominem, cui cingulum imperatoris imponeret ipse aucturus imperium. Moxque vir ille animo barbarus, cum filio manu, audacia, potentiaque nimius, contraxit innumeras copias vel Romanorum praesidiis vel auxiliis barbarorum alibi sibi potestate, alibi vero cognatione subnixas.
 
 ### CAP. VIII. De Theodosio Magno.
 
 
-[0260C] {#pl.177.0260c}
+[260C] {#pl.177.260c}
 CAP. VIII. De Theodosio Magno.
 Theodosius igitur Magnus, Gratiano imperatore defuncto, imperavit annis quindecim. Porro, sicut dictum est, interfecto juniore Valentiniano, Eugenius et Arbogastes instructas acies campis expedierant, et Alpium alta latera, imperviosque transitus praemissis callide insidiis occupaverant, etsi numero vel viribus impares, sola tamen belli positione victores. At vero Theodosius in summis Alpibus constitutus, expers somni ac cibi, sciens quod destitutus a suis, nesciens quod clausus alienis, Dominum Christum solus solum qui possit omnia, corpore humi fusus, mente coelo fixus orabat. Deinde autem postquam insomnem noctem precum continuatione transegit, et testes, quas in precum praesidii coelestis appenderat, lacrymarum lacunas reliquit, fiducialiter arma corripuit. Solusque sciens se esse non solum, signum crucis praelio dedit, ac se in bellum, etiam si nemo sequeretur, victor immisit futurus. Prima salutis via exstitit Arbitio hostilium partium comes. Qui cum ignarum imperatorem circumpositis excepisset insidiis, conversus ad reverentiam praesentis Augusti, eum non solum periculo liberavit, verum etiam instruxit auxilio. At ubi ad contigua miscendae pugnae spatia perventum est, magnus turbo ventorum in ora hostium irruit, ferebanturque per acrem spicula nostrorum, atque ultra mensuram humani ictus per inane deportata nusquam cadere, priusquam impingerent, sinebantur; et quae ipsi vehementer intorserant, excepta venti impetu supinata retrorsum, ipsos infeliciter configebant. Prospexit itaque sibi humanae conscientiae pavor. Nam continuo sese, parva suorum manu fusa, victori Theodosio hostilis prostravit exercitus, Eugeniusque captus atque interfectus est. Arbogastes vero sua sese manu percussit. Sicque horum duorum sanguine bellum civile restinctum est. Denique fidelissimus imperator contra errorem gentilium insurgens, eum funditus evertere curavit. Lege igitur lata praecepit idolorum templa solo tenus everti. Nam usque ad ejus tempora ad aras idolorum ignis accendebatur, et libamina atque sacrificia offerebantur. Sed haec omnia Theodosius, catholicus imperator, exstirpare radicitus imperavit, evellit, corripuit et condemnavit. Porro Theodosius imperator bene jam tranquilla republica apud Mediolanum aegritudinem incurrit. Qua ingravescente quietem naturalis mortis invenit anno regni sui decimo sexto, vitae vero suae quadragesimo. Floruit per idem tempus Hieronymus presbyter, post Septuaginta divinae legis interpres.
 
 ### CAP. IX. De Arcadio et Honorio principibus.
 
 
-[0261C] {#pl.177.0261c}
+[261C] {#pl.177.261c}
 CAP. IX. De Arcadio et Honorio principibus.
 Arcadius imperator Theodosio patre defuncto, potitus imperio cum Honorio fratre suo imperavit annis tredecim. Verum Arcadius imperabat in partibus Orientis, et Honorius in partibus Occidentis. Utriusque tamen cura palatii duobus potentissimis viris credita manebat, Rufino et Stiliconi. Porro milites, qui contra Eugenium tyrannum vivente Theodosio imperatore profecti fuerant, cum prefato Rufino principe Constantinopolim reversi sunt. Quibus dum secundum consuetudinem ad portas occurrisset imperator, statim milites praefatum Rufinum interemerunt; erat enim suspectus imperatori, quasi qui tyrannidem posset assumere. Praefectus autem Stilico comes Gothos, Alanos, Vandalos, atque Burgundiones in arma sollicitans Gallias bello pulsare coepit, sperans sub hac necessitate Eleutherio filio suo posse Romanum imperium tradere. Quod ubi imperatori Honorio patefactum est, jussit eum interfici. Occisus est quoque in illis diebus Eleutherius filius ejus. His itaque transactis rex Gothorum Romam obsedit, et coepit, dato prius praecepto, ut si qui in loca sancta confugissent, liberi et inviolati persisterent. Et non multo post Alaricus, qui et Athalaricus defunctus est. Cui successit Athanulphus ejus propinquus, qui et ipse Romam irrupit. In qua irruptione Placidiam Theodosii filiam; Arcadii et Honorii germanam, captivam abduxit, et eam sibi matrimonio copulavit. Quod postmodum reipublicae valde profuit. Nam idem Athanulphus satis demum fideliter Augusto Honorio militavit. Arcadius vero imperator postquam cum patre Theodosio tredecim annis, et cum fratre Honorio quatuordecim imperasset, relicto Theodosio octo annorum filio defunctus est. Sub quo orta est haeresis Priscillianistarum, qua qui involvuntur, astruere conantur fatalibus stellis homines colligatos. Pelagiana quoque haeresis, qua qui polluuntur, destruere conantur orationes quas facit Ecclesia pro fidelibus.
 
 ### CAP. X. De Honorio et Theodosio juniore imperatoribus.
 
 
-[0262A] {#pl.177.0262a}
+[262A] {#pl.177.262a}
 CAP. X. De Honorio et Theodosio juniore imperatoribus.
 
 
-[0262B] {#pl.177.0262b}
+[262B] {#pl.177.262b}
 Honorius igitur imperator Arcadio defuncto imperavit annis sexdecim cum Theodosio nepote suo; sed Honorius, sicut jam dictum est, partes regebat Hesperiae, Theodosio vero Arcadii filio subjacebant orientales provinciae. Porro Athanulphus rex Gothorum, cujus supra meminimus, apud Barcinonam, Hispaniae urbem, dolo suorum occisus est, cui Segericus successit, qui pacem optimam cum Honorio imperatore constituit, et Placidiam ejus sororem secum honeste habitam ei restituit. Honorius autem illam Constantino comiti desponsavit, et eum apud Ravennam imperatorem ordinavit. His vero diebus Luciano venerabili presbytero revelatum est corpus protomartyris Stephani. Floruit quoque per idem tempus Augustinus Hipponensis Ecclesiae episcopus, doctorque egregius. Verum Honorius transactis decem annis, quibus cum Arcadio fratre suo imperaverat, et aliis quindecim, quibus imperaverat cum Theodosio nepote suo rebus humanis excessit. Quo defuncto, Joannes quidam tyrannus Hesperiae invasit imperium. Sed hunc Ardaburcus patricius, a Theodosio missus, intra Ravennam interfecit. Assumpsitque Theodosius Valentinianum puerum supradictae Placidiae, et Constantini filium, et coronavit eum, et cum matre sua Placidia ad Italiam destinavit, illumque imperatorem, et Placidiam designavit Augustam.
 
 ### CAP. XI. De Theodosio juniore et Valentiniano principibus.
 
 
-[0262C] {#pl.177.0262c}
+[262C] {#pl.177.262c}
 CAP. XI. De Theodosio juniore et Valentiniano principibus.
 
 
-[0262D] {#pl.177.0262d}
+[262D] {#pl.177.262d}
 Theodosius igitur junior imperavit cum Valentiniano annis viginti uno. Per idem tempus gens Saxonum ad Britanniam tribus longis navibus applicuit, et totam pene insulam ab orientali parte usque ad occidentalem occupavit. Tunc etiam quoniam Pelagiana haeresis Anglorum maculaverat fidem, Gallicani episcopi Germanum Antissiodoretum, et Lupum Trecassionorum insignes episcopos ad eamdem haeresim exstirpandam direxerunt. Eo quoque tempore Eudoxia, Theodosii filia, Valentiniani uxor, imperatrix attulit catenas, quibus quondam ab Herode sanctus Petrus ligatus fuit. His etiam diebus in urbe Constantinopolitana quidam episcopus, Nestorius nomine, eloquentia saeculari praeditus, contra catholicam dogmatizavit fidem, sanctam Mariam non esse Dei genitricem, et hominem purum de ea natum, sed postea homini Deum fuisse permistum. Unde collecta est Ephesi tertia sancta synodus, papa Coelestino jubente. Convenerunt patres ducenti, et ibi Nestorius est damnatus, et anathematizatus. et firmatum ut beata Maria Theotocos,Θεοτόκος, id est Mater Dei appelletur. Floruit per idem tempus sanctus Mamertus Viennensium episcopus, qui tres dies Rogationum instituit. Verum Theodosius Augustus Constantinopoli est defunctus anno imperii sui quadragesimo secundo.
 
 ### CAP. XII. De Martiano et Valentiniano imperatoribus.
 
 
-[0263A] {#pl.177.0263a}
+[263A] {#pl.177.263a}
 CAP. XII. De Martiano et Valentiniano imperatoribus.
 Martianus igitur, ad imperium assumptus, imperavit cum Valentiniano annis sex. Iste cum Parthis et Vandalis Romanum infestantibus regnum, pacem constituit. Horum quoque imperatorum, Marciani scilicet et Valentiniani, temporibus celebrata est Chalcedoniae quarta sancta synodus universalis sexcentorum triginta reverendorum episcoporum, sancti papae Leonis industria congregata. Ibi Euthices haereticus cum Dioscoro Alexandrino episcopo abdicatus est, et damnatus. Interea Valentinianus imperator factione Heraclii spadonis Agerium patricium interfecit. Sed non multo post, idem Valentinianus a satellitibus Agerii dolo Maximini comitis palatii est occisus, et mox idem Maximinus ejus invasit imperium, ejusque uxorem in suum conjugium transire coegit. Verum hac incontinentia non est diu gavisus. Nam post alterum mensem a famulis regis membratim dilaniatus, et in Tiberim est projectus. Post cujus mortem Romani Avitum Caesarem creaverunt. Porro Martianus sexto imperii sui anno, et sexto pariter mense defunctus est.
 
 ### CAP. XIII. De Leone Magno.
 
 
-[0263C] {#pl.177.0263c}
+[263C] {#pl.177.263c}
 CAP. XIII. De Leone Magno.
 Leo Magnus post mortem Martiani assecutus imperium, imperavit annis sexdecim. Cujus primo anno Hesperiarum imperator Avitus, intra Gallias ab exercitu suo spretus et derelictus, ad Italiam remeavit, et post paucos dies, honore dignitatis deposito, Placentinorum ordinatur episcopus. Eodemque anno Majoranus a Romanis militibus apud Ravennam Caesar Italiae est ordinatus. Qui quidem ad Hispanias abiit, et inde contra suos ad Carthaginem transire proposuit, sed penitus spe sua frustratus, ad Italiam est regressus, ubi tertio principatus sui anno vix expleto decessit. Tunc Leo imperator Arthemium Caesarem in Italiam destinavit. Qui ubi Romam attigit, Ricemerem generum suum contra Alanos direxit, et per eum multitudinem Alanorum fugavit, et regem eorum Beorgicum primo certaminis impetu superatum interemit. Sed non multo post idem Arthemius, ipsius Ricemeris fraude interemptus, regnum reliquit Olybrio. Olybrius vero non mense octavo transacto sui principatus finem vitae dedit. Quo defuncto, Glycerius ejus sibi praesumpsit imperium. Verum anno vix expleto, Nepos quidam nomine eum e regno ejiciens episcopum ordinari fecit, et sibi regnum rapuit. Tantas varietates mutationesque Romanorum principum cernens Theodoricus, Visigothorum rex, Avernorum occupavit civitatem, contra quem Nepos Caesar ab Italia Orestem militiae suae magistrum prodire mandavit. Orestes autem ubi cum exercitu Ravennam venit, Augustulum imperatorem filium suum creavit. Quod audiens Nepos, praesidio nudus ad Dalmatas fugit, ubi et privatus defecit. Augustulo vero in Ravenna degente, Odoacer Totilingorum rex, habens secum Herulos diversarumque auxiliarios gentium, Italiam occupavit. Qui et Orestem interfecit, et filium ejus Augustulum de regno pulsum in Lucullano Campaniae castello exsilii poena damnavit. Sicque Hesperium Romanae gentis regnum, quod septingentesimo nono urbis conditae anno primus Augustorum Octavius [Octavianus] Augustus obtinuit, in hoc Augustulo dignitatis suae privilegium perdidit, et in manus regum exterarum gentium tandem collapsum corruit. Memoratus denique Visigothorum rex Theodoricus, Illyricum et partem magnam Italiae occupavit. Porro Leo Orientis imperator Zenonem generum suum magistrum totius Orientis fecit, et Basilicum fratrem Berinae Augustae magistrum instituit Thraciae, Leonem vero filium suum coronavit Augustum.
 
 ### CAP. XIV. De Leone secundo, Basilico et Zenone.
 
 
-[0264C] {#pl.177.0264c}
+[264C] {#pl.177.264c}
 CAP. XIV. De Leone secundo, Basilico et Zenone.
 Leo secundus, post patris obitum, imperavit anno uno; quo defuncto Basilicus frater Berinae ab aulicis militibus acclamatur Augustus, sed Zeno demum factus est imperator.
 
 ### LIBER NONUS. Tractat de imperatoribus a Zenone usque ad Carolum Magnum; continens capitula viginti tria.
 
 
-[0264D] {#pl.177.0264d}
+[264D] {#pl.177.264d}
 LIBER NONUS. Tractat de imperatoribus a Zenone usque ad Carolum Magnum; continens capitula viginti tria.
 
 ### CAP. I. De Zenone.
 
 
-[0263] {#pl.177.0263}
+[263] {#pl.177.263}
 CAP. I. De Zenone.
 
 
-[0263D] {#pl.177.0263d}
+[263D] {#pl.177.263d}
 Zenon igitur sumpto diademate imperavit annis duobus cum Basilico, et quindecim solus. Porro Zeno iste Enothion composuit contra fidem ecclesiasticam. Theodoricum quoque Visigothorum regem ad se venire fecit, eique curam palatii sui commendavit, et non post multos dies patriciatus honore iterum eum insignitum ad partes Italiae destinavit. Quo dum pervenisset, Odoacrum Herulorum regem variis successibus debellavit, et regno tandem exturbatum interfecit. Demum autem regnum Italiae sibi praesumpsit et usurpavit. Quod ut sibi perenniter confirmaret, filias suas vicinis regibus copulavit, dans unam Gothorum regi Alarico, alteram regi Burgundorum Sigismundo, neptem vero suam dedit regi Thuringorum Hermenfrido, et sororem suam Vandalorum regi Transemundo, Clodovei quoque regis Francorum filiam suo conjunxit matrimonio. Sessionem denique suam Ravennae constituit; homo Arianae sectae, et bestialem contra Catholicos gerens in animo crudelitatem. Per idem tempus facta est inventio cryptae sancti Michaelis archangeli in monte Gargano. Mortuo autem Zenone Augusto, quidam Anastasius assumptus ab Augusta, imperator simul, et Augustae maritus cunctis innotuit.
 
 ### CAP. II. De Anastasio.
 
 
-[0265B] {#pl.177.0265b}
+[265B] {#pl.177.265b}
 CAP. II. De Anastasio.
 Anastasius igitur purpuram sumens imperavit annis viginti. Iste ab Acatio depravatus Constantinopolitano episcopo, favebat haereticis, et Catholicos persequebatur. Misit autem ad eum Hormisda papa venerabilis corripiens eum ab errore suo. Sed perfidus per legatum ipsius mandavit Anastasius: Nos jubere volumus, non juberi. Sed cum in sua perduraret perfidia, ictu fulminis interiit. Floruit per idem tempus sanctus Remigius Remorum archiepiscopus.
 
@@ -1015,55 +1014,55 @@ Anastasius igitur purpuram sumens imperavit annis viginti. Iste ab Acatio deprav
 CAP. III. De Justino Seniore.
 
 
-[0265C] {#pl.177.0265c}
+[265C] {#pl.177.265c}
 Justinus igitur christianissimus imperator Anastasio perfido succedens in regno, anno incarnationis Dominicae quingentesimo et undecimo, imperavit annis viginti tribus. Ad hunc misit Hormisda venerabilis papa ab urbe regia sanctum Germanum Capuanum episcopum, et Joannem et Claudinum presbyteros, Felicem quoque et Dioscorum diaconos, necnon et Petrum notarium suum, ut episcopos, quos Anastasius pro catholica exsulare fecerat fide, ad proprias revocaret Ecclesias. Quos omnes cum grandi laetitia suscepit clementissimus imperator, et remisit honorabiliter. Post Hormisdam autem Joannes cathedram ascendit apostolicam. Qui et ipse ad eumdem principem venit. Denique dum Constantinopolim pervenisset, et ibidem vir Dei honorifice ab imperatore, et ab omni fere ejusdem urbis populo susceptus fuisset, mox in eorum conspectu ad portam, quae Aurea vocitatur, roganti caeco lumen indulsit. Demum vero impetratis pro quibus ierat, Ravennam remeavit. Ubi saepe nominatus tyrannus Theodericus zelo et invidia, quod audieerat eum ab Augusto honorifice susceptum atque tractatum, cum comitibus ejus tenuit, et carceris afflictione peremit, Symmachum quoque patricium interfecit. Sed et Boetium consularem virum summae prudentiae, qui dialecticam arithmeticam, atque musicam suo sermone nobilitaverat, et alios libellos elegantissime composuerat, idem tyrannus exsilii poena damnavit, et in territorio Mediolanensi jugulari fecit. Hac tamen immanis saevitiae impunitate Theodericus nequaquam est gavisus. Nam non multo post horribili et inopinata morte pollutam peccatis animam exhalavit. Quam etiam quidam solitarius apud Liparem manens insulam corporeis oculis vidit in ollam Vulcani demergi, ubi mare sicut cacabus fervescit ab igne. Theoderico vero regi Athalaricus nepos ejus successit, et Athalarico Theodoaldus. Porro Longobardis adhuc in Pannonia consistentibus praeerat Alboinus filius Aldoini, qui non multo post ipsam Longobardorum gentem in Italiam introduxit. Interea vero Justinus, christianissimus Augustus, contra Parthos feliciter dimicavit, et tandem cum rege eorum foedus firmissimum stabilivit. Qui etiam dum deficeret, Justinianum suum ex sorore nepotem sibi designavit successorem.
 
 ### CAP. IV. De Justiniano Magno.
 
 
-[0266B] {#pl.177.0266b}
+[266B] {#pl.177.266b}
 CAP. IV. De Justiniano Magno.
 Justinianus igitur magnus assecutus imperium, imperavit annis triginta octo, et diebus undecim. Iste de multis gentibus triumphavit. Nam septimo imperii anno facta sunt Vandalica bella, et recepit Belisarius Africam, et favente Deo eo perrexit magna cum celeritate, infideles Vandalos superavit, et totam tandem Africam prius avulsam, ad antiquae reipublicae corpus revocavit. Rex quippe Vandalorum Getimer cum imperium Belisarii ferre nequiret ad Maurusios fugit. Sed eum ibi Belisarius celeriter insecutus comprehendit, et argentea vinctum catena secum adduxit, et de eo Constantinopoli triumphavit. Et non multo post Justinianus Augustus eumdem Belisarium ad Italiam destinavit. Quo Belisarius veniens primo accessu Siciliam pervasit, et Neapolim obsedit, et expugnavit, et exspoliavit. Quod ubi rex Italiae Theodoaldus audivit, Vitigem sui exercitus ducem contra eum destinavit. Sed postquam Vitigis Campaniam est ingressus, et rex ab exercitu est creatus, expeditionem solvit et retro remeavit. Tunc spreto Theodoaldo, et prima conjuge repudiata, Mathesuentem [Mathesuntem] Theoderici regis neptem sibi matrimonio junxit. Sed dum novis nuptiis delectatur, Belisarius Romam ingreditur, et cum gaudio suscipitur. Confestimque vicina occupavit loca, Romam, oppidorumque praesidia: quibus sine dilatione patratis Vitigis rex Romam aggreditur, eamque per annum integrum obsidione circumdat. Verum tandem Belisarius machinas ejus igne consumpsit, et inde eum exturbatum usque ad Ariminum effugavit, et non multis diebus interjectis, apud Ravennam inclusum in deditionem suscepit, eumque cum uxore sua, et opibus palatii Constantinopolim deportavit. Sicque Justinianus orthodoxus Augustus brevi temporis intervallo de duabus validis gentibus per manum Belisarii ducis inclyti nobiliter triumphavit. Porro post Belisarii ducis discessum, Gothi qui trans Padum et in Liguria consistebant, contra Romanos rebellantes Totilam, qui et Bajola dicitur, sibi regem creaverunt. Qui contra Romanos saepe dimicans, eorum vires multis vicibus fregit ac superavit. Coruscabat per idem tempus in Italia, vir Domini gratia Benedictus, et nomine. Ad quem cum praefatus Totila causa perscrutandi an spiritum prophetiae haberet, venisset, praenuntiavit ei idem Domini vir quae ei ventura erant, dicens: Multa mala facis, multaque fecisti; jam aliquando ab iniquitate conquiesce, et quidem Romam ingressurus es, mare transiturus es, novem annis regnabis, decimo morieris. Igitur non multo post dum mare transiens, Siciliam depopulatus fuisset, et inde reversus Romam cinxisset, atque cepisset, tota ferme nocte suos tubis clangere praecepit, ut Romani a Gothis sese quibuscunque modis occulerent. Capta est igitur Roma a praefato Totila rege anno XXI Justiniani Augusti. Quod audiens Justinianus, Narsetem virum sapientem ordinavit patricium Romanorum, et misit cum ad Italiam. Quo dum pervenisset, regem Totilam superavit, et secundum Patris Benedicti prophetiam Totila mortuus est. Per idem tempus facta est mortalitas apud Byzantium magna. Qua de causa eodem anno celebrari solemnitas coepit sanctae Dei genitricis Mariae purificationis ipsius secunda die Februarii mensis, et cessavit mortalitas illa. Et haec solemnitas ὑπαντὴ hypante Domini Graece solet nominari, eo quod hac ipsa die allato in templum Domino Simeon et Anna ei obviam venerunt, hypantaoὑπαντἀω enim Graece idem est quod obviam eo honoris gratia. Post haec autem Justinianus Augustus trigesimo imperii sui anno ab Anthimo seductus episcopo coepit declinare a catholica fide. Et dum a divinis mandatis aurem cordis avertit, justo Dei judicio amentiam incurrit. Unde accersito viro Christianissimo Justino, curopalatem eum constituit, et ei totius curam imperii delegavit. Quod cum fecisset, decessit imperii sui anno trigesimo octavo, et mense septimo. Floruit his temporibus in urbe regia Priscianus grammaticus, et Romae quidam subdiaconus Arator nomine, qui apostolorum Acta versibus hexametris decantavit [peroravit].
 
 ### CAP. V. De Justino Juniore.
 
 
-[0267C] {#pl.177.0267c}
+[267C] {#pl.177.267c}
 CAP. V. De Justino Juniore.
 Justinus itaque Junior genere Thrax, ex curopalate factus imperator, anno Incarnationis Dominicae quingentesimo septuagesimo secundo, imperavit annis duodecim, mensibus decem, et diebus viginti. Hujus temporibus Narses Romanorum patritius, cujus supra meminimus, cum ab incursu diversorum hostium totam quietam reddidisset Italiam, pro magnis beneficiis magnam pertulit invidiam a Romanis, ita ut in urbem regiam Justino mandarent dicentes quod melius erat Romanis Gothis servire quam Graecis, ubi Narses eunuchus imperat et dominatur pro sua libidine. Quibus sermonibus commotus imperator, Longinum praefectum suum Narsetis loco substituit. Sed et Augusta Sophia hanc Narseti mandavit contumeliam, ut Constantinopolim remearet, cum puellis suis in gynaeceo feminarum lanarum pensa divideret. Ad quae verba Narses dicitur respondisse eam se ei telam orditurum, quam, dum viveret, nunquam detexeret, et Neapolim secedens Longobardis mandavit, ut paupertina Pannoniae rura, quae incolebant, desererent, et ad Italiae fertile solum possidendum confluerent, Quod audiens Alboinus rex Longobardorum, in Italiam commeavit cum multitudine magna Longobardorum, anno ab Incarnatione Domini quingentesimo septuagesimo octavo. Deinde Mediolanum ingressus est; et intra breve spatium temporis sibi pene totam, praeter Romam et Ravennam, subjecit Italiam. Proinde Justinus imperator octavo imperii sui anno pedibus coepit infirmari, qua de re assumens comitem excubitorem Tiberium, adoptavit eum in filium, et successorem suum illum declaravit.
 
 ### CAP. VI. De Tiberio imperatore L
 
 
-[0268A] {#pl.177.0268a}
+[268A] {#pl.177.268a}
 CAP. VI. De Tiberio imperatore L
 Tiberius igitur Romanorum quinquagesimus imperator, imperium sumens anno Incarnationis divinae quingentesimo octogesimo secundo, imperavit annis tribus, et decem mensibus, et novem diebus. Hic fuit vir catholicus et religiosus. Unde multas in Constantinopolitana urbe renovavit ecclesias. Hic etiam terram Persarum intravit, et eos potentissime debellavit, indeque regrediens tantam molem praedae cum elephantis multis adduxit, ut humanae cupiditati crederetur posse sufficere. Caeterum idem Tiberius Augustus, ubi sibi finem vitae imminere praevidit, elegit ad imperium quemdam virum genere Cappadocem, strenuum ac sapientissimum, qui Mauritius nuncupatus est. Cui filiam suam Constantiam ornatam reddidit regalibus ornamentis, dicens: Sit tibi imperium meum cum hac puella concessum. Utere ergo feliciter eo, et habe in mente incessanter aequitatem et justitiam praecipua optimi imperatoris esse insignia. Quod postquam dixit, spiritum exhalavit. Tiberio vero defuncto, Mauritius purpura indutus et diademate coronatus ad circum processit, et acclamatis sibi laudibus, et largitis secundum morem muneribus, primus ex Graecorum gente Romano potitus est imperio.
 
 ### CAP. VII. De Mauritio imperatore ex Graecis primo apud Romanos.
 
 
-[0268C] {#pl.177.0268c}
+[268C] {#pl.177.268c}
 CAP. VII. De Mauritio imperatore ex Graecis primo apud Romanos.
 Mauritius igitur genere Cappadox, Romanum assecutus imperium, Hunnos magna superavit industria. Hac praeterea tempestate sanctus Gregorius septiformem litaniam propter pestilentiam, quam inguinariam vocabant, instituit, et celeriter est populus liberatus. Septiformis litania ideo dicta est, quod omnis populus septiformiter fuit divisus. In primo choro fuit omnis clerus; in secundo, omnes abbates cum monachis suis; in tertio, omnes abbatissae cum congregationibus suis; in quarto, omnes infantes; in quinto, omnes laici; in sexto, omnes viduae; in septimo, omnes conjugatae. Is etiam sanctus Gregorius Augustinum, Melitum et Joannem cum aliis pluribus misit in Britanniam, ut Anglorum gentem ad fidem converterent Christi. Quam gentem praefatorum labore virorum Deo lucrifecit. Porro Mauritius Augustus dum esset vir Deum timens, malebat in hoc saeculo facinorum suorum corporali supplicio vindictam persolvere, quam tormentis gehennalibus cruciari: quod cum jugiter in suis orationibus Dominum precaretur meruit exaudiri. Quadam itaque nocte cum in stratu suo quiesceret, vidit per somnum ante aeneam se astare Salvatoris effigiem, quae erat ante palatii portam, ex qua emissa est vox ad eum dicens: Date Mauritium, et tenentes quidam judiciarii ministri exhibuerunt ei. Tunc ait ad eum Salvatoris imago: Ubi vis reddam tibi mala quae meruisti? hic an in futuro saeculo? Et ille: O amator hominum, Domine, hic potius quam in illo. Tunc jussit divina vox tradi illum, et Constantiam ejus uxorem, et omnem eorum cognationem Phocae militi. Expergefactus vero misit ad accersendum Philippicum generum suum. Cui sibi assistenti dixit Mauritius: Scis inter agmina nostra aliquem militem, nomine Phocam? Cui ille: Scio unum. Et imperator: Cujus est qualitatis? Qui ait: Juvenis, tumens, et temerarius. Tunc referens Philippico Augustus somnium suum glorificabat magnifice Deum pro hujusmodi revelatione. Post haec autem Mauritius Augustus, in hostili terra positus, cum milites suos ferro et rapinis abstinere compelleret, nec tamen eis consueta stipendia largiretur, Phocam rogare coeperunt, ut imperii regnum super eos acciperet. Quibus saepe nominatus Phocas obediens, regalem purpuram sumpsit. Quod audiens Mauritius animo dissolutus, rebus adversum se fluctuantibus cessit, et in quamdam silvam mari contiguam fugit; in qua cum uxore et quinque filiis jussu Phocae Caesaris interemptus est.
 
 ### CAP. VIII. De Phoca.
 
 
-[0269C] {#pl.177.0269c}
+[269C] {#pl.177.269c}
 CAP. VIII. De Phoca.
 Phocas ergo propria temeritate Romanum invadens imperium imperavit annis octo. Hic ut factus est imperator Leuntiam uxorem suam coronavit Augustam. Imperii denique hujus anno secundo venerabilis papa Gregorius ex hac luce migravit. Cujus in locum ad apostolatus officium Sabinus est ordinatus, et Sabino subrogatus est Bonifacius tertius, et Bonifacio tertio Bonifacius quartus. Quo rogante statuit 48 memoratus Augustus sedem Romanae et apostolicae Ecclesiae caput esse omnium Ecclesiarum. Nam antea Ecclesia Constantinopolitana primam se omnium scribebat Ecclesiarum. Impetravit quoque ipse papa Bonifacius a praefato principe dari Ecclesiae Christi templum Romae, quod ab antiquis Pantheon vocabatur. Porro Phocas cum crudeliter in suos desaeviret domesticos, Heraclii Africae patricii jussu peremptus est, qui post hujus necem sibi rempublicam vindicavit.
 
 ### CAP. IX. De Hiraclio.
 
 
-[0269D] {#pl.177.0269d}
+[269D] {#pl.177.269d}
 CAP. IX. De Hiraclio.
 Heraclius igitur Romanum assecutus imperium anno Incarnationis Dominicae 615, imperavit annis triginta. Hic invenit valde dissolutam rempublicam, et attritam. Siquidem Europam vehementer Avares vastaverant. Hujus etiam diebus rex Persarum Cosdroes cepit Damascum, et vastavit Jerosolymam, et venerabilia loca, quae erant in ea, conflagravit, et populorum copias captivavit una cum patriarcha ejusdem urbis Zacharia, et pretiosum Christi crucis lignum secum in Persidem asportavit. Igitur Heraclius praetores Cosdroae Sarabbagam et Sabasam, Sain et Razatem superavit, et multas cepit munitiones. Denique Cosdroes ab eo captus est, et in carcerem missus, ubi et mortuus est. His itaque transactis Heraclius Byzantium est reversus, habens secum sanctum Dominicae crucis lignum. Deinde larga militibus praemia donavit et paululum recreatus revexit Jerosolymam lignum sanctae crucis; plurimas Deo pro tantis triumphis referens gratias. Verum per idem tempus Cyrus Alexandrinus episcopus, et Sergius Constantinopoleos patriarcha Monothelitarum haeresim praedicabant. A quibus depravatus Heraclius Augustus aberravit a catholica fide. Unde divino judicio Agareni, qui et Sarraceni dicuntur, Hummaro duce imperium ejus coeperunt lacerare. Hac praeterea tempestate Sarraceni, qui et Turci dicuntur, Mahumet pseudopropheta ducatum eis praebente, a suis sedibus exierunt, Heracliique imperium devastare coeperunt. Porro Mahumet iste Sarracenorum et Arabum princeps, et pseudopropheta fuit de genere Ismael filii Abrahae. Heraclius denique Augustus imperii sui anno tricesimo primo defunctus est. Imperavitque post ejus decessum Heraclius Constantinus filius ejus mensibus quatuor. Quibus vix expletis veneno sublatus est propinato a noverca sua Martina. Sicque eo defuncto imperavit Heraclonas frater ejus pro eo cum matre sua Martina.
 
 ### CAP. X. De Heraclona.
 
 
-[0270C] {#pl.177.0270c}
+[270C] {#pl.177.270c}
 CAP. X. De Heraclona.
 Heraclonas igitur Heraclii filius imperavit cum matre sua Martina mensibus sex. Imperii hujus tempore Machinas Arabum admiraldus missus ab Hummaro cepit Caesarem Palaestinae, et occidit in ea septem millia hominum. Et eodem anno repulit senatus Heraclonam cum matre sua Martina, et lingua Martinae rescisa, et Heraclonae naso resciso provexit ad imperium Constantem filium Heraclii Constantini, nepotem Heraclii.
 
@@ -1074,81 +1073,81 @@ Constans igitur Heraclii Constantini filius, nepos Heraclii Augusti, apud Byzant
 ### CAP. XII. De Constantino Constantis filio.
 
 
-[0271B] {#pl.177.0271b}
+[271B] {#pl.177.271b}
 CAP. XII. De Constantino Constantis filio.
 Constantinus igitur Constantis filius post patris interitum, ejus obtinens imperium anno Incarnationis Christi 680, imperavit annis sexdecim. Hic fuit vir fide catholicus, modestus. Sapienti quoque usus consilio, cum Arabibus qui Damascum inhabitabant, et cum Bulgaribus pacem firmissimam fixit; restauravit etiam ecclesias, quae fuerant dirutae a temporibus Heraclii proavi sui. Insurrexit praeterea contra Monothelitas, satagens eorum opiniones subvertere, qui unam tantum in Domino nostro Jesu Christo naturam esse opinabantur ac praedicabant. Mortuo denique apud urbem regiam Constantino orthodoxo Augusto, filius ejus Justinianus imperii moderamina gubernanda haereditario jure suscepit.
 
 ### CAP. XIII. De Justiniano.
 
 
-[0271C] {#pl.177.0271c}
+[271C] {#pl.177.271c}
 CAP. XIII. De Justiniano.
 Justinianus itaque patri suo succedens in regno, anno Incarnationis divinae 696, imperavit annis decem. Hic cum esset quasi annorum sexdecim puerili usus temeritate, pacem quam pater ejus cum Abimelech Arabum principe fixerat, solvit, pacem cum Bulgaribus perturbans et ea quae a patre suo ordinabiliter fuerant facta. Renovavit etiam Marcianitarum exercitum, quo imperium suum ab impetu Arabum tuebatur. Quibus repressis, pace et quiete potitus est Arabum principatus usque in praesentem diem. Et ex tunc liberius barbari Romaniam depopulaverunt. Porro posthaec Justinianus contra Sclavos perrexit, et multos ex eis prostravit. Sed dum inde reverteretur praepeditus a Bulgaribus in arcto clausurae cum proprii populi caede et vulneratione vix praevaluit remeare. Sustinuit praeterea Stephanum Persam, sacellarium suum, virum crudelem, ac pessimum, qui plures reipublicae principes graviter affligebat. Quique matrem ipsius Augusti Anastasiam absente eo praesumpsit more pueri flagellare. Quae res maxime fecit exosum cunctis principibus, et domesticis suis. Insurrexit ergo adversum eum Leontius patritius, conspirante secum Gallinico patriacha, et carceribus reseratis, solutisque multis retrusis, qui sex vel octo annis in vinculis detenti fuerant, quorum plures milites erant cum eis, exivit in forum, moxque Justinianum naribus amputatis ad Cersonam exsilio relegavit; deinde praefatorum armis munitus virorum, augustalem arripuit dignitatem.
 
 ### CAP. XIV. De Leontio imperatore.
 
 
-[0272A] {#pl.177.0272a}
+[272A] {#pl.177.272a}
 CAP. XIV. De Leontio imperatore.
 Leontius igitur, anno Incarnationis Domini 700 imperium sumens, imperavit annis tribus. Imperii hujus anno tertio Arabes Africam debellabant. Contra quos direxit Joannem patritium cum stolo copioso. Qui cum Carthaginem pervenisset, Arabes in fugam convertit, et ibidem hiemavit. Demum ad imperatorem regressus est, volens ab eo deposcere stolum majorem. Sed exercitus, qui in Africa remanserat, absente Joanne patricio, elegit quemdam Absimarum, quem et nominavit Tiberium, et creavit imperatorem. Absimarus autem, sumpto stolo qui secum erat, navigavit ad urbem, et sine mora introivit in eam per murum Blachernarum, et apprehendens Leontium exsilio relegavit.
 
 ### CAP. XV. De Absimaro seu Tiberio.
 
 
-[0272B] {#pl.177.0272b}
+[272B] {#pl.177.272b}
 CAP. XV. De Absimaro seu Tiberio.
 Absimarus igitur qui et Tiberius nominatur, imperavit annis circiter septem. Iste Philippicum filium Nicephori in exsilium relegavit, qui asserebat in somnis se vidisse quod caput suum obumbraretur ab aquila, eo quod somnium hujusmodi ipsum regem futurum designare videbatur. Porro imperante Absimaro Justinianus degens in Cersona coepit manifeste populo, quod esset iterum suum accepturus imperium, praedicare. Qua de re loci incolae Augusti zelo permoti, propter hujusmodi opinionem parabant eum quasi regis insidiatorem interficere, vel comprehensum ad eum dirigere. Sed cum hoc idem Justinianus sensisset, fugit; et Turcorum chagano se praesentavit. Chaganus autem illum cum honore suscepit, et tradidit ei uxorem germanam suam. Indeque navigavit ad Terebellum Bulgariae regem, qui et ipse ei auxilium tulit, et suo imperio restituit.
 
 ### CAP. XVI. Item de Justiniano restituto, et ejus saevitia.
 
 
-[0272D] {#pl.177.0272d}
+[272D] {#pl.177.272d}
 CAP. XVI. Item de Justiniano restituto, et ejus saevitia.
 Justinianus autem imperavit secundo annis sex. Qui ut imperium recepit, omnes qui eum ante expulerant interfecit; et Absimarum, in circum deductum et multis injuriis fatigatum, jugulari praecepit. Sed et Gallinicum patriarcham erutis oculis Romam destinavit, et Pyrrhum abbatem in locum ejus prorexit. Innumerabilem denique civium multitudinem interfecit. Statuitque Cersonam ubi exsulans degerat subvertere, et colligens omnes naves quas habere potuit, dromones, scilicet trieres, scaphas, chimaeras, et linthres usque ad Chelandriam eas destinavit, praecipiens omnes ibidem habitantes interfici a minimo usque ad maximum. Quo cum pervenissent Mauritius patricius, et Elias spatarius secundum imperatoris jussionem omnes interfecerent, exceptis infantibus. Tuduinum civitatis principem cum aliis quadraginta principibus ad imperatorem miserunt, et alios septem ejusdem civitatis primores igni in ligneis verubus applicantes assaverunt. Deinde Justinianus misit alium stolum mense Octobri, praecipiens ut omnes pueri, qui reservati fuerant, morti traderentur. Sed ille stolus pene totus in pelago est demersus, et perierunt ibi hominum millia septuaginta tria. Quibus agnitis Justinianus furens adhuc magna crudelitate misit iterum alium stolum, jubens arari, et ad pavimentum illidi totam civitatem. Quod audientes homines illius provinciae assumpserunt Philippicum, qui illic exsulabat, et imperatorem creaverunt. Deinde Philippicus Constantinopolim veniens Justinianum Augustum, et Tiberium filium ejus pariter interfecit.
 
 ### CAP. XVII. De Philippico Bardavio.
 
 
-[0273B] {#pl.177.0273b}
+[273B] {#pl.177.273b}
 CAP. XVII. De Philippico Bardavio.
 Philippicus igitur qui et Bardavius nominatur, creatus apud Cersonam imperator anno divinae Incarnationis 722 imperavit anno uno et dimidiato. Iste cum esset haereticus Cyrum Constantinopolitanum episcopum exsilio relegavit, et posuit in eamdem sedem quemdam sui sensus pseudoepiscopum, nomine Joannem monachum. Ipse etiam Philippicus Romam Constantino papae pravi dogmatis litteras destinavit, quas vir sanctus consilio Romani populi respuit, et praecepit ne ejus nomen in chartis poneretur, aut percussura solidorum ejus reciperetur, aut ad missarum solemnia recitaretur. Et cum imperasset Philippicus uno anno, et dimidio anni, insurrexit contra eum Anastasius, qui et illum oculis privavit, et ab imperiali dignitate deposito sibi ejus vindicavit imperium. Apud Italiam vero Ariperto mortuo regnavit Luitprandus filius ejus.
 
 ### CAP. XVIII. De Anastasio Arthemio.
 
 
-[0273C] {#pl.177.0273c}
+[273C] {#pl.177.273c}
 CAP. XVIII. De Anastasio Arthemio.
 Anastasius igitur qui et Arthemius dictus est, imperavit annis tribus et sex mensibus. Iste cum esset vir catholicus litteras Constantino papae per Scholasticum patricium exarchum Italiae destinavit, quibus se fautorem catholicae fidei, et sancti sexti concilii praedicatorem esse declaravit. Post haec autem classem in Alexandriam contra Sarracenos direxit. Omnis exercitus ad aliud versus consilium ab itinere medio ad Constantinopolitanam urbem regressus Theodosium orthodoxum virum inquirens imperatorem elegit, et coactum imperiali solio sublimavit. Theodosius vero Anastasium apud urbem Nicaeam gravi praelio superavit, eumque postmodum presbyterum fieri jussit.
 
 ### CAP. XIX. De Theodosio.
 
 
-[0273D] {#pl.177.0273d}
+[273D] {#pl.177.273d}
 CAP. XIX. De Theodosio.
 Theodosius igitur Anastasio defuncto imperavit anno uno. Quo finito, adversus eum insurrexit Leo quidam vir potentissimus, qui eum quidem ab imperiali vertice deposuit, sed indemnatum abire permisit. Ipse vero, postmodum clericus factus, residuum vitae transegit in pace.
 
 ### CAP. XX De Leone.
 
 
-[0274A] {#pl.177.0274a}
+[274A] {#pl.177.274a}
 CAP. XX De Leone.
 Leo igitur anno Incarnationis Domini nostri Jesu Christi 727, Romano potitus imperio imperavit annis XXIV. Hujus in diebus gens Sarracenorum Constantinopolim hostiliter circumdedit fere per triennium. Sed civibus multa precum instantia Deum deprecantibus, tandem fugam gens inefficax arripuit, et postmodum dum per altum mare navigaret, subitanea tempestate submersa periit. Porro Leo Augustus anno imperii sui octavo omnes sanctas imagines destrui praecepit. Maximo enim odio illas abominabatur, et omnes virtutiferas sanctorum reliquias. Post haec rex Italiae Luitprandus audiens quod Sarraceni, depopulata Sardinia, loca illa foedassent, ubi ossa beati Augustini Hipponensium episcopi requiescebant, quae propter vastationem barbarorum olim eo translata, et honorifice tumulata erant, misit illuc, et dato pretio accepit, et transtulit ea Ticinum ibique in monasterio, quod Cella Aurea vocatur, recondidit. Postea Constantinopoli factus est terraemotus magnus, et corruerunt ecclesiae multae, et exstinctus est populus multus. Eodem anno mortuus est Leo imperator, animae simul et corporis morte; et fit imperii ejus, et impietatis pariter successor Constantinus filius ejus, cum esset annus a conditione mundi secundum Romanos sexies millesimus ducentesimus quadragesimus, sed secundum computationem Aegyptiorum et Alexandrinorum sexies millesimus ducentesimus et tricesimus secundus.
 
 ### CAP. XXI. De Constantino impio.
 
 
-[0274C] {#pl.177.0274c}
+[274C] {#pl.177.274c}
 CAP. XXI. De Constantino impio.
 Constantinus igitur, persecutor legum a patribus traditarum, imperium sumens, imperavit annis XXXIV, mensibusque II et diebus XXVI. Hic omni vitae suae tempore magicis maleficiis et cruentis sacrificiis, et luxuriis semper operam dedit, et multi clerici, ac monachi, et religiosi laici sub eo propter rectam periclitati sunt fidem, habebat etiam sibi consentientem in omnibus propter amorem terreni principatus Anastasium Constantinopoleos falsi nominis patriarcham, unde divinitus indignatio venit in cives ejusdem urbis, admonens impium imperatorem, ut se cohiberet ab insania, qua flagrabat. Sed ille ut Pharao quondam inemendatus permansit. Venit quippe pestilens mors incipiens a Sicilia et Calabria in regiam urbem, et ita eam devastavit, ut et in ipsa plures domus integrae clauderentur, eo quod non esset qui eas inhabitaret, ferebantur etiam in plaustris ad sepeliendum cadavera mortuorum. Per idem tempus et stellae de coelo cadentes apparuerunt, ita ut omnes id videntes finem saeculi instare putarent. Interea Constantinus nefandissimus imperator contra Bulgares pergens horribilem infirmitatem incurrit, qua et defunctus est, non minus quam Diocletianus sanguine martyrum plenus. Cui successit Leo quartus filius ejus.
 
 ### CAP. XXII. De Leone.
 
 
-[0274D] {#pl.177.0274d}
+[274D] {#pl.177.274d}
 CAP. XXII. De Leone.
 
 
-[0275A] {#pl.177.0275a}
+[275A] {#pl.177.275a}
 Leo igitur anno Nativitatis Christi 780 potitus imperio, imperavit annos quinque. Cui successit Constantinus vir christianissimus filius ejus.
 
 ### CAP. XXIII. De Constantino imperatore et Irene matre ejus.
@@ -1158,93 +1157,93 @@ Constantinus igitur cum matre sua Irene Romanum sortitus imperium anno Incarnati
 ### LIBER DECIMUS. Tractat de gente et regibus Francorum ab origine Francorum usque ad Carolum magnum; et post a Carolo Magno usque ad Caroli Simplicis successores; continet capitula decem.
 
 
-[0276C] {#pl.177.0276c}
+[276C] {#pl.177.276c}
 LIBER DECIMUS. Tractat de gente et regibus Francorum ab origine Francorum usque ad Carolum magnum; et post a Carolo Magno usque ad Caroli Simplicis successores; continet capitula decem.
 
 ### CAP. I. De origine Francorum.
 
 
-[0275] {#pl.177.0275}
+[275] {#pl.177.275}
 CAP. I. De origine Francorum.
 
 
-[0275C] {#pl.177.0275c}
+[275C] {#pl.177.275c}
 Franci ab origine Trojani, post eversionem Trojae, Priamo quodam duce inde regressi juxta Thraciam super Danubii ripas consederunt, aedificantesque ibi civitatem vocaverunt eam Sicambriam, manseruntque ibidem usque ad tempora Valentiniani imperatoris, a quo sunt inde expulsi, eo quod tributa Romanis juxta morem caeterarum gentium solvere recusarent. Egressi inde Marcomiro, Sunnone, et Gennebaldo ducibus venerunt et habitaverunt circa ripam Rheni in confinio Germaniae et Alemaniae. Quos cum Valentinianus multis postmodum praeliis attentasset, nec vincere potuisset, proprio eos nomine Francos quasi furnicos, id est feroces appellavit. Ab illo tempore in tantum virtus Francorum excrevit, ut totam tandem Germaniam et Galliam usque ad juga Pyrenaei et ultra subjugarent. Alii Francos a quodam Francione appellatos volunt. Dicunt namque quod post excidium Trojae multitudo magna inde fugiens, ac deinde in duos populos se dividens, altera pars Francionem quemdam supra se regem constituerit, altera Turcum [Teucrum] nomine secuta fuerit, atque ex eo duos populos sumpto nomine Francos et Turcos [Teucros] usque hodie vocari.
 
 ### CAP. II. De gente Francorum, et de regibus eorum.
 
 
-[0276D] {#pl.177.0276d}
+[276D] {#pl.177.276d}
 CAP. II. De gente Francorum, et de regibus eorum.
 Francorum itaque gens Marcomire mortuo Pharamundum sibi regem constituit. Pharamundo deinde Clodio successit, qui Cameracum cepit, et inde Romanos ejiciens, usque ad Somonam fluvium dilatavit limitem suae dominationis. Post Clodionem regnavit Meroveus, a quo Merovungi vocabantur, qui nunc Franci dicuntur. Post Meroveum regnavit Childericus, et post Childericum Clodoveus. Porro Clodoveus Clotildem, christianissimam puellam et valde speciosam Childerici quondam Burgundiae ducis filiam, duxit uxorem.
 
 ### CAP. III. De Clodoveo rege.
 
 
-[0277A] {#pl.177.0277a}
+[277A] {#pl.177.277a}
 CAP. III. De Clodoveo rege.
 Interim vero coepit regnum dilatari Francorum, et praefatus rex Clodoveus Childerici filius a beato Remigio Remorum archiepiscopo tali occasione voluit baptizari. Dum quadam die contra Alemannos confligeret, et ejus graviter caederetur exercitus, clevatis oculis in coelum dixit: O Domine Jesu Christe, quem Clotildis uxor mea colit et adorat, tuam opem devotus efflagito, et si mihi victoriam dederis in hoc certamine, spondeo tibi, quod deinceps credam in te, et baptizabor in nomine tuo. Quod cum dixisset Alemanni in fugam acti sunt, et rex Clodoveus cum triumpho remeavit ad propria. Tunc accersito sancto Remigio episcopo, quae Deo voverat fideliter adimplevit, et baptizatus est cum gente sua, regni sui anno decimo quinto. Porro Clodoveus, amplificare cupiens regnum suum, invasit Aquitaniae regnum, quod rex Alaricus obtinebat. Et cum transisset Ligeris alveum, Turonos ad Sancti Martini basilicam divertit. Quam cum intraret, insonuit in choro vox psallentium dicens: Praecinxisti me, Domine, virtute (Psal. XVII) , etc. Qua voce audita laetior effectus, et Deo gratias agens inceptum tenuit iter. Et cum fluvium, cui Vigenna nomen est, transire vellet, et vadum non inveniret, eo quod auctus fluvius exundasset, cerva subito per eumdem fluvium transiens vadum ei ostendit. Deinde Alarico occurrit decimo milliario ab urbe Pictavensi, ubi ambo congressi invicem pugnaverunt. Sed tandem Alaricus ibidem confossus occiditur, et ejus exercitus huc illucque dispergitur. Qua patrata victoria in illo anno Clodoveus Burdegalis hiemavit, sed recedente hiemali rigore, et succedente vernali tempore Tolosam caput regni Gothorum petiit, et expugnavit; et inde thesauros Alarici auferens ad Engolismum properavit. In cujus adventu murus urbis divino nutu sponte corruit, et advenienti regi patens iter praebuit. Inde Turonicam pervenit ad urbem, ubi dum fessum recrearet exercitum, suscepit litteras Anastasii imperatoris, quibus illum designabat Romanae reipublicae consulem, et Augustum. Quod gratanter suscipiens, statim consulari trabea indutus, ab illa die consul simul et Augustus meruit appellari. Et inde Parisios revertens, pro tantis honoribus et beneficiis a Deo sibi collatis regalem ibidem ecclesiam aedificavit, quam sanctis apostolis Petro et Paulo consecrari praecepit. Postea vero industria filii sui Theoderici Lemovicenses, Rutenos, Cadurcos, Avernos, necnon et reliquas Aquitaniae gentes seu provincias a Rhodano fluvio usque ad Ligeris alveum, et item a Pyrenaeis montibus usque ad Oceanum totum, videlicet Alarici regnum, suo copulavit regno. Almaricus quoque Alarici filius ei cessit invitus, et ab Aquitania in Hispaniam migravit. Igitur Gothis Arianis ab Aquitania pulsis, Franci catholici ipsam melioris regula religionis et fidei continuo repleverunt. His rex Clodoveus, Deo favente, patratis, et longe lateque Francorum regno dilatato, obiit anno regni sui tricesimo, aetatis vero suae quadragesimo quinto, relinquens quatuor filios regni sui haeredes. Qui patri succedentes regnum Francorum inter se diviserunt. Et Theodericus quidem sedem regni sui sortitus est Metis, Clodomirus Aurelianis, Clotarius Suessione, Childebertus vero Parisiis.
 
 ### CAP. IV. De filiis Clodovei.
 
 
-[0278A] {#pl.177.0278a}
+[278A] {#pl.177.278a}
 CAP. IV. De filiis Clodovei.
 Tres itaque Clodovei filii, Clodomirus, Childebertus atque Clotarius, sibi invicem foederati, et regni sui fines dilatare cupientes, Burgundiae regnum ingrediuntur, et Sigismundum fratremque ejus Gotmarum praelio aggressi sunt. Statimque in ipso primo belli impetu Sigismundus a Clodomiro capitur, et Aurelianos perducitur, ibique perimitur, et in puteum projicitur. Non multo tamen post inde elevatur, et in monasterium, quod in loco Aguino sancto construxerat Mauritio, sociisque ejus honorifice sepelitur. Demum quoque non multis diebus transactis supra nominati fratres Burgundiam repetentes Gotmarum Sigismundi fratrem iterum adoriuntur. Sed in illa expeditione Clodomirus interficitur. Successerunt que ei tres filii ejus Guntrannus, Gerbaldus, et Clodoaldus. Reliqui vero Childebertus atque Clotarius Gotmarum apud Augustodunum obsidentes interfecerunt, et totam Burgundiam in suam potestatem redegerunt. Theodericus autem memorati Clodovei filius major cum fratre suo Clotario, et filio Theoberto Thuringorum fines ingreditur, et fugato Hermenfrido, regnum ejus in suam redegit potestatem. Clotarius vero inde rediens Radegundem Bertarii regis filiam, Hermenfridi neptem, secum abduxit, et eam sibi legitimo matrimonio copulavit. Sed illa post tempus modicum relicto maritali toro intra Pictavensem urbem vestem suscepit religiosam, in qua perseverans, cursum vitae laudabiliter consummavit. Porro memorati Theoderici filius, nomine Theodebertus, cum bellator strenuissimus esset, adhuc patre superstite Italiam penetravit, et eam ab Alpibus usque ad maritimorum confinia locorum sibi tributariam fecit. Et dum inde rediret, ducem exercitus sui nomine Bucellenum, ad pervadendam Siciliam et reliqua Italiae loca, quae non adierat, dereliquit. Sed et iterum memorati fratres, Childebertus ac Clotarius, a Gallia prodeuntes. Hispaniam intraverunt; quam graviter devastantes magnam auri copiam cum stola sancti martyris Vincentii inde secum detulerunt. Verum Theoderico successerunt Theodebertus et Theobaldus. Tandemque monarchia ad Clotarium revertitur. Qui postquam sexaginta annis Suessionis regnaverat, defunctus est, relinquens quatuor filios sibi successores, Chilpericum Suessionis, Carebertum Parisiorum, Guntrannum Aurelianis, Sigisbertum Metis.
 
 ### CAP. V. De filiis Clotarii, et quibusdam aliis regibus.
 
 
-[0278D] {#pl.177.0278d}
+[278D] {#pl.177.278d}
 CAP. V. De filiis Clotarii, et quibusdam aliis regibus.
 Sigisbertus autem uxorem accepit Brunchildem [Brunechildem] Lemingildi Hispaniae regis filiam. Chilpericus vero frater ejus, cum esset lascivus et vanus, multas habuit uxores. Inter quas habuit Fredelgundem satis quidem speciosam, sed pessimis artibus opulentam, quae memoratum Chilpericum suis voluptatibus tenebat astrictum. Haec cum Landrico comite palatii solebat misceri. Quod Chilpericus tandem persensit. At illa ubi sibi periculum imminere sensit, usa calliditate feminea, crimen majori crimine parat obtegere, et redeunti a venatu suo marito struit insidias. Nam equo descendens Chilpericus, dum a propriis satellitibus excipitur, duobus cultris transfossus occiditur. Successit tamen ei filius ejus Clotarius. Ante haec praefatus rex Sigisbertus Clotarii regis Francorum filius est occisus. Cujus regnum Childebertus filius ejus cum matre Brunechilde regendum suscepit. Et non multo post Guntrannus Chilperici germanus defunctus est. Qui regnum suum reliquit nepoti suo modo dicto Childeberto. Childebertus quoque cum viginti tres annis regnasset in Austrasia, et quatuor in Burgundia, decessit duos sibi relinquens haeredes filios. Quorum unus, cui nomen Theobertus erat, regnum Austrasiorum regebat, et Theodericus regnum Guntranni gubernabat. Verum Theoberto et Theoderico varia sorte defunctis, Clotarius regnum Francorum obtinuit. Clotarius vero Brunechildem reginam equo indomito alligatam judicantibus Francis pro diversis pravitatibus suis dirumpi praecepit. Porro Clotario Dagobertus successit. Qui cum se ad mortem urgeri conspiceret, concessit regnum Austrasiae filio suo Sigisberto, regnum vero Neustriae Clodoveo. Inter Rhenum et Mosam est Austrasia; inter Mosam et Ligerem Neustria, quasi nova Austrasia, quae nunc Franconia et Francia appellatur. Post haec Clodoveus deficiens duos filios suos sibi reliquit successores, Clotarium in Neustria, Childericum in Austrasia. Quorum Clotarius post annos tres assumpti principatus regnum cum vita perdidit. Quo vita privato successit ei frater ejus Theodericus. Verum hunc post modicum tempus Franci de regno depellunt, et Ebroinum regiae aulae praepositum Luponio monasterio intrudunt, cum ejus nequitias ultra tolerare nequirent, deinde assumentes Theoderici fratrem Childericum sibi statuerunt regem; sed non multo post Childericus interficitur, et Theodericus in regnum revocatur. Quod audiens Ebroinus, monachali qua induebatur veste deposita, e monasterio egreditur, et undique circa se viribus aggregatis, iterum major regiae domus efficitur, et contra viros qui aulae praefuerunt regiae Childerici regis temporibus, et maxime contra Leodogarium Heduensem episcopum saeviens illum comprehendit, et post multa tormentorum genera decollari praecepit. Defuncto vero Ebroino Pippinus filius Anchesigilli dominari sub regibus coepit in Austrasia. Qui ex uxore Pletrude duos filios habuit Drogum et Grimoaldum. Sed ex concubina genuit Carolum Tuditem. Porro Theoderico successit Clodoveus filius ejus, et Clodoveo Childebertus, et Childeberto Dagobertus filius ejus. Hac denique tempestate coeperunt reges Francorum a solito vigore deficere, et regni negotia per majores aulae regiae administrare, id est per dapiferum, comestabulum, et camerarium. Post haec mortuus est Pippinus, et successit ei Carolus Tudites filius ejus. Qui Tudites a majoribus fabrorum malleis, quibus tundi et extenuari massa solet, appellabatur. Qui major aulae regiae factus sub Dagoberto minore satis strenue cum Sarracenis pugnavit. Nam praecedenti tempore Sarraceni ex Africa transfretantes in Hispaniam, eam subjugaverunt; indeque Dagoberti temporibus cum uxoribus et pueris erumpentes, Aquitaniam Galliae provinciam invaserunt, et usque ad Septimaniae et Viennensis provinciae fines, quaeque depopulantes pervenerunt. Sed hos Carolus Tudites duobus magnis praeliis, uno in Aquitania, et altero juxta Narbonem ita devicit, ut in Hispaniam eos redire compelleret. In quo bello trecenta Sarracenorum millia interfecit. Iste est Carolus Tudites, qui propter assiduitatem bellorum res ecclesiasticas laicis tradidit, pugnavit etiam contra Saxones et Bavaros [Bavarios], quos cum magna difficultate superavit. Pugnavit et cum Heudone Aquitanorum duce, et Ranfredum comitem regalis palatii e palatio expulit. Sed unam ei tantum civitatem, hoc est Andegavensem concessit. Porro Dagoberto regi Francorum successit Theodoricus filius ejus. Carolus quoque Tutides defunctus est. Et obtinuerunt principatum ejus filii ejus, Carolus Magnus atque Pippinus. Praefato denique Dagoberto decedente regnavit pro eo Theodoricus filius ejus; et Theodorico successit Childericus, quem et Hildericum vocant. De quo cum esset vir inutilis ac remissus, Pippinus major aulae regiae studuit per legatos Zachariam Romanum antistitem interrogare dicens, an ille deberet esse rex Franciae, qui, otio deditus, solo nomine regio contentus erat. Cui pontifex remandavit illum debere appellari regem qui bene regeret rempublicam. Qua responsione Franci animati Hilderico in monasterium detruso, et monachali tunica palliato, Pippinum sibi regem constituerunt. Mortuo proinde Pippino anno regni sui decimo quinto, Carolus et Carolomannus filii ejus regnum obtinuerunt. Quorum Carolus in Noviomensi urbe suscepit regiam coronam, et frater ejus Carolomannus Suessione. Sed Carolomannus, transacto biennio quo sublimatus est in regnum, vita decessit. Et uxor ejus, et filii ejus ad Desiderium Longobardorum regem nulla vi compulsi fugerunt. Sicque totius regni Francorum monarchiam Carolus solus obtinuit.
 
 ### CAP. VI. De regno Caroli Magni.
 
 
-[0280D] {#pl.177.0280d}
+[280D] {#pl.177.280d}
 CAP. VI. De regno Caroli Magni.
 Carolus primo regni sui anno Aquitaniam ingressus ducem Hunoldum, qui post Waifarii mortem eam provinciam sibi retinere parabat, aggressus est; quem etiam Vasconiam petere compulit. Sed Carolus Vascorum duci Lupo mandavit ut perfugam reddat, et nisi hoc mature faciat bello se eum expetiturum. Lupus vero, saniori usus consilio, non solum Hunoldum reddidit, verum etiam seipsum cum provincia, cui praeerat, ejus potestati promisit. Porro dum ad Carolum sicut dictum est Francorum ex integro pervenisset regnum, legatus Romanae Ecclesiae nomine Petrus, ab Adriano pontifice missus ad eumdem gloriosum regem Carolum venit, postulans ab eo auxilium contra Longobardorum regem Desiderium, qui more patris sui Astulphi Romanam inquietavit Ecclesiam. Cui Carolus obediens bellum contra Desiderium magna virium copia praeparavit, et per montem Cenisium Italiam intravit, et forti robore Ticinum nunc Papiam Italiae civitatem circumdedit, ubi Desiderium regem cepit, et in exsilium misit. Praeterea filium Desiderii Adalgisum a regno patrio effugavit, et subactae Italiae fil ium suum Pipinum regem constituit. Quo in Italia composito negotio Saxonicum bellum arripuit. Saxones autem ita sunt virtute ejus perdomiti et emolliti, ut decem millia hominum ex eis cum uxoribus et parvulis sublata transtulerit, et per Galliam et Germaniam multimoda divisione distribuerit. Talique tandem conditione bellum constat esse finitum, ut, abjecto daemonum cultu, Christianae fidei sacramenta susciperent, et Francis uniti unus cum eis populus efficerentur. Interim tamen dum hoc bellum gereretur, dispositis per loca congrua praesidiis, Hispaniam est ingressus. Saltuque Pyrenaei montis superato, et omnibus, quae adierat, oppidis atque castellis in deditionem susceptis, reversus est. Sed dum inde rediret in ipso Pyrenaei jugo Vasconum perfidiam est expertus. Nam cum agmine longo ut loci et angustiarum sitis exigebat porrectus iret exercitus, Vascones in sinu montis insidiis collocatis, extremam partem agminis invaserunt, et in subjectam vallem dejecerunt.
 
 
-[0281C] {#pl.177.0281c}
+[281C] {#pl.177.281c}
 Consertoque cum eis praelio, omnes quos invenerunt interfecerunt. In quo praelio Eggibardus, regiae mensae praepositus, Anselmus comes palatii, et Rolandus praefectus limitis Britannici cum aliis compluribus interfecti sunt. Ex quibus Rolandus Blavis castello deportatus et sepultus. His quoque diebus magnus rex Francorum Carolus ab Hispania reversus reperit conjugem Hildegardam geminam edisse prolem. Post haec Carolus subjugatis Narbonensibus in Franciam regressus est, et non post multum temporis ad Capuam Campaniae urbem per Italiam perrexit, et inde rediens Beneventanis bellum indixit. Verum dux Provinciae, Aragisus nomine, ferocitatem regis ferre non praevalens, filios suos, Romoaldum et Grimoaldum, obsides ei pro conservanda fidelitate transmisit. Et iterum post haec Carolus Magnus ad Galliam reversus. Bajoaricum denique bellum est exortum, et celeriter consummatum. Sed et Suaevis bellum est illatum, Dani vero Suaevis erant confoederati. Sed hos omnes una tantum expeditione edomuit Carolus. Hunnos quoque et Avares bello aggressus est. Quod bellum intra octavum, ex quo coeptum fuerat, annum feliciter consummatum est. Totam praeterea Frisiam atque Britanniam suo dominatui subjugavit.
 
 ### CAP. VII. Quomodo Carolus Magnus factus est imperator.
 
 
-[0282A] {#pl.177.0282a}
+[282A] {#pl.177.282a}
 CAP. VII. Quomodo Carolus Magnus factus est imperator.
 Romae denique Adriano papae subrogatus est Leo. Praefati vero Adriani papae cognati Romae commoventes populum contra Leonem papam tenuerunt, et excaecaverunt eum; non tamen lumen ejus penitus exstinguere potuerunt. At ille confugit ad Carolum regem Francorum, qui ultus est eum, et restituit in sedem suam. Leo vero coronavit eum in templo Sancti Petri imperatorem, circumdans eum imperatoria veste. Tuncque ipsi acclamatum est ab omni populo Romanorum: Carolo Augusto a Deo coronato, magno, pacifico imperatori vita et victoria.
 
 ### CAP. VIII. De imperio Caroli Magni.
 
 
-[0282B] {#pl.177.0282b}
+[282B] {#pl.177.282b}
 CAP. VIII. De imperio Caroli Magni.
 Carolus igitur Magnus ex rege Francorum factus imperator Romanorum, anno Incarnationis Dominicae septingentesimo octogesimo quarto, imperavit annis circiter quadraginta septem. Hic suscepta sicut superius dictum est et ordinata republica inchoavit opera plurima ad imperii dignitatem, inter quae videntur esse praecipua, basilica Sanctae Mariae Aquisgrani, et pons apud Maguntiacum in Rheno quingentorum passuum longitudinis. Praecipue aedes sacras in toto regno suo ubicunque collapsas reperit, pontificibus, ad quorum curam pertinebant ut restaurarentur, adhibens curam per legatos imperavit, ut imperata perficerentur. Praecipue vero Romanam Ecclesiam defendebat, et suis opibus exornabat. Religionem christianam summa pietate semper excoluit, et ecclesiam mane et vespere, et nocturnis horis, et sacrificii tempore impiger frequentavit. Circa pauperes quoque maxima liberalitate praeditus erat, ut qui non solum in regno suo, verum etiam in transmarinis regionibus illis subveniebat, et in Syriam, Aegyptum, et Africam, et Jerosolymam, et Alexandriam, atque Carthaginem pecunias multas mittere satagebat. Legebantur ei historiae, et res gestae. Delectabatur et in libris sancti Augustini, praecipue in iis, qui De civitate Dei titulum habent. Habuit praeterea tres filios, Carolum, Pippinum, et Ludovicum. Verum tandem magnificus imperator Carolus cum finem sibi vitae cerneret imminere, Ludovico filio suo coronam imperialem dereliquit. Decessit autem anno vitae suae septuagesimo secundo, regni vero sui quadragesimo septimo, et Incarnationis Christi octingentesimo decimo quarto, indictione quarta, quinto Kalendas Februarii. Sepultus est autem in ecclesia Beatae Mariae Aquisgrani. Eodem quoque tempore claruit Aegidius sanctus confessor praecipuus, natione Graecus, qui Dei nutu veniens ad Gallias, in provincia cui Septimania nomen est, eremiticam duxit vitam.
 
 ### CAP. IX. De Ludovico pio, et quibusdam aliis regibus.
 
 
-[0282D] {#pl.177.0282d}
+[282D] {#pl.177.282d}
 CAP. IX. De Ludovico pio, et quibusdam aliis regibus.
 
 
-[0283A] {#pl.177.0283a}
+[283A] {#pl.177.283a}
 Ludovicus denique pius Magni Caroli imperatoris filius, post patris obitum Romanum obtinens imperium, anno Incarnationis Dominicae octingentesimo decimo quarto, imperavit annis ferme viginti septem. Hic fuit vir clementissimae naturae. Unde cum, juxta suorum lenitatem morum, rempublicam disponeret, tulit finem multis adversitatibus plenum, tam a liberis quam regni proceribus crudeliter impugnatus. Fuit etiam praeceptorum Domini ferventissimus exsecutor, et legis sanctae strenuissimus propugnator. Ipsius denique tempore coeperunt deponi ab episcopis et clericis baltei gemmis onerati, et saecularia ornamenta. Genuit etiam ipse serenissimus imperator filios tres ex Hermengarda prima uxore sua, Lotharium, Pippinum, atque Ludovicum: et ex secunda nomine Judith Carolum regem Francorum. Porro Lotharius imperatoris primogenitus, dum esset a patre benegnissimo rex super Italiam constitutus, Romam venit, et sancto Paschae die in Ecclesia Sancti Petri a Paschali papa coronam cum nomine suscepit Augusti. Verum Lotharius iste postea patrem suum Ludovicum comprehendit, et apud Sancti Medardi monasterium custodiri mandavit. Uxorem quoque ipsius Judith exsilio relegavit, et Carolum, quem ex ea Ludovicus genuerat, castro Privinnae commendavit. Sed non multo post Franciae principes imperatorem Ludovicum a custodia liberaverunt, et patri Lotharium filium reconciliaverunt. Post haec vero clementissimus imperator inter quatuor suos filios suum divisit imperium, et Lothario quidem Italiam, Ludovico autem Germaniam atque Saxoniam, Pippino Aquitaniam, Carolo vero Franciam delegavit atque Burgundiam. Sed Lotharius hanc imperii divisionem non aequanimiter tulit, et totum imperium sibi subjicere tentavit. Quod ut pater comperit, illico adversus eum iter arripuit. Sed in ipso itinere adversa comprehensus valetudine, diem claudit extremam. Post cujus obitum quatuor ejus filii apud Fontanidum campum atrociter inter se dimicaverunt. In quo bello Franciae, Italiae, Aquitaniae, Alemaniae, Saxoniae, Burgundiaeque omnes pene milites mutuis vulneribus sese occidere. Victoriam tamen Carolus Calvus obtinuit. Floruit etiam his temporibus Theodulfus, Floriacensium abbas et Aurelianensium episcopus. Qui cum insimulatus multis criminibus apud imperatorem Ludovicum fuisset, Andegavos est exsilio relegatus. Ubi dum custodia teneretur, contigit ut eodem die Palmarum veniret jam dictus imperator. Et dum secus domum, qua custodiebatur idem Theodulfus, processio pertransiret, facto silentio praesente imperatore illos pulcherrimos versus, qui nunc usque per Galliam in eadem solemnitate psalluntur, a se editos per fenestram decantavit, quorum hoc est exordium. Gloria, laus, et honor tibi sit, Rex Christe Redemptor. Quibus verbis imperator emollitus, mox eum a vinculis absolvi praecepit, et priori gratia condonavit. Floruit quoque per idem tempus Rabanus. Porro Lotharius post patris obitum non multis diebus evolutis adversa valetudine correptus, monachus factus est, relinquens Ludovico filio suo Italici dignitatem imperii. Carolus vero Franciam, Burgundiam, et Aquitaniam obtinuit solus. Ludovico autem in Italia successit Lotharius, et Lothario Hugo. Isti sunt quoque, qui post Ludovicum imperaverunt in Alemania, Ludovicus, Carolus, Arnulfus, Ludovicus, Conradus, Henricus, Otho, Otho, Otho, Henricus, Conradus, Henricus, Henricus, Luiterus. Verum Carolo Calvo successit Ludovicus Gallus, et huic Carolomannus, et Carolomanno Ludovicus, et Ludovico Carolus Simplex.
 
 ### CAP. X. De gente Northmannorum, et successoribus Caroli Simplicis.
 
 
-[0284B] {#pl.177.0284b}
+[284B] {#pl.177.284b}
 CAP. X. De gente Northmannorum, et successoribus Caroli Simplicis.
 Hac praeterea tempestate regnante Carolo Simplice, Northmanni, origine Dani, duce quodam, Rollone nomine, a Scythia inferiori egressi, atque per Oceanum vecti, cum saepenumero ante, tam Germaniam quam Galliam more piratico per eadem Oceani littora excurrentes infestassent; tandem egressi, Galliam, qua parte Britanniam respicit, pervaserunt, civitatemque in ea Rothomagum occupantes, usque in hanc diem Northmanniam de suo nomine vocaverunt. Northmanni enim lingua barbara, quasi viri septentrionales dicti sunt, eo quod primum ab illa mundi parte venerant. Carolus autem rex Francorum, inito cum eis foedere, filiam suam Rolloni uxorem dedit, eamque terram, quae nunc Northmannia vocatur concessit. Qui scilicet Rollo baptizatus, Roberti nomen accepit. Atque exinde gens Northmannorum Christo credens fidei subjecta est. Postquam autem Northmanni in ea, quam pervaserant, parte Franciae confirmati sunt, etiam ultra manus extendere conati sunt. Guillelmus siquidem Nothus, dux Northmanniae, Angliam sibi subjugavit. Alii autem progressi, Apuliam, Calabriam, Siciliamque occupavere. Carolo denique Simplici successit Robertus, qui fuit alienus a regno, regnavitque annis duobus, et Roberto successit Radulfus alienus, regnavitque tredecim annis. Post hoc reductum est regnum, regnavitque Ludovicus filius Caroli, cui successit, Lotharius, et Lothario Ludovicus, et Ludovico Carolus frater ejus, qui regnavit anno dimidiato. Post hoc translatum est regnum ad Hugonem. Porro Hugoni successit Robertus. Iste Robertus fuit vir bonus, et fide catholicus, qui sanctam Ecclesiam, et ecclesiasticos viros semper studuit honorare et exaltare. Hic etiam condidit Ecclesiam praecipuo Christi confessori quem multum diligebat, et summo venerabatur honore Aviano in civitatis Aurelianensis suburbio. Post hunc fuerunt isti Henricus, Philippus, Ludovicus Grossus, Ludovicus Junior, et Philippus.
 
 
-[0284D] {#pl.177.0284d}
+[284D] {#pl.177.284d}
 ( Excerptionum pars II exstat supra in Appendice ad opera exegetica; pars III, sermonibus centum constans, in Appendice ad opera mystica. )
 
 
-[177] {#pl.177.177}
+[177] {#pl.177.177.2}
 Quomodo rationalis creatura, id est homo, ad imaginem, et Dei similitudinem formata dicatur, notabiliter habetur ex auctoribus diversis. Et primo, ex compendio veritatis Aureoli, triplex imaginis assignatio elicitur. Prima, quod imago quaedam est aequalitatis perfectissimae: et sic solus Filius Dei est imago Patris. Quaedam est imago imitationis, et sic homo factus est ad imaginem Dei, scilicet ut ipsum agnoscat, et in virtutibus imitando, amare studeat. Quaedam autem est imago repraesentationis. Et sic mundus dicitur speculum, et imago bonitatis Dei. Secunda differentia ibidem pro elucidatione est, quod quaedam est imago non ad imaginem, sicut Filius Dei. Quaedam autem est imago ad imaginem, ut est homo, vel angelus. Quaedam est non imago sed ad imaginem, ut mundus, qui non est imago, quia non est capax Dei per amorem et cognitionem, sed tantummodo est vestigium Creatoris. Tertia differentia ad hoc declarativa, quod quaedam est imago naturaliter genita, sicut filii regis ad regem, sic est Christus respectu Dei Patris. Quaedam autem est imago creata, ut anima humana, et angelus. Quaedam vero est imago facta quasi artificialis ut est in nummo vel denario regis vel statua quae ipsum regem repraesentat. Amplius sciendum quod imaginis Dei nomen in sanctis litteris duobus capitur modis, hoc est secundum substantiam et secundum similitudinem. Porro secundum substantiam imago Dei, ut inquit Eucherius libro primo Commentariorum in Genesim, nihil aliud est quam mens naturaliter omni humanae animae a Deo collata, cujus privilegio caetera carent animalia; imago vero Dei, secundum similitudinem, est justae sanctaeque animae cum Deo conformitas ex divina gratia, et sanctarum actionum studio comparata de qua D. Ambrosius in comment. Epist. ad Colossenses, super illud Apostoli: Induentes novum hominem, qui renovatur secundum imaginem ejus qui creavit eum (Coloss. III) , sic loquitur: « Imago haec in conversatione bonae vitae intelligenda est. » Amplius ex Nicolao Lyrano super illud Gen. Faciamus hominem ad imaginem et similitudinem nostram, notandum quod imago Dei consistit in anima, quantum ad proprietates naturales, scilicet memoriam, intelligentiam, et voluntatem. Similitudo autem in gratuitis et ideo similitudo est quaedam perfectio imaginis quia gratia perficit naturam. De immortalitate corporis longe aliter sentit Scotus cum suis asseclis, utpote qui opinantur hominem morti fuisse obnoxium, licet in originali permansisset innocentia, ob mortalis naturae conditionem. Hanc tamen non poenalem mortem, sed spiritus dissolutionem suavissimam, veluti flatus ab ore exeuntis, nuncupant. Intellectui pulchre objicitur malum ignorantiae, vitae sanctitati et puritati concupiscentia, infirmitas corporis immortalitati, ut totus homo ex Adae peccato vulneratum se agnoscat, qui enim prius totus incolumis existere poterat, nisi peccasset, totus infirmus peccando evasit. Inflictis vulneribus sapientia medetur, intellectum consulendo, virtus concupiscentiam frenando. Necessitas infirmitatem cohortando. Piissimus enim Dominus illa remedia languoribus nostris obtulit, quae suae miserationi et nostrae infirmitati apposita essent. Ut inveniretur sapientia intellectum consulens et ignorantiam excludens, et veritatem rerum propinans, theoricam disciplinam edocuit nos Deus; ut inveniretur virtus concupiscentiam expellens vel refrenans, practicam monstravit; ut inveniretur necessitas infirmitatem cohortans, et adjuvans, ostendit mechanicam, penuriam caventem, et miserias sive hujus vitae defectus temperantem. In quibus omnibus altissimi Dei charitas in nos elucet. Philosophia nullum bonum, nec praestantius, nec optabilius hominibus a diis, nec datum, nec dari posse, inquit Ammonius in Porphyrium. Et Themistius in primo Physic. c. 4: « Philosophia est animae perfectio, ut medicina corporis. » Philosophia aliter mortis commentatio definitur a Platone. Philosophia secundum Albertum De Animal. lib. primo: « Nil aliud est, quam victoria, et abstinentia concupiscibilium. » Ipsius philosophiae, natura est quaerere maximas perscrutationes, ut ait Averr., 2 Metaphysic. text., comment. 15. Theologia nihil habet altius mysterium quam Patris ac Filii divinitas, et notio, idemque Spiritus sancti, ut habetur ex Steucho De Perenni Philos. lib. I. Unde pulchre de invisibilibus invisibilium essentiis tractare dicitur. Cum naturalia corpora superficies habeant, et solida longitudines et puncta in corpore cum physico mathematica consentit; differt tamen consideratione et aliis, quae tradit Arist. 2 Phys., c. 2. Eligit quippe ex corpore universo certam partem pertractandam, atque versatur circa lineas, angulos, numeros, aut aliquid caeterorum. Quatuor sunt ejus species ab Hugone commemoratae, et sunt speculativae disciplinae teste Arist. VI, Metaph. cap. 1, et necessariae ad rerum naturalium, et aliarum cognitionem, ut ait Plato in Epinomide. Omnia quae sunt, inquit Boetius, numeris constant, siquidem Deus omnia fecit in numero, pondere, et mensura (Sap. X) , ut non mirum sit, aliquando Pythagoricos dixisse, ex numeris omnia facta, ut ait Aristo. Metaphys. I, cap. 5, et Macrobius dixit animam corporibus certa numerorum ratione sociari, lib. I in Somn. Scip. Verum Proclus in Timaeum Platonis, Pythagoricos quatuor numerorum constituisse rationes tradit, aliam musicalem, ut in musica, et carminibus, aliam naturalem, ut in rerum compositione, aliam rationalem, aliam divinam. Musicam veteres inter disciplinas collocarunt, et quod natura quaerit, non solum in negotio recte, verum etiam in otio laudabiliter posse vivere. Arist., lib. VIII, Pol. c. 3. Plerisque autem musica visa est morum esse formatrix, et inventrix, ut Arist., lib. VIII, Pol. c. 5, et Plat. Dial. 6 De legib. Atque musicae sonis etiam barbarorum animos ad virtutem flecti posse, vel in mollitiem voluptatis resolvi placuit Macrob. lib. II, in Somn. Scip., cap. 3. Scriptum erat in foribus scholae Platonis: « Nullus ignatus geometriae ingrediatur. » Idem, 7 De repub. scribit geometriam ad veritatem attollere animum, et ad philosophandum praeparare cogitationem, et interesse ad disciplinas comparandas maxime, attigeritne geometriam aliquis, an non. Cognitio ex astrorum observatione, et ratiocinatione nata, astrologia dicitur, atque ideo subjectum ejus scientiae corpora sunt coelestia. Hujus duae sunt partes, theorica et practica. Theorica, quae et speculativa, versatur in contemplatione, quae observat naturas, motus, orbes, circulos et reliqua astrorum accidentia, quam tractat abunde Ptolomaeus in Almagesto. Practica ea est quae considerat eadem, sed non absolute, sed quatenus res inferiores respiciunt, hoc est quatenus explicant vires suas vel influunt in res inferiores, quae traditur a Ptolomaeo in opere Quadrip. Pulchras practicae divisiones affert idem concernentes, de quibus summatim Gregorius Tolosanus, synt. lib. XXI, XXII. Mechanicus est opifex eorum, quae simul ingenio et manu perficiuntur. Unde non quaelibet artificia protrita et vulgaria mechanica dicenda sunt proprie, sed ea tantum, quae ingenio succurrunt difficultatibus contingentibus praeter naturam, et subveniunt utilitati, ut inquit Arist. in prin. Quaest. Mech. Plato libro Civili in duas partes lanificii dividit artem: in discretoriam et concretoriam: discretoria est in longum latumque protractio, seu deductio, ut fuso retorto vel rota; concretoria texturae opus habet implicatione staminis et subtegminis. Fabrilis artis species variae sunt, cum hoc nomen sit generale ad omnes qui operantur in materia aliqua dura, vel lapidea, vel lignaria, ferraria, aurea, argentea, a quibus fabri cum additione materiae, in qua operantur, dicuntur. De his omnibus, si placet, videas Gregorium Tolosanum in sua Syntaxi. Ad navigationem pertinet cognitio marium, locorumque, quae navigare quis decrevit, diversitatem, et eorum itinera, ac situs ex quadrato nautico. Item tempestates praecognoscere, ventorum discrimina, solis et lunae varios cursus, et aspectus, et quarumdam stellarum ortus et occasus. Plato in Epinomide, artem non putat humanam agriculturam sed eam sine arte, ab initio beneficio Dei fuisse aggressos homines. Xenophon autem in Oeconom. artem artium vocat, omniumque nutricem. Ejusdem principia sunt eadem, quae mundi, secundum Ennium, Aqua scilicet terra, aer, sol, ut etiam Varro. lib. I, cap. 4. Julius Pollux Commodo imperatori scribens, lib. V Onomasti. In principio, ut studiosus sit venationis admonet, quod hoc studium sit heroicum, conferens ad corporis animaeque bonam constitutionem, sitque militaris audaciae specimen. Idcirco venatio apud Persas valde celebris est, ut scribit Xenophon, lib. I Cyriped. et Athaeneus, lib. I Dipnosophost. inquit. Apud Homerum utuntur juvenes venationibus, ad bellica pericula devitanda, et omnibus indagationibus, quibus robustiores sanioresque efficiantur. Medicina a medio dicta est; medium autem est inter excessum et defectum. Unde apud Hippocratem dicitur deficientis adjectio, et ablatio superantis. Atque in summa ea est ad temperamentum deducens extrema excedentia, vel medium illud conservans. Sic duo scopi medicinae, curare, et sanitatem tueri, teste Galeno de sectis, et Aristot. libro De juventute et senectute. Ludorum diversa genera habentur tum ex Textoris tum ex Julii Barbaranae officina. Multa etiam ex libro Plateae nostrae lingua vernacula haurire poteris. Logica nil aliud est, nisi ars disserendi. Hujus materia: quaestio generalis, non autem particularis. Finis ejus probare, et disserere, hoc est aliquid percurrere disputando. Instrumenta, et media ejus, definitio, divisio, argumentatio. Pulchre eloquentiam et ethicam conjungit, quae oculum mentis purificare habet; nam cur, inquit Marsilius Ficinus in Platonis Georgiam, eloquentia sine sapientia est ensis acutus in manu furiosi. De inventoribus artium videndus est partim Polydorus Virgilius, partim Alexander Sardus Ferrariensis. Verum plura in nostra Platea, si libet, degustare putes. De magica nec quid copiosius, nec quid absolutius legi potest, quam quidquid in palatio nostro reconditum, atque abstructum est. Si enim vel prisci, vel recentes auctores de hac materia quidquam laudabile protulerunt, hoc omne in isto volumine patefiet. Haec lector in memoria habeat, et cum tibi sucurrit, experiaris. His tribus mundi partibus addunt moderni tres alias partes, Americam scilicet Indiarum occidentalium, antiquis incognitam, Grutlandiam septentrionalissimam recenter detectam, sed adhuc non bene cognitam, et sextam partem Australissimam detectam, sed incognitam, ac innominatam. Distinguitur Asia in duas partes principales, una ex quibus respiciens septentrionem versus, respondet Europae, altera respiciens austrum, respondet Africae. Prima rursus in tres alias dividitur partes. Una est a flumine Tanai, et a palude Meotide usque ad flumen Rha, et usque ad mare Hircanum; secunda a Ponto Euxino usque ad extremam partem Hircani freti. Tertia a flumine Rha et ab extremitatibus maris Hircani, quod est versus orientem, usque ad ultimos fines Asiae, quae est a statuta linea septentrionem versus, Altera pars principalis Asiae subdividitur in tres alias partes. Prima, est a Lycia, et a mare Rubro usque ad sinum Persicum. Secunda est a sinu Persico usque ad flumen Indum. Tertia est a flumine Indo, usque ad extremum finem Asiae, qui est trans lineam montis Tauri, versus austrum. Quot autem provinciae in omnibus bis contineantur, explicat praedictus auctor, in suo De mundo tractatu. Africa partitur a monte Atlantis, qui pariter discurrit ab occasu in ortu continua quadam serie usque ad Aegyptum, in duas partes potissimas. Prima, quae respicit septentrionem versus, e regione Europae posita, usque ad mare Mediterraneum extenditur. Altera extenditur usque ad Oceanum Australissimum, sed restringit se tum ab occasu, tum ab ortu, ita ut quasi angulum componat in extrema sui parte austrum versus, ubi promontorium, quod vulgo dicitur caput Bonae Spei, situm est. Provincias in utraque parte contentas ex eodem auctore cernere licet. Europa commode dividi potest per Adriaticum mare, per Alpes, per montem Adulam, et per flumen Rheni, in duas potissimas partes. Illa, quae ab his finibus ad insulas Fortunatas tendit, occidentalis dicetur pars. Altera, quae ab his terminis respicit flumen Tanai, paludem Meotidem, Pontum Euxinum, et mare Aegeum, orientalis pars dicitur. Quomodo autem hae partes in alteras rursus dividantur, ex praedicto habes auctore, qui in terrae divisione secutum se profitetur Strabonem, Ptolomei Tabulas, et Jacobi Castaldi Pedemontani, Mappamundum. Montes Armeniae, ubi arca Noe requievit, ex sacra Genesi altissimi esse deducuntur. Flumina totius terrarum orbis copiosius (licet summarie) enumerata habes apud Joan. Thomam Frigium, libro Hydrographiae ipsius. Insula Diomedea, nunc canonicorum regularium Lateranensium, celebratur a Plinio lib. X. cap. 44, propter aves Diomedis apud poetas celebres. Sed, qui insularum omnium cognitionem absolutam requirit, volumen vulgo insularium dictum legere non taedeat. Insuper et Petri Appiani insularum mundi Catalogum. Multae urbes hodie insignes recitentur, ut Venetiae, Pisae, Senae, Florentia, Ferraria, Perusium, et quamplures aliae, quia partim vetustiores enumerar voluit, partim aliquas tantum, et non omnes, licet antiquas, in catalogum reducere voluit. Eodem stylo usus est recentius Gerama Frigius, in suo urbium Catalogo. Ut Scytharum regnum quibus constiterit nationibus, percipiatur, breviter Scythiae populi sunt adnotandi, quos Joannes Hunter in suis Cosmographiae rudimentis, fuisse declarat: Moschos, Arimaspos, Agathyrses, Basilides, Rolxolanos, Hamaxobites, Basternas, Tauricos, Getas, Nomades, Georgias, Axiacas, Thyssagetas et Gelonos. Regnum Chaldeorum, sive Assyriorum, quod dicitur Babylonicum, initium sumpsit ab aedificatione turris Babel, ut dicit Berosus Chaldaeus anno ab universali aquarum inundatione centesimo trige simo primo. Omnes reges ejus, et regni mutationes pulchre describuntur a Joanna Lucido in suis Chronicis, libro IV in principio, quem videre fas est. Post Sardanapalum coepit Medorum et Persarum monarchia bipartita inter Medos et Babylonios. Deinde renita fuit sub primo Cyro, et Dario. Quomodo autem coeperit, et subsecuta fuerit divisio, habes distincte, et diffuse ex Joanne Lucido lib. IV Chronicorum, cap. 2. De monarchia Alexandri Macedonis propria, et de regibus post eum sequentibus in Asia et Syria, nonnulla notatu digna excerpere potes ex Joanne Lucido. libro Chronicorum quarto, capitulo tertio. Quae hic Hugo noster pertractat, apud Joannem Lucidum, libro et capitulo praedictis, annotare poteris. Aegyptiorum regnum eo tempore coepit quo et regnum Chaldaeorum, hoc est anno centesimo, trigesimo primo a Noatico diluvio, ut ex Beroso accepimus. Aegyptus autem ab Aegypto rege ultimum nomen accepit, ut ait Manethon sacerdos Aegyptius in supplemento Temporum. Prius enim Oceana et Nilea, teste Diodoro Siculo in primo libro; postea vero Aeria dicebatur, ut ait Eusebius in libro De temporibus. Quin etiam ab Osyris nomine, et cognomine Osyriana ab Aegyptiis, et Myzreia ab Hebraeis auctore Moyse dicta fuit. Ultimo autem vocata est Aegyptus, ut dictum est, ab Aegypto fratre Danai, qui dicebatur Ramesses. Haec ex Joanne Lucido, libro Chronicorum V cap. primo, apud quem nonnulla alia ad propositum notatu digna comperire potes. Regnum Sicyoniorum in Graecia, juxta Eusebium De temporibus, initium habuit ante nativitatem Abrahae annis septuaginta tribus, videlicet anno 32 Beli, et duravit annis nongentis sexaginta, et uno reliquos ejus progressus ex Joanne Lucido, lib. VI Chonicorum, cap. 4, educere poteris. Mox ortis Esau et Jacob, anno secundo Balei Xersis octavi regis Assyriorum, initium habuit regnum Argivorum, ut computat Eusebius. Computatio regum et temporum ipsorum cernitur breviter apud Joannem Lucidum, libro Chronicorum VI, cap. V. Atheniensium regnum, ut ait Berosus in V libro, coepit anno quarto Spareti XVII regis Assyriorum qui fuit annus primus Jasii regis Eutruriae, et XXX Ori regis Aegypti. Quorum reges quot annis regnaverunt, ex Eusebio elicit. Joannes Lucidus, libro VI, cap. 6. Regnum Lacedaemoniorum incoepit, secundum Eusebium, anno quarto Dercisi trigesimi primi regis Assyriorum. Aliqui tamen dicunt id coepisse prius annis duobus, quod magis computationi nostrae, ait Lucidus, convenit. Tunc enim erat LXXVIII annus vigesimae dynastiae Aegyptiorum, et sextus annus Aeneae Sylvii, regis Latinorum, nec non et duodecimus annus Saulis regis Hebraeorum. Reges Lacedaemoniorum apud eumdem habes ex Eusebio. Eodem tempore incoepit regnum Corinthiorum, quo et regnum Lacedaemoniorum, juxta Eusebium. Et reges eorum fuerunt numero duodecim. Joan. Lucidus, lib. VI, cap. 10. Regnum Lydorum, juxta Eusebium, mox incoepit, post finem regni Corinthiorum, hoc est annis duobus ante primam Olympiadem. Joannes Lucidus, lib. VI Chron., c. 13. Haec omnia diffusius habes apud Joannem Lucidum lib. III Chronicorum, c. 3; sed Robortelus, et Paulus Manutius, in tabulis quibusdam copiosis dederant. Quae de Caesare ac Pompeio, tum in laudem, tum in opprobrium dici possunt, Plutarchus accuratissimus scriptor in vitiis eorum, studiosissime digessit. Quamplurima in Suetonio de Caesare, et de ambobus in Appiano, et caeteris Romanae Historiae scriptoribus, annotari possunt. Statuit, id est declaravit, contra petulantiam antistitum Constantinopolitanorum; non enim hoc ad saecularem partem pertinebat, et omnes Romani pontifices a Petro usque ad Bonifacium primaria perstante functi sunt. Vide de hac in re inter caeteros Melchiorem Canum.

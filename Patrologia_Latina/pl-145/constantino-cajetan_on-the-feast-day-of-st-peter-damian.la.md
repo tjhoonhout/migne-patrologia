@@ -1,17 +1,17 @@
 ---
-id: pl.145.3424
-sigla: pl.145.on-the-feast-day-of-st-peter-damian
+id: pl.145.3424.la
+work: pl.145.3424
 title: "On the Feast Day of St. Peter Damian"
-work: "On the Feast Day of St. Peter Damian"
 creator: "Constantino Cajetan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
+authority-type: father
+edition: "PL 145"
 columns: "145"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3424.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # On the Feast Day of St. Peter Damian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.145.colN}"
 **Author**: Constantino Cajetan  
 **Series**: PL 145  
 **Columns**: 145  
-
 [145] {#pl.145.145}
 De festo die S. Petri Damiani
 DE FESTO DIE S. PETRI DAMIANI. DOMINI CONSTANTINI CAJETANI PRAEMONITIO.

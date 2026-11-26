@@ -1,17 +1,17 @@
 ---
-id: pl.010.5711
-sigla: pl.10.hymn-sent-to-abra
+id: pl.010.5711.la
+work: pl.010.5711
 title: "Hymn Sent to Abra"
-work: "Hymn Sent to Abra"
 creator: "Hilary of Poitiers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5711.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Hymn Sent to Abra
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Hilary of Poitiers  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Hymnus Abrae missus
 529-530 SANCTI HILARII HYMNUS FILIAE SUAE ABRAE MISSUS.

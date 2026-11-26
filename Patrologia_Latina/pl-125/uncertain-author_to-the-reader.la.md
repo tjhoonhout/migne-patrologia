@@ -1,17 +1,17 @@
 ---
-id: pl.125.612
-sigla: pl.125.to-the-reader
+id: pl.125.612.la
+work: pl.125.612
 title: "To the reader"
-work: "To the reader"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/612.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Uncertain author  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Ad lectorem
 LECTORI. De priore Hincmari opere contra Praedestinatianos

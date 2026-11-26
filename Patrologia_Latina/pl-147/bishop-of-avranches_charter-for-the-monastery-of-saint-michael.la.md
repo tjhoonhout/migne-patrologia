@@ -1,17 +1,17 @@
 ---
-id: pl.147.4536
-sigla: pl.147.charter-for-the-monastery-of-saint-michael
+id: pl.147.4536.la
+work: pl.147.4536
 title: "Charter for the monastery of Saint Michael"
-work: "Charter for the monastery of Saint Michael"
 creator: "Bishop of Avranches"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4536.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Charter for the monastery of Saint Michael
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Bishop of Avranches  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Charta in monasterium S. Michaelis
 CHARTA De jure institutionis, destitutionis, procurationis, correctionis, etc., quod episcopus Abrincarum plene retinuit in monasterium S. Michaelis, abbatem et XII canonicos. (Anno 1061.)(PETIT, Theodori Poenitentiale, II, 664, ex Libro Pontificali Ecclesiae Abrincarum.)

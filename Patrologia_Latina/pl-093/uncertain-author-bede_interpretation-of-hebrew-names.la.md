@@ -1,17 +1,17 @@
 ---
-id: pl.093.2181
-sigla: pl.93.interpretation-of-hebrew-names
+id: pl.093.2181.la
+work: pl.093.2181
 title: "Interpretation of Hebrew names"
-work: "Interpretation of Hebrew names"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 93"
+authority-type: father
+edition: "PL 93"
 columns: "93"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2181.xml)"
 status: current
-anchors: "sigla.reference — {#pl.93.colN}"
+anchors: "migne-column — {#pl.93.colN}"
 ---
 
 # Interpretation of Hebrew names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.93.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 93  
 **Columns**: 93  
-
 [93] {#pl.93.93}
 Interpretatio nominum Hebraeorum
 ITEM INTERPRETATIO NOMINUM HEBRAEORUM.

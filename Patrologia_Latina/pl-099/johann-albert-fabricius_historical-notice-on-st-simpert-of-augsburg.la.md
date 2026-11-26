@@ -1,17 +1,17 @@
 ---
-id: pl.099.4711
-sigla: pl.99.historical-notice-on-st-simpert-of-augsburg
+id: pl.099.4711.la
+work: pl.099.4711
 title: "Historical notice on St. Simpert of Augsburg"
-work: "Historical notice on St. Simpert of Augsburg"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4711.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Historical notice on St. Simpert of Augsburg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Notitia historica
 NOTITIA HISTORICA IN SANCTUM SIMPERTUM.(Ex Fabricio, Biblioth. med. et Inf. Latinitatis.)

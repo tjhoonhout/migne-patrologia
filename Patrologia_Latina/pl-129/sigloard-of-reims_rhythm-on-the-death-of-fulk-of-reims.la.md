@@ -1,17 +1,17 @@
 ---
-id: pl.129.8330
-sigla: pl.129.rhythm-on-the-death-of-fulk-of-reims
+id: pl.129.8330.la
+work: pl.129.8330
 title: "Rhythm on the death of Fulk of Reims"
-work: "Rhythm on the death of Fulk of Reims"
 creator: "Sigloard of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8330.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Rhythm on the death of Fulk of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Sigloard of Reims  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Rhythmus de morte Fulconis Rhemensis
 SIGLOARDI CANONICI RHEMENSIS RHYTHMUS DE MORTE FULCONIS EPISCOPI RHEMENSIS.(Apud Labb., Biblioth. mss., ex codice Igniacensi qui continet Breviarium Flodoardi libris duobus comprehensum. Post epitaphium Fulconis, lib. IV, cap. 8.)

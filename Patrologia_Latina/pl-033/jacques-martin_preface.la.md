@@ -1,25 +1,24 @@
 ---
-id: pl.033.6822
-sigla: pl.33.preface
+id: pl.033.6822.la
+work: pl.033.6822
 title: "Preface"
-work: "Preface"
 creator: "Jacques Martin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
-columns: "33–0055"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 33"
+columns: "33–55"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6822.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Preface
 
 **Author**: Jacques Martin  
 **Series**: PL 33  
-**Columns**: 33–0055  
-
+**Columns**: 33–55  
 [33] {#pl.33.33}
 Praefatio
 PRAEFATIO D. JACOBI MARTIN IN EASDEM EPISTOLAS.
@@ -29,7 +28,7 @@ Verum celeritas isthaec nostratibus parum profuit; vix enim unum alterumve Epist
 1o Ut exploratum compertumque haberemus, istas lucubrationes non e spuria atque adulterina officina, sed ex genuino Augustini musaeo manasse. Qua in re cura omnis nostra brevi abjecta est, simulque summa laetitia affecti sumus; quippe utramque Epistolam non solum in Possidii Indiculo consignatam, sed etiam Epistolam ad Optatum a D. Fulgentio memoratam, plurimumque probatam fuisse invenimus.
 
 
-[0054] {#pl.33.0054}
+[54] {#pl.33.54}
 2o Ut lectiones quasdam antiquarii festinatione, negligentia, oscitantiave aut imperitia corruptas vitiatasque, non quidem emendaremus (nefas enim duximus Gottwicensis codicis textum vel leviter immutare); sed ut genuinas lectiones meditatione atque animi exercitatione aliunde petitas auspicaremur, indeque ad infimam paginam indigitaremus; ut Epistolas integras inoffenso pede decurrere liceret.
 3o Ut sua cuique Epistolae admonitio praevia instrueretur, ac utriusque Epistolae summa in fronte affigeretur, nec non breviores notulae, quae pro integrarum sectionum compendio essent, e regione concinnarentur.
 4o Ut plurimos harumce Epistolarum locos cum aliis supparibus hinc inde collectis conferremus, quo Divi Praesulis mentem quivis posset facillime expiscari.
@@ -40,7 +39,7 @@ Quanti autem faciendus sit codex Gottwicensis, nedum e binis istis, quas solus s
 Non hic prolixiori utemur oratione, ut Epistolis Augustinianis animos gratiamque hominum conciliemus; utramque enim sat superque commendat et argumenti dignitas, et modus tractandi res, et reconditae doctrinae copia, et praestantissimi Scriptoris nomen: ubique autem aut quid discas, aut quomodo discas, aut qui melior fias invenies. Porro si vulgarium auctorum fragmenta tanto studio terra marique requiruntur, tanto labore colliguntur, ac tanto pretio comparantur atque asportantur; quanto majori ardore, animo, et voluntate ambae istae, eaeque integrae complectendae sunt, ab eximio illo Pastore conscriptae, cujus nomen instar toties laudis est!
 
 
-[0055] {#pl.33.0055}
+[55] {#pl.33.55}
 Hoc autem unum lectorem monitum volumus, nunquam nos a Gottwicensi codice transversum unguem discessisse, nisi quoad ordinem, quo ibi Epistolae Augustinianae exhibentur. Illic enim ordine praepostero prima secundum locum, et vicissim secunda primum obtinet. Nos vero potissimum tempus, quo confectae sunt, attendentes, utrique propriam sedem restituimus.
 Sciscitabitur forsitan aliquis, quod qualeve sit monasterium e cujus tabulario Epistolae Augustini in perennem Reipublicae Christianae gloriam emerserunt: quae hanc in rem tribus abhinc mensibus a supra laudato clarissimo viro Bernardo Pez acceperim, de verbo ad verbum exscribam.
 Monasterium Gottwicense est longe amplissimum ac in Germania celeberrimum, situm ad dexteram Danubii, sex circiter milliaribus supra Vindobonam, in altissimo sed amoenissimo monte. Vid. Annales Mabillonii saec. XI, quo a S. Altmanno episcopo Pataviensi fundatum et amplissime dotatum fuit. Cum anno circiter decimo septimo hujus saeculi in cineres abiisset, a Reverendissimo Domino Godefrido Besselio, qui nunc maxima cum laude tam restitutae disciplinae regularis, quam reductae doctrinae ac eruditionis fama praeest, adeo feliciter instauratum est, ut nulli Ordinis nostri in Europa monasterio quidquam de splendore, amplitudine ac elegantia concedat. Germanice vocatur Gottweig, medio aevo Gottwic, vel monasterium S. Mariae in Gottwic, nonnunquam Kottwic. Ita passim codices Mss. in bibliotheca Gottwicensi, quam mox laudatus D. Abbas bonis litteris ita locupletavit, ut in Germania nullam monasticam bibliothecam noverim, quae ei comparari mereatur. Plura de hoc loco brevi accipies ex Chronici Gottwicensis tomo II. Nam Tomus I, qui e prelo jam emersit, ea duntaxat quae rem antiquariam ac praecipue diplomaticam spectant, complectitur. Hoc primo tomo nihil magnificentius, augustius, ac eruditius hactenus in Germania excusum scio, eoque nulla Galliae bibliotheca paulo melior carere poterit. Ejus auctor est idem reverendissimus D. Abbas Godefridus, cujus etiam sumptibus hoc luculentissimum opus typis commendatum est.

@@ -1,17 +1,17 @@
 ---
-id: pl.023.6793
-sigla: pl.23.glosses-of-scriptural-passages-and-interpretations-of-names
+id: pl.023.6793.la
+work: pl.023.6793
 title: "Glosses of scriptural passages and interpretations of names"
-work: "Glosses of scriptural passages and interpretations of names"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1554D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6793.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Glosses of scriptural passages and interpretations of names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23–1554D  
-
 [23] {#pl.23.23}
 Glossae locorum scripturae et interpretationes nominum
 GLOSSAE QUORUMDAM SCRIPTURAE LOCORUM, ET NOMINUM INTERPRETATIONES BRITONUM LINGUA. Ex antiquissimo codice ms. Colbertino, num. 4951.

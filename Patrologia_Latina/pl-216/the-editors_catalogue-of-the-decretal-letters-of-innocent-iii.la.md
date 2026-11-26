@@ -1,17 +1,17 @@
 ---
-id: pl.216.3919
-sigla: pl.216.catalogue-of-the-decretal-letters-of-innocent-iii
+id: pl.216.3919.la
+work: pl.216.3919
 title: "Catalogue of the Decretal Letters of Innocent III"
-work: "Catalogue of the Decretal Letters of Innocent III"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 216"
+authority-type: father
+edition: "PL 216"
 columns: "216–1278"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3919.xml)"
 status: current
-anchors: "sigla.reference — {#pl.216.colN}"
+anchors: "migne-column — {#pl.216.colN}"
 ---
 
 # Catalogue of the Decretal Letters of Innocent III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.216.colN}"
 **Author**: The Editors  
 **Series**: PL 216  
 **Columns**: 216–1278  
-
 [216] {#pl.216.216}
 Elenchus epistolarum decretalium Innocentii III
 ELENCHUS Epistolarum decretalium Innocentii III quae relatae sunt in corpus juris canonici.

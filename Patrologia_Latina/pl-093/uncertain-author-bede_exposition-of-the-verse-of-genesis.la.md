@@ -1,17 +1,17 @@
 ---
-id: pl.093.2178
-sigla: pl.93.exposition-of-the-verse-of-genesis
+id: pl.093.2178.la
+work: pl.093.2178
 title: "Exposition of the Verse of Genesis"
-work: "Exposition of the Verse of Genesis"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 93"
+authority-type: father
+edition: "PL 93"
 columns: "93–1129A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2178.xml)"
 status: current
-anchors: "sigla.reference — {#pl.93.colN}"
+anchors: "migne-column — {#pl.93.colN}"
 ---
 
 # Exposition of the Verse of Genesis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.93.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 93  
 **Columns**: 93–1129A  
-
 [93] {#pl.93.93}
 Expositio versus Genesis
 VENERABILIS BEDAE EXPOSITIO ISTIUS GENESIS VERSUS: Surgite, egredimini de loco isto: quia delebit Dominus civitatem hanc. Et visus est eis quasi ludens loqui (Gen. XIV, 19) .(Ex Sirmondo, tom. II, p. 970.)

@@ -1,17 +1,17 @@
 ---
-id: pl.023.6797
-sigla: pl.23.prolegomena
+id: pl.023.6797.la
+work: pl.023.6797
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6797.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Prolegomena
 PROLEGOMENON DE ERUDITIONIS PRAESTANTIA AC PIETATE OPUSCULORUM S. HIERONYMI.
@@ -218,5 +217,5 @@ In pigritiis humiliabitur contignatio; et in infirmitate manuum stillabit domus.
 Haec sunt exempla, quibus ad lectionem Opusculorum Hieronymi provocare te volui, lector studiose; ratus in illis non Rabbinicam et exsanguem eruditionem te reperturum, sed uberrimos pietatis et religionis Christianae fructus ex eorum lectione percepturum. Denique nemo miretur si quid mihi exciderit in tanta tamque difficili editione Operum sancti Hieronymi; solus enim et nullius auxilio recreatus hunc laborem Herculeo majorem sustinere compulsus sum.
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 Hoc vero non proprium ejus, qui Hieronymum docuit, magistri, sed celebre est paedagogi nomen, ex quo et suum κατ αὐτονομασίαν Hieronymus appellavit.

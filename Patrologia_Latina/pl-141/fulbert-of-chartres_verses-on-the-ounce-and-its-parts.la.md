@@ -1,17 +1,17 @@
 ---
-id: pl.141.4942
-sigla: pl.141.verses-on-the-ounce-and-its-parts
+id: pl.141.4942.la
+work: pl.141.4942
 title: "Verses on the Ounce and Its Parts"
-work: "Verses on the Ounce and Its Parts"
 creator: "Fulbert of Chartres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4942.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Verses on the Ounce and Its Parts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Fulbert of Chartres  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Versus de uncia et partibus
 SANCTI FULBERTI VERSUS DE UNCIA ET PARTIBUS EJUS ET DE SCRUPULO.(Edidit Carolus de Villiers, theologus Parisiensis, in notis ad epist. 113 Fulberti, Biblioth. PP. tom. XVIII, pag. 55.)

@@ -1,17 +1,17 @@
 ---
-id: pl.125.5782
-sigla: pl.125.to-the-king
+id: pl.125.5782.la
+work: pl.125.5782
 title: "To the king"
-work: "To the king"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1036B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5782.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # To the king
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1036B  
-
 [125] {#pl.125.125}
 Ad regem
 XI. COMMUNI EPISCOPORUM NOMINE AD REGEM, De coercendo et exstirpando raptu viduarum, puellarum ac sanctimonialium. (Apud eumdem, ex Paralipomenis Joannis Busaei.)

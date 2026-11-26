@@ -1,17 +1,17 @@
 ---
-id: pl.088.1660
-sigla: pl.88.critical-observation
+id: pl.088.1660.la
+work: pl.088.1660
 title: "Critical observation"
-work: "Critical observation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1660.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Critical observation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Uncertain author  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Observatio critica
 OBSERVATIO CRITICA IN REGULAM SEQUENTEM.

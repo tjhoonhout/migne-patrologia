@@ -1,17 +1,17 @@
 ---
-id: pl.067.4813
-sigla: pl.67.letter-on-the-catholic-faith
+id: pl.067.4813.la
+work: pl.067.4813
 title: "Letter on the Catholic Faith"
-work: "Letter on the Catholic Faith"
 creator: "Facundus of Hermiane"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4813.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Letter on the Catholic Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Facundus of Hermiane  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Epistola fidei catholicae
 FACUNDI EPISTOLA FIDEI CATHOLICAE IN DEFENSIONE TRIUM CAPITULORUM.( Ex tomo III Spicilegii domni Lucae Dacherii. )

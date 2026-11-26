@@ -1,17 +1,17 @@
 ---
-id: pl.093.2195
-sigla: pl.93.questions-on-the-book-of-ruth
+id: pl.093.2195.la
+work: pl.093.2195
 title: "Questions on the Book of Ruth"
-work: "Questions on the Book of Ruth"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 93"
+authority-type: father
+edition: "PL 93"
 columns: "93"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2195.xml)"
 status: current
-anchors: "sigla.reference — {#pl.93.colN}"
+anchors: "migne-column — {#pl.93.colN}"
 ---
 
 # Questions on the Book of Ruth
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.93.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 93  
 **Columns**: 93  
-
 [93] {#pl.93.93}
 Quaestiones super librum Ruth
 QUAESTIONES SUPER LIBRUM RUTH.

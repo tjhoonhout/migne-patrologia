@@ -1,17 +1,17 @@
 ---
-id: pl.061.1894
-sigla: pl.61.order-of-the-poems-of-st-paulinus-previously-published-reduc
+id: pl.061.1894.la
+work: pl.061.1894
 title: "Order of the Poems of St. Paulinus previously published, reduced to the new order"
-work: "Order of the Poems of St. Paulinus previously published, reduced to the new order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1894.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Order of the Poems of St. Paulinus previously published, reduced to the new order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 S. Paulini poematum ordo antea vulgatus ad novum reductus
 S. PAULINI POEMATUM ORDO ANTEA VULGATUS AD NOVUM REDUCTUS.

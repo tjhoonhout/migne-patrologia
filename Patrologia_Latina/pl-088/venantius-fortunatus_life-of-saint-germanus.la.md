@@ -1,300 +1,299 @@
 ---
-id: pl.088.8694
-sigla: pl.88.life-of-saint-germanus
+id: pl.088.8694.la
+work: pl.088.8694
 title: "Life of Saint Germanus"
-work: "Life of Saint Germanus"
 creator: "Venantius Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
-columns: "88–0467D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 88"
+columns: "88–467D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8694.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Life of Saint Germanus
 
 **Author**: Venantius Fortunatus  
 **Series**: PL 88  
-**Columns**: 88–0467D  
-
+**Columns**: 88–467D  
 [88] {#pl.88.88}
 Vita S. Germani
 VITA SANCTI GERMANI URBIS PARISIACAE EPISCOPI.
 1. Beatus 1 igitur Germanus 2 Parisiorum pontifex, territorii Augustodunensis indigena, patre Eleutherio, matre quoque Eusebia, honestis honoratisque parentibus, procreatus est. Cujus genitrix pro eo quod hunc post alterum intra breve spatium concepisset in utero, pudore mota muliebri, cupiebat ante partum infantem exstinguere; et accepta potione ut abortivum projiceret, dum nocere non posset, incubabat in ventre, ut pondere praefocaret quem venena laedere non valerent. Certabat mater cum parvulo, renitebatur infans ab utero; erat ergo pugna inter mulierem et viscera. Laedebatur matrona, nec nocebatur infantia, obluctabatur sarcina, ne genitrix fieret parricida. Id actum est, ut servatus incolumis, ipse illaesus procederet, et matrem redderet innocentem. Erat hinc futura praenoscere, ante fecisse [ Al., factam pro eo] virtutem, quam nasci contigerit 3 .
 
 
-[0455A] {#pl.88.0455a}
+[455A] {#pl.88.455a}
 2. Deinde cum 4 Avallone castro cum Stratidio propinquo puer scholis excurreret, 5 mater 6 parentis, ut ejus haereditatem acquireret, de adolescentis fallitura nece tractavit. Quae temperatam potionem in ampullula condidit, vinum quoque in altera, praecipiens puellae ut, venientibus ambobus, illi porrigeret de vino, isti de maleficio. Sed ignorans ministra ampullulam mutat et pocula: vinum sancto Germano, venenum dat Stratidio; et dum insonti praeparatur interitus, auctor cadit in laqueum. Quo mater ejus cognito, puellam increpat cum fletu, exstinxisse se filium. Cui Stratidio sollicite impenso studio, facto de ipsis maleficiis 7 vario, etsi mors vitam non abstulit, tamen signum mortis infixit.
 
 
-[0455B] {#pl.88.0455b}
+[455B] {#pl.88.455b}
 3. Hinc ad parentem suum sanctum Scopilionem 8 Lausia se conferens, moribus honestis alitus et institutus est. Qui cum fere mille passus longe a vico consisterent, jugiter ad matutinos currebant, ducti fidei calore, per tempestatem, per hiemem. Qui intra terni lustri 9 spatium a beato Agrippino diaconus instituitur, et sequente triennio presbyter ordinatur. Dehinc a pontifice 10 Nectario abba ad sanctum Symphorianum 11 merito dignus asciscitur. Quanta vero inibi abstinentia vixerit, quantis quoque vigiliis continuando duraverit, quibus eleemosynis profusus exstiterit, illa res una testis est: cum jam rebus reliquis pauperibus erogatis nec panis ipse resideret quatenus fratres reficerentur, qua de re insurgentibus adversum se monachis, retrudens se in cellula, amare flevit et doluit. Inter haec, ipso orante, quaedam Anna matrona duorum 12 saumariorum cum pane dirigit onera. Sequenti etiam die cum annona destinavit plena carpenti vehicula, ita ut exinde monachi cum saturarentur cibo, terrerentur miraculo 13 . His itaque celeber intentus officiis, non desiit praedicantis manifestari miraculis.
 
 
-[0456A] {#pl.88.0456a}
+[456A] {#pl.88.456a}
 4. Igitur quadam vice dum cibum fessus acciperet, ingrediente Amando monacho in fenile cum lumine, carbone decidente, flamma fenum corripuit, et arida nutrimenta vorax ignis allambit. Concurrentibus reliquis, nec tamen succurrentibus, tardius ipse prosiliens, rapta de foco cucuma, ascendens supra fabricam, concinens Alleluia, fundens paululum aquae in crucis imaginem, restinxit incendia, ac de manu sancti imbre sedata est ignis unda, quam vix exstinguerent flumina. Quod tamen postero die, cujus insidiis actum est, hostis ipse confessus est.
 
 
-[0456B] {#pl.88.0456b}
+[456B] {#pl.88.456b}
 5. 14 Chariulfus quidam Francus partim villae basilicae res obstinatus invaserat. Quem cum vir Dei ad reddendum aliquatenus commoneret, nec tamen proficeret, ad orationem se convertit, nec fides vindictam distulit. Statim ex vicino ferus ursus exsiliens tres illius equos interfecit, nec sic a duritia resipiscit. Sequenti vero nocte duplicavit ultor perniciem. Sex jumenta interemit, nec sic quoque poena suffecit. Tertia idem nocte novem vehicula prosternit, triplicato cadavere: sic labor crescebat in cladem. Dehinc ad beatum virum tardius dirigit puerum, agrum reformat invasum, calamitas compescitur. Id actum est ut, bestia castigante, homo sensum acciperet, et daret non intelligenti bellua rationem.
 
 
-[0457A] {#pl.88.0457a}
+[457A] {#pl.88.457a}
 6. Dehinc beatus Agricola 15 Cabillonensis episcopus habens cubicularium graviter vi febrium fessum, qui destinato animo totus pendebat in transitu, dirigit ad sanctum virum intercedendi suffragium. Tunc, perceptis apicibus basilicae sub porticu, ad sancti Symphoriani sepulcrum progreditur. Interea vir justus orationi incubuit, terram corpore premens, et sidera mente transcendens; et quasi ante se habens praesentiam Domini, pro voto supplicis obsecrator accedit. 16 Nam mox vicinus Redemptoris auribus exauditur, et adhuc isto recubante in pulvere, aegrotum medicina perfudit, ac Justo jacente in pavimento, languidus surgit de lectulo, 17 ante currentem medelam, quam peroret qui supplicat, ita ut portitori redeunti obviam puer occurreret, cui parabantur exsequiae, ut non esset ambiguum eadem hora languidum saluti fuisse redditum, qua vir beatissimus fusus orasse comperitur.
 
 
-[0457B] {#pl.88.0457b}
+[457B] {#pl.88.457b}
 7. Nec illud omitti convenit, quod ad domum Ebronis pro fide Justi collatum est. Cujus ingrediente domum, Anna matrona proclamat rem mirabilem se videre. Inquisita a conjuge quid esset quod inspiceret, ait: Ecce beatus Germanus 18 cornuta facie mihi videtur incedere quod pene vix valeo aut intueri lumine, aut sermone conferre sanctum virum, novo more cornibus radiantem. Consternataque mirabatur mulier hominem nostro tempore in figura Moysi potuisse conspicere. Credendum quod et iste post colloquium Domini potuit a muliere cornu exaltatus agnosci. Cujus causae pavore Ebro eadem die juxta sanctum sedere nullatenus praesumpsit duplici pro merito, moerore pariter et terrore.
 
 
-[0457C] {#pl.88.0457c}
+[457C] {#pl.88.457c}
 8. Contigit ut pro villis Augustudunensis Ecclesiae Theodeberto regi Cabillone occurreret. Memor sancti Symphoriani in ingressu palatii, ita Spiritu Dei redundante locutus est, ut ante rex annueret quam verba petitor explicaret. Cui et ore prophetico finem dixit de transitu. Quod 19 paucis interim diebus dum a Rhemis remeavit, in ipso itinere rex extrema sorte defecit, quasi sancti viri sermo dictus fuisset ab angelo.
 
 
-[0457D] {#pl.88.0457d}
+[457D] {#pl.88.457d}
 9. Et quoniam beatissimo erat familiare in basilica sancti 20 Symphoriani soli vigilias ducere, euntem eum monachus Silvester prosequitur. Et ingressi pariter ad sancti martyris tumulum, circa noctis medium, ab altari tumultum, frequentantem rumores, accipiunt, tanquam si ad rapinam collecta curreret multitudo. Credens enim vir Dei versari latronum incursum, imperat monacho ante sepulcrum psallere. Ipse vero accedit ad altare. Dehinc illa turba ad monachum, quo psallebat, alacriter properat. Quo mactato graviter et in terram projecto, ac semivivo relicto, veloces effugiunt. Qui vix voce flebili cladem suam replicans, a daemonibus se caesum gravi congressu confessus est.
 
 
-[0458A] {#pl.88.0458a}
+[458A] {#pl.88.458a}
 10. Accidit ut Sabarici famulus, Aesarius nomine, ad virum de quo loquimur injuriam passus confugeret, supplicans ut quolibet pretio eum de insolentis domini servitio liberaret. Quod indignatus Sabaricus pro Aesario, et conjuge, vel unico ejus filio, octoginta solidos, pretii nomen, petiit, quominus famulos servili ditione laxaret. Tamen hoc non dubitavit misericordia Justi vel perquirere, vel donare. Quo pretio persoluto, contigit ut ante basilicam saepedictus Sabaricus praeteriret, nec tamen orationi quoque occurreret. Qui domum suam ingrediens, statim affligitur, ligatur, et catenis revinctus ad sanctum perducitur. Neque sic a pio viro misericordia tollitur, sed statim missa prece, ejus obtinente fide, purgatur. Tunc adjecit Sabaricus adhuc viginti aureos ad pretium quod acceperat, et de centum solidis crux ad sepulcrum beati Symphoriani ab ipso suspensa est: quae usque hodie res est in testimonio. Qua occasione filii vel filiae ita sancte conversati sunt, ut per monasteria nunc regant agmina monachorum. Quae causa modo mirabili profuit patri, vel germini, ut parvum [ Forte, pravum] genitoris flagitium posteris transiret in lucrum.
 
 
-[0458C] {#pl.88.0458c}
+[458C] {#pl.88.458c}
 11. In pago 21 Alisiense res gesta est. Conjux illustris viri Vulfarii, Destasia nomine, vitalis spei destituta solatiis, linguae carens officiis, per biduum jam muta, spiritu deficiente decumbens, apparatis exsequiis jam palpitabat exanimis. Cui eulogiis per presbyterum suum directis et violenter adapertis praemortuae dentibus, in ore transjectis, mox ut fauces semivivae liquor benedictionis introiit, statim incipit praemortua vitae flatibus anhelare, oculi nece praeclusi lumen diei requirere, ut post funerum pallorem facies in ruborem transiret, donec cunctis stupentibus vivificata consurgeret, et circumstantes auctorem muneris gratiam praedicarent. Quae singulis annis tributum vitae solvit pro pretio.
 
 
-[0459A] {#pl.88.0459a}
+[459A] {#pl.88.459a}
 12. Caeterum revelationum suarum quis scrutator introeat, cui ante quatuor annorum curricula, ipsa episcopatus sui causa non est abscondita? Itaque positus in sopore, inspicit a quodam sene claves sibi portae Parisiacae porrigi. Interrogans quid hoc fieret? accepit responsum, ut salvas eas faceret. Quod post civitatis ejus episcopo decedente 22 , dum praecellentissimo regi 23 Childeberto occurreret, in ejus electione effectum illa vox promeruit. Ordinatusque pontifex, qualis quantusque se gesserit, hoc expedire lingua mortalis non sufficit, quoniam supra hominem fuit omne quod edidit. Denique adeptus gradum curae pastoralis, de reliquo monachus persistebat. Hinc se frequentibus exercebat vigiliis, inde continuatis macerabat inediis. Pernoctabat algida senectus per hiemem sustinens dupliciter frigus, aetatis et temporis, quod nec tolerare possint potulenti juvenes: seipsum pene obliviscens pro victoria corporis, tanquam si simul accessissent dignitas et necessitas. Quae vero eleemosynae tam de rebus ecclesiae, quam populi oblatione, vel regio munere, per manus sancti factae sunt, solus ille, qui omnia scit et novit et numerat.
 
 
-[0459B] {#pl.88.0459b}
+[459B] {#pl.88.459b}
 13. Denique quadam vice praecellentissimus Childebertus rex, cum ei direxisset sex millia solidorum, pauperibus eroganda, expendens tria millia, revertitur ad palatium: interrogatus a rege, si adhuc resideret quod egenis tribueret, respondit medietatem resedisse, nec invenisse inopes, quibus totum expenderet. Cui rex inquit: Domine, dona quod restitit. Nam, Christo largiente, quod donetur non deficiet. Incidens aurata 24 missoria, argentea vasa comminuens, quidquid primum habuit, dans sacerdoti, ne perderet. Erat ergo exspectanda contentio inter sacerdotem et principem. Faciebant apud se de misericordia pugnam et de pietate certamen, thesauros ut spargerent, et de suis talentis egeni ditescerent, festini ad futura lucra, ut 25 bratheum semen sererent, et post messores accederent, aurolentam per segetem, ut sacerdos locupletaretur regalibus thesauris, et in regem floreret gratia sacerdotis, qui suum solum hoc credidit, quod nudus aut egenus accepit.
 
 
-[0460A] {#pl.88.0460a}
+[460A] {#pl.88.460a}
 14. Sed revertamur ad ordinem. Quidam in 26 Exona vico de fiscalibus famulis, Gildomeris nomine, cum die Dominico quiddam operatus sit, ita contrahitur digitis, ut unguium acumen partem transiret in alteram. Qui Parisius sancto viro occurrit in oratorio, et oratione data, manuque peruncta oleo, ungues de palma retractae sunt. Digitis redditur organum, et in antiquo officio nervorum tela retexitur. Quem clericum post effectum, et ut integrum salvum faceret, peste liberavit et crimine.
 15. Rursus quaedam mulier, nomine Favonia, in urbe Parisiaca per novem dies percipiens nihil praeter pulticulam, ore aperto inhians, sancto viro oblata est. Quae, velut ferro opposito, nulla lege poterat jungere dentes, aut labia. Quam in oratorio sacro perungens oleo, palpato undique capite, sine tarditate saluti restituit.
 
 
-[0460B] {#pl.88.0460b}
+[460B] {#pl.88.460b}
 16. Accidit ut puella quaedam de Medardi 27 Meglidunensis familia, filans die Dominico, contracta manu, damnaretur supplicio. Qua contacta oleo, virtus infudit remedium. Hinc stupentes digiti vigorem pristinum recipiscunt; oblitum artis officium reducti articuli meditantur, manus ramosa distenditur, et purgata vitio dextra saluti reducitur.
 17. Recte creditur inserendum illud quoque miraculum. Bobolinus quidam, de vico 28 Noviome, vehementer inimici pervasus insidiis, ad hominem Dei vinculis nexus adducitur, rebelli spiritu rotatus excutitur, nec lassatur [ Forte, laxatur]. Qui, exorante sancto viro, quasi de longo itinere ad se suamque mentem septimo die revertitur. Sic dupliciter liberatus, dum fugit umbra de sensibus, catena cadit de manibus, et sanus redditur et solutus.
 
 
-[0460C] {#pl.88.0460c}
+[460C] {#pl.88.460c}
 18. Hoc autem memoriae jure perpetuo est tradendum. Quidam ex 29 Nantharici familia, separatis ab invicem maxillarum juncturis, ore aperto, ad sanctum virum perducitur. Quem signo crucis impresso sanitati redditum vetuit ne acciperet vini potum, aut carnis 30 edulium. Qui, praecepto postposito, ad normam sui languoris statim reductus est. Sed ne praevaricantis negligentia justo subtraheret gloriam, in 31 Spedoteno villa rursus ei oblatus est. Cujus loca maxillarum sancto perungens oleo, ac beatis manibus mentum astringens, et labia, Christi nomine invocato, concussa sanctis digitis ad se junctura revertitur, et suae fidei merito salvus domum reducitur.
 
 
-[0461A] {#pl.88.0461a}
+[461A] {#pl.88.461a}
 19. Item faber, Ligerius nomine, turbulenti daemonis arreptus insania, ita bestiali feritate proruperat, ut, catenis collo manibusque revinctus, vix ad beati viri traheretur praesentiam. Inde miserabilior, ut qui sustinebat ab hoste violentiam, ipsi adderetur altera poena per vincula. Quem tamen sacerdos apud se imperat detineri; et sicut septimo die Deus quievit ab opere, ita et opera Dei, transacta hebdomada, eripitur a daemone, sicque in propria redire securus meruit liberatus ab hoste.
 
 
-[0461B] {#pl.88.0461b}
+[461B] {#pl.88.461b}
 20. 32 Waddo vir illuster, consilii regis particeps, typum dupliciter incurrens febris et frigoris, expurgandus sancti viri praesentatur obtutibus. Interea, hora solita, febre concussus gravissima, ut refrigeraretur, vel aquam instanter expostulat. Qua sibi denegata, in sancti pontificis insolescit injuriam. Vir tamen Dei contentus, ut obtineret victoriam, oratione explicata, potum ei donans in calida, hominem revocavit salutem ad pristinam, et imminens periculum tali curavit antidoto, febrem curans per calidam.
 21. Nec illud est praetereundum similis causae miraculum. Reginae 33 Chrodosintae minister, 34 Ulfus nomine, 35 typo vexabatur gravissime. Poscens suffragia medelae perrexit ad pontificem. Quem vir Dei constanter ducit ad baptisterium. Sed exorante sancto coepit affligi gravius, in proximo liberandus. Postulat ardens, et aestuans aquae modicum, sed negatur. Qui fellis amaritudine suscitatus acerrime, balteum suum ad sancti vestigia projecit clamans: Tu me, domine, interficis, cum sanare debueras. Sed hoc tibi notum sit, quia per te morior. Vita mea a te erit requirenda a rege, vel a parentibus. Interdum [ Boll. interea dum] prae calore per baptisterii pavimentum volutatur. Orante beato viro in soporem convertitur et aliquantulum post somnum excitatus, ab ipso in omnem incolumitatem languidus reformatur. Inquisitus a pontifice cur tantum locutus sit ad injuriam sacerdotis, respondit solum ei gratias referens, nihil se de suis verbis recordari confessus est.
 
 
-[0461D] {#pl.88.0461d}
+[461D] {#pl.88.461d}
 22. Praecellentissimus Childebertus rex cum equum, necessarium ad sellam beati viri, donasset vehiculum, rogat ipse qui dederat, ut eum sibi retineret, nec cuiquam tribueret. Interim beatus vir, postulante captivo, equum donat in pretio, quoniam apud pontificem plus fuit, quam illa regis, vox pauperis. Jubet igitur ut quindecim eum venundaret solidis: quem pauper ipse cum duceret, negotiator occurrit; emitque praedictum equum duodecim aureis. Quo empto negotiator adducit ad stabulum. Sed quoniam minus dederat quam vir Dei praeceperat, equus sub nocte moritur, ne sancti verbum iret incassum. Unde sequenti die sellarem de stabulo, junctis bobus, exstinctum retraxit emptor mortuum vehiculum. Qui versa vice, capistro non capite, sed pedibus alligatus educitur.
 
 
-[0462A] {#pl.88.0462a}
+[462A] {#pl.88.462a}
 23. Est operae pretium illud memoriae tradere, qualiter sacerdos Christi solitus erat de ipsis quoque regibus triumphare. Igitur cum glorioso Clotario regi occurrisset ex solito, nec tamen de sancto viro stante ante palatium ei fuerit nuntiatum, mora facta ante vestibulum, non repraesentatus, inde domum revertitur. Sequens nox in oratorio vigiliis ducitur, rex dolore atque febris infestatione torquetur. Vix primo diluculo ad domum ecclesiae a proceribus concursatur; poena regis exponitur, ut sua visitatione regis doloris vim mitiget, optimates deprecantur. Mox apud pietatem injuriae causa postponitur, qui ante nec nuntiabatur, intrat honoratus et exoratus palatium. Rex vix assurgit de lectulo, caesum se divino flagello conqueritur. Allambit sancti palliolum, vestem sacerdotis deducit per loca doloris. Culpam confessus criminis, mox dolor omnis fugatur; idque actum est, ut cujus incurrerat de contemptu periculum, sentiret tactu remedium.
 
 
-[0462C] {#pl.88.0462c}
+[462C] {#pl.88.462c}
 24. In pago Parisiaco Vico-Novo res gesta est 36 . Quidam in eodem loco impetu lupi rabidi laceratus et extra sensum effectus beato sacerdoti miseranter oblatus est. Hic ad illa suae artis recurrens suffragia, mox brachio olei benedicti liquore circumlito, et sacris eo digitis medicabiliter attrectato, pestis illa quae viscera, dolore grassante, pervaserat, loca fugit obsessa, et jam putredine resoluta, vigore pristino restituto, sine cunctatione velut experrecto de sopore dolor recessit, mens rediit.
 25. Item de vico 37 Mantola Waldulfi cujusdam ancilla, anno, et novem mensibus, gravi caecitate percussa, per soporem admonita, ut fimbriam sancti si tangeret, mox visum reciperet, die quadam sacerdoti occurrit; sed multa nocte circumdata ita constrictis luminibus, ut unde oleum benedictum injiceret, luminis aditum non praestaret. Tamen perunctis palpebris desuper et locis reliquis capitis, oratione data, pane et sale signato, mulieri praecepit ad mansionem se condere. Ipse a primo somno in oratorio pervigil, circa medium noctis mulier clamat hospitem, se lacrymare profuse. Tum accenso lumine ab oculorum compage cernit manare sanguinem. Quae cum eodem cruore mane ad sanctum rediit, sed ipse cum aqua palpebras fovens et abluens, orationibus additis, oculus unus apertus est; deinde altero peruncto mulier domum revertitur. Dehinc eadem sub nocte nimium fuso sanguine, appropinquante die, sacerdoti se obtulit. Qui cum de regis occursu domum reverteretur, ingressus in oratorium statim mulieri alter oculus aperitur, et, praestante Domino, gemello se videre lumine gratulatur.
 
 
-[0463B] {#pl.88.0463b}
+[463B] {#pl.88.463b}
 26. Magnofledis [ Al., Rannoslidis] puella cum talibus decepta illuderetur insidiis, ut quoties ad ecclesiam voluisset accedere, gressum facere non valeret, servo Dei in villa Savara 38 praesentata est. Confestim ut sancti manus super caput puellae titubantis imponitur, tali investigatione occultus hospes [ Al. hostis] detegitur, et se diu latuisse multo gemitu confitetur, nec in beati praesentia clamat proprio se posse celare praestigio. Ergo ita se proditum et egressurum gravi ardore conqueritur. Interim non cessante sacerdote manu crucis signum depingere, exspectantibus omnibus in muscae similitudinem prorumpens, cum sanguine de naribus mulieris inimicus egressus est. Quam sanitati restitutam, monachali veste mutatam, Dei servitio traditam bis triumphare fecit, hoste victo vel saeculo.
 
 
-[0463C] {#pl.88.0463c}
+[463C] {#pl.88.463c}
 27. Quid illud quod sine mora curavit debilem dexteram? Cum ad festivitatem sancti Martini Turonis ac essisset, egresso de monasterio offert se mulier barbara, manu nervis contracta, postulans medicinam. Quam sub casula receptam suo sputo illitam, velut sparsum farinae collectum commacerat. Hinc resudante dextera digitos tendit et replicat, torporem veteratum ad vivacitatem resuscitat. Et priusquam veniret ad beati Martini januam, digitis suis extensam reddidit incolumem dexteram. Quam mox sentiens esse directam, mulierem a se 39 repulsus est, ingressus basilicam.
 28. Deinde egrediente de praedicta basilica, cum se ad mansionem servus Dei reciperet, offert se manea altera palma digitis affixa, quae prius tacta de saliva, dehinc oleo peruncta, pristinae sanitati de praesenti est reddita. Nam causas infirmitatis hoc erat sancto viro curare, quod tangere.
 
 
-[0463D] {#pl.88.0463d}
+[463D] {#pl.88.463d}
 29. Erat sane mirabile, quoties famulus Dei ad Augustudunum voluisset accedere, mox ad sanctum Symphorianum daemones nuntiabant. Et occurrentes per Murvinum fletu gemituque clamabant: « Vir sancto, si de locis cultis nos inconsideranter repellis, vel habitare concede silvarum per solitudinem, ut liceat miseris per deserta securos errare. Ante tuos oculos nec corpora nos celant, nec nemora. » Qui deflentes et sancti non tolerantes praesentiam, admota ejus dextra, de obsessis corporibus passim vertebantur in fugam, et de salute populi projecta daemonia lamentabantur.
 
 
-[0464A] {#pl.88.0464a}
+[464A] {#pl.88.464a}
 30. Producatur in medium nobile illud miraculum. Cum regrederetur pontifex de sancto Symphoriano, castello Avallone 40 iter agens ingreditur, ubi reorum multitudo tenebatur ergastulo. Hinc a Nicasio comite invitatus ad prandium, vir Dei coepit de misericordia habere colloquium, ut datis fidejussoribus laxarentur de vinculo, et partem culpae cederet pietatis intuitu. Quod ille facere distulit obstinato spiritu. Unde antequam perpranderet, se de mensa sanctus proripuit, et carceri subterraneo superjectus diutius oravit cum fletu, ut divino conferretur auxilio, quod a temporali judice non esset obtentum. Sic cursus ille lacrymarum per aera surgit in coelum, et gemitus pervenit ad votum. Itaque deputatur angelus ad effectum. Dehinc vir venerabilis spem promittens inclusos hortatur. Nec perdit sermo quod loquitur: Fides gestis impletur. Eo discedente, mox catenarum bacae 41 franguntur, vinctae januae reserantur, dies in carcerem reducitur, damnati de tenebris in lucem procedunt, nec diutius poena tenuit quos torqueret. Sic erepti, Parisios occurrunt pontifici qui periclitabantur inclusi. Sed ut culpabilibus aliquid plus conferret, a rege quidquid fisco pro his debebatur obtinuit.
 
 
-[0464C] {#pl.88.0464c}
+[464C] {#pl.88.464c}
 31. Dehinc ad sanctum virum Nicasius cum vellet occurrere, et jam praesentatus mox gravissimo casu in terra prostratus est et pene omnibus salutis destituto solatiis, ipso sancto intercedente, homini desperato virtus et sensus regressus est. Mox balteum, quo cingebatur et spatam pro munere beato Germano contradidit, quod ipse comes dato pretio post redemit. Id actum est, ut quod prius incarceratis concedere distulit, hic duplicato fenore debitor compensaret, et aucta dote damna sarciret, prius pro eis differens, post et se ipsum redimens. Ante non illis pius, modo et de se trepidus, didicit casu proprio aerumnis succurrere alienis.
 
 
-[0464D] {#pl.88.0464d}
+[464D] {#pl.88.464d}
 32. Prorsus illud stuporis retexatur in pagina. Eunte sancto viro ad beati martyris Symphoriani occursum, dum de vico 42 Cervedone in Murvino progreditur, habitatores loci occurrentes suggerunt, ut segetem 43 Panitiae mulieris viduae, nihil habentis residui, quae ab ursis vastabatur, visitare praeciperet, et sancto suo adventu repelleretur incursio. Qui concitus, ministris irridentibus, ad locum perducitur, et oratione data desuper fecit signaculum. Hinc instinctu divino in parentales bestias feralis ira succenditur; odium nascitur in affectu, in pace pugna committitur. Furore bestiae bis armantur, statim praefocatur unus ursus ab altero, et ipse qui restiterat, dum vellet foras egredi, sepis palo transfoditur. Sic utrique vastatores uno momento perimuntur et ipsi sibi confestim arma mortis effecti sunt. Post ipsi redeunti mulier pelles ursorum obtulit ex studio, et quasi victori suo repraesentat spolium, quod tamen omnino ipse recusavit accipere; et qui prius riserant, poenitere coeperunt, videntes miraculum.
 
 
-[0465B] {#pl.88.0465b}
+[465B] {#pl.88.465b}
 33. Et quoniam de Dei dono non debet esse fastidium, illud etiam breviter ducimus explicandum. 44 Beretrudis quaedam mulier 45 Munsunthi matrona dum tempore litaniarum praecaecatis oculis non posset ire cum populo audiens chorum psallentium, cum lacrymis domni Germani implorat auxilium. Tertia sequenti nocte per soporem visus est ei vir beatissimus astare prope lectulum et quasi caecis oculis fecisse signaculum. Evigilans mulier marito narrat quae gesta sunt. Mox stillante sanguine dies oculis redditur, et diuturnum post nubilum lumina sereno radio micuerunt. Clarescente quoque die ad missam cum populo progreditur mulier in processu, ita ut sancti viri sic visa per somnium esset imago remedium.
 34. Adest nec minus laudabile, reddita vita infantulae. Cum in Turonico illustris viri Pienti matrona expositae filiae lamentaret extrema, et obseratis oculis nec anhelitu mobili respiraret infantula ad sancti viri praesentiam tota committit praesidia. Qui per missum invitatus, quantum valet, ad conclamatae puellae 46 cadaver properat. Exceptus multis fletibus deplorante familia appropinquat subsellio, quo jam rigebat infantula. Coelo vim facit questibus. Fere transacto inter haec horae unius spatio mobili singultu flatus puellae reducitur, viscerum vitalis calor per membra diffunditur. Dehinc paulatim animata potum poposcit, ut biberet. Tunc a beato viro pane signato, vel calice degustato infantulae, revocatae de funere, totum vertitur in salutem. Quae post in monasterio beatae Radegundis felicioris vitae terminum consummavit.
 
 
-[0466A] {#pl.88.0466a}
+[466A] {#pl.88.466a}
 35. Quidam clericus de juxta monasterio beati Silvestri in 47 Ternoderinse, cum die Dominico, ut loquimur ex consuetudine, caligas circinasset, debilitatem manuum vel pedum incurrit. Sed de beato Silvestro gressus recepit officium, per soporem admonitus occurrit sancto Germano, poscens salutis compendium. A quo interrogatus, causam culpae confessus est. Tum imperat clerico ut clamaret per populum ne quis temere die operaretur Dominico. Quo quinto die transacto, superfuso oleo, debilis palma dirigitur, et ad propria eundi cum libertate dimittitur.
 36. In pago 48 Amoniense quod gestum est replicetur. 49 Rotegiaco villa Parisiacae Ecclesiae septem ei viri debacchantes oblati sunt. Quibus curatis unus, qui graviore vexabatur spiritu, cum exire cogeretur, homini Dei professus est, expulso se de illo loco gravem lamentationem Parisiacis facere. Tunc fugata pestis de sancti viri Germani transitu famam fudit per populos, et pastoris pro obitu gregem movit in fletum. Qui tamen energumenus etsi seminavit mendacium, expulsus non defendit obsessum.
 
 
-[0466B] {#pl.88.0466b}
+[466B] {#pl.88.466b}
 37. Et quia justi opera crescere cogebant miracula, item in praedicto loco offertur ei paralyticus, membris dissolutus, carpento subvectus, gressu destitutus et actu. Quo sanctificati olei liquore perfuso, cum cutis summa tetigisset, vigor medullas introiit. Dehinc redivivae manus ad usum mobilem redeunt, 50 thorace pectoris vitali appulsus fit fortior, genua columnaris imbecillitas roboratur, plantae solidatis basibus subriguntur. Inter haec tota membrorum fabrica reparatur; qui sanitate recepta, redeunte sancto viro, occurrit in itinere praeparato exenio, gratias Christo referens de reddito corpusculo.
 
 
-[0466C] {#pl.88.0466c}
+[466C] {#pl.88.466c}
 38. Nec hoc praetereundum est, qualiter simili merito claruit virtus in altero. Igitur Emmegisilus de vico 51 Bucciaco, quidam puer admodum parvulus, membris paralyticus, in sella Parisios ad sanctum virum, manibus bajulantium, delatus est. Nec 52 dextra vigens mobili, nec planta surgens stabili, nec lingua sonans volubili, totius debilitatis marcore captivus, quodammodo sine naturae ordine in rerum natura praefusus. Quem sanctus continuatim per triduum sacro liniens oleo sanitati restituens uno sub momento voce, manu, vestigio. Cunctos stupor amplectitur, clamor in coelum educitur omnem artem medicorum sanctum superasse Germanum
 
 
-[0467A] {#pl.88.0467a}
+[467A] {#pl.88.467a}
 39. Item de eodem vico Bucciaco quaedam occurrit Parisios ita manu contracta, ut unguium a cumen palmam foraret in intimam. Qui tantum oris sui ducta saliva pollice, nervorum distentionem, manus reformat imaginem.
 40. Retinet ejus laureas et pagus Bituricus. Igitur pastor bonus cum de vico Novigento ad 53 Vicum Novum visitandi gregis cura solita pervenisset, offert se quaedam vetula annorum bis quaterna gerens in caecitate curricula. Cujus super oculos signum nostrae redemptionis sacerdos imponens, imperat ut sequens iret qua pontifex pergeret. Altera quoque die cum praedicto occurreret ei ex improviso, sanguinem manantem de lumine, largo fonte, salutem suam oculi lacrymabant. Quae inter reliquos astante sancto viro conspicitur. Qui tollens se de confessu, mulierem ut pote caecam trahit in diversorium, quo sibi erat cubiculum. Cujus lumina aqua tepida suis manibus abluens diem refudit in oculis. Quae mox lucem inspicit, sancti viri digitos insatiata gaudio suis immersit faucibus, pariterque ministris compunctione deflentibus videre se hominem, qui caecis pro pecunia in domo lumina dispensaret. Sed haec in cubiculo praesente me gesta sunt.
 
 
-[0467C] {#pl.88.0467c}
+[467C] {#pl.88.467c}
 41. Cum ad possessionem ecclesiae, quae dicitur 54 Inethe, sacerdos accederet, quidam ei fit obvius, conquerens de quadam villa se solum incolumem esse, universos vero accolas gravi taedio laborare. Cujus eulogiis ad infirmos portatis, statim ab aegrotis languor omnis fugatus est, et primo gustu eulogiarum morbus cum pane consumptus est. Sic fuit ab illa turba cum esca sanitas manducata.
 42. Item cum Parisios ad 55 basilicam beatae Crucis vir Dei procederet, mulier parvulum in albis, ultimo flatu palpitantem et jam migraturum, ante sanctum exposuit, dicens: Pie pater, si velles ad lamentantem respicere, mater flebilis non orbarer; neque hinc discedere malles plenam gemitu, vacuatam de fructu. Et nisi festines succurrere, vides infelicem, extorquente morte, rapi natum ab ubere. Aut filium restitue, aut pariter cum ipso funeraturam me obtine. Indulge, pastor, miserae, quam suus dolor facit audacem. Qua flebiliter poscente, mox ut beati dextera supra expirantem signum crucis impressit, quasi vigil de sopore lac matris expetiit, qui jam frigebat in funere. Ita momento temporis filius de mortis fauce, mater tollitur de moerore. Hinc circumstans populus, stupore concutitur, fragor in partes attollitur, gratias Creatori referentes de praemio, tempore, sacerdotis praecipuo, a quo morbis jugiter et mortibus imperetur.
 
 
-[0468B] {#pl.88.0468b}
+[468B] {#pl.88.468b}
 43. Deinde accedente in 56 Bradeia vico pagi Parisiaci, missa celebrata, ei in sacrario cathedra deportata offertur paralytica, universorum membrorum damnata gerens officia, nullum vigorem retinens plantae vel dexterae. Mox habens in eo fiduciam qui dona sibi larga praestabat, eam ut vitalis olei, benedictione superlinivit, statim morbus excluditur, salubris vigor illabitur; recreatisque visceribus melius renascitur saluti, quam germini, plus adquirens ex munere quam sumpsisset origine. Ita ut suis postea manibus tunicam sancto faceret, quasi acquisitae tributaria medicinae.
 44. 57 Tradidit memoriae quod juvat in laude. Itaque Audegisilus, major domus regiae, cum quartano typo graviter ageretur, occurrit beato viro, fidens de beneficio. Homo Dei in sua cella deputat, et cum uno diacono residere jubet inclusum. Tum anxius, et jejunans minister, quid faceret, excogitat trepidus, unde curaretur infirmus. Idcirco febricitantem virum, Dei servi, 58 rachena undique obvolutum componit ejus in lectulo. Eadem quoque die tactu vestis nobilis, quasi impetu fluminis, ita quartanae febris ignis omnis exstinctus est. Et redeunte de prandio, reserato cubiculo, sanus surrexit e lectulo, exsultante ministro pro sanitatis praemio, tunc sibi resoluto jejunio. Sic tactu beati vestis salutem operatus est absens.
 
 
-[0468C] {#pl.88.0468c}
+[468C] {#pl.88.468c}
 45. Exsequamur itineris accepti viaticum. Itaque cum 59 Pictavis vir Dei ad beatum confessorem proficisceretur Hilarium, quaedam Baudo-Feisa de 60 Sene-Corbiaco villa, inter duos vix advecta, ei repraesentata est, quae erat muta, clauda, vel manca. Lingua rigebat immobilis, anhelitu palpitante, pars erat tota de funere, ut videntibus oculis reliquum esset cadaveris. Super quam misericorditer ut signum sacrae crucis expressit, confestim omnis vigor per membra diffunditur, venarum fluxuosi rivuli suscitantur, nervorum imbecillis stupor excutitur, naturalibus motibus ad vitalem usum tota fabrica renovatur. Mox linguae plectrum resolvitur, digitorum glomi tenduntur, pedum bases solidantur, totamque viscerum molem hoc fuit apud sanctum vivificare, quod tangere. Quae convalescente medela tertia die civitatem sancto gratias referens suis occurrit vestigiis.
 
 
-[0469B] {#pl.88.0469b}
+[469B] {#pl.88.469b}
 46. Operae pretium creditur etiam illud inserere curationis praeconium. Pago 61 Vindocinensi vir beatus dum praeteriret, in 62 Ransidonem manendi gratia declinavit, ubi 63 tanti robur benedictionis invaluit, ut stipulam lectuli, in quo vir sanctus requievit, quisquis fideliter abstulit, donum medelae portaverit, et de semine paleae frugem meteret medicinae.
 47. Reddat hic testimonium nobilis facti urbs 64 Namnetum. Quo vir Dei accedens, religioso admodum exceptus obsequio, occurrit ei Tecla, Damiani matrona, hominis prompti negotiis, supplicans ut virum suum aut ipse pastor, aut missi sui requirerent. Quo quia ipsi fuit accessus difficilis, cum 65 chrismariis suis diaconum direxit. Qui percurrens ad hominem, ut sibi jussum fuerat, infirmi viscera tangit. Altera die exoratus ipse sacerdos accedit ad debilem, qui duplici sub tortore, hinc pressus valetudine, inde podagrae vulnere cruciabatur, homo miserandus procaciter. Tum sacerdos altissimi infirmum oleo benedicto perunxit. Eo momento debilis statim manibus directis longinquo de languore, gressu solidato, prosilivit.
 
 
-[0469C] {#pl.88.0469c}
+[469C] {#pl.88.469c}
 48. Sed ut duplicaretur in una domo mysterium, et quae praecessit in patre medela, perveniret ad prolem, habentes filiam offerunt ei nomine Mariam caecam, surdam et mutam. Exponunt vivum 66 cadaver ante sancti vestigia, dicentes: Bone pastor, adhuc quod huic languidae medicinae restat impende. Nam tibi credimus reservatum, unde teneres praeconium, ut restituta familia acquirat a sacerdote quod amisit de germine. Tunc pietas insignis advocatur in lacrymas; mox ad militiae suae belliger arma convertitur, et ad obtinendam victoriam preces offert fortis orator. Tunc vir beatus surgens ab oratione, oleo benedicto loca perungens capitis, in Trinitatis nomine trino depulso languore, statim patefactis aurium oculorumque meatibus, plaudentibus universis, muta loquax effecta est. Quo facto negotiatores civitatis Namneticae quisque sui remedium, pecuniam, ut potuit, sancto viro dispensandam pauperibus, devote vel obtulit, vel direxit.
 
 
-[0470A] {#pl.88.0470a}
+[470A] {#pl.88.470a}
 49. 67 Leudegisilus, vir illuster, juxta quod ipso professus est, cum aliquis ex familia suae domus incurreret typum cujuscunque febris, aut aliquid frigoris, lavans illas litteras, quas in subscriptione manus sancti depinxerat, quamplures suos hac medela saluti restituit.
 50. Breviter his perstrictis, prosequamur ex reliquis. Chusinus quidam, incongrue dum die Dominico equo curam impenderet, missa manu in vulnere, digitus ejus intumuit. Hinc grassante fervore tota pars brachii relaxatur putredine. Qui per 68 Belsam sancto itinerante, ut ad domum suam diverteret, precibus fusis, obtinuit. Mox ejus brachium vir Dei aqua calida confovit; insuper oleo benedicto perungens, superpositis caulis foliis, mirificus medicus alligavit. Sic quidquid inerat ulceris, pretiosa cura restinxit. Post ipse gratias referens sancto viro occurrit tali curatus malagmate.
 
 
-[0470B] {#pl.88.0470b}
+[470B] {#pl.88.470b}
 51. Item servus Ecclesiae, Libanius nomine, die Dominico sepem inconsulte dum clauderet, manus ei contractae sunt ultione praesenti, qui ad sanctum virum Parisios morbo castigante percurrit. Quem olei benedicti liquore perfusum, ac mysterii potius unguento respersum, addita oratione, incolumitati restituit.
 
 
-[0470C] {#pl.88.0470c}
+[470C] {#pl.88.470c}
 52. Per singulorum compendia currant rerum miracula. Namque Andulfus, Ecclesiae Parisiacae clericus, dum 69 die Resurrectionis in vineola sua nuces ab arbore excuteret, pro eo quod operatus est in die illuminationis, caecitate percussus est, et vultu tenebroso perstitit anni spatio. Dehinc pontifici oblatus, et sancto unguine perfusus, diei rursus redditus, et sacerdotis serenum purgavit clerici nubilum. Sic quidquid minister amisit, medicabilis praesul obtinuit.
 53. Et quia crescunt genera miraculorum per tempora, cum regi praesentandus vir beatus occurreret villa Roteiaco, clericus ei nequitiae spiritu vexatus adducitur. Unde expulso adversario videntibus circumstantibus, velut avis parvula de capite energumeni, umbra fugata, egreditur. Quam dum reliqui per domum volitantem insequerentur, ipse sanctus suis eam contrivit vestigiis; et cum pede comprimeretur, conversa est repente fallax in sanguinem, geminato praeconio, ut nec calcaretur, et sui casus indicio multifarius artifex fieret sanguis, reus sanguinum.
 
 
-[0471A] {#pl.88.0471a}
+[471A] {#pl.88.471a}
 54. Producat 70 pagus Oximensis inter nostra quod suum est, ne teneatur in obscuro posteritati res luminis. Siquidem vir sanctissimus ad 71 villam Tasiliacum cum declinasset itinere, offertur ei mulier, cui duplex morbus erat, inde vetustas, hinc caecitas. Salutem deprecari verbis trementibus incoepit, qua supplicatione motus senis mulieris, et debilis, oratione praecedente, oleo superfuso, lucernae oculorum reddunt luminis radios, et datis specularibus tenebrae fugerunt. Qua illuminata, Deo reddentes gloriam, per quem Christus operatur, astantes sancti Germani praeconati sunt merita.
 55. Dinumerandi sunt morbi, ut praedicetur fons medici. Daningus, Ardulfi filius, ita capite, oculis, et totis hydropis morbo tensus erat visceribus, ut in utris similitudinem quasi totus venter esset, penetratis vitalibus, velut vitrum, perluceret infecta cutis intrinsecus. Qui, a medicis desperatus, ad beati confugit extrema sorte remedium. Quem mox vestibus exutum, et sacris manibus perunctum, hydropis inclusus liquor liquore consumitur et aqua infusione olei desiccatur. Sic modo admirabili nec humor foris egressus est, nec intus languor retentus est, arte praedicabili humorem ex humore siccari.
 
 
-[0471B] {#pl.88.0471b}
+[471B] {#pl.88.471b}
 56. Item cum ad basilicam beatissimorum Gervasii et Protasii vigilaturus accederet, quidam caecus institit, misericordiam postulans. Cui vir Dei praecepit inter altare et sanctorum reliquias ut jaceret. Quo peracto, primo diluculo mox super oculos signum crucis intulit, lux effulsit. Et totus labor medici curam, virtute crucis, impendit.
 
 
-[0471C] {#pl.88.0471c}
+[471C] {#pl.88.471c}
 57. Mulier de Oximense, petens redemptionem a sancto viro, qua sorte, nihil accipere meruit. Dehinc Britannum presbyterum pro infirmitate rectoris patriae suae benedictionem praedicti et reliquias expetiit. Qui iter suum egrediens, mansionem in villa qua praedicta mulier habitabat obtinuit. Quam maritus allocutus, ut sicut alii, et ipsi ad reliquias domni Germani occurrerent. Quae despexit pro eo quod ei sanctus vir redemptionem non dederat. Sed statim in loco quo stetit, velut fixa stipite, gressum movere non potuit; manibusque contractis ad reliquias sancti, manu mariti portata est. Inter haec, dicti poenitens, miserante pio viro, saluti reducta est, confitens ejus despectu sibi repentinum accessisse periculum.
 
 
-[0472A] {#pl.88.0472a}
+[472A] {#pl.88.472a}
 58. Et quoniam, suo merito, semina salutis per quaeque loca dispersa sunt, contigit ut venerabilis Flameris, abba de 72 Canone Turonico, manu beati Germani subscriptam accepisset epistolam. Qui cum suum monachum per duos annos, febribus decubantem, ad lectulum visitaret, requirit infirmus unde venisset pagina. Respondit abba, a domno Germano sibi fuisse directam. Quam petiit sibi porrigi. Qui de subscriptione ejus lingua detergens litteram, salus descendit in viscera, et atramenti pictura cuncta vicit unguenta. Unde approbatum est, languido recuperato, ut dicamus communiter, de sancti subscriptione sibi salutem linxisse.
 
 
-[0472B] {#pl.88.0472b}
+[472B] {#pl.88.472b}
 59. Dehinc cum ad 73 Carnonam Castellum accederet, quidam se ei ingerit manu contracta debilis, pro eo quod die Dominico aliquid operatus sit. Quem praecepit in villa 74 Cariaco post se festinum occurrere. Quo accedente, dum digitos ejus sacro perungeret 75 oleo, subito sicca palma revirescit ex altera. Astricta cutis ossibus, intercurrente humore, relaxavit articulos, juncturae pene disjunctae retenduntur in digitos, ariditas diuturna suffusa reflorescit in vena, statimque vulnere clausa dextera inter manus medici sana redditur et distensa.
 
 
-[0472C] {#pl.88.0472c}
+[472C] {#pl.88.472c}
 60. Accidit ut sanctus vir remeans de Namnetico, domum Nunnichi 76 illustris illustraret vestigio. De cujus veste, matrona rapto fideliter filo, recondit in oratorio, quae valetudinem 77 irruens, vigiliis in honore sancti solemniter celebratis, 78 ac missa revocata, de praesenti curata est. Ita beatissimus non solum manu sanavit quod tetigit, sed nominatus curas sparsit.
 
 
-[0473A] {#pl.88.0473a}
+[473A] {#pl.88.473a}
 61. Attila, vir illuster, ac regalis aulae domesticus, corruens in balneo, laeso graviter brachio computruerat ipsa tota manus ab humero. Qui, medico adhibito, dum curam vellet impendere, rupta vena viscerum, pene omnis in momento vitae sanguis effusus est. Nuntiatur pontifici hominem esse in funere, pietatis impulsu occurrit senior, quem lacrymis conclamatum sine ulla spe oculis clausis oppressum invenit expositum. Cujus vix adaperit fauces cum cultelli manubrio, oratione prius data intulit ei in ore paululum aquae frigidae semel, secundo, vel tertio. Interim exspectans quis esset rei exitus, assedit circa lectulum. Transacta fere hora, redivivo singultu exanimatus concutitur, ac mollis motu anhelitus evocatus reducitur. Faucium meatus, relaxatis visceribus, spiritu intercurrente, reducitur, paulatim convalescens, vita de morte revertitur. Dehinc quasi de sopore expergefactus interrogat ad caput ejus quis fuit? Adesse domnum Germanum a circumstantibus dicitur. Postulat manum sancti sibi dignanter porrigi, ita incipiens ulloqui: Domne, tu me revocasti longo euntem itinere. Statimque obtulit sacculum plenum pecunia et balteum ampli ponderis, quos pauperibus erogaret, mercedem vitae, vel gratiae.
 
 
-[0473B] {#pl.88.0473b}
+[473B] {#pl.88.473b}
 62. Pergens Augustudunum vir sanctus Rotagiaco dum pervenit, comperit ab Abbone quosdam retrusos in carcere. Igitur pro absolvendis, supplex, tribuno suggerit, sed ille durus non annuit. Hinc ipse, cauto consilio, dum dicit se campum circumire, currit devotus ad carcerem. Itaque ad exorandum provolutus sternitur, ibique tempore nocturno catenae discussae sunt, validus tormenti rigor ad fragmenta redigitur. Sera gravis illiditur, postis cardine vellitur, feralis carcer recluditur, damnati ad vitales auras quasi redeunt de sepulcro. Ita fit ut ei Rotagiaco, matutino tempore, ingressi occurrerent; et qui sancto non praestitit pro absolutis reis, tribunus reus effectus est.
 
 
-[0473C] {#pl.88.0473c}
+[473C] {#pl.88.473c}
 63. Igitur cunctorum saluti semper instans sollicitus, cum 79 Bituricas accessisset pro ordinatione 80 Felicis episcopi, praedicante sacerdote, Sigericus quidam Judaeus, fidei sacramento percepto, conversus est, habens in Judaismo Mammonam nomine conjugem. Quae cum de conversione nec mentionem reciperet, et per missos beati admonita refugeret, facta ab eo vigilia, doctor ipse profectus est. Quae cum beatum virum nec visu vellet intendere, cantato cursu tertiae, manum suam pontifex ad mulieris frontem dignanter admovit, pietatis ex opere. Statim a circumstantibus de mulieris naribus scintillante igne, fumus egredi visus est ut cunctis clarefieret, ejecto insidiatore, mulierem usque tunc illum saluti suae repugnasse per obsidem. Tunc exonerata inimici fasce, respirans, confessa est nunquam se prius faciem beati viri potuisse conspicere. Qua petente, ac precante, effici Christiana cum propria domo promeruit, et quasi capite subdito, exemplo ejus, multi Judaeorum conversi sunt.
 
 
-[0474A] {#pl.88.0474a}
+[474A] {#pl.88.474a}
 64. Decet hic illud inseri, qualiter peregrinula sit revocata lux oculi. Itaque pergens Augustudunum pro ordinatione 81 Syagrii episcopi, huc inter reliquos cives Florentinus illuster pro consensu delatus est, habens naevum in oculo, speciositati derogans aliquantulum, ne florens haberetur in vultu. Interea dum laudes acclamantur episcopo, a quodam ignorante ex improviso percutitur eodem in oculo, evulsoque de loco coepit supra maxillam dubio pendere cum visu. Qui cursu praepropero ad beatum Germanum cum clamore prosequitur, multa ipse concrepitans, ut loqui solet calamitas. Tunc sancti Germani manu lumen in locum reducitur, et ab eo ad beatum 82 Symphorianum dirigitur. Qui pro ipso tandiu vigiliis institit, donec amissus oculus, purgata pristina macula, addito beneficio, integrior redditur, et melius redit post vulnera, quam quod natus fuerat per naturam. Qui 83 Florentinus deinceps 84 Matascone ordinatus est episcopus.
 
 
-[0474B] {#pl.88.0474b}
+[474B] {#pl.88.474b}
 65. Quanta vero fuerit virtus ejus signaculi, adest inter reliqua res ista testimonii, quae producitur in sequenti. Cum de basilica sancti Martini ad villam sanctae ecclesiae 85 Severiaco recurreret, adjungit in itinere quemdam Amantium juvenem, quem deprehendit a Judaeis duci nexum in ferreis. Requiritur quid fecerit. Puer respondit, veraciter ob hoc duci in vinculis, quia se recusaret legibus subdi Judaicis. Tunc dissimulabant cum clave Judaei vincula ferri reserare. Facto a sancto viro desuper crucis signaculo, mox ferri sera revellitur.
 
 
-[0474C] {#pl.88.0474c}
+[474C] {#pl.88.474c}
 66. Itidem cum Parisios ad basilicam sanctorum Gervasii et Protasii, orandi causa, procederet, januis obseratis ingressus illi negatus est. Tunc requisitis clavibus, nec ipsis aperientibus, sic reseravit pessulum, facto crucis signaculo. Stupor animos invasit praesenti miraculo, aperiri de virtute, quod clave duce non potuit. Haec quoque veneranda praesente me gesta sunt.
 
 
-[0474D] {#pl.88.0474d}
+[474D] {#pl.88.474d}
 67. Et quia beato viro nullum obstitit metallum, cum ligna, saxa, ferramenta ante ipsum soluta sunt, accidit una dierum Parisiis orationem cum daret ad ostium carceris, sequenti nocte trusis apparet lumen in carcere. Visus est eis admonere quod foderent, ut foris procederent. Qui dicentes ad invicem domnum Germanum se vidisse, et signa singuli referunt. Inventa costa de pecude, fodientes amovent lapidem, et praedicto amico Dei occurrunt ad ecclesiam matutino tempore, cum rediret ad requiem. Sic multis causa salutis fuit imago pontificis, et ad vicem beati Petri, dedit nostri sacerdotis ipsa figura remedia.
 
 
-[0475A] {#pl.88.0475a}
+[475A] {#pl.88.475a}
 68. De hinc, illis ereptis, tribunus civitatis saevire coepit in milites, deputans eorum fuisse negligentiam, quod viro sanctissimo deputatur ad gloriam. Conversa in custodes iracundia judicis, qui solebant asservare, tradidit servandos in carcere, et ablatis clavibus judex fit custos custodibus. Interim vir beatus tribunum vocat ad prandium. Ac dum pariter sederent in eodem convivio, ad mensam sancti viri occurrunt et ipsi qui fuerant missi pro reis in compede. Claves habens in manibus, cum tribunus de ereptis vix crederet quod videret, agnoscens se sic custodisse similiter, sicut et milites carcerem, data vicissim venia, culpa transit in gratiam.
 
 
-[0475B] {#pl.88.0475b}
+[475B] {#pl.88.475b}
 69. Inferat 86 Aurelianis nobile viri praeconium. Qua de civitate vir sanctus progrediens damnatorum voces exaudivit in carcere, quo certe subterraneum habebatur ergastulum. Quo super ascendens, et prostratus accubans, orationem dedit amicus Christi cum lacrymis. Prorsus obtentu oraculi insequenti nocte carcere patefacto ad basilicam sancti Aniani confugiunt. Et ita beatus pontifex quamvis praetercundo post se reliquit suffragium.
 70. Non fastidium sit audire quod Christus praestat fidelibus, dum miraculorum simul virtus crescit et numerus. Itaque sanctissimo occurrit quidam Parisiis, cujus, quasi pugnus, extuberaverat oculus, ut etiam dictus vergeret in ruina post vulnera. Quo rogante, vir Dei de saliva oris sui oculum illiniens medelam lumini revocavit et gratiam.
 
 
-[0475C] {#pl.88.0475c}
+[475C] {#pl.88.475c}
 71. 87 Moverta quaedam Parisiis pustulam habens in brachio, cruciata doloribus, occurrens beato viro pari medicamine, tactu salivae curata est.
 72. Sed si exsequamur miraculorum singula, quae suis gestis praesenti floruerunt in vita, haec sine fine sunt coepta, non erit modus in pagina. Quia quacunque pontificis se convertit praesentia, nulla morborum generibus defuit medicina; et quanta se obtulerunt languentium vulnera, salutis fudit tot semina. Namque prima pontificis exsequamur, vel ultima, cum per salivam oris sui multa curata fuerint ulcera, purgata sint energumena. Ante quem quamvis occulte venisset hostis nequitia, statim se manifestavit fraudulenta fallacia, ac de conspectu sancti viri quia celari non poterant, nec tolerabant praesentiam, terribili ululatu sua gemebant incendia, passim per loca volitantia exponebant, et crimina suspensi per aera, frequenter nec interrogati confitebantur et nomina. Cum saepe suo impulsu currebant ad sanctum virum crucianda daemonia. Cujus minister quo loco sancti tenebat baculum, illic energumenus pendebat religatus aereo vinculo, et quasi clavis affixo tenebatur vestigio.
 
 
-[0476A] {#pl.88.0476a}
+[476A] {#pl.88.476a}
 73. Et quia sancto viro saepe inimici tendebantur insidiae, ut aut equus lapsum incurreret, vel ramus arboris tangeret, aut aqua vallis vel glacies periculum generaret, mox qui aut quanti aut qualiter totum energumena factum, omne confitebantur et numerum. Cum vero pedem efferret de domo, vel ecclesia, videres strages daemonum ante tanti pontificis ac triumphatoris obtutum. Cadebant circa sancti catervatim vestigia diversis modis effusa. Haec muta, illa clamantia; illa fixa, haec lubrica. Et velut ad judicem, dum gesta referrent propria, non effugiebant tormenta. Sed ad sancti praeconium quanta est haec laudatio, cum ineffabiliter multa et stupenda ab eo fierent sub momento?
 
 
-[0476B] {#pl.88.0476b}
+[476B] {#pl.88.476b}
 74. Caeterum eleemosynis quantum fuerit prodigus, explicari non poterit, nec si totius populi vox in uno se glutinet. Qui frequenter contentus una casula, vel tunica, quidquid erat residui, nudum pauperem vestiebat, ut inops calefieret largitore algente. Quanta etiam fuerit redemptionis effusio, nullatenus explicabitur vel loco vel numero. Unde sunt contiguae gentes in testimonium, Hispanus, Scottus, Britto, Wasco, Saxo, Burgundio, cum ad nomen beati concurrerent, undique liberandi jugo servitii. Cum vero aliquatenus nihil esset prae manibus, tristis sedens et anxius, severior in vultu, austerus erat alloquio. Tunc si fortassis ab aliquo invitaretur ad prandium, compellebat convivas aut ministros proprios, ut conferentes pariter, unde vel unum captivum servitio liberarent, et sic aliquantulum sacerdotis respiraret animus ex moerore. Quod si Dominus aliquid per manus sancti dispensandum alicunde dirigeret, mox in spiritu praevidens, solitus erat dicere: Gratias agamus divinae clementiae, nam unde fiat redemptio, appropinquavit. Continuo sine ambiguitate praesens probabatur effectus. Quod dum accepisset in manibus, resoluta ruga frontis, vultu florebat senior, gressu pergebat alacrior, lingua fluebat jucundior, ut crederes hominem pro redimendis aliis se ipsum servitutis vinculo liberandum.
 
 
-[0476C] {#pl.88.0476c}
+[476C] {#pl.88.476c}
 75. Quis vero digne repetat quanta virtus verborum ab ore rotabatur, cum praedicaret in populum ut omni litteraturae nasceretur stupor, et fieret in commune generalis compunctio, atque ex ore dicentis crederes ut verba formarentur ab angelo, dum plusquam homo loqueretur translatus in mentis excessu, cum, abrasis maculis, sinceritate dogmatis pectora plebis cogeret divinis effragrare pigmentis?
 
 
-[0476D] {#pl.88.0476d}
+[476D] {#pl.88.476d}
 76. Qui equitans in itinere, semper de Deo aliquid aut verbo contulit, aut cantavit, 88 cursum nudo capite dicens, etsi nix aut imber urgeret. Cum vero venit ad mensam, confestim recitans affuit minister divina colloquia, ut inter cibi fercula, animi pastus alimento plus saturaretur conviva. Nullum tempus interpolans quo non aut aliis prodesset, aut non ipse proficeret.
 
 
-[0477A] {#pl.88.0477a}
+[477A] {#pl.88.477a}
 77. Quantam vero vigiliarum curam semper impenderet, quis enarret, aut toleratos algores ardore fidei praedicet, cum frequenter in lectulo, antequam reliquos de sopore commoneret assurgere, quinquaginta psalmos, vel amplius, indefessus in templo sui pectoris Domino decantaret? Sed quis illud furtum 89 felix vel auditu senserit, vel visu deprehenderit, cum ipse de lectulo frequenter sine caligis, ne sentiretur ab aliquo, perrexit in oratorium, nullum sibi cupiens testem 90 in illud furtum praeter Christum occurrere? Qui celebrata vigilia remeans ad lectulum, quasi nihil egerit, tunc primum reliquos excitaret. Quanta vero ad psallendum fuit constantia, dum velut ferri rigore induta caro subsisteret, cum saxa frigus decrustaret, et aquas in crustam verteret? Qui cum suis visceribus dimicaret et vinceret, pene seipsum obliviscens, ut domestico tormento, superato corpore, de se triumphum in pace, factus martyr, acquireret, ut se mutantibus clericis, 91 sine vicissitudine ipse decantandi modulamina non finiret. Cum pene hoc incredibiliter dicitur quod scitur: quia tertia noctis hora ingrediens in ecclesiam, non est egressus ulterius psallentium ab ordine, donec, clarescente die, decantatus solemniter cursus universus consummaretur ex canone. Cum vero domum regrederetur fatigatus aetate, vel frigore, aut illata diversorum inquietabat suggestio, aut ab ipso requirebatur ubi praeberet suffragium, ut etiam ad requiem reclinanti, vel paululum de querelis occurrentium afflictorum, vel pauperum, crux pararetur in lectulo, postponens suas injurias, ne suggerentem premeret illata necessitas. Paratus pro misericordia, semper currens pro venia pater et pastor populi, ad se alienas causas transferens et querelas, aut pro parte mitigabat, dolores compatiens, aut, quantum posset, ex toto curabat corde subveniens.
 
 
-[0478A] {#pl.88.0478a}
+[478A] {#pl.88.478a}
 78. In tantum quoque sacris amplificatus provectibus, etiam diem beati sui transitus ita praedixit, ut subdimus. Ante aliquos dies nam vocans ad se notarium suum, imperat in cubiculum supra lectum suum scribere hoc tantummodo, quinto Kalendas Junias; sed nescientibus omnibus quid hoc esset, post ejus sanctus discessus manifestavit de saeculo. Nam neque hoc Dominus familiari animae abscondere pertulit. Denique eadem die post peractum praelium beatus migravit ad Christum. His et consimilibus studiis occupatus, ac semper intentus, fere octogenarius per orbem mirandis actibus asciscendus martyribus, apostolis aggregandus, glorificandus meritis, coronandus in populis, ereptus corporeo vinculo, immaculato spiritu beatis fidei dotibus perpetualiter victurus, 92 victor evolavit ad coelos, regnante Domino nostro Jesu Christo, cui est gloria, honor et potestas in saecula saeculorum. Amen.
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 Apud Bollandum omittitur igitur. Mss. Bonifontis, Parisiacensium. [BOLLAND.] Apud eumdem Boll. haec verba adduntur: Per incrementa denique virtutum, ad meliora quotidie provectus, litterarum studiis a dulcissimis parentibus est traditus, ut deinceps in Dei laudibus haberetur dignus. Avallo, seu Aballo, Avallon, oppidum in ducatu Burgundiae inter Augustodunum et Antissiodorum.[MABIL.] Mss. Bonif., Mater ejusdem Statidii. [BOLL.] Alia exemplaria habent propinqui, sed utraque vox, parens et propinquus, Fortunato synonyma est. Hinc ad parentem suum, sanctum Scopilionem, etc., hic, n. 3. [MABILL.] Varius, id est, maculosus. Lausia, seu Lausea, Luzy, oppidulum inter Augustodunum et Ligerim medio fere intervallo positum. Hugo abbas Flaviniaci in Chron., p. 1, ad an. 630, affirmat quod in vico Lausia in manso nativitatis sancti Germani non canis, non avis praedam rapere praevalet, quae non statim intereat, quod experimento probatum est. Qui locus usque hodie Ecclesiam retinet, sancti Germani nomine, et virtute insignem.[MABIL.] Dubium est an spatium istud quindecim annorum a sancti Germani nativitate, an a tempore; quo Scopilionis disciplinam subiit, sit metiendum. Posterius magis arridet; nam Agrippinus, Aedunensis episcopus, qui Germanum ordinavit diaconum, nondum sedem obtinebat anno 517, quo Pragmatius, ipsius Agrippini decessor, Epaonensi concilio subscripsit. At vero sanctus Germanus anno citato viginti minimum annos jam attigerat, siquidem fere octogenarius evolavit ad coelos (ex Fort., n. 67) an. 576. [IDEM.] Sanctus Nectarius, episcopus Ecclesiae Augustodunensis, subscripsit concilio Aurelianensi an. 547.[BOLL.] Idem praeerat Ecclesiae illi ad an. 542, ut notat Cointius ad hunc annum, num. 29. Sanctus Symphorianus martyr Augustoduni occubuit sub Aureliano. Ejus Acta habes inter Acta sinc. martyr., ad an. 180 circiter. Saumarii, equi sarcinarii, Gallis Sommiers, aσάγμα sarcina. [MABIL.] Post haec verba apud Surium, et in nonnullis apographis posterioris aetatis inseruntur hi versus: Cujus bonis operibus inflammatus episcopus, sanctum virum neque adhuc ista recusantem, quem etiam praedicabant daemonia, in custodiam trusit. Cui fateor nutu divino aperiebatur ergastulum, sed non hinc egrediebatur, nisi supplex et episcopalis daretur praeceptio. At cum ista in antiquioribus, sincerioribusque membranis non legantur, huc revocanda in secessum duximus. [IDEM.] Chariulfus, aliis Warnulfus. [BOLL.] An hic forte idem est quem refert Greg. Tur. l. VII Hist., c. 38, cum Mummolo, atque Wadone de tradendo Gundovaldo hostibus societatem iniisse? Sanctus Agricola vixit in episcopatu Cabillonensi, ab an. 532, usque ad an. 580. [BOLL.]-- Cabillonensis. Hodie Châlons-sur-Saône. Ms. Bonifon. nec mora, ab auribus summi Dei exauditur. [BOLL.] Pro currente medela. Hoc ostentum videtur respexisse Fortunatus carmine 13 lib. II, scripto ad clerum Parisiensem, in quo comparat Moysi Germanum his verbis: Moses, tende manus, et tua castra juva Et tamen Gregorius Turonensis, in lib. III Hist., cap., 36, scribit Theodobertum diutissime aegrotasse, II cap. 37, anno post Clodovei obitum tricesimo septimo, regni sui 14, Christi scilicet 548, obiisse.[MABIL.] --Utrumque et quod hic narrat Fortunatus, et quod refert Gregorius Turonensis, videtur posse conciliari, si Theodebertus ex diuturno languore convaluisse dicatur aliquid (quod saepe fit), ita ut iter posset ingredi, eumdem vero ex morbo recrudescente paulo post interisse. Sanctus Symphorianus nimirum Augustoduni martyrium passus fuerat sub Aureliano, uti supra diximus. Alexia, Alise, oppidum quondam validissimum in colle apud Mandubios in Burgundia situm, Caesari notissimum, lib. VII de bello Gall. Nunc vicus est colli declivi impositus. [MABIL.] Controvertitur utrum Libanius an Eusebius decessor sancti Germani fuerit in sede Parisiensi. Lege hac de re Cointium, ad an. 551, num. 9, ubi ea quae de Libanio narrantur, sancto Germano esse tribuenda ostendit, eoque propendet sententia, ut credat Eusebium seniorem antecessisse sanctum Germanum in sede Parisiensi, quod hujusce Eusebii mentio fiat in Actis sancti Clodoaldi. Is igitur an. 551 creatus pontifex Paris. decessit anno circiter 555, ut refert Cointius ad hunc annum, n. 18. Childebertus, Clodovei filius, sedem habuit Parisiis, ut refert inter caeteros Fredegarius, in Epitom. Op. sancti Greg. Tur., n. 30. Obiit is an. 558. Laudatur passim pietas Childeberti a Greg. Tur., ac Fortunatus ipse suis illam carminibus celebrat; quam ad rem videsis quae diximus in notis ad cap. 14 lib. II. Missorium erat discus, aut concha, sic appellatum, quod in illud epulae mitterentur. Sunt qui missorium pro mensorio velint esse dictum, quod in mensa apponeretur. Greg. Tur., lib. VI, cap. 2: « Tunc ego, inquit, Novigentum villam ad occursum regis [Chilperici] abieram, ibique nobis rex missorium magnum, quod ex auro gemmisque fabricaverat in quinquaginta librarum pondere, ostendit, etc. » Ita mss. Codd., ubi legendum videtur bracteum semen, hoc est aureum vel argenteum; nam bractea est auri vel argenti lamina subtilior. Cui interpretationi favet, quod sequitur de aurolenta segete. [MABIL.] Essone prope Corbolium. Melodunum Melun ad Sequanam, decem leucis supra Lutetiam Parisiorum. In quibusdam Mss. legitur de domo Medardi Meglidunensis familiae. [MABIL] Noyon in Picardia. An Nemptodori? Nanterre. Simile quid de sancto P. Benedicto legitur in lib. II Dial. Greg. M., c. 16. [IDEM.] Alii Spedenoto, Espone, vicus prope Meduntam castrum, Mante, decem leucis infra Lutetiam Parisiorum non longe a confluente Mandrae in Sequanam.[IDEM.] Hic idem forte est qui lib. VII Histor. Franc., n. 27, a Gregorio appellatur major domus reginae Righuntis; quique in partes Gundovaldi ibidem transiisse narratur. Hic Waddo occisus est ad an. 589. A Gregorio Turonensi, in l. IV, c. 3 Chlotsinda vocatur, Clotarii regis filia, quae Alboino Longobardorum regi postea nupsit. Ex hoc loco videas regum Francorum filias, in paterna domo adhuc degentes, reginas appellari. [MABIL] An hic Vulfus est ille patricius qui jussu Brunichildis occisus refertur in Chron. Fredeg. schol., n. 29? Id est, febri periodica. Vide infra num. 40. An castrum Medunta aliis appellatum? Certe vernaculum nomen Mante satis accedit. Vide supra, n. 18. [IDEM.]--Mantola, vulgo Maule, 10 leucis abest ab urbe; non autem vicinum ibidem oppidum Mante, aliis Medunta in Vexino Francico ad Sequanam.[BOLLAND.] Savara, Seure, duabus leucis infra Parisios, prope Meudonis castellum, Meudon. [MABIL.] Pro repulit. Supra, n. 1.
 
 
-[0463D] {#pl.88.0463d}
+[463D] {#pl.88.463d.2}
 Bacae seu baccae lauri, vel juniperi, fructus; item gemmas, et mortuorum capulum significat, hic insolito quidem catenarum annulos. [IDEM.]
 Sanctus Greg. Tur. etiam bacas eodem adhibet in sensu, quo hic Portunatus eamdem vocem usurpat, his verbis lib. I de Mir. sancti Martini, cap. 23: Omnes baccae catenarum confractae ceciderunt. Baccae itaque eodem in sensu usurpantur, ac boja, sive baga; quas voces vide apud Dufr., in Gloss. Cervedo, Cervon, vicus prope Corbiniacum, vulgo Saint-Léonard de Corbigny, in tractu Morvinensi le Morvant, qui tractus Burgundiam a Nivernis dirimit.[MAB.] An pistoriciae. Beretrudis cujusdam fit mentio apud Greg. Turon., lib. IX, cap. 35, eaque de templis ac monasteriis bene merita fuisse narratur. Verum haec non alia fuisse videtur, quam ea quam laudat Fortun. lib. II, cap. 12, ob constructam Tolosae basilicam sancti Saturnini, quae Launebodi uxor fuisse dicitur. Aut ergo alia fuit atque ea de qua hic mentio fit, aut haec viro alteri ante fuisse nupta existimanda est. An Munsuinthi? Antiq. Cod., cadaverem. Ternodorensis tractus, cujus caput Ternodorum, seu Tornodorum, Tonnerre, in Burgundiae ducatu, extenditur usque ad monasterium Reomaense, vulgo Moustier Saint-Jean. cui tum sanctus Silvester abbas praeerat. Lege Vitam sancti Joannis Reomaensis.[MABIL.] Mosny, in Bria. Etiam hic locus Burgundia esse videtur Castellano, adeoque diversus a Rongy, sesqui-leuca duntaxat Parisiis, nec tamen creditur esse Rosoy, antiquis Rosetum. [BOLLAND.] Ita mss. Codd.; legendum tamen videtur: Thorax pectoris vitali pulsu fit fortior, genuum columnaris imbecillitas, etc., nisi forte genua adjective sumatur.[MABIL.] Bucciacus, Boissy, paulo supra Lutetiam, inter Sequanam et Matronam. [IDEM.] In pluribus Mss. hic inseruntur ista verba: Per triduum voce, manu, vestigio, pudore concutitur, rumor in partes tollitur, gratias Creatori referentes, hominem a quo morbis jugiter et moribus imperetur. Sed cum textu non cohaerere videntur. [IDEM.]
 
 
-[0467D] {#pl.88.0467d}
+[467D] {#pl.88.467d}
 Fortunatus, supra, num. 26, mentionem fecit Vici Novi, quem juxta Parisios locat. Hic idem omnino esse videtur apud Bituricas a quodam Gallico paraphraste perperam quaesitus, cum solita cura a sancto Germano visitaretur. Fuerit proinde mulier illa Bituricensis dioecesis, sed nequaquam Novigentum, vel Vicus Novus sancti Clodoaldi vicus, vulgo Saint-Cloud, olim Novigentum dicebatur. Vero tamen simile est hunc locum interpretandum de Novigento silvae Vincenensi ( Vincennes ) proximo, a quo non longe distat Villa Nova sancti Georgii communiter appellata.
 Et tamen Germanus Biturigensem pagum saepe adire solebat, testante Greg., Turonensi episcopo, in lib. de Gloria confessorum, cap. 80 et 92. Item Andecavensem pagum ex dictis in Vita sancti Albini.[MABIL.] Al., in Aethe. Basilica sanctae Crucis, alias sancti Vincentii, nunc sancti Germani Pratensis in suburbio Parisiensi. Lege Vitam sancti Droctovei abbatis, num. 13. Amanuensium interpretatio est id quod in nonnullis Mss. Editisque libris additur: In suburbio ejusdem civitatis positam. [MABIL.] De hac basilica nos plura ad car. 14, l. II. Bradeia, vulgo Brie-Comte-Robert in provincia Bria; sed dubitat Castellanus, an non potius legi debeat Bundeias, ut sit Bondis, duabus ab urbe leucis. antiquitus Vungeie. [BOLLAND.] Bol., traditur. Alii scribunt Rachanae, sed utrumque recte a verbo graeco ῥάκη, quod divulsiones significat. Unde Rachana, vilis et lacera vestis, Vossio, de Vitiis Serm., videtur. Sed aptior huic loco Menardi nostri interpretatio, in Concord. regul., pag. 922, ubi Rachanas pro lectorum operimentis usurpat. Alibi tamen Vossii expositio quadrat, ut in lib. II Vitae sanctae Radegundis, n. 4. [MABIL.] Poitiers. Secorby. Le Vendomois. Raucé. Bol., tantum. Nantes, in Armorica. Chrismaria vasa erant ad recipiendum chrisma.[MABIL.] Al., cadaverem. De Leudegisilo duce saepius mentio fit a Gregor. Turon., maxime lib. VII Hist. Franc. Is Gunteramni regis exercitum ducebat, qui et urbem Convenas obsedisse, et expugnasse ibidem narratur. Idem forte, qui comes stabuli nominatur a Fredegario Scholastico in append. ad Hist. Greg. Tur, n. 2. Hunc eumdem esse crediderim de quo hic Fortunatus, quod et nomen illustris adjectum videtur declarare. La Beauce. Id est, die Dominico. Pagus Oximensis, comitatus titulo quondam insignis, sic dictus ab Oximo Neustriae oppido, vulgo Hyesme, inter Divae et Ornae fluviorum initia continetur, pago Uticensi ab Oriente conterminus. [MABIL.] Ville-Taillac. Chinon supra Ligerim. Charoy, in tractu Wastinensi. Cheury. Legenda praefatio cl. Mabillonii ac saec. I Ben., num. 101, ubi quaerit, an oleum ad unctionis Sacramentum consecratum, illud ipsum fuerit, quod sancti in curandis infirmitatibus adhibere soliti fuisse leguntur. Al., illuster. Incurrens. Phrasis inusitata, et Fortunato peculiaris, ab eo iterum in lib. I Vitae sanctae Radegundis, num. 14, usurpata, sed utrobique in libris Editis depravata foedissime. Hunc locum Surius recentiorum exemplarium fidem secutus ita exhibet: Vigiliis in honore sancti eodem in oratorio devote celebratis, ac missa, de praesenti curata est, Omnino vero exemplaribus veterrimis in nostram lectionem coeuntibus, subscribendum. Quid ergo missa revocata? Nempe dies festus annua vertigine recurrens. Patet ex conc. Pistensis, cap. 3. Communi placito constituimus ut usque ad missam sancti Remigii, hoc est Kalendas Octob. spatium habeant illi, qui in istis temporibus istas depraedationes et alia malefacta criminaliter et publice fecerunt, ut inde apud Dominum, et apud eos quibus malefecerunt se pacificent. In Capitul. lib. II, cap. 10, Carolus M. monetae emendandae concedit spatium usque ad missam sancti Martini, et cap. 20, pontibus resarciendis ad missam sancti Andreae. Si igitur missa sancti Remigii, sancti Martini, sancti Andreae pro die ipsis dicato sumitur, ut ex locis adductis manifestum est, recte et ad textum apposite Fortunatum hic de anniversario (ut loquuntur) festi sancti Germani recursu interpretari licet, nec aliter fortasse licet. Cum enim de sacrosancto missae sacrificio is auctor agit, non recedit ab usitato loquendi more, supra, num. 43. Et tamen Gregor., Turon. episc., de Gl. Mart., lib. I, cap. 51, alio sensu eamdem phrasim usurpare videtur, ubi de matre agens eam coelitus admonitam fuisse dicit, ut ad depellendum pestis inguinariae periculum in vigilia sancti Benigni vigilias ageret, ac missas revocaret. Vade et vigila totam noctem in honore, ac revoca missas, et liberaberis a plaga. Nam et Greg. missae celebrationem etiam laicis adaptat ejusdem libri c. 75, si qui nunc frigoritici, inquit, in ejus honore missas devote celebrent, etc. [IDEM.] Bourges. Felix successit Probiano in sede Bituricensi ad an. 568. Vide quae de Felice diximus in notis ad carm. 25 l. 3 Op. Fort. Videsis quae de Syagrio adnotavimus ad cap. 6, lib. V. Scilicet ad memoriam sancti Symphoriani, martyris Eduensis, cujus Acta habes inter Acta sine. martyr. ad an. circiter 180. Censet Cointius, ad an. 623, hunc Florentinum successisse Eusebio in sede Matisconensi paulo post conc. Matiscon. II, celeb. an. 585. Mâcon. Mss. Bonif. et Antuerp., ad quamdam villam Severiacum olim, vulgo Sivray. [BOLLAND.] Orléans. Al., Noverca. Scriptores antiqui cursus, seu decursus nomine, divina officia, sive horas (ut vocant) canonicas intelligebant, quod persolvantur quotidie ac decurrantur: Regula sancti Macarii, cap. 9: Cursum monasterii super omnia diliges; qui vero saepius orare voluerit, uberiorem inveniet misericordiam Christi. In Vita mss. sancti Serenici abbatis, quam proximo saeculo proferemus in lucem, haec leguntur: In orationis autem studio tantus illum fervor accenderat, ut absque peculiari supplicatione Romanum, seu Gallicanum, et sanctorum Patrum Benedicti, seu Columbani, cursum horis singulis Domino decantaret. Ubi particula seu, utrobique copulativa est, nec cursus Romanus hic alius est a Gallicano. Nam Gallos olim Romanos appellatos in Vitae sancti Samsonis episc. praefat., pag. 165, observavimus. De cursu Gallico iterum mentio fit in Vita sancti Walarici abb., apud Surium, 1 April., num. 14. Porro, nihil hac voce usitatius apud Gregorium Turonensem, qui librum unum de cursibus ecclesiasticis a se compositum in lib. X, Hist. commemorat. [MABILL.] Al., felicem. Al., illum. Cleri Parisiensis in psallendo ordinem et assiduitatem, sub Germano magistro ac duce, expressit carmine Fort., lib. II, cap. 13. De sancti Germani obitu Gregorius Tur., in lib. V, cap. 8, ita scribit: Eo anno (primo scilicet Childeberti Junioris, Christi 576) et beatus Germanus Parisiorum episcopus transiit: in cujus exsequiis multis virtutibus, quas in corpore gesserat, hoc miraculum confirmationem fecit. Nam carcerariis acclamantibus corpus in platea aggravatum est, solutisque eis, rursus sine labore levatur; ipsi quoque qui soluti fuerant in obsequium funeris usque ad basilicam in qua sepultus est liberi pervenerunt. Ad sepulcrum autem ejus multas virtutes Domino tribuente credentes experiuntur, ita ut quisque si justa petierit, velociter exoptata reportet. Si quis tamen strenuas virtutes illius, quas in corpore fecit, sollicite vult inquirere, librum Vitae illius, qui a Fortunato presbytero compositus est, legens, cuncta reperiet. Et in lib. de Glor. conf., cap. 90: Ingrediente, inquit, Chilperico rege in urbem Parisiacam, postridie quam rex ingressus est civitatem, paralyticus, qui in porticu basilicae sancti Vincentii, in qua beatus Germanus requiescit in corpore, residebat, dirigitur. Addit Aimonius, in lib. III de Gest. Franc., cap. 16: Quod cum regi nuntiatum foret, magna cum devotione illuc adveniens, et tanto gavisus miraculo, ejus epitaphium distichis rhythmice composuit, etc. [MABIL.]

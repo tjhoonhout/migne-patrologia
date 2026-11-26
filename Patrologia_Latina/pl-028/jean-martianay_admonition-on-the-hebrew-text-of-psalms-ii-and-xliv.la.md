@@ -1,17 +1,17 @@
 ---
-id: pl.028.6787
-sigla: pl.28.admonition-on-the-hebrew-text-of-psalms-ii-and-xliv
+id: pl.028.6787.la
+work: pl.028.6787
 title: "Admonition on the Hebrew Text of Psalms II and XLIV"
-work: "Admonition on the Hebrew Text of Psalms II and XLIV"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
+authority-type: father
+edition: "PL 28"
 columns: "28–1456B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6787.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Admonition on the Hebrew Text of Psalms II and XLIV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.28.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 28  
 **Columns**: 28–1456B  
-
 [28] {#pl.28.28}
 Admonitio
 J. MARTIANAEI ADMONITIO.
@@ -51,7 +50,7 @@ PSALMUS XLIV, APUD HEBRAEOS XLV.
 ### Ex eodem triplici Psalterio descriptus Hebraice characteribus Latinis.
 
 
-[1451] {#pl.28.1451}
+[1451] {#pl.28.1451.2}
 Ex eodem triplici Psalterio descriptus Hebraice characteribus Latinis.
 RaHas libbi davar tov omer ani Eructavit cor meum verbum bonum; dico ego mAsai lamelech. opera mea regi. LeSoni At sofer mahir. Lingua mea stylus scribae velocis. Jafjafitha mibne Adam hutcak Hen Decore pulchrior es filiis hominum: effusa est gratia besifethothecha alken berachecha elohim in labiis tuis: propterea benedixit tibi Deus LAolam. in aeternum. Hagor Harbacha al jerech gibbor. Accingere gladio tuo super femur tuum, potentissime. Hodecha va hedarecha vahedarcha celaH Gloria tua et decore tuo; decore tuo prospere rechav. ascende. al devar emeth va anneva cedek Propter veritatem et mansuetudinem justitiae vethorecha noraoth jeminecha. docebit te terribilia dextera tua. Heitcecha senunim Amim taHathecha gippolu Sagittae tuae acutae, populi sub te cadent, bleve ojve hamelech. in corde inimicorum regis. KiSacha elohim Aolam va ed Thronus tuus Deus in saeculum et in aeternum: sevet misor sevet malchuthecha. sceptrum aequitatis sceptrum regni tui. Ahavta cedek va tisena resa alken Dilexisti justitiam, et odisti iniquitatem: propterea mesaHcha elohim elohecha semen SaSon unxit te Deus, Deus tuus, oleo exsultationis me Haverecha. prae participibus tuis. Mor va haloth kciaoth col begethotheca Myrrha et stacte et cassia in cunctis vestimentis tuis, min hecle sen minni simmehucha de domibus eburneis, quibus laetificaverunt te bnoth malachim bicrothecha. filiae regum in honore tuo. Niceva segal liminecha bechetemme ofir. Stetit conjux in dextera tua, in diademate aureo. Simai bath urei vatheti azenech vesichi Audi filia et vide et inclina aurem tuam: et obliviscere ammech u veth avich. populi tui et domus patris tui. Vithave hamélech iafiech ki hu Et concupiscet rex decorem tuum: quia ipse adonaich vehistaHavi lo. est dominus tuus, et adora eum. Uvath cor beminehâ panaich Et, o filia fortissimi, in muneribus faciem tuam jaHallu Asire Ame. deprecabuntur divites populi. Col kevudda bath melech pnima mimisbcot Omnis gloria filiae regis intrinsecus: fasciis zahad levusa. aureis vestita est. lirKamoth tuval lamélech bethulóth ahreha In scutulatis ducetur ad regem: virgines sequentur reotheha muvaoth lach. eam; amicae ejus ducentur illuc. Tuvalna bisemahod vagil tevoenna Ducentur in laetitiis et exsultatione: ingredientur behechal melech. thalamum regis. taHad avothecha jihiju baanecha tesitémo Pro patribus tuis erunt filii tibi: pones eos lesarim bechol arez. principes in universa terra. azKira simecha bechol dor Recordabor nominis tui, in omni generatione vador. et generatione. Alchen amime jehoducha laolam Propterea populi confitebuntur tibi in saeculum vaheth. et in aeternum.
 
@@ -63,7 +62,7 @@ Hebraei characteres Latinis litteris expressi juxta Massoretharum punctationem.
 ani omer tov davar libbi rachasch lemelech mahasai mahir sopher het leschoni chen hutsac Adam mibbene jophjaphitha elohim barachecha ken hal besiphthothecha leholam gibbor jarech al charbecha chaghor tselach vahadarecha vahadarecha hodecha rechav tsedech vehanva emeth devar hal jeminecha noraoth vethorecha jippelu tachtecha ammim schenunim chitsecha hammelech ojeve belev vahed olam elohim kisacha malchuthecha schevet mischor schevet ken al reschah vattisna tsedec ahavta sason schemen elohecha elohim meschachacha mechaverecha bighdothecha kol cetsihoth vaahaloth mor simmechucha mïnni schen hechele min biccerothecha melachim benoth ophir bechetem liminecha schegal nitseva veschichhi oznech vehatti uri vath schimhi avich uveth hammech hu ki jophjech hammelech vejithav lo vehischtahavi adonajich panajich bemincha tsor uvath ham haschire jechallu mimmischbetsoth penima melech vath kevudda kol levuschah zahav acharecha bethuloth lammelech tuval lircamoth lach muvaoth rehotheha tevoenah vaghil bismachoth tuvalna melech behechal teschithemo vanecha jihju avothecha tachath haarets bechol lesarim dor bechol schimcha azkira vador leholam jehoducha hammim ken hal vahed
 
 
-[28] {#pl.28.28}
+[28] {#pl.28.28.2}
 SCHOLIA IN LECTIONES HEBRAICAS PSALMORUM PRAECEDENTIUM.
 
 

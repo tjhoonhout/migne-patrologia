@@ -1,34 +1,33 @@
 ---
-id: pl.163.6655
-sigla: pl.163.notice-from-the-councils-on-pope-paschal-ii
+id: pl.163.6655.la
+work: pl.163.6655
 title: "Notice from the councils on Pope Paschal II"
-work: "Notice from the councils on Pope Paschal II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
-columns: "163–0014A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 163"
+columns: "163–14A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6655.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Notice from the councils on Pope Paschal II
 
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 163  
-**Columns**: 163–0014A  
-
+**Columns**: 163–14A  
 [163] {#pl.163.163}
 Notitia ex conciliis
 NOTITIA EX CONCILIIS.(MANSI tom. XX, pag. 977.)
 Paschalis in Tuscia, patre Crescentio et matre Alsatia natus, antea Rainerius appellatus, ex abbate monasterii Sanctorum Stephani et Laurentii, consilio et hortatu praedecessoris sui Urbani. communi totius cleri populique applausu, invitus pontificatum adeptus est anno Domini 1099, ipsis Idibus Augusti, Henrico quarto et quinto imperatoribus. Sedit, prout alicui religioso in schedula, partim pura partim scabrosa, auctore Dodechino, revelatum erat, annos octodecim, menses quinque et dies novem. Sub Hugone abbate Cluniacensis monasterii vitam monasticam excoluit, et a Gregorio VII cardinalis presbyter tituli Sancti Clementis creatus fuit. Initio pontificatus, obiit Romae in arce Sancti Angeli Guibertus antipapa, Clemens tertius nominatus, qui per annos viginti et unum perniciosissimo schismate Ecclesiam sub tribus pontificibus antecessoribus inquietarat. Sepultus est Ravennae, ubi post quinque annos cadaver illius exhumatum, in cineres redactum fuit auctoritate concilii Moguntini, quo decretum fuerat ut episcopi, Henricianae haereseos propugnatores, sedibus suis deponerentur, si viverent; sepulcris extraherentur et concremarentur, si mortui essent. Defuncto pseudopontifice Clemente tertio contra Paschalem a schismaticis cardinalibus brevi tempore tres antipapae et pseudopontifices, Albertus Atellanus, Theodoricus Romanus, et Silvester quartus, sedi apostolicae successive obtruduntur. Primum, dum ad Urbem vexandam incaute accederet, milites Paschalis interceperunt, et post quatuor menses sedis suae, pontificatu abdicatum, in monasterium Sancti Laurentii relegarunt. Secundus per Campaniam incautius vagans a praesidio pontificio captus, schisma Guibertinum abjuravit, ingressusque monasterium Sanctae Trinitatis, vitam ibidem solitariam peregit, dum sedem apostolicam tribus mensibus violenter et tyrannice invasisset. Tertium omnibus bonis exutum, ideoque magno animi dolore languentem, citissime sustulit e medio Deus optimus, atque ita dein sanctam Ecclesiam diuturno schismate turbatam pace et concordia donavit. Philippum Francorum regem, pellicem subintroductam dimittere nolentem, concilii Pictaviensis decreto excommunicari mandavit, eoque modo ad poenitentiam eumdem absolutionemque petendam induxit. Ecclesiarum investituras a regibus diversorum regnorum in Anglia, Francia et Germania usurpatas, per sanctum Anselmum, triennali exsilio propterea relegatum, Ivonem aliosque strenuos ecclesiasticae libertatis et immunitatis defensores, et contra utrumque Henricum IV et V patrem et filium sacrilegii haeredem, usque ad sui incarcerationem acerrime propugnavit. Nam Henricum imperatorem tertium, et quartum ejus nominis Germaniae regem patrem, propter Simoniacam labem aliaque crimina, de quibus infra in concilio Lateranensi, excommunicavit, regni et imperii insignibus et ornamentis privavit. Subrogatus est patri communi procerum consensu filius Henricus, ejus nominis rex Germaniae quintus, Romano pontifici et Ecclesiae Dei aeque infestus. Nam cum justo Dei judicio patrem excommunicatum apud Bingam cepisset, in carcerem detrusisset, et ad resignandum imperium omniaque ejusdem ornamenta eumdem induxisset, atque inde Coloniam Coloniaque obsessa Leodium, ubi post scriptas litteras de injuria sibi illata, et appellationem ad sedem apostolicam interpositam, repentina morte obiit, fugasset, ac denique hortatu papae, defuncti et excommunicati cadaver exhumatum quinque annis insepultum reliquisset, anno Domini 1110, Romam petiit, tum ut a Paschali imperatoriam coronam more majorum acciperet, tum etiam ut jura sua, quae in concilio Trecensi imminuta conquerebatur, vindicaret. Cumquo Sutrium pervenisset (inquit Joannes Tusculanus hujus temporis episcopus in epistola ad Richardum Albanum pontificem, quae exstat apud Papirium Massonum) legatos quosdam Romam direxit, qui jurejurando firmaverunt domni papae Paschalis legatos secure ducere, ac reducere et regem ipsum sacramento firmare, omnem Ecclesiarum investituram penitus abdicare, obsides etiam dare, ne ad hoc flagitium iterum rediret, et res ecclesiasticas et regalia ac beati Petri patrimonia libera et quieta omnino dimittere, obsides etiam dare pro securitate, cum ad coronandum eum ad Beati Petri basilicam exiret. Postea ex parte ecclesiae a laicis viris firmatum est, si ista quae promissa sunt jam dictus rex observaret, quod domnus noster cum benigne susciperet, et ei diadema regni imponeret, et coronatus, si vellet, urbem intraret. Pro transitu etiam pontis obsides accepit, pro quibus sacramentum exhibuit, quod in ipso die Dominico, si pontem transiret, eos in liberam nostrorum restitueret potestatem. His igitur omnibus sacramentis ex parte peractis, et obsidibus datis, cum ad coronandum eum ad ecclesiam Beati Petri papa exiret, postpositis sacramentis et obsidibus, eum in ipsa ecclesia cum episcopis et cardinalibus et multis Romanis violenter cepit, et in captione arctissima detinuit. Romani vero post alteram diem collecti, in hostes Ecclesiae impetum facientes, de porticu fugere compulerunt, interfectis multis de suis, et perditis equis, tentoriis, pecuniis et infinita supellectile. Post haec omnes unanimes contra eum juraverunt uno animo, una voluntate pugnare. Recentiores scribunt, nescio quo auctore, tum demum perfidiam illam imperatorem peregisse, quando pontifex electionem eorum episcoporum, quos ante imperator elegerat, rogatus confirmare nollet. Abbati Urspergensi ejusque sectatoribus scriptoribus quanta fides in his enarrandis adhiberi debeat, supra enarravi. Papa aliquandiu capto, induit Viterbiensis, et detento, imperator a civibus revocatur, et episcoporum investituras, id est annulum et baculum, a papa recipiens, ipsum papam et cives Romanos muneribus reconciliare curavit, et a papa coronatus, favorem et nomen imperiale sortitur anno ab incarnatione Domini millesimo centesimo undecimo, anno vero regni ejus, ex quo pater regalia sibi resignaverat, sexto. Sigebertus fautor schismaticorum imperatorum addit quod in celebratione missae pontifex imperatori ad pacem confirmandam corpus Domini tradiderit, eique ista dixerit: « Domine imperator, hoc corpus Domini natum ex Maria virgine, passum in cruce pro nobis, (sicut sancta et apostolica tenet Ecclesia) damus tibi in confirmationem verae pacis inter me et te. » Haec Sigebertus.
 
 
-[0013A] {#pl.163.0013a}
+[13A] {#pl.163.13a}
 His ita transactis imperator voti compos factus rediit in Germaniam; Paschalis vero synodo episcoporum postea apud Lateranum celebrata, privilegium de investituris conferendis supra recensitum, ab imperatore minis et terroribus extortum, tanquam privilegium verba Godefridi Viterbiensis sunt) improbavit. Epistola, quam ex synodo transmisit ad imperatorem Paschalis, exstat apud Dodechinum in appendice Mariani Scoti, eamque infra cusam cum pluribus hac de re aliis invenies. Super impedimento consanguinitatis in matrimonio quod contractum est inter Boleslaum Poloniae ducem et filiam Russiae regis, nomine Sbislavam, in quarto consanguinitatis gradu eidem conjunctam dispensavit.
 
 
-[0014A] {#pl.163.0014a}
+[14A] {#pl.163.14a}
 Obiit Paschalis papa anno Domini 1118, XV Kalendas Februarii, cum sedisset annos XVIII, menses quinque, et dies quatuor; sepultus est in basilica Lateranensi.

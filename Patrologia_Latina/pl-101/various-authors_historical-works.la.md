@@ -1,17 +1,17 @@
 ---
-id: pl.101.2574
-sigla: pl.101.historical-works
+id: pl.101.2574.la
+work: pl.101.2574
 title: "Historical Works"
-work: "Historical Works"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2574.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Historical Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Various authors  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Historica
 597 APPENDIX TERTIA. HISTORICA.
@@ -225,5 +224,5 @@ Universum denique dicendi genus, in his epistolis conscribendis adhibitum, quale
 At enimvero quorsum haec omnia, quae tam copiose, et justo fere copiosius disputas? Nimirum, ut intelligatur, hasce epistolas esse haud dubie spurias atque commentitias, nec earum lector ullus istis se decipi patiatur: quin potius credulitatem istam, si forte habet, exuat, qua nostri majores ad qualescunque viri cujuscunque quondam celebris nomine ornatas, commentationes accipiendas tuendasque adducti fuere. Quae credula multorum mens quantum detrimenti litteris optimis, ne quid gravius dicam, attulerit, norunt omnes qui earum historiam paulo curiosius indagarunt. Quae si mihi inesset, aut ego aliis imponere haud dubitarem, hoc ipso tempore possim ex libro aliquo ms. duo carmina, alterum Virgilii, alterum Nasonis nomine ornatum, promulgare iisque editis laudem in mustaceo, quod aiunt, quaerere. Sed meum veri et videndi, et propagandi studium facit, ut ea, quorum dicuntur, auctorem esse nec credam ipse, nec aliis persuadere velim. Eodemque permotus et haec, quae in manibus habes, princeps et abbas reverendissime, commentatus sum, ut, quod tumetipse credis, alii itidem pervideant, nec epistolas, quas iterum typis excudendas prelo subjicere constituisti, reapse ab Alexandro Magno et Dindymo, quorum nomina praeseferunt, scriptas opinentur. Qua in causa si desiderio tuo tuaeque exspectationi satis fecisse me intellexero, id in magna felicitatis meae parte ponam: sin minus, hoc, quod tuam fallere cernis opinionem, non tam ex justae debitaeque meae in te pietatis ac reverentiae, quam eruditionis satis paratae et exquisitae, defectu profectum existimes, vehementer etiam atque etiam abs te peto. Quod superest, a me omnia summa in te studia, officiaque nullo non tempore exspecta. Ego profecto, quae pertinere ad te intelligam, studiosissime omnia, diligentissimeque curabo: atque incredibilis tuae erga me humanitatis indulgentiaeque memoriam conservabo. Vale, rebusque meis fave. Dab. e Musaeo ipsis Kal. Jun., anno 1770.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 In edit. titulus: Alexandri Magni regis Macedonum et Dindimi regis Bragmanorum de philosophia per litteras collatio. In Edit.: Sed quia vestra excellens offertur industria, etc., ubi Bissaeus legendum putat, fertur, et infra loco inducit, inducere. Sed omisso verbo offertur, ut in ms., nulla alia opus est correctione. In edit. titulus: Prima responsio Dindimi regis contra Alexandrum regem Magnum Macedonum. In edit: Nunc tamen ex me indubitanter percipe, rerum fide contentus ad beate vivendum, quales habeamur agnoscens. In Edit.: Sed quas tellus ferro inviolata producit, mensam epulis oneramus. In Edit.: Sed diuturnis gaudiis intemerate defruimur. Haec sapiunt disciplinam Stoicorum. Unde Cleanthes dicebat, summum hominis finem esse ὁμολογουμένως τῆ φύσει ζῆν, vel, συμφώνως τῆ φύσει ζῆν: quod alii dicebant, intra naturae finem vivere, item, naturam sequi. Vid. Budd. Hist. philos. cap. 4, pag. 261. [MARTINI.] In Edit., Vescendi causa secta litorum retibus non rimamur. P. Rieberer legendum videbatur: Nec quodquam vel in minimam servitutem exigimus corpus, quod solum, etc. Sed melior forte est lectio in editis: Nec quenquam vel minima servitute affligimus, praeter corpus, quod solum animo famulari debere censemus. Videtur notari terra Puteolana, navigiis quaquaversum auferri solita. [P. RIEBERER.] In Edit.: Ne cui nostrum vetus oceani possessio mulctetur: ibi cubicula nobis aprica, ubi fuerat quondam procellosa navigatio; dum terrarum dilatare quodammodo molimina angustiora; et defectui creatoris, etc. Hanc lectionem vix anteferendam censeo lectioni ms. [MARTINI.] In Edit.: Cujus geminus nobis usus est mansionis; quia dum vivimus proficit vitae; dum morimur sepulturae . . . . . nulla vestis fucato colore contexitur. P. Rieberer legendum putat: Tutius, quam tegula nos defendit spelunca, cujus, etc. In Edit.: Nec in ira vivum corpus morti invehimus alterius. In Edit.: In hominibus conspiciendis, sterilitatis ob causam, minime Deum suo jure privamus. Horat. lib. III, od. 16, vers. 8; Virg. Aen. lib. VI, vers. 140; Ovid. Metam. lib. XIV, vers. 112 et seqq. Hac vox deest in manuscripto. In Edit.: Pestilentiam Bragmani non patimur; neque enim foedis actibus temeramur; coelum semper temperiem tenet apud nos: cum temporibus natura concordat, ut vices suas elementa non offensa custodiant. In Edit.: Quid enim mimus hic faciet, ubi nullum vestigium, quod ridendum de nobis possit exhibere? Quid tragoedus agat, nihil inveniens cum clamore? Ita mendose legitur in ms. Edita ita habent: Temporibus septa ac pampineis cincta redimiculis comitantur, quod Edoardus Bissaeus ita corrigendum censet: Temporibus septi ac pampineis cincti. Cl. P. Rieberer. ms. ita corrigit: Tempora speciosa ac pampineis cincta, etc. In Edit.: Vagique delphini aequoris madidas undas atque saltus innocenter exercerent. In edit.: Quae commeantibus tam saeva pericula praebeant. In Edit.: Nec aliis inferre dulce est, quod nobis moerorem generat, cum infertur. In Edit.: Et sic in eo multiplicata sunt membra disposita. Item alios Deos fingitis in coelo consistere. In Edit.: Tantaque hominis fabrica Diis, quos dicitis, vestris dominando contradicitur, nulla parte corporei domicilii vestris sedibus reservata. In Edit: Hi illi cruciatus tartarei . . . decantati, qui, etc. Id est, pro necessariis molesta. [P. RIEBERER.] Edit.: Cum ergo caecitatis vestrae tenebras certe ceu cernentibus applicatis et animum vestrum tali convitio sauciatis, non sinitis, etc. Nec ms., nec editi lectionem, per periodorum leges, admittere possis. Forte sic scribendum: Cur ergo, caecitatis vestrae tenebras recte cernentibus applicantes, et animum vestrum tali supplicio sauciantes, non sinitis, ut vestris miseriis lacrymas saltem, quod est extremum munus pereuntium, dependamus? [MARTINI.] Adstipulandum censeo editi lectioni. [ID.] In Edit.: Nam vobis item bonorum usus interdictus est, ut illis cruciatibus, quos criminosis, etc. Vera lectio, ita fortassis restituenda: Nam vobis ita bonorum usus interdictus est, ut illis. Cruciatus, quos criminosis; etc. In Edit.: Arbiter inquam de vestris moribus Deus auctor praesens erit. In Edit.: Sed nec gloria dicenda est, quam sibi quisque non dederit. In Edit.: Illa, quia non videt, ista, quia non habet, ut cupiat. R. P. Rieberer hunc textum mutilatum censet, et ita ex conjectura restituit: Manet igitur causa peccati, quandiu presto est cupiditas noxae, quam is solus effugit, qui, etiam si posset, non subiret. Edita vero concordant cum ms. In Edit.: Et non solum rebus, sed etiam aetatibus immutatur. Potius quam leguntur, id quod per lituram ms. discerni nequit. [RIEBERER.]

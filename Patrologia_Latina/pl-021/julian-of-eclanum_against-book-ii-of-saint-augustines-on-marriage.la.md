@@ -1,17 +1,17 @@
 ---
-id: pl.021.6230
-sigla: pl.21.against-book-ii-of-saint-augustines-on-marriage
+id: pl.021.6230.la
+work: pl.021.6230
 title: "Against Book II of Saint Augustine's On Marriage"
-work: "Against Book II of Saint Augustine's On Marriage"
 creator: "Julian of Eclanum"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6230.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Against Book II of Saint Augustine's On Marriage
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Julian of Eclanum  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Adversus librum II Sancti Augustini de nuptiis
 AD FLORUM ADVERSUS LIBRUM II SANCTI AUGUSTINI DE NUPTIIS LIBRI OCTO.

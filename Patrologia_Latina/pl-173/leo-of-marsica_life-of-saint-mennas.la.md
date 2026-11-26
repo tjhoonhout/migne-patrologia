@@ -1,17 +1,17 @@
 ---
-id: pl.173.6375
-sigla: pl.173.life-of-saint-mennas
+id: pl.173.6375.la
+work: pl.173.6375
 title: "Life of Saint Mennas"
-work: "Life of Saint Mennas"
 creator: "Leo of Marsica"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6375.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Life of Saint Mennas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Leo of Marsica  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Vita S. Mennatis
 LEONIS MARSICANI VITA S. MENNATIS.(Exstat in codice bibliothecae Casinensis signato num. 413. Prologum et Epilogum edidit Gattula Hist. Casin. t. I, p. 188 et 911.)
@@ -31,13 +30,13 @@ Vitam et conversationem egregii confessoris Christi Mennatis 1 , necnon et trans
 ### EPILOGUS.
 
 
-[0992B] {#pl.173.0992b}
+[992B] {#pl.173.992b}
 EPILOGUS.
 
 
-[0991] {#pl.173.0991}
+[991] {#pl.173.991}
 « Haec tantisper de vita et conversatione beatissimi confessoris Christi Mennatis, materiam luculentissimi doctoris, et sanctissimi papae Gregorii magistram et cooperatricem habentes, imperito licet sermone descripsimus satagentes, et vestrum (Oderisium primum abbatem alloquitur) imperium, in quantum possibile fuit implere, et voluntati, ac devotioni praedicti magnifici (Roberti) comitis (Calatiani) satisfacere. Ortum sane ipsius, et obitum juxta morem, qui in plerisque sanctorum gestis invenitur idcirco praesentibus litteris non inserimus, quia qui, vel qualis, quove tempore exstiterit nusquam reperientes, et mendacium quod et Deus odit, et occidit animam, omnimodis praecaventes incerta pro certis astruere nolumus, » etc. Et initio Translationis hujus sancti subdit: « Sed libet jam translationis ejus historiam secundum certissimam fidem gestorum ad fidelium populorum notitiam litteris tradere, ut nulli deinceps de tantae hujus solemnitatis origine prorsus expediat dubitare, » etc.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Mennas seu Menna eremiticam vitam saeculo VI duxit in Samnitibus: cujus praecipuum studium semper fuit nihil in hoc mundo habere, nihil quaerere, omnesque ad se charitatis causa venientes ad aeternae vitae desideria accendere; multis clarus virtutibus ad superos evolavit anno a Christo nato 583, sepultus eo ipso in loco quem vivens solitarius incoluerat. Ejus meminit Martyrologium Romanum ad diem Novembris undecimam nis verbis: « n provincia Samnii S. Mennae solitarii, cujus virtutes et miracula sanctus Gregorius papa commemorat, » nimirum lib. III Dialogorum, cap. 26, ubi de eo ex professo agit. Vitam et Acta translationis, quae, urgente potissimum Roberto inclyto comite, anno 1094 facta est, descripsit Leo Marsicanus Casinensis monachus et S. R. E. cardinatis Ostiensis auctor coaevus.

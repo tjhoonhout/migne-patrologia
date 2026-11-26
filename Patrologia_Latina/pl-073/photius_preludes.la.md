@@ -1,17 +1,17 @@
 ---
-id: pl.073.7692
-sigla: pl.73.preludes
+id: pl.073.7692.la
+work: pl.073.7692
 title: "Preludes"
-work: "Preludes"
 creator: "Photius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7692.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Preludes
@@ -19,17 +19,16 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Photius  
 **Series**: PL 73  
 **Columns**: 73  
-
 [73] {#pl.73.73}
 Praeludia
 PRAELUDIA AD LIBRUM QUINTUM. DE LIBRI HUJUS APUD GRAECOS INSCRIPTIONE, MATERIA, DIVISIONE, UTILITATE. Photius patriarcha Constantinopolitanus Bibliothecae suae cod. 198.
 559 Legimus Sanctorum Virorum Librum, qui ipsorum vitas et recte facta narrabat, ad spiritualem profectum atque utilitatem.
 
 
-[0851B] {#pl.73.0851b}
+[851B] {#pl.73.851b}
 Epitoma autem erat, ut apparet, et comprehensio magni, quem vocant, Limonarii, (seu Prati spiritualis) quo et vitae opera narrantur, tum Magni Antonii et aequalium, tum eorum qui post eos floruerunt. Quemadmodum et qui dictus est Hortulus novus, his recentiorum ad aetatem usque Heraclii, et paulo etiam viciniorum Vitas, religiosasque exercitationes describit.
 Verum hic liber in duo et 560 viginti contractus, argumenta eorum cujusque utilitatem et obtinendi rationem, variis narrationibus expositam habet. I. Igitur horum caput admonitio est ad perfectionis profectum, et a variis quidem illa instituta personis. II. Tranquillae vitae ac solitariae fructum ostendit. III. De continentia agit, quam non in victu duntaxat, sed et in reliquis animi motibus similiter exercendam docet. IV. Ut se munire quisque debeat adversus insurgentes a fornicatione pugnas. V. De paupertate, utque vitare avaritiam oporteat. VI. De patientia et fortitudine. VII. Nihil esse per ostentationem agendum. XVII. De iis qui visiones viderunt 3 note VIII Non oportere quemquam judicare. IX. De discretione. X. Sobrium (sive circumspectum) semper esse oportere. XI. Assidue esse et cum attentione precandum. XII. Hospitalitatem esse ac misericordiam cum hilaritate exercendam. XIII. Obedientiam docet. XIV. De humilitate. XV. De malorum tolerantia. XVI. De dilectione. . XVIII. De senibus qui miracula patrarunt. XIX. De variorum sanctorum Patrum vita Deo grata XX. Aliquot eorum qui in monastica exercitatione consenuerant, scite dicta. XVI. Collationes continet senum inter ipsos de suis considerationibus. XXII. 561 Ad haec omnia et ultimum caput sententias continet Hesychii presbyteri Jerosolymitani. Quibus et liber hic totus absolvitur Utilissimus profecto iis, si quis alius, qui ad coelestem haereditatem parandam vitam suam componunt. Adhibet idem quam promiserat, perspicuitatem quoque; alioqui caetera talis, qualis iis aptus sit viris, qui non de verbis laborent, sed omnem operam atque conatum in operibus exercendis ponant. Ἀνεγώσθη ἈΝΔΡΩΝ ἈΓΙΩΝ ΒΙΒΛΟΣ, πολιτείας τε αὐτῶν καὶ κατορθώματα πρὸς ψυχικὴν προκοπὴν καὶ ὠφέλειαν ἀπαγγέλλουσα. Συγκεφαλαίωσις δ ἦν, ὡς ἔοικε, καὶ σύνοψις τοῦ ΜΕ ΓΑΛΟΥ καλουμένου ΛΕ ΙΜΩΝΑΠΙΟΥ, ὃ ἀπαγγέλλει τοὺς βίους καὶ τὰ ἔργα τῶν περὶ Ἀντώνιον τὸν Μέγαν, καὶ τοὺς ἑξῆς ἀκμασάντων. Ὥσπερ γὰρ τὸ καλούμενον ΝΕ ΟΝ ΠΑΡΑΔΕ ΙΣΙΟΝ[Al., παράδεισιν], τὰς τῶν ἔτι νεωτέρων μέχρις Ἢρακλείου τοῦ βασιλέως, καὶ μικρὸν ἔτι προσωτέρω πολιτείας καὶ τοὺς ἀσκητικοὺς ἀγῶνας ἀναγράφει. Ἀλλ οὖν τὸ προκείmgr;ενον βιβλίον εἰς δύο καὶ εἴκοσι συγκεφαλαιούμενον ὑποθέσεις, ἑκάστης αὐτῶν καὶ τὸ χρήσιμον καὶ τὴν κτῆσιν διαφόροις διηγήμασιν ἐμφανίζει. Ὧν τὸ μὲν πρῶτον κεφάλαιον παραίνεσιν εἰς προκοπὴν τελειότητος ἐκ διαφόρων προσώπων περιέχει. Τὸ δεύτερον δὲ, τὸ ἀπὸ τῆς ἡσυχίας δείκνυσι κέρδος. Τὸ τρίτον περὶ ἐγκρατείας διαλαμβάνει, καὶ ὡς δεῖ τὴν ἐγκράτειαν μὴ βρώμασι [Al., βρωμάτων] μόνον, ἀλλὰ καὶ τῶν λοιπῶν τῆς ψυχῆς κινημάτων ὁμοίως ποιεῖσθαι. Τὸ δὲ τέταρτον, πῶς δεῖ ἀσφαλίζεσθαι ἡμας πρὸς τοὺς ἀπὸ τῆς πορνείας ἐπανισταμένους ἡμῖν πολέμους. Τὸ δὲ πέμπτον, περὶ ἀκτημοσύνης, καὶ ὡς δεῖ καὶ τὴν πλεονεξίαν φυλάττεσθαι. Περὶ ὑπομονῆς δὲ καὶ ἀνδρείας τὸ ἕκτον. Καὶ τὸ ἕβδομον, ὅτι δεῖ μηδὲν πρὸς ἐπίδειξιν ποιεῖν. Καί τὸ ὄγδοον, ὅτι οὐ δεῖ τινα κρίνειν. Περὶ διακρίσεως δὲ τὸ θ'. Τὸ δὲ δέκατον, περὶ τοῦ δεῖν ἀεὶ νήφειν. Καὶ τὸ ἑνδέκατον, ὅτι δεῖ ἀδιαλείπτως καὶ ἐν νήψει προσεύχεσθαι. Καὶ τὸ δωδέκατον, ὡς φιλοξενεῖν δεῖ καὶ ἐλεεῖν ἐν ἱλαρότητι. Περὶ ὑπακοῆς ἐκδιδάσκει [Al., καὶ διδασκαλίας] τὸ τρισκαιδέκατον. Τὸ δὲ τεσσαρεσκαιδέκατον, περὶ ταπεινοφροσύνης. Καὶ τὸ πεντεκαιδέκατον, περὶ ἀνεξικακίας. Περὶ ἀγάπης δὲ τὸ ἑξκαιδέκατον. Τὸ μέν τοι ἑπτακαιδέκατον, περὶ διορατικῶν. Καὶ τὸ ὀκτωκαιδέκατον, περὶ σημειοφόρων γερόντων. Τὸ δὲ ιθ, περὶ πολιτείας θεοφίλους διαφόρων πατέρων. Καὶ λοιπὸν τὸ εἰκοστὸν, ἀποφθέγματα τῶν ἐν ἀσκήσει γηρασάντων. Ε ἶτα τὸ πρῶτον καὶ εἰκοστὸν διαλέξεις εἰσάγει γερόντων περὶ λογισμῶν πρὸς ἀλλήλους. Καὶ τὸ ἐπὶ πᾶσι δεύτερον καὶ εἰκοστὸν, Ἡσυχίου πρεσβυτέρου Ἱεροσολύμων γνώμας περιέχει. Ἐν οἷς καὶ ὁ συμπὰς τοῦ βιβλίου ἀπαρτίζεται λόγος. Χρειωδέστατος καθεστὼς, εἴπερ τι ἄλλο, τοῖς ἐπὶ τῶ κλήρω τῶν οὐρανῶν τὸν βίον ἀσκουμένοις. Ἔχει καὶ κατὰ τὴν ἐπαγγελίαν, καὶ τὸ σαφὲς, καὶ τ ἄλλα τοιοῦτος, οἷος ἂν γένοιτο ἀνδράσιν ἁρμόζων πρὸς μὲν τὸν κατὰ λόγους ἀγῶνα μήδ ἐπεστραμμένοις, πάντα δὲ τὸν πόνον καὶ τὴν σπουδὴν εἰς τὴν ἐπὶ τοῖς ἔργοις ἄσκησιν ἀναδεδεγμένοις.
 
 
-[73] {#pl.73.73}
+[73] {#pl.73.73.2}
 Graeco incerto .] Graecum aliquem hujus libri auctorem esse satis constat ex Photio, qui Graeco exemplari usus, et interprete qui ex Graeco vertit; incertum tamen esse, quidquid aliqui divinarint, Photius indicat, qui nullius nomen exprimit. Vide dicta proleg. gener. 7, 8. Pelagio. ] Consule quae de hoc notavi prolegomeno generali 14. Photius. ] Certum est, librum, cujus Photius Graece suo tempore exstantis meminit, hunc eumdem esse, quem hic Latine habes, translatum partim a Pelagio. S. R. E. diacono, libro hoc V, partim a Joanne subdiacono S. R. E., libro IV, quem librum, qui apud Graecos et Latinos unicus est, in duos distinximus ob diversos interpretes, ita nobis Sigeberto Gemblacensi praeeunte libro De viris illustribus cap. 116, 117. Citat tamen duo Photius, quae Latino exemplari videntur deesse. Primo deest hic liber, quem Photius vocat, numero 21 qui Collationes continet senum inter ipsos, de suis considerationibus. Non enim ille hoc quidem loco comparere videtur, sed habetur hic in fine libri VII, a Paschasio S. R. E. diacono e Graeco translati, hoc titulo: De meditationibus XII anachoretarum, quod Graece exstat in Augustana Bibliotheca, cod. 78, n. 2, diciturque in Catalogo ejusdem Bibliothecae: Narratio de XII Patribus, qui convenerunt de suis ipsorum recte factis. Secundo deest hic liber quem Photius habet numero 22. Non enim hic habes gnomas seu sententias Hesychii, sed prodiere eae tum Graece tum Latine duabus centuriis, ad Theodulum, separatim vulgatae a Joanne Pico Lutetiae, anno Christi 1563 typis Frederici et Guilielmi Morellii, post opuscula Marci anachoretae; si tamen eaedem sententiae illae sunt, quas Photius citat cum libro Hesvchii edito. The Latin and Greek versions of the following text are printed in parallel in Migne. De iis qui visiones viderunt. ] Ita διορατικὸν vertit Schottus noster, et inde librorum editorum corrigendamἐπιγραφὴν existimavit. Videndum num potius ex Editis haec versio sit interpolanda: De praevidentia (seu pervidentia) et contemplatione. Nam διοράω est transpicio, quo Latino verbo utitur Lucretius et Lactantius, vel perspicio. Unde διορατικὸς, perspicax ad internoscendum, uti usurpat Chrysostomus, Damascenus, Aphrodisaeus. Vide Budaeum. Hinc in Athanasio, de Vita sancti Antonii: Ἐγὼ γὰρ πιστεύω, ὅτι καθαρεύουσα ψυχὴ πανταχόθεν, καὶ κατὰ φύσιν ἑστῶσα, δύναται, διορατικὴ γενομὲνη, πλείονα καὶ μακρότερα βλέπειν τῶν δαιμόνων. Quae vertit David Haeschelius: « Persuasissimum enim habeo, animum a perturbationum sordibus vacuum, et natura constantem, dono perspicacitatis imbutum, longe plura et remotiora quam daemones perspicere posse. Sozomenus, l. I, c. 13, de sancto Antonio: Ε ἰ δὲ καὶ τούτου, φησὶ, μέλει τῶ, καθαρεύετω τὴν ψυχὴν· τουτὶ γὰρ δύνασθαι διορατικὴν αὐτὴν ποιεῖν, καὶ τῶν ἐσομένων ἐπιστήμονα, τοῦ Θεοῦ τὸ μέλλον προαναφαίνοντος: Quod si hujus rei (dicere solitus est) cura cuiquam sit, animum omni labe purget; nam illud solum posse eum perspicacem efficere, et rerum futurarum scientem, Deo videlicet quod futurum sit praesignificante. »

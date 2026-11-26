@@ -1,17 +1,17 @@
 ---
-id: pl.045.1015
-sigla: pl.45.on-predestination-and-grace
+id: pl.045.1015.la
+work: pl.045.1015
 title: "On Predestination and Grace"
-work: "On Predestination and Grace"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1015.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # On Predestination and Grace
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Uncertain author  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 De praedestinatione et gratia
 DE PRAEDESTINATIONE ET GRATIA, SUSPECTI AUCTORIS LIBER.
@@ -125,5 +124,5 @@ CAPUT XVI.
 19. Hanc itaque divinam electionem non meritis reddi, sed sola volentis munificentia donari hominibus, Moyses cum jam tunc quamvis carnalem populum doceret, ostendit. Sic enim evidenter in Deuteronomio dicit ad populum: Ecce Domini Dei tui coelum est, et coelum coeli, terra et omnia quae sunt in ea: verumtamen patres vestros elegit Dominus diligere eos, et elegit semen eorum post ipsos, vos prae omnibus gentibus. Et adjecit: Circumcidimini ergo a duritia cordis vestri, et cervicem vestram ne induretis amplius. (Deut. X, 14-16) . Sed hanc in eis mansisse duritiam cordis, sicut supra jam diximus, beatus Stephanus cum Judaeos increparet, ostendit. In Actibus enim Apostolorum ipse sic dicit: Dura cervice et incircumcisi corde et auribus, vos semper Spiritui sancto restitistis (Act. VII, 51) . Unde dura cervix in illo populo, qui ex omni mundo electus est, qui de servitute decem miraculis meruit liberari, cui lex data est, cujus saluti ora Prophetarum omnium militarunt, ex quo factus secundum carnem et ad quos missus est Christus; nisi quia caecitas ex parte in Israel facta est, donec Israel adoptatus ex plenitudine gentium, intraret in regnum; et conclusit in incredulitate omnes Dominus, ut omnes indigerent misericordia Salvatoris? Cujus divini consilii sacramenta perstringens, et majestatis mysterium, quae quamvis magnitudine revelationum noverat, tamen pro humana infirmitate succumbens etiam ille qui prius persecutor et blasphemus 25 vas electionis meruit nominari, miratus exclamat, O altitudo divitiarum sapientiae et scientiae Dei! et inscrutabiles vias ejus, et inscrutabilia confitens Dei esse judicia (Rom. XI, 25, 35) . Cum illo ergo, quando de talibus quaeritur, admiremur; et manente sententia, quod non sit iniquitas apud Deum, siquidem illud quod quaeritur, modum nostri sensus excesserit, et intellectus nostri non dignatur angustias, in illa justitiae, misericordiae, praescientiaeque divinae plenitudine permanere inconcussa aequitate fateamur: ne de superioribus divinae voluntatis arcanis aliter quam modus conditionis nostrae patitur disputantes, Dei justitiam relinquamus, et nostram statuere cupientes (Id. X, 3) , in imam contumaciae voraginem decidamus.
 
 
-[45] {#pl.45.45}
+[45] {#pl.45.45.2}
 Victorini codices omittunt, confusa. Fulgentiana editio hic addit, qui. Et paulo post habet sic: per hoc quod videmus semper parvulos mori, cogimur confiteri semper parvulos nasci cum peccato originali. In Mss., manente. In Mss., libertatem. Mss., in vecorde. Corb. Ms., pie dicta sint. In Mss., manente. Sic Mss. At editi, gratiam Creatoris. Editio Fulgentiana, impetus. Eadem editio Fulgentiana, miserantis Editio Fulgentiana, vias mandatorum ejus boni ingenii intelligentia nosceremus. Mss., eorum gesta canonica veritate. Editio Fulg., ejus gesta cum omni veritate. Corbeiensis Ms., ejus gesta canonica auctoritate. Editio Fulgentiana, nunquam pro bonis gratia. Eadem editio, ipsis Dei gratiam deserentibus. Eadem editio, continuata. Sic Fulg. et Mss. At apud Lov., promissi effectum. Paulo post cum manuscripti habeant, ubi sine; in editis legebatur, ut sine. Editio Fulgentiana, sibi ipsi si sufficiat humana natura. Eadem editio, contra Deum defensor arbitrii. Editio Fulg., quia justa Dei judicia contemnens, homo Deum, etc. Fulg. et Mss., et contumaciam Locus mendosus; certe legendum est, aegrotabant . . . jacebant. [M] Mss., manente. Victorini Mss., hanc quidam videntur aliquid. Editi, hanc qua videmur aliquam. Emendantur ex Mss. Fulg., quaerat. Fulg. et Mss. Victorini, qui pro persecutionibus et blasphemiis.

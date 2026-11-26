@@ -1,17 +1,17 @@
 ---
-id: pl.163.8738
-sigla: pl.163.miracles-of-st-james
+id: pl.163.8738.la
+work: pl.163.8738
 title: "Miracles of St. James"
-work: "Miracles of St. James"
 creator: "Vincent of Beauvais; Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1375"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8738.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Miracles of St. James
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Vincent of Beauvais; Various authors  
 **Series**: PL 163  
 **Columns**: 163–1375  
-
 [163] {#pl.163.163}
 Miracula S. Jacobi
 LIBELLUS MIRACULORUM S. JACOBI APOSTOLI.(VINCENTIUS Bellovacensis, Speculum historiale, tom. IV, lib. XXVII, cap. 30.)

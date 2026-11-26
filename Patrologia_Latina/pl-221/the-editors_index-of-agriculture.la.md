@@ -1,25 +1,24 @@
 ---
-id: pl.221.3933
-sigla: pl.221.index-of-agriculture
+id: pl.221.3933.la
+work: pl.221.3933
 title: "Index of agriculture"
-work: "Index of agriculture"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0553"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–553"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3933.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of agriculture
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0553  
-
+**Columns**: 221–553  
 [221] {#pl.221.221}
 Index agriculturae
 CCXXI. INDEX AGRICULTURAE. ALPHABETICE REVOCANS QUIDQUID DIXERE PATRES CIRCA SOLI CULTURAM ET PRODUCTIONEM, INSTRUMENTA RUSTICA, TEMPORA APTIORA, ETC., ETC.
@@ -34,7 +33,7 @@ INDEX AGRICULTURAE.
 Acetabulum quasi aceta ferum, S. Isidorus, LXXXII, 715 .
 
 
-[0545] {#pl.221.0545}
+[545] {#pl.221.545}
 Acetum vel quia acutum vel quia aquatum, S. Isidorus, LXXXII, 712 ; Rabanus Maurus., CXI, 596 .
 Aedificia rustica: casa, tugurium, tesqua, magalia, S. Isidorus, LXXXII, 552 ; Rabanus Maurus, CXI, 409 .
 Afractum, quod Latine spumeum vocatur, S. Isidor., LXXXII, 710 .
@@ -56,7 +55,7 @@ Arbores, S. Isidorus, LXXXII, 606 - 623 ; Rabanus Maurus, CXI, 508 , 511 .--Vide
 Arca dicta quod arceat visum, S. Isidorus, LXXXII, 719 ; Rabanus Maurus, CXI, 604 .
 
 
-[0546] {#pl.221.0546}
+[546] {#pl.221.546}
 Area dicta a planitie atque aequalitate, S. Isidorus, LXXXII, 554 .
 Areolae concavo fiunt lapide, aquam ad hortum vehunt, Hugo de S. Victore, CLXXVII, 137 .
 Aretina vasa ex Aretio dicta, S. Isidorus, LXXXII, 715 .
@@ -85,7 +84,7 @@ Carnes dictae quia charae sunt vel a creando, S. Isidorus, LXXXII, 709 ; Rabanus
 Carpentum quasi carrum pompalicum, S. Isidorus, LXXXII, 724 ; Rabanus Maurus, CXI, 608 .
 
 
-[0547] {#pl.221.0547}
+[547] {#pl.221.547}
 Carrum a cardine rotarum dictum, S. Isidorus, LXXXII, 723 : Rebanus Maurus, CXI, 608 .
 Caseus vocatur quod careat sero quasi careum, S. Isidorus, LXXXII, 710 ; Rabanus Maurus, CXI, 593 .
 Catenatum quod capiendo teneat, S. Isidorus, LXXXII, 725 ; Rabanus Maurus, CXI, 610 .
@@ -128,7 +127,7 @@ Elixum quod in aqua sola decoquitur, S. Isidorus, LXXXII, 709 ; Rabanus Maurus, 
 Esca, quia eam os capit, S. Isidorus, LXXXII, 706 ; Rabanus Maurus, CXI, 587 .--De escis, S: Isidorus, LXXXII, 705 - 711 ; Rabanus Maurus, CXI, 587 - 594 .
 
 
-[0548] {#pl.221.0548}
+[548] {#pl.221.548}
 Faecula, uva pinguis, decocta usque ad crassitudinem, S. Isidorus, LXXXII, 713 .
 Faex dicta quod sese vasis emergendo affigat, S. Isidorus, LXXXII, 711 .
 Falcastrum, a falcis similitudine vocatum, S. Isidorus, LXXXII, 725 ; Rabanus Maurus, CXI, 611 .
@@ -171,7 +170,7 @@ Insitio dicitur, cum fisso trunco surculus fecundae arboris sterili inseritur, S
 Intermissio est qua alternis annis ager vacuus vires recipit, S. Isidorus, LXXXII, 598 .
 
 
-[0549] {#pl.221.0549}
+[549] {#pl.221.549}
 Instrumenta equorum, S. Isidorus, LXXXII, 727 ; Rabanus Maurus, CXI, 612 .
 Instrumenta hortorum, S. Isidorus, LXXXII, 726 ; Rabanus Maurus, CXI, 612 .
 Instrumenta rustica, S. Isidorus, LXXXII, 705 - 725 ; Rabanus Maurus, CXI, 610 .
@@ -218,7 +217,7 @@ Minutal vocatum quod fiat de piscibus, S. Isidorus, LXXXII, 710 .
 Mala a rotunditate sui vocata, ut mala pomorum, S. Isidorus, LXXXII, 718 ; Rabanus Maurus, CXI, 603 .
 
 
-[0550] {#pl.221.0550}
+[550] {#pl.221.550}
 Mulgarium vas in quo mulgentur pecora, S. Isidorus, LXXXII, 717 ; Rabanus Maurus, CXI, 601 .
 Mulsum ex melle mistum, S. Isidorus, LXXXII, 713 .
 Mustum est vinum a lacu statim sublatum ( mus, humus ), S. Isidorus, LXXXII, 712 .--Mistum vinum dulce est, ventrem inflat, Hugo de S. Victore, CLXXVII, 153 .
@@ -260,7 +259,7 @@ Poculum a potando, S. Isidorus, LXXXII, 716 ; Rabanus Maurus, CXI, 599 .
 Pollis, S. Isidorus, LXXXII, 709 .
 
 
-[0551] {#pl.221.0551}
+[551] {#pl.221.551}
 Postella, post sellam, S. Isidorus, LXXXII, 728 .
 Potus, S. Isidorus, LXXXII, 711 ; Rabanus Maurus, CXI, 594 .
 Prandium, ab apparatu edendi dictum, S. Isidorus, LXXXII, 707 ; Rabanus Maurus, CXI, 589.
@@ -308,7 +307,7 @@ Serere quid sit, S. Isidorus, LXXXII, 599 .
 Seriola, S. Isidorus, LXXXII. 717 ; Rabanus Maurus, CXI, 601 .
 
 
-[0552] {#pl.221.0552}
+[552] {#pl.221.552}
 Serrula, S. Isidorus, LXXXII, 725 .
 Sicera est omnis potio quae extra vinum inebriare potest, S. Isidorus, LXXXII, 713 .
 Sicula, S. Isidorus, LXXXII, 717 ; Rabanus Maurus, CXI, 600 .
@@ -351,5 +350,5 @@ Vinum, inde dictum quod ejus potus venas sanguine cito repleat, S. Isidorus, LXX
 Vites, S. Isidorus, LXXXII, 602 , 603 , 604 ; Rabanus Maurus, CXI, 506 .
 
 
-[0553] {#pl.221.0553}
+[553] {#pl.221.553}
 Vomer dictus quod vi humum eruat, seu ab evomendo terram, S. Isidorus, LXXXII, 725 ; Rabanus Maurus, CXI, 610 .--Incertum utrum specialiter vomere aut aratro terram vertere instituit Ceres, S. Isidorus, LXXXII, 597 .

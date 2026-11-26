@@ -1,17 +1,17 @@
 ---
-id: pl.152.2056
-sigla: pl.152.older-life
+id: pl.152.2056.la
+work: pl.152.2056
 title: "Older Life"
-work: "Older Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 152"
+authority-type: father
+edition: "PL 152"
 columns: "152"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2056.xml)"
 status: current
-anchors: "sigla.reference — {#pl.152.colN}"
+anchors: "migne-column — {#pl.152.colN}"
 ---
 
 # Older Life
@@ -19,106 +19,105 @@ anchors: "sigla.reference — {#pl.152.colN}"
 **Author**: Uncertain author  
 **Series**: PL 152  
 **Columns**: 152  
-
 [152] {#pl.152.152}
 Vita antiquior
 VITA ANTIQUIOR, Auctore primorum quinque Carthusiae priorum chronologo anonymo, Ex antiquissimo bibliothecae Carthusianorum Coloniensium ms. deprompta .
 CAPUT UNICUM.
 
 
-[0481D] {#pl.152.0481d}
+[481D] {#pl.152.481d}
 Occasio conversionis S. Brunonis: solitudinem petere statuit, alios in idem propositum attrahit, Gratianopolim pergit, in Carthusiae eremum secedit, ad pontificem, ex hac evocatus, se confert, solitudinem repetendi facultatem ab eo impetrat; in Turritanam Calabriae eremum se abdit, ibique moritur.
 
 
-[0482D] {#pl.152.0482d}
+[482D] {#pl.152.482d}
 1. Anno Dominicae incarnationis 1082 vel circa illum, dum solemne studium floreret Parisiis, praecipue in philosophia et theologia, et jure canonico, sicut generaliter consuevit, tale prodigium ibi dicitur accidisse. Quidam enim doctor praecipuus, et vita, ut videbatur, fama atque doctrina et scientia inter omnes doctores Parisienses excellenter honoratus, et mirabiliter gratiosus, gravi et ultima infirmitate praeventus, non diu decumbens diem clausit extremum.
 
 
-[0483A] {#pl.152.0483a}
+[483A] {#pl.152.483a}
 2. Cumque tota die, qua defunctus est, more Parisiensi in aula, funere in feretro decumbente, fuissent continue decantata divina officia, in crastino mane, congregata ibidem universitate 2 Parisiensi tam scholarium quam doctorum, ut tam honorabili viro solemnem et honorabilem praeberent funeralis officii sepulturam, cum reverendi viri feretrum, in quo funus jacebat, vellent elevare ad ecclesiam deferendum, subito, cunctis stupentibus, qui mortuus videbatur et erat, elevato capite, resedit in feretro, et, omnibus audientibus, alta et terribili voce clamabat: Justo Dei judicio accusatus sum, et, hoc dicto, caput deposuit, et decubuit mortuus, sicut prius.
 
 
-[0483B] {#pl.152.0483b}
+[483B] {#pl.152.483b}
 3. Qua voce cuncti attoniti et territi deliberaverunt, ipsum illo die nullo modo fore sepeliendum, sed usque in crastinum reservandum. Mane ergo sequenti cum multitudo maxima convenisset, et dictum funus, sicut prius, vellent ad ecclesiam deportare, defunctus, sicut prius, elevato capite, dolorosa et terribili voce intonuit: Justo Dei judicio judicatus sum.
 4. Quam vocem multitudo, quae aderat, clare intelligens et audiens stupuit plus quam prius, et alterutrum conquirentes quid sibi vellent innuere tam insoliti et inexperti defuncti clamores, adhuc determinaverunt ipsum ad aliud crastinum usque nullatenus tumulandum. Tertio vero die cum propter ista prodigia civitas convenisset, et funus, cunctis praeparatis, vellent ad tumulum deportare, defunctus, sicut prius, jam tertio altissimo et moestissimo clamore personuit: Justo Dei judicio condemnatus sum 3 .
 
 
-[0483C] {#pl.152.0483c}
+[483C] {#pl.152.483c}
 5. Qua horribili sententia audita, quasi omnes immenso fuerunt timore et tremore percussi, certi facti de condemnatione tanti viri, qui inter alios et super alios videbatur honestate vitae, claritate famae, dignitatis excellentia, et multiplici scientia ac sapientia praefulgere. Ea tempestate erat ibi magister Bruno 4 , natione Teutonicus, de civitate Colonia non obscuris parentibus natus 5 , ecclesiae Remensis canonicus et ibidem scholarum magister in theologia 6 , qui suprascriptis vocibus salubriter territus atque compunctus allocutus est quosdam socios ibi praesentes infrascriptis vel similibus verbis:
 
 
-[0484A] {#pl.152.0484a}
+[484A] {#pl.152.484a}
 6. « Eia, charissimi, quid faciemus? Omnes simul peribimus, non salvabitur, nisi qui fugerit. Si in viridi haec fiunt, in arido quid fiet? Si homo tantae dignitatis, tantae litteraturae, qui videbatur tam honestae vitae, qui erat tam celebris famae, sic indubitanter damnatus est, quid nos miserrimi homunculi faciemus? Si lugubri voce unius homuncionis tam horribili et stupendo timore et tremore concussi et stupefacti sumus, quid faciemus, dum rugitus leonis, cum extremi judicii tuba aures nostras perculerit? Cum omnes audiemus: Surgite, mortui, venite ad judicium? Quo tunc fugiemus? Quomodo in tam horrendo judicio, ubi columnae coeli contremiscent, et angeli terrebuntur et territi purgabuntur [ an turbabuntur?], apparere poterimus? Ubi tunc latebimus?
 
 
-[0484B] {#pl.152.0484b}
+[484B] {#pl.152.484b}
 7. « Impossibile erit latere, intolerabile apparere; fugiamus igitur a facie gladii Dei, praeoccupemus faciem ejus in confessione, venite adoremus, et procidamus ante Deum, ploremus coram Domino, qui fecit nos. Postquam igitur hodie vocem ejus stupendam audivimus, non obduremus corda nostra, sed exeamus de medio Babylonis, egrediamur Pentapolim, igne et sulphure jam succensam, et exemplo beati Pauli eremitae, beatorum Antonii, Arsenii, Evagrii aliorumque sanctorum cum beato Joanne Baptista antra deserti quaeramus, in montibus nos salvos faciamus, ut aeterni Judicis iram, et sententiam damnationis aeternae, et diluvii [ an diluvium?] peccatorum in arca Noe, et in navicula Petri, in qua Christus ventum et tempestatem cessare fecit, id est, in navi poenitentiae evadere valeamus et pervenire possimus ad portum et tranquillitatem salutis aeternae. »
 
 
-[0484C] {#pl.152.0484c}
+[484C] {#pl.152.484c}
 8. His vel similibus verbis atque sententiis seipsum et quosdam socios alloquens et exhortans deliberaverunt ipse et sex alii probi viri secum abrenuntiare mundo et pompis ejus, et ad perpetuam poenitentiam peragendam eremi deserta competentia quaerere, et ibidem, relictis omnibus divitiis et deliciis et honoribus hujus mundi, accipere singuli cruces suas, et nudi nudum Christum sequi per arctam viam, quae ducit ad vitam, et latam ac spatiosam deserere, quae amatores et sectatores mundi perducit ad supplicia damnatorum.
 
 
-[0485A] {#pl.152.0485a}
+[485A] {#pl.152.485a}
 9. Et ideo, quia audierant famam sanctitatis sancti Hugonis episcopi Gratianopolitani, qui prius aliquo tempore ejusdem magistri Brunonis in scholis creditur socius exstitisse 7 , sancto spiritu inspirante, proposuerunt ad memoratum sanctum episcopum simul accedere, et ejusdem auxilium et concilium requirere, ut in ejus dioecesi, quam audierant multis desertis montibus abundare, mererentur locum congruum obtinere, in quo suum sanctum et salubre propositum possent effectui mancipare. Septem igitur sancti viri suprascripti praedicta de causa ad praedictum sanctum episcopum, duce sancto spiritu, pervenerunt 8 .
 
 
-[0485B] {#pl.152.0485b}
+[485B] {#pl.152.485b}
 10. Et, ut utar omnino verbis scriptis in legenda Vitae S. Hugonis episcopi memorati, per summum pontificem, qui eum canonizavit, approbata, et confirmata 9 : « Adest magister Bruno vir religiosus scientia famosus, honestatis et gravitatis ac totius maturitatis quasi quoddam simulacrum; habebat autem socios magistrum Landuinum, qui post eum prior Carthusiae exstitit, duos Stephanos, Burgensem et Diensem (hi Sancti Rufi canonici fuerant, sed desiderio vitae solitariae eis, abbate favente, sese conjunxerat), Hugonem etiam 10 , quem cognominabant Capellanum, eo quod solus ex eis sacerdotis fungeretur officio 11 , duos laicos, quos appellamus conversos, Andream et Guarinum; quaerebant autem locum eremiticae vitae congruum, necdumque repererant 12 . Hac ergo spe, simul et suavi sanctae conversationis odore trahente, venerunt; quos episcopus, non solum gratanter, sed et reverenter suscepit, tractavit et voti compotes fecit.
 
 
-[0486B] {#pl.152.0486b}
+[486B] {#pl.152.486b}
 11. « Ipso namque consulente et juvante ac concomitante, Carthusiae solitudinem intraverunt atque exstruxerunt anno Domini millesimo octogesimo quarto; episcopatus vero dicti sancti Hugonis quarto 13 . Viderat autem praefatus sanctus episcopus circa idem tempus per somnium in eadem solitudine Dominum suae dignationi habitaculum construentem, stellas etiam septem ducatum sibi prebentes itineris 14 . Erant vero et hi septem; quapropter non istorum tantum, sed et qui successerunt eis, concilia libenter amplexus est, et usque ad mortem Carthusiae habitatores semper fovit, et beneficiis et conciliis; licet vero et prius divini amoris totus arderet incendiis, nec aliter tamen ad disciplinae coelestis exercitia eorum exemplis et familiaritate inferbuit, quam si flammanti quis faci plures alias circumponat ardentes.
 
 
-[0487A] {#pl.152.0487a}
+[487A] {#pl.152.487a}
 12. « Erat cum eis non ut dominus aut episcopus, sed ut socius, sed ut frater numillimus et ad cunctorum, quantum in ipso erat, obsequia paratissimus; adeo ut vir venerabilis Guillelmus prior tunc S. Laurentii 15 , postea S. Theofridi abbas magistro Brunoni etiam ipse non modica religiosa devotione alligatus, beati Hugonis tunc contubernalis, (bini quippe per singulas habitabant cellas) apud magistrum Brunonem non leviter conquereretur quod pene omnia ad humilitatem spectantia intra cellam praeriperet officia episcopus, non saltem secum ut socius, sed potius conversaretur ut famulus.
 
 
-[0487B] {#pl.152.0487b}
+[487B] {#pl.152.487b}
 13. « In tantum autem cremum devotus incolebat et sedulus, ut eum magister Bruno non nunquam exire compelleret, Ite, dicens, ite ad oves vestras, eisque, quod debetis, exolvite. Eo tempore magnae paupertatis et humilitatis ardore succensus dictus episcopus voluit equitaturas suas cunctas vendere, et de ipsarum pretio pauperibus erogare, propriisque pedibus in praedicatione discurrere; sed homo profundi cordis magister Bruno, cujus consiliis non aliter quam praeceptis obtemperabat abbatis, non consensit, timens ne apud se de hoc forsitan extolleretur, aut a caeteris de singularitate judicaretur episcopis, aut, quod dubium non erat, id ipsum propter asperitatem et inaequalitatem consummare non posset itinerum. »
 
 
-[0487C] {#pl.152.0487c}
+[487C] {#pl.152.487c}
 14. Omnia praedicta sunt verba domni Guigonis scripta in Vita S. Hugonis Gratianopolitani episcopi, quae hic inserenda judicavimus, quia in eis primordia fundationis Carthusiae declarantur, et magistri Brunonis excellentia innotescit et in hoc, quod eidem tam venerabilis, tam sanctus episcopus cum tanta reverantia, sic ferventer et humiliter adhaerebat, et cum eodem vere dici potest domus et ordinis Carthusiensis patronus et fundator; et quamvis non primus, tamen quodammodo praecipuus institutor. Feliciter igitur fundata et inchoata fuit domus, et ordo Carthusiensis tempore summi pontificis Gregorii septimi, cui in papatu successit papa Victor, qui valde modicum, id est, tantum uno anno et mensibus quatuor circiter vixit. Quo mortuo, Urbanus secundus creatus est, cujus magister Bruno prius praeceptor fuerat et magister 16 .
 
 
-[0488A] {#pl.152.0488a}
+[488A] {#pl.152.488a}
 15. Hic cito post creationem suam recordatus sapientiae et sanctitatis et discretionis eximiae magistri sui Brunonis, statim cogitavit eum habere, ut eum dirigeret et juvaret ad apostolatus sollicitudinem et onera perferenda 17 . Cum igitur praefatus magister Bruno jam sex annis eremum Carthusiae inhabitasset, et vocatus ad curiam Romanam, oporteret eum summo pontifici obedire, et filiorum suorum cellicolarum societatem gratissimam, saltem ad tempus, deserere, ipsi subditi sui tanto sunt propter hoc dolore concussi, et tanta tristitia perturbati, quod omnino etiam ipsi dixerunt, se nullo modo in Carthusia mansuros, si eosdem accideret, tam dulcissimi et dilectissimi Patris orbari praesentia et providentia spoliari.
 
 
-[0488B] {#pl.152.0488b}
+[488B] {#pl.152.488b}
 16. Magister igitur Bruno propter istam filiorum desolationem non leviter desolatus, obedientiae tamen debitum summo pontifici non volens nec valens licite denegare, ne locus Carthusiae, a cellicolis derelictus, ad profanas et indignas manus, aut usus saecularium deveniret, ipsum Casae-Dei abbati, qui fuerat unus de primis fundatoribus, facta donatione et cessione, reliquit, confecto super hoc ei publico instrumento 18 . Deinde venerabilis Pater, ad summum pontificem veniens, eidem non longo, sed brevi tempore assistens, consiliis et auxiliis salutaribus ejus multa onera supportabat, et multum in regimine sanctae Dei Ecclesiae ejus sollicitudinem sua promptitudine sublevabat.
 
 
-[0488C] {#pl.152.0488c}
+[488C] {#pl.152.488c}
 17. Diu tamen patienter dissimulare non potuit tristitiam, et dolorem conceptum de suorum dispersione filiorum, et strepitus et tumultus curiae, impedientes dulcedinem et quietem, qua frui et pasci in eremo consueverat, graviter ferens et diutius ferre non sustinens, exposita summo pontifici sua desolatione, cum summa instantia imploravit et impetravit a curia separari, et quod posset ad eremum et cellae jam praegustatam dulcedinem et desideratam requiem repedare.
 
 
-[0489A] {#pl.152.0489a}
+[489A] {#pl.152.489a}
 18. « Et cum summus pontifex vellet eum confirmare in archiepiscopum Regiensem, ad quam ecclesiam, ipso papa annuente, electus fuerat 19 , nullo modo consensit, sed ipso spreto atque contempto, apostolico valefaciens ad Calabriae quandam eremum, cui Turris nomen erat, Deo duce, pervenit, ibique, multis clericis et laicis congregatis, monasterium instituit, in quo usque ad finem vitae suae in solitariae vitae proposito humilitate constans, charitate flagrans, devotione fervens, Deo semper adhaesit, et ibidem itinerarii sui cursum feliciter consummavit 20 . Quem gloriosum Patrem adeptum fuisse bravium, et coronam felicitatis aeternae divina clementia per nonnulla miraculosa indicia declaravit.
 
 
-[0489B] {#pl.152.0489b}
+[489B] {#pl.152.489b}
 19. « Prius tamen quam de curia recederet, ejus, ut creditur, meritis et precibus, divina misericordia omnes ejus socios et subditos revocavit, ita quod omnino omnes redire Carthusiam consenserunt 21 . Et ideo magister Bruno impetravit a summo pontifice litteras ad venerabilem virum Siguinum abbatem monasterii Casae-Dei, quatenus locum Carthusiae derelictum per magistrum Brunonem omnino infra triginta dies a receptione papalium litterarum redderet et restitueret sociis ac subditis magistri Brunonis cum omni pristina libertate.
 20. « Et istae videntur primae litterae papales, quae inveniuntur de ordine Carthusiensi facere mentionem 22 ; quae circa principium Cartularii Carthusiae sunt conscriptae. Abbas vero Siguinus, recepto mandato apostolico, gratanter et hilariter obedivit, et magistro Landuino ac suis sociis locum Carthusiae libere et liberum reddidit per publicum instrumentum, quod circa principium Cartularii Carthusiae est transcriptum 23 . Praedictum autem fratrem Landuinum magister Bruno priorem ordinaverat Carthusiae, antequam ad partes Calabriae transmearet 24 .
 
 
-[0489C] {#pl.152.0489c}
+[489C] {#pl.152.489c}
 21. « Quia igitur judicia Dei sunt incomprehensibilia et abyssus multa, non est locus Carthusiae indignior judicandus ex eo, quod, postquam sex annis fuerat divino cultui dedicatus, a praedictis sanctis viris fuerit derelictus; sed potius propter hoc est mirabilior et dignior reputandus, quasi, qui etiam derelictus, tantae virtutis fuerit, quod suos incolas meruerit ac praevaluerit revocare, nec sine Dei cultoribus, nec absque divinis laudibus potuerit remanere.
 
 
-[0490A] {#pl.152.0490a}
+[490A] {#pl.152.490a}
 22. « Sicut etiam divinae dispensationis Providentia apostolos, jam coeli et terrae principes, aeterna praedestinatione constitutos, in passione Christi nihilominus cadere permisit, et a veritate Christianae fidei separari 25 , ita etiam quod aliqui ex discipulis, civitate sanctificata Jerusalem derelicta, ad castella extrinseca infidelitatis vento dispersi, desperationis fluctibus vacillabant, Christo verumtamen corporaliter resurgente, resurrexerunt et ipsi spiritualiter, constantiores et firmiores in fide, et amore Christi postmodum permansuri, et quia jam recesserant ab Jerusalem stadiis sexaginta, eodem die redeuntes fuerunt Christi visione cum aliis discipulis reformati; ita Deus Carthusiae incolas primo dimisit recedere, ut postea redeuntes firmiores existerent, et in sancta perseverantia fortiores.
 
 
-[0490B] {#pl.152.0490b}
+[490B] {#pl.152.490b}
 23. « Qui enim in fine sexti anni recesserant, in septimo anno redierunt 26 , ut daretur eis intelligi, quod, sicut septima die Dominus in creatione primaria a laboriosis operibus requievit, et post passionem eodem die quievit similiter in sepulcro, et septimus annus in lege generali [ al., naturali] fuerat deditus requiei, et septies septimus annus dicitur jubilei, ita septimo anno habitatores Carthusiae redeuntes, ibidem a similibus cessantes operibus peccatorum, spirituali contemplationis requie recreati et in sepulcro Christi, id est in claustro et cellis absconditi quiescentes, tandem ad septimum septenarium jubilei, laudem et requiem aeternam aeternae gloriae designantis, ipsi tunc numero septem feliciter pervenirent.
 
 
-[0490C] {#pl.152.0490c}
+[490C] {#pl.152.490c}
 24. « Bruno igitur, vir sanctissimus et gemina scientia praeditus, tam divina scilicet quam humana, eloquentia Tulliana praeclarus, discretione, devotione, morum excellenti honestate praefulgens, coelestiumque virtutum copioso thesauro ditatus atque dotatus, Deo et hominibus dilectus et gratus, eremum Carthusiae rexit sex annis, et post, ut praedictum est, a papa vocatus, et non diu post 27 ad eremum Calabriae, cui Turris nomen est, transiens, ibi, sancto constructo monasterio, multorum Dei servorum anachoretarum rector exstitit et minister [ al., magister], et ibidem, felici vitae suae cursu peracto, migravit ad Dominum post egressum Carthusiae undecimo anno nec plus, nec minus, sicut in libris Consuetudinum domni Guigonis, quae sunt in domo Carthusiae, continetur 28 . Juxta sepulcrum ejus immediate fons vivus emanat, qui divina clementia in hujus Viri sancti meritis multis languoribus fidelium optatae confert remedia sanitatis 29 . »
 
 
-[152] {#pl.152.152}
+[152] {#pl.152.152.2}
 De hac Sancti Vita, auctore, a quo, et tempore quo scripta videtur, Commentarii praevii num. 8 et septem seqq., quae necessaria congruaque arbitratus sum, in medium adduxi, uti etiam de antiquissimo, e quo deprompta illa fuit ac nobiscum communicata, ms. primorum quinque Carthusiae priorum chronici exemplari. Hanc Sancti Vitam ante saeculum tertium decimum concinnatam non fuisse, verosimillimum, imo prope indubitatum, apparet ex Universitatis nomine, quo hic condecoratur Parisiensis academia. Adi Commentarium praevium num. 12 et 15; iis autem, quae ibidem dicta sunt, addi potest, pontifices Romanos Innocentium III, qui anno 1216 obiit, Honorium itidem III, Innocentium IV et Alexandrum pariter IV saeculo XIII privilegia academiae Parisiensi impertiisse, cumque litterae, hunc in finem datae, a vocibus Noverit universitas vestra, aut Universitas magistrorum et scholarium inchoarentur, factum hinc, uti inter eruditos fere omnes modo convenit, primum esse ut academia Parisiensis nuncupata fuerit Universitas. Quid de hic narrato Parisiensis defuncti, qui, sese damnatum, e feretro vociferatus sit, horrendo spectaculo, sive publice ad coram multis, sive, paucis duntaxat praesentibus, factum adstruatur, sentiendum sit, uti etiam an ferali historia S. Bruno in eremum pulsus fuerit, studioso lectori ex iis quae de hac Commentarii praevii § § X et tredecim seqq. disserui, dijudicandum relinquo. Dato etiam, horribile damnati spectaculum Parisiis accidisse, eique etiam S. Brunonem interfuisse, hinc tamen consequens nondum erit ut tum ibidem Sanctus docuerit. Vide Commentarii praevii num. 173 et seqq. De nobili Brunonis genere videsis Commentarium praevium § II. Theologiam scilicet Remis Bruno docuit, uti Commentarii praevii num. 78 et seqq. ostendi. Actum apud nos est de sancto isto Gratianopolitano episcopo ad 1 Aprilis diem, quo nomen ejus Martyrologio Romano exstat insertum: Anno autem ab Incarnatione Domini, uti ibidem Guigo, quintus Carthusiae majoris prior, Hugoni aequalis sanctaque amicitia, quamdiu vixit, conjunctus, in illius Vita, quam, jubente summo pontifice Innocentio II, concinnavit, num. 33 testatur, millesimo centesimo trigesimo secundo, aetatis . . . suae ad minus octogesimo, mense quarto, e mortali hac vita ad immortalem migravit; quare, cum ante annum 1052 natus haud fuisse videatur; Bruno autem jam inde ab anno circiter 1030, uti in Commentario praevio § II docui, natales sit consecutus, docereque Remis jam inde ab anno 1060 aut etiam citius e dictis ibidem § IV inceperit, ex utriusque aetate liquet, hujus potius illum in scholis discipulum, quam socium, contra ac biographus noster ferri hic ait, aliquando exstitisse, licet interim nec hoc, utpote nullo etiam antiquitatis testimonio firmari valens, asseverare ausim. Sanctum nostrum ejusque socios, viso Parisiis ferali damnati spectaculo, ad Hugonem, Gratianopolitanum episcopum, recta sese contulisse, biographus hic docet; ast hoc a vero alienum esse probant, quae in Commentario praevio, num. 414 et seqq. in medium adduxi. Guigoni quidem, quinto Carthusiae majoris priori, Innocentius II papa, postquam anno 1134 (adi operis nostri tom. I Aprilis pag. 36, num. 4) in concilio Pisano Hugonem, Gratianopolitanum episcopum, biennio dumtaxat ante vita functum, sanctis adscripsisset, in mandatis dedit, ut hujus sancti antistitis gesta omnia litteris consignaret; verum lucubrationem, qua id Guigo, pontificio praecepto obtemperans, fecit, a pontifice illo, uti hic biographus noster tradit, confirmatam approbatamque fuisse, a scriptoribus antiquis memoriae proditum non invenio, licet interim res vero neutiquam appareat absimilis. De Landuino, duobus Stephanis, Burgensi scilicet ac Diensi, monasterio S. Rufi, e quo hi fuerunt, nec non Hugone capellano, qui sanctum ad Hugonem, Gratianopolitanum episcopum, comitati esse hic narrantur, videsis Commentarii praevii § XXV, a num. 434 usque ad num. 441. An ex his Guigonis verbis consequens sit ut Sanctus, cum ad Hugonem, Gratianopolitanum episcopum, accessit, sacerdotio initiatus non fuerit, Commentarii praevii num. 442 et seqq. discussum invenies. Quid ex hisce Guigonis verbis consectarium appareat, Commentarii praevii num. 420 vide expositum. Anno Christi hic signato vere esse sanctum, comitesque ejus Carthusiae eremum ingressos, luculentissime, quae in Comm. praev., num. 470 et tribus seqq. in medium protuli, contra Baronium potissimum aliosque, anno 1086 id factum, contendentes, evincunt. Nec eventum illum eum anno quarto Hugonis episcopatus, etsi etiam ad hunc ille jam inde ab anno 1079 fuerit promotus, perperam componi, palam est ex iis quae ibidem num. 506 et seq. hanc in rem disserui. Verba interim omnia, quae tempus ingressus S. Brunonis ejusque sociorum in Carthusiam exprimunt, quaeque, veluti a Guigone in Vita S. Hugonis, Gratianopolitani episcopi, suppeditata, hic citantur, ab hac Guigonis lucubratione, tum apud nos, tum apud Surium absunt; ut adeo vel exemplaria, e quibus tum apud nos, tum quod Surium conscripta a Guigone S. Hugo is Vita publici juris facta est, dictorum verborum omissione fuerint vitiata, vel ut biographo nostro, qui praeterea in nonnullis aliis lectionibus a dicta, prout apud nos et Surium edita est, sancti illius antistitis Vita dissonat. Vitae ejusdem exemplar corruptum praeluxerit. Ac postremum quidem hoc verosimilius vel ex eo puto, quod elogii quoque, Commentarii praevii num. 7 dati, exemplar, quod ei praeluxit, quodque tamen pro incorrupto habuit, fuerit corruptum, uti liquet ex iis quae ejusdem Commentarii praevii num. 519 dicta sunt. De oblata hac S. Hugoni, Gratianopolitano episcopo, visione ejusque adjunctis videsis Commentarii praevii num. 423 et aliquot seqq. Cella est seu prioratus in urbis Gratianopolitanae suburbio, a mox hic subjecto S. Theofridi, de quo operis nostri tom. I Aprilis, pag. 41, in Annotatis ad lit. d, monasterio dependens; hujus autem e cellae illius priore postea abbas hic memoratus Guillelmus, licet vitam eremiticam seu solitariam in Carthusia cum Hugone et Brunone duxerit, propterea tamen non magis, quam prior e binis hisce Sanctis Carthusianus exstitit. Adi Galliam Christianam auctam tom. II, col. 766. Prior e tribus hisce pontificibus anno 1085 excessit e vivis, cumque, qui ei fuerat suffectus nomenque « Victoris assumpserat, » Desiderius anno 1087 etiam obiisset, ad S. Petri cathedram evectus tandem est Otto seu Odo, qui Urbani II nomen accepit, quique S. Brunone Remis magistro usus aliquando fuerat uti in Commentario praevio num. 96 ostendi. Fuisse Sanctum ab Urbano II papa e Carthusia evocatum, e primorum quatuor Carthusiae priorum chronologo apud Labbeum tom. I bibliothecae novae librorum mss. pag. 638 indubitatum est, uti etiam Brunonem, antequam id fieret, Carthusiam, uti mox hic subditur, rexisse sex annis; verum posteriorem ex hisce non pro completo, sed pro incompleto duntaxat habendum esse, facile quisque colliget ex iis, quae § XXX de tempore, quo Sanctus ad Urbanum II papam accessit, disserui. De instrumento hoc, per S. Brunonem Seguino, celeberrimi dioecesis Claromontensis in Alvernia monasterii Casae-Dei abbati, qui recte hic, quemadmodum recitatae commentarii praevii num. 503 et binis seqq. donationis Carthusiae litterae fidem faciunt, e primis hujus donatoribus unus exstitisse dicitur, concesso, adi Comment. praevium num. 513 et binis seqq. Ad Rhegiensem in Calabria archiepiscopatum Sanctus noster electus seu postulatus fuit anno 1090, uti probant, quae huc spectantia in commentario num. 532 et seq. adduxi. Anno scilicet, ut commentarii praevii num. 729 docui, 1101, cum sibi jam in Turritana eremo triginta circiter discipulos adjunxisset, uti e Turritanorum, qui Landuino post Sancti obitum obedientiam promiserunt, monachorum catalogo, in commentarium praevium num. 622 illato, fas est colligere. Ut omnes Brunonis discipuli Romam ad eum convenerint, miraculo factum, innuere hic videtur noster biographus; qua de re, quid sentiam, Commentarii praevii num. 527 edixi. Pontificias illas litteras commentarii praevii num. 528 integras dedi; in iis autem, non ordinis Carthusiensis, sed cellae duntaxat seu monasterii, a Brunone constructi, mentio fit. Instrumentum istud in commentarium praevium intuli num. 529. Caeterum quid de tempore: quo floruerit hic Sancti nostri biographus, e cartulario Carthusiensi, cujus hic meminit, concludendum appareat, videsis commentarii praevii num. 12 et seqq. expositum. Landuinum S. Bruno, non tunc primum, cum apud pontificem jam existeret, uti hic indicari videtur, sed cum e Carthusia abiret, priorem constituit, uti liquet e recitatis in commentario praevio num. 529 litteris, quibus Carthusiam Landuino aliisque Sancti discipulis Siguinus, Casae-Dei abbas, restituit. Omnes apostolos in Christi Passione a fide defecisse, soli heterodoxi asserunt; quare a vero hic aberrat biographus. Liquet hinc, etiam secundum hunc biographum nostrum annos sex quibus S. Bruno, antequam ab Urbano II papa Romam evocaretur, Carthusiam rexit, incompletos duntaxat fuisse. Paucis duntaxat mensibus Bruno apud Urbanum papam, antequam in Turritanam Calabriae eremum secederet, commoratus est, uti manifestum fit ex iis, quae commentarii praevii § 31 dicta sunt. Errorem hic in birographo nostro cubare, indubitatum est. Adi commentarii praevii § 30. De prodigioso, qui hic memoratur, fonte, miraculisque, quae aquarum ejus virtute fuerint patrata, videsis commentarium praevium num. 735 et aliquot seqq.

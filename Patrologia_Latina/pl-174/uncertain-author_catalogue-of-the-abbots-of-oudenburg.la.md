@@ -1,17 +1,17 @@
 ---
-id: pl.174.861
-sigla: pl.174.catalogue-of-the-abbots-of-oudenburg
+id: pl.174.861.la
+work: pl.174.861
 title: "Catalogue of the Abbots of Oudenburg"
-work: "Catalogue of the Abbots of Oudenburg"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/861.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Catalogue of the Abbots of Oudenburg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Uncertain author  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Catalogus abbatum Aldenburgensium
 CATALOGUS ABBATUM MONASTERII ALDENBURGENSIS AB ANNO 1084 AD 1797.
@@ -240,5 +239,5 @@ PETRUS COUDELIER, Neoportanus, religiosus hujus domus, LIIs abbas inveniens pecu
 PAULUS DE BROUWERE, itidem Neoportanus, hujus abbatiae religiosus, LIIIs abbas, nepos defuncti, a pastoratu de Zantvoorde vocatus, et a Josepho II, imperatore romano, signatas accepit litteras, de data Januarii 1789. Institutus fuit a secretario De Gryse et a canonico cathedralis . . . et ab Illust. Domino Felice Guilielmo Brenaert, episcopo Brugensi in ecclesia abbatiali solemni pompa, 19 Aprilis ejusdem anni, infulatus. Magnanimus ille vir accepto avunculi sui thesauro coepit aedificare, pingere, nitorem domus quaerere, rheda circuire, in multis opulentis recreationibus populum invitare. Istis et similibus expensis domum adeo gravavit debitis, ut respublica gallicana in communi suppressione, 16 Februarii 1797, religiosos cum duce, manibus pene vacuis expulerit. Ipse rediens ad relictam pastoralem curam, ibi cum deservitore aliquandiu vixit, sed videns se non posse subsistere, proventibus non solutis, a rusticis promissis, vendidit quae sua erant, et reliquit curam suam et postea seductus juravit juramentum gallicanum et coepit vagari, cum non inveniret locum ubi requiesceret pes ejus, parvis, quae habebat, dilapidatis, ad amentiam devenit, et Brugis inclusus in domo, talibus praeparata, vixit, donec tandem sui compos, acceptis omnibus sacramentis ecclesiae, oppressus febribus, 22 mensis Maii 1803, obierit et ibi in domo ubi servabatur, jussu fratris 24o sepultus.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Il est fait mention dans la petite chronique, page 25, de la permission accordée par Dagobert à saint Ursmar, de bàtir une église à Oudenburg; nous avons cru, en comparant les dates, devoir attribuer cette concession à Dagobert III qui règna de 711 à 715. L' auteur de ce catalogue l' attribue à Dagobert II qui mourut en 638, quelques années avant la naissance de saint Ursmar, qu' Henschenius fixe entre l' année 644 et 645. Nous n' avons aucun moyen de concilier ces dates, ou d' expliquer ces erreurs. On remarquera encore que le commencement du règne de Dagobert est fixé à l' année 614, tandis qu' il doit être fixé à l' année 628, ou plutôt à l' année 622 où Clotaire II donna son fils fort jeune encore, aux Austrasiens, pour les gouverner. L' auteur du cataloque a placé ici les armes de St-Arnould. Une main du XVe siècle y a joint ces mots: Haec insignia sunt Sti-Arnulphi, episcopi Suessonensium, qui fuit inchoator primus cenobii Aldenborgensis. Voyez le tableau général. On voit ici que le catalogue des abbés n' est qu' un extrait des annales plus développées que l' on conservait dans la bibliothèque du monastère, et dont nous avons sans doute à déplorer la perte. Le manuscrit porte Hariulphus; Sanderus lit: Arnulphus; les PP. Mabillon et Cuper lisent: Hariulphus, comme le ms. Ce fut en effet 34 ans après la mort du saint fondateur, c' est-à-dire l' année 1121, qu' eut lieu l' élévation de son corps, d' après la vie publiée par le P. Cuper, dans les Acta Sanctorum, dont nous avons sous les yeux un excellent ms. La grande chronique ms. contient les pièces de ce débat à l' année 1141. Sanderus écrit: Balderamus Sanderus écrit: Tinctoris. Ce paragraphe a été écrit après la mort d' Anianus par une main du XVe ou XVIe siècle. Nous avons réuni en un seul tableau, qui se trouve plus bas, les armes des abbés d' Oudenbourg, que nous trouvons dispersés dans le ms. C' est là qu' il faudra chercher toutes celles dont il sera fait mention dans la suite. Ce paragraphe et tout ce qui suit jusqu' aux mots: ficta et assumpta sunt, qui . . . sous Olivier Van Der Hulst, paraît avoir été rédige sous cet abbé, entre l' année 1547 et 1550. La suite a été ajoutee après sa mort, car la Vie de Gaspar de Bovincour est écrite d' une autre main. Olivier Van der Hulst a fait continuer le catalogue des abbés, depuis Anianus XXVIe abbé, jusqu' à ces mots: Ficta et assumpta sunt, qui. Cette Vie est écrite d' une main qui n' en a pas écrit d' autres. L' écriture gothique cesse ici avec le XXXVIIIe abbé. L' histoire de cet abbé, et des suivants jusqu' à Charles Gheleyns inclusivement, est d' uno ecriture très-négligée du XVIIe siècle. La phrase qui termine la vie de Charles Gheleyns: Hic reliquit monasterium immensis debitis oppignoratum, ita ut vix supersit aliqua spes, me porte à croire que cette partie du catalogue a été rédigée immédiatement après la mort de cet abbé, et suos l' impression bien triste que laissait sa mauvaise administration. Il mourut en 1667. Cependant l' histoire des deux abbés suivants est écrite de la même main. La vie du XLIIe et du XLIIIe abbé, est écrite d' une méme main, mais différente des autres. Les dates omises à cette ligne manquent dans le ms. La vie de cet abbé a été écrite aussitôt après sa mort. Il en est de même de la suivante. L' histoire de cet abbé et de tous les suivants a été rédigée après 1803, par les soins du P. Bouten, qui avait reçu la grande chronique en partage. J' ai retrouvé dans le volume les notes qui ont servi à la rédaction, elles paraissent avoir été prises dans les archives du couvent. Lécriture de cette dernière partie du catalogue est celle d' un enfant. L' auteur de ce catalogue a oublié le numéro d' ordre de cet abbé qu' il a donné au suivant; de là une erreur qui se poursuit jusqu' à la fin du catalogue; nous l' avons réformée dans le tableau synoptique qui se trouve à la fin de l' avertissement, page 50.

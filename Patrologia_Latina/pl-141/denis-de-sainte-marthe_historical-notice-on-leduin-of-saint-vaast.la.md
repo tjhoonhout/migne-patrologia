@@ -1,17 +1,17 @@
 ---
-id: pl.141.8189
-sigla: pl.141.historical-notice-on-leduin-of-saint-vaast
+id: pl.141.8189.la
+work: pl.141.8189
 title: "Historical notice on Leduin of Saint-Vaast"
-work: "Historical notice on Leduin of Saint-Vaast"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8189.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Historical notice on Leduin of Saint-Vaast
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Notitia historica
 NOTITIA HISTORICA.( Ex Gallia Christiana novae editionis, tom. III, pag. 379.)

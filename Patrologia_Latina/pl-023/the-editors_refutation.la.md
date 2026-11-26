@@ -1,17 +1,17 @@
 ---
-id: pl.023.3917
-sigla: pl.23.refutation
+id: pl.023.3917.la
+work: pl.023.3917
 title: "Refutation"
-work: "Refutation"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3917.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Refutation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: The Editors  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Elenchus
 ELENCHUS VETERUM AUCTORUM QUI LAUDANTUR A S. HIERONYMO IN HOC TOMO III.

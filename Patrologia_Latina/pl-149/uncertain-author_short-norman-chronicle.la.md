@@ -1,17 +1,17 @@
 ---
-id: pl.149.899
-sigla: pl.149.short-norman-chronicle
+id: pl.149.899.la
+work: pl.149.899
 title: "Short Norman Chronicle"
-work: "Short Norman Chronicle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1088A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/899.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Short Norman Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Uncertain author  
 **Series**: PL 149  
 **Columns**: 149–1088A  
-
 [149] {#pl.149.149}
 Chronicon breve Nortmannicum
 CHRONICON BREVE NORTMANNICUM, (Anno 1041-1085.) AUCTORE ANONYMO, Nunc primum e ms. codice Neritinae ecclesiae editum.

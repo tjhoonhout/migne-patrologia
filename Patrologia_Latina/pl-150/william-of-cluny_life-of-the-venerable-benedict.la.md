@@ -1,17 +1,17 @@
 ---
-id: pl.150.8888
-sigla: pl.150.life-of-the-venerable-benedict
+id: pl.150.8888.la
+work: pl.150.8888
 title: "Life of the Venerable Benedict"
-work: "Life of the Venerable Benedict"
 creator: "William of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8888.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Life of the Venerable Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: William of Cluny  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Vita V. Benedicti
 VITA V. BENEDICTI ABBATIS CLUSIENSIS, AUCTORE WILLELMO MONACHO, EJUS DISCIPULO.(MABILL. Acta ord. S. Bened., t. IX p., 697.)
@@ -254,5 +253,5 @@ Austerus fuit improbis, Dignos insectans meritis: Ne dolis hostis falleret, Quos
 Summi te laudant ordines, Deus, oramus supplices Ut ipsius suffragio Parcas nobis in saeculo. Amen 7 .
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Is mortem obiit in monasterio Clusino, infra, cap. 20. Hoc S. Hilarii monasterium situm in urbe Carcassone. Simile exemplum habes in Saeculi superioris, pag. 781. Durius quidem in Clunibertum auctor loqui videtur, sed ipsa Chuniberti agendi ratio in aliis, non parum censurae meretur, ut qui permittebat, ut clerici Ecclesiae suae, cujuscunque ordinis, velut jure matrimonii confaederarentur uxoribus. Quod ipsi improperat Petrus Damiani in epistola ad eum scripta: et qui a Nicolao papa excommunicatus fuit, quod in conventu Mediolanensi cum aliis quibusdam episcopis concessit clericis facultatem habendi uxores. Vide infra capp. 8 et 11. Et tamen Franciscus Augustinus Chuniberto substituit Wibertum, Wiberto Maynardum, nulla Witelmi facta mentione. Ignotus fuit Onufrio Herimannus iste cardinalis. Sequebantur alii duo hymni prorsus impoliti, quos, cum nihil singulare continerent, consulto omisimus.

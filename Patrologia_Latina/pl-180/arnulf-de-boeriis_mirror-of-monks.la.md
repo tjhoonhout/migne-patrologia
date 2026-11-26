@@ -1,17 +1,17 @@
 ---
-id: pl.180.575
-sigla: pl.180.mirror-of-monks
+id: pl.180.575.la
+work: pl.180.575
 title: "Mirror of Monks"
-work: "Mirror of Monks"
 creator: "Arnulf de Boeriis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/575.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Mirror of Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Arnulf de Boeriis  
 **Series**: PL 180  
 **Columns**: 180  
-
 [180] {#pl.180.180}
 Speculum monachorum
 ARNULFI SPECULUM MONACHORUM.

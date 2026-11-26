@@ -1,17 +1,17 @@
 ---
-id: pl.171.6712
-sigla: pl.171.on-gems
+id: pl.171.6712.la
+work: pl.171.6712
 title: "On Gems"
-work: "On Gems"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1769C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6712.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On Gems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171–1769C  
-
 [171] {#pl.171.171}
 De gemmis
 INCIPIT LIBER LAPIDUM AUCTORE MARBODO EPISCOPO REDONENSI.
@@ -415,7 +414,7 @@ Esse Criselectrus 249 similis describitur auro Cujus ad electrum color inclinare
 Annulus ut gemmam digitis aptandus haberet Dicitur in primis fecisse Prometheus usum Caucaseae rupis quem fragmina lucida ferro 256 Inclusisse ferunt, digitoque recepta tulisse. Aetas posterior vinxit 257 pretiosa metalla, Et lapides caros adjecit et insuper artem Insuetamque manum triplici vestivit honore Sed fraus intactum quia nil humana relinqui (Invida naturam dum scilicet ars imitatur) Veras a falsis labor est discernere gemmas, Callida quas didicit vitro simulare doloso, Dum veram speciem mentitur adultera forma. Inde fit ut virtus gemmarum nulla putatur Ignaros quoties tentala probatio fallit, Si verae species 258 (fuerint si rite sacratae) Effectus miri procul ambiguo comitantur. 259 Gemmis a gummi nomen posuere priores Quod translucerent gummi splendentis ad instar, Quae non tranlucent caecas voluere vocari. Nomine sed lapidis species signantur utraeque, Propter quod Lapidum titulo liber iste notatur. Haec ex innumeris excepta vocabula gemmis Sufficiat nostro collecta labore teneri Quae decies senis distincta patent capitellis 260 .
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Hi quatuor versus habentur in Turonensi ms. ante prologum, qui hic leguntur sub finem. n' enfantera. Bretaigne.
 
 ### PROLOGUE.
@@ -795,7 +794,7 @@ Dionises sunt neires tutes, Ede guttes de neires gutes, Ki deave la triblera, Od
 ### LIX. LA CRISELECTRE.
 
 
-[1769B] {#pl.171.1769b}
+[1769B] {#pl.171.1769b.2}
 § LIX. LA CRISELECTRE.
 Cette pierre a num Crisolectre, Dor a culur e semble electre, Vers tierce mue sa culur, E la belte pois fuit le jur, Nule rien plus toit fou ne sent, Seli tuche sempres ciprent.
 

@@ -1,17 +1,17 @@
 ---
-id: pl.022.6794
-sigla: pl.22.notes
+id: pl.022.6794.la
+work: pl.022.6794
 title: "Notes"
-work: "Notes"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22–1272"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6794.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 22  
 **Columns**: 22–1272  
-
 [22] {#pl.22.22}
 Notae
 D. JOANNIS MARTIANAEI MONACHI BENEDICTINIE CONGREGATIONE S. MAURI IN UNIVERSAS S. HIERONYMI EPISTOLAS NOTAE.

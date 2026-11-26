@@ -1,57 +1,29 @@
 ---
-id: pg.134.2497
-sigla: pg.134.preface-by-du-cange
+id: pg.134.2497.grc
+work: pg.134.2497
 title: "Preface by Du Cange"
-work: "Preface by Du Cange"
 creator: "Joannis Zonar"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 134"
-columns: "8–16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PG 134"
+columns: "8–17"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2497.xml)"
 status: current
-anchors: "sigla.reference — {#pg.134.colN}"
+anchors: "migne-column — {#pg.134.colN}"
 ---
 
 # Preface by Du Cange
 
 **Author**: Joannis Zonar  
 **Series**: PG 134  
-**Columns**: 8–16  
-
+**Columns**: 8–17  
 [8] {#pg.134.8}
 ΙΩΑΝΝΟΥ ΤΟΥ ΑΣΚΗΤΟΥ
 TOY
-ΖΩΝΑΡΑ
-ΓΕΓΟΝΟΤΟΣ ΤΟΥ ΜΕΓΑΛΟΥ ΔΡΟΥΓΓΑΡΙΟΥ ΤΗΣ ΒΙΓΛΑΣ, ΚΑΙ ΠΡΩΤΟΑΣ ΚΡΗΤΕΣ
-XPONIKON.
-MONACHI
-MAGNI ANTEA VIGILUM PRÆFECTI ET PRIMI SECRETIS
-ANNALES.
-CAROLUS DU FRESNE, DOM. DU CANGE,
-REGI CONSILIIS, ET FRANCIÆ APUD AMBIANOS QUÆSTOR,
-WOLFIAN AN EDITION EN CUM SCRIPTIS CODICIBUS CONTULIT, LATINAM VERSION EN ARCEMSUIT,
-ANNALES NOTIS ILLUSTRAVIT.
-DUCANGII PRÆFATIO.
-Nemo est tum ex nostris tum etiam exteris qui Regiam scriptorum Byzantinorum editionem
-velut eximium Gallicæ magnificentiæ monumentum non suspiciat. Et merito sane ac jure optimo, cum,
-præterquam quod historiam minus hactenus notam ct quæ tot rerum eventis varietur, Romanique imperii universo pene orbi olim dominantis causas inclinationis atque ruinæ ob oculos proponat, typis
-illa tam elegantibus chartarumque magnitudine adornata exit in publicum, ut quamdam præ se ferat
-majestatem, et quotquot litteras amant ad sui lectionem quodammodo sollicitet et alliciat. At cum fot
-inter Regio isto apparatu insignes, Joannis Zonaræ Annales Græce semel minusque nitide impressos ac
-in præsens rariores plerique ex cruditis desiderari monuissent, vir illustrissimus marchio de Louvois,
-regi ab intimis consiliis et secretis, cujus curæ ædificia Regia, artes, ipsaque typographia Regia permissa sunt, in idem etiam consilium conspirante illustrissimo fratre archiepiscopo Rbemensi ac primo
-Franciæ pari, pro innato non vulgari erga litteras affectu ut auctor Regia editione dignissimus ederetur
-optimum factum videri sibi significavit. Hacce mihi deinde demandata provincia, qua doctiores alios
-longe melius defuncturos licet minime dubitem, manum statim admovi, codices veteres quantum per
-tempus licuit collegi et contuli, notasque adjeci: quod qualecunque est, æqui bonique consulturos bemignos lectores conſido.
-Enimvero ut de bisce qui nunc prodeunt Annalibus ac de eorum auctore Zonara quædam præmitamus, hos præsertim commendat scriptoris eruditio, quæ non ex iis modo colligi potest, sed etiam ex
-aliis quam plurimis operibus, quorum indicem huicce Præfationi subjicimus; in quibus neque rerum
-cognitionem neque acre vel solidum judicium ut nec pietatem quispiam desideret. Quin etiam si natalium splendor gestique in imperatorum palatiis magistratus existimationem aliquam scriptori conciliare
-possunt, quod nemo forte in dubium revocaverit, de illo præcipue qui de rebus politicis, in quibus ver·
-(i) Hart. Hankius iɩ rafat. ad lib. De script. Byzant.
-Patrol. GR. CXXXIV.
+ΖΩΝΑΡΑ ΓΕΓΟΝΟΤΟΣ ΤΟΥ ΜΕΓΑΛΟΥ ΔΡΟΥΓΓΑΡΙΟΥ ΤΗΣ ΒΙΓΛΑΣ, ΚΑΙ ΠΡΩΤΟΑΣ ΚΡΗΤΕΣ
+XPONIKON. MONACHI MAGNI ANTEA VIGILUM PRÆFECTI ET PRIMI SECRETIS ANNALES. CAROLUS DU FRESNE, DOM. DU CANGE, REGI CONSILIIS, ET FRANCIÆ APUD AMBIANOS QUÆSTOR, WOLFIAN AN EDITION EN CUM SCRIPTIS CODICIBUS CONTULIT, LATINAM VERSION EN ARCEMSUIT, ANNALES NOTIS ILLUSTRAVIT. DUCANGII PRÆFATIO. Nemo est tum ex nostris tum etiam exteris qui Regiam scriptorum Byzantinorum editionem velut eximium Gallicæ magnificentiæ monumentum non suspiciat. Et merito sane ac jure optimo, cum, præterquam quod historiam minus hactenus notam ct quæ tot rerum eventis varietur, Romanique imperii universo pene orbi olim dominantis causas inclinationis atque ruinæ ob oculos proponat, typis illa tam elegantibus chartarumque magnitudine adornata exit in publicum, ut quamdam præ se ferat majestatem, et quotquot litteras amant ad sui lectionem quodammodo sollicitet et alliciat. At cum fot inter Regio isto apparatu insignes, Joannis Zonaræ Annales Græce semel minusque nitide impressos ac in præsens rariores plerique ex cruditis desiderari monuissent, vir illustrissimus marchio de Louvois, regi ab intimis consiliis et secretis, cujus curæ ædificia Regia, artes, ipsaque typographia Regia permissa sunt, in idem etiam consilium conspirante illustrissimo fratre archiepiscopo Rbemensi ac primo Franciæ pari, pro innato non vulgari erga litteras affectu ut auctor Regia editione dignissimus ederetur optimum factum videri sibi significavit. Hacce mihi deinde demandata provincia, qua doctiores alios longe melius defuncturos licet minime dubitem, manum statim admovi, codices veteres quantum per tempus licuit collegi et contuli, notasque adjeci: quod qualecunque est, æqui bonique consulturos bemignos lectores conſido. Enimvero ut de bisce qui nunc prodeunt Annalibus ac de eorum auctore Zonara quædam præmitamus, hos præsertim commendat scriptoris eruditio, quæ non ex iis modo colligi potest, sed etiam ex aliis quam plurimis operibus, quorum indicem huicce Præfationi subjicimus; in quibus neque rerum cognitionem neque acre vel solidum judicium ut nec pietatem quispiam desideret. Quin etiam si natalium splendor gestique in imperatorum palatiis magistratus existimationem aliquam scriptori conciliare possunt, quod nemo forte in dubium revocaverit, de illo præcipue qui de rebus politicis, in quibus ver· (i) Hart. Hankius iɩ rafat. ad lib. De script. Byzant. Patrol. GR. CXXXIV.
 
 
 [9] {#pg.134.9}
@@ -101,3 +73,7 @@ Licet porro Wolfii divisio tolerari quodammodo possit, ut quæ sacram historiam 
 Sumere ne lector juge paveret opus.
 Intervalla viæ fessis præstare videtur Qui notat inscriptus millia crebra lapis (24),
 Ita librorum divisiones a continua lectionis assiduitate lectoris animum relaxant, cum habet ubi longo quasi itinere defatigatus consistat; præsertim etiam cum nihil auctori detrahant nec scriptionis seriem abrumpant. Adde quod id partitionis genus ad locos ex scriptoribus laudatos statim reperiendos multam conducat : unde inductum illud fere ab eruditoribus in quibusvis exemplaribus, quæ continua serie absque libris vel absque capitibus describuntur. Quod quidem ita in Zonara confecimus, ut alte-
+
+
+[17] {#pg.134.17}
+ram partem Wolfianam a vii, tertiam vero a xiii libro, ut partem Annalium alteram secundum auctoris receptam divisionem a libro x aspicemur. Jam vero quid Wolfium impulerit ut ad Zonaræ Annales in Latinam linguam convertendos sese accinxerit, pluribus declarat ipse in Præfatione, quam nostræ hic subjicimus, atque etiam in alia ad Nicephori Gregoræ Historiam a se pariter Latio donatam, quam, ut et Zonaræ, Antonio Fuggero nobili Germano dicavit. In qua postrema sic loquitur : « Fateor equidem ad Zonaram convertendum præmiis a te propositis, eoque tempore peropportunis, initio excitatum me fuisse potius quam meapte voluntate accessisse : non tam laborum et molestiarum fuga, quibus ita tum quoque assueveram ut ignavo otio nihil mihi esset molestius, quam privatis meis studiis, si quid daretur otii, fruendi, et diuturnam quasi sitim variæ lectionis restinguendi cupiditate. » Cum vero de Fuggerorum nobilium insigni liberalitate ac munificentia in eruendis ab interitu bonis libris idem fere prædicet Guillelmus Xylander, præmiisque illectos ab iis suæ ætatis viros eruditos testetur qui Græcos scriptores Latina toga donarent necdum editos, vel inde patet quantas debeat gratias res litteraria viris principibus, qui propositis subinde coronis publicam utilitatem sibi juvandam proponunt, et Musis non semper opulentis, imo persæpe inopibus, manum ultro porrigunt. Neque enim fateri dedignatur. ipsemet Wolfius, quidquid hactenus ediderat, id vel publica utilitate vel temporibus suis adductum fecisse, nec tam famam captasse quam famem vitasse. Sed et Xylander (25) : « Me, » inquit, « ne quid dissimulem, paupertas, ut ille ait, impulit audax ut libros facerem. » Quem quidem dicentem audivisse scribit Joannes Leunclavius (26), Incubationem Dioniam et alias non a fama sed fame sibi pariter extortas ac præcipitatas fuisse. Neque nostrorum sæculorum isthæc est duntaxat querela, cum legamus (27), Plautum propter annonæ difficultatem ad molas manuarias pistorem se locasse, ibique quoties ab opere vacasset, scribere fabulas solitum et vendere : quomodo etiam Pacuvium Brandusinum tragædiarum scriptorem Romæ picturam exercuisse ac fabulas vendidisse ferunt. Sed et Lactantium, virum omnium suo tempore eruditissimum, adeo in hac vita pauperem fuisse, ut plerumque etiam necessariis indiguerit, scribit Eusebius. Infausta omnino litteratorum conditio, qui ne panem emendicent, libros conlicere coguntur. Debemus igitur illustribus Fuggeris, quod illorum cura et sumptibus in publicum prodierint Joannis Zonaræ, Georgii Cedreni, Nicetæ Acominati et Nicephori Gregoræ historiæ, et quod rerum Byzantinarum hisce editionibus gustum primum admodum inspirarint litterarum studiosis. Sed non minus obstrincta erit erudita posteritas regum nostrorum munificentia, qui non hactenus modo publicatos imperatorum Cpolitanorum historiæ scriptores, sed et novos ac e manuscriptis codicibus ex regia ac locupleti prorsus bibliotheca depromptos magnifico adeo atque splendido apparatu edi quotidie volunt, viris doctis ut in idem consilium una conspirent, suaque conferant studia, Regia præmiorum mercede invitatis ac illectis. Enimvero ut Wolfius in vertendis Zonaræ Annalibus versatus fuerit, quæque observarit quotve codicibus scriptis in iisdem edendis usus fuerit, pluribus in prædicta ad eosdem Annales Præfatione exponit; et ut in opere Latine Græceque exscribendo adjutorem sibi asciverit Jeremiam Martium, præclaræ tum indolis adolescentem, medicum deinde physicum Augustanum. Quem quidem ea de re verba facientem præstat audire in Præfatione ad Nonum medicum, quem Argentorati is primus edidit anno 1568 : « Cum itaque, » inquit, « non parvi interesse viderem ut quamprimum optimis uteretur præceptoribus, nec ob rei familiaris angustiam alio conferre me, quod unice optabam, possem, commode sane cecidit ut eo ipso tempore Cpoli Augustam afferrentur Annales Joannis Zonaræ et Nicetæ Choniatæ historia, sumptibus magnifici et generosi viri et studiosorum omnium Mæcenatis Antonii Fuggeri. Quos cum prudentissimus vir, in judicium adhibitis doctissimis hominibus, præcipue vero Ludovico Carino, cui et tribuebat multum et quo uno omnium maxime delectabatur, dignos existimaret ut in publicum exirent, tum ob rerum quas tractabant amplitudinem, tum ob historiæ seriem longissimam a condito mundo usque eleganti ordine deductam, sollicite (ut fuit propagandæ posteritatis studiosissimus) de conversione cogitare, et quem ei muneri præficere posset, anxie deliberare secum cœpit, et tandem de multis unum eumque omni liberali doctrina politissimum virum, et in lingua utraque singularem prope, Hieronymum Wolfium, scholæ et urbis vestræ ornamentum, non exigua præmii spe proposita elegit. Quem laborem hoc libentius suscepit, quo juvandæ posteritatis studiosior et Fuggeranæ familiæ laudis propagandæ avidior fuit. Sed cum ob afflictam valetudinem, a qua fere nunquam ob assiduum in litteris studium, ut ego quidem existimo, liber est, solus et versioni et scriptioni vacare non posset, me sibi, accedente auctoritate et consilio Joannis Baptistæ Heintzelii, viri et rerum tractandarum usu eximii et mei amantissimi, a cujus prædicatione invitus digredior, socium adjunxit, meaque opera in exscribendo Zonara et Choniate Græce et Latine ultra integrum annum usus est, eamque opera in prorsus improbarit. Qui vel ob hoc minus gravis mihi esse debuit, quod et triennii sumptus Antonius Fuggerus, eo exacto, pollicitus est, et liberalissime etiam præstitit, et ego tantum utilitatis ex doctrina et domestica consuetudine Wolfii cepi, ut ejus laboris nunquam me pœnitere debeat. » Hactenus ille.

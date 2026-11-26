@@ -1,17 +1,17 @@
 ---
-id: pl.160.7169
-sigla: pl.160.disputation-against-a-jew
+id: pl.160.7169.la
+work: pl.160.7169
 title: "Disputation against a Jew"
-work: "Disputation against a Jew"
 creator: "Odo of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1110B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7169.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Disputation against a Jew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Odo of Cambrai  
 **Series**: PL 160  
 **Columns**: 160–1110B  
-
 [160] {#pl.160.160}
 Disputatio contra Judaeum
 DISPUTATIO CONTRA JUDAEUM LEONEM NOMIN DE ADVENTU CHRISTI FILII DEI

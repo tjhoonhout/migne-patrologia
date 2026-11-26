@@ -1,17 +1,17 @@
 ---
-id: pl.155.5245
-sigla: pl.155.life-of-saint-eadgyth
+id: pl.155.5245.la
+work: pl.155.5245
 title: "Life of Saint Eadgyth"
-work: "Life of Saint Eadgyth"
 creator: "Goscelin of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5245.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Life of Saint Eadgyth
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Goscelin of Canterbury  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Vita S. Eadgitae
 VITA SANCTAE EADGITHAE SEU EDITHAE EADGARI ANGLORUM REGIS FILIAE ET SANCTIMONIALIS WILTONIENSIS, AUCTORE GOTSELINO. (Edidit MABILL. Acta Sanctorum Bened., t. VI, p. 636, ex tomo IX Surii, qui stylum nonnihil mutavit.)
@@ -29,7 +28,7 @@ OBSERVATIONES PRAEVIAE.
 1. Gotselinus seu Goscelinus monachus, cujus de sancto Augustino Anglorum apostolo lucubrationem supra retulimus, inter plures alias sanctorum Vitas, Acta sanctae Eadgathae virginis scripsisse dicitur in Catalogo scriptorum Britanniae, et apud Wionem et Possevinum. Hanc non dubito esse Eadgitham seu Edgitham Edithamve, Eadgari Anglorum regis filiam, cujus Vitam stylo nonnihil mutato Surius in lucem protulit. Eamdem hic exhibemus, ascribendo loca seu testimonia Willelmi Malmesburiensis, qui eamdem virginem laudavit non semel, tum in lib. II De regibus Anglorum, cap. 13, tum in lib. II De pontificibus Anglorum, cap. 4. Eamdem celebrat Harpsfeldius in Saeculi X cap. 10, praeter Joannem Bromtonem, Maiheuvium, et alios rerum Anglicarum scriptores.
 
 
-[0109] {#pl.155.0109}
+[109] {#pl.155.109}
 2. Eadgitha monasticem professa est in coenobio Wiltunensi apud Occidentales Saxones. « Wiltuna, teste Willelmo Malmesburiensi De pontificibus Anglorum, lib. II, cap. 4, est vicus non exiguus supra Wile fluvium positus, tantae celebritatis, ut totus pagus ab eo vocetur, » olim episcopalis sedes. Asserus in libro De Vita Alfredi nominat montem « Wiltun, qui est in meridiana ripa fluminis Guilou. » Ibi Eadgitha vixit piissime inter sanctimoniales, et sepulturam accepit. « Jacet in eadem ecclesia, inquit idem Willelmus, mater ejus Wilfrith, quam non sanctimonialem, sicut opinio vulgaris delegat [ al., delirat], sed subito timore regis suo tantum consilio velatam constat, abrepto velo regio cubili subactam. Unde ille, quod feminam attigisset, quae vel umbratice sanctimonialis fuisset, a sancto Dunstano redargutus, septennem exegit poenitentiam. Illa quoque partu explicito voluptati frequentandae non inhaesit, sed doluit potius et sprevit, sanctaque pro vero asseritur et creditur. » Hanc post vim sibi a rege illatam Wiltoniae monasticum habitum suscepisse legitur in Vita sequenti.
 3. De Eadgithae sanctitate dubitare non sinit nos Willelmi in praeluadato loco testimonium. « Habetur ergo, ait, in plurimis locis Angliae festum ejus venerabile, quod nemo impune temerare praesumat. » Cnuto rex apud Anglos Danus, quod per jocum sanctam non reverens, ejus sepulcrum reserari jussisset, vix mortem evasit, ut idem auctor ibidem tradit cum Vitae scriptore. Ad ejus sepulcrum Theodericus, qui ob Natalis Domini religionem stupro et choreis violatam cum aliis coelitus punitus fuerat, ad sanctae virginis tumulum sanitati restitutus est. Harpsfeldius factum fuse commemorat ex Brunone Tullensi episcopo, qui postea summus pontifex Leo IX dictus est.
 4. Eodem aevo tres aliae Edithae regiae virgines in Anglia vixisse dicuntur praeter Editham Ottonis M. uxorem: una Ethelwlfi regis filia, Alfredi regis soror, quae sanctae Modwennae abbatissae (de qua in sanctis praetermissis Saeculi IV) tradita est; altera Editha, Eadwardi senioris filia, Aethelstani soror; tertia Edmundi regis filia, Eadgari soror; omnes sanctae, et quidem sanctimoniales in coenobio Polleswortensi, quod juxta silvam Ardenniam in Cestrensi dioecesi est. Prima laudatur in Actis sanctae Osithae apud Surium die 7 Octob. et sanctae Modwennae abbatissae Streneshalensis apud Capgravium, quae Modwenna Pollewortensi monasterio a se condito Editham, Alfridi regis sororem, praefecisse perhibetur. Locus postea dictus est sanctae Edithae Pollesworth seu de Pollesworda, ut fidem faciunt vetera monumenta in Monastici Anglicani tomo I, pag. 179. Altera Editha, Eadwardi filia, Sithrico Northumbrorum regi ab Aethelstano fratre in conjugem data, sed ab eodem postmodum repudiata, Polleswortum secessit, ibique reliquum vitae religiose exegit, testante Matthaeo Westmonasteriensi ad annum 925. Tertia est Editha, Eadmundi regis filia, Eadgari soror, neptis Edwardi senioris, cujus filiam fuisse Editham secundam diximus. Thomas Maiheuvius ad diem 15 Julii, ubi de his tribus simul agit, suspicatur secundam et tertiam non esse diversas, nec aliam quam Edwardi senioris filiam: nam nullam Editham Eadmundi filiam, Eadgari regis sororem inveniri. Verum in Vitae sequentis cap. 1 laudatur Editha, Edgari regis soror.
@@ -39,53 +38,53 @@ OBSERVATIONES PRAEVIAE.
 INCIPIT VITA.
 
 
-[0111] {#pl.155.0111}
+[111] {#pl.155.111}
 1. Edithae parentes. Monasticae vitae institutio sub matre. --Beata virgo Editha filia fuit Edgari regis et Wlftrudis, regii ducis filiae. Quam quidem Wlftrudem rex sibi perpetuo regni consortio conjungere statuerat, sed illa a partu absoluta deinceps continenter vivere quam illecebris servire maluit, Christi amore eam invitante. Itaque monacharum habitum apud Wiltoniam e manibus sancti Ethelwoldi episcopi accepit, exemplisque et virtutibus proficiens, virginibus mater spiritalis praefecta est. Porro beata Editha sub matris cura relicta, tandem rege assentiente, in eodem monasterio monasticam vestem induit. Eam vero mater non auro, non monilibus, non multivario ornatu, sed litterarum ac virtutum splendore instruxit. Inter multa autem sanctorum hominum exempla, quae tum in codicibus lectitabat, tum coram intuebatur, aut auditione discebat, cognatorum praesertim et propinquorum suorum vehementius accendebatur virgineae integritatis palma sanctissimae amicae suae Edithae, quae Edgari regis et patris ejus germana soror erat, et in monasterio Pollelwortensi provinciae Werwici, meritorum signis, perinde ut ipsa Wiltoniae, clarebat.
 
 
-[0111B] {#pl.155.0111b}
+[111B] {#pl.155.111b}
 2. Virtutes ejus. --Sororibus quidem Martham, Christo vero se Mariam exhibebat, erga omnes officiosam se ministeriis impendendis praebebat. Hospites omnes in Christi visceribus complectebatur: ita abstinentiae dedita, ac si epulis interesset; ita ad epulas accedens, ut a frugalitatis studio non deflecteret. Terrenos favores prorsus devitans, morbidis ac humana ope destitutis sese impendebat, liberisque regiis leprosos anteferebat: et quanto quisque videbatur morbis deformior, tanto illa propensiori animi commiseratione erga illum humanior et ad inserviendum promptior erat. Recte ea dici poterat caecorum oculus, debilium adminiculus, indigentium vestis et alimonia, desolatorum omnium solamen.
 
 
-[0111C] {#pl.155.0111c}
+[111C] {#pl.155.111c}
 3. Cilicium ac vestes. --Cilicio asperrimo ad nudam carnem utebatur, interim nitidis vestibus extrinsecus induta. Cumque beatus Ethelwoldus quandoque vidisset eam ornatiori habitu ingredientem, ait ad eam: « Non his, filia mea, indumentis itur ad Christi thalamum, nec externo cultu corporis delectatur sponsus coelestis. » Illa vero, interni conscia habitatoris, ita respondit: « Crede mihi, Pater, nequaquam deterior mens, Deo aspirante, sub hoc tegmine, deget, quam sub pelle caprina. Habeo Dominum meum, qui non tam vestem quam mentem attendit 1 . » Sensit ergo vir Dei in virgine gratiae auctoritatem, nec ausus fuit in ea contristare summum judicem Deum. Laetabatur potius Dominum in sanctis suis omnia pro sua voluntate moderari, puramque mentem et in purpura et in sacco placere Deo.
 
 
-[0112A] {#pl.155.0112a}
+[112A] {#pl.155.112a}
 4. Crucis amor. Abbatissae dignitas recusata. Mors fratris praevisa. --Ubicunque Editha ingrediebatur, crux Christi illi comes aderat: crucem in fronte, in pectore, in itinere, omni opere suo praeferebat. Cum aliquando escas suo more in disco efferret, in sinu pauperis condendas, a latere puer accurrit eleemosynam petens. Porrexit ea cum solito crucis signo: mox ille puer disparuit, ita ut prorsus ab illa non videretur. Quindecim annos natam pater ejus rex Edgarus tribus monialium monasteriis Wintoniensi, Berckingensi, et tertio cuidam abbatissam praefecit: sed ea ab illa domo, in qua Deo servire coeperat, avelli non potuit. Effecit autem ut singulis illis monasteriis spiritales matres tanquam magis idoneae praeponerentur, mallens matri subesse quam aliis praeesse, potiusque timere matrem quam aliis imperare. Defuncto autem patre Edgaro, et succedente ei filio Edwardo adhuc infantulo, in somnis vidit sancta oculum suum dextrum sibi excidisse, idque sororibus referens simulque exponens: « Videre, inquit, mihi videor hanc visionem fratris mei Edwardi portendere casum. » Nec diu post Edwardus, dum cupit invisere fratrem suum Ethelredum, a filiis iniquitatis, ut in ejus historia videre licet, occisus est. Cumque regni proceres virginem sanctam e monasterio extrahere, et in paterno solio, uti plerisque nationibus feminae dominantur, collocare vellent, et tandem etiam vim intentarent, adeo illa non assensit, ut facilius saxa in plumbum verti quam virgo Christi a suo proposito et Dei servitio abduci posse videretur.
 
 
-[0112C] {#pl.155.0112c}
+[112C] {#pl.155.112c}
 5. Edithae mors a Dunstano praedicta. --Cum autem in honorem beati Dionysii ecclesiam condidisset, et sanctum Dunstanum 2 ad ejus dedicationem invitasset, vidit is sanctus pontifex sacram virginem crebro pollicem dextrum extendere, et eo signum crucis pingere in fronte sua. Quo ille delectatus, apprehensa dextra manu virginis dixit: « Nunquam putrescat hic digitus. » Paulo post inter missarum solemnia in lacrymas vir sanctissimus prorupit, rogantique diacono suo cur fleret, suspirans, et ab imo pectore trahens vocem: « Haec, inquit, Deo dilecta anima, haec gemma siderea, ad patriam sanctorum ab illuvie terrena et hac aerumnosa vita rapietur, neque enim flagitiosus hic mundus tantae lucis praesentia dignus est, tertio et quadragesimo abhinc die occidet nobis haec stella luculenta. Ecce autem ex ergastulo nostro sanctorum lumina, et nos in tenebris et umbra mortis sedemus. Nos pigros senes damnat aetas immatura, dum, nobis dormitantibus, illa coelos penetrat. »
 
 
-[0113A] {#pl.155.0113a}
+[113A] {#pl.155.113a}
 6. Edithae obitus anno 984.--Appropinquante vero hora qua de mundo erat migratura ad Dominum, adest sanctus Dunstanus, et exhortationibus atque precibus animam ejus communiens, a corpore excedentem manibus Domini commendavit. Interim soror quaedam trepida, e Sancti Dionysii ecclesia, ubi sancta virgo obiit, ad monasterium currit, auditque in choro tanquam psallentium magnam frequentiam. Itaque haerenti ei occurrit quidam eleganti vultu et habitu insigni, aitque ad eam: « Noli huc propius accedere, angeli enim sancti GODAM puellam (ita enim majori gratia eam appellabat, quae patria voce BONA cognominabatur) hinc secum asportaturi sunt ad gaudia sempiterna, ut cum hac melodia coelestis exercitus in aulam perpetuae jucunditatis ingrediatur. » Sicque anno vicesimo tertio aetatis suae, decimo sexto Kalendas Octobris, migravit ad Christum, circa annum Domini nongentesimum octogesimum quartum: sepelivitque eam beatus Dunstanus in ecclesia Sancti Dionysii quam ipsa exstruxerat. Hunc autem locum praesaga mente virgo sancta crebro inviserat, dicens: « Hic locus est requietis meae, » eumque assiduo lacrymarum imbre irrigans. In ipso autem atrio monasterii xenodochium, in quo hodieque tredecim pauperes reficiuntur, instituit.
 
 
-[0113B] {#pl.155.0113b}
+[113B] {#pl.155.113b}
 7. Apparitio ejus. Brithginae baptismus. --Porro tricesimo ab obitu suo die, apparuit virgo sancta matri suae Wlftrudi, formosa valde et hilaris, atque lumine sicut vestimento amicta et splendida, dixitque illi se Regi suo bene charam in gloria sempiterna: Satanamque ipsam coram illo accusasse, sed sanctorum apostolorum patrociniis se contrivisse caput ejus, et cruce Domini Jesu eum se prostravisse, atque ex illo triumphasse. Eodem tricesimo die nata est ex illustrissimis parentulis infantula, de qua ante ejus obitum rogata beata Editha, ut eam e sacro fonte susciperet, respondit se suscepturam, quemadmodum Domino visum foret. Sed cum ipsa prius nata esset coelo, quam puella mundo, allata est puella ad ecclesiam, et sancto Elfego illam baptizante, et cereum ei offerente atque dicente: « Accipe, puella, lampadem, cum qua introeas ad nuptias Domini: » subito quasi sancta Editha illam puellam tenente palmulam tenerrimam porrigens, cereum suscepit ac tenuit. Mox vero sanctus episcopus Elfegus intellexit admirandum hoc esse divinae electionis praesagium, atque parentibus puellae: « Hanc infantulam soli Deo desponsandam nutrite, et post ablactationem, monasterio eam tradite. » Ea puella Brithgina 3 appellata est, et apud Wilthoniam postea abbatissa effecta, in sanctitate vitam suam finivit.
 
 
-[0114A] {#pl.155.0114a}
+[114A] {#pl.155.114a}
 8. Edithae corporis elevatio. --Post decessum sanctae Edithae tredecim elapsis annis, illa beato Dunstano archiepiscopo apparuit, dicens: « Reminiscens Dominus miserationum suarum, assumpsit me, placetque ineffabili bonitati illius ut apud homines in salutem fidelium ejus honore afficiar, cum ille me apud angelicos cives in coelis honorarit. Ito ergo Wiltoniam, divinaque jussa capessens, corpus meum e terra elevato. Ne dubites, nec ullo te phantasmate deludi putes, hoc enim veritatis erit signum quod praeter officia membrorum quibus in puellari levitate abusa sum, puta oculorum, manuum, pedum, reliquum corpus meum uti illibatum, ita et incorruptum invenies. Libidinis enim et crapulae expers semper fui. Pollicem quoque dextrae manus, quo mihi assidue sanctae crucis signum impressi, illaesum videbis, ut appareat clementia Domini in parte servata, et paterna castigatio in parte assumpta. » Dunstanus ergo cum apud Sarum prope Wiltoniam pernoctaret, per visum transfertur in ecclesiam Wiltoniae usque ad tumulum sanctae virginis: et ecce videt angelica claritate sanctum Dionysium altari assistere, et virginem Editham luce et candore conspicuam, dilectum patronum hisce compellare verbis: « Scis, Pater, quid de me divinae gratiae placeat; tu ergo summi consilii interpres, et divinae voluntatis legate, huic advenae, qua fide et auctoritate ipsum huc invitaverim, expone. » Sanctus Dyonisius ait: « Animadverte, frater, visionem quam nuper vidisti, veram esse de hujus dilectae dominae declaratione. Digna est enim quam terrigenae venerentur, quae inter coelicolas meruit coronari; dignum est honore hoc corpus, hoc templum virginalis pudicitiae, in quo amator virginitatis regnavit Dominus Rex gloriae. Ejus etiam Christo gratissima suffragia mortalibus sunt necessaria. » Ita ergo tertio Nonas Novembris corpus sanctum e terra levatur, et omnia, sicut praedictum erat, inveniuntur.
 
 
-[0114C] {#pl.155.0114c}
+[114C] {#pl.155.114c}
 9. Monachus quidam Glasconiae, Edulfus nomine, collectam temere in rugam a corpore sancto tunicam praescidit, simulque sanctum corpus ferro percussit; confestim sanguis inde copiosus, perinde ut solet ex vena incisa, prorupit, atque in vestes et pavimentum manavit. Territus frater temerarius, ferrum cum sacra rapina projiciens, in faciem ruit, admissum facinus lacrymis expiare contendit; surgens inde nullum prorsus cruorem vidit. Itemque soror quaedam, ut conata est de vitta sacri capitis partem abscindere, miro modo impedita est, vitali capite se attollente, et temerariam minaci indignatione deterrente.
 
 
-[0114D] {#pl.155.0114d}
+[114D] {#pl.155.114d}
 10. Clerici Pictorum in capsa circumferebant sanctum confessorem Juvium, atque in sanctae virginis coenobio honorifice suscepti, in altari beatae Edithae sacras reliquias deposuerunt. Cumque inde recedere vellent, tanto pondere reliquiae illae altari inhaesere, ut nulla ratione possent amoveri. Plorant igitur advenae, ejulant, vestes scindunt, capillos vellicant; tandem re desperata, receptis duobus millibus solidorum a Wlftrude abbatissa, in sua tristes abiere.
 
 
-[0115A] {#pl.155.0115a}
+[115A] {#pl.155.115a}
 11. Cnutonis regis cachinnus punitus. Aldredi invocatio. --Canutus rex in sacra Pentecoste apud Wltoniam inter edendum crebro cachinnum sustollens, nunquam se crediturum aiebat Editham filiam regis Edgari sanctam esse, cujus pater libidini semper ac tyrannidi addictus fuisset. Contradixit autem illi Ednotus archiepiscopus, qui tum aderat, statimque virginis tumulum aperuit. Illa vero cingulotenus se erigens, in contumeliosum regem impetum facere visa est. Tum ille prae metu consternatus animo, humi ceu exanimis corruit. Tandem autem respirans, laetus erubuit, suaeque temeritatis veniam poscens, sanctam virginem deinceps in multo honore habuit: ortaque quandoque in mari tempestate, eam invocavit, et serenitate reddita ad portum optatum appulit. Aldredus quoque Eboracensis 4 archiepiscopus, in mari Adriatico in magnum conjectus discrimen, sanctam virginem invocavit, eaque mox visibiliter ei apparens, « Ego sum, inquit, Editha, » et quam primum tranquillitas restituta est.
 
 
-[0116A] {#pl.155.0116a}
+[116A] {#pl.155.116a}
 Praedo dat poenas. --Usurpaverat quidam terram sanctae Edithae, et morte obrutus sine poenitentia decesserat e vita. Paulo post autem surgens dixit: « Succurrite, amici, subvenite, omnes fideles Dei. Ecce sanctae Edithae indignatio intolerabilis ab omni plaga coeli et terrae hanc infelicem animam excludit, suique juris invasorem nusquam consistere permittit, et neque in hoc corpore durare, neque mori me sinit. » Reddita autem terra quam abstulerat, confestim animam exspiravit.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 Recte hic notat Surius id ab Editha factum et dictum, ut vestis suae interioris, id est cilicii, asperitatem dissimularet. Willelmus Malmesburiensis memorat hoc factum tum in lib. II De regibus Anglorum, cap. 13, tum in lib. II De pontificibus, cap. 4. Et hoc ipsum refert in duobus praemissis locis Willelmus, quod omittunt Acta Dunstani. Brithina vocatur ab Harpsfeldio in Saeculi X, cap. 10, ubi Theoderici cujusdam curationem ad sanctae Edithae tumulum sub hac abbatissa factam commemorat ex Brunone Tullensi Episcopo, qui postea Leo papa IX. Ex monacho Wintoniensis antistes, idemque simul Eboracensis, teste Willelmo in lib. III De pontificibus Anglorum. Floruit medio saeculo IX

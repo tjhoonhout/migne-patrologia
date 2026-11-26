@@ -1,17 +1,17 @@
 ---
-id: pl.155.1526
-sigla: pl.155.note
+id: pl.155.1526.la
+work: pl.155.1526
 title: "Note"
-work: "Note"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1526.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Note
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Uncertain author  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Nota
 NOTA.

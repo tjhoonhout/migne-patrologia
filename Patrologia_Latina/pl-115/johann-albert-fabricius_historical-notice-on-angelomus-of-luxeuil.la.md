@@ -1,17 +1,17 @@
 ---
-id: pl.115.4732
-sigla: pl.115.historical-notice-on-angelomus-of-luxeuil
+id: pl.115.4732.la
+work: pl.115.4732
 title: "Historical notice on Angelomus of Luxeuil"
-work: "Historical notice on Angelomus of Luxeuil"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4732.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Historical notice on Angelomus of Luxeuil
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Notitia historica
 NOTITIA HISTORICA IN ANGELOMUM.(Fabric. Bibl. med. et inf. Lat.)

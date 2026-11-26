@@ -1,17 +1,17 @@
 ---
-id: pl.084.2559
-sigla: pl.84.decretal-letters
+id: pl.084.2559.la
+work: pl.084.2559
 title: "Decretal letters"
-work: "Decretal letters"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 84"
+authority-type: father
+edition: "PL 84"
 columns: "84"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2559.xml)"
 status: current
-anchors: "sigla.reference — {#pl.84.colN}"
+anchors: "migne-column — {#pl.84.colN}"
 ---
 
 # Decretal letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.84.colN}"
 **Author**: Various authors  
 **Series**: PL 84  
 **Columns**: 84  
-
 [84] {#pl.84.84}
 Epistolae decretales
 INCIPIT NUMERUS DECRETALIUM VIGINTI EPISCOPORUM DAMASI, SIRICII, INNOCENTII, ZOSIMI, BONIFACII, COELESTINI, LEONIS, FLAVIANI, PETRI, HILARII, SIMPLICII, ACACII, FELICIS, GELASII, ANASTASII, SIMACHI, HORMISDAE, JOANNIS, VIGILII, GREGORII.
@@ -29,51 +28,51 @@ I EPISTOLA DAMASI PAPAE AD PAULINUM EPISCOPUM ANTIOCHENUM
 Dilectissimo fratri Paulino Damasus.
 
 
-[0627A] {#pl.84.0627a}
+[627A] {#pl.84.627a}
 Per filium meum Vitalem ad te scripta direxeram, tuae voluntati et tuo judicio omnia derelinquens: et per Petronium presbyterum indicaveram me in articulo jam profectionis ejus aliqua ex parte commotum. Unde ne aut tibi scrupulus 2 resideret, et volentes forsitan Ecclesiae copulari tua cautio praeblanda differret, fidem misimus non tam tibi, qui ejus fidei communionique 3 sociaris, quam his qui in ea subscribentes 4 tibi, id est, nobis per te voluerint sociari, dilectissime frater. Quapropter si supra dictus filius meus Vitalis, et hi qui cum eo sunt tibi voluerint aggregari, primum debent in ea expeditione fidei subscribere, quae apud Nicaeam pia Patrum voluntate firmata est.
 
 ### I. Quod integrum hominem susceperit Christus sine peccato.
 I. Quod integrum hominem susceperit Christus sine peccato.
 
 
-[0627B] {#pl.84.0627b}
+[627B] {#pl.84.627b}
 Deinde quoniam nemo potest futuris vulneribus adhibere medicinam, ea haeresis eradicanda est, quae postea in Oriente dicitur pullulasse, id est, confitendus ipse sapientiae sermo Filius Dei humanum suscepisse corpus, animam, sensum, id est, integrum Adam, et, ut expressius dicam, totum veterem nostrum sine peccato hominem. Sicuti enim confitentes eum humanum suscepisse corpus, non statim ei et humanas vitiorum adjungimus passiones, ita et dicentes eum suscepisse et hominis animam et sensum, non statim dicimus et cogitationum eum humanarum subjacuisse peccato.
 
 ### II. Quod unus sit Christus ante saecula ex Patre natus, et in tempore ex Virgine editus.
 
 
-[0628A] {#pl.84.0628a}
+[628A] {#pl.84.628a}
 II. Quod unus sit Christus ante saecula ex Patre natus, et in tempore ex Virgine editus.
 Si quis autem dixerit Verbum pro humano sensu in Domini carne versatum, hunc catholica Ecclesia anathemathizat; 2 necnon et eos qui duos in Salvatore filios confitentur, id est, alium ante incarnationem, et alium post assumptionem carnis ex Virgine, et non eumdem Dei Filium et ante et postea confitentur. Quicunque huic epistolae subscribere voluerit, ita tamen ut in ecclesiasticos canones, quos optime nosti, et in Nicaenam fidem ante subscripserit, hunc debeas absque aliqua ambiguitate suscipere; non quod haec ipsa quae nos subscripsimus non potueris convertentium subscriptioni proponere, sed quod tibi consensus noster liberum in suscipiendum 5 tribuat exemplum.
 
 ### II EPISTOLA EJUSDEM PAPAE DAMASI AD EUMDEM PAULINUM.
 
 
-[0628B] {#pl.84.0628b}
+[628B] {#pl.84.628b}
 II EPISTOLA EJUSDEM PAPAE DAMASI AD EUMDEM PAULINUM.
 
 ### I. De damnatione quorumdam haereticorum.
 
 
-[0627] {#pl.84.0627}
+[627] {#pl.84.627}
 I. De damnatione quorumdam haereticorum.
 Post concilium Nicaenum, quod in urbe Roma postea congregatum est, catholici episcopi addiderunt de Spiritu sancto: et quia postea is error inolevit, ut quidam ore sacrilego auderent dicere Spiritum sanctum factum esse per Filium, anathematizamus eos qui non tota libertate proclamant eum cum Patre et Filio unius potestatis esse atque substantiae. Anathematizamus quoque eos qui Sabellii sequuntur errorem, eumdem dicentes Patrem esse quem et Filium. Anathematizamus Arium atque Eunomium qui pari impietate, licet sermone dissimili, Filium et Spiritum sanctum asserunt esse creaturas. Anathematizamus Macedonianos, qui de Arii stirpe venientes non perfidiam mutaverunt sed nomen. Anathematizamus Photinum, qui Ebionis haeresim instaurat, qui Dominum Jesum Christum tantum ex Maria confitetur. Anathematizamus eos qui duos filios asserunt, unum ante saecula, et alterum post assumptionem carnis ex Virgine. Anathematizamus eos qui pro hominis anima rationali 6 et intelligibili dicunt Verbum Dei in humana carne versatum, cum ipse Filius sit Verbum Dei et non pro anima rationali et intelligibili in suo corpore fuerit, sed pro nostra, id est, rationalem et intelligibilem sine peccato animam susceperit atque salvaverit. Anathematizamus eos qui verum Filium Dei extensione, aut collectione et a Patre separatum in substantiam et finem habiturum esse contendunt.
 
 
-[0629A] {#pl.84.0629a}
+[629A] {#pl.84.629a}
 Si quis non dixerit semper Patrem, semper Filium, semperque Spiritum sanctum, anathema sit.
 Si quis non dixerit Filium natum de Patre, id est, de substantia divina ipsius, anathema sit.
 Si quis non dixerit Verbum Domini, Filium Dei Deum, et omnia posse, et omnia nosse, et Patri aequalem, anathema sit.
 
 
-[0629B] {#pl.84.0629b}
+[629B] {#pl.84.629b}
 Si quis dixerit quod in carne constitutus Filius Dei, cum esset in terra, in coelis cum Patre non erat, anathema sit.
 Si quis dixerit quod in passione crucis dolorem sustinebat Filius Dei Deus, et non caro cum anima, qua induerat formam servi quam sibi acceperat, sicut ait Scriptura, anathema sit.
 Si quis non dixerit quod in carne, quam assumpsit Christus, sedet ad dexteram Patris, in qua venturus est judicare vivos et mortuos, anathema sit.
 Si quis non dixerit Spiritum sanctum de Patre esse vere ac proprie, sicut Filius, de divina substantia, et Deum verum, anathema sit.
 
 
-[0629C] {#pl.84.0629c}
+[629C] {#pl.84.629c}
 Si quis non dixerit omnia posse Spiritum sanctum, omnia nosse, et ubique esse, sicut Filium et Patrem, anathema sit.
 Si quis dixerit Spiritum sanctum facturum aut per Filium factum, anathema sit.
 Si quis non dixerit omnia per Filium et Spiritum sanctum Patrem fecisse, id est, visibilia et invisibilia, anathema sit.
@@ -81,7 +80,7 @@ Si quis non dixerit omnia per Filium et Spiritum sanctum Patrem fecisse, id est,
 Si quis tres personas non dixerit veras, Patris, et Filii et Spiritus sancti, aequales, semper viventes, omnia continentes visibilia et invisibilia, omnia potentes, omnia judicantes, omnia vivificantes, omnia facientes, omnia salvantes, anathema sit.
 
 
-[0630A] {#pl.84.0630a}
+[630A] {#pl.84.630a}
 Si quis non dixerit adorandum Spiritum sanctum ab omni creatura, sicut Filium et Patrem, anathema sit.
 Si quis de Patre et Filio bene senserit, et de Spiritu sancto non recte habuerit, haereticus erit: quod omnes haeretici de Filio Dei, et de Spiritu sancto male sentientes, in perfidia Judaeorum et Gentilium inveniuntur.
 
@@ -90,13 +89,13 @@ II. De unitate Trinitatis.
 Quod si quis patiatur, Deum Patrem dicens, et Deum Filium ejus, et Dominum Spiritum sanctum Deos dici, et non Deum, propter unam divinitatem et potentiam, quam credimus esse, et scimus, Patris, et Filii, et Spiritus sancti: subtrahens autem Filium, aut Spiritum sanctum, ita solum aestimet 7 esse Deum Patrem, dici, aut credi unum Deum, anathema sit.
 
 
-[0630B] {#pl.84.0630b}
+[630B] {#pl.84.630b}
 Omnibus imo Judaeis, quod nomen deorum in angelis et in sanctis hominibus a Deo est positum et donatum; de Patre autem, et de Filio, et de Spiritu sancto, propter unam et aequalem divinitatem non nomen deorum, sed Dei nobis ostenditur atque indicatur, ut credamus quia in Patre et Filio et Spiritu sancto solummodo baptizamur, et non in archangelorum nominibus aut angelorum, quomodo haeretici, aut Judaei, aut Gentiles dementes faciunt. Haec ergo salus Christianorum est, ut credentes Trinitati, id est, Patri, et Filio, et Spiritui sancto, in eo veram solamque unam divinitatem, et potentiam, majestatem et substantiam eamdem esse, sine dubio credamus.
 
 ### III. De sacerdotibus qui de ecclesiis suis ad ecclesias alias migraverunt.
 
 
-[0630C] {#pl.84.0630c}
+[630C] {#pl.84.630c}
 III. De 8 sacerdotibus qui de ecclesiis suis ad ecclesias alias migraverunt.
 Eos autem sacerdotes qui de ecclesiis ad ecclesias migraverunt, tandiu a communione nostra habeamus alienos, quandiu ad eas redierint civitates in quibus primum sunt constituti. Quod si alius, alio transmigrante, in locum viventis ordinatus est, tandiu vacet sacerdotii dignitate qui suam deseruit civitatem, quandiu successor ejus quiescat in Domino.
 
@@ -104,29 +103,29 @@ Eos autem sacerdotes qui de ecclesiis ad ecclesias migraverunt, tandiu a communi
 III EPISTOLA SIRICII PAPAE AD EUMERIUM TARRACONENSEM EPISCOPUM. De Arianis catholicis non rebaptizandis.
 
 
-[0629] {#pl.84.0629}
+[629] {#pl.84.629}
 Siricius Eumerio Tarraconensi episcopo salutem.
 
 
-[0629C] {#pl.84.0629c}
+[629C] {#pl.84.629c.2}
 Directam ad decessorem nostrum sanctae recordationis Damasum fraternitatis tuae relationem [ Aem., precationem], me jam in sede ipsius constituto, quia sic Dominus ordinavit, inveni, quam cum in conventu fratrum sollicitius legeremus, tanta invenimus quae reprehensione et correctione sint digna, quanta optaremus laudanda cognoscere. Et quia 4 necesse nos erat in ejus labores curasque succedere, cui 9 per Dei gratiam successimus in honore, facto, ut oportebat, meae provectionis prius indicio, ad singula, prout Dominus aspirare dignatus est, consultationi tuae responsum competens non negamus quia pro officii nostri consideratione non est nobis dissimulare, non 10 tacere est libertas quibus major cunctis christianae religionis zelus incumbit. Portamus onera omnium qui gravantur; quin imo haec portat in nobis beatus Petrus apostolus, qui nos in omnibus ut 11 confidimus, administrationis suae proteget et tuetur haeredes.
 
 ### I. De Arianis a catholicis non baptizandis .
 
 
-[0631A] {#pl.84.0631a}
+[631A] {#pl.84.631a}
 I. De Arianis a catholicis non baptizandis 12 .
 Prima itaque paginae tuae fronte signasti baptizatos ab impiis Arianis plurimos ad fidem catholicam festinare, et quosdam de fratribus nostris eosdem denuo velle baptizare; quod non licet, cum hoc fieri et Apostolus vetet, et canones contradicant, et post cassatum Ariminense concilium missa ad provincias a venerandae memoriae praedecessore meo Liberio generalia decreta prohibeant: quod nos cum Novatianis aliisque haereticis, sicut est in synodo constitutum, per invocationem solam septiformis Spiritus episcopalis manus impositione catholicorum conventui sociamus: quod etiam totus Oriens, Occidensque custodit 13 a quo tramite vos quoque post haec minime convenit deviari, si non vultis a nostro collegio synodali sententia separari.
 
 ### II. Ut praeter pascha et pentecosten non celebretur baptismus.
 
 
-[0631B] {#pl.84.0631b}
+[631B] {#pl.84.631b}
 II. Ut praeter pascha et pentecosten non celebretur baptismus.
 Sequitur deinde de baptizandorum tempore, prout unicuique libitum fuerit, improbabilis et emendanda confusio, quae a nostris consacerdotibus, quod commoti dicimus, non ratione auctoritatis alicujus sed sola temeritate praesumitur, ut passim ac libere natalitiis Christi, seu apparitionis, necnon et apostolorum seu martyrum festivitatibus innumerae, ut adseris, plebes baptismi mysterium consequantur, cum hoc sibi privilegium et apud nos, et apud omnes ecclesias dominicum specialiter cum pentecoste sua pascha defendat. Quibus solis per annum diebus ad fidem confluentibus generalia baptismatis tradi convenit sacramenta, his duntaxat electis, qui ante quadraginta vel eo amplius dies nomen dederint, et exorcismis quotidianisque orationibus atque jejuniis fuerint expiati, quatenus apostolica impleatur illa praeceptio, ut, expurgato fermento veteri, nova incipiat esse conspersio. Sicut ergo paschalem reverentiam in nullo dicimus esse minuendam, ita infantibus, qui necdum loqui potuerint per aetatem, vel his quibus in qualibet necessitate opus fuerit, sacri unda baptismatis omni volumus celeritate succurri, ne ad nostrarum perniciem tendat animarum, si, negato desiderantibus fonte salutari, exiens unusquisque de saeculo et regnum perdat et vitam. Quicunque etiam discrimen naufragii, hostilitatis incursum, obsidionis ambiguum, vel cujuslibet corporalis aegritudinis desperationem inciderint, et sibi unico credulitatis auxilio poposcerint subveniri, eodem, quo poscunt, momento temporis expetitae regenerationis praemia consequantur. Hactenus erratum in hac parte sufficiat.
 
 
-[0632A] {#pl.84.0632a}
+[632A] {#pl.84.632a}
 Nunc praefatam regulam omnes jam teneant sacerdotes, qui nolunt ab apostolicae petrae soliditate divelli, super quam Christus universalem construxit Ecclesiam.
 
 ### III. De apostatis ab Ecclesia separandis.
@@ -136,7 +135,7 @@ Adjectum est etiam quosdam Christianos ad apostasiam, quod dici nefas est, trans
 ### IV. Quod non liceat alterius sponsam in matrimonii jura sortiri.
 
 
-[0632B] {#pl.84.0632b}
+[632B] {#pl.84.632b}
 IV. Quod non liceat alterius sponsam in matrimonii jura sortiri.
 De conjugali autem velatione requisisti, si desponsatam alii puellam alter in matrimonium possit accipere: hoc ne fiat modis omnibus inhibemus, quia illa benedictio, quam nupturae sacerdos imponit, apud fideles cujusdam sacrilegii instar est si ulla transgressione violetur
 5
@@ -146,46 +145,46 @@ De his vero non incongrue dilectio tua apostolicam sedem credidit consulendam, q
 ### VI. De monachis et virginibus propositum non servantibus.
 
 
-[0632D] {#pl.84.0632d}
+[632D] {#pl.84.632d}
 VI. De monachis et virginibus propositum non servantibus.
 Praeterea monachorum quosdam atque monacharum, abjecto proposito sanctitatis, in tantam protestaris demersos esse lasciviam, ut prius clanculo velut sub monasteriorum praetextu illicita ac sacrilega se contagione miscuerint, postea vero in abruptum conscientiae desperatione perducti de illicitis complexibus libere filios procreaverint, quod et publicae leges et ecclesiastica jura condemnant. Has igitur impudicas detestabilesque personas a monasteriorum coetu ecclesiarumque conventibus eliminandas esse mandamus, quatenus retrusae in suis ergastulis tantum facinus continua lamentatione deflentes, purificatorio possint poenitudinis igne decoqui; ut eis vel ad mortem, solius saltem misericordiae intuitu, per communionis gratiam possit indulgentia subvenire.
 
 ### VII. De ministris incontinentibus.
 
 
-[0633A] {#pl.84.0633a}
+[633A] {#pl.84.633a}
 VII. De ministris incontinentibus.
 Veniamus nunc ad sacratissimos ordines clericorum, quos in venerandae religionis injuriam ita per vestras provincias calcatos atque confusos, charitate tua insinuante, reperimus, ut Jeremiae nobis voce dicendum sit: Quis dabit capiti meo aquam et oculis meis 15 fontem lacrymarum et flebo populum hunc die ac nocte? Si ergo beatus propheta ad lugenda populi peccata non sibi ait lacrymas posse sufficere, quanto nos possumus dolore percelli, cum eorum, qui in nostro sunt corpore, compellimur facinora deplorare, quibus praecipue secundum beatum Paulum instantia quotidiana et sollicitudo omnium ecclesiarum indesinenter incumbit? Quis enim infirmatur et ego non infirmor? Quis scandalizatur et ego non uror? Plurimos autem 16 sacerdotes Christi atque levitas post longa consecrationis suae tempora tam de conjugiis propriis quam etiam de turpi coitu soboles didicimus procreasse, et crimen suum hac praescriptione defendere, qua in Veteri Testamento sacerdotibus ac ministris generandi facultas legitur attributa. Dicat mihi nunc quisquis ille est sectator libidinum praeceptorque vitiorum, si aestimat quod 17 in lege Moysis passim sacris ordinibus a Deo laxata sint frena luxuriae, cur eos quibus committebantur sancta sanctorum praemonet dicens: Sancti estote, quia 18 ego sanctus sum Dominus Deus vester? Cur etiam procul a suis domibus anno vicis suae in templo habitare jussi sunt sacerdotes? Hac videlicet ratione, ne vel cum uxoribus possint carnale exercere commercium, ut conscientiae integritate fulgentes acceptabile Deo munus offerent. Quibus, expleto deservitionis suae tempore, uxoris usus solius successionis causa fuerat relaxatus, quia non ex alia nisi ex tribu Levi quisquam ad Dei ministerium fuerat praeceptus admitti. Unde et Dominus Jesus, cum nos suo illustrasset adventu, in Evangelio protestatur quia legem venerit implere, non solvere. Et ideo Ecclesiae, cujus sponsus est, formam castitatis voluit splendore radiare, ut in die judicii, cum rursus advenerit, sine macula et ruga eam possit, sicut per Apostolum suum instituit, reperire. Quarum sanctionum omnes sacerdotes atque levitae insolubili lege constringimur, ut a die ordinationis nostrae sobrietati ac pudicitiae et corda nostra mancipemus et corpora, dummodo per omnia Deo nostro in his, quae quotidie offerimus, sacrificiis placeamus: Qui autem in carne sunt, dicente electionis vase, Deo placere non possunt. Vos autem jam non estis in carne, sed in spiritu, si tamen spiritus Dei 6 habitat in vobis. Et ubi poterit, nisi in corporibus, sicut legimus, sanctis sanctus Dei Spiritus habitare? Et quia aliquanti de quibus loquimur, ut tua sanctitas retulit, ignoratione lapsos esse se deflent, his hac conditione misericordiam dicimus non negandam, ut sine ullo honoris augmento in hoc, quo detecti sunt, quandiu vixerint, officio perseverent, si tamen post haec continentes sese studuerint exhibere. Hi vero, qui illiciti privilegii excusatione nituntur ubi sibi asserant veteri hoc lege concessum, noverint se ab omni ecclesiastico honore, quo indigne usi sunt, apostolicae sedis auctoritate dejectos, nec unquam posse veneranda attrectare mysteria, quibus se ipsi, dum obscenis cupiditatibus inhiant, privaverunt. Et quia exempla praesentia cavere nos praemonent in futurum: Si quilibet episcopus, presbyter, atque diaconus, quod non optamus, deinceps fuerit talis inventus, jam nunc sibi omnem per nos indulgentiae aditum intelligat obseratum; quia ferro necesse est exscindantur vulnera, quae fomentorum non senserint medicinam.
 
 ### VIII. Quales debeant ad clericatus officium pervenire.
 
 
-[0634B] {#pl.84.0634b}
+[634B] {#pl.84.634b}
 VIII. Quales debeant ad clericatus officium pervenire.
 Didicimus etiam licenter ac libere inexploratae vitae homines, quibus etiam fuerant numerosa conjugia, ad praefatas 19 dignitates, prout cuique libuerit, aspirare. Quod non tantum illis, qui ad haec immoderata ambitione perveniunt, quantum metropolitanis specialiter pontificibus imputamus, qui dum inhibitis ausibus connivent, Dei nostri, quantum in se est, praecepta contemnunt. Et ut taceamus quod altius suspiramus, ubi illud est quod Deus noster data per Moysen lege constituit dicens: Sacerdotes mei semel nubant? Et alio loco: Sacerdos 20 uxorem virginem accipiat, non viduam, non repudiatam, non meretricem? Quod secutus apostolus ex persecutore praedicator, unius uxoris virum tam sacerdotem quam diaconum fieri debere mandavit. Quae omnia ita vestrarum regionum despiciunt episcopi, quasi in contrarium magis fuerint constituta. Et quia non est nobis de hujusmodi usurpationibus 21 negligendum, ne nos indignantis Domini vox justa corripiat quae dicit: Videbas furem et currebas cum eo, et ponebas tuam cum adulteris portionem; quid ab universis posthac ecclesiis sequendum sit, quid vitandum, generali pronuntiatione decernimus.
 
 ### IX. De clericorum conversatione.
 
 
-[0634D] {#pl.84.0634d}
+[634D] {#pl.84.634d}
 IX. De clericorum conversatione.
 Quicunque itaque se Ecclesiae vovit obsequiis a sua infantia, ante pubertatis annos baptizari et lectorum debet ministerio sociari, qui ab accessu adolescentiae usque ad tricesimum aetatis suae annum, si probabiliter vixerit, una tantum et ea, quam virginem communi per sacerdotem benedictione percepit 22 uxore contentus, acolythus vel subdiaconus esse debebit; postque ad diaconii gradum, si se ipse primitus continentia praeeunte dignum probaverit, accedat: ubi si ultra quinque annos laudabiliter ministraverit, congrue presbyterium consequetur: exinde post decennium episcopalem cathedram poterit adipisci, si tamen per haec tempora integritas vitae ac fidei ejus fuerit approbata.
 
 ### X. De his qui grandaevi in sacram militiam convertuntur.
 
 
-[0635A] {#pl.84.0635a}
+[635A] {#pl.84.635a}
 X. De his qui grandaevi in sacram militiam convertuntur.
 Qui vero jam aetate grandaevus melioris propositi conversione provocatus ex laico ad sacram militiam pervenire festinat, desiderii sui fructum non aliter obtinebit, nisi ex eo quo baptizatur tempore statim lectorum aut exorcistarum numero societur, si tamen eum unam habuisse vel habere et hanc virginem accepisse constet uxorem. Qui dum initiatus fuerit, expleto biennio, per quinquennium aliud acolythus vel subdiaconus fiat, et sic ad diaconii, si per haec tempora dignus judicatus fuerit, promoveatur officium: et exinde jam accessu temporum presbyterium vel episcopatum, si eum cleri ac plebis evocarit electio, non immerito sortietur.
 
 ### XI. De clericis qui ad secundas nuptias transeunt, ut deponantur.
 
 
-[0635B] {#pl.84.0635b}
+[635B] {#pl.84.635b}
 XI. De clericis qui ad secundas nuptias transeunt, ut deponantur.
 
 
-[0635C] {#pl.84.0635c}
+[635C] {#pl.84.635c}
 Quisquis sane clericus aut viduam, aut certe secundam conjugem duxerit, omni ecclesiasticae 23 dignitatis privilegio mox nudetur, laica tantum sibi communione concessa, quam ita demum poterit possidere, si nihil postea, propter quod hanc perdat, tale quicquam admittat.
 
 ### XII. De feminis quae cum clericis debeant habitare.
@@ -199,11 +198,11 @@ Monachos quoque 24 quos tamen morum gravitas et vitae ac fidei institutio sancta
 ### XIV. De clericis ut poenitentiam per impositionem manus sacerdotis non accipiant.
 
 
-[0635D] {#pl.84.0635d}
+[635D] {#pl.84.635d}
 XIV. De clericis ut poenitentiam per impositionem manus sacerdotis non accipiant.
 
 
-[0636A] {#pl.84.0636a}
+[636A] {#pl.84.636a}
 Illud quoque nos par fuit providere, ut sicut poenitentiam agere cuiquam non conceditur clericorum, ita et post poenitudinem ac reconciliationem nulli unquam laico liceat honorem clericatus adipisci, quia quamvis sint omnium peccatorum contagione mundati, nulla tamen debent gerendorum sacramentorum instrumenta suscipere qui dudum fuerunt 25 vasa vitiorum.
 
 ### XV. De poenitentibus, vel digamis, seu viduae maritis, ut non permittantur ad ordinem clericatus .
@@ -211,76 +210,76 @@ XV. De poenitentibus, vel digamis, seu viduae maritis, ut non permittantur ad or
 Et quia his omnibus, quae in reprehensionem veniunt, sola excusatio ignorationis obtenditur, cui nos interim solius pietatis intuitu necesse est clementer ignoscere, quicunque poenitens, quicunque digamus, quicunque viduae maritus ad sacram militiam indebite et incompetenter irrepsit 27 , hac sibi conditione a nobis veniam intelligat relaxatam, ut id magno debeat computare beneficio, si adempta sibi omni spe promotionis, in hoc, quo invenitur ordine perpetua stabilitate permaneat. Scituri posthac provinciarum omnium summi sacerdotes 28 quod si ultra ad sacros ordines quemquam de talibus crediderint adsumendum, et de suo et de eorum statu, quos contra canones et interdicta nostra provexerint, congruam ab apostolica sede promendam esse sententiam.
 
 
-[0636B] {#pl.84.0636b}
+[636B] {#pl.84.636b}
 Explicuimus ut arbitror, frater charissime, universa quae digesta sunt in querelam, et ad singulas causas, de quibus per filium nostrum Bassianum presbyterum ad Romanam Ecclesiam utpote ad caput tui corporis retulisti, sufficientia, quantum opinor, responsa reddidimus. Nunc fraternitatis tuae animum ad servandos canones, et tenenda decretalia constituta magis ac magis incitamus, ut haec quae ad tua consulta rescripsimus, in omnium coepiscoporum nostrorum perferri facias notionem, et non solum eorum qui in tua sunt dioecesi constituti, sed etiam ad universos Carthaginenses ac Baeticos, Lusitanos atque Gallecos, vel eos qui vicinis tibi collimitant 29 hinc inde provinciis, ut haec, quae a nobis sunt salubri ordinatione disposita, sub litterarum tuarum profectione mittantur. Et quanquam statuta sedis apostolicae vel canonum venerabilia definita nulli sacerdotum Domini ignorare sit liberum, utilius 30 tamen et pro antiquitate sacerdotii tui dilectioni tuae admodum poterit esse gloriosum, si ea, quae ad te speciali nomine generaliter scripta sunt, per unanimitatis tuae sollicitudinem in universorum fratrum nostrorum notitiam perferantur, quatenus et quae a nobis non inconsulte, sed provide sub nimia cautela et deliberatione sunt salubriter constituta, intemerata permaneant, et omnibus in posterum excusationibus aditu, qui jam nulli apud nos patere poterit, obstruatur. Datum III Idus Februarias, Arcadio et Bautone consulibus.
 
 ### IV EPISTOLA EJUSDEM SIRICII PAPAE Per diversos episcopos missa adversus Jovinianum haereticum ejusque socios ab Ecclesiae unitate removendos.
 
 
-[0638A] {#pl.84.0638a}
+[638A] {#pl.84.638a}
 IV EPISTOLA EJUSDEM SIRICII PAPAE Per diversos episcopos missa adversus Jovinianum haereticum ejusque socios ab Ecclesiae unitate removendos.
 
 
-[0637] {#pl.84.0637}
+[637] {#pl.84.637}
 8 Optarem semper, fratres charissimi, dilectionis et pacis vestrae sinceritati gaudia nuntiare, ita ut vicissim discurrentibus litteris sospitatis indicio juvaretur. At vero quia non patitur quietos nos ab incursatione sua vacare hostis antiquus, ab initio mendax, inimicus veritatis, aemulus hominis, quem ut deciperet se ante decepit, pudicitiae adversarius, luxuriae magister, crudelitatibus pascitur, abstinentia puniendus, odit jejunia ministris suis praedicantibus dum dicit esse superflua, spem non habens de futuris, Apostoli sententia repercussus dicentis: Manducemus et bibamus, cras enim moriemur. O infelix audacia! O desperata mentis astutia! Jam incognitus sermo haereticorum intra Ecclesiam cancri more serpebat, ut occupans pectus totum hominem praecipitaret in mortem. Et nisi Dominus Sabaoth laqueum, quem paraverant, disrumperet 31 , scena tanti mali et hypocrisis publicata multorum simplicium corda traxerat in ruinam, quia facile ad deteriorem partem mens humana transducitur, malens per spatiosam viam ambulare quam arctae viae iter cum labore transire.
 
 
-[0637B] {#pl.84.0637b}
+[637B] {#pl.84.637b}
 Qua de re necessarium satis fuit, dilectissimi mihi, quae hic gesta sunt ad vestram conscientiam cognoscendam mandare, ne ignorantia cujuspiam sacerdotis pessimorum hominum Ecclesiam irrumpentium sub religioso nomine contagio violaret, sicut scriptum est Domino dicente: Multi venient ad vos in vestitu ovium, intus autem sunt lupi rapaces: ex fructibus eorum cognoscetis eos. Hi sunt videlicet qui subtiliter Christianos sese jactant, ut sub velamento pii nominis gradientes domum orationis ingressi sermonem serpentinae disputationis effundant, ut sagittent in obscuro rectos corde, atque a veritate catholica avertendo ad suae doctrinae rabiem diabolico more transducant atque ovium simplicitatem defraudent. Et quidem multarum haeresum malignitatem ab apostolicis temporibus nunc usque didicimus, et experti probavimus; sed nunquam tales canes Ecclesiae mysterium latratibus fatigarunt, quales nunc subito hostes fidei erumpentes, doctrina perfidiae polluti, cujus sint discipuli verborum fructibus prodiderunt. Namque cum alii haeretici singula sibi genera quaestionum male intelligendo proposuerint convellere atque concerpere de divinis institutionibus, isti non habentes vestem nuptialem, sauciantes catholicos, Novi et Veteris Testamenti, ut dixi, continentiam pervertentes, spiritu diabolico, illecebroso atque ficto sermone aliquantos Christianos coeperunt jam vastare, atque suae dementiae sociare, intra se continentes nequitiae suae virus, electis blasphemias suas conscriptione temeraria publice prodiderunt, et desperatae mentis furore conciti passim in favorem Gentilium publicarunt. Verum a fidelissimis Christianis viris, genere optimis, religione praeclaris, ad meam humilitatem subito scriptura horrifica videtur esse delata, ut sacerdotali judicio detecta divinae legi contraria speciali sententia deleantur. Nos sane nuptiarum vota non aspernantes accepimus quibus velamini intersumus, sed virgines Deo devotas majori honorificentia numeramus. Facto igitur presbyterio constitit doctrinae nostrae, id est, Christianae legi esse contraria. Unde apostolicum secuti praeceptum, quia aliter quam quod accepimus annuntiabant, omnium nostrorum tam presbyterorum et diaconorum, quam etiam totius cleri una facta fuit sententia ut Jovinianus, Auxentius, Genialis, Gemninator, Felix, Plotinus 32 , Martianus, Januarius et Ingeniosus, qui auctores novae haeresis et blasphemiae inventi sunt, divina sententia et nostro judicio in perpetuum damnati extra Ecclesiam remaneant 33 . Quod custodituram sanctitatem tuam non 9 ambigens haec scripta direxi per fratres et compresbyteros meos Crescentem, Leopardum, et Alexandrum, qui religiosissimum 34 fidei officium possint spiritu adimplere ferventi
 
 ### V EPISTOLA EJUSDEM PAPAE SIRICII PER DIVERSOS EPISCOPOS DIRECTA. Ut indignus nullus efficiatur episcopus.
 
 
-[0638D] {#pl.84.0638d}
+[638D] {#pl.84.638d}
 V EPISTOLA EJUSDEM PAPAE SIRICII PER DIVERSOS EPISCOPOS DIRECTA 35 . Ut indignus nullus efficiatur episcopus.
 
 
-[0637] {#pl.84.0637}
+[637] {#pl.84.637.2}
 Siricius papa 36 orthodoxis per diversas provincias
 
 
-[0637D] {#pl.84.0637d}
+[637D] {#pl.84.637d}
 Cogitantibus nobis metum divini judicii, fratres charissimi, et post vitam hanc unumquemque ut 37 gesserit recepturum, quid veniat in querelam tacere non licuit, sed loqui necessitas imperavit, dicente propheta: Exalta ut tuba vocem tuam: et cui omnium Ecclesiarum cura est, si dissimulem 38 , audiam Dominum dicentem: Rejicitis 39 mandatum Dei ut traditiones vestras statuatis. Quid enim aliud est rejicere mandatum Dei quam privato consilio et humano judicio novis rebus constituendis liberius delectari?
 
 ### I. Quinam ad ecclesiasticum ordinem sint promovendi.
 
 
-[0639A] {#pl.84.0639a}
+[639A] {#pl.84.639a}
 I. Quinam ad ecclesiasticum ordinem sint promovendi.
 Perlatum namque est ad conscientiam apostolicae sedis contra ecclesiasticum canonem praesumi, et quae ita sunt a majoribus ordinata, ut ne vel levi susurro debeant violari, proprias quosdam novas observationes inducere, et praetermisso fundamento supra arenam construere velle, dicente Domino: Non transfores terminos quos constituerunt patres tui. Quod et sanctus quoque apostolus Paulus Novi et Veteris Testamenti praedicator monet, in quo locutus est Christus: State, inquit, et tenete traditiones vestras 40 quas didicistis sive per verbum, sive per epistolam. Qua de re videt vestra sinceritas in sacris ministeriis aut in ordinationibus vestris sacerdotum magna cura et diligenti sollicitudine observari: Denique ad Timotheum loquitur: Manus cito nemini imposueris, neque communicaveris peccatis alienis. Quod propterea memoratur, ut examine habito et probitate morum et ecclesiastico labore sit commendatior qui vocatur in medium ut summum sacerdotium possit accipere, probatus judicio, non favore; susceptus veritate, non gratia; apostolico ordine functus, non praecipiti voluntate. De quo, charissimi mihi, antea ad vestram sinceritatem hujusmodi litterae cucurrerunt 41 multo fratrum et consacerdotum consensu hac vestra subscriptione firmatae; ut ecclesiastici canonis dispositio, quae apud Nicaeam translata 42 est, confirmata suo merito fundatissima permaneret: ut tales videlicet ad ecclesiasticum ordinem permitterentur accedere, quales et apostolica auctoritas jubet; non quales nunc ambitus causa conatur arripere, curiales dico, vel eos qui cingulo militiae saecularis astricti olim gloriati sunt: qui posteaquam pompa saeculari exsultaverunt aut negotiis reipublicae optaverunt militare, aut curam mundi tractare, adhibita sibi quorumdam manu et proximorum favore stipati, hi frequenter ingeruntur auribus meis, ut episcopi esse possint qui per traditionem 10 et evangelicam disciplinam esse non possint. Quantis hoc aliquoties certatum est viribus! Sed nihil tale potuit eligi quae ratio non compellit, etiam ut de longinquo veniant ordinandi ut digni possint et plebis et nostro judicio comprobari 43 .
 
 ### II. Ut ignotis sacerdotium non detur.
 
 
-[0640A] {#pl.84.0640a}
+[640A] {#pl.84.640a}
 II. Ut ignotis sacerdotium non detur.
 Quantum illud ferri non potest, ut transeuntes sive simulent sive vero sint monachi ut se appellant, quorum nec vitam possumus scire nec baptismum, quorum fidem incognitam habemus nec probatam, nolint sumptibus adjuvare sed statim aut diaconos facere, aut presbyteros ordinare festinant, aut quod est gravius episcopos constituere non formidant? Charius apud illos dari sumptum est transeunti, quam sacerdotium nescienti. Inde in superbiam exaltantur; inde ad perfidiam cito corruunt, quia fidem veram in ecclesiasticis toto orbe peregrini discere non asserunt.
 
 ### III. Ut neophyti sive laici sacerdotes non fiant.
 
 
-[0640B] {#pl.84.0640b}
+[640B] {#pl.84.640b}
 III. Ut neophyti sive laici sacerdotes non fiant.
 Certe etiam et illud non fuit praetermittendum, quod semel aut secundo necessitas haereticorum intulit contra apostolica praecepta, velut lege licitum, coepisse praesumi: neophytum sive laicum, qui nullo ecclesiastico functus fuerit officio, inconsiderate vel presbyterum, vel diaconum ordinari; quasi meliores apostolis sint, quorum audeant mutare praeceptum, et qui non didicit jam docere compellitur. Ita nullus reperitur idoneus clericorum? Nec inter diaconos nec inter alios clericos invenitur qui sacerdotio dignus habeatur, sed ad condemnationem Ecclesiae laicus postulatur? Quod ne fiat, hortor, admoneo, praedico; ut unam fidem habentes unum etiam in traditione sentire debeamus, probantes unanimes atque concordes pacifici in Christo et in observationibus apostolicis habere charitatem. Medio itaque Patre et Unigenito Filio ejus et Spiritu sancto et unius divinitatis Trinitate convenio, ut in his fides catholica et disciplina nostra permaneat. Nec quisquam ordinet tanquam ordinationes terrenas fieri, cum coeleste sit sacerdotium, ut fidelibus gloria maneat dignitatis ejusdem, et ante tribunal Christi exhinc non habeat quod accuset.
 
 ### VI EPISTOLA INNOCENTII PAPAE AD DECENTIUM EPISCOPUM.
 
 
-[0640C] {#pl.84.0640c}
+[640C] {#pl.84.640c}
 VI EPISTOLA INNOCENTII PAPAE AD DECENTIUM EPISCOPUM.
 
 
-[0639] {#pl.84.0639}
+[639] {#pl.84.639}
 Innocentius Decentio episcopo Eugubino 44 salutem.
 
 
-[0639D] {#pl.84.0639d}
+[639D] {#pl.84.639d}
 Si instituta ecclesiastica, ut sunt a beatis apostolis tradita, integra vellent servare Domini sacerdotes, nulla diversitas, nulla varietas in ipsis ordinibus et consecrationibus haberetur. Sed dum unusquisque non quod traditum est, sed quod sibi visum fuerit hoc aestimat esse tenendum, inde diversa in diversis locis vel ecclesiis aut teneri aut celebrari videntur, ac fit scandalum populis, qui, dum nesciunt traditiones antiquas humana praesumptione corruptas, putant sibi aut Ecclesiae non convenire, aut ab apostolis, vel apostolicis viris contrarietatem inductam. Quis enim nesciat aut non advertat id quod a principe apostolorum Petro Romanae Ecclesiae traditum est ac nunc usque custoditur, ab omnibus debere servari, nec superinduci aut introduci aliquid, quod auctoritatem non habeat, aut aliunde accipere videatur exemplum, praesertim cum sit manifestum in omnem Italiam, Galliam 45 , Hispanias, Africam, atque Siciliam, 11 insulasque interjacentes nullum instituisse ecclesias, nisi eos, quos venerabilis apostolus Petrus aut ejus successores constituerunt sacerdotes? Aut legant, si in his provinciis alius apostolorum invenitur, aut legitur docuisse. Qui si non legunt, quia nusquam inveniunt [ Aem., invenitur], oportet eos hoc sequi quod Ecclesia Romana custodit, a qua eos principium 46 accepisse non dubium est, ne dum peregrinis assertionibus 47 student, caput institutionum videantur omittere. Saepe dilectionem tuam ad urbem venisse, ac nobiscum in ecclesia convenisse non dubium est, et quem morem vel in consecrandis mysteriis, vel in caeteris agendis arcanis teneat cognovisse. Quod sufficere arbitrarer ad informationem Ecclesiae tuae vel reformationem, si praecessores tui minus aliquid aut aliter tenuerint satis certum haberem, nisi de aliquibus consulendos nos esse dixisses. Quibus idcirco respondemus non quod te aliqua ignorare credamus, sed ut majori auctoritate vel tuos instituas, vel si qui a Romanae Ecclesiae institutionibus errant aut commoneas, aut indicare non differas, ut scire valeamus qui sint qui aut novitates inducunt, aut alterius Ecclesiae quam Romanae existimant consuetudinem esse servandam.
 
 ### I. De pacis osculo dando post confecta mysteria.
 
 
-[0641C] {#pl.84.0641c}
+[641C] {#pl.84.641c}
 I. De pacis 48 osculo dando post confecta mysteria.
 Pacem igitur asseris ante confecta mysteria quosdam populis imperare, vel sibi inter se sacerdotes tradere, cum post omnia, quae aperire non debeo, pax sit necessaria indicenda, per quam constet populum ad omnia, quae in mysteriis aguntur atque in Ecclesia celebrantur, praebuisse consensum, ac finita esse pacis concludentis signaculo demonstrentur.
 
@@ -291,76 +290,76 @@ De nominibus vero recitandis, antequam precem sacerdos faciat atque eorum oblati
 ### III. Quod non debent baptizati nisi ab episcopis consignari.
 
 
-[0641D] {#pl.84.0641d}
+[641D] {#pl.84.641d}
 III. Quod non debent baptizati nisi ab episcopis consignari.
 
 
-[0642A] {#pl.84.0642a}
+[642A] {#pl.84.642a}
 De consignandis vero infantibus manifestum est, non ab alio, quam ab episcopo fieri licere. Nam presbyteri, licet sint sacerdotes, pontificatus tamen apicem non habent. Hoc autem pontificibus solis deberi ut vel consignent, vel paracletum Spiritum tradant, non solum consuetudo ecclesiastica demonstrat, verum et illa lectio Actuum apostolorum, quae asserit Petrum et Joannem esse directos, qui jam baptizatis traderent Spiritum sanctum. Nam presbyteris, seu extra episcopum seu praesente episcopo cum baptizant, chrismate baptizatos ungere licet, sed quod ab episcopo fuerit consecratum; non tamen frontem ex eodem oleo signare, quod solis debetur episcopis cum tradunt Spiritum paracletum. Verba vero dicere non possum, ne magis prodere videar, quam ad consultationem respondere.
 
 ### IV. Quod rite omni sabbato jejunetur.
 
 
-[0642B] {#pl.84.0642b}
+[642B] {#pl.84.642b}
 IV. Quod rite omni sabbato jejunetur.
 Sabbato vero jejunandum esse ratio evidentissima demonstrat. Nam si diem Dominicum ob venerabilem resurrectionem Domini nostri Jesu Christi non solum in pascha celebramus, verum etiam per singulos circulos hebdomadarum ipsius diei imaginem frequentamus; ac si sexta feria propter passionem Domini jejunamus, sabbatum praetermittere non debemus, quod inter tristitiam atque laetitiam tempore illius videtur inclusum. Nam utique constat apostolos biduo isto et in moerore fuisse, et propter metum Judaeorum se occuluisse, quod utique non dubium est in tantum eos jejunasse biduo memorato, ut traditio Ecclesiae habeat isto biduo sacramenta penitus non celebrari. Quae forma utique per singulas tenenda est hebdomadas propter id quod commemoratio diei illius semper est celebranda. Quod si putant semel atque uno sabbato jejunandum; ergo et Dominica, et sexta feria semel in pascha erit utique celebranda. Si autem Dominici diei ac sextae feriae per singulas hebdomadas reparanda imago est, dementis est bidui agere consuetudinem sabbato praetermisso, cum non disparem habeat causam a sexta videlicet feria in 12 qua Dominus passus est, quando et ad inferos fuit, ut tertia die resurgens redderet laetitiam post biduanam tristitiam praecedentem. Non ergo nos negamus sexta feria jejunandum, sed dicimus et sabbato hoc agendum, quia ambo dies tristitiam apostolis vel his qui Christum secuti sunt indixerunt: qui die Dominico exhilarati non solum ipsum festivissimum esse voluerunt, verum etiam per omnes hebdomadas frequentandum esse duxerunt 49 .
 
 ### V. De fermento civitatis presbyteris dirigendo.
 
 
-[0642D] {#pl.84.0642d}
+[642D] {#pl.84.642d}
 V. De fermento civitatis presbyteris dirigendo.
 De fermento vero, quod die Lominica per titulos mittimus, superflue nos consulere voluisti, cum omnes Ecclesiae nostrae intra civitatem sint constitutae. Quarum presbyteri, quia die ipso propter plebem sibi creditam nobiscum convenire non possunt, idcirco fermentum a nobis confectum per acolythos accipiunt, ut se a nostra communione maxime illa die non judicent separatos. Quod per parochias fieri debere non puto, quia non longe portanda sunt sacramenta: nec nos per coemeteria diversa constitutis presbyteris destinamus, et presbyteri eorum conficiendorum jus habeant atque licentiam.
 
 ### VI. De energumenis baptizatis.
 
 
-[0643A] {#pl.84.0643a}
+[643A] {#pl.84.643a}
 VI. De energumenis baptizatis.
 De his vero baptizatis, qui postea a daemonio, aut vitio aliquo aut peccato interveniente, arripiuntur, quaesivit dilectio tua, si a presbyteris, vel diaconibus possint aut debeant signari, quod hoc nisi episcopum praecipere non licet: nam eis manus imponenda omnino non est, nisi episcopus auctoritatem dederit id efficiendi. Ut autem fiat, episcopi est imperare ut manus eis vel a presbytero, vel a caeteris clericis imponatur Nam quomodo id fieri sine magno labore poterit, ut longe constitutus energumenus ad episcopum deducatur, cum si talis casus ei in itinere acciderit, nec ferri ad episcopum nec referri ad sua facile possit?
 
 ### VII. De poenitentibus.
 
 
-[0643B] {#pl.84.0643b}
+[643B] {#pl.84.643b}
 VII. De poenitentibus.
 De poenitentibus vero, qui sive ex gravioribus commissis sive ex levioribus poenitentiam gerunt, si nulla interveniat aegritudo, quinta feria ante pascha eis remittendum Romanae Ecclesiae consuetudo demonstrat. Caeterum de pondere aestimando delictorum sacerdotis est judicare, ut attendat ad confessionem poenitentis, et ad fletus, atque lacrymas corrigentis, ac tunc jubere dimitti cum viderit congruam satisfactionem. Sane si quis in aegritudinem inciderit, atque usque ad desperationem devenerit, ei est ante tempus paschae relaxandum, ne de saeculo absque communione discedat.
 
 ### VIII. De epistola sancti Jacobi apostoli, in qua pro infirmis orare praecipitur.
 
 
-[0643C] {#pl.84.0643c}
+[643C] {#pl.84.643c}
 VIII. De epistola sancti Jacobi apostoli, in qua pro infirmis orare praecipitur.
 
 
-[0644A] {#pl.84.0644a}
+[644A] {#pl.84.644a}
 Sane quoniam de hoc, sicuti de caeteris, consulere voluit dilectio tua, adjecit etiam filius meus Coelestinus diaconus in epistola sua esse a tua dilectione positum illud, quod in beati apostoli Jacobi epistola conscriptum est: Infirmatur quis in vobis? inducat presbyteros 50 et orent super eum ungentes eum oleo in nomine Domini, et oratio fidei salvabit infirmum, et suscitabit illum Dominus, et si in peccatis fuerit remittentur ei. Quod non est dubium de fidelibus aegrotantibus accipi, vel intelligi debere, qui sancto oleo chrismatis perungi possunt, quo ab episcopo confecto non solum sacerdotibus sed et omnibus Christianis uti licet in sua aut in suorum necessitate ad ungendum. Caeterum illud superfluum videmus adjectum, ut de episcopo ambigatur quod presbyteris licere non dubium est. Nam idcirco presbyteris dictum est, quia episcopi occupationibus aliis impediti ad omnes languidos ire non possunt. Caeterum si episcopus aut potest, aut dignum ducit aliquem a se visitandum, et benedicere, et tangere chrismate sine cunctatione potest, cujus est ipsum chrisma conficere. Nam poenitentibus istud fundi non potest quia genus est sacramenti. Nam quibus reliqua sacramenta negantur, quomodo unum genus putatur posse concedi? His igitur, frater charissime, omnibus quae tua dilectio voluit a nobis exponi, prout potuimus respondere curavimus, ut Ecclesia tua Romanam consuetudinem, a qua originem ducit, servare valeat atque custodire. Reliqua vero, quae scribi fas non erat, cum adfueris, interrogati poterimus edicere. Erit autem Domini potentiae etiam id procurare, ut et tuam Ecclesiam et clericos nostros, qui sub tuo pontificio divinis famulantur officiis, bene instituas, et aliis formam tribuas, quam debeant imitari. Data XIV Kalendas Aprilis, Theodosio Augusto VII et Palladio 51 viris clarissimis consulibus.
 
 ### VII EPISTOLA EJUSDEM INNOCENTII PAPAE AD VICTORICUM ROTHOM. EPISCOP.
 
 
-[0644C] {#pl.84.0644c}
+[644C] {#pl.84.644c}
 VII EPISTOLA EJUSDEM INNOCENTII PAPAE AD VICTORICUM ROTHOM. EPISCOP.
 
 
-[0643] {#pl.84.0643}
+[643] {#pl.84.643}
 Innocentius Victorico episcopo Rothomagensi salutem.
 
 
-[0643D] {#pl.84.0643d}
+[643D] {#pl.84.643d}
 13 Etsi tibi, frater charissime, pro merito et honore sacerdotii, quo plurimum polles, vivendi et docendi ecclesiasticae notae sint regulae, neque sit aliquid quod de sacris lectionibus tibi videatur ignotum: tamen quia Romanae Ecclesiae normam atque auctoritatem magnopere postulasti, voluntati tuae morem admodum gerens digestas vitae et morum probabilium disciplinas annexas litteris meis misi, per quas advertant ecclesiarum regionis vestrae populi, quibus rebus et regulis Christianorum vita in sua cujusque professione debeat contineri, qualisque in urbis Romae ecclesiis ordo servetur. Erit dilectionis tuae per plebes finitimas et consacerdotes nostros, qui in illis regionibus propriis ecclesiis praesident, regularum hunc librum quasi didascalicum atque monitorem sedulo insinuare, ut et nostros cognoscere et ad fidem confluentium mores valeant docendi sedulitate formare. Aut enim propositum suum ex hac nostra congruenti lectione cognoscent, aut si quid adhuc desideratur, facile poterunt ex bona imitatione supplere. Incipiam igitur, adjuvante Deo et sancto Petro apostolo, per quem et apostolatus et episcopatus in Christo coepit exordium, ut quoniam plures saepe emerserunt causae, quae in aliquantis non erant causae, sed crimina, de caetero sollicitudo sit unicuique sacerdoti in sua ecclesia curam hujusmodi habere, sicut beatus apostolus praedicat Paulus talem ecclesiam Deo exhibendam non habentem maculam aut rugam, ne alicujus morbidae ovis afflatu conscientia nostra contaminata violetur. Propter eos igitur, qui vel ignorantia vel desidia non tenent ecclesiasticam disciplinam, et multa non praesumenda praesumunt, recte postulasti, ut in illis partibus istiusmodi, quam tenet Ecclesia Romana, forma servetur: non quod nova praecepta aliqua imperentur, sed ea, quae per desidiam aliquorum neglecta sunt, ab omnibus servari cupiamus, quae tamen apostolica et Patrum traditione sunt constituta. Scriptum est namque ad Thessalonicenses apostolo Paulo monente: State et tenete traditiones nostras, quas tradidi vobis sive per verbum, sive per epistolam. Illud certe tuam debet mentem vehementius exercere, ut ab omni labe saeculi istius ante Dei conspectum securus inveniaris. Cui multum enim creditur plus ab eo exigitur cum usura poenarum. Ergo quoniam non pro nobis tantum, sed et pro populo Christi praestare cogimur rationem, disciplina dominica populum erudire debemus. Quosdam enim asseris exstitisse, qui, statuta majorum non tuentes, castitatem Ecclesiae sua praesumptione violarint, populi favorem sequentes et Dei judicium non timentes. Ergo ne silentio nostro existimemur his praebere consensum, dicente Domino per prophetam: Videbas furem et currebas 52 cum eo; haec sunt quae deinceps intuitu divini judicii omnem catholicum 53 episcopum expedit custodire.
 
 ### I. Quod extra conscientiam metropolitani non sint ordinandi episcopi.
 
 
-[0645B] {#pl.84.0645b}
+[645B] {#pl.84.645b}
 I. Quod extra conscientiam metropolitani non sint ordinandi episcopi.
 Primum ut extra conscientiam metropolitani episcopum nullus audeat ordinare. Integrum est enim judicium, quod plurimorum sententia confirmatur. Nec unus episcopus ordinare praesumat episcopum, ne furtivum beneficium praestitum videatur. Hoc enim et synodus Nicaena constituit.
 
 ### II. De his qui post baptismum cingulum militiae saecularis acceperunt.
 
 
-[0645C] {#pl.84.0645c}
+[645C] {#pl.84.645c}
 II. De his qui post baptismum cingulum militiae saecularis acceperunt.
 Si quis vero post remissionem peccatorum 14 cingulum militiae saecularis habuerit, ad clericatum admitti omnino non debet.
 
@@ -371,11 +370,11 @@ Si quae autem causae vel contentiones inter clericos tam superioris ordinis, qua
 ### IV. De uxoribus clericorum: ut virginibus socientur, et secundam non ducant uxorem.
 
 
-[0645D] {#pl.84.0645d}
+[645D] {#pl.84.645d}
 IV. De uxoribus clericorum: ut virginibus socientur, et secundam non ducant uxorem.
 
 
-[0646A] {#pl.84.0646a}
+[646A] {#pl.84.646a}
 Mulierem viduam clericus non ducat uxorem, quia scriptum est: Sacerdos uxorem virginem accipiat, non viduam nec ejectam. Utique quia ad sacerdotium labore suo et vitae probitate contendit, cavere debet ne hoc praejudicio impeditus pervenire non possit.
 
 ### V. Ut si laicus viduam duxerit, clericus non fiat.
@@ -389,7 +388,7 @@ Nec is qui secundam duxerit uxorem, clericus fiat, quia scriptum est: Unius uxor
 ### VII. Ut alterius clericum nullus episcopus ordinare usurpet.
 
 
-[0646C] {#pl.84.0646c}
+[646C] {#pl.84.646c}
 VII. Ut alterius clericum nullus episcopus ordinare usurpet.
 Ut de aliena ecclesia clericum ordinare nullus usurpet, nisi ejus episcopus precibus exoratus concedere voluerit: quod etiam Nicaena videtur synodus continere. Abjectus a sua ecclesia clericus ab altera ergo non suscipiatur ecclesia.
 
@@ -400,435 +399,435 @@ Ut venientes a Novatianis vel Montensibus per manus tantum impositionem suscipia
 ### IX. Ut sacerdotes et levitae cum mulieribus coire non debeant.
 
 
-[0646D] {#pl.84.0646d}
+[646D] {#pl.84.646d}
 IX. Ut sacerdotes et levitae cum mulieribus coire non debeant.
 Praeterea, quod dignum et pudicum et honestum est, tenere Ecclesia omnimodo debet, ut sacerdotes et levitae cum uxoribus suis non misceantur 54 , quia ministerii quotidiani necessitatibus occupantur. Scriptum est enim: Sancti stote, quoniam et ego sanctus sum Dominus Deus vester. Nam si priscis temporibus de templo Dei sacerdotes anno vicis suae non discedebant, sicut de Zacharia legimus, nec domum suam omnino tangebant; quibus utique propter sobolis successionem uxoris 15 usus fuerat relaxatus, quia ex alia tribu et praeterquam ex semine Aaron ad sacerdotium nullus fuerat praeceptus accedere, quanto magis hi sacerdotes vel levitae pudicitiam ex die ordinationis suae servare debent, quibus vel sacerdotium vel ministerium sine successione est, nec praeterit dies, qua vel a sacrificiis divinis aut a baptismatis officio vacent? Nam si beatus apostolus Paulus ad Corinthios scribit dicens: Abstinete vos ad tempus, ut vacetis orationi: et hoc utique laicis praecepit, multo magis sacerdotes, quibus et orandi et sacrificandi juge officium est, semper debebunt ab hujusmodi consortio abstinere. Qui si contaminatus fuerit carnali concupiscentia, quo pudore sacrificare usurpabit, aut qua conscientia, quove merito exaudiri se posse credit, cum dictum sit: Omnia munda mundis; coinquinatis autem et infidelibus nihil est mundum? Sed fortasse licere hoc credit, quia scriptum est: unius uxoris virum. Non permanentem in concupiscentia generandi dixit, sed propter continentiam futuram. Neque enim integros corpore non admisit qui ait: Vellem autem omnes sic esse sicut et ego. Quod et apertius declarat dicens: Qui autem in carne sunt, Deo placere non possunt. Vos autem jam non estis in carne, sed in spiritu.
 
 ### X. Ut monachus, si clericus factus fuerit, propositum suum servare debeat.
 
 
-[0647B] {#pl.84.0647b}
+[647B] {#pl.84.647b}
 X. Ut monachus, si clericus factus fuerit, propositum suum servare debeat.
 
 
-[0647C] {#pl.84.0647c}
+[647C] {#pl.84.647c}
 De monachis, qui diu 55 morantes in monasteriis si postea ad clericatus ordinem pervenerint non debere eos a priori proposito discedere. Aut enim, sicut in monasterio fuit, et quod diu servavit, in meliori gradu positus amittere non debet, aut si corruptus, postea baptizatus, in monasterio sedens et ad clericatus ordinem accedere voluerit, uxorem omnino 56 habere non potest 57 quia nec benedici cum sponsa potest jam ante corruptus. Quae forma servabitur in clericis; maxime cum vetus regula hoc habeat, ut quisque corruptus postea baptizatus clericus esse voluisset, sponderet se uxorem omnino non ducere.
 
 ### XI. Ut ex curialibus clericus non fiat propter voluntates quas a diabolo inventas exhibere compellitur.
 XI. Ut ex curialibus clericus non fiat propter voluntates quas a diabolo inventas exhibere compellitur.
 
 
-[0647D] {#pl.84.0647d}
+[647D] {#pl.84.647d}
 Praeterea frequenter quidam ex fratribus nostris curiales vel quibuslibet publicis functionibus occupatos clericos facere contendunt, quibus postea major tristitia cum de revocandis eis aliquid ab imperatore praecipitur, quam gratia nascitur. Constat enim eos in ipsis monitis etiam voluptates exhibere, quas a diabolo inventas esse non dubium est, et ludorum vel munerum partibus aut praeesse, aut interesse. Sic certe in exemplum sollicitudo et tristitia fratrum, quam saepe pertulimus imperatore praesente, cum pro his saepius rogaremus, quam ipse nobiscum positus cognovisti, quibus non solum inferiores clerici ex curialibus, verum etiam jam in sacerdotio constituti ingens molestia, ut redderentur, instabat.
 
 ### XII. De virginibus sacratis si lapsae fuerint.
 
 
-[0648A] {#pl.84.0648a}
+[648A] {#pl.84.648a}
 XII. De virginibus sacratis si lapsae fuerint.
 Item quae Christo spiritualiter nupserunt et velari a sacerdote meruerunt, si postea vel publice nupserint, vel occulte corruptae fuerint, non eas admittendas esse ad agendam poenitentiam, nisi hi, quibus se junxerant, de hac vita discesserint. Si enim de laicis hominibus haec ratio custoditur, ut quaecunque vivente viro alteri nupserit habeatur adultera, nec ei agendae poenitentiae licentia concedatur, nisi unus ex eis fuerit defunctus; quanto magis de illa tenenda est, quae ante immortali se sponso conjunxerat, et postea ad humanas nuptias ut transiret elegit?
 
 ### XIII. De virginibus non velatis, si deviaverint.
 
 
-[0648B] {#pl.84.0648b}
+[648B] {#pl.84.648b}
 XIII. De virginibus non velatis, si deviaverint.
 Hae vero, quae necdum sacro sunt velamine consecratae, tamen in proposito virginali se permanere promiserant, licet velatae non sint, si forte nupserint; his ad agendam aliquanto tempore poenitentiam sit liberum, quia sponsio earum a Deo tenebatur. Nam si inter homines solet bonae fidei contractus nulla ratione dissolvi, quanto magis ita pollicitatio, quam cum Deo pepigerunt, solvi sine vindicta non debet? Nam si apostolus Paulus, quae a proposito viduitatis discesserint, dixerit eas habere condemnationem, quia primam fidem irritam fecerunt, quanto magis virgines, quae pactionis suae fidem minime servaverunt?
 
 
-[0648C] {#pl.84.0648c}
+[648C] {#pl.84.648c}
 Haec itaque regula, frater charissime, si plena vigilantia fuerit ab omnibus Dei sacerdotibus custodita, cessabit ambitio, dissensio conquiescet, haereses et schismata non emergent, locum non accipiet diabolus saeviendi; sed manebit unanimitas, iniquitas 16 omnis 58 superata calcabitur, veritas spirituali fervore flagrabit, pax praedicata labiis et mente servabitur, implebitur edictum Apostoli, ut unanimes unum sentientes permaneamus in Christo, nihil per contentionem nobis neque per inanem gloriam vindicantes, non hominibus sed Deo nostro salvatori placentes, cui est honor et gloria in saecula saeculorum. Amen. Datum sub die XV Kalendas Martias, Honorio Augusto et Aristo consulibus.
 
 ### VIII EPISTOLA INNOCENTII PAPAE AD EXUPERIUM TOLOSANUM EPISCOPUM.
 
 
-[0648D] {#pl.84.0648d}
+[648D] {#pl.84.648d}
 VIII EPISTOLA INNOCENTII PAPAE AD EXUPERIUM TOLOSANUM EPISCOPUM.
 
 
-[0647] {#pl.84.0647}
+[647] {#pl.84.647}
 Innocentius Exuperio episcopo Tolosano salutem. Consulenti tibi, frater charissime, quid de proposita specie unaquaque sentirem, pro captu intelligentiae meae quae sunt visa respondi, quid sequendum vel docilis ratio persuaderet, vel auctoritas lectionis ostenderet, vel custodita series temporum demonstraret. Et quidem dilectio tua, institutum secuta prudentium, ad sedem apostolicam referre maluit quid deberet de rebus dubiis custodire, potius quam usurpatione praesumpta, quae sibi videntur, de singulis obtinere. Cur enim magis pudendum putemus discere aliquid, quam omnino nescire? Mihi quoque ipsi de collatione docibilitas 59 accidit, dum perscrutatis rationibus ad proposita respondere compellor: eoque fit ut aliquid semper addiscat qui postulatur ut doceat. Proponam igitur singula subjiciamque responsum.
 
 ### I. De incontinentia sacerdotum vel levitarum.
 
 
-[0649A] {#pl.84.0649a}
+[649A] {#pl.84.649a}
 I. De incontinentia sacerdotum vel levitarum.
 Proposuisti quid de his observari debeat, quos in diaconii ministerio aut officio presbyterii positos incontinentes esse aut fuisse generati filii prodiderunt. De his et divinarum legum est disciplina, et beatae recordationis viri Siricii episcopi 60 monita evidentia commearunt, ut incontinentes in officiis talibus positi omni honore ecclesiastico privarentur, nec admittantur ad tale ministerium, quod 61 sola continentia oportet impleri. Est enim vetus admodum sacrae legis auctoritas, jam inde ab initio custodita, quod in templo anno vicis suae habitare praecepti sunt sacerdotes, ut servientes sacris oblationibus puros et ab omni labe [ Tol. 1, sorde] mundatos sibi vindicent divina mysteria. Neque eos ad sacrificia fas sit admitti, qui exercent vel cum uxore carnale consortium: quia scriptum est: Sancti estote quia ego sanctus sum Dominus Deus vester. Quibus utique propter sobolis successionem uxoris usus fuerat relaxatus, quia ex alia tribu ad sacerdotium nullus fuerat praeceptus accedere. Quanto magis hi sacerdotes vel levitae pudicitiam ex die ordinationis suae servare debent, quibus vel sacerdotium vel ministerium sine successione est, nec praeterit dies, qua vel a sacrificiis divinis, vel a baptismatis officio vacent? Nam si beatus Paulus 62 ad Corinthios scribit dicens: Abstinete vos ad tempus ut vacetis orationi: et hoc utique laicis praecepit; multo magis sacerdotes, quibus orandi et sacrificandi juge officium est, semper debebunt ab hujusmodi consortio abstinere. Qui si contaminatus fuerit carnali concupiscentia, 17 quo pudore vel sacrificare usurpabit, aut qua conscientia, quove merito exaudiri se credit, cum dictum sit: Omnia munda mundis: coinquinatis autem et infidelibus nihil est mundum? Sed fortasse hoc licere credit quia scriptum est: unius uxoris virum. Non ad permanentem in concupiscentia generandi hoc dixit, sed propter continentiam futuram. Neque enim integros corpore non admisit qui ait: Vellem autem omnes sic esse, sicut et ego. Et apertius declarat dicens: Qui autem in carne sunt, Deo placere non possunt. Vos autem jam non estis in carne, sed in spiritu; et ad habentem filios, non generantem dixit. Sed ea plane dispar et diversa sententia est. Nam si ad aliquos forma illa ecclesiasticae vitae pariter et disciplinae, quae ab episcopo Siricio ad provincias commeavit, non probabitur pervenisse, his ignorationibus venia remittetur, ita ut de caetero penitus incipiant abstinere: et ita gradus suos, in quibus inventi fuerint, sic retentent, ut eis non liceat ad potiora conscendere. Quibus in beneficio esse debet quod hunc ipsum locum quem retinent, non amittant. Si qui autem scire se formam vivendi missam a Siricio deteguntur, neque statim cupiditates libidinis abjecisse, illi sunt modis omnibus submovendi, qui post admonitionem cognitam praeponendam arbitrati sunt voluptatem.
 
 ### II. De his qui post baptismum omni tempore incontinentiae voluptatibus dediti ultimo poenitentiam poscunt.
 
 
-[0650A] {#pl.84.0650a}
+[650A] {#pl.84.650a}
 II. De his qui post baptismum omni tempore incontinentiae voluptatibus dediti ultimo poenitentiam poscunt.
 
 
-[0650B] {#pl.84.0650b}
+[650B] {#pl.84.650b}
 Et hoc quaesitum est, quid de his observari oporteat qui post baptismum omni tempore incontinentiae voluptatibus dediti in extremo vitae suae fine poenitentiam simul et reconciliationem communionis exposcunt. De his observatio prior durior, posterior interveniente misericordia inclinatior est. Nam consuetudo prior tenuit ut concederetur poenitentia, sed communio negaretur. Cum enim illis temporibus crebrae persecutiones essent, ne communionis concessa facultas homines de reconciliatione securos non revocaret a lapsu, merito negata communio est, concessa poenitentia, ne totum penitus negaretur, et duriorem remissionem fecit temporis ratio. Sed posteaquam Dominus noster pacem Ecclesiis suis reddidit, jam depulso terrore 63 communionem dari abeuntibus placuit, et propter Domini misericordiam quasi viaticum profecturis, et ne, ut Novatiani haeretici, negantes veniam, asperitatem et duritiam eorum sequi videamur. Tribuitur ergo cum poenitentia extrema communio, ut homines hujusmodi vel in supremis suis, permittente Salvatore nostro, a perpetuo exitio vindicentur.
 
 ### III. De administratoribus.
 
 
-[0650C] {#pl.84.0650c}
+[650C] {#pl.84.650c}
 III. De administratoribus.
 Quaesitum est etiam super his qui post baptismum administraverunt, et aut tormenta sola exercuerunt, aut etiam capitalem protulere sententiam. De his nihil legimus a majoribus definitum. Meminerant autem a Deo potestates fuisse concessas, et propter vindictam noxiorum gladium fuisse permissum, et Dei ministrum esse datum hujusmodi vindicem. Quomodo igitur reprehenderent factum quod auctore Domino viderent esse concessum? De his ergo ita ut hactenus servatum est, sic habemus, ne aut disciplinam avertere, aut contra auctoritatem Domini venire videamur. Ipsis autem in ratione reddenda gesta 64 sua omnia servabuntur.
 
 ### IV. Quod viri cum adulteris uxoribus non conveniant.
 
 
-[0650D] {#pl.84.0650d}
+[650D] {#pl.84.650d}
 IV. Quod viri cum adulteris uxoribus non conveniant.
 Et illud desideratum est scire, cur communicantes viri cum adulteris uxoribus non conveniant, cum contra uxores adulterorum virorum in consortio manere videantur. Super hoc Christiana religio adulterium in utroque sexu pari ratione condemnat; sed viros suos mulieres non facile de adulterio accusant, et non habent latentia peccata vindictam; viri autem liberius uxores adulteras apud sacerdotes deferre consuerunt. Et ideo mulieribus, prodito earum crimine, communio denegatur: virorum autem, latente commisso, non facile quisquam ex suspicionibus abstinetur, qui utique submovebitur, si ejus flagitium detegatur. Cum ergo par causa sit, interdum probatione cessante, vindictae ratio conquiescit.
 
 ### V. Quod qui preces vel criminales dictant habeantur immunes.
 
 
-[0651A] {#pl.84.0651a}
+[651A] {#pl.84.651a}
 V. Quod qui preces vel criminales dictant habeantur immunes.
 Illud etiam sciscitari voluisti, an preces dictantibus liberum concedatur, utique post baptismi regenerationem, a principibus poscere mortem alicujus, vel sanguinem de reatu. Quam rem principes nunquam sine cognitione concedunt; sed ad 18 judices commissa ipsa vel crimina semper remittunt, ut causa cognita vindicentur. Quae cum quaesitori fuerint delegata, aut absolutio aut damnatio pro negotii qualitate profertur, et dum legum auctoritas in improbis exercetur, erit dictator immunis.
 
 ### VI. Quod hi qui intercedente repudio divortium pertulerunt si se nuptiis vinxerunt, adulteri esse monstrentur.
 
 
-[0651B] {#pl.84.0651b}
+[651B] {#pl.84.651b}
 VI. Quod hi qui intercedente repudio divortium pertulerunt 65 si se nuptiis vinxerunt, adulteri esse monstrentur.
 De his etiam requisivit dilectio tua, qui interveniente repudio alii se matrimonio copularunt, quos in utraque parte adulteros esse manifestum est. Qui vero vel uxore vivente, quamvis dissociatum videatur esse conjugium, ad aliam copulam festinarunt, neque possunt adulteri non videri, in tantum ut etiam hae personae, quibus tales conjuncti sunt, etiam ipsae adulterium commisisse videantur, secundum illud quod legimus in Evangelio: Qui dimiserit uxorem suam, et duxerit aliam, moechatur: Similiter et qui dimissam duxerit, moechatur: et ideo omnes a communione fidelium abstinendos. De parentitibus autem, aut de propinquis eorum nihil tale statui potest, nisi incentores illiciti consortii fuisse detegantur.
 
 ### VII. Qui libri in canone recipiantur.
 
 
-[0652A] {#pl.84.0652a}
+[652A] {#pl.84.652a}
 VII. Qui libri in canone recipiantur.
 Qui vero libri recipiantur in canone sanctarum Scripturarum brevis adnexus ostendet. Haec sunt ergo quae desiderata voce monere voluisti: Moysis libri quinque, id est, Genesis, Exodus, Leviticus, Numeri, Deuteronomium; nec non et Jesu Nave, et Judicum, et Regnorum libri quatuor, simul et Ruth, prophetarum libri sexdecim, Salomonis libri quinque, Psalterium. Item historiarum: Job liber unus, Tobiae unus, Esther unus, Judith unus: Machabaeorum duo, Esdrae duo, Paralipomenon duo. Item Novi Testamenti: Evangeliorum libri quatuor; Pauli apostoli Epistolae quatuordecim; Epistolae Joannis tres; Epistolae Petri duae: Epistola Judae: Epistola Jacobi, Actus apostolorum, Apocalypsis Joannis.
 
 
-[0652B] {#pl.84.0652b}
+[652B] {#pl.84.652b}
 Caetera autem quae sub nomine Matthiae [ Tol. 2, Matthaei] sive Jacobi minoris, vel sub nomine Petri 66 et Joannis quae a quodam Leucio scripta sunt, vel sub nomine Andreae, quae a Xenocharide et Leonida philosophis, vel sub nomine Thomae, et si qua sunt alia, non solum repudianda, verum etiam noveris esse damnanda. Datum X Kalendas Martias, Stilicone II et Anthemio consulibus.
 
 ### IX EPISTOLA INNOCENTII AD FELICEM EPISCOPUM.
 
 
-[0652C] {#pl.84.0652c}
+[652C] {#pl.84.652c}
 IX EPISTOLA INNOCENTII AD FELICEM EPISCOPUM.
 
 
-[0651] {#pl.84.0651}
+[651] {#pl.84.651}
 Innocentius Felici episcopo Nocerino [ Tol. 1, Nucerino].
 
 
-[0651C] {#pl.84.0651c}
+[651C] {#pl.84.651c}
 Mirari non possum dilectionem tuam sequi instituta majorum, omniaque quae possunt aliquam recipere dubitationem ad nos, quasi ad caput atque ad apicem episcopatus, referre, ut consulta videlicet sedes apostolica ex ipsis rebus dubiis certum aliquid faciendum pronuntiet, quod nos et libenter accepimus, et dilectionem tuam memorem canonum comprobamus. Scripsisti igitur quod fervore fidei, quo polles, et amore sanctae plebis vel reparaveris ecclesias Dei, vel novas quasque construxeris: sed in his clericos quos constituas non habere, aliquos vero mutilos, 67 aliquos digamos esse. 19 Ad quod stupuimus prudentem virum de his voluisse consulere; quae omnibus sunt certa ratione comperta. Ergo non quasi ignoranti dicimus, sed in aliis forsitan occupatos istud oblitos esse vos dicimus.
 
 ### I. Si quis volens partem sibi corporis amputaverit, clericus esse non potest, nolens autem potest.
 
 
-[0651D] {#pl.84.0651d}
+[651D] {#pl.84.651d}
 I. Si quis volens partem sibi corporis amputaverit, clericus esse non potest, nolens autem potest.
 
 
-[0652C] {#pl.84.0652c}
+[652C] {#pl.84.652c.2}
 Qui igitur partem cujuslibet digiti sibi ipse volens abscidit, hunc ad clerum canones non admittunt. Cui vero casu aliquo contigit, dum aut operi rustico curam impendit, aut aliquid faciens se non sponte percussit, hos canones praecipiunt clericos fieri, et si in clero fuerint reperti non abjici. In illis enim voluntas est judicata quae sibi causa fuit ferro incidere, quod scilicet et alii id facere dubitare non possunt. In istis vero casus veniam meruit.
 
 ### II. Quod digami admitti non possint ad clerum.
 
 
-[0652D] {#pl.84.0652d}
+[652D] {#pl.84.652d}
 II. Quod digami admitti non possint ad clerum.
 De digamis autem nec consuli debuit, quod manifesta sit lectio Apostoli: unius uxoris virum; ad sacerdotium sive ad clericatum admitti debere: et hanc ipsam tamen si virginem accepit. Nam ea quae habuerit ante virum, licet defunctus sit, tamen si clerico postea fuerit copulata, clericus qui eam acceperit esse non poterit, quia in lege cautum est, non viduam, non abjectam habere posse conjugem sacerdotem.
 
 ### III. Quod de laicis ad clerum admitti non possunt .
 
 
-[0653A] {#pl.84.0653a}
+[653A] {#pl.84.653a}
 III. Quod de laicis ad clerum admitti non possunt 68 .
 De laicis vero religio tua consuluit quos canones ordinare prohibeant. Certum est quidem hoc regulas ecclesiasticas continere, sed non ita definitum est ut de omnibus sit laicis constitutum. Neque enim clerici nasci, et non fieri possunt, sed designata sunt genera, de quibus ad clericatum pervenire non possunt: id est: si quis fidelis causas egerit, hoc est postulaverit; si quis fidelis administraverit. De curialibus autem manifesta ratio est, quoniam et si inveniantur hujusmodi viri qui debeant clerici fieri, tamen, quoniam saepius ad curiam repetuntur, cavendum ab his est propter tribulationem quae saepe de his Ecclesiae provenit.
 
 ### IV. Qui de laicis possunt clerici fieri. Hic aperte concubina prohibetur.
 
 
-[0653B] {#pl.84.0653b}
+[653B] {#pl.84.653b}
 IV. Qui de laicis possunt clerici fieri. Hic 69 aperte concubina prohibetur.
 Laici vero qui habentes uxores baptizati sunt ac sic se instituerint, ut opinio eorum in nullo vacillet, ut aut clericis juncti sint, aut monasteriis ex quo baptizati sunt haeserint, si non concubinam, non pellicem noverint, si in omnibus bonis operibus vigilarint, non prohibentur hujusmodi ad clericatus sortem adsumi.
 
 ### V. De temporibus in cleri ordinibus immorandis.
 
 
-[0654A] {#pl.84.0654a}
+[654A] {#pl.84.654a}
 V. De temporibus in cleri ordinibus immorandis.
 Ita sane, ut in eos tempora a majoribus constituta serventur, nec cito quilibet lector, cito acolythus, cito diaconus, cito sacerdos fiat, quia in minoribus officiis si diu perdurent, et vita eorum pariter et obsequia comprobantur, ut ad sacerdotium postea emensis stipendiorum meritis veniant, nec praeripiant quod vita probata meretur accipere. Quoniam ergo certa definitione monstratum est qui debeant admitti, qui vero reprobari, ex his hominibus, quos videt dignatio tua non posse reprobari, eligere debebis quos clericos facias. Si enim nullam gratiam hominibus aut beneficium praestare velimus, tales invenire possumus, de quorum assumptione nec incurrere nec erubescere valeamus.
 
 ### X EPISTOLA INNOCENTII AD MAXIMUM ET SEVERUM EPISCOPOS. De his qui in presbyterio filios genuerunt, ut ab officio removeantur.
 
 
-[0654B] {#pl.84.0654b}
+[654B] {#pl.84.654b}
 X EPISTOLA INNOCENTII AD MAXIMUM ET SEVERUM EPISCOPOS. De his qui in presbyterio filios genuerunt, ut ab officio removeantur.
 
 
-[0653] {#pl.84.0653}
+[653] {#pl.84.653}
 Innocentius Maximo et Severo episcopis per Britios 70 .
 
 
-[0653B] {#pl.84.0653b}
+[653B] {#pl.84.653b.2}
 20 Ecclesiasticorum canonum norma nulli esse debet incognita sacerdoti, quia nesciri haec a pontifice satis est indecorum, maxime cum a laicis religiosis viris et sciatur, et custodienda esse ducatur. Nuper quidem Maximilianus filius noster agens in rebus hujusmodi qualem querelam detulerit, libelli ejus series adnexa declarat. Qui zelo fidei ac disciplinae ductus non patitur ecclesiam pollui ab indignis presbyteris, quos in presbyterio filios asserit procreasse: quod non licere exponerem, nisi nossem vestram prudentiam legis totius habere notitiam. Et ideo, fratres charissimi, libelli, qui subjectus est, tenore perspecto, eos qui talia perpetrasse dicuntur, jubebitis in medio collocari, discussisque objectionibus quae ipsis presbyteris impinguntur, si convinci potuerint, a sacerdotali removeantur officio, quia qui sancti non sunt sancta attrectare non possunt, atque alieni efficiantur a ministerio quod vivendo illicite polluerunt. Miramur autem haec eorum dissimulare episcopos, ut aut connivere, aut nescire esse illicita judicentur.
 
 ### XI EPISTOLA INNOCENTII AD AGAPITUM ET RELIQUOS EPISCOPOS. Quod post poenitentiam nullus ad Clerum possit admitti.
 
 
-[0654C] {#pl.84.0654c}
+[654C] {#pl.84.654c}
 XI EPISTOLA INNOCENTII AD AGAPITUM ET RELIQUOS EPISCOPOS. Quod post poenitentiam nullus ad Clerum possit admitti.
 
 
-[0653] {#pl.84.0653}
+[653] {#pl.84.653.2}
 Innocentius Agapito, Macedonio et Marino episcopis Apulis.
 
 
-[0653D] {#pl.84.0653d}
+[653D] {#pl.84.653d}
 Multa in provincia contra canones ecclesiasticos, decretaque majorum usurpari a plurimis, et relationes diversorum et suggestiones fidissimae retulerunt. Quae quidem possent facile resecari, si episcopi in his non invenirentur auctores, qui dum aut amicis, aut obsequiis gratiam praestare nituntur, religionem violant, ordinesque corrumpunt. Ac sic evenit ut indigni quique honores suscipiant ecclesiasticos, et admittantur ad clerum, qui nec inter laicos quidem dignum locum habere merentur; sicuti nunc dato nobis libello monstratum est, Modestum quemdam multis criminibus involutum, propter quae etiam poenitentiam egisse dicitur, non solum clericum effectum, quod non licet, verum etiam ad episcopatus apicem tendere, cum canones apud Nicaeam constituti poenitentes etiam ab infimis officiis clericorum excludant. Et ideo, fratres charissimi, perspecto tenore libelli, eum jubete praesentari, ut si vere constiterit talem qualem libellus affirmat, non solum ab ambitione, sed etiam a clericatus removeatur officio.
 
 ### XII EPISTOLA INNOCENTII PAPAE AD RUFUM ET GERONTIUM, ET CAETEROS PER MACEDONIAM EPISCOPOS CONSTITUTOS. De Bubalio et Tauriano damnatis a provincialibus episcopis, quorum sententiam sedes apostolica retractare curavit.
 
 
-[0654D] {#pl.84.0654d}
+[654D] {#pl.84.654d}
 XII EPISTOLA INNOCENTII PAPAE AD RUFUM ET GERONTIUM, ET CAETEROS PER MACEDONIAM EPISCOPOS CONSTITUTOS. De Bubalio et Tauriano damnatis a provincialibus episcopis, quorum sententiam sedes apostolica retractare curavit.
 
 
-[0655] {#pl.84.0655}
+[655] {#pl.84.655}
 Innocentius Rufo, Gerontio, Sophronii 71 Flaviano 72 Macedonio, Prosdocio 73 et Aristeo 74 episcopis per Macedoniam constitutis.
 
 
-[0655A] {#pl.84.0655a}
+[655A] {#pl.84.655a}
 21 Mora coepiscoporum nostrorum Maximiani et Eumenii 75 , vel potius importunitas temporum fecit, ut vos iteraretis de Bubalio et Tauriano querimoniam, et nos iterum in homines perditissimos insurgeremus. Sed, ut possum, paucioribus verbis malorum tantorum meditabor compendium et strictim quae in volumine litterarum vestrarum conspexerim retractabo. Grave non oportuit videri piissimis mentibus vestris cujuscunque retractari judicium, quia veritas exagitata saepius magis splendescit in lucem, et pernicies revocata in judicium gravius et sine poenitentia condemnatur: nam fructus divinus est justitiam saepius recenseri, fratres charissimi. Verum illud video movisse animos vestros quod in multis Bubalius saepe fallaciis reprehensus objecerit exemplaria fictarum quasi a nobis litterarum, cum pro consuetudine hominis nihil quod proferret jam fide dignissimum videretur. Sed sileatur omne jam de tali negotio murmur et convicti diaboli ipsi anhelitus comprimantur. Subjunximus autem his priores litteras, quas per memoratos episcopos miseramus, quibus ita plenaria sententia nostrorum sensuum designata est, ut dum relegeritis, nihil ambiguum, nihil requirendum in hac causa de caetero repetatis. Hanc autem paginulam nostram sollicitius Cretensibus episcopis relegendam mittite, ut sciant plenissime quid sit de Bubalio et Tauriano caeterisque pronuntiatum, ut servent qui digni admonitione sunt cavere a talibus, ne talia sortiantur.
 
 ### XIII EPISTOLA INNOCENTII PAPAE AD FLORENTIUM EPISCOPUM TIBURTINENSEM. De terminis minime transferendis.
 
 
-[0656B] {#pl.84.0656b}
+[656B] {#pl.84.656b}
 XIII EPISTOLA INNOCENTII PAPAE AD FLORENTIUM EPISCOPUM TIBURTINENSEM. De terminis minime transferendis.
 
 
-[0655] {#pl.84.0655}
+[655] {#pl.84.655.2}
 Innocentius Florentio episcopo Tiburtinensi.
 
 
-[0655B] {#pl.84.0655b}
+[655B] {#pl.84.655b}
 22 Non semel sed aliquoties clamat Scriptura divina transferri non oportere terminos a Patribus institutos, quia nefas est si quod alter semper possederat alter invadat: quod tuam bonitatem frater et coepiscopus noster Ursus asserit perpetrasse. Nam Nomentanam sive Faciliensem parochiam ad suam dioecesim a majoribus pertinentem invasisse te, atque illic divina celebrasse, inconsulto eodem ac nesciente, non sine dolore conquestus est. Quod si verum est, non leviter te incurrisse cognoscas. Unde si declinare cupis tantae usurpationis invidiam, nostris litteris admonitum te convenit abstinere. Certe si aliquid tibi credis justitiae suffragari, integris omnibus et in pristino statu manentibus, post dies venerabiles paschae adesse debebis, ut memoratis possis intentionibus respondere, patribusque in medio collocatis quid antiquitas aut veritas habeat inquiramus.
 
 ### XIV EPISTOLA INNOCENTII PAPAE AD PROBUM. Si cujus uxor fuerit abducta in captivitatem, et alteram maritus acceperit, revertente prima, secunda mulier debet excludi.
 
 
-[0656C] {#pl.84.0656c}
+[656C] {#pl.84.656c}
 XIV EPISTOLA INNOCENTII PAPAE AD PROBUM. Si cujus uxor fuerit abducta in captivitatem, et alteram maritus acceperit, revertente prima, secunda mulier debet excludi.
 
 
-[0655] {#pl.84.0655}
+[655] {#pl.84.655.3}
 Innocentius Probo.
 
 
-[0655C] {#pl.84.0655c}
+[655C] {#pl.84.655c}
 Conturbatio procellae barbaricae facultati legum intulit casum; et bene constituto matrimonio inter Fortunium et Ursam captivitatis incursus fecerat naevum, nisi sancta religionis statuta providerent. Cum enim in captivitate praedicta Ursa mulier teneretur, aliud conjugium cum Restituta Fortunius memoratus iniisse cognoscitur. Sed favore Domini reversa Ursa nos adiit, et nullo diffitente uxorem se memorati esse perdocuit. Qua de re, domine fili merito illustris, statuimus fide catholica suffragante illud esse conjugium quod erat primitus gratia divina fundatum, conventumque secundae mulieris, priore superstite, nec divortio ejectae, nullo pacto posse esse legitimum.
 
 ### XV EPISTOLA EJUSDEM INNOCENTII PAPAE AD AURELIUM ET AUGUSTINUM AFRICANOS EPISCOPOS. Scripta salutaria plena charitate.
 
 
-[0656D] {#pl.84.0656d}
+[656D] {#pl.84.656d}
 XV EPISTOLA EJUSDEM INNOCENTII PAPAE AD AURELIUM ET AUGUSTINUM AFRICANOS EPISCOPOS. Scripta salutaria plena charitate.
 
 
-[0657] {#pl.84.0657}
+[657] {#pl.84.657}
 Innocentius Aurelio et Augustino episcopis.
 
 
-[0657A] {#pl.84.0657a}
+[657A] {#pl.84.657a}
 23 Acceptissimi mihi germani compresbyteri, illo recursus vacuus officio nostro esse non debuit. Percharos enim salutare charissimos naturale quodammodo nobis videtur, et consequens. Gaudere igitur in Domino vestram germanitatem, amantissimi, cupimus, et pro nobis paria ad Deum vota rependere precamur; quia, ut bene nostis, communionibus et alternis plus agimus orationibus, quam singularibus aut privatis.
 
 ### XVI EPISTOLA EJUSDEM INNOCENTII PAPAE AD EUMDEM AURELIUM CARTHAGINENSEM EPISCOPUM. De pascha.
 
 
-[0658A] {#pl.84.0658a}
+[658A] {#pl.84.658a}
 XVI EPISTOLA EJUSDEM INNOCENTII PAPAE AD EUMDEM AURELIUM CARTHAGINENSEM EPISCOPUM. De pascha.
 
 
-[0657] {#pl.84.0657}
+[657] {#pl.84.657.2}
 Charitatis nostrae officium nullo intervallo dirimitur, etiam si charta nullos apices ferat. Vivit enim spiritualis gratia alternis in cordibus, et amorem nostrum confovet sacerdotalis ipsa societas. Cura ergo, ut dignum est, unitatem Ecclesiae custodire 76 , idemque omnes pariter et sentiamus et pronuntiemus, frater charissime. Has ergo litteras de ratione paschali alterius (dico futuri) anni praescripsi. Nam cum ante diem undecimum Kalendarum Aprilium pene luna sexta decima colligatur (non quippiam minus est) itemque cum in ante diem quartum Kalendarum earumdem veniat vicesima tertia, existimavi undecimo Kalendarum memoratarum die festa paschalia celebranda, quoniam in vicesima tertia luna nullum pascha unquam ante hoc factum esse cognoscimus. Sententiae meae exposui atque edixi tenorem. Jam prudentiae erit tuae, consors mihi frater, cum unanimis et consacerdotibus nostris hanc ipsam rem in synodo religiosissima retractare 77 , ut si nihil dispositioni nostrae resultat, nobis plenissime aperteque scribas, quo deliberatam paschalem diem jam litteris ante, ut moris est, servandam suo tempore praescribamus. Compresbyterum autem Archidamum quamvis noverim quod libentissime ac more suscipias consueto, tamen ex abundantibus postulo ut eum inter tuos habere digneris
 
 ### XVII EPISTOLA EJUSDEM INNOCENTII PAPAE AD EUMDEM AURELIUM CARTHAGINENSEM EPISCOPUM. Ut nullus contra ordinem canonum efficiatur episcopus.
 
 
-[0658B] {#pl.84.0658b}
+[658B] {#pl.84.658b}
 XVII EPISTOLA EJUSDEM INNOCENTII PAPAE AD EUMDEM AURELIUM CARTHAGINENSEM EPISCOPUM. Ut nullus contra ordinem canonum efficiatur episcopus.
 
 
-[0657] {#pl.84.0657}
+[657] {#pl.84.657.3}
 Dilectissimo fratri Aurelio Innocentius.
 
 
-[0657C] {#pl.84.0657c}
+[657C] {#pl.84.657c}
 24 Qua indignitate, qua molestia male tractari Ecclesiam, praecipueque episcopos relegam vel audiam, et tua fraternitas bene novit, et ego idonea tanto dolori verba invenire non possum, dum facile imponuntur manus, dum negligenter summus sacerdos alligitur. Ecce facta est querela publica, quae fecit semper ut communis omnibus tremenda sit reverentia. Sic clerici ecclesiasticorum dogmatum nutriti vel honorati intra altaria Christi respuuntur: sic praetereuntur, quasi nefas sit ad primatum per ordinem pervenire. Nam cum involuti mundanis nexibus, actibus, vel moribus abrupte asciscuntur ad tanti collegium sacerdotii, et illi videntur contemni, de quibus oportuerat eligi, et isti male intromitti, qui praeter ordinem irrumpunt potius quam deliguntur. Quam enim miserum est eum magistrum fieri qui nunquam discipulus fuit! Eum summum fieri sacerdotem, qui nunquam ullo gradu obsecutus fuerit sacerdotii! Relege praefectorum litteras, et vide quae vel falso, vel pro certo sublimium potestatum adnotentur scriptis. Perdidimus profecto nos ipsi, nos, inquam, sanctimoniae reverentiam, qui quasi vilissimum aliquid summos efficimus sacerdotes, ut jam incipiat quasi noxium aliquid publicis interlocutionibus condemnari. Frater charissime, haec, velim, cuncta recitanda per omnes Africanas Ecclesias scripta dirigas, et istis connectas, quas adjunximus litteras praefectorum 78 ut consilium de his quae inique laudantur, judiciumque, si quid tale probari poterit, fiat, ut et praeterita mala, si doceantur admissa, digna severitate coerceantur, et de futuro caveatur, ne Ecclesiae sanctitas per nostram fatigata negligentiam perdat privilegia quae est per viros venerabiles consecuta. Deus te incolumem custodiat. Datum II Nonas Junias Julio IV et Palladio V consulibus.
 
 ### XVIII EPISTOLA EJUSDEM INNOCENTII PAPAE AD JULIANAM NOBILEM EXHORTATORIA.
 
 
-[0658D] {#pl.84.0658d}
+[658D] {#pl.84.658d}
 XVIII EPISTOLA EJUSDEM INNOCENTII PAPAE AD JULIANAM NOBILEM EXHORTATORIA.
 
 
-[0659] {#pl.84.0659}
+[659] {#pl.84.659}
 Singulare membrum Ecclesiae tuae religionis amplitudinem existere, et a nobis reverentissime coli, satis est omnibus manifestum. Ipso 79 enim apice nobilitatis multo nobiliorem 25 Ecclesiae devotionem impendis, et magis laeta Christi agnitione praeceptis ejus obtemperas, et in fide potius exsultas, quam tanti generis flore jactaris. Summae virtutis est vicisse gloriam carnis, et magnae est Christi gratiae nobilitatem moribus superasse, domina filia merito illustris. Certa igitur existens dilectissima, vitae hujus, quaecunque sunt, spatia aeternis divinisque officiis illustrare contende, ut qui insignem te praestitit, reddat sibi per saecula clariorem.
 
 ### XIX EPISTOLA EJUSDEM INNOCENTII PAPAE AD BONIFACIUM PRESBYTERUM. De Antiochena Ecclesia.
 
 
-[0660A] {#pl.84.0660a}
+[660A] {#pl.84.660a}
 XIX EPISTOLA EJUSDEM INNOCENTII PAPAE AD BONIFACIUM PRESBYTERUM. De Antiochena Ecclesia.
 
 
-[0659] {#pl.84.0659}
+[659] {#pl.84.659.2}
 Innocentius Bonifacio presbytero.
 
 
-[0659B] {#pl.84.0659b}
+[659B] {#pl.84.659b}
 Ecclesia Antiochena, quam priusquam ad urbem perveniret Romam beatus apostolus Petrus sua praesentia illustravit, velut germana Ecclesiae Romanae diu se ab eadem alienam esse non passa est. Nam missis legatis ita pacem postulavit et meruit, ut Evagrianos suis ordinibus ac locis intemerata ordinatione, quam acceperant a Memorato, susciperet, et Joannis sanctae memoriae vel clericos vel laicos in unum colligeret atque congregaret, promittens ipsius civitatis episcopus frater meus Alexander, etiam si quis forte vel a nobis vel aliunde posterioris ordinationis ad eosdem advenerit, se sine controversia recepturum, ac nomen episcopi Memorati inter quiescentes episcopos recitaturum. Cujus rei nos noveris tradidisse manus, frater charissime, et eos in nostra viscera recepisse, ne diu membra, quae requisiverant sanitatem, ab universitate corporis haberentur aliena. Omnia vero quae per ordinem gesta sunt filius meus diaconus Paulus, harum scilicet portitor litterarum, tuae dilectioni poterit enarrare, ut et gaudium commune nobiscum habeas, et eos informes qui pro Attici partibus intervenire consueverunt.
 
 ### XX EPISTOLA EJUSDEM INNOCENTII PAPAE AD ALEXANDRUM ANTIOCHENUM EP. De pace.
 
 
-[0660B] {#pl.84.0660b}
+[660B] {#pl.84.660b}
 XX EPISTOLA EJUSDEM INNOCENTII PAPAE AD ALEXANDRUM ANTIOCHENUM EP. De pace.
 
 
-[0659] {#pl.84.0659}
+[659] {#pl.84.659.3}
 Innocentius Alexandro episcopo.
 
 
-[0659C] {#pl.84.0659c}
+[659C] {#pl.84.659c}
 26 Quam grata mihi, quam pia, quam necessaria legatio ex tua sanctitate, frater charissime, ad nos directa fuerit, gestorum ipsorum replicatione cognosces 80 . Voluit enim compresbyter noster Cassianus hanc amicitiarum nostrarum paginulam per compresbyterum nostrum Paulum, Nicolaum diaconum et Petrum subdiaconum filios nostros quasi primitias pacis nostrae conscribi. Saluto itaque et tuam mihi in Christo germanitatem, et omnem illam, quae tecum bene sentit, Ecclesiam, nosque, ut facitis, et alloquamini, peto, crebrius litteris, et frequentius de vestra salute laetificetis. Dabit enim, ut confido, Dominus totius nos praeteriti temporis dispendia amantissimo litterarum colloquio repensare.
 
 ### XXI EPISTOLA EJUSDEM INNOCENTII PAPAE AD MAXIMIANUM EPISCOPUM. De Attico Constantinopolitano episcopo.
 
 
-[0660C] {#pl.84.0660c}
+[660C] {#pl.84.660c}
 XXI EPISTOLA EJUSDEM INNOCENTII PAPAE AD MAXIMIANUM EPISCOPUM. De Attico Constantinopolitano episcopo.
 
 
-[0659] {#pl.84.0659}
+[659] {#pl.84.659.4}
 Innocentius Maximiano episcopo.
 
 
-[0659D] {#pl.84.0659d}
+[659D] {#pl.84.659d}
 Miramur prudentiam tuam scripta ad Atticum episcopum Constantinopolitanae urbis a nobis, et prosecutione propria et dato libello, qui subter annexus est, postulare a quo nec missas ullas saltem epistolas ad nos, vel ad nostram synodum utique protulisti. Idque non petenti aestimes tribuendum, quod videas deprecantibus discussa ratione concessum. Communio enim suspensa restituitur demonstranti causas, quibus id acciderat, jam esse detersas, et profitenti conditiones pacis impletas. Quod neque apud vos, neque apud nos, ut praedixi, Atticus missis aliquibus suorum vel dicere voluit vel demonstrare completum, quemadmodum Antiochenae Ecclesiae frater et coepiscopus noster Alexander digna legatione et prosecutus est et probavit. Quibus omnibus utique interesse dignatus cognovisti, quemadmodum sigillatim omnia scriptorum nostrorum antehac de causa beatissimi Joannis quondam episcopi nostri discusserim, ut quae illi in omnibus satis evidenter monstraverint universa, quae apud Antiochiam fieri debuerint, fuisse completa. Quorum amplexati pacem utique fidem fecimus et 27 magno tramite omnibus eamdem, quam praestolaris, ostendimus, si modo quae discussa sunt atque completa etiam ipsi se pro suo loco fecisse vel complesse aliquando monstraverint, communionemque, ut isti, legatione solemniter destinata sibi rogaverint redhiberi. Exspectamus ergo et professionem memorati de completis omnibus conditionibus, quas diversis temporibus praediximus, et petitionem communionis ut recte et petenti et probanti se eamdem mereri reddamus, frater charissime. Nam de omnibus plenissimas ad sanctam fratrum nostrorum synodum dudum litteras percepisti.
 
 ### XXII EPISTOLA EJUSDEM INNOCENTII PAPAE AD ALEXANDRUM ANTIOCHENUM EPISCOPUM De pace.
 
 
-[0662A] {#pl.84.0662a}
+[662A] {#pl.84.662a}
 XXII EPISTOLA EJUSDEM INNOCENTII PAPAE AD ALEXANDRUM ANTIOCHENUM EPISCOPUM De pace.
 
 
-[0661] {#pl.84.0661}
+[661] {#pl.84.661}
 Innocentius Alexandro Antiocheno episcopo.
 
 
-[0661B] {#pl.84.0661b}
+[661B] {#pl.84.661b}
 Apostolici favoris gratia magno pacis usque ad nos decore resplenduit, tantumque lucis gaudiorumque fulsit fidelibus, ut dicentes Deo maximas laudes majores nos debere fateamur: plusque a Deo jucundati sumus, quod, discussis omnibus lateribus actionum tuae fraternitatis, ita totum pietate ac patientia gestum cognovimus, ut in omnibus Dominum laudaremus: successumque ipsum ideo praestitum tuis laboribus videamus, quod tanta virtute pacis amator existens eam requisitam inveneris, et repertam summa charitate servaveris cum erga omnes tum praecipue circa illos, qui quondam Paulini atque Evagrii episcoporum censiti fuerant nomine. Habeo summam votorum meorum, cum antiqui naevi purgatio tuis temporibus tuisque meritis prorogatur. Quorum etiam illos ejusdem nominis, qui in Italia merita clericatus acceperant, censui bono quietis gratiam retinere susceptam. Et quia noster compresbyter Cassianus gratum dixit tuae fore dignationi, si meo consilio in civitate vestra clericatus ordinem ducere censerentur, statui propter benevolentiam tuam, promissaque memorati, ut inter caeteros sacerdotes ministrosque qui in civitate sunt annumerentur, frater charissime. Libenter praeterea de episcopis Helpidio atque Pappo cognovi quod sine quaestione suas Ecclesias recuperaverint, et multum in gestis, ut subjecta testantur, sollicitius inquisivi, utrum omnibus esset conditionibus satisfactum in causa beati et vere Deo digni sacerdotis Joannis. Et cum per singula assertio legatorum ex voto completa esse fateretur, gratias agens Domino communionem Ecclesiae vestrae ita recepi, ut per me feram apostolicae sedis condiscipulos primos dedisse caeteris viam pacis, in qua firmatos vos, nosque Domini Christi ita benignitas amplexabitur atque communiet, ut nullo de caetero titillamento, vel levi cujusquam contentionis pudore pulsetur. Scripta autem Acacii episcopi quoniam cum vestris porrecta suscepimus, ne per vestram injuriam ille, qui olim a nobis suspensus fuerat, repudiaretur, et tamen satis abunde quae in actis statuimus, sicut dignanter relegere procurabis, quid in ejus persona debeat custodiri, ut si per omnia vestris consiliis, actibusque tam sanctis se rogaverit esse communem, praestetur seni favore vestro, nostroque judicio communionis ac litterarum a nobis gratia prorogata. Subscripserunt viginti episcopi Italiae.
 
 ### XXIII EPISTOLA EJUSDEM INNOCENTII PAPAE AD EUMDEM.
 
 
-[0662C] {#pl.84.0662c}
+[662C] {#pl.84.662c}
 XXIII EPISTOLA EJUSDEM INNOCENTII PAPAE AD EUMDEM.
 
 
-[0661] {#pl.84.0661}
+[661] {#pl.84.661.2}
 Innocentius Alexandro episcopo.
 
 
-[0661D] {#pl.84.0661d}
+[661D] {#pl.84.661d}
 28 I. Et onus et honor nobis a tua fraternitate impositus necessarii tractatus causas induxit, quo litteris vel commonitorio vestro, ut dat sancti Spiritus gratia, respondere possimus. Revolventes itaque auctoritatem Nicaenae synodi, quae una omnium per orbem terrarum mentem explicat sacerdotum, quae censuit de Antiochena Ecclesia cunctis fidelibus ne dixerim sacerdotibus esse necessarium custodire, qua super dioecesim suam praedictam Ecclesiam non super aliquam provinciam recognoscimus constitutam. Unde advertimus non tam pro civitatis magnificentia hoc eidem attributum, quam quod prima apostolica sedes esse monstretur, ubi et nomen accepit religio Christiana et quae conventum apostolorum apud se fieri celeberrimum meruit, quaeque urbis Romae sedi non cederet, nisi quod illa in transitu meruit ista susceptum apud se consummatumque gauderet. Itaque arbitramur, frater charissime, ut sicut metropolitanos auctoritate ordinas singulari, sic et caeteros non sine permissu conscientiaque tua sinas episcopos procreari, in quibus hunc modum recte servabis, ut longe positos litteris datis ordinari censeas ab his qui nunc eos suo tantum ordinant arbitratu. Vicinos autem si aestimas ad manus impositionem tuae gratiae statuas pervenire. Quorum enim te maxima exspectat cura praecipue tuum debent mereri judicium.
 
 ### II. Quod non oporteat secundum constituta imperatorum duos esse metropolitanos episcopos.
 
 
-[0662D] {#pl.84.0662d}
+[662D] {#pl.84.662d}
 II. Quod non oporteat secundum constituta imperatorum duos esse metropolitanos episcopos.
 
 
-[0663A] {#pl.84.0663a}
+[663A] {#pl.84.663a}
 Nam quod sciscitaris utrum divisis imperiali judicio provinciis, ut duae metropoles fiant, sic duo metropolitani episcopi debeant nominari, non vere visum est ad mobilitates necessitatum mundanarum Dei Ecclesiam commutari, honoresque aut divisiones perpeti, quas pro suis causis faciendas duxerit imperator. Ergo secundum pristinum provinciarum morem metropolitanos episcopos convenit numerari. Cyprios sane asseris olim Arianae impietatis potentia fatigatos non tenuisse Nicaenos canones in ordinandis sibi episcopis, et usque adhuc habere praesumptum, ut suo arbitratu ordinent, neminem consulentes. Quocirca persuademus eis ut curent juxta canonum fidem catholicam sapere, atque unum cum caeteris sentire provinciis, ut appareat Spiritus sancti gratia ipsos quoque ut omnes Ecclesias gubernari.
 
 ### III. Quod Arianorum clerici non sint recipiendi in suis officiis, quamvis eorum baptismum, quod catholicum constat, confirmet Ecclesia.
 
 
-[0663B] {#pl.84.0663b}
+[663B] {#pl.84.663b}
 III. Quod Arianorum clerici non sint recipiendi in suis officiis, quamvis eorum baptismum, quod catholicum constat, confirmet Ecclesia.
 Arianos praeterea caeterasque ejusmodi pestes, quia eorum laicos conversos ad Dominum sub imagine poenitentiae ac sancti Spiritus sanctificatione per manus impositionem suscipimus, non videtur clericos eorum cum sacerdotii aut ministerii cujuspiam suscipere dignitate. Quoniam quibus solum baptisma ratum esse permittimus, quod utique in nomine Patris, et Filii et Spiritus sancti perficitur, nec sanctum Spiritum eos habere ex illo baptismate illisque mysteriis arbitramur, quoniam cum a catholica fide eorum auctores desciscerent, perfectionem spiritus quam acceperant amiserunt. Nec dare eis plenitudinem possunt, quae maxime in ordinationibus operatur, quam per impietatis suae perfidiam potius quam fidem dixerim perdiderunt. Quomodo fieri potest ut eorum profanos sacerdotes dignos Christi honoribus arbitremur, quorum laicos imperfectos, ut dixi, ad sancti Spiritus percipiendam gratiam cum poenitentiae imagine recipiamus? Gravitas itaque tua haec ad notitiam coepiscoporum, vel synodi, si potes, vel per harum recitationem facias pervenire, ut ea quae ipse tam necessario percontatus es, et nos tam elimate respondimus, communi omnium consensu studioque serventur.
 
 ### XXIV EPISTOLA EJUSDEM INNOCENTII PAPAE AD ACACIUM BEROEAE EPISCOPUM. De sancto Joanne Constantinopolitano episcopo.
 
 
-[0664B] {#pl.84.0664b}
+[664B] {#pl.84.664b}
 XXIV EPISTOLA EJUSDEM INNOCENTII PAPAE AD ACACIUM BEROEAE EPISCOPUM. De sancto Joanne Constantinopolitano episcopo.
 
 
-[0663] {#pl.84.0663}
+[663] {#pl.84.663}
 29 Adgaudere litteris fraternitatem tuam de receptis Paulini vel Evagrii episcoporum clericis, populisque, et de restitutis Helpidio atque Pappo coepiscopis percensuimus, et vel sero receptae pacis gratiam te fovere postposita omni contentione pervidimus. Unde has ad praestantissimum fratrem et coepiscopum nostrum Alexandrum reddendas tuae transmisimus unanimitati, videlicet, ut si omnis inimicitia, omnis aemulatio tam de nomine sancti Joannis mirandi episcopi, quam de omnibus ejusdem communionis participibus a tua animositate discessit, has nostrae societatis recipias litteras, frater charissime, modo ut omnia quae hic actis firmata sunt apud mediatorem nostrum amabilem Alexandrum ore proprio ut communicantem convenit fatearis. Ut enim haec nobis unanimitatis charitatisque causa venerabilis est, sic inhaeret sollicita, ne quid obliquum aut succisivum in quoquam residere noscatur.
 
 ### XXV EPISTOLA EJUSDEM INNOCENTII PAPAE AD LAURENTIUM SINIENSEM EPISCOPUM. De Bonosiacis quod Judaeis sint comparandi.
 
 
-[0664C] {#pl.84.0664c}
+[664C] {#pl.84.664c}
 XXV EPISTOLA EJUSDEM INNOCENTII PAPAE AD LAURENTIUM SINIENSEM EPISCOPUM. De Bonosiacis quod Judaeis sint comparandi.
 
 
-[0663] {#pl.84.0663}
+[663] {#pl.84.663.2}
 Innocentius Laurentio episcopo Siniensi.
 
 
-[0663D] {#pl.84.0663d}
+[663D] {#pl.84.663d}
 Diu mirati sumus, dilectionis tuae litteris lectis, haereticos Photini venena sectantes in territorio dilectionis tuae non solum esse, sed et publice sibi conventicula in aliquorum possessionibus praeparare, cum detecto pene orbe nusquam tam multi quam ad vos legerint 81 habitare. Quorum doctrinae nefariae auctor Marcus dudum de Urbe pulsus temeritatis tantae est ductus audacia, ut primum sibi inter eos vindicet locum. Sed ne ulterius debacchandi habeant facultatem, et animam simplicum ac rusticanorum secum in gehennam, cui destinati sunt, trahant, actum est adversum eos a defensoribus Ecclesiae nostrae quod eos possint expellere, ut qui Christum Deum et Patris substantia ante saecula negant genitum, hi cum Judaeis, qui ejus deitatem negaverunt et nunc usque negant, participium habeant damnationis. Tuum est, frater charissime, 30 quae praecepta sunt non segnius agere, ne plebem tibi creditam dissimulatione deperdas, et incipias Deo de perditis reddere rationem.
 
 
-[0664D] {#pl.84.0664d}
+[664D] {#pl.84.664d}
 Superiori 82 tempore, si tamen recte reor me memini tam ad dilectionem tuam quam ad fratres et coepiscopos nostros Rufum et caeteros hujusmodi litteras de clericis Naxensibus transmisisse, his videlicet qui se ante damnationem Bonosi asseruerant ab eodem tam presbyteros quam diaconos ordinatos, ut, si relicto atque damnato ejus errore vellent Ecclesiae copulari, libenter reciperentur, ne forte qui essent digni recuperandae salutis in eodem errore deperirent. Verum nunc in Ravennati urbe mihi constituto propter Romani populi necessitates creberrimas Germanus qui se asserit esse presbyterum, atque Lupentius qui se diaconum dicit, multorum talium quasi legatione suscepta, prece fusa dolores proprios exprimere gestierunt, asserentes se quidem ecclesias in dilectionis tuae constitutas paroeciis retinere, sed tuam communionem non potuisse mereri; ea videlicet ratione, quia Rusticius quidam nomine iterata ordinatione presbyterium suscepisset. Et non levi impedimento fit, dum aut illi dolent hujusmodi hominem in Ecclesia retineri, aut ille sic peccare debere in alio arbitretur, quemadmodum in se agnoscit esse peccatum. Et quamvis de eadem re plenius litterae meae contineant, quas superius memoravi, tamen etiam nunc admonendam duximus fraternitatem tuam, ut si vere constat aliquos ante damnationem Bonosi ordinatos ab eodem postea voluisse, vel nunc velle reverti, eos recipiendos esse censeamus; maxime cum memorati asserant se in tantum anteriori tempore ordinatos, ut sanctae recordationis virum Cornelium episcopum Sirmiensis urbis, nec non et fratrem nostrum Nicetam, aliosque nonnullos fuisse praesentes, cum honoribus quos se habere commemorant, faterentur. Unde, frater charissime, si eorum assertio fidem recipit veri, suscipiendos esse ambigere non debes, quos tandiu ecclesias sibi creditas passus es retinere
 
 ### XXVI EPISTOLA EJUSDEM INNOCENTII PAPAE AD RUFUM ET EUSEBIUM CAETEROSQUE EPISCOPOS.
 
 
-[0666B] {#pl.84.0666b}
+[666B] {#pl.84.666b}
 XXVI EPISTOLA EJUSDEM INNOCENTII PAPAE AD RUFUM ET EUSEBIUM CAETEROSQUE EPISCOPOS.
 
 
-[0665] {#pl.84.0665}
+[665] {#pl.84.665}
 Innocentius Rufo et Eusebio et caeteris episcopis Macedonibus et diaconis in Domino salutem.
 
 
-[0665B] {#pl.84.0665b}
+[665B] {#pl.84.665b}
 Magna me gratulatio habuit cum post discrimina totius, ut ita dixerim, mundi Vitalis archidiaconus vestrarum portitor litterarum ex illis partibus ad nos usque directus advenit: quem cum vidissemus, illico, ut oportebat, percontati sumus de vestro statu. Verum ubi reperimus vos ex sententia degere, Deo nostro uberes gratias retulimus, quod vos famulos suos, suisque altaribus 83 servientes, et in adversis tueatur, et in prosperis gubernare dignetur. Qui cum tradidisset epistolas, eas praecepi illico recenseri, in quibus multa posita esse pervidi, quae stuporem mentibus nostris indicerent, facerentque nos non modicum dubitare, utrum aliter putaremus, an ita illa essent posita quemadmodum personabant. Quae cum saepius repeti fecissem, adverti sedi apostolicae, ad quem relatio quasi ad caput Ecclesiarum missa currebat, fieri injuriam, 31 cujus adhuc in ambiguum sententia duceretur. Unde de quibus jam dudum scripsisse me memini, nunc iterare formam argumentis evidentioribus geminata percontatio vestra compellit.
 
 ### I. Ut si sacerdos vel quilibet ex clero viduam uxorem duxerit, vel abjectam, suum officium perdat.
 
 
-[0665D] {#pl.84.0665d}
+[665D] {#pl.84.665d}
 I. Ut si sacerdos vel quilibet ex clero viduam uxorem duxerit, vel abjectam, suum officium perdat.
 Eos qui viduas accepisse suggeruntur uxores non solum effectos clericos agnovi, verum etiam ad infulas summi sacerdotis pervenisse, quod contra legis esse praecepta nullus ignorat. Nam cum Moyses legislator clamitet: Sacerdos uxorem virginem accipiat: ac ne in hoc praeceptum aliquid putaretur ambiguum, addidit: Non viduam neque abjectam. Contra quod praeceptum divina auctoritate subnixum nulla defensio mandati alterius opponitur, nisi consuetudo vestra, quae, ut ipsi fatemini, ex ignorantia, et ut verecundius dicam, non ex apostolica traditione et ratione integra constituta est. Nos autem, omnesque per Orientem Occidentemque Ecclesias noverit vestra dilectio haec penitus non admittere, nec ad ultimum ecclesiastici ordinis locum tales assumere et, si reperti fuerint, submovere.
 
 ### II. Ut si quis catechumenus habuerit uxorem defunctam jam, et post baptismum acceperit alteram clericus esse non possit.
 
 
-[0666C] {#pl.84.0666c}
+[666C] {#pl.84.666c}
 II. Ut si quis catechumenus habuerit uxorem defunctam jam, et post baptismum acceperit alteram clericus esse non possit.
 Deinde ponitur non dici oportere digamum eum qui catechumenus habuerit atque amiserit uxorem, si post baptismum aliam fuerit sortitus, eamque primam videri, quae novo homini copulata sit, quia illud conjugium per baptismi sacramentum cum caeteris criminibus sit ablutum. Quod cum de una utique dicitur, certe, si tres habuerit in veteri positus homine uxores, erit ei, quae post baptismum quarta est, sic interpretantibus prima: virginis aeque nomen accipiet, quae quarto ducta est loco. Quis ergo istud non videat contra Apostoli esse praeceptum quod 84 ait: Unius uxoris virum oportere fieri sacerdotem? Sed objicitur quod in baptismo quidquid in vetere homine gestum est sit lotum. Dicite mihi, cum pace vestra loquor, crimina tantum dimittuntur in baptismo, an et illa quae secundum Domini praecepta ac Dei instituta complentur? Uxorem ducere crimen est, aut non est crimen? Si crimen est, ergo, praefata venia dixerim, erit auctor in culpa, qui ut crimina committerentur, in paradiso, cum ipse eos jungeret, benedixit. Si vero non est crimen, quia quod Deus junxit nefas sit crimen appellari, et Salomon addidit: Etenim a Deo praeparatur viro uxor; quomodo creditur inter crimina esse dimissum quod Deo auctore legitur consummatum? Quid de talium filiis percensetur? Nunquid non erunt admittendi in haereditatis consortio quia ex ea suscipiuntur quae ante baptismum fuit uxor? Eruntque appellandi vel naturales vel spurii, quia non est legitimum matrimonium nisi illud, ut vobis videtur, quod post baptismum assumitur. Ipse Dominus cum interrogaretur a Judaeis, si liceret dimittere uxorem, atque exponeret fieri non debere, addidit: Quod ergo Deus junxit, homo non separet. Et ne de his locutus esse credatur, quae post baptismum sortiuntur, meminerint hoc et a Judaeis interrogatum et Judaeis esse responsum. Quaero et sollicitus quaero si una eademque sit uxor ejus, qui ante catechumenus, postea fit fidelis, filiosque ex ea cum esset catechumenus susceperit, ac postea alios cum 85 de fidelibus; utrum sint fratres appellandi, an non habeant postea defuncto patre herciscundae haereditatis consortium, quibus filiorum nomen regeneratio spiritualis creditur abstulisse? Quod cum ita sentire atque judicare absurdum est, quae ratio est hoc malum defendi et vacuam magis opinionem jactari, quam aliqua auctoritate probari 86 cum non possit inter peccata deputari quod lex praecepit et Deus junxit? Nunquid si quis catechumenus virtutibus studuerit, humilitatem secutus fuerit, patientiam tenuerit, eleemosynas fecerit, morti destinatos qualibet ratione eripuerit, adulteria exhorruerit, castitatem tenuerit, quaero si haec cum fuerit factus fidelis amittit, quia per baptismum totum, quod vetus homo gesserat, putatur auferri? Aspiciamus gentilem hominem Cornelium orationibus atque eleemosynis revelationem Petrumque ipsum vidisse. Nunquid per baptismum haec illi ablata sunt propter quae ei baptismum videtur esse concessum? Si ita creditur, mihi credite, non modicum erratur, quia quidquid bene gestum fuerit, et secundum praecepta legalia custoditum, non potest facientibus reperire. Nuptiarum ergo copula, quia Dei mandato perficitur, non potest dici peccatum. Et quod peccatum non est, solvi 32 inter peccata omnino non debet, eritque integrum aestimare, aboleri non posse prioris nomen uxoris, cum non dimissum sit pro peccato, quia ex Dei sit voluntate completum.
 
 ### III. Quod non aamittantur clerici ab haereticis ordinati
 
 
-[0667D] {#pl.84.0667d}
+[667D] {#pl.84.667d}
 III. Quod non aamittantur clerici ab haereticis ordinati
 Ventum est ad tertiam quaestionem, quae pro sui difficultate longiorem exigit disputationem, cum nos dicamus ab haereticis ordinatos vulneratum per illam manus impositionem habere caput. Ubi vulnus infixum est, medicina est adhibenda, quo possit recipere sanitatem, quae sanitas post vulnus secuta sine cicatrice esse non poterit. Atque ubi poenitentiae remedium necessarium est, illic ordinationis honorem locum habere non posse decernimus. Nam sicut legitur quod 87 tetigerit immundus, immundum erit: quomodo ei tribuetur quod munditia ac puritas consuevit accipere? Sed e contra asseritur eum qui honorem amisit, honorem dare non posse, nec illum aliquid accepisse, quia nihil in dante erat quod ille posset accipere. Acquiescimus et verum est: certe quia quod non habuit, dare non potuit; damnationem utique, quam habuit per pravam manus impositionem dedit: et qui particeps factus est damnato, quomodo debeat honorem accipere invenire non possum. Sed dicitur vera justaque legitimi sacerdotis benedictio auferre omne vitium quod a vitioso fuerat injectum.
 
 ### IV. Quod in ordinationibus crimina vel vitia non bene credantur auferri.
 
 
-[0668B] {#pl.84.0668b}
+[668B] {#pl.84.668b}
 IV. Quod in ordinationibus crimina vel vitia non bene credantur auferri.
 Ergo si ita est applicentur ad ordinationem sacrilegi, adulteri, atque omnium criminum rei, quia per benedictionem ordinationis crimina vel vitia putantur auferri; nullus sit poenitentiae locus, quia id potest praestare ordinatio, quod longa satisfactio praestare consuevit. Sed nostrae lex est Ecclesiae venientibus ab haereticis, qui tamen illic baptizati sunt, per manus impositionem laicam tantum tribuere communionem, nec ex his aliquem in clericatus honorem, vel exiguum, subrogare.
 
@@ -839,81 +838,81 @@ At vero hi qui a catholica fide ad haeresim transierunt, quos non aliter oportet
 ### VI. Quod in Ecclesia peccatum populi inultum soleat praeterire.
 
 
-[0670A] {#pl.84.0670a}
+[670A] {#pl.84.670a}
 VI. Quod in Ecclesia peccatum populi inultum soleat praeterire.
 Pervidet ergo dilectio vestra hactenus talia transisse, et advertite quod utique, ut dicitis, necessitas imperavit in pace jam Ecclesias constitutas non praesumere, sed, ut saepe accidit, quoties a populis aut a turba peccatur, quia in omnes propter multitudinem non potest vindicari, inultum soleat transire. Priora ergo dimittenda dico Dei judicio, et de reliquo maxima sollicitudine praecavendum.
 
 ### VII. Quod subreptum fuerit apostolicae sedi, et suam in melius sententiam commutarit quando damnationem Photini rescindit.
 
 
-[0670B] {#pl.84.0670b}
+[670B] {#pl.84.670b}
 VII. Quod subreptum fuerit apostolicae sedi, et suam in melius sententiam commutarit quando damnationem Photini rescindit.
 Veniam nunc ad maximum quasi ad quoddam thema Photinum, et quod mihi anxium est ac difficillimum, majorum meorum revolvam sententias. Fuerat de illo quoquo [ Aem., Esc. 4, quoque] pacto, ut etiam ipsi meministis, aliquid utique gravius constitutum. Verum quoniam id per rumorem falsum, ut asseritis, subreptum huic sedi, et elicitum per insidias demonstratis, quia res ad salutem rediit, veniam nos hanc in tantum vobis annitentibus post condemnationem more apostolico subrogamus; tantisque vestris assertionibus vobisque tam bonis, tam charis non dare consensum, omnibus duris rebus durius arbitramur. Pro vestra ergo approbatione, fratres charissimi, et sententia, ac postulatione episcopum Photinum habetote. Licitum est ita constituere, ut deprecamini, et nostram in melius conversam sententiam labore vel testimonio vestro compotes voti suscipite. Aeque Eustathium [ Bibl. Reg., Eustachium] a me saepissime comprobatum nolite exspectare ut diaconii gratia exspolietur. Sollicitos enim vos pro salute libenter audio, contra caput etiam si faciendum est non libenter admitto. Cui manum porrigitis, vobiscum porrigo: cui porrigo, mecum porrigite. Haec enim ad Corinthios apostolica est declarata benignitas, ut in uno spiritu ductam ac reductam sententiam boni semper indifferenter sequantur. Nam fateor, haec me primum res bene habet erga Eustathium diaconum, quod nec contra fidem quidquam locutus sit, nec loquentem admiserit, nec ad mortem crimen aliquod commisisse, vel jactatum unquam, vel fictum recognoverim. Et qui in his salvus est, si quo pacto conversationes amabiles non habet, habendus est ut minus pro tempore dilectus, non ut inimicus existimatus, diabolo in perpetuum mancipandus. Cognosco illum inter illas [ Esc. 3, Tol. 1, 2, multas] simultates ac turbinos contra multorum studia, non dico qualia, diversa sensisse, et cum hinc res calamitatesque 34 ipsae emendatae sint, adhuc Dizoniani et Ciriaci diaconorum 88 non potuisse apud vos emendationem reviviscere. Compescite, quaeso, ab illo, praedictisque, quorumcunque videtis animos, ac non justas aemulationes ut ipse, apud nos integer, apud vos cum suis reparatus mereatur pacem non fictam pervidens charitatem. Omnibus igitur vobis, ac singulatim occurrat charitas, et vinculis, quae nullis modis a Christo solvuntur, vobiscum pariter in perpetuum connexa laetetur in Domino.
 
 ### XXVII EPISTOLA EJUSDEM INNOCENTII PAPAE AD UNIVERSOS EPISCOPOS IN TOLOSA.
 
 
-[0672A] {#pl.84.0672a}
+[672A] {#pl.84.672a}
 XXVII EPISTOLA EJUSDEM INNOCENTII PAPAE AD UNIVERSOS EPISCOPOS IN TOLOSA.
 
 
-[0671] {#pl.84.0671}
+[671] {#pl.84.671}
 Innocentius universis episcopis in Tolosana synodo constitutis dulcissimis fratribus in Domino salutem.
 
 ### I. De reprehensione Hispanorum qui inordinate constituunt clericos.
 I. De reprehensione Hispanorum qui inordinate constituunt clericos.
 
 
-[0671B] {#pl.84.0671b}
+[671B] {#pl.84.671b}
 Saepe me et nimia cum teneret cura sollicitum super dissensiones et schismata Ecclesiarum, quod malum per Hispanias latius inducens separationis gradu incedere fama proloquitur, necessarium tempus emersit quo non possit emendatio tanta differri et deberet congrua medicina provideri. Nam de ordinationibus, quas pravae consuetudinis vitio Hispanienses episcopos celebrare cognoscimus, fuerat aliquid secundum majorum traditiones statuendum, nisi perpenderemus ne perturbationes quamplurimas Ecclesiis moveremus. Quorum factum ita reprehendimus, ut propter numerum corrigendorum ea quae quoquomodo facta sunt in dubium non vocemus, sed Dei potius dimittamus judicio.
 
 ### II. Ut causidici vel curiales vel saeculari militiae dediti ad clerum non admittantur.
 II. Ut causidici vel curiales vel saeculari militiae dediti ad clerum non admittantur.
 
 
-[0671C] {#pl.84.0671c}
+[671C] {#pl.84.671c}
 Quantos enim ex his qui post acceptam baptismi gratiam in forensi exercitatione versati sunt, et obtinendi pertinaciam susceperunt, ascitos ad sacerdotium esse comperimus, e quorum numero Rufinus et Gregorius perhibentur! Quantos ex militia, qui cum potestatibus obedierint severa necessario praecepta sunt exsecuti! Quantos ex curialibus, qui, dum parent potestatibus, quae sibi sunt imperata fecerunt! Quantos, qui voluptates et editiones populo celebrarunt, ad honorem summi sacerdotii pervenisse! Quorum omnium neminem nec ad societatem quidem ordinis clericorum oportuerat pervenire. Quae si singula discutienda mandemus, non modicos motus, aut scandala Hispaniensibus provinciis, quibus mederi cupimus, de studio emendationis inducimus. Idcirco remittenda potius haec putamus: sed ne deinceps similia committantur, dilectionis vestrae maturitas providere debebit, ut tantae usurpationis saltem nunc finis necessarius imponatur, eo videlicet constituto:
 
 ### III. Ut quicunque tales ordinati fuerint, cum ordinatoribus suis deponantur.
 
 
-[0671D] {#pl.84.0671d}
+[671D] {#pl.84.671d}
 III. Ut 89 quicunque tales ordinati fuerint, cum ordinatoribus suis deponantur.
 Post haec si quis adversus formas canonum, vel ad ecclesiasticum ordinem vel 35 ad ipsum sacerdotium venire tentaverit, una cum ordinatoribus suis ipso, in quo inventi fuerint, ordine et honore privetur. Et quamvis dilectioni vestrae, fratres charissimi, regulae Nicaenae sint cognitae secundum quas ordines faciendos esse per sententiam decernitis; tamen aliquam partem, quae de ordinationibus est provisa inserendam putavi, et secundum hanc ordinationes in posterum celebrandas, ne cui interpretandi aliter liberum arbitrium relinquatur: ac primum quae sunt prohibita digerantur.
 
 ### IV. De commemoratione Nicaeni concilii, in quo supradicta prohibentur.
 
 
-[0672B] {#pl.84.0672b}
+[672B] {#pl.84.672b}
 IV. De commemoratione Nicaeni concilii, in quo supradicta prohibentur.
 Ne quispiam, qui post baptismum militaverit, ad ordinem debeat clericatus admitti, neque qui causas post acceptum baptismum egerint, aut qui post acceptam Dei gratiam administraverint. Neque de curialibus aliquos ad ecclesiasticum ordinem venire posse, qui post baptismum vel coronati fuerint, vel sacerdotium, quod dicitur, sustinuerint, et editiones publicas celebraverint. Nam et hoc de curialibus est cavendum, ne iidem, qui ex curialibus fuerint, aliquando a suis curiis, quod frequenter videmus accidere, poscantur [ Aem., reposcantur]. Quae omnia rationabiliter prohibita oportet modis omnibus custodiri.
 
 ### V. Quales eligendi sunt in ordine clericorum.
 
 
-[0672C] {#pl.84.0672c}
+[672C] {#pl.84.672c}
 V. Quales eligendi sunt in ordine clericorum.
 Quales vero eligendi sunt in ordine clericorum evidens forma declarat, id est, qui ab ineunte aetate baptizati fuerint, et lectorum officio sociati, vel si majores sunt, cum fuerint Dei gratiam consecuti, statim se ecclesiasticis ordinibus mancipaverint. Et si uxores habuerint, quaerendum, si uxorem virginem acceperint, quia scriptum est in Veteri Testamento: Uxorem virginem accipiat sacerdos: et alibi: Sacerdotes mei semel nubant. Neque qui duas uxores habuerit, quia Paulus apostolus ait: Unius uxoris virum.
 
 ### VI. De eo qui ante baptismum uxorem habuit et post baptismum aliam, clericus non fiat.
 
 
-[0672D] {#pl.84.0672d}
+[672D] {#pl.84.672d}
 VI. De eo qui ante baptismum uxorem habuit et post baptismum aliam, clericus non fiat.
 Nec illud debere admitti, quod aliquanti pro defensione pravi erroris opponunt et asserunt quod ante baptismum omnia dimittuntur, non intelligentes hujusmodi quod sola in 90 baptismo peccata dimittuntur, nec uxoris numerus aboletur. Nam si a Deo, ut scriptum est, praeparatur viro uxor, et quod Deus junxit homo non separet, et ipsi auctores generis humani in origine a Deo benedicuntur: quomodo inter peccata ista creduntur posse dimitti? Quod si secundum illos qui ita credunt verum est, ergo omnis justitia, quae a catechumenis ante baptismum fuerit operata, per baptismum auferetur. Nullus ergo contra Apostolum tale aliquid sentiat, nec admittat, sed fideliter intelligat: Unius uxoris virum, sive ante baptismum esse nominatum 91 , sive post baptismum. Si enim uxor ante baptismum accepta non ducitur in numerum, nec filii ex eadem suscepti inter filios poterunt numerari. Quod quam absurdum sit et alienum, prudentia vestra melius aestimabit. Unde neminem 92 liceat interpretari aliter divinas Scripturas, nisi quod recta ratio permittit, ne dum quidam remedia sibi iniqua ad excusationem praeparant, et corrupisse legem, et regulas evertisse judicentur. Sed ea tenenda sunt quae divinarum Scripturarum series continet, et a sacerdotibus utili ratione sunt constituta. Bene valeatis, fratres charissimi.
 
 ### XXVIII EPISTOLA DECRETORUM PAPAE ZOSIMI AD HESYCHIUM EPISCOPUM SALONITANUM.
 
 
-[0674A] {#pl.84.0674a}
+[674A] {#pl.84.674a}
 XXVIII EPISTOLA DECRETORUM PAPAE ZOSIMI AD HESYCHIUM EPISCOPUM SALONITANUM.
 
 
-[0673] {#pl.84.0673}
+[673] {#pl.84.673}
 Zosimus episcopus urbis Romae Hesychio episcopo Salonitano salutem.
 
 
-[0673B] {#pl.84.0673b}
+[673B] {#pl.84.673b}
 36 Exigit dilectio tua praeceptum apostolicae sedis, in quo Patrum decreta consentiunt, et significas nonnullos ex monachorum coetu, quorum solitudo quavis frequentia major est, sed et laicos ad sacerdotium festinare.
 
 ### I. Quod monachi vel laici nisi per gradus ecclesiasticos non debeant ad summum sacerdotium pervenire.
@@ -923,150 +922,150 @@ Hoc autem specialiter, et sub praedecessoribus nostris, et nuper a nobis interdi
 ### II. Quod si quis interdicta despexerit, gradus sui periculo subjacebit.
 
 
-[0674C] {#pl.84.0674c}
+[674C] {#pl.84.674c}
 II. Quod si quis interdicta despexerit, gradus sui periculo subjacebit.
 Proinde nos ne quid meritis dilectionis tuae derogaremus, ad te potissimum scripta direximus, quae in omnium fratrum et coepiscoporum nostrorum facies ire notitiam, non tantum eorum qui in ea provincia sunt, sed etiam qui vicinis dilectionis tuae provinciis adjunguntur. Sciet quisquis hoc postposita Patrum et apostolicae sedis auctoritate neglexerit, in his districtius vindicandum, ut loci sui minime 37 dubitet sibi non constare rationem, si hoc putat post tot prohibitiones impune posse tentari. Contumeliae enim studio fit quidquid interdictum toties usurpatur.
 
 ### III. Quae in singulis clericorum gradibus tempora sint praefixa.
 
 
-[0674D] {#pl.84.0674d}
+[674D] {#pl.84.674d}
 III. Quae in singulis clericorum gradibus tempora sint praefixa.
 Haec autem singulis gradibus observanda sunt tempora. Si ab infantia ecclesiasticis ministeriis nomen dederit, inter lectores usque ad vicesimum aetatis annum continuata observatione perduret. Si major jam et grandaevus accesserit, ita tamen ut post baptismum statim se divinae militiae desiderat mancipari, sive inter lectores sive inter exorcistas quinquennio teneatur. Exinde acolythus, vel subdiaconus quatuor annis sit, et sic ad benedictionem diaconatus, si meretur, accedat. In quo ordine quinque annis si inculpate se gesserit, haerere debebit. Exinde suffragantibus stipendiis, per tot gradus datis propriae fidei documentis, presbyterii sacerdotium poterit promereri. De quo loco, si eo illum exactior ad bonos mores vita produxerit, summum pontificatum sperare debebit; hac tamen lege servata, ut neque digamus, nec viduae maritus, neque poenitens ad hos gradus possit admitti. Sane ut etiam defensores Ecclesiae, qui ex laicis fiunt, supradicta observatione teneantur, si meruerint esse in ordine clericatus. Datum VIII 94 Kalendas Martias, dominis nostris Honorio XII et Theodosio VIII Augustis consulibus.
 
 ### XXIX EPISTOLA EJUSDEM ZOSIMI PAPAE AD CLERUM RAVENNENSEM.
 
 
-[0676A] {#pl.84.0676a}
+[676A] {#pl.84.676a}
 XXIX EPISTOLA EJUSDEM ZOSIMI PAPAE AD CLERUM RAVENNENSEM.
 
 
-[0675] {#pl.84.0675}
+[675] {#pl.84.675}
 Zosimus episcopus urbis Romae presbyteris et diaconibus qui Ravennae sunt.
 
 
-[0675B] {#pl.84.0675b}
+[675B] {#pl.84.675b}
 Ex relatione fratris nostri Archidami 95 presbyteri qualiter suscepti sitis, vel quid egeritis cognovimus, vel qualiter illi suscepti sunt qui contra canones adversum nos ad comitatum, nescio qua audaci temeritate, ire voluerunt. Ad quos haec quae nunc emisimus olim scripta feceramus eorum quas injuriose miserant, respondentes epistolis. Sed quoniam non potuerunt rei in sua, hoc est, in nostra Ecclesia Romana cum nostris compresbyteris commorari 96 , has ad vos illis tradendas litteras destinavimus, in quibus decreto nostro sanximus memoratos perturbatores omnium ab apostolicae nostrae sedis communione alienos fuisse, atque nostra subscriptione probatam 97 sententiam suscepisse. Illos vero 98 qui effrenato hujus facto consilioque assensum commodare voluerunt, vestrae charitatis est aestimare qualiter habeantur. Quibus hoc 99 objicere vos debeatis, quod juxta canonum praecepta fortiter incurrere, et, qualiter presbyteros non decebat, rebelles existere tentaverunt. Vos autem monemus in speculis esse debere, ne qua eorum prorumpat audacia, quos anathematizatos scit 100 esse sancta et apostolica Ecclesia. De his vero qui eorum se societati junxerunt, quid agere debeamus, cum reversi fueritis, consilio meliori tractabimus.
 
 ### XXX EPISTOLA PAPAE BONIFACII AD HONORIUM AUGUSTUM Supplicatio ejusdem papae ut constituatur a principe, quatenus in urbe Roma per ambitum nunquam pontifex ordinetur.
 
 
-[0676B] {#pl.84.0676b}
+[676B] {#pl.84.676b}
 XXX EPISTOLA PAPAE BONIFACII AD HONORIUM AUGUSTUM Supplicatio ejusdem papae ut constituatur a principe, quatenus in urbe Roma per ambitum nunquam pontifex ordinetur.
 
 
-[0675] {#pl.84.0675}
+[675] {#pl.84.675.2}
 Bonifacius episcopus Honorio Augusto.
 
 
-[0675C] {#pl.84.0675c}
+[675C] {#pl.84.675c}
 38 Ecclesiae meae, cui Deus noster meum sacerdotium, vobis res humanas regentibus, deputavit, cura constringit, ne causis ejus, quamvis adhuc corporis incommoditate detinear, propter conventus, qui a sacerdotibus universis et clericis et Christianae plebis perturbationibus agitantur, apud aures Christianissimi principis desim. Si quid enim secus quam oportet eveniat, non vos id facere, qui cuncta aequa moderatione componitis, sed nos per nostram tacentes desidiam videbimur, quod civitatis quietem et Ecclesiae pacem pervertere valeat, admisisse. Cum enim humanis rebus divinae cultor religionis, Domino 101 favente, praesideas, nostra culpa erit si non id sub vestra gloria, quam certum est divinis semper rebus animo promptiore favisse, firmo et stabili jure custodiatur, quod per tot annorum seriem, et sub illis etiam principibus obtinuit, quos nulla nostrae religionis cura constrinxit, id est ut fidens utar licitis, et sub vestrae imperio clementiae quae sunt illicita formidentur. Ipsa enim Ecclesia devotionem tuam, Christianissime imperator, meo quidem sermone, sed suo venerabili appellat affectu; quam Christus Dominus noster vestri fidus rector et gubernator imperii uni desponsatam sibi et intactam virginem servat, ut non in eam aliquos patiamini insidiantium procellarum fluctus illidi, et quieta facie tempestatis insolitae tumore turbari, gloriosissime et tranquillissime imperator Auguste. Ipsa ergo, quae uni desponsata, vestra tamen mater est, Ecclesia pietatem vestram legatione, quam suis sacerdotibus commisit, appellat: praeterita praesentiaque repetit in vobis, quibus religiose imperantibus crevit meus, modo tuus, populus tam fidus Deo, quam tibi qui es princeps Christianorum. Ecce enim inter ipsa mysteria, inter preces suas, quas pro vestri felicitate dependit imperii, teste, apud quem et de cujus sede agitur, sancto Petro, sollicitis pro religionis observantia vocibus clamat, cum sollicita petitione miscetur oratione, ne hos in varias res semel avulsa detrahat, et a cultu solito, tentatore sollicitante, dissociet. Angeretur pluribus, princeps Christianissime, nisi apud te suarum esset secura causarum et in oppressionibus idolorum, in haereticorum correctionibus, fide tua, divino cultu pariter cum imperio semper florente, vicisset. Habet refugium tuae mansuetudinis animum cum suae religionis veneratione conjunctum, cum quidquid huic proficiat vos agatis, et conferatis fratribus, et consacerdotibus meis probatissimis viris, a me et ab omnibus qui Ecclesiam faciunt legatis: quibus, precamur, sacrae causam religionis prosequentibus in urbe vestrae mansuetudinis hoc animo, quo postulamus, adunatis, et in perpetuum statui universalis Ecclesiae consulatis. Datum Kalendas Julias.
 
 ### XXXI RESCRIPTUM HONORII AUGUSTI AD BONIFACIUM PAPAM, In quo statuit ut si denuo Romae episcopi ordinati fuerint duo, ambo de civitate pellantur.
 
 
-[0678A] {#pl.84.0678a}
+[678A] {#pl.84.678a}
 XXXI RESCRIPTUM HONORII AUGUSTI AD BONIFACIUM PAPAM, In quo statuit ut si denuo Romae episcopi ordinati fuerint duo, ambo de civitate pellantur.
 
 
-[0677] {#pl.84.0677}
+[677] {#pl.84.677}
 Victor Honorius inclytus triumphator, semper Augustus, sancto et venerabili Bonifacio papae urbis Romae.
 
 
-[0677B] {#pl.84.0677b}
+[677B] {#pl.84.677b}
 39 Scripta beatitudinis tuae debita reverentiae gratulatione suscepimus quibus recensitis egimus omnipotenti Deo maximas gratias quod sanctimoniam tuam post longum incommodum optatae redditam didicimus sanitati. Et ideo reverentibus venerabilibus viris gaudium nostrum sacrorum apicum attestatione signamus ac petimus, ut quotidianis orationibus apostolatus tuus studium ac votum suum circa salutem atque imperium nostrum dignetur impendere. Illud autem pietati nostrae satis placuisse cognosce, quod sanctimonia tua de Ecclesiarum aut populi perturbatione sollicita est 102 quae ne aliqua ratione possit evenire satis clementia nostra credidit esse provisum. Denique praedicante beatitudine tua id ad cunctorum clericorum notitiam volumus pervenire, ut si quid forte religioni tuae, quod non optamus, humana sorte contigerit, sciant omnes ab ambitionibus esse cessandum: ac si duo forte contra fas temeritate certantes fuerint ordinati, nullum ex his futurum penitus sacerdotem; sed illum solum in sede apostolica permansurum, quem ex numero clericorum nova ordinatione divinum judicium, et universitatis consensus elegerit. Unde id observandum est, ut omnes tranquillam mentem et pacificos animos ex serenitatis nostrae admonitione custodiant, nec aliquid seditiosis conspirationibus tentare conentur, cum certum sit nulli partium sua studia profutura.
 
 ### XXXII EPISTOLA BONIFACII PAPAE AD EPISCOPOS GALLIAE. De Maximo episcopo diversis criminibus accusato.
 
 
-[0678B] {#pl.84.0678b}
+[678B] {#pl.84.678b}
 XXXII EPISTOLA BONIFACII PAPAE AD EPISCOPOS GALLIAE. De Maximo episcopo diversis criminibus accusato.
 
 
-[0677] {#pl.84.0677}
+[677] {#pl.84.677.2}
 Bonifacius episcopus Patroclo, Remigio, Maximo, Hilario, Severo, Valerio, Juliano, Castorio, Leontio, Constantino, Joanni, Montano, Marino, Mauricio, et caeteris episcopis per Gallias et septem provincias constitutis.
 
 
-[0677C] {#pl.84.0677c}
+[677C] {#pl.84.677c}
 40 Valentinae nos clerici civitatis adierunt proponentes per libellum crimina, quae Maximum teste tota provincia asserunt commisisse, delegata toties cognitione illum constituta semper subterfugisse judicia, nec confisum conscientia festinasse, ut si esset innocens, examinatis omnibus, purgaretur, quae toties decreta ex vestrarum quoque chartarum instructione cognovimus. Qui e contrario probavit de se illa quae dicta sunt, cui ad ea confutanda, cum essent innumera, a decessoribus meis provincialis est delegata cognitio. Conventus etiam dicitur evitasse et adesse minime voluisse. Et nullus dubitat quod ita judicium nocens subterfugit, quemadmodum ut absolvatur qui est innocens quaerit. Sed astuta cavillatio eorum qui versutis agendum credunt esse consiliis, nunquam innocentiae nomen accipiet. Confitetur enim de omnibus quisquis se subterfugere judicium dilationibus putat. Veniet tamen aliquando ille, qui talis perhibetur, in medium; nec prodest illi toties latuisse, et toties subterfugisse, quem sui actus et commissa quaecunque fuerint ea quae objiciuntur illi, si vera sunt, crimina persequuntur. Debueram quidem jam nunc dignam pro ejus accusatis in nostro judicio actibus, qui cognitionem et decretum judicium saepe declinando credidit illudendum, ferre sententiam. Ac ne aliquis praecocem forsitan judicaret, et sibi, qui absens est, licet sit quaesitus a nobis, reservatum esset nihil diceret, maluimus, intercapedine temporis data, differri, cum hoc etiam ejus accusatores assererent, de quorum intentionibus et moribus sit securum, Maximum tanto magis damnanda committere, quanto tardius se constituto judicio praesentavit. Quem Manichaeorum involutum ealigine, arguunt turpi secta olim ita, ne eum possit abluere, animum sordidasse, in probationem objectae rei gesta synodalia proferentes et commissis involutum undique flagitiis nullum eum sanitatis habuisse respectum. Quem furore suo et insana temeritate ad saecularium quoque judicum tribunalia subditum quaestioni, quod in vili quoque persona turpissimum est, objicerent pervenisse, et homicidii damnatum assererent, gestis prolatis in medium: et hunc talem post tanta taliaque commissa episcopatus adhuc sibi nomen in suis latibulis vindicare in propriae civitatis infamiam nimiis doloribus conqueruntur, et sanctum nomen vindicando sibi velle polluere. Ideoque, fratres charissimi, quia audiendus hic praesentare se noluit, ne, convictus forsitan ab accusantibus se clericis, possit digna tandem aliquando, praesentatus episcopali judicio, pronuntiationis congruae feriri sententia (quanquam illi cum haec edocta fuerint, quae potest hujus nominis esse jactura, qui pudorem nunquam habuisse sacerdotii perhibetur, et locum suum, ne modico quidem tempore, custodisse?), dilationem dedimus, et decrevimus vestrum debere intra provinciam esse judicium, et congregari synodum ante diem Kalendarum Novembrium, ut si adesse voluerit 103 , praesens, si confidit, ad objecta respondeat; si adesse neglexerit, dilationem sententiae non lucretur de absentia. Nam 41 manifestum est confiteri eum de crimine, qui indulto et toties delegato judicio purgandi se occasione non utitur. Nihil enim interest utrum in praesenti examine omnia quae dicta sunt, comprobentur, cum ipsa quoque pro confessione 104 procurata toties constet absentia. Nos autem per omnes provincias litteras dirigemus, ne excusationem sibi ignorationis obtendat, ut ad provinciam venire cogatur, et illic se constituto praesentari judicio. Quidquid autem vestra charitas de hac causa duxerit decernendum, cum ad nos relatum fuerit, nostra, ut condecet, necesse est auctoritate firmetur. Datum sub die Idus Junias Monaxio 105 XI viro clarissimo consule.
 
 ### XXXIII EPISTOLA EJUSDEM BONIFACII PAPAE AD HILARIUM NARBONENSEM EPISCOPUM. Ut in unaquaque provincia nemo contempto metropolitano episcopus ordinetur.
 
 
-[0680A] {#pl.84.0680a}
+[680A] {#pl.84.680a}
 XXXIII EPISTOLA EJUSDEM BONIFACII PAPAE AD HILARIUM NARBONENSEM EPISCOPUM. Ut in unaquaque provincia nemo contempto metropolitano episcopus ordinetur.
 
 
-[0679] {#pl.84.0679}
+[679] {#pl.84.679}
 Bonifacius episcopus urbis Romae Hilario episcopo Narbonensi salutem.
 
 
-[0679B] {#pl.84.0679b}
+[679B] {#pl.84.679b}
 Difficile [ Bibl. Reg., difficillime] quidem fidem querimoniis commodamus quarum sacerdotes Domini pulsat intentio, maxime cum eos loquuntur quippiam contra Patrum statuta tentasse: sed frequenter has asserit, sicut nunc, multitudo causantium. Ecce enim, ut charitas tua recognoscit, ex subditis Lutubensis 106 Ecclesiae cleri ordo vel plebis preces suas vel lacrymas ad nos, quantum datur intelligi, magno cum dolore miserunt, dicentes coepiscopum nostrum Patroclum sua petitione cessante in locum decedentis episcopi, nescio quem, in 107 aliena provincia praetermisso metropolitano contra Patrum regulas ordinasse. Quod nequaquam possumus ferre patienter, quia convenit nos paternarum sanctionum diligentes esse custodes. Nulli etenim videtur incognita synodi constitutio Nicaenae, quae ita praecepit, ut eadem proprie verba ponamus: per unamquamque provinciam jus metropolitanos singulos habere debere, nec cuiquam duas esse posse subjectas; quod illi, quia aliter credendum non est, servandum, sancto Spiritu suggerente, sibimet censuerunt. Unde, frater charissime, si ita res sunt et Ecclesiam supradictam provinciae tuae limes includit, nostra auctoritate commonitus, quod quidem facere sponte deberes, desideriis supplicantum et voluntate respecta, ad eumdem locum, in quo ordinatio talis celebrata dicitur, metropolitani jure munitus 108 et praeceptionibus nostris fretus accede: intelligens arbitrio tuo secundum regulas Patrum, quaecunque facienda sunt, a nobis esse concessa, ita ut peractis omnibus apostolicae sedi quidquid statueris te referente clarescat, cui totius provinciae ordinationem liquet esse mandatam. 42 Nemo ergo eorum terminum audax temerator excedat, nec aliquis in illorum contumeliam partibus suis quae sibi non videntur concessa defendat. Cesset hujusmodi pressa nostra auctoritate praesumptio eorum, qui ultra licitum suae limitem dignitatis extendunt. Quod idcirco dicimus, ut advertat charitas tua adeo nos canonum praecepta servare, ut ita constitutio quoque nostra definiat, quatenus metropolitani sui unaquaeque provincia in omnibus rebus ordinationem semper exspectet. Datum V Idus Februarias dominis nostris Honorio XII, et Theodosio X, consulibus.
 
 ### XXXIV EPISTOLA COELESTINI PAPAE AD EPISCOPOS GALLIAE.
 
 
-[0680C] {#pl.84.0680c}
+[680C] {#pl.84.680c}
 XXXIV EPISTOLA COELESTINI PAPAE AD EPISCOPOS GALLIAE.
 
 
-[0679] {#pl.84.0679}
+[679] {#pl.84.679.2}
 Dilectissimis fratribus Venerio, Marino, Leontio, Auxonio, Arcadio, Fillacio, et caeteris Galliarum episcopis Coelestinus.
 
 
-[0679D] {#pl.84.0679d}
+[679D] {#pl.84.679d}
 Apostolici verba praecepti sunt apud Judaeos atque Gentiles sine offensione nos esse debere. Hoc quisquis Christianus est tota animi virtute custodit. Quod cum ita sit, non parum periculi illi manere poterit ante Deum, qui hoc detrectat etiam fidelibus exhibere. Nam qualiter nos, qui neminem perire volumus, ista contristent, quae auctoribus Christianis percellunt animos Christianos, dominicus in Evangelio sermo testatur. Ait enim ipse Salvator quod expediat scandalizanti unum de pusillis in maris profundum demergi; ideoque, qualis sit ejus jam poena, quaeramus cui tale supplicium legimus expedire.
 
 ### I. De Prospero et Hilario qui quosdam Galliae presbyteros accusant Pelagii sectatores.
 
 
-[0681A] {#pl.84.0681a}
+[681A] {#pl.84.681a}
 I. De Prospero et Hilario qui quosdam Galliae presbyteros accusant Pelagii sectatores.
 Filii nostri praesentes Prosper et Hilarius, quorum circa Dominum nostrum sollicitudo laudanda est, tantum, nescio quibus presbyteris, illic licere, qui dissensioni ecclesiarum studeant, sunt apud nos prosecuti, ut indisciplinatas quaestiones vocantes in medium, pertinaciter eos dicant praedicare adversantia veritati. Sed vestrae dilectioni justius imputamus quando illi supra vos habent copiam disputandi. Legimus supra magistrum non esse discipulum, hoc est, non sibi debere quemquam in injuriam doctorum vindicare doctrinam. Et hos ipsos a Deo nostro positos novimus ad docendum, cum sit, dicente [ Esc. 3, docente] Apostolo, eis tertius locus intra ecclesiam deputandus. Quid illic spei est, ubi magistris tacentibus hi loquuntur qui, si ita est, eorum discipuli non fuerunt? Timeo ne connivere sit hoc tacere. Timeo ne magis ipsi loquantur qui permittunt illis taliter loqui. In talibus causis non caret suspicione taciturnitas, quia occurreret veritas si falsitas displiceret: merito namque causa nos respicit, si silentio foveamus errorem. Ergo corripiantur hujusmodi: non sit his liberum habere pro voluntate sermonem. Desinat, si ita res sunt, incessere novitas vetustatem: desinat Ecclesiarum quietem inquietudo turbare. Conantur saepe naufragio mergere quos intra portum stantes statio facit fida securos. Fida quippe est omnium statio, quorum perfectis gressibus vestigia non moventur. Recurrerunt ad apostolicam praedicti sedem, haec ipsa nobis, quae tentat perturbatio, conquerentes. Habetote, fratres charissimi, pro catholicae plebis pace 43 tractatum. Sciant se, si tamen censentur presbyterii dignitate, vobis esse subjectos. Sciant sibi omnes, qui male docent, quod discere magis ac magis competat quam docere. Nam quid in ecclesiis vos agitis, si illi summam teneant praedicandi? Nisi forte illud obsistat, quod non auctoritate, non adhuc ratione colligitur, ut aliqui de 109 fratrum numero nuper de laicorum consortio in collegium nostrum fortassis admissi nesciant quid sibi debeant vindicare. Super his multa jam dicta sunt eo tempore quo ad fratris Tuenti 110 dedimus scripta responsum. Nunc tamen repetentes saepius admonemus: vetentur 111 hujusmodi laborare per terras aliud, quam ille noster jussit agricola seminare. Nec tamen mirari possumus si haec erga viventes hi nunc tentare audent, qui nituntur etiam quiescentium fratrum memoriam dissipare.
 
 ### II. De sancto episcopo Augustino mira laudis assertio.
 
 
-[0681D] {#pl.84.0681d}
+[681D] {#pl.84.681d}
 II. De sancto episcopo Augustino mira 112 laudis assertio.
 
 
-[0682A] {#pl.84.0682a}
+[682A] {#pl.84.682a}
 Augustinum sanctae recordationis virum pro vita sua, atque meritis in nostra 113 communione semper habuimus: nec unquam hunc sinistrae suspicionis saltem rumor aspersit, quem tantae scientiae olim fuisse meminimus, ut inter magistros optimos etiam a meis semper decessoribus haberetur. Bene ergo de eo omnes in commune 114 senserunt, utpote qui ubique cunctis et amori fuerit et honori; unde resistatur talibus, quos male crescere videmus. Nefas est hoc pati religiosas animas, quarum afflictione, quia membra nostra sunt, nos quoque convenit macerari, quamvis maneat hos beatitudo promissa, quicunque probantur persecutionem pro justitia 115 sustinere: quibus quid promittat Dominus in futurum sequens sermo declarat. Non est agentium causa solorum, cum universalis Ecclesia quacunque novitate pulsatur. Intelligamus haec ipsa vobis, quae nobis non placent, displicere. Quod ita demum probare poterimus, si, imposito improbis silentio, de tali re in posterum querela cessarit. Deus vos incolumes custodiat, fratres charissimi.
 
 ### III. Praeteritorum sedis apostolicae episcoporum auctoritates de gratia Dei.
 
 
-[0682B] {#pl.84.0682b}
+[682B] {#pl.84.682b}
 III. Praeteritorum 116 sedis apostolicae episcoporum auctoritates de gratia Dei.
 Quia nonnulli, qui catholico nomine gloriantur, in damnatis haereticorum sensibus, seu pravitate, sive imperitia, demorantes, piissimis disputatoribus obviare praesumunt: et cum Pelagium atque Coelestinum anathematizare non dubitant, ad magistros tamen nostros, tanquam necessarium modum excesserint, obloquuntur, eaque tantummodo sequi, et probare profitentur, quae sacratissima beati apostoli Petri sedes contra inimicos gratiae Dei per ministerium praesulum suorum sanxit et docuit: necessarium igitur fuit diligenter inquirere, quid rectores Romanae Ecclesiae de haeresi, quae eorum temporibus exorta fuerat, judicarint, et contra nocentissimos liberi arbitrii defensores quid de gratia Dei sentiendum esse censuerint; ita ut etiam Africanorum conciliorum quasdam sententias jungeremus, quas utique suas fecerunt apostolici antistites, cum probarunt. Ut ergo plenius qui in aliquo dubitant instruantur, constitutiones sanctorum Patrum compendioso manifestamus indiculo. Quod si quis non nimium 117 est contentiosus, agnoscat omnium disputationum connexionem ex hac subditarum auctoritatum brevitate pendere, nullamque sibi contradictionis superesse rationem, si cum catholicis credat, et dicat:
 
 ### IV. Quod Adam omnes homines laeserit, nec quemquam nisi Christi gratia posse salvari.
 
 
-[0682D] {#pl.84.0682d}
+[682D] {#pl.84.682d}
 IV. Quod Adam omnes homines laeserit, nec quemquam nisi Christi gratia posse salvari.
 In praevaricatione Adae omnes homines naturalem possibilitatem et innocentiam perdidisse, et neminem de profundo illius ruinae per liberum arbitrium posse consurgere, nisi eum gratia Dei miserantis erexerit, pronuntiante beatae memoriae papa Innocentio, atque dicente in epistola ad Carthaginense concilium: Liberum enim arbitrium ille perpessus, dum suis inconsultius utitur bonis, cadens, in praevaricationis profunda demersus est; et nihil, quemadmodum exinde surgere posset, invenit; suaque in aeternum libertate deceptus, huic ruinae jacuisset oppressus, nisi eum postea Christi pro sua gratia elevasset adventus, qui per novae regenerationis purificationem omne praeteriti vitium sui baptismatis lavacro purgavit.
 
 ### V. Quod nemo sit bonus suis viribus nisi participatione ejus qui solus est bonus.
 
 
-[0683A] {#pl.84.0683a}
+[683A] {#pl.84.683a}
 V. Quod nemo sit bonus suis viribus nisi participatione ejus qui solus est bonus.
 Neminem esse per semetipsum bonum, 44 nisi participationem sui ille donet qui solus est bonus; quod in eisdem scriptis ejusdem pontificis sententia protestatur dicens: Nunquid nos de eorum post haec rectum mentibus aestimemus, qui sibi se putant deberi quod boni sunt, nec illum considerant, cujus quotidie gratiam consequuntur, qui sine illo 118 tantum se assequi posse confidunt?
 
 ### VI. Quod nisi gratia Dei continua juvemur, insidias diaboli devitare non possumus.
 
 
-[0683B] {#pl.84.0683b}
+[683B] {#pl.84.683b}
 VI. Quod nisi gratia Dei continua juvemur, insidias diaboli devitare non possumus.
 Neminem etiam baptismatis gratia renovatum idoneum esse ad superandas diaboli insidias et ad evincendas carnis concupiscentias, nisi per quotidianum adjutorium Dei perseverantiam bonae conversationis acceperit. Quod ejusdem antistitis in iisdem paginis doctrina confirmat, dicens: Nam quamvis hominem redimeret a praeteritis ille peccatis, tamen sciens iterum posse peccare, ad reparationem sibi quemadmodum posset illum et post ista corrigere multa servavit, quotidiana praestat ille remedia, quibus nisi freti confisique nitamur, nullatenus humanos vincere poterimus errores. Necesse est enim ut quo auxiliante vicimus iterum non adjuvante vincamur.
 
 ### VII. Quod per Christum libero bene utamur arbitrio.
 
 
-[0683C] {#pl.84.0683c}
+[683C] {#pl.84.683c}
 VII. Quod per Christum libero bene utamur arbitrio.
 Quod nemo nisi per Christum libero bene utatur arbitrio idem magister in epistola ad Milevitanum concilium data praedicat, dicens: Adverte tandem, o gravissimorum mentium perversa doctrina, quod primum hominem ita libertas ista decepit, ut dum indulgentius frenis ejus utitur in praevaricationis praesumptionem concideret. Nec ex hac potuit erui, nisi ei providentia regenerationis statum pristinae libertatis Christi Domini reformasset 119 adventus.
 
@@ -1077,12 +1076,12 @@ Quod omnia studia, et omnia opera, ac merita sanctorum ad Dei gloriam laudemque 
 ### IX. Quod omnis sancta cogitatio, et motus piae voluntatis ex Deo sit.
 
 
-[0684B] {#pl.84.0684b}
+[684B] {#pl.84.684b}
 IX. Quod omnis sancta cogitatio, et motus piae voluntatis ex Deo sit.
 Quod ita Deus in cordibus hominum, aut in ipso libero operetur arbitrio, ut sancta cogitatio, pium consilium omnisque motus bonae voluntatis ex Deo sit, quia per illum aliquid boni possumus, sine quo nihil possumus. Ad hanc enim nos professionem idem doctor instituit, qui, cum ad totius urbis episcopos de divinae gratiae epitulatione loqueretur, quod ergo, ait, tempus intervenit, quo ejus non egeamus auxilio? In omnibus igitur actibus, causis, cogitationibus, motibus adjutor et protector orandus est. Superbum est enim, ut quidquam sibi humana natura praesumat, clamante Apostolo: Non est nobis colluctatio adversus carnem et sanguinem, sed contra principes et potestates aeris hujus, contra spiritualia nequitiae in coelestibus. Et sicut ipse iterum dixit: Infelix ego homo! Quis me liberabit de corpore mortis hujus? Gratia Dei per Jesum Christum Dominum nostrum. Et iterum: Gratia Dei sum id quod sum, et gratia ejus in me vacua non fuit: sed plus illis omnibus laboravi: non ego autem, sed gratia Dei mecum.
 
 
-[0684C] {#pl.84.0684c}
+[684C] {#pl.84.684c}
 45
 X. Quod gratia Dei non solum peccata dimittat, sed etiam adjuvet ne committantur, et praestat ut lex impleatur, non, sicut ait Pelagius, facile, quasi sine gratia Dei difficilius possit impleri.
 Illud etiam, quod inter Carthaginensis synodi decreta constitutum est, quasi proprium apostolicae sedis amplectimur: quod scilicet tertio capitulo definitum est, ut quicunque dixerit gratiam Dei, qua justificamur per Jesum Christum Dominum nostrum, ad solam remissionem peccatorum valere, quae jam commissa sunt, non etiam ad adjutorium, ut non committantur, anathema sit. Et iterum quarto capitulo: ut quisquis dixerit gratiam Dei per Jesum Christum propter hoc tantum nos adjuvare ad non peccandum, quia per ipsam nobis revelatur et aperitur intelligentia mandatorum ut sciamus quid appetere et quid vitare debeamus; non autem per illam 121 nobis praestari, ut quod faciendum cognovimus etiam facere diligamus, atque valeamus, anathema sit. Cum enim dicat Apostolus: Scientia inflat, charitas vero aedificat; valde impium est ut credamus ad eam quae inflat nos habere gratiam Christi, et ad eam quae aedificat non habere, cum sit utrumque donum Dei et scire quid facere debeamus, et diligere ut faciamus, ut, aedificante charitate, scientia non possit inflare. Sicut autem de Deo scriptum est: Qui docet hominem scientiam, ita etiam scriptum est: Charitas ex Deo est. Item quinto capitulo: ut quisquis dixerit, ideo nobis gratiam justificationis dari, ut quod facere per liberum jubemur arbitrium, facilius possimus implere per gratiam, tanquam etsi gratia non daretur, non quidem facile, sed tamen possemus etiam sine illa implere divina mandata, anathema sit. De fructibus enim mandatorum Dominus loquebatur: ubi non ait: Sine me difficilius potestis facere; sed ait, sine me nihil potestis facere.
@@ -1090,95 +1089,95 @@ Illud etiam, quod inter Carthaginensis synodi decreta constitutum est, quasi pro
 ### XI. Quod praeter statuta sedis apostolicae omnes orationes Ecclesiae Christi gratiam resonent, qua genus humanum ab aeterna damnatione reparatur.
 
 
-[0685B] {#pl.84.0685b}
+[685B] {#pl.84.685b}
 XI. Quod praeter statuta sedis apostolicae omnes orationes Ecclesiae Christi gratiam resonent, qua genus humanum ab aeterna damnatione reparatur.
 Praeter has autem beatissimae et apostolicae sedis inviolabiles sanctiones, quibus nos piissimi Patres, pestiferae novitatis elatione dejecta, et bonae voluntatis exordia et incrementa probabilium studiorum, et in eis usque in finem perseverantiam ad Christi gratiam referre docuerunt; obsecrationum quoque sacerdotalium sacramenta respiciamus, quae ab apostolis tradita in toto mundo, atque in omni Ecclesia catholica uniformiter celebrantur, ut legem credendi lex statuat supplicandi. Cum enim sanctarum plebium praesules mandata sibimet legatione fungantur, apud divinam clementiam humani generis agunt causam, et tota secum Ecclesia congemiscente postulant et precantur, ut infidelibus donetur fides, ut idolatrae ab impietatis suae liberentur erroribus, ut Judaeis ablato cordis velamine lux veritatis appareat, ut haeretici catholicae fidei perceptione resipiscant, ut schismatici spiritum redivivae charitatis accipiant, ut lapsis poenitentiae remedia conferantur, ut denique catechumenis ad regenerationis sacramenta perductis coelestis misericordiae aulae reserentur. Haec autem non perfunctorie, neque inaniter a Domino peti, rerum ipsarum monstrat effectus; quandoquidem ex omni errorum genere plurimos Deus dignatur attrahere, quos erutos de potestate tenebrarum transferat in regnum Filii charitatis suae, et ex vasis irae faciat vasa misericordiae. Quod adeo totum divini operis esse sentitur, ut haec efficienti Deo gratiarum semper actio, laudisque confessio, pro illuminatione talium vel correctione referatur.
 
 ### XII. Quod gratiam Dei etiam baptizandorum testetur instituta purgatio, cum exorcismis et insufflationibus spiritus ab eis abiguntur Bibl. Reg., expelluntur immundi.
 
 
-[0685D] {#pl.84.0685d}
+[685D] {#pl.84.685d}
 XII. Quod gratiam Dei etiam baptizandorum testetur instituta purgatio, cum exorcismis et insufflationibus spiritus ab eis abiguntur [Bibl. Reg., expelluntur] immundi.
 
 
-[0686A] {#pl.84.0686a}
+[686A] {#pl.84.686a}
 Illud etiam quod circa baptizandos in universo mundo sancta Ecclesia uniformiter agit, non otioso contemplamur intuitu; cum sive parvuli sive juvenes ad regenerationis veniunt sacramentum, non prius fontem vitae adeunt, quam exorcismis et exsufflationibus clericorum spiritus ab eis immundus abigatur; et tunc vere appareat quomodo princeps mundi hujus mittatur foras, et quomodo prius alligetur fortis, et deinceps vasa ejus diripiantur in possessionem translata victoris, qui captivam ducit captivitatem, et donat dona hominibus. His ergo ecclesiasticis regulis et ex divina sumptis auctoritate documentis ita adjuvante Domino confirmati sumus, ut omnium bonorum affectuum atque operum, et omnium studiorum omniumque virtutum quibus ab initio fidei ad eum tenditur, Deum profiteamur auctorem; 46 et non dubitemus ab ipsius gratia omnia hominis merita praeveniri, per quem fit ut aliquid boni et velle incipiamus et facere. Quo utique auxilio et munere Dei non aufertur liberum arbitrium, sed liberatur, ut de tenebroso lucidum, de pravo rectum, de languido sanum, de imprudente sit providum. Tanta enim est erga homines omnes bonitas Dei, ut nostra velit esse merita, quae sunt ipsius dona, et pro his quae largitus est, aeterna praemia sit daturus. Agit quippe in nobis, ut quod vult et velimus et agamus: nec otiosa in nobis esse patitur, quae exercenda, non negligenda donavit, ut et nos cooperatores simus gratiae Dei, ac si quid in nobis ex nostra viderimus remissione languescere, ad illum sollicite recurramus, qui sanat omnes languores nostros, et redimit de interitu vitam 122 nostram, et cui quotidie dicimus: Ne inducas nos in tentationem, sed libera nos a malo.
 
 ### XIII. Quod profundiores quaestiones nec contemnendae sint, nec penitus asserendae.
 
 
-[0686C] {#pl.84.0686c}
+[686C] {#pl.84.686c}
 XIII. Quod profundiores quaestiones nec contemnendae sint, nec penitus asserendae.
 Profundiores vero, difficilioresque partes occurrentium quaestionum, quas latius pertractarunt qui haereticis restiterunt, sicut non audemus contemnere, ita non necesse habemus astruere; quia ad confitendum gratiam Dei, cujus operi ac dignationi nihil penitus subtrahendum est, satis sufficere credimus quidquid secundum praedictas regulas apostolicae sedis nos scripta docuerunt, ut prorsus non opinemur catholicum quod apparuerit praefixis sententiis esse contrarium. Explicit de gratia Dei et libero voluntatis arbitrio.
 
 ### XXXIV EPISTOLA EJUSDEM COELESTINI PAPAE AD EPISCOPOS GALLIAE.
 
 
-[0686D] {#pl.84.0686d}
+[686D] {#pl.84.686d}
 XXXIV EPISTOLA EJUSDEM COELESTINI PAPAE AD EPISCOPOS GALLIAE.
 
 
-[0685] {#pl.84.0685}
+[685] {#pl.84.685}
 Coelestinus universis episcopis per Viennensem et Narbonensem provinciam constitutis in Domino salutem.
 
 
-[0685D] {#pl.84.0685d}
+[685D] {#pl.84.685d.2}
 Cuperemus quidem de vestrarum Ecclesiarum ita ordinatione gaudere, ut congratularemur potius de profectu, quam aliquid admissum contra disciplinam ecclesiasticam doleremus. Ad nostram enim laetitiam et benefecta perveniunt, ac moeroris aculeis nos quae fuerint malefacta compungunt. Nec silere possumus, cum ad hoc, ut ab illicitis revocemus aliquos, officii nostri provocemur instinctu, in speculis a Deo constituti, ut vigilantiae nostrae diligentiam comprobantes et quae coercenda sunt resecemus, et quae observanda sunt sanciamus. Et quamvis circa longinqua specialis cura non deficit, sed se per omnia, qua nomen Dei praedicatur, extendit, nec notitiam nostram subterfugiunt, quae in eversionem regularum novellae praesumptionis auctoritate tentantur.
 
 ### I. Quod non debeant sacerdotes aut clerici amicti palleis et praecincti lumbis in ecclesia ministrare.
 
 
-[0687A] {#pl.84.0687a}
+[687A] {#pl.84.687a}
 I. Quod non debeant sacerdotes aut clerici amicti palleis et praecincti lumbis in ecclesia ministrare.
 Didicimus enim quosdam Domini sacerdotes superstitioso potius cultui inservire quam mentis vel fidei puritati. Sed non mirum, si contra ecclesiasticum morem faciunt, qui in ecclesia non creverunt, sed alio venientes itinere secum haec in ecclesiam, quae in aliam conversationem habuerunt, 47 intulerunt. Amicti palleo et lumbos 123 praecincti credunt sese Scripturae fidem non per spiritum, sed per litteram completuros. Nam si ad hoc ista praecepta sunt ut taliter servarentur, cur non fiunt pariter quae sequuntur, ut lucernae ardentes in manibus una cum baculo teneantur? Habent suum ista mysterium, et intelligentibus ita clara sunt, ut ea magis qua decet significatione serventur. Nam in lumborum praecinctione castitas, in baculo regimen pastorale, in lucernis ardentibus boni fulgor operis indicatur, de quo dicitur: Sic opera vestra luceant. Habent tamen istum forsitan cultum, morem potius quam rationem sequentes, qui remotioribus habitant locis, et procul a caeteris degunt. Unde hic habitus in ecclesiis Gallicanis, ut tot annorum tantorumque pontificum in alterum habitum consuetudo vertatur? Discernendi a plebe vel caeteris sumus doctrina, non veste; conversatione, non habitu; mentis puritate, non cultu. Nam si studere incipimus novitati, traditum nobis a Patribus ordinem calcabimus, ut locum supervacuis superstitionibus faciamus. Rudes ergo fidelium mentes ad alia non debemus inducere: docendi enim sunt potius quam illudendi. Nec imponendum eorum est oculis, sed mentibus infundenda praecepta sunt. Erant quidem multa quae pro disciplina ecclesiastica, vel ipsius rei dicere ratione possemus [ Esc. 4, possumus], sed ab his ad alia revocamur.
 
 ### II. Quod nulli sit ultima poenitentia deneganda.
 
 
-[0687D] {#pl.84.0687d}
+[687D] {#pl.84.687d}
 II. Quod nulli sit ultima poenitentia deneganda.
 Agnovimus enim poenitentiam morientibus denegari, nec illorum desideriis annui, qui obitus sui tempore hoc animae suae cupiunt remedio subveniri. Horremus, fateor, tantae impietatis aliquem reperiri, ut de Dei pietate dispenset, quasi non possit ad se quovis tempore concurrenti succurrere, et periclitantem sub onere peccatorum hominem pondere, quo se expediri desiderat, liberare. Quid hoc, rogo, aliud est, quam morienti mortem addere, ejusque animam sua crudelitate, ne absolvi possit, occidere, cum Deus ad subveniendum sit paratissimus, et invitans ad poenitentiam sic promittat: Peccator, inquit, quacunque die conversus fuerit, peccata ejus non imputabuntur ei; et iterum: Nolo mortem peccatoris, sed tantum ut convertatur et vivat? Salutem ergo homini adimit quisquis mortis praeterea tempore poenitentiam denegarit; et desperavit de clementia Dei, qui eum ad subveniendum morienti sufficere vel momento posse non credit. Perdidisset latro in cruce praemium ad Christi dexteram pendens, si illum unius horae poenitentia non juvisset. Cum esset in poena poenituit, et per unius sermonis professionem habitaculum paradisi, Deo promittente, promeruit. Vera ergo ad Deum conversio in ultimis positorum mente potius est aestimanda non tempore, propheta hoc taliter asserente: Cum conversus ingemueris, tunc salvus eris. Cum ergo Dominus sit cordis inspector, quovis tempore non est deneganda poenitentia postulanti, cum illi se obliget judici, cui occulta omnia noverit revelari.
 
 ### III. Quod per gradus ecclesiasticos ad episcopatus debeat officium perveniri.
 
 
-[0688B] {#pl.84.0688b}
+[688B] {#pl.84.688b}
 III. Quod per gradus ecclesiasticos ad episcopatus debeat officium perveniri.
 Ordinatos vero quosdam, fratres charissimi, episcopos, qui nullis ecclesiasticis ordinibus ad tantae dignitatis fastigium fuerint instituti, contra Patrum decreta hujus usurpatione, qui se hoc recognoscit fecisse, didicimus, cum ad episcopatum his gradibus, quibus frequentissime cautum est, debeat perveniri, ut a minoribus initiati officiis ad majora firmentur. Debet enim ante esse discipulus quisquis doctor esse desiderat, ut possit docere quod didicit. Omnis vitae institutio hac ad id quo tendit se ratione confirmat. Qui minime litteris operam dederit praeceptor esse non potest litterarum. Qui non per singula stipendia creverit, ad meritum et ordinem stipendii non potest pervenire. Solum sacerdotium inter ista, rogo, vilius est, quod facilius tribuitur, cum difficilius impleatur? Sed jam non satis est laicos ordinare, quos nullus fieri ordo permittit; sed etiam quorum crimina longe lateque per omnes pene sunt nota provincias, pontifices ordinantur. Daniel enim, nuper missa relatione ex Orientalibus ad nos partibus, ab omni quod tenuerat virginum monasterio nefariis est objectionibus accusatus. Multa de multis objecta flagitia. In quanam lateret terrarum parte quaesitus est, ut si suae innocentiae confideret, contra se judicium postulatum minime declinaret. Missae ad Arelatensem episcopum per Fortunatum subdiaconum nostrum praeceptiones, ut ad judicium destinaretur episcopale. Tantis gravatus testimoniis, tanta facinorum accusatione pulsatus, sacrarum, ut dicitur, virginum pollutus incestu, episcopus asseritur ordinatus. In nostris libelli scriniis continentur, quorum ad vos quoque exemplaria direximus: in pontificii dignitatem hoc tempore, quo ad causam dicendam missis a nobis litteris 48 vocabatur, obrepsit. Sacro nomini absit injuria. Facilius est ut hanc dignitatem tali dando ipse amiserit ordinator quam eam obtineat ordinatus: cui convicto sociabitur, qui eum sibi credidit, largiendo pontificium, sociandum: qualis enim ipse sit quisquis tales ordinarit, ostendit. His ergo in medium nunc deductis, cum plerique vestrum sint, qui apostolicae sedis statuta cognoverunt 124 nobiscum tempore aliquanto versati ad disciplinae normam, nostris conventa adhortationibus omnia fraternitas vestra revocare festinet.
 
 ### IV. Quod unaquaeque provincia suo metropolitano debeat esse contenta.
 
 
-[0689A] {#pl.84.0689a}
+[689A] {#pl.84.689a}
 IV. Quod unaquaeque provincia suo metropolitano debeat esse contenta.
 Primum juxta decreta canonum unaquaeque provincia suo metropolitano contenta sit, ut decessoris nostri data ad Narbonensem episcopum continent constituta, nec usurpationis locus alicui sacerdoti in alterius concedatur injuriam. Sit concessis sibi contentus unusquisque limitibus: alter in alterius provinciam nihil praesumat, nec emeritis in suis ecclesiis clerici peregrini et extranei et qui ante ignorati sint ad exclusionem eorum qui bene de suorum civium merentur testimonio, praeponantur, ne novum quoddam, de quo episcopi fiant, institutum videatur esse collegium.
 
 ### V. Quod nolentibus clericis vel populis, nemo debeat episcopus ordinari.
 
 
-[0689B] {#pl.84.0689b}
+[689B] {#pl.84.689b}
 V. Quod nolentibus clericis vel populis, nemo debeat episcopus ordinari.
 Nullus invitis detur episcopus: cleri, plebis et ordinis consensus et desiderium requiratur. Tunc alter de altera eligatur Ecclesia, si de civitatis ipsius clericis, cui est episcopus ordinandus, nullus dignus, quod evenire non credimus, potuerit reperiri. Primum enim illi reprobandi sunt, ut aliqui de alienis ecclesiis merito praeferantur. Habeat unusquisque suae fructum militiae in Ecclesia in qua suam per omnia officia transegit aetatem. In aliena stipendia minime alter obrepat; nec alii debitam sibi alter audeat vindicare mercedem. Sit facultas clericis resistendi, si se viderint praegravari, et quos sibi ingeri extraneorum agnoverint non timeant refutare. Qui si non debitum praemium, vel liberum de eo qui eos recturus est debent habere judicium.
 
 ### VI. Quod ab illicitis sit ordinationibus abstinendum.
 
 
-[0690A] {#pl.84.0690a}
+[690A] {#pl.84.690a}
 VI. Quod ab illicitis sit ordinationibus abstinendum.
 Abstineatur etiam ab illicitis ordinationibus. Nullus ex laicis, nullus digamus, nullus qui sit viduae maritus aut fuerit, ordinetur; sed irreprehensibilis, qualem elegit Apostolus, fiat. Per Mosem Dominus praecepit: Virginem accipiat sacerdos uxorem. Subsequitur, et supplet Apostolus, eodem locutus spiritu, unius uxoris virum debere episcopum consecrari. Ad hanc ergo eligantur formulam sacerdotes, et si quae factae sunt ordinationes illicitae removeantur; quoniam stare non possunt, nec discussionem nostram subterfugere poterunt quamvis latere se aestiment, qui aliter pervenerunt, ut nulla religionis reverentia obscuritate fuscetur. Non sit vana gloriatio palliatis: episcopalem morem qui episcopi sunt sequantur. Daniel, ut diximus, qui accusationem pontificati honore subterfugere se posse credidit, et ad fastigium tantum accusatores suos latendo pervenit, a sanctitatis vestrae coetu interim se noverit segregatum, qui se nostro judicio debet objicere si conscientiae suae novit confidentiam obtinere. Massiliensis vero Ecclesiae sacerdotem, qui dicitur (quod dictu nefas est) in necem fratris taliter gratulatus, ut huic, qui ejus sanguine cruentatus advenerat, portionem cum eodem habiturus occurreret, vestro eum audiendum collegio delegamus. Datum VII Kalendas Augustas, Felice et Tauro consulibus.
 
 ### XXXV EPISTOLA EJUSDEM COELESTINI AD EPISCOPOS PER APULIAM ET CALABRIAM.
 
 
-[0690C] {#pl.84.0690c}
+[690C] {#pl.84.690c}
 XXXV EPISTOLA EJUSDEM COELESTINI AD EPISCOPOS PER APULIAM ET CALABRIAM.
 
 
-[0689] {#pl.84.0689}
+[689] {#pl.84.689}
 Coelestinus universis episcopis per Apuliam et Calabriam constitutis.
 
 
-[0689C] {#pl.84.0689c}
+[689C] {#pl.84.689c}
 49
 I. Quod nulli sacerdotum liceat canones ignorare.
 Nulli sacerdotum liceat canones ignorare, nec quidquam facere, quod Patrum possit regulis obviare. Quae enim a nobis res digna servabitur, si decretalium norma constitutorum pro aliquorum libitu licentia populis permissa frangatur?
@@ -1186,597 +1185,597 @@ Nulli sacerdotum liceat canones ignorare, nec quidquam facere, quod Patrum possi
 ### II. Quod non oporteat contemptis clericis ecclesiarum de laicis episcopos ordinari.
 
 
-[0689D] {#pl.84.0689d}
+[689D] {#pl.84.689d}
 II. Quod non oporteat contemptis clericis ecclesiarum de laicis episcopos ordinari.
 Audivimus quasdam propriis destinatas rectoribus civitates episcopos sibi petere velle de laicis, tantumque fastigium tam vilius credere, ut hoc his, qui non Deo sed saeculo militaverint, aestiment nos posse conferre, non solum male de suis clericis, in quorum contemptum hoc faciunt, judicantes, sed et de nobis pessime, quos credunt hoc posse facere, sentientes. Quod nunquam auderent, si non quorumdam illic his consentiens sententia conniveret. Ita nihil quae frequentius sunt decreta proficiunt, ut hoc, quasi nunquam de hac parte scriptum fuerit, ignoretur. Quid proderit per singula clericos stipendia militasse, et omnem egisse in dominicis castris aetatem, si qui his praefuturi sunt ex laicis requirantur, qui vacantes saeculo, et omnem ecclesiasticum ordinem nescientes, saltu praepropero in alienum honorem ambiunt 125 immoderata cupiditate transcendere, et in aliud vitae genus calcata reverentia ecclesiasticae disciplinae transire? Talibus itaque, fratres charissimi, qui juris nostri, id est canonum, gubernacula custodimus, necesse est obviemus, hisque fraternitatem tuam 126 epistolis commonemus, ne quis laicum ad ordinem clericatus admittat, et sinat fieri unde et illum decipiat, et sibi causas generet quibus reus constitutis decretalibus fiat.
 
 ### III. Quod docendus sit populus, non sequendus.
 
 
-[0690D] {#pl.84.0690d}
+[690D] {#pl.84.690d}
 III. Quod docendus sit populus, non sequendus.
 Docendus est populus, non sequendus: nosque, si nesciunt, eos quid liceat quidve non liceat commonere, non his consensum praebere debemus. Quisquis vero conatus fuerit tentare prohibita, sentiet censuram sedis apostolicae minime defuturam. Quae enim sola admonitionis auctoritate non corrigimus necesse est per severitatem congruentem regulis vindicemus. Per totas hoc ergo, quae propriis rectoribus carent, ecclesias volumus innotescat, ut nullus sibi spe aliqua forsitan blanditus illudat. Datum XI Kalendas Augustas, Florentio et Dionysio consulibus.
 
 ### XXXVI EPISTOLA PAPAE LEONIS ADVERSUS EUTYCHETEM CONSTANTINOPOLITANUM ABBATEM, Qui Verbi et carnis unam ausus est pronuntiare naturam, dum constat in Domino Jesu Christo unam personam nos confiteri in duabus naturis, Dei scilicet atque hominis.
 
 
-[0692A] {#pl.84.0692a}
+[692A] {#pl.84.692a}
 XXXVI EPISTOLA PAPAE LEONIS ADVERSUS EUTYCHETEM CONSTANTINOPOLITANUM ABBATEM, Qui Verbi et carnis unam ausus est pronuntiare naturam, dum constat in Domino Jesu Christo unam personam nos confiteri in duabus naturis, Dei scilicet atque hominis.
 
 
-[0691] {#pl.84.0691}
+[691] {#pl.84.691}
 Dilectissimo filio Eutycheli presbytero Leo episcopus salutem in Christo.
 
 
-[0691B] {#pl.84.0691b}
+[691B] {#pl.84.691b}
 50 Ad notitiam nostram tuae dilectionis epistolam retulisti quod Nestoriana haeresis quorumdam rursus studiis pullularet. Sollicitudinem tuam ex hac parte nobis placuisse rescribimus, quoniam index animi tui est sermo quem sumpsimus, unde non ambigimus auctorem catholicae fidei Dominum tibi in omnibus adfuturum; nos autem, cum plenius quorum hoc improbitate fiat potuerimus agnoscere, necesse est, auxiliante Domino, providere, quatenus nefandum virus dudumque damnatum radicitus possit exstingui. Deus te custodiat incolumem, dilectissime fili.
 
 ### XXXVII EPISTOLA LEONIS PAPAE AD FLAVIANUM CONSTANTINOPOLITANUM EPISCOPUM, Ubi quaerit quod Eutyches contra fidem catholicam sentiens a communione Ecclesiae ab eo fuerit separatus.
 
 
-[0692B] {#pl.84.0692b}
+[692B] {#pl.84.692b}
 XXXVII EPISTOLA LEONIS PAPAE AD FLAVIANUM CONSTANTINOPOLITANUM EPISCOPUM, Ubi quaerit quod Eutyches contra fidem catholicam sentiens a communione Ecclesiae ab eo fuerit separatus.
 
 
-[0691] {#pl.84.0691}
+[691] {#pl.84.691.2}
 Dilectissimo fratri Flaviano Leo.
 
 
-[0691C] {#pl.84.0691c}
+[691C] {#pl.84.691c}
 Cum Christianissimus et clementissimus imperator sanctae et laudabilis fidei, pro Ecclesiae catholicae pace sollicitus, ad nos scripta transmiserit de his qui apud vos perturbationis strepitum commoverunt, miramur fraternitatem tuam quid illud scandali fuit nobis silere potuisse, et non potius procurasse ut primitus nos insinuatio tuae relationis instrueret, ne rerum gestarum fidem possemus ambigere. Accepimus enim libellum Eutychetis presbyteri, qui se queritur accusante Eusebio episcopo immerito communione privatum, maxime cum evocatum se adfuisse testatur, nec sui praesentiam 51 denegasse, adeo ut in ipso judicio libellum appellationis se asserat obtulisse, nec tamen fuisse susceptum; qua ratione compulsus sit ut contestatorios libellos in Constantinopolitana urbe proponeret. Quibus rebus intercedentibus necdum agnoscimus qua justitia a communione Ecclesiae fuerit separatus. Sed respicientes ad causam, facti tui nosse volumus rationem, et usque ad nostram notitiam cuncta deferri; quoniam nos, qui sacerdotum Domini matura volumus esse judicia, nihil possumus incognitis rebus in cujusquam partis praejudicium definire, priusquam universa quae gesta sunt veraciter audiamus. Et ideo fraternitas tua per idoneam maxime aptamque personam plenissima nobis relatione significet, quid contra antiquam fidem novitatis emerserit, quod severiori sententia dignum fuerit vindicari. Nam et Ecclesiae moderatio et religiosissimi principis fides multam nobis sollicitudinem Christianae pacis inducunt, ut amputatis dissensionibus fides catholica inviolata servetur, et, his qui prava defendunt ab errore revocatis, nostra auctoritate, quorum fides probata fuerit, muniantur. Nec aliqua poterit ex hac parte difficultas afferri, cum memoratus presbyter libello proprio sit professus paratum se esse ad corrigendum, si quid in se fuerit inventum quod reprehensione sit dignum. Decet enim in talibus causis hoc maxime provideri, ut sine strepitu concertationum et charitas custodiatur, et veritas defendatur, frater charissime. Et ideo quia dilectio tua de tanta causa nos videt necessario esse sollicitos, quam plenissime et lucide universa nobis, quod ante facere debuit, indicare festinet, ne inter assertiones partium aliqua ambiguitate fallamur, et dissensio, quae in suis initiis abolenda est, nutriatur, cum in corde nostro observantia, Deo inspirante, permaneat, ne constitutiones venerabilium Patrum divinitus roboratae et ad soliditatem fidei pertinentes prava cujusquam interpretatione violentur. Deus te incolumem custodiat, frater charissime.
 
 ### RESCRIPTUM FLAVIANI CONSTANTINOPOLITANI EPISCOPI AD LEONEM URBIS ROMAE PAPAM.
 
 
-[0692D] {#pl.84.0692d}
+[692D] {#pl.84.692d}
 RESCRIPTUM FLAVIANI CONSTANTINOPOLITANI EPISCOPI AD LEONEM URBIS ROMAE PAPAM.
 
 
-[0693] {#pl.84.0693}
+[693] {#pl.84.693}
 Domino beatissimo amabili patri Leoni Flavianus in Domino aeternam salutem.
 
 ### I. De subdoli hostis insidiis.
 
 
-[0693A] {#pl.84.0693a}
+[693A] {#pl.84.693a}
 I. De subdoli hostis insidiis.
 Nulla res diaboli venena compescit, nec continet mortiferas ejus sagittas: sursum enim atque deorsum pervolans quaerit quos possit occidere, quos possit separare, quos possit devorare. Propter quam rem vigilandum est, et orationibus atque Deo opera danda est ut fatuas inquisitiones evitare possimus. Decet autem sequi Patres nostros, nec 127 commutare definitionem eorum perpetuam, quorum secundum Scripturas didicimus regulam. Depositis ergo fletibus et lacrymis, quia sub me clericus degens invasus est a fero daemone, et non potui eum liberare nec auferre de tali lupo, qui animam meam pro illo paratus eram ponere, quomodo raptus est, quomodo resiliit a proposito divino et ad illum cucurrit qui perdere consuevit, praecepta Patrum declinans, et constituta eorum despiciens, jam incipio enarrare.
 
 ### II. De fraudulenta subtilitate haereticorum.
 
 
-[0693B] {#pl.84.0693b}
+[693B] {#pl.84.693b}
 II. De fraudulenta subtilitate haereticorum.
 Sunt enim quidam, veste sua oves significantes, interius raptores lupi, quos ex fructibus eorum debemus agnoscere. Isti prima fronte videntur esse de numero nostro; sed non sunt de numero nostro: si enim de numero nostro essent, nobiscum mansissent. Quando autem coeperint assumere impietatem, illud quod occultabatur in illis aperitur, et dolus omnis fit manifestus 52 omnibus 128 . Inveniuntur autem infirmae fidei homines, et qui divinas lectiones nesciant, et secum eos in perditionem praecipitant, dissipantes et vituperantes Patrum disciplinas, et relinquunt sanctas Scripturas ad suam perditionem: quos debemus praevidere et a quibus multum cavere, ne in malitia sua aliqui occupati concidant de sua firmitate. Acuerunt 129 enim linguam suam quasi serpentes, et venenum in labiis habent quasi aspides, de his propheta clamavit.
 
 ### III. De blasphemiis Eutychetis.
 
 
-[0693C] {#pl.84.0693c}
+[693C] {#pl.84.693c}
 III. De blasphemiis Eutychetis.
 Talis nobis Eutyches emersit, quondam presbyter et archimandrites, qui quasi nostrae religionis sectam sapiebat, et hanc praeferebat, Nestorii autem impietatem confirmabat, et succingebatur pro Nestorio militare in pugna, qui contra Nestorium parabatur. Trecentorum autem decem et octo sanctorum Patrum de fide expositionem factam ad Nestorium vel ad similes ejus, cui omnes assenserunt, tentavit avellere, antiquam impii Valentini et Apollinaris reparans sectam, et non timuit praeceptum veri Dei dicentis: Quicunque scandalizaverit unum de pusillis istis, expedit ei ut mola asinaria alligetur collo ejus, et demergatur in profundum maris. Verecundiam autem omnem adjecit, et quam gerebat infidelitatis pellem excussit. In sancta synodo asserebat instanter dicens Dominum nostrum Jesum Christum non oportere confiteri de duabus naturis post humanam susceptionem, cum a nobis unius substantiae et unius personae cognoscatur, neque carnem Domini coessentialem nobis subsistere, tanquam ex nobis susceptam, et coadunatam Deo Verbo secundum substantiam; sed dicebat Virginem quidem quae eum genuit secundum carnem consentivam 130 nobis esse: ipsum autem Dominum non suscepisse ex ea carnem consentivam nobis, sed corpus Domini non esse quidem corpus hominis, humanum vero corpus esse quod est ex Virgine, omnium Patrum expositionibus contraria sentiens.
 
 ### IV. De excommunicatione ejus justissima.
 
 
-[0694B] {#pl.84.0694b}
+[694B] {#pl.84.694b}
 IV. De excommunicatione ejus justissima.
 Sed ne multa dicens longam faciam epistolam, olim quidquid egerimus misimus ad beatitudinem vestram: quibus litteris docuimus et praesbyterio illum esse nudatum, quia sic captus est, et jussimus eum cum monasteriis nullam habere rationem, et exclusimus eum a communione nostra, ut sanctitas vestra, hoc cognoscens quod circa illum actum est, omnibus episcopis sub beatitudine vestra agentibus manifestare dignetur illius impietatem, ne nescientes aliqui quid ille sentiret, quasi ad orthodoxum, vel per litteras vel per aliquam conjunctionem loquantur.
 
 ### XXXVIII EPISTOLA LEONIS AD FLAVIANUM EPISCOPUM. Contra Eutychetis perfidiam.
 
 
-[0694C] {#pl.84.0694c}
+[694C] {#pl.84.694c}
 XXXVIII EPISTOLA LEONIS AD FLAVIANUM EPISCOPUM. Contra Eutychetis perfidiam.
 
 
-[0693] {#pl.84.0693}
+[693] {#pl.84.693.2}
 Dilectissimo fratri 131 Flaviano Leo.
 
 
-[0693D] {#pl.84.0693d}
+[693D] {#pl.84.693d}
 53 Lectis litteris tuae dilectionis 132 , quas miramur fuisse tam seras, et gestorum episcopalium ordine recensito, tandem quid apud vos scandali contigerit atque contra integritatem fidei exortum fuisset agnovimus, et quae prius videbantur occulta nunc nobis reserata patuerunt.
 
 ### I. Quod ignorantia sanctarum Scripturarum Eutychetem haereticum fecerit.
 I. Quod ignorantia sanctarum Scripturarum Eutychetem haereticum fecerit.
 
 
-[0694D] {#pl.84.0694d}
+[694D] {#pl.84.694d}
 Quibus Eutyches, qui presbyterii nomine honorabilis videbatur, multum imprudens et nimis imperitus ostenditur, ut etiam de ipso dictum sit a propheta: Noluit intelligere ut bene ageret: iniquitatem meditatus est in cubili suo. Quid autem iniquius quam impia sapere, et sapientioribus doctioribusque non cedere? Sed in hanc insipientiam cadunt qui, cum ad cognoscendam veritatem aliquo impediuntur obstaculo, non ad propheticas voces, non ad apostolicas litteras, non ad evangelicas auctoritates, sed ad semetipsos recurrunt, et ideo magistri erroris existunt, quia veritatis discipuli non fuerunt. Quam enim eruditionem de sacris Novi et Veteris Testamenti paginis acquisivit, qui ne ipsius quidem symboli initia comprehendit; et quod per totum mundum omni regeneratorum voce depromitur, istius adhuc senis corde non capitur?
 
 ### II. Contra eos qui in duos filios dispensationis dominicae mysterium scindere moliuntur.
 
 
-[0695A] {#pl.84.0695a}
+[695A] {#pl.84.695a}
 II. Contra eos qui in duos filios dispensationis dominicae mysterium scindere moliuntur.
 Nesciens igitur quid deberet de Verbi Dei incarnatione sentire, nec volens ad promerendum lumen intelligentiae in sanctarum Scripturarum latitudine laborare, illam saltem communem et 133 indiscretam confessionem sollicito recepisset auditu, quam fidelium universitas profitetur credere se in Deum Patrem Omnipotentem et Jesum Christum Filium ejus, qui natus est de Spiritu sancto ex Maria Virgine. Quibus tribus sententiis omnium fere haereticorum machinae destruuntur. Cum enim Deus et omnipotens et Pater creditur, sempiternus eidem Filius demonstratur, in illo a Patre differens, quia de Deo Deus, et de omnipotente omnipotens, de aeterno natus est coaeternus, non posterior tempore, non inferior potestate, non dissimilis gloria, non divisus essentia; idem vero sempiterni genitoris unigenitus sempiternus natus est de Spiritu sancto ex Maria Virgine. Quae nativitas temporalis illi nativitati divinae et sempiternae nihil minuit, nihil contulit, sed totam se reparando homini, qui erat deceptus, impendit; ut et mortem vinceret, et diabolum, qui habebat mortis imperium, sua virtute destrueret. Non enim superare possemus peccati et mortis auctorem, nisi naturam nostram ille susciperet et suam faceret quem nec peccatum contaminare nec mors potuit detinere. Conceptus quippe est de Spiritu sancto intra uterum virginis matris, quae illum ita salva virginitate edidit, quemadmodum salva virginitate concepit. Sed si de hoc Christianae fidei fonte purissimo sincerum intellectum haurire non poterat, quia splendorem perspicuae veritatis obcaecatione sibi propria tenebrabat. doctrinae se evangelicae subdidisset dicente Matthaeo: Liber generationis Jesu Christi filii David, filii Abraham. Apostolicae quoque praedicationis expetiisset instructum, et legens in Epistola ad Romanos: Paulus servus Jesu Christi vocatus apostolus, segregatus in Evangelium Dei, quod ante promiserat per prophetas suos in Scripturis sanctis de Filio suo, qui factus est ex semine 54 David secundum carnem. Ad propheticas quoque paginas piam sollicitudinem contulisset inveniens promissionem Dei ad Abraham dicentis: In semine tuo benedicentur omnes gentes. Et ne de hujus seminis proprietate dubitaret, secutus fuisset Apostolum dicentem: Abrahae dictae sunt promissiones, et semini ejus. Non dicit et seminibus, quasi in multis, sed quasi in uno et semini tuo, quod est Christus. Isaiae quoque praedicationem interiori apprehendisset auditu, dicentis: Ecce virgo in utero accipiet, et pariet filium, et vocabunt nomen ejus Emmanuel, quod est interpretatum nobiscum Deus: ejusdemque prophetae fideliter verba legisset: Puer natus est nobis, filius datus est nobis, cujus potestas super humeros ejus, et vocabitur 134 nomen ejus magni consilii angelus, admirabilis consiliarius, Deus fortis, princeps pacis, pater futuri saeculi. Nec frustratorie loquens ita Verbum diceret carnem factum, ut editus utero virginis Christus haberet formam hominis, et non haberet materni corporis veritatem. An forte ideo putavit Dominum nostrum Jesum Christum non nostrae esse naturae, quia missus ad beatam Mariam angelus ait: Spiritus sanctus superveniet in te, et virtus Altissimi obumbravit tibi; ideoque, quod nascetur ex te sanctum, vocabitur Filius Dei; et quia conceptus virginis divini fuit operis, non de natura concipientis fuerit caro concepti? Sed non ita a nobis intelligenda est illa generatio singulariter mirabilis, et mirabiliter singularis, ut per novitatem creationis proprietas remota sit generis. Fecunditatem enim virgini Spiritus sanctus dedit; veritas autem corporis sumpta de corpore est, et aedificante sibi Sapientia domum Verbum caro factum est et habitavit in nobis, hoc est in ea carne quam suscepit ex homine, et quam spiritus vitae rationabilis 135 animavit.
 
 ### III. Contra eos qui passibilem divinitatem unigeniti Filii audent asserere.
 
 
-[0696B] {#pl.84.0696b}
+[696B] {#pl.84.696b}
 III. Contra eos qui passibilem divinitatem unigeniti Filii audent asserere.
 
 
-[0696C] {#pl.84.0696c}
+[696C] {#pl.84.696c}
 Salva igitur proprietate utriusque naturae et in unam coeunte personam, suscepta est a majestate humilitas, a virtute infirmitas, ab aeternitate mortalitas, et ad resolvendum conditionis nostrae debitum natura inviolabilis naturae est unita passibili, ut quod nostris remediis congruebat unus atque idem mediator Dei et hominum homo Christus Jesus et mori posset ex uno, et mori non posset ex altero. In integra ergo veri hominis perfectaque natura verus natus est Deus, totus in suis, totus in nostris. Nostra autem dicimus quae in nobis ab initio Creator condidit et quae reparanda suscepit. Nam illa quae deceptor intulit, et homo deceptus admisit, nullum habuerunt in Salvatore vestigium. Nec quia communionem humanarum subiit infirmitatum, ideo nostrorum fuit particeps delictorum. Assumpsit formam servi sine sorde peccati, humana augens, divina non minuens; quia exinanitio illa qua se invisibilis visibilem praebuit, et Creator ac Dominus omnium rerum unus voluit esse mortalium, inclinatio fuit miserationis, non defectio potestatis. Proinde qui manens in forma Dei fecit hominem, idem in forma servi factus est homo. Tenet enim sine defectu proprietatem suam utraque natura; et sicut formam servi Dei forma non ademit, ita formam Dei servi forma non minuit. Nam quia gloriabatur diabolus hominem sua fraude deceptum divinis caruisse muneribus, et immortalitatis dote nudatum duram mortis subiisse sententiam, seque in malis suis quoddam de praevaricatoris consortio invenisse solatium, Deum quoque, justitiae exigente ratione, erga hominem, quem tanto honore condiderat, propriam mutasse sententiam; opus fuit secreti 136 dispensatione consilii, ut incommutabilis Deus, cujus voluntas non potest sua benignitate privari, primam erga nos pietatis suae dispensationem sacramento occultatiore 137 compleret, et homo diabolicae iniquitatis versutia actus in culpam contra Dei propositum non periret.
 
 ### IV. Contra eos qui in duabus naturis Christi temperamentum vel confusionem argumentantur.
 
 
-[0697A] {#pl.84.0697a}
+[697A] {#pl.84.697a}
 IV. Contra eos qui in duabus naturis Christi temperamentum vel confusionem argumentantur.
 Ingreditur ergo haec mundi infirma Filius Dei, de coelesti sede descendens, et a paterna gloria non recedens, novo ordine, nova nativitate generatus. Novo ordine, quia invisibilis in suis visibilis factus est in nostris; incomprehensibilis voluit comprehendi; ante tempora manens coepit esse ex tempore; universitatis Dominus servilem formam obumbrata majestatis suae immensitate suscepit; impassibilis Deus non dedignatus est homo esse passibilis, et immortalis mortis legibus subjacere. Nova autem nativitate generatus, quia inviolata virginitas concupiscentiam nescivit, et carnis materiam ministravit. Assumpta est de matre Domini natura, non culpa; nec in Domino Jesu Christo ex utero virginis 55 genito, quia nativitas est mirabilis, ideo nostrae est naturae dissimilis. Qui enim verus est Deus, idem verus est homo: et nullum est in hac unitate mendacium, dum invicem sunt et humilitas hominis et altitudo deitatis. Sicut enim Deus non mutatur miseratione, ita homo non consumitur dignitate. Agit enim utraque forma cum alterius communione quod proprium est, Verbo scilicet operante quod Verbi est, et carne exsequente quod carnis est. Unum horum coruscat miraculis, aliud succumbit injuriis: et sicut Verbum ab aequalitate paternae gloriae non recedit, ita caro naturam nostri generis non relinquit. Unus enim idemque est vere Filius Dei, et vere hominis Filius: Deus per id quod in principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum; homo per id quod Verbum caro factum est, et habitavit in nobis: Deus per id quod omnia per ipsum facta sunt, et sine ipso factum est nihil; homo per id quod factus est ex muliere, factus sub lege. Nativitas carnis manifestatio est humanae naturae: partus virginis divinae est virtutis indicium. Infantia parvuli ostenditur humilitate cunarum, magnitudo Altissimi declaratur vocibus angelorum: similis est rudimentis hominum, quem Herodes impie molitur occidere; sed Dominus est omnium, quem Magi gaudent suppliciter adorare. Jam cum ad praecursoris sui Joannis baptismum venit, ne lateret quod carnis velamine divinitas tegeretur, vox Patris de coelo intonans dixit: Hic est Filius meus dilectus, in quo mihi bene complacui. Quem itaque sicut hominem diaboli tentat astutia; eidem sicut Deo angelica famulantur officia. Esurire, sitire, lassescere, atque dormire evidenter humanum est; sed quinque panibus quinque millia hominum satiare, et largiri Samaritanae aquam vivam cujus haustus bibenti praestet ne ultra jam sitiat, supra dorsum maris plantis non desidentibus ambulare, et elationes fluctuum increpata tempestate consternere, sine ambiguitate divinum est. Sicut ergo, ut multa praeteream, non ejusdem naturae est flere miserationis affectu amicum mortuum, et eumdem remoto quadriduanae aggere sepulturae ad vocis imperium excitare redivivum, aut in cruce pendere, et in noctem luce conversa omnia elementa tremefacere, aut clavis transfixum esse, et paradisi portam fideli latroni aperire; ita non ejusdem naturae est dicere: Ego et Pater unum sumus, et dicere: Pater major me est. Quamvis enim in Domino Jesu Christo Dei et hominis una persona sit, aliud tamen est unde in utroque communis est contumelia, aliud unde communis est gloria. De nostro enim illi est minor a Patre humanitas, de Patre illi est aequalis cum Patre divinitas.
 
 ### V. Contra eos qui coelestem, aut alterius cujuscunque substantiae existere formam servi, quam ex nobis assumpsit, insaniendo asserunt.
 
 
-[0698B] {#pl.84.0698b}
+[698B] {#pl.84.698b}
 V. Contra eos qui coelestem, aut alterius cujuscunque substantiae existere formam servi, quam ex nobis assumpsit, insaniendo asserunt.
 Propter hanc ergo unitatem personae in utraque natura intelligendam et Filius hominis legitur descendisse de coelo, cum Filius Dei carnem de ea virgine, de qua est natus, assumpserit; et rursus Filius Dei crucifixus dicitur ac sepultus, cum haec non in divinitate ipsa, qua Unigenitus consempiternus et consubstantialis est Patri, sed in naturae humanae sit infirmitate perpessus. Unde unigenitum Filium Dei crucifixum et sepultum omnes etiam in symbolo confitemur, secundum illud Apostoli dictum: Si enim cognovissent, nunquam Dominum majestatis crucifixissent. Cum autem ipse Dominus noster atque Salvator fidem discipulorum suis interrogationibus erudiret: Quem, inquit, dicunt homines esse Filium hominis? Cumque illi diversas [ Bibl. Reg., divisas] aliorum opiniones retexuissent: Vos autem quem me dicitis esse? me utique, qui sum filius hominis, et quem in forma servi atque in veritate carnis aspicitis, quem me esse dicitis? Ubi beatus Petrus divinitus inspiratus et confessione sua omnibus gentibus praefuturus: Tu es, inquit, Christus Filius Dei vivi. Nec immerito beatus est pronuntiatus a Domino, et a principali petra soliditatem et virtutis traxit et nominis, qui per revelationem Patris eumdem et Dei Filium est confessus et Christum, quia unum horum sine alio receptum non proderat ad salutem, et aequalis periculi erat Dominum Jesum Christum aut Deum tantummodo sine homine, aut sine Deo solum hominem credidisse. Post resurrectionem vero Domini, quae utique veri hominis fuit, quia non alter est resuscitatus quam qui fuerat crucifixus et mortuus, quid aliud quadraginta dierum mora gestum est, quam ut fidei nostrae integritas ab omni caligine mundaretur? Colloquens enim cum discipulis et cohabitans, atque convescens, et pertractari se diligenti curiosoque contactu ab eis, quos dubietas praestringebat, admittens, ideo et clausis januis ad discipulos introibat, et flatu suo dabat Spiritum sanctum, et donato intelligentiae lumine sanctarum Scripturarum occulta pandebat. Et rursus idem vulnus lateris, fixuras clavorum, et omnia recentissimae 56 passionis signa monstrabat, dicens: Videte manus meas et pedes, quia ego sum. Palpate et videte, quia spiritus carnem et ossa non habet, sicut me videtis habere; ut agnosceretur in eo proprietas divinae humanaeque naturae individua permanere, et ita sciremus Verbum non hoc esse quod carnem, et unum Dei Filium et Verbum confiteremur et carnem. Quo fidei sacramento Eutyches iste nimium aestimandus est vacuus, qui naturam nostram in Unigenito Dei nec per humilitatem mortalitatis, nec per gloriam resurrectionis agnovit, nec sententiam beati apostoli et evangelistae Joannis expavit dicentis: Omnis spiritus qui confitetur Jesum Christum in carne venisse, ex Deo est, et omnis spiritus qui solvit Jesum ex Deo non est, et hic est Antichristus. Quid autem est solvere Jesum, nisi humanam ab eo separare naturam, et sacramentum, per quod unum salvati sumus, impudentissimis evacuare figmentis? Caliginans [ Bibl. Reg., caligans] vero circa naturam corporis Christi necesse est, ut etiam in passione ejus eadem obcaecatione desipiat. Nam si crucem Domini non putat falsam, et susceptum pro mundi salute supplicium verum fuisse non dubitat, cujus credit mortem agnoscat et carnem, nec diffiteatur nostri corporis hominem quem cognoscit fuisse passibilem, quoniam negatio verae carnis negatio est etiam corporeae passionis. Si ergo Christianam suscepit fidem, et a praedicatione Evangelii suum non avertit auditum, videat quae natura transfixa clavis pependerit in crucis ligno, et aperto per militis lanceam latere crucifixi intelligat, unde sanguis et aqua fluxerit, ut Ecclesia Dei et lavacro regeneraretur et poculo. Audiat et beatum Petrum apostolum praedicantem quod sanctificatio spiritus per aspersionem fiat sanguinis Christi; nec transitorie legat ejusdem apostoli verba dicentis: Scientes quod non corruptibilibus argento et auro redempti estis de vana vestra conversatione paternae traditionis, sed pretioso sanguine, quasi Agni incontaminati et immaculati Jesu Christi. Beati quoque apostoli Joannis testimonio non resistat dicentis: Et sanguis Jesu Christi Filii Dei mundat nos ab omni peccato. Et iterum: Haec est victoria quae vicit mundum, fides nostra; et quis est qui vicit mundum nisi qui credit quoniam Jesus est Filius Dei? Hic est qui venit per aquam et sanguinem, Jesus Christus: non in aqua solum, sed in aqua et sanguine, et Spiritus est qui testificatur, quoniam Spiritus est veritas, quia tres sunt qui testimonium dant, Spiritus, et aqua, et sanguis, et tres unum sunt; spiritus utique sanctificationis, et sanguis redemptionis, et aqua baptismatis. Quae tria unum sunt et individua manent, nihilque eorum a sua connexione sejungitur, quia Ecclesia catholica hac fide vivit, hac proficit, ut in Domino Jesu Christo nec sine vera divinitate humanitas, nec sine vera credatur humanitate divinitas.
 
 ### VI. Contra eos qui duas quidem ante adunationem naturas Domini delirant, unam vero post adunationem confingunt.
 
 
-[0700A] {#pl.84.0700a}
+[700A] {#pl.84.700a}
 VI. Contra eos qui duas quidem ante adunationem naturas Domini delirant, unam vero post adunationem confingunt.
 Cum autem ad interlocutionem examinis vestri Eutyches responderit dicens: Confiteor ex duabus naturis fuisse Dominum nostrum ante adunationem, post vero adunationem unam naturam confiteor; miror tam absurdam tamque perversam professionem nulla judicantium increpatione reprehensam, et sermonem nimis insipientem ita omissum, quasi nihil quod offenderet esset auditum; cum tam impie duarum naturarum ante incarnationem Unigenitus Dei fuisse dicatur, quam nefarie, postquam Verbum caro factum est, natura in eo singularis asseritur. Quod ne Eutyches ideo vel recte [ Esc. 4, certe] vel tolerabiliter aestimet dictum, quia nulla vestra est sententia confutatum, dilectionis tuae igitur diligentiam commonemus, frater charissime, ut si per inspirationem misericordiae Dei ad satisfactionem causa perducitur, imprudentia hominis imperiti etiam ab hac sensus sui macula per te purgetur, qui quidem, ut sicut gestorum ordo patefecit, bene coeperat a sua persuasione discedere, cum ex vestra sententia coarctatus profiteretur se dicere quod antea non dixerat, et ei fidei acquiescere cujus prius fuisset alienus: sed cum anathematizando impio dogmati noluisset praebere consensum, intellexit eum fraternitas vestra in sua manere perfidia, dignumque esse qui judicium condemnationis exciperet. De quo si fideliter atque utiliter dolet, et quam recte mota sit episcopalis auctoritas vel sero cognoscet 138 , vel si ad satisfactionis plenitudinem omnia quae ab eo male sunt sensa, viva voce et praesenti subscriptione damnaverit, non erit reprehensibilis erga correctum quantacunque miseratio, quia Dominus noster verus est bonus pastor, qui animam suam posuit pro ovibus suis, et qui venit animas hominum salvare, non perdere, imitatores nos vult esse suae pietatis, ut peccantes quidem justitia coerceat, conversos autem misericordia non 57 repellat. Tunc enim 139 fructuosissime fides vera defenditur quando etiam a sectatoribus suis opinio falsa damnatur. Ad omnem vero causam pie ac fideliter exsequendam fratres nostros Julianum episcopum et Renatum presbyterum, sed et filium nostrum Hilarum [ Bibl. Reg., Hilarium] diaconum vice nostra direximus, quibus Dulcitium notarium nostrum, cujus nobis fides est saepe probata, sociamus, confidentes adfuturum divinitatis auxilium, ut is qui erraverat damnata sensus sui pravitate salvetur. Datum Idus Junias, Asterio et Protogene viris clarissimis consulibus, aera CCCCLXXXVI.
 
 ### XXXIX EPISTOLA PETRI EPISCOPI RAVENNENSIS AD EUTYCHETEM PRESBYTERUM, Ubi contra ejus errores illi apto exemplo respondet.
 
 
-[0702A] {#pl.84.0702a}
+[702A] {#pl.84.702a}
 XXXIX EPISTOLA PETRI EPISCOPI RAVENNENSIS 140 AD EUTYCHETEM PRESBYTERUM, Ubi contra ejus errores illi apto exemplo respondet.
 
 
-[0701] {#pl.84.0701}
+[701] {#pl.84.701}
 Dilectisimo et merito honorabili filio Eutycheti presbytero Petrus episcopus.
 
 
-[0701A] {#pl.84.0701a}
+[701A] {#pl.84.701a}
 Tristis legi tristes litteras tuas, et scripta moesta moerore debito percucurri, quia sicut nos pax Ecclesiarum, sacerdotum concordia, tranquillitas plebis gaudere facit gaudio coelesti, ita nos affligit et dejicit fraterna dissensio, praesertim cum talibus oriatur ex causis. Triginta annis humanae leges humanas adimunt quaestiones. Christi generatio, quae divina lege scribitur inenarrabilis, post tot saecula disputatione temeraria ventilatur. Quid Origenes principiorum scrutator incurrerit, quomodo Nestorius lapsus est disputans de naturis, non latet prudentiam tuam. Magi Jesum in cunabulis Dominum mysticis muneribus confitentur, et sacerdotes, qui sit qui virginali partu de Spiritu sancto natus est, dolenda interrogatione disquirunt. Cum vagitum daret Jesus in cunis, Gloria in excelsis Deo coelestis clamabat exercitus: et modo quando in nomine Jesu omne genu flectitur coelestium, terrestrium et infernorum, originis ei quaestio commovetur. Nos, frater, cum Apostolo dicimus: Etsi novimus Jesum secundum carnem, sed nunc jam non novimus, nec possumus injuriose replicare, qui jubemur honorem dare, et timorem reddere, et exspectare, non discutere quem judicem confitemur. Haec in omnibus respondi, frater, litteris tuis.
 
 ### XL EPISTOLA PAPAE LEONIS AD EPHESYNAM SYNODUM In qua provocat congregatos episcopos Eutychetis blasphemias condemnare.
 
 
-[0702B] {#pl.84.0702b}
+[702B] {#pl.84.702b}
 XL EPISTOLA PAPAE LEONIS AD EPHESYNAM SYNODUM In qua provocat congregatos episcopos Eutychetis blasphemias condemnare.
 
 
-[0701] {#pl.84.0701}
+[701] {#pl.84.701.2}
 58 Leo episcopus sanctae synodo quae apud Ephesum convenit.
 
 
-[0701C] {#pl.84.0701c}
+[701C] {#pl.84.701c}
 Religiosa clementissimi principis fides sciens ad suam gloriam maxime pertinere, si intra Ecclesiam catholicam nullius erroris germen exsurgeret, hanc reverentiam divinis detulit institutis, ut ad sanctae dispositionis effectum auctoritatem apostolicae sedis adhiberet: tanquam ab ipso beatissimo Petro cuperet declarari quid in ejus confessione laudatum sit, quando dicenti Domino: Quem me esse dicunt homines filium hominis? varias quidem diversorum opiniones discipuli memorarunt. Sed cum ab eis quid ipsi crederent quaereretur, princeps apostolorum plenitudinem fidei brevi sermone complexus: Tu es, inquit, Christus Filius Dei vivi. Hoc est: Tu qui vere es filius hominis, idem vere es Filius Dei vivi: Tu, inquam, verus in deitate, verus in carne, et salva geminae proprietate naturae utrumque unus. Quod si Eutyches intelligenter ac vivaciter crederet, nequaquam ab hujus fidei tramite deviaret, propter quam ei respondetur a Domino: Beatus es, Simon Bar Jona, quia caro et sanguis non revelavit tibi, sed Pater meus qui in coelis est. Et ego tibi dico, quia tu es Petrus, et super hanc petram aedificabo Ecclesiam meam, et portae inferi non praevalebunt adversus eam. Nimis autem a compage hujus aedificationis alienus est qui beati Petri confessionem non capit, et Christi Evangelio contradicit, ostendens se nullum unquam studium cognoscendae [ Esc. 4, agnoscendae] veritatis habuisse et superfluo honorabilem visum, qui nulla auctoritate cordis ornavit canitiem senectutis. Verum quia etiam talium non est negligenda curatio, et pie ac religiose Christianissimus imperator haberi voluit episcopale concilium, ut pleniore judicio omnis possit error aboleri, fratres nostros Julianum episcopum, Renatum presbyterum, et filium meum Hilarum [ Bibl. Reg., Esc. 4, Hilarium] diaconum, cumque his Dulcitium notavium probatae nobis fidei misi, qui vice mea sancto conventui vestrae fraternitatis intersint, et communi vobiscum sententia, quae Domino sint placitura constituant: hoc est, ut primitus, pestifero errore damnato, etiam de ipsius qui imprudenter erravit restitutione tractetur, si tamen doctrinam veritatis amplectens sensus haereticos, quibus imperitia ejus fuerat irretita, plene aperteque propria voce et subscriptione damnaverit, quod etiam in libello quem ad nos miserat est professus, spondens per omnia nostram secuturum se esse sententiam. Acceptis autem fratris et coepiscopi nostri Flaviani litteris, plenius ad eum de his quae ad nos videtur retulisse, rescripsimus, ut abolito hoc qui natus videbatur errore, in laudem et gloriam Dei per totum mundum una sit fides, et una eademque confessio, et in nomine Jesu omne genu flectatur coelestium, terrestrium et infernorum, et omnis lingua confiteatur quia Dominus Jesus in gloria est Dei Patris. Datum Idus Junias, Asterio et Protogene viris clarissimis consulibus, aera qua supra.
 
 ### XLI EPISTOLA LEONIS PAPAE AD THEODOSIUM AUGUSTUM De secunda synodo Ephesyna, in qua Eutychetis haeresis quorumdam episcoporum pravo intellectu adjuta est, unde hortatur eumdem Augustum, ut priscae fidei constitutio ab eis non violetur, donec sacerdotes totius orbis coadunentur.
 
 
-[0702D] {#pl.84.0702d}
+[702D] {#pl.84.702d}
 XLI EPISTOLA LEONIS PAPAE AD THEODOSIUM AUGUSTUM De secunda synodo Ephesyna, in qua Eutychetis haeresis quorumdam episcoporum pravo intellectu adjuta est, unde hortatur eumdem Augustum, ut priscae fidei constitutio ab eis non violetur, donec sacerdotes totius orbis coadunentur.
 
 
-[0703] {#pl.84.0703}
+[703] {#pl.84.703}
 Leo episcopus, et sancta synodus, quae in urbe Roma convenit, Theodosio Augusto.
 
 
-[0703A] {#pl.84.0703a}
+[703A] {#pl.84.703a}
 59 Litteris clementiae vestrae, quas dudum ad beati Petri apostoli sedem pro catholicae fidei amore misistis, tantam fiduciam sumpsimus defendendae per vos veritatis et pacis, ut in causa tam simplici tamque munita nihil putaremus posse existere quod noceret, praesertim cum ad episcopale concilium, quod haberi apud Ephesum praecepistis, tam instructi sint missi, ut si scripta quae ad sanctam synodum vel ad Flavianum episcopum detulerunt episcoporum publicari auribus Alexandrinus permisisset antistes, ita manifestatione purissimae fidei, quam divinitus inspiratam et accepimus et tenemus, omnium concertationum 141 strepitus quievisset, ut nec imperitia ultra desiperet, nec occasionem nocendi aemulatio reperiret. Sed dum privatae causae religionis exercentur obtentu, commissum est impietate paucorum, quod universam Ecclesiam vulneraret. Comperimus enim non incerto nuntio sed fidelissimo rerum quae gesta sunt narratore Hilaro 142 diacono nostro (qui vix, ne subscribere per vim cogeretur, effugiit) convenisse ad synodum plurimos sacerdotes, quorum utique frequentia consultationi et judicio profuisset, si is qui sibi locum principem vindicabat sacerdotalem moderationem custodire voluisset, ut, sicut moris est, omnium sententiis ex libertate prolatis, id tranquillo et aequo constitueretur examine, quod et fidei congrueret et errantibus subveniret. In ipso autem judicio non omnes qui convenerant interfuisse cognovimus, nam alios rejectos [ Bibl. Reg., ejectos], alios didicimus intromissos, qui pro supradicti sacerdotis arbitrio impiis subscriptionibus captivas manus dederent, et nociturum statui suo scirent, nisi imperata fecissent, talemque ab eo prolatam esse sententiam, ut, dum homo unus impetitur, in omnem Ecclesiam saeviretur: quod nostri ab apostolica sede directi adeo impium et catholicae fidei contrarium esse viderunt ut ad consentiendum nulla potuerint oppressione compelli, constanterque in eadem synodo, ut decuit, fuerint protestati, nequaquam id quod constituebatur sedem apostolicam recepturam: quoniam revera omne Christianae fidei sacramentum, quod absit, a temporibus vestrae pietatis excinditur, nisi hoc scelestissimum facinus quod cuncta sacrilegia excedit aboleatur. Quia vero diabolica nequitia subtiliter fallit incautos, et ita quorumdam imprudentiam per similitudinem pietatis illudit, ut pro salubribus nocitura 60 persuadeat; removete, quaesumus, a vestrae pietatis conscientia periculum religionis et fidei, quodque in saecularibus negotiis legum vestrarum aequitate conceditur in rerum divinarum pertractatione praestate, ut Christi Evangelio vim non inferat humana praesumptio. Ecce ego, Christianissime et venerabilis imperator, cum consacerdotibus meis implens erga reverentiam clementiae vestrae sinceri amoris officium, cupiensque vos placere per omnia Deo, cui pro vobis ab Ecclesia supplicator, ne ante tribunal Domini rei de silentio judicemur, obsecramur coram unius deitatis inseparabili Trinitate quae tali facto laeditur, cum ipsa vestri sit custos et auctrix imperii, et coram sanctis angelis Christi, ut omnia in eo statu esse jubeatis in quo fuerunt ante omne judicium, donec major ex toto orbe sacerdotum numerus congregetur; nec alieno peccato patiamini vos gravari, quia, quod necesse est nos dicere, veremur ne cujus religio dissipatur indignatio provocetur. Prae oculis habete et tota mentis acie reverenter aspicite beati Petri gloriam, et communes cum ipso omnium apostolorum coronas, cunctorumque martyrum palmas, quibus alia non fuit causa patiendi, nisi confessio verae divinitatis et verae humanitatis in Christo. Cui sacramento quia impie nunc a paucis imprudentibus obviatur, omnes partium nostrarum Ecclesiae, omnes mansuetudini vestrae cum gemitibus et lacrymis supplicant sacerdotes, ut quia et nostri fideliter reclamarunt, et eisdem libellum appellationis Flavianus episcopus dedit, generalem synodum jubeatis intra Italiam celebrari, quae omnes offensiones ita aut repellat aut mitiget, ne aliquid ultra sit vel in fide dubium, vel in charitate divisum: convenientibus utique Orientalium provinciarum episcopis, quorum si qui superati minis atque injuriis a veritatis tramite deviarunt, salutaribus remediis in integrum revocentur, ipsique quorum est causa durior, si consiliis melioribus acquiescant, ab Ecclesiae unitate non excedant [ Urg., Ger., discedant]. Quam autem post appellationem interpositam hoc necessarie postuletur, canonum Nicaeae habitorum decreta testantur, quae a totius mundi sunt sacerdotibus constituta, quaeque subter adnexa sunt. Favete catholicis vestro more parentumque vestrorum, date defendendae fidei libertatem, quam, salva clementiae vestrae reverentia, nulla vis, nullus poterit mundanus terror auferre. Cum enim Ecclesiae causa statum 143 regiminis vestri agimus et salutis, ut provinciarum vestrarum quieto jure potiamini, defendite contra haereticos inconcussum Ecclesiae statum, ut et vestrum Christi dextera defendatur imperium. Datum III Idus Octobris, Asterio et Protogene viris clarissimis consulibus, aera qua supra.
 
 ### XLII EPISTOLA LEONIS PAPAE AD PULCHERIAM AUGUSTAM Contra secundam Ephesynam synodum, ut ejus errores in alia synodo retractarentur
 
 
-[0704D] {#pl.84.0704d}
+[704D] {#pl.84.704d}
 XLII EPISTOLA LEONIS PAPAE AD PULCHERIAM AUGUSTAM Contra secundam Ephesynam synodum, ut ejus errores in alia synodo retractarentur
 
 
-[0705] {#pl.84.0705}
+[705] {#pl.84.705}
 Leo episcopus et sancta synodus quae in urbe Roma convenit Pulcheriae Augustae.
 
 
-[0705A] {#pl.84.0705a}
+[705A] {#pl.84.705a}
 61 Si epistolae quae in fidei causa ad pietatem vestram directae sunt per nostros clericos pervenissent, certum est remedium vos in rebus 144 quae contra fidem factae sunt, aspirante vobis Domino, praestare potuisse. Quando enim sacerdotibus, quando Christianae religioni aut fidei defuistis? Sed cum ad mansuetudinem vestram adeo non potuerunt pervenire qui missi sunt, ut ad nos vix unus eorum Hilarus [Aem., Esc. 4, Hilarius] diaconus noster fugiens sit reversus, iteranda scripta credidimus, et ut validiores preces nostrae esse mereantur, ipsorum scriptorum quae ad clementiam vestram non pervenerunt exempla subjecimus, amplioribus vos obtestationibus obsecrantes, ut quanto acerbiora sunt facta quibus pro sede regia vos convenit contraire, tanto majori gloria curam ejus in qua excellitis religionis habeatis, ne catholicae fidei integritas ulla humanarum concertationum occasione violetur. Quae enim congregata apud Ephesum synodo sopienda et sananda pacis remedio credebantur, haec non solum in majora pacis dispendia, sed, quod nimis dolendum est, etiam in ipsius fidei qua Christiani sumus excidia processerunt. Et hi quidem qui missi sunt quorumque unus vim Alexandrini episcopi sibi omnia vindicantis effugiens rerum gestarum nobis ordinem fideliter nuntiavit, reclamarunt in synodo, sicut oportuit, unius hominis non tam judicio quam furoris, protestantes ea quae per vim metumque gererentur sacramentis Ecclesiae et ipsi symbolo ab apostolis instituto praejudicare non posse, neque se ab ea fide ulla injuria separandos, quam plenissime expositam 145 atque digestam a sede beati apostoli Petri ad sanctam synodum detulissent. Cujus cum recitatio poscentibus episcopis non sit admissa, ut scilicet remota ea fide quae patriarchas, prophetas, apostolos, et martyres coronavit, generatio Jesu Christi Domini nostri secundum carnem, et verae mortis ac resurrectionis ejus confessio, quod horremus dicere, solveretur, scripsimus de hac re, ut potuimus, ad gloriosissimum principem, et, quod est maximum, Christianum, cujus epistolae pariter exempla subjecimus, ut fidem in qua renatus per Dei gratiam regnat nulla sineret novitate corrumpi: quoniam Flavianus episcopus in nostra omnium communione persistit, atque hoc quod factum est sine consideratione justitiae et contra omnem canonum disciplinam, ratum haberi ratio nulla permittit, et quia dissensionis scandalum non abstulisset Ephesina synodus, sed auxisset: de habendo intra Italiam concilio et locus constitueretur et tempus, omnibus querelis et praejudiciis partis utriusque suspensis, quo diligentius universa quae offensionem generaverant retractentur, et absque vulnere fidei, absque religionis injuria in pacem Christi redeant, qui per impotentiam subscribere coacti sunt sacerdotes, et soli auferantur errores. Quod ut obtinere mereamur, probatissimae nobis fidei pietas tua, quae labores Ecclesiae semper adjuvit, supplicationem nostram apud clementissimum principem sive specialiter a beatissimo Petro apostolo legationem commissam dignetur asserere ut priusquam civile hoc et exitiale bellum intra Ecclesiam convalescat, redintegrandae illi unitatis copiam Deo 62 auxiliante concedat, sciens imperii sui viribus profuturum quidquid catholicae libertati benigna ipsius fuerit dispositione collatum. Datum III 146 Idus Octobris, Asterio et Protogene viris clarissimis consulibus, aera qua supra.
 
 ### XLIII LEONIS PAPAE AD PULCHERIAM AUGUSTAM.
 
 
-[0706C] {#pl.84.0706c}
+[706C] {#pl.84.706c}
 XLIII LEONIS PAPAE AD PULCHERIAM AUGUSTAM.
 
 
-[0705] {#pl.84.0705}
+[705] {#pl.84.705.2}
 Leo episcopus Pulcheriae Augustae.
 
 
-[0705C] {#pl.84.0705c}
+[705C] {#pl.84.705c}
 Gaudere me plurimum et exsultare in Domino pietatis tuae scripta fecerunt, quibus evidenter ostenditur quantum catholicam diligis fidem, et quantum haereticum detesteris errorem. Haeresis quippe est nimis impia et Evangelio Veritatis inimica, quae non portionem aliquam laedere, sed ipsa Christianae religionis conatur fundamenta convellere, negans sempiterni Patris Filium sempiternum de utero beatae Virginis matris veram carnem nostrae sumpsisse naturae, et eos damnatione percellens, qui ab evangelica et apostolica fide nullo deduci errore potuerunt, illudque frustra praetendens quod Nicaenae synodi fidem teneat, cujus eum constat esse alienum, gloriosissima Augusta. Unde quia non deserit Ecclesiam suam divina protectio, dicente Domino: Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi; eodemque opere et tempore spiritus Dei et clementiae vestrae sollicitudinem et curam nostri cordis accendit, ut de remediis procurandis eadem utrique cuperemus, et quae prius poposci nunc quoque instantius peto, majori utens fiducia deprecandi, posteaquam praesidium venerandae exhortationis accepi, sperans autem adfuturam misericordiam Dei, ut, cooperante vestra clementia, pestiferi erroris possit morbus auferri, et quidquid ipso inspirante atque auxiliante potuerit salubriter fieri cum vestrae fidei laude peragatur: quoniam res humanae aliter tutae esse non possunt, nisi quae ad divinam Confessionem pertinent et regia et sacerdotalis defendat auctoritas. Datum XVI Kalendas Aprilis, Valentiniano Augusto septies et Avieno viris clarissimis consulibus, aera CCCCLXXXVIII.
 
 ### XLIV EPISTOLA EXHORTATORIA LEONIS AD MARTINUM ET FAUSTUM PRESBYTEROS. De damnatione Ephesyni concilii secundi.
 
 
-[0708A] {#pl.84.0708a}
+[708A] {#pl.84.708a}
 XLIV EPISTOLA EXHORTATORIA LEONIS AD MARTINUM ET FAUSTUM PRESBYTEROS. De damnatione Ephesyni concilii secundi.
 
 
-[0707] {#pl.84.0707}
+[707] {#pl.84.707}
 Leo episcopus Martino et Fausto presbyteris.
 
 
-[0707A] {#pl.84.0707a}
+[707A] {#pl.84.707a}
 63 Bonorum operum et spiritualium studiorum Deum auctorem esse non dubium est, qui quorum incitat mentes adjuvat actiones. Quod nobis praesenti experimento evidenter apparuit; siquidem inter discretarum spatia longinqua regionum unum sumpserint corda nostra consilium, ut quod a nobis desiderabatis eo vobis tempore, quo epistolae vestrae [ Rectius fortassis, nostrae] emittebantur, occurrerit, si tamen dilectioni vestrae tradi scripta nostra potuerunt, quae non solum apostolicae sedis auctoritate, sed etiam sanctae synodi, quae ad nos frequens convenerat, unanimitate directa sunt, ut in his quantam curam totius Ecclesiae habeamus appareat; hortando scilicet omnium fidelium mentes, et clementissimorum principum praesidia ad defensionem fidei postulando, quorum pios et catholicos animos non diffidimus opem atque auctoritatem suam justis petitionibus praestaturos, quo citius, auxiliante Domino, perniciosa haeresis et dudum sanctorum Patrum auctoritate damnata, quae nuper Ephesi male adjuta est, auferatur. Interim vero det operam, quantum fieri potest, vestra dilectio, ut omnibus Ecclesiae filiis innotescat quod contra impium sensum secundum doctrinam evangelicam et apostolicam praedicemus. Quia licet plene, quae semper fuisset atque esset catholicorum sententia, scripserimus; tamen nunc quoque ad confirmandas omnium mentes non parum exhortationis addidimus. Memor enim sum me sub illius nomine Ecclesiae praesidere, cujus a Domino Jesu Christo est glorificata confessio, et cujus fides omnes quidem haereses destruit, sed maxime impietatem praesentis erroris expugnat, et intelligo mihi aliud non licere, quam ut omnes conatus meos ei causae in qua universalis Ecclesiae salus infestatur impendam. Ne autem aliqua negligentiae occasione scripta nostra ad vos non potuerint pervenire, exemplaria eorumdem nunc mittenda credidimus, ut nullo modo fidei quam defendimus praedicatio vestrae notitiae subtrahatur. Datum XVI Kalendas Aprilis, Valentiniano Augusto septies et Avieno viris clarissimis consulibus, aera qua supra.
 
 ### XLV EPISTOLA LEONIS PAPAE AD THEODOSIUM AUGUSTUM Ubi scribit ut id quod de Incarnatione Filii Dei ab Anatolio Constantinopolitano episcopo praedicatur, agnoscat, et ut universale concilium in Italia fiat.
 
 
-[0708C] {#pl.84.0708c}
+[708C] {#pl.84.708c}
 XLV EPISTOLA LEONIS PAPAE AD THEODOSIUM AUGUSTUM Ubi scribit ut id quod de Incarnatione Filii Dei ab Anatolio Constantinopolitano episcopo praedicatur, agnoscat, et ut universale concilium in Italia fiat.
 
 
-[0707] {#pl.84.0707}
+[707] {#pl.84.707.2}
 Leo episcopus Theodosio Augusto.
 
 
-[0707C] {#pl.84.0707c}
+[707C] {#pl.84.707c}
 64 Omnibus quidem vestrae pietatis epistolis inter eas sollicitudines, quas pro fide patimur, spem securitatis nobis maximam praestitistis, Nicaenum commendando concilium, adeo ut ab illo, sicut saepe jam scribitis, non patiamini sacerdotes Domini deviare. Sed ne aliquid in praejudicium catholicae defensionis viderer egisse, de ordinatione ejus, qui Constantinopolitanae coepit Ecclesiae praesidere, nihil interim in alterutram partem temere rescribendum putavi, non dilectionem negans, sed manifestationem catholicae veritatis exspectans. Quod aequanimiter ferat, obsecro, vestra clementia, ut cum talem se erga fidem catholicam, qualem cupimus, approbarit, de sinceritate ipsius et copiosius et securius gaudeamus. Ne vero aliqua illum de nostro animo mordeat sinistra suspicio, occasionem totius difficultatis amoveo, nec aliquid exigo quod aut arduum videatur, aut dubium; sed ad id; quod nullus catholicorum refutet invito. Noti enim sunt per universum mundum atque manifesti, qui ante nos sive Graeca sive Latina lingua in catholicae veritatis praedicatione fulserunt, ad quorum scientiam atque doctrinam quidam etiam nostrae aetatis accedunt, de quorum scriptis par et multiplex profertur instructio; quae sicut Nestorianam haeresim destruxit, ita etiam hunc qui nunc repullulat abscidet errorem. Relegat itaque sollicite quae a sanctis Patribus incarnationis Dominicae fides fuerit custodita, semperque similiter praedicata: et cum sanctae memoriae Cyrilli Alexandrini episcopi epistolam (qua Nestorium corrigere et sanare voluit, pravas praedicationes ipsius arguens, et evidentius fidem Nicaenae definitionis exponens, quamque ab eo missam apostolicae sedis scrinia susceperunt) praecedentium sensui perspexerit consonantem. Ephesynae etiam synodi gesta recenseat, quibus contra Nestorii impietatem a sanctae memoriae Cyrillo inserta et alligata sunt de incarnatione Domini catholicorum testimonia sacerdotum. Non aspernetur etiam meam epistolam recensere, quam pietati Patrum per omnia concordare reperiet. Cumque a se hoc quod eidem profuturum sit expeti desiderarique cognoverit, catholicorum sententiis toto corde consentiat, ita ut sinceram communis fidei professionem absolutissima subscriptione coram omni clero et universa plebe declaret apostolicae sedi, et universis Domini sacerdotibus atque Ecclesiis publicandam; ut, pacificato per unam fidem mundo, possimus omnes dicere, quod angeli nato de Maria virgine Salvatore cecinerunt: Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis. Quia vero et nos, et beati Patres nostri, quorum doctrinam et veneramur et sequimur, in unius fidei concordia sumus, sicut provinciarum omnium protestantur antistites, agat clementiae vestrae devotissima fides, ut quamprimum ad nos Constantinopolitani episcopi, qualia debent probati et catholici sacerdotis, scripta perveniant, aperte scilicet atque dilucide protestantia quod si quis de incarnatione Verbi Dei aliud aliquid credat aut asserat quam catholicorum omnium et mea professio protestatur, hunc a sua communione secernat, ut ei fraternam in Christo charitatem merito possimus impendere. Ut autem salubribus curis velocior pleniorque, auxiliante Domino, per vestrae clementiae fidem praestetur effectus, ad pietatem vestram fratres, et coepiscopos meos Abundium et Asterium, sed et Basilium et Senatorem presbyteros, quorum mihi est devotio probata, direxi; per quos, quae nostrae forma sit fidei, manifestatis instructionibus 65 quas misimus, possitis dignanter agnoscere, ut si Constantinopolitanus antistes in eamdem confessionem toto corde consentit, securi, ut dignum est, de ecclesiastica pace laetemur, neque aliquid residere videatur ambiguum, ut de superfluis forsitan suspicionibus laboremus. Sin vero aliqui a puritate nostrae fidei atque a Patrum auctoritate dissentiunt, consilium universale intra Italiam, sicut synodus quae ob hanc causam Romam convenerat mecum petit, clementia vestra concedat, ut in unum convenientibus omnibus his qui aut ignorantia aut terrore prolapsi sunt, correctionis remediis consulatur, nec cuiquam ultra sit liberum ita Nicaenae synodi facere mentionem, ut ejus fidei inveniatur esse contrarius, quoniam et universae Ecclesiae et vestro imperio hoc profuturum est, si unus Deus, una fides, unum sacramentum salutis humanae una totius mundi confessione teneatur. Datum XVI Kalendas Augustas, Valentiniano Augusto VII et Avieno viris clarissimis consulibus, aera qua supra.
 
 ### XLVI EPISTOLA LEONIS AD PULCHERIAM AUGUSTAM Pro his quae superius a Theodosio Augusto postulavit.
 
 
-[0710B] {#pl.84.0710b}
+[710B] {#pl.84.710b}
 XLVI EPISTOLA LEONIS AD PULCHERIAM AUGUSTAM Pro his quae superius a Theodosio Augusto postulavit.
 
 
-[0709] {#pl.84.0709}
+[709] {#pl.84.709}
 Leo episcopus Pulcheriae Augustae.
 
 
-[0709B] {#pl.84.0709b}
+[709B] {#pl.84.709b}
 Gaudeo fidei clementiae vestrae, quod religiosum studium dignanter impenditis, ut pax ecclesiastica renovetur, quae quorumdam dissensionibus videtur esse turbata. Debetur enim hoc vestrae specialiter gloriae ut, ablatis omnibus scandalis quae contra catholicam fidem inimicus excitaverat, una eademque sit per totum mundum confessio veritatis, quae facilius certiusque reparabitur, si pravorum sensuum nulla semina, nulla vestigia relinquantur. Quod tamen mearum partium est praeterire non debeo, ut scilicet, quod de incarnatione Filii Dei a Constantinopolitano episcopo teneatur, agnoscam; praesertim cum in ordinatione ipsius dura praecesserint, taliaque ad nos debuerit scripta dirigere, quae illum a contagione hujus qui nuper emersit erroris alienum evidenter ostenderint. Optans itaque securam cum eo habere concordiam, gratiamque illi fraternae charitatis impendere, scribere ei interim distuli, non dilectionem negans, sed manifestationem catholicae veritatis exspectans. Simplex enim est absolutumque quod posco, ut remoto longarum dispositionum labore, sanctae memoriae Cyrilli Alexandrini episcopi epistolae, quam ipse ad Nestorium miserat, acquiescat, in qua et errorem Nestorii arguit, et fidem Nicaenae definitionis exposuit; vel etiam epistolae meae, quae ad sanctae recordationis Flavianum episcopum est directa, consentiat. Quibus vigilanter inspectis, Constantinopolitanus antistes repudiandum sibi, quod ausus est contra puram et singularem fidem imperita insipientia definire, incunctanter agnoscat, quia et mea et sanctorum Patrum de incarnatione Domini concors per omnia et una confessio est. Quam si quis existimaverit non sequendam, ipse se a compage catholicae unitatis abscindet, cum tamen nos, ut in integrum omnia revocentur, optemus. Ad effectum vero salubrium dispositionum velocius obtinendum fratres et coepiscopos meos Abundium et Asterium, sed et Basilium et Senatorem presbyteros probatissimos viros misi qui clementiae vestrae formam fidei, quam secundum doctrinam venerabilium Patrum praedicamus offerrent, et remotis circumlocutionibus quibus obscurari veritas solet, quid de incarnatione Filii Dei a totius orbis probatis sacerdotibus defensum fuisset, ostenderent. Quos post divinam gratiam sancto vestrae pietatis auxilio dignum 66 est adjuvari, ne in totius Ecclesiae perturbationem imprudens procedat intentio, cum correctione adhibita omnes oporteat in unius confessionis redire concordiam. A qua si forsitan ab aliquibus discrepatur, universale concilium sacerdotum haberi intra Italiam, clementia vestra adnitente, jubeatur, quo, remota arte fallendi, tandem pateat, quid altiore tractatu aut coerceri debeat aut sanari. Datum XIII Kalendas Augustas, Valentiniano Augusto VII et Avieno viris clarissimis consulibus.
 
 ### XLVII EPISTOLA LEONIS AD FAUSTUM ET MARTINUM CAETEROSQUE PRESBYTEROS.
 
 
-[0710D] {#pl.84.0710d}
+[710D] {#pl.84.710d}
 XLVII EPISTOLA LEONIS AD FAUSTUM ET MARTINUM 147 CAETEROSQUE PRESBYTEROS.
 
 
-[0711] {#pl.84.0711}
+[711] {#pl.84.711}
 Leo episcopus, Fausto, Martino, Petro, Manueli, Job, Antiocho, Abraamio 148 , Theodoro, Pientio, Eusebio, Helpidio, Paulo, Asterio et Caroso presbyteris et archimandritis, et Jacobo diacono et archimandritae.
 
 
-[0711A] {#pl.84.0711a}
+[711A] {#pl.84.711a}
 Causa fidei, in qua salus Christiana consistit, multa me sollicitudine laborare compellit metuentem, ne pravitas, quae in suis fuerat amputanda principiis, processu temporis et pertinaciter fiat et latior. Nam cum clementissimus imperator talia ad nos scripta direxerit, quibus sollicitudinem suam pro pace universalis Ecclesiae demonstraret, ipse Constantinopolitanus episcopus, et hi qui eumdem consecrarunt, praeter id quod ad ordinationem novi antistitis pertinebat, nihil nobis de compressis vel abdicatis erroribus indicarunt, quasi in illa Ecclesia nullum scandalum, nulla exstitisset offensio, aut non hinc praecipue fuerit ordinati meritum demonstrandum, si aliena a se quae catholicorum sensibus sunt adversa docuisset. Ne ergo, quod inter longinquas regiones accidere solet, in nimias dilationes tenderent veritatis examina, fratres et coepiscopos nostros Abundium et Asterium sed et Basilium et Senatorem presbyteros probatissimos viros ad piissimum principem cum sufficienti paternarum auctoritatum instructione direximus; quos in omnibus, fratres charissimi diligentia ac sollicitudine vestra cupimus adjuravi, ut impietas, quae caecis ausibus in exitialia abrupta processit, simplices quoque decipiendi ulterius non habeat potestatem, cum altiore medicina etiam illis, cupiamus per correctionis remedia subveniri, qui aut imperitia sunt lapsi aut errore traducti. Et ideo vos qui justificamini per fidem, qui catholicam diligitis veritatem, et de singulari sacramento salutis humanae per Spiritum sanctum estis edocti, collaborate nobiscum, et quanta potestis devotione id agite 149 , ut, falsitate destructa et fidei soliditate defensa, secura per totum mundum Dei pace potiamur. Datum XVI Kalendas Augustas, Valentiniano Augusto sexies et Avieno viris clarissimis consulibus.
 
 ### XLVIII EPISTOLA LEONIS AD PULCHERIAM AUGUSTAM, Ubi ei gratias agit quod Nestorianam et Eutychianam haeresem fidei defensione destruxerit.
 
 
-[0712B] {#pl.84.0712b}
+[712B] {#pl.84.712b}
 XLVIII EPISTOLA LEONIS AD PULCHERIAM AUGUSTAM, Ubi ei gratias agit quod Nestorianam et Eutychianam haeresem fidei defensione destruxerit.
 
 
-[0711] {#pl.84.0711}
+[711] {#pl.84.711.2}
 Leo episcopus Pulcheriae Augustae.
 
 
-[0711B] {#pl.84.0711b}
+[711B] {#pl.84.711b}
 67 Quod semper de sancta pietatis vestrae mente praesumpsimus, id plenissime experiendo cognovimus, Christianam fidem, quamvis diversis pravorum appeteretur insidiis, vobis tamen praesentibus et in defensionem ejus a Domino praeparatis non posse turbari. Non enim Deus aut suae misericordiae sacramentum aut vestri laboris deserit meritum, quo dudum subdolum sanctae religionis hostem ab ipsis visceribus Ecclesiae depulistis, cum haeresem suam tueri impietas Nestoriana non potuit, quia non fefellit famulam et discipulam veritatis, quantum simplicibus infunderetur veneni per illa loquacis hominis colorata mendacia. De quo virtutum agone processit, ut per sollicitudinem vestram ea quae per Eutychetem diabolus molitus est, non laterent, et qui sibi singulas partes geminae impietatis elegerant una catholicae fidei virtute procumberent. Secunda ergo haec vobis de perempto Eutychetis errore victoria est, quem si quid sani cordis habuisset, dudum in auctoribus suis perculsum olimque prostratum facile potuerat declinare, ne de sepultis cineribus rediviva tentaret incendia commovere, ut in eorum transiret consortium quorum secutus esset exemplum, gloriosissima Augusta. Libet igitur exsultare cum gaudio, et pro vestrae clementiae prosperitate digna Deo vota persolvere, qui vobis per omnes partes mundi in quibus Domini Evangelium praedicatur duplicem jam et palmam contulit et coronam. Clementia igitur vestra cognoscat omnem Romanam Ecclesiam de universis fidei vestrae operibus plurimum gratulari: sive quod legationem nostram pio per omnia juvistis affectu, et quod sacerdotes catholicos, qui de ecclesiis suis injusta fuerant ejecti sententia, reduxistis, sive quod reliquias sanctae memoriae Flaviani innocentis et catholici sacerdotis ad Ecclesiam, cui bene praefuit, fecistis honore debito revocari. In quibus utique omnibus gloriae vestrae multiplicatur augmentum, dum et sanctos pro suis meritis veneramini, et ab agro dominico spinas et tribulos vultis auferri. Quosdam sane episcopos de his qui rebus impiis videntur praebuisse consensum, reconciliationem poscere et catholicorum communionem desiderare tam nostrorum, quam fratris et coepiscopi mei Anatolii, cui testimonium ferre dignamini, relatione cognovimus, quorum desideriis sic praebemus effectum, ut correctis et quae male sunt facta propria subscriptione damnantibus, participata nostrorum quos misimus cura cum supradicto episcopo pacis gratia tribuatur, quia devotionis utrumque est Christianae, ut et pertinaces veritas justa coerceat, et conversos charitas non repellat. Quia vero novimus quantum piae sollicitudinis catholicis sacerdotibus mansuetudo vestra dignetur impendere, indicandum esse curavimus fratrem et coepiscopum meum Eusebium nobiscum degere, et nostrae communionis esse consortem, cujus commendamus Ecclesiam, quam dicitur vastare qui illi injuste asseritur subrogatus: illud etiam a vestra pietate poscentes, quod vos spontaneo facere non dubitamus arbitrio, ut tam fratrem et coepiscopum meum Julianum, quam Constantinopolitanos clericos, qui sanctae memoriae Flaviano fidelibus officiis adhaeserunt, ea qua debetis gratia foveatis. De omnibus vero pietatem vestram per nostros quid fieri aut ordinari deberet instruximus. Datum Idus Aprilis, Adelphio viro clarissimo consule, aera CCCCLXXXVIIII.
 
 ### XLIX EPISTOLA LEONIS AD ANATOLIUM CONSTANTINOPOLITANUM.
 
 
-[0714A] {#pl.84.0714a}
+[714A] {#pl.84.714a}
 XLIX EPISTOLA LEONIS AD ANATOLIUM CONSTANTINOPOLITANUM.
 
 
-[0713] {#pl.84.0713}
+[713] {#pl.84.713}
 Leo episcopus Anatolio episcopo.
 
 ### I. De fide ejus, scriptis missis probata.
 
 
-[0713A] {#pl.84.0713a}
+[713A] {#pl.84.713a}
 I. De fide ejus, scriptis missis probata.
 68 Gaudeamus in Domino, et in dono gratiae ipsius gloriemur, quia sicut dilectionis tuae litteris, et fratrum nostrorum, quos Constantinopolim miseramus, relatione cognovimus, sequacem te Evangelicae eruditionis ostendis, ut per sacerdotis probabilem fidem merito praesumamus, quod tota Ecclesia eidem credita nec rugam cujusquam sit erroris habitura, nec maculam, dicente Apostolo: Despondi enim vos uni viro virginem castam exhibere Christo. Illa est enim virgo Ecclesia sponsa unius viri Christi, quae nullo se patitur errore vitiari, ut per totum mundum una nobis sit unius castae communionis integritas, in qua societatem tuae dilectionis amplectimur, et gestorum quae sumpsimus seriem necessariis, sicut oportuit, munitam subscriptionibus approbamus. Ut ergo invicem dilectionis tuae animus nostris confirmaretur alloquiis, filios nostros Carterium presbyterum, Patricium et Asclepiadem diaconos, qui ad nos tua scripta 150 detulerunt, cum epistolis nostris post venerabilem diem festi paschalis emisimus, indicantes nos, ut supra diximus, de Constantinopolitanae Ecclesiae pace gaudere, cui hanc curam semper impendimus, ut eam nulla velimus haereticorum fraude violari.
 
 ### II. De his qui metu in haeresem lapsi sunt; si conversi fuerint, recipiantur.
 
 
-[0713C] {#pl.84.0713c}
+[713C] {#pl.84.713c}
 II. De his qui metu in haeresem lapsi sunt; si conversi fuerint, recipiantur.
 De fratribus vero quos et epistolis et legatorum nostrorum relatione communionis nostrae cupidos esse cognovimus, eo quod doleant se contra potentiam contraque terrores non tenuisse constantiam, et alieno sceleri praebuisse consensum, cum ita eos formido turbasset, ut in damnationem catholici atque innocentis antistitis, et in receptionem detestabilis pravitatis trepido famularentur obsequio, illud quidem quod praesentibus et agentibus nostris constitutum est approbamus, ut suarum interim Ecclesiarum essent communione contenti. Sed cum legatis nostris quos misimus participata tecum sollicitudine voluimus, disponatur; quatenus hi qui plenis satisfactionibus male gesta condemnant, et accusare magis se eligunt quam tueri, pacis et communionis nostrae unitate laetentur; ita ut digno prius anathemate quae contra fidem catholicam sunt recepta damnentur. Aliter enim in Ecclesia Dei, quae corpus est Christi, nec rata sunt sacerdotia nec vera sacrificia, nisi in nostrae proprietate naturae verus nos pontifex reconciliat, verus immaculati Agni sanguis emundat. Qui licet in Patris sit dextera constitutus, in eadem tamen carne, quam sumpsit ex Virgine, sacramentum propitiationis exsequitur, dicente Apostolo: Christus Jesus, qui mortuus est, imo qui et resurrexit, qui est in dextera Dei, qui etiam interpellat pro nobis. Neque enim potest in aliquo benignitas nostra reprehendi, cum satisfacientes recipimus quos doluimus esse deceptos. Nec aspere igitur communionis nostrae gratia deneganda est, nec temere largienda, quia sicut plenum pietatis est oppressis charitatem dominicam redhiberi, ita justum est omnia perturbationis auctoribus imputari.
 
 ### III. De nominibus haereticorum ad sacrum altare non recitandis.
 
 
-[0714B] {#pl.84.0714b}
+[714B] {#pl.84.714b}
 III. De nominibus haereticorum ad sacrum altare non recitandis.
 De nominibus autem Dioscori, Juvenalis et Eustachii ad sacrum altare non recitandis dilectionem tuam hoc decet custodire quod nostri ibidem constituti faciendum esse dixerint, quodque honorandae sancti Flaviani memoriae non repugnet, et a gratia tua Christianae plebis animos non avertat. Nam iniquum nimis est atque incongruum eos qui innocentes et catholicos sua persecutione vexarunt, sanctorum nominibus sine discretione misceri, cum, damnatam impietatem non deserentes, ipsi se sua pravitate condemnent, 69 quos convenit aut percelli pro perfidia, aut laborare pro venia.
 
 ### IV. De commendatione Juliani episcopi, vel illorum clericorum qui Flaviano episcopo in fide adhaeserunt.
 
 
-[0714C] {#pl.84.0714c}
+[714C] {#pl.84.714c}
 IV. De commendatione Juliani episcopi, vel illorum clericorum qui Flaviano episcopo in fide adhaeserunt.
 Fratrem vero et coepiscopum nostrum Julianum vel clericos qui sanctae memoriae Flaviano fidelibus officiis adhaeserunt dilectioni quoque tuae volumus adhaerere, ut quem fidei 151 suae meritis vivere apud Dominum nostrum novimus, in te sibi eum praesentem esse cognoscant. Illud quoque dilectionem tuam nosse volumus, fratrem et coepiscopum nostrum Eusebium, qui causa fidei multa discrimina laboresque toleravit, nobiscum interim demorari et in nostra nunc communione persistere, cujus Ecclesiam tua sollicitudine volumus esse defensam, ut et nihil eodem absente depereat, et nullus ei in aliquo praejudicare praesumat, donec cum litterarum nostrarum ad vos prosecutione perveniat. Et ut major circa te vel nostra vel totius Christianae plebis affectio provocetur hoc quod ad dilectionem tuam scripsimus in omnium volumus notitiam pervenire; ut qui Deo nostro deserviunt de confirmata apud te pace sedis apostolicae gratulentur. De caeteris vero causis atque personis dilectio tua litteris quas per nostros accipiet plenius instruetur.
 
 ### L EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. In qua illi pro conservatione catholicae fidei gratulatur.
 
 
-[0716A] {#pl.84.0716a}
+[716A] {#pl.84.716a}
 L EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. In qua illi pro conservatione catholicae fidei gratulatur.
 
 
-[0715] {#pl.84.0715}
+[715] {#pl.84.715}
 Leo episcopus Martiano Augusto.
 
 
-[0715A] {#pl.84.0715a}
+[715A] {#pl.84.715a}
 Quamvis per Constantinopolitanos clericos ad pietatem tuam ante rescripserim, sumptis tamen clementiae vestrae litteris per virum illustrem praefectum Urbis filium meum Tatianum, magnam materiam gratulationis accepi, quia studiosissimos vos ecclesiasticae pacis agnovi. Cui sancto desiderio digna aequitate confertur, ut quem statum esse cupitis religionis, eumdem habeatis et regni. Nam inter principes 152 Christianos, spiritu Dei confirmante concordiam, gemina per totum mundum fiducia roboratur, quia profectus charitatis et fidei utrorumque armorum potentiam insuperabilem facit, ut, propitiato per unam confessionem Deo, simul et haeretica falsitas et barbara destruatur hostilitas, gloriosissime imperator. Aucta igitur per imperialem amicitiam spe coelestis auxilii, confidentius pietatem vestram pro sacramento salutis humanae incitare praesumo, ne cujusquam procaci impudentique versutia, quasi de incerto quid sequendum sit, sinatis inquiri. Et cum ab evangelica apostolicaque doctrina nec in uno quidem verbo liceat dissidere, aut aliter de Scripturis divinis sapere quam beati apostoli et patres nostri didicerunt atque docuerunt, nunc demum indisciplinatae moventur et impiae quaestiones, quas olim mox, ut eas per acta sibi corda diabolus excitavit, per discipulos veritatis Spiritus sanctus exstinxit. Nimis autem iniquum est ut per paucorum insipientiam ad conjecturas opinionum et ad carnalium disputationum bella revocemur; tanquam reparata disceptatione tractatum sit, utrum Eutyches impie senserit, et utrum perverse Dioscorus judicarit, qui in sanctae memoriae Flaviani condemnationem se pertulit, et simpliciores quosque ut in eamdem ruinam provolverentur 70 impegit: quorum multis jam, ut cognovimus, ad satisfactionis remedia conversis et veniam de inconstanti trepidatione poscentibus, non cujusmodi sit fides tenenda tractandum est, sed eorum precibus qualiter annuendum. Unde piissimae sollicitudini vestrae, quam de indicenda synodo habere dignamini, per legationem quae confestim ad clementiam vestram Deo annuente perveniet, quidquid ad causae utilitatem arbitror pertinere plenius atque opportunius suggeretur. Datum IX Kalendas Maias, Adelphio viro clarissimo consule.
 
 ### LI EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. In qua inter caetera defensori fidei catholicae imperatori gratulatur.
 
 
-[0716B] {#pl.84.0716b}
+[716B] {#pl.84.716b}
 LI EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. In qua inter caetera defensori fidei catholicae imperatori gratulatur.
 
 
-[0715] {#pl.84.0715}
+[715] {#pl.84.715.2}
 Leo episcopus Martiano Augusto.
 
 
-[0715C] {#pl.84.0715c}
+[715C] {#pl.84.715c}
 Multam mihi fiduciam scribendi ad clementiam vestram et litterae vestrae, quas veneranter accepi, et coepiscopi mei revertentes a Constantinopoli praebuerunt, non sola assertione verborum, sed ipsis jam operum effectibus demonstrantes ad defensionem catholicae fidei divinum in vobis vigere praesidium: quo utique non solum Ecclesiae status, sed etiam vestri robur munitur imperii, ut merito ejus exspectetis protectionem cujus colitis veritatem, gloriose imperator. Nam ut et fratris mei Anatolii citius manifestaretur integritas, et olim damnati erroris redivivus assertor locum in Christi Ecclesia non haberet, ut catholici episcopi, quos nuper haereticorum persecutio depravare non potuit, ab injustis revocarentur exsiliis, utque, reliquiis beatae memoriae Flaviani digno honore susceptis, impietatem suam condemnator ejus agnosceret, vestrae virtutis titulus, vestrae pietatis est fructus. Cui confido etiam aliarum insignia accumulanda palmarum, ut sicut Constantinopolitana Ecclesia recepta apostolicae fidei libertate laetatur, ita omnes regni vestri provinciae et mundatas se a diabolici dogmatis contagione glorientur. Ut ergo praecedentibus litteris indicavi, fratres meos Lucentium 153 episcopum, et Basilium presbyterum, qui sollicitudinis meae partes possint implere direxi, favori eos pietatis vestrae in omnibus quae sunt agenda commendans. Nam cum et fratris mei Anatolii scriptis et nostrorum sermone cognoverim multos de his qui apud Ephesum, Dioscori factione compulsi, detestabilibus statutis poenitendum praebuere consensum, inconstantiae suae veniam postulare, et communionem catholicam per satisfactionem correptionis expetere; non fuit talium negligenda conversio, qui non proprio sensu sed improbi praesumptoris impulsu in haec incidisse noscuntur in quibus liberum non habuere judicium. Ne itaque resipiscentium desideria mora longior fatigaret, vel incuriosa facilitas temere aliquos ac sine discretione susciperet; injunctum est ab apostolica sede directis, ut in consortium suae deliberationis, ascito Constantinopolitanae urbis antistite, et pestilentiae contagia non admittantur et sanitatis remedia non negentur. Quae industria in omnibus quae nequiter gesta sunt emendandis celerem, juvante Domino, consequetur effectum, si reparationi pacis ecclesiasticae opem 71 suam vestra pietas dignetur adjungere; ut vobis ita regnantibus et Dei regnum intra vos habere mereamini, et catholicam fidem nulla falsitas violet, nulla haeresis inquietet, nec cuiquam liceat doctrinam evangelicam deserere et sacerdotali honore gaudere. Synodum vero fieri, ut meminit vestra clementia, etiam ipsi poposcimus. Sed sacerdotes provinciarum omnium congregari praesentis temporis necessitas nulla ratione permittit, quoniam illae provinciae, e quibus maxime sunt evocandi, inquietante bello, ab Ecclesiis suis eos non patiuntur abcedere. Unde opportuniori tempori propitiato Domino, cum firmior fuerit restituta securitas, jubeat vestra clementia reservari. De qua re plenius inter caetera apud pietatem vestram poterunt allegare quos misimus 154 . Datum V Idus Junias, Adelphio viro clarissimo consule.
 
 ### LII EPISTOLA LEONIS AD ANATOLIUM CONSTANTINOPOLITANUM EPISCOPUM. De his qui haereticorum erroribus metu vel voluntate implicantur, ut per satisfactionem ab ecclesia suscipiantur, et ut haereticorum nomina ad altare non recitentur.
 
 
-[0718A] {#pl.84.0718a}
+[718A] {#pl.84.718a}
 LII EPISTOLA LEONIS AD ANATOLIUM CONSTANTINOPOLITANUM EPISCOPUM. De his qui haereticorum erroribus metu vel voluntate implicantur, ut per satisfactionem ab ecclesia suscipiantur, et ut haereticorum nomina ad altare non recitentur.
 
 
-[0717] {#pl.84.0717}
+[717] {#pl.84.717}
 Leo episcopus Anatolio episcopo.
 
 
-[0717B] {#pl.84.0717b}
+[717B] {#pl.84.717b}
 Licet sperem dilectionem tuam ad omne opus bonum esse devotam, ut tamen efficacior tua fieri possit industria, necessarium et congruum fuit fratres meos Lucentium episcopum et Basilium presbyterum, ut promisimus, destinare; quibus tua dilectio societur, ut nihil in his quae ad universalis Ecclesiae statum pertinent, aut dubie agatur aut segniter: cum residentibus vobis, quibus exsecutionem nostrae dispositionis injunximus, ea possint agi cuncta moderatione, ut nec benevolentiae partes nec justitiae negligantur, sed absque personarum acceptione divinum in omnibus judicium cogitetur. Quod ut recta observantia valeant custodire, catholicae primitus fidei servetur integritas, et quia per omnia angusta et ardua via est quae ducit ad vitam, neque in sinistram, neque in dexteram ab ejus tramite devietur. Et quia evangelica et apostolica fides omnes expugnat errores, et ab uno latere Nestorium dejicit, et ab alio Eutychetem et participes ejus elidit, hanc regulam mementote servandam, ut quicunque in illa synodo, quae nomen synodi nec habere poterit nec meretur, et in qua malevolentiam suam Dioscorus, imperitiam autem Juvenalis ostendit, dolent, ut dilectionis tuae relatione comperimus, se metu victos et terrore superatos ad consensum scelestissimi judicii potuisse compelli, et communionem catholicam obtinere desiderant, satisfactioni eorum pax fraterna praestetur; ita ut non dubiis professionibus Eutychetem cum suo dogmate, cumque consortibus suis anathematis exsecratione condemnent. De his autem qui in hac causa gravius peccaverunt, et ob hoc superiorem sibi locum in eadem infelici synodo vindicarunt, ut humilium fratrum simplicitatem arrogantiae suae praejudiciis aggravarent; si forte resipiscunt et a facti sui defensione cessantes in condemnationem proprii convertuntur erroris, horum si satisfactio talis accedit, quae non refutanda videatur, maturioribus apostolicae sedis consiliis reservetur, ut, examinatis omnibus atque perpensis, de ipsis eorum agnitionibus quid constitui debeat 72 aestimetur. Neque prius in Ecclesia, cui te Dominus voluit praesidere, cujusquam talium, ut ante jam scripsimus, nomen ad altare recitetur, quam quid de his constitui debeat processus ostendat. De commonitorio vero a clericis dilectionis tuae nobis oblato, necessarium non fuit epistolis quid videretur inserere, cum sufficeret legatis cuncta committi, quorum sermone ex omnibus diligentius instrueris. Adnitere itaque, frater charissime, ut quae Ecclesiae Dei congruunt fideliter et efficaciter cum his fratribus, quos tantae rei idoneos actores eligimus, exsequaris: praesertim cum et ipsa vos causae ratio, spesque divini auxilii cohortetur, et clementissimorum principum tam sancta sit fides, tam religiosa devotio, ut in eis non solum Christianum, sed etiam sacerdotalem experiamur affectum. Qui utique pro ea pietate qua se esse Dei famulos gloriantur, omnes suggestiones vestras fidei catholicae profuturas dignanter accipient, ut ipsorum quoque opere et pax Christiana reparari et error impius possit aboleri. Ac si de aliquibus amplius fuerit deliberandum, celeriter ad nos relatio dirigatur, ut, pertractata qualitate causarum, nostra quid observari debeat sollicitudo constituat. Datum V Idus Junias, Adelphio viro clarissimo consule.
 
 ### LIII EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. De directa vicis suae legatione Constantinopolim pro Chalcedonensi concilio faciendo.
 
 
-[0718D] {#pl.84.0718d}
+[718D] {#pl.84.718d}
 LIII EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. De directa vicis suae legatione Constantinopolim pro Chalcedonensi concilio faciendo.
 
 
-[0717] {#pl.84.0717}
+[717] {#pl.84.717.2}
 Leo episcopus Martiano Augusto.
 
 
-[0717D] {#pl.84.0717d}
+[717D] {#pl.84.717d}
 Poposceram quidem a gloriosissima clementia vestra ut synodum quam ad reparandam Orientalis Ecclesiae pacem etiam a nobis petitam necessariam judicatis, aliquantisper differri ad tempus opportunius juberetis, ut liberioribus ab omni perturbatione animis hi quoque episcopi, quos hostilitatis metus detinet, convenirent. Sed quia pio studio humanis negotiis divina praeponitis, et rationabiliter ac religiose regni vestri viribus creditis profuturum, si nulla sit in sacerdotum sensibus dissonantia; nulla sit in Evangelii praedicatione discordia; ego etiam vestris dispositionibus non renitor, optans ut in omnium cordibus catholica fides, quae non potest nisi una esse, firmetur. A cujus integritate et Nestorius antea et nunc Eutyches diversis quidem callibus, sed impietate non impari deviarunt, abominandi prorsus in persuasionibus suis, quas contra sincerum veri luminis fontem de coenosis lacubus diabolicae falsitatis hauserunt. Prior itaque synodus Ephesina Nestorium cum dogmate suo merito justeque damnavit; et quisquis in illo errore persistit, ad nullius potest spem remedii pertinere. Sequens vero in praedicta civitate non possum vocare concilium, quod in eversionem fidei fuisse constat agitatum: quodque vestra clementia amore veritatis catholicis adfutura aliud statuendo cassabit, gloriosissime imperator. Unde per ipsum Dominum nostrum Jesum Christum, qui regni vestri auctor et rector, obtestor et obsecro clementiam vestram ut in praesenti synodo fidem quam beati Patres nostri ab apostolis sibi traditam praedicarunt non patiamini quasi dubiam retractari; et quae olim majorum sunt auctoritate damnata redivivis non permittatis conatibus excitari: illudque potius jubeatis ut antiquae Nicaenae synodi constituta, remota haereticorum interpretatione, permaneant. Nec me quoque, ut voluit vestra clementia, ab illo credatis abesse concilio, 73 cum in his fratribus quos direxi, id est Paschasino 155 et Lucentio episcopis, Bonifacio et Basilio presbyteris, sed et fratre meo Juliano, quem eorum volui esse participem, etiam mea sit aestimanda praesentia, quos, auxiliante Christo, ita acturos esse confido, ut ea quae Domino nostro placeant decernantur, accedente pietatis vestrae studio, quod et paci prosit et religionis custodiae ac veritatis. Datum VI Kalendas Julias, Adelphio viro clarissimo consule, aera 156 qua supra.
 
 ### LIV EPISTOLA LEONIS AD SYNODUM CHALCEDONENSEM. In qua hortatur per legatos suos Dei sacerdotes ut secundum Scripturas sacras cuncta disponerent.
 
 
-[0720B] {#pl.84.0720b}
+[720B] {#pl.84.720b}
 LIV EPISTOLA LEONIS AD SYNODUM CHALCEDONENSEM. In qua hortatur per legatos suos Dei sacerdotes ut secundum Scripturas sacras cuncta disponerent.
 
 
-[0719] {#pl.84.0719}
+[719] {#pl.84.719}
 Leo episcopus sanctae synodo apud Chalcedonem constitutae.
 
 
-[0719C] {#pl.84.0719c}
+[719C] {#pl.84.719c}
 Optaveram quidem, dilectissimi, pro nostri charitate collegii omnes Domini sacerdotes in una catholicae fidei devotione persistere, nec quemquam gratia aut formidine potestatum saecularium depravari, aut a via veritatis abscedere. Sed quia multa saepe quae poenitudinem possint generare proveniunt, et superat culpas delinquentium misericordia Dei, atque ideo suspenditur ultio ut possit locum habere correctio, amplectendum est clementissimi principis plenum religione consilium, quo sanctam fraternitatem vestram ad destruendas insidias diaboli, et ad reformandam ecclesiasticam pacem voluit convenire, beatissimi Petri apostoli jure atque honore servato, adeo ut nos quoque suis ad hoc litteris invitaret, ut venerabili synodo nostram praesentiam praeberemus; quod quidem nec necessitas temporis, nec ulla poterat consuetudo permittere. Tamen in his fratribus, hoc est Paschasino 157 et Lucentio episcopis, Bonifacio et Basilio presbyteris, qui ab apostolica sede directi sunt, me synodo vestra fraternitas aestimet praesidere, non sejunctam a vobis praesentiam meam. Qui nunc in vicariis meis adsum, et jam dudum in fidei catholicae praedicatione non desum, ut qui non potestis ignorare quid ex antiqua traditione credamus, non potestis dubitare quid cupiam. Unde, fratres charissimi, rejecta penitus audacia disputandi contra fidem divinitus inspiratam vana errantium infidelitas conquiescat, nec liceat defendi quod non licet credi; cum secundum evangelicas auctoritates, secundum propheticas voces apostolicamque doctrinam, plenissime et lucidissime per litteras quas ad beatae memoriae Flavianum episcopum misimus fuerit declaratum quae sit de sacramento incarnationis Domini nostri Jesu Christi pia et sincera confessio. Quia vero non ignoramus per pravas aemulationes multarum Ecclesiarum statum fuisse turbatum plurimosque episcopos quia haeresim non reciperent sedibus suis pulsos et in exsilia deportatos, atque in locum superstitum alios substitutos, his primitus vulneribus adhibeatur medicina justitiae, nec quisquam ita careat propriis, ut alter utatur alienis, cum, si (ut cupimus) errorem omnes relinquunt, nemini quidem perire honor debeat, sed illis qui 74 pro fide laboraverunt, cum omni privilegio suo oporteat jus proprium reformari. Prioris autem Ephesinae synodi, cui sanctae memoriae episcopus Cyrillus tunc praesedit, contra Nestorium specialiter statuta permaneant, ne tunc damnata impietas ideo sibi in aliquo blandiatur, quia Eutyches justa exsecratione percellitur. Puritas enim fidei atque doctrinae, quam eodem quo sancti Patres nostri spiritu praedicamus, et Nestorianam et Eutichianam cum suis auctoribus condemnat pariter et persequitur pravitatem. Datum VI Kalendas Julias, Adelphio viro clarissimo consule.
 
 ### LV EPISTOLA EJUSDEM LEONIS AD MARTIANUM AUGUSTUM. In qua de ejus gratulatur fide, quae in Chalcedonensi concilio gesta est de Anatolio Constantinopolitano episcopo qui in eodem concilio Alexandrinam et Antiochenam Ecclesias contra constituta Nicaena per ambitum sibimet voluit subjugare.
 
 
-[0722A] {#pl.84.0722a}
+[722A] {#pl.84.722a}
 LV EPISTOLA EJUSDEM LEONIS AD MARTIANUM AUGUSTUM. In qua de ejus gratulatur fide, quae in Chalcedonensi concilio gesta est de Anatolio Constantinopolitano episcopo qui in eodem concilio Alexandrinam et Antiochenam Ecclesias contra constituta Nicaena per ambitum sibimet voluit subjugare.
 
 
-[0721] {#pl.84.0721}
+[721] {#pl.84.721}
 Leo episcopus Martiano Augusto.
 
 
-[0721A] {#pl.84.0721a}
+[721A] {#pl.84.721a}
 Magno munere misericordiae Dei totius Ecclesiae catholicae multiplicata sunt gaudia, cum sancto et glorioso clementiae vestrae studio perniciosissimus error exstinctus est, ut labor noster citius ad desideratum perveniret effectum, quem Deo serviens principatus et fide et potestate juvisset. Quia etsi in virtute Spiritus sancti inter quaslibet dissensiones per sedis apostolicae famulatum Evangelii erat defendenda libertas; manifestior tamen apparuit gratia Dei, quae praestitit mundo ut in victoria veritatis auctores tantum violatae fidei deperirent, et sua integritas Ecclesiae redderetur. Bellum igitur, quod pacis nostrae inimicus excitaverat, adeo feliciter dextera Domini pugnante confractum est, ut triumphante Christo omnium sacerdotum esset una victoria, et, coruscante lumine veritatis, solae erroris tenebrae cum suis assertoribus pellerentur. Nam sicut in ipsa Domini resurrectione credenda ad corroboranda initia fidei multum securitatis accessit, quod quidam apostoli de corporea Domini Jesu Christi veritate dubitarunt, et visu atque contactu fixuras clavorum et vulnus lanceae perscrutando ambiguitatem cunctis, dum ambigunt, abstulerunt; ita nunc quoque, dum aliquorum infidelitas confutatur, omnium haesitantium corda firmata sunt, et profecit universis ad illuminationem quod quibusdam intulit caecitatem. In quo opere digne et juste exsultat vestra clementia, quae fideliter proprieque prospexit, ut Orientalibus Ecclesiis diabolicae insidiae non nocerent, sed ad propitiandum Deum efficaciora ubique offerrentur holocausta, quando per mediatorem Dei et hominum hominem Christum Jesum eadem confessio plebium, eadem sacerdotum, eadem esset et regum, gloriosissime fili et clementissime Auguste.
 
 
-[0721D] {#pl.84.0721d}
+[721D] {#pl.84.721d}
 His autem propter quae cuncta facta est congregatio sacerdotum bono et optabili 75 fine compositis, miror et doleo quod pacem universalis Ecclesiae divinitus reformatam ambitionis rursus spiritus inquietet. Quamvis enim necessarie sibi frater meus Anatolius consuluisse videatur, ut ordinatorum suorum errorem deserens in assensum [ Bibl. Reg., sensum] catholicae fidei salubri correctione transiret; custodire tamen debuit, ut quod vestro beneficio noscitur consecutus nullius cupiditatis pravitate turbaret. Nos enim vestrae fidei et interventionis habentes intuitum, cum secundum suae consecrationis auctores ejus initia titubarent, benigniores circa ipsum quam justiores esse voluimus, quo perturbationes omnes quae operante diabolo fuerant excitatae adhibitis remediis leniremus, quae illum modestum magis quam immoderatum facere debuerunt. Qui, etiamsi praecipuis meritis optimoque judicio legitime fuisset ac solemniter ordinatus, contra reverentiam tamen canonum paternorum, contra statuta Spiritus sancti, contra antiquitatis exempla nullis posset suffragiis adjuvari. Apud Christianum et vere religiosum, vereque orthodoxum principem loquor: multum Anatolius episcopus proprio detrahit merito, si illicito crescere optat augmento. Habeat, sicut optamus, Constantinopolitana civitas gloriam suam, et protegente Dei dextera, diuturno clementiae vestrae fruatur imperio. Alia tamen ratio est rerum saecularium, alia divinarum; nec praeter illam petram quam Dominus in fundamento posuit stabilis erit ulla constructio. Propria perdit qui indebita concupiscit. Satis sit praedicto, quod vestrae pietatis auxilio, et mei favoris assensu episcopatum tantae urbis obtinuit. Non dedignetur regiam civitatem, quam apostolicam facere non potest sedem, nec ullo modo speret quod per aliorum offensiones possit augeri. Privilegia enim Ecclesiarum sanctorum Patrum canonibus instituta, et venerabilis Nicaenae synodi fixa decretis, nulla possunt improbitate convelli, nulla novitate mutari. In quo opere, auxiliante Christo, fideliter exsequendo necesse est me perseverantem exhibere famulatum, quoniam dispensatio mihi credita est, et ad meum tendit reatum, si paternarum regulae sanctionum, quae in synodo Nicaena ad totius Ecclesiae regimen Spiritu Dei instruente sunt conditae, me quod absit, connivente violentur, et major sit apud me unius fratris voluntas quam universae domus Domini communis utilitas. Et ideo sciens gloriosam clementiam vestram ecclesiasticae studere concordiae, et his quae pacificae congruunt unitati piissimum praestare consensum, precor et sedula suggestione vos obsecro ut ausus improbos unitati Christianae pacique contrarios ab omni pietatis vestrae abdicetis assensu, et fratris mei Anatolii nocituram ipsi, si perstiterit, cupiditatem salubriter comprimatis: ne ea quae vestrae gloriae atque temporibus inimica sunt, cupiens, major suis velit esse prioribus, liberumque illi sit, quantis potuerit splendere virtutibus, quarum non aliter particeps erit, nisi charitate magis voluerit ornari quam ambitione distendi. Hanc autem improbi desiderii conceptionem, nunquam quidem debuit intra cordis sui recipere secretum; sed cum illi fratres et coepiscopi mei, qui vice mea aderant, obviarent, ab illicito appetitu ex eorum saltem contradictione cessasset. Nam et vestrae pietatis apices, et ipsius scripta declarant legatos sedis apostolicae, sicut oportuit, contradictione justissima restitisse, ut inexcusabilior esset praesumptio quae se nec increpata cohiberet. Unde convenit fidei vestrae vel gloriae, ut sicut haeresis Deo per vos agente destructa est, ita etiam omnis ambitus retundatur. Agite quod et Christianae est probitatis et regiae, ut praedictus episcopus pareat Patribus, consulat paci, neque sibi aestimet licuisse quod Antiochenae Ecclesiae sine ullo exemplo contra statuta canonum episcopum ordinare praesumpsit, quod nos amore reparandae fidei et pacis studio retractare cessavimus. Abstineat ergo ab ecclesiasticarum injuria regularum, et illicitos declinet excessus, ne se ab universali Ecclesia, dum inimica pace tentat, abscindat. Quem opto magis irreprehensibiliter agentem diligere quam in hac praesumptione, quae illum ab omnibus separare poterit, perdurare. Frater autem et coepiscopus meus Lucianus, qui cum filio meo Basilio diacono clementiae vestrae ad me scripta portavit, omni devotione partes susceptae legationis implevit, qui non est aestimandus negotio defuisse, quem potius causa deseruit. Datum XI Kalendas Julias 158 Herculano viro clarissimo consule, aera CCCCXC.
 
 ### LVI EPISTOLA LEONIS AD ANATOLIUM CONSTANTINOPOLITANUM EPISCOPUM. In qua imprimis eumdem episcopum de fide in Chalcedonensi concilio laudat: deinde arguit illum quod contra Nicaenam synodum Alexandrinam atque Antiochenam ecclesias sibi subdere voluisset.
 
 
-[0724B] {#pl.84.0724b}
+[724B] {#pl.84.724b}
 LVI EPISTOLA LEONIS AD ANATOLIUM CONSTANTINOPOLITANUM EPISCOPUM. In qua imprimis eumdem episcopum de fide in Chalcedonensi concilio laudat: deinde arguit illum quod contra Nicaenam synodum Alexandrinam atque Antiochenam ecclesias sibi subdere voluisset.
 
 
-[0723] {#pl.84.0723}
+[723] {#pl.84.723}
 159 Leo episcopus Anatolio episcopo.
 
 
-[0723B] {#pl.84.0723b}
+[723B] {#pl.84.723b}
 76 Manifestato, sicut optavimus, per gratiam Dei lumine evangelicae veritatis et ab universali Ecclesia perniciosissimi erroris nocte depulsa ineffabiliter gaudeamus in Domino, quod creditae nobis dispensationis labor ad desideratum pervenit effectum, sicut etiam epistolae tuae textus eloquitur, ut secundum apostolicam doctrinam id ipsum dicamus omnes, et non sint in nobis schismata; simus autem perfecti in eodem sensu, et in eadem sententia. In cujus operis devotione gratulamur dilectionem tuam esse consortem, ut et corrigendis tua prodesset industria, et ab omni te deviantium participatione purgares. Decessore enim tuo beatae memoriae Flaviano propter defensionem catholicae veritatis ejecto, non immerito credebatur quod ordinatores tui contra sanctorum canonum constituta viderentur sui similem consecrasse. Sed adfuit misericordia Dei in hoc te dirigens atque confirmans, ut malis principiis bene utereris, et non te judicio hominum, sed Dei profectum benignitate monstrares: quod vere ita accipiendum est si hanc divini muneris gratiam alia offensione non perdas. Virum enim catholicum et praecipue Domini sacerdotem sicut nullo errore implicari, ita nulla oportet cupiditate violari. Dicente quippe Scriptura sancta: Post concupiscentias tuas ne eas, et a voluntate tua avertere, multis mundi hujus illecebris, multis vanitatibus resistendum est, ut verae continentiae obtineatur integritas; cujus prima est labes superbia, initium transgressionis et origo peccati. Quoniam mens potentiae avida nec abstinere novit vetitis, nec gaudere concessis, dum inordinato pravoque processu impunitarum transgressionum augentur excessus, et crebrescunt culpae, quae toleratae sunt studio reparandae fidei et amore concordiae. Post illa itaque ordinationis tuae non inculpata principia, post consecrationem Antiocheni episcopi, quam tibimet contra canonicam regulam vindicasti, doleo etiam in hoc dilectionem tuam esse prolapsam, ut sacratissimas Nicaenorum canonum constitutiones conareris infringere, tanquam opportune se tibi hoc tempus obtulerit, quo secundi honoris privilegium sedes Alexandrina perdiderit, et Antiochena Ecclesia proprietatem tertiae dignitatis amiserit, ut his locis juri tuo subditis omnes metropolitani episcopi proprio honore priventur. Quibus inauditis et nunquam ante tentatis ita praeveniris excessibus, ut sanctam synodum ad exstinguendam solum haeresim, et ad confirmationem fidei catholicae studio Christianissimi principis congregatam in occasionem ambitus trahas, et ut conniventiam suam tibi dedat impellas; tanquam refutari nequeat quod illicite voluerit 161 multitudo, et illa Nicaenorum canonum per sanctum vere Spiritum ordinata conditio in aliqua unquam sit parte resolubilis. Nulla sibimet de multiplicatione congregationis synodalia concilia blandiantur, neque trecentis illis et decem et 162 octo copiosior numerus sacerdotum vel comparare se audeat vel praeferre, cum tanto divinitus privilegio Nicaena sit synodus consecrata, ut sive per pauciores, sive per plures ecclesiastica judicia celebrentur, omni penitus auctoritate sit vacuum quidquid ab illorum fuerit constitutione diversum. Nimis ergo haec improba, nimis prava sunt, quae sacratissimis canonibus inveniuntur esse contraria. In 77 totius Ecclesiae perturbationem superba haec tendit elatio, quae ita abuti voluit concilio synodali, ut fratres in fidei tantummodo negotio convocatos et definitione ejus causae quae erat curanda perfunctos ad consentiendum sibi aut depravando traduceret, aut terrendo compelleret. Inde enim fratres nostri ab apostolica sede directi, qui vice mea synodo praesidebant, probabiliter atque constanter illicitis ausibus obstiterunt, aperte reclamantes, ne contra instituta Nicaena praesumptio reprobae novitatis assurgeret. Nec potest de eorum contradictione dubitari, de quibus in epistola tua etiam ipse conquereris, quod conatibus tuis voluerint obviare, in quo quidem multos mihi haec scribendo commendas. Sed temetipsum quod eis parere nolueris, dum illicita moliris, accusas, superflue non concedenda appetens, et insalubriter contraria concupiscens, quae nullum unquam poterunt nostrum obtinere consensum. Absit enim a conscientia mea, ut tam prava cupiditas meis studiis adjuvetur, ac non potius et meo et omnium qui non alta sapiunt sed humilibus consentiunt opere subruatur.
 
 
-[0725B] {#pl.84.0725b}
+[725B] {#pl.84.725b}
 Sancti illi et venerabiles Patres, qui in urbe Nicaena, sacrilego Ario cum sua impietate damnato, mansuras usque in finem mundi leges ecclesiasticorum canonum condiderunt, et apud nos et in toto orbe terrarum in suis constitutionibus vivunt, et si quid usquam aliter quam illi statuere praesumitur, sine cunctatione cassatur: ut quae ad perpetuam utilitatem generaliter instituta sunt, nulla commutatione varientur, nec ad privatum trahantur commodum quae ad bonum sunt commune praefixa; et manentibus terminis quos constituerunt Patres nemo in jus tendat alienum 163 , sed intra fines proprios atque legitimos, prout quis valuerit, in latitudine se charitatis exerceat, cujus satis uberes fructus Constantinopolitanus potest antistes acquirere, si magis humilitatis virtute nitatur, quam si spiritu ambitionis infletur. Noli, frater, altum sapere, sed time, et Christianorum principum piissimas aures improbis petitionibus inquietare desiste, quibus certum habeo modestia te magis quam elatione placiturum. Pervasioni enim tuae in nullo penitus suffragatur quorumdam episcoporum ante sexaginta, ut jactas, annos facta conscriptio, nunquamque a praedecessoribus tuis ad apostolicae sedis transmissa notitiam, cui ab initio sui caducae dudumque collapsae sera nunc et inutilia subjicere fomenta voluisti, eliciendo a fratribus speciem consensionis, quam tibi in suam injuriam verecundia fatigata praeberet. Memento quid Dominus ei qui unum de pusillis scandalizaverit comminetur, et sapienter intellige quale sit Dei judicium subiturus, qui tot Ecclesiis, tot sacerdotibus scandalum inferre non metuit. Fateor enim ita me dilectione universae fraternitatis obstringi, ut nemini prorsus in his, quae contra se poscit, assentiar; possisque evidenter agnoscere me dilectioni tuae benevolo animo contraire, ut saniore consilio ab universalis te Ecclesiae perturbatione contineas. Non convellantur provincialium jura primatum, nec privilegiis antiquitus institutis metropolitani fraudentur antistites. Nihil Alexandrinae sedi ejus quam per sanctum Marcum evangelistam beati Petri discipulum meruit pereat dignitatis, nec, Dioscoro impietatis suae pertinacia corruente, splendor tantae Ecclesiae tenebris obscuretur alienis. Antiochena quoque Ecclesia, in qua primum praedicante beato apostolo Petro Christianum nomen exortum est, in paternae constitutionis ordine perseveret, et in gradu tertio collocata nunquam se fiat inferior. Aliud enim sunt sedes, aliud praesidentes, et magnus unicuique honor est integritas sua; quae cum in quibuslibet locis propria ornamenta non perdat, quanto magis in Constantinopolitanae urbis magnificentia potest esse gloriosa, si per observantiam tuam, et defensionem paterni canones, et exemplum probitatis multi habeant sacerdotes? Haec tibi scribens, frater, in Domino hortor ac moneo ut, deposito ambitionis desiderio, spiritu potius ferveas charitatis, ejusque virtutibus secundum doctrinam apostolicam proficienter orneris. Est enim patiens et benigna, et non aemulatur, non agit perperam, non inflatur, non est ambitiosa, non quaerit quae sua sunt. Unde si charitas non quaerit propria, quantum peccat qui concupiscit aliena? A quibus volo ut te prorsus abstineas, memorque sis sententiae quae dicit: Tene quod tenes ne alius accipiat 164 coronam tuam. Nam si inconcessa quaesieris, ipse te tuo opere atque judicio universalis Ecclesiae pace privabis. Frater autem, et coepiscopus meus 165 Lucianus, et filius noster Basilius diaconus, quantum in ipsis fuit, studiose his quae eis injunxeras adfuerunt; sed actioni eorum justitia 166 negavit effectum. Datum XI Kalendas Junias, Herculano viro clarissimo consule.
 
 ### LVII EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. In qua gratias ei agit quod per Chalcedonense concilium pax Ecclesiae catholicae reddita sit.
 
 
-[0726D] {#pl.84.0726d}
+[726D] {#pl.84.726d}
 LVII EPISTOLA LEONIS AD MARTIANUM AUGUSTUM. In qua gratias ei agit quod per Chalcedonense concilium pax Ecclesiae catholicae reddita sit.
 
 
-[0725] {#pl.84.0725}
+[725] {#pl.84.725}
 Leo episcopus Martiano Augusto.
 
 
-[0725D] {#pl.84.0725d}
+[725D] {#pl.84.725d}
 78 Multa mihi in omnibus clementiae vestrae litteris causa gaudendi 167 est, dum ex magna divinae providentiae misericordia praestitum humanis rebus experior, quod ecclesiasticam pacem, quae non nisi unitate praedicationis evangelicae custoditur, piissimo studio juvare dignamini, ut fidei vestrae gloria non solum utilitate reipublicae, sed etiam religionis profectibus augeatur, gloriosissime Auguste. Unde 168 ineffabiliter Deo gratias ago, qui eo tempore quo oboritura haereticorum scandala praesciebat, vos in imperii fastigio collocavit, in quibus ad totius mundi salutem et regia potentia et sacerdotalis vigeret industria. Nam cum vestro praecipue opere sit perfectum 169 ut per synodale concilium, damnatis impii dogmatis defensoribus, omnes vires sacrilegus error amitteret, ad ejusdem devotionis pertinet palmam, si malum, quod in suis ducibus oppressum est, etiam in quibuscunque reliquiis deleatur. Quod facilius clementia vestra arbitratur implendum, si per universas Ecclesias definitiones sanctae synodi Chalcedonensis apostolicae sedi placuisse doceantur. De quo quidem ratio non fuit ambigendi, cum ei fidei omnium subscribendo consensus accesserit, quae ad me secundum formam apostolicae doctrinae ac paternae traditionis emissa est, et per fratrem meum Lucianum episcopum talia ad gloriam vestram, et ad Constantinopolitanum antistitem scripta direxerim, quae evidenter ostenderent me ea quae de fide catholica in praedicta synodo definita fuerant approbare. Sed quia in eisdem litteris ea quae per occasionem synodi male sunt attentata reprehenderam, maluit praedictus antistes meam gratulationem tacere quam suum ambitum publicare. Mihi autem multum fiduciae Deo per vos operante collatum est, quod probasse vos observantiam meam de custodia canonum paternorum pietatis vestrae affatibus indicastis: et merito geminatur gaudium meum, cum vobis religiosissime placere cognosco, ut et fides Nicaena suam teneat firmitatem, et privilegia Ecclesiarum illibata permaneant. Quamvis autem de praeclaro fidei vestrae opere nihil vestra pietas indicarit, mihi tamen per veneratorem una mecum specialiter vestrum, fratrem meum, Julianum episcopum innotuisse significo, quam pio dignati fueritis responso imperitorum monachorum animos cohibere pariter et docere, ut si illos non penitus deseruit divina miseratio, sentiant se et didicisse quod credant, et agnovisse quod timeant. Quia vero omnibus modis obediendum est pietati vestrae religiosissimaeque voluntati, constitutionibus synodalibus, quae mihi de confirmatione fidei catholicae et de haereticorum damnatione placuerunt, libens adjeci sententiam meam; quae ut in notitiam omnium sacerdotum Ecclesiarumque perveniat, vestrae clementiae praeceptio ordinare dignabitur. Adfuturam credo et spero gratiam Dei, quae tam sanctam tanti principis curam plenissimum desiderii sui fructum faciat obtinere, ut omnibus dissentiendi occasionibus amputatis apostolicae ubique doctrinae pax regnet et veritas. Fratri autem meo Juliano episcopo noverit vestra clementia hoc me proprie delegasse, ut quidquid illic ad custodiam fidei pertinere 79 probaverit, meo nomine vestrae fiducialiter suggerat pietati, quoniam certus sum vos ad haec omnia emendanda vel defendenda, Deo auxiliante, sufficere. Datum XII Kalendas Aprilis, Apilio 170 viro clarissimo consule, aera CCCCXI.
 
 ### LVIII EPISTOLA EJUSDEM LEONIS AD MARTIANUM AUGUSTUM. De Proterio Alexandrino episcopo ut priorum suorum decreta conservet, et imperatorem rogat ut epistolam ad Flavianum Constantinopolitanum episcopum missam in Graecum sermonem translatam Alexandrinae Ecclesiae destinaret.
 
 
-[0728C] {#pl.84.0728c}
+[728C] {#pl.84.728c}
 LVIII EPISTOLA EJUSDEM LEONIS AD MARTIANUM AUGUSTUM. De Proterio Alexandrino episcopo ut priorum suorum decreta conservet, et imperatorem rogat ut epistolam ad Flavianum Constantinopolitanum episcopum missam in Graecum sermonem translatam Alexandrinae Ecclesiae destinaret.
 
 
-[0727] {#pl.84.0727}
+[727] {#pl.84.727}
 Leo episcopus Martiano Augusto.
 
 
-[0727D] {#pl.84.0727d}
+[727D] {#pl.84.727d}
 Puritatem fidei Christianae qua clementia vestra praefulget, etiam his litteris quas frater et coepiscopus meus Nestorius detulit, demonstrastis, justissimum fratri meo Proterio Alexandrinae urbis antistiti impendentes favorem, quo mihi per omnia esset acceptior. Nam cui vestra pietas testimonium perhibere dignatur, indubitanter esset probandus, etiam si taceret. Sed accedit ad gratiam, quod proprio quoque sermone cognoscitur, et quam sincerus sit catholici dogmatis praedicator ipsius professione clarescit. Unde plenissimo affectu dilectionem orthodoxi fratris amplector et Deo gratias ago quod, amoto eo qui Evangelio Christi voluit contraire et a sanctorum Patrum intelligentia dissidere, talem prospexit Alexandrinae Ecclesiae sacerdotem qui praecedentibus rectoribus et fide concordaret et vita. Nam cum amplecti se epistolam meam quam ad beatae memoriae Flavianum contra Eutychetem impium misi toto corde profitetur, quid aliud quam apostolorum se ostendit esse discipulum, quoniam doctrina veritatis in lumine suo permanet, et non potest esse diversum quod unum est atque divinum? Rescripsi itaque praedicto fratri quod debui, atque ut in sancto studio perseveret admonui; qui sine dubio constantior erit si etiam clementiae vestrae cohortationibus adjuvetur. Nec in aliquo eum terreat quorumdam imperita dissensio, quos paucorum haereticorum instigationibus ignorantia facit obnoxios. Quod ergo sua negligentia assequi nequeunt opportune eorum insinuetur auditui. Et ne memoratus nova inferre et propria videatur astruere, venerabilium Patrum qui eidem Ecclesiae praefuerunt scripta relegantur, et quid beatus Athanasius, quid Theophilus, quid Cyrillus, quid etiam alii Orientales magistri de incarnatione Domini senserint, cognoscant 171 . Nec 80 repullulantibus decipiantur erroribus, qui olim evangelici sermonis sunt virtute prostrati: quoniam omnes fere haereses quae diversis temporibus exstiterunt, dum sacramentum corporeae nativitatis, et passionis 172 , ac resurrectionis Christi non intelligunt, ab Evangelio deviarunt. Et possemus minus laborare in haereticis repellendis, si rudes animos ea non turbarent mendacia quae peremit antiquitas. Sed nunc, ut dixi, hic docendi optimus modus est, ut paternorum sensuum lineae Alexandrinae plebis et clericorum auribus innotescant, ac si qui sunt qui nostra scripta despiciant, illi saltem qui nobiscum apostolicis sensibus congruunt acquiescant. In quo opere multum consacerdotis mei devotione gaudebo, et semper ipsius unanimitate laetabor, quia fraterna pax non nisi in una fidei confessione servatur.
 
 
-[0729B] {#pl.84.0729b}
+[729B] {#pl.84.729b}
 Quia vero quorumdam haereticorum versuta nequitia ad conturbandam nostrorum simplicitatem epistolam meam, quam 173 beatae memoriae Flaviano dedi, falsasse perhibetur, ut commutatis quibusdam verbis vel syllabis receptorem 174 me Nestoriani erroris assererent; obsecro venerabilem clementiam vestram, ut eamdem epistolam per fratrem meum Julianum episcopum, vel eos quos idoneos ad hoc opus pietas vestra elegerit 175 in Graecum sermonem jubeatis integre diligenterque translatam per idoneum perlatorem sub vestri signaculi impressione deferri, tradendam judicibus Alexandrinis, qui eam clero et plebi ipsius civitatis cum praedictorum episcoporum praedicationibus, quibus et mea scripta consentiunt, faciant recitari, ut agnoscant se fallacium hominum fraude ulterius decipi non debere, et probentur apostolicae sedis sinceri esse discipuli, apud quam nec Eutyches, nec Nestorius, ullum obtinent locum, quia sicut alios haereticos ita et istos universalis Ecclesia damnavit. Datum VI Idus Martias, Aetio et Studio 176 viris clarissimis consulibus, aera CCCCLXII.
 
 ### LIX EPISTOLA EJUSDEM LEONIS AD MARTIANUM AUGUSTUM In qua scribit ei de exsilio Eutychetis, ut ad secretiora loca eum transferret, quia ubi positus erat adhuc prava docebat.
 
 
-[0730B] {#pl.84.0730b}
+[730B] {#pl.84.730b}
 LIX EPISTOLA EJUSDEM LEONIS AD MARTIANUM AUGUSTUM In qua scribit ei de exsilio Eutychetis, ut ad secretiora loca eum transferret, quia ubi positus erat adhuc prava docebat.
 
 
-[0729] {#pl.84.0729}
+[729] {#pl.84.729}
 Leo episcopus Martiano Augusto.
 
 
-[0729C] {#pl.84.0729c}
+[729C] {#pl.84.729c}
 Quod saepissime multa jam experimenta docuerunt, sanctae pietatis vestrae studium circa religionem Christianam gloriosis perseverat et crescit augmentis, et haec fides vestrae clementiae non solum me, sed et omnes Domini sacerdotes consolatur et roborat, dum in Christianissimo principe sacerdotalem experimur affectum. Quem si Orientalium partium sacerdotes studeant imitari, nihil scandalorum neque pax, neque fides Christiana patietur. Unde cum Constantinopolitanus antistes ad omnem pietatis profectum praesenti clementiae vestrae doceatur exemplo, si fideliter vestris acquiescat hortatibus, 81 habet in me sincerum 177 gratiae animum tantum ut quod verbis spondet corde perficiat. Si vero quae Deo et pietati vestrae displicent, pertinaci intentione delegerit, salva mansuetudinis vestrae reverentia, utar cum omnibus, et pro omnibus, vobis quoque adnitentibus, adversum superbientem liberiore constantia, quem, quod saepe dicendum est, mallem pro sanctis actibus fraterna charitate compleri, gloriosissime imperator. Quia vero suggestiones meas pro tranquillitate catholicae fidei libenter accipitis, significatum mihi fratris et coepiscopi mei Juliani sermone cognoscite, Eutychetem impium pro suis quidem meritis exsulare; sed in ipso suae damnationis loco multa adversus integritatem catholicam blasphemiarum desperatius venena profundere, et quod in illo totus mundus horruit atque damnavit, impudentia majori, ut innocentes decipere possit, evomere. Plenum itaque rationis existimo, ut vestra clementia ad longinquiora eum jubeat et secretiora transferri. Monasterio vero ejus Constantinopoli constituto, in quo habitatores ipsius monachi evangelica apostolicaque doctrina crebrius sunt et plenius roborandi, salubriter, ut arbitror, fiet, si is, qui ipsi monasterio praepositus esse dicitur, a societate veneratoris vestri Juliani episcopi, quem in speculis propter fidem illic esse constitui, non recedat; cujus assidua visitatione profectus servorum Dei illic habitantium possit augeri. Petitionem autem de festivitate paschali gaudeo ita a pietate vestra susceptam ut confestim agentem in rebus Alexandriam mitteretis de errore removendo, quem sanctae memoriae Theophili constitutio videtur inferre. De qua re, sicut scribere dignamini, quidquid ad pietatis vestrae notitiam perlatum fuerit, jubete me nosse, ut de observantia, quam non licet esse diversam, quid potissimum sit tenendum Ecclesia universalis agnoscat. Precor autem, quod vestrae novi clementiae convenire, ut eos maxime tueamini contra omnes insidias quos mihi et vestrae mansuetudini propter amorem fidei placere cognoscitis, ut eos Constantinopolitanus episcopus laedendi non habeat facultatem. Datum XVII Kalendas Maias, Aetio et Studio 178 viris clarissimis consulibus, aera qua supra.
 
 ### LX EPISTOLA EJUSDEM LEONIS AD LEONEM AUGUSTUM. De blasphemiis Nestorii et Eutychetis, eorumque digno anathemate.
 
 
-[0732A] {#pl.84.0732a}
+[732A] {#pl.84.732a}
 LX EPISTOLA EJUSDEM LEONIS AD LEONEM AUGUSTUM. De blasphemiis Nestorii et Eutychetis, eorumque digno anathemate.
 
 
-[0731] {#pl.84.0731}
+[731] {#pl.84.731}
 Leo episcopus Leoni Augusto.
 
 
-[0731A] {#pl.84.0731a}
+[731A] {#pl.84.731a}
 Promisisse me memini, venerabilis imperator, in causa fidei, de qua clementiam tuam novi pie esse sollicitam, pleniorem humilitatis meae dirigendum esse sermonem: quem nunc, auxiliante Domino, fideli occasione persolvo, ut sancto pietatis tuae studio utilis, quantum arbitror, deesse non possit instructio. Quamvis enim sciam clementiam tuam humanis institutionibus non egere, et sincerissimam de abundantia Spiritus sancti hausisse doctrinam, officii mei tamen est et patefacere quod intelligis et praedicare quod credis, ut ignis ille, quem Dominus veniens misit in terram, motu crebrae meditationis agitatus sic concalescat ut ferveat, et sic inflammetur ut luceat. Magnas enim caligines Eutychiana haeresis Orientis partibus inferre molita est, et ab illa luce quae, sicut evangelium loquitur, lucet in tenebris et tenebrae eam non comprehenderunt, imperitorum 82 oculos tentavit avertere: cumque ipse in suam reciderit caecitatem, nunc in discipulis recrudescit quod in auctore defecit. Non longo namque temporis intervallo catholica fides, quae est singularis et vera, cui nihil addi nihilque minui potest, a duobus est hostibus oppetita, quorum prior Nestorius, Eutyches secundus emersit: qui Ecclesiae Dei duas haereses sibimet contrarias inferre voluerunt, ut uterque a praedicatoribus veritatis merito damnaretur, quia insanum nimis et sacrilegum fuit quod varia falsitate ambo senserunt.
 
 
-[0731C] {#pl.84.0731c}
+[731C] {#pl.84.731c}
 Anathematizetur ergo Nestorius, qui beatam virginem Mariam non Dei sed hominis tantummodo credidit genitricem, ut aliam personam carnis, aliam faceret deitatis; nec unum Christum in Verbo Dei et carne sentiret, sed separatim atque sejunctim alterum Filium Dei, alterum hominis praedicaret; cum manente illa incommutabili Verbi essentia, quae ei cum Patre et cum Spiritu sancto intemporalis atque coaeterna est, ita intra virginea viscera Verbum caro sit factum, ut per id quod ineffabile est sacramentum uno conceptu unoque partu secundum veritatem utriusque naturae eadem virgo et ancilla Domini esset et mater. Quod etiam Elisabeth, sicut Lucas evangelista declarat, intellexit, et dixit: Unde hoc mihi, ut veniat mater Domini mei ad me? Eutyches quoque eodem percellatur anathemate, qui per impios veterum haereticorum volutatus errores tertium Apollinaris dogma delegit, ut negata humanae carnis atque animae veritate totum Dominum nostrum Jesum Christum unius assereret esse naturae, tanquam Verbi deitas ipsa se in carnem animamque converteret, et concipi ac nasci, nutriri et crescere, crucifigi ac mori, sepeliri ac resurgere, et ascendere in coelum, et in Patris dextera, unde ad judicandos vivos et mortuos veniet, consedere, divinae tantum essentiae fuerit, quae nihil horum in se sine carnis recipit veritate: quoniam natura Unigeniti natura est Patris, natura est et Spiritus sancti, simulque impassibilis; simul est incommutabilis sempiternae Trinitatis indivisa unitas, et consubstantialis aequalitas. Unde si ab Apollinaris perversitate Eutychianus quisque desciscit, ne convincatur deitatem passibilem sentire atque mortalem, et tamen Verbi incarnati, id est, Verbi et carnis unam audet dicere 179 naturam, manifeste in Valentini et Manichaei transit insaniam, et mediatorem Dei et hominum hominem Jesum Christum simulatorie credit omnia egisse, nec humanum in ipso corpus sed phantasmaticam corporis speciem oculis apparuisse se cernentium. Quae impietatis mendacia quoniam olim fides catholica detestatur, et aliarum assertionum sacrilegia concordibus per totum mundum beatorum Patrum dudum sunt damnata sententiis, non dubium est eamdem 180 nos fidem praedicare atque defendere quam sancta synodus Nicaena confirmavit, dicens: Credimus in unum Deum, Patrem omnipotentem, visibilium et invisibilium factorem, et in unum Dominum nostrum Jesum Christum Filium Dei, natum de Patre, Unigenitum, hoc est, de substantia Patris, Deum de Deo, lumen de lumine, Deum verum de Deo vero, natum, non factum unius substantiae cum Patre, quod Graeci dicunt homousion: per quem omnia facta sunt sive quae in coelo, sive quae in terra: qui propter nos et propter nostram salutem descendit de coelo: et incarnatus est, et homo factus passus 181 est, et resurrexit tertia die: ascendit in coelos, venturus judicare vivos et mortuos: Et in Spiritum sanctum. In qua professione hoc evidentissime continetur, quod etiam nos de Domini incarnatione confitemur 182 et credimus, qui ad salutem humani generis reformandam veram carnem nostrae fragilitatis non de coelo secum detulit, sed in utero virginis matris assumpsit 183 .
 
 
-[0732D] {#pl.84.0732d}
+[732D] {#pl.84.732d}
 Quicunque ergo illi sunt ita obcaecati et a lumine veritatis alieni, ut Verbo Dei a tempore incarnationis humanae carnis denegent veritatem, ostendant in quo sibi Christianum nomen usurpent, et cum Evangelio veritatis qua ratione concordent, si beatae Virginis partu aut caro sine deitate, aut deitas est orta sine carne. Sicut enim negari non potest, evangelista dicente, quod Verbum caro factum est et habitavit in nobis, ita negari non potest, beato apostolo Paulo praedicante, quod Deus erat in Christo mundum reconcilians sibi. Quae autem reconciliatio esse posset qua humano generi repropitiaretur Deus, nisi omnium causam mediator Dei hominumque susciperet? Qua vero ratione veritatem mediatoris impleret, nisi qui in forma Dei aequalis est Patri in forma servi particeps esset et nostri, ut mortis vinculum unius praevaricatione contractum unius morte, qui solus morti nihil debuit, solveretur? Effusio enim pro injustis sanguinis Christi tam fuit dives ad pretium, ut si universitas captivorum in redemptorem suum crederet, nullum diaboli vincula retinerent, quoniam sicut Apostolus ait: Ubi abundavit peccatum, superabundavit gratia. Et cum sub peccati praejudicio 83 nati potestatem acceperint ad justitiam renascendi, validius factum est donum libertatis quam debitum servitutis. Quam itaque sibi in hujus sacramenti praesidio spem relinquunt, qui in Salvatore nostro negant humani corporis veritatem? Dicant quo sacrificio reconciliati, dicant quo sanguine sint redempti. Quis est, ut Apostolus ait, qui tradidit semetipsum pro nobis oblationem et hostiam Deo in odorem suavitatis? Aut quod unquam sacrificium sacratius fuit quam quod verus et aeternus Pontifex altari crucis per immolationem suae carnis imposuit? Quamvis enim multorum sanctorum in conspectu Domini pretiosa mors fuerit, nullius tamen insontis occisio redemptio fuit mundi. Acceperunt justi, non dederunt coronas, et de fortitudine fidelium exempla nata sunt patientiae, non dona justitiae. Singulares quippe in singulis mortes fuerunt, nec alterius quisquam debitum suo fine persolvit, cum inter filios hominum unus solus Dominus noster Jesus Christus, qui vere erat Agnus immaculatus, exstiterit, in quo omnes crucifixi, omnes mortui, omnes sepulti, omnes sunt etiam suscitati. De quibus ipse dicebat: Cum exaltatus fuero a terra, omnia traham ad me ipsum. Fides est enim vera justificans impios et creans justos, ad humanitatis suae tracta participem, in illo acquirit salutem in quo solo homo se invenit innocentem, liberum habens per gratiam Dei de ejus potentia gloriari, qui contra hostem humani generis in carnis nostrae humilitate congressus his victoriam suam tribuit in quorum corpore triumphavit. Licet ergo in uno Domino Jesu Christo vero Dei atque hominis Filio Verbi et carnis una persona sit, quae inseparabiliter atque indivise communes habeat actiones; intelligendae tamen sunt ipsorum operum qualitates, et sincerae fidei contemplatione discernendum est ad quae provehatur humilitas carnis, et ad quae inclinetur altitudo deitatis; quid sit quod caro sine Verbo non agit, et quid sit quod Verbum sine carne non efficit. Sine Verbi enim potentia nec conciperet Virgo nec pareret, et sine veritate carnis obvoluta pannis infantia non jaceret. Sine Verbi potentia non adorarent Magi puerum stella indice declaratum; et sine veritate carnis non juberetur transferri in Aegyptum puer et ab Herodis persecutione subduci. Sine Verbi potentia non diceret vox Patris missa de coelo: Hic est Filius meus dilectus in quo mihi bene complacui: ipsum audite: et sine veritate carnis non protestaretur Joannes: Ecce Agnus Dei, ecce qui tollit peccata mundi. Sine Verbi potentia non fieret redintegratio debilium, et vivificatio mortuorum; et sine veritate carnis nec cibus jejuno, nec somnus esset necessarius fatigato. Postremo sine Verbi potentia non se Dominus Patri profiteretur aequalem; et sine veritate carnis non idem diceret Patrem se esse majorem; cum catholica fides utrumque suscipiat, utrumque defendat, quae secundum confessionem beati apostoli Petri unum Christum Dei vivi Filium et hominem credit et Verbum. Quamvis itaque ab illo initio quod in utero virginis Verbum caro factum est, nihil unquam inter utramque formam divisionis exstiterit, et per omnia incrementa corporea unius personae fuerint totius temporis actiones; ea ipsa tamen quae inseparabiliter facta sunt nulla commixtione confundimus; sed quid cujus formae sit ex operum qualitate sentimus. Dicant ergo isti hypocritae, qui caecis mentibus lumen nolunt recipere veritatis, in qua forma crucis ligno Dominus majestatis Christus affixus sit? quid jacuerit in sepulcro, et revoluto monumenti lapide quae tertio die caro surrexerit, et in qua post resurrectionem suam non credentes quosdam discipulos arguebat, et haesitationem cunctantium confutabat, cum diceret: Palpate et videte quia spiritus carnem et ossa non habet, sicut me videtis habere? et apostolo Thomae: Infer manum tuam in latus meum, et vide manus meas et pedes, et noli esse incredulus sed fidelis? Qua utique manifestatione corporis sui jam haereticorum mendacia destruebat, ut universa Ecclesia, Christi imbuenda doctrinis, hoc non sibi dubitaret credendum quod apostoli susceperant praedicandum. Ac si in tanta luce veritatis tenebras suas haeretica obduratio non relinquit, ostendant unde sibi spem vitae polliceantur aeternae, ad quam nisi per mediatorem Dei et hominum hominem Jesum Christum non potest perveniri. Sicut enim ait beatus Petrus apostolus: Non est aliud nomen datum hominibus sub coelo in quo oporteat nos salvos fieri, nec est redemptio captivitatis humanae, nisi in sanguine ejus qui dedit semetipsum redemptionem pro omnibus, et qui, sicut praedicat beatus apostolus Paulus, cum in forma Dei esset non rapinam arbitratus est esse se aequalem Deo, sed semetipsum exinanivit formam servi accipiens in similitudinem hominum factus, et habitu inventus ut homo: humiliavit semetipsum factus obediens usque ad mortem, mortem autem crucis. Propter quod et Deus illum exaltavit, et donavit illi nomen quod est super omne nomen, ut in nomine Jesu omne genu flectatur coelestium, terrestrium, et infernorum, et omnis lingua confiteatur quia Dominus Jesus Christus in gloria est Dei Patris. Cum ergo unus sit Dominus Jesus Christus, et verae deitatis veraeque humanitatis in ipso una prorsus eademque persona sit, exaltationem tamen, qua illum, sicut Doctor gentium dicit, exaltavit Deus et donavit illi nomen; quod super omne nomen excellit; 84 ad eam intelligimus pertinere formam quae ditanda erat tantae glorificationis augmento.
 
 
-[0735A] {#pl.84.0735a}
+[735A] {#pl.84.735a}
 In forma quippe Dei aequalis erat Filius Patri, et inter genitorem atque unigenitum nulla erat in essentia discretio, nulla in majestate diversitas, nec per incarnationis mysterium aliquid decesserat Verbo quod ei Patris munere redderetur. Forma autem servi, per quam impassibilis deitas sacramentum magnae pietatis implevit, humana humilitas est quae in gloriam divinae potestatis evecta est in tanta unitate ab ipso conceptu Virginis deitate et humanitate conserta, ut nec sine homine divina, nec sine Deo agerentur humana. Propter quod sicut Dominus majestatis dicitur crucifixus, ita qui ex sempiternitate aequalis est Deo dicitur exaltatus, quia inseparabiliter, manente unitate personae, unus atque idem est et totus hominis filius propter carnem, et totus Dei Filius propter unam cum Patre deitatem. Quidquid enim in tempore accepit Christus, secundum hominem accepit, cui quae non habuit conferrentur. Nam secundum potentiam deitatis indifferenter omnia quae habet Pater etiam Filius habet, et quae in forma servi a Patre accepit, eadem in forma Dei etiam ipse donavit. Secundum formam enim Dei ipse et Pater unum sunt; secundum formam autem servi non venit facere voluntatem suam, sed voluntatem ejus qui misit cum. Secundum formam Dei, sicut Pater habet vitam in semetipso; sic dedit et Filio habere vitam in semetipso. Secundum formam servi tristis est anima ejus usque ad mortem. Secundum formam Dei mortuis vitam noscitur contulisse; et idem ipse est, sicut Apostolus praedicat, et dives et pauper: dives, quia, evangelista dicente: In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum; hoc erat in principio apud Deum; omnia per ipsum facta sunt, et sine ipso factum est nihil: pauper vero, quia propter nos Verbum caro factum est et habitavit in nobis. Quae autem est ejus exinanitio, quaeve paupertas, nisi formae servilis acceptio, per quam Verbi majestate velata dispensatio humanae redemptionis impleta est? Nam quia captivitatis nostrae resolvi originalia vincula non poterant, nisi existeret homo nostri generis nostraeque naturae, quem peccati praejudicia non tenerent, et qui immaculato sanguine suo chirographum lethale dilueret, sicut ab initio erat divinitus praeordinatum; ita est in plenitudine praefiniti temporis factum, ut multis modis significata promissio in diu exspectatum veniret effectum, nec posset esse ambiguum quod continuis testificationibus semper fuerat nuntiatum. In magno autem sacrilegio se versari haereticorum manifestat impietas, cum sub specie deitatis honorandae humanae carnis in Christo denegat veritatem, et religiose existimat credi, si dicatur in Salvatore nostro verum non esse quod salvat, cum ita secundum - promissionem omnia saecula percurrentem mundus sit Deo reconciliatus in Christo, ut nisi Verbum dignaretur caro fieri, nulla posset caro salvari. Omne enim sacramentum fidei Christianae magno, ut haeretici volunt, decoloratur obscuro, si lux veritatis sub mendacio putatur latuisse phantasmatis. Non ergo quisquam sibi erubescendum existimet Christianus de nostri in Christo corporis veritate, quia omnes apostoli apostolorumque discipuli, et praeclari Ecclesiarum quique doctores, qui ad martyrii coronam vel ad confessionis meruerunt gloriam pervenire, in hujus fidei lumine splenduerunt, consonis ubique sententiis intonantes quod in Domino Jesu Christo deitatis et carnis una sit confitenda persona. Qua autem rationis similitudine, qua divinorum voluminum portione haeretica impietas se aestimat adjuvari, quae veritatem negat corporis Christi cum hanc non lex testificari, non prophetia praecinere, non Evangelia docere, non ipse destiterit Christus ostendere? Quaerant per omnem seriem Scripturarum, quo tenebras suas fugiant, non quo verum lumen obscurent, et per omnia saecula ita veritatem invenient coruscantem, ut magnum hoc et mirabile sacramentum ab initio videant creditum, quod est in fine completum. De quo cum sanctarum litterarum nulla pars sileat, sufficit quaedam consona veritatis signa posuisse, quibus diligentia fidei in splendidissimam latitudinem dirigatur, et sincera intelligentiae luce perspiciat: quod in Filio Dei, qui se incessabiliter filium hominis et hominem profitetur, non sit Christianis erubescendum, sed constantissime gloriandum. Ut autem pietas tua cum venerabilium Patrum praedicationibus nos concordare cognoscat, aliquantas eorum sententias huic credidi subjiciendas esse sermoni. Quibus si digneris attendere recensitis, non aliud nos praedicare reperies quam quod sancti Patres nostri toto orbe docuerunt, nec quemquam ab illis nisi solos impios haereticos discrepare. His igitur, gloriosissime et venerabilis imperator, quanta potui brevitate perstrictis, cum inspirata tibi divinitus fide etiam nostram praedicationem unitam esse cognosce, nec in aliquo nos ab evangelica apostolicaque doctrina, vel a catholicae professionis symbolo discrepare, quoniam, sicut docet beatus apostolus Paulus, magnum est pietatis sacramentum, quod manifestatum est in carne, justificatum est in spiritu, apparuit angelis, praedicatum est gentibus, creditum est in hoc mundo, assumptum est in gloria. Quid igitur tuae utilius 85 est saluti, quid tuae congruentius pietati, quam ut paci Ecclesiarum Domini tua constitutione prospicias, et in omnibus tibi subditis Dei dona defendas, neque ulla ratione patiaris per invidiam diaboli ministros ipsius in cujusquam saevire perniciem, ut qui in hoc saeculo temporali emines regno, in aeternum merearis regnare cum Christo 184
 
 
-[0737A] {#pl.84.0737a}
+[737A] {#pl.84.737a}
 Sancti Hilarii Pictaviensis episcopi et confessoris de fide in libro secundo inter caetera: « Unum igitur hoc est immobile fundamentum, una haec felix fidei petra Petri ore confessa: Tu es, inquit, Christus Filius Dei vivi; tanta in se argumenta sustinens veritatis, quantae perversitatum quaestiones et infidelitatis calumniae movebuntur. Jam in caeteris dispensatio voluntatis paternae est. Virgo, partus et corpus, postque crux, mors, inferi, salus nostra est. Humani enim generis causa Dei Filius natus est ex virgine et Spiritu sancto, ipso sibi in hac operatione famulante, et sua, Dei videlicet, inumbrante virtute, corporis sibi initia consuevit 185 , et exordia carnis instituit, ut homo factus ex virgine naturam in se carnis acciperet, perque hujus admixtionis societatem sanctificatum in eo universi generis humani corpus existeret, ut quemadmodum omnes in se per id quod corporeum se esse voluit conderentur, ita rursum in omnes ipse per id quod ejus est invisibile referretur. Dei igitur imago invisibilis pudorem humani exordii non recusavit, et per conceptionem, partum, vagitum, et cunas, omnes naturae nostrae contumelias transcucurrit. Quid tandem dignum a nobis tantae dignationis affectui rependetur? Inenarrabilis a Deo originis unus unigenitus Deus, in corpusculi humani formam sanctae Virginis utero insertus accrescit; qui omnia continet, et intra quem et per quem cuncta sunt, humani partus lege profertur, et ad cujus vocem archangeli atque angeli tremunt, coelum, et terra, et omnia hujus mundi resolvuntur elementa, vagitu infantiae auditur. Qui invisibilis et incomprehensibilis est, non visu, sensu tactuque moderandus, cunis est obvolutus. Haec si quis indigna Deo recolit, tanto se majoris beneficii obnoxium confitebitur, quanto minus haec Dei convenerint majestati. Non ille eguit homo effici per quem homo factus est; sed nos eguimus ut Deus caro fieret et habitaret in nobis, id est, assumptione carnis unius interna universae carnis incoleret. Humilitas ejus nostra nobilitas est, contumelia ejus noster honor est. Quod ille est Deus in carne consistens, hoc nos vicissim in Deum ex carne renovati. » Item ejusdem in libro nono inter caetera: « Nescit plane vitam suam, nescit, qui Christum Jesum ut verum Deum, ita et verum hominem ignorat, et ejusdem periculi res est Christum Jesum vel Spiritum Deum, vel carnem nostri corporis denegare. Omnis ergo qui confitebitur me coram hominibus, confitebor et ego eum coram Patre meo qui est in coelis. Qui autem negaverit me coram hominibus, negabo et ego eum coram Patre meo qui est in coelis. Haec Verbum caro factum loquebatur, et homo Jesus Christus Dominus majestatis docebat, mediator ipse in se ad salutem Ecclesiae constitutus, et ipso illo inter Deum et homines mediatoris sacramento utrumque unus existens, dum ipse ex unitis in id ipsum naturis naturae utriusque res eadem est: ita tamen ut neutro careret in utroque, ne forte Deus esse homo nascendo desineret, et homo rursum Deus manendo non esset. Haec itaque humanae beatitudinis fides vera est Deum et hominem praedicare, Verbum et carnem confiteri, neque Deum nescire quod homo sit, neque carnem ignorare quod Verbum sit. » Item ejusdem in eodem libro inter caetera: « Natus igitur unigenitus Deus ex virgine homo, et secundum plenitudinem temporum in semetipso provecturus in Deum hominem, hunc per omnia evangelici sermonis modum tenuit, ut se Dei Filium credi doceret, et hominis filium praedicari admoneret, locutus et gerens homo universa quae Dei sunt, loquens deinde et gerens Deus universa quae hominis sunt; ita tamen ut in ipso illo utriusque generis sermonem nunquam nisi cum significatione et hominis locutus et Dei sit. » Item alio loco in eodem libello inter caetera: « Hinc itaque fallendi simplices atque ignorantes haereticis occasio est, ut quae ab eo secundum hominem dicta sunt dicta esse secundum naturae divinae infirmitatem mentiantur; et quia unus atque idem est loquens omnia quae loquitur, de se ipso omnia eum locutum esse contendant. Nec sane negamus totum illum qui ejus manet naturae suae esse sermonem. Sed si Jesus Christus et homo et Deus est, et neque cum homo tum primum Deus, neque cum homo tum non etiam et Deus, neque post hominem in Deo non totus homo, totus Deus, unum atque idem necesse est dictorum ejus sacramentum esse quod generis. Et cum in eo secundum tempus discernis hominem a Deo, Dei tum atque hominis discerne sermonem. Et cum Deum atque hominem in tempore confiteberis, Dei atque hominis in tempore dicta dijudica. Cum vero ex homine et Deo rursum totius hominis, totius jam Dei tempus 86 intelligis, si quid illud ad demonstrationem ejus temporis dictum est, tempori coaptato quae dicta sunt: ut cum aliud sit ante hominem Deus, aliud sit homo et Deus, aliud sit post hominem et Deum totus homo, et totus Deus; non confundas temporibus et generibus dispensationis sacramentum, cum pro qualitate generum ac naturarum alium ei in sacramento hominis necesse est sermonem fuisse non nato, alium adhuc morituro, alium jam aeterno. Nostri igitur causa haec omnia Jesus Christus manens, et corporis nostri homo natus, secundum consuetudinem naturae nostrae locutus est, non tamen omittens naturae suae esse quod Deus est. Nam tametsi in partu et passione et morte naturae nostrae rem peregerit, res tamen ipsas omnes virtute naturae suae gessit. » Et reliqua. Item alio loco in eodem libro inter caetera: « Videsne ita Deum et hominem praedicari, ut mors homini, Deo vero carnis excitatio deputetur; non tamen ut alius sit qui mortuus est, et alius sit per quem mortuus resurgit. Spoliata enim caro Christus est mortuus, et rursum Christum a mortuis excitans, idem Christus est carne se exspolians. Naturam Dei in virtute resurrectionis intellige, dispensationem hominis in morte cognosce. Et cum sint utraque suis gesta naturis, unum tamen Christum Jesum eum memento esse qui utrumque est. » Item post pauca: « Haec igitur demonstranda a me paucis fuerunt, ut utriusque naturae formam tractari in Domino Jesu Christo meminissemus, quia qui manens in forma Dei formam servi suscepit, ipse divinitatem nequaquam amisit. »
 
 
-[0739A] {#pl.84.0739a}
+[739A] {#pl.84.739a}
 Sancti Athanasii Alexandrinae Ecclesiae episcopi et confessoris ad Epictetum Corinthiorum episcopum: « Quomodo autem vel dubitare ausi sunt, qui dicuntur Christiani, si Dominus, qui ex Maria virgine processit, Filius quidem substantia et natura est Dei; id vero, quod est secundum carnem, ex semine David est, et carne sanctae Mariae? »
 
 
-[0739B] {#pl.84.0739b}
+[739B] {#pl.84.739b}
 Sancti Ambrosii episcopi et confessoris Mediolanensis Ecclesiae, quod misit ad imperatorem Gratianum de libro secundo de Fide, inter caetera: « Unde illud quod lectum est Dominum majestatis crucifixum esse, non quasi in majestate sua crucifixum putemus, sed quia idem Deus, idem homo, per divinitatem Deus, per susceptionem carnis homo, Jesus Christus Dominus majestatis dicitur crucifixus, quia consors utriusque naturae, id est, humanae atque divinae, in natura hominis subiit passionem, ut indiscrete et Dominus majestatis dicatur esse qui passus est, et Filius hominis, sicut scriptum est, qui descendit de coelo. » Item alio loco in eodem libro inter caetera: « Sileant igitur inanes de sermonibus quaestiones, quia regnum Dei, sicut scriptum est, non in persuasione verbi est, sed in ostensione virtutis. Servemus distinctionem divinitatis et carnis. Unus in utroque loquitur Dei Filius, quia in eodem utraque natura est, et si idem loquitur, non uno semper loquitur modo. Intende in eo nunc gloriam Dei, nunc hominis passiones. Quasi Deus loquitur quae sunt divina, quia Verbum est; quasi homo dicit quae sunt humana, quia in ea substantia loquebatur. » Item ejusdem in libro de Incarnatione Domini contra Apollinaristas: « Sed dum hos redarguimus, emergunt alii, qui carnem Domini dicant, et divinitatem unius naturae. Quae tantum sacrilegium inferna vomuerunt? Jam tolerabiliores sunt Ariani, quorum per istos perfidiae robus adolescit, ut majore contentione asserant Patrem et Filium et Spiritum sanctum unius non esse substantiae, quia isti divinitatem Domini et carnem substantiae unius dicere tentaverunt. » Item infra: « Et hi mihi frequenter Nicaeni concilii tractatum se tenere commemorant. Sed in illo tractatu Patres nostri non carnem, sed Dei Verbum unius substantiae cum Patre esse dixerunt; et Verbum quidem ex paterna processisse substantia; carnem autem ex virgine esse confessi sunt. Quomodo igitur Nicaeni concilii nomen obtenditur, et nova inducuntur quae nunquam nostri sensere majores? » Et reliqua. Item ejusdem ad Sabinum episcopum, inter caetera: « Unde pulchre apostolus ejusdem verbi repetitione usus est, dicens de Domino Jesu Christo: Cum in forma Dei esset, non rapinam arbitratus est esse se aequalem Deo; sed semetipsum exinanivit formam servi accipiens. Quid est in forma Dei nisi in plenitudine deitatis in illa perfectionis divinae expressione? Ergo cum esset in plenitudine divinitatis, exinanivit se et accepit plenitudinem naturae et perfectionis humanae. Sicut Deo nihil deerat, ita nec hominis consummationi, ut esset perfectus in utraque forma. Unde et David dicit: Speciosus forma prae filiis hominum. Concluditur Apollinarista, nec quo se vertat habet: suis clauditur retibus. Ipse enim dixerat: Formam servi accepit, non servus locutus est. Iterum ergo interrogo: Quid est in forma Dei? Respondit: In natura Dei. Sunt enim, ait Apostolus, qui non sunt natura dii. Quaero, quid formam servi accipiens? sine dubio perfectionem naturae et conditionis, ut dixi, humanae, ut esset in hominum similitudine. Et pulchre non carnis sed hominum dixit similitudinem, quia in carne eadem est: sed quia sine peccato erat solus, omnis autem homo in peccato, in specie hominis videbatur. Unde et propheta ait: et homo est, et quis cognoscit eum? homo secundum carnem, sed ultra hominem divina operatione. Denique cum leprosum tangeret, 87 homo videbatur, sed ultra hominem cum mundaret. Et cum Lazarum mortuum fleret, mortuum quasi homo flebat, sed supra hominem erat cum mortuum vinctum juberet pedibus exire. Homo videbatur cum penderet in cruce; sed supra hominem, cum reseratis tumulis mortuos suscitaret. »
 
 
-[0740C] {#pl.84.0740c}
+[740C] {#pl.84.740c}
 Sancti Augustini episcopi Hipponensis Ecclesiae ad Dardanum inter caetera: « Noli itaque dubitare ibi nunc esse hominem Christum, unde venturus est, memoriterque recole, et fideliter tene Christianam confessionem, quoniam resurrexit a mortuis, ascendit in coelum, sedet ad dexteram Patris, nec aliunde quam inde venturus est ad vivos et mortuos judicandos, illa angelica voce testante, quemadmodum est ire visus in coelum, id est, in eadem forma carnis atque substantia, cui profecto immortalitatem dedit, naturam non abstulit. » Item ejusdem in epistola ad Volusianum 186 inter caetera: « Nunc vero ita inter Deum et homines mediator apparuit, ut in unitate personae copulans utramque naturam et solita sublimaret insolitis, et insolita solitis temperaret. » Item ejusdem in expositione Evangelii secundum Joannem inter caetera: « Quid igitur, haeretice, cum Christus sit Deus et homo, loquitur ut homo, et calumniaris Deo? Ille in se naturam commendat humanam: tu in illo audes deformare divinam? » Et iterum infra: « Agnoscamus geminam substantiam Christi: divinam scilicet, qua aequalis est Patri; humanam, qua major est Pater: utrumque autem simul, non duo, sed unus Christus, ne sit quaternitas, non trinitas Deus. Sicut enim unus est homo anima rationalis et caro, sic unus est Christus Deus et homo. Ac per hoc Christus est Deus anima rationalis et caro. Christum in his omnibus, Christum in singulis confitemur. Quis est ergo per quem factus est mundus? Christus Jesus; sed in forma Dei. Quis est sub Pontio Pilato crucifixus? Christus Jesus, sed in forma servi. » Item cujus supra: « Quis non est derelictus in inferno? Christus Jesus; sed in anima sola. Quis resurrecturus triduo jacuit in sepulcro? Christus Jesus, sed in carne sola. Dicitur ergo in his singulis Christus: verum haec omnia non duo, vel tres, sed unus est Christus. Ideo ergo dixit: Si diligeretis me, gauderetis utique, quia vado ad Patrem; quoniam naturae humanae gratulandum est eo quod sic assumpta est a Verbo unigenito, ut 187 immortalis constitueretur in coelo, atque ita fieret terra sublimis, ut incorruptibilis pulvis sederet ad dexteram Patris. »
 
 
-[0741B] {#pl.84.0741b}
+[741B] {#pl.84.741b}
 Sancti Joannis Constantinopolitani episcopi et confessoris in homilia de Cruce et latrone: « Sed cur cum cruce veniat videamus. Scilicet ut hi qui eum crucifixerunt suae sentiant dementiae caecitatem, et ideo dementiae eorum signum portatur. Ideo propheta ait: Tunc lamentabuntur tribus terrae videntes accusatorem, et agnoscentes peccatum. Et quid mirum est, si crucem portans adveniet, quando et vulnera corporis ipsa demonstrant, tunc enim inquit, videbunt quem confixerunt? Et sicut post resurrectionem Thomae voluit diffidentiam confutare, et illi clavorum loca monstravit, et lateris vulnera declaravit, et dixit: Mitte manum tuam, et vide quoniam spiritus carnem et ossa non habet sicut me videtis habere: sic et tunc ostendet vulnera, crucemque demonstrabit, ut ostendat illum esse qui fuerat crucifixus. » Item ejusdem in homilia de Ascensione Domini: « Nam sicut duobus jurgio separatis unus in medio positus altercantium litem discordiamque dissolvit, ita et Christus fecit. Deus nobis juste irascebatur et nos contemnebamus iratum [ Aemil., iram suam], et clementem Dominum declinabamus, et se medium Christus ingessit, et sociavit utramque naturam, et nobis quod imminebat supplicium ipse sustinuit. » Item ejusdem in eadem homilia, inter caetera: « Christus igitur nostrae naturae primitias obtulit Patri, et oblatum donum miratus est Pater, quod tanta dignitas offerebat, et quod offerebatur nulla macula foedabatur. Nam et suis manibus suscepit oblatum, et suae sedis fecit esse participem, et, quod plus est, ad partem suae dexterae collocavit. Cognoscamus quis ille est qui audivit: Sede ad dexteram meam: quae natura est, cui dixit: Esto meae particeps sedis. Illa natura est, quae audivit: Terra es, et in terram ibis. » Item ejusdem in eadem homilia inter caetera: « Quo sermone utar, quo verbo dicam, reperire non possum. Natura fragilis, natura contempta, et omnibus monstrata deterior, omnia vicit, omnia superavit, et omnibus hodierna die meruit excelsior reperiri. Hodie angeli diu vota desiderata coeperunt, hodie archangeli quod multo tempore cupiebant inspicere valuerunt; naturam nostram in sede dominica immortali fulgentem gloria perviderunt. »
 
 
-[0742A] {#pl.84.0742a}
+[742A] {#pl.84.742a}
 Sancti Theophili episcopi Alexandrini de epistola paschali quam per Aegyptum destinavit: « Cujus rei testis est ille qui loquitur: Omnes declinaverunt, simul inutiles facti sunt, et prophetae Christi auxilium deprecantes: Domine, inclina coelos, et descende: non ut mutaret locum in quo omnia sunt, sed ut propter salutem nostram carnem humanae fragilitatis assumeret, Paulo apostolo eadem concinente: cum esset dives, pauper factus est, ut nos illius paupertate ditaremur, venitque in terram, sed de virginali utero, 88 quem sanctificavit, egressus homo interpretationem nominis sui Emmanuel, id est nobiscum Deus, dispensatione confirmans, mirum in modum coepit esse quod nos sumus, et non desiit esse quod erat, sic assumens naturam nostram, ut quod erat ipse non perderet. Quanquam enim Joannes scribat: Verbum caro factum est, id est, aliis verbis: Deus homo factus est: Verbum tamen non est versum in carnem, quia nunquam Deus esse cessavit, ad quem et Spiritus sanctus loquitur: Tu autem idem ipse es: et Pater de coelo contestatur et dicit: Tu es Filius meus dilectus, in quo mihi bene complacui, ut et homo factus nostra confessione permanere dicatur quod fuit priusquam homo fieret, Paulo nobiscum eadem praedicante: Jesus Christus heri et hodie idem ipse et in aeternum. In eo enim quod ait ipse, ostendit eum pristinam non mutasse naturam, nec divinitatis suae imminuisse divitias, quia propter nos pauper effectus plenam similitudinem nostrae conditionis assumpserat. » Item ejusdem in alia epistola paschali contra Origenem inter caetera: « Unus Filius Patris nostrique mediator nec aequalitatem ejus amisit, nec a nostro consortio separatus est: invisibilis Deus et visibilis homo, forma [ Bibl. Reg., in forma] servi absconditus, et Dominus gloriae confessione credentium comprobatur. Neque enim privabit eum Pater naturae suae nomine, postquam pro nobis homo et pauper effectus est, nec in Jordane fluvio baptizatum altero appellavit vocabulo, sed Filium unigenitum. Tu es Filius meus dilectus, in quo mihi bene complacui. Nec similitudo nostra in divinitatis est mutata naturam, nec divinitas in nostrae naturae versa est similitudinem.
 
 
-[0742D] {#pl.84.0742d}
+[742D] {#pl.84.742d}
 Sancti Gregorii episcopi Nazianzeni in homilia de Epiphania inter caetera: « Cum ergo processisset ex virgine Deus in ea quam assumpserat humana natura, unum e duobus sibi invicem contrariis existens carne ac spiritu, aliud in Deum assumitur, aliud deitatis gratia praestat. » Item infra: « Missus est quidem, sed ut homo: duplex enim erat in eo natura. Inde denique et laboravit ex itinere, inde et esuriit, et sitivit, et contristatus est, et flevit humani corporis lege. »
 Sancti Basilii episcopi Cappadocis: « Cum ergo quaedam in Christo ita videmus humana, ut nihil a communi mortalium fragilitate distare videantur, quaedam ita divina, quae nulli alii nisi illi ineffabili naturae conveniant deitatis, haeret humani intellectus angustia, et tantae admirationis stupore perculsa quo declinet, quid teneat, quo se vertat ignorat. Si hominem putet, devicto mortis regno cum spoliis redeuntem a mortuis cernit. Propter quod cum omni metu et reverentia contemplandum est, ut in uno eodemque ita utriusque naturae veritas demonstretur, ut neque aliquid indignum et indecens de divina illa et ineffabili substantia sentiatur, neque rursum quae gesta sunt falsis illusa imaginibus aestimentur. »
 
 
-[0743A] {#pl.84.0743a}
+[743A] {#pl.84.743a}
 Sancti Cyrilli episcopi Alexandrini: « Homo nominatus est, cum sit natura Deus Dei Patris Verbum, quoniam similiter ut nos sanguini communicavit et carni. Sic enim in terris apparuit, ut non amittens id quod erat, sed assumens humanitatis naturam in sua ratione perfecta. » Item ejusdem in libro, qui dicitur Scholia 188 : « Unus igitur est et ante incarnationem Deus verus, et qui in humanitate mansit id quod erat et est, et erit. Non discernendum igitur unum Dominum Jesum Christum hominem seorsum, et seorsum in Deum, sed unum eum eumdemque Jesum Christum esse dicimus, non ignorantes differentias naturarum, sed eas inconfusas inter se servantes. » Item cujus supra: « Intelligitur namque certe tanquam aliud in alio habitare 189 , id est, divina natura in humanitate non perpessa commixtionem aut commutationem ut esset quod non erat. Quidquid enim in alio habitare dicitur, non ipsum fit tale quale est id in quo habitat, sed aliud in alio magis intelligitur. At vero in Verbi persona et humanitatis solam nobis differentiam designat diversitas naturarum. Unus enim ex utraque intelligitur Christus: ergo inconfusione, ut ante dixi, servata inhabitasse Verbum ait in nobis. Scit enim unum esse Filium unigenitum carnem factum et hominem. » Item cujus supra ad Nestorium: « Ait igitur sancta et magna synodus ipsum qui est ex Deo Patre naturaliter natus, Filium unigenitum Deum verum de Deo vero, lumen de lumine, per quem et cum quo omnia fecerit Pater, hunc descendisse, incarnatum esse, et hominem factum, passum esse, resurrexisse tertia die, et ascendisse rursus in coelos. »
 
 
-[0743C] {#pl.84.0743c}
+[743C] {#pl.84.743c}
 Haec nos sequi verba debemus, his nos convenit obtemperare dogmatibus, considerantes quid sit incarnatum esse, et hominem factum Dei Verbum. Non enim dicimus quod Dei natura conversa vel immutata facta sit caro, nec quod in totum hominem, qui est ex anima et corpore, transformata sit, sed illud magis quod carnem animatam anima rationabili sibi copulaverit Verbum, et substantialiter, ineffabiliter, et irreprehensibiliter factus sit homo, et nuncupatus sit etiam Filius hominis, non nuda tantummodo voluntate, sed nec assumptione sola personae: sed quod diversae quidem naturae 89 in unum convenerint, unus tamen ex ambabus Christus et Filius, non evacuata aut sublata diversitate naturarum per conjunctionem, sed quia simul nobis effecerunt unum Dominum et Christum et Filium, id est, divinitas et humanitas per arcanam illam ineffabilemque copulationem ad unitatem. Itaque is qui ante saecula omnia est natus ex Patre, etiam ex muliere [ Urg. ex matre] carnaliter dicitur procreatus, non quia divina ipsius natura de sacra Virgine sumpsit exordium, nec quod propter se ipsam opus habuit secundo nasci post illam nativitatem quam habebat ex Patre (est enim ineptum et stultum hoc dicere quod is qui ante omnia saecula est consempiternus Patri, secundae generationis eguerit ut esse inciperet); sed quia propter nos et propter nostram salutem naturam sibi copulavit humanam, et processit ex muliere, idcirco dicitur natus esse carnaliter. Neque enim primum natus est homo communis de sancta Virgine, et tunc demum habitavit in eo Verbum, sed in ipsa vulva uteroque virginali se cum carne conjunxit, et sustinuit generationem carnalem, carnis suae nativitatem suam faciens. Sic illum dicimus et passum esse, et resurrexisse, non quia Deus Verbum in sua natura passus sit, aut clavorum transfixiones aut alia vulnera susceperit, Deus namque incorporalis extra passionem est; sed quia corpus illud quod ipsius proprium factum est passum est, ideo haec omnia pro nobis ipse dicitur passus. Inerat enim in eo corpore quod patiebatur Deus qui pati non poterat. Simili modo et mortem ipsius intelligimus: immortale enim et incorruptibile est naturaliter et vita et vivificans Dei Verbum; sed quia corpus ipsius proprium gratia Dei juxta Pauli vocem pro omnibus mortem gustavit, idcirco ipse dicitur mortem passus esse pro nobis non quod in se mortem 190 esset expertus, quantum ad ipsius naturam pertinet (insania est enim hoc vel dicere, vel sentire); sed quod, ut supra diximus, caro ipsius mortem gustavit. Ita et resurgente carne ipsius rursus resurrectionem dicimus, non quia in corruptionem ceciderat (absit); sed quia ejus surrexit corpus. Ita Christum et Dominum unum confitemur, non tanquam hominem cum Verbo coadorantes, ne divisionis quaedam species inducatur, sed unum jam et eumdem adorantes, quia non est alienum a Verbo corpus suum, cum quo ipsi etiam assidet Patri. Nec hoc ita dicimus quasi duobus filiis assidentibus, sed uno cum carne per unitatem: quia si talem copulationem factam per substantiam aut quasi impassibilem aut quasi parum decoram voluerimus accipere, in id incidimus ut duos filios esse dicamus. Necesse est enim discernere, et dicere hominem separatim fuisse sola Filii appellatione honoratum, et rursus Verbum, quod est ex Deo et nomine et veritate, Filium Dei; sed discernere in duos filios non debemus unum Dominum Jesum Christum. Neque enim id adjuvat rectam fidei rationem, licet nonnulli nescio quam perhibeant copulationem personarum. Non dixit enim Scriptura Verbum Dei personam sibi hominis assumpsisse, sed carnem factum esse. Id autem est ostendere Dei Verbum, similiter ac nos, participationem habuisse carnis et sanguinis, et corpus nostrum proprie suum fecisse, et hominem ex muliere processisse, non abjecta nec deposita deitate aut generatione illa quam habebat ex Patre, sed mansisse etiam in assumptione carnis Dominum quod erat. Hoc ubique rectae fidei ratio protestatur: in tali sensu sanctos Patres fuisse comperimus. Ideo illi non dubitaverunt sanctam Virginem dicere Theotocon, non quod Verbi natura deitasque in sancta Virgine sumpsit exordium, sed quod ex ea natum sit sacrum illud corpus animatum anima rationabili, cui substantialiter adunatum Dei Verbum carnaliter natum esse dicitur.
 
 ### LXI EPISTOLA EJUSDEM LEONIS AD THURIBIUM ASTURICENSEM EPISCOPUM.
 
 
-[0746A] {#pl.84.0746a}
+[746A] {#pl.84.746a}
 LXI EPISTOLA EJUSDEM LEONIS AD THURIBIUM ASTURICENSEM EPISCOPUM.
 
 
-[0745] {#pl.84.0745}
+[745] {#pl.84.745}
 Leo episcopus Thuribio episcopo salutem.
 
 
-[0745B] {#pl.84.0745b}
+[745B] {#pl.84.745b}
 90 Quam laudabiliter pro catholicae fidei veritate movearis, et quam sollicite dominico gregi devotionem officii pastoralis impendas, tradita nobis per diaconum tuum fraternitatis tuae scripta demonstrant quibus notitiae nostrae insinuare curasti qualis in regionibus vestris de antiquae pestilentiae reliquiis errorum morbus exarserit. Nam et epistolae sermo, et commonitorii series, et libelli tui textus eloquitur Priscillianistarum apud vos fetidissimam recaluisse sentinam. Nihil est enim sordium in quorumcunque sensibus impiorum, quod non in hoc dogma confluxerit: quoniam de omni terrenarum opinionum luto multiplicem sibi faecem commiscuerunt, ut soli totum biberent quidquid alii ex parte gustassent. Denique si universae haereses quae ante Priscilliani tempus exortae sunt diligentius retractentur, nullus pene invenietur error de quo non traxerit impietas ipsa contagium, quae non contenta eorum recipere falsitates qui ab Evangelio Christi sub Christi nomine deviarunt, tenebris se etiam paganitatis immersit, ut, per magicarum artium profana secreta et mathematicorum vana mendacia, religionis fidem morumque rationem in potestate daemonum et in effectu siderum collocaret. Quod si et credi liceat et doceri nec virtutibus praemium, nec vitiis poena debebitur, omniaque non solum humanarum legum, sed etiam divinarum constitutionum decreta solventur; quia neque de bonis, neque de malis actibus ullum poterit esse judicium, si in utramque partem fatalis necessitas motum mentis impellit, et quidquid ab hominibus agitur non est hominum, sed astrorum. Ad hanc insaniam pertinet et prodigiosa illa totius humani corporis per duodecim coeli signa distinctio ut diversis partibus diversae praesideant potestates; et creatura, quam Deus ad imaginem suam fecit, in tanta sit obligatione siderum, in quanta est connexione membrorum. Merito patres nostri, sub quorum temporibus haeresis haec nefanda prorupit, per totum mundum instanter egerunt ut impius furor ab universa Ecclesia pelleretur, quando etiam mundi principes ita hanc sacrilegam amentiam detestati sunt, ut auctorem ejus cum plerisque discipulis legum publicarum ense prosternerent. Videbant enim omnem curam honestatis auferri, omnemque conjugiorum copulam solvi, simulque divinum jus humanumque subverti, si hujusmodi hominibus usquam vivere cum tavi professione licuisset. Profuit diu ista districtio ecclesiasticae lenitati, quae etsi sacerdotali contenta judicio cruentas refugit ultiones, severis tamen Christianorum principum constitutionibus adjuvatur, dum ad spirituale nonnunquam recurrunt remedium qui timent corporale supplicium. Ex quo autem multas provincias hostilis occupavit irruptio, et exsecutionem legum tempestates interclusere bellorum, ex quo inter sacerdotes Dei difficilis commeatus et rari coeperunt esse conventus, invenit ob publicam perturbationem secreta perfidia libertatem, et ad multarum mentium subversionem his malis est incitata, quibus debuit esse correcta. Quae vero illic aut quanta pars plebium pestis hujus aliena est, ubi, sicut dilectio tua indicat, lethali morbo etiam quorumdam sacerdotum corda corrupta sunt, et per quos opprimenda falsitas, et defendenda veritas credebatur, per ipsos doctrinae Priscilliani Evangelium subditur Christi, ut ad profanos sensus pietate sanctorum voluminum depravata sub nominibus prophetarum et apostolorum non hoc praedicetur quod Spiritus sanctus docuit, sed quod diaboli minister inseruit? Quia ergo dilectio tua fideli, quantum potuit, diligentia damnatas olim opiniones sexdecim se capitulis comprehendit, nos quoque strictim omnia retractamus, ne aliquid harum blasphemiarum aut tolerabile videatur aut dubium.
 
 
-[0746C] {#pl.84.0746c}
+[746C] {#pl.84.746c}
 91
 I. Contra Priscillianistas qui sanctam Trinitatem non personis, sed tantum nominibus distinguunt.
 
 
-[0746D] {#pl.84.0746d}
+[746D] {#pl.84.746d}
 Primo itaque capitulo demonstratur quam impie sentiant de Trinitate divina, qui et Patris et Filii et Spiritus sancti unam atque eamdem asserunt esse personam tanquam idem Deus nunc Pater, nunc Filius, nunc Spiritus sanctus nominetur, nec alius sit qui genuit, alius qui genitus est, alius qui de utroque procedit, sed singularis unitas 191 in tribus quidem vocabulis, sed non in tribus sit accipienda personis. Quod blasphemiae genus de Sabellii opinione sumpserunt, cujus discipuli etiam Patripassiani merito nuncupantur: quia si ipse Filius qui et Pater, crux Filii Patris est passio, et quidquid in forma servi Filius Patri obediendo sustinuit, totum in se Pater ipse suscepit. Quod catholicae fidei sine ambiguitate contrarium est quae Trinitatem deitatis sic homousion confitetur, ut Patrem et Filium et Spiritum sanctum sine confusione indivisos, sine tempore sempiternos, sine differentia credat aequales, quia unitatem in Trinitate non eadem persona, sed eadem implet essentia.
 
 ### II. Adversus id quod D minum Deum pro Patre credunt fuisse.
 
 
-[0747A] {#pl.84.0747a}
+[747A] {#pl.84.747a}
 II. Adversus id quod D minum Deum pro Patre credunt fuisse.
 In secundo capitulo ostenditur ineptum vanumque commentum de processionibus quarumdam virtutum ex Deo quas habere coeperit, et quas essentia sui ipse praecesserit. In quo Arianorum quoque suffragantur errori dicentium quod Pater Filio prior sit quia fuerit aliquando sine Filio, et tunc Pater esse coeperit quando Filium generarit. Sed sicut illos Ecclesia catholica detestatur, ita et istos qui putant unquam Deo id quod ejusdem est essentiae defuisse, quem sicut mutabilem ita et proficientem dicere nefas est. Quam enim mutatur quod minuitur, tam mutatur etiam quod augetur.
 
 ### III. Adversus id quod dicunt ideo Unigenitum dici Christum, quia solus sit de virgine natus.
 
 
-[0747B] {#pl.84.0747b}
+[747B] {#pl.84.747b}
 III. Adversus id quod dicunt ideo Unigenitum dici Christum, quia solus sit de virgine natus.
 Tertii vero capituli sermo designat quod iidem impii asserunt, ideo Unigenitum dici Filium Dei quia solus sit natus ex virgine. Quod utique non auderent dicere, nisi Pauli Samosateni et Photini virus hausissent, qui dixerunt Dominum Jesum Christum 192 antequam nasceretur ex Maria virgine non fuisse. Si autem aliud isti de suo sensu intelligi volunt, neque principium de matre dant Christo, asserant necesse est non unum esse Filium Dei, sed alios quoque ex summo Patre genitos, quorum hic unus sit natus ex femina, et ob hoc appelletur Unigenitus, quia hanc nascendi conditionem alius filiorum Dei nemo susceperit. Quoquoversum igitur se contulerint, in magnae tendunt impietatis abruptum, si Christum Dominum vel ex matre volunt habere principium, vel Patris Dei Unigenitum diffitentur, cum et de matre is natus sit qui erat Deus Verbum, et de Patre nemo sit genitus praeter Verbum.
 
 ### IV. De Natali Domini quod in eo Priscillianistae jejunia celebrarent.
 
 
-[0747C] {#pl.84.0747c}
+[747C] {#pl.84.747c}
 IV. De Natali Domini quod in eo Priscillianistae jejunia celebrarent.
 Quarto autem capitulo continetur quod Natalem Christi, quem secundum susceptionem veri hominis catholica Ecclesia veneratur, quia Verbum caro factum est et habitavit in nobis, non vere isti honorent, sed honorare se simulent, jejunantes eodem die, sicut et die Dominico, qui est dies resurrectionis Christi. Quod utique ideo faciunt quia Christum Dominum in vera hominis natura natum esse non credunt, sed per quamdam illusionem ostentata videri volunt quae vera non fuerint, sequentes dogma Cerdonis atque Marcionis, et cognatis suis Manichaeis per omnia consonantes. Qui sicut in nostro examine detecti atque convicti sunt, Dominicum diem, quem nobis Salvatoris nostri resurrectio consecravit, exigunt in moerore jejunii, solis, ut proditum est, reverentiae hanc continentiam devoventes, ut per omnia sint a nostrae fidei unitate discordes, et dies qui a nobis in laetitia habetur, ab illis in afflictione ducatur. Unde dignum est ut inimici crucis et resurrectionis Christi talem excipiant sententiam, qualem elegere doctrinam.
 
 ### V. Adversus id quod aiunt animam hominis ex divino esse substantia.
 
 
-[0748A] {#pl.84.0748a}
+[748A] {#pl.84.748a}
 V. Adversus id quod aiunt animam hominis ex divino esse substantia.
 Quinto capitulo refertur quod animam hominis divinae asserant esse substantiae, nec a natura Creatoris sui conditionis nostrae distare naturam. Quam impietatem ex philosophorum quorumdam et Manichaeorum opinione manantem catholica fides damnat, sciens nullam tam sublimem tamque praecipuam esse 92 facturam, cui Deus ipse natura sit. Quod enim de ipso est, hoc est quod ipse, neque aliud est quam Filius et Spiritus sanctus. Praeter hanc autem summae Trinitatis unam consubstantialem et sempiternam atque incommutabilem deitatem nihil omnium creaturarum est, quod non in exordio sui ex nihilo sit creatum. Non autem quidquid inter creaturas eminet Deus est, nec si quid magnum atque mirabile est, hoc est quod ille qui facit mirabilia magna solus. Nemo hominum veritas, nemo sapientia, nemo justitia est, sed multi participes sunt veritatis et sapientiae atque justitiae. Solus autem Deus nullius participationis est indigus 193 ; de quo quidquid digne utcunque sentitur non est qualitas, sed essentia Incommutabili enim nihil accedit, nihil deperit, quia esse illi, quod est semper aeternum, semper est proprium. Unde in se manens innovat omnia, et nihil accipit quod ipse non dederit. Nimium igitur superbi, nimiumque sunt caeci, qui cum dicunt humanam animam divinae esse substantiae, non intelligunt nihil se aliud dicere quam Dominum esse mutabilem, et ipsum perpeti quidquid potest naturae ejus inferri.
 
 ### VI. Contra illud quod aiunt diabolum ex se vel ex chao esse, et propriam habere naturam.
 
 
-[0748C] {#pl.84.0748c}
+[748C] {#pl.84.748c}
 VI. Contra illud quod aiunt diabolum ex se vel ex chao esse, et propriam habere naturam.
 Sexta annotatio indicat eos dicere quod diabolus nunquam fuerit bonus, nec natura ejus opificium Dei sit, sed eum ex chao et tenebris emersisse: quia scilicet nullum sui habeat auctorem, sed omnis mali ipse sit principium atque substantia: cum fides vera 194 , quae est catholica, omnium creaturarum sive spiritualium sive corporalium bonam confiteantur substantiam, et mali nullam esse naturam: quia Deus, qui universitatis est conditor, nihil non bonum fecit, unde et diabolus bonus esset, si in eo quod factus est permaneret. Sed quia naturali excellentia male usus est, et in veritate non stetit, non in contrariam substantiam transiit, sed a summo bono, cui debuit adhaerere, descivit 195 , sicut ipsi, qui talia asserunt, a veris in falsa proruunt, et naturam in eo arguunt in quo sponte delinquunt, ac pro sua voluntaria perversitate damnantur: quod utique ipsis malum erit, et ipsum malum non erit substantia, sed poena substantiae.
 
 ### VII. Contra illud quod nuptias et procreationes filiorum astruant esse peccatum.
 
 
-[0749A] {#pl.84.0749a}
+[749A] {#pl.84.749a}
 VII. Contra illud quod nuptias et procreationes filiorum astruant esse peccatum.
 Septimo loco sequitur quod nuptias damnant, et procreationem nascentium perhorrescant. In quo, sicut pene in omnibus, cum Manichaeorum profanitate concordant, ideo, sicut ipsorum mores probant, conjugalem copulam detestantes, quia non est illic libertas turpitudinis ubi pudor matrimonii servatur et spes sobolis.
 
@@ -1787,21 +1786,21 @@ Octavum ipsorum est plasmationem humanorum corporum diaboli esse figmentum, et s
 ### IX. Contra illud quod filios repromissionis ex sancto Spiritu dicunt esse conceptos.
 
 
-[0749B] {#pl.84.0749b}
+[749B] {#pl.84.749b}
 IX. Contra illud quod filios repromissionis ex sancto Spiritu dicunt esse conceptos.
 Nona autem annotatio manifestat quod filios promissionis ex mulieribus quidem natos, sed ex Spiritu sancto dicunt esse conceptos, ne illa soboles quae de carnis semine nascitur ad Dei conditionem pertinere videatur. Quod catholicae fidei repugnans atque contrarium est, quae omnem hominem in corporis animaeque substantia a conditore universitatis formari atque animari intra materna viscera confitetur, manente quidem illo peccati mortalitatisque contagio, quod in prolem a primo parente transcurrit: sed regenerationis subveniente sacramento, quo per Spiritum sanctum promissionis filii renascuntur, non in utero carnis, sed in virtute baptismatis. Unde et David, qui utique promissionis erat filius, dicit ad Dominum: Manus tuae fecerunt me et plasmaverunt 93 me. Et ad Jeremiam Dominus ait: Priusquam te formarem in utero novi te, et in vulva matris tuae sanctificavi te.
 
 ### X. Contra id quod animas in coelestibus peccare credunt, et secundum qualitatem peccati in hoc mundo accipere sortem vel bonam vel malam.
 
 
-[0749D] {#pl.84.0749d}
+[749D] {#pl.84.749d}
 X. Contra id quod animas in coelestibus peccare credunt, et secundum qualitatem peccati in hoc mundo accipere sortem vel bonam vel malam.
 Decimo autem capitulo referuntur asserere animas quae humanis corporibus inseruntur fuisse in corpore et in coelesti habitatione peccasse, atque ob hoc a sublimibus ad inferiora delapsas in diversae qualitatis principes incidisse, et per aereas ac sidereas potestates in diversis corporibus esse conclusas sorte diversa et conditione dissimili, ut quidquid in hac vita varie et inaequaliter provenit ex praecedentibus causis videatur accidere: quam impietatis fabulam ex multorum sibi erroribus texuerunt. Sed omnes eos 198 catholica fides a corpore suae unitatis abscidit, constanter praedicans atque veraciter quod animae hominum priusquam suis inspirarentur corporibus non fuerunt, nec ab alio incorporantur, nisi ab opifice Deo, qui et ipsarum est creator et corporum: et quia per primi hominis praevaricationem tota humani generis propago vitiata sit, neminem posse a conditione veteris hominis liberari, nisi per sacramentum Baptismatis Christi, in quo nulla est discretio renatorum, dicente Apostolo: Quicunque in Christo baptizati estis, Christum induistis. Non est Judaeus, neque Graecus; non est servus, neque liber; non est masculus, neque femina: omnes enim vos unum estis in Christo Jesu. Quid ergo hic agunt cursus siderum, quid figmenta factorum, quid mundanarum rerum mobilis status et inquieta diversitas? Ecce tot impares gratia Dei fecit aequales, qui inter quoslibet vitae hujus labores, si fideles permanent, miseri esse non possunt, apostolicum illud in omni tentatione dicentes: Quis nos separabit a charitate Christi? Tribulatio, an angustia, an persecutio, an fames, an nuditas, an periculum, an gladius, sicut scriptum est: quia propter te mortificamur tota die, aestimati sumus ut oves occisionis; sed in his omnibus superamus per eum qui dilectit nos. Et ideo Ecclesia, quae corpus est Christi, nihil de mundi inaequalitatibus metuit, quia nihil de bonis temporalibus concupiscit; nec timet inani strepitu factorum gravari, quae patientia tribulationum novit augeri.
 
 ### XI. Contra id quod fatalibus stellis dicant animas hominum obligatas.
 
 
-[0750C] {#pl.84.0750c}
+[750C] {#pl.84.750c}
 XI. Contra id quod fatalibus stellis dicant animas hominum obligatas.
 Undecima ipsorum blasphemia est, qua fatalibus stellis et animas hominum et corpora opinantur obstringi: per quam amentiam necesse est ut omnibus paganorum erroribus implicati et faventia sibi, ut putant, sidera colere, et adversantia studeant mitigare. Verum ista sectantibus nullus in Ecclesia catholica locus est, quoniam qui se talibus persuasionibus dedit a Christi corpore totus abscessit.
 
@@ -1812,75 +1811,75 @@ Duodecimum inter haec illud est quod sub aliis potestatibus partes animae, sub a
 ### XIII. Contra id quod patriarcharum nomina per singula corporis membra disponunt .
 
 
-[0751B] {#pl.84.0751b}
+[751B] {#pl.84.751b}
 XIII. Contra id quod patriarcharum nomina per singula corporis membra disponunt 201 .
 Tertio decimo loco positum est dicere eosdem quod omne corpus Scripturarum canonicarum sub patriarcharum nominibus accipiendum sit, quia illae duodecim virtutes, quae reformationem hominis interioris operentur, in horum vocabulis indicentur: sine qua scientia nullam animam posse assequi ut in eam substantiam de qua prodiit reformetur. Sed hanc impiam vanitatem despectui habet Christiana sapientia, quae novit verae Deitatis inviolabilem et inconvertibilem esse naturam, animam autem sive in corpore viventem, sive a corpore separatam multis passionibus subjacere. Quae utique si de divina esset essentia, nihil adversi posset incidere. Et ideo ineffabiliter aliud Creator est, aliud creatura. Ille enim semper idem est, et nulla varietate mutatur; haec autem mutabilis est etiam non mutata, quia ut non mutetur donatum [ Aem., datum] poterit habere, non proprium.
 
 ### XIV. Contra id quod duodecim signa, quae mathematici observant, per corpus omne distinguunt.
 
 
-[0751C] {#pl.84.0751c}
+[751C] {#pl.84.751c}
 XIV. Contra id quod duodecim signa, quae mathematici observant, per corpus omne distinguunt.
 Sub quarto decimo vero capitulo de statu corporis sentire dicuntur quod sub potestate siderum atque signorum pro terrena qualitate teneatur; et ideo multa in sacris libris quae ad exteriorem hominem pertineant reperiri, ut in ipsis Scripturis inter divinam terrenamque naturam quaedam sibi repugnet adversitas, et aliud sit quod sibi vindicent animae praesules, aliud quod corporis conditores. Quae fabulae ideo disseruntur, ut anima divinae affirmetur esse substantiae, et caro credatur malae esse naturae, quoniam et ipsum mundum cum elementis suis non opus Dei boni, sed conditionem mali profitentur auctoris; atque ut haec mendaciorum suorum sacrilegia bonis titulis colorarent, omnia pene divina eloquia sensuum nefandorum immissione violarunt.
 
 ### XV. De apocryphis scripturis eorumdem Priscillianorum.
 
 
-[0751D] {#pl.84.0751d}
+[751D] {#pl.84.751d}
 XV. De apocryphis scripturis eorumdem Priscillianorum.
 
 
-[0752A] {#pl.84.0752a}
+[752A] {#pl.84.752a}
 De qua re quinti decimi capituli sermo conqueritur, et praesumptionem diabolicam merito detestatur, quia et nos istud veracium testium relatione comperimus, et multos corruptissimos eorum Codices, qui canonici titularentur, invenimus. Quomodo enim decipere simplices possent, nisi venenata pocula quodam melle praelinirent, ne usquequaque sentirentur insuavia quae essent futura mortifera? Curandum ergo est, et sacerdotali diligentia maxime providendum, ut falsati [ Aem., falsi] Codices, et a sincera veritate discordes in nullo usu lectionis habeantur. Apocryphae autem scripturae, quae sub nominibus apostolorum multarum habent seminarium falsitatum, non solum interdicendae sunt, sed etiam penitus auferendae atque ignibus concremandae. Quamvis enim sint in illis quaedam quae videantur speciem habere pietatis, nunquam tamen vacua sunt venenis, et per fabularum illecebras hoc latenter operantur, ut mirabilium narratione seductos laqueis cujuscunque erroris involvant. Unde si quis episcoporum vel apocrypha habere per domos non prohibuerit, vel sub canonicorum nomine eos Codices in Ecclesia permiserit legi, qui Priscilliani adulterina sunt emendatione vitiati, haereticum se noverit judicandum, quoniam qui alios ab errore non revocat se ipsum errare demonstrat.
 
 ### XVI. Emendanda de libro Dictinii.
 
 
-[0752B] {#pl.84.0752b}
+[752B] {#pl.84.752b}
 XVI. Emendanda de libro Dictinii.
 Postremo autem capitulo hoc prodidit justa querimonia quod Dictinii tractatus, quos secundum Priscilliani dogma conscripsit, a multis cum veneratione legerentur, cum si aliquid memoriae Dictinii tribuendum putant, reparationem ejus magis debeant amare quam lapsum. Non ergo Dictinium, sed Priscillianum legunt, et illud probant quod errans docuit, non quod correctus elegit. Sed nemo hoc impune praesumat, nec inter catholicos censeatur quisquis utitur scriptis non solum ab Ecclesia catholica, sed etiam a suo auctore damnatis. Non sit perversis liberum simulare quod fingunt, nec sub velamine nominis Christiani decretorum imperialium statuta declinent. Ideo enim ad Ecclesiam catholicam cum tanta cordis diversitate conveniunt, ut et quos possunt suos faciant; et legum severitatem, dum se nostros mentiuntur, effugiant. Faciunt hoc Priscillianistae, faciunt hoc Manichaei, quorum cum istis tam foederata sunt corda, ut in solis nominibus discreti, sacrilegiis autem suis inveniantur uniti; quia etsi Vetus Testamentum, 95 quod isti se suscipere simulant, Manichaei refutant, ad unum tamen finem utrorumque tendit intentio, cum quod illi abdicando impugnant, isti praecipiendo corrumpunt. In exsecrabilibus autem mysteriis eorum quae quanto immundiora sunt, tanto diligentius occuluntur, unum prorsus nefas, una est obscenitas, et similis turpitudo. Quam etsi eloqui erubescimus, sollicitissimis tamen inquisitionibus indagatam, et Manichaeorum qui comprehensi fuerant confessione detectam ad publicam fecimus pervenire notitiam; ne ullo modo dubium possit videri quod in judicio nostro, cui non solum frequentissima praesentia sacerdotum, sed etiam illustrium virorum dignitas, et pars quaedam senatus ac plebis interfuit, ipsorum qui omne facinus perpetrarant, ore reseratum est, sicut ea quae ad dilectionem tuam nunc direximus, gesta demonstrant. Quod autem de Manichaeorum foedissimo scelere, hoc etiam de Priscillianistarum incestissima consuetudine olim compertum, multumque vulgatum est: et qui per omnia sunt in impietate sensuum pares, non possunt in sacris suis esse dissimiles.
 
 
-[0753B] {#pl.84.0753b}
+[753B] {#pl.84.753b}
 Decursis itaque omnibus quae libelli series comprehendit, et a quibus commonitorii forma non discrepat, sufficienter, ut opinor, ostendimus, quid de his quae ad nos fraternitas tua retulit, censeamus; et quam non ferendum sit, si tam profanis erroribus etiam quorumdam sacerdotum corda consentiunt vel, ut mitius dixerim, non resistunt. Qua conscientia honorem sibi praestitum vindicant qui pro animabus sibi creditis non laborant? Bestiae irruunt, et ovium septa non claudunt; fures insidiantur, et excubias non praetendunt; morbi crebrescunt, et remedia nulla prospiciunt. Cum autem etiam illud addunt ut his qui sollicitius agunt consentire detrectent, et impietates olim toto orbe damnatas subscriptionibus suis anathematizare dissimulent, quid de se intelligi volunt, nisi quod non de numero fratrum, sed de parte sunt hostium? In eo vero quod in extrema familiaris epistolae tuae parte posuisti, miror cujusquam catholici intelligentiam laborare, tanquam incertum sit, an, descendente ad infernum Christo, caro ejus requieverit in sepulcro, quae sicut vere et mortua et sepulta, ita vere est die tertia suscitata. Hoc enim et ipse Dominus denuntiaverat dicens ad Judaeos: Solvite templum hoc, et in triduo suscitabo illud. Ubi evangelista subjungit: Hoc autem dicebat de templo corporis sui. Cujus rei veritatem etiam David praedixerat loquens sub persona Domini Salvatoris, et dicens: Insuper et caro mea requiescet in spe: quoniam non derelinques animam meam in inferno, nec dabis sanctum tuum videre corruptionem. Quibus utique verbis manifestatum est, quod Christi caro et vere sepulta requievit, et corruptionem non subiit, quia celeriter vivificata reditu animae resurrexit. Quod non credere satis impium est, et ad Manichaei Priscillianique doctrinam pertinere non dubium, qui sacrilego sensu ita se Christum simulant confiteri, ut et incarnationis, et mortis, et resurrectionis auferant veritatem. Habeatur ergo inter vos episcopale concilium, et ad eum locum, qui omnibus opportunus sit, vicinarum provinciarum conveniant sacerdotes, ut secundum haec quae ad tua consulta respondimus plenissimo disquiratur examine, an sint aliqui inter episcopos qui hujus haeresis 202 contagio polluantur, a communione sine dubio separandi, si nefandissimam sectam per omnium sensuum pravitates damnare noluerint. Nulla enim ratione tolerandum est ut qui praedicandae fidei suscepit officium, is contra Evangelium Christi, contra apostolicam doctrinam, contra universalis Ecclesiae symbolum audeat disputare [ Aem., discrepare]. Quales illic erunt discipuli ubi tales docebunt magistri? Quae illic religio populi, quae salus plebis, ubi contra humanam societatem pudoris sanctitas tollitur, conjugiorum foedus aufertur, propagatio generationis inhibetur, carnis natura damnatur, contra verum Dei cultum Trinitas deitatis negatur, personarum proprietas confunditur, animabus humanis divina essentia datur, et eadem ad diaboli arbitrium carne concluditur. Dei Filius per id quod de Virgine ortus, non per id quod ex Patre natus est, unigenitus praedicatur 203 , idemque nec vera Dei proles, nec verus virginis partus asseritur, ut per falsam passionem, mortemque non veram mendax etiam resurrectio resumptae de sepulcro carnis habeatur? Frustra utuntur catholico nomine, qui istis impietatibus non resistunt. Possunt haec credere qui possunt talia patienter audire? Dedimus itaque litteras ad fratres et coepiscopos nostros Tarraconenses, Carthaginenses, et Lusitanos, atque Gallaecos, eisque concilium synodi generalis indiximus. Ad tuae dilectionis sollicitudinem pertinebit ut nostrae ordinationis auctoritas ad praedictarum provinciarum episcopos deferatur. Si autem aliqui, quod absit, obstiterint quominus possit celebrari generale concilium, Gallaeciae saltem in unum conveniant sacerdotes, quibus congregandis 96 fratres nostri Idatius et Coeponius imminebunt, conjuncta cum eis instantia tua, quo citius vel provinciali conventu remedium tantis vulneribus afferatur. Datum XII Kalendas Augustas Callipio 204 et Ardabure consulibus.
 
 ### LXII EPISTOLA EJUSDEM LEONIS AD EPISCOPOS PER ITALIAM CONSTITUTOS. De eo quod plurimi Manichaeorum vigilantia papae Leonis in urbe Roma dejecti sunt.
 
 
-[0754D] {#pl.84.0754d}
+[754D] {#pl.84.754d}
 LXII EPISTOLA EJUSDEM LEONIS AD EPISCOPOS PER ITALIAM CONSTITUTOS. De eo quod plurimi Manichaeorum vigilantia papae Leonis in urbe 205 Roma dejecti sunt.
 
 
-[0753] {#pl.84.0753}
+[753] {#pl.84.753}
 Leo universis episcopis per Italiae provincias constitutis in Domino salutem.
 
 
-[0753D] {#pl.84.0753d}
+[753D] {#pl.84.753d}
 In consortium vos nostrae sollicitudinis, dilectissimi fratres, advocamus, ut vigilantia pastorali, ne quid diabolicae licere possit astutiae, commissis vobis gregibus diligentius consulatis, ne is, qui Domini misericordia revelante per nostram curam a nostris ovibus morbus abigitur, necdum vobis praemonitis et adhuc quod agitur ignaris, per vestrae sedis pergat Ecclesias, et suarum furtim cuniculos inveniat latebrarum, ut quod a nobis in Urbe exstinguitur tenebrosis apud vos radicibus seminetur. Plurimos impietatis Manichaeae sequaces, et doctores in Urbe investigatio nostra reperit, vigilantia divulgavit, auctoritas et censura coercuit; quos potuimus emendare, correximus; et ut damnarent Manichaeum cum praedicationibus et disciplinis suis publica in ecclesia confessione et manus suae subscriptione compulimus, et ita de voragine impietatis suae confessos poenitentiam concedendo levavimus. Aliquanti vero, qui ita se demerserant, ut nullum his auxiliantis posset remedium subvenire, subditi legibus, secundum Christianorum principum constituta, ne sanctum gregem sua contagione polluerent, per publicos judices perpetuo sunt exsilio relegati. Et omnia, quae tam in Scripturis, quam in occultis traditionibus suis habent profana vel turpia, ut nosset populus quid refugeret aut vitaret, oculis Christianae plebis certa manifestatione probavimus, adeo ut ipse, qui eorum dicebatur episcopus, a nobis tentus proderet flagitiosa in suis mysteriis quae teneret, sicut gestorum vos series poterit edocere. Ad instructionem enim vestram etiam ipsa direximus, quibus lectis omnia quae a nobis deprehensa sunt nosse poteritis, et quia aliquantos de his, quos ne absolverentur arctior reatus involverat, cognovimus aufugisse, hanc ad dilectionem vestram nostram epistolam misimus per acolythum nostrum, ut effecta certior sanctitas vestra sollicitius agere dignetur et cautius, necubi Manichaeae 206 perversitatis homines plebes vestras facultatem laedendi, et hujus sacrilegii possint invenire doctores. Aliter enim nobis commissos regere non possumus, 97 nisi hos, qui sunt perditores et perditi, zelo fidei dominicae persequamur, et a sanis mentibus, ne pestis haec latius divulgetur, severitate qua possumus abscidamus. Unde hortor dilectionem vestram, obtestor et moneo, ut qua debetis et potestis sollicitudine vigiletis ad investigandos eos, necubi occultandi se reperiant facultatem. Ut enim habebit a Deo diligens remunerationis praemium qui diligentius quod ad salutem commissae sibi plebis proficiat fuerit exsecutus, ita ante tribunal Domini de reatu negligentiae suae non poterit excusari quicunque plebem suam contra sacrilegae persuasionis auctores noluerit custodire. Datum tertio Kalendas Februarias, Theodosio XVIII et Albino viris clarissimis consulibus.
 
 ### LXIII EPISTOLA EJUSDEM LEONIS AD EPISCOPOS PER SICILIAM.
 
 
-[0756B] {#pl.84.0756b}
+[756B] {#pl.84.756b}
 LXIII EPISTOLA EJUSDEM LEONIS AD EPISCOPOS PER SICILIAM.
 
 
-[0755] {#pl.84.0755}
+[755] {#pl.84.755}
 Leo universis episcopis per Siciliam constitutis in Domino salutem.
 
 
-[0755C] {#pl.84.0755c}
+[755C] {#pl.84.755c}
 Divinis praeceptis et apostolicis monitis incitamur, ut pro omnium Ecclesiarum statu impigro vigilemus affectu, ac si quid usquam reprehensione invenitur obnoxium, celeri sollicitudine aut ab ignorantiae imperitia aut a praesumptionis usurpatione revocemus. Monente enim dominicae vocis imperio, quo beatissimus apostolus Petrus trina repetitione mysticae sanctionis imbuitur, ut Christi oves qui Christum diligit pascat, ipsius sedis, cui per abundantiam divinae gratiae praesumus, reverentia cohortamur, ut periculum desidiae, quantum possumus, declinemus, ne professio summi apostoli, qua se amatorem Domini esse testatus est, non inveniatur in nobis, quia negligenter pascens toties commendatum gregem convincitur summum non amare 207 pastorem.
 
 ### I. Quod in die Epiphaniorum prohibeatur baptismum celebrari.
 
 
-[0755D] {#pl.84.0755d}
+[755D] {#pl.84.755d}
 I. Quod in die Epiphaniorum prohibeatur baptismum celebrari.
 Cum ergo mihi de charitatis vestrae actibus fraterna affectione sollicito certis indiciis innotuerit, vos in eo quod inter sacramenta Ecclesiae principale est, ab apostolicae institutionis consuetudine discrepare, ita ut baptismi sacramentum numerosius in die Epiphaniae, quam paschali tempore celebretur; miror vos vel praecessores vestros tam irrationabilem novitatem usurpare potuisse, ut confuso temporis utriusque mysterio nullam esse differentiam crederetis inter diem quo adoratus est Christus a magis, et diem quo resurrexit Christus a mortuis. Quam culpam nullo modo potuissetis incidere, si unde consecrationem honoris accepistis, inde legem totius observantiae sumeretis, et beati apostoli Petri sedes, quae vobis sacerdotalis mater est dignitatis, esset ecclesiasticae magistra rationis; a cujus vos regulis recessisse minore posset aequanimitate tolerari 208 , si aliqua commonitionis nostrae increpatio non praecessisset. Nunc autem quia non desperatur correctio, servanda est mansuetudo: et licet vix ferenda sit in sacerdotibus excusatio quae praetendat inscientiam, malumus tamen et censuram necessariam temperare, et ratione vos apertissimae veritatis instruere.
 
 
-[0756D] {#pl.84.0756d}
+[756D] {#pl.84.756d}
 98
 II. Quod cuncta nobis per ordinem rerum per incarnationem Domini nostri salutis sacramenta digesta sint.
 Semper quidem in aeterno consilio Dei mansit humani generis incommutabiliter praeordinata reparatio; sed ordo rerum per Jesum Christum Dominum nostrum temporaliter gerendarum in incarnatione Verbi sumpsit exordium. Unde aliud tempus est, quo annuntiante angelo beata virgo Maria fecundam se per Spiritum sanctum credidit et concepit; aliud quo salva integritate virginea puer editus exsultante 209 gaudio coelestium ministrorum pastoribus indicatur; aliud quo infans circumciditur, aliud quo hostia pro eo legalis offertur; aliud quo tres Magi claritate novi sideris incitati in Bethleem ab Oriente perveniunt, et adoratum parvulum mystico munerum oblato venerantur. Nec iidem sunt dies, quibus impio Herodi ordinata divinitus in Aegyptum translatione subtractus est, vel quibus ab Aegypto in Galilaeam mortuo persecutore vocatus est 210 . Inter has autem dispensationum varietates accedunt augmenta corporea, crescit Dominus, sicut evangelista testatur, profectibus aetatis et gratiae. Per diem 211 paschae in templum Jerusalem cum parentibus venit, et cum abesset a societate redeuntium, sedens cum senioribus et inter admirantes magistros disputans invenitur, rationemque mansionis suae reddens: Quid est, inquit, quod quaerebatis me? Nesciebatis quod in Patris mei templo oportet me esse? significans ejus esse filium, cujus esset et templum. Jam vero cum in annis majoribus apertius declarandus baptismum praecursoris sui Joannis expetit, quid deitatis ejus remansit ambiguum, quando baptizato Domino Jesu Spiritus sanctus in columbae specie super eum descendit et mansit, audita de coelis Patris voce dicentis: Tu es Filius meus dilectus; in te bene complacui? Quae omnia ideo quanta potuimus brevitate perstrinximus, ut notum sit dilectioni vestrae universos Christi dies innumeris consecratos fuisse virtutibus, et in cunctis ejus actionibus sacramentorum mysteria coruscasse: sed aliter quoque signis denuntiari, aliter rebus impleri, nec quaecunque numerantur in operibus Salvatoris ad tempus pertinere baptismatis. Nam si etiam illa, quae post beati Joannis lavacrum a Domino gesta cognovimus, sub indiscreto honore colamus, omnia tempora continuaris erunt deputanda festis, quia omnia sunt plena miraculis. Verum quia Spiritus sapientiae et intellectus ita apostolos et totius Ecclesiae erudivit magistros, ut in Christiana observantia nihil inordinatum, nihil pateretur esse confusum, discernendae sunt causae solemnitatum, et in omnibus institutis Patrum principumque nostrorum rationabilis servanda discretio; quia non aliter unus grex et unus pastor sumus, nisi, quemadmodum Apostolus dicit, id ipsum dicamus omnes: Simus perfecti in eodem sensu et in eadem sententia.
@@ -1888,24 +1887,24 @@ Semper quidem in aeterno consilio Dei mansit humani generis incommutabiliter pra
 ### III. Quod in baptismo mors interveniat interfectione peccati et sepulturam imitetur trina dimersio, et ab aquis elevatio sit velut resurrectio de sepulcro.
 
 
-[0757D] {#pl.84.0757d}
+[757D] {#pl.84.757d}
 III. Quod in baptismo mors interveniat interfectione peccati et sepulturam imitetur trina dimersio, et ab aquis elevatio sit velut resurrectio de sepulcro.
 Quamvis ergo et illa quae ad humilitatem, et illa quae ad gloriam pertinent Christi in unam concurrant eamdemque personam, totumque quod in illo et virtutis divinae est et infirmitatis humanae ad nostrae reparationis tendat effectum; proprie tamen in morte Crucifixi et in resurrectione ex mortuis potentia baptismatis novam creaturam condit ex veteri, ut in renascentibus et mors Christi operetur et vita; dicente beato Apostolo: An ignoratis quia quicunque baptizoti sumus in Christo Jesu in morte ipsius baptizoti sumus? Consepulti enim sumus cum illo per baptismum in mortem, ut quomodo surrexit Dominus a mortuis per gloriam Patris, ita et nos in novitate vitae ambulemus. Si enim complantati facti sumus similitudini mortis ejus, simul et resurrectionis erimus: et caetera, quae latius Magister gentium ad commendandum sacramentum baptismatis disputavit, ut appareret ex hujus doctrinae spiritu regenerandis filiis hominum et in Dei filios adoptandis illum diem et illud tempus electum, in quo per similitudinem formamque mysterii ea, quae geruntur in membris, his, quae in ipso sunt capite gesta, congruerent, dum in baptismatis regula et mors intervenit interfectione peccati, et sepulturam triduanam imitatur trina demersio, et ab aquis elevatio resurgentis instar est de sepulcro. Ipsa igitur operis qualitas docet celebrandae generaliter gratiae diem legitimum eum esse, in quo ornata est virtus muneris, et species actionis. Ad cujus rei confirmationem plurimum valet, quod ipse Dominus Jesus Christus, posteaquam resurrexit a mortuis, discipulis suis, in quibus omnes ecclesiarum praesules ducebantur, et formam et potestatem tradidit baptizandi dicens: Euntes 99 docete omnes gentes baptizantes eos in nomine Patris, et Filii, et Spiritus sancti. De quo utique eos etiam ante passionem potuisset instruere, nisi proprie voluisset intelligi regenerationis gratiam ex sua resurrectione coepisse. Additur sane huic observantiae etiam Pentecostes ex adventu sancti Spiritus sacrata solemnitas, quae de paschalis festi pendet articulo; et cum ad alios dies alia festa pertineant, haec semper ad eumdem diem, qui resurrectione Domini est insignis, occurrit: porrigens quodammodo auxiliantis gratiae manum, ut ii, quos a die paschae aut molestia infirmitatis, aut longinquitas itineris, aut navigationis difficultas interclusit invitos, aut quibuslibet necessitatibus impediti, desiderii sui effectum dono sancti Spiritus consequantur. Ipse enim Unigenitus Dei in fide credentium, et in virtute operum nullam inter se et Spiritum sanctum voluit esse distantiam, quia nulla est diversitas in natura, dicens: Rogabo ego Patrem, et alium Paraclitum dabit vobis, ut vobiscum sit in aeternum, Spiritum veritatis. Et iterum: Paraclitus autem Spiritus sanctus, quem mittet Pater in nomine meo, ille vos docebit omnia, et suggeret universa, quaecunque dixi vobis. Et iterum: Cum venerit ille Spiritus veritatis, ille diriget vos in omnem veritatem. Cum itaque veritas Christus sit, et Spiritus sanctus veritas, nomenque Paracliti utriusque sit proprium, non dissimile est festum ubi unum est sacramentum.
 
 ### IV. Quod beatus apostolus Petrus in die Pentecostes virorum tria millia baptizarit.
 
 
-[0758D] {#pl.84.0758d}
+[758D] {#pl.84.758d}
 IV. Quod beatus apostolus Petrus in die Pentecostes virorum tria millia baptizarit.
 
 
-[0759A] {#pl.84.0759a}
+[759A] {#pl.84.759a}
 Hoc autem nos non ex nostra persuasione defendere, sed ex apostolica auctoritate servare satis idoneo probamus exemplo, sequentes beatum apostolum Petrum, qui in ipso die, quo omnem credentium numerum promissus sancti Spiritus replevit adventus, trium millium populum sua praedicatione conversum lavacro baptismatis consecravit. Quod sancta Scriptura, quae apostolorum Actus continet, fideli historia docet, dicens: His auditis compuncti sunt corde et dixerunt ad Petrum et reliquos apostolos: quid faciemus, viri fratres? Petrus vero ait ad illos: poenitentiam agite, et baptizetur unusquisque vestrum in nomine Jesu Christi in remissionem peccatorum vestrorum, et accipietis donum sancti Spiritus. Vobis est enim repromissio, et filiis vestris, et omnibus qui longe sunt quoscunque advocaverit Dominus Deus noster. Aliis etiam pluribus verbis testificatus est, et exhortabatur eos dicens: Salvamini a generatione ista prava. Qui ergo receperunt sermonem ejus, baptizati sunt, et appositae sunt in illa die animae circiter tria millia.
 
 ### V. Quod haec duo tempora, id est, Pascha et Pentecostes, ad baptizandum a Romano pontifice legitime sint praefixa.
 
 
-[0759B] {#pl.84.0759b}
+[759B] {#pl.84.759b}
 V. Quod haec duo tempora, id est, Pascha et Pentecostes, ad baptizandum a Romano pontifice legitime sint praefixa.
 Unde quia manifestissime patet baptizandis in Ecclesia electis haec duo tempora de quibus locuti sumus, esse legitima, dilectionem vestram monemus, ut nullos alios dies huic observantiae misceatis.
 
@@ -1913,48 +1912,48 @@ Unde quia manifestissime patet baptizandis in Ecclesia electis haec duo tempora 
 VI. Quod omni tempore hi qui necessitate mortis urgentur, id est, aegritudinis, obsidionis, persecutionis et naufragii, debeant baptizari.
 
 
-[0759C] {#pl.84.0759c}
+[759C] {#pl.84.759c}
 Quia etsi sunt alia quoque festa quibus multa in honorem Dei reverentia debeatur; principalis tamen et maximi sacramenti custodienda nobis est mysticae rationis exceptio, non interdicta licentia, qua in baptismo tribuendo quolibet tempore periclitantibus subvenitur. Ita enim ad has duas festivitates connexas sibimet atque cognatas incolumium et in pacis securitate degentium libera vota differimus, ut in mortis periculo, in obsidionis discrimine, in persecutionis angustiis, in timore naufragii, nullo tempore hoc verae salutis singulare praesidium cuiquam denegemus. Si quis autem Epiphaniae festivitatem, quae in suo ordine debito honore veneranda est, ob hoc existimat privilegium habere baptismatis, quia hoc quidam putant quod in eadem die Dominus ad baptismum sancti Joannis accesserit, sciat illius baptismi aliam gratiam, aliam fuisse rationem, nec ad eamdem pertinuisse virtutem, qua per Spiritum sanctum renascuntur, de quibus dicitur, qui non ex sanguine, neque ex voluntate carnis, neque ex voluntate viri, sed ex Deo nati sunt. Dominus enim nullius indigens remissione peccati, nec quaerens remedium renascendi, sic voluit baptizari quomodo et voluit circumcidi, hostiamque pro se emundationis offerri, ut qui factus erat ex muliere, sicut Apostolus ait, fieret et sub lege, quam non venerat solvere, sed implere et implendo finire, sicut beatus Apostolus praedicat dicens: Finis autem legis Christus ad justitiam omni credenti. Baptismi autem sui in se condidit sacramentum, quia in omnibus primatum tenens se docuit esse principium, et tunc 100 regenerationis potentiam sanxit, quando 212 de latere ipsius profluxerunt sanguis redemptionis et aqua baptismatis. Sicut enim 213 Vetus Testamentum Novi testificatio fuit, et lex per Moysen data est, gratia autem et veritas per Jesum Christum facta est; sic diversa sacrificia unam hostiam praeformarunt, et multorum agnorum occisio illius immolatione finita est, de quo dicitur: Ecce agnus Dei, ecce qui tollit peccata mundi. Sic et Joannes non Christus, sed Christi praevius, non sponsus, sed sponsi amicus fuit, adeo fidelis, et non sua quaerens, sed quae Jesu Christi, ut se profiteretur ad solvenda calceamenta pedum ejus indignum, quoniam ipse quidem baptizaret in aqua in poenitentiam, ille autem baptizaturus esset in Spiritu sancto et igne, qui duplici potestate et vitam redderet et peccata consumeret. His itaque, fratres charissimi, tot ac tantis existentibus documentis, quibus omni ambiguitate submota evidenter agnoscitis qui secundum apostolicam regulam et exorcismis scrutandi, jejuniis sanctificandi et frequentibus sunt praedicationibus imbuendi, duo tantum tempora, id est, Pascha, et Pentecosten esse servanda, hoc vestrae indicimus charitati, ut ab apostolicis institutis nullo ulterius recedatis excessu: quia inultum post haec esse non poterit, si quisquam apostolicas regulas in aliquo crediderit negligendas.
 
 ### VII. Ut de Sicilia terni semper annis singulis de episcopis ad diem tertium Kalendarum Octobrium Romam sociandi synodo indissimulanter occurrant.
 
 
-[0760C] {#pl.84.0760c}
+[760C] {#pl.84.760c}
 VII. Ut de Sicilia terni semper annis singulis de episcopis ad diem tertium Kalendarum Octobrium Romam sociandi synodo indissimulanter occurrant.
 Quare illud primitus pro custodia concordissimae unitatis exigimus, ut quia saluberrime a sanctis Patribus constitutum est binos in annis singulis debere esse conventus, terni semper ex vobis ad diem tertium Kalendarum Octobrium Romam fraterno concilio sociandi indissimulanter occurrant: quoniam adjuvante gratia Dei facilius poterit provideri, ut in ecclesiis Christi nulla scandala, nulli nascantur errores, cum coram beatissimo Petro apostolo id semper in commune tractandum sit, ut omnia ipsius constituta canonumque decreta apud omnes Domini sacerdotes inviolata permaneant. Haec autem, quae, inspirante Domino, vobis insinuanda credimus, per fratres et coepiscopos 214 nostros Vacillum et Paschasinum 215 ad vestram notitiam volumus pervenire, quibus referentibus cognoscamus, quam reverenter a vobis apostolicae sedis instituta serventur. Datum XII Kalendas Novembris, Calapodio et Ardabure consulibus.
 
 ### LXIV EPISTOLA EJUSDEM LEONIS AD UNIVERSOS EPISCOPOS.
 
 
-[0760D] {#pl.84.0760d}
+[760D] {#pl.84.760d}
 LXIV EPISTOLA EJUSDEM LEONIS AD UNIVERSOS EPISCOPOS.
 
 
-[0761] {#pl.84.0761}
+[761] {#pl.84.761}
 Leo episcopus urbis Romae universis episcopis per Campaniam et Picenum, vel Tusciam, et per universas provincias constitutis in Domino salutem.
 
 
-[0761A] {#pl.84.0761a}
+[761A] {#pl.84.761a}
 Ut nobis gratulationem facit Ecclesiarum status salubri dispositione compositus; ita non levi nos moerore contristat, quoties aliqua contra constituta canonum et ecclesiasticam 101 disciplinam praesumpta vel commissa cognoscimus: quae si non qua debemus vigilantia resecemus, illi, qui nos speculatores esse voluit, excusari non possumus, permittentes sincerum corpus Ecclesiae, quod ab omni purum macula custodire debemus, ambientium improba contagione foedari, cum ipsa sibi membrorum per dissimulationem compago non congruat.
 
 ### I. Ut nullus episcoporum servum alterius ad clericatus officium promovere praesumat.
 I. Ut nullus episcoporum servum alterius ad clericatus officium promovere praesumat.
 
 
-[0761B] {#pl.84.0761b}
+[761B] {#pl.84.761b}
 Admittuntur passim ad ordinem sacrum quibus nulla natalium, nulla morum dignitas suffragatur; et qui a dominis suis libertatem consequi minime potuerunt ad fastigium sacerdotii, tanquam servilitas hunc honorem capiat, provehuntur, et probari posse Deo creditur, qui domino suo necdum probari se potuit. Duplex itaque in hac parte reatus est, quod et sacrum ministerium talis consortii vilitate polluitur, et dominorum, quantum ad illicitae usurpationis temeritatem pertinet, jura solvuntur. Ab his itaque, fratres charissimi, omnes vestrae provinciae abstineant sacerdotes, et non tantum ab his, sed ab illis etiam qui originali aut alicui conditioni obligati sunt volumus temperari; nisi forte eorum petitio, aut voluntas accesserit, qui aliquid sibi in eos vendicant potestatis. Debet enim esse immunis ab aliis qui divinae militiae fuerit aggregandus, ut a castris dominicis, quibus nomen ejus ascribitur, nullis necessitatis vinculis abstrahatur.
 
 ### II. Ut quicunque ad sacerdotium vel viduarum mariti, vel habentes numerosa conjugia promoti fuerint ab omnibus ecclesiasticis officiis arceantur.
 
 
-[0761C] {#pl.84.0761c}
+[761C] {#pl.84.761c}
 II. Ut quicunque ad sacerdotium vel viduarum mariti, vel habentes numerosa conjugia promoti fuerint ab omnibus ecclesiasticis officiis arceantur.
 Qualis vero unicuique natalium honestas et morum esse debeat, qui sacri altaris ministerio sociandus, et Apostolo nos docente, et divina praeceptione didicimus et canonum regulis, a quibus plerosque fratrum declinasse et penitus deviasse reperimus. Nam constat ad sacerdotium pervenisse viduarum maritos, quosdam etiam, quibus fuerint numerosa conjugia et ad omnem licentiam vita liberior, ad sacrum ordinem passim patefactis aditibus fuisse permissos contra illam beati Apostoli vocem, qua talibus exclamat dicens: Unius uxoris virum: et contra illud antiquae legis praeceptum, quo dicitur et cavetur: Sacerdos virginem uxorem accipiat; non viduam, non repudiatam. Hos ergo, quicunque tales admissi sunt, ab ecclesiasticis officiis et a sacerdotali nomine apostolicae sedis auctoritate jubemus arceri. Nec hoc enim sibi poterunt vindicare, cujus capaces per hoc, quod illis obstiterat, non fuerunt, hujus discussionis curam nobis specialiter vindicantes, ut si qua forsitan de his commissa sunt corrigantur, ne liceat ultra committi, et ne qua excusatio de ignoratione nascantur: quanquam ignorare nunquam licuerit sacerdotem quid canonum regulis fuerit definitum. Haec ergo ad provincias vestras per Innocentium, Legitimum, et Segetium fratres et coepiscopos nostros scripta direximus, ut quae male pullulasse dignoscuntur 216 radicitus evellantur, et messem dominicam zizania nulla corrumpant. Ita enim fructum uberem quae sunt sincera praestabunt, si ea quae natam segetem enecare consuerunt diligentius amputentur.
 
 ### III. Quod usuram non solum clerici exigere non debent, sed nec laici Christiani.
 
 
-[0762B] {#pl.84.0762b}
+[762B] {#pl.84.762b}
 III. Quod usuram non solum clerici exigere non debent, sed nec laici Christiani.
 Nec 217 hoc quoque praetereundum duximus quosdam lucri turpis cupiditate captos usurariam exercere pecuniam, et fenore velle ditescere. Quod nos non dicam in eos, qui sunt in clericali officio constituti, sed in laicos cadere, qui Christianos se dici cupiunt, condolemus: quod vindicari acrius in eos qui fuerunt confutati, decernimus, ut omnis peccandi opportunitas adimatur.
 
@@ -1965,77 +1964,77 @@ Illud etiam duximus praemonendum ut sicut non suo, ita nec alieno nomine aliquis
 ### V. Ut si quis sacerdotum contra haec interdicta fecerit, a suo sit officio removendus.
 
 
-[0762C] {#pl.84.0762c}
+[762C] {#pl.84.762c}
 V. Ut si quis sacerdotum contra haec interdicta fecerit, a suo sit officio removendus.
 Hoc itaque 218 admonitio nostra denuntiat 102 quod si quis fratrum contra haec constituta 219 venire tentaverit, et prohibita fuerit ausus admittere, a suo se noverit officio submovendum, nec communionis nostrae futurum esse consortem, qui socius esse noluit disciplinae. Ne quid vero sit quod praetermissum a nobis forte credatur, omnia decretalia constituta tam beatae memoriae 220 Innocentii, quam omnium decessorum nostrorum, quae de ecclesiasticis ordinibus et canonum promulgata sunt disciplinis, ita vestram dilectionem custodire debere mandamus, ut si quis illa contempserit, veniam sibi deinceps noverit denegari. Datum VI Idus Octobris, Maximo II et Paterio viris clarissimis consulibus.
 
 ### LXV EPISTOLA EJUSDEM LEONIS AD JANUARIUM EPISCOPUM. Quod omnis cujuslibet ordinis clericus, qui catholicam deserens haereticae se communioni miscuerit, si ad Ecclesiam reversus fuerit, in eo gradu quo erat Aem., fuerat sine promotione permaneat.
 
 
-[0762D] {#pl.84.0762d}
+[762D] {#pl.84.762d}
 LXV EPISTOLA EJUSDEM LEONIS AD JANUARIUM EPISCOPUM. Quod omnis cujuslibet ordinis clericus, qui catholicam deserens haereticae se communioni miscuerit, si ad Ecclesiam reversus fuerit, in eo gradu quo erat [Aem., fuerat] sine promotione permaneat.
 
 
-[0763] {#pl.84.0763}
+[763] {#pl.84.763}
 Leo episcopus urbis Romae Januario episcopo Aquileiensi
 
 
-[0763A] {#pl.84.0763a}
+[763A] {#pl.84.763a}
 Lectis fraternitatis tuae litteris vigorem fidei tuae, quem olim noveramus, agnovimus, congratulantes tibi quod ad custodiam gregum Christi pastoralem curam vigilanter exsequeris, ne lupi, qui sub specie ovium subintrarunt, bestiarum 221 saevitia simplices quoque dilacerent, et non solum ipsi nulla correctione proficiant, sed etiam ea quae sunt sana corrumpant. Quod ne viperea possit obtinere fallacia, dilectionem tuam duximus commonendam, insinuantes ad animae periculum pertinere, si quisquam de his qui a nobis in haereticorum atque schismaticorum sectam delapsus, et se utcunque haereticae communionis contagio 222 macularit, resipiscens in communione catholica sine promotione legitima satisfactionis habeatur. Saluberrimum enim et spiritualis medicinae utilitate plenissimum est, ut sive presbyteri, sive diaconi, vel subdiaconi, aut cujuslibet ordinis clerici, qui se correctos videri volunt, atque ad catholicam fidem, quam jam pridem amiserant, rursum reverti ambiunt, prius errores suos, et ipsos auctores erroris damnari a se sine ambignitate fateantur, ut sensibus pravis etiam peremptis nulla sperandi supersit occasio, nec ullum membrum talium possit societate violari, cum per omnia illis professio 223 propria coeperit obviare. Circa quos etiam illam canonum constitutionem 103 praecipimus custodiri, ut in magno habeant beneficio, si, adempta sibi omni spe promotionis, in quo inveniuntur ordine stabilitate perpetua maneant; si tamen iterata tinctione non fuerint maculati. Non levem apud Deum noxam incurrit, qui de talibus ad sacros promovendos ordines judicarit. Quod si cum grandi examinatione promotio conceditur inculpatis, multo magis non debet licere suspectis. Proinde dilectio tua, cujus devotione gaudemus, jungat curam suam dispositionibus nostris, et det operam ut circumspecte ac velociter impleantur, quae ad totius Ecclesiae incolumitatem et laudabiliter suggesta sunt et salubriter ordinata. Non autem dubitet dilectio tua nos, si, quod non arbitramur, neglecta fuerint quae pro custodia canonum et pro fidei integritate decernimus, vehementius commovendos; quia inferiorum ordinum culpae ad nullos magis referendae sunt, quam ad desides negligentesque rectores, qui multam saepius nutriunt pestilentiam, dum necessariam dissimulant adhibere medicinam. Datum III Kalendas Julias, Alipio et Ardabure consulibus.
 
 ### LXVI EPISTOLA EJUSDEM LEONIS AD RUSTICUM NARBONENSEM EPISCOPUM.
 
 
-[0764B] {#pl.84.0764b}
+[764B] {#pl.84.764b}
 LXVI EPISTOLA EJUSDEM LEONIS AD RUSTICUM NARBONENSEM EPISCOPUM.
 
 
-[0763] {#pl.84.0763}
+[763] {#pl.84.763.2}
 Leo Rustico episcopo Narbonensi.
 
 
-[0763C] {#pl.84.0763c}
+[763C] {#pl.84.763c}
 Epistolas fraternitatis tuae, quas Hermes archidiaconus tuus detulit, libenter accepi diversarum quidem causarum connexione multiplices, sed non ita patientiae legentis onerosas, ut aliquid earum per intercurrentes 224 undique sollicitudines fuerit praetermissum. Unde totius sermonis tui alligatione concepta, et gestis quae in episcoporum honoratorumque examine confecta sunt recensitis, Sabiniano et Leoni presbyteris actionis tuae intelleximus fiduciam defuisse, nec eisdem justam superesse querimoniam, qui se ab inchoatis disceptationibus sponte subtraxerint. Circa quos quam formam quamve mensuram debeas tenere justitiae tuo relinquo moderamini, suadens tamen charitatis hortatu ut sanandis aegris spiritualem debeas adhibere medicinam, et dicente Scriptura: Noli esse nimium justus: mitius agas cum eis qui zelo pudicitiae videntur modum excessisse vindictae, ne diabolus, qui decepit adulteros, de adulterii exsultet ultoribus. Miror autem dilectionem tuam in tantum scandalorum quacunque occasione nascentium adversitate turbari, ut vacationem ab episcopatus laboribus praeoptare te dicas, et malle in silentio atque otio vitam degere, quam in his quae tibi commissa sunt permanere. Dicente vero Domino: Beatus qui perseveraverit usque in finem; unde enim erit beata perseverantia, nisi de virtute patientiae? Nam secundum apostolicam praedicationem omnes qui volunt in Christo pie vivere persecutionem patiuntur, quae non in eo tantum computanda est, quod contra Christianam pietatem aut ferro aut ignibus agitur, aut quibuscunque suppliciis, cum persecutionum saevitiam suppleant, et dissimilitudinis morum, et contumaclae inobedientium et malignarum tela linguarum: quibus conflictationibus cum omnia semper membra pulsentur, et nulla piorum portio a conflictatione sit libera, ita ut periculis nec otia careant nec labores, quis inter fluctus maris navem diriget si gubernator abscedat? Quis ab insidiis luporum custodiet oves, si pastoris 104 cura non vigilet? Quis denique latronibus obsistet 225 et furibus, si speculatorem in prospectu explorationis locatum ab intentione sollicitudinis amor quietis abducat? Permanendum ergo est in opere credito et in labore suscepto: constanter tenenda est justitia et benigne praestanda clementia. Odio habeantur peccata, non homines. Corripiantur tumidi, tolerentur infirmi, et quod in peccatis severius castigari necesse est non saevientis plectatur animo, sed medentis. Ac si vehementior tribulatio incubuerit, non ita expavescamus quasi illi adversitati propriis sit viribus resistendum, cum et consilium nostrum et fortitudo sit Christus, ut sine quo nihil possumus per ipsum cuncta possimus, qui confirmans praedicatores Evangelii et sacramentorum ministros: Ecce ego, inquit, vobiscum sum omnibus diebus usque ad consummationem saeculi: et iterum: Haec, inquit, locutus sum vobis ut in me pacem habeatis; in hoc autem mundo tribulationem habebitis; sed confidite, quia ego vici mundum. Quas pollicitationes, quia sine dubio manifestae sunt, nullis debemus scandalis infirmare, ne electioni Dei videamur ingrati, cujus tam potentia sunt adjutoria quam vera promissa. De consultationibus autem dilectionis tuae, quas separatim conscriptas archidiaconus tuus detulit, quid sentiendum sit inter praesentes opportunius quaereretur, si nobis conspectus tui copiam praebuisses. Nam cum quaedam interrogationis modum videantur excedere, intelligo eas altiores esse colloquiis, quam scriptis: quia sicut quaedam sunt quae nulla possunt ratione convelli, ita multa sunt, quae aut pro consideratione aetatum aut pro necessitate rerum oporteat temperari, illa semper conditione servata, ut in his quae vel dubia fuerint aut obscura, id noverimus sequendum quod nec praeceptis evangelicis contrarium, nec decretis sanctorum Patrum inveniatur adversum.
 
 ### I. Quod non habeantur episcopi quos nec clerus elegit, nec populus exquisivit, nec provinciales episcopi consecrarunt. Si qui tamen clerici ab his pseudo-episcopis ordinentur, rata potest ordinatio talis existere.
 
 
-[0765C] {#pl.84.0765c}
+[765C] {#pl.84.765c}
 I. Quod non habeantur episcopi quos nec clerus elegit, nec populus exquisivit, nec provinciales episcopi consecrarunt. Si qui tamen clerici ab his pseudo-episcopis ordinentur, rata potest ordinatio talis existere.
 Nulla ratio sinit ut inter episcopos habeantur qui nec a clericis sunt electi, nec a plebibus expetiti, nec a provincialibus episcopis cum metropolitani judicio consecrati. Unde cum saepe quaestio de male accepto honore nascatur, quis ambigat nequaquam istis esse tribuendum, quod non doceatur fuisse collatum? Si qui autem clerici ab his 226 pseudo-episcopis in eis ecclesiis ordinati sunt quae ad proprios episcopos pertinebant, et ordinatio eorum cum consensu et judicio praesidentium facta est, potest rata haberi, ita ut in ipsis ecclesiis perseverent. Aliter autem vana habenda est consecratio, quae nec loco fundata est nec autore munita.
 
 ### II. Quod presbyteri aut diaconi, si in aliquo crimine prolapsi fuerint, non possint per manus impositionem poenitentiae remedium consequi.
 
 
-[0765D] {#pl.84.0765d}
+[765D] {#pl.84.765d}
 II. Quod presbyteri aut diaconi, si in aliquo crimine prolapsi fuerint, non possint per manus impositionem poenitentiae remedium consequi.
 Alienum est a consuetudine ecclesiastica ut qui in presbyterali honore aut diaconii gradu fuerint consecrati, ii pro crimine aliquo suo per manus impositionem remedium accipiant poenitendi, quod sine dubio ex apostolica traditione descendit secundum quod scriptum est: Sacerdos si peccaverit, quis orabit pro illo? Unde hujusmodi lapsis ad promerendam misericordiam Dei privata est expetenda secessio, ubi illis satisfactio, si fuerit digna, sit etiam fructuosa.
 
 ### III. Quod diaconi, sicut episcopus et presbyter, cessare debent ab opere conjugali, non tamen repudiare conjugia.
 
 
-[0766A] {#pl.84.0766a}
+[766A] {#pl.84.766a}
 III. Quod diaconi, sicut episcopus et presbyter, cessare debent ab opere conjugali, non tamen repudiare conjugia.
 Lex continentiae eadem est altaris ministris quae episcopis atque presbyteris; qui cum essent laici, sive lectores, licite et uxores ducere et filios procreare potuerunt. Sed cum ad praedictos pervenerint gradus, coepit eis non licere quod licuit. Unde ut id de carnali fiat spirituale conjugium, oportet eos nec dimittere uxores, et quasi non habeant [ Aem., habentes], sic habere, quo et salva sit charitas connubiorum, et cessent opera nuptiarum.
 
 ### IV. Quod aliud sit uxor, aliud concubina, nec erret quisquis filiam suam in matrimonium concubinam habenti tradiderit.
 
 
-[0766B] {#pl.84.0766b}
+[766B] {#pl.84.766b}
 IV. Quod aliud sit uxor, aliud concubina, nec erret quisquis filiam suam in matrimonium concubinam habenti tradiderit.
 Non omnis mulier viro juncta uxor est viri, quia nec omnis filius haeres est patris. Nuptiarum autem foedera inter ingenuos sunt legitima, et inter aequales, et multo prius hoc ipsum Domino constituente, quam initium Romani juris existeret. Itaque aliud est uxor, aliud concubina, 105 sicut aliud ancilla, aliud libera. Propter quod etiam Apostolus ad manifestandam harum personarum discretionem testimonium ponit ex Genesi, ubi dicitur Abrahae: Ejice ancillam et filium ejus; non enim haeres erit filius ancillae cum filio liberae. Unde cum societas nuptiarum ita ab initio constituta sit, ut praeter sexuum conjunctionem haberet in se Christi et Ecclesiae sacramentum, dubium non est eam mulierem non pertinere ad matrimonium, in qua docetur nuptiale non fuisse mysterium. Igitur cujuslibet loci clericus si filiam suam viro habenti concubinam in matrimonium dederit, non ita accipiendum est quasi eam conjugato dederit, nisi forte illa mulier et ingenua facta et dotata legitime et publicis nuptiis honestata 227 videatur. Paterno arbitrio viris injunctae 228 carent culpa, si mulieres quae a viris habebantur in matrimonio non fuerunt, quia aliud est nupta, aliud concubina.
 
 ### V. Quod non sit conjugii duplicatio quando ancilla rejecta uxor assumitur.
 
 
-[0766C] {#pl.84.0766c}
+[766C] {#pl.84.766c}
 V. Quod non sit conjugii duplicatio quando ancilla rejecta uxor assumitur.
 Ancillam a toro abjicere, et uxorem certae ingenuitatis accipere, non duplicatio conjugii, sed profectus est honestatis. Culpanda est sane talium negligentia, sed non penitus desperanda, ut crebris cohortationibus incitati, quod necessarie expetierunt, fideliter exsequantur. Nemo enim desperandus est dum in hoc corpore constitutus est, quia nonnunquam quod diffidentia aetatis differtur consilio maturiore perficitur.
 
 ### VI. De communione privatis et vita defunctis.
 
 
-[0766D] {#pl.84.0766d}
+[766D] {#pl.84.766d}
 VI. De communione privatis et vita defunctis.
 Horum causa Dei judicio reservanda est, in cujus manu fuit ut talium obitus usque ad communionis remedium differretur. Nos autem, quibus viventibus non communicavimus, mortuis communicare non possumus
 
@@ -2043,7 +2042,7 @@ Horum causa Dei judicio reservanda est, in cujus manu fuit ut talium obitus usqu
 VII. De his qui poenitentiam agere differunt.
 
 
-[0767A] {#pl.84.0767a}
+[767A] {#pl.84.767a}
 Dissimulatio haec potest non de contemptu esse remedii, sed de metu gravius delinquendi. Unde poenitentia, quae dilata est, cum studiosius petita fuerit, non negetur, ut quoquo modo ad indulgentiae medicinam anima vulnerata perveniat.
 
 ### VIII. Quod oporteat eum qui pro illicitis veniam poscit etiam a multis licitis abstinere.
@@ -2054,7 +2053,7 @@ Aliud quidem est debita justa reposcere, aliud propria perfectionis amore contem
 IX. Quod paenitenti nulla lucra negotiationis exercere conveniat.
 
 
-[0767B] {#pl.84.0767b}
+[767B] {#pl.84.767b}
 Qualitas lucri negotiantem aut excusat aut arguit, quia est et honestus quaestus et turpis. Verumtamen poenitenti utilius est dispendia pati, quam periculis negotiationis obstringi; quia difficile est inter vendentis ementisque commercium non intervenire peccatum.
 
 ### X. Quod ad militiam saecularem post poenitentiam redire non decet.
@@ -2065,7 +2064,7 @@ Contrarium est omnino ecclesiasticis regulis post poenitentiae actionem redire a
 XI. Quod adolescens si urgente quocunque periculo poenitentiam gessit, et non se continet, uxoris potest remedio sustineri.
 
 
-[0767C] {#pl.84.0767c}
+[767C] {#pl.84.767c}
 In adolescentia constitutus si urgente aut metu mortis aut captivitatis periculo poenitentiam gessit, et postea timens lapsum incontinentiae juvenilis copulam uxoris elegit, ne crimen fornicationis incurreret, rem videtur fecisse venialem, si praeter conjugem nullam omnino cognoverit. In quo tamen non regulam constituimus, sed quid sit tolerabilius aestimamus. Nam secundum veram cognitionem nihil magis congruit ei qui poenitentiam gessit quam castitas perseverans et mentis et corporis.
 
 ### XII. Quod si quis propositum monachi deseruerit, publica sit paenitentiae satisfactione purgandus.
@@ -2075,7 +2074,7 @@ Propositum monachi proprio arbitrio 106 ac voluntate susceptum deseri non potest
 ### XIII. Quod puellae, quae non coactae, sed voluntate propria, virginitatis propositum susceperunt, delinquunt cum nupserint, etsi nondum fuerint consecratae.
 
 
-[0768A] {#pl.84.0768a}
+[768A] {#pl.84.768a}
 XIII. Quod puellae, quae non coactae, sed voluntate propria, virginitatis propositum susceperunt, delinquunt cum nupserint, etsi nondum fuerint consecratae.
 Puellae, quae non parentum coactae imperio, sed ex spontaneo judicio virginitatis propositum atque habitum susceperunt, si postea nuptias eligunt, praevaricantur, etiamsi nondum eis gratia consecrationis accessit, cujus utique non fraudarentur munere, si in proposito permanerent.
 
@@ -2086,14 +2085,14 @@ Ambigi non potest magnum crimen admitti, ubi et propositum deseritur et consecra
 ### XV. De his qui dubitant utrum baptizati sint, eos necesse est baptizari.
 
 
-[0768B] {#pl.84.0768b}
+[768B] {#pl.84.768b}
 XV. De his qui dubitant utrum baptizati sint, eos necesse est baptizari.
 Si nulla exstant indicia inter propinquos aut familiares, nulla inter clericos, aut vicinos, quibus hi de quibus quaeritur baptizati fuisse doceantur, agendum est ut renascantur ne manifeste pereant: in quibus, quod non ostenditur gestum, ratio non sinit ut videatur iteratum. Qui autem possunt meminisse quod ad ecclesiam veniebant cum parentibus suis, possunt recordari an quod ab eorum parentibus dabatur acceperint. Sed si hoc etiam ab ipsa memoria alienum est, conferendum eis videtur quod collatum esse nescitur, quia non temeritas intervenit praesumptionis ubi est diligentia pietatis.
 
 ### XVI. Quod eos qui se baptizatos agnoscunt, sed in qua professione nesciunt, per manus impositionem suscipiantur.
 
 
-[0768C] {#pl.84.0768c}
+[768C] {#pl.84.768c}
 XVI. Quod eos qui se baptizatos agnoscunt, sed in qua professione 230 nesciunt, per manus impositionem suscipiantur.
 Hi autem, de quibus scripsisti, qui se baptizatos sciunt, sed cujus fidei fuerint qui eos baptizaverant se nescire profitentur, quoniam quolibet modo formam baptismatis acceperunt, baptizandi non sunt, sed per manus impositionem virtute Spiritus sancti, quam ab haereticis accipere non potuerunt, catholicis copulandi sunt.
 
@@ -2104,25 +2103,25 @@ Qui convivio solo Gentilium et escis immolatitiis usi sunt possunt jejuniis et m
 ### LXVII EPISTOLA EJUSDEM LEONIS AD ANASTASIUM THESSALONICENSEM EPISCOPUM
 
 
-[0768D] {#pl.84.0768d}
+[768D] {#pl.84.768d}
 LXVII EPISTOLA EJUSDEM LEONIS AD ANASTASIUM THESSALONICENSEM EPISCOPUM
 
 
-[0767] {#pl.84.0767}
+[767] {#pl.84.767}
 Leo episcopus urbis Romae Anastasio, episcopo Thessalonicensi.
 
 
-[0767D] {#pl.84.0767d}
+[767D] {#pl.84.767d}
 107 Quanta fraternitati tuae a beatissimi Petri apostoli auctoritate commissa sint, et quali etiam nostro tibi favore sint credita, si vera ratione perspiceres et justo examine ponderares, multum possemus de injunctae tibi sollicitudinis devotione gaudere. Quoniam sicut praecessores mei praecessoribus tuis, ita etiam ego dilectioni tuae priorum secutus exemplum vices mei moderaminis delegavi, ut curam, quam universis ecclesiis principaliter ex divina institutione debemus, imitator nostrae mansuetudinis effectus adjuvares, et longinquis a nobis provinciis praesentiam quodammodo nostrae visitationis impenderes, siquidem a continenti opportunoque prospectu promptum tibi esset agnoscere, quid in quibusque rebus vel tuo studio componeres, vel nostro judicio reservares. Nam cum majora negotia et difficiliores causarum exitus liberum tibi esset sub nostrae sententiae exspectatione suspendere, nec ratio tibi nec necessitas fuit in id quod mensuram tuam excederet deviandi. Abundant enim apud te monitorum scripta nostrorum, quibus te de omnium actionum temperantia frequenter instruximus, ut commendatas tibi Christi Ecclesias per exhortationem charitatis ad salubritatem obedientiae provocares. Quia etsi plerumque existit inter negligentes vel desides fratres quae oporteat majori auctoritate curari, sic tamen est adhibenda correptio [ Aem., Ger., correctio] ut semper sit salva dilectio. Unde et beatus apostolus Paulus ad ecclesiasticum regimen Timotheum imbuens dicit: Seniorem ne increpaveris, sed obsecra ut patrem, juvenes ut fratres, anus ut matres, juvenculas ut sorores in omni castitate. Quae moderatio si quibuscunque inferioribus membris ex apostolica institutione debetur, quanto magis fratribus et coepiscopis nostris sine offensione reddenda est? Et licet nonnunquam accedant quae in sacerdotalibus sunt reprehendenda personis, plus tamen erga corrigendos agat benevolentia quam severitas, plus cohortatio quam commotio, plus charitas quam potestas. Sed ab his qui quae sua sunt quaerunt, non quae Christi Jesu, facile ab hac lege disceditur, et dum dominari magis quam consulere subditis quaeritur, placet honor, inflat superbia, et quod provisum est ad concordiam tendit ad noxam. Quod ut necesse habeamus ita dicere, non de parvo animi dolore procedit. Me ipsum enim quodammodo trahi in culpam sentio, cum te a traditis tibi regulis immodice discessisse cognosco; qui si tuae existimationis parum diligens eras 231 , meae saltim famae parcere debuisti, ne quae tuo tantum facta sunt animo, nostro videantur gesta judicio. Relegat fraternitas tua paginas nostras, omniaque ad tuos emissa majores apostolicae sedis praesulum scripta decurrat, et vel a me vel a praecessoribus meis inveniet ordinatum quod a te cognovimus esse praesumptum.
 
 
-[0769D] {#pl.84.0769d}
+[769D] {#pl.84.769d}
 Venit namque ad nos cum episcopis provinciae suae frater noster Atticus veteris Epiri metropolitanus antistes, et de indignissima afflictione quam pertulit lacrymabili actione conquestus est coram astantibus diaconis tuis, qui querelis et fletibus nihil contra referendo ea quae nobis ingerebantur, fide non carere monstrabant. Legebatur quoque in litteris tuis, quas iidem diaconi detulerunt, quod frater Atticus Thessalonicam venisset, quodque consensum suum etiam scripturae professione signasset, ut de illo non aliud a nobis posset intelligi quam proprii arbitrii et spontanae devotionis fuisse quod venerat, quodque chartulam de obedientiae sponsione conscripserat, in cujus tamen chartulae mentione signum prodebatur injuriae. Non enim 108 necessarium fuerat ut obligaretur scripto, qui obedientiam suam ipso jam voluntarii adventus probabat [Esc. 3, Urg., probat] officio. Unde deplorationibus supra dictis haec verba epistolae tuae testimonium praebuerunt, et per hoc quod non est tacitum nudatum est illud quod silentio fuerat adopertum [ Bibl. Reg., opertum], additam scilicet Illyrici praefecturam et sublimissimam inter mundanos apices potestatem inhibitione insontis antistitis incitatam, ut missa exsecutione 232 terribili, quae omnia sibi officia publica ad effectum praeceptionis adjungeret, a sacris Ecclesiae adytis nullo vel falso insimulatus 233 crimine extraheretur sacerdos, cui non ob molestiam aegritudinis, non ob saevitiam hiemis darentur induciae, sed iter asperum et periculis plenum per invias nives agere cogeretur. Quod tanti laboris tantique discriminis fuit, ut ex his qui episcopum comitati sunt quidam defecisse dicantur. Multum stupeo, frater charissime, sed et plurimum doleo quod in eum, de quo nihil amplius indicaveras quam quod evocatus adesse differret 234 et excusationem infirmitatis obtenderet, tam atrociter et tam vehementer potueris commoveri, praesertim, cum etiam si tale aliquid mereretur, exspectandum tibi fuerat quid ad tua consulta rescriberem. Sed, ut video, bene de meis moribus aestimasti, et quam civilia pro conservanda sacerdotali concordia responsurus essem verissime praevidisti, et ideo motus tuos exsequi sine dilatione properasti, ne, cum moderationis nostrae aliud disponentia scripta sumpsisses, faciendi id quod factum est licentiam non haberes. An forte aliquod tibi facinus innotuerat, et metropolitanum episcopum novi apud te criminis pondus urgebat? At hoc quidem alienum ab illo esse etiam tu nihil ei objiciendo confirmas; sed etiam si quid grave intolerandumque committeret, nostra erat exspectanda censura, ut nihil prius ipse decerneres quam quid nobis placeret cognosceres 235 . Vices enim nostras ita tuae credimus charitati, ut in partem sis vocatus sollicitudinis, non in plenitudinem potestatis. Unde sicut multum nos ea quae a te pie sunt curata laetificant, ita nimium ea quae perperam sunt gesta contristant; et necesse est post multarum experimenta causarum sollicitius prospici et diligentius praecaveri, quatenus per spiritum charitatis et pacis omnis materia scandalorum de Ecclesiis Domini, quas tibi commendavimus, auferatur, praeeminente quidem in illis provinciis episcopatus tui fastigio, sed amputato totius usurpationis excessu.
 
 ### I. Ut metropolitanis sua jura serventur.
 
 
-[0771A] {#pl.84.0771a}
+[771A] {#pl.84.771a}
 I. Ut metropolitanis sua jura serventur.
 Igitur secundum sanctorum Patrum canones, Spiritu Dei conditos et totius mundi reverentia consecratos, metropolitanos singularum provinciarum episcopos, quibus ex delegatione nostra fraternitatis tuae cura praetenditur, jus traditae sibi antiquitus dignitatis intemeratum habere decernimus, ita ut a regulis praestitutis nulla aut negligentia aut praesumptione discedant.
 
@@ -2130,7 +2129,7 @@ Igitur secundum sanctorum Patrum canones, Spiritu Dei conditos et totius mundi r
 II. Quod a metropolitanis non laici, non digami, non viduarum mariti, sed irreprehensibiles ordinentur episcopi.
 
 
-[0771B] {#pl.84.0771b}
+[771B] {#pl.84.771b}
 In civitatibus, quarum rectores obierint, de substituendis episcopis haec forma servetur; ut is qui ordinandus est, etiam si bonae vitae testimonio fulciatur, non lateus, non neophytus, nec secundae conjugis sit maritus, aut qui unam quidem habeat, vel habuerit, sed nec qui sibi viduam copularit. Sacerdotum enim tam excellens est electio, ut haec, quae in aliis membris Ecclesiae non vocantur ad culpam, in illis tamen habeantur illicita.
 
 ### III. Quod subdiaconis carnale conjugium denegetur.
@@ -2140,67 +2139,67 @@ Nam cum extra clericorum ordinem constitutis nuptiarum societati et procreationi
 ### IV. Ut nullus invitis ordinetur episcopus .
 
 
-[0771C] {#pl.84.0771c}
+[771C] {#pl.84.771c}
 IV. Ut nullus invitis ordinetur episcopus 237 .
 Cum ergo de summi sacerdotis electione 109 tractabitur, ille omnibus praeponatur quem cleri plebisque consensus concorditer postularint, ita ut si in aliam forte personam partium se vota diviserint, metropolitani judicio is alteri 238 praeferatur qui majoribus et studiis juvatur et meritis: tantum ut nullus invitis et non petentibus ordinetur, ne plebs invita episcopum non optatum aut contemnat aut oderit, et fiat minus religiosa quam convenit, cui non licuerit habere quem voluit.
 
 ### V. Ut metropolitanus Epiri de erecto, quem est ordinaturus episcopum, ad Thessalonicensem pontificem referat, et de metropolitano electo similiter provinciales episcopi.
 
 
-[0771D] {#pl.84.0771d}
+[771D] {#pl.84.771d}
 V. Ut metropolitanus Epiri de erecto, quem est ordinaturus episcopum, ad Thessalonicensem pontificem referat, et de metropolitano electo similiter provinciales episcopi.
 
 
-[0772A] {#pl.84.0772a}
+[772A] {#pl.84.772a}
 De persona autem consecrandi episcopi, et de cleri plebisque consensu metropolitanus episcopus ad fraternitatem tuam perferat, quodque in provincia bene placuit scire te faciat, ut ordinationem rite celebrandam tua quoque firmet auctoritas, quae rectis dispositionibus nihil morae aut difficultatis debebit afferre, ne gregibus Domini diu desit cura pastorum. Metropolitano vero defuncto, cum in locum ejus alius fuerit subrogandus, provinciales episcopi ad civitatem metropolim convenire debebunt, ut omnium clericorum atque omnium civium voluntate discussa, ex presbyteris ejusdem ecclesiae vel ex diaconibus optimus eligatur, de cujus nomine ad tuam notitiam provinciales referant sacerdotes, impleturi vota poscentium, cum quod ipsis placuit tibi quoque placuisse cognoverint. Sicut enim justas electiones nullis dilationibus volumus fatigari, ita nihil permittimus te ignorante praesumi.
 
 ### VI. Ut bina per annos singulos provincialia episcoporum concilia celebrentur, et si res difficilis emerserit, nec fuerit Thessalonicensis episcopi judicio terminuta, ad Romanum referatur antistitem.
 
 
-[0772B] {#pl.84.0772b}
+[772B] {#pl.84.772b}
 VI. Ut bina per annos singulos provincialia episcoporum concilia celebrentur, et si res difficilis emerserit, nec fuerit Thessalonicensis episcopi judicio terminuta, ad Romanum referatur antistitem.
 De conciliis autem episcopalibus non aliud indicimus quam sancti Patres salubriter ordinarunt, ut scilicet bini conventus per annos singulos habeantur, in quibus de omnibus querelis quae inter diversos Ecclesiae ordines nasci adsolent, judicetur: ac si forte inter ipsos qui praesunt de majoribus, quod absit, peccatis causa nascitur, quae provinciali nequeat examine definiri, fraternitatem tuam de totius negotii qualitate metropolitanus curabit instruere, ut si coram positis partibus nec tuo fuerit res sopita judicio, ad nostram cognitionem quidquid illud est transferatur.
 
 ### VII. Ut si quis episcopus suam deserens civitatem majorem sedem ambitus causa petierit, nec illam obtinere poterit, et sua carebit .
 
 
-[0772C] {#pl.84.0772c}
+[772C] {#pl.84.772c}
 VII. Ut si quis episcopus suam deserens civitatem majorem sedem ambitus causa petierit, nec illam obtinere poterit, et sua carebit 239 .
 Si quis autem episcopus civitatis suae mediocritate despecta administrationem loci celebrioris ambierit, et ad majorem se plebem quacunque ratione transtulerit, a cathedra quidem pellatur aliena, sed carebit et propria; ut nec illis praesideat, quos per avaritiam concupivit, nec illis quos per superbiam sprevit. Suis igitur terminis quisque 240 contentus sit, nec supra mensuram juris sui affectet augeri.
 
 ### VIII. Ut nullus alienum clericum sollicitare vel tenere praesumat, suo episcopo non praebente consensum.
 
 
-[0772D] {#pl.84.0772d}
+[772D] {#pl.84.772d}
 VIII. Ut nullus alienum clericum sollicitare vel tenere praesumat, suo episcopo non praebente consensum.
 Alienum clericum, invito episcopo ipsius, nemo suscipiat, nemo sollicitet nisi forte ex placito 241 charitatis id inter dantem, accipientemque conveniat. Nam gravis injuriae reus est qui de fratris Ecclesia id quod est utilius aut pretiosius audeat vel allicere vel tenere. Itaque si intra provinciam res agitur, transfugam clericum ad ecclesiam suam metropolitanus redire compellat. Si autem longius recessit, tui praecepti auctoritate revocabitur, ut nec cupiditati nec ambitioni occasio relinquatur.
 
 ### IX. Ut in evocandis provincialibus episcopis a Thessalonicensi pontifice moderatio conservetur, ne sub hoc colore sacerdotalis honor contumeliis addicatur. Nec amplius quam bim de provinciis episcopi, quos metropolitani probaverint, dirigantur
 
 
-[0773A] {#pl.84.0773a}
+[773A] {#pl.84.773a}
 IX. Ut in evocandis provincialibus episcopis a Thessalonicensi pontifice moderatio conservetur, ne sub hoc colore sacerdotalis honor contumeliis addicatur. Nec amplius quam bim de provinciis episcopi, quos metropolitani probaverint, dirigantur
 In vocandis autem ad te episcopis moderatissimum te esse volumus, ne per majoris diligentiae speciem fraternis gloriari 242 videaris injuriis. Unde si causa aliqua major exstiterit, ob quam rationabile ac necessarium sit fraternum advocare conventum, binos de singulis provinciis episcopos, quos metropolitani crediderint esse mittendos, 110 ad fraternitatem tuam venire sufficiat.
 
 ### X. Ut non amplius ab statuto concilii tempore quam dies quindecim remorentur episcopi, et si inter eos de negotio fuerit oborta contentio, cuncta Romano pontifici sub gestorum insinuatione pandantur, ut ab eo quod Deo placuerit ordinetur.
 
 
-[0773B] {#pl.84.0773b}
+[773B] {#pl.84.773b}
 X. Ut non amplius ab statuto concilii tempore quam dies quindecim remorentur episcopi, et si inter eos de negotio fuerit oborta contentio, cuncta Romano pontifici sub gestorum insinuatione pandantur, ut ab eo quod Deo placuerit ordinetur.
 Ita ut a praestituto tempore non ultra quindecim dies qui convenerint retardentur. Si autem in eo quod cum fratribus tractandum definiendumve credideris, diversae horum fuerint a tua voluntate sententiae; ad nos omnia sub gestorum testificatione referantur, ut remotis ambiguitatibus quod Deo placeat decernatur. Ad hunc enim finem omnem affectum nostrum curamque dirigimus, ut quod ad unitatem concordiae et quod ad custodiam pertinet disciplinae nulla dissensione violetur, nulla desidia negligatur. Et te igitur, frater dilectissime, et eos fratres nostros, qui de tuis offenduntur excessibus, cum tamen non sit omnibus similis materia querelarum hortor et moneo ut quae pie sunt ordinata salubriterque disposita nulla concertatione turbentur. Nemo quod suum est quaerat, sed quod alterius, et sicut ait Apostolus: Unusquisque proximo suo placeat in bonum ad aedificationem. Non enim poterit unitatis nostrae firma esse compago, nisi nos ad inseparabilem soliditatem vinculum charitatis astrinxerit; quia sicut in uno corpore multa membra habemus, omnia autem membra non eumdem actum habent, ita multi unum corpus sumus in Christo, singuli autem alter alterius membra. Connexio totius corporis unam sanitatem, unam pulchritudinem facit, et haec quidem connexio totius corporis unanimitatem requirit, sed praecipue exigit concordiam sacerdotum. Quibus etsi dignitas communis non est, tamen ordo generalis est, quoniam et inter beatissimos apostolos in similitudine honoris fuit quaedam discretio potestatis, et cum omnium par esset electio, uni tamen datum est ut caeteris praeemineret. De qua forma episcoporum quoque est orta distinctio, et magna ordinatione provisum est, ne omnes sibi omnia vindicarent, sed essent in singulis provinciis singuli, quorum inter fratres haberetur prima sententia: et rursum quidam in majoribus urbibus constituti sollicitudinem susciperent ampliorem, per quos ad unam patris 243 sedem universalis Ecclesiae cura conflueret, et nihil usquam a suo capite dissideret. Qui ergo scit se quibusdam praepositum non moleste ferat aliquem sibi esse praelatum, sed obedientiam quam exigit etiam ipse dependat, et sicut non vult gravis oneris sarcinam ferre, ita non audeat alii importabile pondus imponere. Discipuli enim sumus humilis et mitis Magistri dicentis: Discite a me quia mitis sum et humilis corde, et invenietis requiem animabus vestris. Jugum enim meum suave est, et onus meum leve est. Quod quomodo experiemur, nisi et illud in observantiam veniat, quod idem Dominus ait: Qui major est vestrum, erit minister vester; qui autem se exaltat 244 , humiliabitur, et qui se humiliat exaltabitur?
 
 ### LXVIII EPISTOLA EJUSDEM LEONIS AD NICETAM AQUILEIENSEM EPISCOPUM.
 
 
-[0774C] {#pl.84.0774c}
+[774C] {#pl.84.774c}
 LXVIII EPISTOLA EJUSDEM LEONIS AD NICETAM AQUILEIENSEM EPISCOPUM.
 
 
-[0773] {#pl.84.0773}
+[773] {#pl.84.773}
 Leo episcopus Nicetae episcopo Aquileiensi salutem.
 
 
-[0773D] {#pl.84.0773d}
+[773D] {#pl.84.773d}
 111 Regressus ad nos filius meus Adeodatus, sedis nostrae diaconus, dilectionem tuam poposcisse memoravit, ut de his a nobis auctoritatem sedis apostolicae acciperes, quae quidem magnam difficultatem dijudicationis videntur afferre. Sed pro inspectione temporalium necessitatum adhibenda curatio est, ut vulnera quae adversione hostilitatis illata sunt religionis maxime ratione sanentur.
 
 ### I. Quod debeant feminae, quae captis viris nupserant aliis, regressis de captivitate viris, prioribus copulari, ut quod suum est unusquisque recipiat.
@@ -2210,14 +2209,14 @@ Cum ergo per bellicam cladem et per gravissimos hostilitatis incursus ita quaeda
 ### II. Quod non probetur esse culpabilis qui uxorem capti in matrimonio videtur esse sortitus.
 
 
-[0775A] {#pl.84.0775a}
+[775A] {#pl.84.775a}
 II. Quod non probetur esse culpabilis qui uxorem capti in matrimonio videtur esse sortitus.
 Nec tamen culpabilis judicetur et tanquam alieni juris pervasor, qui personam ejus mariti, qui jam non esse aestimabatur, assumpsit. Sic enim multa quae ad eos qui in captivitatem ducti sunt pertinebant in jus alienum transire potuerunt, et tamen plenum justitiae est ut iisdem reversis propria reformentur. Quod si in mancipiis, vel in agris, aut etiam in domibus ac possessionibus rite servatur; quanto magis in conjugiorum redintegrationem faciendum est, ut quod bellica necessitate turbatum est pacis remedio reformetur?
 
 ### III. Ut si viri de captivitate regressi intemperantia uxorum offensi non fuerint, et voluerint eas in conjugium recipere, liberam habeant facultatem.
 
 
-[0775B] {#pl.84.0775b}
+[775B] {#pl.84.775b}
 III. Ut si viri de captivitate regressi intemperantia uxorum offensi non fuerint, et voluerint eas in conjugium recipere, liberam habeant facultatem.
 Et ideo si viri post longam captivitatem reversi ita in dilectione suarum conjugum perseverant, ut eas cupiant in suum redire consortium, omittendum est et inculpabile judicandum quod necessitas intulit, et restituendum quod fides poscit.
 
@@ -2228,36 +2227,36 @@ Si autem aliquae mulieres ita posteriorum virorum amore sunt captae, ut malint h
 ### V. Captivis aut terrore, aut fame, non veneratione cibos immolatitios edere compulsis poenitentia concedenda.
 
 
-[0775C] {#pl.84.0775c}
+[775C] {#pl.84.775c}
 V. Captivis aut terrore, aut fame, non veneratione cibos immolatitios edere compulsis poenitentia concedenda.
 De his autem Christianis qui inter eos a quibus fuerant captivati immolatitiis cibis asseruntur esse polluti, consultationi charitatis tuae hoc etiam respondendum esse credimus, ut poenitentiae satisfactione purgentur, quae non tam temporis longitudine, quam cordis compunctione [ Aem., contritione] pensanda est. Et sive hoc terror extorserit, sive fames suaserit, non dubitetur abolendum, cum hujusmodi cibus pro metu aut indigentia, non pro religionis veneratione, sit sumptus.
 
 ### VI. Quod hi qui ad iterationem baptismi vel vi, vel timore coacti animos inclinarunt, poenitentiae sint sublevandi remedio, et ut senilis aetatis, periculorum quoque et aegritudinum, caeterarumque necessitatum habeatur sollicita consideratione respectus.
 
 
-[0776A] {#pl.84.0776a}
+[776A] {#pl.84.776a}
 VI. Quod hi qui ad iterationem baptismi vel vi, vel timore coacti animos inclinarunt, poenitentiae sint sublevandi remedio, et ut senilis aetatis, periculorum quoque et aegritudinum, caeterarumque necessitatum habeatur sollicita consideratione respectus.
 Hi vero, de quibus similiter dilectio tua nos credidit consulendos, qui ad iterandum baptismum vel metu coacti vel errore traducti sunt, et nunc se contra catholicae fidei sacramentum egisse cognoscunt, ea est custodienda moderatio, qua in societatem nostram non nisi per poenitentiae remedium et per impositionem manus episcopalis communionis recipiant unitatem, temporis poenitudinis habita moderatione tuo constituenda judicio, prout conversorum animos perspexeris esse devotos, pariter etiam habens aetatis senilis intuitum, et periculorum quorumque aut aegritudinum respiciens necessitates: in quibus si quis ita graviter urgeatur, ut, dum adhuc poenitet, de salute ipsius desperatur, oportet ei per sacerdotalem sollicitudinem 246 communionis gratia subveniri.
 
 ### VII. Ut hi qui ab haereticis baptizati sunt sola sancti Spiritus invocatione firmentur.
 
 
-[0776B] {#pl.84.0776b}
+[776B] {#pl.84.776b}
 VII. Ut hi qui ab haereticis baptizati sunt sola sancti Spiritus invocatione firmentur.
 Nam hi qui baptismum ab haereticis acceperunt, cum baptizati antea non fuissent, sola sancti Spiritus invocatione per impositionem manus confirmandi sunt, quia formam tantum baptismi sine sanctificationis virtute sumpserunt. Et hanc regulam, ut scitis, servandam in omnibus Ecclesiis praedicamus, ut lavacrum semel initum nulla iteratione violetur, dicente Apostolo: Unus Deus, una fides, unum baptisma; cujus ablutio nulla iteratione temeranda est, sed, ut diximus, sola sanctificatio sancti Spiritus invocanda, ut quod ab haereticis nemo accipit, a catholicis sacerdotibus consequatur. Hanc autem epistolam nostram, quam ad consultationem 247 tuae fraternitatis emisimus, ad omnes fratres et comprovinciales tuos episcopos facies pervenire, ut ad omnium observantiam data prosit auctoritas.
 
 ### LXIX EPISTOLA EJUSDEM LEONIS AD AFRICANOS EPISCOPOS.
 
 
-[0776D] {#pl.84.0776d}
+[776D] {#pl.84.776d}
 LXIX EPISTOLA EJUSDEM LEONIS AD AFRICANOS EPISCOPOS.
 
 
-[0775] {#pl.84.0775}
+[775] {#pl.84.775}
 Leo universis episcopis per Africam constitutis in Domino salutem.
 
 
-[0775D] {#pl.84.0775d}
+[775D] {#pl.84.775d}
 113
 I. Ne illicitae personae ad episcopatum promoveantur.
 Cum in ordinationibus sacerdotum quaedam apud vos illicite usurpata crebrior fama narraret, ratio pietatis exigit, ut pro sollicitudine quam universae Ecclesiae ex divina institutione dependimus, rerum fidem studuerimus agnoscere. Vicem curae nostrae fratri et consacerdoti nostro Potentio injungentes praecipimus, qui de episcopis quorum culpabilis ferebatur electio quid veritas haberet inquireret, nobisque omnia fideliter indicaret. Unde quia idem plenissime cuncta reseravit, et sub quibus qualibusque rectoribus quaedam Christi plebs in partibus provinciae Caesariensis habeatur, sincera nobis relatione patefecit, necessarium fuit ut dolorem cordis nostri, quo pro dominicorum gregum periculis aestuamus, datis ad vos litteris prompserimus; mirantes tantum apud vos per occasionem temporis impacati aut ambituum praesumptionem, aut tumultum valuisse popularem, ut indignis quibusque et longe extra sacerdotale meritum constitutis pastorale fastigium et gubernatio Ecclesiae crederetur. Non est hoc consulere populis sed nocere, nec praestare regimen sed augere discrimen. Integritas enim praesidentium salus est subditorum, et ubi est incolumitas obedientiae, ibi sana est forma doctrinae. Principatus autem, quem aut seditio extorsit, aut ambitus occupavit, etiam si moribus atque actibus non offendit, ipsius tamen initii sui est perniciosus exemplo: et difficile est, ut bono peragantur exitu quae malo sunt inchoata principio. Quod si in quibuslibet Ecclesiae gradibus providenter scienterque curandum est, ut in Domini domo nihil sit inordinatum, nihilque praeposterum; quanto magis elaborandum est, ut in electione ejus qui supra omnes gradus constituitur non erretur? Nam totius familiae status et ordo nutabit, si quod requiritur in corpore non inveniatur in capite. Ubi est illa beati apostoli Pauli per Spiritum Dei emissa praeceptio, qua in persona Timothei omnium sacerdotum Christi numerus eruditur, et proinde unicuique nostrum dicitur: Manus cito nemini imposueris, neque communicaveris peccatis alienis? Quid est cito manus nemini imposueris, nisi ante aetatem maturitatis, ante tempus examinis, ante meritum laboris, ante experientiam disciplinae sacerdotalem honorem tribuere non probatis? Et quid est communicare peccatis alienis, nisi talem effici ordinantem qualis ille est qui non meruit ordinari? Sicut enim boni operis sibi comparat fructum qui rectum scrutatur in eligendo sacerdote judicium; ita gravi semetipsum afficit damno qui ad suae dignitatis collegium sublimat indignum. Non enim in cujusquam persona praetermittendum est quod institutis generalibus continetur, nec putandus est honor ille legitimus qui fuerit de praevaricatione collatus. Dicente enim Apostolo, ut inter electionis regulas is episcopus ordinetur quem unius uxoris virum fuisse aut esse constiterit, tam sacra semper habita est ista praeceptio, ut etiam de muliere sacerdotis eligendi eadem intelligeretur servanda conditio, ne forte illa priusquam in matrimonium ejus veniret qui aliam non habuisset uxorem alterius viri esset experta conjugium. Quis igitur dissimulare audeat quod in tanti sacramenti perpetratur injuriam, cum huic magno venerandoque mysterio, nec legis quidem statuta defuerint, quibus evidenter est definitum, ut virginem sacerdos accipiat, et alterius torum nesciat conjugis quae uxor est futura pontificis? Jam tunc enim in sacerdotibus figurabatur Christi et Ecclesiae spirituale conjugium, ut quoniam vir caput est mulieris, discat sponsa Verbi non alium virum nosse quam Christum, qui 114 merito unam elegit, unam diligit, et aliam praeter ipsam suo consortio non adjungit. Si ergo etiam in Veteri Testamento haec sacerdotalium conjugiorum forma servata est, quanto magis sub revelata jam gratia constituti apostolicis debemus servire praeceptis, ut quamlibet quis bonis moribus praeditus et sanctis operibus inveniatur ornatus, nequaquam tamen vel ad diaconii gradum, vel ad presbyterii honorem, vel ad episcopatus culmen ascendat, si aut ipsum non unius uxoris virum, aut uxorem ejus non unius viri fuisse constiterit? Monente vero Apostolo atque dicente: Hi autem probentur primo, et sic ministrent, quid aliud intelligendum putamus, nisi ut in his provectionibus non solum matrimoniorum privilegia, sed etiam laborum merita cogitemus, ne aut a baptismo rudibus, aut a saeculari actu repente conversis officium pastorale credamus, cum per omnes gradus militiae Christianae de incrementis profectuum debeat aestimari, an possint cuique majora committi? Merito beatorum Patrum venerabiles sanctiones, cum de sacerdotum electione loquerentur, eos demum idoneos sacris administrationibus censuerunt, quorum omnis aetas a puerilibus exordiis usque ad provectiores annos per disciplinae ecclesiasticae stipendia cucurrisset, ut unicuique testimonium prior vita praeberet, nec posset de ejus provectione dubitari cui pro laboribus multis, pro moribus castis, pro actibus strenuis celsioris loci praemium deberetur. Si enim ad honores mundi sine suffragio temporis, sine merito laboris indignum est pervenire, et notari ambitus solent quos probitatis documenta non adjuvant, quam diligens et quam prudens habenda est dispensatio divinorum munerum et coelestium dignitatum, ne in aliquo apostolica et canonica decreta violentur, et his Ecclesia Domini regenda credatur qui legitimarum institutionum nescii, et totius humilitatis ignari, non ab infimis sumere incrementum, sed a summis volunt habere principium, cum valde iniquum sit et absurdum, ut imperiti magistris, novi antiquis, et rudes praeferantur emeritis? In domo quidem magna necesse est ut, sicut Apostolus dixit, vasa diversa sint, quaedam aurea et argentea, quaedam vero lignea et fictilia. Sed horum ministerium pro materiae qualitate dividitur, nec qui est pretiosorum, idem usus est vilium. Nam inordinata erunt omnia; si fictilia aureis, et lignea praeferantur argenteis. Sicut autem in ligneis et fictilibus eorum hominum species figuratur, qui nullis adhuc virtutibus nitent; ita in aureis et in argenteis hi sine dubio declarantur, qui per longum eruditionis ignem, et per fornacem diuturni laboris excocti aurum probatum et argentum purum esse meruerunt. Quibus si merces pro devotione non redditur, omnis obedientia solvitur, omnis ordo turbatur, dum in Ecclesia qui nullum subierunt ministerium perverso eligentium judicio indebitum obtinent principatum. Cum ergo inter vos 248 tantum valuerint aut studia popularium, aut ambitus superborum, ut non solum laicos, sed etiam secundarum uxorum viros, aut viduarum maritos ad officium cognoscamus pastorale provectos: nonne apertissimae exigunt causae, ut Ecclesias in quibus ista commissa sunt judicio severiori purgemus, et non solum in tales praesules, sed etiam in ordinatores eorum digna districtio moveatur? Sed circumstat nos hinc mansuetudo clementiae, hinc censura justitiae. Et quia universae viae Domini misericordia et veritas, cogimur secundum sedis apostolicae pietatem ita nostram temperare sententiam, ut trutinato pondere delictorum, quae constat non unios esse mensurae, quaedam definiamus utcunque toleranda, quaedam vero penitus amputanda. Eos enim qui vel secundas nuptias inierunt vel viduarum se conjugio sociarunt, in sacerdotio manere non patimur, et multo magis illum qui simul duarum est maritus uxorum, vel illum qui a prima uxore dimissus alteram duxisse perhibetur, privandos honore decernimus. Caeteros vero quorum provectio hoc tantum reprehensionis incurrit quod ex laicis ad officium episcopale electi [ Bibl. Reg., delecti] sunt, neque ex hoc quod uxorem habent possunt esse culpabiles, susceptum sacerdotium tenere permittimus, non praejudicantes apostolicae sedis statutis, nec praecessorum nostrorum nostrisque decretis, quibus salubriter constitutum est, ne primum vel secundum in Ecclesia gradum, aut tertium quisquam laicorum quibuslibet suffragiis fultus ascendat, priusquam ad hoc meritum per legitima augmenta perveniat. Quod enim nunc utcunque veniabile est, inultum postmodum esse non poterit, si quisquam id quod omnino interdicimus usurpare praesumpserit, quia remissio peccati non dat licentiam delinquendi, nec quod potuit aliqua ratione concedi amplius patiemur impune committi.
@@ -2265,21 +2264,21 @@ Cum in ordinationibus sacerdotum quaedam apud vos illicite usurpata crebrior fam
 ### II. De Donato Novatianorum episcopo, et de Maximo ex Donatistis.
 
 
-[0779C] {#pl.84.0779c}
+[779C] {#pl.84.779c}
 II. De Donato Novatianorum episcopo, et de Maximo ex Donatistis.
 Donatum autem Salacinensem ex Novatiano cum sua, ut comperimus, plebe 115 conversum ita dominico volumus gregi praesidere, ut libellum fidei suae ad nos meminerit dirigendum, quo et Novatiani dogmatis damnet errorem, et plenissime confiteatur catholicam veritatem. Maximum quoque ex laico, licet reprehensibiliter ordinatum, tamen si Donatista jam non est, et ab spiritu schismaticae pravitatis alienus est, ab episcopali, quam quoquo modo adeptus est, non repellimus dignitate, ita ut ipse libello ad nos edito catholicum se esse demonstret 250 .
 
 ### III. De Aggaro et Tiberiano, qui ex laicis fuerunt ordinati.
 
 
-[0780A] {#pl.84.0780a}
+[780A] {#pl.84.780a}
 III. De Aggaro 251 et Tiberiano, qui ex laicis fuerunt ordinati.
 De Aggaro vero et Tiberiano, quorum a caeteris qui ex laicis ordinati sunt in hoc causa diversa est, quod eorum ordinationi atroces tumultus et saevae seditiones memorantur esse famulatae, vestro judicio cuncta committimus, ut relata habiti apud vos examinis fide, quid de supradictis statuendum sit scire possimus.
 
 ### IV. De virginibus sacris quae vim barbaricam pertulerunt .
 
 
-[0780B] {#pl.84.0780b}
+[780B] {#pl.84.780b}
 IV. De virginibus sacris quae vim barbaricam pertulerunt 252 .
 Illae autem famulae Dei quae integritatem pudoris oppressione barbarica perdiderunt laudabiliores erunt in humilitate ac verecundia, si se incontaminatis non audeant comparare virginibus. Quamvis enim omne peccatum ex voluntate nascatur, et potuerit corruptione carnis mens invita non pollui, minus tamen hoc illis oberit, si quod potuerunt animo non admittere doleant se vel corpore perdidisse.
 
@@ -2290,121 +2289,121 @@ Cum itaque de omnibus quae fratris nostri Potentii relatio continebat, plenissim
 ### LXX EPISTOLA EJUSDEM LEONIS AD THEODORUM FOROJULIENSEM EPISCOPUM. Ut his qui in exitu sunt poenitentia et communio non negetur.
 
 
-[0780C] {#pl.84.0780c}
+[780C] {#pl.84.780c}
 LXX EPISTOLA EJUSDEM LEONIS AD THEODORUM FOROJULIENSEM EPISCOPUM. Ut his qui in exitu sunt poenitentia et communio non negetur.
 
 
-[0779] {#pl.84.0779}
+[779] {#pl.84.779}
 Leo Theodoro episcopo Forojuliensi salutem.
 
 
-[0779D] {#pl.84.0779d}
+[779D] {#pl.84.779d}
 Sollicitudinis quidem tuae iste ordo esse debuerat, ut cum metropolitano tuo primitus de eo quod quaerendum esse videbatur conferres, ac si id quod ignorabat dilectio tua etiam ipse nesciret, instrui vos pariter posceretis: quia in causis quae ad generalem 116 observantiam pertinent, nihil sine primatibus oportet inquiri. Sed quomodo instruatur ambiguitas consulentis, vel quid de poenitentium statu ecclesiastica habeat regula, non tacebo. Multiplex misericordia Dei ita lapsibus humanis subvenit, ut non solum per baptismi gratiam, sed etiam per poenitentiae medicinam spes vitae reparetur aeternae, ut qui regenerationis dona violassent, proprio se judicio condemnantes, ad remissionem criminum pervenirent, sic divinae bonitatis praesidiis ordinatis, ut indulgentia Dei nisi supplicationibus sacerdotum nequeat obtineri. Mediator enim Dei et hominum homo Dominus Jesus Christus hanc praepositis Ecclesiae tradidit potestatem, ut et confitentibus poenitentiae sanctionem darent, et eadem salubri satisfactione purgatos ad communionem sacramentorum per januam reconciliationis admitterent. Cui utique operi incessabiliter ipse Salvator intervenit, nec unquam ab his abest: Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi; ut si quid per servitutem nostram bono ordine et grato impletur effectu, non ambigamus per sanctum Spiritum nobis fuisse donatum. Si autem aliquis eorum pro quibus Domino supplicamus, quocunque interceptus obstaculo a munere indulgentiae praesentis exciderit, et priusquam ad constituta remedia perveniret temporalem vitam humana conditione finierit, quod manens in corpore non recepit, consequi exutus carne non poterit. Nec necesse est nos eorum qui obierint meritum actusque discutere, cum Dominus noster, cujus judicia nequeunt comprehendi, quod sacerdotem implere ministerium non sinivit suae justitiae reservaret: ita potestatem suam timeri volens, ut hic terror omnibus prosit, et quod quibusdam tepidis aut negligentibus accidit nemo non metuat. Multum enim utile ac necessarium est ut peccatorum reatus ante ultimum diem sacerdotali supplicatione solvatur. His autem qui in tempore necessitatis et in periculi urgentis instantia praesidium poenitentiae et mox reconciliationis implorant nec satisfactio interdicenda est, nec reconciliatio deneganda, quia misericordiae Dei nec mensuras possumus ponere, nec tempora definire, apud quem nullas patitur veniae moras vera conversio, dicente Dei Spiritu per prophetam: Cum conversus ingemueris, tunc salvus eris; et alibi: Dic tu iniquitates tuas prior, ut justificeris; item: Quia apud Dominum misericordia est, et copiosa apud eum redemptio. In dispensandis itaque Dei donis non debemus esse difficiles; nec se accusantium gemitus lacrymasque negligere, cum ipsam poenitendi affectionem ex Dei credamus inspiratione conceptam, dicente Apostolo: Ne forte det illis Deus poenitentiam, ut resipiscant a diaboli laqueis, a quo captivi tenentur in ipsius voluntate. Unde oportet unumquemque Christianum conscientiae suae habere judicium, ne de die in diem differat ad Dominum converti, nec satisfactionis sibi tempus in vitae suae finem constituat, quem periculose ignorantia humana concludit, ut ad paucarum horarum spatium se reservet incertum; et cum possit pleniore satisfactione indulgentiam promereri, illius temporis angustias eligat quo vix inveniat spatium vel confessio poenitentis vel reconciliatio sacerdotis. Ita ergo etiam talium necessitati auxiliandum est, ut nec actio illis poenitentiae nec communionis gratia denegetur, si eam etiam amisso vocis officio per indicia integri sensus quaerere comprobentur. Quod si ita aliqua aegritudine fuerint aggravati, ut quod paulo ante poscebant sub praesentia sacerdotis significare non valeant, testimonia eis fidelium circumstantium prodesse debebunt, ut simul tamen et poenitentiae et reconciliationis beneficium consequantur, servata tamen regula canonum circa eorum personas, qui in Dominum a fide discedendo 253 peccaverunt. Haec autem, frater, quae ad interrogationem dilectionis tuae ideo respondi ne aliquid contrarium sub ignorantiae excusatione gereretur, in metropolitani tui notitiam facies pervenire, ut si qui forte sunt fratrum, qui de his antea putaverunt ambigendum, per ipsum de omnibus quae ad te scripta sunt innotescat. Datum III Idus Junias [Tol. 2, Julias], Herculano viro clarissimo consule.
 
 ### LXXI EPISTOLA EJUSDEM LEONIS AD LEONEM RAVENNENSEM EPISCOPUM.
 
 
-[0782C] {#pl.84.0782c}
+[782C] {#pl.84.782c}
 LXXI EPISTOLA EJUSDEM LEONIS AD LEONEM RAVENNENSEM EPISCOPUM.
 
 
-[0781] {#pl.84.0781}
+[781] {#pl.84.781}
 Leo Leoni episcopo Ravennensi salutem.
 
 
-[0781C] {#pl.84.0781c}
+[781C] {#pl.84.781c}
 117 Frequenter quidem in diversarum ambiguo quaestionum titubantia fratrum corda, spiritu Dei instruente, solidavimus, responsionis formam vel ex sacrarum Scripturarum disciplinis vel ex Patrum regulis colligentes, sed nuper in synodo novum et inauditum antea genus consultationis exortum est.
 
 ### I. De parvulis qui in captivitatem devenerunt, et baptismi gratiam non reminiscuntur.
 
 
-[0781D] {#pl.84.0781d}
+[781D] {#pl.84.781d}
 I. De parvulis qui in captivitatem devenerunt, et baptismi gratiam non reminiscuntur.
 Nam quorumdam fratrum suggestione comperimus aliquos captivorum ad sedes suas libertate redeuntes, qui scilicet in captivitatem illa aetate pervenerunt, quae nullius rei firmam poterit habere notitiam, remedium quidem implorare baptismatis; sed, utrum ejusdem mysterii ante sacramenta perceperint per infantiae scientiam non posse reminisci: et ideo sub hoc latentis recordationis incerto animas suas in discrimen adduci, dum sub specie cautionis negatur his gratia, quae ideo non impenditur quia putatur impensa. Cum itaque tribuere talibus dominici sacramenta mysterii non immerito quorumdam fratrum formido dubitaret, in synodali, ut diximus, coetu formam hujus consultationis accepimus, quam diligentius discuti et pro uniuscujusque sensu sollicita volumus ratione tractari, quo ad veritatem habita cognitione multorum certius pervenire possimus. Eadem ergo quae in sensum nostrum divina inspiratione venerunt frequens etiam fratrum firmavit assensio. Imprimis itaque providere debemus ne, dum speciem quamdam cautionis tenemus, damnum regenerandarum incidamus animarum. Quis enim ita sit suspicionibus suis deditus, ut verum esse definiat quod Domini manifestatione cessante ex opinione ambigua suspicatur? Cum itaque baptizatum se nec ille recordetur, qui regenerationis est cupidus, nec alter attestari de eo possit qui nesciat consecratum, nihil est in quo peccatum possit obrepere, cum in hac parte conscientiae suae nec ille reus sit qui consecratur, nec ille qui consecrat. Scimus quidem inexpiabile esse facinus quoties juxta haereticorum damnata a sanctis Patribus instituta cogitur aliquis lavacrum, quod regenerandis semel tributum est, bis subire, apostolica reclamante doctrina, quae nobis unam praedicat in unitate Deitatem, unam in fide confessionem, unum in baptismate sacramentum. Sed in hoc nihil simile formidatur, quoniam non potest in iterationis crimen venire quod factum esse omnino nescitur. Atque ideo quoties persona talis inciderit, sollicita primum examinatione discutite et longo tempore, nisi forte supremus finis imminet, indagate, utrum nemo penitus sit qui testimonio suo juvare possit ignorantiam nescientis. Et cum constiterit hunc qui baptismatis indiget sacramento sola inaniter suspicione prohiberi, accedat intrepidus ad consequendam gratiam cujus in se nullum scit esse vestigium: nec vereamur huic januam salutis aperire, quam nunquam ante docetur ingressus.
 
 ### II. Ut ab haereticis baptizatus per manus impositionem accipiat Spiritum sanctum.
 
 
-[0784A] {#pl.84.0784a}
+[784A] {#pl.84.784a}
 II. Ut ab haereticis baptizatus per manus impositionem accipiat Spiritum sanctum.
 Quod si ab haereticis baptizatum quempiam fuisse constiterit, erga hunc nullatenus sacramentum regenerationis iteretur; sed hoc tantum quod ibi defuit, conferatur, ut per episcopalem manus impositionem virtutem sancti Spiritus consequatur. Quam rem, frater charissime, ideo generaliter ad omnium vestrum volumus notitiam pervenire, ne dum plus justo metuitur, misericordia Dei salvari cupientibus denegetur. Datum VII Kalendas Novembris, consulatu Majoriani Augusti.
 
 ### LXXII EPISTOLA EJUSDEM LEONIS AD DIOSCORUM ALEXANDRINUM EPISCOPUM.
 
 
-[0784B] {#pl.84.0784b}
+[784B] {#pl.84.784b}
 LXXII EPISTOLA EJUSDEM LEONIS AD DIOSCORUM ALEXANDRINUM EPISCOPUM.
 
 
-[0783] {#pl.84.0783}
+[783] {#pl.84.783}
 Leo Dioscoro episcopo Alexandrino salutem.
 
 
-[0783B] {#pl.84.0783b}
+[783B] {#pl.84.783b}
 118 Quantum dilectioni tuae dominicae charitatis impendamus affectum, ex hoc poteris approbare, quod tua firmius fundare festinemus initia, ne quid charitati tuae ad perfectionem deesse videatur, cum tibi spiritualis gratiae merita, ut probavimus, suffragentur. Paterna igitur et fraterna collatio debet sanctitati tuae esse gratissima, et a te taliter suscipi, quemadmodum eam a nobis intelligis proficisci. Unum enim nos sentire oportet et agere, ut, sicut legimus, in nobis quoque unum esse cor et unam animam comprobetur. Cum enim beatissimus Petrus apostolicum a Domino acceperit principatum 254 , et Romana Ecclesia in ejus permaneat institutis, nefas est credere quod sanctus discipulus ipsius Marcus, qui Alexandrinam primus Ecclesiam gubernavit, aliis regulis traditionum suarum decreta formaverit, cum sine dubio de eodem fonte gratiae unus spiritus et discipuli fuerit et magistri, nec aliud ordinatus tradere potuerit, quam quod ab ordinatore suscepit. Non ergo patimur, ut cum unius nos esse corporis et fidei fateamur, in aliquo discrepemus, et alia doctoris, alia discipuli statuta videantur.
 
 ### I. De ordinatione presbyteri, vel diaconi ut sabbato sancto celebretur, id est, die Dominico.
 
 
-[0783C] {#pl.84.0783c}
+[783C] {#pl.84.783c}
 I. De ordinatione presbyteri, vel diaconi ut sabbato sancto celebretur, id est, die Dominico.
 
 
-[0783D] {#pl.84.0783d}
+[783D] {#pl.84.783d}
 Quod ergo a patribus nostris propensiore cura novimus esse servatum, a vobis quoque volumus custodiri; ut non passim diebus omnibus sacerdotalis vel levitica ordinatio celebretur, sed post diem sabbati ejus noctis, quae in prima sabbati lucescit, exordia deligantur: in quibus his, qui consecrandi sunt, jejunis, et a jejunantibus sacra benedictio conferatur. Quod ejusdem observantiae erit 255 , si mane ipso Dominico die continuato sabbati jejunio celebratur, a quo tempore praecedentis noctis initia non recedunt, quam ad diem resurrectionis, sicut etiam in pascha Domini declaratur, pertinere non dubium est. Nam praeter auctoritatem consuetudinis, quam ex apostolica novimus venire doctrina, etiam sacra Scriptura manifestat, quod cum apostoli Paulum et Barnabam ex praecepto Spiritus sancti ad Evangelium gentibus mitterent praedicandum, jejunantes et orantes imposuerint eis manus, ut intelligamus quanta et dantium et accipientium devotione curandum sit, ne tantae benedictionis sacramentum negligenter videatur impletum. Et ideo pie et laudabiliter apostolicis morem gesseris institutis, si hanc ordinandorum sacerdotum formam per Ecclesias quibus Dominus praeesse te voluit etiam ipse servaveris, ut his qui consecrandi sunt nunquam benedictio nisi in die dominicae resurrectionis tribuatur, cui a vespere sabbati initium constat adscribi, et tantis divinarum dispositionum mysteriis consecratam, ut quidquid a Domino est insignius constitutum in hujus diei dignitate sit gestum. In hac mundus sumpsit exordium; in hac per resurrectionem Christi et mors interitum, et vita accepit principium: in hac apostoli a Domino praedicandi omnibus gentibus Evangelii tubam sumunt, et inferendum universo mundo sacramentum regenerationis accipiunt: in hac, sicut beatus Joannes evangelista testatur, cum congregatis in unum discipulis, clausis januis, ad eos Dominus introisset, insufflavit, et dixit: Accipite Spiritum sanctum; quorum remiseritis peccata, remittentur eis, et quorum retinueritis 256 retenta erunt. In hac denique promissus a Domino apostolis Spiritus sanctus advenit, ut coelesti quadam regula insinuata et tradita noverimus in illa 119 die celebranda nobis esse mysteria sacerdotalium benedictionum, in qua consulto tribuuntur omnia dona gratiarum.
 
 ### II. De festivitatibus si una agenda populis non suffecerit, nulla sit dubitatio iterare sacrificium.
 
 
-[0785A] {#pl.84.0785a}
+[785A] {#pl.84.785a}
 II. De festivitatibus si una agenda populis non suffecerit, nulla sit dubitatio iterare sacrificium.
 Ut autem in omnibus observantia nostra concordet, illud quoque volumus custodiri, ut cum solemnior festivitas conventum populi numerosioris indixerit, ea ad eamdem fidelium multitudo convenerit quam recipere basilica una simul non possit, sacrificii oblatio indubitanter iteretur, ne, his tantum admissis ad hanc devotionem qui primi advenerint, videantur hi qui postmodum confluxerint non recepti; cum plenum pietatis atque rationis sit, ut quoties basilicam, in qua agitur, praesentia novae plebis impleverit, toties sacrificium subsequens offeratur. Necesse est autem ut quaedam populi pars sua devotione privetur, si unius tantum missae more servato sacrificium offerre non possint nisi qui prima diei parte convenerint. Studiose ergo dilectionem tuam et familiariter admonemus, ut quod nostrae consuetudini ex forma paternae traditionis insedit tua quoque cura non negligat, ut per omnia nobis fide et actibus congruamus. Propter quod remeanti filio nostro Possidonio presbytero hanc ad fraternitatem tuam epistolam dedimus perferendam, qui nostris processionibus atque ordinationibus frequenter interfuit, et toties ad nos missus, quid in omnibus apostolicae auctoritatis teneremus, agnovit. Datum XI Kalendas Julias.
 
 ### LXXIII EPISTOLA EJUSDEM LEONIS AD EPISCOPOS PER CAMPANIAM.
 
 
-[0786A] {#pl.84.0786a}
+[786A] {#pl.84.786a}
 LXXIII EPISTOLA EJUSDEM LEONIS AD EPISCOPOS PER CAMPANIAM.
 
 
-[0785] {#pl.84.0785}
+[785] {#pl.84.785}
 Leo universis episcopis per Campaniam Samnium et Picenum salutem.
 
 ### I. Ut non omni tempore baptismi regeneratio detur, nisi Pascha, et Pentecoste, et si periculosa infirmitas obrepserit .
 
 
-[0785B] {#pl.84.0785b}
+[785B] {#pl.84.785b}
 I. Ut non omni tempore baptismi regeneratio detur, nisi Pascha, et Pentecoste, et si periculosa infirmitas obrepserit 257 .
 Magna indignatione commoveor, et multo dolore contristor, quod quosdam ex vobis comperi ita esse apostolicae traditionis oblitos, et studio sui erroris intentos, ut praeter paschale festum 258 , cui sola Pentecostes solemnitas comparatur, audeant sibimet, non aliqua humanae infirmitatis necessitate cogente, sed sola indisciplinati arbitrii libertate, jus baptismatis vindicare, et in natalibus martyrum, quorum finis aliter honorandus est quam dies dominicae passionis, regenerationis celebrare mysteria, ac sine ullis spiritualium praeparationum eruditionibus ita rudibus et imperitis tradere sacramentum, ut circa renovandos nihil doctrinae ecclesiasticae, nihil in exorcismis impositio manuum, nihil ipsa jejunia, quibus vetus homo destruitur, operentur, neque in tot mysteriis salutis humanae ulla ejus diei habeatur exceptio, in qua ipsum donum est conditum renascendi. Admonemus igitur, et non sine periculo status eorum qui hoc faciunt protestamur, ut ab hac praesumptione cessetur, et summam hanc potentissimamque Dei gratiam non nisi in paschali et Pentecostes die desiderantibus et credentibus conferatis, manente quolibet 120 tempore gravium necessitatum ac periculorum consideratione, secundum quam oporteat subvenire, ne conditione mortali coarctata infirmitas necessaria liberatione fraudetur, cum servata, sicut praelocuti sumus, duarum tantummodo festivitatum reverentia propter multa pericula sit cavendum, ne cuiquam aut in desperata aegritudine, aut in hostilitatis incursu, aut in timore naufragii per sacerdotes Domini regeneratio denegetur. Si quis vero post hoc interdictum in eadem fuerit usurpatione detectus, dignam pertinaciae suae incidet ultionem, quoniam ostendit se turpe potius lucrum, quam religionis cultum esse sectatum.
 
 ### II. De poenitentia fidelium, ut confessio eorum non publicetur.
 
 
-[0786B] {#pl.84.0786b}
+[786B] {#pl.84.786b}
 II. De poenitentia fidelium, ut confessio eorum non publicetur.
 Illam etiam contra apostolicam regulam praesumptionem, quam nuper agnovi a quibusdam illicita usurpatione committi, modis omnibus constituo submoveri; de poenitentia scilicet, quae a fidelibus postulatur, ne de singulorum peccatorum genere libellis scripta professio publice recitetur, cum reatus conscientiarum sufficiat solis sacerdotibus indicari confessione secreta. Quamvis enim plenitudo fidei videatur esse laudabilis, quae propter Dei timorem apud homines erubescere non veretur; tamen quia non omnium hujusmodi sunt peccata, ut ea quae poenitentiam poscunt non timeant publicare, removeatur improbabilis consuetudo, ne multi a poenitentiae remediis arceantur, dum aut erubescunt aut metuunt inimicis suis sua facta reserari, quibus possit legum constitutione percelli. Sufficit enim illa confessio, quae primum Deo offertur, tum etiam sacerdoti, qui pro delictis poenitentium precator accedit. Tunc enim plures ad poenitentiam poterunt provocari, si populi auribus non publicetur conscientia confitentis. Datum II Nonas Martias, Recimero consule.
 
 ### LXXIV DECRETUM SYNODALE HILARII PAPAE.
 
 
-[0786C] {#pl.84.0786c}
+[786C] {#pl.84.786c}
 LXXIV DECRETUM SYNODALE HILARII PAPAE.
 
 
-[0785] {#pl.84.0785}
+[785] {#pl.84.785.2}
 Flavio Basilisco [ Aem., Urg., Basilico] et Hermerico viris clarissimis consulibus sub die XII Kalendas Decembris in basilica sanctae Mariae residente papa 259 Hilario una cum episcopis numero quinquaginta, residentibus etiam universis presbyteris, astantibus quoque diaconibus, Hilarius episcopus urbis Romae synodo praesidens dixit:
 
 ### I. Canonum statuta servanda.
 
 
-[0787A] {#pl.84.0787a}
+[787A] {#pl.84.787a}
 I. Canonum statuta servanda.
 Quoniam religiosus sancto Spiritu congregante conventus hortatur ut quaedam quae pro disciplina ecclesiastica necessaria sunt cura diligentiore tractemus, si placet fratribus ea quae ad ordinationum tenorem pertinent juxta divinae legis praecepta, et Nicaenorum canonum constituta ita juvante Domino in omne aevum mansura solidemus, ut nulli fas sit sine status sui periculo vel divinas constitutiones, vel apostolicae sedis decreta temerare; ne nos, qui potentissimi sacerdotii administramus officia, talium transgressionum culpa respiciat, si in causis Dei desides fuerimus inventi: quia meminimus quod timere debemus, qualiter comminatur Dominus negligentiam sacerdotum, siquidem reatu majore delinquit qui potiori honore perfruitur, et graviora facit vitia peccantium sublimitas dignitatum.
 
 ### II. Ut bigamus, aut viduae, vel corruptae maritus ad ecclesiasticos gradus non accedat.
 
 
-[0787B] {#pl.84.0787b}
+[787B] {#pl.84.787b}
 II. Ut bigamus, aut viduae, vel corruptae maritus ad ecclesiasticos gradus non accedat.
 Cavendum ergo imprimis, ne ad sacratos [ Aem., sacerdotales] gradus, sicut gestis prioribus ante praescriptum est, quisquis qui uxorem virginem non duxit aspiret. Repellendus etiam 121 quisquis in secundae uxoris nuptias contra apostolica praecepta convenerit.
 
@@ -2412,7 +2411,7 @@ Cavendum ergo imprimis, ne ad sacratos [ Aem., sacerdotales] gradus, sicut gesti
 III. Ut poenitentes, vel inscii litterarum, sive defectu membrorum aut decissione aliquid minus habentes ad superiores ordines non veniant.
 
 
-[0787C] {#pl.84.0787c}
+[787C] {#pl.84.787c}
 Inscii quoque litterarum, aut aliqua membrorum damna perpessi, vel hi qui ex poenitentibus sunt, ad sacros ordines aspirare non audeant. Quisquis talium consecrator exstiterit, factum suum ipse dissolvet.
 
 ### IV. Ut ea quae illicite episcopus vel decessor ejus ordinavit, ab eo qui superest emendentur.
@@ -2422,56 +2421,56 @@ Sed et quodcunque quis commisit illicitum, aut a decessoribus suis invenit admis
 ### V. Ut nullus episcopus sibi eligat successorem.
 
 
-[0788B] {#pl.84.0788b}
+[788B] {#pl.84.788b}
 V. Ut nullus episcopus sibi eligat successorem.
 Praeterea, fratres, nova et inaudita, sicut ad nos missis de Hispaniis epistolis sub certa relatione pervenit, in quibusdam locis perversitatum semina subinde nascuntur. Denique nonnulli episcopatum, qui non nisi meritis praecedentibus datur, non divinum munus, sed haereditarium putant esse compendium, et credunt sicut res caducas atque mortales ita sacerdotium velut legati aut testamentario jure posse dimitti. Nam plerique sacerdotes in mortis confinio constituti in locum suum feruntur alios designatis nominibus subrogare, ut scilicet non legitima exspectetur electio, sed defuncti gratificati populi habeatur assensu. Quod quam grave sit aestimatis: atque ideo, si placet, etiam hanc licentiam generaliter de Ecclesiis auferamus, ne, quod turpe dictu est, homini se quisquam putet debere quod Dei est. Ut autem quod ad nos perlatum est ad vestram etiam poterit pervenire notitiam, Hispanorum et coepiscoporum fratrum nostrorum scripta legantur. Paulus notarius recitavit: et statutum est ne quid ultra hujusmodi sacerdotibus praesumatur.
 
 ### LXXV EPISTOLA EJUSDEM HILARII PAPAE AD ASCANIUM ET AD UNIVERSOS TARRACONENSIS PROVINCIAE EPISCOPOS.
 
 
-[0788C] {#pl.84.0788c}
+[788C] {#pl.84.788c}
 LXXV EPISTOLA EJUSDEM HILARII PAPAE AD ASCANIUM ET AD UNIVERSOS TARRACONENSIS PROVINCIAE EPISCOPOS.
 
 
-[0787] {#pl.84.0787}
+[787] {#pl.84.787}
 Dilectissimis fratribus Ascanio et universis episcopis Tarraconensis provinciae Hilarius episcopus.
 
 
-[0787D] {#pl.84.0787d}
+[787D] {#pl.84.787d}
 122 Postquam litteras vestrae dilectionis accepimus, quibus praesumptiones Silvani episcopi Calagurrensium Ecclesiae retundi petistis, et rursum Barcinonensium quaeritis nimis illicita vota firmari: honoratorum et possessorum 262 Turiassonensium, Cascautensium, Calagurritanorum, Varegensium [ In Excusis, Virgiliensium], Tritiensium, Legionensium, et Birovescentium [ In Excusis, Civitatensium] civitatum cum subscriptionibus diversorum litteras nobis constat ingestas, per quas id quod de Silvano querela vestra deprompserat excusabant. Sed reprehensione justissima eorum pariter allegatio non carebat; quia praeter conscientiam metropolitani fratris 263 et coepiscopi nostri Ascanii nonnullis civitatibus ordinatos claruit sacerdotes. Unde quoniam quidquid ab alterutra parte est indicatum omne vidimus perversitate confusum, temporum necessitate perspecta, hac ratione decernimus ad veniam pertinere quod gestum est, ut nihil deinceps contra sententiam beati Apostoli, nihil contra Nicaenorum canonum constituta tentetur.
 
 ### I. Ut nullus sine consensu metropolitani episcopus ordinetur.
 
 
-[0789A] {#pl.84.0789a}
+[789A] {#pl.84.789a}
 I. Ut nullus sine consensu metropolitani episcopus ordinetur.
 Hoc autem primum juxta eorumdem Patrum regulas volumus custodiri, ut nullus praeter notitiam atque consensum fratris Ascanii metropolitani aliquatenus consecretur antistes, quia hoc vetus ordo tenuit; hoc et trecentorum decem et octo sancta Patrum definivit auctoritas: cui quisquis obvias tetenderit manus, eorum se consortio fatetur indignum quorum praeceptionibus reluctarit.
 
 ### II. Ut nullus episcoporum, relicta propria Ecclesia, ad aliam transeat.
 
 
-[0789B] {#pl.84.0789b}
+[789B] {#pl.84.789b}
 II. Ut nullus episcoporum, relicta propria Ecclesia, ad aliam transeat.
 In quorum contumeliam a superbo spiritu etiam pars illa contemnitur, qua cavetur, ne quis relicta Ecclesia sua ad aliam 264 transire praesumat. Quod nimis improbe conniventibus, et (ut doleatur gravius) vobis asserentibus Irenaeus episcopus conatur admittere, qui nostra auctoritate roborare cupitis, quos maxime de rebus illicitis magna indignatione probatis accendi. Lectis ergo in conventu fratrum, quos natalis mei festivitas congregarat, litteris vestris, quae de ordinandis episcopis secundum statuta canonum vel praedecessorum meorum decreta fuerit prolata sententia, gestorum quae pariter direximus tenore discetis.
 
 ### III. Ut Irenaeus remotus a Barcinonensi ad propriam reverteretur.
 
 
-[0789C] {#pl.84.0789c}
+[789C] {#pl.84.789c}
 III. Ut Irenaeus remotus a Barcinonensi ad propriam reverteretur.
 Unde remoto ab Ecclesia Barcinonensi atque ad suam remisso Irenaeo episcopo, sedatis per sacerdotalem modestiam voluntatibus, quae per ignorantiam ecclesiasticarum legum desiderant quod non licet obtinere; talis protinus de clero proprio Barcinonensibus episcopus ordinetur, qualem te praecipue, frater Ascani, oporteat eligere et deceat consecrare, ne si aliter forte factum fuerit non sine objurgatione maxima tui nominis retundat nostra praeceptio, quod in injuriam Dei, a quo specialiter 123 sacerdotalium est gratia dignitatum, didicerimus admissum, nec episcopalis honor haereditarium jus putetur, quod nobis sola Dei nostri benignitate confertur.
 
 ### IV. De removendis episcopis qui illicite ordinati sunt, et ne in una Ecclesia duo episcopi habeantur.
 
 
-[0790A] {#pl.84.0790a}
+[790A] {#pl.84.790a}
 IV. De removendis episcopis qui illicite ordinati sunt, et ne in una Ecclesia duo episcopi habeantur.
 Ordinatos ergo nunc episcopos, qui, licet te ignorante provecti sunt, cum suis auctoribus meruerint submoveri, hac ratione firmamus, si nec viduae maritus fuerit quisquam, nec in secundae conjugis nuptias ac vota convenerit, sicut et legalia constituta praecipiunt dicendo: Sacerdos uxorem virginem accipiat, non viduam, non repudiatam: secundum etiam quod beatus apostolus Paulus magister gentium de his, qui fieri desiderant sacerdotes, propria institutione non tacuit dicens: Unius uxoris virum. Cujus tenore sententiae ita informati esse debetis, fratres charissimi, ut inter caetera, quae cavenda sunt, haec studeatis praecipue custodire, quae cognoscitis ante universa mandari. In quibus etiam prospiciendum est ne duo simul sint unius Ecclesiae sacerdotes, aut litterarum ignarus, aut carens aliqua parte membrorum, vel etiam ex poenitentibus aliquis ad sacrum mysterium prorsus sinatur accedere. Nec tantum putetis petitiones valere populorum, ut cum his parere cupitis, voluntatem Dei nostri, quae peccare prohibet, deseratis; cujus indignatio ex hoc gravius commovetur, quia benignitas ejus, dum fiunt illicita per eos, qui sunt interpretes placationis, offenditur.
 
 ### V. De damnatione Irenaei si ad suam Ecclesiam non reverteretur.
 
 
-[0790C] {#pl.84.0790c}
+[790C] {#pl.84.790c}
 V. De damnatione Irenaei si ad suam Ecclesiam non reverteretur.
 Ut autem omnia secundum haec quae scripta sunt 265 corrigantur, praesentes litteras Trajano subdiacono veniente direximus. Quod si Irenaeus episcopus ad Ecclesiam suam deposito improbitatis ambitu redire neglexerit, quod ei non judicio sed humanitate praestabitur, removendum se ab episcopali consortio esse cognoscat. Deus vos incolumes custodiat, fratres charissimi
 
@@ -2479,140 +2478,140 @@ Ut autem omnia secundum haec quae scripta sunt 265 corrigantur, praesentes litte
 LXXVI EPISTOLA EJUSDEM HILARII PAPAE AD EUMDEM ASCANIUM TARRACONENSEM EPISCOPUM. De his quae superius sunt scripta.
 
 
-[0789] {#pl.84.0789}
+[789] {#pl.84.789}
 Dilectissimo fratri Ascanio Hilarius episcopus.
 
 
-[0789D] {#pl.84.0789d}
+[789D] {#pl.84.789d}
 Divinae circa nos gratiae non immemores esse debemus, quae nos per dignationis suae misericordiam ob hoc ad fastigium sacerdotale provexit, ut mandatis ipsius inhaerentes et in quadam sacerdotii ejus specula constituti prohibeamus illicita, et sequenda doceamus. Unde directis per Trajanum subdiaconum nostrum litteris admonemus ut quae male sunt facta corrigantur. Et miramur admodum dilectionem tuam Barcinonensium petitiones non solum nulla auctoritate retudisse, verum etiam directis ad nos litteris conversationem pravi desiderii postulasse, adhibendo in epistolarum prooemio 124 concilii mentionem, tanquam culpae minuerentur excessus per multitudinem imperitorum, cum si etiam sub significatione unusquisque sui nominis tecum pariter retulisset, et subscriptiones proprias fratres singuli commodassent, dilectionem tamen tuam rei de qua displicet summa tangebat, quia pro loco et honore tibi debito caeteri sacerdotes docendi fuerant, non sequendi. Unde, sicut generalibus litteris indicavi, Irenaeus ad propriam revertatur Ecclesiam, et Barcinonensibus de suo clero protinus consecretur antistes, cui tamen statuta canonum et apostolica praecepta concordent. Et licet hi qui praeter notitiam atque consensum tuae dilectionis ordinati sunt sacerdotes cum suis debuerunt auctoribus submoveri ne quid tamen in tanta necessitate decernamus austerum, eos qui episcopi facti sunt ita volumus permanere, si apostolicis praeceptionibus et statutis sanctorum Patrum non reperiantur obnoxii, ac deinceps nihil quod contra disciplinam ecclesiasticam veniat, sicut hactenus factum est, perpetretur. Tuae sollicitudinis est, frater charissime, debitam tibi auctoritatem tueri, et illicitis non solummodo non praebere assensum, sed etiam cuncta quae contra regulam fieri repereris coercere, atque ante omnia, quod sola humanitate decernimus, Irenaeum ad Ecclesiam suam redire compelle: ad quam sponte potius remeare debebit, si sacerdotali consortio metuit separari. Nec unius Ecclesiae duo esse permittantur antistites, quod opportunius sub praedicti subdiaconi fieri delegamus instantia, quem etiam pro conservanda Ecclesiae disciplina commeare ad Hispanias dispositionis nostrae fecit auctoritas. Deus te incolumem custodiat, frater charissime.
 
 ### LXXVII DECRETA PAPAE SIMPLICII DIRECTA AD ZENONEM HISPALENSEM EPISCOPUM. De commissa vice apostolicae sedis
 
 
-[0792A] {#pl.84.0792a}
+[792A] {#pl.84.792a}
 LXXVII DECRETA PAPAE SIMPLICII DIRECTA AD ZENONEM HISPALENSEM EPISCOPUM. De commissa vice apostolicae sedis
 
 
-[0791] {#pl.84.0791}
+[791] {#pl.84.791}
 Dilectissimo fratri Zenoni Simplicius.
 
 
-[0791B] {#pl.84.0791b}
+[791B] {#pl.84.791b}
 Plurimorum relatu comperimus dilectionem tuam fervore Spiritus sancti ita te navis ecclesiasticae gubernatorem existere, ut naufragii detrimentum Deo auctore non sentiat. Talibus idcirco gloriantes indiciis congruum ducimus vicaria sedis nostrae te auctoritate fulciri, cujus vigore munitus apostolicae institutionis decreta, vel sanctorum terminos Patrum nullo modo transcendi permittas; quoniam digna honoris remuneratione cumulandus est, per quem in his regionibus divinus crescere innotuit cultus. Deus te incolumem custodiat, frater charissime
 
 ### LXXVIII EPISTOLA ACACII EPISCOPI CONSTANTINOPOLITANI AD SIMPLICIUM EPISCOPUM URBIS ROMAE.
 
 
-[0792B] {#pl.84.0792b}
+[792B] {#pl.84.792b}
 LXXVIII EPISTOLA ACACII EPISCOPI CONSTANTINOPOLITANI AD SIMPLICIUM EPISCOPUM URBIS ROMAE.
 
 
-[0791] {#pl.84.0791}
+[791] {#pl.84.791.2}
 Domino sancto Patri archiepiscopo Simplicio Acacius.
 
 
-[0791C] {#pl.84.0791c}
+[791C] {#pl.84.791c}
 125 Sollicitudinem omnium Ecclesiarum secundum Apostolum circumferentes nos indesinenter hortamini, quamvis sponte vigilantes ac praecurrentes, et vos divinum zelum solito demonstratis, statum Alexandrinae Ecclesiae certius requirentes, ut pro paternis canonibus suscipiatis labore piissimo stillantes sudore pro his, sicut semper est approbatum. Sed Christus Deus noster, qui diligentibus se in bonum cooperatur, nostris cogitationibus insidens, ut unam nobis in his mentem atque eamdem pro gloria sua esse cognoscens, omnem victoriam ipse perfecit, consortes nos cum tranquillissimo principe faciens, et Timotheum quidem decessorem spirantem procellas et ecclesiasticam tranquillitatem, sicut apparuit, conturbantem vitae subtraxit humanae, dicens ei: Tace et obmutesce. Petrum quoque, qui ab Alexandria more simili procellae surrexerat, dissipavit, atque in aeternam fugam, sancto Spiritu flante, convertit unum ex his qui olim fuerant et ante damnati. Sicut enim in nostris archiviis inventum est, et de vestris scriniis, si dignamini requirere, poteritis agnoscere, quae de eodem subsecuta ab Alexandrino episcopo ad Romam ad alterutrum sint relata. Qui Petrus noctis existens filius et operum diei lucentium alienus apparens, omnino tenebras ad latrocinium peragendum congruas earum cooperator inveniens media nocte, adhuc jacente cadavere illius qui paternos canones subverterat insepulto, subrepsit in sedem, sicut ipse arbitratus est, uno et solo praesente et eo qui consors ipsius insistebat insaniae, ita ut propter hoc majoribus suppliciis subderetur; nec quod sperabat effectum est. Sed ille quidem de se ex parte vel minima judicans nusquam penitus omnino comparuit. Timotheus autem paternorum custos canonum, qui Davidicae mansuetudinis exemplo subditur, et usque in finem patiens, atque potestati propriae restitutus a Christo, propriae sedis honore laetatur, et spiritualium filiorum voces accipiens gratiam curationis exspectat multiplicato in se honore a Christo principe sacerdotum, propter quem et tolerantiae coronam sibimet religavit. Attentius igitur oret vestra beatitudo pro Christianissimo imperatore, et pro nobis ipsis; nihil enim praetermittitur eorum quae ad custodiam ecclesiasticae respiciunt disciplinae. Universam fraternitatem quae vobiscum est in Christo, ego et qui mecum sunt salutamus; et alia manu: In Domino ora pro nobis, justissime pater.
 
 ### LXXIX EPISTOLA FELICIS AD EPISCOPOS PER SICILIAM.
 
 
-[0792D] {#pl.84.0792d}
+[792D] {#pl.84.792d}
 LXXIX EPISTOLA FELICIS AD EPISCOPOS PER SICILIAM.
 
 
-[0793] {#pl.84.0793}
+[793] {#pl.84.793}
 Dilectissimis fratribus universis episcopis per Siciliam constitutis Felix in Domino salutem.
 
 
-[0793A] {#pl.84.0793a}
+[793A] {#pl.84.793a}
 126 Qualiter in Africanis regionibus astutia diaboli saevierit in populum Christianum, atque in id multiplici deceptione proruperit, ut non modo vulgus incautum, sed ipsos quoque in mortis profunda demerserit sacerdotes, nullus non orbis ingemuit, nulla terra nescivit. Unde in grandi moerore positi dissimulare non possumus pereuntium atque a nobis exigendarum discrimen animarum: quapropter competens adhibenda est talibus medela vulneribus, ne immatura curandi facilitas mortifera captis peste nihil prosit, sed segnius tractata pernicies reatum non legitimae curationis involvat pariter saucios et medentes.
 
 ### I. De his qui rebaptizati doluerunt, et postea poenitere noluerunt.
 I. De his qui rebaptizati doluerunt, et postea poenitere noluerunt.
 
 
-[0793B] {#pl.84.0793b}
+[793B] {#pl.84.793b}
 Imprimis itaque venientis ad vos et remedium postulantis sollicite discutienda est professio et persona decepti, ut medela possit congruens exhiberi, et qui satisfacturus Deo per poenitentiam rebaptizatum se legitime doluerit, utrum ad hoc facinus concurrerit an impulsus accesserit, requiratur, sciens quod se decipiat ipse qui fallit, nihilque per nostram facilitatem tribunalis Excelsi judicio derogari, cui illa sunt rata, quae pia, quae vera, quae justa sunt; et aliter necessitatis, aliter tractanda est ratio voluntatis. Deterior est autem causa illius, qui forte pretio sollicitatus est, ut periret. Nihil enim intentatum reliquit inimicus, cui ne de sua liceat gaudere captura, succurrendum est irretitis, et conterendus est venantis laqueus, ut infucatum lamentationibus lapsum tam justitiae moderatione quam compunctione pietatis ad aulam quam reliquerat sit regressus. Nec pudeat forsitan aut pigeat indictis jejuniorum gemituumque temporibus obedire, aut aliis observantiae salubrioris obtemperare praeceptis, quia humilibus datur gratia, non superbis. Sit ergo ruina sua prostratus si quis in Christo fieri quaerit erectus, et per dispositionis nostrae ministerium, quod vestram sequi convenit charitatem nec alicui fas est velle vel posse transcendere, causas ejus qui contra apostolicam doctrinam ad iterationem se baptismi dedit, vel ejus qui aliquibus argumentis excusandum callide proprium putaverit esse consensum, sacerdotali vigore, et humanitate tractemus, ut in eis fides quae nisi est una jam nulla est, adjutorio Domini judicis ad salutem sine nostrae properationis offensione reparetur. Quia cum peccatoris a nobis satisfactio protrahitur, non praeter nostram laudem atque laetitiam mens ejus ad veniam purgatior invenitur. Et ideo memineritis hanc super his nos habere sententiam, ut servata discretione peccantium non eadem cuncti qui lapsi sunt lance pensentur, quoniam majoris castigationis est exigendus usura cui domus Domini commissa fuerit disciplina.
 
 ### II. De presbyteris vel diaconibus qui in lapsum haereticorum sese baptismati dederunt.
 
 
-[0793D] {#pl.84.0793d}
+[793D] {#pl.84.793d}
 II. De presbyteris vel diaconibus qui in lapsum haereticorum sese baptismati dederunt.
 
 
-[0794A] {#pl.84.0794a}
+[794A] {#pl.84.794a}
 Ut ergo ab Ecclesiae summitatibus inchoemus, eos quos episcopos, presbyteros, vel diaconos fuisse constiterit, et seu optantes forsitan, seu coactos lavacri illius unici salutarisque claruerit fecisse jacturam, et Christum, quem non solum dono regenerationis, verum etiam gratia percepti honoris induerant, exuisse, cum constet neminem ad secundam tinctionem venire potuisse, nisi se palam Christianum negaverit, et professus fuerit esse Paganum; quod cum generaliter sit in omnibus exsecrandum, multo magis in episcopis, presbyteris et diaconibus auditu saltem dictuque probatur horrendum: sed quia idem Dominus atque Salvator clementissimus est, et neminem vult perire, usque ad exitus 127 sui diem cum poenitentia, si resipiscunt, jacere conveniet: nec orationi non modo fidelium, sed nec catechumenorum quidem omnimodis interesse, quibus communio laica in morte redhibenda est. Quam rem diligentius explorare vel facere probatissimi sacerdotis cura debebit.
 
 ### III. De his qui se rebaptizandos impie dederunt.
 
 
-[0794B] {#pl.84.0794b}
+[794B] {#pl.84.794b}
 III. De his qui se rebaptizandos impie dederunt.
 De clericis autem et monachis vel puellis Dei aut saecularibus servari praecipimus hunc tenorem, quem Nicaena synodus circa eos qui lapsi sunt vel fuerunt servandum esse constituit: ut scilicet qui nulla necessitate, nullus rei timore atque periculo, se, ut rebaptizarentur impie dederunt, si tamen eos ex corde poeniteat, tribus annis inter audientes sint; septem autem annis subjaceant inter poenitentes, manibus sacerdotum, duobus etiam oblationes modis omnibus non sinantur offerre, sed tantummodo popularibus in oratione socientur nec confundantur Deo colla submittere. Quod si, utpote mortales sint, intra metas praescripti temporis coeperit vitae finis urgere, subveniendum est imploranti, et seu ab episcopo qui poenitentiam dederit, seu ab illo qui tamen datam esse probaverit, aut similiter a presbytero viaticum abeunti de saeculo non negetur.
 
 ### IV. De his qui per ignorantiam aetatis rebaptizati sunt.
 
 
-[0794C] {#pl.84.0794c}
+[794C] {#pl.84.794c}
 IV. De his qui per ignorantiam aetatis rebaptizati sunt.
 Pueris autem quibus quod adhuc impuberes sunt a pueritate vocabulum est, seu clericis, sive laicis, aut etiam similibus puellis, quibus ignorantia suffragatur aetatis, aliquandiu sub manus impositione detentis reddenda communio est: nec eorum exspectanda poenitentia quos excipit a coercitione censura. Quod est a nobis provide constitutum, ne hi quibus in terreni labe contagii plus minusve restat ad vitam, dum adhuc in poenitentia sunt, poenitenda forte committant. Quod si forte ante praefinitum poenitentiae tempus despectus a medicis, aut evidentibus mortis prorsus indiciis recepta quisquam communionis gratia convalescit, servemus in eo quod Nicaeni canones ordinarunt, ut habeatur inter illos qui in oratione sola communicant, donec impleatur spatium temporis eidem praestitutum. Nec catechumenos nostros, qui sub tali professione baptizati sunt, praeterimus, quia non est causa dissimilis, sicut iidem sancti canones ordinarunt, ejus qui quolibet modo Christum, quem semel confessus est, adjurarit. Tribus annis inter audientes sint, et postea cum catechumenis permittantur orare per manus impositionem communionis catholicae gratiam percepturi, exceptis sane tantummodo episcopis, presbyteris et diaconibus, quos solo mortis suae tempore reconciliandos esse jam diximus. Caeteros, id est, seu clericos, sive monachos, seu laicos sexus utriusque personas, quos violentia et periculis coactos iterationem baptismatis subiisse constiterit 266 , vel qui aliquo commento hujus se facinoris piaculo dixerit non teneri, his poenitentiam per triennium durare decernimus, et per manus impositionem ad societatem recipi sacramenti.
 
 ### V. De illis qui ab haereticis baptizati aut rebaptizati sunt, ut ad ecclesiasticam militiam non pertingant.
 
 
-[0795B] {#pl.84.0795b}
+[795B] {#pl.84.795b}
 V. De illis qui ab haereticis baptizati aut rebaptizati sunt, ut ad ecclesiasticam militiam non pertingant.
 Illo per omnia custodito, ne hi unquam qui in qualibet aetate alibi quam in Ecclesia catholica aut baptizati aut rebaptizati sunt, ad ecclesiasticam militiam prorsus permittantur accedere. Quibus satis esse debet, quod in catholicorum numero sunt recepti, quoniam de suo ordine et communione videbitur ferre judicium quisquis hoc voluerit antistitum vel qui non removerit eum quem ex his ad ministerium clericale obrepsisse cognoverit
 
 ### VI. De poenitentibus ut ab aliis episcopis non suscipiantur.
 
 
-[0796A] {#pl.84.0796a}
+[796A] {#pl.84.796a}
 VI. De poenitentibus ut ab aliis episcopis non suscipiantur.
 Curandum vero maxime et omni cautela est providendum, ne quis fratrum coepiscoporumque nostrorum, etiam presbyterorum in alterius civitate vel dioecesi poenitentem, vel sub manu positum sacerdotis, aut eum qui reconciliatum se dixerit, sine episcopi vel presbyteri testimonio et litteris, aut in parochia presbyteri, aut episcopi civitate suscipiat. Quod si aliqua dissimulatione negligitur, culpa tangit etiam clericos, qui locis in quibus hoc minus curatum fuerit commorantur. His itaque rite dispositis, et ad Ecclesiarum vestrarum notitiam vestra deliberatione perlatis, parere vos convenit, quibus licet ad animarum reparationem nihil deesse videatur, tamen si cui novi aliquid et quod praeterire nos potuit fuerit revelatum, secundum beatum Paulum apostolum, tacente priore, fidenter insinuet, 128 quia Spiritus sanctus ubi vult inspirat, maxime cum sua tractatur; nec nos pigebit audire, et si quae sunt omissa non arroganter abnuere, sed rationabiliter ordinare. Deus vos custodiat, 267 dilectissimi fratres.
 
 ### LXXX EPISTOLA EJUSDEM FELICIS AD ACACIUM CONSTANTINOPOLITANUM EPISCOPUM. De damnatione ejus quod haereticis ausus exstitit communicare
 
 
-[0796B] {#pl.84.0796b}
+[796B] {#pl.84.796b}
 LXXX EPISTOLA EJUSDEM FELICIS AD ACACIUM CONSTANTINOPOLITANUM EPISCOPUM. De damnatione ejus quod haereticis ausus exstitit communicare
 
 
-[0795] {#pl.84.0795}
+[795] {#pl.84.795}
 Felix episcopus sanctae Ecclesiae catholicae urbis Romae Acacio.
 
 
-[0795C] {#pl.84.0795c}
+[795C] {#pl.84.795c}
 Multarum transgressionum reperiris obnoxius, et in venerabilis concilii Nicaeni contumelia saepe versatus alienarum tibi provinciarum jura temerarie vindicasti. Haereticos et pervasores, atque ab haereticis ordinatos, et quos ipse damnaveras atque ab apostolica institisti sede damnari, non modo domo tua recipiendos putasti, verum etiam Ecclesiis aliis, quod nec de catholicis fieri poterat, praesidere fecisti, aut etiam honoribus quos non merebantur auxisti. Testatur hoc Joannes quem a catholicis Apameae non receptum, pulsumque de Antiochia Tyriis praefecisti: et Humerius tunc de diaconio dejectus, atque Christiani nominis appellatione privatus, a te etiam in presbyterii provectus officium. Et quasi haec tibi minora viderentur, in ipsam doctrinae apostolicae veritatem ausus tuos et superbiam tetendisti, ut Petrus, quem damnatum a sanctae memoriae decessore meo ipse retuleras, sicut testantur annexa, beati evangelistae sedem, connivente te, rursus invaderet, et fugatis orthodoxis episcopis et clericis sui procul dubio similes ordinaret, pulsoque eo, qui illic fuerat regulariter constitutus, captivam teneret Ecclesiam. Cujus tibi adeo grata persona est, et ministri ejus accepti, ut episcopos et clericos plurimos orthodoxos nunc Constantinopolim venientes detegaris affligere, et apocrisiarios ipsius coufovere, atque anathematizantem eumdem Petrum Chalcedonensis decreta concilii, et violantem sanctae memoriae Timothei sepulturam, sicut ad nos certiores nunc quoque nuntii detulerunt, per Mesenum et Vitalem credideris excusandum: nec eum laudare desineres, et multis efferre praeconiis, ita ut damnationem ipsius quam ante retuleras veram non fuisse jactares. Tantum autem perseveras in hominis defensione perversi, ut quosdam episcopos, nunc vero honore et communione privatos, Vitalem atque Mesenum, quos ad ejus expulsionem specialiter miseramus, sublatis chartis custodiae passus fueris mancipari, et ad processionem quae tibi cum haereticis habetur, exinde productos, sicut eorum professionibus patefactum est, ad haereticorum tuamque communionem, contempta, quae vel gentium jure servari debuit, legatione, pertrahere praemiisque corrumpere, et in laesionem beati Petri apostoli a cujus sede profecti fuerant non solum inefficaces redire feceras, sed etiam impugnatores omnium quae fuerant mandata monstrares. In quorum deceptionem tuam nequitiam prodidisti, et ad libellum fratris et coepiscopi mei Joannis, qui te gravissimis objectionibus impetivit, in apostolica sede secundum canones respondere 129 diffidens objecta firmasti. Felicem quoque defensorem fidelissimum nobis, necessitate faciente serius subsecutum, indignum tuis oculis censuisti. Eos quoque tecum litteris communicare testatus est quos constat haereticos. Quid enim sunt aliud qui post obitum sanctae memoriae Timothaei ad Ecclesiam sub Petro redeunt, vel qui se ex catholicis eidem tradiderunt, nisi quod Petrus ab universali Ecclesia atque a te fuerat judicatus? Habe ergo cum his quos libenter amplecteris portionem ex sententia praesenti, quam per tuum tibi dixerimus Ecclesiae defensorem: sacerdotali honore et communione catholica, nec non etiam a fidelium numero segregatus, sublatum tibi nomen et munus ministerii sacerdotalis agnosce, sancti Spiritus judicio et apostolica per nos auctoritate damnatus, nec unquam anathematis vinculis exuendus.
 
 ### LXXXI EPISTOLA FELICIS PAPAE AD ZENONEM EPISCOPUM.
 
 
-[0798A] {#pl.84.0798a}
+[798A] {#pl.84.798a}
 LXXXI EPISTOLA FELICIS PAPAE AD ZENONEM EPISCOPUM 268 .
 
 
-[0797] {#pl.84.0797}
+[797] {#pl.84.797}
 Dilectissimo fratri Zenoni Felix.
 
 
-[0797A] {#pl.84.0797a}
+[797A] {#pl.84.797a}
 Filius noster vir clarissimus Terentianus [Aem., Esc. 3, Terentius] ad Italiam dudum veniens dilectionis tuae singularis exstitit praedicator, talemque te esse vulgavit, qui ita Christi gratia redundaris, ut inter mundi turbines gubernator Ecclesiae praecipuus appareres. Quapropter, frater charissime, cum ad provinciam commearet seduleque deposceret nostras ad dilectionem tuam litteras destinari, gratanter annuimus; quia et dignum Deo sermone complecti cuperemus antistitem, et per eum maxime vellemus id fieri, cujus nobis fuerat laudibus intimatus. Quamvis ergo sanctis operibus ex omni parte praeditam fraternitatem tuam vir praefatus astruxerit, multumque fiduciae de tua benevolentia jam teneret, aequum tamen est, ut quod desideravit magnopere consequatur: quatenus qui tuis olim gratus est animis contemplatione nostri reddatur acceptior, simulque materna et sacerdotali consolatione foveatur, peregrinationisque praesidium pastorali pietate reperiat, cujus procul dubio et probetur dignitatis affectu non parvi apud sinceritatem tuam nostrum, quo nimium salutaris, valuisse colloquium. Deus te incolumem custodiat, frater charissime.
 
 ### LXXXII DECRETUM GENERALE PAPAE GELASII
 
 
-[0798B] {#pl.84.0798b}
+[798B] {#pl.84.798b}
 LXXXII DECRETUM GENERALE PAPAE GELASII
 
 
-[0797] {#pl.84.0797}
+[797] {#pl.84.797.2}
 Dilectissimis fratribus universis episcopis per Lucaniam, Britios 269 et Siciliam constitutis Gelasius.
 
 
-[0797C] {#pl.84.0797c}
+[797C] {#pl.84.797c}
 130
 I. De institutis ecclesiasticis moderamine pro temporis qualitate dispositis.
 Necessaria rerum dispositione constringimur et apostolicae sedis moderamine convenimur sic canonum paternorum decreta librare, et retro praesulum decessorumque nostrorum praecepta metiri, ut quae praesentium necessitas temporum restaurandis Ecclesiis relaxanda deposcit, adhibita consideratione diligenti, quantum potest fieri, temperemus: quo nec in totum formam veterum videamur excedere regularum, et reparandis militiae clericalis officiis, quae per diversas Italiae partes ita belli famisque consumpsit incursio, ut in multis Ecclesiis, sicut fratris et coepiscopi nostri Joannis Ravennensis Ecclesiae sacerdotis frequenti relatione comperimus, usquequaque deficiente servitio ministrorum, nisi remittendo paulisper ecclesiasticis promotionibus antiquitus intervalla praefixa remaneant, sine quibus administrari nequeant sacris ordinibus Ecclesiae funditus destitutae, atque in plurimis locis per inopiam competentis auxilii salutare subsidium redimendarum desit animarum: nosque magno reatu, si tanto coarctante periculo non aliquatenus consulamur, innexi.
@@ -2620,11 +2619,11 @@ Necessaria rerum dispositione constringimur et apostolicae sedis moderamine conv
 ### II. Ut ubi nulla perurget necessitas, constituta Patrum inviolata serventur.
 
 
-[0797D] {#pl.84.0797d}
+[797D] {#pl.84.797d}
 II. Ut ubi nulla perurget necessitas, constituta Patrum inviolata serventur.
 
 
-[0798C] {#pl.84.0798c}
+[798C] {#pl.84.798c}
 Priscis igitur pro sua reverentia manentibus constitutis quae ubi nulla vel rerum vel temporum perurget angustia, regulariter convenit custodiri, quatenus ecclesiis quae vel cunctis sunt privatae ministris, vel sufficientibus usque adeo spoliatae servitiis, ut plebibus ad se pertinentibus divina munera supplere non valeant, tam instituendi, quam providendi clericalis obsequii sic spatia dispensanda concedimus.
 
 ### III. Ut cum defuerint clerici, de monachis eligantur.
@@ -2634,21 +2633,21 @@ Ut si quis etiam de religioso proposito et disciplinis monasterialibus eruditus 
 ### IV. Ut si de laicis eligantur ad clerum, quantum temporis observetur.
 
 
-[0799A] {#pl.84.0799a}
+[799A] {#pl.84.799a}
 IV. Ut si de laicis eligantur ad clerum, quantum temporis observetur.
 Si vero de laicis quispiam ecclesiasticis est aggregandus officiis, tanto sollicitius in singulis quae superius comprehensa sunt hujusmodi decet examinare personam, quantum inter mundanam religiosamque vitam constat esse discriminis. Quia utique convenientia Ecclesiae ministeria reparanda sunt, non inconvenientibus meritis ingerenda: tantoque magis quod sacris aptum potest esse servitiis, in eorum quaerendum est institutis, quantum de tempore, quo fuerant haec assequenda, decerpitur: ut morum habere doceatur hoc probitas quod prolixior consuetudo non contulit; ne per occasionem supplendae penuriae 131 clericalis vitia potius divinis cultibus intulisse, non legitimae familiae computemur procurasse compendia: quorum promotionibus super anni metas sex menses nihilominus subrogamus, quoniam, sicut dictum est, distare convenit inter personam divino cultui deditam et de laicorum conversatione venientem; quae tamen eatenus indulgenda credidimus, ut illis ecclesiis, quibus infestatione bellorum vel nulla penitus vel exigua remanserunt ministeria, renoventur: quatenus his, Deo propitio, restitutis, in ecclesiasticis gradibus subrogandis canonum paternorum vetus forma servetur, nec contra eos ulla ratione praevaleat, quod pro accidentis defectus remedio providetur, non adversus scita majorum nova lege proponitur: caeteris Ecclesiis ab hac occasione cessantibus, quas non simili clade vastatas pristinam faciendis ordinationibus convenit tenere sententiam: quo magis hac opportunitate commoti observantiam venerandorum canonum propensius delegamus, singulorum graduum conscientias admonentes, ne in illicitos prorumpere moliantur excessus.
 
 ### V. De digamis aliisque personis quae ad ministerium clericatus nullatenus applicantur.
 
 
-[0799C] {#pl.84.0799c}
+[799C] {#pl.84.799c}
 V. De digamis aliisque personis quae ad ministerium clericatus nullatenus applicantur.
 Nec fas esse confidat quisque pontificum bigamos, aut conjugia sortientes ab aliis derelicta, sive quoslibet post poenitentiam, vel sine litteris, vel corpore vitiatos vel conditionarios, aut curiae publicarumque rerum nexibus implicatos, aut passim nulla temporis congruentis exspectatione discussos, divinis servituros applicare mysteriis: neque pro suo libitu jura studeant aliena pervadere absque sedis apostolicae justa dispositione mandante.
 
 ### VI. Ut sine praeceptione episcopi novae basilicae non dedicentur.
 
 
-[0799D] {#pl.84.0799d}
+[799D] {#pl.84.799d}
 VI. Ut sine praeceptione episcopi novae basilicae non dedicentur.
 Basilicas noviter institutas, non petitis ex more praeceptionibus, dedicare nemo audeat. Non ambiant sibimet episcopi vindicare clericos potestatis alienae.
 
@@ -2659,14 +2658,14 @@ Baptizandis consignandisque fidelibus pretia nulla praefigant, nec illationibus 
 ### VIII. De presbyteris, ut nihil super episcopos praesumant.
 
 
-[0800A] {#pl.84.0800a}
+[800A] {#pl.84.800a}
 VIII. De presbyteris, ut nihil super episcopos praesumant.
 Nec minus etiam presbyteros ultra suum modum tendere prohibemus, nec episcopali fastigio debita sibimet audacter assumere: non conficiendi chrismatis, non consignationis pontificalis adhibendae sibimet arripere facultatem: non, praesente quolibet antistite, nisi fortasse jubeantur, vel orationis vel actionis sacrae suppetere sibi praesumant esse licentiam: neque sub ejus aspectu, nisi jubeantur, aut sedere praesumant aut venerabilia tractare mysteria. Nec sibi meminerint ulla ratione concedi sine summo pontifice subdiaconum, vel acolythum jus habere faciendi: nec prorsus addubitent, si quidquam ad episcopale ministerium specialiter pertinens suo motu putaverint exsequendum, continuo se presbyterii dignitate et sacra communione privari. Quod fieri necesse est censeamus, si eorum praesule deferente hujusmodi fuerit praevaricatio comprobata, nec ipso eorum episcopo a culpa conniventiae et ultione vacaturo, si immoderata facientem dissimulaverit vindicare.
 
 ### IX. Ut diaconi mensuram propriam juxta Patrum decreta custodiant.
 
 
-[0800C] {#pl.84.0800c}
+[800C] {#pl.84.800c}
 IX. Ut diaconi mensuram propriam juxta Patrum decreta custodiant.
 Diaconos quoque propriam constituimus observare mensuram, nec ultra tenorem paternis canonibus deputatum quidpiam tentare permittimus: nihil eorum suo ministerio penitus applicare, quae primis ordinibus proprie decrevit antiquitas. Absque episcopo vel presbytero baptizare non audeant. nisi praedictis fortassis officiis longius constitutis necessitas extrema compellat; quod et laicis Christianis facere plerumque conceditur.
 
@@ -2675,7 +2674,7 @@ X. Quod diaconi in presbyterio residere non possint.
 Hos non in presbyterio residere cum divina celebrantur vel ecclesiasticus habetur quicunque tractatus. Sacri corporis praerogationem sub conspectu pontificis seu presbyteri, nisi his absentibus, jus non habeant exercendi.
 
 
-[0800D] {#pl.84.0800d}
+[800D] {#pl.84.800d}
 132
 XI. Quod apostolica sedes paternos canones pio studio devotoque custodiat.
 Cum enim decreta venerabilium sanctionum nos quoque magnopere custodire nitamur, ac sine eorum dispendio etiam illa, quae pro alicujus utilitatis fortasse compendio videantur laxanda, credamus; cumque nobis contra salutarium reverentiam regularum cupiamus temere nihil licere; et cum sedes apostolica super his omnibus, favente Domino, quae paternis canonibus sunt praefixa pio devotoque studeat tenere proposito: satis indignum est quemquam vel pontificum, vel ordinum subsequentium hanc observantiam refutare, quam beati Petri sedem et sequi videat et docere; satisque conveniens est ut totum corpus Ecclesiae in hac sibimet observatione concordet, quam illic vigere conspiciat, ubi Dominus Ecclesiae totius posuit principatum dicente Scriptura: Ordinate in me charitatem; et item: Omnia cum ordine fiant; atque iterum Psalmista praedicante: Circumdate Sion, et complectimini eam, narrate in turribus ejus, ponite corda vestra in virtute ejus, et distribuite gradus ejus, ut enarretis in progenie altera: quoniam hic est Deus noster in aeternum, et ipse reget nos in saecula. Hic procul dubio qui in ecclesiasticarum narratur altitudine dignitatum, et in cujus virtute bonis operibus corda ponenda sunt, gradibus utique distributis, cunctis Deus noster et rector populis praedicandus est Christianis: ubi nemo sibimet aliquid aestimet imminutum, cum et de uniuscujusque gradus perfectione nihil deperit, et convenienter retinendo quod coelesti dispensatione collatum est, pariter nobis et cognoscibilem Deum fieri et tribuit esse rectorem. Nam etsi quid indulgetur de temporum quantitate, moribus aggregata strenuitate pensatur, si vitae jam proposito continetur, quod protelata fuerat aetate curandum, dummodo illa nullatenus dissimulata subrepant, quorum quodlibet si inesse claruerit, merito clericalibus infulis reprobabilem convincat esse personam. Et si illa nonnunquam sinenda sunt quae, si caeterorum constet integritas, sola nocere non valeant; illa tamen sunt magnopere praecavenda quae recipi sine manifesta decoloratione non possunt. Ac si ea ipsa quae nullo detrimento aliquoties indulgenda creduntur, vel rerum temporumque cogit intuitus, vel acceleratae provisionis respectus excusat, quanto magis illa nullatenus mutilanda sunt, quae nec ulla necessitas, nec ecclesiastica prorsus extorquet utilitas?
@@ -2683,14 +2682,14 @@ Cum enim decreta venerabilium sanctionum nos quoque magnopere custodire nitamur,
 ### XII. Ut praeter paschale tempus, vel Pentecosten nemo baptizare praesumat, nisi eos tantum, quos aegritudo extrema compulerit.
 
 
-[0801C] {#pl.84.0801c}
+[801C] {#pl.84.801c}
 XII. Ut praeter paschale tempus, vel Pentecosten nemo baptizare praesumat, nisi eos tantum, quos aegritudo extrema compulerit.
 Baptizandi sibi quisquam passim quocunque tempore nullam credat inesse fiduciam, praeter paschale festum et praeter Pentecostes venerabile sacramentum, excepto duntaxat gravissimi languoris incursu, in quo verendum est ne morbi crescente periculo sine remedio salutari fortassis aegrotans exitio praeventus abscedat.
 
 ### XIII. De presbyterorum et diaconorum ordinationibus, certis celebrandis temporibus.
 
 
-[0801D] {#pl.84.0801d}
+[801D] {#pl.84.801d}
 XIII. De presbyterorum et diaconorum ordinationibus, certis celebrandis temporibus.
 Ordinationes etiam presbyterorum et diaconorum nisi certis temporibus et diebus exercere non debeant, id est, quarti mensis jejunio, septimi et decimi, sed etiam quadragesimalis initii, ac mediana Quadragesimae die, sabbati jejunio circa vesperam noverint celebrandas. Nec cujuslibet utilitatis causa sive presbyterum seu diaconum his praeferre, qui ante ipsos fuerint ordinati.
 
@@ -2701,7 +2700,7 @@ Devotis quoque virginibus nisi aut in Epiphaniorum, aut in albis paschalibus [ A
 ### XV. Ut viduae non velentur.
 
 
-[0802A] {#pl.84.0802a}
+[802A] {#pl.84.802a}
 XV. Ut viduae non velentur.
 Viduas autem velare pontificum nullus attentet, quoniam quod nec auctoritas divina delegat nec canonum forma praestituit non est penitus usurpandum, eisque sic ecclesiastica sunt conferenda praesidia, ut nihil committatur illicitum.
 
@@ -2712,25 +2711,25 @@ Generalis etiam querelae vitanda praesumptio est, qua propemodum causantur unive
 ### XVII. Ut clerici nullas negotiationes inhonestas vel turpia lucra sectentur.
 
 
-[0802C] {#pl.84.0802c}
+[802C] {#pl.84.802c}
 XVII. Ut clerici nullas negotiationes inhonestas vel turpia lucra sectentur.
 Consequens fuit ut illa quoque quae de Piceni partibus nuper ad nos missa relatio nuntiavit, non praetereunda putaremus, id est plurimos clericorum negotiationibus inhonestis et lucris turpibus imminere, nullo pudore cernentes evangelicam lectionem, qua ipse Dominus negotiatores e templo verberatos flagellis asseritur expulisse; nec Apostoli verba recolentes, quibus ait: Nemo militans Deo implicat se negotiis saecularibus: Psalmistam quoque David surda dissimulantes aure, cantantem: Quoniam non cognovi negotiationes, introibo in potentias Domini. Proinde hujusmodi aut ab indignis posthac quaestibus noverint abstinendum, et ab omni cujuslibet negotiationis ingenio vel cupiditate cessandum, aut in quocunque gradu sint positi, mox clericalibus officiis abstinere cogantur: quoniam domus Dei domus orationis esse debet et dici, ne officina negotiationis et spelunca potius sit latronum.
 
 ### XVIII. Ut nemo litteras nesciens vel aliqua parte corporis imminutus ad clerum promoveatur.
 
 
-[0802D] {#pl.84.0802d}
+[802D] {#pl.84.802d}
 XVIII. Ut nemo litteras nesciens vel aliqua parte corporis imminutus ad clerum promoveatur.
 
 
-[0803A] {#pl.84.0803a}
+[803A] {#pl.84.803a}
 Illitteratos quoque et nonnulla parte corporis imminutos sine ullo respectu ad ecclesiasticum didicimus venire servitium. Quod simul antiqua traditio, et apostolicae sedis vetus forma non recipit, quia nec litteris carens sacris esse potest aptus officiis, et vitiosum nihil Deo prorsus offerri legalia praecepta sanxerunt. Itaque de caetero modis omnibus haec vitentur, nec quisquam talis suscipiatur in clerum. Si qui vero vel temeritate propria vel incuria praesidentium tales ante suscepti sunt, in his in quibus constituti sunt locis eatenus perseverent, ut nihil unquam promotionis arripiant, satisque habeant hoc ipsum sibi pro nimia miseratione permissum.
 
 ### XIX. De his qui se ipsos abscidunt.
 XIX. De his qui se ipsos abscidunt.
 
 
-[0803B] {#pl.84.0803b}
+[803B] {#pl.84.803b}
 De his autem qui semetipsos abscidunt paterni canones evidenter sequenda posuerunt, quorum tenorem sufficiat indidisse. Dicunt enim talia perpetrantes, mox ut agniti fuerint, a munere clericali debere eos secludi. Quod modis omnibus custodire nos convenit, quia fas esse nulli suppeditat quidquam praeter illa quae memorabilis decrevit forma censere.
 
 ### XX. De criminosis ut ad clerum non promoveantur.
@@ -2740,35 +2739,35 @@ Comperimus etiam horrendis quibusdam criminibus implicatos, tota discretione sub
 ### XXI. Quod daemoniacis, aliisque passionibus irretitis ministeria sacra tractare non liceat.
 
 
-[0803C] {#pl.84.0803c}
+[803C] {#pl.84.803c}
 XXI. Quod daemoniacis, aliisque passionibus irretitis ministeria sacra tractare non liceat.
 Usque adeo sane comperimus illicita quaeque prorumpere, ut daemoniacis similibusque passionibus irretitis ministeria sacrosancta tractare tribuatur. Quibus si in hoc opere positis aliquid propriae necessitatis 134 occurrat, quis de sua fidelium salute confidat, ubi ministros ipsos curationis humanae tanta perspexerit calamitate vexari? Atque ideo necessario removendi sunt, ne quibuslibet scandalum generetur infirmis, pro quibus Christus est mortuus. Postremo si corpore sauciatum fortassis, aut debilem nequaquam sancta contingere lex divina permisit, quanto magis doni coelestis dispensatores esse non convenit, quod est deterius, mente perculsos?
 
 ### XXII. Quod hi, qui se sacris virginibus sociant et foedera incesta commiscent, communicare non possint, nisi publicam poenitentiam gesserint.
 
 
-[0803D] {#pl.84.0803d}
+[803D] {#pl.84.803d}
 XXII. Quod hi, qui se sacris virginibus sociant et foedera incesta commiscent, communicare non possint, nisi publicam poenitentiam gesserint.
 Virginibus autem sacris temere se quosdam sociare cognovimus, et post dicatum Deo propositum incesta foedera sacrilegaque miscere. Quos protinus aequum est a sacra communione detrudi, et nisi per publicam probatamque poenitentiam omnino non recipi; sed his certe viaticum de saeculo transeuntibus, si tamen poenituerint, non negari.
 
 ### XXIII. Quod viduae, ut supra dictum est, non velentur, sed si professam continentiam proposito mutato calcaverint, ipsae pro se rationem Domino reddant.
 
 
-[0804A] {#pl.84.0804a}
+[804A] {#pl.84.804a}
 XXIII. Quod viduae, ut supra dictum est, non velentur, sed si professam continentiam proposito mutato calcaverint, ipsae pro se rationem Domino reddant.
 Nam viduis sub nulla benedictione velandis superius late, sufficienterque praediximus. Quae si propria voluntate professam pristini conjugii castitatem mutabili mente calcaverint, periculi earum intererit, quali Deum debeant satisfactione placare, quia juxta Apostolum primam fidem irritam fecerunt. Sicut enim, si se forsitan continere non poterant, secundum Apostolum, nullatenus nubere vitabantur; sic habita secum deliberatione promissam Deo pudicitiae fidem debent custodire. Nos autem talibus nullum laqueum debemus injicere, sed solas adhortationes praemii sempiterni, poenasque proponere divini judicii, ut et nostra sit absoluta conscientia, et illarum pro se Deo rationem reddat intentio. Cavendum est quippe quod de earum moribus actibusque beatus Paulus testatur apostolus: quod plenius exponere praeterimus, ne sexus instabilis non tam deterreri quam admoneri videatur.
 
 ### XXIV. Quod secunda conjugia saecularibus non negentur, quibus tamen ad clerum minime venire conceditur.
 
 
-[0804B] {#pl.84.0804b}
+[804B] {#pl.84.804b}
 XXIV. Quod secunda conjugia saecularibus non negentur, quibus tamen ad clerum minime venire conceditur.
 Secundas nuptias sicut saecularibus inire conceditur, ita post eas nullus ad clericalem sinitur venire collegium. Alia est enim humanae fragilitatis generaliter concessa licentia, alia debet esse vita divinarum rerum servitio dedicata.
 
 ### XXV. Ut si quis susceperit Ecclesiae propriae desertorem, et aliqua provexerit dignitate, subjaceat sententiae quam canones praefixerunt.
 
 
-[0804C] {#pl.84.0804c}
+[804C] {#pl.84.804c}
 XXV. Ut si quis susceperit Ecclesiae propriae desertorem, et aliqua provexerit dignitate, subjaceat sententiae quam canones praefixerunt.
 Quisquis propriae desertor Ecclesiae nullis exstantibus causis ad aliam putaverit transeundum, temereque susceptus fuerit et promotus, reverendorum canonum vel ipse, vel receptor ejus atque provector constituta non fugiet, quae de hujuscemodi praesumptoribus praefixere servanda.
 
@@ -2779,31 +2778,31 @@ De monachis vero, laicisque in prima copiosius praeceptionis hujus parte digestu
 ### XXVII. Ut nulla basilica sub defunctorum constructa nomine dedicetur.
 
 
-[0804D] {#pl.84.0804d}
+[804D] {#pl.84.804d}
 XXVII. Ut nulla basilica sub defunctorum constructa nomine dedicetur.
 De locorum consecratione sanctorum quamvis superius strictim fuerit comprehensum, nobis quoque patefactum est quod absque praecepto sedis apostolicae nonnulli factas ecclesias vel oratoria sacrare praesumant. Hoc sumus tamen indicio detestabiliore permoti, quod in quocunque nomine defunctorum, et quantum dicitur, nec omnino fidelium, constructiones aedificatas sacris professionibus audacter instituere memorantur. Quae quoniam tam acerba, tam dura sunt, ut eadem vix noster ferre possit auditus; si vere Christianitatis affectus in illis certus et fixus est, et districtius ista quaerantur et a quibus fuerint gesta prodantur: quoniam sicut latentibus in hac atrocitate nominibus non exstat in quem sententia debita proferatur, ita cum manifestis fuerit documentis expositus quem sceleris tanti poscit 135 immanitas, non vitabit ullatenus ultionem.
 
 ### XXVIII. De feminis, ut sacris altaribus non ministrent, vel aliquid ex his, quae virorum sunt officiis deputata, praesumant.
 
 
-[0805A] {#pl.84.0805a}
+[805A] {#pl.84.805a}
 XXVIII. De feminis, ut sacris altaribus non ministrent, vel aliquid ex his, quae virorum sunt officiis deputata, praesumant.
 
 
-[0805B] {#pl.84.0805b}
+[805B] {#pl.84.805b}
 Nihilominus impatienter audivimus tantum divinarum rerum subiisse despectum, ut feminae sacris altaribus ministrare firmentur: cunctaque, quae non nisi virorum famulatui deputata sunt, sexum, cui non competit, exhibere: nisi quod omnium delictorum, quae singillatim perstrinximus, noxa omnis, reatus omnis, et crimen eos respicit sacerdotes, qui vel ista committunt, vel committentes minime publicando pravis excessibus favere significant: si tamen sacerdotum jam sint vocabulo nuncupandi, qui delegatum sibi religionis officium sic prosternere moliuntur, ut in perversa quaeque, profanaque declives sine ullo respectu regulae Christianae praecipitia funesta sectentur. Cumque scriptum sit: Minima qui spernit paulatim decidit, quid est de talibus aestimandum qui, immensis ac multiplicibus pravitatum molibus occupati, ingentem ruinam multimodis impulsionibus ediderunt, quae non solum ipsos videatur obruere, sed et Ecclesiis universis mortiferam, si non sanentur, inferre perniciem? Nec ambigant qui haec ausi sunt exercere, sed etiam qui hactenus cognita siluerunt, sub honoris proprii jacere dispendio, si non quanta possunt celeritate festinent ut lethalia vulnera competenti medicina sanentur. Quo enim more teneant jura pontificum qui pontificalibus excubiis eatenus injuncta dissimulant, ut contraria domui Dei, cui praesident, potius operentur? Qui quantum apud Deum possent, si non nisi convenientia procurarent, tantum quid mereantur aspiciant, cum exsecrabili studio sectentur adversa. Et quasi magis haec regula sit, qua Ecclesiae debeant gubernari, si quidquid est ecclesiasticis inimicum regulis perpetratur, cum etsi cognitos habuit canones unusquisque pontificum intemerata debuerit tenere custodia. Et si forsitan nesciebat, consulere fidenter oportuerit, quo magis excusatio nulla succurrit ignorantibus, quia nesciens proposuit servare quod noverat, nec ignorans curavit nosse quod gereret
 
 ### XXIX. De reditibus ecclesiae vel oblatione fidelium, ut quatuor portiones fieri debeant.
 
 
-[0806A] {#pl.84.0806a}
+[806A] {#pl.84.806a}
 XXIX. De reditibus 272 ecclesiae vel oblatione fidelium, ut quatuor portiones fieri debeant.
 Quatuor autem tam de reditu, quam de oblatione fidelium, prout cujuslibet ecclesiae facultas admittit, sicut dudum rationabiliter est decretum, convenit fieri portiones: quarum sit una pontificis, altera clericorum, pauperum tertia, quarta fabricis applicanda. De quibus, sicut sacerdotis intererit integram ministris ecclesiae memoratam dependere quantitatem, sic clericus ultra delegatam sibi summam nihil insolenter noverit expetendum. Ea vero, quae ecclesiasticis aedificiis attributa sunt huic operi veraciter praerogata, locorum doceat instauratio manifesta sanctorum: quia nefas est si sacris aedibus destitutis in lucrum suum praesul impendia his designata convertat. Ipsam nihilominus adscriptam pauperibus portionem, quamvis divinis rationibus se dispensasse monstraturus esse videatur, tamen juxta quod scriptum est: Ut videant opera nostra bona, et glorificent Patrem qui est in coelis, oportet etiam praesenti testificatione praedicari, et bonae famae praeconiis nontaceri.
 
 ### XXX. Ut episcopus, presbyter et diaconus, qui contra haec constituta fecerit sui honoris periculum sit subiturus.
 
 
-[0806C] {#pl.84.0806c}
+[806C] {#pl.84.806c}
 XXX. Ut episcopus, presbyter et diaconus, qui contra haec constituta fecerit sui honoris periculum sit subiturus.
 Quapropter nec clericorum quispiam se hujus offensae futurum confidat immunem, si in his, quae salubriter sequenda deprompsimus, sive episcopum, seu presbyterum, sive diaconum viderit excedentem, non protinus ad aures nostras deferre curaverit, probationibus duntaxat competenter exhibitis, ut transgressoris ultio fiat, et caeteris interdictio delinquendi. Sic vero modis omnibus erit unusquisque pontificum ordinis et honoris elisor, si cuiquam clericorum vel ecclesiae totius auditui haec putaverit supprimenda. Datum V Idus Martias, Asterio et Praesidio 273 viris clarissimis consulibus.
 
@@ -2811,11 +2810,11 @@ Quapropter nec clericorum quispiam se hujus offensae futurum confidat immunem, s
 LXXXIII EPISTOLA EJUSDEM PAPAE GELASII AD SICILIENSES EPISCOPOS.
 
 
-[0805] {#pl.84.0805}
+[805] {#pl.84.805}
 Gelasius Romanae Ecclesiae episcopus dilectissimis et in Christi charitate una mecum connexis fratribus episcopis qui in Sicilia sunt constituti.
 
 
-[0805D] {#pl.84.0805d}
+[805D] {#pl.84.805d}
 136
 I. De bene gerendis rebus Ecclesiae ab episcopis.
 Praesulum nostrorum auctoritas emanavit, ut facultates Ecclesiae episcopi ad regendum habeant potestatem, ita tamen ut viduarum pupillorumque atque pauperum, nec non et clericorum stipendia distribuere debeant. Hoc eis statuimus dari quod hactenus decretum est: reliquum sibi episcopi vindicent, ut, sicut antea diximus, peregrinorum atque captivorum largitores esse possint.
@@ -2823,28 +2822,28 @@ Praesulum nostrorum auctoritas emanavit, ut facultates Ecclesiae episcopi ad reg
 ### II. De tricennali praescriptione.
 
 
-[0806D] {#pl.84.0806d}
+[806D] {#pl.84.806d}
 II. De tricennali praescriptione.
 Illud etiam adnecti placuit, ut si, quod absit, facultates Ecclesiae, nec non et dioeceses quae ab aliquibus possidentur episcopis, jure sibi vindicent quod tricennalis lex conclusit, quia et filiorum nostrorum principum ita emanavit auctoritas, ut ultra triginta annos nulli liceat pro eo appellare quod legum tempus excludit. Datum Iduum Maiarum, Asterio et Praesidio viris clarissimis consulibus.
 
 ### LXXXIV EPISTOLA PAPAE ANASTASII URBIS ROMAE AD IMPERATOREM ANASTASIUM Pro pace Ecclesiarum missa.
 
 
-[0808A] {#pl.84.0808a}
+[808A] {#pl.84.808a}
 LXXXIV EPISTOLA PAPAE ANASTASII URBIS ROMAE AD IMPERATOREM ANASTASIUM Pro pace Ecclesiarum missa.
 
 
-[0807] {#pl.84.0807}
+[807] {#pl.84.807}
 Gloriosissimo et clementissimo filio Anastasio Augusto Anastasius episcopus.
 
 
-[0807A] {#pl.84.0807a}
+[807A] {#pl.84.807a}
 Exordium pontificatus mei, primitus oblata populis pace, pronuntio: consequenter pro fide catholica humilis pietati tuae precator occurro, in quo primum mihi divinum favorem propinquasse confido, quod consonantia in me augustissimi nominis tui non dubium 137 praestat auxilium, ut sicut praecelsum vocabulum pietatis tuae per universas gentes toto orbe praefulget, ita per ministerium meae humilitatis, sicut semper est, sedes beatissimi Petri in universali Ecclesia assignatum sibi a Domino Deo teneat principatum. Nec propter unum mortuum diutius tunica illa Salvatoris, desuper contexta per totum, malae sortis patiatur incertum, quae sola in discissionem pro firmitate sui venire non potuit, serenitate tua praecipue rempublicam gubernante: cui etiam in privata vita tantum sincerae religionis studium fuit, ut (sicut fama certissima celebravit) nemo magis vel inter praecipuos sacerdotes praefixas a sanctis Patribus regulas Ecclesiae custodisse dicatur: quod 274 sanctum studium cum majestate imperii crevisse confidimus.
 
 ### I. Quod pro Christo fungatur legatione dum pro pace precatur Ecclesiae.
 
 
-[0807C] {#pl.84.0807c}
+[807C] {#pl.84.807c}
 I. Quod pro Christo fungatur legatione dum pro pace precatur Ecclesiae.
 Legatione itaque fungimur pro Christo, ne eos propter offensionem vel scandalum patiamini publice nominari, quorum merita vel actus illi judici latere non possunt, in cujus jam sunt judicio constituti. Nec illic se potest interserere in corpore mortali adhuc temeraria praesumptio, in quo non solum confessio facit aperta merita singulorum, sed etiam silentii ipsius non potest latere secretum. Namque et praedecessor noster papa Felix, et etiam Acacius illic procul dubio sunt, ubi unusquisque sub tanto judice non potest perdere sui meriti qualitatem.
 
@@ -2852,63 +2851,63 @@ Legatione itaque fungimur pro Christo, ne eos propter offensionem vel scandalum 
 II. Quod non sit temere judicandum de his qui jam ad Dominum migraverunt.
 
 
-[0807D] {#pl.84.0807d}
+[807D] {#pl.84.807d}
 Itaque monente nos beatissimo Paulo apostolo, ne quod sit in hoc offendiculum in Ecclesia, dum, quod facere non possumus, de his qui jam transierunt judicare conemur, observandum esse tranquillitas tua cognoscat. Ait enim de his qui de rebus ad Dominum solum pertinentibus judicare praesumunt: Nemo enim nostrum sibi vivit, et nemo sibi moritur; sive enim vivimus, Domino vivimus; sive morimur, Domino morimur. Sive ergo vivimus, sive morimur, Domini sumus. In hoc enim Christus resurrexit a mortuis, ut et vivorum et mortuorum dominetur. Tu autem quid judicas fratrem tuum? aut tu quare spernis fratrem tuum? Omnes enim stabimus ante tribunal Dei. Scriptum est enim: Vivo ego, dicit Dominus, quoniam mihi flectetur omne genu, et omnis lingua confitebitur Deo. Itaque unusquisque nostrum pro se rationem reddet Deo. Non ergo amplius invicem judicemus, sed hoc judicate magis ne ponatis offendiculum. Monet igitur beatus Apostolus, ne de his nobis praesumamus judicium, de quibus nemo potest verius vel melius judicare quam Deus, nec in hoc sibi quispiam temerarios ausus usurpet, et propter hoc pax atque unitas Ecclesiae dissipetur. Nam et in Regnorum libro dicitur: Non quomodo videt Deus, homo videt; quia homo videt in facie, Deus autem videt in corde. Item in Paralipomenon libro primo: Et nunc, o Salomon, scito Deum patrum tuorum, et servi illi in corde perfecto et in anima volente, quoniam omnia corda scrutatur Dominus, et omnem cogitationem novit. Item in Ezechiel: Haec dicit Dominus: Sic dixistis, domus Israel, et cogitationes spiritus vestri novi ego. Unde et de Domino judice dicitur in Evangelio: Sciens autem Jesus cogitationes eorum, dixit: Quid cogitatis mala in cordibus vestris?
 
 ### III. Ut specialiter in Ecclesia nomen taceatur Acacii.
 
 
-[0808C] {#pl.84.0808c}
+[808C] {#pl.84.808c}
 III. Ut specialiter in Ecclesia nomen taceatur Acacii.
 Precamur itaque clementiam vestram ut specialiter nomen taceatur Acacii; multum enim scandalum vel offendiculum Ecclesiae concitavit. Speciali appellatione taceatur, cum, sicut diximus, in generalitate sacerdotum uniuscujusque meritum illum judicem latere non possit, quid cuique tribuendum sit pro aestimata dispensatione meritorum, cui soli cogitationes quoque manifestae sunt. Quantos vero excessus atque praesumptiones habuerit Acacius, ne clementiae tuae per singula suggerere fortasse videatur onerosum, Cresconio vel etiam Germano fratribus et coepiscopis meis, quos misimus ad serenitatem tuam, de causis singulis Acacii, qualis fuerit, instructionem plenissimam dedimus, clementiae vestrae specialiter recensendam, si hoc pietati tuae placuerit curiosius indagare; ne in aliquo suggestioni nostrae veritas defuisse videatur, ut pro divina sapientia vestra perspicue videre possitis non superbia vel elatione sedis apostolicae in Acacium talem processisse sententiam, sed facinoribus certis, quantum nos extra illud judicium quod solum falli non potest aestimemus, zelo magis divinitatis, extortam.
 
 ### IV. Quod magnopere contentio sit cavenda.
 
 
-[0808D] {#pl.84.0808d}
+[808D] {#pl.84.808d}
 IV. Quod magnopere contentio sit cavenda.
 Nos vero humiliter supplicantes controversiam 138 in Ecclesia remanere nolumus, cum magis vitanda contentio sit, sicut dicitur in Proverbiis: Odium suscitat contentio. Omnes autem, qui non contendunt, protegit amicitia. Nam et Apostolus ad Corinthios: Cum enim sint inter vos aemulationes et contentiones, nonne carnales estis et secundum hominem ambulatis? Item ad Philippenses: Si qua ergo consolatio in Christo, si qua allocutio charitatis, si qua societas spiritus, si qua viscera, et miserationes, implete gaudium meum, ut id ipsum dicatis omnes eamdem charitatem habentes, nihil per contentionem neque per inanem gloriam, sed in humilitate mentis invicem aestimantes sibimetipsis superiores, non in sua singulis respicientes, sed aliorum.
 
 ### V. Ut Alexandrinos imperator admoneat ad fidem sinceram et pacem redire catholicam.
 
 
-[0809A] {#pl.84.0809a}
+[809A] {#pl.84.809a}
 V. Ut Alexandrinos imperator admoneat ad fidem sinceram et pacem redire catholicam.
 Hoc tamen praecipue insinuo serenitati tuae, gloriosissime et clementissime fili Auguste, ut cum causae Alexandrinorum patuerint piissimis auribus vestris, ad sinceram et catholicam fidem eos auctoritate, sapientia, divinisque vestris monitis redire faciatis. Nam quid tenendum sit in religione catholica secundum definita Patrum et praedicationem omnium sacerdotum qui in Ecclesia floruerant, si hoc quoque praeceperitis, scientibus in memoriam transmittendo renovabimus, ignorantibus ad discendum pro officio nostrae instructionis offeremus, ut nulla extra haec ingeniorum jactantia vel pravitas audiatur.
 
 ### VI. Admonetur imperator ut constitutis apostolicae sedis obtemperet.
 
 
-[0809B] {#pl.84.0809b}
+[809B] {#pl.84.809b}
 VI. Admonetur imperator ut constitutis apostolicae sedis obtemperet.
 Illud vero peculiarius pro amore imperii vestri et beatitudine, quae consequi poterit regnum, pro apostolico officio praedicamus, ut, sicut decet et sanctus Spiritus dicit 275 , monitis nostris obedientia praebeatur, ut bona omnia vestram rempublicam consequantur, sicut in Exodo promittitur: Si audieris vocem Domini Dei tui, et quae placent ei feceris coram ipso, et obedieris praeceptis ejus, et custodieris omnem justitiam ejus, omnem infirmitatem, quam importavi Aegyptiis, non importabo in te. Ego enim sum Dominus, qui salvum facio te. Et illic iterum tuba potentissima canitur: Et nunc, Israel, quid Dominus tuus postulat a te aliud quam ut timeas Dominum Deum tuum, et ambules omnes vias ejus, et diligas eum, et servias Domino Deo tuo ex toto corde tuo, et ex tota anima tua, custodire praecepta Domini Dei tui, et justitias ejus, quas ego mando tibi? Haec me suggerentem frequentius non spernat pietas tua, ante oculos tuos habens Domini in Evangelio verba: Qui audit vos, me audit, et qui vos spernit, me spernit, et qui me spernit, spernit eum qui me misit. Nam et Apostolus concinens [ Ger., accinens] Salvatori nostro, ita loquitur: Quapropter qui haec spernit non hominem sed Deum spernit, qui dedit Spiritum suum sanctum in nobis. Pectus clementiae vestrae sacrarium est publicae felicitatis, ut per instantiam vestram, quam 276 velut vicarium praesidere jussit in terris, evangelicis apostolicisque praeceptis non dura superbia resistatur, sed per obedientiam quae sunt salutifera compleantur.
 
 ### VII. Quod eos quos post damnationem suam vel baptizavit vel ordinavit Acacius nulla portio laesionis attingat.
 
 
-[0810A] {#pl.84.0810a}
+[810A] {#pl.84.810a}
 VII. Quod eos quos post damnationem suam vel baptizavit vel ordinavit Acacius nulla portio laesionis attingat.
 Nam secundum Ecclesiae catholicae consuetudinem sacratissimum serenitatis tuae pectus agnoscat, quod nullum de his vel quos baptizavit Acacius, vel quos sacerdotes sive levitas secundum canones ordinavit, ulla eos ex nomine Acacii portio laesionis attingat, quo forsitan per iniquum tradita sacramenti gratia minus firma videatur. Nam et baptisma, quod procul sit ab Ecclesia, sive ab adultero vel a fure fuerit datum, ad percipientem munus pervenit illibatum: quia vox illa qua sonuit per columbam, omnem maculam humanae pollutionis excludit, qua declaratur ac dicitur: Hic est qui baptizat in Spiritu sancto et igne. Nam si visibilis solis istius radii, cum per loca foetidissima transeunt, nulla contactus inquinatione maculantur, multo magis illius, qui istum visibilem fecit, virtus nulla ministri indignitate contingitur. Nam et Judas cum fuerit sacrilegus atque fur, quidquid egit inter apostolos pro dignitate commissa, beneficia per indignum data nulla ex hoc detrimenta senserunt, declarante hoc ipsum Domino manifestissima voce: Scribae, inquit, et Pharisaei super catedram Moysis sedent: quae dicunt, facite; quae autem faciunt, nolite facere; dicunt enim, et non faciunt. Quidquid ergo ad hominum profectum quilibet in Ecclesia minister pro officio suo videtur operari, hoc totum contineri implente divinitatis effectu, ita ille, per 139 quem Christus loquitur, Paulus affirmat: Ego plantavi, Apollo rigavit, sed Deus incrementum dedit. Itaque neque qui plantat est aliquid, neque qui rigat, sed qui incrementum dat Deus. A Deo autem non quaeritur quis vel qualis praedicet, ut invidos etiam bene Christum praedicare confirmet: quo malo diabolus ipse deceptus est, et hoc ipso praecipitare non desinit.
 
 ### VIII. Quod mali bona ministrando sibi tantummodo noceant, nec Ecclesiae sacramenta commaculent.
 
 
-[0810C] {#pl.84.0810c}
+[810C] {#pl.84.810c}
 VIII. Quod mali bona ministrando sibi tantummodo noceant, nec Ecclesiae sacramenta commaculent.
 Ideo ergo et hic cujus nomen dicimus esse reticendum, male bona ministrando, sibi tantum nocuit: nam inviolabile sacramentum, quod per illum datum est aliis, perfectionem suae virtutis obtinuit. Quod si est aliquorum in tantum se extendens curiosa suspicio, ut imaginentur prolato a papa Felice judicio postea inefficaciter in sacramentis, quae Acacius usurpavit, egisse, ac perinde eos metuere, qui vel in consecrationibus, vel in baptismate mysteria tradita susceperunt, ne irrita beneficia divina videantur; meminerint in hac quoque parte similiter tractatum praevalere superiorem, quia non sine usurpato nomine sacerdotii adjudicatus hoc egit: in quo virtutem suam obtinentibus mysteriis, in hoc quoque aliis rea sibi persona non nocuit. Nam ad illum pertinuit quod tuba Davidica canitur: Verumtamen Deus conquassavit capita inimicorum suorum, verticem capilli perambulantium in delictis suis. Nam superbia semper sibi, non aliis facit ruinam. Quod universa Scripturarum coelestium testatur auctoritas, sicut etiam per Spiritum sanctum dicitur in propheta: Non habitabit in medio domus meae qui facit superbiam. Unde cum sibi sacerdotis nomen vindicaverit condemnatus, in ipsius verticem superbiae tumor inflictus est, quia non populus qui in mysteriis 277 domum ipsius sitiebat exclusus est, sed anima sola illa, quae peccaverat, justo judicio proprie erat obnoxia, quod ubique numerosa Scripturarum testatur instructio. Unde remotis hominum studiis sive versutiis in hac adhuc praesenti fragilitate positorum, secundum preces nostras annisu et auctoritate imperiali offerte Deo nostro unam catholicam Ecclesiam et apostolicam; quia hoc solum est, in quo non solum in terris, sed etiam in coelo triumphare sine fine possitis 278 . Subscriptio. Omnipotens Deus regnum et salutem tuam perpetua protectione custodiat, gloriosissime et clementissime semper Auguste.
 
 ### LXXXV EPISTOLA PAPAE SYMMACHI AD CAESARIUM EPISCOPUM.
 
 
-[0812A] {#pl.84.0812a}
+[812A] {#pl.84.812a}
 LXXXV EPISTOLA PAPAE SYMMACHI AD CAESARIUM EPISCOPUM.
 
 
-[0811] {#pl.84.0811}
+[811] {#pl.84.811}
 Dilectissimo fratri Caesario Symmachus.
 
 
-[0811B] {#pl.84.0811b}
+[811B] {#pl.84.811b}
 Hortatur nos aequitas postulationis desiderio fraternitatis tuae gratanter annuere de singulis, quae ab apostolica sede concedi supplicas, quod a Patrum cautela et provisione non discrepat. Et quamvis ecclesiasticae regulae pene omnia comprehendant, tamen superfluum esse non credimus denuo quae sunt saepius interdicta repetere.
 140
 I. Ut res Ecclesiae non alienentur, sed clericis vel monachis aut peregrinis in usum tantummodo largiantur.
@@ -2917,7 +2916,7 @@ Possessiones igitur quas unusquisque ecclesiae proprio dedit aut reliquit arbitr
 ### II. Ut nullus honorem praemiis accipiat.
 
 
-[0811C] {#pl.84.0811c}
+[811C] {#pl.84.811c}
 II. Ut nullus honorem praemiis accipiat.
 Illud magnopere commonens, ut hi qui non Dei gratia sed promissione rerum ecclesiasticarum praemissa ad sacerdotium conantur accedere, desideriorum talium priventur effectu. Qui autem ab hujusmodi intentione se non cohibent, vindictis canonum sciant se sine dubitatione facile ad sacerdotium non permitti accedere, de quibus et gradus et tempora constituta sunt, per quae ad hanc dignitatem debeant adspirare: quia quicunque sine statuto promovetur, non facile caret offensa, et sine experimento non potest quis electionis obtinere sententiam.
 
@@ -2925,13 +2924,13 @@ Illud magnopere commonens, ut hi qui non Dei gratia sed promissione rerum eccles
 III. Ut raptores viduarum vel virginum ab Ecclesiae communione pellantur.
 
 
-[0811D] {#pl.84.0811d}
+[811D] {#pl.84.811d}
 Raptores igitur viduarum vel virginum ob immanitatem tanti facinoris detestamur, illos vehementius persequendo, quod sacras virgines vel volentes vel invitas matrimonio suo sociare tentaverint: quos pro tam nefandissimi criminis atrocitate a communione suspendi praecipimus.
 
 ### IV. Ut viduae vel virgines professae continentiam ultra non nubant.
 
 
-[0812B] {#pl.84.0812b}
+[812B] {#pl.84.812b}
 IV. Ut viduae vel virgines professae continentiam ultra non nubant.
 Neque viduas ad nuptias transire patimur, quae in religioso proposito diuturna observatione permanserint. Similiter virgines nubere prohibemus, quas annis plurimis in monasteriis aetatem peregisse contigerit.
 
@@ -2942,217 +2941,217 @@ Nullus itaque per ambitum ad episcopatus honorem permittatur accedere. Nam cum h
 ### LXXXVI EPISTOLA HORMISDAE PAPAE AD JUSTINUM IMPERATOREM.
 
 
-[0812D] {#pl.84.0812d}
+[812D] {#pl.84.812d}
 LXXXVI EPISTOLA HORMISDAE PAPAE AD JUSTINUM 280 IMPERATOREM.
 
 
-[0811] {#pl.84.0811}
+[811] {#pl.84.811.2}
 Gloriosissimo atque clementissmo filio Justino Hormisda episcopus salutem.
 
 
-[0811D] {#pl.84.0811d}
+[811D] {#pl.84.811d.2}
 141 Inter ea quae ad unitatem Ecclesiae pertinentia, propter quam Deus clementiae vestrae elegit imperium, in litteris contulistis, hoc quoque, venerabilis Imperator, cura fidei, cui multipliciter vos studere declaratis, adjecit, ut aliquorum preces perferendae ad humilitatis meae notitiam jungerentur, quibus vel quid quaestionis oriretur agnoscerem, vel ad submovendum propositae consultationis ambitum responsum a me religiosae scientiae conveniens redderetur. Legi omnia sollicitudine qua decebat; et licet ad responsi plenitudinem sufficere potuissem, si illa tantum quae ab auctoribus sunt definita, rescriberem; tamen ut religiosi propositi vestri remunerarem affectum, non subtrahendum credidi mei quoque sermonis obsequium.
 
 ### I. Adversus Nestorii et Eutychetis blasphemias.
 
 
-[0813A] {#pl.84.0813a}
+[813A] {#pl.84.813a}
 I. Adversus Nestorii et Eutychetis blasphemias.
 Quid enim est quod emergentibus Nestorii et Eutychetis venenis paterna omisit instructio? Pene omnes impietates cum inventoribus tam nefandorum dogmatum convenientia in unum synodica decreta presserunt. Nec ulterius remansit locus ullus tam diris perfidiae seminibus amputatis, aut Christum Dominum nostrum credere sine carnis fuisse veritate, aut eumdem non et Deum, et hominem de materni uteri intemerata foecunditate prodiisse; cum alter eorum dispensationem, qua salvati sumus, negando, quantum in se est, irritam faceret, alter opinione contraria sed impietate consimili in eodem Domino nostro Jesu Christo potestatem divinam a vera humanitate secluderet. Neque ille recordatus quia palpandam carnem suam Christus ostendit, neque iste Evangelii memor Verbum carnem factum esse dicentis 281 cui vox Domini indeficienter insonare debuerat, qua dixit et docuit: Nemo ascendit in coelum, nisi qui de coelo descendit, Filius hominis, qui est in coelo. Saepe haec et multis praecedentium sunt comprehensa sententiis, sed nec clementia vestra, licet jam dicta sint fastidiose, poterit repetita agnoscere 282 nec nobis pudor est ea, quae sunt a praedecessoribus nostris praedicata, revolvere. Neque enim possibile est, ut sit diversitas praedicationis ubi una est forma veritatis, nec ab re judicabitur alienum, si cum his, cum quibus convenimus fide, congruamus et dogmate. Revolvantur piis mansuetudinis vestrae auribus decreta synodica, et beati papae Leonis convenientia sacrae fidei constituta; eadem invenietis in illis, quae recensetis in nostris. Quid ergo est post illum fontem fidelium statutorum, quid amplius, si tamen fidei terminos servat, quamlibet curiosus scrutator inquirat? Non opus aut adjectione plenis, aut distinctione perfectis, nisi forte mavult quisquam dubitare quam credere, certare quam nosse, sequi dubia quam servare decreta.
 
 ### II. De mysterio Trinitatis, quid personae, quid designetur substantiae.
 
 
-[0813C] {#pl.84.0813c}
+[813C] {#pl.84.813c}
 II. De mysterio Trinitatis, quid personae, quid designetur substantiae.
 
 
-[0813D] {#pl.84.0813d}
+[813D] {#pl.84.813d}
 Nam si trinitas Deus, hoc est Pater et Filius et Spiritus sanctus, Deus autem unus specialiter legislatore dicente: Audi, Israel: Dominus Deus tuus Deus unus est; qui aliter habet necesse est aut divinitatem in multa dividat, aut specialiter passionem ipsi essentiae trinitatis impingat: 142 et, quod absit a fidelium mentibus, hoc est aut plures deos more profanae gentilitatis inducere, aut sensibilem poenam ad eam naturam quae aliena est ab omni passione, transferre. Unum est sancta Trinitas, non multiplicatur numero, non crescit augmento, nec potest aut intelligentia comprehendi, aut hoc, quod Deus est, discretione sejungi. Quis ergo illi secretae, aeternae impenetrabilique substantiae, quod neque ulla vel invisibilium creaturarum potuit investigare natura, profanam divisionem tentet gerere, et divini arcana mysterii revocare ad calculum moris humani? Adoremus Patrem et Filium et Spiritum sanctum, indistinctam distincte, incomprehensibilem et inenarrabilem substantiam Trinitatis: ubi etsi admittat numerum ratio personarum, unitas tamen non amittit essentiae separationem, ita tamen 283 ut servemus divinae propria naturae, servemus propria unicuique personae, ut nec personis divinitatis singularitas denegetur, nec ad essentiam hoc, quod est proprium nominum, transferatur. Magnum est, sanctum et incomprehensibile mysterium Trinitatis, Deus Pater, Deus Filius, Deus Spiritus sanctus, Trinitas indivisa: et tamen notum est, quia proprium est Patris ut generaret Filium, proprium Filii Dei ut ex Patre Patri nasceretur aequalis, proprium Spiritus sancti ut de Patre et Filio procederet sub una substantia deitatis.
 
 ### III. De divinitate et humanitate Domini Jesu Christi.
 
 
-[0814B] {#pl.84.0814b}
+[814B] {#pl.84.814b}
 III. De divinitate et humanitate Domini Jesu Christi.
 Proprium quoque Filii ut juxta id quod scriptum est, in novissimis temporibus Verbum caro fieret et habitaret in nobis, ita intra viscera sanctae Mariae virginis genitricis Domini unitis utrisque sine aliqua confusione naturis, ut qui ante tempora erat Filius Dei Filius fieret hominis et nasceretur in tempore hominis, more, matris vulvam non aperiens natus, et virginitatem matris deitatis virtute non solvens. Dignum plane Deo nascente mysterium, ut servaret partum sine corruptione, qui conceptum fecit esse sine semine, servans quod ex Patre erat, et repraesentans quod ex matre suscepit. Nam jacens in praesepio videbatur in coelo, involutus pannis adorabatur a magis, inter animalia editus ab angelis nuntiatur, vix egressus infantiam et annuntians mysticam sine instituente doctrinam, inter rudimenta annorum puerilium edens coelestium signa virtutum. Idem enim Deus et homo, non ut ab infidelibus dicitur sub quartae introductione personae, sed ipse Dei Filius Deus et homo idem virtus et infirmitas, humilitas et majestas, redimens et venditus, in cruce positus et coeli regna largitus; ita nostrae infirmitatis ut posset interimi, ita ingentis potentiae, ne posset morte consumi: sepultus est juxta id quod homo voluit nasci, et juxta id quod Patri erat similis resurrexit: patiens vulnerum, et salvator aegrorum, unus defunctorum et vivificator; ad inferna descendens, et a Patris gremio non recedens. Unde et animam, quam communi condictione posuit, pro singulari virtute et admirabili potentia mox resumpsit. Haec ita esse nec ullam dubitationem oportere recipere, id est, ne Deus noster Jesus Christus aut inter opera passionis Deus non esse crederetur, aut ne Deus tantum non etiam homo inter opera mirabilium stupenda virtutum, proposito nos duorum apostolorum informavit exemplo, Deum esse Christum Dominum nostrum Petri fide, hominem Thomae dubitatione declarat. Quid enim intererat, ut quem se esse homines dicerent, discipulos suos vellet inquirere, nisi ut respondente Petro: Tu es Christus Filius Dei vivi: fateretur non hoc de carne et sanguine proditum, sed Patre Deo inspirante revelatum, et per testimonium laudatae responsionis fides patefactae fieret veritatis? Quid etiam intererat, ut apparente post resurrectionem Domino Thomas tantum aut deesset caeteris, aut solus ambigeret, nisi ut mundus crederet, quod ambigens discipulus explorasset, ut dum unius manibus se pateretur tangi, ab universitate fidelium quid esset posset agnosci? Non ergo ad improbandum discipulum interposita est dubitatio, sed quaesita posteritatis instructio. Anne aliud exspectat quod se idem Dominus Cleophae cum alio discipulo commeante ad Emaum tendentes de se loquerentur inseruit? Et quanquam de resurrectione Domini per mulieres, quae primae ad monumentum convenerant, agnovissent; tamen, ut per eorum dubitationem daret credendi futuris saeculis firmitatem, incipiens a Moyse et omnibus prophetis oportuisse pati Christum, et ita intrare in gloriam suam, interpretatus, ostendit, et per passionem humanam naturam, et divinam in eo esse per gloriam, multiplicibus haec sanctarum Scripturarum insinuantur exemplis. Nec apud religiosam conscientiam tuam, venerabilis Imperator, tanquam ignota dicantur. Fides enim ipsa, quae a te constanter asseritur, tibi reddit hoc muneris, ut sensibus tuis et affectum sui inserat, et scientiam, per quam diligentius asseratur, infundat: 143 et tamen interest dispensationis mihi creditae ut ego quoque vel apud scientes nota non taceam, ut succedente sibi per vices temporum catholicorum praedicatione sensuum quod indeficienter asseritur sine fine credatur. Latius haec, quae ad deitatem humanitatemque Domini nostri Jesu Christi pertinent, et in eo unitas duas sine confusione naturas potui secundum veterum definita disserere, si esset adversum eos, qui his dissentiunt, disputandum; sed cum in manibus omnium sint et synodica constituta, et beati papae Leonis dogmata, perstrinxisse potius pauca quam evolvere credidi conveniens universa. Nunc vero agnoscere satis est, et cavere ita proprietatem et essentiam cogitandam, ut sciatur quid personae, quid nos oporteat deservire substantiae. Quae qui indigenter ignorant, aut callida impietate dissimulant, dum omittunt, quod sit proprium Filii, trinae tendunt insidias unitati; sed si quae praedicata sunt, validis teneantur fixa radicibus, nec a paterna traditione receditur, et constanter quaestionibus obviatur.
 
 ### LXXXVII EPISTOLA JUSTINI IMPERATORIS AD HORMISDAM PAPAM.
 
 
-[0816B] {#pl.84.0816b}
+[816B] {#pl.84.816b}
 LXXXVII EPISTOLA JUSTINI IMPERATORIS AD HORMISDAM PAPAM.
 
 
-[0815] {#pl.84.0815}
+[815] {#pl.84.815}
 Sanctissimo ac beatissimo archiepiscopo almae urbis Romae et patriarchae Hormisdae Justinus imperator.
 
 
-[0815C] {#pl.84.0815c}
+[815C] {#pl.84.815c}
 Scias effectum nobis, Pater religiosissime, quod diu summis studiis quaerebatur, noveris patefactum, et antequam advenerint, qui a vobis destinati sunt, quod Joannes vir beatissimus antistes novae Romae nostrae una cum clero ejus vobiscum sentiunt, nullis variantes ambiguitatibus, nullis divisi discordiis. Scias libellum ab eo subscriptum, quem offerendum indicaveras sanctissimorum Patrum concilio congruentem. Omnes concurrunt alacri opere ad suscipienda vota tam vestrae quam Constantinopolitanae sedis, quos veritatis coruscus fulgor illuminat: omnes accelerant libentissime, quos oblectat via dilucida. Sequuntur scita Patrum sanctissima, leges probatissimas, et conciliis quorumdam firmatis, qui rectum tenebant tramitem, aliorum correctis, qui vagabantur incerti. In eo res colligitur, ut unitatem individuae Trinitatis ipsi quoque unitate colant mentium. Negatum est inter divina mysteria memoriam in posterum fieri pro tenore libelli, quem diximus Acacii praevaricatoris quondam regiae hujus urbis episcopi, nec non et aliorum sacerdotum, qui vel primi contra constituta venerunt apostolica, vel successores erroris facti sunt nulla usque ad ultimum diem suum poenitentia correcti. Et quoniam omnes nostrae regiones admonendae sunt ut exemplum imitentur civitatis regiae, destinanda ubique principalia praecepta duximus; tanto flagramus religionis officio, tanto affectamus studio pacem catholicae fidei pro remuneranda coelitus pace nostrae reipublicae, pro conciliando subjectis meis superno praesidio. Quid enim gratius reperiri potest, quid justius, quid illustrius, quam quos idem regnum continet, ejusdemque fidei cultus irradiat 284 , eos non diversa contendere, sed collectis in eodem sensibus instituta venerari, non humana mente lata, sed divinae providentiae Spiritu? Oret igitur vestrae religionis sanctitas, ut quod pervigili studio pro concordia Ecclesiarum catholicae fidei procuratur, divini muneris opitulatio jugi perpetuitate servari annuat. Datum X Kalendas Maias Constantinopoli.
 
 ### LXXXVIII EPISTOLA SIVE LIBELLUS FIDEI JOANNIS CONSTANTINOPOLITANI EPISCOPI DE GRAECO IN LATINUM TRANSLATA, DIRECTA AD SANCTUM HORMISDAM PAPAM URBIS ROMAE, In qua anathematizat Nestorium atque Eutychetem, reliquorumque haereticorum blasphemias.
 
 
-[0816D] {#pl.84.0816d}
+[816D] {#pl.84.816d}
 LXXXVIII EPISTOLA SIVE LIBELLUS FIDEI JOANNIS CONSTANTINOPOLITANI EPISCOPI DE GRAECO IN LATINUM TRANSLATA, DIRECTA AD SANCTUM HORMISDAM PAPAM URBIS ROMAE, In qua anathematizat Nestorium atque Eutychetem, reliquorumque haereticorum blasphemias.
 
 
-[0817] {#pl.84.0817}
+[817] {#pl.84.817}
 144 Redditis mihi litteris vestrae sanctitatis in Christo, frater charissime, per Gratum clarissimum comitem, et nunc per Germanum et Joannem reverendissimos episcopos, et Felicem et Dioscorum sanctissimos diaconos, et Blandum presbyterum [ Bibl. Reg., episcopum], laetatus sum de spirituali charitate vestrae sanctitatis, quod unitatem sanctissimarum Dei ecclesiarum secundum veterem Patrum requiris traditionem, et dilaceratores a rationalibus gregibus, Christi amore pulsare festinas. Certus igitur scito per omnia, sanctissime, quia, secundum quod vobis scripsi, tecum veritate sentiens omnes a te repudiatos haereticos renuo et ego pacem diligens. Sanctissimas enim Dei ecclesias id est superioris vestrae et novellae istius Romae unam esse accipio, illam sedem apostoli Petri, et istius augustae civitatis unam esse definio. Omnibus actis a sanctissimis quatuor synodis, id est, Nicaena, Constantinopolitana, Ephesina et Chalcedonensi de confirmatione fidei et statu Ecclesiae assentio, et nihil titubare de bene judicatis patior: sed et conantes aut enisos usque ad unum apicem placiturum perturbare lapsos esse a sancta Dei generali et apostolica Ecclesia scio, et tuis verbis recte dictis evidenter utens per praesentia scripta haec dico, quia prima salus est rectae fidei regulam custodire, et a Patrum traditione nullatanus deviare, quia non potest Domini nostri Jesu Christi praetermitti sententia dicentis: Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam. Haec quae dicta sunt rerum probantur effectibus, quia in sede apostolica inviolabilis semper catholica custoditur religio. De hac igitur fide non cadere cupientes, et Patrum sequentes in omnibus constituta, anathematisamus omnes haereses, praecipue Nestorium haereticum, qui quondam Constantinopolitanae urbis fuit episcopus, damnatus in concilio Ephesino a beato Coelestino papa urbis Romae, et a venerabili viro Cyrillo episcopo Alexandrinae civitatis. Et una cum illo anathematizamus Eutychetem, et Dioscorum Alexandrinae civitatis episcopum damnatum in sancta synodo Chalcedonensi, quam venerantes sequimur et amplectimur, quae sequens sanctam synodum Nicaenam apostolicam fidem praedicavit. His conjungentes Timotheum parricidam, Ellurum cognominatum, anathematizamus et hujus discipulum, et sequacem in omnibus Petrum Alexandrinum similiter condemnantes. Anathematizamus similiter et Acacium quondam Constantinopolitanae urbis episcopum, complicem eorum et sequacem factum, nec non et perseverantem eorum communioni et participationi. Quorum enim quis eorum communionem amplectitur, eorum et similem adjudicationem in condemnatione consequitur. Simili modo et Petrum Antiochenum condemnantes anathematizamus cum sequacibus suis et omnibus suis suprascriptis. Unde probamus et amplectimur epistolas omnes beati Leonis papae urbis Romae, quas conscripsit de recta fide. Quapropter, sicut praediximus, sequentes in omnibus sedem apostolicam et praedicamus omnia quae ab ipsa decreta sunt, et propterea spero in una communione 285 vobiscum, quam apostolica sedes praedicat, me futurum, in qua est integra Christianae religionis et perfecta soliditas: promittentes in sequenti tempore sequestratos a communione Ecclesiae catholicae, id est, in omnibus non consentientes sedi apostolicae, eorum nomina inter sacra non recitanda esse mysteria. 145 Quod si in aliquo a professione mea dubitare tentavero, his, quos condemnavi, et per condemnationem propriam consortem me esse profiteor. Huic vero professioni subscripsi mea manu, et direxi per rescripta tibi Hormisdae sancto et beatissimo fratri, et papae magnae Romae per supradictos Germanum et Joannem venerabiles episcopos, et Felicem et Dioscorum diaconos, et Blandum presbyterum. Et alia manu: Joannes misericordia Dei episcopus Constantinopolitanae novellae Romae hac mea professione consentiens omnibus supradictis subscripsi sanus in Domino. Ora pro nobis, sanctissime et beatissime frater. Data mense Martio die vicesimo et octavo indictionis XII consulibus domino Justino, principe augusto, et Heraclio viris clarissimis. Aera DLVII.
 
 ### LXXXIX EPISTOLA HORMISDAE PAPAE AD JOANNEM EPISCOPUM ILLICITANAE ECCLESIAE, Ubi de communione Constantinopolitanae Ecclesiae scribens ei gratulatur.
 
 
-[0818C] {#pl.84.0818c}
+[818C] {#pl.84.818c}
 LXXXIX EPISTOLA HORMISDAE PAPAE AD JOANNEM EPISCOPUM ILLICITANAE 286 ECCLESIAE, Ubi de communione Constantinopolitanae Ecclesiae scribens ei gratulatur.
 
 
-[0817] {#pl.84.0817}
+[817] {#pl.84.817.2}
 Vota nostra charitatem tuam latere nolumus, ne qui particeps fuit sollicitudinis gaudiorum fructu redderetur extorris. Et ideo Constantinopolitanam Ecclesiam ad communionem nostram rediisse, Domino propitiante, tradentibus significamus alloquiis et mandatorum, quae legatis nostris dedimus, in omnibus seriem fuisse completam. De qua parte ut ad dilectionem tuam plenius perfectum gaudium perveniret, libelli Joannis fratris et consacerdotis nostri Constantinopolitani episcopi, et Justini clementissimi principis orientis sacrarum litterarum exemplaria pariter credidimus destinanda; indicantes nihilominus per orientis partes plurimos episcopos sic fecisse. Superest ut a nobis competentibus precibus divinitas exorata concedat, quatenus de aliarum quoque ecclesiarum redintegratione gratulemur. Ea vero, quae significare curavimus, in eorum sacerdotum qui fraternitati tuae vicini sunt curabis perferre notitiam, ut et ipsi de effectu tantae rei gratias nobiscum coelestis misericordiae beneficiis referre non cessent. Deus te incolumem custodiat, frater charissime.
 
 ### XC EPISTOLA HORMISDAE PAPAE AD EUMDEM JOANNEM EPISCOPUM, De directis institutis et vice commissa.
 
 
-[0820A] {#pl.84.0820a}
+[820A] {#pl.84.820a}
 XC EPISTOLA HORMISDAE PAPAE AD EUMDEM JOANNEM EPISCOPUM, De directis institutis et vice commissa.
 
 
-[0819] {#pl.84.0819}
+[819] {#pl.84.819}
 Dilectissimo fratri Joanni Hormisda.
 
 
-[0819A] {#pl.84.0819a}
+[819A] {#pl.84.819a}
 146 Fecit dilectio tua rem charitati et fidei congruentem, ut adventum ad Italiam suum nobis directis litteris indicaret, et quae in te sit summa religiosae voluntatis ostenderet. Atque utinam ad plenioris affectus satietatem praesentiae tuae nobis gaudia contigissent, ut gratularemur nos ejus colloquio 287 frui, quem ita sumus per scripta complexi. Verumtamen probasti, dilectissime frater, quo Christianam fidem venereris affectu, dum ea quae ad regulas Patrum pertinent et ad mandata catholica sine aliqua cupis transgressione servare, sperans ut prorogatis generalibus ad Hispanienses ecclesias constitutis, super his quae aut negligentius aut irreligiosius fiunt, ecclesiasticis disciplinis congruentia sanciamus. Amplexi sumus captata ista desideria facultate. Quid enim aut nobis dulcius quam cum fidelibus loqui, aut Deo aptius quam deviantes ab errore revocare? Salutantes igitur charitate qua jungimur, per Casianum diaconum tuum significamus nos direxisse generalia constituta, quibus vel ea, quae juxta canones servari debeant, competenter ediximus, vel circa eos, qui ex clero Graecorum veniunt, quam haberi oporteat cautionem sufficienter instruximus. Sed et causae ipsius ordinem instructiones adjunctae de scriniis ecclesiasticis vos docebunt, ut agnoscentes et apostolicae sedis curam pro Patrum regulis excubantem, ostendatis vos per odia damnatorum consortia amare fidelium. Et quia per insinuationem dilectionis tuae hujus nobis est via patefacta providentiae, remuneramus sollicitudinem tuam, et, servatis privilegiis metropolitanorum, vices vobis apostolicae sedis eatenus delegamus, ut in speculis sitis, et sive ea quae ad canones pertinent et a nobis sunt nuper mandata, serventur, sive si quid de ecclesiasticis causis dignum relatione contigerit, sub tua nobis insinuatione pandatur. Erit hoc studii ac sollicitudinis tuae, ut talem te in his, quae injunguntur, exhibeas, ut fidem integritatemque ejus, cujus curam suscipis, imiteris. Datum IV Nonas Aprilis, Agapito viro clarissimo. Aera DLV.
 
 ### XCI EPISTOLA HORMISDAE PAPAE AD EPISCOPOS PER HISPANIAM CONSTITUTOS.
 
 
-[0820B] {#pl.84.0820b}
+[820B] {#pl.84.820b}
 XCI EPISTOLA HORMISDAE PAPAE AD EPISCOPOS PER HISPANIAM CONSTITUTOS.
 
 
-[0819] {#pl.84.0819}
+[819] {#pl.84.819.2}
 Dilectissimis fratribus universis episcopis per utramque Hispaniam constitutis Hormisda.
 
 
-[0819C] {#pl.84.0819c}
+[819C] {#pl.84.819c}
 147 Benedicta trinitas Deus noster, qui per misericordiam suam Romanae reipublicae per universas partes sua pace et tranquillitate diffusa nobis quoque viam monstrandae circa nos invicem charitatis indulsit; ut qui cohaeremus firmitate fidei jungeremur quoque votiva jucunditate colloquii; quo facilius dum per litterarum ministeria ad vos usque pertendimus, etiam corda vestra ad religiosum cultum apostolicis admonitionibus incitemus, et dum dispensationis nostrae reddimus velut quoddam debitum, plenum circa Deum monstremus affectum. Jungamus igitur, dilectissimi fratres, continuas et humiles preces et a Domino nostro oris et cordis lacrymis supplicantes jugi deprecatione poscamus, ut et institutione et opere illi, cujus membra esse cupimus, haereamus, nec unquam ab illa via, quae Christus est, devio tramite declinemus, ne ab eo juste, quem nos impie relinquimus, deseramur. Quod cum superni favoris auxilio ea nobis potest ratione contingere, si apostolica dogmata, si Patrum mandata servemus. Dicit enim Dominus noster: Qui diligit me, sermonem meum servabit, et Pater meus diliget eum, et ad eum veniemus, et apud eum mansionem faciemus. Et licet haec possint generaliter dicta sufficere, ut declinemus errata et custodiamus catholica constituta; tamen quia Joannis fratris et coepiscopi nostri nobis insinuatione vulgatum est contra canonum reverentiam nonnulla praesumi, periculum, quod doctoribus imminet de taciturnitate, declinans, et prophetica voce compunctus qua dicitur: Loquere, ne taceas; generalibus edicendum credidi constitutis.
 
 ### I. De sacerdotibus juxta instituta canonum ordinandis
 
 
-[0820D] {#pl.84.0820d}
+[820D] {#pl.84.820d}
 I. De sacerdotibus juxta instituta canonum ordinandis
 Ut in sacerdotibus ordinandis, quae sunt a Patribus praescripta [ Bibl. Reg., constituta] et definita [Esc. 3, praefinita] cogitetis, quia sicut caput est Christus Ecclesiae, Christi autem vicarii sacerdotes, sic in eligendis his curam oportet esse perspicuam. Irreprehensibiles enim esse convenit, quos praeesse necesse est corrigendis, nec quicquam illi deesse personae, penes quam est religiosae summa et substantia disciplinae. Aestimet quis pretium dominici gregis, ut sciat quod meritum constituendi deceat esse pastoris. Hoc ita fiet, si non sacerdotii gradus saltu quodam passim a laicis transferantur. Longa decet vitam suam probatione monstrare, cui gubernacula committuntur Ecclesiae. Non negamus esse in laicis Deo placitos mores, sed milites suos probatos sibi quaerunt instituta fidelia. Discere quis debet antequam doceat, et exemplum religiosae conversationis de se potius aliis praestare, quam sumere. Emendatiorem esse convenit populo, quem necesse est orare pro populo. Longa observatione religiosus cultus tradatur 288 ut luceat, et diu clericalibus obsequiis erudiendus inserviat, ut ad venerandi gradus summa perductus, qui sit fructus humilitatis, ostendat. Non leve, non vacuum fuit, quod nec apud veteres quidem nisi levitici generis viri ad sancta admovebantur altaria, ne passim, meritis aut pretio aut praesumptione contemptis, ad sacros 148 cultus impar accederet. Migravit illa praerogativa familiarum ad instituta cultorum: nunc est doctrina pro genere. Quod illis fuit nasci, hoc nobis imbui. Illos tabernaculo dabat natura, nos altaribus parturit disciplina; nec tantum consecrari de laicis inhibemus, sed ne de poenitentibus quidem quisquam ad hujusmodi gradum profanus temerator aspiret. Satis illi postulanti sit venia. Qua conscientia absolvat reum, qui se peccata sua populo scit teste confessum? Quis eum, quem paulo ante vidit jacentem, veneretur antistitem? Praeferens miserandi criminis labem non habet lucidam sacerdotii dignitatem.
 
 ### II. Ut pro episcopatu praemium non accipiatur.
 
 
-[0821C] {#pl.84.0821c}
+[821C] {#pl.84.821c}
 II. Ut pro episcopatu praemium non accipiatur.
 Hoc quoque ad priora conjungimus, ne benedictio per impositionem manus, quae a Deo esse creditur, pretio comparetur, quia ante oculos esse convenit, quod Simon Spiritum sanctum volens redemptione mercari, apostoli fuerit detestatione percussus. Tum deinde [ Bibl. Reg., inde] quis non vile putet esse quod vendidit? Istam sacerdotibus ordinandis reverentiam servet electio, ut in gravi munere populorum divinum credatur esse judicium. Ibi enim Deus, ubi simplex sine pravitate consensus. Verum nec hanc quidem partem sollicitudinis et admonitionis omittimus, ne vel ille se a culpa aestimet alienum, qui ipse quidem a redemptione liber initiaverit benedictione mystica sacerdotem, et tamen ad alterius redempti voluntatem vel sponte in hoc, vel necessitate consenserit. Quid prodest illi suo errore non pollui, qui consensum praestat errandi? Procul dubio contra mandata committit et qui habet peccatum proprium, et qui sequitur alienum. Incassum animus resistit cupiditati, si non restiterit et timori. Adversum haec facilius Deo juvante providebitur, si circa metropolitanos privilegia a sanctis Patribus constituta permaneant: si metropolitani circa parochias suas ordinem suum ea qua decet veneratione custodiant, ut nec elatio praesules, nec contemptus depretiet obsequentes. Quae si ita in operibus, ita fixa habeantur in cordibus quemadmodum releguntur in scripturis, nulla intentionum semina, nulla 289 erunt fomenta discordiae; sed regnante charitate, sub illa, qua nobis Deus promisit et tribuit, pace vivatur.
 
 ### III. De concilio per annos singulos celebrando.
 
 
-[0822B] {#pl.84.0822b}
+[822B] {#pl.84.822b}
 III. De concilio per annos singulos celebrando.
 Ob hoc Patres providentia qua Spiritus sanctus cultores suos compungere dignatus est, incitati bis in anno per parochias singulas concilia haberi debere docuerunt, ut in unum juxta salubris institutionis dogmata congregati pro ecclesiasticis causis tractanda deliberent, aut si juxta votum universa consistunt, Deum junctis vocibus, qui praestat desiderata, collaudent. Difficile est enim, ut cujusquam cor sic pravis cogitationibus induretur, ut a se patiatur culpanda fieri, cum noverit sibi judicium subeundum esse concilii. Praecinctos ad hanc viam semper lumbos habeant, scientes rationem actuum suorum esse reddendam. Suspendantur ab illicitis per formidinem, et qui nequiverint per pudorem. Sed de conveniendo notum est, quia sanctis canonibus bis in anno constet esse praefinitum, et quidem, si possibile est, inviolabiter convenit custodiri. Sed si aut temporum necessitates, aut emergentes causae hoc non patiantur implere, semel saltem, quamvis non licuerit, sine ulla excusatione praecipimus conveniri. Haec, fratres charissimi, et alia quae Patrum regulis continentur, in labiis et in cordibus nostris [Esc. 3, vestris] indefessa retractatione meditemur, et sicut scriptum est, narremus ea filiis nostris; meditemur in cordibus sedentes in domo, ambulantes in itinere, dormientes atque surgentes, quia beatus apud Dominum, qui in lege ejus meditabitur die ac nocte. Hoc et Magister gentium discipulum suum secutus instituit admonens: Haec meditare, in his esto, subjiciens plenitudinem, attende tibi et doctrinae: quia si fidelibus citra intermissionem incumbimus institutis, separamur a vitiis, dum impensa cura divino operi humano locum non relinquit errori. Datum IV Nonas Aprilis, principe Agapeto viro clarissimo. Aera DLVI.
 
 ### XCII EPISTOLA HORMISDAE PAPAE AD EOSDEM HISPANIAE EPISCOPOS, In qua eis Joannis Constantinopolitani episcopi professionem dirigit propter Orientales clericos, qui eorum communionem poposcerint.
 
 
-[0822D] {#pl.84.0822d}
+[822D] {#pl.84.822d}
 XCII EPISTOLA HORMISDAE PAPAE AD EOSDEM HISPANIAE EPISCOPOS, In qua eis Joannis Constantinopolitani episcopi professionem dirigit propter Orientales clericos, qui eorum communionem poposcerint.
 
 
-[0823] {#pl.84.0823}
+[823] {#pl.84.823}
 Dilectissimis fratribus universis episcopis in Hispania consistentibus Hormisda.
 
 
-[0823A] {#pl.84.0823a}
+[823A] {#pl.84.823a}
 149 Inter ea quae notitiae nostrae Joannes frater et coepiscopus noster studio ecclesiasticae utilitatis ingessit, hoc quoque pro affectu catholicae fidei et apostolicae sedis veneratione consuluit, quo ordine ex clero Graecorum venientibus tribui deberet sancta communio, propter causam scilicet Acacii a decessoribus nostris pro haereticorum communione damnati, in qua ii quoque, qui se ab ejus contagione non dividunt, a nostra communione habeantur excepti. Laudamus propositum viri hoc zelo circa fidem et apostolica instituta ferventis, ut ne per ignorantiam quidem quemquam coeno erroris alieni pateretur immergi. Digna haec cura fidelibus, ut sollicito studio semper invigilent, et inculpatos se ab omni perversitate conservent. Ipsa est enim fidei innocentia, ut praevideat, ne vel casu possit errare. Satisfacientes igitur et laudabilibus desideriis memorati viri et memores nostri, sicut oportet, officii, documenta quoque de Ecclesiae scriniis assumentes, ad concilium vestrum pro generalitatis instructione direximus, ut ex illis plenius, quae sunt acta, discentes, ab omni vos errantium cognatione separetis. Neque enim est personalis odii causa, sed in impios trangressores dicta, Deo inspirante, sententia; in qua quidem causa neque praedicatione, neque deprecatione cessavimus, et principi supplicando et sacerdotes et populos admonendo, ut transgressores absoluti ad rectam se fidem et affectu Dei et judicii timore converterent. Sed obstinatio miseranda perdurat, nec ullis modis mortifera venena vincuntur, malo semine fixis in deterius pullulante radicibus. Ergo, dilectissimi fratres, ad omnia competenter instructi servate vos Ecclesiam Dei, et Apostolo exsultate conjuncti. Nos autem libellum misimus, sub quo si quis communionem vestram de orientalibus clericis poposcerit, ad eam possit admitti, secundum quam et de Thracia et de Scythia, Illyricisque partibus, vel Epiri veteris, sed et secundum quam Syriae multos jam constat esse susceptos, gaudentes ad recta confluere et devia declinasse. Unde sub repetitione 290 mandamus, ut omnis cura et sollicitudo omnis invigilet. Jam nullus est ignorantiae locus. Nullus utatur simplicitatis excusatione praeterita. Scienti peccare necessaria confessio est: necesse est, ut errores abscribat sibi, qui monstrato non insistit itinere.
 
 ### Bonifacius notarius sanctae Ecclesiae Romanae ex scrinio editi exemplaria libelli exsequitur.
 
 
-[0823D] {#pl.84.0823d}
+[823D] {#pl.84.823d}
 Bonifacius notarius sanctae Ecclesiae Romanae ex scrinio editi exemplaria libelli exsequitur.
 
 
-[0824A] {#pl.84.0824a}
+[824A] {#pl.84.824a}
 Prima salus est rectae fidei regulam custodire, et a constitutis Patrum nullatenus deviare. Et quia non potest Domini nostri Jesu Christi praetermitti sententia 150 dicentis: Tu es Petrus et super hanc petram aedificabo Ecclesiam meam; et haec quae dicta sunt, rerum probantur effectibus, quia in sede apostolica citra maculam semper est catholica servata religio. De qua spe et fide separari minime cupientes, et Patrum sequentes constituta, anathematizamus omnes haereses, praecipue Nestorium haereticum, qui quondam Constantinopolitanae fuit urbis episcopus, damnatum in concilio Ephesino a beato Coelestino papa urbis Romae, et a venerabili viro Cyrillo Alexandrinae civitatis antistite. Similiter anathematizamus Eutychetem et Dioscorum Alexandrinum in sancta synodo quam sequimur et amplectimur, Chalcedonensi damnatos, quae secuta sanctum concilium Nicaenum fidem apostolicam praedicavit. Detestamur et Timotheum parricidam, Aelurum cognomento, discipulum quoque ipsius et sequacem in omnibus Petrum Alexandrinum. Condemnamus etiam et anathematizamus Acacium Constantinopolitanum quondam episcopum ab apostolica sede damnatum, et eorum complicem et sequacem, vel qui in eorum communionis societate permanserint: quia Acacius, quorum se communioni miscuit, ipsorum similem jure meruit in damnatione sententiam. Petrum nihilominus Antiochenum damnamus cum sequacibus suis, et omnibus suprascriptis. Suscipimus autem, et probamus epistolas beati Leonis papae universas, quas de Christiana religione conscripsit, sicut praediximus sequentes in omnibus apostolicam sedem, et praedicantes ejus omnia constituta. Et ideo spero, ut in una communione vobiscum quam sedes apostolica praedicat, esse merear, in qua est integra et verax Christianae religionis et perfecta soliditas, promittens sequestratos a communione Ecclesiae catholicae, id est, non consentientes sedi apostolicae, eorum nomina inter sacra non recitanda esse mysteria. Quod si in aliquo a professione mea deviare tentavero, his quos damnavi, complicem me mea sententia esse profiteor. Hanc autem professionem mea ego manu subscripsi, et tibi Hormisdae sancto et venerabili papae urbis Romae direxi.
 
 ### XCIII EPISTOLA HORMISDAE PAPAE AD EPIPHANIUM CONSTANTINOPOLITANUM EP.
 
 
-[0824C] {#pl.84.0824c}
+[824C] {#pl.84.824c}
 XCIII EPISTOLA HORMISDAE PAPAE AD EPIPHANIUM CONSTANTINOPOLITANUM EP.
 
 
-[0825] {#pl.84.0825}
+[825] {#pl.84.825}
 Dilectissimo fratri Epiphanio episcopo Hormisda.
 
 
-[0825A] {#pl.84.0825a}
+[825A] {#pl.84.825a}
 Multo gaudio sum repletus, quod circa Ecclesiae pacem et sanctissimi imperatoris et dilectionis tuae tale studium, quale litteris indicasti, legatorum quoqne meorum assertione cognovi. Manifeste hinc enim supernae misericordiae documento perdocetur, quando et mundani principes causam fidei cum reipublicae ordinatione conjungunt, et ecclesiarum praesules, quod ad dispensationem suam pertinet, officii memores exsequuntur 291 . Talibus indigebat post discordiae procellas religio Christiana rectoribus, qui, compressis provida dispositione turbinibus, diu peregrinatam 292 pacem, depulsa tempestate, 151 reducerent, et in futura post saecula propositi sui exempla tendentes sibi ad scribendum indubitanter ostenderent, quidquid Deo placitum posteri pro sua imitatione fecissent. Benedicamus Dominum, frater charissime, nostris hoc diebus fuisse concessum, et totis orationum et curarum viribus adnitamur, ut, quae Dei ope bene coepta sunt, ipso adjuvante per omnia compleantur. Sperandum enim est, ut ad compagem corporis sui reliqua quoque, quae adhuc divisa sunt, membra festinent, et a potioribus minora non discrepent: ad quod cum me dilectio tua Christianae studio charitatis hortatur, debet quod invitat sequi, et quod amandum suadet amplecti. Similem enim jam fidei curam gerentes, per religiosam patientiam par etiam praemium de boni operis speramus effectu; neque enim difficultatibus est cedendum. Non enim fatigatur asperis fides nec ad coelorum ardua per proclive conscenditur, nec remunerationem citra laboris exercitium quis meretur. Unde ne facientes bona deficiamus, specialiter admonemur, etiam teste psalmista: Beati qui custodiunt judicium, et faciunt justitiam in omni tempore; quia non initium laboris remunerationem praemii consuevit invenire, sed terminus. Ergo par studium sollicitudinis assumentes, quibus est una in communione et credulitate societas, quemadmodum de adunata sedi apostolicae Constantinopolitana Ecclesia pariter exsultamus in Domino, ita de reliquarum quoque, sicut affectuose admones, redintegratione curemus primum, ut fidem integritatemque nostram immaculatam ab omni contagione servemus. Nosti enim, frater sanctissime, quae ecclesiasticam servent vincula concordiam, quae nos ab haereticorum tueantur insidiis, per quae etiam canonum custodiatur auctoritas. His in robore suo omni circumspectione servatis, remedia sperantibus conferantur. Habet enim ecclesiasticarum ordo regularum et ipsius forma justitiae, ut medicina rationabilis benigne et fideliter sperantibus non negetur; nec quisquam ita est ab humanitate discretus, quem non a rigore districtionis inclinet incauta simplicitas: sed ut caute hoc et citra querelam aut erroris alicujus naevum valeas expedire, dilectissime frater, personam meam te in hoc oportet induere, scientem in hujusmodi causis, sicut praedictum est, quid faciendum sit, quid cavendum, ita omnia praevidendo, ut non ambigas rationem dispensationis hujus Deo esse reddendam: ita tamen, ut eos, qui vobis fuerint communione sociati, vel per vos sedis apostolicae vestra nobis scripta declarent, quibus etiam et continentia libellorum quos obtulerint inseratur. Sic enim et Severi vel complicum ejus aut similium absolvemus errores, nec eorum qui sanari potuerint dispendia patiemur. Quod ideo vobis specialiter credidimus imponendum, ad diligentiam vestram nostra onera transferentes, quia non parva jam documenta resistentes haereticis reddidistis, nec debet de eo ambigi, quem bene contigerit explorari. Simul assume medelam medicinae, simul accingere auctoritate justitiae, et sic circa supplices humanitate mollire, ut in haereticorum contagione perdurantes, aut eos, qui innocentiam simulant, et cum nostris sola voce consentiunt ab his, quibus pro Ecclesiae redintegratione consulitur et providetur, excludas; nec enim expedit circa hos ecclesiasticam temperare censuram. Non enim erunt jam miserationis bona pro eorum quibus consuli oportet necessitate collata, si indiscrete fuerint bonis malisque communia.
 
 
-[0826B] {#pl.84.0826b}
+[826B] {#pl.84.826b}
 Et quia Hierosolymitanorum faciendam credidit in litteris tua dilectio mentionem quorum etiam ad nos quaedam delata professio est, necessarium duximus vel recipere quae scripta sunt, vel respondere quae congrua. Qui si sanctorum Patrum constituta custodiunt, si illa fidei fundamenta venerantur, ab his quae per eos Spiritu sancto componente definita sunt, non recedant. Aut enim perfecta sunt, ita ut sunt, et adjectione non indigent, aut bene valida, et ideo non mutanda: quando per ea omnia haereticorum venena compressa sunt, nec quidquam Chalcedonensis synodus, quod utile quaelibet diligentia potuisset excogitare, praeteriit, quae praecedentium quoque dogmata vel clarius manifestavit, vel repetita auctoritate firmavit; speciale quoddam adversus Nestorium et Eutychetem aggressa certamen, alterum deitatem Domini nostri Jesu Christi a carne separantem, et ideo sanctam Mariam Dei genitricem pronunciare vitantem; alterum veritatem carnis in Domino renuentem, quando Dominus noster Jesus Christus idem Filius Dei, idem hominis, una in duabus persona naturis divinitatis et carnis, nec naturis adunatione confusis, non velut quarta persona addita Trinitati, sed ipse Filius Dei exinaniens semetipsum, formam servi accipiens, propter quod et unam [ Bibl. Reg., etiam] nec divisibilem profitemur essentiam Trinitatis, et proprietatem tamen suam scimus inesse personis; unam enim Patris profitemur esse personam, unam Filii Dei cum assumpta carne, unam Spiritus sancti, et personas proprietatibus designantes, et per unitatem essentiae inseparabile Trinitatis mysterium confitentes. Neque enim ambigi potest verbum Dei intra virginis viscera per carnem humanam assumpsisse naturam, nec post a se intra vulvam naturarum unitione divisum. Nam sicut non est in eo humanitas sine Deo edita, sic in cruce et impassibilis 152 divinitas non est a carnis passione divisa: quod virginis partus et intemerata fecunditas, et singularis a mortuis resurrectio, et ad coelos declarat ascensio. Haec si quemadmodum a Patribus constituta sunt servant, credant nec definita transcendant: a quo tramite qui declinant, ipsi sibi nebulam dubitationis obtendunt. Nobis autem illud apostolicum contentiosis respondere necesse est: nos hanc consuetudinem non habemus, nec Ecclesia Dei. Haec ideo breviter, quia nec ambigi convenit de rebus juxta fidem definitis saepius, et pene supervacua est allegatio, quae adhibetur instructis, cum super haec ad clementissimum principem non parva perstrinxerim. Et quia de Hierosolymitanorum professione respondimus, hoc quoque aestimavimus salutis eorum causa competenter addendum, ut si communionis apostolicae desiderant unitatem, professionem suam scripto indicant, quam legatis nostris apud Constantinopolim positis obtulerunt; aut per suos ad nos dirigant, aut fraternitati vestrae tradant, eodem tamen, sicut diximus, tenore conscriptam, quae ad nos modis omnibus sub vestra ordinatione deferatur. Nam de Thessalonicensibus, quorum ad nos legati per clementissimi et fidelissimi principis filii nostri ordinationem venerunt, ne quid omisisse credamur, nosse vos volumus secundum hoc quod Domino nostro Jesu Christo inspirante placuerit, causam omnem nostra dispositione tractandam, et si quod oportet impleverint, ordinanda haec per fratrem et coepiscopum nostrum venerabilem virum Joannem, sed et filios nostros Heraclium presbyterum, et Constantinum diaconum ecclesiastico honore dignissimos ad causam pertinentia rescripsisse contenti, gratulati sumus in viro ordinis nostri par meritum et religiosum nos invenisse propositum, et cum legatione mandata sapientia, et moribus congruente. Votiva enim res et plena gaudii est, ut sint justa aestimatione probabiles, quos communis officii contigerit esse consortes.
 
 ### XCIV EPISTOLA HORMISDAE AD SALUSTIUM HISPALENSEM EPISCOPUM, De commissa vice per Baeticam et Lusitaniam provincias.
 
 
-[0828B] {#pl.84.0828b}
+[828B] {#pl.84.828b}
 XCIV EPISTOLA HORMISDAE AD SALUSTIUM HISPALENSEM EPISCOPUM, De commissa vice per Baeticam et Lusitaniam provincias.
 
 
-[0827] {#pl.84.0827}
+[827] {#pl.84.827}
 Dilectissimo fratri Salustio Hormisda.
 
 
-[0827B] {#pl.84.0827b}
+[827B] {#pl.84.827b}
 Suscipientes plena fraternitatis tuae votiva gratulatione colloquia, quibus nos geminae salutis tuae laetificavit indicium corporali cum spiritualibus officiis incolumitate subnixum, congruum esse perspeximus hanc ipsam, quam mente gerimus, verbis aperire laetitiam. Edidisti enim boni documenta pontificis, dum et praedicanda facis et ea insinuare non differis. Praerogativam de nostri sumpsimus electione judicii, quando id te operatum sponte didicimus, quod caeteris imperamus. Oramus siquidem divina beneficia cunctos agnoscere, et haec ad te studio ecclesiasticae pacis instrumenta transmisimus. Tu vota nostra et fideli intelligentia percepisti, et officii protinus devotione complesti, cunctis fratribus innotescens, quae per coelestem gratiam cunctis profutura cognoveras. Suffragantibus igitur tibi tot meritis piae sollicitudinis et laboris, certo jam delectat injungere, quae ad nostri curam constat officii pertinere: ut provinciis tanta longinquitate disjunctis et nostram possis exhibere personam et Patrum regulis adhibere custodiam. Vices itaque nostras per Baeticam Lusitaniamque provinciam, salvis privilegiis quae metropolitanis episcopis decrevit antiquitas, praesenti auctoritate committimus, augentes tuam hujus participatione ministerii dignitatem, relevantes nostras ejusdem remedio dispensationis excubias. Et licet de singulis non indigeas edoceri, a quo jam probavimus cautius universa servari, gratius tamen esse solet, si ituris trames ostenditur, et laboraturis injuncti operis forma monstratur. Paternas igitur regulas et decreta a sanctis definita 153 conciliis ab omnibus servanda mandamus. In his vigilantiam tuam, in his curam fraternae monitu exhortationis ostendimus: his ea, qua dignum est, reverentia custoditis, nullum relinquit culpae locum, nec sanctae observationis obstaculum. Ibi fas, nefasque praescriptum est: ibi prohibitum, ad quod nullus audeat aspirare: ibi concessum, quid debeat mens Deo placitura praesumere. Quoties universum poscit religionis causa concilium, te cuncti fratres evocante conveniant, et si quos eorum specialis negotii pulsat contentio, jurgia inter eos oborta compesce, discussa sacris legibus determinando certamina. Quidquid autem illic pro fide et veteribus constitutis, vel provida dispositione praecipies, vel personae nostrae auctoritate firmabis, totum ad scientiam nostram instructae relationis attestatione perveniat. Eo fiet, ut et noster animus officii charitate dati, et tuus securitate perfruatur accepti. Deus te incolumem custodiat, frater charissime.
 
 ### XCV RESCRIPTUM HORMISDAE PAPAE AD EPISCOPOS BAETICAE PROVINCIAE DIRECTUM.
 
 
-[0828D] {#pl.84.0828d}
+[828D] {#pl.84.828d}
 XCV RESCRIPTUM HORMISDAE PAPAE AD EPISCOPOS BAETICAE PROVINCIAE DIRECTUM.
 
 
-[0827] {#pl.84.0827}
+[827] {#pl.84.827.2}
 Dilectissimis fratribus universis episcopis per Baeticam provinciam constitutis Hormisda episcopus.
 
 
-[0828D] {#pl.84.0828d}
+[828D] {#pl.84.828d.2}
 Quid tam dulce sollicito, quam quod mihi de vobis innotescunt illa quae cupio? Quid tam religiosis conveniens institutis, quam ut inter se sacerdotes pacem, quam eos necesse est aliis pro officio annuntiare, conservent? Plena, fateor, gratulatione suscepi, quod votiva mihi de charitate, quae inter vos est, et ecclesiarum pace litteris indicastis. Sponte mihi quidquid hortari poteram, quidquid monere, delatum est. Confirmet hoc Deus quod operatur in nobis, et quae praecipit pro animarum salute facienda, haec ipse esse praecipiat pro ea, qua nos redemit, pietate facilia. Sed his tam bonis nuntiis nos quoque religiosorum vicem reddimus nuntiorum: et quidquid cum orientalibus, quos ad Ecclesiae corpus unitatemque revocatos dudum Dei nostri ope litteris significavimus destinatis, denuo actum fuerit repetitis vobiscum participamus indiciis. Mox post nostrorum reditum ab orientalibus missa legatio est, certa speravit, certa consuluit. Sed facimus de his, quae fuerant dicenda, compendium, ipsa potius ad intruendam notitiam vestram quae a nobis sunt responsa dirigentes, ne quid sibi sub spatio prolixiore terrarum aut opinio vindicet aut error adsumat, cum ad rerum fidem ipsam tenere sufficiat veritatem. Quod autem ad continentiam vestrarum pertinet litterarum, oportuit quidem desideria planius expediri, ut aestimatis omnibus responsum rationi congruum redderetur. Sed quia privilegiorum veterum et statutorum paternorum indidistis iisdem litteris mentionem, ad Salustium fratrem et coepiscopum nostrum super hac parte scripsimus, vobis quoque strictim, quae dicta sunt latius, indicantes, nec privilegia nobis indulta convellere et nihil tam conveniens fidei judicare, quam ut in honore suo a patribus decreta serventur. Deus vos incolumes custodiat, fratres charissimi.
 
 ### XCVI EPISTOLA VIGILII PAPAE AD PROFUTURUM EPISCOPUM.
 
 
-[0830B] {#pl.84.0830b}
+[830B] {#pl.84.830b}
 XCVI EPISTOLA VIGILII PAPAE AD PROFUTURUM 293 EPISCOPUM.
 
 
-[0829] {#pl.84.0829}
+[829] {#pl.84.829}
 Dilectissimo fratri Profuturo Vigilius.
 
 
-[0829B] {#pl.84.0829b}
+[829B] {#pl.84.829b}
 154 Directas ad nos tuae charitatis epistolas plenas catholicae inquisitionis sollicitudine gratanter accepimus, benedicentes Dei nostri clementiam, quia tales extremis mundi partibus dignatur suis ovibus providere pastores, per quos et pastibus valeant salutaribus abundare, et ab iniqui lupi rapacitate servari, ut insidias nequeant ejus subreptionis incurrere. Unde certum est, quia promissae vos beatitudinis gratia subsequatur, quando a vobis coelestium perfectio doctrinarum tam laudabili sciscitatione perquiritur. Scriptum est enim: Beati qui scrutantur testimonia ejus, in toto corde exquirunt eum. Hoc igitur, frater charissime, propositum tuae consultationis tota mente tractantes, de te quoque provenire confidimus, qui regulam catholicae fidei iisdem studes tenere vestigiis, quibus eam in apostolica sede cognoscis esse fundatam. Et quamvis sonus eorum toto orbe diffusus, et usque ad fines orbis terrae verba eorum distensa dilectionis tuae corda Christo praebuerint esse fidelia; tamen si quid ex his in Ecclesia, quae tuae gubernationi Deo auxiliante commissa est, necdum plena luce claruerit, ad eumdem fontem, de quo illuc salutaris manaverat lympha, recurritis. Hinc est, quod debita charitate sumus amplexi, quia fiducialiter de his unde apud eos observantiam esse dixistis ambiguam, nostra voluistis responsione firmari. Quapropter dilectionem tuam in Domino salutantes de singulis, quid juxta catholicam disciplinam teneat apostolicae sedis auctoritas, subjectis aliquibus etiam sanctarum capitulis regularum te credidimus instruendum.
 
 ### I. De Priscillianistis qui se ab esu carnium substrahunt.
 
 
-[0829D] {#pl.84.0829d}
+[829D] {#pl.84.829d}
 I. De Priscillianistis qui se ab esu carnium substrahunt.
 Hoc primum de his, quos Priscillianae haeresis indicasti vitiis inquinari, sancta et convenienti religioni catholicae eos detestatione judicas arguendos, qui ita se sub abstinentiae simulatae praetextu ab escis videntur carnium submoveri, ut hoc exsecrationis potius animo quam devotionis probentur efficere. In qua re quia nefandissimis Manichaeis esse consimiles approbantur, juste Patrum venerabilium constitutis ab hac superstitione sub anathematis sunt interminatione prohibiti, ne aliquid ciborum contagione carnium crederent esse pollutum: quia in his omnibus, quae ad humanum victum misericordia divina concessit, nihil catholicis esse judicatur immundum. Sic enim Titum doctor gentium Paulus monet apostolus dicens: Omnia munda mundis, coinquinatis autem et infidelibus nihil est mundum, sed polluta sunt eorum et mens et conscientia. Deum confitentur se nosse, factis autem negant abominabiles et increduli ad omne opus bonum reprobi. Similiter et alio loco ad Timotheum de hujusmodi cavendis erroribus praedicavit dicens: In novissimis temporibus discedent quidam a fide attendentes spiritibus erroris, et doctrinis daemoniorum in hypocrisi loquentium mendacium, et cauteriatam habentium suam conscientiam, prohibentium nubere, et abstinentes a cibis, quos Deus creavit ad percipiendum cum gratiarum actione fidelibus et his qui cognoverunt veritatem, quia omnis creatura Dei bona, et nihil rejiciendum quod cum gratiarum actione percipitur. Haec igitur sequentia Patrum venerabilium constituta specialiter eos censuerunt esse damnandos, qui, cum carnibus abstinerent, ea quoque credebant esse vitanda [ Bibl. Reg., damnanda], quae carnibus fuisse videbantur admixta. Nam et ipse Dominus noster Jesus Christus ita praemonuit dicens: Non quae intrant in os coinquinant hominem, sed quae procedunt de ore haec sunt quae coinquinant. Quapropter nec abstinentiam Deo placitam reprobamus, nec eos qui exsecrantur Domini creaturam in nostra societate recipimus.
 
 
-[0831A] {#pl.84.0831a}
+[831A] {#pl.84.831a}
 155
 II. De trina mersione.
 De baptismo quoque renascentium trina immersione solemniter adimplendo, similiter quid apostolica vel sanxerit vel observet auctoritas, in subjectis tua charitas evidenter agnoscet. Illud autem novelli esse judicamus erroris, quod cum in fine psalmorum ab omnibus catholicis ex more dicatur: Gloria Patri, et Filio, et Spiritui sancto: aliqui, sicut indicas, subducta una syllaba conjunctiva, perfectum conantur minuere vocabulum Trinitatis, dicendo: Gloria Patri, et Filio, et Spiritui sancto. Quamvis ergo ipsa nos ratio evidenter edoceat quia subducta una syllaba personam Filii, et Spiritus sancti unam quodammodo esse designant, tamen ad errorem talium convincendum sufficit vox Domini Jesu Christi, quae designans in invocatione Trinitatis credentium debere baptisma celebrari, dixit: Ite, docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus sancti. Ergo cum non dixerit in nomine Patris, et Filii Spiritus sancti, sed aequalibus distinctionibus Patrem, et Filium, et Spiritum sanctum jusserit nominari, constat illos omnino a doctrina dominica deviare qui aliquid huic voluerint confessioni subtrahere. Hos itaque tua charitas modis omnibus ad confessionis rectae trudeat tramitem revocare: qui si in errore permanserint, socii in nobis esse non possunt.
@@ -3160,32 +3159,32 @@ De baptismo quoque renascentium trina immersione solemniter adimplendo, similite
 ### III. De his qui ab Arianis iterum baptizantur.
 
 
-[0831B] {#pl.84.0831b}
+[831B] {#pl.84.831b}
 III. De his qui ab Arianis iterum baptizantur.
 
 
-[0831C] {#pl.84.0831c}
+[831C] {#pl.84.831c}
 De his etiam qui, baptismatis gratia salutaris accepta, apud Arianos iterum baptizati profundae voraginis sunt morte demersi, quid per singulos ordines vel aetates antecessorum nostrorum decreta censuerint, quia multiplici sunt ratione digesta, ex nostro scrinio relevata capitula his subjecta direximus. In quibus tamen illud specialius charitatem tuam conveniet observare, ut quia ex peccatis plurimis in gentibus iniquitas ista surrexit, in aestimatione tuae fraternitatis aliorumque pontificum per suas dioeceses relinquatur, ut si qualitas et compunctio poenitentis devotio fuerit approbata indulgentiae quoque remedio sit vicina. Quorum tamen reconciliatio non per illam impositionem manus, quae invocatione sancti Spiritus fit, operatur, sed per illam, quae poenitentiae fructus acquirit, et sanctae communionis restitutione perficitur.
 
 ### IV. De ecclesiarum restauratione in fabricis, vel dedicatione quid sit observandum.
 
 
-[0831D] {#pl.84.0831d}
+[831D] {#pl.84.831d}
 IV. De ecclesiarum restauratione in fabricis, vel dedicatione quid sit observandum.
 
 
-[0832A] {#pl.84.0832a}
+[832A] {#pl.84.832a}
 De fabrica 294 vero cujuslibet ecclesiae, quae diruta fuerat, restauranda 295 , et si in eo loco consecrationis solemnitas debeat iterari in quo sanctuaria non fuerunt, nihil judicamus officere, si per eam minime aqua exorcidiata jactetur; quia consecrationem cujuslibet ecclesiae, in qua sanctuaria non ponuntur, celebritatem tantum scimus esse missarum. Et ideo si qua sanctorum basilica a fundamentis etiam fuerit innovata, sine aliqua dubitatione, cum in ea missarum fuerit celebrata solemnitas, totius sanctificatio consecrationis implebitur. Si vero sanctuaria quae habebat ablata sint, rursus eorum repositione et missarum solemnitate reverentiam sanctificationis accipiat.
 
 ### V. De paschae festivitate et precum ordine, ac missarum solemnitate.
 V. De paschae festivitate et precum ordine, ac missarum solemnitate.
 
 
-[0832B] {#pl.84.0832b}
+[832B] {#pl.84.832b}
 Pascha vero futurum nos, si Deus voluerit, octavo Kalendarum Maiarum die celebraturos esse cognoscite. Ordinem quoque precum in celebritate missarum nullo nos tempore, nulla festivitate significamus habere diversum, sed semper eodem tenore oblata Deo munera consecrare. Quoties vero paschalis aut ascensionis Domini, vel Pentecostes, et Epiphaniae, sanctorumque Dei fuerit agenda festivitas, singula capitula diebus apta subjungimus, quibus commemorationem sanctae solemnitatis aut eorum facimus, quorum natalitia celebramus: caetera vero ordine consueto prosequimur. Quapropter et ipsius canonicae precis textum direximus subter adjectum, quem Deo propitio ex apostolica traditione suscepimus. Et ut charitas tua cognoscat quibus locis aliqua festivitatibus apta connectimus, paschalis diei preces simul adjecimus. His igitur fraternitatis tuae inquisitioni responsis, Deum 296 nostrum, quantum possumus, exoramus, ut omnibus catholicae religionis ecclesiis circa universos quos sibi fideles efficit gratiae suae dona multiplicet, et ab omnibus insidiis spiritualis hostis atque carnalis cunctos populos suos reddere dignetur immunes. Significamus etiam beatorum apostolorum, vel martyrum, sicut sperasti, sanctas nos affectui tuo destinasse reliquias, praesumentes fidem vestram eorum deinceps plenius esse meritis adjuvandam.
 
 
-[0832C] {#pl.84.0832c}
+[832C] {#pl.84.832c}
 156
 VI. Quod in nomine Trinitatis debeat baptizari.
 Si quis episcopus aut presbyter juxta praeceptum Domini non baptizaverit in nomine Patris et Filii et Spiritus sancti, sed aut in una persona Trinitatis, aut in duabus, aut in tribus Patribus, aut in tribus Filiis, aut in tribus Paraclitis, projiciatur de Ecclesia Dei 297 .
@@ -3193,95 +3192,95 @@ Si quis episcopus aut presbyter juxta praeceptum Domini non baptizaverit in nomi
 ### XCVII EPISTOLA PAPAE GREGORII AD LEANDRUM HISPALENSEM EPISCOPUM, De simpla mersione Baptismatis.
 
 
-[0832D] {#pl.84.0832d}
+[832D] {#pl.84.832d}
 XCVII EPISTOLA PAPAE GREGORII AD LEANDRUM HISPALENSEM EPISCOPUM, De simpla mersione Baptismatis.
 
 
-[0831] {#pl.84.0831}
+[831] {#pl.84.831}
 Reverendissimo et sanctissimo fratri Leandro episcopo Gregorius servorum Dei servus.
 
 
-[0832D] {#pl.84.0832d}
+[832D] {#pl.84.832d.2}
 Respondere epistolis vestris tota intentione 298 voluissem, nisi pastoralis curae ita me labor attereret ut mihi magis flere libeat, quam aliquid dicere. Quod vestra quoque reverentia in ipso litterarum mearum textu vigilanter intelliget, quando ei negligenter loquor, quem vehementer diligo. Tantis quippe in hoc loco hujus mundi fluctibus quatior, ut vetustam ac putrescentem navem, quam regendam occulta Dei dispensatione suscepi, ad portum dirigere nullatenus possim. Nunc ex adverso fluctus irruunt, nunc ex latere cumuli spumosi maris intumescunt, nunc a tergo tempestas insequitur. Interque haec omnia turbatus cogor modo in ipsa clavum adversitate dirigere, modo curvato navis latere minas fluctuum ex obliquo declinare. Ingemisco, quia sentio quod negligente me crescit sentina vitiorum, et tempestate fortiter obviante jam jamque putridae naufragium tabulae sonant. Flens reminiscor quod perdidi meae placidum littus quietis, et suspirando terram conspicio, quam tamen rerum ventis adversantibus tenere non possum. Si ergo me, frater charissime, diligis, tu tuae mihi orationis in his fluctibus manum tende, ut quo laborantem me adjuvas, ex ipsa vice mercedis in tuis quoque laboribus valentior existas. Explere autem loquendo nullatenus valeo gaudium meum, quod communem filium gloriosissimum Reccaredum regem ad catholicam fidem integerrima agnovi devotione conversum, cujus dum mihi per scripta vestra mores exprimitis, amare me etiam quem nescio fecistis. Sed quia antiqui hostis insidias scitis, quoniam bellum durius contra victores proponit, nunc erga eumdem filium nostrum vestra solertius sanctitas vigilet, ut bene coepta perficiat, nec se de perfectis bonis operibus extollat, ut fidem cognitam vitae quoque meritis teneat, et, quia aeterni regni civis sit, operibus ostendat, quatenus post multa annorum curricula de regno ad regnum transeat.
 
 
-[0833C] {#pl.84.0833c}
+[833C] {#pl.84.833c}
 De trina vero mersione baptismatis nihil respondi verius potest quam ipsi sensistis quia in una fide nihil officit sanctae Ecclesiae consuetudo diversa. Nos autem, quod tertio 157 mergimus, triduanae sepulturae sacramenta signamus, ut dum tertio ab aquis infans educitur, resurrectio triduani temporis exprimitur. Quod si quis forte etiam pro summa Trinitatis veneratione aestimet fieri, neque ad hoc aliquid obsistit, baptizandum semel in aquis mergere, quia dum in tribus subsistentiis una substantia est, reprehensibile esse nullatenus potest infantem in baptismate vel ter vel semel mergere, quando et in tribus mersionibus personarum Trinitas, et in una potest divinitatis singularitas designari. Sed si nunc hucusque ab haereticis infans in baptismate tertio mergebatur, fiendum apud vos esse non censeo, ne dum mersiones numerant, divinitatem dividant, dumque quod faciebant faciunt morem vestrum se vicisse glorientur. Dulcissimae autem mihi fraternitati vestrae Codices direxi, quorum notitiam subter inserui. Ea autem, quae in beati Job expositione dicta fuerant et vobis scribitis dirigenda, quia haec verbis sensibusque tepentibus per homilias direxeram, utcunque studui in librorum ductum permutare, quae nunc adhuc a librariis conscribuntur. Et nisi portitoris praesentium me festinatio coangustasset, cuncta vobis transmittere sine aliqua immunitione voluissem, maxime quia et hoc ipsum opus ad vestram reverentiam scripsi, ut ei, quem prae caeteris diligo, in meo videar labore desudasse. Praeterea si vobis indulgeri tempora ab ecclesiastica occupatione cognoscitis, quid sit jam faciendum scitis, quamvis etiam absentem corpore praesentem mihi te semper intueor, quia vultus tui imaginem intra cordis viscera impressam porto. Deus te incolumem custodiat, dulcissime [ Bibl. Reg., dilectissime] mihi et reverendissime frater.
 
 ### XCVIII EPISTOLA EJUSDEM GREGORII AD EUMDEM LEANDRUM EPISCOPUM, De directis libris REGULAE PASTORALIS, et EXPOSITIONE BEATI JOB.
 
 
-[0834C] {#pl.84.0834c}
+[834C] {#pl.84.834c}
 XCVIII EPISTOLA EJUSDEM GREGORII AD EUMDEM LEANDRUM EPISCOPUM, De directis libris REGULAE PASTORALIS, et EXPOSITIONE BEATI JOB.
 
 
-[0833] {#pl.84.0833}
+[833] {#pl.84.833}
 Reverendissimo et sanctissimo fratri Leandro episcopo Gregorius servus servorum Dei.
 
 
-[0833D] {#pl.84.0833d}
+[833D] {#pl.84.833d}
 Quanto ardore videre te sitiam, quia valde me diligis, in tui tabulis cordis legis. Sed quia longo terrarum spatio disjunctum te videre nequeo, unum quod mihi de te dictavit charitas feci, ut librum Regulae pastoralis, quem in episcopatus mei exordio scripsi, et libros, quos in expositionem beati Job jam dudum me fecisse cognovisti, sanctitati tuae cum communi filio Probino praesbytero veniente transmitterem. Et quidem in eo opere tertiae et quartae partis Codices non transmisi, quia eos solummodo ex eisdem partibus Codices habui, quos jam monasteriis dedi. Hos itaque sanctitas tua studiose percurrat, et peccata mea studiosius defleat, ne mihi culpae gravioris sit, quod quasi scire videor quod agere praetermitto. In hac vero Ecclesia quantis causarum tumultibus premor ipsa charitati tuae epistolae meae brevitas innotescet, quando ei parum 158 loquor, quem magis omnibus diligo. Deus 299 te incolumem custodiat, reverendissime frater.
 
 ### XCIX EPISTOLA EJUSDEM GREGORII AD EUMDEM SACERDOTEM LEANDRUM, De pallio a beati Petri apostoli sede directo.
 
 
-[0834D] {#pl.84.0834d}
+[834D] {#pl.84.834d}
 XCIX EPISTOLA EJUSDEM GREGORII AD EUMDEM SACERDOTEM LEANDRUM, De pallio a beati Petri apostoli sede directo.
 
 
-[0835] {#pl.84.0835}
+[835] {#pl.84.835}
 Reverendissimo sanctissimo fratri Leandro episcopo Gregorius servus servorum Dei.
 
 
-[0835A] {#pl.84.0835a}
+[835A] {#pl.84.835a}
 Sanctitatis tuae suscepi epistolam solius charitatis calamo scriptam. Ex corde enim lingua tinxerat quod in chartae pagina refundebat. Boni autem sapientesque viri cum legeretur adfuerunt, quorum statim viscera in compunctione commota sunt 300 . Coepit quisque amoris manu in suo corde te rapere, quia in illa epistola tuae mentis dulcedinem non erat audire, sed cernere. Accendebantur et mirabantur singuli, atque ipse ignis audientium demonstrabat, qui fuerit ardor dicentis. Nisi enim prius in se faces ardeant, alium non succendunt. Ibi ergo vidimus quanta charitate tua mens arserit, quae sic et alios accendit. Vitam vero vestram, cujus ego semper cum magna veneratione reminiscor, minime noverant, sed eis altitudo vestri cordis patuit ex humilitate sermonis. Vitam autem meam cunctis esse imitabilem illa vestra epistola loquitur. Sed quod non est, ita ut dicitur, sit ita quia dicitur, ne qui non solet mentiatur. Ad haec autem breviter cujusdam bonae mulieris verba loquor: Nolite me vocare Noemi, id est, pulchram, sed vocate me amaram, quia amaritudine plena sum. Neque enim, bone vir, hodie ego sum ille, quem nosti. Multum, fateor, exterius proficiendo, interius cecidi, meque de eorum numero esse pertimesco, de quibus scriptum est: Dejecisti eos, cum allevarentur. Cum allevatur enim dejicitur, qui honoribus proficit et moribus cadit. Ego enim vias mei capitis sequens summopere esse decreveram opprobrium hominum et abjectio plebis, atque in ejus sorte currere, de quo rursum per Psalmistam dicitur: Ascensus in corde ejus deposuisti in convalle lacrymarum, ut videlicet tanto verius intus ascenderem quanto per convallem lacrymarum foris humilius jacerem. At nunc multum me deprimit honor onerosus: curae innumerae perstrepunt, et cum sese ad Deum animus colligit, hunc suis impulsibus quasi quibusdam gladiis scindunt. Nulla cordis quies est: prostratum jacet in infimis suae cogitationis pondere depressum. Aut rara valde, aut nulla hoc in sublimibus penna contemplationis levat. Torpet ignara mens, et circumlatrantibus curis temporalibus jam pene ad obstuporem deducta cogitur modo terrena agere, modo etiam quae sunt carnalia dispensare. Aliquando vero fastidio exigente compellitur quaedam etiam cum culpa disponere. Quid multa loquor? victa suo pondere sanguinem sudat; 159 nisi enim sanguinis nomine culpa censeretur, Psalmista non diceret: Libera me de sanguinibus. Cum vero culpa culpis jungimus, hoc quoque quod per alium prophetam dictum est implemus: Sanguis sanguinem tetigit. Sanguis enim sanguinem tangere dicitur, cum culpa culpae adjungitur, ut iniquitatis cumulus multiplicetur. Sed inter haec omnipotentem Deum deprecor: in perturbationis fluctibus elapsum tuae orationis manu me tene. Quasi enim prospero flatu navigabam cum tranquillam vitam in monasterio ducerem: sed procellosis subito motibus tempestas exorta in sua perturbatione me rapuit, et prosperitatem itineris amisi, quia, quiete perdita, mentis naufragium pertuli. Ecce nunc in undis versor, et tuae intercessionis tabulam quaero, ut qui navi integra dives pervenire non merui, saltem post damna ad littus per tabulam reducar. De podagrae vero molestia sanctitas vestra, ut scribit, affligitur, cujus dolore assiduo et ipse vehementer attritus sum; sed facilis erit consolatio si inter flagella, quae patimur, quaeque fecimus ad memoriam delicta revocemus. Atque haec non jam flagella, sed dona esse conspicimus, si qui carnis delectatione peccavimus carnis dolore pungamur. Praeterea ex benedictione beati Petri apostolorum principis, pallium vobis transmisimus ad sola missarum solemnia utendum. Quo transmisso, valde debui qualiter vobis vivendum esset admonere; sed locutionem supprimo quia verba moribus anteitis. Omnipotens Deus sua vos protectione custodiat, atque ad coelestis remunerationem patriae multiplici animarum fructu perducat. Ego autem quanta occupatione deprimor et debilitate, brevitas testatur epistolae 301 : in qua et ei, quem multum diligo, parum loquor. Deus te incolumem custodiat, reverendissime frater.
 
 ### C CUJUS SUPRA AD RECCAREDUM REGEM GOTHORUM.
 
 
-[0836C] {#pl.84.0836c}
+[836C] {#pl.84.836c}
 C CUJUS SUPRA AD RECCAREDUM REGEM GOTHORUM.
 
 
-[0835] {#pl.84.0835}
+[835] {#pl.84.835.2}
 Gloriosissimo atque praecellentissimo filio Reccaredo regi Gothorum atque Suevorum Gregorius servus servorum Dei.
 
 ### I. De laude ejusdem principis quod per eum ad catholicam fidem gens Gothorum conversa est.
 
 
-[0835D] {#pl.84.0835d}
+[835D] {#pl.84.835d}
 I. De laude ejusdem principis quod per eum ad catholicam fidem gens Gothorum conversa est.
 Explere verbis, excellentissime vir, non valeo, quantum tuo opere, tua vita delector. Audita quippe novi diebus nostris virtute miraculi quod per excellentiam tuam cuncta Gothorum gens ab Arianae errore haeresis in fidei rectae soliditatem translata est, exclamare cum propheta libet: Haec est mutatio dexterae Excelsi. Cujus enim vel saxeum pectus, tanto hoc opere cognito, non statim in omnipotentis Dei laudibus, atque in tuae excellentiae amore mollescat? Haec me fateor, quae per vos acta sunt, saepe convenientibus filiis meis dicere, saepe cum eis pariter admirari delectat. Haec me plerumque etiam contra me excitant, quod piger ego et inutilis tunc inerti otio torqueor, quando in animarum congregationibus pro lucro coelestis patriae reges elaborant. Quid itaque ego in illo tremendo examine judici venienti dicturus sum, si tunc illic vacuus venero, ubi tua excellentia greges post se fidelium ducet, quos modo ad verae fidei gratiam per studiosam et continuam praedicationem 160 traxit? Sed est mihi, bone vir, hoc ex Dei munere in magna consolatione, quia opus sanctum, quod in me non habeo, diligo in te, cumque de tuis actibus magna exsultatione gaudeo, ea, quae per laborem tua sunt, mea per charitatem fiunt. De conversione igitur Gothorum in vestro opere et in nostra exsultatione libet cum angelis exclamare: Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis. Nos enim, ut aestimo, nos gratiarum amplius omnipotenti Domino debitores existimus, qui etsi vobiscum nihil egimus, vestro tamen operi congaudendo participes sumus.
 
 ### II. De muneribus beato Petro apostolo a memorato principe missis.
 
 
-[0837B] {#pl.84.0837b}
+[837B] {#pl.84.837b}
 II. De muneribus beato Petro apostolo a memorato principe missis.
 Beatus vero Petrus apostolorum princeps quam libenter munera excellentiae vestrae susceperit, ita cunctis liquide vita nostra testatur. Scriptum quippe est: Vota justorum placabilia. Neque enim in omnipotentis Dei judicio quid datur, sed a quo detur, adspicitur. Hinc est enim quod scriptum est: Respexit Deus ad Abel, et ad munera ejus; ad Cain autem et ad munera illius non respexit. Dicturus quippe quia Dominus respexit ad munera, praemisit sollicite, quia respexit ad Abel. Ex qua re patenter ostenditur, quia non offerens a muneribus, sed munera ab offerente placuerunt. Vestra itaque oblatio quam sit grata ostenditis qui daturi aurum prius ex conversione gentis subditae animarum munera dedistis. Quod vero transmissos abbates, qui oblationem vestram beato Petro apostolo deferebant, vi maris dicitur fatigatos ex ipso itinere ad Hispaniam remeasse, non munera vestra repulsa sunt, quae postmodum pervenerunt, sed eorum, qui transmissi fuerant, constantia est probata, an scirent sancto desiderio objecta pericula vincere et in fatigatione corporis mente minime lassari. Adversitas enim, quae bonis votis objicitur, probatio virtutis est, non judicium reprobationis. Quis enim nesciat quam prosperum fuit quod beatus Paulus apostolus praedicaturus ad Italiam veniebat, et tamen veniens naufragium pertulit, sed navis cordis in marinis fluctibus integra stetit?
 
 ### III. De constitutione ejus adversus Judaeos quod auro eorum non sit corrupta.
 
 
-[0837D] {#pl.84.0837d}
+[837D] {#pl.84.837d}
 III. De constitutione ejus adversus Judaeos quod auro eorum non sit corrupta.
 Praeterea indico quia crevit vestro opere in laudibus Dei hoc quod dilectissimo filio meo Probino presbytero narrante cognovi: quia cum vestra excellentia constitutionem quamdam contra Judaeorum perfidiam dedisset 302 , hi, de quibus prolata fuerat, rectitudinem vestrae mentis inflectere pecuniarum summam offerendo moliti sunt, quam excellentia vestra contempsit, et omnipotenti Deo placere quaerens auro innocentiam praetulit. Qua in re mihi David regis factum ad memoriam venit, cui dum concupita aqua de cisterna Bethlemitica, quae inter hostiles cuneos habebatur, ab obsequentibus militibus fuisset allata protinus dixit: Absit a me ut sanguinem hominum justorum bibam. Quam quia fudit et bibere noluit, scriptum est: Libavit eam Domino. Si igitur ab armato rege in sacrificium Dei versa est aqua contempta, pensemus quale sacrificium omnipotenti Deo rex obtulit, qui pro amore illius non aquam, sed aurum accipere contempsit. Itaque, fili excellentissime, fidenter dicam, quia libasti aurum Domino, quod contra eum habere noluisti.
 
 ### IV. Ut principes humilitatem cordis habeant.
 
 
-[0838B] {#pl.84.0838b}
+[838B] {#pl.84.838b}
 IV. Ut principes humilitatem cordis habeant.
 Magna sunt haec, et omnipotentis Dei laudi 303 tribuenda: sed inter haec vigilanti sunt studio antiqui hostis insidiae cavendae, qui quanto majora in hominibus dona conspicit, tanto haec auferre subtilioribus insidiis exquirit. Neque enim latrunculi in via capere viatores vacuos expetunt, sed eos qui auri vascula vel argenti ferunt. Via quippe est vita praesens, et tanto quisque necesse est ut insidiantes spiritus caveat, quanto majora sunt dona quae portat. Oportet ergo excellentiam vestram in tanto hoc de conversione gentis subditae munere quod accepit summopere custodire primum [ Aem., prius] humilitatem cordis, ac deinde munditiam corporis. Cum enim scriptum sit: Omnis qui se exaltat humiliabitur, et qui se humiliat exaltabitur; profecto liquet, quia ille veraciter alta amat, qui mentem suam ab humilitatis radice non desecat. Saepe namque malignus spiritus, ut bona destruat, quibus prius adversari non voluit, ad operantis mentem post peractam operationem venit, eamque tacitis cogitationibus in quibusdam suis laudibus excutit, ita ut decepta mens admiretur ipsa quam sint magna quae fecit. Quae dum per occultum tumorem apud semetipsum extollitur, ejus qui donum tribuit gratia privatur. Hinc est enim quod per prophetae vocem contra superbientem animam dicitur: 161 Habens fiduciam in pulchritudine tua fornicata es in nomine tuo. Fiduciam quippe animae in pulchritudine sua habere est in semetipsa de justa actione praesumere, quae in suo nomine fornicatur, quando in hoc quod recte egit non conditoris laudem dilatari appetit, sed suae opinionis gloriam requirit. Hinc rursus per prophetam scriptum est: Quo pulchrior es, descende. Anima etenim unde est pulchrior, inde descendit, quando ex virtutis decore, quo exaltari apud Deum debuit, ab ejus gratia per suam elationem cadit. Quid ergo in his agendum est, nisi ut cum malignus spiritus nobis ad elevandam mentem reducit bona, quae egimus, nos semper ad memoriam mala nostra revocemus, quatenus et nostra cognoscamus esse quae peccando fecimus, et solius omnipotentis Dei munera, cum peccata declinamus 304 ?
 
 
-[0839A] {#pl.84.0839a}
+[839A] {#pl.84.839a}
 Item ante longum tempus dulcissima mihi vestra excellentia, Neapolitano quodam juvene veniente, mandare curaverat, ut piissimo imperatori scriberem quatenus pacta in cartophylacio requireret, quae dudum inter piae memoriae Justinianum principem, et jura regni vestri fuerant emissa, ut ex his colligerem, quid vobis servare debuisset. Sed ad hoc faciendum duae res mihi vehementer obstiterunt: una quia cartophylacium praedicti piae memoriae Justiniani principis tempore ita subripiente subitanea flamma incensum est, ut omnino ex ejus temporibus pene nulla cartha remaneret: alia autem, quia nulli dicendum est, ea quae contra te sunt apud temetipsum debes documenta requirere, atque haec pro me in medium proferre. Ex qua re hortor ut vestra excellentia suis moribus congrua disponat, quaeque ad pacem pertinent studiose peragat, ut regni vestri tempora per longa sint annorum curricula in magna laude memoranda. Praeterea dona vestrae excellentiae quae pauperibus beati Petri apostoli sunt transmissa, trecentas cucullas accepimus, et quantum possumus precibus exoramus, ut cujus vos pauperes vestimentorum largitione protexistis, ipsum autem in tremendo die examinis protectorem habeatis. Ut autem nostrum hominem ad vestram excellentiam modo minime mitteremus, navis necessitas fecit, quia inveniri non potest qui ab istis partibus ad Hispaniae littora valeat proficisci.
 
 ### V. Ut principes castitati corporis studeant.
 
 
-[0839C] {#pl.84.0839c}
+[839C] {#pl.84.839c}
 V. Ut principes castitati corporis studeant.
 Custodienda quoque est munditia corporis in studiis bonae actionis, quia juxta vocem praedicantis 305 Apostoli: Templum Dei sanctum est, quod estis vos: Qui rursus ait: Haec est enim voluntas Dei sanctificatio vestra. Quam sanctificationem quid dixerit ostendens, protinus adjunxit: Ut abstineatis vos a fornicatione, ut sciat unusquisque vestrum vas suum possidere in honore, et sanctificatione, et non in passionibus desiderii.
 
@@ -3289,84 +3288,84 @@ Custodienda quoque est munditia corporis in studiis bonae actionis, quia juxta v
 VI. Ut principes moderati et mites erga subjectos existant.
 
 
-[0840A] {#pl.84.0840a}
+[840A] {#pl.84.840a}
 Ipsa quoque regni gubernacula erga subjectos magno sunt moderamine temperanda, ne potestas mente subrepat. Tunc enim regnum bene geritur, cum regnandi gloria animo non dominatur. Curandum quoque est, ne ira subrepat, ne faciat citius omne quod licet. Ira quippe, etiam cum delinquentium culpas exsequitur, non debet menti quasi domina praeire, sed post rationis tergum velut ancilla famulari, ut ad faciem jussa veniat. Nam si semel mentem possidens coeperit, justum esse reputat etiam quod crudeliter facit. Hinc enim est scriptum: Ira viri justitiam Dei non operatur. Hinc rursum dicitur: Sit omnis homo velox ad audiendum, tardus autem ad loquendum et tardus ad iram [Aem., iracundiam ]. Haec autem vos auctore Deo omnia servare non ambigo; sed occasione admonitionis exorta bonis vestris actionibus 306 me furtive subjungo, ut quod non admoniti facitis, quando vobis et admonens additur, jam non soli faciatis. Omnipotens autem Deus in cunctis actionibus vestris coelestis brachii extensione vos protegat, vobisque et praesentis vitae prospera, et post multa annorum curricula gaudia aeterna concedat.
 
 ### VII. De clave corporis beati Petri, et de cruce Domini missa, sive de pallio ad beatum Leandrum episcopum directo.
 
 
-[0840B] {#pl.84.0840b}
+[840B] {#pl.84.840b}
 VII. De clave corporis beati Petri, et de cruce Domini missa, sive de pallio ad beatum Leandrum episcopum directo.
 Clavem vero parvulam a sacratissimo beati Petri apostoli corpore pro ejus benedictione transmisimus, in qua inest ferrum de catenis ejus inclusum, ut quod collum illius ad martyrium ligaverat, vestrum ab omnibus peccatis solvat [ Aem., absolvat]. Crucem quoque latori praesentium dedimus vobis offerendam, in qua lignum dominicae crucis inest, et capilli beati Joannis Baptistae 162 ex qua semper solatium nostri Salvatoris per intercessionem praecursoris ejus habeatis. Reverendissimo autem viro fratri et coepiscopo nostro Leandro pallium a beati Petri apostoli sede transmisimus, quod et antiquae consuetudini et vestris moribus, et ejus bonitati atque dignitati debebamus.
 
 ### CI CONCILIUM ROMANUM TEMPORE GREGORII PAPAE PRIMI.
 
 
-[0840C] {#pl.84.0840c}
+[840C] {#pl.84.840c}
 CI CONCILIUM 307 ROMANUM TEMPORE GREGORII PAPAE PRIMI.
 
 
-[0839] {#pl.84.0839}
+[839] {#pl.84.839}
 Regnante in perpetuum Domino nostro Jesu Christo, temporibus piissimorum Augustorum Mauricii, Tiberii et Theodosii, anno tertio decimo, indictione tertia decima, quinto die mensis Julii, Gregorius papa coram sacratissimo beati Petri apostoli corpore cum episcopis omnibus et Romanae Ecclesiae presbyteris residens, adstantibus diaconibus et cuncto clero, dixit: In sancta hac Romana Ecclesia, cui divina dispensatio praeesse me voluit, dudum consuetudo est valde reprehensibilis exorta, ut quidam ad sacri altaris ministerium cantores eligantur, et in diaconatus ordine constituti modulationi vocis inserviant, quos ad praedicationis officium eleemosynarumque studium vacare congruebat. Unde fit plerumque, ut ad sacrum ministerium, dum blanda vox quaeritur, quaeri congrua vita negligitur, et cantor minister Deum moribus stimulet, cum populum vocibus delectat. Qua de re praesenti decreto constituo ut in sede hac sacri altaris ministri cantare non debeant, solumque evangelicae lectionis officium inter missarum solemnia exsolvant. Psalmos vero ac reliquas lectiones censeo per subdiaconos, vel si necessitas exiget, per minores ordines exhiberi. Si quis autem contra hoc decretum meum venire tentaverit, anathema sit. Et responderunt omnes: Anathema sit.
 
 
-[0841A] {#pl.84.0841a}
+[841A] {#pl.84.841a}
 SECUNDUM CAPITULUM.
 Verecundum mos torporem indiscretionis involvit, ut hujus sedis pontificibus ad secreta cubiculi servitia laici pueri ac saeculares obsequantur, et cum pastoris vita esse discipulis semper debeat in exemplum, plerumque clerici, qualis in secreto sit vita sui pontificis, nesciunt; quam tamen, ut dictum est, saeculares pueri sciunt. De qua re praesenti decreto constituo, ut quidam ex clericis vel etiam ex monachis electi ministerio cubiculi pontificalis obsequantur, et is, qui in loco est regiminis, testes tales habeat, ut ejus in secreto conversationem videant qui ex visione sedula exemplum profectus sumant. Si quis vero contra hoc decretum meum venerit ipse de suo loco periclitabitur. 308
 
 ### CII PRAECEPTUM SANCTI GREGORII PAPAE ROMENSIS RECTORIBUS SICILIAE DATUM.
 
 
-[0842A] {#pl.84.0842a}
+[842A] {#pl.84.842a}
 CII PRAECEPTUM SANCTI GREGORII PAPAE ROMENSIS RECTORIBUS SICILIAE DATUM.
 
 
-[0841] {#pl.84.0841}
+[841] {#pl.84.841}
 Gregorius episcopus servus servorum Dei Petro subdiacono.
 
 
-[0841B] {#pl.84.0841b}
+[841B] {#pl.84.841b}
 163 Pergenti tibi ad Siciliam capitulare, quod dedi, assidue relegendum est, ut cura maxima esse de episcopis debeat, ne in causis saecularibus misceantur, nisi in quantum necessitas defendendorum pauperum cogit. De monachis vero vel clericis quae eodem capitulari sunt insita nequaquam aestimo modo esse movenda; sed experientia tua tanta haec observatione custodiat, quanta meum desiderium ex hac re valeat adimpleri.
 Praeterea pervenit ad me ab Antonini defensoris temporibus nunc usque in hoc decennio multos a Romana Ecclesia quasdam violentias pertulisse, ita ut quidam publice conquerantur fines suos violenter invasos, mancipia abstracta, res etiam mobiles manu, non judicio aliquo ablatas. In quibus omnibus volo ut experientia tua vehementer invigilet, et quidquid per hoc decennium invenerit violenter ablatum, vel sub nomine Ecclesiae injuste detineri, hoc ei, cujus esse cognoverit, ex praesentis praecepti mei auctoritate restituat; nec cogatur qui vim pertulit ad me venire, et tanti itineris laborem assumere, cum utrum vera dicat hic apud me non possit edoceri. Considerata ergo venturi judicis majestate omnia cum peccato oblata restitue, sciens quod magnum mihi lucrum reportas, si mercedem potius quam divitias congregas.
 
 
-[0841C] {#pl.84.0841c}
+[841C] {#pl.84.841c}
 Plerosque vero cognovimus de amissis mancipiis conqueri dicentes, quia si servus cujuspiam fortasse dominum suum fugiens juris ecclesiastici esse professus est, rectores Ecclesiae protinus hunc ut servum ecclesiastici juris habuerunt, nullo agentes judicio, sed servi vocem manibus defendentes. Quod mihi tantum displicet, quantum a veritatis judicio abhorret. Unde volo, ut experientia tua quaecunque ita facta cognoverit, postposita tarditate, corrigat: et alia quoque mancipia, si qua nunc in jure ecclesiastico habentur, sicut sine judicio ablata sunt, ita restitui ante judicium decet, et si quid in eis sanctae Ecclesiae legitime competit, tunc eorum possessores debent ordinata actione pulsari.
 
 
-[0842B] {#pl.84.0842b}
+[842B] {#pl.84.842b}
 Cuncta haec irretractabiliter corrige, quia tunc vere beati Petri apostoli miles eris, si in causis ejus veritatis custodiam etiam sine ejus acceptione tenueris. Si quid vero juste conspicis juri ecclesiastico posse competere, cave ne unquam hoc manu studeas defensare, maxime quia et decretum sub anathematis interpositione constitui, ne unquam a nostra Ecclesia urbano vel rustico praedio tituli debeant imponi. Sed quidquid ratione pauperibus competit, ratione etiam debet defendi, ne dum bona res non bene agitur, apud omnipotentem Deum etiam quod juste a nobis quaeritur de injustitia redarguatur
 
 
-[0842C] {#pl.84.0842c}
+[842C] {#pl.84.842c}
 Laici autem nobiles, vel vir gloriosus perfectus pro humilitate te diligant, non pro superbia perhorrescant. Et tamen cum eos fortasse contra quoslibet inopes injusta aliqua agere cognoscis, humilitatem protinus in erectionem verte, ut eis semper et bene agentibus subditus, et male agentibus adversarius existas. Sed ita fac, ut nec humilitas tua remissa sit, nec auctoritas rigida, quatenus et humilitatem rectitudo condiat, et ipsam tuam rectitudinem humilitas blandam reddat. Praeterea sicut moris fuit ut ad natale pontificis episcopi convenirent, ad ordinationis meae diem venire episcopos prohibe, quia ista me vana superfluitas non delectat. Sed si eos convenire necesse est, in beati Petri apostolorum principis natali conveniant, ut ei ex cujus largitate pastores sunt gratiarum actiones solvant.
 
 ### CIII DECRETALE IN URBE ROMA AB HORMISDA PAPA EDITUM. De Scripturis divinis quid universaliter Catholica recipiat Ecclesia, vel post haec quid vitare debeat
 
 
-[0842D] {#pl.84.0842d}
+[842D] {#pl.84.842d}
 CIII DECRETALE IN URBE ROMA AB HORMISDA PAPA EDITUM. De Scripturis divinis quid universaliter Catholica recipiat Ecclesia, vel post haec quid vitare debeat
 
 
-[0843] {#pl.84.0843}
+[843] {#pl.84.843}
 164
 I. De ordine librorum canonicorum Veteris et Novi Testamenti.
 
 
-[0843A] {#pl.84.0843a}
+[843A] {#pl.84.843a}
 Ordo Veteris Testamenti, quem sancta et catholica Romana suscipit et veneratur Ecclesia, iste est: Genesis liber unus, Exodi liber unus, Levitici liber unus, Numerorum liber unus, Deuteronomii liber unus, Jesu Nave liber unus, Judicum liber unus, Ruth liber unus, Regum libri IV, Paralipomenon libri duo, Psalmorum CL liber unus, Salomonis libri III, Proverbiorum, Ecclesiastes, et Cantica canticorum, item Sapientiae liber unus, et Ecclesiastici liber unus.
 Item ordo prophetarum.
 Esaiae liber unus, Jeremiae liber unus cum Cinoth, id est, Lamentationibus suis, Ezechielis liber unus, Danielis liber unus, Oseae liber unus, Amos liber unus, Micheae liber unus, Joel liber unus, Abdiae liber unus, Jonae liber unus, Naum liber unus, Abacuc liber unus, Sophoniae liber unus, Aggaei liber unus, Zachariae liber unus, Malachiae liber unus.
 
 
-[0843B] {#pl.84.0843b}
+[843B] {#pl.84.843b}
 Item ordo 309 historiarum.
 Job liber unus, Tobiae liber unus, Esdrae liber unus, Esther liber unus, Judith liber unus, Machabaeorum libri duo.
 Item ordo Scripturarum Novi 310 Testamenti.
 Evangeliorum libri quatuor, secundum Matthaeum liber unus, secundum Marcum liber unus, secundum Lucam liber unus, secundum Joannem liber unus. Item et Actuum apostolorum liber unus, Epistolae Pauli apostoli numero XIV, ad Romanos epistola I, ad Corinthios epistolae II, ad Ephesios epistola I, ad Thessalonicenses epistolae II, ad Galathas epistola I, ad Philippenses epistola I, ad Colossenses epistola I, ad Timotheum epistolae II, ad Titum epistola I, ad Philemonem epistola I, ad Hebraeos epistola I.
 
 
-[0843C] {#pl.84.0843c}
+[843C] {#pl.84.843c}
 Item canonicae epistolae numero septem, Petri apostoli epistolae II, Jacobi apostoli epistola I, Joannis apostoli epistolae III, Judae Zelotes apostoli epistola I 311 .
 Item apocalypsis Joannis liber unus.
 
@@ -3375,11 +3374,11 @@ II. De numero apostolicarum sedium.
 Post has omnes propheticas et evangelicas atque apostolicas, quas superius deprompsimus, Scripturas, quibus Ecclesia catholica per gratiam Dei fundata est, etiam illud intimandum putavimus quod quamvis universae per orbem catholicae diffusae Ecclesiae unus thalamus Christi sint, sancta tamen Romana Ecclesia nullis synodicis constitutis caeteris Ecclesiis praelata est; sed evangelica voce Domini et Salvatoris nostri primatum tenuit: Tu es Petrus, inquientis, et super hanc petram aedificabo Ecclesiam meam, et portae inferi non praevalebunt adversus eam. Et tibi dabo claves regni coelorum, et quaecunque ligaveris super terram erunt ligata et in coelo, et quaecunque solveris super terram erunt soluta et in coelo. Addita est etiam societas beatissimi Pauli apostoli, vasis electionis, qui non diverso, sicut haeretici garriunt, sed uno tempore uno eodemque die gloriosa morte cum Petro in urbe Roma sub 165 Caesare Nerone agonizans coronatus est; et patientes supradictam sanctam Romanam Ecclesiam Christo Domino consecrarunt, aliisque omnibus urbibus in universo mundo sua praesentia, atque venerando triumpho praetulerunt.
 
 
-[0844A] {#pl.84.0844a}
+[844A] {#pl.84.844a}
 Est ergo prima Petri apostoli sedes Romana Ecclesia, non habens maculam nec rugam, nec aliquid ejusmodi 312 .
 
 
-[0844B] {#pl.84.0844b}
+[844B] {#pl.84.844b}
 Secunda autem sedes apud Alexandriam beati Petri nomine a Marco ejus discipulo, atque evangelista consecrata est: ipseque in Aegypto directus a Petro apostolo verbum veritatis praedicavit, et gloriosum consumavit martyrium.
 Tertia vero sedes apud Antiochiam item beatissimi apostoli Petri habetur honorabilis, eo quod illic priusquam Romae venisset habitavit, et illic primum nomen Christianorum novellae gentis exhortum est.
 
@@ -3390,7 +3389,7 @@ Et quamvis aliud fundamentum nullus possit ponere praeter id, quod positum est, 
 ### IV. De opusculis sanctorum Patrum quae recipiuntur.
 
 
-[0845A] {#pl.84.0845a}
+[845A] {#pl.84.845a}
 IV. De opusculis sanctorum Patrum quae recipiuntur.
 Jam nunc subjiciendum de opusculis sanctorum Patrum quae in Ecclesia catholica recipiuntur.
 Opuscula beati Caecilii Cypriani martyris et Carthaginensis episcopi.
@@ -3402,7 +3401,7 @@ Item opuscula beati Theophili Alexandrini episcopi.
 Item opuscula beati Cyrilli Alexandrini episcopi.
 
 
-[0845B] {#pl.84.0845b}
+[845B] {#pl.84.845b}
 Item opuscula beati Hilarii Pictaviensis episcopi.
 Item opuscula beati Ambrosii Mediolanensis episcopi.
 Item opuscula beati Augustini Hipponeregiensis [ Ae., Hipponeregionensis] episcopi.
@@ -3412,35 +3411,35 @@ Item epistola papae Leonis ad Flavianum Constantinopolitanum episcopum destinata
 Item opuscula atque tractatus omnium Patrum orthodoxorum qui in nullo a sanctae Romanae Ecclesiae consortio deviarunt, nec ab ejus fide vel praedicatione sejuncti sunt, sed ipsius communicationi per gratiam Dei usque in ultimum diem vitae suae fuere participes, legenda decernimus.
 
 
-[0845C] {#pl.84.0845c}
+[845C] {#pl.84.845c}
 Item decretales epistolas quas beatissimi papae diversis temporibus ab urbe Roma pro diversorum Patrum consultatione dederunt, venerabiliter suscipiendas.
 Item gesta sanctorum martyrum quae multiplicibus tormentorum cruciatibus, et mirabilibus confessionum triumphis irradiant, quis catholicorum dubitet majora eos in agonibus fuisse perpessos, nec suis viribus, sed Dei gratia et adjutorio universa tolerasse? Et ideo secundum antiquam consuetudinem singulari cautela in sancta Romana Ecclesia non leguntur, quia eorum qui conscripsere nomina penitus ignorantur, et ab infidelibus et idiotis superflua aut minus apta, quam rei ordo fuerit, esse putantur, sicut cujusdam Kirici, et Julitae, sicut Gregorii, aliorumque ejusmodi passiones, qui ab haereticis perhibentur compositae: propter quod, ut dictum est, ne vel levis subsannandi oriretur occasio, in sancta Romana Ecclesia non leguntur. Nos tamen cum praedicta Ecclesia 166 omnes martyres, et eorum gloriosos agones, qui Deo magis quam hominibus noti sunt, omni devotione veneramur.
 
 
-[0845D] {#pl.84.0845d}
+[845D] {#pl.84.845d}
 Item Vitas Patrum Pauli, Antonii, Hilarionis, et omnium eremitarum, quas tamen vir beatissimus descripsit Hieronymus, cum honore suscipimus.
 Item actus beati Silvestri apostolicae sedis praesulis, licet ejus qui conscripserit nomen ignoretur, a multis tamen in urbe Roma catholicis legi cognovimus, et pro antiquo usu multae hoc imitantur Ecclesiae.
 
 
-[0846A] {#pl.84.0846a}
+[846A] {#pl.84.846a}
 Item scriptura de inventione Dominicae crucis, et alia scriptura de inventione capitis beati Joannis Baptistae novellae quidem relationes sunt, et nonnulli eas catholici legunt. Sed cum haec ad catholicorum manus advenerint, beati apostoli Pauli praecedat sententia: Omnia probate, et quod bonum est, tenete.
 Item Rufinus vir religiosissimus plurimos ecclesiastici operis edidit libros, nonnullas etiam scripturas interpretatus. Sed quoniam venerabilis Hieronymus eum in aliquibus de arbitrii libertate notavit, illa sentimus, quae praedictum beatum Hieronymum sentire cognoscimus, et non solum de Rufino, sed etiam de universis, quos vir saepius memoratus zelo Dei et fidei religione reprehendit.
 
 
-[0846B] {#pl.84.0846b}
+[846B] {#pl.84.846b}
 Item Origenis nonnulla opuscula, quae vir beatissimus Hieronymus non repudiat, legenda suscipimus; reliqua autem cum auctore suo dicimus renuenda.
 Item Chronica Eusebii Caesariensis, atque ejusdem historiae ecclesiasticae libros, quamvis in primo narrationis suae libro tepuerit, et post in laudibus atque excusatione Origenis schismatici unum conscripserit librum; propter rerum tamen singularium notitiam, quae ad instructionem pertinent, usquequaque non dicimus renuendos.
 Item Orosium virum eruditissimum collaudamus, qui valde necessariam nobis adversus Paganorum calumnias ordinavit historiam, miraque brevitate contexuit.
 
 
-[0846C] {#pl.84.0846c}
+[846C] {#pl.84.846c}
 Item venerabilis viri Sedulii opus paschale, quod heroicis descripsit versibus, insigni laude praeferimus: Juvenci quoque nihilominus laboriosum opus non spernimus sed miramur. Caetera, quae ab haereticis sive schismaticis conscripta vel praedicta sunt, nullatenus recipit catholica et apostolica Romana Ecclesia, e quibus pauca, quae ad memoriam venerunt et a catholicis vitanda sunt, credimus esse subdenda.
 
 ### V. De opusculis et notitia librorum apocryphorum quae non recipiantur.
 V. De opusculis et notitia librorum apocryphorum quae non recipiantur.
 
 
-[0846D] {#pl.84.0846d}
+[846D] {#pl.84.846d}
 In primis Ariminensem synodum a Constantio Caesare Constantini filio congregatam, mediante Tauro praefecto, ex tunc, et nunc, et in aeternum confitemur esse damnatam. Itinerarium quoque in nomine Petri apostoli, quod appellatur sancti Clementis, libris numero novem, apocryphum esse scimus.
 Actus nomine Andreae apostoli apocryphi.
 Actus nomine Thomae apostoli libri decem apocryphi.
@@ -3452,7 +3451,7 @@ Evangelia nomine Jacobi minoris apocrypha.
 Evangelia nomine Petri apostoli apocrypha.
 
 
-[0847A] {#pl.84.0847a}
+[847A] {#pl.84.847a}
 Evangelia nomine Thomae, quibus Manichaei utuntur, apocrypha.
 Evangelia nomine Bartholomaei apocrypha.
 Evangelia nomine Andreae apostoli apocrypha.
@@ -3467,7 +3466,7 @@ Liber qui appellatur Thesaurorum, apocryphus.
 Liber de filiabus Adae adjectus Genesi apocryphus.
 
 
-[0847B] {#pl.84.0847b}
+[847B] {#pl.84.847b}
 Cento de Christo, Virgilianis compaginatus versibus, apocryphus.
 Liber qui appellatur Actus Teclae et Pauli, apocryphus.
 Liber qui appellatur Nepotis, apocryphus.
@@ -3478,7 +3477,7 @@ Revelatio quae appellatur Stephani, apocrypha.
 Liber qui appellatur Transitus, id est, assumptio sanctae Mariae, apocryphus.
 
 
-[0847C] {#pl.84.0847c}
+[847C] {#pl.84.847c}
 Liber qui appellatur Poenitentia Adae, apocryphus.
 Liber de Ugia nomine Gigante, qui post diluvium cum dracone ab haereticis pugnasse fingitur, apocryphus.
 Liber qui appellatur Testamentum Job, apocryphus.
@@ -3489,13 +3488,13 @@ Liber qui appellatur Sortes apostolorum, apocryphus.
 Liber qui appellatur Jus apostolorum, apocryphus.
 
 
-[0847D] {#pl.84.0847d}
+[847D] {#pl.84.847d}
 Liber qui appellatur Canones apostolorum, apocryphus.
 Liber Physiologus ab haereticis conscriptus, et beati Ambrosii nomine praesignatus, apocryphus.
 Historia Eusebii Pamphylii apocrypha.
 
 
-[0848A] {#pl.84.0848a}
+[848A] {#pl.84.848a}
 Opuscula Tertuliani apocrypha.
 Opuscula Lactantii, sive Africani apocrypha.
 Opuscula Posthumiani et Galli apocrypha.
@@ -3510,7 +3509,7 @@ Opuscula Cassiani 313 presbyteri Galliarum apocrypha.
 Opuscula Victorini Pictaviensis apocrypha.
 
 
-[0848B] {#pl.84.0848b}
+[848B] {#pl.84.848b}
 Opuscula Faustini Regiensis Galliarum apocrypha.
 Opuscula Frumenti Caeci apocrypha.
 Epistola Jesu ad Abgarum apocrypha.
@@ -3522,9 +3521,9 @@ Phylacteria omnia, quae non angelorum ut illi confingunt sed daemonum magis nomi
 Haec et his similia quae Simon magus, Nicolaus, Cerinthus, Marcion, Basilides, Ebion, Paulus etiam Samosatenus, Photinus et Bonosus, et qui simili errore defecerunt, Montanus quoque cum suis obscoenissimis sequacibus, Appollinaris Valentinus, sive Manichaeus, Faustus Africanus, Sabellius, Arius, Macedonius, Eunomius, Novatus, Sabbatius, Callistus, Donatus, Eustathius, Jovinianus, Pelagius, Julianus Celanensis, Coelestinus, Maximianus, Priscillianus ab Hispania, Nestorius Constantinopolitanus, Maximus Cynicus, Lampetius, Dioscorus, Eutiches, Petrus, et alius Petrus, e quibus unus Alexandriam, alius Antiochiam maculavit, Acacius Constantinopolitanus cum consortibus suis, nec non et omnes haeresiarchae, eorumque discipuli, sive schismatici docuerunt vel conscripserunt, quorum nomina minime retinuimus, non solum repudiata, verum etiam ab omni Romana catholica et apostolica Ecclesia eliminata, auctorumque sequacibus sub anathematis insolubili vinculo in aeternum confitemur esse damnata.
 
 
-[0848D] {#pl.84.0848d}
+[848D] {#pl.84.848d}
 Explicit Decretale editum a papa Hormisda.
 
 
-[84] {#pl.84.84}
+[84] {#pl.84.84.2}
 In Aem.: Insequuntur decreta quaedam praesulum Romanorum ad fidei regulam ecclesiasticam. Ex Bibl. Reg., Ger., Tol. 1. In Alv. et reliquis: scripulus. Bibl. Reg., comunicationique. Ex Aem., Bibl. Reg., Esc. 3, 4., Tol. 1. In reliquis: scribentes. Aem., Esc. 3, suscipiendo. Ger., rationabili; sicque postea. Bibl. Reg., Esc. 3, existimet. In Excusis deest paragraphus iste. Ex Aem., Bibl. Reg., Esc. 3, Tol. 1. In Alv. et reliquis: cujus. Aem., Bibl. Reg., Esc. 3, 4, T. 1, 2, Ger., Urg., non est tacere. Ex Aem., Esc. 3, Bibl. Reg., Tol. 1. In reliquis: quae. Aem., Bibl. Reg., Esc. 3, Tol. 1, 2, rebaptizandis. Aem., Bibl., Reg., Esc. 3, posthac. Aem., Bibl. R., Esc. 3, 4, prodiderunt. Aem., palpebris meis. Aem., Bibl. Reg., Esc. 3, 4. Tol. 1, Urg., Ger., enim. Aem., Bibl. Reg., Esc. 3, 4, Tol. 1 . . . . . . quia. Aem., Bibl. Reg., Esc. 3, 4, Ger., Urg., Tol . . . . . ., quia et ego. Aem., Esc. 3 . . . . . . . . . privatas. Aem., Bibl. Reg., Esc. 3, 4, Ger., Urg., Tol. 1, 2, sacerdotes . . . . . . . . . accipiant. Bibl., Reg., Esc. 3 . . . . . . . . . . . . . usurpatione. Esc. 3, Urg . . . . . . . . . perceperit. Ex reliquis, praeter Alv., in quo . . . . . . ecclesiastico. Ex reliquis, praeter Alvend.. in quo . . . . quosque. Aem., Bibl. Reg., Esc. 4, Cer., Tol. 1, fuerint . . . Esc. 4, fuerant. Esc. 3 . . . . . . . clericatus admitti. Esc. 3, Bibl. Reg., irrepserit. Aem., Bibl. Reg., Esc. 3, 4, Ger., Urgel., Tol. 1., 2, . . . . . . . antistites. Ex reliquis, praeter Alv., in quo . . . . commilitant Ex omnibus Codicibus, praeter Alv., in quo . . . . . utiliter. Aem., Bibl. Reg., Esc. 3, 4, Ger., Urg., Tol. 1, . . . . . . . . disrupisset. In Bibl. Reg. Photinus. In omnibus Codicibus, . . . . . remanere: forte remanerent, ut in excusis. In reliquis praeter Alv., in quo . . . . . . religiosum. Bibl. Reg., Esc. 4, Urg., . . . . . . . constituta. Tolet. 2, . . . . . . . . . papa episcopis orthodoxis. In omnibus, praeter Alv., . . . . . . . prout. Ex reliquis, praeter Alv., in quo . . . . . . . se dissimilem. Aem., Rejecistis. Aem., traditiones quas. Bibl. Reg., Esc. 3, 4, . . . . . nostras. Ex Aem., Bibl. Reg., Esc. 4, Esc. 3, concurrerunt. In reliquis, concurrunt. Aem., Esc. 3, 4, Ger., Tol. 1, , . . . . . . . tractata. A sequenti numero desunt folia in Esc. 3. Ex Aem., Bibl. Reg. In reliquis . . . . . . . . . Euqubrino. Aem., Bibl. Reg., Esc. 4, . . . . . . . . . Gallias. Gerund . . . . . . . . . . . . . a qua se hoc principium. Ex Ae, Bibl. R., Esc. 4, T. 1. In reliquis deest vox assertionibus. Tol. 1, 2, De pace . . . . . danda. Bibl. Reg. Esc. 4, Ger., Urgel., Tol. 2, . . . . . dixerunt. Bibl. Reg., Tolet. 1, . . . . . . . . . . presbyteros ecclesiae et, etc. Tol. 1, Palladio V consulibus. Ex Bibl. Reg. Codice. In reliquis: concurrebas. Ex reliquis, praeter Alv. Urg., et Ger.. in quibus: catholicorum. Esc. 4, . . . . . . . . . . . . . . . . . commisceantur. Ex Bibl. Reg., Tol. 1, 2. In reliquis: qui demorantes. Aem., . . . . . . . . . . . . omnino non habebit. Bibl. Reg., Esc. 4, . . . . . . . . . . . . . . . poterit. Ex reliquis praeter Alv., in quo, . . . . . . . . hominis. Fortassis, docilitas: ast in omnibus Codicibus legitur docibilitas. Esc. 4, . . . . . . . . . . papae. Ex Tol. 1 et Urg. In caeteris, ministerium nisi quos sola, etc. Esc. 4, . . . . . . . . . . . . . . beatus apostolus Paulus. Ex reliquis, praeter Alv., in quo . . . . . . . . . errore. Ex caeteris Codicibus, praeter Alv. et Esc. 3, in quibus legitur: in ratione reddenda quae gesta sunt omnia servabuntur. Aem., Bib., Reg., Esc. 4, Urg., Gen., Tol. 1, pertulerunt aliisque se. In Alv. desunt haec verba: Petri et Joannis, quae a quodam Leucio scripta sunt. In quibusdam Codicibus murcos, in aliis mucros. Mendum videtur in omnibus pro mutilos, ut ex consequentibus aperte dignoscitur. Aem., Bibl. Reg., Esc. 4, Urg., Ger., Tol. 1, 2, debeant. Aem., Bibl. Reg., Esc. 4, Urg., Ger., ubi. Bibl. Reg . . . . . . Briacios. Tol. 1, Bruttios. Ger., Urg., Sophroniano. Ex reliquis, praeter Alv., in quo, Alaviano. Ex Aem., Bibl. Reg., Esc. 4, Urg., Ger. In Alv., Prosdoco. In Tol. 1, Prosdicio. In Tol. 2, Prostocio. Ex caeteris, praeter Alv., in quo, Arisaco. Tol. 1, Eugenii. Tol. 2, Emenii. In excusis: Cur ergo indignum est unitatem Ecclesiae custodiri? In Urg., tractare. Retractare igitur hoc loco est iterum tractare. Aem., Bibl. Reg., Urg., Ger., profectorum. Aem., Bibl. Reg., T. 1, 2, Urg., In ipso. Ex reliquis, praeter Alv. et Esc. 4, in quibus: cognoscis. Aem., Bibl. Reg., delegerint. In excussis paragraphus iste epistolam Innocentii vigesimam octavam constituit. Ex reliquis praeter Alv., in quo: altariis. Aem., Bibl. Reg., Tol. 1, Urgel., Ger., qui. Aem., Bibl. Reg., Tol. 1, 2, cum fidelis. In reliquis, praeter Alv. et Esc. 4, roborari. Ex Aem., Bibl. Reg., Tol. 1, Urg. In reliquis: Quod tetigerit immundum, immundum erit. Tol. 2, Qui tetigerit immundum, immundus erit. In reliquis, praeter Alv., subdiaconorum. In Codicibus numerus tertius inscriptionis constituit hujus periodi membrum. In Alv., In baptismo originalia peccata. Ex reliquis, praeter Alv., in quo: numeratum. Bibl. Reg., neminem, dixerim, liceat. Ex reliquis, praeter Alv., in quo: examinatores. In omnibus Codicibus, praeter Alv., Esc. 3 et Ger., IX. Bibl. Reg., Archiami. Tol. 2, Arciamini. In omnibus, praeter Alv., in quo, commemorari. Tol. 2, probatam nostram sententiam. In omnibus, praeter Alv., in quo, etiam. Ese. 4, Urg., haec. In Codicibus mutilus apparet hic locus. In quibusdam deest vox scit: in aliis sancta et apostolica Ecclesia; in aliquibus sancta et; in caeteris pro sancta et scribitur suscitet; ex omnibus itaque desumpta lectio. Desunt folia in Esc. 3. In Alv. desunt hae voces: sollicita est, quae ex caeteris Codicibus desumptae sunt. Ab his vocibus prosequitur Esc. 3. Ex Aem., Bibl. Reg., Tol. 2, Urg. In reliquis: compressione. Ex reliquis, praeter Alv., in quo: Nona XI vicies consule. Ex Aem., Bibl. Reg., Esc. 3, Tol. 1, Urg., Ger. In Alv., Esc. 4 et Tol. 2, Lugdunensis. Ex reliquis, praeter Alv., in quo, ex. Ex Aem. et Bibl. Reg. In reliquis, monitus. In reliquis, praeter Alv., e. Tol. 2, Urg., Tuendi. Ex Bibl. Reg In reliquis, vitentur. Aem., Esc. 3, Tol. 1, 2, Urg., Ger., mirabilis. Bibl. Reg., Tol. 1, sancta. Ex Bibl. Reg. et Esc. 3. In reliquis, communione. Aem., Esc. 3, 4, Tol. 1, 2, Urg., Ger., propter justitiam. B. R., per justitiam. Quae ab hoc numero sequuntur potius ab alio quam a Coelestino scripta et adjuncta videntur. Non desunt qui a Prospero ea exarata esse testantur. Ex reliquis, praeter Alv., in quo, minimum. Ex Aem., Esc. 3, Tol. 1. In caeteris, ullo. Ex reliquis, praeter Alv., in quo, formasset. Aem., Bibl. Reg., Esc. 4, esse. Ex caeteris Codicibus. In Alv., non autem nobis praestari. Bibl. Reg., Esc. 4, Tol. 1, Ger., animam nostram. Bibl. Reg., lumbis. Esc. 4, et in lumbos. Bibl. Reg., 4, Tol. 1, 2, Urg., cognoverint. Ex reliquis Codicibus, praeter Alv., in quo: Praepropero alienum ordinem ambiunt. Rectius vestram; nam ad plures sermo fit. In caeteris praeter Alv.: neque. In reliquis, praeter Alv., fit omnibus manifestus. Aem., Bibl. Reg., Esc. 3, 4, Exacuerunt. Rectius consubstantialem, licet eodem sensu consentivam intelligant Codices. Bibl. Reg., Esc. 4, Patri. In reliquis, praeter Alv. Lectis dilectionis tuae litteris. Ex Aem. et Bibl. Reg. In caeteris, discretam. In caeteris, praeter Alv. vocabunt. Esc. 4, Urg., Ger., rationalis. Bibl. Reg., decreti. Aem., Bibl. Reg., Esc. 4, occultiore. In reliquis, praeter Alv., cognosceret. In reliquis, praeter Alv.: Tunc enim demum fructuosissime. Esc. 4, Tol. 1, Narbonensis. Bibl. Reg., Esc. 4, Tol. I, Ger., congregationum. Bibl. Reg., Esc. 4, Hilario. Bibl. Reg., Esc. 3, 4, Tol. 1, 2, Ger., statutum regni vestri. Aem., Bibl. Reg., Esc. 3, 4, his rebus. In caeteris praeter Alv., dispositam. Aem. Bibl. Reg., Esc. 3, 4, Tol. 1, 2, IV. Esc. 4, Tol. 1, Martianum . . . . . . . Martiano. Esc. 4, Tol. 1, 2, Abraam. Illo, Theodoro. Aem., id per totum agite. Ex reliquis, praeter Alv., in quo, subscripta. Esc. 4, fide vel merito. Esc. 4, principes nostros Christianos. In omnibus Codicibus, Lucensem. Verumtamen quia in sequenti epistola et in excusis et ex historia constet rectum nomen hujus episcopi, Lucentium scribere non dubitavimus. Aem., Bibl. Reg., Esc. 4, misi. Aem., Esc. 4, Tol. 1, Paschasio. Esc. 4, aera CCCCLXXXIX. Aem., Bibl. Reg., Tol. 1, Paschasio. Aem., Bibl. Reg., Esc. 4, Tol. 1, Ger., Junias. This note is printed at the foot of column 723 but its callout letter, a, does not appear in the text. 160 Bibl. Reg., Esc. 4, Ger., Tol. 1, crebrae sunt. Ex reliquis, praeter Alv. et Urg., in quibus, voluit. In caeteris, praeter Alv., atque. Bibl. Reg., nemo injuste invadat alienum. Aem., ne quis accipiat. In reliquis, praeter Alv., noster. Bibl. Reg., Esc. 4, Tol. 1, 2, injustitia. Bibl. Reg., Esc. 4, Tol. 1., Ger., gaudii. Bibl. Reg., Esc. 4, Inde. Aem., Bibl. Reg., Esc. 4, Urg., Ger., effectum. Aem., Bibl. Reg., Esc. 4, Tol. 1, Opilio. Ger., Opilione. In reliquis, praeter Alv., recognoscant. Ab hac voce desunt folia in Esc. 4. Aem., Bibl. Reg., Esc. 3, Tol. 1, 2: quam ad beatae memoriae Flavianum dedi. Bibl. Reg., acceptorem. Bibl. Reg., delegerit. Ex reliquis, praeter Alv., in quo, Stueno, et Tol. 2, in quo, Stadio. In reliquis, praeter Alv., sincerae. Ex reliquis, praeter Alv., in quo., Stueno. Tol. 2, Stadio. In reliquis, praeter Alv., pronuntiare. Aem., Bibl. Reg., eam. Esc. 3, passus sub Pontio Pilato. Esc. 3, profitemur. In quibusdam Codicibus istum inter et sequentem paragraphum inseritur hic titulus: Quod in una Domini nostri Jesu Christi persona gemina sit deitatis et humanitatis asserenda natura. In quibusdam Codicibus inter hunc et sequentem paragraphum inscribitur: Sequuntur dehinc testimonia excerpta pro re supra scripta de libris catholicorum Patrum a Leone papa collecta, Leonique imperatori directa. Tol. 2, Ger., consecravit. Ex reliquis, praeter Alv., in quo, Valerianum. Bibl. Reg., ut mortalis nostra immortalis constitueretur in coelo. In quibusdam Codicibus, Golia; in aliis, Colia: mendum in omnibus. In reliquis, praeter Alv., inhabitare. Bibl. Reg., non quod ipse mortem. Ab hac voce redit Esc. 4. In reliquis, praeter Alv.., Dominum nostrum Jesum. Ex Urg. et Ger. In reliquis: nullius participationis est indignus; absurdum certe, cum Codicum scriptores oscitantiae aut ignorantiae causa pro indiguus legerint indignus et scripserint, littera u in n versa, quod satis verisimile. Bibl. Reg., nostra. Esc. 4, Tol. 1, 2, Ger., vestra. Ex caeteris, praeter Alv. et Esc. 3, in quibus, dissociavit. Ab hac voce desunt folia in Esc. 4. Bibl. Reg., reprehendit. Aem., Bibl. Reg., hos. Aem., Bibl. Reg., Tol. 1, 2, inhabitat. Bibl. Reg., innituntur. Ex omnibus Codicibus, praeter Alv., in quo. describunt In caeteris, praeter Alv., haereseos. Abhinc iterum Esc. 4. Aem., Bibl. Reg., Esc. 4, Tol. 1, Ger., Gallipio. Aem., Ab Urbe. Bibl. Reg., Manichaeorum. Ex reliquis, praeter Alv. et Esc. 3, in quibus egitur: habere. Ex reliquis, praeter Alv., in quo, volorari In hac voce exsullante finit Codex Esc. 4. Esc. 3, revocatus est. Aem., Bibl. Reg., Esc. 3, Tol. 1, 2, dies. Ex caeteris, praeter Alv., in quo: quando de latere ipsius sanguis redemptionis et aqua baptismatis exiit. Ger., profluxit. In omnibus praeter Alv. et Urg., ergo. Deest folium in Esc. 3. Tol. 1, 2, Paschasium. Aem., Bibl. Reg., noscuntur. Ex Aem., Bibl. Reg., Ger., Tol. 1, 2. In caeteris, Non. Redit Codex Esc. 3 in his vocibus: Hoc itaque. Urg. et Ger., constituta venerit vel venire tentaverit. In omnibus praeter Alv. recordationis. In reliquis, praeter Alv., bestiali. In reliquis, praeter Alv., contagione. Bibl. Reg., confessio. Ex Aem., Bibl. Reg., Tol. 1, 2, Urg., Ger. In reliquis, inconcurrentes. Vox obsistet, quae deest in Alv., desumpta est ex Cod. Bibl. Reg., Tol. 1, Urg. et Ger. In Aem., resistet In reliquis, praeter Alv., istis. Ex reliquis, praeter Alv., in quo, honesta. Aem., Bibl. Reg., Esc. 3, Tol. 1, 2, Ger., junctae Ex reliquis, praeter Alv. et Urg., in quibus: militiae humanae. In reliquis, praeter Alv., fide. Ex reliquis praeter Alv. et Esc. 3, in quibus: errasses. Ex reliquis praeter Alv. et Esc. 3, in quibus. excusatione. Ex caeteris, praeter Alv., in quo, persimulatus. Ex reliquis, praeter Alv., in quo, deberet. In reliquis, praeter Alv., agnosceres. Ex omnibus, praeter Alv. et Esc. 3, in quibus, luxuriae. Aem., Bibl. Reg., Esc. 3, Tol. 1, 2, antistes. Ex omnibus, praeter Alv. et Urg., in quibus, is alter. In reliquis, praeter Alv., carere debebit. Ex reliquis, praeter Alv. et Esc. 3, in quibus, quisquis. Ex Urg. et Ger. In Alv., Bibl. Reg., Esc. 3 Tol. 1, explicito. Aem., exemplo. Ex Bibl. Reg., Urg. et Ger. In Alv., Tol. 1, 2: fraternis in gloriam videaris injuriis. Aem. et Esc. 3; fraternis gloriam videaris Aem., Tol. 1, 2, patriae. In Excusis, Petri. In reliquis, praeter Alv., exaltaverit. Ex Tol. 1. In caeteris, contagium. Urg., Ger., per sacerdotalem ordinem sollicitudinemque. Ex Aem., Bibl. Reg., Tol. 1, Ger. In caeteris, consolationem. This note is printed at the foot of column 780 but its callout letter, d, does not appear in the text. 249 Diffusior est in excussis haec epistola. In reliquis, praeter Alv., manifestet. Ex caeteris. praeter. Alv., in quo, Accaro. Ex reliquis, praeter Alv., in quo, tulerunt. Ex Aem., Bibl. Reg., Ger. et Urg. In reliquis: in dominica fide discedendo. Aem., apostolicam a Domino acceperit potestatem. Ex reliquis, praeter Alv., in quo, est. Ex caeteris, praeter Alv. et Esc. 3, in quibus: detinueritis, detenta Aem., Bibl. Reg., Esc. 3, Urg., Ger., Tol. 1, 2, oppresserit. Ex Aem. In reliquis, festivum. In reliquis, praeter Alv., Tol. 1, 2, residente venerabili papa. Periodus haec desumpta est ex Codicibus. Aem., Bibl. Reg., Tol. 1, 2, Urg. et Ger., cum desit in reliquis. Verba haec: excommunicationis censuram, desunt in Alv., Aem., Esc. 3. et Ger. Desumpta sunt ex caeteris Codicibus. Ex reliquis, praeter Alv. et Esc. 3, in quibus, episcoporum Ex caeteris, praeter Alv., in quo, patris. In caeteris, praeter Alv., alteram. Aem., Bibl. Reg., Esc. 3, Urg., Ger., quae scripsimus. Ex reliquis, praeter Alv., in quo contigerit. Bibl. Reg., vos incolumes custodiat. Aem., Zenonem Hispalensem episcopum. Ex Ger. In reliquis, Brities; recte tamen, Brutios. Aem., Urg., Ger. praedicta. Ex reliquis, praeter Alv., in quo, conscendere. In reliquis, praeter Alv., haereditatibus. Ex reliquis, praeter Alv., in quo, Presieno. Ex omnibus, praeter Alv., in quo legitur, quoniam studium. Ex Bibl. Reg. In reliquis, dicat Forte, dictat, ut in excusis. Ex Ger. In reliquis, quem. Aem., Bibl. Reg., Esc. 3, Ger., ministeriis. Ex reliquis, praeter Alv., in quo: triumphare possitis. Ex reliquis, praeter Alv., in quo, offerri; forte, afferri. Aem., Justinianum . . . . . . Justiniano. Ex caeteris, praeter Alv., in quo, docentis. Aem., Bibl Reg., Esc. 3, cognoscere. Ex Aem. In reliquis: essentiam, ita tamen. Ex reliquis, praeter Alv., in quo, radiat. Ex Bibl. Reg. In caeteris, communicatione. In Excusis, Melicitanae aut Miletopolitanae. Ex reliquis, praeter Alv., in quo, eloquio. Ex reliquis, praeter Alv., in quo, geratur. Esc. 3, teneatur. Ex caeteris, praeter Alv., in quo, nullatenus. Ex Aem. et Bibl. Reg. In Alv., Esc. 3, Urg., Ger., subreptione. Tol. 1, sub praestitione. Tol. 2, sub trepidatione. Ex Tol. 1. In quibusdam, exercentur: in aliis, mendose, exercuuntur. Ex reliquis, praeter Alv., in quo, peregrinam. In excusis, Eutherium . . . . . . . Eutherio. Ex reliquis, praeter Alv., in quo, fabricis. Aem., Bibl. Reg., Esc. 3, Ger., Tol. 1, 2, instauranda. Bibl. Reg., Esc. 3, Tol. 1, 2, Dominum. In excusis additur paragraphus in quo asseritur Romanam Ecclesiam matrem esse et magistram omnium Ecclesiarum; in omnibus nostris Codicibus desideratur. Ex reliquis, praeter Alv., in quo, devotione. Subscriptio haec desumpta est ex Cod. Bibl. Reg. et Esc. 3, cum desit in reliquis Desunt folia in Bibl. Reg. Aem., Esc., Tol. 1, 2, Ger., brevis testatur epistola. Ab hac voce iterum Codex Bibl. Reg. Aem., Bibl. Reg., Tol. 2, Urg., laudibus. In excusis non eumdem ac in Codicibus servant ordinem paragraphi sequentes. In hac voce finit Codex Esc. 3. Aem., Bibl. Reg., Tol. 2, actibus, sicque postmodum. Concilium hoc deest in Cod. Bibl. Reg., Tol. 1, 2, Urg. et Ger. In excusis latissime scribitur hoc concilium. Hic ordo historiarum deest in Alv. cum reperiatur in caeteris Codicibus. Ex Aem. In Bibl. Reg. Novi et aeterni Testamenti. In reliquis, mendose, Novi et Veteris Testamenti. Hucusque Codex Bibl. Reg., mutilus in fine. In reliquis; praeter Alv., hujusmodi. Ex Aem. et caeteris. In Alv., Assiani.

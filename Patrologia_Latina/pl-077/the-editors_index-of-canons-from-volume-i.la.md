@@ -1,17 +1,17 @@
 ---
-id: pl.077.3968
-sigla: pl.77.index-of-canons-from-volume-i
+id: pl.077.3968.la
+work: pl.077.3968
 title: "Index of canons from volume I"
-work: "Index of canons from volume I"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77–1461"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3968.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Index of canons from volume I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: The Editors  
 **Series**: PL 77  
 **Columns**: 77–1461  
-
 [77] {#pl.77.77}
 Index canonum ex tomo I
 INDEX CANONUM Qui ex primo tomo ( primo et secundo hujus editionis ) Operum S. Gregorii desumpti sunt. Numeri respondent his qui crassiori charactere in textu expressi sunt, a col. 509 tomi LXXV usque ad ultimam tomi LXXVI.

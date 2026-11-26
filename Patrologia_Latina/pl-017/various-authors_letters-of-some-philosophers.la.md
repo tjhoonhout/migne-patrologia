@@ -1,17 +1,17 @@
 ---
-id: pl.017.2595
-sigla: pl.17.letters-of-some-philosophers
+id: pl.017.2595.la
+work: pl.017.2595
 title: "Letters of some philosophers"
-work: "Letters of some philosophers"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1154A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2595.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Letters of some philosophers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Various authors  
 **Series**: PL 17  
 **Columns**: 17–1154A  
-
 [17] {#pl.17.17}
 Philosophorum aliquot epistolae
 PHILOSOPHORUM ALIQUOT EPISTOLAE, QUORUM HABETUR INTERPRES S. AMBROSIUS, Gilberti, Cognati, Nozereni opera in studiosorum usum, jam olim cum aliis multorum epistolis, collectae.

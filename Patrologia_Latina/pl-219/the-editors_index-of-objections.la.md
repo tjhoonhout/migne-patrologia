@@ -1,25 +1,24 @@
 ---
-id: pl.219.4138
-sigla: pl.219.index-of-objections
+id: pl.219.4138.la
+work: pl.219.4138
 title: "Index of Objections"
-work: "Index of Objections"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0434"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–434"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4138.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of Objections
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0434  
-
+**Columns**: 219–434  
 [219] {#pl.219.219}
 Index objectionum
 LX. INDEX OBJECTIONUM TUM VULGARIUM TUM SCIENTIFICARUM, QUIBUS GENTILES, PHILOSOPHI ET HAERETICI CHRISTIANAM IMPUGNARUNT RELIGIONEM ET QUAS SS. PATRES SCRIPTIS DEBELLARE CONATI SUNT, ORDINE RERUM CONCINNATUS ALPHABETICO.
@@ -58,7 +57,7 @@ OBJ. Quod vitanda sit personarum quarumdam acceptio conceditur; sed jure et meri
 ### ACCIDENTIA.
 
 
-[0404] {#pl.219.0404}
+[404] {#pl.219.404}
 ACCIDENTIA.
 OBJ. Absurdum est dicere accidentia Eucharistiae esse sine subjecto, quia illud est contra rerum essentiam.--RESP. Petrus Pictav., CCXI, 1247 , 1248 .
 
@@ -82,7 +81,7 @@ OBJ. Adamus non fuit creatus bonus et rectus; alioquin talis permansisset et non
 OBJ. Adamus ipse peccatum non commisit sponte et libere, siquidem seductus fuit ab Eva.--RESP. S. August., XXXIV, 453 , 454 ; XLI, 419 .
 
 
-[0405] {#pl.219.0405}
+[405] {#pl.219.405}
 OBJ. Adami peccatum fuit ineffabile et necessarium; ergo Adamus non est culpandus.--RESP. S. August., XLI, 430 , 431 .
 OBJ. Absurdum et impossibile videtur, quod in Adae posteros culpa simul et poenae transierint; nam hoc nimium repugnat justitiae et sapientiae Dei.--RESP. S. Prosper, LI, 194 , 195 , 237, 370 , 371 ; S. Petrus Chrysologus, LII, 505 , 506, 507 ; S. Leo Magn., LV, 140 ; S. Maximus Taurin., LVII, 525 , 526 ; Gennadius, LVIII, 988 , 989 , 990 , 1024 , 1025 .
 OBJ. Ecce, inquit Deus, Adam tanquam unus ex nobis factus est; porro hoc Deus dixit post transgressionem Adami; ergo non tanta fuit quae eum perdiderit et omnes ipsius posteros.--RESP. Eugyppius, LXII, 654 , 655 ; Hugo de S. Victore, CLXXV, 43, 44 .
@@ -132,7 +131,7 @@ OBJ. Concedi potest quod angeli habeant aliquam cognitionem hominum, sed negandu
 OBJ. Circa creationem angelorum nihil omnino certum est, quia de illa silet Scriptura, aut saltem obscure loquitur.--RESP. Gennadius, LVIII, 1018 , 119 .
 
 
-[0406] {#pl.219.0406}
+[406] {#pl.219.406}
 OBJ. Angeli adorabantur in veteri lege; porro Christus de hac re nil innovavit; ergo.--RESP. Petrus Lombardus, CXCI, 248 .
 OBJ. Mentitus est angelus ductor Tobiae, quia se esse Ananiam Azariae magni filiium dixit.--RESP. Philippus de Harveng, CCIII, 865, 866.
 OBJ. Si unusquisque hominum suum haberet angelum custodem tot essent angeli quot homines; atque hoc non est admissibile.--RESP. S. Hieronymus, XXIV, 670 , 406.
@@ -165,7 +164,7 @@ OBJ. Dubitandum est etiam de exsistentia Antichristi, siquidem alii contendunt q
 OBJ. Dubitare licet de adventu Antichristi, quia persecutionis ejus tempus omnibus incertum est et ignotum.--RESP. S August., XLI, 616 , 677 , 678.
 
 
-[0407] {#pl.219.0407}
+[407] {#pl.219.407}
 OBJ. Dicitur quod Judaei in Antichristum credituri sint, postquam in Christum credere noluerunt; illud absurdum est, siquidem mala ipsius opera eum manifestum faciunt.--RESP. S. Ambros., XIV, 1100 , 1101 .
 
 ### APOSTOLI.
@@ -203,7 +202,7 @@ ARIANI.
 OBJ. Arianorum doctrina olim longe lateque diffusa est, siquidem, ex S. Hieronymo, universus orbis miratus est se esse Arianum; porro quod fuit olim, potest esse et nunc, vel haec fuit prima fides, ergo et nunc debet remanere; ergo Ariani non sunt haeretici.--RESP. Lactant., VI, 542 , 543 .
 
 
-[0408] {#pl.219.0408}
+[408] {#pl.219.408}
 OBJ. Arius asserit Christum ante B. Mariam et ante saecula exstare; porro hoc videtur catholicum dogma, ergo.--RESP. S. Hilarius, X, 716, 204.
 OBJ. Haeretici essent Ariani quia contendunt Christum genitum et creatum esse, non esse sempiternum, nec omnipotentem, nec summe bonum, nec sapientem, nec scientem diem judicii: porro haec constant ex Scripturis; ergo.--S. Ambros., XVI, 562 , 685 , 840 , 841 , 941 , 1045 , 1046 .
 OBJ. Ariani docent Filium et Spiritum sanctum esse Patre minores, utpote ei subjectos et ab illo missos: porro hoc constat ex Scripturis; ergo.--RESP. S. Fulgentius, LXV, 369 , 370 , 814, 815.
@@ -243,7 +242,7 @@ BELLUAE.
 OBJ. Belluae habent intelligentiam, ac futuri providentiam; porro nihil amplius habet homo, et quidam non habent; ergo belluae non distinguuntur ab hominibus.--RESP. Lactant., VII, 94 , 95 .
 
 
-[0409] {#pl.219.0409}
+[409] {#pl.219.409}
 OBJ. In usum et commodum hominis belluas creatas esse dici non potest, si quidem multae sunt homini noxiae et nocivae, ac valde perniciosae.--RESP. Lactant., VII, 117 , 118 .
 OBJ. Admittenda est sententia eorum qui belluis dant animam animae hominum similem, quia belluae habent rationem et scientiam, ita ut sensum hominum superent, quia cognoscunt, sentiunt, intelligunt, reminiscuntur, appetunt, etc.--RESP. S. August., XXXII, 1018 , 1063 , 1066 , 1067 , 1368 , 1370 , 1371 ; XXXVI, 480 ; XXXVII, 1939; XLI, 240 ; XLII, 975 , 999 , 1057 , 1061 .
 
@@ -296,7 +295,7 @@ OBJ. Christiani merito accusabantur rei laesae majestatis humanae, quia imperato
 OBJ. Christiani merito factio illicita, et desperata dicebantur, quia omnium scelerum rei erant, et inimici deorum, imperatorum, legum, morum ac totius naturae.--RESP. Tertull., I, 310, 311, 459, 464, 468, 699, 700.
 
 
-[0410] {#pl.219.0410}
+[410] {#pl.219.410}
 OBJ. Evidenter mali sunt Christiani, siquidem trium horrendorum criminum accusabantur, nempe infanticidii, stupri, adulterii et incesti; acclamatio communis contra eos erat haec: Christiani ad bestias, Christiani ad leones; insuper si rei non fuissent Christiani, Deus non permisisset illos tanta pati tormenta.--RESP. Tertull., I, 306, 307, 341, 480, 488, 571, 580, 581, 651, 825.
 OBJ. Christianos mundus odit, quia criminosi ab omnibus habentur.--RESP. S. Cyprianus, IV, 426 , 537 , 554 , 665 , 752.
 OBJ. Christianus apprehensus et castigatus non reluctatur, quia sentit atque confitetur se esse culpabilem et omni poena dignum.--RESP. S. Cyprian., IV, 293 , 557 ; III, 832 , 833 .
@@ -328,7 +327,7 @@ OBJ. Nemo ad Christum venit nisi trahatur auxilio Dei; ergo non omnes volentes a
 OBJ. Christus merus fuit homo excellens, ut volunt, philosophi, vel, ut placet aliis, sanctus, ut Abraham, Moyses, etc., nec ut Deus habendus est.--RESP. S. Gregorius, LXXV, 87 , 88 ; LXXVI, 85; LXXIX, 66 , 67.
 
 
-[0411] {#pl.219.0411}
+[411] {#pl.219.411}
 OBJ. Christus non est filius unicus Mariae B. Virginis, siquidem illius primogenitus appellatur.--RESP. S. Bruno, CLXV, 76 , 77.
 OBJ. Christus non fuit a conceptione plenus gratiae et veritatis, siquidem, sapientia et aetate proficiebat, ex Scripturis.--RESP. Hugo a S. Victore, CLXXVI, 73 , 74 .
 OBJ. Christi corpus consecrari deberet in pane fermentato, ut fit apud Graecos; nam haec discrepantia displicet omnibus.--RESP. Algerus, CLXXX, 827 .
@@ -374,7 +373,7 @@ CONJUGIUM.
 OBJ. Conjugatis permittitur divortium facere fornicationis causa; ergo dimissa uxore fornicante, viro licitum esse debet alteram ducere; hoc consequens est quod ei licet dimittere fornicantem: attamen hoc Ecclesia prohibet.--RESP. S. August., XL, 100 , 451 , 452 : Abaelardus, CLXXVIII, 1546 .
 
 
-[0412] {#pl.219.0412}
+[412] {#pl.219.412}
 OBJ. Verum non fuit conjugium inter Mariam Virginem et B. Josephum, siquidem non fuit corporum commistio.--RESP. Petr. Pictaviens., CCXI, 1256 , 1257 .
 
 ### CONSTANTINUS MAGNUS.
@@ -424,7 +423,7 @@ CYPRIANUS (S.)
 OBJ. Vituperatur S. Cyprianus, quod acriores cum Stephano habuerit disputationes et contentiones.--RESP. S. Cyprian., III, 1133 , 1134 , 1116 , 1117 .
 
 
-[0413] {#pl.219.0413}
+[413] {#pl.219.413}
 OBJ. Haereticos denuo baptizandos docuit S. Cyprianus; porro hoc ab Ecclesia damnatur; ergo erravit S. Cyprianus, ac proinde sanctus dici non debet.--RESP. S. Aug., XXXIII, 340 , 341 , 409 ; XLIII, 124 , 131 , 159 , 340 , 341 , 409 , 490 , 606 , 607 .
 OBJ. Si non errasset voluntarie et si unitatis Ecclesiae fuisset, ut dicitur, amantissimus, exemplum submissionis statim sponte sua dedisset; porro hoc non fecit; ergo, etc.--RESP. S. August., XXXIII, 88 , 89 , 187 , 188 , 194 , 198 , 201 , 203 , 219 , 226 , 234 , 244 , 310 , 340 , 496 , 497 , 566 .
 
@@ -461,7 +460,7 @@ OBJ. Corporeus est Deus, quia in Scripturis et ambulans et loquens, etc., nobis 
 OBJ. Invisibilis et incorporeus non est Deus, siquidem pluribus olim apparuit in forma corporea.--RESP. S. August., XXXIII, 604 , 605 , 618 ; XXXIV, 448 ; XXXVIII, 59 , 60 , 477 ; XL, 662 ; XLI, 291 .
 
 
-[0414] {#pl.219.0414}
+[414] {#pl.219.414}
 OBJ. Si Deus omnia praesciat; ergo nostrum adimit liberum arbitrium.--RESP. S. August., XXXII, 1276 , 1277 .
 OBJ. Contendunt quidam quod praescientia Dei nos urget necessitate peccandi, quia, inquiunt, praescientia a parte Dei fit in nos coactio.--RESP. S. Prosper, LI, 297 , 387 , 619, 620 .
 OBJ. Dei misericordiam reprehendunt quidam, quia aliis conceditur, aliis pro arbitrio Dei negatur.--RESP. S. Prosper, LI, 129 , 409 , 410 , 530 , 531 , 683 , 684.
@@ -502,7 +501,7 @@ OBJ. Divites semper mali, siquidem eos contemnit Christus, cum difficillime in r
 ECCLESIA.
 
 
-[0415] {#pl.219.0415}
+[415] {#pl.219.415}
 OBJ. Ecclesiae ministris in tempore persecutionis semper fugere licet, quia nemo tenetur periculo sese exponere.--RESP. Tert., II, 115, 144 .
 OBJ. Falso sancta appellatur Ecclesia, quia multi sunt in ea improbi.--RESP. Tert., I, 1286.
 OBJ. Vera non est Ecclesia catholica, quia in ea frumentum cum zizania miscetur et confunditur.--RESP. S. Cypr., III, 791 , 792 ; IV, 344 , 345 .
@@ -546,7 +545,7 @@ OBJ. Eucharistia non admittenda videtur, quia panis non potest nec debet esse co
 OBJ. Solum vinum in Eucharistia, vel solus panis offerendus est, quia in solo vino et in solo pane corpus et sanguis Christi pariter essent.--RESP. S. Cyprianus, IV, 383 , 384 , 385 .
 
 
-[0416] {#pl.219.0416}
+[416] {#pl.219.416}
 OBJ. Eucharistia non est sacramentum praestantius quam erat manna, siquidem utrumque de coelo datum est ad cibum hominum.--RESP. S. Ambrosius, XVI, 403 , 404 , 444 .
 OBJ. A non jejunis accipi potest Eucharistia, siquidem discipuli primum non jejuni eam acceperunt.--RESP. S. August., XXXIII, 203 , 204 .
 OBJ. Eucharistia pro hominibus non constituta est, siquidem panis est angelorum.--RESP. Petr. Lombard., CXCI, 417 , 418 .
@@ -590,7 +589,7 @@ OBJ. Filius Dei non est Patri similis, siquidem est tantum imago Patris.--RESP. 
 OBJ. Omnipotens non est Filius, siquidem legitur in Scriptura, non posse Filium a se facere quidquam, etc.--RESP. S. August., XXXVIII, 701 , 705 , 746 , 747 , 860 .
 
 
-[0417] {#pl.219.0417}
+[417] {#pl.219.417}
 OBJ. Filius Dei Patri consubstantialis, coaequalis et coaeternus dici nequit, quia a Patre genitus est.--RESP. S. Leo, LIV, 208 , 233 , 234 , 769; S. Fulgentius, LXV, 366 , 367 , 750 ; Eugyppius, LXII, 904 , 905 , 910 , 913 .
 OBJ. Filius Dei diem judicii scire debet, atque tamen nescit, ex Scriptura.--RESP. Raban. Maurus, CXI, 436 , 1437 .
 
@@ -631,7 +630,7 @@ OBJ Haeretici suam doctrinam Scripturis sacris probant; ergo legitimo innituntur
 ### HERODES.
 
 
-[0418] {#pl.219.0418}
+[418] {#pl.219.418}
 HERODES.
 OBJ. Culpabilis non fuit Herodes in occidendo Joanne Baptista, quia suum jusjurandum tenere debebat.--RESP. S. Ivo, CLXI, 795 , 798 .
 
@@ -682,7 +681,7 @@ OBJ. Inferni supplicia nec vera nec aeterna erunt, siquidem asserunt plures quod
 ### INIMICI.
 
 
-[0419] {#pl.219.0419}
+[419] {#pl.219.419}
 INIMICI.
 OBJ. Diligendi non sunt inimici, nec pro eis orandum est, quia praeceptum hoc est impossibile, nimis durum, et in veteri lege non invenitur.--RESP. Tertull., I, 446, 698.--S. Cyprian., IV, 759, 760; S. August., XXXVI, 631 , 447 , 1274 ; XXXVII, 1518, 1524; XXXVIII, 120 , 807 , 1433 , 1436 .
 OBJ. Si diligendi essent inimici, inimicorum interfectio Judaeis non licita fuisset, nec sancti et spirituales interfectionem fecissent.--RESP. S. August., XLII, 158 , 159 .
@@ -733,7 +732,7 @@ OBJ. Rejicienda est Jonae historia, quia triduo incolumis et incorruptus in alvo
 ### JOSEPH.
 
 
-[0420] {#pl.219.0420}
+[420] {#pl.219.420}
 JOSEPH.
 OBJ. Joseph dici nequit justus, ut eum dicit Scriptura, quia sponsae conceptum discutere noluit.--RESP. S. Petrus Chrysolog., LII, 588 , 589.
 OBJ. Errant qui dicunt Joseph esse tantum sponsum Mariae, quia plures contendunt illum esse verum Mariae maritum.--Resp. S. Maximus, LVII, 638 , 639 , 640 .
@@ -775,7 +774,7 @@ OBJ. Dici nequit hominem gratia Christi fieri justum, quia antiqui justi gratiam
 LEX.
 
 
-[0421] {#pl.219.0421}
+[421] {#pl.219.421}
 OBJ. Lex injusta, eodem modo ac lex justa, exigit honorem et obsequium, quia a principe, ac proinde a competente auctoritate, emanat.--RESP. Tertull., I, 286, 287, 566; II, 290 , 885 .
 OBJ. Lex divina non est homini necessaria, quia ante Moysem nulla erat lex.--RESP. Tertull., II, 289 , 599 , 600.
 OBJ. Improbanda est lex Mosaica, quia nimis multis onerata est observationibus et nullam habebat significationem.--RESP. Tertull., II, 306 , 374 , 505 .
@@ -811,7 +810,7 @@ OBJ. Bonum non est matrimonium; ergo non admittendum.--RESP. Tertull., II, 281 ,
 ### MEDIATOR.
 
 
-[0422] {#pl.219.0422}
+[422] {#pl.219.422}
 MEDIATOR.
 OBJ. Mediatoris necessitas vix a quibusdam concipitur, ideoque ab iis in dubium revocatur.--RESP. S. August., XXXVIII, 852 , 1333 , 1334 .
 OBJ. Mediator noster non est Deus simul et homo, quia humanitas a divinitate absorpta fuit.--RESP. S. Fulgent., LXV, 238 , 239 , 273 , 274 .
@@ -856,7 +855,7 @@ OBJ. Immerito mors nobis exhibetur tanquam poena quia hoc omnino negatur, nam si
 ### MOYSES.
 
 
-[0423] {#pl.219.0423}
+[423] {#pl.219.423}
 MOYSES.
 OBJ. Deo gratus non fuit Moyses, quia a Deo impetrare non potuit quod petiit.--RESP. S. Cyprian., IV, 481 , 482 .
 OBJ Homicida est Moyses, quia factum ejus in Aegyptii caede nullatenus justificari potest.--RESP. S. August., XXXIV, 597 .
@@ -900,7 +899,7 @@ OBJ. Nemini nulloque in casu licet hominem occidere, quia vita hominis bonum est
 ### OPERA.
 
 
-[0424] {#pl.219.0424}
+[424] {#pl.219.424}
 OPERA.
 OBJ. Si Deus, ut volunt Catholici, in homine operatur et velle et operari; ergo nulla est hominis operatio; ergo nullum est hominis arbitrium.--RESP. S. August., XXXV, 1775 , 1778 , 1783 , 1784 ; XXXVIII, 850 ; XLIV, 918 .
 OBJ. Non credendum est quod opera nostra bona esse nequeant sine fide aut sine gratia, quia quaedam sunt opera ejus quae intrinsecam habent bonitatem.--RESP. S. August., XXXIII, 853 ; XXXVIII, 32 ; XL, 111 , 112 , 204 , 288 , 323 , 528 ; XLV, 1133, 1142 .
@@ -940,7 +939,7 @@ PARVULI.
 OBJ. Cum peccato originali non nascuntur parvuli, quia alias jam Dei creatione mali essent, et a diabolo possiderentur: quod dici incongruum est.--RESP. S. August, XXXII, 598 ; XXXIII, 871 ; XLIV, 188 , 189 , 441 , 466 , 838 ; XLV, 1154 , 1212 , 1216 , 1240 , 1241 , 1402 , 1404 , 1557 .
 
 
-[0425] {#pl.219.0425}
+[425] {#pl.219.425}
 OBJ. Si parvuli peccato originali contaminarentur, deberet ipsorum anima ipsamet peccato renuntiare et non per alios, siquidem impossibile est credere per alios, id est impossibile est ut credulus fiat ex incredulo, per alios.--RESP. S. August., XXXVIII, 125 , 127 , 187 , 505 , 570 , 951 ; XLIV, 132 , 146 , 505 , 570 ; XLV, 1267 , 1506 .
 OBJ. Immerito dicitur parvulos sine baptismo decedentes propter peccatum originale reprobari, quia parentum culpa perire nequeunt.--RESP. S. Prosp., LI, 706 , 707 .
 OBJ. Parvulos esse damnandos credere nolunt plurimi, quia repugnat misericordiae et justitiae Dei.--RESP. S. Prosper, LI, 497 , 498, 505 , 506 , 709 , 710 .
@@ -974,7 +973,7 @@ OBJ. Immerito dici videtur quod conversio Pauli Deo sit tribuenda, quia tunc in 
 OBJ. A mendacio excusari non videtur Paulus, quia modo vetera sacramenta cum Judaeis celebrabat, modo non celebrabat, et in Petro reprehendit quod ipse commiserat--RESP. S. August., XXXIII, 28 , 113 , 156 , 257 , 277 , 289 , 779 ; XL, 536 ; Petr. Lombardus, CXCII, 101 , 102 .
 
 
-[0426] {#pl.219.0426}
+[426] {#pl.219.426}
 OBJ. Impossibile est omnia omnibus sine mendacio fieri; ergo mendax est Paulus cum factus sit omnia omnibus.--RESP. S. August., XXXIII, 288 ; XXXVII, 1182, 1183; XL, 493, 536 , 558 ; Petr. Lombardus, CXCI, 413 , 414 .
 OBJ. Mendax fuit Paulus cum promiserit se venturum ad Corinthios, cum tamen non venerit.--RESP. Hugo a S. Victore, CLXXV, 544 , 545 .
 
@@ -1008,7 +1007,7 @@ POENITENTIA.
 OBJ. Poenitentia videtur inutilis et infructuosa, quia delictis nostris Deus veniam per poenitentiam non spopondit.--RESP. Tertull., II, 785 , 1001 , 1233 , 1240 .
 
 
-[0427] {#pl.219.0427}
+[427] {#pl.219.427}
 OBJ. Non credendum Deum poenitere, quia poenitentiam, hoc est animi aegritudinem admittere nequit divinitas.--RESP. S. Aug., XXXVII, 1416, 1460, 1723; XXXVIII, 152 ; XL, 141 ; XLII, 539 .
 OBJ. Nihil valet poenitentia hodierna, quia longe minus severior est quam antiqua--RESP. Rob. Pullus, CLXXXVI, 1086 , 1087 , 1106 , 1107 ; Alanus, CCX, 292 , 293 , 296 , 297 .
 
@@ -1051,7 +1050,7 @@ OBJ. Necessitatem rebus imponit providentia, quia idem est ac scientia, praescie
 ### PURGATORIUM.
 
 
-[0428] {#pl.219.0428}
+[428] {#pl.219.428}
 PURGATORIUM.
 OBJ. Non exsistit purgatorium, quia post mortem duo tantum supersunt, paradisus et infernus.--RESP. S. Cypr., III, 786 , 787 .
 OBJ. Non est locus medius coelum inter et internum, nec ergo purgatorium.--RESP. S. Gregor., LXXVII, 141 , 398 .
@@ -1095,7 +1094,7 @@ ROMA.
 OBJ. Romana Ecclesia praestantiorem non habet dignitatem, vel auctoritatem quam aliae orbis Ecclesiae; porro contrarium communiter creditur.--RESP. Tertull, II, 155; S. Cyprian., III, 766 , 818, 819 , 1043 , 1114 ; IV, 226 , 227 , 309 , 310 ; S. Ambros., XVI, 945 , 946 ; S. August., XXXIII, 781 , 782 , 785 ; S. Leo, LIV, 882 , 883 , 1049 , 1050 ; Rather., CXXXVI, 231 , 232 , 582 , 586 , 587, 656 .
 
 
-[0429] {#pl.219.0429}
+[429] {#pl.219.429}
 OBJ. Etsi concedant aliqui Petrum esse principem apostolorum, concedere tamen nolunt potestatem vel primatum ejus successoribus transiisse, quia, inquiunt, in Scripturis, non constituitur illa transmissio.--RESP. S. Leo, LIV, 144 , 146 , 147 , 154 , 155 , 1016 , 1047.
 OBJ. Primatus Ecclesiae non est praerogativa sedi apostolicae essentialiter inhaerens, quia illum non semper retinuit pontifex Romanus.--RESP. S. Leo, LIV, 367 , 368 , 458 , 459 , 505 , 506 , 561 , 562, 643 , 644, 761, 762.
 
@@ -1139,7 +1138,7 @@ SATISFACTIO.
 OBJ. Necessariae non sunt satisfactiones, quia satisfactionibus non redimuntur peccata. RESP. S. Cyprian.; III, 814 , 815 ; IV, 241 , 242 , 243 .
 
 
-[0430] {#pl.219.0430}
+[430] {#pl.219.430}
 OBJ. Non credunt quidam quod ad remissionem peccatorum non necessario requiratur satisfactio, seu restitutio ablati, quia, inquiunt, sufficit ut peragantur alia bona opera.--RESP. S. Anselmus, CLVIII, 375, 376 , 391, 393 , 394.
 
 ### SCRIPTURA.
@@ -1176,7 +1175,7 @@ OBJ. Spiritus sanctus Patre minor est quia Patrem adorasse et illum pro nobis in
 OBJ. Spiritus sanctus a Patre et a Filio simul non procedit, quia totus a l' atre et totus a Filio procedere nequit.--RESP. S. Fulgent., LXV, 417 , 418 , 419 , 574, 575 , 780 , 781 .
 
 
-[0431] {#pl.219.0431}
+[431] {#pl.219.431}
 OBJ. Spiritus sanctus nihil aliud est quam fiatus, siquidem ubique flatui comparatur.--RESP. Vigilius, LXII, 382 , 383 .
 OBJ. Spiritus sanctus apud Hebraeos feminini est sexus, ergo.--RESP. S. Agobardus, CIV, 163 , 164 .
 OBJ. Falso dicitur peccatum in Spiritum sanctum esse irremissibile, quia, juxta fidem Christianam, nullum est peccatum de quo remissionem obtinere non possimus:--RESP. S. Leo, LIV, 206 , 207 , 403 , 414 .
@@ -1215,7 +1214,7 @@ OBJ. Si aequales essent tres Trinitatis personae, eadem illis tribuerentur opera
 OBJ. Filius Dei non est in Trinitate Patri consubstantialis, quia Pater, Filio major dicitur.--RESP. Cassiodorus, LXIX, 972, 1075 .
 
 
-[0432] {#pl.219.0432}
+[432] {#pl.219.432}
 OBJ. Trinitatis personae dici nequeunt aequales quia non omnia sunt illis communia; nam quae de Patre, non eadem de Filio, et quae de Filio non eadem de Spiritu sancto.--RESP. Boetius, LXIV, 1251 , 1299, 1377, 1378 .
 OBJ. Tota Trinitas non recipitur in Eucharistia, quia docet fides solum Christum esse in sacramento sui amoris.--RESP. S. Bernard., CLXXXIV, 783 , 784 .
 
@@ -1262,7 +1261,7 @@ OBJ. Si vocatio misericordiae Dei sit tribuenda, ergo de vocatione nostra desper
 ### VOLUNTAS.
 
 
-[0433] {#pl.219.0433}
+[433] {#pl.219.433}
 VOLUNTAS.
 OBJ. Contendunt plurimi omnia sua delicta excusanda esse, quia, inquiunt, nihil fit in nobis sine Dei voluntate.--RESP. Tertull., II, 915 , 916 .
 OBJ. Nulla est voluntas humana, quia per Dei gratiam omnino adimitur.--RESP. S. Philastrius, XII, 1232 , 1233 .
@@ -1274,7 +1273,7 @@ OBJ. Voluntas Dei non est ut omnes salvi fiant, siquidem plures damnantur.--RESP
 VOTUM.
 
 
-[0434] {#pl.219.0434}
+[434] {#pl.219.434}
 OBJ. Votum Deo reddere non tenemur, quia semper conditionale est.--RESP. S. Cyprian., IV, 752, 753; S. Anselmus, CLVIII, 394, 592 , 688 .
 OBJ. Contendunt quidam votum non obligare, quia, juxta eos, in tantum censetur factum, in quantum illud implere valemus.--RESP. S. August., XXXIII; 486, 487, 1013; XXXIV, 744 ; XXXVII, 1058; XXXVIII, 799 ; XL, 468 .
 OBJ. Nunquam valet votum in tribulatione emissum, quia tunc non est liberum.--RESP. S. Fulgent., LXV, 306 , 307 .

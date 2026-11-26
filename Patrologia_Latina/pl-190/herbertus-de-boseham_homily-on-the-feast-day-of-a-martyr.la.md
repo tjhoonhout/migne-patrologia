@@ -1,17 +1,17 @@
 ---
-id: pl.190.5534
-sigla: pl.190.homily-on-the-feast-day-of-a-martyr
+id: pl.190.5534.la
+work: pl.190.5534
 title: "Homily on the Feast Day of a Martyr"
-work: "Homily on the Feast Day of a Martyr"
 creator: "Herbertus de Boseham"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1414A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5534.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Homily on the Feast Day of a Martyr
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Herbertus de Boseham  
 **Series**: PL 190  
 **Columns**: 190–1414A  
-
 [190] {#pl.190.190}
 Homilia de natalitio martyris die
 HOMILIA HERBERTI DE BOSEHAM DISCIPULI HISTORIOGRAPHI MARTYRIS DE NATALITIO MARTYRIS DIE.

@@ -1,17 +1,17 @@
 ---
-id: pl.021.2376
-sigla: pl.21.booklet-on-faith
+id: pl.021.2376.la
+work: pl.021.2376
 title: "Booklet on Faith"
-work: "Booklet on Faith"
 creator: "Uncertain author (Rufinus of Aquileia?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2376.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Booklet on Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author (Rufinus of Aquileia?)  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Libellus de fide
 LIBELLUS DE FIDE SEU DUODECIM ANATHEMATISMI SUB RUFINI NOMINE.
@@ -52,5 +51,5 @@ XII. Qui dicunt, animas prius fuisse quam natae sunt, et non cum corpore secundu
 FINIT DE FIDE, DE NOMINE RUFINI.
 
 
-[21] {#pl.21.21}
+[21] {#pl.21.21.2}
 Card. Norisius ex Vaticano, Garnerius ex Bellovacensi MS. ediderunt, atque ille quidem Rufino Aquilejensi, hic alteri Rufino Hieronymi discipulo maluit adscribere. Mabillonius ex Codice Bobiensi antiquissimo laudat, hoc lemmate, Abreviatio Fidei Catholicae exposita a S. Hieronymo, ut quidam in haeresim lapsi corrigerentur. Et qui tamen hinc velit Hieronymo tribui, desipiat. Falsus est properante oculo Norisius legens in Vatic. Jerosolymarum pro Jerosolymam. Ex hac autem lectione, quam restituimus, satis constat, haud posse hanc Rufino Aquilejensi scriptiunculam adtribui. Videsis Garnerium in Mercatore, et Fontaninum in Vita lib. II. cap. 18.

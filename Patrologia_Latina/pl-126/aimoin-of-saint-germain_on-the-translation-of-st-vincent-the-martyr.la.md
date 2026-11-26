@@ -1,17 +1,17 @@
 ---
-id: pl.126.187
-sigla: pl.126.on-the-translation-of-st-vincent-the-martyr
+id: pl.126.187.la
+work: pl.126.187
 title: "On the Translation of St. Vincent the Martyr"
-work: "On the Translation of St. Vincent the Martyr"
 creator: "Aimoin of Saint-Germain"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/187.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # On the Translation of St. Vincent the Martyr
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Aimoin of Saint-Germain  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 De translatione S. Vincentii Martyris
 HISTORIA TRANSLATIONIS SANCTI VINCENTII LEVITAE ET MARTYRIS, EX HISPANIA IN CASTRENSE GALLIAE MONASTERIUM. Duobus libris prosaicis scripta ab AIMOINO monacho S. Germani à Pratis, duobus item metricis. (Apud Mabill. Act. SS. ord. S. Bened.
@@ -156,7 +155,7 @@ Quia vero lucerna non debet abscondi, sed ut luceat super candelabrum poni, jam 
 ### CAPUT IV.
 
 
-[1020A] {#pl.126.1020a}
+[1020A] {#pl.126.1020a.2}
 CAPUT IV.
 Pene igitur per singula mansionum loca patratis miraculis, ut verbi gratia in Livia duobus claudis erectis, et in Carcasona extra urbem in ecclesia sub ipsius Levitae et Martyris veneratione Christo sacrata, daemoniacis infirmisque aliis non paucis curatis, jam laeti Castrum quo tendebatur, praecipui Patris Benedicti monasterium appropinquant. Sed qualis fuerit tanta exceptione dignus, cum crucibus ac cereis, omnibusque congruis ornatibus ille monachorum splendidus apparatus, necnon et devotissimus populi concursus, reor superfluum, si exponi contendatur, Martyris itaque corpus servandum venerandumque in ecclesia almae genitricis Dei Mariae ante ipsius coenobii portam collocaverunt, ob devotam maxime feminarum frequentiam, quibus monasterii ipsius aditus ex antiqua Patrum ejusdem loci consuetudine denegatur. Decreverunt tamen novam basilicam in ejus honorem monasterio vicinam exstruere: ad quam utriusque sexus personis devotis liber sit accessus.
 
@@ -293,7 +292,7 @@ INCIPIT LIBER PRIMUS, Habens versus XXX.
 ### CAP. I. Quod Audaldus Hispaniam aggrediens, Valentiam usque pervenerit.
 
 
-[1025] {#pl.126.1025}
+[1025] {#pl.126.1025.2}
 CAP. I. Quod Audaldus Hispaniam aggrediens, Valentiam usque pervenerit.
 Bis quadringentis, decies quinisque volutis, Quattuor inque super ciclis a praesule Christo Virgineo semperque sacro de germine nato, Audaldus fuerat tali de nomine notus In Castro monachus communi lege probatus: Atque sacer sancti gestans Aaronis honorem. Hic uno comite assumpto perpessus amara Plura; sed in dulces convertens cuncta sapores, Institit audacter quandoque Valentia civem. Quo se susciperet peregrino functus agone.
 
@@ -318,7 +317,7 @@ INCIPIT LIBER SECUNDUS, Totidem continens versus.
 ### CAP. I. Quod sanctum corpus ad Castrum perveniens, honorifice sit susceptum.
 
 
-[1025] {#pl.126.1025}
+[1025] {#pl.126.1025.3}
 CAP. I. Quod sanctum corpus ad Castrum perveniens, honorifice sit susceptum.
 Caesar in Augusta Senioris fraude relicta, Omissis necnon aliis, ob dicere longum, Ad Castrum, bellam patris cellam Benedicti, Perveniat Christi martyr levitaque sanctus. Cujus in adventu fuerint quae gaudia, nullus Ora gerens centum poterit depromere verbis. A monachis pulchra serie susceptio qualis Exstiterit, solus qui testis novit Iesus: Aptis aurifluis ornatibus undique fusis, Gemmivomo ad coelos usque irradiante virore.
 
@@ -341,5 +340,5 @@ Namque monasterii ante fores genitricis in aula, Ista sub immenso gerebantur mun
 Praestante Rege regum, et Domino dominantium Jesu Christo, bono et benigno Salvatore mundi: qui cum Deo Patre, et Spiritu sancto vivit et regnat Deus per infinita saecula saeculorum. Amen.
 
 
-[126] {#pl.126.126}
+[126] {#pl.126.126.2}
 Conversi dicebantur olim apud monachos, qui ex saeculari vita ad monasticam convertebantur in adulta aetate. Seniorem Caesaraugustanum pontificem, rectis vitae moribus praeditum S. Eulogius presbyter Cordubensis praedicat in epistola ad Wilesindum Pampilonensem episcopum.

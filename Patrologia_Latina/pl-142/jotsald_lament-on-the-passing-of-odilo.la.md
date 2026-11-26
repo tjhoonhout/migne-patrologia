@@ -1,17 +1,17 @@
 ---
-id: pl.142.6227
-sigla: pl.142.lament-on-the-passing-of-odilo
+id: pl.142.6227.la
+work: pl.142.6227
 title: "Lament on the Passing of Odilo"
-work: "Lament on the Passing of Odilo"
 creator: "Jotsald"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1046C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6227.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Lament on the Passing of Odilo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Jotsald  
 **Series**: PL 142  
 **Columns**: 142–1046C  
-
 [142] {#pl.142.142}
 Planctus de transitu Odilonis
 JOTSALDI MONACHI PLANCTUS DE TRANSITU DOMNI ODILONIS ABBATIS CLUNIACENSIS.( Biblioth. Cluniac., p. 329.)

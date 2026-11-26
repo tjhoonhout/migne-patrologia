@@ -1,17 +1,17 @@
 ---
-id: pl.171.5742
-sigla: pl.171.christian-inscriptions
+id: pl.171.5742.la
+work: pl.171.5742
 title: "Christian Inscriptions"
-work: "Christian Inscriptions"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1288B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5742.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Christian Inscriptions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171–1288B  
-
 [171] {#pl.171.171}
 Inscriptiones Christianae
 VEN. HILDEBERTI CENOMANENSIS EPISCOPI INSCRIPTIONUM CHRISTIANARUM LIBELLUSE ms. codice no 117 mod. et 164 vet. Turon. Biblioth. XII saecul. primum editus a J.-J. BOURASSÉ canonico Turon.

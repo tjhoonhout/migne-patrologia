@@ -1,17 +1,17 @@
 ---
-id: pl.118.426
-sigla: pl.118.epistle
+id: pl.118.426.la
+work: pl.118.426
 title: "Epistle"
-work: "Epistle"
 creator: "Ansgar of Hamburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 118"
+authority-type: father
+edition: "PL 118"
 columns: "118–1031C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/426.xml)"
 status: current
-anchors: "sigla.reference — {#pl.118.colN}"
+anchors: "migne-column — {#pl.118.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.118.colN}"
 **Author**: Ansgar of Hamburg  
 **Series**: PL 118  
 **Columns**: 118–1031C  
-
 [118] {#pl.118.118}
 Epistola
 ANSCHARII EPISTOLA.

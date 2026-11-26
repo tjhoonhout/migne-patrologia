@@ -1,17 +1,17 @@
 ---
-id: pl.074.2237
-sigla: pl.74.poem
+id: pl.074.2237.la
+work: pl.074.2237
 title: "Poem"
-work: "Poem"
 creator: "Uncertain author (Pope Damasus?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2237.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author (Pope Damasus?)  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Carmen
 I CARMEN DAMASO PAPAE ASCRIPTUM Hoc carmen non reperitur in Bibliothecis ante nostram editis. Datum est primum luci a diligentissimis bibliographis Miller et Aubenas cum quibusdam observationibus ad nostrum tom. XIII. Id eruerunt e Manuscripto Sangermanensis bibliothecae ubi latebat. In initiali folio legitur, manu recenti scriptum: Horum versuum auctor creditur sanctus Damasus pont. maximus, minime tamen genuitatem opusculi asserere praevalemus.

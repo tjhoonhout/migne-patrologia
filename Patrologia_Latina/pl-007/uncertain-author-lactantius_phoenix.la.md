@@ -1,25 +1,24 @@
 ---
-id: pl.007.2325
-sigla: pl.7.phoenix
+id: pl.007.2325.la
+work: pl.007.2325
 title: "Phoenix"
-work: "Phoenix"
 creator: "Uncertain author (Lactantius?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
-columns: "7–0284C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 7"
+columns: "7–284C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2325.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Phoenix
 
 **Author**: Uncertain author (Lactantius?)  
 **Series**: PL 7  
-**Columns**: 7–0284C  
-
+**Columns**: 7–284C  
 [7] {#pl.7.7}
 Phoenix
 INCERTI AUCTORIS PHOENIX LACTANTIO TRIBUTUS.
@@ -27,11 +26,11 @@ Est locus in primo felix oriente remotus, Qua patet aeterni maxima porta poli; N
 [Annotationes to columns 277-278]
 
 
-[0277C] {#pl.7.0277c}
+[277C] {#pl.7.277c}
 Incerti auctoris. Carmina haec, quae in libris impressis Lactantio tribuuntur, in nullis antiquis codicibus inveni. Ea tamen legimus in ms. Sangermanensi, etsi non antiquo Phoenicis carmina Lactantii non creduntur, saltem christiani, quamvis sint ab elegantissimo aliquo poeta scripta, quem tamen certo credo non fuisse christianum. Nam Phoenicem nominat Solis sacerdotem; et sic de nemore illo loquitur, et de Phoebo, tamquam ille revera sit deus, et habeat nemus illud charissimum, ac sibi dicatum. Carmina autem illa de resurrectione, sive de pascha, quod ad elegantiam spectat, cum illis de Phoenice comparari non possunt; et ex ipsis apparet manifeste non eumdem fuisse eorum auctorem. Haec vero inter opuscula Venantii Fortunati, poetae christiani, quae sunt in bibliotheca Vaticana, ab optimo et litterato viro Antonio Girona admonitus, inveni; de quibus postmodum aliqua annotabo. Illius tertii poematis, de Passione Domini, nullum vestigium usquam invenire potui: in quo tamen non multi errores reperiuntur, ut diligentia emendationis in eo non valde fuerit necessaria. [THOMAS]. Erasmus non inconcinna esse carmina Phoenicis judicat, sed nemo potest affirmare esse Lactantii: de iis enim non loquitur Hieronymus, ubi agit de Auctoris nostri operibus. Nicolaus Heinsius Lactantii genuinum in eo foetum agnoscit et praedicat.
 
 
-[0277D] {#pl.7.0277d}
+[277D] {#pl.7.277d}
 Phoenix. Tota haec Phoenicis historia inter fabulas annumeranda est. Noluimus tamen omittere, ne aliquid desit huic nostrae Editioni; atque haec Carmina contulimus cum ms. Sangermanensi.
 Vers 1. Primo oriente. Id est, in Arabia, ubi fabulantur Phoenicem habitare. Multi tamen apud Indos sedem statuisse Phoenicem dicunt: qua de re Ausonius et Claudianus.
 Vers. 2. Qua patet. Lege apud Ovidium initio II libri Metamorphos. Regiae solis descriptionem elegantissimam.
@@ -40,7 +39,7 @@ Vers. 4. Sed qua. In ms. Sangerm. In quo.
 Vers. 6. Nec tumulus crescit, etc. Ergo plana sunt omnia, nec fraudi datur locus. Nam juxta Virgilium AEneid. II:
 
 
-[0278C] {#pl.7.0278c}
+[278C] {#pl.7.278c}
 Est curvo anfractu valles accommoda fraudi.
 Vers. 9. Stat. Sic legunt Nicol. Heinsius et Heumannus. Alii editi legunt et.
 Vers. 10. Honore virens. Quia frondes sunt honor et pulchritudo arboris. Ms. Sangerman. et editi 1472, 1478, 1497, et alii legunt virens; editi vero vulgares legunt viret.
@@ -50,7 +49,7 @@ Vers. 15. Huc. Ita editio Aldina: verum editi 1472, 1478, 1497, et 1513 legunt h
 Ibidem. Exangues morbi. Morborum vulgare epitheton. Sic Ovid. lib. XV Metamorp.:
 
 
-[0278D] {#pl.7.0278d}
+[278D] {#pl.7.278d}
 Pallidaque exangui squallebant corpora morbo.
 Vers 18. Aut Mars, etc. Ms. Sangerman. legit
 Aut metus, aut ardens cedit amore furor,
@@ -63,13 +62,13 @@ Vers. 32, Sed vivit. De hoc vide infra Aenigma XXXI, ubi de Phoenice ait, vita m
 Vers. 33. Obsequitur Phoebo. Credidit antiquitas aves, sicut et arbores, diis esse sacratas: sic Aquila Jovi; Columba Veneri; ita et Phoebo Phoenix. [Annotationes to columns 279-280]
 
 
-[0279B] {#pl.7.0279b}
+[279B] {#pl.7.279b}
 Vers. 40. Despicit. Quia quodammodo aliae arbores huic sunt inferiores.
 Vers. 44. Aura levis. Sic Ovidius:
 Et levis impulsos retro dabat aura capillos.
 
 
-[0279C] {#pl.7.0279c}
+[279C] {#pl.7.279c}
 Vers. 46. Movere. Sic ms. Sangerman. Editi habent ciere. Variant tamen libri. Heinsius opinatur legendum esse fovere.
 Vers. 47. Quam nec Aedoniae. Locus corruptus. Ms. Sangerman. habet Idoneae: editi legunt Julaeae. At juxta Gallaeum, Frideric., Gronovius et Heinsius emendaverunt Aedoniae.
 Vers. 48. Cyrrhaeis. Id est, Castaliis modis musicis. vel Musarum et Apollinis; Cyrrhae siquidem oppidum est ad radicem montis Parnassi.
@@ -78,7 +77,7 @@ Vers. 51. Postquam Phoebus equos, etc. Hoc est, postquam sol supra horizontem as
 Vers. 53. Illa ter alarum., etc., usque ad Antistes nemorum. Ms. Sangerman. sic legit quatuor ista carmina:
 
 
-[0279D] {#pl.7.0279d}
+[279D] {#pl.7.279d}
 Illa ter alarum repetito verbere plaudit, Igniferumque caput ter venerata, silet. Atque eadem celeres etiam discriminat horas Non errabilibus nocte dieque sonis.
 Sed minus bene, ut puto. Celeres horas; horas enim solis comites facit Ovidius.
 Vers. 59. Jam mille peregerit annos. Sic etiam Claudianus ad mille annos vitam Phoenicis producit; Plinius vero tantum ad 660, quamvis id fabulosum putet: alii etiam breviorem statuunt terminum.
@@ -87,11 +86,11 @@ Vers. 66. Venus. Sic Heumann. legit. Ea culta erat in Syrophoenice. In editis es
 Vers. 69. Sublimem Palmam. Quam arborem inter eas quas fert Syria, Plinius numerat, scilicet lib. XIII, cap. 4.
 
 
-[0280B] {#pl.7.0280b}
+[280B] {#pl.7.280b}
 Vers. 71. Et qua nulla nocens animans, etc. Sic habet ms. Sangerman. Editi vulgares legunt:
 
 
-[0280C] {#pl.7.0280c}
+[280C] {#pl.7.280c}
 Quam nec dente nocens animal perrumpere possit.
 Heuman. vero,
 In quam nulla nocens animans perrumpere possit,
@@ -104,7 +103,7 @@ Vers. 77. Sepulcrum. De sepulcro quod sibi Phoenix condit, vide Claudianum in Ep
 Arentes tepidis de collibus eligit herbas, Et cumulum texens pretiosa fronde Sabaeum, Componit, bustumque sibi partumque futurum.
 
 
-[0280D] {#pl.7.0280d}
+[280D] {#pl.7.280d}
 Vers. 80. Opulentus Arabs. Sic de Arabibus Horatius:
 Otia divitiis Arabum liberrima cantat.
 Id tamen intellige de Arabia felici.
@@ -116,7 +115,7 @@ Cinnamum hic avisque procul spirantis amomi.
 Vers. 85. Casiae mitis. Casia veterum non eadem est ac recentiorum. [Annotationes to columns 281-282]
 
 
-[0281C] {#pl.7.0281c}
+[281C] {#pl.7.281c}
 Vers. 88. Et sociat myrrhae. Ms. Sangerm.:
 Et sociam myrrhae vim Banachea tuam.
 alii:
@@ -131,7 +130,7 @@ Vers. 97. Aethereoque. Sic ms. Sangerm.; editi vero habent Aerioque.
 Vers. 99. Quos. Ita ms. Sangerman.; editi Hos.
 
 
-[0281D] {#pl.7.0281d}
+[281D] {#pl.7.281d}
 Vers. 100. Conflat. In ms. Sangerman., constat.
 Vers. 102. Vermi. Sic ms. Sangerm.; editi Vermis. De Vermi loquitur Plinius, non vero Claudianus.
 Vers. 103. Crevit. Forte crescit.
@@ -141,7 +140,7 @@ Quaeque solent canis frondes intexere filis Agrestes tineae, res observata colon
 Ac sane non dubito quin pro illo nomine, pennae, legendum sit, tineae, sed in priori versu, illa: filo ad saxa tenentur, videntur mihi non satis cum re ipsa convenire, cum fila illa potius ad frondes, vel ad ramos ducantur, quam ad saxa; propterea puto potius legendum taxa, quam saxa. Haec ait [THOMASIUS].
 
 
-[0282C] {#pl.7.0282c}
+[282C] {#pl.7.282c}
 Vers. 109. Non illi cibus. De cibo Phoenicis vide Claudianum in Epigram. de Phoenice, versu 13, etc.
 Vers 111. Ambrosios. Apud poetas Ambrosia cibus, nectar potus deorum est: sic Martialis:
 Jupiter Ambrosia satur est, et nectare vivit.
@@ -150,7 +149,7 @@ Vers 113. Alitur mediis. Sic ms.Sangerman. et editi 1472 et 1478. Vulgati legunt
 Vers. 114. Perferat. Ita codex Sangermanensis et alii. In editis vero proferat, sed minus bene.
 
 
-[0282D] {#pl.7.0282d}
+[282D] {#pl.7.282d}
 Vers. 116. Patrias domos. Sic ms. Sangerman., alii primas domos.
 Vers. 117. Ante tamen, etc. Hac de re vide Claudianum in Epigram. de Phoenice, vers. 72, qui concordat cum iis quae hic dicuntur.
 Vers 125. Sub cortice laevi, Mitia quem croceum. Ita Heumannus ex emendatione Nicol. Heins. Editi vero habent qualis sub sydere coeli.
@@ -161,7 +160,7 @@ Cum pendens vestit sole rubente polus.
 Vers. 129. Fulgent. Ms., Fulget. [Variorum Notae to columns 283-284]
 
 
-[0283B] {#pl.7.0283b}
+[283B] {#pl.7.283b}
 Vers 136. Et puro cornu. etc. Rostrum cornu quidem esse dicit, sed ita lucidum, ut gemma esse videatur.
 Vers. 137. Ingentes oculos credas, etc. Sic lege ex ms. Vossiano.
 Vers 139. Corona Phoebei verticis. Id est, radii Solares.
@@ -169,7 +168,7 @@ Vers. 142. Roseus. Ms. Sangerm., Roseo.
 Vers. 144. Phasidis avem. Id est, Phasianam, a Phaside fluvio Colchidis nominatam, ad nos per Argonautas advectam. Martialis Epigram. lib. XIII, 72.
 
 
-[0283C] {#pl.7.0283c}
+[283C] {#pl.7.283c}
 Vers. 145. Magniciem. Quae sit haec a vis ignoratur, vel forte pro magnitudinem.
 Vers. 151. Huc venit. Ita Sangerm ms.; editi vero, convenit.
 Vers. 153. Exsculpunt. Sic ms. Sangerm. et alii; editi vero legunt, Inscalpunt.
@@ -180,14 +179,14 @@ Vers. 158. Munere laeta pio. Id est, pietatis et reverentiae officio erga tantae
 Vers. 160. Mox redit ista suis: conditur ille locis. Sic legimus in ms. Sangerman. alioque veteri a Gallaeo memorato; in editis legitur,
 
 
-[0284B] {#pl.7.0284b}
+[284B] {#pl.7.284b}
 Mox redit illa; suis conditur inde locis,
 nec male.
 Vers. 161. At fortunatae sortis filique volucrem. Haec est emendatio Heinsii, referentis filum ad Pareas,
 Quae dispensant mortalia fila sorores: verum ms. Sangerman. legit.
 
 
-[0284C] {#pl.7.0284c}
+[284C] {#pl.7.284c}
 At fortunatae sortis, felixque volucrum.
 Gallaeus putat legendum esse:
 O fortunatae sortis, fatique volucrem;

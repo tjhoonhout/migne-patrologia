@@ -1,17 +1,17 @@
 ---
-id: pl.149.7723
-sigla: pl.149.historical-notice-on-samuel-of-morocco
+id: pl.149.7723.la
+work: pl.149.7723
 title: "Historical notice on Samuel of Morocco"
-work: "Historical notice on Samuel of Morocco"
 creator: "Antonio Possevino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7723.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Historical notice on Samuel of Morocco
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Antonio Possevino  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Notitia historica
 NOTITIA HISTORICA IN SAMUELEM MAROCHIANUM(POSSEVINUS, Apparatus sacer, II, 190.)

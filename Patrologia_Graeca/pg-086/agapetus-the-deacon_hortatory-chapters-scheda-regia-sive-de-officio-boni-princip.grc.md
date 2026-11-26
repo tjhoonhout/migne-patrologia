@@ -1,17 +1,17 @@
 ---
-id: pg.086.2956
-sigla: pg.86.hortatory-chapters-scheda-regia-sive-de-officio-boni-princip
+id: pg.086.2956.grc
+work: pg.086.2956
 title: "Hortatory Chapters (Scheda Regia sive De officio boni principis)"
-work: "Hortatory Chapters (Scheda Regia sive De officio boni principis)"
 creator: "Agapetus the Deacon"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "1153–1161"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2956.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Hortatory Chapters (Scheda Regia sive De officio boni principis)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: Agapetus the Deacon  
 **Series**: PG 86  
 **Columns**: 1153–1161  
-
 [1153] {#pg.86.1153}
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.171.6725
-sigla: pl.171.sermon-on-the-life-of-st-florentius
+id: pl.171.6725.la
+work: pl.171.6725
 title: "Sermon on the life of St. Florentius"
-work: "Sermon on the life of St. Florentius"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6725.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Sermon on the life of St. Florentius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Sermo in vitam S. Florentii
 SERMO IN VITAM S. FLORENTII
@@ -158,5 +157,5 @@ PARS. III. Sancti imitatio remedium adversus omnia peccata.
 31. Et nos ergo, fratres, si claritatis illius volumus fore participes, quis autem insanus hoc nolit? abjiciamus opera tenebrarum, si pacem et quietem aeternam diligimus, aerumnosis et turbulentis saeculi curis renuntiemus. Multi enim, quod deterius est, quanto a negotiis vacant in corpore, tanto molestius negotiantur in mente, et quod bonis studiis insumere debebant otium, frustra consumunt in desideriis negotiorum. Projiciamus quaecunque tumultum movent animo, quae tranquillitatem menti excutiunt, quae distractum cor in multa laniant, quae si aliter expelli nequirent, ut ait Seneca, cor ipsum revellendum erat cum eis. Quod exteriori habitu pollicemur, in interiori homine teneamus. Nam religioso vultu vel habitu animum irreligiosum velare, hoc est ovem exterius, intrinsecus lupum gestare; quod quidem multo est deterius, quam si lupum praetenderes, ovem interius occultares. Mundemus conscientiam ab operibus mortuis, quadremus nos virtutibus supra dictis. Nullus enim lapis, nisi vivus et quadratus, sanctae illius civitatis ingredietur aedificium, quae et ipsa in quadro posita est, cujus longitudo et latitudo et altitudo aequalia sunt, quod nihil est aliud quam esse solidum et quadratum. Consolidemus itaque et conquadremus huic beatissimo Patri nostro, cujus annuam solemnitatem recolimus, ut et ipsi tanquam lapides vivi, lapides quadrati, coaedificari mereamur in coeleste habitaculum Dei in Spiritu sancto. Amen.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Lauriacum ( Lorh ) urbs olim Norici, nunc vicus Austriae superioris haud procul ab Aniso flumine. Haec scilicet Marbodus vir doctrinae ac pietatis fama celebris pronuntiavit juxta fidem Vitae saeculo IX ab anonymo conscriptae, quam vel aliam certe ei simillimam habuisse ipsum, suadent Gesta S. Florentii, quae sermoni suo inseruit.

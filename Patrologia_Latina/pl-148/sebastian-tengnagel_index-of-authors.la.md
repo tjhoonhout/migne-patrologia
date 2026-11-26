@@ -1,17 +1,17 @@
 ---
-id: pl.148.8487
-sigla: pl.148.index-of-authors
+id: pl.148.8487.la
+work: pl.148.8487
 title: "Index of Authors"
-work: "Index of Authors"
 creator: "Sebastian Tengnagel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8487.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Index of Authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Sebastian Tengnagel  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Index auctorum
 INDEX AUCTORUM.

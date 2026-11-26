@@ -1,17 +1,17 @@
 ---
-id: pl.180.4653
-sigla: pl.180.notice-on-henry-of-saltrey
+id: pl.180.4653.la
+work: pl.180.4653
 title: "Notice on Henry of Saltrey"
-work: "Notice on Henry of Saltrey"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4653.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Notice on Henry of Saltrey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 180  
 **Columns**: 180  
-
 [180] {#pl.180.180}
 Notitia
 NOTITIA(FABRIC. Biblioth. med. et inf. Lat., t. III, p. 227)

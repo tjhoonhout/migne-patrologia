@@ -1,17 +1,17 @@
 ---
-id: pl.116.4734
-sigla: pl.116.historical-notice-on-ermanric-of-reichenau
+id: pl.116.4734.la
+work: pl.116.4734
 title: "Historical notice on Ermanric of Reichenau"
-work: "Historical notice on Ermanric of Reichenau"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 116"
+authority-type: father
+edition: "PL 116"
 columns: "116"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4734.xml)"
 status: current
-anchors: "sigla.reference — {#pl.116.colN}"
+anchors: "migne-column — {#pl.116.colN}"
 ---
 
 # Historical notice on Ermanric of Reichenau
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.116.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 116  
 **Columns**: 116  
-
 [116] {#pl.116.116}
 Notitia historica
 NOTITIA HISTORICA IN ERMANRICUM.(Fabr., Biblioth. med. et inf. Lat.)

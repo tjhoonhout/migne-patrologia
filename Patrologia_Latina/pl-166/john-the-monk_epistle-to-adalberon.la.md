@@ -1,17 +1,17 @@
 ---
-id: pl.166.6207
-sigla: pl.166.epistle-to-adalberon
+id: pl.166.6207.la
+work: pl.166.6207
 title: "Epistle to Adalberon"
-work: "Epistle to Adalberon"
 creator: "John the Monk"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6207.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Epistle to Adalberon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: John the Monk  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Epistola ad Adalberonem
 JOANNIS MONACHI EPISTOLA AD ADALBERONEM TREVIRENSEM ARCHIEPISCOPUM De tribus missis in Nativitate Domini celebrandis, deque festis infra ipsius octavam recolendis (D. MARTENE, Ampl. Collect., I, 712, ex ms. Epternacensi)
@@ -50,5 +49,5 @@ Quia igitur sancta Dei Ecclesia, sicut jam in Adam portaverat imaginem terreni, 
 His finitis, rationem Dominicae diei, quae infra dies Dominici Natalis occurrit, breviter in calce scripti attingamus, ut de missali officio hujus festi nihil praetermittamus. Haec missa incerto die occurrit et agitur, et significat fidem Synagogae in fine, incertum est quando, in Christum crediturae, ut cum reliquo corpore Ecclesiae et futura assumptio Synagogae jam celebratur in Christi natale. Introitus Dum medium silentium, vox est ipsius Synagogae testantis quod caecata sit infidelitate quando Christus natus est. Graduale Speciosus forma et Eructavit vox Patris est, quasi ipsis Judaeis testantis quod Christus Deus et Filius ejus est, quod illi modo non credunt Evangelium et communio sumpta de Evangelio dum puerum Jesum narrant de Aegypto relatum. Judaeam innuunt fidem Christi in fine mundi ab ipsis gentibus fore ad Judaeos reversuram exstincta infidelitate eorum.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Trevirenses archiepiscopi Adalberonis nomine exstitere duo; unus, qui anno 1005 sedem Trevirensem invasit, alter anno 1132 ex primicerio Metensi assumptus, vir pius, Himerodensis monasterii fundator, ad quem potius quam ad primum scriptam fuisse epistolam hanc existimamus. In pervetusto Kalendario Epternacensi, ante annos mille exarato, consignatur VIII Kal. Julii Receptio S. Joannis apostoli ad Ephesum. Similiter in veteri Martyrologio sancti Hieronymi Spicilegii tomo IV, VIII Kal. Julii, In Epheso S. Joannis apostoli et evangelistae. Et in veteri Gellonensi: Festum dormitionis S. Joannis apostoli.

@@ -1,17 +1,17 @@
 ---
-id: pl.204.4809
-sigla: pl.204.literary-notice-on-henry-of-marcy
+id: pl.204.4809.la
+work: pl.204.4809
 title: "Literary notice on Henry of Marcy"
-work: "Literary notice on Henry of Marcy"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4809.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Literary notice on Henry of Marcy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia litteraria
 NOTITIA LITTERARIA(FABRIC., Bibliotheca med. et infim. Latinit., tom. III, pag. 211.)

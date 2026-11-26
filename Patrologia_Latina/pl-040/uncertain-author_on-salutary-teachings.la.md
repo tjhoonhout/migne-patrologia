@@ -1,17 +1,17 @@
 ---
-id: pl.040.1027
-sigla: pl.40.on-salutary-teachings
+id: pl.040.1027.la
+work: pl.040.1027
 title: "On Salutary Teachings"
-work: "On Salutary Teachings"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1027.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Salutary Teachings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De salutaribus documentis
 LIBER EXHORTATIONIS, VULGO DE SALUTARIBUS DOCUMENTIS Ad quemdam comitem.
@@ -379,5 +378,5 @@ Non sit in me, obsecro, Domine, concupiscentia libidinis; sed amor inhabitet pul
 Editio Erasmi in superiore libro minus dissentit a Mss., neque hic indicantur a nobis editiones aliae quam quae ex Lovaniensium recognitione prodierunt.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Sic Mss. At editi, quae perfectissima atque plenissima sit justitia. Justitia namque est Deum, etc. Ms. Germ., studeo. Vid. lib. de Spiritu et Anima, cap. 35. Mss. nonnulli, quae praecepit habeantur. Soli editi addunt: Noli putare quod is qui hominibus aliquando displicet, Deo per omnia displiceat. Editi, mediocris ad delinquentes, ad Dei infirmos misericors. Editi, caute. Sic Alcuin. epist. 113, ad Paulin., post Hieron. epist. 41. Mss. non habent, fontemque. Mss., nobis. Ms. Colb., scit. Ex Jul. Pomerio apud Prosperum, lib. 2 de Contemplat. Vita, cap. 16. Ex eodem libro, cap. 13. Editi, peccati. Refertur, peccatum, ad verbum, est, non ad, perducens. Mss., in ea. Ex Pomerii lib. 2 de Contemplat. Vita, capp. 21, 16. This note appears at the foot of column 1052, but the callout number has not been printed in the text. 18 Ex ejusdem lib. 3, cap. 1. Ex Pomerii lib. 2 de Contemplat. Vita, cap. 20, 21. Addunt editi, ut multi nostris temporibus faciunt. Mss. meliores, pallia. In Mss. desideratur, facit. Ms. Colb., mortalis. Editi addunt, cum subjectis et fratribus. Mss., et quidquid vult. Ex lib. 3 Pomerii de Contemplat Vita, capp. 3, 2, 4. Ms. Corb., nasceremur. Verba uncis hic inclusa glossema sunt quod abest a Mss. Editi addunt, et non solum justis, sed et peccatoribus condole. Mss., pectoribus nostris. Editi hic addunt: Illum autem qui conqueritur audi, si non detrahit; quia non omnis querimonia detractio est. Locus a glossemate purgatus. Editi, non duplici corde, sed vero. Hoc est, de rebus inique partis. Editi, adulando praelatis; detrahendo et invidendo aequalibus, humilesque contemnendo, vult, etc. Sic potiores Mss.; habent tamen, mors, pro mox. At Germ., per vinum suscipit inimicum qui intra eummorans impellit, etc. Mss. potiores, vel laici habitus persona. Germ., quod habes in habitu laici personam. Corbeiensis, vel laici personam habitus, vel clerici accipere. Mss. plerique, si caetera membra suae juncturae non congauderent. Nonnulli, si caetera membra suae juncturae non congaudent, crescere debent, etc. Ms. Colb. a secunda manu, jugulare. In Mss. deest, tribulationibus. Id est, fragilis et misera. Ita Mss. Forte, vivorum. Mss., eas. Seneca, epist. 3. Hic addunt editi, et maxime semper mala de inimico: cujus alioquin si ad hos dura sunt verba, tamen forsitan christianum se recordatur et se reum coram Deo plorat. Susurri autem verba semper mala de inimico, sed si tu bona loqueris, continuo illum confundis: nunquam enim concordiam faciunt, sed discordiam; ligna in ignem mittunt. Mss., tres in hoc mundo non sunt meliores quam anima, etc. Et mox, his tribus non sunt meliores. Ita serm. 105, Append. tomi 5, nn. 4, 5. Editi hic addunt, Sed proh dolor! nos aliquando rigorem simulantes, materiam in flammam mittimus, et cum ignis incensus fuerit, fugimus. Vid. serm. 105, Append. tomi 5, n. 5. In uno Ms. et serm. 105, Append. t. 5, quia. Editi hic addunt: miseri, de inimicorum nostrorum ruina gaudemus, subsannamus; et si non cadit, cadere éum in ultionem nostri optamus: sed oremus Deum. Ex serm. citato, n. 5. Mss., quod. Isthaec ad imitationem Regulae Benedictinae cap 46, expressa sunt. Editi, dominum meum amicum et defensorem habeo, nemo mihi obstat, interim faciam quod possum. Editi hic addunt, opprimam quem volo, astem cui volo. Editi rursum hic addunt, eloquentia mea omnes praecellit; quem vereor? Editi, nec fratri parcimus, dicentes: Faciam vindictam in fratrem vel patrem meum, faciam, etc. Mss., quod. Mss. potiores, sacramenta incurrant. Editi hic addunt, enim omnes qui in hoc saeculo felices sunt, felices erunt et in futuro; nec omnes infelices in hoc saeculo infelices erunt in futuro. Nec propter. Supple, quam. Verba hic uncis inclusa, glossema sunt quo carent Mss. Mss., in nobis. Verba haec, nec Saül . . . . . confitentem, non exstant in Mss. Mss., quem acceptum: et mox, totusque fractus. Mss., lupus ut diabolus rugit. Mss., radicibus. Apud Er. Lugd. Ven. et Lov., verissima veritas. [M.] Sic Ms. Colb. Alias, radix. Morel legendum censet, in circo. Vid. Element. Critic., pag. 315. [M.] Editi, quia enim idcirco omnia faciebat. Ita Mss. Vulgata autem, avertimus. At editi, advertimus. Sic Ms. Colb. Alii, in perditione, in confusione. At editi, in perditionem, in confusionem, in dissimulationem. Mss., Quis. Ita Mss. potiores. At duo cum editis, tenere. Mss., inter se. Ita Mss. Forte legendum, super fluxa et inhonesta, vel, ut in Ms. Theodericensi a secunda manu, ad superflua et inhonesta. Ms. Colb., alacra. Hic addunt editi, et ne ab aliquo decipiar, nec aliquem decipiam. Ms. Colbertinus, dignam. Hic additur in editis, subditos non opprimere, me prae omnibus peccatorem inspicere. Editi addunt, principibus et potestatibus christianis in nullo resistere, sed in omnibus obtemperare. Rursum hic editi, paternum effectum monstrare. Tum etiam isthic, amicum velut animam meam diligere, proximum sicut memetipsum amare. Editi et Ms. Vict., revixi perdita, et surrexi a mortuis, quoniam segregasti me a peccatis. Ita Mss. At editi, vererer.

@@ -1,29 +1,28 @@
 ---
-id: pl.053.8373
-sigla: pl.53.preface-to-the-praedestinatus
+id: pl.053.8373.la
+work: pl.053.8373
 title: "Preface to the Praedestinatus"
-work: "Preface to the Praedestinatus"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
-columns: "53–0583B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 53"
+columns: "53–583B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8373.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Preface to the Praedestinatus
 
 **Author**: Jacques Sirmond  
 **Series**: PL 53  
-**Columns**: 53–0583B  
-
+**Columns**: 53–583B  
 [53] {#pl.53.53}
 Praefatio in Praedestinatum
 SIRMONDI PRAEFATIO IN PRAEDESTINATUM.
 
 
-[0583B] {#pl.53.0583b}
+[583B] {#pl.53.583b}
 Quotiescunque ad te, o amator Dei, verba doctorum attingunt, illico sunt Domini praecepta memoranda, quibus jubere dignatur ut attendamus ab his qui veniunt ad nos in vestitu ovium, ne sub hoc tegmine luporum rabies occultata ovilem simplicitatem invadat. Utinam mihi verbis ista dixisse sufficeret, et non, quod est cum suspirio memorandum, manifestum sit miscuisse belluas gregi Dominico: qui tanta subtilitate clandestino hiatu sese catholicis immerserunt, ut ipsi magis cives sanctorum et domestici fidei aestimentur, qui inimici Ecclesiae et hostes dolosissimi comprobantur! Dicentes jam homines ita praedestinatos ad mortem per Dei praescientiam, ut illis nec passio Christi, nec baptismatis redemptio, nec fides, nec spes possit, nec charitas subvenire. Orent, et jejuniis ac eleemosynis occupentur; nulla, inquiunt, poterunt ratione liberari, quia non sunt praedestinati ad vitam. Econtra, hi quos praedestinatio praescia futurorum dispunxit, negligant, contemnant, et justitiam fugiant. Sic isti etiam nolentes trahuntur ad vitam, sicut illi volentes ad vitam pertingere expelluntur in mortem. Sic istis non petentibus datur, sicut illis petentibus denegatur. Et isti quidem non quaerentes invenient, illi autem quaerentes invenire non possunt. Istis pietatis janua non pulsantibus reseratur; illis autem nulla ratione poterit, etiam pulsantibus, etiam clamantibus aperiri. Quis hanc fidem habens sacerdotum benedictionibus caput inclinare desideret, et eorum sibi precibus et sacrificiis credat posse succurri? Si enim haec nec prodesse volentibus, nec obesse nolentibus incipiant credi, cessabunt omnia Dei sacerdotum studia, et universa monitorum adminicula vana videbuntur esse figmenta: atque ita unusquisque suis erit vitiis occupatus, ut criminum suorum delectationem Dei praedestinationem existimet, et ad bonum a malo transitum, nec per sacerdotum Dei, nec per conversionem suam, nec per legem Dominicam se posse invenire confidat. Silerem, fateor, et nequaquam stylo percurrente ista detegerem, si toties ut tacerent admoniti, saltem mediocriter contentionis suae impetum temperassent; non etiam audacter sub Augustini nomine libros ederent, et scriptorum suorum jaculis membra immaculatae matris nostrae Ecclesiae vulnerarent. Quis filius matrem suam caedi non doleat? quis genitricem suam vulnerari non plangat? An tacebimus illa laborante? Sed silentium nostrum reatus docebitur, et taciturnitas videbitur esse consensus. Quam enim tu patientiam taciturnitatis putas, hanc alius conscientiam perversitatis existimat: praesertim si et ipse taceas, et eum qui loqui voluerit pro defensione matris communis forsitan silere compellas. Cum tempus tacendi et tempus loquendi in id sapientia divina instituerit, ut et modestia in silentio, et ratio esset in verbo, ne ultra honestatis terminum unusquisque linguam vel promeret vel teneret, essetque loquacitas importuna, aut taciturnitas obstinata, cum utrumque veniret in vitium, loqui velle cum non debeas, et nolle cum debeas; istud igitur in alterutrum custodisse habita ratione perdoceo, cum contra librum matri Ecclesiae tendentem insidias divini oris arma corripio, et, ut Goliae, ex suo sibimet gladio, confidens in Domino, ejus cervicem abscido. Qui tristis fuerit, suo quasi mus prodetur judicio, cum sui murmure Philistaeum se esse detexerit: mecum autem gratulabitur omnis qui allophylus non est. Igitur cum sollicite celatur, et occulte legitur, et caute conscribitur, tandem aliquando, non tam editus quam deprehensus, ad manus nostras pervenit liber, qui Augustinum mentitur in titulo, cum se haereticum ostendat in textu. Quis enim nesciat Augustinum orthodoxum semper fuisse doctorem, et tam scribendo quam disputando omnibus haereticis obviasse? Volentes ergo inimicum fidei nostrae inter fratres dogma inducere, catholicum supraliminare libri sui titulum posuerunt. Qui liber, velut sepulcrum fetens, a foris quidem Augustini nomine dealbatur, intus vero scaturit vermibus mortuorum. Hunc librum aliquando sibi oblatum beatissimae memoriae summus pontifex Coelestinus ita exsecrationi habuit, ut eum perpetuo juberet damnari silentio. Eo magis haereticorum animus inflammatus, clanculo eum per diversas domos tradidit lectitandum: quique quanto legi publice vetabatur, tanto ab eis asserebatur insuperabili aequitate conscriptus. Sicque perfidum iniere consilium, ut in modum symboli non discutiendus traderetur aliquibus, sed credendus. Ita contra hunc suscepimus, ut adversum singula blasphemiorum ejus dicta, tam rationabili veritate quam legali auctoritate pugnemus. Quem librum non discerpentes, sed integrum eum ab initio usque ad finem praescribentes, nonagesimae haereseos projecimus silvae, arborem eum nequissimam detegentes, ad cujus radicem securis est posita, ad hoc ut excidatur et in ignem mittatur. Ubicunque autem ejusdem libri sunt dicta, lineis a tergo versuum jacentibus deteguntur. Quae licet pro ipsa sui perversitate ultro se legentibus prodant, tamen egimus ut veritas a mendacio non solum verbis rationabilibus, sed etiam alogiis increpantibus discernatur. Sane Graecorum nos legis catholicorum scripta contra haereticorum sectas dimicantia idcirco memoramus, et omnes haereses singillatim per ordinem, licet strictim, perscribimus, ut sciant novae hujus haeresis inventores omnium nos haereticorum definitionibus adversari, et nullius eorum contra se uti consensu. Cesset omnis tergiversatio, et calliditas oblatrantium in modum canis vomitus suos ipsa iterum sorbeat. Omnes a Simone coeptas haereses detegimus, arguimus, condemnamus, et tam ratione quam auctoritate superatas ostendimus. In detectione igitur falsitatis et in defensione veritatis catholicorum sumus secuti vestigia; et id gessimus, ut in primo libro veterata haereseos superstitio perpatescat; in secundo vero novae adinventionis venena non lateant; tertius vero liber haereseos devictae tumulum fideique tropaeum cunctis Ecclesiis tradat. Clemens itaque Romanus episcopus, Petri discipulus, Christi dignissimus martyr, Simonis haeresim a Petro apostolo cum ipso Simone superatam edocuit. Hunc secuti sunt sancti quique orthodoxi viri; et suo quisque tempore uniuscujusque haeresis ortum et certamen et exitum, per plurimos libros, et multa millia versuum conscripserunt: quae nos epitomantes, juvante Domino, hoc uno libello conclusimus. Orabunt pro nobis sancta studia, quae ad requiem curarum suarum per hunc nostrum laborem attingunt.

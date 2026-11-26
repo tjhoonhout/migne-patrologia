@@ -1,17 +1,17 @@
 ---
-id: pl.051.8341
-sigla: pl.51.admonition-on-prospers-responses-for-augustine-to-the-chapte
+id: pl.051.8341.la
+work: pl.051.8341
 title: "Admonition on Prosper's Responses for Augustine to the Chapters of the Gauls"
-work: "Admonition on Prosper's Responses for Augustine to the Chapters of the Gauls"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8341.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on Prosper's Responses for Augustine to the Chapters of the Gauls
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN PROSPERI PRO AUGUSTINO RESPONSIONES AD CAPITULA GALLORUM.

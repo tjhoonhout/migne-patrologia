@@ -1,17 +1,17 @@
 ---
-id: pl.077.798
-sigla: pl.77.argument
+id: pl.077.798.la
+work: pl.077.798
 title: "Argument"
-work: "Argument"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/798.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Argument
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: Uncertain author  
 **Series**: PL 77  
 **Columns**: 77  
-
 [77] {#pl.77.77}
 Argumentum
 ARGUMENTUM IN QUATUOR LIBROS DIALOGORUM SANCTI GREGORII MAGNI.Ex editione Romana anni 1591.

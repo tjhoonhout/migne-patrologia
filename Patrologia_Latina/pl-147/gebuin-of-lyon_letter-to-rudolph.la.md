@@ -1,17 +1,17 @@
 ---
-id: pl.147.5084
-sigla: pl.147.letter-to-rudolph
+id: pl.147.5084.la
+work: pl.147.5084
 title: "Letter to Rudolph"
-work: "Letter to Rudolph"
 creator: "Gebuin of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147–1209B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5084.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Letter to Rudolph
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Gebuin of Lyon  
 **Series**: PL 147  
 **Columns**: 147–1209B  
-
 [147] {#pl.147.147}
 Epistola ad Rodulphum
 GEBUINI LUGDUNENSIS ARCHIEPISCOPI EPISTOLA AD RODULPHUM TURONENSEM.( Bibliotheca Patrum Lugdun., tom. XVI, pag. 768.)

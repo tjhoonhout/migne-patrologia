@@ -1,17 +1,17 @@
 ---
-id: pl.156.5918
-sigla: pl.156.against-the-heretics-of-his-time
+id: pl.156.5918.la
+work: pl.156.5918
 title: "Against the Heretics of His Time"
-work: "Against the Heretics of His Time"
 creator: "Hugh of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5918.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Against the Heretics of His Time
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Hugh of Rouen  
 **Series**: PL 156  
 **Columns**: 156  
-
 [156] {#pl.156.156}
 Contra haereticos sui temporis
 HUGONIS ARCHIEPISCOPI ROTHOMAGENSIS LIBRI TRES CONTRA HAERETICOS SUI TEMPORIS.

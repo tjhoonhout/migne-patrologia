@@ -1,17 +1,17 @@
 ---
-id: pl.096.415
-sigla: pl.96.donations
+id: pl.096.415.la
+work: pl.096.415
 title: "Donations"
-work: "Donations"
 creator: "Angelram of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/415.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Donations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Angelram of Metz  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Donationes
 ANGELRAMNI DONATIONES QUAEDAM.
@@ -54,5 +53,5 @@ III. Angelramnus praedia quaedam sita in Alsatia donat coenobio sancti Avoldi (a
 Ego Engilramus in Dei nomine pontifex Metensis indignus, omnibus ecclesiis nobis commissis providere debemus sollicite, et fratribus ibidem Deo degentibus pacem facere, et a pravis hominibus defensare, resque eorum custodire, ut securius Deo valeant servire. Ideoque coenobii beati Naboris quotidianis calamitatibus et miseriis pie atque misericorditer condolentes atque compatientes, quas sub advocati et ministri comitis Wolmeri nostri advocati, tam in exactionibus, quam in rapinis quas nocte et die indesinenter inferunt et faciunt hominibus ejusdem ecclesiae, eosque opprimentes et affligentes quotidie, ita ut non possent clamores eorum sustinere; his omnibus coenobium illud ad tantam devenit inopiam atque miseriam, quod vix possent reperire fratres qui Deo ibi et sancto Nabori vellent servire, quia non habebant unde ibi vivere: tandem recepto consilio, eundem comitem convocavimus, et per nostram justitiam eum tamen constrinximus, quod et ipse ab hac injuria cessavit, subadvocatos et ministros corripuit. Pro hac igitur correctione et emendatione praedicti coenobii Wasco abbas, et sui fratres, nostro et omnium consilio, et ejusdem comitis, ut firma et rata esset, et ut deinceps eos comes, nec eorum successores inde inquietarent, quasdam villas quae erant ad praebendam corum, comiti in perpetuum tradiderunt, ut amodo ipse comes nec subadvocati vel ministri ullam tamen vel exactionem vel inquietationem eidem ecclesiae vel rusticis ejus inferrent seu facerent; si vero rustici eorum rebelles contra eos existerent, vel ad justitiam venire recusarent, praedictus comes per abbatem vel per fratres commonitus, illuc veniret, et abbas in nocte solvendo eum cum suis, procuraret in nocte et in die subsequenti de rusticis justitiam facere, et de justitiis abbati duas partes, tertiam comes haberet, et his contentus esset, caetera vero ecclesiae beneficia et annalia servitia abbas et fratres in perpetuum possiderent, et sine aliqua inquietatione libere et pacifice haberent. Nomina villarum Walo, quae est juxta Morspec castrum in Elisacia, juxta Humburo; Ropac villam apud Jugeswile, quatuor mansos juxta Salrab, Cundici cum ecclesia villam juxta Bozonisvillam. Itemque Ostingam villam et novem mansos apud Altor, juxta Tannae-villam, et unum mansum apud Hinkingam-villam. Haec omnia sicut in praesenti scripta esse videntur, ita authoritate beatorum Apostolorum Petri et Pauli, et omnium Sanctorum et Sanctarum, et nostra confirmamus atque roboramus, ut nullus comes vel advocatus, sive aliqua persona, vel homo, hanc chartam audeat violare, infringere atque mutare, sed firma et stabilis semper usque in hodiernum diem permaneat, omnesque qui hanc violare vel contraire tentaverint, iram Dei et maledictionem, et nostram excommunicationem incurrant. Sign. Botperti advocati. Sig. Sigibaldi. Sig. Liepbridi archidiaconi. Sig. Mantfridi archidiaconi. Sig. Helimanni decani Sig. Bencenis praepositi. Sig. Ottonis praepositi. Actum hoc anno 29 1 regnante Carolo glorioso Rege, sub die 15 M. Junii. Subsignatum. Ego Allo notarius scripsi et Christophorus Thilman.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Forte 19, nam annus 29 Caroli Magni incidit in annum Christi 797, quo anno Angilramnus vivere desierat.

@@ -1,17 +1,17 @@
 ---
-id: pl.192.604
-sigla: pl.192.on-the-exposition-of-the-psalms
+id: pl.192.604.la
+work: pl.192.604
 title: "On the Exposition of the Psalms"
-work: "On the Exposition of the Psalms"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/604.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # On the Exposition of the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Uncertain author  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Ad expositionem in Psalmos
 I. AD EXPOSITIONEM IN PSALMOS. Revocatur Lector ad numerales notas crassiori charactere textui insertas.

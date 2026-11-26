@@ -1,25 +1,24 @@
 ---
-id: pl.139.3043
-sigla: pl.139.preface-on-the-paschal-cycle
+id: pl.139.3043.la
+work: pl.139.3043
 title: "Preface on the Paschal Cycle"
-work: "Preface on the Paschal Cycle"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
-columns: "139–0578B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 139"
+columns: "139–578B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3043.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Preface on the Paschal Cycle
 
 **Author**: Bede the Venerable  
 **Series**: PL 139  
-**Columns**: 139–0578B  
-
+**Columns**: 139–578B  
 [139] {#pl.139.139}
 Praefatio de cyclo Paschali
 BEDAE PRESBYTERI DE CYCLO PASCHALI PRAEFATIO.
@@ -28,6 +27,6 @@ Cyclus idem paschalis octo est lineis communitus. Primus ordo continet annos ab 
 ### CARMEN DE EADEM RE.
 
 
-[0578B] {#pl.139.0578b}
+[578B] {#pl.139.578b}
 CARMEN DE EADEM RE.
 Linea Christe tuos prima est, quae continet annos, Atque secunda tenet cycli quae indictio constat. Servabit numeros epactis tertia certos. Quarta dies numerat septem bissextilis anni. Quinta tibi cyclos lunaris computat anni. Jam quartas decimas designat sextaque lunas. Septima nam Paschae ostendit tempusque diemque Aetatem lunae monstrat novissimus ordo.

@@ -1,17 +1,17 @@
 ---
-id: pl.129.2889
-sigla: pl.129.sermon-on-saint-matthias
+id: pl.129.2889.la
+work: pl.129.2889
 title: "Sermon on Saint Matthias"
-work: "Sermon on Saint Matthias"
 creator: "Ambrose Autpert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2889.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Sermon on Saint Matthias
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Ambrose Autpert  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Sermo de S. Matthia
 ANNO DOMINI DCCCXXXVII. AUTHPERTI ABBATIS CASSINENSIS SERMO DE SANCTO MATTHIA.(Apud Bolland., Acta SS., Febr. tom. III, pag. 487.)
@@ -91,5 +90,5 @@ CAP. III.-- S. Matthiae gesta reliqua. Obitus.
 16. Ergo, beate nimis apostole Christi Matthia, exsulta et gloriare in Domino Jesu Christo: gaude jam laetus gaudio sempiterno: et merito, quoniam praesago nomine vocitatus, et a Christo donatus; jam non parvus, sed magnus, non infimus in saeculo, sed gloriosus polles in coelo. Et quare hoc? quo pacto? qua gratia? Pro eo scilicet, quoniam cum esses humilis in corde tuo, nec laudes hominum cuperes, nec pavorem, non aurum, non gemmas, non fluxa saeculi regna; pro terreno regno coetestem patriam; pro perituris gaudiis adeptus es paradisi amoenitatem. Nam te mirabiliter ut apostolum Paulum placide vocavit e coelo; illum namque prius praeclare lumine privans, ad gremium sanctae Ecclesiae coelitus destinavit; te quoque per coetum sanctum, per sancti Spiritus actum celsum et apostolicum fecit conscendere thronum. Ille te nimirum elegit de grege discipulorum, qui Petrum et Andream, Jacobum et Joannem de littero ethnicorum. Plaude ergo nimis, plaude per cuncta beatus: jam coetibus angelicis sociatus, jam Christi nectare satiatus: inter apostolicas sedes in judicio illo magno, cum judicabit orbem terrae in aequitate, cum Christo Domino exaltatus. Sed quia hoc totum donavit tibi gratia Christi, suppliciter petimus, humiliter postulamus, quo eum pro nobis exorare digneris: ut nos clementer exaudiat postulantes, et placide remuneret decertantes. Postquam vero 27 reliquit Judaeam patriam praedicando quam in sorte praedicationis acceperat, et plurimos ethnicos ad fidem catholicam convertit beatus Matthias apostolus migravit ad Dominum nostrum Jesum Christum 28 sexto Kalendas Martias, qui cum Patre et Spiritu sancto vivit et regnat Deus per infinita saecula saeculorum.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Est hic prologus in ms. nostro et Mombritio, et in antiquis Breviariis legitur: non tamen meminit Baronius. Desumptus est ex Isidoro. Isidorus, lib. VII. Orig., cap. 9: « Matthias, inquit, qui inter apostolos sine cognomine solus habetur, interpretatur Donatus, ut subaudiatur pro Juda, etc. » Hoc ab Isidoro additur quod ab aliis Zachaeus, aut Barnabas habeatur, ut supra dictum est. Hoc initium citat Baronius in Notis ad Martyrologium. Haec desunt Montbritio. Sunt in ms. et Breviariis. Editum passim: Ut dies varii non videantur dividere. Montbritius: Ut diebus variis non dividere videamur. Momb. Intus sancta secunda Eeclesia. Additur apud Lucam: Ita ut appellaretur ager ille lingua eorum Haceldama, hoc est, ager Sanguinis. Inscriptus est hic Joseph Martyrologio Romano, 20 Julii. Ita Arator infra, Beda in Acta et alii interpretantur Dei parvum: de cujus etymol. Hebraice disputat Cornelius a Lapide in eadem Acta. Imo tum praecedentem sententiam dixit de monasterio, at sequentem saepius alia occasione dixit. Haec usque ad finem numeri ex Beda descripta sunt nonnullis omissis, et pauculis S. Stephano additis. De sortitione S. Matthiae nonnulla habet S. Dionysius c. V Ecclesiasticae Hierarchiae § 5. Consule interpretes in Acta apostolorum. Interponit Beda: ut Hieronymus ait. Beda: vere consumpta est. Veteris enim erat consuetudinis acceptas Deo victimas coelesti igne consumi. Ms. confirmavit. Ita S. Hieronymus ex Theodotione: Et inflammavit Dominus super Abel et super sacrificium ejus: super Cain vero et super sacrificium ejus non inflammavit. Graece Theodotio ενεφυρισεν, inflammavit: at LXX Interpretes, επεῖδεν respexit Ms. Clarebit. Momb. sua. Hos adjuncta elegia inscripsit Vigilio pontifici, creato an. 540, mortuo an. 555, sub quo Aratorem cardinalem post alios statuit Ughellus in Additionibus ad Ciaconium. Omittuntur decem apud Aratorem interpositi versus. Iterum quotuor versus omittuntur. Alii decem versus omittuntur. Mombr., et quis unus inde ceciderit, et quis in loco ejus fuerit subrogatus, est B. Matthias. Mombritius damnationem. Idem, excelsior. S. Benedictus c. 57. « Memorentur, inquit, Ananiae et Sapphirae, ne forte mortem quam illi in corpore pertulerunt, hanc isti vel omnes qui aliquam fraudem de rebus monasterii fecerint, in anima patiantur. » Caeterum quid Patres senserint de damnatione horum, disputant Haftenus. l. IX Disquisitionum monasticarum, tract. III, disquis. 4. Cornelius a Lapide et alii interpretes in cap. V Actuum. Deest hoc verbum et Mombritio et ms., sed ex antiquo Breviario Morinensi apposui. Deest Mombritio dies; legitur in ms. et Brev. Morinensi.

@@ -1,17 +1,17 @@
 ---
-id: pl.147.7054
-sigla: pl.147.commemorations
+id: pl.147.7054.la
+work: pl.147.7054
 title: "Commemorations"
-work: "Commemorations"
 creator: "Monks of La Sauve-Majeure"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7054.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Commemorations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Monks of La Sauve-Majeure  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Commemorationes
 COMMEMORATIONES A SYLVAE-MAJORIS MONACHIS PRO ALIARUM ECCLESIARUM ALUMNIS FIERI SOLITAE.(MARTEN., Thesaur., Anecd. I, 257, ex Necrologio Sylvae-Majoris.)

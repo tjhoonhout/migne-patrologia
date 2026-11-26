@@ -1,17 +1,17 @@
 ---
-id: pl.189.492
-sigla: pl.189.a-second-notice-on-peter-of-toledo
+id: pl.189.492.la
+work: pl.189.492
 title: "A second notice on Peter of Toledo"
-work: "A second notice on Peter of Toledo"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/492.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # A second notice on Peter of Toledo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 189  
 **Columns**: 189  
-
 [189] {#pl.189.189}
 Notitia altera
 NOTITIA ALTERA.(ANTONIO, Bibliotheca Hispana vetus, t. II, p. 25.)
@@ -39,5 +38,5 @@ Plane Robertum Ketenensem Alcorani interpretem, qui hoc saeculo vixit, atque ex 
 Quo motus utique laudatus Siruela noster suspicabatur fuisse olim cum versione Alcorani compactum in eodem codice aliquod aliud opus ex Arabico id etiam in Latinum conversum a Petro Toletano, ejusdem Petri Cluniacensis jussu, ad quod referri haec nota posterior debeat. Sed bene potuit Cluniacensis iste abbas binum interpretem applicare operi, quod optime conversum haberi cuperet, cum vel Ketenensis ea translatio hodie a multis culpetur tanquam parum accurata, et extra manifestas historias veram Arabismi sententiam satis raro fideliter exprimens, ut verbis loquar ejusdem Erpenii 4 ; sive ineptissima est et sententias misere subvertens, strigosa ad haec nonnunquam et exilis in nimiam statim molem assurgit, ut nemo inde Alcorani intelligentiam sibi spondere queat; quod in libro secundo de interpretatione Petrus Daniel Huetius ait. Et Joannes Albertus Widmestadius, jurisconsultus Germanus in Theologiae suae Machometi et epitomes Alcorani (quam Norimbergae anno 1343 editam vidit Alphonsus Ciaconius, quod in schedis docet) praefatione admonet Ketenensis translationem epitomen tantum Alcorani esse. Praeterea et a Josepho Scaligero Petrus Toletanus, ut Alcorani interpres, alicubi laudatur, quamvis inter eos qui huic studio incubuerunt, tam in Latii, quam in aliarum gentium idiomata id opus vertendi, laudatus nuper Pfeiffer, qui eos collegit, de Petro isto sileat 5 .
 
 
-[189] {#pl.189.189}
+[189] {#pl.189.189.2}
 Totidem atque ipsis fere verbis eadem haec legas in Regiae bibliothecae Taurinensis codice 156, t. I, pag. 46, col. I, atque idem in Bodleianae Joannis Seldeni alio, class. VII, cod. 3419, ac demum in Joan. Dan. Andr. Janoski Zaluscianae Dresdensis, 1752, cod. 258, pag. 77, quae describere ex asse placuit, atque eodem scripturae ordine, nimirum ut uno obtutu lector variantes lectiones observare, ac de vero hujus versionis auctore apud se statuere ac jucicium ferre possit. The following three columns, REGIUS TAURINENSIS, ODLEIANUS & ZALUSCIANUS appear in parallel in Migne Eadem fere habet, e Bodleiano codice mutuata, Thomas Tannerus episcopus Asaphensis Biblioth. Britanico Hibernica in Ketenensi ( Roberto ) sive Retinensi, pag. 454. E tribus autem his codicibus Taurinensis recens est, saeculo XVI scriptus; Bodleianus epochen non habet, sicut nec Zaluscianus qui tamen perantiquus ab ejus Bibliothecae auctore dicitur; ille autem alter quem a Martino Siruela visum noster affirmat, anno 1459 exaratus dicebatur: concordantque omnes, in asserendo Petrum magistrum Toletanum transtulisse Alcorani librum de Arabico in Latinum. Ad Suratam 12 Alcorani quam edidit praefatione ad versionem antiquam. Vidimus Martini Siruelae et nostri de vero Alcorani libri interprete conjecturas: e quibus ea mihi magis arridet, quae e Joannis Alb. Widmanstadii praefatione descendit, nimirum · Ketenensis translationem epitomen tantum Alcorani esse; seu quod eodem redit, Ketenensem Alcorani librum primum in epitomen redegisse, moxque Arabicam ejus epitomen in Latinum sermonem transtulisse. Consonat Gesnerus in eo, inquiens: Alcorani libros IV in epitomen redactos transtulit in sermonem Latinum; et Tannerus loco citato, qui Ketenensem in epitomen redegisse (ait) et ex Arabico in Latinum Mahumeti Alcoranum. De Petro autem magis trot Toletano sinceri id est integri Alcorani textus interprete, dubitare non sinunt quatuor unius labii codices in quibus legitur Alcorani librum Petri Cluniacensis monitu aut jussu ex Arabico in Latinum ab eo translatum fuisse. Quae si cum iis conferas quae praefati codices in ipso inscriptionis seu nuncupationis libri limine uno quasi ore de Ketenensi habent, nimirum Robertus Ketenensis librum istum (Alcorani) transtulit: postrema haec multo prae iis, quae de Petro Toletano in iisdem codicibus, leguntur generaliora esse, nec Librario minus seu codicis exscriptori, quam interpreti accommodari posse deprehendes. Quibus addesis Petrum Toletanum, ut Alcorani interpretem alicubi a Josepho Scaligero laudari, ut Noster hoc eodem numero innuit. Annum autem quo Coria urbs Saracenis erepta fuit quatuor memorati codices 1143 a Christo nato designant; cl. tamen Florezius magno nisu 1142 sive aeram MCLXXX fuisse contendit t. XXI, pag. 314, n. 20.

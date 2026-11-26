@@ -1,17 +1,17 @@
 ---
-id: pl.050.423
-sigla: pl.50.calendar-of-silvius
+id: pl.050.423.la
+work: pl.050.423
 title: "Calendar of Silvius"
-work: "Calendar of Silvius"
 creator: "Aeneas Sylvius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/423.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Calendar of Silvius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Aeneas Sylvius  
 **Series**: PL 50  
 **Columns**: 50  
-
 [50] {#pl.50.50}
 Kalendarium Sylvii
 SYLVII KALENDARIUM

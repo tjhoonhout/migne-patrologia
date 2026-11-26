@@ -1,17 +1,17 @@
 ---
-id: pl.132.923
-sigla: pl.132.continuation-of-the-chronicle
+id: pl.132.923.la
+work: pl.132.923
 title: "Continuation of the Chronicle"
-work: "Continuation of the Chronicle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/923.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Continuation of the Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Uncertain author  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Continuatio Chronici
 CONTINUATOR REGINONIS
@@ -29,11 +28,11 @@ PERTZII MONITUM.(Monumenta Germaniae historica, tom. I Script., pag. 614.)
 Qui Reginonis Chronicon saeculo decimo continuatione donavit, nomen quidem suum latere voluit; pro monacho tamen sancti Maximini Trevirensis, in quo et Reginonis opus conscriptum fuisse diximus, habendus est, cum res ejus non solum bene cognoscat, sed cordi habeat 1 , et eum Adalberti monachi familiaritate usum fuisse constet 2 . Simlerus et recentiorum alii Romerium vocant, nulla tamen, quam prodiderint, ratione ducti; in quo eos haud aliter fefellisse opinor, quam quod varii scriptores, Simlerus, Possevinus, Vossius et alii, opus varios usque ad annos 972, 977, 1453, 1457, 1467, 1477 excurrere docent, cum in nulla editione annum 967 supergrediatur.
 
 
-[0151A] {#pl.132.0151a}
+[151A] {#pl.132.151a}
 Auctor, quisquis sit, Annalibus Augiensibus et Alamannicis, in quantum porrigebantur, innixus, post annum 939 scribendi initium fecisse videtur 3 ; sed quae ipse expertus subjecit, multo majoris, et in tanta eo saeculo historicorum penuria, maximi facienda sunt, quippe cum quibus nec Liutprandi Historiam, nec quae Widukindus Corbeiensis tradidit, ullo modo componas. Quare et succedentibus saeculis ab Hermanno, Sigefrido, Ottone Frisingensi, aliisque saepius exscripta sunt.
 
 
-[0151B] {#pl.132.0151b}
+[151B] {#pl.132.151b}
 Subsidia editionis, ad Reginonem praefatus (supra col. 9 et seqq.) , recensui.
 
 ### CONTINUATIO CHRONICI.
@@ -45,7 +44,7 @@ A. D. I. 11 908 Ungarii iterum terminos transgressi, Saxoniam et Thuringiam vast
 DCCCCIX.
 
 
-[0152A] {#pl.132.0152a}
+[152A] {#pl.132.152a}
 A. D. I. 909 Ungarii Alamanniam ingressi 14 sunt 15 .
 DCCCCX.
 A. D. I. 910 Franci in confinio Bawariae et Franciae Ungariis 16 congressi, miserabiliter aut victi aut fugati sunt 17 . In quo praelio Gebeardus 18 comes interiit 19 , relictis duobus filiis suis adhuc pueris, Udone et Herimanno 20 , qui postea clari et 21 nobiles in Francia extiterunt.
@@ -53,7 +52,7 @@ DCCCCXI.
 A. D. I. 911 Hludowicus rex 22 , filius Arnulfi imperatoris, obiit; cui Chuonradus, filius Chuonradi ab Adalberto occisi, regali jam stirpe deficiente, in regno successit 23 .
 
 
-[0152B] {#pl.132.0152b}
+[152B] {#pl.132.152b}
 DCCCCXII.
 A. D. I. 212 Ungarii iterum, nullo resistente, Franciam et Thuringiam vastaverunt. Hatto 24 - 25 archiepiscopus obiit, vir adeo strenuus et prudens, cui Herigerus 26 successit. Otto, dux Saxonum, obiit.
 DCCCCXIII.
@@ -62,7 +61,7 @@ DCCCCXIV.
 A. D. I. 914 31 Othbertus, Strazburgensis episcopus 32 , occiditur. Salomon episcopus captus est.
 
 
-[0153A] {#pl.132.0153a}
+[153A] {#pl.132.153a}
 DCCCCXV.
 A. D. I. 915 Ungarii totam Alamanniam igne et gladio vastaverunt, sed totam 33 Thuringiam et Saxoniam pervaserunt, et usque ad Fuldam monasterium pervenerunt.
 DCCCCXVI.--DCCCCXVII.
@@ -72,44 +71,44 @@ A. D. I. 918 Chuonradus rex nativitatem sancti Joannis Herolvesfelt 38 39 monast
 DCCCCXIX.
 
 
-[0153B] {#pl.132.0153b}
+[153B] {#pl.132.153b}
 A. D. I. 919 Chuonradus rex obiit, vir per omnia mansuetus et prudens 40 , et divinae religionis amator. Qui cum obitus sui diem imminere sentiret, vocatis ad se fratribus et cognatis suis, majoribus scilicet Francorum, mortem sibi imminere praedixit, et ne in 41 eligendo post se rege 42 dissidium regni fieret, paterna eos voce praemonuit; sed et Heinricum, Saxonum ducem, filium Ottonis, virum strenuum et industrium praecipuumque pacis sectatorem, ut eligerent jussit, aliumque ei ad hoc officium aeque condignum inveniri non posse testificans, sceptrum ei et coronam caeteraque regiae dignitatis ornamenta, pacto 43 tuendi et conservandi regni 44 , per eosdem 45 transmisit. Ipse vero huic vitae 46 decedens 47 , in Fulda monasterio honorifica 48 sepultura tumulatus est. Multis tamen laboribus, paucis quos regnavit annis 49 , est a Bawariis et Alamannis et Saxonibus sibi rebellantibus fatigatus 50 , quos ante obitum suum. Deo propitio, superavit.
 
 
-[0153C] {#pl.132.0153c}
+[153C] {#pl.132.153c}
 DCCCCXX.
 A. D. I. 920 Heinricus dux consensu Francorum, Alamannorum, Bawariorum, Thuringorum 51 et Saxonum, rex eligitur; qui initium sui regni disciplina servandae pacis inchoavit. Multi enim illis temporibus, etiam nobiles, latrociniis insudabant.
 DCCCCXXI.
 A. D. I. 921 apud Franciam superiorem 52 graves et intestinae discordiae fervent inter Ruodbertum, invasorem regni, et Carolum regem. Interim 53 Heinricus rex stabiliendae paci et reprimendae 54 Sclavorum saevitiae fortiter insistit.
 
 
-[0154A] {#pl.132.0154a}
+[154A] {#pl.132.154a}
 DCCCCXXII.
 A. D. I. 922 55 Suessionis inter Ruodbertum et Carolum tanta pugna commissa est, ut pene ex utraque parte victores esse viderentur. Carolus tamen ori sacrilego Ruodberti ita lanceam infixit, ut diffissa lingua 56 , cervicis posteriora penetraret.
 DCCCCXXIII.
 A. D. I. 923 pretiosissimus thesaurus sanguinis Domini venit in Augiam 57 VI Idus Novembris. Haycho 58 abba Fuldensis obiit, cui Hiltibertus 59 successit. Carolus Alsatiam et partes illas Franciae juxta Rhenum usque Magontiam sibi usurpaturus, usque Paternisheim 60 61 villam juxta Wormatiam hostiliter pervenit. Unde fidelibus regis Heinrici Wormatiae coadunatis, aliter quam decuerat regem, aufugit. 62 Eodem anno Heinricus rex 63 , adjunctis sibi Ruotgero archiepiscopo 64 , Gisalberto duce, Mettensem urbem obsedit, et Widgerum 65 66 , licet diu reluctantem, sibi obedire coegit. Herimannus sanctissimus vir, Coloniensis episcopus, obiit, cui Wigfridus 67 successit.
 
 
-[0154B] {#pl.132.0154b}
+[154B] {#pl.132.154b}
 DCCCCXXIV.
 A. D. I. 924 Ungarii orientalem Franciam vastaverunt. Carolus et Heinricus reges apud Bonnam castellum conveniunt, et pacem inter se facientes, foedus ineunt, et Carolus nunquam sibi amplius Lothariense 68 regnum usurpaturus regreditur 69 . Eodem anno ab Heriberto comprehensus in custodia 70 mittitur.
 
 
-[0154C] {#pl.132.0154c}
+[154C] {#pl.132.154c}
 DCCCCXXV.
 A. D. I. 925 Heinrico rege coadunatum et constabilitum Lothariense regnum 71 in sua potestate habente, Carolus rex in custodia qua tenebatur obiit; qui fertur vir hebetis esse ingenii et minus aptus utilitatibus regni. Omnes etiam a filio ejus deficientes, quippe qui tunc temporis, capto patre, in Hiberniam 72 exulaverat, quendam Ruodolfum sibi regem eligunt. Eodem anno Witgerus episcopus obiit, cui 73 Benno ex ordinariis Strazburgensibus, in Alpibus quondam heremiticam vitam ducens, successor eligitur.
 DCCCCXXVI.
 A. D. I. 926 Ungarii totam Franciam, Alsatiam, Galliam et Alamanniam igne et gladio vastaverunt 74 . Burchardus 75 , dux Alamanniae, in Italia occiditur 76 . Herigerus, Deo dignus praesul, obiit, cui Hildibertus 77 , Fuidensis abbas, successit. Herimanno ducatus Alamanniae committitur, qui viduam 78 Burchardi duxit uxorem.
 
 
-[0155A] {#pl.132.0155a}
+[155A] {#pl.132.155a}
 DCCCCXXVII.
 A. D. I. 927 Benno, qui et Benedictus 79 episcopus dicitur, a Mettensibus excaecatur; et synodo apud Diusburgum 80 habita, omnes illius facti auctores 81 excommunicantur, et Adalbero nobilis pro eo episcopus instituitur.
 DCCCCXXVIII.
 A. D. I. 928 Heinricus rex Boemos 82 hostiliter invasit, et praestante Deo fortiter superavit. Ea tempestate Ottoni 83 , filio ejusdem regis, natus est filius Willihelmus 84 . Hyems 85 magna nimis 86 . Ruodgerus 87 , Trevirorum archiepiscopus, obiit, cui Ruodbertus successit.
 
 
-[0155B] {#pl.132.0155b}
+[155B] {#pl.132.155b}
 DCCCCXXIX.
 A. D. I. 929 Gisalbertus 88 dux Gerburgam, filiam Heinrici regis, duxit uxorem.
 DCCCCXXX.
@@ -118,44 +117,44 @@ DCCCCXXXI.
 Anno D. I. 931 Heinricus rex regem Abotridorum et regem Danorum efficit Christianos 89 . Eodem anno rex ab Eberhardo 90 aliisque Franciae comibus seu episcopis in Franciam vocatus 91 , singillatim ab unoquoque eorum in domibus suis vel 92 ecclesiarum sedibus regem decentibus est conviviis et muneribus honoratus 93 .
 
 
-[0155C] {#pl.132.0155c}
+[155C] {#pl.132.155c}
 DCCCCXXXII.
 A. D. I. 932 Ungarii per orientales Francos et Alamanniam 94 multis civitatibus igne et gladio consumptis, juxta Wormatiam Rheno transito, usque ad mare oceanum Galliam devastantes, per Italiam redierunt.
 DCCCCXXXIV.
 A. D. I. 934 Heinricus rex Ungarios multa caede prostravit, pluresque 95 ex eis comprehendit. Eodem anno Sclavos qui Vucrani 96 97 vocantur hostiliter invasit et vicit, sibique tributarios fecit. Ecclesia sancti Maximini 98 turbine cecidit: electione 99 clementia 100 regis monachis reddita 101 , Ougo 102 , antea praepositus, abba ejusdem loci eligitur, et monachi non regulariter 103 ibi viventes 104 expelluntur
 
 
-[0156A] {#pl.132.0156a}
+[156A] {#pl.132.156a}
 DCCCCXXXV.
 A. D. I. 935 Heinricus rex paralisi percutitur.
 DCCCCXXXVI.
 A. D. I. 936 105 synodus apud Erfesfurd 106 , in Turingia 107 celebratur a compluribus episcopis. Heinricus rex, praecipuus pacis sectator strenuusque paganorum insecutor, post plures fortiter et viriliter actas victorias, dilatatis undique sui regni terminis 108 , VI. Non. Julii diem clausit extremum, cui filius suus Otto consensu primorum regni successor eligitur. 109 Hildibertus archiepiscopus obiit, cui Fredericus 110 successit. Unni archiepiscopus 111 obiit, cui 112 Adaldagus 113 successit.
 
 
-[0156B] {#pl.132.0156b}
+[156B] {#pl.132.156b}
 DCCCCXXXVII.
 A. D. I. 937 monasterium sancti Galli et monasterium sancti Bonefacii 114 igne comburuntur. Ruodolfus, rex Burgundionum 115 , et Arnolfus, dux Bawariorum, obierunt. Graves et intestinae discordiae inter Heinricum, fratrem regis, et Eberhardum, ducem Francorum, nascuntur ob exortas inter vassalos 116 eorum inimicitias.
 DCCCCXXXVIII.
 A. D. I. 938 filii ducis Arnolfi ambitione ducatus regi rebellant 117 ; quos ipse debellaturus in Bawariam ibat; sed non, ut voluit, eos pacificare valens revertitur. Interim frater regis Heinricus ab Eberhardo comprehenditur in castello Badalikki 118 119 ; quo tamen citius liberato, Eberhardus Hildinesheim 120 in exilium destinatur. Iterumque 121 rex in Bawariam revertens, omnes sibi subdidit, et Eberhardum, Arnolfi filium, plus aliis rebellem in exilium misit. Ungarii iterum a Saxonibus multa caede vastati.
 
 
-[0156C] {#pl.132.0156c}
+[156C] {#pl.132.156c}
 DCCCCXXXIX.
 939, 122 Eberhardus ab exilio remittitur, totumquo regnum inimicitiis 123 et rebellionibus confunditur. Eberhardus enim et Gisalbertus cum Heinrico, fratre regis, adversus regem conjurant, sed et quidam 124 ecclesiastici viri nequam 125 et Deo odibiles cum illis factione concordant, omniaque passim pacis et concordiae jura turbabant. Tunc rege Lotharienses 126 , ubi tunc rebellionis summa gerebatur, adeunte 127 , Gisalbertus cum fratre regis transitum Rheni regi prohibere volens, nec valens, juxta Biertanam 128 129 sociis 130 regis congreditur, Deoque victoriam praestante, pluribus suorum occisis aliisque fugatis, ipse et frater regis fugae subsidia petunt. Quos rex insequens, usque ad Caprimontem 131 pervenit, castellumque in eo situm firma undique obsidione circumdedit. Interim Ludovicus, rex Galliae Romanae, filius Caroli, consilio inimicorum regis sub obtentu requirendi Lothariensis regni, quod pater suus perdiderat, Alsatiam invasit, ubi quaeque poterat 132 plus hostiliter quam regaliter gessit. Quod rex Otto patienter non ferens, Caprimontem obsidione 133 absolvit, et Alsatiam petens, Ludovicum regem expulit. Quo expulso, Brisacam 134 135 castellum munitissimum, obsedit, ubi quam plura utrimque fortia et bellica gesta sint 136 , futura 137 posterorum 138 successio non ignorabit 139 . Unde Fridericus, archiepiscopus Magontiensis, et Ruodhardus, episcopus Strazburgensis, fixis in obsidione tentoriis, et relictis copiarum quas detulerant sarcinis, nocte clam aufugerunt, et Mettensem urbem adeuntes, Gisalberto et Heinrico se occursuros, ut conjuraverant, speraverunt. Sed longe aliter eis contigit, 140 quod eos spes 141 inanissima delusit. Nam Gisalbertus et Eberhardus, juxta Anternacum castellum cum suis Rhenum transituri 142 , ab Udone et Chuonrado 143 comitibus caeterisque regis fidelibus 144 , ne transeant, bellica sunt congressione 145 citoque mortis compendio 146 praeventi. Nam Eberhardus occiditur, et Gisalbertus in Rheno submersus necatur, plurimique ex illorum sociis occisi, reliqui vero sunt fugati aut capti. Quo audito, Prisacenses 147 castellani regiae dominationi 148 subduntur, et castellum 149 obsidione absolvitur. Tunc iterum rex 150 Lotharienses adiens, omnes suo subjugavit imperio. Sed et fratrem suum projectis armis ad se venientem solita sibi suscepit misericordia; nam omnia quae in eum deliquit, indulsit, et fraterno eum secum 151 amore detinuit. Omnibus tamen Lothariensibus subactis, aliquandiu resistere conatus est episcopus Mettensis, unde Theodonis villa capellam domni Ludovici pii imperatoris, instar Aquensis inceptam, ne perficeretur aut pro munimine haberetur, destruxit. Nec tamen diutius in hujuscemodi 152 rebellione permansit; statim siquidem totum regnum velut ex ipsis fidei visceribus, Deo propitio, ad regem convertitur, et exstinctis hostibus, pax et concordia renovatur, Fridericus archiepiscopus ad Fuldam monasterium mittitur, et Ruodhardus Strazburgensis Corbeiae monasterio destinatur. Interim dum haec quae praediximus aguntur, domna Edgid 153 regina 154 Lauresham 155 monasterio commoratur. In hac eadem tempestate Dancmar 156 157 , frater regis ex concubina, rebellans 158 , in Eresburgo 159 castello occiditur, aliique sequaces ejus truncantur aut suspenduntur. Haec tempestas 160 non in una 161 solum, sed in omnibus Saxoniae et Franciae provinciis, huc et illud versabatur 162 . Wigman Saxo rebellans 163 reconciliatur. Ludovicus rex Gerbirgam, viduam Gisalberti duxit uxorem.
 
 
-[0158B] {#pl.132.0158b}
+[158B] {#pl.132.158b}
 DCCCCXL.
 A. D. I. 940 Heinrico, fratri 164 regis, Lothariensis ducatus committitur, qui mox eodem anno a Lothariensibus expellitur; cui Otto comes in eodem ducatu successit. Et 165 Fridericus episcopus a Fulda remittitur.
 
 
-[0158C] {#pl.132.0158c}
+[158C] {#pl.132.158c}
 DCCCCXLI.
 A. D. I. 941 Heinricus, frater regis 166 , cum quibusdam Saxonibus contra regem conspirat 167 ; quorum qui majores videbantur, rex decollari jubebat. Fratrem vero suum Inglenheim 168 custodiae mancipabat. Fridericus archiepiscopus, quia 169 conspirationis hujus particeps videbatur, publica se examinatione, perceptione corporis et sanguinis Domini coram populo in ecclesia purgavit.
 DCCCCXLII.
 
 
-[0159A] {#pl.132.0159a}
+[159A] {#pl.132.159a}
 A. D. I. 942 rex natalem Domini Franconofurt 170 celebravit, ubi frater ejus per Ruodbertum, Magontiensis ecclesiae diaconum, custodiam 171 noctu clam aufugiens, antelucano tempore 172 regis ecclesiam adeuntis pedibus accubuit, et, concessa venia, misericordiam quam precatur 173 obtinuit. Bonna 174 castello praeclara 175 synodus a viginti duobus episcopis habetur. Treveris basilica sancti Maximini dedicatur. Sidus simile cometae per 14 noctes visum, et immensa mortalitas boum secuta est.
 DCCCCXLIII.
 A. D. I. 943 Otto dux obiit, cui Chuonradus 176 , filius Werinheri 177 , in ducatu successit.
@@ -163,120 +162,120 @@ DCCCCXLIV.
 A. D. I. 944 rex apud Diusburgum 178 179 in rogationibus placitum cum primoribus 180 Lothariensium et Francorum habuit, ubi factione Chuonradi ducis Ruotbertus, archiepiscopus Trevirensis, et Richarius 181 , Tungrensis 182 episcopus, infidelitatis apud regem arguuntur, sed in brevi ab objecto sibi crimine liberantur. Illuc etiam a Trajectensibus clericis corpus sancti Servatii asportatum est, ob multimodas sibi ab Immone comite illatas injurias. Ungarii a Bajovariis et 183 Carantanis in loco Weles 184 185 tanta caede mactantur, ut nunquam a nostratibus antea taliter infirmarentur 186 . Adalbertus comes, filius Matfridi, ab Idone 187 occiditur.
 
 
-[0159B] {#pl.132.0159b}
+[159B] {#pl.132.159b}
 DCCCCXLV.
 A. D. I. 945 Richarius episcopus obiit, cui Ougo 188 Treverensis abbas, in episcopatu 189 successit. Herimannus 190 et Chuonradus duces, quasdam inter se inimicitias habentes, in praesentia piissimi regis in Cassella 191 192 sunt replicati. Bertaldus 193 194 , dux Bajuvariensis, obiit, cui 195 Heinricus, frater regis, in ducatu successit.
 
 
-[0159C] {#pl.132.0159c}
+[159C] {#pl.132.159c}
 DCCCCXLVI.
 Anno 946 Ludovicus rex, a suis regno expulsus, auxilium petens regem Ottonem adiit, et, ut desideraverat, obtinuit. Nam manu valida 196 rex Galliam intravit, et Remensem urbem et Laudunum 197 198 aliaque castella complurima firma et munita Ludovico reddi fecit, ipseque hostiliter usque Rothomagum 199 pervenit. Inde omnibus pene, excepto Hugone Ruodberti filio, regni majoribus regi suo subactis, in patriam 200 regreditur.
 
 
-[0160A] {#pl.132.0160a}
+[160A] {#pl.132.160a}
 DCCCCXLVII.
 A. D. I. 947 201 domna Edgid regina obiit, quae maximo regis omniumque suorum planctu Magedeburg 202 sepelitur. Chuonradus dux, regi tunc temporis pene prae omnibus charus, Liutgardam 203 , filiam regis, in matrimonium sumpsit. Liutolfus 204 , filius regis tali ut decuerat apparatu Itam, filiam 205 Herimanni ducis, sibi conjugio copulavit.
 DCCCCXLVIII.
 A. D. I. 948 206 synodus in Inglenheym 207 34 episcoporum 208 habetur, cui praesidente 209 Marino 210 episcopo, Romanae ecclesiae legato, incliti reges Otto et Ludovicus affuerunt; in qua multis ecclesiasticae utilitati rebus 211 promulgatis, causa quoque Hugonis 212 , filii Heriberti, qui Artaldum archiepiscopum expellens, sedem 213 ecclesiae Remensis 214 invaserat, ventilatur, et omnium qui affuerunt 215 judicio episcoporum damnatur. Chuonradus comes qui Curcipoldus dicebatur, filius Eberhardi, vir sapiens et prudens, obiit.
 
 
-[0160B] {#pl.132.0160b}
+[160B] {#pl.132.160b}
 DCCCCXLIX.
 A. D. I. 949 Waldo, Curiensis episcopus, obiit 216 , cui Hardbertus successit. Uto comes obiit, qui permissu regis, quicquid beneficii aut praefecturarum habuit, quasi haereditatem inter filios divisit, Herimannus dux, inter suos sapientissimus et prudentissimus, obiit IV Idus 217 Decembris. Eodem anno Liutolfo, filio regis, Mathildis filia nascitur.
 
 
-[0160C] {#pl.132.0160c}
+[160C] {#pl.132.160c}
 DCCCCL.
 A. D. I. 950 rex Purificationem sanctae Mariae Franconofurt celebravit, indeque Wormatiam adiit ubi viduam Herimanni ducis ad se venientem benigne suscepit, sed et filio suo Liutolfo 218 ducatum Alamanniae commisit. Ibi Chuonradus, filius Gebehardi 219 comitis, quoniam 220 cum quadam nepte regis se concubuisse sibi 221 imposuit, a quodam Burchardo Saxone monomachia victus, fefellisse patuit. 222 Eodem anno Boemorum 223 princeps Bolizlav 224 regi rebellat, quem rex validissima manu adibat, suaeque per omnia ditioni subdebat. Ruodhardus, Strasburgensis episcopus, obiit, cui Udo 225 filius Udonis comitis, in episcopatu successit. Rihgowo 226 , Wormatiensis episcopus 227 , obiit, cui Anno successit. Ruodbertus archiepiscopus pro acquirenda abbatia sancti Maximini multum laboravit, sed Deo propitio non 228 praevaluit.
 
 
-[0161A] {#pl.132.0161a}
+[161A] {#pl.132.161a}
 DCCCCLI.
 A. D. I. 951 rex Otto in Italiam ire volens, multo se ad hoc iter apparatu praestruxit, quoniam 229 Adalhaidam, viduam Lotharii regis Italici, filiam Ruodolfi regis, a vinculis et custodia qua 230 a Berengario tenebatur liberare 231 , sibique eam in matrimonium assumere, regnumque cum ea simul Italicum adquirere deliberavit 232 . Quod iter 233 filius ejus Liutolfus cum Alamannis anticipans, patrique, si quid ibi ad ingressum suum fortiter ageretur, placere 234 desiderans, nihil tale quod speraverat peregit, sed potius 235 inconsultum patrem offendens 236 totius inde rebellionis 237 et discordiae seminarium sumpsit. Patruus enim ejus, Heinricus dux, omnium ejus honorum et prosperitatum invidus, de Bawaria per Trientum 238 legatos suos praemisit in Italiam, omniumque quorum potuit mentes Italicorum ab eo avertit, in tantum, ut nec civitas nec castellum, quae subsequenter regis pistoribus et cocis 239 patuerant, filio regis aperiretur, omniaque ibi incommoda et plena molestiae pateretur. Mox subsequenter rex regnum Italicum ingreditur, Deoque sibi assistente, totius Italiae possessor efficitur. Sed et domna Adalheidis 240 , Deo amabilis regina, sua ipsius prudentia a custodia est, Deo propitio, liberata, et Ottoni regi felici, Deo auspicante, copula conjuncta est. Tunc 241 Liutolfus 242 dux, haec quae praescripsimus aegre ferens, inconsulto patre, archiepiscopo Friderico comite in patriam revertitur.
 
 
-[0161C] {#pl.132.0161c}
+[161C] {#pl.132.161c}
 DCCCCLII.
 A. D. I. 952 243 rex, expulso Berengario, cum suis fidelibus hiemans in Italia, Papiae natalem Domini celebravit. Sicque dispositis regni negotiis, verno tempore in patriam rediit, ducem autem Chuonradum ad persequendum Berengarium in Italia reliquit 244 Liutolfus dux de Italia revertens, regio ambitu natalem Domini Salefeld 245 246 celebravit 247 , ubi Fridericum archiepiscopum omnesque qui in promptu erant regni majores secum detinuit. Quod convivium jam multis suspiciosum coepit haberi, et plus ibi destructionis quam utilitatis ferebatur tractari. Chuonrado duce ad persequendum Berengarium relicto, Berengarius ejusdem ducis consilio sponte sua in Saxoniam ad regem venit, nihil tamen de his quae voluit obtinuit; sed machinatione Heinrici ducis, fratris regis, vix 248 vita et patria indulta, in Italiam rediit; unde etiam Chuonradus dux multum offensus, a debita regis fidelitate defecit. Tunc Fridericus archiepiscopus et Chuonradus dux amici facti sunt, nam antea inimici erant ad invicem. Eodem tamen 249 anno mediante Augusto mense conventus Francorum, Saxonum, Bawariorum, Alamannorum et Langobardorum publicus apud Augustanam urbem Rhetiae provinciae agitur, ubi praescriptus Berengarius cum filio suo Adalberto regiae se 250 per omnia in vassalitium dedidit 251 dominationi 252 , et Italiam iterum cum gratia et dono regis accepit regendam. Marca tantum Veronensis et Aquileiensis 253 excipitur, quae Heinrico, fratri regis, committitur. Berengarius tamen in Italiam revertens, omnia haec in episcopos et comites ceterosque Italiae principes retorsit, omnibus 254 eos odiis et inimicitiis insequens, inimicissimos sibi fecit.
 
 
-[0162B] {#pl.132.0162b}
+[162B] {#pl.132.162b}
 DCCCCLIII.
 
 
-[0162C] {#pl.132.0162c}
+[162C] {#pl.132.162c}
 A. D. I. 953 rex natalem Domini Franconofurd celebravit. Indeque in Alsatiam 255 progrediens, socrui suae Bertae, matri scilicet domnae Adalheidis reginae, abbatiam in Erestein 256 257 dedit. Tunc jam animositates et consilia occulte contra eum facta palam coeperant apparere, et unusquisque eorum quae in corde contexerant 258 aperire. Redeunte enim illo de Alsatia et Inglenheim pascha celebraturo, Liutolfus, filius ejus, et Chuonradus dux, nequam fautoribus, et maxime juvenibus, et de Francia et de Saxonia et de Bawaria sibi coadunatis, conspiraverant 259 , et quascunque 260 poterant, munitiones seu castella futurae seditioni muniebant. Nec enim jam clam 261 agebatur quo tendebant, sed aperta rebellionis signa monstrabant. Rex igitur Inglenheim perveniens, paucis 262 suorum fidelium secum habitis, non tutum 263 inter medios hostes pascha celebrandum ratus, Magontiam inde secessit; ubi aliter quam regem decebat, diutius ante portas expectans, Friderico archiepiscopo jam cum illis conspirante, vix urbis ingressum obtinuit. Tunc Liutolfus et Chuonradus ibi ficta 264 ad eum humilitate, ut post claruit, venientes, nihil talium se in ejus contrarietatem 265 egisse dicebant, sed si Heinricus, frater ejus, in pascha Inglenheim veniret, illum se comprehensuros non negabant; quod rex tranquille ac modeste suscipiens, navigio Coloniam attigit, indeque progrediens Drotmanni 266 267 vico pascha celebravit. Post pascha, coadunata fidelium suorum multitudine, Coloniam iterum rediit, ibique Mettensem episcopum, in quo maxima spes et fiducia Liutolfo et Chuonrado esse videbatur, omnesque Lotharienses, exceptis paucis, quibus praedae et rapinae cordi erant, obvios habuit, et ab inimicis 268 suis deficientes benigna ad se venientes suscepit caritate, et in sua fidelitate firmos et stabiles coadunavit. Quibus dispositis, in Saxoniam revertitur, ubi firmatis nihilominus et stabilitis suis rebus, iterum in Franciam hostili manu revertitur. Quo audito, Fridericus archiepiscopus Magontia secessit, et civitatem inimicis regis tuendam commisit. Ipse 269 Brisacam 270 castellum, latibulum semper Deo regique rebellantium, intravit, totamque ibi pene aestatem, rei eventum expectaturus, permansit. Tunc rex, audiens Magontiam, metropolim Franciae regiamque 271 civitatem, inimicis suis deditam, qua potuit velocitate eam adiit, collectaque suorum fidelium multitudine, tam Francorum quam Saxonum et Lothariensium, firma eam obsidione circumdedit. Sed et frater ejus Heinricus de Bawaria regi auxilium collaturus advenit, licet 272 ibi plus incommodi quam utilitatis sibi 273 conquisierit. Nam interim Liutolfus Bawarios machinatione Arnoldi 274 , fratris Judithae 275 , uxoris ejus, ab eo avertit, et Ratisbonam intromissus, omnes ejus ibi thesauros diripuit, suisque rapiendos distribuit. Quae ejus incommoda rex suis praeponens, Magontiam obsidione absolvit, et in Bawariam iter dirigens 276 , Radasbonam obsedit; in qua obsidione pene usque natalem Domini permansit. Eodem anno Wigfridus 277 , Coloniensis ecclesiae archiepiscopus, obiit; cui Brun 278 , frater regis, succedens, totius 279 Lothariensis regni ducatum et regimen 280 cum episcopatu suscepit. Liutgarda, filia regis, obiit.
 
 
-[0164A] {#pl.132.0164a}
+[164A] {#pl.132.164a}
 DCCCCLIV.
 A. D. I. 954 rex, omissa obsidione, in Saxonia natalem Domini celebravit, iterumque 281 appropinquante quadragesima in Bawariam remeavit. Ibi Heroldus 282 archiepiscopus 283 a fratre regis caecatus est, et 284 Deo propitio, viribus imminutis inimicorum, in brevi tota Bawariae virtus ad eum et Alamanniae in tantum convertitur, ut et Radasbona 285 civitas regi redderetur, ipsique rebellatores, nihil se contra eum velle vel posse, profiterentur. 286 Fridericus etiam sacramento se expurgaturus, nihil contra regiam se fidelitatem egisse, accessit; sed rex omni pietate plenus ab hoc 287 eum sacramento absolvit. In eodem anno Chuonradus dux cum Lothariensibus 288 duce Brun 289 archiepiscopo, in Blesensi 290 pago, apud villam Rimilinga 291 292 congressurus erat; sed in ultimo, quia contra regem erat, Deo volente fieret, remanebat. Ungarii, ducentibus inimicis regis in quadragesima Rheno transito, pervadentes Galliam, inaudita mala in ecclesias 293 Dei fecerunt, et per Italiam redierunt. Fridericus archiepiscopus obiit, vir 294 in sancta religione strenuus et valde laudabilis, nisi in hoc tantum videbatur reprehensibilis, quod sicubi vel unus regis inimicus emersit, ipse se statim secundum apposuit. Cui successit regis filius Willihelmus, a populo et clero in Arnestat 295 concorditer electus. Ea tempestate Liutolfus in gratiam regis revocatus, vassalos quos habuit et ducatum patri reddidit; cui Burchardus in ducatu successit. Chuonradus etiam, omnium quas habuit divitiarum nudus, omisso ducatu, in gratiam regis intromittitur, vita et 296 patria et praedio contentus. Liutolfo filius Otto nascitur.
 
 
-[0164C] {#pl.132.0164c}
+[164C] {#pl.132.164c}
 DCCCCLV.
 A. D. I. 955 297 Ungarii cum tam ingenti multitudine exeuntes 298 , ut non, nisi terra eis 299 dehisceret vel coelum eos obrueret, ab aliquo se vinci posse 300 dicerent, Chuonradus, quondam dux, ibi occiditur, et ab 301 exercitu regis apud Lichum 302 fluvium tanta caede, Deo praestante, prostrati sunt, ut nunquam ante apud nostrates victoria talis audiretur aut fieret. Rex inde revertens, in Sclavos hostem dirigit 303 , ubi simili potitus victoria, vasta illos caede prosternit. Wigmannus expellitur. Heinricus, frater regis, desperatis rebus recuperatis, recepto Bawariae 304 ducatu, obiit. Cujus filio Heinrico pius rex ducatum et marcam dedit. Otto 305 filius regi 306 nascitur.
 
 
-[0165A] {#pl.132.0165a}
+[165A] {#pl.132.165a}
 DCCCCLVI.
 A. D. I. 956 rex in pace et otio degens, maximo suorum fidelium conventu Coloniae placitum regale habuit. Ea tempestate gravis per omnes regni partes pestilentia grassabatur, quae innumeram populi multitudinem passim extinxit, ex qua Ruodbertus, archiepiscopus Treverensis, et Hadamarus 307 , abbas Fuldensis, obierunt. Quibus Heinricus in episcopatu, et Hatto in abbatia, successerunt. Eodem anno Liutolfus in Italiam ad deprimendam 308 Berengarii tyrannidem dirigitur, et in brevi, expulso Berengario, totius pene Italiae possessor efficitur. Abbatia sancti Nazarii in Lauresheim 309 electioni restituitur.
 
 
-[0165B] {#pl.132.0165b}
+[165B] {#pl.132.165b}
 DCCCCLVII.
 A. D. I. 757 rex iterum Sclavos invasit. Liutolfus in Italia obiit, cujus corpus inde translatum, a venerabili archiepiscopo Willihelmo, fratre ejus, Magontiae apud sanctum Albanum honorifice sepultum est. Willerus 310 Treverensis abba 311 , obiit, cui Witkerus 312 successit. Ea tempestate rex clementissimus abbatiam sancti Petri in Wizenburch 313 314 multis retro temporibus sub antecessoribus suis electionis et privilegii dono privatam, studio sanctae religionis dignitati pristinae restituit, et virum venerabilem Geilonem 315 eidem coenobio abbatem praefecit.
 
 
-[0165C] {#pl.132.0165c}
+[165C] {#pl.132.165c}
 DCCCCLVIII.
 A. D. I. 958 rex pascha celebravit 316 in 317 Inglenheim, unde navigio Coloniam placitum ibi acturus, venit. Eodem anno factione Brun 318 archiepiscopi Reginherus 319 . comes comprehenditur, et in Sclavos exul mittitur. Fridericus consensu Heroldi Inglenheim in praesentia regis, in octavis paschae, habita ibi 16 episcoporum synodo, Juvavensis 320 ecclesiae archiepiscopus ordinatur. Alewicus 321 , Augiensis 322 coenobii abbas, obiit, cui Ekkehardus 323 successit. Gralo 324 , abba coenobii sancti Galli, obiit, cui Burchardus successit.
 
 
-[0166A] {#pl.132.0166a}
+[166A] {#pl.132.166a}
 DCCCCLIX.
 A. D. I. 959 rex iterum Sclavos invasit, ubi Thietmarus 325 occiditur. Legati Helenae 326 , reginae Rugorum, quae sub Romano, imperatore Constantinopolitano, Constantinopoli 327 baptizata est, ficte, ut post claruit, ad regem venientes, episcopum et presbyteros eidem genti ordinari 328 petebant. Eodem anno Hagano 329 , Heresfeldensis abbas, paralysi percutitur.
 
 
-[0166B] {#pl.132.0166b}
+[166B] {#pl.132.166b}
 DCCCCLX.
 A D. I. 960, rex natalem Domini Franconofurt celebravit, ubi Libutius 330 ex coenobitis sancti Albani, a venerabili episcopo 331 Adaldago 332 genti Rugorum episcopus ordinatur. Guntherus rogatu Haganonis 333 abbas constituitur. Eodem anno rex iterum pergit in Sclavos. Legati quoque ab apostolica sede veniunt Johannes diaconus et Azo scriniarius vocantes regem ad defendendam 334 Italiam et Romanam rempublicam a tyrannide Berengarii. Walbertus 335 etiam, archiepiscopus Mediolanensis, et Waldo 336 , Cumanus episcopus, et Opertus 337 marchio, Berengarium fugientes in Saxonia regem adeunt; sed et reliqui pene omnes Italiae comites et episcopi litteris eum aut legatis, ut ad se liberandos veniat, exposcunt. Geilo, Wizenburgensis 338 abbas, obiit, cui Gerricus 339 successit.
 
 
-[0166C] {#pl.132.0166c}
+[166C] {#pl.132.166c}
 DCCCCLXI.
 A. D. I. 961, rex natalem Domini Radasbona civitate 340 celebravit 341 , ubi Poppo, Wirzeburgensis episcopus 342 , regi percarus Kal. XVI Martii 343 diem clausit extremum; cui proximus suus Poppo in episcopatu successit. Libutius, priori anno quibusdam dilationibus ab itinere suspensus, XV Kal. Martii 344 anni praesentis obiit; cui Adalbertus, ex coenobitis sancti Maximini, machinatione et consilio Willihelmi archiepiscopi, licet meliora in eum confisus 345 fuerit 346 , et nihil unquam in eum deliquerit, peregre mittendus in ordinatione successit. Quem piissimus rex, solita sibi misericordia omnibus quibus indigebat copiis instructum 347 , genti Rugorum honorifice destinavit. Rex in Italiam ire disponens, maximam suorum fidelium multitudinem Wormatiae coadunavit, ubi consensu et unanimitate regni procerum totiusque populi filius ejus Otto rex eligitur. Indeque progrediens, convenientia quoque et electione omnium Lothariensium Aquis rex ordinatur. Ordinato vero filio 348 , pater in Saxoniam rediens, dispositis regni negotiis, filium Willihelmo archiepiscopo tuendum et nutriendum commisit, sicque per Bavariam et Trientum 349 in Italiam se admisit. Ubi omnes pene Italiae comites et episcopos obvios habuit, et, ut decuit, ab eis honorifice susceptus, potestative et absque ulla resistentia Papiam intravit, et palatium a Berengario destructum reaedificare praecepit. Berengarius vero 350 et Willa filiique eorum quibus poterant munitionibus aut castellis includebantur, et nusquam forinsecus contra regem quid audentes 351 progrediebantur. Eodem vero anno Gotefridus, Spirensis episcopus, obiit, cui Otgerus 352 successit. Eclipsis solis XVI Kal. Junii. Rex Hattonem, Fuldensem abbatem, ad construenda sibi habitacula Romam praemisit.
 
 
-[0167B] {#pl.132.0167b}
+[167B] {#pl.132.167b}
 DCCCCLXII.
 A. D. I. 962 rex natalem Domini Papiae 353 celebravit, indeque progrediens Romae favorabiliter susceptus, acclamatione totius Romani populi et cleri ab apostolico Johanne, filio Alberici, imperator et Augustus vocatur et ordinatur. Papa quoque multa illum secum caritate detinuit, et diebus vitae suae nunquam se ab leo defecturum promisit, quae tamen promissio longe dissimilem quam praetendebatur 354 effectum obtinuit. Imperatore Augusto ab urbe Romana 355 redeunte et Papiae pascha celebrante, Berengarius in quodam monte, qui dicitur ad Sanctum Leonem 356 , plurimis undique secum copiis attractis, se munivit, et Willa in lacu Majore 357 358 , in quadam insula quae dicitur ad Sanctum 359 Julium, se inclusit. Filii vero eorum 360 , Adalbertus 361 et Wido 362 , huc illucque incerti vagabantur, quasdam tamen munitiones cum suis sequacibus adhuc possidebant, hoc est Garda 363 364 castellum, et Travallium 365 , et insulam 366 in lacu Cumano 367 . Tunc Willa imprimis hostiliter aditur, et adempto omni de lacu exitu, cottidianis fundibulariorum et sagittariorum aliorumque belli instrumentorum impugnationibus fatigatur, et non plenis duobus mensibus obsessa capitur, et ad ultimum clementia imperatoris dimissa, quo 368 vellet ire permittitur. Quae quanta potuit velocitate Berengarium adiit, et ne se imperatori dederet 369 omnimodis 370 persuasit. Eodem anno Adalbertus, Rugis ordinatus episcopus, nihil in his propter quae missus fuerat proficere valens, et inaniter se fatigatum videns, revertitur; et quibusdam ex suis in redeundo occisis, ipse cum magno labore vix evasit, et ad regem veniens caritative suscipitur, et a Deo amabili Willihelmo archiepiscopo pro retributione tam incommodae ab eo sibi machinatae peregrinationis bonis omnibus et commodis, quasi frater a fratre 371 , amplectitur et sustentatur. Reginbertus 372 , Dei servus, obiit; missis etiam pro eo ad imperatorem litteris, reditum ipsius in palatio operiri jubetur. Eodem anno Adalbero 373 venerabilis vir, Mettensis episcopus, obiit.
 
 
-[0168B] {#pl.132.0168b}
+[168B] {#pl.132.168b}
 DCCCCLXIII.
 A. D. I. 963 rex iterum Papiae Natalem Domini et Pascha celebravit. Interim Adalbertus huc illucque discursans 374 , quoscumque poterat sibi undique adtraxit, sed et Corsicam, ibi 375 se tueri nitens, intravit. Romanum etiam pontificem multipliciter in suum adjutorium sollicitavit. Dum haec igitur aguntur, imperator a Papia movens iter, Berengarium 376 in monte sancti Leonis obsedit, totamque ibi aestatem sedens, saepe montem undique circumdedit, et ne aliquatenus pateret exitus vel introitus prohibuit. Interim Johannes papa, promissiones imperatori factas oblivioni tradens, ab eo defecit 377 , et Berengarii seu Adalberti partibus favens, Adalbertum Romam intromittit. Quas dolositatis ejus fraudes imperator audiens, relicta circa montem obsidione, Romam versus cum hoste pergit; cujus ipsi metuentes adventum, plurimum thesaurum sancti Petri rapientes, fugae subsidia petunt. Tunc Romani in plura divisi 378 , partim imperatori faventes--multis enim 379 a praedicto papa injuriis se opprimi conquerebantur--partim apostolico blandientes, licet diversa sentirent, imperatorem tamen cum honore debito urbem intromittunt, seque per omnia, datis obsidibus, illius ditioni subjungunt. Imperator vero, plurimorum episcoporum collecta multitudine, synodum coadunavit, et consilio eorum missa legatione, canonica auctoritate aufugam 380 apostolicum ad sedem pontificalem et apostolicam revocavit. Illo tamen hoc omnimodis 381 renuente, plebs Romana Leonem protoscriniarium, virum strenuum et industrium, communi consensu in locum ejus elegit et ordinavit; cui synodo interfuerunt omnes prope Romaniae 382 et Italiae episcopi, Angelfredus 383 etiam Aquileiensis patriarcha, qui tunc temporis etiam ibidem obiit; sed et de nostratibus interfuerunt Adaldagus 384 et Heinricus 385 archiepiscopi, Lantwardus 386 387 et Otgerus 388 episcopi. Postea Johannes, qui et Octavianus, videns se esse depositum, sera poenitentia ductus, ab Adalberto 389 disjungitur. Adalbertus vero in Corsicam revertitur. Eodem anno Garda 390 castellum in Italia capitur; apud nos quoque Sclavi qui dicuntur Lusinzani 391 392 subduntur.
 
 
-[0169B] {#pl.132.0169b}
+[169B] {#pl.132.169b}
 DCCCCLXIV.
 Anno D. I. 964 imperator Romae natalem Domini celebravit. Berengarius cum suis in monte 393 sancti Leonis obsessus vincitur, et id ipsum 394 castellum imperatoris ditioni subditur, et Berengarius cum Willa in Bawariam mittitur. Romani iterum ab imperatore solito more 395 deficientes, pluribus aliis castellanis sibi per conjurationem extrinsecus adjunctis, eum occidere nitebantur; sed insidiis eorum patefactis, eodem die quo eum extinguere moliebantur, necem sibi paratam anticipans, 3 Non. Januarii cum paucissimis suorum eos invasit, et non modicam illorum multitudinem infra muros urbis prostravit 396 . Die vero sequenti Romani 397 iterum venientes, centum obsides dederunt, et supra corpus sancti Petri sub jurejurando fidelitatem imperatori et papae promiserunt. Tunc imperator plena adhuc ebdomada 398 apud illos manens, Spolitanum ducatum et Camerinum ordinaturus exivit, et ad preces papae Leonis obsides Romanis remisit: quibus ipsi 399 beneficiis ingrati, non longe illo ab urbe posito, Johannem, qui et Octavianus, urbi intromittunt, et fidem imperatori et papae promissam adnihilare non metuunt. Leo vero papa vix cum paucis, facultatum omnium nudus, evasit, et imperatorem in Camerino ducatu 400 positum adiit, ibique 401 pascha celebravit. Johannes autem, qui et Octavianus, Johannem diaconum et Azonem 402 scriniarium crudeliter detruncavit, et Otgerum, Spirensem episcopum, comprehensum et flagellatum, aliquamdiu licet incommode secum detinuit, sed postea statim eum spe impetrandae ab imperatore veniae 403 remisit, quae spes divina eum ordinatione fefellit. Nam 2 Idus Maii rebus humanis excessit. Tunc Romani, non modice metuentes imperatoris adventum, Benedictum quendam, Romanae Ecclesiae diaconum, fidei et electionis domni Leonis immemores, eligunt, et ordinatum sedi apostolicae imponunt. Quo audito, imperator, collecta undique secus 404 fidelium suorum multitudine, Romam adiit, et firma eam ex omni parte obsidione, ne quis pateret exitus, munivit. Sed praedictus Benedictus, falso nomine apostolicus, diutius ut imperatori resisterent, Romanos animavit, ipseque imperatori suisque fidelibus excommunicationem comminans, muros urbis ascendit, et elatiori se fastu quam 405 apostolicum decuerat continuit. 406 Ad ultimum Romani, fame et obsidione constricti, se errasse et contra 407 imperatorem injuste deliquisse poenitentes, in vigilia Praecursoris, 9 Kalendas Julii 408 , portas urbis aperiunt, et imperatore cum honorificentia debita intromisso, Benedictum sacrilegum et perjurum imperatoriae ditioni reddunt 409 , et domnum Leonem in sedem apostolicam restituunt. Tunc Leo apostolicus, coadunata multorum episcoporum synodo 410 , eundem Benedictum, Romanae sedis invasorem, judicio omnium ab invaso gradu deposuit, et pontificale pallium, quod sibi imposuerat, abscindit 411 , ferulamque pastoralem manu ejus arreptam coram omnibus in frusta confregit, et ad preces imperatoris diaconatus eum tantum 412 gradu uti concessit. Celebrata vero beati Johannis nativitate et sanctorum apostolorum festivitate, imperator ab urbe Romana revertitur, et infeliciore 413 quam speraverat omine in redeundo fruitur. Nam tanta exercitum ejus pestis et mortalitas invasit, ut vix vel sanus quis a mane usque 414 ad vesperam, vel a vespera usque ad mane se victurum speraverit. Ex qua pestilentia obierunt Heinricus, archiepiscopus Treverensis, et Gerricus 415 , abbas Witzenburgensis 416 , et Godefridus, dux Lothariensis, aliorumque innumera multitudo, tam nobilium quam ignobilium. Tandem miseratione divina pestilentia cessante, imperator in Liguriam pervenit, ibique autumnali tempore pace et otio vacans, se venationibus exercitavit. Eodem anno Duodo 417 , palatii capellanus, ab Adalberto 418 comprehenditur, et flagellis caesus in Corsicam deducitur, sed non longo post tempore dimittitur. Ea tempestate Waldo, Cumanus episcopus, insulam in Cumano lacu cepit, et munitiones in ea a solo 419 destruxit; quod Udoni comiti initium 420 malorum fuit. Nam Hattonem 421 , ejusdem insulae tutorem, in suam fidem suscepit, et destructa insula, non, ut optaverat, eum imperatori reconciliari 422 potuit; quod indigne ferens, totum in Waldonem episcopum detorsit, et inimicus in eum si possit ulcisci disposuit. Erchanbertus 423 in locum fratris sui Gerrici Witzenburgensis 424 coenobii abba constituitur 425 .
 
 
-[0171A] {#pl.132.0171a}
+[171A] {#pl.132.171a}
 DCCCCLXV.
 Anno Dominicae incarnationis 965 imperator Papiae natalem Domini celebravit, et peracta festivitate statim in patriam, dispositis in Italia regni negotiis, commeavit: cui filii sui, Otto rex 426 et Willihelmus archiepiscopus, in confinio Franciae et Alamanniae, in villa Heimbodesheim 427 428 occurrerunt, et cum magna ibi eum alacritate susceperunt. Inde Wormatiam progressus, fratrem suum, Brun 429 archiepiscopum, in purificatione sanctae Mariae sibi obvium 430 habuit, sicque totam quadragesimam 431 in Francia commorans, in Inglenheim pascha cum magno gaudio celebravit. Indeque 432 navigio Coloniam attingens, matrem suam, domnam Mathildam, et sororem suam, Gerbirgam reginam, filiumque ejus, regem Lotharium, sibi obvios condigno ibi 433 amore et honore tractavit; sicque in Saxoniam iter direxit. 434 Benedictum etiam illum depositum ab urbe Romana secum in Franciam advexit, quem Adaldago archiepiscopo custodiendum commisit. Duas quoque filias Berengarii in palatio cum domna imperatrice decenti sibi honore detinuit. Eodem anno quidam ex Longobardis more solito ab imperatore deficiunt, et Adalbertum in Italiam 435 reducunt 436 . Tunc imperator Burchardum, ducem Alamannorum, in Italiam misit; qui ad 437 congrediendum ei ubicumque inveniretur, cum Longobardis imperatoris fidelibus et Alamannis jusum 438 per Padum navigavit, et illis, ubi eum audierat 439 esse, partibus navim applicuit. Quos 440 in prima fluminis egressione Adalbertus insiluit; ubi et frater ejus Wido cum aliis quampluribus occubuit. Ipse vero Adalbertus, vix fuga lapsus 441 , evasit, et montana quaedam, ubi imperatorem lateret, intravit. Hac igitur dux laetus victoria in patriam repedavit, et quae sibi 442 acciderant, imperatori significavit 443 . Interim Wido, Mutinensis 444 episcopus, vulpina calliditate imperatori se simulans 445 fidelem, ipsique infideles se proditurum jactitans, legatione Adalberti fungens, in Saxonia 446 imperatorem aggreditur; nec tamen visu aut allocutione ipsius participatur, sed 447 cum dedecore redire permissus, infra Alpes ultra Curiam comprehenditur, et in Saxoniam remissus, in 448 Sclavis custodiae 449 mancipatur. Uodo 450 , Strazburgensis episcopus, obiit, cui Erchanboldus 451 successit. Eodem etiam anno domnus Leo papa obiit. Tunc legati Romanorum, Azo videlicet protoscriniarius, et Marinus, Sutriensis 452 ecclesiae episcopus, imperatorem pro instituendo quem vellet Romano pontifice in Saxonia 453 adeuntes, honorifice suscipiuntur et remittuntur. Et Otgerus 454 , Spirensis episcopus, et Liuzo 455 , Cremonensis episcopus, cum eisdem Romam ab imperatore diriguntur. Tunc ab omni plebe Romana Joannes, Narniensis ecclesiae episcopus, eligitur, et sedi 456 apostolicae pontifex intronizatur. Qui statim majores Romanorum elatiore animo quam oporteret insequitur, quo 457 in brevi inimicissimos et infestos patitur. Nam ab Urbis praefecto et quodam Rotfredo 458 comprehenditur, et urbe expulsus, in Campania custodiae mancipatur. Hoc demum anno, imperatore ab Italia redeunte, Heinrico, archiepiscopo Treverensi, Thiodricus 459 , ejusdem ecclesiae diaconus 460 , et Adalberoni, Mettensi episcopo, Diedericus 461 , consobrinus imperatoris, successores instituuntur. Brun 462 quoque archiepiscopus, germanus imperatoris, vir ducatu pariter et episcopatu dignissimus, V Idus Octobris obiit, cui Folchmarus 463 in episcopatu successit. Eodem anno Gero, marchionum nostri temporis optimus et 464 praecipuus, obiit. Lotharius rex domnam Hemmam 465 sibi conjugio copulavit.
 
 
-[0172C] {#pl.132.0172c}
+[172C] {#pl.132.172c}
 DCCCCLXVI.
 Anno D. I 966 imperator Coloniae natalem Domini celebravit, cunctaque ibi Lothariensis regni negotia, prout sibi videbatur, disposuit. Erchanbertus, Witzenburgensis 466 coenobii abbas, obiit, et imperator electione monachorum Adalbertum, Rugis ordinatum episcopum, eidem monasterio praefecit. Starchandus 467 , Rubilocensis 468 469 ecclesiae episcopus, obiit, cui Reginoldus successit in episcopatu. Udo comes, conjurationem cum Adalberto Berengarii filio habens, et in Italiam ad excaecandum Waldonem, Cumanum episcopum, ire disponens, imperatoriae majestatis reus esse convincitur, et sacramento, ne aliquatenus ullas partes regni praesumat ingredi, regno expellitur. Witkerus 470 , Treverensis coenobii abbas, obiit, cui Asolfus in abbatia successit. Imperator, iterum in Italiam ire disponens, Assumptionem sanctae Mariae 471 Wormatiae celebravit, ibique habito cum omnibus regni majoribus concilio 472 , inde per Alsatiam et Curiam Alpes transcendens 473 , Italiam intravit, et Sigolfum 474 , Placentinum episcopum, quosdamque ex comitibus Italicis propter Adalbertum priori anno a se deficientes, in transalpinas partes Franciae vel Saxoniae, custodiendos direxit. Tunc Romani, imperatoris metuentes adventum, Rotfredo 475 jam mortuo, a custodia qua tenebatur Johannem apostolicum absolvunt, et veniam pro malis quae ei ingesserant poscentes 476 , in locum et sedem suam illum restituunt. Eodem anno comes Eberhardus obiit. Eodem anno 477 Berengarius, quondam Italiae rex, exul moritur, et in 478 Babenberg 479 regio more sepelitur; cujus vidua Willa, antequam sepeliretur, velum sibi 480 sanctimoniale assumpsit. Udo comes, sacramenti oblitus, Franciam ingreditur, unde iterum absque omni utilitate revertitur.
 
 
-[0173C] {#pl.132.0173c}
+[173C] {#pl.132.173c}
 DCCCCLXVII.
 A. D. I. 967 imperator Romae natalem Domini celebravit 481 , et excepto praefecto Urbis qui aufugerat, 13 ex 482 majoribus Romanorum, qui auctores expulsionis 483 domni Joannis papae videbantur, suspendio interire jussit. Inde progrediens per Spoletum, Ravennam adiit, ibique Pascha celebrans 484 cum domno Joanne papa, plurimos ibi ex Italia et Romania episcopos coadunavit, et habita synodo, multa ad utilitatem sanctae Ecclesiae adinvenit, et apostolico Johanni urbem et terram Ravennantium 485 aliaque complura, multis retro temporibus Romanis pontificibus ablata, reddidit, eumque inde Romam cum magna laetitia remisit; ipse vero in partes Tusciae et Lucaniae 486 secessit. Interim papa Johannes et imperator regi Ottoni 487 litteras invitatorias miserunt 488 , et, ut cum ipsis 489 ad natalem Domini Romae celebrandum festinaret 490 , jusserunt. Tunc rex pro disponendis regni negotiis ante suum in Italiam iter Wormatiam venit, ibique in primo suo placito, Deo propitio, plurima futurae prudentiae simul et clementiae suae 491 indicia praemonstravit. Sicque nativitate Praecursoris et apostolorum festivitate Franconofurd celebrata, iter suum acceleraturus in Saxoniam remeavit. Ea tempestate Asulfus, Treverensis abbas, praesenti vitae subtrahitur, cui Thietfridus successor eligitur. Tunc etiam domnus archiepiscopus Willihelmus aliquantula infirmitate detentus, in brevi, Deo miserante, convaluit. Domno imperatore in Italia commorante, legati Nichofori 492 , Graecorum imperatoris, Ravennae ad eum venerunt 493 , honorifica secum munera ferentes et pacem ab eo vel amicitiam poscentes; quibus honorabiliter susceptis decenterque remissis, domnus imperator nuntium suum eidem Graecorum imperatori pro conjungenda in matrimonium suo filio, regi Ottoni, privigna ipsius Nichofori 494 , filia scilicet Romani imperatoris, Constantinopolim dirigit. Qui iterum eodem 495 anno ante natalem Domini ad imperatorem revertitur. Eodem anno, intrante Septembri 496 mense, Otto rex Romam iturus 497 decenti se comitatu egressus, memoriam 498 sancti Michaelis in Augusta civitate celebravit.
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Cf. an. 934, 950. Cf. an. 961, 962. De Wilhelmi, Ottonis filii, nativitate an. 928, antequam an. 954 archiepiscopus Moguntinus crearetur, relatum fuisse, vix crediderim. Cf. Ann. Augienses et Alamannicos. bavari . . hungaris . . luitbaldus . . arnolphus 5. ungaris . . lutbaldus 11. 12. liutbaldus 9. 10. suus deest 9--12. arnolfus 9. 10. ducatu 5c. e. 8. Verba anno Dominicae incarnationis ante numerum cujuslibet anni in codicibus 9--12. nonnisi anno 907, in codice 7. aliquoties usque ad annum 917 scribuntur, ceterum omissa. Eundem modum in codicibus unde editiones fluxerint obtinuisse, testis est numerus 915 ultimam anni 915 vocem excipiens. vastaverunt. Ungari 9--12. deest numerus anni 909. Cf. Ann. Augienses. aggressi 8. Cf. Ann. Augienses. cum ungaris 9. 11. 12. Cf. Ann. Augienses. gebelhardus 5. gebehardus 8--12. Cf. Ann. Alamannicos et Colonienses. hermanno 8. herimanno 5. 9--12. et magni et nobiles 7. imperator 7. Cf. Ann. Augienses annis 911, 913, 915, 917, 919, 923. Ottonis et Hattonis obitus anno 914 refertur. 8. hatho 7. heringerus 5. c. d. hergerus. juxta fluvium 7. ein fluvium 8. et alannis 7. enilhardus 7. everhardus 5. ab eranhardo cod. Fris. ab erenhardo 5. a werinhario 8. ab erinhardo 9. a bernardo 10. ab erenardo 12. otbertus s. e. occiditur. haec jam anno 914. adsignantur 7. 9--12. et cod. Fris.; in reliquis anno 913. antistes 9--12. totam deest 5. DCCCCXV. 7. 10. DCCCCXVI. 8--12. otthager 7. freckanger 6. bertholdus 9--12 ercanger dux et bertoltus fratres et liutfridus capite plectuntur XII kal. februar. 7. herolvesfeld 8. herolfelt 7. Jam contracto nomine Hersfeld et Hirschfeld. deest 5c. e. et in . . . rege ne 7. regem 5. 9--12. peracto 5a. d. regnum 7. per eos 5. hac vita 5. 6. discedens 6. honorificata 5. 7. 9. ad paucos . . . annos 5. fugatus 5a. c. e. thuringorum deest 5d. superiores 7. interim . . insistit anno 922. 8. paci et reprimendae deest 7. anno 923. 8. divisa lingua 7. 9. 11. 12. diffusa 5a. d. diffisa 10. auguam 10. haicho 5. iltibertus 7. hildebertus 8--12. hilbertus 5. patennichheim 5. Pfedersheim. regem fugaverat 6. rex deest 7. Treverensi. et ut uitgerum 7. Episcopum Mettensem. uugfridus 9. 11. winfredus 10. luthariense. usurpaturum egreditur 6. promittens regreditur 5. custodiam 5. 9. 11. 12. luthariensem regnum 7. regnum ideo in 5. hyberniam 5a. d. hibernia 5c. e. 9--12. deest 5d. Cf. Ann. Augienses an. 926. purchardus 7. 10. Cf. Ann. Augienses an. 926. hildipertus 7. qui Widam burchardi 5. qui benedictus 5. duisburgenses 5. dusburgum 11. 12. duispurg 10. auctoris 7. boemios 9 boenos 10. ottone 7. willielmus 7. willelmus 10. Cf. Ann. Augienses an. 927. nimis orta est 7. ruodhgerus 7. gisilbertus 9. giselbertus 11. 12. Cf. Ann. Augiens. an. 931, 932, 934, 936, 937, 938, 939. rex habelishardo 7. vocatis 7. vel deest 5 d. honoratus 932. Anno d. i. 933. hungari 5. et in alamania 5. prostravit plerosque 7. uncrani 5. werani 11. 12. Patria eorum hodieque die Uckermark audit. Trevirensis. electione et d. 9-12. cecidit sed clementia r. m. reparata 5 c. e. reddita ogo ante propositus 5. ugo 7. ogo 9-12. ougo 8. monachi inregulariter 7. degentes 6. anni numerus deest 7. 11. erfurd 5. erfesfurth 9. 11. 12. epesfurth 10. tiringa 7. tyringa 9. thuringia 5. terminos 7. dirigitur 7. friderichus 5 a. d. Bremensis. archiepiscopus cui ad. 5. adalgarius 5c. e. 7. 9-12. adalgisus 5 a. d. bonifacii 5. 9-12. burgundiorum 5. wassallos 5. milites 6. rebellarunt 5. badaliki 7. 10. badaliggi 11. 12. balebike 8. Belike oppidum, aquilonem versus, haud multum a Rura et Arensbergo distans. hildineshem 7. hildinesheym 5. ildineseim 10. hildinisheim 11. 12. exilium mittitur iterumque 6. Anno Dom: inc. 934. 7. inimicis 5. 7. 9. 12. sed quidam 5. 7. nequaquam . . . odibili 7. rege lotharios cod. S. Godeh. regem lothariensem 7. regem 9. 11. 12. lothariensis 10. adeunt 7. bieranam 10. Birthen in via quae ab oppido Xanthen Rheinbergam ducit. Vide cl. Wedekindi Noten, etc., p. 205. cum sociis 9. 11. 12. Chevermont in dextra Mosae ripa, circiter 4000 passibus a Leodio distans. Wedekind l. c. p. 209-211. poterat deest 6. caprimontem obsidione ultima verba codicis 6. brisacum 5. Altbreysach, olim in sinistra Rheni ripa positum. Wedekind l. c., p. 207. gesta sunt 7. gesta peracta sunt quae futura 5. posteriorum 7. ignorabat 7. contigit quoniam 9-12. contigit cum 5. eorum spes 9. 11. 12. transivit 7. conradus filius gener caesaris cod. S. Godeh. regi fidelibus 5. bellica congressione 5. mortis periculi p. 7. brisicacenses 7. dominatione 7. subduntur castellum 5d. rex deest 5. fraterno secum 5. hujusmodi 7. egid 5a. c. e. Ottonis uxor. lauresheim 5. danemar 5. 7. 9. 10. denemar 11. 12. tancmar. 8. Thancmari obitus anno 938 narratur ab Ann. Saxone. rebellans meresburgo 5. 7. 9. in erisburgo 10 in hersburk 11. 12. hac tempestate 5. uno 5. versabatur wigman 5. rebellans sed r. 5. frater 7. Et deest 5. 9--12. regis deest 5. suspirat 7. ingleheim 7. qui 5d. franckfurdiae 5. custodia 5d. ante lucis tempora r. e. jam a. 7. precabatur 9--12. bunna 11. 12. praeclaro 7. chuonradi 5. werinherii 7. wernheri 11. 12. werineri 10. duisburgam 5c. d. duisburgen 5a. d. Ad Rhenum situm. prioribus 7. rihkarius trungrensis 7. tungerensis 5. bajovariis et deest 5. 8--12. in loco weles deest 5. 8--12. Wels in Austria. infamarentur 9--12. ydone 7. ogo 5. ugo 7. episcopatum 5. Dux Alamanniae. castella 7. castello 9--12. casella. 8. Cassel, contra Moguntiam. bertholdus 9--12. Cf. Ann. breves S. Emmerammi ad an. 947. cui deest 5d. valida manu 5. laudanum 9--12. lugdunum 5d. Laon. rotomacum 7. rotomagum 9--12. in patriam deest 9--12. 946. 11. 12. planctu magno megedeburk 11. 12. p. magnodebug 9. p. magno (deborc. in marg. ) cum honore 10. magodeburg 6. madeburg 5a. d. madeburgi 5c. e. luitgardam 5a. d. luidgardam 5c. e. ludolfus 5. apparatu tertiam filiam 5. 947 11. 12. ingleheim 33 episcoporum 7. a 34 episcopis 5. 9--12. habetur praesidente 7. martino 5. rebusque 5. ugonis 7. sedes 5. remenses 7. aufuerunt 7. affuerant 5. 9--12. curtensis obiit episcopus 9. 11 12. III idus 6. falso, cf. Necrolog. S. Galli. filio luidolfo 5. filius hebehardi 7. filius gebeardi 10. filius eberhardi 5. comitis qui 5. comitis quo 7. regis ipse concubuisse sibi 10. fefellisse se patefecit 5. bohemorum 5. bolizlao 9--12. bolizlaus 5. cui vido 6. cui oydo (oudo?) 9--12. rihgonno 5. rihguuo 10. richguuo 9. 11. 12. ribgauuior maniciensis episcopus 7. non deest 5 e. quomodo 5. custodia que 6. liberaret 7. adquirere posset deliberavit 5. quod iterum 7. quod inter filios ejus 5. placare 7. peregit se pocius 7. ostendens 7. tocius in se bellionis 7. per triennium 5. 7. 9. 11. 12. pistoribus cocisque 5. adalheid 5. conjuncta tunc 5. 9-12. riudolphus 5c. e. 951. 7. dereliquit 10. domini in salefelt 5. salefelt 11. 12. Saalfeld in Thuringia, olim villa regia. celebrat 5d. regis deest 5a. c. e. fratris r. vix deest 5d. tamen deest 5. adalperto rege se 7. dedit 5. vassallatium dedit dominationis 7. aquilensis 5d. 7. aquiliensis 11. omnes 5. in alsatiam indeque 7. abbatiam merenstein 5. a. in erenstein 9. a. nerestein 7. a. in heresteim 10. Ad fluvium Illam, inter Argentoratum et Scladistatum sita. contraxerant 7. 10. spiraverant 7. conspiraverunt 5c. e. quacumque 5d. enim clam 10. perveniens sed paucis 9. 11. 12. tute 5a. c. e. tuto 5d. tutus 7. tutius 10. tocius 9. 11. tutum 8. et Chronoyraphus Saxo. ibi facta 5. contrarietate 5. droomanni 5. 7. 9. 11. deoomanni 12. drotmanni Chronogr. Saxo. et 8. Dortmund in Westfalia. ab amicis 5. inimicis r. t. c. ipse deest 5. brisicam 7. brisacum 5. regiam 5c. e. licet sibi 5c. sibi deest 5. sui 7. arnolfi 9-12. judite 7 juditte 9-12. bawariam non dirigens 7. wifridus 10. brunus 7. bruno 5. succedens a totius 7. et regnum cum 5. 11. 12. iterum 7. heroldus 7. Salzburgensis. est et deest 5. et deest 7. 10. ut radasbona 7. vel possit esse prof. 7. ad hoc deest 5. lothariensium 10. brunus 7. brunone 5c. e. plesensi 7. belensi 5. bresensi 10. rumilinga 10. Exstat vicus Remeling ad orientem Saargemundae et Saarae, et a meridie Blesae et oppidi Blicscastel. ecclesiam 5c. e. vir per omnia in 10. arnistat 9. 11. 12. In Thuringia, Moguntinae dioeceseos. Memoratur et in Vita S. Brunonis c. 30. deest 5c. d. 945. 7. exierunt 9--12. terra eos 5. a nullo se posse vinci 7. occiditur ab 7. 10. lechum 9. 11. 12. hostes dirigit 5. bavario 5d. dedit. Anno Domini 56. Otto 7. regis 10--12. adamarus. . atto 7. ad dampnandam 7. nazarii lauresheim 11. 12. n. laursham 9. 10. willihelmus 9. 11. 12. abbas usque abbatiam deest 7. wikerns 5. 7. wirtzburg 5. wizenbus 7. wizenburc 10. wizemburk 11. 12. In Alsatia. gelionem 5. gedonem 7. heilonem 10. celebrat 7. deest 5a. c. e. bruni 7. brunonis 5c. e. reginerus 5. viennensi 5. uanensi 7. viuanensi 11. juvaviensi 10. aleniucus 5. alwicus 9. 11. 12. augeensis 9--12. ekkihardus 5. eggehardus 11. 12. garolo 7. gralo 9. 11. graio 12. cralo 5. gralo usque successit deest. 10. dietmarus 11. 12. Helenae, id est Olgae, Russorum reginae. constantinopolim 9--12. ordinari deest 5. hagatio 5. hageno 11. 12. libunus 7. libentius cod. S. Godeh. archiepiscopo 9--12. Bremensi. hagenonis 11. 12. defendendum 5e. walpertus 7. waltbertus 5. uuldo 7. eupertus 7. wirzenburgensis 7. wirtzburgensis 5. gerric 7. herrichus 5d. civitate deest 5a. ratisbonae celebr. 5c. e. archiepiscopus 5. 16. Kal. martii 8--12. et Necrologia Fuldensia ap. Leibnit. et Schannat. 14. kal. martii 7. 13. kal. m. 5. 15. kal. martii Chron. Wirzeb. Baluz. suus in episcopatu 9--12. in eum fisus 10. in eum visus 9. 11. 12. fuerat 5d. indigebat corpus instructum 7 ordinato autem filio 7. trentum 7. 9. 11. 12. terrentum 5. vero deest 5. 9-- quod audientes 9--12 othgerius 10. papiae deest 5. 7. 9--12. spatium tamen vacat in 7 et in 11. vocabulum lineae superscriptum. praetendebat 7. romana deest 5. S. Leo in Legatione Urbinatensi, prope S. Marinum. willam in lacum majorem 7. S. Julii insula non in lacu Verbano, sed in lacu Ortensi ad occidentem Verbani sita est. dicitur sanctum 7. vero ejus 5. alpertus 7. guido 5. grad 5. gard 9--12. Garda, in littore Benaci. Muratorius Valle Travaglia in montibus, Verbanum versus, esse conjicit. travallum insulam 11. 12. Lago di Como. dimissus . . . qui 5c. e. daret 7. omnibus modis 5. 7. a fratre deest 5. 7. Annalista Saxo addit: Iste construxit abbatiam sancti Blasii in Suevia. adalpero 7. discurrens 5. corsicam veniens ibi 9. 11. 12. iterum berengarium 10. deficit 5. roma . . . divisa 5. multi enim 5. profugum 5. omnibus modis 3. 7. romanae 5. 9. 11. 12. ingalfredus 7. landtuuardus 5a. d. landwardus 5c. e. Treverensis. adaldadus 9. 11. 12. adaldaldus 10. Mindensis. Spirensis. ductus adalberto 5. karda 7. gard 5. 9--12. lunsinzani 5. 9--12. Lusati. montem 5e. et ipsum 7. 10. more deest 9--12. stravit infra m. u. 11. 12. intra muros 5. romam 5a. c. d. hebdomada 5. quibus ipse 9. 11. ducatum 7. adiit et ibi 9. 11. atonem 7. veniae ab imp. 9, 10. v. ad imperatorem 11. 12. undique secum 11. 12. se factum quam 6. decuerat ostendit 5. errasse contraque 5. praecursoris id est VIIII kal. 5. VI Kal. 5d. ditioni subdunt 9. 11. 12. synodum 7. abscidit 5c. e. ei tantum 5. infeliciori 10. 11. usque mane 5. gerrich 9. 11. 12. wirtzeburgensis 5. wirziburgensis 7. wizburgiensis 9. wiziburgensis 10. wirzeburgiensis 11. 12. dudo 11. 12. duo de pallacii capellani ab alperto 7. municiones vel eam a solo 7. comiti nuncium 5. attonem 7. reconciliare 5. erkanbertus 5. encharbertus 7. wirtzburgensis 5. wirziburgensis 7. wiziburgensis 10. erchanbertus usque constituitur deest 9. 11. 12. rex dest 5. heimbogesheim 7. heimbodesheym 5. heimbodeseim 10. Hodie Heimsheim seu Heimsen, medio itinere inter Stuttgardiam et Pforzheimum. suum brunonem 11. 12. suum bruniensem archiep. 5. brunonem coloniensem archiepiscopum C. S. Godeh sanctissimae mariae virginis sibi obviam 5. tota quadragesima 5. inde 5. condigno sibi 7. iterum direxit 5. in italia 7. introducunt 9. 11. deducunt 10. misit cui ad 5. alamannis per 7. alamannis visum per 5. alamannis per Jusum et Padum 7. super voce jusum cf. Adelungum vel Cangium. audierant 5. applicuit. in quos in 5. lapsus deest 5. quae ibi 7. significant 7. wido metensis 5. 7. imperatori simulans 5. in saxoniam 7. sed deest 5c. e. deest 5c. e. sclavorum custodia 7. odo 7, udo 5. 11. hercanboldus 7. erkanboldus 5. erchandoboldus 10. eripkanboldus 9. martinus suriensis 5d. in saxoniam 5. hothkerus 7. luzo 11. 12. linzo 5. eligitur sedique 5. quos 5e. rothfredo 10. thiedericus . . . thiedericus 5. theodericus 10. tyodericus 11. subdiaconus 10. diedericus 10. dietricus 9. bruno 5. foltmarus 5. flokmarus 11. 12. deest 5c. e. henimam 5. wirziburgensis 7. etc. stanchardus 7. starkandus 5. rubolocensis ruolocensis 10. Eichstadensis. witgerus 11. 12. wikerus 5. 7. sanctissimae mariae virginis 5. consilio 5d. alpes descendens 7. sigelfum 7. sigalfum 8. rutfredo 11. rovtfredo 9. rothfredo 10. petentes 5d. anno usque anno deest 11. 12. deest 5d. babenberch 9. babenberc 10. sibi velum 5c. e. celebratur 7. 14 ex 7. expulsionum 7. celebravit 7. ravennatium 5. 9--12. et lucaniae deest 5. othoni aliquotiens 5. miserunt ut cum 10. et cum ipsis 7. festinare 7. suae deest 5. nicephori 5. nicophori 11. 12. eum convenerunt 9. 11. 12. nicephori 5. nicophori 11. 12. qui igitur eodem 7. septembrio 9--12. iturus deest 9--12. decenti est comitatu egressus memoriamque 7

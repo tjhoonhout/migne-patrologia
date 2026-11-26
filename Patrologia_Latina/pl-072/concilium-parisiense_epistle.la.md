@@ -1,17 +1,17 @@
 ---
-id: pl.072.3692
-sigla: pl.72.epistle
+id: pl.072.3692.la
+work: pl.072.3692
 title: "Epistle"
-work: "Epistle"
 creator: "Concilium Parisiense"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3692.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Concilium Parisiense  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Epistola
 AD SIGEBERTUM REGEM EPISTOLA CONCILII PARISIENSIS, ANNO CHRISTI 573 HABITI. Ut Promoti causam non defendat.
@@ -34,5 +33,5 @@ Quantum ineffabili gaudio synodali concilio nuntiatur, quandoquidem a catholico 
 Sequuntur subscriptiones.
 
 
-[72] {#pl.72.72}
+[72] {#pl.72.72.2}
 Id ipsum videtur, cujus a Gregorio Luronensi lib. IV, cap. 44, fit mentio his verbis: « Cum autem, inquit, contentio inter Guntramnum et Sigebertum reges verteretur, Guntramnus rex apud Parisios omnes episcopos regni sui congregat, ut inter utrosque, quid veritas haberet, ediscerent, etc. SIRMONDUS.--Cum in Gallia bellum civile recrudesceret, Guntramnus rex procreaverat ut Parisiis concilium celebraretur, si forte per sanctissimos episcopos res absque bello componi posset. Verum ubi semel res armis agi coepta fuit, ecclesiasticae leges omnino siluerunt. Ait Gregorius de gestis Francorum lib. IV cap. 47 et 48, his temporibus accidisse ut Chilpericus per filium suum Theodobertum Turonensibus, Pictaviensibus, atque aliarum civitatum ecclesiis magnam cladem intulerit. Hanc ille paucis perstringens, sic ait: « Vastat, evertit, ecclesias incendit, ministeria detrahit, clericos interficit, monasteria virorum dejicit, puellas deludit, et cuncta devastat; fuitque illo tempore pejor in ecclesiis gemitus, quam tempore persecutoris Diocletiani. » (Vide Baronium, anno 576.) [SEV. BINIUS.]

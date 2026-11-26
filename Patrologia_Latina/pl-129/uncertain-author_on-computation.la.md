@@ -1,17 +1,17 @@
 ---
-id: pl.129.956
-sigla: pl.129.on-computation
+id: pl.129.956.la
+work: pl.129.956
 title: "On Computation"
-work: "On Computation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/956.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # On Computation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 De computo
 ANONYMI LIBER DE COMPUTO.(Apud Muratori, Analect. tom. III, pag. 108.)
@@ -1155,5 +1154,5 @@ Incipit Versus Annus Solis continetur Quatuor temporibus, Ac deinde adimpletur D
 Reliqua desiderantur.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Deest cap. 25, de concurrentibus; exstat tamen in summario capitulorum. Forte At chorus astrorum Alia manu haec addita sunt. Confer ista cum iis, quae habent de isto concilio Beda, Baronius ad an. 198, et Labbe, tom. I Concil., pag. 596. Consulat lector egregiam de Paschali Latinorum Cyclo Dissertationem, editam ab immortalis memoriae viro Henrico Norisio S. R. E. cardinali, qui haec pluribus illustravit.

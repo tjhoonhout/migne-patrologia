@@ -1,17 +1,17 @@
 ---
-id: pl.148.3109
-sigla: pl.148.on-the-dissolution-of-oaths
+id: pl.148.3109.la
+work: pl.148.3109
 title: "On the Dissolution of Oaths"
-work: "On the Dissolution of Oaths"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3109.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On the Dissolution of Oaths
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 De solutione juramentorum
 BERNALDI DE SOLUTIONE JURAMENTORUM TRACTATUS.
@@ -69,5 +68,5 @@ Hic truncatus est codex integro quaternione octo paginarum exciso, ubi tam finis
 Observandum indubitanter praefixerunt. Hoc utique venerabilis papa Gregorius hujus nominis septimus in suo tempore fecit. Hunc B. Anselmus Lucensis episcopus in suo episcopatu imitari consuevit. Hoc etiam reverendissimus domnus noster papa Urbanus non dico Romanis, imo aliarum gentium presbyteris, item et monachis concessit. Quamdam etiam congregationem presbyterorum tali concessione generaliter donasse asseritur. Hanc ergo concessionem et alii vacantes presbyteri ab episcopis accipere non negligant, antequam tale officium circa poenitentes exercere praesumant. Nihil enim religioni nocebit, si cum auctoritate episcopi etiam illa humiliter agere studeamus, quae nos absolute ex officio nostro habere non dubitamus: quanto magis illud, quod canones nos absque jussione episcopi exercere non permittunt? Nec de praesumptione nos excusare poterimus, si deinceps, quae prohibita sunt, scienter et inobedienter usurpare tentabimus.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Colligi ex hisce verbis videtur, Waltherum hunc canonicum fuisse regularem, ac forte pariter in Raitenbuch, ad cujus collegii canonicos hunc aeque ac praecedentem tractatum fuisse perscriptum existimo. Per nostrates hic sive Blasianos vel omnes Constantiensis dioecesis subditos intelligi arbitror, quos Gregorius VII a praestito juramento absolvit. Vid. supra, col. 1219 et 1238. Dubium, an synodum Romanam ann. 1076 intelligat, num Urbanum II, ad cujus decretum, quod subditi fidem jurato datam principi Christiano, Deo ejusque sanctis adversanti et eorum praecepta violanti, servare non teneantur, provocat Gregorius IX in epistola ad praesules Apuliae missa; quod tamen nullibi alias se vidisse testatur Fleurius, Hist. Eccl. l. LXXIX, § 40. Verosimilius tamen Bernaldus hic potius agit de Ottone episcopo suo, quam de rege Henrico. Si Ughello fides (Ital. sacr., t. III, p. 77) , Raynerius ann. 1071 successit Petro, non quidem illi Simoniaco et deposito, sed alteri cognomini vere catholico, ad quem exstat Alexandri II epistola ann. 1067 (l. c., p. 76) . Fallacis hujus argumentationis novitas jam in praeviis observationibus proditur. Non est potestas ait Apostolus, (Rom. XIII) , nisi a Deo, quae autem sunt, a Deo ordinatae sunt; non ergo simpliciter ex humana adinventione. Genuinus Gelasii sensus patet ex integro loco citato, hic tamen decurtato; ita autem ille: Praesulibus rerum divinarum devotus colla submittis atque ab eis causas tuae salutis exspectas, inque sumendis coelestibus sacramentis, eisque ut competit, disponendis subdi te debere cognoscis religionis ordine potius quam praeesse; adeoque in iis, quae religionem attinent, seu ecclesiasticis, uti mox in sequentibus declarat, quod cognoscentes imperium ei superna dispositione collatum, legibus ejus ipsi quoque parent religionis antistites. Videantur de hoc argumento superius col. 1219 dicta. Ita Bernaldus ex fide scriptorum Francorum, Qua de re bene observat Pagius in Vita Zachariae papae ex Petro de Marca (l. III, Marcae Hispan., c. 4) id duntaxat de consilio et monito papae accipiendum, et Eginhardum in Annalibus sedis apostolicae auctoritatem adjunxisse Franciae procerum petitioni, et consensui, ne populi permissas suo arbitrio putent regum mutationes. Unde nullum hinc pro pontificum ad reges deponendos potestate argumentum extundi potest, cum cuncta haec consentiente tantum Franciae proceribus papa, non vero jubente, sive ex ejus auctoritate sint acta, vid. not. 1132 mox infra. Nec etiam quadrant huc adducta aliorum pontificum exempla, quae id unum evincunt, reges quoque a fidelium communione extorres fieri posse, si Ecclesiae decretis rebelles et contumaces existant, nequaquam propterea sua dignitate privari: quod certe memorati hic pontifices nunquam per sua etiam anathemata intenderunt. Valent haec utique de praelatorum ecclesiasticorum depositione, cum illi quoad officium suum quoque ab Ecclesia dependeant: inde tamen ad reges concludere neutiquam licet, Ecclesiae quidem aeque in spiritualibus subjectos, in exercitio tamen suae potestatis soli Deo rationem reddituros, ut probant superius jam ex SS. Ambrosio et Gregorio in observationibus adducta testimonia. Talia vero condonanda sunt Bernaldo, qui ex aevi sui genio scripsit. Recte his argumentis et exemplis contra refractarios episcopos jam supra, col. 1237, usus est Bernaldus. Vid. mox nota 1229. Scio haec passim ab aliis quoque narrari; at quid opus fuisset tali absolutione per Stephanum facienda, si Childericus auctoritate Zachariae ejus antecessoris depositus fuisset? Major itaque fides habenda videtur Theophani quamvis extero, qui quod domestici scriptores non audebant, in sua chronographia (ed. Paris., p. 338) candide testatur, Pippinum a perjurio in regem Childericum admisso fuisse absolutum a papa (BOUQUET. Collect., t. V, p. 187) . Id ad annum 871 refert Hermannus et Annales Metenses: quod tamen non a Joanne VIII, sed ab Adriano II factum esse affirmat Pagius. Gregorius II seu junior S. Bonifacium Moguntinum postea archipraesulem ann. 723 episcopum ordinavit, ab eoque fidelitatis juramentum exegit, quod refert Othlonus in illius Vita (MABILL. Acta SS. Saeculo III Bened., p. II, p. 36) , ubi tamen nihil notatur de petita istius relaxatione; imo id potius Gregorio III et Zachariae postmodum renovavit.

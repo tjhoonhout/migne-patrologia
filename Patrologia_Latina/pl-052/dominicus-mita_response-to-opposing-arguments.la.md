@@ -1,17 +1,17 @@
 ---
-id: pl.052.7043
-sigla: pl.52.response-to-opposing-arguments
+id: pl.052.7043.la
+work: pl.052.7043
 title: "Response to Opposing Arguments"
-work: "Response to Opposing Arguments"
 creator: "Dominicus Mita"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7043.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Response to Opposing Arguments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Dominicus Mita  
 **Series**: PL 52  
 **Columns**: 52  
-
 [52] {#pl.52.52}
 Responsio ad opposita
 AD OPPOSITA RESPONSIO.
@@ -27,47 +26,47 @@ Et quamquam ea quae a nobis de Vita et Actis B. Petri Chrysologi sincere scripta
 1. Primo igitur Petrum Chrysologum patria Ravennatem, et Ecclesiae Corneliae episcopum fuisse, et Blondus Forolivianus, et qui illum transcripsit, 1 Jacobus Philippus Bergom. eremitanus, et alii perpauci istorum sectatores affirmant. Sed ni Blondus consueta librariorum incuria male transcriptus habetur, illum toto coelo errasse aliorum attestationes indicant, qui e patria Corneliensi in archiepiscopum Ravennatem Petrum nostrum electum fuisse tradunt: ipseque Petrus sui ipsius testis omni exceptione major Foro Cornelii educatum, 2 sancte institutum, et sacris initiatum a sancto Cornelio illius sedis antistite constanter affirmat, sanctumque Projectum ob praecipuum sui evangelici patris amorem in episcopum ejusdem Fori Cornelii amabilius consecrat: quod utique facere nequivisset, si Chrysologus ipse Cornelianae Ecclesiae praesul exstitisset, ut cuicumque liquido constabit, qui sermonem illius in ordine 165, una cum nostris in eum observationibus, legere non dedignabitur.
 
 
-[0065D] {#pl.52.0065d}
+[65D] {#pl.52.65d}
 2. Apud Surium, Rabadan, et alios in Vita Chrysologi habetur, eumdem consecratum episcopum anno Domini 430, et post decennium abiisse. At venia impertienda est scriptoribus istis, cum haec apud Hieronymum Rubeum in prima Historiae Raven. editione legentes erraverint in verba magistri. Porro Rubeus ipse in altera ejusdem historiae editione errata corrigens electionem anno 433, et obitum anno 450, cautius veritate perquisita asseverasse legitur.
 3. Antequam Rubeus suam ederet Historiam, plerique homines vitam B. Petri Chrysol. ad Simmachi papae tempora producere non dubitarunt; cum scriptionem Petri episcopi Ravennatis duobus in conciliis sub eodem pontifice actis inspexissent, 3 quae etiam Petro nostro in mere posita erat: nihilominus Rubeus multum multaque legens, ut asseruit, veritatem nactus, non illum qui conciliis subscripsit Chrysologum, sed alium ab ipso Petrum fuisse demonstrat; et seriem antistitum Raven. Ecclesiae texens, Chrysologo decedenti anno Christi 450, Neonem suffectum usque ad an. 453 affirmat; Neoni Joannem usque ad annum 493, et Joanni Petrum II antistitem natione Raven., qui fuit vigesimus quartus archipraesul illius Ecclesiae, atque illis conciliis interfuit et subscripsit. 4 Id convincitur etiam sensu Baronii ex epistola in ordine 37 S. Leonis papae sub anno Domini 451, ad Neonem episcopum Raven. data, quod si tunc vixisset Chrysologus, non utique fuisset episcopus Neon. Ex aliis quoque non spernendis rationibus et conjecturis non paucis probat Rubeus supra vera fuisse, quae de tempore obitus B. Chrysologi narravimus, cui assentit Baronius, ad quos lectores remisisse sufficiat.
 
 
-[0067A] {#pl.52.0067a}
+[67A] {#pl.52.67a}
 4. At quae diximus prima facie nimis impugnare videntur ipsius Chrysologi verba dicentis sermone 145: Christus circa quingentos annos nativitatis suae causas praestat; ortus sui lites patitur. Ex quibus in margine ab eo qui primum sermonem edidit, fuit notatum, Chrysologi aetas. Nam si, dum haec ipse protulit verba, anni fore quingenti erant a virgineo partu, quis B. Chrysologum ad illud usque tempus vitam produxisse negaverit? Verumtamen si prudens lector advertat verba illa fuisse contra Eutychen et ejus haeresim ab Auctore nostro prolata, non alio opportuniori tempore quam dum virus id lethale per Dei Ecclesias serpere coeperat, hoc ipsum actum fuisse fatebitur: sed supra ostensum est hujusmodi haeresim ortam anno Christi 448, a concilio generali Chalcedon. sexcentorum triginta Patrum anno Christi 451 damnatam, et catholicam fidem roboratam exstitisse: unde quod anno 449 B. Petrus Eutycheti litteris rescripsit, eodem tempore populum concionibus instruxit. 5 Quod utique post annos quadraginta et ultra a dicto concilio Chalcedon. facere non distulisset. Circa quingentos annos merito dixit, ut de saeculo quingentesimi anni coepto ac dimidiato, quamquam nec dum completo, loqui videretur; prout ad ipsum Eutychetem rescribens simili verborum phrase usus videtur, cum dixit: Christi generatio post tot saecula disputatione temeraria ventilatur. Ita ut ad refellendum Eutychen longissimam centenarii numeri praecriptionem adhibens, locum amplificando, morem optimi oratoris usurpasse nemo non videat.
 
 
-[0067C] {#pl.52.0067c}
+[67C] {#pl.52.67c}
 5. Jussu S. Leonis papae ad Chalcedonense concilium adversus Eutychetis haeresim, praeter infra scriptam responsoriam, S. Chrysologum scripsisse, et manuscripta, et impressa multorum documenta testantur, ipsamque epistolam exstare, et ante acta illius concilii descriptam haberi plerique asseverant. Verum hujusce rei veritatem satis curiose perscrutatus solam ad Eutychetem Chrysologi responsoriam epistolam, de qua etiam omnes meminere historici, incipientem: Tristis legi tristes litteras, etc., reperire potui. Nec tamen tot scriptores alioqui veridicos in hoc omnino conjunctim errasse, sed vera licet involuta dixisse sum jugiter ratus. Quamobrem, haec quae saepius legens meditatus sum, quaeso, prudens lector attendat.
 
 
-[0067D] {#pl.52.0067d}
+[67D] {#pl.52.67d}
 6. constat apud omnes Eutychetem abbatem Constantinop. suam disseminasse haeresim circa an. Dom. 448, eoque tempore a Flaviano illius Augustae urbis episcopo synodum multorum Patrum fuisse coactam, ut pestifero pro viribus occurreret igni, contraque perfidum ac contumacem abbatem, et ejus haeresim canonice fuisse pronuntiatum. Quod pertinax Eutyches gravissime ferens ope Chrysaphi eunuchi, imperatoris cubiculo praefecti, ob peculiare odium Flaviano infensi, confictis rationibus apud S. Leonem pont. max. per litteras de eodem Flaviano conquestus obtinuit, ut sum. pontif. suis scriptis Flavianum corriperet. Caeterum pontifex brevi receptis a Flaviano epistolis, et totius causae legitimo processu habito, ipsum abbatem falsa scripsisse, et tamquam haereticum rite declaratum recteque damnatum exstitisse cognovit. Verumtamen quia de maxima fidei quaestione agebatur, et decretoria responsio sanctissimi in terris Christi vicarii a fidelibus exspectabatur, doctis Patribus de usu Ecclesiae catholicae deferentem beatissimum Leonem, ut quae sentirent audiret, Petrum Chrysologum vel Romam evocasse, quod credibilius est, 6 vel saltem processum et acta ad illum, tamquam ad sanctissimum et Latine omnium tunc temporis Patrum doctissimum Graecaeque linguae peritum, transmisisse, ut discusso processu, et tota quaestionis veritate indagata, quae sibi viderentur pro fidei comprobatione scriberet; idque Petrum praecipuum catholicae veritatis magistrum libentissime pro Ecclesia Dei fecisse, nemo mentis compos negabit.
 
 
-[0068B] {#pl.52.0068b}
+[68B] {#pl.52.68b}
 7. His tamen studiosus lector id opponat, quod in concil. Chalced. nusquam apparet epistolam Chrysolog., sed tantum sancti Leonis papae fuisse lectam, quin et ipse libenter subscribens dicam epist. illam sancti Leonis papae in ordine 10 incipientem Lectis dilectionis tuae litteris, etc., ab ipsomet Chrysologo fuisse in substantia compositam, ac divo Leoni oblatam: et ne peculiaris Ecclesiae praesul, sed universalis pastor, et qui B. Petri apostoli sedem tenebat in terris, ut congruum erat, veritatem fidei quaerentibus declararet, atque e via veritatis errantem corriperet, proprio sancti Leonis nomine fuisse scriptam, Flaviano episcopo transmissam, omnibus vero catholicis communem. Hinc forsan aliqui negarunt 7 ab ipso sancto Leone compositam, cum maxime stylo et doctrina a reliquis ipsius litteris distare videatur. Verumtamen in ea non animadvertentes acumen ingenii, sententiarum doctrinam et eloquentiam, sine ulla, ut arbitror, ratione non Chrysologo nostro, sed allis ascribere non dubitarunt.
 
 
-[0068D] {#pl.52.0068d}
+[68D] {#pl.52.68d}
 8. Non tamen inficior beatum Leonem doctorem maximum et elegantissimum acceptam a D. Petro Ravennate epistolam proprio transcripsisse stylo, et aliqua suo marte ascripsisse; nihilominus in ea non potuit divinum Chrysologi ingenium et ejus acumen omnino celari. Et haec est illa circularis epistola Flaviano data, et totius quaestionis ventilatae decretoria a concilio Chalced. 630, Patrum magna veneratione recepta, quam Petrum Chrysologum scripsisse tradunt auctores, 8 licet non bene se explicent, vel eorum scripta ad nostra tempora corrupta pervenerint. Haecque ex illis ingenii mei diuturna observatio, si adhuc sanam haud est nacta veritatem, fortasse aliquibus argumentum esse poterit, quo saniori judicio illam investigare aveant.
 
 
-[0069A] {#pl.52.0069a}
+[69A] {#pl.52.69a}
 9. Ex dictis de aetate D. Petri satis constat effigiem ipsius nostro tempore ex vero ab aliquibus non fuisse expressam, dum illam non virum quadragenarium, sed senem grandaevum repraesentare conspicimus; verumenimvero pictores errore eodem quo scriptores decepti, qui D. Petrum jam ferme centenarium decessisse litteris mandarunt, possent in aliqua parte excusari, si se virum nondum certe quinquagenarium pinxisse dicerent, sed jejuniis, oratione, vigiliis, studio, verberatione, ciliciis, laboribus et lacrymis usque eo extenuatum, ut septuagenarii potius imaginem prae se ferre videretur. Vera igitur et probata ipsius Chrysologi effigies opere vermiculato elaborata visitur Ravennae in testudine chori metropolitanae ecclesiae, quae virum venerabilem annorum 44 ad summum exprimere videtur, vivida facie, barba subrufa, et libellum prae manibus in signum singularis ejus doctrinae tenentem.
 
 
-[0069B] {#pl.52.0069b}
+[69B] {#pl.52.69b}
 10. Mirum, si vel dies obitus sanctissimi hujusce viri non esset in quaestione positus: alii enim, ut Petrus de Natalibus, et Baronius in Martyrologio Rom. ac Annal. Eccles., IV nonas Decembris obiisse edixerunt; alii vero, ut Rubeus, et mss. multa, III nonas ejusdem mensis decessisse scripserunt. At si foedere distinctionis procedamus, nullam prorsus contrarietatem lector offendet. Obiit siquidem D. P. Chrysologus IV nonas Decembris, prope meridiem, ante aram D. Cassiani in templo, ut habent monimenta nostra; at sacrum ejus cadaver nonnisi postera die vesperi fuit sepulturae mandatum; cumque vetus ecclesiae nostrae consuetudo perennis exstiterit annuum concelebrandi depositionis diem, quemadmodum et Ecclesia Ravennas, tunc nobiscum conveniens ad Rubei usque tempora id ipsum praestitisse liquet, facili negotio decipi potuere scriptores qui IV nonas litteris decessisse mandarunt, videntes eadem die ab his ecclesiis anniversarios honores D. Petro nostro deferri. Porro Ferrettus et Carrarius historici Ravennates, Floriusque noster, et pervetustum ecclesiae Imolen. ejusdem sancti Petri officium, diem obitus IV nonas, depositionis autem III, ut diximus, fuisse demonstrant; unde a nostris III, ab aliis IV nonas Decembris annua hujus sacri pontificii recolitur festivitas sancta.
 
 
-[0069D] {#pl.52.0069d}
+[69D] {#pl.52.69d}
 11. Quibusdam sciolis laconismum et breviloquium sanctissimi doctoris nostri haud integre probatum alioquin comperimus, quibus brevitatem distinguentes, alteram probandam, improbandam alteram esse dicimus: primamque esse quae subjectis rebus proportione respondet, 9 ubi tantum verborum est quantum ad subjectam sententiam necesse est exprimendam; hanc certe aliquam apud eruditos obscuritatem parere negamus. 10 Secundam vero inaequalem esse, et aliquo ad subjectae rei expressionem 11 carentem, illamque unam tenebras habere non dubitamus, de qua D. Aug. tract. 67 in Joan. inquit: Est ipsa brevitas altera obscuritas. At quis non videat brevitatem a Chrysologo in sermonibus adhibitam, ubi textus alterati corruptive non habentur, non solum subjectis rebus proportione adaequatam, 12 verum etiam dilucidam, acumine ornatam, et ingeniis eruditis tantopere aptam, ut eam improbare fatuum, si non impium, quisque sapiens judicare queat? Hocque genere dicendi grandiloquo cum ampla et sententiarum gravitate, et majestate verborum apte usum fuisse reor, quia Nazianzeni sensu, 13 Quidquid facile percipitur, facile quoque in contemptum venit; atque in omne quod desiderium nostrum fugit, cupiditatem exercet. Vel quia hoc genus virtute caeteris praestet, quemadmodum ea quae de Phocionis brevitate a Plutarcho in Politices scripta feruntur, id apta sunt indicare, dum ait 14 : Phocionis in dicendo brevitatem omnes admirabantur, quippe Polyeuctus Demosthenem aiebat esse oratorem amplissimum, Phocionem vero persuadendo gravissimum: brevissima enim ejus dictione uberrimas sententias contineri. Quamobrem Demosthenes caeteros non magnifaciens, solitus dicere traditur ut Phocionem surgere conspexisset: Verborum meorum gladius jam surgit. Haec paucula si antea scioli libero meditati fuissent intuitu, forsitan in ferendis judiciis cautiores exstitissent, nec in sua reprehensione reprehensibiles forent.
 
 
-[0070C] {#pl.52.0070c}
+[70C] {#pl.52.70c}
 12. Sermones D. Chrysologi numero centum viginti duo fuisse Sixtus Senensis, 15 et ejus in hac parte transcriptor Bellarminus tradiderunt 16 : et ni error in transcribendo fuit, codex Senensis truncus omnino fuerit oportet, cum in exemplaribus impressis et multis mss. centum septuaginta sex videantur; 17 quamquam ex illis quinque sunt, nempe serm. 53, 107, 128, 129 138 et 149, quos Chrysologum nostrum haud dictasse conjicimus, ut etiam in eos nostrae observationes demonstrant.
 13. Et haec pauca sunt, candide lector, quae in tanta vetustissimorum temporum, et variantium scriptorum obscuritate diuturnis investigata laboribus scrutator veritatis, non temerarius asseverator, divino afflante Spiritu ego, qui lynceus non sum, vix repe rire potui; quae in unum simpliciter collata, ut vides, ad Omnipotentis gloriam, B. Chrysologi venerationem, ac civium nostrorum spiritalem laetitiam, vel catervas, si quae futurae sint, contradicentium aequo animo exspectant, ut multiplicata disquisitione magis magisque summa veritas innotescat, cui una cum viris praeclara piaque cruditione praeditis perpetuo inhaerere valeam, et ob id aeternae immensaeque Veritati juges persolvam aeterna per saecula grates.
 
 
-[52] {#pl.52.52}
+[52] {#pl.52.52.2}
 Blond. l. de Italia Illustrata, reg. 6, ubi agit de Bergom. in suppl. Chron. lib. VI, ubi de Ravenna. Serm. 165. Notat., in c. Concilia sacerdotum, 17, dist., et d st. 96, c. Bene, § cumque lecta esset. Non Petrus Altinas, ut aliqui affirmant, licet et ipse concilio interfuerit. Serm. 145, et serm. 175. Leg. serm. 75, cum notat. Marcell. Comes in Chron, ait has litteras a S. Prosp. dictatas sancto Leoni papae. Id ipsum putavit Gennad. de Viris Illustr. cap. 84. Est in concil. Chalced. actio 2, pag. 204, in edit. Rom. an. 1609. Graece Latineque retulit Baron. in Annal. tom. VI, an. 449, et nos infra perscripsimus. Arist. de Arte Rhet. lib. III. Cic. l. II ad Quint. fratrem. Horat. ad Pison. de Arte poetica. Flor. in Ann., ubi de Chrysol. agit. Nazianz. orat. 16, de Pauperum Amore; Seneca epist. 76. Apud Granat. in Collect. moralis philosophiae tom. II, Eloq. Lib. IV, Bibl. sanctae. Descr. Ecclesiast., ubi de Petro Chrysol. In Bibl. Patrum quarta edit. tom. V, in princ., ubi de Pet. Chrysol. meminit Auct., dixit aliquos serm. non fuisse ab eodem dictatos.

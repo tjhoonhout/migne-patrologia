@@ -1,17 +1,17 @@
 ---
-id: pl.143.6343
-sigla: pl.143.sermon-on-the-passion-of-mark
+id: pl.143.6343.la
+work: pl.143.6343
 title: "Sermon on the Passion of Mark"
-work: "Sermon on the Passion of Mark"
 creator: "Leo of Atina"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6343.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Sermon on the Passion of Mark
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Leo of Atina  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Sermo de passione Marci
 DOMNI LEONIS SERMO DE PASSIONE BEATI MARCI.(UGHELLI, ubi supra, col. 433.)

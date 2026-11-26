@@ -1,17 +1,17 @@
 ---
-id: pl.042.2717
-sigla: pl.42.against-five-heresies
+id: pl.042.2717.la
+work: pl.042.2717
 title: "Against Five Heresies"
-work: "Against Five Heresies"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2717.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Against Five Heresies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Adversus V haereses
 ADVERSUS QUINQUE HAERESES, SEU CONTRA QUINQUE HOSTIUM GENERA, TRACTATUS.
@@ -87,5 +86,5 @@ CAPUT VIII.
 10. Conclusio. Audistis Patrem quid dixerit de Filio, audistis Filium quid de Patre dixerit vel de se. Si quis vobis evangelizaverit praeter id quod accepistis, anathema sit (Galat. I, 8) . Diximus de Patre et Filio quod potuimus, et quantum potuimus, si tamen aliquid digne potuimus. De Spiritu sancto tacuimus, sed non eum separavimus; quidquid enim de Patre et Filio diximus, etiam de Spiritu sancto diximus. Est enim in illis et cum illis aequalis et unus, non minor, aut tertius deus. Quid aliud dicam fatigatis fatigatus? Qui Spiritum sanctum a Patre et Filio aeternitate et substantia vel communione separat, et qui negat Spiritum sanctum non esse Patris et Filii, plenus est spiritu immundo, vacuus Spiritu sancto. Ideo enim Deus dicitur charitas (I Joan. IV, 8) , quia non partibus dividit unitatem, sed ineffabiliter coagulat Trinitatem. Ipsa est enim Trinitas unus Deus, turris fortitudinis a facie inimici (Psal. LX, 4) , qui in se credentes custodit in saecula saeculorum. Amen.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Comparavimus eas omnes editiones initio Retract. et Confess., t. 1, memoratas. M. Alias: Ad compellendum non potest esse molestus exactor, quando ad reddendum, etc. Plures Mss., non quasi fulgens vitrea terreat armatura. Mss., forma munitum. Plures Mss., Deum. Antiquiores Mss.: volventis fluctuosissimas undas. Turonensis Ms., Ipse inimicis suis, dum persequeretur ab eis. Aliquot Mss., acutior. At quidam alii, altior. Quidam Mss., et verum. Aliqui, et bonum. Mss., Dominum. Aliquot Mss., fidelibus hominibus. Alias, Deum. Alias, Spiritus sanctus. Alias, Vadam. Alias, Quid. Id uncis inclusum abest a Mss. Beda et Mss., et quid agis. Beda et antiquiores Mss. omittunt, per Apostolos. Mss., non abhorret. Colbertinus codex, fatigari. Quidam Mss., mundo. Mss., ubi mihi estis. Vid. Aug. enarr. 2 in Psal. XXI, n. 30; et serm. 358, n. 2. Plures Mss., o aequitas? Plures Mss., minutias. Mss. omittunt, et jocularia. Quatuor Mss., perit. Quidam Ms., in malum. Plures Mss., nubecula tonat. Quidam Ms., sed quaere et vide divinitatem. Sequere, Domine, etc. Plures Mss., ducem. Plerique editi ferunt: Gratias tibi, Deus; gratias tibi, vera et una Trinitas, una et trina Veritas, trina et una Unitas. Gratias tibi, Deus Pater, qui et Filium, etc. Locum hunc restituimus ex Hincmaro, Remensi Archiepiscopo, qui cum pervetustissimos codices consuluisset, ait interpolationem istam nono seculo irrepsisse. Tunc eam soli exhibebant falsatus codex Carolo Calvo oblatus et noviter scripti quaterniones qui ex eodem coenoso fonte manaverant. Vid. Hincmar. de non Trina Deit., et P. Germonii Disceptationes Diplom., De Arte discern. diplomata, cap. 3 et seqq. [M.] Spelunca haec intelligenda Arianorum Ecclesia, ut in sequenti sermone, cap. 22. Quia baptizandus interrogatus an esset christianus, respondebat se non esse. Hinc Augustinus contra Donatistas enarr. in Psal. XXXIX, n. 1, et in Psal. CXLV, n. 16. Editi, iniquum. Melius Mss., mimicum. Vide supra, col 1113, lin. 52.

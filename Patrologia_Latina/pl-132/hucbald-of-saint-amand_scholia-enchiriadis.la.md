@@ -1,17 +1,17 @@
 ---
-id: pl.132.5887
-sigla: pl.132.scholia-enchiriadis
+id: pl.132.5887.la
+work: pl.132.5887
 title: "Scholia Enchiriadis"
-work: "Scholia Enchiriadis"
 creator: "Hucbald of Saint-Amand"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5887.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Scholia Enchiriadis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Hucbald of Saint-Amand  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Scholia enchiriadis
 INCIPIUNT SCHOLIA ENCHIRIADIS
@@ -27,12 +26,12 @@ INCIPIUNT SCHOLIA ENCHIRIADIS
 ### DE ARTE MUSICA.
 
 
-[0981] {#pl.132.0981}
+[981] {#pl.132.981}
 DE ARTE MUSICA.
 Discipulus. Musica quid est?
 
 
-[0981D] {#pl.132.0981d}
+[981D] {#pl.132.981d}
 Magister. Bene modulandi scientia.
 M. Melos suavi sono moderari. Sed haec quantum
 D. Bene modulari quid est?
@@ -41,11 +40,11 @@ D. Ita puto.
 M. Recte putas, non nisi bono usu dulcia mela bene fieri: nec rursum sacris melis bene uti, si sine disciplina injucundius proferantur. Quocirca cum ecclesiasticis canticis haec disciplina vel maxime necessaria sit, ne incuria vel imperitia deturpentur, videamus, quibus rebus opus sit ad bene modulandi facultatem.
 
 
-[0982D] {#pl.132.0982d}
+[982D] {#pl.132.982d}
 D. Video plura esse, quae cantorem observare oporteat; quae si non noverit, peritus esse non poerit. Sed tuum est, haec certius exponere.
 
 
-[0983A] {#pl.132.0983a}
+[983A] {#pl.132.983a}
 M. Alia sunt, quae sibi sonorum proprietas postulat; alia, quae numerositatis poscit ratio: alia, quibus extrinsecus occurrentibus disciplina canendi sese apte conformat.
 D. Hi soni qui sunt?
 M. Sonos hic phthongos dicimus, id est, voculas in canore concordes, quae sunt harmoniae elementa. Etenim sicut loquela litteris, ita constat phthongis harmonia.
@@ -55,67 +54,67 @@ D. Quomodo fit haec absonia in phthongis?
 M. Si aut ignavius pronuntientur, aut acutius, quam oportet. Primo namque hoc vitio in humanis vocibus et sonorum qualitas, et tota laeditur cantilena. Quod fit, ubi, quod canitur, aut segni remissione gravescit, aut non rite in sursum cogitur. Quod vitium in quibuslibet musicis instrumentis nequit fieri; eo quod, disposito semel phthongorum ordine, vox sua sonis singulis manet. Alia fit dissonantia, quando sonus a sono falso metitur, id est, alius pro alio. Tertia dissonantia fit, quando sonus non respondet sono, quoto loco oportet. Et haec duo vitia ex eadem quidem causa nascuntur; sed in hoc differunt, quod illud in eadem fit neuma, hoc vero in praecinendo et respondendo.
 
 
-[0983B] {#pl.132.0983b}
+[983B] {#pl.132.983b}
 D. Haec duo vitia quomodo eveniant, expone.
 M. Quatuor sonitibus competenter sibi diversis dum constet harmonia, quisque in suo tantum ordine propriam retinet qualitatem, nec in sua sede alteri dat locum: quorum seriem puto jam notam tenes.
 
 
-[0983C] {#pl.132.0983c}
+[983C] {#pl.132.983c}
 D. Tuae potius insinuationi omnia committo: eos sonos te canente audiam.
 M. Ecce canam:
 Sic se in iusum habent.
 Sic se in sursum habent.
 
 
-[0983D] {#pl.132.0983d}
+[983D] {#pl.132.983d}
 Indita sunt eis antiquitus nomina, Primo, id est, gravissimo, Protos vel archoos: Secundo Deuteros, qui tono distat a Proto: Tertio Tritos, qui semitonio distat a Deutero: Quarto Tetrardos, qui rursus a Trito tono distinguitur. Signis quoque hujusmodi notantur, Primo est nota F dasian, inclinum S. ad caput, ita . Secundo c. versum ad caput, ita . Tertio iota simplex et inclinum, ita /. Quarto c. supinum ad caput, ita .
 D. Quomodo his quatuor tantum harmonia, ac non potius sonorum constat multitudine?
 M. Videlicet innumerabiles sunt cantilenarum soni. Sed quaternis et quaternis ejusdem conditionis in levando et deponendo sese consequentibus sonorum pluralitas accrescit; id quoque me canente proba: .
 
 
-[0984A] {#pl.132.0984a}
+[984A] {#pl.132.984a}
 Sic ergo in omni concordi sonorum serie per haec veluti tetrachorda et in sursum cantilena, et in iusum vadit, et quaternae socialiter sibi diversae voculae tamdiu competente sibi successione cohaerent, donec vel nimium attenuatae deficiant, vel gravatione conticescant. Praeterea soni singuli ex praedictis quatuor suis tetrachordis praesident suis item pentachordis. Tetrachordis scilicet, dum per unumquemque eorum quaterni in ordine deponuntur ita:
 
 
-[0984B] {#pl.132.0984b}
+[984B] {#pl.132.984b}
 Pentachordis autem: dum uno ad superiorem partem addito, idem fit primus, qui et extremus ita:
 
 
-[0984D] {#pl.132.0984d}
+[984D] {#pl.132.984d}
 Quod itaque sono archoo incipit ac finitur, Pentachordum primum vocamus, et constat duobus tonis, semitonio et tono. Quod sono deutero, pentachordum secundum; et constat tribus tonis et semitonio. Quod sono / trito, pentachordum tertium; et constat semitonio atque tribus tonis. Quod sono tetrardo, pentachordum quartum; et constat tono ac semitonio, et duobus tonis.
 D. Quid vero semitonium?
 M. Semitonia vel limmata dicimus non plena sonorum spatia: quae tamen suo loco posita et suam sonis proprietatem tribuunt, et in concordiae suavitate cantilenam continent; non suo autem loco posita, dissentire faciunt mela. Nam sciendum, in sonorum serie tunc naturalem ordinari qualitatem, dum naturali ad invicem spatio metiuntur. At si falso metiatur sonus a sono, in aliam mox qualitatem migrat, ceptumque transvertit ordinem. Et haec ex supradictis duobus vitiis prior dissonantia est.
 
 
-[0985A] {#pl.132.0985a}
+[985A] {#pl.132.985a}
 D. Lucida, quaeso, exemplificatione aperias, qualiter hujusmodi absonia sese habeat?
 M. Tentabo, prout possum, tu attentus adsis. Sonus deuterus cum semper intervallo semitonii subjugatur trito /; tritus vero a superiore sui parte tetrardo, deuterus vero ab inferiore parte sui habeat (protum) ita: notabis in quolibet tetrachordo hos duos phthongos tetrardum et protum. Si enim ascendendo in sursum proxime post protum sonum metiatur tritus, veluti post deuterum, haec una erit absonia. Item si descendendo in jusum proxime post tetrardum sonum metiatur deuterus, veluti post / tritum, haec altera erit absonia.
 
 
-[0985B] {#pl.132.0985b}
+[985B] {#pl.132.985b}
 D. Qualiter?
 M. Dic recensendo in sursum pentachordum a tetrardo, ut eisdem descendas gradibus.
 
 
-[0985C] {#pl.132.0985c}
+[985C] {#pl.132.985c}
 D. Dixi.
 M. Idem et ergo dicam: mox subjungens aliud, ubi aliquid a priori ordine transmutetur, videlicet loco tertio, quasi post deuterum, metiendo tritum, ita Num quidnam sentis, haec gemina pentachorda ad invicem non consentire?
 
 
-[0985D] {#pl.132.0985d}
+[985D] {#pl.132.985d}
 D. Sentio plane, et deprehendo, non redire pentachordum secundum ordinem, quo coeptum est.
 
 
-[0986A] {#pl.132.0986a}
+[986A] {#pl.132.986a}
 M. Ita est: a tetrardo enim incipiens, in archoon devenit, quia in priori latere non pervenit ad mensuram deuteri ; sed breviori intervallo sonus / tritus loco deuteri mensuratur, quod linea non paginula interjecta designat. Dic etiam pentachordum a proto
 
 
-[0986B] {#pl.132.0986b}
+[986B] {#pl.132.986b}
 D. Dixi.
 M. Dicam et ego hoc idem; dehinc paululum ab hoc ordine declinans in sequenti latere deuterum sonum tetrardo quasi trito / subjungam ita:
 
 
-[0986C] {#pl.132.0986c}
+[986C] {#pl.132.986c}
 Sensisti, et hic pentachordum ab ordine declinasse, nec reverti, ut cepit?
 D. Sensi utique.
 M. Vides ne proto sono inchoatum tetrardo finiri?
@@ -123,72 +122,72 @@ D. Prorsus video.
 M. Attente etiam, quomodo, si utrumque latus per haec non plena intervalla laesero, rursus ad sonum, a quo coepit, redeat? Sit pentachordum tetrardi
 
 
-[0986D] {#pl.132.0986d}
+[986D] {#pl.132.986d}
 Hoccine sensui tuo patuit?
 D. Patet prorsus et describendo oculis, et sonando auribus, in neutro latere ordinem perstitisse.
 M. Limmata ergo haec non plena spatia vocari solent, et per ea interdum idem modus a modo transfertur, vel per eadem restituitur. Sicut in cantibus satis observari poterit.
 
 
-[0987A] {#pl.132.0987a}
+[987A] {#pl.132.987a}
 D. Num pro vitiis ea reputabimus?
 M. Vitia nimirum sunt. Sed sicut barbarismi et soloecismi metris plerumque figuraliter intermiscentur, ita limmata interdum de industria cantibus inseruntur. Sed adhuc alia videamus. Tertia enim fit absonia primae contraria: utpote si in priore latere a deutero veluti a proto alius metiatur deuter abusivo spatio, id est, justo longiore. Sit itaque rursus pentachordum tetrardi, cui haec vitii species subjungatur.
 
 
-[0987B] {#pl.132.0987b}
+[987B] {#pl.132.987b}
 D. Deprehendo et absoniam istam.
 M. Vide et quartam absoniae formam in hoc genere, quae est contraria secundae, id est, si in sequenti latere / a trito quasi a tetrardo tritus alius metiatur. Sit pentachordum a proto:
 
 
-[0987C] {#pl.132.0987c}
+[987C] {#pl.132.987c}
 D. Et id dinosco, quia pro eo, quod a / trito sono deuterus metiretur, abusive tritus a / trito, quasi a tetrardo longiori, quam oportuit, spatio metiatur.
 M. Quod si etiam tale pentachordum subjungamus, quod his vitiis utroque laedatur latere, hujus modi absonia erit. Sit pentachordum tetrardi:
 
 
-[0987D] {#pl.132.0987d}
+[987D] {#pl.132.987d}
 D. Absonum certe, nec suave quid resonas.
 M. Hoc ergo intellecto, qualiter sonus a sono falso metitur, videamus, quomodo et hoc eveniat ut si, quotis locis oportet, soni ad sonos non respondeant, concordantia ad invicem mela non resonent.
 
 
-[0988A] {#pl.132.0988a}
+[988A] {#pl.132.988a}
 D. Et id utique posco.
 M. Huc, inquam, ades, ac vide, quomodo in tetrachordis vel pentachordis quaternae varietatis ordo disponitur, ut quotus ab alio quolibet constet sonus, liquido contempleris. Nam sicut in coloribus, si sint quaterni et quaterni locati ex ordine, in lineaque dispositi, verbi gratia, rubeus, viridis, gilbus, niger, necesse est, ut quisque color tribus aliis interpositis per quintana loca reperiatur: ita et in sonis evenit, ut dum sese nova semper iteratione consequuntur, cuique in utramque partem quintis locis a suo compare respondeatur.
 
 
-[0988B] {#pl.132.0988b}
+[988B] {#pl.132.988b}
 D. Quomodo, inquis, compares, qui acumine et gravitate dispares sunt?
 M. Acumine quidem sunt et gravitate differentes, quadam tamen sibi sunt naturali socialitate concordes, Deinde sonus quisque, quem in hoc aut illo latere secundum habet, in alio latere habet quartum: quem tertium in hoc latere, eumdem tertium in alio. Sed haec dixerim juxta quod in continuatione tetrachordorum quaternae varietatis ordo disponitur.
 D. Ad dignoscendum autem, quis sonus ille vel ille sit, velim cognoscere in singulis suae proprietatem qualitatis.
 M. Jure id poscis. Etenim luculenta prius sonorum proprietatis qualitate, minus erratur in caeteris. Sed haec posse dignoscere, facile exercitatione obtinebitur. Ergo sume aliquid canere, quod in sonum, verbi gratia, archum finiat. Aliud mox subjungendum, quod ab eodem sono incipiat, vel a suo compare superiore sive inferiore; sive inchoet a sono tetrardo, aut a sono deutero. Igitur nisi id, quod subjungendum est, et sono archoo incipit, aut aequale ponas cum finali sono praecedentis meli, eodem dumtaxat archoo aut quinto loco superius, seu quinto loco inferius. Id autem quod a sono tetrardo inchoat, aut secundo loco inferius, aut tertio loco superius. Porro id quod a sono / trito inchoat, aut tertio loco inferius, aut tertio loco superius. At vero illud quod a sono deutero incipit, aut secundo superius, aut quarto loco inferius, ad subjectam sonorum descriptionem; minime id, quod subsequitur, concordare potest cum eo, quod praecedit.
 
 
-[0988D] {#pl.132.0988d}
+[988D] {#pl.132.988d}
 Et in omnibus sonis idem evenit, ut scilicet in uno concordiae corpore convenire nequeat, quod subinfertur, quodque praecinitur, si supra vel infra mutuo copulentur, qua finem hujus et initium illius mensura propria metitur. Quapropter ubi oportet, ut haec concordia observetur, necesse est, finientes et incipientes soni naturali ad invicem ordine metiantur, ubi vero id negligitur, vel opus non est observari, in semetipsis quidem, quae canuntur. sonis concordibus ire possunt: sibimet vero subjuncta concordabiliter ad invicem uniri non possunt, sed cantoris peritiae esse debet ad sciendum, ubi aliud post aliud concorditer subjungi conveniat, vel ubi necesse non sit. Et de hac quoque discrepantia satis dictum. Sciendum tamen, quod prima concordatio haec est, quae fit praefato modo ad meli ductum. Altera est concordatio paulo minor, dum vel elationis difficultatem mitigare volentes, vel submissiorem gravitatem erigere, aut in sursum aut in jusum quintana transpositione subjungimus. Est et tertia concordatio, quae fit octava regione sonorum, id est, dum in novam vocem vel acutiorem melos mutamus. Atque his collationibus cantionum quaedam unanimitas servari potest, aliter autem non potest, nisi forte ex integro melum quodlibet in modum alium transponendo mutetur. Si melum quodlibet in eadem sonorum serie unius aut duorum seu trium sonorum spatio acutius aut gravius transposueris, simul etiam tropi modus in aliam speciem migrat.
 
 
-[0989B] {#pl.132.0989b}
+[989B] {#pl.132.989b}
 D. Da exemplum hujus migrationis.
 M. Quomodo si tetrachorda vel pentachorda quina in ordine cecinero hoc modo:
 
 
-[0989C] {#pl.132.0989c}
+[989C] {#pl.132.989c}
 Quemadmodum, inquam, ita canendo proti modi pentachordum uno spatio acutius factum in deuteri pentachordum mutatur, a deutero in tritum transit, a trito in tetrardum, a tetrardo rursus redit in protum: ita quidquid uno vel duobus seu tribus tonis ex integro altius graviusque transposueris, simul in modum alium transmutabitur.
 
 
-[0989D] {#pl.132.0989d}
+[989D] {#pl.132.989d}
 Exempli gratia, usitata neuma regularis ad primum tonum haec est:
 Ergo hujus neumae regularis si totam constitutionem uno spatio altiorem fecero, mox ex proto tono deuterus fiet. Similiter a deutero transposita, in tritum modum deveniet. Rursus a trito tono si uno levetur spatio, tetrardus succedit. Adhuc unius spatii acumen si acceperit, protus denuo nascitur. Quid si descriptiunculis quoque haec eadem exemplificarentur, nonne apertiora quaeque fierent, veluti posita sub aspectum?
 
 
-[0990A] {#pl.132.0990a}
+[990A] {#pl.132.990a}
 D. Ita nimirum est.
 M. Quinas ergo descriptiunculas linealiter disponamus, quae gradatim sibi cohaerentes hujusmodi tonorum transpositiones exprimant hoc modo:
 
 
-[0990B] {#pl.132.0990b}
+[990B] {#pl.132.990b}
 Prima descriptiuncula proti modi , secunda deuteri , tertia triti / quarta retrardi ; quinta rursus ejusdem quae prima. Atque ad hunc modum, ut dictum est, quodcumque melum transposueris, in aliam modi speciem mox vertetur. Et si major sit tropi mutatio, major quoque tropus erit, in quemcumque fuerit transmutatus.
 
 
-[0990D] {#pl.132.0990d}
+[990D] {#pl.132.990d}
 Tropi autem vel modi sunt, quos abusive tonos dicunt. Quorum singulorum differentiam numerumque puto jam didiceris.
 D. Atqui didici.
 M. Dic mela quaelibet ad primum modum, ad secundum quoque et reliquos.
@@ -196,7 +195,7 @@ D. Ecce modus primus. Ecce secundus. En tertius. En etiam quartus.
 M. Dic nunc, quomodo quadam diversitate ab invicem differre auribus judicantur, quae sit causa diversitatis?
 
 
-[0991A] {#pl.132.0991a}
+[991A] {#pl.132.991a}
 D. Diversi quidem ab invicem discernibili quadam suae proprietatis specie sentiuntur. Sed qua ex causa eveniat, miror.
 M. Ut hoc aliquantulum patere incipiat, da tetrachordum, vel certe pentachordum primum.
 D. Ecce cecini.
@@ -205,7 +204,7 @@ D. Sic equidem video.
 M. Da nunc aliud pentachordum, quod sit uno spatio altius, incipiens a sono deutero, et in eo consistens.
 
 
-[0991B] {#pl.132.0991b}
+[991B] {#pl.132.991b}
 D. Et hoc ita canitur:
 M. Cane et mela modi deuteri, et confer cum sono deutero, si in ipso forte finiantur.
 D. Faciunt utique. /
@@ -217,7 +216,7 @@ M. Da nunc altius spatiis tribus, id est / a sono tetrardo pentachordum quartum.
 D. Id hoc modo fit:
 
 
-[0991C] {#pl.132.0991c}
+[991C] {#pl.132.991c}
 M. Vide nunc tetrardos modos, an eos sentias / in tetrardo sono consistere.
 D. Sentio verissime.
 M. Da nunc pentachordum quintum, et rursus novo tetrachordo idem sonorum ordo modorumque revertitur.
@@ -226,38 +225,38 @@ M. Virtus ergo sonorum quaeque mela modificat. Quapropter nota nunc tibi in quat
 D. Haec quidem utcumque videre me videor. Miror autem, cum octo computari soleant, tu his sonis non magis quam quatuor procreari dixeris.
 
 
-[0991D] {#pl.132.0991d}
+[991D] {#pl.132.991d}
 M. Octo constat modos nos solere computare, ita tamen, ut bini modi, id est, major cum minore a singulis in tetrachordo sonitibus moderentur, et ob hoc uni deputentur modo, qui eodem reguntur sono, scilicet archoo vel proto, autentus protus et plagis: deutero deuterus autentus et plagis: / trito autentus tritus et plagis: tetrardo tetrardus autentus et plagis. Sane autentum dicimus auctoralem, plagin subjugalem seu lateralem. Sic igitur singuli et suae proprietatis qualitate sunt dinoscibiles, et suis quique tetrachordis et pentachordis praesident, et, ut dictum est, tonos modosve discernunt.
 
 
-[0992A] {#pl.132.0992a}
+[992A] {#pl.132.992a}
 D. Ergone solius soni finalis virtus quemlibet modum efficit, ut ob id tropus vel modus illius aut illius soni dicendus sit, quod in eo finis meli constiterit?
 M. Praecipue quidem videtur vis cujuslibet tropi ob id in quolibet finali sono consistere, quod in eo tropus finiendo constiterit; additur hoc tamen, quod sonus idem finalis et sociales sui frequentiores in commatum vel colorum fine versantur. Sociales autem suos quisque sonus non solum quintis habet regionibus, sed et quartis locis alios sibi quaerit compares, qui tertiae symphoniae locus est. Itaque in particulis, quae membra sunt cantionis, pene semper cola vel commata has in levando aut in deponendo sonorum socialitates petunt, et in eas vel arsis quaerit attingere, vel thesis. Exemplorum satis legitima mela adferunt, quae ne longius quaeramus, aspice quam in manibus tenemus neumam regularem, vel particulam, quam duo commata perficiunt.
 
 
-[0992B] {#pl.132.0992b}
+[992B] {#pl.132.992b}
 Ac vide, quomodo in quartos sonos utriusque commatis positio vergat, et particula a quo sono initium levat, in eumdem in fine deponat. Cola autem dicimus majores particulas, duo seu tria vel plura commata continentes, quae etiam opportunas quasdam sui distinctiones praebent. Porro commata, sibi in levationibus ac positionibus cohaerentia, colon peragunt; tamen est interdum, ubi indifferenter colon sive comma dici potest.
 
 
-[0992C] {#pl.132.0992c}
+[992C] {#pl.132.992c}
 D. Quid inter se majores minoresve toni differunt, eodem quidem sono finiti, eodem gubernati?
 M. Quae super his dicenda sunt, commodius dicemus, si prius proprias sonorum notulas describamus. Decem et octo namque sonis notas ponimus, id est, tetrachordis quatuor, et dimidio tetrachordo. Primum quidem, quod est humilius, grave tetrachordum nuncupamus, secundum finale, tertium superius, quartum excellens. Sane illas voculas, quas finales vocamus, eis notulis designamus, quas supra descripsimus, ita ; graves autem eisdem fere, sed retro spectantibus figuris, ita ; Superiores gyratis in jusum finalibus, ita ; Excellentes gyratis in jusum gravibus, ita . Tritus sonus excipitur, qui in gravibus habet N inclinum N; in superioribus N versum et inclinum ; in excellentibus iota transfixum X. Residuas binas voces jacentibus notis exprimimus qui in ordine disponantur ita:
 
 
-[0991] {#pl.132.0991}
+[991] {#pl.132.991}
 D. Unde possum dinoscere, qui sint finales, qui superiores, vel illius aut illius ordinis?
 
 
-[0991D] {#pl.132.0991d}
+[991D] {#pl.132.991d.2}
 M. Omne musicum ad aliquid esse constat: nam nec sonus musicus esse potest sine adjunctione alterius soni, ad quem naturali spatio musicum sonat. Sicut ergo ad aliquid per se non intelligitur, ita cum aliquot soni absolute numerantur, nec superiores jure possunt, nec finales dici, seu alterius cujusque ordinis. Sed cum necesse sit, ut, quidquid rite canitur, altius graviusque in uno ipsorum quatuor finiatur, in quolibet eorum finiendum est, ipse cum caeteris sui tetrachordi sonitibus finalis obtinet nomen. Et hinc alia tetrachorda sumunt ordinem. Ab eodem etiam sono, ut sit major tonus aut minor, mensuram accipit. Cum enim inferiorem quemque tonum non quinto loco valeamus altiorem ponere, et superiorem quinto loco graviorem, ut supra monstratum est, profecto non secundum id superior dicitur aut inferior, quod altius aut inferius alter canatur ab altero; sed secundum id, quo sese utrique toni ad sonum finalem habent; habent autem hoc modo. A finali sono aequalis potestas est minori tono in superiora atque inferiora, id est, in utroque latere pertingendi usque ad sonos quintos. Non quod semper id eveniat, sed quod haec spatii ejus sit potestas. Jam vero si ad superiorem partem quintum sonum systemate transierit, majori tono deputari solet. Major autem systematis duplum habet spatium in superioribus, id est usque in nonum sonum.
 
 
-[0993B] {#pl.132.0993b}
+[993B] {#pl.132.993b}
 D. Systema quid est?
 M. In colis vel commatibus diastemata dicimus, systemata in particulis perfectioribus, seu tota periodo. Nam diastema est spatium quodlibet sonorum, quo particula complectitur, id est quo acuta et gravior vox includitur: systema totius spatium meli. Item systemata sunt species tetrachordorum, pentachordorum, octochordorum, quae modis singulis suas dant species 1 .
 
 
-[0993C] {#pl.132.0993c}
+[993C] {#pl.132.993c}
 D. Quare unum tetrachordum sub finalibus sonis constituitur, super finales duo?
 M. Quia sive altiore sive submissiore voce canatur quodlibet simplex ac legitimum melos, nonnisi ad quintum sonum a finali suo deponitur, nec nisi in nonum usque ascendit.
 Et hactenus de discrepantiarum generibus devitandis superius dicta terminata sunt: nunc deinde quae pro exornatione melodiae donante Deo dicenda sunt, prosequemur. Ac inprimis videndum, ut numerose quodlibet melum promatur.
@@ -265,45 +264,45 @@ D. Quid est numerose canere?
 M. Ut attendatur, ubi productioribus, ubi brevioribus morulis utendum sit. Quatenus uti quae syllabae breves, quae sunt longae, attenditur; ita qui soni producti quique correpti esse debeant, ut ea, quae diu, ad ea, quae non diu, legitime concurrant; et veluti metricis pedibus cantilena plaudatur. Age canamus exercitii usu; plaudam pedes ego in praecinendo, tu sequendo imitabere. 2
 
 
-[0993D] {#pl.132.0993d}
+[993D] {#pl.132.993d}
 Ego sum via veritas et vita Alleluia Alleluia.
 Solae in tribus membris ultimae longae, reliquae breves sunt. Sic itaque numerose est canere, longis brevibusque sonis ratas morulas metiri, nec per loca protrahere vel contrahere magis quam oportet, sed infra scandendi legem vocem continere, ut possit melum ea finiri mora, qua cepit. Verum si aliquotiens causa variationis mutare moram velle, id est, circa initium aut finem protensiorem vel incitatiorem cursum facere, duplo id feceris, id est, ut productam moram in duplo correptiore seu correptam immutes, duplo longiore.
 
 
-[0994A] {#pl.132.0994a}
+[994A] {#pl.132.994a}
 D. Puto, tentare horum quaeque expedit, et in usum vertere.
 M. Recte putas: ob hoc sumamus melum quod vis canere, nunc correptius, nunc productius; ita ut morulae, quae nunc sunt productae correptis suis, nunc item fiant pro correptis ad eas, quae fuerint productiores se. Canamus modo: prima fit mora correptior, subjungatur producta, tunc correpta iterum. 3
 
 
-[0994B] {#pl.132.0994b}
+[994B] {#pl.132.994b}
 Ego sum via veritas et vita Alleluia Alleluia 4 .
 Haec igitur numerositatis ratio doctam semper cantionem decet, et hac maxima sui dignitate ornatur, sive tractim sive cursim canatur, sive ab uno seu a pluribus. Fit quoque, ut dum numerose canendo alius alio nec plus nec minus protrahit aut contrahit, quasi ex uno ore vox multitudinis audiatur. Item in alternando seu respondendo per eamdem numerositatem non minus morae concordia servanda est, quam sonorum.
 
 
-[0994C] {#pl.132.0994c}
+[994C] {#pl.132.994c}
 D. Quomodo per moras oportet, ut cantiones concordent?
 M. Concordabilis cantionum copulatio, qualiter per propriam quorumque sonorum sedem eveniat, supra monstratum est; morarum vero concordia fit, si id, quod subjungendum est, aut aequali mora respondeat, seu pro competenti causa duplo longiore mora, aut duplo breviore.
 D. Constat peritae cantioni accidere omnia, quae praedicta sunt. Prosequere, si qua adhuc bonae modulationi necessaria sunt.
 M. Observandam quoque dico distinctionum rationem, id est, ut scias, quid cohaerere conveniat, quid disjungi. Videndum etiam, quae mora illi aut illi melo conveniat. Nam hoc quidem melum celerius cantari convenit, illud vero morosius pronuntiatum fit suavius. Quod mox dinosci valet ex ipsa factura meli, utrum sit levibus gravibusve neumis composita. Ergo moram, quae cuique melo conveniat, aptam exhibebis duntaxat secundum temporis ac loci et causae cujuslibet extrinsecus occurrentis rationem: ipsam etiam altitudinem ad congruentiam morae cum apertis et suavibus neumis. Atque hujusmodi observationibus honestam beneque moratam musicam moderabis. Praeterea congrua symphoniarum commistio maximam suavitatem cantilenis adjiciet.
 
 
-[0996A] {#pl.132.0996a}
+[996A] {#pl.132.996a}
 Finit pars prima.
 
 ### INCIPIT SECUNDA PARS DE SYMPHONIIS.
 
 
-[0995] {#pl.132.0995}
+[995] {#pl.132.995}
 INCIPIT SECUNDA PARS DE SYMPHONIIS.
 D. Symphonia quid est?
 
 
-[0995A] {#pl.132.0995a}
+[995A] {#pl.132.995a}
 M. Dulcis quarumdam vocum commixtio; quarum tres sunt simplices, Diapason, et Diapente, ac Diatessaron. Tres sunt compositae Disdiapason, Diapason et Diapente, Diapason ac Diatessaron.
 D. Quae est Diapason symphonia?
 
 
-[0995B] {#pl.132.0995b}
+[995B] {#pl.132.995b}
 M. Quae sex sonis interpositis per octavo loca canitur.
 D. Quae est Diapente, quaeque Diatessaron?
 M. Diapente per quinta loca fit, Diatessaron per quarta, sicut in pentachordis et tetrachordis extrema sibi conveniunt.
@@ -314,51 +313,51 @@ M. Diapente dicitur ex quinque, eo quod quinas voces continet. Diatessaron inter
 D. Quomodo canitur diapason?
 
 
-[0996A] {#pl.132.0996a}
+[996A] {#pl.132.996a.2}
 M. Ubi talis vel in jusum vel in sursum vox a voce transmutatur, ut altior graviorque non tam consonae quam aequisonae sint, hoc adsensu concordantes, Diapason concinunt. Tanquam si ab H deponatur in A, vel ab H levetur in P, ad subjectam descriptionem:
 
 
-[0996B] {#pl.132.0996b}
+[996B] {#pl.132.996b}
 Sive enim alia post aliam per octava loca sumatur, sive in unum binis aequisonis vocibus canatur, fit hac ratione cantio Diapason simplicis. At vero tres in unum trinis descriptis canamus vocibus, et fit hoc modo cantio Diapason duplicis. Si quoque dempta voce media per quindecima loca canatur, nihilominus Disdiapason erit. Canamus omnia ad supra scriptum modum:
 De Diapason ac Disdiapason.
 
 
-[0995] {#pl.132.0995}
+[995] {#pl.132.995.2}
 Haec igitur symphonia, quia facilior et apertior est, maxima et prima appellatur.
 
 
-[0995B] {#pl.132.0995b}
+[995B] {#pl.132.995b.2}
 DE DIAPENTE.
 Sequitur symphonia Diapente. Ea autem est, ubi per quintanas regiones vel alia post aliam sumitur, vel in unum ambae ducuntur ad infrascriptum modum.
 
 
-[0995] {#pl.132.0995}
+[995] {#pl.132.995.3}
 Hoc ergo modo est simpliciter Diapente pangere. Prima vero compositio fit Diapente, si vox organalis ita per Diapason geminetur, ut sit media Principalis, veluti quinta inter primam et octavam. Principalem enim vocem absolutam cantionem dico, organalem vero, quae huic subjungitur, symphoniae ratione. Canamus ad infrascriptum modum:
 
 
-[0997] {#pl.132.0997}
+[997] {#pl.132.997}
 Altera ejus est compositio, si vox, quam principalem diximus, ita per Diapason geminetur, ut sit media organalis veluti octava inter quartam ac undecimam. Canamus ad infra scriptum modum:
 Tertia est Diapente compositio, si vox organalis ad inferiora per Diapason geminetur, ut sit celsissima principalis, veluti duodecima adversus octavam et primam. Haec quoque consonantia et per duodecima loca, dempta voce media, concordat. Item quarta est Diapente compositio, si vox principalis ad superiora per Diapason geminetur, ut sit gravissima organalis veluti I contra quintam et duodecimam. Haec similiter et media voce dempta concordiam habet.
 
 
-[0998A] {#pl.132.0998a}
+[998A] {#pl.132.998a}
 Item quinta est Diapente compositio, si ambabus vocibus per Diapason geminatis quaterna vocum diversitate canatur, ut videlicet ad quintam et duodecimam organum prima et octava respondeant. Canantur omnia ad infrascriptum modum.
 
 
-[0997] {#pl.132.0997}
+[997] {#pl.132.997.2}
 Sexta est Diapente compositio, si sit vox celsissima organalis, veluti quindecima ad duodecimam atque quintam, ad infra scriptum modum.
 
 
-[0999] {#pl.132.0999}
+[999] {#pl.132.999}
 Potest etiam vel altera vel utraque voce per Disdiapason triplicata, multiplici specie eadem symphonia variari.
 
 
-[0999B] {#pl.132.0999b}
+[999B] {#pl.132.999b}
 De Diatessaron symphonia.
 Sequitur Diatessaron symphonia. Ea est, ubi quaternis locis in unum pangitur. Sed sciendum, quia non ita simpliciter, ut in caeteris, quae majores sunt; sed et alia quadam naturali lege organum exinde derivatur, unde et post dicetur. Verumtamen modesta morositate edita, quod suum est maxime proprium, et concordi diligentia procurata, honestissima erit cantionis suavitas.
 
 
-[0999] {#pl.132.0999}
+[999] {#pl.132.999.2}
 Componitur quoque Diatessaron symphonia eisdem modis, quibus et Diapente. Prima enim ejus compositio est, si vox organalis ita per Diapason geminetur, ut sit media principalis, veluti quarta, inter primam et octavam, ad infra scriptum modum.
 Altera est ejus compositio, si e contrario vox prinpalis ita per Diapason geminetur, ut sit media organalis, veluti octava inter quartam et undecimam.
 Tertia est Diatessaron compositio, si vox organalis ad inferiora per Diapason geminetur, ut sit celsissima principalis, veluti undecima adversus octavam et primam.
@@ -760,5 +759,5 @@ M. Si phthongos octava regione distantes, illos semitonium distingueret, hos ton
 Scholica Enchiriadis finit 9 .
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Teg. C. addit: quando enim cantilena altius incipit tono vel semitonio in tetrachordis vel in pentachordis seu duplis, mox altera species efficitur. In order to view the following two lines as printed in Migne, double-click on the ornament icon which follows. In order to view the following two lines as printed in Migne, double-click on the ornament icon which follows. In Cod. textus idem ter supponitur iisdem notis, absque ulla variatione, quod tamen juxta propositam regulam fieri deberet. Salemit., sescupla. S. octavum ac nonum: S. nonum et decimum. S. decimum dividit atque undecimum. Cod. Teg. Finit liber musicae artis.

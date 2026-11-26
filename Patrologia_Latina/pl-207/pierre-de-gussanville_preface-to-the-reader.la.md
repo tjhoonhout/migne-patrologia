@@ -1,17 +1,17 @@
 ---
-id: pl.207.5451
-sigla: pl.207.preface-to-the-reader
+id: pl.207.5451.la
+work: pl.207.5451
 title: "Preface to the Reader"
-work: "Preface to the Reader"
 creator: "Pierre de Gussanville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5451.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Preface to the Reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Pierre de Gussanville  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Praefatio ad lectorem
 PRAEFATIO AD LECTOREM.
@@ -35,5 +34,5 @@ De utilitate operum Petri Blesensis nihil dicam: judicium enim meum proferre pos
 Haec sunt quae in universum de operibus Petri Blesensis dicenda habuimus, amice Lector. Nunc per partes singula examinanda sunt. Sed prius operum omnium Catalogus texendus.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 Prodierant tamen antea Petri Blesensis Epistolae absque loci et temporis nota (sed Bruxellae, ap. fratres vitae communis, circa 1480) in-fol. Epistolas septem supra centum complectitur haec editio, quam ignoravit Petrus de Gussanvilla.[EDIT. PATR.]

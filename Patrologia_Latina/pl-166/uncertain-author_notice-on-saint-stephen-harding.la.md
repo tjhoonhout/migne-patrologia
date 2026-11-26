@@ -1,17 +1,17 @@
 ---
-id: pl.166.1574
-sigla: pl.166.notice-on-saint-stephen-harding
+id: pl.166.1574.la
+work: pl.166.1574
 title: "Notice on Saint Stephen Harding"
-work: "Notice on Saint Stephen Harding"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1574.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Notice on Saint Stephen Harding
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA HISTORICA( Acta Sanctorum Bolland., Aprilis tom. II, pag. 496)
@@ -140,5 +139,5 @@ CAPUT V.-- Onus abbatiale depositum: morbus, obitus, cultus.
 25. Tabulae antiquae Cistercienses produnt eum obiisse anno millesimo centesimo tricesimo quarto, die vicesimo octavo Martii: ad quem diem eum referunt Henriquez et Bucelinus in suis Menologiis, et Saussaius in Martyrologio Gallicano, cujus hoc est elogium: « Item ipso die depositio S. Stephani, tertii abbatis Cisterciensis, viri conspicuae sanctitatis omniumque virtutum gratia decorati: qui sanctae paupertatis aemulator ferventissimus, et eremi amator cupidissimus, feliciter exacta religiosae professionis militia; postquam multos in Christi castra tirunculos, et in his aliorum ducem S. Bernardum transcripsisset, ovans ad supernae gloriae evocatus est bravium: cujus beata memoria sacris Ecclesiae tabulis inscripta, fulget inter sanctorum natalitia insignis, decimo quinto Kalendas Maii. » Ad praesentem diem 17 Aprilis, ista leguntur in Martyrologio Romano: « Cistercii in Gallia S. Stephani abbatis, qui primus eremum Cisterciensem incoluit, et S. Bernardum cum sociis ad se venientem laetus excepit. » Eodem die passim in Martyrologiis monasticis celebratur. Visitur hodie sarcophagum ad ingressum ecclesiae Cisterciensis, versus claustrum capituli, cum hac inscriptione: « Sancti et venerabiles Patres, abbates monasterii et ordinis Cisterciensis fundatores et amplificatores, hic simul reconditi sunt, D. Albericus. D. Stephanus, D. Raynardus, D. Gozovinus, D. Fastradus, etc., quorum felices animae, omnipotenti Deo viventes, nostri semper memores existant.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Vide Patrologiae tom. CLVII.

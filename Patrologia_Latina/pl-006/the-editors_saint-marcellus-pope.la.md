@@ -1,25 +1,24 @@
 ---
-id: pl.006.4460
-sigla: pl.6.saint-marcellus-pope
+id: pl.006.4460.la
+work: pl.006.4460
 title: "Saint Marcellus, Pope"
-work: "Saint Marcellus, Pope"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
-columns: "6–0026B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 6"
+columns: "6–26B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4460.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Saint Marcellus, Pope
 
 **Author**: The Editors  
 **Series**: PL 6  
-**Columns**: 6–0026B  
-
+**Columns**: 6–26B  
 [6] {#pl.6.6}
 Sanctus Marcellus Papa
 SANCTUS MARCELLUS PAPA.
@@ -31,50 +30,50 @@ Post Marcellini obitum, ut ei successor deligeretur persecutionis tempestas non 
 ### II.-- De constantia Marcelli in servanda poenitentiae disciplina.
 
 
-[0021B] {#pl.6.0021b}
+[21B] {#pl.6.21b}
 § II.-- De constantia Marcelli in servanda poenitentiae disciplina.
 1. Exstat de S. Marcello Damasi papae carmen a Baronio ad annum 309, n. 7, editum, et inter alia Damasi opera, Parisiis, anno 1672, typis Lud. Billaine, cum notis M. Milesii Sarrazanii, pag. 173 et alibi recusum, dignum sane quod et hic locum habeat; maxime cum ex eo quis Marcelli circa poenitentiam animus fuerit, perspicuum sit. Ita se habet.
 DE SANCTO MARCELLO MARTYRE DAMASI PAPAE CARMEN. Veridicus rector, lapsus quia crimina flere Praedixit miseris, fuit omnibus hostis amarus. Hinc furor, hinc odium sequitur, discordia, lites, Seditio, caedes; solvuntur foedera pacis. Crimen ob alterius Christum qui in pace negavit, Finibus expulsus patriae est ( Scil. Marcellus) feritate tyranni (Maxentii). Haec breviter Damasus voluit comperta referre, Marcelli ut populus meritum cognoscere posset.
 
 
-[0021C] {#pl.6.0021c}
+[21C] {#pl.6.21c}
 2. Virum illum, cujus ob crimen Marcellus in exilium deportatus dicitur, probabile est eumdem esse, cujus factione etiam Marcelli successor, Eusebius, eadem poena mulctatus est, quique in carmine de mox dicto sancto praesule infra exscribendo Heraclius nuncupatur. Poenitentiae videlicet remedium etsi necessarium lapsis, acerbum tamen et amarum est: ideoque semper aliquos offendit, qui et illud respuerent, et pios pastores, a quibus nihil sibi sperarent remittendum, velut molestos et infestos hostes haberent. Horum importunitati pridem clerus Romanus post Fabiani mortem minime cedendum ratus est. Iisdem fortiter et constanter resistenti Cypriano, ne tam necessaria disciplina labefactaretur, multa a factiosis fuerunt sustinenda. Tandem Marcellus omnia experiri, quam tantum malum permittere maluit. Neque ejus exilio deterritus est Eusebius, quominus quam decessor defenderat poenitentiae causam ac disciplinam, invicto animo propugnaret. Uterque merito appelletur martyr justitiae, quam videlicet Deo negant, qui postquam illum peccando offenderunt, ei digne per poenitentiam satisfacere detrectant.
 
 
-[0021D] {#pl.6.0021d}
+[21D] {#pl.6.21d}
 3. Tradit quidem Eusebius lib. VIII, cap. 14, Maxentium tyrannidis arreptae principio fidei nostrae professionem simulasse. Sed cum simulata hujusmodi professione nil repugnat duorum pontificum relegatio. Cum enim ideo fidem nostram profiteri se simularet, ut placeret blandireturque populo Romano, facile adductus est ut ex Urbe duos pelleret praesules, cum hoc populo gratum et acceptum fore, Heraclio persuadente, comperisset. Neque vero ad eos persequendos tum fidei causa, sed severitas nimia, quae seditionum origo esset, praetexebatur. Hinc Heraclium apud Maxentium gratia plurimum potuisse conjectura est, ex eoque exstitisse grege semichristianorum, quibus abundant principum domus, qui christiano cum nomine saeculi delicias componere amant; et cum peccare non timeant, horrent prorsus poenitentiae labores, eosque a se procul eliminari volunt.
 
 ### III.-- De decreto quod Marcello adscribitur, ubi de usu quo pueros monasteriis parentes offerebant, disseritur.
 
 
-[0022B] {#pl.6.0022b}
+[22B] {#pl.6.22b}
 § III.-- De decreto quod Marcello adscribitur, ubi de usu quo pueros monasteriis parentes offerebant, disseritur.
 1. Apud Gratianum, 20, quaest. I, c. 10, et exinde in editionibus Conciliorum, Marcelli nomine insignitum est hoc decretum: « Illud autem statuendum esse censemus, ut si minori aetate filii monasterio oblati fuerint, vel sacram tonsuram vel velamina susceperint, dignum quidem duximus, ut decimo quinto anno a praelatis moniti, verbis inquirantur, utrum in ipso habitu permanere cupiant, an non. Si vero permanere professi fuerint, ulterius poenitendi « (Hoc est, habitum mutandi et ad saeculum revertendi), » locum minime amplecti possunt. Si vero ad saecularem habitum reverti voluerint, redeundi licentia nullo modo denegetur: quia satis inutile est, ut coacta servitia Domino praestentur. » Labbeus vero notat, ab auctore Glossae apud Gratianum Martino tribui, ejusque temporibus magis convenire.
 
 
-[0022C] {#pl.6.0022c}
+[22C] {#pl.6.22c}
 2. Obscurum certe non est hoc decretum ad ea pertinere tempora, quibus de illo usu derogari coepit, qui jam pridem obtinebat, videlicet ut pueris, postquam monasteriis a parentibus fuissent oblati, propositum deserere, et ad saeculum regredi nefas esset. Hunc autem usum apud Graecos numquam receptum esse colligitur tum ex his Theodori, Cantuariensis archiepiscopi (Spicil., to. IX, p. 62) : « Basilius judicavit pueris licentiam ( leg. licere) nubere ante sexdecim annos, si abstinere non potuerint, quamvis monachi fuissent, tum ex ipsis Basilii verbis in Regulis fusius disputatis, interrog. 15, et in Brevioribus.
 
 
-[0022D] {#pl.6.0022d}
+[22D] {#pl.6.22d}
 3. At usum illum in Occidente asserit Benedictina Regula, cap. 59, eamque firmant non modo Isidori, Magistri, et aliorum Regulae, sed et plurium conciliorum tum in Gallia, tum in Hispania aut Germania habitorum, ac summorum pontificum decreta. His praeiverat Ecclesiae mos, Siricii Zosimique decretis stabilitus, quo filios ab infantia sacrae cleri militiae consecrare, et lectorum officio dicare fas erat, necnon usus qui ab incunabulis Ecclesiae constanter obtinuit, ut nimirum baptizarentur infantes, atque exinde christianis legibus ita tenerentur, « ut non impune desererent majores » (verba sunt concilii Toletani VIII, can. 7) , « quod parvuli vel nesciendo vel nolendo perceperant. » Et hoc quidem exemplo mox dictum concilium evincit eos, qui, « aut eventu necessitatum aut metu periculorum adepti fuerant ecclesiasticarum officia dignitatum. « Horum officiorum legibus obligari, licet « cum illis haec imponerentur, id sibi fieri noluisse testarentur. » Quocirca concilium Aurelianense V, anno 549 habitum, can. 19, et Matisconense I, anno 581, can. 12, puellas, « seu propria voluntate monasterium expetant, « seu a parentibus offerantur, » si « aut voluntarie aut parentibus suis rogantibus religionem professae vel benedictionem consecutae, postea conjugium aut illecebras saeculi » transierint, communione privant. Anno 633, can. 49, Toletanum IV, concilium edixit: « Monachum aut paterna devotio, aut propria professio facit. Quidquid horum fuerit, alligatum tenebit. Proinde his ad mundum reverti intercludimus aditum, et omnem ad saeculum interdicimus regressum. » Idem decretum firmavit, anno 656, Toletanum X concilium, can. 6, atque illustravit his verbis: « Si in qualibet minori aetate, vel religionis tonsuram, vel religioni debitam vestem in utroque sexu filiis aut unus aut ambo parentes dederint, certe aut nolentibus vel nescientibus se susceptam, non mox visam in filiis abdicaverint, sed vel coram se, vel coram ecclesia, palamque in conventu eosdem filios talia habere permiserint, ad saecularem reverti habitum ipsis filiis quandoque penitus non licebit. » Gregorius II, anno 726, a Bonifacio Moguntino interrogatus: « Si pater vel mater filium vel filiam intra septa monasterii in infantiae annis sub regulari tradiderint disciplina, utrum liceat eis postquam pubertatis impleverint annos, egredi et matrimonio copulari, » haud dubius respondet: « Hoc omnino devitamus, quia nefas est, ut oblatis a parentibus Deo filiis voluptatis frena laxentur. » Verum ex hac Bonifacii interrogatione discimus, saltem nonnullis duram jam videri coepisse illam legem. Nihilo tamen minus eam in Germania ad annum 868 viguisse liquet ex Moguntiacensis concilii, hoc anno Ludovici pii jussu habiti, canone 22, quo sancitur: « Si pater et mater filiam filiamque intra septa monasterii in infantiae annis sub regulari tradiderint disciplina; non liceat eis, postquam ad pubertatis pervenerint annos, egredi et matrimonio copulari. » Quae verba ad propositam Bonifacii quaestionem omnino sunt accommodata. Prosequitur exinde concilium: « Igitur non liceat eis susceptum habitum umquam deserere: sed convicti quod tonsuram aut religiosam vestem aliquando habuerint, in religionis cultu habituque, velint nolint, permanere cogantur. » Et haec rursum expressa sunt ex canone 6 Toletam X concilii, tantum his verbis canonis, « ad religionis cultum habitumque revocentur, et sub aeterna (seu strenua ) districtione hujusmodi observantiae inservire cogantur, » nonnihil mutatis, ut mutandi habitus potestas sublata planius enuntiaretur. Tum idem concilium, can. 23, renovat ac proprium sibi facit laudatum Toletani IV concilii statutum, quod sic effert: « Monachum ergo aut paterna devotio aut propria devotio facit. Quidquid horum fuerit, alligatum tenebit. Proinde huic ad mundum reverti intercludimus aditum, et omnes ad saeculum interdicimus regressus. »
 
 
-[0024A] {#pl.6.0024a}
+[24A] {#pl.6.24a}
 4. Quamobrem cum Capitulare Aquisgranense anni 817, c. 36, statuit, « Ut puerum pater et mater tempore oblationis offerant ad altare, et petitionem pro eo coram laicis testibus faciant, quam tempore intelligibili ipse confirmet, » haec postrema clausula majoris cautionis ergo addita censenda est, non quasi puero maturiori aetate jam facto parentum oblationem irritam facere liberum esset. Eo quidem saeculo Gotthescalcus, ut ex opusculo Rabani a Mabillonio nostro, to. II Annal. Bened., pag. 726 et seqq. edito colligitur, parentum, a quibus puer oblatus monasterio fuerat, voto refragatus est: verum non ea utebatur ratione, quia puer tum et impos sui erat, sed quia hoc parentes ejus coram idoneis testibus minime praestiterant, et cum ipsis, utpote Saxonibus, avita lege « nisi de propria sua esse gente testis posset, alienos adhibuerant. »
 
 
-[0024B] {#pl.6.0024b}
+[24B] {#pl.6.24b}
 5. Circa idem tempus, ut in epistola Nicolai I, apud Gratianum, 20, quaest. 3, cap. 4, et Ivonem, p. 6, c. 356, legitur, Lambertus quidam ab Athone patre suo inter octavum et undecimum annum cucullam indutus, a praedicto pontifice, ut et a monasticae vitae degendae obligatione absolveretur, et ne paterna el materna haereditate fraudaretur, petens, non id causatus est: quia paterna oblatione teneri non posset, sed: quia « absque patris oblatione vel abbatis percepta benedictione monastico habitu indutus » fuerat; id pariter testante ipsius patre, quia « Neque ego, pater ejus, palla altaris, « ut Benedictina Regula praecipit, « indutum illum obtuli, neque a quocumque sacerdote vel abbate, ut mos deposcit, benedictione percepta, regulae umquam subactus est: » adeoque neque oblatus dici aut existimari debuit. Eadem ratione S. Bernardus, epist. I, ad Robertum nepotem, qui inter diversas suae a Cisterciensibus ad Cluniacenses defectionis causas, hanc afferebat: quod Cluniacensibus a parentibus suis oblatus fuerat, usus est in hunc modum: « Quamquam dubium non sit promissum illum fuisse, non donatum; nec enim petitio, quam Regula praecipit, pro eo facta fuit a parentibus, nec manus illius cum ipsa petitione involuta palla altaris, ut sic offerretur coram testibus. » Quamvis autem Nicolaus I, in judicio de Lamberti causa prolato, nequaquam existimare se rescribat, « Lambertum debere sub tali violentia fieri monachum, » quia « quod quis non elegit, nec optat, profecto non diligit; quod autem non diligit, facile contemnit: » tamen aliquanto post Rabanus istarum oblationum morem opusculo apud Mabillonium, ut superius dictum est, in lucem edito acriter propugnavit. Et quidem, anno 895, concilium Triburiense, can. 16, constituit: « Quem progenitores ad monasterium tradiderunt, et in ecclesia coeperit cantare et legere, nec uxorem ducere, nec monasterium deserere poterit. Sed si discesserit, reducatur; si tonsuram dimiserit, rursum tondeatur; uxorem si usurpaverit, dimittere compellatur. »
 
 
-[0025A] {#pl.6.0025a}
+[25A] {#pl.6.25a}
 6. Eumdem morem ad saeculum XII, perseverasse, cum ex epistola I Bernardi superius laudata, tum ex epistola Siberti ad Rodulfum abbatem sancti Trudonis, qui hoc saeculo florebat, necnon ex ea quam idem abbas rescripsit, perspicuum est (Decret. Gregorii IX, lib. III, tit. 31, cap. 11 et 12) . Ipsi etiam saeculo illo desinente obsequendum esse censuerunt Alexander III et Clemens III. Tandem horum successor Coelestinus, de puero quem ante discretionis annos pater suus fecerat habitum monachalem suscipere, interrogatus, respondet (Ibid., c. 14) : « Si dictus puer ad annos discretionis pervenerit, et habitum retinere noluerit monachalem, si ad hoc induci nequiverit, non est ullatenus compellendus; quia tum liberum sibi erit eum dimittere, et bona paterna, quae sibi ex successione proveniunt, postulare. »
 
 
-[0025B] {#pl.6.0025b}
+[25B] {#pl.6.25b}
 7. Ea tamen lex jam antea nonnullis in locis antiquari coeperat. Et Nicolao quidem I, ut supra audivimus, durior visa erat, et libertatem, quam hujusmodi status electio desiderat, laedere. Nec alia de causa Bonifacius Moguntinus antea Gregorium II sibi de illa consulendum duxerat. Postmodum vero Cluniacenses quoddam ei temperamentum videntur adhibuisse. Horum quippe consuetudines ante medium saeculum X describens S. Udalricus lib. III, c. 8, relata puerorum oblatione ejusque ritu, proxime subjicit: « Postea induitur (puer) cuculla, et de caetero benedictio ejus differtur usque ad legitimam aetatem, id est, si non amplius, vel usque ad QUINDECIM ANNOS. » Eumdem morem innuere videtur et Clemens III, loco jam citato, ubi puellae, ante discretionis annos a parentibus monasterio traditae ad saeculum revertendi aditum penitus interdicens, istam interdicti hujus rationem adjicit: « Non enim videtur illa monasticae professionis a se posse jugum excutere, cum eam non constet evidenter contradixisse, cum benedictionem accepit, quam nonnisi in aetate discretionis recipiunt quae velantur, praesertim si ratihabitione secuta, etsi eam quandoque contradixisse constiterit, roboratur. » Tria quippe complectitur haec ratio: 1o puellas benedici non consuevisse, nisi cum ad aetatem discretionis pervenissent; deinde, eis tunc benedictioni hujusmodi contradicendi potestatem fuisse; postremo, contradicentibus aditum ad saeculi regressum patuisse.
 
 
-[0026B] {#pl.6.0026b}
+[26B] {#pl.6.26b}
 8. Porro ex omnibus testimoniis quae colligere aut videre nobis hac de re licuit, nullum est, quod cum decreto nostro magis consentiat, quam quod ex consuetudinibus Cluniacensium protulimus. Quare illud ad exitum saeculi noni aut initium decimi referre licet. Aut etiam serius est differendum, si benedictio, quam Cluniacensium consuetudines aetate legitima praecipiunt, instituta sit, ut puer jam sui compos ratam faceret atque confirmaret parentum oblationem, non ut optio ei daretur repetendi saeculum.

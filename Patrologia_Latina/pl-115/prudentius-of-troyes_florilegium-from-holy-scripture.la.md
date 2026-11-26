@@ -1,17 +1,17 @@
 ---
-id: pl.115.7779
-sigla: pl.115.florilegium-from-holy-scripture
+id: pl.115.7779.la
+work: pl.115.7779
 title: "Florilegium from Holy Scripture"
-work: "Florilegium from Holy Scripture"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7779.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Florilegium from Holy Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Florilegium ex sacra Scriptura
 SANCTI PRUDENTII TRECENSIS EPISCOPI FLORILEGIUM EX SACRA SCRIPTURA.(Apud Trombelli, Vet. Patr. Opp., Bononiae 1755.)
@@ -125,5 +124,5 @@ AD TITUM. (Tit. II, 1) Tu autem loquore quae decent sanam doctrinam. Senes ut so
 AD HEBRAEOS. (Hebr. III, 12) Videte, fratres, ne forte sit in aliquo vestrum cor malum incredulitatis, discedendi a Deo vivo; [ Et post plura ] (Hebr. X, 35) nolite itaque amittere confidentiam vestram, quae magnam habet remunerationem; patientia enim vobis necessaria est, ut voluntatem Dei facientes reportetis repromissionem (Hebr. XII, 5) . Fili mi, noli negligere disciplinam Domini, neque fatigeris, dum ab eo argueris: quem enim diligit Dominus, castigat; flagellat autem omnem filium, quem recipit. In disciplina perseverate: tanquam filiis vobis offert se Deus; quis enim filius, quem non corripit pater? Quod si extra disciplinam estis, cujus particeps facti estis omnes: ergo adulteri, et non filii estis. (Ibid., V. 11) Omnis autem disciplina in praesenti quidem videtur non esse gaudii, sed moeroris; postea autem fructum pacatissimum exercitatis per eam, reddet justitiae. (Ibid., V. 14) Pacem sequimini cum omnibus, et sanctimoniam, sine qua nemo videbit Deum. (Hebr. XIII, 1) Charitas fraternitatis maneat in vobis, et hospitalitatem nolite oblivisci: per hanc enim placuerunt quidam, angelis hospitio receptis. (Ibid., V. 17) Obedite praepositis vestris, et subjacete eis: ipsi enim pervigilant quasi rationem pro animabus vestris reddituri, ut cum gaudio hoc faciant, et non gementes. Ludovicus Caesar factus coronante Stephano. Hac in sede papa magno tunc 24 Esebo pontifex. Fundamenta renovavit cuncta loci istius. Urbis jura sibi subdens Praesul auxit omnia.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 Can. 67. Divina nobis Scriptura mandavit, a sanguine, et suffocato, et fornicatione abstinere . . . . . Si quis deinceps animalis sanguinem quovis modo comedere aggrediatur, si sit quidem Clericus, deponatur: sin autem Laicus, segregetur, pag. 1379, tomi VII Concil., edit. Ven. 1729. Can. 65. Animalia, quae a lupis, seu canibus lacerantur, non sunt comedenda, nisi porcis, et canibus, nec cervus, nec caprea, si mortui inveniuntur. Porci autem, qui sanguinem hominis gustantes tetigerunt, manducentur, sed qui cadaver mortuum lacerantos manducaverint, carnes eorum manducare non licet, usque dum macerantur post annum . . . . Aves et alia animalia, si in retibus strangulantur, non sunt comedenda, pag. 466 tomi X. Concil., edit. Ven. 1630. Vide quae de Prudentio Tricassino, seu Trecensi docet Gallia Christiana de Episcopis Trecensibus ad annum 846. Cave de Scriptoribus Ecclesiasticis, de Prudente Tricassino, ad annum 846, pag. 36, tomi II. Joannes Albertus Fabricius in Bibliotheca Latina, mediae et infimae aetatis lib. XVI, pag. 19, tom. VI, editionis Patavinae. Denique ne cunctos enumerem, ille ipse Clariss. Joseph Blanchinus, quem crebro laudavi [tom. I Operum Venerabilis Cardinalis Thomasi in appendice, part. II, tom. I, pag. 464] . Levit. XVIII, 6, et subseq. cum aliqua tamen varietate. Vulgata vers. 16. Turpitudinem uxoris fratris tui non revelabis, quia turpitudo fratris tui est. Vulgata Turpitudinem uxoris tuae [deest filiae.] Deest itaque et filiam filiae illius per amanuensis errorem utique. Deest adhuc illa vivente, quia scilicet in lege veteri, si ex priori marito non habuerat haeredem, frater mariti compelletur eam accipere, ut suscitaret semen fratris sui. Levit. XXVII, 9. An ad pecora respicit oblata Ecclesiae? an potius ad filios, qui more eorum temporum adhuc parvuli, Domino offerebantur? Judicaverit Lector. Num. IV, 20. Indicare videtur morem multarum Ecclesiarum [per ea praesertim tempora] quae laicos ab altari nonnihil remotos esse jubebant, dum sacrificium peragebatur. Vulgata, gregibus tuis. Vulgata, vovebitis. Vers. 13. Conventicula in domibus, quae schismatici et haeretici ad evitandas Ecclesiae reprehensiones, non raro faciunt, his verbis damnata, putat [nisi plane fallor] noster scriptor. In vulgata, nec ages. Cod. set quaerat [per errorem utique.] Hic per Amanuensis imprudentiam desunt nonnulla, quae ex Scriptura ipsa, Lector suppleat, necesse est. Sunt porro ista: Stabunt ambo, quorum causa est, ante Dominum in conspectu sacerdotum et judicum, qui fuerint in diebus illis. Quo spectet vox haec Bennun, ignorare me fateor. Videtur nonnulla deesse, quae ex Matthaeo ipsa supplenda sint. Haec porro habet Matthaeus: Ego autem dico vobis, quia omnis qui irascitur fratri suo, reus erit judicio: qui autem dixerit fratri suo, raca, reus erit concilio. Qui autem dixerit, fatue, reus erit gehennae ignis. Vulgata: sententia. Haec addidit Scriptor noster, ad hunc modum interpretans, quae post versiculum 13 scribit Paulus. Vulgata: alligabis I Tim. VI, 10. Alleganous itaque erat locus iste antea. II Tim. II, 16. Codex habet et inani loquela, per manifestum utique Amanuensis errorem Fortasse Eusebius: Sed cujus civitatis episcopus, seu pontifex fuerit, Eusebius iste, qui aedem sacram renovavit, ignorare me fateor.

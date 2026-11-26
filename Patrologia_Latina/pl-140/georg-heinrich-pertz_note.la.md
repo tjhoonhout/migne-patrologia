@@ -1,17 +1,17 @@
 ---
-id: pl.140.7426
-sigla: pl.140.note
+id: pl.140.7426.la
+work: pl.140.7426
 title: "Note"
-work: "Note"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7426.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Note
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Nota
 NOTA.

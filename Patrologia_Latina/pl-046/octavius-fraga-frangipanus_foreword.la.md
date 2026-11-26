@@ -1,17 +1,17 @@
 ---
-id: pl.046.4898
-sigla: pl.46.foreword
+id: pl.046.4898.la
+work: pl.046.4898
 title: "Foreword"
-work: "Foreword"
 creator: "Octavius Fraga Frangipanus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 46"
+authority-type: father
+edition: "PL 46"
 columns: "46"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4898.xml)"
 status: current
-anchors: "sigla.reference — {#pl.46.colN}"
+anchors: "migne-column — {#pl.46.colN}"
 ---
 
 # Foreword
@@ -19,40 +19,39 @@ anchors: "sigla.reference — {#pl.46.colN}"
 **Author**: Octavius Fraga Frangipanus  
 **Series**: PL 46  
 **Columns**: 46  
-
 [46] {#pl.46.46}
 Praeloquium
 Praeloquium editoris.
 CODICES manuscriptos Bibliothecae hujus Cassinensis in novum catalogum digerere aggredienti, tum ad rerum materias, tum ad characterum formam, tum ad aetates ipsas aequiore qua possem lance expendendas, nihil mihi optatius, nec auspicatius contigisset unquam, quam ut in plerosque inciderem magni Doctoris Augustini sermones, quos in editis Exemplaribus, iisque probatissimis vel desiderari prorsus, vel pluribus intercipi lacunis perspexi. Horum atiquos licet enuntiatos invenerim in Bibliotheca Medicea cum Laurentiana Leopoldina, in illa S. Marci Venetiarum, aliisque, quarum exstant Catalogi Codicum Mss. typis impressi; de iis tamen singulis ibidem annotatum legi ab Editione exulare. Nonnullos vero ad numerum viginti quinque nuper reperi in lucem editos apud Germanos anno 1792 per Virum clarissimum Michaelem Denis Praefectum Bibliothecae Vindobonensis; caeteros in tenebris adhuc delitescere dolui. Quibus lucem amplius invideri aegrius ferens nil potius habui, quam ut investigandis, si quae forent, laciniis adlaborarem, ex quibus nimirum unus et alter videretur assutus pannus: neque enim me fugiebat mos ille praeposterus, qui apud sequiores praecipue aetates invaluerat, concinnandi videlicet ex Patrum Excerptis unum aliquem veluti nothum partum, quem temere cui vellent adjudicarent. Verebar scilicet ne operam luderem, neve quid audacius molirer supra sedulam hoc in genere, vixque sane aequiparandam curam doctissimorum Monachorum Congregationis S. Mauri in sua Parisiensi Editione: meritoque etiam suspicabar ne caeterarum longe praeclariorum Bibliothecarum dignitati, spectataeque praecellentiae derogatum a me vel aliquantulum videretur.
 
 
-[0940] {#pl.46.0940}
+[940] {#pl.46.940}
 Ad locupletiorem proinde rei evidentiam ipsos consulendos duxi praestantes doctrina Viros, et quavis fere exceptione majores, nec non alios egregios rerum hujusmodi aestimatores in variis Italiae urbibus degentes, mihique litterarum familiaritate conjunctos, inter quos principem profecto locum tenet doctissimus Aloysius Vincentius Cassittus ex Praedicatorum Familia, cujus sagacitati solertiaeque hac in re plurimum et honorem testor, et gratiam; qui quidem omnes sermones istos (quot nempe prae oculis habuere) unanimi prope judicio novos pronuntiarunt, necnon et Augustinianam redolere dicendi formam: quin et ab iis additos mihi stimulos fateor, ad illos quam citius publici juris faciendos. Quorum mehercule gravissimorum hominum et stimulis, et votis amplius obluctari non valens, deque litterarum Republica praeclare me meriturum confidens, iis morem gessi; illudque unum mihi cavendum statui, quod cautum cuique optimo novimus, ut ne quid falsi auderem, ne quid veri non auderem.
 
 
-[0941] {#pl.46.0941}
+[941] {#pl.46.941}
 Et sane non inconsultum quoddam aucupandae celebritatis studium, non praeceps quaedam judicandi libido, non ipsum denique in magnum Doctorem obsequium me illos Augustino vindicare jusserunt; at cum caeteris probatae Critices praesidiis suffultus, tum una potissimum fretus fide Codicum, quos in reliquis omnibus ad unguem conspirare cum excusis Exemplaribus animadverti, quidni illorum auctoritati acquiescerem? Quod si qui forte vel dissonantia styli, qui dicitur, vel argumentorum levitate, vel alia quavis de causa non satis digni tanti Doctoris nomine inveniantur, quique proinde vel ut apocryphi expungendi, vel inter dubios videantur amandandi, prudentiorum judicium non moror; eosque peroptem linceis oculis instructos, quibus et Verlinus ipse, et Vindingus invideant.
 Num vero ex stylo praecipue satis certum argumentum eliciatur ad auctorem definiendum haeret aqua. Perarduum sane, ac perdifficile dixerim, caeteris tamen paribus; illudque sit exemplo. In Homiliario Patris Combefisii sermo habetur: Hodie verus sol: (T. 1, pag. 519) quem Ipse Origeni adjudicatum refert, quem contra P. Bruni Divo Maximo vindicat, f. 413; Vallarsius putat inter Hieronymi apocrypha amandandum; Bibliotheca vero Laurentiana apud Bandinium Divo Ambrosio accenset. Anne Patrum stylus novus veluti Proteus in novas, et varias sese fingit species?
 Ipse etiam Augustini stylus quantopere, quamque multis de causis varius sit, et multiplex, graphice exponunt ipsi Editores Monachi in Praefatione ad Tomum quintum: qui simul doctissime, ut assolent, persuadent unum in omnibus, eumdemque existere Augustini spiritum, quo veluti animatur illius stylus. Ubique enim, inquiunt, agnoscitur Augustinus proprio quodam eloquentiae gravis, ac seriae genere, quod sibi lectorum animos subjicit, non lepore comptae, et affectatae elocutionis, sed efficacia quadam judicii, prudentiae, pietatis.
 Neque illud hic praetereundum putem; dictiones ipsas, ac sententias, ipsasque fere periodos, quae alicubi in Augustino occurrunt, in novis etiam istis sermonibus passim iterari. Cave tamen ex hoc laciniosos dixeris, dubiaeque fidei: id ipsum enim praefati Editores saepenumero deprehenderunt vel in ipsis authenticis Augustini partubus, et Augustinum legentibus ubique patet, in libris praesertim. De Quaestionibus. Nonnulla autem in nonnullis sermonibus adesse, quae et alibi adsunt, longe secus est ac sermones verbis ejus consarcinari. Ecquis autem neget S. Doctorem innumeros prope sermones aut ex tempore fundentem, aut scriptis consignantem facillime potuisse iisdem verbis nonnunquam easdem reddere sententias?
 
 
-[0942] {#pl.46.0942}
+[942] {#pl.46.942}
 Quod si quis curiosius sciscitetur qui factum sit ut doctissimi illi Monachi nullibi sermones istos meminerint, percontari et mihi liceat, qui fieri unquam potuerit, ut meminissent, cum nec ipso. Cassinenses Codices in exornanda Augustini Editione vel a limine salutarint? idque ex eo vel maxime patet quod inter Manuscriptos omnes ab iis singillatim recensitos, et naviter collatos nostri prorsus silentio praetereantur. Nec tamen arguas eos idcirco fuisse posthabitos, quod vel ut minus probatae fidei, vel ut apocryphi omnino in nullo habiti sint numero: namque apocryphis saltem contentas Homilias accensuissent, uti pronum est colligere ex trina apud ipsos instituta sermonum classe; quos nempe integerrimis illis Editoribus libuit dispescere in authenticos, dubios, et apocryphos.
 Si quem porro cupido incesserit dignoscendi penitius, qua potissimum de causa ea in Editione nulla Bibliothecae Cassinensis habita sit ratio, fieri hoc potuit seu quod ipsa fuerit minus celebratae famae apud Gallos priusquam Mabillonius, Montfauconius, aliique hujusce subsellii homines suum illi testarentur honorem, seu quod ingruentia undique bella, quae tunc temporis, aetate nimirum Ludovici Magni Regis Christianissimi Europam pene totam fatigabant, communicandi libertatem adimerent, ipsaque fortasse litterarum diribitoria praepedirent. Quod si haec naso suspenderis adunco, nullo plane negotio evincerem ex syllabo Codicum quos contulere, hoc iis fuisse propositum, ut ex Bibliothecis Italis omnibus Vaticanam tantum, necnon et S. Crucis in Jerusalem de Urbe consulerent, reliquis universis posthabitis, vel ipsa nobilissima Medicea.
 Ipsum autem Mabillonium, Montfauconium, caeterosque apud nos diversatos saepe saepius ad expiscanda litterarum, et vetustatis monumenta, quoad Homilias istas caecutire pene visos esse, neque iverim inficias, neque mirari subit. Cum enim post adornatam jam Parisiensem Editionem cruditissimi illi hospites huc perrexerint, nullum putarunt pretium operae ad Sermones istos attendere impensius, quos facile censebant cum reliquis omnibus luce donatos. Quin et suspicari merito licet Codices ipsos utpote sequioris aevi prae aliis longe remotiorum aetatum minime fuisse iis exhibitos; vel demum, quod multo verosimilius, tempus eos defecisse Codices nostros singulos trutinandi numero quidem supra quingentos. Idque Montfauconii ipsius exemplo liquido patet, qui cum caeterarum Bibliothecarum, tum et Cassinensis Codices omnes recensendo enumerat, quavis seclusa peculiari analysi. Quid quod et ab ipso in Bibliotheca Monasterii SS. Severini, et Sosii Neapoli Ordinis S. Benedicti Codex inter caeteros recensetur, et describitur Num. 7, quin de thesauro illo nec nova proferat, nec vetera? Codex, inquam, tunc temporis Monasterio illi deputatus, nunc Bibliothecae Vindobonensi plurimis ab hinc annis addictus, unde scilicet praefatus perspicacissimus Denisius novos Augustini sermones auspicatissimo elicuit; in quo hercle hanc nobis gloriam invidit non ita multis annis ante, viam tamen munire visus est ad confirmandam Codicum nostrorum authentiam.
 
 
-[0943] {#pl.46.0943}
+[943] {#pl.46.943}
 Sed ad rem universam secundis curis recognoscendam, utque ex Horatiano praecepto nonum prematur in annum, certum mihi est decem duntaxat ex sermonibus hisce (quos complures datum est detegere) in praesens typis mandare Speciminis instar; atque eo vel magis quod frustrari ulterius spem publicam non liceret, neu quis illud in nos merito obganniret: Fortunati sua si bona norint. Modicis vero, iisque pernecessariis annotationibus, animadversionibusque illos communire ad rem duxi, uti et in antecessum annotatu dignum est illos e Codicibus Membranaceis prodire, et quidem saeculi ut plurimum X, et XI, characteres Longobardos prae se ferentibus, ad typum porro eorum, quos exhibet Mabillonius de Re Diplom. Tom. I, Num. 4, ex Codice Chisiano sign. Num. 1521, et Num. 5, ex Codice Mediceo Laurentiano; quosque et idem P. Bruni annotat in Editione Rom. S. Maximi; quos et Trombellius refert in sua Arte internoscendae aetatis Codicum Latinorum, et Italorum pag. 79, quos denique et P. Blasi meminit in serie Principum, qui Longobardorum aevo Salerni imperarunt. Tab. III. Num. III. Quibus Codicibus omnibus licet solertissimi isti Diplomatices Magistri nullam praescripserint aetatem, cum characteres Longobardi diu obtinuerint, comparati illi tamen cum Cassinensibus, cum eo imprimis, qui signatur exterius Num. 148, interius vero annum refert decimum supra millesimum, vix alter ab altero videtur internosci. Quod satis superque innuit, quotquot eosdem prae se ferunt characteres nonnisi ad saeculum X, sive XI, referri oportere.
 In hisce autem Cassinensibus Codicibus ut bene multa insunt Augustini opera, sic et duplicem licuit dignoscere sermonum classem. Prima suae integritati restituit mutilos, et imperfectos jam typis vulgatos, sarcitque fragmenta, et lacunas, quibus restaurandis Maurini Editores locupletiora expetissent Exemplaria. Sic enim ad sermonem in Natali Domini, qui et hic prodit quarto loco, annotantes dolent: Sunt et alii quidam loci forte minus integri; sed iis sanandis necessaria Exemplaria nos deficiunt. Secunda e tenebris evocat sermones quos tum Possidius in Indiculo, tum et alia aeque certa indicia e regulis sanae Critices hausta fidem faciunt fuisse illos ab Augustino elucubratos, attamen deperditos nonnisi vota supererant assequendi.
 
 
-[0944] {#pl.46.0944}
+[944] {#pl.46.944}
 Harum Classium specimen in decem istis Homiliis deprehendere est; quarum priores quatuor ad priorem classem, posteriores sex ad secundam revocantur. Quod superest, praemonere juvat, Codices istos eosdem plane esse ac qui exarati leguntur jussu Theobaldi, et Desiderii Abbatum Cassinensium, quorum posterior ascito dein nomine Victoris III clavum tenuit Ecclesiae, meruitque in Sanctorum Album cooptari: cujus quidem rei testis est locuples Leo Ostiensis (Lib. 2. Chron. c. 51, et lib. 3, c. 63.) qui apud Baronium dicitur integerrimae fidei, quique Codices singulos enuntiat, quamvis plures temporum injuria deperierint, non semel expilata Bibliotheca Cassinensi. Characterum forma, ipsaque aetas nonnullis per eamdem manum apposita rem videntur conficere.
 Ii vero Codices, licet elegantissima characterum forma, et splendidissimo maximarum Litterarum ornatu praeoptandum nil habeant, tamen non satis accurate conscripti sunt. Quamvis enim librarius ipse, vel quivis alius ferme ejus aequalis qua interscribendo, qua ad marginem notando, qua eradendo litteras correxerit errata, non raro tamen vel neglectu verborum intercipitur dictionis sensus, vel maculatur mendo, vel soloecismo. In quibus emendandis eo usque mihi licuit, quod ex collatione Codicum inter se germanam lectionem successerit adipisci. Ut autem in sermonibus jam a Parisiensibus vulgatis, sed nostrorum Codicum fide instauratis, facilius internoscatur, quid nunc primum publici juris fiat, visum est idipsum litteris, quas Italicas dicunt, monere 1 ; seduloque opportunis animadversionibus annotare quaecumque Editio Parisiensis aut varie legit, aut lectioni nostrorum Codicum supplet: quae vero annotanda occurrunt, ut diximus, ea vel sermonum initio praefiguntur, vel ad oram paginae differuntur. Permagni quippe intererat sermonum istorum perspicuitati, dignitatique pro viribus consulere; nec mediocris in eo collata diligentia est.
 Num vero coeptis e sententia successerit, severioris Censurae judicium esto: quae utinam nec vexet Columbas, dicam cum Juvenali, nec veniam det Corvis!
 
 
-[46] {#pl.46.46}
+[46] {#pl.46.46.2}
 In praesenti vero nostra Editione inter uncinos posuimus loca deprompta.

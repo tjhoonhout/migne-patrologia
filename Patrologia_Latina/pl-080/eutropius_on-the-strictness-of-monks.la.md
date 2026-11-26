@@ -1,17 +1,17 @@
 ---
-id: pl.080.4610
-sigla: pl.80.on-the-strictness-of-monks
+id: pl.080.4610.la
+work: pl.080.4610
 title: "On the Strictness of Monks"
-work: "On the Strictness of Monks"
 creator: "Eutropius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4610.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # On the Strictness of Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Eutropius  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 De districtione monachorum
 SANCTI EUTROPII ABBATIS ET EPISCOPI EPISTOLA AD PETRUM PAPAM DE DISTRICTIONE MONACHORUM ET RUINA MONASTERIORUM, DIRECTA ROMAE.(Codex Regularum Mariani Brokie.)

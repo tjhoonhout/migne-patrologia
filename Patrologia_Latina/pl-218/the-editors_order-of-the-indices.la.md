@@ -1,17 +1,17 @@
 ---
-id: pl.218.4245
-sigla: pl.218.order-of-the-indices
+id: pl.218.4245.la
+work: pl.218.4245
 title: "Order of the Indices"
-work: "Order of the Indices"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1288"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4245.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Order of the Indices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1288  
-
 [218] {#pl.218.218}
 Ordo indicum
 ORDO INDICUM QUI IN HOC TOMO CONTINENTUR.

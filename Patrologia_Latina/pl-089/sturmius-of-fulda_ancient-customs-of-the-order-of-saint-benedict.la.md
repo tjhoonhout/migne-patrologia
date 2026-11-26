@@ -1,17 +1,17 @@
 ---
-id: pl.089.8444
-sigla: pl.89.ancient-customs-of-the-order-of-saint-benedict
+id: pl.089.8444.la
+work: pl.089.8444
 title: "Ancient customs of the Order of Saint Benedict"
-work: "Ancient customs of the Order of Saint Benedict"
 creator: "Sturmius of Fulda"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89–1264B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8444.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Ancient customs of the Order of Saint Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Sturmius of Fulda  
 **Series**: PL 89  
 **Columns**: 89–1264B  
-
 [89] {#pl.89.89}
 Antiquae consuetudines ordinis S. Benedicti
 ANTIQUAE CONSUETUDINES MONASTERIORUM ORDINIS S. BENEDICTI.(Mabill. Analect. p. 152 nov. edit.)

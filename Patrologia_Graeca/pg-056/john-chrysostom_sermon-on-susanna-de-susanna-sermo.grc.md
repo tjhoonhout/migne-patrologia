@@ -1,17 +1,17 @@
 ---
-id: pg.056.1419
-sigla: pg.56.sermon-on-susanna-de-susanna-sermo
+id: pg.056.1419.grc
+work: pg.056.1419
 title: "Sermon on Susanna (De Susanna Sermo)"
-work: "Sermon on Susanna (De Susanna Sermo)"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 56"
+authority-type: father
+edition: "PG 56"
 columns: "589–593"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1419.xml)"
 status: current
-anchors: "sigla.reference — {#pg.56.colN}"
+anchors: "migne-column — {#pg.56.colN}"
 ---
 
 # Sermon on Susanna (De Susanna Sermo)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.56.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 56  
 **Columns**: 589–593  
-
 [589] {#pg.56.589}
 
 ### Εἰς τὴν Σουσάνναν.

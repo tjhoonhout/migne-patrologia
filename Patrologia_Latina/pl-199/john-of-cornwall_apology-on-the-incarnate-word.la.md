@@ -1,17 +1,17 @@
 ---
-id: pl.199.6112
-sigla: pl.199.apology-on-the-incarnate-word
+id: pl.199.6112.la
+work: pl.199.6112
 title: "Apology on the incarnate Word"
-work: "Apology on the incarnate Word"
 creator: "John of Cornwall"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6112.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Apology on the incarnate Word
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: John of Cornwall  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Apologia de verbo incarnato
 JOANNIS CORNUBIENSIS APOLOGIA. DE VERBO INCARNATO Continens objectiones contra eos qui dicunt Christum non esse aliquid secundum quod est homo.

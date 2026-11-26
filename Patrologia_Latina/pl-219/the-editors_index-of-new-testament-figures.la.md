@@ -1,25 +1,24 @@
 ---
-id: pl.219.4101
-sigla: pl.219.index-of-new-testament-figures
+id: pl.219.4101.la
+work: pl.219.4101
 title: "Index of New Testament figures"
-work: "Index of New Testament figures"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0264"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–264"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4101.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of New Testament figures
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0264  
-
+**Columns**: 219–264  
 [219] {#pl.219.219}
 Index figurarum Novi Testamenti
 XLIX. INDEX FIGURARUM NOVI TESTAMENTI EXEGETICUS, ORDINE DIGESTUS ANALOGICO, SED IN ANALOGIA SERVANS RERUM ORDINEM ALPHABETICUM SIMUL AC PATRUM CHRONOLOGICUM.
@@ -45,7 +44,7 @@ CHANANAEA MULIER, Ecclesiam exprimit de gentibus, quae tanquam canis micas quaer
 DISCIPULI SEPTUAGINTA DUO, designant illustrationem totius orbis per Evangelium, qui ideo mittuntur bini, propter praedicandum Dei amorem et proximi, vel mysteriorum gemina Testamenta, scilicet Ecclesiam Dei, S. Isidorus Hispal., LXXXIII, 117 .
 
 
-[0260] {#pl.219.0260}
+[260] {#pl.219.260}
 EUNUCHUS AETHIOPS, qui venerat adorare in Hierusalem, refert Ecclesiam de gentibus, quae foris stabat quia legis et prophetarum scientiam non invenerat. Rupertus abbas, CLXX, 228 , 229.
 LAZARUS suscitatus, figura Ecclesiae Dei. S. Augustinus, XXXVI, 872 .
 MARIA, Christi Mater, signat Ecclesiam, quae desponsata Christo virgo nos de Spiritu concepit, virgo etiam peperit. S. Ambrosius, XV, 1555 .--S. Augustinus, XL, 660 .--S. Isidorus Hispal., LXXXIII, 117 .
@@ -58,7 +57,7 @@ VIRI quatuor vel quinque mille saturati panibus, Ecclesiae sunt populi per quinq
 ### III.--Figurae quae justos et virtutes designant.
 
 
-[0261] {#pl.219.0261}
+[261] {#pl.219.261}
 III.--Figurae quae justos et virtutes designant.
 JOANNES apostolus, vitae typus contemplativae, sicut activae Petrus. Godefridus abbas, CLXXIV, 670 .
 JOSEPH, vir Mariae, electos et animam in virtute continuo crescentem designat. Adamus Scotus, CXCVIII, 224 , 310 .
@@ -85,7 +84,7 @@ LATRONES DUO in cruce, utrumque designant populum, quorum unus blasphemat Christ
 LAZARUS PAUPER, populi figura gentilis, quem divinum adjutorium tanto magis erigit, quanto minus de suorum virium facultate confidit. S. Gregorius Magnus, LXXVI, 341. Rupertus abbas, CLXX, 315 .
 
 
-[0262] {#pl.219.0262}
+[262] {#pl.219.262}
 LAZARUS QUATRIDUANUS designat mundum qui quarta die mortis resuscitatur: prima dies, tracta ex Adam propago mortis; secunda, transgressio legis naturalis; tertia, praevaricatio datae legis; quarta, contemptus Evangelicae praedicationis. S. Isidorus Hispal., LXXXIII, 128 .
 LEPROSUS humanum indicat genus, delicti contagio maculosum. S. Isidorus Hispal., LXXXIII, 118 .
 MAGI gentium populos designant, lucem fidei cognituros, indicantes sacramentorum muneribus Christum per thus esse Deum, per myrrham hominem passum et sepultum, per aurum regem omnium saeculorum. S. Isidorus Hispal., LXXXIII, 117 .
@@ -114,10 +113,10 @@ LEPROSI decem, sunt haeretici qui diversitatem habent schismatum, et ideo mittun
 PASTORES pecorum fugientes, principes impiorum, qui fidem fugientes, virtutes tamen stupentes praedicant. S. Isidorus Hispal., LXXXIII, 119 .
 
 
-[0263] {#pl.219.0263}
+[263] {#pl.219.263}
 PILATUS, typus omnium judicum qui damnaturi essent eos quos innoxios existimarent. S. Ambrosius, XV, 1828 .
 
 
-[0264] {#pl.219.0264}
+[264] {#pl.219.264}
 SCRIBA repudiatus, designat eos qui Christi fidem non propter Dominum, sed propter saeculi lucrum appetunt. S. Isidorus Hispal., LXXXIII, 119 .
 Ampliora si lector optaverit, homiliarum et sermonum Indicem adeat, praesertim de Scripturis; ibi alias figuras reperiet explanatas.

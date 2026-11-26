@@ -1,17 +1,17 @@
 ---
-id: pl.138.2430
-sigla: pl.138.acts-of-the-assembly-of-duisburg
+id: pl.138.2430.la
+work: pl.138.2430
 title: "Acts of the Assembly of Duisburg"
-work: "Acts of the Assembly of Duisburg"
 creator: "Assembly of Duisburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2430.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Acts of the Assembly of Duisburg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Assembly of Duisburg  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Acta conventus Diusburgensis
 HEINRICI I CONVENTUS DIUSBURGENSIS. ( An. 929.)

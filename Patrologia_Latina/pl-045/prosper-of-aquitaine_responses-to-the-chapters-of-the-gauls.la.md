@@ -1,17 +1,17 @@
 ---
-id: pl.045.7756
-sigla: pl.45.responses-to-the-chapters-of-the-gauls
+id: pl.045.7756.la
+work: pl.045.7756
 title: "Responses to the Chapters of the Gauls"
-work: "Responses to the Chapters of the Gauls"
 creator: "Prosper of Aquitaine"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7756.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Responses to the Chapters of the Gauls
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Prosper of Aquitaine  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 Responsiones ad capitula Gallorum
 PROSPERI AQUITANI PRO AUGUSTINO RESPONSIONES AD CAPITULA CALUMNIANTIUM GALLORUM. Liber unus.
@@ -105,5 +104,5 @@ XIV. Item, qui dicit quod qui evangelicae praedicationi non credunt, ex Dei prae
 XV. Item, qui dicit quod idem sit praescientia quod praedestinatio, in bonis sine dubio operibus nostris duo ista permiscet. Quae enim ex Dei munere habemus, et quae praescita dicuntur, non possunt non esse praedestinata: et quae praedestinata appellantur, non possunt non esse praescita. In malis autem operibus nostris sola praescientia Dei intelligenda est. Quia sicut praescivit et praedestinavit quae ipse facit, et ut faceremus dedit; ita praescivit tantum, non etiam praedestinavit, quae nec ipse fecit, nec ut faceremus exegit.
 
 
-[45] {#pl.45.45}
+[45] {#pl.45.45.2}
 Titulo, calumniantium, addimus ex vetere codice Remensis abbatiae S. Remigii, ante annos fere nongentos scripto. Vetus codex Remigianus, deceptores, a prima manu habuit, a secunda vero, defensores. Ita codex Remigianus. At editi, rationis titulo. In eodem codice Remigiano antiqua manu correctum est, alienatus. In Ms. Remigiano antiqua manu adjicitur, odor vitae ad vitam, quibusdam autem. Sic Ms. Remigianus. At editi, quo medio. Editi, praedestinata in Christo electio, cum dubium non sit; omissis verbis, quos discedentes, etc. Locus redintegratur ex fide Remigiani manuscripti, ubi tamen codex ille caruit primum voce, justa: quae postea recognitoris antiqui stilo adjecta est. Hic in Remigiano manuscripto additum est a secunda manu, servare omnia. Remigiani codicis auctoritate addimus, nec est membrum corporis Christi. In Remigiano Ms. loco, Mundus eum non cognovit; verba haec leguntur, Lux lucet in tenebris, et tenebrae eam non comprehenderunt. Remigianus Ms. ab antiqua manu correctus, aliquando. Idem codex correctus, poena fieri debuerint. Editi, imperat. Castigantur ad manuscriptum Remigianum. Editi, hac animi. Melius Remig. Ms., unianimi. Singulis objectionum capitulis singulas opponit sententias. Sic Remigianus Ms. Editi, ducens.

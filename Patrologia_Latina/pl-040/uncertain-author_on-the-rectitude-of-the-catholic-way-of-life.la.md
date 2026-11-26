@@ -1,17 +1,17 @@
 ---
-id: pl.040.1023
-sigla: pl.40.on-the-rectitude-of-the-catholic-way-of-life
+id: pl.040.1023.la
+work: pl.040.1023
 title: "On the Rectitude of the Catholic Way of Life"
-work: "On the Rectitude of the Catholic Way of Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1023.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Rectitude of the Catholic Way of Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De rectitudine Catholicae conversationis
 DE RECTITUDINE CATHOLICAE CONVERSATIONIS TRACTATUS.
@@ -113,5 +112,5 @@ Quod praesul plebem hortari teneatur. Judicii diem et Baptismi vota saepe recole
 27. Haec nos, fratres, diebus ac noctibus memoria refoveat, haec nos praecepta frequenter sollicitent. Debitum vitae finem jam jamque adfuturum putemus: vicinumque speremus mortis diem, quem longinquum esse nescimus. Modo emendemus quod deliquimus; ne tunc poenitere incipiamus quando jam non valebimus. Erit quidem et in inferno poenitentia, sed omnino infructuosa. Erit ibi poenitentia dolorem habens, sed medicinam non habens: ibique nullatenus poterit a Deo promereri quod petit, qui hic noluerit audire quod Deus jussit. Ideoque, charissimi, quantum possumus, praeceptis Dei in omnibus obtemperemus; ut ibi praemium muneris capiamus. Ipsi, dum licet, hic nos castigemus, ipsi nobiscum de actibus nostris rationem faciamus: ipsi nos judici nostro accusemus, atque emendationem nostram non ad extremum vitae differamus: sed quoties in peccatis labimur, per poenitentiam resurgamus, ac totis viribus voluptates pessimas carnisque illecebras vincentes, illud omnimodis praecaveamus: quoniam quotidie ad mortem properamus, et dum nescimus securique consistimus, repente mors venit. Ibi ergo festinemus ubi jam non timetur, et ubi nos sancti omnes suscipere vel videre desiderant, ubi nos rex coelestis Christus et superni cives Angeli expansis charitatis brachiis exspectant. Ibi, inquam, festinemus, ubi sine fine vivamus, et ubi angelicis agminibus consortes esse possimus. Ita postremo in exsilio hujus mundi agamus, ut ad futurum judicium cum secura conscientia bonis operibus ornati veniamus: ibique gratissimum Deo munus nostras animas offeramus: ut pro hoc commercio ab eo aeternitatis beatitudinem accipere et in saeculum saeculi gloriari possimus. Haec nos, charissimi, mandata hactenus quasi lac vobis gustanda porreximus: et ecce modo sub testimonio Dei et sanctorum Angelorum qui nos loquentes audiunt, absolvimus debitum nostrum, eoelestia vobis praecepta tradentes. Amodo jam vestrum est cogitare, quatenus et admonitio nostra effectum habeat salutis, et vos semper voluntatem Dei facientes ab omni vos malo custodiatis, atque demum liberi ab omni contagione peccati ad regna coelestia tripudiantes pervenire possitis: praestante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat per cuncta saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Vid. serm. 249, n. 2, in Append. tomi 5. Ex Bened. regula, cap. 4. Ex serm. 266, nn. 2 et 1, in Append. tom. 5. Rursum ex n. 2. Ex eod. serm. n. 3; ex serm. 265, n. 2, et serm. 78, n. 6, ejusdem Appendicis. Vid. in Appendice tomi 5 serm. 278, n, 2; 277, n. 4; 267, nn 5, 3; 279, n. 5; 263, n. 4; 278, n. 1; 277, n, 4; 278, n. 5. Er. Lugd. Ven. Lov., carcarios; et paulo post, carcarii. [M.] Ms. Corbeiensis, jotticos. At Germanensis, jotricos. Alias, super. Mss., puras, quod idem est; a pûr, ignis. Sic legendum ipsis suadentibus PP. Benedictinis; vide tom. 5 Append., serm. 265, n. 4, et serm. 266, n. 3. In B., vallationes. [M.] Additur in Spicil., caraulas; seu, coraulas. Er. et Lov., Genistum. Alias, turmarum. Sic Ms. Germanensis. At Corbeiensis, cettos. Editi autem, ocellos. Editi, Genistum. Ms. Germanensis, luinos. Mss., allationes. Forte legendum, balationes, ut supra, col. praeced. Sic Ms. Germanensis. At Corbeiensis, pedum similitudines. Editi autem, plantas sive ungulas pedum, quas, etc. Ms. Germanensis, luinos. Ex serm. 266, n. 3; 278 n. 5; 265, n. 3, in Append. tomi 5 Ex serm. 265, n. 1, in Appendice tomi 5. Melius legetur, sedeatis . . . ambuletis . . . manducetis, quemadmodum paulo post dicitur, ascendatis, surgatis. [M.] Ex serm. 278, nn. 2, 3 et 4. Ex serm. 78, nn. 6, 5, 2, in Append. tomi 5. Vid. serm. 277, nn. 1, 3, in Appendice tomi 5. Ex serm. 275, n. 4, in Append. tomi 5. Ita fere serm. 308, n. 3; serm. 210, n. 5; 273, n. 1. Ex serm. 141 nn. 4, 5, 2. Er. Lugd. Ven. Lov., Mulieres viris suis subjectae sint, sicut oportet in Domino. [M.] Vid. serm. 289, nn. 3, 4; 288, n. 5, in Appendice tomi 5. Sic serm. 258, n. 2. Mss., aversiones. Ex serm. 29, n. 3, in Append. tomi 5. Mss., saturitatem. Vid. serm. 116, n. 4, in Append. tomi 5. Quae sequuntur, conficiebant tractatum de Vanitate saeculi. Haec inde translata in lib. Medit. Bernardi, cap. 2. Alias, in longa tempora Abest, continuo, a Ms. Corbeiensi et a libro de Vanitate saeculi. Haec verba, quem tanta, usque ad, jam figere, addimus ex libro de Vanitate saeculi. Ita et Medit. Bernardi, cap. 17, et serm. 110, n. 4, in Append. tomi 5. Alias, qui. Ex serm. 249, nn. 4, 5, in Append. tomi 5. In libro de Vanitate saeculi additur, dominatorem vestrum. Haec ex lib. Medit. Bernardi, cap. 3. Hic additis 10 versibus claudebatur tractatus de Vanitate saeculi. Ms. Corbeiensis, poenitendi gratias indulgere. Spicil., poenitendi tempus gratis indulgere.

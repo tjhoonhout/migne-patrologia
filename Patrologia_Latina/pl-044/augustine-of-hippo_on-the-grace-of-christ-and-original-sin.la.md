@@ -1,17 +1,17 @@
 ---
-id: pl.044.2775
-sigla: pl.44.on-the-grace-of-christ-and-original-sin
+id: pl.044.2775.la
+work: pl.044.2775
 title: "On the Grace of Christ and Original Sin"
-work: "On the Grace of Christ and Original Sin"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2775.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # On the Grace of Christ and Original Sin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 De gratia Christi et de peccato originali
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE GRATIA CHRISTI ET DE PECCATO ORIGINALI CONTRA PELAGIUM ET COELESTIUM Libri duo.
@@ -32,20 +31,20 @@ Pelagium gratiae confessione fucum facere ostendit: quippe qui gratiam vel in na
 CAPUT PRIMUM.
 
 
-[0359] {#pl.44.0359}
+[359] {#pl.44.359}
 1. Quantum de vestra corporali et maxime spirituali salute gaudeamus, sincerissimi fratres, dilecti a Deo, Albina 5 , Piniane, et Melania, quia effari non possumus, vobis cogitandum credendumque committimus, ut ea de quibus nos consuluistis, potius jam loquamur. Festinante etenim perlatore inter occupationes nostras, multo apud Carthaginem quam ubicumque alibi densiores, quantum Deus donare dignatus est, ut potuimus, ista dictavimus.
 
 ### CAPUT II.
 
 
-[0360] {#pl.44.0360}
+[360] {#pl.44.360}
 CAPUT II.
 2. Scripsistis mihi, eum Pelagio vos egisse, ut quaecumque adversus eum dicerentur, scripto damnaret: cumque dixisse audientibus vobis, « Anathemo qui vel sentit vel dicit, gratiam Dei qua Christus venit in hunc mundum peccatores salvos facere (I Tim. I, 15) , non solum per singulas horas, aut per singula momenta, sed etiam per singulos actus nostros non esse necessariam; et qui hanc conantur auferre, poenas sortiantur 6 aeternas. » Quisquis haec audit, et sensum ejus ignorat, quem in libris suis satis evidenter expressit, non illis quos dicit inemendatos sibi fuisse subreptos, aut omnino suos negat, sed in illis quos litteris suis quas Romam misit commemorat, omnino eum putat hoc sentire quod veritas habet. Quisquis autem quid in eis apertius dicat advertit, debet habere etiam ista verba suspecta. Quia etsi gratiam Dei, qua Christus venit in mundum peccatores salvos facere, in sola remissione peccatorum constituat, potest huic sensui verba ista coaptare dicens, ideo eam per singulas horas, per singula momenta, et per actus singulos necessariam, ut semper in memoria retinentes et reminiscentes dimissa nobis esse peccata, non peccemus ulterius, adjuti non aliqua subministratione virtutis, sed viribus propriae voluntatis, quid sibi remissione peccatorum praestitum fuerit per actus singulos recordantis 7 . Item quoniam solent dicere, nobis in eo Christum ad non peccandum praebuisse adjutorium, quia juste ipse vivendo justeque docendo 8 reliquit exemplum: possunt etiam ad hoc ista verba coaptare, ut dicant, per singula momenta, per singulos actus necessariam nobis esse hujusmodi gratiam, id est, ut in omni conversatione nostra intueamur dominicae conversationis exemplum. Pervidet autem fides vestra, a confessione gratiae, de qua quaestio est, quam sit distinguenda ista confessio: et tamen obtegi potest istorum ambiguitate verborum.
 
 ### CAPUT III.
 
 
-[0361] {#pl.44.0361}
+[361] {#pl.44.361}
 CAPUT III.
 3. Sed quid mirum? Quandoquidem ipse Pelagius cum episcopalibus gestis sine ulla recusatione damnaverit eos, qui dicunt gratiam Dei et adjutorium non ad singulos actus dari, sed in libero arbitrio esse, vel in lege atque doctrina; ubi putabamus ejus de hac re omnes tergiversationes esse consumptas; damnaverit etiam eos, qui docent gratiam Dei secundum merita nostra dari: tamen in libris quos edidit pro libero arbitrio, quorum mentionem facit in epistola quam Romam misit, nihil aliud sentire monstratur, quam id quod damnasse videbatur. Nam gratiam Dei et adjutorium, quo adjuvamur ad non peccandum, aut in natura et libero ponit arbitrio, aut in lege atque doctrina: ut videlicet, cum adjuvat Deus hominem, ut declinet a malo et faciat bonum, revelando et ostendendo quid fieri debeat, adjuvare credatur; non etiam cooperando et dilectionem inspirando, ut id quod faciendum esse cognoverit faciat.
 4. Nam cum tria constituat atque distinguat, quibus divina mandata dicit impleri, possibilitatem, voluntatem, actionem; possibilitatem scilicet, qua potest homo esse justus; voluntatem, qua vult esse justus; actionem, qua justus est: horum trium primum, id est, possibilitatem datam confitetur a creatore naturae, nec esse in nostra potestate, sed eam nos habere etiamsi nolimus; duo vero reliqua, id est, voluntatem et actionem nostra esse asserit, atque ita nobis tribuit, ut nonnisi a nobis esse contendat. Denique gratia Dei, non ista duo, quae nostra omnino vult esse, id est, voluntatem et actionem; sed illam quae in potestate nostra non est, et nobis ex Deo est, id est, possibilitatem, perhibet adjuvari: tanquam illa quae nostra sunt, hoc est, voluntas et actio, tam sint valentia ad declinandum a malo et faciendum bonum, ut divino adjutorio non indigeant; illud vero quod nobis ex Deo est, hoc sit invalidum, id est, possibilitas, ut semper 9 gratiae adjuvetur auxilio.
@@ -53,14 +52,14 @@ CAPUT III.
 ### CAPUT IV.
 
 
-[0362] {#pl.44.0362}
+[362] {#pl.44.362}
 CAPUT IV.
 5. Sed ne quis forsitan dicat, nos vel non recte intelligere quae loquitur, vel malevolo animo in alium sensum quae non ita dicta sunt vertere, ipsa jam verba ejus accipite. « Nos » inquit, « sic tria ista distinguimus, et certum velut in ordinem digesta partimur. Primo loco posse statuimus, secundo velle, tertio esse. Posse in natura, velle in arbitrio, esse in effectu locamus. Primum illud, id est, posse, ad Deum proprie pertinet, qui illud creaturae suae contulit: duo vero reliqua, hoc est, velle et esse, ad hominem referenda sunt, quia de arbitrii fonte descendunt. Ergo in voluntate et opere bono laus hominis est: imo et hominis, et Dei, qui ipsius voluntatis et operis possibilitatem dedit, quique ipsam possibilitatem gratiae suae adjuvat semper auxilio. Quod vero potest homo velle bonum atque perficere, solius Dei est. Potest itaque illud unum esse, etiamsi duo ista non fuerint: ista vero sine illo esse non possunt. Itaque liberum mihi est nec voluntatem bonam habere, nec actionem: nullo autem modo possum non habere possibilitatem boni: inest mihi etiamsi noluero, nec otium sui aliquando in hoc natura recipit. Quem nobis sensum exempla aliqua facient clariorem. Quod possumus videre oculis, nostrum non est: quod vero bene aut male videmus, hoc nostrum est 10 . Et ut generaliter universa complectar, quod possumus omne bonum facere, dicere, cogitare, illius est qui hoc posse donavit, qui hoc posse adjuvat: quod vero bene vel agimus, vel loquimur, vel cogitamus, nostrum est; quia haec omnia vertere in malum etiam possumus. Unde, quod propter calumniam vestram 11 saepe repetendum est, cum dicimus hominem posse esse sine peccato, et confessione possibilitatis acceptae laudamus Deum, qui nobis hoc posse largitus est, nec est ibi ulla laudandi hominis occasio, ubi solius Dei causa tractatur: non enim de velle, nec de esse, sed tantummodo de eo quod potest esse, disseritur. »
 
 ### CAPUT V.
 
 
-[0363] {#pl.44.0363}
+[363] {#pl.44.363}
 CAPUT V.
 6. Ecce est totum dogma Pelagii in libro ejus tertio pro Libero Arbitrio, his omnino verbis diligenter expressum, quo tria ista, unum quod est posse, alterum quod est velle, tertium quod est esse, id est, possibilitatem, voluntatem, actionem, tanta curavit subtilitate distinguere, ut quandocumque legimus, vel audimus, divinae gratiae adjutorium confiteri, ut a malo declinemus bonumque faciamus, sive in lege atque doctrina, sive ubilibet constituat, sciamus quid loquitur; nec erremus, aliter eum intelligendo quam sentit. Scire quippe debemus, quod nec voluntatem nostram, nec actionem divino adjuvari credit auxilio, sed solam possibilitatem voluntatis atque operis, quam solam in his tribus nos habere affirmat ex Deo, tanquam hoc sit infirmum, quod Deus ipse posuit in natura; caetera vero duo quae nostra esse voluit, ita sint firma, et fortia, et sibi sufficientia, ut nullo indigeant ejus auxilio; et ideo non adjuvet ut velimus, non adjuvet ut agamus, sed tantummodo adjuvet ut velle et agere valeamus. Contra autem Apostolus, Cum timore, inquit, et tremore vestram ipsorum operamini salutem. Et ut scirent, quia non tantum in eo quod operari possint (hoc enim in natura et in doctrina jam acceperant), sed etiam in eo quod operantur, divinitus adjuvantur, non ait, Deus est enim qui operatur in vobis posse, tanquam ipsi jam et velle et operari per se ipsos habeant, nec in his duobus adjutorio ejus indigeant; sed ait, Deus enim est qui operatur in vobis et velle et perficere (Philipp. II, 12 et 13) ; vel sicut in aliis et maxime graecis codicibus legitur, et velle et operari 12 . Videte si non Apostolus gratiae Dei futuros adversarios sancto Spiritu tanto ante praevidit, et haec duo, id est, et velle et operari, quae iste ita nostra esse voluit, tanquam ipsa divinae gratiae non adjuventur auxilio, Deum in nobis dixit operari.
 
@@ -69,7 +68,7 @@ CAPUT VI.
 7. Neque hinc Pelagius incautos fallat et simplices, vel etiam se ipsum, quoniam cum dixisset, « Ergo in voluntate et opere bono laus hominis est; » velut correxit atque addidit, « Imo et hominis et Dei. » Non enim hoc propterea dixit, quia secundum sanam doctrinam intelligi voluit, quod et velle et operari Deus operetur in nobis: sed cur hoc dixerit, satis evidenter ostendit, continuo subjungendo, « qui ipsius voluntatis et operis possibilitatem dedit. » Hanc autem possibilitatem in natura eum ponere, de verbis ejus superioribus clarum est. Sed ne nihil de gratia dixisse videretur, adjunxit, « quique ipsam possibilitatem gratiae suae adjuvat semper auxilio: » non ait, Ipsam voluntatem, vel, Ipsam operationem; quod si diceret, non abhorrere a doctrina apostolica videretur: sed ait, « ipsam possibilitatem, » illud videlicet ex tribus quod in natura locavit, « gratiae suae adjuvat semper auxilio: » ut scilicet in voluntate et actione non ideo laus sit et Dei et hominis, quia sic vult homo, ut tamen Deus voluntati ejus ardorem dilectionis inspiret; et sic operatur homo, ut tamen Deus cooperetur, sine cujus adjutorio quid est homo? sed ideo ad hanc laudem adjunxit et Deum, quia nisi natura esset in qua nos condidit, qua velle et agere possemus, nec vellemus, nec ageremus.
 
 
-[0364] {#pl.44.0364}
+[364] {#pl.44.364}
 8. Hanc autem naturalem possibilitatem quod adjuvari Dei gratia confitetur, non est hic apertum vel quam dicat gratiam, vel quatenus ea naturam sentiat adjuvari: sed sicut aliis locis, in quibus evidentius loquitur, intelligi potest, non vult aliud accipi quam legem atque doctrinam, qua naturalis possibilitas adjuvetur.
 
 ### CAPUT VII.
@@ -83,7 +82,7 @@ CAPUT VIII.
 ### CAPUT IX.
 
 
-[0365] {#pl.44.0365}
+[365] {#pl.44.365}
 CAPUT IX.
 10. Quid ergo est, quod iste legem atque doctrinam deputat gratiam, qua juvamur ad operandam justitiam, quae ut multum adjuvet, ad hoc adjuvat ut gratia requiratur? Nemo enim potest legem implere per legem. Plenitudo enim legis charitas (Rom. XIII, 10) . Charitas autem Dei non per legem diffusa est in cordibus nostris, sed per Spiritum sanctum qui datus est nobis (Id. V, 5) . Proinde per legem gratia demonstratur, ut lex per gratiam compleatur. Quid enim juvat Pelagium, quia diversis verbis eamdem rem dicit, ut non intelligatur in lege atque doctrina gratiam constituere, qua possibilitatem naturae asserit adjuvari? Quantum autem existimo, ideo veretur intelligi, quia damnavit eos qui dicunt gratiam Dei et adjutorium non ad singulos actus dari, sed in libero arbitrio esse, vel in lege atque doctrina: et tamen latere se putat, cum aliis atque aliis locutionibus versat significationem legis atque doctrinae.
 
@@ -94,14 +93,14 @@ CAPUT X.
 ### CAPUT XI.
 
 
-[0366] {#pl.44.0366}
+[366] {#pl.44.366}
 CAPUT XI.
 12. Quid autem dicam de revelatione sapientiae? Neque enim facile quisquam speraverit in hac vita posse pervenire ad magnitudinem revelationum apostoli Pauli: et utique in eis quid aliud credendum est ei revelari solere, nisi quod ad sapientiam pertineret? Et tamen dicit: In magnitudine revelationum mearum ne extollar, datus est mihi stimulus carnis meae, angelus satanae qui me colaphizet. Propter quod ter Dominum rogavi, ut auferret eum a me: et dixit mihi, Sufficit tibi gratia mea; nam virtus in infirmitate perficitur (II Cor. XII, 7-9) . Procul dubio si jam summa, et cui nihil esset addendum, charitas in Apostolo tunc fuisset, quae omnino non posset inflari; numquid 20 necessarius esset angelus satanae, quo colaphizante reprimeretur elatio, quae in magnitudine revelationum posset existere? Quid est autem aliud elatio, quam inflatio? Et utique de charitate verissime dictum est, Charitas non aemulatur, non inflatur (I Cor. XIII, 4) . Haec itaque charitas adhuc etiam in tanto Apostolo de die in diem profecto augebatur, quamdiu homo ejus interior de die in diem renovabatur (II Cor. IV, 16) , perficienda sine dubio ubi jam non posset inflari. Tunc autem mens ejus adhuc erat ubi inflaretur magnitudine revelationis, donec impleretur solido aedificio charitatis: nondum enim perveniendo apprehenderat, quo proficiendo currebat.
 
 ### CAPUT XII.
 
 
-[0367] {#pl.44.0367}
+[367] {#pl.44.367}
 CAPUT XII.
 13. Ideoque nolenti perpeti molestiam, qua ejus cohiberetur elatio, antequam esset in eo charitatis ultima et summa perfectio, rectissime dicitur, Sufficit tibi gratia mea; nam virtus in infirmitate perficitur: in infirmitate scilicet, non ut ille putat, « carnis tantum; » sed et carnis et animi: quia et animus erat in comparatione summae illius perfectionis infirmus, cui, ne extolleretur 21 , proinde stimulus carnis, angelus satanae intelligebatur datus: quamvis esset in carnalium vel animalium, nondum percipientium quae sunt Spiritus Dei (I Cor. II, 14) , comparatione, firmissimus. Quocirca si virtus in infirmitate perficitur, quisquis se non fatetur infirmum, non perficitur. Haec autem gratia qua virtus in infirmitate perficitur, praedestinatos et secundum propositum vocatos (Rom. VIII, 28) ad summam perfectionem glorificationemque perducit. Qua gratia agitur, non solum ut facienda noverimus, verum etiam ut cognita faciamus; nec solum ut diligenda credamus, verum etiam ut credita diligamus.
 
@@ -112,7 +111,7 @@ CAPUT XIII.
 ### CAPUT XIV.
 
 
-[0368] {#pl.44.0368}
+[368] {#pl.44.368}
 CAPUT XIV.
 15. De isto docendi modo etiam Dominus ait, Omnis qui audivit a Patre meo et didicit, venit ad me (Joan. VI, 45) . Qui ergo non venerit, non de illo recte dicitur, Audivit quidem et didicit sibi esse veniendum, sed facere non vult quod didicit. Prorsus non recte dicitur de isto docendi modo, quo per gratiam docet Deus. Si enim, sicut Veritas loquitur, Omnis qui didicit, venit; quisquis non venit, profecto nec didicit. Quis autem non videat et venire quemquam et non venire arbitrio voluntatis? Sed hoc arbitrium potest esse solum, si non venit: non autem potest nisi adjutum esse, si venit; et sic adjutum, ut non solum quid faciendum sit sciat, sed quod scierit etiam faciat. Ac per hoc, quando Deus docet, non per legis litteram, sed per Spiritus gratiam; ita docet, ut quod quisque didicerit, non tantum cognoscendo videat, sed etiam volendo appetat, agendoque perficiat. Et isto divino docendi modo etiam ipsa voluntas et ipsa operatio, non sola volendi et operandi naturalis possibilitas adjuvatur. Si enim solum posse nostrum hac gratia juvaretur, ita diceret Dominus: Omnis qui audivit a Patre et didicit, potest venire ad me. Non autem ita dixit: sed, Omnis qui audivit, inquit, a Patre et didicit, venit ad me. Venire posse in natura ponit Pelagius, vel etiam, ut modo dicere coepit, in gratia, qualemlibet eam sentiat, « qua ipsa, » ut dicit, « possibilitas adjuvatur: » venire autem jam in voluntate et opere est. Non est autem consequens ut qui potest venire, etiam veniat, nisi id voluerit atque fecerit. Sed omnis qui didicit a Patre, non solum potest venire, sed venit: ubi jam et possibilitatis profectus, et voluntatis affectus, et actionis effectus est.
 
@@ -123,7 +122,7 @@ CAPUT XV.
 ### CAPUT XVI.
 
 
-[0369] {#pl.44.0369}
+[369] {#pl.44.369}
 CAPUT XVI.
 17. « Quod loqui possumus, » inquit, « Dei est: quod vero bene vel male loquimur, nostrum est. » Non hoc docet ille, qui loquitur bene. Non enim vos estis, inquit, 25 qui loquimini; sed Spiritus Patris vestri qui loquitur in vobis (Matth. X, 20) . « Et ut generaliter, » inquit, « universa complectar; quod possumus omne bonum facere, dicere, cogitare, illius est qui hoc posse donavit, qui hoc posse adjuvat. » Ecce etiam hic superiorem repetit sensum, quod illorum trium, id est, possibilitatis, voluntatis, actionis, nonnisi possibilitas adjuvatur. Denique adjungens, ut impleat quod intendit: « Quod vero bene, » inquit, « vel agimus, vel loquimur, vel cogitamus, nostrum est. » Oblitus est quod superius quasi correxerat, ubi cum dixisset, « Ergo in voluntate et opere bono laus hominis est; » adjunxit atque ait, « imo et hominis, et Dei, qui ipsius voluntatis et operis possibilitatem dedit. » Cur etiam in his exemplis hoc non recordatus est, ut saltem in eorum fine diceret, Quod possumus omne bonum facere, dicere, cogitare, illius est qui hoc posse donavit, qui hoc posse adjuvat; quod vero bene vel agimus, vel loquimur, vel cogitamus, et nostrum est, et illius? Non hoc dixit: sed, nisi fallor, videor mihi videre quid timuit.
 
@@ -138,7 +137,7 @@ CAPUT XVIII.
 ### CAPUT XIX.
 
 
-[0370] {#pl.44.0370}
+[370] {#pl.44.370}
 CAPUT XIX.
 20. Facit autem homo arborem bonam, quando Dei accipit gratiam. Non enim se ex malo bonum per se ipsum facit; sed ex illo et per illum et in illo qui semper est bonus: nec tantum ut arbor sit bona, sed etiam ut faciat fructus bonos, eadem gratia necessarium est ut adjuvetur, sine qua boni aliquid facere non potest. Ipse quippe in bonis arboribus cooperatur fructum, qui et forinsecus rigat atque excolit per quemlibet ministrum, et per se dat intrinsecus incrementum (I Cor. III, 7) . Malam vero arborem homo facit, quando se ipsum malum facit, quando a bono incommutabili deficit: ab eo quippe defectus est origo voluntatis malae. Qui defectus non aliam naturam malam initiat 26 , sed eam quae bona condita est vitiat. Sanato autem vitio nullum malum remanet; quia vitium naturae quidem inerat, sed vitium natura non erat.
 
@@ -153,7 +152,7 @@ CAPUT XXI.
 ### CAPUT XXII.
 
 
-[0371] {#pl.44.0371}
+[371] {#pl.44.371}
 CAPUT XXII.
 23. Sed forte, ut daretur nobis, praecedentia merita nostra fecerunt: sicut iste de gratia Dei sentit in eo libro, quem ad sacram virginem scripsit 27 , cujus etiam commemorationem fecit in litteris quas Romam misit. Ibi enim interposito Jacobi apostoli testimonio, quo ait, Subditi estote Deo; resistite autem diabolo, et fugiet a vobis (Jacobi IV, 7) ; subjungit et dicit, « Ostendit quomodo resistere debeamus diabolo, si utique subditi simus Deo, ejusque faciendo voluntatem, divinam mereamur gratiam, et facilius 28 nequam spiritui, sancti Spiritus auxilio resistamus » (Cap. 25) . Ecce quam veraci corde damnavit in ecclesiastico judicio Palaestino eos, qui dicunt gratiam Dei secundum merita nostra dari! An adhuc eum id sentire et apertissime praedicare dubitamus? Quomodo ergo verax fuit in episcopali examine illa confessio? An forte jam istum scripserat librum, ubi apertissime dicit gratiam secundum merita nostra dari, quod in orientali synodo sine ulla recusatione damnavit? Confiteretur ergo sic se aliquando tenuisse, sed jam non tenere, ut de correctione ejus apertissime gauderemus. Nunc vero cum illi inter caetera et hoc fuisset objectum, respondit: « Haec utrum Coelestii sint, ipsi viderint qui dicunt ea Coelestii esse: ego vero nunquam sic tenui, sed anathematizo qui sic tenent 29 . » Quomodo nunquam sic tenuit, si hunc ante condiderat librum? Aut quomodo anathematizat eos qui sic tenent, si hunc librum postea condidit?
 24. Sed ne forte respondeat, ita se hic dixisse, « Dei faciendo voluntatem, divinam mereamur gratiam, » sicut fidelibus et pie viventibus additur gratia, qua resistant fortiter tentatori, cum tamen gratiam etiam primitus accepissent, ut Dei facerent voluntatem: ne forte ergo ita respondeat, alia de hac re verba ejus accipite. « Qui currit, » inquit, « ad Dominum, et ab eo se regi cupit, id est, voluntatem suam ex ejus voluntate suspendit; qui ei adhaerendo jugiter, unus, secundum Apostolum, cum eo fit spiritus (I Cor. VI, 17) , non hoc nisi de arbitrii efficit libertate. » Videte quantam rem dixerit non effici nisi arbitrii libertate; ac per hoc sine adjutorio Dei nos Deo existimat adhaerere; hoc est enim, « nonnisi de arbitrii libertate: » ut cum adhaeserimus eo non adjuvante, tunc jam quoniam adhaesimus, etiam adjuvari mereamur.
@@ -161,7 +160,7 @@ CAPUT XXII.
 ### CAPUT XXIII.
 
 
-[0372] {#pl.44.0372}
+[372] {#pl.44.372}
 CAPUT XXIII.
 Sequitur enim et dicit, « Qua qui bene utitur, » id est, arbitrii libertate qui bene utitur, « ita se, » inquit, « totum tradit Deo omnemque suam mortificat voluntatem, ut cum Apostolo possit dicere, Vivo autem jam non ego, vivit autem in me Christus (Galat. II, 20) : ponitque cor suum in manu Dei, ut illud quo voluerit 30 , ipse declinet » (Prov. XXI, 1) . Magnum profecto adjutorium divinae gratiae, ut cor nostrum quo voluerit Deus, ipse declinet. Sed hoc tam magnum adjutorium, sicut iste desipit, tunc meremur, cum sine ullo adjutorio nonnisi de arbitrii libertate ad Dominum currimus, ab eo nos regi cupimus, voluntatem nostram ex ejus voluntate suspendimus, eique adhaerendo jugiter, unus cum illo efficimur spiritus. Haec scilicet tam ingentia bona, nonnisi de arbitrii, secundum istum, efficimus libertate, ut his praecedentibus meritis sic ejus gratiam consequamur, ut cor nostrum quo voluerit ipse declinet. Quomodo est ergo gratia, si non gratis datur? quomodo est gratia, si ex debito redditur? Quomodo verum dicit Apostolus, Non ex vobis, sed Dei donum est; non ex operibus, ne forte quis extollatur (Ephes. II, 8, 9) : et iterum, Si autem gratia, inquit, jam non ex operibus; alioquin gratia jam non est gratia (Rom. XI, 6) ? Quomodo, inquam, hoc verum est, si opera tanta praecedunt, quae nobis adipiscendae gratiae meritum faciant, quo nobis non donetur gratuito, sed reddatur ex debito? Ergone ut perveniatur ad adjutorium Dei, ad Deum curritur sine adjutorio Dei; et ut Deo adhaerentes adjuvemur a Deo, a Deo non adjuti adhaeremus Deo? Quid homini majus, quidve tale poterit gratia ipsa praestare, si jam sine illa unus cum Domino spiritus effici potuit, nonnisi de arbitrii libertate?
 
@@ -172,14 +171,14 @@ CAPUT XXIV.
 ### CAPUT XXV.
 
 
-[0373] {#pl.44.0373}
+[373] {#pl.44.373}
 CAPUT XXV.
 26. Desinat itaque jam Pelagius, et se ipsum et alios fallere, contra Dei gratiam disputando. Non propter illorum trium unum, id est, propter possibilitatem bonae voluntatis atque operis, sed etiam propter voluntatem et operationem bonam erga nos gratia Dei praedicanda est. Nam illam possibilitatem ad utrumque valere definit: et tamen non ideo tribuenda sunt Deo etiam nostra peccata, sicut et propter eamdem possibilitatem vult tribuere bona opera nostra. Non ideo tantum adjutorium divinae gratiae commendetur, quia possibilitatem adjuvat naturalem. Desinat dicere, « Quod possumus omne bonum facere, dicere, cogitare, illius est qui hoc posse donavit, qui hoc posse adjuvat: quod vero bene vel agimus, vel loquimur, vel cogitamus, nostrum est. » Desinat, inquam, ista dicere. Non solum enim Deus posse nostrum donavit atque adjuvat, sed etiam velle et operari operatur in nobis (Philipp. II, 13) . Non quia nos non volumus, aut nos non agimus: sed quia sine ipsius adjutorio nec volumus aliquid boni, nec agimus. Quomodo enim dicitur, « Quod possumus bene agere, Dei est; quod autem agimus, nostrum est; » cum dicat Apostolus, orare se ad Deum pro eis, ad quos scribebat, ne quid mali faciant, et ut quod bonum est faciant? Non enim ait, Oramus ut possitis nihil mali facere; sed, ne quid faciatis mali: nec, Ut possitis bonum facere; sed, ut bonum faciatis (II Cor. XIII, 7) . Quoniam de quibus scriptum est, Quotquot enim Spiritu Dei aguntur, hi filii sunt Dei (Rom. VIII, 14) ; profecto ut agant quod bonum est, ab illo aguntur qui bonus est. Quomodo dicit Pelagius, « Quod bene loqui possumus, Dei est: quod bene loquimur, nostrum est; » cum dicat Dominus, Spiritus Patris vestri est qui loquitur in vobis? Neque enim ait, Non vos estis qui dedistis vobis bene posse loqui: sed ait, Non vos estis qui loquimini (Matth. X, 20) . Nec ait, Spiritus Patris vestri est qui vobis dat, vel dedit posse bene loqui; sed ait, qui loquitur in vobis: non significans possibilitatis profectum 33 , sed exprimens cooperationis effectum. Quomodo dicit liberi arbitrii elatus assertor, « Quod possumus bene cogitare, Dei est; quod autem bene cogitamus nostrum est? » Cui respondet humilis gratiae praedicator: Non quia idonei sumus cogitare alicuid a nobis, quasi ex nobismetipsis; sed sufficientia nostra ex Deo est (II Cor. III, 5) . Non enim ait, Posse cogitare; sed, cogitare.
 
 ### CAPUT XXVI.
 
 
-[0374] {#pl.44.0374}
+[374] {#pl.44.374}
 CAPUT XXVI.
 27. Istam Dei gratiam in divinis eloquiis manifestam etiam Pelagius manifeste fateatur, seque tamdiu contra sensisse non operiat impudentissimo pudore, sed dolore saluberrimo aperiat; ut sancta Ecclesia non turbetur pervicaci ejus obstinatione, sed veraci correctione laetetur. Cognitionem et dilectionem 34 , sicut sunt discernenda, discernat. Quia scientia inflat, charitas aedificat (I Cor. VIII, 1) . Et tunc scientia non inflat, quando charitas aedificat. Et cum sit utrumque donum Dei, sed unum minus, alterum majus, non sic 35 justitiam nostram super laudem justificatoris nostri extollat, ut horum duorum quod minus est, divino tribuat adjutorio, quod autem majus est, humano usurpet arbitrio. Et si consenserit, nos gratia Dei accipere charitatem; non sic sentiat, tanquam ulla merita bona nostra praecesserint. Nam quae merita bona tunc habere poteramus, quando Deum non diligebamus? Ut enim acciperemus dilectionem qua diligeremus, dilecti sumus, cum eam nondum haberemus. Hoc Joannes apostolus apertissime dicit: Non quod nos dilexcrimus Deum, sed quia ipse 36 dilexit nos. Et alibi: Nos diligamus, inquit, quia ipse prior dilexit nos (I Joan. IV, 10, 19) . Optime omnino atque verissime. Non enim haberemus unde illum diligeremus, nisi hoc ab illo, cum prior nos diligeret, sumeremus. Quid autem boni faceremus, nisi diligeremus? Aut quomodo bonum non facimus, si diligamus? Etsi enim Dei mandatum videtur aliquando non a diligentibus 37 , sed a timentibus fieri; tamen ubi non est dilectio, nullum bonum opus imputatur, nec recte bonum opus vocatur: quia omne quod non ex fide est, peccatum est (Rom. XIV, 23) ; et fides per dilectionem operatur (Galat. V, 6) . Ac per hoc gratiam Dei, qua charitas Dei diffunditur in cordibus nostris per Spiritum sanctum qui datus est nobis (Rom. V, 5) , sic confiteatur qui vult veraciter confiteri, ut omnino nihil boni sine illa, quod ad pietatem pertinet veramque justitiam, fieri posse non dubitet. Non quomodo iste, qui cum dicit, « propterea dari gratiam, ut quod a Deo praecipitur, facilius impleatur, » quid de illa sentiat satis ostendit, scilicet, quod etiam sine illa, etsi minus facile, fieri tamen quod divinitus praecipitur, potest.
 
@@ -190,7 +189,7 @@ CAPUT XXVII.
 ### CAPUT XXVIII.
 
 
-[0375] {#pl.44.0375}
+[375] {#pl.44.375}
 CAPUT XXVIII.
 29. Item in primo libro pro Libero Arbitrio: « Cum autem tam forte, » inquit, « tam firmum ad non peccandum liberum in nobis habeamus arbitrium, quod generaliter naturae humanae Creator inseruit, rursus pro inaestimabili ejus benignitate, quotidiano ipsius munimur auxilio. » Quid opus est hoc auxilio, si tam forte, tam firmum est ad non peccandum liberum arbitrium? Sed etiam hic vult intelligi, ad hoc esse auxilium, ut facilius fiat per gratiam, quod etsi minus facile, tamen putat fieri praeter gratiam.
 
@@ -206,7 +205,7 @@ CAPUT XXX.
 ### CAPUT XXXI.
 
 
-[0376] {#pl.44.0376}
+[376] {#pl.44.376}
 CAPUT XXXI.
 33. « Ecce, » inquit, « apud Beatitudinem tuam epistola ista me purget, in qua pure atque simpliciter ad peccandum et ad non peccandum integrum liberum arbitrium habere nos dicimus, quod in omnibus bonis operibus divino adjuvatur semper auxilio. » Cernitis itaque, pro intellectu quem vobis Dominus dedit, haec ejus verba solvendae non sufficere quaestioni. Quaerimus enim adhuc, quo auxilio liberum adjuvari dicat arbitrium, ne forte, sicut solet, velit intelligi legem atque doctrinam. Si enim quaeras cur dixerit, semper; poterit respondere, Quia dictum est, Et in lege ejus meditabitur die ac nocte (Psal. I, 2) . Deinde cum de hominis conditione, et ad peccandum atque non peccandum naturali ejus possibilitate quaedam interposuisset, adjunxit dicens: « Quam liberi arbitrii potestatem dicimus in omnibus esse generaliter, in Christianis, Judaeis, atque Gentilibus. In omnibus est liberum arbitrium aequaliter per naturam, sed in solis Christianis juvatur a gratia. » Iterum quaerimus qua gratia? Et adhuc poterit respondere, Lege atque doctrina christiana.
 34. Deinde quamlibet sentiat gratiam, ipsis Christianis secundum merita dari dicit: cum eos qui hoc dicunt, jam in Palaestina, sicut supra commemoravi (Cap. 22, n. 23) , sua illa praeclara purgatione damnaverit. Nam verba ejus ista sunt: « In illis, » inquit, « nudum et inerme est conditionis bonum: » in eis dicit, qui christiani non sunt. Deinde caetera contexens: « In his vero, » inquit, « qui ad Christum pertinent, Christi munitur auxilio. » Videtis adhuc incertum esse quo auxilio, secundum ea quae supra diximus. Sed adhuc sequitur de his qui christiani non sunt, et dicit: « Illi ideo judicandi atque damnandi sunt, quia cum habeant liberum arbitrium, per quod ad fidem venire possent, et Dei gratiam promereri, male utuntur libertate concessa. Hi vero remunerandi 39 sunt, qui bene libero utentes arbitrio merentur Domini gratiam, et ejus mandata custodiunt. » Nempe manifestum est, cum dicere gratiam secundum merita dari, quamlibet eam, vel qualemlibet significet, quam tamen aperte non exprimit. Nam cum eos remunerandos dicit, qui bene utuntur libero arbitrio, et ideo mereri Domini gratiam, debitum eis reddi fatetur. Ubi est ergo illud Apostoli, Justificati gratis per gratiam ipsius (Rom. III, 24) ? Ubi est et illud, Gratia salvi facti estis? Et ne putarent per opera, addidit, per fidem. Rursus ne ipsam fidem sine Dei gratia sibi putarent esse tribuendam, Et hoc, inquit, non ex vobis, sed Dei donum est (Ephes. II, 8) . Nempe ergo illud unde incipit omne quod merito accipere dicimur, sine merito accipimus, id est, ipsam fidem. Aut si negatur dari; quid est quod dictum est, Sicut unicuique Deus partitus est mensuram fidei (Rom. XII, 3) ? Si autem sic dicitur dari, ut reddatur meritis, non donetur; quid est quod iterum dicit, Vobis donatum est pro Christo, non solum ut credatis in eum, verum etiam ut 40 patiamini pro eo (Philipp. I, 29) ? Utrumque enim donatum esse testatus est, et quod credit in Christum, et quod patitur quisque pro Christo. Isti autem libero arbitrio sic applicant fidem, ut fidei videlicet reddi videatur, non gratuita, sed debita gratia: ac per hoc jam nec gratia, quia nisi gratuita, non est gratia.
@@ -214,7 +213,7 @@ CAPUT XXXI.
 ### CAPUT XXXII.
 
 
-[0377] {#pl.44.0377}
+[377] {#pl.44.377}
 CAPUT XXXII.
 35. Sed ab his litteris Pelagius ad fidei suae librum 41 vult transire lectorem, cujus vobis 42 commemorationem fecit: in quo ea de quibus non interrogabatur, multa disseruit. Sed nos de quibus agimus cum illis, ipsa videamus. Cum enim ab unitate Trinitatis usque ad resurrectionem carnis, quod ab illo nemo quaerebat, disputationem quantam voluit terminasset: « Et Baptisma, » inquit, « unum tenemus, quod iisdem Sacramenti verbis in infantibus, quibus etiam in majoribus, dicimus esse celebrandum. » Hoc certe vos et a praesente audisse dixistis: sed quid prodest, quod eisdem verbis in parvulis, quibus et in majoribus, celebrari dicit Baptismi sacramentum, cum res a nobis, non sola verba quaerantur? Plus est quod vobis ore proprio interrogantibus respondit, uti scribitis, « infantes in remissionem peccatorum percipere Baptismum. » Non enim et hic dixit, in verbis remissionis peccatorum; sed eos baptizari in ipsam remissionem confessus est: et tamen si ab eo quaereretis, quid peccati eis credatur remitti, non eos aliquid habere contenderet.
 
@@ -225,7 +224,7 @@ CAPUT XXXIII.
 ### CAPUT XXXIV.
 
 
-[0378] {#pl.44.0378}
+[378] {#pl.44.378}
 CAPUT XXXIV.
 37. Illos etiam, quos in eisdem litteris, quas misit ad sanctae memoriae papam Innocentium, libros suos vel scripta commemorat, legi, praeter unam epistolam, quam se brevem misisse ad sanctum Constantium episcopum dicit: nec alicubi potui reperire, hanc eum gratiam confiteri, qua non solum possibilitas naturalis voluntatis et actionis, quam dicit nos habere etiamsi nec volumus nec agimus bonum, sed ipsa etiam voluntas et actio subministratione sancti Spiritus adjuvatur.
 
@@ -242,7 +241,7 @@ CAPUT XXXVII.
 39. « Legant etiam, » inquit, « quam ad sacram Christi virginem Demetriadem in Oriente conscripsimus 43 , et invenient nos ita hominis laudare naturam, ut Dei semper gratiae addamus auxilium. » Istam sane legi, mihique pene persuaserat, hanc illum gratiam, de qua quaestio est, confiteri: quamvis in multis ejus opusculi locis sibi ipse contradicere videretur: sed cum in manus meas et alia venissent, quae posterius latiusque conscripsit; vidi quemadmodum potuerit etiam illic gratiam nominare, sub ambigua generalitate quid sentiret abscondens, gratiae tamen vocabulo frangens invidiam, offensionemque declinans. Nam in ipsius principio, ubi ait, « Proposito insudemus operi, nec mediocritati 44 diffidamus ingenii, quod credimus fide matris et merito virginis adjuvari; » gratiam qua adjuvamur ad aliquid agendum, mihi visus fuerat confiteri, nec attenderam hanc eum ponere potuisse in sola revelatione doctrinae.
 
 
-[0379] {#pl.44.0379}
+[379] {#pl.44.379}
 41. Item in eodem opere alio loco: « Quod si etiam sine Deo, » inquit, « homines ostendunt, quales a Deo facti sunt; vide quid Christiani facere possint, quorum in melius per Christum instaurata natura est, et qui divinae quoque gratiae juvantur auxilio. » Naturam in melius instauratam, remissionem vult intelligi peccatorum: quod alio loco in hoc ipso libro satis demonstravit, ubi ait, « Etiam illi qui longo peccandi usu quodam modo obduruere, instaurari per poenitentiam possunt. » Auxilium vero divinae gratiae potest et hic ponere in revelatione doctrinae.
 
 ### CAPUT XXXVIII.
@@ -256,7 +255,7 @@ CAPUT XXXIX.
 ### CAPUT XL.
 
 
-[0380] {#pl.44.0380}
+[380] {#pl.44.380}
 CAPUT XL.
 44. Item in eodem libro ad virginem sacram, unde jam etiam supra disseruimus, ubi ait: « Subditi simus Deo, ejusque faciendo voluntatem, divinam mereamur gratiam, et facilius nequam spiritui, sancti Spiritus auxilio, resistamus. » In quibus ejus verbis certe manifestum est, ita eum velle nos adjuvari gratia Spiritus sancti, non quia sine illo etiam per solam naturae possibilitatem non possumus resistere tentatori, sed ut facilius resistamus. Quod tamen qualecumque et quantulumcumque adjutorium, eum credibile est in hoc constituere, quod nobis additur scientia revelante Spiritu per doctrinam, quam vel non possumus, vel difficile habere possumus per naturam. Ista sunt quae in libro, quem scripsit ad virginem Christi, advertere potui, ubi videtur gratiam confiteri: quae profecto qualia sint, utique cernitis.
 
@@ -267,7 +266,7 @@ CAPUT XLI.
 ### CAPUT XLII.
 
 
-[0381] {#pl.44.0381}
+[381] {#pl.44.381}
 CAPUT XLII.
 46. Haec ergo pro meo captu intelligere potui in Pelagii scriptis, quando nominat gratiam. Videtis autem, quod qui ista sentiunt, ignorantes Dei justitiam, suam volunt constituere (Rom. X, 3) , et longe ab illa sunt, quae nobis ex Deo est (Philipp. III, 9) , non ex nobis, quam in Scripturis maxime sanctis canonicis 46 , advertere atque agnoscere debuerunt. Sed quia eas secundum suum sensum legunt, profecto in illis nec aperta 47 contuentur. Utinam ergo saltem in catholicorum virorum scriptis, a quibus eas recte intellectas esse non dubitant, quid sit de adjutorio divinae gratiae sentiendum, non negligenter attenderent, nec suae sententiae amore nimio praeterirent. Nam iste ipse Pelagius in illo ipso recenti opusculo suo, cujus se commemoratione defendit, id est, in tertio Libro pro libero Arbitrio, sanctum Ambrosium quemadmodum laudet, accipite.
 
@@ -282,7 +281,7 @@ CAPUT XLIV.
 ### CAPUT XLV.
 
 
-[0382] {#pl.44.0382}
+[382] {#pl.44.382}
 CAPUT XLV.
 49. Ipsam denique poenitentiam, quam procul dubio voluntas agit, Domini misericordia et adjutorio fieri ut agatur, in nono 48 ejusdem operis libro beatus dicit Ambrosius, ita loquens: « Bonae lacrymae, quae culpam lavant. Denique quos Jesus respicit, plorant 49 . Negavit primo Petrus, et non flevit, quia non respexerat Dominus: negavit secundo, non flevit, quia adhuc non respexerat Dominus: negavit et tertio, respexit Jesus, et ille amarissime flevit » (Lib. 10, n. 89, ad Luc. XXII, 61) . Legant isti Evangelium, et videant Dominum Jesum tunc intus fuisse, cum a sacerdotum principibus audiretur: apostolum vero Petrum foris et deorsum in atrio cum servis ad focum nunc sedentem, nunc stantem, sicut veracissima et concordissima Evangelistarum narratione monstratur. Unde non potest dici, quod corporalibus oculis eum Dominus visibiliter admonendo respexerit. Et ideo quod ibi scriptum est, Respexit eum Dominus (Luc. XXII, 61) ; intus actum est, in mente actum est, in voluntate actum est 50 . Misericordia Dominus latenter subvenit, cor tetigit, memoriam revocavit, interiore gratia sua visitavit Petrum, interioris hominis usque ad exteriores lacrymas movit et produxit affectum. Ecce quemadmodum Deus adjuvando adest voluntatibus et actionibus nostris: ecce quemadmodum et velle et operari operatur in nobis.
 50. Item in eodem libro idem sanctus Ambrosius: « Nam si Petrus, » inquit (Lib. 10, n. 91, ad Luc. XXII) , « lapsus est, qui dixit, Etsi alii scandalizati fuerint, ego non scandalizabor (Matth. XXVI, 33) ; quis alius jure de se praesumat? Denique David quia dixerat, Ego dixi in mea abundantia, Non movebor in aeternum; suam sibi jactantiam obfuisse profitetur, dicens, Avertisti faciem tuam, et factus sum conturbatus » (Psal. XXIX, 7, 8) . Audiat iste tantum virum docentem, imitetur credentem, cujus doctrinam fidemque laudavit. Audiat humiliter, imitetur fideliter: non de se pertinaciter praesumat, ne pereat. Quid in eo pelago vult mergi Pelagius, unde per petram liberatus est Petrus?
@@ -290,7 +289,7 @@ CAPUT XLV.
 ### CAPUT XLVI.
 
 
-[0383] {#pl.44.0383}
+[383] {#pl.44.383}
 CAPUT XLVI.
 51. Audiat eumdem antistitem Dei in sexto itidem libro ejusdem operis dicentem: « Cur autem non receperint eum, Evangelista ipse memoravit, dicens: Quia facies ejus erat euntis in Jerusalem. Discipuli autem recipi intra Samariam gestiebant. Sed Deus quos dignatur vocat, et quem vult religiosum facit » (Lib. 7, n. 27, ad Luc. IX, 53) . O sensum hominis Dei, ex ipso haustum fonte gratiae Dei! « Deus, » inquit, « quos dignatur vocat, et quem vult religiosum facit. » Videte si non illud est propheticum, Miserebor cujus misertus ero, et misericordiam praestabo cui misericors fuero: et illud apostolicum, Igitur non volentis neque currentis, sed miserentis Dei 51 (Exod. XXXIII, 19; Rom. IX, 15, 16) . Quia ut dicit etiam nostrorum temporum homo ejus 52 , « Quem dignatur vocat, et quem vult religiosum facit. » Numquid aliquis dicere audebit, nondum esse religiosum, « qui currit ad Dominum, et ab eo se regi cupit, et voluntatem suam ex ejus voluntate suspendit, et qui ei adhaerendo jugiter, unus, secundum Apostolum, cum eo fit spiritus » (Pelagii verba, supra, n. 24) ? At hoc totum tam magnum religiosi hominis opus, Pelagius « non » dicit « effici, nisi arbitrii libertate. » Contra autem beatus Ambrosius ipsius tam excellenter ore laudatus, « Dominus Deus, » inquit, « quem dignatur vocat, et quem vult religiosum facit. » Ergo ut currat ad Dominum, et ab eo se regi cupiat, suamque voluntatem ex ejus voluntate suspendat, eique adhaerendo jugiter unus, secundum Apostolum, cum eo fiat spiritus (I Cor. VI, 17) , Deus quem vult religiosum facit: et hoc totum homo nisi religiosus non facit. Quapropter nisi a Deo fiat, ut hoc faciat, quis hoc facit?
 
@@ -301,7 +300,7 @@ CAPUT XLVII.
 ### CAPUT XLVIII.
 
 
-[0384] {#pl.44.0384}
+[384] {#pl.44.384}
 CAPUT XLVIII.
 53. Illud autem propter quod sic laudavit sanctum Ambrosium, quia scilicet in scriptis ejus invenit ex laudibus Zachariae et Elisabeth, posse hominem in hac vita esse sine peccato: quanquam negandum non sit, si hoc velit Deus, apud quem sunt omnia possibilia, consideret tamen diligentius, quemadmodum dictum sit. Dictum enim est, quantum mihi videtur, secundum quamdam inter homines conversationem probabilem atque laudabilem, quam nullus hominum juste posset in accusationis et criminationis querelam vocare. Quam propterea in Dei conspectu Zacharias et ejus uxor habuisse referuntur (Luc. I, 6) , quia in ea homines nulla dissimulatione fallebant, sed ut apparebant hominibus, ita noti erant oculis Dei. Non autem dictum est hoc secundum illam perfectionem justitiae, in qua vere atque omnimodo 54 immaculati perfectique vivemus. Nam et apostolus Paulus dixit, secundum justitiam quae ex lege est, se fuisse sine querela; in qua lege etiam Zacharias sine querela conversabatur: sed hanc Apostolus justitiam in stercoribus et detrimentis deputavit, in comparatione justitiae quam speramus (Philipp. III, 6, 8) , et quam nunc esurire ac sitire debemus (Matth. V, 6) , ut ea quandoque saturemur in specie, quae nunc est in fide, quamdiu justus ex fide vivit (Rom. I, 17) .
 
@@ -312,18 +311,18 @@ CAPUT XLIX.
 ### CAPUT L.
 
 
-[0385] {#pl.44.0385}
+[385] {#pl.44.385}
 CAPUT L.
 55. Attendat sane iste in eodem ipso loco, unde hoc Ambrosianum testimonium, quod ei placebat, assumpsit, etiam illud eum dixisse, quod « ab initio esse immaculatum 56 , humanae impossibile sit naturae: ubi omnino illam naturalem possibilitatem, quam Pelagius non vult fideliter respicere peccato esse vitiatam, et ideo jactanter extollit, enervem infirmamque testatur venerandus Ambrosius: procul dubio contra istius voluntatem, sed non contra apostolicam veritatem, ubi legitur, Fuimus et nos aliquando natura filii irae, sicut et caeteri (Ephes. II, 3) . Ipsa est enim per peccatum primi hominis, quod ex libero ejus venit arbitrio, vitiata et damnata natura; cui sola per Mediatorem Dei et hominum et omnipotentem medicum divina subvenit gratia. De cujus adjutorio ad justificationem nostram, quo Deus diligentibus eum omnia cooperatur in bonum 57 (Rom. VIII, 28) , quos prior dilexit (I Joan. IV, 19) , donans eis ut diligeretur ab eis, quia jamdiu est ut disserimus: deinceps incipiamus, quantum Dominus adjuverit, etiam de peccato, quod per unum hominem cum morte intravit in mundum, atque ita in omnes homines pertransiit (Rom. V, 12) , adversus istos qui in errorem huic contrarium veritati apertius eruperunt, quae satis esse videbuntur exprimere.
 
 ### LIBER SECUNDUS. DE PECCATO ORIGINALI.
 
 
-[0386] {#pl.44.0386}
+[386] {#pl.44.386}
 LIBER SECUNDUS. DE PECCATO ORIGINALI.
 
 
-[0385] {#pl.44.0385}
+[385] {#pl.44.385.2}
 Ostendit Augustinus, Pelagium in quaestione de originali peccato ac de parvulorum Baptismate, nihil reipsa dissentire a discipulo ipsius Coelestio, qui peccatum originale confiteri nolens, vel etiam aperte negare ausus, Carthagine prius, ac postea Romae, episcopalibus judiciis damnatus est. Quaestionem enim istam non earum esse, ut haeretici iidem volebant, in quibus praeter fidei periculum errare contingit: imo hunc eorum errorem ipsa omnino fidei christianae petere fundamenta. Refellit eos postea, qui originalis vitii dogmate nuptiarum bonitati detrahi, Deoque ipsi, hominis qui per nuptias generatur conditori injuriam fieri contendebant.
 
 ### CAPUT PRIMUM.
@@ -333,7 +332,7 @@ CAPUT PRIMUM.
 ### CAPUT II.
 
 
-[0386] {#pl.44.0386}
+[386] {#pl.44.386.2}
 CAPUT II.
 2. Et Coelestius quidem in hoc exstitit errore liberior, usque adeo, ut neque in episcopali judicio apud Carthaginem damnare voluerit eos qui dicunt, « Quod peccatum Adae ipsum solum laeserit, et non genus humanum; et quod infantes qui nascuntur, in eo statu sint, in quo Adam fuit ante praevaricationem. » Et in urbe Roma in libello suo, quem beatissimo papae Zosimo dedit, id asseveravit expressius, « quod parvulorum neminem obstringat originale peccatum. » De gestis enim ecclesiasticis Carthaginensibus haec ejus verba descripsimus.
 
@@ -344,7 +343,7 @@ CAPUT III.
 ### CAPUT IV.
 
 
-[0387] {#pl.44.0387}
+[387] {#pl.44.387}
 CAPUT IV.
 « Aurelius episcopus dixit: Docuisti, Coelesti, aliquando, ut dixit diaconus Paulinus, quod infantes qui nascuntur, in eo statu sint, in quo fuit Adam ante transgressionem! Coelestius dixit: Exponat quid dixit, Ante transgressionem. Paulinus diaconus dixit: Tu nega hoc te docuisse. Unum est e duobus, aut neget se docuisse, aut jam damnet istud. Coelestius dixit: Jam dixi, exponat quomodo dixit, Ante transgressionem. Paulinus diaconus dixit: Nega te illa docuisse. Aurelius episcopus dixit: Rogo, quid collegerim ego ex hujus 60 objectione, dico, Adam constitutus in paradiso, quod ante dicatur inexterminabilis factus, postea per transgressionem praecepti factus sit corruptibilis. Hoc dicis, frater Pauline? Paulinus diaconus dixit: Hoc, domine. Aurelius episcopus dixit: Status certe infantum hodie baptizandorum, utrum talis sit, qualis fuit ante transgressionem Adae, an certe de eadem origine peccati, de qua nascitur, transgressionis culpam trahat; hoc vult diaconus Paulinus audire. Paulinus diaconus dixit: Utrum docuit hoc, an non neget? Coelestius dixit: Jam de traduce peccati dixi, quia intra Catholicam constitutos plures audivi destruere, necnon et alios astruere: licet quaestionis res sit ista, non haeresis. Infantes semper dixi egere Baptismo, ac debere baptizari: quid quaerit aliud? »
 4. Nempe cernitis sic Coelestium concessisse parvulis Baptismum, ut in eos transire primi hominis peccatum, quod lavacro regenerationis abluitur, noluerit confiteri, quamvis et negare non ausus sit: et propter hanc dubitationem suam non damnaverit eos qui dicunt, « Quod peccatum Adae ipsum solum laeserit, et non genus humanum; et quod infantes qui nascuntur, in eo statu sint, in quo Adam fuit ante praevaricationem. »
@@ -352,7 +351,7 @@ CAPUT IV.
 ### CAPUT V.
 
 
-[0388] {#pl.44.0388}
+[388] {#pl.44.388}
 CAPUT V.
 5. In libello autem quem Romae edidit, qui gestis ibi ecclesiasticis allegatus est, ita de hac re loquitur, ut hoc se credere ostendat, unde hic dubitare se dixerat. Nam verba ejus ista sunt: « Infantes autem, » inquit, « debere baptizari in remissionem peccatorum, secundum regulam universalis Ecclesiae, et secundum Evangelii sententiam, confitemur: quia Dominus statuit regnum coelorum nonnisi baptizatis posse conferri (Joan. III, 5) ; quod quia vires naturae non habent, conferri 61 necesse est per gratiae libertatem 62 . » Si nihil de hac re deinceps diceret, quis non eum crederet confiteri, etiam infantibus in Baptismo originalia peccata dimitti, dicendo eos in remissionem peccatorum baptizari oportere? Hinc ergo est et illud quod scripsistis, sic vobis respondisse Pelagium, « quod eisdem quibus et majores Sacramenti verbis baptizantur infantes; » vosque fuisse laetatos, id quod cupiebatis audisse, et tamen adhuc de verbis ejus nos maluisse consulere.
 
@@ -368,7 +367,7 @@ CAPUT VII.
 ### CAPUT VIII.
 
 
-[0389] {#pl.44.0389}
+[389] {#pl.44.389}
 CAPUT VIII.
 9. Unde etiam Pelagius, si se ipsum et sua scripta sine dolo cogitat, non recte dicit, eadem sententia se non debuisse teneri. Fefellit enim judicium Palaestinum; propterea ibi videtur esse purgatus: Romanam vero Ecclesiam, ubi eum esse notissimum scitis, fallere usquequaque non potuit; quamvis et hoc fuerit utcumque 63 conatus: sed, ut dixi, minime valuit. Recoluit enim beatissimus papa Zesimus, quid imitandus praecessor ejus de ipsis senserit gestis. Attendit etiam quid de illo sentiret praedicanda in Domino Romanorum fides (Rom. I, 8) , quorum adversus ejus errorem pro veritate catholica, studia consonantia concorditer flagrare cernebat: inter quos ille diu vixerat, et quos ejus dogmata latere non poterant: qui Coelestium ejus esse discipulum sic noverant, ut fidelissimum et firmissimum possent de hac re testimonium perhibere. Quid ergo de Palaestinae synodi gestis, quibus se Pelagius absolutum esse gloriatur, sanctus papa Innocentius judicarit, quamvis et in litteris ejus, quas nobis rescripsit, legere possitis, et commemoratum cum 64 venerabili papae Zosimo synodus Africana respondit, quod vestrae Charitati cum caeteris instructionibus misimus, tamen nec in hoc opere praetereundum videtur.
 
@@ -379,7 +378,7 @@ CAPUT IX.
 ### CAPUT X.
 
 
-[0390] {#pl.44.0390}
+[390] {#pl.44.390}
 CAPUT X.
 11. Jam nunc diligenter attendite, unde monstretur quod Palaestinos Pelagius fefellerit judices, ut alia taceam, in hac ipsa quaestione de Baptismate parvulorum: ne forte cuipiam, in eo quod diximus, eum sensum, in quo liberior Coelestius fuit, vobis occultasse Pelagium, cum et ipse non aliter sentiat, calumniari potius vel suspicari, quam certum aliquid comprehendisse videamur. Nempe jam superius satis claruit, propterea Coelestium noluisse damnare quod dicitur, « Adae peccatum ipsi soli obfuisse, non generi humano; et infantes qui nascuntur, in eo statu esse, in quo Adam fuit ante praevaricationem: » quia videbat, si ista damnaret, confirmare se in infantibus peccati ex Adam transitum. Haec autem cum fuissent objecta Pelagio, quod ea cum Coelestio etiam ipse sentiret, sine ulla retractatione damnavit. Quod licet vos legisse sciam; tamen quia non solis vobis hoc scribitur, ne pigeat lectorem ad ipsa gesta recurrere, vel si ea non habet, etiam cum labore perquirere, ipsa inde verba transcribimus, quae infra scripta sunt.
 
@@ -390,7 +389,7 @@ CAPUT XI.
 ### CAPUT XII.
 
 
-[0391] {#pl.44.0391}
+[391] {#pl.44.391}
 CAPUT XII.
 13. Ecce, ut alia omittam, videtis anathematizasse Pelagium eos qui tenent, « quod Adae peccatum ipsum solum laeserit, et non genus humanum; et quod infantes qui nascuntur, in eo statu sint, in quo Adam fuit ante praevaricationem. » Quid ergo hic aliud episcopi judices intelligere potuerunt, nisi eum confiteri, quod peccatum ex Adam in parvulos transeat? Quod ne confiteretur Coelestius, haec damnare noluit, quae iste damnavit. Proinde si ostendero, etiam ipsum nihil aliud sentire de parvulis, nisi quod sine ulla cujusquam vitii contagione nascuntur; quid inter istum et Coelestium in hac quaestione distabit, nisi quod ille apertior, iste occultior fuit; ille pertinacior, iste mendacior; vel certe ille liberior, hic astutior? Ille enim nec in Ecclesia Carthaginensi damnare voluit, quod in Romana postea se tenere confessus est, et corrigi paratum se esse professus est, si ei tanquam homini error obrepsit. Iste autem et illud dogma damnavit tanquam contrarium veritati, ne ipse a catholicis judicibus damnaretur; et id sibi defendendum postea reservavit, aut mendaciter damnans, aut callide interpretans.
 
@@ -401,14 +400,14 @@ CAPUT XIII.
 ### CAPUT XIV.
 
 
-[0392] {#pl.44.0392}
+[392] {#pl.44.392}
 CAPUT XIV.
 15. Quod autem scitis, et quod in eo etiam libro posui, quem de gestis Palaestinis ad venerabilem senem nostrum Aurelium scripsi, illa ego 70 responsione Pelagii, totam istam quaestionem consumptam esse gaudebam, confessusque mihi apertissime videbatur, esse in parvulis originale peccatum, anathema dicendo eis qui peccato Adae ipsum solum, non etiam genus humanum crederent laesum, et in eo statu opinarentur esse parvulos, in quo ille homo primus ante praevaricationem fuit. Sed postea cum legissem quatuor ejus libros, de quorum primo libro paulo ante commemorata verba descripsi, et invenissem hominem adhuc contra catholicam fidem de parvulis sentientem; plus 71 mirari coepi, tam impudens in ecclesiastico judicio et de tanta quaestione mendacium. Si enim eosdem libros ante jam scripserat, quomodo se dixit eos anathematizare, qui sic aliquando tenuerunt? Si autem postea illud opus pollicitus 72 est, quomodo anathematizavit qui sic tenent? Nisi ridicule forte dicturus est, eos se damnasse qui sic aliquando tenuerunt, et qui sic tenent; de tempore autem futuro, id est, eis qui sic fuerant retenturi, nec sibi, nec aliis praejudicare potuisse; et ideo non fuisse mentitum, quia postea deprehensus est sic tenere. Sed non hoc dicit, non solum quia ridiculum est, sed quia verum esse non potest. In eisdem quippe libris, et contra peccati ex Adam in parvulos transitum loquitur, et de gestis Palaestinae synodi gloriatur, ubi eos qui sic tenent, veraciter damnasse putatus est, et absolutionem suam fallendo furatus est.
 
 ### CAPUT XV.
 
 
-[0393] {#pl.44.0393}
+[393] {#pl.44.393}
 CAPUT XV.
 16. Quid enim ad rem, de qua nunc agimus, pertinet, quod discipulis suis respondet, « ideo se illa objecta damnasse, quia et ipse dicit, non tantum primo homini, sed etiam humano generi primum illud obfuisse peccatum, non propagine, sed exemplo; » id est, non quod ex illo traxerint aliquod vitium, qui ex illo propagati sunt, sed quod eum primum peccantem imitati sunt omnes, qui postea peccaverunt? aut quia dicit, « ideo infantes non in eo statu esse, in quo fuit Adam ante praevaricationem, quia isti praeceptum capere nondum possunt, ille autem potuit; nondumque utuntur rationalis voluntatis arbitrio, quo ille nisi uteretur, non ei praeceptum daretur? » Quid hoc ad rem pertinet, quia verba sibi objecta sic exponendo, recte se putat damnasse quod dicitur, « peccatum Adae ipsi soli obfuisse, et non generi humano; et infantes qui nascuntur, in eo statu esse, in quo Adam fuit ante peccatum: » et tamen his damnatis non mendaciter tenere, quod in ejus postea conscriptis opusculis invenitur, « sine ullo malo, sine ullo vitio parvulos nasci, et hoc solum in eis esse, quod Deus condidit, » non vulnus quod inimicus inflixit?
 
@@ -419,7 +418,7 @@ CAPUT XVI.
 ### CAPUT XVII.
 
 
-[0394] {#pl.44.0394}
+[394] {#pl.44.394}
 CAPUT XVII.
 18. Quae cum ita sint, profecto sentitis, in tam nefandi erroris auctores, episcopalia concilia, et Apostolicam Sedem, universamque Romanam Ecclesiam, Romanumque imperium, quod Deo propitio christianum est, rectissime fuisse commotum 75 , donec resipiscant de diaboli laqueis. Quis enim scit, ne forte det illis Deus poenitentiam ad cognoscendam, et confitendam, et praedicandam etiam veritatem, damnandamque veraciter damnabilem falsitatem? Quoquo modo autem se habere isti velint, multis tamen misericordia Domini esse consultum, qui eos propterea sectabantur, quia catholicae communioni videbant esse sociatos, dubitare non possumus.
 19. Quomodo autem Pelagius obrepere tentaverit ad fallendum etiam Apostolicae Sedis episcopale judicium in hac ipsa quaestione de Baptismate parvulorum, diligenter attendite. In litteris enim quas Romam misit ad beatae memoriae papam Innocentium, quoniam in corpore eum non invenerunt, et sancto papae Zosimo datae sunt, atque ad nos inde directae, dicit « se ab hominibus infamari, quod neget parvulis Baptismi sacramentum, et absque redemptione Christi aliquibus coelorum regna promittat. » Sed non sic illis haec objiciuntur, ut posuit. Nam neque parvulis negant Baptismi sacramentum, nec absque redemptione Christi aliquibus coelorum regna promittunt. Itaque unde se queritur infamari, eo modo proposuit, ut facile posset crimini objecto, salvo suo dogmate, respondere.
@@ -432,7 +431,7 @@ Objicitur autem illis, quod non baptizatos parvulos nolunt damnationi primi homi
 ### CAPUT XIX.
 
 
-[0395] {#pl.44.0395}
+[395] {#pl.44.395}
 CAPUT XIX.
 21. Frustra ista dicit: non inde se purgat. In regnum coelorum sine Baptismo parvulos intrare non posse, nec ipsi aliquando negaverunt. Sed non inde quaestio est: de purgatione originalis peccati in parvulis quaestio est. Inde se purget, qui non vult fateri, lavacrum regenerationis in parvulis habere quod purget. Et ideo caetera quae dicturus est attendamus. Post interpositum enim ex Evangelio testimonium, quod nisi renatus ex aqua et Spiritu 77 , regnum coelorum nullus possit intrare (Joan. III, 5) , unde illis, ut diximus, nulla fit quaestio; secutus adjunxit, dicens: « Quis ille tam impius est, qui cujuslibet aetatis parvulo interdicat communem humani generis redemptionem? » Et hoc ambiguum est, qualem dicat redemptionem: utrum ex malo ad bonum, an ex bono ad melius. Nam et Coelestius apud Carthaginem in libello suo confessus est redemptionem parvulorum, et tamen noluit confiteri ex Adam in eos transisse peccatum.
 
@@ -445,7 +444,7 @@ CAPUT XXI.
 23. Sed postea non defuerunt fratres, qui nos admonerent, hoc ideo dicere Pelagium potuisse, quia de ista quaestione ita perhibetur solitus respondere quaerentibus, ut diceret, « Sine Baptismo parvuli morientes, quo non eant, scio; quo eant, nescio: » id est, non ire in regnum coelorum scio; quo vero eant, ideo se nescire dicebat, aut dicit 78 , quia dicere non audebat in mortem illos ire perpetuam, quos et hic nihil mali commisisse sentiebat, et originale traxisse peccatum non consentiebat. Itaque et ista ejus verba Romam pro magna ejus purgatione transmissa, tam sunt ambigua, ut possint eorum dogmati praebere latibula, unde ad insidiandum prosiliat haereticus sensus, quando nullo existente qui valeat respondere, tanquam in solitudine aliquis invenitur infirmus.
 
 
-[0396] {#pl.44.0396}
+[396] {#pl.44.396}
 24. Jam vero in libro Fidei suae 79 , quem Romam cum ipsis litteris misit ad eumdem papam Innocentium, ad quem etiam epistolam scripserat, multo evidentius se ipsum tegendo nudavit, dicens: « Baptisma unum tenemus, quod iisdem Sacramenti verbis in infantibus, quibus etiam in majoribus, dicimus esse celebrandum. » Non saltem dixit, Eodem Sacramento; quod quidem si dixisset, adhuc esset ambiguum: sed, « iisdem, » inquit, « Sacramenti verbis; » tanquam infantibus remissio peccatorum verborum sonitu diceretur, non rerum ageretur effectu. Visus est tamen ad tempus, aliquid dicere quod fidei catholicae conveniret: sed illam sedem usque in finem fallere non praevaluit. Post rescripta quippe Africani concilii, in quam provinciam quidem doctrina illa pestifera serpendo pervenerat, sed eam non tam late occupaverat alteque pervaserat; alia quoque ipsius in urbe Roma, ubi diutissime vixerat, atque in his fuerat prius sermonibus contentionibusque versatus, cura fidelium fratrum prolata patuerunt, quae litteris suis, quas conscripsit per orbem catholicum perferendas, papa Zosimus exsecranda, sicut legere potestis, attexuit. Ubi Pelagius Epistolam Pauli apostoli ad Romanos velut exponens, argumentatur et dicit: « Si Adae peccatum etiam non peccantibus nocuit, ergo et Christi justitia etiam non credentibus prodest. » Et caetera hujusmodi, quae omnia Domino adjuvante in libris, quos scripsimus, de Baptismo parvulorum, refutata et dissoluta sunt (Lib. 3, nn. 5, 6) . Et ea quidem in ipsis quasi expositionibus non ex sua persona est ausus objicere; sed ibi hoc dicebat, ubi multis notissimus erat, et quid sentiret ac diceret, latere non poterat: quod in libris illis, de quorum primo quiddam supra commemoravi (Supra, n. 14) , non dissimulanter, sed apertissime quantis potest disputandi viribus agit, ut natura humana in parvulis nullo modo ex propagine vitiata credatur; cui arrogando salutem, invidet salvatorem 80 .
 
 ### CAPUT XXII.
@@ -455,7 +454,7 @@ CAPUT XXII.
 ### CAPUT XXIII.
 
 
-[0397] {#pl.44.0397}
+[397] {#pl.44.397}
 CAPUT XXIII.
 26. Quapropter post multa quae adversus istum errorem inimicum gratiae Dei, quam per Jesum Christum Dominum nostrum pusillis magnisque largitur, scribendo disputare potuimus; nunc illud oportet excutere, quod, volentes haereseos astute invidiam declinare, asserunt, « istam praeter fidei periculum esse quaestionem: » ut videlicet si in ea fuerint exorbitasse convicti, non criminaliter, sed quasi civiliter errasse videantur. Sic enim Coelestius apud Carthaginem gestis ecclesiasticis est locutus: « Jam, » inquit, « de traduce peccati dixi, quia intra Catholicam constitutos plures audivi destruere, necnon et alios astruere; licet quaestionis res sit ista, non haeresis. Infantes semper dixi egere Baptismo, ac debere baptizari: quid quaerit aliud? » Ita hoc dixit, tanquam significare voluerit, tunc fuisse haeresim judicandam, si baptizari debere negaret infantes: nunc vero quoniam baptizandos fatetur, etiamsi causam Baptismatis eorum non eam dicat, quam veritas habet, sed quae ad fidem non pertinet; non se arbitratur errare 81 , et ideo non esse haereticum judicandum. 82 Item in libello quem Romae dedit, cum fidem suam a Trinitate unius deitatis usque ad resurrectionem qualis futura est mortuorum, de quibus eum nullus interrogaverat, et unde illi nulla quaestio movebatur, quantum dicere libuit, explicasset; ubi ad id quod agebatur ejus sermo pervenit: « Si quae vero, » inquit, « praeter fidem quaestiones natae sunt, de quibus esset inter plerosque contentio; non ego quasi auctor alicujus dogmatis definita hoc auctoritate statui, sed ea quae de Prophetarum et Apostolorum fonte suscepi, vestri Apostolatus offerimus probanda esse judicio; ut si forte ut hominibus quispiam ignorantiae error obrepsit 83 , vestra sententia corrigatur 84 . » Nempe perspicitis, id eum egisse hac praelocutione praemissa, ut si quid in illo apparuisset erroris, non in fide, sed in quaestionibus quae sunt praeter fidem, videretur errasse, ubi etsi corrigendus est error, non tamen tanquam haeresis corrigatur, et qui correctus fuerit 85 , ita dicatur errare, ut non tamen haereticus judicetur.
 27. Sed multum eum ista fallit opinio. Longe aliter se habent quaestiones istae, quas esse praeter fidem arbitratur, quam sunt illae in quibus salva fide, qua christiani sumus, aut ignoratur quid verum sit, et sententia definitiva suspenditur, aut aliter quam est, humana et infirma suspicione conjicitur. Veluti cum quaeritur, qualis vel ubi sit paradisus ubi constituit Deus hominem quem formavit ex pulvere; cum tamen esse illum paradisum fides christiana non dubitet: vel cum quaeritur, ubi sit nunc Elias vel Enoch, an ibi, an alicubi alibi; quos tamen non dubitamus, in quibus nati sunt corporibus vivere: vel cum quaeritur, utrum in corpore an extra corpus in tertium coelum sit raptus Apostolus; quanquam sit ista impudens inquisitio id scire volentium, quod se ille cui hoc praestitum est, salva utique fide, nescire testatur (II Cor. XII, 2) : vel quot sint coeli, in quorum tertium se raptum esse commemorat: vel utrum elementa mundi hujus conspicabilis, quatuor an plura sint: quid faciat solem lunamve deficere, his defectibus quos praedicere astrologi certa temporum dinumeratione consuerunt: cur antiqui homines tam diu vixerint, quam sancta Scriptura testatur; et utrum proportione longioris aetatis filios sera pubertate gignere coeperint: ubi potuerit Mathusalem vivere, qui in arca non fuit, qui, sicut in plerisque codicibus et graecis et latinis numerantur anni, reperitur supervixisse diluvio; vel utrum paucioribus, qui rarissimi inveniuntur, potius credendum sit, in quibus ita est numerus conscriptus annorum, ut ante diluvium defunctus fuisse monstretur. Quis enim non sentiat in his atque hujusmodi variis et innumerabilibus quaestionibus, sive ad obscurissima opera Dei, sive ad Scripturarum abditissimas latebras pertinentibus, quas certo aliquo genere complecti ac definire difficile est, et multa ignorari salva christiana fide, et alicubi errari sine aliquo haeretici dogmatis crimine?
@@ -463,12 +462,12 @@ CAPUT XXIII.
 ### CAPUT XXIV.
 
 
-[0398] {#pl.44.0398}
+[398] {#pl.44.398}
 CAPUT XXIV.
 28. Sed in causa duorum hominum, quorum per unum venumdati sumus sub peccato, per alterum redimimur a peccatis; per unum praecipitati sumus in mortem, per alterum liberamur ad vitam; quorum ille 86 nos in se perdidit, faciendo voluntatem suam, non ejus a quo factus est; iste nos in se salvos fecit, non faciendo voluntatem suam, sed ejus a quo missus est (Joan. IV, 34, et V, 30) : in horum ergo duorum hominum causa proprie fides christiana consistit. Unus est enim Deus, et unus mediator Dei et hominum homo Christus Jesus (I Tim. II, 5) . Quoniam non est aliud nomen sub coelo datum hominibus, in quo oporteat nos salvos fieri (Act. IV, 12) : et in illo definivit Deus fidem omnibus, suscitans illum a mortuis (Id. XVII, 31) . Itaque sine ista fide, hoc est, sine fide unius mediatoris Dei et hominum hominis Christi Jesu; sine fide, inquam, resurrectionis ejus, quam Deus omnibus 87 definivit, quae utique sine incarnatione ejus ac morte non potest veraciter credi: sine fide ergo incarnationis et mortis et resurrectionis Christi, nec antiquos justos, ut justi essent, a peccatis potuisse mundari, et Dei gratia justificari, veritas christiana non debitat: sive in eis justis quos sancta Scriptura commemorat, sive in eis justis quos quidem illa non commemorat, sed tamen fuisse credendi sunt, vel ante diluvium, vel inde usque ad legem datam, vel ipsius legis tempore, non solum in filiis Israel, sicut fuerunt Prophetae, sed etiam extra eumdem populum, sicut fuit Job. Et ipsorum enim corda eadem mundabantur mediatoris fide, et diffundebatur in eis charitas per Spiritum sanctum (Rom. V, 5) , qui ubi vult spirat (Joan. III, 8) , non merita sequens, sed etiam ipsa merita faciens. Non enim Dei gratia gratia erit ullo modo, nisi gratuita fuerit omni modo.
 
 
-[0399] {#pl.44.0399}
+[399] {#pl.44.399}
 29. Quamvis ergo mors regnaverit ab Adam usque ad Moysen (Rom. V, 14) , quia non eam potuit vincere nec lex data per Moysen; non enim data est quae posset vivificare (Galat. III, 21) , sed quae mortuos, quibus vivificandis esset gratia necessaria, non solum peccati propagatione et dominatione prostratos, verum etiam ipsius legis addita praevaricatione convictos, deberet ostendere; non ut periret quisquis hoc in Dei misericordia etiam tunc intelligeret, sed ut per regnum mortis ad supplicium destinatus, etiam sibi ipsi 88 per praevaricationem legis manifestatus, Dei quaereret adjutorium, ut ubi abundavit peccatum, superabundaret gratia (Rom. V, 20) , quae sola liberat a corpore mortis hujus (Id. VII, 24, 25) .
 
 ### CAPUT XXV.
@@ -478,7 +477,7 @@ Quamvis ergo nec lex per Moysen data potuerit a quoquam homine regnum mortis auf
 ### CAPUT XXVI.
 
 
-[0400] {#pl.44.0400}
+[400] {#pl.44.400}
 CAPUT XXVI.
 30. Non igitur, sicut Pelagius et ejus discipuli, tempora dividamus, dicentes, Primum vixisse justos homines ex natura, deinde sub lege, tertio sub gratia. Ex natura, scilicet ab Adam tam longa aetate, qua lex nondum erat data. Tunc enim, aiunt, duce ratione cognoscebatur Creator, et quemadmodum esset vivendum, scriptum gerebatur in cordibus, non lege litterae, sed naturae. Verum vitiatis moribus, inquiunt, ubi coepit non sufficere natura jam decolor, lex ei addita est, qua, velut luna, fulgori pristino detrita rubigine redderetur. Sed posteaquam nimia, sicut disputant, peccandi consuetudo praevaluit, cui sanandae lex parum valeret 90 , Christus advenit, et tanquam morbo desperatissimo, non per discipulos, sed per se ipsum medicus ipse subvenit.
 31. Haec disputantes, a gratia mediatoris justos excludere conantur antiquos, tanquam Dei et illorum hominum non fuerit mediator homo Christus Jesus; quia nondum ex utero Virginis carne suscepta, homo nondum fuit, quando illi justi fuerunt. Quod si ita esset, nequaquam Apostolus diceret: Per hominem mors, et per hominum resurrectio mortuorum: sicut enim in Adam omnes moriuntur, sic et in Christo omnes vivificabuntur (I Cor. XV, 21, 22) . Quandoquidem illi antiqui justi, secundum istorum vaniloquia, sibi sufficiente natura, nec mediatore homine Christo indiguerunt, per quem reconciliarentur Deo: nec in eo vivificabuntur, ad cujus corpus et membra, secundum id quod propter homines homo factus est, non pertinere monstrantur. Si autem, quemadmodum per Apostolos suos Veritas loquitur, sicut in Adam omnes moriuntur, sic et in Christo omnes vivificabuntur; quia per illum hominem mors, et per istum hominem resurrectio mortuorum: quis audeat dubitare christianus, etiam illos justos, qui recentioribus 91 generis humani temporibus Deo placuerunt, ideo in resurrectionem vitae aeternae, non mortis aeternae esse venturos, quia in Christo vivificabuntur; ideo autem vivificari in Christo, quoniam ad corpus pertinent Christi; et ideo pertinere ad corpus Christi, quia et ipsis caput est Christus (I Cor. XI, 3) ; ideo et ipsis caput esse Christum, quia unus mediator est Dei et hominum homo Christus Jesus? Quod eis non fuisset, nisi in ejus resurrectionem per ejus gratiam credidissent. Et hoc quomodo fieret, si eum in carne venturum esse nescissent, neque ex hac fide juste pieque vixissent? Nam si propterea illis non profuit incarnatio Christi, quia nondum facta erat; nec nobis prodest judicium Christi de vivis et mortuis, quia nondum factum est. Si autem nos per hujus nondum facti, sed futuri judicii fidem stabimus ad dexteram Christi; profecto illi per incarnationis ejus tunc nondum factae, sed futurae fidem membra sunt Christi.
@@ -486,7 +485,7 @@ CAPUT XXVI.
 ### CAPUT XXVII.
 
 
-[0401] {#pl.44.0401}
+[401] {#pl.44.401}
 CAPUT XXVII.
 32. Neque enim putandum est, quod antiquis justis sola quae semper erat, divinitas Christi, non etiam quae nondum erat, ejus humanitas revelata profuerit. Illud enim quod ait Dominus Jesus, Abraham concupivit diem meum videre, et vidit, et gavisus est; si diem suum voluit suum tempus intelligi, testimonium profecto perhibuit Abrahae, quod fide fuerit incarnationis ejus imbutus. Secundum hanc enim habet tempus: divinitas vero ejus omne tempus excedit, quia per illam universa facta sunt tempora. Quod et si quisquam de die sempiterno accipiendum putaverit, qui nullo finitur crastino, nullo praevenitur hesterno, hoc est, de ipsa aeternitate, in qua coaeternus est Patri: quomodo id vere concupisceret Abraham, nisi ejus nosset futuram mortalitatem, cujus quaesivit aeternitatem? Aut si ad hoc aliquis horum verborum sensum coarctat, ut dicat, nihil intelligendum in eo quod ait Dominus, Quaesivit diem meum, nisi, Quaesivit me, qui sum dies permanens, hoc est, lumen indeficiens: velut cum dicimus vitam Filii, de qua loquitur Evangelium dicens, Sic dedit et Filio vitam habere in semetipso (Joan. V, 26) : non aliud ipsum, aliud ejus vitam; sed eumdem ipsum Filium intelligimus vitam, qui dixit, Ego sum via, veritas et vita (Id. XIV, 6) : et de quo dictum est, Ipse est verus Deus et vita aeterna (I Joan. V, 20) : ut hanc ejus aequalem Patri divinitatem videre cupierit Abraham, nequaquam incarnatione ejus praecognita, sicut eum nonnulli etiam philosophi quaesiverunt, qui nihil de ejus carne didicerunt: numquid et illud, quod jubet Abraham, ponere manum servum suum sub femore suo, et jurare per Deum coeli (Gen. XXIV, 2, 3) , aliter quisquam recte intellecturus est, nisi Abraham scisse, in qua venturus esset Deus coeli, carnem de illo femore propagari?
 
@@ -497,7 +496,7 @@ CAPUT XXVIII.
 ### CAPUT XXIX.
 
 
-[0402] {#pl.44.0402}
+[402] {#pl.44.402}
 CAPUT XXIX.
 34. Quapropter quisquis humanam contendit in qualibet aetate naturam non indigere medico secundo Adam, quia non est vitiata in primo Adam, non in aliqua quaestione, in qua dubitari vel errari salva fide potest, sed in ipsa regula fidei qua christiani sumus, gratiae Dei convincitur inimicus. Quale est autem, quod ab istis illa quae ante fuit, velut adhuc minus malis moribus vitiata, hominum laudatur natura; neque respiciunt tantis tanquam intolerabilibus peccatis homines tunc fuisse submersos, ut excepto uno homine Dei et ejus conjuge, tribusque filiis et totidem nuribus, justo judicio Dei, sicut igne postea terra exigua Sodomorum, ita totus mundus diluvio deleretur (Gen. VII et XIX) ? Ex quo tempore igitur per unum hominem peccatum intravit in mundum, et per peccatum mors, et ita in omnes homines pertransiit, in quo omnes peccaverunt (Rom. V, 12) , profecto universa massa perditionis facta est possessio perditoris. Nemo itaque, nemo prorsus inde liberatus est, aut liberatur, aut liberabitur nisi gratia Redemptoris.
 
@@ -508,7 +507,7 @@ CAPUT XXX.
 ### CAPUT XXXI.
 
 
-[0403] {#pl.44.0403}
+[403] {#pl.44.403}
 CAPUT XXXI.
 36. Quid sibi ergo vult, pro nullo propriae voluntatis admisso, tanta damnatio? Neque enim sicut nonnulli secundum Platonicos opinantur, hoc uniuscujusque infantis animae redditur, quod ante istam vitam sua voluntate commisit, cum 92 haberet ante hoc corpus vel bene vel male liberum vivendi arbitrium: cum Paulus apostolus apertissime dicat, nondum natos nihil egisse boni vel mali (Rom. IX, 11) . Unde ergo recte infans illa perditione punitur, nisi quia pertinet ad massam perditionis, et juste intelligitur ex Adam natus, antiqui debiti obligatione damnatus, nisi inde fuerit, non secundum debitum, sed secundum gratiam liberatus? Quam gratiam, nisi gratiam Dei, per Jesum Christum Dominum nostrum? Quem profecto inter caetera veterum sacramenta etiam ipsa praeputii circumcisio prophetavit. Dies enim octavus est in hebdomadarum recursibus dies dominicus, quo resurrexit Dominus: et petra erat Christus (I Cor. X, 4) ; unde circumcisionis cultellus petrinus; et caro praeputii, corpus peccati.
 
@@ -519,7 +518,7 @@ CAPUT XXXII.
 ### CAPUT XXXIII.
 
 
-[0404] {#pl.44.0404}
+[404] {#pl.44.404}
 CAPUT XXXIII.
 38. Sic autem argumentantur, dicentes: « Ergo malum sunt nuptiae, et non est opus Dei homo quem generant nuptiae? » Quasi nuptiarum bonum sit morbus concupiscentiae, in quo uxores diligunt qui ignorant Deum, quod Apostolus prohibet (I Thess. IV, 5) ; ac non potius pudicitia conjugalis, qua in bonos usus ordinate filios procreandi redigitur libido carnalis: aut vero possit esse homo nisi opus Dei, non solum qui de conjugio, verum etiam qui de fornicatione, vel de adulterio procreatur. Sed in hac quaestione, ubi quaeritur, non cui rei creator, sed cui salvator sit necessarius, non intuendum est quid boni sit in procreatione naturae, sed quid in peccato mali, quo certum est vitiatam esse naturam. Simul autem utrumque propagatur, et natura, et naturae vitium; quorum est unum bonum, alterum malum. Illud de conditoris largitate sumitur, hoc de originis damnatione 95 attrahitur: illi est causa bona voluntas Dei summi, huic mala voluntas hominis primi: illud indicat Deum creaturae institutorem, hoc indicat Deum inobedientiae punitorem: denique idem ipse Christus propter illud creandum factor est hominis, propter hoc sanandum factus est homo.
 
@@ -530,7 +529,7 @@ CAPUT XXXIV.
 ### CAPUT XXXV.
 
 
-[0405] {#pl.44.0405}
+[405] {#pl.44.405}
 CAPUT XXXV.
 40. Essent autem procul dubio nuptiae etiam non praecedente peccato, quia neque ob aliam causam viro adjutorium, non alius vir, sed femina facta est. Et illa Dei verba, Crescite, et multiplicamini (Gen. I, 28) ; non est damnandorum praedictio peccatorum, sed fecundatarum benedictio nuptiarum. His enim Deus ineffabilibus suis verbis, id est, divinis rationibus in suae sapientiae, per quam facta sunt omnia, veritate viventibus vim seminis indidit primis hominibus. Si autem peccato non fuisset dehonestata natura, absit ut opinemur tales futuras fuisse nuptias in paradiso, ut in eis ad prolem seminandam non nutu voluntatis 97 , sicut pes ad ambulandum, manus ad operandum, lingua ad loquendum; sed aestu libidinis membra genitalia moverentur. Nec sicut nunc fit, virginitatis integritas ad concipiendos fetus vi turbidi vitiaretur 98 ardoris, sed obsequeretur imperio tranquillissimae charitatis: et eo modo non esset dolor et cruor virginis concumbentis, quomodo non esset etiam matris gemitus parientis. Haec ideo non creduntur, quia in ista mortalitatis conditione inexperta sunt. In deterius quippe vitio mutata natura, non invenit primae illius puritatis exemplum. Sed fidelibus loquimur, qui noverunt credere divinis eloquiis, etiam nullis adhibitis expertae veritatis exemplis. Quomodo enim nunc ostendam sine ullis parentibus de pulvere hominem factum, eique de suo latere conjugem (Id. II, 7, 22) ? Et tamen quod oculus jam non invenit, fides credit.
 
@@ -541,7 +540,7 @@ CAPUT XXXVI.
 ### CAPUT XXXVII.
 
 
-[0406] {#pl.44.0406}
+[406] {#pl.44.406}
 CAPUT XXXVII.
 42. Clarum est igitur, hoc non esse nuptiis imputandum, quod etsi non esset, nuptiae tamen essent: quarum bonum non aufertur isto malo, sed ab eis et hoc malum in usum vertitur bonum. Verum quia jam ista conditione mortalium, nunc simul aguntur concubitus et libido; eo fit ut cum libido reprehenditur, etiam nuptialis concubitus licitus et honestus reprehendi putetur ab eis, qui nolunt discernere ista vel nesciunt. Nec attendunt illud esse nuptiarum bonum, unde gloriantur nuptiae, id est, proles, pudicitia, sacramentum; illud autem non esse nuptiarum, sed carnalis concupiscentiae malum, de quo erubescunt et nuptiae. Sed quia sine illo malo fieri non potest nuptiarum bonum, hoc est, propagatio filiorum; ubi ad hujusmodi opus venitur, secreta quaeruntur, arbitri removentur, filiorum quoque ipsorum, si jam inde aliqui nati sunt, cum per aetatem sentire ista jam coeperint, praesentia devitatur: atque ita nuptiae sinuntur exercere quod licet, ut non negligant occultare quod dedecet. Hinc est quod infantes etiam qui peccare non possunt, non tamen sine peccati contagione nascuntur; non ex hoc quod licet, sed ex eo quod dedecet. Nam ex hoc quod licet, natura nascitur; ex illo quod dedecet, vitium. Naturae nascentis est auctor Deus, qui hominem condidit, et qui virum ac feminam nuptiali jure conjunxit: vitii vero auctor est diaboli decipientis calliditas, et hominis consentientis voluntas.
 
@@ -552,7 +551,7 @@ CAPUT XXXVIII.
 ### CAPUT XXXIX.
 
 
-[0407] {#pl.44.0407}
+[407] {#pl.44.407}
 CAPUT XXXIX.
 44. Obesset ista carnis concupiscentia, etiam tantummodo quod inesset, nisi peccatorum remissio sic prodesset, ut quae in eis est 99 : et nato, et renato, nato quidem et inesse et obesse, renato autem inesse quidem, sed non obesse possit. In tantum enim obest natis, ut nisi renascantur, nihil possit prodesse si nati 100 sunt de renatis. Manet quippe in prole, ita ut ream faciat 101 , originis vitium; etiam si in parente reatus ejusdem vitii remissione ablutus est 102 peccatorum, donec omne vitium cui consentiendo peccatur, regeneratione novissima consumatur: id est, ipsius etiam renovatione carnis, quae in ejus resurrectione futura promittitur, ubi non solum nulla peccata faciamus, sed nec habeamus ulla desideria vitiosa, quibus consentiendo peccemus; ad quam beatam perfectionem hujus, quod nunc datur, sancti lavacri gratia pervenitur. Qua enim regeneratione spiritus modo fit ut peccata omnia praeterita remittantur, ejus merito fiet etiam regeneratio carnis in aeternam vitam, qua in ipsa carne incorruptibiliter resurgente peccatorum omnium incitamenta sanentur. Sed ea salus adhuc in spe facta est, non tenetur in re; neque possidetur per praesentiam, sed exspectatur per patientiam.
 
@@ -562,20 +561,20 @@ Ac per hoc non solum peccata omnia, quorum nunc remissio fit in Baptismo, quae r
 45. Reatus itaque vitii ejus de quo loquimur, in regeneratorum prole carnali tamdiu manebit, donec et illic lavacro regenerationis abluatur. Regeneratus quippe non regenerat filios carnis, sed generat; ac per hoc in eos non quod regeneratus, sed quod generatus est, trajicit. Sic igitur, sive reus infidelis, sive absolutus fidelis, non generat 103 absolutos uterque, sed reos: quomodo non solum oleastri, sed etiam oleae semina non oleas generant, sed oleastros. Sic itaque in damnatione hominem prima nativitas tenet, unde nisi secunda non liberat. Tenet ergo diabolus, liberat Christus: tenet deceptor Evae, liberat Filius Mariae: tenet qui per conjugem venit ad virum, liberat qui de conjuge natus est, quae non pertulit virum: tenet qui causam libidinis intulit feminae, liberat qui sine libidine est conceptus in femina. Omnes ille prorsus per unum tenere potuit, nec ab ejus dominatione liberat nisi unus, quem tenere non potuit. Denique ipsa Ecclesiae Sacramenta, quae tam priscae traditionis auctoritate concelebrat 104 , ut ea isti, quamvis in parvulis existiment simulatorie potius quam veraciter fieri, non tamen audeant aperta improbatione respuere: ipsa, inquam, sanctae Ecclesiae Sacramenta satis indicant, parvulos a partu etiam recentissimos per gratiam Christi de diaboli servitio liberari. Excepto enim quod in peccatorum remissionem, non fallaci, sed fideli mysterio baptizantur, etiam prius exorcizatur in eis et exsufflatur potestas contraria; cui etiam verbis eorum a quibus portantur, se renuntiare respondent. Quibus omnibus rerum occultarum sacratis et evidentibus signis, a captivatore pessimo ad optimum redemptorem transire monstrantur; qui pro nobis infirmitate suscepta, alligavit fortem, ut vasa ejus eriperet (Matth. XII, 29) : quia infirmum Dei non solum est hominibus (I Cor. I, 25) , verum et angelis fortius. Liberans itaque Deus pusillos cum magnis, in utrisque ostendit quod locuta est per Apostolum Veritas. Non enim solos aetate majores, sed etiam pusillos eruit a potestate tenebrarum, ut transferat in regnum Filii charitatis suae (Coloss. I, 13) .
 
 
-[0408] {#pl.44.0408}
+[408] {#pl.44.408}
 46. Nec quisquam miretur, et dicat, « Cur hoc creat bonitas Dei, quod possideat malignitas diaboli? » Hoc enim suae creaturae seminibus ex illa bonitate largitur, qua etiam facit solem suum oriri super bonos et malos, et pluit super justes et injustos (Matth. V, 45) . Hac quippe bonitate etiam ipsa semina benedixit, vel benedicendo constituit: quam benedictionem naturae laudabili culpa damnabilis non ademit. Quae licet per Dei punientis justitiam valuerit, ut homines cum peccati originalis vitio nascerentur; non tamen valuit, ut homines non nascerentur. Sicut in ipsis aetate majoribus quaelibet vitia peccatorum non ex homine hominem tollunt; sed permanet Dei opus bonum, in quantiscumque malis operibus impiorum. Nam etsi homo in honore positus, et non intelligens, comparatur pecoribus, eisque similis fit (Psal. XLVIII, 13) ; non tamen usque adeo similis fit, ut pecus sit. Comparatur namque per vitium, non per naturam; non pecoris vitio, sed naturae. Tantae namque excellentiae est in comparatione pecoris homo, ut vitium hominis natura sit pecoris: nec tamen ideo natura hominis in naturam vertitur pecoris. Ac per hoc Deus hominem damnat propter vitium, quo natura dehonestatur; non propter naturam, quae vitio non aufertur. Bestias vero absit ut opinemur poenae damnationis obnoxias, quas justum est ut miseriae sint expertes, quae nec beatitudinis possunt esse participes. Quid ergo mirum est vel iniquum, ut immundo spiritui subdatur homo, non propter naturam, sed propter immunditiam suam, quam non ex opere divino, sed ex humana voluntate venientem in originis labe contraxit: cum et ipse spiritus immundus, bonum sit, quod spiritus; malum, quod immundus? Illud quippe est ex Dei opere, hoc ex propria voluntate. Natura itaque fortior, id est, angelica, inferiorem naturam, id est, humanam, vitii societate subditam tenet. Ideo Mediator angelis fortior, infirmus propter homines factus est: sic superbia captivatoris, Redemptoris humilitate destruitur; ut qui super filios hominis 105 angelica fortitudine gloriatur, a Filio Dei suscepta humana infirmitate vincatur.
 
 ### CAPUT XLI.
 
 
-[0409] {#pl.44.0409}
+[409] {#pl.44.409}
 CAPUT XLI.
 47. Sed jam etiam istum conclusuri librum, oportere arbitramur, ut Ambrosium antistitem Dei, cujus inter latinae linguae scriptores ecclesiasticos praecipue Pelagius integerrimam fidem praedicat, sicut de gratia fecimus 106 , ita et de peccato originali, in quo delendo ipsa gratia evidentius commendatur, calumniosae istorum loquacitati respondere faciamus. In eo opere quod scripsit de Resurrectione sanctus Ambrosius: « Lapsus sum, » inquit, « in Adam, de paradiso ejectus in Adam, mortuus in Adam: quem non revocat 107 nisi me in Adam invenerit, ut in illo culpae obnoxium, morti debitum, ita in Christo justificatum » ( Lib. de Fide Resurrectionis ). Item scribens contra Novatianos ait: « Omnes homines sub peccato nascimur, quorum ipse ortus in vitio est, sicut habes lectum, dicente David, Ecce in iniquitatibus conceptus sum, et in delictis peperit me mater mea (Psal. L, 7) . Ideo Pauli caro corpus mortis erat, sicut ipse ait: Quis me liberabit de corpore mortis hujus (Rom. VII, 24) ? Christi autem caro damnavit peccatum, quod nascendo non sensit, quod moriendo crucifixit; ut in carne nostra esset justificatio per gratiam, ubi erat ante colluvio per culpam » (Lib. 1 de Poenitentia, cap. 2, vel 3) . Item idem ipse cum exponeret Isaiam prophetam loquens de Christo: « Ideo, » inquit, « et quasi homo per universa tentatus est, et in similitudine hominum cuncta sustinuit: sed quasi de Spiritu natus abstinuit a peccato (Hebr. IV, 15) . Omnis enim homo mendax (Psal. CXV, 2) ; et nemo sine peccato, nisi unus Deus. Servatum est igitur, ut ex viro et muliere, id est, per illam corporum commixtionem, nemo videatur expers esse delicti. Qui autem expers est delicti, expers est etiam hujusmodi conceptionis » 108 . Item cum exponeret Evangelium secundum Lucam: « Non enim virilis coitus, » inquit, « vulvae virginalis secreta reseravit, sed immaculatum semen inviolabili utero Spiritus sanctus infudit. Solus enim per omnia ex natis de femina sanctus Dominus Jesus, qui terrenae contagia corruptelae immaculati partus novitate non senserit, et coelesti majestate depulerit » (Lib. 2, n. 56, ad cap. 2) .
 
 
-[0410] {#pl.44.0410}
+[410] {#pl.44.410}
 48. His tamen verbis hominis Dei, quem tanto praeconio ipse laudavit Pelagius, contradicit, et dicit, « sicut sine virtute, ita nos sine vitio procreari. » Quid igitur restat, nisi aut istum Pelagius suum damnet errorem, aut eum sic Ambrosium laudasse poeniteat? Sed quia ista secundum catholicam fidem beatus Ambrosius, ut episcopus catholicus, est locutus; sequitur ut ab hac via fidei devius merito Pelagius cum Coelestio discipulo suo catholicae Ecclesiae sit auctoritate damnatus, nisi eum non Ambrosium laudasse, sed contra Ambrosium sensisse poeniteat. Scio vos ea quae ad aedificationem vel confirmationem fidei conscribuntur, insatiabiliter legere: verumtamen hic liber, quamtumlibet sit ad hoc utilis, jam tandem aliquando finiendus est.
 
 
-[44] {#pl.44.44}
+[44] {#pl.44.44.2}
 In libros de Gratia Christi et de Peccato originali, vide lib. 2, cap. 50, Retractationum, tom. 1, col. 650, a verbis, Posteaquam Pelagiana haeresis, usque ad verba, Salute gaudeamus. M. Scripti anno Christi 418. Nam hoc anno Pelagiana haeresis a Zosimo damnata est, ut habet ipse Augustinus, lib. 2 Retract., cap. 50, sub idem illud tempus, quo in eam haeresim ab Africanis episcopis Carthagine habitum est concilium universale, quod calendis maii anni ejusdem 418 consignatur. Ab isto concilio remansit Augustinus Carthagine, fuitque diuturnior ipsius apud eamdem urbem commoratio, ut intelligitur ex concilii Africani canone 94, seu ex codice canonum Ecclesiae Africanae, can. 127, necnon ex epistola 93, ad Mercatorem, n. 1; atque hoc interim spatio temporis, priusquam inde in Mauritaniam Caesareensem proficisceretur, hos ad Albinam, Pinianum et Melaniam libros conscripsit: quos idcirco in Retractationibus collocat proxime ante Gesta cum Emerito, quae apud Caesaream eodem ipso anno 418, die vigesima septembris, confecta sunt. Julianus in suo ad Turbantium opere calumniose carpebat locum libri de Gratia Christi, qui ab Augustino in libro 4 contra Julianum, n. 47, vindicatur, ubi ejusdem primi libri sui « ad sanctum Pinianum, » ut vocat, titulum esse ait, « De Gratia contra Pelagium. » Liber de Gratia Christi, et liber de Peccato originali, castigati sunt denuo ex fide Vaticani exemplaris, et quatuor Gallicanorum, quae sunt bibliothecae Colbertinae, abbatiae Parisiensis S. Victoris, abbatiae Casalis Benedicti, et abbatiae S. Cygiranni; juvantibus quoque lectionibus variantibus Belgici codicis abbatiae S. Amandi. Perlustravimus praeterea superiorum temporum editiones, Am. Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess., t. 1, memoratas. M. Editi, Albine. Vaticanus codex et nostri omnes Gallicani Mss., Albina. Convenit operis inscriptio in Mss. Retract. lib. 2, cap. 50; et Possid. Indic. cap. 4, Ad Albinam, etc. Haec socrus Pimani et Melaniae mater fuit. Confer epistolam 124 ab Augustino iisdem in Africa anno 411 constitutis, et epistolam 126 ipsi Albinae scriptam. Sic habent plures manuscripti. Editi vero, soriuntur. Editi Am. Er. et Lov., recordantes. Aptius Mss., recordantis, scilicet voluntatis; non enim alio referri hoc potest, quid sibi, etc. Am. et Er., justoque dicendo. Forte legendum, justaque docendo. Sola editio Lov., hoc est possibilitas, tam sit invalidum, ut semper. Omissa hic alia exempla, quae excutiuntur libro de Natura et Gratia, n. 55. Am. Er. et Victorinus Ms., nostram. Graece, to energein. Cygirannensis Ms., quid dicit. Am. Er., et multiformem et ineffabilem. Am. Er. et codex Cygirannensis, justificare. Sic Mss. Editi vero, Non ita. Vaticanus Ms., quod alibi negare non metuit. Er. et Lov., quibuscumque. Editio Am. et Ms. Victorinus, eam gratiam nolumus. Isti aliquando fateantur. Editio Er., eam gratiam nolumus. Istam aliquando fateatur. Vaticanus codex, nunquam; forte pro, nequaquam. Am. Er. Lov., quando extolleretur. Mss., quin extolleretur; pro, cui ne extolleretur. Morel legendum censet, qui incrementum subministrat, Vide Element. Critic., pag. 148. Apud Lov., quid est quod. In editis, legis mandatum. Aptius ad antithesim in Mss., Cygirannensi et Casalino, legis maledictum: quo scilicet praevaricatori malum denuntiatur, ita ut sit terribile mandatum. Cygirannensis Ms., qui locuturis bene, Non enim vos estis, inquit. Vaticanus Ms., nuntiat. Epistola est ad Demetriadem, quae exstat in Appendice tomi 2. Forte, ut facilius. Lib. de Gestis Pelagii, n. 30. Apud Lov. hic additum est, Deus. In Colbertino Ms., Assuerus. Hic particula, in, restituitur ex Mss. In Mss., provectum. Editi, Cogitationem et electionem. Castigantur auctoritate manuscriptorum. Iditi, hic. Melius Vaticanus Ms., sic. Hic in editis additur, prior: sed a manuscriptis et ab eo loco Joannis abest. Cygirannensis Ms., a non diligentibus. Libellum Romae gestis ecclesiasticis a Coelestio allegatum dicit rursum infra, n. 36, et in libro de Peccato originali, nn. 2, 5, etc. Gesta illa Coelestio, ut in libro 2 contra duas Epistolas Pelagianorum, n. 5, testatur, praesente et respondente confecta sunt sub Zosimo anno Christi 417. Vide Zosimi litteras infra, Append. parte 2. Forte, credat. In Mss., verum etiam patiamini pro eo; omisso, ut; quod nec repetitur in graeco. Exhibemus infra, Append. parte 2. Am. Er. et Mss., nobis. Vid. hanc epistolam in Appendice tomi 2. Am. et Mss., mediocritate. In epistola ad Demetriadem, Append. tom. 2, de mediocritate. Am., imitemur. Er., Ita Mss. At editi hoc verborum ordine, in Scripturis sanctis maxime canonicis. Editi, aperte. Castigantur ex Mss. Hic editi juxta vulgatam Ambrosiani hujus operis in decem libros distributionem, in decimo. At omnes Mss., in nono. In editis, plorant delictum. Hanc vocem, delictum, nec Mss. addunt, nec Ambrosius. Duo Mss., unus Casalensis, alter Victorinus, intus actum est in mente actum est in voluntate. Editio Er., sed miserentis est Dei. [M.] Casalensis Ms., homo Dei. Vaticanus Ms., agere. Aliquot Mss., omnino. Itemque, paulo infra, cap. 49, n. 54, atque omnino perfectae justitiae. Non exstat hoc opus Ambrosii, quod rursum citat Augustinus in libro de Peccato originali, n. 47; lib. 1 de Nuptiis et Concupiscentia, n. 40; lib. 1 contra Julianum, n. 11; lib. 2 contra eumdem, n. 24; ac lib. 4 contra duas Epistolas Pelagianorum, n. 30. Meminit ejusdem operis Ambrosius ipse lib. 2 in Lucam, n. 56, ad cap. 11, 19. Forte, immaculatam. Am. et Er., quo Deum diligentibus eum omnia cooperantur, in bonum. Male, ac dissentientibus Mss. Paulinus ille, teste Mercatore in Commonitorio super nomine Coelestii, diaconus Ambrosii Mediolanensis episcopi fuit, et Vitae illius, h rtante Augustino, scriptor, qui se versatum esse in Africa testatur, et Vitam scripsisse Joanne praefecto praetorio, id est, anno 412, aut 413, aut 422. Judicium porro de quo agitur, Carthagine habitum fuit sub initium anni 412, ex epistola ad Innocentium, inter Augustinianas 173, nn. 1 et 6. Confer supra, librum de Gestis Pelagii, n. 23. Mercator in Commonitorio adversus haeresim Pelagii scribit, Rufinum quemdam natione Syrum sub Anastasii pontificatu Romam primum invexisse quaestionem contra traducem peccati. Is est, aliis quidem Rufinus Aquilegiensis, qui Pelagio, quoad errorem de anamartêsia, praeivisse notatur ab Hieronymo in epistola ad Ctesiphontem: aliis vero Rufinus alter, ex 66 Hieronymi epistola notus, idem ille forte qui peccati traducem rejicit in eo libro de Fide, quem Jacobus Sirmondus nomine Rufini Palaestinae provinciae presbyteri publicavit. Certe Aquilegiensis vix, ac ne vix quidem credi possit, aut Romam ivisse pontifice Anastasio, aut ibi cum Pammachio mansisse. Sic Mss. At editi, hujusmodi. Ita Cygirannensis Ms. At editi, conferre. Forte, liberalitatem, vel, largitatem. Sic Mss. Editi, utrumque. Am. et Er., eum. Melius autem Lov. et Mss., cum: ut ipsum Innocentii de gestis Palaestinis judicium intelligatur commemoratum in litteris Africanae synodi ad Zosimum. Hae litterae hactenus desiderantur. Epistola 177, inter Augustinianas, n. 2. Epistola Innocentii inter Augustinianas 183, nn. 3 et 4 In libro de Gestis Pelagii, n. 16, anathematizavit. Forte legendum, cum anathematizaverit. Epistola 157, ad Hilarium. In eodem libro, n. 24, reliqua vero et secundum ipsorum testimonium a me dicta non sunt, pro quibus ego satisfacere non debeo. Eadem verba repetuntur ibidem, n. 57. Sic Mss. At editi, ergo. Am. Er. et Mss., prius. Forte, molitus Vaticanus codex, hoc ibi objiciebatur. Duo Mss., damnata. Item paulo post, qui damnata tenuisti. Possidius, in Vita Augustini, cap. 18: « Et hoc tale de illis Ecclesiae Dei catholice prolatum judicium audiens et sequens etiam piissimus imperator Honorius, suis eos legibus damnatos inter haereticos haberi debere constituit. » Has Honorii leges habes infra, in parte secunda Appendicis. Editi, putat. Emendantur ex Mss. Editi, ex aqua et Spiritu sancto. Abest, sancto, a Mss. Non superfluo additum, aut dicit, quod expungendum putarunt Lovanienses: sed eo significatur, Pelagium a suo errore nondum forte recessisse. Exhibetur infra, in parte secunda Appendicis. Er., salvatori: minus recte. Forte, non se criminaliter errare: deleto arbitratur. Hic incipit caput 33 apud Am. et Er. Editi, obrepserit. Mss., obrepsit. Am. et Er., nostra scientia corrigatur. Mendose, ut liquet ex n. 7, ubi eaedem ipsae editiones cum aliis habent, vestra « sententia corrigatur. » Mss. Casalensis et Cygirannensis, et qui correctus non fuerit. Am. Er. et Mss., quoniam ille. Editi, hominibus. Castigantur ex Mss. Vaticanus Ms., ad aeternum supplicium destinatus etiam ipse sibi. Editi, coelo. Mss., coeli. Editi, valet. At Mss., valeret. Forte, remotioribus. Am. et Mss., quoniam. Cygirannensis Ms., factus est enim pro nobis peccatum. Idem Ms., reconciliari Deo. Omnes Mss., de origine damnationis. Ita Gallicani Mss. Editio Lov. omittit, in: postea cum Am. et Er. sic habet, quam vocat Apostolus repugnantem legi mentis, inobedientium lege membrorum. Non male, si modo corrigas, legem membrorum. Editi et Mss., non natura voluntatis. Emendantur hic ex libro primo de Nuptiis et Concupiscentia, n. 7. Victor. Ms. et Vatic., incitaretur Forte, inest. Vatic. Ms., quod nati. Forte, etsi nati. Sic Mss. Cygirannensis et Casalensis. Alii cum editis, reatum faciat. Duo Mss., absolutus est. Editi, regenerat. Melius hoc loco Mss., generat. Vaticanus Ms., concelebrant: non male, cum ad Pelagianos refertur. Vaticanus Ms., filios hominum. Vide librum de Gratia Christi, n. 47-55. Sic Mss. At editi, quem revocaret: minus bene. Apud Ambrosium, quomodo revocet. Ambrosii opus in Isaiam non exstat.

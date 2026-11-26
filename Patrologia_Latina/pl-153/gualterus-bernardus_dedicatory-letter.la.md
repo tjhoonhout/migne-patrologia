@@ -1,25 +1,24 @@
 ---
-id: pl.153.5347
-sigla: pl.153.dedicatory-letter
+id: pl.153.5347.la
+work: pl.153.5347
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Gualterus, Bernardus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
-columns: "153–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 153"
+columns: "153–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5347.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Dedicatory Letter
 
 **Author**: Gualterus, Bernardus  
 **Series**: PL 153  
-**Columns**: 153–0011  
-
+**Columns**: 153–11  
 [153] {#pl.153.153}
 Epistola nuncupatoria
 VENERABILI IN CHRISTO PATRI DOMINO HECTORI HOENIO, VITENSI, Carthusiae Trevirensis Priori, ac provinciae Rheni Visitatori prudentissimo.
@@ -28,6 +27,6 @@ Ulterioribus supersedeo; jam enim conspicaris, venerabilis in Christo Pater, que
 Quae cum ita sint, sicut dubitare nolim quin clarissimis utilissimisque passim facinoribus ipsius omnes boni nimiopere afficiantur, ita et secundum hunc tomum praefati D. Brunonis, quem ad universi S. ordinis vestri emolumentum recudi, et R. P. V. singulatim nuncupare visum est, gratum optatumque ipsi obventurum confido. Valeat.
 
 
-[0011] {#pl.153.0011}
+[11] {#pl.153.11}
 Coloniae Agripp., prid. Kalend. Octob. 1611.
 Venerabilis in Christo v. observantiss. BERNARDUS GUALTERI, civis et bibliopola Coloniensis.

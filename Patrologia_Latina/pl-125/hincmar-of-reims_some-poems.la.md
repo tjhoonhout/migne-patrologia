@@ -1,17 +1,17 @@
 ---
-id: pl.125.5785
-sigla: pl.125.some-poems
+id: pl.125.5785.la
+work: pl.125.5785
 title: "Some Poems"
-work: "Some Poems"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5785.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Some Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Carmina aliquot
 XXV. HINCMARI CARMINA ALIQUOT.
@@ -58,5 +57,5 @@ VII. Ex Ferculo y 1 , Salomonis. [Apud Sirmund.]
 Agnus, lux mundi, proprio nos corpore pascens, In nobis maneat, mansio nostra fiat, Agnus, fons vitae, proprio nos sanguine potans, Semper more suo debriet atque regat Hic Deus omnipotens, per quem Pater omnia fecit, Naturas rerum mutat ut ipse volet, Hic cruce nostra creat propriis et munera Verbis Fitque caro et sanguis pane liquore suus. In cruce nam corpus fixum est, sanguis quoque fusus Chrysti, quem in coena jam dedit ante suis, Cum nos indigni haec memoramus jussa, Redemptor Emptorum pretium munera nostra facit.
 
 
-[125] {#pl.125.125}
+[125] {#pl.125.125.2}
 Flodoardus lib. III, cap. 15, libros enumerans quos Hincmarus composuit: « Scripsit, inquit, et ad regem Carolum opus quoddam egregium metrice de Gratia et Praedestinatione Dei, de Sacramentis quoque Corporis et sanguinis Christi, et de videndo Deo, atque origine animae, simul ac de fide sanctae Trinitatis; quod opus appellavit Ferculum Salomonis. Quo ex opere Duodenos versus profert Durandus abbas in libro de Corpore et Sanguine Domini contra Berengarium. »

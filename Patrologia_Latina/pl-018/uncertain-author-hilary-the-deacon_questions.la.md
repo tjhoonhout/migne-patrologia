@@ -1,17 +1,17 @@
 ---
-id: pl.018.2298
-sigla: pl.18.questions
+id: pl.018.2298.la
+work: pl.018.2298
 title: "Questions"
-work: "Questions"
 creator: "Uncertain author (Hilary the Deacon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2298.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Questions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Uncertain author (Hilary the Deacon?)  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Quaestiones
 QUAESTIONES VETERIS ET NOVI TESTAMENTI HILARIO DIACONO ATTRIBUTAE

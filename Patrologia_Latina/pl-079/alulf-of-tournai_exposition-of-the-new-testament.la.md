@@ -1,17 +1,17 @@
 ---
-id: pl.079.299
-sigla: pl.79.exposition-of-the-new-testament
+id: pl.079.299.la
+work: pl.079.299
 title: "Exposition of the New Testament"
-work: "Exposition of the New Testament"
 creator: "Alulf of Tournai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 79"
+authority-type: father
+edition: "PL 79"
 columns: "79"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/299.xml)"
 status: current
-anchors: "sigla.reference — {#pl.79.colN}"
+anchors: "migne-column — {#pl.79.colN}"
 ---
 
 # Exposition of the New Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.79.colN}"
 **Author**: Alulf of Tournai  
 **Series**: PL 79  
 **Columns**: 79  
-
 [79] {#pl.79.79}
 Expositio Novi Testamenti
 ALULFI DE EXPOSITIONE NOVI TESTAMENTI.
@@ -62,7 +61,7 @@ LIBER PRIMUS. Expositio Evangelii secundum Matthaeum.
 ### CAPUT PRIMUM.-- Abraham genuit Isaac; Isaac genuit Jacob (Matth. I, 2) .
 
 
-[1139] {#pl.79.1139}
+[1139] {#pl.79.1139.2}
 CAPUT PRIMUM.-- Abraham genuit Isaac; Isaac genuit Jacob (Matth. I, 2) .
 
 
@@ -834,7 +833,7 @@ CAP. II.-- Et locustas, et mel silvestre edebat (Marc. I, 6) .
 CAP. III.-- Venit Jesus a Nazareth Galilaeae: et baptizatus est in Jordane a Joanne. Et statim ascendens de aqua, vidit apertos coelos, et Spiritum tanquam columbam descendentem et manentem in ipso (Marc. I, 2) .
 
 
-[1178B] {#pl.79.1178b}
+[1178B] {#pl.79.1178b.2}
 (Homil. 2, in Ezech. n. 5; homil. 30, in Evang., n. 5 et 6.) Tricesimo aetatis suae anno Dominus ad fluvium Jordanis venit; ibique coeli sunt aperti, quia Spiritus in columba descendit. Idcirco autem Spiritus sanctus in columba monstrari voluit, quia omnes quos repleverit simplices puritate et mansuetudinis lenitate tranquillos facit. Ideo etiam in Redemptore nostro, Mediatore Dei et hominum, per columbam apparuit, quoniam unigenitus filius judex est generis humani. Sed quis ejus justitiam ferret, si, priusquam nos per mansuetudinem colligeret, culpas nostras per zelum rectitudinis examinare voluisset? Homo ergo pro hominibus factus, mitem se hominibus praebuit, judex noster severitatem suam temperavit. Noluit peccatores ferire, sed colligere; prius voluit mansuete corrigere, ut haberet quos postmodum in judicio salvaret. In columba ergo super eum apparere Spiritus debuit, qui non veniebat ut peccata jam per zelum percuteret, sed adhuc per mansuetudinem parcendo toleraret. In cunctis fidelibus Spiritus sanctus venit, sed in solo Jesu singulariter permanet, quia Mediator Dei et hominum, homo Christus Jesus, in cunctis eum et semper et continue praesentem habet, quoniam idem Spiritus ex illo per substantiam profertur. In illo igitur manet qui solus et omnia et semper potest, et ejus humanitatem nunquam deserit ex cujus divinitate procedit, a quo per naturam nunquam recedit.
 
 ### CAP. IV.-- Et vox facta est de coelis: Tu es Filius meus dilectus, in te complacui (Marc. I, 11) .
@@ -1227,7 +1226,7 @@ CAP. III.-- Missus est angelus Gabriel (Luc. I, 26) .
 ### CAP. IV.-- Virtus Altissimi obumbrabit tibi (Luc. I, 35) .
 
 
-[1200A] {#pl.79.1200a}
+[1200A] {#pl.79.1200a.2}
 CAP. IV.-- Virtus Altissimi obumbrabit tibi (Luc. I, 35) .
 (In exposit. B. Job, lib. XVIII, num. 33.) Obumbratio in sacro eloquio aliquando incarnatio Domini ponitur, vel mentis refrigerium a fervore carnalium cogitationum, quod servata veritate historiae sermo testatur angelicus, qui ad Mariam dicit: Spiritus sanctus superveniet in te, et virtus Altissimi obumbrabit tibi. Per obumbrationis vocabulum incarnandi Dei utraque natura signatur: umbra enim a lumine et corpore formatur. Dominus autem per divinitatem lumen est, qui mediante anima in Virginis utero fieri dignatus est per humanitatem corpus. Quia ergo lumen incorporeum in ejus utero erat corporandum, ei quae incorporeum concepit ad corpus dicitur: Virtus Altissimi obumbrabit tibi, id est, corpus in te humanitatis accipiet incorporeum lumen divinitatis; ex qua videlicet obumbratione omne in te refrigerium accipies mentis.
 
@@ -2641,7 +2640,7 @@ EXPOSITIO SUPER EPISTOLAM B. PAULI APOSTOLI AD ROMANOS.
 ### CAPUT PRIMUM.-- Cum cognovissent Deum, non icut Deum glorificaverunt, aut gratias egerunt, sed evanuerunt in cogitationibus suis (Rom. I, 21) .
 
 
-[1291] {#pl.79.1291}
+[1291] {#pl.79.1291.2}
 CAPUT PRIMUM.-- Cum cognovissent Deum, non icut Deum glorificaverunt, aut gratias egerunt, sed evanuerunt in cogitationibus suis (Rom. I, 21) .
 
 
@@ -3303,7 +3302,7 @@ CAP. II.-- Gloria nostra haec est: testimonium conscientiae nostrae (II Cor. I, 
 ### CAP. III.-- Nunquid levitate usus sum; aut quae cogito, secundum carnem cogito (II Cor. II, 17) ?
 
 
-[1332A] {#pl.79.1332a}
+[1332A] {#pl.79.1332a.2}
 CAP. III.-- Nunquid levitate usus sum; aut quae cogito, secundum carnem cogito (II Cor. II, 17) ?
 
 
@@ -4222,7 +4221,7 @@ EXPOSITIO SUPER I EPISTOLAM B. PETRI APOSTOLI.
 CAPUT PRIMUM.-- Regeneravit nos in spem vivam, etc., in haereditatem incorruptibilem (I Petr., I, 4) .
 
 
-[1385A] {#pl.79.1385a}
+[1385A] {#pl.79.1385a.2}
 (In exposit. B. Job l. XXX, num. 80.) Arent corda hominum, quae in hujus saeculi spe peritura plantata, fiduciam aeternitatis non habent; virent autem quae illi haereditati inhaerent, de qua Petrus apostolus dicit: Benedictus Deus et Pater Domini nostri Jesu Christi, qui secundum magnam misericordiam suam regeneravit nos in spem vivam, per resurrectionem Jesu Christi ex mortuis, in haereditatem incorruptibilem, et incontaminatam et immarcessibilem, conservatam in coelis. Tanto enim verius quique virentes sunt, quanto in haereditatis immarcessibilis forte cogitationis radicem figunt. Quisquis itaque intrinsecus arere formidat, arentia extrinsecus hujus mundi desideria fugiat, et aeternam patriam appetens, in aeterna cordis plantatione virescat.
 
 ### CAP. II.-- In quem desiderant angeli prospicere (I Petr. I, 12) .
@@ -4444,11 +4443,11 @@ EXPOSITIO SUPER APOCALYPSIM B. JOANNIS APOSTOLI.
 ### CAPUT PRIMUM.-- Joannes septem Ecclesiis quae sunt in Asia (Apoc. I, 11) .
 
 
-[1397] {#pl.79.1397}
+[1397] {#pl.79.1397.2}
 CAPUT PRIMUM.-- Joannes septem Ecclesiis quae sunt in Asia (Apoc. I, 11) .
 
 
-[1397B] {#pl.79.1397b}
+[1397B] {#pl.79.1397b.2}
 (In exposit. B. Job, lib. XXIII, num. 6.) Septenario numero solet universitas designari. Unde Joannes in hac Apocalypsi septem Ecclesiis scribit. Sed per eas quid aliud quam universalem Ecclesiam intelligi voluit? Quae nimirum universalis Ecclesia, ut plena septiformis gratiae spiritu signaretur, Elisaeus super puerum mortuum septies oscitasse describitur (IV, Reg. IV) . Super exstinctum quippe populum Dominus veniens quasi septies oscitat, quoniam ei dona spiritus septiformis gratiae misericorditer aspirat. Septem igitur Ecclesiis scribit apostolus Joannes, ut unam catholicam septiformis gratiae plenam spiritu designaret. Et de Domino novimus dixisse Salomonem: Sapientia aedificavit sibi domum, excidit columnas septem (Prov. IX, 1) . Qui ut id de septem Ecclesiis dixisse innotesceret, secutus etiam sacramenta ipsa diligenter inseruit dicens: Immolavit victimas, et miscuit vinum, et proposuit mensam. Per septem quippe columnas omnes Ecclesias non incovenienter accipimus, quae unam catholicam faciunt toto terrarum orbe diffusam.
 
 ### CAP. II.-- Ego Joannes fui in insula quae appellatur Pathmos, propter verbum Dei, et testimonium Jesu Christi. Fui in spiritu in Dominica die, et audivi post me vocem magnam tanquam tubae dicentis: Quod vides, scribe in libro, et mitte septem Ecclesiis quae sunt in Asia, Epheso, et Smyrnae, et Pergamo, et Thyatirae, et Sardis, et Philadelphiae, et Laodiceae. Et conversus sum ut viderem vocem quae loquebatur mecum. Et conversus, vidi septem candelabra aurea, et in medio septem candelabrorum, similem Filio hominis vestitum podere, et praecinctum ad mamillas zona aurea (Apoc. X, 11 seq.) .
@@ -4947,5 +4946,5 @@ Saepe autem objicere inanem quaestiunculam solent, quia dicunt: carnem hominis l
 Ecce haec investigare non vales, et tamen credis. Cur ergo de resurrectionis gloria disputando et discutiendo dubitas, qui tam multa mysteria sine discussione credidisti? Qui tamen si resurrectionem carnis non credis, omnia sine causa credidisti, quia et in hoc angelorum spectaculo videris quidem velociter currere, sed postquam cursum peregeris, ne bravium accipias adversaris. Unde per Paulum dicitur: Sic currite, ut comprehendatis (I Cor. IX, 24) . Qui rursus ait: Si in hac vita tantum in Christo sperantes sumus, miserabiliores sumus omnibus hominibus (I Cor. XV, 19) . Divinae autem virtutis mysteria, quae comprehendi non possunt, non intellectu sunt discutienda, sed fide veneranda. Sciendum itaque nobis est quia quidquid ratione hominis comprehendi potest, mirum esse jam non potest; sed sola est ratio in miraculis potentia facientis. Ecce dum de resurrectione carnis loquimur, in ea tractanda paululum immorati sumus. Considerare autem libet qui nos sumus qui ista tractamus: certe ex gentibus venimus, certe patres nostri lignorum ac lapidum cultores fuerunt. Unde igitur hoc nobis ut tam profunda mysteria Scripturarum memoremus? Agamus gratias uni qui cuncta quae de eo in sacro eloquio scripta sunt opere implevit, ut quae intelligi audita non poterant visa panderentur. Ibi quippe incarnatio, ibi passio, ibi mors, ibi resurrectio, ibi continetur illius ascensio. Sed quis nostrum haec audita crederet, nisi facta cognovisset? Signatum ergo librum sicut in hac Joannis Apocalypsi (Cap. V) legitur, quem aperire et legere nullus poterat, leo de tribu Juda aperuit: quoniam omnia ejus nobis mysteria in sua passione ac resurrectione patefecit. Et per hoc quod infirmitatis nostrae mala pertulit, suae nobis potentiae et claritatis bona monstravit. Caro enim factus est, ut nos spirituales faceret; benigne inclinatus est, ut elevaret: exiit, ut introduceret: visibilis apparuit, ut invisibilia monstraret: flagella pertulit, ut sanaret: opprobria et irrisiones sustinuit, ut nos ab opprobrio aeterno liberaret; mortuus est, ut vivificaret. Agamus ergo gratias vivificanti et mortuo, et ideo amplius vivificanti quia mortuo, qui per hoc quod infirmans mala nostra sustinuit, nos qui creatura illius sumus ad fortitudinis suae gloriam perduxit, in qua vivit et regnat cum Patre, in unitate Spiritus sancti Deus, per omnia saecula saeculorum. Amen.
 
 
-[79] {#pl.79.79}
+[79] {#pl.79.79.2}
 Cur expositionem hanc Paterianae attexamus collectioni, aperuimus in Praefatione. De Alulfo legenda quae ibidem diximus. Haec non habentur iisdem omnino verbis apud S. Greg. multa quoque alibi aut addit Alulfus, aut detrahit; quod semel hic notare sufficiat. Mutilus est hic locus. Quae desunt supple ex homilia assignata. Forte legendum ut loco Moralium assignato: Valde scrupulosum cordi se objicit quod subjungit. Sciens quod, etc.

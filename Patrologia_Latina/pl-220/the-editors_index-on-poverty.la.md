@@ -1,25 +1,24 @@
 ---
-id: pl.220.4046
-sigla: pl.220.index-on-poverty
+id: pl.220.4046.la
+work: pl.220.4046
 title: "Index on poverty"
-work: "Index on poverty"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0730"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–730"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4046.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on poverty
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0730  
-
+**Columns**: 220–730  
 [220] {#pl.220.220}
 Index de paupertate
 CLXIII. INDEX DE PAUPERTATE.
@@ -35,14 +34,14 @@ Pauper spiritu nullus nisi humilis, Tertullianus, I, 1267.--Pauperes voluntarii,
 ### II.-- De praerogativis pauperum et excellentia paupertatis.
 
 
-[0727] {#pl.220.0727}
+[727] {#pl.220.727}
 II.-- De praerogativis pauperum et excellentia paupertatis.
 Pauperes Dominus semper justificat, et divites praedamnat, Tertullianus, I, 1260.--Paupertas prodest homini, exercet corpus, non opprimit, S. Ambrosius, XIV, 263 .--Bona si a pietate, et virtutum exercitatione suscipitur, ibid., 1132 .--Si beata paupertas cui patet coelum, terrenas istas divitias negligamus, corporalem redundantiam declinemus, ibid. --Est pauperies gloriosa et cur, id., XV, 1713 .--Pauperes divitibus quomodo praestantiores sunt, id., XIV, 263 .--Est in moribus paupertas bona, ibid., 1069 .--Esto pauper spiritu, et eris dives qualicunque censu, ibid., 328 .--Quanto dotalibus praestat compendiis, casta paupertas, id., XVI, 206 .--Pauperies in sacerdotibus gloriosa, ibid., 940 .--Christus non fastidit in regno suo pauperem, sed exaudit eum et liberat ex omnibus angustiis et molestiis, ibid., 1275 .--Lacrymae pauperum sunt lacrymae redemptrices, ibid., 1292 .--Munera pauperum Deum obligant, ibid., 1017 .--Pauperes vere esse thesauros Ecclesiae, ibid., 141 .--Pauperes pedes Domini, S. Augustinus, XXXIV, 1760--Pauperes passim in Scripturis benedicuntur, id., XXXIX, 2310 .--Solis pauperibus spiritu coelum promittitur, id., XL, 1084 .--Pauperis divitiae, id., XXXIX, 1936 .--Paupertatis evangelicae pretium, ibid., 1934 , 1935 .--Pauperes gemmae magni pretii, Historia Lausicana, LXXIII, 1097 ; LXXIV, 257 .--Paupertas est thesaurus monachi, Vitae Patrum, LXXIII, 891 .--Pauperes in die judicii mundum judicaturi, S. Gregorius Magnus, LXXV, 950 .--Pauper abjectus et despectus, margarita in sterquilinio, id., LXXVI, 1312 .--In via ad patriam paupertas est fida comes, ibid., 1024 .--Pauperes beati quinam, S. Paschasius Radbertus, CXX, 216 .--Pauperes et senes Ecclesiae sunt caeteris honoratiores, Isidorus Mercator, CXXX, 348 .--Paupertatis evangelicae fructus, S. Petrus Damianus, CXLV, 258 .--Paupertas jure prima virtus ponitur, S. Anselmus Cantuar., CLVIII, 595 .--Pauperes praefigurantur in pedibus Domini, unguento Mariae unctis, Rupertus abb., CLXX, 129 .--Pauperes beati, S. Bernardus Claraev., CLXXXIII, 456 .--Pauperibus et martyribus eadem repromissio facta, ibid., 462 .--Pauperes in futuro judicio securi, ibid., 216 .--Paupertas evangelica et coelestia possidet et terrena, ibid., 875 .--Paupertas quaedam beata, Philippus de Harveng, CCIII, 24 .--Paupertate emitur Dei regnum, ibid., 411 .--Paupertatis voluntariae merces, ibid., 720 .--Paupertatis laus, Petrus Cantor, CCV, 396 .--Paupertas voluntaria custodia virtutum, ibid., 65 .--Paupertas humilitatis nutrix, ibid., 181 .--Paupertatis commendatio, Alanus de Insulis, CCX, 184 .--Paupertatis commoda, ibid., 124 .
 
 ### III.-- De officiis pauperum, et eorum vitiis.
 
 
-[0728] {#pl.220.0728}
+[728] {#pl.220.728}
 III.-- De officiis pauperum, et eorum vitiis.
 Oratio alit pauperes, Tertullianus, I, 1196.--Qui ab Ecclesia aluntur frugalioribus cibis contenti sint, S. Cyprianus, IV, 363 .--Nemo de paupertate queri debet, citatur exemplum hirundinis quae abundat industria, S. Ambrosius XIV, 230 .--In paupertate et divitiis tentamenta sunt, ibid., 264 ; CCXV, 1309 .--Saepe frangit sanctos inopiae deformitas, quos mortis formido non fregerat, id., XV, 1405 --Pauperem egestas commendabiliorem non facit, si inter sordes et inopiam peccata non caveat, S. Hieronymus, XXII, 724 .--Pauperes quae vitia cavere oportet, S. Augustinus, XXXVIII, 521 .--Cavenda illis cupiditas divitiarum, ibid., 522 , 956 .--Pauper tranquillus, diviti cupido praeferendus, id., XLI, 114 .--Pauperes multi cupididate divites, id., XXVII, 1371.--Pauper cupiditate possessus, divite pejor, id., XXXVIII, 114 .--Nihil pauperi prodest si eget facultate, et ardet cupiditate, id., XXXVI, 609 .--Pauper qui cupit divitias et inflatur, inter divites reprobos deputatur, ibid., 545; XXXVII, 1727.--Verus pauper in pauperum turba vix invenitur, id., XXXVIII, 114 .--Pauper superbus non ferendus, id., XXXVII, 112, 218.--Pauperes tenentur frenare cupiditates, id., XXXVIII, 522 .--Pauperes multos, utpote viriis et malis moribus locupletes, inopia nihil juvat, id., XXXIX, 2311 .--Paupere superbo nihil est stolidius, id., XL, 1084 .--Pauperes ab eleemosyna facienda non exclusi, S. Leo Magnus, LIV, 160 , 190 , 277 .--Pauperes pro patientia coronandi, ibid., 177 .--Pauper cum anxietate appetit bona, quae dives cum metu habet, S. Gregorius Magnus, LXXV, 1114 .--Ad coenam vocantur pauperes et debiles, non vero pauperes et superbi, id., LXXVI, 1269 .--Deus pauperes novit, divites superbos nescit, ibid., 1305 .--Plerumque fit ut dives sit humilis, pauper vero superbus, id., LXXVII, 574 .--Pauperes quatenus eleemosynam facere possint, Ratherius Veron., CXXXVI, 187 ,--Contra pauperes desides, ibid., 188 .--Opera victum acquirant, ibid., 186 .--Paupertas grande est instrumentum quo creatura subjicitur Creatori, Rupertus abb., CLXVIII, 1384.--Paupertas vitiatur affectu rerum etiam minimarum, S. Bernardus Claraeval., CLXXXIII, 636 .--Paupertas vacat invidia propria et aliena, ibid., 671 .--Paupertatem simulant triplicis generis homines, Petrus Cantor, CCV, 152 .--Paupertas adulationem non invenit, ibid., 141.
 
@@ -51,7 +50,7 @@ IV.-- De officiis christianorum erga pauperes, et de hac quaestione, Cur Deus pa
 Lucrum est pietatis nomine facere sumptum, si pauperes adjuventur, Tertullianus I, 474.--Pauperes pascendi, S. Cyprianus, IV, 541 .--Pauperum cura commendatur, ibid., 230 , 232 , 240 , 327 , 329 .--Pauperibus stantibus in fide major cura et dilectio praebeatur, ibid., 329 .--Bonum est in Ecclesia pauperes non esurire, S. Hilarius, IX, 743 .--Nemo irrideat pauperem et cur, S. Ambrosius, XV, 1783 .--Qui irridet pauperem, exacerbat eum qui fecit illum, ibid., 1340 .--Qui pauperes prae caeteris juvandi, id., XVI, 123 seqq. --Vivendus ille pauper, qui te non videt, requirendus ille qui erubescit videri ibid., 124 .--Si alas pauperes, laves eorum vulnera illuviemque detergas, tersisti utique pedes Christi, ibid., 1117 .--Utinam hoc mihi semper crimen ascribant, quia aurum pauperibus erogatur, ibid., XVI, 1017 . Aerarii mei pauperes Christi sunt, hunc novi congregare thesaurum, ibid. --Noli pauperem comtemnere, ille te divitem fecit, ibid., XVI, 1213 .--Erga pauperem nemo simulatur, ibid., 182 .--Meliores amicitiae sunt inopum plerumque quam divitum, ibid. --Pauperibus largiri et sibi et suis utile est, S. Gaudentius, XX, 942.--Pauperibus dandum, non locupletibus, non superbis, S. Hieronymus, XXII, 643 .--Nonnulli pauperibus paululum tribuunt, ut amplius accipiant, idid., 535 .--Pauper ac dives onera sua vicissim partiri ac minuere quomodo valeant, S. Augustinus, XXXVIII, 899 .--Pauperes vestiuntur, id., XXXIV, 471 .--Pauperum cura, id., XXXVIII, 433 .--Pauperes pascit Ecclesia, id., XLIII, 94 .--Pauperum procurationem episcopus gerit, id., XXXIII, 809 .--Fides amico in ejus paupertate servanda, id., XXXVIII, 247 .--Pauperes non sunt contemnendi, id., XXXIX, 1842 .--Sed honorandi, id., XL, 1065 .--Pauperes inter ac divites commercium, id., XXXIX, 2335 .--Pauperum neglectus an venialis sit, S. Leo Magnus, LIV, 165 .--Pauperes adjuvandi, maxime modesti et verecundi, ibid., 162 .--In pauperibus Christum pascimus, ibid., 163 .--Sine misericordia in pauperes nulla virtus prodest, ibid., 165 .--Pauperibus eleemosynas distribuere ad quos spectat, S. Benedictus LXVI, 313; S. Gregorius Turon., LXXI, 909 .--Pauperes sunt patroni quos rogare debemus. S. Gregorius Magnus, LXXVI, 1310 .--Pauperes vitiosi corripiendi sunt, et cibandi, ibid. --Honor pauperibus debitus exemplo demonstratur, ibid. --Exhortatio ad colendos et sublevandos pauperes, ibid., 1372.--Pauperes qui monendi sint, id., LXXVII, 52.--Pauperes consolandi, ibid. Utrum pauperi peccatori danda eleemosyna, ibid., 85.--Pauperum res dispensandas habet episcopus, id., 1274.--Pauperes venientes ad ostium et petentes, quomodo dimittimus? Et si debet unusquisque porrigere panem, vel quodcunque aliud, etc., S. Benedictus Anian., CIII, 525 .--Pauperum cura commendatur, S. Agobardus Lugdunensis, CIV, 184 .--Pauperem de familia sua unusquisque pascat, Regino Prumiensis, CXXXII, 363 .--De sublevandis miseriis pauperum egregia dicta, Guibertus abb., CLVI, 776 .--Quomodo pauperi vel diviti sit dandum, Arnulfus Lexov., CCI, 199 .--Paupertas viduarum sublevanda, Petrus Cantor., CCV, 148.--De pauperibus requirendis, Innocentius III, papa, CCXVII, 1208.--De servitio pauperum, ibid., 1146 .
 
 
-[0729] {#pl.220.0729}
+[729] {#pl.220.729}
 Plerumque servos suos, quos potest pascere Deus, ideo facit indigentes ut inveniat operantes, S. Augustinus, XXXVIII, 1128 .--Pauperem et divitem cur fecit Deus, id., XXXVII, 1649, 1650; XXXIX, 1980 , 2230 , 2336 , 2341 ; XL, 1176 ; S. Leo Magnus, LIV, 176 ; S. Petrus Damian., CXLIV, 484 .
 
 ### V.-- De paupertate Christi, apostolorum et sanctorum.
@@ -63,7 +62,7 @@ Amor cujusdam feminae in pauperes, S. Hieronymus, XXII, 880 .--Accusat se public
 ### VI.-- Pars historica pauperum.
 
 
-[0730] {#pl.220.0730}
+[730] {#pl.220.730}
 VI.-- Pars historica pauperum.
 Quanta charitate pauperibus subveniebant Christiani, Tertull., I, 470.--Pauperibus collationes ab apostolis institutae, S. Hilarius, IX, 743 .--Pauperes templorum foribus astare debent, S. Gaudentius, XX, 938--Pauperes dimittendi mos per verba: Vade in pace, det tibi Deus, S. Augustinus, XXXIX, 2305 .--Pauperes Ecclesia olim alebat, S. Prudentius, LX, not. 306.--Ante fores Ecclesiae aderant, ibid., 41.--In coenaculis habitabant, ibid., 168.--Pauperum susceptio in monasteriis, S. Benedictus, LXVI, 765 .--In gratiam pauperum erecta xenodochia in monasteriis, ibid., 312.--Pauperibus datae monasteriorum decimae, ibid., 310.--Pars quinta redituum monasterii, ibid., 311.--Item tertia pars, ibid. --Pauperibus distribuendae vestes vetustae, ibid., 788 .--Tribus pauperibus pedes quotidie lavandi eisque eleemosyna tribuenda, ibid., 763 .--Pauperes divitum manus osculantur cum aliquid ab eis accipiunt, S. Bernardus Claraev., CLXXXIII, 797 .
 

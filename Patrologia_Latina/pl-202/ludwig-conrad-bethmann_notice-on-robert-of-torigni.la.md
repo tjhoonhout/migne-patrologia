@@ -1,17 +1,17 @@
 ---
-id: pl.202.3234
-sigla: pl.202.notice-on-robert-of-torigni
+id: pl.202.3234.la
+work: pl.202.3234
 title: "Notice on Robert of Torigni"
-work: "Notice on Robert of Torigni"
 creator: "Ludwig Conrad Bethmann"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3234.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Notice on Robert of Torigni
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Ludwig Conrad Bethmann  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Notitia
 NOTITIA(D. Ludovicus Conradus BETHMANN, Proleg. ad Sigebertum. Vide Patrologiae t. CLX initio)

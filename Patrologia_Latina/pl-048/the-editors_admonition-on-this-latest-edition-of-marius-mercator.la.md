@@ -1,17 +1,17 @@
 ---
-id: pl.048.3902
-sigla: pl.48.admonition-on-this-latest-edition-of-marius-mercator
+id: pl.048.3902.la
+work: pl.048.3902
 title: "Admonition on this latest edition of Marius Mercator"
-work: "Admonition on this latest edition of Marius Mercator"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3902.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Admonition on this latest edition of Marius Mercator
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: The Editors  
 **Series**: PL 48  
 **Columns**: 48  
-
 [48] {#pl.48.48}
 Admonitio
 IN HANC NOVISSIMAM EDITIONEM ADMONITIO.

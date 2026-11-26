@@ -1,17 +1,17 @@
 ---
-id: pl.148.3113
-sigla: pl.148.letter-on-behalf-of-gebhard-of-constance
+id: pl.148.3113.la
+work: pl.148.3113
 title: "Letter on behalf of Gebhard of Constance"
-work: "Letter on behalf of Gebhard of Constance"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3113.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Letter on behalf of Gebhard of Constance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Epistola pro Gebhardo Constantiensi
 BERNALDI PRO GEBHARDO EPISCOPO CONSTANTIENSI ECCLESIAE IN LOCUM OTTONIS EXAUCTORATI PRAEFECTO EPISTOLA APOLOGETICA. (Post annum 1088.)
@@ -62,5 +61,5 @@ VII. In eo autem, quod idem Otto in partem schismaticorum sponte discessit, seip
 VIII. Quapropter illos nostros oblocutores voto ut admoneas, quatenus (contra) praeceptum Domini ecclesiastico principi detrahere vereantur, ne in hoc non tam ei nocere, quam vitio suo satisfacere a sapientibus merito judicentur. Omnipotens Deus tuam fraternitatem hic et in aeternum custodiat orantem pro me, domine et Pater reverendissime.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 An littera initialis R. indicet Recchonem, ad quem sunt supra relatae Bernaldi epistolae, statuere nolim, quamvis id vero admodum simile videatur. Deperiit hoc breve responsum. Ita et Evagrius, Fleurius vero Hist. Eccl. l. XXVIII, § 35, subrogationem Proterii quatuor tantum episcopis, non toti concilio tribuit. Hermannus quidem a Gregorio VII ann. 1075 ob Simoniam depositus est, eique Rupertus substitutus, non tamen a papa, sed a rege Henrico obtrusus, pene omni clero et populo ingratus, ut ad illum annum scribit Bernoldus in Chronico auctiore. Acta hujus concilii Romani in Quadragesima celebrati fuse describit Bernoldus auctior in Chronico, uti et praecedentis die 23 Januarii ab Henrico rege et episcopis schismaticis Wormatiae habiti, ubi temerario ausu Gregorium a pontificatu deponere, eique obedientiam etiam scripto denegare attentarunt. Hos inter et Otto hic erat papae ob privationem episcopalis sui officii infensus. Hoc de excommunicatione accepisse videtur Lambertus, dum de hac ipsa Romana synodo agens Ottonem inter illos refert, qui jam pridem a papa sint excommunicati; majorem tamen Bernaldo scriptori domestico fidem tribuimus, qui inter praecedentem decretis suis denegatam inobedientiam, ob quam privatus priore anno fuerat, et conspirationem hoc anno, unde insuper anathemati subjectus est, optime distinguit. Hic aliqua desiderantur; ex citatis enim Gregorii tam ad Ottonem quam ad subjectos, eidem epistolis satis constat illum propterea officio suo fuisse motum, quod decreta synodi Romanae de incontinentibus presbyteris eorumque officiis haud recipiendis contempserit; minime vero quod ipse Otto talia prohibuerit: quae adeo hic supplenda sunt. Concordant haec cum illis quae idem Bernaldus auctior ad ann. 1076, supra p. 37 refert de episcopis in conventu Triburiensi per legatos apostolicos reconciliatis, ubi pariter Ottonem Constantiensem Ulmae reconciliatum scribit, pro quo Hansizius (t I, Germ. Sacr., p. 264) perperam legit ultimo. Revera enim Ulmensis principum conventus praecessit Triburiense concilium, ut ad illum annum habet Schafnaburgensis (Concil. Germ. t. III, p. 180) : ut adeo Ulmae Otto ceu vicinior facile adesse potuerit, et prior caeteris ibidem absolvi a sedis apostolica legatis. Vid. mox antea et supra l. c. dicta. Ex hac porro narratione colligitur, eum etiam post dictam reconciliationem ad priorem vomitum brevi rediisse; saltem interdictum episcopale officium postea usurpavit, uti de eo testatur Bernoldus auctior in Chronico, illumque Rudolfo Caesare post Pascha Constantiam veniente fugam iniisse scribit. Computandum est hoc triennium a reconciliatione Ottonis Ulmae in autumno ann. 1076 facta, qui dum postea rursus schismaticis adhaereret, nec a prohibito sibi officio abstineret, tandem ann. 1080 omnino depositus novoque anathemati illigatus est. Ex hinc liquet, alium tunc Constantiae episcopum fuisse electum, sed ob infirmitatem haud ordinatum. Is forte erat, de quo Chronici Augustensis scriptor schismaticus (Freheri Script. Germ., t. I, p. 503) ad ann. 1084 haec habet: Vivente adhuc Ottone Constantiense episcopo Berchtoldus ad episcopium coactus; inde prorsus mutus usque ad mortem efficitur; et Bucelinus in catalogo: Rupertus a Caesare intrusus ejusdem sacellanus; Berchtoldus Heinrici IV item sacellanus sede dejectus, et a plerisque cum antecessore Ruperto in syllabo episcoporum praetermissus. Berchtoldum canonicum in Buochau fuisse asserit; de sacellano merito dubitamus, nec enim Altmannus Passaviensis hominem Caesari obstrictum elegisset. Exstat illius sub nomine Urbani II epistola (LABB., t. X, p. 444) ad Guiehardum, i. e. Gebehardum Constant. episcopum, qua id apertissime confirmatur mox in ejus exordio: Quia te speciale post Deum manuum nostrarum opus esse perpendimus, etc. Ordinationem hanc eodem modo describit in Chronico Bernoldus, qui simul cum Gebehardo in festo S. Thomae ap. factus est presbyter ad finem anni 1084. Unde etiam ista ordinatio ab aliis ad annum 1085 rejicitur. Perperam vero in Gallia Christ. (t. V, p. 910) ascribitur Gebehardo episcopo, quod sibi ordinato contigisse scribit Bernoldus tam ibi quam in sequente mox tractatu, quod nimirum legatus eum inungendo sacerdotem, simul ex pontificis auctoritate facultatem suscipiendi poenitentes dederit. De ipsa hac electione fusius agit Chronicon Petershusanum, (Patrologiae tom. CXLIII) , a nobis editum l. II, n. 44, p. 342. In Quedlinburgensi scilicet ann. 1085, per eumdum legatum celebrato (Conc. Germ., t. III, p. 200) , ubi tam ordinatio Gebhardi fuit confirmata, quam novum anathema vibratum in Ottonem, qui, ut in eodem Chronico l. c. legitur, depulsus possessionem ejusdem ecclesiae, quae dicitur Colmbra adiit, ibique uno pene anno commoratus vitam finivit. Nimirum Bertholdo II, Zaringiae seu Alemanniae duce, cujus frater erat iste Gebhardus, ac Welfone duce Bavariae. Urbanus II ab anno 1088 usque 1099 praefuit; quo igitur intermedio tempore scripta fuit haec Bernaldi epistola.

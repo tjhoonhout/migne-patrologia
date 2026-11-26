@@ -1,17 +1,17 @@
 ---
-id: pg.046.3476
-sigla: pg.46.ten-syllogisms-against-the-manichaeans-decem-syllogismi-cont
+id: pg.046.3476.grc
+work: pg.046.3476
 title: "Ten Syllogisms Against the Manichaeans (Decem syllogismi contra Manichaeos)"
-work: "Ten Syllogisms Against the Manichaeans (Decem syllogismi contra Manichaeos)"
 creator: "Pseudo-Gregory of Nyssa"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 46"
+authority-type: father
+edition: "PG 46"
 columns: "541"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3476.xml)"
 status: current
-anchors: "sigla.reference — {#pg.46.colN}"
+anchors: "migne-column — {#pg.46.colN}"
 ---
 
 # Ten Syllogisms Against the Manichaeans (Decem syllogismi contra Manichaeos)
@@ -19,16 +19,15 @@ anchors: "sigla.reference — {#pg.46.colN}"
 **Author**: Pseudo-Gregory of Nyssa  
 **Series**: PG 46  
 **Columns**: 541  
-
 [541] {#pg.46.541}
 
 ### ΤΟΥ ΑΥΤΟΥ ΚΑΤΑ ΜΑΝΙΧΑΙΩΝ ΛΟΓΟΣ Δώδεκα συλλογισμῶν, ὅτι τὸ κακὸν, φθαρτὸν καὶ γεννητὸν καὶ ἀνύπαρκτον, καὶ ὁ τούτου δὲ πατὴρ διάβολος οὐκ ἀγέννητος.
-Εἴ τι ἂν κακὸν, κολαστέον· οὐδὲν δὲ κολαζόμενον  ἄφθαρτον. Οὐδὲν ἄρα κακὸν ἄφθαρτον.
+Εἴ τι ἂν κακὸν, κολαστέον· οὐδὲν δὲ κολαζόμενον ἄφθαρτον. Οὐδὲν ἄρα κακὸν ἄφθαρτον.
 Οὐδὲν φθαρτὸν ἀγέννητον· ἔστι δὲ τὸ κακὸν φθαρτόν. Τὸ ἄρα κακὸν οὐκ ἀγέννητον.
 Οὐδὲν κατ’ οὐσίαν κακόν· τῷ τὸ κακὸν ποιὸν εἶναι. Οὐδὲν δὲ ποιὸν οὐσία. Τὸ ἄρα κακὸν οὐκ οὐσία.
 Πάντα τὰ ἐναντία ἀλλήλων φθαρτά· τὰ δὲ ἀγέννητα ὄντα οὐ φθαρτά. Τὰ ἄρα ἐναντία οὐκ ἄφθαρτα.
 Οὐδὲν ἀγέννητον τρεπτόν· τρέπεται δὲ τὸ ἀγαθὸν κρατηθὲν ὑπὸ τοῦ κακοῦ. Τὸ ἄρα ἀγαθὸν οὐκ ἀγέννητον.
-Τὸ ἀγέννητον οὐκ ἔστιν ὀρεκτικὸν φθορᾶς τινος, οὐδέ γε φθαρτικόν· τὸ δέ γε κακὸν ὀρεκτικὸν φθορᾶς.  Τὸ ἄρα κακὸν οὐκ ἀγέννητον.
+Τὸ ἀγέννητον οὐκ ἔστιν ὀρεκτικὸν φθορᾶς τινος, οὐδέ γε φθαρτικόν· τὸ δέ γε κακὸν ὀρεκτικὸν φθορᾶς. Τὸ ἄρα κακὸν οὐκ ἀγέννητον.
 Αἱ θεῖαι Γραφαὶ ταῖς κολάσεσι παραδίδοσθαι οὐ τοὺς ἄλλους μόνους κακοὺς, ἀλλὰ καὶ αὐτὸν τὸν διάβολον λέγουσι· πᾶν δὲ τὸ κολάσει παραδιδόμενον τρεπτόν· οὐδὲν δὲ τρεπτὸν ἀγέννητον. Οὐδὲν ἄρα τῶν κακῶν ἀγέννητον.
 Τῶν δι’ ὅλου ἐναντιουμένων, οὐδὲν κοινόν. Ὥστε πᾶσα ἀνάγκη τὸ [ἀγαθὸν] ὑπάρχει, μὴ ὂν ἄρα τὸ κακόν.
 Πᾶς ὁ εὐλόγως ὀρεγόμενός τινος ἐπιτετευγμένην ἔχει τὴν ὄρεξιν, ᾗ εὐλόγως ὀρέγεται· τῶν φθαρτῶν ἄρα ἐστὶν ἡ κακία· τῶν φθαρτῶν οὖσα ἀφανισθήσεται. Ἀφανιζομένη δὲ, οὐκ ἔστιν ἀγέννητος.

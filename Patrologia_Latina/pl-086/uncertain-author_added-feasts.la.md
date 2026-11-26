@@ -1,17 +1,17 @@
 ---
-id: pl.086.1168
-sigla: pl.86.added-feasts
+id: pl.086.1168.la
+work: pl.086.1168
 title: "Added Feasts"
-work: "Added Feasts"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 86"
+authority-type: father
+edition: "PL 86"
 columns: "86–1352D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1168.xml)"
 status: current
-anchors: "sigla.reference — {#pl.86.colN}"
+anchors: "migne-column — {#pl.86.colN}"
 ---
 
 # Added Feasts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.86.colN}"
 **Author**: Uncertain author  
 **Series**: PL 86  
 **Columns**: 86–1352D  
-
 [86] {#pl.86.86}
 Festa addita
 APPENDIX. FESTA BREVIARIO GOTHICO-HISPANO ADDITA IN EDITIONE CARDINALIS XIMENII, ANNO MDII; NUNC VERO HIC APPOSITA, Ne hujusmodi rei memoria pereat.

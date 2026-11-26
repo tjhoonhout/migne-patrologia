@@ -1,17 +1,17 @@
 ---
-id: pl.119.2618
-sigla: pl.119.response-of-the-bishops-of-germany-against-the-greeks
+id: pl.119.2618.la
+work: pl.119.2618
 title: "Response of the Bishops of Germany against the Greeks"
-work: "Response of the Bishops of Germany against the Greeks"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 119"
+authority-type: father
+edition: "PL 119"
 columns: "119–1212C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2618.xml)"
 status: current
-anchors: "sigla.reference — {#pl.119.colN}"
+anchors: "migne-column — {#pl.119.colN}"
 ---
 
 # Response of the Bishops of Germany against the Greeks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.119.colN}"
 **Author**: Various authors  
 **Series**: PL 119  
 **Columns**: 119–1212C  
-
 [119] {#pl.119.119}
 Responsio episcoporum Germaniae contra Graecos
 RESPONSIO EPISCOPORUM GERMANIAE WORMATIAE COADUNATORUM DE FIDE SANCTAE TRINITATIS CONTRA GRAECORUM HAERESIM.(Ex codice ms. Vindob., Hist. eccles.; apud Neutgard., Const. Episc.)

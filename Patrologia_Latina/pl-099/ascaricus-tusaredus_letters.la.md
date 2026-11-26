@@ -1,17 +1,17 @@
 ---
-id: pl.099.579
-sigla: pl.99.letters
+id: pl.099.579.la
+work: pl.099.579
 title: "Letters"
-work: "Letters"
 creator: "Ascaricus; Tusaredus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/579.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Ascaricus; Tusaredus  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Epistolae
 EPISTOLAE ASCARICI ET TUSAREDI.
@@ -102,5 +101,5 @@ Specialiter tamen storia nulla docet Maria gladii animum versione peremtum, quia
 His omissis salutationis copiam dulciter mitto, et ut me scriptis saepe ac saepe reficiatis, utique a meis moeroribus sublevetis vel substoletis suggero.
 
 
-[99] {#pl.99.99}
+[99] {#pl.99.99.2}
 Legendum videtur: spargere errores Id est haereses seu errores. Nota margini ascripta addit: sed esse superiora inferni loca, alia esse inferiora credendum est. In margine manu posterioris aetatis additum est: sine dubio ingressu sanctam civitatem de qua.

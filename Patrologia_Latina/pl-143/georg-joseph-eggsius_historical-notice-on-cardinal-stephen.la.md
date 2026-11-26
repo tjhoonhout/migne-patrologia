@@ -1,17 +1,17 @@
 ---
-id: pl.143.4487
-sigla: pl.143.historical-notice-on-cardinal-stephen
+id: pl.143.4487.la
+work: pl.143.4487
 title: "Historical notice on Cardinal Stephen"
-work: "Historical notice on Cardinal Stephen"
 creator: "Georg Joseph Eggsius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1409"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4487.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on Cardinal Stephen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Georg Joseph Eggsius  
 **Series**: PL 143  
 **Columns**: 143–1409  
-
 [143] {#pl.143.143}
 Notitia historica
 NOTITIA HISTORICA.(Apud J. G. EGGS, Purpura docta, seu Res gestae S. R. E. cardinalium, desumpta ex Ciacon. o, Andrea Victorello, Augustino Oldoino, etc., l, 15.)

@@ -1,32 +1,31 @@
 ---
-id: pl.133.8048
-sigla: pl.133.constitution
+id: pl.133.8048.la
+work: pl.133.8048
 title: "Constitution"
-work: "Constitution"
 creator: "Rorgo of Laon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
-columns: "133–0954A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 133"
+columns: "133–954A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8048.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Constitution
 
 **Author**: Rorgo of Laon  
 **Series**: PL 133  
-**Columns**: 133–0954A  
-
+**Columns**: 133–954A  
 [133] {#pl.133.133}
 Constitutio
 RORICONIS CONSTITUTIO De restituendis in monasterio S. Vincentii monachis. ( Actes de la province ecclésiastique de Reims, tom. I, pag. 626.)
 Auxiliante supernae propitiationis clementia, RORICO, etsi indignus sanctae Laudunensis Ecclesiae praesulatum adeptus, considerans ultimae evocationis sortem, ut caeteris, mihi quoque imminere, peccatorum quoque meorum quam magno pressus gravamine, coepi apud me tacita deliberatione tractare quiddam huic sedi, cui auctore Deo praesideo, profuturum, meis vero opinor consulendis criminibus pernecessarium. Siquidem in latere montis, cui praeeminet civitas, in prospectu scilicet ejus, est ecclesia sita sancti Vincentii egregii martyris cultu et honore venerabilis, super qua fama ferebatur antiquis temporibus insignem fuisse monasticae conversationis, quae quidem moderno tempore destitutionis succumbebat penuriae, donec praedecessor meus Adelelmus undecunque sumptibus duodecim canonicorum in ea serviturum conventum constiutit ordine vivendi religiosum. Quo ita defuncto, crebrescentibus diversorum cladium malis pene ad pristinum prolapsa est desolationis detrimentum. Quod ego non aequanimiter ferens, maxime quia non tam sedis hujus episcoporum, sed etiam nobilium, necnon laicorum habebatur sepultura, accito generali conventu, ipsius consilio deliberatus, in antiquum, ut fama erat, conversationis monasticae statum reformare, et prout dictabat temporis opportunitas quantulumcunque numerum monachorum aggregare. Evocatis igitur a monasterio sancti Benedicti supra Ligerim sito duodecim monachis, eis venerabilem Melchanum praefeci abbatem, eumque cum caeteris monachis in eodem coenobio ad Deo serviendum constitui, quibus inter caetera beneficia a me collata secundae sedis episcopatus dignitatem, ab antecessoribus nostris antiquis eidem Ecclesiae concessa approbans, confirmavi: sepulturam quoque episcoporum, canonicorum, casatorum, custodum, matris Ecclesiae capellanorum ac servientium et familiarium eorum, concessi etiam procinctum et districtum vallis et montis, etc.; ut autem haec auctoritas firmiori valeat vigore, tam proprio sigillo, quam clericorum nostrorum, et nobilium laicorum testimonio subter roborare censuimus.
 
 
-[0954A] {#pl.133.0954a}
+[954A] {#pl.133.954a}
 Signum Roriconis indigni Laudunensis praesulis.
 Statuimus ergo eam mittere venerandae synodo, quae habita est apud Montem Sanctae Mariae, in pago Tardanensi, mense Maio, ubi recitatum est hoc residente domino Adalberone archiepiscopo cum coepiscopis, atque communi assensu ab eis roboratum.
 Adalbero sanctae Ecclesiae Remensis archiepiscopus subscripsi, et corroboravi.

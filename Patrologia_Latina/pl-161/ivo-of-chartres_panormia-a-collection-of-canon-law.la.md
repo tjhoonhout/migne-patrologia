@@ -1,17 +1,17 @@
 ---
-id: pl.161.6054
-sigla: pl.161.panormia-a-collection-of-canon-law
+id: pl.161.6054.la
+work: pl.161.6054
 title: "Panormia, a Collection of Canon Law"
-work: "Panormia, a Collection of Canon Law"
 creator: "Ivo of Chartres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 161"
+authority-type: father
+edition: "PL 161"
 columns: "161"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6054.xml)"
 status: current
-anchors: "sigla.reference — {#pl.161.colN}"
+anchors: "migne-column — {#pl.161.colN}"
 ---
 
 # Panormia, a Collection of Canon Law
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.161.colN}"
 **Author**: Ivo of Chartres  
 **Series**: PL 161  
 **Columns**: 161  
-
 [161] {#pl.161.161}
 Panormia
 PANORMIA.
@@ -1244,7 +1243,7 @@ DE PRESBYTERIS ET EORUM ECCLESIIS.
 ### CAP. XXVIII. Quod altaria revelationum per somnia hominum adinventa, reprobantur. Vel sic: Evertantur altaria quae sine sanctorum reliquiis eriguntur. Concr. Afric. c. 14.
 
 
-[1087] {#pl.161.1087}
+[1087] {#pl.161.1087.2}
 CAP. XXVIII. Quod altaria revelationum per somnia hominum adinventa, reprobantur. Vel sic: Evertantur altaria quae sine sanctorum reliquiis eriguntur. Concr. Afric. c. 14.
 (De Consecr. dist. 1, c. Placuit ut.) Item, placuit ut altaria quae passim per agros et per villas, tanquam memoriae martyrum constituuntur, in quibus nullum corpus, aut reliquiae martyris conditae probantur ab episcopis qui eisdem locis praesunt, si fieri potest, evertantur. Si autem hoc per tumultus populares non sinitur, plebes tamen admoneantur, ne illa frequentent, ut qui recte sapiunt, nulla ibi superstitione devicti teneantur, et omnino ibi nulla memoria martyrum probabiliter accipiatur, nisi aut ubi corpus, aut reliquiae certae, aut origo alicujus habitationis, vel possessionis, vel passionis, fidelissima origine traditur. Namque per somnia, et per inanes quasi revelationes quorumlibet hominum, ubicunque statuuntur altaria omnimodo reprobantur.
 
@@ -1577,7 +1576,7 @@ DE LIBERORUM TUTELA.
 ### CAP. LXXXII. In libertate ecclesia tuetur liberos. Conc. Agath., c. 29.
 
 
-[1099] {#pl.161.1099}
+[1099] {#pl.161.1099.2}
 CAP. LXXXII. In libertate ecclesia tuetur liberos. Conc. Agath., c. 29.
 (Dist. 87, c. Liberos.) Liberos legitime a dominis suis factos, ecclesia, si necesse fuerit, tueatur. Quod si quis ante audientiam, aut pervadere eos aut exspoliare voluerit, vel praesumpserit, ab ecclesia tueatur.
 
@@ -2105,7 +2104,7 @@ CAP. CLXX. Diebus Dominicis mercari, litigari, judicari vel jurari non debet, se
 ### CAP. CLXXI. De eodem Ex conc. eodem, c. 8.
 
 
-[1122B] {#pl.161.1122b}
+[1122B] {#pl.161.1122b.2}
 CAP. CLXXI. De eodem Ex conc. eodem, c. 8.
 (De Consecr. dist. 3, init.) Ut mercatus die Dominico in nullo loco habeatur.
 
@@ -2126,7 +2125,7 @@ DE JEJUNIO.
 ### CAP. CLXXIV. Septem hebdomadibus a carne et deliciis ante Pascha clerici abstineant. Telesphorus in decretali sua.
 
 
-[1121] {#pl.161.1121}
+[1121] {#pl.161.1121.2}
 CAP. CLXXIV. Septem hebdomadibus a carne et deliciis ante Pascha clerici abstineant. Telesphorus in decretali sua.
 (Dist. 4, c. Statuimus 10 .) Cognoscite a nobis et cunctis episcopis, in hac sancta et apostolica sede congregatis, statutum esse ut, septem hebdomadas plenas ante sanctum Pascha, omnes clerici in sorte Domini vocati a carne jejunent, quia sicut discreta debet esse vita clericorum a laicorum conversatione, ita et in jejunio debet fieri discretio. Has ergo septimas hebdomadas omnes clerici a carne et a deliciis jejunent, et hymnis et vigiliis, et orationibus Domino inhaerere die noctuque studeant.
 
@@ -2249,7 +2248,7 @@ CAP. CXCIII. Eleemosynis pecuniae praefertur eleemosyna cordis. Aug. hom. 6, l. 
 ### CAP. CXCIV. Non potest fieri eleemosyna ex pecunia Simoniace acquisita. Greg., ep. 110. l. VII.
 
 
-[1126C] {#pl.161.1126c}
+[1126C] {#pl.161.1126c.2}
 CAP. CXCIV. Non potest fieri eleemosyna ex pecunia Simoniace acquisita. Greg., ep. 110. l. VII.
 (1, q. 1, c. Non est.) Neque eleemosyna putanda est si pauperibus dispensetur quod ex illicitis rebus accipitur, quia qui hac intentione male accipit, ut quasi bene dispenset, gravatur potius quam juvetur.
 
@@ -2479,7 +2478,7 @@ CAP. XXX. Quando diaconus sit ordinandus. Conc. Carthag. III, c. 4.
 ### CAP. XXXI. Minoribus XXV annis levitica non praestetur benedictio. Conc. Tolet. v, c. 19.
 
 
-[1136C] {#pl.161.1136c}
+[1136C] {#pl.161.1136c.2}
 CAP. XXXI. Minoribus XXV annis levitica non praestetur benedictio. Conc. Tolet. v, c. 19.
 (Dist. 77, c. In veteri.) In veteri lege ab anno XXV levitae in tabernaculo servire praecipiuntur (Num. VIII) ; cujus auctoritatem in canonibus sancti Patres secuti sunt. Nos et divinae legis non praecepti immemores, infantes et pueros levitas facimus ante legitimam aetatem atque experientiam vitae. Ideoque ne ulterius fiat a nobis et divinae legis et canonum admonetur sententiis, sed XXV annorum diaconi ordinentur, ita ut, secundum apostolorum praeceptum, probentur primum, et sic ministrent, nullum crimen habentes (I Tim. III) .
 
@@ -2722,7 +2721,7 @@ DE MUTATIONE EPISCOPORUM VEL SACERDOTUM.
 CAP. LXVIII. Ex Decretis Calixti papae.
 
 
-[1145A] {#pl.161.1145a}
+[1145A] {#pl.161.1145a.2}
 (7, q. 1, c. Scias frater.) Calixtus urbis Romae episcopus, omnibus episcopis. Si episcopus causa utilitatis fuerit mutandus, non per se hoc habet, sed fratribus invitantibus, et auctoritate hujus sanctae sedis faciat, non ambitus causa, sed utilitatis vel necessitatis.
 
 ### CAP. LXIX, Necessitatis vel utilitatis causa, episcoporum mutationes fieri possunt. Antherus papa episcop. Boetic. et Tolet.
@@ -3311,7 +3310,7 @@ DE SERVIS NON ORDINANDIS.
 ### CAP. CLXIII. Capitulorum l. I, c. 82.
 
 
-[1167] {#pl.161.1167}
+[1167] {#pl.161.1167.2}
 CAP. CLXIII. Capitulorum l. I, c. 82.
 
 
@@ -3808,7 +3807,7 @@ QUALITER PROVINCIAE SUNT CONSTITUENDAE.
 CAP. XXIII. Quae obedientia sit exhibenda primatibus et patriarchis.
 
 
-[1187A] {#pl.161.1187a}
+[1187A] {#pl.161.1187a.2}
 (Dist. 19, c. Provinciae.) Provinciae autem multo ante adventum Christi tempore divisae sunt ex maxima parte, et postea ab apostolis, et beato Clemente praedecessore nostro, ipsa divisio est renovata, et in capite provinciarum ubi dudum primates leges erant saeculi ac prima judiciaria potestas, ad quos qui per reliquas civitates commorabantur, quando eis necesse erat, qui ad aulam imperatorum vel regum confugere non poterant, vel quibus permissum non erat, confugiebant, pro oppressionibus vel injustitiis suis ipsoque appellabant, quoties opus erat, sicut in lege eorum praeceptum erat, ipsis quoque in civitatibus vel in locis suis patriarchas vel primates, qui unam formam tenent, licet diversa sint nomina, leges divinae et ecclesiasticae poni et esse jusserunt, ad quos episcopi, si necesse fuerit, confugerent, eosque appellarent, et ipsae nomine primatum fruerentur, et non alii. Reliquae vero civitates metropolitanae, quae minores judices habebant, licet majores comitibus essent, haberent metropolitanos suos, qui praedictis juste obedirent primatibus, sicut et in legibus saeculi ordinatum erat, qui non primatum, sed aut metropolitanorum, aut archiepiscoporum nomine fruentur, et licet singulae metropoles civitates, suas provincias habeant et suos metropolitanos habere debeant episcopos, sicut prius metropolitanos habebant judices saeculares. Primates tamen, ut praefixum est, et tunc et nunc habere jussae sunt, ad quos post sedem apostolicam summa negotia conveniunt, et ibidem quibus necesse fuerit releventur, et juste restituantur, et hi qui injuste opprimunt juste reformentur atque fulciantur, episcoporumque causae et summorum judicio negotiorum, salva sedis apostolicae auctoritate, justissime terminentur.
 
 ### CAP. XXIV. Quot civitates unaquaeque provincia habet. Pelagius in Decret. c. 1.
@@ -3827,7 +3826,7 @@ DE DIGNITATE ET POTESTATE PRIMATUM ET ARCHIEPISCOPORUM.
 ### CAP. XXV. Non vocentur primates, nisi qui primas sedes tenent. Anicetus papa episcopis Gall.
 
 
-[1187] {#pl.161.1187}
+[1187] {#pl.161.1187.2}
 CAP. XXV. Non vocentur primates, nisi qui primas sedes tenent. Anicetus papa episcopis Gall.
 (Dist. 99, c. Nulli.) Nulli archiepiscopi, primates vocentur, nisi illi qui primas tenent civitates quarum episcopos apostoli et successores apostolorum regulariter patriarchas et primates esse constituerunt, nisi aliqua gens deinceps ad fidem convertatur, cui necesse sit propter multitudinem episcoporum primatem constitui. Reliqui vero qui alias metropolitanas sedes adepti sunt, non primates, sed metropolitani nominentur.
 
@@ -3951,7 +3950,7 @@ CAP. XLIII. Nullus spoliatus sit accusandus nisi primo fuerit restitutus. Zephyr
 ### CAP. XLIV. Ante restitutionem aliquis ad causam revocari non debet. Felix I ad episc. Gall., ep. 2.
 
 
-[1192C] {#pl.161.1192c}
+[1192C] {#pl.161.1192c.2}
 CAP. XLIV. Ante restitutionem aliquis ad causam revocari non debet. Felix I ad episc. Gall., ep. 2.
 (3, q. 2, c. Si episcopus.) Si suis fuerit episcopus aut Ecclesiae rebus sibi commissae exspoliatus, aut (quod absit!) quod alienum ab omnibus esse debet fidelibus, a sede propria ejectus, in detentione aliqua a suis civibus fuerit sequestratus, tunc canonice ante in pristino statu restituatur, cum omni privilegio sui honoris, et sua omnia quae insidiis inimicorum suorum ei ablata fuerint, legibus redintegrentur, nec convocari aut judicari poterit, nisi ipse pro sua necessitate, minime tamen judicandus advenire sponte elegerit. Nullatenus ergo a quoquam cogatur antequam integerrime omnia quae per suggestiones inimicorum suorum amiserat, potestati ejus ab honorabili concilio legali ordine redintegrentur.
 
@@ -4325,12 +4324,12 @@ DE SUBTERFUGIENTIBUS JUDICIUM.
 ### CAP. CV. Judicium non subterfugiendum. Bonifacius papa ad episcopos Gall.
 
 
-[1203] {#pl.161.1203}
+[1203] {#pl.161.1203.2}
 CAP. CV. Judicium non subterfugiendum. Bonifacius papa ad episcopos Gall.
 BONIFACIUS episcopus PATROCLO, REMIGIO, MAXIMO, HILARIO, SEVERO, VALERIO, JULIANO, CASTORIO, LEONTIO, JOANNI, MONTANO, MARINO et caeteris episcopis per Galliam et per VII provincias constitutis Valentinae. Nos clerici civitatis adierunt proponentes libellum et crimina quae Maximinum, teste tota provincia, asserunt commisisse, delegata toties cognitione illum constituta, et subterfugisse judicia, nec confisum conscientia festinasse, ut si esset innocens examinatis omnibus purgaretur, quae toties decreta ex nostrarum quoque chartarum instructione cognovimus. Qui contrario probavit de se illa quae dicta sunt, quia ad ea confutanda cum essent innumera a decessoribus meis provincialibus delegata est cognitio. Conventus etiam dicitur vitasse et adesse minime voluisse; et nullus dubitat, quod ita judicium nocens subterfugit, quemadmodum ut absolvatur qui est innocens, quaerit. Sed astuta cavillatio eorum qui versutiis credunt agendum esse consiliis, nunquam innocentiae nomen accepit. Confitetur enim de omnibus quisquis subterfugere judicium dilationibus putatur. Veniet tamen aliquando ille qui talis perhibetur in medium judicium, nec prodest illi toties subterfugisse, quem sui actus et commissa, quocunque fugerit ea quae objiciuntur illi, si vera sunt, crimina persequuntur. Debueram quidem jam dignam pro ejus accusatis in nostro judicio actibus, qui cognitionem et decretum judicium saepe credidit, declinando illudendum, dare sententiam aliquis praeco, qui forsitan judicaret, et sibi qui absens est, licet sit quaesitus a nobis, reservandum esse nihil dicere maluimus intercapedine temporis data differri, cum hoc etiam ejus accusatores assererent. De cujus intentionibus et moribus fit decretum Maximinum tanto magis damnanda committere, quanto tardius se constituto judicio praesentaret. Quem Manichaeorum involutum caligine arguunt, turpique secta facta olim eum ita non posse abluere, animam in sordida probatione objectaque ei gesta synodalia proferentes, et commissis involutum undique flagitiis, nullum eum sanitatis habuisse respectum quem furore et insana temeritate ad saecularium quoque judicium tribunalia subsidium quaestioni, quod in vili persona turpissimum est, objicerent, pervenisse eum ad homicidii damna asserunt gestis prolatis in medium. Et hunc talem post tanta taliaque commissa episcopatus adhuc nomen in suis latibulis vindicare, improprie civitatis infamia nimiis doloribus conqueruntur, et sanctum nomen vindicando sibi velle polluere.
 
 
-[1204D] {#pl.161.1204d}
+[1204D] {#pl.161.1204d.2}
 Ideoque, fratres charissimi, quia audiendus hic praesentare se noluit, ne convictus forsitan ab accusantibus se cleris defendere possit, digna tandem aliquando praesentatum episcopali judicio pronuntiationis congrue feriri sententia judicamus, quanquam illi cum haec docta fuerint sciamus hujus nominis jacturam esse, qui pudorem nunquam habuisse sacerdotii perhibetur, et locum suum nec modico quidem tempore perdidisse dilationem dedimus et decrevimus et vestrum debere intra provinciam judicium, et congregare synodum ante diem Kalendarum Novembris, ut, si adesse voluerit, praesens, si confidit, ad objecta respondeat. Si adesse neglexerit, dilationem sententiae de absentia non lucretur. Nam manifestum est confiteri eum de crimine, qui indulto et toties delegato judicio purgandi se occasione non utitur. Nihil enim interest utrum in praesenti examine omnia quae dicta sunt comprobentur, cum ipsa quoque professione procurata toties constet absentia. Nos autem per omnes provincias litteras dirigemus, ne excusationem sibi ignorationis obtendat, ut ad provinciam venire cogatur et illic constituto judicio se praesentare. Quidquid autem vestra charitas de hac re dixerit decernendum, cum ad nos relatum fuerit nostra ut conderet, necesse est ut auctoritate confirmetur.
 
 ### CAP. CVI. Non est a communione suspendendus, qui die statuto ad causam venire non potuit. Conc. Carthag. III, c. 7
@@ -5356,7 +5355,7 @@ CAP. I. Matrimonii definitio. Constitutiones, l. II, c. 8.
 ### CAP. II. In diebus Quadragesimae nuptias celebrare non licet. Conc. Hilerd., c. 3.
 
 
-[1244D] {#pl.161.1244d}
+[1244D] {#pl.161.1244d.2}
 CAP. II. In diebus Quadragesimae nuptias celebrare non licet. Conc. Hilerd., c. 3.
 (33, q. 4, c. Non oportet.) Quod non oporteat a Septuagesima usque ad octavas Paschae et tribus hebdomadibus ante festivitatem sancti Joannis, et ab adventu Domini usque post Epiphaniam nuptias celebrare. Quod si factum fuerit, separentur.
 
@@ -5785,13 +5784,13 @@ DE CONJUGIO ILLORUM QUORUM UNUS SINE ALTERO CONTINENTIAM VOVERIT.
 CAP. LXXV. Conjugale vinculum non solvitur, propter perpetuam continentiam. consensu utriusque conjugis servandam.
 
 
-[1257D] {#pl.161.1257d}
+[1257D] {#pl.161.1257d.2}
 (32, q. 7, c. Usque adeo.) Quibus vero placuerit ex consensu ab usu carnali concupiscentiae in perpetuum continere, absit ut vinculum inter illos conjugale rumpatur! imo firmius erit quo magis ea pacta quae secum inierunt, quae charius concordiusque servanda sunt, non voluptariis corporum nexibus sed voluntariis affectibus animorum.
 
 ### CAP. LXXVI. Sine conscientia episcopi viro et uxori causa religionis divertere non licet. Eugen. pap. ex Synod., c. 36, sub Ludov. Loth.
 
 
-[1258D] {#pl.161.1258d}
+[1258D] {#pl.161.1258d.2}
 CAP. LXXVI. Sine conscientia episcopi viro et uxori causa religionis divertere non licet. Eugen. pap. ex Synod., c. 36, sub Ludov. Loth.
 (27, q. 2, c. Si vir.) Si vir et uxor divertere inter se pro sola religiosa vita consenserint, nullatenus sine conscientia episcopi fiat; ut ab eo loco singulariter proviso constitnuantur. Nam uxore volente aut altero eorum, etiam pro tali re matrimonium non solvitur.
 
@@ -6056,7 +6055,7 @@ DE IMPOTENTIA COEUNDI
 ### CAP. CXII. Licet ducere aliam viro, cui sua ob infirmitatem corporis debitum reddere non valet. Gregor. Junior Bonifacio episcopo.
 
 
-[1273] {#pl.161.1273}
+[1273] {#pl.161.1273.2}
 CAP. CXII. Licet ducere aliam viro, cui sua ob infirmitatem corporis debitum reddere non valet. Gregor. Junior Bonifacio episcopo.
 (32, q. 7, c. Quod proposuisti.) Quod proposuisti, si mulier infirmitate correpta non valuerit viro debitum reddere, quod ejus faciat conjugalis? Bonum esset si sic permaneret, ut abstinentiae vacaret; sed quia hoc magnorum est, ille qui se non poterit continere nubat magis; non tamen ei subsidii opem subtrahat quam infirmitas praepedit, tamen non detestabilis culpa excludit.
 
@@ -6282,7 +6281,7 @@ CAP. XIV. Non licet alicui uxorem suam adulteram occidere. Nicolaus Alvino archi
 ### CAP. XV. Conjugia penitus interdicantur his qui suas conjuges occidunt. Nicolaus Rodulpho Bitur. archiepise.
 
 
-[1282D] {#pl.161.1282d}
+[1282D] {#pl.161.1282d.2}
 CAP. XV. Conjugia penitus interdicantur his qui suas conjuges occidunt. Nicolaus Rodulpho Bitur. archiepise.
 (33, q. 2, c. Interfectores.) Interfectores suarum conjugum sine judicio, eum non addis adulterarum vel aliquid hujusmodi, quid aliud habendi sunt nisi homicidae, ac per hoc ad poenitentiam redigendi, quibus conjugium penitus denegatur, exceptis adolescentibus de quibus est beati Leonis papae 25 regula Decretalium, imo indulgentia servanda.
 
@@ -6403,7 +6402,7 @@ CAP. XXXI. Qui fornicatur, fornicationis causa uxorem suam dimittere non potest.
 ### CAP. XXXII. Sine culpa relinquetur uxor, quae cum viro fideli habitare voluerit. August. De oper. et fid., c. 16.
 
 
-[1288A] {#pl.161.1288a}
+[1288A] {#pl.161.1288a.2}
 CAP. XXXII. Sine culpa relinquetur uxor, quae cum viro fideli habitare voluerit. August. De oper. et fid., c. 16.
 (28, q. 1, c. Uxor legitima.) Uxor legitima societate conjuncta sine ulla culpa relinquitur, si cum viro Christiano permanere voluerit. Non attenditur eo modo eam rectissime dimitti. Si viro suo dicat: Non ero uxor tua nisi mihi vel de latrocinio divitias conferas aut si solita lenocinia quibus nostram domum transigebas, etiam Christianus exerceas, aut si quid aliud aut facinorosum vel flagitiosum in viro noverat, quo delectata vel libidinem explebat, vel facilem victum habebat, vel etiam incedebat ornatior. Tunc enim ille cui haec uxor dixit, si veraciter egit poenitentiam ab operibus mortuis quando accessit ad baptismum, habetque in fundamento fidem quae per dilectionem operatur, procul dubio plus tenebitur amore divinae gratiae quam carnis luxuriae, et membrum quod eum scandalizat fortiter amputabit.
 
@@ -6458,7 +6457,7 @@ DE SACRAMENTO ET JURAMENTO RECONCILIATIONIS.
 ### CAP. XXXIX. Purgatio imputati adulterii.
 
 
-[1289] {#pl.161.1289}
+[1289] {#pl.161.1289.2}
 CAP. XXXIX. Purgatio imputati adulterii.
 
 
@@ -6476,7 +6475,7 @@ Ab isto die in antea cum ista femina cum qua adulterium vel fornicationem fecist
 CAP. XLI. Reconciliatio conjugatorum, et juramentum reconciliationis.
 
 
-[1290C] {#pl.161.1290c}
+[1290C] {#pl.161.1290c.2}
 (35. q. 6, c. Ab isto secundo.) Ab isto die in antea istam tuam conjugem N. quam injuste dimiseras, ita tenebis sicut maritus suam debet habere conjugem, et in dilectione et debita disciplina, nec illam per ullum malum ingenium a te separabis, nec ea vivente aliam accipias. Sic te Deus adjuvet!
 
 ### CAP. XLII. Juramentum reconciliationis adulterae.
@@ -6552,7 +6551,7 @@ QUARE INTER CONSANGUINEOS NON FIT CONJUGIUM.
 ### CAP. LII. Quare constitutum sit ne consanguineas ducamus uxores. August. De civit. Dei, l. XV, cap. 15.
 
 
-[1291] {#pl.161.1291}
+[1291] {#pl.161.1291.2}
 CAP. LII. Quare constitutum sit ne consanguineas ducamus uxores. August. De civit. Dei, l. XV, cap. 15.
 (35, q. 1, c. Cum igitur.) Cum ergo genus humanum post primam copulam viri facti ex pulvere et conjugis ejus ex viri latere, marium feminarumque conjunctione opus haberet, ut gignendo multiplicarent, nec essent ulli homines nisi qui ex illis duobus essent nati viri conjuges sorores suas acceperunt. Quod profecto quanto est antiquius compellente necessitate, tanto postea factum est damnabilius religione prohibente; habita est enim ratio rectissima charitatis, ut homines, quibus esset atque honesta concordia diversarum necessitudinum vinculis necterentur. Nec unus in uno haberet necessitudines, sed singulae spargerentur in singulos, sic ad socialem vitam diligentius plurimae plurimos obtinerent. Pater quippe et socer duarum sunt necessitudinum nomina, ut ergo alium quisque habeat patrem, alium socerum, numerosius se porrigat charitas, utrumque autem unus Adam esse cogebatur, et filiis et filiabus suis, quando fratres sororesque conjugio jungebantur. Sic et Eva uxor ejus utrique sexui filiorum fuit socrus et mater. Quae si duae feminae fuissent, mater altera, et socrus altera, copiosius se socialis dilectio colligeret. Sed hoc unde fieret non erat, quando nisi fratres et sorores ex illis duobus primis nulli homines erant. Fieri ergo debuit quando potuit, ut existente copia unde ducerentur uxores, quae jam non erant sorores, ut non solum illud fieret, ut nulla necessitas esset, quod humano crescente genere etiam inter impios deorum multorum falsorumque cultores sic observari cernimus, ut etiam si perversis legibus permutantur fraterna conjugia, melior tamen consuetudo ipsa malit exhorrere licentiam, sicque adversetur quasi nunquam licere potuerit. Copulatio igitur maris et feminae quantum pertinet ad genus humanum quddam seminarium est civitatis. Coelestis vero civitas opus habet ut noxam generationis evadat.
 
@@ -6825,7 +6824,7 @@ LIBER OCTAVUS.
 ### DE HOMICIDIO.
 
 
-[1303] {#pl.161.1303}
+[1303] {#pl.161.1303.2}
 DE HOMICIDIO.
 
 ### CAP I Ex officio non est peccatum hominem occidere. August. ad Publicol., ep. 154.
@@ -6873,7 +6872,7 @@ CAP. V. Enormia flagitia per saeculi judices corripiantur.
 ### CAP. VI. Ad quid obligantur presbyteri interfectores Capitul. l. V, c. 20.
 
 
-[1306D] {#pl.161.1306d}
+[1306D] {#pl.161.1306d.2}
 CAP. VI. Ad quid obligantur presbyteri interfectores Capitul. l. V, c. 20.
 Presbyteri interfectores, compositione episcopi ad cujus parochiam pertinent, solvantur.
 
@@ -6936,14 +6935,14 @@ QUANDO HOMICIDIUM SIT PECCATUM ET QUANDO NON, ET DE BELLO LICITO ET ILLICITO.
 ### CAP. XV. Quae veritati contraria sunt, Christiani persequi debent. August. Contra Crescon. gram., l. I.
 
 
-[1307] {#pl.161.1307}
+[1307] {#pl.161.1307.2}
 CAP. XV. Quae veritati contraria sunt, Christiani persequi debent. August. Contra Crescon. gram., l. I.
 (23, q. 4, c. Quisquis Christianus.) Quisquis Christianus non iniquum persequitur, Christi est inimicus. Verum dicis, si non hoc in illo persequitur, quod Christo est inimicum. Neque enim dominus in servo, pater in filio, maritus in conjuge, cum sint utrique Christiani non debent persequi nisi vitia Christianae contraria veritati. An vero si non persequantur, non rei negligentiae merito tenebuntur?
 
 ### CAP. XVI. Quemadmodum homo debet diligere proximum sicut seipsum. August. ad Macedon., c. 52.
 
 
-[1308D] {#pl.161.1308d}
+[1308D] {#pl.161.1308d.2}
 CAP. XVI. Quemadmodum homo debet diligere proximum sicut seipsum. August. ad Macedon., c. 52.
 (23, q. 4, c. Debet homo.) Debet homo diligere proximum tanquam seipsum, ut quem potuerit hominem vel beneficentiae consolatione vel informatione doctrinae, vel disciplinae coercitione, adducat ad colendum Deum.
 
@@ -7390,7 +7389,7 @@ DE OBSERVATIONE DIERUM ET MENSIUM.
 CAP. LXXX. Grave peccatum est dies observare, menses et annos.
 
 
-[1325B] {#pl.161.1325b}
+[1325B] {#pl.161.1325b.2}
 (26, q. 7, c, Quis existimaret.) Quis existimaret quam magnum peccatum sit dies observare et menses, et annos, et tempora, sicut et observant qui certis diebus, sive mensibus, sive annis volunt vel nolunt aliquid inchoare, eo quod, secundum vanas doctrinas horum, fausta vel infausta existiment tempora, nisi hujus mali magnitudinem ex timore Apostoli pensaremus qui talibus ait: Timeo vos ne forte sine causa laboraverim in vobis (Gal. IV) .
 
 ### CAP. LXXXI. De eodem. August. ad Januar., l. I.
@@ -7413,7 +7412,7 @@ DE JURAMENTO LICITO ET ILLICITO.
 ### CAP. LXXXIII. Juramentum pro foedere pacis est agendum. Conc. Tolet. VIII, c. 2.
 
 
-[1325] {#pl.161.1325}
+[1325] {#pl.161.1325.2}
 CAP. LXXXIII. Juramentum pro foedere pacis est agendum. Conc. Tolet. VIII, c. 2.
 
 
@@ -7677,7 +7676,7 @@ DE MENDACIO.
 CAP. CXXIV. Quot sunt genera mendacii. August. De mendac., c. 14.
 
 
-[1333D] {#pl.161.1333d}
+[1333D] {#pl.161.1333d.2}
 (22, q. 2. c, Primum est capitale.) Primum est capitale mendacium et longe fugiendum, quod fit in doctrina religionis, ad quod mendacium nulla conditione quisquam debet adduci. Secundum, si ut aliquem laedat injuste quod tale est, ut et nulli prosit et obsit alicui. Tertium quod ita prodest alteri, ut obsit alteri, quamvis non ad immunditiam obsit corporalem. Quartum, sola mentiendi fallendique libidine quod mirum est mendacium. Quintum, quod fit placendi cupiditate de suavi eloquio, his omnibus penitus evitatis atque rejectis. Sequitur sextum genus, quod et nulli obest et prodest alicui, velut si quispiam pecuniam alicujus injuste tollendam sciens ubi sit, nescire se mentitur. Septimum, quod nulli obest et prodest alicui, velut si nolens hominem ad mortem quaesitum prodere, mentiatur. Octavum est genus mendacii, quod et nulli obest et ad hoc prodest ut ab immunditia corporali aliquem tueatur. Non ergo mentiendum est in doctrina pietatis, quia magnum scelus est et primum genus est detestabilis mendacii. Non est mentiendum in secundo genere, quia nulli facienda injuria est. Non est mentiendum in tertio genere, quia nulli cum alterius injuria consulendum est. Non est mentiendum in quarto genere propter mendacii libidinem quae per seipsam vitiosa est. Non est mentiendum in quinto genere, quia si nec ipsa veritas cupiditate placendi hominibus enuntianda est, quanto minus mendacium est quod per seipsum, quia mendacium utique turpe est. Non est mentiendum sexto genere. Neque enim recte testimonii veritas pro cujus temporali commodo ac salute corrumpitur! Ad sempiternam vero salutem nullus deducendus est opitulante mendacio. Neque septimo genere mentiendum est; non enim cujusque commoditas aut salus temporalis perficiendae fidei praeferenda est, nec se quisquam in recte factis nostris tam male movetur, ut fiat etiam animo deterior longeque a pietate remotior. Nec octavo genere mentiendum est, quia et in bonis castitas animi, pudicitiae corporis praefertur, et in malis id quod ipsi facimus, eo quod fieri sinimus nobis damnabilius est. In his autem octo generibus tanto quisque minus peccat, cum mentitur, quanto magis a primo recedit. Quisquis autem esse aliquod genus mendacii quod peccatum non sit, putaverit, decipiet seipsum turpiter, cum honestum se deceptorem arbitratur aliorum.
 
 ### CAP. CXXV. Quid est mendacium. Gelas. ex verb. August.
@@ -7902,5 +7901,5 @@ CAPITUL. XIV. CAP. CLIV. Domos incendens, gratia vel odio alicujus, excommunicet
 (23, q. 8, c. Pessimam.) Pessimam siquidem et horrendam incendiorum malitiam, auctoritate Dei et beatorum Petri et Pauli omnimodo detestamur, et interdicimus; haec etenim pestis et vastitas hostilis omnes alias depraedationes exsuperat, quae quantum populo Dei sit damnosa, et quantum detrimentum animabus et corporibus inferat nullus ignorat. Assurgendum est igitur et omni modo laborandum, ut tanta clades et tanta pernicies pro salute populi eradicetur et exstirpetur. Si quis ergo post hujus nostrae constitutionis promulgationem malo studio, sive odio, sive vindicta, ignes apposuerit, vel apponi fecerit, et appositoribus consilium scienter et auxilium tribuerit, excommunicetur; et si incendiarius mortuus fuerit, ecclesiastica careat sepultura, nec absolvatur nisi prius damnum cui intulit, secundum facultatem, restituat, et se ulterius emendaverit, etc.
 
 
-[161] {#pl.161.161}
+[161] {#pl.161.161.2}
 De Consecr., dist. 3, c. Omnes. Et ostendit quid proprie ad Patrem, quid ad Filium, et quid ad Spiritum sanctum pertinet. Abhinc quae sequuntur usque ad finem hujus cap. non habentur in cap. Omnes quos, De Consecr., dist. 3. Tres quadragesimas legit Gratianus. Nunc nulla pars hostiae in altari remanet usque ad missae finem. Gratianus sic legit, quae ad suum et fratrum stipendium habent, ad ecclesias suas aeferri faciant. Gratianus sic legit, aut ad serviendum subjectus sit, aut redimendi se liberam habeat facultatem. Nota quod per leges plures excipiuntur extr. De immunit. eccl., c. Int. Dist. 16, cap. Quod dicitis. Hunc textum aliter legit Gratianus. Sed tamen eadem utrobique servatur sententia. Concordat c. Denique, ead. dist., sed in fine illius c. dicitur: « Haec etsi legibus constituta sunt, tamen quia communi usu approbata non sunt, non observantes transgressionis reos non arguent; alias contra, nisi forte quis dicat haec non decernendo esse statuta, sed exhortando conscripto. Decretum vero necessitatem facit, exhortatio autem liberam voluntatem.

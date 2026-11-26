@@ -1,17 +1,17 @@
 ---
-id: pl.033.620
-sigla: pl.33.addenda-to-the-appendix
+id: pl.033.620.la
+work: pl.033.620
 title: "Addenda to the appendix"
-work: "Addenda to the appendix"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
+authority-type: father
+edition: "PL 33"
 columns: "33"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/620.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Addenda to the appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.33.colN}"
 **Author**: Uncertain author  
 **Series**: PL 33  
 **Columns**: 33  
-
 [33] {#pl.33.33}
 Addenda ad appendicem
 ADDENDA AD APPENDICEM TOMI II. EPISTOLA CONSOLATORIA S. AUGUSTINI AD PROBUM.
@@ -30,5 +29,5 @@ ADDENDA AD APPENDICEM TOMI II. EPISTOLA CONSOLATORIA S. AUGUSTINI AD PROBUM.
 2. Patris ergo non erat sola consolatio, quod contra lucrum nemo plangere debeat, cum alienis reddiderit alienum; quia fas non erat apud alium retineri, quod domino suo fuerat necessarium: additur consolationis alia providentia, quae jaculis orbitatis occurreret. Invidere deberemus de saeculo recedentibus, si saeculi contrarias inimicitias sentiremus. Plangimus Domini beneficia, qui novit infirmitati nostrae dare quod praestet. Adhuc videre volebas miseram laborare? Ad quid christianam et fidelem animam putas intra carcerem mundi diu remorari; cui totus mundus naufragio est, tantas totque impugnationes diaboli, tot corporis bella, tot saeculi clades evasisse? Lacrymas fundis, quasi nescieris quid in te ipso quotidie patiaris. Contra lacrymas ejus pugnant lacrymae tuae; et amor tuus amori ejus fletum non habet parem. Non deseruit, sed praecessit; et ne doleret excedentem patrem, suscipere festinavit.
 
 
-[33] {#pl.33.33}
+[33] {#pl.33.33.2}
 Hanc inscriptionem in veteri codice Cassinensis abbatiae gerit; sed stilus clamat non esse Aug.--PP. Benedictini et GG. eam ad finem tomi decimi male rejecerunt. [M.] Forte, curat alienum.

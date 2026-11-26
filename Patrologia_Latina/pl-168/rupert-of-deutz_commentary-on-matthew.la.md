@@ -1,17 +1,17 @@
 ---
-id: pl.168.8086
-sigla: pl.168.commentary-on-matthew
+id: pl.168.8086.la
+work: pl.168.8086
 title: "Commentary on Matthew"
-work: "Commentary on Matthew"
 creator: "Rupert of Deutz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 168"
+authority-type: father
+edition: "PL 168"
 columns: "168"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8086.xml)"
 status: current
-anchors: "sigla.reference — {#pl.168.colN}"
+anchors: "migne-column — {#pl.168.colN}"
 ---
 
 # Commentary on Matthew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.168.colN}"
 **Author**: Rupert of Deutz  
 **Series**: PL 168  
 **Columns**: 168  
-
 [168] {#pl.168.168}
 Commentarius in Matthaeum
 R. D. D. RUPERTI ABBATIS TUITIENSIS IN OPUS DE GLORIA ET HONORE FILII HOMINIS SUPER MATTHAEUM
@@ -867,5 +866,5 @@ Pro hujusmodi exspectatione recte intelligis dictum « secundo apparebit exspect
 Idcirco fecit haec omnia, coelum et terram, coelum invisibile replens angelorum agminibus, terram autem tot et tantis humanae creaturae generationibus in quibus sumus et nos. Quis ad haec non respondeat, quia vel sola causa haec magnam dilectionem exigit, magnae nos illi dilectionis ac devotionis debitores facit. Adde quod secundo loco dictum est « per quem omnia. » Omnia enim « per ipsum facta sunt, et sine ipso factum est nihil (Joan. I) . » Si omnia utique per ipsum inter omnia. Adde quod tertio loco dictum est, « qui multos filios in gloriam adduxerat. » Unus enim et solus ipse Dei Filius erat, sed noluit solus remanere, imo voluit multos fratres habere, quos et ante omnia saecula sibi conformes facere, id est, in gloriam filiorum Dei adducere praedestinaverat (Rom. VIII; Tit. I) . Adde quod illum optime decebat, quia, cum periissent in Adam tot filii Dei, fratres sui, ipse auctor salutis eorum per passionem consummatus est. Quanta dilectione digna sunt haec? Nimirum propter haec non diligere illum, nimiae ingratitudinis est, summa nequitia est. Quasi ligna haec sunt, subjecta semperque subjicienda in altari, ad nutriendum sanctae hujus dilectionis seu justi amoris ignem, sicut in sancta et mystica lege scriptum est: « Ignis in altari semper ardebit, quem nutriet sacerdos, subjiciens mane ligna per singulos dies et imposito holocausto desuper, adolebit adipes pacificorum (Levit. VI) . » Ignis est iste perpetuus, qui nunquam deficiet in altari. Et nunc quidem in Sion, id est, in praesenti Ecclesia, sicut jam dictum est, dilectio haec sive amor iste ignis est, sed nondum tantus, ut caminus jure dici possit. Caminus illic erit, ubi prae magnitudine amoris, et torrente voluptatis illi beatae Hierusalem, 699 scilicet, sanctorum atque electorum omnium universitati, nihil aliud quam Deum cogitare aut respicere vacabit. Holocausta super hunc ignem, et adipes pacificorum, laudes et gratiarum actiones erunt, a quibus nunquam cessare poterunt. Nam « beati, qui habitant in domo tua, Domine, in saecula saeculorum laudabunt te (Psal. LXXXIII) . » Amen.
 
 
-[168] {#pl.168.168}
+[168] {#pl.168.168.2}
 (13) Prasis manca, cujus sensum integrum assequeris, ita supplendo quae desunt: Cum apud hunc evangeliamsest [irgae possios omnino prohibita sit, apud alium] ita, etc. PATROLOGIAE [EDITOR.] S. Hilar. Comment. in Matth. cap. 30, 2, Patrol. tom. IX, édit. Migne. S. Hieron. in Psal. LXXXVI, Patrol. tom. XXVI, édit. Migne. S. August. de Doct. Christ. Lib. III, cap. 30, Patrol. tom. XXXIV, édit. Migne. S. August. ibid. cap. 36. Joseph. De bello Jud. lib. VII, cap. 12. S. Hieron. lib. Quaest. in Gen. cap. 10 v. 6, Patrol. tom. XXII, edit. Migne. S. Gregor. Dial. lib. IV, cap. 56, Patrol. tom. LXXVII, edit. Migne S. Gregor. Dial. lib. IV, cap. 56, Patrol. tom. LXXVII, edit. Migne. S. August. De civ. Dei, lib. I, c. 11, Patrol. tom. XLI, edit. Migne. Josephus De Bello Jud. lib. VII, cap. 12. S. August. De civit. Dei, lib. VII, cap. 24, Patrol. tom. XLI, edit. Migne. S. August. De civit. Dei, lib. XIV, cap. 23, Patrol. tom. XLI, edit. Migne.

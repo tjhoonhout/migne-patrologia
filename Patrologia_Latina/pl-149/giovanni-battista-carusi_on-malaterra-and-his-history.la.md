@@ -1,17 +1,17 @@
 ---
-id: pl.149.3498
-sigla: pl.149.on-malaterra-and-his-history
+id: pl.149.3498.la
+work: pl.149.3498
 title: "On Malaterra and his history"
-work: "On Malaterra and his history"
 creator: "Giovanni Battista Carusi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3498.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # On Malaterra and his history
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Giovanni Battista Carusi  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 De Malaterra et ejus historia
 JOANNIS BAPTISTAE CARUSII BREVIS NOTITIA DE MALATERRA ET EJUS HISTORIA.

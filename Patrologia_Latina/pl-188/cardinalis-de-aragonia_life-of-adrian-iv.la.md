@@ -1,17 +1,17 @@
 ---
-id: pl.188.3462
-sigla: pl.188.life-of-adrian-iv
+id: pl.188.3462.la
+work: pl.188.3462
 title: "Life of Adrian IV"
-work: "Life of Adrian IV"
 creator: "Cardinalis de Aragonia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1358C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3462.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Life of Adrian IV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Cardinalis de Aragonia  
 **Series**: PL 188  
 **Columns**: 188–1358C  
-
 [188] {#pl.188.188}
 Vita Adriani IV
 ADRIANI IV PAPAE VITA AUCTORE CARDINALI DE ARAGONIA.(MURATORI, Rer. Ital. Script., III, I, 441.)

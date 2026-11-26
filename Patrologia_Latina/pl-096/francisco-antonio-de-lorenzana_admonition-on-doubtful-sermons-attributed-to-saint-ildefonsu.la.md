@@ -1,36 +1,35 @@
 ---
-id: pl.096.6420
-sigla: pl.96.admonition-on-doubtful-sermons-attributed-to-saint-ildefonsu
+id: pl.096.6420.la
+work: pl.096.6420
 title: "Admonition on Doubtful Sermons attributed to Saint Ildefonsus"
-work: "Admonition on Doubtful Sermons attributed to Saint Ildefonsus"
 creator: "Francisco Antonio de Lorenzana"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
-columns: "96–0239"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 96"
+columns: "96–239"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6420.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Admonition on Doubtful Sermons attributed to Saint Ildefonsus
 
 **Author**: Francisco Antonio de Lorenzana  
 **Series**: PL 96  
-**Columns**: 96–0239  
-
+**Columns**: 96–239  
 [96] {#pl.96.96}
 Admonitio
 ADMONITIO AD LECTOREM.
 Noli mirari, lector optime, quod sequentes sermones operibus dubiis et incertis sancti Hildefonsi a nobis accenseri videas, quos tamen audis a viris non indoctis tanquam suos frequentissime laudatos, et quasi Hildefonsinos communi opinione receptos. Facimus etenim nec temere, nec sine aliorum virorum magna doctrinae laude praestantium suffragiis, sine quibus nunquam ausi fuissemus judicium de illis adeo aperte pronuntiare. Neque enim ignoramus quantae invidiae res plena sit, opiniones vetustate quodammodo consecratas, atque hominum animis altis radicibus infixas evellendas suscipere; quamque difficile in operibus sanctorum Patrum paulo accuratius examinandis atque dijudicandis occupatum, intemperatioris critices notam effugere. Itaque quod dicimus, rem esse valde incertam, utrum sermones isti revera sint sancti Hildefonsi, non nisi post seriam meditationem, longumque examen illorum institutum, post multas eorum inter se, tum cum aliis operibus sancti Doctoris collationes factas, facem semper nobis praeferentibus viris omni doctrina et eruditione praestantibus, denique non nisi gravibus rationibus adducti, pronuntiamus. Quae omnia paulo fusius exponere operae pretium erit.
 
 
-[0235] {#pl.96.0235}
+[235] {#pl.96.235}
 De sancti Hildefonsi sermonibus nihil amplius ad posteriorum temporum memoriam pervenerat praeter historicorum testimonium, a quibus commemorantur nonnulli sermones ab ipso conscripti, et cum caeteris operibus suis in lucem emissi; neque postrema saecula ullum illorum Exemplar viderant, donec saeculo decimo sexto omnium primus Franciscus Feu-ardentius, nobilis theologus Parisiensis e fratr. Minorum familia, ex antiquo Codice ms. (quem a Gotiscalco inter Aquitanos episcopo ex Hispaniis asportatum scribit) una cum libro de Viginitate perpetua sanctae Mariae, et altero libello de Parturitione superius excusso, sermones duodecim sub nomine sancti doctoris evulgavit. Scilicet deceptus fuit vir alioquin oculatissimus, quod sermones tali nomine inscriptos forsitan reperisset, neque illud a vero abhorreret, quando sanctum Hildefonsum sermones scripsisse constaret. Inventum vulgatumque thesaurum omnes communi acclamatione suscipere, probare, laudare; Hildefonsi sententias unusquisque producere, ornare, amplificare; nemo de eis vel leviter dubitare, vel ad illorum examen animum adjicere. Qua ex re non multo post communis apud omnes litteratos opinio percrebuit sermones istos germanos esse Hildefonsi fetus.
 
 
-[0237] {#pl.96.0237}
+[237] {#pl.96.237}
 Post haec vero accidit, ut ex doctoribus aliqui illorum lectioni serio incumbentes, nonnulla in eis prima fronte suo judicio minus probanda offenderint, quorum occasione de illis ad novum examen revocandis, legitimoque illorum parente diligentius investigando cogitarunt. Hos inter primus nobis occurrit P. Joannes Poza, qui in suo Elucidario beatae Mariae virginis ad illustrandum argumentum de illibata Deiparae conceptione, testimonia ex Hildefonso nostro adducta expendere aggressus, eo fine ut incerta et spuria a certis legitimisque secerneret, multa sibi visus est in hisce sermonibus reperisse, cum ab Hildefonsi more et stylo, tum ab ejus doctrina pietateque omnino aliena, quae non essent temere, nec sine gravissimis probationibus (quae nullae erant) tanto doctori imputanda.
 Pozae judicio Theophilus Raynaudus re de novo explorata acquievit. Amborumque sententiae, qui eos secutus est D. Nicolaus Antonius, in Bibliotheca antiqua Hispaniae libenter suffragatus est, postquam Pozae censuram totidem verbis retulisset. Deinde P. Remigius de Ceillier in opere Gallice edito de Scriptoribus Ecclesiasticis, nullo pacto ait sibi persuaderi posse praedictos sermones esse sancti Hildefonsi.
 Ergo ex duplici capite, si istos doctores audimus, oportet sermones praefatos sancto Hildefonso abjudicare: nempe ex doctrina in eis contenta, et ex proprio uniuscujusque stylo. Verum, ut ingenue loquamur, Pozae censuram in his quae doctrinam spectant minime probare possumus; neque enim (nisi omnino caecutimus) videmus quid sit quod erroris merito insimulari queat. Tria siquidem sunt quae fidei absona piisque auribus minime ferenda censet perdoctus vir: primum, quod sermone 5, de Assumptione, dicitur non debere indubitanter affirmari beatam Virginem fuisse cum corpore in coelum assumptam (quanquam pium sit ita credere), ne incerta pro certis recipiantur. Alterum, quod sermone praecedenti pia quadam temeritate asserere audet festum Assumptionis aliquod remedium et refrigerium afferre claustris infernalibus, adeo ut in eo die ministri Tartarei non audeant pertingere suos captivos quos recolunt redemptos sanguine filii tantae Virginis. Tertium denique, quod in homilia de Purificatione asseverat corpus Christi Domini fuisse quadraginta dierum numero formatum in utero Virginis. Haec totius censurae summa, cujus singula capita facile diluuntur.
@@ -41,5 +40,5 @@ Et primo quidem id quod omnium maxime Feu-ardentio persuasit hosce sermones esse
 Huic animadversioni multum ponderis adjiciunt, quae a viris doctis observata sunt circa horum stylum. Quanquam enim nullus sit certus et exploratus Hildefonsi sermo, quocum istos contulerint, quantum tamen ex caeteris operibus conjicere potuerunt, nihil minus in eis vident quam Hildefonsum. Siquidem propria illa scribendi ratio conformatioque Latini sermonis, quae Patrum Gothorum quasi characterem exprimit, nusquam apparet. Unum certe cuilibet paulo attentius illos perlegenti exploratum erit, non uno, nec duplici, sed multiplici stylo esse conscriptos, quod plures prodit auctores. Siquidem primus, et quartus, qui primi quasi compendium est, unius auctoris esse perhibentur; tertius, quintus et sextus, alium sapiunt auctorem; septimus et octavus omnino a praecedentibus diversi; decimus nulli priorum similis. Alius Scripturarum testimoniis totus intextus est; alii Patrum et doctorum citationibus abundant. In quo illud est omni animadversione dignum, quod cum in eis aliquando laudentur Hieronymus, Ambrosius, Augustinus, Sedulius poeta, unius Gregorii Magni nomen nusquam personat, Gregorii, inquam, illius, qui nostris Patribus Gothis solus ipse instar omnium erat, cujus unius doctrina maxime delectabantur, cujus sententias semper in ore habebant, quibusque solebant omnem orationem conspergere, ut videre est cum in Isidori operibus, tum in ipsius Hildeionsi libris de Annotatione baptismi, et de Progressu spiritualis deserti; quamvis in libro de Virginitate perpetua sanctae Mariae nullam ejus mentionem fecerit, quemadmodum nec alterius doctoris, testimoniis Scripturarum urgendis, prout res postulabat, unice intentus.
 
 
-[0239] {#pl.96.0239}
+[239] {#pl.96.239}
 Ex quibus omnibus non temere colligi posse videtur ex primis undecim sermonibus nullum esse qui certa aliqua ratione Hildefonso nostro ascribendus sit. Neque de tribus postremis, quos adjicimus, est magis explorata sententia. Namque prioris, qui de sancta Maria inscribitur, nullum aliud est argumentum, quam quod unus Codex Amelianus inter caeteros illum exhibet. Duo reliqui suam veritatem P. Florezio persuaserunt, quoniam postquam ab editoribus sancti Augustini, qui parens eorum credebatur, rejecti sunt tanquam spurii, reperti fuere in Codice suo ms. saeculi XIII, post libellum de Virginitate sanctae Mariae, sub nomine sancti Hildefonsi. Quod argumentum quantum per se valeat, vidimus, nisi solidior ex stylo et materia conjectura capiatur, quam quidem nos eruditorum arbitrio relinquimus, qui illis perlectis judicabunt quamnam habeant hi sermones cum genuino sancti doctoris stylo, atque etiam cum praecedentibus sermonibus similitudinem. Nos haerentes rem in medio relinquimus, atque ad illorum accurationem Editionem procedimus.

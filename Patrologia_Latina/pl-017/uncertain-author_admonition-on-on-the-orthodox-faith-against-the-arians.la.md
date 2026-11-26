@@ -1,37 +1,36 @@
 ---
-id: pl.017.668
-sigla: pl.17.admonition-on-on-the-orthodox-faith-against-the-arians
+id: pl.017.668.la
+work: pl.017.668
 title: "Admonition on On the Orthodox Faith Against the Arians"
-work: "Admonition on On the Orthodox Faith Against the Arians"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
-columns: "17–0549"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 17"
+columns: "17–549"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/668.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Admonition on On the Orthodox Faith Against the Arians
 
 **Author**: Uncertain author  
 **Series**: PL 17  
-**Columns**: 17–0549  
-
+**Columns**: 17–549  
 [17] {#pl.17.17}
 Admonitio
 IN SEQUENTEM TRACTATUM ADMONITIO.
 Hoc opus quod contra manuscriptorum et veterum editionum fidem Romani inscripserunt, de Filii divinitate et consubstantialitate, conditum fuit adversus eos haereticos, qui cum Filii substantiam cum paterna eamdem esse inficiarentur, ὁμοούσιον illum, id est, ejusdem substantiae, dicere detrectabant; sed conabantur inducere vocem ὁμοιούσιον, id est similis substantiae; cum interim amandandum a divinis substantiae verbum, quasi sacris paginis ignotum, contenderent. His Epiphanius (Haeres. 74) nomen Semiarianorum inditum scribit. Ubi contra eosdem proscriptione vocis ὁμοούσιος Arianam haeresim in integrum restituendam patefecit auctor hic noster, Filiumque Deum esse perinde ac Patrem demonstravit; rationibus ob quas expungendum ὁμοούσιον disputabant adversarii, satisfacit. Eamdem hanc vocem in sacris codicibus contineri ostendit: et quamvis non liceat illam substantiae unitatem liquido concipere atque explicare, haud tamen propterea respuendam probat; quandoquidem in creaturis, quod ei comparari valeat, nihil occurrit; et ex multiplicibus illis nominibus, quae in Scripturis ipsis Filio tribuuntur, nullum est quod non potius indicet aliquam e mysticis illius qualitatibus, quam infinitam naturae divinae majestatem aperiat. Docet postremo distinctione personarum deorum non invehi pluritatem, nec de Filii, etiam cum se conspiciendum subinde exhibuit, invisibilitate aut immutabilitate quidquam detractum.
 
 
-[0547] {#pl.17.0547}
+[547] {#pl.17.547}
 Exstat hic liber inter Gregorii (Orat. 49) Nazian. et Ambrosii nostri, quorum utrique ascribitur evulgata Opera: sed apud priorem praefatione, qua nescio cui obscuritatem et ambiguitatem in eodem libello criminanti respondet, nec non adjecto brevi epilogo locupletior, qualem nos ipsum repraesentamus.
 Qui Gregorio Nazian. adjudicant hoc Opusculum, in hanc opinionem Augustini potissimum auctoritate adductos constat. Sic namque ipsi interpretantur, quod ille tradit: Gregorius etiam sanctus episcopus Orientalis apertissime dicit Deum natura invisibilem, quando Patribus visus est, sicut Moysi cum quo facie ad faciem loquebatur, alicujus conspicabilis materiae dispositione assumpta, salva sua invisibilitate videri potuisse (Epist. 148, nov. edit. num. 10) . Verumtamen opponitur a viris doctis librum eumdem Latini scriptoris fetum evinci, non modo quod versio vetus, quam Italicam vocitant, illic citetur; sed etiam quod ibidem (Cap. 6) isthaec legantur: Ratio quaedam quae apud Graecos nuncupatur λόγος; et item alia illa: Et hoc est, quod Graeci ὁμοούσιον appellant, id est, cum uno aliud ipsum. His adde locum Augustini referri posse ad indubitatum aliquod Gregorii Nazian. Opus, ut puta ad Orationem 34, ubi eadem plane materia discutitur. Sed forte ad priorem objectionem quis respondeat Rufinum, quem haec opella interpretem refert apud Nazianzenum, maxima in vertendis Graecis licentia uti solitum; proindeque nihil absurdi eum dicturum, qui ab ipso hos eosdem locos ea verborum forma redditos esse affirmaverit, quam ad Latini lectoris gustum existimabat magis accommodatam: secunda vero ratione vix movebitur, qui cum verbis Augustini supra citatis hunc locum Auctoris nostri composuerit, ubi post allatum Moysis cum Deo facie ad faciem loquentis exemplum subdit: Et tamen sic visus accipitur, ut alicujus conspicabilis . . . . materiae dispositione assumpta videretur, salva scilicet invisibilitate ejus (Cap. 8) . Quis enim facile sibi non persuadeat haec ipsa in mente Augustini praesentia fuisse, cum scriberet superiora?
 Quod vero ad Ambrosium, clarum est quidem huic Scriptioni et in omnibus Operum sancti Doctoris editionibus, et in mss. etiam nonnullis, ejusdem nomen praefixum esse. Inde est quod libenti animo suspicaremur non alium esse huncce libellum, quam eum qui de Fide a Nicaeo sive Niceto episcopo breviter scriptus, voluminibus sancti Ambrosii, ut Cassiodorus testificatur, sociatus est, quos, ad Gratianum principem destinavit (Lib. de Inst. div. lib. c. 16) . Sed cum idem asserat non solum de Patre ac Filio illic disseri, verum etiam de Spiritu sancto, quod cum hoc libro minus convenit; malumus hunc diversum ab alio existimare. Cur autem alterius locum, et Ambrosii nomen usurpaverit, ratio in promptu est, materiae scilicet cognatio. Sunt tamen praeterea levia quaedam ab Ambrosiano dicendi more non penitus abhorrentia, puta quod ait de haereticis, si haberent quomodo illud ad aliam intelligentiam scaevo sensu perverterent. Et illud: Viderint philosophi, viderint haeretici discipuli eorum. Sed neque quod dicitur, qui etiam nunc vi, ambitione, et potentia regum exagites ac turbes omnia, nimium ab Ambrosio discreparet, si tractatus hic rigidos Arianos, qualis erat ille Auxentius a quo Justina ejusque filius Valentinianus Imp. in sanctum Antistitem concitati sunt, impugnaret. In caeteris dissidet idem opus ab Ambrosii stylo et ingenio, ut non modo illius auctor non videatur, sed ne interpres quidem, contra quam opinati reperiuntur nonnulli. Utrumque sane vel ex eo colligas quod Augustinus cum in praeceptoris sui scriptis versatissimus, tum etiam ad eum praedicandum, omni data opportunitate, propensissimus, ejus tamen non meminerit, sed tantum Gregorii episcopi Orientalis. Quibus adjunge versionem biblicam, ab ea quam ubique Ambrosius adhibet, longe esse diversam.
 P. F. Chiffletius, qui duobus illis Patribus ex aequo eumdem libellum adjudicat, ut illum transcribat Vigilio suo, conjecturas aliquot, quas ad eam rem validissimas putat, in medium profert. Verumtamen haud facile quemquam fore existimamus, qui sine manuscriptorum auctoritate, sine scriptoris ullius testimonio his persuaderi se patiatur; quippe quae levissimae sunt, aut prorsus nullae. Certe quidem eis persuasi non sunt neque Hermannus in Ambrosii vita, nec Quenellius in Appendice ad Opera sancti Leonis (In Elucidationibus.) : uterque enim hanc Scriptionem Gregorio Eliberitanae sedis in provincia Boetica episcopo ascriptam volunt (Dissert. 14, pag. 719 et 720) . Quenellius opinionem suam astruere nititur his rationibus: 1. quod eumdem librum ab auctore Latino profectum constet: 2. quod Hieronymus de Gregorio Boeticensi testificetur de Fide elegantem libellum ab eo scriptum (Lib. de Scriptor. Ecclesiast.) : 3. quod idem libellus jam inde ab Augustini aevo praetulerit auctorem Gregorium aliquem, unde et eidem Augustino errandi facta est occasio: 4. quod argumentum conveniat cum aetate Gregorii Eliberitani, contra quem etiam irritatos imperatorum animos non ignoramus: 5. demum quod iste auctor trium hypostaseon defensoribus infensum se praebeat, quod Luciferianis quibus idem se addixerat, in usu erat.
 
 
-[0549] {#pl.17.0549}
+[549] {#pl.17.549}
 His conjecturis pondus suum atque momentum esse non negabimus; quibus tamen qui noluerit acquiescere, saltem opellae, quam expendimus, antiquitatem et elegantiam in dubium non revocabit, si consideraverit illam et allegatam ab Augustino, et tantis Graecae Latinaeque Ecclesiae luminibus ascriptam. Accedit praeterea quod avulsum ex illa fragmentum libro, qui inter Hilarii Pictaviensis Opera circumfertur (Lib. de Patris et Filii unitate.) : necnon sermoni (Serm. 150 vet. edit., nunc 113, Append. nov. edit.) , quem diutissime Augustino adjudicarunt, insertum fuit.

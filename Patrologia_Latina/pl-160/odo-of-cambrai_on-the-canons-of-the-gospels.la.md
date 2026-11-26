@@ -1,17 +1,17 @@
 ---
-id: pl.160.7166
-sigla: pl.160.on-the-canons-of-the-gospels
+id: pl.160.7166.la
+work: pl.160.7166
 title: "On the Canons of the Gospels"
-work: "On the Canons of the Gospels"
 creator: "Odo of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1122B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7166.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # On the Canons of the Gospels
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Odo of Cambrai  
 **Series**: PL 160  
 **Columns**: 160–1122B  
-
 [160] {#pl.160.160}
 De canonibus evangeliorum
 DE CANONIBUS EVANGELIORUM

@@ -1,25 +1,24 @@
 ---
-id: pl.219.4050
-sigla: pl.219.index-on-the-opinions-of-the-ancient-philosophers
+id: pl.219.4050.la
+work: pl.219.4050
 title: "Index on the opinions of the ancient philosophers"
-work: "Index on the opinions of the ancient philosophers"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0400"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–400"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4050.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the opinions of the ancient philosophers
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0400  
-
+**Columns**: 219–400  
 [219] {#pl.219.219}
 Index de placitis veterum philosophorum
 LVIII. INDEX DE PLACITIS VETERUM PHILOSOPHORUM QUORUM MENTIO FIT IN PATROLOGIA, ORDINE RERUM DIGESTUS ALPHABETICO.
@@ -32,7 +31,7 @@ ANIMA.--Opinio Oenesidemi de animae substantia, II, 660. Sententia Albini de ani
 Opinationes vulgi varias de animae humanae praestantia exponit ac diluit Arnobius, V, lib. II, Adversus Gentes, cap. 17, ad 23, et cap. 30, 34. Argumenta Platonis de anima et ipsius immortalitate proponuntur et refelluntur, VI, 771 , 772 et seqq., 961 et seqq., Sententia Aristoxeni de animae natura, VI, 779 . Animarum immortalitatem, sed infideliter, docent Cicero et alii, VI, 410 . Animam non credit subsistentem post dissolutionem corporis Democritus, XXII, 591 . Animas de coelo lapsas putant Platonici, et Stoici esse a propria Dei substantia, XXII, 1085 . Animam de nihilo esse factam non credebant Manichaei, sed ejus cujus est Deus esse naturae dicebant, XLII, 34 . Illorum error de anima, XLV, 1325 .--Animam non templum Dei, sed partem aut membrum ejus, aut substantiam ipsam praetendebant, XXXIV, 361 ; XLII, 380 , 381 ; Stoici pariter et Priscillianistae, XXXII, 1237 , 1242 ; XL, 523 ; XLII, 27 , 44 , 668-670; XLIV, 477 , 512 . Animas vixisse ante corpora contendebant Plato et Platonici, XLII, 1011 ; XLIV, 402 . Animae passiones ex terreni corporis moribundis membris esse putarunt, XLI, 408 , 711 . Animam quintum corpus esse dixit Aristoteles, nullum Plato, XLI, 773 ; ex atomis Lucretius, XLII, 72 . Opiniones philosophorum de animae substantia, XLII, 978 , 981 , 982 . Animae tres gradus juxta Varronem, XLI, 212 . De animarum statu post mortem quid senserint philosophi; XXXV, 1132, 1135; XLI, 311 , 361 , 375 , 601 , 776 . Error Anaxagorae circa animarum successionem, CXCIX, 982 . Animam cum corpore perire docent Epicurei, CXCIX, 977 .
 
 
-[0394] {#pl.219.0394}
+[394] {#pl.219.394}
 ANIMALIA.--Mortalia animalia, a minoribus diis seu angelis factae, sentiebant Platonici, XLI, 373 , 375 ; ex atomorum fortuito concursu Epicurus, XXXIII, 444 . Animalia sola rationalia partes Dei esse quidam dixerunt, XLI, 123 . Dii animalia juxta Platonem, XLI, 241 .
 ANTIPODES.--Error Lactanti circa antipodes, VI, 425 , 426 . Antipodas esse non putavit Augustinus, XLI, 487 .
 AQUA.--Cultus aquae apud Aegyptios; repellitur, XII, 384 . Aquam rerum principium putavit Thales, XLI, 226 , 230.
@@ -48,7 +47,7 @@ DAEMONES.--Deorum et daemonum una nominis qualitas, I, 413. Dei partem naturae d
 DEUS.--Errores varii circa Deum unum et verum hic enumerantur Achamot, aeon Valentini, II, 68, 564 , 571 . Aegyptii bestias adorabant, II, 596 ; oves et boves consecrabant, I, 418 ; eos capite damnabant, qui unam occidissent, ibid.; illis dii ibis et crocodilus, II, 302 ; tauri, etc., II, 928 , 953 . Aeneas quam immerito pius et deus dictus sit, I, 599 . Aeones Valentinorum, II, 47 , 68; Ophitarum, II, 64. Aesculanorum dea Anscharia, I, 621. Aesculapium et matrem ejus adorabant Athenienses, I, 605 ; illi jussit offerri gallinaceum Socrates, II, 648 . Alburnus deus, I, 290 ; a Metello inventus, II, 266 . Universa coelestia et aer deus dicta fuerunt, II, 260 . Apelles creatorem angelorum quemdam indeterminatum deum facit; deum Legis et Israel ignem affirmat, II, 47 , 686 , 801. Apis Aegyptiorum deus, II, 261 . Argius deus, I, 606. Asinos adorabant ethnici cum Epona et Iside, 577 . Numentius Atheniensium deus, I, 596 . Basilides Deum Judaeorum negat et angelum dicit, II, 62. Cerdon duo initia introduxit, id est duos deos, bonum et saevum, II, 70 , 249 . Error humanus colit omnia, praeter ipsum omnium Conditorem, I, 666 . Deus corpus est, etsi spiritus, II, 102 . Deum incorporeum Platonici, corporeum Stoici dixerunt, I, 517. De natura Dei, quam variae fuerunt deorum opiniones, I, 507. Deo denegant quidam suas proprietates, simplicitatem et potestatem, I, 1201 . Dei providentiam astruunt Plato et Platonici, negant Epicurus et Epicurei, I, 517. Dii gentilitatis a Saturno originem trahunt; a Jove, Junone et Minerva, juxta Varronem, I, 329 , 601. Deorum et daemonum una nominis qualitas, I, 413. Unde tot deos sibi fecerint homines, I, 133 , 328; II, 266 . De cultu deorum erravit antiquitas, I, 306 , 418 , 502, 587 , 589 , 594, 595 , 598 , 645 . Dii venales, peculiares et domestici, I, 344 - 347 , 360 , 413, 494 , 547, 596 . Dii Romanorum gentilium, I, 409 , 423, 597 , 606; II, 255 . Deos duos Marcion affert, tanquam duas symplegadas naufragii, II, 248 . Elementa pro deo habet physica superstitio, II, 447. Philosophi de Deo nihil certum proferre sunt ausi, I, 516 . Epicurus, II, 391 , 726 . Hermogenes, II, 198 , 201 , 202 , 205 . Marcion, II, 19 , 248 , 252 , 264 , 361 , 432 . Plato, I, 509; II, 260 . Pythagoras, I, 517. Socrates, 354, 589 . Stoici, I, 517, 518; II, 236 . Varro, I, 387, 590 , 601. Zeno, II, 260 . De idolorum vanitate, apud S. Cyprianum, IV, 563 . De falsis diis apud Arnobium, V, per librum fere totum; apud Lactantium, VI, 134 - 281 ; apud Firmicum Maternum, XII, 384 , 987 , 989 , 992 , 995 et seqq., 1085 ; apud S. Augustinum, XXXII, 707 , 782 , 955 , 1246 , 1317 , 1362 ; XXXIII, 442 , 445 , 619 , 718 , 724 , 841 , 861 , 1033 ; XXXIV, 122, 123 , 153 , 164 , 427 , 436 , 1056 ; XXXVI, 273 , 1040 ; XXXVII, 1822, 1907, 1908; XXXVIII, 777 , 986 , 1134 , 1138 ; XL, 297 ; XLI, 56 , 81 , 105 , 123 , 126 , 138 , 175 , 181 , 189 , 199 , 202 , 208 , 211 , 218 , 225 , 226 , 237 , 241 , 247 , 250 , 255 , 262 , 274 , 277 , 303 -305, 336 , 372 , 373 . 375 , 388 , 390 , 601 , 645 , 650 , 794 ; XLII, 46 , 113 , 214 , 218 , 222, 229, 248 , 261 , 333 , 370 , 376 , 389 , 390 , 414, 466 , 536 , 545 , 566 , 595 , 603 ; XLIII, 360 ; XLIV, 499 , 572 , 1126; XLV, 1325 , 1328 . Aristoteles in pluribus erravit; Deum prava posse committere asserit, CXCIX, 932 . Cicero dubitat quid putet esse Deum, CXCIX, 991 . Epicurus casum pro deo colit, CXCIX, 977 . Socrates animum hominis deum putat, CXCIX, 982 .
 
 
-[0395] {#pl.219.0395}
+[395] {#pl.219.395}
 DIALECTICA.--Aristotelis dialectica, artifex struendi et destruendi versipellis, in sententiis coacta, in conjecturis dura, in argumentis operaria contentionum, II, 20.
 DUBIUM UNIVERSALE.--Error Academicorum: quid ineptius quam fluctuare in singulis et nullius rei habere certitudinem, et nomen philosophi profiteri, CXCIX, 638 .--Arcesilas Academicorum princeps distrahitur miser et in omnibus anceps fluctuat et nescit quo loco esse velit, CXCIX, 981 . Platonici coeperunt fere de omnibus dubitare, CXCIX, 648. De dubio universali Zenonis, CXCIX, 981 .
 ELEMENTA.--Firmicus Maternus ponit elementa esse principia rerum, XII, 983 . Quod nec mundus totus, nec elementa sint deus, nec animata probatur, VI, 281 , Vid. Atomi, Creatio, Origo rerum
@@ -56,7 +55,7 @@ ERROR.--De erroribus Epicuri, quomodo ad negationem Providentiae ductus fuerit, 
 EVIDENTIA.--Academici sentiebant homini scientiam non posse contingere; verum non posse comprehendi; sapientis totum munus in conquisitione veri collocatum esse; sapientem nulli rei assentiri debere, errare enim eum qui assentitur rebus incertis; omnia autem esse incerta, et nihil turpius quam opinari, XXXII, 923 . Suspensionem assensionis dicebant magnam esse sapientis actionem, XXXII, 924 . Nonnulli inventionem ipsam veri in carnis sensibus ponebant, XXXIII, 441 . De rebus etiam manifestissimis dubitabant, XLI, 625 - 627 . Academicis novis omnia erant incerta, XLI, 646 .
 
 
-[0396] {#pl.219.0396}
+[396] {#pl.219.396}
 FATUM.--Fortunae quantum Cicero tribuerit, VI, 441 . Democritus asseruit omnia fortuito facta, VI, 119 , 760 . Mali quidam aestimant omnia fortuito geri, et variam in rebus humanis fortunam ludere, XXXIII, 400 . Mathematicorum de fato fatua doctrina ex ipsorummet factis ostenditur, XXXIII, 1061 . Qualiter apud Ciceronem arbitrii libertas consona fato exstet, CXCIX, 991 . Epicuri fatum, CXCIX, 546. Epicurus casum pro deo colit, CXCIX, 977 . Quisquis fortunam statuit, fata praecipitat et convellit: Fata, inquit Stoicus, regunt homines; fatum est in partibus illis quas sinus abscondit, CXCIX, 546. Stoicus fatalem inducit necessitatem, CXCIX, 976 .
 FELICITAS, VITA BEATA.--Peripatetici, in bonis animi, corporis et fortunae felicitatem collocabant, VI, 364 et seqq.; XLI, 630 : Aristipus in voluptate corporis, VI, 364 et seqq.; XLI, 227 , 601 : Aristoles in honestate ac virtute, VI, 364 et seqq.; Calliphus et Dinomachus in honestate cum voluptate juncta, VI, 364 et seqq.; XLIV, 852 : Diodorus in privatione doloris, VI, 364 et seqq.; Epicurus in voluptate corporis ibid., et XXXII, 942 ; XXXIII, 439 ; XXXVI, 944 ; XXXVIII, 809 : XLII, 1019 ; Herillus in scientia, VI, 364 et seqq.; Zeno in congruentia vitae cum natura, ibid.; Anthisthenes in virtute animi, XLI, 776 Animam, etiam cum sapientiam perceperit, transire de beatitudine in miseriam, et vice versa, quidam tenuerunt, XLI, 361 . Academici veteres a novis longe aberraverunt, ponentes beatitudinem in hac vita, XLI, 630 . Plato humanae animae falsas promittit beatitudines, XLI, 776 . Philosophi erraverunt constituendo beatitudinem in hac vita, XLI, 627 , 628 Beatam vitam sibi virtute propriae voluntatis efficere docebant, XXXIII, 830 . Stoici ponentes summum bonum in animo, magis a carne quam a corpore, animum avertebant, XXXIII, 440 . Stoicorum opinio de beata vita, XXXVIII, 809 , 812 , 853 , 854 .
 FINIS HOMINIS.--Error Anaxagorae in assignando homini fine, VI, 371 et seqq; cum ab illo quaereretur cujus rei causa natus esset, respondit: Coeli ac solis videndi, ibid.
@@ -74,7 +73,7 @@ MALUM.--Astris vel fato malum tribuebant ethnici, I, 268. Malum non est quod nat
 MALUM PRINCIPIUM.--Mala generis humani volunt Manichaei deputari nescio cui mali principio, aeternitati Dei coaeterno, XLV, 1339 . Duos deos, unum bonum, alterum malum, asserebant, XXXII, 1317 ; vel potius duas naturas aut substantias, duoque principia invicem contraria, XXXII, 1346 . Figmentum, de pugna Dei lucis cum principe tenebrarum, XLIV, 1071. Alia circa malum principium, XXXII, 608 , 1352 , 1355 , 1356 ; XXXIII, 722 ; XXXIV, 130 .
 
 
-[0397] {#pl.219.0397}
+[397] {#pl.219.397}
 MATERIA.--Hermogenes docet materiam fuisse Deo necessariam ad opera mundi, II, 216 . Materiam innatam introducit; Deo nato eam comparat, II, 46 , 198 ; et malam esse materiam, II, 208 . Materiam innatam volebant Pythagorici, Stoici et ipse Plato, II, 567 , 667 . Occurritur iis qui materiae aeternitatem e Scripturae verbis conantur astruere, XIV, 135 . Manichaei asserebant malum esse terram, seu molem tetram, perimmensam, profundam et longam, necnon mentem, sive molem tenuem atque subtilem per terram vagantem, XXXII, 716 , 1351 . Materiam tanquam coaeternam Deo conjungunt quidam gentilium, XLII, 380 .
 MATRIMONIUM.--Plato in sua Republica matrimonium rejicit. XXII, 657 . Vid. NUPTIAE.
 MENDACIUM.--Plato mendacium docet, XXIII, 412 .
@@ -86,7 +85,7 @@ NUMERI.--Ex numeris esse deos credidit Pythagoras, XLI, 181 .
 NUPTIAE.--Epicurus, voluptatis assertor, revocavit a nuptiis, XXIII, 280 . Plato nuptias contemnens, ita perversam temporum suorum timuit opinionem, ut naturae sacrificaverit, quo tanquam peccatum illud aboleretur, XXXIV, 126 ; illas rejicit, XXII, 657 .
 
 
-[0398] {#pl.219.0398}
+[398] {#pl.219.398}
 OCCISIO SUI IPSIUS.--Pythagorici et Stoici, animarum immortalitatem statuentes, voluntariam mortem inaniter persuadent, VI, 405 .
 ORIGO COGNITIONUM NOSTRARUM.--Epicurei et Stoici regulam comprehendendae veritatis in sensibus ponebant; Platonici in sola intelligentia, XXXIII, 441 . Vid. PERCEPTIONES.
 ORIGO RERUM.--De rerum origine quid senserit Plato, XXIII, 479 ; quid philosophi veteres, XXIII, 558; quid Anaxagoras, XLI, 226 ; quid Anaximander, ibid. Vid. ATOMI, MATERIA, MUNDUS.
@@ -104,7 +103,7 @@ PROBABILE.--Academici probabile induxerunt, XXXII, 955 ; probabile sequi citra a
 PROVIDENTIA.--Epicurus et illius sectatores Dei providentiam negaverunt, I, 517, 588; VI, 303 , 399 - 401 ; XLI, 601 ; XLII, 376 ; CXCIX, 977 . Zeno et alii gentiles philosophi fato omnia fieri dixerunt, I, 268 , 398 , 560 . Cicero fortunae quantum tribuerit, VI, 441 ; item Democritus, VI, 119 , 760 . Sententia quorumdam philosophorum qui ex siderum cursu atque constantia, suspicantur esse in coelestibus providentiam, et terrena contemni, dum nihil recti nec juxta ordinem in terris geritur, XXV, 82 . Deum esse animam motu ac ratione mundum gubernantem Varroni placuit, XLI, 138 . Dei providentiam res humanas non curare, impia iniquorum doctrina est, XXXVIII, 924 . Gubernationem rerum humanarum ad Deum non pertinere unde quibusdam est suspicio, XXXVIII, 318 . Pravi corde tres habent de Deo sententias, aut non est Deus, aut injustus est Deus, aut non gubernat res humanas, XXXVI, 273 . Providentiam quidam negant, XXXII, 1272 ; quidam eam pessime confitentur, 1273 .
 
 
-[0399] {#pl.219.0399}
+[399] {#pl.219.399}
 RATIOCINIUM.--Dialectica Aristotelis, artifex struendi et destruendi versipellis, in sententias coacta, in conjecturis dura, in argumentis operaria contentionum, II, 20. Argumentationibus res plana non debet fieri dubia, XXIII, 435 .
 RELIGIO.--Interpretatio vocis religionis, quam affert Cicero redarguitur, VI, 536 . Cynicorum habitus differentiam nullam facit in religione, XLI, 647 .
 REMINISCENTIA.--Animarum reminiscentia ex Platone et Pythagora improbatur et expugnatur, XXXII, 601 ; XLII, 1011 , 1012 .
@@ -113,7 +112,7 @@ SACRA vel SACRIFICIA.--Plato ejusque discipuli diis plurimis sacra facienda puta
 SCIENTIA.--Academici scientiam sustulerunt, VI, 355 , 356 ; XXXII, 923 . Academici contra Physicos ex rebus obscuris argumentati sunt, nullam esse scientiam, exemplis paucarum rerum incomprehensibilium contenti, amplexi sunt ignorantiam, tanquam scientiam totam sustulissent, quia in parte sustulerunt. Physici contra ex iis quae operta sunt argumentum trahebant, omnia sciri posse, contentique perspicuis, retinebant scientiam, tanquam totam, defendissent, quia ex parte defenderant, VI, 369 .
 
 
-[0400] {#pl.219.0400}
+[400] {#pl.219.400}
 SENSATIONES.--Stoicorum et Peripateticorum sententia circa affectus, sensationes et dolores, VI, 688 et seqq.
 SOL.--Philosophi dicunt solem esse sempiternum, XXXIII, 379 .
 TERRA.--Cultus terrae apud Phryges, XII, 987 ; unum ex principiis rerum, 983 .

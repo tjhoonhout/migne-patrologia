@@ -1,17 +1,17 @@
 ---
-id: pl.204.8291
-sigla: pl.204.concord
+id: pl.204.8291.la
+work: pl.204.8291
 title: "Concord"
-work: "Concord"
 creator: "Senatus populusque Romani"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8291.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Concord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Senatus populusque Romani  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Concordia
 CONCORDIA Inter dominum papam Clementem III et senatores populumque Romanum, super regalibus et aliis dignitatibus Urbis. Anno 1188.(MURATORI, Antiq. Ital., tom. III, pag. 785.)
@@ -42,5 +41,5 @@ Actum XLIV anno senatus, indictione sexta, mense Maii, die ultimo, jussu senator
 Et senatorum, Stephani Contebracae, Petri Berardi, Centii Muti, Joannis Centii, Guidonis Bobonis, Joannis Leonis, Joannis Parentii, Gregorii Malebranchae, Guidonis Roffredi, Jordani de Ponte Sancti Petri, Oddonis Caputferri Romani, Joannis de Flajano, Petri Joannis Adae, Centii de Gulferamo, Stephani Judicis, Nicolai Buccaemazi, Gerardi Petri de Gerardo, Jaquinti de Tosto, Piscionis Nicolai, Joannis Saxonis, Joannis Guidonis de Papa, Petri de Gerardo, Joannis Bartholomaei, Joannis Centii, Benonis Petri de Octaviano, Vitalis Pauli, Franconis Stephani, Petri Latronis, Cuntebrace, Petri de Gregorio, Petri Berardi de Blanca, Rainonis Buccaenuzae, Octaviani Joannis de Octaviano, Joannis Plage, Joannis Buccaemazi, Jordani Oddonis, Centii de Bertranno, Silvestri Petri Artonis, Joannis Scriniarii, Bartholomaei Ciconnis, Nicolai de Antonio, Joannis Astulfi, Angeli Romani de Joanne, Astaldi de Transtiberim, Joannis Gulferami, Matthaei Mecuminpunga, Jacobi Oddonis Franconis 2
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Id est donativa quae summi pontifices interdum distribuere magistratibus Romanorum consueverant. Vide quot Romanos proceres una patris appellatio alterum ab altero distingueret. Qui inter eos Guido Bobonis appellabatur, patruus fortasse fuit Hyacinthi cardinalis Ursini, qui in cathedra Romana tribus post annis Coelestini III nomen assumpsit; ei enim pater fuit Petrus Bobonis.

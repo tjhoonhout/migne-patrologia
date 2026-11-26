@@ -1,17 +1,17 @@
 ---
-id: pg.121.2311
-sigla: pg.121.index
+id: pg.121.2311.grc
+work: pg.121.2311
 title: "Index"
-work: "Index"
 creator: "George Kedrenos"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 121"
+authority-type: father
+edition: "PG 121"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2311.xml)"
 status: current
-anchors: "sigla.reference — {#pg.121.colN}"
+anchors: "migne-column — {#pg.121.colN}"
 ---
 
 # Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.121.colN}"
 **Author**: George Kedrenos  
 **Series**: PG 121  
 **Columns**: 5–7  
-
 [5] {#pg.121.5}
 
 ### ΓΕΩΡΓΙΟΥ ΤΟΥ ΚΕΔΡΗΝΟΥ ΣΥΝΟΨΙΣ ΙΣΤΟΡΙΩΝ.

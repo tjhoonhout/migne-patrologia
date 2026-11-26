@@ -1,17 +1,17 @@
 ---
-id: pl.072.1882
-sigla: pl.72.report
+id: pl.072.1882.la
+work: pl.072.1882
 title: "Report"
-work: "Report"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1882.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Report
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Uncertain author  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Relatio
 AD THEODORICUM REGEM RELATIO EPISCOPORUM.

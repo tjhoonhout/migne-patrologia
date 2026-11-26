@@ -1,17 +1,17 @@
 ---
-id: pl.140.1866
-sigla: pl.140.how-a-synod-is-to-be-initiated
+id: pl.140.1866.la
+work: pl.140.1866
 title: "How a Synod is to be Initiated"
-work: "How a Synod is to be Initiated"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140–1066D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1866.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # How a Synod is to be Initiated
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Uncertain author  
 **Series**: PL 140  
 **Columns**: 140–1066D  
-
 [140] {#pl.140.140}
 Quomodo initianda sit synodus
 QUOMODO INITIANDA SIT SYNODUS.

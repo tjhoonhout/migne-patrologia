@@ -1,17 +1,17 @@
 ---
-id: pl.035.2818
-sigla: pl.35.exposition-of-the-epistle-to-the-galatians
+id: pl.035.2818.la
+work: pl.035.2818
 title: "Exposition of the Epistle to the Galatians"
-work: "Exposition of the Epistle to the Galatians"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 35"
+authority-type: father
+edition: "PL 35"
 columns: "35"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2818.xml)"
 status: current
-anchors: "sigla.reference — {#pl.35.colN}"
+anchors: "migne-column — {#pl.35.colN}"
 ---
 
 # Exposition of the Epistle to the Galatians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.35.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 35  
 **Columns**: 35  
-
 [35] {#pl.35.35}
 Expositio Epistolae ad Galatas
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI EPISTOLAE AD GALATAS Expositionis liber unus.
@@ -210,5 +209,5 @@ PRAEFATIO.
 65. [Ib. VI, 18.] Conclusio Epistolae tanquam subscriptio manifesta est; nam et in nonnullis aliis Epistolis ea utitur: Gratia Domini nostri Jesu Christi cum spiritu vestro, fratres. Amen.
 
 
-[35] {#pl.35.35}
+[35] {#pl.35.35.2}
 De subsequenti opere, vide lib. 1, cap. 24, Retractationum, a col. 622, verbis, Post hunc librum exposui, usque ad col. 623, verbis, Scripsit Apostolus. M. Scriptus circiter Christi annum 394: scilicet Augustino adhuc presbytero, ex lib. 1 Retract., capp. 23 et 24. Castigatus est (hic liber) ad eosdem codices cum Expositione Epistolae ad Romanos: praetereaque ad alterum Thuaneum, ad Albinensem, Michaelinum et Sergiensem. Comparavimus praeterea eas omnes editiones initio Retr. et Confess. t. 1, memoratas. M. I Retract. cap. 24, n. 1. Vid. lib. 1 de Serm. Dom. in monte, cap. 17, n. 51. Lovanienses codicis Amandiensis auctoritate reponunt, his qui videbantur esse aliquid. Caeteris tamen libris abest, esse aliquid, quo etiam in antiquis Corbeiensibus Bibliis caret Vulgata; atque haec ibi habet, his qui videbantur, sicque tres Mss. hic: at alii octo, necnon Am. et Er., his qui videntur. Porro in graeco est, toîs docoûsi, id est eis qui eminent in Ecclesia, uti interpretatur Augustinus. Am. Er. et Mss. decem, Mihi enim qui videntur, nihil apposuerunt; nec habent, aliquid. Forte in graeco erat, heptaplasiona. Am. et Er. consentientibus decem Mss., quae utique universitatis Ecclesiae. Ita Mss. At editi, charitatis conservatio est, Res ipsae, etc. Sic aliquot Mss. At editi, ipsam quodammodo legem vivit. Forte, prohibet imponi, aut, potius exponit. Mss. novem, quod fidei signaculum accepit; praetermisso, ad Lov., habebit praestantissimum praemium. Alii codices, praesentissimum praemium. Editi, praevidit. Melius Mss., providit. Editi: Ex poena quippe est et maledictio peccati. Mss. duo, et maledicto peccato. Item duo, maledicti peccati; omissa particula, et. Nos cum aliis novem Mss., et maledictione peccati. I Retract. cap. 24, n. 2. Tres Mss., Ecclesia Jerusalem coelestem congregat. Unus, Ecclesia in Jerusalem coelestem congregatur. Sic Mss. At Lov., ex fide Domini per prophetiam. Sic plures Mss. At editi, per Angelos, sed in manu. Sic Am. Er. et novem Mss. At Lov., per potentiam et singularitatem. Sic juxta Er. Lugd. Ven. In B., uxoris. [M.] Lov., ex auctoritate trium manuscriptorum, volens facit, cum de ea quod bonum est fit. Ante vero in editis Am. et Er. legebatur, volens facit cum ea (subaudi, divina providentia) quod bonum est: quam lectionem firmant omnes nostri Mss. excepto Albinensi, qui habet, volens facit, cum facit id quod bonum est. Am. Er. et decem Mss., sub tanto. Deest, saepe, apud Am. Er. et septem Mss. Editi hic et infra, in vobis. At Mss., in vos, juxta graecum. Hunc locum, « Vae peccatis, » etc., transtulit in librum Enchiridii, cap. 80. Lov., prior dilexit nos. [M.] Sic Mss. juxta graecum. At editi, bonum autem est. Duo Mss., minimum suum eumdem ipsum ille qui ait. Tres Mss., coelestibus justitiam deserentibus. Ita sex Mss. At Lov., ad patres. Am. et Er., ad parentes Sic Mss. Editi vero, et reddita. Editi, levi jugo. Mss., leni jugo. I Retract. cap. 24, n. 2. Tres Mss., in qua Dominus mortalitatem carnis. Tres Mss., se revocans. Am. Er., et communis periculi cogitatio in corde reservetur. Sic etiam Mss. uno tantum excepto.

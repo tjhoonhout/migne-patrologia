@@ -1,17 +1,17 @@
 ---
-id: pl.066.1695
-sigla: pl.66.roman-order
+id: pl.066.1695.la
+work: pl.066.1695
 title: "Roman Order"
-work: "Roman Order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 66"
+authority-type: father
+edition: "PL 66"
 columns: "66"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1695.xml)"
 status: current
-anchors: "sigla.reference — {#pl.66.colN}"
+anchors: "migne-column — {#pl.66.colN}"
 ---
 
 # Roman Order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.66.colN}"
 **Author**: Uncertain author  
 **Series**: PL 66  
 **Columns**: 66  
-
 [66] {#pl.66.66}
 Ordo Romanus
 ANTIQUUS ORDO ROMANUS.
@@ -28,22 +27,22 @@ ANTIQUUS ORDO ROMANUS.
 ADMONITIO IN SEQUENTEM ORDINEM ROMANUM.
 
 
-[0997] {#pl.66.0997}
+[997] {#pl.66.997}
 Veteri Calendario Romano et Liturgiae Gallicanae expositioni 1 subjicere libet antiquum Ordinem Romanum, ad usum monasteriorum ab annis circiter mille accommodatum, cujus antiquitatem probat non solum codicis Morbacensis, a quo illum accepimus, character annos minimum 900 repraesentans, sed etiam varii ritus qui in ea praescribuntur, qui jam dudum et in Romana Ecclesia et in Galliarum monasteriis, quibus usui fuisse videtur, obsoleti sunt. Imprimis est illud quod festum de conceptione B. Virginis, qua incarnatum Dei Verbum annuntiante angelo in utero suscepit, hebdomada ante natale Domini celebrari praescribit: quem ritum commendat concilium Toletanum X, anno 656 celebratum, tanquam per diversas jam mundi partes observatum, servantque hactenus Ecclesiae Mediolanensis et Toletana. Nec minus antiquitatem spirat ordo sacrorum librorum in nocturnis vigiliis legendorum, quo prophetas post Epiphaniam, non epistolas Apostoli, legendos decernit, id quod alio in codice Morbacensi annorum minimum mille praescriptum reperimus. Eamdem antiquitatem repraesentare existimamus ritum post communionem annuntiandi a diacono ventura festa, qui nullibi nobis aliquando praescriptus occurrit.
 
 
-[0998B] {#pl.66.0998b}
+[998B] {#pl.66.998b}
 Porro cum plura notatu digna hoc in ordine videantur, illud praesertim singulari consideratione ponderandum est, quod orationes post oblationem dicendae secrete nullo alio audiente recitandae praescribuntur, qui locus sufficere debet ad refutandos nonnullos novitatum amatores, qui contra universalis Ecclesiae Romanae consuetudinem, propria auctoritate integram missam, secretas orationes canonemque ipsum eodem vocis sono, hoc est alte pronuntiant. Nam quod respondent variis antiquisque auctoribus secretas et canonem sub silentio recitari praescribentibus, quod, inquam, aiunt, silentium, apud illos cantui tantum, non altae voci opponi, omnino falsi convincitur, ut nullus sit amplius effugiendi locus, cum SECRETE NULLO ALIO AUDIENTE ante annos mille in Ecclesia Romana aliisque ipsius ordinem sequentibus haec dicerentur.
 
 ### ANTIQUUS ORDO ROMANUS AD USUM MONASTERIORUM, AB ANNIS CIRCITER MILLE ACCOMMODATUS EX MS. CODICE MORBACENSI. IN NOMINE DEI SUMMI INCIPIT BREVIARIUM ECCLESIASTICI ORDINIS, Qualiter in coenobiis fideliter Domino servientes, tam juxta auctoritatem catholicae atque apostolicae Romanae Ecclesiae, quam et juxta dispositionem Regulae S. Benedicti missarum solemniis, vel natali sanctorum, sive officiis divinis anni circuli die noctuque, auxiliante Domino, debeant celebrare, sicut in sancta ac Romana Ecclesia sapientibus ac venerabilibus Patribus traditum fuit.
 
 
-[0998C] {#pl.66.0998c}
+[998C] {#pl.66.998c}
 ANTIQUUS ORDO ROMANUS AD USUM MONASTERIORUM, AB ANNIS CIRCITER MILLE ACCOMMODATUS EX MS. CODICE MORBACENSI. IN NOMINE DEI SUMMI INCIPIT BREVIARIUM ECCLESIASTICI ORDINIS, Qualiter in coenobiis fideliter Domino servientes, tam juxta auctoritatem catholicae atque apostolicae Romanae Ecclesiae, quam et juxta dispositionem Regulae S. Benedicti missarum solemniis, vel natali sanctorum, sive officiis divinis anni circuli die noctuque, auxiliante Domino, debeant celebrare, sicut in sancta ac Romana Ecclesia sapientibus ac venerabilibus Patribus traditum fuit.
 Primitus enim in Adventum Domini cum omni officio divino a kalendis Decembris incipiunt celebrare, et in ipsa nocte initiantur legi ad vigilias Esaïam prophetam usque in Natalem Domini, semper a capite rependendum ipsum leguntur. Deinde una ebdomada ante Natale Domini de 2 conceptione S. Mariae incipiunt canere. In ipsa vero ebdomada quarta et sexta feria seu et sabbato stationes publicas faciunt, et omnes jejunium faciant, et missarum solemniis cum omni officio divino de ipso ordine pertinentem celebratur. In ipso vero sabbato sacerdotes et caeteri ministri Ecclesiae, si necesse fuerit, ordinantur. Si autem et vigiliae venerint natalis Domini sabbato praecedente hebdomata, omnem celebrationem vel ordinationem quam diximus usque in sabbatum consummantur. In ipsa autem ordinatione sacerdotum praeter quatuor tempora anni, nullatenus ordinatur. Id est primum ver, quod est ebdomata prima mensis primi Martii: ita tamen si ipsa ebdomata infra Quadragesima contigerit. Deinde requiritur aliud tempus aestatis, quod venit mense 4 Junii, quod sequitur ebdomata prima post Pentecostem. Sequitur tertium tempus autumni, quod est mensis septimi Septembrii, quod agitur tertia ebdomata ipsius mensis. Inde sequitur quartum tempus anni hiems, quod est mensis decimi, December sicut supra diximus. Hoc est ebdomata prima ante Natale Domini ordine quo diximus quarta et sexta feria seu sabbato celebrantur.
 
 
-[0999B] {#pl.66.0999b}
+[999B] {#pl.66.999b}
 Gesta 3 S. Eugeniae vel ejus commemorationem pridie Natalis Domini tantum ad vigiliis celebrantur. Matutinis vero de supradicto die pridie Natalis Domini ejus missa hora tertia cantatur et celebratur. Ipsa vero die nisi forte dominica contigerit omnes publicum jejunium faciant, et hora nona vigilia Natalis Domini missas celebrant, et alleluia minime canuntur. Omni vero tempore quando jejunium faciunt, et hora nona missas celebrant, nec Gloria in excelsis Deo nec alleluia canuntur. In ipsa vero vigilia Natalis Domini in coenobiis monachorum nocte superveniente paululum requiescunt; deinde surgentes temporius, celebrant sicut decet vigilia Domini. Id est expletis novem psalmis cum antifonis seu novem lectionis de humeliis S. Augustini vel papae Leonis aut S. Grigorii cum responsoriis, et finiunt vigilia, deinde secuntur matutinae cum antefonis. Expletis vero matutinis, praeparantur se qualiter missas celebrare debeant; et 4 ut gallus cantaverit: mox cum omni decore vel ordine sacerdotum ad missas ingredientur. Expleta vero missarum solemnia, communicent omnes, et in ipsa nocte ad missas semper Gloria in excelsis Deo, alleluia pariter canunt. Deinde mox luce super veniente, procedunt ad 5 aliam ecclesiam, et similiter celebrantur aliam missam sicut et prius. Similiter iterum competente hora diei procedant ad ecclesiam, et celebrant missas sacrae Nativitatis Domini. Unam postquam gallus cantaverit, aliam mane prima, tertiam in die, sicut mos est, in honore sanctae Trinitatis celebrantur, sicut S. Gregorius in humiliis suis loquitur dicens: Quia missarum solemnia ter hodie celebraturi sumus; ita et nos oportet ut similiter sanctae Nativitatis Domini diem in Trinitatis numero missarum solemnia celebremus.
 
 
@@ -79,5 +78,5 @@ A Quinquagesima vero incipiente usque quinto decimo die ante Pascha jam diximus 
 Primitus enim induunt sacerdotes una cum diaconibus vestibus cum quibus vigilias celebrantur, et procedunt de sacrario levitae tantum cum subdiaconibus duo et duo juxta se adhaerentes, sine luminibus accensis, canentibus interim fratribus laetania. Ut autem ad altare venerint stantes in ordinis suis, ille qui cereum benedici debet, stans in medio postulans eos pro se orare, et faciens crucem super cereum, et accipiens a subdiacono lumen quod in parasceve absconsum fuerit, et accenso cereo dicit, Dominus vobiscum. Respondent omnes, Et cum Spiritu tuo. Deinde dicit, Oremus, et dicit orationem primam. Deinde dicit, Dominus vobiscum. Respondent omnes, Et cum Spiritu tuo. Iterum dicit, Sursum corda. Respondent Habemus ad Dominum. Iterum dicit, Gratias agamus Domino Deo nostro. Respondent, Dignum et justum est. Vel omnia sicut in sacramentorum commemorat. Benedicto autem cereo, revertentur in sacrario. Deinde procedent sacerdotes de sacrario cum diaconibus juxta ordines suos cum accensis cereis de ipso lumine cum turabulis thimiamatum. Iterum canuntur laetania. Ipsa autem expleta, stantibus vero et dat sacerdos orationem retro altare, sicut mos est. Et sedentibus sacerdotibus in ordinis suis, et ingredientur ad legendum. Post unamquamque lectionem dat sacerdos orationem, sicut in Sacramentorum commemoratur. Expletis vero lectionibus, cum canticis eorum et benedictionibus, revertentur omnes ministri ecclesiae in sacrarium cum accensis cereis, expectantes horam qua ad missas ingredidebeant. Cum autem stella in coelo apparuerit, statim iterum incipiunt tertio laetania, et procedunt de sacrario sicut ante fecerunt cum cereis accensis vel turabulis. Expleta autem laetania, incipiat abbas aut presbyter qui missas celebretur, Gloria in excelsis Deo, Hoc finito, legatur lectio Apostoli et cantetur, alleluia, Dominus regnavit. Tractum qualem volueris, et legatur lectio Evangelii, aut episcopus, aut presbyter legatur. Ad communionem cantetur, Agnus Dei, et complebuntur omnia missarum solemnia ordine sicut reliquis diebus Dominicis. Et in ipsis VII diebus Paschae, et in omni officio divino, ita agatur sicut et diem sanctum Paschae praeter tantum psalmum de unamquemque die psalluntur semper cum alleluia et usque quinquagesimo die a Pascha, quod est Pentecotem, tam psalmi quam responsoria cum versibus et antefonis omnes cum alleluia, sunt canendi. Ascensione vero Domini, cum omni officio divino de ipsa die pertinente sicut reliquis diebus dominicis celebrantur. Responsorium vero vel antefonae, usque in sabbato Pentecosten de ascensione Domini, canuntur. Sabbato Pentecosten omnes jejunium faciunt, et omne officio divino tam et lectiones quam et baptismum ordine quod diximus in sabbato sancto celebrantur. Tanto hora septima incipiente ingrediuntur ad vigilias vel missarum solemniis, ut hora nona diei expleta omne consumentur. Diem sanctum Pentecosten, si ut et diem sanctum Paschae celebrantur. Ipsa vero ebdomata post Pentecosten a IV et VI feria seu sabbato jejunium faciunt, et missarum solemnia cum omni officio, sicut et in Sacramentorum commemorat, celebrantur. Octavas autem Pentecostes sicut et dominica praecidente ita celebrentur. Post hos vero dies anni circulus quae adventum Domini praeter natalitia sanctorum, vel quod commemoravimus, tam psalmi quam responsoria, vel antifonae et matutinis et vespertinis laudibus de cotidianis diebus canuntur. Agenda vero mortuorum ad vigilias, psalmi quoque et lectiones cum responsoriis vel antefonis in matutinis laudibus sine alleluia, de ipsis est canendum. Ad missas eorum Gloria in excelsis Deo nec alleluia cantatur, et consummata sunt omnia.
 
 
-[66] {#pl.66.66}
+[66] {#pl.66.66.2}
 Quae scilicet opuscula Antiquo Ordini quem hic excudimus praemissa sunt in Thesauro Marteniano ex quo illum expressimus. In illo autem Ordine orthographiam et syntaxim manuscripti servare debuimus. [EDIT]. Hic locus de activa conceptione B. Virginis qua Verbum divinum in utero operante Spiritu sancto concepit, intelligendus est. S. Eugeniae memoriam III idus Septembris olim recolebant Cassinenses monachi una cum SS. Prothi et Hyacinthi. Hic non obscure indicat primam in Natali Domini missam in primo galli cantu circa mediam noctem celebratam fuisse, quod praescriptum in pluribus iisque antiquis Sacramentorum libris reperimus, ac demonstravimus in libro de Antiqua ecclesiae disciplina in divinis celebrandis officiis, pag. 88. Hinc colliges tres in Natali Domini missas non in una, sed in diversis ecclesiis celebratas fuisse, quod alias a nobis probatum est. Hic locus egregie confirmat ea quae in libro I de Antiquis Ecclesiae Ritibus cap. 4, art. 8, n. 5, diximus de secretis et canone missae sub silentio pronuntiandis. Hinc colliges non minores oblatas pro populi communione olim consecratas fuisse, sed maximas; quas diaconi in plures particulas confringebant. Jejunium olim in vigilia Epiphaniae a fidelibus observatum fuisse singulari libello demonstravit olim Johannes Des Lions, decanus ecclesiae Silvanectensis adversus prophanas quorumdam superstitiones, qui hanc diem potationibus insumunt. Huic voto favet concilium Quini-sextum can. 89. Dies salutiferae passionis in jejunio, et oratione, et cordis compunctione peragentes fideles, usque ad mediam magni sabbati noctem jejunare oportet. Et Regula Magistri, cap. 58 decernit, ut qui praeter infantes infirmos et senes, die Parasceves cibi aliquid gustare voluerit, benedictione quae cibis impenditur privetur.

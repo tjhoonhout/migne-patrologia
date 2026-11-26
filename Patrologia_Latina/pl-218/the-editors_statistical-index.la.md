@@ -1,25 +1,24 @@
 ---
-id: pl.218.4200
-sigla: pl.218.statistical-index
+id: pl.218.4200.la
+work: pl.218.4200
 title: "Statistical index"
-work: "Statistical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
-columns: "218–0238"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 218"
+columns: "218–238"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4200.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Statistical index
 
 **Author**: The Editors  
 **Series**: PL 218  
-**Columns**: 218–0238  
-
+**Columns**: 218–238  
 [218] {#pl.218.218}
 Index statisticus
 V. INDEX STATISTICUS OMNIUM AUCTORUM QUORUM SCRIPTA PRAECIPUA IN PATROLOGIAE LATINAE CURSU EXCUDUNTUR.
@@ -38,38 +37,38 @@ ORDO PRIMUS.
 SS. Doctores 8 vulgo numerantur apud Latinos, seu 10, si addantur SS. Bonaventura et Thomas Aquinas, qui nondum in nostro Cursu recensentur: Cyprianus (S.), episc. et mart., Africanus, an. 259. Hilarius (S.), episc. Pictav., Gallus, 369. Ambrosius (S.), episc. Mediol. Romanus, 397. Hieronymus (S.), presb. Stridon., Ligurinus, 420. Augustinus (S.), episc. Hipp., Africanus, 430. Leo Magnus (S.), papa, Italus, 461. Gregorius Magnus (S.), papa, Romanus, 604. Bernardus (S.), abbas Claraeval., Gallus, 1153.
 
 
-[0226] {#pl.218.0226}
+[226] {#pl.218.226}
 Inter quos papae 2; episcopi 4; presbyter 1; abbas 1; Romani vel Itali 3; Africani 2; Galli 2; Ligurinus 1. Omnes inter Sanctos annumerantur, et unus Martyrii palmam retulit.
 
 ### ORDO II.
 
 
-[0225] {#pl.218.0225}
+[225] {#pl.218.225}
 ORDO II.
 
 
-[0227] {#pl.218.0227}
+[227] {#pl.218.227}
 Inter Occidentalis Ecclesiae Patres recenseri solent, etsi titulo doctoris nondum decorentur, qui sequuntur auctores numero 57: Tertullianus, presb. Afric., 245. S. Zeno, episc. Veron. saec. III. S. Optatus, episc. Milev., 375. Paulus Orosius, presb. Hisp. saec. IV. S. Philastrius, episc. Brix. saec. IV. S. Pacianus, episc. Barcinon., 397. S. Sulpicius Sever., presb. Aquit., 403. S. Chromatius, Aquileiens. episc., 407. S. Gaudentius, episc. Brixien., 420. Rufinus, Aquileien. presb., 420. S. Paulinus, Nolanus episc., 422. Joannes Cassianus, presb. Massil., 430. Possidius, episc. Calamen., 434. S. Vincentius Lirin., presb. monach., 440. S. Eucherius, Lugd. episc., 449. S. Hilarius, Arelat. episc., 449. S. Patricius, Hibern. episc., 450. S. Prosper, presb. Aquit., 450. S. Petrus Chrysolog., Ravennat episc., 450. S. Salvianus, presb. Massilien., 450. S. Valerianus Cemeliens episc., 454. S. Nicetas, Aquil. episc. 458. S. Maximus, Taurin. episc. 466. S. Sidonius Apollinaris., Claromont. episc., 482. S. Faustus Regiens., episc., 485. S. Avitus, Viennens. episc., 494. Vigilius, Taps. episc., 493. S. Eleutherius, Tornac., episc., 525. S. Fulgentius, Rusp. episc., 533. S. Laurentius, Novar. episc., 540. S. Caesarius, Arelat. episc., 542. S. Benedictus, instit. mon. abb., 543. Fulgentius Ferrandus, diac. Afric., 547. S. Germanus, Paris. episc., 576. S. Columbanus, abbas Hibern., 615. S. Isidorus, Hispal. episc., 636. S. Desiderius, Cadurc. episc., 651. S. Eugenius, Tolet. episc., 657. S. Eligius, Noviom. episc., 659. S. Hildefonsus, episc. Tolet., 669. S. Julianus, episc. Tolet, 690. Ven. Beda, presb. Brittan., 730. S. Bonifacius, Mogunt. episc., 747. S. Paulinus, Aquileiens. episc., 804. S. Benedictus, Anian. abb., 822. S. Abbo, Floriac. abb., 1004. S. Petrus Damianus, Ostien. episc., 1072. S. Lanfrancus, episc. Cantuar., 1089. S. Bruno, Carthus. instit. abb., 1101. S. Anselmus, Cantuar. episc., 1109. B. Ivo Carnot. episc., 1115. S. Bruno Astensis episc, 1125. B. Hugo a S. Victore canon., 1142. B. Guerricus. Cisterc. monach., 1157. Petrus Venerab., Cluniac. abb., 1158. B. Amedeus Lausan. episc., 1139. B. Richardus a S. Vict. canon., 1173.
 
 
-[0228] {#pl.218.0228}
+[228] {#pl.218.228}
 Ex his SS. Patribus episcopi 38; presbyt. 8; diaconus 1; abbates et religiosi 9, Gallo-Franci 21; Itali 8; Hispani 7; Afri 7; Angli 4; Ligurini et Lombardi 3; Hiberni 2; Belgae 2; Germanus 1; Illyricus 1; Thracius 1; incerti 2: Simul 58. Inter quos sancti 38 numerantur.
 
 ### ORDO III.
 
 
-[0227] {#pl.218.0227}
+[227] {#pl.218.227.2}
 ORDO III.
 Inter Patres merito recensentur Romani Pontifices quorum scripta etsi ut scriptores habeantur non semper occurrant, attamen vere auctores existimari et Patres nuncupari merentur. Cum hujus Patrologiae cursus temporibus tantum Tertulliani incipiat, seu S. Stephani papae, hujus praedecessores supplevimus auxilio Anastasii Bibliothecarii et Isidori Mercatoris, ut exhibeatur integra SS. Pontificum catena; Italico tamen charactere eos distinguimus. Nota incipere nos ab Anacleto, non autem a Lino et Cleto, quibus nemo quidquam tribuit. SS. Anacletus, Graecus, 79. Clemens I, Romanus, 100. Evaristus, Graecus, 109. Alexander I, Romanus, 119. Sixtus I, Romanus, 127. Telesphorus, Graecus, 139. Hyginus seu Iginus, Graecus, 142. Pius I, Italus, 150. Anicetus seu Anicius, Syrus, 168. Soter, Italus, 177. Eleutherius, Graecus, 192. Victor I, Afer. 202. Zephyrinus, Romanus, 218. Calixtus I, Romanus 222. Urbanus I, Romanus, 230. Pontianus, Romanus, 230. Anterus, Graecus, 239. Fabianus, Romanus, 242. SS. Cornelius I, Romanus, 252. S. Lucius I, Romanus, 253. S. Stephanus I, Romanus, 257. S. Sixtus II, Graecus, 258. S. Dionysius, Romanus, 259. S. Felix I, Romanus, 269. S. Eutychianus, Italus, 280. S. Caius, Italus, 295. S. Marcellinus, Romanus, 304. S. Marcellus, Romanus, 309. S. Melchiades, Afer, 314. S. Sylvester I, Romanus, 333. S. Marcus, Romanus, 334. S Julius I, Romanus, 352. S. Liberius, Romanus, 356. S. Felix II, Romanus 357. S. Damasus, Romanus, 384. S. Siricius, Romanus, 398. S. Anastasius, Romanus, 401 S. Innocentius I, Italus, 417. S. Zozimus, Graecus, 418. S. Bonifacius I, Romanus, 419. S. Coelestinus, Romanus, 439. S. Sixtus III, Romanus, 440. S. Hilarius, Sardus, 462. S. LEO MAGNUS, Ecclesiae doctor, Italus, 461. S. Simplicius Italus, 483. S. Felix III, Italus, 492. S. Gelasius natione Afer. 496. Symmachus Italus, 511. Hormisdas, Italus, 514. Felix IV, Italus, 530. Bonifacius II, Romanus, 531. Joannes II, Romanus, 535. Agapetus I, Romanus, 536. Silverius, Italus, 537. Vigilius, Italus. 555. Pelagius I, Romanus, 560. Joannes III, Romanus, 572, Benedictus I, Romanus, 577. Pelagius II, Romanus, 590. S. GREGORIUS Magnus Ecclesiae doctor, Romanus, 604. S. Bonifacius IV, Italus, 607. S. Deusdedit, Romanus, 617. Bonifacius V, 625. Honorius I, Italus, 638. Joannes IV, Italus, 642. S. Theodorus, Graecus, 648. S. Martinus I, Italus, 649. Vitalianus, Italus, 669. S. Adeodatus, Romanus, 676. S. Donus, Romanus, 678. S. Agatho, Siculus, 679. Leo II, Siculus, 683. Benedictus II, Romanus, 684. Joannes V, Italus, 686. Sergius I, Syrus, 700. Joannes VI, Graecus, 705. Joannes VII, Graecus, 707. Constantinus, Syrus, 715. S. Gregorius II, Romanus, 731. S. Gregorius III, Syrus, 741. S. Zacharias, Graecus, 752. S. Stephanus II, Romanus, 762. S. Paulus I, Romanus, 767. Stephanus III, Siculus, 771. Adrianus I, Romanus, 797 S. Leo III, Romanus, 816. Stephanus IV, Romanus, 817 Paschalis I, Romanus, 824. Eugenius II, Romanus, 827. Valentinus, Romanus, 827. Gregorius IV, Romanus, 844. Sergius II, Romanus, 847. Leo IV, Romanus, 855. Benedictus III, Romanus, 858. Nicolaus I, Romanus, 867. Joannes VIII, Romanus, 882. Martinus I, Romanus, 884. Adrianus III, Romanus, 885, Stephanus V, Romanus, 891. Formosus, Italus, 896. Stephanus VI, Romanus, 897. Romanus, Italus, 897. Joannes IX, Italus, 905. Benedictus IV, Romanus, 905. Christophorus antipap., Romanus, 905. Sergius III, Romanus, 911. Anastasius III, Romanus, 913 Joannes X, Romanus, 928. Leo VI, Romanus, 929. Stephanus VII, Romanus, 930. Joannes XI, Italus, 936. Leo VII, Romanus, 939. Stephanus VIII, Germanus, 942. Marinus II, Romanus, 946. Agapetus II, Romanus, 956. Joannes XII, Romanus, 963. Leo VIII, Italus, 965. Joannes XIII, Romanus, 972. Benedictus VI, Romanus, 974. Benedictus VII, Italus, 983. Joannes XIV, Italus, 984. Joannes XV, Romanus, 996. Gregorius V, Germanus, 999. Sylvester II, Gallus, 1003. Joannes XVIII, Romanus, 1009. Sergius IV, Romanus, 1012. Benedictus VIII, Italus, 1024. Joannes XIX, Romanus 1032. Benedictus IX, Italus, 1038. Gregorius VI, Romanus, 1046. Clemens II, Germanus, 1047. S. Leo IX, Gallus, 1054. Victor II, Germanus, 1057. Stephanus IX, Gallus, 1058. Nicolaus II, Gallus, 1061, Alexander II, Italus, 1073 S. Gregorius VII, Italus, 1085. Victor III, Italus, 1087. Urbanus II, Gallus, 1099. Paschalis II, Italus, 1118. Gelasius II, Italus, 1119. Calixtus II, Gallus, 1124. Honorius III, Romanus, 1130. Anacletus Petrus Leonis antip. Romanus, 1138. Innocentius II, Romanus, 1143. Coelestinus II, Italus, 1144. Lucius II, Italus, 1145. Eugenius III, Italus, 1153. Anastasius IV, Romanus, 1154. Adrianus IV, Britannus, 1159. Alexander III, Italus, 1181. Lucius III, Italus, 1185. Urbanus III, Italus, 1187. Gregorius VIII, Italus, 1187 Clemens III, Romanus, 1191 Coelestinus III, Romanus, 1198. Innocentius III, Italus, 1216.
 
 
-[0230] {#pl.218.0230}
+[230] {#pl.218.230}
 Ex praecedentibus SS. Pontificibus 62 ut sancti habentur in Ecclesia; origine autem Romani Italive numerantur 123; Graeci 11; Syri 4; Germani 4; Galli 6; Siculi 3; Afri 3; Britannus 1; Sardus 1; Simul 156.
 
 ### SERIES SECUNDA SCRIPTORES ECCLESIASTICI.
 
 
-[0229] {#pl.218.0229}
+[229] {#pl.218.229}
 SERIES SECUNDA SCRIPTORES ECCLESIASTICI.
 Scriptores qui vulgo nuncupantur hos duplici partimur ordine: prior complectitur eos qui majores ratione operum inveniuntur: posterior ordo iis constat qui minoris momenti existimantur propter suorum scriptorum exiguitatem.
 
@@ -83,7 +82,7 @@ Claudius Marius Victor, 426. Salonius Viennen., 453. Arnobius Junior, 460. Mamer
 ### Scriptores Germani, 53.
 
 
-[0231] {#pl.218.0231}
+[231] {#pl.218.231}
 Scriptores Germani, 53.
 Leidradus, 816. Amalarius Symphosius, 836. Eginhardus, 840. Theganus, 843. Candidus Fuld., 840. Freculphus, 850. Haymo Alberstat., 853. Wolfhardus, 898. Anamodus, 899. Radbodus Traject., 918. Widukindus, 983. Hrotsuitha virgo, 999. Notgerus, 1008. Henricus imp., 1024. Thangmarus, 1025. Burchardus, 1026. Adelboldus, 1027. Lambertus Aschafnaburg., 1034. Froumundus, 1040. S. Bruno Herbipol., 1045. Arnoldus Emmeramm., 1045. Rodulfus Glaber, 1048. Wippo, 1051. Hermannus Contract., 1054. Gozechinus, 1059. Lambertus Hersfeld., 1077. Bruno Magdeburg., 1079. Udalricus Cluniac., 1086. Aribo Frising., 1090. Willelmus Hirsaug., 1091. Hugo Flaviniac., 1100. Manegoldus magist., 1100. Joannes Wirzeburg., saec. XII. Thioffridus, 1108. Berengosus, 1112. Cosmas Pragens., 1125. Wernerus, 1126. V. Rupertus, saec. XII. Hermannus, 1134. Udascalcus, 1135. Honorius Augustod., 1136. Stephanus de Balgiaco, 1136. S. Otto Bamberg., 1134. Godefridus Admont., 1142. Hariulfus, 1142. Anselmus Havelberg., 1154. Ven. Garnerus a S. Vict., 1166. Ven. Gerohus, 1169. Arno, 1175. S. Hildegardis, 1178. Ermengaudus, 1192. Absalo, 1203. Guntherus, 1212.
 
@@ -110,7 +109,7 @@ S. Cummianus, 661. Jonas Elnonens., 670. Abedoc saec, VIII. Ethelwolfus saec. VI
 ### Scriptores Helvetici, 8.
 
 
-[0232] {#pl.218.0232}
+[232] {#pl.218.232}
 Scriptores Helvetici, 8.
 Iso Sangall., 871. Grimaldus Sangall., 872. Ratpertus Sangall., 890. Notkerus Balbulus, 911. Helpericus, 980. Berno, 1048. Bertholdus, 1080. Sicardus, 1215.
 
@@ -137,7 +136,7 @@ Hujus ordinis scriptores duas in categorias distribuuntur: prima, eorum est quor
 ### SCRIPTORES MINORES CUM TITULO EDITI, 513.
 
 
-[0233] {#pl.218.0233}
+[233] {#pl.218.233}
 SCRIPTORES MINORES CUM TITULO EDITI, 513.
 
 ### Gallo-Franci. 227.
@@ -147,14 +146,14 @@ Rheticius, 310 Nazarius, 320. Ausonius, 367. Pacatus, 380. Faustinus, 384. Marce
 ### Germani 72.
 
 
-[0234] {#pl.218.0234}
+[234] {#pl.218.234}
 Germani 72.
 Celsus, saec. III. S. Martinus Turon., 399 S. Sturmius Fuld., 776 S. Ludgerus, 809. Amalarius Trevir., 815. Remigius Curien., 820. S. Egil Fuld., 822. Jesse Ambian., 834. Ebbo Remens., 850. Erchambertus Frising., 853. Aldricus Cenoman. 856. Lotharius imp., 868. Guntharius Colon., 868. Luidbertus, 889. Hatto Mogunt., 912. Robertus Metens., 916. Dado Virdun., 923. Cappidus, 943. Cosmas Japygus, 950. S. Odo Cantuar., 961. Sigehardus, 963. S. Mathildis, 968. Eraclius Leodien., 971. Udalricus Augustod., 973. Wigo, 980. Ethelwoldus Vinton., 983. Theodericus Met., 984. Gumpoldus, 985. Joannes Smera, 990. S. Adelbertus Prag., 997. Albuinus eremita, saec. X. Purchardus, 1003. Arnoldus Alberstat, 1011. Aribo Mogunt., 1031. Ebalus Remen., 1032. Meginfredus, 1033. Godehardus, 1038. Conradus II imp., 1038. Gottescalchus, 1039. Bracilaus Bohemor. rex, 1039. Heribertus Eichstett., 1042. Poppo, 1045. Seifridus, 1048. Pappius, 1050. Eberardus, 1050. Peringerus, 1055. Henricus III, 1056 . Udalricus, 1060 . Widricus S. Ghisleni, 1062 . S. Anno Colon., 1072 Sigefridus Mogunt., 1072 . Gundecharus Eichstett., 1073 . Adamus Bremen., 1076 . Deoduinus Leodien., 1076 . Theodoricus Padersburn., 1079 . Godefredus Stabul., 1180. Hermannus Meten., 1090 . Wolfelmus, 1102 . Ekkardus, 1102 . Henricus IV, 1106 . Theodoricus, 1107 . Adelgorius, 1110 . Valramus, 1010 . Conon Praenest. Card., 1124 . S. Norbertus Praemonst. fundat, 1134 . S. Otto Bamberg., 1134 . Adelbertus Mogunt., 1136 . Wolbero S. Pantaleon., 1167 . Eckbertus, 1168 . S. Elisabeth Eckberti soror., 1168 . Rilindis Hohenburg., 1169 . Herradis, 1169 .
 
 ### Romani et Itali.
 
 
-[0235] {#pl.218.0235}
+[235] {#pl.218.235}
 Romani et Itali.
 S. Vigilius Trid., 398. Aurelius Symmachus, 398. Pammachius, 417. Oceanus, 420. Uranius, 432. Philippus presb., 455. Glycerius imperat., 473. Rusticus Elpidius, 520. Elpis uxor Boetii, 525. Rusticus diac., 549. Victor Capuan. 550. Agnellus Ravennat., 552. Marcellinus comes, 565. S. Augustinus Angl. apost., 604. Marius Casin., 612. S. Mansuetus Mediolan., 680. Cyprianus Casin., 760. Maxentius Aquileien. pat., 840. Autpertus Casin., 887. Laurentius Casin., 950. Joannes Cluniac., 954. Adso Dervens., 992. Benedictus S. Andreae, 1001. Henricus Parmensis, 1015. S. Romualdus, 1027. Theuzo, 1057. Joannes Sabin., 1059 Rogerius juriscons., 1070. S. Joannes Gualbertus, 1073. S. Arialdus, 1076. S. Herlembaldus, 1076. Leo Atinen., 1089. Joannes Fiscamnens., 1089. Henricus Pomposian, 1092. Deusdedit presb. card., 1099. Joannes Marsicanus, 1012. Franciscus Camenus, 1115. Mathildis comitissa, 1115. Mag. Lambertus Carthus., 1125. Domnizo presb., 1130. Matthaeus cardinal., 1139. Gilo Tuscul., 1142. Alto Pistorien., 1153 Joannes diac., 1169. Laborans cardin., 1191 Henricus Septimell., 1192
 
@@ -173,7 +172,7 @@ S. Paulus Virodun., saec. VIII. S. Rembertus, 888. Stephanus Leodien., 920. Folc
 ### Scriptores Langobardi, 13
 
 
-[0236] {#pl.218.0236}
+[236] {#pl.218.236}
 Scriptores Langobardi, 13
 Damianus Ticin., 679. Hildeprandus rex, 743. Bachisius rex, 747. Astulfus rex, 752. Desiderius rex, 768. Fardulfus, 809. Eutropius presb., 900. Angilbertus Pusterla, 974. Dominicus Aquileien. pat., 100 Adelmannus Brix., 1062. S. Anastasius eremita., 1085. Petrus Chrysolan., 1117. Ogerius Lucedii, 1149.
 
@@ -200,11 +199,11 @@ Publius Victor, 320. Antonius poeta, an. incert. Philocalus, 354. Merobaudes, 42
 ### SCRIPTORES TITULO CARNTES, SEU QUORUM SCRIPTA INTER ALIORUM OPERA LEGUNTUR.
 
 
-[0238] {#pl.218.0238}
+[238] {#pl.218.238}
 SCRIPTORES TITULO CARNTES, SEU QUORUM SCRIPTA INTER ALIORUM OPERA LEGUNTUR.
 
 
-[0237] {#pl.218.0237}
+[237] {#pl.218.237}
 Auctores hi quorum nomina dare omnino inutile putamus cum in triplici praecedenti indice exponantur et jam per se ab aliis categoriis nunc sufficienter secernantur, 1472 numerantur et in quinque sectiones distinguntur, scilicet: 1o Variarum epistolarum carminum seu libellorum auctores520 2o Auctores ad Graecos attinentes74 3o Variorum instrumentorum conditores680 4o Auctores veteres profani36 5o Auctores posteriores temporibus Innoc. III.160 1470
 
 ### RECAPITULANTUR.
@@ -213,7 +212,7 @@ RECAPITULANTUR.
 ### Auctores primae classis.
 
 
-[0238] {#pl.218.0238}
+[238] {#pl.218.238.2}
 Auctores primae classis.
 SS. Doctores8 SS. Patres58 SS. Pontifices156 222
 

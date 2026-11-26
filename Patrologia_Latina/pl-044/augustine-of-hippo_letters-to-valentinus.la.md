@@ -1,17 +1,17 @@
 ---
-id: pl.044.2816
-sigla: pl.44.letters-to-valentinus
+id: pl.044.2816.la
+work: pl.044.2816
 title: "Letters to Valentinus"
-work: "Letters to Valentinus"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2816.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Letters to Valentinus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 Epistolae ad Valentinum
 AUGUSTINI AD VALENTINUM ET CUM ILLO MONACHOS ADRUMETINOS EPISTOLAE DUAE SIMUL CUM SUBSEQUENTE LIBRO TRANSMISSAE
@@ -35,7 +34,7 @@ Domino dilectissimo, et in Christi membris honorando fratri VALENTINO, et fratri
 6. Melius autem facietis (quod multum rogo), si ipsum a quo dicunt se fuisse turbatos, ad me mittere non gravemini. Aut enim non intelligit librum meum, aut forte ipse non intelligitur, quando difficillimam quaestionem et paucis intelligibilem solvere atque enodare conatur. Ipsa est enim quaestio de gratia Dei, quae fecit ut homines non intelligentes putarent apostolum Paulum dicere: Faciamus mala, ut veniant bona (Rom. III, 8) . Unde apostolus Petrus in secunda Epistola sua, Quapropter, inquit, charissimi, haec exspectantes satagite inviolati et immaculati apud eum reperiri in pace; et Domini nostri patientiam salutem existimate: sicut et dilectissimus frater noster Paulus secundum eam quae data est ei sapientiam, scripsit vobis, ut et in omnibus Epistolis, loquens in eis de his; in quibus sunt quaedam difficilia intellectu, quae indocti et instabiles homines pervertunt sicut et caeteras Scripturas, ad proprium suum interitum (II Petr. III, 14-16) .
 
 
-[0877] {#pl.44.0877}
+[877] {#pl.44.877}
 7. Cavete ergo quod tantus apostolus tam terribiliter dicit; et ubi sentitis vos non intelligere, interim credite divinis eloquiis, quia et liberum est hominis arbitrium, et gratia Dei, sine cujus adjutorio liberum arbitrium nec converti potest ad Deum, nec proficere in Deo. Et quod pie creditis, ut etiam sapienter intelligatis orate. Et ad hoc ipsum enim, id est, ut sapienter intelligamus, est utique liberum arbitrium. Nisi enim libero arbitrio intelligeremus atque saperemus, non nobis praeciperetur dicente Scriptura: Intelligite ergo qui insipientes estis in populo, et stulti aliquando sapite (Psal. XCIII, 8) . Eo ipso quippe quo praeceptum et imperatum est, ut intelligamus atque sapiamus, obedientia nostra requiritur, quae nulla potest esse sine libero arbitrio. Sed si posset hoc ipsum sine adjutorio Dei gratiae fieri per liberum arbitrium, ut intelligeremus atque saperemus; non diceretur Deo, Da mihi intellectum, et discam mandata tua (Psal. CXVIII, 125) ; neque in Evangelio scriptum esset, Tunc aperuit illis sensum, ut intelligerent Scripturas (Luc. XXIV, 45) ; nec Jacobus apostolus diceret, Si quis autem vestrum indiget sapientia, postulet a Deo, qui dat omnibus affluenter, et non improperat, et dabitur ei (Jacobi I, 5) . Potens est autem Dominus qui et vobis donet et nobis, ut de vestra pace et pia consensione nuntiis celerrimis gaudeamus. Saluto vos, non solum meo nomine, sed etiam fratrum qui mecum sunt, et rogo ut pro nobis concorditer atque instanter oretis. Sit vobiscum Dominus.
 
 ### EPISTOLA POSTERIOR, INTER AUGUSTINIANAS CCXV.
@@ -46,7 +45,7 @@ Domino dilectissimo, et in Christi membris honorando fratri VALENTINO, et fratri
 3. Legimus eis etiam librum beatissimi martyris Cypriani de Oratione Dominica, et ostendimus quemadmodum docuerit, omnia quae ad mores nostros pertinent, quibus recte vivimus, a Patre nostro qui in coelis est, esse poscenda; ne de libero praesumentes arbitrio, a divina gratia decidamus. Ubi etiam demonstravimus, quomodo admonuerit idem gloriosissimus Martyr, etiam pro inimicis nostris, qui nondum in Christum crediderunt, nos ut credant orare debere: quod utique inaniter fieret, nisi Ecclesia crederet, etiam malas atque infideles hominum voluntates per Dei gratiam in bonum posse converti. Sed hunc librum sancti Cypriani, quia dixerunt etiam illic apud vos esse, non misimus. Meam quoque epistolam ad Sixtum Romanae Ecclesiae presbyterum datam, quam secum ad nos attulerunt, legimus cum eis; et ostendimus adversus eos esse conscriptam qui dicunt, gratiam Dei secundum merita nostra dari, hoc est, adversus eosdem Pelagianos.
 
 
-[0879] {#pl.44.0879}
+[879] {#pl.44.879}
 4. Quantum ergo potuimus, egimus cum istis et vestris et nostris fratribus, ut in fide sana catholica perseverent: quae neque liberum arbitrium negat, sive in vitam malam sive in bonam, neque tantum ei tribuit, ut sine gratia Dei valeat aliquid, sive ut ex malo conversatur in bonum, sive ut in bono perseveranter proficiat, sive ut ab bonum sempiternum perveniat, ubi jam non timeat ne deficiat. Vos quoque, charissimi, etiam in hac epistola exhortor, quod nos omnes exhortatur Apostolus, non plus sapere, quam oportet sapere; sed sapere ad temperantiam, sicut unicuique Deus partitus est mensuram fidei (Rom. XII, 3) .
 5. Attendite quid per Salomonem moneat Spiritus sanctus: Rectos cursus, inquit, fac pedibus tuis, et vias tuas dirige: ne declines in dexteram, neque in sinistram; averte autem pedem tuum a via mala. Vias enim quae a dextris sunt, novit Dominus: perversae vero sunt, quae a sinistris sunt. Ipse autem rectos faciet cursus tuos, itinera autem tua in pace producet (Prov. IV, 26, 27) . In his verbis sanctae Scripturae considerate, fratres, quia si non esset liberum arbitrium, non diceretur, Rectos cursus fac pedibus tuis, et vias tuas dirige; ne declines in dexteram, neque in sinistram: et tamen sine Dei gratia si posset hoc fieri, non postea diceretur, Ipse autem rectos faciet cursus tuos, et itinera tua in pace producet.
 6. Nolite ergo declinare in dexteram, neque in sinistram; quamvis laudentur viae quae a dextris sunt, et vituperentur quae sunt a sinistris. Hoc est enim propter quod addidit, Averte autem pedem tuum a via mala, hoc est, a sinistra: quod manifestat in consequentibus, dicens, Vias enim quae a dextris sunt, novit Dominus: perversae vero sunt, quae a sinistris sunt. Eas utique vias ambulare debemus, quas novit Dominus; de quibus in psalmo legitur, Novit Dominus viam justorum, et via impiorum peribit (Psal. I, 6) . Hanc enim non novit Domiminus, quia sinistra est: sicut dicturus est etiam illis ad sinistram constitutis, Non novi vos (Matth. XXV, 12; Luc. XIII, 27) . Quid est autem quod ille non novit, qui utique novit omnia, sive bona hominum, sive mala? Sed quid est, Non vos novi; nisi, tales vos ego non feci? Quemadmodum illud, quod dictum est de ipso Domino Jesu Christo, quia non noverat peccatum (II Cor. V, 21) ; quid est, non noverat, nisi, quia non fecerat? Ac per hoc quod dictum est, Vias quae a dextris sunt, novit Dominus, quomodo intelligendum est, nisi quia ipse fecit vias dextras, id est, vias justorum, quae sunt utique opera bona, quae praeparavit Deus, sicut dicit Apostolus, ut in illis ambulemus (Ephes. II, 10) ? Vias autem sinistras perversas, id est, vias impiorum, non utique novit, quia non eas ipse fecit homini, sed homo sibi: propter quod dicit, Odivi autem ego perversas vias malorum, ipsae sunt a sinistris.
@@ -54,5 +53,5 @@ Domino dilectissimo, et in Christi membris honorando fratri VALENTINO, et fratri
 8. Quapropter, dilectissimi, quicumque dicit, Voluntas mea mihi sufficit ad facienda opera bona, declinat in dexteram. Sed rursus illi, qui putant bonam vitam esse deserendam, quando audiunt sic Dei gratiam praedicari, ut credatur et intelligatur voluntates hominum ipsa ex malis bonas facere, ipsa etiam quas fecerit custodire, et propterea dicunt, Faciamus mala, ut veniant bona (Rom. III, 8) ; in sinistram declinant. Ideo vobis dixit, Non declinetis in dexteram, neque in sinistram, hoc est, non sic defendatis liberum arbitrium, ut ei bona opera sine Dei gratia tribuatis; nec sic defendatis gratiam, ut quasi de illa securi, mala opera diligatis: quod ipsa gratia Dei avertat a vobis. Talium quippe verba sibi proponens Apostolus, ait: Quid ergo dicemus? per manebimus in peccato, ut gratia abundet? Atque his verbis hominum errantium et Dei gratiam non intelligentium respondit ut debuit, dicens: Absit. Si enim mortui sumus peccato, quomodo vivemus in eo (Id. VI, 1, 2) ? Nihil potuit dici brevius et melius. Quid enim nobis gratia Dei utilius confert in hoc praesenti saeculo maligno; nisi ut moriamur peccato? Ac per hoc ipsi gratiae invenitur ingratus, qui propter illam vult vivere in peccato, per quam morimur peccato. Deus autem qui dives est in misericordia, det vobis et sanum sapere, et usque in finem proficienter in bono proposito permanere. Hoc pro vobis, hoc pro nobis, hoc pro omnibus qui vos diligunt, et pro eis qui vos oderunt, instanter in pace fraterna et vigilanter orate. Deo vivatis. Si quid de vobis mereor, veniat ad me frater Florus.
 
 
-[44] {#pl.44.44}
+[44] {#pl.44.44.2}
 Adrumetum Africae urbs maritima, Byzacenae provinciae metropolis fuit, ut scribit Procopius in libro sexto de Aedificiis Justiniani. Ibi coenobium ab illis monachis incolebatur, in quorum gratiam Augustinus duos sequentes libros, priorem de Gratia et Libero Arbitrio, posteriorem de Correptione et Gratia conscripsit, anno Christi 426, aut 427. Non enim nos libros post id tempus differri posse arbitramur: quia in Retractationibus circiter annum 427 editis memorantur; sed nec ante collocari, quia postremum ibidem locum occupant. IN LIBRUM SUBSEQUENTUM Vide lib. 2, cap. 66, Retractationum, tom. 1, col. 656, a verbis, Propter eos qui, usque ad verba, Hominis liberum arbitrium, ubi dicit Augustinus se librum de Gratia et Libero Arbitrio scripsisse ad monachos Adrumetinos 2 . M. Vide Epistolam posteriorem, n. 2. Epistola 194, inter Augustinianas. Subsequentem librum de Gratia et Libero Arbitrio.

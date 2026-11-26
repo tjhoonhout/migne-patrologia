@@ -1,17 +1,17 @@
 ---
-id: pl.008.2328
-sigla: pl.8.epistle
+id: pl.008.2328.la
+work: pl.008.2328
 title: "Epistle"
-work: "Epistle"
 creator: "Uncertain author (Pope Liberius?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2328.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Uncertain author (Pope Liberius?)  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 Epistola
 EPISTOLA, QUA ATHANASIUS ROMAM CITATUS ET A ROMANAE ECCLESIAE COMMUNIONE SEPARATUS FINGITUR, ORIENTALIBUS IPSIUS ADVERSARIIS A LIBERIO IN COMMUNIONEM SUAM ADMISSIS.( Coust. Append., p. 95.) Dilectissimis fratribus et coepiscopis nostri universis per Orientem constitutis, Liberius urbis Romae episcopus aeternam salutem.

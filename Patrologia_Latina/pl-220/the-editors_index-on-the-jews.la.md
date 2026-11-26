@@ -1,17 +1,17 @@
 ---
-id: pl.220.3985
-sigla: pl.220.index-on-the-jews
+id: pl.220.3985.la
+work: pl.220.3985
 title: "Index on the Jews"
-work: "Index on the Jews"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220–1006"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3985.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on the Jews
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220–1006  
-
 [220] {#pl.220.220}
 Index de Judaeis
 CLXXVII. INDEX DE JUDAEIS. COMPENDIOSE SCILICET EX PATRIBUS COMPLECTENS ILLORUM HISTORIAM ET LEGES, HAERESES AC SCELERA, NECNON POENAS ET PER GENTES DISPERSIONEM, AC SUB FINEM SAECULI CONVERSIONEM.
@@ -28,7 +27,7 @@ CLXXVII. INDEX DE JUDAEIS. COMPENDIOSE SCILICET EX PATRIBUS COMPLECTENS ILLORUM 
 I.-- Historia Judaeorum.
 
 
-[0989] {#pl.220.0989}
+[989] {#pl.220.989}
 TERTULLIANUS.--Judaea gens a primordio per tribus et familias distributa fuit, II, 450.--Regnum floruit quandiu divinis praeceptis paruerunt, II, 1393.
 LACTANTIUS.--Quot annis sub judicibus et regibus Judaei vixerint, VI, 459 .--De eorum captivitate in Aegypto, ibid., 470 .--De Judaeorum casibus ac eorum regimine usque ad passionem Christi, ibid., 478 .--Tempore persecutionis quomodo se gererent Judaei, VII, 575.
 S. AMBROSIUS Mediol.--Judaeos primo gentibus fenerasse, XIV, 784 .--Judaeorum populus quibus temporibus reges habuerit, XV, 1594 .--Judaeorum decem tribus ad Assyrios ductae sunt, duae autem Juda et Benjamin tanquam gravioris reae flagilii in Babyloniam transierunt, XIV, 941 .--Cessavit aliquando benevolentia Dei in Judaeos, ibid., 962 .--Judaei haereditatem propter Vetus Testamentum sibi debitam contendentes refelluntur, VI, 1257.--Judaei Romae habitantes temporibus apostolorum de Christo non bene credebant, XVII, 45 et seqq. --Ex tempore Judae Machabaei, dici coeperunt Judaei, ibid., 55 , 56 .--Judaei cognomen tripartito genere significatum advertitur, ibid., 69 .--Judaeorum praerogativae, ibid. 72 et seqq. --Si qui Dominum interfecerunt et apostolos ejus persecuti sunt, tempore quo visio Apocalypsis Joannis demonstrata est jam a Romanis devastati fuerant, ibid., 913 et seqq.
@@ -38,12 +37,12 @@ RUFINUS AQUIL.--De Judaeorum conatibus ad templum in Jerosolymis reaedificandum,
 HIERONYMUS (S.).--Nihil avarius Judaeorum gente, XXIV, 48 .--Judices non habent proprios Judaei, nullum prophetam bellatorem non habent potestatem arma portandi, ibid., 58 , 59 .--Populus Judaicus a quibus regitur a Joachim usque ad Christum, ibid., 819 .--Post mortem Christi epistolas miserunt ad omnes gentes ne susciperent ejus passionem, ibid., 179 .--Jerusalem sola in orbe terrarum legem accepit, ibid., 49 .--Romani Galli et Hispani a Deo vocati ad obsidionem Hierusalem, ibid., 90--Seditio Jerusalem in tres partes divisa fuit, ibid., 656 , XXVI, 178 .--Extremae solitudinis Jerusalem descriptio, XXIV, 372--Ultima vastitas sub Vespasiano, Tito, Adrianoque accidit, ibid., 361; XXV, 227, 1063, 1355 , 1079.--Vincentibus Romanis Judaeos Dominus propugnasse monstratur, XXIV, 582 .--Vastitas eorum usque ad finem perseverabit, ibid., 34 et 36 .--Aeternam eorum captivitatem exprimit irremediabilium descriptio vulnerum, ibid., 30 .--Lege prohibentur ingredi in urbem sanctam, XXIV, 797 ; XXV, 1354.--Ad comparationem prioris multitudinis vix decima pars remanet, ibid., 101 .--In traditionibus Judaeorum latitat Antichristus, ibid., 578 .--Bella Judaeorum intestina, XXV, 1501 .--Judaea facta est tributaria post Augustum Caesarem, XXVI, 161 .--Stipendiaria facta, oritur seditio, ibid., 162 .--Judaei, quadrifariam dividuntur, ibid., 472 .
 
 
-[0990] {#pl.220.0990}
+[990] {#pl.220.990}
 PAULUS OROSIUS.--De populo Dei in Aegypto afflicto, XXXI, 713 et seqq. --Rex Persarum captivos Judaeos abducit, ibid., 810 .--Judaei a Pompeio domiti, ibid., 1005 .--Persecutio Judaei Roma expulsi, ibid., 1075.--Quomodo Vespasianus et Titus rebellantes Judaeos compresserunt et urbem Hierosolymam cum templo solo aequaverunt, ibid., 1083 .--Diversas partes Judaei aggrediuntur bello, eorum caedes in Alexandria et Mesopotamia, ab Adriano ultima caede affecti, ibid., 1092 . et seqq. --Compescuit eos Septimus Severus, ibid., 1102.
 AUGUSTINUS (S.).--Judaeos cur Deus passus est subjugari, XXXIV, 1051 .--De captivitate populi Judaici et Sennacherib veniente in Judaeam, XXXV, 2188 .--De captivitate Babylonica, ibid. --De bellis praecipuis quae Domini auxilio peracta sunt, ibid., 191.--Generationes ab Abraham usque ad Christum XXXVIII, 199 .--Judaei apud Pilatum agentes de mutando titulo, ibid., 1085 .--Judaeorum codices fidei nostrae astipulantur. Judaeorum secta quare non prorsus deleta, XL, 178 .--De regno Judaeorum ab uno et vero Deo institutum, servatumque donec in vera religione manserunt, XLI, 140 .--Quo tempore sit impleta promissio Dei de terra Chanaam quam in possessionem etiam Israel carnalis accepit, ibid., 523 .--De Judaico sacerdotio et regno quae cum in a ternum dicuntur statuta non permanent, ibid., 536 .--De diruptione regni Israelitici, ibid., 37 .--De regibus post Salomonem sive in Juda sive in Israel, ibid., 557 .--De vario utriusque regni statu donec ambo populi in captivitatem diverso tempore ducerentur, revocato postea Juda in regnum suum quod novissime in Romanorum transiit potestatem, ibid. --De prophetis qui vel apud Judaeos postremi fuerunt, vel quos circa tempus nativitatis Christi Evangelica prodit historia, ibid. --Quo tempore Moyses populum de Aegypto eduxerit, ibid., 568 .--Qualium fabularum figmenta exorta sint eo tempore quo Hebraeis judices praeesse coeperunt, ibid., 570 .--Qui philosophi enituerint regnante apud Hebraeos Sedechia, cum Jerusalem capta est, templumque subversum, ibid., 582 .
 
 
-[0991] {#pl.220.0991}
+[991] {#pl.220.991}
 PROSPER AQUIT. (S.).--Judaeorum regnum non diu mansit post crucem Christi, LI, 314 --Jerosolymis 1, 100 ,000 pereunt, alia 10,0000 captivorum publice venundantur, ibid., 556 .--Quomodo tanta multitudo Jerosolymis reperta, ibid. --Judaei, Jerosolymis captis, Romanorum vectigales facti, ibid., 548 .--Alexandriae rebellantes reprimuntur, ibid., 558 , 559 .--Judaei Salaminam subvertunt, ibid., 559 .--Judaei in Palaestina saeviunt et reprimuntur, ibid --Chronicon integrum S. Prosperi Aquitani, ibid., 556 et seqq.
 VICTOR VITENS.--Jerosolymitana vasa diripit Gensericus, LVIII, 384 .--Recuperat Justinianus, ibid., 432 .
 AURELIUS PRUDENTIUS.--Hebraei an solum caput vituli aurei effinxerint, LIX, 950 .--Sub Juliano Apostata ligonibus argenteis usi, dum templum instaurare voluerunt, LX, 173 .
@@ -54,7 +53,7 @@ GREGORIUS MAGNUS (S).--Judaea in adventu Christi in quatuor regna divisa, LXXVI,
 BEDA (VEN.), Anglo-Saxonis presbyter.--Liber de templo Salomonis, XCI, 735 et seqq. --Cyrus initio regni sui solvit captivitatem populi Dei, ibid., 810 .--Numerus eorum qui reve si sunt in Judaeam, ibid., 817 .--Congregatur populus in Jerusalem mense septimo et altare aedificato faciunt Scoenopegia, caeterasque Domini solemnitates, ibid., 825 --Ad exhortationem Aggaei et Zachariae prophetarum aedificatio templi, ibid., 843 .--Dedicant domum Dei filii transmigrationis et solemnitatem Paschae celebrant, ibid., 854 --Expositio in Esdram et Nehemiam, ibid., 883 .--De excidio Jericho et salvatione Rahalo, XCIII. 419 .--De exstinctis gentibus et terrae divisione. De divisione terrae in duabus et novem semitribubus, ibid., 421 .--De Chananaeo populo exstincto, ibid., 422 .--De servitute populi et liberatione, ibid., 423 .--De templi aedificatione,1 ibid., 445 .--De divisione decem tribuum. ibid., 447 .--De transmigratione sub Nabuchodonosor facta, ibid., 449 .--De quadraginta annis captivitatis. De reditu populi, ibid., 450 .
 
 
-[0992] {#pl.220.0992}
+[992] {#pl.220.992}
 FRECULPHUS, Lexoviensis episc.--Historia Judaeorum ab initio mundi usque ad Octaviani Caesaris tempora, et servatoris nostri Jesu Christi nativitatem; et ex eo tempore usque ad ultimam ruinam Jerusalem sub imperatore Vespasiano, CVI, 919 et seqq.
 RABANUS MAURUS, Fuldensis abbas.--Commentariorum in Genesim. libri quatuor, CVII, 439 et seqq. --Commentariorum in Exodum libri quatuor, CVIII, et seqq. --In librum Josue libri tres, ibid., 999 et seqq. --Commentaria in libros IV Regum, CIX, 9 et seqq. --Commentaria in libros II Paralipomenon, ibid., 279 et seqq. --Expositio in librum Judith, 539 et seqq. --Appendix ad Rabani Mauri expositionem libri Judith. Jacobi Pamelii commentarium in eumdem librum, ibid., 593 et seqq. --Expositio in librum Esther, ibid., 635 .--Qualiter filii Israel in deserto concupierant carnes et data est illis artygometra, ibid., 758 --Commentaria in libros Machabaeorum, ibid., 1125 et seqq. --De captivitate decem tribuum et de augustia famis, CX, 586 .--De captivitate, de dispersione populi, ibid., 640 .--Joachim in Babylone captivo, Sedechias et Jerusalem dantur in manibus Nabuchodonosor, ibid., 693 .--De Joachim et Jechonia et filio Joachim captivis; de reliquiis Judae quod non habuerunt regem, ibid., 714 .--Divisio terrae Judaeorum, quantum ad intraneos, ibid., 1071 .--Descriptio adventus Nabuchodonosor et translatio populi propter sacerdotum avaritiam, CXI, 847 , 903 .--De captione Sedechiae et incendio Jerusalem, ibid., 978 .--De captivitate septuaginta annorum Judae, ibid., 992 .--De regno Joachim, ibid., 1002 .--De captione Jerusalem et de fuga Sedeciae, ibid., 1081 , 1175 .
 VALAFRIDUS STRABUS, Fuldensis monachus.--De subversione Jerusalem, CXIV, 965 et seqq.
@@ -74,7 +73,7 @@ BRUNO (S), episcopus Signiensis.--Expositio in Exodum, CLXIV, 234 et seqq. --Exp
 RUPERTUS, abbas S. Heriberti Tuitiensis.--De Quadringentis et triginta annis, quibus habitaverunt filii Israel in terra Aegypti, unde incipiendo debeant computari, CLXVII, 627 .--Liber quartus in Exodum, ibid., 698 et seqq. --Duo libri in Deuteronomium, ibid., 917 et seqq. --Libri Regum, ibid., 1059 et seqq. --De horrenda Judaicae fame obsidionis, ibid., 1415 , 1445 .--De Septuaginta annis captivitatis, ibid., 1519 .--De Cyro rege, ibid., 152--De excidio Hierosolymorum et eversione templi, et dispersione Judaeorum, quod cum consilio Dei acta sit, ibid., 1718 .--Judaeorum seditionis tempore quo capta Jerusalem a Romanis ponuntur, CLXVIII, 652.--De obsessione et expugnatione Jerusalem, CLXIX, 1342 .--De Cyro, ibid., 1374 .--De Esdra, ibid., 1378 .--Quae Antiochus Hierosolymis fecerit, ibid., 1416 .--Quod Judaeos ad ritum gentilem coegerit, ibid., 1417 .--Onias cum multis Judaeis ad Aegyptum profectus est, ibique templum aedificavit, ibid., 1426 .--Quoties et quibus temporibus Judaei Hierosolymis scripserint fratribus in Aegypto, ibid. --Herodem, patre Idumaeo, matre vero Arabica natum, a senatu Romano regem Judaeae decretum fuisse, ibid., 1447 .--Discordias inter senatum et populum Judaicum, Herodis regnum peperisse, ibid., 1448 .--Herodem, renovando templum, et Davidi et Salomoni impudenter comparari voluisse, ibid., 1452 .
 
 
-[0993] {#pl.220.0993}
+[993] {#pl.220.993}
 HONORIUS, Augustodunensis.--De Mesopotamia. Variae ejus urbes, CLXXII, 125 .--De Syria Ejus urbes et provinciae, ibid., 126 .--De Palaestina. Ejus variae partes, ibid.
 HUGO A S. VICTORE.--Patriarcharum nomina et Judicum, CLXXVII, 215 .--Reges Jerusalem et Juda recensentur, ibid., 216 .--Nomina Pontificum, ibid. --Historia ab Adam usque ad Ezechiam, ibid. et seqq. --Historia ab Ezechia usque ad reditum de Babylonia, ibid., 221 .--Historia a Cyro usque ad Christum, ibid., 222 et seqq. --De Vespasiano et destructione Jerosolymorum, ibid., 245 .--De antiquo Judaeorum populo, ibid., 951 et seqq.
 GERHOHUS (Ven.), praepositus Reicherspergensis.--De templo Hierosolymitano, quoties post primam aedificationem destructum et reparatum est, CXCIV, 1444 .--Longitudo, latitudo, altitudo templi, ibid., 1447 et seqq., 1478 .--De actis Antiochi Epiphani, ibid., 1473 .--De abominatione desolationis, ibid. --Cessatio persecutionis per Romanos, principes et reges Babylonicos, ibid., 1475 .
@@ -95,7 +94,7 @@ RUFINUS, Aquileiensis presbyter.--Judaei quibus diebus lasciviebant, XXI, 977 .
 HIERONYMUS (S.), Stridonensis presbyter.--Hebraeorum dies festos edisserit Hieronymus, eosque minime observari debere post Evangelium docet, XXII, 1220 .--Sublata religione, omnis eorum festivitas periit, XXIV, 329.--Quomodo fecerunt sibi quidam praeputium, ibid., 495.--Sub nomine Spiritus sancti, columbas vendebant in templo, ibid., 542 .--Tribus vicibus per annum veniebant Jerusalem, ibid., 473 --Ter per singulos dies anathematizant nomen christianam, ibid., 86 , 467 , 498, 626 .--Azymorum dies et Scenopegiae solemnitates eorum, XXV, 834 --Quo cibo utuntur, ibid., 48, 843 .--Solemnitates Judaeorum, XXVI, 377 .--Exorcistae apud Judaeos, ibid., 80 .--Clerici apud Judaeos, ibid., 64 .--Mos Judaeorum in reos judici tradendos, ibid., 204 .--Consuetudo jurandi apud Judaeos, ibid., 39 , 40 .--Quid faciunt his qui blasphemant, ibid., 202 .
 
 
-[0994] {#pl.220.0994}
+[994] {#pl.220.994}
 AUGUSTINUS (S.), Hipponensis episc.--Judaeorum servitus sub signis utilibus, XXXIV, 69 .--Quare octavo die circumcidi mandatum est, XXXV, 2232; XXXVIII, 916 .--Unde orta sit observatio Pentecostes, ibid., 2288.--De Paschate unde dictum sit et quomodo mystice celebretur per sanguinem, ibid., 2359.--Judaeorum abstinentia ab immundis animalibus figurativa erat, XXXVIII, 800 .--Circumcisio Veteris Testamenti, crux Novi signum, ibid., 876 .--Manna coepit Dominica die dari. Quomodo manducandum, XXXIX, 1794 .-- Repudii usus qualis apud Judaeos, XL, 339 .
 AURELIUS PRUDENTIUS.--De Paschate Judaeorum, LIX, 956 .--Sepulcra in viis publicis collocabant, LX, 152 .
 EUGYPPIUS (D.), abbas Africanus.--Judaei mensem novorum tantum observant, LXII, 757 et seqq. --Judaeorum nova erga legem constantia, ibid., 670 et seqq.
@@ -112,7 +111,7 @@ PETRUS DAMIANUS (S.), S. E. R. cardinalis.--Disputatio de octo Veteris Testament
 LANFRANCUS (D.), Cantuariensis archiepiscopus.--Circumcisio quid significat, CL, 525 .----Quare concisio vocatur, ibid., 314 .--Sacerdotes Veteris Testamenti quid promittebant.--Circumcisio Abrahae fuit signaculum justitiae per fidem acceptae, ibid., 56 .
 
 
-[0995] {#pl.220.0995}
+[995] {#pl.220.995}
 BRUNO (D.), Carthusianorum institutor.--Synagoga ante Christi adventum qualis, CLII, 911 .-- Testamentum Vetus umbrae Novi, ibid., 1289 .
 RADULPHUS, Ardens.--De Circumcisione, CLV, 1725 .--De consuetudine Judaeorum in templo congregatorum, ibid., 1738 .--De Pascha, ibid., 1842 .
 GUIBERTUS (Ven.), abbas S. Mariae de Novigento.--In Veteri Testamento temporalia tantum Deus promittebat, CLVI, 517 .
@@ -134,7 +133,7 @@ PHILASTRIUS (S.), Brixianus episc.--Ophitae, XII 1113 .--Caiani, ibid., 1115 .--
 HIERONYMUS. (S.), Stridonensis presbyter.--Haeretici Judaeorum, XXIII, 178.--Duae haereses apud Judaeos, XXVI, 163 .
 
 
-[0996] {#pl.220.0996}
+[996] {#pl.220.996}
 AUGUSTINUS (S.), Hipponensis episcopus.--Pharisaeorum exterior mundities, XXXVIII, 625 .
 ISIDORUS (S.), Hispalensis episcopus.--De haeresibus Judaeorum, LXXXII, 297 .
 BEDA (V.), Anglo-Saxonis presbyter.--De Nazaraeis, XCIII, 398 .
@@ -161,11 +160,11 @@ PHILASTRIUS (S.), Brixianus episc.--Judaica caecitas, ibid., 1167.--Crimen et sa
 HIERONYMUS (S), Stridonensis presbyter.--Causa miseriarum et aeternae captivitatis Judaeorum nihil aliud est quam sanguis Christi effusus et exsecrabile facinus quo mortem ipsis inferre non timuerunt, XXII, 1097 .--Judaei Romanis traditi propter scelus, XXIII, 143 --Jerusalem multo pejor est Sodoma, ibid., 511 .--Frustra de otio Sabbati gloriantur, ibid., 940 .--Judaei quo sensu appellati sunt, filii Dei et filii iniquitatis, XXIV, 28 .--Rona saeculi promissa eis ut saltem praesentibus invitati facerent quae praecepta sunt, ibid., 37 , 592 .--Non habent scientiam Scripturarum nec folia, nec poma Verborum, ibid., 42 , 58 , 312 .--Nihil avarius Judaeorum gente, ibid., 48 .--Post interfectionem Christi omnes gratiae et donationes sublatae sunt a Judaeis, ibid., 57 .--Judaei deleti sunt propter abjectam legem Evangelii, ibid., 90.--Semper increduli fuerunt praeceptis Domini, ibid., 434 .--Deus Judaeis adversarius, ibid., 617 .--De idololatria Judaeorum, ibid., 380, 800 --Impietates eorum quantae, ibid., 561 , 580 , 665 ; XXV, 222 , 223, 855 , 260 , 261 .--Duritia Judaeorum et caecitas, ibid., 427 .--Reprobatio et tenebrae, ibid., 581 .--Reprobata traditio eorum, ibid., 283.--Nituntur subvertere sacramenta Christi et apostolorum, ibid., 364, 478 .--Spiritualiter transacta sunt quae Judaei carnaliter contendunt, ibid., 152 ; XXIV, 578 .--Paulatim gloria Domini recedet de Jerusalem et quomodo, XXV, 101 .--Multo sceleratiora Jerusalem quam Samaria et Sodoma, ibid., 217 , 613.--Statuam Baal in templo posuerunt, ibid., 233.--Pietas Dei ergo illos et eorum impudentia, ibid., 196 - 182 .--Cassa eorum vota, XXIV, 344 ; XXV, 46 .--Usque hodie velamen habent positum in Veteris Testamenti lectione, XXV, 34 .--Propter bona hujus saeculi operantur, ibid., 50 .--Populi Judaici et Christiani discrimen, ibid., 480 .--Si Judaei terram a Deo promissam non receperunt causa est eorum incredulitas, ibid., 188 .--Judaei tergiversantur in prophetiis de Christo, ibid., 1473 .--Afflictio populi Judaici quae, ibid., 1353 , 1354.--Unum Deum colunt sed Trinitatem non agnoscunt, ibid., 1054 .--Judaei licet non idolis serviant non tamen habent Deum, ibid., 843 .--Amor Christi in Judaeos, ibid., 1122 .--Judaei sua sponte divisi sunt a Christo, ibid., 1086.--Rejectio illorum a Deo, ibid., 901 ,--Corporibus filiorum vesci coacti sunt, ibid., 957.--Post Dominum oblatum, defecit regnum a Judaeis,. ibid., 1346.--Narrantur eorum crimina et causa irae Dei, ibid., 1081 .--Judaei toto orbe peregrini, ibid., 4083.--Eorum poenae in omni loco, ibid., 847 .--Judaei aeterna caecitate cooperti, ibid., 1533 .--Magistri eorum occidentem sequuntur litteram, ibid., 997 .--Synagoga Judaeorum fornicaria simul et adultera, ibid., 830 .--Judaei dotibus suis destituti, XXVI, 87 .--Eorum obduratio non est naturae sed voluntatis, ibid. --Ante adventum Christi non plenam sed aliquo ex parte habuerunt justitiam, ibid., 593 .--Infelicitas Judaeorum, quanta, ibid., 350 .--Quomodo inexcusabiles, ibid., 198 .--Supercilicium Judaeorum, ibid., 595.--Interpretes eorum persequuntur Ecclesiam, ibid., 324 .--Judaicae fabulae, ibid., 575 .--Cultus impius populi Israel, ibid., 65 , 66 .
 
 
-[0997] {#pl.220.0997}
+[997] {#pl.220.997}
 AUGUSTINUS (S.), Hipponen is episc.--Judaeos cur Deus passus est subjugari, XXXIV, 1051 .--Jesus languidum curat in Sabbato et Judaei scandalizantur, XXXV, 1535 , 1536 .--De incredulitate Judaeorum, ibid., 1535 , 1536 .--Judaei gratiam Christianam falso sibi debitam jactantes, XXXVIII, 93 , 94 .--Judaei non implerunt legem, quia timebant non amabant, ibib., 199 .--Judaei rejiciunt Christum et gentes recipiunt, ibid., 341 .--Judaei audito Petro conversi, ibid., 484 .--Eleemosynae Pharisaeorum insufficientes, ibid., 626 .--Infidelitas Judaeorum, ibid., 721 , 22.--Judaeorum caecitas calumnantium solvit Sabbatum a Christo, ibid., 751 .--Quomodo illa caecitas Christi adventu aucta fuit, ibid., 752 .--Judaei propriae justitiae opinione excaecati, ibid., 872 .--De insani caecitate Judaeorum, ibid., 945 , 946 .--Infidelitas Judaeorum et contra fides Magorum, ibid., 1029 .--Scripturae apud Judaeos propter Gentium fidem relictae, ibid., 1032 .--Judaei Christum suis ritibus et scripturis ostendunt, ibid., 1034 ; XXXIX, 1666 .--Judaei duri in Stephanum, XXXVIII, 1431 .--Judaei ob superbiam praecisi, XXXIX, 1503 .--Judaeorum et Sadducaeorum error circa resurrectionem, ibid., 1626 .--In felicis Judaei fabris arcae Noe et lapidibus milliariis persimilis, ibid., 1665 .--In pueris Abrahae figura Judaeorum, ibid., 1750 .--Luctatio Jacob Judaeos Christum persequentes designat, ibid., 1764 .--Fratres Joseph Judaeos et peccatores designant, ibid., 1765 .--Judaeorum et Gentium figura, ibid., 1814 .--Ros in vellere tum in aera, fides primum in Judaea exinde apud gentes, ibid., 1817 .--Judaeorum reprobationis et electionis gentium figura, ibid., 1821 , 1822 .--Judaeorum insania in passione Domini. Punctio eorum per Titum et Vespasianum, ibid., 1827 .--Judaei in morte Christi victi, quomodo Christo serviant, ibid., 1956 .--Quam miranda sit Judaeorum stultitia, ibid., 2008 .--Perperam dici Judaeos propter solam infidelitatem deletos, XL, 222 .--Apud Judaeos omnia figurata, ibid., 725.--Quid de Judaeis Seneca senserit, XLI, 192 .--De praefigurata commutatione Israelitici regni, ibid., 526 .--De ortu Salvatoris et de dispersione Judaeorum per omnes gentes sicut fuerat prophetatum, ibid., 608 .--Judaei pro se non recti interpretantes. Quae magis in Judaeos quadrant prophetarum voces, XLII, 57 .--Judaeorum a Deo dimissio per Isaiam praenuntiata, ibid., 59 .--Qua charitate invitandi Judaei ad fidem, ibid., 63 .
 
 
-[0998] {#pl.220.0998}
+[998] {#pl.220.998}
 CASSIANUS, presbyter Massiliensis.--Perfidia Judaeorum judaizantium et confessio illorum qui ad fidem Christi convertuntur probent Christi divinitatem, L, 89.
 PROSPERUS (S.), Aquitanus.--Judaei prophetiam Psalmi CV ad regnum suum visibile pertinere putant ideo ab Antichristo seducendi, LI, 306 .--Judaei sacramentis et sacrificio privati ad humilitatem gentium transierunt, ibid., 309 .--Judaeorum Christum crucifigentium insania, ibid., 700 .--Obstinatio Judaeorum in adventu Christi, ibid., 701 .
 SALVIANUS (S.), Massiliensis presbyter.--Judaei duo sacrosancta nomina perdiderunt et quae, LIII, 71.--Judaeorum et Christianorum differentia, ibid., 194 , 195 .
@@ -180,7 +179,7 @@ GREGORIUS (S.), Turonensis episc.--Judaei in Christum invidi, LXXI, 707 , 708 .
 GREGORIUS MAGNUS (S)--Filius Domini major Judaicus populus, LXXV, 578 .--Invidia sacerdotum contra Christum, ibid., 579 .--Judaei merae legis litterae adhaerent, ibid., 580 .--Rejectio populi Judaici, ibid., 584 .--Judaea Christi venientis et ecclesiae nascentis lucem non vidit, ibid., 649 .--Stultitia Judaeorum, etiam haereticorum maledictioni ob Christi repulsam obnoxii, ibid., 731 .--Judaeorum dispersio, ibid., 862 .--Praedicatoribus expulsis Judaeae lux defuit, ibid., 863 .--Evangelium a Judaeis repelli permisit Deus ut in omnes gentes diffunderetur, ibid., 864 .--Judaeorum perfidia et reprobatio, ibid., 885 , 1066 .--Caecitas Judaeorum et rejectio, ibid., 964 , 965 ; LXXVI, 64, 65, 66, 67, 68.--Invidia Judaeorum, LXXVI, 430.--Judaei ab lateritio opere prius liberati dum terrena sapiunt, iterum ad lateres redierunt, ibid., 481.--Judaeorum duritia et reprobatio, ibid., 508, 509, 511.--Obsecatio Judaeorum, ibid., 800 , 1110 , 1161 .--Obduratio Judaeorum, ibid., 891 , 1111 --Judaicus populus Rubo ardente significatur, ibid., 844 .--Spiritus prophetiae plenus et caecus Isaac benedicente Jacob similis ille populus, ibid., 1111 .--Judaicum populum Simon Pharisaeus significat, ibid., 1241 , 1242 .--Dives epulo typus populi Judaici, ibid., 1302 .--Ad scelus Judaeorum in Christum, accessit praedicationis contemptus, LXXIX, 100 , 101 .--Judaeorum insania Salvatorem, qui Deus non sit, exspectantium, ibid., 64, 160 .--Persecutio Judaeorum Ecclesiae illata significatur per fuscenulam tridentem pueri sacerdotis, ibid., 92 .--Judaeorum perfidia sepulcrum custodibus munientium, ibid., 637 .--De veteribus patribus, a quorum fide recusserunt, Judaei frustra gloriantur, ibid., 164 .--Tenebrae in quibus nunc jacent, ibid., 74 - 91 .--Judaeorum caecitas, ibid., 165 , 166 .--Judaicorum sacerdotum major ordo lucri gratia mortem Christo intulit, ibid., 103 .--Judaicorum doctorum superbia, ibid., 166 et seqq. --Judaeorum reprobatio, ibid., 91 , 146 , 153 , 172 .--Judaicus populus per Phinees, id est, os mutum significatur, ibid., 362.--Judaicus populus, filii Simonis domum Ecclesiae intrare renuentis, figura significatur, ibid., 641 , 642 .--Synagogae repulsio, ibid., 62 .--Synagogae sterilitas, dum Ecclesia prius sterilis, fecunditate gaudet, ibid., 71 .
 
 
-[0999] {#pl.220.0999}
+[999] {#pl.220.999}
 TAIUS, Caesaraugustanus episc.--De incredulitate Judaeorum erga Christum, LXXX, 778 .
 ISIDORUS (S.), Hispalensis episc.--Judaei non erant Christum agnituri, LXXXIII, 476 et seqq. --Crudelitas Judaeorum, ibid., 481 et seqq. --Judaei propter peccatum in Christum debellati atque dispersi sunt, ibid., 514 .--De ruina Jerusalem et Synagogae reprobatione, ibid., 515 - 517 .--De cessatione Sabbati et de circumcisionis consummatione, ibid., 522 - 524 .--Quod Judaei nisi credant in Christum, non intelligent Scripturas, ibid., 529 .--De perfidia Judaeorum, LXXXIV, 536.--De Judaeorum damnatione, ibid., 559.
 ALCUINUS, abbas.--De incredulitate Judaeorum, C, 816-832.--De reprobatione, ibid., 861.

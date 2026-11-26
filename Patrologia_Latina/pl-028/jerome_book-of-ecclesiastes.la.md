@@ -1,17 +1,17 @@
 ---
-id: pl.028.5649
-sigla: pl.28.book-of-ecclesiastes
+id: pl.028.5649.la
+work: pl.028.5649
 title: "Book of Ecclesiastes"
-work: "Book of Ecclesiastes"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
+authority-type: father
+edition: "PL 28"
 columns: "28"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5649.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Book of Ecclesiastes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.28.colN}"
 **Author**: Jerome  
 **Series**: PL 28  
 **Columns**: 28  
-
 [28] {#pl.28.28}
 Liber Ecclesiastes
 INCIPIT LIBER ECCLESIASTES Hebraice dictus COELETH.
@@ -33,5 +32,5 @@ VERBA 1 ECCLESIASTAE, FILII DAVID REGIS JERUSALEM.
 Explicit liber Ecclesiastes.
 
 
-[28] {#pl.28.28}
+[28] {#pl.28.28.2}
 In cunctis mss. codicibus exscriptores posuerunt, Verba Ecclesiastes, etc. quasi Ecclesiastes nomen esset inflexibile, aut Hebraeum. [MART.] Corbeiensis ms. num. I, addit et dolorem, quod emendatores posuerunt in plurimis exemplaribus, ubi prima manu scriptum erat, addit laborem. Uterque Canon, Carcassonensis videlicet ac Memmianus, purum retinet contextum. [MART.] Aliquot mss. cum Canone Carcass. emendato, similiter ut indoctus. [MART.] Memmianum hic Canonem secuti sumus. Carcassonensis legit interrogative: Et haec nonne vanitas est? Cui consonant quamplures mss. codices. [MART.] Sub interrogandi nota Vulgatus interpres et quidam penes Martian. mss. et hoc (al. haec) nonne vanitas est? Editi libri, in hoc quoque vanitas est; sed melius ac Hebraeo magis proximum quod nos edidimus ad fidem plurimorum mss. exemplariorum. [MART.] Huc transtulerunt exscriptores comma istud integrum: Et appropinqua, ut audias. Id quidem abest in Speculo S. Augustini, et in ms. Colbertino Aniciensi positum est in margine, manu recentiori. Regius quoque corruptus est ab aliquo emendatore, qui haec sacro textui intermiscuit, cum antea purus legeretur absque tali additamento. In Canone Carcassonensi eadem verba leguntur, sed extra seriem et supra contextum imposita: in Memmiano autem positus visitur idem versiculus inconfusus, ac primo linearum ductu. Sciendum tamen hoc mutuatum esse ex editione Graeca LXX Interpretum, aut ex Commentariis Hieronymi in Ecclesiasten, ubi magis Septuaginta consuetudini se coaptavit: hic enim sufficienter expressus est textus Hebraicus vocarob lischmoa mi hheth hakkesilim zabahh, per haec Latina verba, multo enim melior est obedientia, quam stultorum victima: quia apud Hebraeos propinquus ad audiendum, et obediens unum et idem sunt. [MART.]--Quae sequuntur hujus versiculi in Hebraeo archetypo verba, sic se habent quae sic ad verbum interpretantur, et appropinqua ad audiendum, ne des (vel, magis quam ut des) stultorum sacrificium. S. Hieronymus priora illa quae diximus, et appropinqua ad audiendum, commodo satis sensu ex Hebraica interpretatus est phrasi, multo melior est obedientia, quod est, eligito magis audire, sive obedire. Hinc jure collegit ante nos editor Benedictinus, minime videri Hieronymiana illa, et appropinqua, ut audias, quae cum mss. quidam, tum editi omnes interserunt, subsequenti simul retenta interpretatione, multo enim melior est obedientia, quae ejusdem in Hebraico sententiae altera est expositio. Notatum quoque, illa in S. Augustini Speculo non haberi. Non habet Hebraeus verbum filios, quod nonnulli mss. hic retinent cum editis. [MART.]--Vulgata subjungit liberos, quidam mss. filios: nihil vero Hebraeus textus. In aliquot mss. codicibus legitur, quid futurus sit. Caeterum hanc divisionem versuum agnoscit S. Hieronymus, cum ait: Novissimum versum apertius interpretatus est Symmachus, dicens: Et qui vivit, respiciet ad mentem. Vide librum Commentariorum Hieronymi in caput septimum Ecclesiastae, et Speculum S. Augustini; quia omnino sibi consentiunt infra vers. 8 et 10 Vulgatae nostrae; id est, in versiculorum distinctione, quam Canonis exemplaria retinent. [MART.] S. Ipse Pater in Commentario, cum interpretatus esset, unam ad unam, ut invenirem, etc. Hebraico sermoni se propius tradit adhaesisse. Videsis locum tomo tertio col. 448 seq. Complutensis Latina editio cum aliis haud paucis, Dissensionem, Glossa interlinearis Distractionem praefert. Sanctus Hieronymus in Commentariis ad hunc locum, colon istud integrum duobus versibus constans in exemplaribus Canonis, unum dicit esse versiculum: Sequentis autem versiculi, verba sunt S. Doctoris, in quo ait: Sed et in via cum stultus ambulat, cor ejus indiget, et dicit: omnis insipiens est; hic est sensus, etc. Agnoscit igitur hoc loco versiculorum distinctionem, quam vocamus Massoreticam, in Hebraeis voluminibus usurpatam. E contra versu 15 hujus capitis, plures dicit versiculos existere in una sententia aut unico versu Vulgatae nostrae: nam cum hanc Scripturam recitasset: Labor stultorum affliget eos, qui nesciunt ire in civitatem, subjungit dicens: Cum superioribus etiam hos junge versiculos. Plures itaque in hac sententia versiculos esse non negabat. Vide de his nostras conjecturas in Prolegomenis.[MART.] Plerique mss. libri atque editi bibentes pro viventes legunt. Legit olim Alchuinus obmutescent: verum ait, melius habetur in Hebraeo, surdescere.

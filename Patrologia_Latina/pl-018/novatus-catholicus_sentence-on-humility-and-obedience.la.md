@@ -1,17 +1,17 @@
 ---
-id: pl.018.7141
-sigla: pl.18.sentence-on-humility-and-obedience
+id: pl.018.7141.la
+work: pl.018.7141
 title: "Sentence on Humility and Obedience"
-work: "Sentence on Humility and Obedience"
 creator: "Novatus Catholicus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7141.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Sentence on Humility and Obedience
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Novatus Catholicus  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Sententia de humilitate et obedientia
 NOVATI SENTENTIA DE HUMILITATE ET OBEDIENTIA ET DE CALCANDA SUPERBIA.

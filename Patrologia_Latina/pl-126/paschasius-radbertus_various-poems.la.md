@@ -1,17 +1,17 @@
 ---
-id: pl.126.7345
-sigla: pl.126.various-poems
+id: pl.126.7345.la
+work: pl.126.7345
 title: "Various Poems"
-work: "Various Poems"
 creator: "Paschasius Radbertus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126–1080B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7345.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Various Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Paschasius Radbertus  
 **Series**: PL 126  
 **Columns**: 126–1080B  
-
 [126] {#pl.126.126}
 Poemata varia
 RATPERTI POEMATA VARIA.

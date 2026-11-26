@@ -1,17 +1,17 @@
 ---
-id: pl.023.2270
-sigla: pl.23.commentary-on-the-song-of-deborah
+id: pl.023.2270.la
+work: pl.023.2270
 title: "Commentary on the Song of Deborah"
-work: "Commentary on the Song of Deborah"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2270.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Commentary on the Song of Deborah
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Commentarius in Canticum Debborae
 COMMENTARIUS IN CANTICUM DEBBORAE.
@@ -97,5 +96,5 @@ COMMENTARIUS IN CANTICUM DEBBORAE.
 (Vers. 24.) Benedicta inter mulieres, Jahel, uxor Haber Cinaei. Inter mulieres, scilicet Saram, Rebeccam, Rachel, Liam, et caeteras ferme mulieres. Benedicatur in templo, subauditur Domini, ut ibi sit memoriale ejus, sicut et Judith. Et redditur causa cur benedicatur, quia scilicet sapienter et prudenter fecerit, eo quod petenti aquam, lac dederit. Idcirco lac dedit, ut hostis fugiens sibi fidem potiorem accommodaret. Et si quaeritur cur non vinum dederit, respondendum est quia domus Rechab vinum non bibunt, sicut habes in Jeremia propheta (Jer. XXXV, 14) .
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 Perperam, et nullo sensu excoderat Martianaeus miscentur, pro emittentes, quemadmodum ex meo ms. restitui. In aliis Exemplaribus, macerasse. Hebraeus lehhocece Israel, ad Scribas Israel. Rabanus, Principes Israel, inquit, sunt doctores sancti, quos, etc. Idem, Alia autem, ait, editio sic habet, Benedicite Dominum, qui ascendistis super jumenta, supra vehicula sedentes, et super asinos refulgentes. In Hebraeo est uri, id est exsurge, etc. usabe sebjecha, Et captiva captivitatem suam. Lege doctores, juxta superiorem observationem: nam in Hebraeo mehhocecim, quod Hebraeus noster Scriptor interpretatur doctores. Interpretatur adeo Rabanus, principes, hoc est, Apostoli et doctores primitivae Ecclesiae. Falsus est hoc loco Scriptor Hebraeus, quia in contextu Hebraico legimus hammiscphethaim duali forma, id est, duos terminos; sed ille legebat forte in suo Exemplari Chaph affixum, pro finali, hammiscphetheca, pro hammiscphethaim hodierno. Colligi hinc opinor econtrario, cum Hebraeum laudat, non ad ipsum Hebraicum textum provocare Commentarioli hujusce auctorem, sed Hebraei nomine notas Latinas Bibliorum margini ex Hebraeo appositas appellare; quae et Correctoria dicebantur. Apud Raban. interpretatur resurrectio inutilis. Hic quoque Hebraeus fallitur, quia in Hebraico scriptum legitur iche sus, calcanei equi, sive ungula equorum: nisi ipse alio fuerit usus exemplari. In meo autem ms. quod verissime scriptum ab auctore ipso arbitror, contrario sensu ad hunc modum totus locus iste recitatur: Ungulae eorum. In Hebraeo legitur, Tunc ungulae equorum ceciderunt fugientibus impetu, et praeceps ruentibus fortissimis hostium; lapidibus enim grandinis, etc.

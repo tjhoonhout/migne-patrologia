@@ -1,17 +1,17 @@
 ---
-id: pg.060.3360
-sigla: pg.60.against-heretics-contra-haereticos
+id: pg.060.3360.grc
+work: pg.060.3360
 title: "Against Heretics (Contra haereticos)"
-work: "Against Heretics (Contra haereticos)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 60"
+authority-type: father
+edition: "PG 60"
 columns: "745–747"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3360.xml)"
 status: current
-anchors: "sigla.reference — {#pg.60.colN}"
+anchors: "migne-column — {#pg.60.colN}"
 ---
 
 # Against Heretics (Contra haereticos)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.60.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 60  
 **Columns**: 745–747  
-
 [745] {#pg.60.745}
 
 ### Κατὰ αἱρετικῶν.

@@ -1,17 +1,17 @@
 ---
-id: pl.112.7821
-sigla: pl.112.on-vices-and-virtues
+id: pl.112.7821.la
+work: pl.112.7821
 title: "On Vices and Virtues"
-work: "On Vices and Virtues"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7821.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # On Vices and Virtues
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112  
-
 [112] {#pl.112.112}
 De vitiis et virtutibus
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI DE VITIIS ET VIRTUTIBUS ET PECCATORUM SATISFACTIONE.
@@ -683,5 +682,5 @@ Quod aliquando ex peccatis quaedam generantur peccata.
 Saepe peccatum alterius peccati causa est, quod cum committitur, aliud ex ipso quasi sua soboles oritur, sicut fieri solet nasci libidinem ex nimia ventris ingluvie. Poena vero peccati peccatum admittitur, quando pro merito cujusque peccati Deo deserente, in aliud peccatum itur deterius, de quo amplius qui admiserit sordidetur. Ergo praecedens peccatum causa est sequentis peccati, sequens vero peccatum poena est praecedentis delicti. Praecedentia itaque peccata sequentium sunt criminum causa, ut illa quae sequuntur sint praecedentium poena. Praecedentium peccatorum poena ipsa vocatur induratio veniens de divina justitia; hinc est quod ait propheta: Indurasti cor nostrum, ne timeremus (Isai. LXIII, 17) ; neque enim dum quicunque justi sunt a Deo impelluntur ut mali fiant, sed dum mali jam sunt indurantur ut deteriores existant. Huc usque qualiter cogitatione, locutione et opere peccata perpetrantur ex multis sanctorum Patrum edictis pauca, donante Domino, excerpsimus quae forsitan simplicioribus prodesse poterunt.
 
 
-[112] {#pl.112.112}
+[112] {#pl.112.112.2}
 a Ergo vox peculiaris auctori in librorum auspiciis.

@@ -1,17 +1,17 @@
 ---
-id: pl.188.5315
-sigla: pl.188.historical-and-literary-notice
+id: pl.188.5315.la
+work: pl.188.5315
 title: "Historical and literary notice"
-work: "Historical and literary notice"
 creator: "Gremaud, Joannes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1280D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5315.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Historical and literary notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Gremaud, Joannes  
 **Series**: PL 188  
 **Columns**: 188–1280D  
-
 [188] {#pl.188.188}
 Notitia historico-litteraria
 NOTITIA HISTORICO-LITTERARIA AUCTORE DOMNO ABBATE J. GREMAUD.( Mémorial de Fribourg, Fribourg, 1854, première année, avril, p. 126)
@@ -219,7 +218,7 @@ Il nous reste de ce saint évêque huit homélies en l' honneur de la sainte Vie
 L' abbé J. GREMAUD.
 
 
-[188] {#pl.188.188}
+[188] {#pl.188.188.2}
 Haller, Biblioth. der Schweizer-Geschichte, III, 339, d' après les Vies de plusieurs saints de la maison de Tonnerre, Paris. 1698, parmi lesquelles se trouve celle de Saint Amédée. Ce Guigues VII est sans doute celui qui est désigné sous le nom de Guigues IV dans l' Art de vérifier les dates (édit. de 1770, p. 759) , et de Guigues III, par Duchène et Baluze. Il est le premier comte d' Albon, qui fut surnommé Dauphin. Nous ignorons sur quoi repose l' allégation de Haller et de l' auteur des Vies, mais elle ne concorde pas avec la biographie originale d' Amédée, le père, qui est dit là le neveu et non le beau-frère ou le beau-fils du comte d' Albon. (Manrique, Annal. Cisterc. t. l, p. 134. ) Les livres et les documents nous manquent pour pouvoir éclaircir cette difficulté. Manrique, l. c. 103. La vie d' Amédée, le père, a été écrite, peu après sa mort, par un anonyme, à la demande de Burno de Boiron, prieur de Bonnevaux, et ensuite abbé de Liuncelle. Manrique a reproduit en partie, cette Vie dans ses Annales de Cîteaux; elle est notre principale source pour les premiers temps de la vie de saint Amedée, racontée par l' anonyme avec celle de son père. Manrique, l. c., et Diplôme de l' empereur Frédéric I, de l' année 1455. Manrique, l. c., et Mém. et Doc. Rom. VI, 44. (Comme nous aurons souvent à citer, dans ce) recueil, les mémoires et documents publiés par la Société d' histoire de la Suisse romande, nous le ferons par l' abréviation: Mém. et Doc. Rom. --La Société d' histoire et d' archéologie de Genève publiant aussi ses travaux, sous le même titre, nous les désignerons par l' abréviation: Mém. et Doc. Gen. Manrique, l. c. Dictionnaire des ordres religieux, par le P. Hélyot, édit. Migne, I, 920 et seq.--Manrique, Annal. Cisterc., I, 6 et seq.-- Vie de Saint Bernard. Manriq., l. c., p. 93. Dans l' ordre de Cîteaux, les études n' obtenaient qu' une place secondaire; les principales occupations des religieux étaient le chant au choeur, la méditation et le travail des mains. L' abbaye de Cluny, une des plus célèbres de la France, était située dans le territoire de Mâcon, sur la rivière de Grosne; elle fut fondée en 910 par Guillaume le Pieux, duc d' Aquitaine. Le bienheureux Bernon en fut le premier abbé; il eut pour successeurs saint Odon, saint Mayeul, saint Odilon, saint Hugues, etc. L' abbé Ponce, qui gouvernait l' abbaye à l' arrivée d' Amédée, n' imita pas la sainteté de ses prédécesseurs.--L' ordre de Cluny suivait la Règle de Saint-Benoît, mais alors d' une manière moins rigoureuse que Cìteaux, et donnait plus de place à l' étude des lettres. Diction. des ordres religieux, par le P. Hélvot; éd. Migne, I, 1002 et seq. Manriq., l. c., 104, 121 et 159.
 
 

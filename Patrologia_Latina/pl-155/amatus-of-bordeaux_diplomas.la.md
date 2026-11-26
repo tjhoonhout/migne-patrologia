@@ -1,17 +1,17 @@
 ---
-id: pl.155.310
-sigla: pl.155.diplomas
+id: pl.155.310.la
+work: pl.155.310
 title: "Diplomas"
-work: "Diplomas"
 creator: "Amatus of Bordeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1650B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/310.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Amatus of Bordeaux  
 **Series**: PL 155  
 **Columns**: 155–1650B  
-
 [155] {#pl.155.155}
 Diplomata
 AMATI BURDEGALENSIS ARCHIEPISCOPI DIPLOMATA.

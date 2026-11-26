@@ -1,17 +1,17 @@
 ---
-id: pl.003.1021
-sigla: pl.3.on-rebaptism
+id: pl.003.1021.la
+work: pl.003.1021
 title: "On Rebaptism"
-work: "On Rebaptism"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1203B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1021.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # On Rebaptism
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Uncertain author  
 **Series**: PL 3  
 **Columns**: 3–1203B  
-
 [3] {#pl.3.3}
 De rebaptismate
 ANONYMI LIBER DE REBAPTISMATE. NON DEBERE DENUO BAPTIZARI QUI SEMEL IN NOMINE DOMINI JESU CHRISTI SINT TINCTI.
@@ -124,7 +123,7 @@ IV.-- A Domino baptizati. Ita edit. Rigaltiana et Oxoniensis. Baluzius, a Domino
 Nondum erat. Exciderit fortasse librario vox datus, quae necessario addenda videtur ex vulgato interprete. At eadem ratione citatur hic locus infra, cap. 14. Ubi videas notam Baluzianam.
 
 
-[1188D] {#pl.3.1188d}
+[1188D] {#pl.3.1188d.2}
 Quoniam. Rigaltium sequimur et Oxonienses Baluz. vel quoniam.
 Quoniam ut animadvertis. Assentior erudito viro qui monuit legendum esse quamquam.
 Ne. Haec et lectio Rigalt. et Oxon. Baluzius tamen nec legit.

@@ -1,17 +1,17 @@
 ---
-id: pl.120.1250
-sigla: pl.120.index-to-the-dogmatic-treatises-of-paschasius-radbertus
+id: pl.120.1250.la
+work: pl.120.1250
 title: "Index to the dogmatic treatises of Paschasius Radbertus"
-work: "Index to the dogmatic treatises of Paschasius Radbertus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 120"
+authority-type: father
+edition: "PL 120"
 columns: "120"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1250.xml)"
 status: current
-anchors: "sigla.reference — {#pl.120.colN}"
+anchors: "migne-column — {#pl.120.colN}"
 ---
 
 # Index to the dogmatic treatises of Paschasius Radbertus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.120.colN}"
 **Author**: Uncertain author  
 **Series**: PL 120  
 **Columns**: 120  
-
 [120] {#pl.120.120}
 Index ad opuscula dogmatica Paschasii Radberti
 INDEX AD PASCHASII RADBERTI OPUSCULA DOGMATICA, Nempe De Corpore et Sanguine Domini,--Epistolam ad Frudegardum,--librum de Partu Virginis, --et tractatum de Fide, Spe et Charitate. ( Revocatur Lector ad columnas nostras. )

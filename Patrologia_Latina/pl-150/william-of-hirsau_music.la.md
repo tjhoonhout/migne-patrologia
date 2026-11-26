@@ -1,17 +1,17 @@
 ---
-id: pl.150.8878
-sigla: pl.150.music
+id: pl.150.8878.la
+work: pl.150.8878
 title: "Music"
-work: "Music"
 creator: "William of Hirsau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8878.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Music
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: William of Hirsau  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Musica
 MUSICA SANCTI WILHELMI HIRSAUGIENSIS ABBATIS.( Dom M. GERBERT. Scriptores ecclesiastici de musica, sacra potissimum tom. II, p. 154.)
@@ -464,5 +463,5 @@ Mensura novum qui vis thorema troporum, Primo magadas in latum divide fines; Sci
 Explicit Musica beati Patris Willehelmi Hirsaugiensium abbatis.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Addenda to the works of Wilhelmus can be found at the end of this volume. Hic et alias apud veteres B. durum accipitur seu quadratum, quod recentiores per H. exprimunt, ut in scala superiori . Hic finit codex Blasianus, sequentia addit Vindobonensis mensuram nimirum metricam, de qua hic fit mentio.

@@ -1,17 +1,17 @@
 ---
-id: pl.198.7275
-sigla: pl.198.notice-on-peter-comestor
+id: pl.198.7275.la
+work: pl.198.7275
 title: "Notice on Peter Comestor"
-work: "Notice on Peter Comestor"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198–1048B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7275.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Notice on Peter Comestor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 198  
 **Columns**: 198–1048B  
-
 [198] {#pl.198.198}
 Notitia
 NOTITIA (OUDIN, Commentarii de Scriptoribus et scriptis eccles., II, 1526)

@@ -1,17 +1,17 @@
 ---
-id: pl.201.192
-sigla: pl.201.letters
+id: pl.201.192.la
+work: pl.201.192
 title: "Letters"
-work: "Letters"
 creator: "Alain of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/192.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Alain of Auxerre  
 **Series**: PL 201  
 **Columns**: 201  
-
 [201] {#pl.201.201}
 Epistolae
 ALANI ANTISSIODORENSIS EPISCOPI EPISTOLAE QUINQUE AD LUDOVICUM JUNIOREM FRANCORUM REGEM, Ut Ecclesiam Antissiodorensem contra vexationes comitis Nivernensis tueatur. Circa annum 1164.(DUCHESNE, Rerum Francicarum Scriptores, IV, 642.)
@@ -68,5 +67,5 @@ Illustri domino suo charissimo LUDOVICO, magnifico regi Francorum, A. Antissiodo
 Serenitati vestrae et regiae magnificentiae quantas possumus gratias referimus, pro vigili cura et sollicitudine quam erga nostram Ecclesiam, imo vestram, exhibuistis in rebus illius conservandis et manutenendis: et omnes qui audierunt laetati sunt, et Deum in vobis et de vobis glorificaverunt. Veniens itaque nuntius vester diem me constituisse mihi et comiti assignavit; quem laetus suscipiens, ad illum ire omni occasione remota paratus fui. Verum priusquam ille veniret, comes Nivernensis litteras suas ad capitulum Cisterciense direxerat; quibus perspectis, dominus et venerabilis Godefridus quondam Lingonensis episcopus, dominus Pontiniacensis et dominus Clarevellensis abbates, diem constituerunt mihi et comiti, cupientes inter nos et comitem pacem reformare. Cum igitur ego et turba virorum probabilium et religiosorum ad diem convenissemus, comes ea quae ad pacem sunt satis benigne se libenter facere significavit, et dicto domini G. quondam Lingonensis episcopi, Pontin. et Clarevall. abbatum stare se spopondit. Compellentibus vero cunctis, et laudantibus ut totam causam in dicto illorum poneremus, distulimus, donec prius consilium vestrum et voluntatem super hoc haberemus. Significate igitur nobis quid vobis placuerit. Nam secundum consilium vestrum et voluntatem parati sumus in hoc negotio agere
 
 
-[201] {#pl.201.201}
+[201] {#pl.201.201.2}
 Guillelmi IV.

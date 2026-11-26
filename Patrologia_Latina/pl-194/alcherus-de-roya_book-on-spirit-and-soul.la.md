@@ -1,17 +1,17 @@
 ---
-id: pl.194.222
-sigla: pl.194.book-on-spirit-and-soul
+id: pl.194.222.la
+work: pl.194.222
 title: "Book on Spirit and Soul"
-work: "Book on Spirit and Soul"
 creator: "Alcherus de Roya"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/222.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Book on Spirit and Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Alcherus de Roya  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Liber de spiritu et anima
 ALCHERI CLARAEVALLENSIS MONACHI LIBER DE SPIRITU ET ANIMA.

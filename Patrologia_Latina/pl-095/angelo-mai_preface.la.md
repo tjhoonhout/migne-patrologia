@@ -1,17 +1,17 @@
 ---
-id: pl.095.6627
-sigla: pl.95.preface
+id: pl.095.6627.la
+work: pl.095.6627
 title: "Preface"
-work: "Preface"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95–1609D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6627.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 95  
 **Columns**: 95–1609D  
-
 [95] {#pl.95.95}
 Praefatio
 PRAEFATIO.
@@ -91,7 +90,7 @@ De Pauli epitoma, de commentariis in Varronem et Festum edendis, etsi jam destin
 Scribebam Idibus Octobris 1838.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Ipse Verrium saepius acriter insectatur, ut p. 136, s. v. Salva res est; 137, s. v. Spondere; 148, s. v. Sertor; 158, s. v. Terentum; 181, s. v. Orcus; 184, s. v. Pictor Zeuxis; 189, s. v. Tatium; 191, s. v. Tersum diem, etc. Cf. quae de suo proposito refert, p. 35 sq. s. v. Porriciam. Auctores classici e Vatic. codd. T. III, p. 427. Repetita sunt ab editoribus Germanis Annalium philol. et paedag. (an. 1833. Cf. Fr. Dubner in Rhein. Mus. 1835, Inedita et n. p. e. n. 8) . Ursinus in notis Festi verba cum Placidi glossis mss. jam saepe contulerat. « Quod nunc tradituri sumus, fortasse a nonnullis ut incertum et vacillans, parumque adhuc exploratum, deridebitur et exsibilabitur: sed ego mihi de eo dicendum putavi, ne vestigium illud antiquitatis pene jam abolitum, qualecunque sit, exstingueretur. Ostendit mihi Romae abhinc quadriennium ( A. D. 1485) Manilius Rallus Graecus homo, sed Latinis litteris adprime excultus, fragmentum quoddam Sex. Pompei Festi (nam ita erat in titulo) sane quam vetustum, sed pleraque mutilatum, praerosumque a muribus. Quod me magnopere tenuit, si quidem reliquiae illae qualescunque ex integro ipso volumine superabant, quod auctor Festus composuerat, non ex hoc autem compendiario, quod nunc in manibus coactum violenter et decurtatum, scilicet ab ignobili et indocto quodam, nec isto quoque nomine satis bene de litteris merito. Nonnullas quoque ex eodem fragmento Pomponius Laetus, vir antiquitatis et litterarum bonarum consullissimus, sibi pagellas retinuerat, quas itidem legendas mihi describendasque dedit. » Sequitur conjectura de vera lectione Catulliani versus, quem vide p. 114. Petri autem Victorii variae lectiones, quas et citat A. Augustinus in praef. ed. suae, editis jam dudum ac saepius repetitis Festi fragmentis, lucem viderunt an. D. 1553. Falluntur ergo quicunque, Augustino duce, Aldum farraginis ejus, quam dixi, compositorem tradiderunt; nec Aldus ipse tale quidquam de se praedicat in praeloquio ad lectorem, sed Paulo et caeteris ejusdem farinae breviatoribus mala precatur, quasi nesciat aliquam certe damni partem fragmenta Festi a se edita resarcire. Gramm. Latini vett., tom. II. Lipsiae, 1832, 4o.
 
 

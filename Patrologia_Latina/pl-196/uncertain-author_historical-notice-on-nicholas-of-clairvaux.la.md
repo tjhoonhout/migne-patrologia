@@ -1,17 +1,17 @@
 ---
-id: pl.196.1644
-sigla: pl.196.historical-notice-on-nicholas-of-clairvaux
+id: pl.196.1644.la
+work: pl.196.1644
 title: "Historical notice on Nicholas of Clairvaux"
-work: "Historical notice on Nicholas of Clairvaux"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1644.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Historical notice on Nicholas of Clairvaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Uncertain author  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notitia historica
 NOTITIA HISTORICA

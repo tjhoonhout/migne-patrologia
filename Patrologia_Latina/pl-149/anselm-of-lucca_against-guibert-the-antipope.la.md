@@ -1,25 +1,24 @@
 ---
-id: pl.149.477
-sigla: pl.149.against-guibert-the-antipope
+id: pl.149.477.la
+work: pl.149.477
 title: "Against Guibert the Antipope"
-work: "Against Guibert the Antipope"
 creator: "Anselm of Lucca"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
-columns: "149–0476B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 149"
+columns: "149–476B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/477.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Against Guibert the Antipope
 
 **Author**: Anselm of Lucca  
 **Series**: PL 149  
-**Columns**: 149–0476B  
-
+**Columns**: 149–476B  
 [149] {#pl.149.149}
 Contra Guibertum antipapam
 SANCTI ANSELMI LUCENSIS EPISCOPI CONTRA GUIBERTUM ANTIPAPAM PRO DEFENSIONE GREGORII VII LEGITIMI PONTIFICIS ROMANI LIBRI DUO.(CANISIUS, Antiquae Lectiones, tom. VI, pag. 199, ex bibliotheca ecclesiae cathedralis Ratisbonensis. )
@@ -29,344 +28,344 @@ LIBER PRIMUS.
 Proprium est bonorum mentium ibi metuere culpam ubi non est; reproborum vero, se praeferendo, alios de fatuis sensibus, alios de indignis meritis reprehendere. Redargui despiciunt, dum se redarguentibus sapientiores suspicantur; ea quae intelligunt, aliis libenter dicunt, ut plus illis tam subtilia, et tam utilia, et aliis ignota videantur scire. Cum habent intelligentiam, non seipsos, sed semper alia, ut plus videantur scire, scrutantur, nec scrutantur sua facta, sed aliena investigant. Sed justo omnipotentis Dei judicio agitur, ut quia non habuerunt timorem Dei, et non proposuerunt Deum ante conspectum suum (Psal. LIII) , et in lege ejus noluerunt ambulare (Psal. LXXVII) , divitias quas devoraverunt, evomant, et de ventre eorum extrahat eas Dominus. Et sicut dicit Apostolus: Quia non probaverunt Deum habere in notitia (Rom. I) , « tradidit illos Deus in reprobum sensum (Ibid.) . » Spiritus enim sanctus disciplinae effugit fictum, et aufert se a cogitationibus quae sunt sine intellectu. « Super quem, inquit, requiescam, nisi super humilem et mansuetum, et trementem verba mea? » (Isai. LXVI.) Et alibi: « Cum simplicibus sermocinatio mea (Prov. III) . » Quo recedente, veternosus serpens tantum virus insipienti obscuratoque cordi infundit, et ita totum veneno mortiferae deceptionis mancipatum, sive servum inebriat, ut amarum dulce, et dulce amarum sapiat; ut tenebras lucem, et lucem tenebras credat; bonum denique malum, et malum bonum asserat (Isai. V) : sicque fit ut ex duobus convenientibus immundis spiritibus, plenitudo superbiae firmata, daemoniacis humanisque contagiis desertam vacantemque domum, omnium vitiorum comitatu stipata, circa finem mundi occupet (Matth. XII) , occupatam possideat, possessam prostituat, ut minor jam videatur in capite, et quasi per incrementa temporum in aetate perfecta profecisse. Diabolus enim dixit: « Ponam sedem meam ad aquilonem, et ero similis Altissimo (Isai. XIV) : » De patre vero vel socio tuo dicit Apostolus: « Qui extollitur supra omne quod dicitur aut quod colitur Deus (II Thess. II) . »
 
 
-[0447B] {#pl.149.0447b}
+[447B] {#pl.149.447b}
 Audi itaque, sceleratissime omnium, qui sic mihi jam nominandus es, eo quod latrare non timuisti contra Dominum et Magistrum tuum; cognosce quae propria sunt. Scripsi tibi pauca cum multo dolore et sincerae charitatis affectu, ut cognoscens errorem tuum redires ad cor, et poenitentiam ageres delictorum tuorum. Sed quia verba tua iniquitas et dolus, et noluisti intelligere ut bene ageres (Psal. XXXV) , audi interea quae Dominus contra te per prophetam clamat: « Haec dicit Dominus Deus: Ista est Hierusalem; in medio gentium posui eam, et in circuitu ejus terram. Et contempsit judicia mea, ut plus esset impia quam gentes, et praecepta mea ultra quam terrae quae in circuitu ejus sunt. Judicia enim mea projecerunt, et in praeceptis meis non ambulaverunt. Idcirco haec dicit Dominus Deus: Ecce ego ad te, et ipse ego faciam in medio tui judicia in oculis gentium, et faciam in te quae non feci, et quibus similia ultra non faciam propter omnes abominationes tuas. Ideo patres comedent suos filios in medio tui, et filii comedent patres suos (Ezech. V) . » Haec itaque cum videas tuis temporibus impleta, et Veritas dicat: « Faciam quae nunquam in te feci, et quibus similia ultra non faciam; » quandoquidem abominatio nova et inaudita tui temporis te et Dominum tuum N. et per vos complices vestros novae addicat maledictioni. Tibi etiam necesse est, si vis salvus esse, inauditum judicium adscribas: « Ista est mater Hierusalem, » et reliqua. Adultera siquidem quae nunc est in parte tua, olim videbatur Hierusalem, sancta videlicet Ecclesia, filia regis David. Sed, proh dolor! corrupta est a fratre suo, et constuprata usque ad verticem. Omnis decor ejus recessit ab ea, facta est quasi vidua domina gentium, quia rex Babylonis possidet eam. Cum enim Dominus dicat B. Petro: « Tibi dabo claves regni coelorum (Matth. XVI) » et: « Super hanc petram aedificabo Ecclesiam meam (ibid.) ; » et: « Pasce oves meas (Joan. XXI) , » et alibi: « Una est columba mea (Cant. VI) , » quaecunque alterius juris usurpatione corrumpitur, non jam sponsa Christi, sed adultera, non libera, sed ancilla convincitur, sicut dicit beatus Ambrosius: « Convenior a comitibus et tribunis, ut per me basilicae fieret matura traditio, dicentibus imperatorem jure suo jussisse ut quae in potestate ejus essent, omnia tradi debere; respondi: Si a me peteret quod meum est, id est fundum meum, argentum meum, jus hujusmodi meum, me non refragaturum, quanquam omnia quae mea sunt pauperum sint; verum ea quae divina sunt, imperatoriae potestati non esse subjecta. » Et paulo post: « Nec mihi fas est tradere, nec tibi, imperator, accipere expedit. Domus privati nullo potest jure temerari: domum Dei existimas auferendam? Allegatur imperatori licere omnia, ipsius esse universa, Respondeo: Noli gravare te, imperator, ut putes te in ea quae divina sunt, imperiale aliquod jus habere. Noli te extollere, sed si vis diutius imperare, esto Deo subditus: Scriptum est enim: Quae Caesaris Caesari, quae Dei Deo (Matth. XII) . Ad imperatorem palatia pertinent, ad sacerdotem ecclesiae. Publicorum tibi moenium jus est commissum, non sacrorum. Iterum dicitur mihi mandasse imperatorem: Debeo et ego unam basilicam habere. Respondeo: Non licet tibi ullam habere. Quid tibi cum adultera? Adultera enim est, quae non est legitimo Christi conjugio copulata. Veteri jure a sacerdotibus donata imperia, non usurpata. »
 
 
-[0448C] {#pl.149.0448c}
+[448C] {#pl.149.448c}
 Constat itaque quia Ecclesia haec non est vera Ecclesia sed adultera, cum sicut beatus Cyprianus dicit: « Quisquis ab Ecclesia segregatus adulterae jungitur, a promissis Ecclesiae separatur; nec perveniet ad Christi praemia, qui reliquit Ecclesiam Christi. Alienus est, profanus est, hostis est, habere non potest Deum patrem, qui Ecclesiam non habet matrem. »
 
 
-[0448D] {#pl.149.0448d}
+[448D] {#pl.149.448d}
 Unde et beatus Gelasius inter caetera dicit: « Ad sacerdotes Deus voluit quae Ecclesiae sunt disponenda pertinere, non ad saeculi potestates; quae si fideles sunt, Ecclesiae suae et sacerdotibus voluit esse subjectas. Non sibi vindicet imperator alienum jus, et ministerium quod alii deputatum est. » Et paulo post: « Obsequi solere principes Christianos Ecclesiae decretis; non suam praeponere potestatem. »
 Noli itaque dicere quia universalis Ecclesiae curam suscepimus. Quomodo enim tibi commissa est Ecclesia quem constat non intrasse per ostium, quod Christus est, sed aliunde ascendisse ut furem? (Joan. X.) Apostolica enim et universalis Ecclesia suum habebat pastorem. Ut enim de beato Gregorio Patre nostro dicam quae de Cornelio scripsit Cyprianus: « Factus est episcopus de Dei et Christi ejus judicio, de clericorum pene omnium, et, ut verum dicam, omnino omnium testimonio; de plebis quae tunc adfuit suffragio, de sacerdotum antiquorum et virorum bonorum collegio, cum nemo ante se factus esset, cum Alexandri locus, et cum locus Petri, vel gradus cathedrae sacerdotalis vacaret. Quo occupato et de Dei voluntate atque omnium nostrum consensu ordinato, quisquis jamjam episcopus fieri voluerit, foras fiat necesse est, nec habeat ecclesiasticam ordinationem, qui Ecclesiae non tenet unitatem. Quisquis ille fuerit, licet de se multum jactans, et sibi plurimum vindicans, profanus est, alienus est, foris est, et cum post primum secundus esse non possit, quisquis post unum qui solus esse debet, factus est, non secundus ille, sed nullus est. »
 
 
-[0449B] {#pl.149.0449b}
+[449B] {#pl.149.449b}
 Haec sunt judicia Dei, quae projecistis, et praecepta in quibus ambulare noluistis, omnium gentium iniquitatem supergressi, cum in infernum viventes descendistis. Omnes itaque gentes in comparatione vestri sceleris justificatas credimus, quia post donum acceptum sancti Spiritus, virtutesque superventuri saeculi, non solum sicut Deum glorificare noluistis, sed contra praecepta ejus leges iniquas statuentes, omnem vobis aditum veniae interclusistis, nisi ad unitatem matris Ecclesiae, unde praecisi estis, redeatis, quae sola jus ligandi et solvendi possidet. Dominus namque dicit: « Gratis accepistis, gratis date (Matth. X) . Qui non intrat per ostium, non est pastor ovium (Joan. X) . Et quodcunque ligaveris super terram, erit ligatum et in coelo (Matth. XVI) . »
 
 
-[0449C] {#pl.149.0449c}
+[449C] {#pl.149.449c}
 Rex autem tuus sine intermissione vendit episcopatus suos, edicta proponens ut nullus habeatur episcopus, qui a clero electus, vel a populo fuerit expetitus, nisi praecesserit honor regius, quasi ipse sit hujus ostii ostiarius, de quo Veritas dicit: « Huic ostiarius aperit (Joan. X) . »
 Tu vero aliunde ascendisti, et non vocatus a Deo accessisti, noli usurpare tibi tanti curam regiminis. Sicut enim jam dictum est, si Gregorius in Ecclesia fuit, qui apud te etiam constitit, et judex a nullo condemnari potuit, manifestum est te ab Ecclesiae radice praecisum aruisse, nihilque habere potestatis ac juris. Sicut enim beatus Cyprianus dicit, scribens Magno presbytero: « Ecclesia una est, quae intus et foris esse non potest. Si enim apud Novatianum est, apud Cornelium non fuit. Si vero apud Cornelium fuit, qui Fabiano episcopo legitima ordinatione successit, Novatianus in Ecclesia non est, nec episcopus computari potest. » Et paulo post: « Invenimus in tali facinore non solum duces et auctores, sed et participes poenis destinari, nisi se a communione malorum separaverint, praecipiente per Moysem Domino: Separamini a tabernaculis hominum istorum durissimorum, et nolite tangere ab omnibus, quae sunt eorum, ne simul pereatis in peccato eorum (Num. XVI) . Et quae comminitans Dominus per Moysen fuerat implevit. Ut quisque se a Core et Dathan et Ablron non separasset, poenas statim pro impia communione persolveret. Quo exemplo ostenditur et probatur obnoxios omnis culpae et poenae futuros qui se schismaticis contra praepositos et sacerdotes irreligiosa temeritate miscuerint, sicut etiam per Osee prophetam Spiritus sanctus contestatur et dicit: Sacrificia eorum tanquam panis luctus, omnes qui manducan ea contaminantur (Ose. IX) , docens scilicet et ostendens omnes omnino cum auctoribus supplicio conjungi, qui fuerint eorum peccato contaminati. »
 
 
-[0450A] {#pl.149.0450a}
+[450A] {#pl.149.450a}
 His et aliis innumeris salutaribus praeceptis admoniti, detestamur non sacramenta Ecclesiae, sicut tu mentiris, sed schismaticos et sacrilegos, quorum parricidalibus manibus sese sacramenta divina subtraxerunt; et cum catholica matre nostra Ecclesia persequar inimicos ejus, nec convertar donec deficiant (Psal. XVII) . Sanctum quippe suum quod foris habetis, quod malo vestro accepistis, quia bono odore peristis, veneratur Ecclesia, sed vos persequitur, ut Sara ancillam, quae tamen de semine Abrahae concepit et peperit [ (Gen. XVI) . Intellige itaque quomodo persequatur adhuc ancillam domina, ut docearis quae sit persecutio beata, et scias quomodo nec pro justitia Christianis jurgandum sit, cum competenter exponi tibi permiseris, ut addatur adversus Catholicos, et non redarguas Christum, qui dicit: « Compellite intrare (Luc. XIV) , » et alia multa, quae in consequentibus posita audies.
 
 
-[0450C] {#pl.149.0450c}
+[450C] {#pl.149.450c}
 Dicit beatus Augustinus adversus Donatistas: « Si Ecclesia ipsa est quae persecutionem patitur, non quae facit, quaerant ab Apostolo quam Ecclesiam significabat Sara, quando persecutionem faciebat ancillae. Liberam quippe matrem nostram coelestem Jerusalem; idem veram Dei Ecclesiam in illa muliere dicit fuisse praefiguratam, quae affligebat ancillam (Gal. IV) . Si autem melius discutiamus, magis illa persequebatur Saram superbiendo quam illam Sara coercendo. Illa enim dominae faciebat injuriam, ista imponebat superbiae disciplinam. Deinde quaero si boni et sancti viri nemini faciunt persecutionem, sed tantummodo patiuntur, cujus putant in psalmo vocem ubi legitur: Persequar inimicos meos, etc. (Psal. XVII) . Si ergo verum dicere vel agnoscere volumus, est persecutio injusta quam faciunt impii Ecclesiae Christi. Ista namque beata est quae persecutionem patitur propter injustitiam. » Item: « Quod autem dicunt, qui contra suas impietates leges justas institui nolunt, non petiisse a regibus terrae apostolos talia, non considerant aliud fuisse tunc tempus, et omnia suis temporibus agi. Quis enim tunc in Christum crediderat imperator, qui ei pro pietate contra impietatem leges ferendo serviret, quando adhuc propheticum complebatur: Quare fremuerunt gentes (Psalm. II) , et reliqua. Nondum autem agebatur quod paulo post in eodem psalmo subditur: Servite Domino in timore (Psal. II.) . Quando enim reges serviunt Domino in timore, nisi ea quae contra jussa Dei fiunt religiosa severitate prohibendo atque plectendo? » Idem alibi: « Ubi est quod isti clamare consueverunt? Cui vim Christus intulit? Quem coegit? Ecce habent Paulum apostolum. Agnoscant in eo prius cogentem Christum et postea docentem, prius ferientem, et postea consolantem (Act. IX) . » Item: « Non mihi placet, ut omnes habeant occidendi licentiam, nisi forte sit miles, aut publica functione teneatur, ut non pro se hoc faciat, sed pro aliis, vel pro civitate, ubi etiam ipse est, accepta legitima potestate, si ejus congruit personae. Qui vero repelluntur aliquo terrore, ne mala faciant, etiam ipsis fortasse aliquid praestatur. Hinc autem dictum est: Non resistamus malo (Matth. V) , ne nos vindicta delectet, quae alieno malo animum pascit, non ut et correctionem hominum negligamus; unde nec reus mortis alienae qui cum suae possessioni muros circumduxerit, aliquis ex ipsorum casu percussus intereat: Neque enim reus est Christianus, si bos ejus aliquem feriendo, vel equus calcitrando aliquem occidat, aut ideo non debent Christiani boves habere cornua, aut equus ungulas, aut dentes canis. At vero quomodo apostolus Paulus sategit, ut in tribuni notitiam perferretur, insidias sibi a quibusdam perditis parari, et ob hoc deductores accepit armatos? (Act. XXIII.) Si in illa arma scelerati homines incidissent, Paulus in effusione sanguinis eorum suum crimen agnosceret? Absit ut ea quae propter bonum et licitum facimus aut habemus, si quid per hoc praeter nostram voluntatem cuiquam mali acciderit, nobis imputetur. » Item: « Si Christiana disciplina omnia bella culparet, hoc potius militibus consilium salutis petentibus in Evangelio diceretur ut abjicerent arma, seque militiae omnino subtraherent. Dictum est autem eis: Neminem concusseritis, neque calumniam feceritis; sufficiat vobis stipendium vestrum (Luc. III) . Quibus proprium stipendium sufficere debere praecepit, militare utique non prohibuit. » Item ad Bonifacium: « Gravi de pugna conquereris? dubites nolo, utile consilium tibi tuisque dabo: arripe manibus arma, oratio aures pulset Auctoris, quia quando pugnatur, Deus apertis coelis spectat, et partem quam aspicit justam defendit, et ibi dat palmam. » Item: « Noli existimare neminem Deo placere posse qui armis bellicis ministrat. In his erat sanctus David, cui Dominus tam magnum perhibuit testimonium; in his etiam plurimi illius temporis viri; in his erat centurio ille, qui Domino dixit: Non sum dignus ut intres sub tectum meum (Matth. VIII) . Hoc ergo primum cogita, quando armaris ad pugnam, quia virtus etiam tua corporalis donum Dei est. Sic enim cogitabis de Dei dono non facere contra Dominum. Esto ergo bellando pacificus, ut eos quos expugnas ad pacis utilitatem vincendo perducas. »
 
 
-[0451D] {#pl.149.0451d}
+[451D] {#pl.149.451d}
 Idem Augustinus Donato presbytero: « Displicet tibi quod traheris ad salutem, cum tam multos nostrum ad perniciem traxeris. Quid enim volumus nisi te comprehendi et praesentari, et servari ne pereas? »
 
 
-[0452A] {#pl.149.0452a}
+[452A] {#pl.149.452a}
 Pelagius papa: « Non vos hominum vaniloquia retardent dicentium quia persecutionem Ecclesia faciat, dum vel ea quae committuntur reprimit, vel animarum salutem requirit. Errant hujusmodi rumoris fabulatores: non persequitur, nisi qui ad malum cogit. Qui vero malum vel jam factum punit, vel prohibet ne fiat, non persequitur iste, sed diligit. Nam si, ut illi putant, nemo nec reprimendus a malo, nec retrahendus ad bonum est, humanas ac divinas leges necesse est evacuari, quae et malis poenam et bonis praemia, justitia suadente, constituunt. Malum autem schisma esse et per exteras etiam potestates hujusmodi opprimi debere, et canonicae Scripturae auctoritas, et paternarum nos regularum veritas docet. » Item alibi: « Nec putetis alicujus esse peccati, si hujusmodi homines comprimuntur. Hoc enim et divinae gratiae et mundanae leges statuerunt, ut ab Ecclesiae unitate divisi, a saecularibus etiam potestatibus comprimantur, nec quidquam majus est, unde Deo sacrificium possitis offerre, quam si id ordinetis ut hi qui in suam aliorum perniciem debacchantur, competenti debeant vigore compesci. »
 
 
-[0452B] {#pl.149.0452b}
+[452B] {#pl.149.452b}
 Hieronymus super Ezechielem libro tertio: « Qui malos percutit in eo quod mali sunt, et habet vasa interfectionis, minister est Domini. »
 
 
-[0452C] {#pl.149.0452c}
+[452C] {#pl.149.452c}
 Augustinus super psalmum centesimum decimum octavum: « Est injusta misericordia, de qua in lege scriptum est: Non misereberis ejus (Deut. XIX) ; et in libro Regum legis, quia Saul propterea contraxit offensam quia miseratus est Agag hostium regem quem prohibebat sententia divina servari (I Reg. XV) . Ut si quis latronis filiis deprecantibus motus, et lacrymis conjugis ejus inflexus absolvendum putat, cui adhuc latrocinandi aspiret affectus, nonne innocentes tradet exitio, qui liberat multorum exitia cogitantem? »
 De depraedatione autem eorum qui ab Ecclesia praecisi sunt, respondeant Patres nostri. Augustinus: « Quidquid, inquit, a parte Donati possidebatur, Christiani imperatores legibus religiosis cum ipsis ecclesiis ad catholicam transferre jusserunt. Si autem consideremus quod scriptum est in libro Sapientiae: Ideo justi tulerunt spolia impiorum (Sap. X) , item quod legitur in Proverbiis: Thesaurizant autem justis divitiae impiorum (Prov. XIII) , tunc videbimus non esse quaerendum qui habeant res haereticorum, sed qui sint in societate justorum. »
 
 
-[0452D] {#pl.149.0452d}
+[452D] {#pl.149.452d}
 Item, beatus Gregorius Veloci magistro militum, inter caetera: « Nunc utile visum est ut aliquanti illic milites transmittantur, quos gloria tua admonere et hortari ut parati sint studeat, et occasione inventa cum gloriosissimis filiis nostris Martio et Vitalio loquere, et quaecunque vobis Deo adjutore pro utilitate reipublicae steterint facite, et si hic vel ad Ravennates partes nec dicendum Ariulfum cognoveritis excurrere, vos a dorso ejus, sicut viros fortes condecet, laborate. » Item Maurino et Vitaliano inter caetera: « Gloriosi filii, estote solliciti, quia, quantum comperi hostem collectum habet et in marinis dicitur residere, ut si huc cursum Deo sibi irato mittere voluerit, vos locum ipsius, quantum Dominus adjuverit, depraedate. » Quibus diligenter perspectis, scies nos veritatem docere, non pseudo-praedicationibus dedocere, et te pro superbia in reprobum traditum sensum, sancto Patri nostro crimen imposuisse, et dicta sanctorum Patrum, quae in epistola tua posuisti, non intellexisse.
 
 
-[0453A] {#pl.149.0453a}
+[453A] {#pl.149.453a}
 Haec et his similia praedicamus, et cum multo dolore cordis ab his necessitatibus nostris eripi laboramus, et ad Dominum Deum nostrum de ista tribulatione clamamus, ut vos humiliter sub manu sua diesque nostros in sua pace disponat. Cum multo siquidem dolore secat pius medicus, ni secaret, moriturum; cum multis lacrymis ligat pater filium phreneticum. Dans denique gloriam nomini Domini laetatur justus cum videt vindictam (Psal. LVII) , sed tamen animum ejus semper cruciat pereuntium multa.
 
 
-[0453B] {#pl.149.0453b}
+[453B] {#pl.149.453b}
 Verum quidem est quia nec pro justitia ferrea arma corripi concessum est, sed propter se, quantum ad justitiae perfectionem, quantum spectat ad domus Dei decorem. Nec hoc quidem laudat Apostolus quod contentiones sint inter sanctos sed tamen dixit: « Contemptibiles qui sunt inter vos, constituite ad judicandum (I Cor. VI) . » Et cum omnes vellet esse sicut seipsum, concedit tandem ut propter incontinentiam unusquisque habeat suam uxorem, et ut vir uxori et uxor viro debitum reddat (I Cor. VII) .
 
 
-[0453C] {#pl.149.0453c}
+[453C] {#pl.149.453c}
 Cum Veritas ipsa in Evangelio praemisisset: « Nolite jurare omnino (Matth. V) ; » et: « Sit sermo vester, est, non (Ibid.) , » subdidit tamen dicens: « Quod amplius est, a malo est (Ibid.) , » non enim dixit, malum est, sed, « a malo, » ac si dixerit: Si jurare necesse fuerit, et malo incredulitatis aliorum compulsi, jurate, non sine causa, non propria voluntate. » Hinc est quod Moyses pro temperamento vindictae, « oculum, inquit, pro oculo, dentem pro dente (Exod. XXI) , » ut clementiore hac via eriperet occidendi facultatem.
 
 
-[0453D] {#pl.149.0453d}
+[453D] {#pl.149.453d}
 Utinam non esset colluctatio Catholicis adversus carnem et sanguinem (Ephes. VI) , ut quieti viverent, et tantae perfectionis essent, ut omnes palmam martyrii desiderarent, et non essent quos vindicare minister Dei vindex in iram ei, qui male ageret haberet, qui non sine causa gladium portat (Rom. XIII) . Nos vero in nullius sanguine miscuimus, nec, protegente Deo, miscebimus, nec de perditione morientium exsultamus. Vindicare propriam injuriam omnes prohibemus, ut illum spectent Judicem, qui pollicetur dicens: « Mihi vindictam, ego retribuam (Rom. XIII) . » Defendere pupillum et viduam armis, etiam carnalibus, tueri sanctam Ecclesiam, non eos, qui in causa sunt, sed nisi pro communi republica, sub quorum regimine sunt universalis Ecclesiae cupimus. Pecuniam eorum et terram non concupiscimus, sed ut thesaurizent impiorum divitiae justis, et spolia impiorum tollant justi, ea tamen intentione ut eos lucrari possint, et non solum quae illorum sunt, sed omnia etiam sua in charitate distribuant summopere satagimus et desideramus.
 
 
-[0454A] {#pl.149.0454a}
+[454A] {#pl.149.454a}
 Non itaque adversum nos clamat sanguis Saxonum, sed contra vos cum universo mundo, qui sceleris vestri tabe inhorruit. Clamat coelum, clamat terra, clamat omnis Ecclesia justorum, et quae adhuc peregrinatur, et quae jam cum Christo regnat; clamat Christus, clamat Pater pro Sponsa Filii sui, clamat Spiritus sanctus qui quotidie postulat pro ea gemitibus inenarrabilibus (Rom. VIII) . Vos siquidem Ecclesiam laniatis et scinditis, qui partem vestram ab ejus unitate praecidistis eamque crudelius gladio schismatis quam idololatriae scelere in frusta concidistis, ut jam non cum granis palea, sed praecisa a vite in ignem projiciantur sarmenta. Vos enim Ecclesiae catholicae, quam invasistis per totum regnum, quod quia intus cecidit, foris diu stare non poterit, membra distrahitis, et in servitutem redacta quasi vile mancipium in vestrum dominium redigitis, et divini juris libertatem vestro obsequio mancipatis, dicentes omnia imperatoris juri esse subjecta, episcopatus, abbatias, omnes omnino Dei ecclesias, cum Dominus diicat: « Ecclesiam meam (Matth. XVI) , columbam meam (Cant. II) , oves meas (Joan. XXI) . » Paulus dicit: « Nemo assumit sibi honorem, nisi qui vocatus est a Deo tanquam Aaron (Hebr. V) » In parte tua quis praeficitur, nisi quem aut gratia exhausto fenore, vel munus a manu, vel munus a lingua, vel munus ab obsequio attraxerit? Quis moribus, quis honestate, quis vitae integritate eligitur? Persequendi sunt itaque lupi, vitandi sunt universi qui ad hoc, ut haeretici fiant, promoventur, qui lepram Giezi cum divitiis suis possident, et, mala quaesita mercede, non tam patrimonium facultatum quam thesaurum criminum congregarunt.
 
 
-[0454D] {#pl.149.0454d}
+[454D] {#pl.149.454d}
 Quia itaque nec gratis datis, nec gratis accepistis (Matth. X) , et a mandatis Domini declinantes, maledicti estis (Psal. CXVIII) , et quia non obeditis apostolicis praeceptis, formidamus commisceri vobis. Dicit namque beatus Ambrosius: « Si qua est Ecclesia, quae apostolicae veritatis fundamenta non possidet, ne quam tibi labem possit ingerere, deserenda est. His enim legibus adulta, talibus est documentis exculta, hujusmodi institutionibus est propagata. Qui his adversatur, qui ista dissimulat, qui hanc veritatis lucernam sub modio abscondit (Matth. V) , non pastor Ecclesiae, sed inimicus existit, et de ejus manibus pereuntium sanguinem Dominus requirit (Ezech. III) . Si ergo Christum causam perditionis eorum, ad quos missus est, et vocem ejus non audierunt, dicere non praesumis, nec Paulo audes ascribere stultitiam gentium et scandalum Judaeorum (I Cor. I) , a nostra quoque detractione linguam compesce, qui compellimur dicere veritatem sicut per prophetam Dominus comminatur: Sacerdos ingrediens et regrediens nisi sonitum dederit, morietur (Exod. XXVIII) . Item: Maledictus qui prohibet gladium suum a sanguine (Jer. XLVIII) . »
 
 
-[0455A] {#pl.149.0455a}
+[455A] {#pl.149.455a}
 Innocentius papa: « Error cui non resistitur approbatur, et veritas cum minime defenditur opprimitur. » Item ejusdem: « Negligere quippe cum possis deturbare perversos, nihil est aliud quam fovere, nec caret scrupulo societatis occultae, qui manifesto facinori desinit obviare. »
 Pius papa: « Quid prodest illum errore suo non pollui, qui consensum praestat erranti? Sine dubio contra mandata dimicat, et qui consensum praestat erranti. »
 
 
-[0455B] {#pl.149.0455b}
+[455B] {#pl.149.455b}
 Clemens: « Certissimum est quod neque amicitia, neque propinquitas generis, neque regni sublimitas, homini debet esse pretiosor veritate. »
 Fabianus: « Qui omnipotentem metuit Deum, nec contra Evangelium, nec contra apostolos, vel contra prophetias, aut sanctorum Patrum instituta agere aliquid ullo modo consentit. »
 Leo: « Qui alios ab errore non revocat, seipsum errare demonstrat. »
 Augustinus: « Quisquis metu alicujus potestatis veritatem occultat, iram Dei super se provocat, quia magis timet hominem quam Deum. »
 
 
-[0455C] {#pl.149.0455c}
+[455C] {#pl.149.455c}
 Gregorius: « Consentire videtur erranti, qui ad resecanda ut corrigi debeant, non occurrit. » Non igitur quod propter bonum et licitum facimus, sicut superius dictum est, nobis, si quid mali inde acciderit, imputabitur.
 Quod autem dicis, qui universalis Ecclesiae curam suscipimus, licet inviti, nunquid vita comite ad tam immane facinus pertrahi debuisti ut temerares torum matris tuae et patris tui? Et si violentiam sustinuisti, cur saltem jam adulter non resipiscis?
 Quod autem obsecras, per Jesum, ne nobilissimam feminarum amplius circumveniam, deludam et fallam, Deum testem invoco, nihil terrenum, nihilque carnale in ea vel ab ea ex intentione concupisco, et sine intermissione oro ut ab hoc saeculo nequam cito eripi merear, nimio affectus taedio, quia incolatum meum prolongari (Psal. CXIX) video, serviens die ac nocte in custodiendo illam Deo meo, et sanctae matri meae Ecclesiae, cujus praecepto mihi commissa est; et spero quod multa mihi retributio per gratiam Dei in ejus custodia excrescat, quae non in vanum sua dispergit, sed indeficientem in coelo thesaurizat sibi thesaurum quem tinea non demolitur, ubi fures non effodiunt nec furantur (Matth. VI) , parata pro defensione justitiae non solum terrena omnia distribuere, sed usque ad sanguinem pro vestra confusione et reverentia ad sanctae Ecclesiae gloriam et exaltationem certare, donec tradat Dominus inimicum suum in manu feminae.
 
 
-[0456A] {#pl.149.0456a}
+[456A] {#pl.149.456a}
 Tu vero memento unde excideris, et age poenitentiam (Apoc. II) , si forte remittat tibi Dominus (Act. VIII) , ut nos, reddita pace Ecclesiae, voti nostri mereamur fieri compotes. Depone cidarim, aufer coronam (Ezech. XXI) et indue lugubribus vestibus, tanto humilior et abjectior omnibus effectus, quanto prae omnibus differentius superbiae extulisti cornu. Dic regi tuo ut cognoscat aliis omnibus generationibus inauditum facinus suum, qui duos jam adulteros matri suae ingessit, et calamitates totius orbis, illam praecipue, de qua superius diximus, tecum defleat, quae novo sceleri nova justo Dei judicio successit. Veni ad dolentem et pro te gementem matrem Ecclesiam, ut ipsa pro te offerat sacrificium acceptum Domino. Sola enim est per quam sacrificium libenter Dominus accipit, sola quae pro errantibus fiducialiter intercedit, extra quam quicunque inventus fuerit, peribit regnante diluvio, extra quam quicunque agnum comederit, profanus est, de cujus carnibus lex efferri foras prohibet (Exod. XII) . In multis quidem estis secum, sed in hoc nolite gaudere: Illud potius timete quod in eodem psalmo sequitur: « Contaminaverunt testamentum ejus (Psal. LIV) . » Sicut non profuit Pilato et Herodi vinctus et flagellatus Christus, sic ad impietatem et perditionem vestram magis officiunt sacramenta ejus.
 
 
-[0456C] {#pl.149.0456c}
+[456C] {#pl.149.456c}
 Cum fiducia veni ad pinguedinem matris Ecclesiae, a cujus utero errasti, ut coalescas ei. Potens enim est Deus iterum te inserere, cui nihil est impossibile, et certe gaudebit in te, irruetque super collum tuum, et prima stola induet, immolabitque vitulum saginatum pro filio prodigo. Omnipotens Deus qui vult neminem perire, qui supra maternum amorem diligit peccatores, illuminet cor tuum gratiae suae splendore et reducat ad viam salutis, ut cognoscas quae sit voluntas ejus beneplacens et perfecta.
 
 ### INCIPIT LIBER SECUNDUS.
 INCIPIT LIBER SECUNDUS.
 
 
-[0455] {#pl.149.0455}
+[455] {#pl.149.455}
 Opitulante Domini Dei nostri clementia, qui nos et sermones nostros suo mirabili nutu regit, atque disponit, accingimur respondere his qui dicunt regali potestati Christi Ecclesiam subjacere, ut ei pro suo libitu vel prece, vel pretio, vel gratis liceat pastores imponere, ejusque possessiones vel in sua, vel in cujus libuerit jura transferre. Et ne diutius exordium protrahamus, in primis dicendum videtur quo modo certum est quod beatissimus Petrus apostolus primus Ecclesiae pontifex, prius patriarchalibus sedibus Orientis, postmodum vero primos misit pontifices civitatibus Occidentis. Ipsi enim haec ordinatio maxime competebat, cui principaliter Christus Dei Filius coelestis regni clavibus traditis suas oves pascere jusserat, et pro cujus fide ne deficeret specialiter oraverat, cuique fratres suos in eadem fide confirmare praeceperat.
 
 
-[0457A] {#pl.149.0457a}
+[457A] {#pl.149.457a}
 Sed et reliquos apostolos, quos reliqui mundi partibus novimus praedicasse, singulis urbibus, illarum partium quibus quisque verbum Dei praedicavit, itidem pastores non dubitamus misisse. Et quomodo, Spiritu sancto docente, cognoverunt saeculi principes ad fidem venturos, et succedentibus temporibus stimulante avaritia quosdam eorum Dei Ecclesiam suae ditioni velle subjicere, suaque auctoritate et libitu Pastores eidem subrogare, inter reliquos canones, quos pro religionis cautela, et ecclesiastica disciplina statuerunt, eorum pravis conatibus hac constitutione obviaverunt, quae ita se habet: « Si quis episcopus saecularibus potestatibus usus, Ecclesiam per ipsos obtineat, deponatur et segregetur, omnesque qui illi communicant ( Constitut. apostol. ). »
 
 
-[0457B] {#pl.149.0457b}
+[457B] {#pl.149.457b}
 Hanc autem constitutionem, quae eorum scribitur, si quis authenticam non esse contendet, sanctae septimae universalis synodi CCCL Patrum, nec non et Antiochenae synodi, quibus authentica esse docetur, eversor; ac per hoc haereticus judicabitur: Nam et Calistus et Gregorius et quidam alii Romani pontifices, ut curioso lectori notum est, eorumdem apostolicorum canonum auctoritate suas constitutiones firmaverunt. Stephanus vero quartus et Joannes septimus, ut ait Anastasius in prologo septimae synodi, quinquaginta capitula eorumdem canonum in plenissimum auctoritatis robur recipi censuerunt.
 
 
-[0457C] {#pl.149.0457c}
+[457C] {#pl.149.457c}
 Porro eisdem apostolis decedentibus, Ecclesiae ubique terrarum consuetudinem ab eis traditam inviolabiliter servaverunt, ut decedente cujuslibet Ecclesiae pontifice, clerus et populus ejusdem communi deliberatione de suo vel alterius Ecclesiae clero sibi pastorem praeficerent. Et haec tam sancta tamque Deo grata consuetudo tandiu integra illibitaque permansit, quousque fidelium multitudo Dei ecclesias amplissimis possessionibus ditare coepit. Tunc enim ambitionis Spiritu interveniente, alii suarum, alii etiam aliarum Ecclesiarum coeperunt episcopatus ambire, et nefandi Simonis commercio suis fautoribus, etiam quam non habebant pecuniam promittere. Quod videntes Deo dignissimi Romani pontifices, qui sacerdotii primatum in toto orbe tenebant, scilicet Bonifacius, Coelestinus, Leo, Gelasius, Symmachus, Hormisda, Gregorius, alii, Simoniacam haeresim prius a Petro damnatam, ex tunc et in aeternum damnaverunt, alii priscam consuetudinem decretalibus constitutionibus ita firmaverunt ut statuerunt nullum ex alia Ecclesia alii Ecclesiae praeponi, nisi forte qui suae digne praeficeretur Ecclesiae in eadem, quod ipsi vix posse contingere crediderunt, nullatenus posset inveniri.
 
 
-[0457D] {#pl.149.0457d}
+[457D] {#pl.149.457d}
 Hanc itaque quam praedixi consuetudinem ab apostolis traditam nullatenus violare praesumpserunt Christianissimi imperatores, Constantinus, Constans, Valentinianus, Theodosius, Arcadius, Honorius, Carolus, Ludovicus et his imperio et religione consimiles, qui vel a se vel ab aliis aedificatas Ecclesias amplissimis donis ditaverunt, et in clero et rebus Ecclesiarum nullum sibi dominium vel judicium vindicare voluerunt, imo ne quis sibi vindicaret, quidam eorum, ut in sequentibus docebimus, legibus vetuerunt.
 
 
-[0458A] {#pl.149.0458a}
+[458A] {#pl.149.458a}
 At contra Zenon et Anastasius imperatores Eutychianistae, hi leguntur prius sanctam Dei Ecclesiam sibi subdidisse, ita ut catholicos episcopos in exsilio relegarent, et apostolica traditione postposita sibi consentaneos in eorum sedibus videlicet subrogarent. Nam ante horum tempora leguntur quidam haeretici imperatores catholicos episcopos multis modis vexasse; electioni vero et promotioni cujuslibet pontificis nusquam leguntur se immiscuisse, siquidem sub eisdem Eutychianistis et Constantinopoli et in reliquis urbibus, legitur innumerabilis fidelium multitudo cleri scilicet et populi, exstitisse, quod pseudoepiscopos eorumdem nullatenus voluerunt suscipere, ut ex hoc aperte clareat, eumdem clerum et populum idcirco eosdem pseudoepiscopos respuisse, quia constabat eosdem absque sui electione in Dei contemptum, et erroris augmentum a praefatis principibus promotos fuisse.
 
 
-[0458B] {#pl.149.0458b}
+[458B] {#pl.149.458b}
 Et ut exemplo quod dicimus astruamus: Anastasius S. Ecclesiae Romanae bibliothecarius, in Chronica quam de Graeco in Latinum sermonem transtulit, quamque ex vetustissimis Chronicis Graecorum compilaverunt quidam Graeci, Dei cultores, Theophanes scilicet et Georgius, quos idem in ejusdem libri praefatione miris laudibus attollit, in eadem, inquam, Chronica de imperio Anastasii sic inter caetera scribit: « Vicesimo imperii Anastasii anno, Joanne Alexandrino antistite haeretico mortuo, Dioscorus Junior praelatus est episcopus Alexandriae. Cum autem venisset Constantinopolim pro Alexandrinis apud imperatorem intercessurus, propter occisionem filii Calliopii Augustalis, ab orthodoxis publice conviciis appetebatur cum procederet, aestimantibus eum contra recta dogmata advenisse, ergo cum ob homicidium intercessisset cum festinatione discessit. Causa vero caedis ista fuit: Cum idem Dioscorus manus impositionem accepisset, recesserunt multitudines rusticorum dicentes: Quia, nisi secundum quod sanctorum apostolorum canones continent fiat episcopus, non recipietur. Principes vero inthronizaverunt eum. Dioscorus vero venit ad Sanctum Marcum, et venientes clerici induerunt eum secundo, et iterum consecraverunt. Et ita veniens ad Sanctum Joannem perfecit collectam. Cum autem esset illic Theodosius filius Calliopii Augustalis, et Acacius magister militum, turbae turbatae, coeperunt injuriis afficere filium Augustalis, eo quod laudaret imperatorem Anastasium. Cum vero jurgium motum fuisset, insilientes quidam a sede posuerunt filium Augustalis, et interemerunt eum: at vero Acacius magister militum, quotquot capere potuit, interfecit. Quod audiens imperator, iratus est adversus eos, Porro Dioscorus interveniens mitigavit eum. »
 
 
-[0459A] {#pl.149.0459a}
+[459A] {#pl.149.459a}
 Ecce qui primum apostolicam traditionem de pontificali promotione ausi sunt violare, ecce quibus primum auctoribus saeculi principes suos pontifices nituntur Dei Ecclesiae promovere: Et ut coepta persequamur, secuti sunt horum exempla haereticorum quidam Graecorum imperatores, regni sui urbibus, suos episcopos imponentes. Romanae vero urbi Deo praestante meritis apostolorum qui in ea vivunt et praesident, in hoc pepercerunt, decretum tamen electionis futuri pontificis a clero et senatu subscriptum prius, quam idem consecraretur, sibi mitti statuerunt. Quod cum legatur eisdem imperatoribus, saepe directum fuisse, nusquam tamen legitur eosdem Romanorum electionem mutasse. Hoc autem quia Deo contrarium erat, ut Ecclesia pontifice careret, usque dum qui decretum ferebat iret et rediret, penitus respuerunt sequentes imp. pietate religioneque praestantes. Sic enim legitur in Romano Pontificali: « Benedictus enim natione Romanus suscepit jussiones clementissimi principis Constantini ad venerabilem clerum, et populum Romanae civitatis, per quas concessit, ut qui electus fuerit pontifex e vestigio consecretur absque tarditate. »
 
 
-[0459B] {#pl.149.0459b}
+[459B] {#pl.149.459b}
 Itaque qui advertit alios Graecorum imperatores ante consecrationem decretum sibi mitti voluisse, attendat eosdem Romanam electionem nunquam reprobasse; attendat etiam posteros eorumdem, quia hoc contrarium Deo erat, penitus respuisse. Itaque percurramus sanctorum Patrum decreta quae de pontificum promotione statuerunt, ut sciamus quid juris imperatoribus suorum vel quorumlibet temporum in eisdem servaverunt.
 
 
-[0459C] {#pl.149.0459c}
+[459C] {#pl.149.459c}
 Leo doctor eximius et primus Ecclesiae Romanae pontifex, Anastasio Thessalonicensium episcopo, qui vices Romani pontificis super quadraginta episcopos Illyrici et Graeciae habebat, sic inter caetera scribit: « De persona consecrandi episcopi, et de cleri plebisque consensu metropolitanus fraternitati tuae referat: » Et paulo post: « Metropolitano vero defuncto, cum in loco ejus alius fuit subrogandus, comprovinciales episcopi ad civitatem metropolim conveniant, ut omnium clericorum atque omnium civium voluntate discussa, ex presbyteris ejusdem Ecclesiae vel ex diaconibus optimus deligatur. Cum ergo de summi sacerdotis electione tractabitur, ille omnibus praeponatur quem cleri plebisque consensus concorditer postulaverit, ita ut si in aliam forte personam partium se vota diviserint, metropolitani judicio is altari praeponatur qui majoribus et studiis juvatur et meritis, tantum ut nullus invitis et non petentibus ordinetur, ne civitas episcopum non optatum aut contemnat aut oderit, cui non licuerit habere quem voluit: » Item idem: « Nulla ratio sinit ut inter episcopos habeantur qui nec a clericis sunt electi, nec a plebe expetiti, nec a provincialibus cum metropolitani judicio consecrati. »
 
 
-[0459D] {#pl.149.0459d}
+[459D] {#pl.149.459d}
 Coelestinus: « Nec emeritis in suis Ecclesiis peregrini et extranei, et qui ante ignorati sunt, ad exclusionem eorum qui bene suorum merentur civium testimonium praeponantur. » Item ibidem: « Nullis invitis detur episcopus; cleri plebis et ordinis consensus et desiderium requiratur. Tunc alter de Ecclesia eligatur altera, si de civitatis ipsius clericis, cui est episcopus ordinandus, nullus, quod evenire non credimus, potuerit inveniri. Primum enim illi reprobandi sunt, qui ibi sunt, ut aliqui de alienis Ecclesiis merito praeferantur. Habeat unusquisque fructum militiae suae in ecclesia in qua suam per omnia officia transegit aetatem, in aliena stipendia minime alter obrepat. Sit facultas Cleris renitendi, si se viderint praegravari, et quos sibi ingeri ex transverso cognoverint non timeant refutare. Quod si non debitum praemium, vel liberum de eo, qui eos est recturus, debent habere judicium. »
 
 
-[0460B] {#pl.149.0460b}
+[460B] {#pl.149.460b}
 Gregorius Gaudioso episcopo inter caetera: « Et ideo fraternitas tua ad praedictam Ecclesiam ire properabit, et clerum plebemque admonere festinet, ut remoto dissidio uno eodemque consensu talem praeficiendum sibi expetant sacerdotem qui a venerandis canonibus nullatenus respuatur. Qui dum fuerit postulatus, cum solemnitate electus, omnium subscriptionibus roboratus et dilectionis tuae testimonio litterarum ad nos sacrandus occurrat. Commonemus etiam ut nullum eligi permittatis de altera Ecclesia, nisi forte inter clericos ipsius civitatis nullus ad episcopatum dignus, quod evenire non credimus, poterit inveniri, provisurus ante omnia ne ad cujuslibet conversationis meritum lascivae personae aspirare praesumant, et tu periculum ordinis tui, quod absit, incurras. »
 
 
-[0460C] {#pl.149.0460c}
+[460C] {#pl.149.460c}
 Ex concilio Nicaeno Patrum CCCXVIII, cap. 6: « Per omnia autem manifestum est quia, si quis praeter voluntatem et conscientiam metropolitani episcopi fuerit ordinatus, hunc concilium magnum et sanctum censuit non debere esse episcopum. Sane, si communi omnium consensu rationabiliter probato secundum ecclesiasticam regulam, duo vel tres animositate ducti per contentionem contradicunt, obtineat plurimorum sacerdotum sententia. »
 Ex VII synodo universali habita a V patriarchis, cum CCCL Patribus, sub Adriano primo pontifice, cap. 3: « Omnis electio episcopi vel presbyteri aut diaconi a principibus facta, irrita maneat, secundum regulam quae dicit: Si quis episcopus saecularibus potestatibus usus Ecclesiam per ipsos obtineat, deponatur et segregetur, omnesque qui illi communicant. »
 
 
-[0460D] {#pl.149.0460d}
+[460D] {#pl.149.460d}
 Ex VIII synodo, item universali, habita a V patriarchis cum Patribus CCXL, sub Nicolao primo pontifice: « Promotiones et consecrationes episcoporum, concordans prioribus conciliis, electione ac decreto episcoporum fieri, haec sancta et universalis synodus definivit, et statuit atque jure promulgavit neminem laicorum principum vel potentum semet inserere electioni vel promotioni patriarchae, vel metropolitae, aut cujuslibet episcopi, ne videlicet inordinata hinc, et incongrua fiat confusio vel contentio, praesertim cum nullam in talibus potestatem quemquam potestativorum laicorum habere conveniat, sed potius silere et attendere sibi, quousque regulariter a collegio Ecclesiae suscipiat finem electio futuri pontificis. Si quis vero laicorum ad concertandum et cooperandum invitatur ab Ecclesia, licet hujusmodi cum reverentia, si forte voluerit se obtemperare asciscentibus, taliter enim dignum pastorem sibi regulariter ad suam salutem Ecclesia promovet. Quisquis autem saecularium principum aut potentum, aut alterius dignitatis laicus, adversus communem ac consonantem atque canonicam electionem ecclesiastici ordinis agere tentaverit, anathema sit, donec obediat et consentiat, quod Ecclesia de electione atque ordinatione proprii praesulis se velle monstraverit. »
 
 
-[0461B] {#pl.149.0461b}
+[461B] {#pl.149.461b}
 Item ex concilio Antiocheno CXXII: « Si quis presbyter vel diaconus per saecularem dignitatem Ecclesiam Domini obtinuerit, dejiciatur, et ipse et ordinator a communione modis omnibus abscindantur, et sub anathemate sint, sicut Simon Magus a Petro. »
 Ex synodo Symmachi pontificis cum ducentis et octodecim episcopis: « Non placuit laicos ad statuendum aliquid in Ecclesia habere aliquam potestatem, cui subsequendi manet necessitas, non auctoritas imperandi. » In eadem: « Defuncto pontifice, si in unum totius inclinaverit ecclesiastici ordinis electio, consecretur episcopus. Si vero, ut fieri solet, studia coeperint esse diversa, convincat sententia plurimorum. »
 
 
-[0461C] {#pl.149.0461c}
+[461C] {#pl.149.461c}
 Ex Romano Pontificali: « Benedictus natione Romanus fecit constitutum in ecclesia beati Petri apostoli, in quo sederunt episcopi septuaginta duo; presbyteri Romani triginta tres, praesente clero, sub anathemate, ut nullus, pontifice Romano vivente, aut episcopo civitatis suae, praesumat loqui aut sibi partes facere, nisi tertio die depositionis ejus, adunato clero et filiis Ecclesiae, et tunc electio fiat. » Ex eodem: « Stephanus natione Siculus, congregatis episcopis totius Tusciae atque Campaniae, considentibus pariter duodecim episcopis Francorum et Romanis presbyteris, in praesentia totius cleri et populi, concilium fecit in ecclesia Constantiniana, in quo damnavit Constantinum neophytum invasorem sedis apostolicae, et allatis sacris canonibus, eisque liquido perscrutatis, prolata est sententia ab eodem concilio sub anathematis interdicto, ut nullus unquam laicorum neque ex alio ordine praesumat nisi per distinctos gradus ascendens diaconus aut presbyter factus fuerit cardinalis, ad sacrum pontificatus honorem promoveri. »
 
 
-[0461D] {#pl.149.0461d}
+[461D] {#pl.149.461d}
 Ex concilio Leonis IV, episcoporum L, cap. 5: « Si quis sacerdotibus, seu primatibus nobilibus, seu caetero clero hujus sanctae Romanae Ecclesiae electionem Romani pontificis contradicere praesumpserit, sicut in concilio beati Stephani legitur statutum, anathema sit - Item quod electio pontificis non pertineat laicis tantum. »
 
 
-[0462A] {#pl.149.0462a}
+[462A] {#pl.149.462a}
 Ex concilio Laodicense, cap. 12: « Non est permittendum turbae electiones eorum facere, qui sunt ad sacerdotium provehendi. »
 Item ex decreto Coelestini pontificis: « Docendus est populus, et non sequendus, nosque, si nesciunt eos quid liceat, quidve non liceat, commonere, non consensum praebere debemus. »
 Decursis itaque tot sanctorum Patrum auctoritatibus, Latinorum scilicet et Graecorum, patet nihil juris imperatoriae potestati in pontificum electione seu promotione ab eisdem attributum esse, imo ne qua laicalis potestas sibi quidquam in his vindicet, a quibusdam eorum sub anathemate, hoc est, separatione a Deo, inhibitum fuisse. Et certe sub praefatis Romanis pontificibus, leguntur exstitisse potentissimi imperatores, non solum Orienti, sed etiam Occidenti imperantes, scilicet Valentinianus et Theodosius Juniores, Martianus, Mauricius et Phocas. Et cum praefatae universales synodi, id est, prima et septima a tot Patribus agerentur Niceae, Christianissimi imperatores Constantinus et item Constantinus et Irene mater ejus adfuisse leguntur; sed et Basilio magno imperatore petente et praesente, legitur octava synodus item universalis Constantinopoli celebrata fuisse. Itaque, cum prima earum censeret non babendum quemquam episcopum sine concilio metropolitani septima vero trium sacrorum ordinum electionem a principibus prohiberet fieri; octava vero sub anathemate interdiceret pontificum electionem laicali potestati. Nunquid qui praesentes aderant imperatores questi sunt hoc ad sui contemptum fieri, ut nihil de pontificum electione eorum quidem referretur potestati? Imo potius leguntur sanctorum Patrum constitutiones amplexati fuisse, easque quidam eorum, post quinque patriarcharum subscriptiones suis quoque subscriptionibus roborasse. Item, cum contingeret praefatos Romanorum pontifices de pontificum electione decernere, contigit suorum temporum imperatores hoc ad sui imperii injuriam fieri questos fuisse? Non equidem.
 
 
-[0462C] {#pl.149.0462c}
+[462C] {#pl.149.462c}
 Sunt autem quidam, eorum contra quos scribimus, qui putant se quidam magni in sui defensione adinvenisse, cum introducunt Gregorium et Ambrosium a saeculi principibus ad pontificatum promotos fuisse. Quod quia frivolum, quiaque falsum sit, evidenti judicio clarebit; collatis eorum electionibus cum cap. 8 synodi, quod supra scripsimus. Nam quamvis multorum annorum interstitio a se distent, tamen ita sibi concordare videntur ut et synodus et eorum electio vel promotio, uno eodemque Dei Spiritu acta fuisse probentur. Sic enim in gestis eorum describitur vel scriptum habetur: « Gregorium, licet totis viribus retinentem, clerus, senatusque et populus Romanus sibi concorditer pontificem sibi delegerunt. At ille cum decretum generalitatis evadere nequivit, consensurum se tandem aliquando simulavit, et imperatori Mauricio, cujus filium ex lavacro sancto susceperat, latenter litteras destinavit, adjurans, ne unquam assensum populis praeberet, ut se hujus honoris gloria sublimarent. Sed praefectus urbis, Germanus nomine, ejus nuntium anticipavit comprehensumque ac diruptis epistolis, consensum quem populus fecerat imperatori direxit. At ille gratias agens Deo pro amicitia diaconi, eo quod locum deferendi ei honoris, ut cupierat, reperisset, ipsum ordinari praecepit. » ( Ex Gestis Gregorii. )
 
 
-[0463A] {#pl.149.0463a}
+[463A] {#pl.149.463a}
 Item in Gestis Ambrosii: « Cum populus magis magisque acclamaret: Peccatum tuum super nos. Cumque ille videret suam intentionem nihil posse proficere, fugam paravit, egressusque noctis medio civitatem cum Ticinum se pergere putaret, mane ad portam civitatis Mediolanensis quae dicitur Romana, invenitur. Cumque inventus custodiretur a populo missa relatione ad imperatorem clementissimum Valentinianum, qui hoc summo gaudio accepit, quod judices ad se directi ad sacerdotium peterentur. »
 
 
-[0463B] {#pl.149.0463b}
+[463B] {#pl.149.463b}
 Ecce ex his et praefato capite patentissime colligitur, juxta priscam consuetudinem praefatos pontifices electos fuisse; sed quia nullatenus promoveri patiebantur, cum in alterius electione praefectus vice Romanorum, Mauricii; in alterius vero populus Valentiniani legitur auxilium expetisse, patet profecto, juxta cap. 8 synodi, Ecclesiam saeculares potestates in sui adjutorium invitasse, easque non imperio sed obedientia tunc usas fuisse. Quod quidem non videtur nobis fieri non licere, si contingat dignum quemlibet consensum in sui promotionem praebere regalem vero potestatem contingat in eadem dioecesi adesse, ut Valentinianus tunc in Mediolanensi legitur adfuisse. Ut autem quaeratur extra dioecesim, cum longo interstitio possit abesse, absurdissimum est, cum sanctissimorum Patrum legibus statutum sit ne intra tres menses viduatam relinquant Ecclesiam a pontifice.
 
 
-[0463C] {#pl.149.0463c}
+[463C] {#pl.149.463c}
 Quod vero in Historia tripartita legitur Valentinianus imp. dixisse Ambrosio: Deus tibi commisit animas, ego corpora; quam pessime cohaereat praecedentibus, qui legit intelligat. Valde enim contrarium videtur, et hoc eum dixisse, et ut a se pontifex eligeretur, quod ibidem praemissum est, nullatenus consensisse. Hoc autem nihil nobis adversatur, cum beatus Gregorius eamdem Historiam mendosam et a Romana Ecclesia repudiatam affirmet.
 
 
-[0463D] {#pl.149.0463d}
+[463D] {#pl.149.463d}
 Sunt item qui objiciunt: Nicolaum Juniorem decreto synodi constituisse, ut obeunte apostolico pontifice successor eligeretur, et electio ejus regi notificaretrur. Facta vero electione, et ut praedictum est, regi notificata, ita demum pontifex consecraretur. Quod si admittendum est, ut ratione factum dicatur, objicimus ad hoc confutandum praefatum regem et optimates ejus se ea constitutione indignos fecisse, primum quia postea praefatum Nicolaum, Coloniensem archiepiscopum pro suis excessibus corripuisse, graviter, tulerunt, eumque hujus gratia, quantum in se erat, a papatu deposuerunt, et nomen ejusdem in canone consecrationis nominari vetuerunt; ideoque decretum ejus de jure irritum esse debebit, quia cum a toto orbe papa haberetur juxta eorumdem sententiam eisdem papa non fuit, quasi non ex Dei sed eorum tantum penderet voluntate, quempiam quemlibet esse vel non esse; Romanus enim pontifex, ut sapientes norunt, non modo deponi, sed etiam nullo Christiano jure a quolibet potest judicari. Deinde quia cum in eodem decreto cautum esset ut Romae pontificis electio a Romano clero et populo agerent, et postea regi notificaretur, ipsi praefatum decretum violantes, elegerunt quod eis non licebat, prius Cadalaum Parmensem, postea Wicbertum Ravennatem, induentes eos apostolicis insignibus, vocantes apostolicos apostatas, Antichristi praecessores. Praeterea autem praefatus Wicbertus aut sui ut suae parti favorem ascriberent, quaedam in eodem decreto addendo, quaedam mutando, ita illud reddiderunt a se dissidens, ut aut pauca aut nulla exemplaria sibi concordantia valeant inveniri. Quale autem decretum est, quod a se ita discrepare videtur, ut quid in eo potissimum credi debeat, ignoretur?
 
 
-[0464B] {#pl.149.0464b}
+[464B] {#pl.149.464b}
 Sed ut tandem invincibili gladio feriamus, praefatus Nicolaus, unus scilicet patriarcha, cum quolibet episcoporum concilio, non potuit abrumpere, imo nec mutare, non obviantia fidei, praefata decreta sanctorum quinque patriarcharum, scilicet Romani, Alexandrini, Antiocheni, Jerosolymitani, Constantinopolitani, et ut ex numero praefatis synodis apposito colligi potest, sanctorum Patrum, numero CCL et eo amplius, tot quidem leguntur praefatas constitutiones suis temporibus statuisse, in quibus non inveniuntur quidquam regiae potestati in pontificum eloctione seu promotione concessisse imo, ut praedictum est, considentibus cum eis Christianissimis imperatoribus et non contradicentibus, leguntur sub perpetuo anathemate vetuisse. Quod si hoc vindicandum est ex Graecorum imperatorum consuetudine, vel ex Ambrosiana vel ex Gregoriana electione, constat, ut praemissum est, eosdem ipsos hoc veluti Deo adversum respuisse, eorumdem vero pontificum electionem et promotionem VIII synodo quamvis praepostere concordasse.
 
 
-[0464D] {#pl.149.0464d}
+[464D] {#pl.149.464d}
 Et quamvis decretum, de quo agimus, a praefatis Ecclesiae legibus penitus enervetur, videamus tamen adhuc quid de eo iterum Ecclesiae et saeculi leges censeant, ut penitus evacuetur. Ex synodo papae Hilarii, cap. 4: « Illud quod quisque commisit episcopus illicite aut et a decessoribus invenit admissum, si proprium vult vitare periculum, damnabit: Nam in se, quidquid in alio non resecabit, inveniet. »
 Gelasius Cresconio Joanni et Messalae episcopis inter caetera: « Decessorum statuta sicut legitima et justa, successorem custodire convenit, ita debet etiam malefacta corrigere. »
 Pelagius Armentario magistro militum, inter caetera: « Postea quam Ecclesiae jura documentorum quoque intercedentium fuerint auctoritate firmata, nullatenus ab his discedendi liberam pontifex vel si velit permittatur habere licentiam. »
 
 
-[0465A] {#pl.149.0465a}
+[465A] {#pl.149.465a}
 Adrianus Engelramino: « Constitutiones contra sancta decreta Romanorum praesulum, nullius sint momenti. »
 Gregorius in Registro: « Imperiali constitutione aperte sancitum esse ut ea quae contra leges fiunt, non solum inutilia, sed etiam pro infectis habenda sint. »
 Ex Romanis legibus: « Id tantum de sacra responsione substantiam mutuetur, quod legum auxilia prosequuntur. » Item: « Generale praeceptum beneficio speciali anteferendum est. » Et item: « Contra jus rescripta non valeant, quocunque modo fuerint impetrata. Quod enim publica jura praescribunt, magis sequi judices debent. » Et infra: « Personalia rescripta quae cum jure concordant, valeant more veterum, et negotii de quo loquitur nostra rescriptio finis latae sententiae terminis censeatur. Speciale autem si quid legibus ac juri importat injuriam, abolitum exstirpetur. » Item: « Illa sacra uniuscujusque supplicantis desiderio concessa praevaleant, et effectui mancipentur, quae cum juris et legum ratione concordant: ea vero quae surreptione vel falsis precibus forsitan impetrantur, nullum supplicantibus ferant remedium. »
 
 
-[0465B] {#pl.149.0465b}
+[465B] {#pl.149.465b}
 His itaque decursis patet praefatum decretum nullius momenti esse, nec unquam aliquid jurium habuisse. Et haec dicens non praejudico beatae memoriae papae Nicolao, nec quidquam ejus honori derogo, Patrum sententias Dei Spiritu conditas sequendo. Homo quippe fuit, eique ut contra fas ageret subripi potuit. Nec mirum hoc eidem contigisse, cum quidam ipsius decessor inveniatur quiddam decrevisse, et meliori usus consilio postea immutasse. Siquidem Bonifacius secundus legitur ex decreto constituisse Vigilium diaconum sibi in pontificatu succedere. Quod quia Romano clero visum est canonibus adversari, praesente clero ab eodem suppositum est igni, ante confessionem beati Petri apostoli. Et certe praefatus Nicolaus divino metu concussus hoc idem fecisset, si tot Patrum sententias tunc in unum collectas, vidisset, easque suo decreto tam concorditer adversari perpendisset.
 
 
-[0465D] {#pl.149.0465d}
+[465D] {#pl.149.465d}
 Beatus quoque Augustinus librum Retractationum composuit, in correctionem eorum quae prius incaute descripsit, et ut idem quisque sapiens faciat, his verbis commonefacit: ait enim in prooemio ejusdem libri: « Neque enim quisquam nisi impudens, ideoque mea errata reprehendendo me reprehendere audebit. Sed et si dicit, non debuisse ea a me dici, quae postea mihi etiam displicerent, verum dicit. et mecum facit: eorum quippe reprehensor est, quorum et ego sum: sed sicut volet quisque accipiat hoc quod facio, me tamen apostolicam sententiam etiam in hac re oportet intueri. Quae dicit: Si nos ipsos judicaremus, a Domino non judicaremur (I Cor. II) . »
 
 
-[0466A] {#pl.149.0466a}
+[466A] {#pl.149.466a}
 Excommunicatio autem quae in praefato decreto terribiliter profertur a Wicberto, aut a suis fautoribus. indita creditur, quoniam in antiquioribus ejusdem decreti exemplaribus, longe aliter habetur. Et haec quidem veniet super eos qui eam ibidem in sui favorem indiderunt, et super eos qui eam timendam esse dicere praesumunt: super illos quidem, ut incidant in foveam quam foderunt, et ut apprehendat eos captio quam occultaverunt: super hos autem, quoniam ille trepidaverunt timore ubi non esset timor, quoniam Dominus in generatione justa est. Nam si in generatione justa est, in praefatis Patribus fuit, et per eos locutus est, ideoque illorum maledictio sicut Dei pavenda est. De maledictione vero illorum qui eorumdem Patrum decretis non obediunt, dicit idem Dominus per prophetam: « Benedicam maledictionibus vestris (Malach. II) ; » et item: « Maledicent illi et tu benedices (Psal. CVIII) . » Et Salomon: « Sicut avis in contrarium volans, et passer quilibet vadens: sic maledictum frustra prolatum super eum veniet qui misit illud (Proverb. XXVI) . » Hoc contra decretum cujus se Wicbertus auctoritate defendit, ut doceat se esse quod non est, nec unquam esse poterit.
 
 
-[0466B] {#pl.149.0466b}
+[466B] {#pl.149.466b}
 De numero vero annorum quibus haec damnabilis consuetudo permansisse dicitur, ut saeculi potestas pro suo libitu pontifices promoveat, jure causari non potest. Nam de diversis consuetudinibus, illa potissimum sequenda est, quae cum originem sumeret, catholicos Patres suorum priorum Patrum vestigia sectantes auctores habuit, sicut Patres septimae et octavae synodi secuti sunt statuta sanctorum Patrum Romanorum pontificum, et illi consuetudinem ab apostolorum temporibus, per omnes Ecclesias observatam. Ea vero perversitas, quae a saeculi principibus superinducta est, non praejudicat eidem sanctae consuetudini quantalibet temporum obtinuerit curricula. Alioqui Dominus Deus noster culpandus est, qui filios Israel longissima consuetudine sub servitute detentos, tum sub Pharaone, tum sub Cyro vel Dario liberavit, et humanum genus sub diaboli servitute longa consuetudine detentum, post quinque millia annorum curricula propria morte redemit. Praeterea cum Veteris et Novi Testamenti legibus adulterium inhibitum sit, si qui reges adulterium commiserint, nunquid eorum auctoritate posteri reges adulterari sibi licitum putabunt? Absit.
 
 
-[0466D] {#pl.149.0466d}
+[466D] {#pl.149.466d}
 Et quidem certum est regum contra leges commissa nullatenus sequenda esse, leges vero ab eisdem calcatas in suo statu manere debere. Hinc est quod sancti Dei martyres et Romani pontifices in suis statutis inseruerunt dicentes: « Non licet imperatori vel cuiquam pietatem custodienti aliquid contra divinitatis mandata praesumere. Injustum enim judicium et definitio, regis metu vel jussu a judicibus ordinata, non valeant: nec quidquid contra evangelicae vel propheticae aut apostolicae doctrinae constitutionem sive sanctorum Patrum actum fuerit, stabit, et quod ab infidelibus et haereticis sanctum erit, omnino cassabitur. »
 
 
-[0467A] {#pl.149.0467a}
+[467A] {#pl.149.467a}
 Item Adrianus ad Engelrammum episcopum cap. 48: « Item generali decreto constituimus ut exsecrandum anathema fiat, et veluti praevaricator catholicae fidei semper apud Deum reus existat, quicunque Regum vel potentum deinceps canonum censuram in quocunque crediderit vel permiserit violandam. » Item idem ad eumdem: « Constitutiones contra sancta decreta Romanorum praesulum, nullius sint momenti. »
 Si autem omnis plantatio, quam Pater coelestis non plantavit, eradicabitur, et si, ut praedictum est, quod ab infidelibus et haereticis actum fuerit, omnino cassabitur, nunquid haec impietas Eutychianistarum imperatorum cassari, et eradicari non debet? Certe quisquis ecclesiasticus pro suo officio vehementer non accenditur, ut tanta pravitas a Dei domo radicitus evellatur, zelo ejusdem domus Dei non comeditur, et apud Deum canis mutus latrare non valens reputatur. Quis enim non advertat hanc pestem seminarium esse Simoniacae haereseos, et totius Christianae religionis lamentabilem destructionem? Nempe cum dignitas episcopalis a principe adipisci posse speratur, contemptis suis episcopis ac clericis Dei Ecclesia deseritur, et ab aliis quidem ingens pecunia aulicorum marsupiis infunditur, ut eorumdem suffragia ad tam nefariam promotionem mereantur, ab aliis infinitae pecuniae dispendio plus decennio in saeculari curia deservitur, aestus, pluviae, frigora, et caetera incommoda patientissime tolerantur; ab aliis autem vel sui pastoris, vel cujus honorem ambiunt mors incessanter optatur, ab alio alii vehementer invidetur, dum quod sibi sperat ab eo subripi posse putatur; imo proh dolor! in tantam Dei injuriam interdum prosilitur, ut et servis et fornicariis dignitas ista praestetur. Tales quippe cum adepti fuerint, quod taliter expetierunt, peccantes saeculi potestates, nullatenus praesumunt redarguere, quoniam ab illis se promotos fuisse meminerunt, imo ne redarguere praesumerent, promoti fuerunt. Et hi lac quidem et lanam accipiunt, sed perditissime viventes omnium salutem negligunt. Sic quippe impletur quod scriptum est: « Ruina populi sacerdotes mali (Isa. XXIV) . » Et item: « Et erit sicut populus, ita et sacerdos (Ose. IV) . » Sacerdotes quippe a populo non videntur distare, cum quisque certatim se popularibus actionibus studet implicare. Nam cum nemo Deo militans implicet se saecularibus negotiis, quidam eorum non canonum, sed canum et accipitrum studia, et reliquos mundi luxus exercent: quidam autem, quasi Deus laudet in sacerdote quod reprehendit in divite, amiciuntur peregrinorum pellibus, et, relictis suis cathedralibus ecclesiis, assistunt imperatoribus, cum canones Spiritu Dei conditi prohibeant pontifices palatia regis adire, sed si qua suggerenda sunt per suos diacones potius intimare. Cumque iidem sacri canones prohibeant sub interminatione, quemque pontificem a sua cathedrali ecclesia tribus Dominicis diebus abesse, alios quidem eorum vix ter aut quater in anno, et hos vix anno integro contingit easdem revisere. Et ut soli non peccent, sed fiant ut scriptum est: « laqueus juvenum (Isa. LXII) , » dant exemplum clericis suas itidem ecclesias deserere, et sub spe episcopandi regum curiae militare.
 
 
-[0468A] {#pl.149.0468a}
+[468A] {#pl.149.468a}
 Sed objicitur, clericos ut divina officia principibus exhibeant, eorumdem inhabitare curiam oportere, quasi non sit justius apud Deum, et apud homines convenientius, quemque episcopum in cujus dioecesi contingit principem adesse, eidem idoneos et religiosos clericos ad divina mysteria celebranda dirigere, et pro temporis diuturnitate, qua idem ibidem moratur, alios aliis jubere succedere.
 
 
-[0468B] {#pl.149.0468b}
+[468B] {#pl.149.468b}
 His tantis cladibus quae contingunt ex praefatis promotionibus, Gregorius septimus obviare cupiens, Romana synodo quinquaginta episcoporum, considente presbyterorum et abbatum multitudine, per omnia sanctis praefatis Patribus consonantia decreta statuit, dicens: « Si quis deinceps episcopatum vel abbatiam de manu alicujus laicae personae susceperit, nullatenus inter episcopos habeatur, nec ulla ei ut episcopo aut abbati audientia concedatur, insuper ei gratiam beati Petri et introitum Ecclesiae interdicimus, quousque locum quem sub crimine tam ambitionis quam inobedientiae, quod est scelus idololatriae, coepit, resipiscendo non deserit. Similiter etiam de inferioribus et ecclesiasticis dignitatibus, constituimus. » Item: « Si quis imperatorum, regum, ducum, marchionum, comitum, vel quilibet saecularium potestatum aut personarum investituram episcopatuum, vel alicujus ecclesiasticae dignitatis dare praesumpserit, ejusdem sententiae vinculo se astrictum esse sciat. »
 
 
-[0468C] {#pl.149.0468c}
+[468C] {#pl.149.468c}
 Et quoniam sanctorum auctoritate monstratum est, pontificum electionem saeculari potestati non subjacere, libet adhuc Christianissimorum imperatorum, quas hac de causa sanxerunt constitutiones ad medium deducere, ut pateat nobis, si quid juris in eadem causa voluerunt vindicare. Hoc enim Carolus et Ludovicus gloriosi imperatores in primo libro Capitulorum suorum statuerunt: « Sacrorum canonum non ignari, ut in Dei nomine sancta Ecclesia suo liberius potiatur honore, assensum ordini ecclesiastico praebemus, ut scilicet episcopi per electionem cleri et populi, secundum statuta canonum de propria dioecesi, remota personarum et munerum acceptione, ob vitae meritum et sapientiae donum eligantur, ut verbo et exemplo sibi subjectis prodesse valeant. » Certe constitutio haec tam consonantissima sanctorum Patrum constitutionibus esse perpenditur, ut si vel a Nicaena vel qualibet etiam universalium synodorum promulgaretur, non minus Spiritu Dei per istorum ora, quam per eamdem prolata crederetur. Hoc quippe docet hunc esse honorem, hanc esse libertatem sanctae Ecclesiae clerum scilicet eidem et populum sibimet pontificem eligere debere, hoc in electione canonum statuta servanda esse commemorat, hoc Simoniacam haeresim prohibendo impugnat, hoc vitae meritum et sapientiam pastoris electione quaerenda demonstrat, et, quod mirum est, brevissime videtur tangere quod beatus Gregorius scribit de pontifice scilicet: « Ut quisquis perpendere debeat qualiter ad pontificatum veniat, et rite veniens qualiter doceat, et recte docens qualiter vivat. »
 
 
-[0469A] {#pl.149.0469a}
+[469A] {#pl.149.469a}
 Patet itaque sanctorum Romanorum praesulum auctoritate et Patrum, sanctarum universalium synodorum, septimae atque octavae, pontificum electionem cleri et populi cujusque esse debere: patet quoque Christianissimos imperatores, Constantinum, Constantem, Valentinianum, Theodosium, Arcadium, Honorium, Carolum, Ludovicum, caeterosque fide et religione praestantes, eamdem consuetudinem ab apostolorum temporibus observatam minime violasse. Patet etiam item Christianissimos imperatores Constantinum Magnum, et item Constantinum, et Eirenen, et Basilium, Carolum quoque et Ludovicum, praefatam electionem saeculari potestati legibus abstulisse, quanquam si etiam eorumdem sanctionibus hoc non prohiberetur, patriarchalium sedium auctoritati non minus obaudiretur. Pontificibus enim, non imperatoribus, legitur Deus dixisse: « Quaecunque alligaveritis super terram, erunt ligata et in coelis, etc. (Matth. XVIII) . » Item primo pontifici: « Pasce oves meas (Joan. XXIII) . » Item apostolis omnibus: « Euntes docete omnes gentes (Matth. XXVIII) . » Patriarcharum enim tanta est auctoritas, ut omnimodis haereticus comprobetur, quisquis eorumdem synodicis constitutionibus, obviare nititur. Quaecunque enim communiter statuerint sequenda, ab omni Ecclesia serventur, quaecunque docuerint respuenda, respuantur, nec unquam a quolibet, nisi forte ab eisdem eorumdem commune judicium retractabitur. Firmamentum enim Christianae fidei in eorum sedibus, per beatum Petrum sessorem earumdem, ita Deus locavit, ut si unus ex tribus principalibus patriarchis ceciderit, duo stent; quod si duo ceciderint, cum pro fide Petri ne deficiat a Christo oratum sit, unius scilicet Romani patriarchae fides in qua fratres suos confirmet, nunquam deficiat. Quod utique Christus Deus noster jam ostendere dignatus est, in universalibus synodis, jam ab ipsius ascensione octies universaliter celebratis. Nam uno vel duobus a fide corruentibus, Romanus in ejusdem fidei fundamento licet pulsatus, licet concussus, tamen stetit immobilis. « Coelum enim et terra transibunt, verba autem ejus non transibunt, » qui dixit: « Tu es Petrus et super hanc petram aedificabo Ecclesiam meam, et portae inferi non praevalebunt adversus eam, etc. (Matth. XVI) . »
 
 
-[0469D] {#pl.149.0469d}
+[469D] {#pl.149.469d}
 Caveant itaque saeculi potestates sequi quod Eutychianistae imperatores adinvenerunt, ne, quod absit! cum eis pariter puniantur, quorum tam pravas actiones imitari maluerunt. Permittant sanctae Dei Ecclesiae uti suo jure, et honore, scilicet secundum sanctorum Patrum sanctiones pontifices sibi deligere et promovere.
 
 
-[0470A] {#pl.149.0470a}
+[470A] {#pl.149.470a}
 Et quoniam supra diximus hanc pestem Simoniacae haereseos seminarium esse, operae pretium est adversus ejusdem haeresis sacerdotes insurgere, et de eorum sacerdotio et sacrificio Patrum sententias in medium adducere.
 In epistola, septimae synodi universalis, Adriano papae directa, sic inter caetera legitur: « Eos qui per pecuniam manus imposuerunt vel imponunt. Petrus divinus apostolus, cujus cathedram sortita est sanctitas vestra, tanquam Simonem Magum deponit. Tolerabilior enim est Macedonii et eorum qui circa ipsum sunt sancti Spiritus impugnatorum impia haeresis. Illi enim creaturam, et servum Dei Patris et Filii Spiritum sanctum delirando fatentur. Isti suum spiritum sanctum efficiunt servum: Omnis enim dominus qui habet, si vult vendit, sive servum, sive aliquid eorum quae possidet: similiter et qui emit, dominus volens esse ejus quod emerit, per pretium pecuniae illud acquirit. Ita et qui hanc iniquam actionem operantur, detrahunt Spiritui sancto, aequaliter peccantes his qui blasphemaverunt dicentes: in Beelzebub ejicere Christum daemonia (Luc. II) , atque, ut verius dicamus, Judae comparantur proditori, qui Judaeis Dei occisoribus Christum vendidit. Cumque sanctus Spiritus consubstantialis sit Christo, ejus ipsi proditores erunt. Et procul dubio non est in eis gratia Spiritus sancti, id est sacerdotii sanctitas. Nam qui non acceperunt, non habent: Ait enim Petrus Simoni: Non est tibi pars neque sors in sermone isto, quoniam existimasti donum Dei pecunia possideri (Act. VIII) . » Nam et vigesimus et octavus canon apostolorum, et actus eorumdem, tertius et quartus liber Regum, alienum omnino a sacerdotio pronuntiant eum, qui aliquam dederit vel acceperit pecuniam in aliquo tempore, sive ante manus impositionem, sive in manus impositione, sive post manus impositionem: Accipere enim est quandocunque accipere. » Item ex ultima epistola ejusdem synodi: « Omnis ergo episcopus vel presbyter, aut diaconus convictus, quod per pecunias manus impositionem dederit vel acceperit, et a sacerdotio et gradu decidat. Fortassis autem dicunt aliqui, quia poenitentiam agimus pro peccato, et Dominus ignoscet illud. Ita est, quia omnes agentes poenitentiam Deus suscipit, et indulget per poenitentiam peccata quae jam patrata sunt; » et infra: « Sed quia secundum Apostolum, irreprehensibilis debet sacerdos esse, qui per pecunias quemquam consecrat. vel consecratus est, alienus est a sacerdotio, sicut omnis Ecclesiae scimus alumni ex Canonicis disciplinis eruditi. »
 
 
-[0470D] {#pl.149.0470d}
+[470D] {#pl.149.470d}
 Item ex epistola Paschalis papae Mediolanensibus missa: « Si quis objecerit, non consecrationes sed res ipsas quae consecratione proveniunt, vendi, videtur quidem aliquid dicere, nihil autem penitus sapere. Nam cum corporalis Ecclesiae, episcopus vel abbas sine rebus corporalibus exterioribus in nullo proficiat, sicut nec anima sine corpore temporaliter vivit, quisquis eorum alterum vendit sine quo alterum habere non provenit, neutrum non venditum derelinquit. Quam tamen objectionem sacer Chalcedonensis canon penitus exterminat, cum procuratorem vel defensorem Ecclesiae, vel quemquam Ecclesiae subjectum, adeo per pecunias ordinari prohibeat, ut interventores quoque tanti sceleris anathematis mucrone succidat. »
 
 
-[0471A] {#pl.149.0471a}
+[471A] {#pl.149.471a}
 Quid plura? Si anathematizati et excommunicati, ut et vere haeretici, Simoniaci et neophyti ab Ecclesia sunt separati, quis non videat quod hujusmodi sacerdotum missae et orationes Deum ad iracundiam super populum provocent, quem talibus placari credebamus? Scriptum est enim: « Veri sacrificii locus extra catholicam Ecclesiam non est. » Et item: Haereticum hominem post primam et secundam correptionem devita (Tit. III) . Quando ergo tales episcopos vel abbates, vel reliquos clericos non devitamus, si eorum missas audimus, vel cum eis oramus, cum illis excommunicationem subimus. Quos quidem sacerdotes esse saltem credere, omnino errare est, cum Petrus Simoni dicat: « Pecunia tua tecum sit in perditione, quia existimasti donum Dei pecunia possideri (Act. VIII) . » Ubi cum existimasti dicitur, non pro eo quod fecerit, sed quia se posse facere credidit, condemnatur, cum minus sit existimare quam credere. In hoc ergo quod subjungitur, « non est tibi pars neque sors in sermone isto (Ibid.) , » patenter ostenditur quia nihil sacrae ordinationis in hac promotione percipitur.
 
 
-[0471C] {#pl.149.0471c}
+[471C] {#pl.149.471c}
 Item ex Registro beati Gregorii ad Sigium, inter caetera: « Cur non perpenditur, cur non advertitur, quia benedictio illi in maledictionem vertitur, qui ad hoc ut haereticus fiat promovetur? » Item, idem in eodem: « Grave omnino et ultra quam dici potest facinus est, sanctum Spiritum qui omnia redemit, venundari. »
 Item Ambrosius in Pastorali: « Nempe hoc est quod nimis doleo, quia archiepiscopus cum per pecuniam aliquem episcopum ordinaret specialiter, ordinavit leprosum. » Item ibidem: « Quod accepit pecunia fuit, quod dedit lepra fuit: » Item ibidem: « Aurum dans perdidisti, et sanctam gratiam non acquisivisti. »
 
 
-[0471D] {#pl.149.0471d}
+[471D] {#pl.149.471d}
 Hactenus de Simoniacorum sacerdotio, nunc de eorum sacrificio Patrum sententias perscrutemur.
 Cyprianus in epistola ad Cornelium: « Existimat aliquis summa et magna, aut non sciente aut non permittente Deo in Ecclesia Dei fieri, et sacerdotes, id est, Dei dispensatores non erunt de ejus sententia ordinati, hoc est fidem non habere qua vivimus, hoc est Deo honorem non dare. Sed de ejus sententia ordinati, hoc est fidem non habere qua vivimus, hoc est Deo honorem non dare. Sed de ejus sententia non ordinantur sacerdotes, qui extra Ecclesiam fiunt, sicut ipse Dominus in duodecim prophetis ponit et dicit: Sibimetipsis regem constituerunt, et non per me (Osee VIII) . » Et iterum: « Sacrificia eorum tanquam panis luctus; omnes qui manducant ea contaminabuntur (Osee IX) . » Et per Isaiam Spiritus sanctus clamat et dicit: « Vae vobis, filii desertores; haec dicit Dominus: Habuistis consilium et non per me, et fecistis conventionem non per Spiritum meum, adjicere peccata super peccata (Isai. XXX) . »
 
 
-[0472A] {#pl.149.0472a}
+[472A] {#pl.149.472a}
 Hieronymus super duodecim prophetas: « Odit Deus sacrificia haereticorum, et a se projicit, et quotiescunque sub nomine Domini fuerint congregati, detestabitur fetorem eorum, et claudit nares suas: Odisse autem et projicere et non odorari, humana loquitur consuetudine, ut nos affectum Dei nostris sermonibus cognoscamus. Et si holocausta obtulerint, videantur jejunare, dare eleemosynas, pudicitiam polliceri, quae holocausta sunt vera, non ea suscipit Dominus. Non enim sacrificiorum magnitudinem, sed offerentium respicit voluntatem. »
 
 
-[0472B] {#pl.149.0472b}
+[472B] {#pl.149.472b}
 Pelagius Viatori et Pangratio inter caetera: « A schismaticorum sacrificiis potius autem sacrilegiis abstinere debetis. » Item in eadem epistola: « Non est Christi corpus, quod schismaticus conficit: Nec enim divisum esse Christum poterit quisquam sine apostoli reprobatione configere. Unam, ut saepe dictum est, quae Christi corpus est, esse constat Ecclesiam, quae in duo vel plura dividi non potest. Similiter enim cum ab ea quisquam discesserit, esse desistit Ecclesia. Unum in Jerusalem templum est idolis necesse est ut immolet, qui semetipsum diviserit »
 
 
-[0472C] {#pl.149.0472c}
+[472C] {#pl.149.472c}
 Gregorius in Registro: « Nos consecrationem dicere nullo modo possumus, quae ab excommunicatis hominibus est celebrata. »
 Haec itaque tam patentia tamque manifesta sunt ut dilucidari non egeant. Patentissime namque Simoniacorum sacerdotium et sacrificia irrita esse demonstrant, quamvis quidam scripserit, quod sicut in baptismate Simoniacorum, ita et in eorumdem sacrificio virtus Spiritus sancti cooperaretur, scilicet ut non eisdem sit verum et salutare sacrificium, sed his quibus exhibetur. Quod ex praemissis Patrum sententiis apertissime refellitur, et maxime ex eo quod dicitur: Sacrificia eorum tanquam panis luctus, omnes qui ea manducant contaminabuntur (Osee IX) . Non enim exhibitio baptismatis, et sacrificii Dominici corporis, omnino simili sibi collatione conferri valent. Nam necessitate urgente omni baptizato conceditur baptizare, sub fidei interrogatione, et nomine Trinitatis, et trina mersione, quod utique concessum est propter eum qui periculo mortis urgetur, ne si tunc ad sacerdotem cum non adfuerit curratur, subito non valeat inveniri qui baptisma ministret. Solis autem sacerdotibus licitum est Dominicum corpus conficere, quod quidem non baptizato illico morituro necessarium non est. Baptisma enim praecedit Dominici corporis praeceptionem, ideoque necessarium est ut per quemlibet baptizetur antequam Dominicum corpus a morituro expetitur. Magis namque dolendum est quempiam absque baptismo humanis rebus excedere quam baptizatum absque eucharistiae communione, quamvis sine utroque non salvetur, qui quidem utrumque posset sumere. Nam qui dixit: « Nisi quis renatus fuerit ex aqua et Spiritu non intrabit in regnum Dei (Joan. III) ; » idem dixit: « Nisi manducaveritis panem filii hominis et biberitis ejus sanguinem, non habebitis vitam in vobis (Joan. VI) , » ideo autem dixi de potentia sumendi utrumque, quoniam parvulus modo natus modo renatus non valet carnem Dominicam manducare, licet sanguinem ejusdem possit vix ori infusum deglutire. Nam quod dicitur: « Nisi manducaveritis, » de his qui manducare possunt, accipiendum puto. Nemo enim dicit de eo qui manducare non potest, sed de eo qui potest.
 
 
-[0473B] {#pl.149.0473b}
+[473B] {#pl.149.473b}
 His ita decursis dicendum videtur haeresin Arianorum, et Sabellianorum, et Macedonianorum, et Photinianorum, atque omnem generalem haeresim a S. Dei Ecclesiae impugnatione cessasse, et Deo pro eadem pugnante cessaturam, si qua deinceps existimatur oriri posse. Haec vero, id est Simoniacorum haeresis, quae in initio nascentis Ecclesiae adversus eam statim arma corripuit, usque in finem saeculi, prout sibi diabolus vexilliferos et sequaces inveniet, et ad ejusdem probationem eamdem impugnare non cessabit. « Oportet enim haereses esse. » ut ait B. Apostolus, « ut qui probati sunt manifesti fiant (Cor. XI) . » Sed animadvertendum est, quod Christus Deus, qui suam Ecclesiam super fidei petram aedificandam promisit, primo omnium haereticorum apostolorum opposuit, videlicet, ut sicut Ecclesia, id est credentium multitudo novit se fidem Petri semper debere sequi, sic in perpetuum meminerit ejusdem nefariae haeresis virosa et mortifera consortia fugere, in cujus capite constat omnium Christianum principem maledictionis jaculum intorsisse. Haec cum ita sint, quicunque pro suo posse ab hujus pestis impugnatione cessaverit, cum Simone et ejus sequacibus portionem habebit, dicente B. Gregorio: « Quisquis contra Simoniacorum haeresim et Neophytorum pro officii sui loco vehementer non asserit, cum eo se non dubitet habere portionem, qui prius hoc piaculare flagitium commisit. »
 
 
-[0473D] {#pl.149.0473d}
+[473D] {#pl.149.473d}
 Sciendum est autem quod aliud est haereticum esse, aliud schismaticum. Siquidem est, qui catholicae Ecclesiae fidem relinquit, et sui vel alterius erroris viam sequi diligit. Item juxta beatum Isidorum: « Qui sacram Scripturam aliter interpretatur quam flagitat sensus Spiritus sancti per quem scripta est, licet ab Ecclesia non recesserit, haereticus appellari potest. » Schismaticus vero est qui quidem rectam se confiteri fidem simulat, sed sanctorum Patrum traditiones superbe contemnit, et se aliqua malevolentia ab unitate Ecclesiae scindit.
 Item juxta sanctum Augustinum: « Haereticus est, qui non sequitur catholicam veritatem. Schismaticus est qui non amplectitur catholicam pacem. »
 
 
-[0474A] {#pl.149.0474a}
+[474A] {#pl.149.474a}
 Item papa Pelagius in suo Regesto introducit beatum Augustinum ita definientem schisma in epistola ad Valerianum patricium; inter caetera: « Vide utrum schismatici non sint, qui se ab eminentissima et manifestissima auctoritate apostolicarum sedium separaverunt. »
 Item, idem Pelagius in epistola ad Viatorem et Pangratium inducit Augustinum ita dicentem: « Qui adversum auctoritatem illarum Ecclesiarum, quae apostolicas sedes et epistolas accipere meruerunt, temere credit, immanissimum schismatis crimen a se propulsare non poterit. »
 Haec cum ita sint, ex his patet eos esse Ecclesiam qui apostolicarum Ecclesiarum auctoritatem sequuntur; eos vero omnibus modis esse schismaticos, qui contra praescriptas auctoritates apostolicarum sedium, et sanctorum Patrum plus quam CC pontifices in Ecclesia Dei ordinare nituntur.
 
 
-[0474B] {#pl.149.0474b}
+[474B] {#pl.149.474b}
 « Schismaticus vero juxta Antiochenum concilium, si permanserit turbas faciens et seditiones Ecclesiae, per extraneas potestates tanquam seditiosus comprimendus est. » -- « Multa namque, ut ait Augustinus, etiam cum invitis benigna quadam asperitate plectendis agenda sunt, quorum potius utilitati consulendum est quam voluntati. Nam in corripiendo filio quamlibet aspere, nunquam tamen amor paternus amittitur. Fit tamen quod nollet ut doleat, qui etiam invitus videtur dolere sanandus. »
 Item Pelagius Valeriano patricio: « Non persequitur, nisi qui ad malum cogit. Qui vero malum vel factum jam punit, vel prohibet ne fiat, non persequitur iste, sed diligit. Nam si, ut quidam putant, nemo nec reprimendus a malo, nec retrahendus ad bonum est, humanas ac divinas leges necesse est evacuari, quae et malis poenam et bonis praemia justitia suadente constituunt. Malum autem schisma est etiam per extraneas potestates opprimendum. »
 
 
-[0474C] {#pl.149.0474c}
+[474C] {#pl.149.474c}
 Itaque si, ut ex his patet schismatici per extraneas potestates sunt opprimendi, nunquid et Simoniaci ab eisdem non sunt opprimendi? Nunquid minus delinquunt? Imo magis. Nam si Christus Dei Filius et Spiritus ejus et Patris per omnia aequales sunt, Judaeus et Simoniacus, qui utrumque vendunt, pares non erunt? Item cum ex praemissis auctoritatibus constet, Simoniacum Paracletum emere, Judaeum vero liqueat Christum emisse, nunquid constabit eosdem malitia et merito pares habendos esse? Et quidem ita videtur.
 
 
-[0474D] {#pl.149.0474d}
+[474D] {#pl.149.474d}
 Patet itaque Simoniacos, veluti primos et praecipuos haereticos, ab omnibus fidelibus respuendos, et si commoniti non resipuerint, etiam ab exteris potestatibus opprimendos. « Verendum quippe est, ut ait Gregorius, quemque pro suo officio et loco contra eosdem vehementer non inardescere, eorumque detestando errori totis nisibus, non obviare. » « Error namque, ut ait Innocentius papa, cui non resistitur, approbatur, et veritas cum minime defensatur opprimitur. » Item idem: « Negligere quippe cum possis deturbare perversos, nihil est aliud quam fovere. »
 
 
-[0475A] {#pl.149.0475a}
+[475A] {#pl.149.475a}
 Augustinus: « Quisquis metu cujuslibet potestatis veritatem occultat, iram Dei super se provocat, quia magis timet hominem quam Deum. »
 Ambrosius: « Consentire est, non solum scienter mala fieri permittere, sed etiam malefacta non persequi. »
 Gregorius: « Qui non corrigit resecanda, committit. » Item in Moralibus: « Plerumque quieti atque inconcussi relinquimur, si obviare pravis pro justitia non curamus. Sed si ad aeternae vitae desiderium animus exarsit, si verum lumen jam intrinsecus respicit, si in se flamma sancti fervoris accendit, in quantum locus admittit, in quantum causa exigit, debemus pro defensione justitiae nosmetipsos objicere, et perversis ad injusta prorumpentibus etiam cum ab eis non quaerimur obviare. Nam cum justitiam quam nos amamus in aliis feriunt, nos nihilominus sua percussione confodiunt, etiamsi venerari videantur. »
 
 
-[0475B] {#pl.149.0475b}
+[475B] {#pl.149.475b}
 Et quoniam a quibusdam eorum ignorantia, a quibusdam vero negligentia, ab aliquibus autem superbiae contumacia delinquitur, optimum est ut primum levius mitiusque cum eisdem et cum schismaticis agatur, et ut pro eis oretur, « ne forte, » sicut ait Apostolus, « det illis Deus reprobum sensum, ut si resipiscant a laqueis diaboli, a quibus alligati tenentur (Rom. I; II Tim. II) . » Quod si rationi non acquieverint, Simoniaci pariter et schimatici, ut incurabilia membra ab Ecclesiae corpore abscindantur, et ut dictum est, ab exteris potestatibus opprimantur.
 
 
-[0476A] {#pl.149.0476a}
+[476A] {#pl.149.476a}
 Sciendum est Augustinum de omnibus haereticis et schismaticis ad quemdam Petrum sic scripsisse: « Firmissime tene et nullatenus dubites, omnes haereticum et schismaticum quantumvis multas eleemosinas faciat, vel etiam pro Christo sanguinem fundat, cum diabolo et angelis ejus aeterno igni mancipandum, nisi ante finem vitae hujus catholicae incorporetur et reintegretur Ecclesiae.
 
 
-[0476B] {#pl.149.0476b}
+[476B] {#pl.149.476b}
 Hactenus contra eos qui dicunt Dei Ecclesiam et pontificum ejus ordinationem regiae potestati subjacere, contraque Simoniacorum sacerdotium et sacrificium satis dictum. Nunc restat de facultatibus Ecclesiae dicere, quas iidem contendunt sub regia ditione manere.

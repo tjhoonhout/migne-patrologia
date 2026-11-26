@@ -1,0 +1,25 @@
+---
+id: pg.111.2150.la
+work: pg.111.2150
+title: "Title Page"
+creator: "PG 111 (anthology)"
+language: la
+original-language: no
+translation-of: pg.111.2150.grc
+authority-type: father
+edition: "PG 111"
+columns: "6"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2150.xml)"
+status: current
+anchors: "migne-column — {#pg.111.colN}"
+---
+
+# Title Page
+
+**Author**: PG 111 (anthology)  
+**Series**: PG 111  
+**Columns**: 6  
+[6] {#pg.111.6}
+
+### TRADITIO CATHOLICA. SÆCULUM X, ANNI 925-956. NICOLAI, CONSTANTINOPOLITANI ARCHIEPISCOPI, EPISTOLÆ. ACCEDUNT EUTYCHII ALEXANDRINI, BASILII NEOPATRENSIS, BASILII CÆSARIENSIS COGNOMENTO MINIMI, MOSIS BAR-CEPHÆ, THEODORI DAPHNOPATÆ, NICEPHORI PRESBYTERI CP., QUÆ SUPERSUNT; ACCURANTE ET DENUO RECOGNOSCENTE J.-P. MIGNE, Bibliothecæ Cleri universæ, SIVE CURSUUM COMPLETORUM IN SINGULOS SCIENTIÆ ECCLESIASTICÆ RAMOS EDITORE. TOMUS UNICUS. VENIT 10 FRANCIS GALLICIS. EXCUDEBATUR ET VENIT APUD J.-P. MIGNE EDITOREM, IN VIA DICTA D'AMBOISE, OLIM PROPE PORTAM LUTETIÆ PARISIORUM VULGO D'ENFER NOMINATAM, SEU PETIT-MONTROUGE, NUNC VERO INTRA MŒNIA PARISINA. 1863.

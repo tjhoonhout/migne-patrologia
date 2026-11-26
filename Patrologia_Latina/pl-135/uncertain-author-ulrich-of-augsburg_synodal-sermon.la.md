@@ -1,17 +1,17 @@
 ---
-id: pl.135.2394
-sigla: pl.135.synodal-sermon
+id: pl.135.2394.la
+work: pl.135.2394
 title: "Synodal sermon"
-work: "Synodal sermon"
 creator: "Uncertain author (Ulrich of Augsburg?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 135"
+authority-type: father
+edition: "PL 135"
 columns: "135–1074B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2394.xml)"
 status: current
-anchors: "sigla.reference — {#pl.135.colN}"
+anchors: "migne-column — {#pl.135.colN}"
 ---
 
 # Synodal sermon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.135.colN}"
 **Author**: Uncertain author (Ulrich of Augsburg?)  
 **Series**: PL 135  
 **Columns**: 135–1074B  
-
 [135] {#pl.135.135}
 Sermo synodalis
 SANCTI UDALRICI AUGUSTANI EPISCOPI SERMO SYNODALIS. Ex codice manuscr. monasterii Neresheimensis, scripto anno Christi 1009, quod ex verbis istis colligitur: « Ab initio mundi usque in adventum Domini secundum Hebraicam veritatem anni sunt 3956, secundum vero interpretes, anni 5699. Colliguntur autem anni omnes a creatione primi hominis usque in septimum annum Henrici imperatoris secundum Hebraicam veritatem 4965, secundum vero interpretes 6708. » (LABB. Concil. IX, 803.)

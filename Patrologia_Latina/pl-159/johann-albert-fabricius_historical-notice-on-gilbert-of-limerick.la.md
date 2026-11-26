@@ -1,17 +1,17 @@
 ---
-id: pl.159.4781
-sigla: pl.159.historical-notice-on-gilbert-of-limerick
+id: pl.159.4781.la
+work: pl.159.4781
 title: "Historical notice on Gilbert of Limerick"
-work: "Historical notice on Gilbert of Limerick"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4781.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Historical notice on Gilbert of Limerick
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Notitia historica
 NOTITIA HISTORICA(FABRIC. Bibliotheca mediae et infimae Latinit., III, 57)

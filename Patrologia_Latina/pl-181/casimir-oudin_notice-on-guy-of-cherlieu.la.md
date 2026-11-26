@@ -1,17 +1,17 @@
 ---
-id: pl.181.7273
-sigla: pl.181.notice-on-guy-of-cherlieu
+id: pl.181.7273.la
+work: pl.181.7273
 title: "Notice on Guy of Cherlieu"
-work: "Notice on Guy of Cherlieu"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7273.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Notice on Guy of Cherlieu
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Notitia
 NOTITIA(OUDIN Script. eccles., II, 1417)

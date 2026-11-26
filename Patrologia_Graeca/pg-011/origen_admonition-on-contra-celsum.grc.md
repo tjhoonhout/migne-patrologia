@@ -1,17 +1,17 @@
 ---
-id: pg.011.197
-sigla: pg.11.admonition-on-contra-celsum
+id: pg.011.197.grc
+work: pg.011.197
 title: "Admonition on Contra Celsum"
-work: "Admonition on Contra Celsum"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 11"
+authority-type: father
+edition: "PG 11"
 columns: "637–641"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/197.xml)"
 status: current
-anchors: "sigla.reference — {#pg.11.colN}"
+anchors: "migne-column — {#pg.11.colN}"
 ---
 
 # Admonition on Contra Celsum
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.11.colN}"
 **Author**: Origen  
 **Series**: PG 11  
 **Columns**: 637–641  
-
 [637] {#pg.11.637}
 ἡμῖν οὐ τὸ δι᾽ ἡμῶν ἀνυσθῆναι καθ᾽ ὑμᾶς, ἀλλὰ τὸ ὅπως ποτὲ ἀνυσθῆναι· καὶ εἴθε γε ἀνυσθείη διὰ θειοτέρων καὶ συνετωτέρων, καὶ ὑπερεχόντων πᾶσαν ἀνθρωπίνην φύσιν λόγων καὶ σοφίας Θεοῦ!
 
@@ -29,7 +28,5 @@ anchors: "sigla.reference — {#pg.11.colN}"
 
 [641] {#pg.11.641}
 
-### ΩΡΙΓΕΝΟΥΣ
-ΠΡΟΟΙΜΙΟΝ
-ΕΙΣ ΤΟΜΟΥΣ ΚΑΤΑ ΚΕΛΣΟΥ (69).
+### ΩΡΙΓΕΝΟΥΣ ΠΡΟΟΙΜΙΟΝ ΕΙΣ ΤΟΜΟΥΣ ΚΑΤΑ ΚΕΛΣΟΥ (69).
 Ὁ μὲν Σωτὴρ καὶ Κύριος ἡμῶν Ἰησοῦς Χριστὸς, ψευδομαρτυρούμενος μὲν, ἐσιώπα· κατηγορούμενος

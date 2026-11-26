@@ -1,17 +1,17 @@
 ---
-id: pl.035.2836
-sigla: pl.35.seventeen-questions-on-matthew
+id: pl.035.2836.la
+work: pl.035.2836
 title: "Seventeen Questions on Matthew"
-work: "Seventeen Questions on Matthew"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 35"
+authority-type: father
+edition: "PL 35"
 columns: "35"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2836.xml)"
 status: current
-anchors: "sigla.reference — {#pl.35.colN}"
+anchors: "migne-column — {#pl.35.colN}"
 ---
 
 # Seventeen Questions on Matthew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.35.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 35  
 **Columns**: 35  
-
 [35] {#pl.35.35}
 Quaestiones XVII in Matthaeum
 QUAESTIONUM SEPTEMDECIM IN EVANGELIUM SECUNDUM MATTH.
@@ -143,5 +142,5 @@ XVII. [Ib. XIII, 55 et 56.]
 5. Item quomodo quis velit velle mori, si sic velle mori pervenerat, qui jam habet sanam fidem et videt quo sibi perveniendum sit, ad hoc jam proficit, ut libenter de hac vita discedat. Non enim hoc est videre quo sibi perveniendum sit, quod est etiam amare illud, et ibi jam esse desiderare: quod in cujus animo effectum fuerit, necesse est ut libenter moriatur. Frustra itaque dicunt quidam, qui jam sanam fidem tenent, ideo se nolle mori ut proficiant, cum ipse profectus eorum in eo profectu sit, ut mori velint. Si ergo verum loqui volunt, non dicant, Ideo mori nolo, ut proficiam; sed, Ideo mori nolo, quia parum profeci. Itaque mori nolle fidelibus non consilium est ut proficiant, sed indicium quod parum profecerint. Proinde quod nolunt, ut perfecti sint; velint, et perfecti sunt.
 
 
-[35] {#pl.35.35}
+[35] {#pl.35.35.2}
 Quaestionum septemdecim in Matth. liber ad eosdem codices collatus est ac praecedens opus Quaest. Evang., exceptis Michaelino et Arnulfensi, in quibus hic liber non reperitur. Comparavimus praeterea eas omnes editiones initio Retractationum, t. 1, memoratas. M. Sic Mss. At editi, a communione catholicae fidei existimant, quomodocumque, etc. Rat. omittit, nam bene viverent: quod in plerisque Mss. reperitur. At Am. Er. et Lov. habent ejus loco, nisi ut bene viverent. Vaticanus codex, ut bene viverent. Mss. plerique, non quia tanto valet. Am. Er. et. Lov., ut non converterentur. Expungenda hinc negatio, quae nec est in Mss., nec in antiqua editione Ratisponensi, nec apud Rabanum, qui hunc locum transtulit in lib. 4 Comment. super Matthaeum. In editione Ratisponensi inseritur hic quaestio in illa verba Matth. cap. 24, v. 36: De die autem illo et hora nemo scit, etc., sed quae nihil differt ab ea quae inter octoginta tres Quaestiones ordine est sexagesima. Hic terminatur opusculum in editis Rat. Am. Er. et in Mss. Vaticano, Sorbonico, Cisterciensi: nec reliqua vidimus, nisi apud Lov. et in Mss. Victorinis duobus ac uno Corbeiensi vetustissimo.

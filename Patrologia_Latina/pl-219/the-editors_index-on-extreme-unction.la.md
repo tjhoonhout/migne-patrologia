@@ -1,17 +1,17 @@
 ---
-id: pl.219.4016
-sigla: pl.219.index-on-extreme-unction
+id: pl.219.4016.la
+work: pl.219.4016
 title: "Index on extreme unction"
-work: "Index on extreme unction"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4016.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on extreme unction
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index de extrema unctione
 CIV. INDEX DE EXTREMA UNCTIONE PAUCA SED OMNIA PRAEBENS QUAE DE ILLIUS SACRAMENTI EXCELLENTIA ET EFFECTIBUS IN PATROLOGIA REPERIUNTUR.

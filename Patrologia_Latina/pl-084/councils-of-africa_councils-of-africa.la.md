@@ -1,17 +1,17 @@
 ---
-id: pl.084.2498
-sigla: pl.84.councils-of-africa
+id: pl.084.2498.la
+work: pl.084.2498
 title: "Councils of Africa"
-work: "Councils of Africa"
 creator: "Councils of Africa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 84"
+authority-type: father
+edition: "PL 84"
 columns: "84"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2498.xml)"
 status: current
-anchors: "sigla.reference — {#pl.84.colN}"
+anchors: "migne-column — {#pl.84.colN}"
 ---
 
 # Councils of Africa
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.84.colN}"
 **Author**: Councils of Africa  
 **Series**: PL 84  
 **Columns**: 84  
-
 [84] {#pl.84.84}
 Concilia Africae
 AFRICAE CONCILIA.
@@ -31,7 +30,7 @@ Cum Gratus episcopus Carthaginis in concilio una cum collegis suis consedisset 2
 ### 115 I. Ut baptismus in Trinitate susceptus non iteretur.
 
 
-[0179C] {#pl.84.0179c}
+[179C] {#pl.84.179c}
 115
 I. Ut baptismus in Trinitate susceptus non iteretur.
 Ergo, si vobis placet, consideremus primum titulum rebaptizationis 6 ; et sanctitatem vestram postulo ut mentis vestrae placita producatis, an descendentem in aquam et interrogatum in Trinitate secundum Evangelii fidem et apostolorum doctrinam et confessum bonam conscientiam in Deum de resurrectione Jesu Christi, liceat iterum interrogari in eadem fide et in aqua iterum tingi? Universi episcopi dixerunt 7 : Absit; illicitam enim esse sancimus rebaptizationem, et satis esse alienam a sincera fide et a catholica disciplina.
@@ -39,28 +38,28 @@ Ergo, si vobis placet, consideremus primum titulum rebaptizationis 6 ; et sancti
 ### II. De martyrum sepulcris et honorificentia.
 
 
-[0180B] {#pl.84.0180b}
+[180B] {#pl.84.180b}
 II. De martyrum sepulcris et honorificentia.
 Gratus episcopus dixit: Magna beatitudo a Deo Patre per Christum Dominum concessa est tempori nostro, ut liceat religiosis mentibus insinuare ecclesiasticam disciplinam, ut auditores percipientes regulam rectam et Deo placeant et praemia meritorum bonorum percipiant, ut in ipsis Deus in omnibus et pro omnibus honoretur. Discussus est titulus necessarius rebaptizationis, in quo [T. 2, in qua] plus schismaticis rabies delitescebat, et adhibita moderatione, legis vigor et auctoritas custodita est: illud sane sapientissimis vestris sensibus insinuare contendo, licet vestra prudentia sit instructa et a Deo docta, et mereatur in pace et unitate consequi desuper munera larga, tamen et ego unus ex vobis et qui parem vobiscum sollicitudinem geram propter ecclesiasticum ordinem illud insinuare curabo: martyrum dignitatem nemo profanus infamet, neque passiva corpora quae sepulturae tantum propter misericordiam ecclesiasticam commendari mandatum est redigant, aut insania praecipitatos aut alia ratione peccati discretos, non ratione vel tempore competenti quo martyria celebrantur, martyrum nomen appellent: aut si quis in injuriam martyrum claritati eorum adjungat insanos, placet eos si laici sunt, ad poenitentiam redigi: si autem sunt clerici post commonitionem 8 et post cognitionem honore privari. Universi dixerunt: 116 Recte statuit sanctitas vestra; hoc et singulis conciliis statutum est.
 
 ### III. Ut clerici vel sanctimoniales feminae cum extraneis viris vel feminis non habitent.
 
 
-[0181A] {#pl.84.0181a}
+[181A] {#pl.84.181a}
 III. Ut clerici vel sanctimoniales feminae cum extraneis viris vel feminis non habitent.
 Gratus episcopus dixit: Et illud praecipue, si videtur vestrae dilectioni, cavendum est ut pastoris curam quantum debet et potest regalis providentia tota praemuniat, ut nullis liceat extraneis ab affectu carnali abstinentibus diverse pariter commorari; occasiones enim amputandae sunt peccatorum, et tollendae omnes suspiciones, quibus subtilitas diaboli sub praetextu charitatis et dilectionis incautas animas vel ignaras irretire consuevit. Nullus igitur et nulla sanctimoniae et virginitati deserviens propter blasphemiam Ecclesiae, si vobis placet, in una domo penitus commorari non debet. Universi dixerunt: Qui nolunt nubere et pudicitiae meliorem eligunt partem vitare debent non solum habitare simul, sed nec habere ad se aliquem accessum: hoc ergo et lex jubet et sanctitas vestra commendat, hoc et in singulis conciliis a nobis statutum est 9 . Gratus episcopus dixit: Ergo persuasio interdum prudentes solet arcere a peccatis, cum imprudentes debet metus hujusmodi constringere, si sanum consilium respuunt et salutare mandatum; si ergo laici sunt, post commonitionem si contempserint, a communione separentur; si clerici sunt, honore priventur. Universi dixerunt: Placet, placet.
 
 ### IV. Ut cum viduis vel viduabus extraneae personae non commorentur.
 
 
-[0181C] {#pl.84.0181c}
+[181C] {#pl.84.181c}
 IV. Ut cum viduis vel viduabus extraneae personae non commorentur.
 Gratus episcopus dixit: Etsi infinita sunt quae lege praescripta sunt proficientia disciplinae, et unusquisque nostrum tractatu assiduo et commonitione frequenti singulas quasque species proficientes ad disciplinam poterit populis intimare; tamen aliqua ex his propter blasphemiam suggerenda sunt a nobis et in concilio statuenda: si videtur vobis, pari sententia teneantur etiam hi, qui cum viduis commorantur et nulla cum se germanitate conjuncti sunt. Universi dixerunt: Et juxta viduos et viduas eadem lex maneat et sententia.
 
 ### 117 V. Ut clerici et laici in alterius ecclesia non ordinentur.
 
 
-[0181D] {#pl.84.0181d}
+[181D] {#pl.84.181d}
 117
 V. Ut clerici et laici in alterius ecclesia non ordinentur.
 Privatus episcopus Bejeiselitanus dixit: Suggero sanctitati vestrae, ut statuatis non debere clericum alienum ab aliquo suscipi sine litteris episcopi sui, neque apud se detinere, sed neque laicum usurpare sibi de plebe aliena, ut eum ordinet sine conscientia ejus episcopi de cujus plebe est. Gratus episcopus dixit: Haec observata res pacem custodit, nam et memini sanctissimi concilii Sardicensis similiter statutum, ut nemo alterius plebis hominem sibi usurpet, sed si forte erit necessarium ordinationi, ut de vicino homo sit necessarius, petat a collega suo et consensum habeat 10 .
@@ -68,21 +67,21 @@ Privatus episcopus Bejeiselitanus dixit: Suggero sanctitati vestrae, ut statuati
 ### VI. Ut clerici actus saecularium vel procurationes non suscipiant.
 
 
-[0182A] {#pl.84.0182a}
+[182A] {#pl.84.182a}
 VI. Ut clerici actus saecularium vel procurationes non suscipiant.
 Nicasius episcopus Culusitanus dixit: Credo placere suggestionem meam sanctitati vestrae, et displicere vobis ut qui serviunt Deo et annixi sunt clero accedant 11 ad actus et administrationem vel procurationem domorum. Gratus episcopus dixit: Et apostolorum statuta sunt quae dicunt: Nemo militans Deo ingerit se negotiis saecularibus: proinde aut clerici sint sine actionibus domorum, aut actores sine officio clericorum. Universi dixerunt: Hoc observemus.
 
 ### VII. Ut clerici vel laici in aliena ecclesia non communicent sine litteris episcopi sui.
 
 
-[0182B] {#pl.84.0182b}
+[182B] {#pl.84.182b}
 VII. Ut clerici vel laici in aliena ecclesia non communicent sine litteris episcopi sui.
 Cassianus Usulensis episcopus dixit: Statuat gravitas vestra, ut unusquisque clericus vel laicus non communicent in alia plebe sine litteris episcopi sui. Gratus episcopus dixit: Nisi hoc observatum fuerit communio fiet passiva; nam si cum litteris receptus fuerit, et concordia inter episcopos servatur 12 ut nemo subtilis alterius fugiens communionem ad alium latenter accedat. Universi dixerunt: Omnibus provides et clero et laicis consulens 13 .
 
 ### VIII. Ut implicati negotiis alienis, nisi antea reddita ratione clerici non ordinentur.
 
 
-[0182C] {#pl.84.0182c}
+[182C] {#pl.84.182c}
 VIII. Ut implicati negotiis alienis, nisi antea reddita ratione clerici non ordinentur.
 Magnus episcopus Astuagensis dixit: Quid dilectioni vestrae videtur, procuratores et actores, tutores etiam seu curatores pupillorum si debeant ordinari? Gratus episcopus dixit: Si post deposita universa et reddita 118 ratiocinia 14 actus vitae ipsorum fuerint comprobati in omnibus, debeant et cum laude cleri si postulatus fuerit honore munerari; si enim ante libertatem negotiorum vel officiorum ab aliquo sine consideratione fuerit ordinatus, Ecclesia infamatur. Universi dixerunt: Recte omnia statuit sanctitas tua; ideo quae tua est, nostra est quoque sententia.
 
@@ -90,58 +89,58 @@ Magnus episcopus Astuagensis dixit: Quid dilectioni vestrae videtur, procuratore
 IX. Ut laici clericos actores vel ratiocinatores sibi non constituant.
 
 
-[0182D] {#pl.84.0182d}
+[182D] {#pl.84.182d}
 Mettun Cannensis 15 episcopus dixit: Recte statutum est ut obnoxii negotiis alienis non ordinentur; tamen si dimissi, et gratias referre debent et a clericorum injuria temperare: et ipsis non liceat vel dominis clericos nostros eligere apothecarios vel ratiocinatores. Gratus episcopus dixit: Nulli dubium est quod omnes vel domini vel procuratores vel quicunque praesunt, cum audierint saluberrima instituta concilii et sibi esse consultum nec impeditum, propriam inhibebunt injuriam in clericis nostris; quod si in injuriam constitutionis imperatoriae clericos inquietandos putaverint, et defensio ecclesiastica non deerit et pudor publicus vindicabitur. Universi dixerunt: Saluberrimae provisiones debuerunt tanto condi concilio.
 
 ### X. Ne episcopus alterius episcopi plebes aut fines usurpet.
 
 
-[0183A] {#pl.84.0183a}
+[183A] {#pl.84.183a}
 X. Ne episcopus alterius episcopi plebes aut fines usurpet.
 Felix epsicopus Bajensis dixit: Nullus debet collegae facere injuriam, multi enim et transcendunt suas et usurpant alienas plebes, ipsis invitis. Gratus episcopus dixit: Avaritiae cupiditatem 16 radicem omnium malorum esse nemo est qui dubitet 17 : proinde inhibendum est ne quis alienos fines usurpet aut transcendat episcopum collegam suum et usurpet alterius plebes sine ejus petitu, quia inde caetera mala omnia generantur. Universi dixerunt: Placet, placet.
 
 ### XI. De clericis contumacibus, et de numero judicantium episcopum, presbyterum et diaconum.
 
 
-[0183B] {#pl.84.0183b}
+[183B] {#pl.84.183b}
 XI. De clericis contumacibus, et de numero judicantium episcopum, presbyterum et diaconum.
 Elpidephorus [ Ae., Elipidephorus] Cuiculitanus episcopus dixit: Statuat sanctitas vestra, ut clerici qui superbi vel contumaces sunt coerceantur: qui minores sunt et majoribus irrogaverint injurias metum habeant disciplinae. Gratus episcopus dixit: Manifestum est illum non esse Dei qui humilitatem condemnat, sed 119 diaboli qui superbiae inventor et princeps est: unde si quis tumidus vel contumeliosus exstiterit in majorem natu vel aliquam causam habuerit, a tribus vicinis episcopis, si diaconus est qui arguitur; si presbyter est, a sex; si episcopus, a duodecim consacerdotibus audiatur. Universi episcopi dixerunt: Contundi debet contumacia, et superbia in omnibus frangi: causae vero pro personis ab statuto numero audiantur.
 
 ### XII. Ut pacta inter episcopos inita custodiantur.
 
 
-[0183C] {#pl.84.0183c}
+[183C] {#pl.84.183c}
 XII. Ut pacta inter episcopos inita custodiantur.
 Antigonus [T. 2, U., Antigonius] episcopus Maginensis 18 dixit: Gravem injuriam patior, et credo dolere sanctitatem vestram contumeliam meam, et computare communem injuriam 19 . Optantius cum se repraesentaret pactum mecum habuit et divisimus plebes; manus nostrae tenentur et pittacia: contra hoc pactum circuit plebes mihi attributas, et susurrat populis ut illum Patrem, me vitricum nominent. Gratus episcopus dixit: Factum hoc dolendum est, ut in se illiciant populorum imperitorum animos contra disciplinam, contra evangelicam traditionem, contra placita pacis; nam si sibi posse contingere arbitrarentur, nunquam profecto in fratrem aliquis deliquisset: unde aut inita pacta sui obtineant firmitatem, aut conventus, si se non cohibuerit, ecclesiasticam sentiet disciplinam. Universi dixerunt: Pax servetur, pacta custodiantur.
 
 ### XIII. Ut non liceat clericis fenerari.
 
 
-[0184A] {#pl.84.0184a}
+[184A] {#pl.84.184a}
 XIII. Ut non liceat clericis fenerari.
 Abundantius episcopus Adrumentinus dixit: In nostro concilio statutum est ut non liceat clericis fenerari: quid etiam sanctitati 120 tuae et huic concilio videtur, praesenti placito designetur. Gratus episcopus dixit: Novella suggestio: quae vel obscura sunt vel sub genere latent, inspecta a nobis formam accipient: caeterum de quibus apertissime divina Scriptura sanxit non ferenda sententia est, sed potius exsequenda. Proinde quod in laicis deprehenditur, id multo magis debet in clericis praedamnari. Universi dixerunt: Nemo contra prophetas, nemo contra Evangelia facit sine periculo.
 
 ### XIV. Ut laici contemptores canonum excommunicentur, clerici honore priventur.
 
 
-[0184B] {#pl.84.0184b}
+[184B] {#pl.84.184b}
 XIV. Ut laici contemptores canonum excommunicentur, clerici honore priventur.
 Gratus episcopus dixit: Juxta statuta concilii et meae mediocritatis sententiam placet facere rerum omnium conclusionem: universi tituli designati et digesti teneant sententias suas; sane credo vos tenere, multis conciliis a patribus nostris et traditione esse damnatam et rebaptizationis impietatem esse puniendam; quas res etiam nostro concilio credo jam terminum accepisse. Reliqua vero quae vel facta vel dicta superius comprehensa sunt, vel aliis conciliis conscripta secundum legem inveniuntur, custodire nos oportet. Si quis vero statuta supergressus corruperit vel pro nihilo habenda putaverit, si laicus est, communione; si clericus est, honore privetur. Universi dixerunt: Placet, placet. Gratus episcopus dixit: Superest jam ut placita omnium nostrum, quae ad consensum vestrum sunt scripta, vestra quoque subscriptione firmetis. Universi dixerunt: Et consensisse nos concilii hujus scripta testantur: et subscriptione nostra consensus declarabitur noster. Et subscripserunt.
 
 ### XIII CONCILIUM CARTHAGINENSE SECUNDUM SEXAGINTA UNIUS EPISCOPORUM AERA CCCCXXVIII XVI KALENDAS JULIAS.
 
 
-[0184C] {#pl.84.0184c}
+[184C] {#pl.84.184c}
 XIII CONCILIUM CARTHAGINENSE SECUNDUM SEXAGINTA UNIUS EPISCOPORUM AERA CCCCXXVIII XVI KALENDAS JULIAS.
 
 
-[0183] {#pl.84.0183}
+[183] {#pl.84.183}
 Gloriosissimo imperatore Valentiniano Augusto quarto et Neoterio viris clarissimis consulibus, Carthagine in basilica perpetua restituta, cum Geneclius episcopus una cum Victore Abdiritano, et alio Victore Puppianensi, et caeteris coepiscopis suis provinciarum diversarum 20 consedissent.
 
 ### 121 I. Ut Trinitas et credatur et praedicetur.
 
 
-[0184D] {#pl.84.0184d}
+[184D] {#pl.84.184d}
 121
 I. Ut Trinitas et credatur et praedicetur.
 Geneclius episcopus dixit: Omnipotenti Deo gratias refero, qui permisit ut secundum commune consilium 21 habitum in praeterito, et juxta tenorem petitionis litterarum mearum ad Carthaginem pro fide atque utilitate ecclesiastica veniretis, etsi non omnes, tamen quoniam totum charitas persuadet 22 , ut qui corpore sunt absentes, nobiscum spiritu videantur esse conjuncti; idcirco, Deo propitio quia praesentes estis, pari professione fides ecclesiastica quae per nos traditur in hoc coetu glorioso primitus confitenda est: tunc demum ordo ecclesiasticus singulorum et consensu omnium astruendus ad corroborandas fratrum et coepiscoporum nostrorum nuper promotorum mentes de his quae proponenda sunt, quae a patribus certa dispositione accepimus: ut Trinitatem quam nostris in sensibus consecratam retinemus, Patris et Filii et Spiritus sancti unitatem quae nullam noscitur habere differentiam, sicut didicimus [ U., discimus], ita Dei populos instruamus. Ab universis episcopis dictum est: Plane sic accepimus, sic tenemus, sic docemus fidem apostolicam sequentes.
@@ -149,74 +148,74 @@ Geneclius episcopus dixit: Omnipotenti Deo gratias refero, qui permisit ut secun
 ### II. Ut castitas a levitis et sacerdotibus custodiatur.
 
 
-[0185B] {#pl.84.0185b}
+[185B] {#pl.84.185b}
 II. Ut castitas a levitis et sacerdotibus custodiatur.
 Epigonius episcopus Bullensium [T. 2, Hullensium] regionum dixit: Cum praeterito concilio de continentia et castitate tractaretur, gradus isti tres qui constrictione quadam castitatis per consecrationes annexi sunt, episcopus inquam, presbyter et diaconus, tractatu pleniori, ut pudicitiam custodiant, doceantur. Geneclius episcopus dixit: Ut superius dictum est, decet sacrosanctos antistites ac Dei sacerdotes, necnon et levitas vel qui sacramentis divinis inserviunt, continentes esse in omnibus, quo possint simpliciter quod a Domino postulant impetrare, et 23 quod apostoli docuerunt et ipsa servavit antiquitas nos quoque custodiamus. Ab universis episcopis dictum est: Omnibus placet ut episcopus, presbyter et diaconus, pudicitiae custodes, etiam ab uxoribus se abstineant, ut in omnibus et ab omnibus pudicitia custodiatur, qui altario inserviunt.
 
 ### III. Ut chrisma et benedictio puellarum et reconciliatio poenitentium a presbyteris non fiat.
 
 
-[0185C] {#pl.84.0185c}
+[185C] {#pl.84.185c}
 III. Ut chrisma et benedictio puellarum et reconciliatio poenitentium a presbyteris non fiat.
 Numidius episcopus Maxulitanus dixit: Si jubet sanctitas vestra, suggero, nam memini 122 praeteritis conciliis fuisse statutum, ut chrisma vel reconciliatio poenitentum, necnon et puellarum consecratio, a presbyteris non fiat; si quis autem emerserit hoc facere, quid de eo statuendum sit? Geneclius episcopus 24 dixit: Audivit dignatio vestra suggestionem fratris et coepiscopi nostri Numidii; quid ad haec dicitis? Ab universis episcopis dictum est: Chrismatis confectio et puellarum consecratio a presbyteris non fiat, vel reconciliare quemquam publica missa presbytero non licere hoc omnibus placet.
 
 ### IV. Ut presbyter poenitentem jussus ab episcopo suo reconciliet.
 
 
-[0185D] {#pl.84.0185d}
+[185D] {#pl.84.185d}
 IV. Ut presbyter poenitentem jussus ab episcopo suo reconciliet.
 Geneclius episcopus dixit: Si quisquam in periculo fuerit constitutus et se reconciliari divinis altaribus petierit, si episcopus absens fuerit, debet utique presbyter consulere episcopum, et sic periclitantem ejus praecepto reconciliare: quam rem debemus salubri consilio roborare. Ab universis episcopis dictum est: Placet omnibus quod sanctitas vestra necessario nos instruere dignata est.
 
 ### V. Ut dioecesis quae episcopum nunquam habuit non habeat.
 
 
-[0186A] {#pl.84.0186a}
+[186A] {#pl.84.186a}
 V. Ut dioecesis quae episcopum nunquam habuit non habeat.
 Felix episcopus Selemselitanus dixit: Etiam, si hoc placet sanctitati vestrae, insinuo, ut dioeceses quae nunquam episcopos habuerunt, non habeant, vel illa dioecesis quae aliquando habuit habeat proprium: et si accedente tempore, crescente fide, Dei populus multiplicatus desideraverit proprium habere rectorem, cum ejus videlicet voluntate in cujus potestate dioecesis constituta est habeat episcopum: secundum autem hanc prosecutionem [T. 2, propositionem] sanctitatis vestrae est aestimare quid fieri debeat. Geneclius episcopus dixit: Si placet insinuatio fratris et coepiscopi nostri Felicis, ab omnibus confirmetur. Ab universis episcopis dictum est: Placet, placet.
 
 ### VI. Ut qui criminibus implicati sunt clericos non accusent.
 
 
-[0186B] {#pl.84.0186b}
+[186B] {#pl.84.186b}
 VI. Ut qui criminibus implicati sunt clericos non accusent.
 Numidius episcopus Maxulitanus dixit: Praeterea sunt quampluri non bonae conversationis, qui existimant majores natu vel episcopos passim vageque in accusatione pulsandos: debent tam facile admitti contra apostolicam regulam, necne? Geneclius episcopus dixit: Placet igitur charitati vestrae, ut is qui aliquibus sceleribus irretitus est vocem 123 adversus majorem natu non habeat accusandi? Ab universis episcopis dictum est: Si criminosus est, ut non admittatur omnibus placet.
 
 ### VII. Ut qui excommunicatum alterius susceperit excommunicetur.
 
 
-[0186C] {#pl.84.0186c}
+[186C] {#pl.84.186c}
 VII. Ut qui excommunicatum alterius susceperit excommunicetur.
 Felix episcopus Selemselitanus dixit: Illud autem suggero vestrae sanctitati, ut hi qui pro facinoribus suis de Ecclesia pelluntur, et ausi fuerint aut ad comitatum pergere aut ad judicia publica prosilire, aut forsitan Ecclesiae catholicae limina attentare episcopus vel clericus cujuslibet plebis, de his quid censetis? Epigonius episcopus Bullensium regionum dixit: Si quis episcopus communionem tenens catholicam hujusmodi hominem vanis blandimentis incederit, sciat cum iisdem rejectis se esse depravatum, transiens in sortem eorum. Geneclius episcopus dixit: Ergo recte suggerunt fratres et coepiscopi nostri, ut qui facinorum merito suorum ab Ecclesia pulsi sunt, si ab aliquo episcopo vel clerico fuerint communione suscepti, etiam ipse pari cum eisdem crimine teneatur obnoxius. Ab universis episcopis dictum est: Omnibus placet.
 
 ### VIII. Ut excommunicatus presbyter si sacrificare praesumpserit anathematizetur.
 
 
-[0186D] {#pl.84.0186d}
+[186D] {#pl.84.186d}
 VIII. Ut excommunicatus presbyter si sacrificare praesumpserit anathematizetur.
 Felix episcopus Selemselitanus dixit: Nec illud praetermittendum est, ut si quis forsitan presbyter ab episcopo suo correptus aut excommunicatus, tumore vel superbia inflatus putaverit separatim Deo sacrificia offerenda, vel aliud [ Ae., aliquod] erigendum altare, contra ecclesiasticam fidem disciplinamque crediderit agendum, non exeat impunitus. Geneclius episcopus dixit: Necessaria disciplinae ecclesiasticae et fidei congrua sunt quae frater noster Felix prosecutus est: proinde quid exinde videtur vestrae dilectioni edicite. Ab universis episcopis dictum est: Si quis presbyter a praeposito suo excommunicatus vel correptus fuerit, debet utique apud vicinos [ Ae., binos] episcopos conqueri, ut ab ipsis ejus causa possit audiri ac per ipsos suo episcopo reconciliari; quod nisi fecerit, sed superbia, quod absit, inflatus secernendum se ab episcopi sui communione duxerit ac separatim cum aliquibus schisma faciens sacrificium Deo obtulerit, loco amisso anathema habeatur: nihilominus et de civitate in qua fuerit longius depellatur, ne vel ignorantes vel simpliciter 124 viventes serpentina fraude decipiat. Secundum Apostolum: Ecclesia una est, una fides, unum baptisma: et si querimoniam justam adversus episcopum habuerit, inquirendum erit.
 
 ### IX. Ut si presbyter inconsulto episcopo agendam celebraverit honore privetur.
 
 
-[0187B] {#pl.84.0187b}
+[187B] {#pl.84.187b}
 IX. Ut si presbyter inconsulto episcopo agendam celebraverit 25 honore privetur.
 Numidius episcopus Maxulitanus dixit: In quibusdam locis sunt presbyteri qui aut ignorantes simpliciter, aut dissimulantes audaciter, praesente et inconsulto episcopo, quamplurimis in domiciliis agant agendam, quod disciplinae et incongruum esse cognoscit sanctitas vestra 26 . Geneclius episcopus dixit: Fratres et coepiscopi nostri dignae suggestioni tuae respondere non morentur. Ab universis episcopis dictum est: Quisquis presbyter inconsulto episcopo agendam in quolibet loco voluerit celebrare, ipse honori suo contrarius existit.
 
 ### X. Quanti debeant sacerdotem judicare atque levitam.
 
 
-[0187C] {#pl.84.0187c}
+[187C] {#pl.84.187c}
 X. Quanti debeant sacerdotem judicare atque levitam.
 Felix episcopus Selemselitanus dixit: Etiam et hoc adjicio secundum statuta veterum conciliorum, ut si quis episcopus, quod non optamus 27 , reatum aliquem incurrerit, et fuerit ei nimia necessitas non posse plurimos congregari: ne 28 in crimine remaneat, a duodecim episcopis audiatur et a sex presbyter et a tribus diaconus cum proprio suo episcopo. Geneclius episcopus dixit: Quid ad haec dicit sanctitas vestra? Ab universis episcopis dictum est: Dignum est a nobis veterum statuta debere servari.
 
 ### XI. Ut nullus parochiam alienam praesumat .
 
 
-[0187D] {#pl.84.0187d}
+[187D] {#pl.84.187d}
 XI. Ut nullus parochiam alienam praesumat 29 .
 
 
-[0188A] {#pl.84.0188a}
+[188A] {#pl.84.188a}
 Victor episcopus Abdiritanus 30 dixit: Roboranda est ecclesiastica disciplina, ne quisquam episcoporum alterius plebis vel dioecesim sua importunitate pulsare, terminosque sibi statutos conetur excedere: qui hoc facere tentaverit quemadmodum coercendus est? Geneclius episcopus dixit: Et lex sancta prohibet et ipsa veritas non sinit quemquam alienum concupiscere; proinde quid etiam vobis omnibus placet propria voce signate. Ab universis episcopis dictum est: Placet ut secundum divinae legis auctoritatem nemo nostrum alienos limites transgrediatur.
 
 ### 125 XII. Ut sine consulto metropolitano nullus ordinetur episcopus.
@@ -227,7 +226,7 @@ Numidius episcopus Maxulitanus dixit: Aliqui episcopi usurpatione quadam existim
 ### 126 XIII. Ut episcopus qui contra professionem suam in concilio habitam venerit, deponatur.
 
 
-[0188C] {#pl.84.0188c}
+[188C] {#pl.84.188c}
 126
 XIII. Ut episcopus qui contra professionem suam in concilio habitam venerit, deponatur.
 Geneclius episcopus dixit: Omnia ergo quae a coetu gloriosissimo statuta sunt, placet ab omnibus custodiri? Ab universis episcopis dictum est: Placet, placet, custodiantur ab omnibus. Geneclius episcopus dixit: Si, quod non opinamur, ab aliquo fuerint violata, quid statuitis? Ab universis episcopis dictum est: Qui contra suam professionem vel subscriptionem venerit, ipse se ab hoc coetu separavit. Geneclius episcopus dixit: Gratulor, Deo nostro praestante, quod pro statu Ecclesiae catholicae cuncta nos salubri consilio servanda decrevimus; et ideo quae ab omnibus sunt dicta, propria debemus subscriptione roborare. Ab universis episcopis dictum est: Fiat, fiat. Et subscripserunt.
@@ -235,17 +234,17 @@ Geneclius episcopus dixit: Omnia ergo quae a coetu gloriosissimo statuta sunt, p
 ### XIV CONCILIUM CARTHAGINENSE TERTIUM HABITUM AB EPISCOPIS NUMERO QUADRAGINTA SEPTEM, AERA CCCCXXXVI, CAESARIO ET ATTICO VIRIS CLARISSIMIS CONSULIBUS, V KALENDAS SEPTEMBRIS.
 
 
-[0188D] {#pl.84.0188d}
+[188D] {#pl.84.188d}
 XIV CONCILIUM CARTHAGINENSE TERTIUM HABITUM AB EPISCOPIS NUMERO QUADRAGINTA SEPTEM 34 , AERA CCCCXXXVI 35 , CAESARIO ET ATTICO VIRIS CLARISSIMIS CONSULIBUS, V KALENDAS SEPTEMBRIS.
 
 
-[0189] {#pl.84.0189}
+[189] {#pl.84.189}
 Carthagine in secretario basilicae restitutae cum Aurelius episcopus una cum coepiscopis suis consedisset, astantibus etiam diaconibus, constituta sunt haec quae in praesenti concilio definita sunt.
 
 ### I. Ut provinciales episcopi de pascha suum primatem inquirant.
 
 
-[0189A] {#pl.84.0189a}
+[189A] {#pl.84.189a}
 I. Ut provinciales 36 episcopi de pascha suum primatem inquirant.
 Placuit igitur in principio, propter errorem qui saepe solet oboriri, ut omnes Africanae provinciae episcopi observationem diei paschalis ab Ecclesia Carthaginensi curent accipere.
 
@@ -256,7 +255,7 @@ Similiter placuit ut propter causas ecclesiasticas, quae ad perniciem plebium sa
 ### III. Ut episcopus priusquam ordinetur canones agnoscat.
 
 
-[0189B] {#pl.84.0189b}
+[189B] {#pl.84.189b}
 III. Ut episcopus priusquam 38 ordinetur canones agnoscat.
 Item placuit, ut ordinandis episcopis vel clericis prius ab ordinatoribus suis decreta conciliorum auribus eorum inculcentur, ne se aliquid contra statuta concilii fecisse poeniteant.
 
@@ -267,7 +266,7 @@ Item placuit, ut ante viginti quinque annos aetatis nec diacones ordinentur, nec
 ### V. Ut sacramentum catechumenis non praebeatur.
 
 
-[0189C] {#pl.84.0189c}
+[189C] {#pl.84.189c}
 V. Ut sacramentum catechumenis non praebeatur.
 Item placuit, ut etiam per solemnissimos paschales dies sacramentum catechumenis non detur, nisi solitum salis; quia si fideles per illos dies sacramenta non mutant, nec catechumenos oportet mutare.
 
@@ -279,31 +278,31 @@ Item placuit, ut corporibus defunctorum eucharistia non detur; dictum est enim a
 VII. Ut si episcopus accusatur, ubi vel infra quod tempus examinetur.
 
 
-[0189D] {#pl.84.0189d}
+[189D] {#pl.84.189d}
 Aurelius episcopus dixit: Quisquis episcoporum accusatur, ad primates provinciae ipsius causam deferat accusator, nec a communione suspendatur cui crimen intenditur [ B. R., impenditur], nisi ad causam suam dicendam primae sedis litteris evocatus die statuta minime occurrerit, hoc est intra spatium mensis ex ea die qua eum litteras accepisse constiterit: quod si aliquas veras necessitatis causas probaverit, quibus eum occurrere non potuisse manifestum sit, causae suae dicendae intra alterum mensem integram habeat facultatem; verumtamen diu 39 post mensem secundum non communicet donec purgetur. Si autem 128 nec ad concilium universale anniversarium occurrere voluerit ut vel ibi causa ejus terminetur, ipse in se damnationis sententiam dixisse judicetur; tempore sane quo non communicat, nec in sua ecclesia vel parochia communicet: accusator autem ejus si nunquam diebus causae dicendae defuerit a communione non removeatur; si vero aliquando defuerit subtrahens se, restituto in communionem episcopo, ipse removeatur a communione accusator, ita tamen ut nec ipsi adimatur facultas causae peragendae, si se ad diem occurrere non noluisse, sed non potuisse probaverit. Illud vero placuit, ut cum agere coeperit in episcoporum judicio, si fuerit accusatoris persona culpabilis, ad arguendum non admittatur, nisi proprias causas non tamen si ecclesiasticas asserere voluerit.
 
 ### VIII. De presbyteris et diaconibus, quanti episcopi eos audiant.
 
 
-[0190B] {#pl.84.0190b}
+[190B] {#pl.84.190b}
 VIII. De presbyteris et diaconibus, quanti episcopi eos audiant.
 Si autem presbyteri vel diaconi fuerint accusati, adjuncto sibi ex vicinis locis proprius episcopus legitimo numero collegarum, una secum in presbyteri nomine episcopi sex, in diaconi tres, ipsorum causam discutiant, eadem dierum et dilatione et a communione remotionum et discussione personarum inter accusatores et eos qui accusantur forma servata. Reliquorum autem clericorum causas etiam solus episcopus loci agnoscat et finiat.
 
 ### IX. Ut clerici publica judicia non appellent.
 
 
-[0190C] {#pl.84.0190c}
+[190C] {#pl.84.190c}
 IX. Ut clerici publica judicia non appellent.
 Item placuit, ut quisquis episcoporum, presbyterorum et diaconorum seu clericorum, cum in Ecclesia ei fuerit crimen institutum vel civilis causa fuerit commota, si relicto judicio ecclesiastico publicis judiciis purgari voluerit, etiam si pro ipso fuerit prolata sententia, locum suum amittat; et hoc in criminali actione: in civili vero perdat quod evicit, si locum suum obtinere maluerit. Cui enim ad eligendos judices undique Ecclesiae patet auctoritas, ipse se indignum Ecclesiae consortio judicat, qui de universa Ecclesia male sentiendo de judicio saeculari poscit auxilium, cum privatorum Christianorum causas Apostolus etiam ad Ecclesiam deferri atque ibi determinari praecipiat.
 
 ### X. Si quisque ab aliis judicibus ecclesiasticis ad alios fuerit, non obesse prioribus si diversa sententia proferatur.
 
 
-[0190D] {#pl.84.0190d}
+[190D] {#pl.84.190d}
 X. Si quisque ab aliis judicibus ecclesiasticis ad alios fuerit, non obesse prioribus si diversa sententia proferatur.
 
 
-[0191A] {#pl.84.0191a}
+[191A] {#pl.84.191a}
 Hoc etiam placuit, ut a quibuscunque judicibus ecclesiasticis ad alios judices ecclesiasticos ubi est major auctoritas fuerit provocatum, 129 non eis obsit quorum fuerit soluta sententia, si convinci non potuerint vel inimico animo judicasse vel aliqua cupiditate aut gratia depravati: sane si ex consensu partium judices electi fuerint, etiam a pauciori numero quam constitutum est non liceat provocari.
 
 ### XI. Ut filii clericorum ad spectacula non accedant.
@@ -313,7 +312,7 @@ Ut filii sacerdotum vel clericorum spectacula saecularia non exhibeant, sed nec 
 ### XII. Ut filii clericorum matrimoniis infidelium non socientur.
 
 
-[0191B] {#pl.84.0191b}
+[191B] {#pl.84.191b}
 XII. Ut filii clericorum matrimoniis infidelium non socientur.
 Item placuit, ut filii vel filiae episcoporum vel quorumlibet clericorum Gentilibus vel haereticis aut schismaticis matrimonio non conjungantur.
 
@@ -328,7 +327,7 @@ Ut episcopi vel clerici filios suos a sua potestate per mancipationem exire non 
 ### XV. Ut clerici non sint conductores vel negotiatores.
 
 
-[0191C] {#pl.84.0191c}
+[191C] {#pl.84.191c}
 XV. Ut clerici non sint conductores vel negotiatores.
 Item placuit, ut episcopi, presbyteri et diaconi vel clerici non sint conductores aut procuratores privatorum, neque ullo turpi vel inhonesto negotio victum quaerant, quia respicere debent scriptum esse: Nemo militans Deo implicat se negotiis saecularibus.
 
@@ -341,7 +340,7 @@ Ut nullus clericorum amplius recipiat, quam cuiquam quod accommodaverit: si pecu
 XVII. Ut cum clericis extraneae feminae non cohabitent.
 
 
-[0191D] {#pl.84.0191d}
+[191D] {#pl.84.191d}
 Ut cum omnibus omnino clericis extraneae feminae non cohabitent, sed solae matres, aviae et materterae, amitae, sorores et filiae fratrum aut sororum, et quaecunque ex familia domestica necessitate, etiam antequam ordinarentur, jam cum eis habitabant, vel si filii eorum jam ordinatis parentibus uxores acceperunt, aut servis non habentibus in domo quas ducant, aliunde ducere necessitas fuerit.
 
 ### XVIII. Ut clerici non ordinentur nisi omnes qui cum eis sunt fideles existant.
@@ -352,7 +351,7 @@ Ut episcopi et presbyteri et diaconi non ordinentur priusquam omnes qui sunt in 
 XIX. Ut clerici cum ad pubertatem venerint aut conjugium aut castitatem profiteantur.
 
 
-[0192A] {#pl.84.0192a}
+[192A] {#pl.84.192a}
 Placuit ut lectores, cum ad annos pubertatis venerint, cogantur aut uxores ducere aut continentiam profiteri
 
 ### XX. Ut plebes alienas alius episcopus non usurpet.
@@ -367,7 +366,7 @@ Ut clericum alienum, nisi concedente ejus episcopo, nemo audeat retinere vel pro
 XXII. Ut nullus clericus ordinetur, nisi fuerit vitae probabilis.
 
 
-[0192B] {#pl.84.0192b}
+[192B] {#pl.84.192b}
 Ut nullus ordinetur clericus, nisi probatus vel episcoporum examine vel populi testimonio.
 
 ### XXIII. De precibus et orationibus.
@@ -382,7 +381,7 @@ Ut in sacramentis corporis et sanguinis Domini nihil amplius offeratur quam ipse
 ### XXV. Ne clerici vel continentes ad virgines vel viduas soli habeant accessum.
 
 
-[0192C] {#pl.84.0192c}
+[192C] {#pl.84.192c}
 XXV. Ne clerici vel continentes ad virgines vel viduas soli habeant accessum.
 Ut clerici vel continentes ad viduas vel virgines nisi ex jussu vel permissu episcoporum aut presbyterorum non accedant, et hoc non soli faciant, sed cum conclericis vel cum his cum quibus episcopus aut presbyter jusserit; nec ipsi episcopi aut presbyteri soli habeant accessum ad hujusmodi feminas, sed ubi aut clerici praesentes sunt aut graves aliqui Christiani.
 
@@ -393,7 +392,7 @@ Ut primae sedis episcopus non appelletur princeps sacerdotum aut summus sacerdos
 ### XXVII. Ut clerici tabernas non ingrediantur.
 
 
-[0192D] {#pl.84.0192d}
+[192D] {#pl.84.192d}
 XXVII. Ut clerici tabernas non ingrediantur.
 Ut clerici edendi vel bibendi causa tabernas non ingrediantur, nisi peregrinationis necessitate.
 
@@ -408,7 +407,7 @@ Ut sacramenta altaris non nisi a jejunis hominibus celebrentur; nam si aliquorum
 ### XXX. Ut nullus in ecclesia convivetur.
 
 
-[0193A] {#pl.84.0193a}
+[193A] {#pl.84.193a}
 XXX. Ut nullus in ecclesia convivetur.
 Ut nulli episcopi vel clerici in ecclesia conviventur, nisi forte transeuntes hospitiorum necessitate illic reficiant: populi etiam ab hujusmodi 132 conviviis quantum fieri potest prohibeantur.
 
@@ -423,7 +422,7 @@ Ut presbyter inconsulto episcopo non reconciliet poenitentem, nisi absentia epis
 ### XXXIII. De custodia sacrarum virginum.
 
 
-[0193B] {#pl.84.0193b}
+[193B] {#pl.84.193b}
 XXXIII. De custodia sacrarum virginum.
 Ut virgines sacrae, si a parentibus a quibus custodiebantur privatae fuerint, episcopi providentia vel presbyteri ubi episcopus absens est, monasterio 42 virginum vel gravioribus feminis commendentur, ut simul habitantes invicem se custodiant, ne passim vagando Ecclesiae laedant opinionem.
 
@@ -434,7 +433,7 @@ Ut aegrotantes si pro se respondere non possunt, cum voluntatis eorum testimoniu
 ### XXXV. Ut apostaticis et scenicis conversis reconciliatio non negetur.
 
 
-[0193C] {#pl.84.0193c}
+[193C] {#pl.84.193c}
 XXXV. Ut apostaticis et scenicis conversis reconciliatio non negetur.
 Ut scenicis atque histrionibus caeterisque hujusmodi personis, vel apostaticis conversis vel reversis ad Deum gratia vel reconciliatio non negetur.
 
@@ -451,86 +450,86 @@ Ut clerici in aliena civitate non immorentur, nisi causas eorum justas episcopus
 XXXVIII. Ut non liceat fieri translationes episcoporum.
 
 
-[0193D] {#pl.84.0193d}
+[193D] {#pl.84.193d}
 Illud autem suggerimus mandatum nobis, quod etiam in Capuensi plenaria synodo videtur statutum, ut non liceat fieri rebaptizationes, reordinationes vel translationes episcoporum: nam Crisconius Villaregiensis episcopus, plebe sua derelicta, Tubuniensem [T., 2, Tuguniensem] invasit ecclesiam, cujusque in hodie commonitus secundum quod statutum fuerat, relinquere eamdem quam invaserat plebem contempsit. Adversus istum quae pronuntiata fuerant confirmata quidem audivimus; sed petimus, secundum quod nobis mandatum est, ut dignemini dare fiduciam: quoniam [ U., quomodo] necessitate ipsa cogente, liberum nobis sit rectorem provinciae secundum statuta gloriosissimorum principum adversus illum adire, ut qui miti admonitioni sanctitatis vetrae acquiescere noluit et emendare illicitum, auctoritate judiciaria protinus excludatur. Aurelius episcopus dixit: Servata forma disciplinae non aestimabitur appetitus si a vestra charitate modeste conventus recedere detrectaverit, cum fuerit suo contemptu et contumacia, faciente etiam auctoritate judiciaria, conventus. Honoratus et Urbanus episcopi dixerunt: Hoc ergo omnibus placet? Ab universis episcopis dictum est: Justum est, placet.
 
 ### XXXIX. Ut non praesumant duo episcopi ordinare pontificem.
 
 
-[0194A] {#pl.84.0194a}
+[194A] {#pl.84.194a}
 XXXIX. Ut non praesumant duo episcopi ordinare pontificem.
 
 
-[0194B] {#pl.84.0194b}
+[194B] {#pl.84.194b}
 Honoratus et Urbanus episcopi dixerunt: Et illud nobis mandatum est, ut quia proxime [T. 2, proximi] fratres nostri Numidiae duo episcopi ordinare praesumpserunt pontificem, non nisi a duodecim censeatis episcoporum celebrari ordinationes. Aurelius episcopus dixit: Forma antiqua servabitur, ut non minus quam tres sufficiant, qui fuerint a metropolitano ordinati, ad episcopum ordinandum; propterea quia in Tripoli forte et in Arzuge [T. 2, Arzure] interjacere videantur barbarae gentes; nam et in Tripoli, ut asseritur [ Ae., fertur], episcopi sunt quinque tantum et possunt de ipso numero forte vel duo necessitate aliqua occupari, difficile est enim ut de quolibet numero omnes possint occurrere: nunquid debet hoc ipsum impedimento esse ecclesiasticae utilitati? Nam et in hac Ecclesia, ad quam dignata est sanctitas vestra convenire, crebro ac pene per diem dominicam ordinandos habemus: nunquidnam frequenter potero duodecim vel decem vel non multo minus advocare episcopos? sed facile est mihi duos adjungere meae parvitati vicinos: 134 quapropter cernit mecum charitas vestra hoc ipsum observari non posse.
 
 ### XL. Ut dum episcopus eligitur si contradictores habeat, quinque sacerdotes conveniant.
 
 
-[0194C] {#pl.84.0194c}
+[194C] {#pl.84.194c}
 XL. Ut dum episcopus eligitur si contradictores habeat, quinque sacerdotes conveniant.
 Et illud est statuendum, ut quando ad eligendum episcopum convenerimus, si qua contradictio fuerit oborta, quia talia facta sunt apud nos, non praesumant ad purgandum eum qui ordinandus est tres jam, sed postulentur ad numerum supradictorum duo vel tres, et in eadem plebe cui ordinandus est discutiantur primo personae contradicentium, postremo illa etiam quae objiciuntur pertractentur; et cum purgatus fuerit sub conspectu publico, ita demum ordinetur. Si hoc cum vestrae sanctitatis animo concordat, roboretur vestrae dignationis responsione. Ab universis episcopis dictum est: Satis placet.
 
 ### XLI. Ut per singulos annos convenientes episcopi ad concilium etiam de paschali solemnitate a primate suo informentur.
 
 
-[0194D] {#pl.84.0194d}
+[194D] {#pl.84.194d}
 XLI. Ut per singulos annos convenientes episcopi ad concilium etiam de paschali solemnitate a primate suo informentur.
 Honoratus et Urbanus episcopi dixerunt: Quoniam de concilio quaedam tractata noscuntur, addimus etiam de die paschae nobis esse mandatum, ut de Ecclesia semper Carthaginensi, sicut praedictum est, instruamur et non sub angusto temporis spatio. Aurelius episcopus dixit: Si sanctitati vestrae videtur, quoniam nos spopondisse jam superius meminimus ut singulis quibusque annis ad tractandum conveniamus, et cum convenerimus in unum, tunc divulgabitur sanctus paschae dies per legatos qui adfuerint concilio. Honoratus et Urbanus episcopi dixerunt: Nunc de praesenti coetu petimus ut litteris provinciam nostram de hac die informare dignemini. Aurelius episcopus dixit: Ita fiat necesse est.
 
 ### XLII. Ut non accipiat alium episcopum plebs quae in dioecesim semper subjacuit.
 
 
-[0195A] {#pl.84.0195a}
+[195A] {#pl.84.195a}
 XLII. Ut non accipiat alium episcopum plebs quae in dioecesim semper subjacuit.
 Epigonius episcopus dixit: Multis conciliis hoc statutum est a coetu sacerdotali, ut plebes quae in dioecesibus ab episcopis retinentur, quae episcopos nunquam habuerunt, non nisi cum voluntate ejus episcopi a quo tenentur proprios accipiant rectores, id est episcopos: at vero quia nonnulli, dominatu quodam adepto, communionem fratrum abhorrent, vel certe cum depravati fuerint, quasi in quadam arce tyrannica sibi dominatum vindicant, quod plerique tumidi atque stolidi adversus episcopos suos cervices erigunt 135 presbyteri, vel conviviis sibi conciliantes plebem vel certe persuasu maligno, ut illicito favore eosdem velint sibi collocare rectores, quod quidem insigne mentis tuae tenemus votum, frater religiose Aureli, quia haec saepe oppressisti non curando tales petitores, sed propter eorum malos cogitatus et prave concinnata concilia hoc dico: Non debere rectorem accipere eam plebem quae in dioecesim semper subjacuit, nec unquam proprium episcopum habuit; quapropter si universo sanctissimo coetui placet, hoc quod prosecutus sum confirmetur. Aurelius episcopus dixit: Fratres et consacerdotes nostri, prosecutioni non obsisto, sed hoc me et fecisse et facturum esse profiteor.
 
 ### XLIII. Ut qui, plebe sua contempta, ad concilium venire detrectant et plebem et honorem amittant.
 
 
-[0195C] {#pl.84.0195c}
+[195C] {#pl.84.195c}
 XLIII. Ut qui, plebe sua contempta, ad concilium venire detrectant et plebem et honorem amittant.
 Circa eos sane qui fuerint concordes non solum circa Ecclesiam Carthaginensem, sed circa omne sacerdotale consortium, sunt enim plerique conspirantes cum plebibus propriis quas decipiunt, ut dictum est, earum scalpentes aures, blandi ad seducendum, vitiosae vitae homines, vel certe inflati et ab hoc consortio separati, qui putant propriae plebi incubandum et nonnunquam conventi ad concilium venire detrectant, sua forte ne prodantur flagitia metuentes; dico si placet circa hoc [ U., hos] non tantum dioeceses non esse servandas, verum etiam et de propria Ecclesia, quae illis male faverit [B. R., T. 1, fuerit], omnimodo adnitendum ut etiam auctoritate publica rejiciantur, atque ab ipsis principalibus cathedris removeantur: oportet enim ut qui universis fratribus ac toto concilio inhaeserit, non solum suam jure integro, sed et dioeceses possideat; at vero qui sibimet putant plebes suas sufficere, fraterna dilectione contempta, non tantum dioeceses amittant, sed, ut dixi, etiam propriis publica careant auctoritate ut rebelles. Honoratus et Urbanus episcopi dixerunt: Summa provisio [ Ae., praevisio] sanctitatis tuae cohaesit mentibus singulorum, et puto omnium responsione ea quae prosequi dignatus es roboranda. Universi episcopi dixerunt: Placet, placet.
 
 ### XLIV. Ut clericum alienum nullus sibi praesumat episcopus.
 
 
-[0196A] {#pl.84.0196a}
+[196A] {#pl.84.196a}
 XLIV. Ut clericum alienum nullus sibi praesumat episcopus.
 Epigonius episcopus dixit: In multis 44 conciliis hoc statutum est, etiam nunc hoc confirmandum a vestra prudentia, fratres beatissimi, ut clericum alienum nullus sibi praeripiat episcopus praeter ejus arbitrium cujus 136 fuerit clericus. Dico autem Julianum, qui ingratus est Dei beneficiis per meam parvitatem in se collatis, ita temerarium et audacem exstitisse, ut eum qui a me baptizatus est, cum esset puer mihi ab eodem commendatus, cumque multis annis a me aleretur atque incresceret, hunc ut dixi baptizatum in Ecclesia mea per manum paupertatis meae, idem in dioecesi Appaliensi lector esse coeperat, imo annis ferme duobus legerat, nescio quo contemptu humilitatis meae idem Julianus arripuit, quem dicat quasi proprium civem sui loci Babtizaritani 45 me inconsulto usurpare; nam et diaconum illum ordinavit: hoc scilicet pateat, haec licentia nobis, beatissimi fratres, si minus tam imprudens cohibeatur, ne se misceat communioni cujusquam. Numidius episcopus dixit. Si non postulata neque consulta tua dignatione id videtur fecisse Julianus, judicamus omnes inique factum vel 46 indigne: quapropter nisi idem Julianus correxerit errorem suum, et cum satisfactione eumdem clericum quem fuerat ausus ordinare revocaverit tuae plebi, contra statuta concilii faciens, contumaciae suae separatus a nobis excipiet judicium. Epigonius episcopus dixit: Aetate pater, ipsa promotione antiquissimus, vir laudabilis, frater et collega noster Victor, vult hanc petitionem generalem omnibus effici.
 
 ### XLV. Ut episcopus qui plures habet clericos ei qui eget ad ordinandum postulatus largiatur.
 
 
-[0196C] {#pl.84.0196c}
+[196C] {#pl.84.196c}
 XLV. Ut episcopus qui plures habet clericos ei qui eget ad ordinandum postulatus largiatur.
 Aurelius episcopus dixit: Sermonem meum, admittite, fratres: contingit nonnunquam ut postulentur ab ecclesiis quae praepositis egent vel presbyteris vel episcopis, et tamen memor statutorum id sequor, ut conveniam episcopum ejus atque ei inculcem, quod ejus clericus a qualibet ecclesia postuletur: sed forte in hodierno non reluctati sunt, et ne quando contingat ut reluctentur, cum fuerint a me in hac causa postulati, quem scitis multarum ecclesiarum et ordinandorum curam sustinere, justum est ergo, ut quemlibet consacerdotum conveniam cum duobus e consortio nostro vel tribus testibus: si vero indevotus exstiterit, quid censet charitas vestra faciendum? ego enim cunctarum ecclesiarum dignatione Dei, ut scitis fratres, sollicitudinem sustineo. Numidius episcopus dixit: Fuit haec semper licentia huic sedi, ut unde vellet et de cujus nomine fuisset conventus, pro desiderio cujusquam Ecclesiae, ordinaret episcopum. Epigonius episcopus dixit: Bonitas sequestrat possibilitatem, minus enim praesumis, frater, cum te bonum et clementem 47 reddis; habes enim 137 hoc in arbitrio: satis est ut satisfaciat 48 personae uniuscujusque episcopi in prima tantummodo conventione; si autem, quod licet huic sedi, vindicandum sibi fuerit arbitratus, necesse habes tu omnes ecclesias suffulcire: unde tibi non potestatem [ U., facultatem] damus, sed tuae assignamus, ut liceat voluntati tuae et semper tenere quem voles, ut praepositos plebibus vel ecclesiis constituas qui fuerint postulati, et unde voles. Postumianus episcopus dixit: Deinde qui unum habuerit, nunquid debet illi unus ipse presbyter auferri? Aurelius episcopus dixit: Sed episcopus unus esse potest, per quem dignatione divina presbyteri multi constitui possint; unus autem episcopus difficile invenitur constituendus: quapropter si necessarium episcopus quis habuerit presbyterum, et unum, ut dixisti, frater, habuerit, etiam ipsum ad promotionem dare debebit. Postumianus episcopus dixit: Ergo si habet alius abundantes [ Ae., abundanter] clericos, debet mihi alia plebs subvenire? Aurelius episcopus dixit: Sane, quomodo tu Ecclesiae alteri subveneris, persuadebitur illi qui plures habet clericos, ut unum tibi ordinandum largiatur.
 
 ### XLVI. Ut episcopus in dioecesi factus solam eam teneat plebem in qua exstitit ordinatus.
 
 
-[0197B] {#pl.84.0197b}
+[197B] {#pl.84.197b}
 XLVI. Ut episcopus in dioecesi factus solam eam teneat plebem in qua exstitit ordinatus.
 Honoratus et Urbanus episcopi dixerunt: Audivimus constitutum ut dioeceses non mereantur episcopos accipere, nisi consensu ejus sub quo fuerant constitutae; sed in provincia nostra, cum aliqui forte in dioecesi concedente eo episcopo in cujus potestate fuerant constitutae ordinati sunt episcopi, etiam dioeceses sibi vindicare: hoc et corrigi charitatis vestrae judicio et inhiberi debet de caetero. Epigonius episcopus dixit: Singulis episcopis servatum est quod decebat, ut ex massa dioecesium nulla carperetur ut proprium episcopum habuisset, nisi ipse consensum adhibuisset concedendi. Sufficiat enim si consenserit, ut eadem dioecesis permissa proprium tantum episcopum habeat, caeteras sibi non vindicet dioeceses, quae excepta de fasce multarum sola meruit honorem episcopatus suscipere. Aurelius episcopus dixit: Non dubito charitati vestrae omnium placere eum in dioecesi, concedente episcopo, qui matricem tenuit, solam eamdem retinere plebem in qua fuerit ordinatus.
 
 ### XLVII. Ut praeter Scripturas canonicas nihil in ecclesia legatur sub nomine divinarum Scripturarum.
 
 
-[0197D] {#pl.84.0197d}
+[197D] {#pl.84.197d}
 XLVII. Ut praeter Scripturas canonicas nihil in ecclesia legatur sub nomine divinarum Scripturarum.
 Sunt autem canonicae Scripturae, id est: 138 1. Genesis. 2. Exodus. 3. Leviticus. 4. Numeri. 5. Deuteronomium. 6. Jesu Nave. 7. Judicum. 8. Ruth. 9. Regnorum libri IV. 10. Paralipomenon libri II. 11. Job. 12. Psalterium Davidicum. 13. Salomonis libri V. 14. Libri XII prophetarum. 15. Esaias. 16. Jeremias. 17. Ezechiel. 18. Daniel. 19. Tobias. 20. Judith. 21. Esther. 22. Esdrae libri II. 23. Machabaeorum libri II. Novi autem Testamenti. 24. Evangeliorum libri IV. 25. Actuum apostolorum liber I. 26. Pauli apostoli Epistolae XIII; ejusdem ad Hebraeos I. 27. Petri II; Joannis III; Judae I; Jacobi I; Apocalypsis Joannis liber I. Fiunt igitur libri viginti et septem, ita ut de confirmando isto canone transmarinae Ecclesiae consulantur. Liceat etiam legi passiones martyrum, cum anniversarii dies eorum celebrantur.
 
 ### XLVIII. De baptizatis a Donatistis.
 
 
-[0198A] {#pl.84.0198a}
+[198A] {#pl.84.198a}
 XLVIII. De baptizatis a Donatistis.
 De Donatistis placuit, ut consulamus fratres et consacerdotes nostros Siricium et Simplicianum de solis infantibus qui baptizantur penes eosdem, ne quod suo non fecerunt 49 judicio, cum ad Ecclesiam Dei salubri proposito fuerint conversi, parentum illis error impediat ne promoveantur sacri altaris ministri [ U., ministerio]. Quibus insertis, Honoratus et Urbanus episcopi legati provinciae Mauritaniae Sitiphensis dixerunt: Jam dudum cum apud sanctitatem vestram allegaremus scripta, dilati sumus ea contemplatione quod fratres nostri advenire possent de Numidia legati; sed quia non parvi dies sunt quibus exspectati minime venerunt; ultra praetermittere, quae nobis mandata sunt a nostris coepiscopis non oportet; atque ideo fratres suggestionem nostram libenter admittite. De fide enim Nicaeni tractatus audivimus, verum et de sacrificiis inhibendis post prandium, ut a jejunis sicut dictum est offerantur, et tunc et nunc firmatum est.
 
 ### XLIX. De his qui nihil habentes in ecclesiis ordinantur.
 
 
-[0198C] {#pl.84.0198c}
+[198C] {#pl.84.198c}
 XLIX. 50 De his qui nihil habentes in ecclesiis ordinantur.
 Placuit ut episcopi, presbyteri, diaconi vel quicunque clerici, qui nihil habentes ordinantur, et tempore episcopatus vel clericatus sui agros vel quaecunque praedia nomini suo comparant, tanquam rerum dominicarum invasionis crimine teneantur, nisi admoniti in Ecclesiam eadem ipsa contulerint. Si autem ipsis proprie aliquid liberalitate alicujus vel successione cognationis venerit, faciant inde quod eorum proposito congruit; quod si a suo proposito retrorsum exorbitaverint 139 honore ecclesiastico indigni, tanquam reprobi judicentur.
 
@@ -538,38 +537,38 @@ Placuit ut episcopi, presbyteri, diaconi vel quicunque clerici, qui nihil habent
 L. Ut gesta concilii episcoporum subscriptionibus confirmentur.
 
 
-[0198D] {#pl.84.0198d}
+[198D] {#pl.84.198d}
 Aurelius episcopus dixit: Quoniam igitur universa arbitror fuisse tractata, si omnia cum animo vestro convenerint, sermone vestro cuncta roborate. Universi episcopi dixerunt: 140 Omnibus nobis haec placuerunt, et haec nostra subscriptione firmabimus, Et subscripserunt.
 Aurelius episcopus Ecclesiae Carthaginis huic decreto consensi, et relecto subscripsi.
 Epigonius episcopus plebis Bullensis regionis subscripsi.
 Augustinus episcopus plebis Hipponensium regionum subscripsi.
 
 
-[0199A] {#pl.84.0199a}
+[199A] {#pl.84.199a}
 Similiter et omnes episcopi quadraginta quatuor subscripserunt.
 
 ### XV CONCILIUM CARTHAGINENSE QUARTUM HABITUM AB EPISCOPIS NUMERO DUCENTIS QUATUORDECIM, AERA CCCCXXXVI, HONORIO AUGUSTO QUARTO ET EUTYCHIANO CONSULIBUS, VI IDUS NOVEMBRIS.
 
 
-[0200A] {#pl.84.0200a}
+[200A] {#pl.84.200a}
 XV CONCILIUM CARTHAGINENSE QUARTUM HABITUM AB EPISCOPIS NUMERO DUCENTIS QUATUORDECIM, AERA CCCCXXXVI, HONORIO AUGUSTO QUARTO ET EUTYCHIANO CONSULIBUS, VI IDUS NOVEMBRIS.
 
 
-[0199] {#pl.84.0199}
+[199] {#pl.84.199}
 Cum Aurelius episcopus in concilio universali Carthagine in secretario cum omnibus consacerdotibus suis consedisset, placuit cum eo cunctis qui fuerunt in eadem sancta synodo constituere haec quae ad ordines ecclesiasticos canonicis sunt necessaria disciplinis: ubi in principio constitutum est.
 
 ### I. Quales debeant ordinari episcopi.
 
 
-[0199A] {#pl.84.0199a}
+[199A] {#pl.84.199a.2}
 I. Quales debeant ordinari episcopi.
 
 
-[0199B] {#pl.84.0199b}
+[199B] {#pl.84.199b}
 Qui episcopus ordinandus est antea examinetur; igitur si natura prudens 51 est, si docibilis, si moribus temperatus, si vita castus, si sobrius, si semper suis negotiis, si hominibus affabilis, si misericors, si litteratus, si in lege Domini instructus, si in Scripturarum sensibus cautus, si in dogmatibus ecclesiasticis exercitatus, et ante omnia si fidei documenta verbis simplicibus asserat, id est Patrem, et Filium, et Spiritum sanctum, unum Deum esse confirmans, totamque in Trinitate deitatem coessentialem et consubstantialem et coaeternalem et coomnipotentem praedicans, si singulam quamque in Trinitate personam plenum Deum et totas tres personas unum Deum, si incarnationem divinam non in Patre neque in Spiritu sancto factam, sed in Filio tantum credat, ut qui erat in divinitate Dei Patris Filius ipse fieret in homine hominis matris 52 filius, Deus verus ex Patre et homo verus ex matre, carnem ex matris visceribus habens et animam humanam rationalem simul in eo, ut utriusque naturae id est homo et Deus, una persona, unus Filius, unus Christus, unus Dominus, creaturarum omnium quae sunt et auctor et dominus, et creator cum Patre et Spiritu sancto omnium creaturarum, qui passus sit vera carnis passione 53 , mortuus vera corporis sui morte, resurrexit vera carnis suae resurrectione et vera animae resumptione, in qua veniet judicare vivos et mortuos. Quaerendum etiam ab eo, si Novi 141 et Veteris Testamenti, id est, legis et prophetarum et apostolorum unum eumdemque credat auctorem et Deum, si diabolus non per conditionem sed per arbitrium factus sit malus. Quaerendum etiam ab eo, si credat hujus quam gestamus et non alterius carnis resurrectionem, si credat judicium futurum et recepturos singulos pro his quae in hac carne gesserunt vel poenas vel praemia, si nuptias non improbet, si secunda matrimonia non damnet, si carnium perceptionem non culpet, si poenitentibus reconciliatis communicet, si in baptismo omnia peccata, id est tam illud originale contractum quam illa quae voluntarie admissa sunt, dimittantur, si extra Ecclesiam catholicam nullus salvetur. Cum in his omnibus examinatus inventus fuerit plene instructus, tunc consensu clericorum et laicorum ex 54 conventu totius provinciae episcoporum, maximeque metropolitani vel auctoritate vel praesentia ordinetur episcopus, suscepto in nomine Christi episcopatu, non suae dilectioni 55 nec suis moribus 56 , sed his Patrum definitionibus adquiescens; in cujus ordinatione etiam aetas requiratur quam sancti Patres exemplo Salvatoris in praelegendis episcopis constituerunt.
 
 
-[0200B] {#pl.84.0200b}
+[200B] {#pl.84.200b}
 Dehinc disponitur qualiter ecclesiastica officia ordinentur.
 
 ### II. Qualiter consecrentur episcopi.
@@ -583,7 +582,7 @@ Presbyter cum ordinatur, episcopo eum benedicente et manum super ejus caput tene
 ### IV. Quemadmodum diaconi constituantur.
 
 
-[0200C] {#pl.84.0200c}
+[200C] {#pl.84.200c}
 IV. Quemadmodum diaconi constituantur.
 Diaconus cum ordinatur, solus episcopus qui eum benedicit manum super caput illius ponat, quia non ad sacerdotium, sed ad ministerium consecratur.
 
@@ -598,7 +597,7 @@ Acolythus cum ordinatur, ab episcopo quidem doceatur qualiter se in officio suo 
 ### VII. Qualiter exorcistae fiant.
 
 
-[0200D] {#pl.84.0200d}
+[200D] {#pl.84.200d}
 VII. Qualiter exorcistae fiant.
 Exorcista cum ordinatur, accipiat de manu episcopi libellum in quo scripti sunt exorcismi, dicente sibi episcopo: Accipe et commenda, et habeto potestatem 57 imponendi manus super energumenos, sive baptizatum, sive catechumenum.
 
@@ -606,7 +605,7 @@ Exorcista cum ordinatur, accipiat de manu episcopi libellum in quo scripti sunt 
 VIII. Qualiter lectores fiant.
 
 
-[0201A] {#pl.84.0201a}
+[201A] {#pl.84.201a}
 Lector cum ordinatur, faciat de illo verbum episcopus ad plebem indicans ejus fidem ac vitam atque ingenium; post haec spectante 58 plebe tradat ei Codicem de quo lecturus est dicens ad eum: Accipe et esto verbi Dei relator, habiturus, si fideliter et utiliter impleveris officium, partem cum eis qui verbum Dei ministraverunt.
 
 ### IX. Qualiter ostiarii.
@@ -617,7 +616,7 @@ Ostiarius cum ordinatur, postquam ab archidiacono instructus fuerit qualiter in 
 X. Qualiter psalmistae.
 
 
-[0201B] {#pl.84.0201b}
+[201B] {#pl.84.201b}
 Psalmista, id est cantor, potest absque scientia episcopi sola jussione presbyteri officium suscipere cantandi, dicente sibi presbytero: Vide quod ore cantas corde credas, ut quod corde credis operibus probes.
 
 ### XI. Qualiter virgo sanctimonialis.
@@ -632,7 +631,7 @@ Viduae vel sanctimoniales quae ad ministerium baptizandarum mulierum eliguntur, 
 ### XIII. Qualiter sponsi benedicantur.
 
 
-[0201C] {#pl.84.0201c}
+[201C] {#pl.84.201c}
 XIII. Qualiter sponsi benedicantur.
 Sponsus et sponsa cum benedicendi sunt a sacerdote, a parentibus suis vel a paranymphis offerantur, qui cum benedictionem acceperint, eadem nocte pro reverentia ipsius benedictionis in virginitate permaneant.
 
@@ -647,7 +646,7 @@ Ut episcopus vilem supellectilem et mensam ac victum pauperem habeat, et dignita
 ### XVI. Ut episcopus libros Gentilium non legat.
 
 
-[0201D] {#pl.84.0201d}
+[201D] {#pl.84.201d}
 XVI. Ut episcopus libros Gentilium non legat.
 Ut episcopi libros Gentilium non legant, haereticorum autem pro necessitate et tempore.
 
@@ -663,7 +662,7 @@ Ut episcopus tuitionem testamentorum non suscipiat.
 XIX. Ut episcopus pro rebus saecularibus non litiget.
 
 
-[0202A] {#pl.84.0202a}
+[202A] {#pl.84.202a}
 Ut episcopus nec provocatus pro rebus transitoriis litiget.
 
 ### XX. Ut episcopus tantum spiritualibus debeat esse intentus.
@@ -678,7 +677,7 @@ Ut episcopus ad synodum ire satis gravi necessitate inhibeatur, sic tamen ut in 
 XXII. Ut episcopus sine testimonio clericorum et plebis clericos non instituat.
 
 
-[0202B] {#pl.84.0202b}
+[202B] {#pl.84.202b}
 Ut episcopus absque consilio presbyterorum suorum clericos non ordinet, ita ut civium conniventiam et testimonium quaerat 59 .
 
 ### XXIII. Ut episcopus causas clericis praesentibus audiat.
@@ -696,7 +695,7 @@ Dissidentes episcopos si non timor Dei, synodus reconciliet.
 ### XXVI. Ut episcopus dissidentes concordare compellat.
 
 
-[0202C] {#pl.84.0202c}
+[202C] {#pl.84.202c}
 XXVI. Ut episcopus dissidentes concordare compellat.
 Studendum episcopo, ut dissidentes fratres sive clericos sive laicos ad pacem magis quam ad judicium cohortetur.
 
@@ -707,7 +706,7 @@ Ut episcopus de loco ignobili ad nobilem per ambitionem non transeat, nec quisqu
 ### 145 XXVIII. De damnatione episcoporum a synodo retractanda.
 
 
-[0202D] {#pl.84.0202d}
+[202D] {#pl.84.202d}
 145
 XXVIII. De damnatione episcoporum a synodo retractanda.
 Irritam esse injustam episcoporum damnationem; idcirco a synodo retractandam.
@@ -723,7 +722,7 @@ Caveant judices Ecclesiae ne absente eo cujus causa ventilatur sententiam profer
 ### XXXI. Qualiter ab episcopo res Ecclesiae habeantur.
 
 
-[0203A] {#pl.84.0203a}
+[203A] {#pl.84.203a}
 XXXI. Qualiter ab episcopo res Ecclesiae habeantur.
 Ut episcopus rebus Ecclesiae tanquam commendatis non tanquam propriis utatur.
 
@@ -739,7 +738,7 @@ Episcopi vel presbyteri, si causa visitandae ecclesiae alterius episcopi ad eccl
 XXXIV. De privato consessu presbyteri cum episcopo.
 
 
-[0203B] {#pl.84.0203b}
+[203B] {#pl.84.203b}
 Ut episcopus quolibet loco sedens stare presbyterum non patiatur.
 
 ### XXXV. De consessu presbyteri cum episcopo in ecclesia.
@@ -754,7 +753,7 @@ Presbyteri qui per dioeceses ecclesias regunt, non a quibuslibet episcopis, sed 
 XXXVII. De obedientia diaconorum erga presbyteros.
 
 
-[0203C] {#pl.84.0203c}
+[203C] {#pl.84.203c}
 Diaconus ita se presbyteri ut episcopi ministrum esse cognoscat.
 
 ### XXXVIII. Ut diaconus eucharistiam presbyteri jussu ministret.
@@ -773,7 +772,7 @@ Ut diaconus in conventu presbyterorum interrogatus loquatur.
 XLI. Ut diaconus tempore tantum officii albam induat.
 
 
-[0203D] {#pl.84.0203d}
+[203D] {#pl.84.203d}
 Ut diaconus tempore tantum oblationis et lectionis alba utatur.
 
 ### XLII. De clericis qui pro fide tentati sunt.
@@ -788,7 +787,7 @@ Christianum catholicum qui pro catholica fide tribulationes patitur omni honore 
 XLIV. De tonsura clericorum.
 
 
-[0204A] {#pl.84.0204a}
+[204A] {#pl.84.204a}
 Clericus nec comam nutriat, nec 63 barbam radat.
 
 ### XLV. De habitu clericorum.
@@ -812,7 +811,7 @@ Clericus, qui non pro emendo aliquid in nundinis vel in foro deambulat, ab offic
 XLIX. De vigiliis clericorum.
 
 
-[0204B] {#pl.84.0204b}
+[204B] {#pl.84.204b}
 Clericus, qui absque corpusculi sui inaequalitate vigiliis deest, stipendio privatus excommunicetur.
 
 ### L. De clericis ab officio declinantibus.
@@ -834,7 +833,7 @@ Omnes clerici qui ad operandum invalidi sunt et artificiola et litteras discant.
 ### LIV. De clericis invidis.
 
 
-[0204C] {#pl.84.0204c}
+[204C] {#pl.84.204c}
 LIV. De clericis invidis.
 Clericus invidens fratrum profectibus donec in vitio est non promoveatur.
 
@@ -853,7 +852,7 @@ Clericus maledicus maximeque in sacerdotibus, cogatur ad postulandam veniam; si 
 ### LVIII. De clericis frequenter litigantibus.
 
 
-[0204D] {#pl.84.0204d}
+[204D] {#pl.84.204d}
 LVIII. De clericis frequenter litigantibus.
 Ejus qui frequenter litigat et ad accusandum facilis est testimonium nemo absque gravi examine recipiat.
 
@@ -865,7 +864,7 @@ Discordantes clericos episcopus vel ratione vel potestate ad concordiam trahat: 
 LX. De clericis turpiloquis vel vagis.
 
 
-[0205A] {#pl.84.0205a}
+[205A] {#pl.84.205a}
 Clericum scurrilem et verbis turpibus jocularem ab officio retrahendum.
 
 ### LXI. De clericis per creaturas jurantibus.
@@ -887,7 +886,7 @@ Qui dominico die studiose jejunat non credatur catholicus.
 ### LXV. De pascha uno tempore celebranda.
 
 
-[0205B] {#pl.84.0205b}
+[205B] {#pl.84.205b}
 LXV. De pascha uno tempore celebranda.
 Paschae solemnitas uno die et tempore celebranda.
 
@@ -907,7 +906,7 @@ Ex poenitentibus quamvis bonus clericus non ordinetur: si per ignorantiam episco
 ### LXIX. De episcopis damnatis .
 
 
-[0205C] {#pl.84.0205c}
+[205C] {#pl.84.205c}
 LXIX. De episcopis damnatis 67 .
 Simili sententiae subjacebit episcopus si sciens ordinaverit clericum eum qui viduam aut repudiatam uxorem habuit vel secundam.
 
@@ -927,7 +926,7 @@ Cum haereticis neque orandum neque psallendum.
 LXXIII. De his qui communicaverint cum excommunicato.
 
 
-[0205D] {#pl.84.0205d}
+[205D] {#pl.84.205d}
 Qui communicaverit vel oraverit cum excommunicato, sive clericus sive laicus, excommunicetur.
 
 ### LXXIV. De poenitentium lege.
@@ -942,7 +941,7 @@ Ut negligentiores poenitentes tardius recipiantur.
 LXXVI. De poscentibus poenitentiam si postea obmutescant.
 
 
-[0206A] {#pl.84.0206a}
+[206A] {#pl.84.206a}
 Is qui poenitentiam in infirmitate positus petit, si casu dum ad eum sacerdos invitatus venit, oppressus infirmitate obmutuerit vel in phrenesim versus fuerit, dent testimonium qui eum audierunt et accipiat poenitentiam; 150 et si continuo creditur moriturus, reconcilietur per manus impositionem et infundatur ori ejus eucharistia: si supervixerit, admoneatur a supradictis testibus petitioni suae satisfactum, et subdatur statutis poenitentiae legibus, quandiu sacerdos qui poenitentiam dedit probaverit.
 
 ### LXXVII. De poenitentibus.
@@ -953,7 +952,7 @@ Poenitentes qui in infirmitate sunt viaticum accipiant.
 LXXVIII. Item de poenitentibus.
 
 
-[0206B] {#pl.84.0206b}
+[206B] {#pl.84.206b}
 Poenitentes qui in infirmitate viaticum eucharistiae acceperint non se credant absolutos sine manus impositione, si supervixerint.
 
 ### LXXIX. De poenitentibus si casu aliquo moriantur.
@@ -972,7 +971,7 @@ Mortuos ecclesiae poenitentes efferant et sepeliant.
 LXXXII. Ut poenitentes semper genua flectant.
 
 
-[0206C] {#pl.84.0206c}
+[206C] {#pl.84.206c}
 Poenitentes etiam diebus remissionis genua flectant.
 
 ### LXXXIII. De senibus ecclesiae honorandis.
@@ -990,7 +989,7 @@ Baptizandi nomen suum dent, et dum sub abstinentia vini et carnium ac manus impo
 ### LXXXVI. Ut nuper baptizati caste vivant.
 
 
-[0206D] {#pl.84.0206d}
+[206D] {#pl.84.206d}
 LXXXVI. Ut nuper baptizati caste vivant.
 Neophyti aliquandiu et lautioribus epulis et spectaculis vel conjugalibus 69 abstineant.
 
@@ -1002,7 +1001,7 @@ Catholicus qui causam 70 sive justam sive injustam ad judicium alterius fidei ju
 LXXXVIII. De his qui ecclesia praetermissa ad spectacula pergunt.
 
 
-[0207A] {#pl.84.0207a}
+[207A] {#pl.84.207a}
 Qui die solemni praetermisso ecclesiae conventu ad spectacula vadit, excommunicetur.
 
 ### LXXXIX. De auguriis et incantationibus.
@@ -1024,7 +1023,7 @@ Energumenis in domo Dei assidentibus victus quotidianus per exorcistas opportuno
 ### XCIII. De discordantium oblationibus.
 
 
-[0207B] {#pl.84.0207b}
+[207B] {#pl.84.207b}
 XCIII. De discordantium oblationibus.
 Oblationes dissidentium fratrum neque in sacrario neque in gazophylacio recipiantur.
 
@@ -1044,7 +1043,7 @@ Quaerendum in judicio cujus sit conversationis et fidei is qui accusat et is qui
 ### XCVII. De religiosis feminis.
 
 
-[0207C] {#pl.84.0207c}
+[207C] {#pl.84.207c}
 XCVII. De religiosis feminis.
 Vir qui religiosis feminis praeponendus est ab episcopo loci probetur.
 
@@ -1067,7 +1066,7 @@ Viduae adolescentes, quae corpore debiles sunt, sumptu Ecclesiae cujus viduae su
 ### CII. De clericis et viduis.
 
 
-[0207D] {#pl.84.0207d}
+[207D] {#pl.84.207d}
 CII. De clericis et viduis.
 Ad reatum episcopi pertinet vel presbyteri qui parochiae praeest, si sustentandae vitae praesentis causa adolescentiores viduae vel sanctimoniales clericorum familiaritatibus subjiciantur.
 
@@ -1079,13 +1078,13 @@ Viduae quae stipendio Ecclesiae sustentantur tam assiduae in Dei opere esse debe
 CIV. De viduis quae professam continentiam praevaricaverunt.
 
 
-[0208A] {#pl.84.0208a}
+[208A] {#pl.84.208a}
 Sicut bonum est castitatis praemium, ita et majore observantia et praeceptione constituendum 71 est, ut si quae viduae, quamlibet adhuc in minoribus annis positae et immatura aetate a viro relictae, se devoverint Deo et veste laicali abjecta sub testimonio episcopi et Ecclesiae religioso habitu apparuerint, postea vero ad nuptias saeculares transierint, secundum apostolum Paulum damnationem habebunt, quoniam fidem castitatis 153 quam Deo voverunt irritam facere ausae sunt. Tales ergo personae sint a Christianorum communione alienae, quae etiam nec in convivio cum Christianis communicent: nam si adulterae conjuges reatu sunt suis viris obnoxiae, quanto magis viduae quae Deo religiositatem voverant crimine adulterii notabuntur, si devotionem quam spontanee Deo obtulerunt libidinosa voluptate corruperint atque ad secundas nuptias transitum fecerint? quae etsi violentia irruente ab aliquo praereptae fuerint, ac postea delectatione libidinis permanere in conjuginm raptori vel violento viro consenserint, damnationi superius comprehensae teneantur obnoxiae: de talibus enim sic ait Apostolus: Cum enim luxuriatae fuerint nubere volunt, habentes damnationem quia primam fidem irritam fecerunt.
 
 ### CV. De contemptoribus Ecclesiae.
 
 
-[0208B] {#pl.84.0208b}
+[208B] {#pl.84.208b}
 CV. 72 De contemptoribus Ecclesiae.
 
 ### XVI CONCILIUM CARTHAGINENSE QUINTUM HABITUM AB EPISCOPIS NUMERO SEPTUAGINTA TRIBUS, AERA CCCCXXXVIII. POST CONSULATUM FLAVII STILICONIS VIRI CLARISSIMI, DIE XVII KALENDAS JULIAS.
@@ -1264,5 +1263,5 @@ Revera invenitur ex Christianis fieri schismaticos plerumque irrationabiles, qui
 ### XXVII. De episcopis qui post acta Carthaginensi synodo retenti sunt ad reliqua peragenda.
 
 
-[84] {#pl.84.84}
+[84] {#pl.84.84.2}
 Deerat episcoporum numerus in Codice Lucensi, qui in reliquis cum A. conveniebat. Ex Ae., B. R., T. 1, 2, U., G. In A. et E. 3, resedisset. In Ae., B. R., E. 3, T. 1, 2, nomina episcoporum in casu ablativo locata sunt; Felice, Fortunatiano, etc. T. 1, 2, malis schismatis. T. 1, 2, Constantino. In Codicibus: rebaptidiationis. Aliis vero locis quidam Codices rebaptizatio, quidam rebaptidiatio scribere solent: atque in uno eodemque Codice diversam hujus vocis scripturam reperire fas erit. Ae, B. R., T. 1, 2, U., G., dixerunt: Absit, absit. Ex Ae., T. 2, U., G. In A. et reliquis: communionem. U. G., a nobis sic confirmatum aut statutum est. Ae., B. R., T. 1, U., G., concessum habeat. In Codicibus . . . . . non accedant. U., et nemo . . . . . accedet. Ex reliquis Codicibus desumpta haec lectio. In A., ut clericis et laico consulentes. Ex U. in A. et reliquis, ratiocinia si actus: additur itaque si quod redundare visum est. Ae.. Mettucanensis. T. 2., Metun canonensis. U., G., Met Tuncanensis. U., Avaritiam et cupiditatem. Ex Ae. In A. et reliquis: quis nemo dubitet. Ae. B. R., T. I, Magirensis. U., Margiensis. Ex reliquis praeter A., in quo desunt verba: et computare communem injuriam. In A. deest vox diversarum, quae ex caeteris Codicibus desumpta est. T. 1, 2, U., G., concilium. U., totum charitatis vinculum persuadet. Ae., B. R., T. 1, 2, U., ut. U., episcopus omnibus dixit. U., agendam id est missam celebraverit. U., cognoscitur, sanctitas vestra quid sibi in hoc profert? T. 1, 2, optamus fieri. B. R. T., 1, 2, plurimos congregare episcopos, ne. T. 1, alienam exercere praesumat. In omnibus codicibus Abziritanus, cum antea Abdiritanum scripsissent. U., G., consultu metropolitani. B. R., T. 1, 2, manantibus. Ae., B. R., T. 1, 2, U., ordinare debebunt episcopum. Ae., numero quadraginta octo. Ae., B. R., T. 1, 2, aera CCCCXXXV. Ae., B. R., T. 1, 2, U., comprovinciales. G., veniat vel clericus. T. 1, 2, episcopus vel clericus priusquam. T. 1, 2, G., verum tandiu. Ae., B. R., T. 1, 2, U., in dioecesi collegam suum. In A., E. 3, invenitur nota marginalis: id est altare. Ex U. In A. et reliquis: pro monasterio. U., cum voluntates eorum testimonium sui periculo proprio dixerint, baptizentur. Ex omnibus Codicibus. In A., ultimis. B. R., T. 1, 2, G., Vazaritani. Ae., B. R., T. 1, 2, atque. Ae., B. R., E, 3, T, 1, 2, U., clementem omnibus reddis. G., arbitrio, id est, ut satisfacias. Ex U. In A. et reliquis: fecerunt in judicio. In Codice B. R., T. 1, 2, et U., deest canon hic U., ante examinetur, si natura prudens. Ae., in hominis natura matris. U., vera carnis morte. Ae., B. R., U., et. Ae. B. R., T. 1, 2, U., G., delectationi. Ae., E. 3, U., motibus. Ae., et commendatam habeto potestatem. T. 2, U., exspectante. Ae., conniventia et testimonium requiratur. U. G., clericorum plebiumque . . . . . . nisi clericorum et plebium praesentia confirmetur. Ae., B. R., U., impegerit. Ex U. In A. et reliquis: clericum inter tentationes ab officio suo incubantem. Ex B. R., E. 3, T. 1, 2, U., G. In A.: barbam namque radicitus radat. In Ae., barbam neque radicitus abradat. Ex Ae., B. R., T. 1, 2, U., G. In A., E. 3, quolibet. Ae., B. R., E. 3, T. 1, 2, U., G., clericum inter epulas cantantem supradictae sententiae severitate coercendum. In reliquis, praeter A., Ut ex poenitentibus ordinatus clericus deponatur. In reliquis, praeter A., Ut episcopus viduae vel repudiatae maritum ad clerum promovens deponatur. In reliquis, praeter A., Ut clericus haereticorum convivia vel consortia fugiat. Ae., spectaculis conjugalibus. Ae., B. R., T. 1, 2, U., G., causam suam. Ae., B. R., E. 3, U., custodiendum. Ex U. et G. desumptus est hic canon, qui deest in reliquis Codicibus. T. 2., Hipponae regiensis. U. Hipponae regiae. U., subscripserunt simul cum his CCCCXIV. U., in subsequentibus definita sunt. In Ae., B. R., T. 1, 2, U., desunt verba: honore amisso. Ex caeteris Codicibus desumpta sunt verba: testentur, neque ipsi sunt, quae desunt in A. Ex caeteris Codicibus desumpta sunt verba: competenter occurrant, quae desunt in A. Ae., B. R., T. 1, 2, U., tractoria . . . . . . tractoriae. Hic et sequentes tituli ad marginem in A. depicti sunt; nonnunquam vero cum in textum inserti sint periodum truncare videntur. Ae., B. R., U., G., Et cum dixisset, Faustinus. Ae., B. R., agenda sunt subsequantur. Daniel. U., agenda sunt, subsequentur. Daniel. Ae., B. R., T. 1, 2, adhuc tamen me movet. Ex reliquis praeter A., in quo, renovari. Ae., B. R., T. 1, U., hoc inveniri possit. T. 2, inveniri poterit. In omnibus Codicibus: pro id ipsum concilium. Ex concilio Sardicensi, titulo 7. Ae., B. R., presbyterem. Ex concilio Sardicensi, titulo 17. Ae., E. 3, U., frater. Amen. Ae., B. R., t. 1, 2, U., harum. Ae., B. R., T. 1, 2, U., Dominis sanctis merito beatissimis fratribus. Ae., B. R., U., fratres. Amen. Ae., T. 1, 2, G., die VII. B. R., die VI. Ae., non factum, homousion Patri, hoc est ejusdem. Ae., sunt quae in coelo et quae in terra. Ae., qui propter nostram salutem descendit. In reliquis, praeter A., De commanentibus cum mulieribus. In reliquis praeter A., thiam aut eas solas. Ex Ae. In A., B. R., E. 3, spondentibus praescripta. T. 1, 2, per scripturas. G., per scripta. In hac voce haberi facta perperam in omnibus Codicibus divisio velut quintum inter et sextum numerum, cum in textum nota marginalis De concilio celebrando fuerit introducta. U., G., hoc non praejudicante canone ecclesiastico. Ae., B. R., E. 3, U., G., aut. Ex Ae., B. R. In A. et reliquis Codicibus: potuerunt. In omnibus Codicibus: jam dolo: quae postrema vox ut redundans expuncta est. Omnes Codices: in pravitate; deest forte ejus, aut in probitate legendum, ut in excusis et in Graeca versione. Ex Ae., B. R. In A. Ugrensi. T. 2, Verensi. Ex Ae., B. R., E. 3, U. et G. In A., Utenensi. In T. 1, 2, Utinensi. Ae., B. R., E. 3, U., G., Orreoceliorum. Ae., B. R., T. 1, Moptensis. Ae., B. R., Aziparitanus U., G., Nunellus. T. 2, Rusugumensis. U., G., Gunmensis. Ex reliquis codicibus praeter A in quo desunt verba: in oratione. Ex Ae., B. R., E. 3, T. 1. In A., T. 2, U., G., sententia. Desumptum est hoc concilium ex Codice Ae., cum desit in A. et reliquis. Collatum est etiam cum optimae notae Codice qui in Bibliotheca Regia asservatur sub hoc titulo: Opuscula sancti Martini Dumiensis; cujus et variantes lectiones littera D. notabimus. D. proconsulibus gloriosissimis Honorio et Constantio secundo. Ex D. In Ae., Diversi. D., pro alicujus morbidae ovis afflatu.

@@ -1,17 +1,17 @@
 ---
-id: pl.147.5097
-sigla: pl.147.charter-on-prayers
+id: pl.147.5097.la
+work: pl.147.5097
 title: "Charter on prayers"
-work: "Charter on prayers"
 creator: "Gerald of La Sauve-Majeure"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147–1079C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5097.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Charter on prayers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Gerald of La Sauve-Majeure  
 **Series**: PL 147  
 **Columns**: 147–1079C  
-
 [147] {#pl.147.147}
 Charta de precibus
 S. GERALDI ABBATIS CHARTA De precibus pro fratribus suae congregationis et aliis sibi confoederatis faciendis. ( Circa annum 1091.)(Dom MARTEN., Thesaurus Anecdot., tom. I, col. 255 ex Silvae-Majoris chartario seu ex Necrologio.)

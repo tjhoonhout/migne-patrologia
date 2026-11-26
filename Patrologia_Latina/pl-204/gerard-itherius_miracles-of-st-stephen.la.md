@@ -1,17 +1,17 @@
 ---
-id: pl.204.5105
-sigla: pl.204.miracles-of-st-stephen
+id: pl.204.5105.la
+work: pl.204.5105
 title: "Miracles of St. Stephen"
-work: "Miracles of St. Stephen"
 creator: "Gerard Itherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5105.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Miracles of St. Stephen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Gerard Itherius  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Miracula S. Stephani
 GERARDUS DEI GRATIA GRANDIMONTENSIS PRIOR VII.
@@ -276,5 +275,5 @@ XXXV. Item aliud miraculum.
 Accidit eodem tempore, circa festivitatem B. Lucae evangelistae, apud vicum S. Juniani in territorio Lemovicensi, miraculum gloriosum tali modo: Iterius de Monte-Valerii, de quo mentionem superius fecimus, quem Dominus Deus omnipotens ipso anno, per virtutem vivificae crucis et ob amorem beati Stephani confessoris, de ergastulo carceris liberaverat, ex improviso lethargico morbo invaditur, et fere usque ad mortem deducitur. Flebant igitur sui, et omnes nati ejus, eo quod viderent omnes tali ac tanta eum invaletudine laborare. Jam enim desperabant de vita ipsius et incolumitate sui corporis. Et quid plura? dirigunt ad nos nuntios, quatenus orationibus nostris apud Deum et B. Stephanum ei auxilium conferremus. Audientes siquidem invaletudinem sui corporis, graviter affligimur. Erat enim amicus noster atque consanguineus, genere quoque atque nobilitate perspicuus. Unde fratres in unum convocantes, et rem ipsam eisdem significantes, injunximus ut pro eo orarent, et auxilium a Domino postularent, quatenus, intercedente beato Stephano confessore sanctissimo, Deus et Dominus noster ei auxilium de supernis conferre dignaretur. Postmodum vero veloci cursu nuntium nostrum cum ferculis aegrotanti necessariis mittere curavimus. Cumque domum aegroti festinus intraret, invenit eum jam positum in cinere et cilicio, ut moris est Christianis mori, amicos ejus ejulantes ac flentes, et exsequias praeparantes, clericosque psalmos psallentes et canentes. Jacebat siquidem quasi mortuus, nihil penitus videns, neque audiens. Erat enim vigilia Omnium Sanctorum. Convocans eum cum magno clamore nuntius praedictus, et cum magno ejulatu, coepit ei dicere: « Domine Iteri, ecce adsum nuntius domini prioris Grandimontis, obsecro vos pro amore ipsius, et pro dilectione quam erga eum habetis, quatenus in corde vestro, si tamen ore non potestis, orationem fundatis ad Dominum, quatenus pro amore et honore beati Stephani confessoris vos ex hac invaletudine relaxare dignetur. » Et quid dicam? ad vocem et admonitionem hujus nuntii infirmus ille coepit eum in corde invocare, et, prout poterat, beato Stephano supplicabat. Tunc omnes qui astabant similiter pro eodem orationem ad Dominum fundere non cessabant, et B. Stephanum oratione assidua deprecabantur, ut pro ipso festinanter oraret. Facta autem oratione diutius ab omnibus, infirmus repente sanatur, vultus ejus in melius commutatur, laetus efficitur. Ita siquidem ut vestigium invaletudinis in ipsius corpore penitus non remaneret. Et qui prius flebant amici ejus, modo laetantur, eique congratulantur, et facta est laetitia magna et exsultatio in illa domo die illo et deinceps. Postea vero venit sanus effectus et alacer in Grandimonte tumulum beati Stephani visitare, et ei gratias referre pro duplicato beneficio sanitatis, et liberatione carceris facta in spatio parvi temporis.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Obiit anno 1189 apud Chainonem sepultus in ecclesia Fontis Ebraldi. Beneventum erat monasterium ordinis S. Augustini, duabus ab urbe Lemovica distans leucis, cujus reditus anno 1693 ecclesiae Quebecensi attributi sunt. Solemniacum vicus duabus a Lemovicis dissitus leucis, ubi habetur monasterium ordinis S. Benedicti a sancto Eligio fundatum.

@@ -1,17 +1,17 @@
 ---
-id: pl.151.3591
-sigla: pl.151.diplomas
+id: pl.151.3591.la
+work: pl.151.3591
 title: "Diplomas"
-work: "Diplomas"
 creator: "Chuonradus II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1082A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3591.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Chuonradus II  
 **Series**: PL 151  
 **Columns**: 151–1082A  
-
 [151] {#pl.151.151}
 Diplomata
 CHUONRADI II IMP. DIPLOMATA.

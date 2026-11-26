@@ -1,17 +1,17 @@
 ---
-id: pl.002.3927
-sigla: pl.2.fragment
+id: pl.002.3927.la
+work: pl.002.3927
 title: "Fragment"
-work: "Fragment"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2–1136B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3927.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Fragment
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: The Editors  
 **Series**: PL 2  
 **Columns**: 2–1136B  
-
 [2] {#pl.2.2}
 Fragmentum
 FRAGMENTUM. In quo discreparet a Psychicis Tertullianus montanista.

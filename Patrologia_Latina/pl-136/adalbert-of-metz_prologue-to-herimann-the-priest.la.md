@@ -1,17 +1,17 @@
 ---
-id: pl.136.41
-sigla: pl.136.prologue-to-herimann-the-priest
+id: pl.136.41.la
+work: pl.136.41
 title: "Prologue to Herimann the Priest"
-work: "Prologue to Herimann the Priest"
 creator: "Adalbert of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136–1312C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/41.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Prologue to Herimann the Priest
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Adalbert of Metz  
 **Series**: PL 136  
 **Columns**: 136–1312C  
-
 [136] {#pl.136.136}
 Prologus ad Herimannum presbyterum
 INCIPIT PROLOGUS ADALBERTI LEVITAE AD HERIMANNUM PRESBYTERUM In quo promittit subnectendum ei opusculum excerptum « quasi lilia candentia a Moralibus quae B. Gregorius Spiritu sancto afflatus luculentissimo sermone disseruit . » (Apud Marten., Anecdot. tom. I, pag. 84.)

@@ -1,17 +1,17 @@
 ---
-id: pg.158.2727
-sigla: pg.158.table-of-michael-glykas-michaelis-glycæ-tabula
+id: pg.158.2727.grc
+work: pg.158.2727
 title: "Table of Michael Glykas (Michaelis Glycæ Tabula)"
-work: "Table of Michael Glykas (Michaelis Glycæ Tabula)"
 creator: "Michael Glycas"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 158"
+authority-type: father
+edition: "PG 158"
 columns: "1–5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2727.xml)"
 status: current
-anchors: "sigla.reference — {#pg.158.colN}"
+anchors: "migne-column — {#pg.158.colN}"
 ---
 
 # Table of Michael Glykas (Michaelis Glycæ Tabula)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.158.colN}"
 **Author**: Michael Glycas  
 **Series**: PG 158  
 **Columns**: 1–5  
-
 [1] {#pg.158.1}
 ΤΟΥ ΚΥΡΟΥ
 ΜΙΧΑΗΛ ΓΛΥΚΑ

@@ -1,17 +1,17 @@
 ---
-id: pl.112.7797
-sigla: pl.112.commentary-on-the-canticles
+id: pl.112.7797.la
+work: pl.112.7797
 title: "Commentary on the Canticles"
-work: "Commentary on the Canticles"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112–1165A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7797.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Commentary on the Canticles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112–1165A  
-
 [112] {#pl.112.112}
 Commentaria in Cantica
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI COMMENTARIA IN CANTICA QUAE AD MATUTINAS LAUDES DICUNTUR.

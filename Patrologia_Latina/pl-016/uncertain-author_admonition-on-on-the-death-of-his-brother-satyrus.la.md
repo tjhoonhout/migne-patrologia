@@ -1,17 +1,17 @@
 ---
-id: pl.016.661
-sigla: pl.16.admonition-on-on-the-death-of-his-brother-satyrus
+id: pl.016.661.la
+work: pl.016.661
 title: "Admonition on On the Death of His Brother Satyrus"
-work: "Admonition on On the Death of His Brother Satyrus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/661.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Admonition on On the Death of His Brother Satyrus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Uncertain author  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 Admonitio
 IN LIBROS DUOS DE EXCESSU FRATRIS SATYRI ADMONITIO.
@@ -42,5 +41,5 @@ Antiqui moris fuit apud Athenienses, ut qui pro patria fortiter dimicando occubu
 Admonebimus, antequam de tabula manus tollatur, Dungalum a librariis quibusdam, qui ob nonnullam argumenti affinitatem librum de Paradiso his duobus libris una descripserunt, deceptum, eumdem librum tamquam tertium de Morte Satyri allegavisse, in quo ipsum graviter allucinasse nemo non videat. Quod autem ad epitaphium ab eo memoratum, haec ejus verba sunt Ambrosio nostro (Loc. sup. cit.) non plane indigna: Uranio Satyro supremum frater honorem 1 Martyris ad laevam detulit Ambrosius. Haec meriti merces, ut sacri sanguinis humor Finitimas penetrans alluat exuvias.
 
 
-[16] {#pl.16.16}
+[16] {#pl.16.16.2}
 Sancti Victoris videlicet.

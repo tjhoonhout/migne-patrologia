@@ -1,17 +1,17 @@
 ---
-id: pl.064.3276
-sigla: pl.64.on-the-trinity
+id: pl.064.3276.la
+work: pl.064.3276
 title: "On the Trinity"
-work: "On the Trinity"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3276.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # On the Trinity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Boethius  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 De Trinitate
 QUOMODO TRINITAS UNUS DEUS AC NON TRES DII. AD Q. AUR. MEMM. SYMMACHUM V. C. ET ILLUSTRISSIMUM EXCONSULEM ORD. ATQUE PATRICIUM SOCERUM SUUM.
@@ -84,5 +83,5 @@ Sed quoniam nulla relatio ad seipsum referii potest, idcirco quod ea secundum se
 Se de proposita quaestione satis dictum est. Nunc vestri normam judicii exspectat subtilitas quaestionis: quae utrum recte decursa sit, an minime, vestrae statuit pronuntiationis auctoritas. Quod si sententiae, fidei fundamentis sponte firmissimae, opitulante gratia divina, idonea argumentorum adjumenta praestitimus, illuc perfecti operis laetitia remeabit, unde venit effectus. Quod si ultra se humanitas nequivit ascendere, quantum imbecillitas subtrahit, vota supplebunt.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 Titulum hunc integrum ex bibl. Regiae vetustiori et ex S Victo is optimae fidei codd. descripsimus et praefiximus, qui ex omnibus scripturam hanc soli retinuerant.

@@ -1,17 +1,17 @@
 ---
-id: pl.204.3194
-sigla: pl.204.against-the-waldensian-sect
+id: pl.204.3194.la
+work: pl.204.3194
 title: "Against the Waldensian Sect"
-work: "Against the Waldensian Sect"
 creator: "Bernardus Fontis Calidi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3194.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Against the Waldensian Sect
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Bernardus Fontis Calidi  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Adversus Waldensium sectam
 ADVERSUS WALDENSIUM SECTAM LIBER(GALLAND., Vet. Patr. Biblioth., XVI, 520)
@@ -28,121 +27,121 @@ ADVERSUS WALDENSIUM SECTAM LIBER(GALLAND., Vet. Patr. Biblioth., XVI, 520)
 PROLOGUS.
 
 
-[0793A] {#pl.204.0793a}
+[793A] {#pl.204.793a}
 I. Sanctae Romanae Ecclesiae praesidente domino Lucio 1 , inclytae recordationis; subito extulerunt caput novi haeretici, qui quodam praesagio futurorum sortiti vocabulum, dicti sunt Valdenses; nimirum a Valle densa; eo quod profundis et densis errorum tenebris involvantur. Hi, quamvis a praefato summo pontifice condemnati, virus suae perfidiae longe, lateque per orbem temerario ausu evomuerunt.
 II. Ea propter contra eos pro Ecclesia Dei dominus Bernardus Narbonensis archiepiscopus, rengione et Dei honestate insignis, zelans legem Dei, se fortem murum opposuit. Accitis itaque pluribus tam clericis quam laicis, religiosis ac saecularibus, ad judicium vocavit. Quid plura? Causa diligentissime investigata, condemnati sunt.
 
 
-[0794A] {#pl.204.0794a}
+[794A] {#pl.204.794a}
 III. Nihilominus tamen postea, et clam et publice semen suae nequitiae spargere ausi sunt. Unde rursum, quamvis ex abundanti, ad disceptationem vocati sunt 2 , per quosdam tam clericos quam laicos. Et, ne lis diutius protraheretur, electus est ab utraque parte judex quidam sacerdos, Raimundus scilicet de Daventria; vir siquidem religiosus ac timens Deum, nobilis genere, sed conversatione nobilior.
 
 
-[0795A] {#pl.204.0795a}
+[795A] {#pl.204.795a}
 IV. Assignata igitur die causae adveniente, congregatis invicem partibus, aliisque quam plurimis clericis et laicis, de quibusdam capitulis, in quibus male sentiebant, a veris Catholicis accusati sunt: eisque per singula respondentibus, hinc inde diu disputatum est, et ab utraque parte multae productae auctoritates. Auditis igitur partium allegationibus; praefatus judex per scriptum definitivam dedit sententiam, et haereticos esse in capitulis, de quibus accusati fuerant, pronuntiavit.
 V. Quibus autem auctoritatibus vel rationibus suam assertionem defenderent; quidve eis a nobis Catholicis responsum sit; aut quibus Scripturarum testimoniis fidem tueremur Catholicam, praesenti inteximus opusculo; adjectis etiam quibusdam aliis tractatibus contra alias haereses. Haec autem omnia fecimus maxime ad instruendos, vel commonendos quosdam clericos, qui vel imperitia, vel librorum inopia laborantes, hostibus veritatis non resistendo, facti sunt in offensionem et scandalum fidelibus, quibus praesunt. Eos namque in fide Catholica non roborant, nec alimentis sanctarum Scripturarum reficiunt. Unde quasi jejuni in via praesentis saeculi, viribus spiritualibus destituti deficiunt, ne ad patriam, scilicet paradisum, valeant remeare. Justa quidem est causa majoris mali praescripti, dejici a caulis ovium Christi lupos rapaces, id est daemones haereticos et tyrannos, nec voce praedicationis, nec baculo disciplinae seu severitatis.
 
 
-[0795C] {#pl.204.0795c}
+[795C] {#pl.204.795c}
 VI. Suscipiant igitur, quaeso, a nostra parvitate, si placet, exiguum munus hujus opusculi, mandentque memoriae auctoritates sanctorum Patrum, ut, miserante Deo, habeant arma impenetrabilia contra rectores tenebrarum, contra fabulatores mendacii, contra cultores perversorum dogmatum, id est daemones haereticos; quatenus Dei gratia praevia, et de ipsis valeant triumphare, et pro regimine atque doctrina subjectorum a summo pastore immarcescibilem gloriae coronam percipere mereantur.
 
 ### CAPUT PRIMUM. Est contra hoc, quod dicunt, Non esse obediendum summo pontifici, aliisve praelatis.
 CAPUT PRIMUM. Est contra hoc, quod dicunt, Non esse obediendum summo pontifici, aliisve praelatis.
 
 
-[0795D] {#pl.204.0795d}
+[795D] {#pl.204.795d}
 I. In primis igitur arguuntur de inobedientia; quia scilicet non obediunt Ecclesiae Romanae, quae plenitudinem habet potestatis ligandi et solvendi, et dignitatem caeteras Ecclesias dispensandi.
 II. Praeterea, nec episcopis, nec sacerdotibus obtemperant; cum, teste beato Gregorio, locum discipulorum Christi habeant episcopi, et auctoritatem ligandi et solvendi, qui locum regiminis sortiuntur. Hac ergo auctoritate Romana Ecclesia, caeterique episcopi, utpote quibus dictum est: « Quodcunque alligaveritis super terram, erit ligatum et in coelo; et quodcunque solveritis super terram, erit solutum et in coelis (Matth. XVI) , » praefatos haereticos excommunicationis vinculo innodarunt: « In promptu habentes, » cum Apostolo, « ulcisci omnem inobedientiam (II Cor. X) .--Nihil autem, » ut ait Augustinus super Joannem, « sic debet formidare Christianus, quam separari a corpore Christi. » Si enim separatur a corpore Dei, non est membrum ejus, non vegetatur Spiritu ejus. « Quisquis autem, » inquit Apostolus, « non habet spiritum Christi, hic non est ejus (Rom. VIII) . » Item illud de verbis Apostoli: « Omnis Christianus, dilectissimi, qui a sacerdotibus excommunicatur, Satanae tradi dicitur. Quomodo? scilicet, quia extra Ecclesiam est diabolus; sicut in Ecclesia Christus. Ac per hoc quasi diabolo traditur, qui ab ecclesiastica communione removetur. Unde illos, quos tunc Apostolus Satanae traditos esse praedicat, excommunicatos a se esse demonstrat. » Hinc est etiam, quod idem Apostolus ait ad Thessalonicenses: « Si quis non obedierit verbo nostro per epistolam, hunc notate; et ne commisceamini cum illo, ut confundatur (II Thess. III) . » Ecce Apostolus mandat inobedientem sibi reprehendi, et a caeterorum communione vel convictu abjici, ut sic abjectus erubescat.
 
 
-[0796B] {#pl.204.0796b}
+[796B] {#pl.204.796b}
 III. Ad Haebraeos quoque ait: « Obedite praepositis vestris, et subjacete eis. Ipsi enim pervigilant quasi rationem reddituri pro animabus vestris (Hebr. XIII) . » Ad Timotheum quoque ait: « Qui bene praesunt presbyteri, duplici honore digni habeantur, maxime, qui laborant in verbo et doctrina (I Tim. V) . » Duplex honor est presbyteris, ut eorum scilicet praeceptis obediatur et cum debita reverentia exteriora subsidia ministrentur. Dominus quoque ut ostenderet obedientiam exhibendam esse praelatis, ait: « Super cathedram Moysi sederunt Scribae et Pharisaei. Omnia ergo quaecunque dixerint vobis, servate et facite (Matth. XXIII) . » Et rursum: « Qui vos audit, me audit; et qui vos spernit, me spernit (Luc. X) . »
 
 
-[0796C] {#pl.204.0796c}
+[796C] {#pl.204.796c}
 IV. Cum igitur Christus et apostoli praecipiant obediendum esse episcopis et presbyteris: quicunque eis non obediunt, consequenter Christo et ejus apostolis inobedientes existunt. Omnis autem praevaricatio et inobedientia, teste Apostolo, « accipit justam mercedis retributionem (Hebr. II) . » Quomodo ergo effugient, qui Christi et discipulorum ejus praecepta neglexerint? Quoniam itaque inobedientes existunt, habendi sunt quasi ethnici et publicani, Domino dicente: « Si quis Ecclesiam non audierit, sit tibi sicut ethnicus et publicanus (Matth. XVIII) . »
 
 
-[0796D] {#pl.204.0796d}
+[796D] {#pl.204.796d}
 V. Praeterea ab eorum communione est abstinendum, sicut ex praescriptis Apostoli verbis ad Thessalonicenses patet. Nam et per legem Mosaicam, si quis imperio sacerdotis non obedierit, occidendus est; ne ex malo inobedientiae populus corrumpatur. Unde in Deuteronomio: « Qui superbierit, nolens obedire sacerdotis imperio, qui eo tempore ministrat Domino Deo tuo; ex decreto judicis morietur homo ille, et auferes malum de medio Israel: cunctusque populus audiens timebit, ut nullus deinceps intumescat superbia (Deut. XVII) . » Ecce hinc patet, quantum est crimen inobedientiae; cum is, qui sacerdoti non obediebat, corporali gladio occidebatur. In tempore vero gratiae, quia Deus non vult mortem peccatoris, sed ut convertatur et vivat (Ezech. XXXIII) ; non occiditur corporaliter, sed spiritali gladio feritur, cum a communione fidelium per sententiam episcopi separatur, ut sic abjectus erubescat et resipiscat.
 
 
-[0797A] {#pl.204.0797a}
+[797A] {#pl.204.797a}
 VI. Quicunque etiam inobedientes sunt, infideles esse convincuntur, Samuele dicente: « Quia peccatum ariolandi est, repugnare; » et, « quasi scelus idololatriae, nolle acquiescere (I Reg. XV) . » Super quem locum ait beatus Gregorius: « Sola est obedientia, quae fidei meritum possidet, sine qua quisque infidelis convincitur, etsi fidelis esse videatur. » Inobedientiae quoque vitium inter mortalia crimina connumerat Apostolus dicens: « Gentiles repletos omni iniquitate, malitia, fornicatione, avaritia (Rom. I) . » Et post pauca: « Inventores malorum, parentibus non obedientes (ibid) , » parentibus scilicet, sicut doctores orthodoxi exponunt, carnalibus vel spiritualibus. Et paulo post: « Qui talia agunt, digni sunt morte: non solum autem, qui ea agunt, sed etiam, qui facientibus consentiunt (ibid.) . » Consentire autem est, secundum Ambrosium, si cum quis possit reprehendere, taceat, aut hoc audiens, aduletur.
 
 
-[0797C] {#pl.204.0797c}
+[797C] {#pl.204.797c}
 VII. Nec mirum si inobedientes potestatibus Ecclesiasticis, digni sunt morte aeterna. Teste enim Apostolo: « Non est potestas, nisi a Deo, quae autem a Deo sunt, ordinatae sunt. Itaque qui resistit potestati, Dei ordinationi resistit. Qui autem resistunt, ipsi sibi damnationem acquirunt (Rom. XIII) . » Audiant ergo praefati erronei, et qui eis consentiunt, Apostoli praeceptum dicentis: « Omnis anima potestatibus sublimioribus subdita sit (ibid.) . » « Spiritus » quippe « sanctus, » sicut Apostolus ait in Actibus apostolorum; « posuit episcopos » super gregem suum « regere Ecclesiam Dei quam acquisivit sanguine suo (Act. XX) . » Qui ergo episcopis resistit per contumaciam, in Spiritum sanctum peccat. Nam et Judaeis murmurantibus contra Moysen et Aaron, responsum est: « Nec contra nos murmur vestrum, sed contra Deum (Exod. XVI) . » Hinc Judas Jacobi ait: « Vae illis, qui in contradictione Core perierunt! » (Jud. 11) Core quippe, et ejus complices insurrexerunt contra Moysen et Aaron sacerdotes Domini; et confestim igne coelitus misso. combusti sunt. Contradictione ergo Core pereunt, qui sacerdotum imperio contradicunt, et ideo ignis aeterni incendio concremantur. Unde « vae, » id est, aeterna damnatio est illis.
 
 
-[0797D] {#pl.204.0797d}
+[797D] {#pl.204.797d}
 VIII. Praeterea per inobedientiam Adae peccatores constituti sunt multi; et per obedientiam Christi, qui obediens fuit Patri usque ad mortem, justi constituti sunt multi. Quicunque ergo inobedientes exsistunt, veteris hominis imaginem portant. Contra quod Apostolus ait: « Sicut portavimus imaginem terreni, portemus imaginem coelestis (I Cor. XV) , » virtutem obedientiae induentes, ut qui per inobedientiam paradiso ejecti sumus, per obedientiam quasi per aliam viam cum magis redeamus. « Melior est enim obedientia, quam victimae; et auscultare magis quam offerre adipem arietum (I Reg. XV) . » Quia, per victimas aliena caro, per obedientiam vero voluntas propria mactatur. Et Salomon: « Vir obediens loquetur victorias (Prov. XXI) . » Quia dum alienae voci humiliter subdimur, nosmetipsos in corde superamus. Ex his omnibus patet quanta sit virtus obedientiae, quantumque crimen inobedientiae.
 
 ### CAPUT II. Tractat de dignitate praelatorum, et quod eis sit deferendum et obediendum.
 
 
-[0798B] {#pl.204.0798b}
+[798B] {#pl.204.798b}
 CAPUT II. Tractat de dignitate praelatorum, et quod eis sit deferendum et obediendum.
 I. Ut vero luce clarius pateat, quantum sacerdotes excellant caeteris, et quod eis sit deferendum et obediendum, ex verbis Salvatoris potest perpendi, qui curato a lepra ait: « Vade, ostende te sacerdoti, et offer munus, quod praecepit Moyses in testimonium illis (Luc. V) . » Sacerdotum quippe est discernere et judicare, qui sint Catholici, quive haeretica contagione respersi. Inde est, quod cum multos languentes Dominus sanaverit, leprosos tantum ad sacerdotes misit. In leprosi quippe corpore varius color, designat in haeretico homine veritatem falsitati permistam. Plane Dominus noluit leprosum, licet mundatum, hominum coetibus aggregari, sine judicio sacerdotis, ut aperte ostenderet eum, qui ab unitate Catholica erraverit, licet forte resipuerit, sine sacerdotali judicio, conventibus fidelium minime aggregandum. Et in signum devotionis et humilitatis jubetur oblationem facere sacerdoti, ut ei se subjectum pariter innuat, cujus manum divino intuitu osculando, hostiam immolet.
 
 
-[0798C] {#pl.204.0798c}
+[798C] {#pl.204.798c}
 II. Item clerici pascunt; alii, quasi oves, pascuntur; et de altari vivunt illi, isti vero offerre debent. Illi possunt peccatores tradere Satanae; isti vero ante eos sedere; nec sine eorum consilio, quae Dei sunt, agere debent. Unde Hieronymus ad Heliodorum: « Alia causa est monachi, alia clerici; clerici oves pascunt, ego pascor. Illi, de altari vivunt, mihi securis quasi ad radicem infructuosae arboris ponitur. Si munus ad altare non defero, mihi ante presbyterum sedere non licet. Illi, si peccavero, licet me tradere Satanae in interitum carnis, ut spiritus sit salvus in die Domini. » Idem ad Rusticum: « Ecclesia habet senatum, coetum presbyterorum, sine quorum consilio nihil monachis agere licet. Roboam filius Salomonis ideo perdidit regnum, quia audire noluit presbyteros suos. Senatum quoque Romani habebant, quorum consilio cuncta agebant, et nos habemus senatum nostrum, coetum presbyterorum. »
 
 
-[0799A] {#pl.204.0799a}
+[799A] {#pl.204.799a}
 III. Praeterea, cum quis de lege divina dubitat, confestim ad sacerdotes currere debet, et interrogare. Ipsi sunt enim, per quos Creator omnium fidelium plebes pascere disposuit. Hinc est enim, quod Dominus discipulis suis quinque, vel septem panes tradidit, ut ponerent ante turbas. Spiritualem enim doctrinam sacerdotibus, qui in locum discipulorum successerunt, ministrat; ut, quasi boni dispensatores familiae Dei animarum alimenta ministrent, ne in via hujus saeculi ab hoc cibo jejuni deficiant. Hinc scriptum est: « Quis putas est fidelis dispensator et prudens, quem constituit Dominus super familiam suam, ut det illis in tempore tritici mensuram? » Unde et Dominus Paulum, adhuc Saulum, in via quidem prosternit, sed quid eum oporteat facere, non docet; sed in civitatem ad discipulum Ananiam docendum mittit. Nec angelus, qui centurioni viro religioso apparet, eidem formam fide tradidit, sed Simeonem accersiri jubet, ut per eum, quid oporteat facere, instruatur.
 
 
-[0799B] {#pl.204.0799b}
+[799B] {#pl.204.799b}
 IV. Ex quibus aperte datur intelligi, quod nullus praesumere debet docere aliquem viam perfectionis, nisi sit in civitate, id est in sancta Ecclesia, et Christi sit discipulus: cum Christus, vel ejus angelus Saulum vel centurionem docere noluerint, ut magisterium Ecclesiae inviolabiliter custodiendum esse ostenderent; et a nullis omnino attentandum, nisi ab his, qui in locum discipulorum successerunt, id est ab episcopis et viris ecclesiasticis, quibus id officii Dominus delegavit, sicut scriptum est, Malachia attestante: « Labia sacerdotis custodient scientiam, et legem requirent ex ore ejus; quia angelus Domini exercituum est. » Ecce, quanta sit dignitas sacerdotis. Ipse est enim, sicut in Ezechiele legitur, gazophylacium in domo Domini, qui thesaurum sapientiae et scientiae in pectore suo custodit, et ex cujus ore, Domino praecipiente, lex requirenda est. Quod ipse Dominus, teste Evangelio, per exemplum docuit, qui in templo, in medio doctorum sedebat, audiebat illos, et interrogabat, docens pariter in sancta Ecclesia, maxime doctrinam coelestem addiscendam esse, non in foro, non in plateis, ut tanto melius percipiatur et memoriae commendetur, quinto in Ecclesia, non rebus temporalibus, sed divinis attentius vacatur.
 
 
-[0799D] {#pl.204.0799d}
+[799D] {#pl.204.799d}
 V. Quantum vero est, quod sacerdos angelus Domini, id est nuntius vocatur? Supernum quippe judicem nuntiare mittitur: ideoque, etsi ex sua despicabilis, tamen ex Domini persona venerandus est. Teste enim beato Gregorio: « Saepe potens persona famulum habet despectum, per eum suis forte, vel extraneis aliquod responsum mandat; non despicitur persona loquentis servi, quia servatur in corde reverentia mittentis Domini. » Ita ergo quilibet sacerdos, etsi forsitan digne despicitur ab aliquo, in mente tamen sua mittentis Domini reverentiam servare debet is, cui mittitur.
 VI. Sacerdotibus etiam peccatores nequitias suas confiteri debent, ut reatus sui vinculis absolvantur. Qua ex re Dominus ait quatriduano mortuo: « Lazare, veni foras (Joan. XI) . » Qui, cum egressus fuisset vivens, a vinculis per discipulos est solutus, Domino jubente et dicente eis: « Solvite eum, et sinite abire (ibid.) . » Foras venit mortuus, cum culpam confitetur peccator. Venientem autem foras solvunt discipuli; quia praedicatores Ecclesiae ei poenam debent amovere, quam meruit, qui non erubuit confiteri, quod fecit. Sane Judas confessus est peccatum suum, non Christi discipulis, sed Judaeis dicens: « Peccavi tradens sanguinem justum (Matth. XXVII) . » Et non profuit ei confessio.
 
 
-[0800A] {#pl.204.0800a}
+[800A] {#pl.204.800a}
 VII. Nec solum solvunt, sed etiam ligant presbyteri reos, et Satanae tradunt in interitum carnis, ut spiritus salvus sit. Unde Dominus ait: « Quorum remiseritis peccata, remittuntur eis, et quorum retinueritis, retenta sunt (Matth. XVI) . » Teste quippe Gregorio, discipuli, quorum locum tenent episcopi, vice Dei quibusdam peccata retinent, quibusdam relaxant. Apostolus quoque ait de fornicatore: « Judicavi in nomine Domini nostri Jesu Christi, » hoc est vice ejus, vel ad ejus gloriam; « tradere hujusmodi Satanae, ut spiritus salvus sit in die Domini nostri Jesu Christi (I Cor. V) . » Satanae tradit ut corporaliter vexet et sic resipiscat. Vel secundum quosdam, intelligitur mors corporis: sive excommunicare, est tradere Satanae. Quemadmodum enim diabolus nullum jus habet in hominem, postquam homo per fidem justificatur, sed postquam homo pro culpa, ab Ecclesiae sacramentis, quae sunt sibi arma contra Satanam, sequestratur, exinde sub jugo Satanae religatur.
 
 
-[0800C] {#pl.204.0800c}
+[800C] {#pl.204.800c}
 VIII. Praeterea Spiritus sanctus plerumque potius dignitatem sacerdotis pensat, quam meritum, et par cum electis providet. Unde cum esset Caiphas pontifex, prophetavit. Ubi patenter Evangelista donum prophetiae divino tribuit sacramento dicens: « Cum esset, » id est quia esset summus « pontifex (Joan. XI) . » Transit quippe aqua per canales lapideos ad areolas aromatum, id est gratiae spiritualis irrigatio nonnunquam per duras et insensibiles mentes praesidentium, rigat et infundit fidelium animas virtutum aromatibus redolentes consitas.
 
 
-[0800D] {#pl.204.0800d}
+[800D] {#pl.204.800d}
 IX. Beatus quoque Jacobus ostendit, quam sit necessarius et utilis ordo sacerdotum, cum ait: « Infirmatur quis in vobis? inducat presbyteros Ecclesiae, et orent super eum, ungentes eum oleo in nomine Domini; et oratio fidei salvabit infirmum, et alleviabit eum Dominus: et si in peccatis sit, remittentur ei (Jac. V) . » Ecce oratio sacerdotis et salvat, et per eam Deus infirmum alleviat et peccata remittit. Sic ergo salvat, dum corpori et animae prodest oratio presbyterorum, relevando infirmitatem et remittendo peccata. Ubi pariter reprehendit eos, qui haereticos inducunt et presbyteros deserunt; cum Apostolus jubeat presbyteros induci, non haereticos. Tacite quoque reprehendit quosdam etiam Christianos, qui cum infirmantur, non ad presbyteros, sed ad medicos mittunt; vel ordine praepostero, postea mittunt: cum saepe languor animae sit causa infirmitatis corporis. Unde Dominus paralytici ad se allati prius peccata dimittit, dicens: « Fili, remittuntur tibi peccata tua (Luc. V) ; » et postea, corpus sanat. « Sublata enim causa, tollitur effectus. »
 
 
-[0801A] {#pl.204.0801a}
+[801A] {#pl.204.801a}
 X. Sacerdotum etiam est emergentes de religione Christiana quaestiones decidere. Unde Moyses ascendens in montem ait senioribus Israel: « Exspectate hic, donec revertamur. Habetis Aaron et Hur vobiscum, si quid natum fuerit quaestionis, referetis ad eos (Exod. XXIV) . » Quaestiones quippe nascentes inter fideles de fide aut cultu Christiano, ad episcopos et presbyteros referendae sunt. Inde est, quod ob hanc, et alias necessarias causas episcopi per singulas civitates, et presbyteri per singulas ecclesias statuuntur ab apostolis. Quapropter Apostolus ait Tito: « Hujus rei gratia, reliqui te Cretae, ut ea, quae desunt corrigas, et constituas per civitates presbyteros, sicut et ego disposui tibi (Tit. I) . » In Actibus etiam apostolorum habetur, quod Paulus et Barnabas constituerunt per singulas Ecclesias presbyteros.
 
 
-[0801B] {#pl.204.0801b}
+[801B] {#pl.204.801b}
 XI. Notandum vero, quod presbyterorum nomine episcopi accipiuntur, sicut paulo ante ad Titum, et simplices sacerdotes, sicut et paulo supra in Actibus apostolorum. Nam, et versa vice episcoporum nomine, aliquando minores sacerdotes nuncupantur, sicut ad Philippenses, cum ait Apostolus: « Paulus et Timotheus servi Jesu Christi, omnibus sanctis, qui sunt Philippis, cum episcopis et diaconibus (Phil. I) . » Neque enim in una civitate plures sunt episcopi, aut tacitis sacerdotibus, de episcopis loquens, intersereret de minore ordine, id est diaconorum, nisi quia episcopos vocavit sacerdotes. Interdum vero episcopi, appropriato vocabulo dicuntur majores sacerdotes, sicut et usus quotidianus probat.
 
 
-[0801C] {#pl.204.0801c}
+[801C] {#pl.204.801c}
 XII. His per excessum dictis, sciendum quod in Novo Testamento, orta quaestione, an oporteret credentes circumcidi, legemque Moysi servari: statuerunt Paulus et Barnabas manere credentes ita, ut crediderant, et ut iidem apostoli, et quidam alii ex aliis ascenderent ad apostolos et presbyteros in Jerusalem super hac quaestione. « Conveneruntque apostoli et seniores videre de verbo hoc (Act. XV.) » Et simul apostoli et seniores deciderunt quaestionem; et super hoc epistolam decretalem, credentibus exigentibus, direxerunt, sicut in Actibus apostolorum legitur.
 
 
-[0801D] {#pl.204.0801d}
+[801D] {#pl.204.801d}
 XIII. Ex hoc patet exemplo quod, orta dubitatione circa cultum fidei Christianae, ad summum patriarcham qui vice beati Petri fungitur, aliosque, tam archiepiscopos, qui personas apostolorum, quam episcopos, qui locum obtinent aliorum discipulorum, quos supra in Actibus vocat Lucas nunc presbyteros, nunc seniores, recurrendum est. Si enim apostoli Paulus et Barnabas non praesumpserunt decidere tantam quaestionem; nisi communicato consilio cum apostolis et senioribus, et facta magna inquisitione; pensandum est solerter, quantae sit praesumptionis et dementiae, de his, quae ad fidem Dei ac ejusdem statum pertinent, ab aliis et non a Christi sacerdotibus inquirere, et maxime ab haereticis vel malis Catholicis.
 
 
-[0802A] {#pl.204.0802a}
+[802A] {#pl.204.802a}
 XIV. Ad hoc, Apostolus ad Corinthios de rebus transitoriis non debere fideles causari apud infideles, sed apud sanctos: « Audet, inquit, aliquis vestrum habens negotium adversus alterum, judicari apud iniquos, et non apud sanctos? Nescitis quoniam angelos judicabimus? Quanto magis saecularia? Etsi in vobis judicabitur mundus, indigni estis qui de minimis judicetis (I Cor. VI) . » Et post: « Sic non est inter vos sapiens quisquam, qui possit judicare inter fratrem suum? sed frater cum fratre judicio contendit, et hoc apud infideles? Jam quidem omnino delictum est in vobis, quod judicia habetis inter vos (ibid.) . » Si ergo negotium de rebus minimis sancti debent judicare, id est fideles, non infideles: multo magis, cum de fide et rebus spiritalibus agitur, vel dubitatur; non ab haereticis, vel infidelibus, sed a sanctis fidelibus est tractandum et judicandum. Et si infideles indigni sunt, qui de minimis judicent; multo magis sunt indigni de religione Christiana judicare et fide. Maxime cum Moyses moneat unumquemque dicens: « Interroga patrem tuum et annuntiabit tibi; majores tuos, et dicent tibi (Deut. XXXII) . » Quis est pater, vel majores, quos interrogare debemus, nisi rectores animarum, qui in sancta conversatione nos instituentes, quasi filios spiritales gignunt? Et quia dignitate vel merito nos praecedunt, « majores nostri, » vocantur, qui alio nomine dicuntur « seniores. » Quibus et beatus Petrus ait scribens credentibus: « Seniores, qui in vobis sunt, obsecro, ego consenior et testis Christi passionum, pascite, qui in vobis est, gregem Dei (I Petr. V) . » et paulo post: « Similiter, adolescentes, subditi estote senioribus (ibid.) . »
 
 
-[0802C] {#pl.204.0802c}
+[802C] {#pl.204.802c}
 XV. Ecce patenter refert, fidelium grex a quibus debeat pasci, scilicet a senioribus suis. Sicut enim ait beatus Gregorius: « Senes eos sacra Scriptura vocat, qui morum gravitate, non temporum quantitate maturescunt, sicut scriptum est: Senectus enim venerabilis est, non diuturna, neque annorum numero computata; cani autem sunt sensus hominis, et aetas senectutis vita immaculata. » Juvenes quoque dicuntur, qui nulla consilii gravitate deprimuntur. Quos apostolorum primus jubet subditos esse senioribus, ut levium levitas, gravium gravitate gravetur, secundum illud: « Cum sancto sanctus eris, et cum viro innocente innocens eris (Psal. XVII) . » In quibus verbis reprehenduntur, qui praeceptis seniorum, id est praelatorum non obtemperant, et sic apostolo Petro inobedientes existunt.
 
 
-[0802D] {#pl.204.0802d}
+[802D] {#pl.204.802d}
 XVI. Denique, « sacerdotum est, » sicut Dominus ait eis in persona Aaron sacerdotis et filiorum ejus « discernere inter sanctum et profanum, inter mundum et immundum, et docere omnia legitima, quae praecepit Deus filiis Israel per manum Moysi, » sicut est in Levitico: « Dixit Dominus ad Aaron: Vinum et omne, quod inebriare potest, non bibetis, tu et filii tui quando intrabitis tabernaculum testimonii, ne moriamini; quia praeceptum est sempiternum in generationes vestras (Lev. X) . » Et, « ut habeatis scientiam discernendi inter sanctum et profanum, inter pollutum et mundum, doceatisque filios Israel omnia legitima mea, quae locutus est Dominus ad eos per manum Moysi (ibid.) . » Ex qua re liquide apparet, quos presbyterorum est, non aliorum, discernere, qui sint sancti, id est Catholici et qui profani, id est haeretici; quive mundi a macula criminis, quique immundi, id est criminosi. Quinimo ad eos spectat docere fideles praecepta Dei. Quare damnabile est aliis, qui non sunt de tribu Levi, id est de ordine clericorum, usurpare officium illorum in judicando vel docendo.
 
 
-[0803B] {#pl.204.0803b}
+[803B] {#pl.204.803b}
 XVII. Ecce pauca de multis collegimus, ad ostendendum, quanta sic episcoporum ac sacerdotum dignitas ac auctoritas: quo cognito, qui hactenus eis rebelles fuerunt, humiliter eisdem obtemperent.
 
 ### CAPUT III. Contra eos, qui detrahunt rectoribus animarum.
@@ -150,459 +149,459 @@ CAPUT III. Contra eos, qui detrahunt rectoribus animarum.
 I. Sed quoniam sunt quidam, qui eisdem rectoribus animarum detrahunt, et cum periculo animarum suarum eos reprehendunt; ad ipsorum correctionem vel pauca dicamus. Audiant ergo qui tales sunt, quod, Apostolo teste, « detractores Deo odibiles, et susurrones, atque contumeliosi digni sunt morte (Rom. I) . » Detractor vero est qui bona proximi, in quantum potest, minuit; et mala, quae in eo non sunt, ei imponit. Susurro vero est, qui mala de proximo ad proximum occulte transfert. Contumeliosus est, qui aliquam turpitudinem dedecoris, vel in dicto, vel in facto libenter infert proximo. Item idem ad Corinthios ait: « Si is qui frater nominatur, est maledicus, » id est detractor, « cum ejusmodi nec cibum sumere (I Cor. V) . » Et rursum: « Maledici regnum Dei non possidebunt (I Cor. VI) . »
 
 
-[0803C] {#pl.204.0803c}
+[803C] {#pl.204.803c}
 II. Cum ergo detractor, vel maledicus in communionem fidelium recipiendus non sit et dignus sit morte, utpote, qui non possidebit regnum Dei; specialiter tamen prohibetur quis maledicere rectori populi. Unde Paulus, cum ab Anania principe sacerdotum jubetur percuti in ore, ignorans esse principem sacerdotum, ait: « Percutiet te Deus, paries dealbate. Et, qui astabant, dixerunt: Summum sacerdotem Dei maledicis? » Respondit Paulus: « Nesciebam, fratres, quia princeps sacerdotum est. Scriptum est enim: Principem populi tui non maledices. » Ecce autem, principem populi, licet aperte contra legem agentem, et judicantem se percuti, ait non esse maledicendum, et Scripturae auctoritate hoc probat. Hinc ergo perpendant, qui rectoribus Ecclesiarum maledicunt, quanta damnatione sint digni; si Apostolus infidelem, et legi contraria agentem, maledicere supersedit, ex quo cognovit principem populi; et, quod maledixerat, ideo ait se fecisse, quia nesciebat esse principem populi.
 
 
-[0804A] {#pl.204.0804a}
+[804A] {#pl.204.804a}
 III. Praeterea, Cham vidit verenda patris sui Noe nudata, et risit; et ideo in sua posteritate damnatus est, dicente Noe: « Maledictus Chanaan, puer servus erit fratribus suis (Gen. IX) . » Quia mala praepositorum suorum non arguere, non divulgare temere quis debet; vel, dum videt, gaudere: alioquin damnabitur in posterum, id est in futuro. Boni vero Noe filii verecunda patris sui, injecto dorsis pallio, aversi venientes operiunt. « Quia, bonis subditis, ut ait beatus Gregorius, sic praepositorum suorum mala displicent, ut tamen haec ab aliis occultent; judicantesque factum, et venerantes magisterium, nolunt videre quod tegunt. »
 
 
-[0804B] {#pl.204.0804b}
+[804B] {#pl.204.804b}
 IV. Attendant etiam praefati detractores, quia humiliter sanctus David obedivit Sauli superbo, sed tamen regi, et a Domino electo; sed persequenti, et occidere ipsum David volenti; sed denique, exigentibus culpis suis, a Deo reprobato, et David ad regni gubernacula electo a Domino. Cum ergo haec ita essent, malo regi ita David obedivit, ut scriptum de ipso sit: « Quis in omnibus, sicut David inventus est in regno tuo ingrediens, et egrediens, et pergens ad imperium regis? » Rursumque, cum persequentem se regem ferire posset, eidem humili se professione prostravit dicens: « Quem persequeris, rex Israel, quem persequeris? Canem mortuum, et pulicem unum. » Hinc discant subditi: licet humiles, licet innocentes, praelatis sibi a Deo potestatibus, licet contra se saevientibus deferre, non detrahere; obedire, non contradicere. Idem etiam David, cum servi eum sui ad feriendum Saul in speluncam ingressum, ubi ipsi erant, accederent; fregit eos responsionibus, quia manum in christum Domini mittere non deberet. Qui tamen occulte surrexit, et oram chlamidis ejus abscidit. Et quia hoc fecerat, post hoc percussit David cor suum. Ecce, dum pensat, a Deo unctum et sibi praelatum, licet se quaerentem ut occideret, occidere non vult David; et quia vel extremam oram chlamidis ejus abscidit, poenitet. Super hunc locum ait sanctus Gregorius: « Facta praeposi orum oris gladio ferienda non sunt, etiam cum recte reprehendenda judicantur. Si quando vero contra eos, vel in minimis lingua labitur, necesse est per afflictionem poenitentiae cor cremetur, quatenus ad semetipsum redeat. Et cum praeposita potestas deliquerit, ejus contra se judicium, a quo sibi praelata est, perhorrescat. Nam cum in praepositis delinquimus, ejus ordinationi, qui eos nobis praetulit, obviamus. »
 
 
-[0804D] {#pl.204.0804d}
+[804D] {#pl.204.804d}
 V. Ecce auctoritatibus sanctarum Scripturarum et sanctorum exemplis, probavimus, quanta sit reverentia exhibenda, remota obtrectatione, erga praelatos, et eis esse deferendum, non detrahendum, vel maledicendum: alioquin et Dei praeceptis contraimus, et sanctorum vestigiis non instamus.
 
 ### CAPUT IV. Contra hoc, quod omnes, etiam laici praedicant. Et quid ad hoc dicant, quidve nos, contra eos.
 
 
-[0805A] {#pl.204.0805a}
+[805A] {#pl.204.805a}
 CAPUT IV. Contra hoc, quod omnes, etiam laici praedicant. Et quid ad hoc dicant, quidve nos, contra eos.
 I. Secundo praedicant omnes passim, et sine delectu conditionis, aetatis vel sexus. Et quoniam in hoc errore multi eorum, qui specietenus Christiani dicuntur, seducuntur; gratia revocandi ipsos, et reliquos confirmandi, cooperante Deo, videamus, quibus rationibus, vel auctoritatibus innitantur ipsi, quidve a Catholicis dicatur contra eas infirmandas, et penitus vacuandas, et tertio loco, quid in sua assertione Catholici inducant.
 II. Primo igitur dicunt: ab omni, qui scit verbum Dei in populis seminare, praedicandum esse. Quoniam Jacobus dicit: « Scienti bonum facere, et non facienti, peccatum est illi (Jac. IV) . » Quare autem, si scimus evangelizare, et cessemus, graviter peccamus? Hanc cum quidam haeresiarcha Scripturam pro se induceret, ei respondit: Legitur in Evangelio diabolum dixisse Domino Jesu: « Scio quis sis, Santus Dei. Et comminatus est ei Jesus dicens: Obmutesce (Marc. I) . » Ecce noluit Dominus per os diaboli praedicari, licet diceret se scire ipsum; ne forte veritati falsitatem promittens deciperet simplices, sicut in exordio feminam seduxit. Sic, sic, responde, ex ore tuo nomen Christi non est annuntiandum, et si scires: ne, more venefici, dum mellita pocula propinare crederis a quolibet simplice, permistum virus infundas. De malis quippe scriptum est: « Fel draconum vinum eorum, et venenum aspidum insanabile (Deut. XXXII) . » Venenum aspidum insanabile est dogma haereticorum, quia, quisquis illud bibit, id est libenter audiendo percipit, morte procul dubio non caret.
 
 
-[0805C] {#pl.204.0805c}
+[805C] {#pl.204.805c}
 III. Praeterea, non ait Apostolus: « Scienti bonum » docere, sed « facere (Jac. IV) , » quare intelligendum est de illo, qui bonum quod intelligit, non perficit et ideo peccat: non de illo qui bonum, quod scit docere, non docet. Nec enim omnis homo peccat, qui non docet, quod scit: imo potius peccat, si doceat, cum tamen ipse praevaricator existat. David enim dicente: « Peccatori dixit Deus, quare tu enarras justitias meas, et assumis testamentum meum per os tuum? » (Psal. XLIX.) Hoc Apostolus ait: « Qui alium doces, te ipsum non doces? qui in lege gloriaris, per praevaricationem legis Deum inhonoras? » (Rom. II.)
 
 
-[0805D] {#pl.204.0805d}
+[805D] {#pl.204.805d}
 IV. Item in favorem erroris sui inducunt illud, pro se: « Qui audit, dicat, veni (Apoc. XXII) . » Ubi beatus Gregorius ait: « Ut qui in corde vocem superni amoris acceperit, foras etiam proximis vocem exhortationis reddat. » Et rursus inde Gregorius: « In quantum pro divina largitate sufficitis, proximis vestris boni verbi cyathos date. »
 V. Ad hoc respondemus: quod si diligenter ista attendantur, eis, de erroneis observationibus non prosunt. Cum enim ait: « Qui audit dicat, Veni! » consequenter intelligitur, ut qui non audit intus in corde vocem fraterni amoris; vel qui vocem Dei non audit aure corporis, vel cordis, licet corporis; aut etiam opere non implet, non dicat alii, « veni. » Qui enim verbo Dei non obtemperat, qua fronte ad eamdem obedientiam, quam ipse opere non implet, alium invitet; aut, quomodo in alio aedificat obedientiam, quam in se destruit? Qui ergo verbum Dei non audiunt, imo inobedientes eidem existunt, sicut supra monstratum est, alios docere non debent. Unde et in hac eadem homilia idem sanctus Gregorius ait: « In quantum profecisse pensatis, etiam alios trahite, et in via Dei socios habere desiderate. » Ex his verbis patet, quos admoneat beatus Gregorius, ad exhortandum proximos; eos scilicet, qui profecerant, et in via Dei erant; quos admonet, ut juxta quantitatem profectuum, alios trahant. Sed haeretici non profecerunt, imo defecerunt; et in via Dei non sunt; imo, sicut scriptum: « Errare fecit eos in invio, et non in via (Psal. CVI) , » quare alios exhortari non debent. Opera enim, si fides desit, sic sunt, tanquam si sint magnae vires, et cursus celerrimus praeter viam.
 
 
-[0806B] {#pl.204.0806b}
+[806B] {#pl.204.806b}
 VI. Item inducunt pro assertione sua illud, quod dicitur in Evangelio Marci: Joannes quidem respondit Domino, dicens: « Magister, vidimus quemdam in nomine tuo ejicientem daemonia, qui non sequitur nos, et prohibuimus eum. Jesus autem ait: Nolite prohibere eum. Nemo est enim, qui faciat virtutem in nomine meo, et possit cito male loqui de me, qui enim non est adversum vos, pro vobis est (Marc. IX) . »
 
 
-[0806C] {#pl.204.0806c}
+[806C] {#pl.204.806c}
 VII. Ecce, inquiunt, iste non sequebatur apostolos; et tamen, quia daemonia ejiciebat in nomine Christi, Dominus imperat eis, ne prohibeant. Quare, si Christi nomen praedicamus, quamvis non sequamur episcopos, et alios sacerdotes, non tamen debent nos prohibere.
 VIII. Sed ad hoc respondemus: quod auctoritas illa non juvat eos; sed laedit. Ille namque et bonum operabatur, quia daemonia ejiciebat, et in nomine Christi, et sic fidem habebat, et non loquebatur male. Qua de re, licet corporaliter non sequeretur apostolos; non erat prohibendus a bono opere; quia spiritaliter vivendo per fidem, et opera, apostolos sequebatur, nec perversum dogma introducebat. Sed isti, et infideles sunt; et sunt sine obedientia, « quae sola fide meritum possidet; » cum « sine fide, » secundum Apostolum, « impossibile sit placere Deo (Hebr. XI) . » Et ideo eorum opera, a via fidei eos elongant; nec per ea Deo approximant, sed recedunt, et fabricatores sunt mendacii, et cultores perversorum dogmatum. Quare prohibendi sunt, quia sunt adversum Christi sacerdotes. Super hunc quoque locum Catholici doctores scripserunt dicentes: quod in haereticis et malis Catholicis non sacramenta communia, in quibus nobiscum sunt, non contra; sed divisionem, paci veritatique contrariam, qua adversum nos sunt, et Dominum non sequuntur nobiscum, detestari et prohibere debemus.
 
 
-[0807A] {#pl.204.0807a}
+[807A] {#pl.204.807a}
 IX. Item aiunt Apostolum sibi suffragari, cum ait: « Quidam autem et propter invidiam, et contentionem; quidam autem et propter bonam voluntatem Christum praedicant (Phil. I) . » Quidam enim invidebant Apostoli gloriae, et contendebant habere, conantes se pacificare illi, in laude praedicationis. Alii praedicabant Christum, quia vellent omnes homines ad agnitionem veritatis venire. Et post pauca: « Quid enim? Dum omni modo, sive per occasionem, sive per veritatem Christus annuntietur. Et, in hoc gaudeo; sed, et gaudebo (ibid.) . » Ecce inquiunt: « Apostolus gaudet, » quocunque modo Christus « praedicetur, sive per invidos, sive per bonos, sive bona intentione, sive prava. » Cur igitur episcopi non gaudent similiter, quando a nobis Christus praedicatur, sed contradicunt nobis? Ad hoc dicimus: quod multum refert, a quibus Christus annuntietur: a Catholicis, vel non Catholicis. A Catholicis praedicatur Christus aliquando bonis, aliquando malis, id est invidis, vel habentibus odio fratres, hoc est modo pascunt oves Christi pastores boni, modo mercenarii. De his dicitur: « Super cathedram Moysi sederunt Scribae et Pharisaei, quae dicunt vobis, facite: quae autem faciunt, facere nolite (Matth. XXIII) . » De bonis autem dicit Apostolus: « Mementote praepositorum vestrorum, qui vobis locuti sunt verbum Dei, quorum intuentes exitum conversationis, imitamini fidem (Hebr. XIII) . » De non Catholicis vero, id est haereticis, dicitur: « Attendite a falsis prophetis, qui veniunt ad vos in vestibus ovium; intrinsecus autem sunt lupi rapaces (Matth. VII) . » Et quasi quis quaereret, in quo discernerentur veri prophetae a falsis, subdit Dominus: « A fructibus eorum cognoscetis eos (ibid.) . » Quia fideles opprimunt, Deum, si non verbis, factis blasphemant. Maxime autem per impatientiam discernuntur in tempore adversitatis. Jejunia enim, et orationes, et hujusmodi, sunt simulatis, sicut et bonis. Igitur discernuntur, non in foliis, id est sermonibus tantum, sed in fructibus. Unde Apostolus: « Veniam cito ad vos, si Dominus voluerit, et cognoscam non sermonem eorum, qui inflati sunt; sed virtutem. Non enim in sermone est regnum Dei, sed in virtute (I Cor. IV) . » Quasi dicat: Non cognoscam eorum folia, sed fructus.
 
 
-[0807D] {#pl.204.0807d}
+[807D] {#pl.204.807d}
 X. Praeterea Christus est veritas, sicut idem ait: « Ego sum via, veritas et vita (Joan. XIV) . » Quare, qui perversum dogma fingit et annuntiat, Christum non praedicat. Igitur Apostolus loquitur de malis Catholicis, id est mercenariis, sed tamen Christum, id est veritatem, annuntiantibus. Isti autem sua mendacia fabricant, et ideo juxta praeceptum Domini, attendendum est ab eis, id est diligenter cavendum. Eis itaque praedicantibus, non gaudemus, quia Christum non praedicant, sed falsitatem. Et quia nec rectores sunt, nec mercenarii, sed lupi; quoniam pastores et audiendi sunt et imitandi, ut jam supra per apostolum probavimus. Mercenarii audiendi sunt, in his quae verbo docent, ut fiant, non imitandi in opere, sicut Dominus, ait: lupi attendendi et vitandi. Unde Apostolus: « Rogo, fratres, ut observetis eos, qui dissensiones et offendicula, praeter doctrinam, quam vos didicistis, faciunt, et declinate ab illis: hujusmodi enim Christo Domino non serviunt, sed suo ventri: et per dulces sermones et benedictiones seducunt corda innocentium (Rom. XVI) . » Ecce, quia declinandi sunt tales, et quare? scilicet quia dissentire faciunt, a sensu scilicet fidelium credentes sibi removentes, et etiam offendere in proximum, cum scriptum sit: « Sine offensione estote Judaeis et gentibus, et Ecclesiae Dei (I Cor. X) . » In his scilicet, quae licet fieri et non fieri, « ut omnibus per omnia, » id est, vel faciendo, vel non faciendo, « placeatis (ibid.) , » providete. Vel ideo dissensiones et offendicula simul jungit, quia quicunque aliud sentiunt, quam caeteri fideles, offendunt, « impingentes in lapidem offensionis et petram scandali. » Unde et Apostolus: « Peccantes in fratres, et percutientes eorum conscientiam infirmam, » exemplo scilicet, quod ab eis videtur, « in Christum peccatis (I Cor. VIII) , » cujus membra sunt. Apostolus igitur jubet dissensiones vitari, cum ait: « Obsecro vos, fratres, per nomen Domini nostri Jesu Christi, ut id ipsum dicatis omnes, et non sint in vobis schismata. Sitis autem perfecti in eodem sensu, » idem volendi, « eadem scientia (I Cor. I) , » idem credendi. Et rursum jubet etiam offendicula caveri, cum ait: « Hoc judicate magis, ne ponatis offendiculum fratri, vel scandalum (Rom. XIV) . »
 
 
-[0808C] {#pl.204.0808c}
+[808C] {#pl.204.808c}
 XI. Igitur haeretici, qui faciunt dissensiones et offendicula, doctrinae apostolicae sunt contrarii, et ideo declinandi sunt.
 XII. Rursum pro se inducunt illud, quod Moyses respondit Josue. Cum enim Josue duobus in castris remanentibus et prophetantibus vellet obsistere; ei per Moysem dicitur: « Quid aemularis pro me? Quis tribuat ut omnis populus prophetet: et det eis Dominus spiritum suum (Num. XI) . » Ecce, inquiunt haeretici, Moyses non invidit prophetantibus, imo desideravit, ut omnis populus prophetaret. Clericorum autem ordo obsistit nobis et invidet prophetantibus, id est exponentibus mysteria verbi Dei. Prophetia quippe est futurorum praenuntiatio, vel absconditorum revelatio, seu occultorum mysteriorum expositio. Sunt igitur clerici similes non Moysi, sed Josue. Et quia sanctorum vestigiis non inhaerent, sed invidorum, peccant, et contra nos audiendi non sunt.
 
 
-[0808D] {#pl.204.0808d}
+[808D] {#pl.204.808d}
 XIII. Ad hoc nos dicimus, quia sicut et Moyses, vellemus, ut omnis populus prophetaret, et daret eis Dominus spiritum suum, ut veritatem, quam nos loqui non sufficimus, ora cunctorum sonarent: « Sed unusquisque proprium donum habet a Deo, alius quidem sic, alius vero sic. Quosdam enim dedit apostolos, quosdam autem prophetas, alios vero evangelistas, alios autem pastores et doctores (I Cor. VII) . » Simile est quod Apostolus ait: « Volo omnes homines esse sicut me ipsum (ibid.) ; » scilicet continentes, « sed unusquisque habet proprium donum ex Deo, etc. » Deus autem dissensionis non est, sed pacis, sicut in omnibus ecclesiis sanctorum, docet Apostolus. Ergo prophetia omnibus data non est. Et dicimus illis non esse datam. Prophetia enim donum Dei est; isti vero dissensionem et offendicula faciunt, sicut supra dictum est. Quare in eis Deus non est, qui in pacificis et concordibus habitat. Unde Apostolus: « Pacem habete; et Deus pacis et dilectionis erit vobiscum (II Cor. XIII) . » Et alibi: « Supportantes invicem in charitate, solliciti servare unitatem Spiritus in vinculo pacis (Ephes. IV) . » Isti autem pacem Catholicam nec habent nec amant, sed in populo Christiano dissensionem et discordiam faciunt: ideo quod quidam eos sequuntur, quidam haesitant, an eos an vero viros catholicos sequi debeant. Quare in eis unitas Spiritus non est, quae in vinculo pacis servatur.
 
 
-[0809B] {#pl.204.0809b}
+[809B] {#pl.204.809b}
 XIV. Non ergo invidemus eis prophetantibus; quia prophetae non sunt, nisi forte falsi; de quibus Dominus: « Attendite a falsis prophetis, » etc. (Matth. VII.) Et de hujusmodi Jeremias populo Israelitico: « Prophetae tui videbant tibi falsa, non aperiebant iniquitatem tibi, ut te ad poenitentiam provocarent (Thren. II) . » Tales sunt isti, qui populo Christiano viderunt, et praedicant falsa. Et cum scriptum sit: « Clama, ne cesses, annuntia populo meo scelera eorum, et domui Jacob peccata eorum (Isa. LVIII) ; » isti econtrario, non annuntiant fidelibus crimina quae perpetrant quidam, non ad poenitentiam eos provocant. Merito igitur repelluntur quasi pseudoprophetae. Et certe Dominus ait: « Surgent pseudochristi, et pseudoprophetae, et dabunt signa magna et prodigia, ita ut in errorem inducantur, si fieri potest, etiam electi (Matth. XXIV) . » Temporibus novissimis pseudochristi signa dabunt, et ideo multos seducent. Nec mirum, cum isti qui nulla signa faciunt, multorum fides subvertant; et per dulces sermones seducant corda innocentum.
 
 
-[0809C] {#pl.204.0809c}
+[809C] {#pl.204.809c}
 XV. Ad hoc dicunt quod multi laici, verbum Dei in populo fideli disseminaverunt, sicut fuit beatus Honoratus, et sanctus Equitius, quorum meminit sanctus Gregorius in libro Dialogorum, et in his temporibus sanctus Raimundus, cognomento Paulus; ad cujus sanctitatem approbandam, multa fiunt miracula. Denique et primi apostoli idiotae et sine litteris (Act. IV) fuerunt. Et isti omnes, licet laici, verbum Dei praedicaverunt. Quare et nos eorum actus imitantes, repellendi non sumus, imo audiendi.
 
 
-[0809D] {#pl.204.0809d}
+[809D] {#pl.204.809d}
 XVI. Sed ad hoc respondemus, quod revera apostoli, ante vocationem, sine litteris fuerunt; sed « aperuit Dominus eis sensum, ut intelligerent Scripturas (Luc. XXIV) , » et Spiritum sanctum infudit; et ipsemet misit eos praedicare regnum Dei. Praeterea non errores, sed fidem Catholicam et praecepta Domini praedicabant. Et quia nova et inaudita miracula, per Dei gratiam fecerunt: « Domino cooperante, et sermonem confirmante, sequentibus signis (Marc. XVI) . » Sed isti sacras litteras non intelligunt, sicut Apostolus ait: quod « quidam aberrantes, conversi sunt in vaniloquium, volentes esse legis doctores, non intelligentes neque quid loquuntur, neque de quibus affirmant (I Tim. I) . » Non intelligunt, quia carent fide, sine qua nemo potest donum intelligentiae habere, sicut scriptum est: « Nisi credideritis, non intelligetis (Isa. VII) . » Item, non intelligunt, quia non faciunt. Si facerent quae scripta sunt, bene intelligerent, sicut scriptum est: « Intellectus bonus omnibus facientibus eum (Psal. CX) . » Idem est quod vinea ablata est colonis non reddentibus fructum, et data aliis agricolis, qui reddant fructum temporibus suis. Et talentum est ablatum servo pigro, qui noluit negotiari. Hinc et Dominus Judaeis: « Auferetur a vobis regnum Dei, » id est sacrae Scripturae intelligentia; « et dabitur genti, facienti fructus (Matth. XXI) . » Spiritum vero sanctum non habent, quia a sancta Ecclesia recesserunt; extra quam nulli datur. Inde est quod Dominus ait discipulis: « Sedete in civitate, quoadusque induamini virtute ex alto (Luc. XXIV) . » Ecclesia quippe est civitas regis magni, in qua qui sedent, id est humiles, induuntur virtute Altissimi. Unde et Spiritus vehemens « replevit totam domum, ubi erant sedentes (Act. II) , » id est sanctam Ecclesiam, ubi humiles recipiunt Spiritum sanctum. Scriptum est enim: « Super quem requiescet spiritus meus, nisi super humilem, et quietum et trementem sermones meos? » (Isa. LXVI.) Ipsi vero humiles non sunt, dum rectoribus ecclesiarum se praeferunt. Econtra humilis David, superbum regem sibi praetulit, cum ait: « Quem persequeris, rex Israel, quem persequeris? canem mortuum et pulicem unum (I Reg. XXVI) . » Notandum, quam humiliter de se senserit, cum se canem mortuum et pulicem unum nominaverit. Et quid de Saule, licet reprobato a Deo, quem regem Israel vocavit? Hinc tam haeretici quam alii superbi Christiani attendant, quantum debeant deferre potestatibus ecclesiasticis, vel saecularibus, quarum merita apud Deum ignorant, si sanctus David tantum veneratus est superbum regem, quem sciebat reprobatum a Deo, seque electum ad regni gubernacula.
 
 
-[0810D] {#pl.204.0810d}
+[810D] {#pl.204.810d}
 XVII. Praeterea, ambulant inquiete, « nil operantes, » sicut Apostolus ait de eorum similibus, sed « curiose agentes, » scilicet de alienis, quibus Apostolus jubet, « ut cum silentio operantes, suum panem, » id est proprii laboris, « manducent (II Thess. III) , » non alienum. Cum ergo superbi sint, et inquieti, non requiescet super eos Spiritus sanctus, qui humiles et quietos inhabitat.
 XVIII. Quod vero de sanctis laicis opponunt, quia verbum Dei praedicaverunt; nullo modo objicerent, si verba sancti Gregorii attenderent. Ait enim de sancto Honorato, quod virtute abstinentiae, humilitate aliisque virtutibus, et insuper miraculis fulsit; itemque ingentis saxi molem venientem super cellam, et interempturam fratres, invocato Christi nomine et signo crucis, per manum dexteram extensam opposito fixit. Hunc alicujus fuisse disciplinae, se non audisse, testatur Gregorius. In quo haeretici inhaerent, dicentes, se instar illius, post se habere discipulos: licet nullum magistrum habuerint. Sed attendant, quae subdit sanctus Gregorius. Ait enim: « Usus rectae conversationis est, ut praeesse non audeat, qui subesse non didicerit. » Et idem ait: « Quod haec libertas in exemplum non est trahenda: ne dum quisque se similiter sancto Spiritu impletum, id est non humano magisterio edoctum praesumit, discipulus hominis esse despiciat, et magister erroris fiat, » etc. Et item: « Haec infirmis veneranda sunt, non imitanda. »
 
 
-[0811B] {#pl.204.0811b}
+[811B] {#pl.204.811b}
 XIX. Sanctus quoque Equitius ab angelo edoctus est, et missus. Nocte quippe speciosus juvenis per visionem ei astitit, et in lingua phlebotomum posuit dicens: « Ecce verba mea posui in ore tuo, egredere ad praedicandum. » Sanctus iste castitate, oratione, animarum zelo, doctrina, humilitate, prophetia et potestate in effugandis spiritibus immundis fulsit. Non est igitur mirum, si iste a Deo edoctus et missus, et tot pollens virtutibus, licet sacrum ordinem non haberet, praedicavit. Sane hujus viri exemplo discant haeretici, quod debeant sine mora obedire et summo pontifici, et episcopis. Vocatus enim a Romano pontifice per Vitalianum defensorem, protinus gratias egit Deo; et illico jussit hora eadem jumenta parari; et Vitalianum vehementissime urgere coepit, ut eadem hora exire debuissent. Sed quia Vitalianus ex itinere lassatus erat, ad ejus nutum, nocte illa remanserunt. Mane vero facto summus pontifex per alium nuntium mandavit, ut famulus Dei Equitius de monasterio non moveretur. Quo audito, servus Dei, quamvis contristatus, quia non perrexerant, remansit. Ecce, iste sanctus Romano pontifici obediens est, et in eundo, et in remanendo.
 
 
-[0811D] {#pl.204.0811d}
+[811D] {#pl.204.811d}
 XX. Item, eumdem Dei famulum Cadorius episcopus rogavit, ut in congregatione sua susciperet quemdam nomine Basilium, qui in magicis artibus primus, Roma fugiens, in monachico habitu Valeriam petit. Rogatus igitur sanctus Equitius respondit episcopo: « Hunc, quem mihi commendas, pater, non video monachum esse, sed diabolum. » Et episcopus ait: « Occasionem quaeris, ne debeas praestare, quod peteris. » Cui sanctus Equitius: « Ego quidem hoc eum denuntio esse, quod video; ne tamen nolle me obedire existimes, faciam quod jubes. » Susceptus igitur in monasterio est. Post dies vero non multos, absente Dei famulo, idem Basilius suis magicis artibus dementavit quamdam virginum sanctimonialium, quibus Equitius praeerat. Illa quoque virgo febrire coepit, ac dixit se statim morituram, nisi Basilius (monachus) adveniret et curaret eam. Missum itaque est repente et Dei famulo nuntiatum, qui et virginem protinus curavit: et Basilium, evidenter a fratribus cognito, quod esset maleficus, a congregatione ejici fecit. Ecce, et episcopo obediens exstitit, in susceptione Basilii; licet per spiritum prophetiae cognosceret, esse maleficum. His igitur exemplis discant haeretici obedire et Romano pontifici, et caeteris episcopis.
 
 
-[0812A] {#pl.204.0812a}
+[812A] {#pl.204.812a}
 XXI. Sane, quod allegant de sancto Raimundo Paulo, quia cum laicus esset praedicaverit, et Ecclesia eum receperit, verum est. Sed vir catholicae conversationis, ut dicitur, honeste, permittentibus episcopis, praedicavit, nullum inducens errorem, sed in omnibus orthodoxus, rectoribus ecclesiarum obediens, toto studio ad colligendas Deo animas inardescens, haereticorum, pro scire et posse acerrimus expugnator; super fluvium rapidissimum, qui dicitur Durentia, ex eleemosynis fidelium pontem construens, et transitum ab omni exactione, ut dicitur, liberum peregrinis cunctisque viatoribus redimens; cui operi pio, in loco, qui dicitur Boni Pas, cum aliis indigentibus, pro temporis opportunitate vacavit. Desinant ergo haeretici, hunc virum catholicum, pro sui erroris defensione inducere, a cujus vestigiis tam procul deviare noscuntur.
 
 
-[0812B] {#pl.204.0812b}
+[812B] {#pl.204.812b}
 XXII. Haec diximus, ad confutandas rationes haereticorum, ostendendo etiam auctoritates sanctarum Scripturarum, quas teste apostolo Petro, ad suam perditionem depravant, qualiter sint intelligendae. Nunc vero studii sit nostri, proferre in medium, cooperante Spiritu sancto, et auctoritates et rationes, quibus luce clarius constet, eos non debere praedicare verbum Dei, nec a fidelibus esse audiendos.
 
 ### CAPUT V. Quod non licet eis verbum Dei ministrare fidelibus.
 
 
-[0812C] {#pl.204.0812c}
+[812C] {#pl.204.812c}
 CAPUT V. Quod non licet eis verbum Dei ministrare fidelibus.
 I. Et quoniam de laicis quaestio est, an verbum Dei seminare valeant in populis; distinguendum est: an sint Catholici, vel non. Nimirum, si sint Catholici, et honestas vitae eos commendet; si sermo eorum sit sale sapientiae conditus; et juxta capacitatem singulorum, verbi mensuram dispensare noverunt, certoque loco praefuerint, aut sub obedientia veri Catholici fuerint, secundum quantitatem profectus sui, in scientia, vel opere ad nutum episcoporum, vel presbyterorum, in quorum territorio fuerint, proximos exhortari, ut arbitror, poterunt; si tamen uxoribus alligati non fuerint, nec eos pondus terrenae sollicitudinis oppressit. Sane, si vita eorum reprehensibilis fuerit, eos audiri necesse non est. Quod enim Dominus ait: « Quae dicunt, facite, » non est dictum, nisi de his qui sedent super cathedram Moysi, id est de magistris et doctoribus divinae legis, quos Deus praefecit populo suo. « Peccatori autem dixit Deus: Quare tu enarras justitias meas, et assumis testamentum meum per os tuum? » (Psal. XLIX.) Hinc etiam David dictum est: « Non aedificabis tu mihi domum; quia vir sanguinum es (II Reg. XVI) . » Vir sanguinum templum Dei aedificare prohibetur, quia qui adhuc factis carnalibus incubat, necesse est ut instituere spiritualiter proximorum mentes erubescat.
 
 
-[0813A] {#pl.204.0813a}
+[813A] {#pl.204.813a}
 II. « Sermo quoque in gratia semper sit sale sapientiae conditus, » secundum Apostolum, « ut sciat quomodo oporteat unicuique respondere (Col. IV) . » Aliter scilicet idiotae, aliter litterato, aliisque personis. Sed quando hoc laicus distinguere poterit, cum ad hanc scientiam vix cleri pertingant? Et quidem cibus non est aptus, nisi sale conditus; nec sermo est utilis, sine documento sapientiae. Unde in Levitico: « In omni oblatione offeres sal (Lev. II) ; » id est in omnibus dictis vel factis apostolicam sapientiam habeas. Si ergo apostolicam sapientiam in dictis et factis non habeat, sermo ejus est inutilis, et ideo vitandus. Apostolus enim ait ad Timotheum: « Profana, » id est haereses, « inaniloquia devita (II Tim. II) , » id est (quae sunt) sine fructu, etsi non ita mala, ut profana. « Multum enim proficiunt ad impietatem, » id est contra cultum Dei; « et sermo eorum, ut cancer serpit (ibid.) , » paulatim, quae sana sunt corrumpendo.
 
 
-[0813B] {#pl.204.0813b}
+[813B] {#pl.204.813b}
 III. Ad haec, qui docet, debet attendere capacitatem audientium, ut mensuram tritici id est divini verbi dispenset, « sicut Deus divisit unicuique mensuram fidei (II Cor. X) . » Unde Apostolus jubet prophetiam, id est occultorum revelationem ministrari secundum rationem fidei, id est mensuram fidei eorum, quibus manifestari debent occulta; ne velut imperfecta, altioribus suffocetur; vel adulta his, quibus est perficienda, frustretur Alioqui, si in ejus verbo auditor offenderit, apud Deum reus tenebitur doctor. Unde in lege scriptum est: « Si quis aperuerit cisternam, et foderit, et non operuerit eam, cecideritque bos vel asinus in eam, dominus cisternae reddet pretium jumentorum (Exod. XXI) . » Cisternam aperire est Scripturae sacrae arcana penetrari per intellectum. Ille vero cooperit, qui sublimes sensus Scripturae, coram non capientibus, per silentium tegit. Quisquis autem apud bruta audientium corda non contegit, poenae reus addicitur; si per verba ejus in scandalum sive munda, sive immunda mens capitur.
 
 
-[0813D] {#pl.204.0813d}
+[813D] {#pl.204.813d}
 IV. Praeterea, si certo loco praefuerint, aut per obedientiam subjacuerint, evidentius innotescunt, et quia sanctae Ecclesiae obedientes sint, apertius liquet; cum omnis fere locus in aliqua sit dioecesi, omnisque dioecesis fere limites proprios habeat. Nec hoc solum, sed etiam in qualibet dioecesi constitutae ecclesiae propriis limitibus distinguantur diversi modo: quatenus, nec episcopus jura episcopalia, nisi in sua dioecesi; nec sacerdos in parochia aliena potestatem habeant; cum scriptum sit: Nemo mittat falcem in alienam messem; id est fideles alii commissos nullus judicare praesumat. Et Apostolus: « Tu quis es, qui judicas servum alienum? suo domino stat, aut cadit (Rom. XIV) . » Si ergo episcopus extra suam dioecesim, vel sacerdos extra suam parochiam potestatem suam exercere regulariter non possunt: quanto minus ignotus homo et laicus in messe aliena, id est in populo alii commisso, falcem verbi sine licentia episcopi vel sacerdotis, ad cujus curam pertinet, mittere poterit? Et certe in vinea non laboraverunt, Evangelio teste, nisi a patrefamilias conducti. Et in alio loco habetur, quod vineam suam locavit paterfamilias agricolis, qui reddent ei fructus temporibus suis. Et certe, licet ipsi non redderent fructus domino, sed econtrario servos ejus caederent, occiderent et lapidarent, et in fine filium ejus occiderent; nullus tamen praesumpsit vineam sibi mancipare, quandiu dominus toleravit eorum inutilitatem et malitiam. Quoniam in plebe commissa alii quamvis inutili, quamvis malo, quandiu ab Ecclesia toleratur, sine ejus nutu et licentia, cui credita est, nullus laborare, id est vites inutiles ejicere et fructuosas plantare, ligonem verbi ponere, vineam in superfluis putare, in necessariis propagare praesumit.
 
 
-[0814B] {#pl.204.0814b}
+[814B] {#pl.204.814b}
 V. Denique, quis adeo demens est, ut oves alienas, domino inconsulto, pascere attentet? eo enim ipso suspectus est, quo se ipsum ingerit, maxime si ignotus est. Et iste est, qui « non intrat per ostium, sed ascendit aliunde, et est fur et latro. Fur autem non venit, nisi ut furetur, mactet et perdat (Joan. X) . » Et certe, ut aiunt doctores, per ostium quis intrat, credendo Filium Dei: et imitando humilitatem ejus, amore ejus, non pro mercede aliis praedicando. Alioqui si infidelis est, vel superbus, vel quae sua sunt quaerat, non quae Jesu Christi (Phil. II) , fur est; quod alienum est, suum dicendo; et latro, occidendo.
 
 
-[0814C] {#pl.204.0814c}
+[814C] {#pl.204.814c}
 VI. Ex his omnibus videtur, nec clerico, nec laico, cujus habitatio ignoratur, (imo etiamsi sciatur, ubi habitet), esse licitum, vineam, id est plebem, et gregem alienum excolere, seu pascere, sine licentia episcopi vel presbyteri, ad cujus curam spectat. Et si quis forte praesumat, poterit ei illud objici: « Quis constituit te principem aut judicem super nos? (Act. VII.) » Teste Evangelio legitur, quod quidam de turba dixit Jesu: « Magister, dic fratri meo ut dividat mecum haereditatem. At ille dixit ei, homo, quis me constituit judicem, aut divisorem super vos? (Luc. XII.) » Et, si in rebus transitoriis exigitur, ut judex constituatur, ne se quis sponte ingerat, quanto magis in divinis? Apostolo quoque teste: « Nec quisquam sumit sibi honorem, sed qui vocatur a Deo, tanquam Aaron (Hebr. V) . » Itaque volens ostendere in vocatione Dei fidem ex auditu verbi Dei, praedicationemque ex fonte divinae gratiae manare, ait: « Quomodo invocabunt in quem non crediderunt; aut quomodo credent ei, quem non audierunt; quomodo autem audient sine praedicante; quomodo vero praedicabunt, nisi mittantur? » (Rom. X.) Ex hac connexione probatur, quod nec invocant aliqui Deum, si non ei credant; nec credunt, si non audierint; nec audiunt, nisi eis aliqui praedicaverint; nec aliqui praedicare debent, nisi mittantur. Prius ergo est a Deo mitti, a quo bona cuncta procedunt; et sic Deo mittenti quisque obedire debet et praedicare. Sic nimirum Moyses mittitur a Deo filiis Israel, et post multas excusationes ne mittatur habitas, Deo in voluntate persistenti, obtemperat. Sic Isaias, sic et alii sancti prophetae, non nisi missi populum Dei docuerunt.
 
 
-[0815A] {#pl.204.0815a}
+[815A] {#pl.204.815a}
 VII. In Novo quoque Testamento, apostoli aliique discipuli a Domino missi sunt praedicare verbum Dei. Unde et apostoli dicuntur, id est missi. Apostoli quoque Paulus et Barnabas a Spiritu sancto missi sunt, discipulis tamen jejunantibus, orantibus et imponentibus illis manus, et segregantibus in opus, ad quod assumpti erant; nec praedicandi officium accipiunt, quo usque ista et a Deo et a discipulis facta fuerunt. Deinde apostoli per singulas ecclesias presbyteros constituerunt. Sanctus quoque Paulus praecipit Tito, ut per singulas civitates presbyteros, id est episcopos, constituat.
 
 
-[0815B] {#pl.204.0815b}
+[815B] {#pl.204.815b}
 VIII. Ex his patet, quod quidam mittuntur a Deo tantum; quidam a Deo et homine; quidam, nec a Deo, nec ab homine. A Deo tantum, ut Moyses, Joannes Baptista, et praescriptus sanctus Equitius. Scilicet beato Gregorio teste: « Istorum libertas vitae ab infirmis in exemplum non est trahenda; ne dum quisque se similiter sancto Spiritu impletum praesumit, discipulus hominis esse despiciat, et magister erroris fiat. » A Deo mittuntur et homine, ut apostoli a Christo, Deo scilicet et homine, et alii ab apostolis vel episcopis eorum locum tenentibus. Hinc est quod Apostolus ait episcopis, quos ipse constituerat: « Attendite vobis, et universo gregi, in quo Spiritus sanctus posuit vos episcopos regere Ecclesiam Dei, quam acquisivit sanguine suo (Act. XX) . » Ecce, sicut liber Actuum apostolorum refert, ipse constituerat, et tamen a Spiritu sancto missos ait: Sunt alii, qui a Deo non mittuntur; sed extremitate praesumptionis per se veniunt; et ut subtilius seducant, a Deo se missos mentiuntur; quibus vere potest illud propheticum coaptari: « Vae, qui prophetant de corde suo; qui ambulant post spiritum suum. Qui dicunt, dicit Dominus: et Dominus non misit eos (Ezech. XIII) . » De quibus Salvator in Evangelio Joannis loquitur: « Omnes qui ante me venerunt, fures sunt et latrones (Joan. X) . » Qui venerunt, non, qui missi sunt. Ipse enim ait: « Veniebant, et ego non mittebam eos. » In venientibus, praesumptio temeritatis; in missis vero, obsequium servitutis est. Vae igitur, id est aeterna damnatio est his qui dicunt se missos, et non sunt; quasi mendacibus, furibus et latronibus, et praesumptuosis. Sane quia qui a Deo mittuntur, signa evidentissima habent; virtutes, scilicet charitatem, pacem, patientiam, continentiam, benignitatem, humilitatem, et ejus individuam comitem obedientiam. Hinc beatus Jacobus ait: « Quae de sursum est sapientia, primum pudica est, deinde pacifica, modesta, suasibilis, bonis consentiens, plena misericordia, et fructibus bonis, non judicans, sine simulatione (Jac. III) . » Ecce evidentia signa sapientiae a Deo datae!
 
 
-[0816A] {#pl.204.0816a}
+[816A] {#pl.204.816a}
 IX. Qui vero a Deo mittuntur et homine, habent testimonium apertum, quod missi sunt. Qui vero per se veniunt, nec sunt missi; nec habent testimonium hominis mittentis, nec Dei, si caruerint charitate, humilitate et obedientia; quae, teste Beda, est individua comes humilitatis.
 X. Ex his omnibus certo certius est, eos, qui sacrum ordinem non habent, non facile in plebe Dei audiendos; id est nisi evidentia signa habeant, quod a Deo sunt missi. Et si rectoribus sanctae Ecclesiae obedientes non fuerint, patet, quod non sunt missi, sed per se venerunt. « Quia » enim « omnis potestas a Deo est; et quae a Deo sunt, ordinata sunt, qui potestati resistit, Dei ordinationi resistit; qui autem Dei ordinationi resistit, damnationem sibi acquirit (Rom. XIII) . »
 
 
-[0816B] {#pl.204.0816b}
+[816B] {#pl.204.816b}
 XI. Praeterea, qui uxores habent, aut pondere terrenae sollicitudinis opprimuntur, ad disseminandum verbum Dei idonei non sunt. Apostolo namque teste: « Qui cum uxore est, sollicitus est quae sunt mundi, quomodo placeat uxori, et divisus est (I Cor. VII) . » Praedicator quippe verbi Dei ab omni cura terrena cor liberum habere debet, ut tanto perspicacius aliis fugienda videat, quanto hoc ipse per scientiam et vitam verius declinat. Non enim proprie maculam in rebus considerat oculus, quem pulvis gravat. Hinc enim Dominus ait primis sanctae Ecclesiae doctoribus: « Nolite portare sacculum, neque peram (Luc. X) . » Quid autem per peram significatur, nisi onera saecuti? Hinc et primus Ecclesiae pastor ait: « Non est aequum nos derelinquere verbum Dei, et ministrare mensis. Instituamus, » inquit, « super hoc opus viros boni testimonii, plenos Spiritu sancto, et sapientia, nos orationi, et ministerio verbi instantes erimus (Act. VI) . »
 
 
-[0816C] {#pl.204.0816c}
+[816C] {#pl.204.816c}
 XII. Cum igitur omnia supra dicta in doctore divini sermonis attendenda sint, formidolosum est committere laico talentum verbi, maxime cum hoc commissum sit sacerdotibus, scilicet docere omnia legitima, quae praecepit Deus filiis Israel per manum Moysi, Malachia dicente: « Labia sacerdotis custodiunt scientiam, et legem requirent ex ore ejus; quia angelus Domini exercituum est (Mal. II) . » Haec dicta sunt, si laicus fuerit Catholicus; scilicet, ut sine licentia episcopi vel presbyteri, in ejus messe, id est plebe, falcem verbi non mittat, nec familiae, super quam Dominus eum non constituit, det tritici mensuram, aut se ingerens gregem pascat alienum, aut in vinea laboret aliena non vocatus
 
 ### CAPUT VI. Respondetur objectioni, qua dicunt cum Apostolo: Obedire oportet Deo, non hominibus; et de quibusdam aliis.
 
 
-[0816D] {#pl.204.0816d}
+[816D] {#pl.204.816d}
 CAPUT VI. Respondetur objectioni, qua dicunt cum Apostolo: Obedire oportet Deo, non hominibus; et de quibusdam aliis.
 
 
-[0817A] {#pl.204.0817a}
+[817A] {#pl.204.817a}
 I. Sane sive laicus, sive clericus in haeresim lapsus fuerit, a fidelibus audiendus non est, sed vitandus. Haereticus vero est, qui antiquam, seu alterius haeresim sequitur, vel novam fingit. Tales sunt qui dicunt, non esse obediendum episcopis, sacerdotibus, nec, quod dictu horribile est! sanctae Romanae Ecclesiae. Istos tales haereticos esse seu infideles, ex eo constat, quod supra ditum est: « Sola enim est obedientia, quae fidei meritum possidet; » qua sine, quisque infidelis convincitur, etsi fidelis esse videatur.
 II. Sed, inquiunt, obedimus Deo, non hominibus, sequentes Petrum qui dixit: « Obedire oportet Deo magis quam hominibus (Act. V) . » Dominus quippe praeceperat discipulis dicens: « Euntes in mundum universum, praedicate Evangelium omni creaturae (Marc. XVI) . » Principes vero sacerdotum et magistratus templi, et seniores prohibuerant, ne docerent, aut loquerentur in nomine Jesu. Videns ergo Petrus Christum jussisse, ut docerent omnem creaturam: et econtra, principes Judaeorum prohibuisse, dixit: « Obedire oportet Deo magis quam hominibus. »
 
 
-[0817B] {#pl.204.0817b}
+[817B] {#pl.204.817b}
 III. Sed ex hac scriptura praescripti haeretici errorem suum defendere nequeunt. Non est enim eis a Deo injunctum, ut doceant. Illi enim, quos Dominus mittit sicut praedictum est, evidentia signa humilitatis, cujus individua comes est obedientia, et charitatis, aliarumque virtutum et miraculorum habent: « Domino cooperante, et sermonem confirmante sequentibus signis (Marc. XVI) . » Haec signa illi non habent; quare nec a Deo missi sunt, nec loqui debent. Unde, cum beatus Job vocasset amicos suos, in specie haereticorum, « fabricatores mendacii, et cultores perversorum dogmatum, » subdit: « Utinam taceretis, ut putaremini sapientes! » (Job XIII.) Item: « Nunquid indiget Deus vestro mendacio, ut pro illo loquamini dolos? (ibid) . » Et item: « Nunquid habebunt finem verba ventosa? » (Job XVI.) Et rursum: « Rugae meae testimonium dicunt contra me: et suscitatur falsiloquus contra faciem meam contradicens mihi (ibid.) . » Et item: « Verbosi amici mei (ibid.) . » Et item: « Attendite ad me, et obstupescite, et superponite digitum ori vestro (Job XXI) . » Et item: « Responsio vestra ostensa est repugnare veritati (ibid.) . » Dominus quoque dixit ad Eliphaz Themanitem: « Iratus est furor meus in te, et in duos amicos tuos; quia non estis locuti coram me rectum sicut servus meus Job (Job XLII) . » Teste vero Gregorio, Job habet typum sanctae Ecclesiae, et ejus amici figuram haereticorum; qui eo dicuntur amici, quod sanctae Ecclesiae in quibusdam sacramentis communicant; sed in erroribus, quos sectantur, vel fingunt, dicuntur fabricatores mendacii. Et quia in ipsis defendendis laborant, dicuntur cultores perversorum dogmatum. Et quoniam eorum malitia latet, vocantur rugae, qui dicunt testimonium contra sanctam Ecclesiam, dum eam simul oppugnant, non rationibus, sed sermonibus falsis et inutilibus; et ideo dicuntur falsiloqui et verbosi, et eorum verba ventosa. Et ideo eis expedit tacere. Unde, et optat Job ut taceant; et ut superponant digitum ori, et attendant rectores sanctae Ecclesiae loquentes, implentes illud Jacobi (cap. I) : « Sit autem omnis homo velox ad audiendum, et tardus ad loquendum. »
 
 
-[0818A] {#pl.204.0818a}
+[818A] {#pl.204.818a}
 IV. Provocant vero iram Dei in se, quia aliter quam sancta Ecclesia, docent. Qua de re, nec eorum sacrificia, nec orationes Deus suscipit; sed, si eis poenitentibus sancta Ecclesia pro eis offerat, vel oret, suscipit. Unde et Dominus ait amicis Job: « Sumite vobis septem tauros, et septem arietes, et ite ad servum meum Job; et offerat holocaustum pro vobis; Job autem servus meus, orabit pro vobis; faciem ejus suscipiam, ut non vobis imputetur in stultitiam. Neque enim locuti estis coram me rectum, sicut servus meus Job. Et fecerunt sicut fuerat ad eos locutus Dominus; et suscepit Dominus faciem Job, et conversus est ad poenitentiam Job, cum oraret ille pro amicis suis (Job XLII) . »
 
 
-[0818B] {#pl.204.0818b}
+[818B] {#pl.204.818b}
 V. Desinant ergo haeretici verbosari; et relicto superbo principatu, quasi immolatis tauris et arietibus, poenitendo ad sanctam redeant Ecclesiam; quae sacrificiis et precibus, pro eorum erratibus intercedit; quoniam, extraneam, nullius sacrificium, vel oratio suscipitur.
 
 
-[0818C] {#pl.204.0818c}
+[818C] {#pl.204.818c}
 VI. Apostolos igitur a Deo esse missos, vitae honestas, miraculorum novitas, doctrinae integritas testabantur. Qua de causa, Judaeis infidelibus, Domini crucifixoribus, ac discipulorum persecutoribus, praecipientibus aliud, ut scilicet nomen Domini exstingueretur, quasi blasphemantibus Deum, apostoli obedire non debuerunt; sed Domino cooperanti, et sermonem confirmanti sequentibus signis, qui et eos miserat. Sed econtra, praescripti omnino Deo non obediunt, et insuper obediunt infidelibus hominibus, id est haeresiarchis; quidam vero, nec Deo, nec hominibus. Deo quippe non obedire ex eo constat, quia non obediunt, quibus Dominus jussit obediri, scilicet qui sedent super cathedra Moysi, id est episcopis et sacerdotibus, qui locum Moysi tenent, dum populo Dei praesunt, regunt et Dei praecepta docent, ac perversos corripiunt. Hinc scriptum est: « Super cathedram Moysi sedent Scribae et Pharisaei: omnia ergo quaecunque dixerint vobis, servate et facite (Matth. XXIII) . » Praeterea Apostolus ait: « Obedite praepositis vestris, et subjacete eis (Hebr. XIII) . » Et Petrus: « Adolescentes, subditi estote senioribus (I Petr. V) . » Seniores vero vocat pastores gregis; de quibus supra dixerat: « Pascite, qui in vobis est, gregem Dei (ibid.) . »
 
 
-[0818D] {#pl.204.0818d}
+[818D] {#pl.204.818d}
 VII. Ex his certissime apparet, praenominatos haereticos nec Deo, nec apostolis obedire. Quidam vero in reprobum sensum traditi, hominibus perfidis, ut haeresiarchis obediunt, contemptis pastoribus Catholicis. Alii, quasi oves sine pastore, nullius obedientiae subjacent, quod lex Dei vocat « filios Belial (III Reg. XXI) , » hoc est « absque jugo. » Sane Dominus oves, quas per se paverat, ascensurus ad coelos, non sine pastore reliquit; sed beato Petro commendavit dicens: « Simon Joannis diligis me plus his? pasce oves meas (Joan. XXI) . » Quo exemplo instructi apostoli atque apostolici viri, per successiones temporum fidelibus Dei pastores praeficere curaverunt. Nam et grex sine pastore perit, et exercitus sine duce, et urbs sine domino, et regio sine rectore dissipatur, sicut scriptum est: « Ubi non est gubernator, corruit populus (Prov. XI) . »
 
 
-[0819B] {#pl.204.0819b}
+[819B] {#pl.204.819b}
 VIII. Ex his et hujusmodi attendant inimici veritatis, quantum desipiant, qui sine gubernatore Deo, vel homine exsistere praesumunt. Ex verbis igitur beati Petri, quibus se obedire Deo, non hominibus, astruere nitebantur, quasi Goliath proprio gladio jugulantur; dum nec Deo, nec hominibus catholicis obedire convincuntur. Eapropter, quasi infideles, et anathematizati, vitandi sunt, nec salutandi, nec in communionem recipiendi; sed fugiendi, et de medio tollendi. Hinc Apostolus ait: « Nolite jugum ducere cum infidelibus: quae enim participatio justitiae cum iniquis? Aut, quae societas luci ad tenebras? quae autem conventio Christi ad Belial? Aut quae pars fideli, cum infideli? qui autem consensus templo Dei, cum idolis? » (II Cor. VI) . Item idem Apostolus: « Sed licet nos, aut angelus de coelo evangelizet vobis, praeterquam quod evangelizavimus vobis, anathema sit. Sicut praediximus et nunc iterum dico: « Si quis vobis evangelizaverit praeter id quod accepistis, anathema sit (Gal. I) . » Et idem: « Haereticum hominem post unam et alteram correptionem devita, sciens quia subversus est qui hujusmodi est; » id est perditus est, qui et ita incorreptibilis, « et delinquit proprio judicio condemnatus (Tit. III) . »
 
 
-[0819C] {#pl.204.0819c}
+[819C] {#pl.204.819c}
 IX. Alii judicio Ecclesiae, ab ea, pro suis criminibus ejiciuntur; sed haeretici suo judicio ab ea recedunt. Idem praecipit Thessalonicensibus: « Ne commisceantur ei, qui non obedierit verbo (II Thess. III) » ejusdem Apostoli. Hinc et beatus Joannes: « Omnis qui recedit, et non permanet in doctrina Christi, Deum non habet (II Joan. IX) . » Et post pauca: « Si quis venit ad vos, et hanc doctrinam non affert, nolite recipere eum in domum; nec ave ei dixeritis. Qui enim dicit ille ave, communicat operibus malignis (II Joan., X) . » Hinc et beatus Paulus: « Denuntiamus vobis, fratres, in nomine Domini nostri Jesu Christi, ut subtrahatis vos ab omni fratre ambulante inordinate, et non secundum traditionem, quam acceperunt a nobis (II Thess. III) . » Et item: « Profana, et inaniloquia devita: multum enim proficiunt ad impietatem, » etc. (II Tim. II.) Et iterum: « Doctrinis variis et peregrinis nolite abduci (Hebr. XIII) . » Et item: « Auferte malum ex vobis ipsis (I Cor. V) , » quod fit, cum malus homo a communione Ecclesiae per disciplinam ecclesiasticam ejicitur. Et item: « Currebatis bene, quis vos impedivit veritati non obedire? Nemini consenseritis. Persuasio enim non est ex eo, qui vocat vos, » scilicet Deo, « sed ex diabolo. Modicum fermentum totam massam corrumpit (Gal. V) . » Et item: « Nolite communicare operibus infructuosis tenebrarum, magis autem et redarguite (Ephes. V) . » Et iterum: « Nemo vos decipiat in sublimitate sermonum (Col. II) , » quae scilicet non est, nisi in verbis. Et iterum Joannes: « Nol te credere omni spiritui; sed probate spiritus, si ex Deo sunt (I Joan. IV) . » Et beatus Petrus: « Charissimus frater noster Paulus, secundum datam sibi sapientiam scripsit vobis, sicut et in omnibus Epistolis: in quibus sunt quaedam difficilia intellectu, quae indocti, et instabiles depravant, sicut et caeteras scripturas, ad suam ipsorum damnationem. Vos igitur, fratres, praescientes, custodite vosmetipsos, ne insipientium errore traducti, excidatis a propria firmitate (II Petr. III) . »
 
 
-[0820B] {#pl.204.0820b}
+[820B] {#pl.204.820b}
 X. Haec sacrarum Scripturarum verba, quasi commonitoria salutis fidelibus Christi cogitanda, memoriterque retinenda excerpsimus; ut aperte sciant, non esse participationem, seu societatem habendam cum perfidis haereticis, nec audiendos, quasi anathematizatos, sed vitandos quasi perditos et manifeste incorrigibiles, nec eis commiscendum esse, quasi inobedientibus, nec salutandos, aut in domum recipiendos, quasi antichristos, sed quasi profanos et inaniloquos devitandos. Trahunt nempe ad impietatem et more cancri, paulatim sana membra, id est fideles, corrumpunt, atque quasi fermentum eos, qui sibi participant, quasi massam similae, amissa naturali dulcedine Catholicae unitatis inflant ad superbiam, et acidos reddunt, id est sibi conformes mente, sed et mente corruptos, ut ait Apostolus, et qui veritate privati sunt, existimantes quaestum esse pietatem, dum pro quaestu, non pro futuris praedicant. Hinc est quod non est eis communicandum, sed magis sunt redarguendi.
 
 
-[0820C] {#pl.204.0820c}
+[820C] {#pl.204.820c}
 XI. Unde et Apostolus utens verbis Isaiae, quasi filiis ait: « Exite de medio eorum, et separamini, dicit Dominus. Et immundum ne tetigeritis. Et ego recipiam vos, et ero vobis in patrem, et vos eritis mihi in filios et filias, dicit Dominus omnipotens (II Cor. VI) . » Separatur a malis, qui eorum opera non imitatur. Immundum non tangit qui peccatis non consentit. Exit, qui ore non parcit, sed quantum licet, corrigit. Haec est coelestis vox, quam Joannes audivit dicentem: « Exite de illa, populus meus, et ne participes sitis delictorum ejus, et de plagis ejus non accipiatis: quoniam pervenerunt peccata ejus usque ad coelum, et recordatus est Dominus iniquitatum ejus (Apoc. XVIII) . » Hic duobus modis non maculant nos, si eis non consentimus; sed redarguimus, quasi agentes opera tenebrarum, et quasi depravatores sanctarum Scripturarum, quasi infidelis et insipientes, et corruptores mentium, et quasi lupos spirituales, qui rapiunt et dispergunt gregem Domini, sicut scriptum est: « Intrinsecus sunt lupi rapaces (Matth. VII) . » Habentes animum venenatum, et intentionem, et exterius si copia detur, persequendo, et interius corrumpendo, et more spinarum, vel tribulorum, cruentantes eos, qui sibi appropinquant, et conscindentes, sicut scriptum est: « Nunquid colligunt de spinis uvas? aut de tribulis ficus? » (Matth. VII.)
 
 ### CAPUT VII. Declaratur, quos maxime seducant, quos non.
 
 
-[0821A] {#pl.204.0821a}
+[821A] {#pl.204.821a}
 CAPUT VII. Declaratur, quos maxime seducant, quos non.
 I. Ostenso, quantum noceant haeretici in populo Dei, videamus, cooperante Spiritu sancto, quos maxime seducant.
 
 
-[0821B] {#pl.204.0821b}
+[821B] {#pl.204.821b}
 II. Seducunt ergo mulieres, viros, non viriliter, sed muliebriter agentes: imperitos, mendaces; eos, qui non obediunt veritati, sed consentiunt iniquitati; avaros, denique eos, qui non habent signum in frontibus suis, id est charitatem in cordibus. Seducunt mulieres prius, per eas viros; ut diabolus prius Evam, et per eam Adam. Sic et Job per ejus uxorem subvertere voluit dicentem: « Adhuc permanes in simplicitate tua? Benedic Deo, et morere (Job II) . » Sic et per uxorem Pilati dicentem ei: « Nil tibi et justo illi: multa enim passa sum hodie per visum propter illum (Matth. XXVII) . » Mysterium passionis Domini voluit impedire, ne per ejus mortem, amitteret imperium. Hinc Apostolus de pseudochristis et haereticis ait Timotheo: « Habentes quidem speciem pietatis, virtutem autem ejus abnegantes; et hos devita. Ex his enim sunt, qui penetrant domos; et mulierculas ducunt captivas, oneratas peccatis, quae ducuntur variis desideriis (II Tim. III) . »
 
 
-[0821C] {#pl.204.0821c}
+[821C] {#pl.204.821c}
 III. Ecce patet, quia seducunt non firmos, sed mulieres seductibiles, dignas seduci, utpote oneratas peccatis. Seducunt et viros femineae debilitatis, sicut scriptum est: « Congregatio taurorum in vaccis populorum (Psal. LXVII) . » Tauros vocat haereticos; qui sunt superbi et indomiti cum vitiis; qui congregantur in vaccis populorum, hoc est in illis, qui facile possunt seduci.
 IV. Seducunt et imperitos. Unde in Proverbiis: « Mulier stulta et clamosa, plenaque illecebris vitiorum, et nihil omnino sciens, etc., » ait: « qui est parvulus, declinet ad me (Prov. IX) . » Mulier stulta et clamosa est haeretica pravitas. Stulta scilicet per fatuum intellectum; et clamosa per garrulitatem; « plenaque illecebris vitiorum; et nihil omnium sciens, » ait: « qui est parvulus declinet ad me. » Parvulus est omnis stultus, deficiens sensu.
 
 
-[0821D] {#pl.204.0821d}
+[821D] {#pl.204.821d}
 V. Seducunt et innocentes, scilicet simplices. Unde Apostolus: « Per dulces sermones et benedictiones seducunt corda innocentium (Rom. XVI) . » Seducunt et corde humiles; unde in Proverbiis: « Generatio quae pro dentibus gladios habet, et commandit molaribus suis, ut comedat inopes de terra, et pauperes (Prov. XXX) . » Ex omnibus haeretici pro dentibus gladios habent; quia eorum pravi doctores percutere magis quam mederi, occidere potius quam vivificare noverunt. Hi inopes de terra comedunt, dum quosdam sensu tardiores seducendo, in suo corpore velut mortuos tangunt. Similiter et pauperes ex omnibus, hoc est corde humiles, de congregatione fidelium supplantare conantur.
 
 
-[0822A] {#pl.204.0822a}
+[822A] {#pl.204.822a}
 VI. Seducere nituntur rectos corde. Unde: « Ecce peccatores intenderunt arcum, paraverunt sagittas suas in pharetra, ut sagittent in obscuro rectos corde (Psal. X) . » Peccatores, id est haeretici, intenderunt arcum, hoc est scripturam Veteris et Novi Testamenti ad se detorserunt, juxta suum errorem eam interpretantes; et paraverunt sagittas suas, hoc est venenata verba in corde; et hoc ideo, ut sagittent rectos corde in obscuro, id est in ambiguis. Vel sic: in obscuro, id est in simplici sensu, et propter carnales et imperitos obscurato. Vel, in obscura luna, id est Ecclesia, quae obscurata fuit in exordio fidei, vel quae obscuratur nebulis blasphemorum; vel, cum caedibus martyrum cruentatur. In hac obscuritate sagittant haeretici. Quia sciunt haec tempora decipiendis infirmis accommoda. Illis autem subversis, arbitrantur etiam sic attrahere rectos corde. Vel, filii Ecclesiae dicuntur obscura luna, dum peccant; in qua haeretici sagittant; cum per tales ministros Ecclesiae sacramenta praeparent per quos quosdam infirmos decipiunt, cum ministrorum merita attendere suggerunt.
 
 
-[0822C] {#pl.204.0822c}
+[822C] {#pl.204.822c}
 VII. Ex his patet quod seducunt infirmos et inscios. Quod ne fiat, Apostolus admonet dicens: « Ut jam non simus parvuli fluctuantes, et circumferamur omni vento doctrinae, in nequitia hominum, in astutia, ad circumventionem erroris (Ephes. IV) . » Non simus, inquit, garruli intellectu; fluctuantes, id est modo bene, modo male agentes; et circumferamur, alio urgente omni vento doctrinae. Doctrina pravorum, quasi ventus tempestatis impellit ignorantem et infirmum ad perditionem, id est naufragium. Quae doctrina fit in nequitia et astutia hominum, id est per homines nequam in se, et ad simplicium deceptionem astutos; quorum doctrina semper fit ad circumventionem erroris; hoc est ut aliqua circumventione in errorem inducant. Hinc ergo alibi ait: « Nolite fieri imprudentes, sed intelligentes, quae sit voluntas, » etc. (Ephes. V) . Et iterum: « Fratres, nolite pueri effici sensibus, sed malitia parvuli estote, sensibus autem perfecti estote (I Cor. XIV) . »
 
 
-[0822D] {#pl.204.0822d}
+[822D] {#pl.204.822d}
 VIII. Sane sapientes et fortes non seducunt. Unde in Proverbiis: « Frustra jacitur rete ante oculos pennatorum (Prov. I) . » Oculi pennatorum, animae sunt beatorum, virtutum pennis suffultae; quae acuto visu coelestia contemplantes, ad superna evolant. Ante quorum intuitum frustra ab impiis deceptionis rete praetenditur; quia divinitus adjutae, cunctos eorum laqueos facile transcendentes, ad supernam pertranseunt scientiam.
 
 
-[0823A] {#pl.204.0823a}
+[823A] {#pl.204.823a}
 IX. Seducunt et eos, qui veritatem, seu charitatem non recipiunt. Vel, si recipiunt, non recipiunt ut salvi fiant; et eos, qui consentiunt iniquitati. Unde Apostolus volens de diabolo, qui jam per pseudochristos operatur mysterium iniquitatis, ostendere, quos decipiat per Antichristum, ait: « Destruet illustratione adventus sui eum, cujus est adventus secundum operationem Satanae in omni virtute et signis, et prodigiis mendacibus et in omni seductione iniquitatis, iis qui pereunt: eo quod charitatem veritatis non receperunt, ut salvi fierent. Ideo mittet illis Deus operationem erroris, ut credant mendacio, ut judicentur omnes, qui non veritati, sed consenserunt iniquitati (II Thess. II) »
 
 
-[0823B] {#pl.204.0823b}
+[823B] {#pl.204.823b}
 X. Et Dominus in Evangelio Joannis: « Ego veni in nomine Patris mei et non accipitis me. Si alius venerit in nomine suo, illum accipietis (Joan. V) . » Ecce qui veritatem, quae Christus est, non recipit, districto Dei judicio, credit mendacio et recipit erroris operatorem: et qui veris Dei signis non credidit, credit mendacibus ut qui a veritate se elongavit et ejus signis; jungitur mendaci per mendacia signa. Unde et David de reprobis: « Secundum opera manuum ejus tribue ipsis: redde retributionem eorum ipsis; quoniam non intellexerunt opera Domini, et in opera manuum ejus destrues illos et non aedificabis eos (Psal. XXVII) . »
 XI. Denique seducunt eos, in quibus non est signum Dei, id est charitas, seu virtus fidei. Unde in Apocalypsi praeceptum est in specie haereticorum locustis, ne laederent fenum terrae, neque omne viride, neque omnem arborem, nisi tantum homines, qui non habent signum Dei in frontibus suis. Quid heic terra significat, nisi sanctam Ecclesiam, sicut scriptum est: « Terra in aeternum stat? (Eccle. I) » Hujus terrae fenum, sunt incipientes, adhuc formidantes aestum tribulationum; sed tamen fidei et unitati Ecclesiae totis radicibus pro posse inhaerentes. Viride vero quid aliud significat, nisi eos, qui virorem sui ostendunt, qui vitam fidei operum profectibus ostendunt? Quid vero arbor significat, nisi contemplatione et operum seu virtutum excellentia sublimes?
 
 
-[0823C] {#pl.204.0823c}
+[823C] {#pl.204.823c}
 XII. His igitur tribus fidelium generibus haeretici non nocent; sed his, qui non habent « signum Dei » id est charitatem. « In quo, » ut beatus Joannes ait, « manifesti sunt filii Dei et filii diaboli (I Joan. III) . » Et Dominus: « In hoc cognoscent, quia mei eritis discipuli, si dilectionem habueritis ad invicem (Joan. XIII) . Vel signum Dei, est virtus Dei; de qua idem Joannes: « Haec est victoria, quae vincit mundum, fides vestra (I Joan. V) . » Hi igitur qui hoc signum non habent, dignum est ut laedantur; ut « qui in sordibus sunt, sordescant adhuc (Apoc. XXII) ; » et consummetur nequitia peccatorum (Psal. VII) . » Digni sunt, ut tales habeant magistros, qui magistrum unum contempserunt Deum, per quos caecos caeci in foveam cadant. Hic in Osee haeresiarchis dicitur: « Laqueus facti estis speculationi omnes vos, et expansum rete super Thabor (Ose. V) . » Laqueus sunt et rete, per quos qui signo Dei carent irretiuntur in speculatione coelestium, quam illis promittunt.
 
 
-[0824A] {#pl.204.0824a}
+[824A] {#pl.204.824a}
 XIII. Merito vero per locustas instabiles, saltantes, ore nocentes frugibus, plus quam caetera minuta animalia, haeretici designantur. Quia, « in veritate non steterunt, sed exierunt ex nobis; quia non erant ex nobis. Si enim fuissent ex nobis, mansissent utique nobiscum. » Et in disceptatione positi quasi saltant, dum in aliquo errore convicti ad aliquam fugiunt, imo saltant, umbram rationis, ne victi videantur. Ore vero nocent; quia, sicut scriptum est: « Acuerunt linguas suas sicut serpentes, venenum aspidum sub labiis eorum (Psal. XIII) . » Acuerunt linguas suas sicut serpentes, ut per dulces sermones et benedictiones seducant corda innocentium. Et ideo venenum aspidum est eis, non in labiis, sed sub labiis; quia non aperte, sed occulte laedunt et more serpentium per linguam morsu venenum erroris insanabile immittunt. Unde et plus quam caeteri pravi homines, qui per minuta animalia figurantur, ore nocent frugibus, id est operibus et virtutibus quorumdam fidelium. Quia ea, quae nec penitus auferunt, quandoque vitiant et corrumpunt: ut aut ex toto priventur fide Catholica; aut in fide haesitent. Quod quantum sit malum, ex verbis beati Jacobi patet, qui ait: « Qui vero haesitat, » in fide scilicet, « similis est fluctui maris, qui a vento movetur, etc. Non ergo aestimet homo ille, quod aliquid accipiat a Domino (Jac. I) . »
 
 
-[0824C] {#pl.204.0824c}
+[824C] {#pl.204.824c}
 XIV. Sane et avari, plerumque exigentibus culpis suis merentur seduci. Unde legitur, diabolum dixisse contra Achab regem, sed idololatram: « Ego decipiam Achab. Et dictum est: In quo decipies? Qui respondit: Egrediar et ero spiritus mendax in ore omnium prophetarum ejus (II Par. XVIII) . » Achab enim rex, peccatis magnis praecedentibus, dignus erat ut tali deceptione debuisset damnari: quatenus, qui saepe volens ceciderat in culpam, quandoque nolens caperetur ad poenam. Occulta justitia licentia malignis spiritibus datur; ut quos volentes in peccati laqueo strangulant, in peccati poena etiam nolentes trahant.
 
 
-[0824D] {#pl.204.0824d}
+[824D] {#pl.204.824d}
 XV. Item is, qui vitam reprobam non mutat, a perpetrandis peccatis animum non avertit, cum a propheta aliquid requirit, illa audit Deo disponente, quae meretur audire damnandus. Ecce et domus Israel a cultu Dei sub idolorum servitute recesserat et tamen ad prophetas, a quibus decipi consueverat, spe veniebat prospera requirens. Cum vero ex ore prophetarum, perversa agens, prospera audiret; quid aliud superna judicia agebant, nisi, ut peccator populus in suo corde caperetur? quatenus, qui perfidiam sequendo deliquerat, sic prophetarum suorum blandis sermonibus deciperetur; ut jam nec pertimesceret, quia deliquisset: et tanto post durius raperetur ad poenam, quanto nunc securius viveret in culpa.
 
 
-[0825A] {#pl.204.0825a}
+[825A] {#pl.204.825a}
 XVI. Sed ecce, largiente Deo, genus humanum veram fidem publice fatetur, subdi cuilibet creaturae in adoratione renuit. Securus ergo, prophetam quilibet fide positus consulit; quia hoc auditurus est, quod audire fidem decet. Fidenter dico, si ab immunditiis aliis, atque a pravis actibus recessit, securus est. Nam cum Paulus clamet, « et avaritia, quae est idolorum servitus (Gal. V) ; » quisquis adhuc avaritiae subjectus est, a cultu idolorum liber non est. Si ergo is, qui avaritiae anhelat, in fide quidem positus esse videtur, sed aliena ambit, accipere honores mundi desiderat, temporalem gloriam concupiscit atque de hac eadem gloria prophetam consulat; justum valde est ut ex culpae suae merito a prophetae ore prospera audiat; quatenus, si verba Dei audire in sacro eloquio noluit, ut terrena despiceret, coelestia amaret; illud, Deo judice, ex prophetae sui ore audiat, unde amplius obligatus cadat.
 
 
-[0825B] {#pl.204.0825b}
+[825B] {#pl.204.825b}
 XVII. Ecce ex his patet, quod avari a cultu idolorum liberi non sunt, quamvis in fide positi videantur. Unde, Deo judice, illud ex prophetae sui ore audiunt, unde obligati cadant. Et ut generaliter dicamus qui vitam reprobam non mutat, ille audiet, Deo disponente, quae meretur audire damnandus; ut sic caecorum duces sint caeci.
 
 ### CAPUT VIII. Contra hoc, quod mulieres praedicare posse dicunt.
 CAPUT VIII. Contra hoc, quod mulieres praedicare posse dicunt.
 
 
-[0825C] {#pl.204.0825c}
+[825C] {#pl.204.825c}
 I. Praeter errores jam dictos, graviter errant; quia feminas, quas suo consortio admittunt, docere permittunt, cum hoc sit apostolicae doctrinae contrarium. Scriptum est enim: « Mulieres in ecclesiis taceant. Non enim permittitur eis loqui. Si quid autem volunt discere; domi viros suos interrogent. Turpe est enim mulieri loqui in ecclesia (I Cor. XIV) ; » ecce Apostolus jubet, ut mulieres taceant in ecclesiis materialibus, vel in congregationibus fidelium, non quidem ab oratione vel laude Dei, sed a doctrina; et ne quae in ecclesia aliquid interrogent sub occasione docendi, sed domi viros suos. Unde apertius alibi ait: « Mulier in silentio discat cum omni subjectione: docere mulieri non permitto, neque dominari in virum, sed esse in silentio. Adam enim primum formatus est, deinde Eva. Et Adam non est seductus, mulier autem seducta in praevaricatione fuit (I Tim. II) . » Ecce aperte Apostolus dicit, ut mulier, etiam cum discit sileat, nec doctorem Ecclesiae interroget. Docere quoque non permittitur, vel dominari in virum duabus de causis: tum scilicet, quia post virum formata est; tum etiam, quia seducta fuit in praevaricatione Dominici praecepti, quasi diceret: Et non vir.
 
 
-[0825D] {#pl.204.0825d}
+[825D] {#pl.204.825d}
 II. Igitur ratione temporis, et culpa exigente, docere non permittitur, vel dominari in virum; nec doctorem interrogare; quia pro peccato quod ipsa induxit, semper verecunda, conspectum publicum fugere potius debet, quam quaerere. Beatus quoque Petrus ait: « Muneres subditae sint viris suis, ut et si qui non credunt verbo, per mulierum conversationem sine verbo lucrifiant; considerantes in timore sanctam conversationem vestram (I Petr. III) . » Ecce, hic dicitur aperte, quomodo fideles mulieres debent lucrifacere viros infideles, scilicet exemplo sanctae conversationis, sine verbo praedicationis. Unde colligitur, quia si virum docere non potest verbo, sed opere tantum, multo minus alios docere potest verbo. Timendum est enim, ne hostis antiquus arte pristina utens, per mulieris verbum virum seducat. Sic ait ad Job per mulierem: « Adhuc permanes in simplicitate tua? Benedic Deo, » id est maledic « et morere (Job, II) . » Sed vir in quiete et tribulatione perfectus, repulit eam dicens: « Quasi una de stultis mulieribus locuta es (ibid.) . » Et sic in sterquilinio positus superavit eum, qui primum hominem in paradiso prostravit. Hinc et in lege dicitur mulieri: « Sub viri potestate eris (Gen. III) . » Hinc et Apostolo teste: « Mulier si comam nutriat, gloria est illi; quoniam capilli pro velamine dati sunt ei (I Cor. XI) . » Ecce, quae debet esse gloria mulieris, scilicet velare se ipsam in signum scilicet subjectionis: « Caput enim mulieris vir (Ephes. V) . » Et iterum: « Omnis mulier orans, aut prophetans non velato capite, deturpat caput suum (I Cor. XI) . » Et iterum: « Non est creatus vir propter mulierem, sed mulier propter virum. Ideo non debet mulier potestatem habere supra caput et propter angelos (ibid.) ; » quibus scilicet grata est, sacrata et pia significatio.
 
 
-[0826C] {#pl.204.0826c}
+[826C] {#pl.204.826c}
 III. Qua ergo temeritate praesumat mulier verba Dei publice docere, quae ipsum Deum orare, aut prohetare non debet, nisi velata? Et si caput mulieris est vir, qua fronte audeat docere virum, scilicet caput suum? Et si in signum subjectionis et pudoris velamen debet habere, reminiscatur peccati, pro quo ex prima praevaricatione punita est, et viro subjecta; nec legem libertatis docere praesumat subjecta. Hinc in decretis dist. 23, per concilium Carthaginense VI jubetur: « Mulier, quamvis docta et sancta, viros in conventu docere non praesumat. Laicus autem, praesentibus clericis, nisi ipsis rogantibus, docere non audeat. »
 IV. Praeterea gloriosa Dei Mater et Virgo, quae « conservabat omnia verba » sibi ostensa, « conferens in corde suo (Luc. II) , » non legitur praedicasse. Sed nec Maria Magdalena, aut aliqua de mulieribus, quae secutae sunt Dominum.
 
 
-[0826D] {#pl.204.0826d}
+[826D] {#pl.204.826d}
 V. Sed, dicunt inimici veritatis, mulieres debere docere; eo quod Apostolus dicat ad Titum: « Anus similiter, » scilicet exhortare, ut sint, « in habitu sancto; non criminatrices, non multo vino servientes, bene docentes; ut prudentiam doceant adolescentulas, ut viros suos ament; filios suos diligant, prudentes, castas, sobrias, curam domus habentes, benignas, subditas viris suis, ut non blasphemetur verbum Domini (Tit. II) . » Ad quod notandum est. Apostolum non dicere, ut publice viros anus doceant, sed private adolescentulas, ita tamen ut eas prudentiam illam doceant quam consequenter subdit. Nec tamen nisi anus docere permittit; quae sicut aetate, sic morum maturitate adolescentulas excedunt; ut praeter ea, quae cum senibus communia habent, quae superius dixit Apostolus; scilicet, ut sint sobrii, pudici, pudentes, sani in fide, in dilectione et patientia; habeant quae pro sexu illo propria subjungit Apostolus dicens: ut sint « in habitu sancto, » etc. Repelluntur igitur, ne doceant mulieres haeresim sapientes, secundum praedicta autem verba, ne doceant, nisi sint anus moribus et aetate, et ne doceant, nisi adolescentulas: imo, omnino interdicitur eis, ne doceant; ideo scilicet quia non sunt sanae in fide, sine qua esse convincitur, quisquis obediens non est, ut superius monstratum est.
 
 
-[0827B] {#pl.204.0827b}
+[827B] {#pl.204.827b}
 VI. Item hunc errorem confirmare nituntur exemplo Annae prophetissae, quae Evangelio teste in ipsa hora, qua Dominus oblatus est in templo, superveniens confitebatur Domino et loquebatur de illo omnibus, qui exspectabant redemptionem Israel.
 VII. Sed attendant, qualis erat Anna. Erat quippe, viro mortuo, vidua usque annos octoginta quatuor; « quae non discedebat de templo, jejuniis et obsecrationibus serviens nocte ac die (Luc. II) . » Merito ergo tam diuturnae abstinentiae, continentiae, et continuae orationis data est ei prophetia. Adducat quis talem feminam: et ego libenter audiam, non docentem, sed confitentem sua peccata Deo, vel confitentem Domino confessione laudis. Nec dicitur hic, quia praedicavit vel docuit; sed « locuta est de Christo omnibus, qui exspectabant redemptionem Israel (ibid.) . » Non est idem, praedicare et loqui. Omnis enim, qui praedicat vel docet, loquitur; sed non omnis, qui loquitur, praedicat aut docet. Loquitur enim quis, dum orat, nec tamen dicitur docere. Loquebatur ergo de Christo, confitendo, id est laudando vel prophetando, non docendo. Diversa enim sunt dona Spiritus, scilicet prophetia et doctrina; quod potest perpendi ex verbis Apostoli dicentis: « Nunc autem, fratres, si venero ad vos linguis loquens, quid vobis prodero, nisi vobis loquar aut in revelatione, aut in scientia, aut in prophetia, aut in doctrina? » (Ibid.) Et iterum: « Cum convenitis, fratres, unusquisque vestrum psalmum habet, doctrinam habet, apocalypsin habet, linguam habet, interpretationem habet. Omnia ad aedificationem fiant (I Cor. XIV) . » Et iterum: Vos estis corpus Christi, et membrum de membro. Et quosdam quidem posuit Deus in Ecclesia, primum apostolos, secundo prophetas, tertio doctores, deinde virtutes, exinde gratias curationum, opitulationes, gubernationes, genera linguarum (I Cor. XII) . » Et iterum: « Alii quidem per Spiritum datur sermo sapientiae; alii autem sermo scientiae secundum eumdem Spiritum, alteri fides in eodem Spiritu, alteri gratia sanitatum in uno Spiritu; alteri operatio virtutum, alteri prophetia. alteri discretio spirituum, alteri gratia linguarum, alteri interpretatio sermonum (ibid.) . » Cum igitur aliud sit donum prophetiae, aliud sermo doctrinae, secure concesserim, Annam, seu quasdam mulieres prophetasse; nec tamen consequenter dicendum erit, easdem docuisse; alioqui male posuit Apostolus eadem quasi diversa.
 
 ### CAPUT IX. Contra hoc quod dicunt defunctis fidelibus non prodesse vivorum eleemosynas, jejunia, missarum solemnia, aliasve orationes.
 
 
-[0828A] {#pl.204.0828a}
+[828A] {#pl.204.828a}
 CAPUT IX. Contra hoc quod dicunt defunctis fidelibus non prodesse vivorum eleemosynas, jejunia, missarum solemnia, aliasve orationes.
 I. Et quoniam mos est male errantium, nisi continuo resipiscant, in deteriora labi, « ut qui nocent noceant adhuc; et qui in sordibus sunt, sordescant adhuc; ut et consummetur nequitia peccatorum (Apoc. XXII) ; » audent jam insani haeretici, eis quos seducunt, dicere: defunctis nihil prodesse fidelium vivorum eleemosynas, jejunia, orationes, nec etiam missarum solemnia, seu orationes pro eis factas. Haec haeresis refellenda est prius auctoritatibus canonicis; deinde scripturis Patrum catholicorum, seu rationibus catholicis.
 
 
-[0828B] {#pl.204.0828b}
+[828B] {#pl.204.828b}
 II. Legitur ergo in libro Machabaeorum: « Quod vir fortissimus Judas, facta collatione, duodecim millia drachmas argenti misit Hierosolymam, offerri pro peccatis mortuorum sacrificium, » etc. (II Mach. XII.) Ecce vir fide plenus, zelo legis Dei accensus, pro populo Dei multum orans, Deo devotus, tyrannis resistens, pro lege Dei sui certans usque ad mortem, pro his « qui cum pietate dormitionem acceperant (ibid.) , » duodecim millia drachmas misit Hierosolymam offerri. Hoc Ecclesia catholica legit devote, praedicat publice et servat in exemplo, offerens pro fidelibus defunctis, ut a cunctis reatibus absoluti, cum Deo sine fine laetentur.
 
 
-[0828C] {#pl.204.0828c}
+[828C] {#pl.204.828c}
 III. Et certe legimus in Novo Testamento, circumcisionem, aliaque nonnulla Veteris Testamenti instituta, debere cessare; nusquam vero legitur sacrificia pro fidelibus defunctis esse prohibita: cum certo certius sit, quaedam peccata nonnullorum fidelium hic solvi, quaedam in futuro. Unde et in libro Machabaeorum habetur: « Sancta et salubris est cogitatio pro defunctis exorare, ut a peccatis solvantur (ibid.) . » Inde etiam Dominus ait: « Qui autem dixerit (verbum) contra Spiritum sanctum, non remittetur ei, neque in hoc saeculo, neque in futuro (Matth. XII) . » In qua sententia datur intelligi, quasdam culpas in hoc saeculo, quasdam vero in futuro posse laxari. Quod enim de uno negatur, consequens intellectus patet, quia de quibusdam conceditur, parvis scilicet, minimisque peccatis; sicut est assiduus otiosus sermo, immoderatus risus, peccatum curae rei familiaris; quae vix sine culpa vel ab ipsis agitur, qui culpam qualiter declinare valeant, sciunt; aut in non gravibus rebus error ignorantiae. Hinc et beatus Augustinus ait in Enchiridio: « Neque negandum est defunctorum animas, pietate suorum viventium relevari, cum pro illis sacrificium mediatori offertur, vel eleemosynae in ecclesia fiunt. » Et iterum: « Cum sacrificia sive altaris, sive quarumcunque eleemosynarum pro baptizatis omnibus offeruntur, pro valde bonis gratiarum actiones sunt; pro valde malis, etsi nulla sunt adjumenta mortuorum, qualescunque vivorum consolationes sunt; pro non valde malis, propitiationes sunt. Quibus autem prosunt, aut ad hoc prosunt, ut sit plena remissio, aut certe ut tolerabilior fiat ipsa damuatio. »
 
 
-[0829A] {#pl.204.0829a}
+[829A] {#pl.204.829a}
 IV. Praeterea, quod preces viventium prosint defunctis fidelibus, exemplis constat non paucis. Ecce enim, cum teste beato Gregorio, Germanus Capuanus episcopus, ex praecepto medicorum, pro corporis salute Angulanas thermas ingressus esset ut lavaretur, Paschasium sedis apostolicae diaconum jam defunctum, qui mirae sanctitatis fuerat, eleemosynarum maxime operibus vacans, cultor pauperum, et contemptor sui, stantem et obsequentem in caloribus invenit. Et inquisitus, quid illic tantus vir faceret? Respondit: se in poenali illo loco deputatum, ideo tantum, quia contra Symmachum pro Laurentio senserat; ut eo spreto. Laurentius summus pontifex crearetur; aliis fidelibus contra sentientibus, qui et praevaluerunt. « Sed quaeso, inquit, te pro me Dominum deprecare: atque in hoc cognosces, quod exauditus sis; si huc rediens, me non invenies. » Qua de re vir Domini Germanus se in precibus strinxit. Et post paucos dies rediit, sed jam praedictum Paschasium in loco eodem minime invenit.
 
 
-[0829B] {#pl.204.0829b}
+[829B] {#pl.204.829b}
 V. In eodem quoque libro, Petro interrogante quidnam esse possit quo mortuorum valeat animabus prodesse, respondet beatus Gregorius: « Si culpae post mortem insolubiles non sunt, multum solet animas, etiam post mortem, sacra oblatio hostiae salutaris adjuvare; ita ut hoc nonnunquam ipsae defunctorum animae videantur expetere. » Presbyter enim quidam in dioecesi Centumcellensis urbis, in aquis calidis, quoties necessitas corporis exigebat, lavari consueverat; cum quidam vir incognitus cum magno famulatu de pedibus calceamenta abstrahebat, vestimenta suscipiebat, exeunti a caloribus sabana praebebat, atque omne ministerium peragebat. Cumque hoc saepius fieret, quadam die duas oblationum coronas obsequenti sibi viro pro benedictione obtulit; petens ut benigne susciperet, quod ei charitatis gratia offerebat; quam oblationem humiliter renuens, inter caetera ait: « Si mihi patrocinari vis, ommnipotenti Deo pro me offer hunc panem, ut pro peccatis intervenias: et tunc te auditum esse cognosces, cum huc ad lavandum veneris, et me non inveneris. » In quibus verbis disparuit; et is qui homo esse videbatur, evanescendo innotuit, quia spiritus fuit. Idem vero presbyter, hebdomada se continua pro eo in lacrymis afflixit, salutarem hostiam quotidie obtulit, et reversus post ad balneum eum jam minime invenit. Qua ex re, quantum prosit animabus immolatio sacrae oblationis ostenditur, quando hanc et ipsi mortuorum spiritus a viventibus petunt et signa indicant, quibus per eam absoluti videantur.
 
 
-[0829D] {#pl.204.0829d}
+[829D] {#pl.204.829d}
 VI. Monachus quoque quidam in monasterio Beati Gregorii in ultima aegritudine pro tribus aureis, quos absconderat quasi proprios, a fratribus contemptus est; ut ejus morti interesse nollent, et fratrum sepultura careret. A morte vero ejus XXX diebus evolutis, consulente beato Gregorio, XXX diebus continuis salutaris est hostia immolata. Et post hoc, apparens cuidam per visionem nocte, dixit sibi bene esse; quia communionem receperat, cum praecedenti die tricesima oblatio fuisset impleta pro eo.
 
 
-[0830A] {#pl.204.0830a}
+[830A] {#pl.204.830a}
 VII. Ecce his patet exemplis, multum prodesse spiritibus defunctorum preces, et immolationem hostiae salutaris; cum per ista a peccato dissensionis seu schismatis praedictus Paschasius, et a peccato proprietatis post amaritudinem animi habitam in exitu, et post ignis purgatorii cruciatum XXX dierum, praescriptus monachus sit absolutus.
 
 
-[0830B] {#pl.204.0830b}
+[830B] {#pl.204.830b}
 VIII. Hoc etiam roboratur, et amoto omni dubietatis scrupulo confirmatur testimonio, et longissima consuetudine catholicae Ecclesiae, Apostolo toste, « columna et firmamentum veritatis (I Tim. III) . » Orat namque pro defunctis fidelibus, non solum alias, sed etiam inter sacra missarum solemnia. Et certe, si nulla alia suppeteret auctoritas, exemplum, aut ratio, sufficere deberet sanctae Ecclesiae tanto tempore approbata consuetudo. Nam, si « in ore duorum aut trium testium stat omne verbum (II Cor. XV) ; » quanto magis si tota Ecclesia, ubique terrarum hoc concorditer clamat; Spiritus enim sanctus, sicut Dominus ait, docet (eam) omnem veritatem. Hic replevit orbem terrarum, id est sanctam Ecclesiam, quae est ubique terrarum; et ideo non permittit errare ipsam. Haec est enim septem lucernae supra candelabrum tabernaculi. Septiformis quippe gratia Spiritus sancti, catholicam illustrat Ecclesiam, ne tenebris errorum involvatur.
 
 
-[0830C] {#pl.204.0830c}
+[830C] {#pl.204.830c}
 IX. His etiam adminiculantur rationes catholicae. Etenim, ut ait Augustinus: « Quidam vivendi modus nec tam bonus est, ut non requirat ista post mortem; nec tam malus, ut ei non prosint ista post mortem. Est vero talis in bono, ut non requirat ista: estque rursus talis in malo, ut nec his valeat, cum de hac vita transierit, adjuvari. Ergo pro non valde malis propitiationes sunt, pro valde bonis gratiarum actiones; pro valde malis nulla sunt adjumenta mortuorum, sed vivorum qualescunque consolationes. »
 
 
-[0830D] {#pl.204.0830d}
+[830D] {#pl.204.830d}
 X. Nec mirum, si viventium beneficia, vel orationes mortuis corporaliter prosint in quibusdam culpis solvendis; cum prosint etiam mortuis in anima ad infidelitatis vel aliorum criminum labem abolendam. Oravit quippe beatus Stephanus pro lapidantibus, et conversus est Paulus. Oraverunt pro paralytico, quem portabant quatuor viri, et dimissa sunt ei peccata, et corporis salus reparata.
 XI. Item, Christus corporaliter positus in monumento, spiritu in infernum descendens eduxit inde suos: quid igitur mirum si electi, ad loca purgationis descendentes, inde postea educantur, cum pro ipsis illa victima immoletur, quae singulariter ab aeterno interitu animam salvat, quae mortem Unigeniti nobis per mysterium reparat? Et si oratio pro alio facta confert ei; quid mirum, si eleemosynam aut jejunium pro alio exhibitum ei prosit? Sunt illa enim verba Apostoli: « Sine intermissione orate (I Thess. V) . » Ait sanctus Augustinus: « Justus nunquam desinit orare, nisi desinat justus esse. Semper orat, qui semper bene agit. »
 
 
-[0831A] {#pl.204.0831a}
+[831A] {#pl.204.831a}
 XII. Item: « Sicut in uno corpore multa membra habemus; omnia autem membra non eumdem actum habent: ita multi unum corpus sumus in Christo; singuli autem alter alterius membra, Deus autem temperavit corpus, ut non sit schisma, » id est discordia, « in corpore (Rom. XII) . » id est in Ecclesia, ubi debet esse unitas. « Sed in id ipsum pro invicem sollicita sunt membra (I Cor. XII) . » Sollicita, inquam, sint in id sollicitudinis, quod sit ipsum, id est indifferens, ut non minus pro alio, quam pro se (laboret). « Si quid patitur unum membrum, compatiuntur omnia membra. Sive gloriatur unum membrum, congaudent omnia membra (ibid.) . »
 
 
-[0831B] {#pl.204.0831b}
+[831B] {#pl.204.831b}
 XIII. Ex his patet quod sicut per eamdem animam diversa membra vivunt et colligantur; sic et per eumdem Spiritum Christi diversa ejus membra reguntur et in unitate conservantur. Inde est quod pro se invicem solliciti sunt omnes fideles in Christi corpore constituti; ut si quid patitur unus, compatiantur caeteri. Et ideo, fidelibus in igne purgatorio patientibus, caeteri compatientes solliciti sunt pro eis: « Sollicitudine » vero « non pigri (Rom. XII) , » sed quasi pro se laborant, pro eis absolvendis. Inde est quod jejunando, vigilando, eleemosynis aliisque piis actibus insistendo, orationibus instando, talibus remediis et vivis et defunctis in Christi corpore per unitatem fidei et compagem dilectionis constitutis subvenire procurat.
 
 
-[0831C] {#pl.204.0831c}
+[831C] {#pl.204.831c}
 XIV. Et nimirum « sanctus et verus, qui habet clavem David, qui claudit, et nemo aperit, aperit et nemo claudit, qui habet claves mortis et inferni, desiderium pauperum exaudit, et aures ejus in preces eorum (Apoc. III) , » ut eos solvat, quos Ecclesia solvit; eos liget, quos Ecclesia ligat, sicut ipse ait: « Quodcunque ligaveritis super terram, erit ligatum et in coelis; et quodcunque solveritis super terram, erit solutum et in coelo (Matth. XVI) . » Ideoque si quos Ecclesia solvit super terram, solvuntur et in coelo, sive viventes et morientes fideles. Ait enim: Quodcunque.
 
 
-[0831D] {#pl.204.0831d}
+[831D] {#pl.204.831d}
 XV. Legitur etiam in libro Dialogorum, quod beatus Benedictus pro vitio linguae, nisi se corrigerent, duas sanctimoniales excommunicavit; quae, pristinis moribus non mutatis, post paululum defunctae sunt, et in ecclesia sepultae. Sed dum sanctae communionis hostia fieret, ab ecclesia exire videbantur. Tunc beato Benedicto indicatum est; qui protinus, manu sua dedit oblationem, jubens, ut pro eis offerretur. Quae dum pro eis fuisset immolata, non sunt visae ulterius ab ecclesia exire. Communionem quippe a Domino per servum Domini receperant. Ecce et ex hoc patet, quantum prosit oblatio fidelium spiritibus defunctorum. Ut enim caro judicare de spiritibus possit, hoc largiri dignatus est, factus pro hominibus Deus caro
 
 
-[0832A] {#pl.204.0832a}
+[832A] {#pl.204.832a}
 XVI. Sed ad hoc objiciunt inimici veritatis; post mortem hanc, praedicta nulli prodesse. Et ad sui erroris assertionem inducunt haec testimonia. Dominus enim dicit: « Ambulate, dum lucem habetis, ne tenebrae vos comprehendant (Joan. XII) . » Et Apostolus: « Ecce, nunc tempus acceptabile, ecce nunc dies salutis (II Cor. VI) . » Et iterum: « Dum tempus habemus, operemur bonum ad omnes, maxime autem ad domesticos fidei (Gal. VI) . » Et Salomon: « Quodcunque potest manus tua, instanter operare; quia nec opus, nec ratio, nec scientia, nec sapientia erit apud inferos, quo tu properas (Eccle. IX) . » Et David: « Quoniam in saeculum misericordia ejus (Psal. CXVII) . » Ex his verbis liquet, quod post mortem tenebris poenarum involvitur, qui in hac luce viam Dei perambulare contempserit. Hic enim bene operantibus misericordia Dei tribuitur. Malis vero post hanc vitam non misericordia, sed judicium Dei erit. Quia tunc nullum possunt sibi comparare subsidium, aut salutem. Quapropter viventium beneficiis defuncti salutem acquirere nequeunt, aut rationem. Item teste Apostolo: « Omnes nos manifestari oportet ante tribunal Christi, ut referat unusquisque propria corporis, prout gessit, sive bonum sive malum (II Cor. V) . » Ecce, secundum haec verba unusquisque reportabit in judicio bonum vel malum, quod gessit in proprio corpore. Ex quo datur intelligi, non prodesse sibi, quod alius gessit pro eo, post solutionem corporis.
 
 
-[0832C] {#pl.204.0832c}
+[832C] {#pl.204.832c}
 XVII. Ad hoc sciendum, has auctoritates hoc innuere, quod post mortem nullus potest comparare sibi aliquod meritum. Nullus enim, qui in hac vita neglexerit, postquam obierit, Deum poterit promereri. Verumtamen, si quis in fide operante per dilectionem ultimum clauserit diem, fidelium precibus, aut piis actibus poterit adjuvari. Heic enim meruit, ut ab ipsis fidelibus juvaretur, quia inter ipsos fideles fideliter vivendo fidem servavit, et inter membra corporis Christi membrum exstitit. Hinc beatus Augustinus ait: « Heic omne meritum comparatur, quo possit post hanc vitam relevari quispiam, vel gravari. Nemo se praeparet, qui hoc neglexit, cum abierit, Deum promereri. » Non igitur ista, quae pro defunctis commendandis frequentat Ecclesia, illi apostolicae sunt adversa sententiae, qua dictum est: « Omnes astabimus ante tribunal Christi, ut recipiat unusquisque secundum ea, quae per corpus gessit, sive bonum, sive malum (Rom. XIV) . » Quia etiam hoc meritum sibi quisque cum in corpore viveret, comparavit, ut ei possent ista prodesse. Nec enim omnibus prosunt. Et quare non omnibus prosunt, nisi propter differentiam vitae, quam quisque gessit in corpore? Hinc et beatus Gregorius loquens ait: « Hoc sciendum est, quia illic saltem de minimis nihil quisque dignae purgationis obtinebit, nisi bonis hoc actibus in hac adhuc vita positus, ut illic obtineat, promereatur. » Inde est quod ait, quia supradictus Paschasius « ex suarum eleemosynarum largitate obtinuit hoc, ut tunc potuisset promereri veniam, cum jam nil posset operari. » Quod autem ait Apostolus per corpus, intelligendum est, per tempus quo vixit in corpore.
 
 ### CAPUT X. Contra eos qui negant ignem purgatorium, et aiunt, spiritus a carne solutos continuo ire ad coelum, vel infernum.
 
 
-[0833A] {#pl.204.0833a}
+[833A] {#pl.204.833a}
 CAPUT X. Contra eos qui negant ignem purgatorium, et aiunt, spiritus a carne solutos continuo ire ad coelum, vel infernum.
 I. Sunt vero haeretici quidam, qui asserunt animas a carne solutas continuo ascendere in coelum, aut descendere in inferni supplicium. Negant enim ignem purgationis. His obloquuntur auctoritates, exempla, ratioque Catholica. Apostolus enim ait: Christum esse fundamentum; atque subjungit: « Si quis superaedificaverit supra hoc fundamentum aurum, argentum, lapides pretiosos, ligna, foenum, stipulam, uniuscujusque opus quale sit, ignis probabit. Si cujus opus manserit, quod superaedificavit, mercedem accipiet; si cujus opus arserit, detrimentum patietur: ipse tamen salvus erit; sic tamen quasi per ignem (I Cor. III) . » Hoc de igne futurae purgationis potest accipi.
 
 
-[0833B] {#pl.204.0833b}
+[833B] {#pl.204.833b}
 II. Pensandum igitur sollicite est, quia illum dixit per ignem posse salvari; non qui super hoc fundamentum ferrum, aes vel plumbum aedificat, id est peccata majora, et idcirco duriora, atque tunc insolubilia; sed ligna, fenum, stipulam, id est minima peccata atque levissima, quae ignis facile consumat. Item Augustinus in Enchiridio: « Incredibile non est, aut inveniri, aut latere nonnullos fideles, per ignem quemdam purgatorium, quanto magis minusve bona pereuntia dilexerunt, tanto tardius, citiusque salvari; non tamen tales, de qualibus dictum est, quod regnum Dei non possidebunt, nisi convenienter poenitentibus eadem crimina remittantur. Convenienter autem dixi, ut steriles in eleemosynis non sint. » Item beatus Joannes Baptista ait populo de Christo: « Ipse vos baptizabit in Spiritu sancto et igni (Marc. I) . » Purgat quippe Dominus peccata in baptismate et igni tribulationis temporalis, seu ignis purgationis. Item scriptum est: « Pone ollam super prunas vacuam, donec incalescat et liquefiat aes, et consumatur rubigo (Ezech. XIV) . » Olla est, quaevis anima fidelis nunc plena virtutibus et operibus bonis, nunc vacua, id est imperfecta. Et quia in sanctis desideriis et operibus perfecta plane non est, (sed) peccatorum venialium rubigine est foedata; et ideo super prunas ignis purgatorii poni jubetur, quousque crucietur ignis ardore, et sordes peccatorum levium in igne consumantur. Tanta enim erit mora permanendi in igne, quanta erit rubigo peccati.
 
 ### CAPUT XI. Contra eos qui dicunt, eosdem spiritus defunctorum ante judicium, nec coelum, nec infernum ingredi, sed aliis contineri receptaculis.
 
 
-[0833D] {#pl.204.0833d}
+[833D] {#pl.204.833d}
 CAPUT XI. Contra eos qui dicunt, eosdem spiritus defunctorum ante judicium, nec coelum, nec infernum ingredi, sed aliis contineri receptaculis.
 
 
-[0834A] {#pl.204.0834a}
+[834A] {#pl.204.834a}
 I. Sunt econtra alii qui dicunt, animas nec coelum, nec infernum ingredi ante judicium. Sed animas justorum placidis contineri receptaculis; reproborum vero spiritus, in locis poenalibus. Piorum vero receptacula vocari paradisum; sicut malorum loca poenalia, infernum. Post judicium vero electos sidereas possidere mansiones, et reprobos inferni cruciatibus torqueri.
 II. Sed et hi in sua assertione falluntur. Tria quippe sunt loca quae spiritus a carne solutos recipiunt. Paradisus recipit spiritus perfectorum. Infernus valde malos. Ignis purgationis eos, qui nec valde boni sunt nec valde mali. Et sic, valde bonos suscipit locus valde bonus; valde malos locus summe malus; mediocriter malos locus mediocriter malus, id est levior inferno, sed pejor mundo. De valde bonis erat Apostolus, qui dicebat: « Cupio dissolvi, et esse cum Christo (Philipp. I) . » Christus autem est in dextera Dei Patris, ubi etiam interpellat pro nobis. Quocirca, qui cum Christo esse post dissolutionem corporis cupiebat, haud dubium quin in coelo, ubi Christus est, esse desiderabat. Unde evidentius ad Corinthios ait: « Scimus quoniam si terrestris domus nostra hujus habitationis dissolvatur, quod aedificationem ex Deo habemus, domum non manufactam aeternam in coelis (II Cor. V) . » Ecce, sine omni ambiguitate scit Apostolus, post dissolutionem terrestris domus, id est corporis, quod est de terra, se habere in coelis domum aeternam, non manufactam, id est ministerio alterius, sed ex Deo, id est operatione divina. Hinc et Dominus: « Ubi fuerit corpus, illic congregabuntur et aquilae (Luc. XVII) . » Quia animae spirituales, soluta mole corporis ascendunt ad coelum, ubi Christus est non solum secundum naturam divinam, sed et secundum humanam, in qua corporaliter coelos ascendit.
 
 
-[0834C] {#pl.204.0834c}
+[834C] {#pl.204.834c}
 III. Et iterum: « Si quis mihi ministrat, me sequatur; et ubi ego sum, illic et minister meus erit (Joan. XII) . » Et iterum: « Si abiero, et praeparavero vobis locum, iterum venio, et accipiam vos ad me ipsum, ut ubi ego sum, et vos sitis (Joan. XIV) ; » et rursum: « Pater, quos dedisti mihi, volo, ut ubi ego sum, et illi sint mecum, ut videant claritatem meam, quam dedisti mihi (Joan. XVII) . » Magna itaque est merces amoris et operis boni, esse cum Christo. Revera inaestimabilis honor, ut sit adoptivus cum unico; ut sit ubi est unicus, non coaequaliter divinitati, sed consociatus aeternitati.
 
 
-[0834D] {#pl.204.0834d}
+[834D] {#pl.204.834d}
 IV. De valde malis ait Apostolus: « Nolite errare, neque fornicarii, neque idolis servientes, neque adulteri, neque molles, neque masculorum concubitores, neque fures, neque avari, neque ebriosi, neque maledici, neque rapaces, regnum Dei possidebunt (I Cor. VI) . » Et in Apocalypsi Dominus: « Timidis et incredulis, et exsecratis et homicidis, fornicatoribus, et veneficis, et idololatris, et omnibus mendacibus; pars illorum erit in stagno ardenti igne et sulphure, quod est mors secunda (Apoc. XXI) . » Ecce, magna committentes crimina, non possidebunt regnum Dei, sed detrudentur in infernum.
 
 
-[0835A] {#pl.204.0835a}
+[835A] {#pl.204.835a}
 V. Sane levia peccata committentes ad ignem transeunt purgatorium, ut purgentur; si tamen bonis actibus in hac adhuc vita positi, ut illuc veniant, obtineant; quos Apostolus ait salvari, sic tamen « quasi per ignem (I Cor. III) , » ut praedictum est.
 
 ### CAPUT XII. Contra eos qui in ecclesia orare nolunt, nec ecclesiam esse nuncupandum asserunt. Ubi probatur et ecclesiam esse vocandam, et ibi esse orandum, et in magna veneratione habendam. Ubi etiam respondetur cuidam eorumdem haereticorum objectioni, qua ex verbis beati Stephani aiunt, quod Excelsus non habitat in manufactis (Act. VII) , et ideo nec in ecclesia.
 CAPUT XII. Contra eos qui in ecclesia orare nolunt, nec ecclesiam esse nuncupandum asserunt. Ubi probatur et ecclesiam esse vocandam, et ibi esse orandum, et in magna veneratione habendam. Ubi etiam respondetur cuidam eorumdem haereticorum objectioni, qua ex verbis beati Stephani aiunt, quod Excelsus non habitat in manufactis (Act. VII) , et ideo nec in ecclesia.
 
 
-[0835B] {#pl.204.0835b}
+[835B] {#pl.204.835b}
 I. Praeterea apponunt iniquitatem super iniquitatem et domum Dei, domum utique orationis contemnentes, malunt orare in stabulis, vel in cubiculis, seu in thalamis, quam in ecclesia. Et ad majorem contemptum, mulierculis et insipientibus persuadere nituntur, non esse ecclesiam, nec sic debere vocari.
 II. Contra quos sacrae Scripturae proferimus testimonia: « ut hoc praescientes fideles, » sicut beatus Petrus docet, « custodiant semetipsos ne insipientium errore traducti, a propria excidant firmitate (II Petr. III) . » Attendendum igitur est quod domus Dei domus orationis vocatur, et ecclesia. Quantaque sit ei reverentia exhibenda, scriptum est in libro Evangeliorum; quod Dominus invenit in templo vendentes boves et oves, et columbas, et nummularios sedentes; et cum fecisset quasi flagellum de funiculis, omnes ejecit de templo, oves quoque et boves, et nummulariorum effundens aes, mensas subvertit. Et his qui columbas vendebant dixit: « Auferte ista hinc, et nolite facere domum Patris mei domum negotiationis (Joan. II) . » Haec Joannes. Marcus vero ait quod non sinebat Dominus « ut quisquam transferret vas per templum, et docebat dicens eis: Nonne scriptum est quia domus mea, domus orationis vocabitur omnibus gentibus? Vos autem fecistis eam speluncam latronum (Marc. XI) . » Et his gestis, secundum Lucam, « erat quotidie docens in templo (Luc. XXI) . »
 
 
-[0835D] {#pl.204.0835d}
+[835D] {#pl.204.835d}
 III. Ecce evidenter patet quod templum vocat domum Patris sui; et domum suam; et domum orationis non solum sibi, vel apostolis, sed cunctis gentibus, id est electis ex Judaeis et gentibus. Haeretici vero, nec domum Dei, nec domum orationis vocant, nec in ea cum electis orare curant; sed malunt in domibus suis, quam in domo Dei orare. In quo patet, nec verbis, nec opere Dominum Jesum Christum sequi; dum templum, quod ipse tantopere veneratur et sermone et opere, ipsi blasphemant; nec in eo, ubi gentibus orandum esse praedixit, orant. Bestiam namque, hoc est Antichristum sequuntur, id est imitantur; qui sicut in Apocalypsi dicitur: « Aperuit os suum in blasphemias, blasphemare nomen ejus, et tabernaculum ejus, et eos qui in coelo habitant (Apoc. XIII) . »
 
 
-[0836A] {#pl.204.0836a}
+[836A] {#pl.204.836a}
 IV. Blasphemant tabernaculum Dei, dum dicunt, potius in cubiculis vel stabulis, quam in domo Dei orandum. Blasphemant nomen Dei, dum dicunt, non creasse aut regere mundum. Blasphemant eos, qui in coelo habitant dum dicunt, apostolos, martyres civesque coeli nullam posse opem conferre supplicantibus.
 V. Praeterea, in templo docebat, sicut dictum est: « Et erat docens quotidie in templo (Luc. XXI) . » Ibi doctores audiebat, sicut scriptum est de parentibus ejus, « quia invenerunt illum in templo sedentem in medio doctorum, audientem illos et interrogantem (Luc. II) . » Et cum dicerent: « dolentes quaerebamus te (ibid.) , » respondit: « Quid est, quod me quaerebatis? nesciebatis quia in his quae Patris mei sunt, oportet me esse » (Ibid.) ? Ecce inventus in templo, respondet, illud esse Patris sui, et oportere se esse in eo.
 
 
-[0836B] {#pl.204.0836b}
+[836B] {#pl.204.836b}
 VI. Adhuc scriptum est in Evangelio Lucae de discipulis Domini post ascensionem: « Et erant semper in templo laudantes et benedicentes Deum (Luc. XXIV) . » Et post adventum sancti Spiritus, sicut in Actibus apostolorum habetur: « Erant quotidie perdurantes unanimiter in templo (Act. II) . » Et iterum: « Petrus et Joannes ascendebant in templum ad horam orationis nonam (Act. III) ; » et tunc claudum ex utero matris suae reparaverunt.
 
 
-[0836C] {#pl.204.0836c}
+[836C] {#pl.204.836c}
 VII. Item angelus Domini, educens apostolos de carcere, ait: « Ite, et stantes in templo loquimini plebi omnia verba vitae hujus. Qui cum audissent, intraverunt diluculo in templum, et docebant (Act. V) . » Item: « Paulo oranti in templo contigit fieri in stuporem mentis, et videre Jesum (Act. XXII) . » Anna quoque vidua « non discedebat in templo serviens nocte ac die (Luc. II) . » Simeon etiam, « Justus et timoratus, exspectans consolationem Israel; et Spiritus sanctus erat in eo. Et venit in Spiritu in templum; et accepit Jesum in ulnas suas, et benedixit Deum (ibid.) . »
 VIII. Ex his patet quod apostoli in templo orant laudantque Deum; et videt Paulus Jesum: ibique ex praecepto angeli docent: Anna etiam a templo non discedebat serviens Domino die ac nocte. Vir quoque sanctus Simeon, Spiritu sancto plenus in eodem Spiritu venit in templum, et accipit Jesum, et benedicit. Quare ergo impii haeretici jactant se servare Evangelium et sequi apostolos; cum non in templo orent, sed in thalamo, nec ibi doceant, sed in foro, et quidam clam in domo?
 
 
-[0836D] {#pl.204.0836d}
+[836D] {#pl.204.836d}
 IX O insensati! nunquid molestum est vobis, si Deus in qualibet urbe, villa et castro domum habeat, ut honoretur a suis; cum multi vestrum habeant non unam, sed plures ad vestras voluntates? Item vos habetis domos, aliam ad manducandum, aliam ad dormiendum, aliam ad alios usus: Cur invidetis populo Christiano, si habeat domum ad orandum, laudandumve Deum, seu ad docendum verba vitae? Item, quia Deus omnium est, non unius solius, ab omnibus in communi est orandus.
 
 
-[0837A] {#pl.204.0837a}
+[837A] {#pl.204.837a}
 X. Quod autem domus orationis dicatur ecclesia, et auctoritate et ratione probatur. Ecclesia quippe dicitur nunc convocatio fidelium, nunc congregatio malorum, nunc domus Dei, ad quam plerumque et hi, et illi conveniunt. Ecclesia dicitur convocatio fidelium; unde scriptum: « Paulus vinctus Jesu Christi, et Timotheus frater Philemoni dilecto et adjutori nostro, et Appiae sorori charissimae, et Archippo commilitoni nostro, et Ecclesiae quae in domo sua est. Gratia vobis et pax a Deo Patre nostro, et Domino Jesu Christo (Phil. II) . » Ecclesia dicitur congregatio malorum, unde David: « Odivi ecclesiam malignantium (Psal. XXV) . » Ecclesia quoque dicitur domus orationis: unde Apostolus ad Corinthios: « Convenientibus vobis in ecclesia, audio scissuras esse, et ex parte credo (I Cor. XI) . » Et paulo post: « Convenientibus vobis in unum, jam non est Dominicam coenam manducare. Unusquisque enim suam coenam praesumit ad manducandum. Et alius quidem esurit, alius autem ebrius est. Nunquid domos non habetis ad manducandum et hibendum? aut Ecclesiam Dei contemnitis et confunditis eos, qui non habent? » (Ibid.) Aperte ait, quia Corinthii, quorum quidam erant boni, quidam mali, conveniebant in ecclesia, id est in domo orationis, sicut expositores authentici dicunt. Et ideo subjungit: « Convenientibus vobis in unum. » Quid est « in unum convenire, » nisi in unum locum simul venire; quem locum superius nominavit ecclesiam? Et quoniam in illo loco, id est in ecclesia, se reficiebant, reprehendit eos dicens: « Nunquid domos non habetis ad manducandum et bibendum? Aut ecclesiam Dei contemnitis? » hoc est non habetis alia loca, ubi vos reficiatis? aut cum habeatis alia loca ecclesiam Dei, id est domum orationis contemnitis, ibi manducando aut bibendo? quasi diceret: ccclesia non domus ad manducandum, vel bibendum, sed ad orandum; et ideo, si domos habetis ad manducandum vel bibendum, ibi vos reficite, non in domo orationis, id est in ecclesia. Quocirca, qui in ecclesia Dei manducat aut bibit, ipsam contemnit, maxime si habeat domum ad manducandum. Ecclesia namque Dei, non est domus ad manducandum et bibendum; sed domus orationis
 
 
-[0837D] {#pl.204.0837d}
+[837D] {#pl.204.837d}
 XI. Ex his patet ecclesiam Dei dici hoc loco domum orationis. Alioqui, si quis dicat, ecclesiam Dei dici heic fideles, intendat quanta sequatur absurditas. Apostolus quippe reprehendit heic Corinthios comedentes in ecclesia Dei. Et, si ecclesia Dei intelligitur heic fidelium convocatio, consequenter videbitur eos, qui comedunt in conventu fidelium reprehendere; et sic reprehensibilis erit Dominus, qui manducavit et bibit cum discipulis. Ad haec, consequetur, non esse manducandum cum aliquo; aut manducandum esse tantum cum infidelibus; quod sentire, est summa dementia. Restat igitur, ut ecclesiam Dei intelligamus ibi domum orationis. Unde et ecclesia dicitur per etymologiam, aedes clericorum: non quod ipsi tantum in ea conveniant; sed quia caeteris fidelibus frequentius; et quia eorum est eam custodire, claudere, aperire et divina ibi celebrare mysteria.
 
 
-[0838A] {#pl.204.0838a}
+[838A] {#pl.204.838a}
 XII. Nec mirum si ecclesia Dei dicitur tam convocatio fidelium quam locus orationis, ubi conveniunt; sicut et domus dicitur mansio aliqua, et manentes in ea. Cum enim legitur Dominum intrasse in domum principis Pharisaeorum, Sabbato manducare panem (Luc. XIV) ; domus significat mansiones. Cum autem legitur de regulo; quia « credidit ipse, et domus ejus tota (ibid.) ; » domus significat manentes in domo. Civitas quoque significat locum civium aliquorum; et cives ibi manentes. Locum significat, cum dicitur: « Videns civitatem, flevit Jesus (Luc. XIX) . » Cives significat, cum dicitur: « Cum intrasset Jesus Hierosolymam, commota est universa civitas, dicens: quis est hic? » (Matth. X.) Neque enim murorum ambitus, aut locus ipse dicebat, « quis est hic? » sed cives immanentes.
 
 
-[0838B] {#pl.204.0838b}
+[838B] {#pl.204.838b}
 XIII. Synagoga quoque dicitur locus orationis, in quo Judaei congregabantur. Et ipsi enim Judaei hinc aiunt ad Dominum de centurione: « Synagogam ipse aedificavit nobis (Luc. VII) ; » significantes nomine synagogae domum, quam eis aedificaverat ad orandum. Joannes quoque ait angelo Smyrnae Ecclesiae: « Blasphemaris ab his qui se dicunt Judaeos esse, et non sunt, sed sunt synagoga Satanae (Apoc. II) . » Quo in loco, sine omni scrupulo Judaeos vocat synagogam Satanae.
 
 
-[0838C] {#pl.204.0838c}
+[838C] {#pl.204.838c}
 XIV. Manifestum est igitur tum auctoritate Apostoli, tum inductione praescriptorum similium, Ecclesiam Dei dici, tam domum orationis, quam convocationem fidelium. In ecclesia enim materiali, varietas, sive multitudo lapidum, aut lignorum significat diversos ordines fidelium: pavimentum et tectum, subditos et praelatos: fenestrae per quas lux coeli infunditur, doctores per quos caeteri fideles illustrantur, qui luce sermonis Dei illuminantur. Fundamentum, quod totum pondus Ecclesiae sustinet, Christus est, qui mores nostros sustinet; ostium, fides; altare, Deus; latitudo ecclesiae, charitas; altitudo, spes; longitudo, perseverantia; lampades seu candelae, Scripturae, sive virtutes; cymbala, signum jubilationis. Cum ergo materialis ecclesia significet spiritualem, non inconvenienter ejus nomen accipit. Quia plerumque signum censetur nomine rei, cujus est signum. Hinc Propheta ait de manna: « Panem angelorum manducavit homo (Psal. LXXVII) ; » non quia esset panis angelorum; sed quia significabat illum. Et Apostolus ait de petra quae fundebat aquam Judaeis: « Consequente eos petra, petra autem erat Christus (I Cor. X) ; » non quia petra esset Christus; sed quia significabat Christum, qui aqua sapientiae ros potat.
 
 
-[0839A] {#pl.204.0839a}
+[839A] {#pl.204.839a}
 XV. Cum autem dicimus, in domo orationis, id est in ecclesia orandum, inimici veritatis contra nos inducunt illud Evangelicum: « Tu autem, cum oraveris, intra in cubiculum tuum, et clauso ostio, ora Patrem tuum in abscondito; et Pater tuus, qui videt in abscondito, reddet tibi (Matth. VI) . » Ex his enim aiunt orandum esse in cubiculo, non in ecclesia.
 XVI. Sed, si orandum est in cubiculo, non in ecclesia; Jesus Christus in cujus ore dolus non fuit, erravit, cum vocavit domum orationis, si ibi non oratur. Si autem verum dixit, imo quia verum Veritas dixit, domus orationis est quia ibi orandum est. Item si in ecclesia orandum non est, peccaverunt Petrus et Joannes, qui ascenderunt ad templum ad horam orationis nonam. Item peccavit Paulus; peccavit Anna, quae non discedebat a templo, jejuniis et orationibus serviens nocte ac die; quod utique sentire, extremae dementiae est. Constet igitur, orandum esse in ecclesia, tum auctoritate Christi, tum exemplis apostolorum, aliorumque sanctorum.
 
 
-[0839B] {#pl.204.0839b}
+[839B] {#pl.204.839b}
 XVII. Orandum tamen est ubique sicut Apostolus ait: « Volo viros orare in omni loco, levantes puras manus, sine ira et disceptatione: similiter et mulieres (I Tim. II) . » Et Propheta: « In omni loco dominationis ejus, benedic, anima mea, Domino (Psal. CII) . » Cum ergo ubique sit orandum, voluit Deus specialiter esse locum orationi deputatum, scilicet tantum ad orandum et serviendum Deo, ut tanto attentius fiat oratio, quanto ibi soli vacatur Deo, ne quid aliud fiat. Alia quippe loca, pluribus sunt plerumque negotiis implicita. Et ideo, si ibi oret quis, velit, nolit, nonnunquam interrumpitur. « Muscae namque morientes perdunt suavitatem unguenti (Eccle. X) . » Causae quippe temporales muscarum more, per insolentiam se ingerentes, corda orantium confundunt; ne orationes, quae per se, velut aromata fragrarent, suavem reddant Deo in orantibus odorem.
 
 
-[0839C] {#pl.204.0839c}
+[839C] {#pl.204.839c}
 XVIII. Cum ergo ait Dominus, ut oraturus intret in cubiculum, non statuit, ut lectus materialis sit locus orationis, nusquam enim hoc fecit: nusquam vocavit lectum, vel thalamum, domum orationis. Sane templum vocat domum Dei, et domum orationis. Non ergo intelligendum est de lecto maritali, sed spirituali. Vocat igitur cubiculum, secretum cordis; ubi si bona est conscientia, suaviter quis pausat; si vero mala, vehementer gravatur. Oraturus itaque quis, secretum cordis intrare debet; ut non tantum ore, sed et corde oret. Cubiculum cordis intret, ne mens per exteriora fusa, fructum orationis perdat. In se vero reversa, tanto facilius per orationem impetret, quanto cunctis aliis spretis, soli Deo vacare contendit. Et ideo, quandiu orationi insistitur claudendum est ostium, id est auditus cordis per circumspectionem muniendus; ut desideria illicita coerceantur, nec concupiscentia carnalis admittatur; sed tota cordis intentione Pater coelestis oretur eo attentius: quo clauso cordis aditu, a supervenientibus non interrumpitur curis. Haec est oratio, quae coelum penetrat. Haec pulsat aures Patris coelestis. Haec impetrat, si quid postulat. Unde subditur: « Et Pater tuus, qui videt in abscondito, reddet tibi (Matth. VI) . »
 
 
-[0840A] {#pl.204.0840a}
+[840A] {#pl.204.840a}
 XIX. Praeterea, quia in ecclesia orare nolunt, contra nos praetendunt excusationes in peccatis, et inducunt illud quod beatus Stephanus ait in Actibus apostolorum: « Salomon aedificavit Deo domum; sed non Excelsus in manufactis habitat, sicut Propheta dicit: Coelum mihi sedes est; terra autem scabellum pedum meorum. Quam domum aedificabitis mihi, dicit Dominus? Aut quis locus requietionis meae est? Nonne manus mea fecit haec omnia? (Act. VII.) . » Et, inquiunt, si Excelsus non habitat in manufactis, non habitat in ecclesiis factis manu hominum. Si autem ibi non habitat, cur iremus illuc ad orandum?
 
 
-[0840B] {#pl.204.0840b}
+[840B] {#pl.204.840b}
 XX. Ad quod respondemus, sic intelligendum: « Deus non habitat in manufactis, » id est non ibi clauditur, aut continetur in manufactis. Immensus est enim, et incircumscriptus Deus, et illocalis et ideo non circumscribitur; aut continetur in loco. Cui enim coelum sedes est, et terra scabellum, quomodo contineretur in aliqua domo? Cum habitas in domo tua, ibi includeris, nec uspiam alibi es. Non sic habitat Deus in manufactis templis, ut sic ibi includatur, quatenus nusquam sit alibi.
 
 
-[0840C] {#pl.204.0840c}
+[840C] {#pl.204.840c}
 XXI. Praeterea, « Spiritus est Deus (II Cor. III) , » sicut idem ait: et ideo loco corporali non continetur; sed habitat per gratiam in cordibus electorum. Unde Apostolus ad Ephesios: « Det vobis Pater Domini nostri Jesu Christi habitare Christum per fidem in cordibus vestris (Ephes. III) . » Fides enim tua de Christo, Christus (est) in corde tuo. Hinc et Propheta; « Et repulit tabernaculum Silo, tabernaculum suum, ubi habitavit in hominibus (Psal. LXXVII) . » Ecce, quomodo habitavit Deus in tabernaculo suo. Habitavit enim ibi in hominibus. Sic habitat Deus in ecclesiis, habitando in hominibus: et ideo potius habitat ibi, quam alibi. Quia interdum plures ibi conveniunt, et cum majori devotione, ac ferventiori fide concurrunt; servitur Deo obsecrationibus, et perceptione sacri pabuli, id est corporis Christi, et divini verbi. Cum igitur semper et ubique sit Deus in cordibus electorum; plenius et perfectius eos replet in ecclesiis, cum in suo obsequio eos viderit promptiores. Verumtamen, si Deus ubique est, cum dicat: « Coelum et terram ego impleo (Isa. XXIII) ; » in manufactis est, continens ac regens; sed non ibi ita inhabitat, ut in cordibus electorum: hic enim inhabitat etiam per gratiam; in illis vero est per essentiam, potentiam, et praesentiam.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Lucius III sedere coepit anno 1181. Hujus disceptationis et abbatis Fontis-Calidi meminit Bossuet (Hist. des Varations, l. XI, n. 75-79) his verbis: « Le pontificat du pape Luce III commence en 1181, c' est-à-dire, après que Valdo eut paru dans Lyon. II lui fallut bien vingt ans à s' étendre et à former un corps de secte qui méritàt d' ètre regardé. Alors donc Lucius III les condamna; et, comme son pontificat n' a duré que quatre ans, il faut que cette première condamnation des Vaudois soit arrivée entre l' année 1181, où ce pape fut élevé à la chaire de saint Pierre, et l' année 1185, où il mourut . . . Après la mort de ce pape, comme, malgré son décret, ces hérétiques s' étendaient beaucoup, et que Bernard, archevêque de Narbonne, qui les condamna de nouveau après un grand examen, ne put arrêter le cours de cette secte, plusieurs personnes pieuses, ecclésiastiques et autres, procurèrent une conférence pour les ramener à l' amiable. On choisit de part et d' autre pour arbitre de la conférence un saint prêtre nommé Raimond de Daventrie, homme illustre par sa naissance, mais encore plus illustre par sa sainte vie. L' assemblée fut fort solennelle, et la dispute fut longue. On produisit de párt et d' autre des passages de l' Ecriture, dont on prétendait s' appuyer. Les Vaudois furent condamnés et déclarés hérétiques sur tous les chefs de l' accusation. On voit par là que les Vaudois, quoique condamnés, n' avaient pas encore rompu toutes mesures avec l' Eglise romaine, puisqu' ils convinrent d' un arbitre catholique et prètre. L' abbé de Font-Cauld, qui fut présent à la conférence, rédigé par écrit, avec beaucoup de netteté et de jugement, les points débattus et les passages qu' on employa de part et d' autre: de sorte qu' il n' y a rien de meilleur pour connaître tout l' état de la question telle qu' elle était alors et au commencement de la secte. La dispute roule principalement sur l' obéissance qui était due aux pasteurs. On voit que les Vaudois la leur refusaient, et que, malgré toutes les défenses, ils se croyaient en droit de prêcher, hommes et femmes. Comme cette désobéissance ne pouvait être fondée que sur l' indignité des pasteurs, les catholiques, en prouvant l' obéissance qui leur est due, prouvent qu' elle est due même à ceux qui sont mauvais, et que, quel que soit le canal, la grâce ne laisse pas de se répandre sur les fideles. Pour la même raison, on fait voir que les médi ances contre les pasteurs . . . sont défendues par la loi de Dieu. Dans la suite, on attaque la liberté que se donnaient les laïques de prêcher sans la permission des pasteurs, et même malgré leurs défenses; et on fait voir que ces prédications séditieuses tendent à la subversion des faibles et des ignorants. Surtout on prouve par l' Ecriture que les femmes qui n' ont que le silence en partage, ne doivent pas, se mêler d' enseigner, Enfin on montre aux Vaudois le tort qu' ils ont de rejeter la prière pour les morts, qui avait tant de fondement dans l' Ecriture, et une suite si évidente dans la tradition: et, comme ces hérétiques s' absentaient des églises pour prier entre eux en particulier dans leurs maisons, on leur fuit voir qu' ils ne devaient pas abandonner la maison d' oraison, dont toute l' Ecriture et le Fils de Dieu lui-même avaient tant recommandé la sainteté. »

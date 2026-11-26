@@ -1,17 +1,17 @@
 ---
-id: pl.190.5194
-sigla: pl.190.table-of-the-letters-of-gilbert-foliot
+id: pl.190.5194.la
+work: pl.190.5194
 title: "Table of the Letters of Gilbert Foliot"
-work: "Table of the Letters of Gilbert Foliot"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5194.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Table of the Letters of Gilbert Foliot
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 190  
 **Columns**: 190  
-
 [190] {#pl.190.190}
 Tabula epistolarum Gilberti Foliot
 TABULA EPISTOLARUM GILBERTI FOLIOT, Secundum litteram initialem ordinata.
@@ -71,5 +70,5 @@ U
 V Vobis d. fr., 116, 118, et 128 1 note Si labor., 53, B 63, C2 64, E V, 51, G 70, I 205 Si lit. nos., 123, A2 5, B. 7, C3 7, D 350, E I, 40, G 13, H 24. I 35, M I, 36. Sinceritati 158, C3 206, E III, 93, G, 200. Si quanta d. et in. ec., 277, C2 14, C3 143, M II, 87. Si qu. det. et in. ex B. ec. cl., 232, C2 13, C3 141. Si v. e., 162, C3 152, E II, 86, G 149. Si vo., 42, C3 87, E II, 73, G 91, M I, 131. Solliciti de 6, B 21, C3 21, E II, 22, G, 27, I 93. Solliciti es., 93, C2 190, E III, 67, G 267. Sollicito re., 335. Stylum eo., 336, C3 153, E II, 100, G 150. Super be., 296, C2 58, E I, 62, H 40, I 33, M I, 58 Super his 377, C2 46, E I, 36, M I, 32. Super n., 344, C3 50. E I, 45, M I, 41. Super pr., 149, B 10, C2 82, C3 10, E I, 101, G 16, H 68, M I, 98. Super rel., 236, C2 71, E I, 83, H 57, I 148, M I 86. Susceptis et 185, Q XVI, 106. Tanquam ex 267, B 44, C3 44, E I, 160, G 50, H 108, I 44. Testatur V., 24, C3 254, E V, 24, G II, 65, I 196. Transacta 392, C2 207, E V, 33. Trecensis co., 21, C3 264, G 241 Universis op., 281, A2 28, B 43, C3 43, D 216, E I, 32, G 49, H 20, I 50, M I, 28. Ut cum, 358, E III, 4, G 309. Utinam, 31, C3 243, E V, 20, G 239, I 197 Ut d. v., 364, E III, 41, C2 188, G 350. Ut al. s., 160, C3 239, E IV, 45, G 259, Ut quid. Vide Charissime. Vehementer gavisi, 347, C2 100, E I, 146, H 104, M I, 146. Venerabilis, G, IL, 23, C3 295. Venerande, 3, C2 67. E I, 77. G 254, H 51, M I 74. Verbum evan., 55, B 30, C3 30, E II, 99, G 36. Veritas ob., 70, C3 184, E IV, 26, G 177, I 134. Veritatis 363, C4 5, E III, 50, G 235. Vestra de., 134, C2 187, E III, 40, G 181. Vest. dis., 157, C3 225, E III, 52, G 216, I 188. Vestrae. 356, C3 131, D 196, E V, 81, I 228. Vestra fr., 127, G 186, M I, 164. Vestram la., 137, F III, 43. Vestro apostolatui, 331, C3 120, E V, 82, I 231. Vir. ill. Ro., 155, C3 251, E IV, 40, G 261. Virtutis et fi., 228, C3 281, E V, 34, G 269, I 208 .
 
 
-[190] {#pl.190.190}
+[190] {#pl.190.190.2}
 Nota quod tres quatuorve epistolarum, quae in hac tabula occurrunt, nullum numerum affixum habent. Hoc inde factum est, quod casibus fortuitis, quibus omnes res humanae subjacent, numerus intercidit. At certum est omnes has epistolas, nullis exceptis, in istis codicibus inesse.

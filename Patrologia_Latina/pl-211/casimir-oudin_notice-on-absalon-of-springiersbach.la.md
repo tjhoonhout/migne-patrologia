@@ -1,25 +1,24 @@
 ---
-id: pl.211.7277
-sigla: pl.211.notice-on-absalon-of-springiersbach
+id: pl.211.7277.la
+work: pl.211.7277
 title: "Notice on Absalon of Springiersbach"
-work: "Notice on Absalon of Springiersbach"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 211"
-columns: "211–0009"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 211"
+columns: "211–9"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7277.xml)"
 status: current
-anchors: "sigla.reference — {#pl.211.colN}"
+anchors: "migne-column — {#pl.211.colN}"
 ---
 
 # Notice on Absalon of Springiersbach
 
 **Author**: Casimir Oudin  
 **Series**: PL 211  
-**Columns**: 211–0009  
-
+**Columns**: 211–9  
 [211] {#pl.211.211}
 Notitia
 NOTITIA(OUDIN, Commentarii de Scriptoribus eccles., t. II, p. 1173)
@@ -27,7 +26,7 @@ Absalon Sprinckirsbacensis abbas, ordinis Canonicorum Regularium divi Augustini,
 Recusi postea anno 1605, Mediolani, in-4o, cum hoc titulo: Sermones in praecipuas Christiani cultus solemnitates, auctore D. Absalone, abbate Springkirbacensi, canonico regulari, jam inde ab annis ferme quingentis editi, recens autem castigati scholiisque et indicibus aucti in gratiam R. P. DD. Celsi Dugnani, Canonicorum Regularium Salvatoris Lateranensium abbatis generalis, opera D. Basilii Serenii, ejusdem congregationis canonici, Mediolanensis presbyteri, verbi Dei praedicatoris.
 
 
-[0009] {#pl.211.0009}
+[9] {#pl.211.9}
 Duplicem Absalonem, Victorinum scilicet et Sprinckirsbacensem, ex nomine pari, ex temporis quo floruisse narrantur convenientia, ex utriusque apud Victorinos professione, ex scriptis tandem quae eadem utrique vindicantur, unum et eumdem habendum censet D. Brial in Hist. litt. de la France (t. XVI, p. 452) . Testimonio nititur Caesarii Heisterbacensis, auctoris coaevi, cujus en verba:
 « Magister Absalon, vir honestus et litteratus, in ecclesia Sancti Victoris Parisiensis canonicus, ante hos annos in Sprenkirisbach abbas est electus. Est enim idem monasterium in episcopatu Trevirensi. Antequam idem Absalon in locum electionis suae veniret, unus ex fratribus in visu noctis vidit quod candela ardens praefatum monasterium intraret, quae suo lumine omnium fratrum candelas exstinctas, quas manu tenebant, reaccenderet. Interpretatio visus talis erat quod is adveniret qui disciplinam dissolutam repararet. Factus vero abbas, honestas consuetudines, quas in suo monasterio didicerat, induxit: inter caetera praecipiens ut tam suae congregationis fratres, quam subjectae sorores, necnon et praepositi earum, ab escis carnium omnes abstinerent. »
 Post reformatum ergo monasterium Sprinkirsbacense, Absalo, Parisios revocatus, anno 1198 abbatis S. Victoris infulas, Bernardo abbate, die 28 Maii ejusdem anni defuncto, suscepit, in quo S. Victoris coenobio post quinquennium, id est anno 1203, Sept. 17, mortuus est. Si ergo abbas Sprinkirsbacensis egit (quod conceditur), certe ante annum 1198 agebat, nam in codice ms. bibliothecae S. Victoris legitur ejus epitaphium his verbis: Absalon HIC . . . finem suscepit amoenum, Ad solium raptus aeterna luce serenum: Illustris senior, cui mundi gloria vilis, Septimus a primo pastor fuit hujus ovilis.

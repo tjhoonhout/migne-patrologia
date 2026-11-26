@@ -1,42 +1,41 @@
 ---
-id: pl.166.5933
-sigla: pl.166.epistle
+id: pl.166.5933.la
+work: pl.166.5933
 title: "Epistle"
-work: "Epistle"
 creator: "Hugo de Ribodimonte"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
-columns: "166–0836C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 166"
+columns: "166–836C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5933.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Epistle
 
 **Author**: Hugo de Ribodimonte  
 **Series**: PL 166  
-**Columns**: 166–0836C  
-
+**Columns**: 166–836C  
 [166] {#pl.166.166}
 Epistola
 HUGONIS DE RIBODIMONTE EPISTOLA AD G. ANDEGAVENSEM. Respondet propositae quaestioni, An anima primi nominis facta fuerit ex nihilo; et quomodo contrahatur peccatum(MARTENE, Ampl. Coll. I 481, ex ms. Clarimarisci .
 HUGO Ribodimontensis G. Andegavensi.
 
 
-[0833A] {#pl.166.0833a}
+[833A] {#pl.166.833a}
 Quaestioni tuae rescribere amor imperat, imperitia denegat; dilectio jubet, negligentia prohibet; benevolentia suggerit, difficultas negat: sed, qui vere diligit, toto affectu se totum ei quem diligit totus impendit, difficultatem pro amico spernit, negligentiam abjicit, imperitiam non praetendit. Quaerenti itaque tibi non ut debeo, sed pro captu meo, respondeo. Quaeris a me utrum anima primo homini data, de nihilo facta sit, an de praejacenti materia? Dicimus autem si ex materia: vel corporea? vel incorporea? Si ex corporea facta dicitur, videtur quidem ex corpore posse fieri corpus, non autem ex corpore spiritus. Quomodo enim ex corporea materia potest fieri rationalis essentiae intellectualis vita? Si vero dicis ex incorporea, quae est illa? Si rationalis erat illa materia, quem usum rationis habebat? Si sine peccato erat, videtur quidem non in animam esse formata, sed deformata, cum toties anima peccatum incurrat. Si vero rationalis erat, quomodo irrationale rationalis animae erit materia? Si autem vivebat, utrum beata, vel misera? Si beata, ibi quidem melius erat; hic enim per animam plures incurrit molestias: si vero misera, quae mala praecesserant merita? Errant quidem qui credunt animam esse partem divinae substantiae, cum anima et mutabilis existat, et peccatum incurrat, et pro peccatis Domino poenas luat. Errant etiam qui animam dicunt esse corpus, cum ipsa sit spiritus, non creator, sed creatus. Errant quoque, qui animas pro malo vitae merito dicunt in corpore poenaliter infusas, cum nondum natos Jacob et Esau nihil egisse boni, aut mali dicat Apostolus.
 
 
-[0833C] {#pl.166.0833c}
+[833C] {#pl.166.833c}
 Quaeris etiam unde singulorum singulae fiunt animae? Respondemus: A diversis diversa sentiuntur; sed manifesto sanctae Scripturae diffinitum non legimus, utrum ex anima prima, primo homini data, caeterae traducantur, an novae singulis increentur an ab initio jam existentes, vel a Domino missae, vel spontanea voluntate corporibus illabantur. Si ergo animae, nisi ex traduce veniunt, et sine peccato sunt, cum in corpora veniunt, unde originale peccatum incurrunt? carni namque soli ex Adam venienti, cum sine ratione sit, quis ei peccatum imputabit? Quomodo autem qui peccatum non fecit, in debitam peccati alterius poenam incurrit? Scimus autem quia postquam Adam peccavit, corpus ejus motum concupiscentiae, et fomitem peccati contraxit. Anima itaque, cum unitur carni peccati fomitem habenti, non eam peccatricem, sed ad peccandum habilem invenit; huic unita consentit, hanc vivificat, hanc diligit: unde et rationem aliquando postponit, et corporeis sensibus primo se totam impendit. Dum autem fomiti peccati consentit, et consentiendo contrahit. Peccat itaque voluntate, non necessitate; sed quae peccat, peccati poenam juste tolerat: juste ergo damnatur, nisi per ecclesiam ei subveniatur. Sed dicimus: Si peccat voluntate, potest non peccare, potest sine peccato esse; non igitur necessario peccat, non ergo necessaria est nostrae redemptionis hostia. Sed quorsum ista? siquidem fides Ecclesiae attestatur, quia necessarius est Christus; quia necessaria baptismi gratia, necessaria est redemptio nostra. Quare necessaria est et culpa? Si autem necessaria, quomodo voluntaria? sed omne peccatum est ex voluntate. Augustinus quippe dicit: Certus sum animam nulla Dei culpa, nulla Dei necessitate, vel sua, sed propria voluntate, in culpam esse collapsam. Quid ergo? Attende diligentius quae jam praemisimus: Omnis namque anima invisibilibus nexibus unita carni peccati fomitem habenti, consentit quidem carni motum concupiscentiae contrahenti. Omnis ergo peccat. Si omnis peccat, quantum ad actum, necessaria est culpa: quare necessaria et redemptio nostra; sic et quibusque fidelibus in hac vita viventibus poenitentiam necessariam esse dicimus: necessariam quidem, non quia boni per gratiam reparati, adjutrice gratia, sine peccato esse possint, sed quia fomes peccati et lex membrorum ad agonem in hac vita semper relinquitur. Unde semper cadimus, semperque a Domino debitam nostram dimitti petimus; semper ergo, dum vivimus, necessario veniam rogamus, quia, quantum ad actum, necessario peccamus.
 
 
-[0835A] {#pl.166.0835a}
+[835A] {#pl.166.835a}
 Quaeris etiam: Si de nihilo quotidie novae fiunt animae, quomodo verum quod scriptum est: Qui vivit in aeternum, creavit omnia simul? Dicimus autem, quia vere simul omnia facta sunt; tunc enim, vel in actu proprio, vel in materia, facta sunt singula. Animae ergo quae modo, ut quidam volunt, de nihilo fiunt novae, per consimilitudinem ibi quoque sunt factae. Prima enim anima ad imaginem et similitudinem Dei facta est; haec vero natura in singulis animabus ipsa est. Quaeris quoque si anima non ex traduce propagatur, quando corpori infunditur, utrum quando semen emittetur: an emissum, quando concipitur: an conceptum, quando formatur? Legimus quidem in Moyse: « Qui percusserit mulierem praegnantem, et illa abortierit; si formatus fuerit, reddat animam pro anima; si formatus non fuerit, mulctetur pecunia (Exod. XXI) . » Per haec igitur volumus intelligi prius formato corpori nunquam animam infundi: quia prius convenit domum praeparari, et sic habitatorem ingredi. In Adam quippe prius formatum est corpus, deinde spiritus insufflatus. Sed forsitan secundum spontaneum motum formato jam corpore, incipit anima vigere, quae quieta motu ibi et antea potuit inesse. Quomodo enim concrescere et coagulari, et ad formam usque provehi potuit, si prius inanimatum fuerit? Qui autem animam ex parente cum semine carnis infundi asserunt; si animam ex anima corporeo semine trahunt, quid aliud animam, quam corpus esse convincunt? Si autem ex incorporea incorpoream trahunt, quid dicunt? an pars ex anima infunditur quae concrescat in animam quae formetur? sed extendi atque concrescere, et in partes dividi, nec animae quidem convenit, sed corpori. Quod si patris anima se totam in filium transferat, ut et in filio sine sui detrimento animam faciat: quid est aliud dicere, quam non multas animas, sed unam omnium animam esse? Augustinus quidem dicit: Mirum, si ullus sensus humanus comprehendit, quonam modo tanquam lucerna de lucerna accendatur, et sine detrimento alterius alter ignis existat, sic anima de anima parentis fiat in prole, vel traducatur in prole, utrum incorporeum semen animae sua quadam occulta et invisibili via seorsum ex patre in matrem fluat, cum fit conceptus in femina; aut, quod est incredibilius, in femine corporis lateat. Cum autem fluunt irrita sine ullis conceptis semina, utrum semen animae non simul exeat, an summa celeritate, atque atomo temporis unde exierat recurrat, an pereat; et si perit, quomodo ipsa, cujus semen mortale est, immortalis est anima; an immortalitatem tunc accipit quando formatur, ut vivat. Item, si origo animae lateat, dum tamen redemptio clareat, periculum non est. Neque in Christum credimus, ut nascamur, sed ut renascamur, quomodocunque nati fuerimus. Item, etsi utrum anima ex traduce descendat, vel non, quemadmodum explicari possit ignorem, illud tamen credo quod et hinc divinorum eloquiorum clarissima auctoritas esset, si homo id sine dispendio promissae salutis ignorare non posset. Item, Mediatoris animam nullum ex Adam traxisse dubitare fas non est. Si enim nulla propagatur ex altera, ubi omnes tenentur propagatae carne peccati, quanto minus credendum est ex propagine peccati eis animam Christi venire potuisse, cujus caro venit ex Virgine, non libidine concepta, sed fide? Si autem peccato primae animae peccatricis, ideo caeterae tenentur obnoxiae, quia ex illa sunt propagatae, profecto illa quam sibi Unigenitus coaptavit, aut peccatum inde non traxit, aut omnino inde non tracta est. Neque enim non potuit animam sibi trahere sine peccato, qui solvit nostra peccata, aut qui novam creavit animam ei carni quam sine parente fecit, ex terra non potuit novam creare carni, quam sine viro sumpsit ex femina.
 
 
-[0836C] {#pl.166.0836c}
+[836C] {#pl.166.836c}
 Ista dilectioni tuae scribere volui, qui tibi nihil omnino negare potui. Si ex his ergo dubitare incipias, a sapientibus dubitata requiras. Si qua vero meliora, Deo volente, super his invenire poteris, amoris debito mihi quoque rescribere non graveris. Vale, charissime.

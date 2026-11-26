@@ -1,17 +1,17 @@
 ---
-id: pl.125.3531
-sigla: pl.125.historical-notice-on-hincmar-of-reims
+id: pl.125.3531.la
+work: pl.125.3531
 title: "Historical notice on Hincmar of Reims"
-work: "Historical notice on Hincmar of Reims"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3531.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Historical notice on Hincmar of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: William Cave  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Notitia historica
 NOTITIA HISTORICA.(Apud Cave, Scriptorum ecclesiasticorum Historia litteraria.)

@@ -1,17 +1,17 @@
 ---
-id: pl.139.3696
-sigla: pl.139.selections-from-the-council-of-reims
+id: pl.139.3696.la
+work: pl.139.3696
 title: "Selections from the Council of Reims"
-work: "Selections from the Council of Reims"
 creator: "Concilium Remense"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3696.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Selections from the Council of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Concilium Remense  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Selecta e concilio Remensi
 SELECTA E CONCILIO REMENSI.( Actes de la province ecclésiastique de Reims, tom. I, pag. 641.)

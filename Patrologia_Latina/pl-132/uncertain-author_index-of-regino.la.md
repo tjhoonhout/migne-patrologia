@@ -1,17 +1,17 @@
 ---
-id: pl.132.1246
-sigla: pl.132.index-of-regino
+id: pl.132.1246.la
+work: pl.132.1246
 title: "Index of Regino"
-work: "Index of Regino"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132–1108"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1246.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Index of Regino
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Uncertain author  
 **Series**: PL 132  
 **Columns**: 132–1108  
-
 [132] {#pl.132.132}
 Index Reginonis
 INDEX AD LIBROS REGINONIS DE ECCLESIASTICIS DISCIPLINIS Hujus voluminis col. 185-483. Revocatur Lector ad numeros crassiori charactere textui intermistos.

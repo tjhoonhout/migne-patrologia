@@ -1,17 +1,17 @@
 ---
-id: pl.011.1267
-sigla: pl.11.analytical-index-of-the-works-of-st-optatus
+id: pl.011.1267.la
+work: pl.011.1267
 title: "Analytical index of the works of St. Optatus"
-work: "Analytical index of the works of St. Optatus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1267.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Analytical index of the works of St. Optatus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Uncertain author  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Index analyticus operum S. Optati
 INDEX ANALYTICUS OPERUM SANCTI OPTATI.
@@ -87,5 +86,5 @@ V URSACIUS comes. Sub Constantino in Africa Donatistas repressit, 67; Hist. 10, 
 Z VICTORINUS Petabionensis episcopus, 8. Vide ibid. variantes lectiones, t. Contra haereticos scripsit, 8. De eo, annot. 75, p. 8. VINCENTIUS ROGATISTA, episcopus Cartennensis. Rogati successor in sede et schismate, Hist. 15. VIRGINITAS. Quid de virginitate senserit Optatus, Praef. 4. Professio virginitatis spiritale nubendi genus est, 94, 95. Virginitas voluntatis res est, non necessitatis, 94 et 95. Virginitatem professae, not. 54, p. 94; annot. 53, 54, p. 43, et not. 50, 52, p. 93, 94. Mitellas gestant, ibid. Quae semel virginitatem professae sunt, non debent iterum cogi ut eam profiteantur de novo, 93, 94, 95. Nec virgines ad poenitentiam detrudi, ibid. De virginibus sanctimonialibus, Balduinus, annot. p. 133. VITALIS Verensis. Adest concilio Arelatensi I, Hist. 7. VITELLIUS Afer Donatista. De ejus libro, Hist. 14. VITULAMINA, Quid, annot. 60, 61, p. 77. Unde ista vox, Sap. IV, vers 3, 77, not. 60, 61. ZABE, Urbs Mauritaniae Sitifensis, 41, ibid. not. 39. ZENOPHILUS proconsularis. Acta coram eo de Silvani traditione, Hist. 10. ZEPHIRINUS. Urbicus episcopus, 8. In haereticos scripsit, ibid. De eo, annot. 76, p. 8. ZEUGITANA. Africa proprie dicta, Hist. 23. ZOTICUS episcopus a Quintiano. Sedet in concilio Romano sub Miltiade, 23.
 
 
-[11] {#pl.11.11}
+[11] {#pl.11.11.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

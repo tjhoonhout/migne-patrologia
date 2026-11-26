@@ -1,17 +1,17 @@
 ---
-id: pl.171.1504
-sigla: pl.171.admonition-on-marbod-of-renness-on-the-ornaments-of-words
+id: pl.171.1504.la
+work: pl.171.1504
 title: "Admonition on Marbod of Rennes's On the Ornaments of Words"
-work: "Admonition on Marbod of Rennes's On the Ornaments of Words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1504.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Admonition on Marbod of Rennes's On the Ornaments of Words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Monitum
 IN LIBRUM SEQUENTEM BREVE MONITUM.

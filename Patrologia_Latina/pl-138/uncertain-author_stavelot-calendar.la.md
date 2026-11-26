@@ -1,17 +1,17 @@
 ---
-id: pl.138.1408
-sigla: pl.138.stavelot-calendar
+id: pl.138.1408.la
+work: pl.138.1408
 title: "Stavelot Calendar"
-work: "Stavelot Calendar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1202C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1408.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Stavelot Calendar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1202C  
-
 [138] {#pl.138.138}
 Kalendarium Stabulense
 KALENDARIUM STABULENSE.

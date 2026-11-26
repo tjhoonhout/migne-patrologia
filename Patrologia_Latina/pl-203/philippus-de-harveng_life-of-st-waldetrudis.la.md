@@ -1,17 +1,17 @@
 ---
-id: pl.203.7684
-sigla: pl.203.life-of-st-waldetrudis
+id: pl.203.7684.la
+work: pl.203.7684
 title: "Life of St. Waldetrudis"
-work: "Life of St. Waldetrudis"
 creator: "Philippus de Harveng"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203–1386D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7684.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Life of St. Waldetrudis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Philippus de Harveng  
 **Series**: PL 203  
 **Columns**: 203–1386D  
-
 [203] {#pl.203.203}
 Vita S. Waldetrudis
 788 VITA S. WALDETRUDIS

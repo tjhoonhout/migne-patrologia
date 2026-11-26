@@ -1,25 +1,24 @@
 ---
-id: pl.141.5079
-sigla: pl.141.letters
+id: pl.141.5079.la
+work: pl.141.5079
 title: "Letters"
-work: "Letters"
 creator: "Gauslin of Bourges"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
-columns: "141–0765C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 141"
+columns: "141–765C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5079.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters
 
 **Author**: Gauslin of Bourges  
 **Series**: PL 141  
-**Columns**: 141–0765C  
-
+**Columns**: 141–765C  
 [141] {#pl.141.141}
 Epistolae
 GAUSLINI EPISTOLAE.
@@ -28,7 +27,7 @@ GAUSLINI EPISTOLAE.
 EPISTOLA PRIMA. AD ROBERTUM REGEM De causis pluviae sanguinis.
 
 
-[0765C] {#pl.141.0765c}
+[765C] {#pl.141.765c}
 (Vide infra in Roberto rege.)
 
 ### EPISTOLA II. AD OLIBAM AUSONENSEM EPISCOPUM De morte Bernardi, comitis Bisuldunensis, Olibae fratris. FLOBEZ, Espana sagrada XXVIII, 274.

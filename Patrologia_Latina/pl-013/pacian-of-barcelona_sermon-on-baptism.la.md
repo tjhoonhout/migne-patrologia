@@ -1,17 +1,17 @@
 ---
-id: pl.013.7312
-sigla: pl.13.sermon-on-baptism
+id: pl.013.7312.la
+work: pl.013.7312
 title: "Sermon on Baptism"
-work: "Sermon on Baptism"
 creator: "Pacian of Barcelona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7312.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Sermon on Baptism
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Pacian of Barcelona  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Sermo de baptismo
 SANCTI PACIANI SERMO DE BAPTISMO.
@@ -50,5 +49,5 @@ VI. Dicet mihi aliquis: Sed peccatum Adae merito transivit in posteros, quia ex 
 VII. Hoc est quod credimus, dilectissimi fratres. Caeterum: Si in hoc saeculo sperantes sumus; miserabiliores omnibus hominibus sumus (I Cor. XV, 19) . Vita mundi, et pecudibus, et feris, et alitibus, ut videtis ipsi, aut nobiscum est communis, aut longior. Et illud homini proprium, quod per Spiritum suum dedit Christus; id est vita perpetua; sed si jam non peccamus amplius. Quia sicut mors scelere acquiritur, virtute vitatur; ita vita sceleribus amittitur, virtute retinetur. Stipendia ergo peccati mors: donum Dei, vita aeterna per Jesum Christum Dominum nostrum (Rom. VI, 23) . Ante omnia vos retinete, parvuli: omnes aliquando gentes (sicut supra diximus) principibus tenebrarum et potestatibus traditas; nunc per Jesu Christi Domini nostri victoriam liberatas. Ille est, ille qui redimit, donans nobis omnia peccata, sicut Apostolus dicit, et delens quod adversus nos erat chirographum inobauditionis; quia et ipsum tulit de medio, affigens illud cruci; exuens se carnem, traduxit potestates libere triumphans eas in semetipso (Coloss. II, 13-15) . Solvit compeditos, et vincula nostra disrupit, sicut David dixerat: Dominus erigit elisos, Dominus solvit compeditos, Dominus illuminat caecos (Psal. CXLV, 7, 8) . Et iterum: Dirupisti vincula mea: tibi sacrificabo hostiam laudis (Psal. CXV, 16, 17) . Soluti itaque de vinculis, ubi per baptismi sacramentum ad signum Domini convenimus, diabolo et omnibus angelis ejus renuntiamus, quibus ante servivimus: ne jam illis ulterius serviamus, sanguine Christi et nomine liberati. Quod si quis posthac oblitus sui et redemptionis ignarus, rursus (Coloss. II, 18) ad Angelorum servitutes et (Gal. IV, 9) infirma illa et egena mundi elementa transierit, antiquis illis compedibus et catenis, id est peccati vinculis alligabitur; et fient novissima ejus deteriora prioribus (Luc. XI, 26) : quia et diabolus eum quasi per fugam victum vehementius inligabit; et Christus pro eo jam pati non poterit, quia qui resurrexit a mortuis, jam non morietur amplius (Rom. VI, 9) . Igitur, dilectissimi, semel abluimur, semel liberamur, semel in regnum immortale suscipimur: semel felices sunt, quorum remissa sunt facinora, et quorum tecta sunt peccata (Psal. XXXI, 1) . Tenete fortiter quod accepistis, servate feliciter, amplius peccare nolite. Puros vos ex eo et immaculatos in diem Domini reservate. Grandia et infinita sunt praemia fidelibus praestituta; quae nec oculus vidit, inquit, nec auris audivit, nec super cor hominis ingressa sunt (I Cor. II, 9) . Haec uti accipere possitis, justitiae laboribus et votis spiritalibus obtinete. Amen.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 Praestitutus. Restitutus legit Latinius. Alias ego.

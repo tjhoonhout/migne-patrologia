@@ -1,17 +1,17 @@
 ---
-id: pl.096.4794
-sigla: pl.96.historical-notice-on-king-aethelwulf
+id: pl.096.4794.la
+work: pl.096.4794
 title: "Historical notice on King Aethelwulf"
-work: "Historical notice on King Aethelwulf"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4794.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Historical notice on King Aethelwulf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Notitia historica in Ethelvolfum
 NOTITIA HISTORICA IN ETHELVOLFUM.(Ex Fabricio, ibid.)

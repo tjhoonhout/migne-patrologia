@@ -1,17 +1,17 @@
 ---
-id: pl.010.4212
-sigla: pl.10.admonition-on-the-omission-of-hilarys-epistles-and-alcuins-c
+id: pl.010.4212.la
+work: pl.010.4212
 title: "Admonition on the Omission of Hilary's Epistles and Alcuin's Creed"
-work: "Admonition on the Omission of Hilary's Epistles and Alcuin's Creed"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4212.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Admonition on the Omission of Hilary's Epistles and Alcuin's Creed
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: The Editors  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Monitum
 MONITUM EDITORIS.

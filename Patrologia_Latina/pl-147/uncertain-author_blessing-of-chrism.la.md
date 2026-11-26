@@ -1,17 +1,17 @@
 ---
-id: pl.147.814
-sigla: pl.147.blessing-of-chrism
+id: pl.147.814.la
+work: pl.147.814
 title: "Blessing of chrism"
-work: "Blessing of chrism"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/814.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Blessing of chrism
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Uncertain author  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Benedictio chrismatis
 BENEDICTIO CHRISMATIS FERIA QUINTA IN COENA DOMINI.( Ex Ordinario mss. ecclesiae cath. Rotomag. et Biblioth. Bigotianae. )

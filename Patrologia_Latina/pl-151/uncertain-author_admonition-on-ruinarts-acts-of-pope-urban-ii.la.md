@@ -1,17 +1,17 @@
 ---
-id: pl.151.1486
-sigla: pl.151.admonition-on-ruinarts-acts-of-pope-urban-ii
+id: pl.151.1486.la
+work: pl.151.1486
 title: "Admonition on Ruinart's Acts of Pope Urban II"
-work: "Admonition on Ruinart's Acts of Pope Urban II"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1486.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Admonition on Ruinart's Acts of Pope Urban II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Uncertain author  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Monitum
 MONITUM.

@@ -1,17 +1,17 @@
 ---
-id: pg.110.2147
-sigla: pg.110.title-page
+id: pg.110.2147.grc
+work: pg.110.2147
 title: "Title Page"
-work: "Title Page"
 creator: "George the Monk"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 110"
+authority-type: father
+edition: "PG 110"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2147.xml)"
 status: current
-anchors: "sigla.reference — {#pg.110.colN}"
+anchors: "migne-column — {#pg.110.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.110.colN}"
 **Author**: George the Monk  
 **Series**: PG 110  
 **Columns**: 5  
-
 [5] {#pg.110.5}
 
 ### ΧΡΟΝΙΚΟΝ ΣΥΝΤΟΜΟΝ ΕΚ ΔΙΑΦΟΡΩΝ ΧΡΟΝΟΓΡΑΦΩΝ ΤΕ ΚΑΙ ΕΞΗΓΗΤΩΝ ΣΥΛΛΕΓΕΝ ΚΑΙ ΣΥΝΤΕΘΕΝ ΥΠΟ ΓΕΩΡΓΙΟΥ ΜΟΝΑΧΟΥ ΤΟΥ ΕΠΙΚΛΗΝ ΑΜΑΡΤΩΛΟΥ.

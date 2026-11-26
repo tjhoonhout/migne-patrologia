@@ -1,17 +1,17 @@
 ---
-id: pl.101.2071
-sigla: pl.101.disputation-of-the-boys
+id: pl.101.2071.la
+work: pl.101.2071
 title: "Disputation of the boys"
-work: "Disputation of the boys"
 creator: "Uncertain author (Alcuin?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2071.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Disputation of the boys
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Uncertain author (Alcuin?)  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Disputatio puerorum
 DISPUTATIO PUERORUM PER INTERROGATIONES ET RESPONSIONES.
@@ -869,5 +868,5 @@ Inter. Quae est septima? Resp. Sed libera nos a malo. Inter. Quomodo est intelli
 Inter. Amen, quod in fine est, quomodo intelligitur, vel cujus lingua dicitur? Resp. Amen Hebraice dicitur, quod Latine vere et fideliter interpretatur.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Vide tom. I hujus edit., col. 565. Haec sunt Dicta Alcuini super illud Genesis: Faciamus hominem, etc., t. I, col. 565, omissa forma dialogi. Hic finiuntur Dicta Alcuini in Operibus illius, etc., loc. cit. Ex Isidor. libr. XI Orig. cap. 1. Trithemius lib. II de Viris illustribus O. S. B., cap. 26 recenset inter scripta Alcuini: De proprietate nominum, quae Deo attribuuntur in Scripturis librum unum. Ex Isid. lib. VII Originum, cap. 1. Square brackets surrounding Roman Numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman Numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Ex Isid. libr. V Originum cap. 18 et seqq. Bonum dicebant. Mana dies, vox familiaris veteribus Gallis, (inquit Valesius in Notitia Galliarum, pag. 562) notos mane salutantibus, qua bonam faustamque diem amicis apprecabantur. Du Cange voc. Mana. Haec concordant cum opusculo de Orthographia. Isid., libr. Prooemiorum, a quo in multis differt. Vide quae notavimus ad libr. I adversus Elipandum hujusce tom. col. 254. Ex Isid. libr. VI Orig., cap. 2. Propter eloquii similitudinem. Confer versus poematis 6, col. 734. His duo junguntur per paradigma libri Quorum quippe prior Sapientia dicitur alma. Notantur Jesu nomine posterior. Isidorus, loc. cit. Isidorus, loc. cit. Hic est defectus et omissa quaestio de Epistolis sancti Joannis, ad quam hic respondetur. Isid. libr. VI Orig. cap. 19. Isid. libr. I de Eccles. Officiis, cap. 15, cum multa differentia. Non dubium, quin hic supplenda sit particula in, qua exprimatur oblationem sanctificatam, etc., in corpus et sanguinem Christi conformari seu transformari, quod nihil aliud est, quam transsubstantiari. Apud Isidorum l. cit.: corpori et sanguini Christi confirmetur; nullo sensu. Isid. loc. cit. Quae uncinis includuntur, suppleta sunt ex Isidoro. Potius inferius circa finem.

@@ -1,17 +1,17 @@
 ---
-id: pl.150.4771
-sigla: pl.150.historical-notice-on-saint-william-of-hirsau
+id: pl.150.4771.la
+work: pl.150.4771
 title: "Historical notice on Saint William of Hirsau"
-work: "Historical notice on Saint William of Hirsau"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4771.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Saint William of Hirsau
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA IN S. GUILLELMUM(FABRIC., Biblioth. et inf. Lat. III, 150.)

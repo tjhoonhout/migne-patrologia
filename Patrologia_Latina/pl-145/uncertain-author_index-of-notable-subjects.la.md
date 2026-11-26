@@ -1,17 +1,17 @@
 ---
-id: pl.145.1376
-sigla: pl.145.index-of-notable-subjects
+id: pl.145.1376.la
+work: pl.145.1376
 title: "Index of notable subjects"
-work: "Index of notable subjects"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
+authority-type: father
+edition: "PL 145"
 columns: "145–1204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1376.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # Index of notable subjects
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.145.colN}"
 **Author**: Uncertain author  
 **Series**: PL 145  
 **Columns**: 145–1204  
-
 [145] {#pl.145.145}
 Index rerum notabilium
 INDEX RERUM NOTABILIUM QUAE IN DUOBUS ULTIMIS S. PETRI DAMIANI OPERUM TOMIS SEU PARTIBUS CONTINENTUR. Numeri arabici lectorem ad ciffras crassiores textui intermistas revocant; numeri romani tomum seu partem demonstrant.

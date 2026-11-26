@@ -1,17 +1,17 @@
 ---
-id: pl.096.4709
-sigla: pl.96.historical-notice-on-st-lull-of-mainz
+id: pl.096.4709.la
+work: pl.096.4709
 title: "Historical notice on St. Lull of Mainz"
-work: "Historical notice on St. Lull of Mainz"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4709.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Historical notice on St. Lull of Mainz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Notitia historica
 NOTITIA HISTORICA IN SANCTUM LULLUM.(Ex Fabric. Biblioth. mediae et inf. Latinitatis.)

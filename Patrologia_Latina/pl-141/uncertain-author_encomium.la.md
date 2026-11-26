@@ -1,17 +1,17 @@
 ---
-id: pl.141.1098
-sigla: pl.141.encomium
+id: pl.141.1098.la
+work: pl.141.1098
 title: "Encomium"
-work: "Encomium"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1098.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Encomium
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Encomium
 ANNO DOMINI MXLV. EMMAE REGINAE ANGLORUM, RICHARDI I DUCIS NORTHMANNORUM FILIAE, ENCOMIUM, INCERTO AUCTORE, SED COAETANEO;(Edidit DUCHESNE, Historiae Northmannorum Scriptores antiqui, pag. 163.)
@@ -50,7 +49,7 @@ Fortasse, o lector, ambiges, meque scriptorem erroris aut inscitiae redargues, c
 LIBER PRIMUS.
 
 
-[1375] {#pl.141.1375}
+[1375] {#pl.141.1375.2}
 Regem Danorum Sueinum, inquam, veridica comperi relatione omnium sui temporis regum ferme fortunatissimum exstitisse, adeo ut (quod raro contingere soler) principiis felicibus, secundum Deum et saeculum, multo felicior responderet exitus. Hic denique a nobilissimis, quod primum est inter homines, duxit originem, magnumque sibi decus secundum saeculum peperit imperii quod administrabat regimen. Tantam deinde illi gratiam divina concessit virtus, ut etiam puerulus intimo affectu diligeretur ab omnibus, tantum patri proprio invisus, nulla hoc promerente puerili culpa, sed sola turbante invidia. Qui factus juvenis, in amore quotidie crescebat populi, unde magis magisque invidia augebatur patri; adeo ut eum a patria non jam clanculum, sed palam vellet expellere, jurejurandoque asserens eum post se regnaturum non esse. Unde dolens exercitus, relicto patre, haerebat filio et eum defensabat sedulo. Hujus rei gratia congrediuntur in praelio, in quo vulneratus fugatusque pater ad Sclavos fugit, et non multo post ibi obiit, et Suein ejus solium quiete tenuit. Quam strenue vero prudenterque interim saecularia disposuerit negotia, paucis libet ad memoriam reducere, quatenus his interpositis facilius sit gradatim per haec ad subsequentia descendere. Denique cum nullo hostium incursu trepidus pacem in securitate ageret, periculi semper velut instantis metuens in castris vivebat, quod hostibus, si adessent, nullatenus fortasse resisteret, nihilque suis quae bello necessaria forent praeparando patiebatur remitti, scilicet ne per otium, ut assolet, viriles emollirentur animi. Nullum tamen adeo difficile invenire poterat negotium ad quod invitos impulisset milites, quos multa liberali munuficentia sibi fecerat obnoxios et fideles. Atque, ut scias quantus suorum fuerit in praecordiis affectus, pro certo affirmare valeam quod nullus formidine mortis periculum refugeret, ejusque pro fidelitate hostibus innumeris solus, armatis etiam, manibus nudis imperterritus occurreret, si euntibus tantum regale praemonstraretur signum. At ne me credat aliquis haec falsa fingendo alicujus amoris gratia compilare, recte animadvertenti in subsequentibus patebit utrum vera dixerim an minime. Omnibus enim liquet procul dubio quoniam humanitatis ita sese habeat consuetudo, ut plerumque ex rebus prospere redeuntibus mentes quorumdam plus aequo exagitet cogitationum aestus, atque ex nimia in otio licentia aggrediuntur aliqui quod vix cogitare, nedum facere, audent in adversitate positi. Ita etiam praelibati regis militibus, cum incompositae pacis diuturnitate cuncta cessissent prospere, firma sui pro benefactis domini fretis stabilitate, eadem ipsi agitanti placuit studere terram Anglicam invadendo sorte bellica imperii sui finibus adjicere. « Turchil, inquiunt, princeps militiae tuae, domine rex, licentia a te accepta, abiit ut fratrem suum inibi interfectum ulcisceretur, et, magnam partem exercitus tui abducens, vicisse se gaudet; et nunc meridianam partem provinciae victor obtinet, ac mavult ibi exsul degens, amicusque factus Anglorum, quos tua manu vicit gloriari, quam exercitum reducens tibi subdi, tibique victoriam ascribi. Et nunc fraudamur sociis et quadraginta puppibus quas secum duxit onustas de Danorum bellatoribus primis. Non tam grave dominus noster patiatur dispendium, sed abiens cupientem ducat exercitum, et illi Turchil contumacem acquiremus cum suis satellitibus, eis quoque foederatos Anglos cum omnibus eorum possessionibus. Scimus enim diu eos non posse resistere, quia nostrates viri ad nos transibunt facile. Quod si eos velle contigerit, rex duci suo Danisque parcens, eos honoribus ampliabit. Si autem noluerit, quem despexere sentient. Hac illaque patria privati inter primos hostes regis poenas luent. »
 
 
@@ -72,7 +71,7 @@ LIBER SECUNDUS.
 Mortuo patre, Cnuto regni parat retinere sceptrum, sed ad hoc minime sufficere potuit, deficiente copia fidelium. Angli siquidem, memores quod pater ejus injuste suos invasisset fines, ad expellendum eum, ut pote qui juvenis erat, omni regni pariter collegerunt vires. Quo comperto rex, clam per fideles amicos reperto honoris sui consilio, classim sibi praeparari jubet; non quod asperos eventus belli metuendo fugeret, sed ut fratrem suum Haraldum, regem scilicet Danorum, super tali negotio consuleret. Paterna itaque classe repetita, instauratoque remige, ventis marique regalia commisit carbasa, sed tamen non omnem militiam secum reduxit, quae cum patre suo secumque patriam introivit. Nam Thurchil, quem principem militiae praediximus, terra quod esset optima inspecto, maluit conversari vitam fertili patria, cum patriensibus pace confecta, quam velut expulsus demum redire ad propria. Et, ut aiunt quidam, hoc non facit despiciendo dominum, sed uti, cum resumptis viribus fratrisque auxilio repedaret ad debellandum regnum, aut optimates regni consilio suo ad deditionem flecteret, aut si id parum processisset, dimicantes contra dominum suum hostes incautos a tergo caederet. Cujus rei patet veritas ex eo quod secum maximam partem militum retinuit, quodque rex non amplius quam sexaginta naves secum abire permisit.
 
 
-[1380C] {#pl.141.1380c}
+[1380C] {#pl.141.1380c.2}
 Prospero itaque cursu rex natales ad fines [pervenit. ED. P.] cum mirarentur omnes solitarium reditum ejus, quantum ad regem, patri antea fideles. Haraldi regis subito complevit volitans fama palatia, fratrem ejus majorem, Cnutonem scilicet, sua advenisse littora. Miratur rex omnisque pariter exercitus, atque adhuc nescii duros ipsius praesagibant casus. Igitur a latere regis milites diriguntur delecti, paratique in occursum transmittuntur equi. Fraternus siquidem amor fratris eum movebat inservire decori. Cumque tandem honorifice, utpote regem decet, fraterna subintraret limina, frater ipse in primo aditu occurrit, mutuoque brachiorum connexione pressis corporibus, sibi invicem pia quam saepe defigunt oscula. Collum utriusque partim pro amore, partimque pro patris morte fusae madefecere lacrymae; quibus vix exstinctis multo refocillantur affamine. Ubi dum quisque fortunam fratris inquiveret, propriam quoque patefaceret; Cnuto, qui natu major fuerat, sic Haraldum fratrem alloquitur: « Adveni, frater, partim causa tui amoris, partim vero ut declinarem improvisam temeritatem barbarici furoris; non tamen metuens bellorum, quae meae repetam gloriae, sed ut tuo consultu edoctus, praesidioque suffultus, redeam certus victoriae. Est autem primum, quod mihi facies, si non gloriae meae invides, ut dividas mecum regnum Danorum, meam scilicet haereditatem, quam solus tenes, deinde regnum Anglorum, si communi opera poterimus nostrae haereditati adjicere. Unum horum quodcunque elegeris feliciter teneto, et ego aliud similiter tenebo. Hujus rei gratia tecum hiemabo, ut tempus tuo sufficiat consilio et, ut expedit, reparentur naves et exercitus, ne deficiant necessaria, dum pugnae ingruerit tempus. Thurchil noster, nos relinquendo, ut patrem, in terra resedit et magnam partem navium nostrarum retinuit et, ut reor, nobis adversarius erit, sed tamen non praevalebit. »
 
 
@@ -179,5 +178,5 @@ EX CHRONICIS TH. RUDBURNI, DE EMMA REGINA.
 Duxit Etelredus hanc et postea Cnutus. Edwardum sanctum parit haec et Hardecnutum. Quattuor hos reges haec vidit sceptra gerentes. Anglorum regum fuit haec sic mater et uxor.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Hic imitatur auctor verba Adherbalis, apud Sallustium, in Jugurth. VIRG. Aeneid. I, 39.

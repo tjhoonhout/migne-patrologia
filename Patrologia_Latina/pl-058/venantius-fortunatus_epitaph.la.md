@@ -1,17 +1,17 @@
 ---
-id: pl.058.8685
-sigla: pl.58.epitaph
+id: pl.058.8685.la
+work: pl.058.8685
 title: "Epitaph"
-work: "Epitaph"
 creator: "Venantius Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8685.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Epitaph
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Venantius Fortunatus  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Epitaphium
 EPITAPHIUM RURICIORUM EPISCOPORUM CIVITATIS LEMOVICINAE.(Ex Venantii Fortunati lib. IV, carm. 5.)

@@ -1,17 +1,17 @@
 ---
-id: pl.094.4305
-sigla: pl.94.order-of-things
+id: pl.094.4305.la
+work: pl.094.4305
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94–1184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4305.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: The Editors  
 **Series**: PL 94  
 **Columns**: 94–1184  
-
 [94] {#pl.94.94}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

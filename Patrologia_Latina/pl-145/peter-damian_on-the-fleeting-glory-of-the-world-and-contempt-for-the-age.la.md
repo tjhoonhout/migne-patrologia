@@ -1,25 +1,24 @@
 ---
-id: pl.145.7555
-sigla: pl.145.on-the-fleeting-glory-of-the-world-and-contempt-for-the-age
+id: pl.145.7555.la
+work: pl.145.7555
 title: "On the Fleeting Glory of the World and Contempt for the Age"
-work: "On the Fleeting Glory of the World and Contempt for the Age"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
-columns: "145–0820A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 145"
+columns: "145–820A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7555.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # On the Fleeting Glory of the World and Contempt for the Age
 
 **Author**: Peter Damian  
 **Series**: PL 145  
-**Columns**: 145–0820A  
-
+**Columns**: 145–820A  
 [145] {#pl.145.145}
 De fluxa gloria mundi et despectione saeculi
 853-854 OPUSCULUM QUINQUAGESIMUM SEXTUM. DE FLUXA MUNDI GLORIA ET SAECULI DESPECTIONE.
@@ -33,7 +32,7 @@ Scuto bonae voluntatis Dei coronatae AGNETI imperatrici, PETRUS peccator monachu
 ### DE FLUXA GLORIA MUNDI ET DESPECTIONE SAECULI.
 
 
-[0807D] {#pl.145.0807d}
+[807D] {#pl.145.807d}
 DE FLUXA GLORIA MUNDI ET DESPECTIONE SAECULI.
 
 ### CAPUT PRIMUM. Agnetis imperatricis cum regina Saba comparatio.
@@ -43,92 +42,92 @@ Regina Saba venit in Hierusalem audire sapientiam Salomonis (III Reg. X; II Para
 ### CAPUT II. Christi et Salomonis sapientia comparatur.
 
 
-[0810A] {#pl.145.0810a}
+[810A] {#pl.145.810a}
 CAPUT II. Christi et Salomonis sapientia comparatur.
 Disputavit igitur noster Salomon super lignis, hominibus videlicet intra germinantis Ecclesiae nemora radicatis a cedro, quae est, in Libano, usque ad hyssopum, quae egreditur de pariete, id est ab ipsis eminentibus sanctis nitore justitiae candidatis usque ad peccatores et lapsos atque ad poenitentiae demum lamenta conversos. Hinc est quod sequitur: « Disseruit et de jumentis, » sanctorum scilicet adjutoribus, catholicis viris, « et de volucribus, » hominibus nimirum per sancta desideria ad superna suspensis; « et de reptilibus et piscibus, » hoc est de his qui pectus concupiscentiae per terram trahunt, et qui per saecularium negotiorum fluenta vagantur. Dicitur etiam quod praecedebat sapientia Salomonis sapientiam omnium Orientalium et Aegyptiorum, quia nimirum Redemptor noster superat intellectum et angelorum et hominum. Habebat ille quadraginta millia praesepia equorum currilium et duodecim millia equestrium. Quid per quaternarium numerum, nisi quadriga praestruitur evangelistarum? Et quid per duodenarium, nisi senatus exprimitur apostolorum? Per doctrinam quippe evangelicam et apostolicam vectatur Dominus per universam latitudinem orbis terrarum. « Currus enim Dei decem millibus multiplex, millia laetantium, Dominus in eis, in Sina in sancto (Psal. LXVII) . » Nam quia Sina mandatum interpretatur, constat in eis tantummodo vectari Dominum, ubi fit coelestium observatio mandatorum.
 
 
-[0810C] {#pl.145.0810c}
+[810C] {#pl.145.810c}
 Notandum autem quia sicut regnum David, 856 qui tot pressuris attritus. Dominum designat in mortalis adhuc vitae stadio laborantem, sic Salomonis istius incomparabilis gloria praefigurat eumdem Dominum post mundi finem in paterni culminis majestate regnantem. Unde illic dicitur quia non erat argentum, nec ullius pretii putabatur in diebus Salomonis. Quod nimirum quomodo juxta litteram stabit, ut credi valeat tempore Salomonis argentum vel penitus non fuisse, ac per hoc omnino de terra deletum, vel nullius perexilis saltem pretii constitisse? Nam si nullius erat pretii, sicut dicitur, ergo mille talenta argenti ne unius quidem poterunt ovi appendio supputari. Quod sane credi, quam frivolum, quam videatur ineptum, ipse revincit textus, et ordo verborum, qui postquam praemittit: « Non erat argentum, nec ullius pretii putabatur in diebus Salomonis; » praesto subjungit: « quia classis regis per mare cum classe Hiram semel per tres annos ibant Tharsis, deferens inde aurum et argentum (III Reg. X) . » Cur enim per tot marina discrimina metallum hoc classis illa deferret, quod pretium penitus non haberet? Et paulo post dicitur quia « offerebantur ei vasa aurea et argentea (Ibid.) . » Deinde subinfertur quia « egrediebatur quadriga ex Aegypto sexcentis siclis argenti, et equis centum quinquaginta (III Reg. X) . » Non ergo pretio carebat argentum, quo vehicula redimebantur equorum. Sed argento designatur claritas ecclesiasticae praedicationis, de qua dicitur: « Eloquia Domini, eloquia casta argentum (Psal. XI) . » Quod videlicet sanctae praedicationis argentum, nullius, ut ita loquar, pretii reputabimus, nec aliquatenus erimus ejus indigi, postquam ad veri Salomonis regnum ex hac fuerimus calamitate translati. Non enim tunc praedicationis indigemus eloquio, ubi datur in decore suo regem gloriae facie ad faciem cernere, quem utique consuevimus ex ore praedicatoris audire. Sicut per prophetam pollicetur Dominus, dicens: « Nemo dicet: Agnosce Dominum, omnes enim cognoscent me, a maximo usque ad minimum, dicit Dominus (Jer. XI) . »
 
 ### CAPUT III. Amovet objectionem.
 
 
-[0811A] {#pl.145.0811a}
+[811A] {#pl.145.811a}
 CAPUT III. Amovet objectionem.
 
 
-[0811B] {#pl.145.0811b}
+[811B] {#pl.145.811b}
 Sed forte quis asserat Scripturae verba nos ad nostrum intellectum violenter inflectere; et quod Salomon de se videtur asserere, ad Salvatorem perhibeat specialiter per omnia pertinere. Dicat itaque hujus objectionis assertor qua Salomoni valeat ratione competere quod quasi de se dicit: « Deus enim dedit mihi horum quae sunt scientiam veram ut sciam dispositionem orbis terrarum et virtutes elementorum, initium et consummationem et medietatem temporum, vicissitudinum permutationes et commutationes hominum, anni cursus et stellarum dispositiones, naturas animalium et iras bestiarum, vim ventorum et cogitationes hominum, et quaecunque sunt absconsa et improvisa didici (Sap. I) . » Nam ut de caeteris interim sileamus, quomodo nosse potuit hominum cogitationes, cum ipse Deo alibi dicat: « Tu solus nosti corda omnium filiorum hominum? » (III Reg. II.) Sed quis et absconsa omnia et 857 improvisa didicit, nisi Redemptor noster, in cujus pectore sunt omnes thesauri sapientiae et scientiae absconditi? (Col. II.) Qui profecto per humanitatem didicit quod per divinitatem naturaliter novit.
 
 
-[0811C] {#pl.145.0811c}
+[811C] {#pl.145.811c}
 Ad hunc ergo Salomonem tu nuper, o regina, venisti, non ut illa Sabaeorum, in curribus, equitibus et elephantis, sed in lacrymis potius, gemitibus et lamentis. Tu ergo veraciter es regina Saba. Saba siquidem interpretatur humilis, vel campestris. Et bene campestris. In campum quippe certaminis descendisti, ut manus manibus conseras; et pro castris Christi stans, non enerviter cum hoste confligas. Venisti, inquam, non ut aenigmatum tibi mysteria scrupulosa dissolveret; sed ut per simplicis clavicularii sui ministerium regni coelestis aditum reseraret. Venisti humilis ad humilem, pauper ad pauperem; et quasi cum perornatis et incultis gregum pastoribus adorare venisti puerum in praesepio vagientem (Luc. II) . Vidisse nempe tunc te, et quae circa te, mirandum valde spectaculum, et imitandum Salvatoris erat aedificationis exemplum. Vestis enim pulla et lanea. Is cui insidebas, non dicam equus, sed potius burno, vel burricus, vix mensuram desidis excedebat aselli. Mutaveras enim coronam velo, purpuram sacco et manus quae in modum columbae [columnae] gestare consueverat sceptrum, attrita jam erat portare psalterium. Revera, quia, « omnis gloria filiae regum ab intus (Psal. XLIV) : » vernantium decor ille gemmarum, et coruscantium auro vestium cultus, jam ad interiora migraverant, et in occulti speculatoris obtutibus interior sponsae species relucebat. Cui sponsus: « Tota, inquit, pulchra es, amica mea, et macula non est in te (Cant. IV) . » Et iterum: « Pulchra es, amica mea, suavis et decora (Cant. VI) . » Delicatam porro cervicem illam, ex qua cum bracteolis aureis et rutilantibus margaritis dudum murena pendebat, nunc margo laneae vestis exasperat. Unde ministri coelestis illius sponsi tibi blandiuntur et dicunt: « Murenulas aureas faciemus tibi vermiculatas argento (Cant. I) . » Et sponsus adhuc: « Coronaberis, inquit, de capite Amana, de vertice Sanir et Hermon, de cubilibus leonum, de montibus pardorum (Cant. IV) . » Amana siquidem mons Ciliciae dicitur, qui et Taurus a compluribus appellatur. Sanir et Hermon terrae Judaicae montes sunt, in quibus leones et pardi habitare creduntur.
 
 ### CAPUT IV. Quod per bona exempla corona gloriae nobis cumulatur.
 
 
-[0812B] {#pl.145.0812b}
+[812B] {#pl.145.812b}
 CAPUT IV. Quod per bona exempla corona gloriae nobis cumulatur.
 Per hos ergo montes, reges et principes diversaeque mundi hujus intelligendae sunt potestates, quae velut montes sese in superbiae culmen attollunt, et malignis spiritibus tanquam pardis atque leonibus habitaculum ferunt. De his tu ergo montibus coronaberis, quia quotquot mundi principes ac potentes ad Deum per tuum convertuntur exemplum, pro his omnibus aeternae gloriae tibi cumulabitur praemium; eris quoque non modo coronata, sed et ipsa corona, propheta attestante, qui 858 ait: « Et eris corona gloriae in manu Domini, et diadema regni in manu Dei tui (Isa. LXI) . »
 
 
-[0812C] {#pl.145.0812c}
+[812C] {#pl.145.812c}
 Amisisti, regina, virum post quem dedignata es thalamos iterare, vel proci cujuslibet foedus admittere, nisi qui priorem virum excellentioris gloriae dignitate transcenderet. Quid igitur faceres? Vir ille tuus imperator exstitit, regiae dignitatis apicem tenuit, et quod in hominibus singulare est, Romani imperii monarchiam dispensavit. Quia igitur in tantae celsitudinis arce praeeminuit, eo superior quispiam in humano genere reperiri non potuit. Quae ergo in terris idoneum et qui tuis placeret oculis invenire non poteras virum, in coelestis sponsi provolasti violenter amplexus. Violenter inquam: « Regnum quippe coelorum vim patitur, et violenti diripiunt illud (Matth. XI) . » O beata ista superbia, o beata mentis elatio, et omnibus digna praeconiis, quae dum carnalis thalami jura contempsit, in dotalium regis aeterni gloriosa transivit. Carnalis plane vir virginitatis arcana corrumpit, sponsus autem ille coelestis eas etiam quas sibi violatas associat, in virginale decus illico sine difficultate reformat, ut nimirum contracti squaloris inquinamenta deponant, et velut aridae prius arbusculae denuo comantes in pristini decoris gratiam revirescant. Porro autem cum carnali viro nuptura exornatur, mox apud affines et notos undique pecunia quaesita congeritur, et quidquid valet acquiri, sacculis illico, vel obsignandis capsidilibus infarcitur, ut quo magis ad virum mulier onerata deproperat et eo gloriosior appareat, et ille propensius in ejus amore sedulus infervescat. Tu contra, ut nuptialia cum coelesti sponso foedera contrahas, regalis aerarii congeriem prodigis, radiantia quaeque cum auro vel argento margarita dispergis; aulaea tua blattina, vel potius deaurata, templorum laquearibus appenduntur, ornamenta regalia sacris famulantur altaribus. Nullis, ut ita fatear, parcitur rebus, et hoc solum indigentibus, vel Ecclesiis non confertur quod extra tui juris peculium reperitur; cuncta projicis, cuncta dilapidas, ut ad sponsi coelestis amplexus exonerata prorsus, imo nuda pervenias.
 
 ### CAPUT V. Bona magnorum virorum et mulierum exempla quantum valeant.
 
 
-[0813B] {#pl.145.0813b}
+[813B] {#pl.145.813b}
 CAPUT V. Bona magnorum virorum et mulierum exempla quantum valeant.
 Haec autem non propter te, venerabilis imperatrix, edissero, quam et his verbis potius offendere pertimesco, sed ob id potius, ut dum tuae virtutis insigne utcunque depromitur, non parva legentibus aedificatio procuretur. Ubi enim tanta sublimitas pro sui conditoris amore, ad pavimentum usque dejicitur, quae cervix superbiae protinus a sui rigoris erecta tentigine non flectatur? Quae tumidae cujuslibet mentis inflatio praesto non folleat, cum tantae gloriae principem nunc velut despicabile mancipium cernat? Quis praeterea rerum transeuntium pertimescat inopiam, cum spontaneam videat in ea muliere pauperiem, quam tot utique regnis paulo ante conspexerat imperantem? Aut quis inculti habitus injuriam 859 perhorrescat, cum aureo subtegmini, et regalibus pompis a regia majestate vile stamen praelatum esse considerat?
 
 
-[0813C] {#pl.145.0813c}
+[813C] {#pl.145.813c}
 Veniam ad mensam et ad famelicam, ut ita loquar, epularum affluentium ubertatem. Quale, rogo, est congestam ante te struem lancium et renidentium carnium epulas per mensas circumquaque transmittere, et carnium ne ipsam quidem pinguedinem aliquatenus degustare? contrectare manibus dapes, et eas in ore non sapere? imo ipsum panem, vel quaelibet incultioris apparatus edulia cum timore summotenus ligurire? Unde mihi saepe conquesta es, eatenus edendi te non posse cohibere pruriginem, ut ex his quae apposita cerneres, non aliquid tibi quandolibet immoderatius indulgeres. Hinc saepius lacrymae, hinc gemitus, hinc et profunda suspiria. Lugebas enim quia quantavis disciplinae cautela, cujuslibet districtionis instantia naturam funditus superare non posses. Sed, sicut et tunc forte non tacui, jejunium tuum, regina, multiplex est. Nos enim aliquando jejunamus a cibis, sed tu jejunas a purpura, jejunas a corona atque a tot et tam magnificis imperialis gloriae pompis. His enim abstinere, non immerito jejunium nuncupatur, quibus utique mens quaeque carnalis delectabiliter pascitur. Nam si simplex aqua a Davide projecta, Scriptura teste, in sacrificium vertitur (II Reg. XXI) ; tot rerum honorumque contemptus quantam apud Deum gloriam promeretur? O quam gravis est, quamque laudabilis abstinentia, assuetam juvenculam a virili jejunare complexu! nunquid et hoc grave jejunium non est, ut quae consueveras istos in honorum culmen attollere, illos insolenter usa dignitate privare, nunc reculis contenta domesticis, aspectus hominum fugias, et in orationis ac psalmodiae sedula modulatione persistas? Nam quia fueras olim Susanna cum viro (Dan. XIII) , merito nunc facta es Anna post virum (I Reg. I) ; et quia tunc conjugalem pudicitiam immaculate servaveras, nunc cum filia Phanuel, quod templum Dei dicitur, in ecclesia jugiter perseveras (Luc. II) . Hinc est quod a me per venerabilem Rainaldum Cumanum episcopum requisisti utrum liceret homini inter ipsum debiti naturalis egerium [ipsam egeriem], aliquid ruminare psalmorum. Ad quod ego, quod ad tempus occurrebat, exposui, quoniam et sanctum Job Deus omnipotens visitavit in sterquilinio constitutum (Job XVIII, et deinceps) , et beata martyr Agnes, cujus et tu aequivoca es, in obsoletis et sordidis lupanarium locis angelum simul et angelicum reperit indumentum. Nam et Apostolus ubique nos praecipit orare, cum dicit: « Volo ergo viros orare in omni loco, levantes puras manus sine ira et disceptatione (I Tim. II) , » quanquam haec magis eo loci versanda sunt in corde quam sint explicanda sermone. Hoc ego, quanquam silentio dignum fuerit et nequaquam per multorum ora vulgandum, idcirco dixerim, ut liquido legentibus innotescat quantus sancto pectori tuo divini amoris ardor incandescat, ut ne ad breve quidem punctum a divinis obticere laudibus acquiescat. Quid ad haec dicent qui de ecclesia non oratorium sed locutorium, et non oraculum, sed conciliabulum faciunt, ac per hoc in ea domo saecularia verba permiscent, 860 quae duntaxat ob hoc constructa dignoscitur, ut in ea prorsus a negotii saecularis actione vacetur?
 
 
-[0814C] {#pl.145.0814c}
+[814C] {#pl.145.814c}
 Sed ut hi qui ad apostolorum limina confluunt, sanctae devotionis tuae salubriter imitentur exemplum, sub arcana quoque B. Petri confessione ante sacrum altare me sedere fecisti, ac per lugubres gemitus et amara suspiria ab ipsa quinquennis infantiae tenera adhuc, et nuper ablactata levitate coepisti; et tanquam illic ipse B. Apostolus corporaliter praesideret, quidquid subtile vel minutum in humanitatis tuae potuit titillare visceribus, quidquid in cogitationibus vanum, quidquid praeterea subrepere potuit in sermone superfluum, fidelibus est relationibus evolutum. Ad quod mihi visum est, ut nil aliud confitenti poenitentiae pondus injungerem, nisi ut illud divinae legationis elogium iterarem: Age quod agis; operare quod operaris. Vel illud quod his qui Thiatyrae erant per angelum mittitur: « Non mittam super vos aliud pondus; tantum id quod habetis, tenete (Apoc. II) . » Nam, Deo teste, ne unum quidem diem jejunii, vel cujuslibet afflictionis indidi, sed ut in coeptis solummodo sanctis perseverares operibus imperavi.
 
 ### CAPUT VI. Qua animi puritate sanctorum reliquiae venerandae.
 
 
-[0815A] {#pl.145.0815a}
+[815A] {#pl.145.815a}
 CAPUT VI. Qua animi puritate sanctorum reliquiae venerandae.
 Et utinam a quibusdam homicidis, vel diversorum criminum reis, illi gemitus, illi fletus in confessione prorumperent, sic tabescentis et acerrimo dolore transfixae mentis spiritus fremeret, sic male sibi conscia pectora singultirent, sicut illic plangebantur vel inanium phantasmata cogitationum, vel quarumlibet puerilium ineptiae levitatum. Hoc provocentur exemplo, qui ad veneranda sanctorum corpora pia devotione festinant. Illic itaque proprii reatus morbos, quasi noxios humores et aegritudines evomant, hi qui per conatus purae confessionis egestius poenitentiae salutaris antidotum sumant. Illic baptismum poenitentiae statuant, in quem per judicium officii sacerdotalis immersi, vetusti hominis indumenta deponant jamque novi de veteribus vivant. Tu autem, domina mea, nam quia te Redemptoris mei sponsam esse non ambigo, meam te vocare dominam nullatenus erubesco, domina, inquam, mea, fige pedem in radice perseverantiae, et in amorem illius, ad quem per manus sacerdotum et pauperum quotidie cuncta transmittis, medullitus inflammare, ut illud tibi jure contingat quod in lege praecipitur, videlicet ut qui captam in bello mulierem forte diligeret eamque suscipere voluisset uxorem, prius ejus caesariem raderet unguesque praecideret, ac vestem, in qua capta erat, auferret (Deut. XXI) ; sicque ad ingenuitatem Israelitidis ex more prosilientem jure sibi matrimonii copularet. Jam igitur ungues tui cum caesarie coepere praecidi; jam vestis qua tegebaris, auferri: quia quidquid in tui cultus ornatibus pulchrum, quidquid in facultatibus pretiosum, te velut ambire, vel comere in exterioribus cernitur, 861 in pietatis opera quotidie profligatur. Restat ergo ad intimam sponsi tui jam pervenire dulcedinem, et suavissimam illam confoederati spiritus unitatem: « Qui enim adhaeret Domino, unus cum eo spiritus est (I Cor. VI) , » videlicet, ut ille divini amoris sapor tuis visceribus influat, illa suavitatis intimae flamma tui pectoris arcana succendat, quam et miser mundus et mens quaeque carnalis ignorat, ut illud Canticorum ardenter exclames: « Guttur dilecti mei suavissimum, et totus desiderabilis (Cant. V) , » et ille tibi vicissitudine grata respondeat: « Favus distillans labia tua, sponsa; mel et lac sub lingua tua, et odor vestimentorum tuorum, sicut odor thuris (Cant. IV) . » Nec turberis si qua te fortassis adversitas feriat, ob id enim fit, ut internus ille dispositor ad hanc te dulcedinem trahat. Nam et mater cum ablactare vult filium, aliquando fel uberibus adhibet, ut dum aspernatur ille quod horret, compellatur ad alimentum se transferre quod roboret. Israeliticum quoque populum idcirco rex Aegypti percellere ac lacerare permittitur (Exod. V) , ut ad repromissionis arva contendere festinantius provocetur.
 
 ### CAPUT VII. Exempla regum ac ducum, qui mundi felicitatem infelicissimo exitu perdiderunt.
 
 
-[0816A] {#pl.145.0816a}
+[816A] {#pl.145.816a}
 CAPUT VII. Exempla regum ac ducum, qui mundi felicitatem infelicissimo exitu perdiderunt.
 Porro ut de te sileam, quae talione vicaria et odisti mundum et perosa jam exploderis mundo, nunquid et ipsis regibus, a quibus mundus iste diligitur et quibus captiosa fraude blanditur, non quantocius in amaritudinem vertitur ut nimirum hodie, qui ex hostibus victoriae signa reportet, triumphalis cum gloriae pompa praecedat, et cras illum ignobiliter terga vertentem, hostilis mucro transfodiat? Baltassar nempe ipso die quo vasa templi Domini jam temulentus concubinarum labiis foedare praesumpsit, Medorum gladiis, Dario victoriam obtinente, subjacuit (Dan. V) . Galba Romanus imperator quatuor tantummodo mensibus imperavit, et in Romae foro gladio percussus occubuit. Taceo Neronem, praetereo Ottonem, quos a semetipsis interfectos Romanae reipublicae testantur historiae. Nonne Vitellius interemptus est a ducibus Vespasiani? Nonne et Pertinax occisus est a militibus praetorianis? Macrinus, Antoninus, Alexander, Philippus, Gallienus, nonne omnes hi imperatores militaris impetus gladios pertulerunt? Domitianus praeterea suorum conjuratione confossus est. Probus [Charus], dum castra supra Tigridem haberet, coelesti fulmine repente peremptus est. Sed qui vult plenius nosse, seriatim Romanae antiquitatis percurrat historias, ibique liquido videbit quam pauci reipublicae principes communi morte defecerint. Nam et Gordianus, et Philippus, Decius, Gallus, Volusianus, Gallienus, Quinctilius, Aurelianus, Numerianus, Licinius, Constans, Constantinus Junior, Julianus Apostata, Valens, Gratianus, Valentinianus Junior, Joannes, Valentinianus tertius, Majorianus, Anthemius, Nepos, omnes isti Romani imperii rectores, nonne vel in otio 862 seditiosa suorum sunt fraude necati, vel in procinctu hostilibus perierunt gladiis interempti? Sed et quibusdam quid profuit quod eorum in hoc saeculo prolixius annosa vita duravit? Nam, ut infinita praeteream, Valerianus imperator in Mesopotamia cum Sapore, Persarum rege, praelium commisit et perdidit; quem ille protinus captum irrevocabilis custodiae vinculis mancipavit; qui nimirum, sicut tradit historia, ignobili apud Parthos servitute consenuit; et quoad vixit, huic probrosae addictus est poenae, ut ejusdem provinciae rex, incurvato eo, pedem cervicibus ejus imprimeret et sic in equum arrogantia tumidus assiliret. Quis est enim, cui se fortuna non transferat, et modo de adversis in prospera, modo de prosperis in adversa scenica se varietate convertat? Quanta plane gloria, quantus suorum favor arrisit Annibali, cum apud Cannas Paulum Aemilium cum tot Romanorum militum agminibus stravit? cum denique tres aureorum annulorum modios, quos equitum Romanorum, senatorum et militum detraxerat manibus, Carthaginem destinavit? Plurimas etiam Italiae sibi civitates subdidit, adeo ut jam Romani cives Italiam relinquere decrevissent, et statum labentis imperii funditus desperarent. Sed quam in contrarium successus iste conversus est, cum Mago frater ejus a Scipione apud Carthaginem Hispaniae capitur, Asdrubalis alterius fratris caput mucrone desectum ante ipsius Annibalis castra projicitur, ipse deinceps post inevasibile fugae periculum, ut veneno se perimat imminente necessitate compellitur? Quam in contrarium versa est et illius eximii fortuna Pompeii, qui post tot triumphos clarasque victorias, quas diverso terrarum orbe confecit, postquam viginti duos reges in solo orientali climate superavit, vilis Achillae gladio detruncatus occubuit? Caesar etiam, quem victoriae cupidum totus occiduus orbis satiare non poterat, cui velut quidam contradictionis obex, ut ita loquar, importunus et arrogans Oceanus obsistebat, cujus ora flammantia innumerabilium strages gentium non complebant, senatorios intra curiam gladios pertulit, a quibus utique viginti duabus plagis confossus interiit.
 
 ### CAPUT VIII. Exempla mulierum, quarum gaudia mors occupavit.
 
 
-[0817B] {#pl.145.0817b}
+[817B] {#pl.145.817b}
 CAPUT VIII. Exempla mulierum, quarum gaudia mors occupavit.
 Nunquid et mulieres ab hujus mundanae deceptionis rotali vertigine reperiuntur immunes? Cleopatra nempe magnifice toti dominabatur Aegypto, quod videlicet regnum centum millia villarum includere perhibetur. Huc accessit quod Antonius, qui Orienti simul imperabat et Asiae, Octaviani Augusti sororem repudio sprevit, et hanc sibi infaustis auspiciis in matrimonium copulavit. Verum ad quem finem tam gloriosi tamque magnifici conjuges pervenerunt? Antonius siquidem ab Augusto apud Actium navali praelio superatus in Aegyptum fugit, ibique desperatis rebus ipse sibi mortem propria deliberatione conscivit. Sed et Cleopatra postmodum, non dissimili necessitate 863 coacta, in pretiosum viri sui sepulcrum se sponte projecit, aspidemque propriis uberibus adhibens, dum et illa sanguinem sugeret, et haec in se venena contraheret, exspiravit. Semiramis etiam post obitum viri sui, quot strages dederit, quot sibi regna subdiderit, quo demum fine defecerit liquido veterum testantur annales. Cum ergo fallax hujus mundi felicitas tot mundi calamitatibus sit obnoxia, cum potentia temporalis tot casibus varianda subjaceat, et rerum ordo sese velut scenicae vertiginis alternitate confundat, quis sanae mentis a rebus tam frivolis tamque fugacibus animum non avertat? Nam ut et ipsa, quae tibi sunt notissima, non praeteream, cum quanta gloria papa Victor, et vir tuus imperator Henricus, uterque vir sanctae memoriae, tunc erant et aetate virentes et dignitate florentes, cum luna serenissimo terram fulgore perfundens, eclipsin passa, repente contabuit, et rutili splendoris speculum ignobili, non dicam pallore, sed obscuritate mutavit. Quod profecto, sicut in proximo patuit, nihil aliud quam vicinum utriusque principis interitum praesignavit. Nam eodem anno uterque defunctus est. Quod autem postmodum, ante hoc ferme biennium, luna in sanguinem versa est, quia sanguis peccata significat: « Libera me, inquit David, de sanguinibus, Deus (Psal. X) , » in quantum mihi videtur, nil aliud nisi sanctam significavit Ecclesiam, Cadaloici sceleris sanguine cruentandam. Cadalous enim millies anathematizatus, dum pro venaliter acquirenda Romana Ecclesia infinitas per populos pecunias spargit, corda hominum per avaritiam in aeris speciem velut in sanguinem vertit. Sicque dum pestilentes homines metalli hujus non desinunt habere rubedinem, splendor Ecclesiae quodammodo vertitur in cruorem. Cor enim quod cupit ejus ante Dei oculos speciem induit. Sed haec alias.
 
 ### CAPUT IX. Quod idem sit omnium mortalium initium ac finis.
 
 
-[0818A] {#pl.145.0818a}
+[818A] {#pl.145.818a}
 CAPUT IX. Quod idem sit omnium mortalium initium ac finis.
 
 
-[0818B] {#pl.145.0818b}
+[818B] {#pl.145.818b}
 Ut igitur ad id unde digressus sum redeam, omnes homines, sive potentes, sive sint inopes, eamdem sortiuntur originem, nec dissimilem habitur sunt finem. Inter hos autem duos limites est quaedam vitae diversitas, ut alii se glorientur esse spectabiles, alii se doleant indigentes. Sed haec humanae vitae varietas, momentanea temporum brevitate concluditur, ut et elati quique diutius de sua prosperitate non gaudeant, et inglorii suae dejectionis incommodum festinanter evadant. Quod est ergo principium nostrum et qui finis, quae, sicut dictum est, variare non possumus; sed omnes in commune mortales haec indifferenter possidemus? Sed audi sapientem virum in libro 864 Sapientiae perhibentem: « Sum, inquit, et ego mortalis homo, similis hominibus, et ex genere terreno illius qui prior factus est, et in ventre matris figuratus sum caro, decem mensium tempore coagulatus sum in sanguine ex semine hominis, et delectamento somnii convenientis, et ego natus accepi communem aerem, et in similiter factam decidi terram, et primam vocem similem omnibus emisi plorans, in involumentis nutritus sum et curis magnis (Sap. VII) . » Nemo enim ex regibus aliud habuit nativitatis initium. Ubi et protinus additur: « Unus ergo introitus est omnibus ad vitam, et similis exitus (Ibid.) . » Si ergo unus, quod dicitur, ad vitam introitus et similis exitus diligenter attenditur, varietas illa quae versatur in medio, necesse est ut tanquam volax fugacis somnii vanitas contemnatur. Hoc etiam quod praemissum est: « Decem mensium tempore coagulatus sum in sanguine, ex semine hominis, et delectamento somnii convenientis; » si non pigeat vigilanter advertere, quae mens haec audiens, typho valeat arrogantiae superbire? Et quis continuo non compellatur sese nosse putredinem, dum tam obscoenam ortus sui considerat foeditatem? dicens intra se: « Quid superbis, terra et cinis? (Eccli. X) . » Quod etiam post exitum tuum, futurum est primo vermis, deinde pulvis. Erubescat ergo cordis elati superbia, et qui se considerat inter ortum et obitum communi cum caeteris naturae lege constringi, desinat de sublimioris gloriae singularite jactari.
 
 ### CAPUT X. Ad perseverantiam exhortando perorat.
 
 
-[0819A] {#pl.145.0819a}
+[819A] {#pl.145.819a}
 CAPUT X. Ad perseverantiam exhortando perorat.
 Tu autem, venerabilis domina, quae e coeno terrenae superbiae ad sublime verae humilitatis fastigium conscendisti, ita constanter in ejus arce persiste; sic in ea, quam per spem semel ingressa es, terra viventium, perseverantiae pedem immobiliter fige, ut in saecularis viae lubricum non libeat ulterius declinare. Nam quae dudum terreni fueras uxor imperatoris, nunc per sanctae professionis dotem sponsa facta es Redemptoris. Sic igitur ei te in vera cordis humilitate substerne, sic illi glutino fervidae charitatis unire, ut cum mystica illa sponsa congruenti valeas voce cantare: « Inveni quem diligit anima mea, tenui eum, nec dimittam (Cant. I) ; » et illud: « Dilectus meus inter ubera mea commorabitur (Ibid.) . » Ut quoniam cor hominis inter ubera situm latitat, continuus sponsi tui amor a cordis tui visceribus non recedat; et cui nunc sancta anima tuo in amore conjungitur, nequaquam de caetero a dulcedinis ejus complexibus evellatur, quatenus illud in te Isaiae vaticinium solemniter impleatur: « Gaudebit sponsus super sponsam, et gaudebit super te Deus tuus (Isa. LXII) . »
 
 
-[0820A] {#pl.145.0820a}
+[820A] {#pl.145.820a}
 Sit nomen Domini benedictum.

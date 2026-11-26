@@ -1,25 +1,24 @@
 ---
-id: pl.048.7095
-sigla: pl.48.excerpts-from-various-treatises
+id: pl.048.7095.la
+work: pl.048.7095
 title: "Excerpts from various treatises"
-work: "Excerpts from various treatises"
 creator: "Nestorius; Marius Mercator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
-columns: "48–0876D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 48"
+columns: "48–876D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7095.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Excerpts from various treatises
 
 **Author**: Nestorius; Marius Mercator  
 **Series**: PL 48  
-**Columns**: 48–0876D  
-
+**Columns**: 48–876D  
 [48] {#pl.48.48}
 Excerpta ex variis tractatibus
 EXCERPTA EX VARIIS NESTORII TRACTATIBUS IN QUATUOR COLLECTIONES DISTRIBUTA.
@@ -39,12 +38,12 @@ SYNODI EPHESINAE ACTIO VI 1 . In qua continetur COLLECTIO PRIMA EXCERPTORUM EX L
 ### NOTA.
 
 
-[0865] {#pl.48.0865}
+[865] {#pl.48.865}
 NOTA.
 Post consulatum DD. NN. Fl. Theodosii XIII et Fl. Valentiniani imperatorum Augustorum XI kal. Augusti, qui dies est secundum Aegyptios epiphii 28, jussu augustissimorum piissimorumque principum synodo congregata in Ephesiorum metropoli, et sedentibus in episcopio reverentissimi et religiosissimi episcopi Memnonis sanctissimis et Deo dilectissimis episcopis Cyrillo Alexandriae agente etiam sanctissimi et religiosissimi episcopi Romanae Ecclesiae Coelestini, et Juvenale Hierosolymorum, et Memnone Ephesiorum, et Flaviano Philipporum agente etiam vicem Rufi sanctissimi episcopi Thessalonicae, et Firmo Caesareae Cappadociae primae, et Theodoto Ancyrae Galatiae, et Acacio episcopo Melitines, et Perigene Corinthi Graeciae, et Cyro Aphrodisiados Cariae, et Valerio Iconii, et Hesychio Parii, et Hellanico Rhodii, et Dinato Nicopoleos Epiri veteris, et Eutheario Dyrrachii Epiri novae, et Perherbio Farmuli, et Eudoxio Comatus Lyciae, et Sylvano Cheretaponti Phrygiae, et Vereniano Pergae Pamphyliae, et Amphilocio Sides, et Epiphanio Cratiae Honoriados, et Gregorio Cessasunthis Ponti Polemoniaci, et Sinicione Codron, et Iconio Gortinos Cretae, et Dalmatio Cyzici, et Docimesio Maroneae Thraciae, et Joanne Proconesi, et Daniele Coloniae secundae Cappadociae, et Romano Raphiae, et Pauliniano Majumae, et Paulo Anthedonis, et Fido Joppe, et Joanne Sycamazonis, et Theodoro Gadorum, et Letoio Libyadis, et Apelle Justes, et Theodoro Ariddelon, et Petro Parembolae, et Joanne Augustopoleos, et Saida Phoenus, et Rufino Gabon, et Anysio Thebarum, et Callicrate Naupacti, et Domnino Opuntis, et Nicia Megaron, et Agatocleo Coloniae, et Felice Apolloniae et Bellidis, et Theodoro Dodonae, et Andario Cerronesi Cretae, et Cyrillo Cydone Cherronesi, et Paulo Lappe, et Zenobio Cnosi, et Luciano Toperi Trachiae, et Nepio Maximianopoleos, et Secundino Lamiae, et Dione Thebarum Thessaliae, et Theodoro Eschinei, et Martyrio Listron, et Thomas Derbes, et Athanasio Parosithi, et Themistio Jassi, et Aphetoneto Heracliae, et Phileto Amyzonis, et Apella Cybirae, et Spudasio Ceramon, et Archelao Myndi, et Fania Arpason, et Promachio Alydon, et Philippo Pergamorum Asiae, et Maximo Cymae, et Dorotheo Myrinae, et Maximo Assi, et Euporo Pepon, et Alexandro Arcadiopoleos, et Euthico Theodosiopoleos, et Rodone Palaeaspoleos, et Eutropio Evason, et Aphobio Coloes, et Nestorio Sion, et Heracleonte Tralleon, et Theodoro Myses, et Theodoro Anineti, et Timotheo Briullon, et Theodosio Maustauron, et Tichico Citeron, et Eusebio Clazomenon, et Euthalio Colophonis, et Modesto Aneon, et Theosebio Prienes, et Eusebio Prienes, et Eusebio Magnesiae Sifilae, et Sapricio Paphi Cypri, et Zenone Curii Ceretii Constantiae, et Evagrio Solon, et Caesario Chorepiscopo, et Triboniano Aspendi Pamphyliae, et Nucetio Seleges, et Solone Paraliae, et Acacio Cotenon, et Nesio Corybrassi, et Matidiano Coracensium, et Nectario Senon, et Eutropio Ettennon, et Tariano Lyrbes, et Eusebio Asponon Galatiae, et Philumeno Cinnes, et Strategio et Eusebio Heraliae Honori, et Paralio Andrapone Hellespontiadis, et Sylbano Ceratapon, et Hermogene Rinocuroron, et Evoptio Ptolemaidos Pentapoleos, et Eusebio Pelusii, et Adesphio Onopheos, et Paulo Phravoneos, et Phoebammone Copti, et Machario Metelos, et Adelphio Saeos, et Macedonio Xeos, et Marino Heliopoleos, et Metrodoro Leonthon, et Machario Anteon, et Petro Oxyrinchi, et Strategio Athribidis, et Athanasio Parali, et Sylvano Cophriteos, et Joanne Hephestii, et Aristobulo Thmueos, et Theone Sethroitu, et Lampetio Casii, et Cyro Achaeorum, et Publio Olbiae, et Samuele Dysteos, et Zenobio Barchae et Tenone Theucyron, et Sopatro Septimiaces, et Eusebio Nilupoleos, et Heraclida Heracleos, et Chrisadrio Aphroditus, et Andrea Hermupoleos magni, et Sabino Panos, et Abraham Ostracines, et Hierace Aphnau, et Alypio Selae, et Alexandro Cleopatridos, et Isaac Tuna, et Ambone Butu, et Heracleo Thyneos, et Isaac Elearchiensi, et Heraclio Thamiatidos, et Theona Psincus, et Ammonio Panephysi, et Bessula diacono Carthaginis, et Arcadio et Projecto sanctissimis episcopis et legatis, et sanctissimo presbytero Philippo apostolicae sedis Romanorum et legato, Petrus presbyter Alexandriae et primicerius notariorum dixit: Sancta et ingens synodus vestra omnem adhibens providentiam rectae et apostolicae fidei et dogmatum veritatis, consulens autem paci et statui Ecclesiarum, definitionem protulit, quam prae manibus habentes, si videbitur sanctitati vestrae, recitabimus.
 
 
-[0868B] {#pl.48.0868b}
+[868B] {#pl.48.868b}
 Sancta synodus dixit: Definitio prolata a sancta et 2 mundana synodo percenseatur et actis praesentibus inseratur.
 
 ### Nicensis synodus hanc fidem exposuit.
@@ -52,15 +51,15 @@ Nicensis synodus hanc fidem exposuit.
 Credimus in unum Deum Patrem omnipotentem, omnium visibilium et invisibilium factorem. Et in unum Dominum Jesum Christum Filium Dei, natum ex Patre unigenitum, hoc est, ex Patris substantia, Deum de Deo, lumen de lumine, Deum verum de Deo vero, natum, non factum, ejusdem cum Patre substantiae, per quem omnia facta sunt quae in coelo et quae in terra; qui propter nostram salutem descendit, incarnatus et homo factus, passus, et resurrexit tertia die, et ascendit in coelos, venturus judicare vivos et mortuos. Et in Spiritum sanctum. Eos autem qui aiunt, Erat quando non fuerat, et antequam nasceretur non erat, et quod ex nihilo factus est vel ex alia substantia, perhibentes esse aut visibilem aut mutabilem Filium, anathematizat apostolica Ecclesia.
 
 
-[0868C] {#pl.48.0868c}
+[868C] {#pl.48.868c}
 Huic quidem sanctae fidei omnes convenit assentiri. Habet enim proprie et sufficienter ad utilitatem totius orbis terrarum. Quoniam vero quidam sunt qui cum hanc assimulent confiteri et huic assentiri, depravent tamen vim sententiarum et ad suum interpretentur arbitrium, et corrumpant etiam veritatem, pestilentiae filii et erroris, opus fuit necessario etiam sanctorum Patrum et orthodoxorum proferre sententias, quae insinuare possent quemadmodum et ipsi intellexerunt fidem et aliis praedicare confisi sunt; ut fieret manifestum omnes qui rectam et immaculatam habeant fidem, eo modo oportere eam intelligere et interpretari et praedicare.
 
 
-[0868D] {#pl.48.0868d}
+[868D] {#pl.48.868d}
 Petrus presbyter Alexandriae et primicerius notariorum dixit: Quoniam prae manibus habemus libros sanctorum et religiosissimorum Patrum et episcoporum et diversorum martyrum, excerpsimus autem ex his pauca capitula, si videbitur, recitabimus.
 
 
-[0869A] {#pl.48.0869a}
+[869A] {#pl.48.869a}
 Flavianus episcopus Philipporum dixit: Haec quoque perlecta inserantur. Et recitata sunt hoc modo.
 
 ### Petri sanctissimi episcopi et martyris ex libro de Deitate.
@@ -70,35 +69,35 @@ Quoniam certe gratia et veritas per Jesum Christum facta est (Joan. I, 17) ; und
 ### Athanasii sanctissimi episcopi Alexandriae ex libro adversus Arianos.
 
 
-[0869C] {#pl.48.0869c}
+[869C] {#pl.48.869c}
 3 Athanasii sanctissimi episcopi Alexandriae ex libro adversus 4 Arianos.
 Multi igitur sancti fuerunt et puri ab omni peccato. Jeremias vero et ab utero sanctificatus est; et Joannes, cum adhuc esset in utero, exsultavit in gaudio voce Mariae 5 Theotoco (Ibid., 44) . Et tamen regnavit mors ab Adam usque ad Moysen, etiam in eos qui non peccaverunt in similitudinem praevaricationis Adae (Rom. V, 14) . Sic quoque nihilominus manebant homines corruptibiles et mortales et passionum naturae suae capaces. Nunc vero cum Deus Verbum factum est homo, et sua fecit ea quae sunt propria carnis nostrae; jam non passiones corpus contingunt propter Verbum quod fuit in corpore, sed ab ipso quidem contritae sunt; homines vero non juxta suas passiones peccatores sunt et mortales, sed juxta Verbi virtutem resurgunt immortales et incorruptibiles et aeterni. Unde etiam carne nata ex Maria Theotoco, ipse dicitur natus qui praestat ut alii nascerentur, ut nostram in se generationem transferret, et nos jam non ut terra tantum abeamus in terram, sed ut coelesti Verbo conjuncti, ab eo ipso sublevemur in coelum. Recte igitur etiam alias corporis passiones? 6 in semet transtulit; ut non ut homines, sed ut Verbo adhaerentes, 7 fieremus aeternae vitae participes. Non enim jam juxta priorem generationem morimur in Adam, 8 sed nostra generatione et omni carnali fragilitate translata in Verbum resurgimus 9 ex terra, soluta maledictione peccati propter eum qui pro nobis factus est maledictio.
 
 ### Ejusdem epistola ad Epictetum.
 
 
-[0870A] {#pl.48.0870a}
+[870A] {#pl.48.870a}
 Ejusdem epistola ad Epictetum.
 Quomodo autem vel dubitare ausi sunt qui dicuntur esse Christiani, si Dominus qui processit ex Maria Filius quidem sit Dei substantia et natura, carnaliter vero ex semine David et ex carne sanctae Mariae? Qui porro adeo audaces fuerunt ut dicerent Christum, qui carne sit passus et crucifixus, non esse Dominum et Salvatorem et Deum et Filium Patris? Vel quomodo volunt se nominare Christianos qui dicunt in hominem sanctum, quemadmodum etiam in unumquemque prophetarum, supervenisse Verbum, ac non magis ipsum hominem factum cum corpus sumpsisset ex Maria; 10 et alium esse Christum et alium Dei Verbum quod ante Mariam et ante saecula erat Filius Patris? Aut quomodo possunt esse Christiani qui dicunt aliud esse Filium et aliud Dei Verbum? Item post alia. Absit ut haec putatione facta esse dicamus, ut nonnulli existimarunt. Nam vere homine facto Salvatore, totius hominis facta est salus. Nam si putatione Verbum fuisset in corpore, juxta quod illi dicunt, putatione autem quod dicitur tantum phantasia quaedam est, invenietur salus nostra et resurrectio hominum facta per 11 diocesin, non veritate, juxta scelestissimum Manichaeum. At vero si non per phantasiam salus nostra, nec corporis tantum, sed totius hominis animae et corporis salus est facta; humanum ergo natura quod ex Maria factum est juxta Scripturas et verum erat Salvatoris.
 
 ### Julii sanctissimi episcopi Romae epistola ad Prosdocium.
 
 
-[0870C] {#pl.48.0870c}
+[870C] {#pl.48.870c}
 12 Julii sanctissimi episcopi Romae epistola ad Prosdocium.
 Praedicatur autem ad consummationem fidei et incarnatus ex Virgine Maria Dei Filius, qui habitavit in hominibus, non in homine operatus. Hoc enim de prophetis est et apostolis. Perfectus Deus in carne, et homo perfectus in spiritu. Non duo filii: unus quidem naturalis Filius qui assumpsit hominem, 13 alter vero homo mortalis assumptus a Deo, sed unus unigenitus in coelo, unigenitus in terra Deus.
 
 ### Felicis episcopi sanctissimi Romae et martyris ex epistola ad Maximinum episcopum et ad clerum Alexandriae Ecclesiae.
 
 
-[0871A] {#pl.48.0871a}
+[871A] {#pl.48.871a}
 Felicis episcopi sanctissimi Romae et martyris ex epistola ad 14 Maximinum episcopum et ad clerum Alexandriae Ecclesiae.
 De incarnatione vero Verbi et de fide, credimus in Dominum nostrum Jesum Christum natum ex Virgine Maria. Hic enim est Filius Dei aeternus et Verbum, et non ita homo a Deo assumptus, ut esset alius praeter ipsum. Neque enim hominem assumpsit Dei Filius ut esset alius praeter ipsum: sed cum esset Deus perfectus, factus est simul et homo perfectus, incarnatus ex Virgine.
 
 ### Theophili sanctissimi episcopi Alexandriae ex paschali epistola quinta.
 
 
-[0871B] {#pl.48.0871b}
+[871B] {#pl.48.871b}
 Theophili sanctissimi episcopi Alexandriae ex paschali epistola quinta.
 Sunt enim nunc miraculorum veterum reliquiae, ne parum credant quod Dei virtus potest facere ut virgo pariat, in qua fuit vivum Dei Verbum propter nostram similitudinem. Aliter enim nos alloqui proprius ipse non poterat; et nec ex voluptate et 15 somno, quemadmodum et in aliis hominibus, corpus accipiat, accepit ejus consimile, natus ex Virgine, homo quidem apparens juxta nos et in forma servili, rebus vero probatur esse omnium artifex et Dominus, opera faciens Dei.
 
@@ -109,14 +108,14 @@ Quemadmodum summi artificum non in pretiosa tantum materia vim suae artis ostend
 ### Cypriani sanctissimi episcopi ex libro de Misericordia.
 
 
-[0872A] {#pl.48.0872a}
+[872A] {#pl.48.872a}
 Cypriani sanctissimi episcopi ex libro de Misericordia.
 Multa et magna sunt, fratres charissimi, beneficia divina quibus in salutem nostram Dei Patris et Christi larga et copiosa clementia et operata sit et semper operetur; quod conservandis ac vivificandis nobis Pater Filium misit ut reparare nos posset; 16 quodque Filius missus est, et hominis Filius esse voluit ut Dei filios faceret. Humiliavit se, ut populum qui prius jacebat erigeret. Vulneratus est, ut vulnera nostra curaret. Servivit, ut ad libertatem servientes extraheret. Mori sustinuit, ut immortalitatem mortalitas exhiberet.
 
 ### Ambrosii sanctissimi episcopi Mediolanensis.
 
 
-[0872B] {#pl.48.0872b}
+[872B] {#pl.48.872b}
 Ambrosii sanctissimi episcopi Mediolanensis.
 Si mihi non credunt, credant Apostolo dicenti: Postquam vero venit plenitudo temporis, misit Deus Filium suum factum ex muliere, factum sub lege (Gal. IV, 4) . Filium, inquit, suum, non unum ex multis, non communem, sed suum. Suum cum dicit, generationis aeternae proprietatem significavit. Hunc postea factum ex muliere astruxit, ut factura non Divinitatis, sed assumptionis corporis ascriberetur. Factum ex muliere per carnis susceptionem, factum sub lege per observantiam legis. Generatio autem illa coelestis ante legem, ista post legem.
 
@@ -124,20 +123,20 @@ Si mihi non credunt, credant Apostolo dicenti: Postquam vero venit plenitudo tem
 Ejusdem.
 
 
-[0872C] {#pl.48.0872c}
+[872C] {#pl.48.872c}
 Sileant igitur inanes de sermonibus quaestiones, quoniam regnum Dei, sicut scriptum est, non in persuasione verbi est, sed in ostensione virtutis (I Cor. II, 4) . Servemus locutionem Divinitatis et carnis. Unus in utroque loquitur Filius, quia in eodem utraque natura est, et non in uno semper loquitur modo. Intende in eo nunc gloriam Dei, nunc hominis passiones: quia quasi Deus loquitur quae sunt divina, quia Verbum est; quasi homo quae sunt humana, quia 17 in mea substantia loquebatur: Hic est panis vivus qui de coelo descedit (Joan. VI, 51) . Panis hic caro est, sicut ipse dixit: Hic panis quem ego dabo, caro mea est (Ibid., 52) . Hic est qui descendit, hic est quem Pater sanctificavit et misit in hunc mundum (Joan. X, 36) . Et ipsa littera docet nos sanctificatione non Divinitatem eguisse, sed carnem.
 
 ### Gregorii majoris episcopi Nazianzi.
 
 
-[0873A] {#pl.48.0873a}
+[873A] {#pl.48.873a}
 Gregorii majoris episcopi Nazianzi.
 Non decipiant homines nec decipiantur, hominem carentem sensu existimantes Dominicum, ut ipsi aiunt, immo vero Dominum nostrum et Deum. Non enim hominem a Deitate separamus; sed unum eumdemque affirmamus; antea quidem non hominem, sed Deum et filium dumtaxat et ante saecula sine corpore et omnibus corporalibus, postea vero et hominem assumptum pro salute nostra, passibilem carne, impassibilem Deitate, comprehensibilem corpore, incomprehensibilem Deitate, eumdem terrenum et coelestem, visibilem et intelligibilem, capabilem et qui capi non posset, ut perfectum hominem, eumdem etiam Deum, ut homo totus repararetur, qui cecidit in peccatum. Si quis Mariam non existimet Theotocon, procul est a Divinitate. Si quis per Virginem tamquam per fistulam transcurrisse ac non in ipsa formatum divina simul humanaque ratione, divina quidem quod absque viro, humana vero quod more partus; si quis formatum dicit hominem, postea Deum induisse, detestandus est. Neque enim generatio Dei haec est, sed generationis fuga. Si quis duos filios inducit, unum quidem ex Deo Patre, alterum vero ex matre, ac non unum eumdemque, excidat adoptione quae est recte credentibus promissa. Gemina enim natura Deus et homo, quia et anima et corpus. Filii vero non duo, nec Dei. Neque enim hic duo homines sunt, licet Paulus ita quod est intra hominem et quod est extra appellarit (II Cor. IV, 16) . Et si est breviter dicendum, aliud quidem et aliud ex quibus Salvator (neque enim idem est visibile et invisibile, nec temporarium simile est ei quod est ante tempora), non alius vero at alius, absit. Nam utraque in commixtione sunt, Deus incarnatus et homo Deitate sacratus, vel quoquo modo quis voluerit nominare. Aio autem aliud et aliud, contra quam est in Trinitate. Ibi enim alius et alius est, ne substantias confundamus, non aliud vero et aliud. Unum enim idemque tria sunt et similia Deitate. Si quis tamquam in propheta per gratiam operatum dicit, ac non per substantiam conjunctum et concretum; inanis sit divinae operationis, immo plenus adversae. Si quis non adorat crucifixum, anathema sit et inter 18 Theoctonos numeretur. Si quis ex operibus consummatum aut post baptisma aut post resurrectionem ex mortuis adoptionem meruisse dicit juxta paganos, qui 19 naperpapot inducunt, anathema sit. Quidquid enim oritur aut crescit aut consummatur, non est Deus, etsi propter incrementum quod paulatim fit ita dicatur.
 
 ### Basilii sanctissimi episcopi Caesareae Cappadociae primae.
 
 
-[0874A] {#pl.48.0874a}
+[874A] {#pl.48.874a}
 Basilii sanctissimi episcopi Caesareae Cappadociae primae.
 Neque tantum coelum et terra et aequorum 20 latitudo, et quae in aquis vivunt, nec terrestria animalia, nec stellae, nec aer, nec horae temporum, et elementorum varia diversaque ordinatio, virtutis ipsius eminentiam probare possunt quantum quod potuerit Deus, qui capi non potest, absque carnis passione conjungi cum morte, ut nobis passione sua impassibilitatem donaret.
 
@@ -145,24 +144,24 @@ Neque tantum coelum et terra et aequorum 20 latitudo, et quae in aquis vivunt, n
 Gregorii sanctissimi episcopi Nusae.
 
 
-[0874B] {#pl.48.0874b}
+[874B] {#pl.48.874b}
 Hoc, inquit, sentite et de vobis, quod etiam in Christo Filio Dei; qui cum esset in forma Dei, no rapinam arbitratus est ut esset aequalis Deo, sed se exinanivit formam servi accipiens (Philipp. II, 5-7) . Quid in Deo servi forma pauperius? Quid in rege humilius quam ad participatum nostrae naturae pauperrimae voluntarie devenisse? Rex regnantium et Dominus dominantium servilem formam induitur. Judex omnium dominantibus tributum 21 penset, ad Dominus creaturae deducitur in speluncam. Qui omnia comprehendit, coenaculi non invenit locum, sed in praesepio mutorum animalium projicitur. Mundus et sincerus humanae naturae patitur sordem, et per omnem nostram gradiens paupertatem, usque ad experimentum pervenit mortis. Videtis modum voluntariae paupertatis. Vita mortem gustare dignatur, judex adducitur in judicium, vitae omnium Dominus subit suffragium judicantis, Rex coelestium principatuum manus carnificum non repellit. Ad haec, inquit, exemplum humilitatis videat modum.
 
 ### Attici episcopi Constantinopoleos.
 
 
-[0874C] {#pl.48.0874c}
+[874C] {#pl.48.874c}
 Attici episcopi Constantinopoleos.
 Hodie Christus Dominus clementiae generationem suscepit. Nam divinae dignitatis jam antea habuerat, et adjecit porro clementiae. Verbum exinanitur, quod natura 22 inexinanibile est. Se enim exinanivit formam servi accipiens (Ibid., 7) . Incarnabilis in carne fit. Nam Verbum caro factum est (Joan. I, 14) . Qui tractari non potest propter incorporalem naturam, contrectatur. Qui initium non habet, fit sub initio corporali. Perfectus crescit, invertibilis proficit, dives in coenaculo fit. Qui comprehendit nubibus coelum, pannis involvitur. Rex ponitur in praesepio.
 
 ### Iconii episcopi.
 
 
-[0874D] {#pl.48.0874d}
+[874D] {#pl.48.874d}
 Iconii episcopi.
 
 
-[0875A] {#pl.48.0875a}
+[875A] {#pl.48.875a}
 Nam quia idem est et Rex et Deus, et mortalitatem propter corporis dispensationem gustavit, dona sunt argumenta mysterii. Aurum offerunt, agnoscunt enim regem. Offerunt thus, Deus est enim cui offerunt. Adjiciunt etiam myrrham, propter eam quae est in mysterio mortalitatem passionis.
 
 ### Ejusdem.
@@ -172,215 +171,215 @@ Nam nisi ille fuisset carnaliter procreatus, tu numquam fuisses spiritaliter rec
 ### Attici episcopi Constantinopoleos.
 
 
-[0875B] {#pl.48.0875b}
+[875B] {#pl.48.875b}
 Attici episcopi Constantinopoleos.
 24 Siquidem dubium facit Unigeniti incarnatio et Virginis partus et communio passionum, et patibulum, et mors, et passio, is doceatur et sciat haec omnia causas fuisse salutis mundanae, sed ne haec quidem indigna esse divina clementia. Nam si turpe est Deo in habitare, turpius etiam virginem facere. Si vero virginem fingere contumeliam esse non duxit, nec habitare in ea turpitudinem judicavit. Et si pati malum est, passionibus liberare quantum est? Igitur et mortuus est immortalis morte, et mortem morte damnavit, et resurrexit, resurrectionem largiens nobis. Et haec omnia sustinet non natura Deitatis, sed assumptione carnis; Deitate quidem manens intactus juxta suam naturam, omnia vero perferens et patiens ut vitae aeternae nobis dux et auctor existeret.
 
 ### ACTIO DE CONFESSIONE CHARISII PRESBYTERI.
 
 
-[0875C] {#pl.48.0875c}
+[875C] {#pl.48.875c}
 25 ACTIO DE CONFESSIONE CHARISII PRESBYTERI.
 26 Juxta piissimorum augustissimorumque principum Theodosii et Valentiniani congregata Ephesiorum metropoli ex omni prope orbe terrarum hac sanctissima synodo religiosissimorum episcoporum omnium sanctarum Ecclesiarum, et agente concilium et decernente ut firma maneret fides exposita per Spiritum sanctum a sanctis Patribus qui tunc temporis Nicaeae convenerant numero trecenti decem et octo, et disponente quae ad hanc rem pertinerent competentibus modis, Charisius quidam nomine presbyter 27 et dispensator sanctae Ecclesiae Philadelphiae civitatis asseruit quosdam ex Lydia oriundos haereticos voluisse quidem suum errorem deponere, converti vero ad veritatis lumen et imbui catholicae Ecclesiae piis rectisque voluisse dogmatibus; deinde eos qui ad veritatem deducendi erant in pejorem inductos errorem et tamquam ex fovea in profundiorem foveam cecidisse. Asseruit namque Antonium et Jacobum habentes nomina presbyterorum de Constantinopoli descendisse cum epistolis commendatitiis Anastasii cujusdam et Photii, qui tunc temporis haeretico Nestorio adhaerebant, qui et ipsi nomina habebant presbyterorum; et cum deceat magis apostolicam et evangelicam fidei traditionem, quam etiam Patres exposuerunt qui Nicaeae convenerunt, eis praeponi qui ab errore convertuntur in veritatem et qui e tenebris in lucem cupiunt pervenire, obtulisse nescio quam impiissimorum dogmatum expositionem tamquam ordine symboli compositam, et ei subscribere illos miseros compulisse, et in hoc omnem impietatis excessisse mensuram. Et ut haec quae dicta sunt possint evidentius apparere, infra scriptus est etiam libellus oblatus a memorato presbytero Charisio, et impiae illius et pessimae fidei expositio de incarnatione unigeniti Filii Dei cum subscriptione etiam illorum qui decepti sunt.
 
 
-[0876B] {#pl.48.0876b}
+[876B] {#pl.48.876b}
 Libellus Charisii.
 Sanctissimae et Deo dilectae synodo 28 mundanae quae in Ephesiorum metropolim congregata est a Charisio presbytero et dispensatore Ecclesiae Philadelphiae. Est quidem omnibus sapientibus exoptandum honorem debitum et convenientem patribus et maxime spiritalibus et praeceptoribus semper deferre. Si vero contigerit ut hi qui docere debeant, ea discentibus de fide garriant quae aures omnium mentesque laedere possint, necesse est ordinem commutare, et eos qui perverse docere contendant a discipulis magis redargui. Sed quoniam inter eos est Nestorius numerandus, malae suae opinionis fructus decerpsit, et qui de fide Christi pessime existimans et docens saepe quae eum docere non convenit, omnem orbem terrae conturbavit; adeo ut etiam pii principes censere cogantur hanc vestram sanctissimam synodum convenire, et rectae fidei dogmata confirmare: quod etiam sua clementia Dominus Deus indulsit ut ob supradictam causam vos omnes huc, Patres sanctissimi, conveniatis. Hujus causa ego ad vestrae sanctitatis genua provolutus affirmo, quod non solum ipse Nestorius, verum etiam impietatis ipsius particeps Anastasius et Photius presbyteri eamdem etiam in aliis civitatibus fidem pessimam disseminari cupientes, Jacobo cuidam sui simili favorem praestiterunt et praestant, ad colloquii societatem eum adhibentes et mensae, quem etiam per litteras tamquam orthodoxum gloriosissimis Lydiae episcopis commendarunt; qui talia admittit quae sanctitatem vestram, si ea cognoverit, commovebunt justas in eum competentesque poenas haec ferre, nec non etiam in eos qui ei patrocinantur et favent. Nam cum Philadelphiam civitatem Lydiae adventasset, simpliciores quosdam clericos decepit; et illa fide spreta quam Patres Nicaeae ediderunt, fidei alterae immo vero perfidiae subscribere compulit: et hoc illi simplicitate sua 29 facere et subscribere hoc modo: Huic rectae fidei assentimur. Quae expositio haereticae blasphemiae plenissima integra est cum subscriptione eorum quibus subreptum est; et quaeso ut ea coram vestra sanctimonia recitentur, ut intelligatur quomodo illi rectam fidem vertere conati sunt: nec non etiam litteras supra dictorum (recitari postulo) per quas Jacobum quidem haereticum, qui talia ausus est, orthodoxum esse testantur, me vero tamquam haereticum communicatione et ministerio submoverunt pietatis dogmata retinentem, sicut in subditis apparebit. His etenim recitatis, sanctitas vestra comperiet qualia sint ea quae illi adversum rectam fidem scelera commiserunt, quae per vestram sanctitatem penitus destruet Deus.
 
 
-[0877C] {#pl.48.0877c}
+[877C] {#pl.48.877c}
 Charisii confessio.
 Credo in unum Deum Patrem omnipotentem, Creatorem omnium, visibilium et invisibilium factorem. Et in unum Dominum Jesum Christum Filium ejus unigenitum, Deum de Deo, lumen de lumine, Deum verum de Deo vero, 30 similis cum Patre substantiae: qui propter nos et nostram salutem descendit de coelis, incarnatus est, natus est ex sancta Virgine, homo factus est, crucifixus est pro nobis, mortuus est, resurrexit tertia die, ascendit in coelos, venturus judicare vivos et mortuos. Et in Spiritum veritatis paraclitum, 31 similis substantiae cum Patre et Filio. Et in sanctam Ecclesiam catholicam, et in resurrectionem mortuorum, 32 et in vitam aeternam. Ego Charisius obtuli libellum, sicut supra dictum est, et subscripsi manu mea.
 
 ### SYMBOLUM NESTORIANUM.
 
 
-[0877D] {#pl.48.0877d}
+[877D] {#pl.48.877d}
 SYMBOLUM 33 NESTORIANUM.
 Quisquis vel nunc primum instituitur ecclesiasticorum dogmatum scientia, vel ex quolibet haeretico errore in veritatem desiderat commigrare, eum discere convenit et confiteri quod: Credimus in unum Deum Patrem aeternum, qui neque postea coepit esse, sed antea et semper erat Deus, neque postea factus est Pater quod semper erat Deus et Pater. Credimus autem et in unum Filium Dei unigenitum ex substantia Patris, ut certe Filium, et ex substantia ejus cujus est et esse creditur Filius. Et in Spiritum sanctum, qui est ex Dei substantia: qui non est Filius, sed Deus per substantiam, utpote ejusdem substantiae cujus est Deus et Pater, ex quo est per substantiam. Nos enim, inquit, non spiritum mundi accepimus, sed spiritum qui est ex Deo (I Cor. II, 12) ; ab omni quidem creatura eum separans, Deo vero conjungens, ex quo est per substantiam praecipua quadam propriaque ratione praeter omnem aliam creaturam; quam non ex substantia sed ex causa operationis a Deo credimus factam. Et neque Filium putamus, neque per Filium 34 essentiam cepisse. Confitemur autem ipsum per se Patrem perfectum sua persona, et Filium simili modo, et item Spiritum sanctum, salva manente nobis ratione pietatis, ut Patrem et Filium et Spiritum sanctum non tres diversas substantias esse credamus, 35 sed unam eamdemque similitudinem Deitatis. Scire autem convenit etiam de dispensatione quam pro nostra salute in Domino Christo Dominus Deus implevit, quod Deus Verbum hominem perfectum assumpsit ex semine Abraham et ex David juxta praedicationem sanctarum Scripturarum, ejus naturae cujus et illi fuerant ex quorum semine erat, hominem natura perfectum, ex anima rationali et humana carne compositum; quem hominem nostrae naturae consimilem Spiritus sancti virtute in vulva Virginis fictum factum ex muliere, factum sub lege (Gal. IV, 4) , ut omnes redimat a legis servitute, consecutos adoptionem quae est olim repromissa, inaestimabiliter sibi conjunxit, et mortem quidem experiri more hominum fecit, suscitavit vero a mortuis, et evexit in coelos, et sedere fecit ad dexteram Dei. Unde cum sit supra omnem principatum et potestatem et dominationem, et supra omne nomen nominandum, non in hoc tantum saeculo, sed etiam in futuro (Ephes. I, 21) , ab omni creatura accepit venerationem ei tribuente. Et neque duos dicimus filios neque dominos, quorum unus Filius per substantiam Deus Verbum unigenitus Filius Patris, cui iste conjunctus, et habens filietatis participatum, etiam filii appellatione communicat, et Dominus per substantiam est Deus Verbum, cui iste conjunctus honori communicat. Et propterea neque duos dicimus filios neque duos dominos; quia cum sit manifestus is qui est per substantiam Dominus et Filius, inseparabilem habens cum eo conjunctionem; hic quoque qui pro nostra salute assumptus est, conrefertur, id est, συναναφέρεται, nuncupatione Filii et Domini, non quemadmodum unusquisque nostrum, qui per se ipsum filius est (unde et multi filii juxta beatum dicitur Paulum [Gal. III, 26] , sed solus is habens praecipuam conjunctionem ad Deum Verbum, filietatis dominationisque particeps, adimit quidem opinionem duorum filiorum et dominorum, praebet vero nobis conjunctionem ad Deum Verbum omnem habere de eo fidem et opinionem; pro quibus et venerationem, 36 utpote Dei relatio, ab omni accipit creatura.
 
 
-[0879A] {#pl.48.0879a}
+[879A] {#pl.48.879a}
 Unum igitur dicimus Filium et Dominum Jesum Christum, per quem omnia facta sunt; primitus quidem Deum Verbum intelligentes, qui est per substantiam Filius Dei et Dominus; deinde inducentes etiam assumptum filium de Nazareth, quem unxit Deus spiritu et virtute (Act. X, 38) , quasi conjunctione ad Deum Verbum filietatis dominationisque participem; qui etiam secundus Adam juxta beatum Paulum vocatur (I Cor. XV, 45) , quasi ejusdem quidem naturae qua Adam, demonstrans autem nobis statum futurum, et qui tantam ab illo habet differentiam, quanta esse debeat inter eum qui futuri status arcana bona subministravit, et inter illum qui praesentium malorum dedit initium. Simili modo etiam secundus homo vocatur (Ibid., 47) , quasi qui secundum statum nobis monstrarit, quoniam prioris status princeps fuit Adam, illius mortalis et passibilis et omnium dolorum plenissimi, in quo etiam similitudinem ipsius accepimus. Secundum vero monstravit nobis Dominus Jesus, qui de coelis in futurum apparens, omnes nos in communionem suam perducet: Primus enim homo, inquit, est ex terra terrenus, secundus homo de coelo coelestis (Ibid.) : id est, inde venturus ut nos omnes ad similitudinem sui perduceret. Unde infert: Qualis terrenus, tales etiam terreni; et qualis coelestis, tales etiam coelestes. Et sicut portavimus imaginem terreni, portemus et imaginem coelestis (Ibid., 48, 49) . In eo apparens et in eo omnibus conspicienda qui judicandi sunt, occulta et invisibilis faciet judicium divina natura. Tempora enim ignorantiae despiciens Deus, nunc annuntiat hominibus ut omnes poenitentiam agant, eo quod statuit diem in qua judicaturus est orbem in viro quem statuit, fidem praebens omnibus, suscitans eum a mortuis (Act. XVII, 30, 31) . Haec est ecclesiasticorum dogmatum assertio; et quisquis contra haec credat, anathema sit. Quisquis non accipit salutarem poenitentiam, anathema sit. Qui sanctum diem Paschae non facit juxta morem catholicae Ecclesiae, anathema sit.
 
 
-[0880A] {#pl.48.0880a}
+[880A] {#pl.48.880a}
 37 Budius Vinici Philadelpheus Tessarescaedecatites agnovi veram fidem orthodixiae, et rogavi sanctissimum episcopum Theophanium, et accessi ad sanctissimam et catholicam Ecclesiam, et anathematizo omnem haeresim, et maxime Tessarescaedecatitarum, in qua ante errabam, et assentio suprascriptae expositioni rectae fidei, anathematizans et eos qui non faciunt sanctum diem Paschae juxta morem catholicae et apostolicae Ecclesiae. Et juro per sanctam et homousion Trinitatem et per pietatem, et victoriam DD. NN. Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum. Et si quid ex his labefactavero, subjacebo legum severitati. Et recitatae mihi expositioni subscripsi per 38 Esycum Philadelphium curialem, propterea quod litteras nescirem.
 
 
-[0880B] {#pl.48.0880b}
+[880B] {#pl.48.880b}
 Esytius Cerdanepi Philadelpheus curialis Tessarescaedecatites agnovi veram fidem orthodoxiae, et rogans accessi ad sanctam catholicam Ecclesiam; et anathematizo omnem haeresim, et maxime Tessarescaedecatitarum, et assentio suprascriptae expositioni rectae fidei, anathematizans et eos qui non faciunt sanctum diem Paschae juxta sanctam et catholicam et apostolicam Ecclesiam. Et juro per sanctam et homousion Trinitatem, et pietatem et victoriam Christi amantium principum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum. Si quid autem ex his labefactavero, subjacebo legum severitati. Et subscripsi manu mea.
 
 
-[0880C] {#pl.48.0880c}
+[880C] {#pl.48.880c}
 Rufinus Philadelpheus Tessarescaedecatites agnovi veram fidem orthodoxiae, et rogans accessi ad sanctam et catholicam Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, et assentio cum omni familia suprascriptae expositioni rectae fidei, anathematizans eos qui non faciunt sanctum diem Paschae juxta sanctam et catholicam et apostolicam Ecclesiam. Et juro per sanctam et homousion Trinitatem, et per pietatem et victoriam Christi amantium principum Fl. Theodosii et Valentiniani perpetuorum Augustorum. Si quid autem labefactavero, subjacebo cum omni familia legum severitati. Et recitata mihi expositione explicita, 39 subscripsi meo arbitrio et voluntate.
 
 
-[0880D] {#pl.48.0880d}
+[880D] {#pl.48.880d}
 Eugenius 40 Disphiladelpheus Tessarescaedecatites agnovi cum omni familia veram fidem orthodoxiae, et rogavi sanctissimum episcopum Theophanium, et accessi ad sanctissimam et catholicam Ecclesiam; et anathematizo omnem haeresim, et maxime Tessarescaedecatitarum, et eos qui non faciunt sanctum diem Paschae juxta sanctam et catholicam et apostolicam Ecclesiam. Et assentio cum omni familia suprascriptae expositioni rectae fidei. Et juro per sanctam et homousion Trinitatem, et pietatem et victoriam Christi amantium principum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum. Si quid autem ex his labefactavero, subjacebo cum omni familia legum severitati. Recitata mihi et placita expositione, subscripsi manu mea.
 
 
-[0881A] {#pl.48.0881a}
+[881A] {#pl.48.881a}
 Faustinus laicus Disphiladelpheus Tessarescaedecatita agnovi veram fidem orthodoxiae, et rogavi sanctissimum episcopum Theophanium, et accessi ad sanctissimam et catholicam Ecclesiam; et anathematizo omnem haeresim, et maxime Tessarescaedecatitarum, in qua ante errabam. Et assentio suprascriptae expositioni rectae fidei, anathematizans etiam eos qui non faciunt sanctum diem Paschae juxta morem sanctae catholicae Ecclesiae. Et juro per sanctam homousion Trinitatem, et per pietatem et victoriam principum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum. Si quid autem ex his labefactavero, subjacebo legum severitati. Et recitata mihi expositione, accessi cum omni familia, et subscripsi manu mea.
 
 
-[0881B] {#pl.48.0881b}
+[881B] {#pl.48.881b}
 Damalius et Alexander per manum 41 Euprepii filii Theodori reverentissimi diaconi agnovimus orthodoxiam, et rogavimus sanctissimum episcopum Theophanium, et accessimus ad catholicam Ecclesiam, anathematizantes omnem haeresim, et maxime Tessarescaedecatitarum, in qua ante errabamus, et eos qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et recitata nobis expositione, juravimus per venerabile jusjurandum sanctissimae Trinitatis, et per victoriam et salutem dominorum nostrorum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum nihil ex suprascriptis labefactaturos. Et credentes cum familiis nostris subscripsimus.
 
 
-[0881C] {#pl.48.0881c}
+[881C] {#pl.48.881c}
 Fl. Nymphidianus Disphiladelpheus scholasticus omnibus dogmatibus et moribus Tessarescaedecatitarum, qui non admittunt dogmata orthodoxorum, renuntio, et profiteor communicare fidei orthodoxorum in omnibus et eam admittere.
 
 
-[0881D] {#pl.48.0881d}
+[881D] {#pl.48.881d}
 Polychronius Tatiani et Philadelpheus per manum Fl. Esyci 42 Cerdaliheli Philadelphei curialis, propterea quod tarde scriberem, agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi ad catholicam Ecclesiam, anathematizans omnem haeresim et maxime Tessarescaedecatitarum, in qua ante errabam, et eos qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et recitata mihi expositione, juravi per venerabile jusjurandum sanctissimae Trinitatis, et per victoriam et salutem dominorum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum, nihil me ex suprascriptis labefactaturum. Et credo cum omni familia, et placent mihi omnia suprascripta. Polychronius mutuatus sum manum (Esycii).
 
 
-[0882A] {#pl.48.0882a}
+[882A] {#pl.48.882a}
 Eustathius Marcelli 43 Philadelpheus aurifex Tessarescaedecatitarum, agnovi orthodoxiam; et rogans sanctissimum Theophanium episcopum, accessi meo arbitrio et voluntate ad sanctissimam Dei et catholicam et orthodoxorum Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, et eos qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et juravi per sanctam Trinitatem, et per pietatem Christi amantium principum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum, si quid ex suprascriptis labefactavero, subjacere me legum severitati. Et subscripsi manu mea.
 
 
-[0882B] {#pl.48.0882b}
+[882B] {#pl.48.882b}
 44 Eutytius Disphiladelpheus agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi meo arbitrio et voluntate ad sanctissimam Dei et catholicam et orthodoxam Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, et eos qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et juravi per sanctam Trinitatem, et per pietatem Christi amantium principum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum, si quid ex his suprascriptis labefactavero, subjacere me legum severitati. Et subscripsi manu mea.
 
 
-[0882C] {#pl.48.0882c}
+[882C] {#pl.48.882c}
 Stratonicus Emonii Philadelpheus Tessarescaedecatites agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi ad sanctam Dei catholicam et apostolicam Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, et eos qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et juravi per sanctam Trinitatem, et per pietatem Christi amantium principum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum, si quid de suprascriptis labefactavero, subjacere me legum severitati. Et subscripsi per nepotem meum Alexandrum, propterea quod litteras nescirem.
 
 
-[0882D] {#pl.48.0882d}
+[882D] {#pl.48.882d}
 Theodoretus et Alexander et 45 Philadelpheus subscripsimus per unum ex nobis Alexandrum, et agnovimus orthodoxiam; et rogantes sanctissimum episcopum Theophanium, accessimus ad sanctam Dei catholicam et apostolicam orthodoxam Ecclesiam. Et anathematizamus omnem haeresim, et maxime eorum qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et juravimus per sanctam Trinitatem, et per pietatem et victoriam dominorum nostrorum Fl. Theodosii et Fl. Valentiniani perpetuorum augustorum, si quid de suprascriptis labefactaverimus, subjacere nos legum severitati. Et recitata nobis hac expositione, subscripsimus.
 
 
-[0883A] {#pl.48.0883a}
+[883A] {#pl.48.883a}
 Marinus Evethi per manum 46 Neorii lectoris orthodoxorum agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi ad sanctam Dei catholicam et apostolicam Ecclesiam. Et anathematizo omnem haeresim, et eos qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et juravi per sanctam Trinitatem, et per pietatem et victoriam dominorum nostrorum Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum, et juravi per venerabile jusjurandum si quid de suprascriptis labefactavero, subjacere me legum severitati. Et subscripsi.
 
 
-[0883B] {#pl.48.0883b}
+[883B] {#pl.48.883b}
 Padicius Philadelpheus subscripsi manu mea, et agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi ad sanctam Dei catholicam et apostolicam orthodoxorum Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, et eos qui non faciunt sanctum diem Paschae juxta morem orthodoxorum. Et juravi per venerabile jusjurandum, si quid de suprascriptis labefactavero, subjacere me legum severitati. Et recitata mihi expositione, subscripsi manu mea.
 
 
-[0883C] {#pl.48.0883c}
+[883C] {#pl.48.883c}
 Cyriacus Philadepheus, unus de haeresi Novatianorum, agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi ad sanctam Dei catholicam et apostolicam Ecclesiam, anathematizans omnem haeresim, et maxime 47 Catharon. Et juravi per venerabile jusjurandum, si quid de suprascriptis labefactavero, subjacere me legum severitati. Et recitata mihi expositione, subscripsi per Eusebium 48 Galliopistri.
 Eusenius Philadelpheus, nauta, agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi ad sanctam Dei catholicam orthodoxorum Ecclesiam, anathematizans omnem haeresim. Et juravi per venerabile jusjurandum nihil me de suprascriptis labefactare. Et subscripsi manu mea.
 
 
-[0883D] {#pl.48.0883d}
+[883D] {#pl.48.883d}
 Diomedes habitans in vico Caccaba agnovi orthodoxiam; et rogans sanctissimum episcopum Theophanium, accessi voluntate mea ad sanctam Dei catholicam et apostolicam Ecclesiam orthodoxorum, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, in qua antea errabam. Et juro per sanctam et homousion Trinitatem, et per victoriam et per pietatem dominorum 49 perseveraturum me in suprascriptis et nihil labefactaturum et in omnibus servaturum orthodoxorum fidem. Et si fuero deprehensus labefactans aliquid de placitis, subjacebo legum severitati. Et audita expositione, subscripsi manu mea.
 
 
-[0884A] {#pl.48.0884a}
+[884A] {#pl.48.884a}
 Julianus Disphiladelpheus agnovi orthodoxiam, et accessi ad sanctam Dei catholicam et apostolicam Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum. Et juravi venerabile jusjurandum, si quid de suprascriptis labefactavero, subjacere me legum severitati. Et 50 aegrotans subscripsi per Martyrium lectorem.
 
 
-[0884B] {#pl.48.0884b}
+[884B] {#pl.48.884b}
 51 Eutychius de vico Aulacis, primus Tessarescaedecatitarum haereseos, agnovi veram fidem orthodoxiae; et rogans sanctissimum episcopum Theophanium et reverentissimum 52 episcopum Jacobum et reverentissimum presbyterum et dispensatorem Charisium, accessi ad sanctam catholicam et apostolicam Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, in qua ante errabam; et assentio suprascriptae expositioni rectae fidei, anathematizans eos qui non faciunt sanctum diem Paschae juxta morem catholicae et apostolicae sanctae Ecclesiae. Et juravi per sanctam et homousion Trinitatem, et per pietatem et victoriam dominorum Flavii Theodosii et Flavii Valentiniani perpetuorum Augustorum: si quid vero de suprascriptis labefactavero, subjacebo legum severitati. Et subscripsi manu mea.
 
 
-[0884C] {#pl.48.0884c}
+[884C] {#pl.48.884c}
 Patricius presbyter de vico Parazioxili per manum Maximi compresbyteri, eo quod litteras nescirem, agnovi veram fidem orthodoxiae; et rogavi religiosissimum episcopum Theophanium et reverentissimum presbyterum Charisium, et rogavi quam maturius communicare sanctae Dei catholicae et apostolicae Ecclesiae orthodoxorum; et anathematizo omnem haeresim, et maxime Tessarescaedecatitarum, eos qui non faciunt sanctum diem Paschae juxta morem Ecclesiae. Et juravi per sanctam et vivificam Trinitatem, et per peitatem et victoriam DD. NN. Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum, si quid de his labefactavero, subjacere me legum severitati.
 
 
-[0885A] {#pl.48.0885a}
+[885A] {#pl.48.885a}
 Zenon 53 de territorio Sagari poeta Tessarescaedecatitarum haereseos, agnovi veram fidem orthodoxiae; et rogans sanctissimum episcopum Theophanium et reverentissimum chorepiscopum Jacobum et reverentissimum presbyterum et dispensatorem Charisium, accessi ad sanctissimam et catholicam Ecclesiam, anathematizans omnem haeresim, et maxime Tessarescaedecatitarum, in qua ante errabam. Et assentio 54 superscriptae expositioni orthodoxorum, anathematizans eos qui non faciunt sanctum diem Paschae juxta morem catholicae Ecclesiae. Et juro per sanctam et homousion Trinitatem, et victoriam DD. NN. Fl. Theodosii et Fl. Valentiniani perpetuorum augustorum. Si quid autem de suprascriptis labefactavero, subjacebo legum severitati. Hanc manum ei commodavi Flavius Palladius, quod praesens litteras nesciret.
 
 
-[0885B] {#pl.48.0885b}
+[885B] {#pl.48.885b}
 His igitur recitatis, decrevit sancta synodus aliam fidem nulli licere proferre vel conscribere vel componere, praeter illam quae constituta est a sanctis Patribus qui Nicaea in sancto Spiritu convenerunt: illos vero qui audeant fidem alienam vel componere vel proferre volentibus convertere ad agnitionem veritatis ex paganismo, sive ex Judaismo, sive ex aliqualibet haeresi, eos, sive episcopi sint aut clerici, alienos esse episcopos episcopatu, clericos clericatu; si vero laici sint, anathema esse. Simili modo si qui deprehensi forent, sive episcopi, sive clerici, vel laici, vel credentes vel docentes ea quae scripta sunt in expositione quae a Charisio presbytero prolata est de incarnatione unigeniti Filii Dei, aut certe scelerata et perversa Nestorii dogmata, quae etiam infra scripta sunt, eos subjacere sententiae sanctae et mundanae synodi; ut sit perspicuum episcopum quidem alienum futurum episcopatu et fore depositum; clericum vero simili modo a clericatu summovendum; si vero laicus sit, et eum fore anathema, sicut supra dictum est.
 
 ### EXCERPTA.
 
 
-[0886A] {#pl.48.0886a}
+[886A] {#pl.48.886a}
 EXCERPTA.
 55 Ex libro ipsius Nestorii, ex quaternione XVI, de dogmate.
 Quoties igitur sancta Scriptura dictura est vel generationem Christi ex beata Virgine vel mortem, nusquam Deum dicit, sed aut Christum aut Jesum aut Dominum; quoniam haec tria naturas indicant duas, modo hanc, modo illam, modo utramque. Est autem tale quod dico. Quoties nobis generationem ex Virgine Scriptura commemorat, quid dicit? Misit Deus Filium suum (Gal. IV, 4) . Non dicit: Misit Deus Verbum. Sed utitur eo nomine quod naturas indicat duas. Quia enim Filius homo est et Deus, dicit, Misit Deus Filium suum factum ex muliere; ut si audieris factum ex muliere, pudeat etiam nomen positum quod naturas indicat duas, ut generatione quidem ex beata Virgine Filium voces. Filium enim peperit Dei VirgoΧριστοτόκος. Quoniam vero Filius Dei duplex est in naturis, 56 non peperit quidem Filium Dei, sed peperit hominem qui est filius propter conjunctum Filium.
 
 
-[0886B] {#pl.48.0886b}
+[886B] {#pl.48.886b}
 Ejusdem ex quaternione XXI.
 Vide quid accidat, haeretice. Non invideo nomen Virgini Χριστοτόκω. Fateor enim reverendam esse eam quae 57 conceperit Deum, per quam transierit Dominus omnium, per quam justitiae sol illuxerit; sed porro 58 suspicor plausum. Quomodo hoc quod dixi transierit? Non dixi transierit pro eo quod est natus. Neque enim tam cito meorum egomet obliviscor. Transisse Deum per Virginem Χριστοτόκον a Scriptura perdoctus sum; 59 natum, non edoctus sum.
 
 
-[0887A] {#pl.48.0887a}
+[887A] {#pl.48.887a}
 Item post alia. Nusquam divina Scriptura Deum ex Virgine Χριστοτόκω asserit natum, sed Jesum Christum, Filium, Dominum. Haec omnes confiteamur. Quae enim docuit divina Scriptura qui non statim accipit, miser est: Surge, et accipe puerum et matrem ejus (Matth. II, 13) . Haec angelorum vox est, immo tua. Fortasse generationem ipsius 60 noverat archangelus: Surge et accipe puerum et matrem ejus. Non dixit: Surge, et accipe Deum et matrem ejus.
 Ejusdem ex quaternione XIX.
 Quid igitur dicebamus? Ne timeas accipere Mariam conjugem tuam; quod enim in ea natum est (sive natum sive factum dixerimus, sensui nihil nocet), quod enim in ea natum est, ex Spiritu sancto est (Matth. I, 20) . Si dixerimus quod Deus Verbum natum est in carne. Est enim aliud simul esse cum nascente, aliud nasci. Quod enim in ea natum est, ex Spiritu sancto est; hoc est, Spiritus sanctus creavit id quod est in ea. Viderunt igitur Patres, utpote scientes sanctarum Scripturarum, quod si eum qui incarnatus est natum dixerimus, invenietur Deus Verbum creatura Spiritus sancti, aut duos patres habens. Si vero factum dixerimus, invenietur Deus Verbum 61 creatura Spiritus sancti. Fugientes igitur generationis dictionem, dixerunt ita: Qui descendit propter nostram salutem et incarnatus est. Quid est incarnatus? non conversus a Deitate in carnem. Quod dixerunt incarnatus ex Spiritu sancto, secuti sunt evangelistam. Nam cum evangelista venisset in ἐνανθρώπησιν, fugit generationem de Verbo dicere, et dixit incarnationem. Audi ubi: Et Verbum caro factum est (Joan. I, 14) . Non dixit Verbum per carnem factum. Ubi enim aut apostoli aut evangelistae Filii faciunt mentionem, non dicunt natum ex muliere. Adverte quaeso ubi dicunt nomen Filii; et quod natum est ex muliere, dicunt natum; ubi vero Verbi faciunt mentionem, nemo audet dicere generationem per humanitatem. 62 Audi beatum Joannem evangelistam cum venisset ad Verbum et ἐνανθρώπησιν ejus; audi quid dicat: Verbum caro factum est, hoc est, assumpsit carnem; et habitavit in nobis, hoc est, nostram induit naturam; et habitavit in nobis, et vidimus gloriam ipsius Filii. Non dixit: Vidimus generationem Verbi.
 
 
-[0888A] {#pl.48.0888a}
+[888A] {#pl.48.888a}
 Ex quaternione XV.
 Ita etiam Christum secundum carnem propter conjunctionem quam habet cum Deo Verbo, Deum nominamus, scientes esse hominem qui apparet. 63 Audi utraque Paulum praedicantem: Ex Judaeis, inquit, Christum secundum carnem, qui est supra omnes Deus (Rom. IX, 5) . Prius hominem confitetur, deinde conjunctione ad Deum dicit Deum eum qui apparet, ne quis Christianitatem hominis putet esse cultricem.
 Ejusdem ex quaternione XXVII.
 Sed quemadmodum dicebamus Deum omnium opificem et Deum Mosen: Deum enim, inquit, posui te Pharao (Exod. VII, 1) ; et filium Dei, Filius enim, inquit, primogenitus mihi Israel; et quemadmodum dicimus christum Saul: Non enim, inquit, imponam manum meam super ipsum, quod 64 christus Dominus est (I Reg. XXIV, 7) ; similiter et Cyrum: Haec dicit, inquit, Dominus christo meo Cyro (Isa. XLV, 1) ; et Babylonium sanctum: Ego enim, inquit, praecipio ipsis sanctificatis, et ego duco ipsos (Isa. XIII, 3) ; ita dicimus et Dominum Christum et Deum et Filium et sanctum; sed communio quidem 65 omnium similis est, dignitas vero non eadem.
 
 
-[0888B] {#pl.48.0888b}
+[888B] {#pl.48.888b}
 Ejusdem ex quaternione XV.
 Hoc autem sentite in vobis quod et in Christo Jesu, qui cum in forma Dei esset, se exinanivit formam servi accipiens (Philipp. II, 5-7) . Non dicit: Hoc sentite in vobis quod et in Deo Verbo, quod cum in forma Dei esset, formam servi accepit. Sed cum dicat Christum quasi duarum naturarum appellationem, sine periculo eum et formam servi quam accepit et Deum nominavit, cum ea sine peccato dicatur de naturarum duplici et separabili ratione.
 
 
-[0888C] {#pl.48.0888c}
+[888C] {#pl.48.888c}
 Ejusdem ex quaternione XVI.
 Ut in nomine, inquit, Jesu omne genu flectatur coelestium et terrenorum et infernorum, et omnis lingua confiteatur quia Dominus Jesus Christus in gloria est Dei Patris (Ibid., 10, 11) . Propter illum qui portavit, eum qui portatus est colo; propter invisibilem veneror eum qui apparet: numquam ab eo qui apparet Deus separatur. Ideo nec ego honorem separo. Separo naturas, sed unam facio venerationem.
 
 
-[0889A] {#pl.48.0889a}
+[889A] {#pl.48.889a}
 Ejusdem ex quaternione XVII, de dogmate.
 Erat quidem Deus Verbum et ante incarnationem Filius et Deus cum Patre. Sumpsit vero novissimis temporibus servi formam. Sed cum sit et antea Filius, et ita vocetur post assumptionem, non potest vocari divisus Filius, ne duos filios constituamus. Sed quia illi conjunctus est qui erat a principio Filius, 66 quique ipsi conjunctus est, non potest secundum dignitatem filietatis, aio, non secundum naturas. Propterea Deus Verbum nominatur Christus, quia habet conjunctionem cum Christo perpetuam.
 Ejusdem ex quaternione XV.
 67 Inconfusam igitur servemus naturarum conjunctionem, confiteamur 68 in homine Deum, colamus quadam divina conjunctione cum Deo omnipotenti coadorandum hominem.
 
 
-[0889B] {#pl.48.0889b}
+[889B] {#pl.48.889b}
 Ejusdem ex quaternione VI.
 Considerate et quid his continuo inferatur: Ut misericors, inquit, fieret et fidelis pontifex ad Deum, qui in eo quod passus est ipse tentatus, potens est illi qui tentatur auxiliari (Heb. II, 17, 18) . Ergo qui passus est, pontifex misericors. Passibile autem templum, non vivificus templi ejus quod passum est Deus
 Ejusdem ex quaternione XVII.
 Ut sciatis, inquit, quanta erat conjunctio Divinitatis, cum etiam in infante caro Dominica cerneretur. Erat enim idem infans et infantis Dominus. Laudastis vocem; sed nolite eam parum curiose laudare. Dixi enim quod idem erat infans et habitator infantis.
 
 
-[0889C] {#pl.48.0889c}
+[889C] {#pl.48.889c}
 Ejusdem ex quaternione I
 Communes enim sunt Trinitatis operationes et tantum substantiis dividendae. Unigeniti vero praeclara gloria aliquando Patri assignatur: Est enim, inquit, Pater meus qui clarificat me (Joan. VIII, 34) ; aliquando Spiritui, Spiritus enim, inquit, veritatis clarificabit me (Joan. XVI, 14) , aliquando Christi potestati.
 Ejusdem ex quaternione XVI.
 Hic est qui dicit: Deus, Deus meus, ut quid me dereliquisti (Matth. XXVII, 46) ? Hic est qui tridui gustavit mortem. Adoro vero eum cum Deitate, quasi divinae auctoritatis cooperatorem.
 
 
-[0890A] {#pl.48.0890a}
+[890A] {#pl.48.890a}
 Et post alia. Propter illum qui portavit, eum qui portatus est colo, et propter occultum veneror apparentem. Numquam ab eo qui apparet Deus separatur. Ideo nec ego ab eo honorem separo. Separo naturas, sed unam facio venerationem. Non est Deus ipse per se, qui est fictus ex Spiritu; non Deus ipse per se, qui est sepultus in monumento. Nam si ita esset, essemus certe hominum mortuorumque cultores. Sed quia in assumpto Deus est, ex eo qui assumpsit is qui assumptus est, quasi assumenti conjunctus, nuncupatur Deus.
 Ejusdem ex quaternione tertio in haereticis, cum ae Spiritu diceret.
 Quomodo enim sit servus, inquit, qui cum Filio operatur et Patre? Et si quis requirat opera Spiritus, inveniet ea non distantia operibus Patris et Filii, non quia una Deitas dividatur, sed quia divina Scriptura ea quae sunt unius virtutis 69 singulis substantiis dispertiat, ut Trinitatis similitudo ex temporibus operum coeperit. Deus Verbum factum est caro et habitavit in nobis (Joan. I, 14) . Considere sibi fecit assumptum hominem Pater (Ephes. II, 6) . Dixit enim Dominus Domino meo, sede ad dexteram meam (Ps. CIX, 1) . Ejus qui assumptus est gloriam clarificavit Spiritus: Quando enim venerit Spiritus veritatis, ipse me clarificabit (Joan. XVI, 14) .
 
 
-[0890B] {#pl.48.0890b}
+[890B] {#pl.48.890b}
 Ejusdem ex quaternione VI.
 Cum de Christo diceret quod missus esset denuntiare captivis remissionem (Luc. IV, 18) , quasi Apostolus addidit hoc etiam et dixit: Hic qui fidelis factus est pontifex (Hebr. II, 17) . Factus est enim hic, non perpetuo antea fuerat. Hic qui paulatim in pontificis profecit, haeretice, dignitatem. Audi vocem tibi hoc evidentius declamantem: Qui in diebus, inquit, carnis suae preces supplicationesque ad eum qui posset illum salvum a morte facere, cum clamore valido et lacrymis offerens; et exauditus pro sua reverentia, quidem cum esset Filius, didicit ex illis quae passus est obedientiam; et consummatus, factus est omnibus obtemperantibus sibi causa salutis aeternae (Hebr. V, 7-9) . Consummatur autem id quod paulatim proficit, haeretice. 70 De quo etiam et Joannes in Evangeliis clamat: Jesus proficiebat aetate et sapientia et gratia (Luc. II, 52) . Quibus congrue etiam Paulus dicens: Consummatus, inquit, factus est obtemperantibus sibi causa salutis aeternae, appellatus a Deo pontifex secundum ordinem Melchisedech (Hebr. V, 9, 10) .
 
 
-[0891A] {#pl.48.0891a}
+[891A] {#pl.48.891a}
 Et post alia. Pontifex, inquit, vocatur. Cur igitur diversa sentis Paulo? Cur impassibilem Deum Verbum corpore terreno commiscens, passibilem pontificem facis?
 Ejusdem ex quaternione VII.
 Unde, fratres, sanctae vocationis coelestis participes, considerate apostolum et pontificem confessionis nostrae Jesum fidelem ei qui fecit ipsum (Hebr. III, 1, 2) .
 Et post alia. Cum sit igitur nobis hic solus pontifex, condolens sive cognatus et firmus, de ejus fide nusquam depellamini. Ipse enim nobis ex promissa benedictione ex semine Abrahae missus est, utpote pro se et suo genere corporis sacrificium offerens. Notandum quod confiteatur omnem pontificem sacrificio indigere; et cum excipiat Christum quasi non indigentem, in his, inquit, eum pro se offerre 71 et gerere sacrificium.
 
 
-[0891B] {#pl.48.0891b}
+[891B] {#pl.48.891b}
 Ejusdem ex quaternione IV.
 Audite igitur et dicta diligenter inspicite: Qui manducat, inquit, carnem meam (Joan. VI, 56) . Memento quod de carne dicamus, et quod non a me carnis nomen fingitur, ne videar illis falsus interpres. Qui manducat, inquit, carnem meam et bibit sanguinem meum. Numquid dixit: Qui manducat Deitatem meam, et qui bibit Deitatem meam? Qui manducat carnem meam, et qui bibit sanguinem meum, in me manet, et ego in ipso.
 
 
-[0891C] {#pl.48.0891c}
+[891C] {#pl.48.891c}
 Et post alia. Sed ad 72 προκείμενον veniamus. Qui manducat carnem meam, et bibit sanguinem meum, in me manet, et ego in ipso. Mementote quod de carne dicamus: Sicut misit me vivus Pater (Ibid., 58) , me qui appareo. Sed fortasse ego non recte interpretor. Videamus ex his quae sequuntur. Sicut misit me vivus Pater. Ille dicit de Deitate, ego de humanitate. Videamus qui sit pravus interpres. Sicut misit me vivus Pater. 73 Haereticus dicit quod Deitatem hic misit me Deum Verbum. Sicut misit me vivus Pater, juxta illos, et ego vivo Deus Verbum propter Patrem. Quid postea? Qui manducat me, et ille vivet. Quid manducamus? Deitatem, an carnem?
 Ejusdem ex quaternione XVI.
 
 
-[0892A] {#pl.48.0892a}
+[892A] {#pl.48.892a}
 Et tamen, inquit, si totum novum scrutatus fueris Testamentum, nusquam in eo invenias mortem Deo assignatam, sed aut Christo, aut Filio, aut Domino. Nam Christus et Filius et Dominus, cum de Unigenito a sancta Scriptura dicitur, naturas duas ostendit; et aliquando significat Deitatem, aliquando humanitatem, aliquando utrumque. Ut cum Paulus scribens praedicat: Cum inimici essemus, reconciliati sumus Deo per mortem Filii ejus (Rom. V, 10) , humanitatem significat Filii. Porro cum idem dicat ad Hebraeos: Deus locutus est nobis in Filio, per quem et saecula fecit (Hebr. I, 2) , Deitatem Filii significat. Neque enim caro fecit saecula, quae post multa saecula facta est.
 Et post alia. Non Deitas fratrem habuit Jacobum; nec Dei Verbi denuntiamus mortem, Dominicum sanguinem et corpus manducantes
 
 
-[0892B] {#pl.48.0892b}
+[892B] {#pl.48.892b}
 Ejusdem ex quaternione XXIII.
 Video, inquit, populum nostrum habere ingentem reverentiam et ardentissimam pietatem, sed in dogmate 74 θεογνωσίας ignorantia labi. Id autem non esse crimen populi, sed, ut honeste dicamus, non habuisse retro doctores tempus accurate vobis dogmata demonstrandi.
 
@@ -410,13 +409,13 @@ Video, inquit, populum nostrum habere ingentem reverentiam et ardentissimam piet
 ### Ex epistola ad Acacium Melitenensem.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 Ex hac actione synodi Ephesinae in qua Nestorius damnatus est, nihil protulit Garnerius nisi fragmenta librorum haeresiarchae quae a Patribus in ipsius accusationem allata sunt. Cum vero in utroque exemplari, ut Baluzio notatum est, tota actio inter Marii Mercatoris lucubrationes exscripta sit, illam hic loci ad integrum restitui curavimus, lectorem, ut decet, monituri ubi fragmenta a Garnerio excerpta occurrerint. [EDIT.] Id est universali, ex universo mundo congregata, uti dictum est in nova collectione Conciliorum pag. 614. [BALUZ.] Praeter codices Vaticanum et Bellovacensem, quibus usi sumus in emendandis Marii Mercatoris operibus, aliud horum testimoniorum exemplar vetus resperi in codici 1868 bibliothecae Colbertinae. [BALUZ.] Colbert., Arium. [BALUZ.] Forte, Theotocu. [GALLAND.] Colbert., in semetipsum. [BALUZ.] Idem codex, fieremur. [BALUZ.] Secuti hic sumus auctoritatem libri Bellovacensis. Vaticanus habet, sed nostram generationem. Colbertinus, sed juxta nostram generationem. [BALUZ.] Ita codices Vat. et Colb.; Bellovac. habet praeterita. [BALUZ.] Colbert, non alium. Sed haec lectio bona non est.[BALUZ.] Servavit Mercator vocem Graecam. Δοκησις opinionem significat. Male in codice Colbertino diocesim. [BALUZ.] Istud excerptum ex epistola ad Prosdocium pro authentico Julii scripto habuere veteres, quos inter noster Marius Mercator. Sed Leontius, lib. de Sectis, act. 8, ex plurium exemplarium fide asserere non dubitavit, non Julii, sed Timothei qui Apollinarium magistrum habuit, esse epistolam illam ex qua idem excerptum desumptum fuit. Qua de re plura eruditissimus Constantius in appendice ad Epistolas Romanorum pontificum pag. 71, ubi et integram epistolam Julio perperam ascriptam, ex antiquo exemplari Anglicano erutam G. L. recitat, et hoc ipsum excerptum eidem epistolae ex triplici versione subjicit. Caeterum idem fragmentum Julio falso tributum repetit Mercator infra, pag. 239. [GALLAND.] Colbert., et unus homo naturalis assumptus a Deo. Bal., Aliter vero. [GALLAND.] Leg. Maximum; sic enim in fragmenti hujus inscriptione legitur inter Acta concilii Ephesini, act. 1, pag. 1055, tom. III Conc. edit. Ven. Labb. Exstat etiam apud Cyrillum, Apolog. adversus Orientales, ad anathem. 4, l. c., pag. 1379, sive inter Opp. ejusdem S. Patris tom. VI, pag. 174, sed absque episcopi nomine cui ea epistola inscribebatur. Observat autem laudatus Coustantius in Epist. Roman. pontif., pag. 294, non defuisse qui sancto Felici papae et martyri hujusmodi fragmentum adjudicarunt. Quin et v. c. Lequienius in dissert. 2 Damasc., num. 7 nihil jam superesse censet, cur idem fragmentum sancto huic pontifici non tantum abrogare, sed et haereticis ascribere non dubitemus. Quam quidem sententiam excutit refellitque vir doctus, ac demum concludit: « Istud certe fragmentum cum Cyrillus et Ephesina synodus sanctissimo papa et martyre Felice non indignum judicarint, atque ut ejusdem deinde Marius Mercator, Vincentius Lirinensis, Hypatius Ephesiorum episcopus aliique catholici admiserint, quam diu aliud non constabit, religioni nobis est hinc illud submovere. » [GALLAND.] Translative istud dictum est pro concubitu. Sic enim Salomon Sap. VII ait se coagulatum esse in sanguine ex semine hominis et delectamento somni conveniente. [BALUZ.] Ita vetera exemplaria Vaticanum et Colbertinum, nisi quod quoque legunt pro quodque. Bellovacense habet, Dei quoque Filius, etc. Quae lectio bona non est.[BALUZ.] Colbert., in ejus. [BALUZ.] Id est Dei interfectores, ut explicat vetus interpres concilii Ephesini. [BALUZ.] Ita codex Bellovacensis. Vaticanus habet ΠΑΡΕ ΓΡΑΠΡΟ. Vetus versio concilii Ephesini, parengraphtos, id est inscriptos. Textus Graecus, παρενράπτας: quod Peltanus vertit ascriptitios; vetus interpres synodi Chalcedonensis, fictos. [BALUZ.] Infra, altitudo. [EDD.] Legendum videtur pensat, et. [BALUZ.] Sic emendavimus pravam editionis Baluzianae lectionem, exinanibile. Vel si mavis, legas, per me licet, non exinanibile. Alterutrum certe scripserit Mercator. Priorem tamen vocem crediderim ab interprete redditam, quemadmodum mox vertit incarnabilis. Hujus fragmenti Graeca exstant inter Acta concilii Ephesini, act. 1, pag. 1062, tom. cit., et apud Cyrillum in Apolog. adversus Orientales, ad anathem. 4, ibid., pag. 1378. Utrobique vero legimus, ἀκένωτος, ἄσαρκος. His autem scripte jam traditis, animadverti reddidisse Mercatorem inexinanibile, infra, pag. 239, ubi rursus fragmentum istud recitatur. [GALLAND.] Interpres, l. c., subdit, descendit, quae vox deest in Graecis, a Mercatore propterea omissa. Sic enim ibi: διὰ τοῦτο γὰρ ἐπὶ γῆς ὁ ἐπουράνιος, ἵνα κ. τ. λ..[GALLAND.] Leg. si quidem. Graece namque, l. c. pag. 1062:Ε ἴ τινα διακρίνει , ubi vetus interpres, si quem secernit a nobis. Mox rescripsimus communio pro mendoso communia, Baluz. Graece, καὶ παθῶν κοινωνία καὶ σταυρός. Vet. interp., et passionum communicatio et crux. [GALLAND.]
 
 
-[0875D] {#pl.48.0875d}
+[875D] {#pl.48.875d}
 Hujusmodi titulum addidit Baluzius, ut ipse in notis profitetur; nullum enim in antiquis Mercatoris exemplaribus invenit. Verum in Actis concilii Ephesini, act. 6, pag. 1202, tom. cit., ubi haec et sequentia leguntur, ista fertur inscriptio: Incipiunt acta pertinentia ad Charisii relationem, quando is accessit ad sanctam synodum adversus Quartodecimanos.
 
 
-[0876D] {#pl.48.0876d}
+[876D] {#pl.48.876d}
 Petrus presbyter Alexandriae, et notariorum primicerius dixit: Sancta, etc. [GALLAND.] Locus hiatu laborat. Testatur Baluzius infra in notis, praeseferre mss. codices jus, mendose dubio procul. Sed proclivius erat rescribere jussu quam juxta, vel saltem addere decretum. Graece legiturκατά θέσπισμα . [GALLAND.] Excidit fortasse librario nomen Amphilochii, quod legitur tom. cit. pag. 1063, ubi fragmentum hujusmodi occurrit. [GALLAND.] Sic in mss. Justelli, id est, oecumenicae ut habent Graeca, συνόδω οἰκουμενικῆ. [GALLAND.] Legendum videtur, fecere et subscripsere. Graece,καὶ δὴ τοῦτο πεποιήκασιν, ὡς ἁπλούστεροι καθυπογράψαντες . Vet. interpres: Et quidem hoc illi, ut simpliciores fecerunt, subscribentes in hunc modum. [GALLAND.] Legerit Mercator in suo exemplari ὁμοιούσιον. Sed in Actis concilii Ephesini, tom. cit., pag. 1205, recte legitur ὁμοούσιον Πατρί, consubstantialem Patri. [GALLAND.] Et hic in iisdem Actis legitur, ὁμοούσιον Πατρὶ καί Υἰῶ, Patri et Filio consubstantialem. [GALLAND.] Ita codex Vaticanus. Bellovac., et vitam. Vide antiquam versionem concilii Ephesini, pag. 531. [BALUZ.] A Theodoro Mopsuesteno compositum, ut legitur supra 41 et in collectione 4 et 5 concilii quinti. Vide Facundum lib. III cap. 2 et 5. [BALUZ.] Graece, l. c., pag. 1208, legimus, τήν ὕπαρξιν, subsistentiam, ex vet. interprete. [GALLAND.] Graece sunt: Ἀλλὰ μίαν τῆ ταυτότητι τῆς θεότητος γνωριζομένην. Vet. interp., Sed unam idemtitate Deitatis agnoscendam. [GALLAND] Locus integer Graece ita effertur: Ὑπὲρ ὧν δὴ καὶ τὴν προσκύνησιν, καὶ [forte, κατὰ] ἀναφορἀν θεοῦ, παρὰ πάσης δέχεται τῆς κτίσεως. Vet. interp.: Quare etiam adorationem, ob eam quae in Deum refertur habitudinem, ab universa creatura suscipit. [GALLAND.] Graece, Ῥοὑδιος Ἰκονικοῦ, Rudius Iconici. Al.,Βούδιος Ἰουνικοῦ , Budius Junici. Caeterum ante ista verba ponitur haec epigraphe, l. c., pag. 1210: Subscriptio eorum qui decepti fuerant. [GALLAND.] Gr., διὰ Ἡσυχίου, per Hesychium. Sic item paulo post leg. prout in textu, Hesychius Cerdanepii, pro Esytius Cerdanepi. [GALLAND.] Additur in Actis, pag. 1211, οἰκεία μου χειρὶ, propria mea manu, quae quidem librarii potius quam interpretis incuria praetermissa crediderim. Rursus, ante verbum subscripsi, pro explicita legendum et placita ut in sequenti subscriptione. Graece namque habetur utrobique, καὶ ἀρεσάσης μοι. [GALLAND.] Ita vetera exemplaria Marii Mercatoris et hic et paulo post Editiones Graecae et Latinae habent simpliciter Philadelphius: quibus consentiunt manuscripti codices bibliothecae Regiae et vetera exemplaria antiquae versionis concilii Ephesini. At in antiqua concilii Chalcedonensis interpretatione Latina et hic et paulo post legitur secundae Philadelphiae: quod ostendit istam lectionem Marii Mercatoris esse antiquam. Vide tomo primo novae collectionis Conciliorum p. 1137 et seqq. Haec Philadelphia fuit in Lydia. Alterius, quae fuit in Arabia, meminit Ammianus Marcellinus lib. XIV. [BALUZ.] Hanc lectionem confirmant codices manuscripti antiquae versionis concilii Ephesini. Verum in Graecis exemplaribus et in concilio Chalcedonensi legitur Eutropii. [BALUZ.] Haec est lectio veterum exemplarium Marii Mercatoris. Vetus versio concilii Ephesini Cerdali simpliciter. In Chalcedonensi, et Daniheli. Editiones habent Cerdanepii. [BALUZ.] In Graeco est διὰ Φιλαδέλφου, quod auditores verterunt per Philadelphum. Male concilium Chalcedonense hic quoque habet secundae Philadelphiae, itemque in subscriptione Juliani infra pag. 199. [BALUZ.] Gr. Ε ὐτύχιος, Eutychii. [GALLAND.] Leg. Philadelphus, ut in Act. cit. pag. 1217,Φιλάδελφος . [GALLAND.] Graeca ferunt Νεωταρίου. Et paulo ante Μαρῖνος Συνθίου. [GALLAND.] Gr., Καθαρῶν, Catharorum. [GALLAND.] In concilio Chalcedonensi additur, praecipue autem Novatianorum. Et consentio cum omni domo mea praescriptae expositioni catholicae fidei. Et jurans venerabili sacramento sanctam et homousion Trinitatem et pietatem et victoriam dominorum imperatorum Flavii Theodosii et Flavii Valentiniani perpetuorum Augustorum, si autem aliquid horum praevaricatus fuero, subjacere me cum omni domo mea legum severitati. Et perlecta mihi expositione, et complacens, subscripsi manu mea. Quo loco Rusticus diac. p. 1140 annotat hanc additionem non haberi in codicibus Graecis, in quibus etiamnum haec tantum habentur quae versa sunt a Mercatore. Vide novam collectionem Conciliorum p. 652.[BALUZ.] --Graeca sic se habeat: Διὰ Ε ὐσεβίου τοῦ Καλλιοπίου Σύρου, per Eusebium Calliopium Syrum. [GALLAND.] Gr. additur τῆς οἰκουμένης, orbis terrae. [GALLAND.] In Graeco legitur ἀρεσθεὶς in concilio Chalcedonensi complacens, quod videtur melius. [BALUZ.] In eodem concilio, Eutychius chorepiscopus Aulacae, princeps Quartodecimanorum haereseos. [BALUZ.] Ibid., chorepiscopum. [BALUZ.] Ita codices Marii Mercatoris, nisi quod Vaticanus habet poetha. In Graeco est ποθε, nullo sensu. Ex ea tamen aut simili lectione orta est vox quam exhibent exemplaria Mercatoris. In antiqua versione concilii Ephesini p. 535, Pithatae. Codex Justelli a Labbeo citatus in margine pag. 688 tomi tertii Conciliorum, potia. Auctor antiquae versionis concilii Chalcedonensis utebatur codice in quo nihil istiusmodi exstabat. Forte legendum est περιοδέντης. De qua voce vide Marcam lib. II de Concordia cap. 13 extremo. [BALUZ.]--In ms. Justelli, de territorio Acaripotia. Gr., χωρίου Σαγορου πύθε, sic. [GALLAND.] Gr., προγεγραμμένη, praescriptae. [GALLAND.] Hic incipit apud Garnerium prima excerptorum Nestorii collectio: cui ab eodem Garnerio praemittitur admonitio sequens: « Praeponitur haec collectio aliis duobus propter temporis ordinem, quo reliquas praecedit; cum enim ipsius mentio fiat in litteris quas Cyrillus dedit in causa Nestorii ad sanctum Coelestinum, ubi sic habetur: Quo sanctitas tua, tam quae ille dicit et sapit, quam quae beati et magni Patres nostri tradiderunt, clare perspiciat, misi tomos capitum sententias continentes (I part. conc. Eph. cap. 14) ; cumque datae sint litterae ann. 430, sub initium veris, necesse est collectionem factam esse sub initium anni 430, et quidem, ut opinor, in synodo Alexandrinae Ecclesiae ante Quadragesimam coacta, unde missa est secunda ad Nestorium monitoria epistola; quamquam aliquid scrupuli remanere potest, sed in praefatione tertiae tolletur. Interpres credi potest Marius Mercator, primum, quia reperiuntur haec excerpta in eodem cum aliis Operibus codice; deinde, quia non diversa est ac eorum Latinitas, quae se Marius verbum ad verbum vertisse de Graeco in Latinum sermonem testatur in praefatione ad Sermones Nestorii. Adde quod antiquissima est versio. Duo tamen huic opinioni pugnant. Alterum quod in Operibus indubitatum habentibus interpretem Mercatorem alia sit quam in isto earumdem Nestorii sententiarum versio. Alterum, quod Cyrillus Alexandriae easdem sententias Latinitate donatas Coelestino scribat, quas quoque, quantum quidem peralios fieri potuit, qui Alexandriae sunt, Latine reddi curavi. Verum accidit non raro ut aliis temporibus idem auctor easdem sermonis alicujus περικοπας aliis verbis exprimat, deinde certum est, aut saltem longe probabilissimum, versionem quae exstat ex Actis Graecis concilii Ephesini elaboratam fuisse atque adeo ab Alexandrina differre. Visus est Graecus textus opponendus Latinae versioni, ut ipsa tanto fidelior appareret, quanto sincerior atque simplicior. Visum quoque ad marginem annotandum quo ex opere Nestorii περικοπαὶ sint acceptae, quibus aliis in locis adhibitae. » [EDIT.] Particulam negativam rejiciunt Baluzius et post eum Gallandius. [EDIT.] Secuti hic sumus exemplar Bellovacense. Nam in Vaticano legitur peperit. In concilio Chalcedonensi et in versione Peltani, suscepit. [BALUZ.] Id est: « Sed suspicor vos mihi plaudere, non tamen plane mentem meam percipientes. Quid enim exprimere volui verbo transierit? Hoc audiatis. Non dixi, etc. » In Graeco est: Πάλιν ὑποπτεύω τὸν κρότον· πῶς τὸ Προσῆλθεν ἐνοήσατε; Οὐκ εἴρηταί μοι τὸ Προσῆλθεν ἀντὶ τοῦ Ἐγεννήθη, etc. Habetur apud Baluzium, quem sequitur Gallandius: Sed porro suspicor plausum quomodo hoc quod dixi TRANSIERIT acceperitis. Non dixi, etc. [EDIT.] Baluzius, et post eum Gallandius, natum [vero Deum ex ipsa numquam didici]. Nusquam, etc.[EDIT.] Iidem clarissimi viri, noverant archangeli, consonantius Graeco, Τά κατὰ τὴν γέννησιν ἤδεσαν οἱ ἀρχάγγελοι.[EDIT.] Ita etiam paulo post. Sed in hoc loco codex Vaticanus habet aut Filius. [BALUZ.] Supra laudati codices, Audi, beatus Joannes evangelista cum venisset in Verbum [et ] ἐνανθρώπησιν ejus, audi quid dicat, etc. Graecum exemplar, Ἄκουε· ὁ μακάριος Ἰοάννης ὁ εὐαγγελιστὴς ἐλθὼν εἰς τὸν Λόγον καὶ τὴν ἐνανθρώπησιν αὐτοῦ, ἅκουσον οἷά φησιν. [EDIT.] Ita nos emendavimus ope Graeci textus et antiquae versionis concilii Ephesini: nam in exemplaribus Marii Mercatoris legitur Auditumque. In concilio Chalcedonensi, Audi itaque. Vide novam collectionem Conciliorum p. 1143. [BALUZ.] Leg. christus Domini, ut habent Vulg. et LXX. Neque aliter sane Acta concilii Ephesini, act. 1, pag. 1067, ubi haec Nestoriana leguntur. [GALLAND.] Quamvis legendum hic esse nominum moneant textus Graecus et antiqua versio concilii Ephesini, nihil mutare voluimus, quia haec lectio constans est in duobus exemplaribus Marii Mercatoris et in codice Juliano versionis antiquae concilii Chalcedonensis.[BALUZ.] Non habet verba quique ipsi conjunctus est Baluzius, qui mox ad vocem filietatis subdit notulam: Hic locus est mutilus. Vide antiquam versionem concilii Ephesini, pag. 474. [EDIT.] Alius Nestorii locus huic similis exstat in actione quinta concilii Lateranensis sub Martino papa, ubi dicitur sumptus ex libro secundo quem scripsit Epiphanius Myeseos, et in actione item quarta concilii sexti oecumenici, ubi veteres editiones ante Romanam habent Epiphanius Myseus. Haec lectio initium sumpsit in editione Merlini, qui cum in veteri libro Bellovacensis Ecclesiae quo is, ut reor, utebatur, legisset epifans mq; es eos, careretque Graeco textu, lectionem consarcinavit quam veteres editiones exhibent. Romani pro quem scripsit Epiphanius Myseus reposuerunt quem inscripsit praeclaram initiationem. Ex textu porro Graeco concilii sexti emendari potest Graecus textus concilii Lateranensis. [BALUZ.] Sic emendavimus pravam Baluz. edit. lectionem, in hominem. Gr., l. c., τὸν ἐν ἀνθρώπω Θεον. [GALLAND.] Gr., καθ ἑκάστην ὑπόστασιν, singulis hypostasibus. Sic paulo ante in iis quae ex quaternione I afferuntur, vertit Mercator, et tantum substantiis. Gr.,καὶ μόναις ὑποστάσεσι, et solis subsistentiis. Repetitur hic locus a Cyrillo, infra, pag, 242. Graeca vero exstant tom. III Conc. pag. 1381. Mox in textu, pag. 1069, καί μοι σκόπει τὸ ὄμοιον (τῆς τριάδος) ἐκ τῶν ἐν ἔργοις καιρῶν ἀρξάμενον. Vet. interpr., Hoc verum esse, ex iis operibus spectare licet, quae in tempore sunt suscepta. Caeterum vox ὑπόστασις ab auctore nostro passim redditur substantia, quae Cyrilliano interpreti plerumque dicitur subsistentia, et nonnumquam hypostasis. Quod quidem semel hic monuisse sufficiat. [GALLAND.] Sic item Graeca, l. c., περὶ οὗ καὶ Ἰωάννης. Hic memoria lapsus Nestorius. Exstat enim locus Luc. II, 52. [GALLAND.] Librarii typothetae mendum. Scripserit Mercator, et genere. Graeca, l. c., pag. 1071, ἐν τούτοις ὑπὲρ ἑαυτοῦ φησιν προσφέρειν, καὶ τοῦ συγγενοῦς, θυσίαν. Vet. interp., Hic tam pro se quam pro cognato sibi genere sacrificium obtulisse affirmat. [GALLAND.] Id est, institutum, argumentum. Baluzius et eum secutus Gallandius, procimenum. [EDIT.] Locus hiulcus, ad Graeca exactus, ita restituendus. Sic enim legimus, l. c.: Λέγει καί ὁ αἱρετικὸς, Ἐντεῦθα τὴν Θεότητα λέγει· Ἀπέστειλέ με, φησὶ, τὸν Οεὸν Λόγον κ. τ. λ. Id est, ex vet. interp.: « Haereticus etiam dicit: Divinitatem hic exprimit; sensus est enim: Misit me Deum Verbum, secundum illos: Sicut misit me vivens Pater, et ego Deus Verbum vivo propter Patrem. Deinde quod mox sequitur: Qui manducat me, et ipse vivet. Quid, quaeso, manducamus? Divinitatemne, an humanitatem? » [GALLAND.] Vetus interpres synodi Ephesinae vertit pietatis dogma. Vetus interpres concilii Chalcedonensis, divinae scientiae. [GALLAND.] Haec verba sunt Petri presbyteri Alexandrini, ideoque divellenda fuerant a superioribus. [BALUZ.] Ante has subscriptiones legitur in Actis concilii Ephesini, act. 1, pag. 1077: Sententia depositionis a sancta synodo contra Nestorium lata. [GALLAND.]--Non habentur subscriptiones apud Garnerium, qui, uti supra diximus, nihil ex hac synodi actione profert nisi excerpta Nestorii. [EDIT.] Haec non exstant in hoc loco in codice Bellovacensi Mercatoris, sed in subscriptione Euthitii. Itaque codicem Vaticanum secuti sumus, qui convenit cum antiquis versionibus conciliorum Ephesini et Chalcedonensis.[BALUZ.] Hic nonnulla exciderunt veteribus librariis, quae sic reponenda sunt, Theodolus episcopus Elusae subscripsi. Theodorus episcopus Ariddelon subscripsi. [BALUZ.] Superflue hic repetitur subscriptio istius episcopi, cum jam paulo ante commemorata sit: quod evenisse arbitror illius cura qui animadvertebat illius nomen deesse in hoc loco. [BALUZ.] Codex B. legit, opifici temporum divinitati consignant. [EDIT.] Habebant divinitatis nata veteres libri: quibus assentit Baluzius, nisi quod emendandum divinitas putat. [EDIT.] B. Illi qui natus est commanere; et aliud, illum qui nato commanet, hunc esse qui, ut nasceretur, mensium ei opus fuisse curriculo. [EDIT.] Baluz. In principio, inquit, erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Quaerebatur enim quae prima esset substantia existentiae quae hominem gessit. Paulus autem ex lege quod contigit narrat, etc. [EDIT.] B. Sicut ille ad peccatum. [EDIT.] Baluzius corrigit blasphemium, quod tamen indigere putat annotatione sequenti: « Blasphemium, id est blasphemia. Epistola episcoporum synodi Sardicensis ad Julium papam in vetustissimo codice Saxonico bibliothecae Colbertinae: Aut certe serpens diabolus blasphemiorum venenum effunderet. Hilarius Pictaviensis in libro contra Constantium Aug. jam vita functum: Orientalium in Seleucia synodum reperi, ubi tantum blasphemiorum est quantum Constantio placebat. Epistola Coelestini papae ad Nestorium in antiqua versione concilii Ephesini p. 425: Unde tibi in has quaestiones verba dirigere quas sit blasphemium cogitasse? Concilium Chalcedonense in decima actione: pro mole blasphemiorum. Sic enim legi in codice Parisiensi nuper monuimus pro eo quod editiones habent blasphemiarum. Concilium Lateranense Martini papae actione 4: non utique pertimescentes blasphemium quo dicitur. Ita vetus codex Ecclesiae Bellovacensis, cum editiones habeant, blasphemiam dum dicitur. Vide virum eruditissimum Carolum Dufresnium Cangium in annotationibus ad Annam Comnenam p. 335, et in Glossario. » [EDIT.] B. Dei namque natura. B. hic addit: Spes omnes has quae omnibus a fortissimo et benigno Domino gubernantur haeretici debilitant atque convellunt. --Hanc pericopen revocat Baluzius.[EDIT.] Garnerius putat legendum substantiam: cui conjecturae non nisi dubie assentit Baluzius. [EDIT.] Baluz. Una propter dignitatem ejus, qui, etc.[EDIT.]

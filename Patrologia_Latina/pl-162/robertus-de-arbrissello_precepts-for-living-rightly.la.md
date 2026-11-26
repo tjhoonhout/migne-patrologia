@@ -1,17 +1,17 @@
 ---
-id: pl.162.8014
-sigla: pl.162.precepts-for-living-rightly
+id: pl.162.8014.la
+work: pl.162.8014
 title: "Precepts for Living Rightly"
-work: "Precepts for Living Rightly"
 creator: "Robertus de Arbrissello"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8014.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Precepts for Living Rightly
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Robertus de Arbrissello  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Praecepta recte vivendi
 PRAECEPTA RECTE VIVENDI.(COSNIER, ibid. p. 208.) Haec praecepta recte vivendi et obediendi Deo et B. Mariae, et serviendi sanctimonialibus Fontis Ebraldi, dedit magister Robertus presbyteris, clericis, laicis qui ejus doctrinam, habitum sanctae conversationis susceperint; qui spontanea voluntate sua et gratuita dilectione promiserint se sanctimonialibus sub vinculo obedientiae, usque ad mortem servituros: et cum debitae subjectionis reverentia. Hanc autem subjectionem non tantum loco Fontis Ebraldi fecerint, sed etiam omnibus cellis loco illi pertinentibus; quibus devotis haec praecepta dedit in sequenti posita.
@@ -169,5 +168,5 @@ Sacratae vero per novem dies communicentur, et usque ad nonum diem in contemplat
 De conversis autem a sacerdote benedictis similiter agatur; sed tantummodo per tres dies.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Saeculi rationem attende. Ex capp. 1, 2 Capitulorum regul., supra. ibid. Ex cap. 40. Ex cap. 43. Ex cap. 44. Sic cap. 1 Praecept. recte vivendi, supra. Sic cap. 2. Sic cap. 7. Sic cap. 8. Juxta capp. 11, 12, 13, 14. Sic cap. 25. Juxta primam et secundam regulam sanctimonialium. Juxta primam et secundam regulam sanctimonialium. Juxta cap. 40. Nota sanctimoniales Fontis Ebraldi quamdam benedictionem suscipere solitas ab episcopis dioecesanis. Nota sanctimoniales Fontis Ebraldi quamdam benedictionem suscipere solitas ab episcopis dioecesanis.

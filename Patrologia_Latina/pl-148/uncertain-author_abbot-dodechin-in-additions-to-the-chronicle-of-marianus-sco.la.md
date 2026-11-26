@@ -1,17 +1,17 @@
 ---
-id: pl.148.1084
-sigla: pl.148.abbot-dodechin-in-additions-to-the-chronicle-of-marianus-sco
+id: pl.148.1084.la
+work: pl.148.1084
 title: "Abbot Dodechin in Additions to the Chronicle of Marianus Scotus"
-work: "Abbot Dodechin in Additions to the Chronicle of Marianus Scotus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1084.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Abbot Dodechin in Additions to the Chronicle of Marianus Scotus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Dodechinus abbas in additionibus ad Chronicon Mariani Scoti
 Dodechinus abbas in additionibus ad Chronicum Mariani Scoti.

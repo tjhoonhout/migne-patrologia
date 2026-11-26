@@ -1,17 +1,17 @@
 ---
-id: pl.182.3133
-sigla: pl.182.on-grace-and-free-will
+id: pl.182.3133.la
+work: pl.182.3133
 title: "On Grace and Free Will"
-work: "On Grace and Free Will"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3133.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # On Grace and Free Will
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 De gratia et libero arbitrio
 S. BERNARDI ABBATIS DE GRATIA ET LIBERO ARBITRIO TRACTATUS, AD GUILLELMUM ABBATEM SANCTI-THEODERICI.
@@ -280,5 +279,5 @@ CAPUT XIV. Quid gratiae, quid libero arbitrio id negotio salutis attribuendum.
 51. Caeterum si vel ipsa voluntas, de qua omne meritum pendet, ab ipso Paulo non est; quo pacto eam, quam sibi repositam praesumit, coronam vocat justitiae? An quoniam juste, jam et ex debito requiritur, quodcunque vel gratis promittitur? Denique ait: Scio cui credidi, et certus sum quia potens est depositum meum servare (II Tim. I, 12) . Dei promissum, suum appellat depositum: et quia credidit promittenti, fidenter promissum repetit. Promissum quidem ex misericordia, sed jam ex justitia persolvendum. Est ergo quam Paulus exspectat, corona justitiae: sed justitiae Dei, non suae. Justum quippe est ut reddat quod debet: debet autem quod pollicitus est. Et haec est justitia, de qua praesumit Apostolus, promissio Dei: ne si hanc contemnens, suam velit statuere, justitiae Dei non sit subjectus, cujus tamen suae justitiae ipsum Deus voluit habere consortem, ut et coronae faceret promeritorem. In eo enim sibi justitiae consortem, et coronae statuit promeritorem; cum operum, quibus erat illa repromissa corona, habere dignatus est coadjutorem. Porro coadjutorem fecit, cum fecit volentem, hoc est suae voluntati consentientem. Itaque voluntas in auxilium, auxilium reputatur in meritum. Si ergo a Deo voluntas est; et meritum. Nec dubium quin a Deo sit et velle, et perficere pro bona voluntate. Deus igitur auctor est meriti, qui et voluntatem applicat operi, et opus explicat voluntati [ al., voluntatis]. Alioquin, si proprie appellentur ea, quae dicimus nostra merita; spei quaedam sunt seminaria, charitatis incentiva, occultae praedestinationis indicia, futurae felicitatis praesagia, via regni, non causa regnandi. Denique, quos justificavit, non quos justos invenit, hos et magnificavit (Rom. VIII, 30) .
 
 
-[182] {#pl.182.182}
+[182] {#pl.182.182.2}
 Ita scripti nostri tres: editi, voluntatis, mala, bonave fieri possent. In editis, et quibusdam scriptis, voluntatis, sed voluntas rectius ad sensum. Nempe quantum in se est, infra. Et num. 24: Manet ergo, etiam post peccatum, liberum arbitrium; etsi miserum, tamen integrum, etc. Neque enim ad liberum arbitrium, quantum in se est, pertinet, aut aliquando pertinuit posse vel sapere (quod est voluntatis ad bonum conversio, num. 19) sed tantum velle. Et num. 28 rationem reddit, cur liberum arbitrium sui omnino defectum seu diminutionem non patitur, nempe quod in ipso potissimum aeternae et incommutabilis divinitatis substantiva quaedam imago impressa videatur: at in duabus aliis libertatibus sit accidentalis quaedam magis similitudo sapientiae atque potentiae divinae, imagini superducta. Confer sermonem 81 in Cantica, a num. 6. Haec proba est hujus loci lectio in duobus codicibus Colbertinis: in editis, qualescunque consolationes. At leviores refertur, non ad consolationes, sed ad tribulationes; quae leviores, sunt qualiscunque consolatio in hac vita. In editis: ex sui ordinatione ad Deum. Sed ad Deum redundat, ut ex sequenti membro intelligitur. Haec disjunctive legenda, ut disparata sint posse, et sapere, de quibus supra, n. 19. Aliis, jam sanctos et angelos stare: at conjunctio et deest in tribus nostris manuscriptis. Amissibilem esse charitatem probat Bernardus in Opusculo 2, num. 14. Sed tamen peccatum hominis praedestinati dicitur in charitate abscondi, scilicet in charitate subsequente hominis postea denuo justificandi, sicut per poenitentiam subsequentem diluitur. Imo etiam absconditur in charitate Dei praedestinantis quia charitas Patris ipsorum cooperit multitudinem peccatorum, sermone 23 in Cantica, num. 15. Alia hujus loci explicatio affertur in sermone 4 De diversis, ubi qui natus est ex Deo dicitur non peccare, qui in peccato non perseverat. Confer notas in sermonem 1 de Septuagesima. Haec est libertas potentiae, seu facultas electiva, ad bonum et malum versatilis: sed cujus exercitium et applicatio ad bonum pendet ex gratia. Cujus quippe conatus ad bonum, et cassi sunt, si a gratia non adjuventur; et nulli, si non excitentur infra num. 42. Duo codices: dignitatis divinae; unus Dionysianus, divinitatis in carne praerogativa. Nempe actu amori contrario. Quippe qui peccavit, non spernendo aut audiendo Christum, sed se nimis amando, supra. Sic habent codices Dionysianus, Cisterciensis, et alii duo. Horstius aliter: Hoc est quod dictum est de Joanne: Fecerunt ei quaecunque voluerunt. Nunquid quod voluit ille? Ita et in reliquos martyres fecerunt; non quod martyres voluerunt, sed quod ipsi. Fecerunt, inquam, in eos quae voluerunt, sed in membra, non corda. Membra cruciaverunt, sed voluntatem non mutaverunt. Saevierunt in carnem, animae autem non habuerunt quid facerent. Et ita in codice Colbertino. Quidam codices, nulla vis; Dionysianus, ad justitiam nullo modo sufficit sua. Id argumenti egregie tractatur in sermone 5 super Cantica. Codices quidam addunt, vel facilitatem, quod scribis anceps esset lectio hujus loci. Ita scripti nostri tres: Horstio sic: in illo creari oportuit: quod erat per formam reformari de ormem: sed mendosa lectio et interpunctio.

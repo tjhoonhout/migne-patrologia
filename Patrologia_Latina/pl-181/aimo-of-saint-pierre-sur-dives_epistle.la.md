@@ -1,17 +1,17 @@
 ---
-id: pl.181.178
-sigla: pl.181.epistle
+id: pl.181.178.la
+work: pl.181.178
 title: "Epistle"
-work: "Epistle"
 creator: "Aimo of Saint-Pierre-sur-Dives"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/178.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: Aimo of Saint-Pierre-sur-Dives  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Epistola
 AIMONIS EPISTOLA AD FRATRES TOTESBERIAE IN ANGLIA DEGENTES.(MABILL. Annal. Bened., lib. LXXVIII, n. 67.)

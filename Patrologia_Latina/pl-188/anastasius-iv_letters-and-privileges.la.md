@@ -1,17 +1,17 @@
 ---
-id: pl.188.396
-sigla: pl.188.letters-and-privileges
+id: pl.188.396.la
+work: pl.188.396
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Anastasius IV"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/396.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Anastasius IV  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Epistolae et privilegia
 ANASTASII IV ROMANI PONTIFICIS EPISTOLAE ET PRIVILEGIA. De libris adhibitis vide indicem bibliographicum tomo Patrologiae CLXXXIX praemissum.
@@ -30,53 +29,53 @@ ANNO 1153.
 ### I. Privilegium pro ecclesia S. Mariae Pisana. (Laterani, Sept. 8.)UGHELLI, Italia Sacra, III, 395.
 
 
-[0989A] {#pl.188.0989a}
+[989A] {#pl.188.989a}
 I. Privilegium pro ecclesia S. Mariae Pisana. (Laterani, Sept. 8.)[UGHELLI, Italia Sacra, III, 395.]
 ANASTASIUS episcopus, servus servorum Dei, dilectis filiis LEONI archipresbytero, caeterisque Pisanae ecclesiae B. Mariae canonicis tam praesentibus, quam futuris canonice intrantibus in perpetuum.
 Pia postulatio voluntatis effectu debet prosequente compleri, quatenus et devotionis sinceritas, laudabiliter enitescat, et utilitas postulata vires indubitanter assumat. Eapropter, dilecti in Domino filii, vestris justis postulationibus libenter annuimus, et praedecessorum nostrorum fel. mem. Callisti, et Eugenii, Romanorum pontificum, vestigiis inhaerentes ecclesiam Beatae Genitricis Dei Mariae, in qua divino mancipati estis obsequio, sub beati Petri, et nostra protectione suscipimus, et praesentis scripti privilegio communimus, statuentes, ut quascunque possessiones, quaecunque bona eadem Ecclesia in praesentiarum fraternitatis vestrae sustentationem juste, ac legitime possidet, aut in futurum concessione pontificum, largitione regum, vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma vobis, vestrisque successoribus, et per vos eidem Ecclesiae illibata permaneant, in quibus haec propriis duximus exprimenda vocabulis. Ecclesiam S. Vivianae in Soarza cum omni proprietate canonicae S. Mariae cum adjacentibus, ecclesiam S. Christinae in Chinsica, Ecclesiam S. Martini in Guasolongo, ecclesiam S. Mariae in Mezzana, ecclesiam S. Mariae in Villarada, ecclesiam baptismalem S. Mariae in Arena cum suppositis capellis et decimationibus, ecclesiam de Vaticaria, ecclesiam de Pusignano, ecclesiam de Fasiano, ecclesiam S. Bartholomaei de Zumulo, Roccam de Comitello cum pertinentiis suis. Quidquid et habetis in castello Jupalli [al. Tripalli], et ejus pertinentiis, castellum de Scannello cum pertinentiis suis, et aliis castellis cum suis pertinentiis, quemadmodum a recolendae memoriae Beatrice, et Mathilda comitissa Ecclesiae Pisanae collata esse noscuntur. Quidquid habetis in curte, quae dicitur Pappiana, et quidquid habetis in curte de Populogna. Rubum Pisanae civitatis, centum solidos de ripa, qui dari propter cereum consueverunt, quidquid habetis in castello et curte Castelli novi, et Castelli veteris Camajano, terram apud Carrajam Gunduli, quam vobis bonae memoriae Cajetanus devotionis intuitu contulit, in qua ecclesiam in honorem beati Joannis Evangelistae assensu vestro aedificavit; terram, quam habetis in Petriano [al. Pesciano] cum ecclesia S. Margaritae, et ejus pertinentiis, censum, qui vobis persolvitur a sontiariis [al. Lontriariis], qui in stagno piscant. In Sardinia monasterium S. Michaelis de Plajano cum ecclesiis, curtibus et aliis pertinentiis suis officium ecclesiasticum, et beneficium populi Pisani in portu de turribus.
 
 
-[0990B] {#pl.188.0990b}
+[990B] {#pl.188.990b}
 Praeterea vestram matricem ecclesiam plenae dilectionis brachiis amplectentes antiquas ejus, et rationabiles consuetudines confirmamus, unctiones scilicet infirmorum, et decimas Pis. parochiae bladae et jussionis [ al. eladae, vini omnis], pecuniarum vero omnium tres ex integro persolutiones tam de civitate ipsa, quam de villis, burgis et territoriis, quae a majori ecclesia baptisma suscipiunt, et oblationes vivorum et mortuorum, quae ad majorem ecclesiam conferuntur, ut nullius unquam vobis, vestrisque successoribus calliditate, aut violentia subtrahantur, sed in communem usum fructum integrae stabilesque permaneant; idipsum, et de oblationibus missae episcopalis, quae praesentibus canonicis celebratur, statuimus excepto auro, vel pretio pro auro. Nec in majori ecclesia ullus introducatur, vel ordinetur canonicus, nisi communi canonicorum, vel majoris partis consensu, ordinatum vero nulli omnino episcopo liceat officio, seu beneficio, sive canonico privare judicio. Nullus etiam ecclesias, quae in proprietate canonicae majoris ecclesiae sunt, et earum clericos praeter communem canonicorum, vel majoris partis voluntates ordinare vel inquietare praesumat. Olivas autem, et cereos nulla civitatis, et burgorum ecclesiae praeter matricem ecclesiam, et praeter monasteria, et in his praeter monachorum, et familiarium usum benedicere praesumat, et praeter ubi antiquissime concessum esse dignoscitur. Baptisma in majori tamen celebretur Ecclesia sicut antiquitus observatum est, excepto timore mortis. In Sabbato sancto nullus missam cantare, et campanas sonare praesumat, donec apud majorem pulsentur ecclesiam. Populares quoque processiones nisi in majori fiant Ecclesia. Praeterea praesentis privilegii auctoritate sancimus, ut defunctorum canonicorum bona nunc, et in futurum a nemine auferantur, sed in utilitatem fratrum communiter viventium quiete et integre dimittantur. Porro, qui ad majorem soliti sunt Ecclesiam sepeliri, sepulturas solitas non relinquant. Sed qui ad aliarum ecclesiarum transeunt sepulturas, sive in civitate, sive in burgis judiciorum suorum partem quartam ecclesiae matrici derelinquant. In omnibus autem ecclesiis, in quibus mortuorum exsequiis interessetis, missarum vobis celebrationes cum oblationibus suis concedimus. Sane piorum canonicorum electiones, et collationes monasterialium et capellanorum, qui videlicet populo divina officia administrant, episcopi, et canonicorum consensu fiant. Praeterea sedis apostolicae auctoritate statuimus, ut divisio silvae de tumulo, sicut a venerab. fratre nostro Villano Pisano archiepiscopo ex mandato jam D. praedecessoris nostri papae Eugenii facta, et nobis assignata esse dignoscitur, futuris temporibus rata et inconcussa permaneat, nec quisquam vobis, vel successoribus vestris inventis divisionem ipsam unquam praesumat infringere, sive ratione qualibet perturbare. Decernimus ergo, ut nulli hominum liceat praefatam ecclesiam temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere aut aliquibus vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione et sustentatione concessa sunt usibus omnimodis profutura, salva in omnibus apostolicae sedis auctoritate. Si quis igitur in futurum ecclesiastica, saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secunda animadversione commonita, si congrua satisfactione se non emendaverit, potestatis suae prioris dignitate careat, et praeterea ream se divini judicii existere de perpetrata iniquitate cognoscat, et a sanctissimo corpore et sanguine Dei, et D. Redemptoris nostri Jesu Christi aliena fiat, ac in extremo examine districtae ultioni subjaceat. Cunctis autem in eodem loco justa servantibus sit pax Domini nostri Jesu Christi, ut hic fructum bonae actionis percipiant, et apud districtum judicem praemium aeternae pacis inveniant. Amen. Ego Anastasius, Catholicae Ecclesiae episcopus, ss. Ego Imarus Insulanus episcopus, subscripsi. Ego Ugo Ostiensis episc. subscripsi. Ego Gregorius presb. cardinalis tit. S. Callisti, ss. Ego Guidus presb. cardinalis tit. S. Chrysogoni, ss. Ego Ubaldus presbyter cardinalis tit. S. Praxedis, subscripsi. Ego Jordanus presbyter card. tit. S. Susannae, ss. Ego Octavianus presbyter card. tit. S. Ceciliae, ss. Ego Artaldus presbyter card. tit. S. Priscae, ss. Ego Joannes presbyter cardinalis tit. Equitii ss. Ego Otho diaconus card. tit. S. Georgii ad Velum Aureum, subscripsi. Ego Hyacinthus diac. card. tit. SS. Sergii et Bacchi, subscripsi. Ego Otho diac. card. tit. S. Nicolai in carcere Tulliano, subscripsi.
 
 
-[0992A] {#pl.188.0992a}
+[992A] {#pl.188.992a}
 Datum Laterani per manum Rolandi S. Rom. Ecclesiae presb. card. et cancellarii VI Id. Septembris, indict. I. Dominicae Incarn. anno 1153, pontif. vero Anastasii papae IV anno 1.
 
 ### II. Ecclesiam Beneventanam tuendam suscipit et Petri archiepiscopi jura confirmat. (Laterani, Sept. 22.)UGHELLI, Italia Sacra, VIII, 113.
 
 
-[0992B] {#pl.188.0992b}
+[992B] {#pl.188.992b}
 II. Ecclesiam Beneventanam tuendam suscipit et Petri archiepiscopi jura confirmat. (Laterani, Sept. 22.)[UGHELLI, Italia Sacra, VIII, 113.]
 ANASTASIUS episcopus, servus servorum Dei, venerabili fratri PETRO Beneventano archiepiscopo ejusque successoribus canonice substituendis in perpetuum.
 In eminenti universalis Ecclesiae specula disponente Domino constituti ex injuncto nobis a Deo apostolatus officio fratres nostros episcopos debemus diligere, et ecclesias eorum gubernationi commissas protectione sedis apostolicae communire; eapropter, venerabilis in Christo frater, Petre Beneventane archiepiscope, vestris postulationibus benignum impartientes assensum, Beneventanam Ecclesiam cui auctore Domino praeesse dignosceris sub B. Petri, et nostra protectione suscipimus, et praesentis scripti patrocinio communimus; statuentes, ut quascunque possessiones, quaecunque bona eadem Ecclesia inpraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis Deo propitio poterit adipisci, firma tibi tuisque successoribus, et illibata permaneant, in quibus haec propriis duximus exprimenda vocabulis.
 
 
-[0992D] {#pl.188.0992d}
+[992D] {#pl.188.992d}
 Episcopatus videlicet Avellinum, Montem-Maranum, Frequentinum, Arianum, Montem de Vico, Bivinum, Asculum, Luceriam, Florentinum, Tortibulum, Montem Corvinum, Vulturariam, Civitatem, Draconariam, Larinum, Termulam, Guardinam, Triventum, Bojanum, Alisiam, Thelesiam, et Sanctam Agatham. Intra civitatem Beneventanam ecclesiam S. Petri Paccadosso, ecclesiam S Theclae, ecclesiam S. Martini, ecclesiam Sanctae Mariae ante horam, ecclesiam S. Petri sitam juxta ecclesiam S. Petri de Medicibus, ecclesiam S. Mariae de Ancona, ecclesiam S. Arthelai, ecclesiam S. Januarii de Graecis, ecclesiam S. Mauri, ecclesiam S. Paschasii, ecclesiam S. Angeli, quae est juxta ecclesiam Sanctae Mariae Rotundae. Extra vero ecclesiam S. Joannis de Plano, ecclesiam Sanctae Mariae de Rocca, ecclesiam Sanctae Mariae de Venticano, ecclesiam S. Petri de Cardito, ecclesiam S. Petri in Planisio, ecclesiam Sancti Theodori, ecclesiam Sanctae Mariae in Gildone. Abbatiam Sanctae Mariae in Strata, abbatiam Sanctae Mariae de Corate, ecclesiam Sanctae Mariae in Gradellibus, et quidquid juris habes in castro Montis Sarculi, et in Valle Caudina. Praeterea concedimus tibi pallii usum ex more ad sacra missarum solemnia peragenda, ut videlicet eo infra scriptis diebus infra ecclesiam tantummodo utaris: In natali Domini, Epiphania, Purificatione sanctae et semper Virginis Mariae, et in Annuntiatione ejusdem, Coena Domini, et paschalibus festivitatibus, Ascensione Domini, Pentecoste, in festivitate S. Joannis Baptistae, in natalitiis apostolorum Petri et Pauli, et in Assumptione, et Nativitate beatae semperque Virginis Matris Mariae. In dedicatione tui archiepiscopatus, et in anniversario tuae consecrationis die, in congregationibus episcoporum, ordinationibus clericorum et consecrationibus ecclesiarum; praeterea in translatione corporis beati Bartholomaei, quod tua fraternitas in secretario debeat induere, et sic ad missarum solemnia proficisci.
 
 
-[0993B] {#pl.188.0993b}
+[993B] {#pl.188.993b}
 Decernimus ergo ut nulli omnino hominum liceat eamdem Ecclesiam temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, vel temerariis exactionibus fatigare, sed omnia integra conserventur eorum pro quorum gubernatione, et sustentatione concessa sunt usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica saecularisve persona, etc. Ego Anastasius Lat. eccl. episc. Ego Hugo Ostien. episc. Ego Guarinus Praenestin. eccl. episc. . . . . . . . . . . . . . . . . . . . . . Ego Jacobus card. S. Callixti. Ego. . . presb. card. . . . Ego Hubaldus presb. card. Sanctae Praxedis. Ego Julius presb. card. tit. Sancti Marcelli. Ego Octavianus presb. card. S. Ceciliae. Ego Astaldus presb. card. tit. Priscae. Ego Joannes presb. card. SS. Joannis et Pauli. Ego Cencius presb. card. S. Laurentii in Lucina. Ego Henricus presb. card. Sanctorum Nerei, et Achillei. Ego. . . . diac. card. Sancti Georgii. Ego Jacintus diac. card. S. Mariae in Cosmed. Ego Joannes diac. card. SS. Sergii et Bacchi. . . . . . . . . .
 
 
-[0993D] {#pl.188.0993d}
+[993D] {#pl.188.993d}
 Datum Laterani per manus Rolandi S. R. E. presbyt. card. et cancellarii, Kal. Octob. indict. I, Incarnationis Dominicae anno 1153, Pontificatus vero domin. Anastasii papae IV anno primo,
 
 ### III. Privilegium pro monasterio S. Anthimi. (Romae, ap. S. Mariam Rotundam, Oct. 31.)UGHELLI, Italia sacra, I, 993.
 
 
-[0994A] {#pl.188.0994a}
+[994A] {#pl.188.994a}
 III. Privilegium pro monasterio S. Anthimi. (Romae, ap. S. Mariam Rotundam, Oct. 31.)[UGHELLI, Italia sacra, I, 993.]
 ANASTASIUS episcopus, servus servorum Dei, dilecto filio GUIDONI, Abbati monasterii S. Anthimi, ejusque successoribus regulariter substituendis in perpetuum.
 Cum omnibus ecclesiis et ecclesiasticis personis debitores ex injuncto nobis a Deo apostolatus officio existamus, illis tamen propensiori studio nos convenit imminere, quae ex antiqua institutione ad jus et proprietatem B. Petri spectare noscuntur. Eapropter, dilecte in Domino fili, tuis justis postulationibus clementer annuimus, et praedecessoris nostri felicis memoriae papae Innocentii vestigiis inhaerentes monasterium B. Anthimi, cui, Deo auctore praeesse dignosceris, apostolicae sedis privilegio praesentis scripti pagina communimus. Statuentes, ut quaecunque bona, quascunque possessiones in praesentiarum idem monasterium juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, procurante Domino poterit adipisci, firma tibi tuisque successoribus et illibata serventur. Ut autem juxta normam vestrae professionis divinis obsequiis liberius vacare possitis, simili modo sancimus, ut cujuslibet ecclesiae sacerdoti nullam jurisdictionem, nullam potestatem, aut auctoritatem, excepto duntaxat Romano pontifice, in vestro monasterio liceat vindicare, Adeo quidem ut nisi ab abbate ejusdem monasterii fuerit invitatus, nec etiam missarum solemnia ibidem audeat celebrare. Interdicimus etiam, ut nulli episcopo licentia pateat sacerdotes ejusdem coenobii monachos, sive canonicos distringere vel excommunicare, aut divinum eis officium prohibere. Quos etiam ab omni pontificali synodo liberos et absolutos manere decernimus. Porro locum ipsum ab omni jugo quarumlibet potestatum, tam episcoporum, quam marchionum, comitum quoque et vicecomitum, castaldionum, caeterorumque Longobardorum omnium volumus esse quietum, nullusque eorum in possessionibus praefato coenobio pertinentibus, judicium aliquod, placitumve tenere, aut districtionem facere, qualibet occasione praesumat, sed potius tam haec quam alia, quae ad jus ejusdem monasterii spectare noscuntur, in tua et successorum tuorum libera potestate, et dispositione consistant. Concedimus insuper eidem venerabili loco decimationes, atque primitias de suis omnibus, sive de praeceptalibus, sive de aliis, quae jam sunt ipsi monasterio acquisita, seu in antea, Deo propitio, acquirenda. Obeunte vero te, nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia, seu violentia praeponatur, nisi quem fratres communi consensu, aut fratrum pars consilii sanioris, secundum Dei timorem, et B. Benedicti auxilium praeviderint eligendum. Electus autem a Romano pontifice consecretur; Chrisma sane, oleum sanctum, consecrationes altarium, vel basilicarum, ordinationes etiam presbyterorum, diaconorum, aut aliorum, tam de monachis quam de canonicis, qui ad sacros gradus fuerint promovendi sive a sede apostolica, sive ab aliquo catholico suscipietis episcopo, qui rerum fultus auctoritate, quod postulatur, indulgeat. Et si aliquando quempiam de nostris episcopis, sive de aliis, prout nobis congruentius visum fuerit ad sacrum ministerium celebrandum, vel consecrationem aliquam exhibendam invitare ad vestrum monasterium volueritis, absque alicujus contradictione id ipsum faciendi habeatis omnimodam facultatem. Ad haec adjicientes statuimus, ut in plebe S. Salvatoris, in plebe S. Joannis, seu etiam in aliis ecclesiis vestro monasterio pertinentibus, si id necessitas exegerit, baptismus debeat celebrari, quemadmodum praedecessorum nostrorum Joannis XV, Joannis XIII, Benedicti, Stephani VII, Sergii, Adriani et aliorum Romanorum pontificum sanctionibus noscitur institutum.
 
 
-[0995B] {#pl.188.0995b}
+[995B] {#pl.188.995b}
 Decernimus ergo, ut nulli omnino hominum fas sit vestrum monasterium temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet molestiis fatigare, sed omnia integra conserventur eorum, pro quorum substentatione et gubernatione concessa sunt, usibus profutura.
 
 
-[0995C] {#pl.188.0995c}
+[995C] {#pl.188.995c}
 Si qua igitur ecclesiastica saecularisve persona etc.
 Dat. Romae, apud S. Mariam Rotundam per manus Rolandi S. R. E. presb. card. et cancell. II Kal. Novemb. Incarn. Dom. anno 1153, pontif. vero D. Anastasii papae IV, anno I.
 
@@ -85,11 +84,11 @@ IV. Monasterio Cassinensi ecclesiam Sancti Juliani in territorio Faresenonis et 
 ANASTASIUS episcopus, servus servorum Dei, dilecto filio RAINALDO sanctae Romanae Ecclesiae presbytero cardinali et Cassinensi abbati, ejusque fratribus, salutem et apostolicam benedictionem.
 
 
-[0995D] {#pl.188.0995d}
+[995D] {#pl.188.995d}
 Inter universas ecclesias orbis Cassinense coenobium apostolicae sedi tanquam speciale membrum semper adhaesit, et sicut ei exstitit vicinitate loci propinquum, ita eam devotis studuit servitiis frequentare. Unde et hi qui ante nos ex divini muneris largitate Beati Petri cathedram tenuerunt, monasterium ipsum sincero dilexerunt affectu, et temporalibus ac spiritualibus beneficiis ampliare illud jugiter studuerunt, ita quidem de ipsius argumento se sollicitos exhibentes, ut studio eorum et opere, et nova semper incrementa perciperet, et percepta firmiter conservaret. Quorum nimirum et nos vestigia erga Beati Benedicti et ecclesiae suae reverentiam imitantes ecclesiam S. Juliani sitam in territorio Fresonensis cum pertinentiis suis, quam venerabilis frater noster Leo Verulanus, et ecclesiam Sancti Caesarii sitam in suburbio Anagnino supra locum Claranum quam frater noster Eleutherius Anagninus episcopi, vobis, nostris precibus mediantibus concesserunt, monasterio vestro auctoritate apostolica confirmamus, tantum terrae in Pulliano, quantum duobus paribus boum annuatim debeat sufficere ad arandum. Nulli ergo omnino hominum liceat hanc nostrae confirmationis et concessionis paginam temerario ausu infringere, vel ei praesumptione aliqua contraire. Si quis autem id attentare praesumpserit, secundo tertiove commonitus, nisi reatum suum congrua satisfactione correxerit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus incurrat, atque in extremo examine districtae ultioni subjaceat.
 
 
-[0996B] {#pl.188.0996b}
+[996B] {#pl.188.996b}
 Datum Romae, apud S. Mariam Rotundam, II Kal. Novembris.
 
 ### V. Privilegium pro ecclesia S. Theclae Mediolanensi. (Laterani, Nov. 13.)GIULINI, Memorie di Milano, V, 602.
@@ -97,25 +96,25 @@ V. Privilegium pro ecclesia S. Theclae Mediolanensi. (Laterani, Nov. 13.)[GIULIN
 ANASTASIUS episcopus, servus servorum Dei, dilectis filiis AZONI, praeposito ecclesiae Sanctae Theclae Mediolanensis, ejusque fratribus tam praesentibus quam futuris canonice substituendis in perpetuum.
 
 
-[0996C] {#pl.188.0996c}
+[996C] {#pl.188.996c}
 Effectum justa postulantibus indulgere, et rigor aequitatis, et ordo exigit rationis praesentis, quando petentium voluntatem et pietas adjuvat, et veritas non relinquit. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praedecessoris nostri felicis memoriae papae Eugenii vestigiis inhaerentes, praefatam Ecclesiam, in qua divino mancipati estis obsequio, sub Beati Petri et nostra protectione suscipimus, et praesentis scripti patrocinio communimus. Statuentes ut quascunque possessiones, quaecunque bona eadem ecclesia inpraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis.
 
 
-[0996D] {#pl.188.0996d}
+[996D] {#pl.188.996d}
 Coemeterium ipsius ecclesiae cum domibus et aedificiis, quae ad utilitatem et servitium ipsius ecclesiae, et fratrum ibidem constructa sunt, aut in futurum a vobis, vel successoribus vestris rationabiliter aedificabuntur, quemadmodum hactenus in pace rationabiliter tenuistis et possedistis. Praeterea rationabilem consuetudinem in eadem ecclesia cantandi, legendi, praedicandi, pro fidelibus defunctis officium celebrandi, videlicet in vigiliis, laudibus et vesperis, auctoritate vobis apostolica confirmamus, et ut nullus ibidem hoc immutare, vel novum aliquid superinducere praesumat modis omnibus prohibemus. Sepulturam quoque ipsius loci, liberam esse concedimus, ut eorum qui se illic sepeliri deliberaverint devotioni et extremae voluntati, nisi forte excommunicati sint nullus obsistat. Decernimus ergo, etc.
 
 
-[0997A] {#pl.188.0997a}
+[997A] {#pl.188.997a}
 In monogrammate: Bene valete.
 In circulo:
 CUSTODI ME, DOMINE, UT PUPILLAM OCULI. Ego Anastasius catholicae ecclesiae episcopus, Ego Otto diaconus cardinalis Sancti Gregorii ad Velum Aureum ss. Ego Guido diaconus cardinalis Sanctae Mariae in Porticu ss. Ego Jacinthus diaconus cardinalis Sanctae Mariae in Cosmedin ss. Ego Gerardus diaconus cardinalis Sanctae Mariae in Via Lata ss. Ego Odo diaconus cardinalis Sancti Nicolai in Carcere Tulliano ss. Ego Gregorius presbyter cardinalis tit. S. Calixti ss. Ego Cencius presb. card. tit. Sancti Laurentii in Lucina ss. Ego Henricus presb. card. tit. Sanctorum Nerei et Achillei ss.
 
 
-[0997B] {#pl.188.0997b}
+[997B] {#pl.188.997b}
 Datum Laterani, per manum Rolandi Sanctae Romanae Ecclesiae presbyteri cardinalis et cancellarii, Idibus Novembris, indictione II, Incarnationis Dominicae anno 1153. Pontificatus vero domini Anastasii papae IV anno primo.
 
 
-[0997C] {#pl.188.0997c}
+[997C] {#pl.188.997c}
 ( Apparet cordula flavi coloris, sigillo amisso. )
 
 ### VI. Privilegium pro monasterio Vallumbrosano. (Laterani, Nov. 22.)LAMI, Eccl. Florent. Monum., I, 544.
@@ -124,29 +123,29 @@ ANASTASIUS episcopus, servus servorum Dei, dilecto filio AMBROSIO Vallumbrosano 
 Justis religiosorum desideriis consentire, ac rationabilibus postulationibus clementer annuere, sedis apostolicae, cui largiente Domino deservimus, auctoritas, et fraternitatis unitas, nos hortatur. Hoc nimirum charitatis intuitu, dilecte in Domino fili Ambrosi abbas, tuis rationabilibus postulationibus annuentes Vallumbrosanum monasterium, cui, Domino auctore, praesides, cum omnibus Monasteriis sibi subjectis, sub apostolicae sedis tutela et protectione suscipimus, et scripti nostri pagina roboramus: statuentes, ut omnis immunitas, omnis libertas, quae a praedecessoribus nostris fel. mem. Victore, Gregorio VII, Urbano, Paschale, et Innocentio, Romanis pontificatus, praefato monasterio concessa est, futuris perpetuo temporibus firma tibi tuisque successoribus, ac Vallumbrosanae congregationi illibataque permaneant.
 
 
-[0997D] {#pl.188.0997d}
+[997D] {#pl.188.997d}
 Adjicimus quoque, ut quascunque possessiones, quaecunque bona, jam dictum monasterium juste et legitime possidet, aut in futurum concessione pontificum, largitione principum, oblatione fidelium, seu aliis justis modis rationabiliter (praestante Domino) poterit adipisci, quieta vobis et integra conserventur; in quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0998A] {#pl.188.0998a}
+[998A] {#pl.188.998a}
 Monasterium S. Salvii; monasterium S. Trinitatis de Florentia; monasterium Strumense; monasterium de Usella, et S. Jacobi de Castello; monasterium de Passiniano, et S. Michaeis de Senis, et de Alphiano; monasterium de Cultubono et de Monte-Pisis; monasterium de Monte Scalario, et de Nerano; monasterium de Ficiclo, et de Capiano; monasterium S. Pauli Pisani; monasterium de Plaiano, et S. Venerii in Sardinia; monasterium S. Angeli de Pistorio, de Pacciano, de S. Mariae de Prato; monasterium de Vaiano, de Opleto, et de Monte-Plano; monasterium de fonte Thaonis; monasterium de Musceto, de Monte-Armato, et S. Ceciliae; monasterium S. Reparatae, de Trecento, de Crespino, de Razolo, de Rivo Caesaris, de Cuneo, de Turri, de Caprilia; monasterium Placentinum, Papiense, et Cremonense; monasterium de Capanna, et S. Prosperi; monasterium de Novaria, de Vercellis, de Janua, de Terdona, de Taurino; monasterium Brixiense, Veronense, et S. Vigilii; monasterium Bergomense, et Mediolanense, S. Carpophori, et Astense.
 
 
-[0998B] {#pl.188.0998b}
+[998B] {#pl.188.998b}
 Sane nulli omnino hominum liceat conversos, aut monachos jam dicti monasterii seu etiam totius congregationis ausu temerario capere, vel captos retinere, seu aliquibus fatigationibus infestare. Porro fructuum vestrorum decimas, quas ubilibet propriis sumptibus, laboribusque colligitis, absque episcoporum contradictione, vel episcopalium ministrorum, seu etiam plebanorum, xenodochio vestro reddendas possidendasque, sancimus. Liceat etiam vobis clericos e saeculo fugientes, seu laicos, ad conversionem, absque cujuslibet interdictione, suscipere, et qui se devoverint in vestro coemeterio sepelire, et tam ipsorum, quam caeterorum fidelium oblationes sine aliorum ecclesiarum praejudicio recipere.
 
 
-[0998C] {#pl.188.0998c}
+[998C] {#pl.188.998c}
 Decernimus ergo, ut nulli omnino hominum fas sit idem monasterium temere perturbare, aut ei subditas ecclesias, vel possessiones auferre, minuere, seu temerariis vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum sustentatione concessa sunt, usibus omnimodis profutura. Si qua igitur in posterum ecclesiastica saecularisve persona, etc. Ego Anastasius, catholicae ecclesiae episcopus, subscripsi. Ego Imarus Tusculanus episcopus ss. Ego Manfredus presbyter cardinalis tituli S. Sabinae. Ego Aribertus presbyter cardinalis tituli S. Anastasiae. Ego Joannes presbyter cardinalis SS. Joannis et Pauli titulo Pamachii ss. Ego Otto diaconus card. S. Georgii ad Velum Aureum. Ego Guido diaconus S. Mariae in Porticu subscripsi. Ego Hyacinthus diaconus cardinalis S. Mariae in Cosmedin. Ego Gerardus diaconus cardinalis S. Mariae in Via Lata. Ego Oddo diaconus cardinalis S. Nicolai in Carcere ss.
 
 
-[0999A] {#pl.188.0999a}
+[999A] {#pl.188.999a}
 Datum Laterani, per manum Rolandi, S. R. E. presbyteri cardinalis et cancellari, X Kalendas Decembris, indictione II, Incarnationis Dominicae 1153, pontificatus vero domini Anastasii papae IV anno primo.
 
 ### VII. Episcopatus Aprutini fines, Ecclesiaeque possessiones, petente Guidone episcopo, confirmat. (Laterani, nov. 27.)(UGHELLI, Italia sacra, I, 357.)
 
 
-[0999B] {#pl.188.0999b}
+[999B] {#pl.188.999b}
 VII. Episcopatus Aprutini fines, Ecclesiaeque possessiones, petente Guidone episcopo, confirmat. (Laterani, nov. 27.)(UGHELLI, Italia sacra, I, 357.)
 ANASTASIUS episcopus, servus servorum Dei, ven. fratri GUIDONI Aprutinae Ecclesiae episcopo, ejusque successoribus canonice substituendis.
 Sicut injusta poscentibus nullus est tribuendus effectus, sed legitime desiderantium non est differenda petitio; tuis itaque, dilecte in Christo frater episcope, precibus annuentes ad perpetuam S. Aprutinae ecclesiae pacem et nobilitatem praesentis decreti stabilitate sancimus, ut universae parochiae fines (sicut a tuis praedecessoribus usque hodie possessi sunt) ita omnino tam tibi quam tuis successoribus in perpetuum conserventur. Qui videlicet fines a capite Vomani per ipsam summitatem montis, usque in rivum qui decurrit inter Asculanum comitatum, et Aprutinum, et per Carrufum, usque trans fluvium Tronti, ad confinium quod ibi decernitur usque in mare, et per maris usque in fluvium Vomani esse cernuntur, inter quos fines, quaecunque oppida, quaecunque villae, quaecunque plebes, quaecunque Ecclesiae sitae sunt, aut imposterum fuerint, sub tua et tuorum catholicorum successorum episcopali providentia et dispositione permaneant, et ex eis omnibus episcopalia vobis jura solvantur, tam in clericorum ordinationibus, et ecclesiarum consecrationibus, quam in redditu decimarum et oblationum, sive in correctionibus delinquentium. Sane illam monachorum pravam praesumptionem, quae (partim episcoporum absentia, partim eorum pervicacia) in Aprutinorum finibus inolevit, modo inhibemus, ut nec baptismum ulterius in monasteriis faciant, nec ad infirmorum unctiones de claustris suis progredi audeant, nec ad poenitentiam injungendam populares personas admittant, nec ab episcopo excommunicatos ad communionem, nec interdictos ad officia sacra suscipiant. Porro ecclesiam B. Mariae Matricem semper haberi (sicut hactenus habita est) et illic episcopalem decernimus sedem permanere, et tibi tuisque successoribus confirmamus quascunque possessiones, quaecunque bona eadem ecclesia in praesentiarum (juste et canonice) possidet, aut in futurum concessione pontificum, largitione regum, vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma tibi, tuisque successoribus et illibata permaneant; in quibus haec propriis duximus exprimenda vocabulis. Abbatiam S. Benedicti in Carrula, Abbatiam S. Mariae in Cataneto, Abbatiam S. Joannis in Pesula, Abbatiam S. Joannis in Scorcione, ecclesiam S. Flaviani, cum Castro, Portus, et omnibus pertinentiis suis, canonicam S. Sylvestri in Salino, Plebes S. Mariae in vico, S. Mariae in Vellete, S. Petri in Romano, S. Petri in Abrelio, S. Victorini in Canali, S. Mariae in Brazzano, S. Salvatoris in Pagliarolo, S Laurentii in Festiniano, S. Martini in Junipero, S. Mariae in Predi, S. Pauli in Ablata, S. Laurentii in Civitella, monasterium S. Sebastiani in Gomano, civitatem Interamnem, cum Vitica Carticula, Suburbium S. Flaviani, cum insula, Montonem, ripam de Tortoreto, et Lauro, medietatem Pretuli Lavaroni, Neretum, Turanum, Partem Gusberti in Oforiano, Terram filiorum Montacelli Gualterii, et Raynerii, Lucum, Collem vetulum, Rapinum, Mianum, Terrarum filiorum Albertionis, Forcellam, Capraficum, terram Canonis de Guictariis, podium scilicet Cantalupum, medietatem Germaniani, partem Bizini, civitellam Coloniam, partem de Gazino, et de tota terra S. Nicolai. Decernimus igitur, ut nulli omnino hominum liceat praefatam Ecclesiam temere perturbare, aut ejus possessiones auferre, vel ablatas detinere, vel injuste datas, suis usibus vindicare, minuere, vel temerariis vexationibus fatigare, sed omnia integra conserventur tam ejus quam clericorum, et pauperum usibus profutura (salva in omnibus Apostolicae sedis auctoritate). Si quis igitur in posterum Archiepiscopus, episcopus, imperator, aut rex, princeps, aut dux, comes, V. comes, judex, Castaldio, aut ecclesiastica saecularisve persona, hanc nostrae constitutionis paginam sciens, contra eam temere tentaverit, etc. Amen. Ego Anastasius catholicae Ecclesiae episcopus. Ego Gregorius presbyter cardinalis tit. S. Calixti. Ego Manfredus presb. card. tit. S. Sabinae. Ego Albertus presb. card. tit. S. Anastasiae. Ego Octavianus presb. card. S. Caeciliae. Ego Joannes presb. card. tit. SS. Jo. et Pauli Pamachii. Ego Centius presb. card. tit. S. Laurentii in Lucina. Ego Oddo diac. card. tit. S. Geor. ad velum Aureum. Ego Guido diac. cardin. tit. S. Mariae in Porticu. Ego Joannes diaconus card. tit. SS. Sergii et Bacchi.
@@ -1271,5 +1270,5 @@ Inter caetera in quibus divina pietas ministerium sacrosanctae Romanae cui, auct
 Datum Laterani IV Kalend. Decembris.
 
 
-[188] {#pl.188.188}
+[188] {#pl.188.188.2}
 Mendose titulum martyris irrepsisse conjicimus. Reliqua eadem sunt quae in Eugenii III privilegio pro iisdem canonicis. Vide Patrologiae tom. CLXXX, sub num. 456. Forte Gaufrido S. Bernardi notario. Willelmo hujus nominis secundo, qui ab anno 1117 ad 1165. Tolonensem episcopatum rexit, assumptus ex Massiliensi S. Victoris monasterio, ut patet ex hac epistola; id quod hactenus auctores Provinciae latuit. Vide Patrologiae tom. CLXXX, in Eugenio III, sub num. 581. Ipsissima verba sunt privilegii ab Innocentio II pro eadem Ecclesia dati. Vide Patrologiae tom. CLXXIX, sub num. 318. Bulla haec Anastasii, quamvis in notis chronologicis annum 1153 prae se ferat, tamen ad sequentem vulgarem 1154 spectat. Procul dubio indicant et pontificis maximi nomen et indictio secunda, quae hoc anno in cursu erat. Annus vero Florentinus nonnisi VIII Kalend. Aprilis, aut postea ordie batur, qui in hujus pontificis diplomatibus adhibitus fuit. Ut in bulla Callixti II papae. Vide Patrologiae t. CLXIII. Vide ibid. Nullam de hoc diplomate mentionem ingerunt neque Mabillonius in Annalib. Ord. S. Benedicti, neque Ugh. in Episcopis Eporediensibus. Ex eo instruimur antiquis temporibus illustriora monasteria congregationis formam habuisse ex plurimis quae sub jurisdictione sua habebant minoribus monasteriis. Subjiciuntur aliae ejusdem pontificis ad eumdem Bracarensem et Tarraconensem archiepiscopos, quibus gravissime illos arguit, se a Toletani archiepiscopi Hispaniarum primatis auctoritate subduxisse; tum ad Hyacinthum diaconum cardin. in Hispania legatum de iis archiepiscopis, qui Toletano ut primati parere detrectabant, ad officium revocandis. Eraclio qui anno 1155 litem composuit, uti videre est Biblioth. Sebusiana. Emendandae sunt hic notae chronologicae, et pro indictione XI legendum II, qui error inde forsitan profectus est, quod numerus II, qui in characteribus arithmeticis Romanis significat duo, undecim designet in notis arithmeticis Arabicis. Pro anno 1152 legendum quoque 1154, qui annus respondet indictioni secundae. Certe Anastasius IV non potuit munire privilegio sancti Eusebii abbatiam an. 1152, siquidem constat ipsum sancti Petri sedem non conscendisse ante annum 1153. Hic desinit Mozzagrugnius; qui reliquam diplomatis partem praetermisit. Hic postea fuit Alexander papa III.

@@ -1,17 +1,17 @@
 ---
-id: pl.055.3687
-sigla: pl.55.canon-vii
+id: pl.055.3687.la
+work: pl.055.3687
 title: "Canon VII"
-work: "Canon VII"
 creator: "Concilium Hispalense"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3687.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # Canon VII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Concilium Hispalense  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 Canon VII
 1270 CANON VII. Concilii Hispalensis secundi, tempore Sisebuti regis anno Christi DCXIX celebrati,

@@ -1,17 +1,17 @@
 ---
-id: pl.134.3307
-sigla: pl.134.admonition-on-the-life-of-st-arbogast
+id: pl.134.3307.la
+work: pl.134.3307
 title: "Admonition on the Life of St. Arbogast"
-work: "Admonition on the Life of St. Arbogast"
 creator: "Bollandiani"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134–1002A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3307.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Admonition on the Life of St. Arbogast
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Bollandiani  
 **Series**: PL 134  
 **Columns**: 134–1002A  
-
 [134] {#pl.134.134}
 Monitum
 MONITUM IN SEQUENTEM S. ARBOGASTI VITAM.(Bolland. tom. V Jun, p. 170.)

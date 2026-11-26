@@ -1,17 +1,17 @@
 ---
-id: pl.140.4456
-sigla: pl.140.forewarning
+id: pl.140.4456.la
+work: pl.140.4456
 title: "Forewarning"
-work: "Forewarning"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4456.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Forewarning
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: The Editors  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Praemonitio
 AD SEQUENTEM VITAM PRAEMONITIO.

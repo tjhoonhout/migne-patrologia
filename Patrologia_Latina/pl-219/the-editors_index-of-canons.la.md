@@ -1,17 +1,17 @@
 ---
-id: pl.219.3967
-sigla: pl.219.index-of-canons
+id: pl.219.3967.la
+work: pl.219.3967
 title: "Index of canons"
-work: "Index of canons"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219–1212"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3967.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219–1212  
-
 [219] {#pl.219.219}
 Index canonum
 CXVI, INDEX CANONUM OMNIUM QUI IN PATROLOGIAE LATINAE CURSU CITANTUR, JUXTA LITTERAM CUJUSQUE CANONIS INITIALEM ALPHABETICE ORDINATUS.

@@ -1,17 +1,17 @@
 ---
-id: pl.166.4906
-sigla: pl.166.letters-and-diplomas
+id: pl.166.4906.la
+work: pl.166.4906
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Frederick of Cologne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4906.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Frederick of Cologne  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Epistolae et diplomata
 FRIDERICI COLONIENSIS ARCHIEPISCOPI EPISTOLAE ET DIPLOMATA(D. MARTENE, ampl. Collect. I, 661, 674, 681)
@@ -85,5 +84,5 @@ Reverendissimo 10 cultuque almifluae religionis sincerissimo BRUNONI sanctae Tre
 Decreta sanctorum trecentorum octo decem Patrum Nicaeae constitutorum saluberrima servantes, Deo dignam piamque paternitatem vestram canonice aggredimur, et sub nomine formatae epistolae reverenter vestram sanctitatem adimus, vobis videlicet intimando quia praesenti cuidam diacono nostro nomine BALDUINO has dimissorias dedimus litteras, quem in vestra dioecesi canonice educatum, de ordine clericatus ad diaconatus proveximus gradum, ut his canonicis munitus apicibus cum nostra licentia ei in vestra parochia sub defensione ac regimine vestrae charae dilectionis degere liceat, et ut eum si morum probitas et doctrinae dignitas suppetit, ad presbyteratus ordinem promoveatis fideliter annuimus, illumque in sinu sanctae matris Ecclesiae canonice fovendum ad regendum vobis committimus. Hanc ergo epistolam Graecis litteris hinc inde munire decrevimus, et annulo nostrae Ecclesiae bullare censuimus. Christus pastorum Princeps fraternitatem vestram ad custodiam sui gregis diu conservare dignetur incolumen. I XL VIII I. [DCCC DCCC, CCC].
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Majori praeposito, qui postea Trajecti fuit episcopus. Hic Alexander, ut supra vidimus, mortuo Otberto pecunia episcopatum obtinere voluerat, quem, extincto veneno S. Friderico, iterum ambivit; sed Deus, qui superbis resistit, humilibus autem dat gratiam, non Alexandrum ambitiosum, sed Alberonem humilem, Metensem primicerium, Godefridi ducis Lovaniensis fratrem, in sede Leodiensi sublimavit. Hic corrigendus Brusthemius, qui inter perfidos fautores Alexandri Henricum archidiaconum numerat et Repponem sive Stepponem. Hujus loco legendum forte Emmonem, qui ibidem inter Fredericianos collocatur. Rodulphum S. Trudonis et Heribrandum S. Laurentii Leodiensis. Monasterium ordinis S. Benedicti duabus horis ab urbe Aquisgrano distans, fundatum a Benedicto abbate Anianensi, Ludovici Pii imperatoris confessore, in quo S. Cornelii papae caput asservari creditur. Moguntina nationali anni 888, qua scilicet cautum est: Ne ecclesiae antiquitus constitutae, decimis aut aliis possessionibus priventur, et novis oratoriis attribuantur. Ea in synodo confirmata Corbeiensium et Herivordensium privilegia solemni decreto, cui subscripsere cum Williberto Coloniensi episcopi novemdecim. Horum nomina quia nec a Labbeo et Cossartio in Conciliis generalibus, nec a Sirmundo, Serrario et aliis reperta sunt, ex ipso decreto in Annalibus Paderbornensibus edito hic producimus. Fulco Rhemensis, Willibertus Agrippinensis, Thiadmarus Salzburgensis, Redbodo Trevirensis, Joannes Rothomagensis archiepiscopus, Hildegrimus Halberstadiensis episcopus, Adalcarius Hamaburgensis archiepiscopus, Arn. Virtzburgensis, Liawardus Vercellensis, Rodbertus Metensis, Adalhelmus Wurmacensis, Godethaneus Spirensis, Wicbertus Hildine sheimensis, Deth. Virdunensis, Dodilo Cameracensis, Honoratus Belvacensis, Herdilo Noviomagensis, Balthramnus Stratzburgensis, Waldo Frisingensis, Thiadulphus Curacensis episcopi. Id est monasterio Graffchatensi, quod in honorem S. Alexandri conditum est. Id est de ecclesia cathedrali S. Petro dicata, quae hactenus domus Gallice le Dôme vocatur. Hinc emendabis Bucelinum in Germania sacra, qui administrationis Gerardi abbatis S. Pantaleonis initium consignat anno 1138. Nam cum Fridericus archiepiscopus, hujus diplomatis conditor, obierit anno 1131, praevertendum est necessario initium abbatialis dignitatis Gerardi. Reverendissimo. In hac epistola non reperiuntur numeri in fine apponi soliti, inscitia haud dubie scriptoris. Etenim duplex est ordo numerorum in formulis antiquis litterarum ejuscemodi, ut patet in exemplis, tomo II Concil. Gal. a Sirmundo relatis. Primus exprimit litteras verbi ΑΜΗ Ν Graece scripti. Secundus ordo, summam numerorum tam communium quam propriorum cujusque epistolae formatae: uterque ordo in epistola Friderici vitiatus apparet, uti et quinque elementa Graeca, postremo ordine in apographo subjecta, quae hic prae formarum typographicarum defectu reddere nequimus. Erant autem, primo duplex nota, ea quae ab antiquis ennacos dicitur, signatque numerum nongentesimum; tum litterae Τ, Π, et Σ, seu C, sic enim antiquitus pingebatur. Attamen ex regulis formatarum hae subscribi debuerant litterae: Φ, Ρ, Λ, Ο; nimirumΦ, pro prima littera scribentis Frederici; Ρ, pro secunda Brunonis cui scribitur; Λ, pro tertia accipientis Balduini: Ο, pro quarta civitatis Coloniensis de qua scribitur. Et si quinta esset adhibenda, eratΕ , pro quinta civitatis Treverensis, ad quam scribitur. Quibus omnibus addenda erat indictio.

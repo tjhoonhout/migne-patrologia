@@ -1,17 +1,17 @@
 ---
-id: pl.205.8144
-sigla: pl.205.notice-on-odo-of-toul
+id: pl.205.8144.la
+work: pl.205.8144
 title: "Notice on Odo of Toul"
-work: "Notice on Odo of Toul"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 205"
+authority-type: father
+edition: "PL 205"
 columns: "205"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8144.xml)"
 status: current
-anchors: "sigla.reference — {#pl.205.colN}"
+anchors: "migne-column — {#pl.205.colN}"
 ---
 
 # Notice on Odo of Toul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.205.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 205  
 **Columns**: 205  
-
 [205] {#pl.205.205}
 Notitia
 NOTITIA( Gall. Christ. Nov., t. XIII, p. 1004.)

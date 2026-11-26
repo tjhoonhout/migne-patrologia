@@ -1,17 +1,17 @@
 ---
-id: pl.160.8636
-sigla: pl.160.historical-notice-on-john-marsicanus
+id: pl.160.8636.la
+work: pl.160.8636
 title: "Historical notice on John Marsicanus"
-work: "Historical notice on John Marsicanus"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8636.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Historical notice on John Marsicanus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Notitia historica
 NOTITIA HISTORICA IN JOANNEM(UGHELLI, Italia Sacra, I, 230.)

@@ -1,25 +1,24 @@
 ---
-id: pl.212.7191
-sigla: pl.212.report-of-a-remarkable-miracle
+id: pl.212.7191.la
+work: pl.212.7191
 title: "Report of a Remarkable Miracle"
-work: "Report of a Remarkable Miracle"
 creator: "Odo de Soliaco"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 212"
-columns: "212–0093A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 212"
+columns: "212–93A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7191.xml)"
 status: current
-anchors: "sigla.reference — {#pl.212.colN}"
+anchors: "migne-column — {#pl.212.colN}"
 ---
 
 # Report of a Remarkable Miracle
 
 **Author**: Odo de Soliaco  
 **Series**: PL 212  
-**Columns**: 212–0093A  
-
+**Columns**: 212–93A  
 [212] {#pl.212.212}
 Relatio insignis miraculi
 RELATIO Insignis miraculi, tempore Odonis Parisiensis episcopi, meritis beatae Genovefae patrat super exundatione Sequanae, urbi Parisiorum excidium minitantis. (Anno 1206.) Gall. Christ., VII, Instrum. 228, ex Labbei Biblioth. nov. mss., I, 662.
@@ -27,5 +26,5 @@ RELATIO Insignis miraculi, tempore Odonis Parisiensis episcopi, meritis beatae G
 Gloriosus Deus in sanctis suis, qui in abundantia delictorum gratiae suae ostendit superabundantiam, et in flagellis populi sui non tantum suam, sed et sanctorum suorum manifestavit gloriam. Gloria haec et misericordia Dei saepius et saepius manifestata est in oculis suis, in flagellis regni Francorum, et in miraculis B. virginis Dei dilectae Genovefae. Unde est propositum nostrum de his quae oculis nostris vidimus, veritati testimonium perhibere, ut simus ex ejus discipulis, qui est « via, veritas et vita (Joan. XIV) : » via in exemplo, veritas in promisso, vita in praemio.
 
 
-[0093A] {#pl.212.0093a}
+[93A] {#pl.212.93a}
 Anno igitur Verbi incarnati 1206, indictione IX, mense Dec., flagellavit Deus regnum Francorum vehementi inundatione pluviarum et impetu fluminum proprios fines et margines excedentium, ita ut in diluvio aquarum multarum arbores excelsae stirpitus everterentur, et terrae nascentia radicitus evellerentur; aedificia quoque civitatum, oppidorum et villarum funditus subverterentur. Inter caetera totius regni incommoda civitas Parisiensis, omnium civitatum regni caput et domina, tanto impetu Sequanae fluvii proprios fines excedentis ab ipsis fundamentis concussa est, ut inundatione facta civitati illi navigio opus esset transeuntibus per vicos et plateas civitatis, aedificia quoque illius vel ex parte subversa essent, vel ex majori parte stantia crebris aquarum inundationibus et eluvionibus fluctuum minarentur excidium. Pons etiam lapideus, qui respectu majoris pontis ejusdem urbis Parvus appellatur, tanto impetu aquarum impulsus et conquassatus ruinam promittebat. Videres in ipso ponte apertissimas ruinas et amplissimas, caementum demolitum, lapides disjunctos ab invicem, et ipsum pontem ruinosum, et in proximo ruiturum sicut aquae superficies quae a vento agitabatur assidua collisione undarum fluminis huc et illuc fluitantium. Desolata erat civitas plena divitiis, sedebat in tristitia domina provinciarum: « sacerdotes ejus gementes, virgines ejus squalidae, et ipsa oppressa amaritudine, nec erat qui consolaretur eam ex omnibus charis ejus (Thren. I) . » Unica spes populo periclitanti post Deum, et B. ejus Genitricem Mariam, erat in B. V. Genovefa per cujus beneficia memoria tenax populum specialiter Parisiensem subjectum eidem virgini reddidit et devotum. Una vox populi, unus clamor omnium, una petitio singulorum, ut egrederetur B. virgo Genovefa de loco sancto suo, et praesentia sua tueretur populum supplicantem et gementem, et pereunti subveniat civitati, ne involvatur justus cum injusto, et pius cum impio. Opponat se murum pro gente sua, frangat iram Dei supplicatione humili, suis precibus Dei impetret misericordiam, ut misericors Deus remittat offensam, et imperet ventis, et aquis, et fiat tranquillitas magna. Supplicante igitur episcopo Odone et clero et populo, parata solemni processione, delatis ad ecclesiam nostram sanctorum reliquiis, egressa est B. virgo Genovefa de loco sancto suo, et praecedentibus sanctorum reliquiis praecedebat S. Genovefa populum suum tanquam columna ignis in nocte adversitatis. Venimus itaque ad Parvum Pontem civitatis lapideum, ubi non erat declinare ad dextram neque ad sinistram, sed per medium pontem iter erat. Praecedente quondam arca testamenti populus Israel per medium Jordanis sicco pede pertransiit; praecedente etiam B. Gen. cum Sanctorum reliquiis per pontem confractum et ruinae proximum, subsecutus est eam universus populus imminenti periculo inundantium aquarum, et pontis per collisionem aquarum fluctuantis, sub ejus securus protectione. Moyses transituro populo Israelitico aquas maris divisit; B. vero virgo Genovefa cum populo Parisiensi super intumescentes aquas fluminis pertransiit, non tam a ponte fracto sustentata, quam ipsum pontem sustentans protectione divina. Ingrediente tandem B Genovefa eccles. S. Mariae in Paris. urbe sitam, continuo, sicut audivimus ita et vidimus in civitate Dei virtutum venientes de monte sancto ejus, omnia in adventu ejus prius commota, et pacifica et sedata fuerunt. Civitas ipsa, prius a fundamentis concussa et commota, tranquilla fuit et quieta; populus ipse gravissime ante afflictus in laudem B. Genovefae respirabat, et sicut scriptum est quasi species electri apparuit in populo per praesentiam B. Virginis et certissimam spem divinae consolationis. Videntes quasi in rubo Moysi flammam ignis sine adustione, quia populus Domini flagellatus illuminabatur ad scientiam; et cum sol occidisset super eos. quaerebant eum et diluculo veniebant ad eum. Hujus rei testis est populus Parisiensis, quod ab illa die; quae Sabbatum erat, in qua S. Genovefa super intumescentes undas fluminis pertransiit; aquae abeuntes decrescebant, usquequo Sequana fluvius intra alveum suum se collegit, et ab ipsa die non pluit Dominus super terram, donec plene desiccata est terrae superficies. Tandem pacificatis omnibus et spem salutis in praesentia virginis concipientibus, reversa est B. virgo subsequente universo populo per pontem fractum et vacillantem, cujus ruina differebatur, donec B. virgini ad propria revertenti mirabile et memorabile exhiberet obsequium. Mirandis plus miranda succedent: postquam enim B. Genovefa ad propria est reversa, et sua in sede solemniter, ut decuit, collocata, et populus qui eam comitabatur ad propria rediit, vix transacto dimidiae horae spatio, scilicet in noctis crepusculo, Parvus Pons corruit, et qui paulo ante ruinosus populum transeuntem sustinuit, populo transacto, nemine laeso vel submerso, corruens, praecedentis miraculi indicium fuit et testimonium. B. igitur virginis laudibus ascribendum est quod pons confractus et ruinosus ipsam D. virginem et universum populum transeuntem sustinere potuit et quod post transitum ejusdem virginis totiusque populi nemine laeso corruit. Insuper quod Sequana tumens ejus virtute seipsam retraxit et restrinxit, quod tanta etiam subsecuta est temporis serenitas, quod meritis S. Genovefae, gratia Dei contulit ad salutem populi Parisiensis, ad civitatis ejusdem et totius patriae liberationem, ad gloriam divinam, ad honorem B. Genovefae, cujus suffragiis ab omnibus periculis liberantur qui digne ejus memoriam venerantur: miremur ergo miraculum, veneremur mysterium, adoremus Deum, ad aeternae vitae suspiremus praemium. Amen.

@@ -1,17 +1,17 @@
 ---
-id: pl.128.1181
-sigla: pl.128.fragment-of-the-pontifical-catalogue
+id: pl.128.1181.la
+work: pl.128.1181
 title: "Fragment of the pontifical catalogue"
-work: "Fragment of the pontifical catalogue"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 128"
+authority-type: father
+edition: "PL 128"
 columns: "128"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1181.xml)"
 status: current
-anchors: "sigla.reference — {#pl.128.colN}"
+anchors: "migne-column — {#pl.128.colN}"
 ---
 
 # Fragment of the pontifical catalogue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.128.colN}"
 **Author**: Uncertain author  
 **Series**: PL 128  
 **Columns**: 128  
-
 [128] {#pl.128.128}
 Fragmentum Catalogi pontificalis
 FRAGMENTUM CATALOGI PONTIFICALIS IN VIGILIO DESINENS. Nunc iterum prodit ex cod. Veron. mirae antiquitatis, una cum mutila narratione rerum quae falso jactabantur de Anastasio papa, ac Vita B. Symmachi, a schismaticorum factione confictis, opera Festi patricii, aliorumve Laurentio antipapae faventium; quae omnia ex parte tantum ediderat Franciscus Blanchinus patruus meus tom. III Anast. Bibl.
@@ -45,5 +44,5 @@ LVIX. Silverius sedit menses novem.
 LX. Vigilius sedit annos decem et octo, menses duo, dies novem. Moritur in Syracusis secunda feria, nocte, septimo Idus Junias, indictione tertia 1 .
 
 
-[128] {#pl.128.128}
+[128] {#pl.128.128.2}
 Hic ergo Catalogus scriptus est anno 555.

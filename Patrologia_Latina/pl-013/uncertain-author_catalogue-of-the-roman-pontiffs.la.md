@@ -1,17 +1,17 @@
 ---
-id: pl.013.859
-sigla: pl.13.catalogue-of-the-roman-pontiffs
+id: pl.013.859.la
+work: pl.013.859
 title: "Catalogue of the Roman Pontiffs"
-work: "Catalogue of the Roman Pontiffs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/859.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Catalogue of the Roman Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Catalogus Romanorum Pontificum
 CATALOGUS ROMANORUM PONTIFICUM.
@@ -40,7 +39,7 @@ SIXTUS annis decem, mensibus tribus, diebus viginti uno. Fuit temporibus Hadrian
 TELESPHORUS annis undecim, mensibus tribus, diebus tribus. Fuit temporibus Antonini Macrini, a Consulatu Titiani et Gallicani, usque Caesare et Balbino.
 
 
-[0449] {#pl.13.0449}
+[449] {#pl.13.449}
 HYGINUS annis duodecim, mensibus tribus, diebus sex. Fuit temporibus Veri, a Consulatu Gallicani et Veteris, usque Praesente et Rufino.
 ( Deest hic Anicetus cui dant annos pene octo. )
 PIUS annis viginti, mensibus quatuor, diebus viginti uno. Fuit temporibus Antonini Pii, a Consulatu Clari et Severi, usque duobus Augustis. Sub hujus Episcopatu frater ejus Hermes librum scripsit, in quo mandatur, contineturque quod ei praecepit Angelus, cum venit ad eum in habitu pastoris.
@@ -55,7 +54,7 @@ ANTEROS mense uno, diebus decem. Dormit III. Nonas Januarii, Maximo et Africano 
 FABIANUS annos quatuordecim, mensem unum, dies decem. Fuit temporibus Maximini, et Gordiani, et Philippi. A Consulatu Maximini et Africani, usque Decio II, et Grato. Passus XII. Kalendas februarii. Hic regiones divisit Diaconibus: et multas fabricas per coemeteria fieri jussit. Post passionem ejus, Moyses et Maximus Presbyteri, et Nicostratus Diaconus comprehensi sunt, et in carcerem missi. Eo tempore supervenit Novatus ex Africa; et separavit de Ecclesia Novatianum, et quosdam confessores, postquam Moyses in carcere defunctus est, qui fuit ibi menses undecim, dies undecim.
 
 
-[0451] {#pl.13.0451}
+[451] {#pl.13.451}
 CORNELIUS annos duos, menses tres, dies decem. A Consulibus Decio IV. et Decio II. usque Gallo et Volusiano. Sub Episcopatu ejus Novatus extra Ecclesiam ordinavit Novatianum in urbe Roma, et Nicostratum in Africa. Hoc facto, Confessores qui se separaverunt a Cornelio, cum Maximo Presbytero, qui cum Moyse fuit, ad Ecclesiam sunt reversi; post hoc Centumcellis expulsi. Ibi cum gloria dormitionem accepit.
 LUCIUS annos tres, menses octo, dies decem. Fuit temporibus Galli et Volusiani, usque Valeriano III, et Gallieno II. Hic exul fuit, et postea nutu Dei incolumis ad Ecclesiam reversus est 6 , tertio Nonas Martias, Consulibus SS.
 STEPHANUS annos quatuor, menses duos, dies viginti unum. Fuit temporibus Valeriani et Gallieni, a Consulatu Volusiani et Maximini, usque Valeriano III et Gallieno II.
@@ -67,7 +66,7 @@ CAIUS annis duodecim, mensibus quatuor, diebus septem. Fuit temporibus Cari et C
 MARCELLINUS annis octo, mensibus tribus, diebus viginti quinque. Fuit temporibus Diocletiani et Maximiani, ex die pridie Kalendas Julias: a Consulibus Diocletiano VI, et Constantio II, usque in Consulatum Diocletiani IX, et Maximiani VIII. Quo tempore fuit persecutio et cessavit Episcopatus annis VII 7 , mensibus VI, diebus XXV.
 
 
-[0453] {#pl.13.0453}
+[453] {#pl.13.453}
 MARCELLUS anno uno, mensibus septem. diebus viginti. Fuit temporibus Maxentii, a Consulatu X et Maximiano 8 , usque post Consulatum X, et septimum.
 EUSEBIUS menses quatuor, dies sedecim, a XIV. Kalendas Maias, usque in diem XVI Kalendas Septembris.
 MILTIADES annis tribus, mensibus sex, diebus novem, ex die sexto Nonas Julias, a Consulatu Maximiano VIII solo; quod fuit mense septembri, Volusiano et Rufino, usque in III Idus Januarii, Volusiano et Anniano Consulibus.
@@ -81,7 +80,7 @@ LIBERIUS fuit temporibus Constantii, ex die XI. Kal. Junias, in diem. . . . . . 
 LECTIO P. GOTOFREDI HENSCHENII. Acta Sanctor. Aprilis, tom. I.-- Diatriba praeliminaris in Catalogos veteres Rom. Pontificum, ex antiquissimis codicibus MSS. acceptos, pag. 4.
 
 
-[0447] {#pl.13.0447}
+[447] {#pl.13.447}
 Imperante Tiberio Caesare passus est Dominus noster Jesus Christus, duobus Geminis Consulibus, VIII Kalendas Aprilis, et post ascensum ejus, Beatissimus Petrus Episcopatum suscepit. Ex quo tempore per successionem dispositum, quis Episcopus, et quot annis praefuit, vel quo imperante.
 Petrus annis viginti quinque, mense uno, diebus novem. Fuit temporibus Tiberii Caesaris, et Caii, et Tiberii Claudii, et Neronis; a Consulatu Vinicii et Longini, usque Nervae et Vestini. Passus autem cum Paulo die tertia Kalendas Julias. Consulibus supradictis, imperante Nerone.
 Linus annis duodecim, mensibus quatuor, diebus decem. Fuit temporibus Neronis a Consulatu Saturnini et Scipionis usque Capitone et Rufo.
@@ -94,7 +93,7 @@ Sixtus annis decem, mensibus tribus, diebus viginti uno. Fuit temporibus Hadrian
 Telesphorus annis undecim, mensibus tribus, diebus tribus. Fuit temporibus Hadriani, a Consulatu Titiani et Gallicani, usque Caesare et Balbino.
 
 
-[0449] {#pl.13.0449}
+[449] {#pl.13.449.2}
 Hyginus, annis duodecim, mensibus tribus, diebus sex. Fuit temporibus. . . . . . . . .
 Anicetus annis . . . . . a Consulatu Gallicani et Veteris, usque Praesente et Rufino.
 Pius annis XV, mensibus IV, diebus XX. Fuit temporibus Antonini Pii, a Consulatu Clari et Severi usque duobus Augustis. Sub hujus Episcopatu frater ejus Hermes librum scripsit, in quo mandatur contineturque quod ei praecepit Angelus, cum venit ad eum in habitu pastoris.
@@ -109,7 +108,7 @@ Anteros mense uno, diebus decem. Dormit III Nonas Januarii, Maximino et Africano
 Fabianus annos quatuordecim, menses undecim, dies decem. Fuit temporibus Maximini et Gordiani et Philippi, a Consulatu Maximini et Africani, usque Decio II et Grato. Passus XIII Kalend. Februarii. Hic regiones divisit Diaconibus, et multas fabricas per coemeteria fieri jussit. Post passionem ejus, Moyses et Maximus Presbyteri et Nicostratus Diaconus comprehensi sunt, et in carcerem missi. Eo tempore supervenit Novatus ex Africa, et separavit de Ecclesia Novatianum et quosdam confessores, postquam Moyses in carcere defunctus est: qui fuit ibi menses undecim, dies undecim.
 
 
-[0451] {#pl.13.0451}
+[451] {#pl.13.451.2}
 Cornelius annos duos, menses tres, dies decem, a Consulibus Decio II et Decio, usque Gallo et Volusiano. Sub Episcopatu ejus Novatus extra Ecclesiam ordinavit Novatianum in urbe Roma, et Nicostratum in Africa. Hoc facto, Confessores qui se separaverunt a Cornelio, cum Maximo Presbytero, qui cum Moyse fuit, ad Ecclesiam sunt reversi. Post hoc Centumcellis expulsus, ibi cum gloria dormitionem accepit.
 Lucius annos tres, menses octo, dies decem. Fuit temporibus Galli et Volusiani, usque Valeriano III et Gallieno II. Hic exul fuit et postea nutu Dei ad Ecclesiam reversus. (Decessit) Tertio nonas Martii, Consulibus suprascriptis.
 Stephanus annos quatuor, menses duos, dies viginti unum. Fuit temporibus Valeriani et Gallieni, a Consulatu Volusiani et Maximini, usque Valeriano III et Gallieno II.
@@ -121,7 +120,7 @@ Caius annos duodecim, mensibus quatuor, diebus septem. Fuit temporibus Cari et C
 Marcellinus annis octo, mensibus tribus, diebus viginti quinque. Fuit temporibus Diocletiani et Maximiani, ex die pridie Kalendas Julias, a Consulibus Diocletiano VI et Constantio II, usque in Consulatum Diocletiani IX et Maximiani VIII. Quo tempore fuit persecutio et cessavit Episcopatus annos IV, mensibus sex, diebus viginti quinque.
 
 
-[0453] {#pl.13.0453}
+[453] {#pl.13.453.2}
 Marcellus anno uno, mensibus septem, dies viginti. Fuit temporibus Maxentii a Consulatu (Maximiani Herculei) X et Maximiani (Galerii) VII, usque post Consulatum X et VII.
 Eusebius menses quatuor, dies sedecim, a XIV Kalend. Maias usque in diem XVI Kalendas Septembris.
 Miltiades annis tribus, mensibus sex, diebus novem 10 , et die sexto Nonas Julias, a Consulatu Maximiano VIII solo, quod fuit mense Septembri, Volusiano et Rufino, usque in III Idus Januarii, Volusiano et Aniano Coss.
@@ -134,7 +133,7 @@ Liberius fuit temporibus Constantii, ex die XI Kalendas Junias, in diem. . . . .
 LECTIO EMMANUELIS SCHELSTRATII. Antiquitas Ecclesiae illustrata, tom. I, pag. 402.
 
 
-[0448] {#pl.13.0448}
+[448] {#pl.13.448}
 Juxta antiquiorem catalogum Biblioth. Caesareae, ad MS. exemplar et editionem Cuspiniani.
 Imperante Tiberio Caesare, passus est Dominus noster Jesus Christus duobus Geminis Consulibus, VIII Kal. Aprilis, et post ascensum ejus Beatissimus Petrus Episcopatum suscipit. Ex quo tempore per successionem dispositum, quis Episcopus, quot annis praefuit, vel quo imperante.
 Petrus annis 25, mense 1, diebus 9. Fuit temporibus Tiberii Caesaris, et Caii, et Tiberii Claudii, et Neronis a Consulatu Vinicii et Longini, usque Neronis et Veteris: passus autem cum Paulo die 3. Kal. Julias, Consulibus suprascriptis, imperante Nerone.
@@ -149,7 +148,7 @@ Sixtus annis decem, mensibus tribus, diebus viginti uno. Fuit temporibus Hadrian
 Telesphorus annis undecim mensibus tribus, diebus tribus. Fuit temporibus Antonini Macrini 11 , a Consulatu Titiani et Gallicani, usque Caesare et Albino.
 
 
-[0450] {#pl.13.0450}
+[450] {#pl.13.450}
 Hyginus annis duodecim, mensibus tribus, diebus sex. Fuit temporibus 12 . . . . . . . . .
 Anicetus annis. . . . . a Consulatu Gallicani et Veteris, usque Praesente et Rufino.
 Pius annis viginti, mensibus quatuor, diebus viginti uno. Fuit temporibus Antonini Pii, a Consulatu Clari et Severi, usque duobus Augustis. Sub hujus Episcopatu frater ejus Hermes librum scripsit, in quo mandatum continetur quod ei praecepit Angelus, cum venit ad eum in habitu pastoris.
@@ -164,7 +163,7 @@ Anteros mense uno, diebus decem. Dormit III Nonas Januarii, Maximino et Africano
 Fabianus annos quatuordecim, mensem unum, dies decem. Fuit temporibus Maximini, et Gordiani, et Philippi, a Consulatu Maximini et Africani, usque Decio II et Grato. Passus XIII. Kal. Februarias. Hic regiones divisit Diaconibus, et multas fabricas per coemeteria fieri jussit. Post passionem ejus, Moyses et Maximus Presbyteri et Nicostratus Diaconus comprehensi sunt et in carcerem sunt missi. Eo tempore supervenit Novatus ex Africa, et separavit de Ecclesia Novatianum, et quosdam Confessores, postquam Moyses defunctus est, qui fuit ibi menses undecim, dies undecim.
 
 
-[0452] {#pl.13.0452}
+[452] {#pl.13.452}
 Cornelius annos duos, menses tres, dies decem, a Consulibus Decio IV et Decio II usque Gallo et Volusiano. Sub Episcopatu ejus Novatus extra Ecclesiam ordinavit Novatianum in urbe Roma, et Nicostratum in Africa. Hoc facto, confessores qui se separaverunt a Cornelio cum Maximo Presbytero, qui cum Moyse fuit, ad Ecclesiam sunt reversi. Post hoc Centumcellis expulsus, ibi cum gloria dormitionem accepit.
 Lucius annos tres, menses octo, dies decem. Fuit temporibus Galli et Volusiani, usque Valeriano III et Gallieno II. Hic exul fuit, et postea nutu Dei, incolumis ad Ecclesiam reversus est. Decessit 3 Nonas Martii, Coss. suprascriptis.
 Stephanus annos quatuor, menses duos, dies viginti unum. Fuit temporibus Valeriani et Gallieni, a Consulatu Volusiani et Maximini, usque Valeriano III et Gallieno II.
@@ -176,7 +175,7 @@ Caius annis XII, mensibus IV, diebus VII. Fuit temporibus Cari et Carini ex die 
 Marcellinus annis octo, mensibus tribus, diebus viginti quinque. Fuit temporibus Diocletiani et Maximiani, ex die pridie Kalendas Julias, a Consulibus Diocletiano VI, et Constantio II, usque in Consulatum Diocletiani IX et Maximiani VIII. Quo tempore fuit persecutio et cessavit Episcopatus annos VII 14 , mens. VI, dies XXV.
 
 
-[0454] {#pl.13.0454}
+[454] {#pl.13.454}
 Marcellus anno I, mensibus VI, diebus XX. Fuit temporibus Maxentii a Consulatu Maximiani Herculei X et Maximiani Galerii VII, usque post Consulatum X et VII.
 Eusebius menses IV, dies XVI, a XIV Kalendas Maii, usque in diem XVI Kalendas Septembris.
 Miltiades annis tribus, mensibus sex, diebus octo, a die sexto Nonas Julias, a Consulatu Maximiano VIII solo, quod fuit mense Septembri, Volusiano et Rufino, usque in III Idus Januarii, Volusiano et Aniano Consulibus.
@@ -186,5 +185,5 @@ Julius annos quindecim, mensem unum, dies undecim. Fuit temporibus Constantini, 
 Liberius fuit temporibus Constantini, ex die XI Kalend. Junias, in diem. . . . a Consulibus Constantio V, et Constantio Caesare.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 The following versions of the Catalogus ( Lectio Aegidii Boucherii , Lectio P. Gotofredi Henschenii and Lectio Emmanuelis Schelstratii ) are printed in parallel in Migne. Ms. meus habet Nervae et Veri. Ms. Aristus. Forte Aeliano. Cuspinianus legit: Pontianus: credo melius. Videtur hic deesse Decessit. Videtur hic legendum III, ex consulum serie, quae tamen hic confusa. Videtur hic de esse VII. Alii legunt. IX, et Maximiano. An defunctus? Al. Octo verum in Cod. Caesareo habetur ut nos edidimus. Loco Antonini Macrini legunt Henschen. et Papebrochius: Hadriani; cum tamen in ms. Codice habeatur ut nos hic edimus. Lacunae in Hygino et Aniceto reperiuntur in ms. Caesareo, quae tamen ex secundo catalogo suppleri possunt, utpote cujus auctoris temporibus in ms. Cod. exstabant, ex quo Imperatorum et consulatuum notas colligere licet. Lacuna Catalogi in Sotere suppleri posset ex ms. Caesareo, in quo habetur: Temporibus Antonini et Commodi, a Consulatu Veri et Herenniani, usque Paterno et Bradua. Verum vitio librarii, Consulatus hic aliunde in ms. irrepsit. Papebrochius legit: ann. IV, menses VI, dies XXV;

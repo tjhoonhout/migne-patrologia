@@ -1,17 +1,17 @@
 ---
-id: pl.171.6714
-sigla: pl.171.on-the-ornaments-of-words
+id: pl.171.6714.la
+work: pl.171.6714
 title: "On the Ornaments of Words"
-work: "On the Ornaments of Words"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6714.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Ornaments of Words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De ornamentis verborum
 MARBODUS DISCIPULO SUO. DE ORNAMENTIS VERBORUM.
@@ -199,5 +198,5 @@ EPILOGUS.
 Haec tibi de multis, ne multa forent onerosa, 1596 Primum pauca dedi, quasi fercula deliciosa, Singula distinguens, facili brevitate notavi. Quae quo plana forent, magis haec placitura putavi. Si gustata placent, et adhuc gustanda petuntur, Caetera quae restant, me dispensante dabuntur. Sed prius haec debes studio versare frequenti, Ut velut his vacuae committas caetera menti. Interea tanquam speculum, formamque poetae, Verum naturas qui scribere vultis habete, Cujus ad exemplar, veluti qui pingere discit, Aptet opus primum quisquis bene fingere gliscit. Ars a natura, ratione vocante 32 , profecta, Principii formam proprii rotinere 33 laborat. Ergo qui laudem sibi vult scribendo parare, Sexus, aetates, affectus, conditiones 34 , Sicut sunt in re 35 , studeat distincta referre. Haec spernens Baius 36 , haec servans fiet Homerus.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Sic etiam Becc.; sed ed. Redonen. habet praetitulavi, ut et Andeg. Becc., continentur ab uno eodemque. Audeg., continentur ab uno usque eoaem. + in codice ms. bibliothecae urbis Turonicae no 164 antiq. et 117 mod. post hos binos versiculos leguntur sequentes: + Suscipe dulcis ave quo nomen vertitur Evae, Scala poli fies, Virgo Deum pariens. Christi praeco pia gaudet veniente Maria, Congerat alvus eum, sentit adesse Deum. Mundi peccato Deus infans vagit in arcto Quo per eum redeas, ampla poli teneas. Hic desunt duo versus, qui sunt in ms. Beccensi. Becc., continentur. Hic articulus deest in Andegavensi, habetur autem in Beccensi et in edit. Red. Sic Becc. sed ed. Red., sed taedet mortis amarae Andegav. et Red., sanguine. Becc., defectorum, rectius Andegav. et Red., defunctorumque. Becc., acutus. In Andegavensi deest exemplum hujus praecepti et praeceptum sequentis exempli; utraque autem sunt in Beccensi, sicut in Gemmeticensi. And., Becc. et Red., An metues. Andeg. et Becc., res breviter. Andeg. et Becc., At nil tibi, quod rectius. Andeg., et Becc., caesa. Andeg. et Becc., consumptus es. Andeg. et Becc., efferuntur. And., faciet. And., promis. Beccensis, Miracrimium. Andeg., Miracocinium. Hic versus additus est ex Andeg. et Becc. et Red. Sequentia desunt in Andeg.; exstant autem in hoc Gemmet., Becc. et Redon. edit. f. profanda. Becc. et Red., forte. Becc., concessum. Becc., hunc. Becc., Red., Quis enim. Becc., juventus, sed mendose. Becc., Amplificari, aut miseratione ejusdem unius, sed mendose. Becc., melius dictis. Becc., nec. Red., cicute. Becc., servate. Becc., conditionis. Becc., sicut sunt jura. Becc., Bavius, Red., Bamus.

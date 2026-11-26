@@ -1,17 +1,17 @@
 ---
-id: pl.025.4257
-sigla: pl.25.order-of-things
+id: pl.025.4257.la
+work: pl.025.4257
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 25"
+authority-type: father
+edition: "PL 25"
 columns: "25–1624"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4257.xml)"
 status: current
-anchors: "sigla.reference — {#pl.25.colN}"
+anchors: "migne-column — {#pl.25.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.25.colN}"
 **Author**: The Editors  
 **Series**: PL 25  
 **Columns**: 25–1624  
-
 [25] {#pl.25.25}
 Ordo rerum
 ORDO RERUM QUAE IN HOC VOLUMINE CONTINENTUR.
@@ -47,7 +46,7 @@ DANIELIS LIBER DECIMUS TERTIUS. 403 CAP. XLII, ibid. --CAP. XLIII, 414.--CAP. XL
 OPERUM HIERONYMI TOMUS SEXTUS.
 
 
-[25] {#pl.25.25}
+[25] {#pl.25.25.2}
 OSEE PROPHETIAE.
 OSEE PROPHETIAE
 OSEE PROPHETIAE

@@ -1,17 +1,17 @@
 ---
-id: pl.211.8965
-sigla: pl.211.historical-notice-on-stephen-of-tournai
+id: pl.211.8965.la
+work: pl.211.8965
 title: "Historical notice on Stephen of Tournai"
-work: "Historical notice on Stephen of Tournai"
 creator: "Claude du Molinet"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 211"
+authority-type: father
+edition: "PL 211"
 columns: "211"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8965.xml)"
 status: current
-anchors: "sigla.reference — {#pl.211.colN}"
+anchors: "migne-column — {#pl.211.colN}"
 ---
 
 # Historical notice on Stephen of Tournai
@@ -19,114 +19,113 @@ anchors: "sigla.reference — {#pl.211.colN}"
 **Author**: Claude du Molinet  
 **Series**: PL 211  
 **Columns**: 211  
-
 [211] {#pl.211.211}
 Notitia historica
 NOTITIA HISTORICA(Edit. Opp. Stephani Tornacensis, curante R. P. Claudio du MOLINET, canonico regulari congregationis Galliae.--Lutetiae Parisiorum, sumptibus Ludovici Billaine, bibliopolae Parisiensis, 1679, cum privilegio regis, in-4o.)
 Stephanus Aureliae in Gallia natus est 1 , anno Domini millesimo centesimo tricesimo quinto. Haud facile dictu est quantum a prima aetate propensus fuerit ad pietatis exercitia, quantoque simul studio vitae ecclesiasticae amplectendae exarserit. Hoc tam pium propositum parentes promoverunt, cum eum et optimarum artium notitia instrui, et omnium virtutum praeceptis imbui diligenter curarunt. Ac primum elementa grammaticae a viro aeque sapienti ac erudito didicit. Hic autem monasterium Charitatis ad Ligerim ingressus, ut ibi Regulam sancti Benedicti stricte observatam sequeretur, Stephanum coegit cursum jam studiorum incoeptum, in scholis ecclesiae cathedralis Aurelianensis ac deinceps Carnotensis perficere.
 
 
-[0295A] {#pl.211.0295a}
+[295A] {#pl.211.295a}
 Adeo ipsius fuit in libris evolvendis assiduitas, adeoque in horum scientia praematurum ac subtile ingenium excoluit, ut brevi tum stricta tum soluta oratione loqui et scribere polite et eleganter didicerit. Non aliud hujusce veritatis argumentum afferam, quam opera nostri Stephani, de quibus ipsemet etiam loquitur in epistola 277 scripta ad unum abbatem ex amicis, a quo sibi cura commissa fuerat officii ad honorem sancti Gerardi componendi.
 
 
-[0295B] {#pl.211.0295b}
+[295B] {#pl.211.295b}
 Tanta humaniorum litterarum notitia instructus, ad sublimiora se contulit, totumque se philosophiae ac theologiae studio dedidit, in quibus non minorem famam eruditus magister aeque ac doctor celebris est consecutus. Tam perfectam his omnibus conciliorum sacrorumque canonum cognitionem adjunxit, ut Summa composita canonum, editisque in Gratianum Commentariis, hanc scientiam publice cum magna gloria ac hominum plausu edocuerit. Quinetiam credibile est eum jus civile in Academia Bononiensi didicisse, cum in epistolis suis appareat quamplurimorum illustrium virorum amicitiam et favorem hic et alibi sibi conciliasse. Inter hos praecipue nominandus est Urbanus IV summus pontifex, et cardinalis Gratianus, ac Petrus a Sancto Chrysogono. Non hic equidem silentio praetereundum est quantum charus fuerit Guillelmo à Campania, filio Theobaldi comitis Trecensis simul et Blesensis, cujus soror regi Ludovico Juniori nupserat, ad archiepiscopatum Senonensem et Remensem evectus cum fuisset, perspecta aequali virtute ac rara nostri Stephani eruditione explorata, eum sibi ab eleemosynis et a secretis delegit.
 
 
-[0296A] {#pl.211.0296a}
+[296A] {#pl.211.296a}
 Haud sane difficile in spem hanc adduci potuisset, ut partim suis meritis, partim favore sui domini potentissimi ad amplissimos Ecclesiae honores eveheretur, ni mens ab omni ambitione prorsus aliena, et avaritiae expers, uni Deo quocunque impelleret, inhaerere ac inservire statuisset. Qua de causa cum rescivisset Gruisium abbatem Sancti Victoris nonnullos e suis Aureliam misisse anno Domini millesimo centesimo quinquagesimo octavo, qui disciplinam ecclesiasticam in monasterio Sancti Evurtii penitus collapsam restituerent; quique freti auspiciis celeberrimi viri Rogerii, primi hujusce domus abbatis, pium vivendi morem jam in urbe Balgentiacensi et Blesensi stabilitum sequerentur. Tum divino quodam instinctu ex aula se subduxit, habitumque canonicorum Regularium sive in abbatia Sancti Evurtii, sive Sancti Victoris assumpsit. Id porro contigit annum circa millesimum centesimum sexagesimum quintum. Vix ac ne vix quidem dici potest, quantum ipsius virtus admiranda enituerit, cujus etiam radios perspexit sanctus Thomas Cantuariensis archiepiscopus, qui tum apud Gallos invidia inimicorum suorum compulsus exsulabat: huic adeo strictis amicitiae vinculis Stephanus noster devinctus fuit, ut in epistola scripta ad Joannem Pictaviensem episcopum, qui ejusdem gloriosi martyris discipulus fuerat, suum magistrum, patronum ac familiarem amicum appellare non dubitarit.
 
 
-[0296B] {#pl.211.0296b}
+[296B] {#pl.211.296b}
 Roberto autem Sancti Evurtii abbate vita functo, Stephanus in ipsius locum suffectus est; et haec sane dignitas amplissima novam veluti coronam Stephano adjiciens, hunc omnibus commendabat. Invisebant eum frequenter quotquot viri illustres Aureliam adibant, inter quos praecipue episcopus Aniciensis, jucundo Stephani colloquio delinitus, ipsi monasterium Doense in sua dioecesi situm obtulit, ut ibi eum ordinem, quem a suis observari viderat, deinceps stabiliret. Hac re feliciter peracta, piisque Roberti consiliis, cui successerat, ad finem usque perductis, animum intendit ad ecclesiam Sancti Evurtii, jamdiu eversam et collapsam, penitus reparandam. Hoc opus equidem tanto viro dignum, sed cui adimplendo ne suppar quidem videbatur; nihilominus Deo praepotenti ac immortali confidens, rem arduam et difficilem aggreditur. Nequeo vobis satis exprimere quantum pietas in hac occasione ingeniosa fuerit, quot graves poenas sustinuerit, quot labores acerbos adierit; modo in templis, modo per plateas urbis Aurelianensis concionando, plebis opem, aut potius opes implorabat; modo nonnullos e suis urbem Turonensem ac alias vicinas civitates cum reliquiis dimittebat, qui eleemosynas à fidelibus huic aedificio absolvendo destinatas colligerent. Interim Petrus episcopus Claromontanus eum una cum Mauritio doctissimo Parisiensi episcopo consuluit, utrum baptismi sacramentum validum aut irritum haberi deberet, quod rustici homines ac imperiti in sua dioecesi hoc modo conferre consueverant. Infundebant aquam supra caput pueri, his verbis utentes: In nomine Patris, et Filii, et Spiritus sancti; nec enim adjiciebant, ego te baptizo. Ea fuit Mauritii sententia, baptismi sacramentum non valere; huic Stephanus obstitit, sed tanta cum modestia, ut se rem non tam definire, quam ea quae sentiret, aperire fateatur; quae etiam judicio Parisiensis episcopi, eruditissimi aeque ac sapientissimi viri, libenter submitteret.
 
 
-[0297B] {#pl.211.0297b}
+[297B] {#pl.211.297b}
 Per id temporis mors cruenta Joannis decani triste et luctuosum Ecclesiae Aurelianensi vulnus inflixerat. Is bona a nobili viro usurpata, capitulo suo, cujus erant, restituere totis viribus connixus, inimici furorem sensit; si quidem crudelis ille, immemor vitae prius a decano sibi servatae, hunc ferro aggressus est, multisque vulneribus in capite confossum interemit.
 
 
-[0297C] {#pl.211.0297c}
+[297C] {#pl.211.297c}
 Tam gravem sibi illatam injuriam Ecclesia Aurelianensis ulcisci statuit; quapropter omni clero provinciae in urbe Senonensi hac de re convocato, abbati Sancti Evurtii cura commissa est ut et causam ageret, et coetum amplissimum ad vindictam admissi facinoris excitaret.
 Nec sane parum in hoc vis eloquentiae incredibilis enituit, si quidem Patres tum verbis, tum atrocitate rei ad vivum expressae commoti simul vindicanda, justo quodam furore incensi, auxilium regis implorare, et causam ad ipsius justitiae tribunal deferre, uno ore et consensu communi judicarunt. Stephanus electus est, qui litteras nomine omnium regi offerendas scriberet: sed res longe aliter evasit ac destinatum est; si quidem rei, captato curiae favore, viaque justitiae praeclusa, non modo non scelus inultum est, sed etiam innocentiae defensores ac vindices in odium regis incurrerunt; ac praesertim Stephano offensum se praestitit ob litteras conscriptas, quas tamen omnis coetus in urbe Senonensi coactus perlegerat, ac suo judicio comprobarat. Haec injusta regis indignatio furorem ac audaciam Ecclesiae inimicorum confirmavit. Itaque Stephano direptionem bonorum, domus eversionem, ferrum, faces, ac mortem teterrimam, nisi ab incoepto desisteret, intentarunt. Ad quem opportunius eo miseriae et calamitatis redactus confugisset, nisi ad Guillelmum a Campania, electum Carnotensem episcopum, cujus auctoritate et potentia munitus, se contra adversariorum iniqua consilia et nefarios conatus obfirmavit; ejusque demum opera se rursus in amicitiam regis, eo modo quo diximus imminutam, imo potius deperditam, insinuavit.
 
 
-[0297D] {#pl.211.0297d}
+[297D] {#pl.211.297d}
 Interea Stephanus non minus apud suos celebris ac venerandus exstitit: hunc etenim ob eximiam virtutem ac singularem in rebus agendis prudentiam ad maximos sui ordinis honores extulerunt. Mortuo Auberto Sanctae Genovefae Parisiensis abbate anno Domini millesimo centesimo septuagesimo septimo, Stephanus Sancti Evurtii abbas electus est, qui locum ipsius in administratione antiquae et regalis hujus abbatiae teneret. Haud facile dictu est quam aegre a prima sponsa (Ecclesiam Aurelianensem intelligo) fuerit sejunctus, quantoque cum dolore et tristitia a suorum filiorum amplexu charissimo et amoenissimo divulsus. At ipsi beneficiorum ab amantissimo Patre acceptorum haud immemores, actis propria manu consignatis, partem dimidiam redituum terrae de Gondrevilla quotannis in pensionem concesserunt.
 
 
-[0298A] {#pl.211.0298a}
+[298A] {#pl.211.298a}
 Vix domum Sanctae Genovefae ingressus est, cum omnium animos singulari laetitia perfudit, ac veluti quoddam novum sidus ac inusitatum montes illos sublimes ac arduos illustravit, partim majori regularis observantiae jam stabilitae incremento, partim aedificiorum collabentium necessaria reparatione, partim etiam bonarum artium studio inter religiosos excitato. Quapropter scholas privatim erexit, licet in vestibulo abbatiae publice doceretur, in quibus nobilium juvenum animi auspiciis ipsius Deo se consecrantium, melius ac opportunius optimis tum scientiarum, tum multo magis omnium virtutum praeceptis imbuerentur: nec enim suos externis scholasticis immisceri voluit, ne fides et pietas parum honestis moribus et exemplis offensa, et tantisper immunita, aliquid detrimenti pateretur. Hoc apparet epistola 80, quam ad Absalonem archiepiscopum Londensem in Dania scripsit. Is Stephanum obnixe deprecatus fuerat ut nepotem suum canonicum regularem ecclesiae Sanctae Genovefae Parisiensis, qui postea episcopus et cancellarius Daniae exstitit, in Academia Parisiensi studere permitteret. Huic autem subjecit id alienum a suo instituto, minimeque bonis moribus conservandis accommodatum. Quod autem de ipso nobis per litteras intimastis, vel in Monte, vel in Parisiensium saecularium scholas, et venditores verborum mittendo, salva gratia vestra, non admittimus, quoniam institutioni nostrae repugnat et consuetudini, ne per ipsum praesentibus fratribus novum proponeretur spectaculum, quod futuris perniciosum trahatur in exemplum. Habet in claustris sapientia regulas suas, erigens sibi scholas inde veritatis, hinc virtutis.
 
 
-[0298C] {#pl.211.0298c}
+[298C] {#pl.211.298c}
 Stephanus non solum animis suorum excolendis, sed etiam ecclesiae suae ac domui exornandae totus incubuit. Haec porro frequentibus Normannorum incursionibus adeo commota et labefactata fuerat, ut celeberrimi templi opere musivo constructi, gloriosa vestigia vix superessent. Itaque muros reparari, fornicem et culmen, eo modo quo nunc existit firmari, claustra, capitulum et dormitorium erigi, sacellumque beatae Virgini a Misericordia nuncupatum aedificari curavit. Refectorii quoque et locorum huic adjacentium fundamenta jecit, et ad fastigium perduxit, quae deinceps opera sicut alia quamplurima, tanto suorum applausu, et tanta utilitate perfecit, ut non immerito post regem Clodovaeum abbatiae Sanctae Genovefae fundator potius quam restaurator dici queat.
 
 
-[0298D] {#pl.211.0298d}
+[298D] {#pl.211.298d}
 Auspiciis igitur clarissimi hujus ac sapientissimi abbatis domus Sanctae Genovefae restaurata, omnium bonorum abundantia ditata, aequalique virtutum et scientiarum exercitio decorata, mirum in modum effloruit, ut videre est in epistola 148, quam scripsit ad Guillelmum abbatem in Dania, his verbis: Prospere per Dei gratiam circa nos et fratres aguntur omnia, et non est occursus neque Satan, cum in summa tranquillitate et pace unanimes habitent in domo Domini sola contentione serviendi Domino sese invicem praecedere, cum omni humilitate certantes. Spiritualibus occurrunt temporalia peractis ferme spatiosis et speciosis regularibus officinis, et per villas rusticis aedificiis spatio simul et specie certantibus cum urbanis, sollicitudinem curamque nostram convertimus in renovandis et fulciendis antiquis Ecclesiae parietibus vetustate et incendio putrefactis dissolutionem minantibus et ruinam. Comparavimus novam lignorum materiem ad sartatecta reficienda, quae et superponatur parietibus, et laminis plumbeis supponatur. Neque vero tanti viri virtus immensa tam brevibus monasterii sui terminis circumscribi potuit, neque ardor ille eximius quo ordinem suum prosequebatur, diutius retineri debuit, quin erumperet in canonicos ecclesiae cathedralis Remensis, qui regularem disciplinam prius observatam abjicere constituerant. Hac de re decanum monet, verbisque acribus adhortatur, ut tam novo ac pernicioso consilio impigre ac constanter obsistat. Eadem prorsus animi magnitudine nefarios adversariorum conatus repressit, qui aut bona suorum diripiebant, aut eorum quietem perturbabant, sicuti contigisse canonicis ecclesiae de Burgomedo in urbe Blesensi, Sancti Samsonis Aurelianensis et aliis comperimus.
 
 
-[0299B] {#pl.211.0299b}
+[299B] {#pl.211.299b}
 Cum autem quotidie Stephani fama magis increbresceret, negotia maximi momenti quae id temporis agebantur, ipsius curae studioque commissa sunt. Comes etenim adjungitur cardinali Alberico legato destinato, ad fugandum Albigenses et Coterellos, qui totam Provinciam ac Tolosarum partes veneno suae haeresis inficiebant. Hoc certe periculosae plenum opus aleae videbatur. Itinera latrones obsidebant, parabantur insidiae, hostes Dei et hominum manifesti, omnia ferro flammaque devastabant. Testis hujusce rei verissimus Stephanus in littera 73 missa ad Raimundum priorem Sanctae Genovefae Parisiensis.
 Eodem fere tempore lis dudum exorta inter archiepiscopum Turonensem et episcopum Dolensem in Britannia renovata est. Hic titulo archiepiscopi assumpto sese et episcopos Britanniae simul a jurisdictione metropolitani Turonum subtrahere ac subducere nitebatur; hac de re coram summo pontifice acriter disputatum est: hinc dux Britanniae partes episcopi Dolensis tuebatur; inde Philippus Augustus rex Galliae per legatos et litteras totis viribus contendebat ut archiepiscopus Turonensis antiquum dignitatis suae honorem retineret. Nihilominus arbitris duci Britanniae utcunque faventibus rex Galliae tanta ira incensus est, ut novas ad papam per Stephanum litteras scriberet, quibus et de injuria sibi illata quereretur, et beneficia a suis proavis sedi apostolicae collocata exprobraret, et minas insuper gravissimas intentaret, nisi sententiam rescindi quamcito imperaret.
 
 
-[0299C] {#pl.211.0299c}
+[299C] {#pl.211.299c}
 Neque silentio praetereundum est Stephanum cum episcopo Parisiensi et abbatibus Sancti Germani, Sancti Victoris, Sancti Dionysii, Cisterciensi, et Claraevallensi, electum fuisse, qui controversias in ordine Grandismontis exortas dirimeret. Fratres enim conversi numerum clericorum hujusce religionis excedentes, eo quod sibi cura rerum temporalium committeretur, praetumidi, superiorum jussis minime obtemperabant. Quinetiam tum presbyteris, tum clericis per vim e domo ejectis, omnem potestatem sibi injuste attribuebant. Stephanus imminenti malo, cum aliis a summo pontifice delegatis consulturus, partim precibus, partim adhortationibus, partim vi auctoritatis suae adhibita, nihil non eorum omisit, quae ad pacem ordini Grandismontensi concedendam pertinerent. Itaque judices illi conversos rebelles, nisi quamprimum resipiscerent, anathemate percutiendos esse censuerunt, omnibusque clericis in primam dignitatem restitutis, minas excommunicationis, si deinceps aliquid hujuscemodi perpetrarent, intentarunt. His fulminibus nonnulli perterriti, penitusque contriti fuere; sed aliorum animus adeo pervicax ac obstinatus obduruit, ut ad eos in debitum obsequium redigendos etiam auctoritate regia uti necesse fuerit.
 
 
-[0300A] {#pl.211.0300a}
+[300A] {#pl.211.300a}
 Rex Philippus Augustus anno Domini millesimo centesimo nonagesimo, itinere in Terram Sanctam suscepto, regni curam Guillelmo a Campania archiepiscopo Remensi, dum abesset, commisit. Hic cum opera et consiliis virorum sapientissimorum ac fidelissimorum in administratione totius Galliae difficillima indigeret, ad societatem et consortium immensi laboris abbatem Sanctae Genovefae Parisiensis vocavit, utpote cum ipsius jamdudum esset in agendis negotiis et privatis et publicis eximia ac singularis prudentia, et sagacitas cognita et explorata. Neque vero regi ipsi minus quam avunculo acceptus fuit, siquidem ejus fidei saepius res maximi momenti credidit, praesertim cum eum Romam semel legatum ad summum pontificem misit, cui merita nostri abbatis impressa his litterarum notis consignavit: Et quoniam magnum et cordi nostro profunde insitum est negotium, mittimus ad vos praedilectum et familiarem nostrum Stephanum abbatem Sanctae Genovefae, discretum et fidelem regno, quem loco nostro benigne suscipite, et ei tanquam nobis in his quae ex parte nostra vobis dixerit, indubitanter fidem habete.
 
 
-[0300B] {#pl.211.0300b}
+[300B] {#pl.211.300b}
 Idem Philippus Augustus virtutem Stephani majoribus et amplioribus gloriae monumentis decoravit; eum enim inter omnes Galliae praesules potissimum elegit, qui sponsoris, seu ut aiunt, patrini officio in baptismate filii primogeniti fungeretur. Huic autem Ludovici nomen indixit, qui octavus deinceps appellatus, regni principatum tenuit. Exstat adhuc nostri abbatis littera ad ipsum missa, in qua eum filiolum nominavit, triaque praecipue, nimirum pietatem erga Deum, honorem ac reverentiam patri debitam, ac litterarum studium commendavit.
 At anno 1192 Stephanus ad episcopatum Tornacensem electus est, eo fere modo quo divus Ambrosius olim ad archiepiscopatum Mediolanensem assumptus fuerat; nam post mortem Erardi episcopi Tornacensis populus cum omni clero ad eligendum successorem convocatus, coetus pars major oculos conjecit in Petrum Ecclesiae Parisiensis cantorem, virum tum rara eruditione, tum innocentia vitae conspicuum. Neque tamen hoc consilium archiepiscopo Remensi arrisit, qui id temporis et metropolitanus et Galliae totius administer, electioni Petri fortiter obstitit, quam illicitam aeque ac invalidam censebat. Huic in favorem Petri Cantoris sui amici Stephanus noster scripsit adjiciens insuper res ad electionem canonicam validas et requisitas in praesenti potissimum inveniri. Sed rationibus adductis Guillelmus minime cedendum ratus, abbatem nostrum tanto oneri haud imparem sustinendo proposuit; quod statim cum ingenti omnium etiam contendentium plausu et laetitia (si Stephanum unum excipias) acceptum est. Idque recenset in epistola 177, ad archiepiscopum Turonensem his verbis exarata: Occulto Domini judicio vocatus ad Ecclesiam Tornacensem, vestris orationibus me commendo, ut ad quod non sufficio meritis propriis, proficiam suffragiis alienis. Et quoniam nescio, Pater, utrum dignus amore an odio ex tanta vocatione supplicium exspectare debeam vel praemium; ad primum hujus rumoris sonitum Obstupui, steteruntque comae, vox faucibus haesit.
 
 
-[0300D] {#pl.211.0300d}
+[300D] {#pl.211.300d}
 Denique tanquam de gravi somno evigilans, totum negotium commisi Deo, cujus gratia si beneplacitum fuerit in ejus oculis, totum perficiet solidabitque. Archiepiscopus Turonensis huic humaniter rescripsit, ob dignitatem adeptam gratulaturus, simulque dono misit mitram, chirothecas et sandalia.
 Interim papa Coelestinus, re comperta, Stephanumque humano potius favore quam Dei providentia ad episcopatum Tornacensem evehi suspicatus, hanc electionem aegre tulit; quod sentiens Stephanus, non modo animum summi pontificis exulceratum, his verbis obsequii ac reverentiae notam prae se ferentibus gloriosam delinivit, sed etiam amorem ac benevolentiam ipsius singularem sibi comparavit: Vocatus ad Ecclesiam Tornacensem loco et animo remotus et ignarus, nihilque minus sperans quam cathedram, cur excessi, si accessi? Quid peccavi, si non precavi? An deliqui, quia non dereliqui? Divinare certe non potui, placeretne an displiceret summo pontifici? Cujus placita sunt jura, in cujus dextra ignea lex. Sed quoniam bonarum mentium est ibi culpas agnoscere ubi culpa non est, et periculosum valde est filio separari diutius a conspectu patris, exceptiones omitto, veniam peto, gratiam quaero, misericordiam imploro, etc.
 
 
-[0301A] {#pl.211.0301a}
+[301A] {#pl.211.301a}
 Mirum quantum dolorem religiosis Sanctae Genovefae Parisiensis jactura tanti viri attulerit, qui tam moderate et prudenter quindecim annorum spatio domus curam habuerat. Nihilominus id mali ferendum fuit, simulque novi abbatis electioni mature providendum. Cecidit sors super Joannem, qui non tam aetate quam moribus provectus videbatur. Hunc Stephanus ad episcopum Meldensem duxit benedictionis caeremoniis initiandum die Dominica Palmarum, quem deinde Lutetiam reversum, monasterio Sanctae Genovefae praefecit, ac salutatis ultimum suis religiosis, secumque assumptis duobus, Gerardo et Marcello scilicet, viam ingressus est ut Tornaci solemnia Paschatis celebraret.
 
 
-[0301B] {#pl.211.0301b}
+[301B] {#pl.211.301b}
 Ab archiepiscopo Remensi domino suo et amico consecrationis munus accepit: tum operi incumbens, statim clero tam regulari quam saeculari reformando totus fuit. His de causis convocata synodo, multas res disciplinae ecclesiasticae fovendae perutiles instituit, praecipue prohibitum est canonicis duas praebendas possidere, et feminas domibus suis retinere, ac monachis parochias administrare.
 
 
-[0301C] {#pl.211.0301c}
+[301C] {#pl.211.301c}
 Cum abbatia Sancti Martini Tornacensis a recto videndi modo deflexisset, regularisque disciplinae amor exstinctus in ea fuisset, abbate insuper turpem ac pessimi exempli vitam agente, pastor vigilantissimus huic malo in dies succrescenti mature consulturus, religiosos ad viam virtutis reducere blandis sermonibus et exhortationibus contendit; quas cum inutiles et vanas esse prorsus sentiret, abbatem magis ac magis obdurescentem excommunicationis fulmine percussit.
 Si tantam severitatem pastor vigilantissimus adversus pastores malos, et se ipsos potius quam gregem pascentes exercuit, quantam animi magnitudinem in defendendis ac tuendis bonis exercuit. Abbas quidam Sancti Amandi ac ordinis Sancti Benedicti, coram archiepiscopo Remensi a suis religiosis accusatus fuit, veluti parum versatus in ecclesiastica disciplina, parumque sui ordinis instructus caeremoniis videretur. Arbiter hujusce litis exortae Stephanus eligitur, qui monasterium Sancti Amandi ingressus, auditisque utriusque partis rationibus, abbatem judicavit esse virum omni laude dignissimum, temperantia, charitate, parcimonia, patientia et demum cujuslibet virtutis gloria conspicuum, zelo tantum quo in vitiis coercendis et reprimendis utebatur, suis invisum, grande ipsi crimen intendebant, quod nesciret digitis exprimere fabas, caseum, ova et alia hujuscemodi, quae signis quibusdam expeti et designari silentii tempore solebant.
 
 
-[0301D] {#pl.211.0301d}
+[301D] {#pl.211.301d}
 Licet eximia pietas et amor singularis quo erga Deum et Ecclesiam Stephanus noster incendebatur, scientia et prudentia, quasi duobus validissimis propugnaculis muniretur, nonnulli tamen eum veluti juvenem effervescentem, nec curae episcopalis capacem condemnabant. Stephanus autem, intelligens Cameracensem archidiaconum, alioqui suum amicum, sibi vehementius obstrepere et obluctari se purgavit per litteras, in quibus praeclarum et eximium quoddam vitae episcopalis speculum oculis exhibuit. Hujus epistolae 208 summa est: Civitatem raro egredior, regulares horas cum aliis quantum licet frequento. Secundum gratiam mihi collatam Dei verbum parochianis meis annuntio. Contra novam haeresim caeteraque monstra id genus posse meo declamans, tanquam ad bestias depugno. Sacramenta quae gratis accepi, gratis impertior. Manus meas si non ab omni munere, saltem ab illicito semper excutio. Venientibus ad me in confessione consilium, in poenitentia remedium, in tribulatione solatium quantum Dominus permittit exhibeo. Horis vacuis et a foro feriatis, in loco ad hoc idoneo, sacrae Scripturae intendo, legens et ruminans, quae post lectionem decoquo, et ad memoriae cellulam trajicio. In mensa nec solitarius nec obscurus esse volo, in qua facilius est ut superfluitatem accuset natura, quam curiositas esuriem. Histrionibus et scurris patrimonium Christi non dispergo. Haec exterius, occultorum autem cognitor est scrutans corda et renes Deus.
 
 
-[0302B] {#pl.211.0302b}
+[302B] {#pl.211.302b}
 Cum semper ad Dei templa decoranda, et ad suas sponsas exornandas, intelligo ecclesiam Sancti Evurtii et Sanctae Genovefae, animum suum applicuisset, non mirum videri debet si in Ecclesia Tornacensi tot opera mirabilia confecerit; si fornicem fieri, altare majus exstrui, tabula argentea decorari, vasis sacris et pretiosis ornamentis abunde ditari curaverit. Sacellum quoque in palatio episcopati Tornacensi, Sancto Evurtio, et Sanctae Genovefae nomine consecravit, vitris pictura et imaginibus eorum decoratis et redditibus donatis, ut ipsorum festum in Ecclesia sua celebraretur. Centum quoque libras pro anniversario suo cum septemdecim terrae jugeribus, et quarta parte juris sui super fluvium Scaldim legavit: sic bona sua praesul integerrimus insumebat in iis omnibus quae ad Dei honorem, ad Ecclesiae suae cultum, et ad solemnitatem divini officii adaugendam pertinerent.
 
 
-[0302C] {#pl.211.0302c}
+[302C] {#pl.211.302c}
 Quamvis Stephanus tranquillo admodum et leni animo praeditus foret, hunc tamen tribus horrendis turbinibus jactatum, periculosissimisque tempestatibus conflictatum conspicere est. Primos hujusce motus excitarunt ministri summi pontificis (quibus impositam pecuniae summam non adhuc solverat). Conceptum ex injuriis sibi injuste illatis dolorem in auctores non effudit vir prudens, sed clanculum amicis suis detexit, et praecipue episcopo Suessionensi iisdem angustiis implicito, in cujus dioecesim sese receperat, scilicet in villam Marisiacam, quae ad abbatiam Sanctae Genovefae pertinebat, ut binos sui episcopatus proventus annuos ad hujus debiti solutionem dimitteret. Hac sedata et compressa tempestate Tornacum rediit, cum ecce derepente nova tempestas exoritur. Balduinus civis Tornacensis, fundata in ecclesia cathedrali, quinta praebenda, quae sacerdotibus majorem missam celebrantibus destinaretur, episcopus, regnante etiam capitulo, uni contulit ex canonicis S. G. quos secum adduxerat. Post annum elapsum in tranquilla beneficii possessione, nescio quo pacto in odium capituli incurrit, ita ut eum non modo beneficio privaverit, sed etiam ingressum ecclesiae prohibuerit. Episcopus, id minime ferendum ratus, archiepiscopi Remensis auxilium imploravit, qui vehementibus litteris adeo canonicos commovit, ut exclusum in pristina dignitate restituerint. Cumulum his angustiis comes Flandriae Balduinus adjecit; pace enim quam cum Philippo Augusto prius pepigerat, disrupta anno Domini millesimo centesimo nonagesimo octavo, cum ingenti exercitu provinciam Cameracensem ferro flammaque vastaturus invaserat. Archiepiscopus Remensis, sedis apostolicae legatus, mandata summi pontificis simulque regis Galliae episcopo Tornacensi misit, ut cum anathemate percuteret, terrasque interdicto subjiceret. Res periculosa nimium videbatur; quapropter episcopus clerum hac de causa convocatum consuluit; in comitiis adfuit Bernardus Robais, magnus Flandriae ballivus, qui a sententia jamjam promulganda ad summum pontificem appellavit.
 
 
-[0303A] {#pl.211.0303a}
+[303A] {#pl.211.303a}
 Stephanus interea Remensem archiepiscopum ea quae gerebantur, edocuit, ac tantisper ab interdicto pronuntiando supersedendum esse censuit; sed cum in dies principis audaciam increscere sentiret, fulmina excommunicationis cum interdicto impigre et constanter in comitem ipsiusque fautores libravit. Princeps, hujus episcopi tam egregio facinore offensus, nihil omisit, quominus ab ipso poena, bonorum direptione sumeret. Has autem mature vitaturus, Galliam subire decrevit; sed cum insidiarum metu non licuerit, se urbe sua inclusit, sicque contra multiplices insidias, vitae suae paratas, auxilio divino ac populi fide invicta communivit.
 Quo gloriosius tanti praesulis, virtutis enutrita duris laboribus vita firmabatur, eo facilius vires corporis infirmitate senectutis et numero annorum (jam enim septuagesimum attigerat) exhaustae deficiebant; id archiepiscopo Remensi testatus est, cum se per litteras excusaret quod adesse non valeret inaugurationi episcopi Catalaunensis anno millesimo ducentesimo tertio secundum Chronicon Alberici.
 
 
-[0303B] {#pl.211.0303b}
+[303B] {#pl.211.303b}
 Cum igitur frequentes morbos veluti mortis propinquae nuntios esse sentiret, Augustinum in morte pariter ac in vita imitari voluit, animam exhalando inter hostiles impetus, et lacrymas justo poenitentiae motu elicitas. Ut enim ille doctor celeberrimus Vandalis Hipponem obsidione cingentibus, ne suorum ruinam videret, e vita excessit: ita episcopus Tornacensis, post luctuosa a comite Flandriae vulnera urbi suae inflicta, diutius superesse non potuit; et ut idem Augustinus animam poenitentiae fletibus omnino ablutam Deo offere voluit, ita noster episcopus sub vitae finem saepius in villam suam se recipiebat, ut orationi et precibus assiduis vacaret; quod praecipue apparet in epistola ad episcopum Remensem scripta.
 
 
-[0304A] {#pl.211.0304a}
+[304A] {#pl.211.304a}
 Cum autem ultimum vitae tempus adesse prospexit, patris officio erga suos fungi voluit, monita salutis duabus litteris inserens, quarum una ad canonicos Sanctae Genovefae scripta est, altera vero ad canonicos Sancti Evurtii Aurelianensis. Tandem Stephanus tam illustris vitae cursu confecto, multisque laboribus perpessis, tum ad ordinis decus et ornamentum, tum ad Ecclesiae utilitatem, cum sexagesimum octavum aetatis ageret annum, reparatae salutis millesimo ducentesimo tertio, nona die Septembris, in coelum, Deo potiturus, migravit; corpus vero in ecclesia cathedrali magno cum apparatu sepultum est.
 
 
-[211] {#pl.211.211}
+[211] {#pl.211.211.2}
 Vide epist. 191, ad abbatem Evurtii Aurel.: Civitatis unitas quae nobis et vobis nativitatis communionem, etc.

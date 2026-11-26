@@ -1,50 +1,49 @@
 ---
-id: pl.087.8158
-sigla: pl.87.historical-notice-on-annemund-of-lyon
+id: pl.087.8158.la
+work: pl.087.8158
 title: "Historical notice on Annemund of Lyon"
-work: "Historical notice on Annemund of Lyon"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
-columns: "87–0472D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 87"
+columns: "87–472D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8158.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on Annemund of Lyon
 
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 87  
-**Columns**: 87–0472D  
-
+**Columns**: 87–472D  
 [87] {#pl.87.87}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana, tom. IV.)
 Et hic quoque omnia, non a neotericis tantum, sed et ab antiquis permiscentur. Beda quippe Venerabilis, Eddius, Stephanus, Fredegodus, et Villelmus Malmesburiensis, de Wilfrido Eboracensi antistite loquentes, quae Annemundo conveniunt, Dalphino, qui Lugdunensis archiepiscopus fuerit, attribuunt. Sed inde confutantur primo quod in antiquis indicibus a Chiffletio editis, aliisque, nullus inscribatur Dalphinus, sed solus Annemundus: his porro domesticis testibus major quam extraneis fides est habenda. Secundo, quod haec Dalphini Lugdunensis episcopi obreptio, et Wilfridi, et ipsius Dalphini necis temporibus minime conveniat: qui enim Dalphinum admittunt, sub Brunechilde, et illius jussu interemptum affirmant, quod Wilfridi chronologiae aperte repugnat; ex Beda quippe factus est Eboracensis antistes « cum esset annorum circiter triginta, et post quadraginta et quinque annos accepti episcopatus diem clausit extremum, anno imperii Hosredi quarto. » Hosredus vero in regnum Alfridi patris ex eodem Beda successit anno dominicae Incarnationis septingentesimo quarto. Obiit ergo Wilfridus anno 709, a quibus si demas 75 quos vixit, natus dicendus est anno 634. Quo ergo pacto potuit interesse neci Dalphini jussu Brunechildis interempti, qui non nisi longe post illius reginae interitum natus est? Inferendum ergo, aut, quod jam diximus, hallucinatos fuisse extraneos illos auctores: aut utrumque Dalphini et Annemundi nomen gestasse praesulem de quo hic agimus, et primum ab extraneis, alterum a nostris ut speciale usurpatum et uni eidemque attributum; nec vana putetur haec nostra conjectura, siquidem in veteri breviario camerae Lugdunensis apud Severtium haec leguntur: Igitur Dalphini, seu B. Annemundi martyris vitam exponam. » His praenotatis.
 
 
-[0469D] {#pl.87.0469d}
+[469D] {#pl.87.469d}
 Aunemundus, qui et Aonemundus, et Annemundus, patre Sigonio Lugdunensium praefecto, matre Petronia natus est; fratrem habuit Dalphinum, qui et ipse post patrem Lugdunensis urbis comitatum habuit; sorores Petronillam et Luciam in coenobio S. Petri professas. In Dagoberti regis praetoriis coalitus est. Percharus fuit Sigiberto et Chlodoveo regibus Dagoberti filiis, ac regnante Chlodoveo Lugdunensem pontificatum obtinuit. « Vir fuit, ut ex veteri jam citato camerae Lugdunensis breviario refert Severt., affabilis, fortis, humilis, prudens et instans, in objurgationibus mansuetus, in disputationibus victor, in judicio justus, in bonitate praelatus, in eleemosynis pius, in generositate conspicuus, et in facultatibus laetus: tantam denique in eum Dominus suam contulerat gratiam, ut egregie veneretur a populo, etiam ut gentes eum niterentur placare muneribus; a regibus tamen atque proceribus ita habebatur gratus, ut mox quidquid posceret impetraret, nullusque de aliquibus ad suum profectum quidquam volebat appetere, nisi sua suggestione principi portaret. »
 
 
-[0470C] {#pl.87.0470c}
+[470C] {#pl.87.470c}
 Anno 653 subscripsit Chlodovei junioris diplomati quo monasterii S. Dionysii libertatem confirmat. Ejus et aliorum praesulum subscriptiones eradere conatur Cointius, sed eas vindicat Mabillonius, quem consule, de re diplom. lib. VI, cap. 7. Jam antea anno 650, juxta Cointii calculos (seu eodem ut aliis placet), Benedictus Biscop. et Wilfridus iter ex Anglia Romam susceperant, « qui cum Lugdunum pervenissent, inquit Beda, lib. V, cap. 20, Wilfridus a Dalphino civitatis episcopo ibi retentus est quia delectabatur prudentia verborum ejus, gratia venusti vultus, alacritate actionis, et constantia ac maturitate cogitationis. Unde et omnia quae necesse habebat abundanter ipsi cum sociis suis donabat: imo offerebat ut si vellet partem Galliarum non minimam illi regendam committeret, ac filiam fratris sui virginem illi conjugem daret, eumque ipse loco adoptivi haberet. At ille gratias agens. . . . . respondit se propositum alterius conversationis habere, et ideo relicta patria Romam iter agere coepisse. Quibus auditis antistes misit eum Romam, dato duce itineris, et cuncta simul quae necessitas poscebat itineris largiter subministravit, obsecrans ut cum in patriam reverteretur, per se iter facere meminisset. » Promisit Wilfridus et promissis stetit, ac post reditum cum tres annos Lugduni apud eum mansisset, attonsus est ab eo, et in tanto habitus amore, ut haeredem sibi illum facere cogitaret: sed ne hoc fieri posset, antistes crudeli morte praereptus est. » (Beda, ibid.)
 
 
-[0471A] {#pl.87.0471a}
+[471A] {#pl.87.471a}
 Causa necis Annemundi in breviario camerae Lugdunensis sic refertur: « Dum sublimitatis gloria celsior videretur in coetu, incidit cunctis in odium, qui tractare seditiose coeperunt sub clandestina accusatione, dicentes quasi regnum evertere moliretur occulte. Interea facta est conjunctio ex regis imperio in suburbano Aurelianensis urbis . . . . . in quam venerant proceres majores natu, ducesque cum plebibus. Huic loco solita vacatione B. antistitem cum fratribus crediderunt adfuturum, sed hic adhuc fessus, quo nuper laboraverat taedio venire non valuit. Sic, quem adversus (eum) conceperant, revelarunt dolum, et ejus germanum quasi praefectum Lugduni, quae est caput Galliae, vehementer angebant pro falso infidelitatis crimine, rex truncavit capite. Tunc vir Dei, addit libellus monialium S. Petri Lugdun., ex fratris interitu illico suae didicit vitae dispendium: et quia spiritus promptus est, et caro semper infirma, trepidans, paululum ab urbe declinavit praesentiam. Sed postea recordatus praemii, martyrio se cupiens munerari, ad propriam reversus est civitatem . . . . . Et jam tribus ducibus praeceptum fuerat ut B. pontificem sub fida custodia principi praesentarent, atque si resultasset, exstinctum relinquerent. Ocius Lugdunum perveniunt. » Captus est et abductus; ac, ut fert breviarii monial um antiphona, Cabilone mulctatur; et ut legitur in lectione octava Dominicae infra octavam: « Cum a praefecto et satellitibus ad locum S. Martialis civitati Aurelianensi vicinum regiis praesentandus conspectibus duceretur, in territorio Cabilonensi tentoria fixerunt. Ubi timentes ne gratiam apud regem inveniret, eorumque machinamenta reducerentur ad nihilum, inito consilio eum nocte occiderunt. » Aderat Wilfridus, magistrum secutus « desiderans cum eo pariter occumbere: sed hunc ubi peregrinum, atque de natione Anglorum cognovere, neque eum trucidare cum suo voluere pontifice. »
 
 
-[0471C] {#pl.87.0471c}
+[471C] {#pl.87.471c}
 Tempus ejus necis difficultatum seges est . . . . . « Brunechildis regina, inquit Beda, lib. V, cap. 20, missis militibus episcopum jussit interfici, » hoc est ante annum 616, quod stare nequit, ut jam initio hujus articuli demonstravimus. Unde viri doctissimi censent verba haec Brunichilda regina, male in Bedae textum irrepsisse. Alii sub Clotario tertio et Bathilde regina martyrio coronatum propugnant: ita vetus breviarium camerae Lugdunensis; « quasi regnum Clotarii III moliretur occulte » et infra: « conceptum quem adversus B. pontificem conceperant, revelarunt dolum, et ejus germanum. . . . . . . . . Rex et Bathildis regina truncaverat capite. » Verum, breviarium illud manifeste corruptum videtur, ut ipse Severtius fatetur. A primo ergo illius loco, haec duo verba Clotarii III sunt expungenda; in altero vero, hae delendae voces barbarae, germanum ejus (Rex) et Bathildis regina truncaverat capite. Ratio est quod in breviario monialium S. Petri, et libello coenobii a Severtio citatis, nomina Clotarii et Bathildis, imo et Ebroini omittantur. Sed et id palam est ex chronologia S. Wilfridi. Jam ostendimus eum natum fuisse anno 634. Cum solvit ex Britannia sexdecim circiter annorum erat, uti non obscure testatur Beda, lib. V, cap. 20, dicens: « ubi quartum decimum aetatis contigit annum, monasticam saeculari vitam praetulit . . . pater . . . annuit. Venit ergo in insulam Lindisfarnensem, ibique monachorum famulatui se contradens, diligenter ea quae monasticae castitatis erant, et discere curabat et agere . . . . didicit psalmos et aliquot codices, nec dum quidem attonsus . . . . in quo monasterio cum aliquot annos Deo serviret, animadvertit . . . . minime perfectam esse virtutis viam quae tradebatur a Scottis, proposuitque animo venire Romam, et qui ad sedem apostolicam ritus ecclesiastici, sive monasteriales servarentur, videre. » Hanc in rem adiit reginam Eanfledam, quae misit eum ad regem Cantiae Erconbertum, ut eum Romam honorifice transmitteret; ubi cum aliquandiu demoratus fuisset, Benedictus cognomento Biscop. cupiens et ipse Romam ire advenit, sicque ambo profecti sunt. Ex his liquet jam 14 annos natum monasterium adiisse, ad minus duos annos commoratum, conceptoque Romam adeundi consilio, reginam, et Cantiae regem adiisse et denique, ut probabilissimum est, annos natum 17 Romanum iter aggressum fuisse, Lugdunum mari terraque petiisse, moram ibi aliquandiu fecisse, exinde Romam profectum, in ea civitate aliquo tempore, ut quae decreverat exsequeretur, mansisse, Lugdunum reversum tres annos ibidem apud Annemundum mansisse, nec inde nisi post antistitis necem recessisse. Ex quibus evidens est S. antistitem neci traditum sub Clodoveo anno 655 aut 656. Eum Lugdunenses ut martyrem colunt IV Kalend. Octobris.
 
 
-[0472B] {#pl.87.0472b}
+[472B] {#pl.87.472b}
 S. antistitis corpus Lugdunum miraculo delatum fuisse videtur, nam ut habent veteres chartae parthenonis S. Petri apud Severt. « positum in navicula Araris absque nauclero, seu quocunque ductore, Lugdunum directum fuit. Res mira, quacunque parte transiret, omnia cymbala quae in his locis erant, absque agitante sonuerunt; atque duo candelabra argentea divinitus desuper lucentibus, sancto corpori in navi continuo adhaeserunt. Quod a clero Lugdunensi et civibus est receptum cum fletu maximo, gaudio tamen permixto. Et . . . cum quisque tantum sibi vindicare vellet thesaurum, et ad propriam deferre ecclesiam, nullatenus de loco dimoveri potuit. Qua de re valde admirati sunt omnes, atque suspicati id causae, quod nondum adesset processio monialium monasterii S. Petri. In eo enim erant duae Deo dicatae B. Annemundi sorores, quae accersitae devote illuc accesserunt. Quo cum pervenissent sorores, corpus fratris sui esse cognoverunt. Tunc sanctum corpus divinitus motum ad eas appropinquavit, satis clare innotescens apud easdem velle sepeliri . . . . . . obsequiis itaque funeralibus ab omnibus qui convenerant viris ecclesiasticis solemniter et cum maximo honore peractis, sanctoque B. martyris corpore in dicta S. Petri ecclesia recenter tumulato . . . . . adfuit quidam caecus, visuque recepto, duas lampades obtulit, perpetuoque cum olei liquore lucere ordinavit. » Idem testatur Leidradus in litteris ad Carolum Magnum dicens: « Monasterium puellarum in honorem sancti Petri dedicatum, ubi corpus S. Annemundi humatum est, quod ipse S. martyr episcopus instituit, ego fundavi cum ecclesia, quam domum restauravi. » Non me latet S. Nicetii canonicos sacrum illud corpus in suis cryptis conditum affirmare. Nostrum non est has lites definire, utriusque partis argumenta qui voluerit perpendere, Severtium adeat, qui ea abundanter subministrat. Valet tamen apud me plurimum Leidradi testimonium.
 
 
-[0472D] {#pl.87.0472d}
+[472D] {#pl.87.472d}
 Nescio quo fundamento nixus asseruerit Severt. Annemundum Clotarii, Clodoveo ex Bathilde regina anno ut videtur 651 nati patrinum fuisse; cum et id nullus scriptor antiquus asserat, et S. Audoenus in Vita S. Eligii notet eum Bathildi praedixisse masculam prolem in utero ejus gestari, addatque. « Haec autem omnia sicut praedixit, ita demum rerum eventus probavit: nam et regina filium protulit, et Eligius eum filiolum habuit; ac nomen ejus Clotarius quod dudum indiderat, vocitavit. »

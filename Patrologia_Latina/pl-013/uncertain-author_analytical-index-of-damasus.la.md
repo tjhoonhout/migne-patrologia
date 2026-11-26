@@ -1,17 +1,17 @@
 ---
-id: pl.013.1264
-sigla: pl.13.analytical-index-of-damasus
+id: pl.013.1264.la
+work: pl.013.1264
 title: "Analytical index of Damasus"
-work: "Analytical index of Damasus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1264.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Analytical index of Damasus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Index analyticus Damasi
 INDEX ANALYTICUS OPERUM SANCTI DAMASI.
@@ -74,5 +73,5 @@ X
 Z URSINUS sive Ursicinus antipapa: ejus electio excutitur, 118 et seq. Ordinatur die non legitima, 120. Roma ejicitur a Juventio P. U, ibid. Ab exsilio cum suis revocatur a Praetextato, et iterum ejicitur, 125. An Neapolitanus episcopus fuerit, 166. Exsul Romanos sollicitat adversus Damasum, 202, 203, 225. Mediolani residens societatem jungit cum Valente Petavionensi Ariano, 225. Exsul in Galliis, ibid. Gratianum accedit, ibid. Turbas iterum movit adversus Siricium, 251. URSINIANI ex clero Urbano quot, 122. Roma ejiciuntur, 126. XYXTI S. in martyrio comites, 408 et in addend. ZANOBIUS Florentinus episcopus, 139.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 This index refers only to the works of Damasus on columns 111 to 472.

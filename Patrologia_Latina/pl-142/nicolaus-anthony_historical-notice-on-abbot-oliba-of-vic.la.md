@@ -1,17 +1,17 @@
 ---
-id: pl.142.507
-sigla: pl.142.historical-notice-on-abbot-oliba-of-vic
+id: pl.142.507.la
+work: pl.142.507
 title: "Historical notice on Abbot Oliba of Vic"
-work: "Historical notice on Abbot Oliba of Vic"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/507.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Abbot Oliba of Vic
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA.(Apud Antonium, Bibliotheca Hispana vetus, tom. II, pag. 5.)

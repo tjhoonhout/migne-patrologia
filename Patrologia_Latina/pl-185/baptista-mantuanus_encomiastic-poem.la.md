@@ -1,17 +1,17 @@
 ---
-id: pl.185.2977
-sigla: pl.185.encomiastic-poem
+id: pl.185.2977.la
+work: pl.185.2977
 title: "Encomiastic Poem"
-work: "Encomiastic Poem"
 creator: "Baptista Mantuanus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2977.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Encomiastic Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Baptista Mantuanus  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Carmen encomiasticum
 CARMEN ENCOMIASTICUM in vitam et obitum B. Bernardi Clarae-Vallensis coenobii primi abbatis. AUCTORE BAPTISTA MANTUANO. (Ex VIII Fastorum.)

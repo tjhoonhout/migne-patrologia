@@ -1,17 +1,17 @@
 ---
-id: pl.101.4912
-sigla: pl.101.eulogy-of-alcuin
+id: pl.101.4912.la
+work: pl.101.4912
 title: "Eulogy of Alcuin"
-work: "Eulogy of Alcuin"
 creator: "J. Frobenius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4912.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Eulogy of Alcuin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: J. Frobenius  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Elogium Alcuini
 ELOGIUM HISTORICUM BEATI ALCUINI.(Mabill., Act. SS. ord. S. Benedicti.)
@@ -386,5 +385,5 @@ Anno 801 Carolo ex Italia revertenti gratulatur epist. 23 (nunc 129) . Eumdem ab
 88. Haec sunt quae de Alcuini scriptis observare potui. Superest ut fragmentum ejus epistolae ad Candidum et Nathanaelem exhibeam ex schedis nostris, uti pollicitus sum. (Vide inter epistolas Alcuini, tom. C. col. 408.)
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Vide Mabillonii Dissertationem de Alcuini Confessione fidei, supra, col. 1004. [EDIT.] Tomo I editionis nostrae. [EDIT.] Forte, theosophica.

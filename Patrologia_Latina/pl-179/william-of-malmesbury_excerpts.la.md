@@ -1,17 +1,17 @@
 ---
-id: pl.179.8899
-sigla: pl.179.excerpts
+id: pl.179.8899.la
+work: pl.179.8899
 title: "Excerpts"
-work: "Excerpts"
 creator: "William of Malmesbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179–1774A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8899.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Excerpts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: William of Malmesbury  
 **Series**: PL 179  
 **Columns**: 179–1774A  
-
 [179] {#pl.179.179}
 Excerpta
 EXCERPTA EX WILLELMI MALMESBURIENSIS ABBREVIATIONE AMALARII.(P. ALIXIUS, Praef. ad Joannis Parisiensis determinationem de modo existendi corpus Christi in Eucharistia; Loud. 1686, in-8o, p. 82, ex cod. ms. biblioth. Lambeth. n. 39, in-4o.)

@@ -1,25 +1,24 @@
 ---
-id: pl.219.4059
-sigla: pl.219.index-on-human-reason
+id: pl.219.4059.la
+work: pl.219.4059
 title: "Index on human reason"
-work: "Index on human reason"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0066"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–66"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4059.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on human reason
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0066  
-
+**Columns**: 219–66  
 [219] {#pl.219.219}
 Index de ratione humana
 XXXIX. INDEX DE RATIONE HUMANA ET DE EJUS EXCELLENTIA, POTENTIA, INFIRMITATE, LOGICO REFERENS ORDINE QUIDQUID DE HIS DIXERE SS. PATRES.
@@ -35,11 +34,11 @@ Ratio est mentis motio ea quae discuntur distinguendi et connectendi potens, S. 
 ### II.-- Rationis exsistentia.
 
 
-[0060] {#pl.219.0060}
+[60] {#pl.219.60}
 II.-- Rationis exsistentia.
 
 
-[0061] {#pl.219.0061}
+[61] {#pl.219.61}
 Anima humana est rationalis.
 Tertullianus, II, 295, 679; S. Hier., XXIII, 1025 ; XXX, 681 ; S. Aug., XXXII, 1048 ; XXXV, 1518 ; XXXVII, 1887; XL, 784 , 814 ; S. Prosperus Aquit., LI, 303 ; Gennadius LVIII, 984 , 985 ; S. Isid. Hisp., LXXXIII, 83 ; Florus, CXIX, 129 ; Joannes Scotus, CXXII, 735; S. Remigius, CXXXI, 60 ; S. Bruno, CLII, 64 , 1082 ; S. Anselmus, CLVIII, 215 , 440 , 534 ; Honorius Aug. CLXXII, 97 , 98 . Hugo de S. Vict., CLXXV, 419 ; CLXXVII, 559 ; Guillelmus abb. CLXXX, 703 ; Adamus Praem, CXCVIII, 100 .--Homo est animal rationale, Tert., II, 160; S. Hil. IX, 564 ; S. Hier., XXIV, 49 ; Dionysius Exiguus, LXVII, 357; S. Isid. Hisp., LXXXIII, 76 ; Joannes Scotus, CXXII, 756; S. Anselmus, CLVIII, 567 ; Hermannus, CLXXX, 14; S. Bern., CLXXXII, 621 , 746 .--Homo particeps rationis, Arnobius, V, 835 , 746 ; S. Aug., XLIV, 330 ; S. Leo, LV, 127 ; Boetius, LXIII, 655 ; LXIV, 12; S. Remigius Lugd., CXXI, 1112 ; Joannes Scotus, CXXII, 733 757; S Anselmus, CLVIII, 504; Rupertus, CLXVII, 257 .--Coeli ratio in animo est. Lact., VI, 636 .--Dedit homini artifex noster sensum et rationem, id. VII, 14 .--Per textum Genesis. Faciamus hominem ad imaginem et similitudinem nostram, plerique Patres rationis existentiam arguunt, S Hil., IX, 566 , 721 ; X, 134 ; S. Zeno, XI, 340; S. Ambr., XIV, 258 ; XV, 1214 ; S. Aug., XLII, 103 , 1040 ; XXXIV, 243 ; XXXVI, 218 ; XLII, 1004 ; S. Leo, LIV, 168 ; S Faustus, LVIII, 825; Eugyppius, LXII, 917 ; Virgilius. LXIX, 192; S. Greg. Mag., LXXV, 713 ; Ven. Beda, XCI, 29 ; XCII, 639 ; XCIII, 689 , 737 , 826 ; Alcuinus, C, 565 et seqq.; S. Fulg., LXV, 668 ; S Remigius Ant., CXXXI, 57 , 477; Guibertus, CLVI, 55 ; Petrus Alf., CLVII, 618 ; S. Anselmus Cant., CLVIII, 805 , 806 ; S. Bruno Segn. CLXIV, 158 ; Rupertus, CLXVII, 249 ; CLXXI, 183 et 184 ; Ven, Hildebertus, CLXXI, 1118 , 1215 ; Hugo de S. Vict., CLXXV, 37; Guillelmus abbas, CLXXX, 721 et 722 ; S. Bernard., CLXXXIII, 667 ; CLXXXIV, 774 ; Gerholsus, CXCIII, 629 , 683 ; Wolbero, CXCV, 1264 ; Petrus Pict., CCXI, 966 .--Scias te mortalem, rationalem, S. Amb., XV, 1214 .--Ratio naturale homini lumen, Rufinus, XXI, 786 .--Ratio inter bona homini a Deo concessa, S. Hier., XXIII, 1073 .--Homo per rationem naturae angelicae consors. S. Aug., XXXII, 1287 ; Eugyppius, LXII, 890; Jumilius, LXVIII, 26 ; LXXIX, 488 ; Ven. Beda, XC, 1113 ; Alcuinus, C, 517; Guibertus, CLVI, 590 ; S. Anselmus, CLVIII, 436 , 444; Rupertus, CLXIX, 212; S. Bern., CLXXXIII, 449 .--Ratio menti naturaliter inest, S. Aug, XLII, 999 et 1009 .--Ratio non in infantibus nulla sed sopita, id., XXXIII, 361 .--Homo per corpus communis cum bestiis, per rationem cum Deo, S. Petrus Chrysol, LII, 596 .--Deus hominem concessit sapere id., LII, 623 .--Primus homo rationali spiritu animatus est, S. Leo, LIV, 205 .--In homine neganda ratio, antequam negetur libertas. S. Faustus, LVIII, 831 .--Homo animalibus per rationem praestat, ibid., 830; Boetius, LXIV, 493; S. Greg. Mag., LXXV, 956 ; LXXIX, 614 ; S. Anselmus, CLVIII, 444; Rupertus, CLXVII, 266; Herveus, CLXXXI, 54 .--Anima perfectionem in ratione obtinet, Dionysius Exiguus, LXVII, 371 .--Homo ex corpore et anima rationali constat, Vigilius, LXIX, 196 .--Rationem homini inesse quis dubitet? Cassiod., LXX, 1284 .--Ratio in mente, sicut domina familiae, S. Greg. Mag., LXXV, 546 .--Rationabilitas in mente, sensualitas in carne, id., LXXXIII. 418 , S. Isid. Hisp., LXXXIII, 599 .--Anima dum discernit, ratio est, ibid., 84 .--Ratio est quasi vertex in anima, Beda Vener., XCIII, 522 , 552 .--Homo solus inter mortales ratione valet, Alcuinus, CI, 640 .--Anima nostra invisibilia videt, Joannes Scotus, CXXII, 1153.--Inest animae ratio, S. Petrus Dam, CXLIV, 565 .--Semper habemus instrumentum ratiocinandi, S. Anselmus Cant. CLVIII, 535.--Mens speculum Divinitatis per intelligentiam, id., CLVIII, 213 , 710.--Lux rationis in omnibus lucet, Rupertus, CLXIX, 213 .--Motus animae cogitatio rationis, Ven. Hildebertus, CLXXI, 1035 .--Sapientia mundi est ratio humana, Hugo de S. Vict., CLXXVII, 586 .--Corvus sine nigredine, nivis sine candore, et homo sine ratione non sunt, S. Bern., CLXXXIII, 1169 .--Anima ratione munita, Robertus Pullus, CLXXXVI, 734 .--Dominus tribuit nobis intellectum, Gelhohus, CXCIII, 838 .--Homo rationabilis, Wolbero, CXCV, 1223 .--In corpore humano inhabitat ratio, Adamus Praemonst, CXCVIII, 100 .
 
@@ -50,7 +49,7 @@ Homo ratione praeditus ut creationem percipiat et miretur, Lact., VI, 749 ; VII,
 ### IV.-- Rationis excellentia.
 
 
-[0062] {#pl.219.0062}
+[62] {#pl.219.62}
 IV.-- Rationis excellentia.
 
 ### 1o Circa veritates naturales.
@@ -64,7 +63,7 @@ Gentiles philosophi sola duce ratione multas supernaturales veritates detexerunt
 ### 3o Circa veritates morales.
 
 
-[0063] {#pl.219.0063}
+[63] {#pl.219.63}
 3o Circa veritates morales.
 In conscientia hominis existit lex naturalis, Tert., II, 398 , 600; S. Hil., IX, 604 ; S. Amb., XVI, 1251 ; XIV, 292 , 598; XVII, 755 , 771 ; Rufinus, XXI, 775 ; S. Hier., XXVI, 349; S. Aug., XXXIII, 683 , 1574; XXXIV, 673 ; XXXVI, 673 ; XLIV, 227 , 228 ; XLV, 1492 ; S. Petrus Chrysologus, LII, 198; S. Greg. Mag., LXXVI, 427; LXXV, 518 ; V. Beda, XCIII, 505 ; S. Remigius Lugd., CXXI, 1112 ; S. Bruno, CLIII, 29; S. Petrus Dam., CXLIV, 536 ; V. Hildebertus, CLXXI, 692 ; V. Godefridus, CLXXIV, 1131 ; Ger., CLXXXI, 102 ; S. Bern., CLXXXIII, 977 ; Garnerus, CXCIII, 287 ; Wolbero, CXCV, 1852; Petrus Celleusis, CCII, 924 ; Philippus de Harveng. CCIII, 851, 946 .--Homo naturaliter inter bonum et malum distinguere potest. S. Amb., XVI, 443 ; S. Anselmus, CLVIII, 214 ; Franco Affl., CLXVI, 725; Hugo de S. Vict., CLXXVI, 278 ; Robertus Pullus, CLXXXVI, 734 ; Garnerus, CXCIII, 187 ; Gerohus, CXCIII, 1320 ; Wolbero, CXCV, 1051 .--Ratio ad refrenandas libidines posita. S. Amb., XVI, 91 , 290 ; Rufinus, XXI, 709 ; S. Hier., XXIII 1025 ; S. Aug., XXXIV, 746 ; XXXVIII, 70 ; XLI, 427 ; Eugyppius, LXII, 726, 839 , 897 ; S. Greg. Mag., LXXV, 1048 ; Alcuinus, CI, 640 ; S. Remigius Ant., CXXXI, 164 ; Garnerus, CXCIII, 224 ; Alanus de Insulis, CCX, 141 .--Ratio nos docet recta, quae agere debemus; Rufinus, XXI, 749 ; S. Hier XXIV, 718 ; S. Aug., XXXII, 1312 ; XXXIV, 746 ; S. Prosperus Ag, 41 , 493 ; S. Faustus, LVIII, 825, 826; S. Greg. Mag., LXXV, 1154 . Guibertus, CLVI, 41 .--Philosophia omnium magistra virtutum. Boetius, LXIII, 605.--Est pars philosophiae ethica quae modum bene vivendi docet. Alcuinus, CI, 947 .--Profani moralium librorum auctores in multis sacris libris concordant. Lanfrancus, CL, 158 comment.--Tullius ad quasdam ordinis moralis veritates pervenit. V. Hildebertus, CLXXI, 1009 et seqq. --Ratio data ut voluntatem instruat. S. Bernard, CLXXXII, 1003 .--Peccatorum primus judex, ratio. Garnerus, CXCIII, 287 .
 
@@ -75,7 +74,7 @@ Ratione nihil praestantius in homine. Lact., VII, 19 , 595 ; S. Amb., XV, 1361 ;
 ### V.-- Rationis infirmitas.
 
 
-[0064] {#pl.219.0064}
+[64] {#pl.219.64}
 V.-- Rationis infirmitas.
 
 ### 1o Circa veritates naturales.
@@ -93,7 +92,7 @@ Ratio sibi derelicta notiones boni et mali mox confundit. Tert., I, 653; S. Brun
 ### 4o Infirmitas rationis generaliter expressa.
 
 
-[0065] {#pl.219.0065}
+[65] {#pl.219.65}
 4o Infirmitas rationis generaliter expressa.
 Humanum ingenium inveniendae veritati impar, Lact., VI, 346 ; S. Hier., XXIII, 508 .--Ratio humana in multis deficit S. Hil., IX, 76 , 78 ; S. Hier., XXIII, 541 ; XL, 786 ; Cassianus, XLIX, 1026 .--Prudentia saeculi stultitia, S. Hil., IX, 92 , 93 , 396, 538 ; X, 80 .--Caecitas hominis demonstratur, S. Zeno, XI, 344 .--In terra homo imperfecte cognoscit cuncta, S. Amb., XV, 1228 .--Multi a Deo recedunt, propter ignorantiam quae illis est, Id, XV, 1262 --Nec capere nec enarrare possumus plenitudinem veritatis, Id., XVII, 253 , Rufinus XXI, 689 .--Nosmetipsos ignoramus. Rufinus, XXI, 796 .--Anima per foramen aspicit veritatem. S. Hier., XXIII, 1108 .--Magis opinamur quam scimus, Id., XXIII, 1030 .--De statu nostro ignoramus, Id., XXIII, 1060 .--Nos decipientes et decepti, Id., XXV, 734 .--Ventis doctrinarum mens agitata, Id., XXV, 501 .--Sumus parvuli in videnda veritate, Id, XXX, 758 .--Anima ab ignorantia non potest esse libera, S. Aug., XL, 60 .--Homines velut caeci, Id., XXXVI, 1713 ; XXXVII, 1552; XLV, 1539 .--Errare humanum est, Id., XXXVIII, 901 , 987 .--De egestate humanae intelligentiae, S. Prosperus Aq, LI, 453 .--Verum multi quaerunt, pauci inveniunt, S. Isid. Hisp. LXXXIII, 600 .--Menti dura caecitas, S. Greg. Mag., LXXV, 887 .--Fragilitati humanae parva congruit scientia, V. Beda, XCI, 1015 .--Causa hominis error usu de Deo, Joannes Scotus, CXXII, 848.--Cavenda intellectus inopia, S. Remigius Ant., CXXXI, 60 .--Ratio humana conturbata, Id., CXXXI. 293.--Animalis homo spiritualia non percipit, S. Odo, CXXXIII, 534 .--Mentis humanae instabilitas, S. Anselmus, CLVIII, 809 .--Hominis imperfecta scientia, S. Bruno Segn., CLXIV, 651 , Id., CLXIV, 1140 ; Rupertus, CLXVII, 460 ; V. Hildebertus, CLXXI, 855; Hugo de S. Victore, CLXXV, 923 et seqq. --Homo in ignorantia positus, Honorius Aug, CLXXII, 243.--Non solum ignari, sed veritati obstantes, Hugo de S. Vict., CLXXVI, 302 .--Ratio nunc caeca, S. Bern., CLXXXII, 841 .--Anima illusionibus plena, Id., CLXXXIII, 531 .--Homo a lumine veritatis quasi exstinctus, Id., CLXXXIII, 95 .--Miseria animae ignorantia, Id., CLXXXIII, 367 .--De corrupta hominis anima, Id., CLXXXIII, 667 .--In ratione obscuritas ignorantiae, Adamus Praem, CXCVIII, 769 .--Anima illusionibus completa Innoc. III, CCXVII, 138.
 
@@ -107,7 +106,7 @@ Peccato anima excaecatur, S. Fulg., LXV, 539 ; S. Hil., IX, 944 ; S. Amb., XIV, 
 ### 2. Causa, superbia mentis.
 
 
-[0066] {#pl.219.0066}
+[66] {#pl.219.66}
 2. Causa, superbia mentis.
 Ratio quando errat prudentiam vult existimari, S. Hil., X, 158.--Per superbiam erraverunt philosophi, S. Zeno, XI, 318 et 319 ; S. Aug., XXXVIII, 777 , XXXII, 707 ; XXXIV, 440 ; Atto Vere., CXXXIV, 139 ; S. Petrus Dam.; CXLIV, 536 , S. Bruno, CLIII, 25 , Alanus de Insulis, CCX, 133 .--Superbia Adam in tenebris cecidit, S. Amb., XV, 1283 , S. Prosper Aq., LI, 237, 238 ; S. Greg. Mag., LXXIX, 564 ; S. Anselmus, CLVIII, 1422.--Veritas superbiae adversa, S. Amb., XV, 1783 .--Superbia haereticorum mater, S. Hier., XXV. 858 ; S. Aug., XXXII, 142 ; XXXVIII, 280 ; S Anselmus, CLXVIII, 554; CLIX, 123; Hugo de S. Vict., CLXXV, 923 , 924; Herveus, CLXXXI, 126 ; Garnerus, CXCIII, 153 .--Superbia Judaeos excaecavit, S. Aug., XXXV, 1778 ; S. Bruno, CLXIV, 181 , 186 ; CLXVIII, 130.--Superbia pellitur homo in tenebras S. Aug., XLIV, 206 .--Superbia aures cordis obstruit, id., XLIV, 618 .--Deus superbis veritatem denegat, S. Aug., XXXVIII, 437 ; S. Maximus Taur., LVII, 619 ; S. Greg. Mag., LXXVI, 412; Manegaldus, CLX, 156 ; Rupertus, CLXVII, 1628; Herveus, CLXXXI, 277 .--Sapiens non glorietur, S. Aug., XXX, 721 .--Superbia excaecat, S. Greg. Mag., LXXV, 1154 , LXXVI, 269, 595; Amulov., CXVI, 118 ; S. Petrus Dam., CXLIV, 233 ; CXLV; 576 , 577 , 700 ; Guibertus CLVI, 165 ; Rupertus, CLXIX, 670; V. Hildebertus, CLXXI, 688 ; Adamus Praem., CXCVIII, 770 .--Superbia dicit, bonum non facio quia nescio, Amulov., CXVI, 121 ,--Expositio errorum in quos incidit superbus, S. Odo, CXXXIII, 242 et seqq.; Manegaldus, CLV, 157 , 158 .--Ratio in fatuitate submergetur, Manegaldus, CLV, 155 .--Superbia negantur mysteria, quia incomprehensibilia, S. Anselmus, CLVIII, 263 .--Telo superbia mens perdita, Id., CLVIII, 869 .--Prae superbia, videre dedignaris vel scire, Rupertus, CLXVIII, 573.--Superbia rationi dominatur et reluctatur, V. Hildebertus, CLXXI, 190 .--Ignorantia poena elationis, Hugo de S. Victore, CLXXVI, 301 .--De superbia nascitur rationis expers animus, Id., CLXXVI, 999 et 1000 --Mens humana per superbiam decepta, Garnerus, CXCIII, 112 .--Superbi discere nolunt, Innoc. III, CCXVII, 1022 .
 

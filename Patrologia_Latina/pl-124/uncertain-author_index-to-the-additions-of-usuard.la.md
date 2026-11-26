@@ -1,17 +1,17 @@
 ---
-id: pl.124.1248
-sigla: pl.124.index-to-the-additions-of-usuard
+id: pl.124.1248.la
+work: pl.124.1248
 title: "Index to the additions of Usuard"
-work: "Index to the additions of Usuard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1248.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Index to the additions of Usuard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Uncertain author  
 **Series**: PL 124  
 **Columns**: 124  
-
 [124] {#pl.124.124}
 Index ad Usuardi auctoria
 INDEX AD USUARDI AUCTARIA.
@@ -111,5 +110,5 @@ Y
 Z Willibrordus ep. m., 3 oct. Willibrordus ep., 19 oct.; ordinat., 11 nov. Wimon ep., 21 oct. Winebaldus et Walburg., 18 dec. Winnehadus et Winocus, abb. c., 6 nov. Winobaudus presb., 6 apr. Winocus, 6 nov., elevat., 23 mart., transl., 18 sept.; Bergas, 30 dec. Winocus et Winnehadus, abb., conf., 6 nov. Winwalocus conf.; 2 mart.; translat., 28 apr. et 1 aug. Wirminus mil. m., 18 jan. Wiron ep. conf., 8 maii. Wilberada virg., 2 maii. Wilbertus episc. conf. col., 11 sept. Witbertus Gemblac. al. Guibert., 23 maii. Witeburga virg., 17 mart. et 8 jul. Wittekindus dux Westphaliae, 6 jan. Wivina virg. Bigard., 17 dec. Wlfadus m., 24 jul. Wlpecla virg., 7 sept. Wlsinus ep. transl., 28 apr. Wolfangus conf., 30 et 31 oct.; transl., 7 oct. Wolstanus episcop., 19 jan. Wolfelmus abb. Bruwil., 22 apr. Wulfrannus ep. conf., 23 apr; transl., 7 oct. Wulfrinus episc., 8 jan. Wulstanus ep. translatus, 7 jun. Xena sancta mater, 24 jan. Xenophon ejusque comitatus, 26 jan. Yda comitissa vid., 13 apr. Yduberga, 8 maii. Yonius m., 5 aug. Ythamarus ep. conf., 10 jul. Zacharias papa, 14 et 15 mart. Zacharias, 2 jun. Zacharias ep., 26 maii et 25 sept. Zelotus et soc. mm. Afr., 6 dec. Zemmeo m, 12 mart. Zenobia et Zenobius mm., 30 oct. Zenobius Florent., 25 maii; transl., 26 jan. Zeno m., 23 feb. Zenon Veronensis episc., 11 apr., 8 et 9 dec. Zenon monachus, 12 apr. Zenon episc. m., 12 apr. Zeno m., etc., 8 jul. Zenon et duo pueri, 2 sept. Zeno vel Geno m., 19 sept. Zeno et soc., etc., 8 dec. Zenon et Donatus rom., 31 dec. Zephyrinus pp, 29 dec. Zepherinus ep. Trev. pro Teverin., 21 dec. Zoerardus et Benedictus, 1 maii. Zoilus presb. conf., 27 dec. Zona Deiparae, 1 aug. Zosemus m., 11 mart. Zosimus abb., 12 apr.; conf., 15 jul. Zosimus cum Rufo, 16 dec. Zosimus et socc. mm., 20 oct. et 19 dec. Zoticus m., 31 jan., 2 et 11 feb. Zoticus, etc., 4 jun. Zoticus presbyt. orphan. altor, 30 dec.
 
 
-[124] {#pl.124.124}
+[124] {#pl.124.124.2}
 This index refers to the Matyrologium of Usuardus in PL 123 and 124.

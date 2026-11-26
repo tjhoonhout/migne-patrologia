@@ -1,17 +1,17 @@
 ---
-id: pl.092.3014
-sigla: pl.92.on-the-names-of-places
+id: pl.092.3014.la
+work: pl.092.3014
 title: "On the Names of Places"
-work: "On the Names of Places"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 92"
+authority-type: father
+edition: "PL 92"
 columns: "92"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3014.xml)"
 status: current
-anchors: "sigla.reference — {#pl.92.colN}"
+anchors: "migne-column — {#pl.92.colN}"
 ---
 
 # On the Names of Places
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.92.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 92  
 **Columns**: 92  
-
 [92] {#pl.92.92}
 De nominibus locorum
 EXPOSITIO DE NOMINIBUS LOCORUM, VEL CIVITATUM, QUAE LEGUNTUR IN LIBRO ACTUUM APOSTOLORUM.

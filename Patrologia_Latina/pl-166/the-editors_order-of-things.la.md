@@ -1,17 +1,17 @@
 ---
-id: pl.166.4374
-sigla: pl.166.order-of-things
+id: pl.166.4374.la
+work: pl.166.4374
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1600"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4374.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: The Editors  
 **Series**: PL 166  
 **Columns**: 166–1600  
-
 [166] {#pl.166.166}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.147.296
-sigla: pl.147.life-and-passion-of-saint-christina
+id: pl.147.296.la
+work: pl.147.296
 title: "Life and passion of Saint Christina"
-work: "Life and passion of Saint Christina"
 creator: "Alphanus of Salerno"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147–1282C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/296.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life and passion of Saint Christina
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Alphanus of Salerno  
 **Series**: PL 147  
 **Columns**: 147–1282C  
-
 [147] {#pl.147.147}
 Vita et passio S. Christinae
 VITA ET PASSIO SANCTAE CHRISTINAE VIRGINIS ET MARTYRIS, AB ALPHANO ARCHIEPISCOPO SALERNITANO SCRIPTA.(Edidit UGHELLI, Italia sacra, tom. X, col. 80.)
@@ -39,7 +38,7 @@ INCIPIT VITA ET PASSIO.
 Igitur Christina gloriosissima virgo, gente patricia Aniciorum exorta, in puerilibus admodum annis veterum philosophorum argumentis edocta, in ratione dicendi exercitata, poetarum usa carminibus, posse subtiliter disputare, civiliter agere, metro ludere prae cunctis comitibus videbatur. Ast ubi talibus disciplinis est plenius erudita, ineunte adolescentia, in qua nimirum maxima exstat dubietas quibus quisque velit vivendi studiis implicari, deliberatione habita cum duas cerneret vias, unam voluptatis, alteram vero virtutis, illam denique quae honestatis, decoris ac pudicitiae est cura ferventi ingreditur. Erat enim haec puella non solum generis ingeniique nobilitate fortunata, sed et pretiosissimae pulchritudinis specie decorata, ob quam multi eam in matrimonium juvenes petiere. Quibus tanquam semper adversus taedas jugalis amoris, connubiique illecebras perhorrebat. Pater vero ejus, Urbanus nomine, nolens deesse tam laudabili voto filiae, ratus eam vestali instinctu perpetua velle virginitate frui, hortatur uti cum duodecim ancillis diutina sibi familiaritate conjunctis more majorum suorum, quorum beneficia plurima in Romana republica essent, diis immortalibus debita absque ulla procrastinatione persolvat. At visa tametsi de exhibendis caeremoniis patris sanctione concutitur, tamen quia penes eumdem si adversaretur, cogendi potestas erat; ita sicut censuerat, simulato animo promissionem facit. Erat autem turris mirae altitudinis miraeque structurae.
 
 
-[1270B] {#pl.147.1270b}
+[1270B] {#pl.147.1270b.2}
 His obsequiis destinata, clauditur hic Christina cum collactaneis accuratissimis vestibus, et ornamentis praecipuis decoratis, quibus Urbanus in mandatis dat uti sacrificorum ritum magnifice doceant, simulque sacrorum numinum majestatem accuratissimis dictis extollant; et minatur poenam capitis nisi decretis suis paruerint. Stabant autem in ea pyramide, a parte occidentis, statuae Jovis et Apollinis, utraeque ex auro purissimo fusiles. Cumque famulae Dominici mandati memores statuunt ut ex condicto sacrificent, prosternentes se ad pulvinaria, offerre thura, hortantur dominam ut eadem faciat; at illa recusat; rogant, et abnegat; affirmat se palam Christi sponsam esse, et ideo manufactis simulacris supplicare in perpetuum non debere; ad hanc denique vocem comites obstrepunt, vestes quibus induebantur repente discindunt, et sese manibus lacerantes his in puellam clamoribus invehuntur: « Dic age, sacrilega, cujus fiducia in hanc declinas insaniam? unde tam reticendum nefas ore polluto evomis peritura? Quae te res ad tantam obscenitatem impulit? non forma, non genus, non divitiae deerant; huccine Urbani patris vitae peracta studia evasere? Ergone eo miseriarum perducitur, ut quam ipse primo ad honorem deorum immortalium, inde senatus plebis populique Romani artium liberalium disciplinis instrui voluit, per te potissimum clarissimi generis sui infamiam et perniciem sortiatur? Qui et si nihil saevi criminis alias videatur in patria commisisse, tamen quod te talem educaverit filiam, meritissime censebitur inter maximi reos facinoris. Ad hoc itaque obstinato animo dulcissima connubia exsecraris? et illustrissimorum juvenum amplexus, quibus nihil ne conjicitur quidem dulcius, reformidas, ut homini perdito virginitatis tuae insignia perdas? et numina, quibus, si optares, usui maximo fores, ad tui poenam exitii perhorrescas? An te latet quia ex quo tantae calamitatis portentum urbem irrepsit, Romani imperii status externarum gentium praeliis lacessitus imminuitur, variisque calamitatibus mancipatur? Exhibe ergo, dum vales, gratum diis obsequium, ne, ad iram ulterius provocatis, Augustalis sententiae motu immaturam mortem experiaris. »
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.040.2129
-sigla: pl.40.on-the-seven-vices-and-seven-gifts
+id: pl.040.2129.la
+work: pl.040.2129
 title: "On the Seven Vices and Seven Gifts"
-work: "On the Seven Vices and Seven Gifts"
 creator: "Uncertain author (Augustine of Hippo?); Uncertain author ("
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2129.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Seven Vices and Seven Gifts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (Augustine of Hippo?); Uncertain author (  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De VII vitis et VII donis
 TRACTATUS DE SEPTEM VITIIS ET SEPTEM DONIS SPIRITUS SANCTI.
@@ -99,5 +98,5 @@ Ibid., aliud est quod vides. Vignierius, aliud est ad quod vides.
 Ibid. y, forte legendum, non in hoc malam quod liberat: malum, inquam, non malam.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Ita Hugo Vict., lib. 1 Miscellan., tit. 54. Idem sic lib. 2 de Sacram., p. 13, cap. 1. Ita recenset et definit Hugo loco mox citato et Summae Sent. tract. 3. Apud Hugonem, non aeterna. Apud Hugonem, carnalia.

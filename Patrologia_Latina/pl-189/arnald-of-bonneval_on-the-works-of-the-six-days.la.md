@@ -1,17 +1,17 @@
 ---
-id: pl.189.4555
-sigla: pl.189.on-the-works-of-the-six-days
+id: pl.189.4555.la
+work: pl.189.4555
 title: "On the Works of the Six Days"
-work: "On the Works of the Six Days"
 creator: "Arnald of Bonneval"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189–1567C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4555.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # On the Works of the Six Days
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Arnald of Bonneval  
 **Series**: PL 189  
 **Columns**: 189–1567C  
-
 [189] {#pl.189.189}
 De operibus sex dierum
 ERNALDI ABBATIS TRACTATUS DE OPERIBUS SEX DIERUM Per Dionysium Perronnettum melodunensem et ecclesiasten Antissiodorensem in lucem editus.( Biblioth. Patr. Lugdun., t. XXII, p. 1284.)

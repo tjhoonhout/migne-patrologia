@@ -1,17 +1,17 @@
 ---
-id: pl.133.3637
-sigla: pl.133.historical-notice-on-pope-marinus-ii
+id: pl.133.3637.la
+work: pl.133.3637
 title: "Historical notice on Pope Marinus II"
-work: "Historical notice on Pope Marinus II"
 creator: "Charles Cocquelinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
+authority-type: father
+edition: "PL 133"
 columns: "133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3637.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Historical notice on Pope Marinus II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.133.colN}"
 **Author**: Charles Cocquelinus  
 **Series**: PL 133  
 **Columns**: 133  
-
 [133] {#pl.133.133}
 Notitia historica
 NOTITIA HISTORICA.(Apud Cocquelines, Bullar., privileg. Romanorum pontif. ampl. Collect.)

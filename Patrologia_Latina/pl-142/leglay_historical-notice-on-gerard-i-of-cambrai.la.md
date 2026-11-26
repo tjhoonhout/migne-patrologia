@@ -1,17 +1,17 @@
 ---
-id: pl.142.6335
-sigla: pl.142.historical-notice-on-gerard-i-of-cambrai
+id: pl.142.6335.la
+work: pl.142.6335
 title: "Historical notice on Gerard I of Cambrai"
-work: "Historical notice on Gerard I of Cambrai"
 creator: "Leglay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6335.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Gerard I of Cambrai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Leglay  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA IN GERARDUM I.(Apud D. Leglai, Cameracum Christianum, pag. 22.)
@@ -43,5 +42,5 @@ An. 1013, cum decreto, Treuga-Dei 2 vulgo appellato, cautum esset inter caetera,
 Laudatur ob restitutum ejus ope ordinem religionis monasticae quae pene annihilata erat in monasterio Malbodiensi, per Ansoaldem magnae sanctitatis virginem nec minoris eruditionis, quae prima litterarum elementa docuerat fratrem suum Theodericum postea abbatem et reformatorem S. Huberti, ut docet scriptor Vitae Theodorici. Cum Wipodone, episcopo Leodiensi, Engrobandum abbatem a regimine Laubiensis monasterii repulit, quod saeculariter viveret ac bona dissiparet: subrogato ei Richardo Virdunensi abbate, ex Balderico, lib. III, cap. 15. Restituit rem familiarem et asceticam disciplinam in monasterio S. Gisleni, a Simone abbate, cui Verricum subrogavit, pessumdatas; ibidemque praestitit in Alto-Monte, revocatis Benedictinis institutis, ut docet Bartholomaeus Fitzen e Societ. Jesu, in Florib. Leod., p. 5.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Setten ou Santen, dans le duché de Clèves; on croit que c' est le Vetera Castra de Tacite, où Civilis fut défait par Cérialis. La trève de Dieu, imaginée pour porter remède aux guerres privées, stipulait que personne ne pouvait attaquer son ennemi depuis le samedi à l' heure de none, jusqu' au lundi à prime; il était en outre défendu d' assaillir jamais un clerc ou moine marchant sans armes, ni un homme allant à l' église ou en revenant avec des femmes, ni les maisons environnantes jusqu' à la distance de trente pas.

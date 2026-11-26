@@ -1,17 +1,17 @@
 ---
-id: pl.151.8009
-sigla: pl.151.letter-to-lambert-of-arras
+id: pl.151.8009.la
+work: pl.151.8009
 title: "Letter to Lambert of Arras"
-work: "Letter to Lambert of Arras"
 creator: "Robert of Saint-Remi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8009.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Letter to Lambert of Arras
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Robert of Saint-Remi  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Epistola ad Lambertum Atrebatensem
 EPISTOLA ROBERTI ABBATIS S. REMIGII AD LAMBERTUM ATREBATENSEM.

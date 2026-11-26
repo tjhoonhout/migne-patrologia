@@ -1,17 +1,17 @@
 ---
-id: pl.173.1581
-sigla: pl.173.notice-on-stephen-of-paris
+id: pl.173.1581.la
+work: pl.173.1581
 title: "Notice on Stephen of Paris"
-work: "Notice on Stephen of Paris"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1581.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Notice on Stephen of Paris
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Uncertain author  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Notitia
 NOTITIA( Gallia Christiana, nov. edit., tom. VII, col. 59)
@@ -58,5 +57,5 @@ Stephani autem I hic esse mentionem probat charta donationum ab ipso factarum Ec
 Exstat tomo IV Scriptorum Historiae Francorum a Duchesnio editorum de morte Stephani ad Parisienses canonicos Hugonis de Dociaco Senonensis archiepiscopi epistola, in qua patrem, ordinatorem et doctorem sibi puero et juveni ereptum plangit eosque ad concordiam et unitatem hortatur.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Hist. Ecclesiae Paris. t. II, pag. 23. Spicileg. t. III, p. 149. Hist. Ecclesiae Paris. t. II, pag. 29. Ibid. p. 31. Ibid. p. 25. Epist. 45, 46, 47, 49. Hist. Ecclesiae Paris. t. II, pag. 27. Ibid. t. II, pag. 28. Spicileg. t. III, pag. 154 et seq. Spicileg. pag. 159, 160, 161. Ibid. pag. 155, 156, 157, 158 Ibid. t. III, pag. 163. Duchesne t. IV, pag. 746. Not. in S. Bernard. col. LVIII. Bernard. ep. 159. Ibid. ep. 158. Not. in S. Bernard. col. LIX. Hist. Eccles. Paris. t. II, pag. 50. Ibid. p. 50. Hist. Eccles. Paris. t. II, pag. 39. Labb. Melanges cur. pag. 608. Hist. sancti Martini a Campis, pag. 296. Spicil. t. II, p. 809. Hist. dom. Franc. t. VI, pag. 250. Ibid. p. 36.

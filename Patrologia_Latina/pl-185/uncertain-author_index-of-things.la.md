@@ -1,17 +1,17 @@
 ---
-id: pl.185.1341
-sigla: pl.185.index-of-things
+id: pl.185.1341.la
+work: pl.185.1341
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1341.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Index rerum
 INDEX RERUM ET VERBORUM VOLUMINIS SECUNDI. Revocatur lector ad numeros crassiores textui insertos. Littera n. notas designat.
@@ -111,5 +110,5 @@ W Vulpis fovea, carnis prudentia, 298. Vultus animi interpres est, 30. Oris supp
 Z Zelus justitiae sacerdotes et praesules exaltat, 744. Zelus lenitati non adversatur, 978. Zelum habens absque scientia, dum prodesse festinat, invenitur obesse, 299 Zeli fervorem diligit Deus, si adsint quaedam lactea fomenta parvulorum, 139.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 This index refers to the works of Bernardus Claraevallensis in PL 184-185

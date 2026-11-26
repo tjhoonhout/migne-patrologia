@@ -1,17 +1,17 @@
 ---
-id: pl.192.2975
-sigla: pl.192.on-the-most-holy-trinity
+id: pl.192.2975.la
+work: pl.192.2975
 title: "On the Most Holy Trinity"
-work: "On the Most Holy Trinity"
 creator: "Bandinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2975.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # On the Most Holy Trinity
@@ -19,380 +19,379 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Bandinus  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 De sacrosancta Trinitate
 MAGISTRI BANDINI DE SACROSANCTA TRINITATE LIBER QUI EST SENTENTIARUM PRIMUS.
 Περιοχὴ.-- Primo hoc libro (quemadmodum et in caeteris omnibus) mira usus brevitate ac perspicuitate Bandinus, vir (ut scripta evidenter commonstrant) in sacris litteris, Patrumque orthodoxorum lectione versatissimus, ex his ipsis luculenta methodo (praemissa generali totius Scripturae quasi materia) quam compendiosissime clarissimeque de sacrosancta disserit Trinitate: docens Deum in essentia unum, in personis trinum esse. Deinde quomodo hae personae inter se distinguantur, aliaeque ab aliis ortum ducant: interim, perennitate, magnitudine, ac potestate revera aequales. Postremo de Dei scientia, providentia, praedestinatione, potentia, ac voluntate, varias abstrusasque sed lectu perjucundas, nec minus utiles paucis agitat, clareque diluit quaestiones.
 
 
-[0971] {#pl.192.0971}
+[971] {#pl.192.971}
 DIST. I. Generalis Scripturae totius materia: res et signa. Quid res, quid signum. --Circa res divinas 1 , studiosis compendium aliquod coelesti favore tradere cupientes, admonemur quamprimum duo esse, in quibus praecipue doctrina Dei versatur, res scilicet et signa. Ut enim Augustinus ait 2 : Omnis doctrina, vel rerum est, vel signorum. Dicuntur autem res, quae ad aliquid significandum non adhibentur: signa vero, quorum usus in significando est: velut utriusque legis sacramenta.
 
 
-[0971A] {#pl.192.0971a}
+[971A] {#pl.192.971a}
 Rerum divisio. Divisionis usus. Quid frui. Quibus fruendum. Quibus utendum. Quid uti. --De his duobus, Deo scientiarum ferente opem, agere instituimus. Ac primum de rebus, postea de signis disseremus. De rebus Augustinus ait 3 : Rerum aliae sunt quibus fruendum est, aliae quibus utendum est, aliae quae fruuntur et utuntur. Rebus quibus fruendum est, beatificamur. Illae autem sunt Pater, et Filius, et Spiritus sanctus. Eadem tamen Trinitas, summa quaedam res est. Est autem frui, amore inhaerere alicui rei, propter seipsam. Quod Trinitati duntaxat convenire dignoscitur. Res vero quibus utendum est, sunt quibus adminiculamur, ut rebus beatificantibus inhaereamus: quae sunt mundus, et in eo creata. Quibus utendum est, ut in his invisibilia Dei, per ea quae facta sunt, intellecta conspiciantur, hoc est, ut de temporalibus aeterna capiantur (Rom. I) . Est enim uti: id quod in usum venerit, referre ad hoc obtinendum, quo fruendum est. Denique res, quae fruuntur et utuntur, sancti angeli sunt, et nos quasi inter utrasque, medii constituti.
 
 
-[0971C] {#pl.192.0971c}
+[971C] {#pl.192.971c}
 Sitne hominibus fruendum. --Sed quaeritur, utrum homines se invicem frui debeant? Ad quod Augustinus ita respondet 4 : Si propter se homo diligendus est, fruimur eo, si propter aliud, utimur eo. Ideo non videtur homo propter se diligendus, quia in eo quod propter se diligitur, quo solo fruimur, vita beata constituitur. Cujus etiam spes hoc tempore nos consolatur. In homine autem spes ponenda non est. Ergo homine fruendum non est, nec seipso etiam.
 Sed objicitur, quod Apostolus ad Romanos (XV) ait: Si vobis primum ex parte fruitus fuero. Sane subaudiendum est (in Domino) ut idem ad Philemonem (20) dicit: Ita frater, ego te fruar in Domino. Denique cum homine in Deo frueris, Deo potius quam homine frueris, ut Augustinus ait.
 
 
-[0971D] {#pl.192.0971d}
+[971D] {#pl.192.971d}
 Fruaturne nobis Deus. --Item quaeritur, utrum Deus fruatur nobis? Quod negat Augustinus 5 . Quia bono nostro non eget. Ait enim propheta: Bonorum meorum non eges (Psal. XV) . Non ergo fruitur nobis, sed utitur: alioqui si nec etiam utitur, quo modo nos diligat, non invenio. Nos quoque invicem nobis utimur, sed aliter atque ille. Ille enim utitur nobis, miserendo, ut se perfruamur: nos vero invicem utimur, cooperando, ut illo perfruamur.
 
 
-[0972A] {#pl.192.0972a}
+[972A] {#pl.192.972a}
 Sitne virtutibus fruendum. --Nec virtutibus etiam fruendum est, quia quo fruimur, propter se tantum, ut dictum est, amamus: virtutes autem propter beatitudinem, non propter se amamus. Unde Aug. 6 : virtutes forte quas propter solam beatitudinem amamus, sic persuadere nobis audent, ut ipsam beatitudinem non amemus. Quod si faciunt, etiam ipsas utique amare desistimus, quando illam, propter quam solam istas amamus, non amamus. At huic objicitur quod ait Ambrosius in Epistola ad Galatas 7 : Haec scilicet opera non nominat Apostolus virtutes, sed fructus, quia propter se petenda sunt. Quod si est, ergo propter se amanda sunt, non propter solam beatitudinem. Porro sciendum est, virtutes etiam propter se amandas esse, quia possessores suos pie ac sancte delectant, nec in aliquo contristant; verum hic non est sistendum, sed per eas, sicut per quaedam adminicula, ulterius progredimur, appetendo quiddam, in quo solo consecuto, finis gaudii et delectationis, quod est beatum esse, proponitur: hoc autem est summum et incommutabile bonum, Deus Trinitas. Atque ob hoc, virtutes propter solam beatitudinem amandas, dictum est. Utendum ergo virtutibus est, et per eas, non eis, summo bono est fruendum. Sic de voluntate cunctisque potentiis animae dicimus. Ita est distinctio rerum, ut praetactum est. Primum igitur ipso de quo loquimur adjuvante, de illis quibus fruendum est, agamus: scilicet, de sacrosancta atque individua Trinitate.
 
 
-[0972C] {#pl.192.0972c}
+[972C] {#pl.192.972c}
 DIST. II. De sacrosancta Trinitate. --Hoc itaque vera ac pia fide tenendum est, ut Augustinus ait 8 , quod Trinitas est unus et solus verus Deus: scilicet Pater, et Filius et Spiritus sanctus. Haec Trinitas unius, ejusdemque substantiae vel essentiae dicitur, creditur, intelligitur, quae summum bonum est.
 
 
-[0972D] {#pl.192.0972d}
+[972D] {#pl.192.972d}
 Reverenter disputandum de Trinitate. --De hac excellentissima re agamus cum modestia et timore: attentissimis etiam auribus atque devotis audiamus. Quia nec periculosius alicubi erratur, nec laboriosius aliquid quaeritur, nec fructuosius aliquid invenitur.
 
 
-[0973A] {#pl.192.0973a}
+[973A] {#pl.192.973a}
 Quisque denique in hac re studeat Augustinum imitari de se ipso dicentem: « Non pigebit me, sicubi haesito, quaerere: nec pudebit, sicubi erro, discere 9 .
 Quae fuerit intentio scribentium de Trinitate. --Inde sciendum est omnes in hac re catholicos tractatores intendisse docere secundum Scripturas, quod Pater, et Filius et Spiritus sanctus unius substantiae sint, et inseparabili aequalitate, unus Deus; ut doceatur unitas esse in essentia, et pluralitas in personis. Ideoque non credantur plures esse dii, sed unus Deus. Teneamus igitur Patrem et Filium et Spiritum sanctum, ut Aug. ait 10 , unum esse naturaliter Deum; nec tamen ipsum Patrem esse, qui Filius est: nec Filium ipsum esse, qui Pater est: nec Spiritum sanctum ipsum esse, qui Pater est aut Filius.
 
 
-[0973B] {#pl.192.0973b}
+[973B] {#pl.192.973b}
 Quo sit ordine de Trinitate agendum. --Praeterea, ut Aug. ait 11 , hoc modo in hac re agendum est, ut primum per Scripturas, an fides ita se habeat, monstretur: deinde adversus garrulos, rationibus catholicis, congruisque similitudinibus, pro asserenda fide defendendaque eatur: ut eorum scrutiniis satisfaciendo, modestos plenius instruamus. Illi autem si quod quaerunt, invenire nequeunt, de seipsis potius quam de ipsa veritate, ac nostra diffinitione vel assertione conquerantur.
 
 
-[0973C] {#pl.192.0973c}
+[973C] {#pl.192.973c}
 Testimonia Veteris Testamenti de divina unitate et Trinitate. Unitas naturae. --In medium itaque Veteris ac Novi Testamenti auctoritates proferamus, quibus unitatis ac Trinitatis veritas demonstretur. Ac primum ipsa legis occurrant exordia, Moyses ergo ait: Audi Israel, Dominus Deus tuus, Deus unus est (Deut. VI) . Item: Ego sum Dominus Deus tuus, qui eduxi te de terra Aegypti (Exod. XX) . Ecce hic asseritur unitas divinae naturae. Deus enim et Dominus, ut ait Ambrosius, nomina sunt naturae et potestatis 12 . Item alibi: Ego sum qui sum; et: Qui est, misit me ad vos (Exod. III) . Dicens, ego sum, non, nos sumus, et, qui est, non, qui sumus, apertissime unitatem divinae substantiae declarat.
 
 
-[0973D] {#pl.192.0973d}
+[973D] {#pl.192.973d}
 Personarum trinitas. --Personarum quoque pluralitatem et naturae unitatem simul Dominus ostendit dicens: Faciamus hominem ad imaginem et similitudinem nostram (Gen. I) . Cum enim, ut Augustinus ait 13 , dicit, faciamus, et, nostram, ostendit eumdem Deum, non unam, sed plures esse personas. Dicens vero, ad imaginem, unam ostendit esse naturam, ad cujus imaginem fieret homo. Item cum scriptum sit: In principio creavit Deus coelum et terram (Gen. I) : sciendum est quod Hebraica veritas habet eloym, ubi Deus scribitur, quod est plurale hujus singularis el, et interpretatur dii vel judices. Quod ergo eloym, non el, dixit Moyses, personarum pluralitatem indicavit. Ad quam etiam illud refertur. Eritis sicut dii (Gen. I) , pro quo Hebraeus rursum habet eloym, quasi dicat: Eritis sicut divinae personae. Denique maximus prophetarum David, super senes intelligens (Psal. CXVIII) , naturae divinae unitatem testatur, ubi ait: Dominus nomen est illi (Psal. LXVII) , non domini. Distinctionem quoque personarum innuit dicens: Verbo Domini caeli firmati sunt (Psal. XXXII) . Benedicat nos Deus noster, benedicat nos Deus, et metuant eum omnes fines terrae (Psal. LXVI) . Trina enim confessio Dei, trinitatem exprimit personarum: dum vero subjungit, eum, essentiae aperit unitatem. Item Isaias dicit, Seraphim clamare, sanctus, sanctus, sanctus, Dominus Deus (Isa. VI) . Ter autem dicendo sanctus: Trinitatem: Dominus Deus subjiciendo, unitatem, aperte distinguit.
 
 
-[0974B] {#pl.192.0974b}
+[974B] {#pl.192.974b}
 Veteris Testamenti testimonia de aeterna Filii ex Patre genitura. --Caeterum David ex persona Filii, divinam generationem ostendit ibi. Dixit Dominus ad me, Filius meus es tu, ego hodie genui te (Psal. II) . De hac Isaias ait: Generationem ejus quis enarrabit? (Isai. LIII.) De hac generatione Clemens in prima epistola sua, Jacobo episcopo scribit, dicens: « Hanc secretam originem, cum proprio Filio, novit ipse solus qui genuit. » Nec a nobis Deus discutiendus est, sed credendus, qui in nobis ipsis nescimus quod sapimus, scilicet quomodo sapientia, ingenium, aut intellectus, consilium, aut mens nostra generet verbum. Sufficit ergo nosse, quia lux genuit splendorem, sicut ait Propheta. In splendoribus sanctorum ex utero ante luciferum genui te (Psal. CIX) . Et alibi: Hic Deus noster, et non reputabitur alter ad eum (Baruc III) . In Sapientia quoque, de ipsa dicitur: Antequam terra fieret, ego jam concepta eram (Prov. VIII) . Necdum fontes, montes aut colles, et ego parturiebar. Item: Ego ex ore Altissimi prodivi primogenita ante omnem creaturam (Eccli. XXIV) . Ecce aperta de aeterna genitura testimonia.
 
 
-[0974C] {#pl.192.0974c}
+[974C] {#pl.192.974c}
 Geniturae temporalis testimonia. --Michaeas vero utriusque generationis Verbi, temporalis scilicet et aeternae, testimonium dicit sic: Et tu, Bethlehem Ephrata, parvulus es in millibus Juda, ex te mihi egredietur, qui sit dominator in Israel, et egressus ejus ab initio a diebus aeternitatis (Mich. V) .
 
 
-[0974D] {#pl.192.0974d}
+[974D] {#pl.192.974d}
 Testimonia de Spiritu sancto. --De Spiritu sancto etiam specialiter Scriptura ita testatur in Genesi: Spiritus Domini ferebatur super aquas (Gen. I) . Et David: Quo ibo a Spiritu tuo? (Psal. CXXXVIII.) Et in Sapientia: Spiritus sanctus disciplinae effugiet fictum (Sap. I) . Et Isaias: Spiritus Domini super me, etc. (Isa. LXI) .
 Novi instrumenti testimonia de iisdem. --Ut autem in medio duorum animalium veritas cognoscatur, et forcipe sumatur de altari calculus, quo ora fidelium tangantur, etiam Novi Testamenti, de divina Trinitate ac unitate, testimonia ponamus. Magister itaque veritatis dicit: Ite, baptizantes eos in nomine Patris, et Filii, et Spiritus sancti (Matth. XXVIII) . In nomine dicens, non in nominibus, ut ait Ambrosius, unitatem essentiae per nomina tria quae ponit, tres esse personas declarat 14 . Item: Ego et Pater unum sumus (Joan. X) . Unum dixit, ait Ambrosius, ne fiat discretio naturae vel potestatis 15 . Addidit, sumus, ut Patrem Filiumque cognoscas. Joannes etiam ait: In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum (Joan. I) . Aperte ostendens Filium aeternaliter esse apud Patrem, ut alium apud alium. Item alibi: Tres sunt qui testimonium perhibent in coelo, Pater, Verbum et Spiritus sanctus, et hi tres unum sunt (I Joan. V) . Apostolus quoque Trinitatem unitatemque distinguit ibi: Ex ipso, et per ipsum, et in ipso sunt omnia, ipsi gloria (Rom. II) . Ex ipso, ut Augustinus ait 16 , dicit propter Patrem: per ipsum, propter Filium: in ipso, propter Spiritum sanctum. Haec est Trinitas. Per hoc vero, quod non ait, ipsis gloria, sed ipsi, hanc Trinitatem, unum Deum esse ostendit: sane quia singulae pene syllabae Novi Testamenti, hoc concorditer insinuant, testimonia deinceps inducere omittentes, rationibus, congruisque similitudinibus prout infirmitas nostra valet, ita esse ostendamus.
 
 
-[0975C] {#pl.192.0975c}
+[975C] {#pl.192.975c}
 Dist. III. Tribus modis per creaturam Creator nosci potuit.--Invisibilia Dei per ea quae facta sunt, intellecta conspiciuntur a creatura mundi (Rom. I) , hoc est, homine, qui, dicente Apostolo, duobus juvabatur ut Deum invisibilem cognosceret, natura scilicet rationali, et operibus exterioribus, in quibus artificis aliquatenus relucet judicium.
 Ait enim Ambrosius 17 : Ut Deus qui natura invisibilis est, etiam a visibilibus posset sciri, opus fecit quod opificem sua visibilitate manifestavit, quod ab homine fieri impossibile est, vel ab aliqua creatura. Constat igitur super omnem creaturam illum esse, qui eam fecit, ac per hoc illum esse Deum, humana mens cognoscere potuit.
 
 
-[0975D] {#pl.192.0975d}
+[975D] {#pl.192.975d}
 Quem etiam cognoverunt philosophi omnia fecisse, et a nullo factum fuisse. Videbant enim omnem substantiam corpus esse aut spiritum: et hunc meliorem illo, sed longe meliorem qui utriusque Conditor est. Illum igitur principium rerum esse, rectissime crediderunt: qui factus non esset, et ex quo cuncta facta essent.
 Quod vero veritas Dei per ea quae facta sunt cognoscitur pluribus modis, pluraliter, invisibilia Dei, dicit Apostolus, cum simplex tantum essentia sit, et una (Rom. I) : Ex perpetuitate namque creaturarum, aeternus: ex magnitudine, omnipotens; ex dispositione, sapiens; ex gubernatione, bonus, intelligitur conditor Deus. Igitur per haec omnia, deitatis unitatem cognoscere potuit homo.
 
 
-[0976A] {#pl.192.0976a}
+[976A] {#pl.192.976a}
 Quomodo Trinitas noscatur per creaturas. --Trinitatis etiam indicium vel vestigium haberi potuit, per ea quae facta sunt. Ait enim Augustinus 18 : Haec omnia quae arte divina facta sunt, et unitatem quamdam in se ostendunt, et speciem et ordinem. Quodque enim creatorum, et unum aliquid est, et aliqua specie formatur, et aliquem ordinem petit aut tenet. Ecce tale vestigium ineffabilis Trinitatis apparet in creaturis. In ea namque summa origo, vel omnium rerum unitas est Pater. Omnium rerum pulchritudo perfectissima, Filius. Et beatissima delectatio, Spiritus sanctus. Sic igitur per ea quae facta sunt, in fide invisibilium adjuvamur.
 
 
-[0976B] {#pl.192.0976b}
+[976B] {#pl.192.976b}
 Quomodo in anima sit imago Trinitatis. In mente denique humana, quae divinitatis est imago, plenius haec intelligi poterunt. Etsi enim, ut Aug. ait 19 , amissa Dei participatione deformis sit mens humana, imago tamen Dei eo ipso permanet, quo capax ejus est, ejusque particeps esse potest. Quia meminit sui, intelligit se, diligit se: hoc si cernimus, cernimus Trinitatem, nondum quidem Deum, sed imaginem Dei invenimus, scilicet memoriam, intelligentiam et voluntatem. Haec igitur, et tria, et unum sunt. Nec enim, ut Aug. ait 20 , sunt tres vitae, sed una. Quae etiam relative dicuntur, ut Aug. ait, mens enim amare seipsam, vel meminisse non potest, nisi se etiam noverit. Nam quomodo amat, vel meminit quod nescit? Sic etiam de caeteris dicendum est. Mens autem ipsa vel vita ad se dicitur.
 
 
-[0976C] {#pl.192.0976c}
+[976C] {#pl.192.976c}
 Quomodo tria illa sint aequalia. Proinde et aequalia sunt non solum singula singulis, sed et singula omnibus. Memini enim me memoriam habere, intelligentiam et voluntatem; intelligo me intelligere, velle et meminisse; volo etiam me velle, et meminisse et intelligere.
 Quomodo illa tria dicantur unum. Sed quomodo haec dicuntur una mens, cum potius mentis vires dicenda videantur? Ideo scilicet quia in ipsa mente substantialiter existunt. Unde Aug. 21 : Admonemur haec in animo existere substantialiter, non tanquam in subjecto, ut color in corpore, quia, etsi relative dicuntur ad invicem, singula tamen substantialia sunt in sua substantia. Miro itaque modo, tria haec inseparabilia sunt a semetipsis, et eorum unumquodque, et simul omnia, una substantia sunt, ut dictum est.
 
 
-[0976D] {#pl.192.0976d}
+[976D] {#pl.192.976d}
 Quae dissimilitudo sit creatae et increatae Trinitatis. Cum autem per haec appareat trinitas creata increatae similis Trinitati, in pluribus tamen dissimilis existit, quod facile ostenditur si advertatur. Ecce enim unus homo est, qui habet haec tria. Non autem ipse est haec tria, nec haec tria sunt unus homo: ibi vero unus Deus est tres personae: et tres personae, unus Deus. Item hic est tantum una persona, ibi autem tres personae sunt, Pater et Filius et Spiritus sanctus. Denique, hic nullum horum trium est homo: ibi vero quaelibet personarum plenus et perfectus est Deus. Multum igitur mens nostra distat a Trinitate increata. Quae quidem mens imago Dei est, ut Aug. ait 22 , non ideo tantum quia meminit sui, intelligit, ac diligit se: sed quia potest etiam et meminisse, et intelligere, et amare illum, a quo facta est. Per quod unitatem in Trinitate, et Trinitatem in unitate intelligere valet. Intelligit enim unum tantum esse principium rerum, quia si plura essent, vel omnia essent insufficientia, vel caetera praeter unum supervacanea essent. Illud autem principium, non fatuum putavit, unde sapientiam ibi esse intellexit, quam cum diligit, etiam amorem ibi esse recta ratione deprehendit. Patet ergo quomodo mens nostra Deo sit similis, qualiter etiam per eam deitatis unitas atque Trinitas homini potuit innotescere.
 
 
-[0977B] {#pl.192.0977b}
+[977B] {#pl.192.977b}
 De Trinitatis unitate. Firmum argumentum confirmandae Trinitatis. Ergo secundum praedictorum significationem, credamus Patrem et Filium et Spiritum sanctum unum esse in natura, et trinum in personis. Ut enim Aug. ait 23 : Una est natura sive essentia Patris, et Filii, et Spiritus sancti, non una persona. Si enim sic esset una persona, sicut est una substantia Patris et Filii et Spiritus sancti, veraciter Trinitas non diceretur. Item Trinitas quidem esset vera, sed unus Deus Trinitas ipsa non esset, si Pater et Filius et Spiritus sanctus sicut sunt personarum proprietate ab invicem distincti, sic quoque essent naturarum diversitate discreti. Teneamus igitur, quod in illa sancta Trinitate, unus est Pater, qui solus genuit Filium: et unus est Filius, qui solus est de Patre natus: et unus est Spiritus sanctus, qui solus ab utroque procedit. Quod totum non potest una persona, hoc est gignere se, et nasci de se, et procedere a se.
 
 
-[0977D] {#pl.192.0977d}
+[977D] {#pl.192.977d}
 DIST. IV. An Deus recte dicatur genitus. --Emergit igitur hic quaestio. Utrum se Deus genuerit? Constat quippe, quod Deus genuit Deum, quia Pater genuit Filium, et uterque est Deus. Ex hoc ita proceditur. Si Deus genuit Deum, ergo aut se Deum, vel alium Deum: quod si alium, non est tantum unus Deus. Si autem seipsum, ergo aliqua res seipsam genuit. Cui contradicit Aug. inquiens 24 : Qui putant ejus esse potentiae Deum, ut seipsum genuerit, eo plus errant, quod non solum Deus ita non est, sed nec ulla creatura: Nulla est enim res quae seipsam gignat. Videtur tamen Aug. sibi obviare, ubi dicit 25 : Deus Pater se alterum genuit, quod ita sane intelligitur, hoc est, de se alteram genuit personam: vel genuit alterum, id est Filium, qui hoc ipsum est quod ipse. Illationi autem praedictae, scilicet, si Deus genuit Deum, ergo vel se Deum, vel alium, ista similitudo obloquitur: Filius Dei coepit esse persona hominis, ergo vel ea quae ipse est persona hominis, vel alia: quod utrumque cum sit absurdum, nequaquam est concedendum. Ita et de similibus est dicendum.
 
 
-[0978A] {#pl.192.0978a}
+[978A] {#pl.192.978a}
 Eamdem tamen quaestionem aliis urgent verbis. Deus Pater genuit Deum, ergo vel Deum qui est Deus Pater, per quod videtur seipsum genuisse, vel Deum qui non est Deus Pater, per quod videtur alium Deum genuisse. Sed licet hoc catholice concedi possit, quia haec oratio, Deus Pater, non secundum substantiam dicitur, sed personalis est: ad omnem tamen pertinaciam evacuandam, illam propositionem, scilicet Deus Pater genuit Deum, qui non est Deus Pater, ex vi relationis determinandam admonemus, ut scilicet (qui) relatum simpliciter ad Deum, falsum inducat: relatum vero ad Deum genitum, convenienter, verum proponat. Est enim Deus Pater, idem Deus qui et genitus, non tamen Deus Pater est genitus Deus, quia sic una persona esset alia, quod absit!
 
 
-[0978B] {#pl.192.0978b}
+[978B] {#pl.192.978b}
 DIST. V. An essentia divina recte dicatur genita aut genuisse. --Consequenter quaeritur, an Pater genuerit divinam essentiam, an ipsa Filium, an essentia essentiam, nec ne? Quod Pater divinam essentiam genuerit, videtur ex verbis Aug. dicentis: Deus cum Verbum genuit, id quod est ipse, genuit 26 . Item Deus Pater qui verissime se indicare animis cognituris et voluit et potuit, hoc ad seipsum indicandum genuit, quod est ipse qui genuit. Ipse autem nihil aliud est, quam divina essentia, quare videtur ipsam genuisse. Caeterum praedicta sic intelligenda dicimus, Pater, id quod est ipse genuit, hoc est Filium, qui est id quod Pater est, sed sed non is qui Pater. Alius est enim Pater, alius Filius, sed non aliud.
 
 
-[0978C] {#pl.192.0978c}
+[978C] {#pl.192.978c}
 Essentiam non esse genitam probat. --Porro quod Pater divinam essentiam non genuit, triplici ratione probatur. Prima, si eam genuit, sequitur quod relative dicitur ad eam. Quod si est, non indicat hoc nomen (divina essentia) substantiam. Ait enim Aug. 27 : Quod relative dicitur, substantiam non indicat. Secunda, quod si ipse genuit eam, cum ipse sit divina essentia, idem genuit seipsum, quod esse non potest, ut praedictum est. Tertia, quia si eam genuit, non genitor geniti, sed genitum erit causa genitoris, ut sit, et Deus sit, quippe divina essentia Deus Pater, et est, et Deus est. Similiter dicendum est, quod neque divina essentia genuit Filium, quia ad eum relative non dicitur.
 
 
-[0979A] {#pl.192.0979a}
+[979A] {#pl.192.979a}
 Nec essentia genuit essentiam, praedicta scilicet ratione, quia idem non generat seipsum. Verum ei quod dicimus, Augustinus contra ire videtur. Dicit enim 28 : Sicuti de essentia, essentia: sic sapientia de sapientia. Et alibi 29 : Christum Dei Filium verum Deum crede, ut divinitatem ejus de natura Patris esse natam, non dubites. Haec autem, et si qua similia, sic intelligenda noveris, sicuti de essentia, etc., hoc est, sicuti Filius essentia de Patris essentia est, sic et Filius sapientia de Patre sapientia est. Quod autem sic sane exponitur, ex verbis conjice Augustini dicentis: Ideo Christus dicitur virtus, et sapientia Dei, quia de Patre virtute et sapientia, ipse quoque virtus et sapientia est 30 .
 
 
-[0979B] {#pl.192.0979b}
+[979B] {#pl.192.979b}
 Videtur etiam praedictis contrarium, quod Hilarius ait 31 : Nihil nisi natum habet Filius. At Filius habet etiam essentiam divinam (tota enim est in eo) quare videtur, et ipsa nata esse. Idem apertius dicit 32 : Non corporali insinuatione Patrem in Filio praedicamus, sed ex eo ejusdem generis, genitam naturam, naturaliter in se gignentem habuisse naturam. Ecce his verbis manifeste dicit, Dei naturam genitam, et genuisse. Sane ut idem dicit 33 , intelligentia dictorum ex causis est assumenda dicendi. Non enim sermoni res, sed rei est sermo subjectus. Haec ergo verba sic fideliter accipi possunt. Nihil habet Filius nisi natum, hoc est, nihil habet Filius, secundum quod Deus, nisi quod nascendo accepit. Item, praedicamus ex eo ejusdem generis naturam genitam, etc., hoc est, praedicamus Patrem qui est natura, esse naturaliter in genito, id est in Filio a se genito, qui est eadem natura qui Pater est. Unde idem Hilarius: Eamdem naturam habet genitus, quam ille qui genuit 34 .
 
 
-[0979C] {#pl.192.0979c}
+[979C] {#pl.192.979c}
 Quid sit, Pater de sua substantia Filium genuit. --Frequenter quoque occurrit legenti: Patrem de sua natura Filium genuisse. Unde Aug. 35 , Pater Deus, de nullo genitus Deo, semel de sua natura sine initio genuit Filium Deum. Item Aug. super illud: Qui eruit nos de potestate tenebrarum, et transtulit in regnum Filii charitatis suae. Quod dictum est, inquit, Filii charitatis suae, nihil aliud intelligitur, quam Filii sui dilectissimi, quod est, Filii substantiae suae. Charitas quippe Patris, quae in natura ejus est, nihil est aliud, quam ipsa natura, atque substantia: ac per hoc Filius charitatis ejus, hoc est, qui de substantia ejus est genitus. Idem quoque ait 36 : Substantiam Dei genuisse Filium. Carnalibus, inquit, cogitationibus pleni, substantiam Dei de seipsa gignere Filium non putatis, nisi hoc patiatur, quod substantia carnis patitur, quando gignit. Erratis non scientes Scripturas neque virtutem Dei (Matth., XXII) . His verbis plane videtur natura Dei vel substantia genuisse Filium. Ne autem haec, et si qua similia, vasa mortis sint nobis, sed vitae ad simplicitatis sensum, quae est amica veritatis, hujusmodi semper reducenda monemus. Sine praejudicio itaque dicimus, quae de natura, vel substantia dici videntur, ad personas esse referenda. Quae sane non nomine personarum, sed naturae ipsius expresserunt auctores, per hoc nobis insinuantes ejusdem naturae et substantiae, et immutabiliter, ut ait Hilarius, ac individualiter tres esse personas. Unde Aug. in eodem: Trinitas haec unius ejusdemque substantiae est 37 .
 
 
-[0980A] {#pl.192.0980a}
+[980A] {#pl.192.980a}
 DIST. VI. Pater volens ne an nolens genuerit. Pater genuit natura. --Praeterea quaeritur: An Pater voluntate, an necessitate genuerit Filium: an nolens an volens sit Deus? Quod voluntate genuerit, sic videtur posse probari. Idem est natura Patris et ejus voluntas. Concedis autem quod natura genuit, ergo et voluntate, sed hoc facile in simili refellitur. Idem est enim ejus scientia et voluntas, ergo quaecunque eo sciente fiunt, et volente: non sequitur. Necessitate autem non genuit, quia, ut Aug. ait, grandis miseria et absurditas poneretur in Deo, si necessitate genuisse diceretur 38 : Dicimus ergo, quod neque volens neque nolens genuit, hoc plane sensu, voluntate scilicet praecedente vel sequente genituram, ut putabat Eunomius 39 . Voluntas enim generandi in Patre, et ipse genitus simul ab aeterno fuerunt, sicut Aug. dicit: Filius Dei semper fuit cum Patre, nec praecessit eum paterna voluntas ut esset 40 . Secundum hoc igitur dicimus, quod Filius non voluntate sed natura sit Filius: et sicut Pater Deus est natura, non voluntate, sic Filius etiam et Spiritus sanctus. Quod quia Eunomius intelligere non potuit, nec credere voluit. Unigenitum Dei dixit, non naturae, sed voluntatis Filium esse. Sane hujus dialectica deridenda est, ut Aug. ait 41 : Tenendum itaque est, quod Pater non voluntate genuit Filium, quia voluntas generandi Filium non praecessit. Nec necessitate, ne absurde de Deo loquamur, sed natura genuit. Est enim, ut Hilarius ait: Natura Filius, qui eamdem naturam quam ille qui genuit, habet.
 
 
-[0980D] {#pl.192.0980d}
+[980D] {#pl.192.980d}
 DIST. VII. Cum Pater et Filius una eademque sint essentia, ut dictum est, tenendum quoque est unam eamdemque esse potentiam utriusque. Est enim ibi omnino idem esse quod posse. Unde constat, quae quidquid potest Pater, Filius quoque potest. Verum de hoc difficilis oritur quaestio. Si enim quidquid Pater potest, et Filius: igitur Filius potest generare, quia Pater potest hoc. Quod similitudine infirmatur: Quidquid enim est Pater, et Filius est: ergo Filius est Pater, quia Pater est Pater, quod non sequitur. Ideo scilicet quia Patrem esse Patrem, non est Patrem esse aliquid, sed ad aliquid. Sic forte non infideliter dicitur Patrem posse generare, non est Patrem posse aliquid. Quippe sicut Pater, ita et generare ad relativum pertinet. Vehementius sane urgetur quaestio, ex verbis Aug. contra Maximinum haereticum, qui Patrem asserebat Filio potentiorem, eo quod Pater potuit generare, et genuit Filium Deum creatorem, Filius autem non. Cui Aug. ait 42 : Absit! ut ideo potentior Pater sit Filio, sicut putas, quia creatorem genuit Pater, Filius autem non genuit creatorem. Neque enim non potuit, sed non oportuit. Quod si diligenter attendas, dicere videtur quod potuit et Filius generare, sed non oportuit. Proinde cur non oportuit? subdit Aug.: Esset enim, inquit, immoderata divina generatio, si genitus Filius nepotem gigneret Patri, quia et ipse nepos, nisi avo suo pronepotem gigneret, secundum vestram mirabilem sapientiam, impotens diceretur. Similiter etiam ille, si nepotem non gigneret avo, et pronepotem proavo, non diceretur a vobis omnipotens. Nec impleretur generationis series, si semper alter ex altero nasceretur. Nec enim eam perficeret ullus, si non sufficeret omnipotens unus. Sic ergo intelligendum putamus, quod praemissum est, scilicet non enim non potuit, sed non oportuit, hoc est non ex impotentia est, quod Filius non genuit, sed quia ei non conveniebat, ratione quae praedicta est. Sicut Pater non est Filius, nec Filius Pater, nec esse potest. Quod non ex impotentia alterutrius est, sed quia non convenit Patri esse Filium, aut Filio esse Patrem. Quod autem Aug. dicit 43 Maximino quaerenti, quare Pater non potest esse Filius, vel Filius Pater? Non utique, inquit, ex impotentia, sed Pater proprietate generationis Pater est, qua oportet cum non esse Filium: et Filius proprietate nativitatis Filius est, qua oportet eum non esse Patrem. Sic itaque non ex impotentia, sed proprietate generationis Pater generat, qua oportet eum non gigni. Et Filius proprietate nativitatis gignitur, qua oportet eum non gignere.
 
 
-[0981D] {#pl.192.0981d}
+[981D] {#pl.192.981d}
 Filius non potuit generare. --Denique probatur Filium generare non posse. Si enim potuit generare, ergo potuit esse Pater: quod si potuit esse Pater, ergo vel Patris, vel sui, vel Spiritus sancti, vel alterius. At alterius non, quia nullus alius ab aeterno esse potuit. Sed neque Patris, quia ingenitus et innascibilis est: nec sui, quia nulla res seipsam generare potest: neque Spiritus sancti, quia ipse non potest nasci, alioquin esset alterabilis. Relinquitur ergo, quod Filius generare non potuit.
 Quomodo Pater et Filius ejusdem sint potentiae. --Proposita ergo quaestio sic expedienda videtur. Quidquid Pater potest, et Filius, hoc est, quidquid Patris potentiae est subjectum, et Filii potentiae similiter, quia eadem omnino est. Subjecta vero potentiae appellamus ea, quae ipsam potentiam sequuntur. Generatio autem vel generare, nec praecedit nec sequitur potentiam: simul enim cum ea est ab aeterno. Caeterum si conceditur, quod posse generare sit aliquid posse, sic objicitur? Hoc posse habet Pater, quod non habet Filius: ergo aliquod posse habet Pater quod non habet Filius. Respondetur a simili, hoc esse habet Pater, quod non habet Filius, scilicet esse Patrem: ergo aliquod habet esse Pater quod non Filius, falsum est. Omne enim et totum esse Patris est omnino et Filii. Dicimus autem, quod eadem potentia prorsus est Patris et Filii, licet non penitus quidquid de Patre dicitur, secundum ipsam de Filio dicatur. Quod patet in simili. Idem enim conjugium, penitus est in istis duobus, et tamen secundum ipsum, vir dicitur maritus et non uxor: femina vero uxor, et non maritus: vel ut manifestius dicatur: eadem est omnino voluntas Patris et Filii: ea tamen vult Pater Pater esse, et non Filius. Et Filius vult esse Filius, et non Pater. Sic ergo eadem est Patris et Filii potentia, ea tamen potest Pater generare, et genitus non esse: Filius genitus esse, et non generare. Vel non insubtile est, si quis dixerit Patrem posse generare, hoc non ex sola potentia posse dici, sed ex proprietate etiam generationis. Quae cum Filio non conveniat, nulli mirum, si posse generare ei non convenit.
 
 
-[0982C] {#pl.192.0982c}
+[982C] {#pl.192.982c}
 Qualiter potentiam generandi habeat Filius. --Si autem dicitur, Filius habet potentiam generandi, sic distingue. Habet potentiam generandi, hoc est, ut generet, vel generare possit: falsum est. Habet autem potentiam generandi, qua scilicet generatur, vel generari potest.
 Impersonaliter verum est. Sicut habes scientiam scribendi, hoc est, qua scis scribere, falsum: sed qua scitur scribere, verum. Dicimus etiam, quod in progressu praedictae oppositionis, scilicet, quidquid potest Pater, et Filius: sed Pater potest generare, ergo et Filius. Hoc verbum, potest, aliter in propositione, aliter in assumptione, vel conclusione accipitur. Sicut haec verba, Deus, et, est, in diversis locis posita, aliter et aliter significant. Exempli causa, omne quod Deus Pater est, idem Deus Filius est; sed Pater est Deus generans, ergo et Filius est Deus generans, non sequitur. Item, quidquid est Pater, et Filius; sed Pater est generans, ergo et Filius est generans, non sequitur. Ideo, quia haec verba, Deus, et, est, in propositionibus essentialiter significant. Deinde vero personaliter consignificant. Sic igitur praedicta quaestio multis modis solvitur. Et Filium non posse generare, sed gigni: Patrem autem generare posse, et non gigni, vere creditur et intelligitur.
 
 
-[0983A] {#pl.192.0983a}
+[983A] {#pl.192.983a}
 DIS. VIII.--Nunc de veritate divinae essentiae agendum est. Est itaque Deus sine dubio substantia, vel si melius dicatur, essentia, quam Graeci ουσίαν vocant. Sicut enim ab eo, quod est sapere, dicta est sapientia, et ab eo quod est scire scientia, ita ab eo, quod est esse, dicta est essentia. Et quis major est illo qui dixit: Ego sum qui sum; et: Qui est, misit me ad vos? (Exod. III.) Ipse, inquam, vere et proprie dicitur esse, cujus essentia non novit praeteritum, nec futurum. Unde Hieronymus scribit ad Marcellam 44 : Deus solus qui exordium non habet, verae essentiae nomen tenet. De quo enim dicitur, fuit, non est: et de quo dicitur, erit, nondum est. Deus autem tantum est: qui non novit fuisse, vel futurum esse. Solus igitur Deus vere est, cujus essentiae comparatum nostrum esse nihil est.
 
 
-[0983B] {#pl.192.0983b}
+[983B] {#pl.192.983b}
 Caeterum his occurrunt, quae frequenter Scriptura commemorat: Deus fuit ab aeterno, fuit semper, et erit in saecula, et hujusmodi. Augustinus etiam super Joannem ait 45 : Quum de sempiterna re proprie dicatur, est, secundum nos bene dicitur, fuit, et erit. Fuit, quia nunquam desiit; erit, quia nunquam desinet; est, quia semper est; non praeteriit, quasi quod non maneat; non erit, quasi quod non erat, qualiter de nobis non dicitur. Secundum haec ergo verba Hieronymum intelligentes dicimus: Non novit fuisse vel futurum esse, hoc est, non praeteriit, neque desinet esse, sed tamen est tantum, quia semper est.
 
 
-[0983C] {#pl.192.0983c}
+[983C] {#pl.192.983c}
 Licet enim verba substantiva diversorum temporum de Deo dicantur, non tamen temporales motus esse distinguunt, sed essentiam Divinitatis simpliciter insinuant. Deus ergo solus, et proprie naturaliter dicitur essentia vel esse. Unde Hilarius 46 : Non est Deo accidens esse, sed subsistens veritas et manens causa et naturalis generis proprietas.
 Deus est incommutabilis. --Quae essentia Dei, proprie incommutabilis est, quia nec mutatur, nec mutari potest. Unde Augustinus 47 : Aliae, inquit, essentiae vel substantiae capiunt accidentia, quibus in eis fiat immutatio. Deo autem nihil horum accidere potest, ideoque ejus sola substantia vel essentia incommutabilis est.
 
 
-[0983D] {#pl.192.0983d}
+[983D] {#pl.192.983d}
 Omnis creatura mutabilis. --Ac per hoc Apostolus de Deo ait: Qui solus habet immortalitatem (I Tim. VI) , eam intelligens immutabilitatem, quam nulla habere potest creatura, quoniam solius Creatoris est. Unde Jacobus apostolus: Apud quem non est transmutatio, nec vicissitudinis obumbratio (Jacob. I) . Et David: Mutabis eos et mutabuntur, tu autem idem ipse es (Psal. CI) . Et alibi: Ego Deus et non mutor (Malach. III) . Caeterum omnis creatura mutabilitati subjacet, quae, ut ait Augustinus 48 , nonnulla mors ipsi creaturae est, quia facit aliquid in ea non esse, quod erat. Siquidem ipsa anima humana, licet immortalis sit, quia secundum suum modum nunquam vivere desinit, habet tamen mortem suam, quia si juste vivebat, et peccat, moritur justitiae; si peccatrix erat, et justificatur, moritur peccato, ut alias ejus mutatiotiones taceam. Et creaturarum natura coelestium mori potuit, quia peccare. Etenim angelorum quidam peccaverunt, et qui non peccaverunt, peccare potuerunt. Nihil autem Deo tale accidere potest. Quare cum solus Deus sit immutabilis proprie, solus etiam vere est immortalis.
 
 
-[0984A] {#pl.192.0984a}
+[984A] {#pl.192.984a}
 Simplicitas Dei. --Eadem quoque divina essentia proprie ac vere simplex est, quia in ea nec partium, nec accidentium seu quarumlibet formarum ulla diversitas, sive variatio vel multitudo est, quod in nulla creatura contingit. Quippe, ut Augustinus ait 49 : Corporalis creatura partibus constat: ita ut ibi sit alia pars major, alia minor; et ipsum totum majus sit, quam pars quaelibet. In qua etiam aliud est magnitudo, aliud color, aliud figura: quae omnia in corpore multiplicitatem faciunt.
 
 
-[0984B] {#pl.192.0984b}
+[984B] {#pl.192.984b}
 Creatura est multiplex. --Spiritualis quoque creatura multiplex est. Quippe anima licet corpori comparata, sit simplex, eo quod particulatim per spatia loci non diffundatur, sed ubicunque est, tota est: tamen nec in ipsa, vera simplicitas est. Cum enim aliud sit artificiosum esse, aliud inertem, aliud acutum, aliud memorem, possintque haec et alia innumerabilia in animae natura inveniri, constat ipsam non simplicem esse, sed multiplicem, quum nihil horum sit anima, sed haec ipsa habeat. Denique quidquid in Deo est, Deus, unde et ejus simplicitas apparet, praesertim cum idem sit habitum, et quod habe t. Non enim propter hoc naturam summi boni simplicem dicimus, quia est Pater in ea solus, vel Filius in ea solus, vel Spiritus sanctus solus, hoc est, quia sola est ista nominum trinitas, sive subsistentia personarum, sicut Sabelliani putaverunt 50 . Sed ideo simplex dicitur, quia est hoc quod habet, excepto (quod) relative, quaeque persona dicitur ad alteram, nec est ipsa. Nam utique Pater habet Filium, ad quem relative dicitur, nec tamen est Filius. Et Filius habet Patrem, nec tamen ipse est Pater. In quo vero ad semetipsum dicitur, non ad alterum, hoc est, quod habet. Sicut ad semetipsum dicitur vivus habendo vitam, et eadem vita ipse est, quod in aliis rebus non contingit. Neque enim habens liquorem, liquor est; nec corpus, color; nec anima est sapientia, sed tantum habens eam. Ac per hoc solus Deus vere et proprie simplex est.
 
 
-[0985A] {#pl.192.0985a}
+[985A] {#pl.192.985a}
 Deus multipliciter dicitur. --Deus tamen multipliciter dicitur, ut sapientia, justitia, prudentia, et sanctitas, et si quid tale non indigne de Deo dicatur. Hoc autem ideo est, quia multiformiter operatur Deus in rebus, non quod in ipso sit multiplicitas ulla; etenim quamvis unum sit in subjacenti, Deus: pro varietate tamen sensuum, multis vocabulis nuncupatur. Aliud autem signat sapientia, aliud autem scientia, justitia, et sic de caeteris. Sapientia nempe est, quia de disciplinis divinarum humanarumque rerum instruit: justitia est, quando judex et distributor meritorum intelligitur: prudentia est, quando doctrina vel demonstratio bonarum malarumque, verarum et falsarum rerum, vel neutrarum, cognoscitur. Porro sanctitas est, quia ipse firmamentum, et confirmatio omnium rerum. Hoc autem et si quid tale de Deo dicitur, praeter accidentium respectum intelligitur. Cum et nos moneat Augustinus 51 : Intelligamus, inquiens, in quantum possimus, Deum sine qualitate bonum, sine quantitate magnum, sine indigentia Creatorem, sine situ praesidentem, sine ambitu omnia continentem, sine loco ubique totum, sine tempore sempiternum, sine mutatione sui, mutabilia facientem, nihilque patientem. Quisquis Deum sic cogitat, licet nondum invenerit omnino quid sit, pie tamen caveat, aliquid sentire de illo, quod non sit.
 
 
-[0985B] {#pl.192.0985b}
+[985B] {#pl.192.985b}
 Tanta est Dei simplicitas, ut nulli praedicamentorum subjiciatur. --Propterea praedicamentorum legibus atque accidentibus Deus non est subjectus. Ideoque nec proprie substantia dicitur: Quippe cum ab eo quod est subsistere, substantiam dicamus: quod recte dicitur de his rebus, in quibus subjectis sunt ea, quae in subjecto esse dicuntur, ut color in corpore, quod nefas est dicere de Deo. Quocirca abusive substantia, magis proprie et vere Deus est et dicitur essentia.
 
 
-[0985C] {#pl.192.0985c}
+[985C] {#pl.192.985c}
 DIST. IX. De proprietatibus personalibus Trinitatis et unitatis. --Nunc ad distinctionem personarum accedentes, confiteri debemus, Patrem et Filium et Spiritum sanctum unum esse naturaliter Deum, nec Patrem tamen Filium, nec Filium Patrem. Sequitur enim cum a Patre genitus sit Filius, alius profecto est Pater, alius Filius 52 .
 
 
-[0985D] {#pl.192.0985d}
+[985D] {#pl.192.985d}
 De coaeternitate Filii cum Patre. --Nec tamen ante fuit Pater, quam Filius, sicut haereticus mentitur: sunt enim coaeternae sibi tres personae. Denique Scriptura dicit: Ante me non fuit alter Deus, nec post me erit (Isa. XLIII) . Haec verba si Patris sunt, dicit, quia post se non est alius Deus; si vero Filii, dicit, quia ante se nullus Deus est. Itaque nec iste anteriorem habet, nec ille posteriorem. Praeterea si Pater fuit antequam haberet Filium, tunc accessione generationis, Pater mutatus est, quod blasphemia est 53 . Item cum Filius sit sapientia, et virtus Patris: si aliquando fuit sine Filio Pater, fuit et tunc sine sapientia, et virtute sua Pater, quod non minus profanum quam stolidum sit dicere 54 .
 
 
-[0986A] {#pl.192.0986a}
+[986A] {#pl.192.986a}
 Apta similitudo. --Constat enim Patri Filium esse coaeternum, velut splendor, qui ab igne diffunditur, coaevus est ei, et esset utique coaeternus, si ignis esset aeternus. Caeterum, hoc ineffabile, sicut et ipsa generatio. Unde Isaias: Generationem ejus quis enarrabit? (Isa. LIII.) Divinam autem non humanam intelligit, quamvis et haec ex magna parte sit inenarrabilis. Illa tamen tota inenarrabilis est, quia etsi dicitur Filius a Patre genitus, tamen qualiter, nec Apostolus nec propheta novit, nec angelus.
 
 
-[0986B] {#pl.192.0986b}
+[986B] {#pl.192.986b}
 Utrum debeat dici, semper gignitur, an semper genitus est Filius. --Quaeritur autem utrum debeat dici, Filius semper nascitur. De hoc Gregorius ita dicit 55 : De Domino Jesu non possumus dicere, semper nascitur, ne imperfectus esse videatur. At vero ut aeternus designari valeat, et perfectus, et, semper, dicamus, et, natus, quatenus, natus, ad perfectionem, semper, ad aeternitatem pertineat.
 Origenes contradicit supradictis. --Origenes vero contradicere videtur his verbis 56 : Salvator noster splendor est claritatis, qui non semel nascitur et desinit, sed toties oritur, quoties lumen ortum fuerit de quo nascitur, sic ergo semper Salvator nascitur.
 
 
-[0986C] {#pl.192.0986c}
+[986C] {#pl.192.986c}
 Concordat Origenem et Gregorium. --Nos tantorum virorum in re tanta dissonantiam quae videtur, ad concordiam revocantes, putamus utrumque auctorem, ex usu locutionis aliquid habuisse suspectum. Quippe dicentes, lectio semper legitur, lectionis imperfectionem ex usu loquendi ostendimus, quam Gregorius in unigenito negans, ait: Non possumus dicere semper nascitur. Quod se nimirum intellexisse ostendit, per hoc, quod subdit: Ne imperfectus esse videatur. Similiter dum lecta est lectio, dicimus, olim legi eam, nunc autem eam desiisse legi, ex modo loquendi significamus. Quod Origenes in nativitate Verbi abhorrens, ejus asserit perpetuitatem dicens: Salvator semper nascitur: quod manifeste aperit, dum, non semel nascitur et desinit, praemittit. Diverso ergo genere loquendi, varios errores excludentes, nativitatem Filii ab aeterno perfectam, et sempiternam esse affirmant.
 
 
-[0986D] {#pl.192.0986d}
+[986D] {#pl.192.986d}
 Sed inquit haereticus: Omne quod natum est, non fuit semper, quia ad id natum est ut esset. Cui dicimus: Nemo ambigat, hoc sic se habere in humanis. Nimirum ibi nec fuit, qui pater est; nec semper pater est, qui fuit. Quare nec semper genuit. Ubi autem semper pater est, semper filius est 57 .
 
 
-[0987A] {#pl.192.0987a}
+[987A] {#pl.192.987a}
 Quid Patri et Filio proprium. --Quod si semper Deo Patri proprium est, quod semper Pater est, semper Filio proprium esse est necesse, quod semper natus est. Natum igitur confitemur Unigenitum, nec ante esse quam natum, nec ante natum quam esse. Hoc sane humanum sensum et intelligentiam mundi excedit, neque capit hoc ratio humanae intelligentiae, sed prudentiae fidelis professio est.
 DIST. X. De personali processione Spiritus sancti. --Nunc de Spiritu sancto, ipso donante disseramus. Spiritus sanctus itaque est amor, vel dilectio Patris et Filii, quo uterque conjungitur, quo genitus a gignente diligitur, genitoremque suum diligit, suntque non participatione, sed essentia sua; neque dono superioris alicujus, sed suo proprio, servantes unitatem spiritus in vinculo pacis (Ephes. IV) . Non est enim tantum Patris vel Filii, sed amborum spiritus. Et ideo communem qua invicem diligunt, nobis insinuant charitatem 58 .
 
 
-[0987B] {#pl.192.0987b}
+[987B] {#pl.192.987b}
 Spiritus sanctus proprie appellatur charitas. Tota Trinitas est charitas. --Appellatur autem proprie charitas: quippe cum ipse sit, quo Pater et Filius invicem diligunt, ineffabilem communionem demonstrat amborum, Quid ergo convenientius, quam ut ille proprie dicatur charitas, qui spiritus est communis ambobus 59 ? Non hoc tamen sic dicimus, ut Patrem et Filium charitatem esse negemus. Sicut enim unicum Dei Verbum proprie dicitur sapientia, cum sit communiter, et Spiritus sanctus et Pater ipsa sapientia, ita Spritus sanctus proprie charitas nuncupatur, cum sit Pater et Filius communiter charitas. Verbum autem dictum est sapientia, ore Apostoli dicentis. Christum Dei virtutem, et Dei sapientiam (I Cor. VIII) . Item Spiritus sanctus dicitur charitas in epistola Joannis, inquit enim: Deus charitas est (I Joan., IV) , quod de Spiritu sancto proprie accipi Augustinus manifeste probat.
 
 
-[0987C] {#pl.192.0987c}
+[987C] {#pl.192.987c}
 Tertia persona proprie dicitur Spiritus sanctus --Praeterea et ipse proprie Spiritus sanctus dicitur. Licet enim Pater et Filius sint, Spiritus et uterque sanctus, non tamen frustra, et ipse proprie dicitur Spiritus sanctus. Qui enim est communis ambobus, ipse merito vocatur proprie, quod ambo communiter 60 .
 
 
-[0987D] {#pl.192.0987d}
+[987D] {#pl.192.987d}
 DIST. XI. Spiritum sanctum a Patre Filioque procedere. --Qui Patris et Filii Spiritus est, procedit ab utroque, sicut testimoniis Scripturarum probatur. Dicit enim Apostolus: Misit Deus Spiritum Filii sui in corda nostra. (Galat. IV.) Et alibi: Qui Spiritum Christi non habet, hic non est ejus (Rom VIII) . Ipse etiam Filius de eo sic testatur: Non vos estis qui loquimini, sed Spiritus Patris vestri qui loquitur in vobis (Matth. XVIII) . Et alibi: Spiritus qui a Patre procedit (Joan. XV) . Per haec et his similia constat Spiritum sanctum a Patre Filioque procedere: quod multi haeretici negaverunt.
 
 
-[0988A] {#pl.192.0988a}
+[988A] {#pl.192.988a}
 Quid Graeci sentiant. Principalia concilia determinarunt de processu Spiritus sancti. --Graeci autem non fatentur Spiritum sanctum a Filio procedere, his inducti causis scilicet, quia dum Veritas dicit: Spiritus qui a Patre procedit, Patris tantum nomen, et non Filii meminit. Item quod in symbolo eorum a Patre commemoratur Spiritus sanctus procedere, non etiam a Filio, quae, inquam, in principalibus conciliis, subjunctis anathematibus, ita sunt facta, ut nulli de Trinitatis fide, aliud docere vel praedicare liceat, quam ibi continetur. Unde etiam anathematis vinculo reos arguere audent, quos Spiritum sanctum a Filio procedere confiteri sciunt.
 
 
-[0988B] {#pl.192.0988b}
+[988B] {#pl.192.988b}
 Confessio auctoris de processu Spiritus sancti. --Nos autem in aeternum hoc confitentes, dicimus utique Veritatem, Spiritum a Patre procedere, confiteri: non tamen ita ab eo procedere confiteri, ut etiam a se procedere neget.
 Respondet I objectioni Graecorum. --Quod autem tantum Patrem nominat, inde est, quia quod ipsius est, etiam non suum esse dicere, sed ad Patrem referre consuevit, ut ibi: Mea doctrina non est mea, sed ejus qui misit me (Joan. VII) . Hoc autem dicit non utique a se negando, sed principii auctoritatem ostendendo esse in Patre.
 Respondet 2 objectioni. --Illud autem aliud, quod 61 dicunt, per contrarium est intelligendum, ut sit sensus. Nulli liceat aliud dicere, id est contrarium. Qualiter Apostolus ad Galatas ponit: Si quis, inquiens, aliud evangelizaverit, hoc est contrarium, sicut exponit Augustinus, anathema sit (Gal. I) . Non dixit, si quis addiderit, alioquin sibi ipsi praejudicaret qui cupiebat venire ad quosdam, suppleturus quae fidei illorum deerant. Caeterum qui supplet id quod minus dictum, non dicit contrarium ei quod dictum est. Sane sciendum quod licet in praesenti articulo a nobis Graeci verbo discordent, tamen sensu non differunt. Confitentur enim Spiritum esse Filii, etsi non a Filio, quia scriptum est: Spiritum Filii (Gal. IV) . Nos autem fideliter idem esse credimus, Spiritum esse Filii, et ab ipso procedere.
 
 
-[0988D] {#pl.192.0988d}
+[988D] {#pl.192.988d}
 Ipsorum etiam Graecorum testimonio docetur Spiritus sanctus ab utroque procedere. --Quod doctorum Graecorum testimonio probatur. Inquit enim Athanasius in symbolo: Spiritus sanctus a Patre et Filio non factus, nec creatus, nec genitus, sed procedens. Item dicit Christus: Non enim loquetur a semetipso, quia de meo accipiet (Joan. XVI) .
 Item Cyrillus 62 : Spiritus non est alienus a Filio: Nominatur enim spiritus veritatis, et profluit ab eo, sicut ex Deo Patre. Item Chrysostomus 63 : Spiritum sanctum dicimus Patri et Filio coaequalem, et procedentem de Patre et Filio. Graecis itaque propriorum doctorum testimonio correctis, omnis lingua confiteatur Spiritum sanctum a Patre Filioque procedere.
 
 
-[0989A] {#pl.192.0989a}
+[989A] {#pl.192.989a}
 DIST. XII. An Spiritus sanctus prius vel plenius procedat a Patre quam a Filio. --Nec tamen prius et posterius ab alterutro eorum procedere, sicut delirat haereticus. In illa enim summa Trinitate intervalla temporum non sunt, sine quibus omnino prius et posterius esse non possunt. Nec etiam procedit plenius ab altero quam ab altero, quia sicut a Patre, ita et a Filio procedit Spiritus sanctus. Sicubi autem legitur proprie vel principaliter a Patre procedere, eo sensu dicitur, quod Pater non ab alio, sed a semetipso habet, quod Spiritus sanctus ab eo procedit. Denique Hieron. 64 ponit proprie. Inquit enim: Credimus in Spiritum sanctum, verum Deum, qui de Patre est et procedit. Augustinus 65 autem ponit principaliter his verbis. Non frustra in hac Trinitate, non dicitur Verbum Dei, nisi Filius, nec donum Dei, nisi Spiritus sanctus, nec de quo genitum Verbum est, et de quo procedit principaliter Spiritus sanctus, nisi Deus Pater. Sed hoc sic esse intelligendum, ut praediximus, ipse declarat, dum subdit: Ideo addidi principaliter, quia et de Filio Spiritus sanctus procedere reperitur. Sed hoc quoque illi Pater dedit; Patri autem nullus hoc dedit. Ideoque de Patre principaliter procedere confitetur.
 
 
-[0989C] {#pl.192.0989c}
+[989C] {#pl.192.989c}
 De processus Filii a Patre et Spiritus sancti differentia. --Filius quoque de Patre procedit, sicut ipse testatur: Ego ex Deo processi, et veni in mundum (Joan. VIII) . Dissimiliter tamen a Spiritu sancto. Nam Spiritus sanctus, ut Augustinus ait, a Patre procedit, non quomodo natus, sed quomodo datus vel donum. Filius autem procedit nascendo et exiit ut genitus. Inter hanc sane, et illam processionem, inquit Augustinus 66 , distinguere nescio, non valeo, non sufficio: est enim utraque ineffabilis. Sicut enim propheta de Filio loquens, ait: Generationem ejus quis enarrabit? (Isa. LIII.) Ita de Spiritu sancto verissime dicitur: Processionem ejus quis enarrabit?
 DIST. XIII. Cur Spiritus sanctus non dicatur genitus vel Filius. --Denique Spiritus sanctus licet a Patre Filioque procedat, tamen nec genitus dicitur amborum, nec Filius. Enim vero nullus duorum Filius dicitur, nisi patris et matris. Absit autem ut inter Deum Patrem et Deum Filium, aliquid tale suspicemur!
 
 
-[0989D] {#pl.192.0989d}
+[989D] {#pl.192.989d}
 Quaestio an possit Spiritus sanctus dici ingenitus. --Non autem Spiritus sanctus ingenitus dicitur. Unde Augustinus ad Orosium; Spiritum sanctum nec genitum nec ingenitum dici fides certa declarat. Etsi enim Spiritum sanctum genitum non dicamus, dicere tamen non audemus ingenitum, ne in hoc vocabulo, vel duos patres in illa Trinitate, vel duos qui non sunt de alio, quispiam suspicetur. Hieronymus 67 tamen contradicere videtur. Inquit enim Spiritus sanctus Pater non est, sed ingenitus atque infectus.
 
 
-[0990A] {#pl.192.0990a}
+[990A] {#pl.192.990a}
 Solutio per distinctionem. --Caeterum uterque eorum aliter hoc vocabulo ingenitus est usus. Si quidem Augustinus 68 dicit ingenitum, quod de alio non sit, quod aperit dum dicit, vel duos, qui non sunt de alio, At Hieronymus ingenitum dicit, non natum, quod ex universali rerum divisione, quam ponit, probatur. Omne, inquit, quod est, aut ingenitum est, aut factum aut genitum. Idque tractando prosequens, quod dixerat ingenitum, non natum exponit, subjiciens de Spiritu sancto exemplum.
 
 
-[0990B] {#pl.192.0990b}
+[990B] {#pl.192.990b}
 DIST. XIV. De gemino processu Spiritus sancti. Ipsemet Spiritus sanctus nobis datur. --Procedit autem Spiritus sanctus, et ab aeterno communiter a Patre et Filio: Et ex tempore, ab utroque item communiter, ad sanctificandam creaturam. Quando, inquam, animis hominum infunditur, sensibusque eorum sanctificandis illabitur, sicut ait Apostolus: Charitas Dei diffusa est in cordibus nostris per Spiritum sanctum, qui datus est nobis (Rom. V) . Quippe ipse Spiritus sanctus, ipse tertia in Trinitate persona nobis datur, Augustino testante 69 : Eumdem enim Spiritum sanctum, inquit, datum, cum insufflasset Jesus in discipulos, de quo mox ait: Ite, baptizantes eos in nomine Patris et Filii et Spiritus sancti (Joan. XXI) , ambigere non debemus. Et infra de eodem: Quomodo ergo non est Deus, qui dat Spiritum sanctum? Imo quantus est Deus, qui dat Deum? Qui cum sit inaccessibilis natura, receptibilis tamen propter bonitatem suam nobis est, complens virtute sua omnia; sed solis participatur justis. Et infra 70 : Angeli ad paucos mittebantur: Spiritus vero sanctus populis infundebatur. Quis igitur dubitet, quin divinum sit quod infunditur simul pluribus, nec videtur? Augustinus quoque ait 71 : Magna est misericordia ejus, qui dat donum aequale sibi, quia donum ejus Spiritus sanctus est. His ergo et aliis pluribus auctoritatibus aperte monstratur, ipsum Spiritum sanctum nobis dari, non solum ejus dona; quod quidam Bedae auctoritate seducti credere recusant. Inquit enim 72 : Cum Spiritus sancti gratia datur hominibus, profecto mittitur, et procedit a Patre et Filio Spiritus sanctus, quia ejus missio est ipsa processio. Porro ad haec dicimus, quia vel non oportet eum tantis auctoritatibus praejudicium inferre, vel quod dicit, aliter sane intelligitur. Mittitur ergo nobis et datur Spiritus sanctus, non ideo tamen minor arbitrandus est, quia eum Pater et Filius mittit 73 .
 
 
-[0991A] {#pl.192.0991a}
+[991A] {#pl.192.991a}
 An detur Spiritus sanctus ab hominibus. --Praeterea sciendum est Spiritum sanctum ab hominibus non dari, quia cum ejus donatio supra sit dicta processio, si ab hominibus daretur Spiritus sanctus, utique Creator procederet, vel mitteretur a creatura, quod est absurdum. Unde Augustinus 74 : Non aliquis discipulorum Christi dedit Spiritum sanctum; orabant quippe ut veniret in eos quibus manus imponebant, non ipsi eum dabant. Quem morem in suis praepositis etiam nunc servat Ecclesia. Et alibi 75 : Nos accipere quidem hoc donum possumus pro modulo nostro, effundere vero super alios, non utique possumus, sed ut hoc fiat, Deum qui id efficit, super eos invocamus.
 
 
-[0991B] {#pl.192.0991b}
+[991B] {#pl.192.991b}
 Sed huic objicitur quod de se loquens Apostolus ait ad Galatas: Qui tribuit Spiritum et operatur virtutes in vobis (Gal. III) . Verum hoc intelligendum est Apostolum dixisse, non auctoritate potestatis, sed ministerio praedicationis. Siquidem eo praedicante illis, Spiritum sanctum visibiliter receperant. Nam ab Apostolo praedicata est eis fides, in qua praedicatione Spiritum sanctum advenisse senserant. Quippe in novitate invitationis ad fidem, etiam sensibilibus miraculis praesentia sancti Spiritus apparebat.
 DIST. XV. Quod Spiritus sanctus a seipso detur. --Etiam Spiritus sanctus seipsum dat. Cum enim donatio Spiritus sancti sit operatio Dei: Communisque sit et indivisa trium personarum operatio donatur utique Spiritus sanctus, non tantum a Patre et Filio, sed etiam a seipso. De quo Augustinus ait 76 : Ita datur Spiritus sanctus sicut Dei donum, ut etiam seipsum det sicut Deus. Nec etiam dici potest non esse suae potestatis, de quo dicitur, Spiritus ubi vult spirat. Ac per hoc Spiritum sanctum a seipso dari constat.
 
 
-[0991C] {#pl.192.0991c}
+[991C] {#pl.192.991c}
 De missione Filii etiam a seipso. --Hic considerandum est, quod cum tres sint in Trinitate personae, Pater solus nusquam legitur missus, sed Filius, et Spiritus sanctus. Missus est autem Filius a Patre, ut Apostolus dicit: Misit Deus Filium suum factum ex muliere (Galat. IV) , ubi satis ostendit, eo ipso missum Filium, quo ex muliere factum. Et a Spiritu sancto missus est, Isaia dicente: Spiritus Domini super me, propter quod unxit Dominus me, evangelizare misit me pauperibus, praedicare captivis remissionem (Isa. LXI) . Et etiam a seipso. Nam Isaias habet: Filius datus est nobis (Isa. IX) : cum enim non diffinitum sit per prophetam a quo datus sit Filius, ostenditur gratia Trinitatis datus. Unde etiam ipse Filius se dedit, ut Augustinus ait 77 : Cum una voluntas sit Patris et Filii, et inseparabilis operatio, ergo a Patre et Filio missus est, idem Filius non separato Spiritu sancto, quia a Patre et Verbo ejus factum est, ut mitteretur, hoc est, ut incarnatus hominibus appareret.
 
 
-[0992A] {#pl.192.0992a}
+[992A] {#pl.192.992a}
 Sed si hoc est: Cur ergo ait, A meipso non veni? (Joan. VIII.) hoc autem dictum est, secundum formam servi, secundum quam non fecit ut mitteretur, id est non est operatus incarnationem, sed secundum formam Dei.
 Duobus modis Filius mitti dicitur. --Denique de duobus modis mittendi Filium Augustinus distinguit dicens 78 : Non eo ipso quo de Patre natus est missus dicitur Filius: sed vel eo, quod apparuit huic mundo, Verbum caro factum. Unde dicit: Exivi a Patre et veni in mundum (Joan. XVI) : vel eo, quod ex tempore, cujusquam mente percipitur. Sicut dictum est de Sapientia: Emitte illam de coelis sanctis tuis, et a sede magnitudinis tuae, ut mecum sit, et mecum laboret (Sap. IX) .
 
 
-[0992B] {#pl.192.0992b}
+[992B] {#pl.192.992b}
 Declarantur verba August. --Caeterum secundum primum modum semel, et in hunc mundum, et ut homo esset, missus est. At secundum alium, saepe: et non in hunc mundum, nec ut homo sit, sed ut cum homine sit, mittitur. Quod Augustinus aperit, dicens 79 : Aliter mittitur ut sit cum homine, aliter missa est sapientia Patris, ut sit homo. In animas enim sanctas se transfert, et amicos Dei constituit. Sed cum venit plenitudo temporis missa est, non ut esset cum hominibus, ut antea erat cum patribus et prophetis, sed ut ipsum Verbum fieret caro, hoc est, homo.
 
 
-[0992C] {#pl.192.0992c}
+[992C] {#pl.192.992c}
 DIST. XVI. Filius quatenus est homo. Patre et Spiritu sancto et seipso est minor. --Denique secundum quod factus est homo, Filius minor est Patre. Ipse enim dicit: Pater major me est (Joan. XIV) . Quod propter formam servi Veritas dicit, secundum quam etiam minor Spiritu sancto, et seipso dicitur. Unde Augustinus 80 : Non sic accepit formam servi, ut amitteret formam Dei, in qua erat aequalis Patri. In forma ergo Dei, unigenitus Patris aequalis est Patri: in forma vero servi, etiam se minor, id est Dei Filius aequalis est Patri, secundum formam in qua est: secundum formam vero, quam accepit, non modo Patre, sed et Spiritu sancto, imo etiam se minor inventus est. Nec hoc tantum, sed etiam ab angelis paulo minus minoratus est.
 
 
-[0992D] {#pl.192.0992d}
+[992D] {#pl.192.992d}
 Quod Pater major sit Filio, nec tamen Filius minor Patre. --Hilarius 81 autem secundum etiam formam Dei, propter generationis auctoritatem, Patrem esse majorem Filio, nec tamen Filium minorem patre, dicere videtur his verbis. Major est utique Pater Filio, auctoritate donantis, cui tantum donat esse, quantus est ipse: cui innascibilitatis esse imaginem, sacramento nativitatis impartit, quem ex se in forma sua generat. Major itaque donans est, sed minor jam non est, cui unum esse donatur: ait enim: Ego et pater unum sumus (Joan. X) . Vide, lector, sane Hilarii verba, quae ubicunque occurrerint, diligenter nota, pieque intellige.
 
 
-[0993A] {#pl.192.0993a}
+[993A] {#pl.192.993a}
 Duobus modis missus Spiritus sanctus visibiliter et invisibiliter. -- 82 Spiritus quoque sanctus visibiliter et invisibiliter legitur missus. Visibiliter enim missus est, quando facta est quaedam creaturae species ex tempore, in qua visibiliter ostenderetur Spiritus sanctus: sive cum in Dominum ipsum corporali specie columbae descendit; sive cum in die Pentecostes, factus est subito de coelo sonus, quasi ferretur flatus vehemens, et visae sunt illis linguae divisae sicut ignis, qui et insedit super unumquemque illorum. Haec operatio visibiliter expressa et oculis oblata, mortalibus missio Spiritus sancti, dicta est visibilis.
 
 
-[0993B] {#pl.192.0993b}
+[993B] {#pl.192.993b}
 Quare, cum Filius ex humana forma qua apparuit, minor Patre dicatur, non etiam Spiritus sanctus minor dicitur. --Sed quaeritur, si Filius inquantum est missus, factus minor est Patre, cur ergo Spiritus sanctus non dicitur minor Patre, cum et ipse creaturam assumpsit, in qua et apparuit? Quia aliter assumpsit Spiritus creaturam, in qua apparuit, aliter Filius; nam Filius accepit per unionem, Spiritus vero non. Nec enim illam columbam vel illum flatum, vel illum ignem Spiritus sanctus beatificavit, sibique in unitatem personae conjunxit in aeternum, sicut assumptus est Filius hominis: in qua forma, ipsius Dei verbi persona praesentaretur, non ut esset Verbum in carne, hoc est, in homine, sed ut esset Verbum caro, id est, homo. Caro enim posita est pro homine in eo quod ait: Verbum caro factum est (Joan. I) . Ideoque nusquam scriptum quod Deus Pater major sit Spiritu sancto, et Spiritus sanctus minor Patre.
 
 
-[0993C] {#pl.192.0993c}
+[993C] {#pl.192.993c}
 DIST. XVII. De invisibili Spiritus sancti missione. --Qualiter Spiritus sanctus invisibiliter mittatur, dicendum est. Ut autem id intelligibilius tradatur, quod Spiritus sanctus fraterna dilectio sit praemittamus. Etenim sic esse Augustinus ita docet:
 
 
-[0993D] {#pl.192.0993d}
+[993D] {#pl.192.993d}
 83 Nemo dicat Quid diligam non novi, diligat fratrem, et diligat eamdem dilectionem: magis enim novit dilectionem qua diligit, quam fratrem quem diligit. Ecce jam potest notiorem habere Deum quam fratrem: plane notiorem, quia praesentiorem, quia interiorem, quia certiorem. Idipsum quoque aperius probat Augustinus exemplo Joannis. Ait enim Joannes: Diligamus nos invicem quia dilectio ex Deo est: qui non diligit, non cognovit Deum, quia Deus dilectio est (I Joan. IV) . Ista contextio satis declarat aperte eamdem ipsam fraternam dilectionem, qua diligimus invicem, non solum ex Deo, sed etiam. Deum esse. Cum ergo de dilectione diligimus fratrem, de Deo diligimus fratrem. Est ergo fraterna dilectio Deus.
 
 
-[0994A] {#pl.192.0994a}
+[994A] {#pl.192.994a}
 Spiritum sanctum simpliciter dici charitatem. --Caeterum ne hoc putes per causam esse dictum, velut Deus patientia mea (Psal. LXX) . Inquit Augustinus 84 : Dictum est Deo, tu patientia mea, non utique ideo quod Dei substantia sit nostra patientia, sed quia ab ipso nobis est. Unde: Ab ipso est patientia nostra (Psal. LXI) . Non autem sic dicturi sumus charitatem, dictam esse Deum. Nec enim dicitur: Deus charitas mea, aut tu es charitas mea, sicut dicitur, Deus spes mea, tu patientia mea. Sed ita dictum est: Deus charitas est (I Joan. IV, 8) : sicut dicitur, Deus spiritus est.
 
 
-[0994B] {#pl.192.0994b}
+[994B] {#pl.192.994b}
 Charitatem proprie Deum Spiritum sanctum dici, non Patrem nec Filium. --Cum autem fraterna dilectio sit Deus, nec Pater nec Filius, sed tantum Spiritus sanctus, qui proprie dilectio vel charitas dicitur. Quippe si in donis Dei, nihil charitate majus est, et nullum est majus donum Dei, quam Spiritus sanctus, quid consequentius est, quam ut ipse sit charitas, quae Deus est et ex Deo, ut praetactum est. Hoc qui non discernit, intellectum a Domino, non expositionem quaerat a nobis. Non enim apertius quidquam dicere possumus.
 Quomodo Spiritus sanctus mittatur, ut detur nobis Deus --Tunc ergo mitti et dari dicitur Spiritus sanctus, cum ita in nobis est, ut faciat nos diligere Deum et proximum, per quod manemus in Deo, et Deus in nobis. Unde Augustinus 85 : Deus Spiritus sanctus qui procedit ex Deo, cum datus fuerit homini, accendit eum ad diligendum Deum et proximum. Est enim ipse dilectio, per quam infunditur in cordibus nostris Deus charitas, per quam nos tota inhabitat Trinitas. Quo circa rectissime Spiritus sanctus cum sit Deus, vocatur etiam donum Dei, quod donum proprie, quid nisi charitas intelligendum est 86 ?
 
 
-[0994C] {#pl.192.0994c}
+[994C] {#pl.192.994c}
 His autem quae dicimus sic opponitur. Charitas non habenti datur. Si ergo Spiritus sanctus charitas est, etiam non habenti datur. Sed quomodo datur non habenti, cum ipse, ut Deus, sit ubique? Sane ubique est, et in omni creatura totus. Sunt tamen multi qui eum non habent; non enim omnes Spiritum sanctum habent, in quibus est ipse. Alioquin etiam et bruta Spiritum sanctum haberent, quod fidei pietas non admittit.
 
 
-[0994D] {#pl.192.0994d}
+[994D] {#pl.192.994d}
 Augeaturne et minuatur charitas. Item charitas augetur et minuitur, et ita mutabilis est, quod absurde dicitur. Cui respondentes dicimus hoc non simpliciter concedi debere, sed cum hac adjectione, scilicet nobis, vel in nobis, in quibus utique augetur vel minuitur charitas, vel Spiritus sanctus, velut Deus in nobis, non utique in se exaltari potest. Unde accedet homo ad cor altum et exaltabitur Deus (Psal. LXIII) . Ubi dicit Cassiodorus, quod Deus non in se, sed in corde hominis grandescit. Porro ut verius dicamus, non in nobis charitas, sed nos augemur in ea. Unde August. 87 : Probet se unusquisque quantum in illo profecerit charitas, vel potius quantum ipse in charitate profecerit. Nam si charitas Deus est, nec proficit, nec deficit.
 
 
-[0995A] {#pl.192.0995a}
+[995A] {#pl.192.995a}
 An fraterna charitas sit Deus. --Sane quidam concedentes, quod Deus charitas est fraternam charitatem Deum esse negant: scripturis Patrum abutentes, quibus aliam esse charitatem, qua Deus nos diligit, et aliam qua nos diligimus eum, delirant. Inquiunt enim, habet Augustinus 88 : Charitas Dei dicta est diffundi in cordibus nostris, non qua nos ipse diligit, sed qua nos facit dilectores suos: sicut Domini salus dicitur, qua salvat: et fides Christi, qua nos fideles facit. Quibus dicendum est Augustinum non sensisse his verbis aliam atque aliam Dei charitatem esse, sed cum una sit, eademque diversas rationes, quibus in Scriptura Dei charitas appellatur, significasse. Dicitur enim Dei charitas, vel quia ea Deus nos diligat, vel quia nos ea sui dilectores facit. Est ergo praedictorum verborum sensus: Charitas ibi, hoc est, in Apostolo dicta est charitas Dei (Rom. V) . Non secundum quod Deus nos ea diligat, sed secundum quod nos ea sui dilectores faciat. Ut autem ex tali sensu hoc dici posset, per simile locutionis genus ostendit ut Domini salus, qua nos salvat, etc.
 
 
-[0995C] {#pl.192.0995c}
+[995C] {#pl.192.995c}
 An sit alia atque alia charitas. --Item, inquiunt, habet Augustinus alibi 89 : Cum Joannes commemorasset Dei dilectionem, non qua nos cum, sed qua ipse, inquit, dilexit nos. Volentes per hoc aliam atque aliam asserere dilectionem. Nos autem etiam haec ad superiorem redigentes sensum, sic ea intelligenda esse dicimus: Quasi commemoravit dilectionem Dei Joannes, non secundum quod ea nos diligimus Deum, sed secundum quod ipse diligit nos
 
 
-[0995D] {#pl.192.0995d}
+[995D] {#pl.192.995d}
 Ratione probatur Spiritum sanctum non esse charitatem. --Item fortius urgentes dicunt: Unde est dilectio, nisi et unde ipsa fides, id est a Spiritu sancto? Si vero ab ipso charitas est, et ipse ea est, ergo et Spiritus sanctus a seipso est. Nos autem fatemur Spiritum sanctum a seipso esse, non simpliciter, quia tunc videtur dici sine principio esse. Sed adjiciendum est, nobis, quibus scilicet seipsum dat Spiritus sanctus. Quo sensu etiam verum est, quod charitas a Spiritu sancto est.
 
 
-[0996A] {#pl.192.0996a}
+[996A] {#pl.192.996a}
 Idem aliter probant. --Praeterea veritati adhuc contradicentes, dicunt: Si Spiritus sanctus charitas est, ergo ipse motus animi et affectio est, cum charitas haec sit. Inquit enim Augustinus 90 : Charitatem voco motum animi, ad fruendum Deo et se ac proximo, propter ipsum Deum. Item ubi dicitur: Nihil poterit nos separare a charitate Dei (Rom. VIII) . Charitas Dei, inquit 91 , hic dicta est virtus quae animi nostri rectissima affectio est. Ad quod dicimus, hoc dici non proprietate essentiae, sed ratione efficientiae. Sicut enim dicitur: Deus spes nostra et patientia, non quia ea sit, sed facit, ita et charitas dicitur esse motus sive affectio animi, quia per eam movetur, et afficitur animus ad diligendum Deum. Quamobrem frigida, jejunaque calumnia inimicorum veri repulsa, libere confitemur charitatem Spiritum sanctum esse. Irascantur ipsi quod Deus est et Dei donum, per quod multa dona singulis quibusque propria dividuntur.
 
 
-[0996B] {#pl.192.0996b}
+[996B] {#pl.192.996b}
 DIST. XVIII. An eadem ratione Spiritus sanctus dicatur donum et datum. Aliter donum, aliter donatum dicitur Spiritus sanctus. --Qui etiam donum vel donatum dicitur diversa ratione. Donum enim dicitur eo quod procedit: donatum autem eo quod datum sit. Unde Augustinus 92 : Spiritus sanctus donum est Patris et Filii, quia ab utroque procedit. Semper procedit Spiritus sanctus et non ex tempore. Sed quia sic procedebat, ut esset donabile, jam donum erat antequam esset cui daretur. Aliter enim intelligitur donum, aliter donatum. Nam donum potest esse etiam antequam detur. Donatum vero, nisi datum fuerit, nullo modo potest dici. Sempiterne ergo Spiritus est donum, temporaliter vero donatum.
 
 
-[0996C] {#pl.192.0996c}
+[996C] {#pl.192.996c}
 Quatenus donum, et quatenus donatum Spiritus sanctus et quo referatur. Quomodo Spiritus sanctus sit noster. --Proinde secundum quod donum est Spiritus sanctus, ad Patrem refertur et Filium. Secundum vero quod donatum est vel datum, et ad eum qui dedit, refertur, et ad eos quibus datur. Unde Augustinus 93 : Quod datum est, et ad eum qui dedit, refertur, et ad eos quibus dedit: ita Spiritus sanctus non tantum Patris et Filii qui dederunt, sed etiam noster, qui accepimus, dicitur. Sicut scriptum est de Joanne, quod in Spiritu venerit Eliae (Luc. I) . Moysi quoque Dominus, ait: Tollam de spiritu tuo, et dabo illis (Num. XI) . De Spiritu sancto loquens, quem jam dederat ei.
 
 
-[0996D] {#pl.192.0996d}
+[996D] {#pl.192.996d}
 Quomodo Filius dicatur noster. An Spiritus sanctus dicatur nostrum donum. --Sed quaeritur, utrum Filius, cum sit nobis datus, Filius possit dici noster? Cui dicimus, quod Filius noster Deus, noster redemptor, et hujusmodi, non autem noster Filius dicitur. Quippe cum Filius relative tantum ad illum qui genuit dicatur, Patris tantum, non noster Filius dicitur. Sed nec Spiritus sanctus, noster Spiritus sanctus dicitur, vel nostrum donum. Cum utrumque sempiterna relatione, tantum dicitur ad Patrem et Filium. Inde est quod nusquam in Scriptura occurrit ita dici, Spiritus sanctus noster, vel tuus, vel illius. Hinc enim Augustinus ait 94 : Quod de Patre natum est, ad Patrem solum refertur, cum dicitur Filius. Ideoque Filius Patris est, et non noster. Dicimus tamen panem nostrum da nobis, sicut Spiritum nostrum. Est enim Filius noster panis, quia et nos reficit. Spiritus vero sanctus, noster Spiritus, quia a Patre et Filio inspiratur, et in nobis spirat, sicut vult.
 
 
-[0997A] {#pl.192.0997a}
+[997A] {#pl.192.997a}
 Filii et Spiritus sanctus collatio. --Postremo sciendum est quod sicut Filius nascendo habet, ut omnino sit, ita et Spiritus procedendo. Unde Augustinus 95 : Filius non hoc tantum habet nascendo, ut sit Filius, sed ut omnino sit. Sicut autem Filio praestat essentiam de Patre generatio, ita Spiritui sancto de utroque processio. Non autem hoc dicimus, quod Filius nativitate sit essentia, ut Spiritus sanctus processione: cum alibi dicatur 96 , quod nec Pater eo Pater est, quo Deus: nec Filius eo Filius, quo Deus: nec Spiritus sanctus eo donum, quo Deus.
 
 
-[0997B] {#pl.192.0997b}
+[997B] {#pl.192.997b}
 DIST. XIX. De aequalitate trium personarum. --His quippe nominibus eorum relativa ostenduntur, non essentia. Sed quia sicut Filius nascendo, omnia quo sempiterne est, accepit a Patre, ita et Spiritus, procedendo accepit ab utroque 97 .
 
 
-[0997C] {#pl.192.0997c}
+[997C] {#pl.192.997c}
 Post coaeternitatis trium personarum tractatum, de earumdem aequalitate dicere superest. Fides enim catholica, sicut coaeternas, ita et coaequales tres asserit personas. Quae aequalitas, in quo notanda sit, docet Augustinus dicens 98 : Nullus horum alium aut praecedit aeternitate, aut excedit magnitudine, aut superat potestate. Quae tria, licet quasi diversa enumerentur, idem sunt tamen in Deo, essentia scilicet divina. Unde Augustinus 99 : Non alio magnus, alio Deus est. Eadem quippe ejus magnitudo est, quae et essentia. Item: Voluntas et potentia Dei, ipse Deus est. Item aeternitas Dei, ipsa ejus substantia est, nihil mutabile habens. In his ergo tribus verbis, trium aequalitatem personarum breviter complexus est Augustinus 100 .
 
 
-[0997D] {#pl.192.0997d}
+[997D] {#pl.192.997d}
 Quod una persona non sit major alia. --Sicut autem aeternitate nulla trium personarum aliam praecedit, ut dictum est, ita nec magnitudine alia excedit aliam, de quo dicendum est: Pater enim non est major Filio, nec major Spiritu sancto. Nec majus aliquid duae vel tres personae simul quam una; nec major essentia est in duabus aut tribus, quam in una, quia tota est in singulis. Unde Joannes Damascenus 101 : Confitemur deitatis naturam omnem perfecte esse in unaquaque suarum ὒποστασεων hypostaseon, hoc est, personarum. Ideoque perfectus Deus Pater, perfectus Deus Filius, perfectus Deus Spiritus sanctus. Unde Augustinus 102 : Propter naturalem unitatem, totus Pater in Filio, et Spiritu sancto est: totus quoque Spiritus sanctus in utroque est. Inde est etiam, quod Pater dicitur esse in Filio, et Filius in Patre, et Spiritus sanctus in utroque. Hoc autem manifestius insinuat Hilarius dicens 103 : Affert plerisque obscuritatem sermo Domini cum dicit: Ego in Patre, et Pater in me est (Joan. XIV) . Sane intelligendum est Patrem in Filio, et Filium in Patre esse, plenitudo in utroque divinitatis perfecta est. Omnia enim Filius accepit a Patre. Nam si Patrem ejusdem qui genuit accepit, neuter perfectus est, deesset enim ei unde discessit. Nec plenitudo in eo erit qui ex portione constiterit. Quod cum sit absurdum, confiteamur eamdem in utroque, et virtutis similitudinem, et Deitatis plenitudinem. Quia Veritas dicit: Ego in Patre, et Pater in me est (Joan. XIV) . Et hoc ergo sensu intelligitur Spiritus sanctus esse in utroque, et singula personarum in singulis, quia eadem plenitudo divinitatis, et similitudo naturae in singulis comprobatur esse personis.
 
 
-[0998B] {#pl.192.0998b}
+[998B] {#pl.192.998b}
 DIST. XX. Quod una persona aliam non superat potentia. --Similiter Pater non est potentior Filio, vel Spiritu sancto; nec duo aut tres simul, quam singuli eorum. Quod autem Pater non sit potentior Filio, ita probat Aug. contra Maximinum 104 , qui Patrem dicebat Filio potentiorem. Omnia, inquit Filius, quae habet Pater, mea sunt (Joan. XVI) . Atque omnipotentiam habet Pater: Ea igitur Filii est, aequalis ergo est Patri Filius. Quod si negatur, sic probat Augustinus contra eumdem 105 , qui Patre minorem Filium falso dicebat. Tu, inquit, dicis, quod Pater genuit Filium minorem seipso, in quo et Patri derogas. Qui si Filium unicum minorem genuit, aut non potuit, aut non voluit gignere aequalem. Si autem dicis, quia non potuit, infirmus; si noluit, invidus invenitur: quod utrumque nemo dicere audeat: ergo Patri Filius vere aequalis est: nec ad rem pertinet, si forte dicas potentiorem et majorem esse Filio, quia ipse de nullo potentiam accepit, vel genitus est: Filius vero a Patre habet utrumque: originis enim quaestio est, quis de quo sit: Aequalitatis autem, qualis aut quantus sit. Non ergo secundum hoc, quod Pater genuit, et Filius genitus est, et Spiritus sanctus ab utroque procedit, aequalitas vel inaequalitas ibi existit; sed ordo naturae demonstratur. Denique breve compendium in supradictorum firmamentum subjungamus: nihil aliud ibi est magnitudo vel potentia, quam veritas. Si igitur nullus est ibi verior alio; nec major, nec potentior etiam, perspicua ratione existit.
 
 
-[0999A] {#pl.192.0999a}
+[999A] {#pl.192.999a}
 DIST. XXI. De nominum differentia, quibus de Deo loquimur. --Nunc de nominibus, quibus de Deo loquimur, subjiciamus. Eorum itaque alia sempiterne Deo conveniunt, alia ex tempore. Quae autem sempiterne, alia proprietatem deitatis exprimunt, et personalia dici possunt, ut generatio, Filius, Verbum. Alia sunt quae unitatem divinae majestatis ostendunt, ut sapientia, virtus, veritas, et hujusmodi. Sunt et alia quae translative per similitudinem de Deo dicuntur, ut splendor, speculum, et hujusmodi. Caeterum quae temporaliter de Deo dicuntur, alia relative, et de omnibus dicuntur personis, ut Dominus, et Creator: quaedam sunt quae non de omnibus, ut donatus, datus, missus. Alia ex tempore dicuntur, non relative, nec de omnibus, ut incarnatus, humanatus et similia. Est praeterea quoddam speciale rationis nomen, nec personale, nec essentiale, sed quasi collectivum omnium personarum, quod de nulla per se dicitur, sed de omnibus simul, ut Trinitas.
 
 
-[0999B] {#pl.192.0999b}
+[999B] {#pl.192.999b}
 DIST. XXII. Quot modis nomina de Deo dicantur. --Cum autem tot praedictorum nominum differentiae sint, tenendum est quod ea omnia quae unitatem essentiae significant, ad se et substantialiter dicuntur, et de singulis sigillatim personis, et singulariter non pluraliter in summa accipiuntur. Unde Aug. 106 : Quidquid ad seipsum dicitur Deus, de singulis personis dicitur similiter, et simul de ipsa Trinitate, non pluraliter sed singulariter. Velut Pater est Deus, Filius est Deus, Spiritus sanctus est Deus, non tamen hanc Trinitatem tres Deos esse, sed unum dicimus. Quod de similibus nominibus, et eis quoque quae ex tempore, et relative de omnibus dicuntur personis, dici poterit. Quae vero ad singulas personas proprie pertinent, relative aliquando, nunquam autem substantialiter dicuntur. Unde quod proprie singula in Trinitate persona dicitur, nullo modo ad seipsam, sed ad aliam invicem vel ad creaturam dicitur. Ideoque relative non substantialiter dici manifestum est, ut Pater et Filius et Spiritus sanctus 107 .
 
 
-[0999D] {#pl.192.0999d}
+[999D] {#pl.192.999d}
 DIST. XXIII. De substantialibus nominibus divinis in speciali. --Hoc quoque nomen, quod est persona, ad se et secundum substantiam dicitur. Unde dicit Aug. 108 : Non est aliud Deum esse, aliud personam esse, sed omnino idem. Item Pater ad se dicitur persona, non ad Filium, vel Spiritum sanctum, sicut ad se dicitur Deus, et magnus et bonus. Et quemadmodum hoc illi est esse, quod Deum esse, quod magnum, quod bonum: ita hoc est illi esse, quod personam esse. Si autem ita est, cur haec tria, Pater, Filius, et Spiritus sanctus, dicimus tres personas, non unam personam, cum non tres Deos, sed unum dicamus? Inquit Aug. 109 . Quia volumus, inquit, vel unum aliquod vocabulum servare huic significationi, qua intelligitur Trinitas, ne omnino taceamus interrogati, quid tres essent? Etenim fatemur tres esse, cum scriptum sit: Tres sunt qui testimonium dant in coelo (I Joan. V) . Sane cum quaeritur quid tres? Magna prorsus inopia humanum laborat eloquium. 110 Nec enim occurrit aliquod nomen quo proprie complectamur haec tria. Ideoque pia fides, hoc de caeteris assumptum vocabulum huic articulo deputavit, per quod satisfaceret, quod in secretario mentis de Deo tenet. Et per qualemcunque intelligentiam, dummodo piam, quid tres, poscenti, utcumque proferret. Dicitur quippe, quod tres personae, non ut quod quaeritur, illud dicatur, sed ne omnino taceatur. Quia supereminentia divinitatis, usitati eloquii facultatem excedit. Verius enim Deus cogitatur quam dicitur, veriusque est quam cogitatur. Praedicta igitur necessitate, hoc nomen a praedicta regula nominum excipitur, quae secundum substantiam de Deo dicuntur. Quia cum hoc ad se dicatur et substantialiter, non singulariter sed pluraliter in summa accipitur. Tres enim, non unam, sed tres personas esse confitemur. Graeci quoque eadem penuria loquendi arctati, tres hypostases dicunt, et unam ουσίας id est tres substantias et unam essentiam. Nihilque moveat, quod illi tres substantias, nos autem unam dicimus tantum, cum secundum linguae suae vernaculum, aliter quam nos, substantiae vocabulum intelligant.
 
 
@@ -738,5 +737,5 @@ Item quaeritur si passio sanctorum martyrum nobis placere debeat. Et dicimus, ut
 Finis libri de Trinitate, qui est sententiarum Bandini primus.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 Confer cum dist. I a P. Lombardi. Lib. I De doct. Christ. cap. 2. C. 3, eodem lib. C. 22, De doct. Christ. Eodem lib. I De doct. Christ., cap. 31 et 32. De Trin. lib. 13, cap. 8. Non reperitur in Amb. commentariis, sed in glossa interlineari. Lib I, De Trin., cap. 2. Lib. I, De Trin., cap. 3. De fide, ad Petrum. Lib. I, De Trin., cap. 2. Lib. I, De fide, cap. 1 et 2. De fide, ad Petrum. Lib. I, De fide, c. 12. Loco eod. Lib. I De Trin. c. 6. In comment. Epistolae ad Rom. c. 1. Quod notum est Dei. Lib. VI De Trin., c. 10. Lib. XIV De Trin., cap. 8. Lib. XIV, c. 8. Lib. IX De Trin. c. 4. Lib. XIV, De Trin., c. 12. De fide, ad Petrum, c. 1. De Trin. lib. XV, c. 20. Lib. I, De Trin. c. 1. In epistola 66 ad Maximinum medicum. De fide cath. 3 et symb. c. 3. Aug. lib. VII, De Trin. c. 1 et 2. In lib. De fide, ad Petrum. Lib. I, De Trin. c. 3. Lib. IV, De Trin. non longe a principio. Lib. VII, De Trin., et c. 2 lib. IX. Circa medium IV libri. Lib. V, ejusdem. De fide, ad Petrum; c. 2. De Trin. l. XV, c. 19, circa finem. Contra Maximinum l. III, c. 14. Contra Maximinum lib. III. De Trin. l. XV, c. 20. Et in 4, ad Orosium tom. IV; dial. 65, Quaestionum 4, 7. Ubi supra. De Trin. l. XV, c. 20. Lib. III, cap. 12. Aug. ad Maxim. Attingit quidem Hier. ibi et ad Damasum, sed ad verbum est in Isidoro lib. VII Etym. cap. 1. Tract. 99, super Joan. c. XVI. Lib. VII, de Trin. non longe a principio. De Trin. lib, V, cap. 2. Contra Maximinum, lib. III, cap. 12. De Trin. lib. VI, cap 6. Aug. lib. XI, De civitate Dei, cap. 10. De Trin. lib. V, cap. 1. August., De fide, ad Petrum, cap. 1. Ambr., lib. II, De fide ad Grat. cap. 5, circa med. Aug., lib. VI, De Trin. cap. 1. Lib. XXIX Moralium, cap. 1. Super Hieremiam. Homil. lib. VI, super totum, cap. 11: Reversi sunt. Hilarius, l. XII De Trin., habet hanc responsionem. Aug., l. VI De Trin., cap. 5. Aug. l. XV. De Trin., cap. 16. Aug., De Trin. l. XXV, cap. 17. In conciliis Graecorum. In epistola Nestorio directa. In homilia quadam de expositione Symboli. In expositione catholicae fidei. De Trin., lib. XV, cap 17. Contra Maximinum. In regulis definitionum contra haereticos. De Trin., l. XV, c. 26. De Trin., l. XV, c. 26. Amb. in lib. De Spiritu sancto, cap. 5. De verbis Domini, sermo 3. Homilia Dominicae post Ascens. Aug., De Trin., l. IV, cap. ult Aug., De Trin. Ibid. De Trin. l. XV, cap. 19. De Trin. l. II, cap. 6. De Trin. l. IV, cap. 20. De Trin. lib. IV, cap. 20. De Trin. lib. VII, c. 1. Lib. IX de Trin. Aug., De Trin. lib. II, c. 2. Hic Bandinus et Lombardus non tenentur cum docent Spiritum sanctum esse charitatem qua diligimus Deum et proximum. De Trin., l. XV, c. 17. De Trin., l. XV, c. 17. Hic Bandinus non communiter, sicut nec Magister. In homilia 9 super epistolam Joan. Aug., De spiritu et littera, cap. 32. Lib. XIII, De Trin., c. 17. De doct. Christ. lib. III, cap. 10. Aug., lib. I, De moribus Ecclesiae cap. 11 De Trin. lib. V, c. 15. De Trin. lib. V, c. 14. De Trin. lib. V, c. 14. De Trin. V, c. 15. Lib. XV De Trin. c. 26. Aug. lib. VII de Trin. c. 2. De fide, ad Petr. c. 1. De Trin. lib. VII, c. 1. Lib. VII Confess. cap. 40 super Psal. CI. Lib. III De orthodoxa fide, cap. 6. De fide, ad Petr., cap. 1. De Trin. lib. III. Lib. III, cap. 12. Lib. 3, cap. 7 contra Maximinum. De Trin. lib. V, cap. 6, 8. Aug. eodem lib. V De Trin. cap. 11. De Trin. lib. VII, cap. 6. Ubi supra. Aug. lib. V De Trin., cap. 9. De Trin. lib. VII, cap. 4 Lib. II De fide, cap. 2. De Trin., lib. I, cap. 2. Lib. II De fide, cap. 2. Lib. III De fide orthodoxa, cap. 2. Vide M. dist. 19. Lib. I De fide, cap. 2. et III De Spiritu sancto, cap. 14. Lib. IV De Trin. circa Genes. I medium. De Trin. lib. V, cap. 4. De Trin. lib. I, c. 2. De Trin. lib. VII, c. 4. De Trin. lib. VII, c. 6. Aug. De fide, ad Petr. c. 1. In explanatione Symboli ad Damasum Lib. III orthod. fidei, cap. 5. Vide initium XXVI dist. In epist. ad Damasum. Lib. De fide, ad Petr. c. 1 et 2. De Trin. l. V, c. 4 et 5. Hilarius, de Trin. l. XII, in medio libri. Idem Hil. paulo ante medium. L. III De orth. fide, c. 6. Confer. cum m. 26 dist. Lib. XII De Trin. paulo ante medium. De Trin. lib. XII circa principium. Lib. V De Trin. c. 11. Lib. V De Trin. c. 11. De Trin. l. VII; De Trin. cap. 2. Eod. lib. c. 3. De Trin. l. V a principio libri: in l. De fide, ad Petr., cap. 10. De Trin. lib. IV, non longe a fine libri. De Trin. l. V, c. 7. De Trin. l. IV, c. 20. De Trin. l. V, c. 13. Aug. De natura bon., c. 28. Lib. IV De Trin. non longe a principio. De Trin. l. V, c. 13. Lib. V de Trin. c. 14. Lib. III de Trin. non longe a fine De Trin. lib. V, c. 6. In lib. De synodis. De Trin. lib. VI, c. 10, exponit verba Hilar. Lib. I De doct. Chr. cap. 1. De Trin. l. VII, c. 3. Lib. VI, de Trin. c. 5. De Trin. l. XV, c. 7. De Trin. l. IX, post medium. Ecclesia in praefatione de Trin. In expositione Symboli ad Damasum. Loco superius signato. De Trin. l. VII, in medio libri. Damas. l. III, De orthod. fide, c. 6. L. I de Trin. non longe a principio. Ambr. super Gen. ad litteram c. XVIII. Lib. V De fide, c. 8. Super illum locum psal. XLIX. De verbis apost. sermone undecimo. Lib. III De Spiritu sancto, c. 12. Lib. I De doctrina Christiana, c. 10. Super Cantica, c. 61. Greg., in l. Sapientiae, c. 7. Super Gen. l. VIII, c. 22, 23. Lib. LXXXIII Quaestionum, q. 20. Super Lucam c. Ego sum Gabriel. L. De spiritu I, c. 6 et 10. Aug., ad Dardanum epist. 57. De Trin. l. XV, c. 13. De Trin. l. VI. Homil. 53 super Joan. Super epist. ad Rom. VII. Aug. l. XV De Trin. c. 13, 14. In expositione Habac. Aug., l. De praedestinatione sanctorum In lib. De bono perseverantiae, c. 14. Epistola 105. Lib. I ad Simpl. Lib. ad Simpl. I. Lib. LXXXIII Quaest., q. 68. Lib. Retract. I, c. 23. In Enchirid., c. 69. In lib. De spiritu et littera c. 5, 3 et ult. De Trin. l. XV, c. 4. In Enchirid. c. 95. In eod. Lib. De natura et gratia, c. 7. In lib. I De symb. c. 1 Lib. VII Confessionum, c. 4. Lib. LXXXV Quaest., q. 50. Aug. super Gen. ad lit., lib. II, c. 7. De Trin. lib. XIII, c. 10. De Trin. lib. III, cap. 4 In lib. De spiritu et lit. c. 33. In Enchir. In Enchir. cap. 96. In Enchir. c. 72. Lib. LXXXIII. Quaest., q. 3. Lib. eod. q. 4. In Enchir. c. 106, et sequens. Lib. VI Moralium cap. 11, super illud Job V, Qui apprehendit sap. In Ench. c. 101.

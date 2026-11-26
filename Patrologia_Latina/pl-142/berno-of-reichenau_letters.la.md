@@ -1,17 +1,17 @@
 ---
-id: pl.142.3208
-sigla: pl.142.letters
+id: pl.142.3208.la
+work: pl.142.3208
 title: "Letters"
-work: "Letters"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1172D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3208.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142–1172D  
-
 [142] {#pl.142.142}
 Epistolae
 BERNONIS ABBATIS AUGIAE DIVITIS EPISTOLAE.(Apud RP. Bernardum Pezium, Cod. diplom.-hist.-epist., Thesauri Anecd. tom. V, p. III, p. 201.)

@@ -1,17 +1,17 @@
 ---
-id: pl.012.7793
-sigla: pl.12.dedication-letter-i
+id: pl.012.7793.la
+work: pl.012.7793
 title: "Dedication Letter I"
-work: "Dedication Letter I"
 creator: "Angelus Maria Quirinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7793.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Dedication Letter I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Angelus Maria Quirinus  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Epistola dedicatoria I
 EPISTOLA DEDICATORIA PRIMA.
@@ -42,5 +41,5 @@ Quatuor haec Brixianae Ecclesiae decora quantum modo debeant Paulo Galeardo, cat
 Faxit Deus O. M. ut per annos adhuc multos Sanctitas Vestra felici aevo ipsa fruatur, utque egregia facinora, quibus industriam, vim, et tempus impendit, immortalem apud posteros ejus Nominis memoriam efficiant; unde sacri Corsinorum fasti et Fesulano episcopo inter divos relato, et sapientissimo universalis Ecclesiae Praeside glorientur.
 
 
-[12] {#pl.12.12}
+[12] {#pl.12.12.2}
 In hac et sequenti epistola facile animadvertet lector, de Philastrio, quamvis specialiter, non tamen unice sermonem haberi. Quod ne miretur lector, sciat necesse est, collectionem ex qua Sancti nostri opera excerpsimus, ita componi ut tali titulo respondeat: Veterum Brixiae episcoporum, S. Philastrii et Gaudentii opera, necnon B. Ramperti et Ven. Adelmanni opuscula. Illis autem epistolis, ut quae nonnihil luminis tam in Philastrium quam in ejus operum editionem injiciat, lectorem fraudare religioni duximus.

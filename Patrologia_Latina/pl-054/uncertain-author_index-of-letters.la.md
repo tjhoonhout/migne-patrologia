@@ -1,17 +1,17 @@
 ---
-id: pl.054.1283
-sigla: pl.54.index-of-letters
+id: pl.054.1283.la
+work: pl.054.1283
 title: "Index of letters"
-work: "Index of letters"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1283.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # Index of letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: Uncertain author  
 **Series**: PL 54  
 **Columns**: 54  
-
 [54] {#pl.54.54}
 Index epistolarum
 INDEX ALPHABETICUS EPISTOLARUM S. LEONIS MAGNI Prior numerus Romanus epistolam, alter Arabicus columnam designat.
@@ -55,5 +54,5 @@ T
 V MARCIANO Augusto, LXXVIII, 907 ; LXXXII, 917 ; LXXXIII, 919 ; LXXXIX, 930 ; XC, 932 ; XCIV, 941 ; CIV, 991 ; CXI, 1019 ; CXV, 1031 ; CXXI, 1055 ; CXXVI, 1069; CXXVIII, 1073; CXXX, 1078 ; CXXXIV, 1094; CXXXVI, 1098 ; CXXXVII, 1100; CXLII, 1110 . MARTINO et FAUSTO, XXXII, 795 ; LXI, 874 ; LXXIV, 899; LXXV, 901 . MAURITANIAE CAESARIENSIS episcopis, XII, 645 et 656. MAXIMO Antiocheno episcopo, CXIX, 1040 . NEONI Ravennae episcopo, CLXVI, 1191 . NICETAE Aquileiensi episcopo, CLIX, 1135. PALAESTINIS monachis, CXXIV, 1061 . Paschasini Lilybaetani episcopi ad S. Leonem, III, 606 . PASCHASINO Lilybaetano, LXXXVIII, 927 . Petri Chrysologi Ravennae episcopi ad Eutychen, XXV, 739. Placidiae Augustae epistola ad Theodosium, LVI, 859; ad Pulcheriam Augustam, LVIII, 863 . Placidiae Augustae Theodosii epistola, LXIII, 877. Proterii Alexandrini epistola ad Leonem, CXXXIII, 1084. PROTERIO Alexandrino episcopo, CXXIX, 1075 . Pulcheriae Augustae epistola ad Leonem, LXXVII, 905 . PULCHERIAE Augustae, XXX, 785 ; XXXI, 789; XLV, 831; LX, 873 ; LXX, 893 ; LXXIX, 909 ; LXXXIV, 921; XCV, 942; CV, 997 ; CXII, 1023 ; CXVI, 1035 . Pulcheriae Augustae Hilari epistola, XLVI, 837 ; Placidiae epistola, LVIII, 887 . RAVENNIO Arelatensi episcopo, XLI, 815 ; XLII, 816; LXVII, 886 ; XCVI, 945 ; CII, 983 ; CIII, 988 . Ravennii Arelatensis aliorumque Galliarum episcoporum ad S. Leonem, XCIX, 1040 . RUSTICO Narbonensi, CIII, 988 ; CLXVII, 1197 . Salonii episcopi ad S. Leonem, LXVIII, 887. SEPTIMO Altini episcopo, II, 597 . Chalcedonensis synodi relatio ad S. Leonem, XCVIII, 951 et 959 . CHALCEDONENSI synodo, XCIII, 935 ; CXIV, 1027 . THEODORO Forojuliensi episcopo, CVIII, 1011 . Theodoriti Cyrensis episcopi ad S. Leonem, LII, 845 . THEODORITO Cyri episcopo, CXX, 1046 . Theodosii Augusti epistola ad Valentinianum, LXII, 875 ad Placidiam, LXIII, 877; ad Eudoxiam, LXIV, 877. THEODOSIO Augusto, XXIV, 735 ; XXIX, 781 ; XXXVII, 811, XLIII, 821 et 823 ; XLIV, 825 ; LIV, 855 ; LV, 857 ; LVI, 859; LVII, 861; LXIX, 890 . TIMOTHEO Alexandrino episcopo, CLXXI, 1215 . Turribii Asturicensis episcopi ad Idatium et Ceponium. Append. V, 1241 . TURRIBIO Asturicensi episcopo, XV, 677. Valentiniani Novella de Manichaeis, VIII, 622 ; alia adversus S. Hilarium, XI, 636 ; epistola ad Theodosium, LV, 857 . Verani episcopi ad S. Leonem, LXVIII, 887. VIENNENSIS provinciae episcopis, X, 628. Append. I, 1237.
 
 
-[54] {#pl.54.54}
+[54] {#pl.54.54.2}
 In this index, Roman numerals refer to the letters of Leo Magnus. Arabic numbers refer to Migne' s columns.

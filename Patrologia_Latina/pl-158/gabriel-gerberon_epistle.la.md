@@ -1,25 +1,24 @@
 ---
-id: pl.158.5113
-sigla: pl.158.epistle
+id: pl.158.5113.la
+work: pl.158.5113
 title: "Epistle"
-work: "Epistle"
 creator: "Gabriel Gerberon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
-columns: "158–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 158"
+columns: "158–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5113.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Epistle
 
 **Author**: Gabriel Gerberon  
 **Series**: PL 158  
-**Columns**: 158–0011  
-
+**Columns**: 158–11  
 [158] {#pl.158.158}
 Epistola
 ILLUSTRISSIMO NOBILISSIMOQUE DOMINO D. JACOBO NICOLAO COLBERT ABBATI BECCENSI, PRIORI AC DOMINO CHARITATIS SUPRA LIGERIM, NECNON AMBERTAE
@@ -30,7 +29,7 @@ Hactenus vel mutilus, vel mendis foedus adeo viluerat ut nequidem legeretur, eo 
 Jam ergo ut S. Anselmi Opera cunctis fiant amori ac studio, quid superest nisi ut tuo fulgeant nomine? Quo enim felicius quam tuo, sancti illius doctoris Opera prodirent? Quidquid in scientiis altum, quidquid mirum in artibus, hoc Colberti nomen jure celebrat, dum ambit tutelam. Ecquis ejus non ambiret patrocinium, qui, dum regis regnique administer secretioribus assidet consiliis, sic omnium promovet vel protegit studia, ut in ipso habeant scientiarum alumni Mecaenatem, omnes litterati patronum.
 
 
-[0011] {#pl.158.0011}
+[11] {#pl.158.11}
 In te ergo, illustrissime domine, ut nobis sit, quem in Parente se habere gloriatur non Gallia modo, sed Europa, sed totus orbis, Anselmus primaevo suo splendori redditus, tuo nomine gestit insigniri, qui olim Galliae, Angliae, vel magis orbis Christiani decus fuit et ornamentum.
 Is ex abbate Beccensi, cujus locum tenes, ad infulas raptus, quas ut scientiae pietatisque merito quamprimum obtineas, jam in omnium votis est; is, inquam, sua Opera non tuo examini, ut olim Lanfranci censurae, corrigenda subjicit, sed emendata, tuis studiis tuaeque tutelae committit.
 Unus forte miraberis quod Theologorum facile princeps te sacrae doctrinae alumnum, suae quaerat habere tutorem. Hoc unum in te mirantur omnes quod tuae parentis non tam alumnus quam actor, et vindex sis magis quam discipulus. Sublimiorem sane intelligentiam spirant hujus sancti doctoris Opera; verum, quo ferves, animus nec sublimioribus impar.

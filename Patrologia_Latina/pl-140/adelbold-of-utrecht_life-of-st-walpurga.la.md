@@ -1,17 +1,17 @@
 ---
-id: pl.140.69
-sigla: pl.140.life-of-st-walpurga
+id: pl.140.69.la
+work: pl.140.69
 title: "Life of St. Walpurga"
-work: "Life of St. Walpurga"
 creator: "Adelbold of Utrecht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/69.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Life of St. Walpurga
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Adelbold of Utrecht  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Vita S. Walburgis
 ADELBOLDI VITA SANCTAE WALBURGIS(Apud Bolland. Acta sanctorum, Februarii tom. III, die 25, ex mss. Ultraject. et tribus aliis, collata cum Capgravio, Historia Sanctorum, ante annos 175 excusa Surio et Breviariis.)
@@ -120,5 +119,5 @@ CAPUT III. Varia miracula ope S. Walburgis patrata.
 20. Haec itaque signa et prodigia hic nunc scripto comprehensa, quae divina majestas in illa novitate sublevationis ex monumento corpusculi, Deo et hominibus adamandae virginis peregit, multum laudanda et admiranda sunt. Sed adhuc in diversis per totum Francorum regnum provinciis, quae ejusdem virginis reliquiarum pignoribus illustratae consistunt, quotidie plura excellentioraque praeconio digna efficiuntur per Jesum Christum Dominum nostrum, cui est cum Patre et Spiritu sancto perennis gloria in saecula saeculorum. Amen.
 
 
-[140] {#pl.140.140}
+[140] {#pl.140.140.2}
 Titulus in ms. nostro praefigitur: Vitae beatissimae ac Deo dilectissimae ac paradoxae Walburgae. Francorum imperium late sumitur pro omnibus ditionibus quae dominio Caroli Magni ejusque posterorum subditae fuerant per Gallias, Belgium, Germaniam. S. Bonifacius primo in Frisiam appulit, tum Francis subjectam, atque tres annos (Beka tredecim scribit), cooperator S. Willibrordi in dioecesi Ultrajectina et Frisiorum conversione laboravit: colitur 5 Junii. Fuerat plurimis annis episcopus ad conversionem gentium constitutus, tandem data ei sedes Moguntina: eaque urbs tum metropolis Francorum appellabatur. Consule notat. 23 Serarii ad Vitam S. Bonifacii l. III Rerum Moguntiacarum Mss. aliqua, Anglensis. In ms. Ultr. et 2. Trev., ad bene vivendum praemiis exhortatus, at praevius in Legenda Lovan. Surius mutato stylo ita scribit: multosque suis exemplis ad bene vivendi studium perduxit. Ita omnia mss. cum Capgravio et Lectionib. Brev. Morin. At Surius ita correxit: Ubi vero Winniboldus excessit e vivis, feminei sexus, etc. Consentit in priore Vita Wolfhardus. Aliis, Gaumeradus et Goumeradus, Surio, Conmeradus. Wolfhardus, precibus mei et tui devoti famuli fratris. Ita omnia mss. cum Legenda Lovan. et Capgravio. At Surius, deleto episcopi nomine, Winniboldum expressit, quem an. 761 obiisse diximus, et S. Willibaldum post obitum S. Walburgae videri superfuisse. Sur, immodico correpta dolore. Mss. Trev. et S. Max., clementiam excellentem. In Historia Sanctorum, seu Legendae tomo II Coloniae 1483 et Lovanii 1485 excuso, haec interponuntur: Legitur autem, quod ipsa pro conservanda castitatis munditia, adeo virorum tactus in vita sua semper exhorruit, ut etiam post mortem, cum vir quidam corpus ejus sepeliendum contingeret, in testimonium pristinae custodiae puritatis statim concuti et tremere coepit. Ms. Ant., internuntium. Ms. Ultr., audierat. Sur., Valtonem et Alungum cum Hubila. Ms. Ultr., octavo. Idem, quinto. Sequentia miracula ex Wolfhardo selecta. Quod primum, narratur ab eo l. III, c. 3, contigit an. 895, biennio post corporis translationem. Ms. Ant., Fricherada. Sur., Friderada. Additur in ms. Antuer. singulis diebus. Aliis Remundo, Himundo, Immundo, Mundo. In mss. Ant. et S. Max. addebatur, tacebat. Sequentia ex l. I Wolfhardi sumpta sunt, et cohaerent cum iis quae n. 6 hujus Vitae leguntur. Mss. Trevir., post redditam sanitatem scabellula. Wolfhardus, glomice seu trama. Ms. S. Max., glomicem. Idem et Ant., membris. Quomodo eadem femina, invocata S. Walburge saepius, sanata sit, refertur a Wolfhardo l. I. Ms. Ultr., triginta. Wolfhardus, septem et viginti. Wolfh. de altaris calice consecrato tibi poculum porrigent. Anno 894, ut probatum ad cap. 2, l. II Wolfhardi, ubi haec narrantur. Ms. Ultr. et Trevir., commeator. Sequentia aliter narrat Wolfhardus.

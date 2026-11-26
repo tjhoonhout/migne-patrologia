@@ -1,17 +1,17 @@
 ---
-id: pl.094.6617
-sigla: pl.94.admonition-on-the-most-ancient-chronicle
+id: pl.094.6617.la
+work: pl.094.6617
 title: "Admonition on the Most Ancient Chronicle"
-work: "Admonition on the Most Ancient Chronicle"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6617.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Admonition on the Most Ancient Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 94  
 **Columns**: 94  
-
 [94] {#pl.94.94}
 Monitum
 In chronicon sequens Maii monitum.
@@ -34,5 +33,5 @@ Jam sub initio quidem, et mox cap. 4, Chronographus noster, contra Scotorum syst
 Sed illud demum admirationem meam maxime commovit, quod hunc Chronographum in prioribus decem capitulis, et in imperatorum catalogo, cum nemine magis consentientem comperi quam cum Graeco Joanne Malala (cujus ipsamet verba quandoque interpretatur et exprimit) vel certe cum auctoribus ab hoc laudatis Clemente, Theophilo, Timotheo, et Eusebio. Quid inde? Num hic Latinus Angligena vel Francigena Graecum Antiocheni Malalae opus vidit? Mitto nunc controversiam inter Hodium atque Cavaeum ventilatam de Malalae aetate; qua etiam omissa, parum mihi videbatur verisimile, Antiochenum haud magni nominis auctorem ad Oceani littora aut insulas jam tum pervasisse; etsi omnino postea pervasit; namque Malalae opus inter codices Bodleianos in Anglia repertum est, unde editio quoque manavit. Nec illud ignoramus, quod medio aevo, mirabiles magis narratores, cujusmodi est Malalas, vel novarum rerum auctores, quam severi sanique historici legi solebant. Alioqui Graecos libros in Gallia certe Carolo Calvo regnante, satis notos fuisse, demonstrant Joannis Scoti varii labores, et Graecae linguae peritia; de quo homine nos diximus in quinto classicorum AA. volumine, ubi poemata ipsius hellenismum redolentia vel potius jactantia edidimus. Nolo igitur diutius conjecturis indulgere; etenim Latini Chronographi cum Graeco Malala consensum Scholia nostra mox demonstrabunt.
 
 
-[94] {#pl.94.94}
+[94] {#pl.94.94.2}
 Hesperica famina videsis Patrol. tom. XC, col. 1185. [EDIT.]

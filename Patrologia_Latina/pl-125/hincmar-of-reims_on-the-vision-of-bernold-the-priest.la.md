@@ -1,17 +1,17 @@
 ---
-id: pl.125.5801
-sigla: pl.125.on-the-vision-of-bernold-the-priest
+id: pl.125.5801.la
+work: pl.125.5801
 title: "On the Vision of Bernold the Priest"
-work: "On the Vision of Bernold the Priest"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1115B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5801.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # On the Vision of Bernold the Priest
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1115B  
-
 [125] {#pl.125.125}
 De visione Bernoldi presbyteri
 XVII. DE VISIONE BERNOLDI PRESBYTERI.(Apud eumdem, ex codice monasterii Herivallensis.)

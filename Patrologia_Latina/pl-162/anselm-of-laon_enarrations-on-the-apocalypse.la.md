@@ -1,17 +1,17 @@
 ---
-id: pl.162.469
-sigla: pl.162.enarrations-on-the-apocalypse
+id: pl.162.469.la
+work: pl.162.469
 title: "Enarrations on the Apocalypse"
-work: "Enarrations on the Apocalypse"
 creator: "Anselm of Laon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1586D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/469.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Enarrations on the Apocalypse
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Anselm of Laon  
 **Series**: PL 162  
 **Columns**: 162–1586D  
-
 [162] {#pl.162.162}
 Enarrationes in Apocalypsin
 ENARRATIONES IN APOCALYPSIN.

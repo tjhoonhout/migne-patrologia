@@ -1,17 +1,17 @@
 ---
-id: pl.095.875
-sigla: pl.95.catalogue-of-the-kings-of-the-lombards
+id: pl.095.875.la
+work: pl.095.875
 title: "Catalogue of the Kings of the Lombards"
-work: "Catalogue of the Kings of the Lombards"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/875.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Catalogue of the Kings of the Lombards
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Catalogus regum Langobardorum
 LANGOBARDORUM REGUM CATALOGUS.

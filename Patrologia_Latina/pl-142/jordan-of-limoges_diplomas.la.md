@@ -1,17 +1,17 @@
 ---
-id: pl.142.6218
-sigla: pl.142.diplomas
+id: pl.142.6218.la
+work: pl.142.6218
 title: "Diplomas"
-work: "Diplomas"
 creator: "Jordan of Limoges"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1352D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6218.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Jordan of Limoges  
 **Series**: PL 142  
 **Columns**: 142–1352D  
-
 [142] {#pl.142.142}
 Diplomata
 JORDANI DIPLOMATA DUO.( Gall. Christ. tom. II, Append., pag. 171, 172, ex chartario Ecclesiae Lemovicensis.)

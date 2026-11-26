@@ -1,17 +1,17 @@
 ---
-id: pl.067.3410
-sigla: pl.67.appendix
+id: pl.067.3410.la
+work: pl.067.3410
 title: "Appendix"
-work: "Appendix"
 creator: "Caesarius of Arles"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67–1163B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3410.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Caesarius of Arles  
 **Series**: PL 67  
 **Columns**: 67–1163B  
-
 [67] {#pl.67.67}
 Appendix
 APPENDIX AD OPERA S. CAESARII.

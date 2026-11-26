@@ -1,17 +1,17 @@
 ---
-id: pl.196.4562
-sigla: pl.196.letters-of-abbot-ervisius
+id: pl.196.4562.la
+work: pl.196.4562
 title: "Letters of Abbot Ervisius"
-work: "Letters of Abbot Ervisius"
 creator: "Ervisius of Saint-Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4562.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Abbot Ervisius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Ervisius of Saint-Victor  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Epistolae Ervisii abbatis
 EPISTOLAE ERVISII ABBATIS.
@@ -140,5 +139,5 @@ ERVISIO Patri suo spiritali, Dei gratia B. Victoris Parisiensis abbati, F. JONAS
 Inveni, charissime Pater, verissime dici: Nescio qua natale solum dulcedine cunctos Ducit, et immemores non sinit esse sui. Sic fera, sic volucris, sic piscis nota requirit In quibus ante locis pascua parvus habet. Nam locum ego illum cunctis jure praefero locis in quo me mater gratia cum multis fratribus sponso suo genuit Christo, ubi ego esse vellem, ut apud Caesaris Burgum non essem. Nec mirum: Perfidus hic populus, et regis amor metuendus. Hic terrae steriles, et vinea nulla superstes, Silva caret foliis, desunt sua pascua pratis, Est mare confine, sed mortis mille ruinae. Dulcius hic nihil est quam mala posse pati. sunt praeterea quae intrinsecus latent, Anxia cura domus, rerum possessio parca, Quam quaerunt multi, non dare crimen erit. ut ego haec patiar, quod crimen admisi? Si nullum, mitius exsilium et vestra potuit praecepisse obedientia, et mea invenisse ignorantia. Ne pigeat itaque tam pium pastorem ovem reducere centesimam, et benignum patrem filium e regione dissimilitudinis redeuntem suscipere perditum. Non rogo stolam primam, non vitulum saginatum; sed fiat mihi sicut uni ex mercenariis vestris. Vale.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Rogerius sive Robertus, qui tempore Ervisii abbatis, monasterium S. Evurtii rexere.

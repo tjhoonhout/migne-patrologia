@@ -1,17 +1,17 @@
 ---
-id: pl.064.3280
-sigla: pl.64.on-definition
+id: pl.064.3280.la
+work: pl.064.3280
 title: "On Definition"
-work: "On Definition"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3280.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # On Definition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Boethius  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 De diffinitione
 AN. MANL. SEV. BOETII LIBER DE DIFFINITIONE.

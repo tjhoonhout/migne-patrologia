@@ -1,17 +1,17 @@
 ---
-id: pl.071.2253
-sigla: pl.71.antiphon-for-medard-and-gildard
+id: pl.071.2253.la
+work: pl.071.2253
 title: "Antiphon for Medard and Gildard"
-work: "Antiphon for Medard and Gildard"
 creator: "Uncertain author (Gregory of Tours?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71–1117"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2253.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Antiphon for Medard and Gildard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Uncertain author (Gregory of Tours?)  
 **Series**: PL 71  
 **Columns**: 71–1117  
-
 [71] {#pl.71.71}
 Antiphona de Medardo et Gildardo
 SANCTI GREGORII EPISCOPI TURONENSIS ANTIPHONA DE SANCTIS MEDARDO ET GILDARDO, EPISCOPIS ET FRATRIBUS.( Ex ms. Codice apud Surium die 8 Junii. )

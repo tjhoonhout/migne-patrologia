@@ -1,17 +1,17 @@
 ---
-id: pl.149.870
-sigla: pl.149.catalogue-of-the-nobles-who-held-estates-directly
+id: pl.149.870.la
+work: pl.149.870
 title: "Catalogue of the nobles who held estates directly"
-work: "Catalogue of the nobles who held estates directly"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1284"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/870.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Catalogue of the nobles who held estates directly
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Uncertain author  
 **Series**: PL 149  
 **Columns**: 149–1284  
-
 [149] {#pl.149.149}
 Catalogus nobilium qui immediate praedia tenuerunt
 CATALOGUS NOBILIUM QUI IMMEDIATE PRAEDIA A REGE CONQUESTORE TENUERUNT. Ex Censuali Angliae libro, quem ipse Conquestor anno regni sui 20 confici jussit.

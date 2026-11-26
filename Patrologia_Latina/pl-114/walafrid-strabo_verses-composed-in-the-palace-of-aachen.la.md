@@ -1,17 +1,17 @@
 ---
-id: pl.114.8835
-sigla: pl.114.verses-composed-in-the-palace-of-aachen
+id: pl.114.8835.la
+work: pl.114.8835
 title: "Verses Composed in the Palace of Aachen"
-work: "Verses Composed in the Palace of Aachen"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8835.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Verses Composed in the Palace of Aachen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Versus in Aquisgrani palatio editi
 VERSUS IN AQUISGRANI PALATIO EDITI. Anno 16 Ludovici imperatoris.
@@ -352,5 +351,5 @@ AD AMICAM.
 Cum splendor lunae fulgescat ab aethere purae Tu sta sub divo, cernens speculamine miro, Qualiter ex luna splendescat lampade pura. Et splendore suo charos, amplectitur uno, Corpore divisos, sed mentis amore ligatos, Si facies faciem spectare nequivit amantem, Hoc saltem nobis lumen sit pignus amoris. Hos tibi versiculos fidus transmisit amicus, Si de parte tua fidei stat fixa catena, Nunc precor ut valeas felix per saecula cuncta.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Versus corruptus. Clarius: audens quod non est credere sese. Hanck., not. ms. Fugiente, Hanck., not. ms. Fuit postea abbas Sandionysianus. Scripsit vitam S. Dionysii Areopagitae tum carmine tum prosa. Hincmari nutritor et sacri palatii clericorum summus, ut loquitur Hincmarus ipse (Ep. ad Carol., Anal. I, ep. 60) ; illud enim erat archicapellanorum munus ut clericis palatii praeessent. [BASN.] Fuit imperatoris capellanus, Wettini frater cui visiones illius abbatis dicavit Walafridus. [BASN.] Cudis Hanck., not. ms. Rura, id. Videtur sensus imperfectus. [CASS.] Humor Hanck., not. ms. Fuit episcopus Antissidiorensis; ad quem scripsit Rabanus, cum quo recensetur inter Stercoranistas.[BASN.] Mallem orbem. Hanck., not. ms. Quis sit praeceptor palatii explicat alibi Walafridus: « Quemadmodum, inquit, sunt in palatiis praeceptores vel comites palatii qui saecularium causas ventilant. » Fuerunt igitur praeceptores iidem ac comites palatii ventilandis causis civilibus demandati a principe. [BASN.] Willelmus Malmesburiensis monachus, de Gestis regum Anglorum libro secundo in Alfredo II sic habet: « Hoc tempore creditur fuisse Joannes Scotus, vir perspicacis ingenii et multae facundiae, qui dudum concrepantibus undique bellorum fragoribus in Francia ad Carolum Calvum transierat. » Quae vide. SCRIVERIUS, not. ms. in Canis.--At ab eo tempore quo scripsit haec Scriverius, multo notior factus est ille Joannes Scotus, de quo plura habes apud Cave, Pinium, ut et in in nostra Historia Ecclesiastica, quae hic referre piget. [BASN.]

@@ -1,17 +1,17 @@
 ---
-id: pl.188.8529
-sigla: pl.188.letters-and-testament
+id: pl.188.8529.la
+work: pl.188.8529
 title: "Letters and testament"
-work: "Letters and testament"
 creator: "Theobald of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8529.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Letters and testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Theobald of Canterbury  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Epistolae et testamentum
 EPISTOLAE ET TESTAMENTUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.218.4148
-sigla: pl.218.index-of-works-by-the-secular-clergy
+id: pl.218.4148.la
+work: pl.218.4148
 title: "Index of Works by the Secular Clergy"
-work: "Index of Works by the Secular Clergy"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4148.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Index of Works by the Secular Clergy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1112  
-
 [218] {#pl.218.218}
 Index operum cleri saecularis
 XIX. INDEX OMNIUM OPERUM ET OPUSCULORUM. QUAE A CLERO SAECULARI SCRIPTA, IN PATROLOGIAE LATINAE CURSU RECENSENTUR, ORDINE DISPOSITUS AUCTORUM ALPHABETICO.

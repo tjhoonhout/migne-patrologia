@@ -1,17 +1,17 @@
 ---
-id: pg.013.242
-sigla: pg.13.variant-readings-in-matthew-commentary-variæ-lectiones-in-to
+id: pg.013.242.grc
+work: pg.013.242
 title: "Variant Readings in Matthew Commentary (Variæ Lectiones in Tom. XI et XII Comment. in Matthæum)"
-work: "Variant Readings in Matthew Commentary (Variæ Lectiones in Tom. XI et XII Comment. in Matthæum)"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 13"
+authority-type: father
+edition: "PG 13"
 columns: "1909–1945"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/242.xml)"
 status: current
-anchors: "sigla.reference — {#pg.13.colN}"
+anchors: "migne-column — {#pg.13.colN}"
 ---
 
 # Variant Readings in Matthew Commentary (Variæ Lectiones in Tom. XI et XII Comment. in Matthæum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.13.colN}"
 **Author**: Origen  
 **Series**: PG 13  
 **Columns**: 1909–1945  
-
 [1909] {#pg.13.1909}
 καὶ Ἠλίᾳ λέγει· Οὗτός ἐστιν ὁ Υἱός μου, τάχα δὲ καὶ τοῖς μαθηταῖς, ἧς ἀκούσαντες, καὶ ταύτης τὴν δόξαν μὴ φέροντες, ἔπεσον ἐπὶ πρόσωπον, ταπεινωθέντες ὑπὸ τὴν κραταιὰν χεῖρα τοῦ Θεοῦ, καὶ σφόδρα φοβηθέντες, εἰδότες τὸ λεχθὲν πρὸς Μωϋσῆν· Οὐ γὰρ ὄψεται ἄνθρωπος τὸ πρόσωπόν μου, καὶ ζήσεται.
 Καὶ τοίνυν οὐ βούλεται ὁ Ἰησοῦς λεχθῆναι τὰ τῆς δόξης αὐτοῦ πρὸ τῆς μετὰ τὸ πάθος δόξης αὐτοῦ· ἐβλάβησαν γὰρ ἀκούοντες, καὶ μάλιστα δὲ οἱ ὄχλοι, τὸν οὕτω δεδοξασμένον θεωροῦντες σταυρούμενον. Οὐ φθονήσαντες οὖν ἔκρυψαν, ἀλλ' ὡς φοβηθέντες, μὴ ἀπιστηθῶσι. Φησὶ γὰρ ὁ Λουκᾶς· Καὶ αὐτοὶ ἐσίγησαν, καὶ οὐδενὶ ἀπήγγειλαν ἐν ἐκείναις ταῖς ἡμέραις οὐδὲν ὧν ἑωράκασι. Πότε δὲ ἀπήγγειλαν; Μετὰ τὴν ἀνάληψιν, μετὰ τὴν τοῦ Πνεύματος παρουσίαν.

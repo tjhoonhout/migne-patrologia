@@ -1,17 +1,17 @@
 ---
-id: pl.140.2942
-sigla: pl.140.on-the-collection-of-burchard
+id: pl.140.2942.la
+work: pl.140.2942
 title: "On the Collection of Burchard"
-work: "On the Collection of Burchard"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2942.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # On the Collection of Burchard
@@ -19,50 +19,49 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 De collectione Burchardi
 DE COLLECTIONE BURCHARDI EPISCOPI WORMATIENSIS. Hujus mos inscribendi synodis, pontificibus, vel Patribus sententias quorumdam posteriorum scriptorum, Poenitentiale Ecclesiarum Germaniae ab ipso receptum et auctum. (Ex Dissertatione FF. Balleriniorum De antiquis collect., Opp. S. Leonis Magni tom. III, seu Patrologiae tom. LVI, col. 320.)
 1. Burchardus, patria Hassus, non monachus, ut plures crediderunt, sed canonicus et capellanus regius fuit, ac postea ad Wormatiensem cathedram promotus ante annum 1002, eamdem tenuit usque ad annum 1025, quo e vivis excessit XIII Kal. Septembris. Dum autem erat episcopus, collectionem canonum, hortante Brunicone Ecclesiae Wormatiensis praeposito, concinnavit. Stephanus Baluzius in praefatione ad Antonii Augustini libros de Emendatione Gratiani § 18, animadvertit verum hujus collectionis auctorem dicendum esse potius Olbertum monachum Lobiensem, et postea abbatem Gemblacensem, quo dictante et magistrante Burchardus magnum illud canonum volumen centonizavit, si vera haec sunt quae leguntur in libro de Gestis abbatum Gemblacensium. Verum ex mss. Gemblacensibus atque Leodiensibus rem aliter narrat Bartholomaeus Fisen in Floribus Ecclesiae Leodiensis, pag. 328. Cum vero Burchardus Olberto praeceptore et familiari suo uteretur, eumdem operis adjutorem adhibuisse negari non potest. Hinc Sigebertus in Chronico ad annum 1008 Burchardum, collaborante magistro suo Olberto, viro undequaque doctissimo, magnum Canonum volumen edidisse scribit. Anonymus, qui post Burchardi obitum ejus Vitam digessit editioni Coloniensi insertam, alium ejusdem operis adjutorem commemorat. Eodem quippe tempore, inquit, in Collectario canonum . . . . . non modicum laboravit. Nam domino Walterio Spirensi episcopo adjuvante, et Brunicone praeposito exhortante et suggerente, canones in unum corpus collegit. Notatu dignus est titulus: Collectarium canonum; nam manuscripti codices omni titulo carent. Concinit vero cum praefatione ipsius Burchardi paulo post subjicienda, in cujus fine is suam collectionem Collectarium vocat.
 
 
-[0497C] {#pl.140.0497c}
+[497C] {#pl.140.497c}
 2. Ad Ecclesiae suae Wormatiensis usum idem opus se confecisse in eadem praefatione testatur. Istud non inceptum ante annum 1012 colligitur ex libro secundo, c. 227, ubi suam formatam epistolam refert ad Walterium Spirensem scriptam eodem anno Idibus Martii. Idem vero opus jam fuisse perfectum antequan Burchardus anno 1023 synodo Salangustadiensi interesset, ex eo cognoscimus quia ejusdem synodi canones cum in collectionem non potuisset inserere, in calce omnes subjecit. Joannes Molinaeus in praefatione ad Ivonis Decretum auctor est multa in editis Burchardi libris desiderari quae ipse vidit in veteribus pleniora, sed ea in duodecim libros tantum divisa, quorum sexta pars est editus liber. Hinc, ut credimus, Joannes Albertus Fabricius tom. XI Bibliothecae Graecae, pag. 8, duodecim tomos decretorum a Burchardo collectos tradit, additque: Hoc opus ipsum integrum necdum lucem vidit, sed tantum excerpta ex illo divisa in libros 20. At non solum codex, ex quo editio prodiit, libros 20 Burchardo inscribit, verum etiam illa quoque vetustissima exemplaria quae Petrus Pithoeus commemorat. Nos item quatuor integros codices vidimus, duos in bibliotheca Vaticana signatos num. 1350 et 1355, unum apud Patres Benedictinos in monasterio Padilironensi, et alium Patavinum in bibliotheca S. Justinae, qui totidem libros eidem Burchardo inscriptos exhibent. Addemus et alia duo antiqua Vaticana exemplaria 1356 et 4980, quorum alterum incipit a libro septimo, alterum a nono, et utrumque prosequitur usque ad librum XIX, qui ob mutilos codices fine caret. Cum haec librorum series ac ea quae in eisdem continentur eadem sint in aliis exemplaribus integris, haec quoque duo exemplaria eumdem viginti librorum numerum confirmant. Cum porro nulli hactenus noti codices ullam collectionem Burchardi nomine praenotatam, in duodecim partes distributam contineant, veremur ne Joannes Molinaeus aequivocatione aliqua ductus aliam ampliorem anonymam collectionem in totidem partes divisam ob consonantiam in pluribus pro Burchardiano opere inadvertenter acceperit. Forte ob oculos habuit collectionem Sorbonico-Mutinensem in partes duodecim distinctam, quam descripsimus capite decimo; deceptusque ex eo fuit quia inter titulos librorum Burchardi I, II et sequentibus, ac titulos ejusdem collectionis praefixos partibus I, II, III, IV, V et X, summa consensio est. Certe praefatio quae in solis mss. 20 libros praeferentibus invenitur, Burchardum habet auctorem iisdemque libris fidem facit. Id autem multo clarius elucet ex tribus Burchardi codicibus Vat. 1355, Patavino S. Justinae, et Padilironensi, in quibus ipsa praefatio ab editis discrepans, et sincerior, ut mox videbimus, quam vulgata, non solum eumdem viginti librorum numerum expresse approbat, verum etiam ipsorum titulos insertos praeferens, hos et non alios a Burchardo concinnatos testatur. Concinit etiam anonymus ipsi Burchardo coaevus, qui in ejus Vita tradit: Hoc vero corpus, sive Collectarium distinxit, et in viginti libros distribuit. Nonne haec duo, coaevi scilicet scriptoris et ipsius Burchardi, testimonia duodecim librorum opinionem expungunt?
 
 
-[0499A] {#pl.140.0499a}
+[499A] {#pl.140.499a}
 3. In Operibus Georgii Cassandri pag. 1091 et 1098, teste Fabricio, haec leguntur: Nacti etiam sumus ms. opus Burchardi, quod obiter tantum cum impresso Parisiis an. 1549 contulimus, et deprehendimus epistolae phrasim totam immutatam. Idipsum et nos observavimus in tribus laudatis codicibus, in quibus tantum praefationem invenimus. In his praefatio non solum verbis discrepat a vulgata, verum etiam ordine: ea enim quae in editis ad praefationis calcem ab aliis adjecta videri possunt, ipsi praefationi in iisdem mss. ita inseruntur, ut Burchardo auctore scripta fuisse manifestissime constet. Horum veterum exemplarium concordia, cum quibus alios quoque codices qui praefatione non careant, convenire non ambigimus, hanc veram esse praefationem seu epistolam Burchardi ad Bruniconem suadet; idipsumque confirmat ipsa styli ac syntaxeos inconcinnitas, quae illi aevo maxime congruit. Praefationem autem vulgatam, eum tam aperte a memoratis vetustis mss. dissentiat, studiosi alicujus arbitrio, cui elegantior stylus placebat, fuisse immutatam arbitramur. Illam interim qualis in codicibus legitur hic exhibemus.
 
 
-[0499C] {#pl.140.0499c}
+[499C] {#pl.140.499c}
 4. « Burchardus solo nomine Wormaciensis episcopus Brunichoni fideli suo, ejusdem videlicet sedis praeposito, in Christo Domino salutem.
 Multis jam saepe diebus familiaritas tua, frater charissime, praesens nobis hortando suggessit quatenus libellum ex variis utilitatibus ad opus compresbyterorum nostrorum tam ex sententiis sanctorum Patrum quam ex canonibus, seu ex diversis poenitentialibus vigilanti animo corpus in unum colligerem: ob id maxime, quia canonum jura et judicia poenitentium in nostra dioecesi sic sunt confusa atque diversa et inculta, ac sic ex toto neglecta, et inter se valde discrepantia, et pene nullius auctoritate suffulta, ut propter dissonantiam vix a sciolis possint discerni. Unde fit plerumque ut confugientibus ad remedium poenitentiae, tam pro librorum confusione quam etiam presbyterorum ignorantia, nullatenus valcat subveniri. Cur hoc? Inde aestimo evenire maxime, quia mensuram temporis et modum delicti in agenda poenitentia non satis attente, et aperte, et perfecte praefigunt canones pro unoquoque crimine, ut de singulis dicant qualiter unumquodque emendandum sit; sed magis in arbitrio sacerdotis intelligentis relinquendum statuunt. Quapropter, quia hoc nisi a sapientibus et legis divinae eruditis fieri nequit, rogavit me dilectio tua, ut hunc librum breviter collectum, nunc demum pueris discendum traderem: ut quod nostri cooperatores in maturiore aetate positi nostris diebus, et antecessorum nostrorum tarditate neglexerant, modo aetate teneris, et aliis discere volentibus traderetur. Siquidem ut prius fierent probi discipuli, post plebium et dociores et magistri; et ut perciperent in scholis quod quandoque docere deberent sibi commissos. Desiderium tuum, et petitio, frater, justa mihi videtur, et de voluntate tali gratias ago. Etiam et illi multimodas gratias refero, qui te talem mihi praestiterat, quia pro statu Ecclesiae nostrae te assidue desudasse cognoveram. Sed quod tuam exhortationem saepius mihi inculcatam tandiu distuleram, meae ignaviae nolo ut assignes, quia duabus ex causis minime mihi hoc attingere licuerat: scilicet propter varias et inevitabiles ecclesiasticas necessitates, quae quotidie more fluctuum emergunt; et insuper cura mundialium rerum ad imperialia mandata pertinentium, quae studentis et ad superiora tendentis animum valde obtundunt; quia animus cujusque, dum dividitur per plura, minor fit ad singula. Tamen tuis sanctis petitionibus obediens, synodalia praecepta et sancta statuta tam ex sententiis sanctorum Patrum quam ex canonibus, Deo largiente, collegi et, prout potui, corpore connexui in uno, et in viginti libros idem corpus distribui. Et si quis diligens lector eos subtiliter perscrutatus fuerit, multas utilitates nostri ministerii in eis inveniet.
 
 
-[0500B] {#pl.140.0500b}
+[500B] {#pl.140.500b}
 Index 1 singulorum librorum D. Burchardi Wormaciensis episcopi, breviter quid quoque libro continetur ostendens.
 
 
-[0500C] {#pl.140.0500c}
+[500C] {#pl.140.500c}
 « Primus liber continet de potestate et primatu apostolicae sedis, patriarcharum, caeterorum primatum, metropolitanorum, et de synodo celebranda, et vocatione ad synodum; de accusatis, et accusatoribus, et testibus; de exspoliatis injuste; de judicibus ac de omni honore competenti, ac dignitate, et diverso negotio, et ministerio episcoporum.
 Secundus liber continet de congruenti dignitate, et diversa institutione, ac nutrimento, vel qualitate vitae, et diverso negotio, et ministerio presbyterorum, et diaconorum, seu reliquorum ordinum ecclesiasticorum.
 Tertius liber continet de divinarum domorum institutione, et cultu, et honore; de decimis, et oblationibus, et justitiis singulorum; et qui libri in sacro Catalogo recipiantur, qui vero apocryphi, et quando apponendi sint.
 
 
-[0500D] {#pl.140.0500d}
+[500D] {#pl.140.500d}
 Quartus liber continet sacramentum baptismatis, et ministerium baptizandorum, et baptizatorum, et consignandorum, et consignatorum.
 Quintus liber continet de sacramento corporis et sanguinis Domini, et de perceptione, et observatione eorum.
 Sextus liber continet de homicidiis sponte et non sponte commissis, et de parricidiis, et de fratricidiis, et de illis qui uxores legitimas, et seniores suos interficiunt, et de occisione ecclesiasticorum, et de observatione, et de poenitentia singulorum.
 
 
-[0501A] {#pl.140.0501a}
+[501A] {#pl.140.501a}
 Septimus liber continet de incesta copulatione consanguinitatis, et in quo geniculo fideles et conjungi et separari debeant, et de revocatione, et de poenitentia singulorum.
 Octavus liber continet de viris ac feminis Deo dicatis et sacrum propositum transgredientibus, et de revocatione, et de poenitentia eorum.
 Nonus liber continet de virginibus et viduis non velatis, de raptoribus earum, et de separatione eorum, de conjunctione legitimorum connubiorum, de concubinis, de transgressione et poenitentia singulorum.
 Decimus liber continet de incantatoribus, et de auguribus, de divinis, de sortilegis, et de variis illusionibus diaboli, et de maledicis, et de contentiosis, et de conspiratoribus, et de poenitentia singulorum.
 
 
-[0501B] {#pl.140.0501b}
+[501B] {#pl.140.501b}
 Undecimus liber continet de excommunicandis et excommunicatis, de furibus, et de praedatoribus, et de praesumptione, et contemptu, et negligentia, et reconciliatione, et poenitentia eorum.
 Duodecimus liber continet de perjurio et de poenitentia ejus.
 Tertius decimus liber continet de veneratione et observatione sacri jejunii.
@@ -70,25 +69,25 @@ Quartus decimus liber continet de crapula, et ebrietate, et de poenitentia eorum
 Quintus decimus liber continet de imperatoribus, principibus, et de reliquis laicis, et de ministerio eorum.
 
 
-[0501C] {#pl.140.0501c}
+[501C] {#pl.140.501c}
 Sextus decimus liber continet de accusatoribus, de judicibus, de defensoribus, de falsis testibus, et de poenitentia singulorum.
 Septimus decimus liber continet de fornicatione et incestu diversi generis, et de poenitentia utriusque sexus et diversae aetatis.
 Octavus decimus liber continet de visitatione, et poenitentia, et reconciliatione infirmorum.
 Nonus decimus liber, qui Corrector vocatur et Medicus, continet correctiones corporum et animarum medicinas, et docet unumquemque sacerdotem, etiam simplicem, quomodo vel qualiter unicuique succurrere valeat, ordinato vel sine ordine, pauperi, diviti, puero, juveni, seni, decrepito, sano, infirmo, in omni aetate, in utroque sexu.
 
 
-[0501D] {#pl.140.0501d}
+[501D] {#pl.140.501d}
 Vigesimus liber Speculationum vocatur: speculatur enim de Providentia et de praedestinatione divina, et de adventu Antichristi, de ejus operibus, de resurrectione, de die judicii, de infernalibus poenis, de felicitate perpetuae vitae.
 Unde, frater, si regentibus plebes suas ex his omnibus unum defuerit, quomodo eas instruere et docere poterunt? Etiam sacerdotis nomen vix in eis constabit, quia valde periculosae sunt evangelicae minae, quibus dicitur: Si caecus caeco ducatum praestet, ambo in foveam cadunt. Quod si est aliquis invidulus qui, postquam istud viderit, mihi inviderit, dicens me ex alienis aribus colligere escas, et ex aliorum labore mihi facere nomen inane, esto. Fateor quia ex aliorum labore collegeram, quia mihi soli canones facere non licet, colligere licitum est, quod et feci; Deus novit, non pro arrogantia quadam, sed pro nostrae Ecclesiae necessitudine. Ut autem obstruatur detrahentis murmur, liber qualiscunque sit, nostrorum sit. Non rogo ut nostri episcopii limen transeat, sed nostris addiscendum remaneat. Quomodo autem, vel unde illum collegerim, volo ut audias; et si est peccatum ullum, tuo judicio relinquo dijudicandum. Nihil addidi de meo nisi laborem, sed ex divinis testimoniis ea quae in eo inveneris, magno sudore collegi. Et ut essent quae comportaveram auctoritativa, summo studio elaboravi. Ex ipso enim nucleo canonum, quod a quibusdam Corpus canonum vocatur, quae sunt nostro tempori necessaria, excerpsi. Ex canone apostolorum quaedam, ex transmarinis conciliis quaedam, ex Germanicis quaedam, ex Gallicis et Hispanicis quaedam, ex decretis Romanorum pontificum quaedam, ex doctrina ipsius veritatis quaedam, ex Veteri Testamento quaedam, ex apostolis quaedam, ex dictis sancti Gregorii quaedam, ex dictis sancti Hieronymi quaedam, ex dictis sancti Augustini quaedam, ex dictis sancti Ambrosii quaedam, ex dictis sancti Benedicti quaedam, ex dictis sancti Isidori quaedam, ex dictis sancti Basilii quaedam ex Poenitentiali Romano quaedam, ex Poenitentiali Theodori quaedam, ex Poenitentiali Bedae quaedam. Ad haec in Collectario hoc si quid utilitatis inveneris, Dei donis ascribe. Si autem quid superfluitatis, meae insipientiae deputa. Bene valeas, et in sacris orationibus tuis mei peccatoris memoriam deprecor ut habeas. Explicit prologus. »
 
 
-[0502C] {#pl.140.0502c}
+[502C] {#pl.140.502c}
 5. In hac praefatione, seu epistola ipsius Burchardi notanda sunt verba in viginti libros idem corpus distribui; et praeterea recolendum est, quod antea attigimus, singulorum librorum ordinem et titulos eidem praefationi a Burchardo fuisse insertos, ut ne dubitari possit quin editum opus, quod cum hoc librorum numero et cum iisdem titulis atque ordine plane concordat, Burchardum habeat auctorem. In vulgata praefatione, licet rebus pluribus discrepans, idem librorum numerus indicatur. At ordo diversus; et quaedam particulae ita ab eadem praefatione dissectae sunt et in calcem rejectae, ut non a Burchardo, sed ab alio conscriptae et adjectae videri possint. Non solum enim index titulorum cujusque libri in vulgatis a praefatione distractus est, verum etiam ipsi praemittitur auctorum ex quibus Burchardus canones derivavit; catalogus, ab eadem praefatione pariter divulsus cum hac inscriptione, quae a Burchardo proficisci nequit: Ex quibus locis auctorum scriptis ecclesiastica haec decreta collegerit. Nucleus canonum, quem initio catalogi Burchardus in fine praefationis laudat, et canonum Corpus a quibusdam appellari affirmat, est pseudo-Isidori collectio, ex qua quidem multa apocrypha decreta transcripsit. Plura vero capitula ex Reginone, et nonnulla etiam ex duabus appendicibus quae in mss. Reginonis collectioni subjiciuntur, eum excerpsisse Stephanus Baluzius in praefatione ad Reginonem late demonstrat. Verum in titulis multa mutavit, aliis titulis ex arbitrio praefixis, qui a subsequentibus canonum collectoribus ex eodem suscepti, magnam confusionem pepererunt. Cum enim non pauca apud ipsum inscribantur nominibus conciliorum, vel pontificum, in quorum decretis aliunde editis nihil tale reperitur; ea in deperditis eorumdem documentis a Burchardo vel ab exscriptoribus ejus inventa plures crediderunt; ac propterea eadem veluti fragmenta pretiosa ab ipsis conservata suo cujusque synodi, vel pontificis loco in Conciliorum editionibus addita sunt. Qui vero rem hanc accuratius expendendam suscepere, detexerunt Burchardum synodorum, Romanorum pontificum, aut sanctorum Patrum nominibus tribuisse ea capitula quae Regino vel ex Capitularibus regum, vel ex Rhabano, vel ex Ferrando diacono, vel sine ulla auctoris mentione recitavit. Stephanus Baluzius in laudata praefatione, num. 22, haec de Capitularium libris notavit: Burchardus, cum Reginonem compilaret, maluit quae hinc accipiebat capita tribuere conciliis quibusdam, aut Patribus antiquis, quam regibus nostris; quod Francorum appellatio, qua Reg nonis atque Witichindi etiamnum aevo gloriabantur reges Germanorum, usurpari desiisset aetate Burchardi, adeoque exuta a Saxonibus esset omnis Capitularium istorum reverentia. Burchardus enim semel tantum cap. 218 et 219 libri primi citat capitula Karoli Magni, sic ut addat illa ab episcopis collaudata esse apud Aquisgranum, alioqui forsitan his non usurus. Illud vero Burchardus sibi praestitisse videtur, ut capitula sumpta ex auctoribus qui non essent vel summi pontifices, vel synodi, vel Patres satis noti et celebres, non sui cujusque auctoris, sed alio celebriori nomine allegaret. Quae animadversio perutilis erit in legendis collectionibus Burchardo posterioribus, ex gr. Ivonis et Gratiani, qui plura ejusdem generis ex Burchardo receperunt. Illam porro laudem huic collectioni omnes tribuunt; quod methodum satis aptam sequatur, ac praeterea canones aliquot conciliorum Germaniae posterioris temporis contineat, qui vel in rarissimis codicibus inveniuntur, vel etiam lectiones praeferunt optimas, ex quibus vulgati emendari queunt.
 
 
-[0503D] {#pl.140.0503d}
+[503D] {#pl.140.503d}
 6. Duo tandem omittere nolumus. Primo in bibliotheca Vaticana sine auctoris nomine exstat vetus codex 4227 inscriptus Corrector et Medicus, cui similem in bibliotheca Parisiensi S. Victoris vidit etiam Jacobus Petit, ac ex eodem excerptum dedit in Poenitentiali Theodori tom. I, pag. 358. Hic autem ad Burchardi collectionem pertinet, in qua est liber decimus nonus eodem titulo praenotatus, ut vel ex titulis in Burchardi praefatione antea descriptis liquet. Secundo in ms. Vat. 3830 saeculi XI exhibetur Poenitentiale in quo leguntur interrogationes faciendae a confessariis cum taxatione poenitentiae. Hae omnes interrogationes ad verbum exscriptae leguntur in eodem Burchardi libro XIX, cap. 5. Solum in hoc capite Burchardiano plures sunt quam in laudato codice. Interrogationum paragraphi, quos vitandae confusionis causa numeris computavimus atque distinximus, apud Burchardum sunt centum et nonaginta quatuor. In eo autem codice interrogationes eaedem sunt ac in laudato capite quinto Burchardi a num. 1 usque ad num. 59, qui incipit: Violasti sepulcrum. Dein apud Burchardum abundant sequentes numeri a 60 usque ad n. 103 inclusive, qui inscribuntur de arte magica, de sacrilegio, de gula et ebrietate, de irreligiositate, item de arte magica, de superstitione, et item de arte magica. Hi omnes numeri desunt in memorato codice, qui post illa numeri 59, Violasti sepulcrum, etc., subdit: Concubuisti cum sorore uxoris tuae, etc., uti apud Burchardum num. 104, et sequitur usque ad num. 152, Credidisti, quod quidam credere solent, quod sint agrestes feminae, etc. Omittit autem quae in fine hujus numeri apud Burchardum adjiciuntur: In istis omnibus supradictis debent sacerdotes, etc., ac praeterea ignorat sequentem numerum 153, cujus initium est: Fecisti ut quaedam mulieres in quibusdam temporibus, etc. Mox idem codex productis numeris apud Burchardum 154, 155 et 156, praeterit sex numeros sequentes a num. 157, Fecisti quod quaedam mulieres facere solent, ut cum filio tuo parvulo, etc., usque ad num. 162. Profert autem numerum 163, Interfecisti filium vel filiam, etc., cum duobus sequentibus. Caret num. 166, Gustasti de semine, etc. Tum descripto numero 167, Bibisti chrisma, etc., omittit caeteros quatuordecim a num. 168 usque ad 181, atque concludit cum Burchardianis numeris 182, Oppressisti infantem, et 183, Invenisti infantem. Burchardus addit in fine undecim numeros, qui in codice non reperiuntur. Poenitentiale hujus codicis Germanicis Ecclesiis usitatum indicant inter caeteros duo numeri, in quibus Theutonicae locutionis fit mentio. Num. 30, quod Theutonice carina vocatur; et quae num. 151 apud Burchardum efferuntur, quod vulgaris stultitia Wervvolff vocat in codice exprimuntur sic: quod theutonice Werevvlf vocatur. Facile autem ex dictis conjicere licet Burchardum hoc Poenitentiale apud suos receptum collectioni inseruisse, et ex aliis Poenitentialibus addidisse quae in eo desiderantur.
 
 
-[140] {#pl.140.140}
+[140] {#pl.140.140.2}
 Hic titulus, vel saltem Burchardi nomen, librariorum arbitrio insertum videtur.

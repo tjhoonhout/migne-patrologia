@@ -1,17 +1,17 @@
 ---
-id: pl.136.2940
-sigla: pl.136.admonition-on-a-sermon-on-ss-firmus-and-rusticus
+id: pl.136.2940.la
+work: pl.136.2940
 title: "Admonition on a Sermon on SS. Firmus and Rusticus"
-work: "Admonition on a Sermon on SS. Firmus and Rusticus"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2940.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Admonition on a Sermon on SS. Firmus and Rusticus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
 **Columns**: 136  
-
 [136] {#pl.136.136}
 Admonitio
 ADMONITIO IN SERMONEM SEQUENTEM.

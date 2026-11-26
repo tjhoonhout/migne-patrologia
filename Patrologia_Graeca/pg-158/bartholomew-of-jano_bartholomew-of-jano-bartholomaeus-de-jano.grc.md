@@ -1,17 +1,17 @@
 ---
-id: pg.158.2742
-sigla: pg.158.bartholomew-of-jano-bartholomaeus-de-jano
+id: pg.158.2742.grc
+work: pg.158.2742
 title: "Bartholomew of Jano (Bartholomaeus de Jano)"
-work: "Bartholomew of Jano (Bartholomaeus de Jano)"
 creator: "Bartholomew of Jano"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 158"
+authority-type: father
+edition: "PG 158"
 columns: "1055–1068"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2742.xml)"
 status: current
-anchors: "sigla.reference — {#pg.158.colN}"
+anchors: "migne-column — {#pg.158.colN}"
 ---
 
 # Bartholomew of Jano (Bartholomaeus de Jano)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.158.colN}"
 **Author**: Bartholomew of Jano  
 **Series**: PG 158  
 **Columns**: 1055–1068  
-
 [1055] {#pg.158.1055}
 existimem in hoc vitæ statu, quam tempus partim in hisce investigandis, atque in orando terere (quod utinam et cæteri Christiani præstarent) reliquum duxi ex beatorum Patrum atque doctorum sententiis plusquam sufficientibus post primum verumque lumen illuminans omnem hominem venientem in hunc mundum, illius verba æternæ vitæ, ac præcepta illus rare, et quomodocunque ego quoque illorum precius fidens, putre parvumque mentis navigium in pelagus spiritualis eorum scientiæ impuli: quocirca in lorum utilibus et prægrandibus olcis (1) ac oneribus intus jam excurro rapideque feror. Dicat autem quis: elegantior forsitan nonnullis videbitur recentior hic noster tractandi modus. Sapientissimo igitur rectori Dominoque universorum Deo confisus sum, ejusque Verbo, et ipsis administris, quibus tanquam instrumentis utitur, et rationis animæ nostri duces atque custodes sunt, atque secundis ventis, nec non auxilio et gratia sancti Spiritus, cujus virtute illorumque precibus in portum devectus fui tam opere quam sermone divinæ voluntatis. Unde non tam facile quis nos damnabit, si quid tanta fiducia protulimus, et longis, multiplicibus utilibusque sanctorum Patrum sermonibus post multos et optimos, qui adhuc illos subsecuti sunt, et nos aliquid suffecimus.
 α προθύρου νῦν ἐν τοιῷδε καιρῷ καὶ σχήματι, εἰ μὴ τάσδε μόνον ἐν εὐχῆς μέρει ποιούμενος. Γένοιτο δὲ καὶ πᾶσιν ὁμοίως τοῖς ἀπὸ Χριστοῦ καλουμένοις, λοιπὸν ἐπὶ ταῖς τῶν μακαρίων Πατέρων καὶ διδασκάλων φωναῖς ἀποχρώσαις μετὰ τὸ πρῶτον καὶ ἀληθινὸν φῶς τὸ φωτίζον πάντα ἄνθρωπον ἐρχόμενον εἰς τὸν κόσμον, καὶ τὰ ἐκείνου ζωῆς αἰωνίου ῥήματα καὶ ἐντάλματα φωτίσαι καὶ ὀντινοῦν, κἀγὼ ταῖς εὐχαῖς ἐκείνων τεθαρρηκὼς τὸ σαθρὸν καὶ μικρὸν διανοίας ἀκάτιον πρὸς τὸ πέλαγος καθῆκα τῆς αὐτῶν πνευματικῆς γνώσεως, ἐφ᾿ αἷς ταῖς τούτων χρησταῖς καὶ μυριοφόροις ὁλκάσι καὶ φορτίσιν, ἀσφαλῶς συμπαραθέσθαι τε καὶ συμπέτεσθαι. Εἴποι δ᾿ ἄν τις, ὡς ἐνίοις δόξει τάχα δὴ κομψότερον τὸ ἡμέτερον, ὅτι που καὶ τρόπον καινότερον. Τῷ αὐτῷ σοφῷ κυβερνήτῃ καὶ Δεσπότῃ θαρρήσας, τῷ Θεῷ καὶ Λόγῳ, καὶ τοῖς αὐτοῖς συνεργοῖς καὶ ὅπλοις καὶ σκεύεσι τοῖς τοῦ λόγου προστάταις καὶ τῶν ψυχῶν ἡμῶν φύλαξι καὶ τῇ αὐτῇ τῶν ἐξ οὐρίας ἀνέμων ἐπικουρίᾳ, τῇ βοηθείᾳ καὶ χάριτι τοῦ παναγίου Πνεύματος, οὗ δυνάμει καὶ ταῖς λιταῖς ἐκείνων εἰς λιμένα κατήχθην καὶ ἐν λόγοις καὶ ἐν ἔργοις τοῦ θείου θελήματος. Ὅθεν οὐκ ἄν τις ἴσως ῥᾳδίως ἡμῶν καταγνοίη, εἰ πρὸς τόσον τε τόλμης ἐξηνέχθημεν, καὶ μὴ ταῖς μακραῖς καὶ πολυειδέσι καὶ χρησταῖς ὁμιλίαις τῶν θείων Πατέρων μετὰ πολλῶν καὶ καλῶν τῶν μετ᾿ ἐκείνους καὶ ἡμεῖς ἠρκέσθημεν.

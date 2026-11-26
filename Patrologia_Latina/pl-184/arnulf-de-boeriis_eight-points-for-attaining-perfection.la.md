@@ -1,17 +1,17 @@
 ---
-id: pl.184.574
-sigla: pl.184.eight-points-for-attaining-perfection
+id: pl.184.574.la
+work: pl.184.574
 title: "Eight Points for Attaining Perfection"
-work: "Eight Points for Attaining Perfection"
 creator: "Arnulf de Boeriis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1185B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/574.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Eight Points for Attaining Perfection
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Arnulf de Boeriis  
 **Series**: PL 184  
 **Columns**: 184–1185B  
-
 [184] {#pl.184.184}
 Octo puncta perfectionis assequendae
 OCTO PUNCTA PERFECTIONIS ASSEQUENDAE.

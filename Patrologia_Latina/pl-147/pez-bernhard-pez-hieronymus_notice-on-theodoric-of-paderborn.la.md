@@ -1,17 +1,17 @@
 ---
-id: pl.147.7661
-sigla: pl.147.notice-on-theodoric-of-paderborn
+id: pl.147.7661.la
+work: pl.147.7661
 title: "Notice on Theodoric of Paderborn"
-work: "Notice on Theodoric of Paderborn"
 creator: "Pez, Bernhard; Pez, Hieronymus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7661.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Notice on Theodoric of Paderborn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Pez, Bernhard; Pez, Hieronymus  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Notitia in Theodoricum
 NOTITIA IN THEODORICUM.(R. P. PEZ, Dissertatio isagogica in partem I tomi II Thesauri Anecdot., pag. IV.)

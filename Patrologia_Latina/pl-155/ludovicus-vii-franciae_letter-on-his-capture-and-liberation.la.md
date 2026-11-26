@@ -1,17 +1,17 @@
 ---
-id: pl.155.6494
-sigla: pl.155.letter-on-his-capture-and-liberation
+id: pl.155.6494.la
+work: pl.155.6494
 title: "Letter on His Capture and Liberation"
-work: "Letter on His Capture and Liberation"
 creator: "Ludovicus VII Franciae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1290A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6494.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Letter on His Capture and Liberation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Ludovicus VII Franciae  
 **Series**: PL 155  
 **Columns**: 155–1290A  
-
 [155] {#pl.155.155}
 Epistola de captione et liberatione sua
 B. LUDOVICI FRANCORUM REGIS EPISTOLA AD SUBDITOS SUOS IN REGNO FRANCIAE CONSTITUTOS, DE CAPTIONE ET LIBERATIONE SUA. Scripta in Acon, anno Domini 1250.(BONGARS, Gesta, etc., p. 1196.)

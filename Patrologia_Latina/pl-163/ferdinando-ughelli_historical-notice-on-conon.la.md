@@ -1,17 +1,17 @@
 ---
-id: pl.163.8637
-sigla: pl.163.historical-notice-on-conon
+id: pl.163.8637.la
+work: pl.163.8637
 title: "Historical notice on Conon"
-work: "Historical notice on Conon"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1434A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8637.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Historical notice on Conon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 163  
 **Columns**: 163–1434A  
-
 [163] {#pl.163.163}
 Notitia historica
 NOTITIA HISTORICA IN CONONEM(Ughelli, Italia sacra, tom. I, col. 197, in episcopis Praenest.)

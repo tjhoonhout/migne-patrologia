@@ -1,17 +1,17 @@
 ---
-id: pl.074.4627
-sigla: pl.74.notice-on-severinus
+id: pl.074.4627.la
+work: pl.074.4627
 title: "Notice on Severinus"
-work: "Notice on Severinus"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4627.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Notice on Severinus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Notitia
 NOTITIA HISTORICA IN SEVERINUM.(Fabric. Bibl. Med. et inf. aetat.)

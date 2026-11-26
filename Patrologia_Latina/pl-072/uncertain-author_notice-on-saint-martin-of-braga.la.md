@@ -1,17 +1,17 @@
 ---
-id: pl.072.1548
-sigla: pl.72.notice-on-saint-martin-of-braga
+id: pl.072.1548.la
+work: pl.072.1548
 title: "Notice on Saint Martin of Braga"
-work: "Notice on Saint Martin of Braga"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1548.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Notice on Saint Martin of Braga
@@ -19,28 +19,27 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Uncertain author  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Notitia
 NOTITIA DE SANCTO MARTINO EPISCOPO BRACARENSI.
 I. Inter eos viros eruditos qui sancti Martini Bracarensis episcopi gesta litteris tradidere, cl. Mabillonius eminere nobis videtur; ex quo proinde caeteris summatim pro instituti nostri ratione nonnulla hic describenda censuimus. Et primum quidem inquit 1 : « Martinum alii Pannonium a patria, alii Galliciensem a provincia Hispanica in qua degit, Dumiensem et Bracarensem alii a sedibus quibus episcopus praefuit, cognominarunt. » Ex his porro viri docti verbis nobis succurrit, quod in Baronio nostro Tamayus notavit 2 ; ipsum nempe res Hispanicas obiter tractantem, de unico Martino tres conflasse, Galliciensem scilicet, Bracarensem et Dumiensem 3 . Verum si censor iste Hispanus ea novisset quae magnus Annalium ecclesiasticorum parens de suis illis notationibus in Tabulas ecclesiasticas praemonitum lectorem voluit, fortasse paulo mitius cum viro maximo egisset. Sic igitur ille 4 : « Quod autem in nostris notis ad Romanum Martyrologium negatum est, Lucium esse passum sub Volusiano, ex Annalibus errorem corrige: sicque semper, cum videris discrepare ab iisdem notis Annales, eas ex his emenda. Nunquam hactenus concessum doleo, ut easdem singulas recognoscerem. » Hac igitur generali regula adhibita, quam ipsemet Notationum auctor praescripsit, se ipsum jam dudum emendasse, neque Tamayoπαιδευτῆ opus habuisse intelligimus. Agnovit enim fuisse unum eumdemque Martinum Dumiensem et Bracarensem, ut ex Annalibus compertum habemus 5 ; qui nimirum primum fuerit monasterii Dumiensis episcopus, deinde tanquam metropolitanus concilio Bracarensi II praesederit. Quod si alicubi etiam Galliciensem episcopum post Gregorium Turonensem 6 appellat, existimandus propterea eum sic nominasse, quod Bracara qua in urbe sedebat, Gallaeciae metropolis ordine censebatur.
 
 
-[0019B] {#pl.72.0019b}
+[19B] {#pl.72.19b}
 II. Verum his missis, ut ad ea propius accedamus quae sunt reliqua de praesule nostro enarranda, e Pannonia digressus ille, in Orientem tum religionis tum litterarum discendarum gratia profectus est; unde postea redux in Gallaeciam pervenit, ut ex Gregorio Turonensi 7 et Isidoro Hispalensi 8 erudimur; quorum prior disertius haec habet: « Martinus Galliciensis episcopus Pannoniae ortus fuit, et exinde ad visitanda loca sancta in Orientem properans, in tantum se litteris imbuit, ut nulli secundum suis temporibus haberetur. Exinde Galliciam venit, ubi cum beati Martini reliquiae portarentur, episcopus ordinatur. » Posterior vero: Martinus, inquit, Dumiensis monasterii sanctissimus pontifex, ex Orientis partibus navigans, in Gallaeciam venit. » Porro ut sancti antistitis Hispalensis verba, quibus tum hic, tum in Chronico Suevorum sub finem 9 , Martinum Dumiensis monasterii pontificem et episcopum vocat, rite percipiantur, animadvertendum praesulem nostrum de quo loquimur, aedificasse in Dumio, nobili Tarraconensis Hispaniae oppido, vix uno milliari a Bracara distante, illustre coenobium instituti Benedictini, ut concilium Toletanum X, anno 656 celebratum, perhibet hisce verbis 10 : « Delatum est ad nos in conventu sancti concilii . . . . testamentum gloriosae memoriae sancti Martini ecclesiae Bracarensis episcopi, qui et Dumiense monasterium visus est construxisse. » Hujusmodi autem monasterium ex concilii Lucensis I decreto in sedem episcopalem erectum comperimus 11 eique familia regia, sive ut in aliis exemplaribus, familia servorum sex attributa. Quae tamen posterior lectio sic reformanda videtur cum Harduino, ut legatur Familia Suevorum pro servorum vulgata. Testatur siquidem Isidorus 12 , Martinum cum in Gallaeciam pervenisset, « conversis ab Ariana impietate ad fidem catholicam Suevorum populis » cum Theodemiro eorum rege, « regulam fidei et sanctae religionis constituisse, ecclesias confirmasse, monasteria condidisse, etc. » Quapropter Dumiensis coenobii ab eo constructi primus abbas et episcopus effectus, sibi assignatae Familiae regiae sive Familiae Suevorum regimen sumpsisse dicendus videtur. Verum alio sensu synodi Lucensis verba, Familia servorum sex, interpretatur Garsias Loaysa 13 , sic inquiens: « Attribuitur ei tantum Familia regia, hoc est, regimen sanctorum monachorum; nam ipsi sunt ex regia familia; et alibi dicitur Familia servorum, qui Christo regi summo dicati, studium omne in cultu religionis et pietatis collocant. » Cur porro non edisseruit interpres numerum illum sex in synodi contextu additum verbis iis, Familia servorum? Existimarim equidem pro sex (VI) rescribendum undecim (XI) ut intelligatur Christi: qua quidem restitutione admissa, proba videri queat Garsiae sententia, ut synodi locus accipiatur de Familia servorum Christi.
 
 
-[0020B] {#pl.72.0020b}
+[20B] {#pl.72.20b}
 III. Utcunque autem res se habeat, Martinus episcopali charactere insignitus, antequam sedem Bracarensem obtinuisset, concilio Bracarensi I subscripserat 14 , quod male in editis ordine II inscribitur; adeoque, ut recte arguit Mabillonius 15 « si acta synodi Lucensis I conferantur cum synodo Bracarensi I anno 3 regis Theodemiri sive Christi 563 habita, cui Martinus jam episcopus Dumiensis subscripsit; facile intelligemus concilium Bracarense I posterius esse Lucensi itidem I, in quo Martino abbati Dumiensi episcopalis dignitas et ditio concessa est. » Deinceps vero metropolitae Bracarensi Lucretio decedenti suffectus perhibetur antistes noster Dumiensis: quo autem anno, haud satis liquet. Hanc certe novam dignitatem dudum consecutus fuisse existimandus anno 572, quo praefuit concilio Bracarensi II quod perperam in editione Labbeana dicitur III 16 . Denique post plurima virtutum insignia quibus Dei Ecclesiam illustravit, in coelos migravit. Ejus obitum Gregorius Turonensis anno 5 Childeberti II consignat 17 ; adeoque supremum diem clauserit beatissimus praesul anno 580, in quem juxta communiorem sententiam incidit annus 5 Childeberti junioris. Sic Mabillonius 18 . Qua de re videsis Pagium 19 et Bollandianos 20 . Ejus dies festus celebratur die 20 Martii. Exstat apud Fortunatum 21 luculentum carmen cui praemittitur epistola eidem Martino inscripta, ubi praeclare ejus gesta miris laudibus exornantur. De eo item refert alia nonnulla, praeter superius allata, Gregorius Turonensis 22 .
 
 
-[0021A] {#pl.72.0021a}
+[21A] {#pl.72.21a}
 IV. Plura exstant ipsius ingenii monumenta: « In his, inquit Mariana 23 , quoniam crebris sententiis et styli acumine ad Senecae similitudinem proxime accedit, duo libri De moribus, et De differentia quatuor virtutum cardinalium, ejus philosophi nomine inter reliqua ejus opera circumferuntur. » Septem itaque beati hujus praesulis typis excudenda tradidimus opuscula, quae in antea editis divulsa habebantur. Eorum primum inscribitur Formula honestae vitae, prout illud ex auctoris sententia laudant Trithemius 24 et Sigebertus 25 . Idem tamen se legisse testatur sanctus Isidorus sub titulo De differentiis quatuor virtutum 26 ; cui proxime accedit anonymus Mellicensis 27 . Hujusmodi libellum dicavit auctor Mironi regi Galliciae: quam nuncupatoriam epistolam velut adhuc ineditam Dacherius in suo Spicilegio evulgavit 28 ; cum jam pridem eam edidisset Pictavis anno 1544 Elias Vinetus, et quidem alicubi emendationem, ut ex collatione ab editore Dacheriano instituta constat. Prodiit vero libellus idem absque praefatione tum inter opera Gilberti Cognati anno 1562, Basileae, tum in heroicis et ecclesiasticis Quaestionibus Boethii Eponis, Duaci, anno 1581.
 
 
-[0022A] {#pl.72.0022a}
+[22A] {#pl.72.22a}
 Opusculum istud excipit alterum De moribus, cura Leodegarii a Quercu anno 1556, Parisiis, in lucem emissum. Utrumque porro excusum exstat in bibliotheca PP. Lugdunensi 29 , ut alias editiones omittamus. Quae vero sequuntur reliqua quinque, Pro repellenda jactantia, De superbia, Exhortatio humilitatis, De ira et De Pascha, ex codicibus manu exaratis descripsit ediditque Joannes Tamayus Salazar in suo Martyrologio Hispano 30 , unde illa desumpsimus, subjectis nonnullis conjecturis, quibus melior lectio fortasse alicubi reddatur. Denique septem hisce opusculis subdidimus ejusdem sancti Martini carmina tria, quae Sirmondo accepta referimus 31 , quorum prius Gregorio Turonensi memoratur his verbis 32 : « Versiculos, inquit, qui super ostium sunt a parte meridiana in basilica sancti Martini, ipse (Martinus Galliciensis episcopus) composuit. » Qui quidem Gregorii locus cl. editori haud succurrit. Porro non est cur hic disseramus neque de Sententiis patrum Aegyptiorum ab auctore nostro ex Graeco Latine redditis, quas in Vitis Patrum edidit Rosweydus; neque de Collectione canonum orientalium ex Graecis synodis, quorum item Latinam versionem idem elucubravit; de qua vero Collectione plura videas apud Fabricium 33 .
 
 
-[72] {#pl.72.72}
+[72] {#pl.72.72.2}
 Mabill. Act. SS. Ord. Ben. saec. I, 244. Tamay. Martyr. Hisp. tom. II, pag. 306. Baron. Notat. in Martyr. Rom. ad diem XI Kal. Jul. Id., ad ann. 257, § 3. Id., ad ann. 560, § 12 et 572, § 10. Greg. Tur. Hist. Franc. lib. V cap. 38. Id., ibid. Isid. Hisp. lib. de Vir. illustr. cap. 35 edit. Breul.; al., 22. Id. Chron. Suev. pag. 404 edit. Paris. 1601. Concil. tom. VII, pag. 482, c, editionis primae Ven. Labb. Concil. tom. VII, pag. 557, a. Isid., loc. cit. Concil. tom. VI, pag. 570, e. Ibid., pag. 523, c. Mabill., pag. 246, § 11. Greg. Tur. lib. V capp. 34 et 38, Concil. t. VI, p. 575 et 581, d. Mabill. loc. cit. pag. 247, num. 15. Pagi. ad ann. 583, § 8. Bolland. Act. sanct. tom. III, Mart., pag. 86, § 1, num. 2. Fortun. lib. V, carm. 1, Bibl. PP. Lugd. tom. X, pag. 552 seq. Greg. Turon. lib. I de Mirac. sancti Martin. cap. 11. Marian. de Reb. Hispan. lib. V, cap. 9, tom. I, p. 177, edit. Hag. Com. 1733. Trithem. de Scriptor. eccl. cap. 221. Sigebert. de Scriptor. eccl. cap. 19. Isid. Hisp. de Vir. illustr. cap. 35; al., 32. Anon. Mellic. de Script. eccl. cap. 68. Dacher. Spicil. tom. III, p. 312 nov. edit. Bibl. PP. Lugd. tom. X. pagg. 382 seqq. Tamay. Martyrol. Hisp. tom. II, pagg. 317-328. Sirmond. opp. tom. II, p. 907 seq. edit. Paris. Greg. Turon. Hist. Franc. lib. V cap. 38. Fabric. Bibl. Gr. tom. XI, p. 65 seq.

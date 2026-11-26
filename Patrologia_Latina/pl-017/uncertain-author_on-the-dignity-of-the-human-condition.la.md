@@ -1,17 +1,17 @@
 ---
-id: pl.017.966
-sigla: pl.17.on-the-dignity-of-the-human-condition
+id: pl.017.966.la
+work: pl.017.966
 title: "On the Dignity of the Human Condition"
-work: "On the Dignity of the Human Condition"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/966.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # On the Dignity of the Human Condition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 De dignitate conditionis humanae
 DE DIGNIT. CONDITIONIS HUMANAE LIBELLUS
@@ -66,5 +65,5 @@ Qui major honor potuit homini esse, quam ut ad similitudinem sui factoris conder
 Quapropter, o dilectissime, quisque diligentius attendat primae conditionis suae excellentiam, et venerandam in seipso sanctae Trinitatis imaginem agnoscat, honoremque similitudinis divinae ad quem creatus est, nobilitate morum, exercitio virtutum, dignitate meritorum habere contendat; ut quando appareat qualis sit, tunc similis ei appareat, qui se mirabiliter ad similitudinem suam in primo Adam condidit, mirabiliusque in secundo reformavit (I Joan. III, 2) .
 
 
-[17] {#pl.17.17}
+[17] {#pl.17.17.2}
 Dilectissime fili, hanc apostrophen hic et infra iterum ac tertio Rom. editio jugularat. Rom. edit., ex quo, per quem, et in quo. Eadem edit., et non ipsa quae ipsa. Ista duo Deus est.

@@ -1,17 +1,17 @@
 ---
-id: pl.138.1166
-sigla: pl.138.exposition-on-the-mass
+id: pl.138.1166.la
+work: pl.138.1166
 title: "Exposition on the Mass"
-work: "Exposition on the Mass"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1166.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Exposition on the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Expositio super missam
 EXPOSITIO SUPER MISSAM.( Ex cod. Einsidlensis monast. saec. X circ. )
@@ -125,5 +124,5 @@ Agnus Dei vero, dum Corpus, et Sanguis Xpi sumitur, a clero modulando decantatur
 Deinde orationes a sacerdote sacrae communionis peraguntur, et benedictio super populum, ut a nobis digne percepta stabiles in fide, et mundo corde maneamus, et nobis salutem animarum et corporum habere credamus. Per Dnm nostrum Jesum Xpm, qui cum Patre vivit, et regnat Deus una cum Spiritu sancto in saecula saeculorum amen. Deinde a diacono populo pronuntiatur dicendo: Ite missa est. Missa enim dicitur, eo quod tempore sacrificii catecumeni foras mittuntur. Postea vero a clero respondetur: Deo gratias, quia in hujus Missae celebratione Augustino attestante: primum fiunt obsecrationes, deinde orationes, et interpellationes, nec non gratiarum actiones. Obsecrationes namque, id est, praecationes dictas accipimus, quas facimus in celebratione sacrificiorum, antequam illud, quod in Dni mensa est, incipiat benedici, quam totam petitionem fere omnis ecclesia Dominica oratione concludit. Orationes aguntur, dum sancta oblatio benedicitur, et ad distribuendum praeparatur. Interpellationes vero, sive ut aliqui codices habent, postulationes fiunt, cum populus benedicitur. Tunc enim antistites velut advocali susceptos suos per manus impositionem misericordissimae offerunt potestati. His enim paractis, et participato tanto sacramento gratiarum actio cuncta concludit, quam in his etiam verbis ultimam commendavit Apostolus.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Passim in mss. etiam Alemannicis additur: Expositio haec a coenobio S. Dionysii venit, cui nempe S. Fulradus abbas varias cellas a se conditas in Alsatia testamento univit saec. VIII, quo celeberrimus fuit Pipini et Caroli M. archicapellanus, simulque papae apocrysiarius in maximis Ecclesiae et imperii negotiis adhibitus. In conc. Vermeriensi an. 853 episcopi « cum (aiunt) inter caetera ecclesiastica negotia de ordinabili dispositione monasterii S. Dionysii disponeremus, venerunt monachi ipsius sacri coenobii in praesentia venerandae synodi deferentes auctoritates, videlicet testamentum, quod sanctae recordationis abba Fulradus de monast. Lebbraha, ubi S. Alexander M. quiescit humatus, et de cella, quae ad sanctum Hippolytum nominatur, sive de aliis rebus, quas per idem testamentum idem venerabilis abbas sancto Dionysio contulerat. » Exstat testamentum illud apud Mabill. saec. III ord. S. Ben. t. II, p. 341, anno 777 conditum, septennio ante Fulradi mortem, quae an. 784 contigit. Facile ergo e monasteriis S. Dionysio obnoxiis in alia Alemanniae monasteria expositio haec devenit.

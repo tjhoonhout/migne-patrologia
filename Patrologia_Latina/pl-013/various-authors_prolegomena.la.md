@@ -1,17 +1,17 @@
 ---
-id: pl.013.2611
-sigla: pl.13.prolegomena
+id: pl.013.2611.la
+work: pl.013.2611
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2611.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Various authors  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Prolegomena
 PROLEGOMENA.
@@ -239,5 +238,5 @@ Et sub titulo 23: « In epistola sancti Siricii papae HR (leg. cap.) XIV. Presby
 8. An vero responsa illa Stephano II congruant, expendere non est hujus loci. Tantum observamus, Siricii sententiam « de iis qui acta poenitentia militiae cingulum et ludicra et nova conjugia, et illicitos denuo appetiere concubitus, » ad mulierem « quae post mortem viri sui velata fuerit aliquantum temporis, et postea virum accepit, » ideo accommodari, quia quod Siricius de viris pronuntiat, hoc etiam de mulieribus, quae similiter peccant, intelligi vult dictum. Delicti tamen speciem, de qua Siricius sententiam dicit, ab ea quae Stephano II proposita fuerat, negandum non est discrepare.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 Siricius. Post interregnum viginti dierum et unius, anno Christi 385, pridie Idus Januarii, Siricius non sine tumultu Ursicini schismatici, in locum Damasi suffectus fuit. Praesedit Ecclesiae sub Valentiniano secundo, Theodosio seniore, Arcadio et Honorio imperatoribus. Circa initium pontificatus Siricii, Augusta illa Jezabel Justina Ambrosium persequitur. Antiocheni statuas Theodosii dejiciunt; poenam idcirco incarcerationibus et privilegiorum spoliationibus inflictam, Chrysostomus et Flavianus deprecantur. Sancta Monica Augustini mater religiosissima ad beatam vitam evocatur, unius tantum sollicita, ut pro se salutare sacrificium offeratur: Tantum, inquit, illud vos rogo, ut ad altare Domini memineritis mei ubi fueritis. Dissensiones inter Epiphanium Constantiae Cypri, et Joannem Hierosolymorum episcopum, occasione haeresum Origenis, quas ille cum Rufino aliisque compluribus defendendas infeliciter susceperat, exortae sunt. Quae haereses hujus temporibus prodierint, quae concilia habita fuerint, ex notis conciliorum et epistolarum constabit. Sedit annos quindecim. Annis tredecim, mense uno, diebus quatuordecim. Nam octavo kalend. Martii anno 398, ex hac vita migravit. Hucusque si ab initio sedis tempora pontificatus Siricii computentur, assignatus numerus annorum, mensium et dierum, invenietur. Quod periclitanti ecclesiae occasione Origenistarum, quos Marcella Romae detexerat, ut infra in notis concilii Alexandrini sub Anastasio celebrati dicemus, non satis velociter occurrit, citissime ex hac vita sublatus est. Hic constituit ut nullus presbyter missas celebraret per hebdomadam, nisi consecratum episcopi loci susceperit fermentum. Quid sit fermentum, quis illius usus, diximus supra in notis ad vitam Melch. verbo Hic fecit. Item canone 14, 32 et 49 concil. Laod. Quibus ea quae hic subscribuntur, mirifice declarantur. Hic invenit Manichaeos, quos deportaverat. Haec adversus Manichaeos pontifex constituit, ideo quod a catholicis difficulter discerni possent. Secreta enim dumtaxat conventicula habuerunt, seque perjuriis et mendaciis interpositis, catholicos esse affirmarunt. De mendaciis, haeresi ac perjurio convicti, poenitentiam simulate agentes, suamque haeresim exteriore actu detestati, interius Manichaei esse perseverarunt: ne detegerentur, catholicorum ecclesiam frequentantes, cum iisdem sacram eucharistiam participarunt. Jure igitur meritoque deprehensi, exsilio mulctati, vel si poenitentiam agerent, ad participandam sacram eucharistiam in fine vitae dumtaxat admissi fuerunt. Ad instantiam Siricii pontificis, illud Theodosii imperatoris rescriptum lib. XVIII de Haeret. Cod. Theod. exstans, promulgatum fuisse probabile est; quo praedictae haereseos sectarii, non ab urbe tantum, verum etiam ab universo orbe relegari mandantur. Cum in honorem solis ac lunae die dominico et feria secunda jejunarent, solemque velut numen colentes, ad orientem conversi superstitiose adorarent, idemque etiam pie ac sancte catholici facerent, atque adeo nullo indicio a Manichaeis catholici et orthodoxi discerni possent, sanctus Leo I hunc orandi ritum ad tempus suspendit, ne quid fideli populo cum haereticis commune esset, sed potius hoc indicio apertissime discernerentur. Baron. anno. 443, num. 4 et 5. In append. ad Leonis M. opera diss. 15. In singulari dissert. de concilio Teleptensi adversus Quesnell. ad calcem ed. libri de Concordia sacerdotii et imperii recusa 1704, p. 1339. In notis ad Canon 48, Cod. Eccl. Afr.

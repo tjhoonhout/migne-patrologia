@@ -1,17 +1,17 @@
 ---
-id: pl.154.3882
-sigla: pl.154.on-the-abbey-of-saint-martin
+id: pl.154.3882.la
+work: pl.154.3882
 title: "On the Abbey of Saint Martin"
-work: "On the Abbey of Saint Martin"
 creator: "Eberwin of Trier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3882.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # On the Abbey of Saint Martin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Eberwin of Trier  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 De abbatia S. Martini
 DE ABBATIA SANCTI MARTINI EX VITA SANCTI MAGNERICI AUCTORE EBERWINO
@@ -46,5 +45,5 @@ Unde tandem miseratione summa ductus venerabilis Theodericus episcopus 4 cum jam
 Post quem eandem cellam, annuente episcopo cum fratrum electione, nos qui haec scribimus, licet indigni, regendam suscepimus, et usque nunc prout possumus in vinea Domini, servi quamvis inutiles, laboramus. . . . .
 
 
-[154] {#pl.154.154}
+[154] {#pl.154.154.2}
 Cum Browero Annal. Treverens. l, p. 440 et I Boschio Act. SS. l. l., p. 175 putarim, Reginonem Prumiensem esse intelligendum, qui Prumia expulsus Treveri vixit, ibique Ratbodi jussu libros De disciplina ecclesiastica scripsit. Fortasse idem quem Sigehardus Mirac. S. Maximini c. 16, SS. IV, 233 nominat; neque tamen hic dux fuit. Conradus gener Ottonis I intelligi videtur. Nam de praeliis Conradi et Adalberti s. x. inc. vix sermo esse potest. deriperent ed. A. 964-975. Cf. Ottonis II diploma ap. Hontheim Hist. I, 310. Benedicti VII. Editum est Act SS. l. l., p. 176 et Hontheim Hist. 1, p. 316, ibique Vita Magnerici affertur ( ut in ipsius Vita legitur ). Certe alia intelligenda est quam haec ab Eberwino post Theoderici et Benedicti papae tempore scripta, nisi dicere velis, Vitae antiquiori haec tantum de S. Martini monasterio postea ab Eberwino addita esse. Cf. supra.

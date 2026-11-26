@@ -1,91 +1,90 @@
 ---
-id: pl.147.601
-sigla: pl.147.acts-of-the-archbishops-of-rouen
+id: pl.147.601.la
+work: pl.147.601
 title: "Acts of the Archbishops of Rouen"
-work: "Acts of the Archbishops of Rouen"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
-columns: "147–0280A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 147"
+columns: "147–280A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/601.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Acts of the Archbishops of Rouen
 
 **Author**: Uncertain author  
 **Series**: PL 147  
-**Columns**: 147–0280A  
-
+**Columns**: 147–280A  
 [147] {#pl.147.147}
 Acta archiepiscoporum Rotomagensium
 ACTA ARCHIEPISCOPORUM ROTOMAGENSIUM.
 Galliae provinciae sunt decem et octo: quarum una existit Lugdunensis, quae vocatur secunda, in qua est nobilis et ampla civitas, quae vocatur Rodomus vel Rotomagus, super fluvium Sequanae sita. Hujus civitatis ecclesia in honore beatae et gloriosae Dei Genitricis semper virginis Mariae est consecrata. Haec vero est metropolis: sex enim sub se civitates episcopales continet, scilicet primam civitatem Bajocatarum, secundam civitatem Abrincatarum, tertiam civitatem Evatinorum, quae dicitur Ebroicas; quartam civitatem Salanum quae vocatur Sagium; quintam civitatem Lexoviorum, sextam civitatem Constantinorum.
 
 
-[0273A] {#pl.147.0273a}
+[273A] {#pl.147.273a}
 In praefata civitate Rotomagensi exstitit egregius Mallonus in ordine primus. Nonnullos horum positio verborum pertubat, non satis idonee speculantes, quoniam eorum velle, scilicet beatissimum Nigasium praenominatae civitatis primum antistitem exstitisse, nullatenus hac re pugnatur, si expositione quantulumcunque subtili fulciatur. Attendant igitur tam clerici quam monachi ne errent, qualiter scripturas perspicacius indagantes, utrumque posse haud inconvenienter stare dijudicent. Decenter, inquam, inquiunt, qui Mallonum in sede Rotomagensi fuisse primum asserunt. Nullus enim eum praeivit, quantum ad archiepiscopatus usumfructum: nec tamen male praedicant, qui beatum Nigasium ejusdem sedis archiepiscopum fuisse primum comprobant. Quippe jam non paucis reor manifestatum esse, hunc Romae a beato papa Clemente Rotomagensium urbis antistitem ordinatum fuisse nondum jugo pastorali cujuspiam obnoxiae. Nec est frivolum, sed firmum et ratum, prout sua testatur passio, cum beato sociatum Dionysio, permissione Clementis papae hunc eumdem ad oras Gallicas condescendisse; et priusquam ad suam, quam Romae, sicut diximus, acceperat, sedem posset pervenire; martyrium truncato capite, tamen vicinius circa fines Northmannicos cum Quirino et Scuviculo pertulisse. Quo fit ut de utroque, sed alio et alio modo, vera praedicatione praedicetur primus, de Nigasio quidem secundum ordinationem; de Mallono secundum loci inhabitationem. Ut sic dicatur, Nigasius fuit Rotomagensis urbis antistes primus ordinatus: at Mallonus fuit primus in sede locatus. Sic is non versus poterit consistere versus. Exstitit egregius Mallonus in ordine primus, Moribus ornatus, clara quoque stirpe creatus. Enituit verbis, praefulsit et actibus almis: Dapsilis in cunctis, clemens et largus egenis. Mentibus infirmos curabat dogmate sacro, Daemones vexatos purgabat numine sacro. Pervigil in populo pastor pius ac speculator, Pro sibi commissis murum se contulit hosti. Compatiens aegris, collisos consolidavit. Mactabat Domino se semper sacra litando, Perpetuam pacem deposcens atque salutem. Ut charos fratres, servabat dulciter hostes. Hic humilis, sobrius, necnon et corde pudicus. Sordibus immunis, virtutum lampade fulsit. Obiit in Christo X Kalendas Novembris.
 
 
-[0274A] {#pl.147.0274a}
+[274A] {#pl.147.274a}
 Beato vero Mallono Avidiamus successit, qui sub beato papa Silvestro et Constantino imperatore praefatam rexit Ecclesiam. Is vero prudens et strenuus pastor fuit in populo, qui Arelatensi concilio primo, quod eodem tempore quo Nicaena synodus habita est, congregatum in canonibus invenitur, cum Materno Coloniensi episcopo interfuit. Fuit namque hic beatus pontifex ingenio probus, moribus, insignis, subditorum sibi saluti providus. Huic successit Severus, Severo Eusebius, Eusebio Marcellinus, Marcellino Petrus, Petro Victricius.
 
 
-[0274B] {#pl.147.0274b}
+[274B] {#pl.147.274b}
 Fuit vero hic in regali curia nutritus cum beato Innocentio papa, ut in ejusdem papae epistola de castitate conservanda et aliis institutis Christianae religionis, eidem Victricio missa, invenitur. Ait enim inter caetera: Praeterea frequenter quidam ex fratribus nostris curiales, vel quibuslibet publicis functionibus occupatos, clericos facere contendunt: quibus postea major tristitia cum de revocandis eis aliquid ab imperatore praecipitur, quam gratia nascitur. Sit certe in exemplum sollicitudo et tristitia fratrum, quam saepe pertulimus imperatore praesente, cum pro ipsis prius rogaremus, quod ipse nobiscum positus cognovisti. Quibus non solum inferiores clerici ex curialibus, verum etiam in sacerdotium constituti, ingenti molestia ut redderentur instabat. Erat enim pastor gloriosissimus in persequendis populi criminibus rigidus, viduarum et orphanorum pater mitissimus, misericors pauperibus, cunctis compatiens infirmis et dolentibus.
 
 
-[0274C] {#pl.147.0274c}
+[274C] {#pl.147.274c}
 Cui successit Innocentius, Innocentio sanctus Evodus, Evodo Silvester, Silvestro Malsonus, Malsono Germanus, Germano Crescentius, Crescentio vero beatus Gildardus, frater beati Medardi, quorum vitam magnifico stylo beatus Fortunatus scripsit Una enim die nati fuerunt, una etiam die ordinati, una quoque die migraverunt ad Christum.
 Gildardo successit beatus Flavius, cujus pontificatus tempore constructa est ecclesia in honore beati Petri apostoli in suburbio urbis Rotomagensis, anno primo Clotharii regis Francorum, nobiliter aedificata, in qua corpus beati Audoeni successoris sui sepulturae traditum est. Hic vero beatus Flavius anno quingentesimo . . . Dominicae Incarnationis multis virtutibus praeditus, divini amoris flagrantia accensus, dapsilis pauperibus, Rotomagensem rexit Eccleciam.
 
 
-[0274D] {#pl.147.0274d}
+[274D] {#pl.147.274d}
 Huic successit Praetextatus, vir magnae sanctitatis et omnibus iniquis odiosus. Hic vero fuit tempore Chilperici regis, filii Clotharii, qui vir nimiae crudelitatis cum Fredegunde impia uxore sua ingenti contra pontificem odio exarsit. Causa vero odii nihil aliud fuit nisi quia fratrem suum Sigibertum regem, qui fraude Chilperici occisus fuit, multum dilexerat, et eamdem dilectionem Childeberto filio ejus et matri Brunichildi servabat. Hac de causa iratus Chilperious sibi calumniam imposuit, scilicet quod magnam partem thesauri fratris sui Sigiberti apud se reconditam habuerat, quam postquam Childebertus nepos ejus litem contra eum inierat, ei reddiderat. Ideo in tantum persecutus est eum, quod eum ab episcopatu destitutum expulit, et in quamdam insulam in Constantinensi pago in mari sitam exsulavit, et in loco ejus Melantium archidiaconum episcopum ordinari fecit. Modus expulsionis suae talis fuit. Rex concilium episcopos suos convocare fecit, cui vir magnae auctoritatis et probitatis Gregorius archiepiscopus Turonensis interfuit. Hic vero nec callidae machinationi, qua episcopus deceptus est, nec injustae destitutioni assensum praebuit. Rex vero impia calliditate quibusdam episcopis . . . mandavit ei, quod si quae sibi objecerat in concilio, recognosceret, et inde coram rege prostratus se reum proclamaret, omnino ei dimitteret. Qui hortatu impiorum episcoporum deceptus, fraudulentis regis mandatis acquievit. Tunc rex clamare coepit: « Audistis eum crimine convictum, nunc super hoc certam sententiam definite. » Et ita deposuerunt eum, et in praefatum exsilium rex retrudere jussit. Mortuo vero rege, omnium primatum et coepiscoporum consilio et judicio, nolente Fredegunde regina, ad propriam ecclesiam est revocatus, et deposito Melantio in propriam sedem inthronizatus. Melantius vero in familiaritate Fredegundis impiissimae reginae permansit, quae beato Praetextato semper inimicata et insidiata est in tantum, ut pretio quorumdam mentes cum praefato Melantio corrumperet: ita ut, sicut beatus Gregorius Turonensis in scriptis suis narrat, nocte sancta Paschae, in loco pontificali, ubi stare consueverat, gladiis eum percuterent, et ita interficerent. Qui mox ut vulnera sensit, ad altare cucurrit, et illud amplexatus, viatico Dominici corporis et sanguinis se muniens, animam Deo reddidit. Corpus vero ejus omnes principes patriae cum magno ejulatu et lamentatione de tanti pastoris patrocinii desolatione condolentes, sepulturae honorificae tradiderunt. Postea vero Melantius, qui tempore sui exsulatus episcopatum usurpaverat, consilio et ingenio praefatae reginae in eadem sede est restitutus.
 
 
-[0275D] {#pl.147.0275d}
+[275D] {#pl.147.275d}
 Huic successit praesul Hildulfus, vir prudens et honestus. Hildulfo beatus Romanus, nobilis ortu et virtute praeclarus. Beato Romano sanctus Audoenus, claris natalibus ortus, et virtutum magnitudine excelsus. Beato Audoeno successit inclytus Ansbertus venerabilis praesul, et sanctis operibus gloriosus. Horum vero trium ac beati Gildardi memoriam tantum tetigimus, quia eorum gesta a probatissimis viris luculenter apud nos conscripta habentur.
 Ansberto successit venerabilis Grippo. Gripponi Ranilandus, vir venerabilis et honestus. Ranilando sanctus Hugo, qui venerabilis vitae et magnae honestatis fuit, ut vita ejus testatur. Hugoni Ratbertus, vir prudens et strenuus. Ratberto Grimo. Hic namque vir magnae nobilitatis et probitatis exstitit, populumque sibi creditum tam bonorum exemplis, quam praedicationibus optime gubernavit, ecclesiamque sanctae Dei Genitricis Mariae, cujus sedi praesederat, propriis praediis ac pluribus beneficiis augmentavit. Fontanas enim super fluvium Itonam sitas cum omnibus suis appendiciis dedit. Grimoni successit Rainfredus, vir nobili progenie ortus, et litterarum studiis imbutus, qui ecclesiam propriis beneficiis augmentavit. Dedit enim ei in territorio Vilcassino villam quae dicitur Cramisiacum, et quamplurima beneficia ex nobilibus viris ad opus suae ecclesiae acquisivit.
 
 
-[0276B] {#pl.147.0276b}
+[276B] {#pl.147.276b}
 Rainfredo successit beatae memoriae Remigius. Hic fuit filius Caroli, qui major domus regiae appellatus est, frater Carlomanni, qui relicta parte regni quam possidebat, in monte Soracte monachus effectus est, ubi ecclesiam in honore S. Silvestri construxit, et inde ad monasterium S. Benedicti in monte Casino transiit. Fuit etiam idem Remigius frater Pippini, quem Stephanus papa regem consecravit. Hic vero Pippinus precibus Carlomanni monachi, fratris sui, mandavit Remigio praefato archiepiscopo, ut ad locum qui dicitur Floriacus pergeret, et corpus Benedicti, qui ibi requiescebat, legatis Carlomanni redderet. Cumque ad locum veniret, et abbatem qui tunc temporis monasterium regebat, et Medo dicebatur, vocaret, regis edicta edisserens, cum legatis, Carlomanni ecclesiam ingressus est. Cumque sepulcrum beati viri appropinquassent, repentina caecitate multati sunt. Proinde terrore valido concussi, ante praefatum abbatem fratresque loci illius solotenus prosternuntur, misericordiam deprecantes, quatenus pro eis Dominum exorarent ut eis indulgeret: promittitque beatus Remigius quod nunquam sancti corpus inde amplius transferret. Quid plura? Illico sunt exauditi, et beatus Remigius cum suis sodalibus pristinam sanitatem recipit. Precatus est autem praefatum abbatem ut corporis beati viri reliquias illis exhiberet, ne locus in quo Deo devote servierat, tanto patrocinio cassaretur: qui libenter acquievit. Sicque legatis remeantibus ad propria, beatus Remigius rediit ad sua. Ipse vero quamplura Ecclesiae suae acquisivit beneficia, et de suis propriis largitus est multa. Super gregem sibi commissum vir nobilissimus pervigil, necnon moribus et opere clarus exstitit, et beato fine quievit.
 
 
-[0276D] {#pl.147.0276d}
+[276D] {#pl.147.276d}
 Beato Remigio Mainardus venerabilis pontifex successit; Mainardo Guillebertus, qui tempore Caroli Magni imperatoris pontificatum decenter et honorifice rexit. Guilleberto Rainowardus, pontificali ordine dignus. Rainowardo Gunbaldus, nobilis prosapia et bonorum operum clarus instantia. Gunbaldo successit Paulus, praesul mitis et prudentissimus. Paulo successit Wanilo, antistes Deo devotus, et in cunctis reverentissimus. Waniloni successit Adalardus, nepos Gunbaldi archiepiscopi, qui religiosus in cunctis operibus fuit. Adalardo Riculfus, vir nobilis, et multis dives praediis, quibus ecclesiam sibi commissam haereditavit. Fuit autem tempore Caroli regis patris Ludovici regis, cujus fuit filius rex Lotharius, in quo progenies Caroli Magni a regno funditus exstirpatur. Hugo enim dux, qui cognominatus est Magnus, regnum sibi usurpavit et rex consecratus est. Cui successit Rotbertus in regimine, filius ejus, rex Deo devotus. Praefatus vero Riculfus chartas ecclesiae supradictum regem fecit regali sanctione corroborare. Riculfo successit Joannes, devotus et religiosus antistes Joanni Witto, vir honorabilis, et reverentissimus pastor.
 
 
-[0277A] {#pl.147.0277a}
+[277A] {#pl.147.277a}
 Wittoni Franco, prudens pontifex et bonus populi auxiliator. Hujus enim tempore Rollo dux Danorum patriam invasit, quae vocatur Francia, nunc vero Normannia eorum nomine insignita. Cujus mentis feritatem tam divinis eloquiis quam devotis servitiis ita dilinivit, ut terram sibi acquisitam cum pace et justitia regeret. Postea praedicatione praefati pontificis legem Christianam suscipiens, ab eodem baptizatus est, et in fide catholica perseverans bono fine migravit ad Christum. Franconi successit Gunhardus, vir sapiens et in cunctis providus. Gunhardo successit Hugo. Hic vero fuit prosapia clarus, sed ignobilis cunctis operibus. Monachus enim apud Sanctum Dionysium erat, quando Willelmus filius Rollonis, dux Normannorum, ei episcopatum tradidit; sed postpositis sanctae regulae institutis, carnis petulantiae se omnino contulit. Filios enim quamplures procreavit, ecclesiam et res ecclesiae destruxit. Todiniacum enim qui in dominicatu archiepiscopi erat, cum omnibus appendiciis suis fratri suo Radulfo, potentissimo viro, filio Hugonis de Calvacamp, dedit, et ita a dominicatu archiepiscopatus usque in praesens alienavit.
 
 
-[0277C] {#pl.147.0277c}
+[277C] {#pl.147.277c}
 Huic successit Rotbertus, vir nobilissimus et potentissimus, Richardi primi filius. Hic vir magnae pietatis et honestatis fuit, et in mundialibus divitiis adeo laudatus a saecularibus viris; sed carnis fragilitate superatus, quamplures filios procreavit. Plura etiam ecclesiae bona fecit. Ecclesiam enim praesentem miro opere et magnitudine aedificare coepit. Ante obitum suum, gratia Dei praeveniente, vitam suam correxit. Feminam enim reliquit, et de hoc caeterisque pravis actibus suis poenitentiam egit; et sic bono fine, in quantum humana fragilitas capere potest, quievit.
 
 
-[0277D] {#pl.147.0277d}
+[277D] {#pl.147.277d}
 Rotberto successit Malgerius nepos ejus: filius enim Richardi fratris sui fuit. Qui quia non electione meriti, sed carnali parentum amore et adulatorum suffragio in pueritia sedem adeptus est pontificalem omni destitutus tutela, potius acquievit carni et sanguini quam divinis mandatis. Voluptatem enim per omnia sequens, ornamenta ecclesiae caeteraque beneficia pueriliter erogavit. Et ideo auctore papa Leone Villelmus dux Normannorum, postea effectus rex Anglorum, assistente praefati papae legato, scilicet Hermenfrido Sedunensi episcopo, caeterisque comprovincialibus episcopis, in Lexoviensi ecclesia ab episcopatu eum destituit, deditque postea illi quamdam insulam in Constantiniensi pago in mari sitam, in qua pluribus annis, non quidem ut decuit, vixit; postea vero, quo autem divino judicio, ignoratur, in mari submersus est.
 
 
-[0278A] {#pl.147.0278a}
+[278A] {#pl.147.278a}
 Malgerio destituto elegit dux Willelmus quemdam monachum, nomine Maurilium, qui nobili prosapia ex Remensi pago exortus, et in ejusdem civitatis ecclesia educatus, inde in Leodicensi Ecclesia omni liberalium artium peritia imbutus, Halverstatensis ecclesiae scholasticus effectus est; qui locus in Saxonia ditissimus habetur, in quo pluribus annis honorifice vixit. Postea vero succensus amore coelestis patriae, cuncta quae mundi sunt fastidiens, monasticam vitam appetiit: sicque Fiscamnense coenobium adiens, monachus ibi effectus est, in quo sancte multo tempore vixit, caeterisque exemplum sanctitatis exhibuit. Denique igne divini amoris exaestuans, acriorem vitam eligens, licentia ab abbate qui ecclesiae praeerat accepta, Italiam petiit; eremique cultor solitariam vitam ducens, opere manuum vixit. Defuncto itaque abbate Florentinensis ecclesiae, quae in honore beatae Mariae semper virginis constructa est, elegit eum marchio Bonifacius, vir nobilis et potentissimus; et ita licet invitus, bonorum tamen virorum admonitionibus superatus, abbas ejusdem loci ordinatus est: ubi multo tempore subditos pro posse suo sancte et regulariter rexit. Sed quia vita justorum est detrimentum pessimorum, monachi, qui tempore praedecessoris sui indisciplinate vixerant, constantiam regulae Patris Benedicti, qua eos regulariter constrinxerat, ferre nolentes, sed in omnibus bonis operibus sibi resistentes, detrimentum vitae ei machinati sunt. Et quia pluribus annis in hoc laborans, nullo modo se in eis vidit proficere, saluti propriae prospiciens, abbatiam deseruit, et ad proprium locum, scilicet Fiscamnum, rediit, in quo sancte usquequo in episcopatu inthronizatus est, vixit. Hic ecclesiam a Rotberto archiepiscopo incoeptam complevit, et astante Willelmo Normannorum duce, postea Anglorum rege, cum omnibus suffraganeis suis, concilium in Rotomagensi ecclesia de castitate conservanda et caeteris sanctorum Patrum institutionibus pastorum incuria negligenter postpositis, viriliter restituendis religiose celebravit. Postea perfecta ecclesia, dedicavit eam, astante Willelmo Normannorum duce, anno 1063 Dominicae Incarnationis, regnante Henrico nobilissimo rege Francorum, astantibus etiam comprovincialibus episcopis, scilicet Odone Bajocensi, Joanne Abrincensi, Hugone Lexoviensi, Guillelmo Ebroacensi, Ivone Sagiensi; Gaufrido Constantiniensi, caeterisque venerabilibus abbatibus; praesidente etiam sedi apostolicae papa Victore II. Multa etiam bona de Christianae legis et ecclesiasticae religionis restitutione fecit. Jejuniis et orationibus et eleemosynis usque ad ultimum diem insistens, V Idus Augusti animam Deo reddidit.
 
 
-[0279A] {#pl.147.0279a}
+[279A] {#pl.147.279a}
 Defuncto venerabili antistite Maurilio, praefatus Willelmus rex Anglorum Lanfrancum reverentissimum abbatem Cadomensis Ecclesiae, omnibus liberalibus artibus imbutum, sanctis moribus et operibus ornatum, quem postea Cantuariensi Ecclesiae metropolitanumi nstituit episcopum et primatem Anglorum, Alexandro summo pontifici et venerabili papae misit, postulans ejus clementia ut ei assensum praeberet quatenus ejus auctoritate Joannem Abrincatinae Ecclesiae episcopum metropolitanae Ecclesiae praeficeret, eique ne aliqua occasione in hoc resisteret, litteris apostolicis mandaret. Ipse vero ejus petitioni, quia devotam vidit, acquievit. Litteras inde pontifici misit. Verba quae litterae continent, haec sunt:
 « ALEXANDER Episcopus servus servorum Dei, JOANNI Abrincensium venerabili episcopo salutem et apostolicam benedictionem.
 
 
-[0279B] {#pl.147.0279b}
+[279B] {#pl.147.279b}
 « Destituta Rotomagensi Ecclesia pastore, etc. »
 
 
-[0280A] {#pl.147.0280a}
+[280A] {#pl.147.280a}
 Vide in Alexandro II papa ad annum 1073 Patrologiae, tom. CXLVI.
 Joannes vero episcopus apostolica legatione recepta, et omnium comprovincialium episcoporum, cunctorumque etiam ejusdem ecclesiae canonicorum electione communi consensu facta, metropolitanam adeptus est sedem. Hic vero fuit progenie nobilis, liberalibus imbutus disciplinis. Is alias satis strenuus, etc. Hanc de Joanne notitiam integram ex Gallia Christiana dedimus in prooemio ad Joannem, usque ad verba quibus clauditur: « Et honorifice in ipsa ecclesia tumulatur V Idus Septembris. » Pergunt Acta:
 Successit huic imo praecessit (nam duobus ante obitum ejus mensibus intronizatus est) Domnus Guillermus, coenobii Cadomensis abbas, cum apostolica auctoritate, tum regio munere, tum denique communi electione, vir sane et generis nobilitate cluens, et morum praerogativa praepollens.

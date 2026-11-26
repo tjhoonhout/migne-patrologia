@@ -1,17 +1,17 @@
 ---
-id: pl.220.4024
-sigla: pl.220.index-on-judgment
+id: pl.220.4024.la
+work: pl.220.4024
 title: "Index on judgment"
-work: "Index on judgment"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4024.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on judgment
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index de judicio
 CXXVII. INDEX DE JUDICIO POST MORTEM CUJUSQUE HOMINIS PARTICULARI ET PRIVATO, IN QUO VARIAE EXPENDUNTUR SS. PATRUM SENTENTIAE CIRCA ILLIUS CIRCUMSTANTIAS.

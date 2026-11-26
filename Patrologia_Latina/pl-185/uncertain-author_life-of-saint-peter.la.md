@@ -1,17 +1,17 @@
 ---
-id: pl.185.2035
-sigla: pl.185.life-of-saint-peter
+id: pl.185.2035.la
+work: pl.185.2035
 title: "Life of Saint Peter"
-work: "Life of Saint Peter"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2035.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Life of Saint Peter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Vita S. Petri
 VITA SANCTI PETRI PRIORIS JULIACENSIS PUELLARUM MONASTERII, ET MONACHI MOLISMENSIS.
@@ -171,5 +170,5 @@ Matrona quaedam per singulos annos, in anniversario beati viri, conventum Juliac
 155 Quaedam mulier non longe a monasterio habitans, habebat filium parvulum, cui irata dixit: » Diabolo te commendo, puerorum infelicissime. » Antiquus vero hostis, ad vocem matris manum pueri arripiens, coepit eum trahere ad se. Quod puer sentiens, manum suam ad se perterritus retraxit; quae tam firmiter pectori ejus adhaesit, ut inde nullo modo posset avelli. Quod videns mater ejus, flens et ejulans, adduxit eum ad beati viri sepulturam. Qui mox ut ibi dormivit, manus laesae sanitatem recepit.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Clar. Philippus. Vide praefationem.

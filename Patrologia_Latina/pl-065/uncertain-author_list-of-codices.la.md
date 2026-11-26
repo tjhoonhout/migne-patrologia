@@ -1,25 +1,24 @@
 ---
-id: pl.065.1939
-sigla: pl.65.list-of-codices
+id: pl.065.1939.la
+work: pl.065.1939
 title: "List of Codices"
-work: "List of Codices"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 65"
-columns: "65–0960D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 65"
+columns: "65–960D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1939.xml)"
 status: current
-anchors: "sigla.reference — {#pl.65.colN}"
+anchors: "migne-column — {#pl.65.colN}"
 ---
 
 # List of Codices
 
 **Author**: Uncertain author  
 **Series**: PL 65  
-**Columns**: 65–0960D  
-
+**Columns**: 65–960D  
 [65] {#pl.65.65}
 Syllabus codicum
 SYLLABUS CODICUM AD QUOS DE NOVO RECOGNITA SUNT OPERA S. FULGENTII, NEC NON VARIANTES ALIQUOT LECTIONES EX PRAETERMISSIS SELECTAE. ( Quae asteriscum habent * videntur referendae in textum. )
@@ -29,7 +28,7 @@ LIBRI AD MONIMUM.
 Emendati sunt ad mss. Corb., id est Corbeiensem annorum 800, qui alias monasterii Corbeiensis, nunc est monasterii S. Germani a Pratis. Variantes lectiones e ms. S. Victoris prope Parisios; ms. Thuaneae bibliothecae; ms. Port., hoc est e ms. Cartusiae Portarum eductae a R. P. Petro Francisco Chiffletio societatis Jesu presbytero; nec non ad editiones antiquiores et castigatiores, Colon., id est Coloniae Agrippinae anni 1526; Ant. seu Antuerp., id est Antuerpiae apud Plantinum 1573; Mog. seu Mogunti anni 1515; Basil., Basileae 1621.
 
 
-[0953B] {#pl.65.0953b}
+[953B] {#pl.65.953b}
 LIBER PRIMUS.
 * Pag. 1. Ms. Corb., sed in illo me debere fateor.
 3. Ms. Corb., in hujus inquisitionis ac disputationis opere.
@@ -39,7 +38,7 @@ Ibid. Ed. Basil. cum ms. Port., legente me.
 * 5. Ms. Port., dum in malo praedestinationem te legisse diceres.
 
 
-[0953C] {#pl.65.0953c}
+[953C] {#pl.65.953c}
 Ibid. Ms. Port., postulare non desino, ut sive per eloquia.
 Ibid. Ms. Port., praedestinatos affirmat.
 6. Mss. Corb. et Port., et ut quid moriemini, domus Israel?
@@ -52,7 +51,7 @@ Ibid. Mss. Corb. et Port., sicut et ille justus est.
 Ibid. Ms. Port., in futuri saeculi remuneratione dicit permanere.
 
 
-[0953D] {#pl.65.0953d}
+[953D] {#pl.65.953d}
 * Ibid. Mss. Corb. et Port., ut deputetur fides eorum ad justitiam.
 Ibid. Mss. Corb. et Port., Misericordia tua subsequetur me.
 10. Ms. Port., creator illud jam fecisse.
@@ -67,11 +66,11 @@ Ibid. Ms. Port., nos autem non spiritum hujus mundi.
 15. Mss. Corb., Victor. et Port., creaturae quippe rationalis.
 
 
-[0954A] {#pl.65.0954a}
+[954A] {#pl.65.954a}
 Ibid. Ms. Port., majorem dilectionem exhibeat Creatori quam sibi.
 
 
-[0954B] {#pl.65.0954b}
+[954B] {#pl.65.954b}
 Ibid. Mss. Corb. et Port., nec sic se potest diligere.
 Ibid. Mss. Port. et Corb., ante datam gratiam humiles invenit.
 Ibid. Ms. Port., pereunt propter suam malam voluntatem.
@@ -84,7 +83,7 @@ Ibid. Ms. Port., non quasi aliquam substantiam malam diligant.
 * Ibid. Ms. Port., nunquid enim . . . ex impiis justi (quod cum dicimus, ad Dei gloriam dicimus) sic recte dicere poterimus.
 
 
-[0954C] {#pl.65.0954c}
+[954C] {#pl.65.954c}
 Ibid. Mss. Port. et Corb., fecit Deus rectum.
 * Ibid. Mss. Corb. et Port., quam utique aut tribuisse Deum.
 * Ibid. Mss. Corb. et Port., aeterno mereretur puniri supplicio.
@@ -99,7 +98,7 @@ Ibid. Ms. Port., Talis namque verus est Deus cujus. Ms. Corb., Talis est enim De
 LIBER II.
 
 
-[0954D] {#pl.65.0954d}
+[954D] {#pl.65.954d}
 * Pag. 27. Mss. Corb. et Port., qua peccant a Deo praescitam.
 28. Ms. Port., si illi quos malitia sua (sicut scriptum est ) excaecavit, hos veritas ipsa.
 Ibid. Mss. Corb. et Port, nec glorificari cum Patre consentiunt.
@@ -110,7 +109,7 @@ Ibid. Mss. Corb., Victor. et Port., que se ad informandas.
 * Ibid. Ms. Corb., non erit tanquam invisibilis Pater visibili Filio praevonendus. Recte quidem. Editi, invisibilis Pater invisibili Filio. Basil., tanquam visibilis Pater invisibili Filio.
 
 
-[0955A] {#pl.65.0955a}
+[955A] {#pl.65.955a}
 Ibid. Mss. Corb. et Port., non est Patri Filius in aliquo postponendus. Editi, praeponendus. At male.
 30. Ms. Corb., scriptum etenim de Isaac hoc liber.
 33. Mss. Corb., Victor. et Port., Cum nec orare condigne ac vigilanter aliquis possit.
@@ -126,7 +125,7 @@ Ibid. Ms. Port., multitudinis credentium in Deum.
 38. Mss. Corb. et Port., nec non Ant., Colon. et Mogunt., quam sacrificium Deo facit unitas spiritalis, ubi et. Basil., quod sacrificium.
 
 
-[0955B] {#pl.65.0955b}
+[955B] {#pl.65.955b}
 Ibid. Mss. Corb. et Port., quod in sola catholica per manus impositionem.
 Ibid. Ms. Port., beatum Augustinum . . . non solum apostoli Pauli, sed etiam Judae apostoli sensum.
 * 39. Mss. Corb. et Port., per quam se possit hostiam vivam.
@@ -140,7 +139,7 @@ Ibid. Ms. Port., facies ea.
 LIBER III.
 
 
-[0955C] {#pl.65.0955c}
+[955C] {#pl.65.955c}
 Pag. 42. Ms. Port., sed etiam ipsius humanitatis aliena.
 Ibid. Mss. Port., Corb. et Victor., atque hinc suam.
 43. Mss. Corb., Basil., Colon. et Mog., Hinc dominante Christo.
@@ -154,7 +153,7 @@ Ibid. Ms. Corb. et ed. Mog., Immortalitas est enim in memoria illius.
 Ibid. Ms. Port., ut in ipsis esse possit: Verbum autem . . . ut in eo esse non possit.
 
 
-[0955D] {#pl.65.0955d}
+[955D] {#pl.65.955d}
 Ibid. Basil., quid dicam de his.
 Ibid. Mss. Corb. et Port., propter quod et loquimur.
 * 48. Mss. Corb., Victor. et Port., et ne hoc velint Filio assignare, audiant.
@@ -170,7 +169,7 @@ Collatus est cum mss. Corb. et Port., nec non cum Mogunt., Colon., Ant. et Basil
 * Ibid. Basil. et ms. Port., Adauctum est non extrinsecus.
 
 
-[0956A] {#pl.65.0956a}
+[956A] {#pl.65.956a}
 * Ibid. Mss. Corb. et Port., vocabulorum diversitas agnoscitur: nec ideo tamen in Patre et Filio naturalis diversitas invenitur. Quin potius.
 52. Ms. Port., ut dum unum nominamus, aliud demonstremus.
 * Ibid. Ms. Port., consequens autem foret ut.
@@ -182,7 +181,7 @@ Ibid. Mss. Corb. et Port., propter quod et loquimur.
 54. Ms. Port., ita est rectum profiteri . . . et rursum, Dominus dixit ad me.
 
 
-[0956B] {#pl.65.0956b}
+[956B] {#pl.65.956b}
 * Mss. Corb. et Port., dum se initium viarum Domini in opera ejus creatam esse non tacuit.
 Mss. Port. et Corb., Ergo cum quotidie dicit ista fieri, et a saeculo facta praemonet nuntiari; ostendit, etc.
 * 55. Ms. Port., In quo considerandum est. Ms. Corb., Quomodo considerandum est. Editi, Quod considerandum est.
@@ -194,7 +193,7 @@ Ibid. Ms. Port., in secundo quoque psalmo cognoscitur praedicta.
 * Ibid. Ms. Corb. in Objectionibus, non sit erroris falsa professio, quae cum dicit . . . asserit eum. Ms. Port., qui cum dicat.
 
 
-[0956C] {#pl.65.0956c}
+[956C] {#pl.65.956c}
 Ibid. Ms. Corb., colimus et tenemus.
 Ibid. Mss. Corb. et Port., vel cur semel.
 58. Mss. Corb. et Port., ex substantia autem Patris. Et infra ms. Port., Filium quoque.
@@ -206,14 +205,14 @@ Ibid. Ms. Port., vel instruit mentes hominum, illum auctorem luminis, et istum l
 61. Editi, Evangelizate diem ex die. Ita et ms. Port.
 
 
-[0956D] {#pl.65.0956d}
+[956D] {#pl.65.956d}
 * Ibid. Ms. Port. et Basil., quae fastidium facerent auditoribus.
 62. Ms. Port., Nam quia inter illos differentia est, ipse cui credendum est, Salvator dicit, Alius est qui testimonium perhibet de me Pater . . . et cum non advertuntur divina jura et sacramenta . . . dixerunt homousion: et haeretici facti, asserunt Patrem et Filium et Spiritum sanctum unum esse Deum. Ms. Corb., distantia est, et quod dicitur non est; eo quod inter illos differentia sit, ipse. Salvator dicit, qui credendus est, Alius est qui testimonium perhibet de me Pater. Et cum non advertuntur divina jura et sacramenta . . . qui ante adventum Salvatoris dixerunt ὁμούσιον, quorum et haeretici facti sunt professores, cum asserunt. Basil. concinit cum Corb.
 * Ibid. Ms. Port., totam se coaeternae veritatis nativitati indulsit.
 * Mss. Port. et Corb., et saltem sic.
 
 
-[0957A] {#pl.65.0957a}
+[957A] {#pl.65.957a}
 63. Mss. Corb. et Port. et Basil., Si enim aliam dixerit in Deo voluntatem qua velle dicitur, et aliam essentiam qua esse cognoscitur. Editi Col., Ant. et Mog., voluntatem quo velle dicitur, et aliam essentiam quae esse cognoscitur.
 Ibid. Mss. Corb. et Port., quomodo se nolint.
 Ibid. Ms. Corb. scelus hoc et valde . . . si enim ab hominibus non toleratur injuria, ab ipso Domino omnium auctore quomodo poterit tolerari? Ostendit namque.
@@ -223,7 +222,7 @@ Ibid. Ms. Port., in aper ione exsurgent.
 Ibid. Ms. Port., Labor Aegypti, et mercatus Aethiopum . . . et post te ducentur . . . et te deprecabuntur . . . et pudebit omnes.
 
 
-[0957B] {#pl.65.0957b}
+[957B] {#pl.65.957b}
 Ibid. Ms. Port., Quid ergo sequitur? Per meipsum juro. Quis hoc credendus est dicere, nisi.
 67. Ms. Port., Et ut hoc se de Christo.
 
@@ -238,7 +237,7 @@ Ibid. Ms. Port., Pauca quibus, Domino adjuvante, nostri parvitas suffecit ingeni
 * 72. Ms. Port., eum scilicet qui solus posset exspectatori longaevo.
 
 
-[0957C] {#pl.65.0957c}
+[957C] {#pl.65.957c}
 73. Mss. Corb. et Port., Faeculentae quippe carnis . . . mundandam carnis faeculentiam venit.
 74. Ms. Port., non nuncupationis, sed naturalis nominis veritas.
 75. Ms. Port., non credet malitiae.
@@ -252,7 +251,7 @@ Ibid. Ms. Port., An divinam Filii Dei . . . subjiciemus?
 86. Ms. Port., quo divinitus edoctus de Christi persona . . . Hoc testimonium psalmi cum beatus Petrus commemorasset.
 
 
-[0957D] {#pl.65.0957d}
+[957D] {#pl.65.957d}
 * 87. Ms. Port., singulos deputare curavi libellos.
 LIBER II.
 Pag. 88. Ms. Port., creare potuit quod esset.
@@ -271,7 +270,7 @@ Ibid. Ms. Port., quia ipse inchoat perficienda.
 Ibid. Mss. Port., Vict. et Corb., ut hujus innumerabilis sempiternitatis.
 
 
-[0958A] {#pl.65.0958a}
+[958A] {#pl.65.958a}
 * 99. Ms. Port., ut nec major illa possit esse, nec minor.
 100. Ms. Port., quem efficit dignum.
 * Ibid. Mss. Victor. et Port., quaerent me mali.
@@ -285,7 +284,7 @@ Ibid. Ms. Port., Spiritus enim sanctus disciplinae effugiet fictum.
 110. Ms. Port., Si enim tota Trinitas, . . . tota utique.
 
 
-[0958B] {#pl.65.0958b}
+[958B] {#pl.65.958b}
 LIBER III.
 Pag. 112. Ms. Port. pereunt autem in verbo Crucis.
 Ibid. Ms. Port., prorsus impassibilis permaneret.
@@ -299,7 +298,7 @@ Ibid. Ms. Port., Non opus esset ut ungeretur Spiritu sancto.
 123. Ms. Port., respondit, et dixit eis.
 
 
-[0958C] {#pl.65.0958c}
+[958C] {#pl.65.958c}
 Ibid. Ms. Port., sanctus evangelista non tacuit dicens.
 124. Mss. Corb. et Port., in toto tamen homine tristis . . . . et in toto homine patiens.
 127. Ms. Port., in sua Salvator esse anima.
@@ -317,7 +316,7 @@ EPIST. I. Pag. 147. Ms. Port., quam vovere et non solvere.
 * Ibid. Ms. Port., perpetuae continentiae promissio.
 
 
-[0958D] {#pl.65.0958d}
+[958D] {#pl.65.958d}
 EPIST. III. Pag. 164. Ms. Port., in quo indigentia nulla est.
 165. Ms. Port., non erit sufficientiae divinae.
 Ibid. Ms. Port., Hoc autem sancti Hieronymi.
@@ -333,7 +332,7 @@ Emendatae sunt ad mss. Corb., Vict. et Port. et editiones superius laudatas.
 EPIST. IV. Pag. 178. Ms. Port., auxilium. Non enim dormitabit.
 
 
-[0959A] {#pl.65.0959a}
+[959A] {#pl.65.959a}
 179. Ms. Port, Quamvis enim suis Dominus.
 EPIST. VII. Pag. 191. Ms. Port., sapientia autem vincit malitiam.
 Ibid. Ms. Port., numquid non jam baptizatis.
@@ -350,7 +349,7 @@ Ibid. Ms. Port., fidelitate cordis devitet errorem.
 200. Ms. Port., Ergo quando et Patrem Dominum Deum.
 
 
-[0959B] {#pl.65.0959b}
+[959B] {#pl.65.959b}
 202. Ms. Port., aequalis ergo est.
 Ibid. Ms. Port., o Domine, quia ego servus tuus, ego servus tuus.
 205. Ms. Port., veritatem veraciter profitetur.
@@ -369,7 +368,7 @@ EPISTOLAE XI et XII.
 Collatae sunt cum edit. Sirmondi supra laudata et Chiffletii in Ferrando anni 1649. Sermo autem S. Augustini qui posteriori attexitur emendatus est ope ms. Vaticani.
 
 
-[0959C] {#pl.65.0959c}
+[959C] {#pl.65.959c}
 Pag. 227. Ms. Vatic., illic levavit corpus suum, inde venturus est.
 Ibid. Ms. Vatic., Audis enim, corpus Christi.
 Ibid. Ms. Vatic., Nihil hic de nostro afferamus: ipsum Apostolorum identidem audiamus.
@@ -387,7 +386,7 @@ EPISTOLA XV.
 Recognita est ad variantes lectiones ex mss. duobus S. Crucis in Jerusalem in Urbe, ms. Port. et edit. Sirm.
 
 
-[0959D] {#pl.65.0959d}
+[959D] {#pl.65.959d}
 Pag. 270. In edit. Sirmondi, documento possit indicii manifestioris.
 
 ### EPISTOLAE XVI et XVII.
@@ -403,7 +402,7 @@ Ibid. Ms. et edd., inquisitiones eorum superfluas approbasset. Forte reprobasset
 EPISTOLA XVIII.
 
 
-[0960A] {#pl.65.0960a}
+[960A] {#pl.65.960a}
 Recognita est ad edit. Sirm. et Chifflet. in Ferrando.
 
 ### LIBER DE TRINITATE AD FELICEM NOTARIUM.
@@ -425,7 +424,7 @@ LIB. I, p. 372. Ms. et edit., Dum contemto creatore. Particula dum videtur omnin
 LIB. II, p. 339. Etiam animae suae crudelis adversarius. Videtur legendum etiam, corporis sui.
 
 
-[0960B] {#pl.65.0960b}
+[960B] {#pl.65.960b}
 393. Ms. Corb. Secundae autem vocis ejus auditus impios pie justificat.
 
 ### DE INCARNATIONE FILII DEI ET VILIUM ANIMALIUM AUCTORE LIBER.
@@ -443,7 +442,7 @@ In hujus recensione consuluimus ms. Corb. pervetustum annorum scilicet 1000 et a
 ### LIBRUM DE FIDE ADVERSUS PINTAM
 
 
-[0960C] {#pl.65.0960c}
+[960C] {#pl.65.960c}
 LIBRUM DE FIDE ADVERSUS PINTAM
 Edidimus ex operibus Ferrandi jam supra laudatis.
 
@@ -458,7 +457,7 @@ SERM. VI. Ad eamdem recensitus est.
 SERM. VII, VIII, IX. Ex homiliis seu sermonibus qui alias Fulgentio attributi sunt, et quorum maximam partem in appendicem conjecimus, inter genuinos sermones S. doctoris editi sunt: utpote qui si stylum ejus non omnino referre, saltem ad illum maxime accedere judicati sunt.
 
 
-[0960D] {#pl.65.0960d}
+[960D] {#pl.65.960d}
 SERM. X. A Sirmondo primo excusus stylum et ingenium Fulgentii tam egregie implet, ut in numerum sermonum ejus non possit non recenseri.
 
 ### LIBRORUM X CONTRA FABIANUM FRAGMENTA.

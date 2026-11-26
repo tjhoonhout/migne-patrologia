@@ -1,17 +1,17 @@
 ---
-id: pl.147.7998
-sigla: pl.147.dedication-letter
+id: pl.147.7998.la
+work: pl.147.7998
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "George Ridel; James Malet; Jean Prevot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7998.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: George Ridel; James Malet; Jean Prevot  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Epistola dedicatoria
 RELIGIOSISSIMO PATRI ET DOMINO D. FRANCISCO II. ARCHIEPISCOPO ROTOMAGENSI, NORMANNIAE PRIMATI.

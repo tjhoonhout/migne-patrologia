@@ -1,25 +1,24 @@
 ---
-id: pl.008.3714
-sigla: pl.8.letters
+id: pl.008.3714.la
+work: pl.008.3714
 title: "Letters"
-work: "Letters"
 creator: "Constantinus I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
-columns: "8–0554D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 8"
+columns: "8–554D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3714.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Letters
 
 **Author**: Constantinus I  
 **Series**: PL 8  
-**Columns**: 8–0554D  
-
+**Columns**: 8–554D  
 [8] {#pl.8.8}
 Epistolae
 Pars tertia. EPISTOLAE.
@@ -30,1252 +29,1252 @@ ANNO DOMINI CCCXIII. EPISTOLA CONSTANTINI AD MELCHIADEM.( Conc. t. I, col. 1429,
 ### Constantinus Augustus Melchiadi episcopo Romano hierarchae.
 
 
-[0477] {#pl.8.0477}
+[477] {#pl.8.477}
 Constantinus Augustus Melchiadi episcopo Romano 2 hierarchae.
 
 
-[0477C] {#pl.8.0477c}
+[477C] {#pl.8.477c}
 Quoniam hujusmodi litterae complures ab Anulino 3 clarissimo Africae proconsule ad me missae sunt, in quibus constat Caecilianum episcopum Carthaginensium a quibusdam collegis suis in Africa ordinatis episcopis multis de rebus in crimen vocari; et illud mihi permolestum videtur, ut in his provinciis, quas divina providentia ultro ac sua sponte sub meum subjunxerit imperium, et in illis locis, in quibus crebra hominum frequentia versatur, non modo multitudo ad deteriora deflectat et distrahatur dissidiis, sed episcopi etiam discordiam inter se ipsi exerceant, visum est mihi, ut idem Caecilianus cum decem episcopis, qui illum reum facere videantur, et decem aliis, quos ipse suae litis dijudicationi necessarios existimaverit, Romam navigio trajiciat, ut ibi coram vobis, et Rheticio etiam, et Materno, et Marino collegis vestris, quos ea de causa Romam maturare jusserim, possit audiri, sicut sanctissima Dei lex, ut nostis, postulat. Atque ut de omnibus hisce plenissimam accuratissimamque notitiam possitis habere, exemplaria litterarum ad me ab Anulino missarum, litteris meis subscripta, adversus praedictos collegas misi; quas cum vestra gravitas perlegerit, exquisite ponderabit, quomodo, quave ratione lis illa, quam supra diximus, diligentissime rectissimeque dirimatur, et ex juris praescripto tandem aliquando absolvatur: quandoquidem illud vestrum studium minime latet, me tantam reverentiam sanctae et catholicae Ecclesiae tribuere, ut velim vos nullum generare schisma, nullam discordiam ullo in loco omnino relinquere. Summa Dei majestas vos, honoratissimi viri, multos annos conservet.
 
 ### Κωνσταντῖνος Σεβαστὸς Μιλτιάδη ἐπισκόπω Ῥωμαίων καὶ Μάρκω.
 
 
-[0479A] {#pl.8.0479a}
+[479A] {#pl.8.479a}
 Κωνσταντῖνος Σεβαστὸς Μιλτιάδη ἐπισκόπω Ῥωμαίων καὶ Μάρκω.
 
 
-[0478C] {#pl.8.0478c}
+[478C] {#pl.8.478c}
 Ἐπειδὴ τοιοῦτοι χάρται παρὰ Ἀνυλίνου τοῦ λαμπροτάτου ἀνθυπάτου τῆς Ἀφρικῆς πρὸς μὲ πλείους ἀπεστάλησαν, ἐν οἵς ἐμφρέται Καικιλιανὸν τὸν ἐπίσκοπον τῆς Καρταγεννησίων πόλεως παρά τινων κολλήγων αὐτοῦ τῶν κατὰ τὴν Ἀφρικὴν καθεστώτων, ἐν πολλοῖς πράγμασιν εὐθύνεσθαι· καὶ τοῦτό μοι βαρὺ σφόδρα δοκεῖ, τὸ ἐν ταύταις ταῖς ἐπαρχίαις ἅς τῆ ἐμῆ καθοσιώσει αὐθαίρετος ἡ θεία πρόνοια ἐνεχείρισε, κἄκεῖσε πολὺ πλῆθος λαοῦ, ὄχλον ἐπὶ τὸ φαυλότερον ἐπιμένοντα εὑρίσκεσθαι ὡσανεὶ διχοστατοῦντα, καὶ μεταξὺ ἐπισκόπους διαφόρας ἔχειν, ἔδοξέ μοι ἵν αὐτὸς ὁ Καικιλιανὸς μετὰ δέκα ἐπισκόπων τῶν αὐτῶν εὐθύνειν δοκούντων, καὶ δέκα ἑτέρων οὓς αὐτὸς τῆ ἑαυτοῦ δίκη ἀναγκαίους ὑπολάβοι, εἰς τὴν Ῥώμην πλῶ ἀπιέναι· ἵν ἐκεῖσε ὑμῶν παρόντων, ἀλλὰ μὴν καὶ Ῥετικίου καὶ Ματέριου καὶ Μαρίνου τῶν κολλήγων ὑμῶν, οὓς τούτου ἔνεκεν εἰς τὴν Ρώμην προσέταξα ἐπισπεῦσαι, δυνηθῆ ἀκουσθῆναι, ὡς ἂν καταμάθοισε τῶ σεβασμιωτάτω νόμω αῥμόττειν· ἵνα μέντοι καὶ περὶ πάντων αὐτῶν τούτων πληρεστάτην δυνηθῆτε ἒχειν γνῶσιν, τὰ ἀντίτυπα τῶν ἐγγράφων τῶν πρὸς μὲ παρὰ Ἀνυλίνου ἀποσταλέντων, γράμμασιν ἐμοῖς ὑποτάξας, πρὸς τοὺς προειρημένους κόλληγας ὑμῶν ἐξέπεμψα· οἷς ἐντυχοῦσα ἡ ὑμετέρα στεῤῥότης, δοκιμάσει ὅν τινα χρὴ πρόπον τὴν προειρημένην δίκην ἐπιμελέστατα διευκρινῆσαι, καὶ κατὰ τὸ δίκαιον τερματίσαι· ὁπότε μη δὲ τὴν ὑμετέραν ἐπιμέλεειαν λανθάνει, τοσαύτην με αἰδῶ τῆ ἐν θέσμω καθολικῆ ἐκκλησία ἀπονέμειν, ὡς μηδὲν καθόλου σχίσμα ἣ διχοστασίαν ἔν τινι τόπω βούλεσθαί με ὑμᾶς καταλιπεῖν. ἡ θειότης ὑμᾶς τοῦ μegr;γάλου Θεοῦ διαφυλάξοι πολλοῖς ἔτεσι τιμιώτατοι.
 
 ### Alterum exemplum epistolae Constantini imperatoris, qua episcoporum concilium Romae fieri jubet pro unitate et concordia ecclesiarum.
 
 
-[0479A] {#pl.8.0479a}
+[479A] {#pl.8.479a.2}
 Alterum exemplum epistolae Constantini imperatoris, qua episcoporum concilium Romae fieri jubet pro unitate et concordia ecclesiarum.
 
 
-[0479] {#pl.8.0479}
+[479] {#pl.8.479}
 Constantinus Augustus Miltiadi episcopo Romae et Marco. Quoniam hujusmodi plures libelli a viro clarissimo Anulino Africae proconsule ad me sunt missi, in quibus continetur Caecilianum Carthaginensium urbis episcopum a quibusdam collegis suis per Africam constitutis multis de causis insimulari; quod quidem permolestum mihi videtur, in istis provinciis quas divina providentia meae devotioni spontanea deditione tradidit, et in quibus maxima est populi multitudo, plebem quasi in duas partes divisam ad deteriora deflectere, et episcopos inter se dissentire, placuit mihi ut idem Caecilianus una cum decem episcopis qui accusare ipsum videntur, et cum decem aliis quos ipse ad suam causam necessarios esse judicaverit, Romam naviget; ut ibi coram vobis et coram Reticio, Materno ac Marino collegis vestris, quos ea causa Romam properare jussi, possit audiri, quemadmodum sanctissimae legi convenire optime nostis. Porro ut totius negotii plenissimam valeatis haurire notitiam, exempla libellorum ab Anulino ad me missorum, litteris subjecta ad collegas vestros supradictos transmisi. Quibus lectis perpendet gravitas vestra, quonam modo supra memorata controversia accuratissime dijudicanda sit, et ex praescripto justitiae terminanda. Siquidem nec tuam sedulitatem latet, tantam a me reverentiam sanctissimae Ecclesiae catholicae exhiberi, ut generaliter nullum schisma aut dissidium ullibi a vobis relinqui velim. Divinitas summi Dei multis vos annis servet, charissime.
 
 ### EPISTOLA PRIMA CONSTANTINI ET LICINII AD ANULINUM.( Eus. Hist. Eccl. lib. X, c. 5.) Imperatores soli Ecclesiae catholicae beneficium a se concessum esse declarant.
 
 
-[0480B] {#pl.8.0480b}
+[480B] {#pl.8.480b}
 EPISTOLA PRIMA CONSTANTINI ET LICINII AD ANULINUM.( Eus. Hist. Eccl. lib. X, c. 5.) Imperatores soli Ecclesiae catholicae beneficium a se concessum esse declarant. 4
 
 
-[0479] {#pl.8.0479}
+[479] {#pl.8.479.2}
 Ave, Anuline charissime nobis. Est hic mos bonitatis nostrae, ut ea quae ad alienum jus pertinent, non modo nulla inquietudine affici, sed etiam restitui velimus, Anuline charissime. Quapropter jubemus, ut simul atque has litteras acceperis, si quae ex illis quae ad Catholicam Christianorum Ecclesiam per singulas civitates, aut in aliis locis pertinebant, nunc a Decurionibus aut quibuslibet aliis detinentur; ea confestim illorum ecclesiis restitui facias. Quandoquidem volumus, ut quae supradictae ecclesiae antea possederunt, ad earumdem jus omnino revertantur. Cum ergo perspiciat devotio tua, hujus nostrae jussionis manifestissimum esse praescriptum; operam dabis, ut sive horti, sive aedes, seu quodcumque aliud ad jus earumdem ecclesiarum pertinuerit, cuncta illis quantocius restituantur: quo scilicet te huic nostro praecepto accuratissime obtemperasse intelligamus. Vale, Anuline charissime et desideratissime nobis.
 
 
-[0480D] {#pl.8.0480d}
+[480D] {#pl.8.480d}
 Χαῖρε Ἀνυλῖνε τιμιώτατε ἡμῖν. ἔστιν ὁ πρόπος οὗτος τῆς φιλαγαθίας τῆς ἡμετέρας, ὥστε ἐκεῖνα ἅπερ δικαίω ἀλλοτρίω προσήκει, μὴ μόνον μὴ ἐνοχλεῖσθαι, ἀλλὰ καὶ ἀποκαθιστᾶν βούλεσθαι ἡμᾶς, Ἀνυλῖνε τιμιώτατε. ὅθεν βουλόμεθα ἵν ὁπόταν ταῦτα τὰ γράμματα κομίση, εἴ τινα ἐκ τούτων τῶν τῆ ἐκκλησία τῆ καθολικῆ τῶν χριστιανῶν ἐν ἑκάσταις πόλεσιν ἢ καὶ ἄλλοις τόποις διέφερον, καὶ κατέχοιντο νῦν ἢ ὑπὸ πολιτῶν, ἢ ὑπό τινων ἄλλων, ταῦτα ἀποκατασταθῆναι παραχρῆμα ταῖς αὐτῶν ἐκκλησίαις ποιήσης. ἐπειδήπερ προηρὴμεθα ταῦτα ἄπερ αἰ αὐταὶ ἐκκλησίαι πρότερον ἐσχὴκεσαν, τά δικαίω αὐτῶν ἀποκατασταθῆναι. ὁπότε τοίνυν συνορᾶ ἡ καθοσίωσις ἡ σὴ ταύτης ἡμῶν τῆς κελεύσεως σαφέστατον εἶναι τὸ πρόσταγμα, σπούδασον, εἴτε κῆποι, οἰκαι, εἴθ ὁτιοῦν δήποτε τῶ δικαίω τῶν αὐτῶν ἐκκλησιῶν διέφερον, σύμπαντα αὐταῖς ἀποκατασταθῆναι ὡς τάχιστα· ὅπως τούτω ἡμῶν τῶ προστάγματι ἐπιμελεστάτην σε πειθάρκησιν παρεσχηκέναι καταμάθοιμεν. ἔῤῥωσο Ἀνυλῖνε τιμιώτατε καὶ ποθεινότατε ἡμῖν.
 
 ### EPISTOLA ANULINI PROCONSULIS AD CONSTANTINUM.( Conc. t. I, col. 1428, ed. Col. ) CUM LIBELLO DONATISTARUM IMPERATORE OBLATA.
 
 
-[0479D] {#pl.8.0479d}
+[479D] {#pl.8.479d}
 EPISTOLA ANULINI PROCONSULIS AD CONSTANTINUM.( Conc. t. I, col. 1428, ed. Col. ) CUM LIBELLO DONATISTARUM IMPERATORE OBLATA.
 
 
-[0479] {#pl.8.0479}
+[479] {#pl.8.479.3}
 Scripta coelestia Majestatis vestrae accepta atque adorata, Caeciliano, et his qui sub eodem agunt, quique clerici appellantur, devotio parvitatis meae insinuare curavit, eosdemque hortata est, ut unitate consensu omnium facta, cum omni omnino munere indulgentiae Majestatis vestrae liberati esse videantur catholici, custodita sanctitate legis, debita reverentia divinis rebus inserviant. Verum post paucos dies extiterunt quidam, adunata secum populi multitudine, qui Caeciliano contradicendum putarent, quique fasciculum in aluta signatum, et libellum sine signo obtulerunt dicationi meae; atque impendio postularunt, ut ad sacrum et venerabilem comitatum nominis vestri dirigerem: quae manente Caeciliano in statu suo, subjectis eorumdem actis, quo cuncta Majestas vestra possit dignoscere, parvitas mea dirigere curavit.
 
 ### EPISTOLA II CONSTANTINIAD ANULINUM.( Eus. Hist. Eccl. lib. X, c. 7.) Ecclesiarum praesides a publicis functionibus immunes esse jubet.
 
 
-[0482A] {#pl.8.0482a}
+[482A] {#pl.8.482a}
 EPISTOLA II CONSTANTINIAD ANULINUM.( Eus. Hist. Eccl. lib. X, c. 7.) Ecclesiarum praesides a publicis functionibus immunes esse jubet. 5
 
 
-[0481] {#pl.8.0481}
+[481] {#pl.8.481}
 Ave, Anuline carissime nobis. Cum ex multis rebus constet, religionem illam in qua summa divinae Majestatis reverentia custoditur, spretam quidem maxima Reipublicae importasse discrimina; eamdem vero rite susceptam ac custoditam, et nomini Romano maximam prosperitatem, et cunctis mortalium rebus, divina id tribuente beneficentia, praecipuam felicitatem contulisse, placuit ut homines illi qui cum debita sanctimonia et assidua hujus legis observantia ministerium suum divinae religionis cultui exhibent, laborum suorum mercedem reportent, Anuline carissime nobis. Quocirca eos homines qui intra Provinciam tibi creditam in Ecclesia Catholica cui Caecilianus praeest, huic sanctissimae religioni ministrant, quos Clericos vocare consueverunt; ab omnibus omnino publicis functionibus immunes volumus conservari, ne errore aliquo aut casu sacrilego a cultu summae Divinitati debito abstrahantur; sed ut potius absque ulla inquietudine propriae legi deserviant. Quippe his summam venerationem divino Numini exhibentibus, maximum inde emolumentum Reipublicae videtur accedere. Vale, Anuline carissime ac desideratissime nobis.
 
 
-[0481C] {#pl.8.0481c}
+[481C] {#pl.8.481c}
 Χαῖρε Ἀνυλῖνε τιμιώτατε ἡμῖν. ἐπειδὴ ἐκ πλλιόνων πραγμάτων φαίνεται παρεξουθενηθεῖσαν τὴν θρησκείαν ἐν ἧ ἡ κορυφαία ἁγιωτάτης τῆς ἐπουρανίου αἰδὼς φυλάττεται, μεγάλους κινδύνους ἐνηνοχέναι τοῖς δημοσίοις πράγμασιν, αὐτήν τε ταύτην ἐνθέσμως ἀναληφθεῖσαν καὶ φυλαττομένην, μεγίστην εὐτυχίαν τῶ Ῥωμαϊκῶ ὀνόματι, καὶ σύμπασι τοῖς τῶν ἀνθρώπων πράγμασιν ἐξαίρετον εὐδαιμονίαν παρεσχηκέναι, τῶν θείων εὐεργεσιῶν τοῦτο παρεχουσῶν, ἔδοξεν ἐκείνους τοὺς ἄνδρας τοὺς τῆ ὀφειλομένη ἁγιότητι καὶ τῆ τοῦ νόμου τούτου παρεδρία τὰς ὑπηρεσίας τὰς ἐξ ἑαυτῶν, τῆ τῆς θείας θρησκείας θεραπεία παρέχοντας, τῶν καμάτων τῶν ἰδίων τὰ ἔπαθλα κομίσασθαι, Ἀνυλῖνε τιμιώτατε. διόπερ ἐκείνους τούς εἴσω τῆς ἐπαρχίας τῆς σοι πεπιστευμένης ἐν τῆ καθολικῆ ἐκκλησία ἧ Καικιλιανὸς ἐφέστηκε, τὴν ἐξ ἑαυτῶν ὑπηρεσίαν τῆ ἁγία ταύτη θρησκεία παρέχοντας, οὕσπερ κληρικοὺς ἐπονομάζειν ἐιώθασιν, ἀπὸ πάντων ἁπαξαπλῶς τῶν λειτουργιῶν βούλομαι ἀλειτουργήτους διαφυλαχθῆναι· ὅπως μὴ διά τινος πλάνης ἢ ἐξολισθήσεως ἱεροσύλου ἀπὸ τῆς θεραπείας τῆς τῆ θειότητι ὀφειλομένης ἀφέλκωνται, ἀλλὰ μᾶλλον ἄνευ τινὸς ἐνοχλήσεως τῶ ἰδίω νόμω ἐξυπηρετῶνται· ὧνπερ μεγίστην περὶ τὸ θεῖον λατρείαν ποιουμένων, πλεῖστον ὅσον τοῖς κοινοῖς πράγμασι συνοίσειν δοκεῖ. ἔῤῥωσο, Ἀνυλῖνε τιμιώτατε καὶ ποθεινότατε ἡμῖν.
 
 ### EPISTOLA CONSTANTINI AD CAECILIANUM.( Eus. Hist. Eccl. lib. X, c. 6.) Imperator pecunias Ecclesiis donat.
 
 
-[0482C] {#pl.8.0482c}
+[482C] {#pl.8.482c}
 EPISTOLA CONSTANTINI AD CAECILIANUM.( Eus. Hist. Eccl. lib. X, c. 6.) Imperator pecunias Ecclesiis donat. 6
 
 ### Constantinus Augustus Caeciliano, episcopo Carthaginensi.
 
 
-[0481] {#pl.8.0481}
+[481] {#pl.8.481.2}
 Constantinus Augustus Caeciliano, episcopo Carthaginensi.
 
 
-[0481C] {#pl.8.0481c}
+[481C] {#pl.8.481c.2}
 Quando quidem placuit nobis ut per omnes provincias Africae, Numidiae, et utriusque Mauritaniae, certis quibusdam legitimae et sanctissimae religionis Catholicae ministris ad sumptus necessarios aliquid praeberetur; litteras dedi ad Ursum virum Perfectissimum Rationalem Africae, eique significavi ut ter mille folles tuae Gravitati numerari curaret. Tu itaque ubi praedictam quantitatem acceperis, operam dabis, ut cunctis supra memoratis juxta brevem ab Hosio ad te directum ea pecunia dividatur. Quod si forte ad meum erga vos omnes in hac parte studium explendum deesse aliquid intellexeris, incunctanter quidquid necessarium tibi videbitur, ab Heraclida Procuratore praediorum nostrorum petere debes. Nam et ipsi coram mandavi, ut si quid pecuniae Gravitas tua ab ipso postularet, absque ulla dubitatione dinumerandum tibi curaret. Et quoniam accepi quosdam non satis compositae mentis homines id agere, ut sanctissimae et Catholicae Ecclesiae populum improba atque adulterina falsitate corrumpant, scias me Anulino Proconsuli, et Patricio Vicario Praefectorum coram haec dedisse mandata, ut inter caetera hujus rei competentem curam gerant; nec si quid ejusmodi agatur, negligere ac dissimulare sustineant. Itaque si quos ejuscemodi homines in hac amentia perseverare conspexeris, absque ulla haesitatione supradictos judices adibis; idque ipsis referes, ut in eos, quemadmodum ipsis coram mandavi, animadvertant. Divinitas summi Dei multis annis te servet.
 
 ### Κωνσταντῖνος Ἄυγουστος Καικιλιανῶ, ἐπισκόπω Καρταγένης.
 
 
-[0484A] {#pl.8.0484a}
+[484A] {#pl.8.484a}
 Κωνσταντῖνος Ἄυγουστος Καικιλιανῶ, ἐπισκόπω Καρταγένης.
 
 
-[0482C] {#pl.8.0482c}
+[482C] {#pl.8.482c.2}
 Ἐπειδήπερ ἤρεσε κατὰ πάσας ἐπαρχίας, τὰς τε Ἀφρικὰς καὶ τὰς Νουμιδίας καὶ τὰς Μαυριτανίας, ῥητοῖς τισι τῶν ὐπηρετῶν τῆς ἐνθέσμου καὶ ἁγιωτάτης καθολικῆς θρησκείας, εἰς ἀναλώματα ἐπιχορηγηθῆναί τι, ἔδωκα γράμματα πρὸς Οὖρσον τὸν διασημότατον καθολικῶν τῆς Ἀφρικῆς, καὶ ἐδήλωσα αὐτῶ, ὅπως τριχιλίους φόλλεις τῆ σῆ στεῤῥότητι ἀπαριθμῆσαι φροντίση. σὺ τοίνυν ἡνίκα τὴν προδηλουμένην ποσότητα τῶν χρημάτων ὑποδεχθῆναι ποιήσεις, ἅπασι τοῖς προειρημένοις κατὰ τὸ βρεούϊον τὸ πρὸς σὲ παρὰ Ὁσίου ἀποσταλὲν, ταῦτα τὰ χρήματα διαδοθῆναι κέλευσον. εἰ δ ἄρα πρὸς τὸ συμπληρωθῆναὶ μου τὴν εἰς τοῦτο περὶ ἅπαντας αὐτοὺς προαίρεσιν, ἐνδεῖν τι καταμάθοις, παρὰ Ἡρακλεῖδα τοῦ ἐπιτρόπου τῶν ἡμετέρων κτημάτων, ἀναμφιλέκτως ὅπερ ἀναγκαῖον εἶναι καταμάθοις, αἰτῆσαι ὀφείλεις. καὶ γὰρ παρόντι αὐτῶ προσέταξα, ἵν εἴ τι ἂν χρημάτων παρ αὐτοῦ ἡ σὴ στεῤῥότης αἰτήση, ἄνευ δισταγμοῦ τινος ἀπαριθμῆσαι φροντίση. καὶ ἐπειδή ἐπυθόμην τινὰς μὴ καθεστώσης διανοίας τυγχάνοντας ἀνθρώπους, τὸν λαὸν τῆς ἁγιωτάτης καὶ καθολικῆς ἐκκλησίας φαύλη τινὶ ὑπονοθεύσει βούλεσθαι διαστρέφειν γίνωσκέ με Ἀνυλίνω ἀνθυπάτω, ἀλλὰ μὴν καὶ Πατρικίω τῶ Οὐικαρίω τῶν ἐπάρχων παροῦσι τοιαύτας ἐντολάς δεδωκέναι· ἵν ἐν τοῖς λοιποῖς ἅπασι καὶ τούτου μάλιστα τὴν φροντίδα ποιήσωνται τὴν προσήκουσαν, καὶ μὴ ἀνέχωνται περιορᾶν τοιοῦτο γινόμενον. διόπερ εἴ τινας τοιούτους ἀνθρώπους ἐν αὐτῆ τῆ μανία ἐπιμένειν κατίδοις, ἄνευ τινὸς ἀμφιβολίας τοῖς προειρημένοις δικασταῖς πρόσελθε, καὶ αὐτὸ τοῦτο προσανένεγκε, ὅπως αὐτοὺς ἐκεῖνοι, καθάπερ αὐτοῖς παροῦσιν ἐκέλευσα, ἐπιστρέψωσιν. ἡ θειότης τοῦ μεγάλου Θεοῦ σε διαφυλάξοι ἐπὶ πολλοῖς ἔτεσιν.
 
 ### ANNO DOMINI CCCXIV. EPISTOLA CONSTANTINI AD AELAFIUM.( Conc. t. I, col. 1445, ed. Col. ) Quod partes Donatistarum litigantes Arelate ad concilium convocari oporteat.
 
 
-[0483A] {#pl.8.0483a}
+[483A] {#pl.8.483a}
 ANNO DOMINI CCCXIV. EPISTOLA CONSTANTINI AD AELAFIUM.( Conc. t. I, col. 1445, ed. Col. ) Quod partes Donatistarum litigantes Arelate ad concilium convocari oporteat.
 
 
-[0483] {#pl.8.0483}
+[483] {#pl.8.483}
 Constantinus Augustus Aelafio 7 .
 
 
-[0483B] {#pl.8.0483b}
+[483B] {#pl.8.483b}
 Jam quidem antehac, cum perlatum fuisset ad scientiam meam, apud Africam nostram plures vesano furore vanis criminationibus contra se invicem super observantia sanctissimae fidei catholicae dissidere (al. discedere) coepisse, dirimendae dissensionis hujusmodi causa placuerat mihi, ut ad urbem Romam tam Caecilianus Carthaginensis episcopus, contra quem vel maxime universi saepe me convenerant, quam etiam aliqui ex his, qui ei quaedam objicienda crediderant, praesentiam sui exhiberent. Nam etiam ad supradictam urbem nostram Romam quosdam episcopos ex Galliis ire praeceperam; ut tam hi pro integritate vitae suae, atque laudabili instituto, sed et septem ejusdem communionis, quam etiam urbis Romae episcopus, atque illi qui cum iisdem cognoscerent, possent rei quae videbatur esse commota, finem debitum adhibere. Qui quidem ea quaecumque in praesentia eorum fuerunt gesta, cuncta ad scientiam meam etiam actis habitis retulerunt; verbo insuper affirmantes, quod judicium suum pro rerum fuisset aequitate depromptum, eosque potius causae obnoxios esse dicentes, qui contra Caecilianum quaedam putaverunt commovere, adeo ut istud post judicium habitum Africam ipsos remeasse perhiberent. Inde propter haec omnia probabili rerum aestimatione speraveram, quod omnibus omnino seditionibus et contentionibus, quae ab iis hominibus videbantur subito commotae, finis debitus fuisset impositus. Sed cum dictationis tuae scripta legissem, quae ad Nicasium et caeteros super iisdem simulationibus Gravitas tua mittenda crediderat, evidenter agnovi, quod neque respectum salutis suae, neque, quod est majus, Dei omnipotentis venerationem ante oculos suos velint ponere. Siquidem ea agere persistant, quae non modo ad ipsorum dedecus infamiamque pertineant, sed etiam his hominibus detrahendi dent facultatem (al. facilitatem) , qui longe ab hujusmodi sanctissima observantia sensus suos noscuntur avertere 8 . Nam id quoque te scire convenit, quod ex iisdem venerunt, asserentes quod minus dignus idem Caecilianus cultu sanctissimae (al. sincerissimae) religionis habeatur. Et contra id quod iisdem responderam, frustra eos id jactare, quippe cum res fuisset apud urbem Romam ab idoneis ac probatissimis viris episcopis terminata, obnixe ac pertinaciter respondendum aestimaverunt, quod eorum omnis causa non fuisset audita; sed potius iidem episcopi quodam loco se clausissent, et prout ipsis aptum fuerat judicassent. Quare cum haec tot et tanta nimium obnixas dissensiones protrahere perviderem, ita ut nullomodo finis iisdem dare posse videretur, nisi et Caecilianus idem, et ex his qui contra eum dissident, tres aliqui in judicium eorum, qui cum Caeciliano sentiunt consensumque debent, ad Arelatense oppidum venerint: injungendum solertiae tuae duxi, ut mox has litteras meas acceperis, cum Caecilianum supradictum, cum aliquibus ex his quos ipse delegerit (sed et de Byzacenae, Tripolitanae, Numidiarum, et Mauritaniarum provinciis, singuli quique aliquantos ex suis perducere debebunt, quos ipsi putaverint eligendos); sed etiam aliquos qui contra eumdem Caecilianum dissentiunt, data evectione publica, per Africam et Mauritaniam, inde ad Hispanias brevi tractu facias navigare. Et inde nihilominus his in singulis episcopis singulas tractorias tribuas, ut ipsi ad supradictum locum intra diem kalendarum augustarum possint pervenire, celeriter intimaturus iisdem, ut antequam proficiscantur, debeant disponere, quatenus absentibus ipsis et disciplina competens habeatur, et nulla forte seditio, vel aliquorum altercatio, quae ad maximum dedecus spectet, oriatur. De caetero plena cognitione suscepta finis adhibeatur. Quia cum praesentiam sui exhibuerint, universa quae nunc in contentione esse noscuntur, non immerito finem debent accipere maturum, ut protinus possint terminari atque componi. Nam cum apud me certum sit te quoque Dei summi esse cultorem, confiteor Gravitati tuae, quod nequaquam fas esse ducam, ut ejusmodi contentiones et altercationes dissimulentur a nobis, ex quibus forsitan commoveri possit summa divinitas, non solum contra humanum genus, sed etiam in meipsum, cujus curae nutu suo coelesti terrena omnia moderanda commisit, ut secus aliquid hactenus incitata decernat. Tunc enim revera et plenissime potero esse securus, et semper depromptissima benevolentia potentissimi Dei prosperrima et optima quaeque sperare, cum universos sensero debito cultu catholicae religionis sanctissimum Deum concordis observantia fraternitatis (al. concordi observantiae fraternitate) venerari.
 
 ### EPISTOLA CONSTANTINI AD CHRESTUM EPISCOPUM SYRACUSANUM.( Conc. t. I, col. 1446, ed. Col. )
 
 
-[0486A] {#pl.8.0486a}
+[486A] {#pl.8.486a}
 EPISTOLA CONSTANTINI AD CHRESTUM EPISCOPUM SYRACUSANUM.( Conc. t. I, col. 1446, ed. Col. ) 9
 
 
-[0485] {#pl.8.0485}
+[485] {#pl.8.485}
 Constantinus Augustus Chresto, episcopo Syracusano.
 
 
-[0485A] {#pl.8.0485a}
+[485A] {#pl.8.485a}
 Jam quidem et antea, cum quidam improbo ac perverso studio de sancti coelestisque numinis cultu et fide catholica dissidere coepissent, ad resecandas illorum hujusmodi contentiones ita constitueram, ut missis aliquot e Gallia episcopis, tum advenire jussis ab Africa iis, qui diversarum partium erant, atque obnixius inter se, pertinaciusque contendebant, praesente insuper Romano episcopo, posset id omne, quod commotum videbatur, praesentibus ipsis accurata disceptatione componi. Sed quia nonnulli, ut fere fit, suae ipsorum salutis, et reverentiae, quae sanctissimae fidei debetur, obliti, privatas adhuc simultates exercere non cessant, dum prolato jam judicio acquiescere nolunt, causanturque a paucis videlicet dictas sententias fuisse, atque hos ipsos non omnibus quae inquiri ante oportebat, diligenter examinatis, ad depromendum judicium praepropere festinanterque processisse. Quo fit, ut et ipsi, quos fraternum et concordem animorum consensum retinere par erat, turpi aut nefaria potius dissensione discrepent, et aversis a sanctissima religione hominibus ludibrii occasionem praebeant. Propterea mihi sedulo providendum fuit, ut haec quae post judicium prolatum se dari voluntario assensu debuerant, vel nunc tandem multis praesentibus exitum sortiantur. Quoniam ergo plurimos ex diversis compluribus locis episcopos in Arelatensium oppido ad kalendas augusti convenire praecepimus, tibi etiam per litteras significandum duximus, ut accepto a clarissimo viro Latroniano correctore Siciliae publico vehiculo, cum duobus aliis secundae sedis, quos ipse deligendos judicaveris, tribusque una famulis, qui vobis in via ministrent, adscitis, designatum in locum ad diem praedictam te conferas: ut per gravitatem tuam, et caeterorum qui conventuri sunt, unanimem conspirantemque prudentiam, dissidium hoc, quod male hactenus per foedas quasdam contentiones perseverat, omnibus auditis, quae ab iis qui inter se nunc dissident, quosque pariter adesse jussimus, in medium proferentur, ad debitam religionem et fidem, fraternamque concordiam, vel sero tandem revocari queat. Incolumem te Deus omnipotens multis annis custodiat.
 
 
-[0485D] {#pl.8.0485d}
+[485D] {#pl.8.485d}
 Κωνσταντῖνος Σεβαστὸς Χρέστω, ἐπισκόπω Συρακουσίων.
 
 
-[0486A] {#pl.8.0486a}
+[486A] {#pl.8.486a.2}
 Ἤδη μὲν πρότερόν τε ὁ φαύλως καὶ ἐνδιαστρόφως τινὲς περὶ τῆς θρησκείς τῆς ἁγίας καὶ ἐπουρανίου δυνάμεως καὶ τῆς αἵρέσεως τῆς καθολικῆς ἀποδιΐστασθαι ἤρξαντο, ἐπιτέμνεσθαι βουληθεὶς τὰς τοιαύτας αὐτῶν φιλονεικίας, οὕτω διετετυπώκειν, ὥστε ἀποσταλέντων ἀπὸ τῆς Γαλλίας τινῶν ἐπισκόπων, ἀλλὰ μὴν καὶ τῶν κληθέντων ἀπό τῆς Ἀφρικῆς τῶν ἐξ ἐναντίας μοίρας καταλληλως ἐνστατικῶς καὶ ἐπιμόνως διαγωνιζομένων. παρόντος τὲ καὶ τοῦ τῆς Ῥώμης ἐπισκόπου, τοῦτο ὅπερ ἐδόκει κικινῆσθαι, δυνηθῆ ὑπὸ τῆς παρουσίας αὐτῶν μετὰ πάσης ἐπιμελοῦς διακρίσεως, κατορθώσεως τυχεῖν. ἀλλ ἐπειδὴ, ὡς συμβαίνει, ἐπιλοθόμενοί τινες καὶ τῆς σωτηρίας τῆς ἰδίας, καὶ τοῦ σεβάσματος τοῦ ὀφειλομένου τῆ ἁγιωτάτη αἱρὲσει, ἔτι καὶ νῦν τὰς ἰδίας ἔχθρας παρατείνειν οὐ παύονται, μὴ βουλόμενοι τῆ ἤδη ἐξενεχθείση κρίσει συντίθεσθαι, καὶ διοριζόμενοι ὅτι δὴ ἄρα ὀλίγοι τινὲς τὰς γνώμας καὶ τὰς ἀποφάσεις ἑαυτῶν ἐξήνεγκαν, ἢ καὶ μὴ πρότερον ἁπάντων τῶν ὀφειλόντων ζητηθῆναι ἀκριβῶς ἐξετασθέντων, πρὸς τὸ τὴν κρίσιν ἐξενέγκαι πάνυ ταχέως καὶ ὀξέως ἔσπευσαν· ἔκ τε τούτῶν ἁπάντων συμβαίνει γενέσθαι, τὸ καὶ τούτους αὐτοὺς ἀδελφικὴν καὶ ὁμόφρονα ὀφείλοντας ἔχειν ὁμοψυχίαν, αἲσχρῶς, μᾶλλον δὲ μυσαρῶς ἀλλήλων ἀποδιεστάναι· καὶ τοῖς ἀνθρώποις τοῖς ἀλλοτρίας ἔχουσι τὰς ψυχὰς ἀπὸ τῆς ἁγιωτάτης θρησκείας, ταύτην πρόφασιν χλεύης διδόναι· ὅθεν προνοητέον μοι ἐγένετο, ὅπως τοῦτο ὅπερ ἐχρῆν μετὰ τὴν ἐξενεχθεῖσαν ἤδη κρίσιν, αὐθαιρέτω συγκαταθέσει πεπαῦσθαι; κἂν νῦν ποτε δυνηθῆ πολλῶν παρόντων τέλους τυχεῖν. ἐπειδὴ τοίνυν πλείστους ἐκ διαφόρων καὶ ἀμυθήτων τόπων ἐπισκόπους εἰς τὴν Ἀρεταλησίων πόλιν εἴσω Καλανδῶν Αὐγούστων συνελθεῖν ἐκελεύσαμεν. καί σοι γράψαι ἐνομίσαμεν, ἵνα λαβὼν παρὰ τοῦ λαμπροτάτου Λατρωνιανοῦ τοῦ κοῤῥήκτορος Σικελίας δημόσιον ὂχημα, συζεύξας σεαυτῶ καὶ δύο γέ τινας τῶν ἐκ τοῦ δευτέρου θρόνου οὓς ἂν σὺ αὐτός ἐπιλέξασθαι κρίνης, ἀλλὰ μὴν καὶ τρεῖς παῖδας τοὺς δυνησομένους ὑμῖν κατὰ τὴν ὀδὸν ὑπηρετήσασθαι παραλαβὼν, εἴσω τῆς αὐτῆς ἡμέρας ἐπὶ τῶ προειρημένω τόπω ἀπάντησον· ὡς ἂν διά τε τῆς σῆς στεῤῥότητος, καὶ διὰ τῆς λοιπῆς τῶν συνιόντων ὁμοψύχου καὶ ὁμόφρονος συνέσεως, καὶ τοῦτο ὄπερ ἄχρι τοῦ δεῦρο φαύλως δι αἰσχράς τινας ζυγομαχίας παραμεμένηκεν, ἀκουσθέντων πάντων τῶν μελλόντων λεχθὴσεσθαι παρὰ τῶν νῦν ἀπ ἀλλήλων διεστῶτων, οὓσπερ ὁμοίως παρεῖναι ἐκελεύσαμεν, δυνηθῆ εἰς τὴν ὀφειλομένην θρησκείαν καὶ πίστιν, ἀδελφικήν τε ὁμόνοιαν, κἂν βραδέως ἀνακληθῆναι. ὑγιαίνοντά σε ὁ Θεὸς ὁ παντοκράτωρ διαφυλάξοι ἐπὶ πολλοῖς ἔτεσιν.
 
 ### Alterum exemplum epistolae Constantini imperatoris ad Chrestum, qua alteram episcoporum synodum fieri jubet, ut omnis episcoporum dissensio tollatur.
 
 
-[0486D] {#pl.8.0486d}
+[486D] {#pl.8.486d}
 Alterum exemplum epistolae Constantini imperatoris ad Chrestum, qua alteram episcoporum synodum fieri jubet, ut omnis episcoporum dissensio tollatur.
 
 
-[0485] {#pl.8.0485}
+[485] {#pl.8.485.2}
 Constantinus Augustus Chresto Syracusanorum episcopo. Jam quidem antea cum nonnulli pravo ac perverso animo a sancta religione coelestique virtute et ab Ecclesiae catholicae sententia dissidere coepissent, hujusmodi eorum contentionem praecidere cupiens ita constitueram, ut missis e Gallia quibusdam episcopis; accitis etiam ex Africa iis qui duas in partes divisi, pertinaciter inter se atque obstinate contendunt; praesente quoque Romanae urbis episcopo, id quod commotum fuisse videbatur, sub horum praesentia posset diligentissima examinatione componi. Sed quoniam nonnulli, ut fere sit, et propriae salutis et venerationis quae sanctissimae fidei debetur obliti, privatas adhuc simultates prorogare non cessant: prolatae jam sententiae acquiescere nolentes, asserentesque paucos admodum episcopos sententiam tulisse, qui nec omnibus quae prius inquiri oportebat diligenter excussis, ad depromendum judicium properanter accessissent. Unde fit ut et ipsi quos concordi ac fraterno inter se animo esse decuerat, turpi seu potius detestanda secessione dissideant; et iis hominibus qui a sanctissima religione alieno sunt animo, subsannandi occasio praebeatur. Idcirco mihi sedulo providendum fuit, ut haec quae post depromptum judicium voluntaria assensione jam finita esse debuerant, nunc tandem multorum interventu finem possint accipere. Quoniam igitur plurimos ex diversis ac prope infinitis locis episcopos in urbem Arelatensem intra Kalendas Augusti jussimus convenire: tibi quoque scribendum esse censuimus, ut accepto publico vehiculo a viro clarissimo Latroniano correctore Siciliae, adjunctis tibi duobus secundi ordinis quos tu eligendos putaveris, tribus item servulis qui in itinere vobis ministrare possint, intra eumdem diem ad praedictum locum occurras; quod tum per tuam Gravitatem, tum per caeterorum in unum coeuntium unanimem concordemque solertiam controversia haec quae per foedissimam altercationem ad hoc usque temporis perduravit, auditis omnibus eorum qui nunc inter se dissident, quos etiam adesse jussimus, allegationibus, ad congruam religionis et fidei observantiam fraternamque concordiam tandem aliquando possit revocari. Incolumem te Deus omnipotens diutissime servet.
 
 ### EPISTOLA CONSTANTINI AD EPISCOPOS POST CONCILIUM ARELATENSE.( Conc. t. I, col. 1454, ed. Col. )
 
 
-[0488B] {#pl.8.0488b}
+[488B] {#pl.8.488b}
 EPISTOLA CONSTANTINI AD EPISCOPOS POST CONCILIUM ARELATENSE.( Conc. t. I, col. 1454, ed. Col. ) 10
 
 
-[0487] {#pl.8.0487}
+[487] {#pl.8.487}
 Constantinus Augustus episcopis catholicis charissimis fratribus, salutem.
 
 
-[0487B] {#pl.8.0487b}
+[487B] {#pl.8.487b}
 Aeterna, religiosa et incomprehensibilis pietas Dei nostri nequaquam permittit humanam conditionem diutius in tenebris oberrare, neque patitur exosas quorumdam voluntates usque in tantum pervadere, ut non suis praeclarissimis luminibus denuo pandens iter salutare, eas det ad regulam justitiae converti. Habeo quippe cognitum ( in ms. ejusdem), multis exemplis: haec eadem ex meipso metior. Fuerunt enim in me primitus, quae justitia carere videbantur, nec ulla putabam videre supernam potentiam, quae intra secreta pectoris mei gererem. Equidem haec, ut dixi, aequam ( in ms. quam) fortunam debuerunt sortiti, scilicet omnibus malis redundantem: sed Deus omnipotens in coelis per saecula residens, tribuit quod non merebar. Certe jam neque dici, neque enumerari possunt ea, quae coelesti sua in me famulum suum benevolentia concessit, sanctissimi antistites Christi Salvatoris fratres charissimi. Gaudeo igitur equidem specialiter, gaudeo quod tandem habita justissima dijudicatione, eos ad meliorem spem fortunamque revocastis, quos malignitas diaboli videbatur a praeclarissima luce legis Catholicae miserabili sua persuasione avertisse. O vere victrix providentia Christi Salvatoris! ut etiam his consuleret, qui jam desciscentes a veritate, quodam modo adversus ipsum arma inducentes gentibus se copulaverunt: quia si ( in ms. sic) vel nunc vera ( in ms. mera) fide voluerint obsequia sanctissimae legi deferre, intelligere poterunt quantum sibi nutu Dei sit provisum. Et hoc quidem, sanctissimi fratres, sperabam etiam in eis, quibus ingenita est maxima durities animi, posse reprehendi; sed non profuit apud eos recta dijudicatio, neque in eorum sensus ingressa est divinitas propitia. Revera enim non immerito ab his procul abscesserit Christi clementia, in quibus manifesta luce claret ( in ms. clarent) hujusmodi esse, ut eos etiam a caelesti provisione exosos cernamus: quae in ipsos tanta vesania perseverat, cum incredibili ( in ms. incredibilia) arrogantia persuadeant ( in ms. persuadendum) sibi, quae nec dici, nec audiri fas est, desciscentes a recto judicio dato, quo coelesti provisione meum judicium eos comperi postulare: quae vis malignitatis in eorumdem pectoribus perseverat. Quoties a me jam ipso ( in ms. ipsum) improbissimis additionibus suis sunt condigna responsione oppressi? qui utique si hoc ante oculos habere voluissent, minime hoc ipsum interposuissent. Meum judicium postulant, qui ipse judicium Christi expecto. Dico enim, ut se veritas habet, sacerdotum judicium ita debet haberi, ac si ipse Dominus residens judicet. Nihil enim licet his aliud sentire, vel aliud judicare, nisi quod Christi magisterio sunt edocti. Quid igitur sentiunt maligni homines, officia, ut vere dixi, diaboli? Perquirunt saecularia, relinquentes coelestia. O rabida furoris audacia! sicut in causis gentilium fieri solet, appellationem interposuerunt. Equidem gentes minora interdum judicia refugientes, ubi justitia cito deprehendi ( f. reprehendi) potest, magis ad majora judicia auctoritate interposita ad appellationem se conferre sunt solitae. Quid hi detractores legis, qui renuentes coeleste judicium, meum putaverunt postulandum, sic sentire de Christo salvatore? Ecce jam proditores, ecce sine ulla acriori disquisitione, ipsi per semet prodiderunt facinora sua. Quae ab ipsis sentitur humanitas, qui in ipso Deo immanes prosilierunt? Equidem, fratres carissimi, licet haec in ipsis videantur deprehensa, nihilominus vos, qui Domini salvatoris sequimini viam, patientiam adhibete, data his iisdem videritis perseverare, protinus cum his quos Dominus dignos cultui suo judicavit, proficiscimini, et redite ad proprias sedes, meique mementote, ut mei Salvator noster semper misereatur. Caeterum direxi meos homines, qui eosdem infandos deceptores religionis protinus ad comitatum meum perducant, ut ibi degant, ibi sibi mortem pejus pervideant. Dedi quoque litteras competentes ad eum, qui vicariam praefecturam per Africam tuetur, ut quotquot hujus insaniae similes invenerit, statim eos ad comitatum meum dirigat, ne ulterius sub tanta claritate Dei nostri ea ab ipsis fiant, quae maximam iracundiam coelestis providentiae possint incitare. Incolumes vos Deus omnipotens tribuat votis meis et vestris per saecula, fratres carissimi.
 
 ### EPISTOLA CONSTANTINI ET LICINII AD PROBIANUM.( Bal. Misc., t. I, p. 21.)
 
 
-[0490A] {#pl.8.0490a}
+[490A] {#pl.8.490a}
 EPISTOLA CONSTANTINI ET LICINII AD PROBIANUM.( Bal. Misc., t. I, p. 21.)
 
 
-[0489] {#pl.8.0489}
+[489] {#pl.8.489}
 Imperotores Caesares Flarius Constantinus Maximus et Valerius Licinianus Licinius Probiano proconsuli Africae.
 
 
-[0489A] {#pl.8.0489a}
+[489A] {#pl.8.489a}
 Aelianus, praedecessor tuus, merito, dum vir perfectissimus Verus (Verinus) vicarius praefectorum tunc per Africam nostram incommoda valetudine teneretur, ejusdem partibus functus, inter caetera etiam id negotium vel invidiam, quae de Caeciliano episcopo Ecclesiae catholicae videtur esse commota, ad examen suum atque jussionem credidit esse revocandam. Etenim cum jam Superium centurionem, et Caecilianum magistratum Aptungitanorum, et Saturninum (Saturianum) excuratorem, et Calibium juniorem ejusdem civitatis curatorem, atque Solonem servum publicum suprascriptae civitatis praesentes esse fecisset, audientiam praebuit competentem, adeo ut cum Caeciliano fuisset objectum quod a Felice eidem episcopatus videretur esse delatus, cui divinarum scripturarum proditio atque exustio videretur objecta, innocentem de eo Felicem fuisse constiterit. Denique cum Maximus (supra Apronianus) Ingentium Decurionem Ziquensium civitatis epistolam Caeciliani exduumviri falsasse contenderet, eumdem ipsum Ingentium suspensum, actis quae suberant, pervidimus, et ideo minime tortum quod se Decurionem Ziquensium civitatis asseveraverit. Unde volumus ut eumdem ipsum Ingentium sub idonea prosecutione ad comitatum meum Constantini Augusti mittas, ut illis qui in praesentiarum agunt, atque diuturnis diebus interpellare non desinunt, audientibus et coram assistentibus apparere et intimari possit frustra eos Caeciliano episcopo invidiam comparare atque adversus eum violenter insurgere voluisse. Ita enim fiet ut omissis, sicut oportet, ejusmodi contentionibus, populus sine dissensione aliqua religioni propriae cum debita veneratione deserviat.
 
 ### EPISTOLA CONSTANTINI AD EPISCOPOS DONATISTAS.( Conc. t. I, col. 1431, ed. Col. ) Illos Brixiam ad pacem componendam convocat.
 
 
-[0490B] {#pl.8.0490b}
+[490B] {#pl.8.490b}
 EPISTOLA CONSTANTINI AD EPISCOPOS DONATISTAS.( Conc. t. I, col. 1431, ed. Col. ) Illos Brixiam ad pacem componendam convocat.
 
 
-[0489] {#pl.8.0489}
+[489] {#pl.8.489.2}
 Constantinus Augustus, episcopis.
 
 
-[0489C] {#pl.8.0489c}
+[489C] {#pl.8.489c}
 Ante paucos quidem dies, juxta postulatum vestrum, hoc mihi placuerat, ut ad Africam reverteremini, ut illic omnis causa, quae vobis adversus Caecilianum competere videtur, ab amicis meis, quos elegissem, cognosceretur, atque finem debitum reciperet. Verum diu mihi cogitanti, et in animo meo non immerito volventi, id potissimum visum est, ut quoniam scio quosdam ex vestris turbulentos satis, et obstinato animo rectum judicium et integrae veritatis rationem minime respicere, ac per hoc venire forsitan, ut si ibidem cognoscatur, non ut condecet, et veritatis ratio expostulat, res finem accipiat atque aliquid tale eveniat nimia vestra obstinatione, quod et divinitati coelesti displiceat, et existimationi meae, quam semper illibatam cupio perseverare, plurimum impediat: placuit mihi (sicut dixi) ut Caecilianus juxta prius tractatum huc potius veniat, quem credo juxta litteras meas mox adfuturum. Polliceor autem vobis, quod si praesente ipso de uno tantum crimine vel facinore ejus per vosmetipsos aliquid probaveritis, id apud me sit, ac si universa quae intenditis probata esse videantur. Deus omnipotens perpetuam tribuat securitatem.
 
 ### EPISTOLA CONSTANTINI AD CELSUM.( Conc. t. I, col. 1471, ed. Col. )
 
 
-[0490C] {#pl.8.0490c}
+[490C] {#pl.8.490c}
 EPISTOLA CONSTANTINI AD CELSUM.( Conc. t. I, col. 1471, ed. Col. )
 
 
-[0489] {#pl.8.0489}
+[489] {#pl.8.489.3}
 Perseverare Menalium eum quam jamdudum susceperat insania caeterosque qui a veritate Dei digressi errori se pravissimo dederunt proxima etiam tuae gravitatis scripta testata sunt, quibus inhaerentem te jussioni nostrae, de merito seditionis ipsorum, eoque tumultu quem apparabant, inhibitum esse memorasti, frater carissime. Unde quoniam ex eo patuit ipsos nefarias res cogitasse, quod cum statuissem inter ipsos et Caecilianum plenissime super allegationibus diversis requirere, praesentiae meae susceptam fugam subtrahere laboraverunt, hoc ipso turpissimo facto confessi ad ea se redire properare, quae et antea fecerant et nunc agere perseverant: at cum constet minime unumquemque propria penitus delicta lucrari, etiamsi paulisper eorum fuerit coercitio dilata, mandandum gravitati tuae duxi, ut interim quidem eosdem omittas, et dissimulandum super ipsos esse cognoscas. Verum lecta hac epistola, tam Caeciliano quam iisdem palam facias, quod cum favente pietate divina Africam venero, plenissime universis tam Caeciliano, quam his qui contra eum agere videntur lecto dilucido judicio demonstraturus sum, quae et qualis summae divinitati sit adhibenda veneratio, et cujusmodi cultu delectari videatur, adhibito etiam diligenti examine, ea quae nunc aliqui exinde illecebris mentis ignorantiaeque occultare se putant, plenissime sum reperturus atque in lucem facturus venire. Easdem personas quae res istius modi concitant faciuntque, ut non cum ea qua oportet veneratione summus Deus colatur, perdam atque discutiam. Cumque satis clareat neminem posse beatitudines martyris eo genere conquirere, quod alienum a veritate religionis et incongruum esse videatur eos, quos contra fas et religionem ipsam recognovero reosque violentes competentis venerationis deprehendero, sine ulla dubitatione insaniae obstinationisque temerariae faciam merita exitia persolvere. Scire itaque pro certo quae habere debeant, ad plenissimam fidem salute etiam teste invocata, quod tam super plebe quam super clericis his qui primi sunt, sum diligentissime quaesiturus, idque judicaturus quod verissimum et religiosissimum esse manifestum sit: demonstraturus etiam iisdem, qui et qualis divinitati cultus adhibendus sit. Nam nequaquam me aliter maximum reatum effugere posse credo, quam ut hoc, quod improbe fit, minime existimem dissimulandum: cum nihil potius a me agi pro instituto meo ipsiusque principis munere oporteat, quam ut discussis erroribus omnibusque temeritatibus amputatis, veram religionem universos concordemque simplicitatem atque meritam omnipotenti Deo culturam praesentare perficiam.
 
 ### FRAGMENTUM EPISTOLAE CONSTANTINI AD EUMALIUM VICARIUM.( Aug. lib. III, contra Cresconium. )
 
 
-[0492A] {#pl.8.0492a}
+[492A] {#pl.8.492a}
 FRAGMENTUM EPISTOLAE CONSTANTINI AD EUMALIUM VICARIUM.( Aug. lib. III, contra Cresconium. )
 
 
-[0491] {#pl.8.0491}
+[491] {#pl.8.491}
 In quo pervidi Caecilianum virum omni innocentia praeditum, ac debita religionis suae officia servantem, eique ita ut oportuit servientem, nec ullum in eo crimen reperiri potuisse, eidem apparuit, sicut absenti fuerat adversariorum suorum simulatione compositum.
 
 ### EPISTOLA CONSTANTINI AD CATHOLICAM.( Conc. I, col. 1472, ed. Col. )
 
 
-[0492B] {#pl.8.0492b}
+[492B] {#pl.8.492b}
 EPISTOLA CONSTANTINI AD CATHOLICAM.( Conc. I, col. 1472, ed. Col. )
 
 
-[0491] {#pl.8.0491}
+[491] {#pl.8.491.2}
 Constantinus imperator ad episcopos et plebem Africae, ut Donatistas tolerent.
 
 
-[0491B] {#pl.8.0491b}
+[491B] {#pl.8.491b}
 Quod fides debuit, quantum prudentia valuit, prout puritas potuit, tentasse me per omnia humanitatis et moderationis officia optime scitis, ut juxta magisteria legis nostrae, pax illa sanctissimae fraternitatis, cujus gratiam Deus summus famulorum suorum pectoribus immiscuit, stabilita per omnem concordiam teneretur. Sed quia vim illam sceleris infusi, paucorum licet, sensibus pervicaciter inhaerentem, intentionis nostrae ratio non potuit edomare, favente adhuc sibi huic nequitiae patrocinio, ut extorqueri sibi omnino non sinerent, in quo se deliquisse gauderent. Spectandum nobis est, dum totum hoc per paucos sedit, in populum omnipotentis Dei misericordia mitigetur. Inde enim remedium sperare debemus, cum omnia bona vota et facta referuntur. Verum dum caelestis medicina procedat, hactenus sunt consilia nostra moderanda, ut patientiam percolamus, et quidquid insolentia illorum pro consuetudine intemperantiae tentat aut facit, id totum tranquillitatis virtute toleremus. Nihil ex reciproco reponatur injuriae; vindictam enim, quam Deo servare debemus, insipientis est manibus usurpare: maxime cum debeat fides nostra confidere, quidquid ab hujusmodi hominum furore patietur, martyrii gratia apud Deum esse valiturum. Quid est enim aliud in hoc saeculo in nomine Dei vincere, quam inconditos hominum impetus quietae legis populum lacessentes, constanti pectore sustinere? Quod si observaverit vestra sinceritas, cito videbitis per gratiam summae divinitatis, ut languescentibus eorum institutis vel moribus, qui se miserrimae contentionis vexillarios praebent, sciant omnes non debere se paucorum persuasione pereuntes sempiterno letho dare, quo possint poenitentiae gratia, semper vitae aeternae, correctis erroribus suis, integrari. Valete voto communi per saecula jubente Deo, fratres carissimi.
 
 ### ANNO DOMINI CCCXXIII. EPISTOLA CONSTANTINI AD EUSEBIUM PRIMA.( Eus., Vita Const., lib. II, c. 46.) De Aedificatione et Restauratione Ecclesiarum.
 
 
-[0492C] {#pl.8.0492c}
+[492C] {#pl.8.492c}
 ANNO DOMINI CCCXXIII. EPISTOLA CONSTANTINI AD EUSEBIUM PRIMA.( Eus., Vita Const., lib. II, c. 46.) De Aedificatione et Restauratione Ecclesiarum. 11
 
 
-[0491] {#pl.8.0491}
+[491] {#pl.8.491.3}
 Cum usque ad hanc diem impia praesumptio et tyrannica violentia ministros Servatoris nostri sit persecuta, pro certo habeo planeque mihi ipse persuadeo omnium ecclesiarum aedificia, aut per incuriam corrupta, aut prae metu ingruentis temporum iniquitatis minus honorifice exculta esse, Eusebi, frater carissime. Nunc vero cum libertas restituta sit, et draco ille providentia quidem Dei optimi maximi, ministerio autem nostro a reipublicae administratione submotus, equidem existimo divinam potentiam omnibus clarissime innotuisse; et eos qui seu metu seu incredulitate aliquid peccaverunt, agnito illo qui vere est, ad rectam ac veram vivendi rationem esse redituros. Quotquot igitur ecclesiis aut ipse praees, aut alios in singulis locis praesidentes episcopos et presbyteros ac diaconos nosti. cunctos admone, ut in opera ecclesiarum omni studio ac diligentia incumbant: quo aut reparentur quae adhuc manent, aut augeantur in majus: aut sicubi usus postulaverit, nova aedificentur. Quaecumque autem necessaria fuerint, et ipse, et reliqui alii tuo interventu, tum a praesidibus provinciarum petent, tum ab officio praefecturae praetorianae. His enim per litteras praeceptum est, ut omni diligentia iis quae tua sanctitas dixerit obsequantur. Divinitas te servet, frater carissime. Et hujusmodi quidem epistolae per singulas provincias ad ecclesiarum antistites sunt missae. Rectoribus quoque provinciarum mandatum est, ut his convenientia exsequerentur. Adeoque cum summa celeritate, legis praecepta opere ipso adimplebantur.
 
 
-[0494B] {#pl.8.0494b}
+[494B] {#pl.8.494b}
 12 Ἕως τοῦ παρόντος χρόνου τῆς ἀνοσίου βουλήσεως καὶ τυραννίδος τοὺς ὑπηρέτας τοὺς τοῦ Σωτῆρος διωκούσης, πεπίστευκα καὶ ἀκριβῶς ἐμαυτὸν πέπεικα, πασῶν τῶν ἐκκλησιῶν τὰ ἔργα ἢ ὑπὸ ἀμελείας διεφθάρθαι, ἢ φόβω τῆς ἐπικειμένης ἀδικίας μὴ ἀξίως γεγενῆσθαι, ἀδελφὲ προσφιλέστατε. νυνὶ δὲ τῆς ἐλευθερίας ἀποδοθείσης, καὶ τοῦ δράκοντος ἐκείνου ἀπὸ τῆς τῶν κοινῶν διοικήσεως, τοῦ Θεοῦ τοῦ μεγίστου προνοία, ἡμετέρα δ ὑπηρεσία ἐκ διωχθέντος, ἡγοῦμαι καὶ πᾶσι φανερὰν γεγενῆσθαι τὴν θείαν δύναμιν. καὶ τοὺς ἢ φόω ἢ ἀπιστία ἁμαρτήμασί τισι περιπεσόντας, ἐπιγνόντας τὸ ὄντως ὂν, ἥξειν ἐπὶ τὴν ἀληθῆ καὶ ὀρθὴν τοῦ βίου κατάστασιν. ὅσων τοίνυν ἢ αὐτὸς προΐστασαι ἐκκλησιῶν, ἢ ἄλλους τοὺς κατὰ τόπον προισταμένους Ἐπισκόπους, Πρεσβυτέρους τε ἢ Διακόνους οἶσθα, ὑπόμνησον σπουδάζειν περὶ τὰ ἔργα τῶν ἐκκλησιῶν. καὶ ἢ ἐπανορθοῦσθαι τὰ ὄντα, ἢ εἰς μείζονα αὔξειν, ἢ ἔνθα ἂν χρεία ἀπαιτη, καινὰ ποιεῖν. αἰτήσεις δὲ καὶ αὐτὸς, καὶ διὰ σοῦ οἱ λοιποὶ τὰ ἀναγκαῖα παρά τε τῶν ἡγεμόνων, καὶ τῆς ἐπαρχικῆς τάξεως. τούτοις γὰρ ἐπεστάλθη, πάση προθυμία ἐξυπηρετήσασθαι τοῖς ὑπὸ τῆς σῆς ὁσιότητος λεγομένοις.ὁ Θεός σε διαφυλάξοι ἀδελφὲ ἀγαπητὲ. Ταῦτα μὲν οὖν καθ ἕκαστον ἔθνος ἐγράφετο τοῖς τῶν ἐκκλησιῶν προεστῶσι. τὰ ἀκόλουθά τε τούτοις πράττειν οἱ τῶν ἐθνῶν ἡγεμόνες ἑκελεύοντο. σὺν πολλῶ τε τάχει, δι ἔργων ἐχώρει τὰ νενομοθετεμένα.
 
 ### EPISTOLA CONSTANTINI AD ALEXANDRUM EPISCOPUM ET ARIUM PRESBYTERUM.( Euseb. Vit. Const. lib. II, c. 64-72.)
 
 
-[0494A] {#pl.8.0494a}
+[494A] {#pl.8.494a}
 EPISTOLA CONSTANTINI AD ALEXANDRUM EPISCOPUM ET ARIUM PRESBYTERUM.( Euseb. Vit. Const. lib. II, c. 64-72.) 13
 
 
-[0493] {#pl.8.0493}
+[493] {#pl.8.493}
 Victor Constantinus maximus Augustus Alexandro et Ario.
 
 
-[0493B] {#pl.8.0493b}
+[493B] {#pl.8.493b}
 I. Duabus me causis impulsum fuisse ad earum rerum quas gessi ministerium obeundum, ipse conatuum meorum adjutor et servator omnium mihi testis est Deus.
 Νικητὴς Κωνσταντῖνος Μέγιστος Σεβαστὸς, Ἀλεξάνδρω καὶ Ἀρείω.
 
 
-[0494B] {#pl.8.0494b}
+[494B] {#pl.8.494b.2}
 I. Διπλῆν μοι γεγενῆσθαι πρόφασιν τούτων ὧν ἔργω τὴν χρείαν ὑπέστην, αὐτὸν ὡς εἰκὸς τὸν τῶν ἐμῶν ἐγχειρημάτων βοηθὸν καὶ Σωτῆρα τῶν ὅλων Θεὸν, ποιοῦμαι μάρτυρα.
 Quod pro pace continue satagebat.
 
 
-[0493] {#pl.8.0493}
+[493] {#pl.8.493.2}
 II. Nam primum quidem omnium gentium inolitam de Deo opinionem in unam quasi habitudinem ac formam compingere propositum fuit, deinde vero corpus orbis terrarum quasi gravi quodam morbo tyrannidis oppressum, in pristinam valetudinem restituere. Quae cum mihi instar scopi proposuissem, alterum quidem arcano cogitationis oculo inquirebam, alterum vero bellica vi atque potentia perficere conabar. Quippe intelligebam, si communem inter omnes Dei cultores concordiam, sicut mihi in votis erat, stabilire potuissem, fore ut reipublicae administratio mutationem piis omnium sensibus congruentem nancisceretur.
 
 
-[0493C] {#pl.8.0493c}
+[493C] {#pl.8.493c}
 II. Πρῶτον μὲν γὰρ τὴν ἁπάντων τῶν ἐθνῶν περὶ τὸ θεῖον πρόθεσιν, ὡς μίαν ἕξεως σύστασιν ἑνῶσαι· δεύτερον δὲ, τὸ τῆς κοινῆς οἰκουμένης σῶμα καθάπερ χαλεπῶ τινι νοσήματι πάσχον κακῶς, διορθώσασθαι προυθυμήθην. ἃ δὴ προσκοπῶν, ἕτερον μὲν ἀποῤῥήτω διανοίας ὀφθαλμῶ συνελογιζόμην, ἕτερον, δὲ τῆ τῆς στρατιωτικῆς χειρὸς ἐξουσία κατορθοῦν ἐπειρώμην· εἰδὼς ὡς εἰ κοινὴν ἅπασι τοῖς τοῦ Θεοῦ θεράπουσιν ἐπ εὐχαῖς ταῖς ἐμαῖς ὁμόνοιαν καταστήσαιμι, καὶ ἡ τῶν δημοσίων πραγμάτων χρεία σύνδρομον ταῖς ἀπάντων εὐσεβέσι γνώμαις τὴν μεταβολὴν καρπώσεται.
 
 
-[0494C] {#pl.8.0494c}
+[494C] {#pl.8.494c}
 Quomodo quaestiones in Africa excitatas compressit.
 
 
-[0495] {#pl.8.0495}
+[495] {#pl.8.495}
 III. Itaque cum intolerabilis quaedam insania totam Africam corripuisset, ob quosdam qui temeraria levitate religionem populorum in varias sectas discindere ausi fuerant, hunc ego morbum sedare cupiens, nullum aliud remedium ad ejus curationem idoneum reperiebam, quam ut communi hoste generis humani e medio sublato, qui sacrosanctis Synodis vestris impiam suam sententiam ac jussionem opposuerat, quosdam vestrum ad sarciendam inter dissidentes concordiam ministros atque adjutores mitterem.
 
 
-[0496A] {#pl.8.0496a}
+[496A] {#pl.8.496a}
 III. Μανίας γὰρ δήπουθεν οὐκ ἀνεκτῆς ἅπασαν τὴν Ἀφρικὴν ἐπιλαβούσης, καὶ διὰ τοὺς ἀβούλω κουφότητι τὴν τῶν δήμων θρησκείαν εἰς διαφόρους αἱρέσεις σχίσαι τετολμηκότας, ταύτην ἐγὼ τὴν νόσον καταστεῖλαι βουληθεὶς, οὐδε μίαν ἑτέραν ἀρκοῦσαν τῶ πράγματι θερατείαν εὕρισκον, ἢ εἰ τὸν κοινὸν τῆς οἰκουμένης ἐχθρὸν ἐξελὼν, ὃς ταῖς ἱεραῖς ὑμῶν συνόδοις τὴν ἀθέμιστον ἑαυτοῦ γνώμην ἀντέστησεν, ἐνίους ὑμῶν πρὸς τὴν τῶν πρὸς ἀλλήλους διχονοούντων ὁμόνοιαν βοηθοὺς ἀποστείλαιμι.
 
 
-[0495A] {#pl.8.0495a}
+[495A] {#pl.8.495a}
 Quod religio ab Orientis partibus coeperit.
 
 
-[0495] {#pl.8.0495}
+[495] {#pl.8.495.2}
 IV. Nam quoniam veri luminis vis, et lex sacrosanctae religionis, Dei beneficio ex sinu (ut ita dicam) Orientis edita, universum simul terrarum orbem sacris radiis illustraverat, non sine causa vos cunctarum gentium salutis auctores ac duces fore confidens, et mentis affectu et oculorum acie exquirere laborabam. Statim igitur post magnam illam victoriam et post certissimum de hostibus triumphum, ante omnia illud rursus scrutari constitueram, quod praecipuum et maximi momenti esse judicabam.
 
 
-[0496B] {#pl.8.0496b}
+[496B] {#pl.8.496b}
 IV. Ἐπειδὴ γὰρ ἡ τοῦ φωτὸς δὺναμις, καὶ ὁ τῆς ἱερᾶς θρησκείας νόμος, ὑπὸ τῆς τοῦ κρείττονος εὐεργεσίας, οἷον ἔκ τινων τῆς ἀνατολῆς κόλπων ἐκδοθεὶς, ἅπασαν ὁμοῦ τὴν οἰκουμένην ἱερῶ λαμπτῆρι κατήστραψεν, εἰκότως ὑμᾶς ὥσπέρ τινας ἀρχηγοὺς τῆς τῶν ἐθνῶν σωτηρίας ὑπάρξειν πιστεύων, ὁμοῦ καὶ ψυχῆς νεύματι καὶ ὀφθαλμῶν ἐνεργεία ζητεῖν ἐπειρώμην. ἅμα γοῦν τῆ μεγάλη νίκη καὶ τῆ τῶν ἐχθρῶν ἀληθεῖ θριαμβεία, τουτέστι πρῶτον εἱλόμην ἐρευνᾶν, ὃ δὴ πρῶτόν μοι καὶ τιμιώτατον ἁπάντων ὑπάρχειν ἡγούμην.
 
 
-[0495B] {#pl.8.0495b}
+[495B] {#pl.8.495b}
 Quomodo seditionem moleste ferens pacem suasit.
 
 
-[0495] {#pl.8.0495}
+[495] {#pl.8.495.3}
 V. Verum, o eximia Dei providentia! quis et qualis nuntius aures meas, seu potius animum ipsum acerbissime sauciavit; cum mihi significatum est multo graviora inter vos orta esse dissidia, quam sunt illa quae in Africa remanserunt? Adeo ut partes vestrae, a quibus medelam aliis suppeditari posse sperabam, majore jam curatione indigeant. Ac mihi quidem de harum rerum initio atque origine accuratius cogitanti, levis admodum causa esse visa est, nec tanta animorum contentione digna. Itaque ad hujus epistolae scribendae necessitatem redactus, et ad concordem utriusque vestrum solertiam scribens, invocato ad hoc opus auxilio divinae providentiae, arbitrum me dissensionis vestrae, et quasi pacis moderatorem merito interpono. Nam qui etiamsi gravior subesset causa discordiae, tamen Deo juvante, piis audientium mentibus rationem insinuans, haud difficile possem singulos ad salubriora consilia revocare; idem cum levis admodum et exigua nunc causa sit, quae totius corporis consensioni obstat, cur non multo faciliorem et expeditiorem hujus rei correctionem mihi ipse spondeam?
 
 
-[0496C] {#pl.8.0496c}
+[496C] {#pl.8.496c}
 V. Ἀλλ ὧ καλλίστη καὶ θεία πρόνοια. οἷόν μου τῆς ἀκοῆς, μᾶλλον δὲ τῆς καρδίας αὐτῆς τραῦμα καίριον ἥψατο, πολλῶ χαλεπωτέραν τῶν ἐκεῖ καταλειφθέντων τὴν ἐν ὑμῖν γινομένην διχοστασίαν σημαῖνον· ὡς πλείνος ἤδη τὰ καθ ὑμᾶς μέρη θεραπείας δέεσθαι, παρ ὧν τοῖς ἄλλοις τὴν ἴασιν ὑπάρξειν ἤλπισα. διαλογιζομένω δή μοι τὴν ἀρχὴν καὶ τὴν ὑπόθεσιν τούτων, ἄγαν εὐτελὴς καὶ οὐδαμῶς ἀξία τῆς τοσαύτης φιλονεικίας ἡ πρόφασις ἐφωράθη. διόπερ ἐπὶ τὴν τῆς ἐπιστολῆς ταύτης ἀνάγκην ἐπειχθεὶς, καὶ πρὸς τὴν ὁμόψυχον ὑμῶν ἀγχίνοιαν γράφων, τήν τε θείαν πρόνοιαν καλέσας ἀρωγὸν τῶ πράγματι, μέσον τῆς πρὸς ἀλλήλους ὑμῶν ἀμφισβητήσεως, οἷον εἰρήνης πρύτανιν ἐμαυτὸν προσάγω εἰκότως. ὅπερ γὰρ δὲ συναιρομένου τοῦ κρείττονος, καὶ εἰ μείζων ἦν τις ἀφορμὴ διχονοίας, οὐ χαλεπῶς ἂν ἢδυνήθην, ὁσίαις τῶν ἀκουόντων γνώμαις ἐγχειρίζων τὸν λόγον, εἰς τὸ χρησιμώτερον ἕκαστον μεταστῆσαι· τοῦτο μικρᾶς καὶ λίαν εὐτελοῦς ἀφορμῆς ὑπαρχούσης ἣ πρὸς τὸ ὅλον ἐμποδὼν ἵσταται, πῶς οὐκ εὐχερεστέραν καὶ πολλῶ ῥαδιωτέραν μοι τοῦ πράγματος τὴν ἐπανόρθωσιν μνηστεύσει.
 
 
-[0495C] {#pl.8.0495c}
+[495C] {#pl.8.495c}
 Unde nata sit controversia inter Arium et Alexandrum, et quod talia non erant disquirenda.
 
 
-[0495] {#pl.8.0495}
+[495] {#pl.8.495.4}
 VI, Porro praesentis controversiae initium 14 hinc extitisse comperio. Cum enim tu Alexander a presbyteris tuis requireres, quid quisque eorum de quodam legis loco sentiret, seu potius de quadam parte inanis quaestionis eos interrogares; cumque tu, Ari, id quod vel nunquam cogitare, vel sane cogitatum silentio premere debueras, imprudenter protulisses, excitata inter vos discordia, communio quidem denegata est; sanctissimus autem populus in duas partes discissus, a totius corporis unitate discessit. Quocirca uterque vestrum veniam vicissim alteri tribuens, id amplectatur, quod conservus vester vobis justissime suadet. Quidnam vero illud est? Nec interrogare de hujusmodi rebus principio decebat, nec interrogatum respondere. Tales enim quaestiones, quas nullius legis necessitas praescribit, sed inutilis otii altercatio proponit, licet ingenii exercendi causa instituantur, tamen intra mentis nostrae penetralia continere debemus, nec eas facile in publicos efferre conventus, nec auribus vulgi inconsulte committere. Quotus quisque enim est, qui tantarum rerum tamque difficilium vim atque naturam aut accurate comprehendere, aut pro dignitate explicare sufficiat? Quod si quis id facile consequi posse existimetur, quotae tandem parti vulgi id persuasurus est? Aut quis in ejusmodi quaestionum subtili et accurata disputatione, citra periculum gravissimi lapsus possit consistere? Quocirca in hujusmodi quaestionibus loquacitas comprimenda est, ne forte aut nobis id quod propositum est explicare ob naturae nostrae infirmitatem non sufficientibus; aut auditoribus, ob ingenii tarditatem ea quae dicuntur minime assequentibus; ex alterutro horum, aut in blasphemiae, aut in schismatis necessitatem populus incurrat.
 
 
-[0497B] {#pl.8.0497b}
+[497B] {#pl.8.497b}
 VI. Μανθάνω τοίνυν ἐκεῖθεν ὑπῆρξαι τοῦ παρόντος ζητήματος τὴν καταβολὴν. ὅτε γὰρ σὺ, ὦ Ἀλέξανδρε, παρὰ τῶν πρεσβυτέρων ἐζήτεις, τὶ δή ποτε αὐτῶν ἕκαστος ὑπέρ τινος τόπου τῶν ἐν τῶ νόμω γεγραμμένων μᾶλλον δ ὑπὲρ ματαίου τινὸς ζητήσεως μέρους ἐπυνθάνου. σύ τε, ὦ Ἄρειε, τοῦθ ὅπερ ἢ μήτε τὴν ἀρχὴν ἐνθυμηθῆναι, ἢ ἐνθυμηθέντα σιωπῆ παραδοῦναι προσῆκον ἦν, ἀπροόπτως ἐντέθεικας, ὅθεν τῆς ἐν ὑμῖν διχονοίας ἐγερθείσης, ἡ μὲν σύνοδος ἢρνήθη, ὁ δὲ ἁγιώτατος λαὸς εἰς ἀμφοτέρους σχισθεὶς, ἐκ τῆς τοῦ κοινοῦ σώματος ἁρμονίας ἐχωρίσθη. οὐκοῦν ἑκάτερος ὑμῶν ἐξίσου τὴν συγγνώμην παρασχὼν. ὅπερ ἂν ὑμῖν ὁ συνθεράπων ὑμῶν δικαίως παραινεῖ, δεξάσθω. τί δὲ τοῦτό ἐστιν; οὔτε ἐρωτᾶν ὑπὲρ τῶν τοιούτων ἐξ ἀρχῆς προσῆκον ἦν, οὔτε ἐρωτώμενον ἀποκρίνεσθαι. τὰς γὰρ τοιαύτας ζητήσεις, ὁπόσας μὴ νόμου τινὸς ἀνάγκη προστάττει, ἀλλ ἀνωφελοῦς ἀργίας ἐρεσχελία προτίθησιν. εἰ καὶ φυσικῆς τινος γυμνασίας ἕνεκα γίγνοιτο, ὅμως ὀφείλομεν εἴσω τῆς διανοίας ἐγκλείειν, καὶ μὴ προχείρως εἰς δημοσίας συνόδους ἐκφέρειν, μὴ δὲ ταῖς τῶν δήμων ἀκοαῖς ἀπρονοήτως πιστεύειν. πόσος γάρ ἐστιν ἕκαστος, ὡς πραγμάτων οὕτω μεγάλων καὶ λίαν δυσχερῶν δύναμιν, ἢ πρὸς τὸ ἀκριβὲς συνιδεῖν, ἢ κατ ἀξίαν ἑρμηνεῦσαι· εἰ δὲ καὶ τοῦτο τίς εὐχερῶς ποιεῖν νομισθείη, πόσον δή που μέρος τοῦ δήμου πείσει; ἢ τίς ταῖς τῶν τοιούτων ζητημάτων ἀκριβείαις, ἔξω τῆς ἐπικινδύνου παρολισθήσεως ἀντισταίη; οὐκοῦν ἐφεκτέον ἐστὶν ἐν τοῖς τοιούτοις τὴν πολυλογίαν, ἵνα μήπως ἢ τῆ ὑμῶν ἀσθενεία τῆς φύσεως τὸ προταχθὲν ἑρμηνεῦσαι μὴ δυνηθέντων, ἢ τῆ τῶν ἀκροατῶν βραδυτέρα συνέσει, πρὸς ἀκριβῆ τοῦ ῥηθέντος κατάληψιν ἐλθεῖν μὴ χωρησάντων. ἐξ ὁποτέρου τούτων, ἢ βλασφημίας, ἢ σχίσματος, εἰς ἀνάγκην ὁ δῆμος περισταίη.
 
 
-[0498B] {#pl.8.0498b}
+[498B] {#pl.8.498b}
 Exhortatio ad concordiam.
 
 
-[0497] {#pl.8.0497}
+[497] {#pl.8.497}
 VII. Proinde et incauta interrogatio, et inconsulta responsio, in utroque; vestrum veniam sibi mutuo concedant. Neque enim de praecipuo et summo legis nostrae mandato inter vos est orta contentio, neque novum aliquod a vobis de Dei cultu introductum est dogma. Sed unam eamdemque sententiam tenetis; adeo ut ad communionis societatem coire facile possitis.
 
 
-[0497C] {#pl.8.0497c}
+[497C] {#pl.8.497c}
 VII. Διόπερ καὶ ἐρώτησις ἀπροφύλακτος, καὶ ἀπόκρισις ἀπρονόητος, ἴσην ἀλλήλαις ἀντιδότωσαν ἐφ ἑκατέρω συγγνώμην, οὐδὲ γὰρ περὶ τοῦ κορυφαίου τῶν ἐν τῶ νόμω παραγγελμάτων ὑμῖν ἡ τῆς φιλονεικίας ἐξήφθη πρόφασις. οὐδὲ καινή τις ὑμῖν ὑπὲρ τῆς τοῦ Θεοῦ θρησκείας αἵρεσις ἀντεισήχθη. ἀλλ ἕνα καὶ τὸν αὐτὸν ἔχετε λογισμὸν, ὡς πρὸς τὸ τῆς κοινωνίας σύνθημα δύνασθαι συνελθεῖν.
 
 
-[0498C] {#pl.8.0498c}
+[498C] {#pl.8.498c}
 Quod ob leves quasdam voculas pertinaciter certandum non fuit.
 
 
-[0497] {#pl.8.0497}
+[497] {#pl.8.497.2}
 VIII. Vobis enim pertinaciter contendentibus de rebus parvis atque levissimis, tantam populi multitudinem vestro consilio regi non decet, in tanta praesertim animorum dissensione: nec solum id indecorum, sed prorsus nefas esse existimatur. Atque, ut prudentiam vestram minore exemplo commonefaciam, scitis ipsos etiam philosophos unius sectae professione inter se omnes foederari; eosdem tamen in aliqua assertionum parte interdum discrepare. Verum licet in ipsa scientiae perfectione dissentiant, nihilominus ob sectae communionem rursus in unum conspirant. Quod si ita est, quomodo non multo justius fuerit, vos qui maximi Dei ministri constituti estis, in ejusdem religionis professione unanimes permanere. Sed accuratius, si placet, et attentius expendamus id quod jam dixi; aequumne sit ut ob levium et inanium verborum inter vos contentiones, fratres fratribus velut in acie oppositi stent; utque venerabilis conventus, per vos qui de rebus adeo exiguis et minime necessariis rixamini, impia dissensione dissideat. Plebeia sunt haec, et quae puerili magis inscitiae quam Sacerdotum et prudentium virorum sapientiae congruant. Abscedamus nostra sponte a diaboli tentationibus. Maximus Deus noster et omnium Servator commune cunctis protulit lumen. Sub cujus auspicio ac providentia, mihi ejus famulo et cultori concedite, quaeso, ut hoc opus ad exitum perducam, quo plebs illius mea allocutione atque opera, et admonitionum instantia ad conventus unitatem revocetur. Nam cum vobis, ut dixi, una eademque sit fides, una de religione nostra sententia; cumque legis praeceptum utraque sui parte omnes in unam animorum consensionem constringat: istud quod levem inter vos contentionem excitavit: quandoquidem ad totius religionis summam non pertinet, non est cur ullum inter vos discidium ac seditionem faciat. Atque haec non eo dico, ut vos de inepta, et qualiscumque demum vocanda est quaestione, idem omnino sentire cogam. Potest enim gravitas conventus integre apud vos conservari, et una eademque inter omnes communio retineri 15 , quamvis invicem de re aliqua minimi momenti dissentiatis. Siquidem nec idem omnes volumus in omnibus, nec una omnium indoles est atque sententia. Itaque de divina quidem Providentia una inter vos sit fides, unus intellectus, una de Deo consensio. Quae vero de levissimis istis quaestionibus inter vos subtiliter disputatis, licet non in eamdem coeatis sententiam, interiore mentis cogitatione continere et arcano pectoris recondere debetis. Maneat firma in vobis communis amicitiae praerogativa, et veritatis fides, et Dei legisque observantia. Recurrite ad mutuam dilectionem et charitatem; reddite universo populo suos amplexus. Vosmet ipsi, expurgatis, ut ita dicam, animis vestris, vos vicissim agnoscite. Saepe enim post depositas inimicitias, reconciliata iterum gratia, jucundior existit amicitia.
 
 
-[0500C] {#pl.8.0500c}
+[500C] {#pl.8.500c}
 VIII. Ὑμῶν γὰρ ἐν ἀλλήλοις ὑπὲρ μικρῶν καὶ λίαν ἐλαχίστων φιλονεικούντων, τοσοῦτον τὸν τοῦ Θεοῦ λαὸν ταῖς ὑμετέραις ἰθύνεσθαι φρεσὶν οὐ προσήκει, διὰ τὸ διχονοεῖν. ἀλλ οὔτε πρέπον, οὔτε ὅλως θεμιτὸν εἶναι πιστεύεται. ἵνα δὲ μικρῶ παραδείγματι τὴν ὑμετέραν σύνεσιν ὑπομνήσαιμι, λέξω· ἴστε δήπου καὶ τοὺς φιλοσόφους αὐτοὺς, ὡς ἑνὶ μὲν ἅπαντες δόγματι συντίθενται, πολλάκις δὲ ἐπειδὰν ἔν τινι τῶν ἀποφάσεων μέρει διαφωνῶσιν, εἰ καὶ τῆ τῆς ἐπιστήμης ἀρετῆ χωρίζονται, τῆ μέντοι τοῦ δόγματος ἑνώσει, πάλιν εἰς ἀλλήλους συμπνέουσιν· εἰ δὴ τοῦτό ἐστι, πῶς οὐ πολλῶ δικαιότερον, ὑμᾶς τοὺς τοῦ μεγάλου Θεοῦ θεράποντας καθεστῶτας, ἐν τοιαύτη προαιρέσει θρησκείας ὁμοψύχους ἀλλήλοις εἶναι; ἐπισκεψώμεθα δὴ λογισμῶ μείζονι, καὶ πλείονι συνέσει, τὸ ῥηθὲν. εἴπερ ὀρθῶς ἔχει δι ὀλίγας καὶ ματαίας ῥημάτων ἐν ἡμῖν φιλονεικίας, ἀδελφοὺς ἀδελφοῖς ἀντικεῖσαι, καὶ τὸ τῆς συνόδου τίμιον ἀσεβεῖ διχονοία χωρίζεσθαι δι ἡμῶν, οἳ πρὸς ἀλλήλους ὑπὲρ μικρῶν οὕτω καὶ μηδαμῶς ἀναγκαίων φιλονεικοῦμεν. δημώδη ταῦτά ἐστι, καὶ παιδικαῖς ἀνοίαις ἁρμόττοντα μᾶλλον, ἣ τῆ τῶν ἱερέων καὶ φρονίμων ἀνδρῶν συνέσει προσήκοντα. ἀποστῶμεν ἑκόντες τῶν διαβολικῶν πειρασμῶν. ὁ μέγας ἡμῶν Θεὸς ὁ κοινὸς ἁπάντων Σωτὴρ, κοινὸν ἅπασι τὸ φῶς ἐξέτεινεν· ὑφ οὗ τῆ προνοία ταύτην ἐμοὶ τῶ θεραπευτῆ τοῦ κρείττονος τὴν σπουδὴν εἰς τέλος ἐνεγκεῖν συγχωρήσατε. ὅπως αὐτοὺς τοὺς ἐκείνου δήμους ἐμῆ προσφωνήσει καὶ ὑπηρεσία καὶ νουθεσίας ἐνστάσει, πρὸς τὴν τῆς συνόδου κοινωνίαν ἐπανάγοιμι. ἐπειδὴ γὰρ, ὡς ἔφην, μία τίς ἐστιν ὑμῖν πίστις, καὶ μία τῆς καθ ἡμᾶς αἱρέσεως σύνεσις, τό τε τοῦ νόμου παράγγελμα τοῖς δι ἑαυτοῦ μέρεσιν εἰς μίαν ψυχῆς πρόθεσιν τὸ ὅλον συγκλείει· τοῦτο ὅπερ ὀλίγην ἐν ὑμῖν ἀλλήλοις φιλονεικίαν ἤγειρεν, ἐπειδὴ μὴ πρὸς τὴν τοῦ παντὸς δύναμιν ἀνήκει, χωρισμόν τινα καὶ στάσιν ἐν ὑμῖν μηδαμῶς ποιείτω. καὶ λέγω ταῦτα, οὐχ ὡς ἀναγκάζων ὑμᾶς ἐξάπαντος τῆ λίαν εὐήθει καὶ οἵα δή ποτέ ἐστι ἐκείνη ἡ ζήτησις, συντίθεσθαι δύναται γὰρ καὶ τὸ τῆς συνόδου τίμιον ὑμῖν ἀκεραίως σώζεσθαι, καὶ μία καὶ ἡ αὐτὴ κατὰ πάντων κοινωνία τηρεῖσθαι, κἀν τὰ μάλιστά τις ἐν μέρει πρὸς ἀλλήλους ὑμῖν ὑπὲρ ἐλαχίστου διαφωνία γένηται. ἐπειδὴ μὴ δὲ πάντες ἐν ἅπασι ταὐτὸ βουλόμεθα, μὴ δὲ μία τις ἐν ὑμῖν φύσις ἢ γνώμη πολιτεύεται. περὶ μὲν οὖν τῆς θείας προνοίας, μία τις ἐν ὑμῖν ἔστω πίστις, μία σύνεσις, μία συνθήκη τοῦ κρείττονος· ἃ δ ὑπὲρ τῶν ἐλαχίστων τούτων ζητήσεων ἐν ἀλλήλοις ἀκριβολογεῖσθε, κἂν μὴ πρὸς μίαν γνώμην συμφέρεσθε, μένειν εἴσω λογισμοῦ προσήκει, τῶ τῆς διανοίας ἀποῤῥήτω τηρούμενα, τὸ μέντοι τῆς κοινῆς φιλίας ἐξαίρετον, καὶ ἡ τῆς ἀληθείας πίστις, ἥ τε περὶ τὸν Θεὸν καὶ τὴν τοῦ νόμου θρησκείαν τιμὴ, μενέτω παρ ὑμῖν ἀσάλευτος· ἐπανέλθετε δὴ πρὸς τὴν ἀλλήλων φιλίαν τε καὶ χάριν. ἀπόδοτε τῶ λαῶ ξύμπαντι τὰς οἰκείας περιπλοκὰς. ὑμεῖς τε αὐτοὶ καθάπερ τὰς ἑαυτῶν ψυχὰς ἐκκαθήραντες, αὖθις ἀλλήλους ἐπίγνωτε· ἡδίων γὰρ πολλάκις φιλία γίνεται μετὰ τὴν τῆς ἔχθρας ὑπόθεσιν, αὖθις εἰς καταλλαγὴν ἐπανελθοῦσα.
 
 
-[0499C] {#pl.8.0499c}
+[499C] {#pl.8.499c}
 Quomodo dolore affectus prae pietate lacrymas effudit, et iter quod facturus erat in Orientem ob hanc causam repressit.
 
 
-[0499] {#pl.8.0499}
+[499] {#pl.8.499}
 IX. Reddite igitur mihi tranquillos dies et noctes curarum expertes, ut mihi quoque purae lucis voluptas, et quietae vitae laetitia in posterum conservetur. Quod nisi consecutus fuero, ingemiscam necesse est, totusque lacrymis perfundar; nec reliquum vitae tempus placide exigam. Nam quandiu populus Dei (conservos meos dico) iniqua et perniciosa contentione discissus est, qui fieri potest ut ego deinceps animo consistam? Porro, ut doloris hac de re mei magnitudinem intelligatis, nuper cum Nicomediam venissem, protinus in Orientem iter facere decreveram. Cumque profectionem urgerem, et majore jam ex parte vobiscum essent, hujus rei nuntius consilium nostrum retro avertit, ne cogerer ea coram aspicere, quae ne auditu quidem tenus tolerare me posse existimabam. Deinceps ergo viam mihi in Orientem aperite consensu vestro, quam mihi mutuis inter vos contentionibus obstruxistis. Date hoc mihi, ut vos aliosque omnes populos laetos atque hilares quamprimum videre, et pro communi omnium concordia ac libertate debitas Deo gratias cum unanimi laudum concentu referre possim.
 
 
-[0501A] {#pl.8.0501a}
+[501A] {#pl.8.501a}
 IX. Ἀπόδοτε οὖν μοι γαληνὰς μὲν ἡμέρας, νὺκτας δ ἀμερίμνους, ἵνα κἀυοί τις ἡδονὴ καθαροῦ φωτὸς, καὶ βίου λοιπὸν ἡσύχου εὐφροσύνη σώζηται. εἰ δὲ μη, στένειν ἀνάγκη, καὶ δακρύοις δι ὅλου συγχεῖσθαι, καὶ μηδὲ τὸν τοῦ ζῆν αἰῶνα πράως ὑφίστασθαι. τῶν γάρ τοι τοῦ Θεοῦ λαῶν, τῶν συνθεραπόντων λέγω τῶν ἐμῶν, οὕτως ἀδίκω καὶ βλαβερᾶ πρὸς ἀλλήλους φιλονεικία κεχωρισμένων, ἐμὲ πῶς ἐγχωοεῖ τῶ λογισμῶ συνιστάναι λοιπὸν· ἵνα δὲ τῆς ἐπὶ τούτω λύπης τὴν ὑπερβολὴν αἴσθησθε, πρώην ἐπιστὰς τῆ Νικομηδέων πόλει, παραχρῆμα πρὸς τὴν ἑώαν ἢπειγόμην τῆ γνώμη. σπεύδοντι δή μοι πρὸς ὑμᾶς, καὶ τῶ πλείονι μέρει σὺν ὑμῖν ὄντι, ἡ τοῦδε τοῦ γράμματος ἀγγελία πρὸς τὸ ἔμπαλιν τὸν λογισμὸν ἀνεχαίτισεν, ἵνα μὴ τοῖς ὀφθαλμοῖς ὁρᾶν ἀναγκασθείην, ἃ μηδὲ ταῖς ἀκοαῖς προσέσθαι δυνατὸν ἡγούμην. ἀνοίξατε δή μοι λοιπὸν ἐν τῆ καθ ὑμᾶς ὁμονοία, τῆς ἑώας τὴν ὁδὸν, ἣν ταῖς πρὸς ἀλλήλους φιλονεικίαις ἀπεκλείσατε· καὶ συγχωρήσατε θᾶττον ὑμᾶς τε ὁμοῦ, καὶ τοὺς ἄλλους ἅπαντας δήμους ἰδεῖν χαίροντας, καὶ τὴν ὑὲπρ τῆς κοινῆς ἁπάντων ὁμονοίας τε καὶ ἐλευθερίας ἐφειλομένην χάριν, ἐπ εὐφήμοις λόγων συνθήμασιν ὁμολογῆσαι τῶ κρείττονι.
 
 ### ANNO DOMINI CCCXXV. EPISTOLA CONSTANTINI AD ECCLESIAM POST CONCILIUM NICAENUM.( Eus., Vit. Const., l. III, c. 17-20) .
 
 
-[0502A] {#pl.8.0502a}
+[502A] {#pl.8.502a}
 ANNO DOMINI CCCXXV. EPISTOLA CONSTANTINI AD ECCLESIAM POST CONCILIUM NICAENUM.( Eus., Vit. Const., l. III, c. 17-20) . 16
 
 
-[0501] {#pl.8.0501}
+[501] {#pl.8.501}
 Constantinus Augustus Ecclesiis.
 
 
-[0501A] {#pl.8.0501a}
+[501A] {#pl.8.501a.2}
 I. Cum ex prospero reipublicae statu compertum haberem quanta fuisset erga nos omnipotentis Dei benignitas, in hoc praecipue mihi elaborandum esse existimavi, ut a sanctissimis Ecclesiae catholicae populis una fides, sincera charitas et consona erga omnipotentem Deum religio servaretur. Sed quoniam fieri non poterat ut ea res firme ac stabiliter constitueretur, nisi omnibus episcopis vel certe plurimis eorum in unum congregatis, singula quae ad sacratissimam religionem pertinent disceptata prius fuissent, hanc ob causam coactis quam fieri potuit plurimis Sacerdotibus, me quoque tanquam uno ex vobis praesente (neque enim negaverim id quo maxime exulto, conservum me vestrum esse), cuncta competenti examine eo usque discussa sunt, donec inspectori omnium Deo accepta sententia, ad unitatis concentum proferretur in lucem. Itaque nullus dissensioni, nulus controversiae de fide locus amplius relinqueretur.
 
 
-[0501B] {#pl.8.0501b}
+[501B] {#pl.8.501b}
 Κωνσταντῖνος Σεβαστὸς ταῖς Ἐκκλησίαις.
 
 
-[0502A] {#pl.8.0502a}
+[502A] {#pl.8.502a.2}
 I. Πεῖραν λαβὼν ἐκ τῆς τῶν κοινῶν εὐπραξίας, ὅση της θείας δυνάμεως πέφυκε χάρις, τοῦτον πρό γε πάντων ἔκρινα εἶναί μοι προσήκειν σκοπὸν, ὅπως παρὰ τοῖς μακαριωτάτοις τῆς καθολικῆς ἐκκλησίας πλήθεσι, πίστις μία καὶ εἰλικρινὴς ἀγάπη, ὁμονώμων τε περὶ τὸν παγκρατῆ Θεὸν εὐσέβεια τηρῆται. ἀλλ ἐπειδὴ τοῦτ οὐχ οἷόν τ ἦν ἀκλινῆ καὶ βεβαίαν τάξιν λαβεῖν, εἰ μὴ εἰς ταὐτὸ πάντων ὁμοῦ, ἢ τῶν γοῦν πλειόνων Ἐπισκόπων συνελθόντων, ἑκάστου τῶν προσηκόντων τῆ ἁγιωτάτη θρησκεία διάκρισις γένοιτο, τούτου ἕνεκεν πλείστων ὅσων συναθροισθέντων, αὐτὸς δὲ καθάπερ εἷς ἐξ ὑμῶν ἐτύγχανον συμπαρὼν (οὐ γὰρ ἀρνησαίμην ἂν, ἐφ ὧ μάλιστα χαίρω, συνθεράπων ὑμέτερος πεφυκέναι) ἄχρι τοσούτου ἅπαντα τῆς προσηκούσης τετύχηκεν ἐξετάσεως, ἄχρις οὗ ἡ τῶ πὰντων ἐφορω Θεῶ ἀρέσκουσα γνὼμη, πρὸς τὴν τῆς ἑνότητος συμφωνίαν εἰς φῶς προήχθη, ὡς μηδὲν ἔτι πρὸς διχόνοιαν ἢ πίστεως ἀμφιστβήτησιν, ὑπολείπεσθαι.
 
 
-[0502B] {#pl.8.0502b}
+[502B] {#pl.8.502b}
 De consensu in celebratione festi Paschalis et contra Judaeos.
 
 
-[0501] {#pl.8.0501}
+[501] {#pl.8.501.2}
 II. Ubi cum de sanctissimo etiam paschae die quaesitum fuisset, communi omnium sententia decretum est, eam festivitatem uno eodemque die ab omnibus ubique celebrari oportere. Quid enim pulchrius, quid honestius nobis esse possit, quam ut haec festivitas, a qua spem immortalitatis accepimus, uno eodemque ordine et certa ratione ab omnibus inoffense observetur? Ac primum quidem visa est omnibus res esse prorsus indigna, ut in sanctissimae hujus solemnitatis celebratione consuetudinem Judaeorum sequeremur; qui cum manus suas nefario scelere contaminarint, merito impuri homines caecitate mentis laborant. Quippe rejecta illorum consuetudine, possumus rectiori ordine, quem a primo passionis die ad haec usque tempora servavimus, ad futura etiam saecula hujus observantiae ritum propagare. Nihil ergo nobis commune sit cum inimicissima Judaeorum turba. Aliam enim viam a Servatore accepimus. Propositus est sacratissimae religioni nostrae cursus legitimus et honestus. Hunc unanimi consensu retinentes, ab illa turpissima societate et conscientia nos abstrahamus, fratres carissimi. Est enim profecto absurdissimum quod illi magnifice jactant, nos absque ipsorum magisterio haec commode observare non posse. Quidnam vero illi recte sentire possint, qui post necem Domini, post illud parricidium mente capti, non ratione, sed praecipiti impetu feruntur, quocumque innatus furor ipsos impulerit. Hinc est quod ne in hac quidem parte veritatem ipsam perspiciunt: adeo ut a convenienti emendatione longissime aberrantes, uno eodemque anno duo paschata celebrent. Quid ergo est cur istos sequamur, quos constat gravissimo erroris morbo laborare? Nam uno eodemque anno geminum pascha facere nunquam profecto sustinebimus. Verum etiamsi quae dixi minime suppeterent, vestrae tamen solertiae est id curare omnibus modis atque optare, ne sanctitas animarum vestrarum, in ullius rei similitudine cum nequissimorum hominum moribus sociari et commisceri videatur. Illud praeterea considerandum est, nefas esse ut in tanti momenti negotio et in hujusmodi religionis solemnitate dissensio reperiatur. Unum enim liberatis nostrae festum diem, hoc est, diem sacratissimae passionis, Servator noster nobis reliquit, unamque esse voluit catholicam Ecclesiam. Cujus membra licet variis locis dispersa sint, uno tamen Spiritu, Dei scilicet voluntate, foventur. Consideret, quaeso, vestrae Sanctitatis solertia, quam grave sit et indecorum, iisdem diebus alios quidem jejuniis intentos esse, alios vero convivia celebrare, et post dies paschae, alios quidem in festivitatibus et animorum remissione versari, alios vero definitis vacare jejuniis. Hoc itaque convenienti emendatione corrigi, et ad unam camdemque formam redigi divina vult providentia, quemadmodum omnes meo quidem judicio intelligitis.
 
 
-[0504C] {#pl.8.0504c}
+[504C] {#pl.8.504c}
 17 II. Ἔνθα καὶ περὶ τῆς τοῦ Πάσχα ἁγιωτάτης ἡμέρας, γενομένης ζητήσεως, ἔδοξε κοινῆ γνώμη καλῶς ἔχειν, ἐπὶ μιᾶς ἡμέρας πάντας τοὺς ἁπανταχοῦ ἐπιτελεῖν. τί γὰρ ἡμῖν κάλλιον, τί δὲ σεμνότερον ὑπάρξαι δυνήσεται, τοῦ τὴν ἑορτὴν ταύτην παρ ἧς τὰς τῆς ἀθανασίας εἰλήφαμεν ἐλπίδας, μιᾶ τάξει καὶ φανερῶ λόγω παρὰ πᾶσιν ἀδιαπτώτως φυλάττεσθαι; καὶ πρῶτον μέν ἀνάξιον ἔδοξεν εἶναι, τὴν ἁγιωτάτην ἐκείνην ἑορτὴν τῆ τῶν Ἰουδαίων ἑπομένους συνηθεία πληροῦν· οἳ τὰς ἑαυτῶν χεῖρας ἀθεμίτω πλημμελήματι χράναντες, εἰκότως τὰς ψυχὰς οἱ μιαροὶ τυφλώττουσιν. ἔξεστι γὰρ, τοῦ ἐκείνων ἔθνους ἀποβληθέντος, ἀληθεστέρα τάξει, ἥν ἐκ πρώτης τοῦ πάθους ἡμέρας ἄχρι τοῦ παρόντος ἐφυλάξαμεν, καὶ ἐπὶ τοὺς μέλλοντας αἰῶνας τὴν τῆς ἐπιτηρήσεως ταύτης συμπλήρωσιν ἐκτείνεσθαι. μηδὲν τοίνυν ἔστω ἡμῖν κοινὸν μετὰ τοῦ ἐχθίστου τῶν Ἰουδαίων ὄχλου· εἰλήφαμεν γὰρ παρὰ τοῦ Σωτῆρος ὁδὸν ἑτέραν· πρόκειται δρόμος τῆ ἱερωτάτη ἡμῶν θρησκεία καὶ νόμιμος καὶ πρέπων. τούτου συμφώνως ἀντιλαμβανόμενοι, τῆς αἰσχρᾶς, ἐκείνης ἑαυτοὺς συνειδήσεως ἀποσπάσωμεν ἀδελφοὶ τιμιώτατοι. ἔστι γὰρ ὡς ἀληθῶς ἀτοπώτατον, ἐκείνους αὐχεῖν ὡς ἄρα παρεκτὸς τῆς αὐτῶν διδασκαλίας ταῦτα φυλάττειν οὐκ εἴημεν ἱκανοὶ. τί δὲ φρονεῖν ὀρθὸν ἐκεῖνοι δυνήσονται, οἳ μετὰ τὴν κυριοκτονίαν τε καὶ πατροκτονίαν ἐκείνην ἐκστάντες τῶν φρενῶν, ἄγονται οὐ λογισμῶ τινι, ἀλλ ὁρμῆ ἀκατασχέτω, ὅποι δ ἂν αὐτοὺς ἡ ἔμφυτος αὐτῶν ἀγάγη μανία. ἐκεῖθεν οὖν τοίνυν κἂν τούτω τῶ μέρει τὴν ἀλήθειαν οὐχ ὁρῶσιν. ὡς δὴ κατὰ τὸ πλεῖστον αὐτοὺς πλανωμένους τῆς προσηκούσης ἐπανορθώσεως, τῶ αὐτῶ ἔτει δεύτερον τὸ Πάσχα ἐπιτελεῖν. τίνος χάριν τούτοις ἑπόμεθα, οὓς δεινὴν πλάνην νοσεῖν ὡμολόγηται· δεύτερον γὰρ τῶ ἑνὶ ἐνιαυτῶ οὐκ ἄν ποτε ποιεῖν ἀνεξόμεθα. ἀλλ εἰ καὶ ταῦτα μὴ προὔκειτο, ἀλλὰ δὴ τὴν ἡμετέραν ἀγχίνοιαν ἐχρῆν καὶ διὰ σπουδῆς καὶ δι εὐχῆς ἔχειν πάντοτε, ἐν μηδεμιᾶ τὸ καθαρὸν τῆς ὑμετέρας ψυχῆς κοινωνεῖν δοκεῖν ἀνθρώπων ἔθεσι παγκάκων. πρὸς τούτοις κἀκεῖνο πάρεστι συνορᾶν, ὡς ἐν τηλικούτω πράγματι καὶ τοιαύτη θρησκείας ἑορτῆ διαφωνίαν ἄρχειν, ἐστὶν ἀθέμιτον. μίαν γὰρ ἑορτὴν τὴν τῆς ἡμετέρας ἐλευθερίας ἡμέραν, τουτέστι τὴν τοῦ ἁγιωτάτου πάθους, ὁ ἡμέτερος παρέδωκε Σωτὴρ, καὶ μίαν εἶναι τὴν καθολικὴν αὐτοῦ ἐκκλησίαν βεβούληται. ἧς εἰ καὶ τὰ μάλιστα εἰς πολλοὺς καὶ διαφόρους τόπους τά μέρη διήρηται, ἀλλ ὅμως ἑνὶ πνεύματι, τουτέστι τῶ θείω βουλήματι, θάλπεται. λογισάσθω δ ἡ τῆς ἡμετέρας ὁσιότητος ἀγχίνοια, ὅπως ἐστὶ δεινόν τε καὶ ἀπρεπὲς, κατὰ τὰς αὐτὰς ἡμέρας ἑτέρους μέν ταῖς νηστείαις σχολάζειν, ἑτέρους δὲ συμπόσια συντελεῖν· καὶ μετὰ τὰς τοῦ Πάσχα ἡμέρας, ἄλλους μὲν ἐν ἑορταῖς καὶ ἀνέσεσιν ἐξετάζεσθαι, ἄλλους δὲ ταῖς ὡρισμέναις ἐκδεδόσθαι νηστείαις. διὰ τοῦτο γοῦν τῆς προσηκούσης ἐπανορθώσεως τυχεῖν, καὶ πρὸς μίαν διατύπωσιν ἄγεσθαι τοῦτο ἡ θεία πρόνοια βούλεται, ὡς ἔγωγ ἅπαντας ἡγοῦμαι συνορᾶν.
 
 
-[0503C] {#pl.8.0503c}
+[503C] {#pl.8.503c}
 Hortatio ut maximam partem orbis terrarum sequi velint.
 
 
-[0503] {#pl.8.0503}
+[503] {#pl.8.503}
 III. Proinde cum hoc ita emendari oporteret, ut nihil nobis commune esset cum illorum Domini interfectorum et parricidarum consuetudine, cumque hic ordo decentissimus sit, quem omnes tam occidentalium quam meridianarum et septentrionalium orbis partium Ecclesiae, ac nonnullae quoque orientalium servant, idcirco id aequum rectumque esse omnes judicaverunt, quod et vobis placiturum esse spopondi, ut scilicet quod in urbe Roma perque omnem Italiam, Africam, Aegyptum; per Hispaniam, Gallias, Britannias, Lybias; per universam Achaïam, per Asianam et Ponticam dioecesim; per Ciliciam denique concordi sententia observatur, id vestra quoque prudentia libentibus animis amplectatur. Illud nimirum attendens, non modo majorem esse numerum ecclesiarum in locis supra memoratis, verum etiam aequissimum esse ut omnes in commune id velint quod stricta ratio exigere videtur, nec ullam cum Judaeorum perjurio societatem habere. Atque ut summatim ac breviter dicam, placuit communi omnium judicio, ut sanctissima paschae festivitas uno eodemque die celebraretur. Neque enim decet in tanta sanctitate aliquam esse dissonantiam, praestatque eam sequi sententiam in qua nulla est alieni erroris scelerisque societas atque communio.
 
 
-[0505B] {#pl.8.0505b}
+[505B] {#pl.8.505b}
 18 III. Ὅθεν ἐπειδὴ τοῦθ οὕτως ἐπανορθοῦσθαι προσῆκεν, ὡς μηδὲν μετὰ τοῦ τῶν πατροκτόνων τε καὶ κυριοκτόνων ἐκείνων ἔθνους εἶναι κοινὸν. ἔστι δὲ τάξις εὐπρεπὴς, ἣν πᾶσαι αἱ τῶν δυτικῶν τε καὶ μεσημβρινῶν καὶ ἀρκτώων τῆς οἰκουμένης μερῶν παραφυλάττουσιν ἐκκλησίαι, καί τινες τῶν κατὰ τὴν ἑώαν τόπων. τούτου ἕνεκεν ἐπὶ τοῦ παρόντος καλῶς ἔχειν ἅπαντες ἡγήσαντο. καὶ αὐτὸς δὲ τῆ ὑμετέρα ἀγχινοία ἀρέσειν ὑπεσχόμην. ἵν ὅπερ δ ἂν κατὰ τὴν τῶν Ῥωμαίων πόλιν τε καὶ Ἀφρικὴν, Ἰταλίαν τε ἅπασαν, Αἴγυπτον, Σπανίαν, Γαλλίας, Βρεττανίας, Λιβύας, ὅλην Ἑλλάδα, Ἀσιανὴν τε διοίκησιν καὶ Ποντικὴν, καὶ Κιλικίαν, μιᾶ καὶ συμφώνω φυλάττεται γνώμη, ἀσμένως τοῦτο καὶ ἡ ὑμετέρα προσδέξηται σύνεσις, λογιζομένη ὡς οὐ μόνον πλείων ἐστὶν ὁ τῶν κατὰ τοὺς προειρημένους τόπους ἐκκλησιῶν ἀριθμὸς, ἀλλὰ καὶ ὡς τοῦτο μάλιστα κοινῆ πάντας ὁσιώτατόν ἐστι βούλεσθαι, ὅπερ καὶ ὁ ἀκριβὴς λόγος ἀπαιτεῖν δοκεῖ, καὶ οὐδεμίαν μετὰ τῆς Ἰουδαίων ἐπιορκίας ἔχειν κοινωνίαν. ἵνα δὲ τὸ κεφαλαιωδέστερον συντόμως εἴπω, κοινῆ πάντων ἤρεσε κρίσει, τὴν ἁγιωτάτην τοῦ Πάσχα ἑορτὴν μιᾶ καὶ τῆ αὐτῆ ἡμέρα συντελεῖσθαι. οὐδὲ γὰρ πρέπει ἐν τοσαύτη ἁγιότητι εἶναί τινα διαφορὰν· καὶ κάλλιον ἕπεσθαι τῆ γνωμῆ ταύτη.
 
 
-[0506B] {#pl.8.0506b}
+[506B] {#pl.8.506b}
 Hortatio ut omnes decretis Synodi assentiantur.
 
 
-[0505] {#pl.8.0505}
+[505] {#pl.8.505}
 IV. Quae cum ita sint, coelestem gratiam et plane divinum mandatum libenter suscipite. Quidquid enim in sanctis episcoporum conciliis geritur, id omne ad divinam referendum est voluntatem. Quamobrem ubi ea quae gesta sunt dilectis fratribus nostris intimaveritis, supradictam rationem et sanctissimi diei observantiam suscipere et constituere debetis, ut cum in dilectionis vestrae conspectum jampridem a me desideratum venero, uno eodemque vobiscum die sanctam festivitatem peragere possim, utque de omnibus una vobiscum gaudeam, cernens diaboli crudelitatem divina potentia nobis operam navantibus esse sublatam, florente ubique terrarum vestra fide et pace atque concordia. Deus vos servet, fratres carissimi.--Hanc epistolam imperator eodem exemplo scriptam, in omnes provincias direxit, ut suae erga Deum pictatis sinceritatem tanquam in speculo quodam aspiciendam legentibus praeberet.
 
 
-[0505C] {#pl.8.0505c}
+[505C] {#pl.8.505c}
 19 IV. Τούτων οὖν οὕτως ἐχόντων, ἀσμένως δέχεσθε τὴν τοῦ Θεοῦ χάριν καὶ θείαν ὡς ἀληθῶς ἐντολὴν· πᾶν γὰρ, εἴ τι δ ἂν ἐν τοῖς ἁγίοις τῶν Ἐπισκόπων συνεδρίοις πράττεται, τοῦτο πρὸς τὴν θείαν βούλησιν ἔχει τὴν ἀναφορὰν. διὸ πᾶσι τοῖς ἀγαπητοῖς ἡμῶν ἀδελφοῖς ἐμφανίσαντες τὰ πεπραγμένα, ἤδη καὶ τὸν προειρημένον λόγον καὶ τὴν παρατήρησιν τῆς ἁγιωτάτης ἡμέρας ὑποδέχεσθαί τε καὶ διατάττειν ὀφείλετε, ἵν ἐπειδὰν πρὸς τὴν πάλαι μοι ποθουμένην τῆς ὑμετέρας διαθέσεως ὄψιν ἀφίκωμαι, ἐν μιᾶ καὶ τῆ αὐτῆ ἡμέρα τὴν ἁγίαν μεθ ὑμῶν ἑορτὴν ἐπιτελέσαι δυνηθῶ, καὶ πάντων ἕνεκεν μεθ ὑμῶν εὐδοκήσω, συνορῶν τὴν διαβολικὴν ὡμότητα, ὑπὸ τῆς θείας δυνάμεως διὰ τῶν ἡμετέρων πραξεων ἀνηρημένην, ἀκμαζούσης πανταχοῦ τῆς ἡμετέρας πίστεως καὶ εἰρήνης καὶ ὁμονοίας. ὁ Θεὸς ὑμᾶς διαφυλάξοι, ἀδελφοὶ ἀγαπητοὶ. Ταύτης βασιλεὺς ἐπίστολῆς ἰσοδυναμοῦσαν γραφὴν ἐφ ἑκάστης ἐπαρχίας διεπέμπετο. ἐνοπτρίζεσθαι τῆς αὐτοῦ διανοίας τὸ καθαρώτατον καὶ τῆς πρὸς τὸ θεῖον ὁσίας, παρέχων τοῖς ἐντυγχάνουσι.
 
 ### EPISTOLA CONSTANTINI AD ECCLESIAS.( Socr. Hist. Eccles. l. I, e. IX.) Jubet imperator ut libri Arii igni tradantur.
 
 
-[0506C] {#pl.8.0506c}
+[506C] {#pl.8.506c}
 EPISTOLA CONSTANTINI AD ECCLESIAS.( Socr. Hist. Eccles. l. I, e. IX.) Jubet imperator ut libri Arii igni tradantur. 20
 
 
-[0505] {#pl.8.0505}
+[505] {#pl.8.505.2}
 Victor Constantinus, maximus, Augustus, episcopis et populis.
 
 
-[0505C] {#pl.8.0505c}
+[505C] {#pl.8.505c.2}
 Cum malignos et impios Arius sibi imitandos duxerit, par est ut eamdem cum illis ferat ignominiam. Quemadmodum igitur Porphyrius divinae pietatis hostis, iniquis de religione compositis libris, condignam reperit mercedem, per quam futuris saeculis omnium probris obnoxius erit, plurimaque obruetur infamia, atque insuper impia ejus abolita sunt scripta: ita et nunc placitum nobis est, Arium et Arii suffragatores Porphyrianos quidem nominare, ut quorum imitati sunt mores, eorum quoque obtineant appellationem. Si quod autem scriptum ab Ario compositum reperiatur, igni tradatur, ut non modo improba ejus doctrina tollatur, verum etiam ne monumentum quidem aliquod ejus relinquatur. Illud equidem praedictum volo, si quis libellum aliquem ab Ario conscriptum occultasse deprehensus sit, nec continuo eum prolatum igne absumpserit, morte mulctabitur, illico namque in crimine tali comprehensus poenam capitis luet. Deus vos servet, fratres dilecti. Et cum alias epistolas imperator adversus Arium et cum illo sentientes magnificentius scripsisset, passim per singulas civitates eas proposuit.
 
 
-[0508A] {#pl.8.0508a}
+[508A] {#pl.8.508a}
 Νικητὴς Κωνσταντῖνος, μέγιστος, σεβαστὸς, ἐπισκόποις καὶ λαοῖς.
 
 
-[0506C] {#pl.8.0506c}
+[506C] {#pl.8.506c.2}
 Τοὺς πονηροὺς δὲ ἀσεβεῖς μιμησάμενος Ἄρειος, δίκαιός ἐστι τὴν αὐτὴν ἐκείνοις ὑπέχειν ἀτιμίαν. ὥσπερ τοίνυν Πορφύριος ὁ τῆς θεοσεβείας ἐχθρὸς συντάγματα ἄττα παράνομα κατὰ τῆς θρησκείας συστηάμενος, ἄξιον εὕρατο μισθὸν, καὶ τοιοῦτον, ὥστε ἐπονείδιστον μὲν αὐτὸν πρὸς τὸν ἑξῆς γενέσθαι χρόνον, καὶ πλείστης ἀναπλησθῆναι κακοδοξίας, ἀφαινισθῆναι δὲ τὰ ἀσεβῆ αὐτοῦ συγγράμματα· οὕτω καὶ νῦν ἔδοξεν, Ἄρειόν τε καὶ τοὺς αὐτῶ ὁμογνώμονας Πορφυριανοὺς μὴν καλεῖσθαι, ἵν ὧν περ τοὺς τρόπους μεμίμηνται, τούτων ἔχωσι δὲ τὴς προσηγορίαν, πρὸς δὲ τούτω καὶ εἴ τι σύγγραμμα ὑπὸ Ἀρείου συντεταγμένον εὑρίσκοιτο, τοῦτο πυρὶ παραδίδοσθαι· ἵνα μὴ μόνον τὰ φαῦλα αὐτοῦ τῆς διδασκαλίας ἀφανισθείη, ἀλλὰ μηδὲ ὑπόμνημα αὐτοῦ ὅλως ὑπολείποιτο. ἐκεῖνο μέντοι προαγορεύω, ὡς εἴ τις σύγγραμμα ὑπὸ Ἀρείου συνταγὴν φωραθείη κρύψας, καὶ μὴ εὐθέως προσενεγκὼν καὶ πυρὶ καταναλώσας, τούτω θάνατος ἔσται ζημία· παχρῆμα γὰρ ἁλοὺς ἐπὶ τούτω, κεφαλῆς ὑποστήσεται τιμωρίαν. ὁ Θεὸς ὑμᾶς φυλάξη, ἀδελφοὶ ἀγαπητοί.
 
 
-[0507A] {#pl.8.0507a}
+[507A] {#pl.8.507a}
 Καὶ ἄλλας δὲ ἐπιστολὰς ὁ βασιλεὺς κατὰ Ἀρείου καὶ τῶν ὁμοδόξων αὐτοῦ πανηγυρικώτερον γράψας, πανταχοῦ κατὰ πόλιν προέθηκε.
 
 ### EPISTOLA CONSTANTINI AD ECCLESIAM ALEXANDRINAM. ( Conc., t. II, p. 62, ed. Labb. )
 EPISTOLA CONSTANTINI AD ECCLESIAM ALEXANDRINAM. ( Conc., t. II, p. 62, ed. Labb. ) 21
 
 
-[0507] {#pl.8.0507}
+[507] {#pl.8.507}
 Constantinus Augustus catholicae Alexandrinorum Ecclesiae.
 
 
-[0508A] {#pl.8.0508a}
+[508A] {#pl.8.508a.2}
 Salvete plurimum, fratres carissimi. Permaguum certe et singulare beneficium a divina providentia in nos collatum est, quod omni errore liberati, unam eamdemque fidem agnoscamus. Non est profecto diaboli insidiis contra nos intentatis de caetero quidquam loci relictum: nam quidquid est per fraudem in nos molitus, illud funditus sublatum est. Dissensiones animorum, schismata, tumultus illos, et lethalia discordiarum (ut ita dicam) venena, veritatis splendor (juxta Christi monitum) penitus obruit delevitque. Unum igitur Deum omnes et nomine veneramur et esse credimus. Ut autem istud ad exitum perduceretur Dei admonitione magnam episcoporum turbam ad urbem Nicaeam accersivi: quibuscum ego, qui unus ex vestrum numero sum, quique quod vester sim conservus plurimum gaudeo, operam dedi ut veritas diligenter investigaretur. Proinde omnia quae aut controversiae, aut dissensionis materiam praebere videbantur, accurate excussa et exagitata sunt. Quanta et quam execrabilia probra (o bone Deus, sis nobis clemens et misericors) nonnulli in magnum Salvatorem, in spem et vitam nostram scelerate nefarieque jecerunt, et scripturis divinitus inspiratis, fideique sacrosanctae contraria non modo impudenter effutiverunt, sed se ita credere palam confessi sunt! Nam cum amplius trecenti episcopi, viri propter animi modestiam et solertiam admirabiles, unam eamdemque fidem (quae et veritate et exquisitis legis divinae testimoniis vera fides esse confirmatur) uno ore faterentur; solus Arius inventus est qui vi ac fraude diabolica victus, ab ea penitus desciverit, quique impia animi impulsione incitatus, hanc erroris labem primum apud vos, deinde apud alios sparserit. Quocirca eam, quam omnipotens tradidit, doctrinam amplexemur: ad fratres nostros carissimos, a quibus nequam et impudens quidam diaboli minister vos segregavit, redeamus: ad commune corpus Ecclesiae, et ingenua nostra membra, toto pectore, ut dicitur, revertamur. Illud enim vestrae prudentiae, fidei et sanctitati in primis consentaneum est, ut errore illius, quem jam esse hostem veritatis perspectum est, penitus depulso, ad Dei gratiam vos denuo recipiatis. Nam quod trecentis episcopis visum est, non est aliud quam Dei sententia: praesertim cum in talium et tam praeclarorum virorum mentibus sacer insideret, spiritus qui illis divinam voluntatem aperuerit. Quapropter nemo vestrum haesitet, nemo moram interponat; sed omnes lubentibus animis ad viam veritatis redire: ut simul atque ipse ad vos adventavero, debitas gratias Deo qui omnia Instrat, una vobiscum agam quod fidem sinceram nobis patefecerit, et charitatem, quae omnibus optanda erat, proinde reddiderit. Deus vos, fratres charissimi, diu servet incolumes.
 
 
-[0509A] {#pl.8.0509a}
+[509A] {#pl.8.509a}
 Κωνσταντῖνος Σεβαστὸς τῆ καthgr;ολικῆ Ἀλεξανδρέων Ἐκκλησία.
 
 
-[0507A] {#pl.8.0507a}
+[507A] {#pl.8.507a.2}
 Χαίρετε ἀγαπητοὶ ἀδελφοί. τελείαν παρὰ τῆς θείας προνοίας εἰλὴφαμεν χάριν, ἳνα πάσης πλάνης ἀπαλλαγέντες, μίαν καὶ τὴν αὐτὴν ἐπιγινώσκωμεν πίστιν. οὑδὲν λοιπὸν τῶ διαβόλω ἒξεστι καθ ἡμῶν· πᾶν εἴ τι δ ἃν (ὂ, τι δ ἂν), κακοτεχνησάμενος ἐπεχείρησεν, ἐκ βάθρων ἀνήρηται· τὰς διχονοίας, τὰ σχίσματα, τοὺς θορύβους ἐκείνους, καὶ τὰ τῶν διαφωνιῶν, ἵν οὓτως εἲπω, θανάσιμα φάρμακα, κατὰ τὴν τοῦ Χριστοῦ κέλευσιν, ἡ τῆς ἀληθείας ἐνίκησε λαμπρότης. ἕνα τοιγαροῦν ἅπαντες καὶ τῶ ὀνόματι προσκυνοῦμεν, καὶ εἶναι πεπιστεύκαμεν. ἵνα δὲ τοῦτο γένηται, ὑπομνὴσει Θεοῦ συνεκάλεσα εἰς τὴν Νικαέων πόλιν τοὺς πλείστους τῶν ἐπισκόπων, μεθ ὧνπερ εἷς ἐξ ὑμῶν ἐγὼ ὁ συνθεράπων ὑμέτερος καθ ὑπερβολὴν εἶναι χαίρων, καὶ αὐτὸς τὴν τῆς ἀληθείας ἐξέτασιν ἀνεδεξάμην, ἢλέγχθη οὖν ἅπαντα καὶ ἀκριβῶς ἐξήτασται, ὃσα δι ἀμφιβολίαν, ἢ διχόνοιαν, πρόφασιν ἐδόκει γεννᾶν· καὶ φεισάσθω ἡ θεία μεγαλειὸτης· ἡλίκα καὶ ὡς δεινὰ τὰ περὶ τοῦ μεγάλου Σωτῆρος, περὶ τῆς ἐλπίδος καὶ ζωῆς ἡμῶν ἀπρεπῶς ἐβλασφήμουν τινὲς; τ ἀναντία ταῖς θεοπνεύστοις γραφαῖς, καὶ τῆ ἁγία πίστει φθεγγόμενοί τε, καὶ πιστεύειν ὁμολογοῦντες; τριακοσίων γοῦν καὶ πλειόνων ἐπισκόπων ἐπὶ σωφροσύνη τε καὶ ἀγχινοία θαυμαζομένων, μίαν καὶ τὴν αὐτὴν πίστιν, ἣ καὶ ταῖς ἀληθείαις, καὶ ἀκριβείαις τοῦ θείου νόμου πέφυκε πίστις εἶναι, βεβαιούντων, μόνος Ἄρειος, ἐφωράθη τῆς διαβολικῆς ἐνεργείας ἡττημένος, καὶ τὸ κακὸν τοῦτο πρῶτον μὲν παρ ὑμῖν, ἔπειτα καὶ παρ ἑτέροις ἀσεβεῖ γνώμη διασπείρας. ἀναδεξώμεθα τοιγαροῦν ἣν ὁ παντοκράτωρ παρέσχε γνώμηε. ἑπανέλθωμεν ἐπὶ τοὺς ἀγαπητοὺς ἡμῶν ἀδελφοὺς, ὧν ὑμᾶς τοῦ διαβόλου ἀναιδής τις ὑπηρέτης ἐχώρισεν· ἐπὶ τὸ κοινὸν σῶμα, καὶ τὰ γνήσια ἡμῶν μέλη σπουδῆ πάση ἴωμεν. τοῦτο γὰρ καὶ τῆ ἀγχινοία, καὶ τῆ πίστει, καὶ τῆ ὁσιότητι τῆ ὑμετέρα πρέπει, ἵνα τῆς πλάνης ἐλεγχθείσης ἐκείνου, ὃν τῆς ἀληθείας εἶναι ἐχθρὸν συνέστηκε, πρὸς τὴν θείαν ἐπανέλθητε χάριν. ὁ γὰρ τοῖς τριακοσίοις ἤρεσεν ἐπισκόποις, οὐδέν ἐστιν ἕτερον, ἣ τοῦ Θεοῦ γνώμη, μάλιστά γε ὅπου τὸ ἄγιον πνεῦμα, τοιούτων καὶ τηλικούτων ἀνδρῶν ταῖς διανοίαις ἐγκείμενον, τὴν θείαν βούλησιν ἐξεφώτισε. διὸ μηδεὶς ἀμφιβαλλέτω, μηδεὶς ὑπερτιθέσθω, ἀλλὰ προθῦμως πάντες εἰς τὴν ἀληθεστάτην ὁδὸν ἐπάνιτε· ἳν ἐπειδὰν ὅσον οὐδέπω πρὸς ὑμᾶς ἀφίκωμαι, τὰς ὀφειλομένας τῶ παντεφόρω Θεφ μεθ ὑμῶν ὁμολόγήσω χάριτας, ὅτι τὴν εἰλικρινῆ πίστιν ἐπιδείξας, τὴν εὐκταίκν ἡμῖν ἀγάπὴν ἀποδέδωκεν. ὁ Θεὸς ὑμᾶς διαφυλάξοι, ἀγαπητοὶ ἀδελφοί.
 
 ### EPISTOLA CONSTANTINI ARIO ET ARIANIS. ( Conc. t. II, p. 269.)
 
 
-[0510A] {#pl.8.0510a}
+[510A] {#pl.8.510a}
 EPISTOLA CONSTANTINI ARIO ET ARIANIS. ( Conc. t. II, p. 269.) 22
 
 
-[0509] {#pl.8.0509}
+[509] {#pl.8.509}
 Constantinus Augustus Ario et Arianis.
 
 
-[0509A] {#pl.8.0509a}
+[509A] {#pl.8.509a.2}
 Malus interpres, revera effigies quaedam et imago diaboli est. Ut enim illum periti artifices ad omnem deceptionis dolum effingunt velut pulchritudinis formaeque decus affingentes illi, natura sua plane turpissimo, ut miseros mortales perdat, errorem iis objiciens, eodem plane modo, ut opinor, facit, cui illud solum studio dignum videtur, ut noxia impudentiae et audaciae suae pharmaca profusius omnibus objiciat. Etenim novam, nec post homines natos unquam visam, infidelitatis fidem inducit. Quamobrem nec a veritate abhorrere illud videtur jampridem divina oratione explicatum, quod ad malum sunt sapientes. Quid enim quispiam dixerit illum consilii capiendi gratiam perdidisse; qui non amplius sublevationis auxilium ullum invenire expetit? Quorsum igitur, Christe Christe, Domine Domine? quorsum nos quotidie praedones vulnerant? Stat ex adverso dura quaedam et violenta audacia, fremit frendetque dentibus infamia deformis, et innumeris sauciata criminibus. Ipsa certe in lege et promulgatione nominis tui velut quibusdam procellis et malorum fluctibus disjecta, effundit perniciosa verba, eaque scribens in lucem edit, quae numquam tu, qui cum aeterno Patre tui ipsius fonte una existis, in cognitione tui definivisti. Cogit omnino et convenit graves et iniquas impietates, nunc quidem linguas crispans, nunc vero iterum miserorum studiis elata, quos ipsa praesentes prae securitate decipit simul et corrumpit. Jam autem volo praesidiis ipsius ingenium expendere. Quid enim ait? Aut teneamus, inquit, cujus jam compotes facti sumus, aut fiat sicut ipsi volumus. Cecidit et cecidit quidem interfectus: dolo ne, inquit, an atroci aliqua calliditate, nihil refert. Illud solum grande ducit, quod propter pravas cogitationes in ipsum irrepsit. Multitudinem, inquit, habemus. Progrediar et ipse paulo ulterius, ut insani belli spectator fiam: ipse, inquam, progrediar, insanorum bella sedare antea solitus. Age sane Mars, Ari, clypeis utendum est: ne tu hoc feceris, obsecro, detineat igitur te Veneris congressus. Verum utinam quemadmodum turba plausibilis videris, sic et pietate vigeres erga Christum. Ecce iterum supplex venio, et armorum copia pollens, pugnare nolo: Christi vero fide munitus, cum te sanare, tum alios curare volo. Cur igitur ais ea te facere quae moribus tuis non conveniunt? Sed qua quiete, dic mihi, dic, quaeso, aut quibus copiis cinctus, vel potius quo temeritatis provectus? O audaciam fulmine vindicandam! Audite quae nuper mihi indicavit, calamo virus instillante scribens: Sic, inquit, credimus. Deinde addens nescio quae insolenter et valde accurate elaborata, progressus ulterius nihil acerbitatis omisit, sed omnem, ut ita dicam, dementiae thesaurum aperuit: Expellimur, inquit, et receptionis nostrae securitas omnis tollitur. Sed haec parum ad rem, quae sequuntur attendite: ipsius enim verbis utar. Rogamus, inquit, si in eadem sententia maneat Alexandriae episcopus, facultatem nobis posthac dari ex legis praescripto legitimos et necessarios cultus Deo tribuendi. O insignem impudentiam, quam veritatis studio reprehendi oportebat! Quod enim illi ex animi sententia accidit, id dictionis compendio expressit. Quid ais, inepte? Dissidium speciosum scilicet nobis ulcus efferati erga me animi opponere paras, et in malo tecum implicatos perdere festinas. Quid, inquis, si nemo dignum me existimat qui recipiar? illud enim saepe impuro gutture clamas, ego vero contra tibi dicam: Ubi certum documentum et testimonium ingenii tui ostendisti? Quod oportuit te diis et hominibus explicare, et perspicue aperire, maxime cum venenati serpentes tum magis efferari soleant, quando in penitissimis lustris reconditos se esse sentiunt. Illud vero valde in eo urbanum est, quod sub persona pudoris tanto studio silentium simulet. Mitem et mansuetum te palam exhibes, cum malarum artium et insidiarum plenus multos fallas. Sed, o miseriam! diabolus ut voluit, Arium nobis iniquitatis officinam fecit. Accede ac dic mihi fidei tuae documentum, et nequaquam taceas. Heus! tu qui os obtortum et ingenium ab omnem improbitatem possides: unum dicis Deum? me suffragatorem habes: sic igitur sentias. Ejusdem essentiae ais esse Dei verbum quod principio fineque caret? hoc quoque laudo: sic credas. Si quid ulterius annectis, id tollo. Si quid ad impiam sejunctionem astruis, id ne videre me nec intelligere fateor. Si corporis hospitium ad divinarum functionum dispensationem assumis, non reprehendo. Si spiritum aeternitatis in praecellente Verbo genitum dicis, admitto. Quis novit Patrem, nisi qui venit a Patre? quem novit Pater, nisi quem ex se ab aeterno et sine principio genuit? Tu hypostasim peregrinam substituere putas oportere, male utique credens: ego vero praecellentis et omnia pervadentis potestatis plenitudinem Patris et Filii, essentiam unam esse cognosco. Si igitur tu aufers ab illo, a quo ne cogitatione quidem contentiosorum auferri unquam potuit; additionis autem characterem promoves, et signa quaestionum explicas, illi cui integram quidem ex seipso aeternitatem dedit, incorruptam vero immortalitatis intelligentiam per seipsum, et ecclesiae fidem attribuit. Abjice igitur, abjice tam stultae opinionis flagitium, facete et canore Ari, mala ad insipientium perfidiam decantans, Jure te diabolus sua subvertit malitia, et quibusdam fortasse hoc jucundum esse videtur: sic enim tibi persuades. Est vero plane pestiferum hoc malum. Age sane, relicto illo absurdarum opinionum studio, o miser Ari, audi: tecum enim dissero. Non sentis te ab Ecclesia Dei ejectum? periisti, certo scias, nisi teipsum respiciens, dementiam tuam damnes. Sed dices magnam multitudinem hominum te adjuvare, et curas tuas sublevare. Audi igitur, paululum aures tuas submittens, o impie Ari, et intellige tuam dementiam. Tu vero, Deus, qui omnium curam geris, adsis benignus iis quae dicuntur, si ex fide sunt. Ego enim homo tuus divina providentia fretus, ex scripturis Graecis et Romanis, iisque vetustissimis, insaniam Arii aperte demonstrabo ante ter mille annos ab Erythraea praesignificatam atque praedictam, ait enim illa: Vae tibi, Libya, in maritimis sita locis: veniet enim tempus in quo cum populo et filiabus tuis certamen grave, durum et omnino difficile subire cogeris, ex quo omnium fides et pietas judicabitur: tu vero ad extremum exitium devergis; vos enim coelestium florum receptaculum convellere ausi estis, et morsu discerpere, atque adeo ferreis polluistis dentibus. Quid igitur callide veterator, ubi locorum esse fateris? Illic scilicet: habeo enim litteras, quas ad me furoris tui calamo scripsisti, in quibus ais omnem Libyae populum conspirare tecum ad salutem. Si vero negaveris haec ita se habere, Deum testor, me vetustissimum Erythraeae exemplar Graece scriptum habere, quod Alexandriam mittam, ut quam citissime pereas. Anne tu sine peccato furcifer? anne manifeste periisti miser, tanto malo circumseptus? Novimus quid moliaris: quae cura, quis metus te perturbet, non nos latet, infelix et calamitose. O mentis tuae stuporem, qui morbum et inopiam animae tuae non reprimis, impie; qui veritatem variis confodis sermonibus: et cum talis sis, nos vituperare non vereris, et nunc redarguens, ut tibi videtur, nunc vero commonens tanquam fide et doctrina praestantior, a quo scilicet miseri auxilium sibi suppeditari cupiunt: tametsi neque congredi cum tali oportet, neque omnino illum compellare, nisi quis in subdolis hujus verbis recte vivendi spem et in versibus reconditam esse putet. Sed non est hoc verum: longe sane abest, o imprudentiam vestram, qui cum isto vos commiscetis. Quis igitur furor vos hujus acerbam linguam et aspectum tolerare coegit? Esto, sed jam ad te sermonem converto, o hominem animo imprudentem, lingua volubilem, mente infidelem: da mihi disputationis non amplum dico et latum campum, sed circulo recte circumscriptum: neque putrem, sed natura firmum solidumque, o impie et pessime et dissimulator; cogor enim ista dicere, imo vero laqueum tibi injiciam, et disputatione impeditum in medium te adducam, ut omnis populus improbitatem tuam videat. Sed ad rem ipsam progrediar. Lotae utique sunt manus: pergamus precibus invocare Deum, aut potius contineamus nos parumper. Dic mihi, calidissime, quem Deum in auxilium tuum implorabis? Sed continere me nequeo. O tu omnium auctor, Domine, o singularis virtutis Pater, propter hunc impium Ecclesia probra, dolores, imo vero vulnera et moerores patitur. Arius tibi locum jam adaptat, idque admodum praeclare, in quo, ut puto, constituens sibi ipsi synodum, quae filium tuum Christum illum ex te genitum, illum nostri auxilii ducem, adoptionis lege arroget ac teneat. Audi, obsecro, mirandam fidem. Te, Domine, loco moveri existimat, te definitae sedis terminis circumscribere audet. Ubi enim tu non praesens es? aut ubi operationem tuam atque efficaciam ex legibus tuis omnia pervadentibus non sentiunt omnes? Omnia enim ipse contines, et extra te nec locum nec aliud quidquam cogitare fas est. Sic potentia tua cum operatione infinita est. Tu autem Deus exaudi: at vos populi advertite mentem. Hic enim est impudens et nequam, qui ad extremam improbitatem et iniquitatem progressus, pietatem simulat. Apage, inquit, nolo Deum injuriis obnoxium videri, ac ob id suppono et fingo mirabilia sane fide, quod Deus cum novellam et nuper creatam Christi substantiam faceret, auxilium sibi ipsi praeparavit, ut mihi quidem videtur. Quod enim, inquit ab ipso abstuleris, id minus. Tibi igitur haec fides est, o lues et pernicies? Tu ex hypothesi figmentum sumis eum, qui gentium figmenta condemnavit? Tu adscititium eum vocas et velut officiorum ministrum, qui sine cogitatione et ratiocinatione, eo quod semper una cum Patris aeternitate existat, omnia perfecit? Adapta jam si audes, adapta inquam, Deo, quod praecaveat, et metuat, et speret eventurum; quod cogitet, et ratiocinetur, et quod considerans sententiam suam dicat, et verba formet; quod delectetur, rideat, doleat. Quid igitur ais miserorum omnium miserrime? O virum malitiae plane peritum, intellige si potes, quod in tua ipsius versutia consumeris improbus. Christus, inquit. propter nos passus est. At ego jam dixi quod sub forma corporis missus est. Sane, inquit: sed metuendum ne aliqua in re imminuere illum videamur. O ferarum interpres, anne insanis, dum ista dicis, et aperte furis? Ecce enim mundus ipse forma est sive figura, et astra characteres suos ostendunt; et omnino spiritus hujus globosi orbis, species quaedam est eorum quae sunt, et quasi figuratio. Nihilominus Deus ubique adest. Ubinam igitur in Deo contumeliae sunt? aut qua in re minuitur Deus? O parricida aequitatis. Considera, ex teipso conjecturam capiens, si peccatum videtur esse, in Christo adesse Deum. Ille quidem perspexit ignominiam sermonis, nec tarde poenas irrogavit. Praeterea quotidie in mundo peccata committuntur, et tamen Deus adest, nec diu supplicia differuntur. Qua igitur in re minuitur potestatis ejus magnitudo? an ubique patitur? nihil opinor, mundi enim mens per Deum est: per ipsum omnis stabilitas, per ipsum omne jus. Christi fides sine principio ex ipso est. Omnino autem Christus Dei lex est, per ipsum immensitatem et infinitatem habens. Sed de his ex te tuoque ingenio cogitare videris. O furorem insignem! Converte nunc in tuum ipsius exitium diaboli gladium. Videte omnes, videte, ut lamentabiles praetendat voces viperae morsu laesus, ut venae ipsius et carnes veneno imbutae acerbos cicant cruciatus: ut corpus ipsius tabe defluxit attenuatum, et squalore, sordibus, et lamentatione, et pallore, et horrore, et mille denique malis plenum misere exaruit: ut aspectu deformis, et illuvie sordida capillorum sylva, ut totus semimortuus, et aspectu ipso jam languido, vultu exangui et curis absumpto: ut simul omnia quae concurrerunt, furor, insania, vanitas propter mali diuturnitatem agrestem et ferum reddiderunt. Ne sentit quidem quibus sit in malis. Efferor, inquit, prae voluptate, et tripudio, saltuque lascivio prae gaudio, et exulto. Et rursum valde juveniliter. Heu, inquit, periimus, hoc quidem certe verum est: tibi enim soli malitia largiter studia et amores sui suppeditavit: quodque magno pretio emerat, tibi facillime donavit. Age vero jam dic, ubi praeclara illa tua monita? Ablue teipsum Nilo, si fieri potest, homo absurdi stuporis plenissime: quippe universum orbem terrarum flagitiis tuis perturbare omni studio contendisti. Nonne intelligis quod ego jam, qui Dei homo sum, omnia sciam? At vero jam dubito utrum manere an abire oporteat, neque enim adhuc visu tantum contendere possum, et peccatum erubesco, o Ari. Nos in luce collocasti, teipsum vero in tenebras conjecisti miser, hic enim visus est laborum tuorum exitus. Sed illuc iterum redeo multitudinem; hominum circa te vagantium esse ais, par est, opinor: et recipe eos, recipe inquam: nam lupis et leonibus sese devorandos praebuerunt. Verum etiam horum unusquisque decem capitum accessione, et horum sumptu oppressus continuo poenas dabit, nisi quam celerrime ad salutarem Ecclesiam recurrens, charitatis pacem amore ac studio concordiae suscipiat. Non enim a te decipientur amplius de mala conscientia damnati: neque funditus perire sustinebunt sceleratis tuis quaestionibus implicati, manifesta enim et nota erunt in posterum sophismata tua: nec ipse quidquam proficies, frustra finges, aequitatem et sermonum lenitatem simulans, et simplicitatis, ut ita dicam, personam extrinsecus induens. Vanum erit omne artificium tuum: cito enim te veritas ipsa circumstabit: cito flammas tuas divinae potentiae, ut sic dicam, imber restinguet. Atqui socios et suffragato res tuos, qui se jam obnoxios curiae fecerunt, publicorum ministeriorum curae excipient, nisi quam citissime fugientes congressum tuum, incorruptam fidem amplexi fuerint. Tu vero, vir ferree, da mihi aliquod specimen propositi tui, si tibi ipsi fidis, et fidei firmitate fretus es, ac puram omnino habes conscientiam. Veni ad me, veni inquam ad Dei hominem: crede quod interrogationibus meis cordis tui abdita scrutabor: et si quid insaniae in te residere videatur, divinam gratiam implorans, a morsu te melius curabo: si vero mente sana esse videberis, cognito in te veritatis lumine, Deo gratias agam, et mihi ipsi pietatis causa congratulabor.-- Et alia manu: Deus vos custodiat, carissimi.
 
 
-[0517D] {#pl.8.0517d}
+[517D] {#pl.8.517d}
 Per Syncletium et Gaudentium magistrianos perlata sunt haec, cum Paterius praefectus esset Aegypti, et lecta sunt in palatio.
 Κωνσταντῖνος σεβαστὸς Ἀρείω καὶ Ἀρειανοῖς.
 
 
-[0510A] {#pl.8.0510a}
+[510A] {#pl.8.510a.2}
 Κακὸς ἑρμηνεὺς ἀυτόχρημα εἰκών τε καὶ ἀνδριάς ἐστι τοῦ διαβόλου. ὥσπερ γὰρ ἐκεῖνον οἱ δεινοὶ πλάσται πρὸς ἀπάτης δέλεαρ πλάττουσιν, οἱονεὶ κάλλοις αὐτῶ εὐπρέπειαν ποσμηχανώμενοι, αἰσχίστω καθάπαξ ὄντι τῆ φύσει, ὅπως ἂν τοῖς ταλαιπώροις ἀπολλύοι, πλάνην αὐτοῖς προτείνων· τὸν αὐτὸν οὗτος ἂς οἶμαι τρόπον ποιήσειεν, ὧ μόνονσπουδῆς ἄξιον τοῦτο τ εἶναι δοκεῖ, τὸ, τὰ τῆς οἰκείας ἰταμότητος δηλητήρία ἀφειδῶς προβάλλεσθαι. τοιγάρτοι καινὴν, καὶ ἀφ οὗ γεγόνασιν ἄνθρωποι, οὐδεπώποτε φανεῖσαν ἀπιστίας εἰσάγει πίστιν. διόπερ οὐδὲν τῆς ἀληθείας ἄρα ἀπᾶδον ἐκεῖνο φαίνεται, τὸ πάλαι τῆ θεἴα ῥήσει διηρθρωμένον, ὅτι πρὸς τὸ κακόν εἰσι σοφυί. τί δ ἄν τις ἐκεῖνο λέγεσθαι τὴν τοῦ βουλεύεσθαι χάριν αὐτὸν ἀπολωλεκότα, μηκέτι κουφισμοῦ τινα ἐπικουρίαν εὓρασθαι ἐπιθυμεῖν; τί τοίνυν φημὶ, Χριστὲ, Χριστὲ Κὺριε, Κύριε; τί δή ποτε ἡμᾶς τὸ ληστήριον ὁσημέραι τιτρώσκει; ἕστηκεν ἐξεναντίας δεινή τις βιαία τόλμα, βρυχᾶται ἐπιπρίουσα τὸν ὀδόντα δύσμορφος ὑπ ἀτιμίας, καὶ παντοδαποῖς περιτετρωμένη ἐγκλήμασιν. αὓτη μέν τοι ἐν τῶ νόμω καὶ τῶ περὶ σοῦ κηρύγματι, ὡσπερ τισὶ ζάλαις τρικυμίαις κακῶν διαφορουμὲνη, ἐξερεύγεται μὲν ἐξώλεις λόγους, γράφουσα δὲ τούτους ἐκφαίνει, οὓς οὐδὲποτε ὁ τῶ ἀϊδίω τοῦ σαυτοῦ πηγῆς τῶ πατρὶ συνυπάρχων, ταῖς περὶ σεαυτοῦ γνώσεσιν ἀφώρισας συνάγει δὲ ὅλως καὶ συμφορεῖ δεινὰ ἄττα καὶ ἄνομα ἀσεβὴματα. νῦν μεν τὰς γλόττας κραδαίνουσα, νῦν δ αὖ πάλίν ταῖς τῶν ἀθλίων σπουδαῖς ἐπαιρομένη, οὓς ἐπ ἀδείας αὐτὴ παρόντας ἐξαπατᾶ καὶ φθείρει. βούλομαι δὲ ἤδη τοῦ προέδρου αὐτῆς τινι φύσιν ἐξετάσαι. τί γὰρ δὲ λέγει; ἢ κατέχωμεν, φησὶν, οὗ ἤδη ἐκγρατεῖς γεγόναμεν. ἣ γένεσθω ὡς αὐτοὶ βουλόμεθα. πέπτωκε. καὶ ταῦτα πέπτωκεν ἀναιρούμενος. δόλω, φησὶν, ὃ δεινότητι πανουργίας, οὐδὲν διαφέρει. σεμνὸν μόνον ἡγεῖται, ὃ διὰ πονηρᾶς ἐπινοίας εἰς αὐτὸν εἰσεῤῥύη. πλήθη, φησὶν, ἐχομεν· προβήσομαι δὴ μικρὸν αὐτὸς ἐπὶ τὸ πρόσθεν, ὡν ἂν τῶν τῆς μανίας πόλεμων θεατὴς γενώμαι. ἀυτὸς ἔφην ἐγὼ προβήσομαι, ὁ τοὺς τῶν ἀφρόνων πολέμους παύειν, εἰωθώς, ἄγε δὴ Ἄρες Ἄρειε, ἀσπίδων (ἲσ. ἦ.) ἦ χρεία. μὴ σύ γε τοῦτο ποιήσης ἱκετεύομεν, ἐπισχέτω γοῦν σέ ἡ τῆς Αφροδίτης ὁμιλία. ἀλλὰ γὰρ εἴθε ὡς τοῖς ὄχλοις ἄριστα συνηκκροτεῖσθαι δοκεῖς, οὕτω σοι τῆ περὶ τὸν Χριστὸν ἐυσεβεία προσῆν ἀκμάζειν. ἰδοὺ δὴ πάλιν αὖ ἰκέτης ἔρχομαι, καὶ τοῖς ὂπλοις πᾶν πλῆθος ἰσχύων, μάχεσθαι μὲν οὐκ ἐθέλω. τῆ δὲ τοῦ Χριστοῦ πεφραγμὲνος πίστει, σέ τε ἰάσασθαι καὶ τοὺς ἄλλους θεραπεῦσαι βούλομαι. τί οὖν φὴς ταῦτα πράττειν, ἂ μὴ τοῖς ἢθεσι προσῆκε τοῖς σοῖς; ἀλλὰ μετὰ ποίας ἡσυχίας, εἶπέ μοι, ἢ τίνα περιουσίαν περιβεβλημένος, μᾶλλον δὲ, ἐφ ὅ, τι προπετείας ἐληλακώς; ὣ τόλμης ὑπὸ κεραυνῶν ἀξίας καθαιρεθῆναι· ἀκούσατε γὰρ ἂ δεδήλωκε πρώην πρὸς μὲ, ἰδν ἀποστάζοντι γράφων τῶ καλάμω. οὓτω, φησὶ, πιστεύομεν. εἶτα προσθεῖς οὐκ οἶδα ἅττα συβαρῶς πως καὶ μάλα ἀκριβῶς ἐξησκημένα, προϊὼν ποῤῥωτέρω, οὐδὲν ὅ, τι τῶν δεινῶν ἀπεσιώπησεν· ἀλλ ὄλον ὡς ἃν εἴπη τις τὸν τῆς παρανοίας ἢνέωξε θησαυρὸν. ἀπελαυνόμεθα, φησὶ, καὶ τὴν τοῦ εἰσδεχθῆιαι ἡμᾶς ἄδειαν ἀφαιροῦνται. ἀλλ οὐδέν πω ταῦτα πρὸς τὸ πρᾶγμα· τοῖς δὲ ἑξῆς προσέχετε τὸν νοῦν. αὐτοῦ γὰρ χρὴσομαι τοῖς ῥήμασι. δεόμεθα, φησὶν, ἐὰν ἐπὶ τῆς αὐτῆς ἐπιμένη γνώμης ὁ τῆς Ἀλεξανδρείας ἐπίσκοπος, ἡμῖν τοῦ λοιποῦ δοθῆναι κατὰ τὴν τοῦ νόμου διάταξιν τὰς ἐνθέσμους καὶ ἀπαραιτήτους θεραπείας τῶ Θεῶ ἐπιτελεῖν. ὦ δεινῆς ἀναιδείας, ἣν σπουδῆ τὴς ἀληθείας ἀπελέγξαι προσῆκεν· ὃ γὰρ αὐτῶ καθ ἡδονὴν ἐτύγχανεν ὃν τοῦτο τῆ συντομία τῆς φράσεως ἀπετυπώσατο. τί φῆς ἄτοπε; διάστασιν εὐπρόσωπον ἡμῖν τὸ σαπρὸν τῆς κατ ἐμὲ ἀγρίας σοῦ διανοίας ἐπιτειχίζειν μηχανᾶ; καὶ τοὺς ἐπὶ κακῶ σοι ποσπλακέντας ἀπολέσαι σπεύδεις; τί οὖν, φῆς, πράξω, εἰ μηδείς ἄξιον ἡγεῖταί με δέξασθαι; τοῦτο γὰρ πολλάκις ἐκ τῆς ἀνοσίας φάρυγγος ἐκβοᾶς. ἐγὼ δὲ τοὐναντίον ἔρομαί σε. ποῦ δὲ σαφὲς γνώρισμα καὶ μαρτύριον τῆς σεαυτοῦ διανοίας ἐπεδείξω; ἢν ἐχρῆνσε διαπτύξαντα, καὶ τοῖς θείοις καὶ τοῖς ἀνθρωτίνοις σαφῆ καταστῆσαι, καὶ μάλιστ ὅτι τὰ ἰοβόλα τῶν ἑρπετῶν, καὶ τηνικαῦτα μᾶλλον ἀγριαίνειν πέφυκεν, ὅταν ἑαυτὰ τοῖς τῶν φωλεῶν μυχοῖς ἐνιδρυθέντα αἴσθηται. ἐκεῖνο δέ γε λίαν ἀστεῖον αὐτοὺ, τὸ σπουδαίως εὕ μάλα καθάπερ ὑπό τι προσωπεῖον αἰδοῖς σιγὴν πλάττεσθαι. τῆ μηδὲ τοῦ χρήματος τέχνη, τιθασσὸν σεαυτὸν καὶ χειροὴθη σὺ γε παρέχεις, κακῶν δὲ μυρίων καὶ ἐπιβουλῶν ἔνδον γέμων, τοὺς πολλοὺς λελήθας. ἀλλ ὼ τῆς ἁθλιότητος· ὡς ὁ πονηρός βεβούληται, οὕτως Ἄρειον ἡμῖν ἀνομίας ἐργαστήριον κατεστήσατο. λέγε δὲ νῦν μοι παρελθὼν τῆς σεαυτοῦ πίστεως τὸ γνώρισμα, καὶ μηδαμῶς γε ἀποσιωπήσης. ὦ τὸ μὲν στόμα διάστροφον, τῆν δὲ φύσιν ὀξύῤῥοπον πρὸς πονηρίαν κεκτημένε· ἕνα λέγεις Θεόν; σύμψηφον ἔχεις κἀμὲ, οὓτω φρόνει. τῆς οὐσίας αὐτοῦ ἅναρχον καὶ ἀτελεύτητον λόγον εἶναι φῆς; στέργω τοῦτο. οὒτω πίστευε. εἴ τι περαιτέρω προσπλέκεις, τοῦτ ἀναιρῶ· εἴ τι πρὸς ἀσεβῆ χωρισμὸν συγκατατάττεις, τοῦτο οὔτε ὁρᾶν, οὒτε νοεῖν ὁμολογῶ. εἰ τὴν τοῦ σώματος ξενίαν πρὸς οἰκονομίαν τῶν θείων ἐνεργειῶν παραλαμβάνεις, οὐκ ἀποδοκιμάζω. εἰ τὸ πνεῦμα τῆς ἀϊδιότητος ἐν τῶ ὑπερέχοντι λόγω γεγενῆσθαι λέγεις, δέχομαι. τίς ἔγνω τὸν πατέρα, εἱ μῆ ὁ ἐλθὼν ἀπὸ τοῦ πατρός; τίνα ἔγνω ὁ πατὴρ, εἰ μὴ ὃν ἀϊδίως καὶ ἀνάρχως ἐξ αὑτοῦ γεγέννηκε; σὺ μὲν ὑπόστασιν ξένην ὑποτάττειν οἲει δεῖν, κακῶς δὴ που πιστεύων· ἐγὼ δὲ τῆς ὑπερεξόχου καὶ ἐπὶ πάντα διηκούσης δυνάμεως τὸ πλήρωμα πατρὸς καὶ υἱοῦ, οὐσίαν μίαν εἶναι γινώσκω, εἰ τοίνυν μὲν σὺ ἀφαιρεῖς ἀπ ἐκείνου ἀφ οὖ χωρισθῆναι οὐδὲ διανοία τῶν ἐρεσχελούντων δεδύνήται οὐδεπώποτε οὐδέν· προσθήκης δὲ χαρακτῆρας ὁδοποιεῖς, καὶ ὃλως γνωρίσματα ζητήσεων διορίζεις, ἐνόίνω ὧ ὁλόκληρον μὲν ἐξ ἑαυτοῦ τὰ ἀϊδιότητα δέδωκεν, ἀδιάφθορον δὲ τὴν ἔννοιαν, ἀθανασίας τε δι ἑαυτοῦ καὶ ἐκκλησίας ἔνειμε πίστιν. κατάβαλε οὖν δὴ, κατάβαλε τὸ εὔηθες τοῦτο ἀνόμημα, ὦ ἀστεῖε σὺ καὶ εὒφωνε, καὶ τὰ κακὰ πρὸς ἀπιστίαν τῶν ἀνοήτῶν ἐξάδων. εἰκότως ἄρα σε ὅ πονηρὸς τῆ ἑαυτοῦ κατεστρέψατο κακία, καὶ τοῖς μὲν ἴσως ἤδη τὸ τοιοῦτον εἶναι δοκεῖ. οὒτο γὰρ σεαυτὸν πέπεικας. ἔστι δὴ πάντη ὀλέθριον τὸ κακόν. φέρε δὴ τῆς ἐν τοῖς ἀτοπήμασι διατριβῆς ἀπαλλαγεὶς, ἄκουε ὦ δαιμόνιε Ἄρειε· σοὶ γὰρ διαλέγομαι. τῆς ἐκκλησίας δή που τοῦ Θεοῦ ἀποκεκηρυγμένος οὐξ αἰσθάνη; ἀπόλωλας, εὖ ἲσθι, ἐὰν μὴ βλέψας εἰς σεαυτὸν, τὴν παροῦσάν σοι κατακρίνης ἄνοιαν. ἀλλ ἐροῖς, ὡς ὄχλοι συμπράττουσί σοι, καὶ τὰς φρον τίδας ἀπελαύνουσιν. ἄκουε δὴ μικρὸν ὑποσχὼν τὰ ὦτα, ὦ ἀνόσιε Ἀρειε, καὶ σύνες τῆν σεαυτοῦ ἄνοιαν. σὺ δὲ ὦ πάν των κηδεμὼν Θεὸς, εὐμενὴς εἲης τῶ λεγομένω, εἰ πίστεως ἔχοιτο. ἐγὼ γὰρ ὁ σὸς ἄνθρωπος ἵλεω ἔχων τῆν παροῦσαν προμήθειαν, καὶ ἐξ ἑλληνικῆς, καὶ ἐκ ρωμαϊκῆς γραφῆς πάνυ ἀρχαιοτάτης σαφῶς ἀποδείξω τήν Ἀρείου μανίαν, πρὸ τρισχιλίων που ἐτῶν ὑπὸ τῆς Ἐρυθρᾶς προῤῥηθεῖσάν τε καὶ προφημισθεῖσαν. ἒφη γὰρ ἐκείνη γε· Οὐαί σοι, Λιβύη ἐν παραλίοις κειμένη χώροις· ἥξει γάρ σοι καιρὸς, ἐν ὧ μετὰ τῶν δήμων καὶ τῶν σαυτῆς θυγατέρων δεινὸν ἀγῶνα καὶ ὠμὸν καὶ παγχάλεπον ὑπελθεῖν ἀναγκασθήση, ἀφ οὗ κριτήριον μὲν εἰς ἅπαντας πίστεώς τε καὶ ἐυσεβείας διαδοθήσεται· σὺ δὴ πρὸς ἔσχατον ἀποκλίνεις καταστροφῆς· ὑμεῖς γὰρ τῶν οὐρανίων ἀνθῶν τὸ δεκτήριον ἀνασπάσαι τετολμήκατε, καὶ δήγματι σπαράξαι· καὶ μὲν δὴ σιδηροϊς ἐχράνατε τοῖς ὀδοῦσι. τί δῆτα, ὦ πανοῦργε; ποῦ γῆς σαυτὸν εἶνκι νῦν ὁμολογεῖς; ἐκεῖ δηλονότι· κατέχω γάρ σου τὰ γράμματα, ἃ τῶ τῆς μανίας καλάμω πρὸς μὲ διεχάραξας, ἐν οἷς φῆς πάντα τὸν Λίβυν δῆμον σύμψηφον εἶναί σοι πρὸς σωτηρίαν δήπου. εἰ δὴ οὖ φὴσεις ταυτί οὕτως ἒχειν, μαρτύρομαι ἢδη τὸν Θεὸν, ἦ μὴν ἀρχαιώτατον τῆς Ἐρυθρᾶς πύκτιον, δι ἑλληνικῆς συνετεταγμένον γλώττης, εἰς Ἀλεξάνδρειαν ἀποστέλλειν, ὡς ἂν θᾶττον ἀπόλοιο. εἶτα σὺ ἀναμάρτητος, ὦ δικρανοφόρε; εἶτα οὐ σαφῶς ἀπόλωλας ὦ, ἄθλιε, τοιούτω δεινω περιεστοιχισμένος; ἴσμεν, ἴσμεν σου τὸ ἐγχείρημα· ποία φροντὶς, ποῖόν σε θράττει δὲος, οὐ λέληθεν ἡμᾶς, ὦ δύστηνε καὶ ταλαίπωρε. ὢ τῆς ἀμβλύτητος τῶν σῶν φρενῶν, ὃς οὐδὲ τὴν νόσον καὶ τὴν ἀμηχανίαν τῆς σεαυτοῦ ψυχῆς ἀναστέλλεις, ὦ ἀνόσιε· ὃς τὴν ἀλὴθειαν ποικίλοις διορύττεις λόγοις· καὶ τοιοῦτος ὢν οὐκ αἰσχύνη ἡμᾶς ψέγων, καὶ νῦν μὲν ἐλέγχων ὢς γε οἴει· νῦν δ αὖ πάλιν νουθετῶν, ὡς πίστει καὶ λόγοις ὑπερφέρων (ἴσ. καί) περὶ οὗ δῆτα οἱ ἄθλιοι ἐπικουρίαν ἑαυτοῖς πορίζεσθαι γλίχονται· καί τοι οὐδὲ συγγίνεσθαι τῶ τοιούτω ἐχρῆν, οὐδὲ ὅλως αὐτὸν προσφθέγγεσθαι, πλὴν εἰ μή τις ἐν τοῖς ὑπούλοις τούτου ῥήμασι τὴν τοῦ ὀρθῶς βιοῦν ἐλπίδα τοῖς μέτροις ἀποκεῖσθαι οἴεται. ἀλλ οὐκ ἔστι τοῦτο· πολλοῦ γε δεῖ. τὸ δὲ ἀληθὲς, ὢ τῆς ὑμετέρας ἀνοίας, ὅσοι τούτω συναναγίνεσθε!τίς ἄρα οἶστρος ὑμᾶς τῆς χαλεπῆς τούτου γλώττης καὶ τῆς ὄψεως ἀνάσχεσθαι κατηνάγκασεν; ἀλλ ἐπ αὐτὸν ἤδη σε βαδιοῦμαι τῶ λόγω, ὦ τὴν μὲν ψυχὴν ἄφρων σὺ, τὴν δὲ γλῶτταν στωμύλε, ἄπιστε δὲ τὰς φρένας, δὸς δή μοι τοῦ λόγου οὐκ ἀμφιλαφὲς πλέγω καὶ ἱππήλατον πεδίον, ἀλλ οὖν κύκλω γε εὐ περίγραφον· μὴ σαθρὸν μόνον, ἀλλ ἐῤῥωμένον τε καὶ στεῤῥὸν τῆ φύσει, ὦ ἀνόσιε δῆτα καὶ κάκιστε, καὶ κρυψίνου· ἐξάγομαι γὰρ ταῦτα λέγειν· μᾶλλον δὲ βρόχον ἤδη σοι περιάψας, καὶ συμποδίσας τῶ λόγω εἰς μέσους σε καταστήσω, ὡς ἂν πᾶς ὁ δῆμος τὴν σὴν καταμάθη φαυλότητα. ἐπ αὐτὸ δὲ πορεύσομαι ἤδη τὸ πρᾶγμα. νενιμμέναι δήπουθέν εἰσιν αἱ χεῖρες προσίωμεν ταῖς εὐχαῖς ἐπικαλέσαι δὴ τὸν Θεόν. μᾶλλον δὲ μικρὸν ἐπισχὼν, εἰπέ μοι ὦ θερμότατε σὺ, τίνα Θεόν ἐπικαλέση πρὸς βοήθειαν; ἀλλὰ γὰρ ἢρεμεῖν οὐ δύναμαι. ὦ τῶν πάντων ἔχων τὸ κῦρος δέσποτα ὦ τῆς μονὴρους δυνάμεως, ὦ πάτερ, διὰ τουτονὶ τὸν ἀνόσιον ὀνείδη τε, καὶ λύπας, καὶ μέν τοι καὶ τραύματα, καὶ ὀδύνας ἡ σὴ ἔχει ἐκκλησία. Αρειός σοι τόπον ἤδη προσαρμόζει, καὶ μάλα γε εὐφυῶς, ἐφ οὖ καθιζάνων οἶμαι σύνοδον ἑαυτῶ, ἢ παῖδα τὸν Χριστὸν τὸν σὸν, τὸν ἐκ σοῦ, τὸν τῆς ἡμετέρας ἐπικουρίας ἀρχηγέτην, θέσεως νόμω περιποιεῖται καὶ ἴσχει. ἐπάκουσον, ἀντιβολῶ σε, τῆς θαυμασίας πίστεως, σὲ τῆν κατὰ τὸν τόπον κινεῖσθαι δέσποτα κίνησιν οἲεται, σὲ τῆς ἀφωρισμένης καθέδρας κύκλω περιγράφειν τολμᾶ. ποῦ γὰρ οὐκ ἔστιν ἡ σὴ παρουσία; ἢ ποῦ τὴν σὴν οὐ πάντες ἐνεργείαν ἐκ τῶν πάντα σου διηκόντων νόμων αἰσθάνονται; πάντα γὰρ αὐτὸς περιέχεις, καὶ ἔξω σου οὔτε τόπον, οὒτε ἄλλο οὐδὲν ἐπινοῆσαι θέμις. οὓτως ἡ σὴ αὔναμις μετ ἐνεργείας ἐστὶν ἄπειρος. σὺ μὲν δή ἐπάκουσον ὁ Θεὸς, ὑμεῖς δὲ πᾶς ὁ λαὸς προσέχετε τὸν νοῦν. ὁ γὰρ ἀναίσχυντος οὗτος καὶ ἀχρεῖος, ὁ ἐπ ἄκρον μοχθηρίας τε καὶ ἀνομίας ὁμοίως ἐληλακὼς, εὐλάβειαν σκήπτεται. ἄπαγε, φησὶν, οὐ βούlgr;ομαι τὸν Θεὸν ἐγὼ ὕβρεων πάθει δοκεῖν ἐνέχεσθαι· καὶ διὰ τοῦτο ὑποτίθεμαι καὶ πλάττω θαυμάσιά γε τῆ πίστει, ὡς ὁ Θεὸς νεογενῆ καὶ νεόκτιστον οὐσίαν Χριστοῦ ποιησάμενος, βοηθειαν ἑαυτῶ παρεσκευάσατο, ὥς γέ μοι δοκεῖ. ὃ γὰρ ὃν, φησὶν, ἀπ αὐτοῦ ἀφέλης, τοῦτο ἔλαττον πεποίηκας. εἶτα, ὦ λυμεὼν καὶ ὀλέθριε, σοὶ τοῦτό ἐστι πίστις; σὺ καθ ὑπόθεσιν καὶ πλάσμα λαμβάνεις τὸν τὰ πλάσματα τῶν ἐθνῶν κατακρίναντα; σὺ ἐπείσακτον καλεῖς, καὶ ὥσπερ καθηκόντων ὐπηρέσην. τὸν ἄνευ ἐνθυμήσεως καὶ λογισμοῦ, τῶ συνϋπάρχειν τῆ τοῦ πατρὸς ἀϊδιότητι, πάντα διανύσαντα; ἐφάρμοσον νῦν, εἰ δὴ τολμᾶς, ἐφάρμοσον τῶ Θεῶ καὶ τὸ εὐλαβεῖσθαι, καὶ τὸ φοβεῖσθαι, καὶ τὸ ἐλπίζειν τὸ ἐκβησόμενον· ἒτι δὲ τὸ ἐνθυμεῖσθαι, τὸ λογίζεσθαι τὸ σκεπτόμενον γνώμην ἀποφαίνεσθαι καὶ διαρθροῦν, καὶ ὄλως τὸ τ ἐρπεσθαι, τὸ γελᾶν, τὸ λυπεῖσθαι, τί τοίνυν φῆς ὦ τῶν ἀθλίων ἀθλιώτερε; ὧ τῆς κακίας αὐτόχρημα μῆστορ, σύνες δὴ εἰ δύνασαι, ὡς ἐν αὐτῆ γέ σου πανουργία μοχθηρὸς ἂν ἀναλίσκα. ὁ Χριστὸς, φησὶ, δι ἡμᾶς πέπονθεν ἀλλ ἤδη φθάσας ἔγωγε εἶπον, ὡς μορφη σώματος ἀπεστάλη. καί φησιν· ἀλλὰ δέος μὴ δόξωμεν κατά τι ἐλαττοῦν. εἶτα ὦ τῶν θηρίων μεσίτα, ταῦτα λέγων οὐ μαίνη καὶ σαφῶς λυττᾶς; ἰδοὺ γὰρ ὁ κόσμος, μορφὴ, εἴτουν σχῆμα τυγχάνει ὢν· καὶ οἱ ἀστέρες γε χαρακτῆρκς προβέβληνται· καὶ ὅλως τὸ πνεῦμα τοῦ σφαιροειδοῦς τούτου κύκλου, εἶδος τῶν ὄντων τογχάνει ὂν, καὶ ὥσπερ μόρφωμα. καὶ ὅμως ὁ Θεὸς πανταχοῦ πάρεστι. ποῦ τοίνυν εἰσὶν ἐν τῶ Θεῶ αἱ ὔβρεις· ἢ κατὰ τί ὁ Θεὸς ἐλαττοῦται; ὦ πατροκτόνε τῆς ἐπιεικείας σύ. λόγισαι δὴ οὖν ἐκ σαυτοῦ τεκμαιρὸμενος, καὶ ἐνθυμήθητι, εἰ ἁμάρτημα εἶναι δοκεῖ, τὸ ἐν Χριστῶ παρεῖναι τὸν Θεόν. ἐκεῖνσς μὲν οὖν κατεῖδε τὴν ἀτιαίαν τοῦ λόγου καὶ τὴν τιμωρίαν οὐ βραδέως ἐπήγαγε. χωρὶς δὲ τούτων καθ ἑκάστην δήπουθεν ἡμέραν ἀμαρτήματα ἐν τῶ κόσμω γίνεται· καὶ ὃμως ὁ Θεὸς πάρεστι, καὶ τὰ τὴς δίκης οὐχ ὑστερίζει. τί οὖν κατὰ τοῦτο ἐλαττοῦται εἰς τὸ μέγεθος αὐτοῦ δυνάμεως, εἰ τὰ πανταχοῦ διαισθάνετας; οὐδὲν, οἶμαι. ὁ μὲν γὰρ τοῦ κόσμου νοῦς διὰ τοῦ Θεοῦ· δι αὐτοῦ πᾶσα διαμονὴ, δι αὐτοῦ πᾶσα δίκη. ἡ δὲ τοῦ Χριστοῦ πίστις ἀνάρχως ἐξ αὐτοῦ. ὃλως Θεοῦ νόμος ἐστὶ Χριστὸς, δι αὐτοῦ τὸ ἄπειρον ἅμα καὶ ἀτελεύτητον ἔχων. ἀλλὰ γὰρ σὺ κατὰ σεαυτὸν ἐννοῶν φαίνη; ὢ τῆς μανίας λίαν ! περίτρεψον νῦν εἰς τὴν σαυτοῦ ἀπώλειαν τὸ τοῦ διαβόλου ξίφος. ὁρᾶτε δὴ, ὁρᾶτε πάντες, ὡς γοερὰς ἤδη προΐσχετᾶι φωνὰς, τῶ τοῦ ἔχεως ἐνεσχημένος δήγματι· ὡς αἰ φλέβες αὐτοῦ καὶ σάρκες τῶ ἰφ ἐγκατειλημμέναι, δεινὰς ἀναμιγνύουσιν ὀδύνας· ὡς διεῤῥύηκεν αὐτοῦ τὸ σῶμα πᾶν, αὐχμοῦ τε καὶ θρήνων, καὶ ὠχριάσεως, καὶ φρίκης, καὶ μυρίων γέμει κακῶν, καὶ δεινῶς κατέσκληκεν· ὡς εἰδεχθὲς καὶ κατάῤῥυπον τὸ τῆς κόμης δάσος, ὡς ὅλος ἡμιθνὴς, καὶ ἐξασθεῶν ἤδη τὸ βλέμμα· ὡς ἄναιμον τὸ πρόσωπον, καὶ ὑπὸ μερίμνης ἐκτετηκός· ὡς ὁμοῦ πάντα εἰς αὐτὸν συνδραμόντα, οἶστρος, μανία τε καὶ ματαιότης, διὰ τὸ χρόνιον τοῦ πάθους, ἄγριόν τε καὶ θηριώδη σε πεποιήκασιν. αὐτίκα οὐδὲ ἐπαισθανόμενος οὗ δὴ κακοῦ τυγχάνει ὤν· αἴρομαι, φησὶν, ὑφ ἡδονῆς καὶ πηδῶ γε σκιρτῶν ὑπὸ χαρᾶς, καὶ πτεροῦμαι. καὶ πάλιν νεανικῶς γε λίαν· εἶεν, φησὶν, ἀπωλόμεθα. τοῦτο μέν γε καὶ ἀληθές ἐστι· σοὶ γὰρ μόνω ἡ κακία τὰς παρ ἑαυτῆς σπουδὰς δαψιλῶς κεχορήγηκε· καὶ ὃ πολλῆς ἑώνητο τιμῆς, τοῦτό σοι ῥᾶστα δεδώρηται. φέρε δὴ νῦν εἷπε, ποῦ τὰ σεμνὰ σοῦ ἐστι παραγγέλματα; ἀπόνηψαι δὴ σαυτὸν τῶ Νείλω, εἰ οἷόν τε, ὦ ἀτόπου γέμων ἄνθρωπε ἀναισθησίας· καίτοι σύ γε τὴν οἰκουμένην ἅπασαν τοῖς αὐτοῦ ἀσεβήμασι διαταράξαι ἐσπούδακας, ἆρά γε συνίης ὡς ἅπαντα ἤδη ὁ τοῦ Θεοῦ ἄνθρωπος ἐγὼ ἐπίσταμαι; ἀλλὰ γὰρ ἀπορῶ, πότερον μένειν, ἣ ἀπιέναι δεῖ. οὔτε γὰρ βλέπειν εἰς τοσοῦτον ἔτι δύναμαι, καὶ τὴν ἁμαρτίαν ἐπαισχόνομαι, ὦ Ἄρειε. ἡμᾶς μὲν εἰς φῶς κατέστησας, σαυτὸν δὲ εἰς σκότος, ὦ ταλαίπωρε, κατέβαλες. τοῦτό σοι τῶν πόνων πέφηνε τὸ τέλος. ἀλλ ἐκεῖσε πάλιν ἐπάνειμι. πλῆθος εἶναι φῆς τῶν περὶ σὲ ἀλωμένων. εἰκὸς οἶμαι, καὶ δέχου γε τούτους, δέχου φημί· λύκοις γὰρ καὶ λέουσιν ἑαυτοὺς βρωθησομένοὺς ἐκδεδώκασι. πλὴν ἀλλὰ καὶ τούτων ἕκαστος προσθήκη κεφαλῶν δέκα, καὶ τελέσμασι τούτων πιεσθεὶς, αὐτίκα δὴ μάλα ἱδρώσει, ἐὰν μὴ τὴν ταχίστην ἐπὶ τὴν σωτήριον δραμὼν ἐκκλησίαν, τὴν τῆς ἀγάπης εἰρὴνην τῶ φίλτρω τῆς ὁμονοίας ἐπανέληται. οὐ γὰρ δὴ ὑπὸ σοῦ λοιπὸν ἐξαπατηθήσονται ἐπὶ πονηρᾶ συνειδήσει κατεγνωσμένοι· οὐδ ἀνέξονται τέλεον ἀπολέσθαι, ταῖς μιαραῖς σου ζητήσεσιν ἐμπλακέντες. σαφῆ καὶ γνώριμα πᾶσι, πρὸς γοῦν τὸν ἑξῆς χρόνον, τὰ σά ἐστι σοφίσματα· καὶ μὴν οὐδὲ αὐτὸς ἀνύσαι τι δυνήση, ἀλλὰ μάτην σχηματιῆ, ἐπιείκειάν τε καὶ πραότητα λόγων καθυποκρινόμενος, καὶ ἀπλότητος, ὡς εἰπεῖν, προσωπεῖον ἄξωθεν περιτιθέμενος. μάταιον ἔσται σου τὸ ὅλον τέχνασμα· αὐτίκα γάρ σε ἡ ἀλήθεια περιστήσεται· αὐτίκα σου τὰς φλόγας ὁ τῆς θείας δυνάμευς, ὡς εἰπεῖν, ὄμβρος ἀποσβέσει. καὶ μέντοι καὶ τοὺς ἑταίρους καὶ ὁμογνώμονάς σου ἐνόχους εἶναι τῆ βουλῆ γενομένους, αἱ τῶν δημοσίων λειτουργημάτων καταλήψονται φροντίδες, ἐάν γε μὴ τὴν ταχίστην ἀποφύγοντες τὴν πρὸς σὲ συνουσίαν, τῆν ἀδιάφθορον ἀνταλλάξωνται πίστιν. συ δέ ὁ σιδηρόφρων ἀνὴρ, δεῖγμά μοι δὸς τῆς σῆς προαιρέσεως, εἰ σαυτῶ πιστεύεις, καὶ ἒῤῥωσαι τῶ βεβαίω τῆς πίστεως, καὶ καθαρὰν ὅλως ἔχεις συνείδησιν. ἧκε πρὸς ἐμὲ, ἧκε, φημὶ, πρὸς Θεοῦ ἄνθρωπον πίστευσον ὡς ταῖς ἐμαυτοῦ πεύσεσι διερευνήσομαί σου τὰ ἀπόῤῥητα τῆς καρδίας· κἂν μέν τι μανικὸν ἐνεῖναι δόξη, τὴν θείαν ἐπικαλεσάμενος χάριν, παρὰ δηγματός σε κάλλιον ἰάσομαι. ἐὰν δὲ ὑγιαίνων τὰ κατὰ ψυχὴν φανῆς, τὸ τῆς ἀληθείας φῶς ἐπεγνοὺς, ἔν σοι καὶ τῶ Θεῶ χάριν εἴσομαι, καὶ ἐμαυτῶ τῆς εὐσεβείας συνησθήσομαι.--καὶ ἄλλη χειρί· Ὁ Θεὸς ἡμᾶς διαφυλάξοι, ἀγαπητοί.
 
 
-[0518D] {#pl.8.0518d}
+[518D] {#pl.8.518d}
 Διὰ Συγκλητίου καὶ Γαυδεντίου μαγιστριανῶν ἐκομίσθη καὶ ταῦτα, ὅτε Πατέριος ἦν ἒπαρχος Αἰγύπτου, καὶ ἀνεγνώσθη ἐν τῶ παλατίω.
 
 ### EPISTOLA CONSTANTINI AD NICOMEDIENSES, CONTRA EUSEBIUM ET THEOGNIUM.( Conc. t. II, p. 277, ed. Lab. )
 EPISTOLA CONSTANTINI AD NICOMEDIENSES, CONTRA EUSEBIUM ET THEOGNIUM.( Conc. t. II, p. 277, ed. Lab. ) 23
 
 
-[0519] {#pl.8.0519}
+[519] {#pl.8.519}
 Const. Aug. catholicae Ecclesiae Nicomediensium.
 
 
-[0520A] {#pl.8.0520a}
+[520A] {#pl.8.520a}
 Omnes probe nostis, fratres dilectissimi, Dominum Deum scilicet et salvatorem Christum patrem et filium esse: Patrem dico sine principio, sine fine, parentem saeculi ipsius: Filium vero, hoc est Patris voluntatem, quae quidem neque per cogitationem aliquam assumpta est, neque ad operum suorum perfectionem per substantiam extrinsecus quaesitam accepta; qui enim hoc intelliget, hic habebit ad omne supplicii genus indefessam tolerantiam. Sed Dei filius Christus omnium opifex, et immortalitatis ipsius largitor genitus est, quantum ad fidem spectat eam qua credidimus: genitus est, imo vero progressus est ipse, cum omnino in Patre esset, ad eorum quae ab ipso facta sunt, ordinationem. Genitus igitur individuo quodam processu, voluntas enim simulatque domicilio ipsius infixa est, ea quae diversa indigent cura, secundum uniuscujusque qualitatem tractat atque administrat. Quid igitur est? quid inter Deum Patrem et Filium medium? nihil scilicet, ipsa enim rerum completio cognitione accepit voluntatis imperium, non quidem separata ex Patris essentia voluntatem separavit. Quod vero ad ista sequitur, quis est qui Dominum meum Christum filium reverentia magis ductus quam stultitia metuit? Num itaque patitur Deus? postquam augusti corporis habitatio ad notitiam propriae sanctitatis properat: an cadit sub tactum illum quod separatum est a corpore? Num igitur separavit hoc quod a corporis humilitate ablatum est? num vero vivimus, licet ad mortem, animae gloria corpus asciverit? Quid igitur hic innoxia et sincera fides dubitatione dignum offendit? nonne vides Deum augustius corpus elegisse, quo fidei indicia et virtutis suae documenta voluit ostendere? et jam confusum a diabolo errorem, humani generis perniciem excutere, novamque religionis doctrinam dare ignorantiae documento, indignas mentis cogitationes purgare, deinde vero mortis cruciatus retundere, ac immortalitatis praemia longe ante praedicere. Sed vos, quos ut deinceps fratres appellem, charitatis communio facit (non ignoratis me conservum vestrum), non ignoratis vestrae salutis praesidium, cujus curam ingenue suscepi, et per quod non solum armatos hostes nostros devicimus, verum etiam viventes adhuc coegimus humanitatis veram fidem profiteri. Ego vero in his bonis propter instaurationem orbis terrarum maxime gaudebam. Et enim admiratione plane dignum fuit tot gentes ad concordiam consensumque adduxisse, quae paulo ante dicebantur Deum ignorare. Verum quomodo cogniturae erant gentes ea, quae nullo contentionis studio intelligere curarent? Quid igitur cogitatis, fratres carissimi, quod nos ipsos accuso? Christiani sumus, et miserabili affectu dissentimus. Haec igitur ipsa est fides nostra? haec sanctissimae legis doctrina? Sed quae tandem est causa, ob quam praesentis mali pernicies excitata est? O rem absurdam! summum odium, quod omnis indignationis magnitudinem excedit! Quae tandem visa est hujus atrocitas? num Dei Filium negat ex individua Dei substantia processisse? Anne Deus ubique est? atqui hunc semper adesse nobis sentimus. Anne hujus potentia universitatis ornatus coaluit, atque separationis dissidio privatus est? Ne quid igitur a nobis actum sit, fratres carissimi, attendite, quaeso, praesentis doloris probationem. Vos illius confessores fore promisistis, quem esse negatis, cum vobis istud exitiabilis ille doctor persuaserit. Quis obsecro innocentem multitudinem ista docuit? Eusebius videlicet tyrannicae crudelitatis socius. Nam quod excubaret et omnino vigilaret pro tyranno, ex multis undique potest intelligi, siquidem istud episcoporum, eorumque vere episcoporum caedes testantur: istud crudelissima Christianorum persecutio palam clamat. Neque certe de iis quibus me affecit contumeliis hoc loco verba faciam, per quas adversariorum contra me concursus quantum fieri poterat maxime procurabantur, qui et oculis tanquam speculatoribus me observavit. Quin etiam ministerio prope militari, quo tyranno opem ferret, perfunctus est. Ac nemo existimet me imparatum minusque instructum esse etiam ad istas res, si opus fuerit, confirmandas. Verissime enim ostendi potest, tum presbyteros, tum diaconos a me manifesto deprehensos, qui Asebium assidue stipabant. Sed haec quidem omitto, quae nunc non eo dicuntur a me, quod ipse ea graviter et iniquo animo feram, sed quo eos suae ipsorum pudeat insaniae. Illud solum metuo, illud animo verso, quod vos video in hujus criminis societatem vocari. Nam institutione Eusebii et conversatione conscientia vestra a veritate deflexit. Verum hujus rei expedita est et facilis curatio, si modo episcopum fidelem et integrum nacti, oculos ad Deum denuo converteritis: quod quidem in praesentia est in vestra situm potestate, quodque etiam dudum penes vestrum judicium fuerat, nisi Eusebius ipse, de quo dixi, pravo eorum qui eum juverunt consilio huc praeceps ruisset, et rectum eligendi ordinem impudenter conturbasset. Sed quoniam mihi de hoc ipso Eusebio pauca dicenda sunt, quaeso libenter, attendite. Non vos praeterit concilium Nicaeae celebratum, cui ipse, sicut conscientiae meae munus postulabat, interfui, non alio sane animo, quam ut tum concordiam inter omnes constituerem, tum omnium maxime ut reprimerem penitus et submoverem eam rerum perturbationem, quae ex Arii Alexandrini amentia orta, illico ex absurdo et pernicioso conatu Eusebii vires collegit. Nam quanta concursione, amantissimi honoratissimique fratres, putatis istum Eusebium, utpote ipsa conscientia convictum, quanta cum ignominia mendaciis undique deprehensis, aggressum esse primum certos quosdam homines subornare qui pro eo deprecarentur: deinde a me auxilium petere, ne tanti sceleris damnatus de honoris sui gradu dejiceretur. Hujus rei testis est mihi Deus, qui tum mihi, tum vobis benignus perpetuo adsit, quod et meum pervertit judicium, et turpiter a veritate abduxit: quod et vos cognoscetis. Nam tum omnia gesta sunt ex-ejus sententia, qui perniciem omnem adhuc intra cogitationem suam abditam et occultam tenuit. Ac primum, ut caetera illius nequitiae facinora praeteream, audite, quaeso, quid nuper cum Theognio, quem dementiae socium habebat, perpetraverit. Ipse forte quosdam Alexandrinos qui a fide nostra defecerant, huc mitti jusseram, quandoquidem eorum opera dissidii flamma incensa erat. Sed isti honesti bonique scilicet episcopi, quos vera concilii dijudicatio ad poenitentiam agendam reservaverat, non solum eos admiserunt ad se, et secum tuto collocarunt, verum etiam illorum depravatis moribus communicarunt. Quamobrem ingratos istos aliquo pacto puniendos esse censui, et jussi, ut a suis abrepti sedibus longissime relegarentur. Jam vestrum est ea fide in Deum aciem mentis vestrae intendere, in qua vos semper mansisse constat, et nunc etiam manere decet, omnemque aetatem ita degere; ut episcopos integritate vitae, doctrinae puritate, tum benignitate etiam in omnes, eximios habentes, jure laetemur. Si quis autem temere pestes illas vel memoria, vel laudibus celebrare audeat, confestim servi Dei, hoc est mei ipsius opera poenas suae audaciae dabit. Deus vos, fratres carissimi, incolumes servet.
 
 
-[0524A] {#pl.8.0524a}
+[524A] {#pl.8.524a}
 Κωνσταντῖνος Σεβ. τῆ καθολικῆ Ἐκκλησία Νικομηδέων.
 
 
-[0519A] {#pl.8.0519a}
+[519A] {#pl.8.519a}
 Τὸν δεσπότην Θεὸν δηλαδὴ καὶ Σωτῆρα Χριστὸν ἀκριβῶς ἄπαντες ἴστε, ἀγαπητοὶ ἀδελφοὶ, πατέρα τε καὶ υἱὸν εἶναι. πατέρα φημὶ ἄναρχον, ἄνευ τέλους, γονέα τοῦ αἰῶνος αὐτοῦ· υἱὸν δὲ, τοῦτ ἔστι τὴν τοῦ πατρὸς βούλησιν, ἥτις οὔτε δι ἐνθυμὴσεώς τινος ἀνείληπται, οὔτε πρὸς τὴν τῶν ἔργων αὐτοῦ τελεσιουργίαν διά τινος ἑξεζητημένης οὐσίας κατελήφθη. ὃς γὰρ τοῦτο καὶ νοεῖ καὶ νοήσει, οὗτος ἕξει πρὸς ἅπαν τιμωρίας γένος ἀκάματον ὑπομονήν. ἀλλὰ γὰρ ὁ τοῦ Θεοῦ Χριστὸς ὁ τῶν ἁπάντων δημιουργὸς, καὶ τῆς ἀθανασίας αὐτῆς χορηγὸς, ἐγεννήθη ὅσον πρὸς τὴν πίστιν ἀνῆκεν ἧ πεπιστεύκαμεν· ἐγενήθη, μᾶλλον δὲ προῆλθεν αὐτὸς, καὶ πάντοτε ἐν τῶ πατρὶ ὢν, ἐπὶ τὴν τῶν ὐπ αὐτοῦ γεγενημένων διακόσμησιν. ἐγεννήθη τοίνυν ἀμερίστω προελεύσει. ἡ γὰρ βούλησις ὁμοῦ καὶ τῶ οἰκητηρίω αὐτῆς ἐμπέπηγε, καὶ ταῦθ ἅπερ διαφόρου δέεται ἐπιμελείας, κατὰ τὴν ἑκάστου ποιότητα πράττει τε καὶ διοικεῖ. τί οὖν ἐστι; τί μεταξὺ τοῦ Θεοῦ τοῦ πατρὸς καὶ τοῦ υἱοῦ; οὐδὲν δηλαδὴ· αὕτη γὰρ ἡ τῶν πραγμάτων συμπλήρωσις αἰσθήσει παρείληφε τὸ τῆς βουλήσεως πρόσταγμα, οὐχὶ δὲ μερισθεῖσα ἐκ τῆς τοῦ πατρὸς οὐσίας τὴν βούλησιν δίεστησεν. ὃ δὲ τούτοις ἕπεται, τίς ἐστιν, ὃς τοῦ Χριστοῦ τοῦ ἐμοῦ δεσπότου παιδὸς δι αἰδῶ μᾶλλον ἢ μωρίαν δέδιεν; ἆρ οὖν πάσχει τὸ θεῖον; ἐπειδὰν ἡ τοῦ σεμνοῦ σώματος οἴκησις πρὸς ἐπίγνωσιν τῆς ἰδίας ἁγιότητος ὁρμᾶ· ἢ ὑποπίπτει θίξει τὸ τοῦ σώματος ἐκκεχωρισμένον; ἆρ οὐχὶ διέστηκε τοῦ τ ὅπερ ἐκ τῆς τοῦ σώματος ἀφήρηται ταπεινότητος; οὐχἰ δὲ ζῶμεν, κἂν πρὸς θάνατον ἡ τῆς ψυχῆς εὔκλεια τὸ σῶμα προσκαλέσηται; τί τοίνυν ἐνταῦθα ἡ ἀβλαβής τε καὶ εἰλικρινὴς πίστις ἄξιον ἀμφιβολίας κατείληφεν; ἢ οὐχ ὁρᾶς ὅτι σεμνότερον σῶμα ὁ Θεὸς ἐξελέξατο, δι οὗ τὰ τῆς πίστεως τεκμήρια καὶ τὰ τῆς οἰκείας ἀρετῆς ὑποδείγματα ἔμελλεν ἐμφανίζειν; καὶ τὴν ἤδη συγκεχυμένην ὀλεθρίω πλάνην τοῦ ἀνθρωπίνου γένους ἀπώλειαν ἀποσείεσθαι, καινὴν τε θρησκείας διδόναι διδασκαλίαν τῶ τῆς ἀγνοίας ὑποδείγματι, τὰς ἀναξίας τοῦ νοῦ πράξεις καθαίρειν, ἔπειτα δὲ τὴν μὲν τοῦ θανάτου βάσανον ἐκλύειν, τὰ δὲ τῆς ἀθανασίας ἔπαθλα προαναφωνεῖν. ἀλλ ὑμεῖς, οὓς λοιπὸν ἀδελφοὺς ἡ τῆς ἀγάπης κοινωνία εἰκότως ὑπ ἐμοῦ προσαγορεύεσθαι ποιεῖ, οὐκ ἀγνοεῖτέ με τὸν ὑμέτερον συνθεράποντα, οὐκ ἀγνοεῖτε τὸ τῆς ὑμετέρας σωτηρίας ὀχύρωμα, ωὗ τὴν φρωντίδα γνησίως ἑπανήρημαι, καὶ δι οὗ τῶν ἡμετέρων ἐχθρῶν οὐ μόνον τὰ ὅπλα κατεμαχεσάμεθα, ἀλλὰ καὶ ζῶντας ἔτι τὴν ψυχὴν συγκατείρξαμεν πρὸς τὸ τῆς φιλανθρωπίας ἀληθῆ πίστιν ἐκφάναι. ἀλλ ἐγὼ ἐπὶ τοῖς ἀγαθοῖς τούτοις διὰ τὴν τῆς οἰκουμένης μάλιστα ἀνανέωσιν ἔχαιρον. καὶ γὰρ θαύματος ἦν ἄξιον ἀληθῶς ἔθνη τοσαῦτα εἰς ὁμόνοιαν ἐπαγαγεῖν, ἃ πρὸ βραχέος ἐλέγετο τὸν Θεὸν ἀγνοεῖν. πλὴν τί ἔμελλε γινώσκειν τὰ ἔθνη ταῦτα, ἃ οὐδεμίαν φιλονεικίας ἐπανήρηντο φροντίδα; τί οὖν νοεῖτε, ἀδελφοὶ ἀγαπητοὶ, ὡς ἡμᾶς αὐτοὺς αἰτιῶμαι; Χριστιανοί ἐσμεν καὶ οἰκτρᾶ διαθέσει αὔτη ἡ τοῦ ἀγιωτάτου νόμου διδασκαλία; ἀλλὰ τίς ἐστιν αἰτία, δι ἢν ὁ τοῦ παρόντος κακοῦ ὄλεθρος ἐξεγήγερται; ὢ τῆς ἀτοπίας; ὢ μίσους ὑπερβολὴ πάσης ἀγανακτήσεως μέγεθος ὑπερπαίουσα· τίς ἡ τοῦ λήστηρίου τούτου ἀναπέφανται δεινότης, ἢ τὸν τοῦ Θεοῦ υἱὸν ἀρνεῖται ἐξ ἀμερίστου τοῦ πατρὸς οὐσίας προεληλυθέναι; ἆρ οὐχὶ πανταχοῦ ἐστὶν ὁ Θεός; καίτοι γε τοῦτον πάντοτε παρεῖναι ἡμῖν αἰσθανόμεθα, ἆρ οὑχὶ διὰ τῆς τούτου δυνάμεως ἡ τῶν ὅλων συνέστηκεν εὐκοσμία, καὶ τοι γε τῆς τοῦ χωρισμοῦ διαστάσεως ἐστέρηται; μὴ οὖν ἡμῖν τι πέπρακται, ὦ ἀγαπητοὶ ἀδελφοὶ, καταμάθετε νῦν, ἀξιῶ, τὰς βασάνους τῆς παρούσης ἀλγηδόνος, ὁμολογητὰς ὑμᾶς εἶναι τούτου ἐπαγγέλλεσθε, ὃν εἶναι ἀρνεῖσθε, ὑμᾶς τοῦ πανώλους διδασκάλου πείθοντος. ἱκετεύω, τίς ἐστι ὁ ταῦτα διδάξας οὕτως ἄκακον πλῆθος; Ε ὐσέβιος δηλαδὴ, ὁ τῆς τυραννικῆς ὠμότητος συμμύστης. ὅτι γὰρ πανταχοῦ τοῦ τυράννου γεγένηται προσφύλαξ, πανταχόθεν ἐστὶ συνορᾶν. τοῦτο μὲν γὰρ αἱ τῶν ἐπισκόπων σφαγαὶ διαμαρτύρονται, ἀλλὰ τῶν ἀληθῶς ἐπισκόπων· τοῦτο δὲ ἡ χαλεπωτάτη τῶν Χριστιανῶν ἐκδίωξις διαῤῥὴδην βοᾶ. οὐδὲν γὰρ τῶν περὶ τῶν εἰς ἐμὲ γεγενημένων ὕβρεων νῦν ἐρῶ, δι ὦν ὅτι μάλιστα αἱ τῶν ἐναντίων μερῶν ἐπραγματεύσαντο συνδρομαί. οὖτος καὶ ὀφθαλμοὺς κατασκόπους ὑπέπεμπε κατ ἐμοῦ, καὶ μόνον οὐκ ἐνόπλους τῶ τυράννω συνεισέφερεν ὑπουργίας. μὴ δ ἐμέ τις οἴεσθω εἶναι πρὸς τὴν τούτων ἀπόδειξιν ἀπαράσκευον. ἔλεγχος γάρ ἐστιν ἀκριβὴς, ὅτι τοὺς πρεσβυτέρους καὶ διακόνους τοὺς Ἀσεβίω παρεπομένους φανερῶς ὑπ ἐμοῦ συνειλῆφθαι συνέστηκεν. ἀλλὰ ταῦτα μὲν παρίημι, ἃ νῦν οὐκ ἀγανακτήσεως ἕνεκεν, ἀλλ εἰς ἐκείνων αἰσχύνην ὑπ ἐμοῦ προενήνεκται. ἐκεῖνο μόνον δέδια, ἐκεῖνο διαλογίζομαι, ὅτι ὑμᾶς ὁρῶ πρὸς τὴν τοῦ ἐγκλήματος καλεῖσθαι κοινωνίαν. διὰ γὰρ τῆς Ε ὐσεβίου ἀγωγῆς τε καὶ διαστροφῆς συνείδησιν τῆς ἀληθείας κεχωρισμένην ἀνειλήφατε. ἀλλ ἔστιν οὐ βραδεῖα θεραπεία, εἴ γε ἐπίσκοπον πιστόν τε καὶ ἀκέραιον νῦν γοῦν λαβόντες, πρὸς τὸν Θεὸν ἀπίδητε· ὅπερ ἐπὶ τοῦ παρόντος ἐν ὑμῖν ἐστι. καὶ πάλαι ἐχρῆν τῆς ὑμετέρας κρίσεως ἢρτῆσθαι, εἰ μὴ ὁ προειρημένος Ε ὐσέβιος δεινῆ (f. d. προαιρέσει) τότε συλλαβομένων ἀυτῶ ἐνταῦθα ἐληλύθει. καὶ τὴν τῆς τάξεως ὀρθότητα ἀναισχύντως συνετεταράχει. ἀλλ ἐπειδὴ περὶ αὐτοῦ τοῦ Ε ὐσεβίου πρὸς τὴν ὑμετέραν ἀγάπην ὀλίγα προσῆκε φράσαι, μέμνηται ὑμετέρα ἀνεξικακία ἐπὶ τῆς Νικαέων πόλεως γεγενῆσθαι συνόδον, ἦ καὶ αὐτὸς ἐγὼ πρεπόντως τῆ τῆς ἐμῆς συνειδήσεως λατρεία παρὴμην, οὐδὲν ἕτερον βουλόμενος, ἢ ὁμόνοιαν ἄπασιν ἐργάσασθαι. καὶ πρὸ πάντων ἐλέγξαι τε καὶ ἀποσείσασθαι τὸ πρᾶγμα τοῦτο, ὁ τὴν μὲν ἀρχήνεἰλήφει διὰ τῆς Ἀρείου τοῦ Ἀλεξανδρέως ἀπονοίας, ἰσχυροπιοεῖτο δὲ παραχρῆμα διὰ τῆς Ε ὐσεβίου ἀτόπου τε καὶ ὀλεθρίας σπουδῆς. ἀλλ αὐτὸς οὗτος Ε ὐσέβιος, προσφιλέστατοι καὶ τιμιώτατοι, μεθ ὅσης νομίζετε συνδρομῆς, ἅτε δὴ ὑπὸ τῆς συνειδήσεως αὐτῆς ἡττώμενος. μεθ ὅσης δὲ αἰχύνης, τῆ πανταχόθεν ἐληλεγμένη ψευδολογία συνίστατο, ὑποπέμπων μέν μοι διαφόρους τogr;ὺς ἀξιοῦντας ὑπὲρ αὐτοῦ, ἐξαιτούμενος δὲ παρ ἐμοῦ συμμαχίαν τινὰ, ὅπως μὴ ἐπὶ τοσούτω ἐλεγχθεὶς πλημμελήματι, τῆς ὑπαρχούσης αὐτῶ τιμῆς ἐκβάλλοιτο. μάρτυς ἐστί μοι τούτου ὁ Θεὸς αὐτὸς, ὃς ἐμοί τε καὶ ὑμῖν φιλαγάθως ἐπιμένοι, ἐπεὶ κἀμὲ ἐκεῖνος περιέτρεψε, καὶ ἀπρεπῶς ὐφήρπασεν· ὃ καὶ ὑμεῖς ἐπιγνώσεσθε. πάντα μὲν γὰρ ἐπράχθη τότε καθὼς αὐτὸς ἐπόθει, πᾶν ὁτιοῦν κακὸν ἐπὶ τῆς ἑαυτοῦ διανοίας ἀποκρυπτόμενος. ἀλλὰ πρώην, ἵνα τὰ λοιπὰ τῆς τούτου σκαιότητος παρῶ, τί μάλιστα μετὰ Θεογνίου, ὃν τῆς ἀνοίας ἔχει κοινωνὸν, διεπράξατο, ἀκούσατε, παρακαλῶ. Ἀλεξανδρέας τινὰς τῆς ἡμετέρας πίστεως ἀναχωρήσαντας ἐνταῦθα κεκελεύκειν ἀποσταλῆναι, ἐπειδὴ διὰ τῆς τούτων ὑπηρεσίας ὁ τῆς διχονοίας ἢγείρετο πυρσός. ἀλλ οὖτοι καλοί τε καὶ ἀγαθοὶ ἐπίσκοποι, οὓς ἅπαξ ἡ τῆς συνόδου ἀλέθεια πρὸς μετάνοιαν τετηρήκει, οὐ μόνον ἐκείνους ὑπεδέξαντο, καὶ παρ ἑαυτοῖς ἢσφαλίσαντο, ἀλλὰ καὶ ἐκοινώνησαν αὐτοῖς τῆς τῶν τρόπων κακοηθείας. διὸ τοῦτο περὶ τοὺς ἀχαρίστους τούτους ἔκρινα πρᾶξαι· ἁρπαγέντας γὰρ αὐτοὺς ἐκέλευσα ὡς ποῤῥωτάτω ἐξορισθῆναι. νῦν ὑμέτερόν ἐστι, πρὸς τὸν Θεὸν ἐκείνη τῆ πίστει βλέπειν, ἢ πάντοτε καὶ γεγενῆσθαι καὶ συνέστηκέναι καὶ εἶναι πρέπει, καὶ διαπράξασθαι. οὕτως ἐπισκόπους ἁγνούς τε καὶ ὀρθοδόξους, καὶ φιλανθρώπους ἔχοντες χαίρομεν. εἴ τις δὴ ἢ πρὸς μνήμην τῶν λυμεώνων ἐκείνων, ἢ πρὸς ἔπαινον ἀπρονοήτως ἐξαφθῆναι τολμήσει, παραχρῆμα τῆς ἰδίας τόλμης διὰ τῆς τοῦθεράποντος τοῦ Θεοῦ, τοῦτ ἔστιν ἐμοῦ, ἐνεργείας ἀνασταλήταται. ὁ Θεὸς ὑμᾶς φυλάξοι, ἀγαπητοὶ ἀδελφοί.
 
 ### EPISTOLA AD THEODOTUM.( Conc. t. II, p. 283, ed. Lab. )
 
 
-[0523A] {#pl.8.0523a}
+[523A] {#pl.8.523a}
 EPISTOLA AD THEODOTUM.( Conc. t. II, p. 283, ed. Lab. ) 24
 
 
-[0523] {#pl.8.0523}
+[523] {#pl.8.523}
 Victor Constantinus Augustus Theodoto.
 
 
-[0524B] {#pl.8.0524b}
+[524B] {#pl.8.524b}
 Quanta vis divinae irae extitit, etiam ex iis quae Eusebio et Theognio acciderunt, facile licet tibi intelligere: qui in sanctissimam religionem debacchantes, Dei salvatoris nomen ipsa turma praedonum suorum etiam post impetratam veniam polluerunt. Nam tum maxime quando post concordem synodi consensionem, priorem errorem eos corrigere oportuit, absurdis istis opinionibus adhaerescere deprehensi sunt. Ob hoc igitur divina providentia ex populi sui numero eos exturbavit; quoniam neque tulit minime malas mentes amentia illa corruptas videre: et nunc debitas ab iis poenas exposcit, majores etiam deinceps in omni saeculo sumpturus. Quod prudentiae tuae indicare oportere putabam, ut si qua perversa admonitio istorum (quod non existimo) tuo insideat animo, ea ex animo deleta, puram ut decet, cogitationem, veram sanctificationem, intemeratam fidem servatori Deo praebere studeas. Etenim consentaneum est hoc ab eo fieri, qui incorruptis aeternae vitae praemiis dignus haberi constituerit. Deus te custodiat, frater dilecte.
 
 
-[0524C] {#pl.8.0524c}
+[524C] {#pl.8.524c}
 Νικητὴς Κωνσταντῖνος σεβαστὸς Θεοδότω.
 
 
-[0523B] {#pl.8.0523b}
+[523B] {#pl.8.523b}
 Ὅση τῆς θείας ὁργῆς ἡ ἰσχὺς πέφυκε, καὶ ἐξ ὧν Ε ὐσέβιός τε καὶ Θεόγνιος πεπόνθασιν εὐχερὲς καί σε μαθεῖν· οἳ εἰς τὴν ἁγιωτάτην παροινοῦντες θρησκείαν, τὸ τοῦ σωτῆρος Θεοῦ ὄνομα τῶ συστήματι τοῦ οἰκείου ληστηρίου καὶ μετὰ τὸ τυχεῖν συγγνώμης ἐμίαναν. ὅτε γὰρ μάλιστα μετὰ τὴν τῆς συνόδου ὁμογνώμονα συμφωνίαν ἐχρῆν τὴν προτέραν ἐπανορθώσασθαι πλάνηω, τότε τοῖς αὐτοῖς ἀτοπήμασιν ἐμμένοντες ἑάλωσαν. διὰ τοῦτο γοῦν ἡ θεία πρόνοια αὐτοὺς τοῦ ἑαυτῆς ἀπώσατο λαοῦ· ἐπειδὴ μηδὲ ἔφερε τὰς ἀκάκους ψυχὰς ὀλίγον ἀπονοία φθειρομένας καθορᾶν· καὶ νῦν μὲν ἀξίαν παρ αὐτῶν ἤτησε δίκην, μείζονα δὲ καὶ εἰς τὸ ἑξῆς διὰ τοῦ παντὸς αἰῶνος λήψεται. ὅπερ τῆ σῆ ἀγχινοία δηλωθῆναι δεῖν ἡγησάμην, ἵν εἴ τις κακὴ παραίνεσις τῶν τοιούτων, ὡς ἔγωγε οὐκ οἶμαι τῆ σῆ ἐνεκαθέσθη προαιρέσει, ταύτην τῆς ψυχῆς ἀφελόμενος, καθαρὰν, ὡς προσῆκε, τὴν διάνοιαν, εἰλικρινῆ τε καθοσίωσιν, καὶ ἄχραντον πίστιν τῶ σωτῆρι Θεῶ παρασχέσθαι προθυμηθῆς. καὶ γὰρ τοῦτο προσῆκὸν ἐστιν ὑπὸ τούτου πράττεσθαι, ὃ δ ἂν ἀκεραίων τῶν τῆς αἰωνίου ζωῆς ἐπάθλων ἀξιοῦσθαι βουλεύηται. ὁ Θεός σε διαφυλάξοι, ἀδελφὲ ἀγαπητέ.
 
 ### EPISTOLA CONSTANTINI AD MACARIUM.( Euseb. Vit. Const. l. III, c. 30-32.) De aedificatione martyrii Servatoris nostri.
 
 
-[0523C] {#pl.8.0523c}
+[523C] {#pl.8.523c}
 EPISTOLA CONSTANTINI AD MACARIUM.( Euseb. Vit. Const. l. III, c. 30-32.) De aedificatione martyrii Servatoris nostri. 25
 
 
-[0524] {#pl.8.0524}
+[524] {#pl.8.524}
 Victor Constantinus Maximus Augustus Macario.
 
 
-[0524C] {#pl.8.0524c}
+[524C] {#pl.8.524c.2}
 I. Tanta est Servatoris nostri gratia, ut nulla sermonis copia ad praesentis miraculi narrationem sufficere videatur. Nam sacratissimae illius passionis monumentum, sub terra jampridem occultatum tot annorum spatio delituisse, quo ad communi omnium hoste sublato, famulis ejus in libertatem vindicatis affulgeret, omnem revera admirationem superat. Nam tametsi omnes quotquot ubique terrarum sapientes habentur, in unum coacti, aliquid pro hujus rei dignitate dicere instituerint, ne ad minimam quidem ejus partem aspirare posse mihi videntur. Quippe hujus miraculi fides, omnem humanae rationis capacem naturam tantum excedit, quantum humanis divina praecellunt. Quocirca hic unus mihi ac praecipuus semper est scopus, ut quemadmodum veritatis fides novis quotidie miraculis inclarescit, sic etiam mentes omnium nostrum ad sanctissimae legis observantiam cum omni modestia et concordi alacritate incitentur. Quod quoniam omnibus perspectissimum esse confido, illud tibi in primis persuasum veiim, nihil mihi antiquius esse, quam ut sacrum illum locum quem Dei jussu turpissima adjectione simulacri velut gravi quodam pondere exoneravi; et qui ab initio quidem Dei judicio sanctus fuit, postea vero multo sanctior effectus est, ex quo dominicae passionis fidem in lucem protulit; eum, inquam, locum fabricarum pulchritudine exornemus.
 
 
-[0525B] {#pl.8.0525b}
+[525B] {#pl.8.525b}
 Νικητὴς Κωνσταντῖνος. Μέγιστος Σεβαστὸς Μακαρίω.
 
 
-[0523C] {#pl.8.0523c}
+[523C] {#pl.8.523c.2}
 26 I. Τοσαύτη τοῦ Σωτῆρος ἡμῶν ἐστιν ἡ χάρις, ὡς μηδεμίαν λόγων θεραπείαν τοῦ παρόντος θαύματος ἀξίαν εἶναι δοκεῖν. τὸ γὰρ τὸ γνώρισμα τοῦ ἁγιωτάτου ἐκείνου πάθους ὑπὸ τῆ γῆ πάλαι κρυπτόμενον, τοσαύταις ἐτῶν περιόδοις λαθεῖν, ἄχρις οὗ διὰ τῆς τοῦ κοινοῦ πάντων ἐχθροῦ ἀναιρέσεως ἐλευθρωθεῖσι τοῖς ἑαυτοῦ θεράπουσιν ἀναλάμπειν ἔμελλε, πᾶσαν ἔκπληξιν ἀληθῶς ὑπερβαίνει. εἰ γὰρ πάντες οἱ διὰ πάσης τῆς οἰκουμένης εἶναι δοκοῦντες σοφοὶ, εἰς ἓν καὶ τὸ αὐτὸ συνελθόντες, ἄξιόν τι τοῦ πράγματος ἐθελήσουσιν εἰπεῖν, οὐδ ἂν πρὸς τὸ βραχύτατον ἁμιλληθῆναι δυνήσαιντο· ἐπὶ τοσοῦτον πᾶσαν ἀνθρωπίνου λογισμοῦ χωρητικὴν φύσιν ἡ τοῦ θαύματος τούτου ὑπερβαίνει, ὅσω τῶν ἀνθρωπίνων τὰ οὐράνια συνεστηκέναι δυνατώτερα. διὰ τοῦτο γοῦν οὕτος ἀεὶ καὶ πρῶτος καὶ μόνος μοι σκοπὸς, ἵν ὥσπερ ἑαυτὴν ὁσημέραι καινοτέροις θαύμασιν ἡ τῆς ἀληθείας πίστις ἐπιδείκνυσιν, οὕτω καὶ αἱ ψυχαὶ πάντων ἡμῶν περὶ τὸν ἅγιον νόμον σωφροσύνη πάση καὶ ὁμογνώμονι προθυμία σπουδαιότεραι γίγνωνται. ὅπερ δ οὖν πᾶσιν εἶναι νομίζω φανερὸν, ἐκεῖνο μάλιστα πεπεῖσθαι βούλομαι, ὡς ἄρα πάντων μοι μᾶλλον μέλει, ὅπως τὸν ἱερὸν ἐκεῖνον τόπον, ὃν Θεοῦ προστάγματι, αἰχίσταις εἰδώλου προσθήκαις ὥσπέρ τινος ἐπικειμένου βάρους ἐκούφισα. ἅγιον μὲν ἐξ ἀρχῆς Θεοῦ κρίσει γεγενημένον, ἁγιώτερον δ ἀποφανθέντα, ἀφ οὗ τοῦ σωτηρίου πάθους πίστιν εἰς φῶς προήγαγεν, οἰκοδομημάτων κάλλει κοσμήσωμεν.
 
 
-[0526B] {#pl.8.0526b}
+[526B] {#pl.8.526b}
 Quod hanc aedem, maenium, columnarum et marmorum venustate caeteras ecclesias superare voluerit.
 
 
-[0525] {#pl.8.0525}
+[525] {#pl.8.525}
 II. Decet itaque prudentiam tuam, singula ad opus necessaria ita disponere et curare, ut non modo Basilica ipsa omnium quae ubique sunt pulcherrima; sed et reliqua membra ejusmodi sint, ut omnes quantumvis eximiae singularum urbium fabricae, ab hac una facile superentur. Ac de parietum quidem substructione et elegantia, Draciliano amico nostro, agenti vices praefectorum praetorio; et praesidi provinciae scias a me curam esse commissam. Jussit siquidem pietas nostra, ut artifices et operarii, et quaecumque ad hoc opus necessaria esse ex prudentia tua cognoverint, protinus instante illorum sollicitudine dirigantur. De columnis vero et marmoribus, quaecumque et pretiosiora et utiliora esse ipso aspectu judicaveris, cura ut ad nos perscribas: ut cum ex litteris tuis cognoverimus quot et qualibus opus sit, ea undique possint comportari. Aequum est enim et qui prae totius orbis locis maxime admirabilis est locus, pro dignitate sua exornetur.
 
 
-[0525C] {#pl.8.0525c}
+[525C] {#pl.8.525c}
 27 II. Προσήκει τοίνυν τὴν σὴν ἀγχίνοιαν οὕτω διατάξαιτε καὶ ἑκάστου τῶν ἀναγκαίων ποιήσασθαι πρόνοιαν, ὡς οὐ μόνον βασιλικὴν τῶν ἁπανταχοῦ βελτίονα, ἀλλὰ καὶ τὰ λοιπὰ τοιαῦτα γίγνεσθαι, ὡς πάντα τὰ ἐφ ἑκάστης καλλιστεύοντα πόλεως, ὑπὸ τοῦ κτίσματος τούτου νικᾶσθαι. καὶ περὶ μὲν τῆς τῶν τοίχων ἐγέρσεώς τε καὶ καλλιεργίας, Δρακιλιανῶ τῶ ἡμετέρω φίλω τῶ διέποντι τὰ τῶν ἐπαρχιῶν μέρη, καὶ τῶ τῆς ἐπαρχίας ἄρχοντι, παρ ἡμῶν τὴν φροντίδα ἐγκεχειρίσθαι γίνωσκε. κεκέλευται γὰρ ὑπὸ τῆς ἐμῆς εὐσεβείας, καὶ τεχνίτας καὶ ἐργάτας, καὶ πάνθ ἅπερ εἰς οἰκοδομὴν ἀναγκαῖα τυγχάνειν παρὰ τῆς σῆς καταμάθοιεν ἀγχινοίας, παραχρῆμα διὰ τῆς ἐκείνων προνοίας ἀποσταλῆναι. περὶ δὲ τῶν κιόνων εἴτουν μαρμάρων, ἃ δ ἂν νομίσειας εἶναι τιμιώτερά τε καὶ χρησιμώτερα, αὐτῆς συνόψεως γενομένης, πρὸς ἡμᾶς γράψαι σπούδασον. ἵν ὅσων ἂν καὶ ὁποίων χρείαν εἶναι διὰ τοῦ σοῦ γράμματος ἐπιγνῶμεν, ταῦτα πανταχόθεν μετενεχθῆναι δυνηθῆ.
 
 
-[0526C] {#pl.8.0526c}
+[526C] {#pl.8.526c}
 Ut de pulchritudine conchae, et de artificibus ac de materia Macarius ad praesides scribat.
 
 
-[0527] {#pl.8.0527}
+[527] {#pl.8.527}
 III. Porro cameram Basilicae, utrum laqueatam, an alio quopiam operis genere faciendam censeas, certior a te fieri velim. Nam si laqueata fiet, auro quoque poterit exornari. Restat igitur ut sanctitas tua supra memoratis judicibus quamprimum significet, quot operariis et artificibus et sumptibus opus erit: utque ad me celeriter referat, non modo de marmoribus et columnis, sed etiam de lacunaribus, si hoc opus venustius esse censueris. Divinitas te servet, frater carissime.
 
 
-[0528A] {#pl.8.0528a}
+[528A] {#pl.8.528a}
 28 III. Τὴν δὲ τῆςβ ασιλικῆς καμάραν, πότερον λακωναρίαν, ἢ δι ἑτέρας τινὸς ἐργασίας γενέσθαί σοι δοκεῖ, παρὰ σοῦ γνῶναι βούλομαι. εἰ γὰρ λακωναρία εἶναι μέλλοι, δυνήσεται καὶ χρυσῶ καλλωπισθῆναι. τὸ λειπόμενον ἡ σὴ ὁσιότης τοῖς προειρημένοις δικασταῖς ἧ τάχος γνωρισθῆναι ποιήσει, ὅσων τ ἐργατῶν καὶ τεχνιτῶν καὶ ἀναλωμάτων χρεία. καὶ πρὸς ἐμὲ εὐθέως ἀνενεγκεῖν σπουδάσει, οὐ μόνον περὶ τῶν μαρμάρων τε καὶ κιόνων, ἀλλὰ καὶ περὶ τῶν λακωναριῶν, εἴγε τοῦτο κάλλιον ἐπικρίνειεν. ὁ Θεός σε διαφυλάξοι, ἀδελφὲ ἀγαπητὲ.
 
 ### MONITUM IN EPISTOLAS HELENAE ET CONSTANTINI.
 
 
-[0527A] {#pl.8.0527a}
+[527A] {#pl.8.527a}
 MONITUM IN EPISTOLAS HELENAE ET CONSTANTINI.
 
 
-[0527] {#pl.8.0527}
+[527] {#pl.8.527.2}
 Occurrunt acta S. Silvestri graece in duplici Nanniano Codice, quantum quidem notatum inveni a Bonjoannio: in altero quorum signato G. numero XVII, occurrunt dumtaxat, pag. 8, praelaudatae epistolae. Recentior manus adscripsit titulum, quem habes heic, pag. 120, atque haustas illas fuisse ex Eusebio in vita S. Silvestri papae et Magni Constantini. Equidem circumferuntur passim Acta Sylvestri auctore Eusebio latine edita, puta apud Mombritium Lipomanum Surium, praeter alia a Metaphraste desumpta. Repetit et ex actis a se editis Combefisius in Bibliotheca Concionatoria, et quidem tamquam ex ejus actis primariis et antiquis ex Cod. Mazar. vulgatis, partem quamdam disputationis a S. Sylvestro habitae cum Zambre Judaeo praesente Constantino, adversus eosdem Judaeos.
 
 
-[0527B] {#pl.8.0527b}
+[527B] {#pl.8.527b}
 Verumtamen spuria esse hujusmodi acta Eusebioque perperam supposita, dubitare nos non sinit Gelasii papae decretum dicentis: Acta Sylvestri incerto Auctore descripta, ut notat etiam Baronius ad Martyrolog. sub die 31. Decemb. Non tamen inficiandum videtur, in opere illo utut supposititio, quippe antiquissimo, quaedam vera posse reperiri propter scriptoris vetustam aetatem, qui vera falsis, aut ex rumore, aut ex certis monumentis accepta immiscere potuit, ut suae merci fidem et robur conciliaret. Hinc factum videtur, ut inde auctoritatem depromserit Hadrianus primus aliique nonnulli VII et VIII, saeculi scriptores, iisdemque usae fuerint quaedam ecclesiae vetustam consuetudinem reveritae.
 
 
-[0527C] {#pl.8.0527c}
+[527C] {#pl.8.527c}
 Nicephorus ubi de Constantino agit refert passim ea, quae si vera essent et genuina, omnem fidem fragmentis nostris assererent: puta inter Helenam et Constantinum filium ultro citroque epistolas discurrisse: morbo gravissimo laborasse imperatorem: jussisse, ut recutiti Romam convenirent coram se de religione disputaturi. Sed haec Nicephorus ex adulterinis illis actis more suo deprompserit. Quamobrem cum omne genus quisquiliis suam historiam oneraverit Nicephorus, judicibus Casaubono et Cavaeo; ex hominis istius fide nihil momenti accedere possit ad stabiliendam sinceritatem horum monumentorum.
 
 
-[0528B] {#pl.8.0528b}
+[528B] {#pl.8.528b}
 Illud modo favere aliquatenus potest, quod Helenam matrem suam, cum antea pietatem minime esset imbuta, Constantinum piam admodum reddidisse scripserit Eusebius: ex quo potuisse aliquando eam a calumniis Judaeorum in fraudem induci, minime abhorret. Adde revera in suis pandectis veternosos illos homines passim blasphemare, Christum nostrum propter maleficia fuisse cruce multatum. Deinde, cum quae hactenus exstant Acta Sylvestri sinceriora, edita, sive manu exarata, vel illas epistolas habeant, vel saltem rem ipsa quae in illis continetur exponant: vix suaderi alicui potest, historiam integram proprio marte excogitasse antiquum illum scriptorem, qui actuum ipsorum primus parens fuit: qui certe ab ipsa Constantini aetate haud nimium remotus esse debet, quod Gelasii decretum abunde suadet.
 
 
-[0528C] {#pl.8.0528c}
+[528C] {#pl.8.528c}
 Si qua ergo fides hujusmodi conjecturis pro adstruendaγνησιότητι harum epistolarum; possumus etiam aetatem earumdem assequi. Apparet enim sub primis Constantiniani Imperii temporibus fuisse exaratas. Nec tamen adeo solliciti fuimus de sinceritate horum monumentorum, quam ut qualiacumque haberi demum velint, prorsus non interciderent.
 
 ### EPISTOLA HELENAE AD CONSTANTINUM.( Bibl. Gall., t. XIV. App., p. 120.)
 
 
-[0528D] {#pl.8.0528d}
+[528D] {#pl.8.528d}
 EPISTOLA HELENAE AD CONSTANTINUM.( Bibl. Gall., t. XIV. App., p. 120.) 29
 
 
-[0529] {#pl.8.0529}
+[529] {#pl.8.529}
 Victori, triumphatori, aeterno, augusto, Constantino filio Helena, aeterna, augusta.
 
 
-[0529A] {#pl.8.0529a}
+[529A] {#pl.8.529a}
 Veritatem sapiens ratio non repudiat, nec sanc recta fides poterit umquam damnum sustinere. Divinae igitur bonitati acceptum ferendum, quod dignus habitus fueris qui ab idolorum vanitate recederes: at errori tribuendum, quod credideris Jesum Nazarenum Deum esse verum, atque hunc in coelis filium Dei esse: qui cum esset Judaeus et propter maleficia damnatus, etiam sententia subeundae cruci addictus oppetiit. Tuae vero pietati ideo sanitas concessa fuit, quia primus inter imperatores idolis nuntium remisisti. Verus enim et aeternus Deus ostendere volens, eos quos abnegasti, nequaquam esse veros Deos, indulsit tibi sanitatem, quo deposito omni idolorum metus, intelligere posses, quia nec exorati salutem conferre possunt, neque illam exacerbati auferre. Hujus superstitionis errorem deserentem pietatem tuam infirmitas deseruit. Jam porro ad omnipotentem Deum revertentem te virtus assequetur, quae numquam superari queat. Quam colere incipiens, Davidicum regnum obtinebis et sapientissimi Salomonis. Futuri sunt enim tecum prophetae, quibus locutus est Deus, et quaecumque per illos postulaveris, obtinebis, Vale, domine venerande, aeterne, auguste, et fili honoratissime felicibus eventibus florens.
 
 
-[0529B] {#pl.8.0529b}
+[529B] {#pl.8.529b}
 Accepta igitur suae matris epistola, imperator Constantinus, eaque lecta, cum probe intellexisset esse Judaeorum vafritiem, quae decipere niteretur parentem suam, per litteras respondit in haec verba.
 
 
-[0529C] {#pl.8.0529c}
+[529C] {#pl.8.529c}
 Νικητη, τροπαιούχω, αἰωνίω, αὐγούστω, Κωνσταντίνω ὑιῶ, Ἑλένη αἰωνία, αὐγοῦστα.
 
 
-[0530A] {#pl.8.0530a}
+[530A] {#pl.8.530a}
 Τὴν ἀλήθειαν ὁ σόφος οὐκ ἀπωθεῖται λογισμός, οὔτε μὴν ἡ ὀρθὴ πίστις δυνήσεταί ποτε ζημίαν τινὰ ὑπομεῖναι. τῆ θεια τοίνυν φιλανθρωπία ἐπιγραπτέον τὸ ἀξιωθῆναί σε τῆς τῶν εἰδώλων ἀποστῆναι ματαιότητος, τῆ πλάνη δὲ λογιστέον τὸ πιστεῦσαί σε Ἰησοῦν τὸν Ναζωραῖον Θεὸν εἶναι ἀληθινὸν. καὶ τοῦτον ἐν οὐρανοῖς υἱὸν Θεοῦ ὑπάρχειν· ὃς Ἰουδαῖος γενόμενος, καὶ ἐπὶ μαγείαις κατακριθεὶς, καὶ ἀποφάσει σταυροῦ καταδικασθεὶς ἀπέθανε. τῆ δὲ εὐσεβεία τῆ σῆ, τούτου χάριν ἢ ὑγεία παρεσχέθη, διὰ τὸ πρῶτόν σε ἐν βασιλεῦσι τοῖς εἰδώλοις ἀποτάξασθαι. ὁ γὰρ ἀληθὴς καὶ αἰώνιος Θεὸς δεῖξαι βουλόμενος ἐκείνους, οὓς ἀπηρνήσω μὴ εἶναι Θεοὺς ἀληθεῖς, ἐχαρίσατό σοι τὴν ὑγείαν, ἵνα ἀποθέμενος πάντα τὸν τῶν εἰδώλων φόβον, εἰδέναι ἔχοις, ὡς οὔτε ὑγείαν παρασχεῖν ἐξευμενιζόμενοι δύνωνται, οὔτε μὴν ἀφελέσθαι ἀπεχθανόμενοι. ταύτης τῆς δεισιδαιμονίας τὴν πλάνην καταλιμπάνουσαν τὴν σὴν εὐσέβειαν κατέλιπεν ἡ ἀῤῥωστία. νῦν δὲ πρὸς τὸν παντοκράτορα Θεὸν ἐπανιόντα καταλήψεται δύναμις, ἡττηθῆναι μηδέ ποτε δυναμένη. ἣν ἀρξάμενος σέβειν, ἐγκρατὴς γενήση τῆς τοῦ Δαβὶδ βασιλείας, καὶ τοῦ σοφωτάτου Σολομῶντος. ἔσονται γὰρ μετὰ σοῦ οἱ προφῆται, οἷς ἐλάλησεν ὁ Θεὸς, καὶ πάντα ὅσα ἂν δι αὐτῶν αἰτήση, λήψη· ἔῤῥωσο σεβάσμιε δέσποτα, αἰώνιε, αὐγοῦστε, καὶ υἱὲ τιμιώτατε αἰσίαις ἀποβάσεσι θάλλων.
 
 
-[0530B] {#pl.8.0530b}
+[530B] {#pl.8.530b}
 Δεξάμενος τοίνυν τὴν ἐπιστολὴν τῆς μητρὸς αὐτοῦ ὁ βασιλεὺς Κωσταντῖνος, καὶ ἀναγνοὺς, καὶ μαθὼν ἀκριβῶς εἶναι τὴν τῶν Ἰουδαίων σκαιωρίαν, ἐπὶ τῶ τῆς μητρὸς αὐτοῦ δελεασμῶ, ἔγραψε ταύτην διὰ γραμμάτων, ἔχων τὸν τύπον οὕτως.
 
 ### EPISTOLA RESPONSORIA CONSTANTINI AD HELENAM.( Indidem. )
 
 
-[0530C] {#pl.8.0530c}
+[530C] {#pl.8.530c}
 EPISTOLA RESPONSORIA CONSTANTINI AD HELENAM.( Indidem. ) 30
 
 
-[0529] {#pl.8.0529}
+[529] {#pl.8.529.2}
 Dominae aeternae, augustae, Helenae matri, Constantinus filius, aeternus, augustus.
 
 
-[0529C] {#pl.8.0529c}
+[529C] {#pl.8.529c.2}
 Qui omnium saeculorum moderator est Deus, qui gubernat, et imperat, et vivificat omnes nos; per virtutem quidem suam vitam et respirationem largitur cunctis principibus vero dignatus est mandare, ut hominibus jura sua tribuerent. Quanto igitur sublimiorem locum inter homines obtinemus, tantum humana in nos intenditur spes. Itaque omnium hominum oculi, omnium animi, omnium voluntates, quod nobis visum, fieri volunt, quodque nobis non arridet, evitant. Propterea, domina, aeterna, augusta, non solum irreprehensibilem, verum etiam commendabilem oportet esse voluntatem nostram, ac revera nihil esse honestum quod non velimus. Quae autem dixi in nostris posita sunt dispositionibus. At Deum cognoscere, supra aciem mentis nostrae est.
 
 
-[0529D] {#pl.8.0529d}
+[529D] {#pl.8.529d}
 Quamobrem quiescat nostrae temeritatis audacia. Conveniant vero potius in unum Judaeorum inspectores, nobis ipsis audientibus, atque de his disputent inter se, ut eorum caussificationibus argumentisque valeamus evidentiam et veritatem agnoscere rectae fidei. Ita enim ex sanctis scripturis poterimus et illi et nos de veritate fieri certiores, universumque orbem ad rectam firmamque fidem exhortari. Vale, domina, mater, aeterna, augusta, felicibus florida eventibus.
 
 
-[0532A] {#pl.8.0532a}
+[532A] {#pl.8.532a}
 Δεσποίνη αἰωνία, αὐγούστη, Ἑλένη μητρὶ Κωνσταντῖνος υἱὸς, αἰώνιος, αὔγουστος.
 
 
-[0530C] {#pl.8.0530c}
+[530C] {#pl.8.530c.2}
 Ὁ τοὺς σύμπαντας αἰῶνας πρυτανεύων Θεὸς ὁ κυβερνῶν καὶ διακρατῶν καὶ ζωοποιῶν πάντας ἡμᾶς· διὰ μὲν τῆς αὐτοῦ δυνάμεως ζωὴν καὶ πνοὴν παρέχει τοῖς σύμπασι, τοῖς δὲ βασιλεῦσι τῆς ἀνθρωπότητος τὸ δίκαιον νέμειν προστάξαι κατηξίωσεν. ὅσω οὖν ὑπέρτερον τόπον ἐν τοῖς ἀνθρώποις κατέχωμεν, τοσοῦτον ταῖς τῶν ἀνθρώπων ἐκδεχόμεθα προσδοκίαις· τοιγαροῦν πάντων ἀνθρώπων οἱ ὀφθαλμοὶ, πάντων αἱ διάνοιαι, πάντων αἱ βουλαὶ, τὸ ἡμῖν δόξαν θέλουσι, καὶ τὸ ἡμῖν ἀβούλητον ἀποσείονται· διά τοι τοῦτο, δέσποινα αἰωνία, αὐγοῦστα, οὐ μόνον ἀνεπίληπτον, ἀλλὰ γὰρ καὶ ἐπαινετὸν ὀφείλει ὑπάρχειν ἡμῶν τὸ βούλημα, καὶ ἀληθῶς μὴ εἶναι καλὸν πᾶν, ὃ μὴ βουλώμεθα. ταῦτα δὲ ἅπερ εἴρηκα, ἐν ταῖς ἡμετέραις ἀπόκεινται διοικήσεσι. Θεὸν δὲ νοῆσαι, ὑπὲρ τὴν ἡμετέραν ἐστὶ διάνοιαν.
 
 
-[0530D] {#pl.8.0530d}
+[530D] {#pl.8.530d}
 Διὸ δὴ σχολαζέτω τῆς ἡμετέρας αὐθαδείας ἡ τόλμη, παρήτωσαν δὲ μᾶλλον ἐπὶ τὸαὐτὸ οἱ τῶν Ἰουδαίων ἐπίσκοποι, ἡμῶν ἀκροωμένων, καὶ περὶ τούτων διαβαλλέτωσαν εἰς ἀλλήλους, ἵνα ταῖς αὐτῶν δικαιολογίαις δυνηθῶμεν τὸ σαφὲς καὶ ἀληθὲς τῆς ὀρθῆς ἐπιγνῶναι πίστεως. οὕτως γὰρ ἐκ τῶν ἁγίων γραφῶν δυνήσονται καὶ ἑαυτοὺς καὶ ἡμᾶς περὶ τῆς ἀληθείας πληροφορῆσαι, καὶ πάντα δὲ τὸν κόσμον ἐπὶ τὴν ὀρθὴν καὶ βεβαίαν προτρέψασθαι πίστιν. ἔῤῥωσο δέσποινα μήτηρ, αἰωνία, αὐγοῦστα, αἰσίαις ἐκβάσεσι θάλλουσα.
 
 ### ANNO DOMINI CCCXXX. EPISTOLA CONSTANTINI AD EPISCOPOS NUMIDARUM.( Conc. t. I, col. 1472, ed. Col. ) De Basilica catholicis erepta.
 
 
-[0531A] {#pl.8.0531a}
+[531A] {#pl.8.531a}
 ANNO DOMINI CCCXXX. EPISTOLA CONSTANTINI AD EPISCOPOS NUMIDARUM.( Conc. t. I, col. 1472, ed. Col. ) De Basilica catholicis erepta.
 
 
-[0531] {#pl.8.0531}
+[531] {#pl.8.531}
 Cum summi Dei, qui hujus mundi auctor et pater st, cujus beneficio vitam carpimus, coelum suspicimus, humana etiam societate gaudemus, hanc voluntatem esse constet, ut omne humanum genus in commune consentiat, et quodam societatis affectu, quasi mutuis amplexibus glutinetur: non dubium est haereses et schisma a diabolo, qui caput est malitiae, processisse. Et ideo quidquid ab haereticis geritur, ejus instinctu fieret, qui eorum sensus, mentes, cogitationesque possidet, nulla dubitatio est. Nam cum ejusmodi homines in sua potestate redegerit, iisdem usquequaque dominatur. Quid autem boni efficere insanus, perfidus, irreligiosus, profanus Deo contrarius, Ecclesiae sanctae inimicus potest, qui a Deo sancto, vero, justo, summo, atque omnium domino recedens qui nos constituit et in hac luce produxit, qui spiritum ad vitam, quam carpimus, dedit, et qui nos id quod suum esse voluit, et omnia sua voluntate perfecit, ad diaboli partem prono errore decurrit? Sed quia semel possessus animus a malo, necesse est doctoris sui operibus instare, ea perficiat quae aequitati et justitiae contraria videantur, idcirco, hi qui a diabolo possessi sunt ejus falsitati et nequitiae obsequuatur. Non autem miratum est a bonis improbos discedere. Nam sic recte proverbio signatum est, pares cum paribus congregari; qui malo impiae mentis infecti sunt, necesse est a nostra societate dissideant. Homo siquidem malus ut scriptura loquitur, de malo thesauro profert mala: bonus vero ex bono profert bonum. Sed quia, ut dictum est, haeretici et schismatici, qui bonum relinquentes et malum sectantes, ea perficiunt quae Deo displiceant, diabolo, qui eorum pater est, adprobantur adhaerere, rectissime et sapienter gravitas vestra facit, et secundum sanctum fidei praeceptum ab eorum perversis contentionibus temperando, et iisdem remittendo quod idem sibi indebitum atque alienum usurpare contendunt: ne, sicuti est eorum perversitas maligna et perfida, ad seditiones usque prorumperent, et inter turbas atque concentus sui similes incitarent, atque ita aliquid existeret, quod sedari non oporteret. Sceleratum quippe eorum propositum semper requirit diaboli opera perficere. Et ideo cum a sacerdotibus Dei per patientiam cum ipso suo patre superant. Sibi hi qui cultores Dei summi gloriam, illi vero damnationem comparant et condigna supplicia. Ex hoc quippe majus Dei summi existat justiusque judicium, quod eos aequo animo tolerat, et patientia condemnat, his omnia quae ab ipsis processerunt, sustinendo. Deus siquidem se omnium vindicem promisit. Et ideo cum vindicta Deo permittitur, acrius de inimicis supplicium sumitur. Quod vos nunc famulos et sacerdotes Dei libenter fecisse cognovi, et satis gratulatus sum, quod de impiis et sceleratis, sacrilegis et profanis, perfidis, et irreligiosis, et Deo ingratis, et Ecclesiae inimicis nullam vindictam poscitis, et ut idem potius ad veniam pertineant, postulatis. Hoc est vere ac penitus Deum nosse, hoc est praeceptis insistere, hoc est feliciter credere, hoc est vere sentire, hoc est scire, quod major vindicta in contrarios Ecclesiae provocetur, cum iisdem in saeculo parcitur. Accepta igitur epistola sapientiae etgravitatis vestrae, comperi haereticos sive schismaticos eam basilicam ecclesiae catholicae, quam in Constantina civitate jusseram fabricari, solita improbitate invadendam putasse, et frequenter tam a nobis quam a judicibus ex nostra jussione commonitos, et reddere, quod suum non erat, noluisse, vos autem imitatores patientiae Dei summi, eorum malitiae placida mente, ea quae vestra sunt relinquentes, et potius locum vobis invicem alium fiscalem scilicet poscere. Quam petitionem, more instituti mei, libenter amplexus sum, et statim ad rationalem competentes dedi, ut domum bonorum nostrorum transgredi faciat, cum omni jure sua, ad domum ecclesiae catholicae, quam prompta liberalitate donavi, ac vobis tradi protinus jussi. In quo tamen loco sumptu fiscali basilicam erigi praecepi ad consularem quoque scribi mandavi Numidiae, ut ipse in ejusdem Ecclesiae fabricatione in omnibus sanctimoniam vestram juvaret. Lectores etiam Ecclesiae catholicae, et hypodiacones, reliquos quoque instinctu memoratorum quibusdam pro moribus ad munera, vel ad decurionatum vocati sunt, juxta statutum legis meae ad nullum munus statui evocandos. Sed et eos, qui ducti sunt haereticorum instinctu, jussimus protinus molestis perfunctionibus absolvi. De caetero etiam legem meam super ecclesiasticos catholicos datam custodiri, mandavi, quae omnia ut vestrae patientiae palam fierint, harum litterarum testificatione perscripta sunt. Et utinam quidem haeretici vel schismatici aliquando suae saluti providerent, et detersis eorum tenebris ad visionem verae lucis oculos aperirent, et a diabolo secederent, et ad Deum qui unus et verus, qui omnium judex est, vel sero confugerent. Sed quia constat eos in sua malitia manere, et in suis facinoribus mori velle, sufficit iisdem commonitio nostra et praecedens assidua cohortatio. Si enim jussionibus nostris obtemperare voluissent, ab omni malo liberarentur. Nos tamen, fratres, sequamur quae nostra sunt, mandatis instemus, custodiamus divina praecepta, ex bonis actibus vitam nostram ab erroribus vindicantes, favente Dei misericordia, per rectum limitem dirigamus.
 
 ### ANNO DOMINI CCCXXXII. EPISTOLA CONSTANTINI AD ANTIOCHENOS.( Eus. Vit. Const., lib. III, c. 60.) Hortatur imperator populum Antiochiae ne Eusebium de sede episcopali Caesareae dimoveat.
 
 
-[0532D] {#pl.8.0532d}
+[532D] {#pl.8.532d}
 ANNO DOMINI CCCXXXII. EPISTOLA CONSTANTINI AD ANTIOCHENOS.( Eus. Vit. Const., lib. III, c. 60.) Hortatur imperator populum Antiochiae ne Eusebium de sede episcopali Caesareae dimoveat. 31
 
 
-[0533] {#pl.8.0533}
+[533] {#pl.8.533}
 Victor Constantinus Maximus Augustus, populo antiochensi.
 
 
-[0533A] {#pl.8.0533a}
+[533A] {#pl.8.533a}
 Quam grata est et quam jucunda cunctis hujus saeculi prudentibus ac sapientibus viris vestra concordia. Ego certe vos, fratres, sempiterna benevolentia complecti constitui, tum religionis instituto, tum vivendi ratione, tum studio ac favore vestro provocatus. Hic profecto verus bonorum fructus est, sana mente et prudenti consilio cuncta agere. Quid enim magis vos deceat? Ne miremini igitur si fidem veritatis vobis salutis potius quam odii causam fuisse dixero. Certe inter fratres, quos una eademque animorum affectio, et incessus in recta justitiae via, in purum sanctumque domicilium Deo duce spondet adscribere, quid spectabilius esse possit, quam omnium bonis concordiae animo acquiescere? Praesertim cum divinae legis institutio propositum vestrum ad majorem incitet perfectionem, et nos vestrum judicium optimis decretis confirmari cupiamus. Ac fortasse mirum vobis videbitur, quidnam sibi velit hoc nostri sermonis exordium. Equidem causam ejus rei exponere, nec gravabor nec recusabo. Fateor enim perlegisse me acta, in quibus ex honorificis testimoniis ac praeconiis vestris in Eusebium, Caesariensem Episcopum, quem ego quoque, et doctrinae et modestiae causa jamdudum probe novi, vos in eum propensos esse comperi, eumque vobis vindicare velle. Quid tunc existimatis mihi ad recti verique indagationem contendenti, in mentem venisse? Quantam curam ac sollicitudinem ob vestrum illud studium suscepisse me creditis? O fides sancta, quae per verba ac praecepta Servatoris nostri, veluti expressam quamdam vitae imaginem nobis exhibes, quam moleste etiam ipsa peccantibus resisteres, nisi ad quaestum et gratiam servire prorsus refugeres. Mihi quidem videtur is victoriam ipsam vicisse, qui pacem magis requirit. Quippe ubi id quod honestum est, licet neminem reperias qui non co maxime delectetur. Quaeso igitur, fratres carissimi, cur id consilium capimus, ex quo injuria in alios redundet? Cur ea consectamur et arcessimus, quae fidem opinionis nostrae eversura sunt? Equidem virum illum quem vos et honore et benevolentia dignum judicatis, plurimum laudo. Non tamen adeo despici oportet id quod apud singulos ratum firmumque manere debuerat, ut singuli contenti non sint sententiis suis, nec domesticis bonis omnes perfruantur, utque in disquirendis iis qui ex aequo digni sint episcopatu, non dicam unus aut alter, sed plurimi Eusebio pares non proferantur. Etenim cum asperitas et violentia nullam ecclesiasticis honoribus molestiam facessat, omnes similes inter se sunt, et aequali in pretio habendi. Neque enim rationi consentaneum fuerit, ut hujusmodi inquisitio ad aliorum fiat injuriam: quippe cum omnium mentes, sive humiliores sint, sive illustriores, divina decreta ex aequo suscipiant atque custodiant: adeo ut alii, quod quidem ad communem legem pertinet, nullatenus aliis inferiores sint. Quod si veritatem aperte proferre volumus, jure quis dixerit hoc non esse hominem retinere, sed abstrahere, et violentiae potius id quod agitur opus esse, quam justitiae. Et sive hoc modo, sive aliter sentit multitudo, ego quidem liquido et audacter affirmo, eam rem criminationibus causam praebere, et ingentis tumultus tempestatem excitare. Nam et agni dentium suorum vim ac robur ostentant, quoties pastoris cura ac sollicitudine in deterius labente, pristina gubernatione se destitutos vident. Quod si haec ita se habent et nos opinione non fallimur, hoc primum omnium considerate, fratres (multa enim et maxima bona statim ab initio vobis nascentur). Num sincera inter vos charitas atque dilectio, aliquod sui detrimentum passura sit. Deinde vero illud perpendite, virum illum qui boni consilii causa ad vos venerat, debitum sibi honoris fructum ex divino judicio percipere; quippe qui non vulgari affectus sit beneficio, cum de ejus virtute tam honorificum suffragium tulistis. Postremo vestrae consuetudinis esse, curam ac diligentiam prudenti consilio congruentem adhibere, ut talem virum cujusmodi opus habetis, perquiratis, omni seditioso et immodesto clamore procul amoto. Semper enim hujusmodi clamores injusti sunt, et ex variorum hominum inter se collisione, scintillae atque incendia excitari solent. Ita Deo et vobis placeam, ita secundum vota vestra vitam degam, ut vos diligo et tranquillum vestrae mansuetudinis portum amo. Ex quo ejectis illis sordibus, cum probis moribus concordiam inducite, firmumque navi signum imponite, coelestem navigationis cursum gubernaculis, ut ita dicam, ferreis ad lucem ipsam dirigentes. Quocirca incorruptibiles merces in navem imponite. Quidquid enim navem corrumpere poterat, tamquam ex sentina exhaustum est. Proinde operam date, ut his omnibus bonis ita potiamini, ne quid imposterum inconsulto atque inutili studio aut statuisse omnino, aut ab initio aggressi esse videamini. Divinitas vos servet, fratres carissimi.
 
 
-[0537A] {#pl.8.0537a}
+[537A] {#pl.8.537a}
 Νικητὴς Κωνσταντῖνος Μέγιστος Σεβαστὸς τῶ λαῶ Αντιοχέων.
 
 
-[0534A] {#pl.8.0534a}
+[534A] {#pl.8.534a}
 32 Ὡς κεχαρισμένη γε τῆ τοῦ κόσμου συνέσει τε καὶ σοφία ἡ παρ ὑμῶν ὁμόνοια· καὶ ἔγωγ ὑμᾶς ἀδελφοὶ, ἀθάνατον φιλίαν φιλεῖν ἔγνωκα, προκληθεὶς τῶ τε νόμω καὶ τῶ βίω, καὶ ταῖς σπουδαῖς ταῖς ὑμετέραις. τοῦτ οὖν ἐστιν ὡς ἀληθῶς, ὁρθῶς τὰ καλὰ καρποῦσθαι, τὸ ὀρθῆ τε καὶ ὑγιεῖ κεχρῆσθαι διανοία. τί γὰρ ἂν οὕτως ὑμῖν ἁρμόσειεν; οὐκ οὖν θαυμάσαιμ ἂν, εἰ τὴν ἀλήθειαν σωτηρίας μᾶλλον ὑμῖν, ἢ μίσους αἰτίαν φήσαιμι. ἐν οὖν τοῖς ἀδελφοῖ ς, οὓς μία τε καὶ ἡ αὐτὴ διάθεσις ὀρθῆς καὶ δικαίας ὁδοῦ πορεία τῶ Θεῶ καταγγέλλεται, εἰς ἁγνήν τε καὶ ὁσίαν ἑστίαν ἐγγράφειν, τὶ ἂν τιμιώτερον γένοιτο (τοῦ δι εὐτυχίας) τοῖς πάντων καλοῖς ὁμογνωμονεῖν; μάλιστα ὅπου τὴν πρόθεσιν ὑμῶν, ἡ ἐκ τοῦ νόμου παίδευσις εἰς καλλίω διόρθωσιν φέρει, καὶ τὴν ἡμετέραν οὖν κρίσιν βεβαιοῦσθαι τοῖς ἀγαθοῖς ἐπιθυμοῦμεν δόγμασι. θαμμαστὸν τοῦτο ἴσως ὑμῖν καταφαίνεται. τὶ δή ποτε τὸ προοίμιόν μοι τοῦ λόγου βούλεται; οὐ δὴ παραιτήσομαι, οὐδ ἀρνήσομαι τὴν αἰτίαν εἰπεῖν. ὁμολογῶ γὰρ ἀνεγνωκέναι τὰ ὑπομνήματα, ἐν οἷς λαμπραῖς τ εὐφημίαις καὶ μαρτυρίαις ταῖς εἰς Ε ὐσέβιον τῶν Καισαρέων Ἐπίσκοπον ὄντα, ὃν καὶ αὐτὸς παιδεύσεώς τε καὶ ἐπιεικείας ἕνεκεν καλῶς τε ἐκ πολλοῦ γινώσκω, ἑώρων ὑμᾶς ἐγκειμένους, καὶ αὐτὸν σφετεριζομένους. τί οὖν ἡγεῖσθέ με πρὸς ἀκριβῆ τοῦ κρείττονος ἐπιζήτησιν ἐπιγινόμενον διεντεθυμῆσθαι; τίνα δὲ ἐκ τῆς ὑμετέρας σπουδῆς ἀνειληφέναι φροντίδα; ὦ πίστις ἁγία, ἣ διὰ τοῦ λόγου καὶ τῆς γνώμης τοῦ Σωτῆρος ἡμῶν, εἰκόνα ὥσπερ ἡμῖν τοῦ βίου δίδως. ὡς δυσχερῶς ἂν καὶ αὐτὴ τοῖς ἁμαρτήμασιν ἀντιβαίης, εἰ μὴ τὴν πρὸς κέρδος ὑπηρεσίαν ἀρνήσαιο· καὶ ἔμοιγε δοκεῖ αὐτῆς τῆς νίκης περιγενέσθαι, ὁ τῆς εἰρήνης μᾶλλον ἀντιποιούμενος· ὡς ὅπου γέ τοί τινι τὸ πρέπον ἔξεστιν, οὐδεὶς ἂν ὁ μὴ τερπόμενος εὑρεθείη· ἀξιῶ τοίνυν ἀδελφοὶ, τοῦ χάριν οὕτω διαγινώσκομεν, ὥς θ ἑτέροις ὕβριν δι ὧν αἱρούμεθα προστρίψασθαι; τοῦ χάριν ταῦτ ἐπισπώμεθα, ἃ τὴν πίστιν τῆς ὑπολήψεως ἡμῶν καθαιρήσει; ἐγὼ μὲν οὖν ἐπαινῶ τὸν ἄνδρα, ὃς καὶ ὑμῖν τιμῆς τε καὶ διαθέσεως ἄξιος δοκιμάζεται· οὐ μὴν οὕτω γ ἐξησθενηκέναι τὸ παρ ἑκάστοις κύριόν τε καὶ βέβαιον ὀφεῖλον μένειν χρὴ, ὡς μὲ ταῖς ἰδίαις γνώμαις ἕκαστος ἀρκεῖσθαι, καὶ τῶν οἰκείων πάντας ἀπολαύειν. ἔν τε ἐφαμίλλω διασκέψει, εἰς τοῦδε τοῦ ἀνδρὸς σύγκρισιν οὐχ ἕνα μόνον, ἀλλὰ καὶ πλείους ἐκφῆναι. διὸ δὴ οὐδὲν οὔτ ἐκπλήξεως οὔτε τραχύτητος ἐνοχλούσης ταῖς περὶ τὴν ἐκκλησίαν τιμαῖς, ὁμοίας τε καὶ διὰ πάντων ἐπίσης ἀγαπητὰς εἶναι συμβαίνει. οὐδὲ γὰρ εὔλογον, εἰς ἕτερον πλεονέκτημα ποιεῖσθαι τὴν περὶ τούτου ἐπίσκεψιν. τῆς πάντων διανοίας ἐπίσης, ἄν τ ἐλάττους, ἄν τε μείζους εἶναι δοκοῖεν, τὰ θεῖα δόγματα ὑποδεχομένης τε καὶ φυλαττούσης. ὡς κατὰ μηδὲν τοὺς ἑτέρους εἰς τὸν κοινὸν νόμον ἐλαττοῦσθαι, εἰ δὴ τἀληθὲς γνώριμον διαῤῥήδην ἀποφαινόμεθα· ὡς οὐ κάθεξιν, ἀλλ ἀφαίρεσιν μᾶλλον ἂν εἴποι τις ἔσεσθαι τ ἀνδρὸς. καὶ βίας ἔργον οὐ δικαιοσύνης γενήσεσθαι τὸ γινόμενον. ἄν θ οὕτως ἄν θ ἑτέρως τὰ πλήθη φρονη, ὡς ἔγωγε διαῤῥήδην καὶ εὐτόλμως ἀποφαίνομαι, ἐγκλήσεως ὑπόθεσιν εἶναι τοῦτο, προκαλουμένην οὐ τῆς τυχούσης στάσεως ταραχὴν· ἐπισημαίνουσι γοῦν τὴν τῶν ὀδόντων φύσιν τε καὶ δύναμιν, καὶ ἀρνειοὶ, ὅταν τοῦ ποιμένος τῆς συνηθείας τε καὶ θεραπείας ὑπολισθούσης ἐπὶ τὰ χείρω, τῆς πρὶν διαγωγῆς ἀποστερηθῶσιν. εἰ δὴ ταῦθ οὕτως ἔχει, καὶ οὐ σφαλλόμεθα, τοῦτο πρῶτον θεάσασθε ἀδελφοὶ· πολλὰ γὰρ ὑμῖν καὶ μεγάλα ἐκ πρώτης ἀπαντήσεται. πρῶτον ἁπάντων, ἡ πρὸς ἀλλήλους γνησιότης τε καὶ διάθεσις, εἰ μηδὲν αὐτῆς ἐλαττωθὲν αἱσθήσεται. εἰθ ὅτι καὶ δι ὀρθὴν συμβουλὴν ἀφικόμενος, τὸ κατ ἀξίαν ἐκ τῆς θείας κρίσεως καρποῦται. οὐ τὴν τυχοῦσαν χάριν εἰληφὼς, τῶ περὶ αὐτοῦ τοσαύτην ὑμᾶς ἐπιεικείας ψῆφον ἐνέγκασθαι· ἐπὶ τούτοις, ὃ τῆς ὑμετέρας συνηθείας ἐστὶν ἀγαθὴ γνώμη, σπουδήν τὴν πρέπουσαν εἰσενέγκασθε εἰς ἐπιζήτησιν ἀνδρὸς οὗ χρήζετε, ἀποκλείσαντες πᾶσαν στασιώδη καὶ ἄτακτον βοὴν. ἀεὶ γὰρ ἄδικος ἡ τοιαύτη, κἀκτῆς τῶν διαφορῶν συγκρίσεως, σπινθῆρές τε καὶ φλόγες ἐξανίστανται. οὕτως οὖν τῶ Θεῶ τε ἀρέσαιμι καὶ ὑμῖν, κατ εὐχάς τε τάς ὑμετέρας διαζήσαιμι, ὡς ὑμᾶς ἀγαπῶ, καὶ τὸν ὅρμον τῆς ὑμετέρας πραότητος, ἐξ οὗ τὸν ρβπον ἐκεῖνον ἀπωσάμενοι, ἀντεισενέγκατε ἤθει ἀγαθῶ τὴν ὁμόνοιαν, βέβαιον τὸ σημεῖον ἐνθέμενοι, δρόμον τε οὐράνιον εἰς, φῶς δραμόντες, πηδαλίοις θ, ὡς ἂν εἴποι τις, σιδηροῖς. διόπερ καὶ τὸν ἄφθαρτον φθαρτὸν ἡγεῖσθε· πᾶν γὰρ τὴν ναῦν λυμαινόμενον, ὥσπερ ἐξ ἀντλίας ἀνάλωται. διὸ δὴ νῦν προνοήσασθε τὴν ἀπόλαυσιν τοῦ τῶν ἁπάντων οὕτως ἔχειν, ὡς ἂν μὴ δεύτερον ἀβούλω καὶ ἀλυσιτελεῖ σπουδῆ ἢ καθόλου τι πήξασθαι, ἢ τὴν ἀρχὴν ἐπιχειρῆσαι μὴ συμφέρον δοκοίημεν. ὁ Θεὸς ὑμᾶς διαφυλάξοι, ἀδελφοὶ ἀγαπητοὶ.
 
 ### EPISTOLA II CONSTANTINI AD EUSEBIUM.( Eus., Vit. Const., lib. III, c. 61.) Laudatur S. Episcopus quod Antiochiam recusaverit.
 
 
-[0538A] {#pl.8.0538a}
+[538A] {#pl.8.538a}
 EPISTOLA II CONSTANTINI AD EUSEBIUM.( Eus., Vit. Const., lib. III, c. 61.) Laudatur S. Episcopus quod Antiochiam recusaverit. 33
 
 
-[0537] {#pl.8.0537}
+[537] {#pl.8.537}
 Victor Constantinus Maximus Augustus Eusebio.
 
 
-[0537A] {#pl.8.0537a}
+[537A] {#pl.8.537a.2}
 Epistolam tuam saepius legi, et ecclesiasticae disciplinae regulam accuratissime observatam a te cognovi. Enim vero in ea sententia perstare, quae et Deo accepta et apostolicae traditioni congrua esse videatur, summae pietatis est. Tu quidem beatum te in hoc ipso existimare debes, qui totius propemodum orbis testimonio, dignus universae Ecclesiae episcopatu judicatus sis. Nam cum omnes te apud se episcopum esse ambiant, hanc tuam felicitatem sine controversia adaugent. Verum rectissime fecit prudentia tua, quae et mandata Dei, et apostolicam atque ecclesiasticam regulam custodire statuit, episcopatum Antiochensis Ecclesiae repudians, et in eo potius permanere desiderans, quem Dei mandatu ab initio suscepisset. Porro hac de re ad populum litteras dedi, et ad collegas tuos, qui quidem etiam ipsi de iisdem rebus ad me scripserant. Quas ubi sanctitas tua perlegerit, facile cognoscet, me, quoniam refragari ipsis justitia videbatur, divini numinis impulsu ad eos scripsisse. Eorum consilio etiam prudentiam tuam interesse oportebit, ut hoc ipsum in Antiochenorum Ecclesia constituatur. Divinitas te servet, frater carissime.
 
 
-[0540B] {#pl.8.0540b}
+[540B] {#pl.8.540b}
 Νικητὴς Κωνσταντῖνος Μέγιστος Σεβαστὸς Ε ὐσεβίω.
 
 
-[0538A] {#pl.8.0538a}
+[538A] {#pl.8.538a.2}
 34 Ἀνέγνων πληρέστατα τὴν ἐπιστολὴν. καὶ τὸν κανόνα τῆς ἐκκλησιαστικῆς ἐπιστήμης εἰς ἀκρίβειαν φυλαχθέντα κατενόησα· ἐμμένειν γοῦν τούτοις ἅπερ ἀρεστά τε τῶ Θεῶ, καὶ τῆ ἀποστολικῆ παραδόσει σύμφωνα φαίνεται, εὐαγὲς. μακάριον δὴ σαυτὸν καὶ ἐν αὐτῶ τούτω νόμιζε, ὡς τῆ τοῦ κόσμου παντὸς, ὡς ἔπος εἰπεῖν, μαρτυρία, ἄξιος ἐκρίθης πάσης ἐκκλησίας ἐπίσκοπος εἶναι. εἰ γὰρ ποθοῦσιν ἄπαντες εἶναί σε παρ αὐτοῖς ταύτην σοι τὴν εὐδαιμονίαν ἀναμφισβητήτως συναύξουσιν· ἀλλ ἡ σὴ σύνεσις, ἤγουν τάς τε ἐντολὰς τοῦ Θεοῦ καὶ τὸν Ἀποστολικὸν κανόνα καὶ τῆς ἐκκλησίας φυλάττειν ἔγνωκεν, ὑπέρευγε πεποίηκε, παραιτουμένη τὴν Ἐπισκοπίαν τῆς κατὰ τὴν Ἀντιόχειαν ἐκκλησίας. ἐν ταύτη δέ διαμεῖναι σπουδάζουσα, εἰς ἣν ἐκ πρώτης Θεοῦ βουλήσει τὴν Ἐπισκοπίαν ὑπεδέξατο. περὶ δὴ τούτου, πρὸς τὸν λαὸν ἐπιστολὴν ἐποιησάμην, πρὸς τε τοὺς ἄλλους συλλειτουργοὺς, οἳ καὶ αὐτοὶ περὶ τούτων ἐτύγχανόν μοι γεγραφηκότες. ἅπερ ἡ σὴ καθαρότης ἀναγνοῦσα, ῥαδίως ἐπιγνώσεται, ὅτι τῆς δικαιοσύνης ἀντιφθεγγομένης αὐτοῖς, προτροπῆ τοῦ Θείου πρὸς αὐτοὺς ἔγραψα. ὧν τῶ συμβουλίω, καὶ τὴν σὴν σύνεσιν παρεῖναι δεήσει, ὡς ἂν τοῦτο ἐπὶ τῆς Ἀντιοχέων ἐκκλησίας τυπωθείη. ὁ Θεός σε διαφυλάξοι, ἀδελφὲ ἀγαπητὲ.
 
 ### EPISTOLA II CONSTANTINI AD MACARIUM.( Eus., Vit. Const., lib. III, c. 52, 53.) De loco Palestinae qui vocatur Mambre.
 
 
-[0539B] {#pl.8.0539b}
+[539B] {#pl.8.539b}
 EPISTOLA II CONSTANTINI AD MACARIUM.( Eus., Vit. Const., lib. III, c. 52, 53.) De loco Palestinae qui vocatur Mambre. 35
 
 
-[0539] {#pl.8.0539}
+[539] {#pl.8.539}
 Victor Constantinus Maximus Augustus, Macario et caeteris episcopis Palaestinae.
 
 
-[0540B] {#pl.8.0540b}
+[540B] {#pl.8.540b.2}
 I. Sanctissimae socrus meae vel hoc unum maximum erga vos beneficium est, quod sceleratorum quorumdam nefariam audaciam, quae apud vos hactenus occulta fuerat, suis ad nos datis litteris indicavit: ut quod diu neglectum est crimen, etiamsi sero, attamen necessario competenti cura et animadversione a nobis emendetur. Est enim revera impietas gravissima, ut loca sancta detestandis piaculis inquinentur. Quidnam vero illud est, fratres carissimi, quod cum vestram subterfugerit solertiam, nostra, ut diximus, socrus ob divini cultus reverentiam tacere non potuit?
 Νικητὴς Κωνσταντῖνος Μέγιστος Σεβαστὸς, Μακαρίω καὶ τοῖς λοιποῖς ἐπισκόποις Παλαιστίνης.
 
 
-[0539B] {#pl.8.0539b}
+[539B] {#pl.8.539b.2}
 36 I. &rbEgvgr;ν καὶ τοῦτο μέγιστον τῆς ὁσιωτάτης μου κηδεστρίας γέγονεν εἰς ἡμᾶς εὐεργέτημα, τὸ λανθάνουσαν μέχρι νῦν παρ ὑμῖν ἐναγῶν ἀνθρώπων ἀπόνοιαν, διὰ τῶν πρὸς ἡμᾶς γνωρίσαι γραμμάτων. ὡς τῆς πρεπούσης ἐπανορθώσεως καὶ θεραπείας, εἰ καὶ βραδέως, ἀλλ ὅμως ἀναγκαίως, δι ἡμῶν τὸ παροφθὲν ἁμάρτημα τυχεῖν. καὶ γάρ ἐστιν ὡς ἀληθῶς δυσσέβημα παμμέγεθες, τοὺς ἁγίους τόπους ὑπὸ τῶν ἀνοσίων χραίνεσθαι μιασμάτων. τί οὖν ἐστιν ἀδελφοὶ προσφιλέστατοι, ὃ τὴν ὑμετέραν παρελθὸν ἀγχίνοιαν, ἡ προειρημένη διὰ τὴν πρὸς τὸ θεῖον εὐλάβειαν οὐχ οἵα τε γέγονεν ἀποσιωπῆσαι.
 Quod Servator noster ibidem visus est Abrahae.
 
 
-[0539] {#pl.8.0539}
+[539] {#pl.8.539.2}
 II. Locus ille qui ad quercum Mambre vocitatur, in quo Abrahamum habitasse comperimus, fertur a superstitiosis quibusdam hominibus omni modo contaminari. Nam et simulacra omni digna exitio juxta illam arborem erecta esse; et aram proxime exstructam, et impura sacrificia assidue illic peragi, ad nos relatum est. Quod quoniam et alienum a temporibus nostris, et ipsius loci sanctimonia indignum videtur, sciat Gravitas Vestra mandatum a nobis esse per litteras Acacio viro perfectissimo, Comiti et amico nostro, ut sine ulla dilatione et simulacra omnia quae memorato in loco reperta fuerint, igni tradantur, et ara funditus evertatur: Utque omnes qui post jussionem nostram impium aliquid admittere eo loco ausi fuerint, debito supplicio afficiantur. Quem quidem locum puro basilicae aedificio exornari praecepimus, ut idoneus sanctis viris consessus efficiatur. Quod si quid adversus praeceptum nostrum geri contigerit absque mora ad clementiam nostram litteris vestris illud referri oportebit, ut quicumque deprehensus fuerit, tanquam violatae legis reus extremo supplicio afficiatur. Neque enim ignoratis, universorum Dominum ac Deum illic primum Abrahae visum cumque eo collocutum esse. Illic sacrosanctae legis observantia primum coepit. Illic primum Servator ipse una cum duobus angelis praesentiae suae copiam Abrahae fecit. Illic Deus primum hominibus apparuit. Illic Abrahae de futura ipsius progenie praedixit, atque illico pollicitationem implevit. Illic multo ante nuntiavit, plurimarum gentium patrem atque auctorem ipsum futurum. Quae cum ita sint, aequum esse videtur ut locus ille nostra cura ac diligentia, tum ab omni piaculo purus conservetur; tum in pristinam sanctitatem restituatur, ut inposterum praeter cultum omnipotenti Deo ac Servatori nostro omnium Domino congruentem, nihil in eo loco peragatur. Quod quidem cum debita sollicitudine a vobis convenit observari, si quidem voluntatem meam, quae ex Dei cultu praecipue dependet, adimplere, uti confido, gravitas vestra desiderat. Divinitas vos servet fratres carissimi.
 
 
-[0544B] {#pl.8.0544b}
+[544B] {#pl.8.544b}
 37 II. Τὸ χωρίον ὅπερ παρὰ δρῦν τὴν Μαμβρῆ προσαγορεύεται, ἐν ὧ τὸν Ἀβραὰμ τὴν ἐστίαν ἐσχηκέναι μανθάνομεν, παντοίως ὑπό τινων δεισιδαιμόνων μιαίνεσθαί φασιν· εἴδωλά τε γὰρ παντοίας ἐξωλείας ἄξια παρ αὐτὴν ἱδρύσθαι, καὶ βωμὸν ἐδήλωσε πλησίον ἑστάναι, καὶ θυσίας ἀκαθάρτους συνεχῶς ἐπίτελεῖσθαι. ὅθεν ἐπειδὴ καὶ τῶν καιρῶν τῶν ἡμετέρων τῶ κράτει ἡμετέρω ἀλλότριον, καὶ τῆς τοῦ τόπου ἁγίοτητος ἀνάξιον καταφαίνεται, γινώσκειν ὑμῶν τὴν σεμνότητα βούλομαι, δεδηλῶσθαι παρ ἡμῶν πρὸς ἀκάκιον τὸν διασημότατον κόμητα καὶ φίλον ἡμῶν, γράμματι. ἵν ἄνευ τινὸς ὑπερθέσεως, καὶ τὰ εἴδωλα ὅσα δ ἂν ἐπὶ τοῦ προειρημένου εὑρίσκοιτο τόπου, πυρὶ παραδοθῆ, καὶ ὁ βωμὸς· ἐκ βάθρων ἀνατραπῆ. καὶ πᾶσι τοῖς τολμῶσι τιμωρίας ἄξιον, μετὰ τὴν ἡμετέραν κέλευσιν, ἀσεβές τι ἐν τῶ τοιούτω τόπω πραχθῆναι· ὃν καθαρῶ βασιλικῆς οἰκοδομήματι κοσμεῖσθαι διετάξαμεν, ὅπως ἁγίων ἀνθρώπων ἄξιον συνέδριον ἀποδειχθῆ. εἰ δέ τι παρὰ τὸ προσταχθέν γενέσθαι συμβαίη, χωρίς τινος μελλήσεως τῆ ἡμετέρα ἡμερότητι δι ὑμετέρων δηλαδὴ γραμμάτων γνωρισθῆναι πρέπεε· ἵνα τὸν ἁλισκόμενον, ὡς παρανομήσαντα, τὴν ἀνωτάτω κόλασιν ὑποστῆναι προστάξωμεν. οὐ γὰρ ἀγνοεῖτε, ἐκεῖ πρῶτον τὸν τῶν ὅλων δεσπότην θεὸν καὶ ὦφθαι τῶ Ἀβραὰμ, καὶ διειλέχθαι. ἐκεῖ μὲν οὖν πρῶτον ἡ τοῦ ἁγίου νόμου θρησκεία τὴν καταρχὴν εἴληφεν· ἐκεῖ πρῶτον ὁ σωτὴρ αὐτὸς μετὰ τῶν δύο ἀγγέλων, τὴν ἑαυτοῦ ἐπιφάνειαν τῶ Ἀβραὰμ ἐπεδαψιλεύσατο· ἐκεῖ τοῖς ἀνθρώποις ὁ Θεὸς ἤρξατο φαίνεσθαι· ἐκεῖ τῶ Ἀβραὰμ περὶ τοῦ μέλλοντος αὐτῶ σπέρματος προηγόρευσε. καὶ παραχρῆμά γε τὴν ἐπαγγελίαν ἐπλήρωσεν· ἐκεῖ πλείστων ὅσων ἐθνῶν ἔσεσθαι αὑτὸν πατέρα, προεκήρυξεν· ὧν οὕτως ἐχόντων, ἄξιόν ἐστιν ὥς γέ μοι καταφαίνεται, διὰ τῆς ὑμετέρας φροντίδος, καὶ καθαρὸν ἀπὸ παντὸς μιάσματος τὸν τόπον τοῦτον φυλάττεσθαι, καὶ πρὸς τὴν ἀρχαίαν ἁγιότητα ἀνακαλέσασθαι, ὡς μηδὲν ἕτερον ἐπ αὐτοῦ πράττεσθαι. ἢ τὴν πρέπουσαν τῶ παντοκράτορι καὶ σωτῆρι ἡμῶν καὶ τῶν ὅλων δεσπότη θεῶ τελεῖσθαι θρησκείαν. ὅπερ μετὰ τῆς δεούσης προσῆκον ὑμᾶς φυλάττειν φροντίδος, εἴ γέ μοι τὰ καταθύμια τῆς θεοσεβείας ἐξαιρέτως ἢρτημένα, ὥσπερ οὖν πέπεισμαι, ἡ ὑμετέρα σεμνότης πληροῦσθαι βούλεται. ὁ θεὸς ὑμᾶς διαφυλάξοι, ἀδελφοὶ ἀγαπητοί.
 
 ### EPISTOLA CONSTANTINI AD SYNODUM TYRIAM.( Eus., Vit. Const., l. IV, c. 62.) Episcopis suadet imperator ne Eusebius Caesarea abstrahatur.
 
 
-[0543B] {#pl.8.0543b}
+[543B] {#pl.8.543b}
 EPISTOLA CONSTANTINI AD SYNODUM TYRIAM.( Eus., Vit. Const., l. IV, c. 62.) Episcopis suadet imperator ne Eusebius Caesarea abstrahatur. 38
 
 
-[0543] {#pl.8.0543}
+[543] {#pl.8.543}
 Victor Constantinus Maximus Augustus, Theodoto, Theodoro, Narcisso, Aetio, Alpheo, et reliquis episcopis qui sunt Antiochiae.
 
 
-[0544C] {#pl.8.0544c}
+[544C] {#pl.8.544c}
 I. Legi litteras a vestra sanctitate scriptas, et Eusebii collegae vestri prudens propositum magnopere laudavi. Cumque cuncta quae gesta sunt partim ex vestris, partim ex perfectissimorum virorum, Acacii et Strategii comitum litteris cognovissem, remque ut decebat accurate expendissem, scripsi ad populum Antiochenum, quid Deo acceptum et Ecclesiae congrum esset. Ejus epistolae exemplum his litteris subjici praecepi, ut et vos cognoscere possitis, quidam ego juris ratione provocatus scripserim ad populum Antiochenum, quandoquidem hoc litteris vestris continebatur, ut juxta populi et prudentiae vestrae suffragium ac voluntatem, Eusebius sanctissimus Caesariensium episcopus Antiochenae Ecclesiae praesideret, ejusque curam susciperet. Ac litterae quidem Eusebii, Ecclesiasticae legi maxime consentire videbantur. Convenit tamen ut nostra quoque sententia vestrae prudentiae innotescat. Etenim relatum est ad nos, Euphornium presbyterum civem Caesareae quae est in Cappadocia, et Georgium Arethusiorum civem, itidem presbyterum, quem Alexander ad hunc ordinem in urbe Alexandrina promovit, viros esse in doctrina fidei probatissimos. Placuit itaque significare prudentiae vestrae, ut hos viros, et alios quos ad episcopatum idoneos judicaveritis, in medium proferentes, ea decernatis quae apostolorum traditioni consentiunt. His enim praestructis, vestra prudentia juxta Ecclesiae regulam et apostolicam traditionem ita hanc electionem dirigere poterit, quemadmodum ecclesiasticae disciplinae ratio postulat. Divinitas vos servet, fratres carissimi.
 
 
-[0545B] {#pl.8.0545b}
+[545B] {#pl.8.545b}
 Νικητὴς Κωνσταντῖνος Μέγιστος Σεβαστὸς Θεοδότω, Θεοδόρω, Ναρκίσσω, Ἀετίω, Ἀλφείω, καὶ τοῖς λοιποῖς ἐπισκόποις, τοῖς οὖσιν ἐν Ἀντιοχεία.
 
 
-[0543C] {#pl.8.0543c}
+[543C] {#pl.8.543c}
 39 I. Ἀνέγνων τὰ γραφέντα παρὰ τῆς ὑμετέρας συνέσεως, Ε ὐσεβίου τε τοῦ ἅμα ὑμῖν ἱερωμένου τὴν ἔμφρονα πρόθεσιν ἀπεδεξάμην. ἐπιγνούς τε τὰ πεπραγμένα σύμπαντα, τοῦτο μὲν τοῖς ὑμετέροις γράμμασι, τοῦτο δὲ τοῖς Ἀκακίου καὶ Στρατηγίου τῶν διασημοτάτων, διάσκεψίν τε τὴν δέουσαν ποιησάμενος, πρὸς τὸν λαὸν τῶν Ἀντιοχέων ἔγραψα, ὅπερ ἀρεστόν τε τῶ Θεῶ ἦν καὶ ἁρμόζον τῆ ἐκκλησία, ἀντίγραφόν τε τῆς ἐπιστολῆς ὑποταχθῆναι τοῖς γράμμασι τούτοις ἐνετειλάμην, ὡς ἂν καὶ αὐτοὶ γίνώσκοιτε ὅ, τι ποτὲ τῶ τοῦ δικαίου λόγω προσκληθεὶς πρὸς τὸν λαὸν γράψαι προειλόμην. ἐπειδὴ τοῦτο τοῖς γράμμασιν ὑμῶν περιείχετο, ὥστε κατάγε τὴν τοῦ λαοῦ καὶ τὴν τῆς ὑμετέρας προαιρέσεως σύνεσίν τε καὶ βούλησιν, Ε ὐσέβιον τὸν ἱερώτατον Ἐπίσκοπον τῆς Καισαρέων ἐκκλησίας, ἐπὶ τῆς Ἀντιοχέων προκαθέζεσθαι, καὶ τὴν ὑπὲρ ταύτης ἀναδέξασθαι φροντίδα. τά γε μὴν τοῦ βίου γράμματα, τὸν θεσμὸν ἐκκλησίας μάλιστα φυλάττοντα ἐφαίνετο. ἐχρῆν δ ὑμῶν τῆ συνέσει καὶ τὴν ἐμὴν γνώμην ἐμφανῆ γενέσθαι. ἀφῖκται γὰρ εἰς ἐμέ, Ε ὐφρόνιόν τε τὸν πρεσβύτερον, πολίτην ὄντα τῆς κατὰ Καππαδοκίαν Καισαρείας, καὶ Γεώργιον τὸν Αρεθουσίων πρεσβύτερον ὡσαύτως, ὃν ἐπὶ τῆς τάξεως τάύτης Ἀλέξανδρος ἐν Ἀλεξανδρεία κατεστήσατο, εἶναι τὴν πίστιν δοκιμωτάτους. καλῶς οὖν εἶχε δηλῶσαι τῆ συνέσει ὑμῶν, τούς τε προχειρισαμένους, καὶ ἑτέρους οὓς ἂν ἀξίους ἡγήσησθε πρὸςτὸ τῆς Ἐπισκοπῆς ἀξίωμα, ὁρίσαιτ αὖτα, τῆ τῶν ἀποστόλων παραδόσει σύμφωνα ἂν εἴη. τῶν γὰρ τοιούτων εὐ τρεπισθέντων, δυνήσεται ἡμῶν ἡ σύνεσις κατὰ τὸν τῆς ἐκκλησίας κανόνα καὶ τὴν Ἀποστολικὴν παράδοσιν, οὕτω ῥυθμίσαι τὴν χειροτονίαν, ὡς ἂν ὁ τῆς ἐκκλησιαστικῆς ἐπιστήμης ὑφηγῆται λόγος. ὁ Θεὸς ὑμᾶς διαφυλάξοι ἀδελφοὶ ἁγαπητοὶ.
 
 ### ANNO DOMINI CCCXXXIII. EPISTOLA CONSTANTINI AD SAPOREM REGEM PERSARUM.( Eus., Vit. Const., l. IV, c. 9-13.) Pius imperator summa cum pietate Deum et Christum confitetur.
 
 
-[0546B] {#pl.8.0546b}
+[546B] {#pl.8.546b}
 ANNO DOMINI CCCXXXIII. EPISTOLA CONSTANTINI AD SAPOREM REGEM PERSARUM.( Eus., Vit. Const., l. IV, c. 9-13.) Pius imperator summa cum pietate Deum et Christum confitetur. 40
 
 
-[0545] {#pl.8.0545}
+[545] {#pl.8.545}
 I. Ego quidem divinam custodiens fidem, lucis veritatis particeps fio; et veritatis fidem praeviam sequens, ad divinae fidei notitiam pervenio. Hac ratione sanctissimam, ut res ipsae confirmant, religionem agnosco; cujus cultum mihi magistrum esse profiteor ad sanctissimi Numinis notitiam hauriendam. Hujus ergo Dei auxilio fultus, ab ultimis usque oceani progressus finibus, universum orbem terrarum ad firmam spem salutis erexi. Adeo ut provinciae omnes, quae tot tyrannorum dominatione oppressae, et continuis attritae calamitatibus propemodum defecerant, reipublicae vindicem tandem nactae, velut quibusdam medicinae fomentis restituae sint. Hunc ego Deum praedico: cujus vexillum Deo dicatus exercitus meus, humeris gestat, et quo aequitatis ratio postulat fertur; et ob haec ipsa illico celeberrimas victorias refert pro mercede. Hunc Deum sempiterna memoria coli a me profiteor: hunc in altissima sede positum pura et candida mente contemplor.
 
 
-[0547A] {#pl.8.0547a}
+[547A] {#pl.8.547a}
 41 I. Τὴν θείαν πίστιν φυλάσσων, τοῦ τῆς ἀληθείας φωτὸς μεταλαγχάνω. τῶ τῆς ἀληθείας, φωτὶ ὁδηγούμενος, τὴν θείαν πίστιν ἐπιγινώσκω· τοιγάρτοι τούτοις, ὡς τὰ πράγματα βεβαιοῖ, τὴν ἁγιωτάτην θρησκείαν γνωρίζω. διδάσκαλον τῆς ἐπιγνώσεως τοῦ ἁγίου Θεοῦ ταύτην τὴν λατρείαν ἔχειν ὁμολογῶ τούτου τοῦ Θεοῦ τὴν δύναμιν ἔχων σύμμαχον, ἑκ τῶν περάτων τοῦ Ὠκεανοῦ ἁρξάμενος, πᾶσαν ἐφεξῆς τὴν οἰκουμένην βεβαίοις σωτηρίοις ἐλπίσι διήγειρα· ὡς ἅπαντα ὅσα ὑπὸ τοσούτοις τυράννοις δεδουλωμένα, ταῖς καθημεριναῖς συμφοραῖς ἐνδόντα, ἐξίτηλα ἐφεγόνει (ταῦτα τὴν ἐπὶ τὸ κρεῖττον δι ἐμοῦ βελτίωσιν δέξασθαι), τοῦτον τὸν Θεὸν ἀθανάτω μνήμη τιμᾶν ὁμολογῶ τοῦτον ἀκραιφνεῖ καὶ καθαρᾶ διανοία ἐν τοῖς ἀνωτάτω τυγχάνειν ὑπεραυγάζομαι.
 Contra simulacra, et de glorificatione Dei.
 
 
-[0547] {#pl.8.0547}
+[547] {#pl.8.547}
 II. Hunc flexis genibus invoco; omnem abominandum cruorem aversans, et odores insuaves ac detestandos; omnem denique terrenum fulgorem procul fugiens: quibus omnibus quasi sordibus pollutus scelestus ac nefandus superstitionis error, multos gentilium, totasque adeo nationes ad ima tartara detrusit. Etenim quae summus omnium Deus pro sua erga homines benignitate atque providentia ad communem usum protulit in lucem, ea ad cujusque libidinem rapi haudquaquam sustinet. Sed puram duntaxat mentem et animum immaculatum ab hominibus postulat, hisque virtutis et pietatis actus quasi libra quadam expendit. Quippe modestiae et mansuetudinis operibus delectatur; mites diligens; turbarum auctores odio habens. Et fidem quidem amat, infidelitatem vero supplicio afficit. Omnem cum arrogantia conjunctam dominationem destruens, superborum contumeliam punit. Et homines quidem insolentia elatos ab ipsis ut ita dicam fundamentis subruit: humiles vero et injuriarum patientes, meritis praemiis afficit. Hinc est quod imperat, et prudentiam regarium justum magni fatiens, auxilio suo illud corrobolem tranquillitate pacis perpetuo fovet.
 
 
-[0547C] {#pl.8.0547c}
+[547C] {#pl.8.547c}
 42 II. Τοῦτον ἐπικάλουμαι γόνυ κλίνας, φεύγων μὲν πᾶν αἷμα βδελυκτὸν, καὶ ὀσμὰς ἀηδεῖς καὶ ἀποτροπαίους· πᾶσαν δὲ γεώδη λαμπηδόνα ἐκκλίνων· οἷς ἅπασιν ἡ ἀθέμιτος καὶ ἄῤῥητος πλάνη χραινομένη, πολλοὺς τῶν ἐθνῶν, καὶ ὅλα γένη κατέῤῥιψε, τοῖς κατωτάτω μέρεσι παραδοῦσα· ἃ γὰρ ὁ τῶν ὁλων Θεὸς, προνοία τῶν ἀνθρώπων, διὰ φιλανθρωπίαν οἰκείαν χρείας ἕνεκα εἰς τοὐμφανὲς παρήγαγε, ταῦτα πρὸς τὴν ἑκάστου ἐπιθυμίαν ἕλκεσθαι οὐδαμῶς ἀνέχεται· καθαρὰν δὲ μόνην διάνοιαν καὶ ψυχὴν ἀκηλίδωτον παρὰ ἀνθρώπων ἀπαιτεῖ, τὰς τῆς ἀρετῆς καὶ εὐσεβείας πράξεις ἐν τούτω σταθμώμενος. ἐπιεικείας γὰρ καὶ ἡμερότητος ἔργοις ἀρέσκεται. πράους φιλῶν, μισῶν τοὺς ταραχώδεις. ἀγαπῶν πίστιν, ἀπιστίαν κολάζων. πᾶσαν μετ ἀλαζονείας δυναστείαν καταῤῥηγνὺς, ὕβριν ὑπερηφάνων τιμωρεῖται. τοὺς ὑπὸ τύφου ἐπαιρομένους ἐκ βάθρων ἀναιρεῖ, ταπεινόφροσι καὶ ἀνεξικάκοις τὰ πρὸς ἀξίαν νέμων. οὕτω καὶ βασιλείαν δικαίαν περὶ πολλοῦ ποιούμενος, ταῖς παρ ἑαυτοῦ ἐπικουρίαις κρατύνει, σύνεσίν τε βασιλικὴν τῶ γαληναίω τῆς εἰρήνης διαφυλάττει.
 
 
-[0547B] {#pl.8.0547b}
+[547B] {#pl.8.547b}
 Contra tyrannos et persecutores, et de captivitate Valeriani.
 
 
-[0549] {#pl.8.0549}
+[549] {#pl.8.549}
 III. Nec mihi ipse videor errare, mi frater, qui hunc unum Deum profitear, omnium auctorem ac parentem. Quem multi ex iis qui apud nos imperium tenuerunt, insano errore acti, pernegare quidem conati sunt. Sed eos omnes hujusmodi exitus quasi vindex oppressit, ut universum nunc hominum genus, illorum principum calamitates exempli vice proponat iis qui illos imitari studuerint. Horum unus mihi videtur fuisse, ille quem divina vindicta instar fulminis ingruens, fugatum ex nostris regionibus vestras in terras transportavit: qui quidem suo dedecore atque ignominia tropaeum illud tantopere a vobis jactatum constituit.
 
 
-[0549A] {#pl.8.0549a}
+[549A] {#pl.8.549a}
 43 III. Οὔ μοι δοκῶ πλανᾶσθαι, ἀδελφέ μου, τοῦτον ἔνα Θεὸν ὁμολογῶν, πάντων ἀρχηγὸν καὶ πατέρα· ὃν πολλοὶ τῶν τῆδε βασιλευσάντων μανιώδεσι πλάναις ὑπαχθέντες, ἐπεχείρησαν ἀρνήσασθαι· ἀλλ ἐκείνους μὲν ἅπαντας τοιοῦτον τιμωρὸν τέλος κατανάλωσεν, ὡς πᾶν τὸ μετ ἐκείνους ἀνθρώπων γένος, τὰς ἐκείνων συμφορὰς ἀντ ἄλλου παραδείγματος τοῖς παρὰ τούτους τὰ ὅμοια ζηλοῦσι τίθεσθαι. τούτων ἐκείνων ἕνα ἡγοῦμαι γεγονέναι, ὃν ὥσπέρ τις σκηπτὸς, ἡ θεία μῆνις τῶν τῆδε ἀπελάσασα, τοῖς ὑμετὲροις μέρεσι παραδέδωκε, τῆς ὑπ αὐτῶν αἰσχύνης πολυθρύλλητον τὸ παρ ὑμῖν τρόπαιον ἀποφήναντα.
 
 
-[0550A] {#pl.8.0550a}
+[550A] {#pl.8.550a}
 Quod persecutorum ruinam viderit, quodque jam ob Christianorum pacem laetatur.
 
 
-[0549] {#pl.8.0549}
+[549] {#pl.8.549.2}
 IV. Enimvero commode factum videtur, quod nostra quoque aetate hujusmodi homines manifestissime poenas dederunt. Nam et ego spectator fui exitus illorum, qui nuper iniquissimis jussionibus populum Deo consecratum exagitaverant. Proinde maximas Deo gratias ago, cujus singulari providentia cuncti mortales qui divinam legem observant, reddita sibi pace exultant ac gestiunt. Ex quo plane mihi persuadeo, rectissime omnia ac tutissime se habere, cum per puram ac sinceram illorum religionem perque concordem de divino Numine sententiam omnes homines ad seipsum aggregare Deus dignetur.
 
 
-[0549B] {#pl.8.0549b}
+[549B] {#pl.8.549b}
 IV. Ἀλλὰ γὰρ εἰς καλὸν ἐκεῖνο προκεχώρηκε, τὸ ἐν τῶ καθ ἡμᾶς αἰῶνι τὴν τῶν τοιούτων τιμωρίαν περιφανῆ δειχθῆναι. ἐπεῖδον γὰρ καὶ αὐτὸς τῶν ἔναγχος ἀθεμίτοις προστάγμασι τὸν τῶ Θεῶ ἀνακείμενον λαὸν ἐκταραξάντων. διὸ δὴ καὶ πολλὴ χάρις τῶ Θεῶ, ὅτι τελεία προνοία πᾶν τὸ ἀνθρώπινον τὸ θεραπεῦον τὸν θεῖον νόμον, ἀποδοθείσης αὐτοῖς τῆς εἰρήνης, ἀγάλλεται καὶ γαυριᾶ. ἐντεῦθεν καὶ ἡμῖν αὐτοῖς πέπεισμαι, ὡς ὅτι κάλλιστα καὶ ἀσφαλέστατα ἔχειν ἅπαντα. ὁπότε διὰ τῆς ἐχείνων καθαράς τε καὶ δοκίμου θρησκείας, ἐκ τῆς περὶ τὸ θεῖον συμφωνίας πάντας εἰς ἑαυτὸν ἀγείρειν ἀξιοι.
 
 
-[0550B] {#pl.8.0550b}
+[550B] {#pl.8.550b}
 Exhortatio ut Christianos in Perside agentes benevole complectatur.
 
 
-[0549] {#pl.8.0549}
+[549] {#pl.8.549.3}
 V. Quanta porro voluptate me affici censes, cum audio id quod mihi maxime in votis est, horum hominum multitudine, Christianorum scilicet (de his enim in praesentia loquor) nobilissima quaeque Persidis loca longe lateque esse decorata. Opto igitur ut et tuae res quam florentissimae, et illorum perinde sint florentissimae: hoc est ut tuae, sic illorum. Hoc enim modo summum omnium Dominum ac parentem Deum, propitium ac placatum habiturus es. Hos itaque, quando quidem talis tantusque es, tibi commendo. Hos quandoquidem pietate excellis, tibi in manum trado. Hos pro tua humanitate complectere. Sic enim et tibi ipsi et nobis, hac tua fide immensum beneficium praestabis.
 
 
-[0552A] {#pl.8.0552a}
+[552A] {#pl.8.552a}
 44 V. Τούτου τοῦ καταλόγου τῶν ἀνθρώπων, λέγω δὴ τῶν χριστιανῶν, ὧν ὑπὲρ τούτων ὁ πᾶς μοι λόγος, πῶς οἴει με ἥδεσθαι ἀκούοντα, ὅτι καὶ τῆς Περσίδος τὰ κράτιστα ἐπιπλεῖστον ὥσπερ ἔστι μοι βουλομένω, κεκόσμηται. σοί τ οὖν ὡς ὅτι κάλλιστα, ἐκείνοις θ ὡσαύτως ὑπάρχει τὰ κάλλιστα, ὅ, τι σοι κἀκείνω. οὕτω γὰρ ἕξεις τὸν τῶν ὅλων δεσπότην πατέρα Θεὸν, ἵλεω καὶ εὐμενῆ. τούτους τοιγαροῦν ἐπειδὴ τοσοῦτος εἶ, σοὶ παρατίθεμαι, τοὺς αὐτοὺς τούτους, ὅτι καὶ εὐσεβεία ἐπίσημος εἶ, ἐγχειρίζω· τούτους ἀγάπα ἁρμοδίως τὴς σεαυτοῦ φιλανθρωπίας. αὐτῶ τε γὰρ καὶ ἡμῖν ἀπερίγραπτον δώσεις διὰ τῆς πίστεως τὴν χάριν.
 
 ### MENTIO DE LITTERIS AMOEBEIS CONSTANTINI ET SANCTI ANTONII MONACHI.( S. Ath. Opp. l. I, c. 855.)
 
 
-[0551A] {#pl.8.0551a}
+[551A] {#pl.8.551a}
 MENTIO DE LITTERIS AMOEBEIS CONSTANTINI ET SANCTI ANTONII MONACHI.( S. Ath. Opp. l. I, c. 855.) 45
 
 
-[0551] {#pl.8.0551}
+[551] {#pl.8.551}
 Porro Antonii fama ad imperatores usque pervenit. Haec enim cum didicisset Constantinus Augustus, itemque filii ejus Constantius et Constans Augusti, illi tanquam patri scripsere, litteras mutuo ab illo accipere peroptantes. At ille nequaquam magni faciebat eas litteras, nec his acceptis epistolis gavisus est: sed talis erat qualis ante scriptas illas ab imperatoribus. Cum deferrentur autem hujusmodi litterae, accitis monachis, aiebat: Ne miremini si ad nos scribat imperator, homo cum sit; sed miramini potius quod legem hominibus scripserit Deus, et per proprium Filium, nobiscum locutus sit. Et vero nolebat litteras illas accipere, aiens, se nescire ejusmodi litteris rescribere. Sed hortantibus monachis, aientibusque Christianos esse imperatores, periculumque fore ne se ita sperni indigne ferrent, concessit ut eae legerentur: atque rescripsit, laudans ipsos quod Christum adorarent, dabatque monita salutem spectantia: monebat item ne praesentia magni facerent; sed potius diei judicii recordarentur, scirentque Christum solum et aeternum esse imperatorem. Rogabat, ut humanitati studerent, ac curam justitiae pauperumque gererent. Quibus illi acceptis, laetabantur. Sic acceptus omnibus carusque fuit, eumque omnes patrem sibi esse rogabant.
 
 
-[0552C] {#pl.8.0552c}
+[552C] {#pl.8.552c}
 Ἔφθασε δὲ καὶ μέχρι βασιλέων ἡ περὶ Ἀντωνίου φημή. ταῦτα γὰρ μαθόντες Κωνσταντῖνος ὁ Αὔγουστος, καὶ οἱ υἱοὶ αὐτοῦ Κωνστάντιος καὶ Κώνστας οἱ Αὔγουστοι, ἔγραφον αὐτῶ ὡς πατρὶ, καὶ ηὔχοντο λαμβάνειν ἀντίγραφα παρ αὐτοῦ. ἀλλ οὔτε τὰ γράμματα περὶ πολλοῦ τινος ἐποιεῖτο, οὔτε ἐπὶ ταῖς ἐπιστολαῖς ἐγεγήθει. ὁ αὐτὸς δὲ ἦν, οἷος καὶ πρὸ τοῦ γράφειν αὐτῶ τοὺς βασιλέας· ὅτε δὲ ἐκομίζετο αὐτῶ τὰ γράμματα, ἀκάλει τοὺς μοναχοὺς, καὶ ἔλεγε· Μὴ θαυμάζετε, εἰ γράφει βασιλεὺς πρὸς ἡμᾶς, ἄνθρωπος γάρ ἐστιν· ἀλλὰ μᾶλλον θαυμάζετε ὅτι ὁ θεὸς τὸν νόμον ἀνθρώποις ἔγραψε, καὶ διὰ τοῦ ἰδίου υἱοῦ λελάληκεν ἡμῖν. ἐβούλετο μὲν οὖν μὴ δέχεσθαι τὰς ἐπιστολὰς, λέγων, οὐκ εἰδέναι πρὸς τὰ τοιαῦτα ἀντιγράφειν· προτραπεὶς δὲ παρὰ τῶν μοναχῶν, ὅτι Χριστιανοί εἰσιν οἱ βασιλεῖς, καὶ ἵνα μὴ ὡς προῤῥιφέντες σκανδαλισθῶσιν, ἐπέτρεπεν ἀναγινώσκεσθαι· καὶ ἀντέγραφεν, ἀποδεχόμενος μὲν αὐτοὺς, ὅτι τὸν Χριστὸν προσκυνοῦσι, συνεβούλευε δὲ τὰ εἰς σωτηρίαν· καὶ μὴ μεγάλα ἡγεῖσθαι τὰ παρόντα, ἀλλὰ μᾶλλον μνημονεύειν τῆς μελλούσης κρίσεως καὶ εἰδέναι, ὅτι ὁ Χριστὸς μόνος ἀληθὴς καὶ αἰώνιός ἐστι βασιλεύς, φιλανθρώπους τε αὐτοὺς εἶναι ἢξίου, καὶ φροντίζειν τοῦ δικαίου καὶ τῶν πτωχῶν. κἀκεῖνοι δεχόμενοι ἔχαιρον· οὕτως παρὰ πᾶσιν ἦν προσφιλὴς, καὶ πάντες ἔχειν αὐτὸν ἢξίουν πατέρα.
 
 ### EPISTOLA III CONSTANTINI AD EUSEBIUM.( Eus. Vit. Const. l. IV. c. 35.) Imperator Eusebii orationem de Pascha laudat.
 
 
-[0551C] {#pl.8.0551c}
+[551C] {#pl.8.551c}
 EPISTOLA III CONSTANTINI AD EUSEBIUM.( Eus. Vit. Const. l. IV. c. 35.) Imperator Eusebii orationem de Pascha laudat. 46
 
 
-[0551] {#pl.8.0551}
+[551] {#pl.8.551.2}
 Victor Constantinus Maximus Augustus, Eusebio.
 
 
-[0552C] {#pl.8.0552c}
+[552C] {#pl.8.552c.2}
 Arduum opus profecto est, et quod omnem dicendi vim superet, Christi mysteria pro dignitate explicare, et controversiam de pascha, ejusque originem, et plenam laboris atque utilitatis consummationem decenter exponere. Nam res divinas ne ipsi quidem pro merito enarrare sufficiunt, qui eas cogitatione assequi valent. Verumtamen eximiam tuam doctrinam et studii contentionem equidem supra modum admiratus sum; legique librum tuum perlibenter; utque in multorum qui divinae religionis observantiam sincere profitentur, manus ac notitiam perveniret, quemadmodum optaveras, mandavi. Cum igitur intelligas, quanta cum voluptate hujusmodi munera a solertia tua nobis obla a suscipimus, cura ut frequentioribus posthac sermonibus, quibus te innutritum esse profiteris, animum nostrum exhilares. Te vero currentem quod aiunt, ad consueta studia incitamus. Quippe cum non indignum operum tuorum interpretem qui ea in Latinum sermonem transferat, nactum te esse, tanta haec fiducia satis ostendat. Quanquam ejusmodi interpretatio, tam praeclarorum operum dignitatem consequi nullo modo potest. Divinitas te servet, frater charissime. Et haec quidem hac de re ejus fuit epistola. De parandis autem divinis codicibus ad ecclesiasticas lectiones, ejusmodi litterae fuerunt.
 
 
-[0553A] {#pl.8.0553a}
+[553A] {#pl.8.553a}
 Νικητὴς Κωνσταντῖνος Μέγιστος Σεβαστὸς Ε ὐσεβίω.
 
 
-[0551C] {#pl.8.0551c}
+[551C] {#pl.8.551c.2}
 47 Τὸ μὲν ἐγχείρημα μέγιστον καὶ πάσης λόγων δυνάμεως κρεῖττων, Χριστοῦ μυστήρια κατ ἀξίαν εἰπεῖν, τὴν τε τοῦ Πάσχα ἀντιλογίαν τε καὶ γένεσιν, λυσιτελῆ τε καὶ ἐπίπονον τελεσιουργίαν, ἑρμηνεῦσαι τὸν προσήκοντα τρόπον· τὸ γὰρ θεῖον, ἀνθρώποις ἀδύνατον καταξίαν φράσαι, καὶ τοῖς νοῆσαι δυνατοῖς. πλὴν ὅμως ὑπερθαυμάσας σε τῆς φιλομαθείας τε καὶ φιλοτιμίας, αὐτός τε τὸ βιβλίον ἀνέγνων ἀσμένως, καὶ τοῖς πλείοσιν οἵγε τῆ περὶ τὸ θεῖον λατρεία γνησίως προσανέχουσι, καθὰ ἐβουλήθης ἐκδοθῆναι προσέταξα. συνορῶν τοίνυν μεθ ὅσης θυμηδίας τὰ τοιαῦτα παρὰ τῆς σῆς ἀγχινοίας δῶρα λαμβάνομεν, συνεχεστέφοις ἡμᾶς λόγοις εὐφραίνειν, οἷς ἀνατετράφθαι σαυτὸν ὁμολογεῖς, προθυμήθητι, θέοντα γὰρ σε τὸ τοῦ λόγου. πρὸς τὰ συνήτη σπουδάσματα παρορμῶμεν· ὅπου γε καὶ τὸν εἰς τὴν Ῥωμαϊκὴν τοὺς σοὺς πόνους μεταρυθμήσοντα γλῶτταν, οὐκ ἀνάξιον ηὑρῆσθαί σοι τῶν συγγραμμάτων, ἡ τοσαύτη πεποίθησις δείκνυσιν. εἰ καὶ τὰ μάλιστα τῶν καλῶν ἔργων ἡ τοιαύτη ἑρμηνεία ὑφίστασθαι κατ ἀξίαν, ἀδυνάτως ἔχει. ὁ Θεός σε διαφυλάξοι. ἀδελφὲ ἀγαπητὲ. τὸ μὲν (οὖν) περὶ τοῦδε γράμμα, τοιόνδε ἦν· τὸ δὲ περὶ τῆς τῶν θείων ἀναγνωσμάτων ἐπισκευῆς, ὧδέ πη pgr;εριέχει.
 
 ### EPISTOLA IV CONSTANTINI AD EUSEBIUM.( Eus., Vit. Const., lib. IV, cap. 36.) De conficiendis sacris codicibus.
 
 
-[0554A] {#pl.8.0554a}
+[554A] {#pl.8.554a}
 EPISTOLA IV CONSTANTINI AD EUSEBIUM.( Eus., Vit. Const., lib. IV, cap. 36.) De conficiendis sacris codicibus.
 
 
-[0553] {#pl.8.0553}
+[553] {#pl.8.553}
 Victor Constantinus Maximus Augustus Eusebio.
 
 
-[0553A] {#pl.8.0553a}
+[553A] {#pl.8.553a.2}
 In ea urbe quae a nobis nomen sortita est, divina Servatoris nostri adjuvante providentia, maxima hominum multitudo ad sanctissimam Ecclesiam sese adjunxit. Itaque cum cuncta illic maximum incrementum capiant, consentaneum imprimis videtur, ut plures quoque, in ea construantur Ecclesiae. Accipe igitur libenti animo id quod facere decrevi. Visum est enim id significare prudentiae tuae, ut quinquaginta codices divinarum Scripturarum, quarum apparatum et usum maxime necessarium Ecclesiae esse intelligis, in membranis probe apparatis, ab artificibus antiquariis venuste scribendi peritissimis describi facias; qui et legi facile, et ad omnem usum circumferri possint. Litterae porro a nostra clementia missae sunt ad rationalem dioecesis, ut cuncta ad eorum codicum confectionem necessaria praeberi curet. Tuae erit diligentiae, ut scripti codices quantocius apparentur. Caeterum duorum publicorum vehiculorum usum auctoritate hujus epistolae accipies. Sic enim quae eleganter descripta sunt, ad conspectum nostrum commodissime perferentur: uno scilicet ex ecclesiae tuae diaconis id ministerium obeunte. Qui quidem ubi ad nos pervenerit, humanitatis nostrae experimentum capiet. Divinitas te servet, frater charissime.
 
 
-[0553C] {#pl.8.0553c}
+[553C] {#pl.8.553c}
 Νικητὴς Κωνσταντῖνος Μέγιστος Σεβαστὸς, Ε ὐσεβίώ.
 
 
-[0554A] {#pl.8.0554a}
+[554A] {#pl.8.554a.2}
 48 Κατὰ τὴν ἐπώνυμον ἡμῖν πόλιν, τῆς τοῦ σωτῆρος Θεοῦ συναιρομένης προνοίας, μέλιστον πλῆθος ἀνθρώπων τῆ ἁγιωτάτη ἐκκλησία ἀνατέθεικεν ἑαυτὸ· ὡς πάντων ἐκεῖσε πολλὴν λαμβανόντων αὔξησιν, σφόδρα ἄξιον καταφαίνεσθαι, καὶ ἐκκλησίας ἐν αὐτῆ κατασκευασθῆναι πλείους. τοιγάρτοι δέδεξο προθυμότατα τὸ δόξαν τῆ ἡμετέρα προαιρέσει. πρέπον γὰρ κατεφάνη, τὸ δηλῶσαι τῆ σῆ συνέσει, ὅπως ἂν πεντήκοντα σωμάτια ἐν διφθέραις ἐγκατασκεύοις, εὐανάγνωστά τε καὶ πρὸς τὴν χρῆσιν εὐμετακόμιστα, ὑπὸ τεχνιτῶν καλλιγράφων καὶ ἀκριβῶς τὴν τέχνην ἐπισταμένων, γραφῆναι κελεύσειας, τῶν θείων δηλαδὴ γραφῶν, ὧν μάλιστα τήν τ ἐπισκευὴν καὶ τὴν χρῆσιν, τῶ τῆς ἐκκλησίας λόγω ἀναγκαίαν εἶναι γινώσκεις. ἀπεστάλη δὲ γράμματα παρὰ τῆς ἡμετέρας ἡμερότητος πρὸς τὸν τῆς διοικήσεως καθολικὸν, ὅπως ἅπαντα τὰ πρὸς ἐπισκευὴν αὐτῶν ἐπιτήδεια παρασχεῖν φροντίσειεν· ἵνα γὰρ ὡς τάχιστα τὰ γραφέντα σωμάτια κατασκευασθείη, τῆς σῆς ἐπιμελείας ἔργον τοῦτο γενήσεται. καὶ γὰρ δύο δημοσίων ὀχημάτων ἐξουσίαν εἰς διακομιδήν, ἐκ τῆς αὐθεντίας τοῦ γράμματος ἡμῶν τούτου λαβεῖν σε προσήκει. οὕτω γὰρ ἂν μάλιστα τὰ καλῶς γραφέντα, καὶ μέχρι τῶν ἡμετέρων ὄψεων ῥᾶστα διακομισθήσεται. ἑνὸς δηλαδὴ τοῦτο πληροῦντος τῶν ἐκ τῆς ἐκκλησίας διακόνων· ὃς ἐπειδὰν ἀφίκηται πρὸς ἡμᾶς, τῆς ἡμετέρας πειραθήσεται φιλανθρωπίας· ὁ Θεός σε διαφυλάξοι, ἀδελφὲ ἀγαπητὲ.
 
 ### ANNO DOMINI CCCXXXV. FRAGMENTUM EPISTOLAE PRIMAE CONSTANTINI AD ATHANASIUM.( Athan. Ap. t. I, p. 177.) .
 
 
-[0554C] {#pl.8.0554c}
+[554C] {#pl.8.554c}
 ANNO DOMINI CCCXXXV. FRAGMENTUM EPISTOLAE PRIMAE CONSTANTINI AD ATHANASIUM.( Athan. Ap. t. I, p. 177.) . 49
 Cum igitur voluntatem meam compertam habeas omnibus qui in Ecclesiam admitti expetunt absque impedimento ingressum praebeto. Si quos autem Ecclesiae sociari cupientes te prohibuisse aut illis aditum interclusisse didicero, mittam quamprimum qui te jussu meo abdicet, et e sedibus transferat tuis.
 
 
-[0556A] {#pl.8.0556a}
+[556A] {#pl.8.556a}
 Ἔχων τοίνυν τῆς ἐμῆς βουλήσεως τό γνώρισμα, ἅπασι τοῖς βουλομένοις εἰς τὴν Ἐκκλησίαν εἰσελθεῖν ἀκώλυτο παράσχου τὴν εἴσοδον· ἐὰν γὰρ γνῶ ὡς κεκώλυκάς τινας αὐτων τῆς ἐκκλησίας μεταποιουμένους, ἢ ἀπείρξας τῆς εἴσοδου, ἀποστελῶ παραυτίκα τὸν καὶ καταιρήσοντά σε ἐξ ἐμῆς κελεύσεως καὶ τῶν τόπων μεταστἡσοντα.
 
 ### EPISTOLA II CONSTANTINI AD ATHANASIUM.( Indidem. )
 
 
-[0555A] {#pl.8.0555a}
+[555A] {#pl.8.555a}
 EPISTOLA II CONSTANTINI AD ATHANASIUM.( Indidem. ) 50
 
 
-[0555] {#pl.8.0555}
+[555] {#pl.8.555}
 Victor Constant. Maximus Augustus papae Athanasio.
 
 
-[0556A] {#pl.8.0556a}
+[556A] {#pl.8.556a.2}
 Litteris tuae prudentiae perlectis, in eam venii sententiam, ut putarim te rescriptis nostris adhortandum, ut populum Dei ad modestiam et misericordiam abduceres. Meo enim in animo haec inter praecipua habeo, ut et veritatem colam, et in mente semper justitiam conservem, iisque potissimum gaudeam, qui recta vitae via incedunt. De illis autem omni execratione dignis Meletianis immanibus, inquam, et nefariis hominibus, qui quasi insania correpti stupent, et solummodo invidia et aemulatione et tumultibus ad scelera motum habent, nefariam suam mentem declarantes, ista mihi dicenda puto. Vides enim homines illos quos ipsi ferro interfectos aiebant in medio versari et vita frui. Quo ipso nullum unquam fuerit gravius praejudicium quodque tam clare eorum causam oneret, quam eos, quos ipsi necatos asseverabant, vivere, et luce frui, qui ipsi pro se causam dicere possunt. Deinde et id quoque additum fuit Meletianorum criminibus: te nefario impetu irrumpentem, rapientemque populum, quod in sacratissimo loco repositum erat, confregisse: quo scelere nullum unquam profecto gravius esse posset, si quidem id ita factum et contestatum esset.
 
 
-[0556C] {#pl.8.0556c}
+[556C] {#pl.8.556c}
 At quodnam hoc genus criminationis? quaeve ista desultoria personarum transmutatio, et reorum diversitas, ut nunc in hunc, nunc in alium crimen conferant? quae res ipsa luce lucidior est, ipsos tuae prudentiae insidias tetendisse. Denique quis jam deinceps homines istos tam multa ad noxam fingentes sequi velit? maxime cum ipsi seipsos in barathrum ducant; cumque in conspectu sit, eos fictarum et falsarum rerum accusatores esse. Ut iterum dicam: quis eos sequi velit, et iter exitii praeceps inire, in quo illi soli mortalium spem salutis auxiliique constituunt? Si enim pura vellent conscientia ingredi, et bonae mentis meminisse, et sanum animum induere, facile intelligerent, nullam ipsis opem a Dei providentia expectandam esse, cum se talium rerum aemulatores ad suam perniciem praebeant. Hanc igitur, quam denuntio, non asperitatem, sed severitatem jure appellavero.
 
 
-[0556D] {#pl.8.0556d}
+[556D] {#pl.8.556d}
 Postremo etiam illud adjungimus, ut operam des quo ista quae scripsimus subinde ad populum recitentur; ut res ad omnium notitiam veniat; et praecipue ut illi qui ita agunt, et ad istum modum conversantur, recipiscere possint, quod ista quae nunc a nobis emendationis causa dicuntur, re ipsa et factis demonstrabuntur vera esse. Ita cum in hoc negotio tanta sit malitiae importunitas, certum habeant, me ita decrevisse, atque hujus esse sententiae: si quid tale iterum moverint, non pro more ecclesiarum, sed pro legibus publicis memet meapte opera causae cognitionem suscepturum: ac deinde cognoscent, se non solum humani generis, sed etiam divinae disciplinae latrones esse. Deus te servet, frater dilecte.
 
 
-[0557A] {#pl.8.0557a}
+[557A] {#pl.8.557a}
 Νικητὴς Κωνσταντ. Μέγιστος Σεβαστὸς, τῶ πάπα Ἀθανασίω.
 
 
-[0555A] {#pl.8.0555a}
+[555A] {#pl.8.555a.2}
 Τοῖς παρὰ τῆς σῆς συνέσεως ἐντυχὼνγράμμασι, ταύτηςγνώμης ἐγὼ ἐγενόμην ὡς ἀντιγράφων τῆ σῆ στεῤῥότησι, προστρήψασθαί σε, ὅπως πρὸς εὐταξίαν καὶ οἶκτον τὸν τοῦ Θεοῦ λαὸν ἄγειν σπουδάσης, ταῦτα γὰρ μάλιστα προηγούμενα ἐν τῆ ἐμαυτοῦ ψυχῆ κατέχω, ὡς ἀλήθειαν τὼ ἀσκεῖν, καὶ ἐν τῆ διανοία δικαιοσύνην ἀεὶ φυλάττειν, καὶ τούτοις μάλιστα χαίρειν, τοῖς ὀρθὸν ὁδὸν τοῦ βὶου πορευομήνοις· περὶ δὲ ἑκείνων τῶν πάσης ἀρᾶς ἀξίων, τῶν Μελιτιανῶν δηλαδὴ τῶν σκαιοτάτων καὶ ἀθεμίτων, οἳ τινες τῆ ἐμπληξία λοιπὸν ἀπονεναρκήκασι, καὶ μόνον φθόνω καὶ ζάλη καὶ θορύβοις τὰ ἄτοπα κινοῦσι, τὴν ἀθέμιτον αὐτῶν διάνοιαν ἐπιδεικνύντες, ταῦτα φθέγξομαι. ὁρᾶς γὰρ ὅπως οἱ ἄνδρες οὓς ἐκεῖνοι ζίφει ἀνηρῆσθαι ἔφασκον, εν μέσοις νῦν εἰσι καὶ τῆς ζωῆς ἀπολαύουσι. πρὸς δὲ ταῦτα τί ἂν γένοιτο πρόκριμα χεῖρον, οὓτω φανερῶς καὶ σαφῶς ἐπιφερὸμενον τῆ ἐκείνων δίκη, ἢ τὸ τούτους οὓς ἀνηρῆσθαι ἔλεγον, ζῆν τε καὶ τοῦ βίου ἀπολαύειν, οἳ τινες δηλονότι καὶ ὑπὲρ ἑαυτῶν φθέγξασθαι δυνήσονται; προσέκειτό δὲ τοῖς παρὰ τῶν Μελιτιανῶν ἐκείνων καί τοῦτο. διεβεβαινοῦντο γὰρ ἀθεμίτως, ὁρμῆ ἐπεισελθόντα σε καὶ ἁρπάσαντα ποτήριον ἐν τῶ ἁγιωτάτω ἀποκείμενον τόπω, κεκλακέναι· οὖ πράγματος ἀληθῶς οὐδὲν μεῖζον ἦν ἒξγκλημα οὔτε τηλικοῦτον ἀτόπημα, εἰ τοῦτο οὓτως πεπρᾶχθαι καὶ ἡμαρτῆσθαι συνέβαινεν. Ἀλλὰ γὰρ τίς ἡ κατηγορία αὓτη; τίς δὲ ἡ μετάβασις καὶ ποικιλία τοῦ πράγματος; ὡς νῦν εἰς ἕτερον πρόσωπον τὴν κατηγορίαν τοῦ ἐγκλήματος τούτου μετάγειν, ὅπερ δηλονότι πρᾶγμα, αὐτοῦ τοῦ φωτός ἐστιν ὡς εἰπεῖν τηλαυγέστερον, ὅτι τῆ σῆ συνέσει ἐπιβουλεῦσαι ἐσπούδαζον; μετὰ δὲ ταῦτα, τίς ἂν ἐκείνοις τοῖς ἀνθρωποις τοσαῦτα εἰς βλάβην ἀναπλασαμένοις, ἀκολουθῆσαι ἐθελήσειεν; ὅταν μάλιστα αὐτοὶ ἑαυτοὺς εἰς ὄλεθρον ἄγωσι, καὶ συνορῶσιν ὅτι πεπλασμένων καὶ ψευδῶν πραγμάτων εἰσὶ κατήγοροι, ὡς ἔφην τοίνυν, τίς ἂν ἐκείνοις ἐξακολουθήσιε, καί εἰς τὴν ὁδόν τῆς ἀπωλείας, τρήνης ἀπέλθοι; εἰς ἐκείνην δηλαδὴ εἰς ἣν ἐκεῖνοι μόνοι τὴν ἐλπίδα τῆς σωτηρίας καὶ τῆς ἐπικουρίας ἒχειν οἴονται. εἰ γὰρ βούλοιντο ἐπὶ καθαρὰν ἐλθεῖν συνείδησιν, καὶ ὑπομνησθῆνκι τῆς ἄριστης γνώμης, καὶ ἐπὶ τὴν ὑγιαίνουσαν ἐλθεῖν διάνοιαν, ῥαδίώς γνωσονται, οὐδεμίαν αὐτοῖς ὑπάρχειν ἐπικουρίαν παρὰ τῆς προνοίας, ἐπειδήπερ τοιούτων εἰσὶ ζηλωταὶ καὶ ἐπὶ τῶ οἰκείω ὀλέθρω πειράζονται. ταύτην δὴ οὖν οὐ τραχύτητά τινα, ἀλλὰ ἀλήθειαν δικαίως ἂν εἴποιμι τὸ τελευταῖον δὲ καὶ τοῦτο προστίθημι, ὅπερ βουλόμεθα δημοσία παρὰ τῆς σῆς συνέσεως πολλάκις ἀναγνωσθῆναι ταῦτα; ὡς ἂν ἐντεῦθεν εἰς τὴν ἁπάντων γνῶσιν ἔλθοι, καὶ μάλιστα εἰς τὴν ἐκείνων ἀφικέσθαι δυνηθείη, οἵ τινες οὕτω πράττουσιν, οὓτως ἀναστρέφουσιν, ὡς ταῦτα ἃπερ παρ ἡμῶν εὐθείας λεγεται λόγω, τῆ τῆς ἀληθείας εἰρῆσθαι πράξει. ἐπειδὴ τοίνυν ἐν τούτω τῶ πράγματι τηλικοῦτόν ἐστιν ἀτόπημα γινωσκέτωσαν οὓτω με κεκρικέναι, καὶ ταύτης εἶναι τῆς προαιρέσεως, εἴ τι τοιοῦτον κινοῖεν, μηκέτι λοιπὸν κατὰ τοὺς τῆς ἐκκλησίας, ἀλλὰ κατὰ τοὺς δημοσίους νόμους, αὐτόν με δι ἐμαυτοῦ, τῶν πραγμάτων ἀκροασόμενον, καὶ λοιπὸν εὑρήσοντα αὐτοὺς, ὂτι μὴ μόνον κατὰ τοῦ ἀνθρωπίνου γένους λῆσταί τινες ὂντες, ἀλλὰ γὰρ καὶ κατ αὐτῆς τῆς θείας διδασκαλίας φαίνονται, ὁ Θεός σε διαφυλάξοι, ἀδελφὲ ἀγαπητέ.
 
 ### EPISTOLA CONSTANTINI AD JOANNEM MELETIANUM.( Athan. Apol., p. 186.)
 
 
-[0558A] {#pl.8.0558a}
+[558A] {#pl.8.558a}
 EPISTOLA CONSTANTINI AD JOANNEM MELETIANUM.( Athan. Apol., p. 186.) 51
 
 
-[0557] {#pl.8.0557}
+[557] {#pl.8.557}
 Admodum gratae mihi fuere prudentiae tuae litterae, ex quibus quae peroptabam scire didici, te scilicet omni deposita simultate, cum ecclesia, ut par erat, communicasse, et cum Athanasio episcopo reverendissimo in plenam concordiam venisse. Scito igitur te eo nomine a nobis summopere laudari, quod relicto omni jurgio, rem Deo gratam perfeceris, societatemque requisieris cum Ecclesia. Quo igitur optata assequare, tibi permittendum putavi, ut inscenso publico vehiculo, ad exercitum meae clementiae properes. Tuum deinceps erit nihil cunctari. Sed cum haec tibi epistola publici vehiculi copiam faciat, ad nos quamprimum accedas, ut et voti compos efficiare, et postquam nos inviseris, congrua fruaris laetitia. Deus te conservet, frater dilecte.
 
 
-[0557B] {#pl.8.0557b}
+[557B] {#pl.8.557b}
 Hic ille fuit conspirationis exitus: quo peracto, Meletiani a proposito sunt aversi: at Eusebiani ne ita quidem cessavere, illis sequidem non Meletiani, sed Ariani curae erant; veriti scilicet, ne illorum deficiente opera, histriones, rei quam inducere volebant artifices, non suppeterent. Quare Meletianis iterum concitatis, auctores sunt imperatori, ut synodum denuo Tyri jubeat congregari. Tum comes Dionysius mittitur, satellitium militare Eusebianis datur, Macarius vinctus sub militum custodia Tyrum adducitur: meque imperator litteris compulit suis, ut vel invitus isthuc me conferrem. Sed totam conspirationis seriem cognoscere licitum est ex episcoporum Aegyptiorum litteris. Hujus autem ordiendae consilium enarrare operae pretium fuerit; ut hinc eorum adversum nos malignitatem vafritiemque animadvertere quisque valeat. In Aegypto, Lybia et Pentapoli episcopi sunt prope centum; quorum nullus nos accusavit, nullus nos presbyter criminatus est, nullus e populo oblocutus: sed Meletiani jam olim a Petro ejecti, Arianique insidias inter se diviserant; ita ut illi accusandi, hi judicandi sibi partes vindicarent. Verum nos Eusebium sociosque recusavimus, quod essent nobis haereseos causa inimici: dehinc eum qui accusator ferebatur, nequaquam presbyterum esse planissimum fecimus hoc argumento. Quando ad ecclesiae communionem admissus est Meletius (quod utinam nunquam factum fuisset) beatae vir memoriae Alexander ejus exploratam habens calliditatem, catalogum ab eo postulavit eorum episcoporum, quos se aiebat in Aegypto habere: necnon presbyterorum et diaconorum Alexandrinorum qui e suis essent, aut si quos haberet in Alexandrino agro: quod eo egit consilio Alexander Papa, ut ne Meletius, Ecclesiae potestate confidenter assumpta, multas venderet ordinationes, neu quotidie mendaciis suis novos pro libidine subjiceret. Eorum igitur qui in Aegypto essent e suis, hoc breviarium edidit. (Vid. hoc. Brev. Athan. Apol., p. 187.)
 
 
-[0560A] {#pl.8.0560a}
+[560A] {#pl.8.560a}
 Πάνυ μοι καταθύμια γέγονε τὰ παρὰ τῆς σῆς φρονήσεως γράμματα; ἔγνων γὰρ ἐξ αὐτῶν ἃ μάλιστα γνῶναι ἐπόθουν, πᾶσαν μὲν μικροψυχίαν ἀποτεθεῖσθαί σε, τῆ δὲ ἐκκλησία, ὡς προσῆκον ἦν, κεκοινωνηκέναι, καὶ Ἀθανασίω τῶ αἰδεσιμωτάτω ἐπισκόπω ἐς τὰ μάλιστα εἰς ὁμόνοιαν ἐλθεῖν. εὖ ἴσθι τοίνυν ὡς ἕνεκά γε τούτων, πάνυ σε ἐπαινέσας ἔχω, ὄτι πᾶσαν ἀφεὶς ἁψιμαχίαν, ὃ τῶ θεῶ φίλον ἦν πεποίηκας, τῆς πρὸς τὴν ἐκκλησίαν ἑνώσεως ἀντιλαμβανόμενος. ἵνα τοίνυν καὶ ὧν ἐπιθυμεῖς τετυχηκέναι δοκοίης, ἐπιτρέψαι σοι δεῖν ὠηθην, ὀχήματος ἐπιβῆναι δημοσίου, παὶ εἰς τὸ στρατόπεδον τῆς ἐμῆς ἡμερότητος σπουδάσαι. σὸν λοιπὸν ἔστω μηδὲν μελλῆσαι 52 ,ἀλλὰ τῆς ἐπιστολῆς σοι ταύτης ὀχήματος δημοσίου ἐξουσίαν χορηγούσης, εὐθέως πρὸς ἡμᾶς ἀφικέσθαι, ἵνα καὶ τὴν ἐπιθυμίαν ἐμπλήσης τὴν σαυτοῦ, καὶ θεασάμενος ἡμᾶς, τῆς προσηκούσης ἀπολαύσης εὐφροσὺνης· ὁ θεός σε διαφυλάξοι 53 ,ἀδελφὲ ἀγαπητέ.
 
 
-[0558B] {#pl.8.0558b}
+[558B] {#pl.8.558b}
 Οὕτω μὲν οὖν τέλος ἔσχεν ἡ συσκευὴ, καὶ οἱ Μελιτιανοὶ καταισχυνθέντες ἀπεστράφησαν; οἱ δὲ περὶ Ε ὐσέβιον οὐδ οὕτως ἢρέμησαν; ἔμελε γάρ οὐτοῖς οὐ τῶν Μελετιανῶν, ἀλλὰ τῶν περὶ Ἄρειον, καὶ ἐφοβοῦντο μὴ παυσαμένων ἐκείνων, μηκέτι τοὺς ὑποκρινομένους εὕρωσι, δι ὧν τοῦτο εἰσαγανεῖν δύνωνται. παροξύνουσι τοίνυν πάλιν τοὺς Μελετιανοὺς, καὶ πείθουσι τὸν βασιλέα σύνοδον αὖθις ἐν Τύρω κελεῦσαι γενέσθαι, καὶ Κόμης Διονύσιος ἀποστέλλεται, καὶ στρατιῶται δορυφόροι δίδονται τοῖς περὶ Ε ὐσέβιον. καὶ ὁ μὲν Μακάριος δέσμιος διὰ στρατιωτῶν πέμπεται εἰς Τύρον, ἐμοὶ δὲ γράφει καὶ ἀνάγκην ἐπιτίθησιν, ὥστε καὶ ἀκόντας ἡμᾶς ἀποστέλλεσθαι 54 . τὴν μὲν οὖν πᾶσαν συσκευὴν γνῶναι δυνατὸν, ἐξ ὧν ἔγραψαν οἱ ἐπίσκοποι τῆς Αἰγύπτου. πῶς δὲ παρ αὐτῶν ἐξ ἀρχῆς συνετέθη, ἀναγκαῖον ἂν εἴη λέγειν· καὶ γὰρ ἐντεῦθεν θεωρεῖν τὴν κακοήθειαν καὶ τὴν πανουργίαν σὴν καθ ἡμῶν γενομένην ἔξεστιν. ἐπίσκοποί εἰσιν ἐν Αἰγύπτω, καὶ Αιβύη, καὶ Πενταπόλει, ἐγγὺς ἑκατόν· οὐδεὶς τούτων ἡμᾶς ἢτιᾶτο, οὐ πρεσβύτερος ἐμέμφετο, οὐ τῶν λαῶν τις κατελάλει, ἀλλ οἱ Μελετιανοὶ οἱ ἀπὸ Πέτρου ἐκβληθέντες, καὶ οἱ Ἀρειανοί ἦσαν οἱ τὴν ἐπιβουλὴν μερισάμενοι, καὶ οἱ μὴν τὸ κατηγορεῖν, οἱ δὲ τὸ δικάζειν ἑαυτοῖς ἐξεδίκουν· ἡμεῖς μὲν οὖν παρητούμεθα τοὺς μερὶ Ε ὐσέβιον ὡς ἐχθροὺς διὰ τὴν αἵρεσιν ὄντας. ἔπειτα τὸν λεγόμενον κατήγορον μὴ εἶναι πρεσβύτερον ὅλως ἐδείκνυμεν οὓτως. ὅτε Μελετιος ὑπεδέχθη, ὡς μήποτ ὤφελον, γινώσκων αὐτοῦ τὴν πανουργίαν ὁ μακαρίτης Ἀλέξανδρος, ἀπήτησεν αὐτὸν βρεβίον 55 ὧν ἔλεγεν ἔχειν ἐπισκόπων ἐν Αἰγύπτω, καὶ τῶν ἐν αὐτῆ τῆ Ἀλεξανδρεία πρεσβυτέρων καὶ διακόνων, καὶ εἰ ἔχει τινὰς ἐν τῆ χώρα αὐτῆς. ταῦτο δὲ πεποίηκεν ὁ πάπας Αλέξανδρος, ἵνα μὴ Μελέτιος λαβὼν τὴν τῆς ἐκκλησίας παῤῥησίαν, πωλήση πολλοὺς, καὶ ψεύσηται καθημέραν ὑπόβάλλων οὓς βούλεται. τῶν μὴν οὗν ἔν Αἰγύπτω πεποίηκε τὸ βρεβίον τοῦτο.
 
 ### EPISTOLA CONSTANTINI AD CATHOLICOS ALEXANDRINAE ECCLESIAE.( Conc. t. II, p. 441.)
 
 
-[0559A] {#pl.8.0559a}
+[559A] {#pl.8.559a}
 EPISTOLA CONSTANTINI AD CATHOLICOS ALEXANDRINAE ECCLESIAE.( Conc. t. II, p. 441.) 56
 
 
-[0559] {#pl.8.0559}
+[559] {#pl.8.559}
 Constantinus Maximus Augustus populo catholicae per Alexandriam Ecclesiae.
 
 
-[0560A] {#pl.8.0560a}
+[560A] {#pl.8.560a.2}
 Dilecti fratres, saluto vos, invocans Deum, summum meae voluntatis testem, et nostrae legis creatorem, qui omnium vitae praesidet, et discordias odit. Verum quidnam potissimum dicam? An sedicet nos bene valere? Verum id quidem, sed multo felicius agere liceret, si vos mutuo, excussis odiis, amaretis: rixosorum enim hominum procellis occurrere debemus, quod portus dilectionis a vobis relictus sit. O rem absurdam! Vah! quantae quotidie calamitates per invidiam omnia miscentem existunt! unde fit ut populus Dei infamia laboret. Quo igitur justitiae fides recessit, cum tantarum tenebrarum caligine obvolvamur? neque id tam ex errore, qui multiplex est, quam malignorum hominum vitiis, dum et propugnatores verecundiae sustinemus, et eos qui aequitatem et veritatem profligant, etiam cum id sensibus nostris percipiamus, negligendos putemus. Quodnam id genus nostrae perversitatis, si inimicos non reprehendimus, sed latrocinio nos comites damus? Unde fit ut viam quamdam sibi facillime straverit, nemine repugnante, perniciosissima fraus. Nullusne tandem sensus est ne pro dotibus quidem communis omnium naturae, si legis praecepta contemnenda duximus? Sed dixerit aliquis: Saltem charitas, prout ductus naturae est, reperitur. Admodum scilicet, qui et Dei lege, et bono ingenio instructi, toleramus tamen inimicos turbationum et tumultuum facibus quasi incendia miscere: idque neque oculis praediti cernimus, neque legis sententia imbuti sentimus. Quantus igitur stupor nostram vitam incessit, cum nostrimet tam incurii simus, etiam Deo admonente?
 
 
-[0560C] {#pl.8.0560c}
+[560C] {#pl.8.560c}
 Quid igitur, num id mediocre aut tolerabile malum est? Num pro hostibus habendi sunt? Nonne in domum et populum Dei ante oculos nostros per saevitiam debacchantur, et probra jaciunt scelerati illi? Jam quanta id cum vesania faciant, vobis ipsis cogitandum relinquo. Stulti enim illi in lingua sua sitam habent malitiam, plumbeasque iras ita secum circumferunt, ut seipsos mutuis vicibus feriant, et nos secum ad auctarium sui supplicii abstrahant. Interim qui recta docet, hostis judicatur, qui autem invidiae vitium prae se fert, populum mansuetum (quod minime oportuit) invadit, devastat, absumit, et semetipsum ultro corrumpit, gloriatur, extollit, veritatem subverit, et fidem circumvenit, donec suae conscientiae cavernam et latibulum quaeritando inveniat. Ferocitas igitur agrestis eos miseros facit, qui ita temere semetipsos, cum indigni sint, efferant, inclamantes: Hem scelera! illene presbyter sest, aut illene puer? Mea existimatio attingitur, mihi hoc ipsum debetur, ab illo ablatum est. Ego igitur omnibus spoliatis pro viribus nocebo. Luculentum insaniae tumultum dicas, si acies, conciliabula aut comitia istorum importunissimorum conventuum videas. O nostram in ecclesiam Dei perversitatem, spectaculumque maligni et dementis animi! Nunquamne tandem pudefient? nunquamne semetipsi improbabunt? nunquamne in animo morsus sentient, ut vel nunc saltem contra imposturam et rixas dignum aliquid animo concipiant et sentire videantur? Vis sola invidiae est, suis fucis et pigmentis innitens. Sed tamen nihil mali isti adversus episcopum vestrum potuere. Mihi credite, fratres, nihil aliud studio habent, quam afflictis nostris temporibus nullum sibi locum poenitentiae in hac vita relinquere.
 
 
-[0561B] {#pl.8.0561b}
+[561B] {#pl.8.561b}
 Ipsi igitur vobismetipsis auxilio estote: obtestor charitatem vestram, ipsi vos invicem diligite, et omni ope pro vestra concordia istos persequamini qui vestram concordiae gratiam demoliri student: Deumque prae oculis habentes, in mutua charitate consistite. Ego enim episcopum vestrum Athanasium libenter recepi, eumque ut virum Dei allocutus sum. Vestri autem est, non mei judicii, ea de re cognoscere. Quantum autem attinet ad officium salutationis. colloquiique cum reverendissimo Athanasio, idoneum eum necessariumque arbitratus sum, qui vobis in sacris minister esset; ea est hominis in aequitate tuenda sedulitas: non indigna profecto, nec inepta nostrae pacificae religioni, ut quae dotes salutaris sententiae semper foveat, et rationis adhortamenta sequatur. Deus vos conservet, dilecti fratres.
 Κω σταντῖνος μέγιστος Σεβαστὸς, τῶ λαῶ τῶ κατ Αλεξάνδρειαν καθολικῆς ἐκκλησίας.
 
 
-[0559A] {#pl.8.0559a}
+[559A] {#pl.8.559a.2}
 Ἀγαπητοὶ ἀδελφοὶ, προσαγορεύω ὑμᾶς, ἐπικαλούμενος τὸ Θεὸν τὸν τῆς ἐμῆς βουλησεως μέγιστον μάρτυρα, καὶ τὸν τοῦ ἡμετέρου νόμου μονογενῆ δημιουργὸν, ὃς καὶ τῆς ζωῆς προκαθέζεται τῶν ἁπάντων καὶ τὰς διχονοίας μισεῖ. πλὴν τί ἂν εἴποιμι ὅτι καλῶς ὑγιαίνομεν, ἀλλ ἐξῆν καλλίονος ἀπολαῦσαι τῆς εὐρωστίας, εἰ ὑμᾶς αὐτοὺς ἀμοιβαδεῖς ἢγαπᾶtgr;ε, ἀποσεισάμενοι τὰ μίση, δι ὧν ταῖς τῶν ἐρεσχηλούντων τρικυμίαις, τὸν λιμένα τῆς ἀγάπης ἐγκατελίπομεν. φεῦ τῆς ἀτοπίας ταύτης ὃσα καθ ἑκάστην ἡμέραν συμπτώματος τοῦ συγκεχυμένου φθόνου κινεῖται. οὓτω πρὸς τὸν λαὸν τοῦ Θεωῦ μετωκίσθησαν αἱ δυσφημίαι. ποῦ τοινῦν τῆς δικαιοσύνης ἡ πίστις ἀνακεχώρηκεν; ὃπου γε εἰς τοσοῦτον τῆ τοῦ σκότους ἄχλϋι περιβεβλήμεθα, οὐ μόνον διὰ τὴν πολύπλοκον πλάνην, ἀλλὰ καὶ διὰ τὰ τῶν ἀχαρίστων ἐλαττώματα, τῶν μὲν τὴν ἄνοιαν βραβευόντων ἀνεχομεθα, τῶν δὲ τὴν ἐπιείκειαν καὶ τὴν ἀληθειαν διακρουσμένων αἰσθανόμενοι παρενθυμούμεθα. τί τὸ δεινὸν τοῦτο τῆς ἡμετέρας κακίας; τοὺς ἐχθροὺς οὐκ ἐλέγχομεν, ἀλλ ἑπόμεθα τῶ ληστηρίω, δι οὗ ὁδόν τινα ἑαυτῆ, ἵν οὕτω; εἴπω, ἡ τῆς ἀπωλείας ἀπάτη μηδενὸς ἀντικειμένου ῥαδίως εἰργάσατο. ἄρα οὐδεμία ἐστὶν αἴσθησις, οὐδὲ κατὰ χάριν τῆς κοινῆς ἁπάντων φύσεως, εἴ γε τῶν τοῦ νόμου προσταγμάτων ἐμελησαμεν; ἀλλ ἐρεϊ τις, Κατὰ φύσιν ἡ ἀγάπη ἐξευρίσκεται, τί οὖν ὅτι ἡμεῖς καὶ τὸν τοῦ Θεοῦ νόμον πρὸς τῆ εὐφυία σχόντες, ἀνεχόμεθα τῆς ὀχλήσεως καὶ τοῦ θορύβου τῶν ἐχθρῶν πυρσοῖς τισιν ὡς ἔοικεν ἐξαπτομένων, καὶ οὐχ ὁρῶμεν ὀφθαλμοὺς ἔχοντες, οὐδὲ αἰσθανόμεθα, καίτοι ταῖς τοῦ νόμου αἰσθήσεσιν ὄντες πεφραγμένοι· ὁπόση ἇρα πτόησις τὴν ἡμετέραν ζωὴν κατείληφεν, ὅπου γε ἑμῶν ἑαυτῶν οὓτως ἀμελοῦμεν, καὶ ταῦτα ὑπομιμνήσκοντος τοῦ Θεοῦ; εἶτα, οὒκ ἐστιν ἀφόρητον τὸ κακόν; οὐ πολεμίους ἡγεῖσθαι προσὴκει τούτους; οὐ τὸν οἶκον καὶ τὸν λαὸν τοῦ Θεοῦ, ἐμπαροινοῦσιν ἡμῖν καὶ ἐγκαλοῦσί γε οἱ πανώλεις ἐκεῖνοι καὶ ἐπιπλὴσσουσιν ἐκ τῶν ἐναντίων ἡμῖν; μεθ ὅσης δὲ ἀπονοίας τοῦτο πράττουσιν, ὑμᾶς αὐτοὺς ἐννοεῖν ἀξιῶ. οἱ γὰρ μωροὶ ἐπὶ τῆς γλώττης κειμένην ἔχουσι τὴν κακίαν. οὕτοι γοῦν μολιβδίνας τινὰς ὀργὰς περιφέρονται, ὡς ἑαυτοὺς μὲν κατ ἀντίδοσιν πλήττειν, ἡμᾶς δὲ πρὸς κέρδος τῆς οἰκείας κολάσεως ἀπάγειν, καὶ ὁ μὲν καλῶς διδάξας, πολέμιος κρίνεται, ὁ δὲ τὴν φθόνου κακίαν προβεβλημένος ἐκεῖνος τὴν τοῦ λαοῦ ἡμερότητα, οὐδὲ ὄντος καταλαμβάνει, πορθεῖ, καταναλίσκει, καὶ ἑαυτὸν κακοθελεῖ, ἐγκωμίω κοσμεῖ καὶ συντίθησι, τὴν δὲ ἀληθειαν ἀνατρέπει καὶ τὴν πίστιν ἀπατᾶ μέχρις οὗ τῶ οἰκείω συνειδότι, φωλεὸν καὶ κρυπτηρίαν ἐκιζητήσας εὔρη αὔτη γοῦν αὐτοὺς ἡ σκαιότης ἀθλίους ποιεῖ, ὅταν προπετῶς, ἑαυτοὺς ἀναξίους ὅντας ἀποδέχωνται, λέγοντες, φεῦ τῶν κακῶν, Ἐκεῖνος πρεσβύτερός ἐστι, καὶ ἐκεῖνος παῖς; ἐμοῦ ἅπτεται ἡ τιμὴ, ἐμοὶ ὀφείλεται, ἐκείνου περιαιρεθῆ, ἐπεὶ αὐτὸς μαυτῶ ἀφαρπάσας ἃπαντας, ἐπ ἐξουσίας ἀπολέσσι πειράσομαι. Ααμπρά τις ἡ τῆς μανίας ἐκβόησις, τάγματα καὶ συλλόγους, ἢ ἵν οὓτως εἴπω ἀρκιερεσίαν τῶν ἀτόπων τούτων συστημάτων ἰδεῖν. Ὦ τῆς ἀτοπίας ἡμῶν ἱν οὓτως εἴπω, ἐπὶ τῆς ἐκκλησίας τοῦ Θεοῦ, ἀνοίας ἐστὶν ἐπίδειξις. εἶτα, οὐχ αἰδοῦνται; οὐχ αὐτοὶ ἑαυτοὺς ψέγουσιν; οὐδὲ τὰς ψυχὰς δάκνονται, ἱνα νῦν γοῦν καταντικρὺ τῆς ἀ τάτης καί τῆς ἐρεσχελίας ἄξιόν τι φρονεῖν δόξωσι; βία μόνη ἐστὶ τοῦ φθόνου τοῖς ἰδίοις ἐπερειδομένη φαρμάκοις· οὐδὲν ἴσχυσαν οἱ πονηροὶ κατὰ τοῦ ἐπισκόπου ὑμῶν. ἐμοὶ πιστεύσατε ἀδελφοὶ, οὐδὲν ἕτερον ἐσπουδάκασιν, ἢ ἵνα κατατρίψαντες τοὺς ἡμετέρους χρόνομς, μὴ δὲ μίαν χώρον ἐν τῆ ζωῆ ταύτη μεταμελείας ἔχωσιν. ἐπιχουρήσατε τοίνυν ὑμῖν αὐτοῖς, παρακαλῶ τὸ φίλτρον τὸ ἡμέτερον, ἀγαπησατε, καὶ παντὶ σθένει διώξατε τοὺς τὴν τῆν τῆς ἡμετέρας, ὁμονοίσς, χάριν ἀφανίζειν ἐπιθυμοῦντας, καὶ πρὸς τὸν Θεὸν ἀπιδόντες, ὑμᾶς, αὐτοὺς ἀγαπᾶτε. ἐγὼ γὰρ τὸν ἐπίσκοπον Ἀθανάσιον, ἀσμένως προσηκάμην, οὓτως τε προσεφθεγξάμην, ὡς ἄνθρωπον αὐτὸν Θεοῦ ὂντα πεπεισμένος. ὑμὲτερόν ἐστι ταῦτα τυνιέναι, οὐκ ἐμὸν κρίνειν. τὴν γὰρ παρ ἐμοῦ πρόσρησιν, αὐτὸν Ἀθανάσιον ὑμῖν διακονῆσαι τὸν αἰδεσιμώτατον ἀναγκαῖον ἡγησὰμην. ἐννοῶν τὴν ἐπιμέλειαν τῆς ἐπιεικείας αὐτοῦ, ἥτις οὐη ἀναξίως τῆς εἰρηνικῆς μου πίστεως, εἰς τὸ ἀγαθὸν τῆς σωτηριώδους γνώμης κατέχεται διὰ παντὸς, καὶ ἕξει τὸν προτρέποντα λογισμόν. ὁ Θεὸς ὑμᾶς διαφυλάξοι, ἀδελφοὶ ἀλαπητοί.
 
 ### EPISTOLA CONSTANTINI HONORIFICE ARIUM AD SE ACCERSENTIS.( Conc. t. II, p. 443.)
 
 
-[0562B] {#pl.8.0562b}
+[562B] {#pl.8.562b}
 EPISTOLA CONSTANTINI HONORIFICE ARIUM AD SE ACCERSENTIS.( Conc. t. II, p. 443.) 57
 
 
-[0561] {#pl.8.0561}
+[561] {#pl.8.561}
 Jamdudum tuae gravitati significatum est, ut ad mea casira venires, quo posses nostro aspectu frui: unde vix satis mirari possumus, cur hoc abs te non extemplo factum fuerit. Jam igitur publico curru conscenso, nostra castra adire propera, ut nostram benignitatem et studium erga te expertus, in patriam redire queas. Deus te conservet, charissime. Data ad quintum Kalendas Decembris.
 
 ### Νικητὴς Κωνσταντῖνος Μέγιστος, Σεβαστὸς.
 
 
-[0561C] {#pl.8.0561c}
+[561C] {#pl.8.561c}
 Νικητὴς Κωνσταντῖνος Μέγιστος, Σεβαστὸς.
 
 
-[0562C] {#pl.8.0562c}
+[562C] {#pl.8.562c}
 Πάλαι μὲν ἐδηλώθη τῆ στεῤῥότητί σου, ὅπως ἂν εἰς τὸ ἐμὸν στρατόπεδον ἀφίκοιο, ἵνα τῆς ἡμετέρας θέας ἀπολαῦσαι δυνηθείης. θαυμάζομεν δὲ σφόδρα, μὴ παραχρῆμα τοῦτο πεποιηκότα. διόπερ νῦν ἐπιβάς ὀχήματος, δημοσίου εἰς τὸ ἡμέτερον στρατόπεδον ἀφικέσθαι ἐπείχθητι, ὃπως ἂν τὴς παρ ἡμῶν εὐμενείας τὶ καὶ ἐπιμελείας τυχὼν, ἐπὶ τήν πατρίδα ἀικέσθαι δυνηθῆς. ὁ Θεός σε διαφυλάττοι, ἀγαπητέ. ἐδόθη τῆ πρὸ πέντε καλανδῶν δεκεμβρίων.
 
 ### EPISTOLA CONSTANTINI DE SYNODO TYRI CELEBRANDA.( Conc. t. II, p. 449.)
 EPISTOLA CONSTANTINI DE SYNODO TYRI CELEBRANDA.( Conc. t. II, p. 449.) 58
 
 
-[0561] {#pl.8.0561}
+[561] {#pl.8.561.2}
 Victor Constantinus Maximus Angustus ad sanctam synodum Tyri congregatum.
 
 
-[0561C] {#pl.8.0561c}
+[561C] {#pl.8.561c.2}
 Erat fortasse consentaneum, et ad praesentis temporis opportunitatem maxime accommodatum, carere omni contentione Ecclesiam catholicam, et Christi servos ab omnibus rixis solutos ac liberos esse. Sed quoniam nonnulli sceleratae cujusdam contentionis furore incitati, ac (ne quid gravius dicam) vitam sua professione indignam agentes, omnia turbare et miscere conati sunt (quod scelus super omnem calamitatem mihi sane positum esse videtur), propterea vos vestra (ut est in proverbio) sponte currentes hortor, ut nulla interposita mora, sed omni qua possitis celeritate, in unum locum confluentes, synodum instituatis, et egentibus opem feratis, in periculo positis fratribus medicinam adhibeatis, divulsa membra ad consensionem revocetis, errata omnia interea emendetis, dum ipsum tempus ferat, ut hisce tantis provinciis quae maxime decet concordiam restituatis, quam paucorum hominum delevit arrogantia. Nam hoc et Deo totius hujus universitatis domino gratum, et nobis quavis re vel optatissima magis jucundum, et vobis ipsis, si concordiam et pacem revocaveritis, magnae gloriae, vel omnium mortalium judicio consensuque futurum, plane arbitror. Nolite igitur cunctari, sed acerrimo studio his quibus decet terminis praesentes controversias definite, ut pote qui cum omni puritate et fide coistis, quam in omni coetu prope clarissima voce Salvator noster, cui servimus, in primis flagitat. Nihil vero, quod est nostrarum partium, nostraeque prudentiae, deerit: nam quae litteris mihi vestris significastis, omnia curavi: scripsi ad quos volebatis episcopos, ut vestras curas et sollicitudines praesentia et laboribus suis adjuvarent.
 
 
-[0564A] {#pl.8.0564a}
+[564A] {#pl.8.564a}
 Misi etiam Dionysium consularem, ut omnium rerum gerendarum eos admoneat qui vestrae synodo adesse debent, maxime vero, ut idem animadversor sit et custos conservandae aequabilitatis et ordinis. Quod si quis (quod equidem non futurum arbitror) rejectos et spreto mandato nostro adesse noluerit, delegabimus aliquem, qui regia illum auctoritas in exilium ejectum docebit, hominem minime decere summi imperatoris praeceptionibus ad tuendam veritatem editis repugnare. De caetero vestrae Sanctitatis partes sunt, non odio, vel gratia ulla, sed consentientibus studiis, secundum ecclesiasticam et apostolicam regulam, omnibus erratis errore aliquo admissis propriam curationem adhibere ut omni aliena contumelia Ecclesiam liberetis, et meas curas allevetis, et rebus turbatis per vos constitutis maximam vobis ipsi gloriam comparetis. Deus vos conservet, fratres dilecti.
 
 
-[0564B] {#pl.8.0564b}
+[564B] {#pl.8.564b}
 Κωνσταντῖνος Σεβαστὸς τῆ ἁγία συνόδω τῆ κατὰ Τύρον.
 
 
-[0562C] {#pl.8.0562c}
+[562C] {#pl.8.562c.2}
 Ἦν μὲν ἴσως ἀκόλουθον καὶ τῆ τῶν καιρῶν εὐκαιρία μάλιστα πρέπον ἀστασίαστον εἶναι τὴν καθολικὴν ἐκκλησίαν, καὶ πάσης λοιδορίας τοὺς τοῦ Χριστοῦ νῦν ἀπηλλάχθαι θεράποντας. ἐπειδὴ δ οὐχ ὑγιοῦς φιλονεικίας οἴστρω τινὲς ἐλαυνόμενοι, οὐ γάρ ἂν εἴποιμι βίοῦντες ἑαυτῶν ἀναξίως τὰ πάντα συγχέειν ἐπιχειροῦσιν, ὅπερ πάσης συμφορᾶς ἐπέκεινα κεχωρηκέναι μοι δοκεῖ, τούτου χάριν θέοντας ὑμᾶς, τὸ τοῦ λόγου, προτρέπομαι χωρίς τινος ὑπερθέσεως εἰς ταὐτὸ συνδραμεῖν, καὶ πληρῶσαι τὴν συνόδον, ἐπαμῦναι τοῖς χρήζουσιν ἐπικουρίας τοὺς ἀδελφοὺς ἰατρεῦσαι κινδυνεύοντας, εἰς ὁμόνοιαν ἐπαναγαγεῖν τὰ διεστῶτα τῶν μελῶν, διορθώσασθαι τὰ πλημμελουμενα ὡς καιρὸς ἐπιτρέπει; ἵνα ταῖς τοσαύταις ἐπαρχίαις τὴν πρέπουσαν ἀποδῶτε συμφωνίαν, ἣν, φεῦ τῆς ἀτοπὶας. ἐλαχίστων ἀνθρώπων ἀπώλεσεν ὑπεροψία. ὅτι δὲ τοῦτο καὶ τῶ δεσπότη τῶν ὅλων Θεῶ ἐστιν ἀρεστὸν, καὶ ἡμῖν πάσης εὐχῆς ὑπέρτερον, καὶ ὑμῖν αὐτοῖς, ἐάν γε τὴν εἰρήνην ἐπικαλέσησθε, οὐ τῆσγε τυχούσης ἄξιον εὐδοξίας, ἅπαντας ἀνθρώπους συνομολογεῖν ἡγοῦμαι. μὴ τοίνυν μέλλετε λοιπὸν· ἀλλ, ἐπιτείναντες ἐντεῦθεν ἤδη τὰ τῆς προθυμίας, τοῖς προκειμένοις ὅρον ἐπιθεῖναι σπουδάσατε τὸν προσήκοντα, μετὰ πάσης εἰλικρινείας δηλαδὴ καὶ πίστεως συνελθόντες. ἣν ἑκασταχοῦ μονονουχὶ φωνὴν ἀφιεὶς ὁ σωτὴρ ἐκεῖνος ἇ λατρεύομεν, ἀπαιτεῖ μάλιστα. παρ ἡμῶν δὲ οὐδὲν τῶς τὴν τῶν εἰς ἐμὴν εὐλάβειαν ἡκόντων ἐνδεήσει. πάντα μοι πέπρακται, ὅσα γράφοντες ἐδηλώσατε. ἀπέστειλα οὖν πρὸς οὓς ἐβουλήθητε τῶν Ἐπισκόπων, ἵνα παραγενόμενοι, κοινωνήσωσιν ὑμῖν τῶν φροντισμάτων. ἀπέστειλα Διονύσιον τὸν ἀπὸ ὑπατικῶν, ὃς καὶ τοὺς ὀφείλοντας εἰς τὴν σύνοδον ἀφικέσθαι, μεθ ὑμῶν, ὑπομνήσει, καὶ τῶν πραττομένων, ἐξαιρέτως δὲ τῆς εὐταζίας κατάσκοπος παρέσται. ἐὰν γάρ τις ὡς ἐγώγε οὐκ οἶμαι, τὴν ἡμετέραν κέλευσιν, καὶ νῦν διακρούσασθαι πειρώμενος, μὴ βουληθῆ παραγενέσθαι, ἐντεῦθαν παρ ἡμῖν ἀποσταλήσεται, ὃς ἐκ βασιλικοῦ προστάγματος αὐτόν ἐκβαλὼν, ὡς οὐ προσῆκον ὅροις αὐτοκράτορος ὑπὲρ τῆς ἀληθείας ἐξενεχθεῖσιν μὴ ἀντιτείνειν, διδάξει. λοιπὸν ἔσται τῆς ὑμετέρας ὁσιότητος ἔργον ὁμογνώμονι κρίσει, μήτε πρὸς ἀπέχθειαν, μήτε πρὸς χάριν, ἀκολούθως δὲ τῶ ἐκκλησιαστικῶ καὶ Ἀποστολικῶ κανόνι, τοῖς πλημμεληθηῖσιν εἴτουν κατὰ σφάλμα συμβεβηκόσι, τὴν ἁρμόττουσαν θεραπείαν ἐπινοῆσαι· ἵνα καὶ πάσης βλασφημίας ἐλευθερώσητε τὴν Ἐκκλησίαν καὶ τὰς ἐμὰς ἐπικουφίσητε φροντίδας, καὶ τὴν τῆς εἰρήνης χάριν τοῖς νῦν στασιαζομένοις ἀποδόντες, μεγίστην εὔκλειαν ὑμῖν αὐτοῖς προξενήσητε. ὁ Θεὸς ὑμᾶς διαφυλάξοι, ἀδελφοὶ ἀγαπητοί.
 
 ### MENTIO DE EPISTOLA CONSTANTINI AD DALMATIUM.
 
 
-[0563B] {#pl.8.0563b}
+[563B] {#pl.8.563b}
 MENTIO DE EPISTOLA CONSTANTINI AD DALMATIUM.
 
 
-[0563] {#pl.8.0563}
+[563] {#pl.8.563}
 Hoc ubi rescriptum (inquit Athanasius, Apol. cont. Ar.) Ischyras dedisset 59 , nihilo tamen minus eam denuo ubique pervulgant criminationem, ad ipsumque detulerunt imperatorem Constantinum, qui jam pridem accusationem de contracto calice Psammathiae nobis praesentibus audierat et inimicorum deprehenderat calumniam. Tum vero litteras Antiochiam ad Dalmatium censorem misit, cui homicidii causam audiendam committebat.
 
 ### LIBELLUS FIDEI AB ARIO ET EUZOIO IMPERATORI CONSTANTINO OBLATUS.( Conc. t. II, p. 464.)
 
 
-[0564C] {#pl.8.0564c}
+[564C] {#pl.8.564c}
 LIBELLUS FIDEI AB ARIO ET EUZOIO IMPERATORI CONSTANTINO OBLATUS.( Conc. t. II, p. 464.) 60
 
 
-[0563] {#pl.8.0563}
+[563] {#pl.8.563.2}
 Religiosissimo sanctissimoque domino inostro imperatori Constantino Arius et Euzoius.
 
 
-[0564C] {#pl.8.0564c}
+[564C] {#pl.8.564c.2}
 Nos quidem, sicut singularis tua erga Deum pietas, domine imperator, in mandatis dedit, fidem nostram scriptis prodidimus, et de Deo cum ipsi, tum caeteri qui nobiscum sunt, ita credere confitemur, ut sequitur:
 Credimus in unum Deum Patrem omnipotentem, et in Dominum Jesum Christum filium ejus, ex ipso ante omnia saecula genitum Deum Verbum, per quem omnia facta sunt, tum quae in coelis, tum quae in terris: qui descendit, et incarnatus est, et passus est, et resurrexit, et ascendit ad coelos, et iterum venturus est judicare vivos et mortuos. Et in Spiritum sanctum. In carnis resurrectionem. In vitam venturi saeculi. In regnum coelorum. In unam catholicam Ecclesiam Dei, ab una orbis terrarum ora ad alteram usque se porrigentem.
 
 
-[0564D] {#pl.8.0564d}
+[564D] {#pl.8.564d}
 Hanc fidem a sacrosanctis Evangeliis accepimus, ipso Domino suis discipulis dicente: Euntes, docete omnes gentes, baptizantes eos in nomine Patris et Filii et Spiritus sancti. Si vero ista non credimus, sicut universa catholica Ecclesia et scripturae docent, quibus quidem omnino fidem adhibemus; judex noster Deus sit in praesentia, et in futuro judicio. Quapropter tuam pietatem obsecramus, imperator sanctissime, ut quoniam viri ecclesiastici sumus, et sensum tum ecclesiae, tum sacrarum litterarum tenemus, nos pro tua sanctimonia, quae et pacem conciliat, et Deum auguste veneratur, controversiis omnibus et inanibus argutiis sublatis, matri nostrae Ecclesiae scilicet adjungas: uti et nos et ecclesia tranquille vitam degentes, inter nos mutuo pro pacato et pio regni tui statu, et pro universo hominum genere omnes communiter consuetas preces peragamus.
 
 
-[0565A] {#pl.8.0565a}
+[565A] {#pl.8.565a}
 Θώ εὐλαβεστάτω καὶ θεοφιλεστάτω δεσπότη ἡμῶν βασιλεῖ Κωνσταντίνω, Ἄρειος καὶ Ε ὐζώιος.
 
 
-[0563C] {#pl.8.0563c}
+[563C] {#pl.8.563c}
 Καθὼς προσέταξεν ἡ θεοφιλής σου εὐσέβεια, δέσποτα βασιλεῦ, ἐκτιθέμεθα τὴν ἑαυτῶν πίστιν, καὶ ἐγράφως ὁμολογοῦμεν περὶ Θεοὺ οὓτω πιστεύειν καὶ αὐτοὶ, καὶ οἱ σὺν ἡμῖν, ὡς ὑποτέτακται. Πιστεύομεν εἰς ἕνα Θεὸν,, πατέρα παντοκράτορα, καὶ εἰς κύριον Ἰησοῦν Χριστὸν τὸν υἱὸν αὐτοῦ τὸν ἐξ αὐτοῦ πρὸ πάντων τῶν αἰώνων γεγεννημένον Θεὸν λόγον, δι οὗ τὰ πάντα ἐγένετο, τάτε ἐν τοῖς οὐρανοῖς, καὶ τὰ ἐπὶ τῆς γῆς. τὸν κατελθόντα καὶ σαρκωθέντα, καὶ παθόντα, καὶ ἀναστάντα, καὶ ἀνελθόντα εἰς τοὺς οὐρανούς, καὶ πάλιν ἐρχόμενον κρῖναι ζῶντας καὶ νεκροὺς. καὶ εἰς τὸ ἅγιον πνεῦμα, καὶ εἰς σαρκὸς ἀνάστασιν, καὶ εἰς ζωῆν τοῦ μέλλοντος αἰῶνος, καὶ εἰς βασιλείαν οὐρανῶν, καὶ εἰς μίαν καθολικὴν ἐκκλησίαν τοῦ Θεοῦ, τὴν ἀπὸ περάτων ἕως περάτων ταύτην δὲ τὴύ πίστιν παρειλὴ φαμεν ἐκ τῶν ἁγίῶν εὐαγγελίων, λέγοντος τοῦ κυρίου τοῖς ἑαυτοῦ μαθηθαῖς. Πορευθέντες μαθητεύσατε πάντα τὰ ἒθνη, βαπτίζοντες αὑτοὺς εἰς ὄνομα τοῦ Πατρὸς, καὶ τοῦ Υἱοῦ, καὶ τοῦ ἁγίου Πνεύματος· Πῶς πᾶσα καθολικὴ ἐκκλησία, καὶ αἱ γραφαὶ διδάσκουσιν, αἷς κατὰ πάντα πιστεύομεν. κριτὴς ἡμῶν ἐστιν ὁ Θεὸς, καὶ νῦν, καὶ ἐν τῆ μελλούση κρίσει. διὸ παρακαλοῦμέν σου τὴν θεοσέβειαν, θεοφιλέστατε βασιλεῦ, ἐκκλησιαστικοὺς ἡμᾶς ὂντας, καὶ πίστιν, καὶ τὸ φρόνημα τῶν ἁγίων γραφῶν ἔχοντας ἑνοῦσθαι ἡμᾶς διὰ τῆς εἰρηνοποιοῦ σου καὶ θεοσεβοῦς εὐσεβείας, τῆ μητρὶ ἡμῶν, τῆ ἐκκλησία δηλαδὴ, περιηρημένων τῶν ζητημάτων καὶ περισσολογιῶν· ἵνα καὶ ἡμεῖς καὶ ἡ ἐκκλησία εἰρηνεύσαντες, μετ ἀλλήτων τὰς συνήθεις εὐχὰς, ὑπὲρ τῶν εἰρηνικῆς σου βασιλείας, καὶ ποντὸς τοῦ γένους σου κοινῆ πάντες ποιησώμεθα.
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 The Latin and Greek versions of the following letter are printed in parallel in Migne. (1) Et Marco additur in editione Jo. Christophorsoni, cujushic sequitur versio. (2) Graece scribitur apud Euseb. Ἀνυλῖνος, et minus recte nonnunquam Ἀνιλῖνος. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. (1) Elafio, vel, ut alii, Ablabio, sive Ablavio, non minus recte Aeliano, qui fuit proconsul, ut ex gestis purgationis Caeciliani constat, quae paulo post referemus, et ex ep. ad Probianum successorem. Qua de re in notis plura. (1) Vide Augustini epistola LXVIII, CLXII, CLXV et lib. I contra epistolam Parmeniani, cap. 8. The Latin and Greek versions of the following letter are printed in parallel in Migne. (1) Extat in appendice ad Optatum Milevit. ep. Parisiensis editionis ex bibliotheca Petri Pithoei. Hanc Binius ad hoc Romanum concilium retulit post Baronium. Sirmondus vero ad Arelatense I. Regius autem collector bis edidit, et utrique subjecit concilio non necessaria repetitione. The Latin and Greek versions of the following letter are printed in parallel in Migne. Ἀξίας γεγενῆσθαι. In libro Moraei ad marginem emendatur μὴ ἀξίως γεγενῆσθαι. Est et alia emendatio ad marginem editionis Genevensis apposita ἐλάττονα τῆς ἀξίας γεγενῆσθαι. Posset etiam quis suspicari, sic legendum et construendum esse hunc locumἀξίως τῆς ἐπικειμένης ἀδικίας. Sed verior est lectio illa μὴ ἀξίως, quam et Fuketii codex confirmat.Τοῦ δράκοντος ἐκείνου. Licinium intelligi existimo, quem ob astutiam et senectutem ita appellat Constantinus. Certe quae sequuntur ἀπὸ τῆς τῶν κοινῶν διοικήσεως, de Licinio haec dici manifeste arguunt. Ex quo etiam conjici potest hanc Epistolam paulo post exauctorationem Licinii scriptam esse. Ἤ φόβω ἢ ἀπιστία. Initio hujus Epistolae pro ἀπιστία dixit ἀμέλειαν. Porro φόβω de Christianis dicitur, qui persecutionis metu Ecclesias neglexerant, aut fidem abnegaverant. ἀπιστία vero ad paganos seu infideles pertinet, qui sacrosanctas aedes disturbaverant, et Christianos variis modis vexaverant. Καὶ τῆς ἐπαρχικῆς τάξεως. In annotationibus ad librum primum ejus operis, monui τάξιν idem esse quod officium seu apparationem: hoc est certum numerum militum qui judicibus apparebant. ἔπαρχοι vero sunt Praefecti Praetorio, ita dicti, quod sint ἐπὶ τοῖς ἀρχουσι id est, supra praesides et rectores provinciarum. Igitur ἐπαρχικὴ τάξις est officium praefecturae praetorianae, de quo consulenda est Notitia Imperii Romani. Porro officium praefecti praetorio reliquis omnium magistratuum officiis praestabat. Nam ut Praefectus Praetorio caeteros judices tam civiles quam militares dignitate superabat, sic etiam ejus Officiales reliquis omnibus praestabant apparitoribus. Hinc in concilio Chalcedonensi actione 3,μεγίστη τάξις dicitur officium praefectorum praetorio. φημὶ δὴ τὸν αἰδέσιμον θεόδωρον, τὸν ἐκ τῆς μεγίστης τάξεως, Haec porro non intellexerunt Interpretes, quorum errorem malo equidem silentio premere, quam ambitiose refutare. In codice Fuk. scriptum inveni καὶ τῶν τῆς ἐπαρχικῆς τάξεως, ut et in Savilii libro. Τούτοις γὰρ ἐπεστάλθη. Christophorsonus vertit: Hisce enim per literas a me significatum est, de suo addens a me, quod non probo. Neque enim imperator ipse, sed praefecti praetorio ejusmodi literas ut plurimum dabant. Ταῦτα μὴν οὖν. Ab his verbis novum caput inchoatur in codice Regio. Porro ex his verbis apparet Constantinum litteras codem exemplo dedisse ad reliquos Episcopos Orientis. The Latin and Greek versions of the following letter are printed in parallel in Migne. Controversiae initium. Cum hoc loco culpa exortae Arianae haereseos in Alexandrum rejiciatur, hinc liquido constat alterutrum horum necessario esse statuendum: vel quod Eusebius Arianus homo parum fideliter hanc epistolam Constantini descripserit, attexueritque ipsius vitae, quam in gratiam Constantini Augusti pariter Ariani conscripserit, ac proinde ea minus digna tanto pontifice ab eo jactata confinxerit: vel si haec verba, vere germanum exemplat epistolae continebant, illud necessario affirmandum est argumentum illius suppeditatum esse imperatori ab Eusebio ejusdem civitatis episcopo, omnium Arianorum facile principe: propterea quod multa hic mendacia coagmententur; ut cum imprimis potior culpa in Alexandrum rejicitur, quod importune nimis de re difficillima presbyteros Alexandriae sciscitando, fomitem discordiae illis suppeditarit; cum tamen ex iis, quae supra diximus, in notis ad praecedens concilium Alex. constet, ipsum Arium, quid sentiret, ab Alexandro interrogatum esse, pluresque jam seduxisse, antequam synodus Alexandriae cogeretur. [SEVER. BINIUS]. Communio retineri. Haec et quae sequuntur, ex Arianorum officina prodisse necessario dicendum est. Nam quo pacto dici potest, Alexandrum et Arium unam eamdemque de fide sententiam tenere, ita ut discordia inter utrumque facile conciliari possit, cum Alexander filium Dei patri coaeternum esse affirmaret, Arius vero idem pertinaciter negaret? quomodo item levissima controversia haberi potest, in qua de Christi divinitate, quae est summa totius fidei catholicae, disceptatur? Itaque hinc evidentius patet, verum esse quod supra dixi; haec, quae ex Arianorum officina prodierunt, vel ab Eusebio Caesariensi huic epistolae superaddita esse, aut saltem mutata: vel a nequiore illo et veternoso serpente Eusebio Nicomediensi imperatori persuasa fuisse. [SEVER. BINIUS]. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 
 
-[0501D] {#pl.8.0501d}
+[501D] {#pl.8.501d}
 Ἔδοξε κοινῆ γνώμη. Haec verba Constantini respexisse videtur Athanasius, cum in libro de Synodis Arimini et Seleuciae, pag. 873 notat aliter locutos esse Patres Synodi Nicaenae in expositione fidei, aliter in definiendo Paschae die. Nam in hoc quidem negotio usi sunt verbo ἔδοξε, id est, placuit. In expositione autem fidei nequaquam dixere placuit, sed ita credit sancta et universalis Ecclesia. Certe verbumἔδοξε quod refert Athanasius, non reperitur in Epistola Synodica, sed in hac tantum Epistola Constantini: quam pro Synodica habitam fuisse non immerito quis possit suspicari.
 
 
-[0502D] {#pl.8.0502d}
+[502D] {#pl.8.502d}
 Τοῦ ἐκείνων ἔθνους. Lego ἔθους cum Christophorsono et Grutero. Idem mendum notavimus in historia Ecclesiastica. Certe in schedis Regiis et in libro Savilii ἔθους perscriptum est.
 Καὶ νόμιμος καὶ πρέπων. Apud Gelasium et Nicephorum legitur καὶ νόμος πρέπων. Socrates tamen ac Theodoritus vulgatam lectionem tuentur.
 Αἰσχρᾶς ἐκείνης συνειδήσεως. Nam qui cum Judaeis Pascha Dominicum celebrant, conscii videntur esse sceleris quod Judaei adversus Dominum admiserunt, at Christophorsonus συνείδησιν vertit opinionem, cui non accedo.
 
 
-[0503C] {#pl.8.0503c}
+[503C] {#pl.8.503c.2}
 Τῆς προσηκούσης ἐπανορθώσεως. Socrates, Theodoritus, Gelasius ac Nicephorus habent ἀντὶ τῆς προσηκούσης ἐπανορθώσεως, quod non probo. Recte enim dicitur πλανωμένους τῆς ἐπανορθώσεως.
 
 
-[0503D] {#pl.8.0503d}
+[503D] {#pl.8.503d}
 Τῶ αὐτῶ ἔτει δεύτερον τὸ πάσχα ἐπιτελεῖν. Cum Neomenia Paschalis Judaeorum a die quinto mensis martii inciperet, et tertio Aprilis clauderetur, hinc fiebat aliquando ut eorum Pascha ante aequinoxium inciperet. Ita duplex Pascha eodem anno celebrabant. Porro haec iteratio quam Judaeis objicit Constantinus, nequaquam magni momenti mihi quidem videtur. Idem enim retorquere poterant Judaei adversus Christianos; eos scilicet uno eodemque anno bis Pascha celebrasse, si annum vertentem intelligamus. Ponamus enim hoc anno Pascha celebrari decimo calendas maias: sequente anno citius celebretur necesse est. Atque ita duplex Pascha intra unius anni vertentis curriculum apud Christianos occurrit. Vide Epiphanium in haeresi 70, quae est Audianorum pag. 824 et animadversiones D. Petavii. Cui junge cap. 3. Aegidii Bucherii de Paschali Judaeorum cyclo
 
 
-[0504C] {#pl.8.0504c}
+[504C] {#pl.8.504c.2}
 Τίνος χάριν. Apud Theodoritum et Nicephorum legitur τίνος οὖν χάριν. Sic etiam Socrates et Gelasius. Ex quibus corrigenda sunt, quae sequuntur hoc modo: τὴν ὑμετέραν ἀγχίνοιαν. Et paulo post ἐν μηδεμιᾶ ὁμοιότητι. Quanquam apud illos quod dixi Scriptores legitur ἐν μηδενὸς ὁμοιότητι. in Fuketiano scriptum est ἐν μηδεμιᾶ προφάσει. Porro ad haec verba alludere videtur Auctor Constitutionum Apost: libro V, cap. 16. Quod profecto fatebitur, quisquis eum locum cum his Constantini verbis contulerit.
 
 
-[0504D] {#pl.8.0504d}
+[504D] {#pl.8.504d}
 Ἑτέρους μὲν ταῖς νηστείαις σχολάζειν. Intelligit caput jejunii, quod alio tempore a Quartadecimanis, alio a reliquis Christianis inchoabatur. Si quis tamen de fine jejunii Quadragesimalis haec intelligere malit, non repugnabo. Vide Chrysostomum in Homilia adversus eos qui primo Pascha jejunabant, pag. 714;
 
 
-[0505D] {#pl.8.0505d}
+[505D] {#pl.8.505d}
 Ἀκριβὴς λόγος. Apud Theodoritum et Gelasium Cyzicenium legitur λογισμὸς, quod mihi certe non displicet; ut λογισμὸς idem sic ac ψηφισμὸς, id est, diligent supputatio; unde et computus Paschalis est appellatus.
 Πᾶν γὰρ ὅ, τί δ ἂν ἐν τοῖς ἁγίοις τῶν ἐπισκόπων συνεδρίοις.Notanda est haec Constantini sententia de auctoritate Judiciorum Synodalium. Cui similis est locus alter in Epistola ejusdem Constantini ad Episcopos post Concilium Arelatense.
 Διατάττειν ὀφείλετε. Ex hoc loco aperte colligitur, Epistolam hanc Constantini scriptam esse ad Episcopos qui Synodo non interfuerant. Inscripta quidem est Epistola ad Ecclesias. Verum Ecclesiarum nomine antistites intelligendi sunt.
 
 
-[0506D] {#pl.8.0506d}
+[506D] {#pl.8.506d}
 Τῆς ὑμετέρας διαθέσεως. Haec peculiaris est locutio Christianorum, qui cum aliquem ex fratribus aut voce aut per litteras alloquerentur, vestram charitatem seu dilectionem dicere solebant. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 
 
-[0523D] {#pl.8.0523d}
+[523D] {#pl.8.523d}
 Μὴ δὲ μίαν λόγων θεραπείαν. Apud Socratem, Theodoritum ac Nicephorum legitur λόγων χορηγίαν, quod rectius puto.
 Διὰ τῆς τοῦ κοινοῦ πάντων ἐχθροῦ ἀναιρέσεως. Hostem publicum Constantinus hic appellat Licinium, post cujus exitium ait sacrum Domini sepulcrum, quod ante latuerat in lucem et conspectum hominum prodiisse. Occisus est Licinius anno Christi 326, ut scribitur in Fastis Idatii. Eodemque anno cum Helena Hierosolymam advenisset, sepulcrum Domini repertum est. Posset etiam publici hostis nomine, daemoni hic intelligi, nisi quae sequuntur verba repugnarent Neque enim diabolus tunc demum victus atque opressus est, cum sepulcrum Domini egestis ruderibus detectum est. Adde quod ἀναίρεσις, id est, caedes, melius de Licinio dicitur quam de diabolo.
 
 
-[0525C] {#pl.8.0525c}
+[525C] {#pl.8.525c.2}
 Ἐπὶ τοσοῦτον πᾶσαν. Scribendum puto ἐπεὶ τοσούτω πᾶσαν, etc. In libro Fuk. scribitur ἐπὶ τοσοῦτο γὰρ, etc.
 
 
-[0525D] {#pl.8.0525d}
+[525D] {#pl.8.525d}
 Ὅπερ δ οὖν. Hic locus ex Socrate et Theodorito emendatus est.
 Δρακιλιανῶ τῶ διέποντι τὰ τῶν ἐπαρχιῶν μέρη. Et hic locus ex Socrate, Theodorito ac Nicephoro emendandus est in hunc modum: τὰ τῶν λαμπροτάτων ἐπαρχων μέρη. Id est: Draciliano agenti vices Clarissimorum praefectorum Praetorio. Extant certe duae Constantini leges in codice Theodosiano, altera in titulo de usuris, altera de haereticis, ad hunc Dracilianum scriptae. Prior hanc habet inscriptionem: Imp. Constantinus Aug. ad Dracilianum agentem vices praefectorum Praet. Proposita autem est Caesareae in Palaestina 15 kal. maias, Paulino et Juliano Coss. Secunda vero proposita dicitur kalendis septemb. Generasto, Constantino Aug. 7, et Constantio Caesare Coss. Id est anno Christi 326. Quo etiam anno Constantinus hanc epistolam scripsit ac Macarium episcopum Hierosolymorum. Porro notandum est, praefectos Praetorio hic dici clarissimos. Nondum enim illustrissimatus dignitatem acceperant. Sed et in aliis Constantini legibus praefecti Praetorio clarissimi dicuntur, ut in his libris occurrit. Caeterum, ut praefecti Praetorio tantum clarissimi erant Constantini aetate, ita vicarii praefecturae Praetorianae ejusdem Constantini temporibus erant tantum perfectissimi, ut docet Epistola ad Probianum proconsulem Africae. Apud Athanasium in Apologetico ad Constantium, pag. 794. Ἀντωνίνω βιάρχω, κεντηναρίω τῶν λαμπροτάτων ἐπάρχων τοῦ ἱεροῦ πραιτωρίου.
 
 
-[0526D] {#pl.8.0526d}
+[526D] {#pl.8.526d}
 Συνόψεως γενομένης. Hoc loco σύνοψις formam significat ac delineationem futuri operis. Quo sensu sumitur etiam in Epistola Himerii rationalis Alexandriae ad praefectum Mareotae, quam refert Athanasius in Apologia, pag. 803. Postquam enim dixit Augustum et Caesares permisisse Ischyrae ut ecclesiam in pago suo aedificaret, mandat praeposito pagi illius, ut formam futuri operis quamprimum delineet, et ad officium suum mittat: Φρόντισον τοίνυν ἐν τάχει τὴν σύνοψιν ποιησάμενος, εἰς τὴν τάξιν ἀνενεγκεῖν.
 
 
-[0527D] {#pl.8.0527d}
+[527D] {#pl.8.527d}
 Τὴν δὲ τῆς βασιλικῆς καμάραν, πότερον λακωναρίαν.Basilicarum camerae duobus fere modis disponebantur. Aut enim lacunaribus ornabantur, aut opere musivo depingebantur. De lacunaribus testis est Constantini locus. De opere musivo Procopius in libro I de fabricis Justiniani, ubi sanctae Sophiae templum describit. Jam lacunaria duobus modis exornari solebant. Aut enim deaurabantur, aut pingebantur, quod primus instituit Pausias, de quo Plinius in libro 35, cap. 11, ita describit: Idem et lacunaria primus pingere instituit: nec cameras ante eum taliter adornari mos fuit. Isidorus in libro XIX Originum: Laquearia, inquit, sunt quae cameram subtegunt et ornant: quae et lacunaria dicuntur: quod lacus quosdam quadratos vel rolundos ligno vel gypso, vel coloribus habeant pictos, cum signis intermicantibus. Quem Isidori locum immerito reprehendit Salmasius in Notis ad Flavium Vopiscum, pag. 303 ubi negat lacunaria cameris unquam supposita fuisse. Atqui Plinius idem diserte affirmat, et Constantinus in hac Epistola. Vetus auctor quaestionum veteris et novi Testamenti in Quaest. 106. Sicut enim ad ornamentum domus pertinet, si camera ejus habeat auro distincta laquearia, etc.
 
 
-[0528D] {#pl.8.0528d}
+[528D] {#pl.8.528d.2}
 Καλλωπισθῆναι τὸ λειπόμενον. Hoc loco secutus sum distinctionem Theodoriti ac Nicephori, qui post verbumκαλλωπισθῆναι punctum apponunt. Idemque ante nos fecere omnes interpretes praeter Musculum. Quod si quis malit distinctionem apponere post λειπόμενον, tum scribendum erit πλὴν ἡ σὴ ὁσιότης, etc., ut legitur in cod. Fuketii et Savilii. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 
 
-[0533C] {#pl.8.0533c}
+[533C] {#pl.8.533c}
 Οὐκ οὖν θαυμάσαιμ ἂν. Corruptus est hic locus, cujus sensum assecutus sum prout potui. Ac primo quidem scribendum puto θαυμάσετε. Deinde scribe: Οἷς μία τε καὶ αὐτὴ δι ὀρθῆς τε καὶ δικαίας ὁδοῦ πορεία τῶ Θεῶ κατεπαγγέλλεται, ut scribitur in optimo codice Fuketiano, cui ex parte subscribunt codices Saviliiac Turnebi.
 Τί ἂν τιμιώτερον γένοιτο. Post haec verba Scaliger aliique has voces inseruerunt τοῦ δι εὐτυχίας, quas etiam in Moraei libro adscriptas inveni. Verum hanc illorum conjecturam probare non possum. Quid enim sibi vult δι εὐτυχίας? Mallem omino legere: ἢ τοῖς πάντων καλοῖς χαίροντας ὁμογνωμονεῖν. Ait enim Constantinus, non decere Christianos aliorum bonis invidere, et vicinarum civitatum Episcopos, eo quod scientia ac virtute antecellant, a suis Ecclesiis abstrahere. Id enim Antiochenses facere voluerant, qui deposito Eustathio, Eusebium Caesariensem episcopum sibi antistitem dari postulaverant. In Fuk. codice post verbum γένοιτο punctum in summo apponitur. Deinde legitur τοῦτο δι εὐτυχίας τοῖς, etc. Nec aliter in libro Turnebi Savilius vero ad oram libri sui ita emendarat: τοῦ δι εὐτυχίας τῆς πάντων καλῶς ὁμ. Quam lectionem sive ex conjectura, sive ex ms. codice profectam, equidem probare non possum. Malim certe ita legere: Τί ἂν τιμιώτερον γένοιτο τοῦ διευτυχοῦντας τοῖς πάντων καλοῖς ὁμογνωμονεῖν, ut is sensus sit quem supra posui.
 
 
-[0534C] {#pl.8.0534c}
+[534C] {#pl.8.534c}
 Τὴν πρόθεσιν ὑμῶν. Non recte hunc locum cepit Christophorsonus. Intelligit enim Constantinus impetum illum animorum, quo Antiocheni Eusebium sibi episcopum adsciscere proposuerant. Sicut postea per κρίσιν, intelligit judicium quo eumdem elegerant. Lego igitur καὶ τὴν ἡμετέραν οὖν κρίσιν βεβαιοῦσθαι τοῖς ἀγαθοῖς, etc., ut scribitur in Fuk. ac Turnebi libro.
 Ἐγκειμένους σφετερίζομένους. In veteribus schedis bibliothecae Regiae scribitur ἐγκειμένως, quod valde placet. Sed scripti codices Fuk. Savil. ac Turnebi aliam lectionem praeferunt: ἐγκειμένους καὶ σφετεριζομένους.
 
 
-[0534D] {#pl.8.0534d}
+[534D] {#pl.8.534d}
 Ἐπιζήτησιν ἐπιγινόμενον. Non dubito quin scribendum sit: ἐπειγόμενον ἐντεθυμῆσθαι. In codice Fuk. scriptum inveni: ἐπιγενόμενον διεντεθυμῆσθαι. Posset etiam scribi ἐπεγειρόμενον.
 Αὐτῆς τῆς νίκης περιγενέσθαι. Elegantissima sententia, quam Christophorsonus non intellexit. Mihi quidem, inquit Constantinus, ipsam victoriam vicisse videtur is qui paci maxime studet. Itaque post vocemἀντιποιούμενος punctum ponendum est, ut habet codex Regius, Fuk. et veteres schedae.
 Ταῖς ἰδίαις γνώμαις ἕκαστος ἀρκεῖσθαι. Id est, suis quisque limitibus contentus sit. Est enim γνώμη limes agrorum, unde Gromatici Scriptores dicti, qui de limitibus agrorum scripserunt. Eadem ratione ὅρος apud Graecos promiscue sumitur, tam pro sententia quam pro limite. Ut enim limes agros, ita sententia lites et controversias terminat. Porro scribendum videtur ἑκάστους ἀρκεῖσθαι. Sequitur enim καὶ τῶν οἰκείων πάντας ἀπολαύειν. Quanquam Fuk. ac Turnebi codex habet πάντων ἀπολαύειν.
 
 
-[0535D] {#pl.8.0535d}
+[535D] {#pl.8.535d}
 Ε ἰς ἕτερον πλεονέκτημα. Scribendum est εἰς ἑτέρων πλεονέκτημα. Non decet, inquit Constantinus, ut hujusmodi deliberatio de eligendo in Eustathii locum episcopo, aliis injuriam afferat. Nec alias Ecclesias spoliare debetis. Paulo post assentior Scaligero et Christophorsono, qui τῆς πάντων διανοίας emendarunt. Atque ita in Fuk. et Savilii codice et in veteribus schedis scriptum inveni.
 Ἄν τ ἐλάττους, ἄν τε μείζους, id est, sive minoris urbis cujusmodi est Caesarea, incolae sint, sive majoris civitatis, cujusmodi est Antiochia. Omnes, inquit, tam μικροπολίται quam magnarum urbium cives, aequales sunt apud Deum. Quare minora oppida non sunt spolianda suis Episcopis. Idem paulo ante dixerat Constantinus: honores Ecclesiasticos similes esse omnes et aequali in pretio hubendos.
 
 
-[0536C] {#pl.8.0536c}
+[536C] {#pl.8.536c}
 Ε ἰς δὴ τἀληθὲς. Haec ad praecedentem periodum referri possunt. Atque ita post verbum ἀποφαινόμεθα punctum notandum erit, et locus sic vertendus: adeo ut alii, quod quidem ad communem fidem pertinet, nullatenus inferiores sint, siquidem verum aperte volumus dicere. Quamobrem hoc non est hominem retinere, sed abripere, etc. Atque ita locus hic distinguitur in veteribus schedis.
 
 
-[0536D] {#pl.8.0536d}
+[536D] {#pl.8.536d}
 Δι ὀρθὴν. συμβουλὴν ἀφικόμενος. Ex his colligitur, Eusebium nostrum Antiochiam venisse una cum reliquis episcopis, qui Eustathium Antiochenum episcopum in synodo condemnarunt; et Antiochenos post depositionem Eustathii eum penes se detinere voluisse. Hoc est quod supra dixit Constantinus οὐ κάθεξιν, ἀλλ ἀφαίρεσιν μᾶλλον. Idem tradit Theodoritus in lib. I, c. 21.
 Ὃ τῆς ὑμετέρας συνηθείας. Scribendum puto ὅτι τῆς ὑμετερας συνηθείας ἐστὶν ἀγαθῆ γνώμη σπουδὴν τὴν πρ. εἰσενέγκασθαι. Subauditur enim ἀπὸ κοινοῦ verbumθεάσασθε. Quod si quis vulgatam lectionem tueri velit, equidem non magnopere repugnabo.
 Κἆκτῆς τῶν διαφορῶν συγκρίσεως. Melius, ni fallor, legeretur τῆς τῶν διαφορῶν συγκρούσεως, Id est, ex multorum hominum collisione scintillae et flammae excitari solent. Conjecturam nostram codex Fuk. nobis tandem confirmavit, in quo diserte scribitur τῆς τῶν διαφορῶν συγκρούσεως.
 
 
-[0537B] {#pl.8.0537b}
+[537B] {#pl.8.537b}
 Ἐξ οὗ τὸν ῥύπον ἐκεῖνον ἀπωσάμegr;νοι. Christophorsonus hunc locum ita vertit: Ex quo portu sordibus seditionis praeteritae ejectis, pacato mentis statu concordiam in earum locum inducite. Vera in ea versione, multa sunt quae probare non possum. Primo enim quod per ῥύπον ἐκεῖνον sordes seditionis intelligit, non placet. Mihi quidem videtur Constantinus innuere causam illam, propter quam depositus fuerat Eustathius; stuprum videlicet cujusdam mulierculae, de quo Theodoritus in lib. I historiae. Idem etiam significat Constantinus paulo post, ubi dicit: Πᾶν γὰρ τὴν ναῦν λυμαινόμενον, ὥσπερ ἐξ ἀντλίας ἀνάλωται. Id est, quidquid navim corrumpebat, tandem ex sentina exhaustum est. Ubi tamen Christophorsonus sordes seditionis iterum interpretatur. Verum quomodo sordes de seditione dici possint, equidem non video. De stupro vero quod Eustathio objiciebatur, quin optime dicantur nemo dubitare potest. Est autem hic metaphora a portibus, qui purgari solent, quoties luto et cujusque modi ruderibus oppleti sunt. Jam vero verba illa ἐξ οὗ, posset aliquis interpretari adverbialiter: atque ita legendum esset, ἀντεισενέγκατε, quod certe non displicet. Ita, inquit Constantinus, Deo placcam ut vos amo, et vestrae lenitatis portum diligo, postquam ejectis illis sordibus concordiam cum probis moribus induxistis. Certe hic sensus valde mihi arridet prae vulgata lectione. Jam enim concordes erant Antiochenses, et pacata erat seditio, tunc cum haec scriberet Constantinus, ut patet ex initio hujus Epistolae.
 
 
-[0537C] {#pl.8.0537c}
+[537C] {#pl.8.537c}
 Δρόμον τε οὐράνιον εἰς φῶς δραμόντες. Scribendum puto δρόμον οὔριον. Est enim metaphora a navigatione. Sic οὔριος δρόμος apud Sophoclem pro felici cursu navigationis; et οὐριοδρομοῦσα ναῦς a Graecis dicitur, quae secundo fertur vento.
 
 
-[0538B] {#pl.8.0538b}
+[538B] {#pl.8.538b}
 Τὸν ἄφθαρτον φθαρτὸν ἡγεῖσθε. Tota haec Epistola passim corrupta est; sed praecipue haec clausura mendis scatet. Quid enim sibi volunt haec verba? Ego non dubito quin legendum sit ἄφθαρτον φόρτον ἄγετε. Utitur enim hic Constantinus perpetua metaphora a navigatione, et Christianos comparat negotiatoribus qui mercaturae causa navigant. Pergite, inquit, felici cursu ad lumen aeternum, vexillo crucis in navibus vestris erecto, et incorruptas merces in navem imponite. Jam enim quidquid navem corrumpere poterat, exhaustum est. Ita levi ac prope nulla mutatione facta, elegans et apertus jam sensus existit.
 Τοῦ τῶν ἁπάντων. Scribendum videtur una voceτούτων, quomodo etiam Savilius in suo codice emendarat. In Fuk. codice legitur ἀπόλαυσιν τῶν ἁπάντων. Finis autem hujus Epistolae sic restituendus videtur,ἢν καθόλου τι πράξασθαι, ἢν τὴν ἀρχὴν ἐπιχειρῆσαι μὴ συμφέρον δοκοίητε. Quam lectionem in versione mea secutus sum. Vocat antem Constantinus ἄβουλον σπουδὴν, studium quod Antiochenses erga Eusebium declaraverant, cum eum sibi Episcopum ambirent. Potest etiam intelligi studium Antiochensium erga Eustathium, cujus abdicationem aegre ferentes, seditionem concitaverant. In manuscriptis codicibus Fuk. Sav. et Turnebi hic locus ita scribitur: ἐπιχειρῆσαι ὃ μὴ συμφέρον εἶναι ἡμεῖς δοκοίημεν. Sed plamor est scriptura quam in veteribus schedis reperimus,ἐπιχειρῆσαι μὴ συμφέρον δοκοίημεν. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 
 
-[0538C] {#pl.8.0538c}
+[538C] {#pl.8.538c}
 Πάσης ἐκκλησίας ἐπίσκοπος εἶναι. Baronius ad annum Domini 324 numero 145 haec verba sic exponit: Ecclesiae, inquit, Antiochenae curam vocat Constantinus Episcopatum totius Ecclesiae, quod Antiochia metropolis esset totius Orientis. Verum, quod pace summi viri dictum sit, alius videtur esse sensus horum verborum. Nam cum omnes civitates Eusebium Episcopum habere vellent, ut paulo post testatur Constantinus, omnium consensu dignus erat Eusebius totius orbis episcopatu.
 
 
-[0539C] {#pl.8.0539c}
+[539C] {#pl.8.539c}
 Ἤγουν τάς τε ἐντολὰς. In codice Fuketii et Savilii scriptum est εἴπερ τάστε ἐντολὰς. Malim tamen scribereἥπερ τάς τε, etc. Paulo ante ubi legitur σύμφωνα φαίνεται, codex Fuketii et Savilii addunt εὐαγές. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 Τῆς ὁσιωτάτης μου κηδεστρίας. In hujus loci interpretatione lapsi sunt omnes Interpretes Portesius, Musculus et Christophorsonus, qui curam et sollicicitudinem verterunt, quasi legeretur κηδεμονίας. Atqui Constantinus de socru sua loquitur, Eutropia videlicet Syra, ex qua genita erat Fausta uxor Constantini.κηδέστρια enim Graece socrum significat, ut docent glossae veteres in quibus ita legitur κηδεστὴς socer κηδέστρια socrus. Certe quae sequuntur verba, explicationem nostram aperte confirmant. Sequitur enim διὰ τῶν πρὸς ἡμᾶς γνωρίσαι γραμμάτων. Litteras intelligit quas Eutropia socrus ad ipsum miserat. Quare repudianda est emendatio Christophorsoni, qui πρὸς ὑμᾶς corrigit. Sed et quae proxime sequuntur verba, idipsum satis significant: ἡ προειρημένα διὰ τὴν πρὸς τὸ θεῖον εὐλάβειαν, etc. Quis enim dixerit de cura et sollicitudine ἡ προειρημένη supradicta cura et sollicitudo. Frigidum prorsus id esset atque ineptum. At in versione nostra omnia plana sunt et aperta. Nam ἡ προειρημένη est supradicta socrus, quae pro sua pietate ac religione tantum scelus dissimulare non potuit, sed Constantino genero per litteras indicavit, ut huic malo tandem mederetur. Erat igitur Eutropia Christiana, ut ex hoc loco discimus. Sed et filia ejus Fausta Christianam fidem professa est, et una cum Constantino viro suo in templo Apostolorum sepulta. Porro non omittendum est, quod ad oram codicis Regii adnotatum inveni. Illic enim e regione vocis κηδεστρίας, scholii vice adscribitur γένετειρα; quasi Constantinus matrem suam Helenam intelligat, quod non probo. Certe Sozomenus socrum imperatoris Constantini fuisse dicit, quae cum ad quercum Mambre venisset, et Gentilium piacula illic deprehendisset, rem ad Constantinum retulit Eum vide in lib. II, cap. 3.
 
 
-[0540C] {#pl.8.0540c}
+[540C] {#pl.8.540c}
 Ε ἰς ἡμᾶς εὐεργέτημα. Malim scribere εἰς ὑμᾶς, quanquam vulgata lectio ferri potest. Sed et initium hujus Epistolae trajectis leviter vocabulis ita legi mallem,ἓν τοῦτο καὶ μέγιστον, etc.
 
 
-[0540D] {#pl.8.0540d}
+[540D] {#pl.8.540d}
 Τὸ χωρίον παρὰ δρῦν τῆν Μαμβρῆ. Hic locus etiam dicebatur Terebinthus, distans triginta circiter millibus passuum ab urbe Hierosolyma, ut docet auctor Itinerarii Hierosolymitani, qui vixit temporibus Constantini Magni: Inde Terebintho, millia 9, ubi Abraham habitavit et puteum fodit sub arbore Terebintho, et cum angelis locutus est et cibum sumpsit. Ibi basilica facta est jussu Constantini mirae pulchritudinis. Inde Terebintho Chebron; millia 2 ubi est memoria per quadrum ex lapidibus mirae pulchritudinis, in qua positi sunt Abraham, Isaac, Jacob, etc. Sozomenus quoque in lib. II, cap. 3, locum illum Terebinthum vocari scribit. Sic autem dictus est hic locus ab arbore Terebintho, quae illic omnium vetustissima et jam inde ab ipso mundi exordio esse dicebatur, teste Josepho in libro 5 de bello Judaico. Quanquam alii baculum esse dicebant unius ex Angelis qui Abrahae apparuerunt ex quo in terram defixo Terebinthus enata est. Ita Georgius Syncellus in Chronico. Mirum vero est, cum quercus ibidem fuerit sub qua Abraham tabernaculum posuerat, ut legitur in cap. 18 Geneseos, cur locus ipse a Terebintho potiusquam a quercu nomen acceperit.
 
 
-[0541B] {#pl.8.0541b}
+[541B] {#pl.8.541b}
 Ε ἴδωλά τε γὰρ παντοίας ἐξωλείας ἄξια. Simulacra Angelorum intelligo qui Abrahae illic apparuerant. Haec enim simulacra colebant Gentiles. Sed et Terebinthum ipsam iidem Gentiles venerebantur, ut docet Eusebius in libro 5. Demonstrationis cap. 9. Quem quidem locum perperam accepit Scaliger in animadversionibus Eusebianis, pag. 192. Putavit enim Terebinthum illam summo honore a Christianis cultam fuisse, ejusque rei auctorem citat Eusebium. Verum Eusebius eo loco de Gentilibus loquitur, non de Christianis. Postquam enim dixit: Ὅθεν εἰσέτι καὶ νῦν παρὰ τοῖς πλησιοχώροις, ὡς ἂν θεῖος ὁ τόπος θρησκεύεται, καὶ θεωρεῖταί γε εἰς δεῦρο διαμένουσα ἡ τερέβινθος. Subdit ὅι τε τῶ Ἀβραὰμ ἐπιξενωθέντες ἐπὶ γραφῆς ἀνακείμενοι, δύο μὲν ἑκατέρωθεν, μέσος δὲ ὁ κρείττων ὑπερέχων τῆ τιμῆ· εἴη δ ἂν ὁ δεδηλωμένος ἡμῖν κύριος αὐτὸς, ὁ ἡμέτερος σωτὴρ, ὃν καὶ οἱ ἀγνῶτες σέβουσι. Visitur illic Terebinthus, quae etiamnum manet, et qui ab Abrahamo hospitio excepti sunt Angeli illic in tabula picti sunt, et medius inter hos caeteris longe prestantior et honoratior, ipse scilicet Dominus et Servator noster, ut supra dixi; quem quidem illi nescientes venerantur. Vides Eusebium hic aperte loqui de Gentilibus, qui Christum ignorabant. Neque enim de Christianis hoc dici potest. Confirmat autem sententiam nostram Sozomenus in lib. II, c. 3, ubi de mercatu illo ad Terebinthum prolixe disserit. Scribit enim, aestivo tempore quotannis eo convenisse ex Palaestina, Phoenice et Arabia Judaeos simul et Christianos ac Gentiles, partim commercii, partim religionis causa; et singulos suo ritu festivitatem celebrasse. Nam Gentiles, inquit, angelos adorabant; hostias et libamina iis offerentes. Erant igitur illic angelorum simulacra, quibus pagani victimas immolabant. Hieronymus de locis Hebraicis ubi de Arbochita scribit: Quercus Abraham quae et Mambre usque ad Constantini Regis tempora ibidem monstrabatur, et mausoleum ejus impraesentiarum cernitur. Cumque a nobis jam ibidem Ecclesia aedificata sit, a cunctis in circuitu gentibus Terebinthus superstitiose colitur, eo quod sub ea angelos Abraham quondam hospitio susceperit. Multa hic de suo addidit Hieronymus. Eusebius enim ipse in libro de locis Hebraicis haec tantum habet: Ἀρβὼ. αὕτη ἐστὶ χεβρὼμ κώμη νῦν μεγίστη, μητρόπολις οὖσα τὸ παλαιὸν τῶν ἀλλοφύλων, καὶ γιγάντων οἰκητήριον, καὶ βασίλειον μετὰ ταῦτα Δαβιδ. κεκλήρωτο δὲ φυλῆ Ἰούδα, καὶ πόλις ἦν ἡ ἱερατικὴ, μία τῶν φυγαδευτηρίων· αἰλίας ἐκ νότου διεστῶσα σημείος β. πρὸς εἴκοσι. ἡ δρὺς Ἀβραὰμ καὶ τὸ μνῆμα αὐτόθι θεωρεῖται, καὶ θρησκεύεται ἐπιφανῶς πρὸς τῶν ἐχθρῶν ἢ τερέβινθος, καὶ οἱ τῶ Ἀβραὰμ ἐπιξενωθέντες ἄγελοι· πρότερον δὲ ἀρβὼ καλουμένη, ὕστερον ἐκλήθη χεβρὼν; ἀπὸ χεβρὼν ἑνὸς τῶν υἱῶν Καλὲβ ὡς ἐν Παραλειπομένοις. Illustris locus, qui sententiam Scaligeri prorsus evertit; nostram vero explicationem egregie confirmat. Ait enim Eusebius Terebinthum ipsam et angelos ab inimicis nostris illic superstitiose coli; inimicos vocans Gentiles ac Judaeos. Citat hunc Eusebii locum etiam Damascenus lib. III de Imag.
 
 
-[0542B] {#pl.8.0542b}
+[542B] {#pl.8.542b}
 Μιαίνεσθαί φασιν. Rectius in codice Regio, Fuk. et in schedis Regiis scribitur μιαίνεσθαί φησιν. Subauditur enim ἡ κηδέστρια.
 Καὶ βωμὸν ἐδήλωσε. Supple ἡ κηδέστρια. Retulit, inquit, Constantinus ad nos socrus nostra aram illic esse, in qua impura sacrificia offerantur. De hac ara loquitur Eustathius in Hexameron, quam ait adhuc stetisse suo tempore ut et ipsam Terebinthum. Ex quo apparet, hoc Eustathii opus scriptum esse antequam Constantinus aram illam subverti jussisset. Sozomeni quidem aetate, nec ara nec arbor Terebinthus stabat. Mansit tamen superstitio Gentilium eo in loco, ut testatur Hieronymus. Adeo difficile est superstitionis fibras penitus evellere. Non omittenda sunt quae de hoc scribit Antoninus Martyr in itinerario. De Bethleem, inquit, usque ad radicem Mambre sunt millia viginti quatuor: in quo loco requiescunt Abraham, Isaac et Jacob et Sara, simul et Joseph ossa. Est ibi basilica aedificata per quadrum, et atrium in medio discoopertum: et per medium cancellum ex uno latere intrant Christiani, ex alio vero Judaei, incensa deferentes multa. Nam depositio Jacob et David in terra illa, die primo post Natalem Domini devotissime celebratur, ita ut ex omni terra Judaeorum conveniat multitudo, incensa deferens et luminaria. Et dant munera et serviunt ibidem. Add e Hieronymum in epithaphio Paulae.
 
 
-[0542C] {#pl.8.0542c}
+[542C] {#pl.8.542c}
 Τῶν καιρῶν τῶν ἡμετέρων τῶ κράτει ἡμετέρω ἀλλότριον.Quatuor priora verba expunxit Christophorsonus, absuntque a Codice Regio, Fuk. et Sav. Verum si mei arbitrii res esset, mallem equidem sequentia verba expungereτῶ κράτει ἡμετέρω, quae ad priorum interpretationem scholii vice addita fuisse mihi videntur.Καιροὺς tempus imperii eleganter Graeci dicunt. Porro Imperatores id praecipuo studio ambibant, ut temporum suorum felicitas et clementia celebraretur. Nihil frequentius occurrit apud Latinos Historicos, et in legibus imperatorum. Apud Philostratum in libro 2. de vitis Sophistarum, ubi de Heliodoro loquitur, haec vox corrupta est. Cum enim Heliodorus orationem exorsus esset coram Imperatore, ait Philostratus Imperatorem subito assurrexisse et acclamasse. O Virum cui similem nondum vidi, O decus et ornamentum meorum temporum: τῶν ἐμαυτοῦ καιρῶν εὕρημα. Sic enim legendum est. Eadem voce utitur Constantinus in Epistola ad Haereticos, quae legitur in fine hujus libri. Proinde vulgatam lectionem retinendam censeo. Verba autem illa τῶ κράτει τῶ ἡμετέρω transposita sunt, et locanda post vocem ἐπειδή.
 
 
-[0542D] {#pl.8.0542d}
+[542D] {#pl.8.542d}
 Καὶ φίλον ἡμῶν. In codice Fuk. et Schedis Regiis legitur φίλον ἡμέτερον.
 Τιμωρίας ἄξιον. Lego τιμωρίας ἄξιον ἦ. Id est, capitale sit. Quare hic nihil opus est emendatione Christophorsoni. Aliter tamen scripti codices Fuk. Sav. ac Turnebi, quos hic sequi praestat. Paulo post scribe ex codice Fuk. Ὃν δὴ καθαρῶ βασιλικῆς, etc.
 
 
-[0543D] {#pl.8.0543d}
+[543D] {#pl.8.543d}
 Προσῆκεν ὑμᾶς φυλάττειν. lego προσῆκον, vel προσήκει, ut legisse videtur Christophorsonus. In schedis Regiis scriptum reperi προσῆκον, ut conjeceram. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 Θεοδότω. Hic Theodotus episcopus erat Laodiceae in Syria; Narcissus vero episcopus Neroniadis in Cilicia; Aetius episcopus Lyddae in Palaestina: omnes Arianarum partium fautores. Qui cum Antiochiam venissent una cum Eusebio Nicomediensi et Eusebio Caesariensi, Eustathium deposuerunt, ut scribit Theodoritus in libro I historiae cap. 21. Aetius tamen ad orthodoxorum partes postmodum se recepit, teste Philostorgio in lib. 3, cap. 12 et Athanasio. Jam Alpheus Apameae in Syria episcopus, Theodorus denique Sydonis in Phoenice antistes nominantur inter episcopos qui Nicaenae synodo subscripserunt. De Theodoto loquitur etiam Athanasius in libro de synodis Arimini et Seleuciae.
 
 
-[0544D] {#pl.8.0544d}
+[544D] {#pl.8.544d}
 Ἀκακίου καὶ στρατηγίου. De Acacio Comite Orientis ni fallor, Constantinus supra in Epistola ad Macarium Hierosolymorum Episcopum. Strategius vero is est, qui alio nomine Musonianus dictus, de quo multa notavi ad lib. XVI Amm. Marcellini. Missus fuerat Antiochiam ab imperatore Constantino ad sedandum tumultum, ut dixit Eusebius supra.
 Τῶ τοῦ δικαίου λόγω προσκληθεὶς. Malim scribereπροκληθεὶς.
 Προαιρέσεως σύνεσιν. Libentius legerim συναὶρεσεως προαίρεσιν. Porro ex his verbis quae a Christophorsono male accepta sunt. apparet Episcopos qui Antiochiae convenerant, a Constantino per literas petiisse, ut juxta populi Antiocheni et ipsorum voluntatem Eusebius ad Antiochenam sedem transferretur. Itaque verba illa ὥς τε κατά τε τὴν τοῦ λαοῦ καὶ τὴν τῆς ὑμετέρας συναίσεως προαίρεσιν, etc. desumpta sunt ex Epistola Episcoporum Antiochiae congregatorum ad imperatorem Constantinum missa.
 
 
-[0545C] {#pl.8.0545c}
+[545C] {#pl.8.545c}
 Τὴν γε μὴν τὰ τοῦ βίου γράμματα. Non displicet conjectura doctorum virorum, qui emendarunt τὰ γεμὴν τοῦ Ε ὐσεβίου γράμματα τὸν θεσμὸν, etc. Posset etiam locus sic emendari: ἀπήρκει γε ὑμῖν τὰ τοῦ Ε ὐσεβίου, etc. Verum prior lectio confirmatur auctoritate codicis Fuketii et Savilii. Tantum delendus est articulus postpositivus ἃ, qui in Fuketii codice non habetur.
 Ἀφῖκται γὰρ εἰς ἐμὲ Ε ὐφρόνιον. In codice Fuketii et Savilii ita legitur hic locus: ἀφῖχθαι γὰρ εἰς ἐμὲ συνέβη, Ε ὐφρόνιον, etc. quam lectionem secutus est Christophorsonus; sed vulgata lectio longe praestat ἀφῖκται γὰρ εἰς ἐμὲ, id est, pervenit ad me, ut vertit Musculus, seu nuntiatum est mihi.
 Γεώργιον τὸν ἀρεθουσίων. Supple πολίτην, quam vocemἀπὸ κοινοῦ repetendam esse, minime advertit Christophorsonus. Caeterum πολίτης non tantum significat eum qui ex aliqua urbe oriundus est, sed potius qui in aliqua urbe domicilium habet, et inter cives relatus est, sive in ea natus sit, sive alibi.
 
 
-[0545D] {#pl.8.0545d}
+[545D] {#pl.8.545d}
 Ὃν ἐπὶ τῆς τάξεως ταύτης Ἀλέξανδρος. Idem scribit Athanasius in libro de synodis Arimini et Seleuciae; Georgium hunc scilicet qui postea Laodiceae Episcopus fuit, primum ab Alexando Alexandrinorum Episcopo presbyterum esse factum: postea vero ob impietatem depositum esse ab eodem Alexandro. Sed et in Apologetico adversus Constantium pag. 728 eumdem ab Alexandro depositum esse scribit, idque ipsum diserte confirmant Patres Sardicensis Concilii in Epistola synodica. Idem Athanasius in eodem de synodis libro, pag. 886. Georgium hunc Atiochiae commoratum esse testatur. Porro hunc locum ex schedis Regiis ita distinxi: ὃν ἐπὶ τῆς τάξεως ταύτης Ἀλέξανδρος ἐν Ἀλεξανδρεία κατεστήσατο, εἶναι τὴν πίστιν δοκιμωτάτους, et sic Musculus.
 
 
-[0546C] {#pl.8.0546c}
+[546C] {#pl.8.546c}
 Τοὺς προχειρισαμένους. Mutilus esse mihi videtur hic locus, quem ita supplendum esse existimo: καλῶς οὖν εἶχε δηλῶσαι τῆ συνέσει ὑμῶν τούτους, ὑμᾶς δὲ προχειρισαμένους τούτους τε καὶ ἑτέρους, etc. Quam lectionem in versione mea sum secutus. Τούτους Euphronium et Georgium supradictos intelligit. Ex quibus Euphronius quidem postea fuit episcopus Antiochiae, et quidem proximo loco post Eustathium, ut scribunt Socrates, Sozomenus, et Theodorus Mopsuestenus apud Nicetam in Thesauro orthodoxae fidei. Georgius vero is est ut dixi, qui postea epicopus fuit Laodiceae. In codice Fuk. scribitur τοὺς τε προχειρισαμένους. Porro autem notandum est, Arianos homines pro orthodoxis hic laudari a Constantino: seu quia errorem suum adhuc tegebant, seu quia Ariani aures ejus atque animum occupaverant.--Προχειρισαμένους. Nihil hic vidit Christophorsonus. Προχειρίσασθαι in electionibus, est proponere ac proferre in medium nomen alicujus, ut inquiratur an dignus sit eo munere de quo agitur. Quod ἐκφῆναι vocat Constantinus in Epistola ad populum Antiochenum. Προχειρισμὸν sequebatur examinatio, deinde electio, ac postremo ordinatio seu consecratio. Certe προχειρισμὸς aperte distinguitur a χειροθεσία in Epist. Patrum Concil. Nicen. ad Episcopos Aegypti. Sic enim statuunt de Meletioμηδεμίαν ἐξουσίαν ἔχειν, μήτε προχειρίζεσθαι, μήτε χειροθετεῖν. Et paulo post de Episcopis a Meletio ordinatis praecipiunt: Τούτοις μὲν μηδεμίαν ἐξουσίαν εἶναι τοὺς ἀρεσκομένους αὐτοῖς προχειρίζεσθαι, ἢ ὑποβάλλειν ὄνομα. De Catholicis vero sacerdotibus qui se puros a Meletii schismate servassent, ita sanciunt:Ἐξουσίαν ἔχειν καὶ προχειρίζεσθαι, καὶ ὄνομα ἐπιλέγεσθαι τῶν ἀξίων τοῦ κλήρου. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 
 
-[0547C] {#pl.8.0547c}
+[547C] {#pl.8.547c.2}
 Βεβαίοις σωτηρίοις ἐλπίσι. Scribendum sine dubioσωτηρίας, quanquam apud Theodoritum in libro I, cap. 25 ea vox deest. Epiphanius tamen Scholasticus eam vocem agnoscit, ut docet ejus versio in lib. 5 historiae tripartitae.
 Ἐξίτηλα ἐγεγόνει. Hunc locum mutilum esse nemo non videt: quem in Moraei libro eodem plane modo quo in editione Genevensi suppletum inveni: ταῦτα τὴν ἐπὶ τὸ κρεῖττον δι ἐμοῦ βελτίωσιν δέξασθαι. Verum quisquis hunc locum ita emendavit, malus profecto conjector fuit atque imperitus. Quis enim unquam ita locutus est: τὴν ἐπὶ τὸ κρεῖττον βελτίωσιν. Quanto facilius erat ac tutius hanc lacunam supplere ex Theodorito, apud quem haec Epistola Constantini ad Saporem integrior legitur et emendatior. Codex tamen Fuk. et Sav. eodem modo supplent hanc lacunam quo Genevensis editio. Nec movere nos debet, quod haec locutio barbara est. Nam Epistola haec Constantini, primum latine ab ipso scripta fuerat: deinde in Graecum sermonem conversa est ab imperito interprete. Idem contigit reliquis Constantini epistolis et orationibus.
 
 
-[0547D] {#pl.8.0547d}
+[547D] {#pl.8.547d}
 Γεώδη λαμπηδόνα. Christophorsonus sacrificiorum flammam interpretatur. Camerarius incantationum igniculos, rectius. Ignes enim nescio qui in mysteriis paganorum, et lux quaedam post tenebras emicabat. Quod arte magica et nescio quibus praestigiis faciebant daemonum sacerdotes, ut auctoritatem ac reverentiam sacris suis conciliarent. Apuleius in lib. II: Accessi, inquit, confinium mortis: et calcato Proserpinae limine per omnia vectus elementa remeavi. Nocte media vidi Solem candido coruscantem lumine, etc. De hoc ritu locus est elegans Themistii apud Stobaeum cap. 274 qui hic meretur adscribi: Τὸ δὲ παθεῖν πάθος οἶον οἱ τελεταῖς μεγάλαις κατοργιαζόμενοι· διὸ καὶ ῥῆμα τῶ ῥήματι καὶ ἔργον τῶ ἔργω τοῦ τελευτᾶν καὶ τελεῖσθαι προσέοικε· πλάναι τὰ πρῶτα καὶ περιδρομαὶ, καὶ κοπώδεις καὶ διὰ σκότους τινὸς ὕποπτοι πυρεῖαι καὶ ἀτέλεστοι· εἶτα πρὸ τοῦ τέλους αὐτοῦ τὰ δεινὰ πάντα· φρίκη καὶ τρόμος καὶ ἱδρὼς καὶ θάμβος· ἐκ δὲ τούτου φῶς τί θαυμάσιον ἀπήντησεν, ἢ τόποι καθαροὶ καὶ λειμῶνες ἐδέξαντο, φωνὰς καί χορείας, καὶ σεμνότητας ἀκουσμάτων ἰερῶν καὶ φαντασμάτων ἁγίων ἔχοντες· ἐν αἷς ὁ παντελὴς ἤδη, καὶ μεμυημένος ἐλεύθερος γεγονὼς, καὶ ἂφετος περιιὼν, ἐστεφανωμένος ὀργιάζει, κ. τ. λ. Locus hic Themistii desumptus est ex libro de immortalitate animae, in quo Themistius animam esse immortalem adstruebat tum pluribus aliis argumentis, tum eo quod mortem Graeci τελευτὴν vocant quasi τελετὴν, id est mysterium. Atque ut haec duo nomina inter se simillima sunt, ita res ipsae illis nominibus designatae miram habent similitudinem. Nam in mysteriis quidem primum vagi errores et circuitus molesti, et pavidi ingressus per loca tenebrosa, et longissima itinera cum lassitudine. Inde antequam ad finem veniatur, cuncta terribilia; tremor, horror et cum stupore admiratio. Ad extremum vero admiranda quaedam lux occurrit, et amoena quaedam loca ac pura, in quibus sacrae voces audiuntur, et divina simulacra visuntur, etc. Ad eumdem ritum pertinent haec Origenis verba in l. 4 contra Celsum:ἐξομοιοῖ ἡμᾶς τοῖς ἐν ταῖς βακχικαῖς τελεταῖς τὰ φάσματα καὶ τὰ δείματα προεισάγουσι.
 
 
-[0548D] {#pl.8.0548d}
+[548D] {#pl.8.548d}
 Ὅλα γένη κατέῤῥιψε. In codice Fuk. scriptum inveniκατήρειψε quod magis placet. In eodem exemplari legiturπολλὰ τῶν ἐθνῶν.
 
 
-[0549C] {#pl.8.0549c}
+[549C] {#pl.8.549c}
 Τοῖς παρὰ τούτους. Longe aliter hic locus legitur apud Theodoritum, hoc scilicet modo: ἐπαράτους τοῖς τὰ ὅμοια ζηλοῦσι τίθεσθαι. Optime meo quidem judicio. Nec aliter scripserat Constantinus. Omnes, inquit, retro Principes qui Christi fidem persecuti sunt, adeo funestus exitus oppressit, ut universum nunc hominum genus, principum illorum calamitates pro omni supplicio imprecari soleat iis, qui illos imitari studuerint. Quid hoc sensu planius et elegantius?παράδειγμα igitur hoc loco poenam significat; quo sensu ea vox frequenter a Graecis usurpatur, ut notavit Agellius. Porro ἐπαράτους τίθεσθαι τὰς συμφορὰς, eleganter dicitur pro eo quod Latini dicunt imprecari. Sic εὐχὴν θέσθαι dicunt Graeci, ut supra notavi. Epiphanius scholasticus hunc locum ita vertit: Sed illos omnes finis comprehendit exitiosus, ita ut omne genus hominum post eos exurgens, clades illorum pro maledictionis exemplo proponere videatur.
 
 
-[0549D] {#pl.8.0549d}
+[549D] {#pl.8.549d}
 Τῆς υπ αὐτῶν αἰσχύνης. In Historia Theodoriti rectius legitur: Τῆς ἐπ αὐτῶ αἰσχ. π. τὸ παρ ὑμῖν τρόπαιον ἀποφήναντα. Valerianum intelligit, qui a Persis captus, ignobili apud eos servitute consennit, et privato dedecore triumphum Persarum nobilitavit. Id est, victoriam Persarum de Romanis celeberrimam fecit sua ipsis ignominia. Hic est sensus ejus loci quem nec Epiphanius, nec reliqui interpretes assecuti sunt. In codice Fuk. et Turnebi legitur ἀποφήνασα, non male.
 Τούτου τοῦ καταλόγου. Rectius apud Theodoritum legitur τούτω τῶ καταλόγω. Haec enim referuntur ad verbum κεκόσμηται. Mox scribe ὑπὲρ γὰρ τούτων ex Theodorito ac Nicephoro.
 
 
-[0550C] {#pl.8.0550c}
+[550C] {#pl.8.550c}
 Ὅ, τι σοι κἀκείνω. Apud Theodoritum et Nicephorum legitur ὅ ἐστι σοι κἀκείνοις. In editione Jacobi Sirmondi legitur ὅ τι ἐστὶ, etc. Quae verba Epiphanius scholasticus sic latine vertit: Tu ergo optime gubernaveris, si fueris sicut illi, et habuerit commune quod illi. Joachimus autem Camerarius qui Theodoriti historiam latine interpretatus est, ita vertit: Optime igitur tecum, similiterque cum illis optime agitur, quia communiter cum utrisque. Et sic fere Joannes Langus. Mihi tamen hic sensus non satisfacit. Olim quidem scribendum putabam: ὅτι σὺ κἀκείνοις, κἀκεῖνοί σοι. Quam lectionem in versione mea secutus eram. Sed nunc re attentius examinata, Theodoriti ac Nicephori lectionem retinendam censeo, et totum locum sic interpretor. Opto igitur, ut et tuae res quam florentissimae, et illorum perinde sint florentissimae; hoc est, utriusque vestrum ex aequo. Ita sensus est apertissimus, et sequentia egregie convenient tantumὑπάρχοι in optativo scribendum erit. Musculus certe legit ὑπάρχοι; sic enim vertit: Cedat igitur id tibi optime et illis similiter: et tibi inquam et illis. In codice Fuk. legitur ὅτι σοί, sine illa voce κἀκείνω.
 
 
-[0550D] {#pl.8.0550d}
+[550D] {#pl.8.550d}
 Πατέρα Θεὸν. In Theodorito ac Nicephoro legiturπρᾶον, ἵλεω τε καὶ εὐμενῆ. Nec aliter legit Epiphanius scholasticus, ut ex versione ejus apparet. The Latin and Greek versions of the following work are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne.
 
 
-[0551D] {#pl.8.0551d}
+[551D] {#pl.8.551d}
 Τοῦ πάσχα ἀντιλογίαν. Scribendum est αἰτιολογίαν, quemadmodum etiam in libro Moraei ad marginem emendatum inveni, quod confirmant sequentia. Subdit enim: Καὶ γένεσιν, λυσιτελῆ τε καὶ ἐπίπονον τελεσιουργίαν. Certe γένεσις de origine controversiae dici non potest. Melius itaque γένεσιν vertas institutionem. Τελεσιουργία vero est consummatio festi Paschalis a Christo facta, qui suae resurrectionis miraculo verum Pascha Christianis instituit.
 
 
-[0552D] {#pl.8.0552d}
+[552D] {#pl.8.552d}
 Λόγοις εὐφραίνειν. Post has voces in codice Regio et in editione Rob. Stephani sequuntur haec verba:κἂν τὰ μάλιστα τῶν καλῶν ἔργων, etc. Sed Scaliger, Bongarsius, aliique hunc locum nescio ex quibus codicibus suppleverunt. Idem quoque supplementum in Fuk. et Moraei libro reperi, et quidem aliquanto emendatius quam in editione Genevensi, Primum enim in eo legitur: οἵς ἀντετράφθαι σαυτὸν ὁμολογεῖς. Scribendum tamen est ἀνατετράφθαι, velἐντετράφθαι.
 
 
-[0553D] {#pl.8.0553d}
+[553D] {#pl.8.553d}
 Καὶ τὸν εἰς τὴν. Post haec verba in libro Moraei vacuum spatium relinquitur. Deest certe vocabulumῥωμαϊκὴν. Locus itaque supplendus est hoc modo:τὸν εἰς τὴν ῥωμαϊκὴν τοὺς σοὺς πόνους μεταῤῥυθμίσοντα γλῶτταν. vel potius εἰς τὴν ῥωμαίαν, ut loquitur Eusebius supra cap. 32 Certe in codice Fuk. legiturεἰς τὴν ῥωμ . . . τοὺς σοὺς πόνους μεταρυθμίζοντα.
 Ἢ τοσαύτη πεποίθησις. Audaciam intelligit ejus qui librum Eusebii de Pascha interpretatus fuerat jussu Constantini; vel certe πεποίθησις est opinio ac judicium ipsius imperatoris. Interpres quidem fiduciam ipsius Eusebii intellexit, quod hic convenire nullomodo potest. Omnino πεποίθησις hic aliter sumi non potest quam pro judicio et persuasione tam ipsius Constantini, quam reliquorum hominum, qui Eusebii opusculum de Pascha in Latinam linguam jussu Constantini conversum magnopere laudabant. Haec, inquit, tanta omnium opinio satis ostendit non indignum tibi obtigisse interpretem. Porro voces illae τῶν συγγραμμάτων duplici modo construi possunt, aut cum adjectivo ἀνάξιον, aut cum vocabulo πεποίθησις.
 
 
-[0554D] {#pl.8.0554d}
+[554D] {#pl.8.554d}
 Διοικήσεως καθολικὸν. Hoc loco διοίκησις dioecesim Orientis significat. Sic autem veteres Romani vocabant certum numerum provinciarum, quae simul collectae parebant Vicario praefecturae Praetorianae. Nam Praefectus quidem Praetorio sub dispositione sua plures habebat dioeceses; Vicarii autem singulas. Porro haec vox eo sensu usurpari coepta est circa tempora Constantini, ut dicimus tum ex ejusdem Constantini Epistolis supra relatis, tum ex legibus aliquot codicis Theodosiani. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. (1) Ita Reg. Editi vero, μελῆσαι male. (2) Reg. διαφυλάξει. (3) Ita Reg. Editi autem ἐπιστέλλεσθαι minus recte. (4) Reg. βρευίον, id est Catalogum. S. P. Benedictus Regulae, c. 32: Ex quibus Abbas breve teneat, id est, Catalogum. Infra item βρευίον in eodem ms. communius tamen scribitur βρεβίον. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. (1) Scilicet epistolam in qua Ischyras, Athanasio scribens, suas de eo calumnias retractabat, imo et excusare conabatur ut pote violenter sibi ab inimicis sancti viri elicitas. The Latin and Greek versions of the following letter are printed in parallel in Migne.

@@ -1,17 +1,17 @@
 ---
-id: pl.151.4945
-sigla: pl.151.excerpt
+id: pl.151.4945.la
+work: pl.151.4945
 title: "Excerpt"
-work: "Excerpt"
 creator: "Fulk of Anjou"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4945.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Excerpt
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Fulk of Anjou  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Excerptum
 EXCERPTUM EX LIBRO FULCONIS COMITIS ANDEGAVENSIS Quo generis sui originem, et majorum ac proprias res gestas describit. (Apud Acherium, Spicil. t. X, p. 393.)

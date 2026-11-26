@@ -1,17 +1,17 @@
 ---
-id: pl.173.8423
-sigla: pl.173.diplomas-and-donations
+id: pl.173.8423.la
+work: pl.173.8423
 title: "Diplomas and donations"
-work: "Diplomas and donations"
 creator: "Stephen of Paris"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173–1428C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8423.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Diplomas and donations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Stephen of Paris  
 **Series**: PL 173  
 **Columns**: 173–1428C  
-
 [173] {#pl.173.173}
 Diplomata et donationes
 STEPHANI DIPLOMATA ET DONATIONES.

@@ -1,17 +1,17 @@
 ---
-id: pl.142.1119
-sigla: pl.142.sens-epitaphs
+id: pl.142.1119.la
+work: pl.142.1119
 title: "Sens epitaphs"
-work: "Sens epitaphs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1119.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Sens epitaphs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Uncertain author  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Epitaphia Senonensia
 EPITAPHIA SENONENSIA.
@@ -35,7 +34,7 @@ Artus almiflui conduntur hic tumulati Praesulis Egilis, quem capit aula poli.
 ### EPITAPHIUM ANSEGISI ARCHIEPISCOPI.
 
 
-[0829A] {#pl.142.0829a}
+[829A] {#pl.142.829a}
 EPITAPHIUM ANSEGISI ARCHIEPISCOPI 1 .
 Anseisus Senonum praesul hic clausus habetur. Judicio Christi surget et ipse sui. Galliarum primax ( ita heic. cod. ) papa Joanne levatus, Egregiis meritis hoc fieri meruit. Hic Karolum regem Romanis imperatorem Constituit, Francis principibus placuit. Gregorii papae secum caput adtulit istuc. Pacis amator, obit flebilis ipse piis.
 
@@ -46,14 +45,14 @@ Formosi coetus pastor, formosus et ipse, Heldemannus in hoc ecce jacet tumulo. M
 ### EPITAPHIUM ANSTASII EPISCOPI. ( Obiit an. 977.)
 
 
-[0829B] {#pl.142.0829b}
+[829B] {#pl.142.829b}
 EPITAPHIUM ANSTASII EPISCOPI. ( Obiit an. 977.)
 Pastor ovile Dei servans Anstasius olim, Pneuma locat superis, et recubat cinis hic. Extitit ipse pius, fortis pugnator, et almi Colloquio verbi, fultus amore Dei. Quidquid amat mundus, sprevit virtute benigna, Daviticus vates adfuit ore pio. Dum sexto bifrons idus januarius egit, Decidit. Unde, precor, parce, Deus, famulo.
 
 ### EPITAPHIUM SEVINI EPISCOPI. ( Obiit an. 995.)
 
 
-[0830A] {#pl.142.0830a}
+[830A] {#pl.142.830a}
 EPITAPHIUM SEVINI EPISCOPI. ( Obiit an. 995.)
 Hic humilis tumulus, merito cunctis venerandus, Sevini membra continet egregia. Angelicam cujus felix animam paradisus Pastorum sancto possidet in numero. Qui mitis sanctae pro relligionis honore Hac in sede sedens multa tulit patiens 3 ; Jamque senex factus migravit in astra locandus. Cui parcat, petimus, cunctipotens Dominus.
 
@@ -64,10 +63,10 @@ Gemma patrum, nec non diadema nitens monachorum Hoc tegitur tumulo funeris offic
 ### EPITAPHIUM DOMINI LUDOVICI COMITIS ET MONACHI.
 
 
-[0830B] {#pl.142.0830b}
+[830B] {#pl.142.830b}
 EPITAPHIUM DOMINI LUDOVICI COMITIS ET MONACHI.
 Regali de stirpe satus, tumulatus habetur, Consulis officio functus mundo Ludovicus, Quem genuit nobis monachum Alamannia gratis 5 .
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 In codice haec fit prisca adnotatio: Anno ab incarnatione Domini DCCCLXXXIII obiit Ansegisus archiepiscopus, totius Galliae et Germaniae papa secundus, feliciter VII kal. decemb. Consentit de anno obitus Mabillonius in Annal. Bened. ad hunc annum. Hic et sequentes dicuntur revera in codice episcopi non archiepiscopi. Sevini episcopi calamitatem quamdam narrat Mabillonius, in Annal. Bened. ad an 995. In marg. antiqua manu: Hic Sevint archiepiscopi fuit ex sorore nepos. Monasterium autem cui praefuit, fuit sancti Petri Vivi Senonensis, ut recentiore manu scribitur in margine. Obiit ann. 1015. De hoc Ludovico comite Alamannorum, et deinde monacho Senonensi, Mabill. op. cit. ad annum 1015, qui fuit Ludovici extremus.

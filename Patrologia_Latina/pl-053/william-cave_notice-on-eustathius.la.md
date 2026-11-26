@@ -1,17 +1,17 @@
 ---
-id: pl.053.3518
-sigla: pl.53.notice-on-eustathius
+id: pl.053.3518.la
+work: pl.053.3518
 title: "Notice on Eustathius"
-work: "Notice on Eustathius"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3518.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Notice on Eustathius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: William Cave  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Notitia
 NOTITIA.(Ex Cave.)

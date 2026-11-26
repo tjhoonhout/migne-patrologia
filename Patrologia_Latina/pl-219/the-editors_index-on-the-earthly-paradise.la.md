@@ -1,25 +1,24 @@
 ---
-id: pl.219.4045
-sigla: pl.219.index-on-the-earthly-paradise
+id: pl.219.4045.la
+work: pl.219.4045
 title: "Index on the earthly paradise"
-work: "Index on the earthly paradise"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0072"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–72"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4045.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the earthly paradise
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0072  
-
+**Columns**: 219–72  
 [219] {#pl.219.219}
 Index de paradiso terrestri
 XL. INDEX DE PARADISO TERRESTRI IN QUO, SEMOTA PECCATI ORIGINALIS QUAESTIONE, NOTATUR QUIDQUID PATRES SCRIPSERE DE HISTORIA EDEN A TRANSLATIONE IN ILLUM USQUE AD EJECTIONEM ADAMI, SEU, 1.) QUAE ANTE, 2.) QUAE PER, ET 3.) QUAE POST LAPSUM PRIMORUM PARENTUM IN EO PERACTA SUNT.
@@ -32,7 +31,7 @@ Tertullianus, I, 1277, 1302; II, 288 , 293, 599 , 665, 723, 725 , 883 , 900 , 90
 ### II.-- Per lapsum.
 
 
-[0068] {#pl.219.0068}
+[68] {#pl.219.68}
 II.-- Per lapsum.
 Sub hoc titulo agitur de Genes., cap. III, vers. 1 ad 9, seu de permissione et modo tentationis et seductionis ex parte diaboli erga Adamum et Evam (Deus enim dixerat, « morte moriemini, » Eva dixit, « ne forte moriamur; » novissime serpens dixit, « nequaquam moriemini, » ), quod mox Eva comedit de ligno vetito, jamque quod Adam per mulierem decipitur, pariterque comedit; tandemque de apertione oculorum, erubescentia, et ficulneis succinctoriis. Unde quod dum uterque divinitatis similitudinem appetunt, ceciderunt et munera immortalitatis perdiderun; quodque perdita charitate, mali inventi sunt, hoc est quod princeps vitiorum, dum eos vicit, ad Dei imaginem factos, pudicitia armatos, temperantia compositos, illis donis ac tantis bonis exspoliavit, pariterque peremit . . .
 Tertullianus, I. 405, 406, 1256, 1257; II, 314 , 904 .--Novatianus, III, 888.--S. Cyprianus, IV, 496 , 629 , 630 , 634 , 653 .--S. Victorinus, V, 313 .--Magnes, V, 346 --Lactantius, VI, 323 , 756 , 932 , 933 , 955 .--Victorinus, VIII, 1289 .--S. Hilarius, IX, 302, 807 , 808 , 929 , 930 , 931 , 960 , 967 .--S. Zeno, XI, 227 , 314, 340, 348 , 352 .--Firm. Maternos, XII, 1037 , 1038 , 1039.--S. Ambrosius, XIV, 300 , 301 , 302 , 303 , 304 , 305 , 306 , 307 , 308 , 701 , 792 , 825 , 842 , 922 , 954 , 1040 ; XV, 1358 , 1371 , 1421 , 1422 , 1468 , 1630 , 1631 , 1646 , 1718 ; XVI, 310 , 398 , 522 , 1152 , 1153 , 1154 .--Juveneus, XIX, 348 .--Fallonia Proba, XIX, 806 , 807 .--Sulpicius Severus, XX, 95 , 232 .--S. Gaudentius, XX, 951, 952, 976.--Rufinus, XXI, 1140 .--S. Hieronymus, XXIII, 940 , 942 ; XXVI, 535 , 751 , 1064 .--S. Augustinus, XXXII, 607 , 649 ; XXXIII, 141 ; XXXIV, 206 , 207 , 208 , 209 , 213 , 380 , 382 , 385 , 429 , 443 , 445 , 446 , 487 ; XXXVII, 1008, 1383; XXXVIII, 161 ; XL, 333 ; XLII, 613 , 614 , 616 , 617 ; XLIV, 171 , 183 , 258 , 260 , 271 , 433 , 471 ; XLV, 1144 , 1179 , 1271 , 1274 , 1496 , 1553, 1554 , 1555 .--Marius Mercator, XLVIII, 115 , 116 , 117 .--Cassianus, XLIX, 632 , 633, 736 , 737.--S. Eucherius, L, 910 , 911, 912.--S. Prosper, LI, 237, 238 , 239 , 735 .--S. Petrus Chrysologus, LII, 193, 225, 247, 410, 424 .--S. Leo Magnus, LIV, 211 .--S. Maximus Taurinens., LVII, 254 .--Gennadius, LVIII, 985 .--S. Avitus, LIX, 330 , 332, 335, 338 .--Prudentius, LIX, 805 , 857 , 858 .--Amoenus. LXI, 1075 .--S Paulinus Nolan., LXI, 441.--M. Claud. Victor, LXI, 938.--Eugyppius, LXII, 607 , 642 , 643 .--S. Fulgentius, LXV, 668 , 669 .--Dionysius Exignus, LXVII, 381.--Primasius, LXVIII, 440, 441.--Cassiodorus, LXX, 29 , 1017 .--S. Gregorius Turonens., LXXI, 163 .--S. Gregorius Magn., LXXV, 664 , 670 , 861 , 907 , 979 ; LXVI, 96, 230 , 231 , 487, 1136; LXXVII, 317 , 741 , 806, 893 , 894 ; LXXIX, 21 , 131 , 132 , 346 , 347 , 607 , 608 , 614 , 646 .--S. Paterius, LXXIX, 690 , 691 .--Taio, LXXX, 754 , 755 , 917 --S. Isidorus Hispalens., LXXXIII, 131 , 1236 .--Pirminius, LXXXIX, 1031 .--Ven. Beda, XCI, 51 , 52 , 53 , 54 , 55 ,, 209, 210 , 211, 269 , 271 , 273 , 277, 278; XCIII, 229 , 230 , 231 , 232 , 273 , 274 , 275 .--S. Hildefonsus, XCVI, 114 .--S. Paulinus Aquileiens., XCIX, 291 .--Alcuinus, C, 522 , 523 .--Smaragdus, CII, 123.--Sedulius Scotus, CIII, 67 .--Claudius Taurinens., CIV, 880 .--Halitgarius, CV, 659 .--Rabanus Maur., CVII, 486 , 491 ; CVIII, 921 , 1148 ; CXI, 233 .--Walafridus Strab., CXIII, 89 , 90 , 91 .--Angelomus, CXV, 134 , 135 , 136 , 137 , 138 , 139 --Haymo, CXVII, 93 .--Lupus Servatus, CXIX, 625.--Paschasius Rodbertus, CXX, 196 , 218 , 299, 404, 419 , 421.--Hincmarus Remens., CXXV, 196, 209 , 429 , 444.--S. Remigius Antissiodorens., CXXXI, 64 , 65 , 805.--S. Odo, CXXXIII, 123, 545 .--Atto Vercellens, CXXXIV, 143 .--S. Bruno Herbipolens., CXLII, 375 .--S. Odilo, 1007 .--Othlonus, CXLVI, 65 .--Lanfrancus Cantuar., CL, 205 .--S. Bruno Carthusian., CLII, 152 , 641.--Lanfrancus, CL, 350 .--S. Bruno Carthus., CLII, 750 --Radulphus Ardens, CLV, 1828.--Guibertus, CLVI, 73 , 74 , 75 , 99 , 100 .--Goffridus, CLVII, 256, 257.--S. Bruno Signiacens., CLXIV, 166 , 167 , 981 .--Rupertus, CLXVIII, 286, 287, 1550 .--Hildebertus, CLXXI, 345 , 997 , 998 .--Honorius Augustodunens., CLXXII, 1117 .--Godefridus, CLXXIV, 278 , 361 .--Hugo de S. Victore, CLXXV, 39, 40, 41 , 164 , 597 ; CLXXVI, 287 , 288 , 289 , 290 ; CLXXVII, 520 .--Petrus Abaelardus, CLXXVIII, 782, 783 , 1421 .--S. Bernardus, CLXXXII, 876 ; CLXXXIV, 800 .--Zacharias, CLXXXVI, 319 .--Robertus Pullus, CLXXXVI, 755 .--Ernaldus, CLXXXIX, 1540 , 1541 , 1542 , 1543, 1544, 1545, 1546 , 1547, 1548 .--Petrus Lombardus, CXCI, 295 , 1388 .--Magister Bandinus, CXCII, 1048 .--Hugo Rothomagens., CXCII, 1306 , 1307 .--Gerhohus, CXCIII, 506 , 869 , 870 , 936 , 972 , 1196 , 1259 .--Sancta Hildegardis, CXCVII, 748 .--Adamus Scotus, CXCVIII, 246 .--Petrus Comestor, CXCVIII, 1670 , 1671 .--Petrus Cellens., CCII, 769 , 996 .--Philippus de Harveng, CCIII, 584 , 595 , 644 , 1167 .--Petrus Cantor., CCV, 52 .--Thomas Cisterciens., CCVI, 691.--Petrus Pictaviens., CCXI, 962 , 1011 .
@@ -40,13 +39,13 @@ Tertullianus, I. 405, 406, 1256, 1257; II, 314 , 904 .--Novatianus, III, 888.--S
 ### III.-- Post lapsum.
 
 
-[0069] {#pl.219.0069}
+[69] {#pl.219.69}
 III.-- Post lapsum.
 Datur explicatio vers. 8-24 cap. III Genes, seu de Dei ambulatione in paradiso et interrogationibus ad Adamum et Evam, et istorum confessione et excusatione, de maledictione serpentis et Salvatoris promissione; de poenis Adamo et Evae inflictis; de tunicis pelliceis, et ejectione e paradiso; de cherubim flammeoque gladio.
 Tertullianus, I, 520, 1188, 1257; II, 286, 314 , 315 , 745 , 833 .--Novatianus, III, 888, 889 , 893, 898 , 955.--S. Cyprianus, IV, 461 , 629 , 630 , 753, 762.--Magnes, V, 346 ,--Lactantius, VI, 323 , 324 , 325 , 756 , 757 , 933 , 934 .--S. Hilarius. IX, 302, 318 , 319 , 440 , 479 , 484 , 609 , 618 , 648 , 749 , 839 , 841 , 930 , 931 .--S. Zeno, XI, 314, 318 .--Firm. Maternus. XII, 1037 , 1038 --S. Philastrius, XII, 1114 , 1115 , 1238, 1239 .--S. Ambrosius, XIV, 275 , 301 , 306 , 308 , 314 , 321 , 701 , 825 , 842 , 939 , 947 , 965 , 977 , 1124 , 1158 , 1150 ; XV, 1201 , 1202 , 1206 , 1228 , 1241 , 1304 , 1325 , 1358 . 1457 , 1458 , 1476 , 1484 , 1487 , 1614 , 1718 , 1712 ; XVI, 311 , 521 , 522 , 1143 , 1154 , 1252 .--Juvencus, XIX, 349 .--Coel. Sedulius, XIX, 600 .--Faltonia Proba, XIX, 807 , 808 .--Sulpicius Sever., XX, 95 , 232 .--S. Gaudentius, XX, 832.--Rufinus, XXI, 1140 , 1141 .--S. Hieronymus, XXII, 400 , 406 , 659 , 732 ; XXIII, 714, 943 ; XXV, 697; XXVI, 635 , 751 , 1064 ; XXX, 85 .--S. Augustinus, XXXII, 601 , 605 ; XXXIV, 201 , 203 , 205 , 208 , 212 , 214 , 218 , 353 , 354 , 379 , 384 , 385 , 392 420 , 435 , 447 , 449 , 450 , 451 , 453 , 487 ; XXXV, 1613 , 2039 , 2040 ; XXXVI, 896 ; XXXVII, 1341, 1386, XL, 201 , 211 , 281 , 332 , 355 , 379 , 387 , 396 , 422 , 423 , 450 ; XLI, 367 , 386 , 420 , 422 , 423 ; XLII, 124 , 125; XLIV, 183 , 417 ; XLV, 1070 , 1384 , 1442 .--Mar. Mercator, XLVIII, 199 , 311 , 312 , 313 , 314 .--S. Eucherius, L, 912 , 913 , 914 , 915 , 916 .--S. Petrus Chrysologus, LII, 225, 277, 409, 478, 479 , 576.--S. Salvianus, LIII, 37 .--S. Maximus Taurinens., LVII, 349 , 360 , 447, 575 .--Prudentius, LIX, 806 , 858 , 859 , 860 .--M. C. Victor, LXI, 338 , 339 .--S. Paulinus Nolan., LXI, 643, 647.--Amoenus, LXI, 1075 .--Eugyppius, LXII, 650 , 654 .--Boetius, LXIV, 1353 .--S. Fulgentius, LXV, 447 , 455 , 456 , 478 , 479, 503 , 606 , 728 , 729 .--Primasius, LXVIII, 440.--Cassiodorus, LXX, 479 , 860 , 1013 , 1017 , 1324 .--S. Gregorius Turonens., LXXI, 164 .--Vitae Patr., LXXIII, 581 .--S. Gregorius Magn., LXXV, 661 . 664 , 979 ; LXXVI, 231, 314, 364, 365, 404, 495, 553, 557, 707, 708, 719, 765, 766, 767, 775; LXXVII, 317 , 741 , 806, 893 , 894 ; LXXIX, 559 , 568 , 569 , 606 .--S. Paterius, LXXIX, 691 , 692 , 693 , 694 , 695 .--Taio, LXXX, 754 , 755 .--S. Isidorus Hispalens., LXXXIII, 99 , 131 , 1236 .--Pirminius, LXXXIX, 1031 .--Ven. Beda, XCI, 56 , 57 , 58 , 59 , 60 , 61 , 62 , 213 , 214 , 215 , 280, 285 ; XCIII, 232 , 233 , 234 , 280 , 281 , 283 , 285 --S Hildefons, XCVI, 114 .--Alcuinus, C, 523 , 524 , 525, 777, 831 .--Freculphus, CVI, 922 .--Rabanus Maur,, CVII, 492 , 493 , 494 , 495 , 496 , 497 , 498 , 499 , 500 , 501 ; CVIII. 367 , 427, 530; CIX, 716 ; CXI, 31 , 99 , 161 , 234 , 235 , 334 ; CXII, 296, 461.--Walafridus Strab., CXIII, 92 , 93 , 94 , 95 , 96 , 97 .--Angelomus, CXV, 140 , 141 , 142 , 143 , 144 , 145 , 146 .--Haymo, CXVIII, 442 , 629 .--Florus, CXIX, 127 .--Lupus Servatus, CXIX, 602 , 625.--Paschasius Radbert. CXX, 120 , 299, 404, 419 .--Ratramnus, CXXI, 85 .--Alvarus Cordubens., CXXI, 460 .--Joannes Scotus, CXXII, 849 , 850, 851, 852 , 853, 854 .--Hincmarus Rhemens., CXXV, 209 .--S. Remigius Antissiodorens., CXXXI, 65 , 66 , 67 , 68 .--S. Odo, CXXXIII, 123, 400 .--Atto Vercellens., CXXXIV, 400 .--Ratherius, CXXXVI, 195 .--S. Bruno Herbipolens., CXLII, 268 , 287 , 512 .--Lanfrancus Cantuariens., CL, 205 .--S. Bruno Carthusian., CLII, 625 , 1331 .--Guibertus, CLVI, 73 , 74 , 75 , 76 , 77 , 78 , 79 .--Goffridus Vindocinens., CLVII, 256.--Vernerus, CLVII, 938 .--S. Anselmus Cantuariens., CLVIII, 395 .--Callistus II pap., CLXIII, 1378.--S. Bruno Signiacens., CLXIV, 168 , 169 , 170 , 171 ; CLXV, 879 .--Franco, CLXVI, 729.--Rupertus, CLXVII, 300 , 301 , 302 , 303 ; CLXVIII, 1550 .--Hildebertus, CLXXI, 344.--Honorius Augustodunens., CLXXII, 1119 , 1120 .--Hugo de S. Victore, CLXXV, 42, 43, 597 , 723 .--Petrus Abaelardus, CLXXVIII, 783 , 784 , 1421 .--S. Bernardus, CLXXXII, 460 ; CLXXXIII, 166 , 167 , 266 , 268 , 386 , 429 , 441 , 458 , 460 , 508 ; CLXXXIV, 183 , 184 , 696 , 799 .--Zacharias, CLXXXVI, 169.--Robertus Pullus, CLXXXVI, 753 .--Petrus Venerab., CLXXXIX, 121, 371 , 692, 973 .--Ernaldus, CLXXXIX, 1545, 1546 , 1547, 1548 , 1549.--Petrus Lombardus, CXCI, 295 , 391 , 1313 .--Hugo Rothomagens, CXCII, 719 .--M Bandinus, CXCII, 1049 , 1050 .--Gerhohus, CXCIII, 265 , 601 , 604 , 869 , 1137 , 1259 .--S. Hildegard., CXCVII, 914 .--Adamus Scotus, CXCVIII, 246 , 586 .--Petrus Comestor, CXCVIII, 1073 , 1074 , 1075 .--Petrus Cellens., CCII, 983 .--Philippus de Harveng, CCIII, 19, 593 , 594 , 595 , 622 , 1167 .--Thomas Cisterciens., CCVI, 691.--Petrus Pictaviens., 962 , 966 , 1011 .
 
 
-[0070] {#pl.219.0070}
+[70] {#pl.219.70}
 Cum ex citatis Patribus, quidam has quaestiones specialiter tractarunt et velut ex professo: conveniens nobis videtur eorum opera hic consignare ad abundantiam utilitatis et notionis.
 Lactantius.--De priorum parentum culpa et poena, VI, 319 - 325 .
 Jos. Issaeus.--Notae in Adamum et Evam ex doctrina Lactantii, VI, 931 - 933 .
@@ -58,7 +57,7 @@ Gennadius.--De ecclesiasticis dogmatibus, LVIII, 985 - 986 .
 S. Avitus.--Poema de initio mundi, LIX, 327- 330 ,
 
 
-[0071] {#pl.219.0071}
+[71] {#pl.219.71}
 Prudentius.--Cathemerinon, LIX, 826 , vers. 113, et Hamartigenia, 1071 , vers. 856 - 860 .
 S. Gregorius Turonens.--Historia ecclesiastica, LXXI, 163 - 164 .
 S. Paterius.--Expositio in Vet. Testam., LXXIX, 687 - 696 .
@@ -71,7 +70,7 @@ Walafridus Strabus.--Glossa ordinaria, CXIII, 86 - 98 .
 Joannes Scotus.--De divisione naturae, CXXII, 834-866.
 
 
-[0072] {#pl.219.0072}
+[72] {#pl.219.72}
 Remigius Antissiodorens.--Commentarium in Genes., CXXXI, 60 - 68 .
 Guibertus.--Morales in Genes., CLVI, 63 - 78 .
 Rupertus.--De Genes., CLVII, 276 - 318 .

@@ -1,17 +1,17 @@
 ---
-id: pl.087.2707
-sigla: pl.87.verses
+id: pl.087.2707.la
+work: pl.087.2707
 title: "Verses"
-work: "Verses"
 creator: "Ouen of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2707.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Verses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Ouen of Rouen  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Versus
 VERSUS SANCTI AUDOENI DE SANCTIS MENARDO ET GILDARDO.

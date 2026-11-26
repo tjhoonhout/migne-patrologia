@@ -1,17 +1,17 @@
 ---
-id: pl.149.6339
-sigla: pl.149.preface
+id: pl.149.6339.la
+work: pl.149.6339
 title: "Preface"
-work: "Preface"
 creator: "Gottfried Wilhelm Leibniz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1026D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6339.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Gottfried Wilhelm Leibniz  
 **Series**: PL 149  
 **Columns**: 149–1026D  
-
 [149] {#pl.149.149}
 Praefatio
 GODEFRIDI GUILLELMI LEIBNITII PRAEFATIO In sua Introductione ad Collectionem scriptorum Historiae Brunsvicensi inservientium, numero XXXIX.

@@ -1,17 +1,17 @@
 ---
-id: pl.184.7109
-sigla: pl.184.on-the-feast-of-st-nicholas-of-myra
+id: pl.184.7109.la
+work: pl.184.7109
 title: "On the Feast of St. Nicholas of Myra"
-work: "On the Feast of St. Nicholas of Myra"
 creator: "Nicholas of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7109.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Feast of St. Nicholas of Myra
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Nicholas of Clairvaux  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 In festo S. Nicolai Myrensis
 EJUSDEM NICOLAI SERMO IN FESTO S. NICOLAI MYRENSIS EPISCOPI.
@@ -60,5 +59,5 @@ Homo quidam nobilis abiit in regionem longinquam accipere sibi regnum (Luc. XIX,
 10. Supplicemus igitur confessori, ut Redemptori nostro, amico suo, pro nobis hodie supplicare dignetur, qui est Deus benedictus in saecula. Amen.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Confer. cum sermone 40 De diversis.

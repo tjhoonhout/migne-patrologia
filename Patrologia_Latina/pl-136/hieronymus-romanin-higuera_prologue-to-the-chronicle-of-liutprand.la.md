@@ -1,17 +1,17 @@
 ---
-id: pl.136.5699
-sigla: pl.136.prologue-to-the-chronicle-of-liutprand
+id: pl.136.5699.la
+work: pl.136.5699
 title: "Prologue to the Chronicle of Liutprand"
-work: "Prologue to the Chronicle of Liutprand"
 creator: "Hieronymus Romanin Higuera"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5699.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Prologue to the Chronicle of Liutprand
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Hieronymus Romanin Higuera  
 **Series**: PL 136  
 **Columns**: 136  
-
 [136] {#pl.136.136}
 Prologus in Chronicon Liutprandi
 PROLOGUS P. HIERONYMI DE LA HIGUERA IN CHRONICON LIUTPRANDI.(Apud Reuberum, Collect. vet. script. Antwerp. 1640.)

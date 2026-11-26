@@ -1,17 +1,17 @@
 ---
-id: pl.141.774
-sigla: pl.141.appendix
+id: pl.141.774.la
+work: pl.141.774
 title: "Appendix"
-work: "Appendix"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/774.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Appendix
 APPENDIX.
@@ -45,5 +44,5 @@ Postremum miraculum editionis Lipsianae, vitae brevioris.
 52. Anno Domini 1338 civitas Pataviensis per episcopum Pataviensem 3 , cum multa armatorum militia, circumvallata sic arctabatur, quod populus in ea desperatus de salute, hostibus suis se tradere volebat. Contigit autem ut unus inter eos in sancto Godehardo specialem gerens fiduciam, et inter majores civitatis residens, diceret: « Audivimus multa pietatis insignia et salutaris auxilii augmenta non modica, quomodo sanctus Godehardus de hac nostra ortus terra, imo de hac nostra dioecesi, multis astitit tribulatis, et consolationem ab eo receperunt, ut multis est notissimum. Expedit ergo ut et nos ipsius adjutorium imploremus, petentes devotione supplici ut clementer nobis assistat, et iram Dei, per quam meruimus hanc calamitatem, a nobis avertat. » Placuit omnibus verbum senis, ejusque omnes favent hortamento, et votum fecerunt unanimiter se missuros aliquot de civibus cum oblationibus, petentes ut eis in necessitatibus suis citius subveniret. Quo voto emisso, mira celeritate se invenerunt consolatos. Nam generosus princeps dux Bavariae 4 veniens, negotium intercepit, et inter episcopum Pataviensem et cives dictae civitatis ab eo obsessae treugas constituit amicabiles. Sicque praesul abscessit, et civitas pace gaudebat insperata. Sed et medio tempore dictus dux Bavariae pacem inter episcopum et civitatem incoeptam confirmavit, et consolationem hominibus utriusque sexus condonavit. Cives autem dictae civitatis suos, ut voverant, ad sepulcrum miserunt sancti Godehardi cum votivis oblationibus, omnibus ibidem narrantes qualiter suffragiis sancti Godehardi de tribulatione maxima subito fuerint liberati.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Henricus I comes de Molenarck sancto Engelberto successit anno 1225 ad annos 12, qui potius hic designari videtur quam Henricus II de Wirnemberg anno 1306 ordinatus. Quod miraculum infra num. 51 relatum, Caesarii Heisterbachensis aetate patratum sit. Idem miraculum refertur a Caesario libro VIII. Miraculorum, cap. 77. Albertus Saxoniae dux occupatam Patavii sedem militari more magis, quam ut ecclesiasticum deceret, administravit. Ludovicus, uti Henschenio videtur, Ludovici Bavari filius, qui, patre imperium ambiente, Bavariae ducis titulum promereri potuit, etiam marchio Brandeburgicus appellatus est.

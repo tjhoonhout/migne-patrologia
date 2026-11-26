@@ -1,17 +1,17 @@
 ---
-id: pl.116.3879
-sigla: pl.116.letter-to-halitgar
+id: pl.116.3879.la
+work: pl.116.3879
 title: "Letter to Halitgar"
-work: "Letter to Halitgar"
 creator: "Ebbo of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 116"
+authority-type: father
+edition: "PL 116"
 columns: "116"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3879.xml)"
 status: current
-anchors: "sigla.reference — {#pl.116.colN}"
+anchors: "migne-column — {#pl.116.colN}"
 ---
 
 # Letter to Halitgar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.116.colN}"
 **Author**: Ebbo of Reims  
 **Series**: PL 116  
 **Columns**: 116  
-
 [116] {#pl.116.116}
 Epistola ad Halitgarium
 EPISTOLA EBBONIS AD HALITGARIUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.178.1271
-sigla: pl.178.index-of-authors
+id: pl.178.1271.la
+work: pl.178.1271
 title: "Index of Authors"
-work: "Index of Authors"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178–1886"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1271.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Index of Authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Uncertain author  
 **Series**: PL 178  
 **Columns**: 178–1886  
-
 [178] {#pl.178.178}
 Index auctorum
 INDEX AUCTORUM QUI IN OPERIBUS ABAELARDI CITANTUR. ( Revocatur Lector ad numerales notas columnarum nostrae editionis. )

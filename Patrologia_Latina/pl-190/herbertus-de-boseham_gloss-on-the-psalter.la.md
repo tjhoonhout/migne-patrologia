@@ -1,17 +1,17 @@
 ---
-id: pl.190.5533
-sigla: pl.190.gloss-on-the-psalter
+id: pl.190.5533.la
+work: pl.190.5533
 title: "Gloss on the Psalter"
-work: "Gloss on the Psalter"
 creator: "Herbertus de Boseham"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1475A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5533.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Gloss on the Psalter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Herbertus de Boseham  
 **Series**: PL 190  
 **Columns**: 190–1475A  
-
 [190] {#pl.190.190}
 Glossa in Psalterium
 GLOSSA IN PSALTERIUM.

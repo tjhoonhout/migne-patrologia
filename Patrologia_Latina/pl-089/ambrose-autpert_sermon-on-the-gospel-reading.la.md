@@ -1,17 +1,17 @@
 ---
-id: pl.089.330
-sigla: pl.89.sermon-on-the-gospel-reading
+id: pl.089.330.la
+work: pl.089.330
 title: "Sermon on the Gospel Reading"
-work: "Sermon on the Gospel Reading"
 creator: "Ambrose Autpert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89–1304C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/330.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Sermon on the Gospel Reading
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Ambrose Autpert  
 **Series**: PL 89  
 **Columns**: 89–1304C  
-
 [89] {#pl.89.89}
 Sermo de lectione evangelica
 SERMO DE LECTIONE EVANGELICA, EDITUS A DOMINO AUBERTO PRESBYTERO ATQUE ABBATE, IN PURIFICATIONE S. MARIAE.(Ex duobus Mss., uno S. Germani a Pratis, altero Floriacensi, apud Martene ampliss. Coll. t. IX.)

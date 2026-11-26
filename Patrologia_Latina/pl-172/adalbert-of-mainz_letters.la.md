@@ -1,17 +1,17 @@
 ---
-id: pl.172.42
-sigla: pl.172.letters
+id: pl.172.42.la
+work: pl.172.42
 title: "Letters"
-work: "Letters"
 creator: "Adalbert of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/42.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Adalbert of Mainz  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Epistolae
 ADALBERTI EPISTOLAE.
@@ -59,5 +58,5 @@ Ad Dei misericordia Moguntinensis Ecclesiae archiepiscopus et apostolicae sedis 
 Cognoscentes poenitentiam tuam . . . ac Dei misericordia, ut opus bonum quod in te coepit, indeclinabiliter conservare et consummare per ipsius gratiam studeas, de caetero fideliter in obedientia sanctae matris Ecclesiae perseverans, ex consilio et dispensatione fratrum nostrorum, in quorum conspectu de tua causa deliberavimus, infirmitati tuae indulgendum esse decrevimus, et pro temporis necessitate et propagandorum in Ecclesia tua fidelium Christi salute, episcopalis officii administrationem tibi concedimus, in quo domni nostri beatae memoriae papae Paschalis universalis Ecclesiae pontificis auctoritatem sequentes, et nihil novi tanquam ex nobis in Ecclesia Dei statuentes, quae tecum egit, et in quibus te restituit, rata habemus, et sub testimonio fratrum nostrorum episcoporum Coloniensis, Bavembergensis, Corbeiensisque abbatis facta praecipimus, ut apud te permaneant, sine malevolorum ac detractorum injuriosa calumnia. Vobis autem omnibus charissimis dominis et fratribus nostris in Christo et propter Christum monendo praecipimus, praecipiendo monemus, ut amodo cum episcopo vestro, et ipse vobiscum, unum sapiatis, invicem diligatis, quatenus in die messis illius ad aream Dominicam manipulos justitiae reportare valeatis. Tibi autem fratri in Christi visceribus amplectendo, fraternae charitatis affectu consulimus, et auctoritate Dei et B. Petri et nostra injungimus, ut fratres tuos paterna compassione nutrias, amplectaris, foveas, si qui infirmi et imbecilliores erunt, debita eis pietate condescendas, sicque tibi commissis ovibus studeas providere, ut in die Domini illud fidelium servorum Euge ovanter merearis audire. Omnes vos optamus in Domino valere, et fideliter perseverare in unitate sanctae matris Ecclesiae.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Mortuus est Reinhardus VI Nonas Martii anno Christi 1122, ordinationis suae XV, uti legitur in Chronico Halberstadiensi. Unde corrigendum est Chronicon Stederburgense, ubi obitus ejus ad annum 1124 consignatur. Filius erat Popponis comitis de Bankenburg, fratresque habuit duos, Conradum et Sigifredum, e quorum alterutro natus est Poppo secundus, comes de Blankenburg, vir crudelis et Corbeiae novae infensissimus. Odonem praepositum S. Sebastiani de Magdebur; de quo fusius in citato Chronico Halberstadiensi.

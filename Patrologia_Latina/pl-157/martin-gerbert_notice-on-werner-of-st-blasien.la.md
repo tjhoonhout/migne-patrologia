@@ -1,17 +1,17 @@
 ---
-id: pl.157.5130
-sigla: pl.157.notice-on-werner-of-st-blasien
+id: pl.157.5130.la
+work: pl.157.5130
 title: "Notice on Werner of St. Blasien"
-work: "Notice on Werner of St. Blasien"
 creator: "Martin Gerbert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5130.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Notice on Werner of St. Blasien
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Martin Gerbert  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Notitia
 NOTITIA(Dom GERBERT, Historia Nigrae Silvae. 1793, 4o, tom. I)

@@ -1,17 +1,17 @@
 ---
-id: pl.184.7108
-sigla: pl.184.on-the-feast-of-st-andrew
+id: pl.184.7108.la
+work: pl.184.7108
 title: "On the Feast of St. Andrew"
-work: "On the Feast of St. Andrew"
 creator: "Nicholas of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7108.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Feast of St. Andrew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Nicholas of Clairvaux  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 In festo S. Andreae
 NICOLAI CLARAE-VALLENSIS. SERMO IN FESTO SANCTI ANDREAE.
@@ -75,5 +74,5 @@ Corde creditur ad justitiam, ore autem fit confessio ad salutem (Rom. X, 10) .
 13. Sequitur: Qui credit in illum non confundetur. Credere Deo, est verbis ejus fidem adhibere. Credere Deum, est confiteri ubique esse. Credere in Deum, est omnem spem suam in illum dirigere. Deum et Deo credunt daemones: sed in illum non credunt, in quem qui credit non confundetur; quia spem suam non ponunt in illum. Ecce quantum potui, etsi non quantum volui, de confessionis disserui Sacramento. Sed sermonem in longum protraximus, finem loquendi pariter audiamus. Det nobis credere ad justitiam, ore confiteri ad salutem, et in se credere, Sponsus Ecclesiae, Filius Mariae, qui est Deus benedictus in saecula. Amen.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Confer. cum sermone 40 De diversis.

@@ -1,17 +1,17 @@
 ---
-id: pl.008.7233
-sigla: pl.8.sentences-or-canons
+id: pl.008.7233.la
+work: pl.008.7233
 title: "Sentences or Canons"
-work: "Sentences or Canons"
 creator: "Hosius of Corduba; Council of Sardica; Gentian Hervet"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7233.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Sentences or Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Hosius of Corduba; Council of Sardica; Gentian Hervet  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 Sententiae sive Canones
 OSII SENTENTIAE IN CONCILIO SARD. CENSI.(Conc. t. II, col. 625.)
@@ -108,7 +107,7 @@ VIII. Osius episcopus dixit: Hoc quoque consequens esse existimo, ut si in quacu
 IX. Osius episcopus dixit: Hoc quoque necessarium existimo, ut cum omni cura et diligentia examinetur, ut si quis ex foro sive dives, sive scholasticus, episcopus fieri dignus habeatur, non prius constituatur, quam lectoris et diaconi et presbyteri ministerium peregerit: ut in unoquoque gradu, si dignus existimatus fuerit, ad episcopatus fastigium per progressionem possit ascendere. Habebit autem uniuscujusque ordinis gradus non minimi scilicet temporis longitudinem, per quod et fides et morum probitas, et constantia, et moderatio possit cognosci: et ipse divino sacerdotio dignus existimatus, maximum honorem assequatur. Neque enim convenit, neque scientia et bona conversatio hoc recipit, ut temere et leviter ad id accedatur, ut episcopus, vel presbyter, vel diaconus prompte ac facile constituatur (I Tim. III) . Sic enim merito neophytus existimetur (I Tim. V) , quandoquidem et beatissimus Apostolus, qui fuit etiam doctor gentium, prohibuisse plane videtur, ne celeres fiant ordinationes. Longissimi enim temporis probatio et conversationem, et uniuscujusque mores non improbabiliter exprimere poterit. Omnes dixerunt ipsis placere, et omnino non oportere ea subvertere.
 
 
-[01324C] {#pl.8.01324c}
+[1324C] {#pl.8.1324c}
 θ'. Οσιος ἐπίσκοπος εἶπε· καὶ τοῦτο ἀναγκαῖον εἶναι νομίζω, ἱνα μετὰ πάσης ἀκριβείας καὶ ἐπιμελείας ἐξετάζοιτο, ὥστε ἐάν τις πλούσιος, ἢ σχολαστικὸς ἀπὸ τῆς ἀγορᾶς ἀξιοῖτο ἐπίσκοπος γίνεσθαι, μὴ προτέρον καθίστασθαι, ἐὰν μὴ καὶ ἀναγνώστου, πρεσβυτέρου ὑπηρεσίαν ἐκ τελέση· ἵνα καθ ἕκαστον βαθμὸν, ἐάν περ ἄξιος νομισθείη, εἰς τὴν ἁψίδα τῆς ἐπισκοπῆς κατὰ προκοπὴν διαβῆναι δυνηθείν. ἕξει δὲ ἑκάστου τάγματος ὁ βαθμὸς οὐκ ἐλαχίστου δηλονότι χρόνου μῆκος, δι οὗ ἡ πίστις αὐτοῦ, καὶ ἡ τῶν τρόπων καλοκἀγαθία, καὶ ἡ στεῤῥότης, καὶ ἡ ἐπιείκεια γνώριμος γενέσθαι συνήσεται· καὶ αὐτὸς ἄξιος τῆς θείας ἱερωσύνης, νομισθεὶς τῆς μεγίστης (al.ἀπολαύσει ) ἀπολαῦσαι τιμῆς. οὔτε γὰρ προσῆκόν ἐστιν, οὔτε ἡ ἐπιστήμη, οὔτε ἡ ἀγαθὴ ἀναστροφὴ ἐπιδέχεται, τολμηρῶς καὶ κούφως ἐπὶ τοῦτο ἰέναι, ὥστε ἢ ἐπίσκοπον, ἢ πρεσβύτερον, ἢ διάκονον προχείρως καθίστασθαι. οὔτε γὰρ ἂν εἰκότως νεόφυτος νομισθείη, ἐπειδὴ μάλιστα καὶ ὁ μακαριώτατος ἀπόστολος, ὃς καὶ τῶν ἐθνῶν γεγένηται διδάσκαλος, φαίνεται κωλύσας ταχείας γίνεσθαι τὰς καταστάσεις. τοῦ γὰρ μηκίστου χρόνου ἡ δοκιμασία τὴν ἀναστροφὴν καὶ τὴν ἑκάστου τρόπον οὐκ ἀπεικόντως ἐκτυποῦν δυνήσεται. ἅπαντες εἶπον ἀρέσκειν αὐτοῖς, καὶ κατάπαξ μὴ δεῖν ἀνατρέπειν ταῦτα.
 
 
@@ -148,11 +147,11 @@ XIII. Osius episcopus dixit: Quod autem me undequaque movet, reticere non debeo.
 XIV. Osius episcopus dixit: Hoc quoque omnes definiamus, ut si quis episcopus ex alia parochia velit alienum ministrum sine consensu proprii episcopi in aliquo gradu constituere, irrita et infirma ejusmodi constitutio existimetur. Si qui autem hoc sibi ipsis permiserint, a fratribus et coepiscopis et admoneri et corrigi debent. Omnes dixerunt: Hoc quoque decretum stet firmum et immobile.
 
 
-[1328A] {#pl.8.1328a}
+[1328A] {#pl.8.1328a.2}
 ιδ'. Ὅσιος ἒπίσκοπος εἶπε· Καὶ τοῦτο δὲ πάντες ὁρίσωμεν. ἵνα εἴ τις ἐπίσκοπος ἐξ ἑτέρας παροικίας βουληθῆ ἀλλότριον ὑπηρέτην, χωρὶς τῆς συγκαταθέσεως τοῦ ἰδίου ἐπισκόπου, εἴς τινα βαθμὸν καταστῆσαι, ἄκυρος καὶ ἀβέβαιος ἡ κατάστασις ἡ τοιαύτη νομίζοιτο. εἴ τινες δ ἂν τοῦτο ἑαυτοῖς ἐπιτρέψειαν, παρὰ τῶν ἀδελφῶν καὶ συν επισκόπων ἡμῶν καὶ ὑπομιμνήσκεσθαι καὶ διορθοῦσθαι ὀφείλουσιν. ἅπαντες εἰρήκασι· Καὶ οὗτος ὁ ὅρος στήτω (al. στηκέτω) ἀσάλευτος.
 
 
-[1327A] {#pl.8.1327a}
+[1327A] {#pl.8.1327a.2}
 XV. Osius episcopus dixit: Meae mediocritatis haec est sententia: quia quieti et patientes esse debemus, et perennem in omnes habere misericordiam, eos qui semel in clerum ecclesiasticum ab aliquibus fratribus nostris promoti sunt, si nolint redire ad eas, ad quas nominati sunt, ecclesias, deinceps non admitti: Eutychianum autem ne episcopi quidem sibi nomen usurpare; sed neque Musaeum ut episcopum existimari; si autem laicam communionem petiverint, non oportere eis denegari. Omnes dixerunt: Placet.
 
 
@@ -170,9 +169,9 @@ OSII CONCILIUM CORDUBENSE.( Conc. t. II, col. 91.)
 Quapropter Cordubae episcopus sanctissimus Osius synodum divinam et sanctam episcoporum sua in civitate convocans, divinitus expositam illustravit doctrinam, condemnans eosdem quos Sardicensis abdicaverat synodus, et quos ea absolverat recipiens.
 
 
-[1328B] {#pl.8.1328b}
+[1328B] {#pl.8.1328b.2}
 Διόπερ Κουρδούβης ἐπίσκοπος ὁ πανόσιος σύνοδον θείαν καὶ ἱερὰν ἐπισκόπων ἐν τῆ οἰκεία πόλει προσκαλεσάμενος, τὸ θεουργὸν ἐτράνωσε μάθημα· κατακρίνας οὓς ἡ Σαρδικὴ ἀπεκήρυξε σύνοδος· καὶ οὓς πάλιν ἐδικαίωσε προσδεξάμενος.
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 (1) for. quidam contraria sapiant. The Latin and Greek versions of the following work are printed in parallel in Migne. (2) Canones illos non secus atque Africanos latine fuisse primum editos docet Dionysius Exiguus in praefatione ad Stephanum, ep. Salonitanum.

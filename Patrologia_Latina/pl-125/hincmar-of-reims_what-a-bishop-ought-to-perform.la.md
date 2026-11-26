@@ -1,17 +1,17 @@
 ---
-id: pl.125.5812
-sigla: pl.125.what-a-bishop-ought-to-perform
+id: pl.125.5812.la
+work: pl.125.5812
 title: "What a Bishop Ought to Perform"
-work: "What a Bishop Ought to Perform"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5812.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # What a Bishop Ought to Perform
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Quae exsequi debeat episcopus
 XIV. QUAE EXSEQUI DEBEAT EPISCOPUS, ET QUA CURA TUERI RES ET FACULTATES ECCLESIASTICAS.(Apud Sirmond., ex codice Virdunensi.)

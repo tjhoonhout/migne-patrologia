@@ -1,17 +1,17 @@
 ---
-id: pl.172.5841
-sigla: pl.172.greater-ladder-of-heaven
+id: pl.172.5841.la
+work: pl.172.5841
 title: "Greater Ladder of Heaven"
-work: "Greater Ladder of Heaven"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1239A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5841.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Greater Ladder of Heaven
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1239A  
-
 [172] {#pl.172.172}
 Scala coeli major
 SCALA COELI MAJOR SEU DE ORDINE COGNOSCENDI DEUM IN CREATURIS DIALOGUS.Ex codice ms. inclytae carthusiae Gemnicensis in Austria eruit venerabilis D. P. Leopoldus Wydemann, ibidem bibliothecarius; edidit R. P. PEZIUS Thes. Anecdot. t. II, p. I, col. 155.)

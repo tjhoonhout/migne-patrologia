@@ -1,17 +1,17 @@
 ---
-id: pl.105.8472
-sigla: pl.105.letters
+id: pl.105.8472.la
+work: pl.105.8472
 title: "Letters"
-work: "Letters"
 creator: "Amalarius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8472.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Amalarius of Metz  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Epistolae
 SYMPHOSII AMALARII EPISTOLAE.(Apud Acherium, Spicilegii tomo III, pag. 330, et ex Marten. Ampl. Collect.)
@@ -123,5 +122,5 @@ EPISTOLA VII. AD EPISCOPUM ANONYMUM.
 Sufficere quidem credimus fidei tuae quoniam quaeris in Christo Jesu ac sacerdotalis nominis arctam tibi et angustam intellellectus viam in Domino reserari: quia praecedentibus meritis, ac virtutis insignibus ad officium a Domino electus es, licet in multis gratia Christi in eis operibus comprobetur, et cessante merito conversationis ac vitae, sola Dei dona fructificent: tamen quia tu prae caeteris dilectus a Domino comprobaris, quia et legis opera complesti, et commoraris in gratia usque ad eminentem scientiae charitatem intellectum Dei tecum colloquentem festinas, et existentibus cogitationibus insignibus hoc vis nosse quod factus es: totius tibi Ecclesiae prout praecipit, sacramenta reserabit, ordinem locumque custodiens, et quid qualiter observare debeas docens, si modo ad injuriam non revoces novelli exhortationis industriam, ac te pudeat paulumper minorem esse, cum dicis quia seposito ut vilis privilegium dignitatis habes.
 
 
-[105] {#pl.105.105}
+[105] {#pl.105.105.2}
 Ad Hettonem. Is forsitan Hetto sive Hectus, qui Abbas fuit Epternacensis post episcop. Treverensis. Ex hac epistola Amalarius probatur sacerdos. Sic finem imponit lib. III Amalar. in ms. cod.

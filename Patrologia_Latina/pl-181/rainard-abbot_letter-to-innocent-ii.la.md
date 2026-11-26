@@ -1,17 +1,17 @@
 ---
-id: pl.181.7873
-sigla: pl.181.letter-to-innocent-ii
+id: pl.181.7873.la
+work: pl.181.7873
 title: "Letter to Innocent II"
-work: "Letter to Innocent II"
 creator: "Rainard, Abbot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7873.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Letter to Innocent II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: Rainard, Abbot  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Epistola ad Innocentium II
 S. RAINARDI EPISTOLA AD INNOCENTIUM II.

@@ -1,17 +1,17 @@
 ---
-id: pl.206.3642
-sigla: pl.206.letters-and-privileges
+id: pl.206.3642.la
+work: pl.206.3642
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Coelestinus III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 206"
+authority-type: father
+edition: "PL 206"
 columns: "206"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3642.xml)"
 status: current
-anchors: "sigla.reference — {#pl.206.colN}"
+anchors: "migne-column — {#pl.206.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.206.colN}"
 **Author**: Coelestinus III  
 **Series**: PL 206  
 **Columns**: 206  
-
 [206] {#pl.206.206}
 Epistolae et privilegia
 COELESTINI III PONTIFICIS ROMANI EPISTOLAE ET PRIVILEGIA ORDINE CHRONOLOGICO DIGESTA. De libris adhibitis vide Indicem bibliographicum tomo CLXXIX praefixum
@@ -33,29 +32,29 @@ ANNO 1191
 ### I. Ecclesiae Portuensi asserit concessionem ab abbate S. Joannis Ravennate factam. (Laterani, April. 19.)FANTUZZI, Monum. Ravennat. Eccl. VI, 56.
 
 
-[0867A] {#pl.206.0867a}
+[867A] {#pl.206.867a}
 I. Ecclesiae Portuensi asserit concessionem ab abbate S. Joannis Ravennate factam. (Laterani, April. 19.)[FANTUZZI, Monum. Ravennat. Eccl. VI, 56.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis priori et conventui Portuensis Ecclesiae, salutem et apostolicam benedictionem.
 Quanto ferventius, favente Domino, regulari observantiae insudatis tanto sincerius universitatem vestram diligimus, et profectibus vestris ac commodis, ubi cum Deo possumus attentius debemus et volumus providere. Eapropter justis vestris postulationibus concessionem quam dilecti filii nostri abbas et conventus S. Joannis evangelistae Ravenn. super acquisitis et acquirendis possessionibus de jure ipsorum provida vobis et aequa consideratione fecerunt, sicut in scripto eorum authentico continetur, auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus, statuentes ut nulli omnino hominum liceat hanc paginam nostrae confirmationis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum apostolorum ejus Petri et Pauli, se noverit incursurum.
 
 
-[0867B] {#pl.206.0867b}
+[867B] {#pl.206.867b}
 Datum Laterani XIII Kal. Maii, pontificatus nostri anno I.
 
 ### II. Ecclesiae S. Joannis Rastorfensis protectionem suscipit, possessionesque ac privilegia confirmat. (Romae, ap. S. Petrum, Maii. 2.)SCHANNAT, dioecesis Fuldensis, p. 266.
 II. Ecclesiae S. Joannis Rastorfensis protectionem suscipit, possessionesque ac privilegia confirmat. (Romae, ap. S. Petrum, Maii. 2.)[SCHANNAT, dioecesis Fuldensis, p. 266.]
 
 
-[0867C] {#pl.206.0867c}
+[867C] {#pl.206.867c}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis CONRADO praeposito ecclesiae Sancti Joannis, et fratribus in Ratesdorf, tam praesentibus quam futuris canonicae substituendis in perpetuum.
 Effectum justa postulantibus indulgere, et vigor postulat aequitatis, et ordo exigit rationis, praesertim quando petentium voluntas et pietas adjuvat et veritas non relinquit. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et praefatam ecclesiam Sancti Joannis Baptistae, et Sanctae Caeciliae in Radesdorf, in qua divino mancipati estis obsequio ad exemplar felicis recordationis Clementis papae, praedecessoris nostri sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus, statuentes, ut quaecunque bona, quascunque possessiones eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum, concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant, in quibus haec propriis duximus exprimenda vocabulis: Locum ipsum in quo praefata ecclesia sita est, cum omnibus suis pertinentiis; ecclesiam Sancti Laurentii in Ussine cum ipsa villa et omnibus pertinentiis suis; Daftaha, Ingumarestat, Sulaha, cum earum appendiciis; Geintistat Issileibes, Negilstete cum earum pertinentiis; Melre, Clettistete cum omnibus suis pertinentiis; Keistreiche Nenderich, cum pertinentiis suis; Datinbeche, Scherlinges, Gozoldesdorp, Hasalahe, cum aliis villis et pertinentiis omnium supradictarum villarum. Praeterea libertates et immunitates curialium claustralium vestrarum, nec non antiquas et rationabiles consuetudines ecclesiae vestrae concessas, et hactenus observatas, ratas habemus, et eas futuris temporibus illibatas manere sancimus: auctoritate quoque apostolica nihilominus duximus prohibendum, ne advocatus vester, qui pro tempore fuerit, locum ipsum, vel quae ad eum pertinent gravare, seu quibuslibet indebitis exactionibus tam in forestis et nemoribus, quam novalibus ecclesiae vestrae fatigare praesumat; sed his quae antiquitus sibi concessa sunt, et ad justitiam suam pertinent contentus existat.
 
 
-[0868C] {#pl.206.0868c}
+[868C] {#pl.206.868c}
 Sancimus etiam, sicut ex scripto authentico illustris memoriae Ottonis, quondam imperatoris statutum dignoscitur ut non liceat cuilibet seu etiam abbati Fuldensis monasterii de rebus ipsius auferre temere vel minuere, vel aliqui in beneficium concedere; nec licitum sit eidem abbati in vos et res ecclesiae vestrae exactionis seu vendicationis angariam exercere, salvo antiquo canone, qui eidem abbati vel fratribus ejus aut canonicis specialiter debetur. Decernimus ergo ut nulli omnino hominum liceat praefatam ecclesiam temere perturbare vel ejus possessiones auferre, ablatas retinere, minuere, seu quibuslibet vexationibus fatigare, sed omnia integre conserventur eorum pro quorum gubernatione et sustentatione concessa sunt usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reaTum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiat, et apud districtum judicem praemia aeternae pacis inveniat. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, albanensis episcopus. Ego Octavianus, Ostiensis et Velitrensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Petrus, Portuensis et S. Rufinae episcopus. Ego Pandulfus, Basilicae XII apostolorum presb. card. Ego Petrus, tit. S. Ceciliae presb. cardinalis. Ego Jordanus, presb. cardinalis S. Pudentianae tit. Pastoris. Ego Gratianus, SS. Cosmae et Damiani diac. card. Ego Gerhardus, Sancti Adriani diac. cardinalis. Ego Gofredus, S. Mariae in Via Lata diac. card. Ego Gregorius, S. Mariae in Porticu diac. card.
 
 
-[0869D] {#pl.206.0869d}
+[869D] {#pl.206.869d}
 Data Romae apud S. Petrum, per manum Moysi sanctae Romanae Ecclesiae subdiaconi, vicem agentis cancellarii, VI Non. Maii, indict. IX, anno Incarnat. Dom. 1191, pontificatus vero domini Coelestini papae III, anno primo.
 
 ### III. Archiepiscopis, episcopis, abbatibus prioribus et caeteris ecclesiarum praelatis Petrum quondam archiepiscopum Tarentasiensem, sanctorum ordinibus ascriptum nuntiat. (Romae, ap. S. Petrum Maii 10.) Acta SS., Maii t. II, 347.
@@ -63,27 +62,27 @@ III. Archiepiscopis, episcopis, abbatibus prioribus et caeteris ecclesiarum prae
 COELESTINUS episcopus, servus servorum Dei, venerabilibus fratribus, archiepiscopis, episcopis, et dilectis filiis abbatibus, prioribus, et caeteris ecclesiarum praelatis salutem et apostolicam benedictionem.
 
 
-[0870A] {#pl.206.0870a}
+[870A] {#pl.206.870a}
 Divinae laudis gloriam circa sacratissimam sanctorum memoriam universis mortalibus admirandam, tam singulariter quam communiter assiduis praeconiis; sed praecipue diebus memorialibus seu festivis solemnitatibus extollendam, universitatis Conditor invisibilis, quibusdam visibilibus signis, veluti quibusdam fulgoribus seu tonitruis per diversa, non tamen adversa, sed potius consona Scripturae sacrae testimonia manifestat, edocet et confirmat; dum de ipso, qui est sine fine laudabilis et in omnibus suis operibus admirabilis, voce Davidica nuntiatur: Laudate Dominum in sanctis ejus (Psal. L, 1) . Et illo: Mirabilis Deus in sanctis suis (Psal. LXXXVII, 36) . Et de ipsis sanctis sub quadam admiratione prophetico sermone proponitur: Qui sunt isti qui ut nubes volant? etc. (Isai. LX, 8.) Et cum sit idem optimus et infinitus, innumerabiles volens habere, de quibus debeat collaudari, sicuti ab aeterno secundum suae potentiae divitias ordinavit, sanctis sanctos aggregat et adjungit, ut innuitur in ipsius laudis abundantiam redundare dum dicit: Laudate eum secundum multitudinem magnitudinis ejus (Psal. CL, 2) . Quod autem in sanctis quasi specialiter se laudabilem exhibet, et in eis mirabilis invenitur, in ipsorum doctrina fructifera et operatione salubri miracula concedendo, et eorum numerum augmentando, ad nostram procul dubio, si diligenter velimus attendere, noscitur pertinere salutem. Et tanto majori devotione debemus cognoscere, quod in servis suis ad nostrae salutis augmentum omnipotens Deus operatur, prout in similibus Patres nostri commendabiliter et pie fecisse noscuntur, quanto major fructus inaubitanter creditur adfuturus.
 
 
-[0870C] {#pl.206.0870c}
+[870C] {#pl.206.870c}
 Sane intelleximus ex quodam rescripto felicis recordationis Lucii papae praedecessoris nostri, quod ab eo per duos abbates ordinis Cisterciensis, viros providos et discretos, humiliter et instanter ex parte ipsius ordinis fuerit postulatum, ut beatae recordationis Petrum quondam Tarentasiensem archiepiscopum canonizare deberet. Qui petitioni sibi porrectae placitum praebuisset assensum, nisi quaedam temporum et rerum incommoditas facultatem tunc postulati operis denegasset. Nec de ipsius ullatenus meritis dubitavit, sed nihil eo tempore de miraculis et conversatione ipsius aliquibus fuerat litteris adnotatum, et decuit fratrem postulato communitatis consilio differre, mandans ut de actibus et conversatione memorati Patris ea quae certa essent interim redigerentur in scriptis; ut cum tempus opportunum adesset, Ecclesia Dei certam et indubitabilem firmitatem haberet, cui circa ea quae petita fuerant, concedenda securius et fiducialius posset inniti. Quoniam ergo, juxta jam dictum praefati praedecessoris nostri mandatum, ea quae beatus ille vir virtutibus emicans gessit in vita, et miracula, quae Deus per ipsum post ipsius obitum operatus est, collecta sunt fideliter et redacta in scriptum, quod multorum testimonio commendatum reddimus comprobatum; cum de his per magnas et honestas personas, ut decebat fieri, simus redditi certiores, supradictae petitioni nobis, quanquam immeritis, in sede apostolica residentibus, item ad Romanam Ecclesiam destinatae, praebentes assensum, non tam pro supradicti ordinis reverentia, cui libenter acquiescere disposuimus in omnibus piis et justis postulationibus, quam pro gloria Domini dilatanda; jam dictum memorabilem virum, de communi fratrum meorum consilio, canonizavimus, et canonizatum universae Ecclesiae Dei per scripta sedis apostolicae nuntiamus, statuentes ut in universis ecclesiis seu monasteriis vestris ipsius gloriosi, sancti videlicet Petri, quondam Tarentasiensis archiepiscopi, veneranda memoria singulis annis, tertio Idus Septembris, quo gloriosum corpus ejus fuit de sepulcro cum pia devotione levatum, solemniter celebretur.
 
 
-[0871B] {#pl.206.0871b}
+[871B] {#pl.206.871b}
 Datum Romae apud Sanctum Petrum, VI Idus Maii, pontificatus nostri anno primo, Incarnationis vero Dominicae anno 1191.
 
 ### IV. Abbatem et conventum Bellae-Vallis de Petro, quondam archiepiscopo Tarentasiensi, in sanctorum numerum relato certiorem facit. (Romae, ap. S. Petrum, Maii 10) Acta SS., Maii t. II, 348
 IV. Abbatem et conventum Bellae-Vallis de Petro, quondam archiepiscopo Tarentasiensi, in sanctorum numerum relato certiorem facit. (Romae, ap. S. Petrum, Maii 10)[ Acta SS., Maii t. II, 348]
 
 
-[0871C] {#pl.206.0871c}
+[871C] {#pl.206.871c}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati et conventui Bellae-Vallis, salutem et apostolicam benedictionem.
 Divinae laudis gloriam circa sacratissimam sanctorum memoriam universis mortalibus admirandam, etc., sicut supra, usque: Statuentes ut in vestro et in universis vestri ordinis monasteriis ipsius gloriosi, sancti videlicet Petri, quondam Tarentasiensis archiepiscopi veneranda memoria singulis annis III Idus Septembris, quo gloriosum corpus ejus fuit de sepulcro cum pia devotione levatum, solemniter celebretur.
 
 
-[0871D] {#pl.206.0871d}
+[871D] {#pl.206.871d}
 Ad haec cum divina misericordia vobis tantam concesserit gratiam, ut jam dictum pretiosum corpus in vestro monasterio requiescat, universitatem vestram attente monemus et propensius exhortamur, ut ad ipsius pretiosi sancti memoriam solemniter celebrandam usque adeo unanimiter intendatis, quod omnipotens Dominus in vestris actibus honoretur, et ex illius imitatione vobis aeterni praemii cumulus augeatur, ita quod, auctore Domino, manifeste possit agnosci, qualiter succus illius sanctae radicis atque doctrina in ramorum fructibus maneat et servetur.
 Datum Romae, apud Sanctum Petrum, VI Idus Maii, pontificatus nostri anno primo.
 
@@ -91,12 +90,12 @@ Datum Romae, apud Sanctum Petrum, VI Idus Maii, pontificatus nostri anno primo.
 V. Gaufrido electo Eboracensi promittit, Hugonem, episcopum Dunelmensem, ei post acceptam consecrationem subjectum iri. (Romae, ap. S. Petrum, Maii 11.)[ Monast. Anglic., III, 148.]
 
 
-[0872A] {#pl.206.0872a}
+[872A] {#pl.206.872a}
 COELESTINUS episcopus, servus servorum Dei, dilecto filio GAUFRIDO Eborum electo, salutem et apostolicam benedictionem.
 Quamvis Ecclesia Romana dixerit aliquis praelalatis ecclesiarum, diversis respectibus deferendis; cum tamen ipsa mater Ecclesia, prout congrue visum fuerit, reducere voluerit oculos ad jura debita conferenda, nullatenus est moleste ferendum, sed potius aequanimiter tolerandum. Hinc est quod tuae diligentiae per scripta praesentia duximus indicandum, quod licet personam venerabilis fratris nostri Hugonis Dunelmensis episcopi, sicut honorabile membrum Ecclesiam sedem apostolicam providerit et duxerit honorandam. Quia tum juri et statui Eborum Ecclesiae nos oportuit, et docuit providere cum nimium absonum videretur, quod eadem Ecclesia diutius permaneat tanti et unici in regno Angliae suffraganei solatio destituta; nec quidquam de suo jure minuetur, si jus alterius conservetur, ei dedimus in mandatis, atque praecipimus tibi, sicut suo metropolitano, exemptione qualibet obtenta pro eo a Romana Ecclesia nonobstante, et ante consecrationem, et cum fueris consecratus assistat; et cum eum et Ecclesiam suam decrevimus tibi et Ecclesiae tuae, jure metropolitico per omnia conservato, de communi fratrum consilio, subjacere, debitam tibi obedientiam et reverentiam, sublato cujuslibet contradictionis et appellationis obstaculo, impendere non pos ponat.
 
 
-[0872C] {#pl.206.0872c}
+[872C] {#pl.206.872c}
 Datum Romae, apud Sanctum Petrum, V Idus Maii, pontificatus nostri anno primo.
 
 ### VI. Monasterii Sanctae Mariae et Sancti Joannis evangelistae Lubecensis protectionem suscipit bonaque confirmat. (Romae, ap. S. Petrum, Maii 21.)SHUM, histor af Danmark, VIII, p. 696.
@@ -104,20 +103,20 @@ VI. Monasterii Sanctae Mariae et Sancti Joannis evangelistae Lubecensis protecti
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis ARNOLDO abbati et conventui Sanctae Mariae et S. Joannis evangelistae in Lubeca, salutem et apostolicam benedictionem.
 
 
-[0872D] {#pl.206.0872d}
+[872D] {#pl.206.872d}
 Cum a nobis petitur quod justum est et honestum tam vigor aequitatis, quam ordo exigit rationis, ut id per sollicitudinem officii nostri ad debitum perducatur effectum. Eapropter, dilecti in Domino filii, vestris justis postulationihus grato concurrentes assensu praedictam ecclesiam, in qua divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus, et praesentis scripti patrocinio communimus, statuentes ut ordo canonicus, qui secundum Deum et beati Benedicti Regulam in eodem loco noscitur institutus, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet aut in futurum justis modis, procurante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0873A] {#pl.206.0873a}
+[873A] {#pl.206.873a}
 Dimidiam villam in Rantzivelt, villam Cleve, dimidiam decimam in Gladeburge majori, et dimidiam in Gladeburge minori, dimidiam decimam Stuthestorp, totam decimam Eteodenwinde, areas in civitate Lubeca, agros in campo ejusdem civitatis, unam super rivum Strieneze, saline in Todeslo, villam Tribernerthorph; in Oldenbruch tres mansos in Tescaio.
 Sepulturam quoque ipsius loci liberam esse decernimus, ut eorum devotioni et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum a quibus mortuorum corpora assumuntur. Obeunte vero te, nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu, vel fratrum pars consilii sanioris secundum Dei timorem et beati Benedicti Regulam providerint eligendum.
 
 
-[0873B] {#pl.206.0873b}
+[873B] {#pl.206.873b}
 Nulli ergo omnino hominum liceat hanc paginam nostrae confirmationis, protectionis et constitutionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0873C] {#pl.206.0873c}
+[873C] {#pl.206.873c}
 Datum Romae, apud S. Petrum, XII Kal. Junii, pontificatus nostri anno primo.
 
 ### VII. Monasterii S. Mariae et Sancti Joannis evangelistae in Cismar protectionem suscipit, et privilegia confirmat. (Romae, ap. S. Petrum, Maii 23.) Ibid.
@@ -126,7 +125,7 @@ COELESTINUS episcopus, servus servorum Dei, dilectis filiis ARNOLDO abbati et co
 Quoties postulatur a nobis quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere et juxta petentium voluntatem consentaneam, rationi effectu prosequente complere. Eapropter, dilecti in Domino filii, vestris justis postulationibus grato concurrentes assensu, praedictam ecclesiam, in qua divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus et praesentis scripti patrocinio communimus. Liceat quoque vobis clericos vel laicos liberos et absolutos e saeculo fugientes, ad conversionem recipere et eos absque contradictione aliqua retinere. Prohibemus insuper, ut nulli fratrum vestrorum, post factam in eodem loco professionem, fas sit, nisi arctioris religionis obtentu, de eo discedere. Discedentem vero absque communium litterarum cautione nullus audeat retinere. Cum autem generale interdictum terrae fuerit liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare.
 
 
-[0874A] {#pl.206.0874a}
+[874A] {#pl.206.874a}
 Nulli ergo omnino hominum liceat hanc paginam nostrae protectionis et constitutionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Romae, apud Sanctum Petrum, X Kal. Junii, pontificatus nostri anno primo.
 
@@ -134,28 +133,28 @@ Datum Romae, apud Sanctum Petrum, X Kal. Junii, pontificatus nostri anno primo.
 VIII. R[eginaldo], episcopo Bathoniensi, et abbatibus de Radinges et de Waltham mandat, ut quae Balduinus archiepiscopus monachis Cantuariensibus abstulerit, restituant. (Romae, ap. S. Petrum, Maii 28.)[TWYSDEN H. A. Scr., II, 1572.]
 
 
-[0874B] {#pl.206.0874b}
+[874B] {#pl.206.874b}
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri R. Bathoniensi episcopo, et dilectis filiis de Radinges et de Waltham abbatibus, salutem et apostolicam benedictionem.
 Molestias et injurias quas per bonae memoriae B, Cantuariensem archiepiscopum conventus ejus loci passus est, discretionem vestram non credimus ignorare. Quoniam igitur jam dictus archiepiscopus, quamvis de reformando statu fratrum ipsorum in integrum mandatum felicis recordationis Urbani et Clementis praedecessorum nostrorum suscepisset, nondum cum iter peregrinationis arripuit reformarat ad plenum, per apostolica vobis scripta mandamus atque praecipimus, quatenus omni dilatione, contradictione et appellatione cessante, ecclesias cum fructibus inde perceptis et alia quae saepe dictus archiepiscopus ipsis absque juris ordine abstulit, nostra freti auctoritate, cum integritate restitui faciatis, et eorum detentores, si opus fuerit, censura non differatis ecclesiastica coercere, modis omnibus observantes, ne in loco quem apostolica condemnavit auctoritas divina de caetero celebrentur, sed potius capella ibidem, ut dicitur, erecta funditus destruatur, et sicut a Patribus nostris decretum esse dignoscitur, canonicorum institutionem revocantes, in irritum eos denuntietis et teneatis suspensos, qui in loco ipso post prohibitionem apostolicam divina scienter praesumpserunt officia celebrare, donec ad sedem apostolicam veniant absolvendi. Illos quoque qui sententiam piae recordationis papae Clementis incurrisse noscuntur, cautius ab omnibus faciatis evitari, donec Ecclesiae satisfactione competenti exhibita, per nos mereantur absolvi. Qui vero hujusmodi communicaverunt scienter, congrue ad arbitrium vestrum satisfaciant.
 
 
-[0874D] {#pl.206.0874d}
+[874D] {#pl.206.874d}
 Haec autem omnia tanto districtius vestrae discretioni duximus injungenda, quanto in injuriam apostolicae sedis redundare videtur eadem, toties inaniter iterare mandatis, et religionem vestram minus deceret, si mandatum apostolicum segnius exsequ e remini, nec possemus sine molestia tantum in vobis neglectum aliquatenus sustinere, nullis litteris juri eorum praejudicium facientibus, si quae apparuerint a sede apostolica impetratae, obstantibus. Quod si omnes his exsequendis nequiveritis interesse, duo vestrum ea nihilominus exsequantur.
 
 
-[0875A] {#pl.206.0875a}
+[875A] {#pl.206.875a}
 Datum Romae, apud Sanctum Petrum, V Kalendas Junii, pontificatus nostri anno primo.
 
 ### IX. Prioris et conventus ecclesiae Christi Cantuariensis privilegia a Balduino quondam archiepiscopo restituit. (Romae, ap. S. Petrum, Maii 28.) Ibid.
 IX. Prioris et conventus ecclesiae Christi Cantuariensis privilegia a Balduino quondam archiepiscopo restituit. (Romae, ap. S. Petrum, Maii 28.)[ Ibid. ]
 
 
-[0875B] {#pl.206.0875b}
+[875B] {#pl.206.875b}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis priori et conventui ecclesiae Christi Cantuariae, salutem et apostolicam benedictionem.
 Sicut ad apostolatus nostri debitum pertinere dignoscitur his, quae rite et recte ordinata consistunt, vigorem conferre perpetuum, ita nimirum, eis quae secus fiunt quam deceat vires detrahere, enervare et infirmare tenemur. Eapropter, dilecti in Domino filii, cum B. quondam archiepiscopus sive motu proprio, sive instinctu alieno vos et ecclesiam vestram molestiis multis et injuriis quandoque afflixerit, et scripta aliqua a sede apostolica in praejudicium juris vestri falsa suggestione, ut dicitur, impetravit, quem magis tranquillitati vestrae dare operam decuisset; paci vestrae paterna volentes in posterum sollicitudine providere, omnia quae per memoratum archiepiscopum circa vos vi vel metu acta sunt auctoritate apostolica revocamus in irritum, et nominatim ea quae, legato Romanae Ecclesiae praesente et contradicente, contra mandatum sedis apostolicae facta dicuntur, sicut in authentico ejusdem legati, Joannis videlicet Anagnini quondam presbyteri cardinalis, ob causam vestram in Angliam directi continetur, et quaecunque contra jus vestrum vel privilegiorum vestrorum tenorem idem archiepiscopus impetravit, viribus carere decrevimus, statuentes ut nullus unquam hominum ea quae male gessit trahere audeat in consequentiam, neque possint ea quae tacita veritate a sede apostolica impetravit, juri vestro aut privilegiis ullo unquam tempore aliquod praejudicium generare.
 
 
-[0875D] {#pl.206.0875d}
+[875D] {#pl.206.875d}
 Nulli ergo omnino hominum liceat hanc nostrae constitutionis paginam infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Romae, apud Sanctum Petrum, V Kalendas Junii.
 
@@ -163,38 +162,38 @@ Datum Romae, apud Sanctum Petrum, V Kalendas Junii.
 X. Ecclesiam Sancti Laurentii Florentinam tuendam suscipit ejusque bona ac jura confirmat. (Romae, ap. S. Petrum, Jun. 3.)[LAMI, Eccl. Florent. monum., II, 935.]
 
 
-[0876A] {#pl.206.0876a}
+[876A] {#pl.206.876a}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis ILDEBRANDO priori S. Laurentii Florentinae civitatis, ejusque fratribus, tam praesentibus quam futuris canonice substituendis in perpetuum.
 Piae postulatio voluntatis effectu debet prosequente compleri, ut et devotionis sinceritas laudabiliter enitescat, et utilitas postulata vires indubitanter assumat. Eapropter, dilecti in Domino filii, vestris postulationibus clementer annuimus, et praefatam ecclesiam Sancti Laurentii, quae caput Florentinae Ecclesiae fuisse videtur, in qua divino obsequio mancipati estis, ad exemplar felicis recordationis Nicolai, Alexandri II, Alexandri III, Lucii, Clementis III, Paschalis II, praedecessorum nostrorum Romanorum pontificum, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus; statuentes ut quascunque possessiones, quaecunque bona, eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis: Parochiam vestrae ecclesiae pertinentem sicut hactenus habuistis; hospitale quod juxta ecclesiam supradictam Beati Laurentii situm est cum omnibus pertinentiis suis; hospitale, quod dicitur Cigreti, in pleberio Sancti Stephani in pane constructum cum omnibus pertinentiis suis; ecclesiam Sancti Marci cum omnibus pertinentiis suis; montem Sancti Laurentii, qui ex uno latere proximatur terrae Sancti Joannis et duabus viis decurrentibus, et ex alio Sancti Romuli, tertio Sanctae Mariae, quarto decurrit ei Via Regia, cum decimis et primitiis suis; montem Conii, qui de una parte a rivo Tersunula cingitur, ex alia terrae Sancti Romuli jungitur, a tertia parte Sancti Joannis, a quarta decurrit ei via quae dicitur Subtus, cum decimis et primitiis suis; citinas Sancti Laurentii ibi juxta positas cum decimis et primitiis suis; abataticum portae Sancti Laurentii cum ipsa etiam congregatione; ecclesiam Sancti Bartholomaei sitam in Faltignano, cum omnibus pertinentiis suis, et possessiones omnes quas in eadem curia possidetis; ecclesiam S. Andreae in Percussina. Quaecunque etiam a praedictis Romanis pontificibus vobis concessa sunt, et ecclesiae vestrae cum privilegiis confirmata, similiter roboramus. Sane diebus solemnibus in claustro vel in atrio ecclesiae processiones facere et missas ad tertiam cantare, nullius contradictio vos inhibeat; sed modis omnibus studeatis omnipotentem Dominum glorificare, et saluti animarum vestrarum ipso praetante vigilanter insistere. Prohibemus quoque ut nemini liceat infra terminos parochiae vestrae sine auctoritate dioecesani episcopi, et vestro assensu ecclesiam vel oratorium de novo aedificare, salvis privilegiis Romanorum pontificum. Libertates praeterea et immunitates antiquas et rationabiles consuetudines ecclesiae vestrae concessas, et hactenus observatas, habemus ratas, et eas perpetuis temporibus illibatas permanere sancimus. Statuimus insuper ut non liceat episcopo vestro in vos vel ecclesiam vestram sine manifesta et rationabili causa excommunicationis vel interdicti sententiam promulgare.
 
 
-[0877A] {#pl.206.0877a}
+[877A] {#pl.206.877a}
 Sepulturam praeterea ipsius loci liberam esse decernimus, ut eorum devotioni et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus mortuorum corpora assumuntur. Obeunte vero te, nunc ejusdem loci priore, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu, vel fratrum pars consilii sanioris, secundum Dei timorem providerint eligendum.
 
 
-[0877B] {#pl.206.0877b}
+[877B] {#pl.206.877b}
 Decernimus ut nulli omnino hominum liceat praefatam ecclesiam temere perturbare, vel ejus possessiones auferre aut ablatas retinere, minuere seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione et sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, et Florentini episcopi canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertioque commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Octavianus, Ostiensis et Velletrensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, presbyt. card. basilicae XII Apostolorum. Ego Petrus, presbyt. card. tituli Sanctae Caeciliae. Ego Petrus, presbyt. card. S. Petri ad Vincula Eudoxiae. Ego Jordanus, presbyt. card. Sanctae Pudentianae, tit. Pastoris. Ego Joannes, tit. Sancti Clementis card. Viterbiensis. Ego Romanus, tit. Sanctae Anastasiae presbyt. cardinalis. Ego Gregorius, Sanctae Mariae in Porticu diac. card. Ego Joannes, Sancti Theodori diac. card. Ego Bernardus, Sanctae Mariae Novae diac. cardinalis Ego Gregorius, Sanctae Mariae in Aquino diac. cardinalis. Ego Lotarius., SS. Sergii et Bacchi diac. cardinalis Ego Nicolaus, Sanctae Mariae in Cosmedin diac. card.
 
 
-[0878A] {#pl.206.0878a}
+[878A] {#pl.206.878a}
 Datum Romae, apud Sanctum Petrum, per manum Aegidii, Sancti Nicolai in Carcere diaconi cardinalis III Nonas Junii, indictione IX, anno Incarnationis Dominicae 1191, pontificatus vero domni Coelestini papae III anno primo.
 
 ### XI. Monasterii Nonantulani patrocinium suscipit et privilegia ac possessiones confirmat. (Romae, ap. S. Petrum, Jun. 8.)Vide TIRABOSCHI, Storia di Nonantola, II, 288.
 
 
-[0878B] {#pl.206.0878b}
+[878B] {#pl.206.878b}
 XI. Monasterii Nonantulani patrocinium suscipit et privilegia ac possessiones confirmat. (Romae, ap. S. Petrum, Jun. 8.)[Vide TIRABOSCHI, Storia di Nonantola, II, 288.]
 
 ### XII. Opizoni subdiacono Parmensi et magistro Joanni Bergomati mandat ut controversiam inter canonicos cathedralis ecclesiae Reginae et S. Prosperi clericos componant. (Romae, ap. S. Petrum, Jun. 16.)TIRABOSCHI, Memor. Moden., III, 119.
 XII. Opizoni subdiacono Parmensi et magistro Joanni Bergomati mandat ut controversiam inter canonicos cathedralis ecclesiae Reginae et S. Prosperi clericos componant. (Romae, ap. S. Petrum, Jun. 16.)[TIRABOSCHI, Memor. Moden., III, 119.]
 
 
-[0878C] {#pl.206.0878c}
+[878C] {#pl.206.878c}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis OPIZONI subdiacono nostro canonico Parmensi et magistro JOANNI Pergamensi, salutem et apostolicam benedictionem.
 Ex parte dilectorum filiorum nostrorum praepositi P. magistri scholarum et aliorum canonicorum Reginae ecclesiae nobis est querela proposita, quod praepositus Sancti Prosperi cum clericis suis ad ecclesiam eorum accedens, in Sabbato sancto tertiam partem officii celebrare contendens, et baculum pastoralem ad manutenendum in officium exsequendum nitens, illis renitentibus, obtinere, quem jam dictus magister P. ad suam dignitatem spectare proponit, magnas illi injurias irrogavit. Quidam enim ex clericis Sancti Prosperi epistolarum librum de manu cujusdam presbyteri praefati Regini praepositi auferentes ipsum manibus violentis injectis plurimum inhoneste tractarunt. Praeterea cujusdam diaconi ad annuntiandum Evangelium praeparati albam, qua indutus erat, temerario ausu sciderunt, et alios etiam excessus praesumpsere committere, qui vobis melius poterunt explanari. Is vero qui pro parte praepositi et clericorum Sancti Prosperi proponebat, asseruit quod praescripti praepositus et canonici instrumentum de ipsorum justitiis confici sibi fecerunt, et super injuriis candelarum, et instrumentis communibus exhibendis, et de appellatione ad nos interposita super quibusdam testibus producendis, et super baculo etiam pastorali a praeposito ipso Sancti Prosperi in Sabbato sancto tenendo, et officiis etiam quae pro tertia parte exsequi consueverunt, gravem ipsis injuriam praesumpserunt in magnum praejudicium juris eorum inferre. Quia igitur ex tam diversis assertionibus de rei nobis serie constare nequivit, de nuntiorum utriusque partis assensu idem vobis duximus negotium committendum, discretioni vestrae per apostolica scripta mandantes quatenus, partibus ad vestram praesentiam convocatis, audiatis hinc inde proposita, et eidem negotio, nullius contradictione vel appellatione obstante, finem debitum imponatis. Si quos vero manus violentas in clericos constiterit temere injecisse, tandiu sicut excommunicatos denuntietis ab omnibus arctius evitandos, donec passis injuriam congrue satisfaciant, et cum litteris vestris ad sedem veniant apostolicam absolvendi.
 
 
-[0879B] {#pl.206.0879b}
+[879B] {#pl.206.879b}
 Testes autem quos utraque pars ad suam assertionem nominaverit, si timore vel gratia se subtraxerint eos appellatione remota per censuram ecclesiasticam compellatis, ut testimonium perhibeant veritati.
 Datum Romae, apud S. Petrum, IV Idus Junii, pontificatus vero nostri anno primo.
 
@@ -203,19 +202,19 @@ XIII. Ecclesiae S. Sigismundi protectionem suscipit, bonaque ac possessiones con
 COELESTINUS episcopus, servus servorum Dei, dilecto filio ALBERTO presbytero ecclesiae Sancti Sigismundi de Sablono, ejusque successoribus canonice substituendis, in perpetuum.
 
 
-[0879C] {#pl.206.0879c}
+[879C] {#pl.206.879c}
 Piae postulatio voluntatis effectu debet prosequente compleri, ut et devotionis sinceritas laudabiliter enitescat, et utilitas postulata vires indubitanter assumat. Eapropter, dilecte in Domino fili, tuis justis postulationibus clementer annuimus, et praefatam ecclesiam Sancti Sigismundi de Sablono, cui, auctore Deo, praeesse dignosceris, ad exemplar felicis recordationis Alexandri et Lucii praedecessorum nostrorum Romanorum pontificum, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus, statuentes ut quascunque possessiones, quaecunque bona eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma tibi et illibata tuisque successoribus omnino permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0879D] {#pl.206.0879d}
+[879D] {#pl.206.879d}
 Locum ipsum in qua praefata ecclesia sita est cum pertinentiis suis et terminis; qui termini per hos fines distinguuntur: A strata usque ad vineam dominorum de Saviola, et a vinea filiorum Madelgisilii usque in fundum fossati Castelli. In Guavaseto mansum unum supra Carrubium quatuor bubulcas terrae, in ripa Rami duas bubulcas, sub Gavageto tres bubulcas prati, in Fontanili quatuor bubulcas terrae, in via de Porotheso unam petiam terrae, in Carzeto duas bubulcas prati, in Sabone in Braida de Noceto viginti duas bubulcas, in Pirumplatum quatuor, ibi prope unam, ad meridiem Rami in duabus petiis tres bubulcas, in Runco Joannis presbyteri septem bubulcas, et molendinum in eodem loco; in Cloza unam bubulcam, ibi prope Linarium juxta viam Ursimadii duas petias, juxta viam de Bonizolis duas petias, juxta quercetum Malaquisti unam petiam, in Linario presbyteri Angeli octo bubulcas, et in eodem loco vadum molendini, ibi prope duas petias, in ripa Beccadossi unam petiam, supra viam de Feligaria unam, in clausura dominicata sex bubulcas, ibi prope petiunculam unam, medietatem molendini de Panario, et duas partes spaldi, in ripis Tresnariae unam petiam, in Braida vicedominorum unam bubulcam, ibi prope unam petiam, juxta Canterellos vineam, in Lammis unam bubulcam prati, in via de Dosis unam bubulcam, in Felegaria campum, qui dicitur Sancti Dalmatii, et mansum Jannulini datum per Araldum et uxorem, quod est decem et septem bubulcarum: decimam praeterea omnium dominicatorum octo procerum, videlicet Guidonis et Attonis, in Sablano et in Runcadellis quae colligitur per cervum a fossato Martanorum sicut vadit via usque ad puteum de Gurda contra Tresnariam et decimam totius dominicatus Willelmi de Bomissima et filiorum Corradini, et partem decimae Michaelis de Bona in Gavaseto; decimas quoque quas ecclesia tua quadraginta annis inconcusse possedit, et impraesentiarum possidet. Libertates et immunitates eidem ecclesiae rationabiliter indultas et hactenus observatas, ipsi ecclesiae auctoritate apostolica nihilominus confirmamus. Quia vero decimae ministris ecclesiarum tam veteri quam nova lege noscuntur esse concessae, sub interminatione anathematis prohibemus, ut nullus laicus decimas a vobis exigere vel extorquere praesumat. Praeterea decimam, sicut vadit via a castello ad crucem Araldellorum, et inde per Cluzam et Cumuniolam usque in . . . . . et via a castello ad crucem Pedeti usque in finem Frascaritii, exceptis tenuta Spitii de Araldellis singulis et Petrozolis, decimam a clausura Rainerii Malaracti, sicut via vadit usque ad Valescellam de Araldellis usque in Tresnariam, exceptis tenutis de manso Gisoni, et Siguli, et Stanteis, decimam feudi Brunichi et filiorum Girardi; decimam illius terrae quam dedit ecclesiae Araldus et domina Caecilia, decimam vinearum Petrocini Romae . . . . . . . . Joannis Stantis et Joannis Madelgisii; decimam illarum terrarum quae dantur ecclesiae, bubulcam terrae quam dedit Richardus, et unam Felegariae, et unam quam emit magister Albertus a Foliata juxta Runcum Joannis presbyteri, et molendinum juxta Querzetum Malaquisti. Novas etiam et indebitas exactiones ab archiepiscopis, episcopis, archidiaconis, aliisque ecclesiasticis saecularibusque personis vobis prohibemus imponi.
 
 
-[0880D] {#pl.206.0880d}
+[880D] {#pl.206.880d}
 Decernimus ergo, ut nulli omnino hominum liceat praefatam ecclesiam temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, et dioecesani episcopi canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen.Ego Jordanus, presbyter cardinalis Sanctae Pudentianae Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Alb . . . . , Albanensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, basilicae XII Apostolorum presbyter cardinalis. Ego Petrus, titulo Sanctae Caeciliae presbyter cardinalis. Ego Bernardus, Sanctae Mariae Novae diaconus titulo Pastoris. Ego Joannes, titulo Sancti Clementis cardinalis et Tuscanensis episcopus. Ego Rufinus, titulo Sanctae Praxedis cardinalis Ariminensis episcopus. Ego Gratianus, Sanctorum Cosmae et Damiani diaconus cardinalis. Ego Gerardus, Sancti Adriani diaconus cardinalis. Ego Soffredus, Sanctae Mariae in Via Lata diaconus cardinalis. Ego Gregorius, Sanctae Mariae in Porticu diaconus cardinalis. cardinalis. Ego Gregorius, Sanctae Mariae in Aquiro diaconus cardinalis.
 
 
-[0881D] {#pl.206.0881d}
+[881D] {#pl.206.881d}
 Datum Romae, apud Sanctum Petrum, per manum Aegidii, Sancti Nicolai in Carcere Tulliano diaconi cardinalis, Idibus Junii, indictione VIII, Incarnationis Dominicae anno 1191, pontificatus vero domni Coelestini papae III anno primo.
 
 ### XIV. Monasterium S. Petri Piscariense tuendum suscipit ejusque bona ac privilegia confirmat. (Romae, ap. S. Petrum, Jun. 13.) Anecdota Ughelliana, p. 411.
@@ -223,43 +222,43 @@ XIV. Monasterium S. Petri Piscariense tuendum suscipit ejusque bona ac privilegi
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis JOBELI abbati monasterii S. Clementis de Insula Piscariae, quae Casa aurea vocatur, ejusque fratribus tam praesentibus quam futuris regularem vitam professis, in perpetuum.
 
 
-[0882A] {#pl.206.0882a}
+[882A] {#pl.206.882a}
 Religiosis votis annuere, et ea operis exhibitione complere officium nos invitat suscepti regiminis, et ordo videtur exigere rationis. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatum monasterium ubi corpus B. Clementis papae et mart. requiescit, quod solius B. Petri juris existit, in quo divino estis obsequio mancipati, ad exemplar praedecessorum nostrorum Romanorum pontificum fel. mem. Leonis, Calisti, Adriani, ac Alexandri sub B. Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus, ut soli Romanae Ecclesiae subditum ab omnium ecclesiarum, sed personarum jugo liberum habeatur. In primis siquidem statuentes ut ordo monasticus, qui secundum Deum, et B. Benedicti Regulam in eodem monasterio institutus esse dignoscitur perpetuis ibidem temporibus inviolabiliter observetur. Mansuro igitur in perpetuum decreto statuimus, ut quascunque possessiones, quaecunque bona idem monasterium in praesenti legitime possidet, firma vobis vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0882B] {#pl.206.0882b}
+[882B] {#pl.206.882b}
 In comitatu Pinnensi castrum Insulae, Castellionem, Vinulam, Pesculum, Roccam de Soti, Corvarium, Petraniquam, Bectoritum, Alannae Farum, Casale Planum, Colledunum cum omnibus ecclesiis et pertinentiis suis, castrum quod vocatur Casale S. Desiderii cum ecclesiis sancti Petri de Panepenna, S. Martini de Muscufo et S. Justae de Tagliano. In civitate S. Angeli, cellam S. Clementis, castellum S. Mori cum portu, et suis pertinentiis, ecclesiam S. Cirici de Monte Silvano, ecclesiam S. Salvatoris juxta flumen de Nora cum ipso portu et pertinentiis suis, ecclesiam S. Gervasii cum pertinentiis suis, priores qui cognomine dicuntur Palummani cum familiis et pertinentiis suis, ecclesias sancti Rustici de Saliano, S. Angeli in Monte Apriano, S. Flaviani, S. Mariae ad Cap., S. Mariae de Colle cum capella de Rocca et omnibus pertinentiis suis, ecclesiam S. Nicolai ad Cornisam cum pertinentiis suis. In comitatu Theatino Bononisatum cum omnibus ecclesiis et pertinentiis suis, ecclesiam S. Mariae de Pesula, ecclesiam S. Angeli de Casula, ecclesiam S. Cesidii, monasterium S. Trinitatis de Lapidaria cum pertinentiis suis. In Caramanico ecclesiam S. Crucis, ecclesiam S. Nicolai cum cellis et aliis pertinentiis suis, ecclesias S. Martini ad Guttam, S. Joannis in Scaviari, S. Silvestri de Oligeto cum pertinentiis suis. In comitatu Aprutino, castrum Guardiae, castellum Vetulum, monachiscum, castrum S. Georgii cum omnibus ecclesiis et pertinentiis suis. In marchia, castrum Lori, castrum Caldarole, castrum Vestimani, montem Obtetanum, Rotellum, Bricciam, S. Vincentium, S. Angelum ad Favaram cum aliis ecclesiis et pertinentiis suis. In comitatu Valven. casale quod dicitur S. Trinitatis cum cellis et pertinentiis suis, in civitate Sulmone oratorium, domum et palatium q. Simeonis, casas, casalia, et omnes possessiones, intra vel extra ipsam civitatem vestro monasterio attributas, ecclesiam Sancti Mauri de Amiterno cum pertinentiis suis, montem de Tarino cum rupibus et silvis eorum, cellam S. Clementis in Lisina cum pertinentiis suis. Concedimus etiam vobis vestrisque successoribus, omnem decimationem praedictarum literarum ecclesiae vestrae, et partem oblationum quae pro mortuis offeruntur.
 
 
-[0883A] {#pl.206.0883a}
+[883A] {#pl.206.883a}
 Interdicimus insuper ut in supradictis locis nullus episcopus audeat synodum celebrare, vel aliqua jura episcopalia exercere, nisi a te vel a successoribus tuis vocatus fuerit. Chrisma vero, oleum sanctum, consecrationes altarium seu basilicarum, ordinationes monachorum seu clericorum vestrorum, qui ad sacros ordines fuerint promovendi, a quocunque malueritis suscipiatis episcopo. Sepulturam quoque ipsius loci liberam esse decernimus, ut eorum devotioni, et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat. Quaecunque praeterea in futurum concessione pontificum, liberalitate principum, oblatione fidelium, vel aliis justis modis poteritis adipisci, firma vobis vestrisque successoribus et illibata permaneant. Obeunte vero te, nunc ejusdem loci abbate vel tuorum quolibet successorum, nullus in qualibet subreptionis astutia, seu violentia praeponere, nisi quem fratres communi consensu, vel fratrum pars consilii sanioris secundum Dei timorem, et B. Benedicti Regulam duxerint eligendum, electus a Romano pontifice consecretur. Paci quoque et tranquillitati vestrae paterna in posterum sollicitudine providere volentes auctoritate apostolica prohibemus, ne quis infra ambitum domorum vestrarum furtum committere, ignem apponere, hominem capere, aut interficere audeat, seu vobis, vel rebus vestris, aut iis, qui ad vos confugerint, violentiam aliquam temeritate qualibet irrogare.
 
 
-[0883C] {#pl.206.0883c}
+[883C] {#pl.206.883c}
 Decernimus ergo, ut nulli omnino hominum liceat praefatum monasterium temere perturbare, vel ejus possessiones auferre, ablatas retinere, minuere, seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione, ac sustentatione concessa sunt usibus omnimodis profutura. Si qua igitur in futurum ecclesiastica, saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita nisi reatum suum digna satisfactione correxerit, potestatis, honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus, sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen. Ego Coelestinus, catholicae Ecclesiae episc. Ego Albinus, Albanen. episc. Ego Octavianus, Ostien. et Velletren. episc. Ego Joannes, Praenestin. episc. Ego Pandulfus, basilicae XII Apostolorum presb. card. Ego Petrus, presb. card. tit. S. Caeciliae. Ego Petrus, presb. card. S. Petri ad Vincula tit. Eudoxiae. Ego Jord., S. Pudentianae tit. Pastoris presb. card. Ego Goffredus, S. Mariae in Via Lata diacon. Ego Joannes, tit. S. Clementis card. Tuscan. episc. Ego Joannes Felix, tit. S. Susannae presbyt. cardin. Ego Roman., presb. card. tit. S. Anastas. Ego Guido, presb. card. S. Mariae trans Tiberim tit. Calisti. Ego Joannes, tit. S. Stephani in Caelio monte presbyt. card. Ego Cinthius, tit. S. Laurentii in Lucina presb. card. Ego Gratian., SS. Cosmae et Damian diac. card. Ego Berardi, S. Adriani diac. card. card. Ego Gregor., S. Mariae in Porticu diac. card Ego Joannes, S. Theodori diac. card. Ego Bernardus, S. Mariae Novae diac. card. Ego Gregorius, Sanctae Mariae in Aquiro diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Lotarius, SS. Sergii et Bacchi diacon. card. Ego Nicolaus, S. Mariae in Cosmedin diacon. card. Ego Gregorius, S. Angeli diac. card.
 
 
-[0884C] {#pl.206.0884c}
+[884C] {#pl.206.884c}
 Dat. Romae, apud S. Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano diac. card., Id. Junii, indict. IX, anno Incarnat. Dominicae 1191, pontif. vero D. Coelestini papae tertii anno primo.
 
 ### XV. Priori et conventui Cantuariensi privilegia varia concedit. (Romae, ap. S. Petrum, Jun. 20)WILKINS, Concil., I, 494.
 XV. Priori et conventui Cantuariensi privilegia varia concedit. (Romae, ap. S. Petrum, Jun. 20)[WILKINS, Concil., I, 494.]
 
 
-[0884D] {#pl.206.0884d}
+[884D] {#pl.206.884d}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis, priori et conventui Cantuar., salutem et apostolicam benedictionem.
 Sicut nobis imminet ex officio profectui religionis intendere, ita nihilominus ex eodem officio, cogimur his, quae statuta regularis ordinis impedire videntur, studio pastoralis sollicitudinis obviare. Eapropter, dilecti in domino filii, dignitatem ecclesiae vestrae studiosius attendentes, et reputantes indignum, ut, cum sitis vinculo monasticae professionis astricti, debeatis alibi quam in vestro capitulo, si quando exceditis, conveniri, praesentibus vobis litteris indulgemus, ne quis fratrum vestrorum, si quando delinquit, ab archiepiscopo vestro cogi possit, ut extra capitulum vestrum judicio sistat, super his maxime qui contingunt beati Benedicti Regulam et vestri ordinis disciplinam; sed vos omnes ab eodem archiepiscopo regulariter et honeste tractari statuimus, prout antiqua et rationabilis ecclesiae vestrae consuetudo requirit. Illud etiam arctius interdicimus, ne praedictus archiepiscopus, aut alia quaelibet ecclesiastica saecularisve persona a vobis vel ab aliquo vestrum juramentum extorqueat, aut vobis impedimentum aliquod praestet, quominus aliquos de vestris pro negotiis ecclesiae vestrae possitis ad apostolicam sedem libere destinare. Sed quoties necessitas vel utilitas postulaverit mittendo unum vel plures de fratribus vestris ad Romanam Ecclesiam, liberam vobis concedimus facultatem. Indulgemus etiam vobis ut secundum Deum ad profectum capituli libere possitis rebus vestris et quiete disponere, et sigillum vestrum sine contradictione cujuslibet retinere; nec idem archiepiscopus vel alia quaevis persona, dispositioni vel administrationi possessionum aut aliarum rerum vestrarum contra privilegia, quae vobis apostolica sedes indulsit, et contra ecclesiae vestrae consuetudinem se audeat immiscere.
 
 
-[0885B] {#pl.206.0885b}
+[885B] {#pl.206.885b}
 Prohibemus insuper ne quis vestrum, non requisita prioris et conventus licentia, septa ipsius ecclesiae exire praesumat; sed quoties archiepiscopus absens fuerit, priori et conventui, juxta ipsius ecclesiae consuetudinem fratribus exeundi licentiam, cum necessitas imminet, vel cum propter negotia vestra laborare ipsos oportet, sit liberum indulgere. Ad hoc nihilominus per hujus scripti paginam interdicimus, ne archiepiscopus priorem vestrum, cum institutus fuerit, contra statuta Lateranensis concilii et consuetudinem ecclesiae vestrae a prioratus administratione, sine manifesta et rationabili causa removeat, vel ab officii exsecutione suspendat.
 
 
-[0885C] {#pl.206.0885c}
+[885C] {#pl.206.885c}
 Nulli ergo omnino hominum liceat hanc paginam nostrae constitutionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0885D] {#pl.206.0885d}
+[885D] {#pl.206.885d}
 Datum Romae, apud S. Petrum, XII Kalendas Julii, pontificatus nostri anno primo.
 
 ### XVI. Priori et fratribus Camaldulensibus jus parochiale ecclesiae S. Margaritae asserit. (Romae, ap. S. Petrum, Jun. 1.)MITTARELLI Annal. Camaldul., App., p. 183.
@@ -268,13 +267,13 @@ COELESTINUS, episcopus, servus servorum Dei, dilectis filiis priori et fratribus
 Cum a nobis petitur quod justum est et honestum et vigor aequitatis et ordo exigit rationis ut id per sollicitudinem officii nostri ad debitum perducatur effectum. Eapropter, dilecti in Domino filii, vestris justis postulationibus grato concurrentes assensu, jus parochiale quod ecclesia vestra Sanctae Margaritae per quadraginta annos tenuit inconcusse, donationes quoque seu concessiones quas patroni vel alii fideles juste fecerunt, decimas etiam et alia jura ecclesiae vestrae vobis competentia, sicut ea universa a quadraginta annis canonice et sine controversi a possidetis, vestrae devotioni auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus. Nulli ergo, etc. Si quis autem, etc.
 
 
-[0886A] {#pl.206.0886a}
+[886A] {#pl.206.886a}
 Datum Romae, apud Sanctum Petrum, Kal. Julii, pontificatus nostri anno primo.
 
 ### XVII. Monasterium S. Anastasii apud Aquas Salvias tuendum suscipit et ejus possessiones ac bona confirmat. (Romae, ap. S. Petrum, Jul. 6.)RATTI, Storia di Genzano, p. 96.
 
 
-[0886B] {#pl.206.0886b}
+[886B] {#pl.206.886b}
 XVII. Monasterium S. Anastasii apud Aquas Salvias tuendum suscipit et ejus possessiones ac bona confirmat. (Romae, ap. S. Petrum, Jul. 6.)[RATTI, Storia di Genzano, p. 96.]
 
 ### XVIII. Ad capitulum Narbonense.--Confirmat translationem Berengarii episcopi Ilerdensis ad metropolim Narbonensem. (Romae, ap. S. Petrum, Jul. 22.)MANSI, Concil., XXI, 614.
@@ -282,11 +281,11 @@ XVIII. Ad capitulum Narbonense.--Confirmat translationem Berengarii episcopi Ile
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis capitulo Narbonensi, salutem et apostolicam benedictionem.
 
 
-[0886C] {#pl.206.0886c}
+[886C] {#pl.206.886c}
 Quod episcoporum mutationes utilitatis vel necessitatis causa possint auctoritate apostolica licite fieri, tam canonum statuta quam antiqua sanctorum Patrum exempla manifestius protestantur. Etenim beatus Petrus, magister noster et princeps, de Antiochia Romam translatus est, ut ibi magis proficeret. Eusebius quoque Alexandriam, Felix Ephesum pro eadem causa fuit hujus almae sedis auctoritate translatus. Hac itaque ratione considerationis et aliarum plurium mutationis exemplis inducti, nimirum respicientes ad utilitatem Narbonensis Ecclesiae et necessitatem temporis, quo in vestris partibus haeresum et sectarum studia diversa guerrarumque conflictus solito amplius invaluisse dicuntur, inspecta etiam idoneitate personae, inquam, laudabiliter convenistis, licet ab initio contradictores aliqui obstitissent, de communi tamen fratrum consilio electionem quam de venerabili fratre nostro Berengario episcopo Ilerdensi fecistis ratam habemus, et, auctoritate apostolica confirmantes, ipsum vobis concedimus in pastorem. Mandamus itaque vobis atque praecipimus quatenus deinceps ei debitum honorem et obedientiam tanquam spirituali Patri vestro appellatione remota tam hilariter quam humiliter impendatis, et ita erga eum vos exhibere curetis, ut et ipse, sicut pater sollicitus, de regimine vestro debeat commendari, et vos tanquam devotos filios de obedientia eidem exhibita digna laudum praedicatio prosequatur. Credimus siquidem et speramus quod qui in abbatia et episcopatu se gessit utiliter et honeste, in archiepiscopatu, opitulante Domino, ea poterit operari quae et in temporalibus Ecclesiae vestrae proficient, et in spiritualibus correctionem atque meliorationem divina cooperante virtute praestabunt.
 
 
-[0887A] {#pl.206.0887a}
+[887A] {#pl.206.887a}
 Datum Romae, apud sanctum Petrum, XI Kalendas Augusti, pontificatus nostri anno primo.
 
 ### XIX. Monasterii S. Gisleni protectionem suscipit, possessionesque ac jura confirmat. (Romae, ap. S. Petrum, Jul. 27.)REIFFENBERG, Monuments, t. VIII, p. 409.
@@ -294,56 +293,56 @@ XIX. Monasterii S. Gisleni protectionem suscipit, possessionesque ac jura confir
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati monasterii Sancti Gisleni ejusque fratribus, tam praesentibus quam futuris, regularem vitam professis, in perpetuum.
 
 
-[0887B] {#pl.206.0887b}
+[887B] {#pl.206.887b}
 Quoties a nobis petitur quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere et petentium desideriis congruum suffragium impertiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et praefatum monasterium Sancti Gisleni, in quo divino estis obsequio mancipati, ad exemplar praedecessorum nostrorum felicis recordationis Alexandri et Lucii, Romanorum pontificum, sub beati Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus, in primis siquidem statuentes ut ordo monasticus, qui, secundum Deum et beati Benedicti Regulam, in eodem monasterio institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exponenda vocabulis:
 
 
-[0887C] {#pl.206.0887c}
+[887C] {#pl.206.887c}
 Locum ipsum in quo praefatum monasterium situm est, cum omnibus pertinentiis suis; villam Hornut cum omnibus pertinentiis suis; in villa Slogia, curtem dominicatam et carrucatam terrae arabilis, cum curtilibus et omni decima tam ipsius terrae quam omnium feudorum ejusdem villae; decimas quas habetis de terris Sancti Petri; decimam de vinea Hugonis; villare, quod dicitur Ultramontes cum appendiciis suis Harminiacum et Beweniis; decimam de curte et de terris Sancti Landelini; in Novella, terram arabilem unius carrucatae; quartam partem villae Blelgiis cum pertinentiis suis, et districto; villam Waherias et curtem dominicatam, ab omni advocatione et decima liberam; in villa, quae dicitur Wamia, allodium Gonteri et Aegidii, filii ejus, de Cing terramque Hugonis de Aengien cum aliis terris, curtilibus, redditibus, pratis et silvis: partem villae Durni cum villa et districto; ecclesiam quam sub annuo censu centum solidorum Cameracensis monetae ab ecclesia Sancti Gaugerici possidetis; in villa Chasnen, curtem dominicatam, cum terris, pratis, aquis, silvis et curtibus, et portione decimae ab omni dominio libera et ab aliis partibus divisa; in villa, quae dicitur Harchies, tres fertones ad pondus Flandriae, quae Alnensis debet Ecclesia pro terra Heluidis (seu Helvidis); in Resbaco, curtem dominicatam et tres partes totius allodii, tam in terris quam in silvis, in aquis, pratis et redditibus, cum districto; apud Runcherias, sex marcas argenti, ad pondus coloniae, quas debet Camberonensis Ecclesia sub annuo censu pro ejusdem loci terris et altari, cum capella de Herieri ponte; altare de Cella cum appendiciis suis Hornut, et quaternione; ecclesiam de Durno, cum appendiciis suis Blelgiis, Hercana, Astices et Slogio; ecclesiam de Villari, cum appendiciis suis Harminiaco et Bewengiis; ecclesiam de Wamia, cum suis pertinentiis Wamiolo et Resiniis; Basecles cum appendiciis suis; Altregium cum capella de villa, cum omnibus appendiciis suis, ab omni exactione liberum, praeter episcopi obsonium; apud Imbrechies, curtem et terras dominicatas cum pratis et aquis, duas partes communis allodii, ab omni exactione liberas; altare de Bossut, a personatu et ab omni exactione liberum, praeter aunuum sex solidarum redditum pro episcopi obsonio; altare de Baldurno, cum appendicio suo Villeroth, ab omni exactione liberum, praeter annuum trium solidorum redditum pro episcopi obsonio; altare de Eligenies (Elignies) et de Tumaides; capellam de Ramegnies, liberam a personatu et omni exactione, praeter episcopi obsonium; Abechias, cum appendiciis suis Belchi, Molembais, Popiola, Pierwez et aliis appendiciis suis; altaria quoque a bonae memoriae Nicolao, quondam Cameracensi episcopo, vobis collata et ejusdem privilegiis confirmata; Harchies, cum appendiciis suis Grandi ecclesia, Stambrusia et capella de Equicampo; altare de Blatum, liberum et sine personatu; capellam de Wierez, liberam, praeter sonegium duodecim denariorum; altare de Thulin, cum appendicio suo Hainin; altare de Hunchignies; altare de Herselle; altare de Rascengien; altare de Humbergher; altare de Gog cum terra et aliis appendiciis suis; altare de Louvignies cum appendiciis suis Volziis et capella de Squery; capellam Velfagt, et capellam de Herieriponte, liberas ab omni exactione et personatu; in villa Alemans, curtem dominicatam et decimam ipsius curtis et terrae ad eamdem curtem pertinentis, in terris, vineis, pratis et silvis; curtem et terras dominicatas apud Altregium et partes communis allodii in terris, aquis, pratis, silvis et redditibus, ab omni exactione et advocatione liberas; villam Bassecles cum omnibus appendiciis suis et villicationem ejusdem villae in eleemosynam monasterio vestro concessam. Praeterea quidquid terrae sive aquae continetur inter Wamiam et Hanneton, ab exitu fontium suorum usque ad loca ubi in Hainam cadunt, et totam piscationem Roae, et totam piscationem a Cremba-Salice usque ad villam Sancti Gisleni, ex altera parte, usque ad Crembam-Salicem, et ex altera parte, versus Roam usque ad locum ubi Roa, adjuncta Hanneton, cadit in Hainam, excepto uno cartili quod ad nobilem mulierem Beatricem de Boussut pertinere dignoscitur, et quidquid juris habetis de venditione lignorum quae super ipsam Hainae ripam, quae Roae proxima est, deposita fuerint, quod Wiltragium nuncupatur, vobis nihilominus confirmamus. Sane novalium vestrorum, quae propriis manibus aut sumptibus colitis, sive de nutrimentis animalium vestrorum nullus a vobis decimas exigere vel extorquere praesumat, liceatque vobis clericos vel laicos e saeculo fugientes liberos et absolutos ad conversionem recipere et eos, absque contradictione aliqua, retinere. Prohibemus insuper ut nulli fratrum vestrorum, post factam in loco vestro professionem, fas sit, absque abbatis sui licentia, de eodem loco, nisi arctioris religionis obtentu, discedere; discedentem vero, absque communium litterarum cautione, nullus audeat retinere. Cum autem omnibus generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Libertates praeterea et immunitates nec non antiquas et rationabiles consuetudines, ecclesiae vestrae concessas et hactenus observatas, ratas habemus et eas futuris temporibus illibatas manere sancimus. Inhibemus insuper ne quis in vos vel ecclesias vestras, sine manifesta et rationabili causa, excommunicationis vel interdicti sententiam promulgare praesumat. Sepulturam quoque ipsius loci liberam esse decernimus, ut eorum devotioni et extremae voluntati qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum a quibus mortuorum corpora assumuntur. Obeunte vero te, nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu vel fratrum pars consilii sanioris, secundum Dei timorem et beati Benedicti Regulam, providerint eligendum.
 
 
-[0889D] {#pl.206.0889d}
+[889D] {#pl.206.889d}
 Decernimus ergo, ut nulli omnino hominum liceat praefatum monasterium temere perturbare aut ejus possessiones auferre, vel ablatas retinere, minuere seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum pro quorum gubernatione ac sustentatione concessa sunt usibus omnimodis profutura, salva sedis apostolicae auctoritate et dioecesani episcopi canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona, hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi, etc. Cunctis autem etc., quatenus et hic fructum bonae actionis percipiant et apud districtum judicem praemia aeternae pacis inveniant. Amen.Ego Guido, presbyter cardinalis Sanctae Mariae, Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Pandulphus, presbyter cardinalis basilicae XII Apostolorum. Ego Joannes, tituli Sancti Clementis, cardinalis, Tusculanus episcopus. Ego Romanus, tituli Sanctae Anastasiae, presbyter cardinalis. trans Tiberim, tituli Calisti. Ego Cinthius, tituli Sancti Laurentii in Lucina, presbyter cardinalis. Ego Albinus, Albanensis episcopus. Ego Octavianus, Ostiensis et Velletrensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Petrus, Portuensis, Sanctae Rufinae episcopus. Ego Gerardus, Sancti Adriani diaconus cardinalis. Ego Gregorius, Sanctae Mariae in Porticu diaconus cardinalis. Ego Joannes, Sancti Theodori diaconus cardinalis. Ego Gregorius, Sanctae Mariae in Aquiro diaconus cardinalis. Ego Lotarius, Sanctorum Sergii et Bacchi diaconus cardinalis. Ego Nicolaus, Sanctae Mariae in Cosmedin diaconus cardinalis.
 
 
-[0890C] {#pl.206.0890c}
+[890C] {#pl.206.890c}
 Datum Romae apud Sanctum Petrum, per manum Aegidii, Sancti Nicolai in Carcere Tulliano diaconi cardinalis, VI Kalendas Augusti, indictione nona, Incarnationis Dominicae 1191, pontificatus vero domni Coelestini III papae anno primo.
 
 ### XX. Monasterio Cluniacensi monasterium Balmense asserit. (Romae, ap. S. Petrum, Jul. 28.) Bullar. Cluniac., 95.
 XX. Monasterio Cluniacensi monasterium Balmense asserit. (Romae, ap. S. Petrum, Jul. 28.)[ Bullar. Cluniac., 95.]
 
 
-[0890D] {#pl.206.0890d}
+[890D] {#pl.206.890d}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati Cluniacensis monasterii, ejusque fratribus, tam praesentibus quam futuris, regularem vitam professis, in perpetuam memoriam.
 Gloriosa et admirabilis divinae providentia majestatis ad hoc diversos gradus et ordines in Ecclesia sua constituit, ut, dum inferiores superioribus debitam obedientiam et reverentiam exhiberent, una fieret ex diversitate connexio, et ordinabiliter gereretur officiorum administratio singulorum. Sicut autem filii obedientiae in sinu matris Ecclesiae gratiosae consolationis uberibus confovendi sunt, ita rebelles et elati, qui per inobedientiam suam quasi peccatum ariolandi et idololatriae scelus incurrunt, severitatis ecclesiasticae disciplinis sunt arctioribus coercendi.
 
 
-[0891A] {#pl.206.0891a}
+[891A] {#pl.206.891a}
 Balmense itaque monasterium, quod per fratres inibi congregatos et odore bonae opinionis et religionis decore splendescere ac florere debuerat, quia veterem hominem cum actibus suis sequebantur, in peccatis eorum, diabolo suadente, contabuit: unde tam in spiritualibus quam in temporalibus miserabiliter fuerat imminutum. Cum autem placuit ei qui ab aeterno cuncta disposuit, ut tantis malis finem imponeret et locum ipsum ad obsequium suum misericorditer revocaret facies eorumdem fratrum implere ignominia voluit, ut per hoc nomen suum inquirerent, et ad viam rectitudinis inviti etiam remearent.
 Hac itaque justitia praeeunte, felicis recordationis Eugenius papa, praedecessor noster praedictum Balmense monasterium cum pertinentiis suis Cluniacensi Ecclesiae in perpetuum statuit possidendum, et privilegii sui munimine confirmavit. Nos itaque tam ipsius Eugenii quam felicis recordationis Urbani papae praedecessorum nostrorum vestigiis inhaerentes, praefatum monasterium, sicut illud juste et rationabiliter vobis concessum esse dignoscitur, cum omnibus quae impraesentiarum juste et canonice possidet, aut in futurum justis modis, praestante Domino, poterit adipisci, vobis et per vos Ecclesiae vestrae auctoritate apostolica confirmamus, et praesentis scripti privilegio communimus, ea videlicet ratione, ut ordo monasticus ibi secundum institutionem Cluniacensium fratrum futuris temporibus inviolabiliter observetur, et pro rebellione, contumacia et offensa, quam Balmensis monasterii abbas et fratres adversus sanctam Romanam exercuerunt Ecclesiam, quicunque regimen in eodem loco per vos pro tempore obtinuerit nunquam abbatis sed prioris nomen tantummodo sortiatur.
 
 
-[0891C] {#pl.206.0891c}
+[891C] {#pl.206.891c}
 Decernimus ergo, ut nulli omnino hominum fas sit praefatum monasterium temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet exactionibus fatigare; sed omnia integra conserventur eorum pro quorum gubernatione et sustentatione concessa sunt, usibus omnimodis profutura, salva nimirum apostolicae sedis auctoritate. Si qua igitur in futurum ecclesiastica saecularisve persona, hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine divinae ultioni subjaceat. Cunctis autem eidem loco jura sua servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus catholicae Ecclesiae episcopus. Ego Joannes, tit. S. Clementis cardinalis Tusculanus episcopus. Ego Joannes Felix, tit. S. Susannae presbyter cardin. Ego Romanus, tit. S. Anastasiae presb. card. Ego Hugo presb. card. S. Martini tit. Equicii. Ego Cynthius, tit. S. Laurentii in Lucina presb. card. Ego Albinus, Albanensis episcopus. Ego Octavianus, Ostiensis et Velletrensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Petrus, Portuensis et S. Rufinae episcopus. Ego Gerardus, S. Adriani diac. card. Ego Gregorius, S. Mariae in Porticu diac. card. Ego Joannes, diac. card. S. Theodori. Ego Gregorius, S. Mariae in Aquiro diac. card. Ego Gregorius, S. Georgii ad Velum Aureum diaconus cardinalis.
 
 
-[0892B] {#pl.206.0892b}
+[892B] {#pl.206.892b}
 Datum Romae, apud Sanctum Petrum, per manum Aegidii Sancti Nicolai in Carcere Tulliano diaconi cardinalis, V Kalendas Augusti, indictione IX Incarnationis Dominicae anno 1191, pontificatus vero domni Coelestini papae III anno primo.
 
 ### XXI. Privilegium pro Henrico Leone et filiis ejus, ne qua excommunicari possint persona, nisi a summo pontifice vel legato ejus a latere. (Romae, ap. S. Petrum, Aug. 5.) Orig. Guelf., III, 563
 XXI. Privilegium pro Henrico Leone et filiis ejus, ne qua excommunicari possint persona, nisi a summo pontifice vel legato ejus a latere. (Romae, ap. S. Petrum, Aug. 5.)[ Orig. Guelf., III, 563]
 
 
-[0892C] {#pl.206.0892c}
+[892C] {#pl.206.892c}
 COELESTINUS episcopus, servus servorum Dei, dilecto filio nobili viro HENRICO duci, salutem et apostolicam benedictionem.
 Si aliquando fidelium omnium mater, Romana videlicet Ecclesia cuiquam principum quem puram semper erga se devotionem habuisse recolit, aliquid praerogativae clementiae indulget; quod eam decet exsequitur, nec alicui videri grave debet aliquatenus vel absurdum. Eapropter, dilecte in Domino fili, tuis justis precibus inclinati et fervorem devotionis, quam erga praedecessores nostros hactenus habuisti et ad personam nostram specialiter habere dignosceris, attendentes, ne cuilibet passim liceat te per ecclesiasticam sententiam temere praegravare, nobilitati tuae de benignitate sedis apostolicae indulgemus, ne quis in personam tuam, vel personas filiorum tuorum, excepto Romano tantum pontifice, vel legato specialiter ab ipsius latere destinato, nisi de speciali forte mandato nostro, seu illorum qui nobis successerint, excommunicationis sententiam audeat promulgare, nisi forte talis excessus fuerit, qui ex ipso facto poenam excommunicationis importet. Quod, si aliqua forte fuerit levitate praesumptum sententiam, talem, velut in contemptum sedis apostolicae latam, decernimus non tenere.
 
 
-[0892D] {#pl.206.0892d}
+[892D] {#pl.206.892d}
 Nulli ergo omnino hominum liceat hanc paginam indulgentiae nostrae infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli, apostolorum ejus se noverit incursurum.
 
 
-[0893A] {#pl.206.0893a}
+[893A] {#pl.206.893a}
 Datum Romae, apud Sanctum Petrum, Non. Augusti, pontificatus nostri anno primo.
 
 ### XXII. Monasterii S. Ragniberti Jurensis protectionem suscipit, disciplinamque ac possessiones confirmat. (Romae, ap. S. Petrum, Aug. 5.)GUICHENON, Histoire de Bresse et de Bugey, p. 234.
@@ -351,31 +350,31 @@ XXII. Monasterii S. Ragniberti Jurensis protectionem suscipit, disciplinamque ac
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis HUMBERTO abbati Sancti Ragniberti Jurensis ejusque fratribus, tam praesentibus quam futuris regularem vitam professis, salutem perpetuam.
 
 
-[0893B] {#pl.206.0893b}
+[893B] {#pl.206.893b}
 Quoties postulatur a nobis quod religioni et honestati convenire dignoscitur, omnino nos decet libenter concedere, et petentium desideriis congruum suffragium impartiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatum monasterium, in quo divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus; in primis siquidem statuentes, ut ordo monasticus, qui secundum Deum, ac beati Benedicti Regulam in eodem monasterio noscitur institutus, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis, vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0893C] {#pl.206.0893c}
+[893C] {#pl.206.893c}
 Locum ipsum in quo dictum monasterium situm est, cum omnibus pertinentiis suis, et cum burgo adjacenti; cellam de Chamon, ecclesiam Sancti Michaelis de Monte-Audrico, ecclesiam Sancti Petri de Villari Lagerio cum omnibus appendiciis earum; cellam de Villars Sales, ecclesiam Sancti Juliani de Monte-Majori cum omnibus appendiciis earum, cellam Sanctae Mariae de Graveriis et ecclesiam Sancti Petri de Sanciaco, ecclesiam Sancti Petri de Asperomonte, ecclesiam Sancti Baldufi, ecclesiam de Manusco cum appendiciis earum, cellam Sanctae Mariae de Lueys, ecclesiam Sanctae Mariae de Janua, ecclesiam de Luziaco, ecclesiam Sancti Desiderii, ecclesiam de Campanieu cum appendiciis earum; ecclesiam Sancti Petri de Benoncia, ecclesiam Sancti Andreae de Tenayo, ecclesiam Sancti Mauritii de Argit, ecclesiam Sancti Martini de Vaugiis, ecclesiam Sancti Laurentii de Onciaco, ecclesiam Sancti Petri de Aranda, cellam Sancti Michaelis de Rupae, ecclesiam Sancti Mauritii de Langiis, ecclesiam Sancti Hilarii de Torciaco, ecclesiam Sancti Martini de Cleysieu, ecclesiam Sancti Martini de Varey, ecclesiam Sancti Mauritii de Ambutriaco, ecclesiam Sancti Mauritii de Meyri, ecclesiam Sancti Andreae de Rigniaco, cellam Sancti Petri de Vilieu, ecclesiam Sanctae Mariae de Hospitalari, capellam Sanctae Magdalenae de Loyes, cellam Sancti Christophori de Burgo, cellam Sancti Vincentii de Faramans, ecclesiam Sancti Martini de Stingiaco, cum appendiciis earum. Liceat quoque vobis clericos et laicos, liberos et absolutos, de saeculo fugientes, ad conversionem recipere, et eos absque contradictione aliqua retinere. Prohibemus insuper, ut nulli fratrum vestrorum post factam in eodem loco professionem, sine abbatis sui licentia, nisi strictioris religionis obtentu, fas sit ab eodem loco discedere. Paci quoque et tranquillitati vestrae paterna sollicitudine providere volentes, auctoritate apostolica prohibemus ut infra clausuras locorum, seu grangiarum vestrarum, nullus rapinam sive furtum committere, ignem apponere, hominem capere vel interficere, seu aliquam violentiam temere audeat exercere. Statuimus insuper ut nullus infra parochias vestras, ecclesiam vel oratorium de novo, sine vestra et dioecesani episcopi licentia, aedificare praesumat, salvis indulgentiis Romanorum pontificum. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Chrisma vero, oleum sanctum, consecrationes altarium, seu basilicarum, ordinationes monachorum qui ad sacros ordines fuerint promovendi, a dioecesano episcopo, siquidem catholicus fuerit, et gratiam atque communionem apostolicae sedis habuerit, vobis sine pravitate aliqua praecipimus exhiberi.
 
 
-[0894C] {#pl.206.0894c}
+[894C] {#pl.206.894c}
 Decernimus ergo ut nulli omnino hominum liceat praefatum monasterium temere perturbare vel ejus possessiones auferre, ablatas retinere, vel minuere seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione et sustentatione concessa sunt usibus omnimodis profutura, salva sedis apostolicae auctoritate, et dioecesani episcopi canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi peccatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine; districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus, sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen.
 
 
-[0894D] {#pl.206.0894d}
+[894D] {#pl.206.894d}
 Datum Romae, apud Sanctum Petrum, per manum Aegidii Sancti Nicolai in Carcere Tulliano diaconi cardinalis, Nonis Augusti, indictione IX, Incarnationis Dominicae 1191, pontificatus vero domni Coelestini papae III, anno primo. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Octavianus, Ostiensis et Velleterensis episcopus. Ego Joannes, Praenestinus episcopus Ego Joannes, tituli Sancti Clementis, cardinalis Tusculanus. Ego Joannes Felix, tituli Sanctae Susannae presbyter cardinalis. Ego Guido, presbyter cardinalis Sanctae Mariae trans Tiberim, tituli Calisti. Ego Hugo, presbyter cardinalis Sancti Martini. Ego Beraldus, Sancti Adriani diaconus cardinalis. Ego Gregorius, Sanctae Mariae in Porticu diaconus cardinalis. Ego Joannes, Sancti Theodori diaconus cardinalis. Ego Nicolaus, Sanctae Mariae in Cosmedin diaconus cardinalis.
 
 ### XXIII. Praepositi et fratrum ecclesiae S. Nicolai Stendalensis privilegium confirmat, ut sacramenta ecclesiastica, si dioecesanus episcopus recusaverit tribuere, a quolibet episcopo accipiant. (Romae, ap. S. Petrum, ut videtur, Aug. 7.)RIEDEL, Cod. diplom. Brandenburg., I, V, 26.--Vide Privilegium iisdem a Clemente III concessum, Patrologiae tom. CCIV, sub num. 60.
 
 
-[0895B] {#pl.206.0895b}
+[895B] {#pl.206.895b}
 XXIII. Praepositi et fratrum ecclesiae S. Nicolai Stendalensis privilegium confirmat, ut sacramenta ecclesiastica, si dioecesanus episcopus recusaverit tribuere, a quolibet episcopo accipiant. (Romae, ap. S. Petrum, ut videtur, Aug. 7.)[RIEDEL, Cod. diplom. Brandenburg., I, V, 26.--Vide Privilegium iisdem a Clemente III concessum, Patrologiae tom. CCIV, sub num. 60.]
 
 ### XXIV. 1. In ecclesia S. Nicolai Stendalensis, invitis fratribus, synodum fieri eamque interdicto affici vetat.--2. Praeposito et fratribus S. Nicolai Stendalensis asserit privilegium de animarum cura, a Lucio III datum. (Romae, ap. S. Petrum, ut videtur. Aug. 7.)Vide RIEDEL, ubi supra.
 
 
-[0895C] {#pl.206.0895c}
+[895C] {#pl.206.895c}
 XXIV. 1. In ecclesia S. Nicolai Stendalensis, invitis fratribus, synodum fieri eamque interdicto affici vetat.--2. Praeposito et fratribus S. Nicolai Stendalensis asserit privilegium de animarum cura, a Lucio III datum. (Romae, ap. S. Petrum, ut videtur. Aug. 7.)[Vide RIEDEL, ubi supra. ]
 
 ### XXV. Ecclesiae S. Nicolai Stendalensis protectionem suscipit. (Romae, ap. S. Petrum, Aug. 9.) Ibid.
@@ -383,7 +382,7 @@ XXV. Ecclesiae S. Nicolai Stendalensis protectionem suscipit. (Romae, ap. S. Pet
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis praeposito S. Nicolai in Stendale ejusque fratribus tam praesentibus quam futuris canonice substituendis, in perpetuum.
 
 
-[0895D] {#pl.206.0895d}
+[895D] {#pl.206.895d}
 . . . Vestris justis postulationibus clementer annuimus et praefatam ecclesiam S. Nicolai, in qua divino estis obsequio mancipati, ad exemplar piae recordationis Clementis papae praedecessoris nostri, in jus et proprietatem beati Petri sub apostolicae sedis protectione suscipimus, et in futurum concessione pontificali munimus, statuentes ut quascunque possessiones, etc.
 Datum Romae, apud Sanctum Petrum, V Idus Augusti, anno Incarnationis Dominicae 1191, pontificatus Coelestini papae III anno primo.
 
@@ -391,16 +390,16 @@ Datum Romae, apud Sanctum Petrum, V Idus Augusti, anno Incarnationis Dominicae 1
 XXVI. Ecclesiae S. Mariae et S. Joannis evangelistae Suerinensis protectionem suscipit, bonaque ac privilegia confirmat. (Romae, ap. S. Petrum, Oct. 24.)[LUNIG, Spicil. eccles., II, Append., 154.]
 
 
-[0896A] {#pl.206.0896a}
+[896A] {#pl.206.896a}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis canonicis Sverinensis Ecclesiae tam praesentibus quam futuris canonice substituendis, in perpetuum.
 Apostolici moderaminis clementiae convenit ecclesiasticos viros diligere et eorum loca pia protectione munire. Dignum namque et honestati conveniens esse dignoscitur, ut qui ad ecclesiarum regimen assumpti sumus, eos a pravorum hominum nequitia tueamur et apostolicae sedis patrocinio foveamus. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et felicis recordationis Clementis papae praedecessoris nostri, vestigiis inhaerentes, praefatam Sverinensem Ecclesiam in honore beatae Dei genitricis Mariae et beati Joannis evangelistae dedicatam, et a nobili viro II. duce dotatam, in quo divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus, statuentes ut quascunque possessiones, quaecunque bona eadem Ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0896C] {#pl.206.0896c}
+[896C] {#pl.206.896c}
 In Brezne XXX mansos, in Ylowe IV villas, Curiwiz, Mentina, Qvazentin, Insliz; in Suerin villam unam, Liscowe quae, mutato nomine, Alta villa vocatur; in Silasne Rampe, in Sadelbandingen Borist; ultra Albiam, Virichim et curias apud Todendorp; Nauliz juxta Lugouve; navale teloneum in Plote, parochiam in Sverin cum omni jure; medietatem decimae in Sclazne, tertiam partem decimae in Mikelenburch, tertiam partem decimae in Ylowe, tertiam partem decimae in Zareze, tertiam partem decimae in Warnowe, tertiam partem decimae in Mariz, totam decimam in villis vestris per Sverinensem episcopatum. Ad decanatum ejusdem Ecclesiae II marcas denariorum ex reditibus episcopalibus, I in Mickelenburg, aliam in Ylowe, et II magnas mensuras annonae, quae wichs kepel appellantur; de molendino in aquilonari parte Sverinensis civitatis posito, annuatim I triticei brachii, alteram siliginis; ad luminaria ejusdem ecclesiae novellae teloneum in Plone, et tertiam partem de redditibus in Nauliz. Praeterea liberam electionem in eligendo decanos, praepositos et canonicos, et liberam dispositionem in colligendis stipendiis, sicut hactenus habuistis, auctoritate vobis apostolica confirmamus, et ad exsequias et ad tricesimum, et ad anniversarium, ad solvenda debita, ad servientes remunerandos cujuslibet defuncti canonici, in ecclesia stipendium quod vivus habuit, post ejus obitum, sicut Ecclesiae vestrae consuetudinis est, per annum vacare decernimus. Honorem quoque et dignitatem pontificalis sedis, quam Sverinensis Ecclesia hactenus habuisse dignoscitur, per praesentis scripti paginam eidem loco auctoritate apostolica confirmamus. Universam quoque dotem ad usum episcopi assignatam perpetua stabilitate saepe dictae Ecclesiae nihilominus confirmamus, totam videlicet terram Butisowe cum omni utilitate et pertinentiis suis, VI villas in Ylowe, Moytz, Ledarsiz, Gugulvosei, Jastrowe, Pancoviz, Gnesdiz, Liuzchou, et Goderaoc; in Kizin, Wotencha, prope Dimin, cum aliis villis; villam in Muriz et aliam in Warnowe; insulam Sverin adjacentem usque ad rivulum, et aliam insulam prope Dobin, quae Libiz dicitur.
 
 
-[0897B] {#pl.206.0897b}
+[897B] {#pl.206.897b}
 Decernimus ergo, ut nulli omnino hominum liceat praefatam Ecclesiam temere perturbare, aut ejus possessiones auferre vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione et sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate et dioecesani episcopi canonica justitia.
 Si qua igitur in futurum, etc.
 Datum Romae, apud S. Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis, VIII Kalend. Novembris, indictione X, Incarnationis Dominicae anno 1191, pontificatus vero domni Coelestini papae III anno primo
@@ -408,13 +407,13 @@ Datum Romae, apud S. Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano di
 ### XXVII. Umberto archiepiscopo Arelatensi? concedit ut per censuras ecclesiasticas inordinationes in Provincia exortas compescat. (Laterani, Nov. 5.)PAPON, Histoire gén. de Provence, t. II, p. 27.
 
 
-[0897C] {#pl.206.0897c}
+[897C] {#pl.206.897c}
 XXVII. [ Umberto archiepiscopo Arelatensi?] concedit ut per censuras ecclesiasticas inordinationes in Provincia exortas compescat. (Laterani, Nov. 5.)[PAPON, Histoire gén. de Provence, t. II, p. 27.]
 COELESTINUS episcopus, etc.
 Cum Redemptor humani generis pacem inter Deum et hominem reformaturus in terras descenderit, decet fraternitatem tuam inter tuos parochianos ad eam servandam diligenter intendere, et ad hoc pontificalem opem adhibere. Cum igitur tam in civitate tua quam burgo ipsius simultates audiverimus plurimas pullulare, et ex his homicidia et alia dispendia mutua partium provenire, praesentium tibi auctoritate concedimus, ut illos cives tuos vel burgenses, qui pacem et concordiam, juxta commonitionem tuam, cum adversariis contempserint reformare, libere valeas maledicti et excommunicationis vinculo innodare, et eos qui naufragia patientes capiunt vel exspoliant, vel sua illis auferunt, et peregrinos seu mercatores et alios per strata euntes capere vel bona sua diripere, vel augere pedagia de novo praesumpserint, excommunicationis sententia feriendi liberam habeas facultatem; haereticos insuper et qui eos recipiunt et favorem illis impendunt, Aragonenses, Bramantiones, et familias illas extraneas, quae tuam dicuntur provinciam dissipare, et illos praeterea qui eos conducunt, et in castris, villis et civitatibus recipiunt, aut vendunt illis, vel ab eis emunt, seu commercium aliquod cum illis ineunt, eadem possis nostra fretus auctoritate, cessante appellatione, punire.
 
 
-[0898A] {#pl.206.0898a}
+[898A] {#pl.206.898a}
 Datum Laterani, Non. Novembris, pontif. nostri anno primo.
 
 ### XXVIII. Compositionem inter ecclesias S. Mariae et S. Crucis Stampenses factam confirmat. (Laterani, Nov. 7.)FLEUREAU, Les Antiquitez de la ville et du duché d' Estampes, p. 390.
@@ -422,11 +421,11 @@ XXVIII. Compositionem inter ecclesias S. Mariae et S. Crucis Stampenses factam c
 COELESTINUS episcopus, servus servorum Dei, dilecto filio ODONI CLEMENTIS, abbati Sanctae Mariae Stamparum, notario litterarum charissimi in Christo filii nostri Philippi, illustris Francorum regis, salutem et apostolicam benedictionem.
 
 
-[0898B] {#pl.206.0898b}
+[898B] {#pl.206.898b}
 Causae, quae concordia vel judicio terminantur, ne resumant in posterum recidivam, apostolico convenit robore communiri. Inde est quod, tuis precibus inclinati, compositionem, quae inter ecclesiam tuam et ecclesiam Sanctae Crucis, de communi consensu partium intercessit, sicut in scriptis praescripti regis, et episcopi Parisiensis abbatis Sanctae Genovefae, decani, cantoris et cancellarii Parisiensis Ecclesiae delegatorum judicium plenius continetur; et inter vos sine pravitate aliqua intercessit, et hactenus est servata, auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus. Nulli ergo omnino hominum liceat hanc paginam nostrae confirmationis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0898C] {#pl.206.0898c}
+[898C] {#pl.206.898c}
 Datum Laterani, VII Idus Nov., pontificatus nostri anno primo.
 
 ### XXIX. Bulla, qua in primis statuit ut in monte Crucenberg ordo S. Benedicti perpetuo observetur, deinde ut bona ejusdem perpetuo illibata permaneant, et in specie, Erctestedt, Saverhausen, Dsthaimb, Bolthaimb, Heit-Zelle, Ingelmarstadt, Rapuldis, domus ejusdem, et alia in Hersfeld, redditus salis in Salzungen. Insuper concedit generali edicto jus celebrandi divina officia cum allegatis conditionibus, item jus eligendi abbatem juxta Regulam D. Benedicti. (Laterani, Nov. 12.)WENCK, Hess. Landesg., III, Urk., 87.
@@ -435,13 +434,13 @@ XXIX. Bulla, qua in primis statuit ut in monte Crucenberg ordo S. Benedicti perp
 ### XXX. Monachis Clusanis sub excommunicationis poena praecipit ut monachorum Savilianensium diplomata, jam diu retenta, iis reddant. (Laterani, Dec. 2.) Historiae patriae Monum., Chartae, I, 970.
 
 
-[0898D] {#pl.206.0898d}
+[898D] {#pl.206.898d}
 XXX. Monachis Clusanis sub excommunicationis poena praecipit ut monachorum Savilianensium diplomata, jam diu retenta, iis reddant. (Laterani, Dec. 2.)[ Historiae patriae Monum., Chartae, I, 970.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati et monachis Clusinensibus, salutem et apostolicam benedictionem.
 Sicut nolletis ab aliis infestari, sic ab aliorum laesione deberetis cautius, sicut viri religiosi et timentes Dominum, abstinere. Ad audientiam siquidem apostolatus nostri, dilectis filiis abbate et fratribus de Savilliano significantibus, pervenisse noveritis quod vos ipsorum privilegia pro vestrae voluntatis arbitrio detinetis et saepius requisiti hactenus reddere contempsistis. Quia igitur eorum jacturam, sicut qui specialem de ipsis compellimur curam gerere, nolumus sine debita correctione relinquere discretioni vestrae, per apostolica scripta mandamus et districte praecipimus, quatenus eadem privilegia memoratis fratribus sine dilatione ac difficultate reddatis, alioquin noveritis nos venerabili fratri nostro Mediolanensi archiepiscopo firmiter mandavisse ut vos ad hoc, nostra fretus auctoritate, per excommunicationes et interdicti sententiam cogere non postponat.
 
 
-[0899B] {#pl.206.0899b}
+[899B] {#pl.206.899b}
 Datum Laterani, III Nonas Decembris, pontificatus nostri anno primo.
 
 ### XXXI. Ad praelatos Angliae.--Pro Willelmo Eliensi episcopo. (Laterani, Dec. 2.)MANSI, Concil., XXII, 594.
@@ -450,44 +449,44 @@ COELESTINUS episcopus, servus servorum Dei, venerabilibus fratribus archiepiscop
 Cum dilectus in Christo filius noster Richardus illustris rex Anglorum, quando se suscepto signo crucis ad ulciscendam injuriam Redemptoris accinxit, tutelae regni sui curas, quod sicut vir intelligens et requirens Dominum duxit obsequium postponendum, sub apostolica protectione dimiserit, statutum regni sui ac jura et honorem ipsius tanto majori studio conservare volumus et debemus, quanto de nostra protectione confisus, majoribus periculis personam suam et res pro exaltatione sanctae religionis exposuit, et in obsequio Creatoris laudabilius, faciente Domino cum eo signum in bonum, atque ferventius, sicut ex suis operibus elucescit, cognoscitur se habere. Cum igitur quaedam tam contra regnum ipsum, quam contra venerabilem patrem [ f. fratrem] vestrum Willelmum, Eliensem episcopum, apostolicae sedis legatum, cui regnum tradidit gubernandum, per Joannem comitem Moretonii, et per quosdam alios, accepimus attentata, quae nonnulla in se suspicionis continent argumenta et, si vera sunt, non in modicam noscuntur sedis apostolicae contumeliam redundare: eidem praesumptioni tanto maturius duximus occurrendum, quanto ex mora ipsa jam dicto regi et terrae Hierosolymitanae gravius detrimentum ac nobis et Ecclesiae Romanae major inde posset ignominia provenire. Proinde universitati vestrae per apostolica scripta mandamus, et in virtute obedientiae praecipimus, quatenus si, prout nobis insonuit, memoratus comes, vel alius in jam dictum episcopum manus violentas injicere, vel eum capere, vel juramentum quodlibet ab eo per violentiam extorquere, seu eum in captione tenere, seu statum regni a severitate regia in recessu suo dispositum aliquatenus immutare praesumpserit, omni occasione vel simultate postposita, convenientes in unum, praedictum comitem, et omnes antedictae praesumptionis consiliarios, auctores, complices et fautores, accensis candelis et pulsatis campanis, omni appellatione et excusatione, nec non et personarum acceptione postpositis, publice nuntietis vinculo excommunicationis astrictos. Et tandiu faciatis sic excommunicatos ab omnibus arctius evitari, nec non et in terris illorum, et in aliis quas invaserint, praeter poenitentias et parvulorum baptismata, divina penitus sine appellationis obstaculo prohibeatis celebrari officia: donec jam dicto legato tam a captione quam a juramento primitus absoluto, et regno ipso in statum a praenominato rege in recessu suo dispositum reformato, cum testimonio litterarum ipsius legati, et vestrarum, pariter ad sedem veniant apostolicam absolvendi: scituri pro certo quod, si hujus nostri exsecutione praecepti negligentes fueritis aut remissi, non minorem in vos, praestante Deo, duximus ultionem, quam si praedicta injuria personae nostrae vel uni de fratribus nostris esset irrogata.
 
 
-[0900B] {#pl.206.0900b}
+[900B] {#pl.206.900b}
 Datum Laterani, IV Nonas Decembris, pontificatus nostri anno primo.
 
 ### XXXII. Monasterii S. Petri Savilianensis protectionem suscipit possessionesque confirmat. (Laterani, Dec. 5.) Historiae pat. Monum., Chart., I, 973.
 XXXII. Monasterii S. Petri Savilianensis protectionem suscipit possessionesque confirmat. (Laterani, Dec. 5.)[ Historiae pat. Monum., Chart., I, 973.]
 
 
-[0900C] {#pl.206.0900c}
+[900C] {#pl.206.900c}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis WILLELMO abbati et monachis Sancti Petri de Savilliano, tam praesentibus quam futuris, regularem vitam professis, in perpetuum.
 Effectum justa postulantibus indulgere et . . . . . aequitatis et ordo exigit rationis, praesertim quando petentium voluntatem, et pietas adjuvat, et veritas non relinquit. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et praefatum monasterium Sancti Petri de Savilliano, in quo divino mancipati estis obsequio, quod ad jus et proprietatem beati Petri, nullo mediante, pertinere dignoscitur, ad exemplum felicis recordationis Lucii papae praedecessoris nostri sub beati Petri tutela et nostra protectione suscipimus et praesentis scripti privilegio communimus, in primis siquidem statuentes ut ordo monasticus, qui secundum Deum et beati Benedicti Regulam in eodem loco noscitur institutus, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona praedictum monasterium in praesens juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0901A] {#pl.206.0901a}
+[901A] {#pl.206.901a}
 Quidquid habetis in Savilliano, in Strepeto Marenae, villa Maxi, Ricrossae Sarmatario, Duania, Monte Falcono, Sancto Gregorio, Fontana, Cabalario majore, Cavalario Leone, Solaria, Marchione, Salucia, Centallo, Bosnasio, Gragnasio, Nigella, Crespibulo, Cinglio, Lugia, et Morra majore tam in ecclesiis quam in parochiis et earum decimis, terris, vineis, pratis cultis et incultis, rivis et molendinis.
 Sane novalium vestrorum quae propriis manibus aut sumptibus colitis, sive de nutrimentis animalium vestrorum nullus a vobis decimas exigere vel extorquere praesumat. Liceat quoque vobis clericos vel laicos liberos et absolutos, e saeculo fugientes, ad conversionem recipere, et eos absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum, post factam in eodem loco professionem, fas sit de eodem loco absque abbatis sui licentia, nisi . . . obtentu, discedere. Discedentem vero sine tuarum litterarum cautione nullus audeat retinere. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare; chrisma vero, oleum sanctum, consecrationes altarium seu basilicarum, ordinationes clericorum qui ad sacros ordines fuerint promovendi, et caetera ecclesiastica sacramenta a quocunque malueritis suscipietis episcopo, siquidem catholicus fuerit, et gratiam atque communionem apostolicae sedis habuerit, et ea vobis gratis et sine . . . . . aliqua voluerit exhibere. Sepulturam quoque ipsius loci liberam esse decernimus ut eorum devotioni et extremae voluntati qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat. Obeunte vero te, nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu vel fratrum pars consilii sanioris, secundum Dei timorem et beati Benedicti Regulam providerint eligendum.
 
 
-[0901C] {#pl.206.0901c}
+[901C] {#pl.206.901c}
 Decernimus ergo, ut nulli omnino hominum liceat praefatum monasterium temere perturbare aut ejus possessiones auferre vel ablatas retinere, minuere, seu aliquibus vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, et in praedictis ecclesiis dioecesani episcopi canonica justitia. Ad indicium autem hujus perceptae a sede apostolica libertatis, et quod idem monasterium beati Petri juris existit, bizantium unum annis singulis nobis nostrisque successoribus persolvetis. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus, sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Bene valete. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Pandulphus, presb. card. basilicae XII Apostolorum. Ego Joannes, tit. S. Clementis cardinalis Tusculanus. Ego Albinus, Albanus episcopus. Ego Octavianus, Ostiensis et Vellet. episc. Ego Joannes, Praenestinus episcopus. Ego Conradus, S. Adriani diaconus card. Ego Infredus, S. Mariae in Via Lata card. Ego Gregorius, Sanctae Mariae in Porticu diaconus cardinalis. Ego Gregorius, S. Mariae in Aquiro diaconus cardinalis. Ego Gregorius, Sancti Georgii ad Velum aureum diaconus. Ego Lotarius, SS. Sergii et Bacchi diaconus cardinalis.
 
 
-[0902B] {#pl.206.0902b}
+[902B] {#pl.206.902b}
 Datum Laterano, per manus Aegidii Sancti Nicolai in Carcere Tulliano diaconi cardinalis, in Nonis Decembris, indictione X, Incarnationis Dominicae anno 1191, pontificatus vero domni Coelestini papae III anno primo.
 
 ### XXXIII. Hugoni episcopo Coventrensi possessiones quasdam asserit. (Laterani, Dec. 5.) Monastic. Anglic., III, 232
 
 
-[0902C] {#pl.206.0902c}
+[902C] {#pl.206.902c}
 XXXIII. [ Hugoni] episcopo Coventrensi possessiones quasdam asserit. (Laterani, Dec. 5.)[ Monastic. Anglic., III, 232]
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri episcopo Coventrensi, salutem et apostolicam benedictionem.
 Cum a nobis petitur quod justum est et honestum, et vigor aequitatis et ordo exigit rationis, ut id per sollicitudinem officii nostri ad debitum perducatur effectum. Eapropter, venerabilis in Christo frater, tuis justis postulationibus grato concurrentes assensu, ecclesias de Bromlee, de Alrewas et villas de Canok et de Ruggelee cum ecclesiis et caeteris earum pertinentiis in tua dioecesi constitutas, sicut eas tu et ecclesia tua de Lichfield ex donatione regia, juste et sine controversia possidetis; tibi et eidem Ecclesiae auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus.
 
 
-[0902D] {#pl.206.0902d}
+[902D] {#pl.206.902d}
 Nulli ergo omnino hominum liceat hanc paginam nostrae confirmationis infringere vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0903A] {#pl.206.0903a}
+[903A] {#pl.206.903a}
 Datum Laterani, Nonas Decembris, pontificatus nostri anno primo.
 
 ### XXXIV. Clericis Cardonensibus ecclesiam de Liemon asserit. (Laterani, Dec. 16.)GUENTHER. Cod. diplom. I, 474.
@@ -496,7 +495,7 @@ COELESTINUS episcopus, servus servorum Dei, dilectis filiis, clericis ecclesiae 
 Cum ab ecclesiasticis viris a nobis requiritur quod a ratione non deviat, tanto eis faciliorem debemus praebere consensum, quanto eorum cura nobis specialius est commissa. Eapropter, dilecti in Domino filii, vestris justis postulationibus grato concurrentes assensu, ecclesiam de Liemon, sicut eam metropolitanus vester rationabiliter vobis concessit, et vos eam pacifice possidetis, vobis et ecclesiae vestrae auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus. Nulli ergo omnino hominum liceat hanc paginam nostrae confirmationis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei, et beatorum Petri et Pauli apostolorum ejus, se noverit incursurum.
 
 
-[0903B] {#pl.206.0903b}
+[903B] {#pl.206.903b}
 Datum Laterani, XVII Kal. Januarii, pontificatus nostri anno primo.
 
 ### XXXV. Archiepiscopo Strigoniensi asserit jus regis Hungariae coronandi, et « regiae domus officialium praepositos vinculo anathematis alligandi et in causis spiritualibus judicandi. » (Laterani, Dec. 20.)FÉJER, Cod. diplom. Hung., II, 276.
@@ -505,19 +504,19 @@ XXXV. Archiepiscopo Strigoniensi asserit jus regis Hungariae coronandi, et « re
 ### XXXVI. Ecclesiae Teutonicorum Transilvanorum, praepositurae factae, libertatem confirmat litteris ad Strigoniensem archiepiscopum datis. (Laterani, Dec. 20.) Ibid.
 
 
-[0903C] {#pl.206.0903c}
+[903C] {#pl.206.903c}
 XXXVI. Ecclesiae Teutonicorum Transilvanorum, praepositurae factae, libertatem confirmat litteris ad Strigoniensem archiepiscopum datis. (Laterani, Dec. 20.)[ Ibid. ]
 
 ### XXXVII. Guillelmi, domini Montispessulani, bona privilegiaque confirmat. (Laterani, Dec. 24.)GARIEL, Series praesulum, etc., t. II, p. 240.
 XXXVII. Guillelmi, domini Montispessulani, bona privilegiaque confirmat. (Laterani, Dec. 24.)[GARIEL, Series praesulum, etc., t. II, p. 240.]
 
 
-[0903D] {#pl.206.0903d}
+[903D] {#pl.206.903d}
 COELESTINUS episcopus, servus servorum Dei, dilecto filio nobili viro GUILLELMO, domino Montispes., salutem et apost. bened.
 Considerantes, dilecte in Domino fili, et diligentius attendentes quantum clarae memoriae Guillelmus progenitor tuus S. Rom. Ecclesiae et nobis ipsis in minori officio constitutis devotus exstiterit, sperantes etiam quod sinceram ipsius erga Rom. Ecclesiam et nos ipsos devotionem tua debet strenuitas imitari, petitionibus tuis gratum impertimur assensum, et personam tuam, filium tuum Guillelmum, et bona quae jam rationabiliter possides, aut in futurum justis modis, praestante Domino, poteris adipisci, sub B. Petri et nostra protectione suscipimus, et praesentis scripti patrocinio communimus, statuentes ad instar concessionis fel. mem. Alexandri, praedecessoris nostri, tuo indultae progenitori, ut nulli omnino hominum liceat, nisi Rom. pontifici, vel ei cui specialiter ipse mandaverit, aut legato a latere destinato personam tuam excommunicationis vinculo innodare, nisi ipso genere delicti, sicut ex injectione manuum in clericos vel personas religioni obnoxias, aut ex ignis appositione, te contigerit in sententiam excommunicationis incidere. Capellam quoque tuam, quae in Montepessulano, et aliam quae est in castro de Palude nullus similiter audeat interdicere, quominus tibi, et familiae tuae, exclusis excommunicatis et nominatim interdictis, divina in eis officia celebrentur; de una vero quaque capella, quoniam utraque a progenitoribus tuis B. Petro collata est, unus aureus quotannis nostro Lateranensi palatio, sicut prius constitutum est, persolvatur; ita tamen quod decimae et primitiae, et alia quae ad jus parochiale pertinent, Magalon. Ecclesiae integra conserventur.
 
 
-[0904B] {#pl.206.0904b}
+[904B] {#pl.206.904b}
 Datum Laterani, IX Kal. Jan., pontificatus nostri anno primo.
 
 ### XXXVIII. Theobaldo episcopo Clusino ejusque Ecclesiae omnia bona et jura confirmat. (Laterani, Dec. 27.)MURATORI, Antiq. Ital. VI, 421.
@@ -525,28 +524,28 @@ XXXVIII. Theobaldo episcopo Clusino ejusque Ecclesiae omnia bona et jura confirm
 COELESTINUS episcopus, servus servorum Dei, dilecto fratri nostro THEOBALDO episcopo Clusino, salutem et apostolicam benedictionem.
 
 
-[0904C] {#pl.206.0904c}
+[904C] {#pl.206.904c}
 Miserati inopiam commissae tibi Ecclesiae Clusinae et praedecessorum nostrorum felicis memoriae Honorii, Eugenii, Anastasii et Adriani Romanorum pontificum vestigiis inhaerentes, Ecclesiam ipsam, cui adjutore Domino praesides, sub beati Petri et nostra protectione suscipimus, ut clericos ordines, quascunque possessiones et bona impraesentiarum tua Ecclesia possidet, aut in futurum possidebit, firma tibi tuisque successoribus et illibata permaneant.
 In primis cathedralem ecclesiam Sancti Secundiani, et ecclesiam Sanctae Mustiolae, hospitale Sancti Herenei, plebem Sanctae Mariae de Balneo, plebem Sancti Donati de Radicofano, plebem Sancti Joannis de Queneto, plebem Sanctae Mariae de Spino, cum capella Sancti Joannis, et massaritiis, plebem Sancti Martini de Fabrica, cum omnibus suis pertinentiis, plebem Sancti Joannis de Pupille, plebem Sancti Donati, plebem Sancti Martini cum capella Sancti Quirici de Castello Algisi, plebem Sancti Eleutherii, plebem Sanctae Mariae de Peretulo, plebem Sanctae Mariae de Runcano, plebem Sancti Donati, plebem Sancti Cervasii, plebem Sancti Severi de Verlano, plebem Sancti Terentiani de Materno, plebem Sanctae Mariae de Figline cum capellis suis, plebem Sancti Caesarii, plebem Sanctorum Cosmae et Damiani, plebem Sancti Silvestri, plebem Sancti Victorini cum capella Sancti Martini, plebem Sancti Philippi, Heremum de Vivo, plebem Sanctae Florae, cum omnibus suis pertinentiis, plebem Sancti Petri de Auliano cum capella de Lugnole, et quidquid habetis in ecclesia Sancti Leonardi de Castello de Plano, plebem Sanctae Mariae de Muscia cum capella de Castellione Ugonis, plebem Sancti Laurentii: curtes etiam ejusdem episcopii, videlicet curtem Sanctae Florae de Noceto, curtem de Bugnano cum castello de Potentino et turre sua, sita super flumen Vivo, curtem Sancti Clementis, capellam Sancti Pauli de Moterlo et plebem Sancti Ansani, curtem de Montealtulo, curtem de Capitino et de Lojano, et Corvaja cum capella sua, montem de Torino, curtem de Bruscaja cum castello Ceculo, curtem de Rasarone, cum capella Sancti Adriani, monasterium Sancti Petri in Campo, curtem Sancti Angeli de Cervinaja, plebem Sancti Mamiliani in Cignano, cum suis pertinentiis, curtem Sancti Quirici de Pulsignano, capellam Sancti Pauli, curtem de Puteolo cum capella Sancti Petri, curtem de Casa Majore cum capella, curtem Sancti Salvatoris, curtem de Caliano, curtem de Mugnano, monasterium Sancti Benedicti, situm juxta fluvium Tresiani; ecclesiam Sancti Pauli de Materno, ecclesiam Sancti Andreae de Fracta, capellam Sancti Angeli de Rivo, capellam Sancti Crisanti et Tavernelle cum Roso, ecclesiam Sanctae Honoratae cum omnibus suis pertinentiis, curtem de Petrognano, montem Veneris, curtem de Raspista, curtem de Campilli, curtem Sancti Joannis de Terninano, curtem de Valcalla, curtem de Martiniano, curtem de Resignano, curtem de Fabrica, capellam Sanctae Mariae de Flojano, ecclesiam Sanctae Mariae de Fortunula, curtem de Tilliano, curtem de Pistulla, curtem de Valliano, castellum de Carriolo cum tota curte sua, capellam Sancti Justi cum pertinentiis suis, curtem de Cignano, ecclesiam Sancti Petri, ecclesiam Sancti Laurentii, montem Luculi, quartam partem castelli de Asciano ex testamento comitis Manentis, castellum de Montolla, cum toto districtu suo, et medietatem omnium eorum, quae habuit a Serra de Sarthiano usque ad flumen Clanii, excepto eo, quod habuit in Colle Franculi. Praeterea ecclesiam Sancti Petri, ecclesiam Sancti Silvestri, ecclesiam Sancti Pantaleonis, capellam Sancti Dominici, ecclesiam Sancti Savini, ecclesiam Sancti Joannis de Guerneto, ecclesiam Sancti Hilarii cum omnibus suis pertinentiis, curtem de Murelle cum omnibus pertinentiis suis. Insuper etiam piscarias, quas habetis in Portu de Casali, in Plano de Lignallia, in Vena de Arrone, et circa pontem Clanis superius et inferius, in Ulma et in Volatu.
 
 
-[0905D] {#pl.206.0905d}
+[905D] {#pl.206.905d}
 Decernimus ergo, ut nullus archiepiscopus in praedicta parochia absque Clusini episcopi licentia ecclesias consecrare, chrisma conficere, clericos ordinare, aut publicam poenitentiam dare praesumat. Nullus etiam episcopale jus Clusini episcopatus, quartam videlicet partem decimarum et oblationum tam vivorum quam mortuorum, et alia, quae secundum statuta sacrorum canonum ei debentur, irrationabiliter audeat impedire, vel ipsam ecclesiam temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quomodolibet molestiis fatigare; sed omnia integra conserventur tam clericorum quam pauperum usibus profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica, saecularisve persona, etc. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Pandulfus, basilicae XII Apostolorum presbyter cardinalis. Ego Melior, SS. Joannis et Pauli presbyter cardinalis. Ego Joannes, tit. S. Clementis cardinalis, Tusculanus episcopus. Ego Hugo, presb. card. S. M . . . tit. Equitii. Ego Albinus, Albanensis episcopus. Ego Octavianus, Ostiensis et Velletrensis episc. Ego Joannes, Praenestinus episcopus. Ego Gratianus, SS. Cosmae et Damiani diac. card. Ego Joffredus, S. Mariae in Via Lata diac. card. Ego Bernardus, S. Mariae Novae diac. card.
 
 
-[0906B] {#pl.206.0906b}
+[906B] {#pl.206.906b}
 Datum Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano, VI Kal. Jan., indict. XI, Incarnat. Dom. anno 1191, pontific. vero D. Coelestini papae III anno primo.
 
 ### XXXIX. Stenaro, episcopo Wexionensi, praecipit, ne in Colonis episcopi Lincopiensis possessiones invadat. (Laterani, Dec. 28.)LILJEGREN, Dipl. Suec., I, 124.
 XXXIX. Stenaro, episcopo Wexionensi, praecipit, ne in C[olonis] episcopi Lincopiensis possessiones invadat. (Laterani, Dec. 28.)[LILJEGREN, Dipl. Suec., I, 124.]
 
 
-[0906C] {#pl.206.0906c}
+[906C] {#pl.206.906c}
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri STENARO, Wexionensi episcopo, salutem et apostolicam benedictionem.
 Officium nobis injunctum nos admonet et hortatur ut injuriam patientibus assistamus, et eis per apostolicae auctoritatis subsidium ad obtinendam justitiam, debitum impendamus assensum. Proinde tuae devotioni per apostolica scripta mandamus quatenus venerabilem fratrem nostrum C. Lingacopensem episcopum super his quae possidet et antecessores sui pacifice possederant injurias afficere non praesumas, sed ita eum sua justitia gaudere permittas, quod contra te, requirente justitia, non cogamur animadversionem debitam exercere.
 
 
-[0906D] {#pl.206.0906d}
+[906D] {#pl.206.906d}
 Datum Laterani, V Kal. Januarii, pontificatus nostri anno primo.
 
 ### XL. Cinthio tit. S. Laurentii in Lucina presbytero cardinali, apostolicae sedis legato, et Petro, archiepiscopo Upsaliensi, et Jerpulpho episcopo Scarensi mandat, ut Colonis Lincopiensis et Stenari Wexionensis episcoporum de dioecesium confinio litem discernant. (Laterani, Dec. 31) Ibid.
@@ -554,14 +553,14 @@ XL. C[inthio] tit. S. Laurentii in Lucina presbytero cardinali, apostolicae sedi
 COELESTINUS episcopus, servus servorum Dei, dilecto filio C. Sancti Laurentii in Lat. presbytero cardinali apostolicae sedis legato, et venerabilibus fratribus P. Upsalensi archiepiscopo et J. Scarensi episcopo, salutem et apostolicam benedictionem.
 
 
-[0907A] {#pl.206.0907a}
+[907A] {#pl.206.907a}
 Causam quae vertitur inter venerabiles fratres nostros C. Lingacopensem et S. Wexionensem episcopos super terminis episcopatuum, experientiae vestrae duximus committendam, et appellatione remota, fine debito terminandam, per apostolica scripta mandantes quatenus, partibus ad vestram praesentiam convocatis, audiatis quae fuerint hinc inde proposita diligenter, et causam ipsam, appellatione remota, mediante justitia, terminetis. Quod si omnes his exsequendis nequiveritis interesse, duo vestrum ea nihilominus exsequantur.
 Datum Laterani, II Kal. Januarii, pontificatus nostri anno primo.
 
 ### XLI. Monachis S. Augustini Cantuariensibus concedit « ut possint celebrare divina in generali interdicto. » (Vide Chronica W. Thorn, ap. TWISDEN, Hist. Angl. Script., II, 1839.)
 
 
-[0907B] {#pl.206.0907b}
+[907B] {#pl.206.907b}
 XLI. Monachis S. Augustini Cantuariensibus concedit « ut possint celebrare divina in generali interdicto. » (Vide Chronica W. Thorn, ap. TWISDEN, Hist. Angl. Script., II, 1839.)
 
 ### XLII. Monasterii S. Augustini Cantuariensis « super benedictione abbatis » privilegium confirmat. Vide ibid.
@@ -573,7 +572,7 @@ XLIII. Monasterio S. Augustini Cantuariensi « confirmat ecclesiam de Northborne
 ### XLIV. Monasterio S. Augustini Cantuariensi « confirmat praebendam de Gustone ad vestitum monachorum. » Vide ibid.
 
 
-[0907C] {#pl.206.0907c}
+[907C] {#pl.206.907c}
 XLIV. Monasterio S. Augustini Cantuariensi « confirmat praebendam de Gustone ad vestitum monachorum. » [Vide ibid. ]
 
 ### XLV. Rogero abbati S. Augustini Cantuariensi mandat, videat, « ne aliquis clericorum commissam sibi ecclesiam cuiquam ad firmam assignet. » (Fragmentum ).TWYSDEN, H. A. Scr., II, 1840.
@@ -584,7 +583,7 @@ Audivimus et audientes: et infra: Auctoritate apostolica prohibemus, ne aliquis 
 ### XLVI. Rogero, abbati S. Augustini Cantuariensi permittit, « ut si quis, beneficium ecclesiasticum a monasterio adeptus, solitum fidelitatis juramentum praestare contempserit, eum a beneficii perceptione suspendat. » (Fragmentum. ) Ibid.
 
 
-[0907D] {#pl.206.0907d}
+[907D] {#pl.206.907d}
 XLVI. Rogero, abbati S. Augustini Cantuariensi permittit, « ut si quis, beneficium ecclesiasticum a monasterio adeptus, solitum fidelitatis juramentum praestare contempserit, eum a beneficii perceptione suspendat. » (Fragmentum. )[ Ibid. ]
 COELESTINUS episcopus, servus servorum Dei.
 Cum de antiqua, et infra: Praesentibus tibi litteris indulgemus, ut si quis beneficium ecclesiasticum a monasterio eodem adeptus solitum fidelitatis juramentum praestare contempserit, eum auctoritate nostra a beneficii perceptione suspendas et, donec solitam securitatem praestiterit, facias manere suspensum.
@@ -592,7 +591,7 @@ Cum de antiqua, et infra: Praesentibus tibi litteris indulgemus, ut si quis bene
 ### XLVII. Monasterii Sancti Augustini Cantuariensis privilegia confirmat. Ibid.
 
 
-[0908A] {#pl.206.0908a}
+[908A] {#pl.206.908a}
 XLVII. Monasterii Sancti Augustini Cantuariensis privilegia confirmat. [ Ibid. ]
 
 ### XLVIII. Suenoni episcopo Arusiensi significat, se Absaloni archiepiscopo Lundensi permisisse « ut ei cedendi episcopatui licentiam tribuat. » LANGEBEK, Scriptores rerum Danicarum, t. V, p. 255.
@@ -600,13 +599,13 @@ XLVIII. Suenoni episcopo Arusiensi significat, se Absaloni archiepiscopo Lundens
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri SUENONI Arusiensi episcopo, salutem et apostolicam benedictionem.
 
 
-[0908B] {#pl.206.0908b}
+[908B] {#pl.206.908b}
 Ex litteris venerabilis fratris nostri Absalonis Lundensis archiepiscopi et aliorum relatione didicimus, quod fraternitas tua ita hucusque gessit sollicitudinem pontificalis officii, ut clerus et populus tuae jurisdictioni subjectus et spiritualiter et temporaliter, superna tibi favente gratia, susceperit incrementum. Quia vero propter senectutis molestiam et multiplicitatem gravaminis, quod episcopale officium necessario comitatur, suscepto proposuisti oneri cedere, super quo piae recordationis Urbanus praedecessor noster petitionem tuam ad se directam admisit et indulgentiae tibi scriptum direxit, memorati archiepiscopi duximus haec arbitrio committenda ut et ipse tibi cedendi episcopatui, cum requisieris, licentiam tribuat et provideat juxta facultatem ecclesiae tuae de bonis ejus, unde honeste valeas sustentari et faciat quae super hoc statuerit firmiter observari 1 .
 
 ### XLIX. Absaloni archiepiscopo Lundensi congruenter epistolae superiori scribit. ( Ibid., p. 256.)
 
 
-[0908C] {#pl.206.0908c}
+[908C] {#pl.206.908c}
 XLIX. Absaloni archiepiscopo Lundensi congruenter epistolae superiori scribit. ( Ibid., p. 256.)
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri ABSALONI Lundensi archiepiscopo, salutem et apostolicam benedictionem.
 Eam de tua sinceritate conscientiam semper habuimus, ut auctoritate sedis apostolicae non requireres exsequendum, nisi quod nosceres aequitate honestateque subnixum. Unde tanto securius tuae postulationibus fraternitatis annuimus, quanto puritatem conscientiae tuae certiori apud nos experimento tenemus. Sicut autem tua nobis charitas litteris intimavit, et ex litterarum venerabilis fratris nostri Suenonis Arusiensis episcopi tenore perspeximus felicis memoriae Urbanus papa, praedecessor noster, episcopo jam dicto indulsit, ut, quia eum senectutis molestia et pastoralis nimium sollicitudo gravabat, cedendi episcopatui, cum vellet, haberet liberam facultatem, arbitrioque tuo commisit, ut ei de episcopatus redditibus quos plurimum augmentaverat, taliter provideres, ut suae sustentationis occasio nulli deinceps gravamen inferret. Nos igitur tuae atque illius postulationi annuere in hac parte volentes, fraternitati tuae per apostolica scripta mandamus, quatenus eidem episcopo, ex quo talis est voluntas ipsius, necessitasque incumbit, auctoritate nostra tribuas cedendi licentiam et provideas juxta facultatem ecclesiae suae, unde congrue, quoad vixerit, valeat sustentari. Nos autem, quod super hoc duxeris faciendum, ratum habendum statuimus et praecipimus inviolabiliter observari.
@@ -614,25 +613,25 @@ Eam de tua sinceritate conscientiam semper habuimus, ut auctoritate sedis aposto
 ### ANNO 1191-1192.
 
 
-[0909A] {#pl.206.0909a}
+[909A] {#pl.206.909a}
 ANNO 1191-1192.
 
 ### L. Episcopis quibusdam mandat de uxore R. Kanuti Suevorum regis, continentiae voto, ob valetudinem suscepto, solvenda. LILJEGREN, Dipl. Suec., I, 682.
 L. [ Episcopis quibusdam] mandat de uxore R. [Kanuti] Suevorum regis, continentiae voto, ob valetudinem suscepto, solvenda. [LILJEGREN, Dipl. Suec., I, 682.]
 
 
-[0909B] {#pl.206.0909b}
+[909B] {#pl.206.909b}
 COELESTINUS III.
 Charissimus in Christo filius noster R. rex illustris Suevorum apostolatui nostro litteris et nuntio humiliter nuntiavit, quod cum esset adolescens et dilecta uxor ejus juvencula, mutua fide voto contrahendi legitimi matrimonii se astringentes, invicem consensum suum, voluntate parentum, arrharum donatione roboraverunt. Postmodum vero clarae memoriae N. patre suo ab inimicis occiso, cum [per bellorum adversitatem] undique premeretur, et habito cum hostibus suis congressu victus fugatusque fuisset, quia timebat, ne ipsa sponsa ab inimicis suis per violentiam raperetur, et alia similis ei non inveniretur in regno, quam sibi posset matrimonialiter copulare: de suorum et ejusdem sponsae parentum consilio factum est, quod in conventu habitum sanctimonialium monasticum sine proposito perpetualiter retinendi suscepit, et ibidem per aliquot annos moram fecit, ne quid ab inimicis injuriae pateretur, quam cum pace reddita et obtento ab inimicis triumpho, solemniter duxisset cum grandi exsultatione uxorem, et ab ea filios suscepisset; unum eorum de communi consensu et electione principum Sue viae in regnum sibi instituit successorem. Procedente vero tempore, praedicta uxor gravi infirmitate correpta, cum se de hac vita crederet recessuram, timore mortis inducta continentiam vovit; cumque rex ipse nollet eam contristare, concessit ad tempus; nunc autem se continere proponit non posse, et quod licite posset fieri arbitrabatur ad torum uxoris suae redire cupit, et ad reprimendas aemulorum suorum detrectationes et obloquia, petiit a nobis dari sibi in mandatis, ut uxorem suam auctoritate nostra, maritali affectione pertractet, non obstante voto continentiae incaute ab ipsa emisso, et ab eodem rege ad tempus approbato.
 
 
-[0909D] {#pl.206.0909d}
+[909D] {#pl.206.909d}
 Verum quia super his nos ad plenum non potuimus elicere veritatem, F. T. cognitionem horum et decisionem canonicam duximus committendam, per apostolica scripta mandantes, ut super his inquiratis diligentius veritatem, et si vobis constiterit, quod praedicta mulier primo fuit inter moniales recepta timore violentiae et rapinae, et propositum confitebatur se habuisse nubendi, cum inter eas moram faceret, praesertim cum postmodum in facie Ecclesiae publice regi nupserit, et usque ad haec tempora cohabitando filios ex ea suscepit, eam denuntietis praefato monasterio non teneri. Non enim factum illud contractum matrimonii potest dirimere, etsi forte posset matrimonium contrahendum impedire. De alio vero ita sollicite discretio fraternitatis vestrae discutiat quod, si inveneritis eamdem gravi infirmitate depressam continentiam vovisse et virum ejus ad tempus praebuisse consensum, maxime si non idem vir peraeque continentiam voverit perpetuam, eamdem viro cohabitare faciatis, et invicem utrumque maritali affectione tractare.
 
 ### ANNO 1192.
 
 
-[0910B] {#pl.206.0910b}
+[910B] {#pl.206.910b}
 ANNO 1192.
 
 ### LI. Liberianae basilicae Praenestinae bona confirmat. (Laterani, Jan. 4.)UGHELLI, Italia sacra t. I, col. 200
@@ -641,14 +640,14 @@ COELESTINUS episcopus, servus servorum Dei . . . .
 . . . . Nosque ab hujusmodi collationibus quatenus ibidem hactenus est servatum, praesenti pagina duximus absolvendos. Ad haec, quia felicis recordationis Clemens papa III praedecessor noster, dum minori officio constitutus Praenestinae sedi praesideret, in ecclesia vestra palatium de proprio fecerit fabricari, Praenestino episcopo, qui pro tempore fuerit, ipsum inhabitandi, aut alii concedendi, seu a vobis aliquid postulandi omnem interdixit occasione qualibet facultatem, nec quis de nostris successoribus alicui palatium ipsum concedere, aut pro eo quod ipsum de proprio construi fecerit, quidquam a vobis debeat postulare, sed ipsum ita ad usum communem libere habeatis in perpetuum, sicut alias domus obtinetis. Praeterea . . . . . qualiter apud ecclesiam vestram a pueritia educatus fuerit, atque nutritus plurimum in veneratione et reverentia locum ipsum habens, cum felicis recordationis Eugenius papa III de duodecim unciis oblationum B. Petri, et ministeriorum tres uncias ecclesiae B. Petri concesserit, ipse de consilio fratrum suorum de novem unciis earumdem oblationum, quae sedi apostolicae remanserunt, vobis, et per vos ecclesiae supradictae unam unciam dedit, concessit in perpetuum, et firmavit, detractis tamen consuetis expensis, quas fieri oportebit pro ipsius modulo quantitatis. Nos vero ipsius vestigiis inhaerentes, tam constitutionem, et concessionem palatii quam etiam donationem unciae ipsius ratam habemus, et eam futuris temporibus illibatam manere sancimus.
 
 
-[0910D] {#pl.206.0910d}
+[910D] {#pl.206.910d}
 Decernimus ergo ut nulli hominum liceat, etc.
 Datum Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diac. cardin., II Nonas Januarii, indict. X, Incarnationis Dominicae 1191, pontificatus vero D. Coelestini papae III anno primo.Ego Gregorius, S. Mariae in Porticu diac. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanen. episcopus. Ego Joannes, Praenestinus episc. Ego. . . . . . . Ego. . . . . . . Ego Joannes, tit. S. Joannis. Ego. . . . . . tit S. Eusebii card. . . . . Ego Romanus, tit. S. Anastasiae . . . . . Ego Ugus, presb. cardinalis S. Martini tit. Equitii. Ego Joa., tit. S. Stephani in Coelio monte presb. card. card. Ego Renaldus, S. Mariae Novae diac. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card.
 
 ### LII. Ecclesiae S. Thomae Halberstadensis, a Theodorico episcopo conditae, monachisque Praemonstratensibus traditae, protectionem suscipit. (Romae, ap. S. Petrum, Jan. 20.)JAFFÉ, Regesta, 890.
 
 
-[0911B] {#pl.206.0911b}
+[911B] {#pl.206.911b}
 LII. Ecclesiae S. Thomae Halberstadensis, a Theodorico episcopo conditae, monachisque Praemonstratensibus traditae, protectionem suscipit. (Romae, ap. S. Petrum, Jan. 20.)[JAFFÉ, Regesta, 890.]
 
 ### LIII. Monasterii Marbacensis bona ac privilegia confirmat. (Romae, ap. S. Petrum, Jan. 21.)WUERDTWEIN, Nova Subsidia diplom., t. X, p. 161.
@@ -656,15 +655,15 @@ LIII. Monasterii Marbacensis bona ac privilegia confirmat. (Romae, ap. S. Petrum
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis praeposito et canonicis Marbacensibus, salutem et apostolicam benedictionem.
 
 
-[0911C] {#pl.206.0911c}
+[911C] {#pl.206.911c}
 Quoties a nobis petitur quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere, et juxta petentium voluntatem apostolicum patrocinium impertiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus grato concurrentes assensu, possessiones et bona, quae impraesentiarum rationabiliter possidetis, aut in futurum justis modis, Deo propitio, poteritis adipisci, sub beati Petri et nostra protectione suscipimus. Statuentes vero cum generale interdictum terrae fuerit, liceat vobis, clausis portis, exclusis excommunicatis et interdictis, suppressaque voce divina celebrare. Prohibemus insuper ut nulli liceat in vos, vel ecclesiam vestram injuste excommunicationis vel interdicti sententiam promulgare. Sepulturam praeterea ipsius loci liberam esse decernimus, ut defensorum ecclesiae vestrae hoc successione juste habentium devotioni et extremae voluntati, si se illic sepeliri deliberaverint, nisi excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum a quibus corpora assumuntur.
 
 
-[0911D] {#pl.206.0911d}
+[911D] {#pl.206.911d}
 Nulli ergo omnino hominum liceat hanc paginam nostrae protectionis et constitutionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0912A] {#pl.206.0912a}
+[912A] {#pl.206.912a}
 Datum Romae, apud Sanctum Petrum, XII Kal. Februarii, pontificatus nostri anno primo.
 
 ### LIV. Monasterii Vallis Sanctae Mariae Helmstadiensis protectionem suscipit, possessionesque confirmat. (Romae, ap. S. Petrum, Jan. 21.) Orig. Guelf., III, 564.
@@ -673,11 +672,11 @@ COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati et conventui 
 Cum a nobis petitur quod justum est et honestum, tam vigor aequitatis quam ordo exigit rationis, ut id per sollicitudinem officii nostri ad debitum perducatur effectum. Eapropter, dilecti in Domino filii, vestris justis postulationibus annuentes, monasterium vestrum cum omnibus quae impraesentiarum rationabiliter possidet, vel in futurum justis modis, patrocinante Domino, poterit adipisci, sub beati Petri et nostra protectione suscipimus; specialiter autem possessiones inferius adnotatas sicut eas juste et sine controversia possidetis, vobis et per vos eidem monasterio auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus.
 
 
-[0912B] {#pl.206.0912b}
+[912B] {#pl.206.912b}
 In primis: Curtem Brandesleve cum suis appendiciis, silvam eidem curti contiguam, quam commutastis cum illustri femina Regilinda et filio ejus Gevehardo compromittente. Ex dono nobilis viri Theoderici de Sunnebeke agrum eidem curti contiguum et decimam ejus. In villa Kissellinge tredecim mansos, septem in usus fratrum, et sex ad ecclesiam in eadem villa sitam, primitus ex dono nobilis principis Adelberti palatini, deinde Wichmanni Magdeburgensis episcopi; ex dono comitis Frederici et fratrum suorum de Amuordesleve octo mansos; quatuor in majori Amuordesleve, tres in minori, et unum in Everinge; ex dono Luchardis comitissae mansum et dimidium in villa quae dicitur Grasleve; ex dono Conardi de Holdenstidde in villa, quae dicitur Crispenrod, dimidium mansum. In villa quae dicitur Winienstede dimidium mansum pretio comparatum; in villa quae dicitur Uppenrod, dimidium mansum; ex dono nobilium virorum Ottonis et Frederici de Harbiche aream unam in Rodensleve; ex dono nobilis feminae Willae mansum unum in villa, quae dicitur Memenich. In minori Rodensleve mansum unum, oblatum pro Ottone de Grinde, pro Henrico de Drenleve dimidium mansum in villa quae dicitur Remkeleve. In minori Sigersleve mansum unum pretio comparatum; in villa quae dicitur Mammendorp mansos et molendinum unum, empta ab Henrico de Neyndorp: saltum unum ab Rimone comparatum; ex dono Gertrudis de Amuordesleve dimidium mansum in Brandesleve; ex dono nobilis viri Hilbrandi de Schusen dimidium mansum in Brandesleve; in villa quae dicitur Hogendorp octo jugera ex dono Adelradi pro patre suo; in civitate Helmstat quasdam curtes et quasdam areas tam dono quam emptione comparatas; in civitate Magdeburgensi quasdam areas tam dono quam emptione acquisitas. Sane laborum vestrorum nullus a vobis decimas exigere vel extorquere praesumat.
 
 
-[0913A] {#pl.206.0913a}
+[913A] {#pl.206.913a}
 Nulli ergo omnino hominum liceat hanc paginam nostrae protectionis, confirmationis et constitutionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Romae, apud Sanctum Petrum, II Kalendas Februarii, pontificatus nostri anno primo.
 
@@ -685,7 +684,7 @@ Datum Romae, apud Sanctum Petrum, II Kalendas Februarii, pontificatus nostri ann
 LV. Capitulo Januensi asserit capellae in urbe Tyro condendae facultatem a Jocio archiepiscopo Tyrensi concessam. (Romae, apud. S. Petrum, Febr. 1.)[UGHELLI, Italia sacra, IV, 877.]
 
 
-[0913B] {#pl.206.0913b}
+[913B] {#pl.206.913b}
 Dilectis filiis O. praeposito et universo capitulo Januensi, etc.
 Sacrosancta Romana Ecclesia devotos et humiles filios, etc. Proinde, dilecti in Domino filii, . . . concessionem quam ven. frater noster Tyrensis archiepiscopus de capella in Tyrensi civitate fundanda concessit, sicut in ejus authentico continetur, auctoritate apostolica confirmamus, etc.
 Datum Romae, ap. S. Petrum, Kal. Febr., pontificatus nostri anno I.
@@ -693,7 +692,7 @@ Datum Romae, ap. S. Petrum, Kal. Febr., pontificatus nostri anno I.
 ### LVI. Ubaldo archiepiscopo Pisano primatum Sardiniae asserit. (Fragmentum.) UGHELLI, Italia sacra, III, 409.
 
 
-[0913C] {#pl.206.0913c}
+[913C] {#pl.206.913c}
 LVI. Ubaldo archiepiscopo Pisano primatum Sardiniae asserit. (Fragmentum.) [UGHELLI, Italia sacra, III, 409.]
 Datum Romae, ap. S. Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano diac. card., Non. Febr., indict. X, anno Dom. Incarnat. 1191.
 
@@ -702,23 +701,23 @@ LVII. Monasterii Goldbacensis protectionem suscipit, bonaque et jura confirmat. 
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis THEOBALDO praeposito ecclesiae S. Laurentii Golpacensis, ejusque fratribus, salutem et apostolicam benedictionem.
 
 
-[0913D] {#pl.206.0913d}
+[913D] {#pl.206.913d}
 Piae postulatio voluntatis effectu debet prosequente compleri, ut devotionis sinceritas laudabiliter enitescat, et utilitas postulata vires indubitanter assumat. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatam S. Laurentii ecclesiam, in qua divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus, et praesentis scripti patrocinio communimus; in primis siquidem statuentes, ut ordo canonicus, qui secundum Deum et beati Augustini Regulam in eodem loco noscitur institutus, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0914A] {#pl.206.0914a}
+[914A] {#pl.206.914a}
 In valle Golpa dotem reliquiarum, in eadem valle decimas tam de agricultura quam de nutrimentis; agros, prata et nemora in eadem valle. Quidquid habetis in Hostheim et in Ensiheschim et Bercholz et Wathewilre, Senene vineam unam. Quidquid habetis in valle S. Amarini et in villa Wilri; quidquid habetis Sulze; quidquid habetis Sulzemata et concambium, quod monachi loci Crescentis vobis dederunt ibidem; quidquid habetis Regin; quidquid habetis Sarmenze. In villa Gabulwire curtem quam inhabitatis, curtem de Durrebach, duas colonias, quas dederunt vobis Adeledis et Mathildis sorores; tria molendina in eadem villa, vineas, agros et prata, et duodecim curtes; Behele unam curtem; quidquid habetis Markense et Ratresei; concambium quod inter vos et Bertolfum, Morbacensem abbatem super loco qui dicebatur Heupech et nunc Gophach vocatur, quem vobis praedictus abbas concessit pro quibusdam vineis ad furnum calcis, quas ei dedistis, vobis nihilominus confirmamus.
 
 
-[0914B] {#pl.206.0914b}
+[914B] {#pl.206.914b}
 Liceat quoque vobis clericos vel laicos, liberos et absolutos, e saeculo fugientes ad conversionem recipere, et eos absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum post factam in vestro monasterio professionem fas sit, nisi arctioris religionis obtentu, de eo discedere; discedentem vero absque communium litterarum cautione nullus audeat retinere. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Paci quoque et tranquillitati vestrae paterna in posterum sollicitudine providere volentes, auctoritate apostolica constituimus, ut non teneamini aliquam recipere in sororem, quandiu infra annos discretionis fuerit constituta. Auctoritate quoque apostolica prohibemus ut nulli liceat vos, vel ecclesiam vestram novis et indebitis exactionibus fatigare. Sepulturam praeterea ipsius loci liberam esse decernimus, ut eorum devotioni et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus mortuorum corpora assumuntur. Obeunte vero te, nunc ejusdem loci praeposito vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu aut fratrum major pars consilii sanioris, secundum Dei timorem et beati Augustini Regulam providerint eligendum
 
 
-[0914D] {#pl.206.0914d}
+[914D] {#pl.206.914d}
 Nulli ergo omnino hominum liceat hanc paginam nostrae protectionis et constitutionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0915A] {#pl.206.0915a}
+[915A] {#pl.206.915a}
 Datum Romae, apud S. Petrum, VI Idus Februarii, pontificatus nostri anno primo.
 
 ### LVIII. Patriarchae Gradensi decimas ecclesiae S. Archidani Constantinopolitanae concedit, utque in ejusdem ecclesiae capellis jure conventuali utatur, permittit. (Romae, ap. S. Petrum, Febr. 11.)UGHELLI, Italia Sacra, V, 1133.
@@ -726,11 +725,11 @@ LVIII. Patriarchae Gradensi decimas ecclesiae S. Archidani Constantinopolitanae 
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri Graden. patriarchae, salutem et apostolicam benedictionem.
 
 
-[0915B] {#pl.206.0915b}
+[915B] {#pl.206.915b}
 Si quando a fratribus, et coepiscopis nostris a nobis requiritur quod a tramite rationis non deviet, eorum postulationi facile nos convenit praebere consensum, ut eo fortius circa injunctum sibi officium intendere valeant, et in nostra devotione persistere, quo se a nobis benignius, ac celerius senserint exauditos. Inde est, quod cum ecclesia S. Archidani apud Constantinopolim te habere proponas, quidam suffraganeorum tuorum decimas a parochianis ejusdem ecclesiae, qui de tuis partibus ad earumdem parochiam saepe domicilia transferunt, ea occasione instanter requirunt, quia patres eorum, avi, sive proavi decimas ipsius aliquando persolverunt et ad ipsas decimas extorquendas . . . . . suos vicarios transmittere non formidant, non attendentes, quod licet ipsi parochiani, eorum aliquando fuerint, ex quo, se ad alienam parochiam transtulerint, manum non liceat cuiquam in messem mittere alienam. Ideoque nos indemnitati tuae sollicite providere volentes, fraternitati tuae praesentium auctoritate concedimus, ut liceat tibi a parochianis praescriptae ecclesiae tuae B. Archidiani, non obstante quod eorum antecessores praedictis suffraganeis tuis, dum in ipsorum parochia permanebant, decimas persolverunt, libere decimas percipere et tenere. Nihilominus etiam jus conventuale, quod in capellis ecclesiae praenominatae tibi de jure competit, sine contradictione cujuslibet de auctoritate nostra, valeas exercere.
 
 
-[0915D] {#pl.206.0915d}
+[915D] {#pl.206.915d}
 Nulli ergo omnino hominum liceat hanc paginam nostrae concessionis infringere, aut ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei, et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Romae, apud S. Petrum, III Idus Februarii, pontificatus nostri anno:
 
@@ -738,16 +737,16 @@ Datum Romae, apud S. Petrum, III Idus Februarii, pontificatus nostri anno:
 LIX. J[oanni], archiepiscopo Lugdunensi, et ejus suffraganeis significat, se monachis Cluniacensibus concessisse « ut universos malefactores suos et hominum suorum, qui de provincia fuerint Lugdunensi, si eorum episcopi et ecclesiarum praelati ab eisdem fuerint fratribus tertio requisiti et eos ad satisfactionem illis congruam exhibendam non duxerint compellendos, licitum sit eis illos, candelis accensis, excommunicationis sententiae atque interdicti subjicere. » (Romae, ap. S. Petrum, Febr. 15.)[ Bullar. Cluniac., 94.]
 
 
-[0916A] {#pl.206.0916a}
+[916A] {#pl.206.916a}
 COELESTINUS episcopus, servus servorum Dei, venerabilibus fratribus J. Lugdunensi archiepiscopo et suffraganeis ejus, et dilectis filiis abbatibus, decanis et aliis ecclesiarum praelatis per Lugdunensem provinciam constitutis, salutem et apostolicam benedictionem.
 Licet universa loca religiosa fovere, ac diligere teneamur, illis tamen propensiori cura intendere nos oportet, quae sub beati Petri jure consistunt et, nullo mediante, ad provisionem nostram pertinent et tutelam. Inde est quod nos monasterium Cluniacense contra molestationes indebitas speciali volentes libertatis privilegio communire, apostolica ejusdem monasterii fratribus auctoritate indulsimus, ut universos malefactores suos et hominum suorum, qui de provincia fuerint Lugdunensi, si eorum episcopi et ecclesiarum praelati ab eisdem fuerint fratribus tertio requisiti, eos ad satisfactionem illis congruam exhibendam non duxerint compellendos, licitum sit eis suisque successoribus illos, candelis accensis, auctoritate apostolica excommunicationis sententiae atque interdicti subjicere, quos tandiu nuntient excommunicationis et interdicti vinculo innodatos, donec de perpetratis excessibus satisfecerint competenter; et, si delicti qualitas hoc exegerit, ad apostolicam sedem cum litterarum suarum testimonio venerint absolvendi.
 
 
-[0916C] {#pl.206.0916c}
+[916C] {#pl.206.916c}
 Libertates praeterea et immunitates, ac rationabiles consuetudines ipsius monasterii hactenus observatas ratas esse decrevimus, et eas auctoritate apostolica ipsis fratribus, suisque successoribus confirmavimus, arctius inhibentes ne quis possessiones, jura vel bona ejusdem monasterii, praeter sedis apostolicae conscientiam, cui specialiter est subjectum, quomodolibet alienare, vel antiquas et rationabiles ipsius monasterii consuetudines hactenus observatas violare praesumat. Quod si fuerit a quoquam attentatum, statuimus omnino irritandum. Praeterea quoniam, ut audivimus, parochiani vel ad eos vel ad eorum cellas pertinentes, qui pro manifestis excessibus a memoratis fratribus quomodolibet sententiam ecclesiasticae districtionis incurrunt, interdum ad alia loca se transferunt, ut sic sententiam et justitiam fratrum eludant ipsorum; districte mandamus atque praecipimus ut eos, qui taliter duxerint correctionem ecclesiasticam contemnendam, et alios malefactores eorumdem fratrum, qui vel a vobis vel ab ipsis, aut ab aliis fuerint excommunicationis et interdicti vinculo innodati, cum requisiti fueritis, per parochias vestras tandiu sicut excommunicatos et interdictos faciatis ab omnibus, appellatione postposita, evitari, donec iidem malefactores satisfacere compellantur: et, si delicti qualitas hoc exegerit, ad sedem apostolicam cum testimonio litterarum abbatis vel capituli veniant absolvendi. Vobis quoque districtius inhibemus, ut sententiam ab ipsis fratribus in suos vel hominum suorum malefactores latam auctoritate propria nullatenus relaxetis.
 
 
-[0917A] {#pl.206.0917a}
+[917A] {#pl.206.917a}
 Datum Romae apud Sanctum Petrum, XV Kalendas Martii, pontificatus nostri anno primo.
 
 ### LX. Ecclesiae Eugubinae possessiones, rogatu Bentivoli episcopi confirmat. (Laterani, Febr. 25.)UGHELLI, Italia sacra, I, 641.
@@ -755,19 +754,19 @@ LX. Ecclesiae Eugubinae possessiones, rogatu Bentivoli episcopi confirmat. (Late
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri BENTIVOLO Eugubino episcopo, ejusque successoribus canonice promovendis in perpetuum.
 
 
-[0917B] {#pl.206.0917b}
+[917B] {#pl.206.917b}
 Quoties illud a nobis, etc., impertiri, etc. Quocirca, ven. fr. episcope, tuis justis postulationibus clementer impertimur assensum, et Eugubinam Ecclesiam, cui, auctore Deo, praeesse dignosceris, ad exemplum felicis recordationis Alexandri praedecessoris nostri Rom. pontif. cum omnibus ad eam pertinentibus, praesentis scripti pagina communimus, statuentes, ut quascunque possessiones, quaecunque bona, quae eadem Ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma tibi, tuisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0917C] {#pl.206.0917c}
+[917C] {#pl.206.917c}
 Possessionem Cerri, et Cragnani, et ecclesiam S. Cypriani, castrum Albaneti cum pertinentiis suis, castrum Anea cum pertinentiis suis, castrum S. Mariae, castrum Saliciae, castrum in Monte, duas partes castri Anagni, castrum collis Casalis, castrum Tertiani, castrum Castilionis Ildebrandi, castrum castelioneae Martiaulae, castrum Carbonanae, castellare post Serram, castellare Sasallera, castrum Burani, dimidium cum publicis circumjacentibus, castrum Arsenii, partem quam Theobaldus dedit episcopatui, cum dimidia cunctarum possessionum suarum, castellare Albaneti, castellare Majulae, castellaris Seuctiani, partem cum villa Decimi, castellare Scattioli, et ecclesiam S. Clementis cum suis pertinentiis, medietatem, castelliones Montis Calui, castellare Agellionis, curtem Campelliones, ecclesiam S. Donati cum suis pertinentiis, canonicam S. Secundi prope dictam civitatem sitam cum omnibus suis pertinentiis, et ecclesiam S. Laurentii, et ecclesiam S. Martini cum omnibus earum pertinentiis, terram S. Mariani, quam tenent filii Carboni, ecclesiam S. Mariae ad Mertam cum suis pertinentiis. Praeterea studii tui sit primitias, decimas, oblationes, tam vivorum quam mortuorum, secundum canonicas distribuere sanctiones.
 
 
-[0917D] {#pl.206.0917d}
+[917D] {#pl.206.917d}
 Decernimus ergo, etc. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Lotharius, SS. Sergii et Bacchi diaconus Ego Albinus, Albanensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, bas. XII Apostolorum presbyt. card. Ego Melior, SS. Jo. et Pauli presb. card. tit. . . . . par . . . . . Ego Romanus, tit. S. Anastasiae presb. card. Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Gratinus, SS. Cosmae et Damiani diac. card. Ego Gerard., S. Adriani diac. card. Ego Rofredus, S. Mariae Inviolatae diac. card. Ego Joannes, S. Theodori diac. card. Ego Bernardus, S. Mariae Novae diac. card. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card.
 
 
-[0918B] {#pl.206.0918b}
+[918B] {#pl.206.918b}
 Dat. Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi card., V Kal. Martii, ind. X, Incarn. Dom. an. 1191, pontif. vero D. Coelestini III anno I.
 
 ### LXI. Monasterio Cluniacensi ecclesias quasdam asserit. (Laterani, Febr. 27.) Bullar. Cluniac., p. 94.
@@ -776,20 +775,20 @@ COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati et monachis C
 Piis petentium desideriis dignum est nos facilem praebere consensum, et vota quae a recto rationis tramite non discordant, effectu prosequente complere. Eapropter, dilecti in Domino filii, vestris justis postulationibus grato concurrentes assensu, ecclesiam Sanctae Mariae Montis-Meruti juxta Bellamvillam de Sollenat, et Sancti Desiderii ecclesias in archiepiscopatu Lugdunensi, et ecclesiam de Hermes in episcopatu Bellicensi, sicut eas juste et pacifice possidetis, vobis et per vos monasterio vestro auctoritate apostolica confirmamus.
 
 
-[0918C] {#pl.206.0918c}
+[918C] {#pl.206.918c}
 Nulli ergo omnino hominum liceat hanc paginam nostrae confirmationis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Laterani, III Kal. Martii, pontificatus nostri anno primo.
 
 ### LXII. Ad Bentivolum episcopum et eterum Eugibinum.--De sancti Ubaldi canonizatione. (Laterani, Mart. 4.)MANSI, Concil., XXII, 596.
 
 
-[0918D] {#pl.206.0918d}
+[918D] {#pl.206.918d}
 LXII. Ad [Bentivolum] episcopum et eterum Eugibinum.--De sancti Ubaldi canonizatione. (Laterani, Mart. 4.)[MANSI, Concil., XXII, 596.]
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri B. episcopo, et dilectis filiis B. priori, et clero, et populo Eugubino, salutem et apostolicam benedictionem.
 Benedictus Deus in donis suis, et sanctus in omnibus operibus suis, qui secundum multitudinem miserationum suarum illis qui natura fuerant filii irae spiritum adoptionis, in quo clamamus Abba papa, indulget, et homines ex lutea materia constitutos in consortium angelorum et gloriam sua pietate assumit. Sicut factum est temporibus nostris de sanctae recordationis Ubaldo pontifice vestro, qui cum pius et justus, dum in carne viveret, haberetur, post transitum a vicinis et longe positis propter miracula, quae per merita ejus operatus est Deus, sanctus meruit aestimari Impletum est in ipso quod Propheta dixit in Psalmo: Pro patribus tuis nati sunt tibi filii, constitues eos principes super omnem terram: memores erunt nominis tui, Domine (Psal. XLIV) . Tu autem, frater episcope, apud sedem apostolicam constitutus opportune et importune in humilitate qua decuit institisti, ut memoriam praedicti pontificis canonizare, et ipsum ascribere sanctorum catalogo auctoritate apostolica deberemus, consideratione habita ad religiosam vitam ipsius, et ad multa miracula, quae per eum, postquam migravit a saeculo, Omnipotens dignatus est operari. Nos vero opus istud intuentes sensum et intelligentias nostras excedere, quia potius est divini judicii quam humani, cum ipse solus plene noverit qui sunt ejus, suspendimus desiderium tuum aliquandiu, ut nobis et fratribus nostris quid potius agendum esset Spiritus sancti gratia revelaret. Tua igitur tandem pia supplicatione inducti, et multorum episcoporum, et aliorum testimoniis inclinati, non de propriis meritis, sed de misericordia Creatoris potissimum confidentes, de communi fratrum consilio acquievimus votis vestris, et canonizantes praedictum sanctum auctoritate beatorum apostolorum Petri et Pauli, qua fungimur licet immeriti, decrevimus ut festum transitus ipsius sicut beatissimi confessoris apud vos perpetuo habeatur. Quapropter universitatem vestram monemus et exhortamur in Domino, quatenus non in vacuum gratiam istam recipiatis, sed exemplo beati viri renovemini spiritu mentis vestrae, et in reverentia Dei et praedicti sancti, et omnium aliorum, ferventiores solito existatis, et festum ejus septimo decimo Kalendas Junii hilariter annis singulis celebrare sollicite operemini, quod [ f. ita quod] vestra circa divinum cultum devotio profecisse merito videatur, et alii de facto vestro exemplum profecto assumant, et ipse vestris motus precibus pro totius Ecclesiae statu apud omnipotentem Dominum intercedat.
 
 
-[0919D] {#pl.206.0919d}
+[919D] {#pl.206.919d}
 Datum Laterani, IV Nonas Martii, pontificatus nostri anno primo.
 
 ### LXIII. Ecclesiam Scalensem tuendam suscipit, bonaque ejus confirmat. (Laterani, Mart. 13.)UGHELLI, Italia sacra, VII, 328.
@@ -798,31 +797,31 @@ COELESTINUS episcopus, servus servorum Dei, venerabili fratri ALEXANDRO Scalensi
 In apostolicae sedis specula, disponente Domino, constituti, fratres nostros episcopos, tam vicinos quam longe positos firma debemus charitate diligere, et eorum postulationibus effectum celerem indulgere. Eapropter, venerabilis in Christo frater, tuis precibus annuentes Scalensem Ecclesiam, cui, Deo auctore, praeesse dignosceris, sub B. Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus; statuentes ut quascunque possessiones, quaecunque bona eadem Ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, vel oblatione fidelium, seu aliis justis modis, Deo opitulante, poterit adipisci, firma tibi tuisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0920A] {#pl.206.0920a}
+[920A] {#pl.206.920a}
 Scalam majorem cum pertinentiis suis usque ad flumen quod dividit Scalam a Ravello, a parte septentrionis ad lamam Cicini, et inde ad S. Angelum de Petralene, ubi est finis inter Scalam et Ravellam; a parte occidentis totum montem Candirecti usque ad Petram palumbariam, sicut vadit per planitiem, et montem Cerbellani cum pertinentiis suis; ecclesiam S. Juliani cum pertinentiis suis usque Lactariam; a meridie a Planello quod est sub S. Helena, usque ad flumen Camneti, et vadit per Tabernatam, et montem Scanni, et arcum Patalarum, et redit ad eumdem Cerbellani, quidquid habes in civitate Amalphiae ecclesiam S. Barbarae cum cellis et omnibus pertinentiis suis, duas apothecas et aliam cellam cum pertinentiis suis. Obeunte vero te, nunc ejusdem loci episcopo, vel tuorum quolibet successorum nullus ad eamdem ecclesiam in episcopum eligatur nisi quem canonici ejusdem ecclesiae, vel eorum pars consilii sanioris secundum Deum praeviderint eligendum.
 
 
-[0920C] {#pl.206.0920c}
+[920C] {#pl.206.920c}
 Decernimus ergo, ut nulli omnino hominum liceat praefatam ecclesiam temere perturbare, aut ejus possessiones auferre, ablatas retinere, minuere seu quibuslibet vexationibus fatigare, sed illibata omnia et integra conserventur tibi, et tuis successoribus, pro quorum gubernatione et sustentatione concessa sunt usibus profutura, salva sedis apostolicae auctoritate, et metropolitani tui debita reverentia. Si qua igitur in futurum ecclesiastica, saecularisque persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo et tertio commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis accipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, basil. XII Apostol. presb. card. Ego Melior, SS. Joannis et Pauli presbyter cardinalis, tit. Pammachii. Ego Joannes, tit. S. Clementis card. Tusc. episc. Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Gratianus, SS. Cosmae et Dam. diac. card. Ego Gerardus, S. Adriani diac. card. Ego Sifredus, S. Mariae in Via Lata diac. card. Ego Joannes, S. Theodori diac. card. Ego Gregorius, S. Mariae in Aquiro diac. card.
 
 
-[0921A] {#pl.206.0921a}
+[921A] {#pl.206.921a}
 Datum Laterani, per manum Moysi S. R. E. subdiac., Later. canonici, III Id. Martii, ind. X, Incarn. Dom. ann. 1191, pontificatus vero D. Coelestini papae III an. I.
 
 ### LXIV. Ad Guillelmum Scotorum regem.--Ecclesiae Scoticae libertates confirmat. (Laterani, Mart. 13.)MANSI, Concil., XXII, 613.
 
 
-[0921B] {#pl.206.0921b}
+[921B] {#pl.206.921b}
 LXIV. Ad Guillelmum Scotorum regem.--Ecclesiae Scoticae libertates confirmat. (Laterani, Mart. 13.)[MANSI, Concil., XXII, 613.]
 COELESTINUS episcopus, servus servorum Dei, charissimo in Christo filio WILLIELMO, illustri Scotorum regi, salutem et apostolicam benedictionem.
 Cum universi Christi jugo subjecti, apud sedem apostolicam patrocinium invenire debeant et favorem, illos tamen specialius convenit promotionis munimine confoveri, quorum fidem et devotionem in pluribus est experta; ut ad ipsius dilectionis favorem tanto amplius provocentur, et ejus reverentiae devotiori affectioni subdantur, quanto benevolentiae ipsius et gratiae pignus se noverint certius assecutos. Eapropter, charissime in Christo fili, reverentiam ac devotionem quam ad Romanam te habuisse a longis retro temporibus Ecclesiam novimus attendentes, praesentis scripti pagina duximus statuendum, ut Scoticana Ecclesia apostolicae sedi, cujus filia specialius existit, nullo mediante debeat subjacere. In qua hae sedes episcopales esse noscuntur, ecclesiae videlicet Sancti Andreae, Glasguensis, Dunkeldensis, Dublinensis, Brehinnensis, Aberdonensis, Moraviensis, Rosenensis, Cathinensis. Et nemini liceat, nisi Romano pontifici, vel legato ab ipsius latere destinato, in regnum Scotiae interdicti vel excommunicationis sententiam promulgare; et si promulgata fuerit, decernimus non valere. Adjicimus, ut nulli de caetero qui de regno Scotiae non fuerit, nisi quem apostolica sedes propter hoc de corpore suo specialiter destinaverit, licitum sit in eo legationis officium exercere.
 
 
-[0922A] {#pl.206.0922a}
+[922A] {#pl.206.922a}
 Prohibemus autem, ut controversiae quae fuerint in regno illo de possessionibus ejus exortae, ad examen extra regnum positorum judicum non trahantur, nisi ad Romanam Ecclesiam fuerit appellatum. Si qua vero scripta contra hoc libertatis statutum apparuerint impetrata, vel in posterum, istius concessionis mentione non habita, contigerit impetrari, nullum tibi, vel ipsi regno circa hujus praerogativae concessionem praejudicium generetur. Praeterea libertates, et immunitates tibi vel ei regno, vel ecclesiis in eo constitutis, a praedecessoribus nostris Romanis pontificibus indultas, et hactenus observatas, ratas habemus, et illibatas futuris temporibus statuimus permanere.
 
 
-[0922B] {#pl.206.0922b}
+[922B] {#pl.206.922b}
 Nulli ergo hominum liceat hanc paginam nostrae constitutionis et prohibitionis infringere, vel ei aliquatenus contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei, et beatorum apostolorum Petri et Pauli se noverit incursurum.
 Datum Laterani, tertio Idus Martii, pontificatus nostri anno primo 2 .
 
@@ -831,115 +830,115 @@ LXV. Abbati monasterii S. Sixti Placentini annuli usum concedit. (Laterani, Mart
 COELESTINUS episcopus, servus servorum Dei, dilecto filio . . . . abbati S. Sixti de Placentia, salutem et apostolicam benedictionem.
 
 
-[0922C] {#pl.206.0922c}
+[922C] {#pl.206.922c}
 Cum a nobis petitur quod justum est et honestum, tam vigor aequitatis quam ordo exigit rationis ut id per sollicitudinem officii nostri ad debitum perducatur effectum. Eapropter, dilecte in Domino fili, tuis justis postulationibus inclinati usum annuli festivis diebus habendi, de benignitate sedis apostolicae tibi duximus indulgendum, ita quod ad honorem Dei et tuae ecclesiae, ipso valeas in missarum solemnitatibus uti et ipsum tum sine aliqua contradictione gestare. Nulli ergo omnino hominum liceat hanc paginam nostrae concessionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0922D] {#pl.206.0922d}
+[922D] {#pl.206.922d}
 Dat. Laterani, XV Kal. Aprilis, pontificatus nostri anno primo.
 
 ### LXVI. Parthenonem S. Petri Florentinum tuendum suscipit, bonaque ejus confirmat. (Laterani, Mart.)UGHELLI, Italia sacra, III, 103.
 LXVI. Parthenonem S. Petri Florentinum tuendum suscipit, bonaque ejus confirmat. (Laterani, Mart.)[UGHELLI, Italia sacra, III, 103.]
 
 
-[0923A] {#pl.206.0923a}
+[923A] {#pl.206.923a}
 COELESTINUS episcopus, servus servorum Dei, dilectis in Christo filiolis MARIAE abbatissae, et sororibus monasterii S. Petri majoris, quod in suburbio civitatis Florentiae situm est tam praesentibus, quam futuris in perpetuum.
 Prudentibus virginibus, quae sub habitu religionis accensis lampadibus per opera sanctitatis jugiter se praeparant ire obviam sponso sedes apost. debet praesidium impertiri, ut tanto firmius valeant in proposito religioso persistere, quanto terrenorum fluctuum tempestate apostolica concessione fuerint propensius communitae. Eapropter, dilectae in Christo filiae, vestris justis petitionibus clementer annuimus, et praefatum monasterium S. Petri majoris, quod in suburbio Florentinae civitatis consistit ad exemplar felicis recordationis Anastasii PP. praedecessoris nostri, sub B. Petri, et nostra protectione suscipimus, et praesentis scripti privilegio communimus, ut quascunque possessiones, et quaecunque bona, quae dictum monasterium in praesenti juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis et iis, quae post vos successerint, illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis: Ecclesiam videlicet S. Felicis sitam juxta Emam, quam bonae memoriae Azo quondam Florentinus episcopus canonice vobis, juxta Regulam B. Benedicti habendam in perpetuum et regendam, disponendamque concessit: universas possessiones, quas nobilis mulier Gisla monasterio vestro rationabiliter contulit, auctoritate apostolica confirmamus, et confirmata vobis, et iis, quae post vos successerint, et inconcussa perpetuis temporibus decernimus permanere, statuentes, ut nec vobis, nec iis quae post vos successerint, eamdem ecclesiam liceat quolibet titulo a vestro monasterio alienare.
 
 
-[0923C] {#pl.206.0923c}
+[923C] {#pl.206.923c}
 Decernimus ergo, etc. Si qua igitur, etc.; cunctis autem, etc. Amen. Ego Coelestinus, episcopus catholicae Ecclesiae. Ego Albinus, Albanensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, basilicae XII Apostolorum presb. card. Ego Mel., tit. SS. Joannis et Pauli presb. card. Ego Joannes, tit. S. Clementis Tusconen. episcopus Ego Romanus, tit. S. Anastasiae presb. card. Ego Lotharius, SS. Sergii et Bacchi diaconus card. Ego Gratianus, SS. Cosmae et Damiani diaconus card. Ego Gerardus, S. Adriani diac. card. Ego Joannes, S. Theodori diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card.
 
 
-[0924A] {#pl.206.0924a}
+[924A] {#pl.206.924a}
 Datum Laterani, per manum Mersi sanctae Romanae Ecclesiae subdiaconi . . . Kal. Aprilis, indict. X, Incarnationis Dominicae an. 1192, pontificatus domni Coelestini papae III anno primo
 
 ### LXVII. Aynardo, archiepiscopo Viennensi ejusque suffraganeis praecipit ne parochianos suos, quominus ordini Carthusiensi bona largiantur, impediri sinant. (Laterani, April. 1.) Privil. ord. Carth., fol. 3b.
 LXVII. [ Aynardo], archiepiscopo Viennensi ejusque suffraganeis praecipit ne parochianos suos, quominus ordini Carthusiensi bona largiantur, impediri sinant. (Laterani, April. 1.)[ Privil. ord. Carth., fol. 3b.]
 
 
-[0924B] {#pl.206.0924b}
+[924B] {#pl.206.924b}
 COELESTINUS episcopus, servus servorum Dei, venerabilibus fratribus Viennensi archiepiscopo, et suffraganeis ejus, salutem et apostolicam benedictionem.
 Ex conquestione dilectorum filiorum nostrorum prioris et fratrum Carthusiensium nobis est intimatum quod quidam partium vestrarum tyranni hominibus terrarum suarum, cum non sint servi, districtius inhibent, ne cum ad eorum religionem accedunt, vel cum supremae voluntatis ordinant testamentum, aliquid etiam mobilium, quae rationabiliter possident, eis conferre seu testamento legare praesumant: quod quam sit omni humanitati contrarium et tam canonum quam totius juris civilis obviet rationi nemo recte intelligens judicat aut ignorat. Ideoque universitati vestrae per apostolica scripta mandamus, firmiterque praecipimus, quatenus omnibus parochianis suis unusquisque districtius inhibere procuret, ne tales eleemosynas de caetero impedire praesumat. Et si quis hujus mandati contemptor exstiterit, vel eosdem fratres super hujusmodi eleemosynis jam receptis vel etiam recipiendis vexare tentaverit, dioecesanus suus eum, omni appellatione et contradictione cessantibus, per excommunicationis sententiam totius terrae suae interdictum a tali praesumptione compescere non postponat.
 
 
-[0924C] {#pl.206.0924c}
+[924C] {#pl.206.924c}
 Datum Laterani, Kalendas Aprilis, pontificatus nostri anno primo.
 
 ### LXVIII. Monasterii Sanctae Justinae protectionem suscipit, possessionesque ac jura confirmat, imposito monachis bizantii unius censu annuo. (Laterani, April. 7.)MORIONDI, Monumenta Aquensia, t. I, p. 97.
 LXVIII. Monasterii Sanctae Justinae protectionem suscipit, possessionesque ac jura confirmat, imposito monachis bizantii unius censu annuo. (Laterani, April. 7.)[MORIONDI, Monumenta Aquensia, t. I, p. 97.]
 
 
-[0924D] {#pl.206.0924d}
+[924D] {#pl.206.924d}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis DOMINO abbati S. Justinae, ejusque fratribus tam praesentibus quam futuris religionem suam professis . . . . . .
 Quoties a nobis petitur quod religioni et honestati convenire dignoscitur, animo nostro decet libenti concedere, et juxta petentium veritatem consentancum rationi congruum suffragium impertiri. Eapropter, in Domino dilecti filii, vestris justis postulationibus clementer annuimus, et praefatum monasterium Sanctae Justinae, in quo divino estis obsequio mancipati, quod ad Romanam Ecclesiam nullo pertinet mediante sub B. Petri et nostra protectione suscipimus, et praesentis scripti privilegio constituimus; in primis siquidem statuentes, ut ordo monasti . . . qui secundum Deum, et B. Benedicti Regulam in eodem loco noscitur institutus perpetuis ibidem temporibus inviolabiliter observetur. Propterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste, et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma vobis vestrisque successoribus, et libera permaneant. In quibus haec propriis duximus exponenda vocabulis:
 
 
-[0925B] {#pl.206.0925b}
+[925B] {#pl.206.925b}
 Locum ipsum in quo praefatum monasterium situm est cum possessionibus, decimis, et primitiis suis, ecclesiam Sancti Michaelis in eadem civitate constructam cum omnibus pertinentiis suis, ecclesiam Sancti Salvatoris de Ritorto, ecclesiam Sanctae Mariae de Fontanigallo, ecclesiam Sanctae Mariae de Borio, ecclesiam Sancti Nicolai de Cannova cum omnibus pertinentiis earum, ecclesiam Sancti Michaelis de Puzol, ecclesiam Sanctae Justinae de Danavetae, ecclesiam Sancti Benedicti de Coloniga, ecclesiam Sanctae Justinae de Pertice cum omnibus pertinentiis earum, possessiones, et omnia jura, quae habetis in vico Sezadii, jus quod habetis in ecclesia Sanctae Mariae in ipso vico constructae, decimas quartum, et fictum in eodem loco, ecclesiam Sancti Jacobi de Castronovo cum pertinentiis suis, quidquid habetis in uno Carpeneto, et in altero, et in Borio, in Castronovo, et in Fontanigollo, in Ritorto, in Danaveta, et in perticis. Sane novalium vestrorum, quae propriis manibus, vel sumptibus colitis, sive de nutrimentis animalium vestrorum nullus a vobis decimas exigere, vel extorquere praesumat. Liceat quoque vobis clericos, vel laicos liberos et absolutos e saeculo fugientes ad conversionem recipere, et eos absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum post factam in monasterio professionem fas sit, nisi meliore religione obtenta, de eo absque abbatis sui licentia discedere; discedentem vero absque communium litterarum cautione, nullus audeat retinere; chrisma vero vel oleum sanctum, consecrationes altarium, seu basilicarum, ordinationes monachorum vel clericorem, qui ad sacros ordines fuerint promovendi a dioecesano suscipiatis episcopo, siquidem catholicus fuerit, et gratiam atque communionem sedis apostolicae habuerit, et gratis vobis, et sine pravitate aliqua voluerit exhibere; alioquin liceat vobis catholicum quemcunque malueritis adire episcopum . . . . . . et communionem apostolicae sedis habentem, qui sua fultus auctoritate vobis quod postulatis impendat. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Interdicimus etiam ut nulli liceat in vos, vel ecclesiam vestram sine mandato Romani pontificis excommunicationis vel interdicti sententiam ferre seu novis et indebitis molestationibus fatigare. Praeterea et immunitates antiquas, et rationabiles consuetudines monasterio vestro concessas, et hactenus observatas ratas habemus, et perpetuis temporibus illaesas permanere sancimus. Sepulturam praeterea ipsius monasterii liberam esse decernimus, ut eorum devotioni et extremae voluntati qui se illic sepeliri deliberaverint, nisi forte excommunicati, vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus mortuorum corpora mittuntur. Obeunte vero te nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu, aut fratrum majori parte consilii sanioris, et secundum Dei timorem, et B. Benedicti Regulam providerint eligendum.
 
 
-[0926B] {#pl.206.0926b}
+[926B] {#pl.206.926b}
 Decernimus ergo, ut nulli hominum liceat praefatum monasterium temere perturbare, aut ejus possessiones auferre, ablatas retinere, eximere, seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, et in praedictis ecclesiis dioecesanorum episcoporum consueta justitia. Ad indicium autem hujus perceptae a sede apostolica libertatis bizantium unum nobis, nostrisque successoribus annis singulis persolvetis. Si qua igitur in futurum ecclesiastica, saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo . . . . . . . . commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sanctissimo corpore et sanguine Dei et Domini nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem sua jura servantibus, sit pax Domini nostri Jesu Christi, quatenus et hic bonae actionis meritum percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen.
 
 
-[0926D] {#pl.206.0926d}
+[926D] {#pl.206.926d}
 Subscriptum signatum sub sigillo pontificatus. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulfus, presbyter cardinalis basilicae XII Apostolorum. Ego . . . . SS. Joannis et Pauli presbyter cardinalis. Ego H. S., Clementis card. Tuscanens. Ego Romanus tit. Sanctae Anastasiae presbyter cardinalis. Ego C., SS. Cosmae et Damiani diaconus cardinalis. Ego Gerardus, diac. card. Ego Bernardus, Sanctae Mariae Novae diaconus cardin. Ego Gregorius, Sancti Georgii ad Velum aureum diac. card. Ego L., SS. Sergii et B. diac. card. Ego R., S. Marthae diac. card.
 
 
-[0927A] {#pl.206.0927a}
+[927A] {#pl.206.927a}
 Datum Laterani, per manum Moysi sanctae Romanae Ecclesiae subdiaconi Lateranensis canonici, VII Id. Aprilis, indict. X, Incarn. Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno primo.
 
 ### LXIX. Willelmo episcopo Lucensi concedit ut conferat beneficia etiam juris patronatus laici, si intra certum terminum non fuerit ab illis alius praesentatus. (Laterani, April. 12.)BALUZ., Miscell. ed. Luc., IV, 179.
 LXIX. Willelmo episcopo Lucensi concedit ut conferat beneficia etiam juris patronatus laici, si intra certum terminum non fuerit ab illis alius praesentatus. (Laterani, April. 12.)[BALUZ., Miscell. ed. Luc., IV, 179.]
 
 
-[0927B] {#pl.206.0927b}
+[927B] {#pl.206.927b}
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri WILLELMO Lucano episcopo, salutem et apostolicam benedictionem.
 Ex injuncto nobis a Deo apostolatus officio de universis Ecclesiis sollicitudinem habere tenemur, et earum utilitatibus, auctore Domino, diligenter imminere. Sicut autem ex tua est parte propositum, ordinationes ecclesiarum tuae dioecesis, patronorum votis in diversa trahentibus, ultra modum saepius differuntur, qua de causa illarum bona plurimum dissipantur; volentes igitur huic malo auctoritate apostolica obviari ad exemplar felicis recordationis Urbani papae praedecessoris nostri, praesentis tibi scripti pagina duximus indulgendum, ut cum patroni super ecclesiarum, quarum institutio spectat ad te, fuerint repraesentatione discordes, nisi ad concordiam infra terminum in Lateranensi concilio constitutum, te commonente, redierint, termino illo transacto, liberum tibi sit, Ecclesias illas nullius contradictione vel appellatione obstantibus canonice de personis idoneis ordinare.
 
 
-[0927C] {#pl.206.0927c}
+[927C] {#pl.206.927c}
 Datum Laterani, II Idus Aprilis pontificatus nostri anno I.
 
 ### LXX. Monasterium S. Mariae Locediense tuendum suscipit, ejusque bona ac privilegia confirmat. (Laterani, April. 14.)IRICUS TRIDINENSIS, Rerum patriae libri III, in dissert. p. 15.
 LXX. Monasterium S. Mariae Locediense tuendum suscipit, ejusque bona ac privilegia confirmat. (Laterani, April. 14.)[IRICUS TRIDINENSIS, Rerum patriae libri III, in dissert. p. 15.]
 
 
-[0927D] {#pl.206.0927d}
+[927D] {#pl.206.927d}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis PETRO abbati monasterii Sanctae Mariae Locedii, ejusque fratribus tam praesentibus quam futuris regularem vitam professis, in perpetuam memoriam.
 In religiosa vita degentibus apostolicum convenit esse praesidium, ne forte cujuslibet temeritatis incursus, aut eos a proposito revocet, aut robur, quod absit! sacrae religionis infringat. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatum monasterium Beatae Dei genitricis, semper virginis Mariae Locedii, in quo divino estis obsequio mancipati, ad instar felicis recordationis Alexandri, Lucii, Urbani et Clementis PP. praedecessorum nostrorum Romanorum pontificum, sub beati Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus in primis siquidem statuentes ut ordo monasticus, qui secundum Deum et beati Benedicti Regulam atque institutionem Cisterciensium fratrum in vestro monasterio constitutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec duximus exprimenda vocabulis:
 
 
-[0928B] {#pl.206.0928b}
+[928B] {#pl.206.928b}
 Locum ipsum in quo praefatum monasterium constructum est, cum omnibus pertinentiis suis; grangiam Alerii cum omnibus pertinentiis suis; territorium Stodegandae, cum omnibus pertinentiis suis; terram quae fuit episcopi Vercellensis, juxta monasterium positam; grangiam de Montarolio cum omnibus pertinentiis suis; grangiam Ripaemezanae cum omnibus pertinentiis suis; grangiam de Poblato cum omnibus pertinentiis suis; grangiam Montiscalvi cum omnibus pertinentiis suis; insulam Ugerii et insulam quae est juxta Padum. Itidem grangiam de Salmaria cum omnibus pertinentiis suis; terram quae sita est in insula de Bremide; castanetum de Zibrana. Praeterea possessiones de Pobleto, quas ab abbate et fratribus Sancti Michaelis de Clusa emistis, et capellam ejusdem loci a praedictis abbate et fratribus ad annuam pensionem decem solidorum canonice monasterio vestro perpetuo concessam, sicut in authenticis scriptis exinde factis continetur, et vos eam pacifice possidetis, vobis et per vos monasterio vestro auctoritate apostolica confirmamus.
 
 
-[0928C] {#pl.206.0928c}
+[928C] {#pl.206.928c}
 Sane laborum vestrorum quos propriis manibus aut sumptibus colitis, tam de terris cultis quam incultis, sive de nutrimentis vestrorum animalium nullus omnino a vobis decimas praesumat exigere. Liceat quoque vobis clericos vel laicos e saeculo fugientes, liberos et absolutos ad conversionem recipere, et in vestro monasterio absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum, post factam in loco vestro professionem, fas sit de eodem loco sine licentia abbatis vestri discedere; discedentem vero absque communi litterarum vestrarum cautione nullus audeat retinere. Quod si quispiam retinere eos forte praesumpserit, liceat vobis in ipsos monachos vel conversos vestros sententiam regularem ex nostra auctoritate proferre. Paci quoque et tranquillitati vestrae paterna sollicitudine providere volentes auctoritate apostolica prohibemus ne infra ambitum monasterii vestri et clausuras locorum seu grangiarum vestrarum aliquam temere violentiam vel rapinam sive furtum committere, aut ignem apponere, aut hominem capere, vel interficere audeat. Sane si episcopi a vobis aliquid praeter obedientiam debitam, vel principes terrae contra libertatem a praedecessoribus nostris et a nobis indultam expetierint, liberum sit vobis auctoritate apostolica denegare quod petetur, ne occasione ista ordo vester, qui hactenus liber exstitit, humanae servitutis laqueo vinciatur. Quod si episcopi aliquam propter hoc in personas vel Ecclesiam vestram sententiam promulgaverint, eamdem sententiam tanquam contra indulta apostolicae sedis prolatam, statuimus irritandam. Illud insuper auctoritate apostolica prohibemus, ne infra dimidiam leugam prope abbatiam vestram aliqua de novo innovatio fiat, de qua vobis debeat servatae hactenus libertatis et pacis aliquod praejudicium generari. In causis autem propriis, sive civilem sive criminalem contineant quaestionem, liceat vobis fratres vestros idoneos ad testificandum adducere, atque ipsorum testimonio, sicut rectum fuerit, et propulsare violentiam et justitiam vindicare.
 
 
-[0929B] {#pl.206.0929b}
+[929B] {#pl.206.929b}
 Decernimus ergo ut nulli omnino hominum liceat praefatum monasterium temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, seu quibuslibet vexationibus fatigare: sed omnia integra conserventur eorum pro quorum gubernatione et sustentatione concessa sunt usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si quae igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire praetentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Landulphus, basilicae XII Apost. presb. card. Ego Michael, SS. Joannis et Pauli presb. card. tit. Pammachii. Ego Romanus, tit. S. Anastasiae presb. card. Ego Hugus, presb. card. S. Martii tit. S. Equitii. Ego Gratianus, SS. Cosmae et Diamani diac. card Ego Gerardus, S. Adriani diac. card. Ego Gofredus, S. Mariae in Via Lata diac card. Ego Bernardus, S. Mariae Novae diac. card. Ego Nicolaus, S. Mariae in Sunfundi diac. card.
 
 
-[0930A] {#pl.206.0930a}
+[930A] {#pl.206.930a}
 Datum Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis, XVI Kal. Maii, indictione X, Incarnationis Dominicae anno 1192, pontificatus vero domini Coelestini papae III anno secundo.
 
 ### LXXI. Ad decanum et capitulum Rothomagense.--Indulget, ut tempore interdicti divina officia absque solemnitate celebrent. (In Lateranensi palatio, Apr. 16.)MANSI, Concil., XXII, 616.
 LXXI. Ad decanum et capitulum Rothomagense.--Indulget, ut tempore interdicti divina officia absque solemnitate celebrent. (In Lateranensi palatio, Apr. 16.)[MANSI, Concil., XXII, 616.]
 
 
-[0930B] {#pl.206.0930b}
+[930B] {#pl.206.930b}
 COELESTINUS, etc.
 Cum universae Dei Ecclesiae, quae per totius amplitudinem orbis longe lateque diffusae unam catholicam, id est universalem efficiant, pretio sanguinis sui sponsi redemptam, quam sicut diversa membra unum corpus, uniformitas fidei et doctrinae connectit; si aliquam earum laedi contigerit, illius offensio sine aliarum fieri laesione non potest; quanquam tanto prae aliis magis caput offenditur, quanto singularum affectu amplius tangitur et firmioris eis connexione inhaeret. Qua de causa contigit ut, cum Romana Ecclesia omnium caput sit et magistra, nos qui ei, licet immeriti praesidemus, cujuslibet oppressio concutiat gravius et flagellet, et eo fortius ad compassionem inducat, quo a nobis specialius speratur in adversitate subsidium et quaelibet consuevit Ecclesia contra violentiam hominum perversorum devotius et securius sedis apostolicae patrocinium invocare. Sicut ante quorumdam vestrorum et aliorum complurium nobis est litteris intimatum, et multorum jam relatione percepimus, ita universorum refriguit charitas, excrescente malitia iniquorum, ut nulla jam fere Dei ecclesiis, vel ministris earum reverentia impendatur, sanctuarium Domini vi conculcetur, fidei documenta spernantur, et vix valeant aliqui reperiri qui post enormitates quamplurimas adjiciant ut resurgant; se potius in ultionem praecedentium criminum commissis enormiter hactenus accumulent graviora, laetentur cum male fecerint (Prov. II) , superbiant impii dum pauper incenditur (Psal. X) , et in perpetrationem operum iniquorum exsultent. Verum quia perversorum nequitia tantum invaluit, ut in homine non possit remedium vel subsidium inveniri, recurrendum est ad praesidium Creatoris, et orationibus, ac quibuslibet piis operibus propensius insistendum, ut supernae clementiae nos dignatio benigne respiciat, et hominem ulterius super nos praevalere non sinat, et in Ecclesiarum oppressionibus non permittat diutius delectari; quia tunc demum secure possumus supernum sperare et exspectare praesidium, cum ea diligenter quae ad officium nostrum pertinuerint, fuerimus exsecuti. Explicemus summatim quae nobis sunt specialiter de Rothomagensi Ecclesia intimata et remedia curemus quae potuerimus. . . . ( Hic aliquid deesse videtur. )
 
 
-[0931A] {#pl.206.0931a}
+[931A] {#pl.206.931a}
 Hac igitur consideratione inducti, et vestris nihilominus precibus inclinati, praesenti vobis pagina duximus indulgendum, ut cum generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce, divina officia celebrare, ac canonicos vestros et clericos, si fuerint interim sacramentis ecclesiasticis muniti ex hac vita vocati, in coemeterio ecclesiae vestrae absque solemnitate officii, cum aqua benedicta et cruce, orationibus humili voce oblatis tradere sepulturae. Nulli ergo omnino hominum liceat, etc.
 
 
-[0931B] {#pl.206.0931b}
+[931B] {#pl.206.931b}
 Datum in Lateranensi palatio XVI Kal. Maii, pontificatus nostri anno II.
 
 ### LXXII. Ecclesiam Lucensem, petente Guilielmo episcopo, tuendam suscipit, ejusque bona et privilegia corroborat. (Laterani, April. 21.) Memorie edoc., IV, I, Racc., pag. 48.
@@ -948,23 +947,23 @@ COELESTINUS episcopus, servus servorum Dei, venerabili fratri GUILIELMO Lucano e
 Et ordo rationis expostulat, et ecclesiasticae utilitatis consideratio nos invitat fratres et coepiscopos nostros ampliori charitate diligere et commissas eorum gubernationi Ecclesias patrocinio sedis apostolicae propensius communire, quo ex suscepti exsecutione officii tanto vigilantiores possint semper existere, quanto a pravorum incursibus securiores se viderint permanere. Eapropter, venerabilis in Christo frater Guilielme episcope, tuis justis postulationibus clementer annuimus et praescriptam Lucanam Ecclesiam, cui, Deo auctore, praeesse dignosceris, ad exemplar praedecessorum nostrorum felicis recordationis Alexandri II, et Paschalis II, et Calixti II, et Urbani II, et Lucii III et Urbani III, Romanorum pontificum sub beati Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus; statuentes ut quascunque possessiones, quaecunque bona eadem Ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma tibi tuisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0931D] {#pl.206.0931d}
+[931D] {#pl.206.931d}
 Curtem Lucanam cum suburbanis et viculis suis, mansos et terras ubicunque pertinentes ad ipsam, videlicet villam quae dicitur Suburbanum; ecclesiam et pratum quod dicitur Sancti Columbani; ecclesiam Sancti Petri quae dicitur Summaldi, cum pertinentiis suis; plebem de Lunata et desimam de Carignano, et terram de abbatia Sancti Donati et reliqua quae ad ipsam curtem pertinere videntur. His adjicimus plebem et curtem de Marlia cum ecclesia Sancti Terentii, et cum omnibus mansis et terris, atque omni pertinentia sua; duo quoque castella de Moriano cum omnibus pertinentiis et adjacentiis suis, sicut hactenus ea noveris tenuisse, et terram quae dicitur Cerbajola; castrum etiam quod dicitur Fundannum cum omnibus pertinentiis suis, nec non castrum de Decimo et plebem ipsius cum omnibus quae ad eam pertinent; plebem etiam de Gallicano et terram de Censpiano et castrum et decimam de Verrucla quae est in Alpibus; decimationem quoque de Verrucla, quae est juxta Bojanum. His etiam connumeramus plebem et castrum Sanctae Mariae quod dicitur Ad montem cum tota pertinentia sua et terra de vico qui dicitur Surrexeri; castrum et curtem Sancti Gervasii cum omnibus quae ad ea pertinent; plebem de Ficeclo cum capellis suis; capellam Sancti Viti de Valle Arni; plebem de Padule cum capellis suis, et curte de Capannore, et quidquid juris habes in ipso plebeio; plebem de Sibiliano cum omnibus capellis suis et omnibus aliis quae habes in ipso plebeio; plebem de Aquis cum omnibus capellis suis, et curte de Vivaio, et aliis omnibus tibi pertinentibus in ipso plebeio; plebem de Triballo (Tripallo) cum omnibus capellis suis; plebem de Miliano cum omnibus capellis suis, et curte, et suis pertinentiis; plebem de Apiano cum omnibus capellis suis, et omnibus quae habes in ipso plebeio; plebem Sancti Stephani cum omnibus capellis suis.
 
 
-[0932C] {#pl.206.0932c}
+[932C] {#pl.206.932c}
 Praeterea praedecessoris nostri piae memoriae Calixti PP. vestigiis inhaerentes tibi tuisque successoribus usum pallii infra missarum solemnia in ecclesia tua de apostolicae sedis benignitate concedimus, quo duntaxat his diebus utamini, quibus est vobis a praedecessoribus nobis indultum. Insuper etiam auctoritate apostolica prohibemus ne in episcopatu tuo sine assensu tuo vel successorum tuorum monasterium aliquod, vel ecclesia, salvis apostolicae sedis privilegiis, construatur. Cathecumenos quoque aut infirmorum unctiones in populo a monachis fieri, vel publicas poenitentias dari, sine tua vel successorum permissione, vetamus. Si vero ad monasterium parochiale ipsius populus pro divini officii susceptione convenerit per capellanum presbyterum, cui ab episcopo populi regimen et animarum cura commissa fuerit, sacramenta eadem ministrentur, salvis tamen rationabilibus consuetudinibus caeterarum ecclesiarum. De parochialibus autem ecclesiis quae a monachis in episcopatu tuo tenentur synodalem beatae memoriae Urbani II papae sententiam imitantes, statuimus ut in eis, sine tua vel successorum tuorum auctoritate, presbyteri minime collocentur; sed cum vacaverint vobis ab abbatibus et prioribus ad quos eaedem Ecclesiae pertinent praesententur, quibus a vobis animarum cura, si idonei fuerint, committatur, ita quidem ut vobis de cura plebis et de ordine suo debeant respondere. Porro si Lucanae parochiae monasteria vel ecclesiae inter se causas habuerint, et per alteram partem ad episcopum querela pervenerit, ejus judicio controversia terminetur, salva Romanae Ecclesiae auctoritate. Illud quoque arctius interdicimus ne quis excommunicatos vel interdictos Lucani episcopi in prohibitam communionem recipiendi habeat facultatem. Ad haec praesenti scripto sancimus ut Lucanus episcopus non quorumlibet violentia laicorum, sed juxta canonicas sanctiones ab Ecclesiae canonicis eligatur. Tibi praeterea tuisque successoribus ea quae de concessione vel confirmatione praedecessorum nostrorum Alexandri II et Paschalis II Romanorum pontificum possides, nihilominus confirmamus. Sententiam autem inter praedecessorem tuum et Ficeclensem abbatem per Ildeprandum, quondam Pistoriensem episcopum, Argentum archipresbyterum, et R. primicerium Lucanos super decimis, ecclesiis et aliis rationabiliter datam, sicut in instrumento publico continetur, et hactenus observata est, futuris praecipimus temporibus observari. Renuntiationem quoque quam fecit Bulgarus, comes de Ficecla, Joanni praedecessori tuo de quibusdam possessionibus et ecclesiis, sicut publicum Gerardi notarii continet instrumentum, vires in posterum habere decernimus. Canonicas quoque consuetudines quas in ecclesiis parochialibus monachorum, et in aliis tui episcopatus, tam in recipiendis synodalibus quam in aliis ab antiquo habuisti et adhuc habere dignosceris, ratas habemus easque auctoritate apostolica confirmamus. Ob reverentiam insuper Ecclesiae tibi commissae praescriptus Pater et praedecessor noster Lucius PP. tuis et canonicorum tuorum, nec non etiam cleri, consulum et populi tuae civitatis precibus inclinatus usum crucis per episcopatum tuum tibi, tuisque successoribus, de consilio fratrum suorum concessit, et apostolica auctoritate firmavit. Quod quidem nos ejus vestigiis inhaerentes decernimus firmiter permansurum.
 
 
-[0933C] {#pl.206.0933c}
+[933C] {#pl.206.933c}
 Decernimus ergo ut nulli omnino hominum liceat praefatam Ecclesiam temere perturbare, aut ejus possessiones auferre, ablatas retinere, minuere, seu quibuslibet vexationibus fatigare, sed omnia integra conserventur tibi tuisque successoribus usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae subjaceat ultioni.
 
 
-[0933D] {#pl.206.0933d}
+[933D] {#pl.206.933d}
 Cunctis autem eidem loco sua jura facientibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Joannes, Praenestinus episcopus. (Sequuntur subscriptiones 14 cardinalium.)
 
 
-[0934A] {#pl.206.0934a}
+[934A] {#pl.206.934a}
 Datum Laterani, per manum Aegidii Sancti Nicolai in Carcere Tulliano diaconi cardinalis, XI Kalendas Maii, indictione X, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno secundo
 
 ### LXXIII. Conventui Ulciensi capellam S. Crucis in Alvernia, sitam in territorio Camaleriae, asserit. (Laterani, Maii 7.)Ulciensis Ecclesiae Chartarium, p. 23.
@@ -973,7 +972,7 @@ LXXIII. Conventui Ulciensi capellam S. Crucis in Alvernia, sitam in territorio C
 ### LXXIV. Castellanum et Clugiensem episcopos judices constituit inter Wolcancum, electum Tergestinum, et patriarcham Aquileiensem. (Laterani, Maii 10)MAINATE, Chroniche di Trieste, I, 137.
 
 
-[0934B] {#pl.206.0934b}
+[934B] {#pl.206.934b}
 LXXIV. Castellanum et Clugiensem episcopos judices constituit inter Wolcancum, electum Tergestinum, et patriarcham Aquileiensem. (Laterani, Maii 10)[MAINATE, Chroniche di Trieste, I, 137.]
 
 ### LXXV. Privilegium pro abbatia Boscheti seu Vallis Lucidae, quo summus pontifex sub B. Petri et sua protectione suscipit praefatum monasterium, statuens ut ordo monasticus, qui secundum Deum et B. Benedicti Regulam et institutionem Cisterciensis ordinis in eodem monasterio institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. (Fragm. )
@@ -981,66 +980,66 @@ LXXV. Privilegium pro abbatia Boscheti seu Vallis Lucidae, quo summus pontifex s
 Ego Coelestinus Ecclesiae catholicae episcopus. Ego Albanus Albanensis episcopus. Ego Joannes Praenestinus episcopus. Ego Pandulphus presbyter cardin. eccl. XII Apostolorum. Ego Melior Sanctorum Joannis et Pauli presb. card. tituli Pammachii. Ego Joannes tit. S. Clementis cardin. Tuscanensis. Ego Romanus tit. S. Anastasiae presbyter cardinalis. Ego Joannes tit. S. Stephani in Coelio monte presb. card. Ego Gratianus SS. Cosmae et Damiani diacon. card. Ego Bernardus S. Mariae Novae diaconus cardinalis Ego Gregorius tit. S. Gregorii ad Velum Aureum diaconus cardinalis. Ego Nicolaus S. Mariae in Cosmedin. diacon. cardin. Ego Lotharius SS. Sergii et Bacchi diaconus cardinalis.
 
 
-[0934D] {#pl.206.0934d}
+[934D] {#pl.206.934d}
 Datum Romae apud S. Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi card., Idus Maii, Indictione X, Incarnationis Dominicae anno 1192, pontificatus vero D. Coelestini papae III anno II.
 
 ### LXXVI. Monasterii S. Arnulfi Metensis protectionem suscipit, bonaque ac possessiones confirmat. (Romae, ap. S. Petrum, Maii 15.) Histoire de Metz, III, Pr., p. 153.
 LXXVI. Monasterii S. Arnulfi Metensis protectionem suscipit, bonaque ac possessiones confirmat. (Romae, ap. S. Petrum, Maii 15.)[ Histoire de Metz, III, Pr., p. 153.]
 
 
-[0935A] {#pl.206.0935a}
+[935A] {#pl.206.935a}
 COELESTINUS episcopus, servus servorum Dei, dilecto filio BURCHARDO abbati monasterii Sancti Arnulfi, ejusque successoribus regularem vitam professis in perpetuum.
 Piae postulatio voluntatis effectu debet prosequente compleri, quatenus fidelis devotio celebrem consequatur effectum, et utilitas postulata vires indubitanter assumat. Cujus rei gratia vestris justis postulationibus clementer annuimus, et Patrum et praedecessorum nostrorum felicis memoriae Leonis, Calixti, Innocentii et Alexandri, Romanorum pontificum, vestigiis inhaerentes, monasterium Sancti Arnulfi, in quo divino mancipati estis obsequio, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus; statuentes ut quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0935B] {#pl.206.0935b}
+[935B] {#pl.206.935b}
 Ecclesias scilicet, villas et possessiones et omnia quae serenissimi Romanae Ecclesiae filii, reges et imperatores, Carolus scilicet Magnus, Ludovicus Pius, Arnulfus, Carolus Calvus, Zendiboldus, Otto, Conradus, Henricus eidem monasterio pia devotione contulerunt, aut ab aliis Christi fidelibus tradita, privilegii sui auctoritate firmaverunt, usibus abbatis ac fratrum Deo ibi famulantium perpetualiter deservire sancimus, et ad praebendam illorum ea absque omni contradictione integra semper et inconvulsa permaneant; hoc est: Mareolas ( Marieulle ) cum ecclesia et decimatione; decem et octo mansos apud Ars ( Ars-sur-Moselle ), Jussiacum ( Jussy ), cum ecclesia et decimatione, ecclesiam de Gravei ( Gravelotte ), ecclesiam de Arcis ( Ary ), Floriacum ( Fleury ), Flaviniacum ( Flavigny ), cum ecclesia et decimatione, Nungardum ( Nauroy-le-Sec ), cum ecclesia et decimatione; cujus quarta pars cedit presbytero; Vigiacum ( Vigy ), cum ecclesia et decimatione et banno triginta mansorum; ecclesiam de Romeliaco ( Remilly ), cum omni decimatione; praeterea Maurivillam ( Morville ), et Baldrecurt ( Baudrecourt ), et decem et octo sedes salinarias apud vicum et Winemunt; Devillare ( Dévillers ) cum ecclesia; Tilium ( Martille ), cum ecclesia; Caminetum ( Cheminot ) vero et Buxerias ( Bouxières ) cum ecclesiis suis, quas Sancto Arnulfo Hildegardis contulit regina cum decimatione, piscatione, silvis, vineis, aquis, aquarumque decursibus, molendinis jam factis, vel in quocunque loco supra fluvium Saliam infra bannum supradictae curiae, ibi placuerit, per villicos fratrum semper transponendis et faciendis; Pomeriolum ( Pomérieux ), etiam cum quo et per quod ecclesiastico more ipsum saepe dictum dotatum est monasterium a sancto Leone nono papa; Laium ( Lay Saint-Christophe ) quoque cum ecclesia et decimatione, cujus quinta pars cedit presbytero, et banno quod quaedam comitissa Eva nomine, cum silva quae dicitur Heis cum omni utilitate ac suffusa ejusdem villae cum ponte, piscatione, ac vesnia supra fluvium Murt, ad praebendam delegaverat fratrum; Bivera ( Bivère, près de Trèves ), cum ecclesia a Fredelinde comitissa eidem monasterio traditum, et Conradi imperatoris auctoritate confirmatum; et quidquid Sanctus Arnulfus habet infra Trevirensem episcopatum; ecclesiam scilicet de Vilers, Walen, Sira Melbranc ( in bulla Innocentii et Alexandri III Mellanc ) cum ecclesia, Corlinges ( Kerlange ) cum ecclesia, Dogaganen, Catinges cum ecclesia et cum reliquis possessionibus quas habet praefatus sanctus in episcopatu Metensi, et in episcopatu Tullensi, ac Virdunensi; cellam de Aulegia ( Oley ), cum ecclesia et decimatione; cellam de Chiniano ( Chiny ), constructam in honore Sanctae Walburgis cum ecclesiis ad eam pertinentibus, scilicet Florenvillei, Orgeio, Tintiniaco, Casa Petra, Sancta Caecilia quas Arnulfus comes Sancto Arnulfo tradidit; insuper cellam quae sita est in foresta quae dicitur Fault (Fault dans la forêt de Remilly ), praefato sancto a venerabili episcopo domino Stephano Metensi, contraditam et confirmatam; molendinum quoque prope arenam situm, in quamcunque voluerint transponere ripam fluminis Saliae, intra jus ipsius monasterii; ecclesiam Sancti Victoris, quae sita est in suburbio Sancti Stephani; ecclesiam de Wisse cum decima et quartario mansi, centena burgi cum banno sub quo constructum est monasterium Beati Arnulfi cum undecim mansis terrae; Campaneola ( Champigneulles ) cum banno, ecclesia et decimatione tota; tertia pars decimae in omni usu de ecclesia, quae est apud Porchericourt; tertia pars allodii de Cariseio ( Cherisy ), quae pertinet ad eleemosynam pauperum; allodium de Sarlei ( alibi et de Colmes ), quod dedit Deo et sancto Arnulfo matrona Judith pro anima sua; ecclesiam Sancti Benigni, cum decima; duas domos infra civitatem sitas, quarum altera dicitur domus Sanctae Crucis, altera Romanorum aula: hortum quemdam et domum quae dicitur de Brinul, quae quidem Gerardus dedit. Haec omnia, villas scilicet, ecclesias, possessiones vobis et per vos eidem monasterio perpetuo confirmamus, sicut eas rationabiliter possidetis. Statuimus etiam ut praeter episcopos et abbates, ac septem ejusdem coenobii sacerdotes, et tres canonicos de domo Sancti Stephani, primicerium, decanum, cantorem primum, ad ipsum altare, nullus absque consensu abbatis et fratrum ejusdem loci missas celebrare praesumat. Praecipimus etiam ut, sicut a nostris praedecessoribus est statutum, nullus archiepiscopus, nullus episcopus illud altare violare, aut ibidem divina prohibere praesumat, nisi primum a Romano pontifice fuerit suscepta licentia. Sed et duo annualia mercata: unum quidem in natali Sancti Arnulfi; alterum vero in anniversaria dedicationis ipsius festivitate, vos et successores vestros in eodem loco habere decernimus, sicut hactenus quiete tenuistis, et ut eadem dedicatio semper ibi festive celebretur ab omnibus, praesentis privilegii auctoritate jubemus. Constituimus etiam paterna dilectione, Burcharde abbas, tibi tuisque successoribus et in perpetuum concedimus, ut in festa ejusdem dedicationis die aliisque praecipuis festivitatibus, in missarum celebratione sandalis et dalmatica utamini, sicut vobis a nostris praedecessoribus est indultum et hactenus observatum, discretionem vestram monentes ut cum augmento hujusmodi honoris in vobis augeatur amor Altissimi. Praeterea nullus advocatus de monasterii rebus, praeter consuetam advocati justitiam, praesumat quidquam exigere.
 
 
-[0937B] {#pl.206.0937b}
+[937B] {#pl.206.937b}
 Decernimus ergo ut nulli omnino nominum liceat idem coenobium temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, et Metensis episcopi canonica reverentia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus, sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, basilicae XII Apostolorum presb. cardinalis Ego Meld., Sanctorum Joannis et Pauli presbyter cardinalis tit. Pammachii Ego Joannes, tit. S. Clementis cardinalis Tuscanen. episcopus. Ego Romanus, titulo Sanctae Anastasiae presbyter cardinalis. Ego Gratianus, Sanctorum Cosmae et Damiani diaconus cardinalis. Ego Gerardus, Sancti Adriani diaconus cardinalis. Ego Soffredus, Sanctae Mariae in Via Lata diaconus cardinalis. Ego Bernardus, Sanctae Mariae Novae diaconus cardinalis. Ego Gregorius, Sancti Georgii ad Velum aureum diaconus cardinalis. Ego Lotharius, Sanctorum Sergii et Bacchi diaconus cardinalis. Ego Nicolaus, Sanctae Mariae in Cosmedin diaconus cardinalis.
 
 
-[0938A] {#pl.206.0938a}
+[938A] {#pl.206.938a}
 Datum Romae, apud Sanctum Petrum, per manum Aegidii Sancti Nicolai in Carcere Tulliano diaconi cardinalis, Idus Maii, indictione X, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno secundo.
 
 ### LXXVII. Monasterium Sancti Vincentii Metensis tuendum suscipit bonaque ac privilegia confirmat (Romae, ap. S. Petrum, Maii 15.) Hist. de Metz, III, 156.
 LXXVII. Monasterium Sancti Vincentii Metensis tuendum suscipit bonaque ac privilegia confirmat (Romae, ap. S. Petrum, Maii 15.)[ Hist. de Metz, III, 156.
 
 
-[0938B] {#pl.206.0938b}
+[938B] {#pl.206.938b}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis FRANCONI abbati Sancti Vincentii Metensis, ejusque fratribus tam praesentibus quam futuris, regularem vitam professis, in perpetuum.
 Quoties postulatur a nobis quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere, et juxta petentium voluntatem consentaneam rationi, congruum suffragium impertiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatam ecclesiam Sancti Vincentii, in qua divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus; in primis siquidem statuentes, ut ordo monasticus, qui secundum Deum et beati Benedicti Regulam in eodem loco noscitur institutus, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma vobis, vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis
 
 
-[0938D] {#pl.206.0938d}
+[938D] {#pl.206.938d}
 Ecclesiam Sancti Germani de Castello 3 , cum omnibus appendiciis suis, in hunc videlicet modum, ut altare una cum dotibus et decimis quae sacerdoti retroactis cedebant temporibus, et altaria capellarum jure proprii pastoris de caetero teneatis; et vicarium ibi dignum pro vestro arbitrio, contradictione nulla voluntati vestrae refragante, constituatis. Hic sane, post vestram electionem, ab episcopo curam recipiat animarum, et portione illa quam vestra ei assignaverit ordinatio contentus, ad alias res aut possessiones ecclesiae manum extendere non praesumet; ad ipsum spectabit synodos observare, et synodalia jura persolvere; vestrum autem erit vestes sacratas cum vasis altaris diligenti custodiae deputare, censum solvere statutis temporibus, et monachos in ecclesia ipsa, pro dispositione et voluntate vestra constituere. In eadem villa de castello montem Sancti Germani et totam decimam ad eamdem ecclesiam pertinentem, mansionem quoque in eadem villa, et quidquid hactenus in ea vestrum possidet monasterium; decimam agrorum de Champenoys 4 , Amanvilers 5 , cum capella et quidquid ad bannum ejus pertinet; apud Anceyum 6 ecclesiam et quinque mansos terrae cum vineis indominicatis et banno; in monte Sancti Quintini vineam Joannis et Putayn, et decimas ipsarum vinearum, et caeteras vineas quas ibi possidetis; mansum unum apud Longam-villam 7 ; apud Cheseles 8 , censuales vineas cum banno, ecclesiam Sancti Marcelli 9 ante portam vestram, et partem decimae Sancti Martini 10 , sicut hactenus possedistis: villam Sancti Juliani 11 , cum ecclesia, banno et centenaria, cum omnibus appendiciis suis; vineam in Aculeo, quae collata est pro Sancto Gorgonio ante majorem ecclesiam; apud Alerias 12 sex mansos, cum banno et vineis indominicatis, et decima; ecclesias Sancti Laurentii 13 , cum appendiciis quae ex ipsa possidetis; ecclesiam Sancti Amandi apud Aneriacum 14 ; partem decimae cum jure quod in ipsa habetis ecclesia, et terras quas ibi possidetis; apud Littinges 15 quinque quartarios terrae cum jure quod in ipsa habetis ecclesia; curtem de Corzelles 16 , cum ecclesia et banno, et omnibus appendiciis suis; curtem de Challey 17 cum his quae ad bannum ejus pertinent; allodium de Sorbers 18 , cum ecclesia et agrorum vestrorum decima; ecclesiam de Velers 19 cum decima; villam quae vocatur Wbrisia 20 , cum ecclesia et foro quod per omne Sabbatum in atrio est, et quidquid ad bannum ejus pertinet; in Jovilla 21 ecclesiam, et quidquid ad bannum ejus pertinet; sex mansos apud Trummacum 22 , et apud Taysey 23 octo, cum bannis et terris indominicatis; mansum unum in Lymucort 24 , villam quae dicitur ad Sanctum Martinum ante Marsal 25 cum banno et ecclesia, in villa de Marsal viginti novem sedes et dimidiam censuales, et terram illam in qua quatuor sedes positae sunt; in villa super fluvium Oran 26 census et redditus quos ibi possidetis; ante Virdunum Duniacum 27 villam cum ecclesia et quidquid ad bannum ejus pertinet; ecclesiam de Sinoncort 28 , ecclesiam Sancti Clementis in Arnavilla 29 , et capellam Sancti Gengulfi in Brocey 30 , et duas portiones oblationum tam vivorum quam defunctorum quae in ipsis ecclesiis offeruntur; decimas quoque omnium agrorum de Bukinella qui spectant ad bannum de Brocey; ecclesiam Sancti Joannis de Siryfontaine 31 , ecclesiam de Nonsart, octo mansos terrae apud Acerum et dimidium, cellam monachorum Sancti Vincentii super Mozellam in banno Caliniaci 32 ; in villa Caliniaci ecclesiam cum appendiciis suis, et quidquid in banno illo possidetis, cum censu tredecim solidorum Catalaunensis monetae, quos fratres ejus loci debent vobis in festo Sancti Vincentii; in Teutonica terra cellam monachorum quae vocatur Offainbac 33
 
 
-[0940B] {#pl.206.0940b}
+[940B] {#pl.206.940b}
 Statuimus etiam ut monasterium Sancti Vincentii respicientis ad sedem episcopalem protomartyris Christi Stephani, atque abbas in pontificis vices supplendas, in inventione atque natali ipsius protomartyris, nec non et dedicatione ecclesiae, in divinis celebrandis, sicut eis a felicis recordationis Joanne, Benedicto, Urbano, Alexandro, Romanis pontificibus, est concessum, missas possit cum dalmatica et sandalis celebrare. Sane novalium vestrorum, quae propriis manibus vel sumptibus colitis, sive de nutrimentis animalium vestrorum, nullus audeo ( lege audeat) decimas exigere, vel extorquere praesumat. Licet quoque vobis clericos vel laicos liberos et absolutos e saeculo fugientes ad conversionem recipere, et eos absque contradictione retinere. Prohibemus insuper ut nulli fratrum vestrorum post factam in vestro monasterio professionem fas sit, nisi arctioris religionis obtentu, de eo discedere; discedentem vero absque communium litterarum cautione nullus audeat retinere; chrisma vero, oleum sacrum, consecrationes altarium seu basilicarum, ordinationes clericorum, qui ad sacros ordines fuerint promovendi per dioecesanum episcopum vobis praecepimus exhiberi. Sepulturam praeterea ipsius loci liberam esse decernimus, ut eorum devotioni et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus mortuorum corpora assumuntur.
 
 
-[0941A] {#pl.206.0941a}
+[941A] {#pl.206.941a}
 Decernimus ergo ut nulli omnino hominum liceat praefatum monasterium temere perturbare, aut ejus possessiones auferre, ablatasve retinere, minuere seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate et dioecesani episcopi canonica justitia. Si qua igitur in futurum, etc Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulfus, basilicae XII Apostolorum presbyter cardinalis. Ego Meld., Sanctorum Joannis et Pauli presbyter cardinalis tit. Pammachii. Ego Joannes, titulo Sancti Clementis cardinalis Tuscanensis episcopus. Ego Romanus, titulo Sanctae Anastasiae presbyter cardinalis. Ego Joannes, titulo Sancti Stephani in Coelio monte presbyter cardinalis. Ego Gratianus, Sanctorum Cosmae et Damiani diaconus cardinalis. Ego Gerardus, Sancti Adriani diaconus cardinalis. Ego Soffredus, Sanctae Mariae in Via Lata diaconus cardinalis Ego Bernardus, Sanctae Mariae Novae diaconus cardinalis. Ego Gregorius, Sancti Georgii ad Velum aureum diaconus cardinalis. Ego Lotharius, Sanctorum Sergii et Bacchi diaconus cardinalis. Ego Nicolaus. Sanctae Mariae in Cosmedin diaconus cardinalis.
 
 
-[0941C] {#pl.206.0941c}
+[941C] {#pl.206.941c}
 Datum Romae, apud Sanctum Petrum, per manum Aegidii Sancti Nicolai in Carcere Tulliano diaconi cardinalis, Idus Maii, indictione X, Incarnationis Dominicae anno millesimo centesimo nonagesimo secundo, pontificatus vero domni Coelestini papae tertii anno secundo.
 
 ### LXXVIII Seffrido episcopo Cicestrensi et abbatibus de Radinges et de Waltham mandat, ut « clericos de Lamhee a juramento de observatione novae capellae B alduino quondam archiepiscopo Cantuariensi, praestito absolvant. » (Romae, ap. S. Petrum, Maii 16.TWYSDEN, II. A. Scr., I, 1593.
 
 
-[0941D] {#pl.206.0941d}
+[941D] {#pl.206.941d}
 LXXVIII [ Seffrido] episcopo Cicestrensi et abbatibus de Radinges et de Waltham mandat, ut « clericos de Lamhee a juramento de observatione novae capellae B [alduino] quondam archiepiscopo Cantuariensi, praestito absolvant. » (Romae, ap. S. Petrum, Maii 16.[TWYSDEN, II. A. Scr., I, 1593.]
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri Cicestrensi episcopo, et dilectis filiis de Radinges et de Waltham abbatibus salutem et apostolicam benedictionem.
 
 
-[0942A] {#pl.206.0942a}
+[942A] {#pl.206.942a}
 Summi pontificis moderamini noscitur plurimum convenire ut, sicut a successoribus suis quae rationabiliter statuit desiderat observari, ita praedecessorum suorum bene constituta et ratione praevia deliberationis providae judicio stabilita debeat inviolabiliter custodire. Cum itaque felicis memoriae Urbanus et Clemens praedecessores nostri aedificationem novae capellae et clericorum institutionem in praejudicium conventus ecclesiae factam, quae gravem parere videbatur materiam scandalorum, de consilio fratrum suorum cardinalium irritaverint, et expressius inhibuerint ne de caetero illam capellam observarent, nec in ea divina officia celebrarent; nos volentes quod ab ipsis in hac parte noscitur stabilitum perpetua firmitate gaudere, ratum id et firmum habentes, et sine refragatione cujusquam praecipimus observari. Et quia quidquid ex eo sequitur vel ob id quod prohibitionis perpetuae causam habens interdicente canone a summis pontificibus constituto factum est, cassum et inutile canonicae sanctiones judicant, et idem jura etiam civilia protestantur, discretioni vestrae per apostolica scripta praecipiendo mandamus, quatenus clericos de Lamhee a juramento de observatione novae capellae B. quondam Cantuariensi archiepiscopo praestito, auctoritate sedis apostolicae denuntietis publice absolutos, ex parte nostra, cessante appellatione, eis districtius injungentes ne de caetero novam capellam vel ecclesiam de Lamhee debeant observare, nec per se, nec per suos in ea ulterius ministrare, eos ecclesiastica censura, dilatione et appellatione postposita, coercentes qui mandato nostro duxerint contraire; nullis litteris obstantibus, harum tenore tacito a sede apostolica impetratis,
 
 
-[0942C] {#pl.206.0942c}
+[942C] {#pl.206.942c}
 Quod si omnes his exsequendis nequiveritis interesse, duo vestrum ea nihilominus exsequantur.
 Datum Romae, apud Sanctum Petrum, XVII Kalendas Junii, pontificatus nostri anno secundo.
 
@@ -1048,12 +1047,12 @@ Datum Romae, apud Sanctum Petrum, XVII Kalendas Junii, pontificatus nostri anno 
 LXXIX. Abbati monasterii S. Dionysii concedit « ut, appellatione frivola non obstante, circa monachorum et conversorum correctionem libere officii sui debitum exsequatur. » (Laterani, Maii 23.)[DOUBLET, Hist. de Saint-Denys, 525.]
 
 
-[0942D] {#pl.206.0942d}
+[942D] {#pl.206.942d}
 COELESTINUS episcopus, servus servorum Dei, dilecto filio abbati monasterii Sancti Dionysii, etc.
 Ex parte tua fuit propositum coram nobis, quod monachi et conversi tui monasterii frequenter, ne ad eorum correctionem, prout ad tuum spectat officium, procedere valeas, frustratoriae appellationis obstaculum interponunt; sicque, te propter hoc ab hujusmodi correctione cessante, ipsorum excessus remanent impuniti, super quo provideri tibi per sedem apostolicam postulasti. Nolentes igitur ut trahatur ad peccatorum diffugium quod ad oppressorum subsidium esse dignoscitur institutum, tibi auctoritate praesentium concedimus ut, appellatione frivola non obstante, circa eorumdem monachorum et conversorum correctionem libere, officii tui debitum exsequaris, etc.
 
 
-[0943A] {#pl.206.0943a}
+[943A] {#pl.206.943a}
 Datum Laterani, X Kalendas Junii, pontificatus nostri anno secundo.
 
 ### LXXX. Monasterium S. Mariae in Flumine tuendum suscipit et ejus bona ac privilegia confirmat. (Romae, ap. S. Petrum, Maii 27.)UGHELLI, Italia sacra, II, 578.
@@ -1061,16 +1060,16 @@ LXXX. Monasterium S. Mariae in Flumine tuendum suscipit et ejus bona ac privileg
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis . . . abbati S. Mariae in Flumine, ejusque fratribus tam praesentibus quam futuris regularem vitam professis in perpetuum.
 
 
-[0943B] {#pl.206.0943b}
+[943B] {#pl.206.943b}
 Piae postulatio voluntatis effectu, etc., ad exemplar felicis recordationis Lucii papae praedecessoris nostri sub B. Petri, et nostra protectione suscipimus, et praesentis scripti privilegio communimus; in primis siquidem statuentes, ut ordo monasticus, qui secundum Deum, et B. Benedicti Regulam atque institutionem Vallisumbrosanorum fratrum in eodem monasterio noscitur institutus, perpetuis, etc., usque permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 Locum ipsum, in quo praefatum monasterium situm est, cum omnibus pertinentiis suis; plebem S. Laurentii in Nocero cum decimis et oblationibus, testamentis et capellis suis, videlicet capellam de casa Figaria, capellam B. Donati, cum omnibus possessionibus et pertinentiis suis; capellam de Paulo cum pertinentiis suis, capellam de Petroniano ac capellam de Monsignano, cum decimis et testamentis earum; medietatem plebis S. Petri in Ceneto, cum medietate decimarum ejusdem plebis; capellam S. Petri Marsii, cum pertinentiis suis, capellam de Baio cum possessionibus ad vestrum monasterium pertinentibus; capellam S. Mariae de Trexano, capellam de Gagliano, capellam de Pablexio, cum possessionibus et pertinentiis suis; capellam S. Quirici, cum possessionibus suis; capellam de Vergniano, cum suis pertinentiis; capellam de Bivano, et capellam de Alphiano, et capellam de Ravaldino cum possessionibus earum; castrum de monte Vecchio, cum curte et omnibus appendiciis suis; curtem de Nucero, possessiones Ravaldini cum omnibus pertinentiis earum; possessiones S. Laurentii in Nucero, possessiones de Collina de Icoleis usque ad param, libertates quoque et immunitates a recolendae memoriae Friderico quondam Romanorum imperatore semper Augusto monasterio vestro collatas, et a comitibus castri Cari, et castri Novi scriptis publicis, et juramentis interpositis confirmatus, auctoritate apostolica confirmantes perpetuis decernimus temporibus inviolabiliter observandas. Concessionem praeterea vobis a bonae memoriae T. et O. Liviensibus episcopis juste factam, sicut in eorum scriptis authentice continentur, auctoritate apostolica confirmamus. Sane novalium vestrorum, quos propriis manibus, vel sumptibus colitis sive de nutrimentis animalium vestrorum, nullus a vobis decimas extorquere praesumat. Liceat quoque vobis clericos, vel laicos liberos et absolutos ex saeculo fugientes ad conversionem recipere, et eos absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum post factam in dicto monasterio professionem fas sit de eo, nisi arctioris religionis obtentu discedere; discedentem vero absque communium litterarum cautione nullus audeat retinere. In parochialibus autem ecclesiis quas habetis, liceat vobis sacerdotes eligere, et dioecesano episcopo praesentare, quibus, si idonei fuerint, episcopus curam animarum committat, ut ei de spiritualibus debeat respondere. Statuimus insuper ut nullus infra fines parochiarum vestrarum sine dioecesani episcopi et vestro assensu ecclesiam, vel oratorium constituere de novo praesumat, salvis privilegiis apostolicae sedis. Sepulturam praeterea ipsius loci liberam, etc.
 
 
-[0944B] {#pl.206.0944b}
+[944B] {#pl.206.944b}
 Decernimus ergo, etc., salva, etc. Si quis, etc. Cunctis autem, etc. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus Ego Joannes, Praenestinus episcopus. Ego Pandulphus, basilicae XII Apostol. presb. card. Ego Melior, SS. Jo. et Pauli tit. Pammachii presb. card. Ego Nicolaus, S. Mariae in Cosmedin diaconus Ego Romanus, tit. S. Anastasiae presb. card Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Gratianus, SS. Cosmae et Damiani diac. cardinalis. Ego Gerardus, S. Adriani diac. card. Ego Goffredus, S. Mariae in Via Lata diaconus cardinalis. Ego Bernardus Sanctae Mariae Novae diaconus cardinalis. Ego Gregorius, S. Georgii ad Velum aur. diac. cardinalis. Ego Lotharius, SS. Sergii et Bacchi diaconus cardinalis cardinalis.
 
 
-[0944D] {#pl.206.0944d}
+[944D] {#pl.206.944d}
 Datum Romae, apud S. Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano diac. card., VI Kal. Junii, indict. X, Incar. Dom. 1192, pontificatus vero D. Coelestini papae III anno II.
 
 ### LXXXI. Ecclesiae SS. Andreae et Nicolai Empulensis protectionem suscipit, canonicorumque possessiones et privilegia confirmat. (Romae, ap. S. Petrum, Maii 27.)LAMI, Ecclesiae Florent. Monum., t. IV, p. 109.
@@ -1079,27 +1078,27 @@ COELESTINUS III, servus servorum Dei, dilectis filiis plebano et canonicis eccle
 Effectum justa postulantibus indulgere et vigor aequitatis et ordo exigit rationis, praesertim quando petentium voluntatem et pietas adjuvat et veritas non relinquit. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et praefatam plebem SS. Andreae et Nicolai de Impoli, in qua divino mancipati estis obsequio, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus: statuentes ut quascunque possessiones, quaecunque bona eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis de causis, vobis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0945B] {#pl.206.0945b}
+[945B] {#pl.206.945b}
 Locum ipsum in quo praefata ecclesia sita est, cum omnibus pertinentiis suis; ecclesias Sancti Domini, Sancti Laurentii, Sanctae Luciae; ecclesiam Sanctae Mariae, ecclesiam Sancti Donati, ecclesiam Sancti Mammae, ecclesiam Sancti Michaelis, ecclesiam Sancti Stephani, ecclesias Sancti Christophori, Sancti Jacobi, ecclesiam Sancti Petri, ecclesiam Sancti Martini, ecclesiam Sanctae Christinae, ecclesiam Sancti Leonardi, ecclesiam SS. Simonis et Judae, ecclesiam Sanctorum Hippolyti et Cassiani, ecclesiam Sancti Justi, ecclesiam Sancti Rufini, ecclesiam Sancti Jacobi, ecclesiam Sancti Fridiani, ecclesiam Sancti Donati, ecclesiam Sanctae Mariae, ecclesiam Sancti Angeli, ecclesiam Sanctae Mariae, ecclesiam Sancti Martini, ecclesiam Sancti Angeli, ecclesiam Sancti Pontiani, ecclesiam Sanctae Mariae, ecclesiam Sancti Bartholomaei et ecclesiam Sanctae Mariae cum omnibus eorum pertinentiis. Sane novalium vestrorum quae propriis manibus aut sumptibus colitis, sive de nutrimentis animalium vestrorum, nullus a vobis decimas exigere vel extorquere praesumat. Quia vero decimae ministris ecclesiarum tam veteri quam nova lege noscuntur esse concessae, sub interminatione anathematis prohibemus ne ullus laicus, decimarum exactione vos aggravare praesumat. Auctoritate quoque apostolica duximus statuendum, ut nulli liceat parochiales ecclesias vestrae plebi subjectas vobis et ecclesiae vestrae a debita obedientia et subjectione subtrahere, seu novis et indebitis exactionibus vel gravaminibus vos et ecclesiam ipsam praesumat quomodolibet praegravare. Jura vero antiqua et rationabiles consuetudines ecclesiae vestrae hactenus observatas ratas habemus, et eas futuris temporibus illibatas manere sancimus. Chrisma vero, oleum sanctum, consecrationes altarium seu basilicarum, ordinationes clericorum, qui ad sacros ordines fuerint promovendi, et caetera ecclesiastica sacramenta, per dioecesanum episcopum sine aliqua exactione vobis praecipimus exhiberi. In parochialibus vero ecclesiis, quas habetis, plebanus vester qui pro tempore fuerit, clericos, sicut hactenus est observatum, instituat: nec aliquis aliquem laicum vel clericum in eis ponere aliqua temeritate praesumat. Prohibemus insuper ut infra fines parochiae vestrae nullus ecclesiam vel oratorium sine assensu dioecesani episcopi, et vestro, de novo aedificare praesumat, salvis tamen privilegiis Romanorum pontificum. Inhibemus etiam ut nullus in vos vel ecclesiam vestram excommunicationis vel interdicti sententiam sine justa et rationabili causa promulgare praesumat. Decimas praeterea, quas a quadraginta annis pacifice possidetis, vobis et per vos ecclesiae vestrae auctoritate apostolica confirmamus. Sepulturam praeterea plebatus vestri liberam vobis esse decernimus, ut eorum devotioni et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum a quibus mortuorum corpora assumuntur. Obeunte vero te, nunc ejusdem loci plebano, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia, seu violentia, praeponatur, nisi quem fratres communi consensu, vel fratrum pars consilii sanioris, secundum Dei timorem providerint eligendum.
 
 
-[0946B] {#pl.206.0946b}
+[946B] {#pl.206.946b}
 Decernimus ergo ut nullus omnino hominum audeat praefatam ecclesiam temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate et dioecesani episcopi canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine divinae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus Ego Pandulphus, basil. XII Apost. presb. card. Ego Joannes, Praenest. episcop. Ego Meld., tit. Sanctorum Joan. et Pauli presbyter card. tit. Pammachii Ego Joannes, tit. Sanct. Demet. card. Tuscul. epis. Ego Romanus, tit. Sanct. Anast. presbvt. cardinalis. Ego Joannes, tit. Sancti Stephani in Coelio mont. presb. card. Ego Gratian., SS. Cosmae et Damiani diaconus cardinalis Ego Gerardus, Sancti Adriani diaconus cardinalis. Ego Soffredus, Sanctae Mariae in Via Lata diac. cardinalis. Ego Joannes, Sancti Theodori diaconus cardinalis. Ego Bernard., Sanctae Mariae Novae diaconus cardinalis. Ego Gregorius, Sancti Georgii ad Velum aureum diac. card. Ego Lotharius, Sanctorum Sergii et Bacchi diac. card. Ego Nicolaus, Sanctae Mariae in Cosmedin diac. cardinalis.
 
 
-[0947A] {#pl.206.0947a}
+[947A] {#pl.206.947a}
 Datum Romae apud Sanctum Petrum, per manum Aegidii Sancti Nicolai in Carcere Tulliano diac. card., VI Kalendas Junii, indictione X, Incarnationis Dominicae anno 1192, pontificatus vero domini Coelestini papae III anno II.
 
 ### LXXXII. Canonicis ecclesiae SS. Petri et Andreae Paderbornensis praedium Helmgeldere et privilegia de praepositis ac episcopis eligendis asserit. (Laterani, Maii 30.)SCHATEN, Annal. Paderborn., I, 893.
 
 
-[0947B] {#pl.206.0947b}
+[947B] {#pl.206.947b}
 LXXXII. Canonicis ecclesiae SS. Petri et Andreae Paderbornensis praedium Helmgeldere et privilegia de praepositis ac episcopis eligendis asserit. (Laterani, Maii 30.)[SCHATEN, Annal. Paderborn., I, 893.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis B. praeposito canonicis minoris in Patherburn ecclesiae, salutem et apostolicam benedictionem.
 Piis filiorum votis condescendere, et facilem assensum praebere nos condecet, ut tanto sint nobis et Ecclesiae Romanae devotiores quanto se noverint plenius exauditos. Eapropter, dilecti filii, canonici minoris ecclesiae in Patherburn, postulationibus vestris aures faciles accommodantes, vobis et successoribus vestris in perpetuum confirmamus, praedium videlicet in Hemgeldere, quod B. pius ecclesiae vestrae praepositus expeditum a manibus laicorum assignavit in communes usus fratrum, nec non et institutionem, quam idem praepositus ex consensu fratrum inter nos instituit, videlicet, ut quilibet inter vos decedens frater a die decessionis suae usque ad annum stipendium suum habeat, ad expendendum aliquid causa pietatis, vel ad excipiendum se, si forte obligatus sit debitis. Similiter et praepositi vestri, quam habuistis usque ad haec tempora liberam electionem, nec non et electionem episcopi vestri, quam cum canonicis majoris apud vos ecclesiae celebrare consuevistis. Praeterea simul et annuas quas cum eisdem canonicis a retroactis temporibus habetis refectiones firmiter vobis confirmantes, apostolica auctoritate inviolabiliter observari praecipimus. Si quis contra hanc nostram confirmationis paginam ausu temerario venire tentaverit, sciat se Dei omnipotentis indignationem et apostolorum ejus Petri et Pauli indubitanter incurrere.
 
 
-[0947D] {#pl.206.0947d}
+[947D] {#pl.206.947d}
 Datum Romae, apud Sanctum Petrum, III Kalend. Junii, pontificatus nostri anno secundo.
 
 ### LXXXIII. 1. Albertum, electum Leodiensem, « Sabbato solemnis jejunii Quatuor Temporum, quod in Pentecoste celebratur, » diaconum ordinat. (AEG. Aureaevall. Vita Alberti, ap. Chapeaville Gest. ep. Tung., II, 145.) --2. Brunoni, archiepiscopo Coloniensi, mandat, ut Alberto, electo Leodiensi, « munus conferat consecrationis. » (Sigeberti, cont. Aquicint., 1192, ap. Pertz M. G. Scr. VI, 429.) --3. Willelmo, archiepiscopo Remensi, scribit, « uti, si Coloniensis refugiat exsequi praeceptum apostolicum (de consecrando Alberto electo Leodiensi) metu imperatoriae potestatis, idipsum Remensis nihilominus exsequatur. » (AEGIDII Aureaevall. Vit. Alberti p. 145.) --4. « Omni clero et populo et omnium dignitatum et officiorum ecclesiasticis laicisque personis totius Leodiensis episcopatus mandat et districte praecipit sub periculo honoris uniuscujusque, ut omnes obediant Alberto Lovaniensi et omnes absoluti a fide et juramento, quod fecerant Bonnensi praeposito, quem intruserat imperator, faciant fidem et juramentum subjectionis et obedientiae Alberto, cujus electionem approbat. » (Ibid.) (Romae, ap. S. Petrum
@@ -1108,63 +1107,63 @@ LXXXIII. 1. Albertum, electum Leodiensem, « Sabbato solemnis jejunii Quatuor Te
 ### LXXXIV Parthenonis S. Cosmae Taliacotiensis protectionem suscipit, possessionesque et privilegia confirmat. (Romae, ap. S. Petrum, Jun. 1.)GATTULA, Historia abbatiae Casinensis, t. II p. 804.
 
 
-[0948B] {#pl.206.0948b}
+[948B] {#pl.206.948b}
 LXXXIV Parthenonis S. Cosmae Taliacotiensis protectionem suscipit, possessionesque et privilegia confirmat. (Romae, ap. S. Petrum, Jun. 1.)GATTULA, Historia abbatiae Casinensis, t. II p. 804.]
 COELESTINUS episcopus, servus servorum Dei, dilectis in Christo filiabus MABILIAE abbatissae monasterii S. Cosmae de Talliacotio, ejusque sororibus tam praesentibus quam futuris regularem vitam professis in perpetuum.
 
 
-[0948C] {#pl.206.0948c}
+[948C] {#pl.206.948c}
 Quoties illud a nobis petitur quod religioni et honestati convenire dignoscitur, animo nos licet libenti concedere et petentium desideriis congruum suffragium impertiri. Eapropter, dilectae in Domino filiae, vestris justis postulationibus clementer annuimus et praefatum monasterium, in quo divino mancipatae estis obsequio, ad exemplar felicis memoriae Alexandri papae praedecessoris nostri sub B. Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus, statuentes ut quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis et iis quae post vos successerint et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis.
 
 
-[0948D] {#pl.206.0948d}
+[948D] {#pl.206.948d}
 Ecclesiam S. Viti cum omnibus pertinentiis suis, ecclesiam S. Joannis de Camerata cum pertinentiis suis, jus quod habetis in ecclesia S. Andreae, quae est in Clereto, medietatem oblationum in ecclesiis castri de Talliacozo, in solemnitatibus Paschae et Natalis Domini et medietatem de oblationibus mortuorum, sepulturam majorum hominum praefati castri, sepulturam podii Bufarae, cum medietate oblationum mortuorum; decimas molendinorum, quae sunt in valle SS. Cosmae et Damiani et in alveo suo triginta modios sementaricios terrae, vineas, terras, silvas, domos, casularia, quae in praedicto castro habetis, duo molendina, viginti duos pedes terrarum, de quibus homines vestri monasterii sunt infeudati; ecclesiam S. Mariae de Sorbo cum omnibus pertinentiis suis; medietatem molae Jo. Trottae, medietatem silvae capitis aquae, silvam de Colle de Coci per suos terminos. Praeterea refutationem coram praedictos praedecessores nostros promissam, quam nobilis vir Bartholomaeus de Talliacozo de pravis consuetudinibus quas a vestro monasterio exigebat coram personis pluribus fecit, ratam et firmam habentes auctoritate apostolica prohibentes, ne consuetudines ipsas idem Bartholomaeus, vel haeredes ejus aliquo tempore in monasterium exercere praesumant.
 
 
-[0949B] {#pl.206.0949b}
+[949B] {#pl.206.949b}
 Decernimus ergo ut nulli omnino hominum liceat praefatum monasterium temere perturbare, aut ejus possessiones auferre, ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur vobis et successoribus vestris omnimodis profutura, salva sedis apostolicae auctoritate et Cassinensis monasterii debita justitia et reverentia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae subjaceat ultioni. Cunctis autem eidem loco suo jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Pand., basilicae XII Apostolorum presbyter cardinalis. Ego Melior, SS. Joannis et Pauli presbyter cardinalis tituli Pammachii. Ego Joannes, tituli S. Clementis cardinalis Tuscan. episcopus. Ego Romanus, tituli S. Anastasiae presbyter cardinalis. Ego Gerardus, S. Adriani diac. cardinalis. Ego Goffredus, S. Mariae in Via Lata diaconus cardinalis. Ego Joannes, S. Theodori diac. cardinalis. Ego Bernardus, S. Mariae Novae diaconus cardinalis. Ego Lotharius, SS. Sergii et Bacchi diaconus cardinalis. Ego Nicolaus, S. Mariae in Cosmedin diaconus cardinalis.
 
 
-[0949D] {#pl.206.0949d}
+[949D] {#pl.206.949d}
 Datum Romae, apud S. Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis Kal. Julii, indict. X, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno II.
 
 ### LXXXV. Monasterii Altorfensis in Alsatia tutelam suscipit, possessionesque et privilegia confirmat (Romae, ap. S. Petrum, Jun. 8.)SCHOEPFLIN, Als. dipl., I, 297.
 
 
-[0950A] {#pl.206.0950a}
+[950A] {#pl.206.950a}
 LXXXV. Monasterii Altorfensis in Alsatia tutelam suscipit, possessionesque et privilegia confirmat (Romae, ap. S. Petrum, Jun. 8.)[SCHOEPFLIN, Als. dipl., I, 297.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis WALTERO abbati monasterii Sancti Ciriaci de Alsatia, quod Altum coenobium nuncupatur, ejusque fratribus tam praesentibus quam futuris regularem vitam professis, in perpetuam memoriam.
 Quoties a nobis petitur quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere, et petentium desideriis congruum suffragium impertiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatum monasterium S. Ciriaci de Alsatia, in quo divino estis obsequio mancipati, ad instar felicis recordationis Leonis papae, praedecessoris nostri, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus; in primis siquidem statuentes ut ordo monasticus qui secundum Deum et beati Benedicti Regulam, in eodem monasterio institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et pacifice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0950C] {#pl.206.0950c}
+[950C] {#pl.206.950c}
 Locum ipsum in quo praefatum monasterium constructum est, cum omnibus pertinentiis suis; publicam curiam Altorfh, liberum advocatum, officinas suas, monetam, tabernas cum omni jure suo; curiam Tutelheim, cum banno villae ipsius et justitiam illam, quae vulgo dicitur Masth; curiam Jethol cum banno; capellam Beati Michaelis; ecclesiam Berbach cum pertinentiis suis; ecclesiam Grindebroch cum pertinentiis suis, praedictam scilicet capellam Beati Michaelis et duas ecclesias istas Berbach et Grindebroch sibi et successoribus suis libere regendam ad aedificium novi monasterii, in perpetuum concedimus; capellam Gierbaden, curiam Tamboch cum pertinentiis suis; curiam Argent apud Sanctam Aureliam cum pertinentiis suis; curiam Tetvitre cum pertinentiis suis; curiam Ergerhenns et Mestershem cum pertinentiis suis; curiam Sigoltesheim cum pertinentiis suis; curiam Wolfenganheim cum pertinentiis suis. Liceat quoque vobis clericos et laicos e saeculo fugientes liberos et absolutos ad conversionem recipere, et in vestro monasterio, absque contradictione aliqua, retinere. Prohibemus insuper ne ulli fratrum vestrorum post factam in loco vestro professionem, fas sit de eodem loco sine licentia abbatis sui discedere; discedentem vero absque communi litterarum vestrarum cautione nullus audeat retinere. Quod si quisquam illos retinere praesumpserit, liceat vobis in ipsos monachos vel conversos vestros sententiam regularem ex nostra auctoritate proferre. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Chrisma vero, oleum sacrum, consecrationes altarium seu basilicarum, ordinationes clericorum vel monachorum qui ad sacros ordines fuerint promovendi a dioecesano suscipiatis episcopo, siquidem catholicus fuerit, et gratiam atque communionem sedis apostolicae habuerit, et ea vobis gratis et absque pravitate aliqua voluerit exhibere; alioquin liceat vobis, quemcunque malueritis, catholicum adire antistitem, qui nimirum nostra fultus auctoritate, quod postulatur indulgeat. Praesenti quoque pagina prohibemus, ut nullus a vobis vel monasterio vestro, praeter antiquam consuetudinem hactenus observatam, quidquam exigere audeat, vel etiam extorquere, nisi quod vestra liberalitas sponte duxerit cuilibet conferendum. Inhibemus etiam, ne tu, fili abbas, vel successores tui bona ipsius monasterii aliquibus infeudare, vendere, seu alienare vel pignori obligare, propria levitate praesumant. Libertates quoque ab ecclesiasticis saecularibusve personis vobis vel ipsi monasterio rationabiliter indultas, antiquas etiam et rationabiles consuetudines, ibidem hactenus observatas, ratas habemus et auctoritate apostolica confirmamus. Liceat quoque tibi, fili abbas, mitra et annulo cum chirotecis et sandaliis in praecipuis festivitatibus uti; liberumque te esse volumus ab omni ditione et potestate dioecesani tui. Sepulturam praeterea ipsius loci liberam esse decernimus, ut eorum devotioni et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus mortuorum corpora assumuntur. Obeunte vero te, nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu vel fratrum pars sanioris consilii, secundum Dei timorem et beati Benedicti Regulam providerint eligendum.
 
 
-[0951D] {#pl.206.0951d}
+[951D] {#pl.206.951d}
 Decernimus ergo ut nulli omnino hominum liceat praefatum monasterium temere perturbare, aut possessiones ejus auferre, vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, et dioecesani episcopi ecclesiastica vel canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat.
 
 
-[0952A] {#pl.206.0952a}
+[952A] {#pl.206.952a}
 Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen.
 Datum Romae, apud Sanctum Petrum, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis, VI Idus Junii, indictione X, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno secundo.
 
 ### LXXXVI. Sifridum electum praepositum S. Martini Wormatiensem sancit, statuitque ut « eadem praepositura nunquam de caetero Wormatiensi episcopo assignetur, sed curam et administrationem ipsius per proprium semper praepositum exerceatur. » (Romae, ap. S. Petrum.)JAFFÉ, Regesta, p. 892.
 
 
-[0952B] {#pl.206.0952b}
+[952B] {#pl.206.952b}
 LXXXVI. Sifridum electum praepositum S. Martini Wormatiensem sancit, statuitque ut « eadem praepositura nunquam de caetero Wormatiensi episcopo assignetur, sed curam et administrationem ipsius per proprium semper praepositum exerceatur. » (Romae, ap. S. Petrum.)[JAFFÉ, Regesta, p. 892.]
 
 ### LXXXVII. Universis prioribus et fratribus Carthusiensibus concedit, « ne alicui de prioribus aut fratribus eorum sine consensu et voluntate capituli domus suae vel majoris et sanioris partis licentia pateat appellandi. » (Laterani, Jul. 6.) Privil. ord. Carth., fol. 4.
 LXXXVII. Universis prioribus et fratribus Carthusiensibus concedit, « ne alicui de prioribus aut fratribus eorum sine consensu et voluntate capituli domus suae vel majoris et sanioris partis licentia pateat appellandi. » (Laterani, Jul. 6.)[ Privil. ord. Carth., fol. 4.]
 
 
-[0952C] {#pl.206.0952c}
+[952C] {#pl.206.952c}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis universis prioribus et fratribus Carthusiensis ordinis, salutem et apostolicam benedictionem.
 Cum ab omnibus tumultuum saecularium agitationibus, non solum mentibus et professione, sed etiam locis sitis et habitationibus separati, summa vos oportet diligentia praecavere, ne alicujus temporalis commodi causa vos iterum contra propositum ordinis vestri saeculi turbinibus immergat, et sub recti specie vosmetipsos decipientes, ob temporale commodum acquirendum vel incommodum evitandum, temere causarum vos altercationibus inseratis. Inde enim quod et paci et tranquillitati vestrae providere volentes firmiter inhibemus, ne alicui de prioribus aut fratribus vestris quacunque temeraria praesumptione, sine consensu et voluntate capituli domus suae, vel majoris et sanioris partis, licentia pateat appellandi. Praeterea cum generale vos capitulum, sicut annis singulis consuevistis, celebrare contigerit, si omnes convenire forte nequiverint, quidquid a majori priore ordinis cum majoris partis ac sanioris consilio rationabiliter ac provide statutum fuerit, ratum habeatur et firmum et ab omnibus vestri ordinis fratribus irrefragabiliter observetur.
 
 
-[0953A] {#pl.206.0953a}
+[953A] {#pl.206.953a}
 Nulli ergo omnino hominum liceat hanc paginam nostrae inhibitionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incurcurum
 Datum Laterani, II Nonas Julii, pontificatus nostri anno secundo.
 
@@ -1173,15 +1172,15 @@ LXXXVIII. Canonicorum ecclesiae S. Mariae Savonensis possessiones et jura confir
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis GULIELMO praeposito et canonicis S. Mariae de Savona ejusque successoribus canonice substituendis in perpetuum.
 
 
-[0953B] {#pl.206.0953b}
+[953B] {#pl.206.953b}
 Quoties a nobis, etc, usque impertiri. Eapropter, dilecti in Domino filii, etc. usque communimus. Statuentes, etc., usque propriis exprimenda vocabulis: Ecclesiam S. Mariae Magdalenae cum omni jure suo; ecclesiam Sancti Stephani et Sancti Pontii cum omni jure earum; ecclesiam S. Saturnini et omnia jura parochialia Savonae, praeter id quod terminatum fuit ecclesiae S. Georgii, ac S. Petri; hospitale de S. Mauro cum omni jure, jus quod habetis in oblationibus de Naulo, et decima tam vini quam bladae, et decima omnium quae veniunt in Can. episcopi sicut continetur in instrumento bon. mem. Amici quondam episc. Savonen. Scarsolarum et sponsarum ac navium benedictionis, medietas oblationum, quae dantur pro iis qui eligunt sepulturam ad quamlibet ecclesiam civitatis; jus quod habetis in cellis, in Lavagnola, in Legino, et in Signo et territorio ejus, et Cugliani et territorio ejus, et totum quod habetis in Mallis, et in Lombardia quidquid, in Sovana et in comitatu ejus; ecclesiam S. Thomae cum omni jure suo, refectiones quas debet vobis episcopus Savonen. in Nativitate Domini, in Pascha et in Assumptione sanctae Mariae. Paci quoque et tranquillitati vestrae paterna dulcedine providere volentes, auctoritate apostolica prohibemus, ut non liceat episcopo vestro vos vel vestram ecclesiam fatigare, libertates praeterea, et immunitates antiquas et rationabiles consuetudines ecclesiae vestrae concessas gratas habemus, et eas perpetuis temporibus illibatas permanere sancimus. Sepulturam praeterea Ecclesiae vestrae liberam esse decernimus ut eorum devotioni extremaeque voluntati, qui se illic sepelire deliberaverunt, nisi excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus mortuorum corpora assumuntur. Obeunte vero te, nunc ejusdem loci praeposito, vel tuorum quolibet successorum nullus ibi qualibet subreptionis astutia, seu violentia praeponatur nisi quem canonici communi consensu, vel canonicorum pars major consiliii sanioris secundum Deum providerint eligendum.
 
 
-[0954A] {#pl.206.0954a}
+[954A] {#pl.206.954a}
 Decernimus ergo ut nulli, etc. usque salva sedis apostolicae auctoritate, et dioecesani episcopi canonica justitia. Si qua igitur, etc. usque subjaceat. Cunctis, etc. usque pacis inveniant. Amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, basilicae XII Apostolorum presb. card. Ego Romanus, tit. S. Anastasiae presb. card. Ego Joannes, tit. S. Stephani in Coelio monte presb. card Ego Joannes, S. Theodori diac. card. Ego Benedictus, S. Mariae Novae diacon. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Nicolaus, S. Mariae in Cosmedin diacon. card. Ego Aegidius, S. Nicolai in Carcere Tulliano diac. card.
 
 
-[0954B] {#pl.206.0954b}
+[954B] {#pl.206.954b}
 Datum Romae, per manus . . . . . Nonis Julii, ind. X, Incarn. Dom. anno 1192, pontif. vero D. Coelestini papae III anno II.
 
 ### LXXXIX. Domus Carthusiensis protectionem suscipit, possessionesque ac privilegia confirmat. Laterani, Jul. 9.) Privil. ord. Carth., fol. 4b.
@@ -1189,35 +1188,35 @@ LXXXIX. Domus Carthusiensis protectionem suscipit, possessionesque ac privilegia
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis priori et fratribus Carthusien., tam praesentibus quam futuris, eremiticam vitam professis in perpetuum.
 
 
-[0954C] {#pl.206.0954c}
+[954C] {#pl.206.954c}
 Cum vos per Dei gratiam multa praeemineatis gloria meritorum, et vitam solitariam eligentes divinae contemplationi arctius intendatis, bonus odor religionis vestrae ad id nos inducit, ut communi et speciali debito quieti vestrae debeamus intendere, et jura vestra summopere conservare. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et felicis recordationis Alexandri et Lucii, praedecessorum nostrorum vestigiis inhaerentes, domum vestram Carthusien. eremi in qua divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus. In primis siquidem statuentes, ut ordo eremiticae vitae, qui secundum Deum in eodem loco institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea possessiones omnes a Christi fidelibus pietatis intuitu domui vestrae concessas, et a vobis possessas, quae infra terminos vestros continentur: scilicet infra locum quod vocatur Clusa et rupem claudentem vallem et pertingentem usque ad molarem claudentem et dividentem Combam-Chaldam, et pervenientem usque ad rupem mediam quae est super Bochgesos; deinde molarem alium qui ascendendo protenditur usque ad rupem Bovinant: exinde molarem alium qui descendendo producitur per crepidinem Plataneti a Bovinant usque ad rupem quae est juxta furnum de la Follia. Similiter ab illo monte qui de eadem rupe porrigitur usque ad montem Aillinart: et a monte Aillinart descendendo extenditur juxta Mortam contra occidentem usque ad rupem quae est supra Carreriam. Et ab hac rupe porrigitur usque ad rupem quae est Pertuso. Inde postremo protenditur descendendo usque ad flumen quod vocatur Guerus Mortuus, et a Guero Mortuo ascendendo protenditur per rupem claudentem Minorem Carreriam usque ad Terrassiam et a Terrassia per crepidinem Plataneti et per la Follei Durtieres usque ad Januarium; et a Januario sicut Alpes vergunt contra Proveysieu usque ad Calmetam Goncelim, et a Calmeta Goncelim porrigitur per crepidinem usque ad rupem de Chalvienton; et inde descendit per rupem Berardi usque ad Clusam, vobis et vestris successoribus confirmamus. Quia vero donatores ipsarum possessionum piscationem et venationem ac avium captionem, ovium et caprarum atque omnium domesticorum animalium, pascua et transitum infra praescriptos terminos prohibuerunt, nos eamdem prohibitionem nihilominus auctoritate apostolica roboramus.
 
 
-[0955B] {#pl.206.0955b}
+[955B] {#pl.206.955b}
 Ad haec auctoritate apostolica arctius interdicimus et sub interminatione anathematis prohibemus ne quis infra terminos vestros, vel domorum vestrarum homines capere, furtum seu rapinam committere, aut ignem apponere, vel homicidium facere audeat; aut homines ad domos vestras venientes, vel ab eis redeuntes quomodolibet perturbare; ut ob reverentiam Dei et locorum vestrorum infra hos terminos, non solum vos et fratres vestri, sed etiam alii plenam pacem habeant et quietem. Liceat quoque vobis clericos vel laicos, liberos et absolutos a saeculo fugientes ad conversionem vestram recipere et eos absque ullius contradictione in vestro collegio retinere. Prohibemus insuper ut nulli fratrum vestrorum post factam in eodem loco professionem, absque licentia prioris sui, fas sit de claustro vestro discedere, discedentem vero absque communium litterarum cautione nullus audeat retinere.
 
 
-[0955C] {#pl.206.0955c}
+[955C] {#pl.206.955c}
 Sane laborum vestrorum quos propriis manibus aut sumptibus colitis, sive de nutrimentis vestrorum animalium nullus a vobis decimas praesumat exigere. Adjicientes quoque statuimus ut infra dimidiam leucam a terminis possessionum quas habetis nulli religioso liceat quodlibet aedificium construere vel possessiones acquirere. Consecrationes vero altarium seu basilicarum, ordinationes clericorum vestrorum, qui ad sacros ordines fuerint promovendi, a dioecesano suscipiatis episcopo, siquidem catholicus fuerit, et gratiam atque communionem apostolicae sedis habuerit, et ea vobis gratis et absque pravitate aliqua voluerit exhibere; alioquin liceat vobis quem volueritis catholicum adire antistitem, qui nimirum nostra fultus auctoritate, quod postulatur indulgeat. Insuper auctoritate apostolica inhibemus ne ullus episcopus vel quae libet alia persona ad synodos vel conventus forenses vos ire vel judicio saeculari de vestra propria substantia vel possessionibus vestris subjacere compellat; nec ad domus vestras non vocatus causa ordines celebrandi, causas tractandi, vel aliquos publicos conventus convocandi venire praesumat: nec regularem electionem prioris vestri impediat, aut de instituendo vel removendo eo qui pro tempore fuerit, contra statuta Carthusiensis ordinis se aliquatenus intromittat. Porro si episcopi vel alii ecclesiarum rectores in monasterium vestrum vel personas inibi constitutas suspensionis, excommunicationis vel interdicti sententiam promulgaverint, sive etiam in mercenarios vestros pro eo quod decimas non solvitis vel aliqua occasione eorum quae ab apostolica benignitate vobis indulta sunt; seu benefactores vestros pro eo quod aliqua vobis beneficia vel obsequia ex charitate praestiterint, vel ad laborandum adjuverint in illis diebus in quibus vos laboratis et alii feriantur, eamdem sententiam protulerint, ipsam tanquam contra apostolicae sedis indulta prolatam decernimus irritandam; nec litterae ullae firmitatem habeant quas tacito nomine Carthusiensis ordinis et contra tenorem apostolicorum privilegiorum constiterit impetrari. Statuimus etiam ut propter communia interdicta terrarum, monasterium vestrum, excommunicatis et interdictis exclusis, a divinis non cogatur officiis abstinere. Obeunte vero te, nunc ejusdem loci priore, vel tuorum quolibet successorum nullus ibi qualibet subreptionis astutia seu violentia praeponatur; nisi quem fratres communi consensu vel fratrum major pars consilii sanioris secundum Dei timorem et approbata vestri ordinis instituta providerint eligendum.
 
 
-[0956C] {#pl.206.0956c}
+[956C] {#pl.206.956c}
 Decernimus ergo ut nulli omnino hominum liceat praefatum monasterium temere perturbare, aut ejus possessiones auferre, ablatas retinere, minuere seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, et in extremo examine districtae subjaceat ultioni. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Joannes, Praenestinus episcopus. Ego Pandulphus, basilicae XII Apostolorum presb. card. Ego Joannes, tit. S. Clementis cardinalis. Tuscanensis episcopus. Ego Romanus, tit. S. Anastasiae presb. card. Ego Hugo, presb. card. S. Marci tit. Aequitii. Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Joannes, S. Theodori diac. card. Ego Bernardus, S. Mariae Novae diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card.
 
 
-[0957A] {#pl.206.0957a}
+[957A] {#pl.206.957a}
 Datum Laterani, per manum Aegidii Sancti Nicolai in Carcere Tulliano diac. cardinalis, VII Idus Julii, indictione X, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno secundo.
 
 ### XC. Prioris et fratrum Carthusiensium privilegia quaedam confirmat. (Laterani, Jul. 12.) Priv. ord. Carth., fol. 4.
 
 
-[0957B] {#pl.206.0957b}
+[957B] {#pl.206.957b}
 XC. Prioris et fratrum Carthusiensium privilegia quaedam confirmat. (Laterani, Jul. 12.)[ Priv. ord. Carth., fol. 4.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis priori et fratribus Carthusien., salutem et apostolicam benedictionem.
 Paci et tranquillitati vestrae tanto propensius providere volentes quanto arctius divinis estis obsequiis mancipati, et in contemplationis arce procul a terrenorum tumultu semoti, piae postulationi vestrae facilius annuimus, et favorem apostolicum libentius impertimur. Inde est quod, ut instituta vestri ordinis perpetuam habeant firmitatem, prout approbata sunt et a bene utentibus observata, rata in posterum fore decernimus, et auctoritate qua fungimur confirmamus; statuentes ut in domibus ordinis vestri disciplinas quae fratribus delinquentibus secundum instituta ordinis imponuntur, dioecesanis episcopis non liceat retractare, aut contra voluntatem prioris, et majoris et sanioris partis capituli enervare. Nec de priorum electionibus, quas de auctoritate apostolica vester ordo liberas hactenus habuit, se quisque episcopus intromittat, aut ad eas se ingerat non vocatus; seu a prioribus domorum insolitam et indebitam obedientiam valeat extorquere; aut contra jus prioribus debitum et ipsius ordinis instituta domorum obedientias et officia disponere quis attentet. Fratrem etiam aliquem, absque prioris licentia de cella educere, vel ad eum ingredi et in partem trahendo, silentium rumpere, quod nunquam hactenus licuit, temeritate aliqua non praesumat. Nec domos ordinis vestri exactionibus indebitis, seu gravaminibus cuique liceat onerare. In domibus etiam quae receptioni tantum fratrum sunt ipsius ordinis deputatae, nullus alius hospitari praesumat, ne per ipsum, aut per eos qui circa eum fuerint, fratrum quies et silentium valeat perturbari. Nec in capitulo prioris usurpans officium, tam super disciplinis quam super aliis domorum negotiis disponendis contra ipsius ordinis instituta, praeter voluntatem prioris et fratrum se aliquatenus intromittat.
 
 
-[0958A] {#pl.206.0958a}
+[958A] {#pl.206.958a}
 Decernimus ergo ut nulli omnino hominum liceat hanc paginam nostrae inhibitionis et constitutionis infringere vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Laterani, IV Idus Julii, pontificatus nostri anno secundo.
 
@@ -1225,20 +1224,20 @@ Datum Laterani, IV Idus Julii, pontificatus nostri anno secundo.
 XCI. Monasterii S. Mariae Pomposiani protectionem suscipit, possessionesque ac privilegia confirmat (Laterani, Jul. 13.)[MORBIO, Storie dei municipi Italiani, I, II, p. 76.]
 
 
-[0958B] {#pl.206.0958b}
+[958B] {#pl.206.958b}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis ANSELMO abbati monasterii Sanctae Mariae quod in insula Pomposia situm est ejusque fratribus tam praesentibus quam futuris regularem vitam professis in perpetuum.
 Quoties a nobis petitur quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere et petentium desideriis congruum suffragium impertiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praedecessorum nostrorum felicis recordationis Coelestini, Eugenii, Anastasii, Adriani, Alexandri, et Lucii Romanorum pontificum vestigiis inhaerentes beatae Dei genitricis semper virginis Mariae Pomposianum monasterium, in quo divino mancipati estis obsequio sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus, statuentes ut quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma vobis vestrisque successoribus et illabata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0958C] {#pl.206.0958c}
+[958C] {#pl.206.958c}
 Videlicet massacellam integram quae vocatur Materaria et massam, quae vocatur Mausculi integram; et fundum unum integrum, qui vocatur Casalae publicum; massam, quae vocatur Nepotis, et massam quae vocatur Caput Bovis, terram et vineam sicuti modo vos habetis et tenetis jure beati Petri apostoli, nec non et ripam fluminis Alemonis ex utrisque partibus juxta massam, quae vocatur Prata extendente ipsa ripa ab Agaziolo usque ad campum Bodulli; terram vineam juxta muros civitatis Ravennae, cum terrae umbratica in integrum a Pusterula Augusti usque ad portam Taurensem; hortum unum integrum in loco Pontis Calciati in regione Sancti Andreae a duobus lateribus jure ipsius Sancti Andreae, a reliquis duobus via publica, et massa integra, quae vocatur Lacus Sanctus cum omnibus rebus et pertinentiis suis, cum plebe et capellis et titulis ipsius, id est Sanctae Mariae, Sancti Martini- Sancti Petri et Sancti Venantii cum decimis et primitiis et omnibus ordinationibus suis, et cum piscaria quae vocatur Tidini; et fossa archipresbyteri et piscaria quae vocatur Falce cum loco qui vocatur Montezello; Lacus Sichus cum ripis fluminis Padi et Gauri ex utriusque partibus usque ad mare, et a loco Conche Agate ex una parte usque ad mare cum loco integro, qui dicitur Massenzatica inter affines de toto loco ac territorio massae, quae vocatur Lacus Sanctus, ab uno latere fossa molendini de Volta Laterchli descendente in Aquiliolo; et a fluvio Rubba usque in Eliam, et per paludem usque in mediam Curbam, et ultra Curbam usque ad Padum super Policini; et ultra Padum super Policinum usque ad gazum episcopii Sanctae Comaclen. ecclesiae usque ad fluvium qui vocatur Coesi; ab alio latere cursus descendens in Concham Agatuli et per ipsam in Gaurum; a tertio latere palus quae pergit intra rivum Agelli et Mazenzaticam usque Montezellam et Vedetoza currentem in Padum; a quarto latere Vacellinus et Ager Malus et Calis de Vincareto pergente in lacertum. Insuper concedimus vobis piscariam integram quae vocatur Volana cum rivo Sadalino et Gavalena P. majorem ad ipsam piscariam pertinentem cum particellis in utrisque partibus sicut olim intraverant in mare eidem similiter pertinentes. In episcopatu Concordiae, in Fana ecclesiam Sancti Martini; in episcopatu Cenetensi ecclesiam Sancti Petri in Colice Sancti Danielis et Sancti Andreae de Busco cum capellis suis, ecclesiam Sancti Martini in Cambanardo, ecclesiam Sanctae Mariae in Runco Marzolo, Sanctae Helenae et Sanctae Mariae in Vidore, et Sanctae Bonae cum capellis suis, ecclesiam Sanctae Mariae in Castello, et alias quas in partibus illis habetis; in episcopatu Vicentiae ecclesiam Sanctae Mariae in Turpise, ecclesiam sancti Blaxii in Castro Vivarii; in civitate Veronensi ecclesiam Sancti Malhei; in episcopatu Brixiensi ecclesias Sanctae Mariae de sede Marculfi, et Sanctae Mariae de Cognomario, et Sanctae Mariae de Susilano; in episcopatu Cremonensi ecclesiam. Sancti Stephani in Cavalaria cum omnibus pertinentiis suis; in episcopatu Astensi ecclesias Sanctae Mariae de Flexo et Sancti Joannis de Cerro cum omnibus pertinentiis suis; in episcopatu Bononien. ecclesias Sanctae Mariae de Arcellata cum omnibus pertinentiis suis, et Sancti Venantii cum omnibus pertinentiis suis, et Sancti Blaxii de Luzaco cum tota curte sua, et Sancti Martini in Turrisella, et Sancti Joannis de Castagnolo, et Sancti Blaxii in Falcetto, et aliam ecclesiam in Granarolo, in ipsa civitate ecclesiam Sancti Syri; in civitate Mutinensi ecclesiam Sanctae Mariae, in Castro Soleriae ecclesiam Sancti Joannis; in villa ejus ecclesiam Sancti Michaelis; in civitate Ferrariae ecclesiam Sanctae Agnetis, in Cattinaria ecclesiam Sanctae Mariae, in Bauria ecclesiam Sanctae Mariae, in Finale ecclesiam Sancti Michaelis et ecclesiam Sanctae Mariae; in Votulato ecclesiam Sancti Petri; in civitate Faventiae ecclesiam Sancti Clementis; in Prate ecclesiam Sancti Laurentii; in episcopatu Liviensi ecclesiam Sanctae Mariae; in Manumizola ecclesias Sancti Michaelis et Sanctae Mariae Roccae cum capellis suis; in Arimino ecclesiam Sanctae Mariae in Tribio; in episcopatu Urbinensi ecclesiam Sancti Leonis de Folia et Sancti Angeli de Insula, Sanctae Mariae de Petia, et ecclesias Sancti Martini in Ulmeta, Sancti Heracliani et Sancti Angeli; in Provegio ecclesiae Sanctae Mariae in Cateneto cum capellis suis, Sanctae Mariae de Vinculo cum capellis suis; ecclesiam Sancti Joannis de Prugneto cum capellis suis, ecclesiam Sanctae Mariae de Castro Sancti Marini cum capellis suis. Haec nimirum omnia vobis vestrisque successoribus legitimis et fratribus religiose viventibus perpetuo habenda concedimus; ita sane ut a vobis singulis quibusque annis pensionis novem tres argenti solidos, difficultate postposita nobis nostrisque successoribus persolvatis. Ad hoc auctoritate publica constituimus ut locus ipse aut res ad eum pertinentes nulli ecclesiasticae personae, nisi tantum Romanis pontificibus debeant subjacere. Sane novalium vestrorum quae propriis manibus aut sumptibus colitis sive de nutrimentis animalium vestrorum nullus a vobis decimas extorquere praesumat. Liceat quoque vobis clericos vel laicos liberos et absolutos a saeculo fugientes ad conversionem recipere, et eos absque contradictione aliqua retinere. Chrisma vero et oleum sanctum a Comacliensi suscipiatis episcopo si catholicus fuerit, et sine pravitatis exactione gratis vobis dare voluerit: sin autem, pro eisdem sacramentis accipiendis ad quemcunque catholicum malueritis episcopum recurratis. Benedictionem quoque abbatis monachorum vestrorum, ordinationes et consecrationes altarium monasterii vestri et eorum quae in massa Lacus Sancti sunt a quo volueritis catholico episcopo suscipere licentiam habeatis qui apostolicae sedis fultus auctoritate quod postulatur indulgeat. Mansuro etiam decreto statuimus ut neque tu, dilecte in Domino fili abbas, neque alius successorum tuorum ad cujuslibet episcopi synodum pergere compellatur, nisi a Romano pontifice vel legato ejus fuerit invitatus. Ad haec adjicientes decernimus ut nulli archiepiscopo, nulli episcopo liceat monasterio vestro gravamen inferre; nec in ipso aut ejus rebus potestatem exercere. Nulli autem mortalium facultas sit praeter abbatis et fratrum monasterii voluntatem colonos seu villanos, famulos aut famulas ad ipsum monasterium pertinentes, aut de cellis, villis, castris seu plebibus fodrum extorquere, aut alias exactiones inferre; sed semper apostolicae sedis tuitione foveamini, et si necesse fuerit audientiae conservemini.
 
 
-[0960D] {#pl.206.0960d}
+[960D] {#pl.206.960d}
 Decernimus ergo ut nulli omnino hominum fas sit praefatum monasterium temere perturbare, aut ejus possessiones auferre, ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae subjaceat ultioni. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiat et apud districtum judicem praemia aeternae pacis inveniant. Amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Lani. basil. XII Apostol. presbyt. card. Ego Joannes, tit. Sancti Clementis card. Tuscanens. episcopus Ego Roman., tit. Sanctae Anastas. presb. card. Ego Hug., presbyt. card. Sancti Marc. tit. Aequitii. Ego Joannes, tit. Sancti Stephani in Coelio monte presbyter card. Ego Joannes, Sancti Theodori diac. card. Ego Bernardus, Sanctae Mariae Novae diac. card. Ego Gregorius, Sancti Gregorii ad Velum aureum. diac. card. Ego Joannes, Praenestinus episcopus.
 
 
-[0961B] {#pl.206.0961b}
+[961B] {#pl.206.961b}
 Dat. Laterani, per manum Moysi sanctae Romanae Ecclesiae subdiac. Laterani canonici, III Id. Julii, ind. X, Incarnationis Dominicae anno 1192, pontificatus vero domini Coelestini papae III anno secundo.
 
 ### CCXCVII. Capitulo Onoldsbacensi archidiaconatum Rangove confirmat (Laterani, Febr. 27.)USSERMANN, Episcopatus Wirzeburg., Prob., 54.
@@ -1246,13 +1245,13 @@ Dat. Laterani, per manum Moysi sanctae Romanae Ecclesiae subdiac. Laterani canon
 ### XCII. Abbati et conventui Cisterciensi ecclesiam Schardeburgensem asserit a Richardo Anglorum rege donatam. (Laterani, Jul. 30.)HENRIQUEZ, Regula, Constitutiones et privilegia ordinis Cisterciensis, p. 232.
 
 
-[0961C] {#pl.206.0961c}
+[961C] {#pl.206.961c}
 XCII. Abbati et conventui Cisterciensi ecclesiam Schardeburgensem asserit a Richardo Anglorum rege donatam. (Laterani, Jul. 30.)[HENRIQUEZ, Regula, Constitutiones et privilegia ordinis Cisterciensis, p. 232.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati et conventui Cisterciensi, salutem et apostolicam benedictionem.
 Justis petentium desideriis dignum est nos facilem praebere consensum, et vota, quae a rationis tramite non discordant, effectu prosequente, complere. Eapropter, dilecti in Domino filii, vestris justis postulationibus grato concurrentes assensu, ecclesiam de Schardeburg cum omnibus pertinentiis suis et libertatibus, sicut authentica scripta charissimi in Christo filii nostri Richardi illustris regis Anglorum exinde facta testantur, qui vobis ad procurationem abbatum capituli generalis eamdem ecclesiam pia largitione donavit, de voluntate et assensu venerabilis fratris nostri Ganfredi Eboracensis archiepiscopi tunc electi, sicut ejusdem authenticum scriptum testatur, et sicut in litteris venerabilis fratris Joannis Anagumensis Praenestinensis episcopi tunc legati in Anglia continetur, devotioni vestrae auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus; statuentes, ut nulli omnino liceat hanc paginam nostrae confirmationis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei, et beatorum Petri et Pauli apostolorum ejus, se noverit incursurum.
 
 
-[0962A] {#pl.206.0962a}
+[962A] {#pl.206.962a}
 Datum Laterani, II Kal. Octobris, pontificatus nostri anno secundo.
 
 ### XCIII. Ecclesiarum (Romanarum) S. Mariae dominae Rosae et Beati Laurentii in castello Aureo sitarum, bona confirmat. (Laterani, Oct. 4.) Collectio bullarum SS. basilicae Vaticanae, t. I, p. 74.
@@ -1260,37 +1259,37 @@ XCIII. Ecclesiarum (Romanarum) S. Mariae dominae Rosae et Beati Laurentii in cas
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis, JOANNI primicerio nostro rectori ecclesiae Sanctae Mariae Dominae Rosa, et Beati Laurentii, quae positae sunt in castello Aureo, et universis clericis ipsarum ecclesiarum tam praesentibus quam futuris in perpetuum.
 
 
-[0962B] {#pl.206.0962b}
+[962B] {#pl.206.962b}
 Monet nos apostolicae sedis, cui licet immeriti, disponente Domino, praesidemus, auctoritas, pro statu omnium ecclesiarum provida circumspectione satagere, et ne pravorum hominum molestiis agitentur, apostolico eas patrocinio communire. Si autem longe positis pastoralem curam tenemur impendere, multo fortius erga eas, quae in urbe Roma constructae sunt, velut erga peculiares filios hoc debemus implere. Eapropter, dilecti in Domino filii, vestris justis postulationibus annuentes, ad exemplar felicis memoriae Alexandri, Lucii et Clementis praedecessorum nostrorum, excepta communi defensione, speciali quoque privilegio vos munimus; et quascunque possessiones, quaecunque bona praedictae ecclesiae impraesentiarum juste, et canonice possident, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poteritis adipisci, vobis, vestrisque successoribus, auctoritate apostolica in perpetuum confirmamus. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0962C] {#pl.206.0962c}
+[962C] {#pl.206.962c}
 Idem castellum Aureum cum utilitatibus suis, videlicet parietibus altis et antiquis in circuitu positis, cum domibus et caminatis, eisdem parietibus deforis undique copulatis; hortum qui est juxta idem castellum cum utilitatibus suis, et superioribus cryptarum; populum foras portam jam dicti castelli a parte Campitelli et regionis Sancti Angeli, usque in burgum, ab utraque parte viae, et piscinam cum turre Salitule usque in arcum Sellariorum, et a parte Pineae juxta praefatos muros ab utraque parte viae; ecclesiam Sanctae Luciae cum pertinentiis suis; ecclesiam Sancti Felicis, et fundum qui vocatur Ordeolus cum pertinentiis suis; fundum qui vocatur Porcaritia, Caput Caballum, Galeriam, Rofanione, Servilian. Arcionem vel quibuscunque aliis vocabulis vocantur, cum vineis, silvis, pratis, pascuis, terris cultis et incultis, pantanis, montibus, vallibus et caeteris ad eosdem fundos pertinentibus. Tenimentum insuper, de quo transegistis cum ecclesia Sancti Celsi, positum in supradicto loco qui vocatur Galeria, et furnum Sarracenum cum terminis, et omnibus pertinentiis suis positis extra portam beati Petri longe ab urbe Roma milliario plus minus octavo via Cornelia inter hos fines: a primo latere casales juris Diaconiae Sancti Angeli, sicuti flojales et aquarum cursus dividunt; a secundo latere casales juris monasterii Sancti Andreae apostoli, ancillarum Dei, sicut flojales, et aquarum cursus, et limites dividunt; a tertio latere fundus Vivaroli; a quarto latere terra episcopii Sanctae Rufinae et fundus Memoli et Priscelli sicut in scriptis authenticis a bonae memoriae Gratiano, Gregorio et domina Rosa, et Imilla ipsarum ecclesiarum fundatoribus continetur. Fila quoque salinarum, quae in campo majori habetis in pedica quae vocatur Serpentaria, et in pedica veteri, et in pedica quae vocatur Fossatum majus, et in pedica Caesarii, affines ad fila, quae habetis in pedica Serpentaria: a primo latere est silva et mons Calvarellus; a secundo latere tenet haeres Benedicti de Judice, et ecclesia Sancti Silvestri; a tertio latere est fossatum vestrum et Carrara; a quarto latere Carrara major; affines ad ea, quae habetis in pedica veteri; a primo latere stagnum; a secundo fossatum, a tertio aliud fossatum; a quarto Carrara. Affines ad aliud vestrum filum quod in eadem pedica habetis: a primo latere ecclesia Sancti Laurentii, a secundo vestrum fossatum, a tertio filum Sancti Silvestri, a quarto Carrara. Affines ad ea quae habetis in pedica Caesarii: a primo latere stagnum, a secundo haeres Lotterengi, a tertio Octavianus, a quarto Carrara. Pratum unum, infra campum de Meruli situm, sicut bonae memoriae Joannes Nonodecimus papa supradictis eclesiis vestris pia devotione donavit; duas domos in balneo Miccino positas, quarum unam tenent filii Girardi de Conecclo, et alteram haeres Joannis Judaei; tres domos alias in eodem loco quarum unam haeres Joannis de Statio et Theodini; aliam haeres Pauli Guidonis de Rajano, et aliam filii Pauli Pipi tenent; et cryptam, quam etiam Romanus Pauli Pipi filius tenet. In regione Parrionis duas domos in unum conjunctas: domum unam positam in Scortecclari non longe ab ecclesia Sancti Simeonis, medietatem aquae duorum molendinorum in fluvio Tiberis positorum, hortum Casalino in regione Caballi marmorei fere ante ecclesiam Sanctae Agathae in Diaconia positum, octo petias vinearum, quatuor ex una parte viae, et quatuor ex alia intra portam Pincianam juxta murum urbis sitas; sed petias duarum vinearum jacentes in unum in hortis perfectis, quatuor petias, et dimidiam vinealium in Albanen. territorio sitas, duas in fundo qui vocatur Casa Intronata, duas et dimidiam in fundo, qui vocatur Torignanum, sitam; clausuram unam vinearum in territorio Aricien. constitutam in loco qui vocatur Mandre; sub monte Sancti Electerii, tres domos quas intra civitatem Ostien. habetis intrante portam ipsius civitatis manu dextra junctas muro ejusdem civitatis, terras et vineales in eodem territorio positas non longe a Stagno et Bucina, quatuor casalinos, et duas cryptas cum curte ante se et hortis post se introitibus et exitibus eorum extra portam ejusdem civitatis non longe ab eadem Ostien. civitate sita in loco, qui vocatur Calcaria; terras omnes quas habetis in fundo, qui vocatur Calabriceto, et alias quae sunt in fundo Ciciliani, et medietatem duorum fundorum qui vocabantur Mauri, et Casale: quae omnia supradictus domnus Gratianus nobilissimus consul et dux Romanorum, sicut invenitur in instrumentis antiquis, vestris saepe dictis ecclesiis donavit. Duas quoque pedicas salinariorum, quarum una pedica Petrellae, altera Cannuzetti vocantur cum fossatis, gurgis, auditis, et locis ad antippla facienda cum introitibus, et exitibus, omnibusque suis pertinentiis; positas in campo Salinarum Ostien. inter affines a primo latere pontes et staffines Tiburtini; a secundo latere silva, a tertio latere Maselum, a quarto latere Carrara, quas Paulus nobilissimus vir, Romanorum consul, Viunisi comitis filius, temporibus domini Adriani junioris PP. pro anima sua donavit, sicut a felicis recordationis Alexandro, Lucio et Clemente, praedecessoribus nostris vobis est confirmatum, et in scripto eorum authentico continetur, auctoritate vobis apostolica in perpetuum confirmamus, et praesentis scripti patrocinio communimus. Sancimus ad haec ut praedictae ecclesiae vestrae, videlicet Sanctae Mariae, et Sancti Laurentii, nulli nisi Romano pontifici sint subjectae, et tam ecclesiae ipsae, quam omnia alia quae habetis, in ea libertate permaneant, in qua ex antiquo hactenus fuisse nascuntur.
 
 
-[0964C] {#pl.206.0964c}
+[964C] {#pl.206.964c}
 Decernimus ergo ut nulli omnino hominum fas sit praefatas ecclesias temere perturbare, aut earum possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum pro quorum gubernatione ac sustentatione concessa sunt usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica, saecularisve persona, hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertioque commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine divinae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Petrus, Portuen. et Sanctae Rufinae episcop. Ego Pandulfus, basil. XII Apostolorum presb. card. Ego Melior, Sanctorum Joannis et Pauli presb. card. tit. Pammachii. Ego Joannes, tit. S. Clementis card. Viterbien. et Tuscanen. episcopus. Ego Joannes Felix, presb. card. tit. S. Susannae. Ego Romanus, tit. Sanctae Anastasiae presb. card. Ego Hugo, presb. card. S. Martini tit. Aequitii. Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Goffredus, S. Mariae in Via Lata diac. card. Ego Joannes, Sancti Theodori diac. card. Ego Bernardus, Sanctae Mariae Novae diac. card. Ego Gregorius, S. Mariae in Aquiro diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Lotharius, Sanctorum Sergii et Bacchi diac. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card.
 
 
-[0965B] {#pl.206.0965b}
+[965B] {#pl.206.965b}
 Dat. Lateran., per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis, IV Nonas Octobris, indictione X, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini apae III anno secundo.
 
 ### XCIV. Ecclesiae Venetae libertatem, privilegia, possessiones, petente Marco episcopo, confirmat. (Fragmentum. ) (Laterani, Nov. 11.)UGHELLI, Italia sacra, V, 1249, ubi revocatur Lector ad privilegium Ecclesiae Castellanae a Lucio papa II concessum, quod vide Patrologiae tom. CLXXIX, sub num. 7. Bulla Coelestini data est « Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis, III Id. Novembr., indict. X, Incarnationis Dominicae an. 1192, pontificatus vero D. Coelestini papae III anno II. »
 
 
-[0965C] {#pl.206.0965c}
+[965C] {#pl.206.965c}
 XCIV. Ecclesiae Venetae libertatem, privilegia, possessiones, petente Marco episcopo, confirmat. (Fragmentum. ) (Laterani, Nov. 11.)[UGHELLI, Italia sacra, V, 1249, ubi revocatur Lector ad privilegium Ecclesiae Castellanae a Lucio papa II concessum, quod vide Patrologiae tom. CLXXIX, sub num. 7. Bulla Coelestini data est « Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis, III Id. Novembr., indict. X, Incarnationis Dominicae an. 1192, pontificatus vero D. Coelestini papae III anno II. » ]
 
 ### XCV. Conrado episcopo Ratisponensi attribuit auctoritatem absolvendi eos qui pro ecclesia Ratisponensi dimicantes incendia fecerunt. (Laterani, Nov. 12.)RIED, Cod. diplom. Ratispon., I, 274.
 XCV. Conrado episcopo Ratisponensi attribuit auctoritatem absolvendi eos qui pro ecclesia Ratisponensi dimicantes incendia fecerunt. (Laterani, Nov. 12.)[RIED, Cod. diplom. Ratispon., I, 274.]
 
 
-[0965D] {#pl.206.0965d}
+[965D] {#pl.206.965d}
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri . . . Ratisponensi episcopo, salutem et apostolicam benedictionem.
 Quanto episcopali officio plura incumbunt, quae subditorum utilitas seu necessitas exposcit impleri, tanto clementius apostolicus debet et favor adesse, et ubi ejus auctoritas necessaria fuerit, benignius adhiberi. Sicut autem ex tua est nobis parte propositum, cum temeritate hominum perversorum Ecclesia tuae gubernationi ac provisioni subjecta saepius infestetur, et ob hoc necessarium sit, fideles ipsius malitiae illorum opponi, qui ex ipsorum provocatione frequenter incendii reatum incurrunt, ad correctionem malignitatis eorum, quos ab ecclesiarum gravamine timor aut reverentia judicis superni non retrahit, fraternitati tuae duximus indulgendum, ut si quos ex fidelibus Ecclesiae tuae, vel ex his, qui pro ejus tuitione illis de mandato tuo, seu tuorum ministerialium se opponunt, aliqua occasione contigerit incendii reatum incurrere, absolvendi eos ac poenitentiam imponendi, nullius contradictione vel appellatione obstante, liberam habeas auctoritate praesentium facultatem. Super eo vero quod apostolicum duxisti oraculum consulendum, quid faciendum sit tibi de his, quos propter guerram principum diversorum in tuo episcopatu morantium incendium accidit aliqua ex causa committere, hoc tibi litteris praesentibus respondemus, ut videlicet in eos, donec congrue satisfecerint, et quae canones statuunt, fuerint exsecuti, ecclesiasticam exerceas ultionem
 
 
-[0966B] {#pl.206.0966b}
+[966B] {#pl.206.966b}
 Dat. Lateran. II Id. Novemb., pontificatus nostri anno secundo.
 Plumbum: Coelestinus papa III.
 
@@ -1299,31 +1298,31 @@ XCVI. Ecclesiae S. Petri Marchtallensis fundationem approbat. [HUGO, Annales Pra
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis MANEGOLDO praeposito ecclesiae Sancti Petri in Marchtall, ejusque fratribus tam praesentibus quam futuris, regularem vitam professis, J. H. P. P. M.
 
 
-[0966C] {#pl.206.0966c}
+[966C] {#pl.206.966c}
 Religiosam vitam eligentibus apostolicum convenit adesse praesidium, ne forte cujuslibet temeritatis incursus, aut eos a proposito revocet, aut robur, quod absit! sacrae religionis infringat. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatam ecclesiam Sancti Petri in qua divino mancipati estis obsequio, sub beati Petri et nostra protectione suscepimus et praesentis scripti privilegio communimus, in primis siquidem statuentes, ut ordo canonicus, qui secundum Deum et beati Augustini Regulam, atque institutionem Praemonstratensium fratrum in eodem loco institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0966D] {#pl.206.0966d}
+[966D] {#pl.206.966d}
 Locum ipsum in quo praefata ecclesia sita est, cum omnibus pertinentiis suis; ecclesiam S. Mariae, quae sita est in ipsa villa, cum plebe et mancipiis et jure patronatus, quod nobilis vir dux Sueviae super una praebendarum ipsius ecclesiae libere vobis concessit et praedia, curias, domos, pomoeria, hortos et silvam, quae vocatur Dos Ecclesiae, et piscationem quam habetis in fluvio Danubii juxta eamdem villam decurrentis; duas partes decimarum, quas habetis in Bilringen ecclesia, et Wacchingen, in Willer, in Smalstertin, molendinum in Zwisalten, praedium cum curia, quod habetis in Ambra, cum capella ibidem sita, cum vineis, decimis et aliis pertinentiis suis. Sane laborum vestrorum, quos propriis manibus aut sumptibus colitis, sive de nutrimentis animalium vestrorum, nullus a vobis decimas exigere, vel extorquere praesumat. Liceat quoque vobis clericos, vel laicos liberos et absolutos e saeculo fugientes ad conversionem recipere et eos absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum post factam in eodem loco professionem fas sit absque praepositi licentia de eodem loco discedere; discedentem vero absque communium litterarum cautione nullus audeat retinere. Ad haec etiam inhibemus, ne cui episcopo, vel alii pro vestris decimis cogamini plus persolvere, quam praedecessores eorum a quinquaginta annis infra, usque ad haec tempora rationabiliter recipere consueverunt. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Chrisma vero, oleum sanctum, consecrationes altarium, seu basilicarum, ordinationes clericorum, qui ad sacros ordines fuerint promovendi, a dioecesano suscipietis episcopo, siquidem catholicus fuerit et gratiam ac communionem apostolicae sedis habuerit, et ea gratis et absque pravitate et exactione aliqua vobis voluerit exhibere; alioquin liceat vobis quemcunque malueritis adire antistitem, gratiam et communionem apostolicae sedis habentem, qui nostra fultus auctoritate, vobis, quod postulatur, impendat. Prohibemus insuper, ut infra fines parochiae vestrae, nullus sine assensu dioecesani episcopi et vestro, capellam seu oratorium de novo construere audeat, salvis privilegiis Romanorum pontificum. Ad haec vobis novas et indebitas exactiones ab archiepiscopis, episcopis, archidiaconis, seu decanis, aliisque omnibus ecclesiasticis, saecularibusve personis omnino fieri prohibemus. Sepulturam quoque loci ipsius liberam esse decernimus, ut eorum devotioni et extremae voluntati, qui se illic sepeliri deliberaverint, nisi forte excommunicati, vel interdicti fuerint, nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus mortuorum corpora assumuntur. Decimas praeterea et possessiones ad jus ecclesiarum vestrarum spectantes, quae a laicis detinentur, redimendi et legitime liberandi de manibus eorum, et ad ecclesias ad quas pertinent, revocandi libera sit vobis de auctoritate nostra facultas. Obeunte vero te, nunc loci ejusdem praeposito, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia, seu violentia praeponatur, nisi quem fratres communi assensu, vel fratrum pars consilii sanioris, secundum Dei timorem et beati Augustini Regulam providerint eligendum. Paci quoque et tranquillitati vestrae paterna in posterum sollicitudine providere volentes, sub interminatione anathematis auctoritate apostolica prohibemus ut infra clausuras locorum, sive grangiarum vestrarum nullus rapinam facere, seu furtum committere, ignem apponere, hominem temere capere vel interficere, seu aliquam violentiam audeat exercere.
 
 
-[0968A] {#pl.206.0968a}
+[968A] {#pl.206.968a}
 Decernimus ergo ut nulli omnino hominum liceat praefatam ecclesiam temere perturbare, aut ejus possessiones auferre, minuere seu quibuslibet vexationibus fatigare, sed omnia integre conserventur eorum, pro quorum gubernatione ac sustentatione pia liberalitate concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, ac dioecesani episcopi canonica justitia. Si qua igitur in futurum ecclesiastica, saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, etc., etc.
 
 
-[0968B] {#pl.206.0968b}
+[968B] {#pl.206.968b}
 Datum Romae, apud Sanctum Petrum, per manum Aegidii Sancti Nicolai in Carcere Tuliano diaconi cardinalis, IX Kalend. Decemb., indict. X, anno Incarnationis Dominicae 1192, pontificatus vero domini Coelestini papae III anno secundo
 
 ### XCVII Priori et fratribus hospitalis Hierosolymitam ecclesiam Reichartsrodensem asserit. (Laterani, Dec. 17.)USSERMANN, Episcopatus Wirzeburg., Prob., p. 54.
 XCVII Priori et fratribus hospitalis Hierosolymitam ecclesiam Reichartsrodensem asserit. (Laterani, Dec. 17.)[USSERMANN, Episcopatus Wirzeburg., Prob., p. 54.]
 
 
-[0968C] {#pl.206.0968c}
+[968C] {#pl.206.968c}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis priori et fratribus hospitalis Hierosolymitani salutem et apostolicam benedictionem
 Cum a nobis petitur, quod justum est et honestum, tam vigor aequitatis quam ordo exigit rationis, ut id per sollicitudinem nostri officii ad debitum perducatur effectum. Eapropter, dilecti in Domino filii, vestris justis precibus inclinati, ecclesiam de Rictardrodam, sicut de donatione Alberti de Hollo, et concessione dioecesani venerabilis fratris Werceburgensis episcopi eam juste et pacifice possidetis, ut in authentico scripto ejusdem episcopi continetur, devotioni vestrae auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus. Nulli ergo omnino hominum liceat hanc paginam nostrae confirmationis infringere, vel ei ausu temerario contraire; si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0968D] {#pl.206.0968d}
+[968D] {#pl.206.968d}
 Dat. Lateran. XVI Kal. Jan., pontificatus nostri anno secundo.
 
 ### XCVIII. Ad universos episcopos et abbates, praepositos et alium clerum per universum regnum Daciae constitutum litteras mittit. (Laterani, Dec. 23.)PERTZ, Archiv., VII, 884.
@@ -1332,27 +1331,27 @@ XCVIII. Ad universos episcopos et abbates, praepositos et alium clerum per unive
 ### XCIX. Ad Lincolniensem et Roffensem episcopos.--De irritatione sententiae in Dunelmensem episcopum per Eboracensem nulliter prolatae. (Laterani.)MANSI, Concil., XXI, 595.
 
 
-[0969A] {#pl.206.0969a}
+[969A] {#pl.206.969a}
 XCIX. Ad Lincolniensem et Roffensem episcopos.--De irritatione sententiae in Dunelmensem episcopum per Eboracensem nulliter prolatae. (Laterani.)[MANSI, Concil., XXI, 595.]
 COELESTINUS episcopus, servus servorum Dei, venerabilibus fratribus Lincolniensi et [GILBERTO] Roffensi episcopis, et dilecto filio abbati de Burgo, salutem et apostolicam benedictionem.
 
 
-[0969B] {#pl.206.0969b}
+[969B] {#pl.206.969b}
 Sicut ea, quae a venerabilibus fratribus coepiscopis nostris circumspectione provida et ratione praevia statuuntur, debemus illibata servare: ita quae minus quoque considerare aguntur, providentia pleniori corrigere, et in statum debitum nobis imminet reformare. Cum itaque venerabilis frater noster Gaufridus Eboracensis archiepiscopus, in venerabilem fratrem nostrum Hugonem Dunelmensem episcopum, et quosdam alios excommunicationis sententiam promulgasset, et eorum nuntiis ad nostram praesentiam venientibus, in consistorio nostro fuisset hinc inde super ea sententia et quibusdam aliis articulis, plenarie disceptatum: nos cognoscentes tam in ipsum quam in alios jaculatam sententiam inconsulte prolatam fuisse, nullius causae rationabilis munimine roboratam, eam de consilio fratrum nostrorum denuntiavimus publice non tenere, irritantes eam, ne quid auctoritatis habeat inhibentes. Ut itaque quod nos decrevimus per partes vestras publice nuntietur, per apostolica scripta vobis mandamus, ut eamdem sententiam per ecclesias vestras praedicetis auctoritate sedis apostolicae irritatam, ut fidelium populus tam ipsi episcopo quam aliis una cum episcopo, injuste ligatis, fraternae communionis participium secure impendat, et ab illorum nullatenus propter hoc communione recedat.
 
 
-[0969C] {#pl.206.0969c}
+[969C] {#pl.206.969c}
 Datum Laterani.
 
 ### C. Abbati et conventui Lirum Lirinensi?.--De sepulturis.
 C. Abbati et conventui Lirum [Lirinensi?].--De sepulturis.
 
 
-[0969D] {#pl.206.0969d}
+[969D] {#pl.206.969d}
 Certificari voluisti a nobis quomodo illa clausula quae solet in privilegiis (nostris) apponi de justitia illarum ecclesiarum, a quibus mortuorum corpora assumuntur, intelligi debeat, et exponi. Cum autem super hoc articulo diversa nostrorum antecessorum manaverint instituta: Leone justitiam ipsam aliquando in tertiam partem, quandoque vero medietatem, et Urbano III quartam fore censente: nos tale praebemus in hac varietate responsum, ut, sicut beatus Hieronymus inquit, unaquaeque provincia in sensu suo abundet, et secundum rationabilem consuetudinem regionis illa justitia circa medietatem vel tertia, aut quarta parte pro locorum diversitate attendatur.
 
 
-[0970A] {#pl.206.0970a}
+[970A] {#pl.206.970a}
 Datum Laterani, anno II.
 
 ### ANNO 1193
@@ -1363,11 +1362,11 @@ CI. Bulla pro canonizatione sancti Bernwardi episcopi Hildesheimensis. (Romae, a
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri Hildenesheimensi episcopo, et dilectis filiis clero ejusdem civitatis, universis etiam fidelibus per suam dioecesim constitutis, salutem et apostolicam benedictionem.
 
 
-[0970B] {#pl.206.0970b}
+[970B] {#pl.206.970b}
 Cum universorum conditor et Creator mirabilis et gloriosus in sanctis suis frequenter appareat, et dignetur per eos ejus opera suis fidelibus revelare, dignum duximus, et Omnipotenti pariter honorificum, quae in celebris memoriae Bernwardo, quondam Hildenesheimensi episcopo, per suam voluit gratiam demonstrare, suscipere humiliter et audire, ac praeterea eum in sanctorum collegio numerare. Inde est quod de meritis ipsius ac vita laudabili ac miraculis multiplicibus per dilectum filium nostrum Centium, tituli Sancti Laurentii in Lucina presbyterum cardinalem, et venerabilem fratrem nostrum Moguntinum archiepiscopum Conradum, et alios episcopos, et dilectum filium Thidericum abbatem ecclesiae Sancti Michaelis in Hildenesheim, et honestas personas ac religiosas ejus provinciae certiores effecti, et famam illius celebrem, et commendandam memoriae plenius cognoscentes, fratrum nostrorum deliberatione habita diligenti, praedictum reverendissimum virum in sanctorum catalogo duximus numerandum; et venerandum corpus ejus de terrae gremio erigendum, et inter sanctorum reliquias collocandum, ut ibi a Christi fidelibus assidua devotione officium debitae venerationis accipiat, et ipsi per intercessionem ejus felicem et Domino complacentem suorum delictorum veniam consequantur. Ideoque universitati vestrae per apostolica scripta mandamus, quatenus quod de sancto ipso a nobis tam celebriter institutum est, vos publicantes, eumdem sanctum, debitis obsequiis amodo praevenire curetis, ut vestras votivas preces, quas omnium Creatori porrexeritis, per intercessionem ejus placabilem dignetur per suam misericordiam exaudire.
 
 
-[0970D] {#pl.206.0970d}
+[970D] {#pl.206.970d}
 Data Romae, apud Sanctum Petrum, VI Idus Januarii, pontificatus nostri anno secundo.
 
 ### CII. Archiepiscopis et episcopis per Angliam constitutis scribit exercitus in Orientem profectos propter dissensiones non explevisse exspectationem. Principes moneri vult ut, sedata discordia, Terrae Sanctae opem ferant. (Romae, ap. S. Petrum, Jan. 11.)MANSI, Concil., XXII, 597.
@@ -1375,33 +1374,33 @@ CII. Archiepiscopis et episcopis per Angliam constitutis scribit exercitus in Or
 COELESTINUS episcopus, servus servorum Dei, venerabilibus fratribus archiepiscopis et episcopis per Angliam constitutis, salutem et apostolicam benedictionem.
 
 
-[0971A] {#pl.206.0971a}
+[971A] {#pl.206.971a}
 Cum ad propulsandam injuriam populi Christiani, et communis notam fidei abolendam, quam ei paganorum spurcitia in captione Sanctae Terrae, quae Domini est haereditas nuncupata, perniciose ac violenter impressit, et ad emendandam etiam civitatem sanctam, et sepulcrum Dominicum ab Saracenorum et aliorum insuper occupantium immunditiis, ac auferendam illam per auxilium supernae clementiae a potestate illorum, sedes apostolica suum debitum recognoscens, per diversas mundi partes nuntios saepe a suo latere, ac commonitorias litteras destinaverit, et in divina confisa clementia magnas illuc tendentibus impenderit indulgentias: licet, ut fraternitas vestra potest perpendere, ad haec agenda per exhortationes illius viriliter ac devote plurimi se accinxerint, et tot in transmarinis partibus Christi fideles propter haec saepe fuerint congregati, ut multitudo eorum oppugnantium numerum non modicum videretur excedere, et auxiliis [ f. animis] ac viribus etiam praevalere: non multum tamen proficere potuit, vel his qui ex adverso contendebant obesse, pro eo, sicut ex effectu datur intelligi, quod nisus et actiones eorum qui fuerant ad partes illas profecti, Domino pro parte magna displicebant. Unde merito aliorum peccaminum, quia non in Deo, sed viribus propriis confidebant, et non erat ante ipsorum oculos timor Dei, ex praeconcepta superbia cor eorum permissum est obscurari, ut alia insuper agerent quae minime convenirent, divinum contra se suis perversitatibus judicium provocantes. Verum quia multae sunt misericordiae Domini, qui etsi ad malorum pervicaciam retundendam, et subdenda cervicosorum hominum colla, disciplinae manus quandoque suas medicinaliter aggravat, et ut elevet opprimit et percutit, aut flagellat ut sanet: si ad eum cum debita fuerimus humilitate reversi, et de peccatis castigati, ac de observandis Creatoris de caetero studio ferventiore mandatis firmum propositum assumpserimus, absque ulla poterimus haesitatione sperare, quod affluentius gratiusque nobis assistet, et de inimicis nominis Christi plenam indulgebit de coelo victoriam, ita quod universa quae incurrimus hucusque gravamina oblivioni tradantur: omnibus conversis retrorsum, et merita confusione ruentibus, qui oderunt Sion, et gentilibus praesumpserunt contaminationibus maculare.
 
 
-[0971D] {#pl.206.0971d}
+[971D] {#pl.206.971d}
 Attendentibus autem, ac studio diligenti scrutantibus, quales minas populo Israeli, cum ex promissione memoratam supra terram intraret, divina potestas tulerit, non erit dubitationis scrupulus, qui hujusmodi inquisitioni opponat, quare nostrum pro Deo inceptum conamen speratos non sit consecutum effectus. Dictum est enim illis, ut ab habitatorum illis terrae contagiis et spurcitiis abstinerent, et illorum vitia imitatione digna non ducerent, quae ipsis possint accidere in ruinam; sed legem Domini firmo proposito et omni animi et intentionis nisu servarent. Quibus itaque [ f. utique] monitis si devote ac humiliter obedirent, unus eorum mille vinceret, ac decem illis decem millia. Quae certiori postmodum experimento noverunt, cum pauci de ipsis magnam ex illis et infinitam quasi multitudinem trucidarunt: et dum devote divinis intenderent mandatis, non fuit civitas vel munitio quae ipsorum posset evitare congressus, vel ipsorum subtrahi conamine aliquo vel consilio potestati. Quare tamen, cum eorum filii, qui Dominum, ut ibi dicitur, non noverunt, ab illorum quae fuerant sibi legali promulgatione injuncta temere coepissent observatione deficere, inimici eorum adversus eos cuneos obstruentes, suae illos potentiae saepius subjugaverunt, quos denuo per divinum sibi auxilium subegerunt, cum de commissis excessibus poenitentes, ac reatum suum recognoscentes, humiliter pia sunt ad Deum devotione conversi. Satis autem indubitanter potestis agnoscere, quod cum ex subortis discordiis proventus speratae victoriae, Christianae militiae auferretur; causa erat simultatum et odiorum frequentia [ f. frequentius] in exercitu pullulantium, quia carnem posuerant brachium suum, et a Domino recesserant corda eorum (Jer. XVII.)
 
 
-[0972B] {#pl.206.0972b}
+[972B] {#pl.206.972b}
 Si ergo volumus sine magno labore in adversariorum perniciem gloriosum per omnia obtinere triumphum: propter hucusque perpessa gravamina non deficiamus animo, sed requirentes cum humilitate ac cordis contritione misericordiam Creatoris, in confusionem eorum perpetuam, insuperabilem poterimus victoriam ex consueta supernae dignationis merito benignitate sperare. Hac itaque consideratione inducti, universis orbis principibus in remissionem injunximus peccatorum, ut divini amoris et propriae salutis intuito, si quis adversus aliquem concepit qualibet occasione rancorem, et si despexerit homini, Creatori dimittat, ne ulterius dissentiendi ad invicem occasio praebeatur, quae hactenus et victoriae nobis, ut nostis, proventus abstulit, et maxime multitudinis parti absque ullo commodo periculum mortis induxit: et toto animi studio inter se consilii reperire procurent, quo et interim valeat illud tantillum terrae Domini portionis, quae adhuc sub Christianorum potestate tenetur, ne a perversorum manibus occupetur, inconcusse servari, et contra impiorum impetus sine aliquo pavore defendi, et accingatur denuo multitudo fidelium quae illuc sub debita et devota humilitate itura, totam possit terram et sepulcrum Dominicum, devicto et conculcato penitus occupantium furore. liberare.
 
 
-[0972D] {#pl.206.0972d}
+[972D] {#pl.206.972d}
 Ad haec etiam, quia ex hoc nobis et universo populo Christiano nimium exsuperat causa fletus, et tristari debemus omnibus modis, non laetari, dum videlicet terra, ubi steterunt pedes Domini, et salutis nostrae sunt sacramenta patrata gentilium occupationibus detinetur: torneamenta, quae causa laetitiae inventa fuerunt et tironum exercendae virtutis, penitus inhibemus, ut qui se voluerit exercere, ad terram illam accedat ubi et animae virtutis viriliter poterit ae salubriter demonstrari. Taliter etiam unitati et pacis concordiae ad invicem procurent intendere, ut nullus sit qui adversus alium guerram intendat, vel armis injuriam audeat propulsare; sed communiter potius studeant, quae dissidentium animos studio ac labore diligenti reforment.
 
 
-[0973A] {#pl.206.0973a}
+[973A] {#pl.206.973a}
 Si quis vero, quod non credimus, Dei timore postposito, et reverentia nostra et fidei Christianae contempta, contra hoc agere aliqua temeritate praesumpserit, noverit nos vobis et aliis archiepiscopis et episcopis districtius injunxisse, ut eorum terras, qui contumaciter incoepto hujusmodi duxerint insistendum, interdicto ecclesiastico supponatis, et personas etiam, si opus fuerit, excommunicationis vinculo astringatis, et faciatis utramque sententiam inviolabiliter observari. Vobis ergo per apostolica scripta districte praecipiendo mandamus, quatenus ad ea quae praediximus celeriter adimplenda, omni tarditate et contradictione postpositis, vos accingatis, et studeatis per vestras dioeceses, dilatione et appellatione cessante, id exsecutioni mandare
 
 
-[0973B] {#pl.206.0973b}
+[973B] {#pl.206.973b}
 Datum Romae, apud Sanctum Petrum, III Idus Januarii, pontificatus nostri anno secundo.
 
 ### CIII. Bernoni episcopo et capitulo Hildeshemensi interdicit ne corpus S. Bernwardi injussu abbatis fratrumque S. Michaelis aut ipsi « temere minuant, » aut minui ab aliis patiantur, neve oblationes fidelium perturbari sinant. (Laterani, Jan. 21.)JAFFÉ, Regesta, p. 893.
 
 
-[0973C] {#pl.206.0973c}
+[973C] {#pl.206.973c}
 CIII. Bernoni episcopo et capitulo Hildeshemensi interdicit ne corpus S. Bernwardi injussu abbatis fratrumque S. Michaelis aut ipsi « temere minuant, » aut minui ab aliis patiantur, neve oblationes fidelium perturbari sinant. (Laterani, Jan. 21.)[JAFFÉ, Regesta, p. 893.]
 
 ### CIV. Monasterii S. Michaelis Hildeshemensis protectionem suscipit possessionesque ac privilegia confirmat. (Laterani, Jan. 27.) Ibid.
@@ -1411,16 +1410,16 @@ CIV. Monasterii S. Michaelis Hildeshemensis protectionem suscipit possessionesqu
 CV. Ecclesiae Ripensis possessiones quasdam confirmat, petente O[mero] episcopo. (Laterani, Jan. 30.)[SHUM, Hist. af Danmark, VIII, 698.]
 
 
-[0973D] {#pl.206.0973d}
+[973D] {#pl.206.973d}
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri O. episcopo Ripensi, salutem et apostolicam benedictionem.
 Aequitas juris et consuetudo Ecclesiae nihilominus appropriata requiruntur ut, quae rationabiliter possidentur, confirmationis auctoritatem ab hac sede recipiant, quae est ab ipso Jesu Christo supra firmam petram propter merita beati Petri constructa. Eapropter, venerabilis in Christo frater, tuis justis precibus annuentes, donationes et concessiones super medietate omnium juri regio in civitate Ripensi attinentium, exceptis Forban, Worck et quadraginta marcorum Sagn, a charissimo in Christo filio Kanuto illustri rege Danorum et progenitoribus suis Ecclesiae Ripensi, deliberatione provida factas, sicut illa eadem Ecclesia juste ac sine controversia possidet et in ejusdem regis ac venerabilis fratris nostri A. Lundensis archiepiscopi, apostolicae sedis legati authenticis continentur expressa, tibi et ipsi Ecclesiae auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus.
 
 
-[0974A] {#pl.206.0974a}
+[974A] {#pl.206.974a}
 Decernimus ergo ut nulli omnino hominum licitum sit hanc nostrae paginam confirmationis infringere, vel ei ausu temerario contraire. Quod si quis attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0974B] {#pl.206.0974b}
+[974B] {#pl.206.974b}
 Datum Laterani, III Kal. Februarii, pontificatus nostri anno secundo.
 
 ### CVI. Castrum Hafnense, post Absalonis archiepiscopi Lundensis mortem Ecclesiae Roschildensi obventurum, a Petri episcopi Roschildensis successoribus alienari vetat. (Laterani, Febr. 12.)THORKELIN, Diplom. Arna-Magn., I, 64.
@@ -1429,11 +1428,11 @@ COELESTINUS episcopus, servus servorum Dei, venerabili fratri PETRO, Roskildensi
 Cum a nobis petitur, quod justum est et honestum, tam vigor aequitatis quam ordo exigit rationis, ut id per sollicitudinem officii nostri ad debitum perducatur effectum. Proinde justae petitioni venerabilis fratris nostri A. Lundensis archiepiscopi, apostolicae sedis legati, grato concurrentes assensu, praesenti pagina, sub interminatione anathematis prohibemus, ne cui episcoporum, qui in Ecclesia tua pro tempore fuerint castrum de Hafn, quod post obitum ejusdem archiepiscopi ad tuam Ecclesiam devolvetur, ab ipsa Ecclesia vestra liceat alienare.
 
 
-[0974C] {#pl.206.0974c}
+[974C] {#pl.206.974c}
 Decernimus autem ut nulli omnino hominum liceat hanc paginam nostrae inhibitionis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum
 
 
-[0974D] {#pl.206.0974d}
+[974D] {#pl.206.974d}
 Datum Laterani, II Idus Februarii, pontificatus nostri anno secundo.
 
 ### CVII. Privilegium abbati monachisque Fiscanensibus concessum. (Laterani, Febr. 24. Neustria pia, 244.
@@ -1442,7 +1441,7 @@ COELESTINUS . . . dilectis filiis abbati et monachis Fiscanensibus . . .
 Requisistis a nobis ut si ab aliquo fuerit postulatum ut causas quae inter vos et alios agitari noscuntur, personis Rothomagensibus committamus, quos veris ex causis suspectos habetis, nullatenus praebeatis assensum, cum ex hoc vestrum monasterium in jure suo non modicam posset sustinere jacturam. Quoniam igitur unicuique licet suspectum sibi de ratione judicem recusare, indemnitati vestrae in hac parte providere volentes, praesentibus vobis litteris indulgemus ut, si praefati Rothomagenses a nobis in aliqua causa contra vos fuerint judices constituti, nulla hujus facta mentione rescripti, minime teneamini sub eorum examine vestris adversariis respondere.
 
 
-[0975A] {#pl.206.0975a}
+[975A] {#pl.206.975a}
 Datum Laterani, VI Kal. Martii, pontif. nostri anno II.
 
 ### CVIII. Omero episcopo Ripensi asserit « omne debitum juris regii quod rurenses Querset appellant, urbani vero Skot et Quersent vocant, et dimidium cujuslibet juris regii quod in civitate Rip. ascriptum est regiae potestati, tribus his exceptis: Forban Strandwerc et causis quadraginta marcarum quod Sweno Grathe rex Danorum omnibus Ecclesiae colonis, tam urbicolis quam ruricolis, dimisit. » (Laterani, Febr. 25.)TERPAGER, Ripae Cimbr., 175.
@@ -1451,40 +1450,40 @@ CVIII. Omero episcopo Ripensi asserit « omne debitum juris regii quod rurenses 
 ### CIX. Monasterii S. Benedicti Ringstadensis protectionem suscipit, possessionesque ac privilegia confirmat. (Laterani, Febr. 26.) Daenische Bibliothek, III, 140.
 
 
-[0975B] {#pl.206.0975b}
+[975B] {#pl.206.975b}
 CIX. Monasterii S. Benedicti Ringstadensis protectionem suscipit, possessionesque ac privilegia confirmat. (Laterani, Febr. 26.)[ Daenische Bibliothek, III, 140.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis ANGSGARIO abbati et conventui de Ringstade; et tam praesentibus quam futuris regularem vitam professis in perpetuam memoriam.
 
 
-[0975C] {#pl.206.0975c}
+[975C] {#pl.206.975c}
 Quoties a nobis petitur quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere, et petentium desideriis congruum suffragium impertiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et monasterium vestrum in quo divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus; in primis igitur statuentes, ut ordo monasticus qui secundum Deum et beati Benedicti Regulam in eodem loco noscitur institutus, perpetuis ibidem temporibus inviolabiliter observetur. Propterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0975D] {#pl.206.0975d}
+[975D] {#pl.206.975d}
 Schot Sanctae Mariae de duabus partibus Selandia quae Susle dicuntur, et de indulgentia advenientium ad sepulcrum sancti Kanuti cum oblationibus et eleemosynis, et de Schot Sancti Kanuti in Selandia et Halandia, et de oblatione sanctae Margaretae et sancti Kanuti martyris, libertatem villicorum et colonorum regia vobis auctoritate concessam, jus regis vobis super villicos et colonos ab eodem rege concessum. Sane novalium vestrorum quae propriis manibus vel sumptibus colitis, sive de nutrimentis animalium vestrorum nullus a vobis decimas exigere vel extorquere praesumat. Liceat quoque vobis clericos vel laicos, liberos vel absolutos e saeculo fugientes ad conversionem vestram recipere, et eos absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum, post factam in monasterio vestro professionem, fas sit sine abbatis sui licentia, nisi arctioris religionis obtentu, de eo discedere; discedentem vero absque communium litterarum cautione nullus audeat retinere. Libertates praeterea et immunitates antiquas et rationabiles consuetudines ecclesiae vestrae concessas et hactenus observatas ratas habemus, et eas perpetuis temporibus illibatas permanere sancimus. Chrisma vero, oleum sanctum, consecrationes altarium seu basilicarum, ordinationes monachorum seu clericorum, qui ad sacros ordines sunt promovendi, vobis per dioecesanum episcopum sine pravitate aliqua praecipimus exhiberi. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Sepulturam praeterea ipsius loci liberam esse decrevimus, ut eorum devotioni et extremae voluntati qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum, a quibus corpora mortuorum assumuntur. Obeunte vero te, nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu, vel fratrum pars consilii sanioris, secundum Dei timorem et beati Benedicti Regulam providerint eligendum.
 
 
-[0976C] {#pl.206.0976c}
+[976C] {#pl.206.976c}
 Decernimus ergo ut nulli omnino hominum liceat praefatum monasterium temere perturbare, aut ejus possessiones auferre, ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integre conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus et commodis profutura, salva sedis apostolicae auctoritate et dioecesani episcopi canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae subjaceat ultioni.
 
 
-[0976D] {#pl.206.0976d}
+[976D] {#pl.206.976d}
 Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen.Ego Romanus, tit. Sanctae Anastasiae presb. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus Albanensis episcopus Ego Octavianus, Ostiensis episc. Ego Joannes, Praenestinus episc. Ego Petrus, Portuensis et Sanctae Rufinae episc. Ego Pandulfus, basilicae XII Apostolorum presb. card. Ego Joannes, tit. Sancti Clementis card. Viterbiensis et Tuscanensis episcopus. Ego Joannes Felix, tit. Sanctae Susannae presb. card. card. Ego Hugo, presb. card. Sancti Marci tit. Equitii Ego Joannes, tit. Sancti Stephani in Coelio monte presb. card. Ego Enithius, tit. Sancti Laurentii in Lucina presb. card. Ego Gratianus, SS. Cosmae et Damiani diac. card. Ego Soffredus, Sanctae Mariae in Via Lata diac. card. Ego Gregorius, Sanctae Mariae in Porticu diac. card. Ego Bernardus, Sanctae Mariae Novae diac. card. Ego Gregorius, Sancti Georgii ad Velum aureum diac. card. Ego Locarius, SS. Sergii et Bacchi diac. card. Ego Nicolaus, Sanctae Mariae in Cosmedin diac. card.
 
 
-[0977C] {#pl.206.0977c}
+[977C] {#pl.206.977c}
 Datum Laterani, per manum Aegidii Sancti Nicolai in Carcere Tulliano diac. card., IV Kalendas Martii, indictione XI, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno secundo.
 
 ### CX Ad abbatem et conventum Fiscannensem.--Ut liceat eos a beneficio suo removere, qui ecclesiis suis in propria persona non deserviunt. (Laterani, Febr. 27.)MANSI, Concil., XXII, 615.
 CX Ad abbatem et conventum Fiscannensem.--Ut liceat eos a beneficio suo removere, qui ecclesiis suis in propria persona non deserviunt. (Laterani, Febr. 27.)[MANSI, Concil., XXII, 615.]
 
 
-[0977D] {#pl.206.0977d}
+[977D] {#pl.206.977d}
 COELESTINUS episcopus, servus servorum Dei, dilecto filio R. Fiscannensi abbati salutem et apostolicam benedictionem.
 Quanto monasterium tuae curae commissum specialiori jure sedem apostolicam respicit, tanto iis quae a nobis rationabiliter duxeris requirenda, debemus benignius exaudire. Hac igitur consideratione inducti, praesentis tibi scripti pagina duximus indulgendum, ut quemlibet vicarium ecclesiarum vestrarum, qui eis in persona propria contempserit deservire, liceat tibi canonice praemonitum sine appellationis obstaculo removere. Indulgemus praeterea tibi et fratribus tuis, ut si quis aliquem vestrum convenerit super aliquo debito coram saeculari judice, respondere minime teneamini, ne occasione hujusmodi, sicut saepe accidisse proponitur, tuum monasterium aggravetur. Nulli ergo omnino hominum liceat, etc.
 
 
-[0978A] {#pl.206.0978a}
+[978A] {#pl.206.978a}
 Datum Laterani, III Kalend. Martii, pontificatus nostri anno secundo.
 
 ### CXI. Monasterium S. Mariae de Ferraria (dioec. Theanensis) tuendum suscipit ejusque bona ac privilegia confirmat. (Laterani, Mart. 2.)UGHELLI, Italia sacra, VI, 554.
@@ -1492,73 +1491,73 @@ CXI. Monasterium S. Mariae de Ferraria (dioec. Theanensis) tuendum suscipit ejus
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis NICOLAO abbati S. Mariae de Ferraria, ejusque fratribus, tam praesentibus quam futuris regularem vitam professis in perpetuum.
 
 
-[0978B] {#pl.206.0978b}
+[978B] {#pl.206.978b}
 Religiosam vitam eligentibus apostolicum convenit adesse praesidium, ne forte cujuslibet temeritatis incursus, aut eos a proposito revocet, aut robur, quod absit! sacrae religionis infringat. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, ut praefatam ecclesiam S. Mariae de Ferraria, quae in fundo a nobili viro Richardo quondam comite de Sangro pia vobis donatione concesso ad divinum obsequium construxistis, sed et cambium quod fecistis cum ven. fratre nostro Matthaeo Capuano archiepiscopo, et Ecclesia Capuana, a quibus recepistis duas ecclesias dirutas, id est ecclesiam S. Martini, in qua Cisterciensem ordinem instituere statuistis, et S. Luciae cum omnibus tenimentis earum, sicut habetis in publico instrumento, et locum illum, ubi est ecclesia S. Angeli, cum ipsa ecclesia et tenimento suo in jus, et proprietatem S. Petri et sacrosanctae Romanae Ecclesiae ad instar fel. rec. Lucii et Clementis praedecessorum nostrorum suscipimus, et praesentis scripti privilegio communimus, statuentes ut quascunque possessiones, quaecunque bona eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, Deo propitio, poterit adipisci, firma vobis, vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0978D] {#pl.206.0978d}
+[978D] {#pl.206.978d}
 Praedia quae contulit vobis illust. mem. W. com. rex Siciliae, scilicet startiam de Camillano, startiam de Palmento et giardinum Vallerari, startiam S. Stephani et Pantanolli, et Rivum Januli et fontis Stellae, et S. Petri Lacusancti, usum pascuorum, et omnium silvarum in eodem tenimento, Vajani, startiam de Flasi, et pedis Montis, quam dedit vobis Tancredus illustris Siciliae rex in tenimento Theani; tenimentum, quod habetis Intromonte, et in omnibus partibus ejus, et quidquid habetis in Vairano; praedium quod contulit vobis Joannes notarius juxta flumen Vulturani, et quidquid vobis contulit Hugo de Prata, quidquid habetis in territorio S Angeli, et omnia pascua in terra ejusdem Hugonis, et quod habetis in Catalasca, fundum de silva plana, quem habetis ex dono Gimundi; terram, quam contulit vobis mulier nobilis Matthia, et praedictus Hugo in flumine Lete, ubi habetis molendinum follae; ecclesiam S. Crucis cum suo tenimento, rationes ecclesiarum, quas habetis in Neapoli, beneficium, quod dedit vobis nobilis vir Joannes comes Alifiae in eadem civitate, et domos, et terras, quas ibi habetis; tenimentum W. de Latina, quod dedit vobis nobilis vir Goffredus de Monte-fusculo; praedium quod contulit vobis comes W. de Caserta in tenimento Tenesciae, quod fuit Joannis militis Bassi; molendinum, quod vobis contulit comes Rogerius de Molina in Isernia; et molendinum de Pintima, quod dedit vobis Malgerius Torellus, et quod habetis in Petra, et in Martiano, et in Isernia; domus, apothecam et terras, quas Joannes Richardi dedit vobis in Capua, et domos, quas dedit vobis Petrus Alifiae in eadem civitate, et quod Sergius contulit vobis in Adversam. Sane laborum vestrorum, quos propriis manibus, vel sumptibus colitis tam de terris cultis quam incultis, etc. Liceat quoque vobis clericos, vel laicos liberos, etc. Prohibemus insuper ne ulli fratrum vestrorum, etc. Discedentem vero, etc. Quod si quis forte, etc. Paci quoque et tranquillitati vestrae paterna in posterum sollicitudine providere volentes prohibemus auctoritate apostolica, ne quis infra ambitum locorum, seu grangiarum vestrarum furtum rapinamve committere, ignem apponere, hominem capere, vel interficere, seu aliquam violentiam temere audeat exercere. Illud insuper auctoritate apostolica prohibemus, ne infra dimidiam leucam prope abbatiam vestram aliqua de novo habitatio fiat, de qua vobis debeat servatae hactenus libertatis, et pacis aliquod praejudicium generari. Ordinationes vero monachorum vestrorum a dioeces., etc.
 
 
-[0979C] {#pl.206.0979c}
+[979C] {#pl.206.979c}
 Decernimus ergo, ut nulli omnino hominum liceat praefatam ecclesiam temere perturbare, etc., salva sedis, etc. Si qua igitur in futurum, etc. Cunctis autem eidem loco sua jura, etc., sit pax, etc. Amen.
 PERFICE GRESSUS MEOS IN SEMITIS TUIS. [S. Petrus, S. Paulus.]
 
 
-[0979D] {#pl.206.0979d}
+[979D] {#pl.206.979d}
 Coelestinus papa tertius. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanen. episc. Ego Octavianus, Ostien. et Velletren. episcopus. Ego Joannes Praenest. episc. Ego Petrus Portuensis, et S. Rufinae episcopus. Ego Pandulphus, basilicae XII Apostolorum presb. cardinalis. Ego Melior, SS. Joannis et Pauli presb. card. et Pam. Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Centius, tit S. Laurentii in Lucina presb. card. Ego Goffredus, tit. S. Praxedis presb. card. Ego Bernardus, S. Petri ad Vincula presb. card. tit. Eudoxiae. Ego Gratianus SS. Cosmae et Damiani diac. card. Ego Gregorius, S. Mariae in Porticu diac. card. Ego Gregorius, S. Mariae in Aquiro diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Joannes, SS. Sergii et Bacchi diac. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card.
 
 
-[0980A] {#pl.206.0980a}
+[980A] {#pl.206.980a}
 Datum Laterani per manum Aegidii, S. Nicolai in Carcere Tulliano diac. card. VI Non. Martii, ind. II, Incarn. Domini 1192, pontif. vero D. Coelestini papae III anno secundo.
 
 ### CXII. Monasterii Sanctae Mariae Esromensis protectionem suscipit, et possessiones juraque confirmat. (Laterani, Mart. 5.)THORKELIN, Diplom. Arna-Magn., I, 281.
 CXII. Monasterii Sanctae Mariae Esromensis protectionem suscipit, et possessiones juraque confirmat. (Laterani, Mart. 5.)[THORKELIN, Diplom. Arna-Magn., I, 281.]
 
 
-[0980B] {#pl.206.0980b}
+[980B] {#pl.206.980b}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis WALBERTO, abbati monasterii Sanctae Mariae de Esrom ejusque fratribus tam praesentibus quam futuris, regularem vitam professis in perpetuum.
 Regularem vitam eligentibus apostolicum convenit adesse praesidium, ne forte cujuslibet temeritatis incursus, aut eos a proposito revocet aut robur, quod absit! sacrae religionis infringat. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et praefatum monasterium Sanctae Mariae de Esrom in quo divino estis obsequio mancipati, sub beati Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus, in primis siquidem statuentes ut ordo monasticus qui secundum Deum et beati Benedicti Regulam atque institutionem Cisterciensium fratrum in eodem monasterio institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona, idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0980D] {#pl.206.0980d}
+[980D] {#pl.206.980d}
 Locum ipsum in quo praefatum monasterium situm est, cum omnibus adjacentiis et pertinentiis suis, claustrum ipsum de Esrom, cum silvis, pratis, molendinis, piscariis et omnibus pertinentiis suis; Willingeruth, Hafraholem, Byrgisholm, Sande, Thumathorp, Toteholt cum omnibus attinentiis suis; Halese cum omnibus quae pertinent; Stenholt, domos Sancti Martini, Hiarnethorp, Cracadal, Mothorp in Hallandia, et Glumstenswigh, cum villis, pratis, silvis, et reliquis appendiciis suis; decimas quoque parochiae quae dicitur Esbernetorp quam Absalon Lundensis archiepiscopus vobis dedit et scripto authentico confirmavit. Sane laborum vestrorum quos propriis manibus aut sumptibus colitis, sive de nutrimentis animalium vestrorum nullus a vobis decimas exigere, vel extorquere praesumat. Liceat quoque vobis clericos vel laicos, liberos et absolutos e saeculo fugientes ad conversionem recipere, et eos absque contradictione aliqua retinere. Prohibemus insuper ne ulli fratrum vestrorum post factam in eodem loco professionem, fas sit de ipso sine licentia sui abbatis discedere; discedentem vero sine communium litterarum cautione nullus audeat retinere. Paci quoque et tranquillitati vestrae paterna in posterum sollicitudine providere volentes, auctoritate apostolica prohibemus ne quis infra clausuras locorum seu grangiarum vestrarum, furtum rapinamve committere, ignem apponere, hominem capere vel interficere audeat, seu aliquam violentiam exercere. Insuper etiam auctoritate apostolica sancimus ut, quemadmodum a praedecessoribus nostris statutum est, nullus episcopus, neque alia persona ad synodos vel conventus forenses vos ire compellat. Sed nec ad domos vestras causa ordines celebrandi, chrisma conficiendi, causas tractandi, vel aliquos conventus publicos convocandi, quisquam, vobis invitis, praesumat accedere. Sancimus etiam ut, si episcopus in cujus parochia domus vestra fundata est, tertio per intervalla temporum, cum humilitate qua convenit, requisitus substitutum abbatem benedicere forte noluerit, liceat eidem abbati proprios novitios benedicere, et alia quae ad officium suum pertinent exercere, donec idem episcopus duritiam suam recogitet, et benedicendum abbatem benedicere non recuset. Sane si episcopus aliquid a vobis praeter obedientiam debitam, vel principes terrae contra libertatem ordinis, a praedecessoribus nostris et nobis indultam, expetierint, liberum sit vobis auctoritate apostolica denegare quod petitur, ne occasione ista praedictus ordo qui hactenus liber exstitit, humanae servitutis laqueo vincatur. Illud adjicientes ut nullus episcopus regularem abbatis vestri electionem impediat, aut de instituendo vel removendo, seu deponendo eo qui pro tempore fuerit, contra statuta Cisterciensis ordinis, et auctoritatem privilegiorum nostrorum se ullatenus intromittat. Quod si episcopi aliquam propter hoc in ecclesias vestras vel personas sententiam promulgaverint, eamdem sententiam tanquam contra apostolicae sedis indulta prolatam, statuimus irritandam. Cum vero propriorum episcoporum copiam non potestis habere, si aliquem episcopum per vos transire contigerit, de quo plenam notitiam habeatis, ab illo et vicinis episcopis, cum dioecesana sedes vacaverit, benedictiones vasorum et vestium, monachorum ordinationes, et altarium consecrationes recipere valeatis; sic tamen ut propriis episcopis, ex hoc in posterum nullum praejudicium generetur.
 
 
-[0981D] {#pl.206.0981d}
+[981D] {#pl.206.981d}
 Auctoritate etiam apostolica interdicimus, ne quis vicinos, vel mercenarios vestros, pro eo quod vos ad laborandum adjuverint, in illis diebus in quibus vos laboratis et alii feriantur, vel aliqua occasione eorum, quae ab apostolica benignitate vobis indulta sunt, seu benefactores vestros pro eo quod aliqua beneficia de proprio vobis vel obsequio ex charitate praestiterint, interdicere aut vinculo anathematis audeat innodare. Quod si quis aliquem de familia vestra, donec in famulatu vestro permanserit, detentionem decimarum vel aliud quid a sede apostolica ordini vestro concessum, excommunicationis vel interdicti sententiam promulgaverit, liceat vobis eos metu mortis absolvere, et si eorum presbyteri humiliter requisiti id efficere forte noluerint, vel malitiose distulerint, ipsis ecclesiastica sacramenta conferre. Liceat quoque vobis in monachos vel conversos vestros, qui de claustro vestro sine licentia abbatis sui exierint, si forte, vobis invitis, aliquis eos retinere praesumpserit, sententiam regularem ex nostra auctoritate proferre.
 
 
-[0982B] {#pl.206.0982b}
+[982B] {#pl.206.982b}
 Decernimus ergo, ut nulli omnino hominum liceat praefatum monasterium temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui careat dignitate, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis Ecclesiae episcopus. Ego Octavianus. Ego Joannes, Praenestianensis Ecclesiae episcopus. Ego Petrus, Portuensis et Sanctae Rufinae episcopus. Ego Pandulphus, basilicae XII Apostolorum presbyter cardinalis. Ego Melior, Sanctorum Joannis et Pauli presb card Ego Joannes, tit. S. Clementis card., Viterbiensis et Tusc. episcopus. Ego Romanus, tit. S. Anastasiae presb. card. Ego Guido, presb. card. S. Mariae Transtiberim tit. Calisti. Ego Hugo, presb. card. S. Marci tit. Equitii. Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Cinthinus, tit. S. Laurentii in Lucina presb. card. Ego Somffridus, tit. S. Praxedis presb. card. Ego Bernardus, S. Petri ad Vincula presb. card. tit. Eudoxiae. Ego Findantius, tit. S. Marcelli presb. card. Ego Gravous, SS. Cosmae et Damiani diac. card. Ego Gregorius, S. Mariae in Porticu diac. card. Ego Gregorius, S. Mariae in Aquiro diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Lotharius, SS. Sergii et Bacchi diac. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card. Ego Bobo, S. Theodori diac. card. Ego Petrus, S. Mariae in Via Lata diac. card. Ego Centius, S. Luciae in Orthea diac. card.
 
 
-[0983B] {#pl.206.0983b}
+[983B] {#pl.206.983b}
 Datum Laterani, per manum Aegidii Sancti Nicolai in Carcere Tulliano diaconi cardinalis, III Nonas Martii, indictione XI, Incarnationis Dominicae anno 1192, pontificatus vero domni Coelestini papae III anno secundo.
 
 ### CXIII. Absaloni, archiepiscopo Lundensi, asserit castrum Hafnense, post obitum ejus Roschildensi ecclesiae eventurum. (Laterani, Mart. 20.)THORKELIN, Dipl. Arna-Magn., I, 65.
 CXIII. A[bsaloni], archiepiscopo Lundensi, asserit castrum Hafnense, post obitum ejus Roschildensi ecclesiae eventurum. (Laterani, Mart. 20.)THORKELIN, Dipl. Arna-Magn., I, 65.]
 
 
-[0983C] {#pl.206.0983c}
+[983C] {#pl.206.983c}
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri A. Lundensi archiepiscopo, apostolicae sedis legato, salutem et apostolicam benedictionem.
 Cum a nobis petitur, quod justum est et honestum, tam vigor aequitatis quam ordo exigit rationis, ut id per sollicitudinem officii nostri ad debitum perducatur effectum. Eapropter, venerabilis in Christo frater, tuis justis precibus inclinati, castrum de Hafn, quod illustris memoriae W. rex Daciae tuae fraternitati contulit, sicut ex ejus donatione juste illud et pacifice possides, et ipsum tibi dilectus filius noster Centius tit. Sancti Laurentii in Lucina presbyter cardinalis tunc apostolicae sedis legatus auctoritate, qua fungebatur, tibi confirmavit, tuae devotioni auctoritate apostolica confirmamus et praesentis scripti patrocinio communimus. Ad majorem quoque hujus rei evidentiam authenticum scriptum confirmationis ejusdem cardinalis, hic inferius duximus adnectendum, cujus tenor talis est:
 
 
-[0983D] {#pl.206.0983d}
+[983D] {#pl.206.983d}
 Centius, Dei gratia tit. Sancti Laurentii in Lucina presbyter cardinalis, apostolicae sedis legatus, A., eadem gratia Lundensis Ecclesiae archiepiscopo, apostolicae sedis legato, Suethiaeque primati salutem et intimae dilectionis affectum.
 Cum legationis officio in Dacia fungeremur, indubitanter cognovimus quod illustris memoriae W. rex Daciae castrum de Hafn tuae fraternitati contulit, et tali conditione interposita, Roskildensi ecclesiae pia consideratione dedisti ut ipsum debeas quoad vixeris detinere, post decessum tuum ad ecclesiam illam libere devolvendum. Habita igitur ratione confirmationum domni papae Urbani et Clementis, nec non et canonicorum Roskildensium sub jam dictae conditionis tenore, sicut ipsum juste et sine controversia possides cum omnibus pertinentiis suis, auctoritate qua fungimur tibi confirmamus, et patrocinio praesentis scripti communimus.
 
 
-[0984A] {#pl.206.0984a}
+[984A] {#pl.206.984a}
 Videlicet villam illam de Hafn, mansionem de Ottherslef cum omnibus pertinentiis suis, scilicet Saereslef, Solbiarga, Walese, Wikislef, Walbi mansum unum, Brunshoga, S . . brethorp, mansionem de Grafnatofte, et de Mirthoga, et de Barsvertha, et de Wigarum cum omnibus pertinentiis earum; mansiones de Husfrekop, de Averahi, mansiones de Burgabi et de Martharum cum omnibus pertinentiis earum. Praeterea universam partem eorum quae bonae memoriae Nicolaus castellanus tuus sive in Falstria, sive in Sialandia acquisivit juxta tenorem pacti, quod inter vos convenit, utrum in facta partitione ante mortem habita divisione cum ejus haeredibus tibi obvenerit, praesenti pagina dilectioni tuae confirmamus. Ad haec ecclesiam de Hafn, et de Brunshoga et de Amabe, quos prius castro assignaveras, tuae provisioni regendas committimus, quatenus, omni reclamatione cessante, liberam habeas de eis disponendi facultatem, et post discessum tuum, tam ecclesiae quam universae dictae possessiones ad ecclesiam Roskildensem et ejus episcopum libere et absque habitatione aliqua revertantur.
 
 
-[0984C] {#pl.206.0984c}
+[984C] {#pl.206.984c}
 Praeterea quoniam, sicut cognovimus, et utilitas Sialandensium et negotia regni conversationem tuam in Sialandia saepius expostulat, praesentis scripti auctoritate tibi confirmamus, quatenus quicunque in episcopatu Sialandensi canonice in episcopum fuerit substitutus, cum eo quoties adesse volueris, sub debito honore et reverentia tanquam paterfamilias communem mensam habeas, ipse vero in agendis suis consilio suo et dispositione utatur, et tanquam filius patri per omnia obediens ad allevandum tibi in Scania laborem, quoties volueris et necessitas postulaverit, dissimulare non praesumat.
 
 
-[0984D] {#pl.206.0984d}
+[984D] {#pl.206.984d}
 Quoniam haec personae tuae, justis exigentibus rationibus indulsimus, volumus ut personam non excedant, sed post discessum tuum, quicunque in Dacia pro tempore fuerit archiepiscopus, intuitu hujus nostrae confirmationis nullum in jam dictis ad episcopum Sialandensem vel ejus episcopatum respectum habeat.
 Nulli igitur omnino hominum liceat hanc paginam nostrae confirmationis infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Laterani, XIII Kal. Aprilis, pontificatus nostri anno secundo.
@@ -1566,13 +1565,13 @@ Datum Laterani, XIII Kal. Aprilis, pontificatus nostri anno secundo.
 ### CXIV. Et episcopi Lucensis et prioris Camaldulensis jura de S. Jucundae ecclesia conservari jubet. (Laterani, Mart. 30.)MITTARELLI, Annal. Camaldul., IV., App., p. 184.
 
 
-[0985A] {#pl.206.0985a}
+[985A] {#pl.206.985a}
 CXIV. Et episcopi Lucensis et prioris Camaldulensis jura de S. Jucundae ecclesia conservari jubet. (Laterani, Mart. 30.)[MITTARELLI, Annal. Camaldul., IV., App., p. 184.]
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri . . episcopo et dilectis filiis capitulo Lucano et priori Camaldulensi, salutem et apostolicam benedictionem.
 Debitum injunctae sollicitudinis nos hortatur ut sic aliquibus sua jura faciamus cum integritate servari, quod per eos non possit aliis condictis iniqua per subreptionem inferri. Significamus autem vobis quod intentio nostra non fuit ut, permutatione ordinis facta in ecclesia Sanctae Jucundae, Lucana Ecclesia quamlibet sui juris vel honoris diminutionem sive injuriam pateretur. Prohibemus itaque et debita districtione vetamus ne tu, fili prior, aut fratres tuae professionis seu vestri successores honorem et jus, quod episcopo et canonicis Lucanis in praefata ecclesia competit, quomodolibet auferre, imminuere, vel perturbare aliquatenus praesumatis, sed haec eis integritate plena pacifice semper, et fraterna charitate conservare velitis. Et ne sub tali occasione inter vos ulla possit in posterum suboriri discordia aut, quod absit! a vobis fratres Camaldulensis ordinis vel a vestris successoribus Ecclesia Lucana aliquam sui juris aliquando sentiat diminutionem, volumus et statuimus, atque praesenti pagina stabilimus, et firmiter in perpetuum decernimus observandum, ut vos, episcopus scilicet et canonici Lucani seu vestri successores, debitum jus, honorem et consuetudinem, quam in monasterio illo et parochia ejus hactenus habuistis, cum integritate debita, absque ulla praedictorum fratrum vel quorumlibet molestia, quiete consequamini, et semper inconcusse amodo teneatis.
 
 
-[0985C] {#pl.206.0985c}
+[985C] {#pl.206.985c}
 Decernimus autem ut nulli, etc., nostrae constitutionis, etc.
 Datum Laterani, III Kal. Aprilis, pontificatus nostri anno secundo.
 
@@ -1580,12 +1579,12 @@ Datum Laterani, III Kal. Aprilis, pontificatus nostri anno secundo.
 CXV. Bulla pro monasterio Fiscannensi.--Vetat ne interdicto subjiciantur ecclesiae monasterio Fiscannensi subjectae. (Laterani, April. 1.)[MARTEN. Anecdot., I, 652.]
 
 
-[0985D] {#pl.206.0985d}
+[985D] {#pl.206.985d}
 COELESTINUS episcopus, servus servorum Dei, venerabilibus fratribus archiepiscopis, episcopis, in quorum parochiis ecclesiae monasterii Fiscannensis existunt, salutem et apostolicam benedictionem.
 Cum Fiscannense monasterium specialiter beati Petri juris existat, nec dubium vobis debet existere, nec incertum quin injuriae fratrum in eo Domino famulantium specialiter videantur ad Romanam Ecclesiam redundare; ideoque universitati vestrae auctoritate apostolica districtius inhibemus ne ecclesias praedictorum fratrum dioecesana vobis lege subjectas sine manifesta et rationabili causa ullus vestrum interdicto supponat, et occasione unius ecclesiae a qua nonnunquam aliquid forte delinqueretur, aliae ejusdem dioecesis, sicut a quibusdam vestrum hactenus perpetratum esse accepimus, ulla sententia praegraventur. Ad haec si aliquis parochianus cujusquam ecclesiarum vestrarum animadversione fuerit canonica percellendus, nequaquam pro unius culpa tota parochia divinorum celebratione fraudetur, nisi dominus loci fuerit qui peccavit, vel in culpa sua favorem habuerit aliorum. In monachos autem ejusdem ecclesiae nullus contra privilegia sedis apostolicae excommunicationis et interdicti sententiam audeat promulgare: scituri quod si contra hujus prohibitionis tenorem quisquam vestrum venire praesumpserit, factum ejus impunitum nequaquam, auctore Deo, relinquemus, et quod in fratrum praedictorum gravamen fuerit perpetratum, firmitatem aliquam non habebit.
 
 
-[0986B] {#pl.206.0986b}
+[986B] {#pl.206.986b}
 Datum Lateranis, Kalendis Aprilis, pontificatus nostri anno secundo
 
 ### CXVI. Substitutionem Praemonstratensium in ocum monachorum Sancti Vincentii Vratislaviensis confirmat. (Laterani, April. 7.)HUGO, Annales Praemonst., t. II, Prob., p. 292.
@@ -1593,47 +1592,47 @@ CXVI. Substitutionem Praemonstratensium in ocum monachorum Sancti Vincentii Vrat
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis abbati et canonicis coenobii Sancti Vincentii, salutem et apostolicam benedictionem.
 
 
-[0986C] {#pl.206.0986c}
+[986C] {#pl.206.986c}
 Cum in monasterio vestro sicut venerabilium fratrum nostrorum Coloniensis archiepiscopi, et Syroslai Wratislaviensis episcopi, dioecesani vestri et aliorum plurium litteras intelleximus nigri ordinis monachi fuerint instituti, pro eo, quod iidem monachi male vivendo bona monasterii dilapidarunt, nec saepius requisiti curaverunt proprium excessum corrigere, quia timebatur, ne idem locus, qui celebris olim exstiterat, per illorum incuriam irreparabilem jacturam incurreret et quasi ad extremam pauperiem deveniret. De assensu nobilium virorum ducis Boleslai, comitum Petri, Wlodimiri, Dimili et Leonardi patronorum istius loci qui de illius ruina plurimum tristantur, in isto monasterio viros Praemonstratensis ordinis deliberatione provida ordinastis. Credentes igitur quod illa dexterae sit Excelsi mutatio, nos, tam vestris quam praedictorum nobilium precibus provocati, praedictam ordinationem vestram sicut a vobis rationabiliter facta est, auctoritate apostolica confirmamus et praesentis scripti patrocinio communimus. Nulli ergo hominum liceat hanc paginam nostrae confirmationis infringere vel ei ausu temerario, etc.
 
 
-[0986D] {#pl.206.0986d}
+[986D] {#pl.206.986d}
 Datum Laterani, VII Idus Aprilis, pontificatus nostri anno II.
 
 ### CXVII. Bulla, pro confirmatione bonorum concessorum monasterio Sancti Vincentii Vratislaviensis. (Laterani, April. 8.) Ibid., p. 691.
 CXVII. Bulla, pro confirmatione bonorum concessorum monasterio Sancti Vincentii Vratislaviensis. (Laterani, April. 8.)[ Ibid., p. 691.]
 
 
-[0987A] {#pl.206.0987a}
+[987A] {#pl.206.987a}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis CYPRIANO abbati Sancti Vincentii in Wratis. ejusdem fratribus, tam praesentibus quam futuris, regularem vitam professis in Domino, in perpetuam memoriam.
 Religiosam vitam eligentibus, apostolicum convenit adesse praesidium, ne forte cujuslibet temeritatis incursus, aut eos a proposito revocet, aut robur, quod absit! sacrae religionis refringat. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et praefatam S. Vincentii ecclesiam in qua divino mancipati estis obsequio, sub beati Petri et nostra protectione suscipimus et praesentis scripti privilegio communimus, in primis siquidem statuentes ut ordo canonicus qui, secundum Deum et beati Augustini Regulam atque institutionem Praemonstratensium fratrum, in eodem loco institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0987C] {#pl.206.0987c}
+[987C] {#pl.206.987c}
 Locum ipsum in quo praefata ecclesia sita est, cum omnibus pertinentiis suis, capellam S. Martini in Wratislovia, capellam in Legnice, cum villis et redditibus suis et forum in festo S. Vincentii, per octo dies institutum, et tabernam in fine Pontis, forum in Kostenbluts, tabernam in Polonica, cum villis Grabssin, Socolnice, et Chenesce, et Sobasisce, quam dux Vladislaus pro dimidia Trebnica vobis dedit; Wirbrice, Odram, Crescenicam et Olavam quam dedit Petrus comes; Goreck, quam dedit Beronis; Pacostaus villam Tasson dedit; Ultonissa comitissa dedit aliam villam, Sandironius Sueccino; Jordan aliam; Christon juxta Lignice, Audine, Battoma, Coleson, Divigor, Vejovo; Vitoslaus Zaseph; Andreas Laurentry, Sulislagus Polsnicam, Praga Saloriam, Pros dedit villam Nazarenove; Gustis dedit Rattibor; Ragobina dedit Plumascu; Dobeslaus dedit; Albertus Vidaon, Waldislaus dux dedit Sevarios, cum omni progenie sua et eorum villas Mevinec; Golissa, Suanis, Suilgut, Susem, Uronice, Ares; Robertus Wratisl. episcopus, capellam S. Michaelis juxta monasterium B. V. Mariae constructum cum omnibus ad eam pertinentibus, eidem monasterio tradidit. Dux Mezories dedit forum in Chenese, tabernariam libertatem foro et hominibus. Sane laborum vestrorum, nullus a vobis decimas exigere, vel extorquere praesumat.
 
 
-[0988A] {#pl.206.0988a}
+[988A] {#pl.206.988a}
 Decernimus ergo ut nulli omnino hominum liceat praefatam ecclesiam, temere perturbare aut ejus possessiones auferre, vel ablatas retinere, minuere seu quibuslibet vexationibus fatigare, sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione pro libertate concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate et dioecesani episcopi canonica justitia Si qua igitur in futurum ecclesiastica, saecularisve persona, hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine divinae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus, sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant et apud districtum judicem praemia aeternae pacis inveniant. Amen.
 
 
-[0988B] {#pl.206.0988b}
+[988B] {#pl.206.988b}
 Datum Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi card., VI Idus Aprilis, indictione XI, Incarnationis Dominicae anno 119, pontificatus vero domni Coelestini papae anno secundo.
 
 ### CXVIII. Civium Pisanorum privilegia, a Guidone quondam rege Hiersolymitano, et Sibylla, uxore ejus, ac Ricardo Anglorum rege, et Conrado quondam Montisferrati marchione, constituta confirmat. (Laterani, April. 8.)UGHELLI, Italia sacra, III, 417.
 CXVIII. Civium Pisanorum privilegia, a Guidone quondam rege Hiersolymitano, et Sibylla, uxore ejus, ac Ricardo Anglorum rege, et Conrado quondam Montisferrati marchione, constituta confirmat. (Laterani, April. 8.)[UGHELLI, Italia sacra, III, 417.
 
 
-[0988C] {#pl.206.0988c}
+[988C] {#pl.206.988c}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis Pisanis civibus salutem et apostolicam benedictionem.
 Sedis apostolicae circumspectio circa eos benigniori cura versatur, et ipsorum commodis propensius intendere consuevit, quorum fidem, et devotionem certiori experimento cognovit, et studium etiam plurium noscit utilitatibus inservire. Hac igitur consideratione inducti nihilominus precibus inclinati, libertates, et immunitates, ac caetera, quae vobis dilectus filius noster nobilis vir G. quondam Hierosolymitanus rex cum Sibylla uxore sua per regnum ipsum vestro considerato multiplici studio, ac labore indulsit, et scripti sui munimine confirmavit. Quae insuper charissimus in Christo filius noster Rich. illustris Anglorum rex, et bonae memoriae C. quondam marchio Montisferrati rata habuerunt, et firma, sicut ab eis consulte, ac provide facta sunt, et in scriptis exinde confectis plenarie continentur, auctoritate duximus apostolica roboranda, et praesentis scripti patrocinio munienda.
 
 
-[0988D] {#pl.206.0988d}
+[988D] {#pl.206.988d}
 Nulli ergo omnino hominum liceat hanc nostrae paginam communitionis infringere, vel et ausu temerario contraire. Si quis hoc attentare praesumpserit, indignationem omnipotentis Dei, et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 
 
-[0989A] {#pl.206.0989a}
+[989A] {#pl.206.989a}
 Datum Laterani, VI Idus Aprilis, pontificatus nostri anno II.
 
 ### CXIX. Monasterii S. Benigni Divionensis protectionem suscipit possessionesque ac privilegia confirmat. (Laterani, April. 16.)PÉRARD, Recueil, 267.
@@ -1642,43 +1641,43 @@ COELESTINUS episcopus, servus servorum Dei, dilectis filiis PETRO, abbati monast
 Quoties a nobis petitur quod religioni et honestati convenire dignoscitur, animo nos decet libenti concedere, et petentium desideriis congruum suffragium impertiri. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus, et praefatum monasterium Sancti Benigni, in quo divino estis obsequio mancipati, ad instar felicis recordationis Alexandri papae praedecessoris nostri, sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus; in primis siquidem statuentes, ut ordo monasticus qui secundum Deum et beati Benedicti Regulam in eodem monasterio institutus esse dignoscitur, perpetuis ibidem temporibus inviolabiliter observetur. Praeterea quascunque possessiones, quaecunque bona idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0989C] {#pl.206.0989c}
+[989C] {#pl.206.989c}
 Locum ipsum in quo praefatum monasterium constructum est, cum omnibus pertinentiis suis. In episcopatu Lingonensi cellam Sancti Amatoris, cum ecclesia Sancti Ferreoli cum atriis, tam ecclesiis quam aliis rebus ad ipsum pertinentibus; cellam de Montiniaco; cellam de Nogent cum capella ejusdem castelli; cellam Sanctae Mariae apud Saxonis Fontem; cellam Sancti Stephani, cum capella ejusdem castri apud Wangionem Rivum, cum omnibus ad eas pertinentibus; cellam de Granceio; locum Clementini Prati qui dicitur Moreius, in quo conversi consistunt, et ut idem conversi ecclesiae Divionensi perpetuo subjecti sint, praecipimus, neque alicujus factione a tua vel ecclesiae Divionensis subjectione se removeant. Apostolica auctoritate confirmamus medietatem monetae, ut absque permissu abbatis non minuatur, non augmentetur, nec alio transferatur; et vestram partem thelonei, statuentes ut nulli omnino hominum liceat de caetero super haec idem monasterium infestare, aut ei exinde aliquam molestiam vel diminutionem inferre. Villam Dianetum cum appendiciis suis, villam Casnedum, item Casnetum, Ispanniacum, Marcenniacum, Norgias, Veresas, Sariacum et decimam ejusdem, Longovicum, Asiriacum, Plumberias, Prunedum, Escheriacum, Flaceiacum, Magnum Montem, Vinarias, Sauriacum in silva, cum decimis eorum. In episcopatu Tullensi cellam Bertiniacae curtis; cellam de Solini Monte, cum ecclesiis, villis, terris, et omnibus ad eas pertinentibus. In episcopatu Eduensi cellam Belnae, cum ecclesiis de Viliaco et Caslegio, de Prato Ferreolo, cum omnibus suis pertinentiis; cellam de Sarmatia; cellam Curtis Bertaudi; cellam de Arneto cum omnibus ad easdem pertinentibus. In archiepiscopatu Bisuntino, cellam Sancti Marcelli; cellam de Ansonis villa, cellam de Sarcofagis cellam de Logia Novella; ecclesiam de Torpa apud Salinas; cellas Sancti Petri. Sancti Michaelis; capellam Sanctae Mariae Magdalenae, et omnia ad eam pertinentia. In episcopatu Cabilonensi cellam Sanctae Mariae, cellam de Paluel, cum omnibus ad eas pertinentibus. In episcopatu Valentinensi cellam Sancti Genesiii de Monte Madriano cum suis pertinentiis, ecclesiam de Vuilpileriis et de Cornaz, et de Glum. In episcopatu Bajocensi cellam Sancti Vigoris, cum suis pertinentiis. In episcopatu Senonensi cellam Sancti Benigni apud Vulnonem, cum omnibus pertinentiis suis, cellam de Eschino, cum omnibus appendiciis suis; cellam de Ruth cum eis, quae ad eas pertinent; capellam de Iles cum decimis et terris ibidem datis. In episcopatu Gebennensi ecclesiam de Villare cum omnibus suis appendiciis. In episcopatu Lausanensi cellam Sanctae Mariae Magdalenae de Barlay, cum ecclesiis et terris ibidem datis; ecclesiam Sancti Philiberti et Sancti Joannis Baptistae, ecclesiam de Longo-Vico, ecclesiam de Sareio, ecclesiam de Asiriaco, ecclesiam de Fainaio, ecclesiam Sancti Joannis apud Laudonem, ecclesiam de Vivariis, ecclesiam de Villare, ecclesiam de Plumbariis, ecclesiam de Prunedo, ecclesiam de Missiniaco, ecclesiam de Spaniaco, ecclesiam de Casnedo, ecclesiam de Marcenniaco, ecclesiam de Norgiis, ecclesiam de Varesiis, ecclesiam de Escheriaco, ecclesiam Sancti Apollinaris, ecclesiam de Orgeolo, ecclesiam Sancti Germani de Lariaco, ecclesiam de Hulmeto, ecclesiam de Ruz, in quibus sanctimoniales consistunt; et ne ipsae sanctimoniales se unquam a subjectione vestra aliqua temeritate removeant, prohibemus. Domum quoque hospitalem receptioni pauperum deputatam, quam Dominicus cognomento Dives, ex assensu fratris sui Ewrardi, ecclesiae vestrae perpetuo possidendam contulit, et bonae memoriae M. Lingonensis episcopus confirmavit, nos, sicut in ipsius scripto authentico continetur, auctoritate apostolica confirmamus, prohibentes ne alicujus factionis astutia a subjectione vestrae domus eadem subtrahatur. Confirmamus etiam vobis XXV libras Divionensis monetae, quas clarae memoriae Hugo dux Burgundiae, et XV libras quas Odo filius ejus, dux Burgundiae, vobis in pedagio Divionensi percipiendas annualiter concesserunt.
 
 
-[0990D] {#pl.206.0990d}
+[990D] {#pl.206.990d}
 Sane novalium vestrorum quae propriis manibus aut sumptibus colitis, sive de nutrimentis animalium vestrorum, nullus omnino a vobis decimas exigere vel extorquere praesumat. Sepulturam quoque ipsius loci liberam esse concedimus, ut eorum devotioni et extremae voluntati qui se illic sepeliri deliberaverint, nisi forte excommunicati vel interdicti sint, nullus obsistat, salva tamen justitia illarum ecclesiarum a quibus mortuorum corpora assumuntur. In parochialibus autem ecclesiis quas tenetis liceat vobis clericos eligere, et dioecesano episcopo praesentare, quibus, si idonei fuerint, episcopus curam animarum committat; ita ut de plebis quidem cura episcopo, vobis vero de temporalibus debeant respondere. Liceat praeterea vobis clericos vel laicos liberos et absolutos e saeculo fugientes, ad conversionem recipere, et in vestro monasterio absque contradictione aliqua retinere. Prohibemus insuper ut nulli fratrum vestrorum, post factam in loco vestro professionem, fas sit de eodem loco absque licentia abbatis sui, nisi obtentu arctioris religionis, discedere; discedentem vero sine communium litterarum vestrarum cautione, nullus audeat retinere. Praeterea libertates et immunitates, et antiquas et rationabiles consuetudines monasterii vestri integras et illibatas praesenti decreto manere sancimus. Obeunte vero te, nunc ejusdem loci abbate, vel tuorum quolibet successorum, nullus ibi qualibet subreptionis astutia seu violentia praeponatur, nisi quem fratres communi consensu, vel fratrum pars consilii sanioris, secundum Dei timorem et beati Benedicti Regulam providerint eligendum.
 
 
-[0991C] {#pl.206.0991c}
+[991C] {#pl.206.991c}
 Decernimus ergo ut nulli omnino hominum liceat praescriptum monasterium temere perturbare, aut ejus possessiones auferre vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate et dioecesani episcopi canonica justitia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Pandulfus basilicae XII Apostolorum presb. card. Ego. . . . . ., Sanctorum Petri et Pauli presb. card. tit. Pammachii. Ego Jordanus, presb. card. S. Pudentianae tit. Pastoris. Ego Joannes, tit. S. Clementis card. Tuscanus. episcopus. Ego Romanus, tit. S. Anastasiae presb. card. Ego Hugo, presb. card. S. Marci tit. Equitii. Ego Joannes, tit. S. Stephani in Coelio monte presb. card. Ego Goffredus, tit. S. Praxedis presb. card Ego Bernardus, S. Petri ad Vincula presb. card. tit. Eudoxiae. Ego Fidantius, tit. S. Marcelli Ego Albinus, Albanensis episcopus Ego Octavianus, Ostiensis et Velletrensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Petrus. . ., S. Rufinae episcopus. Ego Gratianus, SS. Cosmae et Damiani diac. card. Ego Gregorius, S. Mariae in Porticu diac. card. Ego Gregorius, S. Mariae in Aquiro diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Lotharius, SS. Sergii et Bacchi diac. card. Ego Nicolaus, S. Mariae in Cosmedin diac. card.
 
 
-[0992B] {#pl.206.0992b}
+[992B] {#pl.206.992b}
 Datum Laterani, per manum Aegidii, Sancti Nicolai in Carcere Tulliano diac. card., XVI Kalendas Maii, indictione XI, Incarnationis Dominicae anno 1193, pontificatus vero domini Coelestini papae III anno tertio.
 
 ### CXX. Privilegium pro Ecclesia Januensi (Laterani, April. 23.)MANSI, Concil. XXII, 619.
 
 
-[0992C] {#pl.206.0992c}
+[992C] {#pl.206.992c}
 CXX. Privilegium pro Ecclesia Januensi (Laterani, April. 23.)[MANSI, Concil. XXII, 619.]
 COELESTINUS episcopus, servus servorum Dei, dilecto filio OGERIO praeposito, OTHONI archidiacono, et canonicis Januensibus tam praesentibus quam futuris canonice substituendis in perpetuum.
 Effectum justa postulantibus indulgere, et vigor aequitatis, et ordo exigit rationis, praesertim quando petentium voluntates et pietas adjuvat, et veritas non relinquit. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et Januensem Ecclesiam, in qua divino estis obsequio mancipati, ad exemplar praedecessorum nostrorum felicis recordationis Alexandri, Urbani et Gregorii Romanorum pontificum sub beati Petri et nostra protectione suscipimus, et praesentis scripti privilegio communimus, statuentes ut quascunque possessiones, quaecunque bona eadem Ecclesia in praesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis, praestante Domino, poterit adipisci, firma vobis vestrisque successoribus, et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0993A] {#pl.206.0993a}
+[993A] {#pl.206.993a}
 Ecclesiam videlicet S. Laurentii in Accon cum pertinentiis suis, ecclesiam S. Mariae Magdalenae cum pertinentiis suis, ecclesiam S. Jacobi de Galignano cum pertinentiis suis, ecclesiam Sanctae Mariae de Quic. cum pertinentiis suis, ecclesiam de Veguli et ecclesiam S. Bartholomaei de Stallano cum pertinentiis suis, ecclesiam S. Antonini de Auripalatio cum omnibus pertinentiis suis, ecclesiam S. Salvatoris de Sarzano cum omnibus pertinentiis suis, ecclesiam S. Joannis de Sexto cum decimis et possessionibus ejusdem loci, donationes Gibelleti, et aliorum locorum, quas Bertandus comes S. Aegidii rationabiliter Ecclesiae vestrae fecit, sicut in ejus instrumento habetur, et vos legitime possidetis. Concessionem praeterea, quam bonae memoriae Syrus Januensis archiepiscopus super decimis, et terris decimalibus civium Januensium vobis fecit, sicut rationabiliter facta est, et in authentico scripto ipsius archiepiscopi continetur, ratam esse decernimus, et obtinere praecipimus firmitatem. Honestas etiam et rationabiles consuetudines, quas in oblationibus vivorum, et in candelis, aliisque oblationibus defunctorum, ad quorum exsequias invitamini, hactenus habuistis, nec non antiquam consuetudinem et rationabilem, quam in perceptione antiquarum oblationum Ecclesiae, vel in aliis proventibus, vel processionibus Ecclesiae ipsius habetis, ratas habemus, et eas vobis, vestrisque successoribus auctoritate apostolica confirmamus. Praeterea beatae memoriae Lucii papae praedecessoris nostri vestigiis inhaerentes, ut missam pro defunctis sequenti die post eorum tumulationem, in ecclesia, in qua sepulti fuerint, celebrare possitis, quandiu videlicet in exsequiis ipsis aliquo impedimento detenti non celebrabitis. Et ut, praesente archiepiscopo, si ipse pro aliquo impedimento missam celebrare nequiverit, vos etiam libere celebretis; atque ut idem archiepiscopus in nullum canonicorum sine aliorum consilio sententiam ferat; et, si tulerit, minime teneat, sicut vobis statutum, et hactenus observatum, firmum et inviolabile manere sancimus. Concedimus insuper, et auctoritate apostolica confirmamus, ut institutio, quae assensu et voluntate bonae memoriae Hugonis Januensis archiepiscopi super numero clericorum in Ecclesia vestra recipiendorum provide facta est inconcussa, et stabilis perseveret, nisi forte intantum augeri contigerit Ecclesiae facultates, ut merito possit et debeat etiam canonicorum numerus augmentari. Illam quoque ordinationem, qua provisum est inter vos, ut capitulum vestrum puniendi canonice fratrem suum, qui se in utilitatibus Ecclesiae pertractandis a communitate capituli nequiter segregaverit, habeat potestatem, in sua firmitate concedimus permanere. Sententiam insuper. quae pro vobis circa ecclesiam S. Bartholomaei super legato Willelmi Gatae per judices a sede apostolica delegatos rationabiliter noscitur promulgata, sicut in scripto authentico continetur, auctoritate apostolica confirmamus. Compositionem praeterea quae facta est inter Ecclesiam vestram et abbatem S. Syri de loco benedictionis, et forma obedientiae, sicut absque pravitate facta hinc inde recepta est, et in scripto publico continetur, ratam esse censemus et praesenti privilegio roboramus.
 
 
-[0994A] {#pl.206.0994a}
+[994A] {#pl.206.994a}
 Sententiam quoque ab abbate S. Andreae de Sexto inter vos et fratrem Justum ex delegatione apostolica canonice promulgatam auctoritate sedis apostolicae confirmamus; adjicientes etiam indulgemus ut liceat Ecclesiae vestrae praeposito de concilio archiepiscopi sui, eos, qui eidem Ecclesiae decimas subtrahunt, vel res ejus auferre praesumunt, vinculo anathematis innodare. Cum autem generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce divina officia celebrare. Auctoritate quoque apostolica prohibemus, ne quis in vos vel Ecclesiam vestram, excommunicationis, suspensionis vel interdicti sententiam sine manifesta et rationabili causa promulgare praesumat.
 
 
-[0994B] {#pl.206.0994b}
+[994B] {#pl.206.994b}
 Decernimus ergo ut nulli omnino hominum liceat praefatam Ecclesiam temere perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, seu quibuslibet vexationibus fatigare; sed omnia integra conserventur eorum, pro quorum gubernatione et sustentatione concessa sunt, usibus omnimodis profutura, salva sedis apostolicae auctoritate, et dioecesani episcopi canonica justitia, et Januensis archiepiscopi debita reverentia. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens contra eam temere venire tentaverit, secundo, tertiove commonita, nisi reatum suum congrua satisfactione correxerit, potestatis honorisque sui careat dignitate, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore ac sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine districtae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Octavianus, Ostiensis et Velletrensis episcopus. Ego Joannes, Praenestinus episcopus. Ego Petrus, Portuensis et S. Rufinae episcopus. Ego Pandulphus, basilicae XII Apostolorum presb. card. Ego Mel., SS. Jo. et Pauli presb. card. tit. Pammac. Ego Jordanus, presb. card. S. Pudentianae tit. Pastoris. Ego Joannes, tit. S. Clementis card., Tuscanensis episc. Ego Joannes Fel., tit. S. . . . Ego Romanus, tit. S. Anastasiae presb. card. Ego Joannes, tit. S. Stephani in monte Coelio presb. card. Ego Cinthius, S. Laurentii in Lucina presb. card. Ego Fidantius, tit. S. Marcelli presb. card. Ego Grat., SS. Cosmae et Damiani diac. card. Ego Gregorius, S. Mariae in Porticu diac. card. Ego Gregorius, S. Mariae in Aquiro diac. card. Ego Gregorius, S. Georgii ad Velum aureum diac. card. Ego Lotharius, SS. Sergii et Bacchi diac. card. Ego Petrus, S. Mariae in Via Lata diac. card. Ego Cencius, S. Luciae in Orffa diac. card.
 
 
-[0995B] {#pl.206.0995b}
+[995B] {#pl.206.995b}
 Datum Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diaconi cardinalis, IX Kal. Maii, indictione XI, Incarnationis Dominicae an. 1193, pontific. vero D. Coelestini papae tertii anno III.
 
 ### CXXI. Meinardo, Livoniae gentis episcopo de incoeptae praedicationis profectu gratulatur, etc. (Laterani, April. 27.) Mittheilungen aus dem Geb. d. Gesch. Liv-Esth-und Kurlands, t. III, p. 323.
@@ -1686,23 +1685,23 @@ CXXI. Meinardo, Livoniae gentis episcopo de incoeptae praedicationis profectu gr
 COELESTINUS episcopus, servus servorum Dei, venerabili fratri MEINARDO Livoniae gentis episcopo, salutem et apostolicam benedictionem.
 
 
-[0995C] {#pl.206.0995c}
+[995C] {#pl.206.995c}
 Auditis laudum praeconiis, quae de tuis actis referuntur et tuae incoeptae praedicationis profectu ab inde commeantibus intellecto; uberes gratiarum Creatori persolvimus actiones, qui et talem tibi voluntatem dignatus est inspirare, et ex multitudine miserationum suarum proventum ei congruum indulgere. Cum enim ipse dicat: Sine me nihil potestis facere (Joan. XV) , si quid boni ab homine incoeptum fuit vel peractum, ipsi procul dubio est computandum. Licet enim apostolica simus edocti tuba, quod adjaceat nobis velle; sed non possumus perficere et invenire, nisi tantum ipse, quantum opus virtutis, et sua praeveniat gratia, et eadem perduxerit ad effectum, quibus nisus humanus et inutili casso labore consummetur ac penitus evanescet. Quia vero incoeptae doctrinae fructus agnoscis, qui coelestem panem legem Domini ignorantibus gustandum cum sudore et labore plurimo praebuisti; quamvis Rachelis amplexus, quo recreaberis in claustro, te quodammodo retrahat, exercitia tamen suscepta laboriosae Liae, quae per divinam gratiam fecundior exstat in prole, nullo modo abhorreas, sed tanto potius ac fiducialius amplexeris, quanto ex eis fructus provenit copiosior, et plurimum utilitati deservit. Expedit enim et infidelibus, qui coelesti doctrina indigent, ut eis viam lucis et salutis insinues; et conversis etiam noviter, ut panem sustentationis ac confortationis in melius sine cessatione refringas, ne si, quod absit! tua super hoc sollicitudo desistat in via, quae coeperunt, quotidiano viatico non superabundante deficiat, et ita sudor incoepti laboris, ex subsequenti defectu convincatur, inutiliter emanasse. Insistas ergo, venerabilis frater, et per temetipsum, et per alios, quos tibi et vitae, et merito et doctrinae videris adjungendos, et omni nisu coneris; ut doctrinae verbis et exemplis operum, per tuum ministerium populus et numero et merito Creatori serviens augeatur. Nos enim de consilio fratrum nostrorum, auctoritate tibi praesentium indulgemus: ut plenariam habeas potestatem, adjungendi tibi, quos necessarios videris et quos cognoveris ministeriis opportunos. Et ut haec securiori conscientia perficere valeas, et tibi noscas, et eis quos tibi duxeris adjungendos, praedicationis officium a nobis injunctum, paternam ad hoc praestandum tibi impertimur benedictionem. Caeterum, quia plures ex diversis ordinibus ad hujusmodi pium officium ad instantiam tuam vel propria devotione accesserunt hactenus et forte accedent in futurum, dispensandi cum eis in cibis, potibus, quin et vestibus et praedicationis officio injungendi liberam tibi tribuimus auctoritate apostolica facultatem. Tuum igitur erit, in his talem habere, ut et sperata doctrinae Christi utilitas per tuam sollicitudinem cumulatius proveniat indigentibus, et tam pio studio cum fratribus tuis, qui semper hujusmodi laborem exercent, aeternae beatitudinis mercedem plenius valeas obtinere.
 
 
-[0996B] {#pl.206.0996b}
+[996B] {#pl.206.996b}
 Datum Laterani, V Kal. Maii 1193.
 
 ### CXXII. Joanni decano et capitulo Rothomagensi concedit, « ut cum generale interdictum terrae fuerit, liceat iis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce officia celebrare. » (Laterani, Maii 11.)CHERUEL, Hist. de Rouen, t. I, p. 256.
 
 
-[0996C] {#pl.206.0996c}
+[996C] {#pl.206.996c}
 CXXII. Joanni decano et capitulo Rothomagensi concedit, « ut cum generale interdictum terrae fuerit, liceat iis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce officia celebrare. » (Laterani, Maii 11.)[CHERUEL, Hist. de Rouen, t. I, p. 256.]
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis JOANNI decano et capitulo Rothomagensi, salutem et apostolicam benedictionem.
 Cum humanum affectum assidue conveniat Creatoris laudibus occupari, non videtur abs re si quandoque in aliquo ecclesiasticae disciplinae severitati detrahitur, ut divinae laudis praeconia non ex toto debeant reticeri. Licet enim ob aliquorum excessus solemnes sint praesertim celebrationes inhibitae, ac contra infrenitatem eorum sententiae promulgatae, circa eos tamen possunt hujusmodi latae sententiae mitigari, qui participes culpae non sunt, et iniquorum contra quos animadvertit Ecclesia abhorrent, et, pro posse, communionem evitant. Hac igitur consideratione inducti et vestris nihilominus precibus inclinati, praesenti vobis pagina duximus indulgendum, ut, cum generale interdictum terrae fuerit, liceat vobis, clausis januis, exclusis excommunicatis et interdictis, non pulsatis campanis, suppressa voce, divina officia celebrare, ac concanonicos vestros et clericos, si fuerint interim ecclesiasticis sacramentis muniti, ex hac vita vocati, in coemeterio ecclesiae vestrae, absque solemnitate officii, cum aqua benedicta et cruce, orationibus humili voce oblatis, tradere sepulturae.
 
 
-[0997A] {#pl.206.0997a}
+[997A] {#pl.206.997a}
 Nulli ergo omnino hominum liceat hanc paginam indulgentiae nostrae infringere vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei et beatorum Petri et Pauli apostolorum ejus se noverit incursurum.
 Datum Laterani, quinta die Iduum Maii, pontificatus nostri anno tertio.
 
@@ -1710,28 +1709,28 @@ Datum Laterani, quinta die Iduum Maii, pontificatus nostri anno tertio.
 CXXIII. Ecclesiam B. Petri Guastallensem tuendam suscipit, ejusque bona et jura confirmat. (Laterani, Maii 15.)[AFFO, Ist. di Guast. I, 351.]
 
 
-[0997B] {#pl.206.0997b}
+[997B] {#pl.206.997b}
 COELESTINUS episcopus, servus servorum Dei, dilectis filiis GIBERTO archipresbytero ecclesiae beati Petri quae in Varistalla pago sita est, et ejusdem fratribus tam praesentibus quam futuris substituendis canonice in perpetuum.
 Quoniam sine verae cultu religionis nec charitatis unitas potest subsistere, nec dum valeat gratum servitium cohiberi, expedit apostolicae auctoritati religiosas personas diligere, loca quae B. Petri virtute existunt et ad Rom. specialiter spectare dignoscitur Ecclesiam sedis apostolicae munimine confovere. Eapropter, dilecti in Domino filii, vestris justis postulationibus clementer annuimus et praefatam ecclesiam B. Petri quae in Varstallensi pago sita est, quae juris Romanae Ecclesiae esse dignoscitur, a praedecessore nostro felicis memoriae PP. Gregorio V in plebem de capella promotam et successorum ejus sanctae recordationis Paschalis, Innocentii, Eugenii, Adriani, Alexandri et Gregorii Romanorum pontificum privilegiis roboratam sub ejusdem apostolorum principis, et nostra protectione suscipimus, et praesentis scripti privilegio communimus; statuentes ut quascunque possessiones, quaecunque bona, seu decimas eadem ecclesia impraesentiarum juste et canonice possidet, aut in futurum concessione et liberalitate regum, largitione principum, oblatione fidelium seu aliis justis modis, praestante Deo, poterit adipisci, firma vobis vestrisque successoribus et illibata permaneant. Concedimus quoque vobis decimationes terrarum totius curtis vestrae quae nunc excoluntur vel in posterum excolentur, nec non etiam terras ab abbatibus Sancti Sixti de Placentia, per publica instrumenta rationabiliter ecclesiae vestrae collatas, quemadmodum nunc eas quiete habere noscimini, auctoritate vobis apostolica confirmamus. Praeterea, publicas poenitentias, causas matrimoniorum, excommunicationes delinquentium, institutiones ecclesiarum, et destitutiones, et aedificationes, et omnia alia spiritualia totius parochiae vestrae, praeter ea quae ad officium episcopale tantum pertinent, sicut hactenus habuistis, et impraesentiarum rationabiliter possidetis ecclesiae vestrae, auctoritate apostolica nihilominus duximus confirmanda. Chrisma vero, oleum sanctum, consecrationes ecclesiarum, ordinationes clericorum, a quocunque malueritis catholico suscipiendi episcopo licentiam vobis liberam indulgemus. Ad haec adjicientes decernimus ut nullus ecclesiam infra terminos vestrae parochiae, nisi quae vobis debeat esse subjecta, absque vestra licentia aedificare praesumat. Capellas quoque Sancti Bartholomaei, S. Georgii, S. Martini, S. Jacobi, ad jus vestrae ecclesiae pertinentes, et a praefatis antecessoribus nostris vobis firmatas in vestra subjectione perpetuo manere sancimus.
 
 
-[0998A] {#pl.206.0998a}
+[998A] {#pl.206.998a}
 Decernimus ergo ut nulli omnino archiepiscopo, episcopo, abbati, duci, marchioni seu capitaneo, judici aut castaldioni, nec alicui hominum liceat praefatam ecclesiam perturbare, aut ejus possessiones auferre, vel ablatas retinere, minuere, aut aliquibus vexationibus fatigare, sed omnia integra conserventur eorum pro quorum gubernatione ac sustentatione concessa sunt, usibus omnimodis profutura, salva tamen omnibus apostolicae sedis auctoritate. Ad judicium autem hujus apostolica a sede perceptae libertatis tres bizantios nobis nostrisque successoribus annis singulis exsolvetis. Si qua igitur in futurum ecclesiastica saecularisve persona hanc nostrae constitutionis paginam sciens, contra eam temere venire tentaverit, secundo tertiove commonita, nisi reatum suum digna satisfactione correxerit, potestatis honorisve sui dignitate careat, reamque se divino judicio existere de perpetrata iniquitate cognoscat, et a sacratissimo corpore et sanguine Dei et Domini Redemptoris nostri Jesu Christi aliena fiat, atque in extremo examine divinae ultioni subjaceat. Cunctis autem eidem loco sua jura servantibus sit pax Domini nostri Jesu Christi, quatenus et hic fructum bonae actionis percipiant, et apud districtum judicem praemia aeternae pacis inveniant. Amen, amen, amen. Ego Coelestinus, catholicae Ecclesiae episcopus. Ego Albinus, Albanensis episcopus. Ego Octavianus, Ostien. et Veliternus episcopus Ego Joannes, Praenestinus episcopus. Ego Petrus, Portuensis et S. Ruffinae episcopus. Ego Rolandus, basilicae XII Apostolorum presbyter cardinalis. Ego Melior, presbyter cardinalis SS. Joannis et Pauli tituli Pammachii. Ego Petrus, tituli S. E . . . presb. card. Ego Joannes, tit. Sancti Clementis card. Tuscan. episcopus. Ego Joannes Felix, tituli S. Susannae presbyter cardinalis. Ego Romanus, tituli Sanctae Anastasiae presbyter cardinalis. Ego Guido, presbyter cardinalis Sanctae Mariae, tituli Calixti. Ego Joannes, tituli Sancti Stephani in Coelio monte presb. card. Ego Gofredus, tituli Sanctae Praxedis presbyter cardinalis. Ego Germanus, SS. Cosmae et Damiani diaconus cardin. Ego Gregorius, S. Mariae in Porticu diaconus cardinalis. Ego Gregorius, S. Mariae Majoris diaconus cardinalis. Ego Gregorius, S. Georgii ad Velum aureum diaconus card. Ego Lotarius, SS. Sergii et Bacchi diaconus cardinalis. Ego Nicolaus, S. Mariae in Cosmedin diaconus card. Ego Petrus, S. Mariae Majoris diac. card. Ego Cencius, S. Luciae in Horibea diac. card.
 
 
-[0999B] {#pl.206.0999b}
+[999B] {#pl.206.999b}
 Datum Laterani, per manum Aegidii S. Nicolai in Carcere Tulliano diac. card., Id. Maii, ind. XI, Incarn. Domini 1193, pontificatus vero domni Coelestini III anno III.
 
 ### CXXIV. Monasterium S. Mariae et S. Rumoni Tavistociense tuendum suscipit, et ejus bona ac jura confirmat. (Laterani, Maii 29.) Mon. Angl., I, 998.
 CXXIV. Monasterium S. Mariae et S. Rumoni Tavistociense tuendum suscipit, et ejus bona ac jura confirmat. (Laterani, Maii 29.)[ Mon. Angl., I, 998.]
 
 
-[0999C] {#pl.206.0999c}
+[999C] {#pl.206.999c}
 COELESTINUS episcopus, servus servorum Dei, dilecto filio HERBERTI abbati de Tavistochia, ejusque successoribus regulariter substituendis in perpetuum.
 Commissae nobis apostolicae sedis auctoritas nos hortatur, ut locis et personis ipsius auxilium devotione debita implorantibus tuitionis praesidium impendere debeamus. Quia, sicut injusta poscentibus nullus tribuendus est effectus, sic et legitima et justa desiderantium non est differenda petitio. Eapropter, dilecte in Domino fili Herberti abbas, tuis justis postulationibus clementer annuimus, et monasterium de Tavistoch quod in honore beatae Mariae et sancti Rumoni confessoris et sacrosanctae Romanae Ecclesiae, cujus juris existit, tutela et proprietate tantum manere censemus, et praesentis scripti privilegio communimus. Statuentes ut quascunque possessiones, quaecunque bona, tam ecclesiastica quam mundana, idem monasterium impraesentiarum juste et canonice possidet, aut in futurum concessione pontificum, largitione regum vel principum, oblatione fidelium, seu aliis justis modis. Deo propitio, poterit adipisci, firma tibi tuisque successoribus et illibata permaneant. In quibus haec propriis duximus exprimenda vocabulis:
 
 
-[0999D] {#pl.206.0999d}
+[999D] {#pl.206.999d}
 Ecclesiam Beatae Mariae et Sancti Rumoni confessoris de Tavistoch, in qua sedes abbatiae existit, cum eadem villa et mercato ejusdem villae et capellis et omnibus aliis pertinentiis suis. Middelton et ecclesiam Sancti Constantini confessoris in eadem villa constructam cum omnibus pertinentiis suis: Hatherlegam cum ecclesia Sancti Joannis Baptistae in eadem villa fundata, et omnibus pertinentiis suis; Boryngton cum ecclesia Sanctae Trinitatis in eadem villa sita; Lega et Abbedysham cum ecclesia Sanctae Helenae ibidem constructa; Werdegete, Ordleg, Auri, Tornebury, Ruaburga et unam domum in civitate Exoniae; Devenebury, et ecclesiam Beatae Mariae ibidem fundatam; Wella, Daggecumba, Plymstok, Raddon, Hundetorre, Odatrew, Savyok, et ecclesiam Beatae Mariae ibidem fundatam; Anton cum ecclesiis ibidem fundatis, et pertinentiis suis; Rame, Tregrenon, Penhangar, Talcar, Wulrynton, cum matrice ecclesia Sancti Paterni et capellis ejusdem villae et omnibus ad eam spectantibus; Oskereville, Pourton cum omnibus libertatibus et liberis consuetudinibus suis vobis rationabiliter collatis. Infra insulas etiam de Sully, insulam Sancti Nicolai, insulam Sancti Sampsonis, insulam Sancti Elidii, insulam Sanctae Theonae virginis, et insulam quae Hutho vocatur, cum appendiciis suis, et omnes ecclesias et oratoria, per omnes insulas de Sully constructa cum decimis et obventionibus et aliis pertinentiis suis; et duas bescatas terrae in insula de Aganas, et tres bescatas terrae in insula de Ennox. Ecclesiam quoque Sancti Michaelis de Rocta cum terris et redditibus suis; eccleciam de Lamberton cum omnibus pertinentiis suis, a domino fundi W. Giffard in puram et perpetuam eleemosynam vobis et monasterio vestro collatam, et a bonae memoriae B. Exoniensi episcopo confirmatam, et de vobis ad mandatum de tribus pauperibus quotidie pascendis, et ad alia pietatis opera exsequenda J. quondam Exoniensis episcopi assensu assignatam. Ecclesiam quoque Sancti Petri de Montocranihton cum terra de Nordecumba et aliis pertinentiis suis.
 
 
@@ -4176,5 +4175,5 @@ Decernimus ergo ut nulli hominum omnino liceat prefatam Nicosiensem ecclesiam te
 ### IV. Altare S. Mariae ecclesiae S. Stephani Bononiensis qui « visitaverint et manus pro ipsius ecclesiae statu et conservatione porrexerint adjutrices, » iis peccata condonat. (Laterani, Maii 8.) Acta SS., Febr. t. II, 48.
 
 
-[206] {#pl.206.206}
+[206] {#pl.206.206.2}
 Non potest serius esse datum ac anno 1191: nam tunc obiit Sueno episcopus. Anno 1188, Clemens III ecclesias regni Scotiae exemit a jurisdictione metropolis Anglicanae, ut liquet ex rescripto ejusdem pontificis ibidem a Baronio recitato. Is tamen memoriae lapsu rursus illud hic exhibet sub Coelestini III nomine. Idem praestitum a Labbeo, tom. X Concil., ubi illud tam sub Clementis III quam sub Coelestini III nomine refert. Clementis III privilegium illud attribuit Bromptonus in Chron. ad annum 1191, qui ultimus fuit Clementis III, omissa parte subscriptionis. Neque dubitandum quin illud ab hoc pontifice omissum fuerit; cum jam antea sub ejus praedecessoribus inter Joannem Dunkeldensem et Hugonem Sancti Andreae episcopos dissensio exorta fuerit, ut videre est apud Hovedenum in Annal., ubi privilegium, de quo agimus, Clementi III ascribit, et apud Baronium variis in locis. Error inde processisse videtur quod cum librarius quispiam priora rescripti verba hoc modo expressisset: C. episcopus, servus servorum Dei, aliqui postea per litteram C. Coelestinum interpretati fuerint, scripserintque: Coelestinus episc., servus servorum Dei, etc. [PAGIUS.] Chaté-Saint-Germain. Champenois, anjourd hui dependant de la commanderie de Malte. Amanvillers Ancy. Longeville-devant-Metz. Chazelles. Paroisse S. Marcel. Dîmes entre le Pont des morts et le Pont-Thîeffroy. S. Julien. Endroit inconnu. Vallières. Ennery. Lutanges Courcelles-sur-Niéd, Chailly sur-Niéd. Sorbé. Villers-l' Orme. Varize. Juville. Tragny. Taisey. Lenoncourt. S. Martin-devant Marsal Ce village est détruit. Il etait pres de Villeau-Pré. Dugny. Semoncourt près de Dugnv Arnaville, Brocq. Endroit inconnu. Chaligny. Offemback, prieuré dans le duché de Deux-Ponts. Vide Patrologiae tom. CLXXIX, CLXXXVIII et CC. Ex his litteris desumptum est cap. Ut super aliqua, 8, De reb. Eccl. non alien. Cap. Ex parte, 21, De decimis. Forte HAIMONI. HARD. Legendum videtur Maii. JAFFÉ. Le roi Guy de Lusignan. Alain, qui devint archevêque de Nicosie. Le no 9 est une confirmation de la bulle de Célestin III par Innocent III, du 1er février 1201. Ornithi, au sud-est de Nicosie. Second texte: Affendia. C' est Aphendia, près d' Ornithi. Solia, dans la vallée de ce nom. Situation inconnue. Tremethoussia, dans la Messorée. Chiti, près de Larnaka. Mieux dans le second texte: la Quitrie, Kythrea, à l' est de Nicosie. Xéri, au sud de Nicosie. Second texte: Lapizon, Lapithos. Peut-être Milia, à l' extrémité de la Messorée, vers le Karpas. Maratha, dans la Messorée, au nord-ouest de Famagouste. Sygouri ou Sivori, dans la Messorée. Second texte: Cambyn. Situation incertaine. Synta, dans la Messorée. Inconnu. Aschia ou Pacha-Keui, au centre de la Messorée. Pighi, au nord est de le Messorée. Prastone ou Prastove semblerait être Péristerona, près de Pighi, dans la Messorée; mais peut-être faut-il lire Prastione, qui serait plutôt Prastio ou Prastion tou Sygouri, également dans la Messorée. La Purification de la Vierge. Le dimanche des Rameaux. On ne voulait pas que les clercs à qui auraient été accordés les églises ou bénéfices dépendant de l' archevêché pussent les céder ou en affermer les biens à qui que ce fût, sans la connaissance et l' autorisation expresse du métropolitain. Au Ms. Palforis. Le Ms. est ici fautif. Le cardinal Jean a souscrit ainsi d' autres bulles: « Ego Johannes episcopus Tuscanensis et Viterbiensis, S. Clementis presbyter cardinalis, subscripsi. » (Paoli, Cod. dipl. t. I, p. 314.) « Ego Johannes, tituli sancti Clementis cardinalis, Tuscanensis episcopus, subscripsi. » (Paris, Archives de l' Empire, Section historique, L. 235, 1) Les pièces nos 3, 4, 5 et 6 sont des répétitions ou confirmations de cette bulle. Nous avons mis à profit diverses corrections qu' elles ont fournies pour améliorer la copie du texte no 1, qui est la première pièce transcrite dans le cartulaire. Au Ms. statum; dans la pièce no 3, statuit. On ne sait rien de ce prélat, qui, après avoir eté archidiacre de Laodicée, en Syrie, était alors évêque de Paphos. Le pallium était une bande d' étoffe de laine blanche, ornée de croix, que le prélat portait autour du cou et sur les épaules, en laissant retomber ses extrémités, l' une devant, l' autre par derrière. C' est le signe le plus élevé de la dignité épiscopale. Le pape ne l' accordait que très-exceptionnellement aux évêques; il était réservé aux patriarches et aux archevêques, et ne se mettait qu' à certaines grandes fêtes déterminées. Le pape seul pouvait et peut encore, car l' usage n' en est pas entièrement perdu, s' en revêtir quand il le juge convenable. Senon. S. Loubez. de Castellen. de Daron. Foncambalas. la Daux Renaugo vieille. Espiet. S. Sidoin. S. Andras. Puy Dodon. Portets. de Branc. Ruch. Soursac. Sescas. Langon. Belfont. Camp-Martin. Escaurnac. Loupehac de Villefranche. de Puch. de Verdhs. Creisse. S. Pastour. de Cadetes et Tenac. les Nauses. de Gontaut de Nogaret. la Hite. Cabeouse. la Pomarede. de Bavarret. du Gel. Perqueier. Bougue. Reusta. un Castille. Exac. Beroelle. S. Denys en Brogueraye lés Mons en Hainault. S. Leger. S. Paul aux bois. Nauvy. Semois. Cureys. His beneficiis adde, prioratus S. Annae de Artoleia; S. Catharinae de deserto; S. Joannis de Campania; S. Laurentii de obscuris: in dioecesi Burdigalensi. In dioecesi Vasatensi, prioratus S. Martini de Coyraco. Ecclesias parochiales in dioecesi Burdigal. S. Romani de Targon cum sua annexa. S. Genesii de Totigac. S. Dionysii de Climat vulgo S. Denys. S. Mariae de Credonio vulgo Creon. S. Petri de Bat. In dioecesi Vasatensi, eccles. parochiales B. Mariae de Boleson. In dioecesi Aginnensi, prioratus S. Antonii de Aginno. eccles. parochial. S. Hilarii de Verdegas. S. Pardulptii. S. Gemmae, S. Albini et S. Stephani de Preignac. Allerseni ad Holtesminuam et Visurgim. Arolzen praefectura Altersen villa. Oelkassen in praefectura Wickensem intra principatum Wolferbuttel. Erzhusen villa ad Leinam in praefectura Grenc. Hic et in sequentibus locis videtur mansi nomine domus indicari. Haec vox ut hic, ita saepe alibi pro villa ponitur. Apud Flodoardum: Quidam presbyter de Bovonis curie, sic enim villa vocatur. Ea consulas, quae supra diximus circa privilegia Eccl. Martian. Caeterum haec adversus etiam advocatos hujus abbatiae dicta videntur, qui olim palefridum sibi vindicare conabantur. Erat valetudinem.

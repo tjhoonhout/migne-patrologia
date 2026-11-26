@@ -1,17 +1,17 @@
 ---
-id: pl.148.8477
-sigla: pl.148.acts
+id: pl.148.8477.la
+work: pl.148.8477
 title: "Acts"
-work: "Acts"
 creator: "Synod of Mainz; Siegfried of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8477.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Synod of Mainz; Siegfried of Mainz  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Acta
 SYNODUS MOGUNTINA IN CAUSA CAROLI CONSTANTIENSIS EPISCOPI SIMONIACI, SUB SIGEFRIDO ARCHIEPISCOPO MOGUNTINO Una cum sex ejusdem Sigefridi epistolis, quarum quatuor sunt ad Alexandrum II, pontificem max. Duae ad Gregorium VII. Accesserunt cleri populique Moguntini ad Sigefridum litterae, quibus cum Cluniaco ad suam sedem revocant. Omnia nunc primum ex vetustis membranis publici juris facta.
@@ -91,5 +90,5 @@ Decernunt praeterea ex antiqua Patrum traditione et authentica priscorum concili
 Acta sunt autem haec apud Moguntiam metropolim Orientalis Franciae, anno ab Incarnatione Domini 1071, indictione VIII, XVIII Septemb., regnante serenissimo Heinrico rege hujus nominis IV, anno regni ejus XIII, ordinationis vero ejusdem XVII apud Moguntiam, vero praesulante reverentissimo primate Sifrido, anno ordinationis ejus XII, super omnia autem regnante Domino nostro Jesu Christo, cui non accedit cras futurum, nec recedit heri praeteritum, sed permanet sempiternum hodie, et in saecula saeculorum, Amen.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Bertoldus in Chronico anno 1069: Constantiae episcopus Romaldus obiit; cui Carolus per Simoniacam haeresin in episcopatum successit. Vid. loc. mend.

@@ -1,17 +1,17 @@
 ---
-id: pl.124.7163
-sigla: pl.124.institution
+id: pl.124.7163.la
+work: pl.124.7163
 title: "Institution"
-work: "Institution"
 creator: "Odo of Beauvais"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124–1128D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7163.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Institution
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Odo of Beauvais  
 **Series**: PL 124  
 **Columns**: 124–1128D  
-
 [124] {#pl.124.124}
 Institutio
 ODONIS INSTITUTIO DE REBUS S. PETRI CONGREGATIONI DESTINATIS Et de quinquagenario in ea numero canonicorum. (Apud Labb., Concil., tom. IX.)

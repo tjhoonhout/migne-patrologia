@@ -1,17 +1,17 @@
 ---
-id: pl.007.6739
-sigla: pl.7.appendix-ii
+id: pl.007.6739.la
+work: pl.007.6739
 title: "Appendix II"
-work: "Appendix II"
 creator: "Pope Marcellus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
+authority-type: father
+edition: "PL 7"
 columns: "7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6739.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Appendix II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.7.colN}"
 **Author**: Pope Marcellus  
 **Series**: PL 7  
 **Columns**: 7  
-
 [7] {#pl.7.7}
 Appendix II
 APPENDIX SECUNDA, AD SANCTUM MARCELLUM PAPAM.
@@ -55,5 +54,5 @@ Extra voluntatem propriam retrusi in monasteriis non teneantur.
 Illud autem statuendum esse censemus, ut si minori aetate filii monasterio oblati fuerint, vel sacram tonsuram vel velamina susceperint, dignum quidem duximus ut 15 anno a praelatis moniti, verbis inquirantur, utrum in ipso habitu permanere cupiant, aut non. Si vero permanere professi fuerint, ulterius poenitendi locum minime amplecti possunt. Si vero ad saecularem habitum reverti voluerint, redeundi licentia nullo modo denegetur: quia satis inutile est ut coacta servitia Domino praestentur.
 
 
-[7] {#pl.7.7}
+[7] {#pl.7.7.2}
 [Notae Severini Binii to columns 1091-1092] Ejus enim sedes, . . . . jubente Domino, translata est. Sicut Petrus, anno Christi 35, ad eos qui in Samaria verbum Dei receperant confirmandos mittitur, ita etiam, omnium apostolorum sententia, factum est ut idem apostolorum princeps ad principem totius Syriae civitatem atque metropolim, Antiochiam, anno Christi 39 ablegaretur. Hinc vero, designato, nondum autem instituto successore Evodio, Romam profectus, in urbem venit anno secundo Claudii, ibique 18 Januarii, anno Christi 45 et 2 Claudii adhuc durante, Romanam Ecclesiam erigens, una cum persona omne jus summi pontificii in eam transtulit. Supposita utraque. [Notae Severini Binii to columns 1093-1094] Constituerunt ut nulla synodus. Hoc loco beatus Marcellus scribit, apostolico canone statutum esse, ne praeter sententiam Romani pontificis ulla generalia concilia celebrentur. Eumdem renovavit concilium Nicaenum primum, ut testatur synodus Alexandrina in epistola synodica ad Felicem, et Julius primus in epistola ad orientales, qua hunc canonem allegans, ipsos reprehendit, quod sine suo consensu Antiochiae concilium celebrassent. Unde in concilio Chalcedonensi actione prima, Dioscorus Alexandrinus jubetur inter episcopos non sedere, eo quod sine auctoritate apostolicae sedis synodum facere ausus fuisset. Quod, inquit, nunquam licuit, nunquam factum est. Et merito. Legitimum enim aliter non est concilium, nisi quod in nomine, et auctoritate Christi congregatum est. Quod vero a Petro et Petri successoribus est indictum generale concilium, id ab eo convocatum est, qui habet auctoritatem congregandi, a Christo sibi concessam; secus quod a Romanis imperatoribus est indictum. Nam Petro ejusque successoribus, non Tiberio aut posteris imperatoribus dictum est, Pasce oves meas, Pasce agnos meos: verissimum est igitur illud Pelagii secundi in epist. I ad orientales: Generalium synodorum convocandi auctoritas apostolicae sedi, beat Petro singulari privilegio tradita est. Item illud Valentiniani imperatoris, qui, ut refert Sozom. lib. VI, cap. 7 cum ab episcopis rogaretur, ut permitteret iis concilium celebrare, respondit: Mihi, qui sum in sorte plebis, fas non est talia curiosius perscrutari: sacerdotes, quibus ista curae sunt, quocumque voluerint loco conveniant. Quod objiciunt adversarii, a Constantino Nicaenum, a Constantio Sardicense, a Theodosio seniore Constantinopolitanum, a Theodosio juniore Ephesinum, a Martiano imperatore Chalcedonense concilium convocatum aut indictum esse, infra suo loco diluemus. Vide Bell. lib. I de Concil., cap. 12 et 13. [Notae Severini Binii to columns 1095-1096] Epistola. Hanc epistolam anno 308, scriptam, additamentum aliquod extrinsecus accepisse, res scriptae hic parum sibi cohaerentes indicant Hac epistola Maxentium, perinde quasi homo prope christianus sit, a pontifice compellari, ne mireris: nam principio occupati imperii se Christianam religionem suscepturum simulavit, christianorumque animos beneficiis sibi devincire summo c natu laboravit, eo fine, ut occupatum imperium adversus Constantinum imperatorem, Christianis addictissimum, omni ex parte stabiliret. « Maxentius, » inquit Euseb. lib. VIII, cap. 26, « qui Romae tyrannidem occupare instituit, in ipso imperii sui ingressu fidem nostram se complecti, quo populo romano placeret, eumque blanditiis deliniret, et assentatione callide simulavit, et ea de re illis, qui ejus parebant imperio, in mandatis dedit, ut persecutionem contra Christianos remitterent: tantamque pietatis speciem prae se tulit, ut humanus et valde mansuetus prae illis qui imperium ante tenuissent cuique videretur. » Vide Baron. anno 308, num. 24. Anno 309, diebus 74 a morte S. Marcelli, quae contigit die 16 Januarii. [Notae Severini Binii to columns 1097-1098] Tu ergo qui nos suades. Causa ob quam Marcellus ad Maxentium scripsit, haec est: Cum hactenus omnibus et maxime Romae degentibus Christianis bene favisset, et aliquamdiu catholicae fidei sectatorem simulasset, Severi et Alexandri obitu, suum sibi imperium satis firmatum judicans, impietatem, quae intus latebat, prodidit, ac Marcellum Romae degentem blanditiis quibusdam a fide christiana ad cultum idolorum avocare conatur; quo eventu, patet supra in vita Marcelli. Synodum ergo. Haec verba sequentia, usque ad hunc locum, Haec vobis, a quibus nimis infeste persequimur, etc., aliunde addita et surreptitia esse videntur, ideo quod hac de re ad Maxentium nulla scribendi ratio aut occasio fuerit. Baron. praedicto loco. Dist. 96. Boni principis est. Quocirca id notandum paucos antehac fuisse summos pontitices qui haec non constituerint. Edictum imper. Valent. et Valentis, cap. 9, lib. VII hist. Tripartitae habet magni. Vide locum. [Notae Severini Binii to columns 1099-1100] Maxentio et Maximo viris clarissimis coss. Quod in fastis nullus consulatus Maxentii scriptus inveniatur, bellum civile inter imperatores conflatum potuit esse in causa; ut scilicet quisque trium imperatorum ex sententia consules sponte crearet, nec ea in re cum aliis consentiret. Nam supra apud auctorem libri pontificalis in vita Marcelli, sicut etiam infra in vita Melchiadis, mentio habetur expressa secundi et quarti consulatus Maxentii. Baron. praedicto loco. Jan. an. 309 postridie mortis aut sepulturae S. Marcelli. Auctor Glos. apud Gratian. tribuit Martino, cujus temporibus magis videtur convenire. 20, quaest. I. Illud autem statuendum. Palea citatur apud Gratian. et auct. glos., sed extat fere in omnibus vetustis sine Paleae nomine.

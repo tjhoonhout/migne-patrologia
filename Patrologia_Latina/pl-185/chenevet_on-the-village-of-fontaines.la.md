@@ -1,17 +1,17 @@
 ---
-id: pl.185.3565
-sigla: pl.185.on-the-village-of-fontaines
+id: pl.185.3565.la
+work: pl.185.3565
 title: "On the Village of Fontaines"
-work: "On the Village of Fontaines"
 creator: "Chenevet"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3565.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # On the Village of Fontaines
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Chenevet  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 De vico fontanarum
 NOTE SUR FONTAINES-LEZ-DIJON, PATRIE DE S. BERNARD: Sur le prieuré de Feuillans, établi autrefois dans le château de son père, et sur la chambre où il était né, devenue le sanctuaire de l' église des Feuillans.(Notice par l' abbé Chenevet, dans l' Alman. de la prov. de Bourg. Dijon, 1782, p. 233.-- Courtépée, Descript. du duché de Bourg., t. II, Dijon, 1777, p. 388.-- Sommaire de la vie de S. Bernard. Dijon, 1653.-- Archives de l' anc. Bourgogne et de la ville de Dijon. --Notice historique par C. X. Girault dans l' Annuaire hist. et stat. de la Côte-d' Or. Dijon, 1824.-- Descript. de la chapelle S. Bernard, rétablie à Fontaine, en août 1841, broch. in-8, par M. Caumont
@@ -101,19 +100,19 @@ SACELLVM BEATAE MARIAE DOMINAE GRATIARUM.
 SACELLVM S. BERNARDI PATRIS ET ECCLESIAE DOCTORIS.
 
 
-[1640A] {#pl.185.1640a}
+[1640A] {#pl.185.1640a.2}
 Et plus bas:
 
 
-[1639] {#pl.185.1639}
+[1639] {#pl.185.1639.2}
 AVE MARIS STELLA DEI MATER ALMA ATQ. SEMPER VIRGO. FELIX COELI PORTA.
 
 
-[1639A] {#pl.185.1639a}
+[1639A] {#pl.185.1639a.2}
 S. D. BERNARD. AD SOLV DOMESTICV POTENTEM MIRABILIV PRO REGIS. SALVTE ORAT ET IN COELV.
 
 
-[1640A] {#pl.185.1640a}
+[1640A] {#pl.185.1640a.3}
 Sur le derrière, à l' aspect du couchant, les inscriptions sont mutilées et illisibles.
 
 
@@ -200,5 +199,5 @@ Si l' on s' en rapportait à l' abbé De Mangin dans son Histoire Ecclésiastiqu
 Il faut se contenter de savoir que le sanctuaire est bien établi dans l' emplacement de la chambre où naquit saint Bernard; et que c' est à partir de 1689 qu' il reçut la forme que nous lui voyons aujourd' hui.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Arrondissement et canton nord de Dijon. Tescelin, surnommé Sorus, ou le Roux, le premier de ceux que l' on connaît avoir pris le titre de seigneur de Fontaines, était de la maison de Tonnerre, et Aleth était fille de Bernard, seigneur de Montbard. Plusieurs chartes des années 1104, 1106 et 1113, rapportées dans les preuves de l' Hist. des Ducs de Bourgogne, font tenir un rang distingué à Tescelin à la cour de ces princes. Tescelin et Aleth eurent de leur mariage six garçons, dont Gui, l' aîné, fut le seul qui s' établit. Il laissa une fille, mariée à Barthélemy de Sombernon, ce qui fit passer la seigneurie de Fontaines dans cette maison; et de là, successivement, par les femmes, dans celles de Saux, de Marey, de Cléron et de Damas. Ces différentes maisons possédèrent la seigneurie de Fontaines; mais divisée, suivant l' usage du temps, en plusieurs portions, dont les unes passèrent aux auteurs de Messieurs Bouhier, d' autres à la ville de Dijon, et la maison seigneuriale aux religieux Feuillans. A un petit quart de lieue de Dijon, un peu au delà de l' ancien couvent des Capucins, sur la rive gauche du torrent de Suzon, il y avait une petite église, nommée S. Martini Campaniensis, de campis, de campania, de prato, de pratis, et enfin S. Martin-des-Champs. Des 801 elle était déjà église paroissiale. Au Xe siècle il y avait une petite communauté de chanoines établis auprès de cette église de S. Martin, et, pour cette raison, on l' appelait Abbatiola S. Martini. Colonie de chanoines, sortie de l' abbaye de S. Etienne de Dijon, ils chantaient les heures canoniales, prêchaient et administraient les sacrements à S. Martin et à Fontaines. A la fin du XVIIe siècle ce n' était plus qu' une simple chapelle. Le curé de Fontaines, à la tête de ses paroissiens, y allait tous les ans, en procession, reconnaître la maternité de cette église, et y célébrer la messe le 11 novembre (V. Hist. de l' église abbatiale et collégiale de S. Etienne de Dijon. Dijon, 1696, in-fo p. 278) . Le 19 oct. 1415, les confrères de la confrérie établie à Fontaines-lez-Dijon, en l' honneur de Dieu, de la sainte Vierge et de S. Bernard, payèrent, au Duc de Bourgogne, 200 livres pour l' amortissement de 50 livres de rentes destinées à faire dire deux messes par semaine (V. Arch. de l' anc. Bourgogne ). Ce fut cette moitié qui passa à Marguerite Rollin, cousine de ce prélat, et, de suite en suité, à Marie Chambellan, femme de Gui de Rochefort, chancelier de France, à Joachim Humbert de Rochefort, à Guillaume de Damas, enfin à Joachim de Damas, seigneur de Rousset et de Communes. La ville de Dijon faisait, chaque année, une aumône de poisson aux Feuillans, le jour de la fête de S. Bernard (V. Arch. de la ville de Dijon. ). Ce baldaquin et ses colonnes sont aujourd' hui dans l' église cathédrale de Dijon. Le procèsverbal d' estimation ne parle pas de la statue de S. Bernard placée sous le baldaquin; ce détail est emprunté à la notice de M. Girault. Cette description est empruntée à la brochure de M. Caumont. Le P. Chiflet, S. Bern. genus illustre assertum. Divione, 1660, p. 602 et 603. V. Appendice, no 1. Hist. de la vie et des faits du B. François de Sales, par Charles Auguste de Sales. Liv. VI, p. 313. L' Esprit du B. François de Sales de M. J. P. Camus. (Ed. Depéry) tom. I, Paris 1840, p. LV. Les sainctes montagnes et collines d' Orval et de Clairvaux, par Messire F. André Valladier. Imprimé à Luxembourg, 1629, in-4o, p. 19. V. Archives de la Côte-d' Or. Descriptio itineris Cisterciensis. Lucernae, p. 101. On peut lire dans cet élégant et spirituel voyage, réimprimé ci-dessus dans la Patrologie, le récit des saintes joyes que l' auteur ressentit lorsqu' il fit son pieux pèlerinage à Fontaines. V. Archives de la Côte-d' Or. En 1740 les gros murs du château de saint Bernard étant fort endommagés par les intempéries des saisons, les Feuillans durent faire crépir les deux principales tours afin de prévenir leur ruine (V. Archives de la Côte-d' Or). Voyages de M. DUMONT en France, en Italie, en Allemagne, etc., tom. I. A la Haye, 1699, in-12, p. 76 (Lettre datée de Dijon en octobre 1689).--L' inscription placée sur la porte de la chambre où naquit saint Bernard était à peu près tirée du Cantdes Cantiques, III, 4. Tom. II. Paris, 1765, p. 117. Nouvelle description de la France. 3e éd. tom. IV. Paris, 1753, in-12, p. 30. Le grand dictionnaire géographique et critique, tom. III. A la Haye, 1726, in-fo, art. Fontaines. Dictionnaire universel géographique et historique, tom. II. Paris, 1708, in fo, art. Fontaines.

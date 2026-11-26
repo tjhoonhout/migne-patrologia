@@ -1,17 +1,17 @@
 ---
-id: pl.141.3876
-sigla: pl.141.charter-for-the-monastery-of-mouzon
+id: pl.141.3876.la
+work: pl.141.3876
 title: "Charter for the monastery of Mouzon"
-work: "Charter for the monastery of Mouzon"
 creator: "Ebalus of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1112B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3876.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Charter for the monastery of Mouzon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Ebalus of Reims  
 **Series**: PL 141  
 **Columns**: 141–1112B  
-
 [141] {#pl.141.141}
 Charta pro coenobio Mosomensis
 EBALI ARCHIEPISCOPI REMENSIS CHARTA PRO COENOBIO MOSOMENSIS. (Anno 1024)( Actes de la province ecclésiastique de Reims tom. II, pag. 7.)

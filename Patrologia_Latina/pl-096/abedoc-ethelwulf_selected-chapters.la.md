@@ -1,17 +1,17 @@
 ---
-id: pl.096.16
-sigla: pl.96.selected-chapters
+id: pl.096.16.la
+work: pl.096.16
 title: "Selected chapters"
-work: "Selected chapters"
 creator: "Abedoc; Ethelwulf"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/16.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Selected chapters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Abedoc; Ethelwulf  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Capitula selecta
 CAPITULA SELECTA EX ANTIQUA CANONUM COLLECTIONE FACTA IN HIBERNIA SAECULO CIRCITER VIII.(Ex Dacherii Spicilegio.)
@@ -1163,5 +1162,5 @@ CAP. II.-- De tarditate conductionum et ejus brevitate.
 Patricius (Opusc. S. Patricii, p. 49) : Non oportet judices tam veloces esse in judicio; donec sciant quod probum fiat; quia dictum est: Noli judex esse cito (Eccli. VII, 6) . Isaias e contra - Vae mihi qui tacui (Isai. VI, 5) .
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Collectoris vero illius nomen haud obscure indicare videtur amanuensis in fine codicis, ad hunc modum. Ardeboc clericus ipse has Collectiones conscripsi laciniosae conscriptionis, Haelhucar abbate dispensante, quae de sanctis Scripturis, vel divinis fontibus hic in hoc codice glomeratae sunt: sive etiam decreta quae sancti Patres et synodi in diversis gentibus vel linguis construxerunt. Acherius legere jubet, digerens. Hic quiddam inversum esse perspicue patet; nec enim unquam accidit ut vulgo existimaretur, Christum anno aetatis vel trigesimo, vel quadragesimo, vel etiam quinquagesimo praedicare orsum esse. Quamobrem ita mihi primitus videtur scriptum: Presbyter trigesimo efficiatur, quia in ea aetate Ch. pr. ors. e. Episcopus vel . . . . quinquagesimo, sacerdos. Nempe in libro canonum quem Usserius in bibliotheca Cottoniana se vidisse testatur Britann. Antiquit. pag. 557. Hujusce libri canonum auctorem Gildam vulgo Sapientem sive Badonicum appellatum censent scriptores eruditiores. Illos porro canones edidisse videtur Gildas ab Americo rege rogatus ut Ecclesiasticum ordinem in suo regno (Hiberniae) restauraret, sicut in ejus Vita refertur n. 11, inter Acta sanctorum ord. sancti Benedicti primi saeculi, pag. 142 et alibi. An plures exstiterint Gildae, quod volunt nonnulli, non est hic discutiendi locus. Hujus capitis. ait Acherius, pars prima concinit cum canone 23 concilii Antiocheni. Posterior vero mendo non caret, sicque restitui potest ex ipsomet canone: « Servetur autem ritus ecclesiasticus, qui continet non aliter debere fieri quam synodo et judicio episcoporum, qui post defuncti dormitionem potestatem habent dignum provehendi. » Haec autem emendatio, an aliis placeat, nescio; mihi, ut ingenue fatear, non placet. Nam hoc capite duo conferri canones videntur a se invicem ita discrepantes, ut aliqua tamen ratione conciliari queant; ac priori quidem, qui generalior est, episcopis successorem sibi eligere, interdicitur, altero vero permittitur cum consensu synodi, hoc est episcoporum ejusdem provinciae, et ex regionis ipsius, hoc est plebis sententia eligere; ita ut non ipse solus eligere videatur, sed cum iis omnibus qui potestatem eligendi habent. Caput hoc sic restitui oportere censet Acherius ex cap. 17 concilii Carthaginensis quarti: Diaconus ita se presbyteri, ut episcopi ministrum noverit: verum emendatio hujusmodi longius accersita esse videtur, nec satis iis quae leguntur convenire. Idem Acherius monet ad capita duo proxime sequentia legendum esse idem concilium Carthaginense IV, capp. 38 et 40. Acherius cum videret locum hunc corruptum esse, restitui sic posse conjecit, ut qui in peregrinationem exierint, isti . . . . abbatis teneantur. Adjecitque: Parti alteri adversantur concilium Nicaenum c. 10; Carthagin. IV, c. 68; Toletanum I, cap. 4-13, et alia. Forte synodus illa Hibernensis id indulget servandi alicujus discriminis causa poenitentes inter et caeteros qui promovebuntur, statuens ut post poenitentiam consecrentur per manus impositionem, et in silentio ministrent. An nullas novi . . . . inveniant? Acherius monet Novatiani loco legendum esse Tatianus, quia Augustinus ait lib. de Haeres., cap. 25, Tatianos sive Encraticos carnibus vesci non licere, imo esse abominabiles asseruisse. De hoc capite nonnihil reperies tomo I Conc. Angl., p. 54. Duplex haec restitutio, ait Acherius, videtur aliena a sententia Gregorii Magni in Responsis ad interrog. Augustini: « Absit ut Ecclesia augmento recipiat quod de terrenis rebus videtur amittere, et lucra de vanis quaerat. » Et tomo I Concil. Angl., ubi canon iste refertur, ne verbum quidem de ipsa restitutione. Forte habuerint partem, ait Acherius; mihi longe aliter videtur, nam hoc loco lego, et si Ecclesiam habuerint paternam. Hoc loco non redundat, ut Acherius monet. Idem addit: Quod hic de pretio sepulcri statuitur, damnant concil. Oenhamense, can. 12, et Leges Eccles. Canuti regis, cap. 20. Damnant quoque Gregorius Magnus, lib. VII, epist. 55, ind. 2; concil. Meldense, can. 63; Triburiense, can. 16; Claromontanum sub Urbano II, can. 8: Romanum sub Alexandro III, can. 7; item Lateranense sub Innocentio III, can. 66. Acherius conjicit legi oportere solutionem. Vox addita. Scil. Testamento. Statim ubi de vendentis legitur, Acherius vult legi de venditis; mihi videtur quiddam alterius generis latere. Si quidem Acherio credas, hic addendum est constitui, vel aliud quiddam ejusmodi: verum longe aliter sentio; non enim ea mens est synodi Hibernensis principem aliquem esse oportere, sed si sit aliquis, eum oportere esse ejusmodi, ut, etc. Nonnihil deesse hoc loco quis non videt? Lego, qui nostris principibus. In codice sancti Germani additur: et aliam partem patri et matri tantum dabit. Acherius hunc locum sic emendari oportere conjecit: Nemo ausus fuerit, nec libertatem . . . . . permissione habeat. Baluzius recte monuit legendum, quamlibet vita. Acherius hoc etiam observavit, canonem hunc esse XIX concilii Agathensis, in quo pro duodecimum, legitur quadragesimum, quod quidem ratio ipsa suadet esse reponendum. Hic, ait Acherius, intelliguntur quadraginta dies ante Christi nativitatem, item 40 ante Pascha, et 40 post Pentecosten: quarum quidem Quadragesimarum trium meminit Capitulare Caroli Mag. 184, lib. VI. Acherius emendat corruptoris. An, potius quam veritati, ut placuit Acherio? In hoc caput vide synodum sancti Patricii, et Bedam lib. III Histor. Angl., cap. 25, ac lib. V, cap. 22. Pilacem Acherius accipit pro fele. An Gallinarium, ut conjicit Acherius? Mihi quidem non ita videtur, sed siccatorium accipio pro curte. Quae sint tria carnium genera didicerat Acherius ex capp. 8 et 9, quae idcirco omittere non debuit Ea sunt piscium, avium ac ferarum

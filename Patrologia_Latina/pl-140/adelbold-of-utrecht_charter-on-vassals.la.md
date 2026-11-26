@@ -1,17 +1,17 @@
 ---
-id: pl.140.64
-sigla: pl.140.charter-on-vassals
+id: pl.140.64.la
+work: pl.140.64
 title: "Charter on vassals"
-work: "Charter on vassals"
 creator: "Adelbold of Utrecht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140–1110C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/64.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Charter on vassals
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Adelbold of Utrecht  
 **Series**: PL 140  
 **Columns**: 140–1110C  
-
 [140] {#pl.140.140}
 Charta de vassis
 ADELBOLDI CHARTA DE VASSIS SIVE FIDE ADDICTIS ECCLESIAE ET EPISCOPO TRAJECTENSI.(Heda, Chronicon Ultraject., p. 282.)

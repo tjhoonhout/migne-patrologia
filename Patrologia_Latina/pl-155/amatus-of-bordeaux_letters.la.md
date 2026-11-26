@@ -1,17 +1,17 @@
 ---
-id: pl.155.311
-sigla: pl.155.letters
+id: pl.155.311.la
+work: pl.155.311
 title: "Letters"
-work: "Letters"
 creator: "Amatus of Bordeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1642C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/311.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Amatus of Bordeaux  
 **Series**: PL 155  
 **Columns**: 155–1642C  
-
 [155] {#pl.155.155}
 Epistolae
 AMATI BURDEGALENSIS ARCHIEPISCOPI EPISTOLAE

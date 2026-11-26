@@ -1,17 +1,17 @@
 ---
-id: pl.087.718
-sigla: pl.87.admonition-to-the-reader-on-the-remaining-poems-of-saint-eug
+id: pl.087.718.la
+work: pl.087.718
 title: "Admonition to the Reader on the Remaining Poems of Saint Eugenius"
-work: "Admonition to the Reader on the Remaining Poems of Saint Eugenius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/718.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Admonition to the Reader on the Remaining Poems of Saint Eugenius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Admonitio
 Lectori admonitio.

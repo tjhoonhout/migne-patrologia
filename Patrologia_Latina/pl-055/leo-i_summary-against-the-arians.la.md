@@ -1,17 +1,17 @@
 ---
-id: pl.055.6349
-sigla: pl.55.summary-against-the-arians
+id: pl.055.6349.la
+work: pl.055.6349
 title: "Summary against the Arians"
-work: "Summary against the Arians"
 creator: "Leo I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6349.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # Summary against the Arians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Leo I  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 Breviarum adversus Arianos
 BREVIARUM ADVERSUS ARIANOS.

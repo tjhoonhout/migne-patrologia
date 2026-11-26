@@ -1,17 +1,17 @@
 ---
-id: pl.196.8130
-sigla: pl.196.notice-on-hugh-of-champfleury
+id: pl.196.8130.la
+work: pl.196.8130
 title: "Notice on Hugh of Champfleury"
-work: "Notice on Hugh of Champfleury"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8130.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Notice on Hugh of Champfleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notitia
 NOTITIA( Gall. Christ nov., t. IX, col. 361.)

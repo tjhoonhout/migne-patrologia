@@ -1,17 +1,17 @@
 ---
-id: pl.150.8887
-sigla: pl.150.history-of-the-monastery-of-chiusa
+id: pl.150.8887.la
+work: pl.150.8887
 title: "History of the Monastery of Chiusa"
-work: "History of the Monastery of Chiusa"
 creator: "William of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1459A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8887.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # History of the Monastery of Chiusa
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: William of Cluny  
 **Series**: PL 150  
 **Columns**: 150–1459A  
-
 [150] {#pl.150.150}
 Historia Clusiensis Monasterii
 HISTORIA CLUSIENSIS MONASTERII (FRAGMENTA) AUCTORE WILLELMO MONACHO.MABILL., Annal. Bened. III, 712.

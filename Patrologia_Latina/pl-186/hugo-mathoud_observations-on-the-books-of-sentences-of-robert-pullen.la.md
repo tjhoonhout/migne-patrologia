@@ -1,17 +1,17 @@
 ---
-id: pl.186.6833
-sigla: pl.186.observations-on-the-books-of-sentences-of-robert-pullen
+id: pl.186.6833.la
+work: pl.186.6833
 title: "Observations on the Books of Sentences of Robert Pullen"
-work: "Observations on the Books of Sentences of Robert Pullen"
 creator: "Hugo Mathoud"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6833.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Observations on the Books of Sentences of Robert Pullen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Hugo Mathoud  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Observationes ad libros sententiarum Roberti Pulli
 289-291 D. HUGONIS MATHOUD MONACHI BENEDICTINI, CONGREGATIONIS S. MAURI, OBSERVATIONES AD LIBROS SENTENTIARUM ROBERTI PULLI.
@@ -469,14 +468,14 @@ AD LIBRUM TERTIUM.
 CAPUT III.
 
 
-[1033D] {#pl.186.1033d}
+[1033D] {#pl.186.1033d.2}
 Sed dices, utique reus non est circumcisionis futurae, sed praevaricationis antiquae; et quoniam non accepit remedium, nec evadet cruciatum
 Hic lapis offensionis in quem impegit Magister, IV, dist. 1, § ultimo, ea ratiocinatione, Bedaeque testimonio perperam intellecto, convictus, ut assereret aut praeveniendum circumcisionis octavum diem in infantibus desperatae valetudinis, aut incircumcisos morientes damnari. Cujus sententiam a schola Parisiensi rejectam, damnat hic etiam Pullus, et egregie Hugo monachus Victorinus, lib I De sacram., part. XII, cap. 2.
 
 ### CAPUT IX.
 
 
-[1034D] {#pl.186.1034d}
+[1034D] {#pl.186.1034d.2}
 CAPUT IX.
 Ergo dum sanguis tibi infunditur de calice, memineris pro te sanguinem Christum fudisse. Illum spectasse locum videtur quem ex libro sententiarum Prosperi laudat Gratianus De consecrat., dist. 2, cap.: Cum frangitur: Cum sanguis de calice in ora fidelium funditur, quid aliud quam Dominici corporis in cruce immolatio, ejusque sanguinis de latere effusio designatur? Cui affine est Gregorianum illud homil. 22 in Evang.: Pro nobis iterum in hoc mysterio moritur; ejus quippe ibi corpus sumitur; ejus caro in populi salutem palitur, ejus sanguis non jam in manus infidelium, sed in ora fidelium funditur. V. eumdem Greg., IV, Dialog., cap. 58.
 
@@ -1506,7 +1505,7 @@ Est ergo satisfactio quaedam, quam cujuslibet natura tolerare fere valeat, asper
 383 At expetitae flagellationis, aut sponte saltem subitae praxim (quam hic commendat auctor) temporibus Damiani coepisse, vel, ut diximus, circa annum 980 hinc conjicimus (praeter allatam supra Florentinorum querelam in Damianum), quod ante hanc epochen nulla aut saltem perpauca suppetant illius exempla apud ecclesiasticos auctores; postea vero non apud monachos solum frequens fuerit hic disciplinarum usus, sed etiam saecularium plurimis gratus admodum exstiterit, non privatim modo, sed et in ipsis urbium compitis, dum sinceri doloris et compunctionis stimulus ad id impelleret poenitentes: quod aevo maxime S. Vincentii Dominicani legimus factitatum. In quo vigebant celebres illae flagellantium se phalanges, quibus favere videbatur eximius ille concionator, ut colligi videtur ex postremis verbis Joannis Gersonis in tractatu quem edidit Constantiae De secta se flagellantium; vel saltem quos efficaciter non reprobabat, ut ipse Gerson loquitur in epistola ad eum directa.
 
 
-[1102B] {#pl.186.1102b}
+[1102B] {#pl.186.1102b.2}
 Quia tamen vel occasione illius publicae flagellationis, vel aliunde potius, in eam sectam irrepserant plura quae merito repudiaverit Ecclesia, non diu progredi permissa est; si tamen constet inter sic damnatos recenseri debere eos qui sub D. Vincentio illi publicae flagellationi sese libere supponebant; quod credibile non esse, multis conjiciet lector ex iis quae habet Surius in ejus Vita. Hinc tamen factum est, ut in hujuscemodi populares disciplinas paulo durius inveheretur praedictus Parisiensis cancellarius qui tum agebat Constantiae, ubi peculiarem hac de re tractatum edidit, ut jam diximus, in quo praeter alia quam plurima, sic habet: « Formidandum istic est, ne apud personas clericales et in locis sacris causet haec pollutio sanguinis, vel excommunicationem, vel irregularitatem, vel contaminationem et profanationem in eisdem locis sacris. Lex Christi prohibet sollicite poenitentias publicas dandas esse clericis, sacerdotibus et praelatis, propter reverentiam status clericalis: quanto minus debent tales personae suscipere poenitentias hujusmodi publicas, sicut sunt, ut fertur, multi de numero se flagellantium, qui licet videantur celare se, tamen satis cognoscuntur. Similiter diceretur de personis insignibus in utroque sexu, de servanda insuper verecundia juvencularum et juvenum illic se denudantium, et de non infringenda gravitate virorum, vel auctoritate minuenda parentum. »
 
 
@@ -1903,7 +1902,7 @@ Paulo liberalior hac in re fuit Hugonis (qui supra) sententia lib. II De sacrame
 Ergone vulgi decretum hujus rei consideratione confirmatur; scilicet panem benedictum die Dominica libantibus; vel praeoccupatis herbam saltem quasi eucharistiam sumentibus, idem valere et pro eucharistia esse?
 
 
-[1130C] {#pl.186.1130c}
+[1130C] {#pl.186.1130c.2}
 An quidam delusi, falso crediderint aliquando panem benedictum (cujus apud nos frequens sumptio) eadem gratiae munera conferre sumentibus, quae rite dispositis largitur eucharistia, non usquequaque nobis compertum. Plerumque tamen eucharistiae loco tribui solitum, et etiam Catechumenis in baptismo, et ante, in signum unionis et pacis, plurima prostant exempla apud veteres. Hincque panem illum benedictum, nonnunquam sacramentum dici, videas apud Innocentium epist. I, c. 5. et apud August., lib. II De peccat. merit. et remiss., cap. 26, ubi de catechumenis loquens ait: Quod accipiunt, quamvis non sit corpus Christi, sanctum est tamen, et sanctius quam cibi quibus alimur, quoniam sacramentum est. Quos tamen communes cibos etiam sanctificari, probat ibidem ex Apostolo, innuens majorem ideo sanctificationem inesse pani benedicto, et exinde sacramentum dici, quia sacrae rei signum erat, id est catholicae unionis et benevolentiae, qua suos catechumenos ante baptismum prosequebatur Ecclesia.
 
 
@@ -2186,5 +2185,5 @@ Minime videtur absonum in judicio quoque culpas sanctorum intelligendas. Offendi
 Sed jam plus satis, mihi praesertim, cui semper fastidio fuere non superflua solum, sed et ea quae in hoc scribendi genere paulo liberalius offeruntur. Plura tamen desiderabunt alii, tam qui prolixiora cupiunt, quam qui paucioribus delectantur; sed exiles ingenii partus ignoscent, cum sterilem causam agnoverint. Et ne sit a me impune peccatum, in calami vitia primus desaevio. Caetera in praevaricantis preli secundarios ausus facile rejicient, qui curas, labores, fastidia quae typographia secum invehit, experiuntur. Si quos praeterea caecutientis ingenii naevos lector adverterit, qui 433 sanioris doctrinae officiant decori, suo pumice tergat obnixe precamur, et ut dignos obelo, jam hic improbamus, omnia sincere submittentes doctorum censurae, ac judicio sanctae matris Ecclesiae apostolicae et Romanae.
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 Sic mihi videtur legendum « quod sicut justum est aliud bonum, sed rationabile, » etc V. August., lib. LXXXIII, qu. LVI et IV de Trin., c. 5. Hom. 12. in Matth. operis imperfecti non longe a fine. Fort. in sinu Abrahae, vel in inferno. [ Vir mundus, id est fidelis laicus. ] Fort. scuticatus, a scutica, Gallice escourgée. Auctor Triumphi a Kempis, art. 10, § 2. Libro II Hist. Tripart., c. 11 et seqq. Pag. 138, lin. 18 Triumphi Kemp. In Lausiaca, c. 38. Ecclesias ingrediantur almutias vel birreta tenentes in capite. Conc. Basil, sess. 21. Sed melius subpelliceum, ut adnotat Andreas Du Saussay infra citandus. Superior habitus clericorum regularium ex Gabriele Pennoto et aliis, ut supra. Lib. III. c. 14. Ex cod. ms. Corb. exstat in bibliothec. S. Germani a Pratis. Id est, aquae cum vino mistio. Loquitur de Bohemis. Vivebat adhuc Uldaricus ineunte saeculo XII. Loquitur forte de nondum sacris initiato, sed tantum subdiaconi vices agente, cui sacrae supellectilis tactus non aquae infusio permitti solet. Exstabat adhuc Cluniaci, cum vix decennis ibi degerem, monachus, anno scilicet 1632. Mira, circa res divisas, circumspectio. Ante et retro id est reverentia ut videre est in Decretis Lanfranci, et in Consuetudinibus Cluniacensibus.

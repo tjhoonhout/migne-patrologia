@@ -1,17 +1,17 @@
 ---
-id: pl.173.5926
-sigla: pl.173.epistle
+id: pl.173.5926.la
+work: pl.173.5926
 title: "Epistle"
-work: "Epistle"
 creator: "Hugh of Sens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173–1427D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5926.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Hugh of Sens  
 **Series**: PL 173  
 **Columns**: 173–1427D  
-
 [173] {#pl.173.173}
 Epistola
 HUGONIS DE DOCIACO SENONENSIS ARCHIEPISCOPI EPISTOLA AD B. DECANUM ET CAETEROS PARISIENSIS ECCLESIAE CANONICOS, CONSOLATORIA SUPER MORTE PARISIENSIS EPISCOPI.(DUCHESNE, Script. Rer. Franc., t. IV, p. 446.)

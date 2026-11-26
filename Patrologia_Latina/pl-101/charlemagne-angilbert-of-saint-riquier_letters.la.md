@@ -1,17 +1,17 @@
 ---
-id: pl.101.3494
-sigla: pl.101.letters
+id: pl.101.3494.la
+work: pl.101.3494
 title: "Letters"
-work: "Letters"
 creator: "Charlemagne; Angilbert of Saint-Riquier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3494.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Charlemagne; Angilbert of Saint-Riquier  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Epistolae
 APPENDIX PRIMA. EPISTOLAE.
@@ -147,5 +146,5 @@ III. Concedit et confirmat monasterio S. Martini rebusque et hominibus illius pr
 (Vide ibid., col. 990.)
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Quae sit haec ecclesia S. Pauli, et quodnam monasterium S. Stephani, in quibus hic episcopus [Arno] ab apostolico ad intercessionem Pippini et placitum regis Caroli investitus est, ignoramus, nec de reliquis circumstantiis, quae in hac epistola attinguntur, quidpiam certi habemus. Forte haec intelligenda de reversione Caroli Magni ab expeditione Saxonica; de qua etiam Alcuinus instrui optabat epist. 67. Inter epistolas Alcuini editionis Quercetani 109. Vid. epist. 81 Caroli ad Alcuinum tom. C, col. 263. Vide epistolam Alcuini, quae in hac editione est 80, tom. C, col. 259. Verum non illa est, quam scriptor iste imitatur; sed altera quam Carolus Magnus de eadem quaestione scripsit responsoriam ad Alcuinum, num. 81, ut utramque comparanti patebit.

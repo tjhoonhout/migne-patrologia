@@ -1,17 +1,17 @@
 ---
-id: pl.095.2356
-sigla: pl.95.life-and-miracles-of-st-arnulf
+id: pl.095.2356.la
+work: pl.095.2356
 title: "Life and Miracles of St. Arnulf"
-work: "Life and Miracles of St. Arnulf"
 creator: "Uncertain author (Paul the Deacon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2356.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Life and Miracles of St. Arnulf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author (Paul the Deacon?)  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Vita et miracula S. Arnolfi
 S. ARNOLFI EPISCOPI VITA ET MIRACULA SECUNDUM SURIUM A PAULO DIACONO SCRIPTA(Ex Ven. Bedae Opp. Coloniae Edit.)

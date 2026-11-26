@@ -1,17 +1,17 @@
 ---
-id: pl.032.2839
-sigla: pl.32.rule
+id: pl.032.2839.la
+work: pl.032.2839
 title: "Rule"
-work: "Rule"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2839.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Rule
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Regula
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI REGULA AD SERVOS DEI.
@@ -98,5 +97,5 @@ De regulae liberali observantia et frequenti lectione.
 12. Donet Dominus ut observetis haec omnia cum dilectione 27 , tanquam spiritualis pulchritudinis amatores, et bono Christi odore de bona conversatione fragrantes, non sicut servi sub lege, sed sicut liberi sub gratia constituti. Ut autem vos in hoc libello tanquam in speculo possitis inspicere, ne per oblivionem aliquid negligatis, semel in septimana vobis legatur. Et ubi vos inveneritis ea quae scripta sunt facientes, agite gratias Domino bonorum omnium largitori: ubi autem sibi quicumque vestrum videt aliquid deesse, doleat de praeterito, caveat de futuro, orans ut et debitum dimittatur, et in tentationem non inducatur. Amen.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Collata est (haec Regula) cum antiquissimo Regularum codice Corbeiensi qui annos praefert plusquam mille, cum Mss. Sorbonico, Thuaneo, Albinensi, Michaelino, Medardensi, Victorino, Germanensibus tribus, Vaticanis duobus, lectionibus codicis Gemblacensis apud Lov. cum epistola 211; cumque editionibus Am. Er. Lov. et Desnosiana. Comparavimus praeterea eas omnes editiones initio Retractationum et Confessionum me moratas. [M.] Praemissum exordiolum Augustini non esse observant Vindingus et Stellartius: assumptum fuit ex Regula secunda, quam infra in appendice habes. Editi, in domo Domini. At a Mss. et ab epistola 211 abest vox, Domini. Mss. Alb. et Sorb. omittunt, a praeposito vestro. Alii tres substituunt, a seniore vestro. Mss. tres hic, et fere omnes in epistola 211, habent, ac nunc non ideo. In Corb. Cd. et aliquot aliis, necnon in epist. 211, et terrena bona non quaerant. Mss. novem, legistis. In codice Albinensi et Michaelino omittitur, prandii; quae vox in caeteris habetur, et significat indultam imbecillibus refectionem alteram, ut in Gallicis observationibus monet R. P. Stephanus Rabache, Augustinianorum in Gallia reformator. Quippe semel tantum quotidie sub noctem corpus reficere, erat antiquis usitatissimum; ex libro de Moribus Ecclesiae Catholicae, cap. 33. Epist. 211, percipiant Dei verbum. Hanc vocem in Edd. plerisque omissam restituimus ex Corb. Ms.; imo prae nobis restituit Desnosius: habetur etiam in epistola 211. Ita Mss. At epist. 211: Nec illae debent conturbari, quod eas vident amplius. Libri quamplures: Nec cibi eos teneat voluptas jam vegetatos, quos necessitas levarat infirmos. Sed concinnior est Corbeiensis Ms. lectio hic restituta, eaque confirmatur ex epistola 211.--Notandum epistolam 211 ferre vocem, voluntas, loco vocis, voluptas. [M.] In epistola 211 quaedam hic interseruntur feminis, non viris convenienta, scilicet: « Nec sint vobis tam tenera capitum tegmina, ut retiola subter appareant, » etc. Ita Lov. et Ms. Corb. aliique nonnulli. At Er. et quinque Mss.: Nec solo tacito affectu, sed affectu quoque et aspectu appetitur et appetit concupiscentia feminarum. Desnosius: Nec solo tacito affectu, sed aspectu quoque. Denique epistola 211 habet: Nec solo tactu, sed affectu quoque et aspectu appetitur et appetit femina; ubi Vindingus in virorum regula legi vellet, et appetit aliquis. Porro Tarnatensis regula huncce locum sic permutat: Sed aspectu quoque concupiscentia incurritur feminarum. Edélugma Kuriô stêridzôn ophtalmon. Tres Mss., seniori; ac paulo post iidem cum alio codice, secundum fratrum vel etiam abbatis ad cujus. Codices plerique habent: Ab aliquo litteras vel quodlibet munus accipiat. Quem locum ad Corbeiensis Ms. fidem correximus, secuti etiam hac in re conjecturam Stellartii et Vindingi, qui de munusculis amatoriis id praecipi arbitrantur; adeoque ut in feminarum regula legitur, ab aliquo, sic legendum hic esse, ab aliqua. Paulo post ad haec verba, vel praepositi, additur in epist. 211, vel etiam episcopi; quod ab omnibus exemplaribus regulae viris aptatae abest. Editi, in unum fiant. At Mss. potiores habent, in commune. Ita etiam epist. 211, in qua paulo ante, ad verbum operatur, haec subjuncta sunt: Sive unde induatur, sive ubi jaceat, sive unde cingatur, vel operiatur; vel caput contegat. Isthaec sententia, Quod si aliquis rem, etc.; abest a Coribeiensi et ab aliis plerisque Mss. In epistola 211 sic habetur: Lavacrum etiam corporum ususque balnearum non sit assiduus; sed eo quo solet intervallo temporis tribuatur, hoc est semel in mense. Cujus autem infirmitatis necessitas cogit lavandum corpus, non longius differatur. Fiat sine murmure. Quatuor Mss.: Nec qui habet alicubi eundi necessitatem, cum quibus ipse voluerit, sed cum quibus senior jusserit, ire debet. Editi, tardius inclinatur. At Ms. Corb. aliique, difficilius. Corbeiensis vetus codex: Obediatur honore servato, ne in illo offendatur Deus Ita etiam alii quatuor, qui prosequuntur, multo magis abbati. Lov., metuendus imponat. Sed omnino exigunt verba subsequentia ut hic legatur, metuens imponat, sicuti ferunt Mss. quatuor. Quatuor Mss., tamen plus eum a vobis amari convenit, quam timeri, semper cogitantem. Porro verior est lectio vulgata, quam S. Benedictus in Reg. cap. 64, sic reddit: Studeat plus amari quem timeri. Sic Ms. Corb. aliique tres. At in editis deest, cum dilectione.

@@ -1,17 +1,17 @@
 ---
-id: pl.040.2100
-sigla: pl.40.on-the-twelve-degrees-of-abuses
+id: pl.040.2100.la
+work: pl.040.2100
 title: "On the Twelve Degrees of Abuses"
-work: "On the Twelve Degrees of Abuses"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2100.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Twelve Degrees of Abuses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De XII gradibus abusionum
 DE DUODECIM ABUSIONUM GRADIBUS LIBER UNUS.
@@ -100,5 +99,5 @@ GRADUS XII. Populus sine lege.
 Duodecimus abusionis gradus est, populus sine lege: qui dum Dei dicta, et legum scita contemnit, per diversas errorum vias praevaricationis laqueum incurrit. De quibus viis sub persona praevaricatoris populi humanum genus propheta ita deplangit: Nos autem sicut oves erravimus, unusquisque in viam suam declinavit (Isai. LIII, 6) : de quibus viis etiam Sapientia loquitur per Salomonem, Multae viae videntur hominibus rectae, et novissima earum deducunt ad mortem (Prov. XIV, 12) . Quae utique multae perditionis viae tunc inceduntur, cum una regalis via, lex Dei videlicet, quae neque ad dexteram neque ad sinistram declinat, per negligentiam deseritur. De qua via Dominus Jesus Christus, qui est finis legis ad justitiam omni credenti (Rom. X, 4) , denuntiat: Ego sum via, veritas et vita. Nemo venit ad Patrem nisi per me (Joan. XIV, 6) . Ad quam viam omnes homines communiter invitat dicens: Venite ad me, omnes qui laboratis et onerati estis, et ego vos reficiam (Matth. XI, 28) . Quia non est personarum acceptio apud Deum (Rom. II, 11) : ubi non est Judaeus et Graecus, masculus et femina, servus et liber, Barbarus et Scytha; sed omnia in omnibus Christus: omnes enim unum sunt in Christo Jesu (Galat. III, 28) . Dum ergo Christus finis est legis (Rom. X, 4) , qui sine lege sunt, sine Christo fiunt: igitur populus sine lege, populus sine Christo est. Abusivum ergo est in temporibus Evangelii populum sine lege fieri, quando Apostolis in cunctas gentes licentia praedicationis data est (Matth. XXVIII, 19) , quando tonitruum Evangelii per cunctas saeculi partes intonuit; quando gentes quae non sectabantur justitiam, apprehenderunt justitiam (Rom. IX, 30) ; quando qui longe fuerant, facti sunt prope in sanguine Christi (Ephes. II, 13) ; qui aliquando non populus, nunc autem populus Dei in Christo (Rom. IX, 25) : quando est tempus acceptabile et dies salutis (II Cor. VI, 2) et tempora refrigerii in conspectu Altissimi; quando unaquaeque gens habet testem resurrectionis, quando ipse Dominus protestatur, Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi (Matth. XXVIII, 20) . Non fiamus ergo sine Christo in hoc tempore transitorio; ne sine nobis Christus esse incipiat in futuro.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Hic addunt editi, morum. Corb. Ms., largitoris. Ms. Corbeiensis, futurae aditus prosperitatis. Apud Cyprianum, futura habitatio prospere. Apud Cypr., aliis ministerium imperabit. Forte, sufficit. Apud Cyprianum, purgat. In Ms. Corb., oppurgat. Alias, debilium. Alias, erigatur gloria. Editi, et interim a regni, etc. Ms. Corb., ab intimis regni, etc. Jonas Aurel. totum hunc Gradum tanquam ex Cypriano inserens, de Institutione regia, cap. 3, legit, ne iniqui. Alias, aeris et hemisphaeria turbat terrarum, etc. Ms. Corb., muti. Apud Cyp., multi.

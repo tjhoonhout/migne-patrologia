@@ -1,17 +1,17 @@
 ---
-id: pl.190.196
-sigla: pl.190.letters
+id: pl.190.196.la
+work: pl.190.196
 title: "Letters"
-work: "Letters"
 creator: "Alain of Tewkesbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/196.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Alain of Tewkesbury  
 **Series**: PL 190  
 **Columns**: 190  
-
 [190] {#pl.190.190}
 Epistolae
 ALANI PRIORIS CANTUARIENSIS POSTEA ABBATIS TEWKESBERIENSIS EPISTOLAE.
@@ -165,5 +164,5 @@ Innotuit nobis vestrae placuisse paternitati talem in cellerarii officium subrog
 Hucusque dedi omnia quae in codice C. C. C. Cantab. inveniuntur, octodecim paginis comprehensa. Utrum plura olim fuerint folia in isto codice quibus aliae epistolae Alani continerentur, difficile est dictu.
 
 
-[190] {#pl.190.190}
+[190] {#pl.190.190.2}
 In margine codicis C.C.C. adnotatum est: « Sequens annus erat 1182: sed translatus non est usque ad annum Domini 1208 per Stephanum Langton. » In transcripto ejusdem codicis, quod fecit James, [Bodl. James 17, p. 134] habetur adnotatio haec: « Hic annus, inquit nota marginis, erat 1182, sed translatus non est usque ad annum Domini 1208, per Stephanum Langton. De festivitate autem ejus sic Giraldus in Vita Baldewini, ad quem etiam super translatione Thomae scribunt iidem prior et conventus. Cum, inquit, festo Beati Thomae primo quod apud Cantuariam publice celebratum fuerat, biennio videlicet post martyrium jam elapso, cui et Deo dante intereram, multi barones regni illuc pia devotione confluxissent, in audientia communi, cum post prandium in cameram intrassent, conquestus est archiepiscopus de publicae potestatis officialibus et ministris sibi et suis contra Ecclesiae suae dignitatem nimis praeter solitum nuper injuriantibus, dicens et jurans se nullatenus haec passurum, manum quoque ad caput extendens, se prius hoc gladiis exposituram, quam hoc pateretur juramento firmavit. Respondens autem vir nobilis et magnanimus, qui cum aliis advenerat, Hugo de Laci. Non oportet, inquit, o archiepiscope, quod caput ad hoc vel etiam pedem ponatis; secure jus vestrum tueri et ecclesiasticam justitiam exercere potestis: tantum operatus est Deus pro martyre sancto decessore vestro, quod non inveniret rex ribaldum aliquem in terra sua, etiam si vellet, qui ausus esset in vos manum extendere. Finitum est bellum: manutenete si vultis, quod martyr evicit. »

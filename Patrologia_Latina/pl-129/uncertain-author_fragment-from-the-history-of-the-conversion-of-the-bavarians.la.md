@@ -1,17 +1,17 @@
 ---
-id: pl.129.1189
-sigla: pl.129.fragment-from-the-history-of-the-conversion-of-the-bavarians
+id: pl.129.1189.la
+work: pl.129.1189
 title: "Fragment from the History of the Conversion of the Bavarians and Carinthians"
-work: "Fragment from the History of the Conversion of the Bavarians and Carinthians"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1272A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1189.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Fragment from the History of the Conversion of the Bavarians and Carinthians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author  
 **Series**: PL 129  
 **Columns**: 129–1272A  
-
 [129] {#pl.129.129}
 Fragmentum ex Historia de conversione Boiorum et Carentanorum
 FRAGMENTUM Ex Historia de Conversione Boiorum et Carentanorum ad fidem Christianam, quae circa annum 858 scripta est. (Apud Duchesn. Script. rer. Franc., tom. II, pag. 220.)

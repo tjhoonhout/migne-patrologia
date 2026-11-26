@@ -1,17 +1,17 @@
 ---
-id: pl.016.1118
-sigla: pl.16.alphabetical-index-of-letters
+id: pl.016.1118.la
+work: pl.016.1118
 title: "Alphabetical index of letters"
-work: "Alphabetical index of letters"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1118.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Alphabetical index of letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Uncertain author  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 Epistolarum index alphabeticus
 EPISTOLARUM INDEX ALPHABETICUS.

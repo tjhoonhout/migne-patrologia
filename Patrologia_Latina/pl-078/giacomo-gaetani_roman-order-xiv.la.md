@@ -1,17 +1,17 @@
 ---
-id: pl.078.6056
-sigla: pl.78.roman-order-xiv
+id: pl.078.6056.la
+work: pl.078.6056
 title: "Roman Order XIV"
-work: "Roman Order XIV"
 creator: "Giacomo Gaetani"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6056.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order XIV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Giacomo Gaetani  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus XIV
 ORDO ROMANUS XIV, V ORDINARIUM S. R. E. auctore, ut videtur, JACOBO CAÏETANO cardinale.
@@ -2335,5 +2334,5 @@ Item notandum quod cardinales legati vel nuntii in regressu de legatione sua con
 Item notandum quod quando domini cardinales sunt coram domino papa, et habent ibidem loqui vel respondere de aliqua materia, primo loquitur primus episcopus cardinalis, et subsequenter alii episcopi cardinales; et post eos presbyteri cardinales; et demum junior diaconus cardinalis, et per ordinem omnes diaconi cardinales usque ad antiquiorem diaconum cardinalem, qui loquitur seu respondet ultimus Cum autem vacat sedes apostolica, et domini cardinales simul congregantur, 443 et loquuntur, tunc non servatur iste modus, quod antiquior diaconus cardinalis loquitur immediate post ultimum presbyterum cardinalem, et demum singuli diaconi cardinales usque ad juniorem diaconum cardinalem, qui tunc sede vacante loquitur ultimus omnium. 47
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Id est in antiquo Ordine Romano, non in hoc libro Gaietani. Ita etiam nunc actitant Carthusiani. Nunc semper dicuntur submisse. Id jam in usu erat saeculo XI, quo tempore Micrologus hunc ritum imponit in cap. 16: Non ergo digiti sunt contrahendi, ut quidam prae nimia cautela faciunt. Hanc Orationem, non ex Ordine Romano, sed ex religiosorum traditione haberi existimat Micrologus n cap. 18. Modo aqua simul cum vino ad purificationem, ut loquuntur, miscetur in calice, atque utrumque haurit sacerdos. Hinc videas qua ratione dictae sunt planetae plicatae. Jam ergo desierat usus sacri calicis in communione etiam pro ministris sacris. Id est ex Caeremonialis Petri Amelii episcopi Senogalliensis exemplo, quod fuit quondam Guillelmi de Stoutavilla, archiepiscopi Rothomagensis et cardinalis Notandus hic locus de honestate interpausationis inter Missas Natalis Domini. Ita etiam cruces infra in Missa sancti Stephani. Erant ergo plures super altare cruces, nempe crux stationalis, de qua supra, et quae alias super altare poni debebat. Quae sequuntur usque ad caput 78, paucis exceptis, conveniunt cum Caeremoniali Petri Amelii. Sic etiam in Caeremoniali Petri Amelii cereus non accensus porrigitur; sed statim accenditur, infra. Eadem apud Petrum Amelii, in cap. 37. In caeremoniali Petri Amelii: Notandum quod secundum dominum Jacobum Gaietani in hac Missa, non debet dici nisi tantum una Oratio, licet modernis temporibus consueverunt dici tres. A Dominica Passionis dicitur Praefatio de Cruce. Id est extra cancellos. Vide Petrum Amelii, cap. 21, 35. Eadem observatio apud Petrum Amelii in cap. 39. Apud Petrum Amelii, Secundum dominum Jacobum Gaietani, junior presbyter cardinalis debet benedicere palmas. Haec totidem verbis leguntur apud Petrum Amelii cap. 59. Caetera supplet Petrus Amelii in cap. 61: indutus pluviali rubeo sine perlis, et cum mitra simplici alba. Apud Joannem canonicum ecclesiae Lateranensis haec leguntur in cap. 3, ubi agitur de reliquiis quae sunt in basilica Salvatoris: De sanguine et aqua lateris Domini ampullae duae. Eadem superius, pag. 99. Hinc patet hoc non esse purum putum Jacobi Gaietani Ordinarium, sed ab aliquo alio interpolatum quibusdam in locis, maxime iis [ut videtur] in locis ubi rubricae vocabulum in titulo apponitur. Haec Petrus Amelius citat in cap. 67 secundum dominum Jacobum Gaietani. Haec et sequentia capita ad 91 totidem fere verbis leguntur apud Petrum Amelii, a cap. 69. Apud Petrum Amelii additur: eques, tamen equis non paratis, sed coopertis. Forte in Latino, ut apud Petrum Amelii in cap. 63. Huc spectant verba Petri Amelii in cap. 76: Secundum dominum Jacobum Gaietani junior presbyter cardinalis corpus Christi antiquitus ad altare portare consuevit. Haec apud Petrum Amelii in cap. 76. Forte ad altare progrediatur, ubi scilicet repositum fuerat Christi corpus, ex praemissis. Petrus Amelii scribit, in cap 76: In quibusdam vero Ecclesiis, secundum dominum Jacobum Gaietani purum vinum sine aqua offertur, ut in puro et forti, etc. Quaedam hic supplet Petrus Amelii: Et non cum calamo, sed cum calice sumit sanguinem, et vinum post sumptionem sanguinis in calice funditur per sacristam. Non probat hoc Zacharias papa in epistola 12, ad Bonifacium. Idem tamen legitur apud Petrum Amelii, cap. 77. Ergo hoc Ordinarium scriptum fuit ante pontificatum Joannis XXII. Olim id fiebat per ipsum pontificem, ut patet ex sermone sancti Leonis. Forte per manus et brachia portatus a priore diaconorum et altero diacono cardinali. Alius est hic Ordo ab eo qui in vulgato Ordine Romano assignatur pag. 150. Observandus hic locus de suffragiis presbyteroum in concilio etiam provinciali Eaedem Benedictiones in vulgato Ordine Romano pag. 157. Haec multum diversa ab Editis in Ordine Romano, pag. 136, praeter quasdam Orationes. Pectoralis nomine hoc loco intelligitur cancellus. Adi Glossarium Cangianum. In Diario Alexandri VI per Joannem Brucciardum fusius describitur coronatio Alfonsi Neapolitani regis, per Joannem tit. sanctae Suzannae presbyterum cardinalem ac legatum, facta Neapoli anno 1494. Missae interfuit orator Turcici imperatoris usque ad Praefationem Missae. Qua incoepta, mandato regis, suggerente magistro caeremoniarum, recessit ab ecclesia praedictus orator. Alius ritus fusius assignatur infra in cap. 115. Nempe quia papa celebrans in his locis, habet faciem conversam ad populum, renes ad tribunam seu apsidem, in qua est chorus sacerdotum. Onufrius hanc creationem revocat ad annum 1337, et quidem ad XV kal. Januarii, qua die Bertrandus de Deucio archiepiscopus Ebredunensis, presbyter cardinalis tituli sancti Marci; frater Guillelmus Curti de Divano, abbas montis Olivi, presbyter cardinalis tituli sanctorum quatuor Coronatorum, et Guillelmus Albus, presbyter cardinalis tituli sancti Stephani in Coelio monte renuntiati dicuntur cum aliis tribus. Sed praeferenda hujus Caeremonialis auctoritas. Quando primum diaconi quidam cardinales, exclusis presbyteris, praelati sint ad titulos episcopales, vide Augustinum Patricium, tit. 8, cap. 17, ubi quaedam exempla refert ex Gregorio XI, qui cardinalem Lemovicensem diaconum promovit ad episcopatum Praenestinensem; ex Pio II, qui Joannem Carvasal sancti Angeli ad episcopatum Portuensem, etc. Quaedam hic alieno charactere addita erant de verbo ex Caeremoniali sequenti Petri Amelii, quae omittenda visa sunt.

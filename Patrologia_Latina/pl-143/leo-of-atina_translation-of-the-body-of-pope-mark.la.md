@@ -1,17 +1,17 @@
 ---
-id: pl.143.6345
-sigla: pl.143.translation-of-the-body-of-pope-mark
+id: pl.143.6345.la
+work: pl.143.6345
 title: "Translation of the Body of Pope Mark"
-work: "Translation of the Body of Pope Mark"
 creator: "Leo of Atina"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1422A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6345.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Translation of the Body of Pope Mark
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Leo of Atina  
 **Series**: PL 143  
 **Columns**: 143–1422A  
-
 [143] {#pl.143.143}
 Translatio corporis Marci pontificis
 INVENTIO SIVE TRANSLATIO CORPORIS BEATISSIMI MARCI MARTYRIS ET PONTIFICIS, EDITA A DOMNO LEONE EPISCOPO ATINENSI.

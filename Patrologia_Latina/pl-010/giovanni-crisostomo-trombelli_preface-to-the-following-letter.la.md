@@ -1,17 +1,17 @@
 ---
-id: pl.010.8608
-sigla: pl.10.preface-to-the-following-letter
+id: pl.010.8608.la
+work: pl.010.8608
 title: "Preface to the following letter"
-work: "Preface to the following letter"
 creator: "Giovanni Crisostomo Trombelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8608.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Preface to the following letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Giovanni Crisostomo Trombelli  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Praefatio in sequentem epistolam
 JOANNIS CHRYSOSTOMI TROMBELLI IN SEQUENTEM HILARII EPISTOLAM PRAEFATIO.
@@ -28,54 +27,54 @@ JOANNIS CHRYSOSTOMI TROMBELLI IN SEQUENTEM HILARII EPISTOLAM PRAEFATIO.
 CAPUT PRIMUM.
 
 
-[0727B] {#pl.10.0727b}
+[727B] {#pl.10.727b}
 In quonam codice reperta, et cuinam (nostra quidem sententia) tribuenda sit ea, quam nunc evulgamus, epistola.
 1. Si ex diligentia, quam in perlustrandis Bibliothecae nostrae codicibus adhibui, fructum non levem retuli, quum superiorem libellum reperi, multo uberiorem sane sum assecutus, dum nobilem epistolam, quam tibi, humanissime Lector, exhibeo, in membraneo codice Hieronymi epistolas, et opuscula complectente inveni 1 . Nolim tamen illam Hieronymo tribuas; stylus enim eam Hieronymo abjudicat, atque adeo Ambrosio, et Augustino, quos nempe longe diversam scribendi rationem fuisse consectatos, manifesta res est. Latine primitus scriptam, non ex graeco conversam epistolam hanc, ostendit locutio ipsa nihil graecitatis habens: latinum quoque scriptorem innuit ea Scripturae versio, quam sequitur: quippe aut Italica ipsa est a veteribus saepe laudata, aut alia Italicae affinis, ipsa quoque a veteribus latinis Patribus saepe adhibita. At cum praeter Hieronymum, Ambrosium, et Augustinum (quos quidem hujusce epistolae auctores fateri vetat, uti diximus, scriptio ipsa), multi fuerint latini Patres, qui litteras scripserint, inquirendum est nobis, cui epistolam hanc tribuamus.
 
 
-[0727C] {#pl.10.0727c}
+[727C] {#pl.10.727c}
 2. Antequam Vulgata Bibliorum interpretatio ab Ecclesiis reciperetur, eam fuisse compositam, compertissimum puto: differt enim plurimum a Vulgata ea versio, quae in epistola hac allegatur. Praeit ergo saeculum septimum, quo scilicet tempore in Ecclesiis Occidentalibus fere omnibus Vulgata invaluit. At quarti saeculi scriptorem satis indicat summa diligentia, et enixum studium, quo Verbi divini consubstantialitatem atque aeternitatem stabilire studet, et inculcare, ideoque Arianos, et Semiarianos refellere: praeterit vero haereses deinceps exortas, atque adeo Macedonianam ipsam Semiarianorum tempore celebrem; imo de Spiritu Sancto loquens iis utitur locutionibus, quae postquam haeresis ea viguit, a viro Catholico, qualis procul dubio est scriptor noster, adhiberi non potuissent. Scripta itaque est epistola haec, antequam Macedonius novam haeresim conderet. Inter eos porro, quos per ea tempora epistolas scripsisse novimus, et Verbi divinitatem atque aeternitatem vindicasse, eminent Hilarius Pictaviensis 2 , et Eusebius Vercellensis 3 . At si quis epistolam hanc cum iis comparaverit Eusebii epistolis, quas Baronius evulgavit, manifesto videbit, eam ab Eusebii stylo abesse plurimum, accedere autem ad eam loquendi rationem, quam Hilarius in libris suis consectatus est: atque adeo in eo tantummodo ab iis differre, quod ii utpote oratorio stylo compositi, elatiores sint, ac sublimiores; epistola vero haec humili, tametsi ornato, ac multum exculto conscripta sit: quod mirum non est; hujus modi enim loquendi genus epistolae illi congruit, quae in Ecclesiastico conventu ad plurimorum eruditionem legenda foret 4 . Neque sane auctore illo indigna est, de quo haec Hieronymus tradit 5 : « S. Hilarius Gallicano cothurno attollitur, et quum Graeciae floribus adornetur, longis interdum periodis involvitur, et a lectione simpliciorum fratrum procul est. » Neque in ea desideramus ubertatem, ac nitorem, quem in Gallorum Scriptorum elucubrationibus enitere alibi testatur idem Hieronymus 6 . Denique, ne multa proferam, in hac sane epistola se prodit is, quem disertissimum fuisse evincunt illa ejusdem pariter Hieronymi verba 7 : Nec disertiores sumus Hilario: quippe qui, teste hic quoque Hieronymo 8 , « Duodecim Quintiliani libros et stylo imitatus est, et numero 9 , brevique libello, quem scripsit contra Dioscorum medicum, quid in litteris possit, ostendit. » Initium profecto hujus epistolae valde nobile est, nec minus praestantia quae sequuntur, sic ut sublimitatem illam, et eloquentiam, quam in Hilario commendant veteres, in ea quoque facile detegas.
 
 
-[0729B] {#pl.10.0729b}
+[729B] {#pl.10.729b}
 3. Illud etiam in Hilario notarunt Critici, quod voces admodum infrequentes scriptis suis inserat 10 : atque id quidem in hac ipsa epistola occurrit. Quis enim voces has, initiat, splendificare, sacerdotare, confuerit, quas hic invenies, iis vocibus annumerabit, quas crebro adhibemus? Quod si explicationis, reique clarius illustrandae causa graecas voces usurpat in suis libris Hilarius: eae quoque in Epistola hac occurrunt. Si a voce homousion ad consubstantialitatem Verbi explicandam quoad potest, cavet Hilarius, illiusque loco explicationes alias in libris suis substituit, ne scilicet de nomine, non de ipsa Verbi consubstantialitate, atque aeternitate, ac praestantia decertare videatur; id quoque hic peragit. Id pariter in epistola hac observans, quod in reliquis libris suis adversus Arianos disputans religiose observarat: ut scilicet eorum quidem errores vehementer redarguat, at neminem nomine appellet; atque ab odioso Arianorum et Semiarianorum vocabulo prorsus abstineat: quam quidem ob rem Lucifero Calaritano displicuit, et plus aequo mitis apparuit. Quid? quod eaedem paulo liberiores phrases, praesertim cum de Spiritu Sancto, de Incarnationis mysterio, et de rerum creatione disserit, quae in libris Hilarii de Trinitate occurrunt, occurrunt pariter in ea, quam evulgamus, epistola; sententiae quoque eaedem exstant; nec dissimilis, uti diximus, sermo est: atque id sane fatebitur, qui annotationes, quas eidem epistolae adjiciemus, expendet: eo enim non modica illarum pars respiciet, ut adductis Hilarii verbis ostendatur, cum reliquis illius libris epistolam hanc non modo in doctrina, verum etiam interdum in locutione ipsa, verborumque dispositione, ac circuitu convenire.
 
 
-[0729D] {#pl.10.0729d}
+[729D] {#pl.10.729d}
 Accedit ad haec affinitas nonnulla nominum Hilarii, et Hieronymi; iisdem enim litteris utrumque nomen incipit. Hinc suspicor Hilarii nomen duabus tantum prioribus litteris indicatum ( Hi ): et huic epistolae praepositum inducere facile potuisse amanuensem nostrum non admodum fortasse peritum, ut Hieronymo tribueret libellum istum, qui Hilario utique fuerat tribuendus.
 
 
-[0730A] {#pl.10.0730a}
+[730A] {#pl.10.730a}
 4. Atque his quidem conjecturis ducor, ut Hilario Pictaviensi, ideoque praeclarissimo, et valde vetusto scriptori epistolam hanc adscribam. Nolo tamen dissimulare eas, quas mihi vir clarissimus, quique primas in litteraria republica tenere visus est 11 , mihi objecit difficultates. Nimirum 1o ad martyrium vult scriptor iste paratos eos, quibus epistola haec legenda erat. Antiquior ergo Hilario auctor illius est; quippe qui imperatorum Ecclesiam persequentium aetate vixit. 2o Fatetur epistolae hujus scriptor, fidem suam fuisse in dubium revocatam. « Et sciant aemuli fidei meae praestitam rationem, et convenire cum Ecclesia recognoscant. » At quis id de Hilario audeat dicere? qui, ut Augustini verbis utar 12 , « Ecclesiae catholicae adversus haereticos acerrimus defensor; catholicus et insignis Ecclesiae catholicae doctor; et non mediocris auctoritatis in tractatione Scripturarum, et in assertione fidei vir appellatus est. » His scilicet ad hunc modum occurro. Constantii tempore exstitisse multos, qui propter Orthodoxae fidei defensionem non modo in exsilium missi, verum etiam martyrio functi sint, indubitatis monumentis assequimur. Merito itaque ad martyrium paratos esse cupiebat fideles noster egregius Scriptor, ad testificandam scilicet sanguine suo Orthodoxae confessionis veritatem. An non etiam dubitari merito poterat, ne mortuo Constantio ad hominem vetustae superstitioni addictum transferretur imperium, eoque regnante iterum exagitaretur Ecclesia? Quod si regnante Juliano vis epistolam hanc conscriptam, quam recte ad subeundum martyrium paratos fideles cupiebat Hilarius, quos summum in modum a Gentilibus, quibus palam imperator ipse favebat, vexatos novimus?
 
 
-[0730C] {#pl.10.0730c}
+[730C] {#pl.10.730c}
 5. Quamquam porro eas laudes meruerit Hilarius, quibus ab Augustino, Hieronymo, Cassiano, aliisque celebratissimis viris ornatus est, indubitatum est tamen, de illius fide fuisse ab aliquibus nimio plus severis austerisque dubitatum. Id facile fatebitur, qui ad librum ab Hilario ad suae fidei defensionem adversus Luciferi Calaritani accusationes compositum, animum adverterit. Legas illum obsecro, et manifesto conspicies coactum fuisse Hilarium, ut fidem suam a criminationibus hujusce episcopi vindicaret 13 .
 
 ### CAPUT II.
 
 
-[0730D] {#pl.10.0730d}
+[730D] {#pl.10.730d}
 CAPUT II.
 
 
-[0731A] {#pl.10.0731a}
+[731A] {#pl.10.731a}
 Ad quemnam eadem epistola missa sit: quale illius argumentum; et quonam tempore conscripta fuerit.
 1. At imminet quaestio altera: cui scilicet missa sit haec epistola. Abest enim id a nostro codice. Episcopum, qui populum regendum paulo ante susceperat, eumdemque catholicum, qui instructionem coram populo legendam ab Hilario poposcerat, indicant ea verba, quae sub hujusce epistolae finem occurrunt: « Veniam ante omnes ( fortasse omnia) a tui populi sincerissima sanctitate orans, ut tua Sanctitas, cui peritior via a Deo, et sanctior comprobata est, in omnibus, in quibus mediocritas mea vel praetermisit, vel inventa melius explanare non potuit, correcta reformare, et supplere dignetur: aut si probaveris, ut est a nobis opusculum coeptum, te petente, et Deo adjuvante perfectum, non habere quod desit, in orationibus tam tuis sanctis, quam omnium fratrum memoriam mei habeas. » Atque ea sane verba: « cui peritior via a Deo, et sanctior comprobata est, » probum innuunt; doctum quoque, aut certe in dicendo, scribendoque aliquoties exercitatum, qui vel sibi minus fidens, vel ad conciliandam fidei suae, sibique ipsi auctoritatem, vel etiam ut cumulatissimam haberet, quam populo suo traderet, instructionem, eam ab Hilario poposcerat epistolam, in qua et fidei dogmata summatim proponerentur, et dirigerentur ad pietatem mores. Quod quidem mirum non est; in magna enim apud omnes aestimatione erat Hilarius 14 , quem eximia probitas, miracula edita, doctrina non vulgaris, exsilium quod pertulerat, laboresque, quos pro catholica fide toleraverat, et mira adversus catholicae Ecclesiae hostes constantia summopere commendabant. Aliunde etiam novimus celebriores Antistites ab episcopis nuper electis exoratos litteras ad eos misisse, quibus populi instruerentur: cujus quidem rei exemplum tibi praebet epistola ea, quam Ambrosius Mediolanensis episcopus Vigilio episcopo nuper electo dedit 15 : in qua complectitur ea fere omnia, quae aut perquirere, aut effugere episcopus debet. Nobiliorum porro episcoporum litteras in sacris fidelium conventibus fuisse perlectas cum alia multa testentur, tum id sane liquido ostendit, quod Cyprianus Cornelio papae scribens his verbis docet 16 : « Et quamquam sciam, frater carissime, pro mutua dilectione quam debemus, et exhibemus invicem nobis, florentissimo illic clero tecum praesidenti, et sanctissimae atque amplissimae plebi legere te semper litteras nostras; tamen nunc et admoneo, et peto, ut quod alias sponte, atque humanissime facis, etiam petente me facias, ut hac epistola mea lecta, si quod illic contagium venenati sermonis, et pestiferae seminationis irrepserat, de fratrum auribus, et pectoribus exuatur, et bonorum integra, ac sincera dilectio ab omnibus haereticae detrectationis sordibus repurgetur. »
 
 
-[0732A] {#pl.10.0732a}
+[732A] {#pl.10.732a}
 2. Atque haec quidem epistola propterea majori in pretio habenda est, quod et perrarae inveniuntur in ipsis veterum libris hujus generis litterae 17 , et eae ipse quae habentur, incitamenta quidem ad pietatem, virtutemque habent, at mysteria fidei, et dogmata aut prorsus praetereunt, aut brevissime attingunt. Contra haec utrumque complectitur, fideique mysteria diligenter explicat: ad virtutes quoque assequendas luculenter hortatur, et incitat.
 
 
-[0732B] {#pl.10.0732b}
+[732B] {#pl.10.732b}
 3. Quod porro absit a Codice nostro nomen Episcopi ad quem eadem epistola missa est, facit, ut tempus ignoremus, quo ea conscripta sit ab Hilario: quod quidem tempus facile innotuisset, si nomen Episcopi illius haberemus; novimus quippe annum, quo praestantiores saltem per eam aetatem latini Episcopi (ad quorum aliquem epistola illa missa videtur) Ecclesiarum suarum regimen susceperint.
 4. Extremis tamen, quibus Hilarius vixit annis, eamdem epistolam conscriptam arbitror. Etenim studium illud, ac diligentia, quam is impendit in illustrando, et luculenter exponendo catholico dogmate, quo Filii divinitas nobis credenda proponitur, eoque vindicando a subdolis Arianorum, ac Semiarianorum explicationibus, eam aetatem innuit, quae omnes Valentis, Ursacii, aliorumque his affinium machinationes, et malos dolos jam detexerat. Atque in hac quidem opinione confirmor, quum animum intendo ad eas locutiones, explicationesque, quae ex libris de Trinitate, et ex Commentariis in Psalmos desumptae videntur: conjicere quippe ex ea re commode possumus, conscriptis jam evulgatisque iis, quos diximus, libris, epistolam hanc fuisse ab Hilario compositam. Atque hanc suspicionem meam comprobant verba illa sub epistolae finem posita: Et sciant aemuli fidei meae praestitam rationem, et convenire cum Ecclesia recognoscant: etenim satis indicant dissidium antea exortum Hilarium inter, et Luciferum Calaritanum, vocatamque ab eo in dubium Hilarii pietatem, ac religionem, adeo ut coactus sit Hilarius explicationem librorum suorum texere, illiusque praesertim, qui de Synodis, seu de fide Orientalium inscribitur. Vide obsecro opusculum, de quo loquimur, quodque Apologetica ad reprehensores libri de Synodis responsa inscripsere PP. S. Mauri (pag. 521 tom. II editio. Veron.) .
 
 
-[0733A] {#pl.10.0733a}
+[733A] {#pl.10.733a}
 5. His positis, manifesto vides, quam excellens sit epistola, quam evulgamus, quippe quae plurima, eaque valde praestantia continet documenta ab eo conscripta, qui Magister Ecclesiarum (Vide Cass. lib. VII de Incarn. cap. 24) propterea a veteribus appellatus esse videtur, quod non modo exemplo, multorumque librorum scriptione Arianis obstiterit, verum etiam quia Episcopos ipsos, ideoque populos eis subjectos epistolis suis instruxerit; eaque ratione per profectus aliorum creverit 18 . At satis praelocuti jam sumus. Ecce itaque Epistolam ipsam.
 
 
-[10] {#pl.10.10}
+[10] {#pl.10.10.2}
 Codex iste in vetusto inventario est positus n. 21. Nunc vero est in pluteo IV ad laevam in parte superiore plutei. Incipit vero a libro, quem Hieronymus adversus Jovinianum scripsit. Hanc, quam edimus, epistolam habes, pag. 118. Nonnullas epistolas fuisse ab Hilario conscriptas, docet Hieronymus, lib. de Viris illustribus, cap. 10, his verbis, nonnullae ad diversos epistolae; Hilarii enim et Eusebii Vercellensis Epistolas de scriptoribus illorum temporum disserens, tantummodo memorat: sed expresse id docet Sulpicius Severus, libro II histo., cap. 57: Hosius (inquit) centenario major (ut S. Hilarius in epistolis refert) deliravit. Vide quae docet Baronius ad annum Christi 356, n. 92 et sequent. et praefationem ad editionem Veronen. Hilarii pag. 8, n. 24. Humile scribendi genus interdum in epistolis suis persecutum fuisse Hilarium, tradit his verbis Baronius, de epistola Hilarii ad filiam loquens ad an. 355, n. 71: Videas in ea virum sanctissimum, pariterque eloquentissimum, stylum suum natura sublimem inclinare puellae, et de industria humilem reddere, atque ad persuadendum facilem, simplicibusque Virginis auribus accommodare. Illas vero epistolas quae ad eum finem scribebantur, ut in ecclesiasticis conventibus publice legerentur, ornatas fuisse, atque excultas, is facile fatebitur, qui ad hujusmodi litteras (de quibus aliqua mox dicemus) animum advertet. Epist. ad Paulinum olim. XIII, in Veronensi editione LVIII, n. 10. In epist. ad Rusticum olim IV, in Veron. editione CXXV, n. 6. Ut ubertatem, inquit, gallici, nitoremque sermonis, etc. In epist. ad Pammachi. et Ocean. olim LXV, in Veron. editi. LXXXIV, n. 7. In epist. ad Magnum olim LXXXIV, in Veron. edit. LXX, n. 5. Duodecim silicet numero sunt libri de Trinitate, ad quos respicit hic Hieronymus. Erasmus in praefatione praeposita editioni operum S. Hilarii. Ludovic. Muratorius in epistola ad me scripta. Lib. I contra Julian., cap. 3; lib. II, cap. 7; et lib. VI de Trinit., cap. 10. Tomo II Oper. Hilar. pag. 521. Quanta apud veteres in aestimatione fuerit Hilarius, facile discimus ex iis laudibus, quibus ab iis ornatus est. Consule obsecro quae hoc de argumento exhibet postrema editio ( illa scilicet quam recudimus ) operum S. Hilarii, initio praefationis generalis: et rursus selecta veterum testimonia de S. Hilario, quae clarissimus editor ex congregatione S. Mauri edidit (V. tom. I Hil. Op., col. 203, nost. edit.) . In editione PP. Benedictinorum XIX ea est: Poposcisti a me institutionis tuae insignia, etc. In editione Baluzii epist. LV, pag. 186, edit. Venet. Inter Ambrosii epistolas, duas tantummodo invenies, quae ad hoc genus spectent: nempe secundam ad Constantium, et eam, quam nuper allegavi, ad Vigilium: nullam vero inter Hieronymi, nullam inter Augustini epistolas. Ea porro, quae ab Ambrosio ad Constantium directa est, piis quidem instructionibus referta est, at paucissima de Ecclesiae firmitate, et Scriptura habet: de reliquis vero fidei nostrae dogmatis mentionem vix facit. Ea vero, quae Vigilio data est, morum instructionem tantummodo respicit, dogmata vero et mysteria fidei ne attingit quidem. « Hilarius vir virtutum omnium, atque ornamentorum; et sicut vita, ita eloquentia insignis; qui et magister Ecclesiarum, et sacerdos, non per sua tantum merita, sed etiam per profectus crevit aliorum; et inter procellas persecutionum ita immobilis perstitit, ut per invictae fidei fortitudinem etiam Confessoris ceperit dignitatem. » Cassian. lib VII de Incarn. cap. 24.

@@ -1,17 +1,17 @@
 ---
-id: pl.013.3685
-sigla: pl.13.synodal-letter
+id: pl.013.3685.la
+work: pl.013.3685
 title: "Synodal Letter"
-work: "Synodal Letter"
 creator: "Council of Constantinople"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3685.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Synodal Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Council of Constantinople  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Epistola synodica
 EPISTOLA SYNODICA
@@ -67,7 +66,7 @@ Constantinopolitani concilii ad papam DAMASUM et Occidentales episcopos.(Apud Ga
 Statuta ecclesiarum suarum non sinere, ut longius ab iis absint, eamque ob causam, necnon ob praestituti temporis angustiam se ad synodum Romanam non venisse. Ut ordinationes praesulum a se factas vel admissas, etiam Occidentales calculo suo comprobent.
 
 
-[1195] {#pl.13.1195}
+[1195] {#pl.13.1195.2}
 Dominis charissimis ac religiosissimis fratribus et comministris, DAMASO, AMBROSIO, BRITTONI, VALERIANO, ASCHOLIO, ANEMIO, 7 BASILIO, et reliquis sanctis episcopis, qui in magna urbe Roma collecti sunt, sancta synodus orthodoxorum episcoporum qui in magna urbe Constantinopoli convenerunt, in Domino salutem.
 
 
@@ -95,5 +94,5 @@ V. De particulari autem ecclesiarum administratione, antiqua, ut probe nostis, o
 VI. Quibus tamquam legitime et canonice constitutis vestram quoque reverentiam gratulari hortamur, intercedente spiritali charitate; et Domini timore omnem quidem humanum affectum comprimente, ecclesiarum autem aedificationem privatae erga singulos benevolentiae vel gratiae praeponente. Hac enim ratione ubi verbum fidei communi consensu stabilitum, et Christiana charitas inter nos confirmata fuerit, desinemus id dicere quod ab Apostolis condemnatum est: Ego quidem sum Pauli, ego vero Apollo, ego autem Cephae (I Cor. I, 12) . Sed dum omnes videbimur esse Christi, qui non est scissus in nobis, integrum sine ulla scissione. Deo juvante, servabimus corpus Ecclesiae, et ad tribunal Domini cum fiducia stabimus.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 The Latin and Greek versions of the following letter are printed in parallel in Migne. Vales. hic et mox, μεγαλοπόλει. [ID]. Sirmond., δημεύσεις. [ID]. Sirm., ἐτίσαμεν. [ID]. Sirm, ἐπεὶ δὲ τοῦτο. [ID]. Sirm., συνηθείας. [ID]. Forte, Bassiano, eo scilicet qui Audensis episcopus in Aquileiensis concilii subscriptionibus appellatur. Caeterorum praenominatorum, Brittone excepto, sedes notae sunt. Nempe Damasus Romae, Ambrosius Mediolani, Valerianus Aquileiae, Ascholius Thessalonicae, et Anemius Sirmii episcopi erant. [COUTANT]. Epiphan., ab Ariana potentia. Sirm., ab Arianorum potentia. Vales., ab Arianorum furore et potentia. Licere nobis putavimus Hilarium et Phaebadium Agennensem imitari, qui Arianos Graecorum instar Ariomanitas Latine appellant. Qua de voce novam videsis Hilarii editionem pag. 919, not. d. In ea autem, quae deinceps sequuntur, cadit haec Theodoreti lib. 5, c. 8, censura, ubi notat Orientales ad Occidentales scripsisse litteras, quibus et tempestatem quae adversus ecclesias excitata fuerat significabant, et illorum praeteritam negligentiam subobscure innuebant. [COUTANT]. Ita demum Valesius hunc locum latine convertendum, et graece προστιμήσεις restituendum esse censuit, quamvis interpretationem Sirmondi, scilicet mulctas civitatum, primo non probasset, maluissetque tum mutationes civitatum: quia nimirum qui persecutionem patitur, vertere solum et exteras regiones patriae praeponere cogitur. Verterat Christophorsonus, amissiones civitatum quas incolebant, Epiphanius vero honoris ademptiones. [ID]. Valesius hic addit in Graeco. ἀγίων θεοφόρων, sed non item in latina interpretatione sanctis deiferis adjecit. Verum istud additamentum neque apud Nicephorum exstare fassus, tantum notat solemne esse epithetum, quo recentiores Graeci designare solent episcopos Nicaeni concilii. Quae sane ratio idonea non est, cur idem epithetum quarti saeculi monimento adjiciatur. Illud certe et olim Epiphanius scholasticus, et nostra aetate Sirmondus ignorarunt. [COUTANT]. Verba uncinis inclusa removit Sirmondus, neque graece expressit. Sed Valesius reclamat ea in omnibus exemplaribus suis, ut et in editione Basileensi, nec non apud Nicephorum et Epiphanium haberi. Nicephori tamen interpres Sirmondo concinit: nec concordare Epiphanius deprehenditur cum Valesio. Apud illum habetur, quam scimus antiquissimam. Ex quo colligere est eum graece legisse, ἣν εἴδομεν πρεσβυτάτην. Cujusmodi lectio cum concilii scopo longe magis cohaeret, quam Valesiana. Nam istud vix tandem haud obscure adversatur proxime dictis, quibus Orientales Nicaenae fidei numquam non tenaces fuisse se professi sunt. Deinde his Valesii verbis, tenemus ac servamus, nullum in Graeco textu respondet.[ID] . Valesius vocem Graecam τόμον latina libellum minus apte videtur reddidisse. Quid tamen sonet, apprime est assecutus. Observat quippe in canone 5 concilii Constantinop. τόμου nomine synodicam Damasi epistolam, quam superior epistola 2 ex parte exhibet, indicari. Neque vero insolens est, epistolas synodicas tomi titulo insigniri. Apud Athanasium Alexandrinae synodi ann. 362, epistola tomus ad Antiochenses inscribitur: et epistola Leonis ad Flavianum, quia fidei summam complectitur, tomus Leonis in antiquis monimentis vulgo nuncupatur. Quocirca tomi nomen cum Epiphanio et Sirmondo retinentes, tomum anno 379 in ea celebri synodo Antiochena, cujus supra ad calcem epistolae 2 mentio fit, conditum hic memorari cum Valesio intelligimus. Eidem quoque assentimur, id quod in canone 5 concilii CP. tomus Occidentalium appellatur, nihil aliud esse existimanti, quam scriptum Romanae synodi, cujus fragmenta supra epist. 2 hoc titulo donantur: Epistola vel expositio synodi Romanae habitae sub Damaso papa, et transmissa in Orientem. Quare non placet sententia Zonarae et Balsamonis, qui tomum Occidentalium canonem fidei in Sardicensi concilio promulgatum interpretantur; non Petiti, qui var. lect. lib. III, c. 2, vocem Antiochenorum, loco Occidentalium, substitui vult; non Baronii, qui ad ann. 381 Damasi epistolam ad Paulinum ibi laudatam censet; non Petri Marcae lib. I de Concord. c. 4, n. 5, hunc tomum Occidentalium intelligentis nescio quam epistolam Occidentalium, qua docent se communionem Antiochenorum amplecti, quia rectam fidem profitentur, etsi Meletii et Paulini schismate laborant. [COUTANT].

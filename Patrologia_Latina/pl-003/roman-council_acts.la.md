@@ -1,17 +1,17 @@
 ---
-id: pl.003.3698
-sigla: pl.3.acts
+id: pl.003.3698.la
+work: pl.003.3698
 title: "Acts"
-work: "Acts"
 creator: "Roman Council"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1012A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3698.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Roman Council  
 **Series**: PL 3  
 **Columns**: 3–1012A  
-
 [3] {#pl.3.3}
 Acta
 CONCILIUM ROMANUM SUB S. STEPHANO CELEBRATUM.EX LIBELLO SYNOD.

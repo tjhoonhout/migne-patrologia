@@ -1,17 +1,17 @@
 ---
-id: pl.151.422
-sigla: pl.151.rescript-to-emperor-louis
+id: pl.151.422.la
+work: pl.151.422
 title: "Rescript to Emperor Louis"
-work: "Rescript to Emperor Louis"
 creator: "Angilbertus Pusterla"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/422.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Rescript to Emperor Louis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Angilbertus Pusterla  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Rescriptum ad Hludouvicum imperatorem
 RESCRIPTUM Consultationis seu exhortationis episcoporum ad dominum Hludouvicum imperatorem(BALUZ., Capitul. II, 351.)
@@ -88,5 +87,5 @@ CAP. XVIII. Per singulas parochias eas festivitates populus observare studeat qu
 CAP. XIX. Si vero aliqui inventi fuerint qui sacerdotibus obtemperare noluerint, per ministros reipublicae distringantur, et satisfactionem poenitentiae quam presbyteri imposuerint subire cogantur.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Vide notas ad Salvian., pag. 419 extrema (Patrolog. t. LIII) .

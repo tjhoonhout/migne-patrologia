@@ -1,32 +1,31 @@
 ---
-id: pl.134.1426
-sigla: pl.134.litany-in-honor-of-saint-eusebius
+id: pl.134.1426.la
+work: pl.134.1426
 title: "Litany in Honor of Saint Eusebius"
-work: "Litany in Honor of Saint Eusebius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
-columns: "134–0900C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 134"
+columns: "134–900C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1426.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Litany in Honor of Saint Eusebius
 
 **Author**: Uncertain author  
 **Series**: PL 134  
-**Columns**: 134–0900C  
-
+**Columns**: 134–900C  
 [134] {#pl.134.134}
 Litania in honorem S. Eusebii
 FRAGMENTUM VETERUM PRECATIONUM, IN FORMAM LITANIARUM, IN HONOREM S. EUSEBII.(Ex cod. Othonis.)
 . . . . . . . factus est Eusebius, et Christianae legis maximus. Exaudi nos.
 
 
-[0899C] {#pl.134.0899c}
+[899C] {#pl.134.899c}
 . . . . . Omnes sacro sibi suscepit, et praesul factus Vercelles directus est. Exaudi, etc.
 . . . . Haeresiarca quae cum esset civitas dure pastorem orthodoxum spreverat. Exaudi, etc.
 In S Templo Mariae se obstruunt, doctor ad eos ne intret catholicus. Exaudi, etc.
@@ -38,7 +37,7 @@ Mox sed tyrannus callide Constantius synodum dictat in urbe metropoli. Exaudi, e
 Navis, quae erat ad alteram ripam ad eum sola, quia jusserat. Exaudi, etc.
 
 
-[0900C] {#pl.134.0900c}
+[900C] {#pl.134.900c}
 Ut facto celere it Mediolanum ad confligendum cum tyranno. Exaudi, etc.
 . . . . . Nec suasionibus cessit, tunc vinctus conditur exilio. Exaudi, etc.
 . . . Tyrannus sed postquam est mortuus, pastor ad caulas reversus est proprias. Exaudi, etc.

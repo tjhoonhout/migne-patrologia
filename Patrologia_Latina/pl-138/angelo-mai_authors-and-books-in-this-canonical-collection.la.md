@@ -1,17 +1,17 @@
 ---
-id: pl.138.6614
-sigla: pl.138.authors-and-books-in-this-canonical-collection
+id: pl.138.6614.la
+work: pl.138.6614
 title: "Authors and books in this canonical collection"
-work: "Authors and books in this canonical collection"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6614.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Authors and books in this canonical collection
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Auctores et libri in hac collectione canonica
 Auctores et libri in hac Collectione canonica hi fere laudantur.

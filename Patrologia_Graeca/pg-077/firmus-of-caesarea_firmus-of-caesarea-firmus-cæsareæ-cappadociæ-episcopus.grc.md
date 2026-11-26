@@ -1,17 +1,17 @@
 ---
-id: pg.077.1785
-sigla: pg.77.firmus-of-caesarea-firmus-cæsareæ-cappadociæ-episcopus
+id: pg.077.1785.grc
+work: pg.077.1785
 title: "Firmus of Caesarea (Firmus, Cæsareæ Cappadociæ Episcopus)"
-work: "Firmus of Caesarea (Firmus, Cæsareæ Cappadociæ Episcopus)"
 creator: "Firmus of Caesarea"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 77"
+authority-type: father
+edition: "PG 77"
 columns: "1477–1483"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1785.xml)"
 status: current
-anchors: "sigla.reference — {#pg.77.colN}"
+anchors: "migne-column — {#pg.77.colN}"
 ---
 
 # Firmus of Caesarea (Firmus, Cæsareæ Cappadociæ Episcopus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.77.colN}"
 **Author**: Firmus of Caesarea  
 **Series**: PG 77  
 **Columns**: 1477–1483  
-
 [1477] {#pg.77.1477}
 
 
@@ -47,7 +46,7 @@ anchors: "sigla.reference — {#pg.77.colN}"
 ### III. EUSTRATIO COMITI.
 
 ### Γ'. ΕΥΣΤΡΑΤΙΩ ΚΟΜΗΤΙ (3).
-Εἴ τι μικρόψυχον ὑπὸ τῆς ἀῤῥωστίας ἔπαθον, μεμψάμενός σου τὴν σιωπὴν, οὐ πόῤῥω που συγγνώμης τὸ πρᾶγμα· συνασθενεῖν γάρ πως πεφύκασι καὶ οἱ λογισμοὶ τῇ τοῦ σώματος ἕξει. Ἔπαθον δὲ τοῦτο πρὸς τοὺς οἰκείους ἐμοί· τοὺς γὰρ κεχρωσμένη φιλίᾳ συζῶντας οὐκ ἂν ἐμεμψάμην ποτὲ, ὡς μηδὲ  τὴν ἀρχήν μοι εἰλικρινοῦς διαθέσεως πεῖραν παρασχομένους. Ἀλλὰ τοῦτο μὲν αὐταρκῶς ἔχει καὶ ἤρκεσεν εἰς θεραπείαν τῶν προλαβόντων (4). Ἐμοὶ δὲ ἡ ἐπιθυμία τῷ τῆς ἀπολείψεως χρόνῳ μᾶλλον ἐγκάθηται, καὶ πρὸς ὑμᾶς ὁρῶν πέπονθα οἷον ἄν τι διψῶν πάθοι αὐχμοῦ τινος τὴν ὄρεξιν ἀναφλέγοντος. Παρακαλῶ δὲ, καὶ μέμνησθέ τι γράφειν, ἱκανήν μοι τῆς ἀπολείψεως παραψυχὴν τῶν ἐπιστολῶν παρεχομένων.
+Εἴ τι μικρόψυχον ὑπὸ τῆς ἀῤῥωστίας ἔπαθον, μεμψάμενός σου τὴν σιωπὴν, οὐ πόῤῥω που συγγνώμης τὸ πρᾶγμα· συνασθενεῖν γάρ πως πεφύκασι καὶ οἱ λογισμοὶ τῇ τοῦ σώματος ἕξει. Ἔπαθον δὲ τοῦτο πρὸς τοὺς οἰκείους ἐμοί· τοὺς γὰρ κεχρωσμένη φιλίᾳ συζῶντας οὐκ ἂν ἐμεμψάμην ποτὲ, ὡς μηδὲ τὴν ἀρχήν μοι εἰλικρινοῦς διαθέσεως πεῖραν παρασχομένους. Ἀλλὰ τοῦτο μὲν αὐταρκῶς ἔχει καὶ ἤρκεσεν εἰς θεραπείαν τῶν προλαβόντων (4). Ἐμοὶ δὲ ἡ ἐπιθυμία τῷ τῆς ἀπολείψεως χρόνῳ μᾶλλον ἐγκάθηται, καὶ πρὸς ὑμᾶς ὁρῶν πέπονθα οἷον ἄν τι διψῶν πάθοι αὐχμοῦ τινος τὴν ὄρεξιν ἀναφλέγοντος. Παρακαλῶ δὲ, καὶ μέμνησθέ τι γράφειν, ἱκανήν μοι τῆς ἀπολείψεως παραψυχὴν τῶν ἐπιστολῶν παρεχομένων.
 
 ### IV. CYNEGIO COMITI.
 

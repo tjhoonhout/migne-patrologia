@@ -1,17 +1,17 @@
 ---
-id: pl.166.1572
-sigla: pl.166.notice-on-baldric-of-bourgueil
+id: pl.166.1572.la
+work: pl.166.1572
 title: "Notice on Baldric of Bourgueil"
-work: "Notice on Baldric of Bourgueil"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1572.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Notice on Baldric of Bourgueil
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA HISTORICA( Gall. Christ. vet. t. II, p. 566)

@@ -1,17 +1,17 @@
 ---
-id: pl.089.4479
-sigla: pl.89.on-remedies-for-sins
+id: pl.089.4479.la
+work: pl.089.4479
 title: "On Remedies for Sins"
-work: "On Remedies for Sins"
 creator: "Egbert of York"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4479.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # On Remedies for Sins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Egbert of York  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 De remediis peccatorum
 SANCTI EGBERTI EBORACENSIS ARCHIEPISCOPI CANONES DE REMEDIIS PECCATORUM.
@@ -28,117 +27,117 @@ SANCTI EGBERTI EBORACENSIS ARCHIEPISCOPI CANONES DE REMEDIIS PECCATORUM.
 PRAEFATIO.
 
 
-[0443A] {#pl.89.0443a}
+[443A] {#pl.89.443a}
 De remediis peccatorum paucissima haec quae sequuntur ex priorum monimentis excerpsimus; in quibus tamen omnibus non auctoritate censoris, sed consilio potius compatientis usi sumus, solerter admonentes doctum quemque sacerdotem Christi, ut in universis quae hic annotata reperit, sexum, aetatem, conditionem, statum, personam cujusque poenitentiam agere volentis, ipsum quoque cor poenitentis curiose discernat, et secundum haec, ut sibi visum fuerit, singula quaeque judicet. Quibusdam namque a cibis abstinendo, 2 nonnullis genua saepius flectendo, sive in cruce stando, aut aliud aliquid hujusmodi, quod 3 ad purgationem peccatorum pertineat, faciendo, plurimis universa haec agendo, sua necesse est errata corrigere: quae universa in examine discreti debent pendere judicis.
 
 ### I. Excerptum de canonibus Catholicorum Patrum, vel poenitentiae ad remedium animarum domini Egberti archiepiscopi.
 
 
-[0443B] {#pl.89.0443b}
+[443B] {#pl.89.443b}
 I. Excerptum de canonibus Catholicorum Patrum, vel poenitentiae ad remedium animarum domini Egberti archiepiscopi.
 Institutio illa sancta, quae fiebat in diebus patrum nostrorum, rectas vias nunquam deseruit, qui instituerunt poenitentibus atque lugentibus suas passiones ad vera medicamenta salutis: quia diversitas culparum diversitatem facit poenitentibus medicamentorum, vel sicut medici corporum diversa medicamina vel potiones solent facere contra diversitatem infirmitatum, vel judices saecularium causarum. Diversa igitur judicia, qui boni sunt et recti, pensant et tractant, quomodo recte judicent inter miseros et divites, inter causam et causam. Quanto magis igitur, o sacerdotes Dei, diversa medicamenta animarum invisibilium hominibus pensare et tractare oporteat, ne per stultum medicum vulnera animarum 4 fiant pejora, Propheta dicente: Computruerunt et deterioraverunt cicatrices meae a facie insipientiae meae. O stulte medice, noli decipere animam tuam, et illius ne duplicem poenam accipies, 5 vel septupla vel millena. Audi Christum dicentem: Si caecus caecum duxerit, ambo cadent in foveam. Si tu non cogitas judicium meum, alter homo non audit neque videt, qui me judicet. O non intelligis quia Deus judex justus et fortis videt et audit, et in palam abscondita deducit, et reddit secundum opera: et item vere sunt nonnulli caecorum canum similitudine currentium ad cadavera mortuorum, vel corvorum volantium, qui ad sacerdotium vehuntur, qui non propter Dominum, sed plus propter honorem terrenum inhiantes, caeci 6 divina sapientia. De talibus dixit Gregorius Nazianzenus: Timeo hoc quod canes assectantur officium pastorale, maxime cum in semetipsis nihil pastoralis praeparaverint disciplinae. Ezechiel namque ait: Vae pastoribus Israel, qui pascebant semetipsos, et non gregem: lac bibebant, et lanis eorum operiebantur, et quod crassum fuit manducabant, quod fractum fuit non alligabant (Oseae IV) , etc. Item Ezechiel ait: Vae sacerdotibus, qui comedunt populi mei peccata, hoc est, sibi eorum sumentes victimas, et non orantes pro eis. Comedentes hostias, et non corripientes: qui ubi morituros homines audiunt, inde gaudentes praeparant se ad praedam quasi corvi ad cadavera mortuorum. Nunc ergo, fratres, qui voluerit 7 sacerdotalem auctoritatem accipere, in primis cogitet propter Deum, et praeparet arma ejus antequam manus episcopi tangat caput, id est, psalterium, lectionarium, antiphonarium, missale, baptisterium, 8 martyrologium, in anno circuli ad praedicationem cum bonis operibus, et computum cum cyclo, 9 hoc est jus sacerdotum. Postea autem suum poenitentialem, qui hoc ordine secundum auctoritatem canonum ordinatur, ut discretiones omnium causarum investiget primitus, sine quibus rectum judicium non potest stare, quia scriptum est: In nulla re appareas indiscretus, sed distingue quid, ubi, quandiu, quando, qualiter debeas facere. Non omnibus ergo in una eademque libra pensandum est, licet in uno constringantur vitio: sed discretio sit unoquoque eorum, hoc est inter divitem et pauperem; liberum, servum, infantem, puerum, juvenem, adolescentem, aetate senem, hebetem, gnarum; laicum, clericum, monachum, episcopum, presbyterum, diaconum, subdiaconum, lectorem; in gradu, vel sine; in conjugio, vel sine; peregrinum, 10 virginem, feminam, 11 canonicam, vel sanctimonialem 12 , debilem, infirmum, sanum. De qualitate pecudum vel hominum, continens vel incontinens, voluntate 13 vel in casu, in publico vel in abscondito, quasi compunctione emendet necessitate vel in voluntate, loca et tempora collationum constituerunt sancti apostoli. Deinde sancti Patres, et sanctus Penufius 14 : deinde canones sanctorum Patrum, deinde alii atque alii, ut Hieronymus, et Augustinus, et Gregorius, et Theodorus. Ex quorum omnium ista descripsimus dictis et sententiis veraciter, ut salvi sint omnes, et non pusillanimes, quia potentes potenter tormenta patientur (Sap. VI) . Item in Jesu filii Sirach: In judicando esto misericors, pusillis ut pater, et pro viro matri illorum (Eccles. IV) . Item sanctus Jacobus dixit: Judicium sine misericordia erit illi qui non facit misericordiam; superexaltat autem misericordia judicium (Jac. II) ut idem ipse consequatur: ut sanctus Benedictus, hoc est qui veram poenitentiam faciunt in jejunio et fletu, in eleemosynis, in orationibus, et perpetrata iterum non faciunt; et si faciunt, tamen non perseverant in eis, quia Deus dixit: Malum cogitasti, ignovi; malum dixisti, ignovi; malum fecisti, ignovi; perseverare vis in malo, non ignosco. Ergo qui perseverant in malo, non ignosce, sed judica judicium districtum secundum canones, ut alii timorem habeant.
 
 ### II. De fornicatione.
 
 
-[0445B] {#pl.89.0445b}
+[445B] {#pl.89.445b}
 II. De fornicatione.
 15 Adolescens si cum virgine peccaverit, annum unum poeniteat. Si semel et fortuito, levietur, et tamen usque ad annum plenum. Si intra viginti annos puella adolescens, tres quadragesimas, et ferias legitimas. Si propter hoc peccatum servitio humano additi sunt, quadraginta dies: si nitens tantum, et non coinquinatus, viginti dies poeniteat. Si vidua obstuprata, annum totum, et dies jejuniorum in altero: si usque ad generatum filium, annos duos integros, et duos alios levius. Si et occiderint, annos tres, et alios quatuor levius. Si monachus laicam, tres annos poeniteat; illa duos, et legitimas ferias. Si monacham laicus, duos annos poeniteat, et legitimas ferias; illa tres. Si usque ad generatum filium, annos quatuor: si et occiderint, septem annos poeniteat. Si quis vacans alterius uxorem polluit, duos annos poeniteat. Si uxoratus virginem, similiter: ita ut primo horum a sua contineat, si ei consenserit; alioquin addatur modus poenitentiae. Si uxoratus uxorem alterius, tres annos poeniteat: primo horum a propria consentiente abstineat. Si uxoratus ancillam suam, annum unum poeniteat, et tres quadragesimas, et legitimas ferias tribus mensibus primis, et a sua se contineat. Illa si invita passa est, quadraginta dies poeniteat: si consentiens, tres quadragesimas, et legitimas ferias. Si adolescens, sororem septem annos poeniteat: si matrem, septem annos, et quandiu vixerit, nunquam sine poenitentia. Si sodomitae, annos septem; si in consuetudine, annos septem; vel si monachus, annos septem. Qui cum pecude peccat, annum unum; si monachus est, duos annos. Qui saepe fornicantur laicus cum laica, tres annos poeniteant, et quanto saepius aut negligentius, tanto magis et tempus addat et modum. Qui diutius fornicationi, perjurio, latrociniis, caeterisque flagitiis servivit, annos septem poeniteat. Qui complexu feminae illecebroso, vel osculo polluitur, dies triginta poeniteat. Qui contactu ejus inverecundo ad carnem, tres menses poeniteat. Puer se ipsum voluntate polluens, triginta dies poeniteat; juvenis quadraginta. Qui in turpiloquio polluitur negligens, septem dies poeniteat. Qui impugnatione cogitationis et naturae inquinatur nolens, per quatuor dies quinquagenos psalmos canat, et quarta et sexta feria jejunet ad nonam vel ad vesperam. Qui in ecclesia consecrata nubunt: qui in ecclesia per somnium polluitur, tres dies poeniteat; uxoratus contineat se quadraginta dies anni ante Pascha et Natale Domini; et omni die Dominico, et quarta et sexta feria a conceptione manifestata, usque post natam sobolem. Vir contineat se ab uxorem tres menses. Uxor post natam sobolem abstineat se ab ecclesia, si filius est, dies triginta, si filia quadraginta. Sed in tempore menstrui sanguinis, nam qui tunc 16 sumpserit, triginta dies poeniteat, qui septem dies. Parens, cujus filius per negligentiam non baptizatus obiit, unum annum poeniteat, et nunquam sine aliqua poenitentia. Si sacerdos, ad quem pertinebat, vocatus venire neglexerit, ipse ob damnationem animae judicio episcopi sui castigetur. Sed in omnibus licet fidelibus, ubi forte morituros invenerint non baptizatos, imo praeceptum est, animas eripere a diabolo per baptisma: id est, benedictam simpliciter aquam in nomine Domini, baptizare illos in nomine Patris, et Filii, et Spiritus sancti. Intincto autem superfusus aqua, unde oportet eos qui possunt, fideles monachos maxime, et scientiam habere baptizandi, et si longius alicubi exierint, 17 eucharistiam semper secum habere.
 
 ### III. De occisione.
 
 
-[0446C] {#pl.89.0446c}
+[446C] {#pl.89.446c}
 III. De occisione.
 18 Qui occiderit monachum aut clericum, arma relinquat, et Deo serviat, vel septem annos poeniteat. Qui laicum, odii meditatione, vel possidendae haereditatis ejus, annos quatuor. Qui pro vindicta fratris, unum annum. Et in sequentibus duos annos, tres quadragesimas ac legitimas ferias. Qui per iram subitam et rixam, tres annos poeniteat. Qui casu, unum annum. Qui in bello publico, dies quadraginta. Qui jubente domino suo servus, dies quadraginta. Qui liber jubente majore suo innocentem, annum unum, et sequentes duas tres quadragesimas, et legitimas ferias. Qui super rixam ictu debilem vel deformem hominem reddit, impensas in medicos, et maculae pretium, et opus ejus, donec sanetur, restituat, et dimidium annum. Si vero non habet unde restituat haec, annum integrum. Qui ad feriendum hominem surrexerit, volens eum occidere, duas septimanas poeniteat. Si clericus fuit, septem menses. Quod et si vulneraverit, dies quadraginta. Si clericus, annum totum. Sed et pecuniam pro modo vulneris, licet lex non 19 commendat, cui inflixit tribuat, ne laesus 20 scandalizet. Mulier partum suum ante dies quadraginta sponte perdens, unum annum poeniteat. Si vero post quadraginta dies, tres annos poeniteat. Si vero postquam natus fuit, quasi homicida. Sed distat multum, utrum paupercula 21 per difficultatem nutriendi, an fornicaria, causa sceleris celandi faciat. Qui perjurat sciens, compulsus a domino suo, tres quadragesimas poeniteat, ac legitimas ferias. Qui sciens virtutem juramenti vel perjurii, perjurat in manu episcopi aut presbyteri, vel altari, vel cruce consecrata, tres annos poeniteat. Si vero in cruce non consecrata, unum annum poeniteat. Si autem in manu hominis, apud 22 Graecos nihil est. Qui 23 seducit nescium perjurare pernoxio, qui et postea perjurium suum cognovit, unum annum poeniteat.
 
 ### IV. De immunda carne.
 
 
-[0447B] {#pl.89.0447b}
+[447B] {#pl.89.447b}
 IV. De immunda carne.
 Qui manducat carnem immundam aut dilaceratam a bestiis, quadraginta dies poeniteat. Si necessitate famis cogente, multo levius. Mus si ceciderit in liquorem, tollatur inde, et aspergatur liquor ille aqua benedicta: si vero mortuus sit, abjiciatur totus liquor, nec ab hominibus sumatur, sive lac sit, sive cerevisia, vel aliquid hujusmodi: quod si mortuus sit, liquor ille in quo mus vel mustela incidens moritur, purgetur, et aspergatur aqua sancta, et sumatur, si necessitas sit. Si avis stercoraverit in quemcunque liquorem, hujusmodi tollatur stercus, et mundetur cibus aqua benedicta, et sumatur. Qui sanguinem nescius cum saliva sorbet, non ei nocebit; qui manducans proprio polluitur inscius, non ei nocet. Si autem scit, poenitentiam agat juxta modum pollutionis.
 
 ### V. De capitalibus criminibus.
 
 
-[0447C] {#pl.89.0447c}
+[447C] {#pl.89.447c}
 V. De capitalibus criminibus.
 
 
-[0447D] {#pl.89.0447d}
+[447D] {#pl.89.447d}
 Nunc igitur capitalia crimina secundum canones explicabo. Prima 24 superbia, invidia, fornicatio, inanis gloria, ira longo tempore, tristitia saeculi, avaritia, ventris ingluvies. Augustinus adjecit sacrilegium, id est, sacrarum rerum furtum, et hoc est maximum furtum, vel idololatriis servientem, id est, auspiciis, et reliqua. Deinde adulterium, falsum testimonium, furtum, rapina, ebrietas assidua, idololatria. Molles, sodomitae, maledici, perjuri. Ista sunt ergo capitalia crimina. Sanctus Paulus et Augustinus, et alii sancti computaverunt, pro istis fieri oportere eleemosynas largas, et longum tempus jejunium teneatur. Id est, ut alii judicant, pro capitalibus, id est, adulteris, homicidis, perjuris, fornicariis, et similibus. Laicus quatuor annos poeniteat, clericus quinque, subdiaconus sex, diaconus octo, presbyter decem, episcopus duodecim, si consuetudo erat.
 
 ### VI. De minoribus peccatis.
 
 
-[0448A] {#pl.89.0448a}
+[448A] {#pl.89.448a}
 VI. De minoribus peccatis.
 Id est, furtum, falsum testimonium, et similibus. Laici annum unum, clerici duos, subdiaconus tres, diaconus quatuor, presbyter quinque, episcopus septem annos poeniteant. Item sodomitis si consuetudo erat, episcopus quatuordecim annos poeniteat, presbyter duodecim, diaconus decem, subdiaconi octo, clerici septem, laici quinque: monachus si fornicationem facit cum ancilla Dei, quatuor annos poeniteat: si cum puella, septem annos poeniteat. De parricidis vel fratricidis, quidam septem, quidam quatuordecim et septem.
 
 ### VII. De cupiditate caeterisque flagitiis.
 
 
-[0448B] {#pl.89.0448b}
+[448B] {#pl.89.448b}
 VII. De cupiditate caeterisque flagitiis.
 Item cupidus vel avarus, vel ebriosus, vel superbus, vel invidus, vel rapax, vel iracundia longa, vel maledicus, vel his similia 25 , quae enumerare longum est, tres annos poeniteat. Item 26 si clericus cum quadrupede fornicaverit, duos annos poeniteat, subdiaconus tres, diaconus quinque, presbyter septem, episcopus decem annos poeniteat. Qui cum matre fornicaverit, quindecim annos poeniteat. Si cum filia vel sorore, duodecim annos poeniteat. Qui cum fratre naturali fornicaverit per commixtionem carnis, ab omni carne se abstineat, quindecim annos poeniteat. Si clericus venationes exercuerit, annum unum poeniteat, diaconus duos, presbyter tres. Si presbyter, vel diaconus, vel monachus uxorem duxerit, in conscientia populi deponatur. Si adulterium perpetraverit cum ea, et in conscientia populi devenit, projiciatur extra Ecclesiam, et inter laicos poeniteat quandiu vixerit. Qui dimiserit uxorem suam alteri conjugi, septem annos poeniteat. Si clericus homicidium fecerit, et proximum suum occiderit, decem annos poeniteat, exul septem poeniteat, si odii meditatio fuit. Si laicus homicidium fecerit per furorem, et meditationem, quatuor annos poeniteat, vel quinque, vel septem annos poeniteat. Si per rixam, quatuor annos poeniteat. Item qui immolat daemonibus in magnis, si consuetudo est, decem annos poeniteat: in minimis annum unum: auguriis et divinationibus, quinque annos poeniteat. Emissores tempestatum septem annos poeniteant; ut poenitentia semper isto ordine servata sit ab uno anno, et deinceps de qualicunque peccato: id est, in unaquaque hebdomada tres dies vino, et sine medone, carne: et jejunet usque ad vesperam, et manducet de sicco cibo, et tres quadragesimas semper de sicco cibo, et jejunet tres dies ad nonam, et tres ad vesperam; et in diebus Dominicis, et in Natale Domini quatuor dies, et in Epiphaniam, et in Pascha, usque in albas, et Ascensionem Domini, et Pentecosten, et sancti Michael, et sanctae Mariae, et sancti Joannis Baptistae, et duodecim apostolorum, et sancti Martini, et illius sancti festivitatem, qui in illa provincia est in his praedictis diebus 27 faciat charitatem, sicut sui compares, clerici sive laici. Ebrietatem et ventris distentionem in omnibus caveant. Faciant quod Apostolus dicit: Sive manducatis, sive bibitis, vel quidquid facitis, omnia ad gloriam Dei facite (I Cor. X) . Tunc ergo digna poenitentia est, si hoc impleatur.
 
 ### VIII. De clericorum poenitentia.
 
 
-[0449B] {#pl.89.0449b}
+[449B] {#pl.89.449b}
 VIII. De clericorum poenitentia.
 Item in canone apostolorum 28 indicatur, ut episcopus, presbyter, diaconus, qui in fornicatione aut perjurio, aut furto captus est, deponatur, non tamen communione privetur, quia non judicat Deus bis in idipsum (Nahum, sec. LXX) . Si quis pontifex fornicationem faciens, naturalem judicabit, duodecim annos poeniteat; per multas lacrymas et eleemosynas veniam a Domino petat; post annos tres vel quatuor levius. Presbyter cum puella non praelato monachi voto annos tres vel quatuor poeniteat, tres quadragesimas, et quartas et sextas ferias semper de sicco cibo. Si cum ancilla Dei, aut cum masculo, plus addetur, id est, septem annos poeniteat, si consuetudo est. Similiter diaconi, si monachi non sunt, duos vel tres annos poeniteant. Sic et monachus sine gradu, si cum puella, annos tres. Si diaconus vel monachi sunt, quinque vel septem annos poeniteant: si sine voto, monachi cum puella, novem annos vel decem poeniteant. Clericus sine voto monachi fornicatus, unum annum poeniteat. Si frequenter, duos annos poeniteat. Si cum canonica, duos annos; frequenter, tres. Si genuerit filium, plus poeniteat, id est, quatuor vel quinque annos, alii dicunt septem exul fiat. Sic et virgo sanctimonialis cum laicis sine gradu, si clericus, qui canonici sunt unum annum; frequenter, duos. In gradu autem, sicut monachus, id est, tres annos. Theodorus dixit: Monachus faciens fornicationem, et non invenit, unum annum poeniteat et dimidium. Item monachus faciens cum puella, sex annos poeniteat. Laicus maculans se cum ancilla Dei, annos duos poeniteat. Si genuerit ex ea, tres annos poeniteat. Si sine conjugio sunt, tres quadragesimas; quidam quadraginta dies judicant, id est, consuetum. Item sodomitae quidam, decem, id est, qui saepe fecerit, vel in gradu quidam septem annos, quidam annum, ut mollis quidam centum dies, ut pueri, viri inter annos, si pueri duos annos. Qui cum pecude peccaverit, vel jumento, decem annos poeniteat, quidam septem, quidam tres, quidam unum, quidam centum dies, ut pueri. Oportebat discretionem esse inter qualitatem pecudum, vel hominum, sicut supra diximus. Item episcopus, si cum quadrupede fornicaverit, octo annos poeniteat. Si consuetudo, decem, presbyter quinque, diaconus tres, clericus duo.
 
 ### IX. De juramento.
 
 
-[0450A] {#pl.89.0450a}
+[450A] {#pl.89.450a}
 IX. De juramento.
 Qui juramentum fecerit in ecclesia, aut in Evangelio, sive in reliquiis sanctorum, septem annos poeniteat. Alii duodecim annos judicant. Sive in manu episcopi aut presbyteri vel diaconi, sive in cruce consecrata, unum annum poeniteat. Alii tres vel quatuor judicant. Et in cruce non consecrata, unum annum, vel septem menses, ut aliis: qui autem seductus ignorans, et postea cognoscit, unum annum poeniteat, vel tres quadragesimas, vel quadraginta dies poeniteat. Si quis coactus pro qualibet causa necessitatis, tres quadragesimas, alii tres, annum unum, et ex eis in pane et in aqua, ut alii judicant. Item perjuri tres annos, qui suspicatur priusquam jumentum ducatur, et tamen jurat per consensum, duos annos poeniteat. Si quis in manu laici juraverit, apud Graecos nihil est.
 
 ### X. De abstinentia mulierum.
 
 
-[0450B] {#pl.89.0450b}
+[450B] {#pl.89.450b}
 X. De abstinentia mulierum.
 Mulier abstineat se a viro suo, quando conceperit, antequam pepererit: et post partum quadraginta dies. Qui autem nupserit his diebus, decem dies poeniteat, vel triginta, vel viginti. Qui in matrimonio sunt, abstineant se tres quadragesimas, et poeniteat, vel triginta, vel viginti. Qui in matrimonio sunt, abstineant se tres quadragesimas, et in dominica nocte, et in sabbato et feria quarta et tertia, qui legitime sunt, et tres noctes abstineant se, antequam communicent. Qui in quadragesima ante Pascha cognoscit uxorem suam, et noluit abstinere, unum annum poeniteat, vel suum pretium reddat ad ecclesiam, vel pauperibus dividat, vel viginti sex solidos reddat. Si per ebrietatem vel aliqua causa accesserit sine consuetudine, quadraginta dies poeniteat. Mulier si divinationes fecerit, vel incantationes diabolicas, unum annum poeniteat, vel tres quadragesimas, vel quadraginta dies, juxta qualitatem culpae. Mulier si aliquem interfecerit, imitantem maleficia sua, id est, per poculum, aut per artem aliquam, quatuor annos poeniteat. Si paupercula, quatuor annos. Mulier si occiderit filium suum per homicidium, undecim annos poeniteat.
 
 ### XI. De auguriis vel divinationibus.
 
 
-[0450D] {#pl.89.0450d}
+[450D] {#pl.89.450d}
 XI. De auguriis vel divinationibus.
 Auguria vel sortes, quae dicuntur falsa sanctorum, vel divinationibus observare, vel quarumcunque scripturarum inspectione futura promittunt, vel votum voverit 29 in arborem vel in quamlibet rem, excepta ecclesia, si clericus laici, excommunicentur ab ecclesia, vel tres annos clericus poeniteat, laici duo vel uno et dimidio. Mulier si filium suum supra tectum ponit, vel in fornacem, pro sanitate febrium, quinque annos poeniteat. Nolite exercere, quando luna obscuratur, ut clamoribus ac maleficiis sacrilego usu, se defensare posse confidunt. 30 Caragios et divinos praecantatores 31 , laici tres dies sine cerevisia vel vino et carne, alii duodecim dies. Si fidelis laicus sit, qui pro nequitia inebriat alterum, quadraginta dies poeniteat. Si vomitum facit infirmitatis causa, sine culpa est.
 
 ### XII. De ebrietate.
 
 
-[0451A] {#pl.89.0451a}
+[451A] {#pl.89.451a}
 XII. De ebrietate.
 Si per ebrietatem vel voracitatem evomuerit eucharistiam, quadraginta dies poeniteat clericus monachus, diaconus sexaginta, presbyter septuaginta, episcopus 32 centum decem. Si infirmitatis causa, septem dies unusquisque: sine infirmitatis causa, sacrificii die quatuor dies: quidam psalterium, quidam bis psalterium 33 suum sacrificii die in ignem projecit, vel in flumine, centum psalmos cantet. Si canes comedunt talem vomitum, centum diebus, si scit: si non scit, quadraginta. Qui vero inebriantur contra praeceptum Domini, si votum sanctitatis habent (hoc est ebrietas, quando statum mentis mutat, et linguae balbutiunt, et oculi turbantur, et vertigo erit, et ventris distensio, ac dolor sequitur), si clericus sit, quatuor dies poeniteat, monachus quatuordecim; diaconus quatuor hebdomadas, presbyter quatuor, episcopus quinque, praelati tres sine vino et carne.
 
 ### XIII. De eucharistia.
 
 
-[0451B] {#pl.89.0451b}
+[451B] {#pl.89.451b}
 XIII. De eucharistia.
 Si quis eucharistiam negligentiae causa perdiderit, unum annum poeniteat, tres quadragesimas, seu quadraginta dies poeniteat. Si sacrificium in terra ceciderit causa negligentiae, quinquaginta psalmos cantet. Qui neglexerit sacrificium, ut vermes in eo sint, ut colorem non habeat, saporemque, viginti dies poeniteat vel triginta, vel quadraginta, et 34 in igne accendetur: cinis ejus sub altare abscondatur. Si usque ad terram ceciderit, unum diem poeniteat: si 35 stella arserit, altare ceciderit, triginta dies poeniteat. Qui in ecclesia modicam partem perdiderit, et non invenerit, viginti dies poeniteat, unoquoque die psalmos quadraginta cantet. Qui autem in 36 plebem suum chrismalem perdiderit, et non invenerit, quadraginta dies poeniteat, vel tres quadragesimas. Qui perfuderit 37 calicem in finem solemnitatis, triginta dies poeniteat.
 
 ### XIV. De diversis causis.
 
 
-[0451C] {#pl.89.0451c}
+[451C] {#pl.89.451c}
 XIV. De diversis causis.
 Qui 38 creaturam perdiderit, ithus, tabulas, aut schedulam suam, sal benedictum, panem novum consecratum, vel aliquid huic simile, quatuor dies poeniteat. Qui morticinum inscius comederit, quadraginta dies poeniteat: si autem sciens, centum dies poeniteat. Qui 39 fraudatum comedit, et est inops vel hebes, quatuor dies poeniteat: sani autem et infirmi, si sciunt, quadraginta dies poeniteant. Qui saepe faciunt, tres quadragesimas, vel annum. Qui comedit vel bibit intinctum a familiari bestia, id est, cane, vel catto, et scit, centum psalmos cantet, vel unum diem jejunet. Si quis dederit alicui liquorem in quo mus vel mustella mortua inveniuntur, si saecularis, quatuor dies poeniteat, in coenobiis trecentos psalmos cantet. Qui postea noverit quod talem potum biberit, 40 psalterium cantet. Si quis semicoctum comederit inscius, tres dies poeniteat, vel psalterium cantet. Sciens autem, quatuor dies poeniteat. Pro modico furto, triginta dies poeniteat in viginti annos. Pueri decem annorum aliquod furtum facientes, quatuor dies poeniteant. Si quis intinxerit manum in aliquo cibo, et non idonea manu, centum 41 palmadas emendetur. Si in farina aut in aliquo cibo sicco aut in pulte aut lacte coagulato mus vel mustella mortua inveniuntur, quod in circuitu ejus remanserit, projicietur foras: et quod reliquum est manducetur. Item qui autem, quod in poenitentiale scriptum est, implere poterit, bonum est; qui autem non potest, consilium damus per misericordiam Dei in primitus pro uno die in pane et aqua quinquaginta psalmos 42 genuflectendo, aut sine flexu septuaginta psalmos, intra ecclesiam, vel in uno loco per ordinem psallat: et pro uno die valent ducentae genufluxiones, vel unus denarius 43 pro die valet, et tres eleemosynas tres pauperes valent: quidam dicunt quinquaginta 44 percussiones, quinquaginta psalmi pro uno die valent. Id est, hieme, in autumno, et in verno, centum percussiones vel psalmos, et in aestate, centum quinquaginta psalmos vel percussiones. Item pro uno mense, quod in pane et aqua poenitere debet, psalmos in genuflexu, vel sine flexu, id est, sexcentos octoginta, et postea omnes dies reficiant ad sextam, nisi quarta et sexta feria jejunet ad nonam. A carne 45 et vino abstineat se, alium cibum postquam psallat sumat. In secundo anno remissior poenitentia erit, de Natali Domini usque in Epiphania, et illos praedictos dies, qui supra scribuntur, qui impoenitentiae non computantur. Item qui non potest sic agere poenitentiam, sicut superius diximus, in primo anno eroget in eleemosyna solidos viginti tres, pro uno anno in pane et aqua, donet in eleemosyna solidos viginti duos, et in unaquaque hebdomade unum diem jejunet ad nonam, et alium ad vesperum, et 3 quadr. in 2 viginti solidos, pro tribus annis octodecim solidos, quae sunt sexaginta quatuor solidi. Potentes homines pro culpis criminalibus faciant, ut Zachaeus ait: Domine omnium bonorum meorum dimidium do pauperibus, et si quid aliquid injusti abstuli, in quadruplum reddam (Luc. XIX) : et de mancipiis dimittat liberos, et captivos redimat, et a quo die desinat peccare non desinat communicare, 46 sicut apostolus ait: Qui per corpus peccat, per corpus emendat, hoc est jejuniis et vigiliis, et orationibus ad Dominum, qui conversus fuerit, et omne malum fecit, in effundendum sanguinem, in furto, in fornicatione, in mendacio, et juramento, et omnibus malis: et postea Deo servire vult usque in finem, tres et duos annos poeniteat, vel quomodo sacerdos judicet. Ipse tamen cogitet de medicamento animarum, quomodo suam vel eorum animas servare valeat in erudiendo, in docendo sanum sermonem, quod qui bene ministrat, bonum gradum sibi acquirit apud eum qui est super omnia Deus benedictus in saecula saeculorum. Amen.
 
 ### XV. Item de pretio anni, vel diei.
 
 
-[0454A] {#pl.89.0454a}
+[454A] {#pl.89.454a}
 XV. Item de pretio anni, vel diei.
 47 Primo anno quidam promiserunt quatuor triduanas, interveniente una nocte. Alii aiunt duodecim triduanae: hoc est semel in uno mense triduanas quidam dixerunt. Quidam verberibus aut in vigiliis insistendo, quatriduum: alii sic, alii vero sic. Pretium autem diei, hoc est 48 agapen, duobus vel tribus pauperibus. Alii totum psalterium, id est, in aestate, in hieme vero, et in verno vel autumno quinquaginta psalmos. Quidam duodecim plagas vel percussiones, vel plus minus, vel discernat tempora. Quidam in labore alieno, vel inflectendo quadraginta bis desinat, quadraginta ter desinat, 120 sexies desinat, et addetur 10, secundo 20, superiori 30, si labor non sit.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Hunc titulum ita restitui ex iis quae in Praemonitione ad Opera Canonica Ecgberti superius animadverti, cum in praecedentibus omnibus Labbei editionibus libellus iste sub hoc alio paruerit: Venerabilis Bedae Presbyteri Canones, etc. Portionem autem esse amplioris Operis ab Ecgberto confecti, ibidem ex Ballerinis admonui. [MANSI.] Poenit., aliis eleemosynas dando. Poenit., ad animae salutem. Poenit., putrescant, etc. Poenit., vel septuplas vel millenas. Poenit., divinae fortitudinis. Poenit., sacerdotis nomen habere. Poenit., computus canon poenitentialis. Poenit., tum commendationibus animarum, homilias per circulum anni Dominicis diebus et singulis festivitatibus plebibus praedicandas. Poenit., indigenam. Poenit., viduam. Poenit., monacham. Poenit., voluntate, necessitate vel casu. Poenit., Paphnutius. Multos ex canonibus hujus sequentiumque capitum reperire est apud Burcardum, Ivonem, Anselmum, Gratianum, Panormiam similesque juris canonici promoscondos, ut observavit V. C. Antonius Augustinus in notis ad hoc poenitentiale. Poenit., Nupserit vel junxerit. Forte, chrisma, inquit Ant. Aug. Nonnulla hic sunt quae non congruunt cum Poenitentiali; sed forte hic suo sensu Ecgbertus scribit; in Poenitentiali vero Isidori verbis loquitur.[MANSI.] Poenit., jubeat, imperet. Poenit., scandalizetur. Poenit., pro difficultate. Paganos, Ἕλληνας videtur intelligere. Poenit., seductus nescius perjurare, pejerat et postea. Septem capitalia crimina vulgo hac voce consignantur: S. A. L. I. G. I. A. Veteres variant. Vide Cassianum, Theodulphum, Burchardum et poenitentiales libros. Poenit., faciens. Perturbari ordinem putat Ant. Aug. quod haec ex diversis scriptoribus variis temporibus fuerint sumpta. Id est utatur eodem cibo ac potu quo illi. Poenit., XXV judicatur. Poenit., vel persolverit ad arborem, vel lapidem, vel ad quamlibet. Cariagios: alibi dicuntur, divini, divinatores, sacrilegi, forticularii, etc. Poenit., phylacteria etiam diabolica, et vel characteres diabolicos, vel herbas, vel succos suis, vel sibi impendere tentaverit. Nonaginta. Facilis lapsus ex XC. in CX. Haec sic emendat Ant. Aug.: si suum sacrificium, etc. Poenit., et vermis comburatur. Poenit., stillaverit et in alt. c. Poenit., plebe. Poenit., aliquid super altare de calice dum solemnitas missae celebratur. Ant. Aug., cratheram. Ant. Aug., furto aut fraude quaesitum. Poenit., CL psalmos. Poenit., palmatis. Poenit., genibus flexis in ecclesia. Poenit., si pauper est: si dives tres denarii. Poenit., palmatas. Poenit., et sagimine. Non in epistolis S. Pauli ut nec illud quod vulgo jactatur, Per quae quis peccat per haec et punitur. Poenit., pro uno anno quidam permiserunt. Lege agape.

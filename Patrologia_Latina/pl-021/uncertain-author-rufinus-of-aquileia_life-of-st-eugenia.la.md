@@ -1,17 +1,17 @@
 ---
-id: pl.021.2380
-sigla: pl.21.life-of-st-eugenia
+id: pl.021.2380.la
+work: pl.021.2380
 title: "Life of St. Eugenia"
-work: "Life of St. Eugenia"
 creator: "Uncertain author (Rufinus of Aquileia?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21–1118D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2380.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Life of St. Eugenia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author (Rufinus of Aquileia?)  
 **Series**: PL 21  
 **Columns**: 21–1118D  
-
 [21] {#pl.21.21}
 Vita Sanctae Eugeniae
 VITA SANCTAE EUGENIAE VIRGINIS AC MARTYRIS AUCTORE INCERTO.
@@ -254,7 +253,7 @@ CAPUT XXX. Matri apparet, et mortem praedicit.
 Claudia autem mater ejus, cum ad ejus sepulchrum fleret, apparuit ei vigilanti in medio noctis silentio, auro texta cyclade induta, cum multo populo virginum, et dixit ei: Gaude et laetare, quia et me introduxit Christus in exultationem sanctorum, et patrem meum in patriarcharum numerum. Ecce, die Dominico et te suscipiet in gaudium sempiternum. Commenda filiis tuis fratribus meis custodire signaculum crucis, ut efficiantur nostri participes. Ecce, loquente ea, facta est claritas, quam oculus ferre non poterat: et Angeli transeuntes, hymnum dicebant Deo inenarrabilibus vocibus. Hoc solum intelligebatur quod nomen Jesu Christi et Spiritus sancti in ipsis laudibus resonabant. Gloria et honor Patri, et Filio, et Spiritui sancto, et nunc, et semper, et in saecula saeculorum, Amen.
 
 
-[21] {#pl.21.21}
+[21] {#pl.21.21.2}
 EUGENIAE] Martyrologium Romanum 25 Decembris: Romae in coemeterio Aproniani S. Eugeniae virginis, quae tempore Gallieni Imperatoris post plurima virtutum insignia, post sacros virginum choros Christo aggregatos, sub Nicetio urbis praefecto diu agonizans, novissime gladio jugulata est. Menolog. Graecorum 24 Decemb. Acta ejus compendiose retexens: Certamen S. Eugeniae martyris et sociorum. Haec fuit sub Commodo Imp. filia Tribuni in urbe Roma. Missus autem pater ab Imperatore in civitatem Alexandriae, ut tribunatus magistratum gereret, secum vexit uxorem et filios, quorum una fuit B. Eugenia: quae cum literas edisceret, et in multorum librorum lectione versaretur, incidit in epistolas sancti Apostoli Pauli, ex quibus Christi fidem didicit. Itaque patrios tumultus et mundi fallaciam derelinquens, cum duobus eunuchis ad monasterium quod est ante civitatem Alexandriae se contulit, virili habitu induta. Accepta igitur hospitio ab Heleno episcopo, caussam addens quare illuc venisset, divino Baptismate cum iis quos secum duxerat dignata est, et in ordinem monachorum aggregata, et post aliquod tempus, monasterii curam sibi creditam suscepit. Ubi propter miracula, quae per illam Deus efficiebat, facta est familiaris mulieri cuidam ordinis senatorii, quae Melanthia vocabatur: accusata postea est ab illa, quasi ad coitum illam provocasset; crimen objiciens, quod illius naturae repugnabat: existimans enim marem esse propter speciem habitus, ejus pulchritudine vulnerata cum saepe periculum faciens, ab ea repulsa esset, detulit illam ad Philippum tribunum. Cum vero pater illam accersiri jussisset, veritas detecta est, non solum quod in habitu viri esset mulier, sed etiam quod tribuni esset filia: quare patrem, matrem, et multos ex familia, ad Christianorum fidem attraxit; et pater quidem tribuni dignitate deposita baptizatus est, postea et martyrii perfectionem assecutus, irruentibus in eum in templo idolorum infidelibus, qui et illum gladiis interfecerunt: sancta vero Eugenia Romam adducta est cum matre et fratribus, Proto et Hyacintho eunuchis, qui obtruncati sunt; ipsa vero saxo gravi alligata in Tiberim flumen projecta est, atque illinc servata, gladio consummationem accepit. Menaea quoque 24 Decemb. aliquot iambis Vitam ejus perstringunt.
 
 
@@ -282,7 +281,7 @@ Aquilio, Aquilii.] Vetus editio Aquilio Aquilini. Baronius tomo II. anno Christi
 Quod Baronius ibidem existimat Eugeniam desponsam Aquilio Consuli, existimo eum sumpsisse ex Metaphraste, ubi dicitur Aquilius Eugeniam despondisse, sed intelligi, non sibi, sed filio, ut Latinus hic textus habet. Nam parentes filiis sponsas spondebant, despondebant. [ROSWEYDUS.] Basternam.] Paulo post vocat vectorium. Ammianus lib. 14. Quo comitatu matronae complures, opertis capitibus, et basternis, per latera civitatis cuncta discurrunt. Vide Onomasticon. [ROSWEYDUS.] Basterna nos tres.] Ita recte Ms. Male in editis, basternos tres. [ROSWEYDUS.] 1 Hunc ex Rufino sumsisse res clamat. Vide infra nos col. 1113. not. j. Ignem.] Similis narratio de Heleno abbate habetur lib. 2. de Vitis Patrum cap. 9. ubi iisdem, ut hic, verbis ardentes prunas vestimento ferebat illaeso, uter ex altero 9 sumpserit, non facile dixero. Potius vel hinc colligas, Rufinum etiam hujus Vitae auctorem esse, ut lib. 2. de Vitis PP. Eamdem historiolam de Heleno habet Palladius c. 58. [ROSWEYDUS.] Flammas intrat.] Frequens ea ad ignem provocaris, cum argumenta alia ad fidem probandam, et propagandum desunt in sacris historiis. Exempla varia congessi in Dissertatione mea: De fide haereticis servanda, cap. 42. [ROSWEYDUS.] Antea vitasset scriptum erat. Fortasse virulentiam rescribendum est. Omnino sumtum hoc videtur ex eo convicio, quo Melaniam S. Hieronymus Epist. CXXXIII. ad Ctesiphontem perstrinxit ubi, eam dixit, cujus nomen nigredinis testatur perfidiae tenebras. Scilicet μελανία Graece, nigredinem sonat in Latino. Ex quo colligas novo argumento, Rufinum scriptionis hujus auctorem non esse, qui certe numquam his fuisset verbis usus, quibus Melaniam comitem suam, sanctissimam feminam, S. Hieronymus acute nimis impetivit. Nunc decimo anno.] Baronius tomo II anno Christi 204. Zephirini Papae 1. Severi Imperatoris 10. Haud adeo mirum, inquit, videri debet, tam diu Philippum in ejus muneris functione perseverasse. Cum enim ea maximi omnium momenti esset Augustalis dicta praefectura ( Aegypti ) quam veluti Romani imperii obsidem sibi Augustus servaverat, nec quempiam Senatorum ad eam mitti debere sanciverat, sed ex equestri ordine aliquem virum optimum, qui nullas umquam principatus amore turbas ciere posset: nactus semel quempiam fidelissimum virum, ea praefectura dignum, Imperator haud facile dimovebat: quod paci et securitati Romani imperii id expedire potissimum sciret, cum Aegyptii essent omnium studiosissimi novarum rerum, atque levissimi ad concitandas turbas et rebellandum. Sed haec Dio pluribus. [ROSWEYDUS.] Qui commoti.] Baronius tomo II, anno Christi 204. Zephyrini Papae 2. Severi Imper. 10. persecutionem a Severo excitatam ponit. Movisse quoque, ait, videtur stomachum Severo ad persecutionem fidelium excitandam, quod intelligeret, nobilissimam omnium Aegypti praefecturam Augustalem administrantem Philippum jam Christianum redditum esse. Hactenus Baronius. Cum dicatur hoc capite vitae decimum annum esse, quo Philippus praefecturam suscepit, non quadrat hic computus cum anno septimo Commodi, quo dicitur praefecturam suscepisse. [ROSWEYDUS.] Ut regem.] Baronius supra anno Christi 204. Quod autem in ea epistola Severus dicat (apud Metaphrastem ex versione Herveti): Te tamquam regem potius, quam praefectum elegit Aegypti praesidem: Illud plane comprobat, quod in haec verba scribit Tacitus: Aegyptum jam inde a divo Augusto equites Romani obtinent loco regum. Ita visum expedire provinciam aditu difficilem, annona foecundam, superstitione ac lascivia discordem, et mobilem, et insciam legum, ignaram magistratuum, domi retinere.[ROSWEYDUS.] In Episcopatum ejus.] Baronius tomo II. anno Christi 204. Zephyrini Papae 2. Severi imp. 10., ait, corrigendum in Actis Philippi, quod dicitur factum fuisse episcopum Alexandrinum. Nam, inquit Notat. ad diem 13. Septemb. ejus praefectura saecularis, et non sacerdotalis fuit. Eusebius etenim cum tam in Chronico, quam in historia texit seriem episcoporum Alexandrinorum, Nicephorus Episcopus et Nicephorus Callistus, et alii, qui id ipsum praestiterunt, nullus ipsorum inter Alexandrinos episcopos adnumerat Philippum. [ROSWEYDUS.] Perennius praefectus.] Ita Ms. In editis, Herennius. Apud Metaphrastem, Terentius. Baronius anno proxime notato: Quod, Laetum, inquit, Eusebius nominat, idem fortasse Terentius Laetus dictus est. Perennium habent Menaea, manuscripti, Ado, et Usuardus in Martyrologio. Occurrit etiam his temporibus Herennius Celsus, apud Trebellium Pollionem in 30. tyrannis in Aemiliano. Unde videtur colligi posse, Herennium tunc Augustalem Aegypti praefectum fuisse. [ROSWEYDUS.]
 
 
-[1118C] {#pl.21.1118c}
+[1118C] {#pl.21.1118c.2}
 Percusserunt eum.] Baronius tomo II. anno proxime citato: Quod vero, ait, Eusebius, de Martyribus in Aegypto passis agens, nullam de Philippi hujus martyrio mentionem habuerit, inde fortasse accidit, quod eum necis ipsius caussa praeteriit. Quod enim a sicariis clam occisus esset, nec publica aliqua, quae sciretur, Christiani nominis confessio praecessisset, ab eo praetermissus esse videri potest: cum alloqui permulta majoris quoque momenti ab eo (ut in singulis fere annis videre est) esse silentio praetermissa, nullum sit dubium.
 
 

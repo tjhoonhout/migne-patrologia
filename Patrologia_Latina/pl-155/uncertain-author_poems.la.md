@@ -1,17 +1,17 @@
 ---
-id: pl.155.853
-sigla: pl.155.poems
+id: pl.155.853.la
+work: pl.155.853
 title: "Poems"
-work: "Poems"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1291D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/853.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Uncertain author  
 **Series**: PL 155  
 **Columns**: 155–1291D  
-
 [155] {#pl.155.155}
 Carmina
 CARMINA.
@@ -41,7 +40,7 @@ II. Chant des Pèlerins 2 .
 Audi nos, rex Christe; Audi nos, Domine, Et viam nostram dirige! Deus, miserere; Deus, miserere Et viam nostram dirige 3 ! O trine et une, Cunctis [ l. cunctos] nos protege, In hoc sancto itinere. Ducem nobis praebe, Angelum adhibe Qui nos deducat ante te! Iter nostrum rege, Ab hoste defende Et ad patriam reduce Dexteram extende, Sinistram submove, Ab adversis nos defende! Tu, formator bone, Jube nos vivere In regno tuo [ l. regni tui] lumine! Gloriam [ l. gloria] aeterne Maneat cum Patre In saeculorum saecula [ l. tempore]. Amen.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 Precibus ap. Saville; mais dans le reste de la pièce le dernier vers du couplet rime avec les trois premiers: pressuris, que propose l' Histoire littéraire, t. XV, p. 338, donne au vers une syllabe de plus qu' il ne doit avoir.
 
 

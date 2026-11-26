@@ -1,17 +1,17 @@
 ---
-id: pl.138.1091
-sigla: pl.138.election-of-king-odo
+id: pl.138.1091.la
+work: pl.138.1091
 title: "Election of King Odo"
-work: "Election of King Odo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1091.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Election of King Odo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Electio regis Odonis
 ODONIS REGIS ELECTIO. ( An. 888. Dec. vel 889 Jan. )

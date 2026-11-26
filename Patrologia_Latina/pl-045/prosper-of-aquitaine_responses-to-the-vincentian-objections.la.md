@@ -1,17 +1,17 @@
 ---
-id: pl.045.7758
-sigla: pl.45.responses-to-the-vincentian-objections
+id: pl.045.7758.la
+work: pl.045.7758
 title: "Responses to the Vincentian Objections"
-work: "Responses to the Vincentian Objections"
 creator: "Prosper of Aquitaine"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7758.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Responses to the Vincentian Objections
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Prosper of Aquitaine  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 Responsiones ad objectiones Vincentianas
 PROSPERI AQUITANI PRO AUGUSTINI DOCTRINA RESPONSIONES AD CAPITULA OBJECTIONUM VINCENTIANARUM.. Liber unus.
@@ -76,5 +75,5 @@ OBJ. XVI. Quia magna pars illa fidelium atque sanctorum, quae ad aeternam mortem
 RESP. Non hoc Veritas dicit, quod haec sit voluntas Dei, ut fideles et sancti a fide atque innocentia ruant, et pereant in aeternum: sed Veritas dicit, Haec est voluntas ejus qui me misit Patris, ut omne quod dedit mihi, non perdam ex eo quidquam, sed resuscitem illud in novissimo die (Joan. VI, 39) . Quod ergo Pater Filio dedit, Filius omnino non perdit. Idem enim dicit: Omne quod dat mihi Pater, venit ad me, et non ejiciam foras (Ibid., 37) . Quod si per generalitatem vocationis, et per abundantiam bonitatis Dei, etiam non perseveraturi perseveraturis admixti sunt; hi cum a pietate deficiunt, non ex Dei opere, sed ex sua voluntate deficiunt; nec impelluntur ut cadant, nec ejiciuntur ut deserant: casuri tamen et recessuri, ab eo qui falli non potest, praesciuntur. Quamdiu itaque in Oratione Dominica dicunt, Fiat voluntas tua (Matth. VI, 10) ; non hoc contra se petunt, quod Deus nullo modo ulla ratione facturus est, id est, ut cadant et ruant: ipsorum enim hoc nequitia, ipsorum est consummatura libertas. Sed plane illud contra se petunt, quod divinae voluntatis esse non dubium est; ut scilicet, cum venerit Filius hominis in majestate sua, et sederit super thronum gloriae suae, congregentur ante eum omnes gentes, et separet eos ab invicem, alios ad dexteram, alios statuens ad sinistram, et audiant eum dextri dicentem, Venite, benedicti Patris mei, possidete paratum vobis regnum a constitutione mundi: audiant et sinistri, Discedite a me, maledicti, in ignem aeternum, quem paravit Pater meus diabolo et angelis ejus (Matth. XXV, 34, 41) . Igitur qui facturi non sunt voluntatem Dei, et petunt ut fiat voluntas Dei, in eo quod Dei voluntate faciendum est, audiuntur, ut imitatores diaboli cum diabolo judicentur. Qui enim voluntatem Dei spreverunt invitantem, voluntatem Dei sentient vindicantem.
 
 
-[45] {#pl.45.45}
+[45] {#pl.45.45.2}
 Remigianus codex, ante annos plus minus octingentos scriptus, habuit a prima manu, Vincentiarum; a secunda vero jam olim correctus, praefert (ut in fine libri absque correctione legitur) Vincentianarum. Lovanienses observant, esse qui arbitrentur, Objectionum scriptorem Vincentium Lerinensem illum fuisse, cujus exstat adversus profanas haeresum novitates Commonitorium, scriptum circiter annum Christi quadringentesimum trigesimum quartum, seu, ut ipse auctor in capite quadragesimo secundo testatur, post triennium ferme a celebrato contra Nestorium concilio Ephesino. Hic, mortis, addimus, ex Remig. Ms. Remigianus Ms., maritorum.

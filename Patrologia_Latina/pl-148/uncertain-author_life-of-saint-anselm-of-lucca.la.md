@@ -1,17 +1,17 @@
 ---
-id: pl.148.2010
-sigla: pl.148.life-of-saint-anselm-of-lucca
+id: pl.148.2010.la
+work: pl.148.2010
 title: "Life of Saint Anselm of Lucca"
-work: "Life of Saint Anselm of Lucca"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2010.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Life of Saint Anselm of Lucca
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Vita S. Anselmi Lucensis
 VITA SANCTI ANSELMI. EPISCOPI LUCENSIS, Qui Gregorii VII pontificis maximi familiaris, discipulus et strenuus propugnator fuit, Nunc primum in lucem prolata. Habet in hac Historia lector insigne sanctitatis Gregorianae adversus calumniatorum maledica ora testimonium.
@@ -39,441 +38,441 @@ Sed haec monumenta aut perierunt, aut alicubi cum pulvere ac situ blattisque et 
 VITA B. ANSELMI LUCENSIS EPISCOPI, A. B. ( Sic enim se vocat ) presbytero, ejusdemque S. Pastoris in spiritualibus filio raviter conscripta. Cui quamplura alia ejusdem S. viri miracula adnectuntur.
 
 
-[0907] {#pl.148.0907}
+[907] {#pl.148.907}
 Devotis quorumdam precibus instanter cogimur, ut Vitam sanctissimi Patris nostri Lucensis episcopi, domini Anselmi, quam praesentes vidimus et a pariter commorantibus fideliter accepimus, compendioso explicemus labore; quae tot certe ac tantis praeclara fulsit virtutibus, ut minime nos ad injunctum tale negotium sufficiamus. Atqui, dum venerabile desiderium illorum perpendimus, tametsi non sufficimus, utcunque tamen, quod expetunt, incipimus. Quoniam fidelibus cunctis fidei praestat firmamentum et cornu salutis; excommunicatis autem confusionem, verecundiam, detrimentum et perniciem.
 
 
-[0907A] {#pl.148.0907a}
+[907A] {#pl.148.907a}
 A pueritia qualiter vixerit, tum quia pleniter non novimus, tum quia reticere impraesentiarum satius aestimamus, praetermittimus. Studiosum tamen jam tunc in scholasticis etiam legendis libris fuisse, ipso saepius referente, cognovimus; quod et rei evidenter probavit effectus; quia in arte grammatica et dialectica exstitit peritus 3 . Dum autem videretur jam idoneus, nempe meritis, moribus ac scientia dignus, ut in honorem sublimaretur episcopatus, mittitur a reverendissimo papa Alexandro 4 ad regem, dato sibi comite, religioso episcopo S. Ruffinae, nomine Meginardo. Sed quia jam perfecte coeperat odisse, ut sacri ordines ecclesiastici a saecularibus darentur potestatibus, quacunque vel occasione vel ratione potuit, absque dignitatis investitura discessit; quanquam ea intentione domnus papa illum direxerit. Nec mirum. Qui enim operatus est postea per eum multa Deus, catholicae illum electioni reservavit. Rex autem quasi despectum se doluit, et regalis imperii tanquam magnum detrimentum deploravit.
 
 
-[0907C] {#pl.148.0907c}
+[907C] {#pl.148.907c}
 Defuncto itaque praedicto papa Alexandro 5 , dum sanctissimus Gregorius VII in Romanum pontificem Spiritus sancti instigatione, ac voto communi clericorum et laicorum, diu renitens, esset electus, ut sequeretur eum iste in omnibus, in Lucanam Ecclesiam est et ipse electus episcopus, atque ab illo postmodum religiose consecratus. Igitur, dum aliquanto tempore, non semel aut bis, sed saepius cum eodem religiosissimo ordinatore suo moraretur, vitam ejus consideravit ineffabiliter mirabilem, ac mirabiliter ineffabilem. Quia, cum de omnibus et singulis finibus saeculi fieret ad eum concursus, rite omnibus satisfecit. Veritas vero et justitia nunquam ori ejus defuit: imo, quod magis est mirandum, in ipsis saecularibus negotiis saepius excessit mente, exhilarato spiritu suo coelesti contemplatione; qui, si privatus interdum exstiterit, revelationibus etiam divinis jucundatus est et confortatus. Hujus, inquam, vestigia dum exsequi ferventer desiderat, incipit oblivisci mundum, ac totis viribus mentis et corporis, die ac nocte suspirare in Deum, committens se non solum assiduae lectioni, verum etiam continuae afflictioni 6 .
 
 
-[0908B] {#pl.148.0908b}
+[908B] {#pl.148.908b}
 Et perscrutatis diversarum auctoritatum libris, incipit vitam suam perditissimae damnationis aestimare, atque accepti ministerii dignitatem, grave oneris periculum, non honoris gaudium cogitare. Illud vero ante omnia metuens, quod post catholicam electionem de manu regis annulum suscepit, et pastoralem baculum. Nam irritum prorsus aestimavit quidquid operatus est, quasi auctoritate illius abominabilis investiturae; sed et domnus papa id solum aliquando vituperavit in illo.
 Disposuit ergo orationis causa, sanctorum aliqua visitare limina, et nescientibus qui cum ipso erant parentibus ac fidelibus, fit subito monachus regulae S. Benedicti 7 subjectus. Qui non post multa, a beatissimo papa Gregorio invitus revocatur: in cujus etiam manum, quidquid a rege acceperat, reddit et refutat, omnisque datio regalis in illo evacuatur. Ipse vero in plenitudinem dignitatis, vix relicto sibi habitu 8 monastico, restauratur. Nam et illum subtrahere sibi domnus papa minabatur. Quantae igitur abinceps religionis fuerit, nec lingua potest referre, nec manus scribendo valet exprimere. Monachi pariter et canonici vitam et ordinem conabatur explere. Conatur etiam modis omnibus, ut sit servus prudens et fidelis (Matth. XXV) , ut in messe Domini non inveniatur otiosus, nec abscondat pecuniam Domini sui; verum, ut possit revertenti Domino fiducialiter occurrere, dicens: Domine, ecce mna tua decem mnas acquisivit (Luc. XIX) .
 
 
-[0909A] {#pl.148.0909a}
+[909A] {#pl.148.909a}
 Fit ergo verbi Dei praedicator egregius, instructor religionis praecipuus; amat clerum reverenter, docetque sapienter, cunctumque populum instruit decenter. Utque breviter concludam, omnibus omnia factus est, ut omnes lucrifaceret (I Cor. IX) . Dioecesim suam diligenter circuit, vitam omnium, praesertim clericorum dignoscere gliscit; et, ut omnis clericus sui nominis compos existat, pate ne monet, multumque desiderat. Sic enim eruditissimus doctor Hieronymus vitam describens clericorum, ait, quod a sorte Dei clericus dicitur: scilicet ut, abjecto mundi hujus impedimento, nihil praeter Deum sortiatur.
 
 
-[0909B] {#pl.148.0909b}
+[909B] {#pl.148.909b}
 Primo igitur canonicos ecclesiae majoris in civitate Lucana, quae est in honore sanctissimi episcopi et confessoris Martini dedicata, mitissime aggreditur, monet, blanditur et suadet ut opere exerceant, quod nomine dicuntur. Canonicus enim quasi regularis dicitur: utque regularem agant vitam, studiose praedicat et precatur. Cumque diutius illis instaret, idemque frequenter instigaret, indignati tandem sunt, ac temere nimis responderunt. At ille, sicut Pater pius et mansuetus, benigne omnia suscipit, nec tamen vinci a malo vellet, sed in bono vincere malum studet (Rom. XII) . Promittit denique, tanquam alter factus religiosissimus episcopus Augustinus, ut vitam cum illis peragat communem. Nihil praeter illos proprium, verum omnia simul vult cum ipsis habere communia; vult effici pauper, ut divites illos faciat in Christo (I Cor. I) , omni omnino conamine, tum spiritualiter, tum saeculariter nititur eos allicere.
 
 
-[0909C] {#pl.148.0909c}
+[909C] {#pl.148.909c}
 Invitat tandem sui studii adjutricem marchionissam D. Mathildam moribus ac genere nobilissimam, quae spiritualis et religiosissima in occulto saecularem aut, ut verius dicam, militarem agebat vitam in manifesto; sic tamen spiritualem habebat ac saecularem, ut et illam in Christo, et istam faceret pro Christo. Quae vero saecularis, haec majoris illi fuit angustiae ac laboris; sed et multo pluris, spero, retributionis. Illa etenim voluntatis fuit propriae; ista quidem obedientiae. Si quid ergo habet ipsa ingenii, si quid sapientiae vel consilii, id effudit hoc in negotio hilariter. Igitur praedictos alloquitur canonicos, tum communiter, tum singulariter; incitat, instigat eos, confortat atque spondet Ecclesiae augmentum et honorem; ipsis quoque commodum, tam in futuro quam impraesentiarum. Promittit etiam parentibus ipsorum divitias et honores; quatenus vel sic attrahere possit voluntates illorum. At illi saeculo nequam excaecati, respuunt omnia: eligunt magis aquam angustiae in damnationem, quam vinum laetitiae in salvationem. Optant pauperes potius esse diaboli quam divites Christi.
 
 
-[0910A] {#pl.148.0910a}
+[910A] {#pl.148.910a}
 Praedictus autem praesul et pastor diligentissimus, nolens oves sibi commissas perire, tum minis, tum blandimentis eos aggreditur. Cui dum resisterent illi, et, quantum potuerunt, contradicerent, jam tunc, credo, nimium sed inaniter fatigatus cessasset, nisi quod beatus papa Leo IX, sub decreto anathematis statuerat ut ejusdem ecclesiae canonici vitam agerent communem, et viverent regulariter. Cujus decreti quoties vidit aut recordatus est praeceptum, expavit, nec tacere ausus fuit.
 Accidit igitur 9 ut eamdem ad civitatem sanctissimus papa Gregorius VII veniret, perlatumque est ad ipsum idem illud negotium: qui mox incipit paterno illos primum affectu admonere, ac dicere: Quoniam Romani pontificis decreta praeterire non licet, rogat eos et suadet benigne, quatenus saluberrimis obediant decretis, et reverendissimi Patris exsequantur voluntatem; nec semel aut bis, sed saepe ac multum, aliquando cum eodem sancto episcopo, interdum sine ipso alloquitur illos, tum dure, tum blande, proferens eis Scripturas sanctas, et auctoritates authenticas; illi vero, etsi humiliter se beata quandoque monita finxerunt audire, omnia tamen absentes depravarunt.
 
 
-[0910B] {#pl.148.0910b}
+[910B] {#pl.148.910b}
 Vocantur denique ad sedem apostolicam, ibique conspiratores in proprium episcopum et insidiatores detecti sunt. Prolatis ergo canonibus, et lecto capitulo sancti martyris et episcopi Fabiani, qui conspiratores et insidiatores suorum episcoporum curiae tradendos instituit, judicio totius sanctae synodi etiam ipsi curiae traduntur. Tunc fidelis et prudens marchionissa Mathilda servos illos appellans, in servitutem curiae vocavit eos. Quam ob causam tristes, praeterquam credi potest, etiam adversus ipsam, quotquot potuerunt, conspirare fecerunt 10 . Convenerunt ergo quamplures iterum episcopi apud S. Genesium, quod ( Bar., Castrum) a civitate Lucana non multum distat; inter quos reverendissimus Albanensis episcopus, nomine Petrus (Igneus cognomento ), vicem D. papae agebat. Qui cum eodem Lucensi episcopo S. Anselmo, et cum reliquis omnibus conspiratores illos excommunicavit. Unde, insolabiliter illi dolentes et indignati, totam civitatem malitiose commoverunt, freti auxilio perditissimi hominis quondam dicti regis Henrici, religiosissimum episcopum a civitate repulerunt, sed et praedictae dominae rebelles penitus facti sunt. Hujus utique conspirationis praefatae caput et princeps fuit quidam nomine Petrus, falsa professione canonicus, ordine damnationis suae subdiaconus, mente superbus, incontinens moribus, verbis procax, corpore incompositus, vir sanguinum et fomes omnium spurcitiarum. Qui propter immensitatem malitiae suae factus est subito contumax praeco Heinricianae tyrannidis. Et post aliqua fit etiam familiaris curiae iniquitatis: quam justa quidem interpretatione a cruore dico curiam, vel potius universae turpitudinis sentinam.
 
 
-[0911A] {#pl.148.0911a}
+[911A] {#pl.148.911a}
 Hic denique post tempora non plurima, veniente in Tusciam Heinrico cum haeresiarcha Wiberto, de quo latius postmodum tractabimus, quoniam instanti videbatur opportunus insanire, eo quod nec in Deum timorem nec reverentiam habebat in hominem, imponitur episcopus erroris ejusdem Lucanae civitatis; qui, adjunctis sibi totius terrae nequissimis, videlicet perjuris, latronibus, fornicariis et adulteris, terram Ecclesiae invadit, castella et homines, vi aut fraude, vel pretio sibi asciscit. Unum solummodo castrum venerabili remansit episcopo, quod etiam tyrannus ille, eo quod civitati erat proximum, quasi quotidie incurrens, devastavit praedis, incendiis atque homicidiis. Ille autem mansuetissimus omnium omnia gaudens sustinuit, paupertatem pro Christo optavit; qui et duobus capellanis contentus, ac paucis servientibus, cum reverendissima, quam praediximus, matrona, humilis permansit.
 
 
-[0911B] {#pl.148.0911b}
+[911B] {#pl.148.911b}
 Atqui, ut universae maledictionis tunicam adversarius ille indueret, demum ab haeresiarcha Wiberto, non dico consecratur, sed exsecratur; quatenus similis similem in omnibus imitaretur. Nam sicut ille Romanam invadendo Ecclesiam commaculavit, superstite adhuc sanctissimo papa Gregorio VII; ita iste Lucanam, vivente religiosissimo suo episcopo. Itaque, ut beatissimi martyris Cypriani verbis utar: Nullus vel iste, vel ille; quia nec successor, nec antecessor cujusquam aut ille, aut iste: ambo parricidae, ambo sceleratissimi violatores suae matris Ecclesiae.
 
 
-[0911C] {#pl.148.0911c}
+[911C] {#pl.148.911c}
 11 Dum ergo expulsus ille, cum Maria securus desideraret sedere, facti sunt episcopi et principes pene omnes non solum, dico, inobedientes, verum omnino rebelles sanctae sedi Romanae; et inventa est sola atque unica, dux et marchionissa Mathilda in fide permanens, zelum Dei habens, domino papae Gregorio obediens, quia, ut sanctissimam ejus vitam et religionis cognovit ardorem, totam se suae tradidit dispositioni, sperans ab oneribus mundi hujus tali obedientia explicari; cui econtrario in remissionem datur, ut, quasi altera Debbora (Jud. IV) , populum judicet, militiam peragat, haereticis ac schismaticis resistat. Atque ne tanquam sola deficiat, custodienda commendatur praescripto Lucensi episcopo S. Anselmo; commendatur, inquam, omni diligentia, et affectu charitatis commendatur a beatissimo magistro fidelissimo discipulo, sicut in cruce Christus matrem Virginem virgini discipulo commendavit, Mater, inquiens, Ecce filius tuus; ad discipulum autem, ecce mater tua (Joan. XIX) . Ita ergo, dum uterque mundi voragines evadere, et contemplationi vacare conatur, majoribus mundi negotiis implicatur.
 
 
-[0912A] {#pl.148.0912a}
+[912A] {#pl.148.912a}
 Sanctissimus igitur talis ille discipulus custodiae illius [BAR, Sanctissimus itaque dominus noster et Pater Anselmus custodiae illius] et studet satagere et omni studio sanctitatis magis ac magis de die in diem exardescere. Possumus certissime de illo affirmare quod replevit eum Dominus spiritu sapientiae et intellectus (Eccli. XV) . Et erat magni consilii angelus. Nam cum multa haberet saecularia judicia suprascripta D. Mathilda, devota D. Petri ancilla [BAR., domina Mathildis, unica B. Petri filia], ipse suis eam consiliis ita peragere fecit omnia, ut et evangelica praecepta, et canonum instituta, legumque jura servaret; quod in humanis mentibus et ingeniis raro, vel nunquam invenitur. Verum ipse suo a magistro beatissimo papa Gregorio sic didicerat; Spiritus vero sanctus utrumque repleverat.
 
 
-[0912B] {#pl.148.0912b}
+[912B] {#pl.148.912b}
 Tunc ergo incredibili jam modo Romanus orbis in se ipsum fremuit et insanivit. Nam Heinricus, filius imperatoris Heinrici tertii, magnas in omnes Catholicos inimicitias exercebat; qui dum ab ipsa infantia, defuncto jam patre, suscepisset regni gubernacula, impletum est quod per Salomonem dictum est: Vae terrae, cujus rex puer est (Eccle. X) . Nam puerilibus se consiliis committens, omnium genera spurcitiarum edoctus, cunctam mox religionem et jura omnia confundere non erubuit, ac suae libidini in omnibus turpitudinibus instuduit [ Sic quidem ms., forte studuit leg. ]. Illo siquidem in tempore non quisquam episcopus, aut abbas, sive praepositus esse potuit, nisi qui majorem pecuniam habuit, vel ipsius spurcitiarum compos exstitit et fautor assensit. De nullius certe vita vel conversatione agebatur bona, imo abominabilis religio omnis, et veritas atque justitia habebatur. Ille sacerdos laudabilior, cujus vestis comptior, cujus mensa copiosior, cujus concubina splendidior. Nec miles dicebatur gloriosus, nisi ter fuerit aut quater perjurus; quod dum beatissimus papa Gregorius dolens ac tristis consideraret, cupiens sanctam Ecclesiam usui ecclesiastico et legibus restituere canonicis, misit ad eum frequenter benignas legationes, tum paterne admonens, tum asperius etiam redarguens.
 
 
-[0912C] {#pl.148.0912c}
+[912C] {#pl.148.912c}
 Atqui dum hoc quoque modo minime se percepit proficere, tandem direxit ad eum matrem ipsius religiosissimam imperatricem Agnetem, et cum ea reverendissimos duos episcopos, Praenestinum et Cumanum, quibus utique praesentibus, audito diligenter eorum consilio, poenitentiam simulavit, obedientiam devovit, emendationem de omnibus promisit Redeuntibus autem illis, in seipsum est ille reversus, deterior quam olim effectus. Nam inaudita deinde audacia et admirabili superbia sui facinoris compotes, nec dicendos collegit episcopos in civitatem Wormatiam, habitoque conciliabulo proscripserunt primae sedis episcopum, quod a saeculis non est auditum. Fecit deinceps legationem in Italiam, eamdem affirmans praesumptionem per schismaticos sibi complices episcopos. Hujus legationis lator fuit quidam 12 Eberhardus nomine, Teutonicus natione, filius saeculi, hamus diaboli, inventor omnis fere mendacii. Hic circuivit et perambulavit terram, ut schismatica omnes interficeret [inficeret] contagione; multos certe, qui propter interdictum domini papae, divino ab officio cessaverant, ipse interdictus et vinculo perditionis ligatus, inaudita temeritate ac superbia reconciliavit, et ex parte domini sui regis ut officium more priori celebrarent, indixit.
 
 
-[0913A] {#pl.148.0913a}
+[913A] {#pl.148.913a}
 Cum igitur dissimulare amplius tanti facinoris malitiam non posset apostolicus, excommunicavit tam ipsum quam omnes ipsius fautores, atque omnem sibi regiam dignitatem interdixit, et obligatos sibi sacramentis ab omni debito fidelitatis absolvit, quia, quod verecundum etiam est dicere, praeter haereticam quam praelibavimus culpam, aderant in sancto concilio nuntii illius sic audentes latrare: Praecipit dominus noster rex ut sedem apostolicam, papatum, utpote suum, dimittas, nec locum hunc sanctum ultra impedias. Proh nefas! et o exsecrabilem infelicissimi hominis temeritatem! en ecce suum esse dicit, quod soli apostolorum principi Petro Christus Dominus commisit. Nec subito quidem commisit, verum tertio, antequam committeret, interrogavit: Simon, inquiens, amas me? (Joan. XXI.) Non tanquam ipse ignoraret, sed ut futuris temporibus providentiam praesignaret, ne cito et praecipitanter cuilibet cura committeretur animarum. Illi ergo post tertiam tandem sui amoris certam sponsionem, Pasce, inquit, oves meas (Ibid.) . Non regem, non imperatorem, aut aliquam Christianae professionis conditionem excepit, praeter eum qui suam, se, ovem abnegaverit. Igitur quem sui solius judicio Dominus reservavit, hic non solum judicare, verum etiam suum dicere et, quantum in ipso est, audet damnare. Quam ob causam omnis illa sancta synodus, jure indignata, anathema illi conclamat atque confirmat.
 
 
-[0913C] {#pl.148.0913c}
+[913C] {#pl.148.913c}
 Igitur non post multa, idem reverendissimus papa, per quem restaurari coeperunt omnia jura canonica, usque ad ipsum prorsus pene abolita, rogatur a quampluribus regni principibus, praesertim a comitissa Mathilda confortatus, quae tunc maximam partem regebat Italiae, quatenus in partes Teutonicas, ob communem matris Ecclesiae necessitatem, descendere dignaretur. Illi etenim propter insolentiam suam et anathema, Heinricum regem et dominum abrogaverunt; qui etiam pariter convenientes coegerunt eum, ut, repudiatis consiliariis iniquitatis, privatim ipse quodam in castello maneret, ne multos lepra sui anathematis contaminaret. Decreverant enim apud se ut, accersito humiliter sancto papa Gregorio in civitatem Augustam, etiam ipsum in commune totius regni consilium ante judicem universae christianitatis adorarent; desiderantes, ut auctoritate apostolica, aut emendatum eumdem et absolutum recuperarent, aut, ipso juste reprobato, alium in Christo eligerent. At ille, accusante se conscientia sua, sanctum conventum non exspectavit; sed venit obviam domno papae in oppido Canusio, humiliatus usque ad pedes ejus, et facta securitate domno papae per sacramenta, prout ipse dignatus est praecipere, praesentibus episcopis et abbatibus, atque comitissa Mathilda, et Adeletia [Adelaia, seu Adelheida, quae comitissa erat], aliisque pluribus; tertia demum die est absolutus; verumtamen in regnum non est restitutus.
 
 
-[0914A] {#pl.148.0914a}
+[914A] {#pl.148.914a}
 Itaque ad priora iterum regreditur consilia, ad excommunicatorum perversa conventicula, et quod jurejurando promiserat, brevi tempore observabat. Nam infra quindecim, ut opinor, dies, cum B. episcopus Anselmus legationem domini papae una cum religiosissimo Hostiensi episcopo Gerardo Mediolanum deferret, impediti sunt a militibus illius, et captus est Hostiensis episcopus; sanctum vero Anselmum nequaquam ausi sunt tangere, quoniam indigena fuit, et nobilis prosapiae. Ipse autem ultro se capiendum ingerebat, dicens quod a socio legationis non discederet, aut illum, inquiens, dimitterent, aut se captum cum ipso tenerent. At illis hoc non praesumentibus, tristis abscessit, volens, si posset, pro fratre suam ipsius animam ponere. Haec est enim perfectio charitatis, haec summa dilectionis ut animam suam ponat quis pro amicis suis (Joan. XV) ; solent alii, tanta in necessitate, simulare multa ac dissimulare; mentiri quidam, et perjurare plurimi: hic autem nec uno verbo simulationis quemquam [quidquam] simulare voluit; quod bene quidem potuit, sicut ab ipsis, qui capti sunt, postmodum audivimus. His utique ac similibus multis irrita facta sunt dicti olim regis Heinrici sacramenta.
 
 
-[0914C] {#pl.148.0914c}
+[914C] {#pl.148.914c}
 Eligitur interim in partibus Teutonicis dux Rodulphus in regem ad defendendam catholicae Ecclesiae unitatem; propter quod magis magisque indignatus Heinricus, spreto consilio et auxilio domni papae, in omnes Catholicos debacchatur inique. Mortuo autem in fide catholica rege Rodulpho, audet ille, quod potentissimi olim imperatores, sive illi haeretici, aut apostatae, vel etiam pagani essent, nunquam praesumpserunt; audet, inquam, convocatis aliquot haereticis episcopis, vivente papa Gregorio, cui obediens factus est etiam jurejurando, nullo habito universali concilio, absque judicio, audet certe in papam eligere Wibertum, Ravennatem quondam episcopum, tunc autem multis jam annis excommunicatum, cujus superius aliquam, sed breviter, commemorationem fecimus.
 
 
-[0914D] {#pl.148.0914d}
+[914D] {#pl.148.914d}
 Sed quis ad haec tam idoneus quam hic, qui, ab ipsis cunabulis spiritu superbiae repletus, nihil meditabatur praeter elationem et superbiam. Hic namque, nobis cernentibus, omnem obedientiam et subjectionem domno nostro papae Gregorio exhibuit; sed et ipse cum honore illum ac dilectione in sacro Lateranensi palatio recepit hospitio, et proximum illum a dexteris suis in sancto habuit concilio, e primum in omnibus, quibus digne oportuit; sperans verum esse quod perditissimus simulavit. Ille autem non post multa per superbiam incidit in inobedientiam, factus pariter perjurus, sed et parricida tandem iniquus, quia Patrem sanctum ad mortem usque est persecutus. Talem, inquam, tam justum, tam sanctum, cum suis fautoribus in papam elevat Heinricus. Roma non quaeritur, nec Romanus aut clerus aut populus. Unus quidem affuit, Hugo nomine, Candidus nomine, nigerrimus mente, cardinalis olim, sed dudum jam pro suis sceleribus juste excommunicatus et abjectus. Hic damnatus damnatum, perjurus perjurum, parricida laudat parricidam. In loco siquidem horrido et asperrimo, in mediis nivalibus Alpibus, ubi fames assidua et frigus pene semper continuum; locus ipse vicus est, pro civitate, qui Brixanerium vocatur, altissimis circumdatus scopulis, ubi etiam vix nomen obtinetur christianitatis. Hic, principalis ecclesiae privilegia; hic, summi sacerdotis jura; hic, sanctorum Patrum instituta; hic, omnia evacuantur canonica decreta, nimirum, si qui rogarent ut alium coelis imponeret Deum, quantum in ipso erat, aestimo, faceret atque confirmaret. Nam nec omnino novum est aucupium, quod agit; a pueritia quippe sua sic didicit.
 
 
-[0915C] {#pl.148.0915c}
+[915C] {#pl.148.915c}
 Enimvero dum venerabilis papa Alexander canonice fuisset olim electus, ipse Cadolum [Cadaloum] Parmensem episcopum in Teutonicis partibus suum papam elegit, Romamque direxit; qui diuturnam discordiam, bellaque multa commisit. Huic nefariae praesumptioni mater ipsius Agnes imperatrix interfuit; quae, sancti Spiritus illustratione compuncta, apud ipsum papam Alexandrum confessionem postmodum fecit, poenitentiam accepit. Cui id prae caeteris injunctum est, quatenus Romae moraretur, ibique sancto Petro vigiliis, orationibus et jejuniis satisfaceret, ac prodesset Ecclesiae consiliis et auxiliis, prout valeret. Ille autem in sua permanens detestabili pertinacia, Wiberticum adorans daemonium, admonetur rursus ab apostolico affectu paterno missis ad eum episcopis Albanensi et Paduano. Atqui, dum non emendatur, rursum periculosissime excommunicatur.
 
 
-[0915D] {#pl.148.0915d}
+[915D] {#pl.148.915d}
 Ille ergo quasi novo tyrannidis aucupto, tunc incepit universarum ecclesiarum tam praedia quam omnes pene thesauros earum militibus dispertiri; quos, et omnes parti suae agglutinat, praeter admodum paucos, quos reservavit sibi Dominus, ut non curvarent genua coram Baal.
 Collecto igitur exercitu Romam tendit, atque primo mox ingressu omnem furorem suum in supradictam dominam Mathildam convertit; villas incendit, castella diruit: quae tamen, divina se protegente misericordia, non nimium detrimenti sustinuit. Tunc, inquam, hominis ingenium et sapientiam, utpote sancti episcopi Anselmi laudare posses. Nam etsi navis fortis et bene composita est, nautaeque prudentes, facile tamen periclitatur, nisi sapiens et validus fuerit gubernator. Illa pro pietate matris sollicitabatur; ille gubernandi artem meditabatur. Illa potestatem exercebat; ille regebat. Illa, praeceptum; et ille dedit consilium. Excellebat tamen ille in omnibus; quia obedierunt sanctitati suae tam ipsa, quam sui omnes; plus tamen ipsa. Nec mirum. Adeo enim singulis per singula provide ac sapienter consiliatus est, ut et dicto quondam regi, cunctisque majoribus ac minoribus, pene totius Italiae sola domus illa resisteret, injuriam Dei suamque vindicaret, honorem obtineret, et gratiam Dei non amitteret. Nimirum suis id meritis impetratum est, ut laudabilis illa et gloriosa per exteras etiam terras praedicaretur. Quidni? Illa enim nobiliter et magnifice, insolito mulierum more, plus dico, quam viriliter agebat; nullum fere periculum metuebat. Quisnam potentum unquam suum, ut illa, deduxit exercitum? Recesserunt tamen ab illa plurimi suorum, et abierunt retrorsum. Separati sunt, inquam, a nobis; quia non erant ex nobis. Nam et angeli quidam de coelo deciderunt, aliis sic corroboratis, ut cadere amplius non valerent. Corroborati sunt et hi, qui permanserunt, tum ex dulcedine pastoralis sapientiae, tum ex benevolentia et hilaritate tam desiderabilis matronae.
 
 
-[0916B] {#pl.148.0916b}
+[916B] {#pl.148.916b}
 Nam egregius ille pastor et doctor die noctuque adfuit illis, spiritualibus doctrinis et admonitionibus; illud maxime inter caetera replicans, ut ab excommunicatis se observarent, quoniam si quis cum excommunicatis participasset, nisi, accepta poenitentia, primum absolveretur, nullam cum reliquis communionem habere potuit. Perfecto utique odio oderat excommunicatos; unde et sollicitos multos sua doctrina reddidit; plurimos a tyrannide tanta prohibuit, quosdam etiam penitus convertit. Ipsi denique quondam dicto regi commonitorium dictavit; et haeresiarcham ipsum, sanctae sedis Romanae invasorem, Wibertum scriptis salutaribus commonuit.
 
 
-[0916C] {#pl.148.0916c}
+[916C] {#pl.148.916c}
 Quid tandem? Romam sicut incoepit, tyrannus ille invadit, tribus illam annis impugnat: quamvis demum perjurus, et pecunia plus quam viribus aut sapientia expugnat. Fitque beati Petri sancta Ecclesia impiorum latronum spelunca (Matth. XXI) . Sed necdum totam quidem Romam devicit Quoniam in castello, quod Crescentii dicitur, reverendissimus papa Gregorius permansit. Permanserunt quoque nec corrupti nec decepti, aut devicti nobiliores quidam Romani, magis obedire Deo quam homini (Act. V) cupientes haeretico.
 
 
-[0916D] {#pl.148.0916d}
+[916D] {#pl.148.916d}
 Igitur accrescente tam impia haereticorum persecutione, invitatus ab apostolico viro dux Apuliae et Calabriae Robertus, Romam festinavit; ante cujus adventum Heinricus, Urbe relicta, fugit; quam una die manu armata dux fidenter expugnavit, dominumque papam de angustia turris in latitudinem sacri palatii Lateranensis cum magno triumpho et gloria reduxit. Itaque, peractis ibi aliquot diebus, Salernum pariter perrexerunt, ubi et sanctissimus papa emigravit ad Christum. Nam miracula, quae per eum operatus est Dominus, alia quidem vidimus, alia ab idoneis testibus audivimus, quorum non est modo dicendi locus. Fugato ergo ab Urbe Heinrico in Teutonicas partes statim ipse revertit, concitatis primum omnibus pene Longobardis adversum praefatam dominam, et adversus sanctum provisorem ejus, sed et adversus omnem catholicam unitatem.
 
 
-[0917A] {#pl.148.0917a}
+[917A] {#pl.148.917a}
 Nec multo post ecce coadunati sunt episcopi et marchiones cum aliis multis, qui magno impetu et furore subito terram invaserunt ejusdem comitissae, putantes totam illico suae ditioni subjugare. Tunc ergo congregati sunt et nostri siquidem pauci; quoniam una vix die praescii facti sunt; verumtamen nimis confortati sunt; quia dominus noster sanctus Anselmus episcopus suam eis benedictionem per nostram direxit parvitatem: hoc in mandatis praecipue commendans nobis ut si qui cum excommunicatis communicassent, primitus illos absolveremus, et tunc pariter omnes auctoritate apostolica et sua benediceremus, instruentes eos, quo pacto quave intentione deberent pugnare, sicque in remissionem omnium peccatorum eorum instantis belli committeremus periculum.
 
 
-[0917B] {#pl.148.0917b}
+[917B] {#pl.148.917b}
 Facto itaque congressu citissime dorsa hostes dederunt; et captus est mox Parmensis episcopus, et nobiles multi, minores vero absque numero; sed et mortuorum non est inventus numerus. De nostris autem tres mortui sunt, et vulnerati pauci; qua in re gloriam Dei, et virtutem benedictionis reverendissimi praesulis fideles omnes agnoscere potestis. Abhinc enim confusa sunt haereticorum conciliabula, et declinata est nimis elata eorum insolentia. Gavisi autem et confortati sunt omnes Catholici, praesertim domus illa, quam S. Pater noster Anselmus episcopus inexsuperatam postea custodivit, ac in fide catholica permanentem reservavit. Et factus est ille unius olim civitatis episcopus, innocenter quidem expulsus, multarum civitatum praesul magnificus. Nam potestatem ei et vicem suam domnus papa commisit per omnem Longobardiam, ubi Catholici non haberentur episcopi, qui tunc inveniebantur certe rarissimi.
 
 
-[0917D] {#pl.148.0917d}
+[917D] {#pl.148.917d}
 Concurrunt itaque ad ipsum ab omnibus partibus Longobardiae quotquot zelum habent fidei catholicae. Ibi benedictionem Catholici, absolutionem excommunicati, sed conversi, accipiunt: ibi chrisma, ibi sacros ordines exquirunt; illic desolati solatium, inconsulti consilium, consulti gaudium inveniunt. Apud ipsum quidquid usquam dubii est, sapienter diffinitur. Ejusdem semper gravitatis et reverentiae reperitur, nec pretio aut precibus corrumpitur. Multi saepe ad illum modo nobiles, modo ignobiles, pauperes venerunt ac divites; qui, dum a praedicta comitissa vellent aliquid aut acquirere, aut acquisitum securius obtinere, munera sibi interdum grandia, interdum promiserunt alii majora; quibus ille, quamvis pauper ipse, atque egentes sui essent omnes, iratus respondit, dona respuit, adjutorium contradixit: quod si gratis postulassent, citius certe impetrassent. Ait enim: « Si est injustum quod expetunt, ero particeps, imo auctor eorum injustitiae; sin autem justum est, reus ero, si justitiam vendidero. » Quod si mente aliqui perversa divinitus forsan excaecati, aut avaritia saeculi perniciose implicati, catholicae et apostolicae restiterunt sententiae, dum secum ratiocinari coeperunt, subito satis obmutuerunt; quia sapientiae illius resistere non potuerunt, imo eloquentiam hominis tantam tamque rationabilem mirati sunt. Omnem enim sacram Scripturam fere memoriter novit (ita ut); quid singuli, quid omnes de quavis causa sancti expositores sentirent, mox, ut interrogares, responderet. Multa sibi sacris ex Scripturis divinitus exposita cognovimus, quorum aliqua ab ipso habemus scripta, aliqua retinemus in memoria. Multos libellos propriis manibus conscripsit 13 . Apologeticum unum diversis ex sanctorum Patrum voluminibus compilavit, quibus domni papae sententiam, et universa ejus facta atque praecepta canonicis defenderet rationibus et approbaret orthodoxis auctoritatibus. In Lamentationes Jeremiae dilucidissimam fecit expositionem. Psalterium quoque rogatu benedictissimae Dei ancillae Mathildae exposuit luculentissime, breviter quidem, sed utiliter usque illum in locum, ubi ait: Benediximus vobis in nomine Domini (Psal CXXVIII) . Ibi siquidem vitam et expositionem finivit, nobisque omnibus alter patriarcha Jacob benedixit; cujus, ut omnibus notum est, universam in Italiam benedictio descendit. In ipsum etenim et per ipsum haeretici ac schismatici alii convertuntur, alii confunduntur, quorum mox dentes confringuntur ipsorum, dum ipsius Domini verbis respondetur eis: Caeci vident, claudi ambulant, surdi audiunt, muti loquuntur (Matth. XI) .
 
 
-[0918C] {#pl.148.0918c}
+[918C] {#pl.148.918c}
 De abstinentia vero illius quid dicam? Omnes fere cibos habuit tanquam exosos, etiam delicatissimos: quae praedicta ipsius in Christo filia saepe sibi exquisivit, non dico, non manducavit, sed vix gustavit. Cuncta saeculi blandimenta et corporis delicias, quibus gaudent homines, ipse sibi convertit in tormentum, abominando singula, tanquam quaelibet venena. Cibos quoque appositos, dum a circumsedentibus interdum sumere cogeretur, infirmitatem, aut votum, vel quamlibet occasionem honeste finxit; ut, et desideratam observaret castimoniam, et convivantibus non inferret tristitiam. Vinum, sicut beatus ait Hieronymus, fere ut venenum fugit. Vidi, inquam, quod et tacitus notavi, ut in ore sumptam buccellam, nollet dentibus, sicut est communis hominum consuetudo, masticare, ne aliquam dulcedinem caperet, sed molliter tactam et breviter involutam consumpsit.
 
 
-[0919A] {#pl.148.0919a}
+[919A] {#pl.148.919a}
 Per totam saepe mensam non bibit; verum, si ardentius quandoque sitis incubuit, circa vesperas fortasse modicum aquae privatim hausit. Nam et in ipsa aqua, prout mecum saepe locutus est, gulae gastrimargiam aestimavit, laqueum timuit, ideoque parcius delibavit. Quod si naturae necessitas non cogeret, insomnis, ut opinor, omni tempore permaneret. Nocte tota aut legit, aut scripsit, aut oravit; et, si fortius insisteret somnus, stans dormitavit; quod si delicatius interdum, in genua usque provolutus dormivit. In lecto quidem rarissime, nisi summa cogente verecundia vel necessitate; nec idem horis productis, sed quasi momentis. Paulominus jam ipsam devicerat naturam ut non jam videretur corpus, sed quasi spiritus totus. Vere potuimus in illo Evangelium hoc, ac [ pro velut] si corporaliter agnoscere, quia non in solo pane vivit homo, sed in omni verbo Dei (Matth. IV) . Nam, dum omnem sibi fere victum subtraheret, plus tamen omnibus laboravit. Venias de nocte, aut si privatim posuit, in die fecit permultas. Ad tertiam usque stabat frequentissime. In consecrandis vero ecclesiis vel altariis, quasi plenus spiritu, infremuit totus: quia ferventi semper devotionis amore, quidquid erat ecclesiasticum peregit. Mirabamur omnes subtilitatis ejus inexsuperabiles vires, quia nobis penitus penitusque lassis, solus laborabat.
 
 
-[0919B] {#pl.148.0919b}
+[919B] {#pl.148.919b}
 Ut autem missarum ad solemnia ventum est, confestim totus lacrymis manabat. Librum ubivis [ubicunque] reperit, statim perscrutari diligentissime studuit; ut quidquid diebus tanquam percurrendo carperet, id noctibus pleniter ruminaret. Si quando in expeditione, sicut saepius, aut in itinere fuit, licet multum fatigatus, non tamen aut cibum idcirco lautius sumpsit, aut in lecto quievit. Summae ejus deliciae, aut fructus fuerunt aut herbae. Omnem vitam et conversationem suam, quantum potuit, abscondit; sive fuit cum hoste in campo, sive privatim in domo, lectum suum modica circumdabat cortina, ibique [ut ibi] solus vel legeret, vel scriberet. A media semper nocte, sicut ait Propheta (Psal. CXVIII) , ad officium surgebat matutinale, nisi raro parceret debilitati filiae sibi commissae, scilicet gloriosae dominae Mathildae; nam mater omnium virtutum discretio regnabat in ipso. O felicem illam, cui talis, tam providus semper assidebat paedagogus, non tanquam homo providus, sed ut providi consilii angelus! Nunquam, ut arbitror, astante illo, aut defraudata est aut decepta.
 
 
-[0919D] {#pl.148.0919d}
+[919D] {#pl.148.919d}
 Mire mirandum, dum totam quandoque staret diem cum saecularibus in consiliis plurimis et diversis, non est mente abalienatus, sed divinum semper aliquid intus agitabat et contemplabatur coelestia. Milites domus illius, tametsi nimium saeculares, in illum tamen respexerunt omnes; plus ipsum quam naturalem dominam metuentes. In expeditionibus et in cameris, inter quaeque colloquia vel consilia, aut praedicavit aut quaelibet bona verba protulit. Quod suum fideliter secuti sunt consilium, sicut eis praedixit, sic et saepius illis evenit. Si non omnes prorsus convertit, fideliores tamen plures Deo ac dominae ipsorum reservavit. Omnes vero a multis saepe sceleribus coercuit, contra haereticos stare fecit, praeter filios tenebrarum perpaucos.
 
 
-[0920A] {#pl.148.0920a}
+[920A] {#pl.148.920a}
 Religiosos omnes venerabatur ut Patres, increpavit delinquentes; et haereticum hominem secundo aut tertio correptum, sed non correctum, devitavit. Per singulas Ecclesias in omni supra dictae saepius dominae terra regularem clericorum vel monachorum composuit vitam; qui et malle se inquit ut in Ecclesia nullus esset vel clericus vel monachus, quam irregularis, ut ita dicam, et irreligiosus. In divinis siquidem officiis quo affectu quave contritione fuerit, non sufficio deponere [exponere].
 
 
-[0920B] {#pl.148.0920b}
+[920B] {#pl.148.920b}
 Nihil in ecclesia legere permisit, praeter orthodoxorum Patrum scripturas, sicut sancta praecipit auctoritas. Ordinem et concordiam, tam in cantu quam in lectionibus, prout sancti Patres statuere, conatus est observare. Apocrypha omnia, sicut beatissimus papa Leo constituit, in Ecclesiae non recepit officio; pro lectione tamen privatim in mensa vel collatione non respuit omnino.
 Psalmos quidem ut caute ac meditatim cantaremus praecepit, alioquin aspere increpavit. Novit Deus quoniam videbar mihimet aliquando tanquam plenus spiritu ex ipsius aspectu, et, quasi mei oblitus, videbatur ille mihi velut angelus. Inter divina mysteria nunquam vel raro sedebat. Missarum solemnia nunquam, prout percipere potuimus, sine lacrymis explevit. Ante omnia vero id studii semper habuit quatenus primum magistrum suum papam Gregorium imitaretur in omnibus, adeo ut discrepare ab illo prorsus nollet etiam in aliquo. Illius semper meritis attribuit quidquid in ipso fuit.
 
 
-[0920C] {#pl.148.0920c}
+[920C] {#pl.148.920c}
 Dum vitam rememoravit monasticam et solitariam, quam se crebro deflevit amisisse, consolatus in eodem magistro est quia obediens sibi usque ad id factus est. Ille fons erat; hic quasi rivus bonus ab illo fluebat, et aridam irrigabat. Ille caput, totum corpus gubernabat; iste, quasi manus studiosa, quod injunctum est, peragebat. Ille sicut sol illuminavit omnia; iste velut splendor declaravit singula. Ille moriens mitram capitis sui transmisit isti tanquam potestatem suam ligandi et solvendi, sed et miracula, credo, faciendi.
 
 
-[0920D] {#pl.148.0920d}
+[920D] {#pl.148.920d}
 Nam non multo post, cognoscentibus nobis omnibus, per ipsius consilium et fidem magnam praeclara quaedam fecit Deus per eamdem mitram mirabilia. Inter alia enim reverendissimus dominus Ubaldus, Mantuanus scilicet episcopus, multis jam annis gravissime spleneticus, toto corpore ulceratus, praesertim in cruribus, sic ut vix quomodolibet stare posset, vix etiam jacere vel sedere, qui et multa in medicos erogaverat nihilque profecerat apposita eadem mitra, ubi major ingruerat dolor, pristinae redditus est sanitati.
 
 
-[0921A] {#pl.148.0921a}
+[921A] {#pl.148.921a}
 Beatissimus itaque talis ac tantus magister miracula fecit multa vivus et mortuus. Fecit siquidem et bonus discipulus. Magister, inquam, in Deo; discipulus in Deo; et in beatissimo magistro facit, ut dicitur, plura discipulus. Nec mirum. Plura enim Petrus fecit, quam Christus; non equidem propria virtute, sed quia abnegans semetipsum secutus est Christum, sicut et hic Pater noster venerabilis; quia pium imitatus est in omnibus magistrum, multas operatur virtutes. Multi enim sunt quorum vitam novimus sanctissimam; qui et requiem vere obtinent sempiternam, sed miraculorum non ostenderunt virtutem. Hic autem non tantum quia vitam fecit religiosam, imo quia fidelem peregit obedientiam, perfecto quoque odio partem odiens excommunicatorum et unitatem diligens atque defendens Catholicorum, miraculis approbat quod sermone docebat. Omnes ergo qui in unitate catholica praeceptis domni papae Gregorii hactenus obedistis, gaudete et exsultate, atque his, qui retrorsum abierunt et vestigia veritatis dereliquerunt, ut factis modo credant dicite, quod verbis olim noluere.
 
 
-[0921B] {#pl.148.0921b}
+[921B] {#pl.148.921b}
 I. Vidimus praesentes in vita ipsius subdiaconum ejus, nomine Tentonem, qui infirmos semper habebat oculos; qui, etsi praeter solitum quid vigilavit interdum, aut bibit forte vinum, diu postridie vix quidquam potuit videre, legere vero prorsus aliquandiu non potuit. Aquam itaque, qua manus suas domnus episcopus post sacrificium abluit, accepit, oculos lavit et sanos abinceps habuit. Vigilare ac legere non minus nobis aliis potuit.
 
 
-[0921C] {#pl.148.0921c}
+[921C] {#pl.148.921c}
 II. Similiter et presbyter ejus Wido, febres patiens, aquam ablutionis manuum ejus accepit, bibit et evasit.
 III. Item Joannes diaconus suus, dum apud Mediolanum infirmaretur, festinavit sibi mandare, hoc addens in legatione quod mox audita ipsius passione, vellet in se virtutem benedictionis suae sentire; factumque est, ut credidit, statim enim sensit; pauloque post pleniter evasit, quem et presbyterum postea idem dominus episcopus ordinavit.
 IV. Supra dictam quoque sibi commissam filiam, scilicet nobilissimam dominam Mathildam, diversis saepe ab infirmitatibus sanavit sola benedictione, et, ut ipsa nobis consueverat referre, virtutem frequenter ab illo sensit exire, ita ut ad tactum illius fugeret omnis tunc incumbens morbus.
 
 
-[0921D] {#pl.148.0921d}
+[921D] {#pl.148.921d}
 V. Cogitationes hominum evidenter cognovit interdum, ipsisque cogitantibus: « Sic et sic, inquit, tali hora, talique in loco cogitastis. »
 VI. Testis mihi Deus est quod non mentior, quia, dum semel cum illo de meis peccatis, sicut saepe solitus eram, conferrem, quamdam tentationem, qua tunc ferventius me spiritus nequam conabatur impugnare, confessus dixi; et ipse: « Verum, inquit, dicis, quia in ipso etiam ministerio altaris interdum occurrit tibi. » Quod ut audivi, mox expavi, et ab omni deinceps prava cogitatione, praesertim illo praesente, studebam me coercere. Inter missarum quidem sanctas celebrationes, talia maxime consuevit videre; qui etiam id semper studii habuit ut quotidie missas celebraret. At, si die aliqua non celebravit, quod rarissime tamen aliquo accidit impedimento, tota die illa tristior erat et quasi gravis pernimium; sicut et illam quoque noctem, dum nimiis ex vigiliis coactus dormivit aliquantulum, gravem et inquietam deploravit.
 
 
-[0922A] {#pl.148.0922a}
+[922A] {#pl.148.922a}
 VII. Revelationes quoque digne memorandas vidit saepissime; quarum aliquas libet breviter perstringere. Quodam enim tempore, dum in ecclesia S. Pauli in territorio Mantuano, juxta episcopium, consecraret quoddam altare ad honorem S. Mariae, vidit ipsam corporeis oculis in eodem altari inter ipsa solemnia consecrationis.
 
 
-[0922B] {#pl.148.0922b}
+[922B] {#pl.148.922b}
 VIII. Alio quoque tempore in Purificatione ejusdem gloriosae Virginis Mariae, dum tardior ad ecclesiam veniret, cantantibus jam clericis invitatorium, ubi ait, occurrens Deo suo, vidit intranti sibi Christum venire in occursum.
 IX. Altera vero vice quadam, dum in magna compunctione cordis et lacrymarum decantaret psalmum LXXXI, utpote, Inclina, Domine, aurem tuam, sensit Dominum ad se inclinatum, et tanquam aurem adhibere ad auscultandum. Multa quippe et alia fecit atque vidit, quibus festinantes modo supersedemus.
 Postremo, quam felicem fecerit finem, multi episcopi, et clerici nobilioresque laici praesentes viderunt. Testamentum non fecit, quia, unde faceret, non habuit, imitatus etiam in hoc magistrum, quem pauperem et in exsilio novimus defunctum. Qui etiam in extremis suis, sicut ab ipsius capellanis didicimus, religionis [religiosis] Post omnia, inquit, dilexi justitiam et odio habui iniquitatem, idcirco morior in exsilio. Equidem, quod in vita sua magister ac discipulus docuerunt, hoc et in more quasi testamento confirmaverunt. Ille, quos obedientes sibi vivens adhuc benedixit, moriens quoque Domino precibus commendavit; Heinricianos vero penitus penitusque, nisi post magnam demum conversionem et poenitentiam, reprobavit. Hic praesentibus nobis in verbo Domini praecepit ut in fide ac doctrina beatissimi papae Gregorii permaneamus. Quod et cum benedictione nobis indidit et in remissionem peccatorum nostrorum commendavit.
 
 
-[0922D] {#pl.148.0922d}
+[922D] {#pl.148.922d}
 X. Adfuit huic benedictioni quaedam matrona nomine Berta, nobilis genere, nobilior mentis indole, animique devotione, uxor clarissimi comitis Bernardi, quae insolitam in capite patiebatur infirmitatem. Nam tanta in vertice capitis fatigabatur frigiditate, ut quasi glaciem superpositam aestimare interdum posset; quam calefactis ad ignem pellibus aut pulvinaribus saepe conabatur depellere; sed et medicis exquisitis plurimis, nullam consecuta est sanitatem. Quod si frigus eam aut ventus ibidem aliquando tetigit, dum fortasse improvida dormivit, non cooperto diligenter capite vehementi vexabatur dolore, ut quasi vertentes vel exsilientes oculos timeret, et tanquam contractis colli nervis caput flectere non posset. Haec, inquam, venerat illo quadragesimali tempore ad civitatem Mantuam ad comitissam Mathildam, ut tam venerabilis episcopi sanctum et quotidianum audiret officium. Unde accidit ut in extremis ejus ad benedictionem, quam praediximus, citius multis aliis occurreret. Quae, dum benedictionem ab ipso devotissima expeteret, manum ille capiti ejus imposuit, et expulso mox insanabili frigore, calorem illa saluberrimum recepit, et exeunte sudore atque aliquantula sanie per auriculas ejus, usque ad octavas Paschae sublata est omnis occasio infirmitatis. Quanta deinceps signa clarissima Deus per ipsum sit operatus, quid mea refert dicere, dum constet perplurimos praesentialiter omnia vidisse?
 
 
-[0923B] {#pl.148.0923b}
+[923B] {#pl.148.923b}
 XI. Rogavit itaque, quoad vixit, quatenus in capitulo monasterii S. Benedicti, quod est in ripa fluminis Eridani, sub obedientia sacri Cluniacensis coenobii, unde frater ipse ac monachus fuit, sepulturae commendaretur 14 ; et cum, concedentibus episcopo atque comitissa caeterisque omnibus, jam deferretur ad monasterium corpus, adfuit subito Sutriensis episcopus nomine Bonizo [BAR., Sabinensis episcopus dominus Domnizo], quem et Spiritus sanctus suscitavit, ut clamaret dignum esse, ut in episcopio episcopus sepeliretur. « Tanta, inquit, lucerna, non decet, ut abscondatur. Ipse adhuc vivens tanquam indignum se humiliavit, nos autem, ut vere dignum exaltare oportet hominem, quem fuisse scimus sanctissimum. » Acclamatum est idem statim ab universis, rapiturque a monachorum obsequiis; in episcopium defertur, ibique venerabiliter sepelitur. Mirabamur hoc quasi magnum primo miraculum, nescientibus, quod abinceps satis mirabilius erat futurum.
 
 
-[0923C] {#pl.148.0923c}
+[923C] {#pl.148.923c}
 Nam et id quoque tunc notavimus, quod et multi episcopi et cardinales, magna etiam multitudo militum, die obitus sui eamdem in civitatem venerant. Aderat siquidem Magalonensis episcopus, nomine Godefridus, et Benedictus Mutinensis episcopus, atque Aribertus Regiensis episcopus, et ejusdem civitatis episcopus, scilicet Mantuanus, Ubaldus vocitatus; sed et Damianus, cardinalis Romanae Ecclesiae, qui et abbas Nonantulensis coenobii.
 
 
-[0923D] {#pl.148.0923d}
+[923D] {#pl.148.923d}
 Hi omnes ad audiendam ejus sapientiam, ad capiendum ipsius consilium, sicut saepe ipsi ac caeteri Catholici consueverant, advenerunt. Sutriensis quoque pridie tantum recesserat; sed mox post transmigrationem ipsius, eodem die adfuit opportunus. Isti, inquam, et alii perplurimi, majores ac minores interfuere, qui et ipsius transitum viderunt, et clara miracula post obitum ejus praesentes cognoverunt.
 15 Igitur anno incarnationis Domini nostri Jesu Christi 1086, episcopatus vero sui anno XIII, indictione nona, finitis jam annis septem excommunicationis Heinrici quondam regis; post transitum autem felicissimi papae Gregorii VII, menses novem, dies viginti tres, obdormivit in Domino venerabilis dominus et Pater noster Anselmus, Lucensis episcopus, XI Kalend. Aprilis, in civitate Mantua, praesidente reverendissimo episcopo Ubaldo, atque dominante ibidem nobilissima duce ac marchionissa Mathilda.
 
 
-[0924A] {#pl.148.0924a}
+[924A] {#pl.148.924a}
 XII. Tertia itaque nocte post sanctissimi Patris venerandam dormitionem, quaedam contracta, quae una semper manu, et posterioribus per terram serpebat potius quam gradiebatur 16 ; quae etiam in domo nepotis episcopi annum unum et duos menses, ac dimidium manserat apud praedicti Patris tumbam, meritis ipsius sana erecta est in prima noctis vigilia.
 
 
-[0924B] {#pl.148.0924b}
+[924B] {#pl.148.924b}
 XIII. Sequenti vero die, circa tertiam, ut visum est, horam, fertur quod quaedam a nativitate caeca ibidem fuerit illuminata, quam Brixiensis comitatus incolam tunc audivimus.
 XIV. Eodem quippe die quasi hora sexta, pauper quidam in hospitio pauperum praedicti praesulis Mantuani, aliquanto tempore eleemosynis sustentatus, a renibus usque curvus, ad ejusdem sancti Patris sepulcrum orans, subito se sanum erexit.
 XV. Divulgatis itaque longe lateque talibus miraculis, ecce mulier quaedam de castello, quod Capitellum dicitur, quae visum penitus amiserat, coepit virum suum flagitare ut ad sancti viri corpus eam perduceret. Illo vero negante, frater ejus misericordia motus, junctisque bobus plaustro, coepit eam deferre Dum autem duobus milliariis perrexisset, incoepit arbores et plaustrum, et boves, caeteraque jam omnia videre; quae gratias Deo, ejusque sancto confessori agens, votum de paupertate sua faciens, domum reversa est.
 
 
-[0924C] {#pl.148.0924c}
+[924C] {#pl.148.924c}
 XVI. Die nona erat in eodem castro alia quaedam cruribus ac renibus contracta, quae nulla ex necessitate, lectum suum per se potuit exire. Haec apud civem quemdam Mantuanum, qui venerat illo, precibus impetravit, quod impositam plaustro suo ad urbem detulit, et ad tumulum sancti praesulis humeris suis portavit: quae, facta aliquanta oratione, paulo post sana surrexit.
 
 
-[0924D] {#pl.148.0924d}
+[924D] {#pl.148.924d}
 XVII. Die undecima, quaedam etiam de castello, quod Goudium dicitur, mensibus tunc viginti privata luminibus, biduo jejuna juxta corpus sanctum demorans, pristinam luminum claritatem recepit.
 XVIII. Die quinta decima, altera quaedam de castello, ut dicitur, Lazese, manu et pede contracta ore contorto, morbo caduco gravissime vexata, ibidem aliquandiu patiens, plenam recuperavit sanitatem.
 XIX. Die sexta decima deinde astantibus nobis pariter cum gloriosissima domina Mathilda, et psallentibus in die sancto Parasceve, adveniens quaedam de loco, qui Coloniole, quae visum perdiderat, flens et ejulans, devotissime faciens venias, et post aliqua surgens, oculos ad tapetum sepulcri tersit, visumque recepit.
 
 
-[0925A] {#pl.148.0925a}
+[925A] {#pl.148.925a}
 XX. Die decima octava, mulier etiam una ejusdem civitatis non ignota, dentium dolore ac viscerum torquebatur: quae confugiens ad praedicti confessoris sepulcrum, sana mox facta est.
 XXI. Altera quaevis de oppido, quod Castellucule appellatur, adeo infirmata est ut a lecto surgere non posset ullo modo. Haec, auditis tot miraculis, votum fecit, pauloque post evasit, atque octava die pedibus suis ad sancti viri tumbam veniens, votum ipsamet persolvit.
 
 
-[0925B] {#pl.148.0925b}
+[925B] {#pl.148.925b}
 XXII. Die vigesima prima, erat insuper civis Mantuanus, qui, superveniente albugine, unius oculi visum amiserat. Multa itaque in medicos expendens nihilque proficiens, ad verum medicum salutis, per merita supradicti praesulis sanctissimi confugit, visumque recuperavit.
 XXIII. Die vigesima tertia, post haec puer unus de villa Vadumferratum appellata, quem arthetica [artritica, opinor ] officio brachiorum privaverat, ad idem oratorium delatus, sanitatem recepit.
 XXIV. Die vigesima quarta, alius etiam puer de Burbassic, lumine privatus oculorum, et quasi hydropisim perpessus, admonitus saepe in somnis tandem ad sanctissimi Patris patrocinia confugit et evasit.
 
 
-[0925C] {#pl.148.0925c}
+[925C] {#pl.148.925c}
 XXV. Die trigesima prima, fuit presbyter de episcopatu Brixiensi de castro nomine Gorelengo, cui malum id, quod per antiphrasin homines bonum appellant, unius oculi lumen abstulerat, qui, audita tantorum signorum fama, ad sanctum sepulcrum properavit, facta vero ibidem oratione reversus est, et quavis prurigine, dum erat in via incitatus, oculum digito fricavit, apertisque mox palpebris clare vidit. Regressus ergo ad civitatem, gratias coram omnibus tam pio retulit patrocinio.
 XXVI. Nocte sequenti trigesimum primum diem, quaedam autem de castello nomine Maratica, juxta portum Lignacum in comitatu Veronensi, habens sinistram manum clausam, sed et totam partem illam gutta paralytica perditam. Haec, trigesimo die obitus ejusdem S. praesulis, ipsius ad tumbam orans, sana surrexit.
 
 
-[0925D] {#pl.148.0925d}
+[925D] {#pl.148.925d}
 XXVII. De comitatu quoque Mediolanensi, de plebe Rosade quidam claudus advenerat, qui et multa jam sanctorum limina sic contractus sanitatem expetens circuibat. Hic ad sanctum tumulum proruens, orationem faciens, sanus continuo factus est.
 XXVIII. Die trigesimo nono, accidit deinde quod in multorum oculis jucundum fuit et mirabile. Nam in litaniis, quae Gregorianae appellantur, dum innumerabilis hominum multitudo ad supra dictam civitatem Mantuam concurreret, quidam de villa nomine Fornicata, et alia, quae Blittolo dicitur, cum vexillis et sanctuariis reliquiis], sicut est consuetudo, venientes, et secus viam conspicientes cervam unam magnam, admoniti a quodam ipsorum presbytero, coeperunt omnipotentiam Dei invocare, quatenus meritis sanctissimi sui sacerdotis, ad quem devote pergebant, illaesamque eis ipsam concederet, quod et sic factum est. Nam, quasi fixa loco, stetit quieta. At illi, misso in collum ejus quodam funiculo, ad usque sepulcrum venerandi confessoris mansuetissime perduxerunt. Factus est itaque inaestimabilis turbae concursus. Alii pilos ipsius, tanquam veritatis indicium, rapuerunt. Alii tantum videre cupierunt; omnes autem aequanimiter mirati sunt. Sed, quia erat gravida, tantam sustinere pressuram non potuit, ad sepulcrum tamen pervenit, ibique succubuit; et paulo post, dum vivere non posset, occisa est; cujus caro in benedictionem diversas per partes divisa est, quae multis certe infirmis pristinam reddidit sanitatem. Sed non minus laudabile ac gloriosum est, quod sequitur:
 
 
-[0926B] {#pl.148.0926b}
+[926B] {#pl.148.926b}
 Revertentibus enim eisdem post completam orationem, quamdam ad aquam venerunt, quam, nisi navigio, transire non potuerunt. Ut autem manifestarentur opera Dei, navis alteram in partem traducta est. Diu ergo exspectantes et aliquantulum tristes, eo quod jejuni erant ac fatigati, recordantes prioris miraculi, iterum invocaverunt Deum ut per merita sui sancti confessoris Anselmi transeundi daret consilium. Vix precibus completis et ecce navis dissoluta absque omni remige venit ad eos. Gratias itaque referentes Deo ejusque confessori sanctissimo, omnes transierunt incolumes, cujus ex navis ligno diversis de doloribus perplurimi sanati sunt.
 
 
-[0926C] {#pl.148.0926c}
+[926C] {#pl.148.926c}
 XXIX. Nosse etiam volumus sanctum desiderium vestrum, quod non aliunde didicimus, verum ipsi vidimus et fecimus. Erat in obsidione cujusdam castelli veneranda, quam praediximus, comitissa, ubi Teutonicus quidam ictu petrae vulneratus est in capite; qui triduo post deductus est nostrum in hospitium, quatenus ibi meliorem quam apud laicos haberet tranquillitatem. Hunc deinde gutta, quam paralysin medici vocant, tam crudeliter invasit quod amens penitus factus est, adeo ut nihil sane sentiret, neminem cognosceret. Vocati sumus denique et nos, quatenus injuncta ei poenitentia communionem daremus. Sed neque poenitentia quid esset potuimus ei innotescere. Postremo, nec quid Deus esset potuimus cum facere agnoscere, aut Deum vel aliquem sanctorum invocare. Aestimabamus certissime daemonium illum habere. Vociferabatur enim, ut assolent insani, clamore valido inconvenientia multa; et nisi teneretur violenter, non solum vestimenta, verum etiam discerpsisset membra. Auditur undique clamor, accurrunt plurimi, alii plangentes, alii admirantes. Audivimus quoque nos in camera ipsius dominae, lamentabilem illius vocem, quae divino compuncta instinctu, ait ad me ut annulum, qui S. Anselmi fuerat, quem etiam beatus papa Gregorius aliquandiu habebat, in aqua lavarem, quam bibendam, sibi [aegro nimirum] porrigerem, sperans quod meritis ipsorum liberaretur. Surgens ergo, et accepto annulo, perrexi ad eum, quem inveni miro modo vociferantem, ac seipsum discerpentem.
 
 
-[0927A] {#pl.148.0927a}
+[927A] {#pl.148.927a}
 Nam licet eum quinque viri fortes tenerent, duo per crura, duoque per brachia, et unus in capite, luctabatur tamen pectore ac ventre magis quam crederem, nisi praesens vidissem. Accepta itaque aqua, annulum intus in nomine Domini posuimus, et aperto ejus ore in magna violentia cum cocleario parumper eum vix primo potavimus; qui non multo post vocavit me ex nomine, atque incoepit vocem meam agnoscere, et admonitus continuo invocavit S. Anselmum; et, ut breviter dicam, post unam, ut aestimo, horam meritis sanctorum confessorum qui eodem annulo in divino utebantur officio, requievit mansuetissime et loquebatur recte. Huic nempe miraculo multi intererant, qui praesentes viderunt et audierunt, atque misericordiam Dei in suis sanctis confessoribus glorificaverunt.
 
 
-[0927B] {#pl.148.0927b}
+[927B] {#pl.148.927b}
 Haec de beatissimo Patre ac patrono nostro sancto Anselmo Lucensi episcopo perpauca quidem, quantum ad ipsius merita, sed vestris, spero, piis desideriis proficientia, ego B. pecca or presbyter suus in poenitentia, non dico filius, sed servus, ab ipso multis cum lacrymis ad eumdem ordinem promotus, venerabiliter vobis expetentibus explicavi devotus. Precor vos, orate pro me.
 
 
-[0927C] {#pl.148.0927c}
+[927C] {#pl.148.927c}
 Quae sequuntur a recentioribus conscripta sunt, sicut ipsi aut viderunt, aut a fidelibus intellexerunt.
 XXX. Quadragesimo nono die a sancti viri transitu, sole jam occidente, per famulum suum dignatus est Dominus ostendere et hoc miraculum. Venit ad tumulum sanctissimi Patris nostri quaedam de episcopatu Cremonensi, de ora illa quae dicitur Cancer, cui albulum unius oculi lumen penitus abstulerat; alteri vero vix in die videndi facultas erat. Quae orationibus aliquandiu insistens, meritis sancti praesulis caecati oculi claritatem recepit. Alteri autem, cui meridies ad videndum antea vix suffecit, nunc crepusculum noctis obedit.
 
 
-[0927D] {#pl.148.0927d}
+[927D] {#pl.148.927d}
 XXXI. Convenerat ad urbem Mantuanam pro veneratione sancti viri multitudo magna, de civitate et episcopatu Brixiae. Inter quos erant quidam sub obtentu religionis, imo causa simulationis. Ad quorum incredulitatem confutandam, et ad credentium qui ibi aderant fidem corroborandam, Dominus omnipotens suam ostendit misericordiam; quidam enim senex de familia Manifredi, de loco qui dicitur Pigognata, ob incisionem unius genu, accedente quoque alteri gutta [apoplexia], occasione hujus incisionis, officio pedum tribus mensibus caruerat; qui meritis beatissimi Anselmi pristinae restitutus est sanitati die quinquagesimo ipsius obitus.
 
 
-[0928A] {#pl.148.0928a}
+[928A] {#pl.148.928a}
 XXXII. Dominae Mathildae, Ubaldus Mantuanus episcopus, gaudium et laetitiam 17
 Immenso desiderio vestro desideratam scribimus laetitiam. Fuit quaedam de Capriana, quae, velut animal, manibus et pedibus incedebat, quam Deus omnipotens per merita sanctissimi Patris nostri erexit, et ad iter tantum officio pedum, sicut hominis natura expetit, frui concessit.
 XXXIII. Simile etiam remedium cuidam de insula Parmensi, quae est juxta caput Parmulae, similiter incurvato conferre dignatus est.
 XXXIV. Praeterea puer quidam de Monte Claro manum et pedem contractum habebat, cui Deus utrumque precibus beatissimi praesulis ad certum usum restituit.
 
 
-[0928B] {#pl.148.0928b}
+[928B] {#pl.148.928b}
 XXXV. Nec non muneri cuidam de loco, qui dicitur Insula Ogeru [BAR., Egeni], quae manum aridam habebat, per ejusdem patroni nostri intercessionem optata salus advenit.
 XXXVI. Cuidam quoque puero de Ripalta [BAR., Rivalta] visum reddidit.
 XXXVII. Quaedam similiter de episcopatu Veronensi, cum jam civitati nostrae appropinquaret, oculorum claritatem recepit.
 XXXVIII. Quidam etiam de Plevazano [BAR., Plovizano], cujus calcanei natibus indissolubiliter adhaerebant, pristinae restitutus est sanitati, quem domino et religioso viro Lugdunensi archiepiscopo ostendimus, et locum denotavimus ubi calcanei juncti fuerant. Quae multi ex episcopatu Brixiae et Veronae, diversisque aliis partibus, qui convenerant pro veneratione viri in vigilia Ascensionis Domini videntes fieri, conversi sunt ad Dominum, abrenuntiantes diabolo et sequacibus, et promittentes seprius ad effusionem sanguinis per venturos, si ad id periculi devenirent quam ab hac fide deficerent. Haec omnia in vigilia Ascensionis Domini, et in sequenti nocte facta sunt; et multa alia, quae prae multitudine invenire non potuimus; quae, si invenerimus, vobis scribemus 18 .
 
 
-[0928C] {#pl.148.0928c}
+[928C] {#pl.148.928c}
 XXXIX. Erat praeterea quaedam de castello, cui nomen est Gudiciole, quae pede ex contractione genu terram attingere non valens, incedendo curva vix duobus baculis infirmos sustentabat artus. Haec aliquot diebus sancti pontificis postulans misericordiam, consecuta est suae infirmitatis salubrem medelam
 
 
-[0928D] {#pl.148.0928d}
+[928D] {#pl.148.928d}
 XL. Fuit pariter vir quidam nobilis genere, Adecherius nomine, cui biduo sanguine e naribus erumpente, velut de vena ferro percussa, de sola mortis exspectatione jam cogitabat. Sed cum jam nulla medicorum adhibita cura perrumpentem sanguinem alebat restringere, interpellans sanctum pontificem, atque ad ipsius corpus se venturum devotans, instantis mortis evasit pericuum meritis et precibus sanctissimi viri.
 
 
-[0929A] {#pl.148.0929a}
+[929A] {#pl.148.929a}
 XLI. 19 Miraculorum quaedam vel oblivioni tradita vel antea incognita, nunc vero comperta, notitiae vestrae praesentare cupio. Remeantes cum gaudio Brixienses, de quibus nuper scripsi vobis, cum jam perventum esset ad vadum quod paululum est supra Godium, non reperta ulla navi, nullam in corde suo tulerunt molestiam, omnem in Deo et S. Anselmo ponentes fiduciam. Moram itaque facientibus, quodam equo ex alia parte fluminis viso qui moriens et exhalans absque cibo et potu per triduum ibi jacuerat, quidam ex eis indubitanter rogavit Deum et S. Anselmum ut surgeret et omnes transveheret. Qui mox surrexit, et ad transferendum eos se obtulit.
 
 
-[0929B] {#pl.148.0929b}
+[929B] {#pl.148.929b}
 Ecce, quam magnifica Patris nostri merita! Ecce, quam imperiosa potentia! Mortis lex frangitur, sua jura mutari queritur, obnoxius morti eripitur, vitae conceditur, vitae reparatur, ut servis Dei obsequatur; et qui se ferre non poterat, ad ferendum onus praeparavit, et tam famulanter ad parendum se offert quasi ratione non careret. Velle dicere videtur: Si natura pateretur, cur me non ascenditis? Cur me ad servitium vestrum non exercetis? Non sum ob aliud vitae concessus mortisque faucibus ereptus. Interea quidam nautae videntes illos apud ripam manentes, navigio ad transvebendum illos advenere, sperantes se ab eis pretium habere posse. Quam navem intraverunt, et feliciter transierunt. Ecce quantum equus laborabat, ut se obedientem exhibeat, et quantum nititur, ut obsequendi voluntas manifestetur! Sed quod ore non loquitur, hoc gestu corporis profitetur. Transgrediente quippe navi transgreditur, revertente quoque illa, revertitur. Postremum transvectis omnibus, ad locum unde venerat perrexit, ibique paulo post vitam finivit.
 
 
-[0929C] {#pl.148.0929c}
+[929C] {#pl.148.929c}
 XLII. Fuit puer quidam Cremonensis a compluribus vicinis suis ad tumbam sancti viri allatus, qui manum aridam habebat. Ejus salutem reverenter et confidenter et prae magna confidentia, quasi minitanter, postulabant, dicentes: « Piissime praesul, sancte Anselme, confessor Dei, exaudi nos pro famulo tuo orantes; si quid in vita a te meruimus, si praedicationem tuam fideliter accepimus, si fidem incorruptam servavimus, si contradicentibus tibi constanter restitimus, exaudi nos, adjuva eum et libera; multos sanasti infidelibus, unum saltem concede fidelibus, ne forte insultent nobis inimici objicientes: Nunc apparet, quam grati, quam fidi ei in vita exstitistis. Si vos in vita dilexisset, in morte quoque vos honorificasset; sed quam vos indignos, abominabiles, contemptibiles esse judicavit, a tanta gratia alienos vos fecit. Repelle a nobis, piissime Pater, hoc opprobrium, et cito profer nostrum gaudium. Monstra te nobis propitium, in quem semper respeximus unicum, quem nobis inspiciendum proponimus speculum, a quo postulamus auxilium. » Illis ergo tam devote orantibus, quam rogabant salutem eorum precibus est consecutus. Quam quidam Hermannus de Scorzariolo, qui manum similiter contractam habebat, est adeptus.
 
 
-[0930A] {#pl.148.0930a}
+[930A] {#pl.148.930a}
 20 Praeterea mulier quaedam, quae humum cernua semper spectabat, quae nisi fuste sustentata ire non valebat, apud tumulum memorati Patris, multis videntibus est erecta. Cujus locum non notavi, quia prae multitudine inveniri non potuit.
 Tertia vero die Ascensionem Domini antecedente, duo facta sunt mirabilia. Quaedam enim de episcopatu Cremonae, de loco qui dicitur Casa Anserii, quod per octo annos amiserat, intercedente sanctissimo patrono, lumen recepit.
 Ipsa quoque die, mulier quaedam de abbatia Leonensi, dexteram habens aridam, quam contractis nervis brachii, fere juxta humerum semper tenebat, contractoque genu ejusdem lateris humum digitis pedis summo tenus vix tangebat, apud tumulum sancti Patris nostri utriusque mali sospitatem invenit.
 
 
-[0930B] {#pl.148.0930b}
+[930B] {#pl.148.930b}
 Inter illa quae in ascensione Filii sui Deus per famulum suum magnifice operatus est, mirabiliter admirandam ejus virtutem postea mihi declaratam ab eodem cui salutis nostrae Auctor suam contulit medicinam desiderio vestro desideranter notifico. Quidam enim fuit de villa vestra quae est prope Rosinam, nomine Ciliano, qui non tam renum [genuum] rectitudinem dolebat sibi fuisse negatam quam manuum virtutem omnino ereptam. Adeo enim, gutta immaniter perurgente, tremebant, quod nihil agere nihilque tenere valebat. Huic itaque per visionem Dominus revelavit quod si ad tumulum sanctissimi Anselmi se venturum reverenter voveret, utriusque infirmitatis salutem illico se adeptum gauderet. Hic ergo evigilans, visionem secum cogitans, nescius quid ageret, ambiguus quid crederet, revelationis incredulus, salutis tamen cupidus, quosdam bonos homines suae viciniae ad se acciri fecit, narrataque visione, vovendi se ab eis consilium recepit, factoque voto, statim convaluit.
 
 
-[0930C] {#pl.148.0930c}
+[930C] {#pl.148.930c}
 Item mulier quaedam de Fossa Capraria, renibus [genibus] incurvata, pedum servitio privata, eorumque loco fustium auxilio diu potita, cum jam accessisset ad tumulum Patris nostri, sole jam decedente, tam gravis et variae infirmitatis subito sospitatem recepit.
 
 
-[0930D] {#pl.148.0930d}
+[930D] {#pl.148.930d}
 Quod mihi quaedam matrona mulier honesta, mater Joannis de Persico, retulit, vobis quoque referendum putavi. Haec fide plena, Dei amore perfecta, sanctissimi Anselmi disciplinis instituta, suorum presbyterorum officium propter excommunicationem spernens, quadam die dum a circumstantibus quaereret unde aliquem dignum et ad celebrandam missam idoneum habere posset, quidam de Casalo Majore astans dixit: « Cur vestrorum presbyterorum ministerium contemnitis?--Propter amorem, inquit, et praedicationem S. Anselmi, pro cujus meritis Dominus omnipotens quotidie facit mirabilia. » Qui dixit: « Nunc vos deprecor, in toto corde rogetis eum ut, si aliquem erexit, sicut creditis, me contrahat; aut, si quem illuminavit, mihi lumen auferat. » Vix finita prece, ultionem Dei sensit adesse, et continuo flectens se in latus, multum claudicare coepit. Haec autem videns hoc, coepit intentius rogare Deum, ut adhuc augeret supplicium super incredulitatis filium, et confestim dolor tantum crevit quod vix ad hospitium perrexit, et quasi mortuus est relictus. Huic ergo matronae venienti, ut gratias Deo et S. Anselmo referret, quidam de monticulis Guiberti, bene notus, ei obvians, jam ab urbe regrediens, magnum sibi quod contigerat narravit miraculum. Quadam nocte cum ivisset ad flumen Oleum, ut hauriret aquam, porrecto uncino, quoniam ripa fuerat alta, decursus aquae sibi situlam abstulit, ablataque face, quoniam nox obscura erat, cum videret a fluminis vertigine abduci, rogavit S. Anselmum ut eam sibi redderet. Facta autem prece, cum deposuisset uncinum, et vix duo brachia appropinquaret aquae, continuo ansa situlae se elevavit et uncino se applicavit.
 
 
-[0931B] {#pl.148.0931b}
+[931B] {#pl.148.931b}
 Per merita ejusdem sanctissimi Patris nostri quaedam monacha de ultramontanis partibus de villa, quae dicitur Gamudium, juxta castrum Cisne sita, unius oculi lumen recepit, et de altero, gratia Dei, nunc clarius videt, unde paululum videbat
 
 
-[0931C] {#pl.148.0931c}
+[931C] {#pl.148.931c}
 Quaedam igitur mulier de episcopatu Cremonensi, de castro, nomine Benengo, quod est situm juxta Jovisaltam, habebat puerum duodecim annorum qui nondum a diebus nativitatis suae, nervis contractis, noverat gressum. Hujus ergo salutis mater cupida, devotione plena, fide perfecta, eum se laturam ad venerandum vovit, deferensque, jam fessa propter onus, cum accederet ad marcham regiam, deposuit; cujus fide et devotione, qua semper caruerat, salutem mox invenit.
 Praeterea quaedam mulier de Wartalda in somnis praemonita, revelationi credula, venit ad implorandum S. Patris nostri salutare suffragium. Haec adeo hydropico morbo laborabat quod se ferre non valebat. Ejus namque corpus tantum intumuerat quod se, quin creparet, vix continere poterat. Nec jam dicendum corpus, sed potius truncus; nec ulla hominis in ea videbatur species, sed tota deformis, et quaedam mortis facies. Articuli enim manuum et pedum in solidum abierant. Nam si forma et oculorum orbitas perierant, mors potius quam vita instabat, et de salute non desperabat. Dignum ergo fuit ut sanctissimus Anselmus huic salutis tribueret gratiam, a quo tantam exspectabat medelam, quam sequente nocte laetatur se esse adeptam.
 
 
-[0931D] {#pl.148.0931d}
+[931D] {#pl.148.931d}
 Sicut a comite Guifredo et a Sigefredo de Beredo ejus milite modo didici vobis scribo. Vobis et abbatissa S. Pauli de Parma Mantuae manentibus, ejus milites, auditis multis signis de S. viro, ad cujus venerandum tumulum ire volentes orationis causa, rogaverunt quemdam, nomine Albericum, filium Alberici de Palmia, ut secum iret pro delictorum suorum petenda venia: « Sicut, inquit, ore stulto et livore pleno irem ad asinum, ita vadam ad eum, nisi fortasse derisionis causa, ad ejus impetrandum auxilium. » At illi redarguentes et contumeliam inferentes, tandem ut secum veniret eum compulerunt. Extremo autem die, quidam contractus fuerat, quem ad tumbam prostratum videre cupientes, accesserunt, et reverenter orantes tumulique lapidem osculati, laetantes redierunt. Ille autem, ut videret (eum) qui liberatus fuerat, pariter volens accedere, a sepulcro, tanquam indignus et blasphemus, duobus fere passibus prohibetur, pedibus graviter et pigriter haerentibus. Hic vero, credens crura sua fasciolis stricta, exivit; et comperiens id sibi non obfuisse, iterum intravit, ultra eumdem terminum non valens pergere. Ipse autem, dolens sese toties esse repulsum, egressus est cum pudore, admirans et stupens quamobrem id sibi contigerit. Interea caecus quidam illuminatus est. Cognovit ergo suam stultitiam, et maledicti poenitens flevit amare. Denique cum canonicis pro ferendis laudibus a S. Andrea rediens, multis ante januam S. Petri profusis lacrymis, ad tumulum Patris nostri, sicut caeteri, meruit accedere Quod ne socii ad contumeliam sibi objicerent, tacuit; sed nunc, ad gloriam Dei et ad sanctissimi Anselmi, ubique praedicat quod sibi contigit
 
 
-[0932C] {#pl.148.0932c}
+[932C] {#pl.148.932c}
 Cum venissent aliquot Brixienses ad venerandum tumulum Patris nostri, obviaverunt cuidam pauperi similiter venienti pro salute petenda de episcopatu Cumano, de Valtelina, qui cernuus, nisi fustibus sustentatus, incedere non valebat; quem secum duxerunt, et pro charitate sanctissimi Anselmi commeatum ei dederunt. Ad quorum fidem confirmandam et devotionem augendam, Dominus per intercessionem praedicti Patris, X Kal. Junii, nocte jam appropinquante, hunc erexit, et absque baculorum sustentatione ire concessit.
 Praeterea cuidam puero a diebus nativitatis suae surdo et muto, paulo post migrationem sanctissimi Anselmi ejus meritis, nobis nescientibus, reddidit auditum. Huic vero secundo die intrantis mensis Junii, circa nonam, ejus lingulae solvit vinculum, juxta illud quod in Evangelio legitur: Bene omnia fecit; surdos fecit audire et mutos loqui (Marc. VII.) .
 
 
-[0932D] {#pl.148.0932d}
+[932D] {#pl.148.932d}
 21 Aliud quoque miraculum, quod confratre Vitali Brixiensis Ecclesiae presbytero, religiosae vitae viro, aliisque pluribus referentibus didici, paternitati vestrae, venerande Pater, Mantuane pontifex, me Ugonem scribere, ut jussisti, non piguit. In Villa, cui nomen est Murana, quae a civitate Brixiae septem milliariis distat, mulier erat quaedam, filiam habens, linguae officio et pedum ita privatam quod, nisi alio deferente, aliquo modo nullatenus surgere valebat; quae, cum ex more portaret extra domum contractam filiam, taedio quotidiani laboris suspirans, inquit: « Piissime Deus, per merita sanctissimi confessoris tui Anselmi, misertus meae tribulationis, aut miseram hanc praemortuam sanitati restitue, aut eam de praesenti vita auferendo me a tanto labore erue, alioquin hic eam tibi relinquo. Fac quod placet, quia nullum pro ea laborem patiar abinceps. » Quo dicto, mox abiit, filia destituta, ut dixit. Modico autem facto temporis intervallo, domum remeans, quam sanctissimo Anselmo reliquerat invenit sanam. Et eam quae paulo ante linguae ligatae fuerat audivit expedite exprimere verba; quod factum mulier admirans et gaudens, Domino sanctoque praesuli reddidit laudes pro filiae recepta sanitate.
 
 
-[0933B] {#pl.148.0933b}
+[933B] {#pl.148.933b}
 Presbytero quoque Ottone laudabilis vitae viro narrante, quibus et Cremonensibus civibus contestantibus, aliud cognovi miraculum quod silentio minime est praetereundum. Quadam die equitantibus extra civitatem aliquot Cremonensium, coeperunt vario sermone inter se referre quaedam miraculorum quae Dominus operatur meritis sanctissimi confessoris Anselmi. Cumque ad invicem haec revolverent, quidam eorum, ut mentis erat perfidae, exprobrando eis interrogabat an hujusmodi vanitates crederent, vel quod Deus per eum miracula ostenderet; quibus respondentibus procul dubio hunc famulum Dei esse sanctum et multis miraculorum signis clarificatum, inquit ille perfidus: « Si est, ut dicitis, sanctus vel si alicui reddidit gressum, nunc contrahat in quo sedeo equum. » Sicque factum est. Nam paululum progressus, mox contractus stetit cui insidebat equus, atque praedictus homo infirmitate praeventus diu laboravit, donec ad sanctum corpus suppliciter ire destinavit.
 
 
-[0933C] {#pl.148.0933c}
+[933C] {#pl.148.933c}
 Quod etiam matre mea de se narrante cognovi non est tradendum oblivioni. Die quadam subito superveniens gutta, ita unius oculi lumen sanguine cooperuit quod recto visu terram etiam spectare non valuit. Urgente itaque eam oculi dolore, confugit ad S. confessoris tumulum, suppliciter his verbis postulans suo dolori subsidium: « Sanctissime confessor, salubrem mihi confer medicinam. Nam nullum, nisi te, quaeram medicum. Tu enim meae infirmitati salubre vales conferre subsidium. » Confricato itaque oculo ad lapidem, quo tegitur sancti corporis arca, cum remearet domum, huic ego sum testis, mox noxia gutta recessit.
 
 
-[0933D] {#pl.148.0933d}
+[933D] {#pl.148.933d}
 Relatione confratris Vitalis Laudensis Ecclesiae presbyteri, in multorum audientia sicut et caetera, rem dignam memoria cognovi, qui huic facto praesens interfuit. Hujus fides et vita, jamdudum in Dei rebus probata, fidem ejus testimonio adhibendam indubitanter demonstrat.
 
 
-[0934A] {#pl.148.0934a}
+[934A] {#pl.148.934a}
 Arialdus sanctissimi confessoris Anselmi frater quamdam habebat quinque annorum filiam, quam febrium vis fatigabat; et insuper ex ipsius auriculae foramine gutta, quam dicunt, fistulam generante, putredo quaedam assidue guttatim stillabat; quae etiam approximantibus sibi fastidium generabat. Praedictae puellae parentes particula quam habebant de ligno navis lota (cujus miraculum superius est praenotatum), aquam ablutionis suae filiae dederunt bibere, invocantes sanctissimum confessorem nepti suae subvenire, qua hausta, praefata puella utraque infirmitate mox est liberata.
 Rem, quam impraesentiarum enarro, sub D. Mathildae comitissae narratione didici et testimonio. Cujus attestationi indubitanter credendum cognovimus ex ipsius probata fide et religiosis moribus; quod etiam mihi pariter innotuit, asserente eadem puella cui hoc contigit: Nocte quadam repente dolor, ut saepe, puellam, Athelasiam nomine, Azonis marchionis filiam existentem in praedictae dominae camera, in parte ventris acriter torquens magnos cogebat dare clamores. Interrogante autem praedicta domina quid ageret, responsum est eam S. Anselmum frequenter sibi in auxilium invocare. Cumque, ex praecepto ipsius dominae, pulvinar in quo S. praesul vivus solitus erat sedere illi parti corporis, in qua dolor imminebat, fuisset impositum, mox clamavit puella omni dolore se liberatam.
 
 
-[0934C] {#pl.148.0934c}
+[934C] {#pl.148.934c}
 Viro quodam, Constantio nomine, asserente, rem cognovi praeterea memoriae commendandam. Superveniens infirmitas uni puero, cujusdam militis scutario in tantum vocem suffocaverat quod ab aliquantulum a se remotis vix audiri poterat: et quia dominum suum clamore interclusae vocis vocare non poterat, habebat cornu, cujus sonitu, in quo esset loco, sibi innuebat. Hic itaque cum praenominato Constantio ad S. confessoris tumulum, suffocatae vocis devote poscens remedium, ita sospitatem adeptus est vocis quod nunc valet audiri a multum etiam remotis. Praedictus Constantius, completa devote oratione, pulverem de lapide sepulcri sancti confessoris cum devotionis reverentia rasum, et a custode reverenter susceptum secum detulit, quem aquae mistum, cuidam mulieri vi febrium nimium laboranti, invocato auxilio sanctissimi praesulis, ad potandum tribuit. Ut autem mulier aquae potum hausit, fugata omni passione febris mox evasit.
 
 
-[0934D] {#pl.148.0934d}
+[934D] {#pl.148.934d}
 Vir quidam Mantuanae civitatis civis, Oddo Martini Canevarii dictus, tanti doloris cogebatur angustia, quod frequenter prae dolore totum corpus cooperiebatur sudoris aqua. Et quia nimii doloris torquebatur instantia, dicebat se hac sola posse sanari medicina, si vestibus conscissis permitteretur cultro findere et pectus. Cum autem jam de sola mortis exspectatione cogitaret, aliatum est pulvinar in quo sanctus praesul in carne marens sedebat Quod ubi ipsius pectori fuit superpositum, sancti praesulis invocato nomine, statim discessit omnis dolor.
 
 
-[0935A] {#pl.148.0935a}
+[935A] {#pl.148.935a}
 Relatione Guidonis et Vitalis Lucensis episcopatus honestae vitae presbyteri, atque pariter sub testimonio Allucionis Lucanae civitatis nobilis viri, rem, quam narro, cognovi, qui praesentes interfuerunt huic miraculo. Vir quidam manum juxta brachium contractam habebat, cui praedicti Allucionis frater ex pietate in domo sua necessaria longo tempore ministravit. Praefati vero presbyteri, atque pariter jam nominatus Allucio confidentes maxime de misericordia sanctissimi praesulis, hominem manu contractum, ad quamdam deduxerunt ecclesiam, in qua praedictus Guido presbyter quaedam sancti praesulis pro reverentia ac honore condiderat vestimenta. Orantibus itaque illis unanimiter atque postulantibus devotione multa, ut Deus, ad confutandam et superandam Petri haeretici et invasoris Lucanae Ecclesiae nequitiam, in hoc homine declararet sanctissimi pontificis admirabilem gloriam, sanatus est homo cujus manus erat contracta. Praedicti itaque sacerdotes spectantes tam praeclari facti laetitiam, ne Domini occultarentur magnalia, ex praecepto obedientiae sanato homini jusserunt elevata cruce properare in Lucanam civitatem, ut populorum turbae, spectantes hunc Domini misericordia mirabiliter sanum, quem paulo ante noverant contractum, vel sic poeniterent quia sanctum praesulem sanctitatis vitam praedicantem sine causa sede propria expulerunt, ut, qui verbis ipsius noluerunt credere, vel tam evidentibus operibus crederent. Sed Petrus haereticus, qui etiam mittens manum in christum Domini, non timuit praesumere sanctum pontificem de propria expellere sede, et sibi eam nefande eripere, indurato corde visis signis et prodigiis, adhuc perseverat in incredulitate suae nequitiae. Considerans denique ille nefandus hoc ad confusionem et detrimentum sui evenisse, tentavit sanatum hominem in custodia retrudere, volens hujus rei signum tali perfidia occultare. Sed, quia verbum Dei nunquam est alligatum (II Tim. II) , timens populum in se hac de causa concitatum, confusus permisit abire quem habebat reclusum.
 
 
-[0935C] {#pl.148.0935c}
+[935C] {#pl.148.935c}
 Sub testimonio eorumdem virorum pariter, et aliud cognovi miraculum mirifice mirandum. Hominibus loci, cui nomen est Castellonium, diu alteque puteum fodientibus, venam aquae nulla arte, nullo ingenio reperire poterant. Cumque jam longo labore fatigati, de aquae inventione desperantes, inani opere vellent deficere, coeperunt se adhortari dicentes ad invicem: « Instantia orationum et eleemosynarum largitione deprecemur unanimiter Dominum, ut meritis sanctissimi praesulis Anselmi nobis concedat aquam reperire, pro qua invenienda diu frustra insudavimus. » Facientibus itaque illis eleemosynarum charitatem pauperibus, subito advenit puer nuntians in puteo abundantiam aquae repertam.
 
 
-[0935D] {#pl.148.0935d}
+[935D] {#pl.148.935d}
 In litteris archidiaconi Tarvisinae Ecclesiae D. Mathildae directis, et nuntii relatione qui eas detulit, haec res mihi pariter et multis aliis innotuit. Erat vir quidam, Lanzo Judex nomine, Mediolanensis genere, Tarvisinus habitatione, quem [qui] ficus aegritudine vehementer virente et guttae morbo graviter eum in pedibus ferente, et gressu fuerat privatus, et requies somni penitus sibi nulla dabatur. Et quia, viribus jam deficientibus, in lecto vix se resolvere valebat, funiculus supra lectum fuerat ligatus, cujus adjutorio se mutabat in quodlibet latus. Die igitur quadam, tractis suspiriis et profusis lacrymis, coepit orare his verbis: « Deus, meritis S. Anselmi, cujus audio admirabilem gloriam, ostende in me etiam tuae virtutis clementiam. Sancte confessor, memento familiaritatis quae nos in scholis socios junxerat; prosint mihi, piissime praesul, quae persaepe miscui tecum amicitiae verba; ad venerandum tuum tumulum veniam, si praestas sanitatis laetitiam. » Tota itaque proxima nocte, sopore somni arreptus, quievit usque in crastinum. Facto autem mane, sentiens se jam convalescere, mox incoepit confidenter ire, sicque sancti praesulis misericordia liberatus, nunc gaudet se optime sospitatum.
 
 
-[0936B] {#pl.148.0936b}
+[936B] {#pl.148.936b}
 Praeterea adolescens quidam auditus et linguae officio a nativitate privatus fuerat, qui plus mensibus duobus nobiscum demorans suae infirmitatis certam nobis et multis aliis dederat notitiam. Hic quater in somnis vidit sibi roganti sanctum pontificem, et aures juxta sanctum tumulum sibi aperiri, et vinculum linguae pariter dissolvi. Veniens igitur, ut fuerat praemonitus, ad sanctum corpus, mugiens et pectus tundens, pro viribus, sanctissimi praesulis devote poscebat praesidium. Aliquot itaque diebus insistens orationibus, et auditus consecutus est laetitiam et distincte loquendi plenam efficaciam; quod praesentes vidimus et fere cunctus populus nostrae urbis.
 
 
-[0936C] {#pl.148.0936c}
+[936C] {#pl.148.936c}
 Praeterea mulier quaedam fuit longo tempore luce privata, quam, accedente gutta, ad tempus tantus dolor capitis vexabat, ut furiosa prae angustia propria roderet membra. Haec utique hortatu et adjutorio Opizonis de Gonzaga ad sancti confessoris deducta tumulum, et guttae liberatur angustia, et lucis pariter consecuta est laetitiam. Cujus praeteritae infirmitatis praedictus Opizo adest testis, qui corporis alimenta ex pietate diu sibi praebuit in domo sua.
 
 
-[0936D] {#pl.148.0936d}
+[936D] {#pl.148.936d}
 In praedio Canonicorum beati Petri, in loco, cui nomen est villa Sancti Laurentii, mulier fuerat quaedam, cui nasus horribiliter intumuerat, et calor intrinsecus urens saniem emittebat. Haec devote sanctum deposcens praesulem, consecuta est desideratam salutem.
 Item, quidam puer de Sacciula gaudio lucis privatus fuerat, qui rediens a Cremona ad sancti praesulis festinabat tumbam, a qua paucis diebus discesserat. Properans itaque sitienter ad sancti remeare corpus, ad lapillos saepissime allidebat pedes, utpote homo, qui sibi adversa nullatenus prospicere valebat. Dolens ergo et gemens sanctum confessorem poscebat suppliciter ut calamitatem tantam dignaretur aspicere. Taliter igitur oranti in via, dum veniebat, occurrit desideratae lucis medela.
 
 
-[0937A] {#pl.148.0937a}
+[937A] {#pl.148.937a}
 Pariter quidam de episcopatu Tarvisino, lumina ad proprium usum laxare nequibat. Hic quoque veniens ad venerandum tumulum, recepit optatae lucis gaudium.
 Puella quaedam pariter fuerat in villa, cui vulgaris usus indidit nomen Mairana, a civitate Brixia non multum remota. Huic et linguae usus interclusus fuerat, et aliquot membrorum, praeter manum dextram, suo officio fungi nequibat. Hanc miserabilis mater, seminecem spectans, devota devovit se eam delaturam ad sanctissimi confessoris misericordiam, quasi altera Chananaea (Matth. XV) pro filia rogatura. Juxta igitur sui voti promissionem, parentibus eam deferentibus, puella in via et linguae recepit officium, et omnium membrorum usum; quam juxta sanctum sepulcrum gratias referre Deo vidimus, et ipsius patrem hujus rei dantem testimonium.
 
 
-[0937B] {#pl.148.0937b}
+[937B] {#pl.148.937b}
 Convenientibus multis ad sanctum corpus pro impetranda suae infirmitatis medela, quidam quoque de loco Carpum nomine, ultra Athesim posito, portui de Lignano proximo adveniebat. Qui, manum habens contractam et brachium ariditate invalidum, in ipso itinere recepit salutis beneficium.
 Item cognovimus rem memoria dignam, narrante de se ipsa D. Mathilda venerabili comitissa, cujus testimonio fidem facit et fides ejus probatissima, et vita pariter religione plena. Praescripta domina multis diebus febribus pernimium laboraverat, et capitis dolor vehemens ipsam fatigaverat. Cum vero die quadam ex more missarum solemniis adesset, enitens, dum legebatur Evangelium, erecta esse in pedibus, fatigata infirmitate, mox decidit. Aderat vero, juxta se, ob reverentiam in capella episcopi lignea tabula posita, in qua, exhalato spiritu sanctum corpus ad funeris exsequias lotum fuerat. Suppliciter igitur deposcens sancti viri praesidium, ac per tabulam praedictam deducens frontem, illico liberata est capitis dolore.
 
 
-[0937C] {#pl.148.0937c}
+[937C] {#pl.148.937c}
 Non multis post diebus transactis, non modicae scabiei fracturae ipsius dominae manus et corpus totum fere immaniter repleverant. Cum autem prae manibus haberet episcopalem annulum, quo Dei pontifex utebatur in missarum celebrationibus, coepit secum conferre quod merita tanti praesulis possent sibi subvenire, ad tactum etiam annuli cum quo ipse quamplura sacrificia Deo obtulit, sicque ipsum annulum fracturis superponens, ab ea die sanata est ipsa in valetudine.
 
 
-[0937D] {#pl.148.0937d}
+[937D] {#pl.148.937d}
 Paucis post diebus praeteritis praefatae Christianissimae dominae acies visus adeo interturbata fuerat, quod de nocte lectioni ex more operam dare formidabat. Inter missarum vero solemnia, tenente ea prae manibus unam orationem quam sanctus pontifex eidem dominae propria manu scripserat, in usu orationis sibi habendam chartam, qua continetur praedicta oratio scripta, oculis superposuit et abstersit; et deinceps recepta lucis claritate, ut prius, nocte et die non expavit lectioni insistere. Everardus quidam, Francigena genere, ordine presbyter, nobiscum superaderat: cui ambos minores digitos unius manus gutta subito superveniens rigidos reddiderat, et partem palmi pariter, et juncturam qua manus brachio nodatur adeo arripuerat quod ad nullius officii usum eam inflectere valebat. Et quia totius brachii vires etiam defecerant, corrigia in collo ligata suspensum brachium sustentabat. Prandente eo cum ipsius consociis, advenit quaedam paupercula, ex charitate S. Anselmi petens sibi dari eleemosynam: qui fractum panem manu sua porrigens mox sanatus est a praedicta infirmitate.
 
 
-[0938A] {#pl.148.0938a}
+[938A] {#pl.148.938a}
 Quod impraesentiarum narrare contendo, nullus perversa mente fictitium vel fabulosum contendere praesumat. Testis adest hujus rei idem ipse, qui, confractis non modicis catenis, praesidio sanctissimi confessoris Anselmi mirabiliter est liberatus de angustia carceris. Contestantur pariter catenae confractae praesentibus episcopis; audientibus populis praedicavit et praedicat suae captionis miserabilem aerumnam et liberationis praedicandam laetitiam.
 
 
-[0938B] {#pl.148.0938b}
+[938B] {#pl.148.938b}
 Crescente, sicut ubique terrarum notum est, validae persecutionis tempestate adversus sanctum Gregorium VII, dignum Romanae Ecclesiae apostolicum, pro veritatis et justitiae praedicatione, atque pariter contra totius Romani imperii catholicos Christianissima comitissa domina Mathilda pro Ecclesiae defensione totis insudavit viribus. Ubertus Arditionis filius, et praedictae dominae capitaneus unus, ut in hac perturbatione de ejus fidelitate et servitio indubitanter ipsa domina confideret, inter multas alias fidelitatis promissionnes, omnes, quibus suarum arcium custodiam commiserat, jurare compulit fortitudines arcium, quas custodiebant, supra nominatae dominae potestati liberae tradituros, ac deinceps in ejusdem fidelitate permansuros, si idem Ubertus aliquid infideliter adversus eam dominam faceret, vel quidpiam malitiose tractaret.
 
 
-[0938C] {#pl.148.0938c}
+[938C] {#pl.148.938c}
 Post, capto Uberto ob suae infidelitatis nequitiam, homines illius contra juramenti sponsiones non timuerunt quidquid injuriose poterant agere adversus eamdem dominam.
 Ex quorum numero quidam Lanfrancus, de Piola nomine, officio miles, quia ipsorum perversitatibus inhaerere renuebat, insidiis et traditionibus ab eisdem captus, et a tempore Augusti usque ad octav. Kal. April. duro carcere est affectus et non modicis catenis astrictus. Iidem quoque malitiosi cogitabant quomodo possent ei vitam eripere, nec tamen volebant cognosci eorum ingenio hoc factum fuisse. Cumque tot angustiis astrictus solam mortem exspectaret, in vigilia sancti pontificis Anselmi arrepto somno visum sibi est sanctissimum praesulem ante se deambulare habitu quo adhuc in carne solebat incedere.
 
 
-[0938D] {#pl.148.0938d}
+[938D] {#pl.148.938d}
 Ad quem mox exclamans inquit: Sancte Anselme, quam apte, quam utiliter servivi multoties, se vitium meum te bene remuneraturum promisisti mihi persaepe. Ecce aerumnas meas respice, et, quia vales, subsidium affer. Et quoniam nequaquam deceptus es, promissiones tuas nunc adimple. Nunquam convenientius mihi quam nunc potuisti rependere mei servitii munus; saltem ecclesiae me restitue, quam intrare me prohibent. Ad quem piissimus Dei pontifex, inquit: Ne timeas; ecclesiae te ego restituam. Mox visum est sibi in ecclesiam quamdam se ab eo deduci, et signari et benedici. Cui mox: Ecce ecclesiae restitutus es, dixit. Ad quem homo ille: Me redditum, inquit, ecclesiae satis gaudeo; sed adhuc auxilium tuum, domine, imploro. Quem sanctus pontifex pie consolans, ait: Ab hodie octavo die et cultrum meum tibi mittam et necessarium auxilium impendam. Itaque die octavo occurrente, venit ad eum quidam Reginae civitatis ante incognitus, acutissimam limam deferens secum. Qua data, videntibus cunctis nec contradicentibus qui aderant custodibus, compedes et catenas rescidit velociter. Dubitante vero eo pro custodibus exire, subito sanctissimus confessor advenit, atque visa est D. Mathilda advenisse, multitudine hominum subsequente; cui cum diceret: Quid exspectas exire? ne differas; surge confidenter; surrexit, videntibus custodibus, et exivit illaesus.
 
 
-[0939B] {#pl.148.0939b}
+[939B] {#pl.148.939b}
 Praesentis narrationis miraculum est nobis notificatum sub multorum audientia, narrante et contestante eadem cui hoc contigit femina. Aestatis tempore nuper praeteritae, quaedam femina de Ripalta ad laborem mendicarum in campos ex more exierat, suam secum ducens filiolam; eo vero tempore luporum pestis adeo increverat quod etiam a conspectu parentum pueros rapere non formidabant. Cumque, ut dixi, in campis existeret, lupus repente filiam sibi subripuit. Ut autem misera mater dilaniatam a fera deportari vidit filiam, quibus valebat vocibus sanctissimum interpellabat Anselmum, ut sibi et miserae filiae ferret subsidium; mox, piissimi praesulis invocato nomine, rabida illa fera ab ore projecit puellam, non audens tangere et a longe prospiciens eam. Mater vero anxia, confisa tamen de sanctissimi confessoris subsidio, festinavit ad adjuvandam filiam. Quam cum deduceret, lupus sequebatur utramque. Sancti itaque praesulis clamitans saepe subsidium, tandem ferae illius fames est refrenata, et utraque femina ab illius morsibus liberata.
 
 
-[0940A] {#pl.148.0940a}
+[940A] {#pl.148.940a}
 Quod praesentes vidimus, nequaquam silentio praetereundum duximus. Mulier quaedam cruribus sub se retortis contracta, manibus et natibus totum corpus gestabat. Haec diu sancti pontificis postulans praesidium, erecta est ad venerandum tumulum; quam ante eleemosynis sustentatam novimus, et complures ex nostris civibus.
 
 
-[0940B] {#pl.148.0940b}
+[940B] {#pl.148.940b}
 Praesens adhuc est nobiscum filius archipresbyter, de Colurnio Ubaldus nomine, qui retulit, et saepe interrogatus itidem refert hujus rei narrationem. Hic cum in nostra civitate artis grammaticae vacabat studio, nullam devotionem, nullam reverentiam sancto confessori exhibens, illius sanctis detrahebat virtutibus. Die vero quadam vehementi capitis dolore arreptus, ac credens se pro dolore jam morti proximum, invocabat sancti pontificis auxilium, promittens se liberatum deinde fore credulum et ejus virtutum praedicaturum gloriam, sicut de eo ante perverse locutus fuerat. Fatigatus itaque nocte tota, circa matutini temporis horas, leni sopore correptus, in sommis vidit sanctum Dei famulum capiti manum imponere, et se benedicere sanctae crucis signaculo. Qua visione praeterita, evigilans cognovit se liberatum illius doloris molestia.
 
 
-[0940C] {#pl.148.0940c}
+[940C] {#pl.148.940c}
 In die Ascensionis nuper praeteritae, quaedam femina, de Godi Richilda nomine, compluribus nota, per integrum annum et eo amplius, quantum est ab Epiphania . . . . caetera in ms. codice desiderantur.
 Finis Vitae S. Anselmi episcopi Lucensis.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Vitam Anselmi. Mathildae comitissae. Recitat haec Baron. tom. XI, anno 1073, n. 2. Alexander II, pontif., qui et ipse antea episcopus Lucensis fuerat, et Anselmi nomen habuerat. Recitat haec Bar., tom. X, anno 1073, num. 60, 61. Post haec sequuntur ista apud Baron. « Nam saeculi blandimenta et corporis delicias, quibus gaudebant homines, ipse sibi jam tunc convertit in torinentum, abominando quaeque tanquam venena mortis amarissima. Cibos quoque delicatissimos quoniam habebat exosos, dum a circumsedendentibus sumere cogeretur, infirmitatem, aut votum, aut aliam quamlibet occasionem honeste finxit, ut desideratam observaret castimoniam, et convivantibus non afferret tristitiam. » Haec tamen omnia in apographo nostro infra comparent. Bar., et Cluniacensium consuetudini subjectus. Bar. mutato tantum habitu; sed rectius exemplar nostrum. Recitat haec Bar., anno 1074, num. 46, 47. Recitat haec Baron., loc. cit., num. 48. Recitat haec Baron., tom. II, anno 1074, n. 14, qui legit, cum enim penitus. Comes, de quo Baron., anno 1076, num. 16. Edidit hunc librum apologeticum D. Henricus Canisius tom. VI Antiq. Lect. Sequentia recitat Bar., anno 1086, n. 10. Recitet haec Bar., anno 1806, n. 9. Recitat haec Bar., anno 1086, n. 11. Recitat hanc epist. BAR., anno 1086, num. 12. Hucusque epistola Ubaldi. Epistola altera, Ubaldi episcopi Mantuani, ad eamdem illustriss. dominam Mathildam. Post haec nulli amplius numeri in apographo nostro signantur. Ex epist. cujusdam Ugonis ad Mantuanum episcopum.

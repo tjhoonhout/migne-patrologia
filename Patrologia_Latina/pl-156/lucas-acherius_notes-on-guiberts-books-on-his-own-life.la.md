@@ -1,17 +1,17 @@
 ---
-id: pl.156.30
-sigla: pl.156.notes-on-guiberts-books-on-his-own-life
+id: pl.156.30.la
+work: pl.156.30
 title: "Notes on Guibert's Books On His Own Life"
-work: "Notes on Guibert's Books On His Own Life"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/30.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Notes on Guibert's Books On His Own Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Lucas Acherius  
 **Series**: PL 156  
 **Columns**: 156  
-
 [156] {#pl.156.156}
 Notae ad libros Guiberti de vita sua
 AD LIBROS GUIBERTI DE VITA SUA.
@@ -2688,5 +2687,5 @@ FINIS.
 SOLI DEO HONOR ET GLORIA.
 
 
-[156] {#pl.156.156}
+[156] {#pl.156.156.2}
 Numericas annorum notas, prout in chartis Mortuologiove perhibentur, apposuimus.

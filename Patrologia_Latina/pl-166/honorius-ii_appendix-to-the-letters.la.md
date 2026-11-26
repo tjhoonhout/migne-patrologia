@@ -1,17 +1,17 @@
 ---
-id: pl.166.5848
-sigla: pl.166.appendix-to-the-letters
+id: pl.166.5848.la
+work: pl.166.5848
 title: "Appendix to the letters"
-work: "Appendix to the letters"
 creator: "Honorius II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5848.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Appendix to the letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Honorius II  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Appendix ad epistolas
 APPENDIX AD EPISTOLAS HONORII II PAPAE.(MANSI, Concil., XXI, 325.)
@@ -46,5 +45,5 @@ III. Decretum Honorii 2 .
 Curae sit omnibus episcopis excommunicatorum omnino nomina tam vicinis episcopis, quam suis parochianis pariter indicare, eaque in celebri loco posita prae foribus ecclesiae cunctis venientibus inculcare, quatenus in utraque diligentia excommunicatis utique ecclesiasticus aditus denegetur, et excusationis causa omnibus auferatur.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Qua de re ageretur vide in sequenti definitione. Habet S. Thomas Cantuariensis, epist. 97, p. 118.

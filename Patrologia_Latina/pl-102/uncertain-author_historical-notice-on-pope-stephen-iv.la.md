@@ -1,17 +1,17 @@
 ---
-id: pl.102.1618
-sigla: pl.102.historical-notice-on-pope-stephen-iv
+id: pl.102.1618.la
+work: pl.102.1618
 title: "Historical notice on Pope Stephen IV"
-work: "Historical notice on Pope Stephen IV"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102–1074C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1618.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Historical notice on Pope Stephen IV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Uncertain author  
 **Series**: PL 102  
 **Columns**: 102–1074C  
-
 [102] {#pl.102.102}
 Notitia historica
 NOTITIA HISTORICA IN STEPHANUM IV.Mansi, Conc. Collect., tom. XIV.
@@ -50,11 +49,11 @@ Item similiter fecit gabathas et de argento pensantes libras . . . . . Similiter
 Fecit autem praedictus venerabilis et praeclarus pontifex in basilica beati Petri apostoli Ad Vincula patenam et calicem de argento desuper deaurato pensantes libras . . . . . Item ubi supra, fecit coronam de argento cum pendentibus suis pensantem libras . . . Enimvero et in oratorio sanctae Barbarae martyris in Subora fecit vestem de fundato. Nec non et in basilica beatae Helenae fecit vestem de fundato. Hic divina vocatione de hac luce subtractus ad aeternam migravit requiem. Sepultus vero est in basilica beati Petri apostoli. Fecit autem ordinationem unam in mense Decembrio, presbyteros novem, diaconos quatuor, episcopos per diversa loca numero quinque: et cessavit episcopatus dies duos.
 
 
-[102] {#pl.102.102}
+[102] {#pl.102.102.2}
 Ademarum plerique solent appellare. Videndus quoque Flodoardus, lib. II Rhemensis Historiae, cap. 19.
 
 
-[1071D] {#pl.102.1071d}
+[1071D] {#pl.102.1071d.2}
 Stephanus . Anno Domini nostri Jesu Christi 816, vigesima secunda mensis Junii, in locum Leonis tertii Stephanum IV in sacris canonibus et disciplinis optime versatum clerus Romanus unanimi consensu subrogavit. Cum pacis et unionis impetrandae gratia secundo mense suae creationis, ut refert Aimoinus, ad Ludovicum imperatorem in Gallias profectus esset; praeter ea quae supra recenset Anastasius, quidam auctor incertus, 2 sed tamen verus, in Vita Ludovici cap. 38 et 39, haec contigisse scribit: « Imperator autem ejus (Stephani papae) adventu praecognito, Bernhardo quidem nepoti eum comitari jussit. Sed et appropinquanti alios missos, qui eum cum debito honore perducerent, direxit. Ipse autem adventum ejus Rhemis sustinere statuit. Cui etiam obviam Hildebaldum archicapellanum sacri palatii, Theodulphum episcopum Aurelianensem, Joannem Arelatensem, aliorumque ministrorum ecclesiae copiam procedere jussit, infulis indutos sacerdotalibus. Ad ultimum imperator milliario a monasterio sancti confessoris Remigii, et tanquam beati Petri vicarium honestissime suscepit, descendentem ex equo excepit, et ecclesiam intrantem manu propria sustentavit, praecinentibus pro tanta exsultatione variis ecclesiae ordinibus: Te Deum laudamus , et reliqua. Quo hymno finito, laudes imperatori debitas clerus Romanus conclamavit, quarum finem dominus apostolicus oratione complevit. His expletis intra domus penetralia concessum est, expositisque causis sui adventus, et benedictione panis ac vini simul participata, imperator ad civitatem rediit: dominus apostolicus ibidem remansit. » Haec de pontificis ad imperatorem accessu in Vita Ludovici. Theganus Trevirensis chorepiscopus, in libello (cui Wilfridus Strabo praefationem praeposuit) de Gestis Ludovici, capit. 16, 17, 18.
 
 
@@ -62,7 +61,7 @@ Stephanus . Anno Domini nostri Jesu Christi 816, vigesima secunda mensis Junii, 
 3 De pontificis pedibus a Ludovico tertio adoratis, de corona imperii Ludovico ejusve uxori Irmingardae imposita, ejusve, dum Romam revertisset, obitu miraculis clarissime illustrato, haec ait: « Stephanus statim postquam pontificatum suscepit, jussit omnem populum Romanum fidelitatem cum juramento promittere Ludovico. (Ut nimirum tumultuantes eo modo coerceri possent.) Et dirigens legatos suos ad supradictum principem, nuntiavit ei ut libenter eum videre voluisset in loco ubicunque sibi placuisset. Quod audiens, magno tripudio repletus coepit gaudere. Et confestim jussit missos suos obviam ire sancto pontifici cum salutationibus maximis et servitia praeparare. Perrexit post missos dominus Ludovicus obviam supradicto pontifici obvians ei in campo magno Rhemensium. Descendit uterque de equo suo. Et princeps prosternens omni corpore in terram tribus vicibus ante pedes tanti pontificis, et tertia vice erectus salutavit pontificem istis verbis, dicens: Benedictus qui venit in nomine Domini, Deus Dominus, et illuxit nobis. Et respondit pontifex: Benedictus sit Dominus Deus noster, qui tribuit oculis nostris secundum David regem videre. Amplexantes enim se et osculantes pacifice perrexerunt ad ecclesiam. Qui cum diu oraverunt, erexit se pontifex et excelsa voce cum clero suo fecit ei laudes regales.
 
 
-[1074B] {#pl.102.1074b}
+[1074B] {#pl.102.1074b.2}
 « Postea pontifex honoravit eum magnis honoribus et multis, et reginam Irmingardam, et omnes optimates et ministros ejus. Et in proxima die Dominica in ecclesia ante missarum solemnia coram clero et omni populo consecravit eum, et unxit ad imperatorem, et coronam auream mirea pulchritudinis et pretiosissimis gemmis ornatam quam secum apportaverat, posuit supra caput ejus. Et Irmingardam reginam appellavit Augustam, et posuit coronam auream super caput ejus. Quandiu ibi erat beatissimus papa, quotidie colloquium habebant de utilitate sanctae Dei Ecclesiae. Post quod dominus imperator eum honoravit magnis et innumeris donis tripliciter et amplius quam suscepisset ab eo, sicut semper solebat agere, magis dare quam accipere. Dimisit eum ire Romam cum legatis suis, quibus praecepit ubique in itinere suo honestum exhibere servitium. Postquam Romam venit, non post multos dies claruit Dei manifestatione in nonnullis miraculis quod ipse verus erat vivens Dei cultor. »
 
 

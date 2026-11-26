@@ -1,17 +1,17 @@
 ---
-id: pl.061.1890
-sigla: pl.61.index-of-the-letters-of-st-paulinus-arranged-in-alphabetical
+id: pl.061.1890.la
+work: pl.061.1890
 title: "Index of the Letters of St. Paulinus arranged in alphabetical order"
-work: "Index of the Letters of St. Paulinus arranged in alphabetical order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1098"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1890.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Index of the Letters of St. Paulinus arranged in alphabetical order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61–1098  
-
 [61] {#pl.61.61}
 S. Paulini epistolarum index iuxta ordinem litterarum digestus
 S. PAULINI EPISTOLARUM INDEX JUXTA ORDINEM LITTERARUM DIGESTUS.

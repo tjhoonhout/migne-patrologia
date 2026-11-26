@@ -1,17 +1,17 @@
 ---
-id: pl.103.2493
-sigla: pl.103.charters-of-aniane
+id: pl.103.2493.la
+work: pl.103.2493
 title: "Charters of Aniane"
-work: "Charters of Aniane"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
+authority-type: father
+edition: "PL 103"
 columns: "103"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2493.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Charters of Aniane
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.103.colN}"
 **Author**: Various authors  
 **Series**: PL 103  
 **Columns**: 103  
-
 [103] {#pl.103.103}
 Chartae Anianenses
 CHARTAE ANIANENSES.
@@ -281,5 +280,5 @@ Data XII Kal. Novembris, anno, Christo propitio, XXIV imperii domni Ludovici pii
 Actum Aquisgrani palatio regio in Dei nomine feliciter. Amen.
 
 
-[103] {#pl.103.103}
+[103] {#pl.103.103.2}
 Delenda haec invocatio, quae addita fuit. In alio diplomate ejusdem imperatoris, quod emissum est anno 822, pro jure uno, habetur in Arelato. Gordanicus, vernacule Guourague, nunc usque prioratus Anianae subjectus. Initium regni repetendum ab anno 813. Benedictus a Ludovico Pio in Franciam vocatus anno 814. Georgium in monasterio Anianensi suum successorem elegerat. Vulfarius Albigensis comes, Aimoni, cui hunc comitatum anno 778 dederat Carolus Magnus, successisse creditur. Septimania anno 817 ab Aquitania distracta fuerat. Legendum, antedicto tradidit monasterio. Ad-Signa est locus vulgo Sigean dictus, in dioecesi Narbonensi ad mare. Leibulfus comes erat Narbonensis. Cointius hoc praeceptum refert ad annum 836, indictionem ineundo a Kalendis Septembris, annos vero imperii Ludoviciani ab anno 813, quo a patre consors imperii declaratus est. Exstat in tabulario Anianensi.

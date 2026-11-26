@@ -1,17 +1,17 @@
 ---
-id: pl.062.1305
-sigla: pl.62.index-to-vigilius-of-thapsus
+id: pl.062.1305.la
+work: pl.062.1305
 title: "Index to Vigilius of Thapsus"
-work: "Index to Vigilius of Thapsus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1305.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Index to Vigilius of Thapsus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: Uncertain author  
 **Series**: PL 62  
 **Columns**: 62  
-
 [62] {#pl.62.62}
 Index in Vigilium Tapsensem
 INDEX IN VIGILIUM TAPSENSEM. In hoc et sequenti indice revocatur lector ad numeros crassiori charactere expressos.
@@ -58,5 +57,5 @@ U
 V una persona, 333. Sulpicius Severus, 118. Symbolum Nicaenum, 529. Theophilus Alexandrinus, 12, 59. Thesaurum sine agro, vel agrum sine thesauro volunt possidere haeretici, 32, 33. Ticiniensis episcopus Eventius, 502. Tria capita in se cohaerentia non sunt Deus, 256. Tridentinus episcopus Abundantius, 502. Trinitas Dei et unitas conjunctim assertae, 359. Unitas Patris, et Filii, et Spiritus sancti probatur, 449 et seq. Unitas Trinitatis non est in voluntate, sive in concordia, sed in natura, 202. Uterus in Deo quomodo accipiendus, 107. Verba sententiis exuens Eutychianista, de eorum nuditate pro arbitrio ludebat, 46. Verbum non dimisit Patrem, cum venit ad Virginem, 352. Vercellensis episcopus Limenius, 502.
 
 
-[62] {#pl.62.62}
+[62] {#pl.62.62.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

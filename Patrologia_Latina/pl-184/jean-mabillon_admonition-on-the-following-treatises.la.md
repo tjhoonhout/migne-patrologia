@@ -1,25 +1,24 @@
 ---
-id: pl.184.6524
-sigla: pl.184.admonition-on-the-following-treatises
+id: pl.184.6524.la
+work: pl.184.6524
 title: "Admonition on the Following Treatises"
-work: "Admonition on the Following Treatises"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
-columns: "184–0365"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 184"
+columns: "184–365"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6524.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Admonition on the Following Treatises
 
 **Author**: Jean Mabillon  
 **Series**: PL 184  
-**Columns**: 184–0365  
-
+**Columns**: 184–365  
 [184] {#pl.184.184}
 Admonitio
 ADMONITIO IN SEQUENTES TRACTATUS.
@@ -27,5 +26,5 @@ ADMONITIO IN SEQUENTES TRACTATUS.
 2. Hactenus membrana Radoliensis, in cujus principio Guillelmus apud Leodium claro genere natus, fratrem habuisse perhibetur Simonem: cum quo Remos profectus, in abbatia Sancti Nicasii, in qua odor bonae opinionis tunc erat, sacrae religionis habitum sumpsit. Processu temporis Simon factus est abbas Sancti Nicolai de Bosco, ubi cum fratribus diu et religiose praefuisset, plenus dierum et virtute consummatus beato fine quievit. At vero domnus Willelmus in abbatem Sancti Theoderici, qui locus urbi Remensi imminet, assumptus est, nempe anno 1120: post annos quatuordecim factus monachus Signiacensis, ordinis Cisterciensis, ut in notis ad Bernardi epistolam 85 dictum est.
 
 
-[0365] {#pl.184.0365}
+[365] {#pl.184.365}
 3. Ex his omnibus apparet, tractatus De contemplando Deo, ac De natura et Dignitate amoris, qui Bernardo perperam adscripti fuerunt, esse ipsiusmet Guillelmi; cui proinde eos restituere atque hic edere operae pretium est. Alia ejusdem Guillelmi opuscula, superius indicata, exstant in tomo quarto Bibliothecae Cisterciensis.

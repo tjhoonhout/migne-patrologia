@@ -1,17 +1,17 @@
 ---
-id: pl.183.1367
-sigla: pl.183.index-of-things-and-words
+id: pl.183.1367.la
+work: pl.183.1367
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 183"
+authority-type: father
+edition: "PL 183"
 columns: "183"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1367.xml)"
 status: current
-anchors: "sigla.reference — {#pl.183.colN}"
+anchors: "migne-column — {#pl.183.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.183.colN}"
 **Author**: Uncertain author  
 **Series**: PL 183  
 **Columns**: 183  
-
 [183] {#pl.183.183}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM VOLUMINIS PRIMI. Revocatur Lector ad numerales notas crassioris characteris. Littera II. notas designat.
@@ -109,5 +108,5 @@ Y
 Z Zelus praelatis necessarius, 1341. Qualem in episcopis requirat Bernardus, 207. Zelus ecclesiasticus major pro tuenda dignitate, quam pro acquirenda sanctitate, 437. Zelum inflammet charitas, informet scientia, firmet constantia, 1327. Zelus justitiae commendatur, 900. Zelus absque scientia minus efficax et importabilis, 1436. Errori est obnoxius, 1325. Corruit, 949. Zelus caecus non procedit ex Spiritu sancto, 1280. Zelus clementia temperandus, 258. In zelo exercendo observa locum, modum, et tempus, 345. Voluptas peccati brevis memoria amara, 479. Voluptas peccati pertransit, foeditas permanet, 456. Vovere voluntatis, vota reddere necessitatis, 501. Juste exigitur ad solvendum, qui non cogitur ad vovendum, 10. Voti dilatio periculosa, 116. Voti dilati aut frustrati reus, Deo injurius, non homini, 117. Votum Bernardus appellat propositum intrandi religionem, 116 n. Monachus an possit ad aliud transire monasterium praetextu voti, quod ante professionem fecerat, 367. Vota minera non debent impedire majora, 60 Voto dimittendi episcopatus non tenetur episcopus, 297. Votum virginitatis in Maria, 737, 746 et seq., 750, 1009. Vox Dei, inspiratio ejus, et justi timoris incussio, 1447. Non sonat in foro, non auditur in publico, 115. Omnibus se offert, 479. Vox animae, desiderium, 1527. Voces suas habent affectus, 1501. Vox et signum passim ad introducendam fidem concurrunt, 1471. Vultus et vivae vocis vis, 67. Vulnera Christi victoriae signa, 1016. Vulnera Christi, petrae foramina, 1475. In eis habitatio secura, 1475. Eorum consideratio sanat animae vulnera, 1480. Vulpes triplices, adulatores, detractores, et seductorii spiritus, 1490. Vulpes demolientes vineas, adulatores et detractores, 1482. Vulpes in Ecclesia, haeretici, 1486, 1490. Vulpes, vitia quae sub specie virtutis nos fallunt, 1485 et seq. Tentationes, 1484. Vultus et vivae vocis vis, 67. WALCHERUS magister, 108 n. WALLENUS ex clerico regulari monachus et abbas monasterii Mailros ord. Cisterc., 673. WALTERUS de insula monachus Clarae-Vallensis, 396. WALTERUS vir nobilis, 64 n. V. GALTERIUS. Wangionum civitas, 1054. WEDRICUS abbas Lesciensis, bibliothecam et viros pio et doctos ex Hannonia conquirit, 358 n. WERREBROECH jure parochiali ab ecclesia Trunchiniensi possessum, 368. WIDO, primus Praemonstrati incola, locum Cisterciensibus cesserat, 250. V. Guido. WILFRIDUS, Trevirensis archiepiscopus, clericis monachos substituit Virduni apud S. Paulum, 175 n. WILLELMUS abbas, 381. WILLELMUS abbas S. Martini Trecensis, S Bernardi amicus, 361. WILLELMUS abbas Rievallensis, 324. Ejus zelus in Willelmum Eboracensem intrusum, 320. Eo utitur Bernardus ad scribendam epistolam ad Robertum nepotem, 320 n. WILLELMUS archiepisc. Cantuariensis, 386. WILLELMUS comes Matiscensis, 248 n. WILLELMUS comes Nivernensis, 309. In Carthusiam secedit, 269 n. WILLELMUS IV, comes Nivernensis, 269 n., 270. A Bernardo male notatus, 272. Licet plura pluribus monasteriis bona dederit, 272 n. Sepultus in capitulo S. Germani Antissiodorensis, 272 n. Ejus cum Hugone episcopo Antissiodorensi controversiam dirimit S. Bernardus, 400 bis. Cum Alano episcopo recrudescentem componit Godefridus episcopus antea Lingonensis, tunc privatus apud Claram-Vallem 404 ter n. WILLELMUS decanus Eboracensis Willelmum episc. Eborac. intrusum declarat, 236. WILLELMUS Henrici Murdach discipulus, 109 n., 110. WILLELMUS Maudunensis, 158. WILLELMUS monachus, 298. WILLELMUS monachus Clarae-Vallensis, 105 n. WILLELMUS monachus Tullensis, 354 n. WILLELMUS prior clericorum regularium de Cisbarne, 389. V. Guillelmus. YMARUS ex monacho S. Martini a Campis prior Charitatis, tum abbas Monasterii-Novi apud Pictavos, postea cardinalis episcopus Tusculanus, 201 n., 202, 288 n. Legatus in Angliam, 324 n. Zabulon interpretatur habitaculum fortitudinis, 1284. ZACCHAEI justitia et misericordia, 1028. Zacchaei multi in claustro, 1028. 424. Zeli effectus, 1366. Magnanimi zelo et fide magna audent et obtinent, 1386 et seq. Zelus disciplinae religiosis inculcatur, 986. Injurius est Deo, qui zelum arctioris vitae in aliis impedit, 25. Quam longe absumus a zelo et fervore martyrum, 1056. Zelo pleni vineae sunt, 1474. Zelus intentus et immissus, 1508, 1509.
 
 
-[183] {#pl.183.183}
+[183] {#pl.183.183.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type. This index refers to the works of Bernardus Claraevallensis in PL 182-183

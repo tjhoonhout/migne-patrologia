@@ -1,17 +1,17 @@
 ---
-id: pl.133.6681
-sigla: pl.133.historical-notice-on-pope-agapetus-ii
+id: pl.133.6681.la
+work: pl.133.6681
 title: "Historical notice on Pope Agapetus II"
-work: "Historical notice on Pope Agapetus II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
+authority-type: father
+edition: "PL 133"
 columns: "133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6681.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Historical notice on Pope Agapetus II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.133.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 133  
 **Columns**: 133  
-
 [133] {#pl.133.133}
 Notitia historica
 NOTITIA HISTORICA.(Apud Mansi, conciliorum amplissima Collect. XVIII, 405.)

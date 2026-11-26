@@ -1,17 +1,17 @@
 ---
-id: pl.166.3836
-sigla: pl.166.on-divine-offices
+id: pl.166.3836.la
+work: pl.166.3836
 title: "On Divine Offices"
-work: "On Divine Offices"
 creator: "Cardinal Drogo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1563A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3836.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # On Divine Offices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Cardinal Drogo  
 **Series**: PL 166  
 **Columns**: 166–1563A  
-
 [166] {#pl.166.166}
 De divinis officiis
 DROGONIS CARDINALIS LIBER DE DIVINIS OFFICIIS SEU HORIS CANONICIS.( Biblioth. vet. Patr. ibid., p. 345.)

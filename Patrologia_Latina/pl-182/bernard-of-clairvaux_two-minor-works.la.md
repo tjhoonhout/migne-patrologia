@@ -1,17 +1,17 @@
 ---
-id: pl.182.3183
-sigla: pl.182.two-minor-works
+id: pl.182.3183.la
+work: pl.182.3183
 title: "Two Minor Works"
-work: "Two Minor Works"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3183.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Two Minor Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 Opuscula duo
 OPUSCULA DUO.
@@ -162,5 +161,5 @@ Ex te ineffabiliter ascendit lumen in testa nostrae carnis, ut drachmam diu perd
 Quid dicemus de te, o praeclara mater inter mulieres? Si solem te dixerimus, splendidior es. Si rosam, floridior es. Si cinnamomum, et balsamum aromatizans species, percellis odore, quia privilegia tibi concessa, non solum hominibus, sed et angelis, credimus admiranda. Si splendida facta est facies Moysi ex consortio sermonis Domini (Exod. XXXIV 29) ; quam gloriosum credimus inter omnes sanctos lumen vultus tui, quae cum filio una es caro ex mirabili genitura, et unus unius ardentissimae charitatis spiritus. Si Josue dux Israel cum esset in sanguinis effusione jussit solem stare in Gabaon, quomodo non omnia sidera ad nutum imperatricis gloriosae discurrunt? Respice ergo beatissima Virgo, ad nos proscriptos in exsilio filios Evae, in quibus, et primitiae calamitatis participia et tributa mortis, et vectigalia peccati adhuc damnavit. Adhuc enim vae quod propinavit Eva damnat in nobis. Adhuc in pugna sumus. Adhuc serpens Evam, Eva virum impugnat. Adhuc enim sensualitas rationem, adhuc rationis instantia partem inferiorem sollicitat. Adhuc in eadem domo quinque in tres, et tres dividuntur in duos, et inimici hominis domestici ejus (Mich. VII, 6) . Ut igitur in eorum conflictu habeamus constantiam, mitte nobis illum egregium coelestis curiae principem paranymphum tuum Gabrielem, qui, sicut nomine, ita et virtute fortitudinem divinam nobis ex sua benignitate mittere velit. O Mater misericordiae, resiliente te non est in tota sanctorum conversatione, qui pro nobis loquatur, qui pro nobis intercedat ad filium tuum. Sed, te intercedente, quatuor animalia, et viginti quatuor seniores mittentes voces suas procidunt ante thronum coram Agno (Apoc. IV) , et universa multitudo sanctorum confidentium pro nobis orationem assumit. Precatur Moyses in conspectu Domini Dei sui, et orans pro populo suo rogat, ut memor sit juramenti, quod habuit ad Abraham, et Isaac, et Jacob, et placatus est Dominus. Sed tu, mitissima Virgo, roga Filium tuum, ut memor sit foederis sempiterni, quod firmavit Verbum in carne de te sumpta, quod pepigit Verbum in sanguinis effusione, quod sigillavit indissolubili chirographo in sacramentis redemptionis nostrae. Qui ergo sub tua protectione confugimus, assume orationem ad judicem nostrum, Filium tuum, ut tu salus, quae salutem nostram proficiendo inchoasti, intercedendo perficias. Amen.
 
 
-[182] {#pl.182.182}
+[182] {#pl.182.182.2}
 Credo et ipsum Glorifica, id est gloriosa, alibi glorificata.

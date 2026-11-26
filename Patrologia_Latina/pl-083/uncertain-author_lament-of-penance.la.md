@@ -1,17 +1,17 @@
 ---
-id: pl.083.1414
-sigla: pl.83.lament-of-penance
+id: pl.083.1414.la
+work: pl.083.1414
 title: "Lament of Penance"
-work: "Lament of Penance"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1414.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Lament of Penance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83  
-
 [83] {#pl.83.83}
 Lamentum poenitentiae
 APPENDIX XVII. LAMENTUM POENITENTIAE.
@@ -159,5 +158,5 @@ Zabulo me non conjungas Ad mortem cum impiis, 358 Nec in Tartari barathro Patiar
 Gloriam jam vigil canam Alphabetum finiens, Tibi Patri, Filioque, Inclyto Paraclito, Cui laus erit et potestas Per aeterna saecula. Amen.
 
 
-[83] {#pl.83.83}
+[83] {#pl.83.83.2}
 Vide Isidoriana, c. 81, n. 25 et seq. Abes pro habes. Editio, gesserit in carne. Forte, Etsi justus. Forte, meruerint. Forte, si persequi me juste tu decreveris, Morti debitum Forte, poenaque condignum. Forte, non tutabor. Forte, tu regis Forte, paveo. Forte, errulum. Forte, In Spiritum tantum sanctum.

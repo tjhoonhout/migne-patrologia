@@ -1,17 +1,17 @@
 ---
-id: pg.149.4024
-sigla: pg.149.order-of-things
+id: pg.149.4024.grc
+work: pg.149.4024
 title: "Order of Things"
-work: "Order of Things"
 creator: "PG 149 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 149"
+authority-type: father
+edition: "PG 149"
 columns: "1073–1076"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/4024.xml)"
 status: current
-anchors: "sigla.reference — {#pg.149.colN}"
+anchors: "migne-column — {#pg.149.colN}"
 ---
 
 # Order of Things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.149.colN}"
 **Author**: PG 149 (anthology)  
 **Series**: PG 149  
 **Columns**: 1073–1076  
-
 [1073] {#pg.149.1073}
 Εἰ γὰρ τὴν γλῶτταν ἀφεὶς καὶ παραδραμὼν τοὺς λόγους ἐς αὐτὸν ἀφικνεῖσθαι τὸν νοῦν ἐθελήσειας καὶ τὸν ἔνδον θεᾶσθαι πυρσὸν τῆς ψυχῆς, οὐ μικρὰ τὰ μικρὰ οὐ φανεῖται, ἀλλὰ καὶ μάλα τοι σφόδρα ἀνενδεᾶ, παρ᾿ ἡμῶν σοι τὰ χρέα ἀποδιδόμενα· ἐπεὶ καὶ θεὸν οὐ τοὺς πρὸς ἀξίαν ὕμνους ἴσμεν ζητοῦντα, ἀλλὰ τὸ πάνθ᾿ ἧς κτίσιν πληροῖ ἀνομοίως μὲν, κατὰ δὲ τὸ τῆς φύσεως ἱκανὸν πρὸς τοὺς τοῦ κτίσαντος ὕμνους ἐγείρονται, καὶ ὑμνεῖ μὲν δι᾿ ἀναλόγου φωνῆς ὁπόσα τῶν ζώων φωνήεντα, ἀλλ᾿ ὑμνεῖ καὶ θάλασσα καὶ γῆ, καὶ πέτραι καὶ χιόνες ὕμνον ἀναπέμποντα σιωπῶντα καὶ ἀνεκλάλητον, καὶ προσίεται πάντα θεὸς εὐμενῶς. Εἰ δὲ καὶ τοῖς Ὀλυμπιονίκαις κοτίνου στέφανος ἐπλέκετο, καὶ οὐκ ἀργύρου δή τινος οὐδὲ χρυσοῦ, δῆλον κἀντεῦθεν μηδὲ
 in te affecti sumus; scimus enim quod Deus ipse non hymnos, sed cordis sensum exquirit unde isti oriuntur. Idcirco enim omnes res creatæ pro particulari natura ad celebrandum Creatorem instigantur, et animalia quæ voce gaudent Deum cantu celebrant, sicut et mare ac terra et saxa et nives hymnum tacitum aut sonorum tollunt, Deo benigne accipiente. Quod si etiam Olympionicis oleaginea plectitur, non aurea, nec argentea corona, apparet inde
@@ -41,54 +40,3 @@ GEORGIUS LAPITHA.
 CARMEN MORALE. 1009 CATALOGUS LIBRORUM MONASTERII INSULÆ PATMI SÆCULO XIV. 1017 Index Græcitatis ad omnem Nicephori Gregoræ Historiam Byzantinam. 1151 Index ad Nicephori Gregoræ Historiæ Byzantinæ libros postremos. 1065 ADDENDA. — Nicephori Gregoræ Allocutio ad imp. Andronicum Palæologum III. 1067
 FINIS TOMI CENTESIMI QUADRAGESIMI NONI.
 Parisiis. — Ex Typis J.-P. MIGNE.
-ORDER OF THE CONTENTS WHICH ARE CONTAINED IN THIS VOLUME
-For if, leaving aside the tongue and running past those or those athletes who receive [it], you should be willing to fix your mind upon the discourse itself and to gaze upon the torch of the soul within, the small things will not appear small to you, but rather things lacking nothing at all, the debts being paid to you by us; since we know that God does not seek hymns according to their worth, but the fire of the heart, from which they proceed. For this reason, all things that fill creation, although unequally, yet in accordance with the capacity of their nature, are stirred to hymns of the Creator; and those of the animals that are vocal hymn Him with proportional voice, but the sea, and the earth, and stones, and snows also hymn Him, sending up a silent and unspeakable hymn, and God receives all things kindly. If, indeed, a crown of olive was woven for the Olympic victors, and not one of silver or gold, it is clear from this, too, that one should look not at the nature of what is given, but at the intention of the one awarding it. Do not, therefore, look at the crown being forged and braided for you from the logical vessels—if it be small and least worthy of your greatness—but look instead at the soul that is weaving it, with how much and what kind of eagerness it heaps up the matter of praises, and what kind of fuel it casts for such a fire; and you might see, as through a mirror, in some of these small syllables, treasures of pure faith and precious things of burning desire. But may the King of kings and almighty Lord transmit the royal power to you for long ages with great cheerfulness, so that it may be a cause of joy for your subjects also for long cycles of years.
-ORDER OF THE CONTENTS WHICH ARE CONTAINED IN THIS VOLUME
-NICEPHORUS GREGORAS
-BYZANTINE HISTORY. (Continuation.)
-BOOK TWENTY-FIFTH.
-BOOK TWENTY-SIXTH.
-BOOK TWENTY-SEVENTH.
-BOOK TWENTY-EIGHTH.
-BOOK TWENTY-NINTH.
-BOOK THIRTIETH, first of the dogmatics.
-BOOK THIRTY-FIRST, second of the dogmatics.
-BOOK THIRTY-SECOND, third of the dogmatics.
-BOOK THIRTY-THIRD, fourth of the dogmatics.
-BOOK THIRTY-FOURTH, sixth of the dogmatics.
-BOOK THIRTY-FIFTH, seventh of the dogmatics.
-BOOK THIRTY-SIXTH.
-BOOK THIRTY-SEVENTH.
-MARTYRDOM OF ST. CODRATUS AND HIS COMPANIONS. In Corinth in the Peloponnese.
-SCHOLIA ON SYNESIUS, On Dreams.
-FRAGMENTS FROM THE DIALOGUE TITLED Florentius.
-EPISTLES OF NICEPHORUS GREGORAS
-I. — To the prefect of the table.
-II. — To Zaridas.
-III. — To the megas domesticus.
-IV. — To the same.
-V. — To Xanthopoulos.
-VI. — To Joseph.
-VII. — To the Patriarch.
-VIII. — Without inscription.
-IX. — Without inscription.
-X. — To the megas oikonomos Beccus.
-XI. — Without inscription.
-XII. — To Glabas, Metropolitan of Thessalonica.
-XIII. — To Soteriotes, protonotary of Thessalonica.
-XIV. — To Joseph the philosopher.
-XV. — To the megas domestikos.
-XVI. — To Theodulus the monk. Exists among the Epistles of Theodulus, tom. CXLV, col. 425.
-Nicephori Gregora Prologue to Homer’s Odyssey, briefly sketching the poet’s character.
-NILUS CABASILAS, METROPOLITAN OF THESSALONICA.
-Notitia from Allatius’ Diatribe on the Nili.
-ON THE DISSENSION OF THE CHURCHES.
-ON THE PRIMACY OF THE POPE.
-CONFUTATION OF NILUS, by Joannes Matthaeus Caryophyllus, Archbishop of Iconium, to Pope Urban VIII, the Supreme Pontiff.
-NILUS’ ENCOMIUM OF GREGORY PALAMAS.
-THEODORUS MELITENIOTA, ARCHDEACON OF THE GREAT CHURCH
-Notitia from Allatius on the Theodori.
-Angelo Mai’s Introduction.
-SERMONS.
-First Ethical Sermon. — That no one can harm a man endowed with virtue; and that he who lives dishonestly fears and trembles at everyone.
-Second Ethical Sermon. — That virtue is not difficult or laborious, if one is willing to live according to it.

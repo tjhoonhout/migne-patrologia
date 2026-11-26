@@ -1,25 +1,24 @@
 ---
-id: pl.151.3201
-sigla: pl.151.quick-and-true-division-of-the-monochord-in-the-diatonic-sca
+id: pl.151.3201.la
+work: pl.151.3201
 title: "Quick and True Division of the Monochord in the Diatonic Scale"
-work: "Quick and True Division of the Monochord in the Diatonic Scale"
 creator: "Bernelinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
-columns: "151–0655B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 151"
+columns: "151–655B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3201.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Quick and True Division of the Monochord in the Diatonic Scale
 
 **Author**: Bernelinus  
 **Series**: PL 151  
-**Columns**: 151–0655B  
-
+**Columns**: 151–655B  
 [151] {#pl.151.151}
 Cita et vera divisio monochordi in diatonico
 BERNELINI CITA ET VERA DIVISIO MONOCHORDI IN DIATONICO GENERE.
@@ -32,55 +31,55 @@ Dimidium proslambanomenos est Mese, hujus autem dimidium est nete hyperboleon, c
 ### MENSURA FISTULARUM ET MONOCHORDI
 
 
-[0654A] {#pl.151.0654a}
+[654A] {#pl.151.654a}
 MENSURA FISTULARUM ET MONOCHORDI
 
 
-[0654B] {#pl.151.0654b}
+[654B] {#pl.151.654b}
 Rogatus a pluribus quam saepe, pro captu ingenii demonstrare, quae ratio sit ut mensuralitati monochordi nequeat respondere, aut si istud inter secreta adhuc latentis naturae interceptum deficiat, saltem ne alia quaelibet inveniendi earum mensuras regula se offerat, ne judicio tantum aurium illud committamus, et Aristoxeno proximare videamur, a Boetio autem et Pythagoricis condemnemur. Primum dico, Boetium non culpandum, quasi non experta dixisse, maxime cum Pythagorae inventis videatur institisse, sed et Macrobius, et Censorinus ad Cerellum de natali suo, videantur his consentanea reliquisse, sed forte alio modo foramina fistularum ad inspirandum formata apud eos fuisse, quod et nos utrum curiositate adhibita perscrutati fuerimus, nec ne, supersedemus dicere. Sed quia hoc forte plures lecturi sunt, et aliquibus etiam ipsa monochordi commensuralitas ignota erit, numeros, quibus constat metiendi regula, et quomodo paulatim ad eam pluralitatem perventum sit, compendiose prosequemur, ut et ad eos quibuslibet additis, fistularum etiam numeri et mensurae patescant, et hi refellantur qui putant, Boetium majores, quam necesse fuerit, numeros in armonica regula mensuranda commentatum esse. Numeri enim, qui interruptim symphonias ostenderent, pene intra duodenarium, vel maxime intra XXIIII. inveniri poterant, ut subjecta descriptio docet 8 .
 
 
-[0655A] {#pl.151.0655a}
+[655A] {#pl.151.655a}
 Sed continuandis XV sonitibus, vel etiam trium generum tetrachordis omnibus multo numerosiores exstant necessarii. Ad inveniendos enim duos continuos tonos in diatessaron, vel tres in diapente, vel sex 9 contra Aristoxenum, vel quaslibet alias superparticulares proportiones, possunt sufficere lectiones Boetii vel in musica, vel in Arithmetica. Ut autem paulatim progressi ad II. CCC. IIII., qui primus est trium generum numerus, perventum est, sic ceptum est. Primus, et quo minor, qui epogdoum constituat, non inveniatur, octonarius est, ejus octava sibi addita efficit novenarium, qui statim epogdoica ratione destituitur, ac per hoc si 10 duo continui toni hic sibi succedunt; quos si per quoslibet usque ad octonarium multiplices, nihilo plus perficies. Jam vero per octonarium octonarius LXIIII. fiunt, quorum octava, quae est VIII. eisdem addita, LXXII. facit, 11 qui et ipse epogdoi ratione caret; ad diatessaron vero supplendam, quae duobus tonis et semitonio constat, vel quatuor terminis, id est, tribus intervallis, hi numeri, id est, LXIIII. LXXII. LXXXI. sufficerent, nisi quod primus eorum tertia parte caret, quae eidem addita quartum terminum constituere deberet. Quocirca ter eidem numeri ducti efficiunt eos, quos constat Boetium a Timeo Platonis mutuasse, id est, C. XCII. CC. XVI., CC. XLIII., quorum primo si tertiam suam addideris, CC. LVI., id est, quartum terminum supplesti, ut sit integra diatessaron C. XCII., CC. XVI., CC. XLIII., CC. LVI., quorum primus vel per bis octo duodecies, vel per ter octo octies, vel per quater octo sexies, qui omnes musicae congruunt, numeris solidatur, vel si qua est alia ejus natura docente Calcidio 12 patebit. His vero alii epogdoica ratione usque ad integrum diapason possunt aptari, nisi quia septimus terminus integro non potest numero dividi. Ponantur per ordinem tales numeri in infinitum, ut sub aspectu pateat, quotiens eos necesse fuit tamdiu produci, donec et trite synnemmenon, vel paramese, et tonum 13 non modo diatonicum, sed et chromaticum, et enarmonium genus integris possit numeris designari 14 .
 
 
-[0656B] {#pl.151.0656b}
+[656B] {#pl.151.656b}
 Non queraris, aut ignorasse putes nos, quod literas vel notas, quibus Boetius utitur, non posuerimus, quod propter facilitatem, et ut melius agnoscerentur, factum est, ut eis potius litteris, quibus organa nostra notata sunt, hos numeros praesignaremus, ut 15 cum propter minutias numerorum, id est bisse, semis, triens, quadrans, et caetera, propter quae fere indivisibilia jam liquet, Boëtium, vel potius antiquos, majores numeros excogitasse, quilibet horum numerorum non facile divisioni patuerit, nisi incipias a majoribus; verbi gratia a VIIII. CC. XVI. cui superponatur F, cujus medietati superponatur aliud F, id est, numero IIII. DC. VIII. Quartae superponatur tertium F, II. CCC. IIII. Octavae f. quartum, I. C. LII. Sextae decimae f. quintum, D. LXXVI. Trigesimae secundae f. sextum, id est, CC. LXXXVIII. Sexagesimae quartae f septimum, id est, C. XLIIII. Centesimae vigesimae octavae f octavum, id est, LXXII. Ducentesimae quinquagesimae sextae f nonum, id est, XXXVI. Quingentesimae duodecimae f decimum, id est, XVIII. Millesimae vigesimae quartae f undecimum, id est, VIIII. Haec quidem exempli gratia de integris numeris posita monent, idem posse fieri etiam de his qui ultimas habent resolutiones in minutiis; quales sunt, quibus supernotantur a et d, quia hi propter semitonia divisiones habent difficiliores, dum denominationes augentur, quantitas minuitur. Quod in quadraturis trium terminorum duae sunt differentiae inclusae, in majoribus quidem numeris sunt discretae, in minoribus vero, quia propter minutias, quas afferunt semitonia, non facile discernuntur, conjunctae sunt ubique per semitonium et tonum, quia saepe contingit, ut si una habuerit in se 16 , altera habeat trientem, quae redintegrant unum, sicut ς et ς, etςσ et ςς, et caetera secundum rationem unciarum. Diligens vero computator poterit eas separare adhibita ratione, ut a majoribus, ubi discretae sunt, incipiens, descendensque per medias dividendo, vel quartas, et octavas, et caeteras secundum praenotationem similium a b c darii literarum ad indivisibilia usque diminuat.
 
 ### SUPERIORUM NUMERORUM NOTATIO.
 
 
-[0660A] {#pl.151.0660a}
+[660A] {#pl.151.660a}
 SUPERIORUM NUMERORUM NOTATIO.
 Quia superiorum numerorum descriptio fere ita decurrit, ut modo quidem duos tonos, modo tres 17 sequatur. Sed placuit et tales hic subscribere, qui continua duorum tonorum superius et semitonii ostendant tetrachorda, ut ad horum similitudinem quilibet quincuplum notatum dis diapason possit continuare, vel intendendo per superius ostensam regulam, hos ad duplos, quadruplos, octavos et reliquos; vel remittendo ad subduplos, subquadruplos, suboctavos et caetera, ut aut denominatio augeatur, et quantitas minuatur, aut dum quantitas augetur, denominatio minuatur.
 
 
-[0660B] {#pl.151.0660b}
+[660B] {#pl.151.660b}
 Igitur hi, quorum est initium C. XCII., CC. XVI, CC. XLIII., CC. LVI., implent integrum diatessaron, ut vero deinceps diapente integris perficiatur numeris, quibus duabsu symphoniis impleatur diapason, fieri nequit. Sequitur enim numerus CC. LXXXVIII. quem perficit numerus CC. LVI. cum octava sua. Is igitur cum octava sua explet numerum CCC. XXIIII., quorum quia octava non invenitur, superior numerus, id est, CC. LXXXVIII. octies multiplicatur, et in II, CCC. IIII. consurgit. Non quia ante hos, scilicet II. CCC. IIII. non possint alii inveniri, in quibus apparere possit diapason integris numeris; sed quia necdum chromaticum, et enarmonium, 18 sed nec saltem trite synnemenon vel paramese diatonici ante hos numeros pleniter, id est, II. CCC. IIII. possit inveniri. Insuper talis est is numerus, scilicet CC. LXXXVIII., ut divisus per medias, quartas, octavas et deinceps, trigesimam secundam habeat VIIII., qui aeque ad trigesimam secundam superioris, CC. LVI., quae est VIII. epogdoa ratione jungatur, inter quos duos numeros CC. LVI., et CC. LXXXVIII., quos constat esse Platonicos, et finis est diatessaron, et initium diapente, quae duae diapason perficiunt symphoniam. Incipientibus itaque primum diapason a C. XCII. occurrit sextus terminus, id est, CCC. XXIIII. qui non habet octavam; incipientibus aliud diapason a DCCC. LXXXIIII., 19 vel incipientibus quartum diapason a I. D. XXXVI. in nullo horum, sicut nec in primo occurrit paramese, id est, non possunt continuari duo tetrachorda conjuncta hyperboleon et diezeugmenon. Item incipientibus diapason a CC. LXXXVIII, vel aliud diapason a D. LXXVI. in neutro occurrit trite synnemenon; quod cum 20 eveniat, diligens computator praevidebit in numeris ordinatim dispositis, vel ad efficiendum diatessaron quartum numerum ante parameses locum, id est, nete diezeugmenon, non habere tertiam, vel ad efficiendum diapente, nec proximum ante posse dividi per octavam, id est, trite diezeugmenon, nec quintam, id est trite hyperboleon per medium; 21 ad II. CC. IIII. perventum est, omnes symphoniae, et omnia tetrachorda vel pentachorda omnium generum in infinitum occurrent. Qui vero attentior factus dixerit, a I. C. LII. etiam incipientibus omnia tetrachorda omnium generum bene successura? et nos concedimus. Sed forte quia numerus trite synnemenon, id est, II. C. LXXXVII. impar erat casurus, auctorem et hos subduplos, sicut et superiores subquadruplos et suboctuplos devitasse, cum incipienti a II. CCC. IIII. nullus peinceps, sed nec octavae vel differentiae eorum cadant in imparem, numerus, his breviter adscriptis ostendendum est, jam 22 qui ex supra ordinatis numeris propinquius per quemlibet communem unum efficiant quindecim tonorum in omni genere differentias, et is sit communis duodenarius, quem omnino constat musicum, ut ad eamdem similitudinem eodem pro existimatione paulum augmentato, scilicet duodenario, praescripti quilibet ad diapason vel bisdiapason numeri pertinentes, fistularum ostendant figuras. F.II. CCC. IIII.p.XII.XXIIII.fiuntCC. LXXXVIII. E.II. D. XCII.p.XII.XXVII.fiuntCCC. XXIIII. D.II. DCCCC. XVI.p.XII.XIII.fiuntC. LVI. C.III. LXXII.p.XII.XXXII.fiuntCCC. LXXXIIII. B.III. CCCC. LVI.p.XII.XXXVI.fiuntCCCC. XXXII. A.III. DCCC. LXXXVIII.p.XII.XVII. ςσ.fiuntCC. VIII. G.IIII. XCVI.p.XII.XLII. ςς.fiuntD. XII. F.IIII. DC. VIII.p.XII.XLVIII.fiuntD. LXXVI. E.V. C. LXXXIIII.p.XII.LIIII.fiuntDC. XLVIII. D.V. DCCC. XXXII.p.XII.XXVI.fiuntCCC. XII. C.VI. C. XLIIII.p.XII.LXIIII.fiuntDCC. LXVIII. B.VI. DCCCC. XII.p.XII.LXXII.fiuntDCCC. LXIIII. A.VII. DCC. LXXVI.p.XII.XXXIIII. ςς.fiuntCCCC. XVI. G.VIII. C. XCII.p.XII.LXXXV. ςσ.fiuntI. XXIIII. F.VIIII. CC. XVI.p.XII.XCVI.fiuntI. C. LII.
 
 
-[0661] {#pl.151.0661}
+[661] {#pl.151.661}
 23 Ab isto, qui subscribitur, numero, ab excellentissimo doctore W. reperto, potest intendi monochordum cum fistulis organorum sine ulla adjectione minutiarum, III. LXXII.
 
 
-[0661C] {#pl.151.0661c}
+[661C] {#pl.151.661c}
 Igitur verbi gratia per XII. XXIIII. ducti faciunt differentiam CC. LXXXVIII. qui sunt octava primi numeri II. CCC. IIII., quae differentia primo termino juncta efficit secundum terminum II. D. XCII. sic deinceps. Sed hanc octavam primi numeri quasi communem vocemus diametrum fistularum, sicut dictum est de chordis, ut ad taciturnitatem usque gravitas ipsa descendat, atque in acumine nervi nimium tensi vocis tenuitate rumpantur, ita et in fistulis haec rata videtur mensura, ut minor octies, media decies sexies, maxima tricies et bis hanc octavam vel dimidiam 24 habeat. Ita F. octies diametrum habeat; E. novies; D. decies diametrum et septimam 25 diametri; C. decies diametrum et bisse diametri ςς; B. duodecies diametrum; A decies et ter diametrum et medietatem; G. decies et quater diametrum, et duas nonas diametri; F. decies sexies diametrum; E. decies octies diametrum; D. vigesies diametrum, et quartam diametri; C. vigesies et semel diametrum et tertiam diametri; B. vigesies et quater diametrum; A. vigesies septies diametrum. G. vigesies octies diametrum, et quatuor nonas diametri, id est, ςσ. ξ. et ω 26 ; F. trigesies et bis diametrum. Liquet igitur, quod numeri praescripti a XXIIII. usque ad duplum XLVIII. efficiant diapason, et differunt 27 per duodenarium computati, quae differentiae singulis jam inventis a II. CCC. IIII. numeris additae, efficiunt quosque sequentes, quaeque in unum junctae 28 efficiunt eundem II. CCC. IIII. numerum; sicut et illi, a XXIIII. qui per duodenarium ducti eas efficiunt, si jungantur, C. XCII. repraesentant, qui et ipsi duodecies ducti, II. CCC. IIII. restituunt. Aeque in alio diapason evenit, iidem numeri a XLVIII. usque ad duplum, id est, XCVI. efficiunt secundum diapason et differentias per duodenarium computati, quae differentiae singulis jam inventis a IIII. DC. VIII. 29 numerum, sicut et illi a XLVIII. qui per duodenarium ducti eas efficiunt, si junguntur, repraesentant CCC. LXXXIIII. qui et ipsi duodecies ducti IIII. DC. VIII. restituunt. Medius autem in utroque diapason tam in numeris, quam et in mensuris vel monochordi vel fistularum is est, qui ad primum quidem vel octavum est quintus, ad octavum vero vel quintum decimum est subquartus, ita ut ad alterum sit sesquialter vel diapente, ad alterum sesquitertius vel diatessaron, et unus dicatur sescuplaris, alter triplus, utriusque vero diapason sibi comparatus sit duplus. Sicut enim octavus ad primum, sicut quintus decimus ad octavum, ita duodecimus ad quintum duplicitatis obtinet rationem. Medios autem in utroque diapason quintum et duodecimum esse, ostendere possunt vel differentiae, vel numeri, per duodenarium easdem facientes, ut quatuor vel differentiae vel numeri a primo ad quintum, vel ab octavo ad duodecimum simul juncti, non efficiunt plures quam tres aeque numeri vel differentiae si jungantur vel a quinto ad octavum, vel a duodecimo ad quintum decimum. Hoc ideo dictum sit, quod quantumlibet in mensuris fistularum octava supergreditur primam, vel quinta decima octavam plusquam duplum, differentiam tamen totam quaerit vel a prima ad octavam, vel ab octava ad duodecimam 30 . Quintam in primo diapason, vel duodecimam in secundo divide mediam, et cuique parti aequam ex ea relinque portionem 31 . Data igitur primae vel minori fistulae qualibet longitudine, sed melius videtur, diametro foraminis octies longitudini dato, ubicunque deinceps tonus est faciendus, major habeat minorem totam, et diametrum, et diametri ejus octavam. In diatessaron major minorem et ejus tertiam, et insuper diametri tertiam. In diapente major minorem, et ejus mediam, et insuper diametri mediam. In diapason major minorem duplo, et totum insuper diametrum. Caeterae vero facile per numeros occurrent. Est autem diametrum vel circuli, qui est in foramine ex ampliori parte, medietas, vel foraminis transversitas ex deductiori parte, qua inspiratur fistula, et cui foramini subjacet una. Ut autem minoribus id ostendatur numeris, sed tamen interruptis secundum symphonias, ita erit figurandum. XVI.VIIII XXV.VIIII. XXXIIII.XVIIII. σ. LIII. σ.XVIIII. σ. LXXII. ζ.
 
 
-[0664C] {#pl.151.0664c}
+[664C] {#pl.151.664c}
 Hi numeri interruptim positi sub exemplo consonantias tantum monastrant, XVI. namque ad XXXIIII. primum diapason; XXXIIII. ad DXXII. et quadrans secundum diapason; XXV. in medio primi diapason ad alterum diapente, ad alterum diatessaron est, sicut et LIII. et octavum σ. in medio secundi diapason ad alterum diatessaron, ad alterum diapente est; VIIII. et VIIII., et XVIIII. σ. et XVIIII. σ. sunt differentiae. Sed si positos hos numeros multoties duxeris, qui interponendi sunt, mox integri occurrent, secundum regulam infra demonstratam. Sicut in monochordo monstratum est, ita erit et in fistulis, ut in primo diapason quinta, in secundo duodecima sint mediae 32 et in terminis scilicet a quinta in differentiis, et nihilominus in mensuris, id est, inter primam et octavam sit quinta, inter octavam et quintam decimam sit duodecima, et sicut octava non solum duplicitate, sed et diametro vincit primam, ita et quintadecima non modo duplicitate sed 33 et diametri duplo, et insuper diametri ipsius octava superat octavam, ac per hoc continget, primam a quintadecima non tantum quadruplicitate, sed etiam quadruplicato diametro, insuper et octava diametri superari. Aliter enim non fieret, ut sicut ab octava prima 34 , vel a quinta decima octava plus quam duplicitate vincatur. Habet autem 35 differentiam primi diapason duplo, et insuper diametro et octava diametri. Disponantur et hi numeri fistulis apti cum differentiis, quas quidam communes numeri per alios ex supradictis constituant, sicut et in mono chordo. F.II. CCC. IIII.pXIII. ς.XXIIII.fiuntCCC. XXIIII. E.II. DC. XXVIII.pXIII. ς.XXVII.fiuntCCC. LXIIII. ς. D.II. DCCCC. XCII. ς.pXIII. ς.XIII.fiuntC. LXXV. ς. C.III. C. LXVIII.pXIII. ς.XXXII.fiuntCCCC. XXXII. B.III. DC.pXIII. ς.XXXVI.fiuntCCCC. LXXXVI. A.IIII. LXXXVI.pXIII. ς.XVII. ςσ.fiuntCC. XXXIIII. G.IIII. CCC. XX.pXIII. ς.XLII. ςς.fiuntD. LXXVI. F.IIII. DCCC. XCVI.pXIIII. ςσ. et χ.XLVIII.fiuntDC. LXXXVIII. ς. E.V. D. LXXXIIII. ς.pXIIII. ςσ. et χ.LIIII.fiuntDCC. LXXIIII. ς. etc. D.VI. CCC. LVIIII. etc.pXIIII. ςσ. et χ.XXVI.fiuntCCC. LXXII. ςςς. etc. C.VI. DCC. XXXII.pXIIII. ςσ. et χ.LXIIII.fiuntDCCCC. XVIII. B.VII. DC. L.pXIIII. ςσ. et χ.LXXII.fiuntI. XXXII. ς. et ζ. A.VIII. DC. LXXXII. ς. et ζ.pXIIII. ςσ. et χ.XXXIIII. ςς.fiuntCCCC. XCVII. ζ. G.VIIII. C. LXXX.pXIIII. ςσ. et χ.LXXXV. ςσ.fiuntI. CC. XXIIII. F.X. CCCC. IIII.
 
 
-[0665] {#pl.151.0665}
+[665] {#pl.151.665}
 Iidem numeri et differentiae cyfris arabicis. F.2304.p13. 1/2.24.fiunt324. E.2628.p13. 1/2.27.fiunt364. 1/2. D.2992. 1/2.p13. 1/2.13.fiunt175. 1/2. C.3168:p13. 1/2.32.fiunt432. B.3600.p13. 1/2.36.fiunt486. A.4086.p13. 1/2.17. 1/3.fiunt234. G.4320.p13. 1/2.42. 2/3.fiunt576. F.4896.p14. 1/3. et 1/96.48.fiunt988 1/2. E.5584. 1/2.p14. 1/3. et 1/96.54.fiunt774 1/2. et 6/96 D.6359. 6/96.p14. 1/3. et 1/96.26.fiunt372. 10/12. et 10/96. hoc est 90/96. C.6732.p14. 1/3. et 1/96.64.fiunt918. B.7650.p14. 1/3. et 1/96.72.fiunt1032. 1/2. et 1/4. A.8682. 1/2. 1/4.p14. 1/3. et 1/96.34. 2/3.fiunt497 1/4. G.9180.p14. 1/3. et 1/96.85. 1/3.fiunt1224. F.10404.
 Et hic sicut in superioribus per XIII σ. multiplicatus est numerus XXIIII. et caeteri, et fecerunt differentias, quae inventis numeris vel terminis additae, fecerunt sequentes terminos in primo duntaxat diapason; in secundo vero per XIIII. et trientem et nonagesimam sextam multiplicati numeri XLVIIII. LIIII., et caeteri itidem fecerunt; 36 sed quia difficile erat divisioni minutias has χ, id est, nonagesimam tam bisse addere, vel invicem ducere, placuit intermittere, 37 cum per differentias primi diapason junctas, quae medietatem sui dant a prima ad quintam et a quinta ad octavam, in secundo diapason eodem modo quantulum desit, facile possit agnosci. Si enim differentias, quae sunt ab octava ad quintam decimam collegeris, et medietatem earum octavae ad efficiendam duodecimam addideris, item alias medietatem inventae duodecimae ad efficiendam quintam decimam adjunxeris, invenies, propter minutias neglectas duodecimam non plus quam unicam duodecimam (1/12.), et decimam quintam non plus quam duas duodecimas (1/12. seu 1/6.) perdidisse. Poteramus et nos eas minutias computare, sed totiens quilibet praescriptum numerum potest ducere, ut omnia integris numeris valeat definire. Igitur ut breviter et interruptim per symphonias perstringamus, habet prima octies diametrum, quarta undecies, quinta duodecies et semissem; vel ita, octava decies septies diametrum, duodecima vigesies sexies diametrum, et semissem, et insuper decimam sextam diametri, quinta decima trigesies sexies diametrum, et ejus octavam. Caeterarum, quae interruptae sunt, numerum, et multa necessaria praetermittamus, ut et fastidium devitemus, et ad minutias inveniendas lectoris animum acuamus 38 .
 
 
-[0667A] {#pl.151.0667a}
+[667A] {#pl.151.667a}
 A summa quacunque locata vigesimam septimam (1/27.) subtrahas, ex relicta decimam octavam (1/18.) quaeras, inventam integrae summae adjungas, et semitonium habebis 39 .
 
 
-[0668A] {#pl.151.0668a}
+[668A] {#pl.151.668a}
 Deinde Apotome invenire si vis, semitonii differentiae tertiam, et tertiae centesimam quartam, quae est totius differentiae trecentesima duodecima, cum ipsa tota differentia ultimo termino componas, et tonum ad primum ( terminum ), Apotome ad secundum habebis 40 .
 Ad tonum et semitonium continuandum, cujuscunque numeri dati sextam sumas, deinde sextae nonam, quae est totius quinquagesima quarta, has simul partes 41 in unum conjungas et tonum cum semitonio habebis 42 .
 Ad duos tonos continuandos quocunque numero dato quartam ipsius accipias, deinde quartae decimam sextam, id est, totius sexagesimam quartam, et has simul partes 43 et duos tonos habebis 44 .
@@ -88,21 +87,21 @@ Ad duos tonos continuandos quocunque numero dato quartam ipsius accipias, deinde
 ### DIATONICUM GENUS.
 
 
-[0668B] {#pl.151.0668b}
+[668B] {#pl.151.668b}
 DIATONICUM GENUS.
 CC. LXXXVIII.II. CCC. IIII.II.F. Nete hyperboleon.IM. CCC. XXIIII.II. D. XCII.HH.E. Paranete hyperboleon.M. C. LVI.II. DCCCC. XVI.FF.D. Trite hyperboleon.N. CCC. LXXXIIIIIII. LXXII.DD.C. Nete diezeugmenon.IM. CCCC. XXXII.III. CCCC. LVI.CC.B. Paranete diezeugmenon.M. CC. VIII.III. DCCC. LXXXVIII.Y.A. Trite diezeugmenon.N. DC. XL.IIII. XC. VI.X.G. Paramese.IM. CCCC. XXXII.III. CCCC. LVI.V.B. Nete synemmenon.IM. CCCC. LXXXVI.III. DCCC. LXXXVIII.T.A. Paranete synemmenon.M. CC. XXXIIIIIIII. CCC. LXXIIII.Q.G. Trite synemmenonN. D. LXXVI.IIII. DC. VIII.O.F. Mese.IM. DC. XLVIII.V. C. LXXXIIII.M.E. Lichanos meson.ME. CCC. XII.V. DCCC. XXXII.I.D. Parhypate meson.N. DCC. LXVIII.VI. C. XLIIII.H.C. Hypate meson.IM. DCCC. LXIIII.VI. DCCCC. XII.G.B. Lichanos hypaton.M. CCCC. XVI.VII. DCC. LXXVI.E.A. Parhypate hypaton.IM. I. XXIIII.VIII. C. XCII.B.G. Hypate hypaton.IM. VIIII. CC. XVI.A.F. Proslambanomenos.IM.
 
 ### CHROMATICUM GENUS SUBCONTINETUR.
 
 
-[0667] {#pl.151.0667}
+[667] {#pl.151.667}
 CHROMATICUM GENUS SUBCONTINETUR.
 CCCC. XXXII.II. CCC. IIII.II.Nete hyperboleon.M. C. LXXX.II. DCC. XXXVI.GG.Paranete hyperboleon.M. C. LVI.II. DCCCC. XVI.FF.Trite hyperboleon.N D. LXXVI.III. LXXIIDD.Nete diezeugmenon.IM. CC. XL.III. DC. XLVIII.BB.Paranete diezeugmenon.M CC. VIII.III. DCCCC. LXXXVIII.AA.Trite diezeugmenon.N. DC. XL.IIII. XCVI.X.Paramese.IM. DC. XLVIII.III. CCCC. LVI.V.Nete synemmenon.IM. CC. LXX.IIII. C. IIII.S.Paranete synemmenon.M. CC. XXXIIII.IIII. CCC. LXXIIII.Q.Trite synemmenon.M. DCCC. LXIIII.IIII. DC. VIII.O.Mese.IM. CCC. LX.V. CCCC. LXXII.N.Lichanos meson.M. CCC. XII.V. DCCC. XXXIII.I.Parhypate meson.N. I. C. LII.VI. C. XLIIII.H.Hypate meson.IM. CCCC. LXXX.VII. CC. XCVI.F.Lichanos hypaton.M. CCCC. XVI.VII. DCC. LXXVI.C.Parhypate hypaton.N. I. XXIIII.VIII. C. XC. II.B.Hypate hypaton.IM. VIIII. CC. XVI.A.Proslambanomenos.M.
 
 ### ENARMONIUM GENUS SUBCONTINETUR:
 
 
-[0669] {#pl.151.0669}
+[669] {#pl.151.669}
 ENARMONIUM GENUS SUBCONTINETUR:
 DC. XII.II. CCC. IIII.II.Nete hyperboleon.M. LXXVIII.II. DCCCC. XVI.FF.Paranete hyperboleonIM. LXXVIII.II. DCCCC. XCIIII.EE.Trite hyperboleon.N. DCCCC. XVI.III. LXXII.DD.Nete diezeugmenon.IM. C. IIII.III. DCCC. LXXXVIII.Y.Paranete diezeugmenon.M. C. IIII.III. DCCCC. XCII.Z.Trite diezeugmenonN. DC. XL.IIII. XCVI.X.Paramese.IM. DCCCC. XVIII.III. CCCC. LVI.V.Nete synemmenon.IM. C. XVII.IIII. CCC. LXXIIII.R.Paranete synemmenon.M. C. XVII.IIII. CCCC. XCI.P.Trite synemmenon.N. I. CC. XXIIII.IIII. DC. VIII.O.Mese.IM. C. LVI.V. DCCC. XXXII.L.Lichanos meson.M. C. LVI.V. DCCCC. LXXXVIII.K.Parhypate meson.N. I. DC. XXXIIVI. C. XLIIII.H.Hypate meson.IM. CC. VIII.VII. DCC. LXXVI.G.Lichanos hypaton.M. CC. VIII.VII. DCCCC. LXXXIIII.D.Parhypate hypaton.N. I. XXIIII.VIII. C. XCII.B.Hypate hypaton.IM VIIII. CC. XVI.A.Prostambanomenos.IM
 45 Si tonum quaeris, major fistula minorem habeat, et ejus octavam. Si diatessaron, major minorem et ejus tertiam, et tertiae decimam, et undecimae sextam. Si diapente, major minorem, et ejus mediam, et medietatis octavam, et octavae octavam Si diapason major, minorem duplo, et insuper ejus unam octavam, et octavae octavam. Si diapason et diapente, major minorem triplo, et ejus duas octavas, id est, quartam. Si bis diapason, major minorem quadruplo, et insuper ejus tres octavas.
@@ -110,38 +109,38 @@ DC. XII.II. CCC. IIII.II.Nete hyperboleon.M. LXXVIII.II. DCCCC. XVI.FF.Paranete 
 ### ITEM IDEM ALIO MODO.
 
 
-[0671A] {#pl.151.0671a}
+[671A] {#pl.151.671a}
 ITEM IDEM ALIO MODO.
 Si fistulae aequalis grossitudinis erunt, major minoris longitudinem quater in se habeat, et insuper diametri 52 , quod in concavo est, quater mensuram contineat, 53 bis diapason consonantiam resonabit. Si major minorem in sua longitudine bis habuerit. et insuper concavitatis ejus semel diametrum, diapason ad se invicem resonabunt. Si major minorem in se totam habuerit, et insuper longitudinis ejus medietatem, simul cum medietate diametri, quod in concavo est, diapente resonabit. Item si fistula major minorem fistulam in se totam habuerit, et insuper longitudinis octavam partem, cum octava diametri, tonum resonabit. Item si fistula major minorem in se habeat totam, et insuper longitudinis ejus sextam decimam partem, cum sexta decima diametri, semitonium fere consonabit. Sed tamen melius sumetur semitonium per diatessaron quam per sextas decimas.
 
 ### MENSURA MONOCHORDI ET ORGANORUM IN GENERE DIATONICO, IN PRIMO DIAPASON.
 
 
-[0671B] {#pl.151.0671b}
+[671B] {#pl.151.671b}
 MENSURA MONOCHORDI ET ORGANORUM IN GENERE DIATONICO, IN PRIMO DIAPASON.
 
 
-[0671C] {#pl.151.0671c}
+[671C] {#pl.151.671c}
 54 E habet F et ejus octavam, id est, sesquioctavum. D totum E et ejus octavum, id est, epogdoum. C totum F et ejus tertium, quod est sesquitertium, vel epitrita, id est diatessaron. B totum C et ejus octavum, quod est tonus; vel totum E et ejus tertium, quod est diatessaron, vel totum F et ejus medium, quod et diapente. A totum B et ejus octavum, equod est tonus, vet totum D et ejus tertium, quod et diatessaron, vel totum E et ejus medium, quod est diapente. G habet totum C et ejus tertium, quod est diatessaron. G autem, quod est trite synemmenon, habet totum D primi diapason et ejus medium, id est, diapente. G. G. A. B. C. D. E. F.
 
 ### IN SECUNDO DIAPASON MENSURA.
 
 
-[0672A] {#pl.151.0672a}
+[672A] {#pl.151.672a}
 IN SECUNDO DIAPASON MENSURA.
 F habet totum G, 55 et ejus octavum, quod est tonus, vel totum B et ejus tertium, quod est diatessaron, vel totum C et ejus medium, quod est diapente, vel aliud F duplo, quod est diapason. E totum F et ejus octavum, quod est tonus, vel totum A et ejus tertium, quod est diatessaron, vel totum B et ejus medium, quod est diapente, vel aliud E duplo, quod est diapason. D totum E et ejus octavum, quod est tonus, vel totum G trite synemmenon, et ejus tertium, quod est diatessaron, vel totum A et ejus medium, quod est diapente, vel aliud D duplo, quod est diapason. C totum F et ejus tertium, quod est diatessaron, vel totum G paramese, et ejus medium, quod est diapente, vel aliud C duplo, quod est diapason. B totum C et ejus octavum, id est tonus, vel totum E et ejus tertium, quod est diatessaron, vel totum F et ejus medium, quod est diapente, vel aliud B duplo, quod est diapason, vel aliud F triplo, id est diapason et diapente. A totum B et ejus octavum, vel totum D et ejus tertium, vel totum E et ejus medium, vel aliud A duplo. G totum C et ejus tertium, vel totum G paramese duplo. F totum G et ejus octavum, vel totum B et ejus tertium, vel totum C et ejus medium, vel aliud F duplo, vel tertium F quadruplo. F. G. A. B. C. D. E. F. G. G A. B. C. D. E. F
 
 ### MONITUM AD SEMITONIUM INVENIENDUM.
 
 
-[0672C] {#pl.151.0672c}
+[672C] {#pl.151.672c}
 MONITUM AD SEMITONIUM INVENIENDUM.
 A summa quacunque locata vigesimam septimam subtrahas, ex relicta octavam decimam quaeras, inventam integrae summae adjungas, et semitonium habebis.
 
 ### AD APOTOME INVENIENDAM.
 
 
-[0673A] {#pl.151.0673a}
+[673A] {#pl.151.673a}
 AD APOTOME INVENIENDAM.
 Deinde Apotome invenire si vis, semitonii differentiae tertiam, et tertiae centesimam quartam, vel totius differentiae trecentesimam duodecimam cum ipsa tota differentia ultimo termino adjungas, et tonum ad primum terminum, apotome ad secundum sine ulla ambiguitate invenies.
 
@@ -149,7 +148,7 @@ Deinde Apotome invenire si vis, semitonii differentiae tertiam, et tertiae cente
 AD TONUM ET SEMITONIUM CONTINUANDUM.
 
 
-[0674A] {#pl.151.0674a}
+[674A] {#pl.151.674a}
 Cujuscunque termini dati sextam sumas, deinde sextae nonam, has simul partes integrae summae adjungas, et tonum cum semitonio habebis.
 
 ### AD SECUNDOS TONOS CONTINUANDOS.
@@ -157,13 +156,13 @@ AD SECUNDOS 56 TONOS CONTINUANDOS.
 Quocunque numero dato quartam ipsius accipias, deinde quartae decimam sextam, vel totius sexagesimam quartam, et has simul partes integrae summae adjicias, et duos tonos invenies.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Adde: ex eadem sublata. Hic denuo addendum: eidem sublata. Haec et sequentia conferenda sunt cum Monochordo Guidonis, ut facilius intelligantur Lege: inferius. Melius: secunda, seu eadem. Adde: superius. Melius: superior. Deest descriptio. Forte talis esse deberet. Supple: in diapason. Melius: nec. Numerus LXXII. epogdous cum sit, hic suppleri debet: horum (nempe LXXII.) si octava, quae est VIIII, eisdem denuo addatur, efficitur LXXXI. qui et ipse, etc. Potius: calculo. Melius: tonorum. Ut sequens tabella fieret clarior, eosdem numeros in altera columna cyfris Arabicis expressi, et inter singulos numeros singulas interposui differentias, ut tam tonorum progressio, quam differentiarum et minutiarum reductio magis pateat. Consultum quoque duxi, signa minutiarum, quae in sequentibus occurrunt, ex Regulis Dni Oddonis super Abacum, hic apponere, adjuncto cujuslibet valore cyfris Arabicis; superpositis insuper aliis signis, quae, ob defectum aliorum in typis, in sequentibus adhibentur.
 
 
-[0655] {#pl.151.0655}
+[655] {#pl.151.655}
 Numeri quincupliciter bis diapason ostendentes cum differentiis.
 
 
-[0655B] {#pl.151.0655b}
+[655B] {#pl.151.655b}
 Iidem Numeri cyfris arabicis. Melius: Legendum: bisse. Conferantur Regulae Dni Oddonis de Abaco. Potius legendum: sequatur semitonium, placuit et tales hic subscribere, etc. Adde: genus. Legi debet: DCC. LXVIII. Melius: cur. Legendum puto: Quando vero ad, etc. Sensus omnino obscurus est; forte ita legendum: sed nec octavae vel differentiae eorum cadant in imparem. Numeris his breviter adscriptis ostendendum est jam, qui ex, etc. Haec verba: Ab isto, etc. usque III. LXXII. non videntur ad contextum pertinere, sed forte in Msc. alia manu sunt addita. Potius: Diametrum. Lege, octavam. 4/9 id. est, 1/3 et 17/36. conferatur nota 14, col. 655. Melius: Et differentias. A CC. LXXXVIII. ad DXII. inclusive, septem videlicet termini; quod etiam in mox sequentibus notandum. Clarum est, hic omissa esse sequentia: Numeris additae efficiunt quosque sequentes, quaeque in unum junctae efficiunt eundem IIII. DC. VIII. nomerum, etc. Forte quintam decimam. Quid auctor per haec dicere velit, intelligere non dossum, forte aliqua sunt omissa. Legerem ego: Sint mediae tam et in terminis scilicet, quam et in differentiis, et nihilo minus (non minus) in mensuris, id est, etc. Alias enim omnino nullus est sensus. Forsitan autem quaedam sunt omissa, unde sensus redditur obscurus. Haec verba: et diametri duplo, et insuper, absque dubio in describendo fuerunt omissa. Melius: Ita. Supple: Secundum diapason. Adde: Differentias, quae inventis numeris vel terminis additae, fecerunt sequentes terminos. Intermissae sunt hae minutiae in termino D., VI. CCC. LVIII., ac in differentiis DCC. LXXIIII., et CCC. LXXII., ubi nimirum signum, etc, additum est, ut patet ex tabella, in qua eosdem numeros cyphris Arabicis expressi, ubi omnes minutiae sunt appositae Hic finem esse arbitror hujus tractatus. Quae sequuntur, cum sine ordine jam de monochordo, jam de fistulis agant, in modum supplementi vel annotationum addita videntur, et quidem non eadem manu, cum ea, quae hic usque ad tabellam sequentem leguntur, in fine denuo vix non iisdem verbis repetantur. E. g. in tabella pag. seq. ex trite hyperboleon 2916. ejus vigesimam septimam, quae est 108, subtrahas, remanent 2808, horum decimam octavam, nempe 156. adde 2916, et habebis 3072: quae est nete diezeugmenon, a trite hyperboleon semitonio distans. Ita differentia semitonii inter trite diezeugmenon 3888, et Paramese 4096, est 208. si igitur hujus differentiae tertiam, quae est 69 1/3. et ejusdem differentiae trecentesimam duodecimam, quae est 2/3. cum ipsa tota differentia 208. ultimo termino, nempe Paramese 4096. addas, habebis 4374. Trite synemmenon, quod est Apotome et Paramese, a trite, diezeugmenon vero, seu Paranete synemmenon, tono distans. Adde: Unacum numero dato. E. g. Si ad Lichanos hypaton 6912. ejus sextam 1152. et hujus sextae nonam 128. addas, habebis 8192. Hypate hypaton, a Lichanos hypaton tono cum semitonio distans. Adde: Numero dato conjungas. E. g. Numero dato Hypate meson 6144. adde ejus quartam 1536., et hujus quartae decimam sextam, 96., et fiet 7776. Parhypate hypaton, ab hypate meson duobus tonis distans. F. minor fistula.2304 ejus octava.288 octava octavae.36 E. tono distans ab F.2628 F. minor fistula.2304 ejus tertia.768 tertiae decima.76 8/10 vigesimae sexta19 2/10 C. diatessaron ad F.3168 F. minor fistula.2304 ejus media.1152 medietatis octava.144 B. diapente ad F.3600 minoris fistulae 2304 duplum.4608 ejus octava.288 F. diapason ad F.4896 minoris fistulae 2304 triplum.6912 ejus quarta.576 octavae 288 media.144 hujus medietatis octava.18 B. diapason et diapente ad F.7650 minoris fistulae 2304 quadruplum.9216 ejus quatuor octavae.1152 octavae octava.36 F. bis diapason ad F.10401 Quae hic sequuntur, cum praecedentibus et sequentibus non concordant; igitur corrigenda, ut sequitur: Si tonum quaeris, major fistula minorem habeat, et ejus octavam, et ipsius octavae octavam 46 ; si diatessaron, major minorem et ejus tertiam, et tertiae decimam, et vigesimae sextam; 47 . Si diapente, major minorem, et ejus mediam, et medietatis octavam 48 . Si diapason, major minorem duplo, et insuper ejus unam octavam 49 . Si diapason et diapente, major minorem triplo, et ejus duas octavas, id est, quartam et insuper octavae mediam, et hujus medietatis octavam 50 . Si bis diapason, major minorem quadruplo, et insuper ejus quatuor octavas, et octavae octavam 51 . Majoris claritatis gratia singulorum exempla subjungo, quae, cum tabella fistularum col. 665, 666 conferri debent. Qui fit octava pars longitudinis. Adde: Cum octava diametri. In his et sequentibus conferatur tabella col. 667, 668. Paramese. Melius: Duos.

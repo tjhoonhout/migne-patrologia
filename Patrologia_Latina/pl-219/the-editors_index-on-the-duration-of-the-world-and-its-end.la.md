@@ -1,25 +1,24 @@
 ---
-id: pl.219.4013
-sigla: pl.219.index-on-the-duration-of-the-world-and-its-end
+id: pl.219.4013.la
+work: pl.219.4013
 title: "Index on the duration of the world and its end"
-work: "Index on the duration of the world and its end"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0052"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–52"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4013.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the duration of the world and its end
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0052  
-
+**Columns**: 219–52  
 [219] {#pl.219.219}
 Index de duratione mundi et ejus fine
 XXXVI. INDEX DE DURATIONE MUNDI ET EJUS FINE, DE QUIBUS VARIAE SS. PATRUM REFERUNTUR SENTENTIAE.
@@ -31,10 +30,10 @@ Scire debetis occasum saeculi atque Antichristi tempus appropinquare. S. Cyprian
 ### II.-- De signis finis mundi et igne ultimae conflagrationis.
 
 
-[0050] {#pl.219.0050}
+[50] {#pl.219.50}
 II.-- De signis finis mundi et igne ultimae conflagrationis.
 In ultimo fient prodigia miranda per omnia elementa mundi. Lactantius, VI, 785 . De mundi vastatione ejusque prodigiis. Lactantius, VI, 790 . De postremis temporibus. Lactantius, VI, 1188. Descendet ignis de coelo, et consummabuntur omnes homines. Hilarianus, XIII, 1106 . Duae falces designant illum ignem quo universus mundus delendus est. S. Ambrosius, XVII, 896. Civitates gentium cadent, cum eo igne qui faciem Domini ad judicium venientis praecedet, omnes gentes delebuntur. S. Ambrosius, XVII, 909 . Multos, fine mundi instante, ignis purgatorius purgando cremabit, sed ante judicium absoluti in sanctorum collegio recipientur. S. Ambrosius XVII, 931 . Ignis de coelo exiet, quia veniente Domino ad judicium, ignis ante ipsum praecedet, qui non solum omnem catervam impiorum sed et ipsum mundum consumet, XVII, 932 . Ecce terra, ecce aer, ecce mare, caeteraque elementa igne consumentur. S. Ambrosius, XVII, 933 . Terra et coelum, id est, species terrae et coeli, per ignem a sua specie commutabuntur ut possint in alium reformari multo meliorem et pulchriorem. S. Ambrosius, XVII, 934 . Signa quaenam praemittenda sunt. Zacchaeus Christianus, XX, 1161 , 1162 . Medio noctis, securis omnibus, consummationem mundi esse venturam. S. Hieronymus, XXII, 974 . Signum Dominici adventus est, Evangelium in toto orbe praedicari . . . quod aut jam completum, aut in brevi cernimus esse complendum. S. Hieronymus. XXVI, 177 . Possumus extremum mundi tempus conjicere ex signis. S Augustinus, XXXVI, 903 , 909 . Signa adventus judicii proxime futuri jam ab apostolorum tempore nec desinunt tamen convenire diebus novissimis et esse signa. S. Augustinus, XXXVI, 913 , 914 .
 
 
-[0052] {#pl.219.0052}
+[52] {#pl.219.52}
 LIBRI DE FINE MUNDI TRACTANTES. Judicii signa quae prophetae dixerunt, omnia pene completa. S. Augustinus, XXXVIII, 576 . Finis saeculi non adveniet antequam praedicetur Evangelium in universo orbe. S. Augustinus, XXXIII, 900 . Mundus igni novissimo reservatur in diem judicii et perditionis hominum impiorum. S. Augustinus, XIII, 684 . Antichristus, cujus tempus dies Domini subsequitur. S. Augustinus, XLI, 685 . Figura hujus mundi mundanorum ignium conflagratione praeteribit. Primasius Adrumet., LXVIII, 921 . Appropinquante autem eodem mundi termino, multa imminent quae ante non fuerunt, videlicet immutationes aeris, terroresque de coelo, etc. S. Gregorius Magnus, LXXVII, 1293 . De conflagratione ignis, qua mundus hic dicitur interire. S. Julianus Tolet., XCVI, 518 . Sic quidam dicunt in consummatione saeculi cum descenderit ignis, incipiet quidem de sublimioribus locis, ut paulatim ad inferiora descendat, S. Paschasius Radbertus, CXX, 829. Lucas de igne Sodomorum dat nobis occasionem intelligendi quod per ignem cremandus sit iste mundus CCX, 829 . Facta namque resurrectione, et ad judicium Christo veniente, statim ignis sequetur qui et mundum exuret et peccatores devorabit. S. Bruno Signiens., CLXV, 715 . Ignis flagrabit super omnes montes quindecim cubitos. Honorius Augustodun., CLXXII, 778 . Libellus de mundi duratione. S. Hilarianus, XIII, 1097. Tractatus de meditandis plagis quae circa finem mundi evenient. Richardus S. Victoris, CXCVI, 201.

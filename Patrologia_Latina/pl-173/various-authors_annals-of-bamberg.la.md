@@ -1,17 +1,17 @@
 ---
-id: pl.173.2468
-sigla: pl.173.annals-of-bamberg
+id: pl.173.2468.la
+work: pl.173.2468
 title: "Annals of Bamberg"
-work: "Annals of Bamberg"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2468.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Annals of Bamberg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Various authors  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Annales Bambergenses
 ANNALES BABENBERGENSES, ENSDORFENSES, AUGUSTANI MINORES.(PERTZ, Monumenta Germaniae historica, Script. tom X, p. 1.)
@@ -108,7 +107,7 @@ ANNALES BABENBERGENSES.
 1137. Lotharius tercius imperator obiit 3. Non. Dec. [ Watkunus abbas obiit, cui Ditwinus subrogatur saec. XIII. ex. ]
 
 
-[1367B] {#pl.173.1367b}
+[1367B] {#pl.173.1367b.2}
 1138. Cunradus III. rex constituitur 6. Kal. Martii.
 1139. Heimo, auctor istius operis, obiit 2. Kal. Aug.
 
@@ -126,7 +125,7 @@ ANNALES BABENBERGENSES.
 1153. Cunradus III. rex obiit 16 Kal. Martii. Fridericus successit 4. Non. ejusdem.
 
 
-[1368B] {#pl.173.1368b}
+[1368B] {#pl.173.1368b.2}
 1155. 19 **Otto palatinus obiit [ fundator hujus cenobii felicis recordationis saec. XV. ].
 1158. 20 **Victor et Alexander in apostolica sede discordes erant.
 
@@ -405,5 +404,5 @@ Valde 86 negligens est clerus hujus ecclesie, qui acta imperatorum et principum 
 1457. Intoxicatus est dulcissimus rex Ladizlaus, Ungarie et Bohemie rex, in Praga innocenter; qui vix 18 annos complevit.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Ipse Burcardum monachum Sancti Michahelis, cui librum inscripsit, fratrem et copresbyterum vocat. Andreas Lang, abbas ipsius coenobii, in vitis sanctorum ordinis sancti Benedicti inter codices bibliothecae regiae Bambergensis n. 57 Heimonem monasterio ipsi vindicat (Jäck Beschreibung der Handschriften, etc. T. I, p. 10; t. II, p. XIII), in chronico tamen coenobii sui cod. n. 58 (Jäck l. c. p. 11; II, p. XIII) et in Vita Ottonis episcopi apud Ludewig p. 463 canonicum Sancti Jacobi extra muros civitatis fuisse scribit. Cui consentire videtur catalogus librorum ab Hermanno abbate, qui a. 1123-1147 sedit, bibliothecae Sancti Michaelis illatorum; recensetur enim loco 83o Heimonis presbyteri in ecclesia S. Jacobi extra muros Bambergae, consideratio annorum saeculi et Christi Jesu scripta a. 1135. Vid. Jäck und Heller Beiträge zur Literaturgeschichte a. 1825, p. I, pag. XXIX. Ottonis chartam a. 1139 vide in Ussermann episcopatus Bambergensis cod. prob. p. 87.--Andreae Lang Vita Ottonis lib. I, c. 29, p. 423. saeculo X. notavi e. g. 915. Laudo papa 123us sedit menses 5 et post eum Leo VI sedit menses 2. Deinde Johannes, X. sedit annos 14 menses 2.--920 Heinricus primus regnavit a. 17. cundo supplevi. errore ductus haec anno 1092 adscripsit, cujus ad latus annus mundi VCXVI habetur. Fa supplevi. cont supplevi. du supplevi. ca supplevi. notae annorum 1121, 1124, asterisco uno insignes, interpolatori saeculi XII. Ensdorfensi debentur. Hic subjicere juvat duas notas historicas ex eodem codice fol. 89 depromtas, atque saeculo XII conscriptas: Counradus subdiaconus vir jocundus et amabilis, miro quodam et incomparabili ingenio praeditus, gravi languore paralysis per aliquod tempus in membris debilitatus, et circa finem a catholicis viris aecclesiae reconciliatus, praesentis vitae cursum in senectute bona 1122o 3 Kal. Februar. consummavit, pro cujus animae remedio fideles quique humanae fragilitatis memores assiduas preces effundite coram Domino. Engilger Augustensis aecclesiae canonicus in Lateranensi aecclesia presbyter ordinatus, utpote vere catholicus, propter instantem persecutionem Constantiam sese contulit, ubi aecclesiae membra sub Uodalrico antistite catholicae fidei fideli defensore magis videbantur tuta, et heu 1121 o. 4 Non. Julii ex hujus vitae peregrinatione in vera confessione vitam finivit. aut 1123 (?) Hic subjicere juvat duas notas historicas ex eodem codice fol. 89 depromtas, atque saeculo XII conscriptas: Counradus subdiaconus vir jocundus et amabilis, miro quodam et incomparabili ingenio praeditus, gravi languore paralysis per aliquod tempus in membris debilitatus, et circa finem a catholicis viris aecclesiae reconciliatus, praesentis vitae cursum in senectute bona 1122o 3 Kal. Februar. consummavit, pro cujus animae remedio fideles quique humanae fragilitatis memores assiduas preces effundite coram Domino. Engilger Augustensis aecclesiae canonicus in Lateranensi aecclesia presbyter ordinatus, utpote vere catholicus, propter instantem persecutionem Constantiam sese contulit, ubi aecclesiae membra sub Uodalrico antistite catholicae fidei fideli defensore magis videbantur tuta, et heu 1121 o. 4 Non. Julii ex hujus vitae peregrinatione in vera confessione vitam finivit. Ex anterioribus Boehmerus noster quocum haec Monachii exscripsi ista notavit: 955. Ungari juxta Augustam Alemanniae urbem immensa cede necantur.--1001. Heinricus secundus regnavit annos 23, menses 5. Secunda manu. 12 et mensibus 3. cf. ann. 1135. c. g. errore quodam post Richenza imperatrix obiit scripta sunt. Bambergensis. notae annorum 1147, 1149, 1170, asterisco uno insignes, interpolatori eidem Ensdorfensi cui notae annorum 1121 et 1124 debentur. notae annorum 1155, 1158, 1173, 1184, eadem saeculi XII manu exaratae sunt. notae annorum 1155, 1158, 1173, 1184, eadem saeculi XII manu exaratae sunt. notae annorum 1155, 1158, 1173, 1184, eadem saeculi XII manu exaratae sunt. hucusque manus primi scriptoris. manu saec. XII, qua 1155, 1158, 1173. Hinc inde diversae manus coaetaneorum. additur in codice vux X, quibusdam abscisis. tur supplevi. tur supplevi. Landawe. vox abscisa. consentienbant codex. Uxor Ludowici ducis Bawariae. machio codex. haec anno 1261 adscripta omnia jam erasa sunt. radi supplevi. vox dubia. prius scripserat Dei quod delevit scriba. judicio advocacia ( sic ). 1313. D. 22. Junii. 38 Münchsmünster dioec. Ratisbonensis ad Danubium infra Vohburg. cissa codex. haec superscripta ad Eberhardum abbatem pertinere videntur. m tt. codex. L. codex. medit c. hic factus monachus erasa videntur. 1313. D. 22. Junii. 46 Münchsmünster dioec. Ratisbonensis ad Danubium infra Vohburg. ste supplevi. ti supplevi. arie supplevi. i supplevi. Roma supplevi. han supplevi. in supplevi. Hoc supplevi. ann. supplevi. sunt supplevi. G supplevi. pu supplevi. Bo supplevi. par supplevi. pur supplevi. i supplevi. ob supplevi. r supplevi. eos c. d supplevi. s supplevi. a supplevi. i supplevi. quae sequuntur saec. XIV. in margine folii ultimi codicis scripta sunt. 1313. 1322. in scriptio ultimae paginae saec. XV. haec est: Iste liber pertinet ad Sanctum Jacobum Ensdorff ordinis sancti Benedicti Ratisponensis dioces. quod jacit in ducatu comitis palatini MCCCCLXXXI. l. e. anno foris. ante lineam, scilicet 1137. canonis codex. I. e. Cinisii. l. codex. Susa. Asti. durante supplevi. sententia esse videtur, Hartwicum episcopum Romam ad concilium generale Lateranense profectum esse, cui interfuissent 290 episcopi. Hartwicus inter episcopos circiter 300 in concilio praesentes recensetur apud Martene et Durand, Collectio ampliss. VII, p. 85. hucusque secunda manus. D. 6. Octobris quae a. 1241 in Dominicam incidit. vocem supplevi. Hartmanno, filio Hartmanni. haec leguntur in fine paginae annos 1220 usque 1257 exhibentis; scripta sunt manu coaeva. Fridericus impostor. Hodie Mergenthau ad Paar fluvium, quindecim millibus passuum ab Augusta. Cujus festum Kal. Februariis et a. 1310 die dominica celebrabatur.

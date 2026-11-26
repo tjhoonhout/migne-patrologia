@@ -1,17 +1,17 @@
 ---
-id: pg.041.520
-sigla: pg.41.title-page
+id: pg.041.520.grc
+work: pg.041.520
 title: "Title Page"
-work: "Title Page"
 creator: "Epiphanius of Salamis"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 41"
+authority-type: father
+edition: "PG 41"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/520.xml)"
 status: current
-anchors: "sigla.reference — {#pg.41.colN}"
+anchors: "migne-column — {#pg.41.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.41.colN}"
 **Author**: Epiphanius of Salamis  
 **Series**: PG 41  
 **Columns**: 5  
-
 [5] {#pg.41.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΕΠΙΦΑΝΙΟΥ ΕΠΙΣΚΟΠΟΥ ΚΩΝΣΤΑΝΤΕΙΑΣ ΤΗΣ ΚΥΠΡΟΥ ΤΑ ΣΩΖΟΜΕΝΑ ΠΑΝΤΑ.

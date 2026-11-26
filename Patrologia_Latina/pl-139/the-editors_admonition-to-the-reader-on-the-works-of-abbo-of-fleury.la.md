@@ -1,17 +1,17 @@
 ---
-id: pl.139.4233
-sigla: pl.139.admonition-to-the-reader-on-the-works-of-abbo-of-fleury
+id: pl.139.4233.la
+work: pl.139.4233
 title: "Admonition to the Reader on the Works of Abbo of Fleury"
-work: "Admonition to the Reader on the Works of Abbo of Fleury"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4233.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Admonition to the Reader on the Works of Abbo of Fleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: The Editors  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Monitum ad lectorem
 MONITUM EDITORIS PARISIENSIS.

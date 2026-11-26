@@ -1,17 +1,17 @@
 ---
-id: pl.006.4909
-sigla: pl.6.admonition-on-the-epitome-of-the-divine-institutes
+id: pl.006.4909.la
+work: pl.006.4909
 title: "Admonition on the Epitome of the Divine Institutes"
-work: "Admonition on the Epitome of the Divine Institutes"
 creator: "O.F. Fritzsche"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
+authority-type: father
+edition: "PL 6"
 columns: "6–1017B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4909.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Admonition on the Epitome of the Divine Institutes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.6.colN}"
 **Author**: O.F. Fritzsche  
 **Series**: PL 6  
 **Columns**: 6–1017B  
-
 [6] {#pl.6.6}
 Admonitio in Epitomen
 ADMONITIO O. F. FRITZSCHE IN DIVINARUM INSTITUTIONUM EPITOMEN.

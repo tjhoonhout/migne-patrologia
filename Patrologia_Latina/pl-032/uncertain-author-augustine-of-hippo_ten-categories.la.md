@@ -1,17 +1,17 @@
 ---
-id: pl.032.2096
-sigla: pl.32.ten-categories
+id: pl.032.2096.la
+work: pl.032.2096
 title: "Ten Categories"
-work: "Ten Categories"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2096.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Ten Categories
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Categoriae X
 CATEGORIAE DECEM EX ARISTOTELE DECERPTAE.
@@ -169,5 +168,5 @@ CAPUT XXII.-- Conclusio operis.
 Haec sunt, fili charissime, quae jugi labore assecuti, cum nobis Themistii nostra memoria egregii philosophi magisterium non deesset, ad utilitatem tuam de graeco in latinum convertimus; scilicet ut ex iis quoque bonam frugem studii a nobis profecti suscipias, si te non dissimilem nostri, aliarum rerum quae lubricae atque inanes sunt, cupiditas retentaverit. Nihil namque omisimus in hoc libro quod posset aut delectare jam doctos, aut indoctos manifestius erudire.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Per errorem ex glossemate Mss. e quibus Michael in margine sic habet: « Has Categorias transmisit filio suo « nomine Adeodato. » Ita Mss. At editi, refriquit. In aliis Edd., Augurius. [M.] Ita veteres Mss. At editi, recusare. Ita veteres Mss. At editi, recusent. Vocem Poiotêtos non fert Aristoteles. [M.]

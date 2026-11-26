@@ -1,17 +1,17 @@
 ---
-id: pl.064.543
-sigla: pl.64.translation-of-aristotles-sophistical-refutations
+id: pl.064.543.la
+work: pl.064.543
 title: "Translation of Aristotle's Sophistical Refutations"
-work: "Translation of Aristotle's Sophistical Refutations"
 creator: "Aristotle; Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64–1040A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/543.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # Translation of Aristotle's Sophistical Refutations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Aristotle; Boethius  
 **Series**: PL 64  
 **Columns**: 64–1040A  
-
 [64] {#pl.64.64}
 Interpretatio Elenchorum sophisticorum Aristotelis
 ELENCHORUM SOPHISTICORUM ARISTOTELIS LIBRI DUO AN. MANL. SEV. BOETIO INTERPRETE.

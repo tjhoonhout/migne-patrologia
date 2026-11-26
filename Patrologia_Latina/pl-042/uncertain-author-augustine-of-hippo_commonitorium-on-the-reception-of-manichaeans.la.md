@@ -1,17 +1,17 @@
 ---
-id: pl.042.2097
-sigla: pl.42.commonitorium-on-the-reception-of-manichaeans
+id: pl.042.2097.la
+work: pl.042.2097
 title: "Commonitorium on the reception of Manichaeans"
-work: "Commonitorium on the reception of Manichaeans"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2097.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Commonitorium on the reception of Manichaeans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Commonitorium de recipiendis Manichaeis
 COMMONITORIUM VULGO SANCTI AUGUSTINI EPISCOPI ECCLESIAE CATHOLICAE, QUOMODO SIT AGENDUM CUM MANICHAEIS QUI CONVERTUNTUR.
@@ -50,5 +49,5 @@ Quoniam te Manichaeorum Auditorem poenitet fuisse, sicut ipse confessus es, anat
 Electis vero eorum, qui se converti dicunt ad catholicam fidem, etiamsi et ipsi secundum superiorem formam eamdem haeresim anathemaverint, non facile dandae sunt litterae: sed cum Dei servis esse debebunt, sive clericis, sive laicis in monasterio vel xenodochio, donec appareant penitus ipsa superstitione caruisse; et tunc vel baptizentur, si non fuerint baptizati, vel reconcilientur, si poenitentiae locum acceperint: nec acceptis cito litteris, loca in quibus fuerant commendati, deserant.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Alias, auctoritatem. Alias, erga se securam frequenter audientiam sermonis Dei. Alias legitur, et ab eis tenebris colligatam. Alias, fructuumque. Alias, ab uno. Alias, revixisse. Alias, qui omnes spiritus impietatis.

@@ -1,17 +1,17 @@
 ---
-id: pl.146.4796
-sigla: pl.146.historical-notice-on-rogerius
+id: pl.146.4796.la
+work: pl.146.4796
 title: "Historical notice on Rogerius"
-work: "Historical notice on Rogerius"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4796.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Historical notice on Rogerius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Notitia historica in Rogerium
 NOTITIA HISTORICA IN ROGERIUM.(FABRIC., Biblioth. med. et inf. Lat. VI, 121.)

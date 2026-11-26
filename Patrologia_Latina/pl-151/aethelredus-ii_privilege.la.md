@@ -1,17 +1,17 @@
 ---
-id: pl.151.131
-sigla: pl.151.privilege
+id: pl.151.131.la
+work: pl.151.131
 title: "Privilege"
-work: "Privilege"
 creator: "Aethelredus II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1170B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/131.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Privilege
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Aethelredus II  
 **Series**: PL 151  
 **Columns**: 151–1170B  
-
 [151] {#pl.151.151}
 Privilegium
 PRIVILEGIUM REGIS AETHELREDI PRO ECCLESIA CANTUARIENSI Quo ejectionem clericorum de monasterio Christi Cantuariensi et inductionem monachorum gratulatur et confirmat villas eidem plurimas, et amplissima privilegia concedit. (MANSI, Concil. tom. XIX, col. 321, ex ms. Cottoniano, Claudius A. 3.)

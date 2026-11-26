@@ -1,17 +1,17 @@
 ---
-id: pl.074.8379
-sigla: pl.74.life-of-saint-carilef
+id: pl.074.8379.la
+work: pl.074.8379
 title: "Life of Saint Carilef"
-work: "Life of Saint Carilef"
 creator: "Siviard, 5th Abbot of Anille"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8379.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Life of Saint Carilef
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Siviard, 5th Abbot of Anille  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Vita S. Carilefi
 VITA SANCTI CARILEFI, AUCTORE B. SIVIARDO ABBATE ANISOLENSI QUINTO.(Mabill. Act. SS. Ben. t. I.)
@@ -153,5 +152,5 @@ Dum igitur beatus Carilefus multis modis agoni insudaret 7 , et pene infatigabil
 Jam vero eo migrante, quae lingua explicet, quisve stylus percurrat, qui fuerit circumastantium dolor, qui pectoris anxii singultus, et crebris pulsati pulmonum suspiriis? Qualiter loqui volentibus, atque orare nitentibus, media interrumpens verba, locutionem interdixerit doloris magnitudo? Etsi enim gaudebant se ad coelos tantum praemittere patronum, nequaquam tamen ab eo sine dolore poterant divelli, cujus verbis consueverant adhortari, et imitamine in Domini amorem subinde augmentari. Corpori autem funebria impendentes obsequia, cum magna diligentia loculum praeparaverunt, et in basilica, quam ante obitum suum ipse aedificavit, terrae mandaverunt. Quem locum Dominus Jesus Christus saepissime, ad demonstrandum quem circa famulum suum habuerit favorem, mirandorum operum ostensionibus consuevit nobilitare. Neque enim vel ejus operis sinit brevitas, vel stylo sufficit facultas, enarrandi quot caeci post illius excessum ad illius sepulcrum receperint visum, vel debiles sanitati sint redditi, sed et daemones ex obsessis corporibus propulsi, nec non plurima sint mortalibus per intercessionem ejus a Domino collata beneficia. Sepultus itaque est totius boni speculum, Kalendis Julii, terra plorante, coelo laetante, regnante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et gloriatur Deus per omnia saecula saeculorum. Amen.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 Mss., Karileffum. Al., theoriae. Al., interca. Al., singulare. Al., bitericus. Al., diutius sudoribus incultum. Al., his atque hujusmodi agonibus insudaret.

@@ -1,17 +1,17 @@
 ---
-id: pl.078.3088
-sigla: pl.78.addition-from-the-vallicellian-codex
+id: pl.078.3088.la
+work: pl.078.3088
 title: "Addition from the Vallicellian codex"
-work: "Addition from the Vallicellian codex"
 creator: "Benedict the Canon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3088.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Addition from the Vallicellian codex
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Benedict the Canon  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Additio ex codice Vallicellano
 ADDITIO EX COD. VALLICELLANO
@@ -34,5 +33,5 @@ Hae sunt nocturnales stationes sancti Petri. Dominica de Gaudete, Epiphania, Asc
 Hae sunt sancti Petri diurnae stationes. In omnibus Sabbatis quatuor temporum, in Dominica Quinquagesimae, Dominica in Passione, feria secunda post Pascha, Dominica Ego sum Pastor bonus, in litanias majores, in Dedicatione, et in Cathedra sancti Petri. In unaquaque harum stationum accipiunt V solid, et oblationem. Sed dominus pontifex accipit 154 XX solid. in nocturnis stationibus, quando accenduntur 1 retia; et in diurnis, quando accenduntur candelae.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Pharum alio nomine appellant, id est lucernam orbicularem cum certo lucernarum aut candelarum numero.

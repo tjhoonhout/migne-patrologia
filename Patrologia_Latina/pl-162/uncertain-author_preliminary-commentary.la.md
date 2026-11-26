@@ -1,17 +1,17 @@
 ---
-id: pl.162.911
-sigla: pl.162.preliminary-commentary
+id: pl.162.911.la
+work: pl.162.911
 title: "Preliminary Commentary"
-work: "Preliminary Commentary"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1042C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/911.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Preliminary Commentary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author  
 **Series**: PL 162  
 **Columns**: 162–1042C  
-
 [162] {#pl.162.162}
 Commentarius praevius
 COMMENTARIUS PRAEVIUS.

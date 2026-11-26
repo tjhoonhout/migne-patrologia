@@ -1,17 +1,17 @@
 ---
-id: pl.129.1510
-sigla: pl.129.narrative-concerning-the-monk-of-le-mans
+id: pl.129.1510.la
+work: pl.129.1510
 title: "Narrative concerning the monk of Le Mans"
-work: "Narrative concerning the monk of Le Mans"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1268B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1510.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Narrative concerning the monk of Le Mans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author  
 **Series**: PL 129  
 **Columns**: 129–1268B  
-
 [129] {#pl.129.129}
 Narratio de monacho Cenomanensi
 NARRATIO De Monacho Cenomanensi ad canonicam vitam et habitum converso. (Apud Baluz. ubi supra.)

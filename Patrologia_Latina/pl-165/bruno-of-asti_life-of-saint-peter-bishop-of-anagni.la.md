@@ -1,17 +1,17 @@
 ---
-id: pl.165.3387
-sigla: pl.165.life-of-saint-peter-bishop-of-anagni
+id: pl.165.3387.la
+work: pl.165.3387
 title: "Life of Saint Peter, Bishop of Anagni"
-work: "Life of Saint Peter, Bishop of Anagni"
 creator: "Bruno of Asti"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 165"
+authority-type: father
+edition: "PL 165"
 columns: "165"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3387.xml)"
 status: current
-anchors: "sigla.reference — {#pl.165.colN}"
+anchors: "migne-column — {#pl.165.colN}"
 ---
 
 # Life of Saint Peter, Bishop of Anagni
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.165.colN}"
 **Author**: Bruno of Asti  
 **Series**: PL 165  
 **Columns**: 165  
-
 [165] {#pl.165.165}
 Vita S. Petri episcopi Anagnini
 VITA SANCTI PETRI EPISCOPI ANAGNINIEx ea quam S. Bruno episcopus Signinus composuit, per reverendum dominum Gasparem Vivianum Urbinatem, episcopumque Anagnignae ejusdem Ecclesiae breviter descripta.
@@ -46,9 +45,9 @@ COMPENDIUM VITAE S. PETRI EPISCOPI ANAGNINI.
 PRIVILEGIUM CANONIZATIONIS BEATI PETRI EPISCOPI ANAGNINI.
 
 
-[1137] {#pl.165.1137}
+[1137] {#pl.165.1137.2}
 624 Paschalis episcopus, servus servorum Dei, venerabilibus fratribus Anagninis, et aliis per Campaniam constitutis, salutem et apostolicam benedictionem. Dominum excelsum habentes prae oculis, qui in amicis suis laudatur et benedicitur, et considerantes propterea strenuae probataeque vitae merita, quibus vir sanctus Petrus, quondam Anagninus episcopus, de regula monachali assumptus in pastorali officio pure, simpliciter, solerti vigilantia et exemplo Deo deservivit; admirantes etiam miraculorum insignia quibus sanctum suum ante et post obitum divina gratia decoravit, prout per Brunonem Signiensem episcopum fideliter adnotatur, et usque ad nostra tempora decorare non desinit; auctoritate praesentium nobis licere volumus et mandamus, quatenus tertio Nonas Augusti diem natalis memorandi ejusdem confessoris et praesulis numerandi sanctorum catalogo congrue celebrem recolatis, quatenus in praesenti gratiam et in futuro, opitulante divina clementia, piis ejus intercessionibus mereamur gloriam sempiternam. Data Signiae secundo Nonas Junii, pontificatus nostri anno undecimo. Anno D. 1109.
 
 
-[165] {#pl.165.165}
+[165] {#pl.165.165.2}
 Haec ex Bollandianis sub die 3 M. Augusti hausimus; nec lectores monere omittimus D. Jo. Baptistam Federicium archivi Casinensis praefectum, rogata nostro nihil fecisse reliqui, ut Vitam S. Petri Anagnini episcopi a S. Brunone Signiensi, ut ferunt scriptores non pauci exaratam, compareret; sed frustra impensi sunt labores omnes. Mabillonius in Annalibus Benedictinis ad an. Christi 1105, adnotavit Vitam S. Petri Anagnini episcopi, quam scripsit S. Bruno Signiensis non integram typis vulgatam esse. Vid. Acta apud Bollandianos sub die 3 Augusti. Dicitur Petrus annos 43 Anagninam Ecclesiam administrasse.

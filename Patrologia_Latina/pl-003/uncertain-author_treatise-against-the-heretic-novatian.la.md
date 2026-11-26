@@ -1,17 +1,17 @@
 ---
-id: pl.003.1962
-sigla: pl.3.treatise-against-the-heretic-novatian
+id: pl.003.1962.la
+work: pl.003.1962
 title: "Treatise against the Heretic Novatian"
-work: "Treatise against the Heretic Novatian"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1217C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1962.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Treatise against the Heretic Novatian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Uncertain author  
 **Series**: PL 3  
 **Columns**: 3–1217C  
-
 [3] {#pl.3.3}
 Tractatus adversus Novitianum haereticum
 ANONYMI TRACTATUS AD NOVATIANUM HAERETICUM: QUOD LAPSIS SPES VENIAE NON EST DENEGANDA.
@@ -120,7 +119,7 @@ VI.-- Non nocebunt vobis. Sic Manut et Morell. pro vos, quod tamen habet etiam m
 Saecularium principum. Galli nempe et Volusiani.[PAMEL.]
 
 
-[1211D] {#pl.3.1211d}
+[1211D] {#pl.3.1211d.2}
 VIII.-- Intelligant interpretentur. Ms. cod. intelligunt et interpretantur. [PAMEL.]
 Per nominis appellationem mutastis. Istud denuo ex Gravio, pro eo quod alii per nominis mutastis velum: praesertim cum etiam legat velim ms. codex.[PAMEL.]
 IX.-- Poenitentiam, agite, etc. Haec quoque Gravio et mss. codicibus accepta debemus, alibi desiderata. [ID.]
@@ -131,13 +130,13 @@ X.-- Neque semper non defendam vos. Mira translatio, cum ad verbum graece sit, �
 Poenitentibus, etc. Sunt haec verba auctoris, non Isaiae, uti male censuit Morellus: est tamen ita adhuc locus obscurus. [PAMEL.]
 
 
-[1213D] {#pl.3.1213d}
+[1213D] {#pl.3.1213d.2}
 XII.-- Noli gratulari, inimica mea. Non minus et istud, pro eo quod corrupte erat amica. Nam Graece apud LXX, est ἐχθρά μου. [PAMEL.]
 XIII.-- Proximorum delicta ut propria fleverit. Respicit auctor epistolam Novatiani, Romani cleri nomine scriptam, quam superius cum aliis ejusdem Novatiani operibus edidimus. [GALLAND.]
 Cainam illam haeresim. Recte Erasmus, pro caninam. Sic enim et Hieronymus appellat eam quae adimit spem remittendi peccati. Locus Hieronymi est Epist. ad Oceanum; et meminit ejusdem quasi tollentis martyrium, lib. contra Vigilantium: ut sit eadem quae Gnosticorum, de quibus Tertullianus in Scorpiaco. Atque eado etiam Caina legendum censeo apud eumdem Tertull. initio libri de Baptismo, aut saltem Caiana, pro eo quod est Gaiana: quippe quae remedium etiam Baptismo tolleret. De aliis hujus sectae erroribus vide eumdem de Praescript. adv. haer.; Irenaeum, lib. I, cap. ult.; Epiphanium haer. XXXVIII; et Augustinum haer. XVIII. [PAMEL.]
 
 
-[1215D] {#pl.3.1215d}
+[1215D] {#pl.3.1215d.2}
 XIV.-- Violentia aquae, etc. Intelligit persecutionem quam diabolus immisit in Ecclesiam. [PAMEL.]
 Apud Zachariam. Hoc ex conjectura Costerii, pro ad: consentit etiam ms. codex. [PAMEL.]
 De manibus illorum. Adjecit istud recte Gravius: nam habent LXX, et Cyprianus epist. LIV, sic etiam ms. codex. [PAMEL.]

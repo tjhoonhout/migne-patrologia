@@ -1,17 +1,17 @@
 ---
-id: pl.171.6731
-sigla: pl.171.life-of-saint-robert
+id: pl.171.6731.la
+work: pl.171.6731
 title: "Life of Saint Robert"
-work: "Life of Saint Robert"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6731.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Life of Saint Robert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Vita S. Roberti
 VITA SANCTI ROBERTI ABBATIS CASAE DEI, AUCTORE MARBODO EPISCOPO REDONENSI.
@@ -181,5 +180,5 @@ Frequenter petis, vir egregie, imo sub assumptae petitionis figura multo arctius
 15. Cum talium fama virtutum apud Alpes maritimas increvisset, et in sancti Rotberti praeconia, corda et linguas accenderet populorum, archipraesul illius provinciae, vir moribus aequiparans dignitatem, indignum ratus si velis vulgi rumoribus pontificalis gravitas fidem protinus adhiberet, statuit non indiscussum dimittere, quod ad publicum vel errorem, vel meritum pertinere constabat. Fuerat sane beato viro, dum in carne viveret, diu notus, et amore similium studiorum junctissimus. Facto igitur, ut res petebat, congruo itineris apparatu, profectus est ire, non quidem voto increduli tentatoris, sed probandae potius studio veritatis. Venit ergo cum comitatu exemplo reginae Austri ad locum, probaturus sicut illa sapientiam, sic iste potentiam Salomonis. Susceptus est hospitaliter, ut decebat, sicque ubi visum est opportunum, ingressus in monasterium fieri sibi copiam postulavit. Factum est protinus ut petebat, obseratisque foribus aedis, solus ipse remansit intrinsecus. Ibi totus effusus in preces, sancti Rotberti sepulcro advolvitur, et 1462 prae igne fervidae charitatis liquefactus in lacrymas, ex medullis cordis invocat verum lumen, ut sibi dignetur manifestius revelare si vere et absque aliquo suspicionis ambiguo divina potentia tantam beato viro miraculorum gratiam contulisset, praesentibus saeculis insuetam. Dixit etiam multa conversus ad sanctum, sicut ei parturiens preces anima suggerit, nec cessavit matrem Virginem invocare, nec spiritus angelicos praetermisit. Interea dum precibus addit preces, divina protinus manifestatur responsio, non formata elementariis verborum sonis, sed evidentibus verum constans indiciis. Contractam diu corpore toto puellam, quae ad sepulcrum sancti, sicut postulaverat, portabatur, nutu Dei confluens undique communibus votis populus sequebatur. Pulsantibus apertae sunt fores, ei ingressa prosequens multitudo. Vix bene deposita tetigerat pavimentum, resolutis nervorum nodis, dirupta cute poplitum, surgit in pedes, et per totam basilicam gressum movens, rudimenta gaudet novi muneris exercere. Tollit populus voces in coelum, et laeto tumultu personant universa. Stat in parte stupefactus episcopus, et de pristinae pietatis scrupulo, non tantum consono multorum testimonio, sed oculari etiam fide confunditur. Agnoscit etiam tacitus gratiam quam petebat, et tam cito se exauditum miratur. Ne tamen aliqua pravae suspicionis relinqueretur occasio, duplicato protinus miraculo confirmatur, ut quasi legitimus testimonii numerus non deesset. Nam vix bene de priori gaudio tumultus resederat, cum ecce non parva comitatus caterva caecus ab ortu puer adducitur, et omnium qui aderant in se mentes et ora convertit. Nec mora, statuitur ad sepulcrum, oratur pro illo a populo, et expulsa statim caligine, mirantes oculos penetrat lux ignota. Exoritur rursum laetitia, rursum voces. Miratur episcopus repetito, cujus mentis pristinae caecitati similis materiae virtus alludit. Opponitur caecitas dubitanti, et illuminatio credulitati respondet. Nullus jam locus relictus erat ambiguo, et ultra in tanta evidentia nullus Thomas poterat dubitare. Erumpit ergo corroboratae fidei provectus in vocem, et in aures omnium sonat verax confessio. « Plus, inquit, hic video quam audivi, et est longe inferior opinio veritate » Reversus est praesul ad propria, reportans pretiosae confessionis divitias, et dans gloriam Deo coeli, qui vivit et regnat in saecula saeculorum. Amen.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Scilicet Geraldus de Venna, monachus Casae Dei. Morte ante praescita, obit VIII Kal. Maii, an. 1067. De quo vide Acta SS. saec. VI, p. 2, in notis ad hanc vitam. Quae inter hos uncinos includuntur, desunt in codice Pictavino et apud Labbaeum; exstant tamen in cod. Britoliensi, et apud Bollandus.

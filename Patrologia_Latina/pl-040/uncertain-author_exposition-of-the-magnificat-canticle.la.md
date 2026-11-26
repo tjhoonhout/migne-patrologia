@@ -1,17 +1,17 @@
 ---
-id: pl.040.1157
-sigla: pl.40.exposition-of-the-magnificat-canticle
+id: pl.040.1157.la
+work: pl.040.1157
 title: "Exposition of the Magnificat canticle"
-work: "Exposition of the Magnificat canticle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1157.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Exposition of the Magnificat canticle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Expositio cantici Magnificat
 Cantici Magnificat EXPOSITIO.
@@ -44,5 +43,5 @@ Suscepit Israel puerum suum, recordatus misericordiae suae (Ibid., 54) . Suscepi
 Nota super illud, Exsultavit spiritus meus in Deo salutari meo: quidam neque a Deo exsultant, neque in Deo. Nam qui in carnis voluptate exsultant, aut qui exsultant cum male fecerint (Prov. II, 14) , isti nec in Deo, nec a Deo exsultant, et malum est unde exsultant. Et quia de malo ad malum exsultant, et suum gaudium in malignitate constituunt; ideo minime in Deo exsultant. Sunt alii qui acceptis gratiae donis abutuntur, et ea quae propter salutem animae data sunt, ad carnis usum et gaudia 42 saeculi convertunt: acceptis enim donis gaudent, quia neque in Deo neque propter Deum diligunt quod a Deo acceperunt 43 . Qui autem gratia accepta ad amorem Dei idipsum convertunt quod ab ipso acceperunt, isti profecto et a Deo et in Deo exsultare probantur. E contra 44 ergo ut suum gaudium solidum esse monstraret, illud neque a vanitate exortum, neque ad vanitatem conversum esse, se Dei dona diligere, in Deo, et pro respectu gratiae qua praeventa erat in Salvatore exsultare perhibuit, dicens: Exsultavit spiritus meus in Deo salutari meo.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Ex Hugonis Victorini Tractatu super Magnificat decerpta per incertum scriptorem, qui Opus Hugonis egregium foedissime corrupit et capite ac membris truncavit. Hugo addit, Filii. Apud Hugonem, quod. Locus mutilatus. Hugo, quia ipsum videre sapere est, et quod videtur dulcedo est. Addit Hugo, suis tam mirabiliter. Alias, reddendam; et mox, muneris. Adde ex Hugone, Sane quia universae viae Domini misericordia et veritas, perfecta laus est Dominum et Salvatorem confiteri, cum veritas in, etc., commendetur. Hugo, cuilibet. Idem, et exsultanter observanda misericordia. Locus depravatus. Hugo add., ratione praedita. Apud Hugonem, non omnium. Hugo, quosdam tantum ad salvationem discernit. Alias, gratia. Adde ex Hugone, in sacra Scriptura. Locus truncatus. Et hic locus corruptus. Hugo, in se. Alias, carnis. Hugo, humiliter; et mox, sublimiter. Locus mancus. Hugo, pertingere. Idem, a quo; et mox, perverse cum illo. Hugo hic addit: Convenienter ergo gratia culpae respondet. Quaedam hic ex Hugone supplenda. Hugo, merita benedictione collaudatur: tum quaedam habet hic desideranda. Hugo, non potest. Haec fuse apud Hugonem pertractata consule. Hugo, electionis. Adde ex Hugone, nec addidit qualia. Hugo, fuerat tota. Vid. lib. de Septem Vitiis. Hugo, quia a sanctis glorificatur; tum quaedam hic ex ipso supplenda. Alias, timentibus negatio excluditur. Alias, dirumpens. Hugo, nam qua . . . . principabantur, virtutem dissipavit. Adde hic, profundum. Hugo, internae. Alias, videatur. Alias, humiliandum. Hugo, gloriam. Locus mancus ex Hugone resarciendus. Hugo, Maria ergo.

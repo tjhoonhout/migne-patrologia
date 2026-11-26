@@ -1,25 +1,24 @@
 ---
-id: pl.012.6791
-sigla: pl.12.dissertation
+id: pl.012.6791.la
+work: pl.012.6791
 title: "Dissertation"
-work: "Dissertation"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
-columns: "12–0068D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 12"
+columns: "12–68D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6791.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Dissertation
 
 **Author**: Jean Martianay  
 **Series**: PL 12  
-**Columns**: 12–0068D  
-
+**Columns**: 12–68D  
 [12] {#pl.12.12}
 Dissertatio
 DISSERTATIO JOAN. MARTIANAY IN VERSIONEM ITALICAM EVANGELII SECUNDUM MATTHAEUM, DESCRIPTI EX CODD. CORBEIENSI ET SAN-GERMANENSI IN HAC EDITIONE AD INFERIOREM CUJUSQUE PAGINAE LIMBUM IMPRESSIS.
@@ -31,91 +30,91 @@ De antiqua versione Vulgata et Italica frequens sermo est apud eruditos, qui div
 ### CAPUT PRIMUM. DE ANTIQUA VULGATA ET ITALICA VERSIONE DIVINARUM SCRIPTURARUM.
 
 
-[0060B] {#pl.12.0060b}
+[60B] {#pl.12.60b}
 CAPUT PRIMUM. DE ANTIQUA VULGATA ET ITALICA VERSIONE DIVINARUM SCRIPTURARUM.
 I. Multa nomina obtinuit apud veteres Patres. II. Non unus fuit auctor, seu interpres antiquae Vulgatae; sed quotquot sunt anonymi. III. Exemplaria ejus multis additamentis permixta erant.
 I. Antiquam sanctorum Bibliorum Latinam translationem multis variisque nominibus insignitam fuisse nemo est qui nesciat: verumtamen citatum passim Hieronymi testimonium Comment. in Is. c. XLIX, tom. IV, quo Vulgata editio dicitur, diu a me frustra ibidem conquisitum ex libro secundo commentariorum in cap. XIII Matthaei supplere necesse habui. Nam hic loci sic habet Hieronymus: Legi in nonnullis codicibus, et studiosus lector forte reperiet idipsum; in eo loco ubi nos posuimus, et Vulgata habet editio, ut impleretur quod dictum est per Prophetam dicentem, ibi scriptum, etc. Vulgatam igitur editionem Matthaei vocat Hieronymus eam translationem latinam, quae ante suam aetatem obtinebat auctoritatem in Ecclesiis Occidentalium Christianorum; quaeque tempore Gregorii Magni Translationis Veteris nomen tulit, comparata novae editioni quam ipse Hieronymus Ecclesiae procurandam suscepit. Consule epistolam Gregorii Magni ad Leandrum, cap. 5, Exposit. Moral. in Job praefixam.
 
 
-[0060D] {#pl.12.0060d}
+[60D] {#pl.12.60d}
 Praeter haec nomina Vulgatae editionis et Veteris Translationis, aliud eidem tribuit, et quidem insigne ac speciale, beatus Augustinus, lib. II de Doctrina Christiana cap. 15: In ipsis autem, inquit, interpretationibus Itala caeteris praeferatur: nam est verborum tenacior cum perspicuitate sententiae. Erat igitur interpretatio quaedam apud Latinos quae. Itala dicebatur, verborum tenax, et perspicua sententiis; ideoque illam caeteris anteponendam censet Augustinus. Quid vero causae fuerit ut Itala diceretur, non satis exploratum habemus; etsi eam hoc nomine insignitam velint eruditi homines, quod ipsa uterentur Itali Patres, Ambrosium dico, Gaudentium Brixiensem, Chromatium Aquileiensem, Leonem Magnum, et alios multos, qui doctrina ac morum integritate floruerunt in Ecclesiis Romanorum. Hoc si ita est, ut verisimillimum esse vix doctus inficiabitur, nullus relinquitur suspicioni vel dubitationi locus, quin genuinam habeamus in nostris mss. exemplaribus versionem Italam; quia recitatis Scripturae sententiis apud jam dictos Italos Patres, ex aequo respondet textus Evangelicus nostrorum codicum. At de his infra.
 
 
-[0061A] {#pl.12.0061a}
+[61A] {#pl.12.61a}
 Caeterum ne quod suboriatur ambiguum ex nomine Vulgatae, animadvertat lector studiosus duplicem esse Versionem Vulgatam; antiquam scilicet, quae usurpabatur ante aetatem Hieronymi; et hodiernam nostram, usu receptam in Ecclesia catholica. Prior auctorem habuit anonymum; posterior et hodierna Hieronymi ipsius foetus est, juxta allatam a nobis ejus descriptionem in prolegomenis divinae Bibliothecae nuper editae.
 
 
-[0061B] {#pl.12.0061b}
+[61B] {#pl.12.61b}
 II. Neque tamen ex eo quis opinetur unicum fuisse antiquae Vulgatae auctorem, sicut auctor hodiernae nostrae unicus est (libris nonnullis exceptis) Hieronymus: huic enim opinioni ea obsistunt quae de vario interpretationum genere scripsit S. Augustinus, lib. II de Doctrina Christiana cap. 11: Qui enim, inquit, Scripturas ex Hebraea lingua in Graecam verterunt, numerari possunt; Latini autem interpretes nullo modo. Ut enim cuique, primis fidei temporibus, in manus venit codex Graecus, et aliquantulum facultatis sibi utriusque linguae habere videbatur, ausus est interpretari. Eamdem Latinorum interpretum numerositatem agnoscit S. Hieronymus, his verbis in quatuor Evangelia praefatus: Si Latinis exemplaribus fides est adhibenda, respondeant quibus: tot enim sunt exemplaria pene quot codices. Sin autem veritas est quaerenda de pluribus, cur non ad Graecam originem revertentes, ea quae vel a vitiosis interpretibus male edita, vel a praesumptoribus imperitis emendata perversius, vel a librariis dormitantibus aut addita sunt, aut mutala, corrigimus? Tanta codicum diversitas ab eodem nasci interprete neutiquam potuit; quare necesse est ut plures fuerint auctores hujusmodi translationum, quae primis Ecclesiae temporibus circumferebantur apud Latinos. Multos quoque conceptis verbis expressit Hieronymus, dicens: Quae a vitiosis interpretibus male edita sunt. Quem si legeris aliquando de interprete Latino, quasi de uno disserentem, non statim sibi ipsi minime constantem putes: tunc enim non de omnibus generatim Latinorum codicibus sermonem habet; sed de peculiari quadam editione Latina, quam probabant Ecclesiae Christianorum multae, vel paucae numero. Quemadmodum de Itala dicere possumus, quod sola in aliquo pretio fuerit Romae, ac in caeteris Ecclesiis Italiae. Hujus vero editionis Italae unus erat auctor; quamvis permultae in ejus exemplaribus invenirentur variantes lectiones, a librariis dormitantibus aut a praesumptoribus imperitis derivatae.
 
 
-[0061D] {#pl.12.0061d}
+[61D] {#pl.12.61d}
 Ad confirmationem ejusdem sententiae, qua latinos interpretes Scripturarum veteris ac Novi Testamenti multos fuisse diximus, non parum confert multiplex illud genus capitulationum, ac sectionum contextus sacri, quod in diversis Bibliorum codicibus manuscriptis hodieque superest. Neque vero credibile est, eumdem interpretem Matthaei v. g. quatuor aut quinque modis diversis sacrum contextum divisum reliquisse; et nunc in 28 sectiones, nunc in 88, vel in 117 partes dispertitum voluisse. Sicut ergo diversa sunt genera veterum sectionum ejusdem contextus sacri, ac plane diversa antiqua capitula seu summaria praefixa sanctorum Bibliorum exemplaribus manuscriptis; ita varios ac diversos fuisse interpretes Latinos antiquiores omnino concedendum est.
 
 
-[0062A] {#pl.12.0062a}
+[62A] {#pl.12.62a}
 Praeterea non idem stylus est, sed dissimiles prorsus phrases leguntur in ipso contextu antiquae Vulgatae: ac nonnumquam inter se adeo diversa sunt ejus exemplaria; ut integra quaedam capitula, id est partes in his inveniantur, quae absunt in aliis. Hujus varietatis exempla subministrant duo codices nostri manuscripti Italae versionis: Corbeiensis enim legit exempli gr., Numquid minima es? San-Germanensis autem, Non minima es. Vixque una in eis pagella legi poterit, quin dissimiles occurrant phrases, verborumque ordo diversus. Deinde additamenta, nec eadem in illis sunt, nec iisdem locis inveniuntur. Matthaei cap. 20, assumentum ex Lucae Evangelio retinet Corbeiensis codex, quod non extat in San-Germanensi; et vice versa San-Germanensis quaedam refert de baptismo Christi, quae non leguntur in Corbeiensi. Quae profecto non unum, sed plane diversos innuunt auctores, seu interpretes Latinos Evangelii secundum Matthaeum. Quod vero de Evangelico volumine dicimus, de aliis etiam libris intelligi necesse est, juxta traditam ab Augustino superiorem regulam, qua statuit interpretes Graecos posse numerari, Latinos autem non posse.
 
 
-[0062C] {#pl.12.0062c}
+[62C] {#pl.12.62c}
 III. Id jam commune veteris translationis codices habuisse dicimus, quod universi alienis additamentis permixti circumferrentur. Causas et originem hujus perturbationis sacri contextus ac permixtionis luculenter expressit Hieronymus praefatione ad Damasum Papam, cujus jussu Evangelica volumina Latina Graecae fidei reddidit, ex iisque resecuit quaecumque male addita erant, vel ab interpretibus, aut a librariis antiquis. Magnus siquidem, inquit, hic in nostris codicibus error inolevit: dum, quod in eadem re alius Evangelista plus dixit, in alio, quia minus putaverint, addiderunt. Vel, dum eumdem sensum alius aliter expressit; ille, qui unum e quatuor legerat, ad ejus exemplum caeteros quoque aestimaverit emendandos. Unde accidit, ut apud nos mixta sint omnia: et in Marco, plura Lucae atque Matthaei; rursum in Matthaeo, plura Joannis et Marci; et in caeteris reliquorum quae aliis propria sunt, inveniantur. Hujus confusionis errorem sustulit S. doctor, et singulis Evangelistis sua quaeque restituit, cum Eusebianos canones inseruit Latinae suae Evangeliorum translationi. De quo si lector scire voluerit, editionem nostram divinae Bibliothecae S. Hieronymi consulendam monemus.
 
 
-[0062D] {#pl.12.0062d}
+[62D] {#pl.12.62d}
 Omnia igitur apud Latinos permixta fuisse testis accedit Hieronymus; testes quoque accedunt duo manuscripti codices nostri; ubi Marci, ac Lucae plura in Matthaeo inveniuntur. Utque res firmetur exemplis, nonnulla proponemus loca permixta in nostris exemplaribus Italicae versionis. Capitulo IV, col. 162 ( hujus nostrae editionis ) monet nota marginalis (e) assumentum quoddam esse translatum e Lucae capite sexto, V\. 26, in codicem San-Germanensem. Nam, quod minus dixerat Matthaeus de hominum benedictionibus, quibus etiam pseudoprophetae prosecuti sunt, id ex Luca addendum putaverunt scriptores antiqui. Unde in Matthaeo ita legi volebant: Sic enim persecuti sunt prophetas, qui erant ante vos. Nolite gaudere, cum benedixerint vos omnes homines; sic enim faciebant pseudoprophetis patres eorum. Vos estis sal terrae, etc.
 
 
-[0063B] {#pl.12.0063b}
+[63B] {#pl.12.63b}
 Similia saepius occurrunt additamenta, ex Marco praecipue desumpta, ut est illud cap. XIV, pag. CXVI, hujus Rom. Edit. Non enim intellexerant, sicut nec in panibus. Erat enim cor eorum obtusum: quod e Marci capite sexto, versu 52, in Matthaei contextum transtulerunt aut veteres librarii, aut alii scriptores. Praeter haec, plura adhuc retinuit additamenta Corbeiensis codex: sed ne in his recensendis diutius immoremur, consule subsequentem editionem sancti Matthaei, col. 241, nota (a) et col. 243, nota (a) ( hujus nostrae editionis ), et in primis col. 277, nota (a) ubi legitur celebre illud additamentum e Luca mutuatum, quod mirifice eruditorum torsit animos.
 
 ### CAPUT II. DE CAPITULIS PRAEFIXIS ANTE SACRUM CONTEXTUM EVANGELII.
 CAPUT II. DE CAPITULIS PRAEFIXIS ANTE SACRUM CONTEXTUM EVANGELII.
 
 
-[0063C] {#pl.12.0063c}
+[63C] {#pl.12.63c}
 I. Antiquiora sunt Hieronymo illa capitula. II. Quae in codicibus versionis Hieronymianae praefiguntur, conservata sunt ex antiqua Vulgata et Italica translatione. III. Utilitas hujusmodi capitulationum, seu capitulorum.
 I. Merito haec capitula Hieronymo vetustiora diximus; cum ex uno Juvenco presbytero, qui floruit tempore Constantini Magni, nobis scire liceat tot in ejus exemplaribus Matthaei posita fuisse, quot nunc leguntur in manuscripto Corbeiensi, inque aliis bene multis codicibus, qui antiqua contextus sacri retenta divisione, octo supra viginti capitula describunt ad frontem Evangelii secundum Matthaeum. Idem probant sancti Hilarii in Matthaeum commentariorum volumina, quae per canones seu capitula dividuntur, prout textus Evangelicus in plures partes tunc divisus habebatur. Nec fefellit opinio quemquam eorum qui putarunt, titulos Matthaei Evangelio praefixos, jam Hilarii aevo in Evangeliorum exemplaribus fuisse praenotatos, illumque ex iis selegisse, quorum utiliorem duceret explanationem. Eo autem modo in Matthaeum titulis seu capitulis ordinatis commentarios scripsit Hilarius, quomodo Fortunatianum Aquileiensem episcopum in Evangelia scripsisse testatur ipse Hieronymus libro de Script. Eccles. Fortunatianus, inquit, natione Afer, Aquileiensis episcopus, imperante Constantino, in Evangelia titulis ordinatis, brevi et rustico sermone scripsit commentarios. Commentariorum ergo scriptores seriem titulorum seu capitulorum ordinatorum, et sacro contextui praefixorum observabant diligenter in suis expositionibus; ut ex titulis praenotatis facile lector intelligeret et inveniret loca ab ipsis illustrata. Ex his plane liquet genera illa diversa capitulationum, quae in fronte SS. Bibliorum manuscriptorum leguntur, vetustissima esse, ac tempore Constantini Magni a multis jam fuisse usurpata, dum libros Evangeliorum describerent. Unde vera esse comprobantur, quae de hocce argumento scribebat Cassiodorus lib. de Institut. divin. Litter. cap. 1, ubi ait titulos in libris sacris a majoribus nostris ordine currente fuisse descriptos: Majores nostros vocans Ecclesiasticos auctores, qui aliquot saeculis ante ejus aetatem in Ecclesia Christi celebres fuerunt.
 
 
-[0064B] {#pl.12.0064b}
+[64B] {#pl.12.64b}
 II. Tanta autem fuit usus ac vetustatis consuetudo, ut, abrogata veteri translatione Latina, retinerentur tamen indices titulorum et capitulorum antiquorum in nova Hieronymi Scripturarum editione. De capitulis seu titulis veteris instrumenti voluminibus adfixis, satis abunde disputatum est in prolegomenis nostris ad frontem divinae Bibliothecae S. Hieronymi appositis: hic de titulis praenotatis initio Evangelii secundum Matthaeum breviter disserere mihi tantum incumbit. Quod ut facilius, quantum res exigit, exequamur, meminisse debet lector studiosus Hieronymum, nullam in Evangelico textu a se edito divisionem agnoscere, praeter eam, quae in canonibus Eusebianis observata est. Quare alienae ac spuriae censendae erunt in versione Hieronymiana quaecumque capitulorum distinctiones et periochae, quae non consentiunt canonum Eusebianorum distinctionibus. Illis vero distinctionibus Euseb. titulorum antiquorum a nobis editorum nullum genus convenire perspeximus: non primum, quod per viginti et octo sectiones totum Matthaei partitur contextum; non secundum, in quo sunt tantummodo capitula octoginta septem vel octo; non denique tertium, etsi in eo numerentur sectiones septemdecim supra centum: quia Hieronymus Eusebium Caesariensem secutus dispares habet numeros, dispares ab antiquis interpretibus Sacri contextus divisiones. Nam quod illi in 28, aut 88, aut 117, capitula dispartiti sunt, hic cum Eusebio in 355 canones sectum esse voluit, omni erroris confusione sublata ex distinctione hujusmodi canonum.
 
 
-[0064D] {#pl.12.0064d}
+[64D] {#pl.12.64d}
 At ut exploratum ratumque sit apud omnes eruditos, capitula a nobis jam edita ad frontem Evangelii secundum Matthaeum mutuata esse et conservata in versione Hieronymi ab alia antiquiore, quam Italam dicimus, unum tantum monuisse sufficiat; nempe, nihil interdum legi in translationis Hieronymianae contextu quod respondeat capitulis praenotatis. Capitulum v. g. XX, in primo indice, et in tertio 75, scriptum est de primis accubitis, seu accubitibus coenae; frustra vero in textu Evangelico Hieronymi requiras apud Matthaeum, quod dicitur de primis illis accubitis in coena; cum haec parabola scripta sit et referatur a solo Luca. Unde evidens exsurgit argumentum, capitula jam dicta propria fuisse antiquae Vulgatae, et Italicae versioni, quae in Matthaeo nonnulla retinebat ex aliis Evangeliis, ac praecipue parabolam invitati ad coenam, cujus hic sumptum est a nobis exemplum. Conferat qui voluerit Hieronymianum Matthaei contextum cum capitulis a nobis editis, statim multa loca deprehendet, quae inter se minime consentiant; quae tamen consentiunt cum Italicae versionis contextu. Nec mirum quod illi perfecte conveniant, quia ex ea, et ad eam translationem adornati sunt indices horum capitulorum, de quibus sermo noster est.
 
 
-[0065A] {#pl.12.0065a}
+[65A] {#pl.12.65a}
 III. Jam capitula isthaec, etsi aliena a Versione Hieronymi, nec ejus respectu genuina esse definitum sit, ea tamen aut aspernanda, aut abjicienda minime censeo; non uno enim modo juvare possunt ad perfectam antiquae Vulgatae Latinae cognitionem. Unde accidit ut hisce capitulis ignotis apud eruditos homines, quemlibet ipsi errorem sequerentur, de additamentis veteris translationis Latinae disputantes. Quid vero habeant utilitatis indices illi capitulorum ad dirimendas hujusmodi doctorum virorum lites, ex uno capitulo in exemplum adducto facile planum fiet. Ambiguum et controversum est apud nonnullos hujus aevi scriptores, an in veteri Vulgata sancti Matthaei cap. 20, legeretur additamentum quoddam ab Evangelio S. Lucae mutuatum. Asserunt quidem illi; negant vero alii. Sed ne diutius lis sub judice sit, consulant triplicem indicem capitulorum a nobis editorum; et prior, tertiusque index statim renuntiabit in plurimis antiquae Vulgatae exemplaribus positum fuisse assumentum praedictum; ex secunda autem serie titulorum liquide demonstratur non omnes ubique codices sacros sancti Matthaei admixtum habuisse contextum translata in eum quadam sancti Lucae parabola de non expetendis locis eminentioribus in coena. In primo igitur indice sic se habet Brevis XX: De primis novissimis futuris. Parabola operariorum in vineam conductorum. De petitione filiorum Zebedaei: Et de primis accubilibus coenae. In tertio indice, sub numero 75, haec leguntur: Et de primis accubitis coenae. Quae profecto non essent, nisi in aliquot exemplaribus antiquae Vulgatae parabola Lucae de invitatis ad nuptias tanquam vera pars contextus sacri hoc Matthaei loco scripta legeretur. Aliquot tantum exemplaria dico habuisse illud assumentum; quia certum exstat ex serie secunda capitulationum idem abfuisse in aliis Italae versionis codicibus. Nam capitulatio LVIII hujus parabolae adscititiae non meminit, De filiis Zebedaei; et de minimo majores fieri. Verum quid in his recensendis diutius immoror, cum plusquam satis de eodem argumento in notis nostris prolixioribus Gallico idiomate scriptis disputaverim.
 
 
-[0065D] {#pl.12.0065d}
+[65D] {#pl.12.65d}
 De eadem vero utilitate capitulorum libris sacris praefixorum disserebat eruditus presbyter Carus praefatione in suam veterum titulorum collectionem. Porro, inquit, quantum commodi Lectori ipsi accidet, si divinorum Librorum percurrerit titulos hosce quibus (ut cum Cassiodoro loquar) sacer textus quodam nobis compendio panditur: iisque in principiis librorum de universa serie lectionis impressis, utiliter admonitus, salubriter reddatur attentus, et facile unamquamque rem dum quaerit, inveniat, quam sibi cognoscit breviter indicatam. Accedunt et aliae haud exigui momenti utilitates: nam nostris his titulis sive capitulis ad vetustiorem illam Latinam ex LXX Interpretibus editionem ex parte confectis, et editionis ejusdem (cujus nullum hodie integrum superest Latinum exemplum) fragmenta saltem reparantur: et brevibus veluti commentariolis manuducimur in prophetis maxime ad sensum Scripturae altiorem: dum solo quasi digiti nutu pulchre monemur ubi Christum, Ecclesiam, Sacramentaque novae Legis sub typico aliquo velamine requiramus.
 
 ### CAPUT III. DE UTILITATE EDITIONIS ANTIQUAE VULGATAE, ET DE VETUSTATE AC PRAESTANTIA NOSTRORUM MSS. CODICUM.
 
 
-[0066B] {#pl.12.0066b}
+[66B] {#pl.12.66b}
 CAPUT III. DE UTILITATE EDITIONIS ANTIQUAE VULGATAE, ET DE VETUSTATE AC PRAESTANTIA NOSTRORUM MSS. CODICUM.
 I. Juvat ad intellectum Scripturae; ad recitata a Patribus testimonia comprobanda; et ad manifestandam fidem Ecclesiae veteris. II. Ante octingentos aut nongentos annos scripti codices nostri; et in Monasteriis insignioribus conservati.
 I. Utilem saepius esse interpretationem diversam ejusdem Scripturae docuit S. Augustinus de Doctrina Christiana lib. II, cap. 12. Etenim de multitudine Latinorum interpretum, postquam monuit lectorem, statim ista subjungit: Quae quidem res plus adjuvit intelligentiam, quam impedivit, si modo legentes non sint negligentes. Nam nonnullas obscuriores sententias plurium codicum saepe manifestavit inspectio, sicut illud Isaiae prophetae unus interpres ait: Et domesticos seminis tui ne despexeris (Is. LVIII, 7) : alius autem ait: Et carnem tuam ne despexeris: Uterque sibimet invicem adtestatus est. Namque alter ex altero exponitur; quia et caro posset accipi proprie, ut, corpus suum quisque ne despiceret, se putaret admonitum; et domestici seminis translate, Christiani possent intelligi, ex eodem verbi semine nobiscum spiritaliter nati: nunc autem collato interpretum sensu, probabilior occurrit sententia proprie de consanguineis non despiciendis esse praeceptum, quoniam domesticos seminis, cum ad carnem retuleris, consanguinei potissimum occurrunt, etc. Quod una Isaiae sententia demonstrat Augustinus, in promptu nobis est sexcentis ex Matthaei Itala versione exemplis evincere: quia quotquot sunt variantes in manuscriptis codicibus lectiones, tot fere inveniuntur expositiones contextus sacri: sicut illud Joannis Baptistae ad Judaeos: Et nolite dicere intra vos, Patrem habemus Abraham, obscurius positum in Vulgata hodierna, et in codice Corbeiensi veteris translationis, manifeste declaravit varians lectio San-Germanensis exemplaris: Et nolite praeferre vos, dicentes, Patrem habemus Abraham. Sensus itaque increpantis liquidus est, cum dicitur, nolite praeferre vos: nam illam tantum arrogantiam Judaeorum retundit Joannes, neutiquam genus ex Abraham deductum vituperans. Eamdem affert lucem huic sententiae Matthaei: Beati misericordes, quoniam ipsi misericordiam consequentur, codex San-Germanensis; ubi legimus: Beati misericordes, quoniam ipsis miserebitur Deus. Potest enim quis Vulgatae lectioni hunc tribuere intellectum, ut qui hominum sui similium laborum miseretur, ejus quoque in laboribus et aerumnis constituti misereantur caeteri homines. Sed alius interpres docet misericordem quemque id ex sua misericordia expectare posse, quod ejus sine dubio Deus tandem miserebitur. Obvia sunt cuique in nostra, Matthaei antiqua Vulgata similium variantium lectionum exempla innumera: quare nullum aliud inpraesentiarum adjiciemus.
 
 
-[0067B] {#pl.12.0067b}
+[67B] {#pl.12.67b}
 Multum etiam juvat editio nostra ad confirmanda recitata a. SS. Patribus Scripturae testimonia, quae saepius vitiosa fuisse nonnullorum criticorum perversa asserit contentio. Tales audivi dicentes, incuriosos esse priscos doctores ecclesiasticos, utpote qui memoriter Scripturarum verba recitantes, nunc addant, nunc auferant, nunc ordinem perversum in eis sequantur. Quasi nihil ipsorum interesset quibus verbis proferrentur oracula Christi, et prophetarum, modo sensui et intelligentiae recitatio non nocuerit. Sed istiusmodi suspicionibus reclamitant exemplaria Italicae versionis, ac religiosos fuisse Patres in citandis divinis Scripturis probe demonstrant. Cum igitur apud ipsos plurimas legeris sententias textui hodiernae Vulgatae minime consentientes, non statim erumpas in vocem, eorum titubare fidem; clamitans, quia quod tui codices habent, id saepissime non habebant Patrum exemplaria; vel potius tui non habent codices, quod illi legebant passim. Sic Leo Magnus, et ante eum Hilarius, et Ambrosius legunt: Et tu Bethleem Judaeae, non est minima inter principes Juda: ex te enim exiet Princeps, qui regat populum meum Israel. Legebat Lucifer Calaritanus: Et nolite praeferre vos, dicentes: Patrem habemus Abraham. Chromatius Aquileiensis: Beati estis, cum vos persequuntur, et exprobant, et dicunt omne malum adversum vos propter justitiam, mentientes. Denique Cyprianus, et alii: Ego tibi dico, quia tu es Petrus, et super istam petram aedificabo Ecclesiam meam, et portae inferorum non vincent eam, etc. Verum quid otiose, ista commemoramus, quando sufficienter a nobis alibi pertractata legantur. Consulat ergo curiosus lector annotationes nostras prolixas vernaculo sermone scriptas in versionem Italicam: et illico fateri cogetur summam esse utilitatem editionis Italae seu antiquae Vulgatae, ad vindicandam ab omni iniqua suspicione SS. Patrum fidem in recitandis Scripturae sententiis.
 
 
-[0067D] {#pl.12.0067d}
+[67D] {#pl.12.67d}
 Non mediocre istud emolumentum quoque nobis erit ex editione antiqua Latina, quod ex capitulis eidem praefixis, ac ex ipso contextu innotescat fides veteris Ecclesiae circa Eucharistiae Sacramentum. Neque vero dubitare fas est, et veram corporis Christi substantiam, et perfectam ejus oblationem in hoc mysterio fixam ratamque habuisse antiquos Patres ac fidelium plebes. Id enim non obscure indicavit capitulum 106 tertii indicis, quod his duobus verbis continetur, Oblatio ejus. Deinde in mss. codice Corbeiensi, post verba Christi: Hoc est corpus meum, addita sunt ista, quod pro vobis tradetur. Unde apparet, vetustiores Ecclesias, cum veram Oblationem, tum propriam Christi substantiam in sacramento altaris fuisse professas.
 
 
-[0068A] {#pl.12.0068a}
+[68A] {#pl.12.68a}
 II. Antiquitatem nunc et praestantiam codicum nostrorum Manuscriptorum brevi sermone perstringam; res namque isthaec potius oculis testibus, quam argumentis percipitur ac demonstratur. Et utinam quot sunt in orbe christiano docti expertique homines, tot essent inspectores exemplarium nostrorum. Fallor, nisi ubique gentium testes accederent antiquitatis, quam prae se ferunt praedicti codices. Nec miretur quis meam confidentiam, quia ex praejudiciis virorum doctorum ortum in me habuit. Unum, vel duos profero testes V. C. F. Desmares, et Stephanum imprimis Baluzium, cujus consiliis et amicitia tanto felicius utor, quanto sincerum magis in eo pectus semper expertus sum, omnique tempore in amicos promptissimum. Is ergo usu et volutatione innumerabilium mss. codicum locupletissimae bibliothecae Colbertinae subactus, Corbeiensem nostrum Matthaei codicem ante octingentos annos scriptum esse mihi concessit. Nec immerito, cum sit in antiquis membranis exaratus litteris Saxonicis, vel Merovingicis: mixtam enim habet elementorum formam. De San-Germanensi exemplari eleganter descripto, vetustoque charactere, idem fuit judicium apud multos studiosos homines, in rebus sacris, ac in veteribus monumentis curiosos; quorum alloquiis, et familiaritate cohonestatus, videndos ipsis ac scrutandos non raro exhibui codices manuscriptos Italicae versionis. Sodales meos ac compresbyteros taceo monachos, quamvis nonnulli ex eis, nemine reclamante, consultissimi habeantur in hoc eruditionis genere. Sed nullus a seipso, aut a suis testimonium accipere solitus est. Demum, ut uno verbo absolvam, praesto sunt manuscripti nostri omnibus repraesentandi curiosis, qui de eorum probata vetustate dubitare voluerint.
 
 
-[0068C] {#pl.12.0068c}
+[68C] {#pl.12.68c}
 Dixi conservatos fuisse codices nostros perantiquos Italae versionis in monasteriis insignioribus. Quod ita esse nullus inficias ierit, qui historiae ecclesiasticae ac monasticae mediocriter sit peritus. Priorem enim codicem ms. celebre monasterium antiquae Corbeiae in Francia servavit integrum et immaculatum. Alterum superstitem nobis tribuit monasterii hujus sancti Germani a Pratis bibliotheca vetustissima. Ambo hodie adservantur in eadem bibliotheca, Corbeiensis sub numerica nota 21, San-Germanensis autem sub numero 15, sed de codicibus manuscriptis hactenus.
 
 
-[0068D] {#pl.12.0068d}
+[68D] {#pl.12.68d}
 Caeterum moneo lectorem, me nonnulla supplevisse in margine paginarum, quae vel incuria librariorum, vel interpretum imperitia male posita, aut omissa sunt. Multa correxi in secundo indice capitulorum, quia plurimis soloecismis foeditatem sui publice legentibus praebebat. In tertio indice numeros apposui vulgares ad distinctionem cujusque capituli. His ergo fruere benevolus, et aequi bonique consule primam Italicae versionis editionem; in qua timeo, ne mihi multa exciderint propter scriptionem totius fere operis properatam. At cum plerique eruditorum vehementer impellentium ad finem editionis in causa sint, cur properato opus esset, veniam ipsi tribuant lapso, et inculto sermoni, quem limare mihi non licuit.

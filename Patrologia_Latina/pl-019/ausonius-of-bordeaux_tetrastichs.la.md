@@ -1,25 +1,24 @@
 ---
-id: pl.019.2885
-sigla: pl.19.tetrastichs
+id: pl.019.2885.la
+work: pl.019.2885
 title: "Tetrastichs"
-work: "Tetrastichs"
 creator: "Ausonius of Bordeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 19"
-columns: "19–0868D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 19"
+columns: "19–868D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2885.xml)"
 status: current
-anchors: "sigla.reference — {#pl.19.colN}"
+anchors: "migne-column — {#pl.19.colN}"
 ---
 
 # Tetrastichs
 
 **Author**: Ausonius of Bordeaux  
 **Series**: PL 19  
-**Columns**: 19–0868D  
-
+**Columns**: 19–868D  
 [19] {#pl.19.19}
 Tetrasticha
 TETRASTICHA. A Julio Caesare usque ad tempora sua.
@@ -28,21 +27,21 @@ Nunc et praedictos, et regni sorte sequentes Expediam, series quos tenet imperii
 ### I. Julius Caesar.
 
 
-[0865D] {#pl.19.0865d}
+[865D] {#pl.19.865d}
 I. Julius Caesar.
 Imperium, binis fuerat solemne quod olim Consulibus, Caesar Julius obtinuit. Sed breve jus regni, sola trieteride gestum, Perculit armatae factio saeva togae.
 
 ### II. Octavianus Augustus.
 
 
-[0866D] {#pl.19.0866d}
+[866D] {#pl.19.866d}
 II. Octavianus Augustus.
 Ultor, successorque dehinc Octavius, idem Caesar: at Augusti nomine nobilior; Longaeva, et numquam dubiis violata potestas, In terris positum credidit esse deum.
 
 ### III. Tiberius Nero.
 
 
-[0867A] {#pl.19.0867a}
+[867A] {#pl.19.867a}
 III. Tiberius Nero.
 Praenomen Tiberi nactus Nero prima juventae Tempora laudato gessit in imperio. Frustra dehinc solo Caprearum clausus in antro, Quae prodit vitiis, credit operta locis.
 
@@ -57,7 +56,7 @@ Claudius irrisae privato in tempore vitae, In regno specimen prodidit ingenii. L
 ### VI. Nero.
 
 
-[0867B] {#pl.19.0867b}
+[867B] {#pl.19.867b}
 VI. Nero.
 Aeneadum generis qui sextus et ultimus haeres, Polluit, et clausit Julia sacra Nero. Nomina quot pietas, tot habet quoque crimina vitae. Disce ex Tranquillo: me meminisse piget.
 
@@ -72,7 +71,7 @@ Aemula polluto gesturus sceptra Neroni, Obruitur celeri raptus Otho exitio. Fine
 ### IX. Aulus Vitellius.
 
 
-[0867C] {#pl.19.0867c}
+[867C] {#pl.19.867c}
 IX. Aulus Vitellius.
 Vitae sors foeda tibi, nec digna, Vitelli, Qui fieres Caesar. Sic sibi fata placent. Umbra tamen brevis imperii: quia praemia regni Saepe indignus adit, non nisi dignus habet.
 
@@ -87,7 +86,7 @@ Felix imperio, felix brevitate regendi, Exspers civilis sanguinis, orbis amor; U
 ### XII. Domitianus.
 
 
-[0867D] {#pl.19.0867d}
+[867D] {#pl.19.867d}
 XII. Domitianus.
 Hactenus edideras dominos gens Flavia justos. Cur duo quae dederant, tertius eripuit? Vix tanti est habuisse illos, quia dona bonorum Sunt brevia. Aeternum, quae nocuere, dolent.
 
@@ -98,7 +97,7 @@ Proximus exstincto moderatur sceptra tyranno Nerva senex, princeps nomine, mente
 ### XIV. Trajanus.
 
 
-[0868A] {#pl.19.0868a}
+[868A] {#pl.19.868a}
 XIV. Trajanus.
 Aggreditur regimen viridi Trajanus in aevo, Belli laude prior, caetera patris habens. Hic quoque prole carens, sociat sibi sorte legendi, Quem fateare bonum, diffiteare parem.
 
@@ -113,7 +112,7 @@ Antoninus abhinc regimen capit: ille vocatu Consultisque PIUS, nomen habens meri
 ### XVII. Marcus Antoninus.
 
 
-[0868B] {#pl.19.0868b}
+[868B] {#pl.19.868b}
 XVII. Marcus Antoninus.
 Post Marco tutela datur; qui scita Platonis Flexit ad imperium, patre PIO melior. Successore suo moriens, sed principe pravo, Hoc solo patriae, quod genuit, nocuit.
 
@@ -128,7 +127,7 @@ Helvi, judicio et consulto lecte senatus, Princeps decretis prodite, non studiis
 ### XX. Didius Julianus.
 
 
-[0868C] {#pl.19.0868c}
+[868C] {#pl.19.868c}
 XX. Didius Julianus.
 Dii bene, quod spoliis Didius non gaudet opimis: Et cito perjuro praemia adempta seni. Tuque, Severe pater, titulum ne horresce novantis. Non rapit imperium vis tua, sed recipit.
 
@@ -143,7 +142,7 @@ Dissimilis virtute patri, et multo magis illi, Cujus adoptivo nomine te perhibes
 ### XXIII. Opilius Macrinus.
 
 
-[0868D] {#pl.19.0868d}
+[868D] {#pl.19.868d}
 XXIII. Opilius Macrinus.
 Principis hic custos, sumptum pro Caesare ferrum Vertit in auctorum caede Macrinus iners. Mox cum prole ruit. Gravibus pulsare querelis Cesset perfidiam. Quae patitur, meruit.
 

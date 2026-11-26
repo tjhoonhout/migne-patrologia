@@ -1,17 +1,17 @@
 ---
-id: pl.066.5285
-sigla: pl.66.prolegomena
+id: pl.066.5285.la
+work: pl.066.5285
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Pope Gregory I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 66"
+authority-type: father
+edition: "PL 66"
 columns: "66"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5285.xml)"
 status: current
-anchors: "sigla.reference — {#pl.66.colN}"
+anchors: "migne-column — {#pl.66.colN}"
 ---
 
 # Prolegomena
@@ -19,83 +19,82 @@ anchors: "sigla.reference — {#pl.66.colN}"
 **Author**: Pope Gregory I  
 **Series**: PL 66  
 **Columns**: 66  
-
 [66] {#pl.66.66}
 Prolegomena
 PROLEGOMENA. Vita S. Benedicti(Ex libro II Dialogorum S. Gregorii Magni excerpta) .
 Ἀνήρ τις ὑπῆρχε, τῆ πολιτεία μὲν εὐλαβέστατος, χάριτι δὲ Θεοῦ κεκοσμημένος, τοὔνομα Βενέδικτος· ἲς ἐκ παιδόθεν τῆ τῆς καρδίας καθαρότητι ἐλαμπρύνετο, καὶ τῆ τοῦ σώματος ἁγνεία κεκαλλώπιστο, ἐν οὐδενὶ θελήματι σαρκικῶ τὸ παράπαν τὴν ψυχὴν καθυποτάξας· ἀλλ ἔτι ἔφηβος ὢν, καὶ 2 σφριγῶν τῶ σώματι ὅπερ ἡδυπαθῶς δρᾶσαι ὴδύνατο, ἑκουσίως ἐβδελύξατο, καὶ λοιπὸν ὡς ξηρὸν τοῦτον τὸν κόσμον μετὰ τοῦ ἄνθους αὐτοῦ ἐλογίζετο. Ὅστις δίκην ἑωσφόρου ἀστέρος ἐκ τῆς Νουρσίας χώρας, τῆ τῶν Ῥωμαίων χώρα ἀνέτειλε· τῆ δὲ τῶν ἐλευθερικῶν γραμμάτων διδαχῆ παραδοθεὶς ὑπῆρχεν. Ἀλλ ἐν τούτοις πολλοὺς ἀπιέναι διὰ τὰ φθαρτὰ πάθη κατανοήσας, ἐκεῖνον ὃν ἔθετο πόδα ἐν τῆ τῶν μαθημάτων διατρίβῆ, εὐσεβεῖ λογισμῶ τοῦτον ἀνθείλκυσεν· ἵνα μὴ εἰς 3 ἀνήκεστον κρημνὸν ὅλως 4 καταπέσειε. Βδελυξάμενος τοίνυν τῶν γραμμάτων τὴν διδαχὴν, καταλείψας τε τὸν οἶκον καὶ τὰ πατρῶα αὐτοῦ πράγματα, μόνω Θεῶ ἀρέσαι ἐπιθυμήσας, τοῦ ἁγίου καὶ μονήρους βίου τὸ σχῆμα ἐπεπόθησεν. Ἀπέστη τοίνυν τῆς τῶν γραμμάτων παιδεύσεως, γινώσκων ὡς μὴ γινώσκων, καὶ σοφὸς ὡς ἄσοφος. Τούτου τοῦ σεβασμίου πατρὸς τὰ κατὰ Θεὸν κατορθώματα, ἐγὼ μὲν σαρκικοῖς ὀφθαλμοῖς οὐ τεθέαμαι, ἀλλ ἅπερ ἀκήκοα παρὰ τεσσάρων αὐτοῦ τὸν ἀριθμὸν μαθητῶν διηγουμένων, ταῦτα ἐρῶ· Κωνσταντίνου λέγω δὴ εὐλαβεστάτου πάνυ ἀνδρὸς, ὅστις αὐτοῦ τὴν ποιμαντικὴν ἡγεμονίαν διεδέξατο· Βαλεντίνου, τοῦ πολλοῖς ἔτεσι 5 τὴν ἐν Λατεράνη εὐαγεστάτην μονὴν διϊθύναντος· Συμπλικίου, τοῦ τὴν αὐτοῦ συνοδίαν μετέπειτα κατὰ διαδοχὴν 6 τρίτον ποιμάναντος· Ὁνωράτου, τοῦ νυνὶ τοῦ κελλίου αὐτοῦ ἐν ὧ πρότερον διῆγε, προεστῶτος.
 
 
-[0125B] {#pl.66.0125b}
+[125B] {#pl.66.125b}
 Fuit vir vitae venerabilis, gratia Benedictus et nomine, ab ipso suae pueritiae tempore cor gerens senile. 7 Aetatem quippe moribus transiens, nulli animum voluptati dedit: sed dum in hac terra adhuc esset, quo temporaliter libere uti potuisset, despexit jam quasi aridum mundum cum flore. Qui liberiori genere ex provincia Nursiae 8 exortus, Romae liberalibus litterarum studiis traditus fuerat. Sed cum in eis multos ire per abrupta vitiorum cerneret, eum quem quasi in ingressu mundi posuerat, retraxit pedem: ne si quid de scientia ejus attingeret, ipse quoque postmodum in immane praecipitium totus iret. Despectis itaque litterarum studiis, relicta domo rebusque patris, soli Deo placere desiderans, sanctae conversationis habitum quaesivit. Recessit igitur scienter nescius, et sapienter indoctus. Hujus ego omnia gesta non didici, sed pauca quae narro, quatuor discipulis illius referentibus agnovi: Constantino 9 scilicet reverentissimo valde viro, qui ei in monasterii regimine successit; Valentiniano 10 quoque, qui annis multis Lateranensi monasterio praefuit; Symplicio, qui congregationem illius post eum tertius rexit; Honorato etiam, qui nunc adhuc cellae ejus, in qua prius conversatus fuerat, praeest.
 
 ### CAPUT PRIMUM.
 
 
-[0126B] {#pl.66.0126b}
+[126B] {#pl.66.126b}
 CAPUT PRIMUM.
 
 ### ΚΕ ΦΑΛ. Α'. Περὶ τοῦ κλασθέντος μαγιδίου, καὶ διὰ προσευχῆς τοῦ ἁγίου σώου γεγονότος.
 ΚΕ ΦΑΛ. Α'. Περὶ τοῦ κλασθέντος μαγιδίου, καὶ διὰ προσευχῆς τοῦ ἁγίου σώου γεγονότος.
 
 
-[0127] {#pl.66.0127}
+[127] {#pl.66.127}
 Οὗτος τοίνυν ὁ 11 πολὺς ἐν ἀρεταῖς διαλάμψας πατὴρ Βενέδικτος, ὡς ἤδη καταλείψας τὴν τοῦ βίου ματαιότητα, ἐπιθυμίαν θεάρεστον εἰσδέχεται τῆ ψυχῆ οἰκῆσαι τὴν ἔρημον· ἡ δὲ τούτου τροφὸς ἥτις αὒτὸν 12 θερμῶς ἢγάπα, μόνη τῶ ἱερῶ τούτῶ ἢκολούθησε νεανία. Ὁπόταν δὲ τὸν τόπον κατέλαβον, τὸν ἐπιχωρίως ὀνομαζόμενον 13 Ἐνφεῖδε, πολλοὶ εὐλαβέστατοι ἄνδρες, τῆ πρὸς αὐτὸν πνευματικῆ ἀγάπη ἑλκόμενοι, ἐκεῖσε παραγενόμενοι, ἐν τῶ τοῦ ἁγίου Πέτρου ναῶ σὺν αὐτῶ διέτριβον· 14 ἡ προλεχθεῖσα τοῦ ἀοιδίμου τούτου πατρὸς Βενεδίκτου τροφὸς ἐπὶ τὸ καθαρίσαι σῖτον ἐκ τῶν πόῥῤωθεν οἰκουσῶν γυναικῶν, ἐν χρήσει μαγίδιν [μαγίδιον] 15 ἢτήσατο· ὅπερ λαβοῦσα, ἐπάνω τῆς τραπέζης ἁπλῶς καὶ ὡς ἔτυχεν ἔθετο. Ὑπὸ τοῦ μισοκάλου οὖν δαίμονος ῥιφὲν ἐκλάσθη, καὶ εἰς μέρη δύο εὑρέθη διαχωρισθέν. Ὑποστρέψασα οὖν ἡ τοῦ ἁγίου τροφὸς, καὶ εὑροῦσα τὸ αὐτὸ μαγίδιν εἰς δύο διαιρεθὲν μέρη, σφοδροτάτως ἤρξατο κλαίειν, ὅτι τὸ ἐν χρήσει ληφθὲν παρ αὐτῆς σκεῦος κεκλασμένον ἑώρα. Βενέδικτος δὲ ὁ σπουδαιότατος καὶ Θεοῦ θεράπων, ἡνίκα τὴν ἑαυτοῦ τροφὸν κλαίουσαν ἐθεάσατο, τῶ πόνω καὶ τοῖς δάκρυσιν αὐτῆς συμπαθήσας, λαβὼν μεθ ἑαυτοῦ τὰ ἀμφότερα τοῦ κεκλασμένου μαγιδίου μέρη, ἑαυτὸν μετὰ δακρύων ἐν τῆ πρὸς Θεὸν δεήσει ὑπέστρωσεν. Ὅστις ἀπὸ τῆς εὐχῆς ἀναστὰς, πλησίον ἑαυτοῦ τὸ σκεῦος κείμενον, ἀκέραιον εὗρεν, ὥστε μηδὲ ἴχνος ἐν αὐτῶ τοῦ κλάσματος εὑρεθῆναι· εὐθέως δὲ τὴν τροφὸν αὐτοῦ παρακλητικοῖς τε καὶ παραινετικοῖς λόγοις ἐπαλείψας, τοῦ μὴ ἀθυμεῖν ἐν ταῖς συμβαινούσαις συμφοραῖς, 16 ἀκέραιον αὐτῆ τὸ μαγίδιν ἀποδέδωκεν, ὅπερ κεκλασμένον ἦν λαβὼν. Τοῦτο τὸ ἐξαίσιον θαῦμα ἐν τῶ αὐτῶ τόπω πᾶσιν ἐγένετο γνώριμον· ὥστε οἱ τοῦ τόπου ἐκείνου οἰκήτορες ἐν τῆ εἰσόδω τῆς αὐτόθι ἐκκλησίας τὸ ῥηθὲν μαγίδιν ἐκρέμασαν, πρὸς τὸ θεαθῆναι ὑπὸ πάντων τῶν εἰσιόντων καὶ ἐξιόντων ἐς δόξαν μὲν Θεοῦ, ἔπαινον δὲ τοῦ γνησίου αὐτοῦ δούλου Βενεδίκτου, καὶ τοῦ γνωσθῆναι πᾶσι τὴν ἐν αὐτῶ οἰκοῦσαν ἐκ νεαρᾶς ἡλικίας θείαν χάριν. Ὅπερ σκεῦος πολλοῖς ἔτεσιν ἐν αὐτῆ τῆ εἰσόδω τοῦ σεβασμίου ναοῦ κρεμάμενον διήρκεσεν· ὥστε καὶ μέχρι τῆς τῶν 17 Λογγοβάρδων ἐλεύσεως ὑπὸ πάντων ἐθεωρεῖτο. Ἀλλ ὁ φιλόθεός τε καὶ μισόδοξος Βενέδικτος, πλειὸνως τοῖς σωματικοῖς ἑαυτὸν ἐπεδίδου κόποις, βέλτιον εἶναι λογισάμενος τούτοις ἐντρυφᾶν, ἤπερ τοῖς ἀνθρωπίνοις ἐπαίνοις ἐπαίρεσθαι. Ε ἶτα τὴν ἰδίαν λάθρα καταλιπὼν τροφὸν, ἐν τοῖς τῆς ἐρημίας τόποις σχολάζειν ἡρετίσατο· καὶ καταλαβὼν [ F. κατέλαβεν] τόπον τινὰ, ὃν ἐπιχωρίως ὀνομάζουσιΛάκκον, ὃς ἀπὸ τεσσαράκοντα μιλίων τῆς τῶν Ῥωμαίων διάκειται πόλεως, ἐν ὧ πληθὺς ὑδάτων ἀναβλύζειν εἴωθεν, ἐξ οὗπερ λάκκου ἡ τῶν ὑδάτων πληθὺς εἰς διεξόδους ῥυάκων ἀποφέρεται. Ἐν δὲ τῶ πορεύεσθαι 18 τὸν τοῦ Θεοῦ ἄνθρωπον, μοναχός τις, Ῥωμανὸς τῶ ὀνόματι τοῦτον πορευόμενον θεασάμενος, καὶ ἐν ὧ τόπω ἀπείη 19 καταμαθὼν, καὶ τὴν ἐπιθυμίαν αὐτοῦ ἐγνωκὼς, τὸ μὲν μυστήριον ἐν αὐτῶ ἐφύλαξε, βοήθειαν δὲ καὶ 20 συνδρομὴν παρέσχεν αὐτῶ, ἐν οἷς ἂν ἡ χρεία ἀπήτει. Ἀμφιάσας 21 αὐτὸν καὶ τὸ τῶν μοναχῶν ἅγιον σχῆμα, καὶ κατὰ τὸ δυνατὸν διηκόνει αὐτῶ ἐν ταῖς σωματικαῖς χρείαις. Ὁ δὲ θεόφρων οὗτος ἀνὴρ, ἐν τῶ αὐτῶ τόπω ἐν στενοτάτω σπηλαίω ἑαυτὸν καθεῖρξε, καὶ ἐν τρισὶ χρόνοις, πλὴν Ῥωμανοῦ τοῦ μοναχοῦ, τοῖς ἀνθρώποις ἄγνωστος παντελῶς ὑπῆρχεν· ὅστις Ῥωμανὸς, οὐ μήκοθεν ἐν μοναστηρίω ὑπὸ τὸν τοῦ Ἀδεωδάτου 22 πατρὸς κανόνα διῆγεν. Ἀλλ εὐσεβῶς ὁ αὐτὸς τοῦ οἰκείου ἀββᾶ τὴν ὄψιν ὑπέκλεπτε, τῆ ὤρα τῆς ἑστιάσεως, καὶ διὰ ῥητῶν τινων ἡμερῶν τῶ τοῦ Θεοῦ ἀνθρώπω Βενεδίκτω ἄρτον ἐκόμιζεν· ἐκ δὲ τοῦ μοναστηρίου Ῥωμανοῦ ὁδὸς 23 οὐχ ὑπῆρχε φέρουσα ἐν τῶ τοῦ ὁσίου σπηλαίω, διότι ὑψηλότατος ὑπὲρ ἄνωθεν κρημνὸς ὑπῆρχεν, ἀλλ ἐκ τοῦ αὐτοῦ κρημνοῦ ἐν μακροτάτω σχοινίω ὁ Ῥωμανὸς κατάγειν αὐτῶ τὸν ἄρτον εἴθιστο. Ἐν ὧ σχοινίω σεμνὸν 24 κώδωνα ἔθετο, δι αὐτοῦ σημαίνων τῶ ἁγίω τὴν αὐτοῦ παρουσίαν καὶ τὴν τοῦ ἄρτου ἐπαροχήν. Ἀλλ ὁ τῶν εὐσεβῶν ἐχθρὸς καὶ τῆς ἀρετῆς ἐπίβουλός τε καὶ βάσκανος δαίμων, τῶ μὲν Ῥωμανῶ διὰ τὴν τῆς ἀγάπης συμπαθῆ φιλοφροσύνην ἀντέκειτο, Βενεδίκτω δὲ τῶ σεβασμίω ἐφθόνει, διὰ τὴν τῆς χρείας ἔνδειαν, καὶ πρὸς Θεὸν εὐχάριστον γνώμην. Βουλόμενος οὖν ταύτην ἀμβλῦναι 25 , καὶ εἰς ῥαθυμίαν αὐτὸν ἀγαγεῖν, ἐν μιᾶ τῶν ἡμερῶν, ἐν ἧ κατὰ τὸ συνῆθες ὁ Ῥωμανὸς τὸν ἄρτον διὰ τοῦ εἰρημένου σχοινίου τῶ ὁσίω ἐπεδίδου, ὁ τῶν ψυχῶν ἡμῶν ἐχθρὸς, ῥίψας λίθον τὸν κώδωνα συνέτριψεν. Ὁ τιμιώτατος δὲ Ῥωμανὸς ταῖς πρεπούσαις κατὰ Θεὸν ἐπινοίαις, οὐκ ἀπέστη τῆς θεαρέστου ἐκείνης διακονίας. Ὅτε δὲ ηὐδόκησεν 26 ὁ παντοδύναμος Θεὸς τὸν μὲν Ῥωμανὸν τοῦ κόπου τῆς θεοφίλου ἐκείνης ὑπηρεσίας καταπαῦσαι, τὴν δὲ τοῦ μακαρίου πατρὸς Βενεδίκτου πολιτείαν εἰς πολλῶν ὠφέλειαν ἐπιδεῖξαι, μὴ συγχωρήσας ἐπὶ πολὺ τῶ μοδίω κρύπτεσθαι τὴν ἐξ αὐτοῦ 27 ἀπαστράπτουσαν τῶν θαυμάτων, θείαν χάριν, τοῦτον ὑπεράνω 28 τῆς λυχνίας ἔθετο, ὄπως λάμψη πᾶσι τοῖς οὗσιν ἐν τῶ οἴκω τοῦ Θεοῦ. Πρεσβυτέρω γάρ τινι μήκοθεν διάγοντι τοῦ σπηλαίου, ἐν ὧ ὁ ἀοίδιμος ἡσύχαζε Βενέδικτος, ἑτοιμασίαν ἑαυτῶ δαψιλῶν βρωμάτων πεποιηκότι, ἐν τῆ τοῦ ἁγίου πάσχα ἑορτῆ, δι ὀπτασίας ὁ κύριος ὀφθῆναι κατηξίωσε, λέγων· « Ἰδοὺ σὺ, πρεσβύτερε, ἐδεσμάτων πολυτέλειαν ἑαυτῶ ἑτοιμάζεις, ὁ δέ δοῦλός μου Βενέδικτος ὑπ ἐκείνω 29 τῶ σπηλαίω διὰ τὴν πρὸς ἐμὲ ἀγάπην λιμῶ συνέχεται. » Ὅστις παρευθὺ ἀναστὰς ἐν αὐτῆ τῆ 30 ἑορτῆ τοῦ ἁγίου πάσχα, μεθ ὧνπερ ἑαυτῶ ἧν πεποιηκὼς ἐδεσμάτων, ἐν τῶ σπηλαίω ἐπορεύθη, καὶ τὸν τοῦ Θεοῦ ἄνθρωπον ἐν τοῖς τῶν ὀρέων κρημνοῖς, ἐν ταῖς διορυγαῖς τῶν κοιλάδων, ἐν ταῖς ὀπαῖς τῆς γῆς γῆς ἐζήτει, ὃν ἐν τῶ σπηλαίω εὑρὼν ἢσπάσατο. Γενομένης δὲ εὐχῆς παρ, ἀμφοτέρων, εὐλογήσαντες τόν Θεὸν ἐκάθισαν, θείοις λόγοις τὰς ἑαυτῶν ἐκτρέφοντες ψυχάς. Ἀναστὰς οὖν ὁ πρεσβύτερος παρεκάλει τὸν ἄγιον, λέγων· « Δεῦρο, πάτερ, μεταλάβωμεν τροφῆς, ὅτι σήμερον πάσχα ἐστί. » Πρὸς ὃν ἀποκριθεὶς ὁ ἄνθρωπος τοῦ Θεοῦ, εἶπεν· « Οἷδα ὅτι πάσχα ἐστὶν, ὅτι θεωρῆσαί σε ἢξιώθην. » Ἢγνόει γὰρ ὁ ὄσιος, ὅτι ἀληθῶς τῆς ἀναστάσεως τοῦ κυρίου ἡμῶν Ἰησοῦ Κριστοῦ ἡ ἑορτὴ ὑπῆρχεν. Ὁ δὲ εὐλαβέστατος πφεσβύτερος πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον εἴπεν· « Ἐπ ἀληθείας, πάτερ, σήμερον τῆς ἀναστάσεως τοῦ κυρίου ἡμῶν ἡ ἡμέρα ἐστὶ, καὶ νηστεύειν σε οὐδαμῶς ἁρμόζει. Καὶ γὰρ ἐγὼ ἐπὶ τούτω πρὸς σὲ ὑπὸ τοῦ Θεοῦ ἐστάλην 31 ὅπως τῶν δωρεῶν αὐτοῦ ἀμφότεροι μεταλάβωμεν· « Ε ὐχαριστήσαντες οὖν τῶ Θεῶ, μετέσχον ἑκατεροι τροφῆς. Τελεσθείσης δὲ τῆς πνευματικῆς εὐφρασίας, καὶ τῆς τῶν γραφῶν ἐπωφελοῦς διαλέξεως, ἀσπασαμενος αὐτὸν ὁ πρεσβύτερος 32 , ἀνεχώρησε, δοξάζων τὸν Θεὸν ἐπὶ τῆ τοῦ δικαίου ἀκτημοσύνη.
 
 
-[0131] {#pl.66.0131}
+[131] {#pl.66.131}
 Ἐν αὐτῶisubgr; οὗν τῶ καιρῶ βοσκοί τινες τοῦτον ἐν τῶ σπηλαίω κρυπτόμενον ἑωρακότες, ἀμφιάσμασι δερματίνοις ἐνδεδυμένον, ἐδόκουν θηριον τι βλέπειν, καταλαβόμενοι δὲ αὐτὸν Θεοῦ δοῦλον ὑπαρχειν, τὴν ἑαυτῶν θηριώδη γνώμην ἀποβαλόντες. εἰς συμπάθειαν μετετράπησαν. Διέθεεν οὖν ἡ περὶ αὐτοῦ ἔνθεος φήμη ἐν τοῖς γειτνιάζουσι τόποις. Ὡς ἐκ τούτου λοιπὸν πλεῖστοι παρέβαλον 33 πρὸς αὐτὸν τὰς τοῦ σώματος χρείας ἐπιφερόμενοι· ὁ δὲ ὅσιος πατὴρ τοῖς πνευματικοῖς τούτους μαλλον διέτρεφε διδάγμασιν.
 
 ### CAPUT PRIMUM. De capisterii fracti reparatione
 
 
-[0131A] {#pl.66.0131a}
+[131A] {#pl.66.131a}
 CAPUT PRIMUM. De capisterii fracti reparatione
 
 
-[0128A] {#pl.66.0128a}
+[128A] {#pl.66.128a}
 Hic itaque cum jam relictis litterarum studiis petere deserta decrevisset, nutrix quae hunc arctius amabat, sola secuta est. Cumque ad locum venisset qui Enfide 34 dicitur, multisque honestioribus viris charitate se illic detinentibus, in beati Petri apostoli ecclesia demorarentur, praedicta nutrix illius ad purgandum triticum a vicinis mulieribus praestari sibi capisterium 35 petiit, quod super mensam incaute de relictum, casu accidente fractum est, sic ut in duabus partibus inveniretur divisum. Quod mox rediens nutrix illius, ut ita invenit, vehementissime flere coepit, quia vas quod praestitum acceperat, fractum vi debat. Benedictus autem religiosus et pius puer cum nutricem suam flere conspiceret, ejus dolori compassus, ablatis secum utrisque fracti capisterii partibus, sese cum lacrymis in orationem dedit: qui ab oratione surgens, ita juxta se vas sanum reperit ut in eo inveniri fracturae nulla vestigia potuissent Mox autem nutricem suam blande consolatus, et sanum capisterium reddidit, quod fractum tulerat Quae res in eodem loco a cunctis est agnita, atque in tanta admiratione habita, ut hoc ipsum capisterium ejus loci incolae in ecclesiae ingressu suspenderent: quatenus praesentes et secuturi omnes agnoscerent, Benedictus 36 puer conversationis gratiam a quanta perfectione coepisset, quod annis multis illic ante omnium oculos fuit, et usque ad haec Langobardorum tempora super fores ecclesiae pependit. Sed Benedictus plus appetens mala mundi perpeti 37 quam laudes, et plus pro Deo laboribus fatigari quam vitae hujus favoribus extolli, nutricem suam occulte fugiens, deserti loci secessum petiit cui Sublacus 38 vocabulum est, qui ab Romana urbe quadraginta fere millibus distans, frigidas atque perspicuas emanat aquas. Quae illic videlicet aquarum abundantia in extenso prius lacu colligitur, ad postremum vero in amnem 39 derivatur. Quo dum fugiens pergeret, monachus quidam Romanus 40 nomine, hunc euntem reperit, quo tenderet requisivit. Cujus cum desiderium cognovisset, et secretum tenuit, et adjutorium impendit, eique sanctae conversationis habitum tradidit, et in quantum licuit, ministravit. Vir autem Dei ad eumdem locum perveniens, in arctissimum specum se tradidit, et tribus annis, excepto Romano monacho, hominibus incognitus mansit: qui videlicet Romanus non longe in monasterio sub Adeodati 41 patris regula degebat. Sed pie ejusdem Patris sui oculis furabatur horas, et quem sibi ad manducandum subripere poterat, diebus certis Benedicto panem ferebat. Ad eumdem vero specum a Romani cella iter non erat, quia excelsa desuper rupes eminebat; sed ex eadem rupe in longissimo fune religatum Romanus deponere panem consueverat; in qua 42 etiam resti parvum tintinnabulum inseruit, ut ad sonum tintinnabuli vir Dei cognosceret quando sibi Romanus panem praeberet, quem exiens 43 acciperet. Sed antiquus hostis unius charitati invidens, et alterius refectioni, cum quadam die submitti panem conspiceret, jactavit lapidem, et tintinnabulum fregit. Romanus tamen modis congruentibus 44 ministrare non desiit. Cum vero jam Deus omnipotens et Romanum vellet a labore quiescere, et Benedicti vitam in exemplum hominibus demonstrare, ut posita supra candelabrum lucerna claresceret, quatenus omnibus qui in domo Dei sunt luceret, cuidam presbytero longius manenti, qui refectionem sibi in Paschali festivitate paraverat, per visum Dominus apparere dignatus est, dicens: Tu tibi delicias praeparas, et servus meus illo in loco fame cruciatur. Qui protinus surrexit, atque in ipsa solemnitate Paschali cum alimentis quae sibi paraverat, ad locum tetendit, et virum Dei per abrupta montium, per concava vallium, per defossa terrarum quaesivit, eumque latere in specu reperit. Cumque oratione facta, benedicentes Dominum omnipotentem consedissent, post dulcia vitae colloquia, is qui advenerat presbyter dixit: Surge, sumamus cibum, quia hodie Pascha est. Cui vir Dei respondit, dicens: Scio quia Pascha est, quia videre te merui. Longe quippe ab hominibus positus, quia die eodem Paschalis solemnitas esset ignorabat. Venerabilis autem presbyter rursus asseruit, dicens: Veraciter hodie Resurrectionis Dominicae Paschalis dies est; abstinere tibi minime congruit, quia et ego ad hoc missus sum, ut omnipotentis dona Dei pariter sumamus. Benedicentes igitur Dominum sumpserunt cibum. Expleta itaque refectione et colloquio, ad ecclesiam presbyter recessit.
 
 
-[0130C] {#pl.66.0130c}
+[130C] {#pl.66.130c}
 Eodem quoque tempore hunc in specu latitantem etiam pastores invenerunt: quem dum vestitum pellibus inter fruteta cernerent, aliquam bestiam esse crediderunt: sed cognoscentes Dei famulum, eorum multi ad pietatis gratiam a bestiali mente mutati sunt. Nomen itaque ejus per vicina loca innotuit cunctis: factumque est ut ex illo jam tempore a multis frequentari coepisset, qui cum ei cibum afferrent corporis, ab ejus ore in suo pectore alimenta referebant vitae.
 
 ### CAPUT II.
 
 
-[0132A] {#pl.66.0132a}
+[132A] {#pl.66.132a}
 CAPUT II.
 
 ### ΚΕ ΦΑΛ. Β' Περὶ τοῦ ἐπαναστάντος αὐτῶ σαρκικοῦ πολεμίου.
 ΚΕ ΦΑΛ. Β' Περὶ τοῦ ἐπαναστάντος αὐτῶ σαρκικοῦ πολεμίου.
 
 
-[0131B] {#pl.66.0131b}
+[131B] {#pl.66.131b}
 Ἐν μιᾶ οὖν τῶν ἡμερῶν ἡσυχάζοντι τῶ ἁγίω, ἰδοὺ ὁ πειραστὴς παραγέγονεν, ἐν σχήματι ὀρνέου μέλανος, ὅπερ ἐπιχωρίως 45 κόσσυφον προσαγορεύουσι, καὶ τῶ ἡγιασμένω αὐτοῦ προσώπω περιίπτασθαι ἤρξατο ἀναιδῶς, ὤστε δύνασθαι ταῖς χερσὶ κρατηθῆναι, εἰ ὅλως τοῦτο ὁ ἅγιος ἤθελεν. Ὁ δέ θεοφόρος οὗτος ἀνὴρ τὴν τοῦ ἐχθροῦ ἐνέδραν κατανοήσας, τῶ σημείω τοῦ ζωοποιοῦ σταυροῦ ἑαυτὸν καθοπλίσας, τὸν ἐν σχήματι ὀρνέου φανέντα αὐτῶ δαίμονα ἄφαντον πεποίηκε. Τοσοῦτος δὲ πειρασμὸς τῆς σαρκὸς ἐπετέθη τῶ ἁγίω ματὰ τὴν ζοφοειδοῦς ὁρνέου ἀναχώρησιν, οἷος οὐ πώποτε 46 τῶ ὁσίω ἐγεγόνει· γυναῖκα γάρ τινα ἤν ποτε ἑωρακὼς ἦν ἐν τῶ κοιρῶ τῆς νεότητος αὐτοῦ ὁ ἀπαθὴς οὗτος καὶ τίμιος ἀνὴρ, ταύτην ὁ τῆς πορνείας δαιμων σχηματίσας, τοῖς τοῦ δικαίου παρεστήσατο νοητοῖς ὀφθαλμοῖς· τοσαύτην δέ τῆς σαρκὸς πύρωσιν ἐν αὐτῶ ἀντικείμενος ἀνῆψεν, ὥ στε παρὰ βραχὺ σαλευθῆναι αὐτὸν ἀπὸ τῆς ψυχικῆς ἀκηδίας, καὶ ἐπὶ τὸν κόσμον παλινδρομῆσαι· ἀλλ ἢ τοῦ Θεοῦ σωτήριος χάρις τοῦτον ἐνισχύσασα, νικητἢν κατὰ τῶν παθῶν ἀνέδειξε. Τῶ γὰρ βελτιονι καὶ σώφρονι λογισμῶ ἑαυτὸν ῥυθμίσας, τῆς τοῦ ἐχθροῦ πανουργίας 47 περιεφρούρησεν. Ἀναβλέψας δὲ τοῖς ὀφθαλμοῖς αὐτοῦ, κνιδῶν τε καὶ ἀκανθῶν πλῆθος σύνέγγυς θεασάμενος, καὶ ἀπεκδυσάμενος τὸ ἱράτιον, γυμνὸν ἑαυτὸν ἐν τοῖς τῶν κνιδῶν καὶ ἀκανθῶν ὀξυτάτοις κέντροις ἔῤῥιψε, καὶ ἐπὶ πολλαῖς ὥραις ἐν αὐτοῖς κυλισθεὶς ἐγκαρτερῶν, καὶ ἅπαν τὸ ἑαυτοῦ σῶμα αἵμασι περιῤῥεόμενον βλέπων, γενναίως ὑπενέγκας τὰς τούτων ἀλγηδόνας, λυτρωθείς τε τοῦ τοιούτου θανατηφόρου λογισμοῦ, τῶ Θεῶ μεγάλω 48 διέμενεν εὐχαριστῶν· καὶ ἀπὸ τότε λοιπὸν, ἐν παντὶ τῶ τῆς ζωῆς αὐτοῦ χρόνω, ὁ ἐν σχήματι γυναίου φανεὶς αὐτῶ δαίμων τῆς πορνείας, οὐδαμῶς τούτω παρενοχλῆσαι ἐτόλμησς, καθὼε, αὐτὸς ὁ ἐν πειρασμοῖς ἀήττητος πατὴρ τοῖς ἑαυτοῦ μετέπειτα διηγήσατο μαθηταῖς. Πολλοὶ οὖν τὰ τοῦ κόσμου τερπνὰ καταλείψαντες πρὸς αὐτὸν παρέβαλον, οἰκοδομῆς χάριν πνευματικῆς, καὶ ἐδιδάσκοντο παρ αὐτοῦ ἀνδρεὶως ταῖς τῆς πονηρίας ποικίλαις δυνάμεσιν ἀντιτάττεσθαι. Ὅθεν διὸ Μωϋσέως κελευόμεθα, τοὺς Λεβίτας ἀπὸ πέμπτου καὶ εἰκοστοῦ τῆς οἰκείας ἡλικίας χρόνου, πρὸς τὴν ὑπηρεσίαν ἐγχειρίζεσθαι, ἀπὸ δέ πεντηκοστοῦ χρόνου, φυλακας τούτους τῶν σκευῶν εἷναι.
 
 
-[0133A] {#pl.66.0133a}
+[133A] {#pl.66.133a}
 ΠΕ ΤΡ. Ἐκ τῆς νυνὶ λεχθείσης μοι μαρτυρίας, θαυμαστή τις ἐπίγνωσίς μοι διαλάμπει, ἀλλὰ δυσωπῶ τοῦτό μοι σαφῶς ἑρμηνεῦσαι.
 ΓΡΗ ΓΟΡ. Δῆλον, Πέτρε, πᾶσι καθέστηκεν, ὡς ἐν τῆ νεότητι τῆς σαρκὸς ἡ τοῦ σώματος πύρωσις, καὶ ὁ βρασμὸς τῶν παθῶν τοῖς ἀνθρώποις ἐνοχλεῖν εἴωθεν· ἀπὸ δὲ χρόνου πεντηκοστοῦ ἡ φυσικῶς 49 προσοῦσα τῶ σώματι θέρμε συστέλλεται. Σκεύη δὲ ἱερὰ καὶ τῶ Θεῶ ἀνακείμενά εἰσι τῶν πιστῶν τὰ νοήματα. Οἱ δὲ ἐκλεκτοὶ, ἐφ ὅσον ἐν τῶ τῶν παθῶν κλύδωνι χειμάζονται, ὑπηρεσίαις καὶ κόποις σωματικοῖς 50 ἀναγκαῖον αὐτούς ἐστι διαμεῖναι. Ἡνίκα δὲ παλαιωθεῖσα τῶν παθῶν ἡ νεότης, καὶ εἰς τὸν γαλήνης λιμένα καταντήση, καὶ ἡ τοῦ σώματος ἀποδράση θέρμη, τότε φύλακες τῶν σκευῶν καθίστανται 51 , διότι ψυχῶν διδύσκαλοι γίνονται.
 
 
-[0133B] {#pl.66.0133b}
+[133B] {#pl.66.133b}
 ΠΕ ΤΡ. Ὁμολογῶ καὶ ἀρέσκομαι ἐπὶ τοῖς λεχθεῖσιν, ἀλλ αἰτῶ, ἵνα τῆς 52 προτεθείσης μαρτυρίας τὸ δυσερμήνευτον φανερώσης, καὶ περὶ τῆς ζωῆς τοῦ δικαίου τούτου, καὶ τῆς ἐνάρξεως τῆς αὐτοῦ πολιτείας τὴν διήγησιν ἡμῖν ποιήσασθαι.
 
 ### CAPUT II. De tentatione carnis superata.
 CAPUT II. De tentatione carnis superata.
 
 
-[0132A] {#pl.66.0132a}
+[132A] {#pl.66.132a.2}
 Quadam vero die dum solus esset, tentator adfuit. Nam nigra parvaque avis, quae 53 vulgo merula nominatur, circa ejus faciem volitare coepit, ejusque vultui importune 54 insistere, ita ut manu capi posset, si hanc vir sanctus tenere voluisset: sed signo crucis edito recessit avis. Tanta autem carnis tentatio ave eadem recedente secuta est, quantam vir sanctus nunquam fuerat expertus. Quamdam namque aliquando feminam viderat, quam malignus spiritus ante ejus mentis oculos reduxit: tantoque igne servi Dei animum in specie illius accendit, ut 55 se in ejus pectore amoris flamma vix caperet, et jam etiam pene deserere eremum voluptate victus deliberaret. Cum subito superna 56 gratia respectus ad semetipsum reversus est, atque urticarum et veprium juxta densa succrescere fruteta conspiciens, exutus indumento nudum se in illis spinarum aculeis et urticarum incendiis projecit: ibique diu volutatus, toto ex eis corpore vulneratus exiit, et per cutis vulnera eduxit a corpore vulnus mentis; quia voluptatem traxit in dolorem. Cumque bene poenaliter foris arderet, exstinxit quod intus illicite ardebat. Vicit itaque peccatum, quia mutavit incendium. Ex quo videlicet tempore, sicut post discipulis ipse perhibebat, ita in eo est tentatio voluptatis edomita, ut tale aliquid in se minime sentiret. Coeperunt postmodum multi jam mundum relinquere, atque ad ejus magisterium festinare. Liber quippe a tentationis vitio, jure jam factus est virtutum magister. Unde et per Moysen praecipitur (Num. VIII, 24 seq.) , ut levitae a viginti quinque annis et supra ministrare debeant: 57 ab anno vero quinquagesimo custodes vasorum fiant.
 
 
-[0134A] {#pl.66.0134a}
+[134A] {#pl.66.134a}
 Petrus. Jam quidem prolati testimonii mihi aliquantum intellectus interlucet: sed tamen hoc plenius 58 exponi postulo.
 Gregorius. Liquet, Petre, quod in juventute carnis tentatio ferveat, ab anno autem quinquagesimo calor corporis frigescat: vasa autem sacra sunt fidelium mentes. Electi ergo cum adhuc in tentatione sunt, subesse eos ac servire necesse est, et obsequiis laboribusque fatigari: cum vero jam mentis aetate tranquilla calor recesserit tentationis, custodes vasorum sunt, quia doctores animarum fiunt.
 
 
-[0134B] {#pl.66.0134b}
+[134B] {#pl.66.134b}
 Petr. Fateor, placet quod dicis: sed quia prolati testimonii claustra reserasti, quaeso ut de vita justi debeas ea quae sunt inchoata, percurrere.
 
 ### CAPUT III.
@@ -105,161 +104,161 @@ CAPUT III.
 ΚΕ ΦΑΛ Γ'.
 
 
-[0133C] {#pl.66.0133c}
+[133C] {#pl.66.133c}
 Περὶ τοῦ προσενεχθέντος αὐτῶ φαρμάκου ἐν ποτηρίω ὑελίνω.
 ΓΠΗ ΓΟΡ. Ἐκποδὼν ἤδη γεγονότος ἀπὸ τοῦ 59 ἁγίου τοῦ ῥηθέντος πειρασμοῦ, ὡς ἐξ ἀκανθῶν λυτρωθεὶς ὁ τοῦ Θεοῦ ἄνθρωπος, οὔτω διέμεινεν ἀταράχω λογισμω καὶ λοιπὸν ὑπὸ τῆς τοῦ ἁγίου πνεύματος χάριτος καλλιεργηθείσης αὐτοῦ τῆς καρδίας, εὐφορώτερον διδασκαλίας τὸν καρπὸν ἀπεδίδου, ὡς ἐκ τούτου ἐξάκουστον γενέσθαι πᾶσι τὴν περὶ αὐτοῦ ἀξιοθαύμαστον 60 φήμην. Ἦν δὲ μοναστήριον οὐ μακρὰν τοῦ σπηλαίου τοῦ ἐν ἁγίοις πατρὸς Βενεδίκτου, ἐν ὧ ὁ τῆς ἐκεῖσε συνοδίας ἐτελεύτησε προεστώς. Πάντες οὖν οἱ ἐκεῖσε ὄντες ἀδελφοὶ, ὁμοθυμαδὸν πρὸς τὸν μακάριον παραγενόμενοι, ἐλιπάρουν αὐτὸν, ὅπως γένηται αὐτοῖς πρὸς Θεὸν ὁδηγὸς καὶ ποιμήν. 61 Ὁ δὲ τὴν ἐκπαιδόθεν συνακμάσασαν αὐτῶ θεομίμητον ταπείνωσιν καταλεῖψαι μὴ ἀνασχόμενος, τὴν τοιαύτην αὐτῶν παράκλησιν ἀπεσείσατο, ἁμαρτωλὸν ἑαυτὸν λέγων καὶ ἀνάξιον, ἐπαγαγὼν καὶ τοῦτο· « Ὅτι τὰ ἐμὰ ἤθη οὐ συμφωνοῦσι τοῖς ἤθεσιν ὑμῶν. » Νικηθεὶς δὴ ὑπὸ τῆς συμπαθοῦς φιλαδελφίας, μόλις τῆ τούτων εἶξε παρακλήσει. Ἐν δὲ τῶ τὸν μακάριον ἐν τῆ αὐτῆ μονῆ ἐπαγρύπνως φυλάττειν τὴν τοῦ μοναστηρίου κατάστασιν, καὶ μὴ συγχωρεῖν αὐτοῖς τοῖς οἰκείοις θελήμασι φέρεσθαι, ὡς ἐθεάσαντο 62 τὴν τοῦ ὁσίου ἁγιότητά τε καὶ ἀκριβεστάτην ἄσκησιν μὴ συνάδουσαν τῆ ἑαυτῶν πονηρία, ἤρξαντο ἑαυτοῖς διαμάχεσθαι, καὶ μεταμελεῖσθαι, ὅτι τοιοῦτον ἑαυτοῖς ἀκριβέστατον καὶ ἀσκητικώτατον ἄνδρα ἡγούμενον ἐξητήσαντο· ἐκείνων μὲν οὖν ἡ στρεβλότης τῶ τοῦ μακαρίου διεμάχετο νόμω· τοῖς σκολιοῖς γὰρ ἤθεσι βδελυκτὴ ὑπάρχει ἡ τῶν δικαίων πολιτεία. Γνόντες οὖν οἱ στασιώδεις ἐκεῖνοι, ὅτι ἡ αὑτῶν φιλοτάραχος γνώμη κατὰ τὸ αὑτοῖς δοκοῦν οὐκ ἐτελέσθη, φάρμακόν τι θανάσιμον οἴνω συμμιξαντες, ἐν ποτηρίω τε ὑελίνω βαλόντες, ἀνακειμένω τῶ πατρὶ κατὰ τὸ σύνηθες ἐν τῆ τῆς ἑστιασέως ὥρα, τὸ τοιοῦτον θατατηφόρον 63 ποτὸν ἐπιδοῦναι τῶ ἁγίω ἐτόλμησαν· ὁ δὲ σημειοφόρος καὶ μέγας πατὴρ Βενέδικτος ἐκτείνας τὴν χεῖρα, τὸ σημεῖον τοῦ ζωοποιοῦ σταυροῦ πεποίηκε, καὶ παραυτίκα τὸ σκεῦος διαῤῥαγὲν πέπτωκεν ἐπὶ τῆς γῆς· οὕτω δὲ συνετρίβη, τῆ τοῦ τιμίου καὶ πανσέπτου 64 σταυροῦ δυνάμει, ὡς νομίζειν τοὺς θεασαμένους λίθω τὸ ὀλέθριον ἐκεῖνο συνθλασθῆαι ποτήριον. Ἔγνω οὖν ὁ τοῦ Θεοῦ ἄνθρωπος, ὅτι τὸ ποτὸν θανάσιμον ἦν, ὅπερ ὑπενέγκαι οὐκ ἢδυνήθη πεποιηκότος τοῦ ἁγίου τὸ σημεῖον τῆς ζωῆς ἡμῶν. Ε ὐθέως οὖν ἀναστὰς ἱλαρῶ τῶ προσώπω καὶ γαληνῶ τῶ λογισμῶ, προσκαλεσάμενος τοὺς ἀδελφοὺς εἶπε πρὸς αὐτοὺς· « Ἐλεήσοι ὑμᾶς, τέκνα, ὁ παντοδύναμος Θεός· διὰ τί ἐν ἐμοὶ ποιῆσαι ταῦτα ἢθελήσατε; οὐχὶ πρώην εἶπον ὑμῖν, ὅτι οἱ ὑμέτεροι τρόποι τοῖς ἐμοῖς ἤθεσιν οὐ συνέρχονται; ἀπέλθετε, καὶ κατὰ τὰ ἤθη ὑμῶν πατέρα ἑαυτοῖς ἐκζητήσατε· ἐγὼ γὰρ μεθ ὑμῶν εἶναι οὐ δύναμαι. » Τότε μετὰ πάσης προθυμίας ὁ ἅγιος τὸν τόπον κατέλαβεν ἔνθα τὸ πρὶν κατώκει, τὴν ἀρχῆθεν αὐτοῦ φίλην ἡσυχίαν ἀσπαζόμενος, καὶ ὑπὸ τοῦ ἐν ὑψηλοῖς κατοικοῦντος καὶ τὰ ταπεινὰ ἐφορῶντος Θεοῦ μόνου φρουρούμενος, καὶ ἑαυτῶ προσέχων, κατώκησε μεθ ἑαυτοῦ.
 
 
-[0135B] {#pl.66.0135b}
+[135B] {#pl.66.135b}
 ΠΕ ΤΡ. Ὀλίγον, θεόῤῥημον δέσποτα, ἀσαφὲς καθέστηκέ μοι τὸ εἰρημένον· τί γάρ ἐστι τὸ 65 Κατώκησε μέθ ἑαυτοῦ;
 ΓΡΗ Γ. Ἐφ ὅσον ὁ ἄγιος οὗτος ἀνὴρ τοὺς μεθ ἑαυτοῦ ἀδελφοὺς ὁμοψύχους τε καὶ ἓν πνέοντας μὴ εὑρηκὼς, ἀλλὰ καὶ τῆς πολιτείας αὑτοῦ μακρὰν ὄντας, καὶ μὴ βιαζομένους ἑαυτοὺς ἐν τῆ τοῦ Χριστοῦ ταπεινῆ ὁδῶ βαδίζειν, πολλάκις δὲ τῆς οὀκείας ἀμελήσαντας σωτηρίας αὐτοὺς ὁρῶν, λίαν ἐσπλαγχνίζετο ἐπ αὐτοὺς, καὶ ὑφ ἑαυτὸν σκέπειν 66 τε καὶ ποιμαίνειν ἔσπευδεν· ἡνίκα δὴ καθ ἑκάστην ὑπὲρ τῆς ἐκείνων διορθώσεως ἐκοπία, ἑώρα δὲ ἑαυτὸν τῆς πρὸς Θεὸν ἀναβάσεως ἐλαττούμενον, πλεονάκις ἑαυτὸν κατελίμπανεν, ἐκείνους δὲ οὐχ ηὕρισκεν 67 : ἐπεὶ ποσάκις διὰ κινήσεως λογισμῶν ἀπρεπῶν, ἔξωθεν ἡμῶν· ἑαυτῶν ἀπαγόμεθα, καὶ ἡμεῖς μὲν ἐσμεν, μεθ ἑαυτῶν δὲ οὐκ ἐσμέν· τὰ γὰρ καθ ἑαυτοὺς μὴ σκοποῦντες, εἰς ἕτερα περιφερόμεθα 68 . Καὶ γὰρ ἐκεῖνον ἔξω ἑαυτοῦ εἶναι λέγομεν, τὸν εἰς χώραν μακρὰν βαδίσαντα, καὶ τῆς οἰκείας οὐσίας τὸ μέρος καταφαγόντα, καὶ ἑνὶ τῶν ἐκεῖσε πολιτῶν προσκολληθέντα, χοίρους τε βοσκήσαντα, οὓς ἑώρα κεράτια ἐσθίοντας, ἑαυτὸν δὲ λιμῶ τηκόμενον· ὅστις ἤρξατο ἐν ἐαυτohtigr; διαλογίζεσθαι περὶ τῶν ἀγαθῶν, ὧνπερ ἀπώλεσε. Γέγραπται γὰρ περὶ αὐτοῦ, ὅτι « εἰς ἑαυτὸν ἐλθὼν, εἶπε, πόσοι μίσθιοι ἐν τῶ οἴκω τοῦ πατρός μου περισσεύουσιν ἄρτων; » Ε ἰ τοίνυν μεθ ἑαυτὸν [melius ἑαυτοῦ] ἦν, πῶς εἰς ἑαυτὸν ἐπανῆκεν 69 ; τοῦτον γοῦν τὸν τῆς εὐλογίας φερώνυμον πατέρα μεθ ἑαυτοῦ κατοικεῖν εἶπον, ὅτι ἐπαγρύπνω φυλακῆ ἑαυτὸν διαπαντὸς περιεσκόπει, τῶ τοῦ κτίστου ἀκοιμήτω ὀφθαλμῶ 70 ἑκάστοτε ἑαυτὸν θεώμενον ἐπιστάμενος· 71 καὶ τὰ οἰκεῖα ἑαυτοῦ ἐξετάζοντα κατὰ τὸν θεοπάτορα Δαυῒδ προφήτην, τὸν λέγοντα· « Προορώμην τὸν κύριον ἐνώπιόν μου διαπαντὸς, ὅτι ἐκ δεξιῶν μου ἐστὶν, ἵνα μὴ σαλευθῶ. »
 
 
-[0137A] {#pl.66.0137a}
+[137A] {#pl.66.137a}
 ΠΕ ΤΡ. Πῶς οὖν περὶ τοῦ μακαρίου Πέτρου γέγραπται τοῦ Ἀποστόλου, ὅτι ἐκ τοῦ δεσμωτηρίου διὰ τοῦ ἀγγέλου ἐξεβλήθη; ὅτι ἐν ἑαυτῶ γενόμενος, εἶπε· « Νῦν οἶδα ἀληθῶς, ὅτι ἐξαπέστειλε κύριος τὸν ἄγγελον αὑτοῦ, καὶ ἐρύσατο με ἐκ χειρὸς Ἡρώδου, καὶ πάσης τῆς προσδοκίας τοῦ λαοῦ τῶν Ἰουδαίων. »
 
 
-[0137B] {#pl.66.0137b}
+[137B] {#pl.66.137b}
 ΓΡΗ Γ. Δυσὶ τρόποις, Πέτρε, ἔξω ἡμῶν ἑαυτῶν ἀπαγόμεθα, ἢ διὰ τῶν ἐπισφαλῶν τε καὶ μοχθηρῶν διαλογισμῶν ὑφ ἑαυτῶν συμπίπτομεν, ἢ δι ἐπισκοπῆς τῆς θείας χάριτος ὑπὲρ ἄνω 72 ἑαυτῶν ἀνιστάμεθα. Ἐκεῖνος γοῦν ὁ τοὺς χώρους βοσκήσας, διὰ τῆς τοῦ οἰκείου νοὸς ἀμελείας τε καὶ ἀκαθαρσίας, ὑφ ἑαυτὸν ὑποπέπτωκεν· οὗτος δὲ ὁ ὑπὸ τοῦ ἀγγέλου λυθεὶς, καὶ ἐκ τῆς φυλακῆς ἐξελθὼν, τοῖς νοεροῖς ὑπ αὐτοῦ φωτισθεὶς ὀφθαλμοῖς ἡρπάγη ἐν ἐκστάσει, καὶ οὐκ ἔξω ἑαυτοῦ, ἀλλ ὑπὲρ ἄνω ἑαυτοῦ γέγονεν. Οἱ ἀμφότεροι τοίνυν εἰς ἑαυτοὺς ἐπανῆλθον· ἐκεὶνος μὲν ἐκ τῆς τῶν πονηρῶν ἔργων πλάνης ἀναστήσας, ἐν τῆ οἰκεία καρδία συνήγαγεν ἑαυτόν· οὗτος δἐ. διὰ τῆς τοῦ ἀγγέλου ὀπτασίας ἐν ἐκστάσει γενὸμενος εἰς τοῦτο ἐπανῆλθεν, εἰς ὅπερ τῆ ἐπιγνάσει τῆς φυσικῆς κοινωνίας τὸ πρότερον ὑπῆρχεν. Ὁ οὖν προωρισμένος ὑπὸ Θεοῦ πατὴρ Βενέδικτος ἐν τῆ τῶν ἢθῶν ἡσύχω καὶ μονοτρόπω σεμνότητι κατώκησε μεθ ἑαυτοῦ δηλαδὴ, ὅταν ἑαυτὸν ἐν τῆ τῶν λογισμῶν θεοπρεπεῖ κυβερνήσει διετήρησεν· ὁσάκις γὰρ τοῦτον τῆς ὀπτασίας τὸ μέγεθος εἰς ὕψος ἥρπασεν, ἑαυτὸν, τουτέστιν ὑφ ἑαυτὸν κατέλιπεν.
 
 
-[0137C] {#pl.66.0137c}
+[137C] {#pl.66.137c}
 Η Ε ΤΡ. Ἢνέωκταί μοι ὃ λέγεις, ἀλλ αἰτῶ ἀποκριθῆναί μοι, τίνος χάριν τοὺς ἅπαξ αὐτῶ ἐμπιστευθέντας ἀδελφοὺς κατέλειψεν, ὧν τὴν φροντίδα ἀνεδέξατο.
 ΓΡΗ Γ. Καθὼς ἐγὼ, Πετρε, ὑπολαμβάνω, ἑνωθέντες ὁμοψύχως ἐκεῖ οἱ φρατριασταὶ ἐπὶ τῆ ἑαυτῶν λύμη, ὑπομονῆς πολλῆς δέον ἐστὶ 73 πρὸς τὸ ὑποφέρειν τὴν τῶν κακῶν ἀντιλογίαν, μάλιστα ἐὰν μὴ προσγίνεταί τις παρηγορία, εἰ συμβῆ ἐν αὐτοῖς ὀλίγους εὑρεθῆναι ἀγαθούς. Ἐπεὶ ἔνθα παντάπασιν καρπὸς ἐκ τοῦ κόπου οὐκ ἔστιν ἐλπιζόμενος, ἀνόητος ἡ συνοίκησις ὅμως συμβαίνει γίνεσθαι ἀγώνων τε καὶ ἱδρώτων εἰς μοχθηροὺς καὶ ἀδιόρθωτον γνόμην κεκτημένους κάματον πολὺν· ἀλλ οὖν διάκονος εὐρίσκεται. Μέγα οὖν ὑπάρχει, ἐὰν οἱ οὕτω σκολιῶς διακείμενο;, τῶ Θεῶ δυνήσονται προσαγαγεῖν καρπὸν κρείττονα. Ὁ μακάριος οὖν ἐκεῖνος ἀνὴρ τίνος χάριν 74 σὺν αὐτοῖς εἶχε κατοικῆσαι, ὁπόταν πάντας ἐκείνους ὁμοψύχους καταδιώκοντας αὐτὸν ἑώρα; διαφόρως οὖν τελοῦνταί τινα ἐν ταῖς τῶν δικαιων ψυχαῖς, ἅπερ ἀδύνατόν ἐστι 75 σιωπῆ παραδραμεῖν. Ὅταν γὰρ θεάσωνται τῶν οἰκείων κόπων τὸ ἀκερδὲς καὶ ἀνόητον 76 , ἐν ἑτέρω τόπω μεταναστεύουσιν, ἐν ὧ καρποφορῆσαι δυνήσονται. Καθάπερ καὶ ὁ τῆς ἀληθείας κήρυξ, ὅστις ἀναλύεσθαι ἐπόθει, καὶ σὺν Χριστῶ εἰναι ὁ εἰπών, « Ἐμοὶ τὸ ζῆν Χριστὸς, καὶ τὸ ἀποθανεῖν κέδος· » ὁ τοὺς ἀγῶνας τῶν παθημάτων οὐ μόνον αὐτὸς ὑπομείνας, ἀλλὰ καὶ ἑτέρους ταῦτα ὑπομένειν διδάξας· ἐν Δαμασκῶ ποτε διωγμὸν ὑπομείνας, ἵνα δυνηθῆ ἐκφυγεῖν, τεῖχος, σχοινίον, καὶ σπυρίδιον ἐζήτησε, καὶ αὑτὸν λαθραίως κατενεχθῆναι ἐθέλησε 77 Μὴ τὸν μακάριον Παῦλον θάνατον λέγομεν δεδοικέναι, ὃς ἑαυτὸν διὰ τὸν πρὸς Ἰησοῦν Χριστὸν πόθον, μαρτυρίω ἐπέδωκεν; ἀλλ ἕως μὲν ἐν Δαμασκῶ ὑπῆρχεν, οὐ πάνυ ἑαυτὸν καρποφοροῦντα ἑώρα. Ὅθεν λοιπὸν ἀναγκαῖον ἐλογίσατο μεταναστεῦσαι ἐν ἑτέροις τόποις, ἐν οἷς καρποφορίαν πλεονάζουσαν σὺν καμάτω πολλῶ τῶ Χριστῶ προσήγαγεν. Ὡς ἄριστος οὖν ἀγωνιστὴς ὑπὲρ Χριστοῦ οὐκ ἢνέσχετο ἔνδον τῶν κλείθρων Δαμασκοῦ μένειν, ἀλλὰ τοῦ ἀγῶνος τὸ στάδιον ἐζήτησεν, ἐν ὧ τὸν ἐχθρὸν ἐνίκησεν. Ὅθεν καὶ ὁ θεόφρων πατὴρ Βενέδικτος, ἐάν ἀσμένως προσέχης τοῖς ῥηθησομένοις, τάχιον γνώση, ὅτι ζῶν πολλοὺς ἐν διαφόροις τόποις κατήλιπε μαθητὰς, καὶ τούτους κατὰ τῆς τοῦ ἐχθροῦ πλάνης ἐνεύρωσέ τε καὶ διανέστησεν.
 
 
-[0139B] {#pl.66.0139b}
+[139B] {#pl.66.139b}
 ΠΕ ΤΡ. Οὕτως ἐστὶ καθὼς διδάσκεις, καὶ ἡ προσενεχθεῖσα ἁρμοδίως μαρτυρία δηλοῖ ταῦτα οὕτως ἔχειν· ἀλλ ἐκδυσωπῶ, ὅπως ἐν τῆ προτέρα τῆς τοῦ δικαίου πολιτείας ψυχωφελεῖ διηγήσει ἐπανέλθωμεν.
 ΓΡΗ ΓΟΡ. Ἐν τῶ τὸν μακάριον ἐκεῖνον ἄνδρα, ἐν τῶ προειρημένω σπηλαίω θείαις ἀρεταῖς ἐξαστράπτειν δυνάμεσί τε καὶ σημείοις, οἷς ἐποίει δι αὐτοῦ ὁ Θεὸς, καὶ εἰς ὕψος ἀγγελικῆς δόξης ἀναβιβασθῆναι, πολλοὶ ἐντεῦθεν ἐν αὐτῶ τῶ τόπω παραγεγόνασιν, αἰτούμενοι ὑπὸ τὴν αὐτοῦ θεόσδοτον ποιμανθῆναι χάριν. Ὁ δὲ φιλόθεός τε καὶ φιλόψυχος πατὴρ Βενέδικτος δώδεκα αὐτόθι μοναστήρια τῆ τοῦ Χριστοῦ δυνάμει συνεστήσατο, ἐν οἷς ὥρισε δώδεκα 78 μοναχοὺς ἐν ἑκάστη μονῆ εἶναι· ὀλίγους δὲ μεθ ἑαυτοῦ κατέσχεν, οὓς ὑπὸ τὴν ἑαυτοῦ διδασκαλικὴν 79 παιδαγωγίαν πριμανθῆναι ἔκρινεν. Ἤρξαντο οὖν λοιπὸν πλεῖστοι, καὶ ἐκ τῆς Ῥωμαίων πόλεως εὐγενέστατοι καὶ σπουδαῖοι 80 πρὸς αὐτὸν φοιτᾶν, καὶ τοὺς ἑαυτῶν υἱοὺς δι αὐτοῦ τῶ Θεῶ προσφέρειν. Τότε τοίνυν τῆς καλῆς ἐλπίδος τὰ τέκνα Ἐβίτζιος 81 καὶ Μαῦρος πρὸς αὐτὸν ἀπετάξαντο, καὶ Τέρτουλλος δὲ ὁ πατρίκιος Πλάκιδον παρέδωκεν· ἐξ ὧν ὁ Μαῦρος νεανικώτερος ὑπάρχων, ἡνίκα τοῖς ἀγαθοῖς συνηύξησεν ἤθεσιν, ἤρξατο λοιπὸν συνεργὸς τοῦ διδασκάλου γίνεσθαι· ὁ δὲ Πλάκιδος 82 νέος ἔτι ὑπάρχων ἀσκητικοῖς τὴν πόνοις ἑαυτοῦ νεότητα κατεδάμαζεν.
 
 ### CAPUT III. De vase vitreo crucis signo rupto.
 
 
-[0139D] {#pl.66.0139d}
+[139D] {#pl.66.139d}
 CAPUT III. De vase vitreo crucis signo rupto.
 
 
-[0134C] {#pl.66.0134c}
+[134C] {#pl.66.134c}
 Gregorius. Recedente igitur tentatione, vir Dei quasi spinis erutis exculta terra de virtutum segete feracius fructus dedit. Praeconio itaque eximiae conversationis celebre nomen ejus habebatur. Non longe autem monasterium 83 fuit, cujus congregationis Pater defunctus est, omnisque ex illo congregatio ad eumdem venerabilem Benedictum venit, et magnis precibus ut eis praeesse deberet, petiit. Qui diu negando distulit, suis 84 illorumque fratrum moribus se convenire non posse praedixit: sed victus quandoque precibus assensum dedit. Cumque in eodem monasterio regularis vitae custodiam teneret, nullique ut prius per actus illicitos in dexteram laevamque partem deflectere a conversationis itinere liceret; suscepti fratres insane saevientes semetipsos prius accusare coeperunt, quia hunc sibi praeesse poposcerant: quorum scilicet tortitudo 85 in norma ejus rectitudinis offendebat. Cumque sibi sub eo conspicerent illicita non licere, et se dolerent assueta relinquere, durumque esset quod in mente veteri cogebantur nova meditari, sicut pravis moribus semper gravis est vita bonorum, tractare de ejus morte aliqui 86 conati sunt, qui inito consilio venenum vino miscuerunt. Et cum vas vitreum, in quo ille pestifer potus habebatur, recumbenti Patri, ex more 87 monasterii, ad benedicendum fuisset oblatum, extensa manu Benedictus signum crucis edidit, et vas quod longius tenebatur, eodem signo rupit: sicque confractum est, ac si in illo vase mortis, pro cruce lapidem dedisset. Intellexit protinus vir Dei, quia potum mortis habuerat, quod portare non potuit signum vitae: atque illico surrexit, et vultu placido, mente tranquilla convocatos fratres allocutus est, dicens: Misereatur vestri, fratres, omnipotens Deus; quare in me facere ista voluistis? Nunquid non prius dixi vobis, quia vestris ac meis moribus minime conveniret? Ite, et juxta vestros mores Patrem vobis quaerite, quia posthac me habere minime potestis. Tuncque ad locum dilectae solitudinis rediit, et solus in superni spectatoris 88 oculis habitavit secum.
 
 
-[0136B] {#pl.66.0136b}
+[136B] {#pl.66.136b}
 Petr. Minus patenter intelligo, quidnam sit, Habitavit secum.
 Gregor. Si sanctus vir contra se unanimiter conspirantes, suaeque conversationi longe dissimiles, coactos diu sub se 89 tenere voluisset, fortassis sui vigoris usum et modum tranquillitatis excederet 90 , atque a contemplationis lumine suae mentis oculum declinasset. Dumque quotidie illorum incorrectione fatigatus minus curaret sua, et se forsitan relinqueret, et illos non inveniret. Nam quoties per cogitationis motum nimium extra nos ducimur, et 91 nos sumus, et nobiscum non sumus, quia nosmetipsos minime videntes, per alia vagamur. An illum secum fuisse dicimus, qui in longinquam regionem abiit, portionem quam acceperat consumpsit, et uni in ea civium adhaesit, porcos pavit, quos et manducare siliquas viderit, et esuriret, qui tamen cum postmodum coepit cogitare bona quae perdidit, scriptum de illo est: In se reversus dixit: Quanti mercenarii in domo patris mei abundant panibus (Luc. XV, 17) ! Si igitur secum fuit, unde ad se rediit? Hunc ergo venerabilem virum secum habitasse dixerim, quia in sua semper custodia circumspectus, ante oculos Conditoris se semper aspiciens, se semper examinans, extra se mentis suae oculum non divulgavit 92 .
 
 
-[0138A] {#pl.66.0138a}
+[138A] {#pl.66.138a}
 Petr. Quid ergo quod de apostolo Petro scriptum est, dum de carcere ab angelo eductus fuisset? Qui ad se reversus dixit: Nunc scio vere quia misit Dominus angelum suum, et eripuit me de manu Herodis, et de omni exspectatione plebis Judaeorum (Act. XII, 11) .
 
 
-[0138B] {#pl.66.0138b}
+[138B] {#pl.66.138b}
 Gregor. Duobus modis, Petre, extra nos ducimur: quia aut per cogitationis lapsum sub nosmetipsos recidimus 93 , aut per contemplationis gratiam super nosmetipsos levamur. Ille itaque qui porcos pavit, vagatione mentis et immunditia sub semetipsum cecidit; iste vero quem angelus solvit, ejusque mentem in exstasim rapuit, extra se quidem, sed super semetipsum fuit. Uterque ergo ad se rediit, quando et ille ab errore operis se collegit ad cor, et iste a contemplationis culmine ad hoc rediit, quod in intellectu communi et prius fuit. Venerabilis igitur Benedictus in illa solitudine habitavit secum, in quantum se intra cogitationis claustra custodivit: nam quotiescunque hunc contemplationis ardor in altum rapuit, se procul dubio sub se reliquit.
 
 
-[0138C] {#pl.66.0138c}
+[138C] {#pl.66.138c}
 Petr. Placet quod dicis: sed quaeso respondeas, si deserere fratres debuit, quos semel suscepit.
 Gregor. Ut ego, Petre, existimo, ibi adunati aequanimiter portandi sunt mali, ubi inveniuntur aliqui qui adjuventur boni. Nam ubi omnimodo de bonis fructus deest, fit aliquando de malis labor supervacuus; maxime si e vicino causae suppetant, quae fructum Deo ferre valeant meliorem. Vir itaque sanctus propter quem custodiendum staret, qui omnes unanimiter se persequentes cerneret? Et saepe agitur in animo perfectorum (quod silentio praetereundum non est), quia cum laborem suum sine fructu esse considerant, in locum alium ad laborem cum fructu migrant. Unde ille quoque egregius praedicator qui dissolvi cupit, et cum Christo esse, cui vivere Christus est, et mori lucrum (Phil. I, 23) , qui passionum certamina non solum ipse appetiit, sed ad toleranda haec et alios accendit, Damasci persecutionem passus, ut posset evadere, murum, funem, sportamque quaesivit (Act. IX) , seque latenter deponi voluit. Nunquidnam Paulum mortem dicimus timuisse, quam se ipse pro amore Jesu testatur appetere (II Cor. XI, 22) ? Sed cum in eodem loco minorem sibi fructum adesse conspiceret et gravem laborem, ad laborem se alibi cum fructu servavit. Fortis etenim praeliator Dei teneri intra claustra noluit, certaminis campum quaesivit. Unde idem quoque venerabilis Benedictus, si libenter audis, citius agnoscis, quia 94 non tantos ipse indociles deseruit, quantos in locis aliis a morte animae suscitavit.
 
 
-[0140B] {#pl.66.0140b}
+[140B] {#pl.66.140b}
 Petr. Ita esse ut doces, et manifesta ratio, et prolatum congruum testimonium declarat. Sed quaeso ut de vita tanti Patris ad narrationis ordinem redeas.
 Gregor. Cum sanctus vir diu in eadem solitudine virtutibus signisque succresceret, multi ab eo in eodem loco ad omnipotentis Dei sunt servitium congregati: ita ut illic duodecim 95 monasteria cum omnipotentis Jesu Christi Domini opitulatione construeret, in quibus statutis Patribus duodenos monachos deputavit; paucos vero secum retinuit, quos adhuc in sua praesentia aptius 96 erudiri judicavit. Coepere etiam tunc ad eum Romanae urbis nobiles et religiosi concurrere suosque ei filios omnipotenti Deo nutriendos dare. Tunc quoque bonae spei suas soboles, Equitius 97 Maurus, Tertullus vero patricius Placidum tradidit; e quibus Maurus junior cum bonis polleret moribus, magistri adjutor coepit existere; Placidus vero puerilis adhuc indolis gerebat annos.
 
 ### CAPUT IV.
 
 
-[0140C] {#pl.66.0140c}
+[140C] {#pl.66.140c}
 CAPUT IV.
 
 ### ΚΕ ΦΑΛ. Δ'. Περί τινος μοναχοῦ ἐῶντος τὴν μονὴν καὶ σχολάζοντος εἰς γηΐνας θεωρίας.
 ΚΕ ΦΑΛ. Δ'. Περί τινος μοναχοῦ ἐῶντος τὴν μονὴν καὶ σχολάζοντος εἰς γηΐνας θεωρίας.
 
 
-[0141A] {#pl.66.0141a}
+[141A] {#pl.66.141a}
 Ἐν ἑνὶ δὲ τῶν αὐτῶν μοναστηρίων, ὧν πέριξ συνεστήσατο ὁ τοῦ Θεοῦ θεράπων Βενέδικτος, ἦν τις μοναχὸς ὑπὸ ῥαθυμίας ὀχλούμενος· ὅστις τῶ τῆς προσευχῆς καιρῶ στῆναι σὺν τοῖς ἀδελφοῖς οὐκ ἐκαρτέρει, ἀλλ ἡνίκα πάντες οἱ ἀδελφοὶ εἰς γονυκλισίαν ἑαυτοὺς ἐνώπιον τοῦ Θεοῦ ἐστρώννυον, ἐκεῖνος ἐξήρχετο ἔξω, καὶ τῆ ἀργολογία καὶ ῥαθυμία ἑαυτὸν ἐξεδίδου. Ὁ δὲ τούτου ἀββᾶς πολλάκις αὐτὸν νουθετήσας, καὶ μηδὲν ἀνύσας, πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον τοῦτον ἀπήγαγεν· ὅστις αὐτοῦ τὴν ματαιότητα σεμνῶς τε καὶ πρεπόντως διήλεγξεν, καὶ τῆ νουθεσία τοῦτον στηρίξας ἀπέλυσεν· ὁ δὲ ἐν τῶ μοναστηρίω ὑποστρέψας, μόλις δύο ἡμέρας ἐν τῆ τοῦ ἀνθρώπου τοῦ Θεοῦ νουθεσία διέμεινεν, ἐπεί τοί γε τῆisubgr; τρίτη ἡμέρα εἰς τὸ διαβολικὸν ἔθος ὑποστρέψας, πλάζεσθαι τῶ καιρῶ τῆς προσευχῆς ἤρξατο. Ὁ δὲ τούτου ἀββᾶς θεασάμενος αὐτὸν ὑπὸ τοῦ τῆς ἀκηδίας δαίμονος 98 νικηθέντα, αὖθις πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον παραγενόμενος, διηγήσατο αὐτῶ τὰ κατὰ τὸν ἀδελφόν· ὁ δὲ ἅγιος εἶπε πρὸς αὐτόν· « Ἐγὼ ἐλθὼν δι ἑαυτοῦ 99 διορθοῦμαι αὐτόν. » Ἐλθόντος οὖν αὐτοῦ εἰς τὴν μονὴν, καὶ τῆ ὡρισμένη ὥρα ἡνίκα ἐπληρώθη ὁ τῆς ψαλμωδίας ὕμνος, καὶ ἑαυτοὺς οἱ ἀδελφοὶ εἰς προσευχὴν δεδώκασι γόνυ κλίναντες, εἶδεν ὁ ἅγιος, καὶ ἰδοὺ νεανίσκος τις αἰθίωψ τῶ εἴδει κρατήσας τὸ πτερύγιον τοῦ ἱματίου τοῦ ἀδελφοῦ ἐκείνου τοῦ ἐν τῆ προσευχῆ καρτερῆσαι μὴ δυναμένου, εἷλκεν αὐτὸν ἔξω τῆς ἐκκλησίας. Τότε ὁ ἅγιος τῶ προεστῶτι τῆς μονῆς ἐκείνης, Πομπηϊανῶ τοὔνομα, καὶ Μαύρω τῶ δούλω τοῦ Θεοῦ μυστικῶς εἶπεν· « Οὐχ ὁρᾶτε τίς ἐστιν ὁ τὸν μοναχὸν τοῦτον ἔξω τῆς ἐκκλησίας ἕλκων· » οἱ δὲ ἀποκριθέντες, εἶπον· « Οὐχὶ, πάτερ, » · πρὸς οὓς ὁ ἅγιος εἶπεν· « Ε ὐξώμεθα ὅπως καὶ ὑμεῖς θεάσησθε ὃν οὗτος ὁ μοναχὸς ἀκολουθεῖ. » Ὡς δὲ ηὔξαντο ἐπὶ δύο ἡμὲρας, Μαῦρος ὁ μοναχὸς ἐθεάσατο, Πομπηϊανὸς δὲ ὁ τοῦ αὐτοῦ μοναστηρίου πατὴρ θεωρῆσαι οὐκ ἢδυνήθη· τῆ δὲ ἐπιούση ἡμέρα πληρωθείσης τῆς εὐχῆς ὁ τοῦ Θεοῦ ἄνθρωπος ἐξελθὼν ἐκ τοῦ εὐκτηρίου ἑστῶτα ἔξω τὸν μοναχὸν εὗρε, καὶ τοῦτον διὰ τὴν τύφλωσιν τῆς καρδίας αὐτοῦ τῆ ῥάβδω ἔτυψεν· ὅστις ἀπ αὐτῆς τῆς ἡμέρας ἢλευθερώθη ἐκ τῆς συνεχούσης αὐτὸν ῥαθυμίας τοῦ δαίμονος, καὶ λοιπὸν ἐν τῆ προσευχῆ προθύμως σὺν τοῖς ἀδελφοῖς μέχρι συμπληρώσεως διέμενε, μηκέτι τοῦ ἐχθροῦ ἐκείνω τῶ ἀδελφῶ προσψαῦσαι τολμήσαντος, ὡς οἷα ὑπὸ τοῦ ἁγίου τῆ πληγῆ τῆς ῥάβδου μαστιγωθείς.
 
 ### CAPUT IV. De monacho vagae mentis ad salutem reducto.
 
 
-[0141C] {#pl.66.0141c}
+[141C] {#pl.66.141c}
 CAPUT IV. De monacho vagae mentis ad salutem reducto.
 
 
-[0142A] {#pl.66.0142a}
+[142A] {#pl.66.142a}
 In uno autem ex eis monasteriis quae circumquaque construxerat, quidam monachus erat qui ad orationem stare non poterat: sed mox ut se fratres ad studium orationis inclinassent, ipse egrediebatur foras, et mente vaga terrena aliqua et transitoria agebat. Cumque ab abbate suo saepius fuisset admonitus, ad virum Dei deductus est, qui ipse quoque stultitiam ejus vehementer increpavit, et ad monasterium reversus, vix duobus diebus viri Dei admonitionem tenuit: nam die tertia ad usum proprium reversus, vagari tempore orationis coepit. Quod cum servo Dei ab eodem monasterii Patre quem constituerat, nuntiatum fuisset, dixit: Ego venio, eumque per memetipsum emendo. Cumque vir Dei venisset ad idem monasterium, et constituta hora, expleta psalmodia sese fratres 100 in orationem dedissent, aspexit quod eumdem monachum qui in oratione manere non poterat, quidam niger puerulus per vestimenti fimbriam foras traheret. Tunc eidem Patri monasterii Pompeiano nomine, et Mauro Dei famulo secreto dixit: Nunquid non aspicitis quis est qui istum monachum foras trahit? Qui respondentes dixerunt: Non. Quibus ait: Oremus ut vos etiam videatis quem iste monachus sequitur. Cumque per biduum esset oratum, Maurus monachus vidit; Pompeianus vero ejusdem monasterii Pater videre non potuit. Die igitur alia, expleta oratione vir Dei oratorium egressus, stantem foris monachum reperit, quem pro caecitate cordis sui virga percussit: qui ex illo die nil persuasionis ulterius a nigro jam puerulo pertulit, sed ad orationis studium immobilis permansit: sicque antiquus hostis dominari 101 non ausus est in ejus cogitatione, ac si ipse percussus fuisset ex verbere.
 
 ### CAPUT V.
 
 
-[0142C] {#pl.66.0142c}
+[142C] {#pl.66.142c}
 CAPUT V.
 
 ### ΚΕ ΦΑΛ. Ε '. Περὶ τοῦ ἐξελθόντος χειμάῤῥου διὰ προσευχῆς αὐτοῦ ἐκ πέτρας ζώσης.
 ΚΕ ΦΑΛ. Ε '. Περὶ τοῦ ἐξελθόντος χειμάῤῥου διὰ προσευχῆς αὐτοῦ 102 ἐκ πέτρας ζώσης.
 
 
-[0141C] {#pl.66.0141c}
+[141C] {#pl.66.141c.2}
 Ἐκ τῶν ῥηθέντων τοίνυν μοναστηρίων, ὧνπερ ἐν αὐτῶ τῶ τόπω συνεστήσατο 103 ὁ ἐν ἁγίοις πατὴρ Βενέδικτος, τρία ἐξ αὐτῶν ὑπεράνω τῶν τοῦ ὄρους ἦσαν κρημνῶν, καὶ σφόδρα ὑπῆρχε τοῖς ἀδελφοῖς ἐπίμοχθον 104 τὸ διηνεκῶς κατέρχεσθαι εἰς τὸν λάκκον, καὶ τὴν τοῦ ὕδατος πορίζεσθαι χρείαν· ἡ γὰρ πάροδος διὰ τοῦ ἐπικινδύνου μέρους τοῦ ὄρους ἦν, ὥστε σὺν φόβω πολλῶ κατιέναι αὐτοὺς καὶ ἀνέρχεσθαι. Τότε συναχθέντες οἱ ἐν τοῖς τρισὶν ἐκείνοις μοναστηρίοις κατοικοῦντες μοναχοὶ πρὸς τὸν δοῦλον τοῦ Θεοῦ Βενέδικτον παρεγένοντο, παρακαλοῦντες αὐτὸν καὶ λέγοντες· « Πάτερ τίμιε, δύσκολον ἡμῖν ἐστι διὰ τὴν τοῦ ὅρους ἀμφίκρημνον διάβασιν ἕως τοῦ λάκκου κατέρχεσθαι, καὶ τὴν τοῦ ὕδατος χρείαν πορίζεσθαι· ἐπάναγκες οὖν ἐστι μετοικῆσαι 105 τὰ μοναστήρια, ἵνα μή τινες τῶν ὰδελωῶν ὀλισθήσαντες βιαίω θανάτω περιπέσωσιν. » Οὓς παραινετικοῖς τε καὶ παρακλητικοῖς λόγοις ἐπαλείψας ἀπέλυσεν. Αὐτῆ δὲ τῆ νυκτὶ παραλαβὼν νεανίαν τινὰ μεθ· ἑαυτοῦ Πλάκιδον τοὔνομα, οὗ καὶ τὸ πρὶν μνείαν ἐποιησάμην, ἀνῆλθεν ἐν τῶ αὐτῶ τοῦ ὄρους δυσβάτω κρημνῶ, καὶ αὐτόθι ἐν τῆ πρὸς Θεὸν δεήσει προσκαρτερήσας, ἀναστὰς ἀπὸ τῆς προσευχῆς, καὶ τρεῖς ἀράμενος λίθους, ἐν αὐτῶ τῶ τόπω ἀπὸ διαστήματος ἔθετο, καὶ πάντων ἀγνοούντων τὸ γεγονὸς θαῦμα ἐν τῶ ἑαυτοῦ ὑπέστρεψε κελλίω. Τῆ δὲ ἐπαύριον παρεγένοντο πρὸς αὐτὸν οἱ προειρημένοι ἀδελφοὶ διὰ τὴν προτέραν τοῦ ὕδατος αἴτησιν· ὁ δὲ ὅσιος πρὸς αὐτοὺς εἶπεν· « Ἀνέλθετε, τέκνα, ἐν ἐκείνω τῶ κρημνῶ 106 ἐν ὧ εὑρήσετε τρεῖς λίθους ὕπερθεν ἀλλήλων κειμένους, καὶ ἐν αὐτῶ τῶ τόπω ὀρύξατε· δυνατὸς γάρ ἐστιν ὁ παντοδύναμος Θεὸς καὶ ἐν ἐκείνω τῶ ὕψει τοῦ ὄρους ὕδωρ ὑμῖν δαψιλὲς παρασχεῖν. καὶ τὴν ἐπίμοχθον δυσκολίαν τῆς ὁδοῦ ῥαδίαν ποιῆσαι. » Οἱ δὲ ἀπελθόντες ἐν τῶ τοῦ ὄρους κρημνῶ εὗρον οὕτως καθὼς ὁ Πατὴρ εἶπεν, ἐν ὧ τόπω ἡ τοῦ ὄρους ἄνυδρος σκληρότης ἰκμάδας τινὰς καὶ ἱδρῶτας ὕδατος ἀνέπεμπεν. Ποιήσαντες οὖν ὄρυγμα μέγα παραυτὰ ὑδάτων πλῆθος ἀνέβλυσεν, ἅπερ μέχρι τοῦ νῦν ἀφθόνως ὑπερχεῖται, 107 τὴν τοῦ ἁγίου θαυματουργίαν εἰς τὸ διηνεκὲς πᾶσι δεικνύοντα· ἡ δὲ τῶν ὑδάτων περισσεία ὑπὸ τὸ ὄρος διεκτρέχουσα φαίνεται.
 
 ### CAPUT V. De aqua viri Dei oratione in montis vertice ex petra producta.
 
 
-[0143B] {#pl.66.0143b}
+[143B] {#pl.66.143b}
 CAPUT V. De aqua viri Dei oratione in montis vertice ex petra producta.
 
 
-[0142C] {#pl.66.0142c}
+[142C] {#pl.66.142c.2}
 Ex his autem monasteriis quae in eodem loco construxerat, tria sursum in rupibus montis erant, et valde erat fratribus laboriosum, semper ad lacum descendere, ut aquam haurire debuissent 108 : maxime quia e devexo montis latere erat grave descendentibus in timore periculum. Tunc collecti fratres ex eisdem tribus monasteriis, ad Dei famulum Benedictum venerunt, dicentes: Laboriosum nobis est propter aquam quotidie usque ad lacum descendere, et idcirco necesse est ex eodem loco monasteria mutari. Quos blande 109 consolans dimisit, et nocte eadem cum parvo puerulo nomine Placido, cujus superius memoriam feci, ejusdem montis rupem ascendit, ibique diutius oravit. Et oratione completa, tres petras in loco eodem pro signo posuit, atque ad suum cunctis illic nescientibus 110 monasterium rediit. Cumque die alia ad eum pro necessitate aquae praedicti fratres rediissent, dixit: Ite, et rupem illam in qua tres super invicem positas petras inveneritis, in modico cavate: valet enim omnipotens Deus etiam in illo montis cacumine aquam producere, ut vobis 111 laborem tanti itineris dignetur auferre. Qui euntes, rupem montis quam Benedictus praedixerat, jam sudantem invenerunt. Cumque in ea concavum locum fecissent, statim aqua repletus est, quae tam sufficienter emanavit, ut nunc usque ubertim defluat, atque ab illo montis cacumine usque ad inferiora derivetur.
 
 ### CAPUT VI.
 
 
-[0144B] {#pl.66.0144b}
+[144B] {#pl.66.144b}
 CAPUT VI.
 
 ### ΚΕ ΦΑΛ. ς'. Περὶ τοῦ ἐκπεσόντος ἐν τῆ λίμνη σιδηροῦ ἐργαλείου.
 ΚΕ ΦΑΛ. ς'. Περὶ 112 τοῦ ἐκπεσόντος ἐν τῆ λίμνη σιδηροῦ ἐργαλείου.
 
 
-[0143B] {#pl.66.0143b}
+[143B] {#pl.66.143b.2}
 Ἄλλοτε πάλιν ἀνήρ τις τῶ μὲν γένει Γότθος, πτωχὂς δὲ τῶ πνεύματι, ἐν ἐπιστροφῆ μετανοίας πρὸς τὸν ἡγιασμένον Βενέδικτον παρεγένετο, ὃν ὁ ἄνθρωπος τοῦ Θεοῦ προθύμως ὑπεδέξατο. Ἐν μιᾶ δὲ τῶν ἡμερῶν ἐκέλευσεν ὁ ἅγιός τινι τῶν ἀδελφῶν δοῦναι αὐτῶ σιδηροῦν ἐργαλεῖον, ὅπερ ἐπιχωρίως ὀνομάζεται ξυλοκόπιν 113 πρὸς τὸ ἐκκαθάραι ἀκανθώδη καὶ φρυγανώδη τόπον, εἴ πως δυνηθῶσι γεωργῆσαι κῆπον τοῖς ἀδελφοῖς· ὁ δὲ τόπος ἐκεῖνος, ὃν ἐπὶ τῶ καθάραι Γότθος ἐδέξατο, ὑπεράνωθεν τοῦ λάκκου ἦν· ἡνίκα δὲ ὁ Γότθος τὰ τῶν ἀκανθῶν δάση, τῆ τοῦ πατρὸς πειθόμενος ὑπακοῆ, δυνάμει ἐξέκοπτε, τὸ σιδηροῦν ἐργαλεϊον ἐκ τοῦ συμβεβηκότος ἐν τοιούτω βάθει τοῦ λάκκου πέπτωκεν, ἐν ὧ οὐκ ἦν προσδοκία τῆς εὑρέσεως αὐτοῦ. Ὁ δὲ προῤῥηθεὶς Γότθος πρὸς Μαῦρον τὸν μοναχὸν ἔδραμεν, καὶ τὸ συμβὰν ἀνήγγειλεν αὐτῶ, καὶ ὑπὲρ τοῦ σφάλματος μετάνοιαν ἐξητεῖτο. Ὁ δὲ μοναχὸς Μαῦρος σπουδαίως 114 τὸ γεγονὸς ἀνήγγειλε τῶ ἀνθρώπω τοῦ Θεοῦ. Ὁ δὲ θαυματουργὸς οὗτος ἀνὴρ ταῦτα ἀκούσας, ἦλθεν εἰς τὸν τόπον ἐν ὧ ἦν πεσὸν τὸ σιδήριον, καὶ ἄρας τὸ μανούβριον 115 ἐκ τῶν τοῦ Γότθου χειρῶν, καὶ τούτου τὸ μέρος ἐν ὧ ἧν καθηλωμένον τὸ ἐργαλεῖον ἐν τῶ λάκκω χαλάσας, εὐθέως ἐκ τοῦ βυθοῦ τοῦ ὕδατος τὸ ἐργαλεῖον ἀνελθὸν, εἰσῆλθεν ἐν τῶ ἑαυτοῦ τόπω. Ὅπερ ἀκανθοκόπον ἐργαλεῖον ἀπέδωκεν ὁ ἅγιος τῶ Γότθω, εἰπών· « Ἰδοὺ τὸ ἐργαλεῖον, δεξάμενος τοῦτο, ἐργάζου, καὶ μηδὲν λυπηθῆς
 
 ### CAPUT VI. De ferro ex profundo aquae ad manubrium reverso.
 
 
-[0143D] {#pl.66.0143d}
+[143D] {#pl.66.143d}
 CAPUT VI. De ferro ex profundo aquae ad manubrium reverso.
 
 
-[0144B] {#pl.66.0144b}
+[144B] {#pl.66.144b.2}
 Alio quoque tempore Gothus quidam pauper spiritu ad conversionem venit: quem Dei vir Benedictus libentissime suscepit. Quadam vero die ei dari ferramentum jussit, quod ad falcis similitudinem 116 falcastrum vocatur, ut de loco quodam vepres abscinderet, quatenus illic hortus fieri deberet. Locus autem ipse quem 117 mundandum Gothus susceperat, super ipsam laci ripam jacebat. Cumque Gothus idem densitatem veprium totius virtutis annisu succideret, ferrum de manubrio prosiliens in lacum cecidit, ubi scilicet tanta erat aquarum profunditas, ut spes requirendi ferramenti nulla jam esset. Itaque ferro perdito, tremebundus ad Maurum monachum cucurrit Gothus: damnum 118 quod fecerat nuntiavit, et reatus sui egit poenitentiam. Quod Maurus quoque monachus mox Benedicto famulo Dei curavit indicare. Vir igitur Domini Benedictus haec audiens accessit ad lacum 119 : tulit de manu Gothi manubrium, et misit in lacum: et mox ferrum de profundo rediit, atque in manubrium intravit. Qui statim ferramentum Gotho reddidit, dicens: Ecce labora, et noli contristari.
 
 ### CAPUT VII.
 
 
-[0144D] {#pl.66.0144d}
+[144D] {#pl.66.144d}
 CAPUT VII.
 
 ### ΚΕ ΦΑΛ. Ζ' Περὶ Μαύρου μοναχοῦ τοῦ ἐπὶ τῶν ὑδάτων πεζεύσαντος.
 ΚΕ ΦΑΛ. Ζ' Περὶ Μαύρου μοναχοῦ τοῦ ἐπὶ τῶν ὑδάτων πεζεύσαντος.
 
 
-[0145A] {#pl.66.0145a}
+[145A] {#pl.66.145a}
 Ἐν μιᾶ τῶν ἡμερῶν, τοῦ σημειοφόρου 120 τούτου ἀνδρὸς Βενεδίκτου ἐν τῶ ἑαυτοῦ ἡσυχάζοντες κελλίω, ὁ προλεχθεὶς μοναχὸς Πλάκιδος ἐπὶ τὸ ἀντλῆσαι ὕδωρ εἰς τὸν λάκκον παραγέγονε· τὸ οὖν σκεῦος ἐν ὧ τὸ ὕδωρ ἀντλῆσαι ἢβούλετο ἐκ τῆς χειρὸς αὐτοῦ πεσὸν, διὰ τῆς τοῦ ὕδατος ῥύμης ἐπεφέρετο· θέλων δὲ ὁ ἀδελφὸς ἐκ τοῦ ὕδατος ἀφαρπάσαι τὸ κεράμιον, καὶ αὐτὸς ὀλισθήσας, πέπτωκεν ἐν τοῖς ὕδασι καὶ ὑπὸ τῆς τῶν ὑδάτων σφοδροτάτης κινήσεως, ἐπὶ τὰ ἔνδον τοῦ λάκκου, σχεδὸν εἰπεῖν, ὡσεὶ τόξου βολὴν ὁ μοναχὸς Πλάκιδος ἐφέρετο. Ὁ δὲ τοῦ Θεοῦ πιστὸς θεράπων Βενέδικτος ἔνδον τοῦ ἑαυτοῦ κελλίου σχολάζων, διέγνω τὸ συμβὰν, καὶ τὸν ἑαυτοῦ μαθητὴν Μδῦρον συντόμως καλέσας ἔφη πρὸς αὐτόν· « Ἀδελφὲ Μαῦρε, σπεῦσον ὅτι ὁ ἀδελφὸς Πλάκιδος εἰς τὸν λάκκον ἐνέπεσε, καὶ ἡ τῶν ὑδάτων κίνησις μακρὰν αὐτὸν ἀπήγαγεν. » Θαυμαστὸν πρᾶγμα 121 καὶ μετὰ Πέτρον τὸν Ἀπόστολον ξένη ἐπιτροπή· αἰτηθεῖσα γὰρ παρὰ Μαύρου τοῦ μοναχοῦ πιστῶς καὶ ὑπὸ τοῦ μακαρίου Βενεδίκτου παρασχεθεῖσα, συντόμως ἐβάδιζε τῆ τοῦ πατρὸς κελεύσει, καὶ ἐν τῶ τόπω γενόμενος, ἐν ὧ ἐν τοῖς ὕδασιν ὁ Πλάκιδος ἐφέρετο, ἀδιστάκτω τῆ πίστει καὶ ταῖς τοῦ πατρὸς εὐχοῖς θαῤῥῶν ἐπέβη τοῖς ὕδασι, καὶ ὡς ἐπὶ ξηρᾶς δρομαίως ἐβάδιζεν ἕως τοῦ τόπου ἐν ὧ διὰ τῆς τοῦ ὕδατος ὁρμῆς ὁ Πλάκιδος ἐπεφέρετο· καὶ δραξάμενος τῶν τῆς κεφαλῆς αὐτοῦ τριχῶν ὀξυτάτω δρόμω ὑπέστρεψεν· ὅστις εὐθέως ἐπὶ τὴν ξηρὰν 122 ἐλθὼν, καὶ ἐν ἑαυτῶ γενόμενος καὶ ἐπιγνοὺς ὅτι ἐπάνω τῶν ὑδάτων ἔδραμε, καὶ ὅτι αὐτομολῆσαι τοῖς ὕδασιν ἀδύνατον αὐτῶ ἦν, εἰ μὴ ἡ τοῦ σημειοφόρου πατρὸς εὐχὴ τοῦτον ἐνίσχυσε 123 θαυμάσας ἐτρόμασε (sic) τὸ γενόμενον, καὶ ὑποστρέψας πρὸς τὸν πατέρα τὸ τελεσθὲν θεῖον τεράστιον ἀνήγγειλεν αὐτῶ. Ὁ δὲ ἄνθρωπος τοῦ Θεοῦ Βενέδικτος τοῦτο τὸ θαῦμα, οὐ τῆ ἑαυτοῦ ἁγιότητι, ἀλλὰ τῆ ἐκείνου ὑπακοῆ ἐπεγράφετο· ὁ δὲ Μαῦρος τὴν τοῦ ἁγίου τιμιωτάτην κέλευσιν ἔφασκεν τοῦτο πεπραχέναι· ἔλεγε γὰρ μὴ εἶναι ἑαυτὸν ἐν αὐτῆ τῆ δυνάμει, ἧ ἦν ὅτε ἐπέβη τοῖς ὕδασι. Προσχὼν δὲ ὁ μοναχὸς Πλάκιδος τῆ τούτων θεομιμήτω ταπεινολογία 124 καὶ προσφιλεστάτη ἀμφιλογία, ἔλεγεν· « Ἐγὼ ἐν ὅσω ἐσυρόμην ὑπὸ τῆς τῶν ὑδάτων ὁρμῆς ἐπάνω τῆς κεφαλῆς μου τοῦ ἀββᾶ μου τὴν μηλωτὴν ἐθεώρουν, καὶ αὐτόν με ἐκ τῶν ὑδάτων ἐκβάλλοντα κατενόουν.
 
 
-[0145C] {#pl.66.0145c}
+[145C] {#pl.66.145c}
 ΠΕ ΤΡ. Μεγάλα εἰσὶν σφόδρα ἅπερ λέγεις, καὶ μεγίστην ψυχαῖς οἰκοδομὴν παρέχοντα· ἐγὼ δὲ τοῦ ἁγίου τούτου ἀνδρὶς τὰ θαυμάσια 125 , ὅσω πλεῖον ἐκπίνω, πλειοτέρως διψῶ.
 
 ### CAPUT VII. De Mauro ejus discipulo qui super aquas pedibus ambulavit.
 CAPUT VII. De Mauro ejus discipulo qui super aquas pedibus ambulavit.
 
 
-[0146A] {#pl.66.0146a}
+[146A] {#pl.66.146a}
 Quadam vero die dum idem venerabilis Benedictus in cella consisteret, praedictus Placidus puer sancti viri monachus ad hauriendam de lacu aquam egressus est: qui vas quod tenuerat in aquam incaute submittens, ipse quoque cadendo secutus est. Quem mox unda rapuit, et pene ad unius sagittae cursum eum a terra introrsus traxit. Vir autem Dei intra cellam positus, hoc protinus agnovit, et Maurum festine vocavit, dicens: Frater Maure, curre, quia puer ille qui ad hauriendum aquam perrexerat, in lacum cecidit, jamque eum longius unda trahit. Res mira, et post Petrum apostolum inusitata. Benedictione etenim postulata atque percepta, ad Patris sui imperium concitus perrexit Maurus; atque usque ad eum locum quo ab unda deducebatur puer, per terram se ire existimans, super aquam cucurrit, eumque per capillos tenuit 126 , rapido quoque cursu rediit. Qui mox ut terram tetigit, ad se reversus post terga respexit, et quia super aquas cucurrisset agnovit, et quod praesumere non potuisset ut fieret, miratus extremuit 127 factum. Reversus itaque ad Patrem, rem gestam retulit. Vir autem venerabilis Benedictus hoc non suis meritis, sed illius obedientiae deputare coepit. At econtra Maurus pro solo ejus imperio factum dicebat: seque conscium in illa virtute non esse, quam nesciens fecisset. Sed in hac mutuae humilitatis amica contentione 128 accessit arbiter puer qui ereptus est; nam dicebat: Ego cum ex aqua traherer, super caput meum 129 melotem abbatis videbam, atque ipsum me ex aquis educere considerabam.
 
 
-[0146C] {#pl.66.0146c}
+[146C] {#pl.66.146c}
 Petr. Magna sunt valde quae narras, et ad multorum aedificationem profutura: ego autem boni viri miracula quo plus bibo, eo plus sitio.
 
 ### CAPUT VIII.
@@ -269,66 +268,66 @@ CAPUT VIII.
 ΚΕ ΦΑΛ. Η '. Περὶ τοῦ ζυμωθέντος ἐν τῶ ἄρτω φαρμάκου.
 
 
-[0145C] {#pl.66.0145c}
+[145C] {#pl.66.145c.2}
 ΓΡΗ ΓΟΡ. Ἐν τῶ τὸν μακάριον διαλάμψαι ἐν τοῖς τόποις ἐκείνοις 130 , πολλοὶ διὰ τὸν πόθον τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, μήκοθεν πρὸς αὐτὸν παρεγίνοντο, καὶ τὴν τοῦ Βίου ματαιότητα καταλιμπάνοντες ὑπὸ τὸν χρηστὸν τοῦ κυρίου ζυγὸν τὸν ἑαυτῶν καθυπέτασσον τράχηλον. Ὁ δὲ τοῦ φθόνου γεννήτωρ, καὶ τῶν εὐσεβῶν ἀρχαῖος ἐχθρὸς, μὴ δυνάμενος φέρειν τὰς ἀπ αὐτοῦ ἀπαστραπτούσας τῶν θαυμάτων μαρμαρυγὰς, καὶ ὁρῶν ἑαυτὸν ἡττώμενον ὑπὸ τῆς τοῦ ἁγίου θεοσδότου δυνάμεως, ἐνσκήψας [ F. ἐνέσκηψε] ἐν ταῖς τῶν ἀτάκτων ψυχοφθόροις διανοίαις, καθὼς σύνῆθες αὐτοῖς ἐστι φθονεῖν τοῖς ἑτέρων κατορθὼμασιν· ὁ γὰρ τοῦ καθαρεύοντος ἔπαινος, τῶν ὑπὸ βασκανίας μολυνομένων ὄνειδος τυγχάνει. Ὅθεν τῆς αὐτόθι γειτνιαζούσης ἐκκλησίας πρεσβύτερός τις Φλορέντιος τοὔνομα, ὁ τοῦ ἡμετέρου ὑποδιακόνου Φλορεντίου πάππος, τοῦ παγκάκου δαίμονος τὸ μῖσος καὶ τὸν φθόνον ἐν ἑαυτῶ ὑποδεξάμενος, ἤρξατο σκώπτειν τε καὶ βασκαίνειν ταῖς τοῦ ὁσίου ἀνδρὸς ἀρεταῖς, ἐλπίζων ἐκ τούτου πολλοὺς ἀποσπᾶσαι ἐκ τῆς τοῦ ἁγίου ψυχωφελοῦς διδαχῆς. Ὡς δὲ τῆς φρενοβλαβοῦς ἐλπίδος ἀπέτυχε, καὶ ἐθεώρει πολλοὺς ὑπὸ τῆς αὐτοῦ φήμης ἑλενους, καὶ πρὸς αὐτὸν φοιτῶντας, καὶ ταῖς αὐτοῦ διδαχαῖς πληθυνομένους, καθάπερ ὑπὸ βελῶν τιτρωσκόμενος ὁ Φλορέντιος, τὴν μὲν τοῦ ὁσὶου πατρὸς πολιτείαν διέβαλλεν 131 , ἐπαινετὴν δὲ ζωὴν ἑαυτῶisubgr; ἐπισπᾶσθαι δι ἀσκητικῶν ἀγώνων οὐδαμῶς εἵλετο. Ὅστις ὑπὸ τοῦ διαβόλου σκοτισθεὶς τοὺς τῆς καρδίας ὀφθαλμοὺς μέχρι τούτου ἐχώρησεν, ἵνα τὸν δοῦλον τοῦ Θεοῦ δηλητηρίω θανατώσηisubgr;· φυράσας γὰρ ἄλευρον, εἶτα ζυμώσας ἄρτον, καὶ ἐν αὐτῶ ἐγκρύψας θανατηφόρον φάρμακον, καὶ ὀπτήσας, ὡς δῆθεν εὐλογίας χάριν τῶ τοῦ Θεοῦ ἀνθρώπω ἀπέστειλεν. Ὁ δὲ διορατικὸς ἐκεῖνος ἀνὴρ τὸν μἐν ἄρτον εὐχαρίστως ἐδέξατο· οὐ μέν τοι δὲ διέλαθεν αὐτὸν ὁ ἐν τῶ ἄρτω κρυπτόμενος 132 δόλος· ἐν δὲ τῆ ὥρα ἐν ἧ εἰώθει ὁ ἅγιος τροφῆς μεταλαμβάνειν, ὄρνεον, τὸ δὴ λεγόμενον κόραξ, ἐν τῆ σύνεγγυς ὕλη τὴν οἴκησιν ἔχον, κατὰ τὸ σύνηθες ἤρχετο πρὸς τὸν ἅγιον, καὶ ἐκ τῶν τιμίων αὐτοῦ χειρῶν ἄρτον πρὸς τροφὴν ἑαυτῶ ἐδέχετο. Ὁ δὲ ἱερὸς ἐκεῖνος ἀνὴρ λαβὼν τὸν θανατηφόρον ἄρτον, ὅνπερ ἦν αὐτῶ ἀποστείλας Φλορέντιος ὁ πρεσβύτετερος, ἔθηκεν ἐνώπιον τοῦ κόρακος, καὶ ἐκέλευσεν αὐτῶ, λέγων· « Ἐν τῶ ὀνόματι Ἰησοῦ Χριστοῦ τοῦ υἱοῦ τοῦ Θεοῦ τοῦ ζῶντος λαβὲ τὸν ἄρτον τοῦτον, καὶ ἐν τοιούτω τόπω ῥίψον αὐτὸν, ἵνα μηδεὶς ἀνθρώπων εὑρήση αὐτόν. » Τότε ὁ κόραξ ἀνεωγμένω τῶ στόματι καὶ ἡπλωμέναις ταῖς πτέρυξιν, πέριξ τοῦ αὐτοῦ περιΐπτασθαι καὶ κράζειν ἤρξατο, καὶ τοῖς κινήμασι μηνύειν τὴν ἐν αὐτῶ οὖσαν διαβολικὴν σκευωρίαν. Πρὸς ὃν ὁ τοῦ Θεοῦ ἄνθρωπος πάλιν ἤρξατο λέγειν· « Ἆρον τοῦτον, ἆρον ἀμερίμνως, καὶ ἐκεῖ αὐτὸν ἀπόθου ἔνθα εὑρεθῆναι οὐ δύναται. » Τότε ὁ κόραξ τὴν τοῦ ἁγίου κέλευσιν ἐπλήρου, καὶ σὺν φόβω πολλῶ λαβὼν τὸν ἄρτον τῶ στόματι, ἀπῆλθε, καὶ τοῦτον ῥίψας ἐν τόπω ἀβάτω παντελῶς τοῖς ἀνθρώποις, μετὰ τρεῖς ὥρας ὑπέστρεψε, καὶ ἐκ τῶν τοῦ ἁγίου χειρῶν τὴν εἰωθυῖαν τροφὴν ἐδέξατο. Ὁ δὲ ἁπλούστατος καὶ κατὰ πάντα ἐπιεικέστατος ἀνὴρ 133 Βενέδικτος, θεασάμενος τὴν τοῦ Φλορεντίου δολοφονίαν, ὅτι οὐχ οἷός τε γέγονε τὴν τούτου πονηρίαν διορθώσασθαι. ὑπὲρ ἐκείνου μᾶλλον, ἢ ὑπὲρ αὑτοῦ τῶ Θεῶ προσηύχετο. Ἀλλ ὁ προλεχθεὶς Φλορέντιος τοῦ ἁγίου τό σῶμα θανατῶσαι μὴ ἰσχύσας, ἑτέραν πάλιν κακόνοιάν τε καὶ σατανικὴν πανουργίαν κατὰ τῶο τοῦ ἁγίου μαθητῶν ἐτεκτήήνατο. Αὐτῶν γὰρ ἐν τῶ κήπω ἐργαζομένων, ὁ τοῦ διαβόλου ἐργάτης Φλορέντιος ἑπτὰ κόρας ὡραίας τῶ εἴδει, καὶ γυμνὰς ὅλω τῶ σώματι ἐν τῶ κήπω ἀπέστειλε, καὶ ταύταις προσέταξε τοῦ στρηνιᾶν καὶ παίζειν ἐνώπιον τῶν μοναχῶν, βουλόμενος καὶ ἐν τούτω τὴν τῶν ἀνδρῶν ἀχρειῶσαι παρθενίαν. Ἀλλὰ καὶ ἐν τοῦτω ἡ παμπόνηρος αὐτοῦ διήμαρτεν ἀφροσύνη. Τὴν γὰρ τούτου διαβολικὴν ἐπίνοιαν θεασάμενος ὁ τοῦ Χριστοῦ μιμητὴς Βενέδικτος, καὶ φοβηθεὶς τὴν τῶν μαθητῶν ψυχικὴν βλάβην, ὑπὲρ δὲ μόνου τοῦ καθ ἑαυτὸν φθόνου λογισάμενος, ταῦτα τὸν μιαρώτατον ἐκεῖνον Φλορέντιον πράττειν, βέλτιον ἔκρινεν ὁ τοῦ Θεοῦ θεράπων διὰ τῆς ἑαυτοῦ ἀναχωρήσεως τὴν τῶν οἰκείων μαθητῶν πολιτεύσασθαι 134 σωτηρίαν. Καλέσας οὖν τοὺς τῶν μοναστηρίων ἀδελφοὺς 135 καὶ οἰκονόμους, αὐτοῖς ἐγκαταστήσας, παραθέμενός τε αὐτοὺς τῶ Θεῶ, λαβὼν μετ ἑαυτοῦ ὀλίγους τινὰς τῶν μοναχῶν ἀνεχώρησεν ἐκ τοῦ ἑαυτοῦ κελλίου, τὸ μῖσος καὶ τὴν ἐκείνου δυσμένειαν ταπεινοφρόνως ἐκκλίνας. Ἀλλ ὁ μὲν Φλορέντιος ἢνόμησεν ἁμαρτήσας διακενὴς, ὁ δὲ Θεὸς τὸν οἰκεῖον θεράποντα λυτρωσάμενος εἰς πολλῶν σωτηρίαν διεφύλαξε, πατάξας τὸν ἀλιτήριον. Τοῦ γὰρ θεοστυγοῦς ἐξείνου Φλορεντίου ἐπὶ τῆ τοῦ μακαρίου ἀνδρὸς ὑποχωρήσει ἀγαλλιασθέντος, καὶ ἐν τῶ ἡλιακῶ 136 τοῦ οἴκου, ἐν ὧ κατώκει, ἑστῶτος, ἀθρόον 137 σὺν τῶ ῥηθέντι ἡλιακῶ ἀφ ὕψους μεγάλου πέπτωκεν, ἀξίαν τῆς ἑαυτοῦ πονηρίας δίκην τίσας, καὶ θάνατον ὀλέθριον ἀπενεγκάμενος. Τοῦτο θεασάμενος ὁ ἀνωτέρω πολλάκις μνημονευθεὶς Μαῦρος ὁ τοῦ ἁγίου πατρὸς φοιτητὴς, ἤδη τῶ ἁγίω ἀπέχοντι ὁδοῦ διάστημα σημείων δέκα ἀπέστειλε πρὸς αὐτὸν, λέγων· « Ὑπόστρεψον, πάτερ, ὑπόστρεψον, ὁ πρεσβύτερος γὰρ ὁ μάτην σε καταδιώξας τέθνηκε. » Ταῦτα ἀκούσας ὁ τοῦ Θεοῦ ἄνθρωπος Βενέδικτος, ἑαυτὸν ἐν μεγάλω πένθει κατέτηξεν, διὰ τὸν ἐκείνον οἴκτιστον θάνατον· ἐλυπήθη δὲ ἐπὶ τῶ οἰκείω μαθητῆ, ὡς δῆθεν ἐπιχαρέντι τῶ τοῦ Φλορεντίου ἐλεεινῶ πτὼματι, ἐντειλάμενος αὐτῶ μετανοεῖν ὑπὲρ τοῦ τοιούτου σφάλματος, ὡς χαραποιηθέντι 138 ἐπὶ τῶ τοῦ Φλορεντίου θανάτω.
 
 
-[0149A] {#pl.66.0149a}
+[149A] {#pl.66.149a}
 ΠΕ ΤΡ. Θαυμαστά εἰσιν ὄντως καὶ ἐκπλήττοντά 139 με ἅπερ ἔφης. Ἐπὶ γὰρ τοῦ ὕδατος τοῦ διὰ τῆς τοῦ μακαρίου προσευχῆς, ἐκ τοῦ ὄρους ποταμηδὸν βλύσαντος, τὸν Μοϋσῆν κατανοῶ, ἐν δὲ τῶ σιδηρῶ ἐργαλείω, τῶ ἐκ βυθοῦ τῶν ὑδάτων τοῦ λάκκου ἀνελθόντι, Ἐλισσαῖον ὁρῶ ἐν τῆ τοῦ ὕδατος πορεία Πέτρον νοῶ· ἐν δὲ τῆ τοῦ κόρακος ὑπακοῆ, Ἡλίανβλέπω. Ὡς οὖν ὑπολαμβάνω, ὁ ἀνὴρ οὗτος χαπίσματος τοῦ πνεύματος πάντων τῶν δικαίων τοῦτων ἀνάπλεως ὑπῆρχεν.
 
 
-[0149B] {#pl.66.0149b}
+[149B] {#pl.66.149b}
 ΓΡΗ ΓΟΡ. Ὁ τοῦ Θεοῦ ἄνθρωπος Βενέδικτος, Πέτρε, ἑνὸς 140 πνεῦμα εἶχεν, ὅπερ διὰ τῆς δωρηθείσης ἀπολυτρώσεως πάντων τῶν ἐκλεκτῶν τὰς καρδίας ἐπλήρωσε. Περὶ οὗ ὁ εὐαγγελιστὴς Ἰωάννης εἴρηκεν· « Ἦν τὸ φῶς τὸ ἀληθινὸν ὃ φωτίζει πάντα ἄνθρωπον ἐρχόμενον εἰς τὸν κόσμον. Περὶ οὗ πάλιν γέγραπται, « Ἐκ τοῦ πληρώματος αὐτοῦ πάντες ἐλάβομεν. » Καὶ γὰρ οἱ τοῦ Θεοῦ ἄνθρωποι ἅγιοι ἢξιώθησαν παρὰ κυρίου χαρισμάτων δύναμιν δέξασθαι, οὐ μὴν δὲ καὶ ἄλλοις παραδοῦναι. Αὐτὸς δὲ σημεῖα δυνάμεως δέδωκεν τοῖς ὑποτεταγμένοις, ὅστις ἑαυτὸν δοτῆρα τοῦ κατὰ τὸν Ἰωνᾶν σημείου ὑπέσχετο τοῖς ἐχθροῖς δοῦναι, ὅπως ἐνώπιον τῶν ὑπερηφάνων ἀποθανεῖν καταξιώση, καὶ ἐπ ὄψεσι τῶν ταπεινοφρόνων ἀναστηναι, ἵνα ἐκεῖνοι μὲν, ὅπερ καταλεῖψαι 141 ὤφελον, θεάσωνται, καὶ οὗτοι ὅπερ σεβόμενοι ἀγαπῆσαι ὤφελον. Ἐξ οὗπερ μυστηρίου γέγονε τοῦτο, ἵνα οἱ μὲν ὑπερήφανοι θεάσωνται τὴν τοῦ θανάτου ἐξουδένωσιν, οἱ ταπεινόφρονες δὲ τὴν δόξαν τῆς κατὰ τοῦ θανάτου ἐξουσίας.
 
 
-[0151A] {#pl.66.0151a}
+[151A] {#pl.66.151a}
 ΠΕ ΤΡ. Δυσωπῶ οὖν σε, σεβάσμιε δέσποτα, μετὰ ταῦτα· ἐν ποίοις τόποις ὁ ἅγιος ἐκεῖνος ἀνὴρ μετώκησε, καὶ τίνας ἐν αὐτοῖς δυνάμεις διεπράξατο, γνώρισον ἡμῖν.
 ΓΡΗ ΓΟΡ. Ὁ ὁσιώτατος οὗτος ἀνὴρ ἐν ἑτέροις μετοικήσας τόποις οἴκησιν μὲν ἤλλαξεν, ἐχθρὸν δὲ οὐχί. Μεγάλους γὰρ μετέπειτα καὶ βαρυτέρους πολέμους ὑπὸ τοῦ τῆς κακίας εὑρετοῦ ὑπέμεινεν. Ὅσον δὲ τὰς τῶν πειρασμῶν νιφάδας ὁ ἀδάμαστος 142 οὗτος ἂνὴρ καθ ἑαυτοῦ ἐπινοουμένας ἑώρα. τοσοῦτον ἔσπευδεν ἀνταγωνιστὴν ἀήττητον ἑαυτὸν ὀφθῆναι, κατὰ τῶν ἐκείνου μηχανημάτων τῶ τοῦ ζωοποιοῦ σταυροῦ θυρεῶ καθοπλιζόμενος. Κάστρον τοίνυν ὅπερ Κάσινον λέγεται, ἐν τῶ ὑψηλῶ τοῦ ὅρους πλαγίω διάκειται, ὅπερ ὄρος τῆ ἑαυτοῦ ἐκτάσει τὸ εἰρημένον ἐγκολπίζεται κάστρον, καὶ ἕως τριῶν μιλίων ἡ τοῦ ὄρους ἀκρώρεια ὑπέρκειται, ὥστε παρὰ τοῖς ἀγνοοῦσιν ὡς ἀστέρα φαίνεσθαι. Ἐν ὧ παλαιότατον ἱερὸν ἑλληνικὸν ὑπὸ τῶν ἀρχαίων ὠκοδομημένον ὑπῆρχεν· ἐν τούτω ὑπὸ τῶν τοῦ λαοῦ ἁπλουστέρων ὁ Ἀπόλλων ἐσέβετο 143 . Κύκλω δὲ τοῦ μιαρωτάτου ἐκείνου ναοῦ πλῆθος βωμῶν ἐτύγχανε. Καὶ ἕως τότε τῶν ἀπίστων ἀνήρχετο ἐκεῖσε πλῆθος πολὺ, θυσίαις τε καὶ σπονδαῖς, καὶ κνίσσαις τῶ αὐτόθι τοῦ Ἀπόλλωνος ἀγάλματι λατρεύοντες· ὁ δὲ τὸν νοῦν πεφωτισμένος, καὶ τῆς εὐσεβείας ζηλωτὴς Βενέδικτος ἐπὶ τὸν τόπον παραγενόμενος, καὶ θαρσαλείω 144 τῶ φρονήματι εἰσελθὼν, τὸ ἄγαλμα τοῦ Ἀπόλλωνος συνέτριψε, τοὺς βωμοὺς κατέστρεψε, καὶ τὰ ἄλση ἐνέπρησε, καὶ ἐν αὐτῶ τῶ ναῶ τοῦ Ἀπόλλωνος εὐκτέριον ἡγιασμένον τοῦ ἁγίου Μαρτίνου πεποίηκεν. Ἔνθα δὴ ὁ βωμὸς τοῦ Ἀπόλλωνος ἵδρυτο, σεβάσμιον εὐκτήριον 145 ἡγιασμήνον τοῦ Ἰωάννου συνεστήσατο. Ἐντεῦθεον λοιπὸν τὸ ἐκεῖσε κατοικοῦν τοῦ λαοῦ πλῆθος τῆ αὐτοῦ διδασκαλία ὁδηγούμενον πρὸς Θεὸν ἐπεστρέφετο. Ἀλλὰ ταῦτα μὴ ὑποφέρων ὁ σκολιὸς τῶν πιστῶν ἐκθρὸς, οὐκέτι λοιπὸν ἀφανῶς, ἢ δι ἐνυπνίων, ἀλλὰ φανερῶς ἑαυτὸν τοῖς τοῦ πατρὸς ὀφθαλμοῖς ἐπεδείκνυτο, καὶ μεγίσταις φωναῖς ἐβὸα, βίαν αὐτὸν ὑπὸ τοῦ ἁγίου ὑπομεμενηκέναι, ὥστε καὶ τοὺς ἀδελφούς τῶν φωνῶν αὐτοῦ ἀκούειν, εἰ καὶ τὰ μάλιστα τοῖς σωματικοῖς ὀφθαλμοῖς τοῦτον οὐκ ἐθεώρουν. Πρὸς οὑς ὁ τῆς ἀληθείας διδάσκαλος ἔλεγε· « Πιστεύσατε, τέκνα, ὅτι τοῖς αἰσθητοῖς μου ὀφθαλμοῖς τὸν ἐκθρὸν 146 φοβερόν τινα, καὶ σπινθηρακώδη ταῖς φαντασίαις φαινόμενον ὁρῶ, ὅστις διά τε τοῦ στόματος καὶ τῶν ὀφθαλμῶν φλόγας πυρὸς ἐκπέμπει » Ε ἴ τι οὖν ὁ δόλιος ἐφθέγγετο, ἤκουον πάντες. Πρότερον μὴν νὰρ ἐξ ὀνόματος ἐκάλει 147 τὸν ἅγιον. Ἡνίκα δὴ μηδαμῶς αὐτῶ ἀποκρινόμενον τὸν τοῦ Θεοῦ ἄνθρωπον ἐθεάσατο, εὐθέως ταῖς κατὰ αὐτοῦ λοιδορίαις τὴν μιαρωτάτην αὐτοῦ ἐκίνησε γλῶτταν, καὶ τὸν τοῦ Θεοῦ φίλον ταῖς ὕβρεσιν ἔβαλλεν· εἶτα πάλιν ἐφώνει τὸν ἅγιον λέγων, « Βενέδικτε, Βενέδικτε » · αὐτοῦ δὲ μὴ ἀποκρινομένου, παραυτὰ προσθεὶς ἔλεγε· « Κατηραμένε, καὶ οὐκ εὐλογημένε, τί ἔχεις μετ ἐμοῦ; τί με καταδιώκεις; » Ὑπομνητέα εἰσὶν ὄντως τὰ κατὰ τὸν δοῦλον τοῦ Θεοῦ προς τὸν ἀρχαῖον ἐχθρὸν νὲα ἀγωνίσματα, ὧ τινι πολέμους τοιούτους παρήγαγεν· ἀλλὰ τῆ ὑποθέσει τῆς νίκης διηκόνησεν ὁ βίος [ Forte βίαιος].
 
 ### CAPUT VIII. De pane veneno infecto per corvum longius projecto.
 
 
-[0153] {#pl.66.0153}
+[153] {#pl.66.153}
 CAPUT VIII. De pane veneno infecto per corvum longius projecto.
 
 
-[0146C] {#pl.66.0146c}
+[146C] {#pl.66.146c.2}
 Gregorius. Cum jam loca eadem in amorem Domini Dei nostri Jesu Christi longe lateque fervescerent, saecularem vitam multi relinquerent, et sub leni Redemptoris jugo cervicem cordis edomarent, sicut mos pravorum est invidere aliis virtutis bonum quod ipsi habere non appetunt, vicinae ecclesiae presbyter, Florentius nomine, hujus nostri subdiaconi Florentii avus, antiqui hostis malitia percussus 148 , sancti viri studiis coepit aemulari, ejusque conversationi derogare: quosque etiam posset, ab illius visitatione compescere. Cumque jam se conspiceret ejus profectibus obviare non posse, et conversationis illius opinionem crescere, atque multos ad statum vitae melioris, ipso quoque opinionis ejus praeconio indesinenter vocari 149 , invidiae facibus magis magisque succensus, deterior fiebat: quia conversationis illius appetebat habere laudem, sed habere laudabilem vitam nolebat. Qui ejusdem invidiae tenebris caecatus, ad hoc usque perductus est, ut servo omnipotentis Dei infectum veneno panem quasi pro benedictione transmitteret. Quem vir Dei cum gratiarum actione suscepit, sed eum quae pestis lateret in pane non latuit. Ad horam vero refectionis illius ex vicina silva corvus venire consueverat, et panem de manu ejus accipere. Qui cum more solito venisset, panem quem presbyter transmiserat, vir Dei ante corvum projecit, eique praecepit, dicens: In nomine Jesu Christi Domini nostri tolle hunc panem, et tali eum in loco projice, ubi a nullo hominum possit inveniri. Tunc corvus aperto ore, expansis alis circa eumdem panem coepit discurrere, crocitare, ac si aperte diceret, et obedire se velle, et tamen jussa implere non posse. Cui vir Domini praecipiebat iterum atque iterum, dicens: Leva, leva securus, atque ibi projice ubi inveniri non possit. Quem diu demoratus, quandoque corvus momordit, levavit, et recessit. Post trium vero horarum spatium abjecto pane rediit, et de manu hominis Dei annonam quam consueverat accepit. Venerabilis autem Pater contra vitam suam inardescere sacerdotis animum videns, illi magis quam sibi doluit. Sed praedictus Florentius, quia magistri corpus necare non potuit, se ad exstinguendas discipulorum animas accendit: ita ut in horto cellae, cui Benedictus inerat, ante eorum oculos nudas septem puellas mitteret, quae coram eis sibi invicem manus tenentes 150 , et diutius ludentes, illorum mentes ad perversitatem libidinis inflammarent. Quod vir sanctus de cella conspiciens, lapsumque adhuc tenerioribus discipulis pertimescens, idque pro sua solius 151 persecutione fieri pertractans, invidiae locum dedit, atque oratoria cuncta quae construxerat, substitutis praepositis 152 adjunctis fratribus ordinavit, et paucis secum monachis ablatis habitationem mutavit loci. Moxque ut vir Dei ejus odia humiliter declinavit, hunc omnipotens Deus terribiliter percussit. Nam cum praedictus presbyter stans in solario 153 Benedictum discessisse cognosceret et exsultaret, perdurante immobiliter tota domus fabrica, hoc ipsum in quo stabat solarium cecidit, et Benedicti hostem conterens exstinxit. Quod viri Dei discipulus, Maurus nomine 154 , statim venerabili Patri Benedicto qui adhuc a loco eodem vix decem millibus aberat, aestimavit esse nuntiandum, dicens: Revertere, quia presbyter qui te persequebatur, exstinctus est. Quod vir Dei Benedictus audiens, sese in gravibus lamentationibus dedit, vel quia inimicus occubuit, vel quia de inimici morte discipulus exsultavit. Qua de re factum est, ut eidem quoque discipulo poenitentiam indiceret, quod mandans talia, gaudere de inimici interitu praesumpsisset.
 
 
-[0150A] {#pl.66.0150a}
+[150A] {#pl.66.150a}
 Petr. Mira sunt et multum stupenda quae dicis. Nam in aqua ex petra producta, Moysen (Num. XX.) ; in ferro vero, quod ex profundo aquae rediit, Elisaeum (IV Reg. VI, 7) ; in aquae itinere, Petrum (Matth. XIV, 29) ; in corvi obedientia, Eliam (III Reg. XVII, 6) ; in luctu autem mortis inimici, David video (II Reg. I, 11; XVIII, 33) . Ut perpendo, vir iste spiritu justorum omnium plenus fuit.
 
 
-[0150B] {#pl.66.0150b}
+[150B] {#pl.66.150b}
 Gregor. Vir Dei Benedictus, Petre, unius Dei spiritum habuit 155 qui per concessae redemptionis gratiam electorum corda omnium implevit, de quo Joannes dicit: Erat lux vera quae illuminat omnem hominem venientem in hunc mundum (Joan. I, 9) . De quo rursus scriptum est: De plenitudine ejus nos omnes accepimus (Ibid., 16) . Nam sancti Dei homines potuerunt a Domino virtutes habere, non etiam aliis tradere. Ille autem signa virtutis dedit subditis, qui se daturum signum Jonae promisit inimicis (Matth. XII, 39) : ut coram superbis mori dignaretur, coram humilibus resurgere: quatenus et illi viderent quod contemnerent, et isti quod venerantes amare debuissent. Ex quo mysterio actum est, ut dum superbi aspiciunt despectum mortis, humiles contra mortem acciperent 156 gloriam potestatis.
 
 
-[0152A] {#pl.66.0152a}
+[152A] {#pl.66.152a}
 Petr. Quaeso te post haec, ad quae loca vir sanctus migraverit, vel si aliquas in eis virtutes postmodum ostenderit, innotesce.
 Gregor. Sanctus vir ad alia demigrans 157 loca non hostem mutavit. Nam tanto post graviora praelia pertulit, quantum contra se aperte pugnantem ipsum malitiae magistrum invenit. Castrum 158 namque quod Cassinum dicitur, in excelsi montis latere situm est, qui videlicet mons distenso sinu hoc idem castrum recepit, sed per tria millia in altum se subrigens, velut ad aera cacumen tendit: ubi vetustissimum fanum fuit, in quo ex antiquorum more gentilium a stulto rusticorum populo Apollo colebatur. Circumquaque etiam in cultu daemonum luci succreverant, in quibus adhuc eodem tempore infidelium insana multitudo sacrificiis sacrilegis insudabat. Illuc itaque vir Dei perveniens, contrivit idolum, subvertit aram, succendit 159 lucos, atque in ipso templo Apollinis 160 oraculum beati Martini, ubi vero ara ejusdem Apollinis, fuit oraculum sancti Joannis 161 construxit, et commorantem circumquaque multitudinem praedicatione continua ad fidem vocabat 162 . Sed haec antiquus hostis tacite non ferens, non occulte vel per somnium, sed aperta visione ejusdem Patris oculis sese ingerebat, et magnis clamoribus vim se perpeti conquerebatur, ita ut voces illius etiam fratres audirent, quamvis imaginem minime cernerent. Ut enim discipulis suis venerabilis Pater dicebat, corporalibus ejus oculis idem antiquus hostis teterrimus et succensus apparebat, qui in eum ore oculisque flammantibus saevire videbatur. Jam vero quae diceret audiebant omnes: prius enim hunc vocabat ex nomine. Cui cum vir Dei minime responderet, ad ejus mox contumelias erumpebat. Nam cum clamaret, dicens: Benedicte, Benedicte, et eum sibi nullo modo respondere conspiceret, protinus adjungebat: Maledicte, non Benedicte, quid mecum habes? quid me persequeris? Sed jam nunc spectanda 163 sunt contra Dei famulum antiqui hostis nova certamina, cui pugnam quidem volens intulit, sed occasiones victoriae ministravit invitus.
 
 ### CAPUT IX.
 
 
-[0152C] {#pl.66.0152c}
+[152C] {#pl.66.152c}
 CAPUT IX.
 
 ### ΚΕ ΦΑΛ. Θ'. Περὶ λίθου παμμεγέθους διὰ προσευχῆς αὐτοῦ ἐλαφροῦ γενομένου.
 ΚΕ ΦΑΛ. Θ'. Περὶ λίθου παμμεγέθους διὰ προσευχῆς αὐτοῦ ἐλαφροῦ γενομένου.
 
 
-[0153A] {#pl.66.0153a}
+[153A] {#pl.66.153a}
 Ἑν μιᾶ τῶν ἡμερῶν, τῶν ἀδελφῶν, κτιζόντων τὴν τοῦ κελλίου οἴκησιν 164 ἔνθα τὸν ἅγιον ἡσυχάζειν ἐχρήν, λίθος ἐν τῶ μέσω ἔκειτο, ὃν ἐν τῶ κτίσματι θεῖναι οἱ ἀδελφοὶ ἐβούλοντο. Ἐν δὲ τῶ ἐλθεῖν ἐπὶ τὸ κινῆσαι τὸν λίθον τρεῖς τὸν ἀριθμὸν τοὺς ἀδελφοὺς, τοῦτον ἀπὸ τῆς γῆς κουφίσαι οὐκ ἴσχυσαν. Πλεῖστοι δὲ πάλιν συνελθόντες, καὶ μηδὲν ὀνήσαντες 165 , διέμεινεν ὁ λίθος ἀσάλευτος, ὥστε δοκεῖν αὐτοῖς ἐῤῥιζωμένον ἐν τῆ γῆ αὐτὸν εἶναι. Τοῦτο δὲ πᾶσι φανερὸν γέγονεν, ὅτι ἐπάνω αὐτοῦ αὐτὸς ὁ διάβολος ἐκαθέζετο, ὃν τοσούτων ἀνδρῶν χεῖρες κινῆσαι οὐκ ἴσχυον. Ἐν ἀπορία δὲ γενόμενοι οἱ ἀδελφοὶ πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον ἀπέστειλαν, ἐπὶ τῶ αὐτὸν σκυλέντα 166 ἀποδιῶξαι τὸν ἐχθρὸν διὰ τῆς ἑαυτοῦ πρὸς Θεὸν πρεσβείας, ὅπως τὸν λίθον ἆραι δυνηθῶσι. Ὅστις εὐθέως παραγεγονὼς, καὶ εὐχὴν ποιήσας, ἐπέστρεψε τοῖς μαθηταῖς ἆραι τὸν λίθον. Τοσαύτη δὲ εὐκόλω σπουδῆ ὁ λίθος ἤρθη, ὥστε νομίζειν αὐτοὺς μηδὲν Βάρος αὐτὸν ἐσχηκέναι, τὸ πρότερον ἀκίνητον ὄντα.
 
 ### CAPUT IX. De ingenti saxo per viri Dei orationem levato.
 
 
-[0153B] {#pl.66.0153b}
+[153B] {#pl.66.153b}
 CAPUT IX. De ingenti saxo per viri Dei orationem levato.
 
 
-[0154A] {#pl.66.0154a}
+[154A] {#pl.66.154a}
 Quadam die dum fratres habitacula ejusdem cellae 167 construerent, lapis in medio jacebat quem in aedificium levare decreverant. Cumque eum duo vel tres movere non possent, plures adjuncti sunt, sed ita immobilis mansit, ac si radicitus in terra teneretur: ut palam daretur intelligi, quod super eum ipse per se antiquus hostis sederet, quem tantorum virorum manus movere non possent. Difficultate igitur facta, ad virum Dei missum est ut veniret, et orando hostem repelleret ut lapidem levare possent. Qui mox venit, et orationem faciens benedictionem dedit, et tanta lapis celeritate levatus est, ac si nullum prius pondus habuisset.
 
 ### CAPUT X.
@@ -338,343 +337,343 @@ CAPUT X.
 ΚΕ ΦΑΛ. Ι'. Περὶ 168 τοῦ εὑρεθέντος χαλκοῦ ζωδίου, ὅθεν ἐξῆλθεν ἐν φαντασία τὸ πῦρ.
 
 
-[0153B] {#pl.66.0153b}
+[153B] {#pl.66.153b.2}
 Ἔδοξεν οὖν τῶ ἁγίω τοῖς οἰκείοις ἐπιτρέψαι μαθηταῖς, ἵνα ἐν τῶ τὸπω ἐκείνω, ἐν ὧ ὁ λίθος τὸ πρὶν ἔκειτο, τὴν γῆν ὀρύξωσι· κατὰ τὸ προσταχθὲν αὐτοῖς οὖν, βαθὺ ὤρυγμα πεποιηκότες, εἴδωλον χαλκοῦν εὗρον ἐκεῖσε, ὄπερ ὲν τῶ μαγειρείω ῥιφὲν, αἰφίδιον πῦρ ἐξῆλθεν ἀπ αὐτοῦ, καὶ ἐν ὀφθαλμοῖς πάντων τῶν μοναχῶν ἐδειξε ταῖς ἑαυτοῦ φαντασίαις, ὡς ὅτι ἅπαν τὸ τοῦ μαγειρείου κτίσμα κατεκαύθη. Ἤρξαντο οὖν οἱ ἀδελφοὶ ἐν θορύβω πολλῶ ὕδωρ ἐπιχέειν, ὡς δῆθεν σβεννύοντες τὴν ἐν ὀφθαλμοῖς αὐτῶν ἀπὸ τοῦ ἐχθροῦ φαντασιώδη φλόγα γεγονυῖαν. Αἰσθόμενος δὲ ὁ τοῦ Θεοῦ ἄνθρωπος τοὺς ἀδελφοὺς ἐν θορύβω πολλῶ γεγονότας, καὶ τὴν αἰτίαν παρ αὐτῶν ἐγνωκὼς, ἐν τῶ μαγειρείω παραγέγονε, καὶ τὸ πῦρ ὅπερ ἔλεγον οἱ ἀδελφοὶ ὁρᾶν, αὐτὸς ἔφασκε μηδαμῶς τοῦτο θεωρεῖν, εὐθέως δὲ τὴν κεφαλὴν τῶ Θεῶ κατὰ τὸ συνῆθες εἰς προσευχὴν κλίνας, ἐδέετο ὑπὲρ τοῦ ἀπελθεῖν 169 ἀπὸ τῶν ὀφθαλμῶν τῶν ἀδελφῶν τὴν φανεῖσαν αὐτοῖς τοῦ ἐχθροῦ φαντασιώδη χλεύην. Ἀναστὰς δὲ ἀπὸ τῆς προσευχῆς, τοὺς ἀπατηθέντας τῶν ἀδελφῶν ὀφθαλμοὺς ἐῤῥωμένους εν τῆ τοῦ σώματος φυσικῆ ὁράσει ἀποκατέστησε διὰ τῆς αὐτοῦ πρὸς τὸν Θεὸν ἑκεσίας, ὥστε οὐκέτι ἐθεάσαντο τὸ τοῦ μαγειρείου κτίσμα ταῖς τοῦ διαβόλου φλογαῖς καιόμενον. 170 ἀλλ ἐν ὀρθαλμοῖς αὐτῶν ὡρᾶτο ἄφλεκτον καὶ ἀσάλευτον.
 
 ### CAPUT X. De phantastico coquinae incendio.
 
 
-[0153C] {#pl.66.0153c}
+[153C] {#pl.66.153c}
 CAPUT X. De phantastico coquinae incendio.
 
 
-[0154B] {#pl.66.0154b}
+[154B] {#pl.66.154b}
 Tunc in conspectu viri Dei placuit ut in eodem loco terram foderent. Quam dum fodiendo altius penetrarent, aereum illic idolum fratres invenerunt. Quo ad horam casu in coquinam projecto, exire ignis repente visus est, atque in cunctorum monachorum oculis quia omne ejusdem coquinae aedificium consumeretur ostendit. Cumque jaciendo aquam, et ignem quasi exstinguendo perstreperent, pulsatus eodem tumultu vir Dei advenit. Qui eumdem ignem in oculis fratrum esse, in suis vero non esse considerans, caput protinus in orationem flexit, et eos quos phantastico reperit igne deludi, revocavit fratres, ut oculos suos signarent monuit, ut et sanum 171 illud coquinae aedificium assistere cernerent, et flammas quas antiquus hostis finxerat, non viderent.
 
 ### CAPUT XI.
 
 
-[0154C] {#pl.66.0154c}
+[154C] {#pl.66.154c}
 CAPUT XI.
 
 ### ΚΕ ΦΑΛ. ΙΑ'. Περὶ τοῦ συντριβέντος παιδὸς ἐν τῶ συμπτώματι.
 ΚΕ ΦΑΛ. ΙΑ'. Περὶ τοῦ συντριβέντος παιδὸς ἐν τῶ συμπτώματι.
 
 
-[0155A] {#pl.66.0155a}
+[155A] {#pl.66.155a}
 Πάλιν οἰκοδομούντων τῶν ἀδελφῶν τοῖχον, καὶ εἰς ὕψος τὸ κτίσμα ἄγειν σπευδόντων, ὁ τοῦ Θεοῦ θεράπων εἰς τὸ ἑαυτοῦ κέλιον σχολάζων ἦν ἐν τῆ προσευχῆ· ὧτινι ὁ παμμίαρος ἐχθρὸς ἐπιχαιρόμενος τῶ δοκεῖν ὤφθη, καὶ ὅτι πρὸς τοὺς ἐν τῆ οἰκοδομῆ ἐργαζομένους 172 ἐπορεύετο, ἐμήνυσεν. Ὅπερ γνοὺς ὁθεοφόρος ἀνὴρδιὰ μηνύσεως ταχυτάτης τοῖς ἀδελφοῖς ἐσήμανε λέγων· « Τέκνα, προσέχετε ἑαυτοῖς ὅτι πρὸς ὑμᾶς τῆ ὥρα ταύτη ὁ πειράζων διάβολος ἔρχεται. » Ὁ δὲ τὴν ἀγγελίαν τοῖς ἀδελφοῖς ἀγαγὼν, μήπω ταύτην ἐξαγγεῖλαι φθάσας 173 , ἰδοὺ τὸ πονηρὸν πνεῦμα τὸν κτιζόμενον τοῖχον κατέστρεψε 174 , καὶ ἕνα μοναχὸν ἔτι νέαν ἄγοντα τὴν ἡλικίαν, υἱὸν γενόμενον κοριαλίου 175 τινὸς, τὸ γεγονὸς σύμπτωμα συνέτριψεν. Οἱ δὲ τοῦ ἁγίου μαθηταὶ τοῦτο ἑωρακότες καὶ 176 περίλυποι γενόμενοι, οὐ τοσοῦτον διὰ τὴν τοῦ τοίχου καταστροφὴν, ὅσον διὰ τὸν τοῦ ἀδελφοῦ κίνδυνον, τῶ σεβασμίω πατρὶ Βενεδίκτω μετὰ δακρύων προσῆλθον, τὸ συμβὰν ἀναγγέλλοντες. Ὁ δὲ συμπαθέστατος πατὴρ προσέταξε τοῦτον πρὸς ἑαυτὸν ἐνεχθῆναι, ὅντινα ταῖς χερσὶν ἆραι οὐκ ἴσχυσαν, καθ ὅτι οἱ πεπτωκότες λίθοι ἀπὸ τοῦ τοίχου οὐ μόνον αὐτοῦ τὸ σῶμα, ἀλλὰ καὶ τὰ ὀστᾶ συνέτριψαν. Ἀδυνάτως οὖν ἔχοντες ταῖς χερσὶν, ὡς εἴρηται, τοῦτον ἆραι, ἀναγκαῖον ἢτήσαντο 177 ἐν σαγίω ἀνακλῖναι αὐτὸν, καὶ οὕτως πρὸς τὸν σημειοφόρον ἀγαγεῖν Βενέδικτον. Παραυτὰ δὲ ἐκέλευσεν αὐτὸν ἀναθῆναι ἐν τῶ ἑαυτοῦ ψιαθίω ἐν ὧ εὔχεσθαι εἰώθει· καὶ ἐκβαλὼν ἔξω τοὺς ἀδελφοὺς, καὶ τὴν θύραν τοῦ κελλίου ἀποκλείσας, ἑαυτὸν εἰς προσευχὴν ἐκδέδωκε· καὶ κλίνας γόνυ τὸν Θεὸν ἱκέτευεν ὑπὲρ τῆς τοῦ συντριβέντος ἀδελφοῦ ἰάσεως. Καὶ ἦν ἰδεῖν ἐν τῆ ῶρα ἐκείνη θαῦμα ἀληθῶς φρίκης καὶ ἐκστάσεως ἄξιον· μετὰ γὰρ την τῆς προσευχῆς τελείωσιν, παραυτίκα ὁ νεανίας μόνος ἀνέστη ὑγιὴς ὅλω τῶ σώματι. Ὁ δὲ ἅγιος τοῦτον πάλιν ἀπέστειλε πρὸς τοὺς ἀδελφοὺς, ἐπὶ τῶ σὺν αὐτοῖς ἐργάζεσθαι ἐν τῆ τοῦ συμπεπτωκότος τοίχου οἰκοδομῆ. Ὁ δὲ ἐξθρὸς προσδοκήσας τῆ ἑαυτοῦ ἀπατηλῆ ἐνεργεία, διὰ τοῦ παρ αὐτοῦ ἐπινοηθέντος κινδύνου θάνατον ἐπαγαγεῖν τῶ ἀδελφῶ, μᾶλον δι αὐτοῦ κατησχύνθη, καὶ χλεύην, ἥνπερ τῶ μακαρίω ἡτοίμασεν ἑαυτῶ ἐπεσπάσατο, ὄνειδός τε καὶ καταφρόνησις παρὰ τοῖς τοῦ ἁγίου μαθηταῖς γενόμενος 178 . Ἐντεῦθεν λοιπὸν ὁ τοῦ Θεοῦ ἄνθρωπος προφητείας χάριν παρὰ Θεοῦ ἐκομίσατο τοῦ προλέγειν τὰ μέλλοντα, καὶ μηνύειν ὡς ἐνεστῶτα.
 
 ### CAPUT XI. De puerulo monacho parietis ruina confracto, et ejus oratione sanato.
 
 
-[0155C] {#pl.66.0155c}
+[155C] {#pl.66.155c}
 CAPUT XI. De puerulo monacho parietis ruina confracto, et ejus oratione sanato.
 
 
-[0156A] {#pl.66.0156a}
+[156A] {#pl.66.156a}
 Rursus dum fratres parietem, quia res ita exigebat, paulo altius aedificarent, vir Dei in orationis studio intra cellae suae claustra morabatur. Cui antiquus hostis insultans apparuit, et ei quod ad laborantes fratres pergeret indicavit. Quod vir Dei per nuntium celerrime fratribus indicavit, dicens: Fratres, caute vos agite, quia ad vos hac hora malignus spiritus venit. Is qui mandatum detulit, vix verba compleverat, et malignus spiritus eumdem parietem qui aedificabatur evertit, atque unum puerulum monachum cujusdam curialis filium opprimens, ruina contrivit. Contristati omnes ac vehementer afflicti non damno parietis, sed contritione fratris, venerabili Patri Benedicto studuerunt celeriter cum gravi luctu nuntiare. Tunc idem Pater Benedictus dilaceratum puerum ad se deferri jubet. Quem portare non nisi in sago 179 potuerunt: quia collapsi saxa parietis, non solum ejus membra, sed etiam ossa contriverant. Praecepitque vir Dei statim eum in cella sua in psiathio 180 , quod vulgo matta vocatur 181 , in quo orare consueverat, projici, missisque foras fratribus cellam clausit: qui orationi instantius quam solebat incubuit. Mira res, eadem hora hunc incolumem, atque ut prius valentem ad eumdem iterum laborem misit, ut ipse quoque parietem cum fratribus perficeret, de cujus se interitu antiquus hostis Benedicto insultare credidisset.
 
 ### CAPUT XII.
 
 
-[0156B] {#pl.66.0156b}
+[156B] {#pl.66.156b}
 CAPUT XII.
 
 ### ΚΕ ΦΑΛ. ΙΒ'. Περὶ τῶν μοναχῶν τῶν μεταλαμβανόντων τροφῆς παρὰ τὸν κανόνα.
 ΚΕ ΦΑΛ. ΙΒ'. Περὶ τῶν μοναχῶν τῶν μεταλαμβανόντων τροφῆς παρὰ τὸν κανόνα.
 
 
-[0155C] {#pl.66.0155c}
+[155C] {#pl.66.155c.2}
 Παράδοσις κανονικὴ ὑπὸ τοῦ ἁγίου ἐν τῆ μονῆ ὑπῆρχε νομοθετηθεῖσα, ἵνα ἀποστελλομένων ἀδελφῶν εἰς διακονίαν, μήτε βρώσεως, μήτε πόσεως μεταλάβωσι, μέχρις ἂν ἐν τῆ μονῆ ὑποστρέψωσι· καὶ οὕτως ὁ κανὼν ἀκριβὴς παρ αὐτῶν ἐφυλάττετο. Ἐν μιᾶ οὖν τῶν ἡμερῶν, τινὲς τῶν ἀδελφῶν εἰς διακονίαν ὑπὸ τοῦ τιμίου τούτου ἀνδρὸς ἐστάλησαν· συνέβη οὖν τοὺς σταλέντας μοναχοὺς διάστημα πολὺ τῆς ὁδοῦ διανύσαντας, καὶ μὴ φθάσαντας ἐπαναλῦσαι ἐν τῆ μονῆ ὀψίας ἤδη γενομένης, καὶ τῆς ὥρας κατεπειγούσης, καταλῦσαι πρός τινα σεμνοτάτην παρθένον, καὶ ἐν τῶ κελλίω αὐτῆς μεταλαβεῖν τροφῆς· Ἀπέστειλαν δὲ ἕνα τῶν ἀδελφῶν πρὸς τὸν ἡγιασμένον πατέρα Βενέδικτον πρὸς τὸ αἰτήσασθαι εὐχὴν κατὰ τὸ ἔθος, ἵνα μεταλάβωσι τροφῆς· ὁ δὲ προγνωστικὸς ἐκεῖνος πατὴρ ἢρώτησεν αὐτὸν, 182 λέγων· « Ποῦ μετελάβετε τροφῆς; » ὁ δὲ ἀπεκρίνατο, « Οὐδαμοῦ, πάτερ· » πρὸς οὓς ὁ ἅγιος ἔφη· « Ἵνα τί οὕτω ψεύδεσθε; οὐχὶ ἐν τῶ κελλίω τῆσδε τῆς παρθένου 183 κατελύσατε, καὶ τροφῆς μετελάβετε; οὐχὶ τούτων κἀκείνων τῶν ἐδεσμάτων ἐγεύσασθε; οὐχὶ τοσαῦτα ποτήρια ἐπίετε; » Τῆ ἐπαύριον δὲ ἐπανελθόντων τῶν μοναχῶν 184 ἐκ τῆς προσταχθείσης αὐτοῖς διακονίας, σοφῶς 185 τε καὶ ἐπιστημόνως ὑπὸ τοῦ πατρὸς διελεγχθέντες 186 , τὴν τε οἰκίαν τῆς γυναικὸς καὶ τὰ εἴδη τῶν Βρωμάτων, καὶ τὸ μέτρον 187 τῶν ποτηρίων φανερώσαντες, ἑαυτοὺς καταγνόντες πρὸς τοὺς τιμίους αὐτοῦ πόδας ἔπεσαν, ἡμαρτηκέναι ὁμολογοῦντες· αὐτὸς δὲ ὁ πραότατος πατὴρ εὐθέως τὸ σφάλμα αὐτοῖς συνεχώρησε, πληροφορηθεὶς τοῦτο. ὡς ἀπόντος αὐτοῦ, οὐ μὴ τοῦ λοιποῦ παραβῶσι τὴν παραδοθεῖσαν αὐτοῖς ὑπὸ τοῦ ἁγίου ἐντολὴν, ὅνπερ ἐν πνεύματι ἁγίω συμπαρόντα αὐτοῖς καὶ ἀποῦσιν ἔγνωσαν. 188
 
 ### CAPUT XII. De monachis qui extra cellam comederant.
 
 
-[0157B] {#pl.66.0157b}
+[157B] {#pl.66.157b}
 CAPUT XII. De monachis qui extra cellam comederant.
 
 
-[0156C] {#pl.66.0156c}
+[156C] {#pl.66.156c}
 Coepit vero inter ista vir Dei prophetiae etiam spiritu pollere, ventura praedicere, praesentibus etiam absentia nuntiare 189 . Mos etenim cellae fuit, ut quoties ad responsum 190 aliquod egrederentur fratres, cibum potumque extra cellam minime sumerent. Cumque hoc de usu regulae sollicite servaretur, quadam die ad responsum fratres egressi sunt, et in eo tardiori compulsi sunt hora demorari. Qui manere juxta religiosam feminam noverant, cujus ingressi habitaculum sumpserunt cibum. Cumque jam tardius ad cellam rediissent, benedictionem Patris ex more petierunt. Quos ille protinus percontatus est, dicens: Ubi comedistis? Qui responderunt: Nusquam. Quibus ille ait: Quare ita mentimini? Nunquid illius talis feminae habitaculum non intrastis? nunquid hos atque illos cibos non accepistis? nunquid tot calices non bibistis? Cumque eis venerabilis Pater et hospitium mulieris, et genera ciborum, et numerum potionum diceret, recognoscentes cuncta quae egerant, ad ejus pedes tremefacti ceciderunt, et se deliquisse confessi sunt. Ipse autem protinus culpam pepercit 191 , perpendens quod in ejus absentia ultra non facerent, quem praesentem sibi esse in spiritu scirent.
 
 ### CAPUT XIII.
 
 
-[0158B] {#pl.66.0158b}
+[158B] {#pl.66.158b}
 CAPUT XIII.
 
 ### ΚΕ ΦΑΛ. ΙΓ'. Περὶ τοῦ σαρκικοῦ ἀδελφοῦ Βαλεντίνου μοναχοῦ.
 ΚΕ ΦΑΛ. ΙΓ'. Περὶ τοῦ σαρκικοῦ ἀδελφοῦ Βαλεντίνου μοναχοῦ.
 
 
-[0157B] {#pl.66.0157b}
+[157B] {#pl.66.157b.2}
 Ἀνήρ τις ὑπῆρχε, κοσμικὸς μὲν τῶ σχήματι, σπουδαῖος δὲ τοῖς τρόποις καὶ λίαν φιλομόναχος, ἀδελφὸς τυγχάνων Βαλεντίνου μονάζοντος, οὗ καὶ τὸ πρότερον μνείαν πεποίημαι. Ὅς τις κατ ἐνιαυτὸν παρέβαλε πρὸς τὸν σημειοφόρον πατέρα Βενέδικτον ἐπὶ τὸ ἀπολαύειν τῆς τούτου ψυχωφελοῦς διδασκαλίας, καὶ ἐπισκέψεως χάριν Βαλεντίνου τοῦ ἑαυτοῦ ἁδελφοῦ. Οὗτος τοίνυν ὁ ἀνὴρ νομοθεσίαν ἑαυτῶ ἦν δεδωκὼς, ἵνα ἐξερχόμενος ἐκ τῆς ἑαυτοῦ οἰκίας μηδαμῶς μεταλάβη τροφῆς, μέχρις ἂν τῆς τοῦ ἁγίου ἀξιωθῆ εὐχῆς, ἣν καὶ διεφύλαττεν. Ἐν μιᾶ οὖν ὁδεύοντος αὐτοῦ ἐπὶ τὸ μοναστήριον, αἰφνίδιον γέγονέ τις αὐτῶ συνοδοιπόρος, ἄγνωστος παντελῶς, ὅστις ἐπεφέρετο ἐδεσμάτων ποικιλίαν. Βραδυτάτης οὖν ὥρας παρελθούσης, εἷπε πρὸς αὐτὸν ὁ συνοδοιπόρος· « Δεῦρο, ἀδελφὲ, γευσώμεθα, μήπως ἀτονήσωμεν ἐν τῆ ὁδῶ· » πρὸς ὃν ἀποκριθεὶς εἶπεν· « Ἀπέστω, ἀδελφὲ, οὐ μὴ ποιήσω τοῦτο, διότι πρὸς τὸν σεβάσμιον πατέρα Βενέδικτον νῆστις ἔχω συνήθειαν ἀπέρχεσθαι » Ταύτην τὴν ἀπόκρισιν δεξάμενος πρὸς ὀλίγον ἡσύχασεν· ὁδεύσαντος δὲ ὀλίγον τῆς ὁδοῦ διάστημα, πάλιν ὁ συνοδοιπόρος τοῦτον τροφῆς μεταλαβεῖν προετρέπετο, ὁ δὲ ὑπακοῦσαι τούτου οὐκ ἢνέσχετο, ἀλλὰ τὴν πορείαν νῆστις διήνυσε. Πάλιν οὖν διάστημα πλεῖστον ὁδεύσαντες, ἐκ μήκους δὲ τοῦ μοναστηρίου ὄντες, ἦλθον ἐπί τινα τόπον τερπνὸν, ἐν ὧ πηγὴ διαυγεστάτου 192 ὕδατος ὑπῆρχε, καὶ λιβάδιον εὐανθές. Τότε ὁ συνοδοιπόρος τοῦτον αὖθις προτρεπόμενος ἔλεγεν· « Ἰδοὺ ὕδωρ, ἰδοὺ λιβάδιον, ἰδού ἐπιτήδειος τόπος, ἐν ὧ δυνησόμεθα τροφῆς μετασχεῖν καὶ ἀναθῆναι ὀλίγον, ὅπως τὴν ὁδὸν ἡμῶν ἀκόπως ἀνύσωμεν. » Ἀρεσθεὶς οὖν τῆ τοῦ τόπου τερπνότητι, καὶ δελεασθεὶς τῆ τοῦ συνοδοιπόρου τρισσῆ συμβουλία, ἀναπεσὼν καὶ συνεστιασθεὶς αὐτῶ ἀναστάς εἴχετο τῆς εἰς τὸ μοναστήριον ἀπαγούσης ὁδοῦ. Ὁψίας δὲ γενομένης κατέλαβε τὸ τοῦ ἁγίου πατρὸς κελλίον, καὶ δὴ μηνυθεὶς ἐδέξον ὑπὸ τοῦ σεβασμίου ἀνδρὸς Βενεδίκτου 193 . Πεσὼν οὖν ἐπὶ τὴν γῆν, εὐχὴν ἢτήσατο λαβεῖν. Ὁ δὲ προορατικὸς ἐκεῖνος ἀνὴρ τὸ παράπτωμα ὅπερ κατὰ τὴν ὁδὸν αὐτῶ συνέβηκεν 194 , ὠνείδισε, λέγων· « Τί ἐστιν, ἀδελφὲ, ὅπερ ὁ ἐχθρός σοι διὰ τοῦ συνοδοιπόρου κατειργάσατο; τὸ πρῶτον πλανῆσαί σε οὐκ ἴσχυσεν, εἰς τὸ δεύτερον δελεάσαι σε οὐκ ἢδυνήθη εἰς τὸ τρίτον ἐνίκησε καὶ ἐν οἷς ἢθέλησε κατέλαβε. Τότε ἐκεῖνος τήν ἁμαρτίαν τοῦ ἑαυτοῦ ἀσθενοῦς λογισμοῦ γνωρίσας, τοῖς τοῦ ἁγίου ποσὶ προσκυλινδούμενος, τοσούτω μᾶλλον 195 ἤρξατο θρηνεῖν τε καὶ αἰδεῖσθαι τὸ ἑαυτοῦ σφάλμα ὅσον ἑαυτῶ 196 ἐπέγνω ἡμαρτηκέναι, καὶ ἐν τῆ τοῦ πατρὸς ἀπουσία γενομένην αὐτῶ ὑπὸ τοῦ ἐχθροῦ συμφορὰν, ἐπέγνω σαφῶς ἐν τοῖς τοῦ πατρὸς ὀφθαλμοῖς ταύτην πεπραχέναι.
 
 
-[0159A] {#pl.66.0159a}
+[159A] {#pl.66.159a}
 ΠΕ ΤΡ. Ἐγὼ τοῦ ἁγίου τούτου ἀνδρὸς τὰς πράξεις ἀκούων, ἐν μὲεν τῶ προορᾶν τὰ μέλλοντα, καὶ τὰ ἐν κρυφῆ δρώμενα εἰς φανερὸν ἄγειν, τοῦ Ἐλισσαίου τὸ πνεῦμα ἐν αὐτῶ ὑπάρχειν ὁρῶ, ὅτι ἀπόντι τῶ μαθητῆ, ὡς παρὼν τὰ κατὰ αὐτοῦ διέγνω.
 
 ### CAPUT XIII. De fratre Valentiniani monachi, quem vir Dei in via comedisse cognovit.
 
 
-[0159B] {#pl.66.0159b}
+[159B] {#pl.66.159b}
 CAPUT XIII. De fratre Valentiniani monachi, quem vir Dei in via comedisse cognovit.
 
 
-[0158B] {#pl.66.0158b}
+[158B] {#pl.66.158b.2}
 Frater quoque Valentiniani ejus monachi, cujus superius memoriam feci, vir erat laicus, sed religiosus. Qui ut servi Dei orationem perciperet, et germanum fratrem videret, annis singulis de loco suo ad cellam ejus jejunus venire consueverat. Quadam igitur die dum iter ad monasterium faceret, sese illi alter viator adjunxit, qui sumendos cibos in itinere portabat. Cumque jam hora tardior excrevisset, dixit: Veni frater, sumamus cibum, ne lassemur in via. Cui ille respondit: Absit, frater, hoc non faciam, quia ad venerabilem Patrem Benedictum jejunus semper pervenire consuevi. Quo responso percepto, ad horam conviator tacuit. Sed cum post hoc aliquantulum itineris spatium egissent, rursus admonuit ut manducarent. Noluit consentire qui jejunus pervenire decreverat. Tacuit quidem qui ad manducandum invitaverat, et cum eo jejunus adhuc pergere ad modicum consensit. Cumque iter longius agerent, et eos tardior hora fatigaret ambulantes, invenerunt in itinere pratum et fontem, et quaeque poterant ad reficiendum corpus delectabilia videri. Tunc conviator ait: Ecce aqua, ecce pratum, ecce amoenus locus, in quo possumus refici et parum quiescere, ut valeamus iter nostrum postmodum incolumes explere. Cum igitur et verba haec auribus, et loca oculis blandirentur, tertia admonitione persuasus, consensit et comedit: vespertina vero hora pervenit ad cellam. Praesentatus autem venerabili Benedicto Patri, sibi orationem dari petiit: sed mox ei vir sanctus hoc quod in via egerat improperavit, dicens: Quid est, frater, quod malignus hostis, qui tibi per conviatorem tuum locutus est, semel tibi persuadere non potuit, secundo non potuit, at tertio suasit 197 , et te ad hoc quod voluit superavit? Tunc ille reatum infirmae suae mentis agnoscens, ejus pedibus provolutus, tanto magis coepit culpam deflere et erubescere, quanto se cognovit etiam absentem in Benedicti Patris oculis deliquisse.
 
 
-[0160A] {#pl.66.0160a}
+[160A] {#pl.66.160a}
 Petr. Ego sancti viri praecordiis Elisaei (IV Reg. V) spiritum video inesse, qui absenti discipulo praesens exstitit.
 
 ### CAPUT XIV.
 
 
-[0160B] {#pl.66.0160b}
+[160B] {#pl.66.160b}
 CAPUT XIV.
 
 ### ΚΕ ΦΑΛ. ΙΔ'. Περὶ Τοτίλα τοῦ ῥηγὸς πειράσαντος τὸν ἅγιον.
 ΚΕ ΦΑΛ. ΙΔ'. Περὶ Τοτίλα τοῦ ῥηγὸς πειράσαντος τὸν ἅγιον.
 
 
-[0159B] {#pl.66.0159b}
+[159B] {#pl.66.159b.2}
 ΓΡΗ ΓΟΡΙΟΣ. Δέον ἐστὶ, Πέτρε, ἡσυχάζειν σε τέως, ὅπως ἀκούσης 198 τὰ μέγιστα. Ἐν τοῖς τῶν Γότθων καιροῖς, ὁ τούτων ῥὴξ Τοτίλας τὸ ὄνομα, ἀκηκοὼς τὰ τοῦ ἁγίου κατορθώματα, καὶ ὅτι προφητικοῦ χαρίσματος ἀνάπλεως τυγχάνει, ἐπὶ τὸ μοναστήριον ὥρμησεν ἐλθεῖν. Καὶ δὴ μήκοθεν τοῦ μοναστηρίου στὰς, τὴν ἑαυτοῦ παρουσίαν τῶ μακαρίω ἐμήνυσεν. Ὁ δὲ ἅγιος ἐπέστρεψε τοῦ παραγενέσθαι αὐτὸν πρὸς αὑτόν. Ἐκεῖνος δὲ λογισάμενος ἐν ἑαυτῶ ἀδύνατον εἴναι φθαρτὸν ἄνθρωπον ὄντα προφητικῆς χάριτος μετασχεῖν 199 , τοῦτον πειρᾶσαι ἐτόλμησεν. Ἕνα δέ τινα τῶν αὑτοῦ σπαθαρίων, Ῥίγγωνα, ;εγόμενον, ἢμφίασε τοῖς ἑαυτοῦ ἱματίοις, καὶ τοῖς ὑποδήμασιν ὑπέδησεν, καὶ τοῦτον ;εν τῶ ἑαυτοῦ ὀνόματι πορευθῆναι πρὸς τὸν ἄνθρωπον τοῦ Θεοῦ ἐκέλευσεν, ὡς δῆθεν πειράζων αὐτὸν, παρασχόμενος αὐτῶ δορυφόρους πλείονας. Σὺν αὐτοῖς δὲ καὶ κόμητας ἀπέστειλε, τουτέστι Βουλτερῖκον, Ῥουδερῖκον, καὶ Βρινδῖνον, ἐκ δεξιῶν τε αὐτοῦ καὶ ἐξ εὐωνύμων πλήθη ἀρχόντων καὶ στρατιωτῶν πορευθῆναι προσέταξεν 200 , οἰόμενος διὰ τῆς ἐπιπλάστου ταύτης καὶ ψευδοῦς θεωρίας ἀπατῆσαι τὸν τοῦ Θεοῦ δοᾶλον. Ὡς δὲ τὸ μοναστήριον κατέλαβεν ὑπὸ τῆς τῶν στρατιωτῶν τε καὶ ἀξιωματικῶν δορυφορούμενος τάξεως, συνέβη τὸν ἅγιον ἔν τινι ὑψηλῶ τόπῶ καθήμενον θεωρεῖν τοῦτον ἐρχόμενον· καὶ ἀπὸ διαστήματος ὄντος αὐτοῦ ἐξ οὖπερ ἡ τοῦ ἀγίου φωνὴ ἢδύνατο παρ ἐκείνου ἀκουσθῆναι, ἔκραξεν ὁ ἅγιος, λέγων· « Ἀπόθου, τέκνον, ἀπόθου τοῦτο ὅπερ ἐνδέδυσαι, οὐκ ἔστι γὰρ σόν· » Ὁστις Ῥίγγων ταῦτα ἀκούσας παρ αὐτοῦ πεσὼν ἐπί τὴν ἐξέστη, μετανοῶν ἐφ οἷς ἐδρασεν, ὅτι τοιοῦτον ἅγιον, καὶ διορατικώτατον ἄνδρα διαχλευάσαι ἀπετόλμησε. Πάντες οὖν οἱ σὺν αὐτῶ ὄντες τῶ ἀνθρώπω τοῦ Θεοῦ ἐπὶ τὴν γῆν προσεκύνησαν. Ἀναστάντες δὲ οὐδαμῶς τῶ ἁγίω πλησιάσαι ἐτόλμησαν, ἀλλὰ πρὸς τὸν ἑαυτῶν ῥῆγα ὑπέστρεψαν τρέμοντες, καὶ ἑαυτοὺς μεμφόμενοι ἐπὶ τῆ οἰκεία κουφότητι.
 
 ### CAPUT XIV. De simulatione regis Totilae deprehensa.
 
 
-[0161A] {#pl.66.0161a}
+[161A] {#pl.66.161a}
 CAPUT XIV. De simulatione regis Totilae deprehensa.
 
 
-[0160B] {#pl.66.0160b}
+[160B] {#pl.66.160b.2}
 Gregorius. Oportet, Petre, ut interim sileas, quatenus adhuc majora cognoscas. Gothorum namque temporibus, cum rex eorum Totila sanctum virum prophetiae habere spiritum audisset, ad ejus monasterium pergens, paulo longius substitit, eique se venturum esse nuntiavit. Cui dum protinus mandatum de monasterio fuisset ut veniret, ipse, sicut perfidae mentis fuit, an vir Dei prophetiae spiritum haberet explorare conatus est. Quidam vero ejus spatharius 201 Riggo dicebatur, cui calceamenta 202 sua praebuit, eumque indui vestibus regalibus fecit, quem quasi in persona sua pergere ad Dei hominem praecepit. In cujus obsequio tres qui sibi prae caeteris adhaerere consueverant, comites misit, scilicet, Vult, Ruderic, et Blidin, ut ante servi Dei oculos ipsum regem Totilam esse simulantes, ejus lateribus obambularent; cui alia quoque obsequia atque spatharios praebuit 203 , ut tam ex eisdem obsequiis quam ex purpureis vestibus rex esse putaretur. Cumque idem Riggo decoratus vestibus, obsequentum frequentia comitatus monasterium fuisset ingressus, vir Dei eminus sedebat. Quem venientem conspiciens, cum jam ab eo audiri potuisset, clamavit, dicens: Pone, fili, pone hoc quod portas: non est tuum. Qui Riggo protinus in terram cecidit, et quia tanto viro illudere praesumpsisset, expavit: omnesque qui cum eo ad hominem Dei veniebant, terrae consternati sunt. Surgentes autem, ad eum propinquare minime praesumpserunt, sed ad suum regem reversi, nuntiaverunt trepidi in quanta velocitate fuerant deprehensi.
 
 ### CAPUT XV.
 
 
-[0162A] {#pl.66.0162a}
+[162A] {#pl.66.162a}
 CAPUT XV.
 
 ### ΚΕ ΦΑΛ. ΙΕ '. Περὶ ἧς ἐξέθετο προφητείας τῶ αὐτῶ ῥηγί.
 ΚΕ ΦΑΛ. ΙΕ '. Περὶ ἧς ἐξέθετο προφητείας τῶ αὐτῶ ῥηγί.
 
 
-[0161A] {#pl.66.0161a}
+[161A] {#pl.66.161a.2}
 Τότε δι ἑαυτοῦ ὁ αὐτὸς ῥὴξ Τοτίλας πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον παραγέγονεν 204 . Ὃν ἡνίκα μήκοθεν καθεζόμενον ἐθεάσατο, οὐδαμῶς ἐτόλμησε προσεγγίσαι αὐτῶ, ἀλλ ἑαυτὸν ἐπὶ τὴν γῆν ῥίψας, ἐδέετο τῆς παρὰ τοῦ ἁγίου τυχεῖν συγχωρήσεως. Ὁ δὲ τοῦ Θεοῦ θεράπων τοῦτον δὶς καὶ τρὶς προσφωνήσας ἀναστῆναι, καὶ θεασάμενος τῶ φόβω αὐτὸν συσχεθέντα 205 μὴ ἀνιστάμενον, Βενέδικτος ὁ τοῦ κυρίου Ἰησοῦ Χριστοῦ οἰκέτης δι ἑαυτοῦ ἀναστῆσαι τὸν ῥηθέντα ῥῆγα Τοτίλαν κατηξίωσε, καὶ τοῦτον περὶ τοῦ ἑαυτοῦ διήλεγξε πράξεων. Καὶ ἐν ὀλίγοις ῥήμασι πάντα τὰ μέλλοντα αὐτῶ συμβεβηκέναι 206 προεμήνυσε, λέγων· « Πολλὰ κακὰ ἐποίησας καὶ ποιεῖς, λοιπὸν ἀπόστηθι τῆς ἀνομίας, καὶ μετανόησον κἂν ὀψέ ποτε· καὶ γὰρ ἐν Ῥώμη μέλλεις εἰσιέναι, καὶ θάλασσαν περάσαι ἔχεις, ἐννέα ἔτη βασιλεύσεις, τῶ δεκάτω δὲ ἔτει τελευτήσεις. » Ταῦτα ἀκούσας ὁ τῶν Γότθων ῥὴξ, καὶ τῆ ἀπροσδοκήτω τοῦ μακαρίου προφετηία ἔκθαμβος γενόμενος, ἔῤῥιψεν ἑαυτὸν ἐπὶ τὴν γῆν, καὶ εὐχὴν αἰτήσας, ἀνεχώρησε τῆς μονῆς· καὶ ἀπὸ τότε τῆς ἑαυτοῦ ὡμότητός τε καὶ ἀπανθρωπίας μετεποιήθη, διὰ τῆς τοῦ ὁσίου διδασκαλίας, καὶ ἐπωφελοῦς παραινέσηως. Καὶ οὐ μετὰ πολὺν χρόνον ἐν Ῥώμη εἰσῆλθε, καὶ ἐν Σικελία παραγέγονεν· δεκάτω δὲ ἔτει τῆς αὐτοῦ βασιλείας, ἡ θεία δίκη τοῦτον ζῆν οὐκ εἴασεν, ἀλλὰ κατὰ τὴν τοῦ ἁγίου προφητείαν, τὸ βασίλειον μετὰ τῆς ζωῆς ἀπώλεσεν. Ὅθεν λοιπὸν ὁ τῆς Κανουσίων ἐκκλησίας ἐπίσκοπος πρὸς τὸν μέγαν Βενέδικτον κατὰ τὸ σύνηθες παραβαλών· διὰ γὰρ τὴν τῆς πολιτείας αὐτοῦ ἁγιωσύνην σφόδρα τοῦτον ἢγάπα ὁ σεβάσμιος Βενέδικτος. Καθεσθέντων 207 οὖν αὐτῶν, καὶ λόγου κινηθέντος περί τε τῆς ἐν τῆ πόλει εἰσῆδου τοῦ ῥηγὸς Τοτίλα, καὶ τῆς τῶν Ῥωμαίων πόλεως ἀπωλείας, λέγει πρὸς τὸν μακάριον ὁ ἐπίσκοπος· « Διό τοῦ ῥηγὸς τούτου ἡ πόλις Ῥώμη καταλυθήσεται, πρὸς τὸ μηκέτι οἰκισθῆναι παρὰ ἀνθρώπων. » Πρὸς ὃν ὁ τοῦ Θεοῦ ἄνθρωπος ἀπεκρίθη· « Ἡ τῶν Ῥωμαίων πόλις ὑπὸ ἐθνῶν οὐ μὴ καταλυθήσεται, ἀλλ ἀνάγκαις 208 , ἀστραπαῖς τε καὶ σεισμοῖς σαλευθεῖσα τακήσεται ἐφ ἑαυτήν. » Καὶ ἰδοὺ τὰ μυστήρια τῆς τοῦ σεβασμίου ἀνδρὸς προφητείας ἡλίου λαμπρότερα ἐν ὀφθαλμοῖς πάντων πρόκειται· καὶ γὰρ ἐν αὐτῆ τῆ μεγίστη πόλει τὴν περικαλλῆ ταύτης κόσμησιν οὐχ ὁρῶμεν, ἀλλὰ καταχωσθέντας οἴκους, ἐκκλησίας ἐρημωθείσας διὰ τῶν ἐπιγεγονότων σεισμῶν κατανοοῦμεν, καὶ τὰ κτίσματα αὐτῆς παλαιωθέντα· ὑπὸ γὰρ τῶν συμπτωμάτων, καὶ τῶν συνεχῶν σεισμῶν ἡ τῶν οἰκοδομημάτων ποικιλία κατεῤῥυπώθη. Ταύτης τῆς θεοσδότου τοῦ ὁσίου ἀνδρὸς προφητείας τὴν ἐξήγησιν ἐποιήσατο πρός με Ὁνωρᾶτος ὁ τοῦ ἁγίου φοιτητής· ἔλεγε δὲ ταῦτα ὁ αὐτὸς εὐλαβέστατος Ὁνωρᾶτος οὐ παρὰ τοῦ ἁγίου ἀκηκοέναι, ἀλλὰ παρὰ ἀδελφῶν ἀληθευόντων πιστωθεὶς ἐμαρτύρει ταῦτα.
 
 ### CAPUT XV. De prophetia eidem regi Totilae et Canusinae civitatis antistiti facta.
 
 
-[0163] {#pl.66.0163}
+[163] {#pl.66.163}
 CAPUT XV. De prophetia eidem regi Totilae et Canusinae civitatis antistiti facta.
 
 
-[0162A] {#pl.66.0162a}
+[162A] {#pl.66.162a.2}
 Tunc per se idem Totila ad Dei hominem accessit: quem cum longe sedentem cerneret, non ausus accedere sese in terram dedit. Cui cum vir Dei bis terve diceret: Surge, sed ipse ante eum de terra erigi non auderet, Benedictus Christi Jesu famulus per semetipsum dignatus est accedere ad regem prostratum: quem de terra levavit, et de suis actibus increpavit, atque in paucis sermonibus cuncta quae illi erant ventura praenuntiavit, dicens: Multa mala facis, multa mala fecisti, jam aliquando ab iniquitate compescere 209 . Equidem Romam ingressurus es, mare transiturus, novem annis regnabis, decimo morietis 210 . Quibus auditis rex vehementer territus, oratione petita recessit, atque ex illo jam tempore minus crudelis fuit: et non multo post Romam adiit, ad Siciliam perrexit 211 ; anno autem regni sui decimo, omnipotentis Dei judicio regnum cum vita perdidit. Praeterea Canusinae 212 antistes Ecclesiae ad eumdem Dei famulum venire consueverat, quem vir Dei pro vitae suae merito valde diligebat. Is itaque dum cum illo de ingressu regis Totilae et Romanae urbis perditione colloquium haberet, dixit: Per hunc regem civitas ista destruetur, ut jam amplius non inhabitetur. Cui vir Domini respondit: Roma a gentibus non exterminabitur, sed tempestatibus coruscis, et turbinibus, ac terrae motu fatigata, in semetipsa marcescet. Cujus prophetiae mysteria nobis jam facta sunt luce clariora, qui in hac urbe dissoluta moenia, eversas domos, destructas ecclesias turbine cernimus, ejusque aedificia longo senio lassata, quia ruinis crebrescentibus prosternantur, videmus. Quamvis hoc Honoratus ejus discipulus, cujus mihi relatione compertum est; nequaquam ex ore illius audisse se perhibet; sed quia hoc dixerit, dictum sibi a fratribus fuisse testatur.
 
 ### CAPUT XVI.
 
 
-[0162C] {#pl.66.0162c}
+[162C] {#pl.66.162c}
 CAPUT XVI.
 
 ### ΚΕ ΦΑΛ. Ις' Περὶ τοῦ δαιμονιοῦντος κληρικοῦ, καὶ διὰ προσευχῆς αὐτοῦ ἰαθέντος.
 ΚΕ ΦΑΛ. Ις' Περὶ τοῦ δαιμονιοῦντος 213 κληρικοῦ, καὶ διὰ προσευχῆς αὐτοῦ ἰαθέντος.
 
 
-[0163A] {#pl.66.0163a}
+[163A] {#pl.66.163a}
 Ἐν αὐτῶ τοίνυν τῶ καιρῶ κληρικός τις ἐκ τῆς Ἀκυϊνῶν ἐκκλησίας ἐτύγχανεν ὑπὸ δαίμονος ἀκαθάρτου ἐνοχλούμενος· ὁ δὲ τούτου ὁσιώτατος ἐπίσκοπος Κωνστάντιος ἐν διαφόροις τῶν ἁγίων κοιμητηρίοις πολλάκις τοῦτον ἀπέστειλεν, ὅπως δυνηθῆ ἰάσηως τυχεῖν· ἀλλ οἱ ἅγιοι τοῦ Θεοῦ μάρτυρες τῆς ἰάσεως τὸ δῶρον τούτω παρασχεῖν οὐχ εἵλοντο, ἐπιδεῖξαι πᾶσι θελήσαντες τὴν ἐν τῶ μακαρίω Βενεδίκτω ἐπιπολάζουσαν θείαν χάριν τῶν ἰαμάτων. Ἀπηνέχθη τοίνυν ὁ ἀσθηνῶν πρὸς τὸν τοῦ Θεοῦ δοῦλον Βενέδικτον, ὅστις τῶ κυρίω Ἰησοῦ Χριστῶ τὰς δεήσεις προσενέγκας, τὸ ἀκάθαρτον πνεῦμα ἀπ αὐτοῦ ἀπελάσας, ὑγιῆ τοῦτον τῆ τοῦ Θεοῦ χάριτι ἀποκατέστησεν, εἰπὼν αὐτῶ· « Ἄπελθε, ἰδοὺ ὑγιὴς ὑγιὴς γέγονας, κρέα μὴ φάγης, μηδὲ ἱερατικῶ βαθμῶ ἐπιβῆς· οἵαν δ ἂν ἡμέραν 214 ἱερατικὸν ἀξίωμα ἐφ ἑαυτὸν δέξασθαι τολμήσεις, εὐθέως ὑπὸ τὴν ἐξουσίαν τοῦ ἀκαθάρτου δαίμονος ἀνελεημόνως ὑποβληθήση. » Ἐπανελθὼν δὲ εἰς τὰ ἴδια ὁ ἰαθεὶς, ἐπελάθετο τῆς παρὰ τοῦ ἁγίου δοθείσης αὐτῶ ἐντολῆς, καὶ μετὰ ἐτῶν πολλῶν περίοδον, ἡνίκα ἐθεάσατο τοὺς προτερεύοντας, ἐν τῶ ἱερατικῶ καταλόγω ἐκ τοῦδε τοῦ βίου μεταστάντας, καὶ τοὺς ἑαυτοῦ ἐλάσσονας ἐν ἱερατικῶ προβαίνοντας τάγματι, λήθην, ὡς εἴρηται, ὑπομείνας τῶν παρὰ τοῦ ἁγίου πρὸς αὐτὸν γενομένων νουθεσιῶν, ἱερατικῶ ἐπέβη τάγματι· παραυτὰ δὲ εἰς αὐτὸν ὁ δαίμων, ὥσπερ ἀνήμερος θὴρ εἰσοικισθεὶς, ἀνηλεῶς τοῦτον διεσπάραττε μέχρι θαναάτου.
 
 
-[0163B] {#pl.66.0163b}
+[163B] {#pl.66.163b}
 ΠΕ ΤΡ. Ὁ προορατικὸς τοῦ Θεοῦ οὗτος ἄνθρωπος, ὡς ὁρῶ, ἀποκεκρυμμένα μυστήρια διέγνωκεν, ὅστις ὑπὸ Θεοῦ φωτισθεὶς, τουτονὶ τὸν κληρικὸν διὰ τοῦτο τῶ διαβόλη παραδοθέντα συνῆκε, πρὸς 215 τὸ μὴ αὖθεις τολμῆσαι τοῦτον ἱερατικῆ ἐγχειρισθῆναι ἀξία.
 
 
-[0163C] {#pl.66.0163c}
+[163C] {#pl.66.163c}
 ΓΡΗ Γ. Διὰ τί ἀγνοεῖν εἶχε τὰ τῆς θηότητος μυστήρια ὁ τοῦ Χριστοῦ τὰ προστάγματα φυλάττων; καθὼς γέγραπται· « Ὁ προσκολλώμενος τῶ κυρίω ἓν πνεῦμά ἐστιν. »
 ΠΕ ΤΡ. Ε ἰ ἓν γίνεται 216 σὺν τῶ κυρίω πνεῦμα ὁ τῶ Θεῶ προσκολλώμενος, τί ἐστιν ὅπερ παλιν ὁ αὐτὸς πάνσοφος κήρυξ εἴρηκεν, φήσας· « Τίς ἔγνω νοῦν κυρίου; ἢ τίς σύμβουλος αὐτοῦ ἐγένετο; » λίαν ἀσύμφωνόν μοι εἶναι δοκεῖ, εἰ ὁ νοῦς συν τ κυρίω ἓν πνεῦμα γενόμενος τὰ μέλλοντα ἀγνοήσει.
 ΓΡΗ ΓΟΡ. Οἱ ἅγιοι ἄνδρες, ἐφ ὅσον σὺν τῶ κυρίω ἕν εἰσι, τὸν νοῦν κυρίου οὐκ ἀγνοοῦσιν, ὁ γὰρ αὐτὸς 217 Ἀπόστολος λέγει· « Τίς οἶδεν ἀνθρώπων τὰ τοῦ ἀνθρώπου, εἰ μὴ τὸ πνεῦμα τοῦ ἀνθρώπου τὸ ὀκοῦν ἐν αὐτῶ οὕτω καὶ τὰ τοῦ Θεοῦ οὐδεὶς ἔγνω, εἰ μὴ τὸ πνεῦμα τοῦ Θεοῦ. » Ἵνα οὖν ἑαυτὸν ἐπιδείξη τὰ τοῦ Θεοῦ μὴ ἢγνοηκέναι μυστήρια, προσέθηκεν· « Ἡμεῖς δὲ οὐχὶ τὸ πνεῦμα τοῦ κόσμου τούτου ἐλάβομεν, ἀλλὰ τὸ πνεῦμα τὸ ἐκ τοῦ Θεοῦ· » ὅθεν εἴρηκε πάλιν· « Ἃ ὀφθαλμὸς οὐκ εἶδε, καὶ οὖς οὐκ ἤκουσε, καὶ ἐπὶ καρδίον ἀνθρώπου οὐκ ἀνέβη, ἃ ἡτοίμασεν ὁ Θεὸς τοῖς ἀγαπῶσιν αὐτὸν, ἡμῖν δὲ ἀπεκάλυψε διὰ τοῦ πνεύματος αὐτοῦ. »
 
 
-[0165A] {#pl.66.0165a}
+[165A] {#pl.66.165a}
 ΠΕ ΤΡ. Ε ἰ τῶ Ἀποστόλω αὐτὰ τὰ τοῦ Θεοῦ ὑπάρχοντα, διὰ τοῦ πνεύματος τοῦ Θεοῦ ἦσαν ἀποκεκαλυμμένα πῶς πρὸ τούτων ὧν προεθέμην λέγειν, προφθάσας εἶπεν· « Ὦ βάθος πλούτου καὶ σοφίας καὶ γνώσεως Θεοῦ, ὡς ἀνεξερεύνητα τὰ κρίματα αὐτοῦ, καὶ ἀνεξιχνίαστοι αἱ ὁδοὶ αὐτοῦ. » Πάλιν δέ μοι ταῦτα λέγοντι ἑτέρα ὑπεισέρχεται ἐρώτησις· καὶ γὰρ Δαυῒδ ὁ προφήτης τῶ Θεῶ ἐντυγχάνων ἔλεγεν· « Ἐν τοῖς χειλεσί μου ἐξήγγειλα πάντα τὰ κρίματα τοῦ στόματός σου. » Ε ἰ οὖν τὸ γνῶναι τὰ τοῦ Θεοῦ κρίματα μεῖζόν ἐστι τοῦ ἀναγγεῖλαι, πῶς ὁ μακάριος Παῦλος ἀνεξερεύνητα τὰ τοῦ Θεού κρίματα ἀναγγέλλει, ὁ δὲ Δαυὶδ οὐ μόνον ταῦτα γνῶναι, ἀλλὰ καὶ τοῖς χείλεσιν ἀναγγεῖλαι μαρτυρεῖ;
 
 
-[0165B] {#pl.66.0165b}
+[165B] {#pl.66.165b}
 ΓΡΗ Γ. Ἐν ἑκατέραις ταύταις σου ταῖς ἐρωτήσεσιν ἐν τοῖς ἀνωτέρω εἰρημένοις ὡς ἐν συντόμω ἀπεκρίθην, λέγων, ὅτι οἱ ἅγιοι ἄνδρες ἐφ ὅσον μετὰ τοῦ κυρίου ἕν εἰσιν, τὸν νοῦν κυρίου οὐκ ἀγνοοῦσιν. Πάντες γὰρ οἱ διὰ προσευχῆς ἀπερισπάστου τῶ κυρίω ἀκολουθοῦντες, δηλονότι 218 ἐν τῆ εὐχῆ ὄντες σὺν τῶ κυρίω εἰσίν· οἱ δὲ τῶ ἐφολκίω τοῦ γεώδους τούτου καὶ ἐπικήρου σώματος τοῖς πάθεσιν βαρούμενοι, σὺν τω κυρίῶ εἶναι οὐ δύνανται. Τὰ ἀπόκρυφα οὖν τοῦ Θεοῦ κρίματα, ὅταν ἡνωμένοι τῶ κυρίω εἰσὶν, ἐπίστανται· ὅταν δὲ ὑπὸ τῆς τοῦ σώματος ἀσθενείας κώλυμα ὑποστῶσι, καὶ ἀπὸ Θεοῦ πρόσκαιρον ἀπασχοληθῶσι τὸν νοῦν, τὰ κρίματα τοῦ κυρίου ἀγνοοῦσι, καὶ τὰ ἀπόκρυφα αὐτοῦ μυστήρια ἄδηλα αὐτοῖς καθίστανται· καὶ λοιπὸν τότε ἀνεξερεύνητα τὰ κρίματα τοῦ Θεοῦ εἶναι λέγονται. Ἡνίκα δὲ τῶ Θεῶ τῆ διανοία ἑνωθῶσι διὰ τῆς τῶν θείων γραφῶν ἀναπτύξεως, καὶ κρυπτῶν μυστηρίων ἀποκαλύψεως, 219 ὅσον παρὰ Θεοῦ κομίζονται τὸ μέτρον γινώσκουσι 220 καὶ αὐτὸ οἴδασί τε καὶ προμηνύουσι. Τὰ μυστήρια τοίνυν, ἅπερ παρὰ τῶ Θεῶ ἐν ἀποκρύφω εἰσὶν, ἀγνοοῦσιν, ἃ δὲ ὁ Θεὸς ἀποκαλύπτει, γινώσκουσιν· ὅθεν καὶ Δαυῒδ ὁ προφήτης φησίν· « Ἐν τοῖς χείλεσί μου ἐξήγγειλα πάντα τὰ κρίματα· » παραυτὰ προσθεὶς ἐπήγαγε « τοῦ στόματός σου· » μονονουχὶ λέγων πρὸς Θεόν· Ἐκεῖνα ἐγὼ κρίματα γνῶναί τε καὶ ἀναγγεῖλαι ἢδυνήθην, ἅπερ λαλήσαντά σε πρὸς μὲ ἔγνων, ἐπεὶ ἐκεῖνα ἅπερ αὐτὸς οὐ λέγεις, παρ ἡμῖν ἄδηλα ὑπάρχουσι καὶ ἀνέκφραστα. Συμφωνεῖ λοιπὸν ἥ τε προφητικὴ καὶ Ἀποστολικὴ μαρτυρία, ὅτι καὶ ἀνεξιχνίαστά εἰσι τὰ τοῦ Θεοῦ κρίματα, καὶ τὰ ἐκ τοῦ στόματος αὐτοῦ προερχόμενα τοῖς ἀνθρωπίνοις χείλεσιν ἔσονται προφερόμενα· καὶ γὰρ ὑπὸ ἀνθρώπον ἐκεῖνα λαληθῆναί τε καὶ γνωσθῆναι δύνανται, ἅπερ ὁ Θεὸς ἀποκαλύψει, καὶ πάλιν ἐκεῖνά εἰσι παρ ἡμῖν κρύφιά τε καὶ ἀφανῆ, ἅπερ αὐτὸς τοῖς ἑαυτοῦ ἀνεφίκτοις κρίμασιν ἐν ἀδήλω ἔθετο.
 
 
-[0165D] {#pl.66.0165d}
+[165D] {#pl.66.165d}
 ΠΕ ΤΡ Ἐν τῆ προσθήκη τῆς ἐμῆς ἐρωτήσεως τῶν προῥῤηθέντων μαρτυριῶν τὸ δυσερμήνευτον, λέγω δὴ τοῦ τε προφήτου Δαυὶδ καὶ τοῦ Ἀποστόλου, τηλαυγῶς διεσάφησας· ἀλλὰ δυσωπῶ εἰ ὑπολέλειπταί τι περὶ τῆς ἀνεπιλήπτου πολιτείας τοῦ ἁγίου ἐκείνου ἀνδρὸς, δαψιλῶς φράσον ἡμῖν.
 
 ### CAPUT XVI. De clerico a daemonio ad tempus liberato.
 
 
-[0167A] {#pl.66.0167a}
+[167A] {#pl.66.167a}
 CAPUT XVI. De clerico a daemonio ad tempus liberato.
 
 
-[0164A] {#pl.66.0164a}
+[164A] {#pl.66.164a}
 Eodem quoque tempore quidam Aquinensis 221 Ecclesiae clericus daemonio vexabatur, qui a venerabili viro Constantio 222 ejusdem Ecclesiae antistite per multa fuerat martyrum 223 loca transmissus, ut sanari potuisset. Sed sancti Dei martyres noluerunt ei sanitatis donum tribuere, ut quanta esset in Benedicto gratia demonstrarent. Ductus itaque est ad omnipotentis Dei famulum Benedictum: qui Jesu Christo Domino preces fundens, antiquum hostem de obsesso homine protinus expulit. Cui sanato praecepit, dicens: Vade, et posthac carnem non comedas; et ad sacrum ordinem nunquam accedere praesumas; quacunque autem die sacrum ordinem temerare praesumpseris 224 statim juri diaboli iterum mancipaberis. Discessit igitur clericus sanus, et sicut terrere solet animum poena recens, ea quae vir Dei praeceperat, interim custodivit. Cum vero post annos multos omnes priores illius de hac luce migrassent, et minores suos sibimet superponi in sacris ordinibus cerneret, verba viri Dei quasi ex longo tempore oblitus postposuit, atque ad sacrum ordinem accessit: quem mox is qui reliquerat diabolus tenuit, eumque vexare quousque animam ejus excuteret, non cessavit.
 
 
-[0164B] {#pl.66.0164b}
+[164B] {#pl.66.164b}
 Petr. Iste vir Dei Divinitatis, ut video, etiam secreta penetravit, quia perspexit hunc clericum idcirco diabolo traditum, ne ad sacrum ordinem auderet accedere.
 
 
-[0164C] {#pl.66.0164c}
+[164C] {#pl.66.164c}
 Gregor. Quare Divinitatis secreta non nosset, qui Divinitatis praecepta servavit, cum scriptum sit: Qui adhaeret Domino, unus spiritus est 225 (I Cor. VI, 17) ?
 Petr. Si unus fit cum Domino spiritus qui Domino adhaeret, quid est quod iterum idem egregius praedicator dicit: Quis novit sensum Domini, aut quis consiliarius ejus fuit (Rom. XI, 34) ? Valde enim esse inconveniens videtur ejus sensum cum quo unus factus fuerit 226 , ignorare.
 Gregor. Sancti viri in quantum cum Deo unum sunt, sensum Domini non ignorant. Nam idem quoque apostolus dicit: Quis enim scit hominum quae hominis sunt, nisi spiritus hominis qui est in ipso? Ita et quae Dei sunt, nemo cognovit, nisi Spiritus Dei (I Cor. II, 11) . Qui, ut se ostenderet nosse quae Dei sunt, adjunxit: Nos autem non spiritum hujus mundi accepimus, sed spiritum qui ex Deo est (Ibid., 12) . Hinc iterum dicit: Quod oculus non vidit, nec auris audivit, nec in cor hominis ascendit, quae praeparavit Deus diligentibus se; nobis autem revelavit per Spiritum suum (Ibid., 9) .
 
 
-[0166A] {#pl.66.0166a}
+[166A] {#pl.66.166a}
 Petr. Si ergo eidem apostolo ea quae Dei sunt, per Dei Spiritum fuerant revelata, quomodo super hoc quod proposui 227 , praemisit dicens: O altitudo divitiarum sapientiae et scientiae Dei! quam incomprehensibilia sunt judicia ejus, et investigabiles viae ejus (Rom. XI, 33) ! Sed rursum mihi haec dicenti alia suboritur quaestio. Nam David propheta Domino loquitur, dicens: In labiis meis pronuntiavi omnia judicia oris tui (Psal. CXVIII, 13) . Et cum minus sit nosse quam etiam pronuntiare, quid est quod Paulus incomprehensibilia esse Dei judicia asserit, David autem haec se omnia non solum nosse, sed etiam in labiis pronuntiasse testatur?
 
 
-[0166B] {#pl.66.0166b}
+[166B] {#pl.66.166b}
 Gregor. Ad utraque haec tibi superius sub brevitate respondi, dicens, quod sancti viri inquantum cum Domino unum sunt, sensum Domini non ignorant. Omnes enim qui devote Dominum sequuntur, etiam devotione cum Deo sunt, et adhuc carnis corruptibilis gravati pondere, cum Deo non sunt. Occulta itaque Dei judicia inquantum conjuncti sunt, sciunt; inquantum disjuncti sunt, nesciunt. Quia enim secreta ejus adhuc perfecte non penetrant, incomprehensibilia ejus judicia esse testantur: quia vero mente ei inhaerent, atque inhaerendo, vel sacris Scripturae eloquiis vel occultis revelationibus inquantum accipiunt agnoscunt, et noverunt haec et pronuntiant. Judicia itaque quae Deus tacet nesciunt, quae Deus loquitur sciunt. Unde et David propheta cum dixisset: In labiis meis pronuntiavi omnia judicia (Psal. CXVIII, 13) , protinus addidit, oris tui, ac si aperte dicat: Illa ego judicia et nosse et pronuntiasse potui, quae te dixisse cognovi. Nam ea quae ipse non loqueris, nostris procul dubio cognitionibus abscondis. Concordat ergo prophetica apostolicaque sententia: quia et incomprehensibilia sunt Dei judicia, et tamen quae de ore ejus prolata fuerint, humanis labiis pronuntiantur: quoniam sciri ab hominibus et prolata per Deum possunt, et occulta non possunt 228 .
 
 
-[0166D] {#pl.66.0166d}
+[166D] {#pl.66.166d}
 Petr. In objectione meae quaestiunculae patuit causa rationis 229 . Sed quaeso te, si qua sunt adhuc de hujus viri virtutibus, subjunge.
 
 ### CAPUT XVII.
 
 
-[0168A] {#pl.66.0168a}
+[168A] {#pl.66.168a}
 CAPUT XVII.
 
 ### ΚΕ ΦΑΑ. ΙΖ'. Περὶ τῆς ἐρημώσεως τοῦ μοναστηρίου αὐτοῦ προφητείας.
 ΚΕ ΦΑΑ. ΙΖ'. Περὶ τῆς ἐρημώσεως τοῦ μοναστηρίου αὐτοῦ προφητείας.
 
 
-[0167A] {#pl.66.0167a}
+[167A] {#pl.66.167a.2}
 ΓΡΗ ΓΟΡΙΟΣ. Ἀνήρ τις ὑπῆρχεν εὐγενέστατος, ὁμώνυμος δὲ τοῦ μακαρίου Βενέδικτος 230 ὅστις ὑπὸ τῆς αὐτοῦ θεοσόφου διδασκαλίας παιδαγωγηθεὶς, τὴν τοῦ βίου καταλείψας τερπνότητα πρὸς Θεὸν ἐπανέδραμεο καὶ διὰ την ἐν τῶ ἁγίω οὖσαν μεγίστην τῆς πολιτείας τὴν ἀρετὴν, τὴν τῆς πνευματικῆς παῤῥησίας πρὸς αὐτὸν ἐκτήσατο ἀσφάλειαν. Τούτου κατὰ τὸ συνῆθες πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον παραγεγονότος, καὶ ἐν τῶ κελλίω εἰσεληλυθότος, εὖρε τὸν θεσπέσιον πατέρα πικρῶς κλαίοντα καὶ ὀδυρόμενον· ἐπὶ πολὺ δὲ ἑστὼς, καὶ θεασάμενος τὴν τῶν ἀκατασχέτων αὐτοῦ δακρύων φορὰν, ἐν ἀμηχανία γέγονεν, μὴ ἑωρακὼς τοῦτον, καθὼς συνῆθες αὐτῶ ἦν, ἐν τῆ τῆς προσευχῆς ὥρα ἐν ἡσυχία δακρύειν, ἀλλ οἰμωγὰς καὶ θρηνώδεις στεναγμοὺς ἐκπέμποντα. Ἔμφοβος δὲ καὶ ἔντρομος γενόμενος, τί ἂν ἦν τὸ αἴτιον παρὰ τοῦ ἁγίου μαθεῖν ἐπεζήτει τοῦ τοσούτου ὀδυρμοῦ, πρὸς ὃν ὁ θεόσοφος 231 πατὴρ ἀπεκρίθη, λέγων· « Ὅλον τοῦτο τὸ μοναστήριον ὅπερ δια τοῦ Θεοῦ ὠωκοδόμησα, καὶ πάντα ὅσα τοῖς ἀδελφοῖς ἡτοίμασα, τῆ τοῦ παντοδυνάμου Θεοῦ κρίσει τοῖς ἔθνεσι παρεδόθησαν· μόλις δὲ διὰ προσευχῆς τὸν Θεὸν ἐξιλεωσάμην τοῦ χαρισθῆναὶ μοι τὰς ψυχὰς τῶν 232 ἐν κυρίω μου ἀδελφῶν τῶν ἐν τῶ μοναστηρίω οἰκούντων. » Βενέδικτος μὲν ἐκεῖνος ὁ τῶ ἁγίω παραβαλὼν, τῆς τῶν μελλόντων προφητείας παρ αὐτοῦ δεξάμενος τὰ ἐνέχυρα, ἀνεχώρησεν ἐκ τῆς μονῆς θαυμάζων· ἡμεῖς δὲ ὁρῶμεν ἀρτίως ὑπὸ τοῦ γένους 233 τῶν Λογγοβάρδων καταλυθὲν τὸ μοναστήριον αὐτοῦ· ἀναπαυομένων γὰρ τῶν ἀδελφῶν μεσονυκτίω, ἄφνω εἰσπηδήσαντες ἐν τῶ μοναστηρίω οἱ Λογγοβάρδοι, πάντα τὰ ἐν τῆ μονῆ διαρπάσαντες, οὐ συνεχωρήθησαν παντελῶς τινος τῶν ἀδελφῶν ἐπικρατεῖς γενέσθαι· ἡ γὰρ τοῦ ἀνθρώπου τοῦ Θεοῦ προσευχὴ ἐφρούρει τούτους, πρὸς τὸ πᾶσι δειχθῆναι τὴν ἐνυπάρχουσαν αὐτohtigr; τῆς θείας δυνάμεως χάριν· ὁ γὰρ πιστὸς ἐν ἐπαγγελίαις Θεὸς, ὅπερ τῶ ἑαυτοῦ γνησίω θεράποντι Βενεδίκτω ὑπέσχετο ἐπλήρωσεν· εἰ γὰρ καὶ τὰ ὑπάρχοντα τῆς μονῆς ἐκ συγχωρήσεως Θεοῦ διήρπασαν, ἀλλ οὖν ὅμως ἡ τῶν ψυχῶν περιποίησις ὑπὸ κυρίου ἐδωρήθη αὐτῶ. Οὕτως ἔγνωμεν καὶ τὸν μακάριον Παῦλον τὸν Ἀπόστολον ὑπὲρ τοῦ πλήθους τῶν συμπλωτήρων αὐτοῦ ἐκδυσωπήσαντα τὸν Θεὸν ἐν τῆ κατὰ τὸν πλοῦν ζαλώδει ἀνάγκη, καὶ τῆς δεήσεως μὴ ἀποτυγχάνοντα· εἰ γὰρ καὶ τὰ μάλιστα τοῦ ἐν τῶ πλοίω ὄντος φόρτου ἡ ἀποβολὴ γέγονεν, ἀλλ οὖν γε ἡ τῶν ψυχῶν ἐπικερδὴς σωτηρία παρὰ Χριστοῦ ἐχαρίσθη αὐτῶ.
 
 ### CAPUT XVII. De destructione monasterii viri Dei ab ipso praedicta.
 
 
-[0167C] {#pl.66.0167c}
+[167C] {#pl.66.167c}
 CAPUT XVII. De destructione monasterii 234 viri Dei ab ipso praedicta.
 
 
-[0168A] {#pl.66.0168a}
+[168A] {#pl.66.168a.2}
 Gregorius. Vir quidam nobilis Theoprobus nomine, ejusdem Benedicti Patris fuerat admonitione conversus, qui pro vitae suae merito magnam apud eum familiaritatis fiduciam habebat. Hic cum quadam die ejus cellam fuisset ingressus, hunc amarissime flentem reperit. Cumque diu subsisteret, ejusque non finiri lacrymas videret, nec tamen ut vir Dei consueverat orando plangeret, sed moerendo, quaenam causa tanti luctus existeret, inquisivit. Cui vir Dei illico respondit: Omne hoc monasterium quod construxi, et cuncta quae fratribus praeparavi, omnipotentis Dei judicio gentibus tradita sunt. Vix autem obtinere potui ut mihi ex hoc loco animae concederentur. Cujus vocem tunc Theoprobus audivit, nos autem cernimus, qui destructum modo a Langobardorum gente 235 ejus monasterium scimus. Nocturno enim tempore et quiescentibus fratribus, nuper 236 illic Langobardi 237 ingressi sunt; qui diripientes omnia, ne unum quidem hominem illic tenere potuerunt: sed implevit omnipotens Deus quod fideli famulo Benedicto promiserat, ut si res gentibus traderet, animas custodiret. Qua in re Pauli (Act. XXVII) vicem video tenuisse Benedictum, cujus dum navis rerum omnium jacturam pertulit, ipse in consolatione vitam omnium qui eum comitabantur, accepit.
 
 ### CAPUT XVIII.
 
 
-[0168C] {#pl.66.0168c}
+[168C] {#pl.66.168c}
 CAPUT XVIII.
 
 ### ΚΕ ΦΑΛ. ΙΗ '. Περὶ τοῦ ἀποκρύψαντος τὸ φλασκίον ἐν τῆ ὁδῶ, καὶ ἐκ προοράσεως τοῦ ἁγίου ἐλεγχθέντος.
 ΚΕ ΦΑΛ. ΙΗ '. Περὶ τοῦ ἀποκρύψαντος τὸ φλασκίον ἐν τῆ ὁδῶ, καὶ ἐκ προοράσεως τοῦ ἁγίου ἐλεγχθέντος.
 
 
-[0169A] {#pl.66.0169a}
+[169A] {#pl.66.169a}
 Ἐν ἐτέρω τοίνυν καιρῶ Ἐξιλαρᾶτος ὁ ἡμέτερος, ὃν αὐτὸς ἐπιστρέψαντα γινώσκεις, ἀπεστάλη ὑπὸ τοῦ κυρίου αὐτοῦ πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον, ἐπιφερόμενος οἴνου γέμοντα δύο ξύλινα σκεύη, ἅπερ τῆ κοινῆ διαλέκτω φλασκία 238 καλοῦνται· ὅστις τὸ μὲν ἓν ἀπήγαγε πρὸς τὸν ἅγιον, τὸ δὲ ἕτερον κατὰ τὴν ὁδὸν ἔκρυψεν· ὁ δὲ διορατικὸς ἐκεῖνος ἀνὴρ ὃν οὐδὲν τῶν ἐκείνου πρακτέων οὐκ ἔλαθε 239 ,τὸ μὲν ἓν φλασκίον μετ εὐχαριστίας ἐδέξατο, ἀπολύσας δὲ αὐτὸν παρήγγειλεν αὐτῶ λέγων· « Βλέπε, τέκνον, ἐξ ἐκείνου τοῦ φλασκίου, ὅπερ κατὰ τὴν ὁδὸν ἔκρυψας, μηκέτι πὶης λοιπὸν ἐξ αὐτοῦ, ἀλλὰ κένωσον αὐτὸ τετηρημένως, καὶ εὑρήσεις ὅπερ ἔνδον ἔχει. » Ὁδὲ σφόδρα καταισχυνθεὶς ἐνώπιον τοῦ ὁσίου βαλὼν μετάνοιαν, ὑπέστρεψεν· ἐλθὼν δὲ ἐν ὧ τόπω ἦν τὸ αὐτὸ ἀποκρύψας φλασκίον, θέλων δοκιμάσαι εἰ ἀληθῆ εἰσι τὰ παρὰ τοῦ ἁγίου ῥηθέντα πρὸς αὐτὸν, ἔκλινε τὸ σκεῦος ἵνα κενώση αὐτό· καὶ ἰδοὺ παραυτὰ ὄφις ἐξῆλθε, σὺν τῶ κενωθέντι οἴνω. Θεασάμενος οὖν ὁ προλεχθεὶς Ἐξιλαρᾶτος τὸ σφάλμα ὃ πεποίηκεν, καὶ ἔμφοβος γεγονὼς κατανυγεὶς μετενόησεν.
 
 ### CAPUT XVIII. De flascone abscondito, et a viro Dei per spiritum cognito.
 
 
-[0169B] {#pl.66.0169b}
+[169B] {#pl.66.169b}
 CAPUT XVIII. De flascone abscondito, et a viro Dei per spiritum cognito.
 
 
-[0170A] {#pl.66.0170a}
+[170A] {#pl.66.170a}
 Quodam quoque tempore Exhilaratus noster, quem ipse conversum nosti, tranmissus a domino suo fuerat, ut Dei viro in monasterium vino plena duo lignea vascula quae vulgo 240 flascones vocantur, deferret: qui unum detulit, alterum vero pergens in itinere abscondit. Vir autem Domini, quem facta absentia latere non poterant, unum cum gratiarum actione suscepit, et discedentem puerum monuit, dicens: Vide, fili, ne de illo flascone quem abscondisti bibas, sed inclina illum caute, et invenies quid intus habet. Qui confusus valde a Dei homine exivit. Et reversus volens adhuc probare quod 241 audierat, cum flasconem inclinasset, de eo protinus serpens egressus est. Tunc praedictus Exhilaratus puer, per hoc quod in vino reperit, expavit malum quod fecit.
 
 ### CAPUT XIX.
 
 
-[0170B] {#pl.66.0170b}
+[170B] {#pl.66.170b}
 CAPUT XIX.
 
 ### ΚΕ ΦΑΛ. ΙΘ'. Περὶ τοῦ λαβόντος παρὰ μοναστρίας ἐγχείρια, καὶ ὑπὸ τοῦ ἁγίου ἐλεγχθέντος.
 ΚΕ ΦΑΛ. ΙΘ'. Περὶ τοῦ λαβόντος παρὰ μοναστρίας ἐγχείρια, καὶ ὑπὸ τοῦ ἁγίου ἐλεγχθέντος.
 
 
-[0169B] {#pl.66.0169b}
+[169B] {#pl.66.169b.2}
 Ἐμπόριον ἦν οὐ μακρὰν τῆς τοῦ ἁγίου μονῆς, ἐν ὧ πολὺ πλῆθος ἀνδρῶν εἰδωλομανῶν 242 ὑπῆρχεν. Οὗτοι οὖν ὑπὸ τῆς τοῦ μακαρίου ψυχωφελοῦς διδασκαλίας φωτισθέντες, ἐπὶ τὴν τοῦ Θεοῦ σωτήριον πίστιν ὑπέστρεψαν. Ἐν αὐτῶ τοίνυν τῶ ἐμπορίω ἀσκητήριον ἐτύγχανεν εὐλαβῶν τε καὶ σεμνῶν παρθένων, ὧν διὰ τὴν ὑπερβάλλουσαν ἀγιωσύνην, τοὺς οἰκείους μαθητὰς πρὸς οἰκοδομὴν, καὶ νουθεσίαν αὐτῶν εἰώθει ἀποστέλλειν. Ἐν μιᾶ οὖν τῶν ἡμερῶν κατὰ τὸ σύνηθες, ἀπέστειλεν ὁ τοῦ Θεοῦ ἄνθρωπός τινα μοναχὸν εἰς τὸ τῶν παρθένων ἀσκητήριον πρὸς ψυχικὴν αὐτῶν ὠφέλειαν· ἐκεῖνος δὲ ὁ ἀποσταλεὶς μοναχὸς μετὰ τὴν τοσαύτην παραὶνεσιν τὴν παρὰ τοῦ τιμίου πατρὸς γενομένην, παρακληθεὶς ὑπὸ τῶν ἀεὶ παρθένων ἐγχείρια ἔλαβε, καὶ ἐν τῶ ἑαυτοῦ κόλπω ταῦτα κατέκρυψεν. Ἐν δὲ τῶ παραγενέσθαι αὐτὸν πρὸς τὸν πατέρα, διελέγξας αὐτὸν περὶ τούτου, αὐστηρῶς ἔφη πρὸς αὐτόν· « Ἀδελφὲ, πῶς ἡ ἀνομία εἰσῆλθεν ἐν τῶ κόλπα σου; » Ἐκεῖνος δὲ ἐκπλαγεὶς ὑπὸ τοῦ φόβου, καὶ τῆ ἀπροσεξία ἐπιλαθόμενος τοῦ οἰκείου 243 σφάλματος περὶ οὗ ὑπὸ τοῦ ἰδίου πατρὸς διελέγχετο, ἢγνόει τί πρὸς αὐτὸν ὁ πατὴρ ἔλεγε. Πρὸς ὃν ὁ ἅγιος ἔφη· « Μήτοι γε ἐγὼ οὐκ ἤμην αὐτόθι παρὼν, ὅτε παρὰ τῶν ἱερῶν παρθένων ἐδέξω τὰ ἐγχείρια, καὶ ἐν τῶ κόλπω σου ταῦτα κατέκρυψας; » ὁ δὲ ταῦτα ἀκούσας τοῖς ἴχνεσι τοῦ ἁγίου προσκυλινδούμενος, ἑαυτὸν ἡμαρτηκέναι ἔλεγεν· ἅπερ δὲ ἦν λαβὼν παρὰ τῶν παρθένων ἐγχείρια, ταῦτα ἐκ τοῦ ἑαυτοῦ κόλπου ἐκβαὼν, ἐνώπιον τοῦ ἁγίου ῥίψας γνησίως περὶ τοῦ πταίσματος τούτου μετεμελήθη.
 
 ### CAPUT XIX. De mappularum receptione ab eodem cognita.
 
 
-[0169C] {#pl.66.0169c}
+[169C] {#pl.66.169c}
 CAPUT XIX. De mappularum receptione ab eodem cognita.
 
 
-[0170B] {#pl.66.0170b}
+[170B] {#pl.66.170b.2}
 Non longe autem a monasterio vicus erat in quo non minima 244 multitudo hominum ad fidem Dei ab idolorum cultu Benedicti fuerat exhortatione conversa. Ibi quoque quaedam sanctimoniales feminae inerant, et crebro illuc pro exhortandis animabus fratres suos mittere Benedictus Dei famulus curabat. Quadam vero die misit ex more; sed is qui missus fuerat monachus, post admonitionem factam, a sanctimonialibus feminis rogatus mappulas accepit 245 . sibique eas abscondit in sinu. Qui mox ut reversus est, eum vir Dei vehementissima amaritudine coepit increpare, dicens: Quomodo ingressa est iniquitas in sinum tuum? At ille obstupuit, et quid egisset oblitus, unde corripiebatur ignorabat. Cui ait: Nunquid ego illic praesens non eram quando ab ancillis Dei mappulas accepisti, tibique eas in sinum misisti? Qui mox ejus vestigiis provolutus, stulte se egisse poenituit, et eas quas in sinu absconderat, mappulas projecit.
 
 ### CAPUT XX.
 
 
-[0170C] {#pl.66.0170c}
+[170C] {#pl.66.170c}
 CAPUT XX.
 
 ### ΚΕ ΦΑΛ. Κ'. Περὶ τοῦ μοναχοῦ τοῦ κατὰ διάνοιαν ἐξουθενοῦντος τὸν ἅγιον.
 ΚΕ ΦΑΛ. Κ'. Περὶ τοῦ μοναχοῦ τοῦ κατὰ διάνοιαν ἐξουθενοῦντος τὸν ἅγιον.
 
 
-[0169D] {#pl.66.0169d}
+[169D] {#pl.66.169d}
 Ἐν μιᾶ τῶν ἡμερῶν κατὰ τὴν ὥραν ἐν ἧ τὸν ἅγιον τῆς συνήθους ἐχρῆν μεταλαβεῖν τροφῆς, ἑσπέρας λοιπὸν βαθείας οὔσης, συνέβη τινὰ μοναχὸν υἱὸν γεγονότα δεφένσορός τινος, ἐνώπιον τῆς τοῦ ἁγίου τραπέζης τὸν λύχνον κατέχειν. Ἐσθίοντος δὲ τοῦ ἁγίου, ὁ δαίμων τῆς ὐπερηφανείας ἤρξατο αὐτὸν ἐνοχλεῖν, καὶ ἐπάρσεως λογισμοὺς αὐτῶ ἐπαφίειν [ Sic pro ἐπαφιέναι], καὶ ἀλαζονευόμενος ἐν ἑαυτῶ, ἔλεγε· « Τίς ἐστιν οὗτος ὧ ἐγὼ παριστάμενος ὑπηρετῶ, καὶ λύχνον ἐπὶ χεῖρας βαστάζων δουλεύω; καὶ ἵνα τὶ τούτω ἐγὼ ὡς δοῦλος καθυπουργῶ; » Ταῦτα δὲ αὐτοῦ κατὰ διάνοιαν διαλογιζομένου, ὁ τῶ προορατικῶ 246 κατηγλαϊσμένος χαρίσματι πατὴρ Βενέδικτος, διελέγξας αὐτὸν σπλάγχνοις πατρικοῖς, εἶπε· « Σφράγισον τὴν καρδίαν σου, ἀδελφέ· ἵνα τί ἀλαζονείας λογισμοὶ ἐν σοὶ ἀναφύονται; πρόσεχε σεαυτῶ. » Καλέσας οὖν τοὺς ἀδελφοὺς ἐκέλευσε παραυτὰ τὸν λυχνον ἐκ τῶν χειρῶν αὐτοῦ ἀρθῆναι. Ὁ δὲ ἐξελθὼν ἐξω ἐκάθητο σὺν δάκρυσιν 247 : ὅστις παρὰ τῶν ἀδελφῶν ἐρωτώμενος, τί ἂν εἴη πεπραχὼς, καὶ τίς ἡ παρὰ τοῦ ἁγίου πρὸς αὐτὸν ἀγανάκτησις, ἀπεγύμνωσεν αὐτοῖς τὴν ἑαυτοῦ κατὰ διάνοιαν διαβολικὴν πλάνην, καὶ πῶς τῶ τῆς ὑπερηφανείας ἐφυσιώθη πνεύματι, καὶ ὁποῖα 248 ἀνθρώπου τοῦ Θεοῦ ῥήματα ἐν τῆ ἑαυτοῦ καρδία μελετῶν ἐκορυφοῦτο. Ὅθεν λοιπὸν πᾶσι φανερὸν 249 γέγονεν ὁ ἐν τῆ καρδία αὐτοῦ κεκρυμμένος ἰὸς, καὶ τὴν τοῦ ἁγίου πατρὸς προδιορατικὴν ἐφαύμαζον καθαρότητα, ὅτι τὰ ἐν τῆ διανοία ὑπὸ ττοῦ κοινοῦ ἐχθροῦ φυόμενα, τοῦτον λαθεῖν οὐ δύνανται.
 
 ### CAPUT XX. De cogitatione monachi superba a Dei viro cognita.
 
 
-[0171B] {#pl.66.0171b}
+[171B] {#pl.66.171b}
 CAPUT XX. De cogitatione monachi superba a Dei viro cognita.
 
 
-[0170D] {#pl.66.0170d}
+[170D] {#pl.66.170d}
 Quadam quoque die dum venerabilis Pater vespertina jam hora corporis alimenta perciperet, ejus monachus cujusdam defensoris 250 filius fuerat, qui ei ante mensam lucernam tenebat. Cumque vir Dei ederet, ipse autem cum lucernae ministerio astaret, coepit per superbiae spiritum 251 in mente sua tacitus volvere, et per cogitationem dicere: Quis est hic cui ego manducanti assisto, lucernam teneo, servitium impendo? Quis sum ego, ut isti serviam? Ad quem vir Dei statim conversus, vehementer coepit eum increpare, dicens: Signa cor tuum, frater, quid est quod loqueris? signa cor tuum. Vocatisque statim fratribus, praecepit ei lucernam de manibus tolli, ipsum vero jussit a ministerio recedere, et sibi hora eadem quietum sedere. Qui requisitus a fratribus quid habuerit in corde, per ordinem narravit quanto superbiae spiritu intumuerat, et quae contra virum Dei verba per cogitationem tacitus dicebat. Tunc liquido omnibus patuit quod venerabilem Benedictum latere nil posset, in cujus auribus tacitae etiam cogitationis verba sonuissent 252 .
 
 ### CAPUT XXI.
 
 
-[0172B] {#pl.66.0172b}
+[172B] {#pl.66.172b}
 CAPUT XXI.
 
 ### ΚΕ ΦΑΛ. ΚΑ'. Περὶ τοῦ εὑρεθέντος ἀλεύρου ἐν καιρῶ λιμοῦ ἔμπροσθεν τῆς τοῦ ἁγίου κέλλης.
 ΚΕ ΦΑΛ. ΚΑ'. Περὶ τοῦ εὑρεθέντος ἀλεύρου ἐν καιρῶ λιμοῦ ἔμπροσθεν τῆς τοῦ ἁγίου κέλλης.
 
 
-[0171B] {#pl.66.0171b}
+[171B] {#pl.66.171b.2}
 Ἐν ἄλλω τοίνυν καιρῶ ἐν τοῖς τῆς Καμπανίας μέρεσι, λιμὸς γέγονε καὶ τῶν ἀναγκαίων βρωμάτων πάντων στένωσις Σπάνη οὖν σίτου καὶ τῶ τοῦ ἁγίου φροντιστηρίω ὑπῆρχε καὶ λεῖψις τῶν ἄρτων· ὥστε μὴ πλείους πέντε ἄρτων εὑρεθῆναι ἐν τῆ ὥρα τῆς τῶν ἀδελφῶν ἑστιάσεως. Ἰδὼν δὲ αὐτοὺς ὁ τίμιος πατὴρ σκυθρωπάζοντας τὴν ὀλιγοψυχίαν αὐτῶν τῆ ἑαυτοῦ πραοτάτη διορθώσει, καὶ ἀληθεῖ ὑποσχέσει διαστήσας, ἔλεγεν· « Ἵνα τί περίλυποί ἐστε ἕνεκεν τῆς τῶν ἄρτων λείψεως; σήμερον μὲν οὖν λεῖψιν ἔχετε, αὔριον δὲ πλησμονὴν τῶν ἀναγκαίων ἀφθόνως ἕξετε. » Καὶ τῆ ἑξῆς ἡμέρα τῆ τοῦ Θεοῦ ὀκονομία ἀλεύρου μοδίους διακοσίους ἔμπροσθεν τῆς πύλης τοῦ μοναστηρίου ἐν σακκίοις 253 εὗρον· ἅπερ ὅ πρύτανις πάντων Θεός τισιν ἐπιφερομένοις ἐνεφοίτησεν, καὶ τὴν τούτων ἀπόθεσιν ἐνώπιον τῆς τοῦ μοναστηρίου πύλης ἐποίησεν, οἵ τινες τὸ παράπαν ἄγνωστοι τοῖς ἀδελφοῖς ὑπῆρχον. Ἀγαλλιασθέντες οὖν ἐπὶ τῆ παραδόξω τοῦ ἁγίου θαυματοποιΐα, τῶ Θεῶ δόξαν ἀνέπεμψαν, μαθόντες λοιπὸν μὴ δυσφορεῖν ἐν λιμῶ, εἴποτε τύχοιτοῦ τον συμβῆναι, ἐνέχειρον 254 ἔχοντες τὴν τοῦ ἁγίου πρὸς Θεον παῤῥησίαν.
 
 
-[0171C] {#pl.66.0171c}
+[171C] {#pl.66.171c}
 ΠΕ ΤΡ. Ε ἰπὲ, δυσωπῶ, τὸ πνεῦμα τῆς προφητείας διαπαντὸς ἐν τῶ ἀνθρώπω τοῦ Θεοῦ ἦν, ἣ ἐν διαφόροις καιροῖς ἐν αὐτῶ ἐνήργει;
 
 
-[0173A] {#pl.66.0173a}
+[173A] {#pl.66.173a}
 ΓΡΗ Γ. Τῆς προφητείας τὸ πνεῦμα, Πέτρε, τῶν προφητῶν τὸν νοῦν οὐ πάντοτε εἴωθεν λαμπρύνειν· καθάπερ γὰρ περὶ τοῦ ἁγίου πνεύματος γέγραπται ὅτι « ὅπου θελεῖ 255 πνεῖ, » οὕτω γνωστόν ἐστιν, ὅτι καὶ ὅτε θέλεῖ πνεῖ· τοῦτο γὰρ ἐστιν ὅπερ ὁ προφήτης Νάθαν παρὰ τοῦ βασιλέως Δαυὶδ αἰτηθεὶς εἰ τῶ Θεῶ φίλον ὑπάρχει οἰκοδομῆσαι αὐτὸν τὸν ναὸν κυρίου, πρῶτον μὲν συνεβούλευσε. μετέπειτα δὲ ἐκώλυσε· τοῦτό ἐστιν ὅπερ Ἐλισσαῖος ὁ προφήτης κλαίουσαν τὴν γυναῖκα ἐθεάσατο, τὸ δὲ πρᾶγμα ἢγνόει, πρὸς δὲ τὸν κωλύοντα αὐτὴν παῖδα ἔλεγεν· « Ἄφες αὐτὴν, ὅτι ἡ ψυχὴ αὐτῆς κατώδυνὸς ἐστιν, καὶ κύριος ἀπέκρυψεν ἀπ ἐμοῦ, καὶ οὐκ ἐφανέρωσέ μοι. » Ὅπερ ὁ πρύτανις πάντων Θεὸς ἐκ μεγίστης εὐσπλαγχνίας οἰκονομικῶς κατασκευάζει· τῆς γὰρ προφητείας τὸ πνεῦμα ποτὲ μὲν παρέχων, ποτὲ δὲ σοφῶς ἀφαιρούμενος, τῶν προφητευόντων τὸν νοῦν διεγείρει μὲν ὲν τῶ ὕψει, διατηρεῖ δὲ πάλιν ἐν τῆ ταπεινώσει, ἵνα καὶ δεχόμενοι τὸ πνεῦμα ἐπιγινώσκωσι τὴν παρὰ τοῦ Θεοῦ ἐν αὐτοῖς ἔμπνευσιν, καὶ πάλιν ὡσαύτως ἀφαιρούμενοι, οἰκονομικῶς μάθωσιν, ἀφ ἑαυτῶν τί εἰσιν.
 
 
-[0173B] {#pl.66.0173b}
+[173B] {#pl.66.173b}
 ΠΕ ΤΡ. Οὕτως εἶναι καθομολογῶ, καὶ μεγάλως πεπληροφόρημαι· λιπαρῶ δὲ ἵνα τὸ ἐλλεῖπον τῆς διηγήρεως τῶν κατορθωμάτων τοῦ σεβασμίου πατρὸς Βενεδίκτου ἀναπληρώσης, καὶ εἴ τι δ ἂν ὑπαντᾶ τῆ σῆ ἡγιασμένη ψυχῆ, διέξελθέ μοι.
 
 ### CAPUT XXI. De ducentis farinae modiis famis tempore ante viri Dei cellam inventis.
 CAPUT XXI. De ducentis farinae modiis famis tempore ante viri Dei cellam inventis.
 
 
-[0172B] {#pl.66.0172b}
+[172B] {#pl.66.172b.2}
 Alio quoque tempore in eadem Campaniae regione fames incubuerat 256 , magnaque omnes alimentorum indigentia coangustabat. Jamque in Benedicti monasterio triticum deerat: panes vero pene omnes consumpti fuerant, ut non plus quam quinque ad refectionis horam fratribus inveniri potuissent. Cumque eos venerabilis Pater contristatos cerneret, eorum pusillanimitatem studuit modesta increpatione corrigere, et rursum promissione 257 sublevare, dicens: Quare de panis inopia vester animus contristatur? Hodie quidem minus est, sed die crastina abundanter habebitis. Sequenti autem die ducenti farinae modii 258 ante fores cellae 259 in saccis inventi sunt, quos omnipotens Deus quibus deferentibus transmisisset, nunc usque manet incognitum. Quod cum fratres cernerent, Domino gratias referentes, didicerunt jam de abundantia nec in egestate dubitare.
 
 
-[0172C] {#pl.66.0172c}
+[172C] {#pl.66.172c}
 Petr. Dic, quaeso te: nunquid non credendum est huic Dei famulo semper prophetiae spiritum adesse potuisse? an per intervalla temporum ejus mentem prophetiae spiritus implebat?
 
 
-[0174A] {#pl.66.0174a}
+[174A] {#pl.66.174a}
 Gregor. Prophetiae spiritus, Petre, prophetarum mentes non semper irradiat: quia sicut de sancto Spiritu scriptum est: Ubi vult spirat 260 (Joan. III, 8) ; ita sciendum est, quia et quando vult aspirat. Hinc est enim quod Nathan (II Reg. VII, 3) a rege requisitus si construere templum posset, prius consensit 261 et postmodum prohibuit. Hinc est quod Elisaeus cum flentem mulierem cerneret, causamque nescisset, ad prohibentem hanc puerum dicit: Dimitte eam, quia anima ejus in amaritudine est, et Dominus celavit a me, et non indicavit mihi (IV Reg. IV, 27) . Quod omnipotens Deus ex magnae pietatis dispensatione disponit: quia dum prophetiae spiritum aliquando dat, et aliquando subtrahit, prophetantium mente et elevat in celsitudine, et custodit in humilitate; ut et accipientes spiritum inveniant quid de Deo sint, et rursum prophetiae spiritum non habentes cognoscant quid sint de semetipsis.
 
 
-[0174B] {#pl.66.0174b}
+[174B] {#pl.66.174b}
 Petr. Ita hoc esse, ut asseris, magna ratio clamat. Sed, quaeso, de venerabili Patre Benedicto quidquid adhuc animo occurrit, exsequere.
 
 ### CAPUT XXII.
@@ -684,38 +683,38 @@ CAPUT XXII.
 ΚΕ ΦΑΛ. ΚΒ'. Περὶ τοῦ κατ ὄναρ χρηματισμοῦ, ἕνεκεν τῆς οἰκοδομῆς τῆς ἐν Τεῤῥακίνeegr; μονῆς.
 
 
-[0173C] {#pl.66.0173c}
+[173C] {#pl.66.173c}
 ΓΡΗ ΓΟΡΙΟΣ. Ἐν ἑτέρω καιρῶ ὁ τὸν νοῦν πεφωτισμένος πατὴρ Βενέδικτος παρεκλήθη ὑπό τινος πιστοῦ καὶ εὐλαβεστάτου ἀνδρὸς, ὅπως διὰ τῆς αὐτοῦ ἐπιτροπῆς καὶ συνδρομῆς, ἐν τῶ ἑαυτοῦ χωρίω πλησίον διακειμένω τῆς Τεῤῥακίνων πόλεως, 262 ἵνα ἀποστείλας τινὰς τῶν ἑαυτοῦ μαθητῶν, οἰκοδομήση αὐτόθι μοναστήριον. Καὶ δὴ εἴξας τῆ αὐτοῦ παρακλήσει, καλέσας οὓς ἔδοξεν αὐτῶ ἀποστεῖλαι, ὥρισεν αὐτοῖς, πατέρα καταστήσας δὲ καὶ οἰκονόμον 263 ,ἀπέλυσεν αὐτοὺς ἐν εἰρήνη, οἷς καὶ ὑπέσχετο διαβεβαιούμενος, καὶ λέγων. « Ἀπέλθετε ἀδελφοὶ, καὶ τῆδε τῆ ἡμέρα ἐγὼ παραγίνομαι πρὸς ὑμᾶς, καὶ ὑποδεικνύω ὑμῖν ἐν ποίω τόπω τὸ εὐκτήριον ὀφείλει 264 οἰκοδομηθῆναι, καὶ ἐν ποίω τόπω τὸ ἀριστητήριον τῶν ἀδελφῶν, καὶ ἐν ποίω τόπω τὸ εἰς ὑποδοχὴν τῶν ξένων, καὶ τὰ ἄλλα πάντα ἅπερ ἡ χρεία παιτεῖ γενέσθαι. » Οἵτινες τὴν τοῦ ἁγίου εὐχὴν λαβόντες εὐθέως ἐπορεύθησαν, καὶ συναγαγόντες 265 τὰ Πρὸς τὴν τῆς οἰκοδομῆς χρείαν ἅπαντα, καὶ τὸν τόπον περικαθάραντες ἡτοίμασαν παντα, ἵνα τοῦ τιμίου πατρὸς παραγενομένου κατὰ τὴν οἰκείαν ὑπόσχεσιν τὴν τοῦ κτίσματος διάταξιν ποιήσηται. Τῆ δὲ νυκτὶ ἐκείνη ἐπιφωσκούσης τῆς ἡμέρας ἐν ἧ τὴν ἑαυτοῦ παρουσίαν ὁ ἅγιος καθυπέσχετο, ὤφθη τῶ ἐκεῖσε παρ αὐτοῦ προβληθέντι ἡγουμένω καὶ τῶ οἰκονόμω αὐτοῦ, ἐν ὁράματι ὑποδεικνύων αὐτοῖς τοὺς τῆς οἰκοδομῆς τόπους, καὶ σχεδὸν εἰπεῖν πάντα μετὰ ἀκριβείας ἃ ἐχρῆν γενέσθαι αὐτόθι διετάξατο αὐτοῖς. Ἀναστάντες 266 οὖν ὅ τε ἀββᾶς τῆς μονῆς, καὶ ὁ τούτου οἰκονόμος μετὰ φόβου καὶ χαρᾶς μεγάλης θάτερος θατέρωω τὴν ὑπὸ τοῦ ἁγίου φανεῖσαν αὐτοῖς ὀπτασίαν διηγήσατο. Πιστωθέντες οὖν διὰ τῆς ὑπὸ τοῦ ἀνθρώπου τοῦ Θεοῦ φανείσης αὐτοῖς ὀπτασίας, ὁ τε προεστὼς τῆς μονῆς σὺν τohtigr; οἰκονόμω τὴν τοῦ χριστοφόρου ἀνδρὸς σωματικὴν ἐξεδέχοντο παρουσίαν. Ὡς δὲ παρῆλθε λοιπὸν ἡ τῆς ὁρισθείσης προθεσμίας ἡμέρα ἐν ἧ ἔδει αὐτὸν πρὸς αὐτοὺς αἰσθητῶς παραγενέσθαι, καὶ τῆς προσδοκίας ἀποτυχόντες, ἐλυπήθησαν σφόδρα. Παραγενόμενοι δὲ πρὸς αὐτὸν τὴν αἰτίαν ἤτουν μαθεῖν δι ἣν πρὸς αὐτοὺς οὐ παραγέγονε, καὶ λυπούμενοι ἐνεκάλουν αὐτῶ, λέγοντες· « Πάτερ ὅσιε, καθὼς ὑπέσχου τὴν σὴν ἄφιξιν ἐξεδεχόμεθα, ἵνα ὑποδείξης ἡμῖν τὴν τῶν οἰκοδομημάτων τοποθεσίαν. » Πρὸς οὺς ὁ τοῦ Θεοῦ φίλος 267 ἀποκριθεὶς, εἶπε « Διατί, ἀδελφοὶ, διατί ταῦτα οὕτω λέγετε πρός με; οὐχὶ καθὼς ὑπεσχόμην παραγέγονα πρὸς ὑμᾶς; » Ε κείνων δὲ εἰπόντων, « ὅτι φύσει, πάτερ, οὐ παραγέγονας πρὸς ἡμᾶς, » αὐτὸς ἀπεκρίθη λέγων « Μὴ οὐκ ὤφθην ὑμῖν ἀμφοτέροις καθεύδουσι; καὶ ὑπέδειξα πῶς ὀφείλει ἡ τοῦ μοναστηρίου κτισθῆναι τοποθεσία; ἀπέλθετε, καὶ καθὼς διὰ τῆς ὀπτασίας ἐθεάσασθε, καὶ τῆ χειρὶ ὑμῖν ὑπέδειξα, οὕτως οἰκοδομήσατε. » Οἱ δὲ ταῦτα ἀκούσαντες, καὶ λίαν θαυμάσαντες, ἐν τῶ προλεχθέντι χωρίω ὑπέστρεψαν, καὶ πάντα τὰ τοῦ μοναστηρίου οἰκοδομήματα, καθὼς διὰ τῆς ὀπτασίας ἐτυπώθησαν, οὕτω καὶ ὠκοδόμησαν.
 
 
-[0175B] {#pl.66.0175b}
+[175B] {#pl.66.175b}
 ΠΕ ΤΡ. Διδαχθῆναι θέλω ποία τάξει γενέσθαι δύναται, ἵνα μήκοθεν ἀπέλθη ἀπόκρισις πρὸς καθεύδοντας ἄνδρας, ὅπερ οἱ ἅγιοι δι ὀπτασίαν ἤκουσας καὶ ἐγνώρισαν.
 
 
-[0175C] {#pl.66.0175c}
+[175C] {#pl.66.175c}
 ΓΡΗ Γ. Ἵνα τί ἐρευνῶν διστάζεις, Πέτρε, περὶ τοῦ κατὰ τάξιν γεγονότος κεφαλαίου; ἣ ἀγνοεῖς ὅτι ἡ τοῦ πνεύματος φύσις κινητική ἐστιν ὑπὲρ τὸ σῶμα; ἀληθῶς τῆς γραφῆς μαρτυρούσης ἀκηκόαμεν. ὅτι ὁ προφήτης Ἀμβακοὺμ ἐκ τῆς Ἰουδαίας ὑψωθεὶς ἄφνω εἰς τὴν τῶν Χαλδαίων γῆν σὺν τῶ ἀρίστω ὧ ἦν ἑαυτῶ ἑτοιμάσας, πρὸς τὸν προφήτην Δανιὴλ παραγέγονε, καὶ τοῦτον ἐμπλήσας ἐν τῆ Ἰουδαίagr; πάλιν ἑαυτὸν εὗρεν; Ε ἰ οὖν ὁ προφήτης Ἀμβακοὺμ ἐκ τοσούτου μεγίστου διαστήματος ὑπὸ Θεοῦ μετάρσιος γεγονὼς, καὶ ἐν μιᾶ καιροῦ ῥοπῆ σωματικῶς Δανιὴλ τῶ προφήτη ἄριστον παραγενόμενος προκεκόμικε 268 , τί θαυμαστὸν εἰ ὁ πατὴρ Βενέδικτος διὰ προσευχῆς ἐν πνεύματι ἁγίω μετάρσιος γέγονε, καὶ τοῖς δυσὶν ἤγουν τῶ ἡγουμένω καὶ τῶ αὐτοῦ οἰκονόμω ὤφθη, καὶ περὶ τῆς οἰκοδομῆς τῆς μονῆς διετάξατο, ὃν τρόπον δὲ ὁ προφήτης τὴν σωματικὴν τροφὴν ἐπιφερόμενος πρὸς Δανιὴλ τὸν προφήτην σωματικῶς παραγέγονε, τὸν αὐτὸν δὴ τρόπον καὶ ὁ πατὴρ Βενέδικτος ἐν πνεύματι πρὸς τοὺς μαθητὰς παραγέγονε, βρῶσιν ἀθάνατον αὐτοῖς ἐπιφερὸμενος, τουτέστι τὴν τῆς μονῆς σύστασιν καὶ οἰκοδομήν;
 
 
-[0175D] {#pl.66.0175d}
+[175D] {#pl.66.175d}
 ΠΕ ΤΡ. Τῆ δεξιᾶ χειρὶ τῆς ψυχωφελοῦς 269 καὶ σωτηριώδους διηγήσεως ἐκμαξάμενος τὴν ἐν τῆ διανοία μου ἐνοῦσαν δειλίαν ἀκμάζουσαν τὴν τῆς ἐρωτήσεως προθυμίαν ἀπειργάσω, ἀλλ ἤθελον γνῶναι ὁποῖος ὑπῆρχεν ὁ ἀνὴρ οὗτος ἐν τῆ κοινῆ συντυχία.
 
 ### CAPUT XXII. De fabrica monasterii Tarracinensis per visionem ab eo disposita.
 CAPUT XXII. De fabrica monasterii Tarracinensis per visionem ab eo disposita.
 
 
-[0174C] {#pl.66.0174c}
+[174C] {#pl.66.174c}
 Gregorius. Alio quoque tempore a quodam fideli viro fuerat rogatus ut in ejus praedio juxta Tarracinensem 270 urbem missis discipulis suis construere monasterium debuisset. Qui roganti consentiens, deputatis fratribus Patrem constituit, et quis ei secundus esset 271 ordinavit. Quibus euntibus spopondit 272 dicens: Ite, et die illo ego venio, et ostendo vobis in quo loco oratorium, in quo refectorium fratrum, in quo susceptionem hospitum, vel quaeque sunt necessaria, aedificare debeatis. Qui benedictione percepta illico perrexerunt, et constitutum diem magnopere praestolantes, paraverunt omnia quae his qui cum tanto Patre venire potuissent, videbantur esse necessaria. Nocte vero eadem qua promissus illucescebat dies, eidem servo Dei quem illic Patrem constituerat, atque ejus praeposito vir Domini in somnis apparuit, et loca singula ubi quid aedificare debuissent 273 subtiliter designavit. Cumque utrique a somno surgerent, sibi invicem quod viderant, retulerunt. Non tamen visioni illi omnimodo fidem dantes, virum Dei sicut se venire promiserat, exspectabant. Cumque vir Dei constituto die minime venisset, ad eum cum moerore reversi sunt, dicentes: Exspectavimus, Pater, ut venires sicut promiseras, et nobis ostenderes ubi quid aedificare deberemus, et non venisti. Quibus ipse ait: Quare, fratres, quare ista dicitis? Nunquid sicut promisi, non veni? Cui cum ipsi dicerent: Quando venisti? respondit: Nunquid utrisque vobis dormientibus non apparui, et loca singula designavi? Ite, et sicut per visionem audistis 274 , omne habitaculum monasterii ita construite. Qui haec audientes, vehementer admirati, ad praedictum praedium sunt reversi, et cuncta habitacula sicut ex revelatione 275 didicerant construxerunt.
 
 
-[0176B] {#pl.66.0176b}
+[176B] {#pl.66.176b}
 Petr. Doceri velim quo fieri ordine potuit ut longe iret, responsum dormientibus diceret, quod ipsi per visionem audirent et recognoscerent.
 
 
-[0176C] {#pl.66.0176c}
+[176C] {#pl.66.176c}
 Gregor. Quid est quod perscrutans rei gestae ordinem ambigis, Petre? Liquet profecto, quia mobiliolioris 276 naturae est spiritus quam corpus. Et certe Scriptura teste novimus quod propheta ex-Judaea sublevatus (Dan. XXIV, 32) , repente est cum prandio in Chaldaea depositus, quo videlicet prandio prophetam refecit, seque repente in Judaea iterum invenit. Si igitur tam longe Habacuc potuit sub momento corporaliter ire et prandium deferre, quid mirum si Benedictus Pater obtinuit quatenus iret per spiritum, et fratrum quiescentium spiritibus necessaria narraret, ut sicut ille ad cibum corporis corporaliter perrexit, ita iste ad institutionem spiritalis vitae spiritaliter pergeret?
 
 
-[0176D] {#pl.66.0176d}
+[176D] {#pl.66.176d}
 Petr. Manus tuae locutionis tersit a me, fateor, dubietatem mentis; sed velim nosse in communi locutione qualis iste vir fuerit.
 
 ### CAPUT XXIII.
@@ -725,38 +724,38 @@ CAPUT XXIII.
 ΚΕ ΦΑΛ. ΚΓ'. Περὶ τῶν χωρισθεισῶν παρ αὐτοῦ τῆς κοινωνίας μοναστριῶν.
 
 
-[0177A] {#pl.66.0177a}
+[177A] {#pl.66.177a}
 ΓΡΗ ΓΟΡΙΟΣ. Σπανίως, Πέτρε, καὶ αὐτὴ ἡ συνήθης αὐτοῦ διάλεκτος ἢστόχει θείας δυνάμεως· ὑπὸ γὰρ τῆς τῶν σημείων ἐνεργείας ἡ τοῦ μακαρίου φωνὴ βριθομένη, ἐνεργὴς ὑπῆρχε καὶ οὐ διάκενος. Ὁ γὰρ τὴν ἑαυτοῦ καρδίαν ἐν τοῖς ὑψηλοῖς ἀνατείνας οὐδαμῶς ἐκ τῶν προερχομένων ἐκ τοῦ στόματος αὐτοῦ λόγων, κενόν τινα ἢ διαπίπτοντα εὑρίσκεσθαι ( sic ). Ε ἰ δὲ καὶ συμβέβηκέ ποτε σὺν ἀπειλῆ φθέγγεσθαι αὐτὸν, λίαν δυνατὸς ἦν ὁ τούτου λόγος· διότι οὐ μετὰ δειλίας, ἢ σκέψεως, ἀλλὰ δι ἀποφάσεως σοφῶς ἐπετίμα. Ἐπεὶ οὖν οὐ μακρὰν τοῦ μοναστηρίου αὐτοῦ δύο τινὲς παρθένοι ἀσκήτριαι εὐγενεστάτου γένους τυγχάνουσαι ἐν τῶ ἑαυτῶν ἀνεστρέφοντο οἴκω, ἀνὴρ δέ τις σπουδαῖος καὶ εὐλαβὴς τὴν λειτουργίαν τῆς αὐτῶν χρείας τε καὶ οἰκονομίας συνήθως διηκόνει· ἀλλ ἡ τοῦ γένους εὐγένεια οὐ πᾶσι συμβαίνει πρόξενος γίνεσθαι τῆς τοῦ νοὸς νήψεως, ἵνα ἑαυτοὺς ἐν τῶδε τῶ κόσμω βδελυξάμενοι μηδὲν πλέον ἑαυτοὺς τῶν ἄλλων ἡγήσωνται εἶναι. Τοῦτο δὲ εἰ ἔγνωσαν καὶ διὰ μελέτης ἐποιοῦντο, οὐκ ἂν αἱ προῤῥηθεῖσαι ἱεραὶ θήλειαι τὴν ἑαυτῆς 277 γλῶσσαν δίκην ξηροῦ κατὰ τοῦ σπουδαιοτάτου ἐκείνου ἀνδρὸς τοῦ τὴν ὑπηρεσίαν προθύμως αὐταῖς τῶν ἀναγκαίων τοῦ σώματος χρειῶν προσπορίζοντος, εἰς ὕβρεις ἢκόνησαν, καὶ εἰς θυμὸν τοῦτον ἐκίνησαν. Ὁ δὲ εὐλαβὴς ἐκεῖνος ἀνὴρ μηκέτι λοιπὸν δυνάμενος ὑπενέγκαι τὴν ὑπερβάλλουσαν τῶν θηλειῶν εἰς αὐτὸν 278 γινομένην ἀτιμίαν, πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον παρεγένετο, καὶ τὴν τῶν παρθένων ἐστηλίτευσεν ἀχάριστον γνώμην, καὶ πόσας ὕβρεις παρ αὐτῶν ἐδέξατο ἀνέθετο τῶ ἁγίω. Ὁ δὲ σημειοφόρος πατὴρ Βενέδικτος ταῦτα ἀκούσας περὶ τῶν παρθένων, ἐδὴλωσεν αὐταῖς, λέγων· « Διορθώσασθε ἑαυτὰς καὶ τὴν γλῶσσαν ὑμῶν σωφρονίσατε, ἐπεὶ ἐὰν μὴ διορθώσησθε, ἀκοινωνήτους ὑμᾶς ποιῶ. » Ταύτην οὖν τὴν τῆς ἀκοινωνησίας ἀπόφασιν, οὐχ ὡς δεσμῶν αὐτὰς ἐν τῶ τοῦ ἐπιτιμίου χωρισμῶ ἀπέστειλεν, ἀλλὰ σοφῶς τε καὶ πατρικῶς τὴν ἐκείνων ἀχάριστον προαίρεσιν βελτιῶσαι βουλόμενος; ἐκεῖναι δὲ τῆς οἰκείας ἀφροσύνης οὐκ ἀπέστησαν, οὐδὲ λόγον ἐποιήσαντο τῆς τοῦ ἁγίου παραινέσεως. Μετ ὀλίγας οὖν ἡμέρας αἱ προῤῥηθεῖσαι παρθένοι τέλει τοῦ βίου ἐχρήσαντο, καὶ ἐν τῆ ἐκκλησία ἐτάφησαν. Ἡνίκα δὲ ἐν τῆ αὐτῆ ἐκκλησία τῆς θείας λειτουγίας αἱ συνάξεις ἐπετελοῦντο, καὶ κατὰ τὸ σύνηθες ὁ διάκονος ἐκραζεν· « Ε ἴ τις οὐ κοινωνεῖ, ἐξέλθη τῆς ἐκκλησίας ἐξω, » ἡ τροφὸς τῶν ῥηθεισων παρθένων, ἥτις ὑπὲρ αὐτῶν συνήθως προσφορὰν τῶ κυρίω, προσέφερε, τὰς αὑτὰς δύο παρθένους εκ τῶν μνημάτων αὑτῶν προερχομένας, καὶ ἀπὸ τῆς ἐκκλησίας ἐξερχομένας ἐθεώρει. Ὡς δὲ πολλάκις τοῦτο γινόμενον ἐθεάσατο, καὶ πρὸς τὴν τοῦ διακόνου ἐκφώνησιν ἐκείνας ἐξερχομένας ἐκ τῶν μνημάτων, καὶ ἐν τῆ ἐκκλησία μένειν μὴ δυναμένας, εἰς μνήμην ἐλθοῦσα ἡ ῥηθεῖσα τούτων τροφὸς, ὅτιπερ ὁ τοῦ Θεοῦ ἄνθρωπος ἐτι ζώσαις αὐταῖς ἐδὴλωσε, καὶ τῆς τῶν θείων μυστηρίων μεταλήψεως ταύτας στερῆσαι εἶπεν, ἐὰν μὴ τὰ ἑαυτῶν ἤθη καὶ τοὺς λόγους διορθώσωνται 279 ,μετὰ σπουδῆς πρὸς τὸν τοῦ Θεοῦ δοῦλον 280 Βενέδικτον παραγίνεται, καὶ σὺν ὀδυρμῶ πολλῶ πρὸς τοῖς ποσὶν αὐτοῦ κυλινδουμένη, τὴν οὐκτου καὶ φρίκης μεστὴν ἐκείνην θεωρίαν, ἥνπερ τοῖς ὀφθαλμοῖς τοῖς οἰκείοις ἐθεάσατο, ἀνήγγειλεν τῶ πατρί. Ὁ δὲ ἅγιος ταῦτα ἀκούσας, καὶ ὑπὸ τῆς συνούσης αὐτῶ συμπαθείας κινηθεὶς, λαβὼν μίαν προσφορὰν ἔδωκεν 281 ἐν τῆ χειρὶ αὐτῆς, εἰπὼν πρὸς αὐτήν· « Ἄπελθε, καὶ ταύτην τὴν προσφορὰν ὑπὲρ αὐτῶν τῶ κυρίω προσενεχθῆναι ποίησον, καὶ τοῦ λοιποῦ οὐκ ἔσονται ἀκοινώνητοι. » Τῆς τοίνυν προσφορᾶς ὑπὲρ αὐτῶν προσενεχθείσης τῶ κυρίω, καὶ τοῦ διακόνου κατὰ τὸ σύνηθες κράζοντος, ἵνα οἱ μὴ μεταλαμβάνοντες ἐξέλθωσι τῆς ἐκκλησίας, οὐκ ἔτι λοιπὸν ἐθεωρήθησαν ὑπὸ τῆς τούτων τροφοῦ ἐκβαίνουσαι τῆς ἐκκλησίας. Ὅθεν πιστεύομεν ἐκτὸς πάσης ἀμφισβητήσεως, ὅτι ἡνίκα ἡ παρὰ τοῦ ἁγίου δοθεῖσα προσφορὰ ὑπὲρ αὐτῶν ἐθύθη, παραυτὰ τῆς συγχωρήσεως ἢξιώθησαν, καὶ τὴν τῆς ὁσίας κοινωνίας μετάληψιν παρὰ κυρίου διὰ τοῦ μακαρίου Βενεδίκτου ἐδέξαντο.
 
 
-[0179A] {#pl.66.0179a}
+[179A] {#pl.66.179a}
 ΠΕ ΤΡ. Θαυμαστὸν σφόδρα ἐστὶν εἰ [redundat εἰ] τοῦτον τὸν σεβάσμιον καὶ ἁγιώτατον ἄνδρα 282 ἐν ταύτη τῶ ζωῆ ὄντα καὶ φθαρτῆ σαρκὶ ἰσψύειν ψυχὰς λῦσαι ἐν αὐτῶ λοιπὸν τῶ ἀοράτω κριτηρίω τεταγμένας.
 
 
-[0179B] {#pl.66.0179b}
+[179B] {#pl.66.179b}
 ΓΡΗ ΓΟΡ. Μή τι οὖν, Πέτρε, ἐν ταύτη τη σαρκὶ ἔτι οὐκ ἦν ὁ παρὰ Θεοῦ ἀκούσας, « Ὃ ἐὰν δήσης ἐπὶ τῆς γῆς ἔσται δεδεμένον καὶ ἐν τοῖς οὐρανοῖς; χαὶ ὃ ἐὰν λύσης ἐπὶ τῆς γῆς ἔσται λελυμένον καὶ ἐν τοῖς οὑρανοῖς; » οὖτινος καὶ νῦν τὴν τάξιν ἐπικρατοῦσιν, δεσμεύοντες καὶ λύοντες, οἱ τὸν θρόνον τοῦ ἁγίου Ἀποστόλου καὶ ποιμένος τῆ πίστει καὶ τοῖς ἤθεσι κοσμοῦντες. Ἵνα οὖν δόξης τοσαύτης γήϊνος ἄνθρωπος καταξιωθῆ, ὁ οὐρανοῦ καὶ γῆς ποιητὴς ἐξ οὐρανοῦ ἐπὶ τὴν γῆν κατῆλθε, καὶ ἵνα ἡ σὰρξ ἐκ τοῦ πνεύματος κρῖναι δυνηθείη, ταῦτα αὐτῆ παρασχεῖν ἢξίωσε, 283 ὁ Θεὸς ὢν γέγονε διὰ τοὺς ἀνθρώπους σάρξ. Ἔξω δὲ αὐτοῦ ἡ ἀσθένεια ἡμῶν· οὐ γὰρ ὑπ αὐτῆς ἡ τοῦ Θεοῦ δυναστεία ἢσθένησεν.
 
 
-[0179C] {#pl.66.0179c}
+[179C] {#pl.66.179c}
 ΠΕ ΤΡ. Μετὰ τῆς τῶν σημείων δυνάμεως καὶ ἡ τῶν ῥημάτων ἀπολογία προσφόρως ἐξεφωνήθη
 
 ### CAPUT XXIII. De sanctimonialibus quae post mortem per ejus oblationem communioni Ecclesiae sunt redditae.
 CAPUT XXIII. De sanctimonialibus quae post mortem per ejus oblationem communioni Ecclesiae sunt redditae.
 
 
-[0178A] {#pl.66.0178a}
+[178A] {#pl.66.178a}
 Gregorius. Vix ipsa, Petre, communis ejus locutio a virtutis erat pondere vacua: quia cujus cor sese in alta suspenderat, nequaquam verba de ore illius incassum cadebant. Si quid vero unquam non jam decernendo, sed minando diceret, tantas vires sermo illius habebat, ac si hoc non dubie atque suspense, sed jam per sententiam protulisset. Nam non longe ab ejus monasterio duae quaedam sanctimoniales feminae nobiliori genere exortae, in loco proprio conversabantur; quibus quidam religiosus vir ad exterioris vitae usum praebebat obsequium. Sed sicut nonnullis solet nobilitas generis parere ignobilitatem mentis, ut minus se in hoc mundo despiciant, qui plus se caeteris aliquid fuisse meminerunt; necdum praedictae sanctimoniales feminae perfecte linguam suam sub habitus sui freno restrinxerant, et eumdem religiosum virum qui ad exteriora necessaria eis obsequium praebebat, incautis saepe sermonibus ad iracundiam provocabant. Qui dum diu ista toleraret, perrexit ad Dei hominem, quantasque pateretur verborum contumelias, enarravit. Vir autem Dei haec de illis audiens, eis protinus mandavit, dicens: Corrigite linguam vestram; quia si not emendaveritis, excommunico 284 vos. Quam videlicet excommunicationis sententiam non proferendo intulit, sed minando 285 . Illae autem a pristinis moribus nihil mutatae, intra paucos dies defunctae sunt, atque in ecclesia sepultae 286 . Cumque in eadem ecclesia missarum solemnia celebrarentur, atque ex more diaconus clamaret: Si quis non communicat, de locum, nutrix earum quae pro eis oblationem Domino offerre consueverat, eas de sepulcris suis progredi et exire de ecclesia videbat. Quod dum saepius cerneret, quia ad vocem diaconi clamantis exibant foras, atque intra ecclesiam permanere non poterant, ad memoriam reduxit quae vir Dei illis adhuc viventibus mandavit. Eas quippe se communione privare dixerat, nisi mores suos et verba corrigerent. Tunc servo Dei cum gravi moerore indicatum est, qui manu sua protinus oblationem dedit, dicens: Ite et hanc oblationem 287 pro eis offerri Domino facite, et ulterius excommunicatae non erunt Quae dum oblatio pro eis fuisset immolata, et a diacono juxta morem clamatum est, ut non communicantes ab ecclesia exirent, illae exire ab ecclesia ulterius visae non sunt. Qua ex re indubitanter patuit quia dum inter eos qui communione privati sunt, minime recederent, communionem a Domino per servum Domini recepissent
 
 
-[0180A] {#pl.66.0180a}
+[180A] {#pl.66.180a}
 Petr. Mirum valde, quamvis venerabilem et sanctissimum virum, adhuc tamen in hac carne corruptibili degentem, potuisse animas solvere in illo jam invisibili judicio constitutas.
 
 
-[0180B] {#pl.66.0180b}
+[180B] {#pl.66.180b}
 Gregor. Numquidnam, Petre, in hac adhuc carne non erat, qui audiebat: Quodcunque ligaveris super terram, erit ligatum et in coelis: et quae solveris super terram, soluta erunt et in coelis (Matth. XVI, 19) ? Cujus nunc vicem in ligando et solvendo 288 obtinent qui locum sancti regiminis fide et moribus tenent 289 . Sed ut tanta valeat homo de terra, coeli et terrae Conditor in terram venit e coelo, atque ut judicare caro etiam de spiritibus possit, hoc ei largiri dignatus est, factus pro hominibus Deus caro: quia inde surrexit ultra se infirmitas nostra, unde sub se infirmata est firmitas Dei.
 
 
-[0180C] {#pl.66.0180c}
+[180C] {#pl.66.180c}
 Petr. Cum virtute signorum concorditer loquitur ratio verborum.
 
 ### CAPUT XXIV.
@@ -766,65 +765,65 @@ CAPUT XXIV.
 ΚΕ ΦΑΛ. ΚΔ'. Περὶ τοῦ μοναχοῦ τοῦ παρὰ γνώμην τοῦ ἁγίου εἰς τοὺς γονεῖς ἀπελθόντος, κἀκεῖ τελειωθέντος.
 
 
-[0179C] {#pl.66.0179c}
+[179C] {#pl.66.179c.2}
 ΓΡΗ ΓΟΡΙΟΣ. Ἄλλοτε πάλιν μοναχός τις νεανικῶς βιῶν, τῆς μονῆς τοῦ ἀνθρώπου τοῦ Θεοῦ ὑπάρχων, τοὺς ἑαυτοῦ κατὰ σάρκα γονεῖς ὑπὲρ μέτρον ἀγαπῶν, καὶ ἐν τῆ 290 οἰκία αὐτῶν συνεχῶς ἄνευ τῆς τοῦ ἁγίου πατρὸς παραθέσεως ἀπερχόμενος, συνέβη ἐν μιᾶ ἡμέρα κατὰ τὸ σύνηθες αὐτῶ πρὸς τοὺς γονεῖς παραγενέσθαι· εἰσελθόντος δὲ αὐτοῦ ἐν τῆ οἰκία, ἐτελεύτησεν. Ε ἶτα κηδεύσαντες αὐτὸν, καὶ ταφῆ παραδόντες, τῆ ἑξῆς ἡμέρα τὸ σῶμα αὐτοῦ ἔξω εὗρον ἐῤῥιμμένον. Καὶ τοῦτο πάλιν θάψαντες, εὐθὺς ὑπὸ τῆς γῆς ἐκβρασθὲν ὡς τὸ πρότερον ἐθεάσαντο. Ταῦτα οὖν ἑωρακότες οἱ αὐτοῦ κατὰ σάρκα γονεῖς, πρὸς τὸν συμπαθέστατον πατέρα Βενέδικτον μετὰ μεγίστου 291 κλαυθμοῦ προσέδραμον, δεόμενοι ὅπως διὰ της ἐνούσης ἐν αὐτῶ θείας χάριτος οίκτειρήσας τὸν οὕτως ἀθλίως θανόντα, προστάξη τοῦτον ὑπὸ τῆς γῆς κατασχεθῆναι. Ἑωρακὼς οὖν ὁ μακάριος τὴν κατώδυνον αὐτῶν καρδίαν, λαβὼν ἀπὸ τοῦ δεσποτικοῦ σώματος μερίδα μίαν δέδωκεν ἐν τῆ χειρὶ αὐτῶν, εἰπὼν πρὸς αὐτούς· « Ἀπέλθετε, καὶ τοῦτο δεσποτικὸν σῶμα ἐπάνω τοῦ στήθους αὐτοῦ βαλόντες τῆ προσηκούση ταφῆ παραδίδοτε. » Τοῦτο οὖν πεποιηκότες οἱ τοῦ τεθνεῶτος γονεῖς, οὐκέτι ὑπὸ τῆς γῆς ἐξεῤῥίφη τὸ ταφὲν 292 σῶμα, ἀλλὰ κατὰ τὴν τοῦ ἁγίου πρόσταξιν, ἔμεινεν κατασχεθὲν ὑπὸ τῆς γῆς. Ὁρᾶς, Πέτρε, ποίας κατακρίσεως παρὰ Ἰησοῦ Χριστοῦ 293 ἢξιώθη ἐκεῖνος ὁ ἀνήρ· ὄτι τὸ σῶμα αὐτοῦ ἡ γῆ ἀπέῤῥιψεν, διότι τὴν τοῦ μακαρίου Βενεδίκτου εὐμένειαν οὐκ ἔσχεν.
 
 
-[0181A] {#pl.66.0181a}
+[181A] {#pl.66.181a}
 ΠΕ ΤΡ. Θαυμάζω ἀληθῶς, καὶ σφόδρα ἐκπλήττομαι.
 
 ### CAPUT XXIV. De puero monacho quem sepultum terra projecit.
 
 
-[0181B] {#pl.66.0181b}
+[181B] {#pl.66.181b}
 CAPUT XXIV. De puero monacho quem sepultum terra projecit.
 Gregorius. Quadam quoque die dum quidam ejus puerulus monachus parentes suos ultra quam deberet diligens, atque ad eorum habitaculum tendens, sine benedictione de monasterio exiisset, eodem die mox ut ad eos pervenit, defunctus est. Cumque esset sepultus, die altero projectum foras corpus ejus inventum est, quod rursus tradere sepulturae curaverunt. Sed sequenti die iterum projectum exterius atque inhumatum sicut prius invenerunt. Tunc concite ad Benedicti Patris vestigia currentes, cum magno fletu petierunt ut ei suam gratiam largiri dignaretur. Quibus vir Dei manu sua protinus communionem dominici corporis dedit 294 dicens: Ite, atque hoc dominicum corpus super pectus ejus cum magna reverentia ponite, et sic sepulturae eum tradite. Quod dum factum fuisset, susceptum corpus ejus terra tenuit, nec ultra projecit. Perpendis, Petre, apud Jesum Christum Dominum cujus meriti iste vir fuerit, ut ejus corpus etiam terra projecerit, qui Benedicti gratiam non haberet.
 
 
-[0182A] {#pl.66.0182a}
+[182A] {#pl.66.182a}
 Petr. Perpendo plane, et vehementer stupeo.
 
 ### CAPUT XXV.
 
 
-[0182B] {#pl.66.0182b}
+[182B] {#pl.66.182b}
 CAPUT XXV.
 
 ### ΚΕ ΦΑΛ. ΚΕ '. Περὶ τοῦ ἐξελθόντος μοναχοῦ τῆς μονῆς, οὗτινος ἐν τῆ ὁδῶ δράκων ὑπήντησεν.
 ΚΕ ΦΑΛ. ΚΕ '. Περὶ τοῦ ἐξελθόντος μοναχοῦ τῆς μονῆς, οὗτινος ἐν τῆ ὁδῶ δράκων ὑπήντησεν.
 
 
-[0181B] {#pl.66.0181b}
+[181B] {#pl.66.181b.2}
 ΓΡΗ ΓΟΡΙΟΣ. Ἦν τις ἐκ τῶν μοναχῶν τῆς μονῆς τοῦ ὁσίου πατρὸς Βενεδίκτου, ὅστις τῶ τῶν λογισμῶν ῥεμβασμῶ ὑπὸ τοῦ τῆς ἀκηδίας δαίμονος κυριευθεὶς, τῆ τοῦ κανόνος ἀκριβεστάτῆ παραδόσει στοιχίσαι 295 οὐδαμῶς ἤθελεν. Ὁ δὲ τοῦ Θεοῦ ἄνθρωπος τοῦτον νουθετῶν οὐ διέλειπε, καὶ συνεχῶς παιδεύων οὐκ ἢμέλησεν. Ἐκεῖνος δὲ οὐχ εἵλατο τῆς τοῦ πατρὸς ὑπακοῦσαι παραινέσεως, ἀλλὰ καὶ ἀναιδῶς τῶ ἁγίω προσπίπτων οὐκ ἐπαύετο, ἵνα ἐαθῆ ὑπ αὐτοῦ πρὸς τοὺς ἑαυτοῦ γονεῖς πορευθῆναι. Ἐν μιᾶ οὖν ἡμέρα 296 ὁ σεβάσμιος πατὴρ ὑπὸ τῆς αὐτοῦ παρακλήσεως ὀχληθεὶς, ἐν θυμῶ ἐκέλευσεν ἵνα τῆς μονῆς ὑποχωρήση. Ὅστις εὐθέως ἡνίκα ἐκ τοῦ μοναστηρίου ἐξῆλθε, κατενώπιον αὐτοῦ ἐν τῆ ὁδῶ δράκοντα ἀνεωγμένω 297 τῶ στόματι εὗρε, καταπιεῖν τοῦτον θέλοντα. ἤρξατο οὖν αὐτὸς τρέμειν καὶ 298 ψηλαφῶν μεγίσταις φωναῖς κράζων ἔλεγε « Δράμετε, δράμετε, ὅτι ὁ δράκων οὗτος καταφαγεῖν με θέλει. » Δραμόντες 299 δὲ ὁμοῦ δύο ἀδελφοὶ, τὸν μὲν δράκοντα οὐκ ἐθεωρήσαντο, τρέμοντα δὲ, καὶ ψηλαφῶντα τὸν μοναχὸν εὑρόντες, εἰς τὸ μοναστήριον ὑπέστρεψαν. Ὅστις εὐθέως ὑπέσχετο μηδέποτε ἐκ τοῦ μοναστηρίου ἐξιέναι, ἢ ἀποστῆναι. Ἀπὸ οὖν τῆς ὥρας ἐκείνης ἐν τῆ ἑαυτοῦ ὑποσχέσει ὑπέμεινε, καὶ ταῖς τοῦ ἁγίου ἀνδρὸς εὐχαῖς τειχισθεὶς, τὸν κατέναντι αὐτοῦ ἑστῶτα δράκοντα, ὅντινα πρότερον μὴ ὁρῶν ἢκολούθει, τοῦτον οὐδαμῶς τοῦ λοιποῦ ἐθεάσατο.
 
 ### CAPUT XXV. De monacho qui de monasterio discedens, draconem in itinere invenit.
 
 
-[0181C] {#pl.66.0181c}
+[181C] {#pl.66.181c}
 CAPUT XXV. De monacho qui de monasterio discedens, draconem in itinere invenit.
 
 
-[0182B] {#pl.66.0182b}
+[182B] {#pl.66.182b.2}
 Gregorius. Quidam autem ejus monachus mobilitati mentem dederat 300 , et permanere in monasterio nolebat. Cumque eum vir Dei assidue corriperet, et frequenter admoneret, ipse vero nullo modo consentiret in congregatione persistere, atque importunis precibus ut relaxaretur immineret, quadam die idem venerabilis Pater, nimietatis ejus taedio affectus, iratus jussit ut discederet. Qui mox ut monasterium exiit, contra se assistere aperto ore draconem in itinere invenit. Cumque eum idem draco qui apparuerat devorare vellet, coepit ipse tremens et palpitans magnis vocibus clamare, dicens: Currite 301 , currite, quia draco iste me devorare vult. Currentes autem fratres draconem minime viderunt, sed trementem atque palpitantem monachum ad monasterium reduxerunt. Qui statim promisit nunquam se esse a monasterio recessurum, atque ex hora eadem in sua promissione permansit: quippe qui sancti viri orationibus contra se assistere draconem viderat, quem prius non videndo sequebatur.
 
 ### CAPUT XXVI.
 
 
-[0182C] {#pl.66.0182c}
+[182C] {#pl.66.182c}
 CAPUT XXVI.
 
 ### ΚΕ ΦΑΛ. Κς'. Περὶ τοῦ ἰαθέντος παιδὸς ἀπὸ τῆς λέπρας.
 ΚΕ ΦΑΛ. Κς'. Περὶ τοῦ ἰαθέντος παιδὸς ἀπὸ τῆς λέπρας.
 
 
-[0183A] {#pl.66.0183a}
+[183A] {#pl.66.183a}
 Νομίζω μηδὲ τοῦτο σιγῆς ἄξιον ὑπάρχειν, ὅπερ ἰλλουστρίω ἀνδρὶ 302 Ἀντωνίω τοῦνομα διηγουμένω ἤκουσα, ὄστις ἔλεγε τοῦ πατρὸς αὑτοῦ παῖδα ἐπίχυσιν ἐλεφαντίας ὑπομείναντα, καὶ λοιπὸν τῶν τριχῶν αὐτοῦ πεπτωκυιῶν, τὸ δέρμα αὐτοῦ ἐφυσήθη. Ε ἶτα προϊούσης τῆς νόσου λαθεῖν οὐκ ἢδύνατο. Πρὸς δὲ τὸν ἄνθρωπον τοῦ Θεοῦ ὑπὸ τοῦ ἑαυτοῦ πατρὸς ἀπεστάλη, καὶ ἐν τῆ προτέρα ὑγεία ὁ παῖς ἀποκατασταθεὶς, τῶ οἰκείω γεννήτορι μετά πάσης σπουδῆς ἀπεδόθη.
 
 ### CAPUT XXVI. De puero a morbo elephantino curato.
 CAPUT XXVI. De puero a morbo elephantino curato.
 
 
-[0184A] {#pl.66.0184a}
+[184A] {#pl.66.184a}
 Sed neque hoc silendum puto, quod illustri viro Antonio 303 narrante cognovi, qui aiebat patris sui puerum morbo elephantino fuisse correptum 304 , ita ut jam pilis cadentibus cutis intumesceret, atque increscentem saniem 305 occultare non posset. Qui ad virum Dei ab eodem patre ejus missus est et saluti pristinae sub omni celeritate restitutus.
 
 ### CAPUT XXVII.
@@ -834,157 +833,157 @@ CAPUT XXVII.
 ΚΕ ΦΑΛ. ΚΖ' Περὶ τῶν εὑρεθέντων ιγ νομισμάτων διὰ προσευχῆς τοῦ ἁγίου.
 
 
-[0183A] {#pl.66.0183a}
+[183A] {#pl.66.183a.2}
 Καὶ τὰ περὶ Περεγρίνου τοῦ μαθητοῦ τοῦ μακαρίου ἀνδρὸς Βενεδίκτου διηγηθέντα μοι οὐδαμῶς ἡγοῦμαι δίκαιον σιγῆ 306 παραδοῦναι. Ε ἴρηκε γάρ μοι ὁ αὐτὸς, ὅτι ἔν τινι ἡμέρα ἀνήρ τις πιστὸς ἀνάγκη χρέους συνεχόμενος, καὶ ὑπὸ τοῦ χρεοφειλέτου τὸ δάνειον 307 ἀπαιτούμενος, καὶ μὴ ἔχων τὸ πόθεν ἀποδοῦναι, μεγίστην ἑαυτῶ εὐεργεσίαν γενέσθαι ἐπίστευσεν, εἰ πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον παραγένηται Καὶ δὴ πορευθεὶς προσέπεσεν τοῖς τοῦ ἁγίου ποσὶν, τὴν συνέχουσαν αὐτοῦ τοῦ χρέους τῶν δώδεκα νομισμάτων ἀνάγκην ἀπαγγέλλων. Ὁ δὲ σεβάσμιος πατὴρ συμπαθῶς πρὸς αὐτὸν πραεία τῆ φωνῆ εἶπεν· « Ἀδελφὲ, συγχώρησον, ὅτι οὐδαμῶς ἔχω δώδεκα νομίσματα· ἀλλ ἄπελθε, καὶ μετὰ δύο ἡμέρας ὑπόστρεψον πρός με, οὐ γὰρ ἔχω σήμερου ὅπερ σοι παρασχεῖν ὀφείλω 308 . » Ἐν δὲ ταῖς δυσὶν ἡμέραις ἐκείναις ἦν ὁ πατὴρ σχολάζων ἐν τῆ προσευχῆ. Τῆ οὖν τρίτη ἡμέρα παρεγένετο ὁ ἀνὴρ ἐκεῖνος, ὅστις ὑπὸ τῆς ἀνάγκης τοῦ χρέους συνείχετο, πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον. Ἄρκλα ( sic ) οὖν ὑπῆρχεν ἐν τῶ μοναστηρίω, ἥτις ἦν ὀσπρίου πλήρης· ὑπεράνω δὲ ταύτης αἰφνίδιον διὰ τῆς τοῦ θεοφόρου πατρὸς εὐχῆς, τρισκαίδεκα νομίσματα ηὑρέθησαν. Ἅπερ ὁ σημειοφόρος Βενέδικτος ἐκέλευσεν ἐνεχθῆναι, καὶ τῶ τεθλιμμένω δοθῆναι ἀνδρὶ, εἰπὼν πρὸς αὐτόν· « Ἄπελθε, τέκνον, καὶ τὰ μὲν δώδεκα νομίσματα ἀπόδος τῶ χρεοφειλέτη 309 , τὸ δὲ ἓν νόμισμα κάτεχε σεαυτῶ διὰ τὰς ἀναγκαίας σου χρείας.
 
 
-[0183C] {#pl.66.0183c}
+[183C] {#pl.66.183c}
 Ἀλλ ἐπὶ τὸ προκείμενον ἡμῖν ἐπανιτέον 310 αὖθις διηγουμένοις τὰ τοῦ σημειοφόρου πατρὸς θεῖα τεράστια, ἅπερ παρὰ τῶν αὐτοῦ φοιτητῶν τῶν ἐν ταύτη τῆ βίβλω ἀνωτέρω μνημονευθέντων, ἀκοῆ παρείληφα. Ἤν τις ἀνὴρ ὅστις εἶχεν ἕτερον ζηλοτυποῦντα αὐτῶ, καὶ ἐχθρωδῶς πρὸς αὐτὸν διακείμενον. Ὁ οὖν μισόκαλος δαίμων ἐπὶ τοσοῦτον ἐμμανῶς τοῦτον συνώθησεν, ὥστε θανατηφόρον ἐπινοήσασθαι κατ αὐτοῦ δηλητήριον, καὶ τοῦτο ἀγνοοῦντα τὸν ἄνδρα πιεῖν παρεσκεύασεν 311 , ἵνα τοῦτον τῆς προσκαίρου ζωῆς θᾶττον ἀπαλλάξη. Καὶ ὁ μὲν ἀνὴρ τὸ δηλητήριον πεπωκὼς οὐ τέθνηκεν· ἀλλ ἐκχυθείσης ἐν ὅλω τῶ σώματι 312 αὐτοῦ τῆς ἐλεφαντίας τὸ εἶδος, ἐλεεινὸν θέαμα τοῖς ἁπάντων ὀφθαλμοῖς προὔκειτο. Ε ἶτα πρὸς τὸν τοῦ Θεοῦ ἄνθρωπον ἀπενεχθεὶς, τὴν προτέραν ὑγείαν ταχέως ἀπέλαβε. Τῆ γὰρ σημειοφόρω αὐτοῦ δεξιᾶ ἁψάμενος τοῦ σώματος αὐτοῦ πᾶσαν ἀπὸ τοῦ δέρματος αὐτοῦ τὴν τῆς ἐλεφαντίας νόσον ἑφυγάδευσεν.
 
 ### CAPUT XXVII. De solidis per miraculum debitori redditis.
 
 
-[0183D] {#pl.66.0183d}
+[183D] {#pl.66.183d}
 CAPUT XXVII. De solidis per miraculum debitori redditis.
 
 
-[0184A] {#pl.66.0184a}
+[184A] {#pl.66.184a.2}
 Neque illud taceam quod ejus discipulus Peregrinus nomine narrare consueverat: quia die quadam fidelis vir quidam necessitate debiti compulsus, unum sibi fore remedium credidit, si ad Dei virum pergeret, et quae eum urgeret debiti necessitas, indicaret. Venit itaque ad monasterium, omnipotentis Dei famulum reperit, et quia a creditore suo pro duodecim solidis graviter affligeretur, intimavit. Cui venerabilis Pater nequaquam se habere duodecim solidos respondit, sed tamen ejus inopiam blanda locutione consolatus, ait: Vade, et post biduum revertere, quia deest hodie quod tibi debeam dare. In ipso autem biduo more suo in oratione fuit occupatus. Cumque die tertio is qui necessitate debiti affligebatur, rediret, super arcam monasterii, quae erat frumento plena, subito tredecim solidi sunt inventi. Quos vir Dei deferri jussit, et afflicto petitori tribui, dicens, ut duodecim redderet, et unum in expensis propriis haberet.
 
 
-[0184C] {#pl.66.0184c}
+[184C] {#pl.66.184c}
 Sed ad ea nunc redeam, quae ejus discipulis in libri hujus exordio praedictis referentibus agnovi. Quidam vir gravissima adversarii sui aemulatione laborabat, cujus ad hoc usque odium prorupit, ut ei nescienti in potu venenum daret 313 . Quod quamvis vitam auferre non valuit, cutis tamen colorem mutavit, ita ut diffusa in corpore ejus varietas leprae morem imitari videretur. Sed ad Dei hominem deductus salutem pristinam citius recepit: nam mox ut eum contigit, omnem cutis illius varietatem fugavit.
 
 ### CAPUT XXVIII.
 
 
-[0184D] {#pl.66.0184d}
+[184D] {#pl.66.184d}
 CAPUT XXVIII.
 
 ### ΚΕ ΦΑΛ. ΚΗ '. Περὶ τοῦ ῥιφέντος ἀνακλασταρίου ( sic ) σὺν τῶ ἐλαίω, κατ ἐπιτροπὴν αὐτοῦ, καὶ μὴ κλασθέντος.
 ΚΕ ΦΑΛ. ΚΗ '. Περὶ τοῦ ῥιφέντος ἀνακλασταρίου ( sic ) σὺν τῶ ἐλαίω, κατ ἐπιτροπὴν αὐτοῦ, καὶ μὴ κλασθέντος.
 
 
-[0185A] {#pl.66.0185a}
+[185A] {#pl.66.185a}
 Κατ ἐκεῖνον τοίνυν τὸν καιρὸν καθ ὃν τὴν Καμπανίαν λιμὸς συνεῖχε βαρύτατος, ὁ τοῦ Χριστοῦ πιστὸς καὶ φρόνιμος οἰκονόμος οὐκ ἐπαύετο πᾶσι τοῖς ἐνδέεσι τὴν πρέπουσαν συμπαθῶς διανομὴν τῶν ἀναγκαίων τοῦ σώματος χρειῶν ποιούμενος· ἕως οὗ πάντα ἐκ τοῦ μοναστηρίου ἐξέλιπον 314 , καὶ οὐδὲν ἕτερον ἧν ὑπολειφθὲν ἐν τῶ κελλαρίω τῆς μονῆς, εἰ μὴ βραχύ τι ἐλαίου ἐν ὑαλίνω σκεύει. Ε ἷς δέ τις ὑποδιάκονος, τὴν προσηγορίαν Ἀγαπητὸς, ἦλθε πρός τὸν τοῦ Θεοῦ φίλον, πάνυ αὐτόν δυσωπῶν, ὅπως ἔλαιον ὀλίγον ἐπιτρέψη δοθῆναι αὑτῶ· ὁ δὲ θεσπέσιος οὗτος ἀνὴρ ὃς ἤδη πάντα ἐν τῆ διανοία θέμενος διανέμειν τε καὶ σκορπίζειν ἐν τῆ γῆ ἵνα ἐν τῶ οὐρανῶ τηρηθῶσιν, ἐκεῖνο τὸ βραχὺ τοῦ ἐλαίου, ὅπερ ἐν τῶ κελλαρίω τῆς μονῆς ἐναπέμεινεν, ἐκέλευσε τῶ αἰτοῦντι δοθῆναι. Ὁ μοναχὸς δὲ ὁ τὴν τοῦ κελλαρίου διακονίαν ἐγκεχειρισμένος, ὑπήκουσε μὲν τὴς τοῦ πατρὸς κελεύσεως, ἀλλὰ πληρῶσαι ταύτην οὐχ εἵλετο. Μετ ὀλίγον οὖν ἐπηρώτησεν ὁ πατὴρ τὸν κελλαράριον, εἰ τὸ βραχὺ ἐκεῖνο ἔλαιον δέδωκε τῶ αἰτήσαντι. Ὁ δὲ ἀποκριθεὶς ὡμολόγησε μὴ δεδωκέναι αὐτῶ, εἰπὼν πρὸς αὐτόν « Ὅτι ἐὰν ὁλον τὸ ἔλαιον ἐκεῖνο παρασχεθῆναι τῶ ἀνδρὶ κελεύσης, παντάπασι τοῖς ἀδελφοῖς οἰαδὸν παραμυθία οὐχ ὑπολειφθήσεται. » Τότε θυμωθεὶς ὁ πραότατος ἐκεῖνος ἀνὴρ προσέταξε τοῖς ἀδελφοῖς, ὅπως τὸ ῥηθὲν ὑάλινον σκεῦος, ἐν ὧ τὸ ὀλίγον τοῦ ἐλαίου ἀπέμεινεν, διὰ τῆς θυρίδος ῥίψωσιν, ἵνα μὴ ἐν τῶ μοναστηρίω τι τῶν τῆς παρακοῆς ἐναπομείνη. Γέγονε τοίνυν καθὼς ὁ μακάριος προσέταξεν. Ὑπὸ δέ θὴν θυρίδα ἐκείνην σωρὸς 315 ἦν λίθων πολλῶν καὶ μεγάλων, ἐφ ὧν ῥιφὲν τὸ εἰρημένον ὑάλινον τοῦ ἐλαίου σκεῦος οὕτω διέμεινε σῶον, ὡς μὴ ῥιφέν ποτε. Οὔτε γὰρ ἀπὸ ὕψους ἀκοντισθὲν συνετρίβη, οὔτε τὸ ἔλαιον ἐξεχύθη. Ἐπέτρεψεν οὖν ὁ τίμιος οὗτος πατὴρ τοῦτο ἐνεχθῆναι, καὶ καθὼς ἦν ἀκέραιον, τῶ αἰτοῦντι δοθῆναι. Τότε συναχθέντων τῶν ἀδελφῶν, ἐνώπιον πάντων τὸν παρακούσαντα μοναχὸν διὰ τὴν ἀπιστίαν αὐτοῦ καὶ παρακοὴν διήλεγξε.
 
 ### CAPUT XXVIII. De ampulla vitrea in saxis projecta et non fracta.
 
 
-[0185C] {#pl.66.0185c}
+[185C] {#pl.66.185c}
 CAPUT XXVIII. De ampulla vitrea in saxis projecta et non fracta.
 
 
-[0186A] {#pl.66.0186a}
+[186A] {#pl.66.186a}
 Eo quoque tempore quo alimentorum inopia Campaniam graviter affligebat, vir Dei diversis indigentibus monasterii sui cuncta tribuerat, ut pene nihil in cellario nisi parum quid olei in vitreo vase remaneret. Tunc quidam subdiaconus Agapitus nomine advenit, magnopere postulans ut sibi aliquantulum olei dari debuisset. Vir autem Domini, qui cuncta decreverat in terra tribuere, ut in coelo omnia reservaret, hoc ipsum parum quod remanserat olei, jussit petenti dari. Monachus vero qui cellarium tenebat audivit quidem jubentis verba, sed implere distulit. Cumque post paululum si id quod jusserat datum esset inquireret, respondit monachus se minime dedisse; quia si illud ei tribueret, omnino nihil fratribus remaneret. Tunc iratus, aliis praecepit ut hoc ipsum vas vitreum in quo parum olei remansisse videbatur, per fenestram projicerent, ne in cella aliquid per inobedientiam remaneret. Factumque est. Sub fenestra autem eadem ingens praecipitium patebat saxorum molibus asperum. Projectum itaque vas vitreum venit in saxis 316 , sed sic mansit incolume ac si projectum minime fuisset: ita ut neque frangi, neque oleum effundi potuisset. Quod vir Domini praecepit levari, atque, ut erat integrum, petenti tribuit. Tunc collectis fratribus, inobedientem monachum de infidelitate sua et superbia coram omnibus increpavit.
 
 ### CAPUT XXIX.
 
 
-[0186B] {#pl.66.0186b}
+[186B] {#pl.66.186b}
 CAPUT XXIX.
 
 ### ΚΕ ΦΑΛ. ΚΘ'. Περὶ τοῦ γεμισθέντος πίθου ἐλαίου διὰ προσευχῆς αὐτοῦ.
 ΚΕ ΦΑΛ. ΚΘ'. Περὶ τοῦ γεμισθέντος πίθου ἐλαίου διὰ προσευχῆς αὐτοῦ.
 
 
-[0185C] {#pl.66.0185c}
+[185C] {#pl.66.185c.2}
 Τούτου δὲ γεγονότος, ἅμα τοῖς ἀδελφοῖς ἑαυτὸν ὁ σεβάσμιος πατὴρ εἰς προσευχὴν δέδωκεν. Ἐν δὲ τῶ τόπω ἐκείνω, ἐν ὧ μετὰ τῶν ἀδελφῶν ἐν τῆ προσευχῆ ἵστατο, πίθος κενὸς ὑπῆρχε τῶ σκεπασματι κεκαλυμμένος. Ἐν δέ τῶ τὸν ἅγιον πατέρα προσκαρτερεῖν ἐν τῆ προσευχῆ, ἤρξατο τὸ πῶμα τοῦ αὐτοῦ πιθαρίου 317 κουφίζεσθαι, τοῦ ἐλαίου πληθυνθέντος ἐν τῶ πίθω. Οὗτινος κινηθέντος τε καὶ ὑψωθέντος, τὸ αὐξηθὲν ἔλαιον τὸ τοῦ πιθαρίου στόμα ὑπερβλύσαν ἅπαν τὸ ἔδαφος ἐπλήρωσεν, ἐν ὧ ἦν εἰς προσευχὴν κύψας ὁ ἅγιος. Τοῦτο δὲ θεασάμενος ὁ θαυματουργὸς πατὴρ Βενέδικτος τῆ εὐχῆ τέλος ἐπέθηκε. Τὸν δὲ ἄπιστον ἐκεῖνον καὶ ἀκήκοον ἀδελφὸν πατρικῶς ἐνουθέτησεν εἰπών· « Τέκνον, κτίσαι πίστιν ἀδίστακτον καὶ ταπεινοφροσύνην ἀξίαν τοῦ μοναχικοῦ ἐπαγγέλματος· » Ὁ δὲ ἀδελφὸς ἐκεῖνος πρεπόντως καὶ σωτηριωδῶς ὑπὸ θοῦ πατρὸς παιδευθεὶς, ἢδεσθη· ὁ γὰρ ἀοίδιμος οὗτος πατὴρ τὴν ἰσχὺν τῆς ἑαυτοῦ νουθεσίας, ἥνπερ ἐδίδασκεν, ταύτην τῆ τοῦ παντοδυνάμου Θεοῦ χάριτι τοῖς θείοις θαύμασι πᾶσιν ὑπεδείκνυε, καὶ οὐκ ἦν λοιπόν τινά ποτε τῆς αὐτοῦ συνοδίας ἐν ταῖς τοῦ ἁγίου ὑποσχέσεσι δειλιᾶν, ἢ ἀπιστεῖν τοῖς ὑπ αὐτοῦ λεγομένοις, καὶ μάλιστα ἑωρακότες τὴν ἐν μιᾶ καιροῦ ῥοπῆ γενομένην παρὰ Θεοῦ ὐπερβάλλουσαν ἐπίσκεψιν. Ὑπὲρ γὰρ ὑαλίνου σκεύους ὀλίγον πάνυ ἔλαιον ἔχοντος, πίθον ὑπερβλύσαντα ἐλαίου ἀπέδωκεν.
 
 ### CAPUT XXIX. De dolio vacuo, oleo repleto.
 
 
-[0187A] {#pl.66.0187a}
+[187A] {#pl.66.187a}
 CAPUT XXIX. De dolio vacuo, oleo repleto.
 Qua increpatione completa, sese cum eisdem fratribus in orationem dedit. In eo autem loco ubi cum fratribus orabat, vacuum erat ab oleo dolium 318 et coopertum. Cumque sanctus vir in oratione persisteret, coepit operimentum ejusdem dolii oleo excrescente sublevari. Quo commoto atque sublevato, oleum quod excreverat, ora dolii transiens, pavimentum loci in quo incubuerat 319 inundabat. Quod Benedictus Dei famulus ut aspexit, protinus orationem complevit, atque in pavimentum oleum defluere cessavit. Tunc diffidentem inobedientemque fratrem latius admonuit, ut fidem habere disceret et humilitatem. Idem vero frater salubriter correptus erubuit: quia venerabilis Pater virtutem omnipotentis Dei, quam admonitione intimaverat, miraculis ostendebat; nec erat jam ut quisquam de ejus promissionibus dubitare posset, qui in uno eodemque momento pro vitreo vase pene vacuo plenum oleo dolium reddidisset.
 
 ### CAPUT XXX.
 
 
-[0188A] {#pl.66.0188a}
+[188A] {#pl.66.188a}
 CAPUT XXX.
 
 ### ΚΕ ΦΑΛ. Λ'. Περὶ τοῦ δαιμονιοῦντος μοναχοῦ, καὶ διὰ μαξίλλης τοῦ ἁγίου ἰαθέντος.
 ΚΕ ΦΑΛ. Λ'. Περὶ τοῦ δαιμονιοῦντος μοναχοῦ, καὶ διὰ μαξίλλης 320 τοῦ ἁγίου ἰαθέντος.
 
 
-[0187A] {#pl.66.0187a}
+[187A] {#pl.66.187a.2}
 Ἐν μιᾶ τῶν ἡμερῶν, πορευομένω 321 τῶ ὁσίω ἐπί τὸ τοῦ ἁγίου Ἰωάννου εὐκτήριον, ἅπερ ἐν αὐτῶ τῶ ὕψει τοῦ ὄρους ὠκοδομημένον ἦν, ὁ παμπόνηρος ἐχθρὸς ἐν σχήματι ἱππιατροῦ εἰς συνάντησιν αὐτῶ ἐξῆλθε τὸ κέρατον καὶ τριπέδικλον 322 ἐπιφερὸμενος. Ὁ δὲ τοῦ Θεοῦ θεράπων ἢρώτησεν αὐτὸν, λέγων· « Ποῦ ἀπέρχη; » ἐκεῖνος δὲ ἀποκριθεὶς, εἶπεν· « Ἰδοὺ πρὸς τοὺς ἀδελφοὺς πορεύομαι, ποτὸν αὐτοῖς δοῦναι. » Ἐπορεύθη οὖν ὁ σημειοφόρος Βενέδικτος, καὶ κατὰ τὸ σύνηθες αὐτῶ, ἔστη εἰς προσευχὴν, ἣν πληρώσας ταχέως ὑπέστρεψε. Τὸ δὲ πονηρὸν πνεῦμα ἕνα τῶν τοῦ ἁγίου μοναχῶν προβεβηκότα εὑρὸν 323 , ὕδωρ ἀντλοῦντα, παραυτὰ εἰσῆλθεν εἰς αὐτὸν, καὶ σπαράξαν αὐτὸν ἀνιλεῶς ἐβασάνιζεν. Ὁ δὲ τοῦ Θεοῦ ἄνθρωπος ἀπὸ τῆς εὐχῆς ὑποστρέψας, καὶ τοῦτον οὕτως ἐλεεινῶς βασανιζόμενον θεασάμενος, μόνον αὐτῶ κόσσον δέδωκεν ἐν τῆ σιαγόνι, καὶ παραυτίκα τὸ ἀκάθαρτον πνεῦμα ἀπ αὐτοῦ ἐξῆλθε, καὶ οὐκ ἔτι τοῦ λοιποῦ εἰς αὐτὸν ὑποστρέψαι ἐτόλμησεν.
 
 
-[0187B] {#pl.66.0187b}
+[187B] {#pl.66.187b}
 ΠΕ ΤΡ. Ἤθελον γνῶναι, ταῦτα πάντα τὰ θαύματα τῆ τῆς προσευχῆς δυνάμει ἐποίει διαπαντὸς, ἢ μόνω τῶ τῆς προγνώσεως θελήματι ἐπετέλει αὐτά;
 ΓΡΗ ΓΟΡ. Οἵτινες ἑκουσίω θελήματι καὶ πόθω τῶ Θεῶ προσκολλῶνται, ἡνίκα τῶν πραγμάτων ἡ ἀνάγκη ἀπαιτῆ τὴν τῶν θαυμάτων ἐπίδειξιν, πολυτρόπως ἐπιτελοῦσιν· ποτὲ μὲν γὰρ ἐκ δεήσεως γίνονται, ποτὲ δὲ κατ ἐξουσίαν. Καθάπερ ὁ εὐαγγελιστὴς Ἰωάννης λέγει· « Ὅσοι γὰρ, φησὶν, ἔλαβον αὐτὸν, ἔδωκεν αὐτοῖς ἐξουσίαν τέκνα Θεοῦ γενέσθαι. » Οἳ οὖν διὰ τῆς ἐξουσίας τοῦ Θεοῦ τέκνα ὑπάρχουσι, τί θαυμαστὸν ἐὰν σημεῖα ὑπὸ τῆς ἐξουσίας ποιῆσαι δύνανται; ὅτι 324 δὲ καὶ ἑκατέρω τρόπω θαυμάσια ποιοῦσιν, μαρτυρεῖ Πέτρος ὁ τὴν Ταβιτᾶν θανοῦσαν δι εὐχῆς ἀναστήσας, Ἀνανίαν τε καὶ Σαπφείραν ψευσαμένους διελέγξας, καὶ τῶ θανάτω παραδούς. Οὐδὲ γὰρ εὔξασθαι αὐτὸν γέγραπται ἐν τῆ ἐκπνεύσει αὐτῶν, ἀλλὰ μόνον τὸ πταῖσμα, ὅπερ πεποιήκασι διήλεγξε. Συμβοίνει δὲ, ὅτι ποτὲ μὲν κατ ἐξουσίαν ποιοῦσι, ποτὲ δὲ ἀπὸ δεήσεως. Ἐξ ὧν ἐκείνοις μὲν τὴν ζωὴν, διελέγχων, κατ ἐξουσίαν παρεπῆρε, καὶ ταύτην πάλιν δι εὐχῆς τὴν ζωὴν περιεποιήσατο. Ἐν δυσὶ τοίνυν τρόποις θαυμάτων τὴν τοῦ γνησίου δούλου τοῦ Θεοῦ Βενεδίκτου δύναμιν προτίθημι, ἐν οἷς λαμπρότερον τοῦτον ἀναδείκνυμι. Καὶ ποτὲ μὲν τοῦτον γινώσκομεν λαβόντα θεόθεν ἐξουσίαν, ποτὲ δὲ δι εὐχῆς ἰσχύσαντα, θαυματουργίας ἐπιτελεῖν.
 
 ### CAPUT XXX. De monacho a daemone liberato.
 
 
-[0187D] {#pl.66.0187d}
+[187D] {#pl.66.187d}
 CAPUT XXX. De monacho a daemone liberato.
 
 
-[0188A] {#pl.66.0188a}
+[188A] {#pl.66.188a.2}
 Quadam die dum ad beati Joannis oratorium, quod in ipsa mantis celsitudine situm est, pergeret, ei antiquus hostis in mulomedici specie 325 obviam factus est, cornu et tripedicam 326 ferens. Quem cum requisisset, dicens: Quo vadis 327 ? ille respondit: Ecce ad fratres vado potionem eis dare. Itaque perrexit venerabilis Pater Benedictus ad orationem; qua completa concitus rediit. Malignus vero spiritus unum seniorem monachum invenit aquam haurientem, in quem statim ingressus est, eumque in terram projecit, et vehementissime vexavit. Quem cum vir Dei ab oratione rediens tam crudeliter vexari conspiceret, ei solummodo alapam dedit, et malignum ab eo spiritum protinus excussit, ita ut ad eum redire ulterius non auderet.
 
 
-[0188B] {#pl.66.0188b}
+[188B] {#pl.66.188b}
 Petr. Velim nosse, si haec tanta miracula virtute semper orationis impetrabat, an aliquando etiam solo voluntatis exhibebat nutu.
 Gregor. Qui devota mente Deo adhaerent, cum rerum necessitas exposcit, exhibere signa modo utroque solent, ut mira quaeque aliquando ex prece faciant, aliquando ex potestate. Cum enim Joannes dicat: Quotquot autem receperunt eum, dedit eis potestatem filios Dei fieri (Joan. I, 12) . Qui filii Dei 328 ex potestate sunt, quid mirum si signa facere ex potestate valeant? Quia enim utroque modo miracula exhibeant, testatur Petrus (Act. IX) , qui Thabitham mortuam orando suscitavit, Ananiam vero et Sapphiram (Act. V) mentientes morti increpando tradidit. Neque enim orasse in eorum exstinctione legitur, sed solummodo culpam quam perpetraverant increpasse. Constat ergo quod aliquando haec ex potestate, aliquando vero exhibent ex postulatione, dum et istis vitam increpando abstulit, et illi reddidit orando. Nam duo quoque fidelis famuli Dei Benedicti facta nunc replico, in quibus aperte clareat, aliud hunc accepta divinitus ex potestate, aliud ex oratione potuisse.
 
 ### CAPUT XXXI.
 
 
-[0188D] {#pl.66.0188d}
+[188D] {#pl.66.188d}
 CAPUT XXXI.
 
 ### ΚΕ ΦΑΑ. ΛΑ'. Περὶ τοῦ γεωργοῦ τοῦ ἀοράτως ἐκ τῶν δεσμῶν λυθέντος, μόνον ἐπιβλέψαντος τοῦ ἁγίου.
 ΚΕ ΦΑΑ. ΛΑ'. Περὶ τοῦ γεωργοῦ τοῦ ἀοράτως ἐκ τῶν δεσμῶν λυθέντος, μόνον ἐπιβλέψαντος τοῦ ἁγίου.
 
 
-[0189A] {#pl.66.0189a}
+[189A] {#pl.66.189a}
 Ἥν τις τῶ γένει Γότθος, τῆ δὲ προσηγορία Τζαλλᾶς ἐπονομαζόμενος 329 , τῆς τῶν Ἀρειανῶν ἀθέου δυσπιστίας ὑπάρχων. Ὅστις ἐν τοῖς χρόνοις Τοτίλα τοῦ τῶν Γότθων ῥηγὸς, οὗ τὸ πρὶν μνείαν ἐποιησάμεθα, θυμῶ ἀνυποστάτω κατὰ τῶν τῆς ἁγίας 330 καὶ καθολικῆς ἐκκλησίας σπουδαίων ἀνδρῶν ἐκκαυθεὶς, καὶ τῆ ἑαυτοῦ συντρόφω ὠμότητι συνήθως χρώμενος, ἐάν τινα κατὰ προσώπων ἐθεάσατο, εἴτε κληρικὸν εἴτε μοναχὸν, παραχρῆμα τούτους διεχειρὶζετο, τῶ διὰ ξίφους ὑποβάλλων θανάτω. Ἐν μιᾶ οὖν τῶν ἡμερῶν τῆ ζέσει τῆς οἰκείας ὠμότητος ἐκκαυθεὶς, καὶ ὑπὸ τῆς τῶν πραγμάτων συγχύσεως τὸν νοῦν κλαπεὶς, τινὰ χωρικὸν τῆ τύχη εὑρηκὼς, τοῦτον ὠμοτάτοις ἔθλιβε βασάνοις, καὶ διαφόροις κριτηρίοις 331 ἐμάστιζε. Μηκέτι οὖν τὰς βασάνους ὁ χωρικὸς ὑποφέρων, ἀπαιτούμενος ὑπὸ τοῦ σοβαροῦ ἐκείνου καὶ βαρβάρου τὰ διαφέροντα αὐτῶ πράγματα, τῶ δούλω τοῦ Θεοῦ Βενεδίκτω ἔφη παραθέσθαι αὐτά. Τοῦτο 332 ἴσως πραγματευσάμενος πρὸς τὸ ἐκφυγεῖν αὐτὸν τὴν τῶν βασάνων τιμωρίαν, καὶ τῆς ζωῆς κερδάναι τὴν σωτηρίαν. Τότε ὁ αὐτὸς Τζαλλᾶς ἔπαυσε τοῦ βασανίζειν αὐτὸν, προσέταξε δὲ τοὺς βραχίονας αὐτοῦ λώροις ἰσχυροῖς δεσμευθέντας σφιγχθῆναι, καὶ τοῦτον ἔμπροσθεν τοῦ ἑαυτοῦ ἵππου ἤρξατο ἐλαύνειν πρὸς τὸ ὑποδεῖξαι αὐτῶ τίς ἐστι Βενέδικτος, ὁ τὰ πράγματα αὐτοῦ ὑποδεξάμενος. Ὅστις χωρικὸς τοῖς βραχίοσι δεδεμένος ἔμπροσθεν αὐτοῦ προτρέχων ἀπήγαγε τὸν ἀλαζόνα Τζαλλᾶν εἰς τὸ τοῦ ἁγίου ἀνδρὸς μοναστήριον· εὑρὼν [ F. εὗρεν] δὲ τὸν μακάριον μόνον κατέναντι τῆς εἰσόδου τοῦ κελλίου καθεζόμενον, καὶ ἀναγινώσκοντα. Τῶ δὲ αὐτῶ Τζαλλᾶ ἀκολουθοῦντι, καὶ θυμομαχοῦντι, εἶπεν ὁ χωρικός· « Ἰδοὺ οὗτός ἐστιν ὁ πατὴρ Βενέδικτος, περὶ οὗ εἶπόν σοι. » Ἐκεῖνος οὖν ὁ ὑπερήφανος, ζέοντι τῶ θυμῶ, καὶ διεστραμμένω τῶ βλέμματι, γνώμης ἀνυγιοῦς γεγονὼς 333 ἐν τῶ τὸν ἅγιον ὁρᾶν, ἐδόκει τῶ ἑαυτοῦ φόβω τοῦτον ἐκπλήττειν. Καὶ ἀτενῶς αὐτῶ προσέχων μεγίσταις ἤρξατο κράζειν φωναῖς, καὶ λέγειν πρὸς τὸν ἅγιον· « Ἀνάστα, ἀνάστα, καὶ τὰ τοῦ χωρικοῦ τούτου πράγματα, ἅπερ εἴληφας, ἀπόδος. » Οὗτινος τῆ φωνῆ εὐθέως ὁ τοῦ Θεοῦ ἄνθρωπος τοὺς ἑαυτοῦ ἦρεν ὀφθαλμοὺς ἀπὸ τῆς ἀναγνώσεως, καὶ θεωρήσας τὸν ἐπαρμένον ἐκεῖνον Τζαλλᾶν, σὺν αὐτῶ δὲ μόνον τὸν χωρικὸν δέσμιον ἑστῶτα, προσέσχεν τοῖς δεσμευθεῖσιν αὐτοῦ βραχίοσι τοῖς λώροις, καὶ τὸ παντὸς ἐπέκεινα θαύματος ἢκολούθει μυστήριον. Παραυτὰ γὰρ τοῦ 334 τὸν μακάριον τὸ ἑαυτοῦ ἐκτεῖναι θεοφώτιστον ὄμμα εἰς τὸν δέσμιον, τοσαύτη ταχύτης παρηκολούθησε τῆς τῶν λώρων λύσεως, οἷα οὐκ ἂν πολλῶν ἀνδρῶν σπουδὴ ἐπιτελέσαι ἢδύνατο 335 . Θεασάμενος οὖν ὁ Τζαλλᾶς τὸν ὑπ αὐτοῦ δεθέντα χωρικὸν διὰ τῆς τοῦ ἁγίου ἐξουσίας ἄνευ χειρῶν λυθέντα, ἔντρομος γεγονὼς ἔπεσεν ἑπὶ τὴν γῆν· καὶ τὸν ἑαυτοῦ τράχηλον· τὸν τῆ ἀλαζονεία ἐπηρμένον, ἐκτεταμένον ὑπὸ τὰ τίμια ἵχνη τοῦ ἀνθρώπου τοῦ Θεοῦ ὑπέθηκε ταῖς αὐτοῦ εὐχαῖς ἑαυτὸν παραθέμενος. Ὁ δὲ ἅγιος ἀνὴρ οὐδαμῶς ἀπὸ τῆς ἀναγνώσεως ἀνέστη, ἀλλὰ καλέσας τοὺς ἀδελφοὺς ἐπᾶραι τοῦτον ἔσω προσέταξεν, ὅπως μεταλάβη τροφῆς. Ὁ δι εἰς ἑαυτὸν ἐλθὼν ἐνουθετεῖτο ὑπὸ τοῦ ἡγιασμένου πατρὸς τοῦ παύσασθαι τῆς τοσαύτης ὠμότητός τε καὶ ἀπανθρωπίας. Ὅστις Τζαλλᾶς συγκεκλασμένος ἀπὸ τῆς μονῆς ἐπιστρέψας, οὐδέν τὸ παράπαν ἀπὸ τοῦ χωρικοῦ τοῦ λοιποῦ ἐζήτησεν, ὃν ὁ τοῦ Θεοῦ ἄνθρωπος οὐκ ἐγγίζων, ἀλλ ἢ μόνω βλέμματι ἔλυσεν. Ἰδοὺ τοῦτό ἐστιν, Πέτρε, ὅπερ ἔφην, ὅτι οὗτοι οἱ τῶ παντοδυνάμω Θεῶ μετὰ παῤῥησίας λαθρεύοντες, ποτὲ μὲν θαύματα δι ἐξουσίας ποιῆσα δύνανται, ποτὲ δὲ δι εὐχῆς τὴν τῶν σημείων πληθὺν ἐνεργοῦσιν. Ὁ γὰρ τὴν θηριώδη τοῦ Γότθου μανίαν καθεζόμενος ὑποτάξας, τὰ λῶρα δὲ καὶ τοὺς τῶν δεσμῶν κόμβους, ἅπερ τοῦ ἀθώου τοὺς βραχίονας συνέσφιγγον, διὰ τῆς τῶν οἰκείων ὀφθαλμῶν ὁράσεως λύσας, δηλοῖ διὰ τῆς τοῦ θαύματος συντομίας, ὅτι ἀπὸ ἐξουσίας ἔλαβε σχεῖν ὅπερ ἐποίησεν. Καὶ ὅσα δὲ θαύματα καὶ ὁποῖα δι εὐχῆς ἢδυνήθη ποιῆσαι, προσθήσω τῶ διηγήματι.
 
 ### CAPUT XXXI. De rustico ligato et solo aspectu viri Dei soluto.
 
 
-[0191A] {#pl.66.0191a}
+[191A] {#pl.66.191a}
 CAPUT XXXI. De rustico ligato et solo aspectu viri Dei soluto.
 
 
-[0190A] {#pl.66.0190a}
+[190A] {#pl.66.190a}
 Gothorum quidam Zalla 336 nomine perfidiae fuit Arianae, qui Totilae regis eorum temporibus, contra catholicae Ecclesiae religiosos viros ardore immanissimae crudelitatis exarsit; ita ut quisquis ei clericus monachusve ante faciem venisset, ab ejus manibus vivus nullo modo exiret. Quadam vero die avaritiae suae aestu succensus, in rapinam rerum inhians, dum quemdam rusticum tormentis crudelibus affligeret, eumque per supplicia diversa laniaret, victus poenis rusticus, sese res suas Benedicto Dei famulo commendasse professus est, ut dum hoc a torquente creditur, suspensa interim crudelitate ad vitam horae raperentur 337 . Tunc idem Zalla cessavit rusticum tormentis affligere, sed ejus brachia loris fortibus astringens, ante equum suum coepit impellere, ut quis esset Benedictus qui ejus res susceperat demonstraret. Quem ligatis brachiis rusticus antecedens, duxit ad sancti viri monasterium, eumque ante ingressum cellae solum sedentem reperit et legentem. Eidem autem subsequenti et saevienti Zallae rusticus dixit: Ecce iste est de quo dixeram tibi Benedictus Pater. Quem dum fervido spiritu cum perversae mentis insania fuisset intuitus, eo terrore quo consueverat, acturum se existimans, magnis coepit vocibus clamare, dicens: Surge, surge, et res istius rustici redde quas accepisti. Ad cujus vocem vir Dei protinus oculos levavit a lectione, eumque intuitus, mox etiam rusticum qui ligatus tenebatur, attendit: ad cujus brachia dum oculos deflexisset 338 , miro modo tanta se celeritate coeperunt illigata brachiis lora devolvere 339 , ut dissolvi tam concite nulla hominum festinatione potuissent. Cumque is qui ligatus venerat, coepisset subito adstare solutus, ad tantae potestatis vim tremefactus Zalla ad terram corruit, et cervicem crudelitatis rigidae ad ejus vestigia inclinans, se orationibus illius commendavit. Vir autem sanctus a lectione minime surrexit, sed vocatis fratribus, eum introrsus tolli, ut benedictionem 340 acciperet, praecepit. Quem ad se reductum, ut a tantae crudelitatis insania quiescere deberet, admonuit. Qui fractus recedens, nil ulterius petere a rustico praesumpsit, quem vir Domini non tangendo, sed respiciendo solverat. Ecce est, Petre, quod dixi: quia hi qui omnipotenti Deo familiarius serviunt, aliquando mira facere etiam ex potestate possunt. Qui enim ferocitatem Gothi terribilis sedens repressit, lora vero nodosque ligaturae quae innocentis brachia astrinxerant, oculis dissolvit, ipsa miraculi celeritate indicat, quia ex potestate acceperat habere quod fecit. Rursum quoque quale quantumque miraculum orando voluit obtinere, subjungam.
 
 ### CAPUT XXXII.
 
 
-[0192A] {#pl.66.0192a}
+[192A] {#pl.66.192a}
 CAPUT XXXII.
 
 ### ΚΕ ΦΑΛ. ΛΒ'. Περὶ τοῦ ἀναστάντος νεκροῦ διὰ προσευχῆς τοῦ ἁγίου.
 ΚΕ ΦΑΛ. ΛΒ'. Περὶ τοῦ ἀναστάντος νεκροῦ διὰ προσευχῆς τοῦ ἁγίου.
 
 
-[0191B] {#pl.66.0191b}
+[191B] {#pl.66.191b}
 Ἐν μιᾶ 341 οὖν ἡμέρα ἐξῆλθε σὺν τοῖς ἀδελφοῖς ὁ μακάριος ἐργάσασθαι ἐν τῶ ἀγρῶ. Καὶ τις γηπόνος εἶχεν υἱὸν πρὸ βραχέος θανόντα, οὗ τινος τὸ σῶμα ἐν ταῖς ἀγκάλαις φέρων, καὶ τῆ τῶν δακρύων πλημμύρα συγκαιόμενος εἰς τὸ μοναστήριον παραγέγονε, καὶ τὸν πεφωτισμένον πατέρα Βενέδικτον ἐπεζήτει. Ἐῤῥέθη οὖν αὐτῶ, ὅτιπερ μετὰ τῶν ἀδελφῶν ἐν τῶ ἀγρῶ ἐργάζεται καὶ βραδῦναι ἔχει. Τοῦτο οὖν ἀκούσας ἐνώπιον τῆς τοῦ μοναστηρίου πύλης τὸ σκήνωμα τοῦ τελευτήσαντος αὐτοῦ υἱοῦ ἀποθέμενος, καὶ τῆ ἀποῤῥήτω λύπη πιεσθεὶς, πρὸς τὴν τοῦ σεβασμίου πατρὸς ζήτησιν ἑαυτὸν συντόμως 342 δρόμω ἐκδέδωκε. Καὶ ἰδοὺ ἐν αὐτῆ τῆ ὥρα ὁ τοῦ Θεοῦ ἄνθρωπος ἐκ τοῦ ἔργου ἧν καταπαύσας, καὶ λοιπὸν σὺν τοῖς ἀδελφοῖς ἐπὶ τὸ μοναστήριον ὑπέστρεφε 343 . Τοῦτον ἑωρακὼς ὁ τοῦ τεθνεῶτος παιδὸς πατὴρ, ἤρξατο σὺν δάκρυσι βοᾶν πρὸς τὸν ἅγιον, καὶ λέγειν· « Ἀπόδος μοι τὸν υἱόν μου, ἀπόδος μοι τὸν υἱόν μου. » Ὁ δὲ ἄνθρωπος τοῦ Θεοῦ ἐκπλαγεὶς ἐπὶ τούτω 344 , ἔστη λέγων· « Μήτοιγε, ἄνθρωπε, ἐγὼ τὸν υἱόν σου ἐπῆρα· » πρὸς ὃν ὁ τοῦ παιδὸς πατὴρ ἀπεκρίθη· « Ἀπέθανεν ὁ υἱός μου, σεβάσμιε πάτερ, ἀλλὰ δεῦρο, ἀνάστησον αὐτόν. » Τούτων τῶν ῥημάτων ἀκούσας ὁ θαυματουργὸς ἐκεῖνος πατὴρ, καὶ σφόδρα λυπηθεὶς, εἶπεν· « Ἀναχωρήσατε, ἀδελφοὶ, ἀναχωρήσατε, ταῦτα οὐχ ὑπάρχουσιν ἡμέτερα, ἀλλὰ τῶν ἁγίων ἀποστόλων εἰσί. Τί ἡμῖν, ἀδελφοὶ, φορτία θέλετε ἐπιτιθέναι 345 , ἅπερ οὐκ ἰσχύομεν βαστάσαι; » Ὁ δὲ τοῦ τεθνηκότος παιδίου πατὴρ ὑπὸ τοῦ σφοδροτάτου πόνου πληττόμενος ἐν τῆ ἑαυτοῦ αἰτήσει διέμεινε, διαβεβαιούμενος καὶ ὀμνύων ὅτι « οὐ μὴ ἀποχωρήσω, ἐὰν μὴ τὸν υἱόν μου ἀναστήσης. » Ἢρώτησεν οὖν αὐτὸν ὁ τοῦ Θεοῦ ἄνθρωπος, λέγων· « Ποῦ ἐστι τὸ σῶμα τοῦ παιδίου; » ὁ δὲ ἀποκριθεὶς, εἶπε· « Πρὸς 346 τῆ πύλη τοῦ μοναστηρίου κεῖται, τίμιε πάτερ. » Τότε παραγενόμενος ὁ τοῦ Θεοῦ ἄνθρωπος ἐπὶ τὸν τόπον μετὰ τῶν συνόντων αὐτῶ ἀδελφῶν, ἔκλινε τὰ γόνατα εἰς προσευχὴν καὶ ἐπάνω τοῦ σώματος τοῦ παιδίου τὴν τιμίαν αὐτοῦ κεφαλὴν ἐπικλίνας, καὶ αὖθις ἀναστὰς τὰς χεῖρας εἰς τὸν οὐρανὸν ἐξέτεινε, λέγων· « Κύριε ὁ Θεὸς, μὴ ἐπιβλέψης ἐπὶ τὰς ὑμαρτίας μου, ἀλλ ἐπὶ τὴν πίστιν τοῦ ἀνθρώπου τούτου τοῦ δεομένου ἀναστῆναι τὸν υἱὸν αὐτοῦ, καὶ ἀπόδος τῶ σώματι τούτω ἣν ἦρας ψυχήν. » Οὕπω δὲ τῆς τοῦ ἁγίου εὐχῆς πληρωθείσης, ἡ ψυχὴ ἐν τῶ σώματι εἰσῆλθε, καὶ 347 τὸ τοῦ παιδίου σκήνωμα ὅλον ἐδονήθη καὶ τρέμων τῆ χειρὶ ἐψηλάφα, ὥστε ὑπὸ πάντων τῶν αὐτόθι παρὸντων θεαθῆναι τὴν τοῦ ἁγίου ἐπὶ 348 τῶ παιδὶ γενομένην φρικώδη θαυματουργίαν· οὗτινος τῆς χειρὸς λαβόμενος ὁ ἅγιος τῶ πατρὶ ζῶντα καὶ ὁλόκληρον παρέδωκε. Τοῦτο οὖν, Πέτρε, τὸ θαῦμα ἐν τῆ ἑαυτοῦ ἐξουσία οὐκ ἔσχεν, ἀλλὰ εἰς προσευχὴν ἑαυτὸν ὑποστρώσας ἢτήσατο, ἵνα δυνηθῆ τοῦτο ποιῆσαι.
 
 
-[0193] {#pl.66.0193}
+[193] {#pl.66.193}
 ΠΕ ΤΡ. Πάντα οὕτω καθὼς λέγεις εἶναι ὁμολογῶ. Ἐμφανῶς γὰρ τοὺς λόγους οὓς προέθου, ἔργοις ἐπίστωσας· Ἀλλ αἰτῶ σε. ἵνα εἴπης ἐὰν οἱ ἅγιοι ἄνδρες πάντα ἅπερ θέλουσι δύνανται, καὶ εἰ εἰς πάντα ἐπιτυγχάνουσιν, ἅπερ λαβεῖν ἐπιθυμοῦσιν.
 
 ### CAPUT XXXII. De mortuo suscitato.
 
 
-[0193A] {#pl.66.0193a}
+[193A] {#pl.66.193a}
 CAPUT XXXII. De mortuo suscitato.
 
 
-[0192B] {#pl.66.0192b}
+[192B] {#pl.66.192b}
 Quodam die cum fratribus ad agri opera fuerat egressus. Quidam vero rusticus defuncti filii corpus in ulnis ferens, orbitatis luctu aestuans, ad monasterium venit, Benedictum patrem quaesivit. Cui cum dictum esset quia idem Pater cum fratribus in agro moraretur, protinus ante monasterii januam corpus exstincti filii projecit, et dolore turbatus, ad inveniendum venerabilem Patrem sese in cursum concitus dedit. Eadem vero hora vir Dei ab agri opere jam cum fratribus revertebatur. Quem mox ut orbatus rusticus aspexit, clamare coepit: Redde filium meum, redde filium meum. Vir autem Dei in hac voce substitit, dicens: Nunquid ego filium tuum tibi abstuli? Cui ille respondit: Mortuus est, veni, resuscita eum. Quod ut mox Dei famulus audivit, valde contristatus est, dicens: Recedite, fratres 349 , recedite; haec nostra non sunt, sed sanctorum apostolorum. Quid nobis onera vultis imponere, quae non possumus portare? At ille, quem nimius cogebat dolor, in sua petitione perstitit, jurans quod non recederet, nisi ejus filium resuscitaret. Quem mox Dei famulus inquisivit, dicens: Ubi est? Cui ille respondit: Ecce corpus ejus ad januam monasterii jacet. Ubi cum vir Dei cum fratribus pervenisset, flexit genua, et super corpusculum infantis incubuit, seseque erigens, ad coelum palmas tetendit dicens: Domine, non aspicias peccata mea, sed fidem hujus hominis, qui resuscitari filium suum rogat, et redde in hoc corpusculo animam quam abstulisti. Vix in oratione verba compleverat, et regrediente anima ita corpusculum pueri omne contremuit, ut sub oculis omnium qui aderant, apparuerit concussione mirifica tremendo palpitasse. Cujus mox manum tenuit, et eum patri viventem atque incolumem dedit. Liquet, Petre, quia hoc miraculum in potestate non habuit, quod prostratus petiit, ut exhibere potuisset. Petr. Sic cuncta esse, ut asseris, constat patenter: quia verba quae proposueras, rebus probas. Sed quaeso te, ut indices si sancti viri omnia quae volunt possunt, et cuncta impetrant quae desiderant obtinere.
 
 ### CAPUT XXXIII.
 
 
-[0194A] {#pl.66.0194a}
+[194A] {#pl.66.194a}
 CAPUT XXXIII.
 
 ### ΚΕ ΦΑΛ. ΛΓ'. Περὶ οὗ παρεκάλεσε Σχολαστίκα ἡ αὐτοῦ ἀδελφή.
@@ -992,18 +991,18 @@ CAPUT XXXIII.
 ΓΡΗ ΓΟΡΙΟΣ. Τίς ἐστιν, Πέτρε, ἐν ταύτη τῆ ζωῆ τοῦ Παύλου ὑψηλότερος; ἁλλ οὗτος περὶ τοῦ σκόλοπος τῆς σαρκὸς αὑτοῦ τρὶς τὸν κύριον παρεκάλεσε, καὶ οὗπερ ἐφίετο τυχεῖν οὐκ ἢδυνήθη 350 . Ἐκ τούτου οὖν καὶ περὶ τοῦ σεβασμίου πατρὸς Βενεδίκτου διηγησομαί σοι ὅτι ὑπῆρχέ τι ὅπερ ἢθέλησεν, ἀλλ οὐδαμῶς ἢδυνήθη ἐκπληρῶσαι. Ἀδελφὴ ὑπῆρχε τῶ μακαρίω κατὰ σάρκα, ἧ ὄνομα Σχολαστίκα, ἥ τις εὐδοκία 351 τοῦ παντοδυνάμου Θεοῦ ἡγιασμένη ὑπῆρχεν ἐκ νεότητος αὐτῆς. Αὕτη οὖν ἅπαξ τοῦ ἐνιαυτῦ ἔθος εἶχε πρὸς τὸν μακάριον αὑτῆς ἀδελφὸν παραγίνεσθαι, πρὸς ἣν ὁ τοῦ Θεοῦ ἄνθρωπος οὐ μήκοθεν ἔξω τῆς πύλης ἐν κτήματι τοῦ μοναστηρίου κατήρχετο. Ἐν μιᾶ οὖν ἡμέρα 352 παρεγένετο πρὸς αὐτὴν κατὰ τὸ σύνηθες ὁ τοῦ Θεοῦ ἄνθρωπος, ἅμα τῶν ἑαυτοῦ μαθητῶν. Πᾶσαν δὲ τὴν ἡμέραν ἐν ταῖς τῶν ἱερῶν λογίων, καὶ τῶν θεοπνεύστων γραφῶν διηγήσεσι σχολάσαντες, ὀψίας γενομένης, καὶ λοιπὸν ἔτι σκοτίας οὔσης, 353 ἀναπεσόντες, τροφῆς μετελάμβανον. Ἐν δὲ τῶ αὐτοὺς ἐσθίειν, καὶ ἐν τῆ τῶν θεοπνεύστων γραφῶν ὁμιλία ἐγχρονίζειν, τὸ πολὺ τῆς νυκτὸς μέρος διέδραμεν. Ἡ οὖν ἱερωτάτη καὶ τιμία ἐκείνη παρθένος καὶ κατὰ σάρκα αὐτοῦ ἀδελφὴ ἢτήσατο αὐτὸν, λέγουσα· « Παρακαλῶ σε, ἀδελφέ μου, μὴ ἐάσης με τῆ νυκτὶ ταύτη, ἵνα μέχρι πρωΐας περὶ τῆς ἐπουρανίου χαρᾶς, καὶ τῆς ἀϊδίου διαλεχθῶμεν ζωῆς. » Πρὸς ἣν ὁ μακάριος ἀπεκρίθη « Τί ἐστιν ὃ λέγεις, ἀδελφὴ; ἔξω τοῦ κελλίου μου οὐδαμῶς μένειν δύναμαι. » Τοιαύτη οὖν εὐδία τοῦ ἀέρος ὑπῆρχεν, ὡς μηδαμῶς ἴχνος νεφέλης φαίνεσθαι. Ἡ δὲ ἁγιωτάτη ἐκείνη παρθένος, θεασαμένη τὸν ἀδελφὸν μηδαμῶς εἴξαντα τῆ ἑαυτῆς παρακλήσει, πλέξασα τοὺς ἑαυτῆς δακτύλους, ἐπάνω τῆς τραπέζης τὰς χεῖρας ἐθετο· ὑπεράνω δὲ τῶν χειρῶν τὴν ἑαυτῆς κεφαλὴν κλίνασα, τὸν παντοδύναμον Θεὸν ἐδυσώπει. Ἐγένετο δὲ ἐν τῶ ἀναστῆναι τὴν αὐτῆς κεφαλὴν ἀπὸ τῆς τραπέζης τοσούτων ἀστραπῶν καὶ βροντῶν ἦχος, καὶ ὑετοῦ τοσαύτη ἐπηκολούθησεν ἔκχυσις, ὥστε μήτε τὸν σεβάσμιον τοῦ Θεοῦ ἄνθρωπον Βενέδικτον, μήτε τοὺς σὺν αὐτῶ παραγεγονότας ἀδελφοὺς δύνασθαι τῆς τοῦ οἴκου φλιᾶς βραχύ τι ἔξω προελθεῖν. Ἡ δὲ ἁγιωτάτη ἐκείνη θήλεια τὴν κεφαλὴν ἐν ταῖς χερσὶν, ὡς ἦν ἐπὶ τῆς τραπέζης κλίνασα δακρύων ποταμοὺς ἐξέχεεν, δι ὧν τὴν τοῦ ἀέρος εὐδίαν εἰς πλῆθος ὑετῶν μετέβαλεν, ὥστε μετὰ τὴν εὐχὴν ἡ τοῦ ὕδατος ἐπηκολούθησε κίνησις 354 . Τοσαύτη δὲ τῆς εὐχῆς ἦν ἡ δύναμις, ὥστε τὴν ἑαυτής κεφαλὴν ἐκ τῆς τραπέζης μετὰ τοῦ τῆς βροντῆς ἤχου ἀναστῆσαι, καigvgr; ἐν μιᾶ καιροῦ ῥοπῆ τὴν τῶν ἀμφοτέρων γενέσθαι συνέλευσιν, τήν τε τῆς κεφαλῆς τῆς ἱερᾶς παρθένου ἀνάνευσιν, καὶ τὴν τοῦ ὑετοῦ κατένεγξιν. Ὁ δὲ μακάριος κατανοήσας μὴ δύνασθαι ἑαυτὸν ἐπὶ τὸ μοναστήριον ἐπιστρέφειν, διὰ τὴν τῶν ἀστραπῶν καὶ βροντῶν ταραχὴν, καὶ τὴν τοσαύτην τοῦ ὑετοῦ ἐπίκλυσιν, λυπηθεὶς εἶπε πρὸς τὴν ἑαυτοῦ ἀδελφήν· « Συγχωρήση σοι ὁ παντοδύναμος Θεὸς, ἀδελφή. Τί ὲστιν ὃ ἐποίησας; » πρὸς ὃν ἀποκριθεῖσα, εἶπεν· « Ἰδοὺ παρεκάλεσά σε, καὶ ὑπακοῦσαί μου οὐκ ἢθέλησας. Παρεκάλεσα τὸν κύριόν μου, καὶ εἰσήκουσέ μου· ἀρτίως λοιπὸν ἐὰν δύνησαι ἔξελθε 355 , κἀμὲ καταλείψας εἰς τὸ μοναστήριον ἄπελθε. » Αὐτὸς οὗν ἔξω τοῦ οἴκου προκύψαι μὴ δυνάμενος, ἑκουσίως ἐν τῶ τόπω μεῖναι μὴ ἀνασχόμενος, ἀκουσίως ἔμεινε παρ αὐτῆ. Πᾶσαν δὲ τὴν νύκτα ἐκείνην ἀγρυπνοῦντες διετέλεσαν ἐν τοῖς τῆς αἰωνίου ζωῆς ῥήμασι, καigvgr; τοῖς τῶν θεοπνεύστων γραφῶν διηγήμασιν ἑαυτοὺς ἐμπλήσαντες. Ἰδοὺ οὖν περὶ τούτου εἴρηκα θελῆσαι αὐτὸν ποιῆσαί τι καὶ μὴ ἰσχύσαι. Ἐὰν δὲ τοῦ σεβασμίου τούτου πατρὸς τὸ θέλημα κατανοήσωμεν, οὐχ εὑρίσκομεν τοῦτον διστάσαντα. Αὐτὴν γὰρ τὴν εὐδίαν ἤθελε διαμεῖναι, ἥνπερ συνέβη εἶναι, ὅτε ἀπὸ τῆς 356 μονῆς κατῆλθε πρὸς τὴν ὁσιωτάτην αὑτοῦ ἀδελφήν. Ἀλλὰ τὸ ἐναντίον γέγονεν, ὅπερ ἢθέλησε διὰ τῆς τοῦ Θεοῦ δυνάμεως ἐν τῆ ἑαυτοῦ ἱερωτάτη παρθένω καὶ ἀδελφῆ θαῦμα. Θαυμαστὸν γὰρ ὄντως ἐστὶν, ὅτι ἡ παρθένος ἐν ἐκείνω τῶ καιρῶ πλεῖον αὐτοῦ ἢδυνήθη, ἥτις μεγάλως τὸν ἀδελφὸν ἐπεπόθει θεάσασθαι. Κατὰ γὰρ τὴν Ἰωάννου φωνὴν « ὁ Θεὸς ἀγάπη ἐστίν. » Δικαία οὖν πάνυ τῆ κρίσει πλεῖον ἐδυνήθη ἐκείνη, ἥτις πλεῖον ἢγάπησεν.
 
 
-[0195B] {#pl.66.0195b}
+[195B] {#pl.66.195b}
 ΠΕ ΤΡ. Ὁμολογῶ, καὶ πάνυ μοι ἀρέσκει ὃ λέγεις.
 
 ### CAPUT XXXIII. De miraculo Scholasticae sororis ejus.
 CAPUT XXXIII. De miraculo Scholasticae sororis ejus.
 
 
-[0194A] {#pl.66.0194a}
+[194A] {#pl.66.194a.2}
 Gregorius. Quisnam erit, Petre, in hac vita Paulo sublimior, qui de carnis suae stimulo ter Dominum rogavit (II Cor. XII) , et tamen quod voluit, obtinere non valuit? Ex qua re necesse est ut tibi de venerabili Patre Benedicto narrem, quia fuit quiddam quod voluit, sed non valuit implere. Soror namque ejus. Scholastica nomine, omnipotenti Domino ab ipso infantiae tempore dedicata, ad eum semel per annum venire consueverat. Ad quam vir Dei non longe extra januam in possessione monasterii 357 descendebat. Quadam vero die venit ex more, atque ad eam cum discipulis venerabilis ejus descendit frater: qui totum diem in Dei laudibus sacrisque colloquiis ducentes, incumbentibus jam noctis tenebris simul acceperunt cibos. Cumque adhuc ad mensam sederent, et inter sacra colloquia tardior se hora protraheret, eadem sanctimonialis femina soror ejus eum rogavit, dicens: Quaeso te ne ista nocte me deseras, ut usque mane de coelestis vitae gaudiis loquamur. Cui ille respondit: Quid est quod loqueris, soror? Manere extra cellam nullatenus possum. Tanta vero erat coeli serenitas, ut nulla in aere nubes appareret. Sanctimonialis autem femina, cum verba fratris negantis audisset, insertas digitis manus super mensam posuit, et caput in manibus omnipotentem Dominum rogatura declinavit. Cumque de mensa levaret caput, tanta coruscationis et tonitrui virtus, tantaque inundatio pulviae erupit, ut neque venerabilis Benedictus, neque fratres qui cum eo aderant, extra loci limen quo consederant, pedem movere potuissent. Sanctimonialis quippe femina caput in manibus declinans, lacrymarum fluvios in mensam fuderat, per quas serenitatem aeris ad pluviam traxit. Nec paulo tardius post orationem inundatio illa secuta est, sed tanta fuit convenientia orationis et inundationis, ut de mensa caput jam cum tonitruo levaret: quatenus unum idemque esset momentum, et levare caput, et pluviam deponere. Tunc vir Dei inter coruscos et tonitruos atque ingentis pluviae inundationem videns se ad monasterium non posse remeare, coepit conqueri contristatus, dicens: Parcat tibi omnipotens Deus, soror; quid est quod fecisti? Cui illa respondit: Ecce te rogavi, et audiri me noluisti; rogavi Dominum meum, et audivit me. Modo ergo si potes, egredere, et me dimissa ad monasterium recede. Ipse autem exire extra tectum non valens, qui remanere sponte noluit, in loco mansit invitus. Sicque factum est ut totam noctem pervigilem 358 ducerent, atque per sacra spiritalis vitae colloquia sese vicaria relatione satiarent. Qua de re dixi eum voluisse aliquid, sed minime potuisse: quia si venerabilis viri mentem aspicimus, dubium non est quod eamdem serenitatem voluerit in qua descenderat permanere; sed contra hoc quod voluit, in virtute omnipotentis Dei ex feminae pectore miraculum invenit. Nec mirum quod plus illo femina, quae diu fratrem videre cupiebat, in eodem tempore valuit: quia enim juxta Joannis vocem, Deus charitas est (I Joan. IV, 16) , justo valde judicio illa plus potuit, quae amplius amavit.
 
 
-[0196B] {#pl.66.0196b}
+[196B] {#pl.66.196b}
 Petr. Fateor, multum placet quod dicis.
 
 ### CAPUT XXXIV.
@@ -1016,17 +1015,17 @@ CAPUT XXXIV.
 ### CAPUT XXXIV. De anima sororis ejus visa qualiter e corpore sit egressa.
 
 
-[0195D] {#pl.66.0195d}
+[195D] {#pl.66.195d}
 CAPUT XXXIV. De anima sororis ejus visa qualiter e corpore sit egressa.
 
 
-[0196B] {#pl.66.0196b}
+[196B] {#pl.66.196b.2}
 Gregorius. Cumque die altero eadem venerabilis femina ad cellam propriam recessisset, vir Dei ad monasterium rediit. Cum ecce post triduum 362 in cella consistens, elevatis in aera oculis vidit ejusdem sororis suae animam de ejus corpore egressam, in columba specie coeli secreta penetrare. Qui tantae ejus gloriae congaudens, omnipotenti Deo in hymnis et laudibus gratias reddidit, ejusque obitum fratribus denuntiavit. Quos etiam protinus misit, ut ejus corpus ad monasterium deferrent, atque in sepulcro quod sibi ipse paraverat, ponerent. Quo facto contigit ut quorum mens una semper in Deo fuerat, eorum quoque corpora nec sepultura separaret.
 
 ### CAPUT XXXV.
 
 
-[0196C] {#pl.66.0196c}
+[196C] {#pl.66.196c}
 CAPUT XXXV.
 
 ### ΚΕ ΦΑΛ. ΛΕ ' Περι τῆς ψυχῆς Γερμανοῦ ἐπισκόπου πόλεως Καπύης.
@@ -1034,43 +1033,43 @@ CAPUT XXXV.
 Ἐν ἄλλω τοίνυν χαιρῶ Σερβανδὸς διάκονος καὶ ἡγούμενος τοῦ μοναστηρίου τοῦ διακειμένου ἐν τοῖς μέρεσι τῆς Καμπανίας ὑπὸ Λιβερίου τοῦ τηνικαῦτα Πατρικίου κτισθέντος, πρὸς τὸν μακάριον πατέρα Βενέδικτον ἐπισκέψεως χάριν ἐν τῶ μοναστηρίω παρέβαλεν, ἔθος ἔχων τοῦτο ποιεῖν. Καὶ αὐτὸς γὰρ ὁ ἀνὴρ διδαχῆς οὐρανίου ἀνάπλεως 363 ὑπῆρχεν. Ἑαυτοὺς οὖν τοῖς μελιῤῥύτοις τῆς αἰωνίου ζωῆς ῥήμασιν ἀρδεύσαντες, ἤδη τὰ τῆς ἡδυτάτης βρώσεως ἀπέλαυσαν, τῆς ἐπουρανίου πατρίδος ἀκορέστω πόθω ὀρεγόμενοι. Καὶ ἐν τούτοις ἀεὶ ἐντρυφῶντας ἑαυτοὺς ἑώρων, κόρον τῆς τοιαύτης πνευματικῆς τρυφῆς μὴ εἰσδεχόμενοι· ὅτε δὲ καὶ αἰσθητῆς τροφῆς ἡ τοῦ σώματος χρεία ἀπήτει στενάζοντες ταύτην μετελάμβανον. Τοῦ δὲ καιροῦ ἡσυχάζειν ἀπαιτοῦντος, ἐν τῶ ἑαυτοῦ πύργω ὁ εὐλαβέστατος πατὴρ Βενέδικτος ἀνῆλθε. Ὡσαύτως δὲ καὶ Σερβανδὸς ὁ διάκονος ἐν τοῖς αὐτοῦ κατωγείοις εἰσωκίσθη, ἐν ὧ 364 τόπω τὰ κατώγαια τοῖς ἀνωγείοις 365 διὰ τοῦτο κατεσκευάσθησαν, ἵνα ἐν συντόμω ἡ ἄνοδος γίνηται. Ἄντικρυς δὲ τοῦ πύργου οἴκημα ἕτερον ὑπῆρχεν, ἔνθα τῶν ἀμφοτέρων οἱ μαθηταὶ ἡσύχαζον. Ὁ δὲ τοῦ Θεοῦ θεράπων Βενέδικτος, ἔτι τῶν ἀδελφῶν ἀναπαυομένων τῆ παννύχω τῆς νυκτερινῆς προσευχῆς ὥρα ἅπαντας προφθάσας ἐν τῆ ἑαυτοῦ θυρίδι ἑστohgvgr;ς, καὶ τὸν παντοδύναμον Θεὸν δυσωπῶν, αἰφνίδιον ἐν τῆ τῆς νυκτὸς ἀωρία 366 ἀναβλέψας, εἶδε, καὶ ἰδοὺ φωτοχυσία ἐφάνη πολλὴ οὐρανόθεν, ὥστε πᾶσαν τὴν τῆς νυκτὸς σκοτίαν φυγαδευθῆναι. Τοσούτω δὲ φωτὶ ἡ νὺξ ἐκείνη κατελαμπρύνθη, ὥστε καὶ τῆς ἡμέρας τὸ φῶς ὑπερβάλλειν, ἐκ τοῦ οὐρανόθεν καταλάμψαντος φωτός. Θαύματος δὲ πλῆρες μυστήριον ἐν τῆ τῆς ὀπτασίας ἐκείνης ὥρα ἐξηκολούθησεν, καθὼς ὁ αὐτὸς πατὴρ μετέπειτα διηγήσατο. Ε ἶδον γὰρ, ἔφασκεν, καὶ ἰδοὺ ὅλος ὁ κόσμος, ὡς ὑπὸ μίαν τοῦ ἡλίου ἀκτῖνα ἦν συναθροισθείς. Ἔτι δὲ ταύτη τοῦ φωτὼς τῆ λαμπρότητι ἀτενῶς προσέχων, εἶδε Γερμανοῦ τοῦ Καπύης ἐπισκόπου τὴν ἁγίαν ψυχὴν ἐν πυρίνη σφαίρα ὑπὸ ἀγγέλων ἐν τῶ οὐρανῶ παραλαμβανομένην. Τότε ὁ τίμιος πατὴρ Βενέδικτος τῆς φοβερᾶς ταύτης ὁράσεως κοινωνόν τε καὶ μάρτυρα προκαταστῆσαι θέλων Σερβανδὸν τὸν διάκονον, μετὰ κραυγῆς ἰσχυρᾶς δὶς καὶ τρὶς τοῦτον ἐκάλεσεν. Ἐκεῖνος δὲ ταραχθεὶς ἐπὶ τῆ ἀσυνήθει τοῦ πατρὸς κραυγῆ, ἔκθαμβος καὶ σπουδαῖος ἀνῆλθεν. Ἐθεάσατο δὲ οὐ τὸ πᾶν τῆς ὁράσεως, μέρος δὴ βραχὺ τοῦ φωτὸς ἐκείνου ἑώρακεν. Αὐτοῦ δὲ ἐκπλαγέντος ἐπὶ τῶ θαύματι, ὁ τοῦ Θεοῦ ἄνθρωπος καθεξῆς αὐτῶ ἅπερ ἐθεάσατο διηγήσατο. Παραυτὰ δὲ ἐν τῶ κάστρω Κασίνω τῶ σπουδαιοτάτω ἀνδρὶ Θεοπρέπω ἀπέστειλεν ὅπως ἐυ Καπύη 367 τῆ πόλει πέμψη, καὶ τὰ περὶ Γερμανοῦ τοῦ ἐπισκόπου σαφῶς διαγνῶς καὶ μηνύση αὐτῶ. Τούτου δὲ γεγονότος ὁ ἀποσταλεὶς λοιπὸν τὸν ἐν ἁγίοις Γερμανὸν τὸν ἐπίσκοπον ἐν κυρίω τελειώθέντα εὗρεν. Ἐρευνήσας δὲ καὶ ἀκριβῶς μαθὼν, ἔγνω ὅτι ἐν αὐτῆ τῆ ῤόπῆ 368 ἡ τελείωσις αὐτοῦ γέγονεν, ἐν ἧ ὁ τοῦ Θεοῦ ἄνθρωπος ἐθεάσατο τὴν πρὸς οὐρανὸν αὐτοῦ ἄνοδον.
 
 
-[0197C] {#pl.66.0197c}
+[197C] {#pl.66.197c}
 ΠΕ ΤΡ. Θαυμαστὸν πρᾶγμα σφόδρα, καὶ λίαν 369 ἐκπλῆττόν με· ἀλλὰ τοῦτο ὅπερ ἐῤῥέθη ἐρωτῶ, πῶς ἐνώπιον τῶν ὀφθαλμῶν τοῦ δικαίου, ὡσεὶ ὑπὸ μίαν τοῦ ἡλίου ἀκτῖνα, ἅπαντα τὸν κόσμον συναχθῆναι πρὸ τῆς κοινῆς ἀναστάσεως; ἀλλ οὐδὲ καταλαβέσθαι τοῦτο δύναμαι, ποία τάξει γενέσθαι ὀφείλει, ἵνα πᾶς ὁ κόσμος ὑπὸ ἀνθρώπου ἑνὸς ὁραθῆ.
 
 
-[0199A] {#pl.66.0199a}
+[199A] {#pl.66.199a}
 ΓΡΗ ΓΟΡ. Ἀσφαλῶς κάτεχε, Πέτρε, ὅπερ λέγω. Ψυχῆ τῆ θεωμένη τὸν κτίστην, πᾶσα ἡ κτίσις 370 στενὴ αὐτῆ ἐστιν. Ὅστις οὖν ὀλίγον τι τοῦ φωτὸς τοῦ κτίστου ἐθεάσατο, μικρὸν αὐτῶ γίνεται πᾶν μέρος τῶν κτισμάτων, ὅτι αὐτὴ ἡ τοῦ φωτὸς θεωρία ἔνδον 371 ἐν τῶ νοεῖν ἐμπλατύνεται, καὶ τοσοῦτον πρὸς Θεὸν ἐφαπλοῖ τὸν νοῦν, ὥστε λοιπὸν ἀνώτερος παντὸς τοῦ κόσμου καθίστασθαι, γίνεται δὲ αὕτη ἡ τοῦ θεωροῦντος ψυχὴ καθ ἑαυτήν. Ἡνίκα δὲ ἐν τῶ τοῦ Θεοῦ φωτὶ ἄρξηται ἁρπάζεσθαι, ὑπεράνω αὐτῆς ἐν τοῖς ἐνδοτέροις πλατύνεται. Ὅταν δὲ ἑαυτὴν πλατυνθεῖσαν θεάσηται, ἐπιγινώσκει ὅσον 372 βραχύ ἐστιν ὅπερ ἐν τῆ ταπεινώσει οὖσα κατασχεῖν οὐκ ἢδύνατο. Ὁ τοίνυν ἀνὴρ οὖτος ὁ τὴν τοῦ πυρὸς σφαίραν θεασάμενος, καὶ τοὺς ἀγγέλους ἐν τῶ οὐρανῶ ὑποστρέφοντας, προδήλως τοῦτο θεωρῆσαι οὐκ ἢδύνατο, εἰ μὴ ἐν τῶ φωτὶ τοῦ Θεοῦ ὑπῆρχε. Τί οὖν θαυμαστὸν εἰ καὶ τὸν κόσμον ὅλον ἐνώπιον αὐτοῦ συναχθέντα εἶδεν, ὅστις ὑψωθεὶς ἐν τῶ νοερῶ φωτὶ ἔξω τοῦ κόσμον ὑπῆρχεν; ὅτι δὲ συνελθὼν ἅπας ὁ κόσμος ἐνώπιον τῶν ὀφθαλμῶν αὐτοῦ εἴρηται, οὐχὶ ὁ οὐρανὸς καὶ ἡ γῆ 373 παρέστη ἐπὶ τὸ αὐτό· ἀλλὰ τοῦ θεωροῦντος ἡ ψυχὴ ἐπλατύνθη, ἥτις πρὸς Θεὸν ἁρπαγεῖσα ἄνευ δυσκολίας θεωρῆσαι ἢδυνήθη ἕκαστον ὄπερ ἔνδον τοῦ Θεοῦ ἐστιν. Ἐν αὐτῶ οὖν τῶ φωτὶ τῶ ἐν τοῖς ἔξωθεν ὀφθαλμοῖς ἐξαστράψαντι φῶς ἐνδότερον ἐν τοῖς τῆς ψυχῆς νοεροῖς ὀφθαλμοῖς ὑπῆρχεν. Ὁ γὰρ τὴν ψυχὴν θεασάμενος ἐν ὑψίστοις ἁρπαγεῖσαν, 374 ἐδείχθη αὐτῶ, πόσον αὐτῶ στενώτατά εἰσιν πάντα τὰ κατώτερα μέρη.
 
 
-[0199B] {#pl.66.0199b}
+[199B] {#pl.66.199b}
 ΠΕ ΤΡ. Ὁρῶ ἑαυτὸν μὴ ἐπιγνόντα ἀκριβῶς ἅπερ εἴρηκας. Διὰ γὰρ τὴν ἐμὴν βραδύτητα, ἡ ἐξήγησίς σου τοσοῦτον ἐπλεόνασεν· ἀλλ ἐπειδὴ ταῦτα ἀρτίως σαφῶς ἐν τῆ ἐμῆ διανοία ἐξέχεας, αἰτῶ ὅπως ἐν τῆ τῆς διηγήσεως τάξει ἐπανέλθης.
 
 ### CAPUT XXXV. De mundo ante oculos ejus collecto, et de anima Germani Capuanae civitatis episcopi.
 
 
-[0199C] {#pl.66.0199c}
+[199C] {#pl.66.199c}
 CAPUT XXXV. De mundo ante oculos ejus collecto, et de anima Germani Capuanae civitatis episcopi.
 
 
-[0196D] {#pl.66.0196d}
+[196D] {#pl.66.196d}
 Alio quoque tempore Servandus 375 diaconus atque abbas ejus monasterii quod in Campaniae partibus a Liberio quondam patricio fuerat constructum 376 , ad eum visitationis gratia ex more convenerat. Ejus quippe monasterium frequentabat; ut quia idem quoque vir doctrina gratiae coelestis influebat, dulcia sibi invicem vitae verba transfunderent, et suavem cibum coelestis patriae, quia adhuc perfecte gaudendo non poterant, saltem suspirando gustarent. Cumque hora jam quietis exigeret 377 , in cujus turris superioribus se venerabilis Benedictus, in ejus quoque inferioribus se Servandus diaconus collocavit: quo videlicet in loco inferiora superioribus pervius continuabat ascensus. Ante eamdem vero turrim largius erat habitaculum in quo utriusque discipuli quiescebant. Cumque vir Dei Benedictus, quiescentibus adhuc fratribus, instans vigiliis, nocturnae orationis tempora praevenisset, ad fenestram stans, et omnipotentem Deum deprecans, subito intempesta noctis hora respiciens, vidit fusam lucem desuper cunctas noctis tenebras effugasse, tantoque splendore clarescere, ut diem vinceret lux illa quae inter tenebras radiasset. Mira autem res valde in hac speculatione secuta est 378 : quia, sicut post ipse narravit, omnis etiam mundus velut sub uno solis radio collectus, ante oculos ejus adductus est. Qui venerabilis Pater, dum intentam oculorum aciem in hoc splendore coruscae lucis infigeret, vidit Germani Capuani episcopi animam in sphaera 379 ignea ab angelis in coelum ferri. Tunc tanti sibi testem volens adhibere miraculi, Servandum diaconum iterato bis terque ejus nomine, cum clamoris magnitudine vocavit. Cumque ille fuisset insolito tanti viri clamore turbatus, ascendit, respexit, partemque jam lucis exiguum vidit. Cui tantum hoc obstupescenti miraculum, vir Dei per ordinem quae fuerant gesta narravit, statimque in Cassinum castrum religioso viro Theoprobo mandavit ut ad Capuanam urbem sub eadem nocte transmitteret, et quid de Germano episcopo ageretur agnosceret et indicaret. Factumque est, et reverentissimum virum Germanum episcopum is qui missus fuerat jam defunctum reperit, et requirens subtiliter agnovit eodem momento fuisse illius obitum quo vir Domini ejus cognovit ascensum 380 .
 
 
-[0198C] {#pl.66.0198c}
+[198C] {#pl.66.198c}
 Petr. Mira res valde, et vehementer stupenda. Sed hoc quod dictum est, quia ante oculos ipsius quasi sub uno solis radio collectus omnis mundus adductus est, sicut nunquam expertus sum, ita nec conjicere scio quonam ordine fieri potest, ut mundus omnis ab homine uno videatur.
 
 
-[0200A] {#pl.66.0200a}
+[200A] {#pl.66.200a}
 Gregor. Fixum tene, Petre, quod loquor: quia animae videnti Creatorem angusta est omnis creatura. Quamlibet etenim parum de luce Creatoris aspexerit, breve ei fit omne quod creatum est: quia ipsa luce visionis intimae, mentis laxatur sinus, tantumque expanditur in Deo, ut superior existat mundo: fit vero ipsa videntis anima etiam super semetipsam. Cumque in Dei lumine rapitur super se, in interioribus ampliatur; et dum se sub se 381 conspicit exaltata, comprehendit quam breve sit quod comprehendere humiliata non poterat. Vir ergo Dei, qui intuens 382 globum igneum, angelos quoque ad coelum redeuntes videbat, haec procul dubio cernere nonnisi in Dei lumine poterat. Quid itaque mirum si mundum ante se collectum vidit, qui sublevatus in mentis lumine extra mundum fuit? Quod autem collectus mundus ante ejus oculos dicitur, non coelum et terra contracta est, sed videntis animus est dilatatus, qui in Deo raptus videre sine difficultate potuit omne quod infra Deum est. In illa ergo luce quae exterioribus oculis fulsit, lux interior in mente fuit, quae videntis animum cum ad superiora 383 rapuit, ei quam angusta essent omnia inferiora monstravit.
 
 
-[0200B] {#pl.66.0200b}
+[200B] {#pl.66.200b}
 Petr. Videor mihi utiliter non intellexisse quae dixeras, quando ex tarditate mea tantum crevit expositio tua. Sed quia haec liquido meis sensibus infudisti, quaeso ut ad narrationis ordinem redeas.
 
 ### CAPUT XXXVI.
 
 
-[0200C] {#pl.66.0200c}
+[200C] {#pl.66.200c}
 CAPUT XXXVI.
 
 ### ΚΕ ΦΑΛ. Λς'. Περὶ τοῦ συγγραφέντος παρ αὐτοῦ μοναχικοῦ κανόνος.
@@ -1080,37 +1079,37 @@ CAPUT XXXVI.
 ### CAPUT XXXVI. Quod regulam monachorum scripserit.
 
 
-[0199D] {#pl.66.0199d}
+[199D] {#pl.66.199d}
 CAPUT XXXVI. Quod regulam monachorum scripserit.
 Gregorius. Libet, Petre, adhuc de hoc venerabili Patre multa narrare: sed quaedam ejus studiose praetereo, quia ad aliorum gesta evolvenda festino. Hoc autem nolo te lateat, quod vir Dei inter tot miracula, quibus in mundo claruit, doctrinae quoque verbo non mediocriter fulsit. Nam scripsit monachorum regulam, discretione praecipuam, sermone luculentam 385 . Cujus si quis velit subtilius mores vitamque cognoscere, potest in eadem institutione regulae omnes magisterii illius actus invenire: quia sanctus vir nullo modo potuit aliter docere quam vixit.
 
 ### CAPUT XXXVII.
 
 
-[0200D] {#pl.66.0200d}
+[200D] {#pl.66.200d}
 CAPUT XXXVII.
 
 ### ΚΕ ΦΑΛ. ΛΖ'. Περὶ τῆς ἑαυτοῦ ἐξόδου, ἣν τοῖς ἀδελφοῖς προείρηκεν.
 ΚΕ ΦΑΛ. ΛΖ'. Περὶ τῆς ἑαυτοῦ ἐξόδου, ἣν τοῖς ἀδελφοῖς προείρηκεν.
 
 
-[0201A] {#pl.66.0201a}
+[201A] {#pl.66.201a}
 Ἐν τῶ χρόνω ἐν ὧ ἤμελλεν ὁ ἀοίδιμος οὗτος ἀνὴρ ἐκ ταύτης τῆς προσκαίρου ζωῆς ἐκδημεῖν 386 , τοῖς συνοῦσιν αὑτῶ μαθηταῖς αὐτοῦ, καὶ τοῖς ἐκ μήκους οἰκοῦσι τῆς ἁγίας αὐτοῦ τελευτῆς τὴν ἡμέραν ἐμήνυσε. Καὶ τοῖς μὲν παροῦσι διεμαρτύρετο λέγων, μυστικῶς ἐν ἑαυτοῖς κατέχειν τὰ ἐν τοῖς ὠσὶν αὐτῶν ἀκουσθέντα· τοῖς δὲ ἀποῦσιν ἐμήνυσε ὁποῖον αὐτοῖς σημεῖον γενήσεται, ὅτε ἡ ψυχὴ αὐτοῦ ἐκ τοῦ σώματος μέλλει ἐξιέναι. Πρὸ οὖν ἕκτης ἡμέρας τῆς αὐτοῦ παντίμου τελευτῆς, ἀνεωχθῆναι τὸ ἑαυτοῦ μνημεῖον ἐκέλευσε, καὶ εὐθέως πυρετῶ σφοδροτάτω περιπεσὼν, τῆ ὑπερβολῆ τῆς ἐκκαύσεως λοιπὸν αἱ τῆς ψυχῆς δυνάμεις ἐλεπτύνοντο. Ὁρῶν δὲ ἑαυτὸν καθ ἑκάστηυ ἡμέραν, ὡς εἰπεῖν, ἐκ τοῦ λαβρωτάτου πυρετοῦ ἐκλιμπάνοντα, τῆ ἕκτη ἡμέρα βασταχθῆναι 387 ἑαυτὸν ὑπὸ τῶν μαθητῶν καὶ ἐν τῶ εὐκτηρίω ἀπενεχθῆναι πεποίηκεν. Ἐκεῖ οὖν τὴν ἑαυτοῦ ἔξοδον τῆ ὑποδοχῆ τοῦ δεσποτικοῦ σώματός τε καὶ αἵματος ἐστήριξε, καὶ ἐν μέσω τῶν μαθητῶν ἑστὼς, ταῖς αὐτῶν χερσὶ τὰ ἀδύνατα μέλη ὑποστηριζόμενος, ὑψώσας ἐν τῶ οὐρανῶ τὰς χεῖρας, ἔστη κατὰ ἀνατολὰς, καὶ τὴν ἡγιασμένην καὶ καθαρωτάτην αὐτοῦ ψυχὴν σὺν τῆ προσευχῆ εἰς οὐρανοὺς ἀνεσφαίρισεν 388 . Ἐν αὐτῆ οὖν τῆ ἡμέρα δυσὶν ἀδελφοῖς, τῶ μὲν ἐνὶ ἐν τῶ ἑαυτοῦ κελλίω ἡσυχάζοντι, τῶ δὲ ἑτέρω μήκοθεν οἰκοῦντι, ἀποκάλυψις μία καὶ ἐφάμιλλος ἐφάνη. Ε ἶδον τοίνυν ἑκάτεροι, καὶ ἰδοὺ ὁδὸς ἀπὸ τοῦ κελλίου αὐτοῦ μέχρι τοῦ οὐρανοῦ παρατεινομένeegr;, ἐκ σηρικῶν ἱματίων ὅλη ἐστρωμένη, καὶ λαμπάδες ἀμέτρητοι ἐν αὐτῆ κατὰ ἀνατολὰς ἐνορδίνως καιόμεναι. Καὶ ἰδοὺ ἀνὴρ εὐσχήμων, καὶ φαιδρὸς τῶ σχήματι ὑπεράνωθεν ἑστὼς ἢρώτα τούτους, λέγων· « Τίνος ἐστὶν ἡ ὁδὸς αὕτη, ἣν κατανοεῖτε θαυμάζοντες; » αὐτῶν δὲ ἀγνοεῖν ὁμολογησάντων, ἔφη πρὸς αὐτούς· « Αὕτη ἐστὶν ἡ ὁδὸς, δι ἧς ὁ τοῦ Θεοῦ ἀγαπητὸς Βενέδικτος ἐν τῶ οὐρανῶ ἀνέρχεται. » Τότε οὖν συνῆκαν τὴν τοῦ ἁγίου ἀνδρὸς τελείωσιν. Καθάπερ γὰρ οἱ παρόντες μαθηταὶ ἐθεάσαντο, ὁμοίως καὶ οἱ ἀπόντες διέγνωσαν ἐκ τοῦ προλεχθέντος αὐτοῖς σημείου. Ἐτάφη δὲ τὸ ἡγιασμένον αὐτοῦ σῶμα ἐν τῶ εὐκτηρίω τοῦ μακαρίου Ἰωάννου τοῦ Βαπτιστοῦ, ἐν ὧπερ τὸν Ἀπόλλωνος βωμὸν κατέστρεψεν, καὶ τὸν εὐκτήριον οἶκον τοῦ προδρόμου συνεστήσατο. Ἐν τῶ σπηλαίω τῶ ὑπὸ τὸν λάκκον, ἐν ὧ τὸ πρὶν κατώκησεν, ἕως τοῦ παρόντος, ἐὰν μετὰ πίστεως οἱ αἰτούμενοι προσέρχονται, μεγίστη θαυμάτων χάρις διαλάμπει.
 
 ### CAPUT XXXVII. De prophetia sui exitus fratribus denuntiata.
 
 
-[0201C] {#pl.66.0201c}
+[201C] {#pl.66.201c}
 CAPUT XXXVII. De prophetia sui exitus fratribus denuntiata.
 
 
-[0202A] {#pl.66.0202a}
+[202A] {#pl.66.202a}
 Eodem vero anno quo de hac vita erat exiturus, quibusdam discipulis secum conversantibus, quibusdam longe manentibus, sanctissimi sui obitus denuntiavit diem: praesentibus indicens ut audita per silentium 389 tegerent; absentibus indicans quod vel quale eis signum fieret quando ejus anima de corpore exiret. Ante sextum vero sui exitus diem aperiri sibi sepulturam 390 jubet. Qui mox correptus febribus, acri coepit ardore 391 fatigari. Cumque per dies singulos languor ingravesceret, sexta die portari se in oratorium a discipulis fecit, ibique exitum suum dominici corporis et sanguinis perceptione munivit, atque inter discipulorum manus imbecillia membra sustentans, erectis in coelum manibus stetit, et ultimum spiritum inter verba orationis efflavit. Qua scilicet die duobus de eo fratribus, uni in cella commoranti, alteri autem longius posito, revelatio unius atque indissimilis visionis apparuit. Viderunt namque quia strata palliis atque innumeris corusca lampadibus via 392 recto orientis tramite ab ejus cella in coelum usque tendebatur. Cui venerando habitu vir desuper clarus assistens, cujus esset via quam cernerent, inquisivit. Illi autem se nescire professi sunt. Quibus ipse ait: Haec est via qua dilectus Domino coelum Benedictus ascendit. Tunc itaque sancti viri obitum sicut praesentes discipuli viderunt, ita absentes ex signo quod eis praedictum fuerat, agnoverunt. Sepultus vero est in oratorio beati Joannis Baptistae, quod destructa ara Apollinis ipse construxit. Qui et in eo specu 393 in quo prius Sublacus habitavit, nunc usque si petentium fides exigat, miraculis coruscat.
 
 ### CAPUT XXXVIII.
 
 
-[0202C] {#pl.66.0202c}
+[202C] {#pl.66.202c}
 CAPUT XXXVIII.
 
 ### ΚΕ ΦΑΛ. ΛΗ '. Περὶ ἰαθείσης γυναικὸς διὰ προσευχῆς τοῦ ἁγίου.
@@ -1118,12 +1117,12 @@ CAPUT XXXVIII.
 Ὅπερ γὰρ διηγοῦμαι πρᾶγμα ἀρτίως αὐτόθι γέγονε. Γυνή τις τῶν κατὰ φύσιν ἐκστᾶσα φρενῶν, ἐν ὄρεσι καὶ κοιλάσιν, ὕλαις τε καὶ πεδίοις νύκτωρ τε καὶ μεθ 394 ἡμέραν πλαζομένη ἐπλανᾶτο. Ἐκεῖ δὲ καὶ μόνον ἀνεκλίνετο, ἔνθα ταύτην ἡ ἀτονία καθεύδειν ἢνάγκαζεν. Ἐν μιᾶ οὖν ἡμέρα 395 ἡνίκα κατὰ τὴν ἔρημον ἐπλανᾶτο, ἐν τῶ τοῦ μακαρίου ἀνδρὸς Βενεδίκτου σπηλαίω ὁδηγηθεῖσα, ἀγνοοῦσα εἰσῆλθε καὶ ἔμεινεν, πρωΐας δὲ γενομένης οὕτως ὑγιὴς τῶ φρονήματι ἐξῆλθεν, ὡς ὄτε οὐδεμίαν βλάβην φρενῶν ποτε ὑπέμεῖνεν. Ἥτις ἐν παντὶ χρόνω τῆς ζωῆς αὐτῆς ἐν τῆ δωρηθείση αὐτῆ ὑγεία διέμεινεν.
 
 
-[0203A] {#pl.66.0203a}
+[203A] {#pl.66.203a}
 ΠΕ ΤΡ. Τί τοῦτο εἶναι λέγομεν, ὅπερ ἐν τοῖς τῶν ἁγίων μαρτύρων λειψάνοις θεωροῦμεν γινὸμενον; πλεῖον γὰρ, σχεδὸν εἰπεῖν, θαυματουργίαι ἐπιτελοῦνται ἐν τοῖς εὐκτηρίοις, ἐν οἷς λείψανα ἐπ ὀνόματι αὐτῶν κατατίθενται, ἤπερ ἐν ὧ τὰ τούτων κατάκεινται σώματα. Πληρεστάτως μὲν οὖν κἀκεῖ τὴν τοῦ Θεοῦ χάριν εἶναι πιστεύομεν, ὡς καὶ ἐν τοῖς ἁγίοις αὐτῶν σώμασιν· ἐκεῖ δὲ μᾶλλον μεγὰλα σημεῖα ἐπιδεικνύουσιν, ἔνθα ὅλω τῶ σώματι οὐ κατάκεινται.
 ΓΡΗ ΓΟΡ. Ἔνθα τὰ τῶν ἁγίων μαρτύρων σώματα κεῖνται, δισταγμὸς, Πέτρε, οὐκ ἔστιν, ὅτι πολλὰ σημεῖα δύνανται ἐπιδεῖξαι, ὥσπερ καὶ ποιοῦσιν. Τοῖς γὰρ καθαρῶ τῶ λογισμῶ προσερχομένοις, ἀμέτρητα θαύματα ἐπιδεικνύουσι. Διὰ δὲ τὸ ἐν δισταγμῶ ὑπάρχειν τοὺς 396 ἀσθενέστερον τῶ λογισμῶ διακειμένους, ὡς μὴ παρεῖναι τοὺς ἁγίους ἔνθα τὰ αὐτῶν ὁλικῶς οὐ κατάκεινται σώματα, καὶ ὡς ἐκ τούτου τοὺς προσερχομένους μὴ εἰσακούεσθαι, ἐκεῖ μᾶλλον αὐτοὺς ἀναγκαῖόν ἐστι μεγάλα σημεῖα ἐπιδεῖξαι, ἔνθα περὶ τῆς αὐτῶν παρουσίας ὁ ἀσθενὴς λογισμὸς διστάζει. Ὧν δὲ ὁ νοῦς ἡδραιωμένος ἐν τῶ Θεῶ ὑπάρχει, οὗτοι ἐν τῶ τῆς πίστεως ἀξιώματι ὅντες, γινώσκουσιν ὄτι εἰ καὶ μὴ κεῖνται αὐτῶν ἐκεῖσε τὰ σώματα, πλὴν ὅμως τοῦ ταῖς εὐχαῖς εἰσακούειν μὴ ἀπολιμπάνεσθαι αὐτοὺς. Ὅθεν τοίνυν καὶ αὐτὴ ἡ ἀλήθεια ὁ κύριος ἡμῶν Ἰησοῦς Χριστὸς, ἵνα πίστιν τοῖς μαθηταῖς προσθῆ εἶπεν· « Ε ἰ μὴ ἐγὼ ἀπέλθω, ὁ παράκλητος οὐκ ἔρχεται πρὸς ὑμᾶς. » Φανερὸν 397 οὖν ὑπάρχει, ὅτι τὸ παράκλητον πνεῦμα ἐκ τοῦ πατρὸς προέρχεται, καὶ ἐν τῶ Υἱῶ διαμένει. Τίνος οὖν χάριν ἑαυτὸν ὁ υἱὸς πορευθῆναι λέγει, ἵνα ἐκεῖνος ἔλθη ὅστις οὐδέποτε ἀπ αὐτοῦ ἐχωρίσθη; Οἱ μαθηταὶ ἐν σαρκὶ τὸν κύριον ὁρῶντες, τοῖς σωματικοῖς ὀφθαλμοῖς τοῦτον πάντοτε θεωρεῖν ἐπεθύμουν. Ὀρθῶς οὖν αὐτοῖς ἐῤῥέθη· « Ε ἰ μὴ ἐγὼ ἀπέλθω, ὁ παράκλητος οὐκ ἔρχεται· » τουτέστιν, Ε ἰ μὴ τὸ σῶμα ἀποκρύψω, τί ἐστιν ὁ τοῦ πνεύματος πόθος οὐ δεικνύω, καὶ εἰ μὴ ἐμὲ καταλείψητε σωματικῶς θεωρεῖν, οὐδέποτε μανθάνετε πνευματικῶς με ἀγαπᾶν.
 
 
-[0203C] {#pl.66.0203c}
+[203C] {#pl.66.203c}
 ΠΕ ΤΡ. Ἀρέσκει ὃ λέγεις.
 ΓΡΗ ΓΟΡ. Ὀλίγον λοιπὸν ἐκ τῆς συντυχίας παυσώμεθα, ἵνα ἐὰν εἰς τὰ τῶν λοιπῶν θαὺματα τὸν λόγον ἐν τῆ διηγήσει παρεκτείνωμεν, δύναμιν τοῦ λέγειν διὰ τῆς σιγήσεως ἀνακαινίσωμεν.
 
@@ -1132,18 +1131,18 @@ CAPUT XXXVIII. De insana muliere in ejus specu sanata.
 Nuper namque est res gesta quam narro; quia quaedam mulier mente capta, dum sensum funditus perdidisset, per montes et valles, silvas et campos die noctuque vagabatur; ibique tantummodo quiescebat, ubi hanc quiescere lassitudo coegisset. Quadam vero die dum vaga nimium erraret, ad beati viri Benedicti specum devenit, ibique nesciens ingressa mansit. Mane autem facto ita sanato sensu egressa est, ac si eam nunquam insania capitis ulla tenuisset; quae omni vitae suae tempore in eadem quam acceperat salute permansit.
 
 
-[0204A] {#pl.66.0204a}
+[204A] {#pl.66.204a}
 Petr. Quidnam esse dicimus, quod plerumque in ipsis quoque patrociniis martyrum 398 sic esse sentimus, ut non tanta per corpora sua, quanta beneficia per reliquias ostendant, atque illic majora signa faciunt, ubi minime per semetipsos jacent?
 Gregor. Ubi in suis corporibus sancti martyres jacent, dubium, Petre, non est quod multa valeant signa demonstrare, sicut et faciunt, et pura mente quaerentibus innumera miracula ostendunt. Sed quia ab infirmia potest mentibus dubitari, utrumne ad exaudiendum ibi praesentes sint, ubi constat quia in suis corporibus non sint; ibi necesse est eos majora signa ostendere, ubi de eorum praesentia potest mens infirma dubitare. Quorum vero mens in Deo fixa est, tanto magis habet fidei meritum, quanto illic eos novit et non jacere corpore, et tamen non deesse ab exauditione. Unde ipsa quoque Veritas, ut fidem discipulis 399 augeret, dixit: Si non abiero, Paracletus non veniet ad vos (Joan. XVI, 7) . Cum enim constet quia Paracletus Spiritus a Patre 400 semper procedat et Filio, cur se Filius recessurum dicit, ut ille veniat, qui a Filio nunquam recedit? Sed quia discipuli in carne Dominum cernentes, corporeis hunc oculis semper videre sitiebant, recte eis dicitur: Nisi ego abiero, Paracletus non veniet; ac si aperte diceretur: Si corpus non subtraho, quis sit amor 401 Spiritus non ostendo; et nisi me desieritis corporaliter cernere, nunquam me discetis spiritaliter amare.
 
 
-[0204B] {#pl.66.0204b}
+[204B] {#pl.66.204b}
 Petr. Placet quod dicis.
 
 
-[0204C] {#pl.66.0204c}
+[204C] {#pl.66.204c}
 Gregor. Aliquantum jam a locutione cessandum est, ut si ad aliorum miracula enarranda tendimus, loquendi vires interim per silentium reparemus.
 
 
-[66] {#pl.66.66}
+[66] {#pl.66.66.2}
 The Latin and Greek versions of the following work are printed in parallel in Migne. Colb. σφριγγωτάτω σώματι. Reg. ἀπέραντον κρημνόν. Colb. καταπεσεῖν. Colb. τὴν Λατερανῶν. Colb. τρίτου. Reg. habet τρίτον, quidquid dicat Gussanv. in nota marg. Simili loquendi modo utitur infra l. IV, c. 47. Joannes . . . adolescens qui aetatem suam intellectu et humilitate, dulcedine et gravitate transibat. Et hom. 14 in Evang., ibi pueri qui hic annos suos moribus transcenderunt. Nursia urbs olim episcopalis in Sabinis, intra montes sita et ad Apennini radices, sub frigido coelo; hinc de ea canit Maro l. VII Aeneid.: Quos frigida misit Nursia. De Constantino et Simplicio hic memoratis Paulus Diac. de gestis Langob. l. IV, c. 18: Post beatum Benedictum Constantinus, post hunc Simplicius; post quem Vitalis; ad extremum Bonitus congregationem ipsam rexit. Quod confirmat abbatum S. Benedicti successorum seriem a S. Greg. hic assertam, contra Baronium, qui ad an. 581 primum S. Benedicti successorum instituit, simulque Lateranensis monasterii abbatem, Valentinianum, cum quatuor praecesserint. Primus tamen rexit Lateranense monasterium, quod post dirutum Cassinense coenobium sub Bonito abbate teste Paulo Diac. loco laudato, constructum est. Germ., Valentiano, Big., Valentino. Consentit Graecus interpres. Uterque cod. Reg. sc. et Colb. πολλοῖς ἐν ἀρεταῖς. Iidem cod. πάνυ θερμῶς. Mss. Ἐφηδέ. Hic ponitur titulus περὶ τοῦ κλασθέντος, etc. in Colb. ms. Reg. μαγίδην, quod etiam saepe in Colb. legitur. Infra tamen occurrit μαγίδιον, in Reg. Reg. σῶον . . . μαγίδιον. Mss. Λογγιβάρδων. Reg. πορευθῆναι τόν. Idem τόπω ἀπήει. Ita mss., at editi καὶ συντροφήν. Uterque cod. ἀμφιάσας αὐτῶ καὶ τό. Colb. addit ἁγιωτάτου. Mss. εἴσοδος. Reg. μικρόν κώδωνα. Idem ἀπαλύναι. Ε ὐδόκησεν in duob. mss. et paulo post φιλοθέου ἐκείνης. Reg. τὸν δι αὐτοῦ. Colb. τὴν δὲ αὐτοῦ. Sic mss. unica voce, cum in ed. legatur, ὑπὲρ ἄνω. Reg. ἐν ἐκείνω. Idem, αὐτῆ τῆ ὥρα καὶ ἑορτῆ τοῦ πάσχα μεθ ὦν παρ ἑαυτῶ ἦν. Reg. πρὸς σὲ ἀπεστάλην. Reg. ὁ γέρων. Idem παρέβαλλον. Germ. Beccens. et secundus Aud., Fide. Alii, Enfidus, Effide. Vulgo Afide in Aequicolis, duobus mill. a Sublaco. Ventilabrum a καπύω flo. Cribrum esse putavit interpres Gallicus. Obscure et corrupte plerique editi: a quanta Bened. puer conversationis gratia perfectione coepisset. Gussanvillaeus, invitis tribus German. Regio, Norm. etc., addit, ab hominibus quaerere. Nunc Subiaco, in Aequicolis. Nimirum Anienem. S. Romanus colitur die 22 Maii. Aliter Deodati, aut Theodati. Becc. et secundus Aud., in quo etiam resti. Secundus Carnot. primus Aud. Bigot. Lyr., quem accipiens ederet. Germ. Gemet. aliique Norm., horis congruentibus. Reg. κώσσυφον. Ibid. οἷος οὐδεποτε. Uterque cod. πριεφρόνησεν. Mss. διέμεινεν. Ita mss. Ed. habent οὖσα. Reg. ἀναγκαῖόν ἐστιν αὐτοὺς διαμεῖναι. Colb. ἀναγκαῖόν ἐστιν αὐτοῖς διαβῆναι. Haec quae desunt in ed. Vatic. suppeditarunt mss. Restitui debuisse satis probat textus Lat. Mss. προλεχθείσης . . . διήγησιν ποιήσης μοι. a Primus Theoderic. et Bigot. quae a vulgo. Abest importune a Compend. Ita mss. Germ., Norm., Compend. et alii melioris notae. At excusi: ut dum in ejus pectore amoris flamma vim caperet. Primus Carnot., Prat., Gemet., subito sup. gratiae respectu. Ita etiam primus Theod. subrogata voce aspectu pro respectu. Big. Tum subito sup. gratia repletus. loquendi modus millies occurrit apud Greg. Vide hom. 17 in Evang., ut ex eadem salis petra lambere debeant. Lib. II, ep. 33, Tua fraternitas ad me ante aestivum tempus debeat venire, id est, veniat. Idem recurrit adhuc eadem in epistola, et bis in 34. Eodem loquendi modo usus Gregorius Turon.: Immisit, inquit, ei cogitationem, ut praetermissa eremo, ad seculum reverti deberet, l. de Vit. Pat. c. 9, et Beda l. I Hist. c. 23: Augustinum remittunt, qui a B. Greg. obtineret, ne tam periculosam peregrinationem adire deberent. In privilegio Adeodati papae monasterio S. Martini Tur. concesso: Supplici voce precatus est, ut privilegium . . . ei concedere deberemus, id est, concederemus. Tom. I Concil. Galliae, p. 507. Porro similia leguntur l. XXIII Moral. c. olim 6, nunc 11, num. 21, et referuntur a Paterio c. 4 in lib. Numer. Val. cl., planius. Ita quoque duo Theod. Colb. ἁγίου τὸ ῥηθὲν τοῦ πειρασμοῦ. Et paulo post.,ὑπὸ τοῦ ἁγίου πνεύματος καὶ χάριτος. Reg. μνήμην. Hic interpres liberius exspatiatur extra Latini textus metas; quod ipsi non insolens. Reg. οἱ δὲ ὡς ἐθεάσαντο. Idem ποτήριον. In Colb. additur καὶ ζωοποιοῦ σταυροῦ. Colb. κατοικῆσαι. Ita mss. licet in editis legatur σκέπτειν, usurpatoσκέπτω pro σκέπτομαι. Reg. εὕρισκεν. Idem, περισκοπούμεθα. Ibid. ἐπανῆλθε; et paulo post, ἐπώνυμον πατέρα. Colb τὸν. . ἀκοίμητον ὀφθα μόν Multa de suo hic addidit interpres, quae operosum esset indicare omnia. Certe hujus versus Ps. XV. Providebam Dom. in consp. meo semp. quon. a dex. est mihi ne commovear, Graece prolati, nulla in Latino textu sunt vestigia. Reg. una voce ὑπεράνω, hic et inferius Reg. πολλῆς χρεία ἐστί. Et paulo post, προσγένηταί τις Reg. cod. χάριν εἶχε κατοικεῖν. . ὁμοψύχως καταδιώκοντας, etc. Ibid. ἔστι σιωπῆσαι ἢ παραδραμεῖν. Mss. καὶ ἀνόνητον. 4 Colb. ἐκέλευσεν. Reg. κατενεχθῆναι τοῦ τείχους ἐκέλευσε. Μὴ τὸν . . . λέγωμεν δεδοικέναι ὡς ἑαυτὸν διὰ τὸν εἰς Χριστὸν πόθον μαρτυρίω ἀπέδωκεν. Mss. δὶς δέκα. Reg. διδασκαλίαν καὶ παιδαγωγίαν ἔκρινεν. Idem σπουδαῖοι ἄνδρες. Ibid. Ἐβίζιος. Reg. Πλακίδας. Monasterii illius vestigia etiamnum supersunt ad Vicum Varronis ( vulgo Vicovarro ) in sinistra Anienis ripa, inter Sublacum et Tibur, ut plures notaverunt, D. Mabillonius in suo Itin. Ital., sed fusius D. Bern. Montfaucon, qui in Diarii Ital. cap. 22, pag. 340, monasterii et loci in quo situm est ichnographiam suppeditat. Primus Carn., suos illorumque fr. mores convenire non posse. Germ., Norm. et pl., suis illorumque fr. moribus convenire non posse. Excusi pler., fortitudo, quem errorem Bollandiani retinuerunt in textu, emendarunt in notis. Omnes mss. Angl., Gallic., etc., habent tortitudo. Germ. duo, Theod. et Norm., longe alio sensu, aliquid. Omnes in Bened. conspirasse persuadet quod infra legitur: Si sanctus vir contra se unanimiter conspirantes, etc. Et pene in fine capitis: Vir itaque sanctus propter quem custodiendum staret qui omnes unanimiter se persequentes cerneret? Verum veneni vino infusi fortasse non erant conscii omnes. Comp. non habet, ex more. Bigot. primus, Aud. et plur. Norm., inspectoris. Secundus Carn., sustinere. Ita mss., cujus verbi loco, excusi habent, abscinderet. In Gilot., et non sumus. Gussanv., et nobiscum sumus. Melius in Vatic., cui favent Germ., Carnot., Norm. et pler. mss., et nos sumus. Primus Aud. et Lyr., non elongavit. German., extra nosm. ducimur: quod optime repraesentat Gr. interpres. Gemet., sub nosmetipsos ducimur. Primus Aud. Big. Lyr. cum Theod., recedimus. Hic mirari juvat mss. codicum invicem pugnantium varios sensus. Germ. secundus Theod. Beccens. Gemet. et secundus Aud. habent: quia vivos ipse indociles, etc. Val-cl., quia si hos ipse ind. Consentiunt duo Carnotenses. Prat. Lyr. Big. primus Aud., quia vivus ipse indocibiles deserui. Eorum nomina suppeditantur Act. SS. Ord. S. P. Bened. Tom. I, p. 8, in calce. Val-cl., altius erud. C. Germ. cum Gemet. et pler. Norm., Evitius. Primus Theod., Euticius. Reg. διαβόλου. Colb. δι ἑαυτόν. Et paulo infra, ἐν τῆ μονῆ; quod etiam habet Reg. Gemet., hora orationis psalmodiae sese fratres. Additur, ulterius, in duob. Aud. Bec. et Lyr. Colb. περὶ τοῦ θαύματος τῆς πηγῆς. In Reg. idem est ac in editis argumentum. Colb. ὁ ἅγιος πατὴρ ἡμῶν Βενέδικτος. Et postea:τῶ τοῦ ὄρους ἦσαν κρημνῶ. Reg. τὸ διηνεκῶς Colb. τοῦ διηνεκῶς. Reg. μετοικίσαι. Reg. τῶ τόπω τοῦ κρημνοῦ. Mss. ὑπερεκχεῖται. Hoc est, haurirent. Confer notam a supra col. 133. Gemet. et plerique Norm. cum Germ., blande consolatus. Alii, blande consolatos. In plerisque excusis, illis nescientibus. Gemet., et vobis lab . . . . dignanter auferre. Colb. Περὶ τοῦ Γότθου καὶ τοῦ ξυλοκοπίου. Reg. ξυλοκόπιον. Colb. ξυλοκόπην Idem, σπουδαίως. Uterque ms. μανούγριον. Gemet., quod a falcis similitudine. Secundus Theod. Val.-el. et plur., quem ad mundandum. Id praescribitur Regulae S. P. Ben. c. 46. Guss., ad locum. Uterque ms. τούτου τοῦ ἁγίου ἀνδρός. Mss. πρᾶγμα ὅτι καὶ μετὰ Πέτρον τὸν Ἀπόστολον γέγονε· ξένη ἐπιτροπὴ αἰτηθεῖσα παρὰ Μαύρου τοῦ μοναχοῦ πιστῶς, καὶ ὑπὸ τοῦ μακαρίου Βενεδίκτου παρασχεθεῖσα. Συντόμως.--Phrasis, ut est in textu, in gravi mendo cubat. Legendum enim esset, αἰτηθείσης γὰρ . . . καὶ . . . παρασχεθείσης εὐχῆς, συντόμως, etc., nisi manuscriptorum lectio praeferatur. [EDIT]. Colb. τὴν πέτραν. Reg. ἐνίσχυσε καὶ θαυμάσας τὸ γεγονὸς ἐτρόμαξεν καὶ ὑποστρέψας. Colb. habet quoque ἐτρόμαξεν. Colb. θεολογία. Mss. θαύματα Nam primis Ord. nostri saeculis novitii vestem saecularem servabant. Vide c. 58 Reg. S. P. Bened., sub finem, et notationem ad vitam Lanfranci, pag. 20, de Floro in vita S. Mauri, Mabill. Act. t. I, p. 9. Val-el., extimuit. Secundus Carnot., in hac humilitatis mutua amicaque contentione. Duo Theoder., in hac humilitatis mutuae amica contentione. Per melotem hic intellige cucullam. Paulus Diac. nomine Theodemari abbatis ad Car. Magnum scribens: Illud, inquit, vestimentum quod a Gallicanis monachis cuculla dicitur, et nos cappam vocamus, quod proprie monachorum designat habitum, melotem appellare debemus, sicut et hactenus in hac provincia a quibusdam vocatur. Mabill. ibid. Excusi male πόνοις ἐκείνοις. Mss. τοῦ ὁσίου ἀνδρὸς πολιτείαν διέβαλεν. Reg. ὁ ἐντὸς κρυπτόμενος Reg. πατὴρ. Mss. πραγματεύσασθαι. Reg. μονακούς. Idem. ἐν τῶ σωλαρίω. Colb ἀθρόως Mss. ὡς οἶα χαροποιηθέντι. Iidem καὶ πάνυ ἐκπλ. quod majori fide Lat. textum repraesentat. Reg. ἑνὀς πνεύματος ὑπῆρχεν, ὅπερ. Uterque ms. ὤφειλου θεάσωνται. Sic etiam infra scribitur ὤφειλοι in utroque. Mss. ὁ ἀδάμας οὗτος. Reg. ἐτιμᾶτο. Mss. cod. θαρσαλαίω. Forte θαρσαλέω. Mss. εὐκτήριον τοῦ ἁγίου Ἰωάννου. Colb. τῶν ἐχθρῶν τινα καὶ ὡς σπινθ. Uterque ms. Gr. τὸν δίκαιον. German. duo Aud. et pler. Norm., perculsus. Gilot. et Vatic., vocare. Aliqui, vacare. Ita mss. magno consensu Gussanv. cum caeteris fere editis, manus tendentes. Hic etiam mss. codices consentiunt; quod paulisper mutantes ed. habent pro sui solius. Plerique Norm., sub statutis. Solarium editus erat locus in quo veteres hiberno tempore valetudinis gratia in sole apricari solebant. Hinc a sole Graece dicitur ἡλιακὸν. Alius a S. Mauro Aequitii filio videtur, cum ille commigranti Patri Benedicto semper adhaeserit, ex actis S. Placidi, num. 11. Verum actis illis interpolatis vix fides debetur. Censuit interpres eum esse Maurum cujus supra meminit S. Greg. Val-cl. Lyr. et primus Aud., unum sp. habuit. Duo Theoder. Compend. et plerique Norm., unius spiritum omisso Dei. Becc., aspicerent; suffragatur Gr. interpt. Ita secundus Carnot Germ. Lyr. In caeteris fere eodem sensu et servata eadem interpunctione: ad alia demigrans, locum non hostem mut. In Becc., ad alia demigrans loca, locum non hostem mut. Ejus descriptionem accuratissimam habes, Itineris Italici p. 120 et seq., et Diarii Ital. pag. 321 et seq. Norm. et Val-cl., succidit. Cui lectioni favere videtur verbum Gr. ἐνέπρισε, nisi forte legendum sitἐνέπρησεν, succendit. Idolorum templa non dirui, sed lustrata prius, ad Dei cultum consecrari probavit S. Gregor. Vide lib. olim IX, ep. 71, nunc l. XI, ep. 76. Idem est ac oratorium. Utrumque hic dicitur Graece εὐκτήριον. Hoc exemplo utitur S. Thom. opusculo 19, c. 4, ut probet religiosis viris licere concionari et verbum Dei populis annuntiare. Germ. et plur. Norm. exspectanda. Reg. οἰκοδομὴν ἔνθα ἡσυχάσειν ἐχρῆν. Reg. ἀνύσαντες. Colb. ὀνήσαντες. Reg. σκολέντα. Cellae vocabulum hic pro ipso monasterio usurpari liquet, quod etiam in his dialogis saepissime occurrit. Colb. περὶ τοῦ χαλκοῦ εἰδώλου. Ἔδοξεν, etc. Codex hic in argumentis capitum semper ab editis, et a ms. Regio discrepat. Reg. ἀπελθεῖν ἀπὸ τῶν ἀδελφῶν τὴν ἐν ὀφθαλμοῖς αὐτῶν φαντασιώδη χλεύη. Colb. habet ἀπελαθῆναι pro ἀπελθεῖν. Reg. καιόμενον ἐν ὀφθαλμοῖς αὐτῶν, ἀλλ ὡρᾶτο λοιπὸν ἄφλεκτον. Gussanv., cui favent primus Theod. Gemet. et plurimi Norm., fratres ad oculos suos, ut et sanum, etc. Additur ἀδελφοὺς in utroque ms. Mss. τοῦ δὲ τὴν ἀγγελίαν . . . . ἀγαγόντος, καὶ μήπω ταύτην διαγγεῖλαι φθάσαντος. Reg. ἐχάλασε. Colb. κυριαλίου. Tria verba haec nostris mss. debentur; deerant enim in excusis ante ed. Guss. qui ea legerat in ms. Regio, in quo legimus et ipsi, nec non in Colb. Alii excusi habent, ἑωρακότες οὐ τοσοῦτον. Mss. ἡγήσαντο,--quae vera est lectio. [EDIT]. Iidem φοιτηταῖς γενόμενος. Aliqui ex Norm., in sacco, ut etiam in plurimis editis. Psiathium, cujus apud Hieronymum, Cassianum, et alios frequenter fit mentio, est storea seu teges ex junco. Pro lecto, stragulo, ac sedili monachis erat. Psiathium quoque sibi substernebant oraturi. Supra ad cap. 2, lib. I laudavimus Hieron. in praef. ad Reg. S. Pachomii de Tabennensibus sic loquentem: Nihil habent in cellulis praeter psiathium, etc. Haec verba Mabillonio videntur lemma seu interpretatio e margine in textum invecta. Sane in Graeco interp. non leguntur, et a multis codicibus absunt. Verum in antiquissimis mss. habentur, nimirum in Gemet. aliisque Norm., Carnot. primo, qui saeculo nono exaratus videtur; in primo Theod. et in Compend. In laudatis tamen codicibus aliquando legitur matha et natta pro matta. In Reg. S. P. Bened. c. 55, matta inter stramenta lectorum numeratur. Reg. λέγων, « Οὐ μετελάβετε τροφῆς; » ὁ δὲ ἀπεκρίθη, « Οὐδαμοῦ, πάτερ· » πρὸς ὃν ὁ ἅγιος ἔφη, « Ἴνα τί οὕτω ψεύδη; οὐχὶ ἐν τῶ κελλίω τῆσδε παρθένου, » etc. Colb. ἵνα τiacgr; οὖτως ψεύδεσθαι. Colb. δεσποίνης. Mss. ἀδελφῶν. Sed corrupte in Guss. post hoc verbum legitur ἐκ τῆς προσαχθεῖσης. Optima lectio est Colb. Reg. σαφῶς. Forsan διελεγχθέντων. Reg. καὶ τὸν μέτρον τῶν ποτηρίων.--Mox legendum videtur φανερώσαντος. [EDIT]. Reliqua dialogorum desunt in Colb. Al., narrare. Hoc est, ad negotium. Vide Reg. S. P. Bened. cap. 51, ubi id constituitur de fratribus qui pro quolibet responso egrediuntur. Consule etiam notam b, initio Moral., col. 1. Ita mss. miro consensu, vel culpae pepercit. In Gilot. Vatic. et Guss., culpae poenitentiam praecepit. Lectioni mss. optime respondet Graeca interpretatio. Reg. διειδεστάτου. Ms. τοῦ ἁγίου πατρὸς σεβασμίου. Ms. παρὰ τὴν ὁδὸν συνέβη. Ms. τοσοῦτον μᾶλλον. Ms. ἑαυτὸν ἐπέγνω. Duo Gemet., persuasit. Ms. ἀκούσης τὰ δέοντα. Ms. μετέχειν. Ms. ἐπέτρεψε. Spatharii munus erat spatham sive ensem principis gerere, ejusque latus custodire [MABILL]. Calcei olim varii erant pro cujusque statu ac conditione, nam plebei calceis albis, senatores rubris, reges purpureis utebantur, ut observavit Haeftenus. [MABILL]. In vet. editis, cui alia quoque obs. quasi spatharii praeberent. Ms. παρεγένετο. Ms. συσχεθέντα μὴ ἀνίστασθαι . . . Χριστοῦ δοῦλος. Ms. συνβαίνειν. Participium aoristi parum usitati καθέσθην, a verbo καθέζομαι. [EDIT]. Ms. ἀλλ ἀνάγκαις τε καὶ ταραχαῖς . . . . ἐφ ἑαυτὴν. Pler. editi, conquiesce. Inde apparet hunc Totilae cum S. P. Benedicto congressum accidisse anno octavo belli Gothici pene exacto (quod anno Christi 542 respondet), cum Totilas jam annum integrum regnasset. Nam undecim annis Italiae principatu potitus est: cui calculo favet Procopius in lib. III de Bello Goth.: Amne Tiberino transmisso (Totilas) . . . . ad Campanos et Samnites divertit. Casinum autem Campaniae vicinum, in Samnitibus situm est. In hac expeditione Siciliae S. Placidum S. P. Benedicti discipulum martyrium passum, ejusque monasterium flammis devastatum fuisse non levis est conjectura, quam aperuimus l. II. Vitae Cassiodori, c. 7, pag. prioris edit. 266 et seq., ubi etiam quae ad Totilam pertinent prosecuti sumus. Canusium, vulgo Canosa, urbs Apuliae Peucetiae ad Aufidum fluvium, a Cannis excisis 3 millibus distans. Porro hic Canusinus episcopus Sabinus vel Savinus vocatur in Actis S. Placidi. Forte δαιμονιῶντος. Ms. οἵ γὰρ ἡμέρα. . τολμήσης. Ms. πρὸς τὸ μὴ αὐτομολῆσαι τοῦτον. Ms. διατί ἳν γίνεται. Ms. αὐτὸς κύριος διὰ τοῦ ἀποστόλου λέγει. Ms. δῆλον ὅτι. Ms. ἀποκαλύψεων. Ms. γινώσκουσιν αὐτὰ οἴδασί τε. Aquinum, urbs episcopalis cis Casinum 5 mill. pass. S. Thomae celeberrimi Ecclesiae doct. patria. Colitur S. Constantius 1 Septembris. Hoc est martyrum conditoria et monumenta, seu sacras aedes eorum reliquiis asservandis aut memoriae dicatas. Editi pene omnes, ad sacrum ord. accedere praesumpseris, reluctantibus omn. mss. In secundo Carn., sacrum ord. temerarie praes. Caeterum tam minores quam majores ordines hic possunt intelligi: nam in Sacramentorum libro legitur: Incipit ordo ad sacros ordines benedicendos; cui titulo subjungitur: Majores gradus ante Evangelium; minores vero post Commun. dantur, etc. Deinde sequitur: Ordinatio ostiarii, et ita de caeteris minoribus ordinibus. His succedunt ordinationes diaconi, presbyteri, et episcopi. Vulgati addunt est cum eo. His non accensemus editionem Mabill., qui mss. codices magna fide repraesentat. Abest cum eo a mss. et a vers. Graeca. In excusis, cum quo unus unum factus fuerit. Hic variant mss. Nam Prat. habet, cum quo unum fuerit. Consentiunt duo Gemet. At primus Theod. Lyr. et Becc., cum quo unum factus fuerit. Ita Germ., duo Gemet. et plerique Norm. Suffragatur versio Graeca. In excusis ut in nonnullis mss. legitur, proposuit. Gilot. Vatic. et vet. ed., prolata prodi possunt, et occultari non possunt. In primo Aud., Bigot. et Lyr., rationis tuae. Ms. Βενεδίκτου. Porro Graecus hic interpres minime exprimit Theoprobi nomen et plurima in Latino non obscure contenta. Verum ei ab hoc textu recedendi saepe religio non fuit. Pro omissis etiam plurima de suo attexuit. Ms. θεοφόρος πατήρ. Ms. τῶν ἐν Χριστῶ ἀδελφῶν μου τῶν. Ms. ἔθνους τῶν Λογ. Quam diversam lectionem non annotaremus, nisi alia mendose in ed. Guss. irrepsisset, scilicet ἔθους. In duob. Gemet., de prophetia destructionis monasterii sui; quod in Graeca interpret. fideliter expressum. Prat. et primus Gemet., exercitu. Haec videntur pugnare cum hujusce libri prologo, ubi Gregorius dicit, Valentinianum annis multis Lateranensi monasterio (quod post Cassinense dirutum constructum est) praefuisse. Unde manifestum est ab annis plurimis eversum fuisse Cassinense coenobium; proindeque non nuper. Verum, ut observat Mabillonius ad hunc locum, nuper nonnunquam de longiori tempore dicitur, ut probat Carol. Stephan. in Dictionario. Imo, inquit Mabillonius, Greg. ipse hanc vocem in hunc sensum saepius usurpat. Vide l. III, c. 8, in quo ita loquitur: Vir quoque venerabilis vitae Constantius Aquinae civit. episcopus fuit, qui nuper praedecessoris mei tempore beatae memoriae Joannis papae defunctus est. Joannes hic Papa tertius an. 573 diem clausit. Ergo jam a viginti annis Constantius obierat, quod tamen Gregorio dicitur nuper. De tempore eversionis Cassin. monasterii consule Mabill. ad hunc locum. Pler. ed. habent illi Longobardi. In Germ. et aliis leg. illic Langob. Ms. φλάσκι λέγονται. Ὅστις. Deest negatio in ms. Duo Theod. et Val-cl., quae a vulgo. Primus Theod. et secundus Carnot., volens probare quod. Primus Carn., volens hoc probare. Ms. εἰδωλολατρῶν. Ms. τοῦ ἰδίου σφ. Primus Theod., non magna. Hic de mappulis in sacro ministerio adhiberi solitis, quarum in epistolis occurret infra mentio. non agitur; sed de sudariis et linteis, emungendis natibus, purgandaeque pituitae, ac sudori abstergendo aptis. Ms. προγνωστικῶ. Ms. uno verbo σύνδακρυς. Ms. καὶ ὁποῖα κατὰ τοῦ ἀνθρώπου. Ms φανερὸς γεγ . . ἰός. Defensores olim duplicis generis erant, politici nimirum, et ecclesiastici: hi ecclesiarum, pauperum ac viduarum; illi urbium, locorum ac provinciarum causas ac negotia curabant. Vide Haeftenum ad hunc locum, et Angelum Nuce in cap. 37, lib. IV Chron. Cassin. [MABILL]. De defensoribus jam egimus, et infra uberius sumus dicturi quae loca exploratis indicibus poteris adire. Becc., coepit puer superbiae spiritu. Carnotenses, in cujus aure etiam verba cogitationionis sonuissent. Forte σακίοις. Observat Cangius ex Sim. Logothetaσακίον esse sacculum. Forte ἐνέχυρον. Ms. θέλει. Anno sc. 538, ex Procopio, l. II de Bello Goth. ubi famem per totam Italiam grassatam esse refertur. Additur blanda in Bigot. primo Aud. et Prat. Hic ad memoriam revocetur quod S. Paulino contigisse narrat Gregorius Turon. lib. de Gloria Confess. c. 107, nimirum plures naves vino triticoque onustas ex inopinato advenisse, veluti divinitus advectas, ut largis Paulini eleemosynis praemium rependeretur, Terasiaeque uxoris fides confirmaretur. Consule locum indicatum. Compend., fores ecclesiae cellae. Gemet. et pler., aspirat. Val-cl., concessit. Redundare videtur conjunctio ἵνα. [EDIT]. Interpres per eum qui ab abbate seu Patre secundus esset, intellexit oeconomum. Qua ratione, vide supra in nota 5 ad κεφ. B. seu cap. 2. Ms. ὀφείλη. Eo loci multum dissentit a Gregorio Zacharias. Ille enim de praeparatis ad excipiendum S. P. Benedictum et ejus comites loquitur; hic vero de necessariis ad aedificium conquirendis et suppeditandis, ut jam observavit Gussanv. Ms ἀναστὰς οὖν Ms. τοῦ Θεοῦ ἄνθρωπος. Ms. ἐκόμισε. Ms. τῆς σῆς ψυχ. Tarracina Anxur prius dicta, colonia et urbs Latii ad Ufentis fluvii ostia. Tarracinensis autem monasterii vix ulla exstant vestigia. Unitum fuit monasterio Cassin., auctoritate Agapiti II, postquam fuerat longo tempore dirutum. Locus censum adhuc quemdam persolvebat Cassin. monast. sec. superiori. Vide Iter Italicum Mabill., pag. 100 et seq. Longip., et quis eis secundus esset. Lyr. et primus Aud., respondit. Al., aedificari debuisset, ut legitur in pl. Norm. Ita magno consensu mss. Praetulerunt editores, ne quidem excepto Mabill. sicut per visionem vidistis. Fortasse quod per visionem videre, non audire dicamur. At infra paulo post legitur: quod ipsi per visionem audirent. Nonnulli ed., ex relatione. In vet. ed., nobilioris, quem errorem retinuerunt Bolland, contra mss. Angl., Norm., etc., fidem. Ms. τὴν ἑαυτῶν . . . κατὰ τοῦ δικαιοτάτου. Ms. γενομένην. Ms. διορθώσωσιν. Ms. φίλον. Ms. δέδωκεν. Ms. ἄνδρα ἔτι ἐν ταύτη τη φθαρτῆ σαρκὶ ὄντα, ἰσχύειν. Hic aliqua desideratur conjunctio. [EDIT]. Carnot. et Prat., excommunicabo; quod prius in Germ. scriptum. De hac excommunicatione fuse disputat Gussanv. asseritque genus esse maledictionis, non vero censuram canonicam. Consulendi sunt Regulae S. P. Bened. commentatores, maxime ad capp. 23, 24, 25 et seq. Sane mens Gregorii fuit huic excommunicationi vim canonicae tribuere, ut ex his liquet: Cumque . . . diaconus clamaret, etc., infra. Carnot., sed interpretando; German. Longip. et plerique Norm., intentando. Secundus Theod., intentando quod est comminando. Aliqui Norm., intendendo. Ex hoc loco patet non solos episcopos aut clericos tunc in ecclesiis sepultos fuisse. Idem liquet ex cap. 50 et seqq. l. IV Dial. Jus sepulturae in ecclesia, pecunia comparatum, vide ejusdem lib. c. 52. Fidelium corpora jam a IV saeculo in ecclesiis sepulta aliquando fuisse probat Ambrosius: Nondum, inquit. erant hujusmodi Dei templa in quibus fidelium Domino reliquiae condantur, l. I de Abraham, c. 9, n. 80, p. 308 novae ed. Gabriel Albaspinaeus in l. I, observatione 10, duo probat ad hunc locum illustrandum apprime idonea. Primum oblationes olim fuisse instar modi seu facultatis cujusdam, qua jus communionis comparabatur, quando illae ab ecclesia altari expositae et repraesentatae Deo a sacerdotibus erant. Alterum, post mortem jus communionis a quo vivus quis exciderat, posse recuperari, si modo extremum vitae diem in poenitentia terminasset. Mabill. tom. l Act. Val-cl. et primus Carnot., ligandi et solvendi. Neque vero hinc concludat aliquis ministrorum peccata sacramemtorum effectui obicem ponere. Non enim ipsi per se sanctificant, sed ille cujus sunt ministri,[GUSSANV] . Juniorem hunc monachum frequenter ad parentes invisendos exiisse significat interpres, quod in Gregorio non legimus. Ms. μεγάλης παρακλήσεως καί. Ms. ἐῤῥιμμένον τὸ ταφὲν σῶμα εἶδον· ἀλά. Ms. χριστοῦ ἐν πείρα γέγονεν ἐκεῖνος. Multis exemplis probat Menardus in notis ad Sacr. p. 267 et 258, nunc nota 680, olim sacrum corpus Christi super pectus quorumdam defunctorum in sepulcro fuisse positum. Solemnis hic mos erat in sepeliendis episcopis. Neque id interdicunt concilia Carthag. III, cap. 6, et Antissiodorense c. 12, cum prohibent eucharistiam dari mortuis; hoc enim intelligi debet de communione quae concedi non debet mortuis, cum dictum sit a Deo: accipite; et manducate. Unde liquet eos solos accipere posse qui manducare valeant. Plurimi locum hunc illustrarunt, Haeftenus, Mabillonius, Bultellus, etc., in suis ad Vitam S. Bened. lucubrationibus. Ex hoc facto, quod a S. Basilio quoque usurpatum fatetur Gussanvillaeus, demonstrari contendit, non omnium priscorum exempla in nostros mores indiscriminatim esse inducenda. Vide Basilii vitam ab Amphilochio, ut vulgo creditur, scriptam. Consule etiam Confessionem Gregorianam auctore Theodoro Petreio Campensi carthusiano Coloniensi lib III, cap. 6, num. 3, ubi egregie pugnat contra Petrum Martyrem scribentem adversus Gardinerum object. 38, Benedicti jussu eucharistiam in os mortui fuisse injectam. Censet autem laudatus auctor eucharistiam positam quidem fuisse supra pectus mortui, sed postea continuo ablatam. Ms. στοιχῆσαι. Et paulo post διέλιπε . . . . οὐχ εἵλετο. τῶν ἡμερῶν. Ms. ἀνεωγμένον τὸ στόμα ἔχοντα εὗρεν καταπιεῖν αὐτὸν θέλοντα ἤρξατο οὖν ὁ αὐτός. Vox ista significat palpans, non palpitans, ut in Latino legitur. Ex vocum similitudine forsitan hallucinatus est interpres hic et paulo infra; aut corrupto usus est codice in quo palpans, et palpantem, legerat. Ex Gussanv. In Vatic. legitur tantum, δραμόντες δὲ καὶ ψηλαφῶντα. Omissa revocavimus ope ms. Colb. Gussanv. et caeteri fere ed., mobilitati mentis deditus erat. Primus Carn., Occurrite. In excusis, Succurrite. In excusis Ἀντωνίνω Germ., Aptonio. Consentit Compend. Gussanv., corruptum. Duo Carnot., primus Theod. et Val-cl., atque increscente sanie, occult. Ms. δίκαιον σιγῆσαι. Ms. δανειστοῦ. Ms. ὤφειλον. Ms. τῶ δανειστῆ. Ms. ἐπανέλθωμεν. Ms. παρεκέλευσεν. Ms. ἐκχυθείσης τῶ σώματι ὅλον. Primus Aud. et Lyr., venenum misceret. Ms. ἐξέλειπε. Excusi ὄρος. De ampulla chrismatis simile aliquid narrat Optatus. l. II de Schismate Donatist., c. 19. novae edit., projecta casum sentire non potuit . . . illaesa inter saxa consedit. Ms. πίθου et infra τοῦ πίθου στόμα. Primus Carn. et primus Gemet., vacuus . . . dolius Prior Theod. Longip. et secundus Gemet., incubuerant, scil. S. Benedictus, ejusque fratres. Μαξίλα vel μαξίλλα Alapa est maxillae seu genis inflixa, ut probat Cangius, et ex sequentibus liquet. Ms. πορευομένου τοῦ ὁσίου. M. τριπέδουκλον. Vulgati corrupte εὑρών. Ms. ὅτι ἑτέρω τρόπω. Longip., sedens in mulo in medici specie. Consentit Val-cl. Hunc locum restituimus ex mss. et ex Versione Graeca quae veterinarium seu equorum medicum habet. Sane hic apparatus omnis veterinarii describitur, tripedica seu triplex pedica qua pedes equorum impediantur, et cornu quo aegris jumentis potio seu medicina infunditur. In Germ. et Longip., quibus concinit ed. Gil., trepidicam. In primo Theod., tripedicum. Germ. et pene omnes mss., ubi vadis? Germ. et nonnulli Norm., quod si filii Dei. Ms. προσαγορευόμενος. Ms. τῆς ἁγίας καθολικῆς καὶ ἀποστολικῆς ἐκκλ. ἱερῶν ἀνδρῶν. Ms. ἀκίαις ἐμάστιζεν. Ms. τούτοις πραγματευσάμενος. Ms. ἀνυγιοῦς τυχών. Ms. τῶ τὸν μακ. Haec phrasis prorsus mendosa sic corrigenda videtur:Παραυτὰ γὰρ τῶ τὸν μακ τ. ε. ε. θ ο ε. τ. δ. τοσαύτη ταχύ τις παρ. τ. τ. λ. λύσις, οἵαν, etc. [EDIT]. In Germ. Longip. Val-cl., Galla. Nostrae lectioni favet Graecus interpres. Hic dissentiunt tum mss., tum ed. In Becc. legimus, horae repararentur. In primo Aud. utraque lectio est repararentur et raperentur. Sequimur Germ. et potiores. Big., defixisset. Germ. Longip. et Norm., dissolvere. Hoc est cibum, ut intellexit et expressit Zack. Id explicat Mabill. de Eulogia, seu cibo benedicto. Ms. μιᾶ τῶν ἡμερῶν. Ms. συντόμω δρόμω. Ms. ἐπέστρεψε, καὶ τοῦτον. Ms. ἐπὶ τοῦτο. Ms. ἐπιθεῖναι . . . . βαστάζειν. Ms. πρὸς τὴν πύλην. Ms. καὶ τὸ σῶμα τοῦ παιδίου ὅλον, Ms. ἐπὶ τὸ παιδίον. Norm. et secundus Carnot., Recede, frater . . . . . . Quid nobis onera vis, etc. Huic lectioni non favet Graecus interpres, sed alteri quam retinemus. Ms. οὐκ ἢδύνατο. Ms. ἥτις χάριτι. Ms. μιᾶ δὲ τῶν ἡμερῶν. Ms. ὀψίας δὲ γενομένης καὶ λοιπὸν ἤδη σκοτίας. Ms. χύσις. Ms. τὸν Θεόν μου· ἀρτίως δὲ λοιπὸν ἐὰν δύνασαι. Ms. μονῆς εἰσῆλθεν. Observa ex hoc loco monachis praedia ad victum assignata, in ipso Benedictini ordinis exordio: ita ut, non mendicando, non manibus laborando ad vitam necessaria parare cogerentur. Id ex S. Gregorii epistolis alibi ostendemus. Nonnullos ex fidelium oblationibus, ut ipsi clerici, vixisse liquet ex epistola 3, l. III, olim 2, indict. 11. Ipse Greg. monasteria quae condidit reditibus dotavit, altero Gregorio teste, scilicet Turonico l. X Hist. Duo Carnot., Bigot. et Becc., pervigiles, cui lect. favet Graec. interpres. Ms. σκηνώματα. Ms. ἦν αὐτὸς ἑτοιμάσας. Ms. ἀνατεταμένος ὑπῆρχεν. Die 10 Februarii, quo Scholastica colitur. Ms. ἀνάπλεος. Ms. καταγωγίοις . . . ἀνωγέοις. Ms. κατώγεα τοῖς ἀνωγέοις. Ms. ὥρα. Ms. Καπούης. Ms. αὐτῆ τῆ ὥρα καὶ ῥόπῆ. Ms. ἐκπλήττομε. Forte ἐκπλήττομαι. Ms στενὴ αὐτῆ ἐστιν· ὅστις οὖν ὀλίγον τι τοῦ φωτὸς τοῦ ἀκτίστου ἐθεάσατο. Ms. ἐν τῶ νῶ. Corrupte in editis βραχύς ἐστιν; unde ms. lectionem praeferendam duximus. Ms. παρέστη ἐπί. Ms. ἐδείχθη πόσον αὐτῶ. Servandus diaconus et abbas cujus hic mentio praefuit monasterio S. Sebastiani in urbe Alatrina, quae quinto lapide Verulis, Cassino triginta distat, ex actis S. Placidi num. 11. De Liberio patricio legesis Haeftenum in hunc locum. [MABILL]. Primus Theod., constitutum. In edit. Gussanv. post exigeret, legitur: ut se sopori dare debuissent; turris erat eodem in loco constituta, quae super totius cellae habitaculum imminebant; in cujus turris, etc. Haec absunt a mss. et ab aliis editis. In Graeca quoque vers. non leguntur. Compend., Mira autem valde res eamdem speculationem secuta est. Germ., in spera. Colitur autem S. Germanus die 30 Octobris. Primus Aud., Lyr., Becc., Prat., Bigot., habent abscessum. Prat. et primus Gemet., et dum sub se mens conspicit. Sequimur Germ. et alios melioris notae. Germ. et Val-cl., qui intueri . . . . . ex quibus forsan editoribus conflare placuit, qui in turri; quod tamen legitur in primo Carn. Sequimur mss. Angl. Norm. primum, Theod. secundum Carn., etc. Pler. cum Germ., quia ad sup. Ex ms. emendavimus edit. Duo Gemet., totidem Carnot. et Prat., sermone luculento. Ms. addit πρὸς τὸν θεόν. Ms. ἐκέλευσε βασταχθῆναι. Ms. ἀνέπεμψεν. Ἐν αὐτῆ οὖν ὥρα. Pratel., pro silentio. Pratel. et primus Gemet., sepulcrum. Secundus Gemet., dolore. Secundus Carnot., Bigot. et Becc., viderunt namque viam stratam . . . . quae, etc. Ita Germ., Val-cl., duo Carnot. et uterque Theoder. Aliorum codicum non una est lectio. In Compend. Bigot., Lyr. et primo Aud. legitur: in quo prius Sublacu habitavit. In primo Gemet., in quo prius cui vocabulum est Sublacis, hab. In altero Gemet., in quo prius hab. cui Sublacus vocab. est. Ms. καὶ καθ ἡμέραν. Ms. τῶν ἡμερῶν. Ms. τοὺς ἀσθενεστέρω λογισμῶ. Hoc loco animadvertat lector, verba illa, Φανερὸν οὖν ὑπάρχει, ὅτι τὸ Παράκλητον Πνεῦμα ἐκ τοῦ Πατρὸς προέρχεται, καὶ ἐν τῶ Υἱῶ διαμένει, id est, Aperte igitur patet, quod Paracletus Spiritus a Patre procedit, et in Filio permanet; longe aliter legi apud Gregorium Latine, nempe: Cum enim constet, quia Paracletus Spiritus a Patre semper procedat et Filio. Ex quo manifeste apparet, a Graecis postea Zachariae papae versionem fuisse depravatam, ut bene notavit Joannes diaconus lib. IV de Vita ejusdem B. Gregorii, cap. 75, de Dialogis loquens, his verbis: Quos libros Zacharias, sanctae Ecclesiae Romanae episcopus, Graeco Latinoque sermone doctissimus, temporibus Constantini imperatoris, post annos ferme 175, in Graecam linguam convertens, Orientalibus Ecclesiis divulgavit: quamvis astuta Graecorum perversitas in commemoratione Spiritus sancti a Patre procedentis, nomen Filii suaptim radens, abstulerit. Haec Joannes diaconus. Hanc censuram attexere curarunt Romani sub Sixto V editores, et alii deinceps. Vide quae de hoc argumento in praefatione jam praemisimus num. 26. In scriptoribus sacris mediae aetatis, per sanctorum patrocinia saepe intelliguntur reliquiae; quod pluribus probat Cangius. Sufficiat modo Caroli Magni capitulum quo prohibet servis Dei ad bellum pergere: nisi illis tantummodo qui propter div. ministerium, missarum scilicet solemnia adimplenda, et sanctorum patrocinia portanda, ad hoc electi sunt. Tom. II Concil. Gall., pag. 235; cap. 3, tit. 2, Capitulorum selectorum Car. M. Per patrocinia reliquias intellexit Zacharias, λειψάνους, λείψανα. Significantur quoque per patrocinia sanctorum, ipsorum miracula. Dynamius patricius in Vita S. Maximi Regiensis ep.: Corpus B. antistitis est humatum in eccl. B. Petri . . . . quae postea ipsius nomine appellata est ob crebra ejus patrocinia. Primus Carnot., ut fidem salutis. Germ. Norm. et plur., ex Patre. Al., quid sit amor.

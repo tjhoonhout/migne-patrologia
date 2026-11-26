@@ -1,17 +1,17 @@
 ---
-id: pl.084.529
-sigla: pl.84.index-of-things-and-words
+id: pl.084.529.la
+work: pl.084.529
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Faustino Arevalo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 84"
+authority-type: father
+edition: "PL 84"
 columns: "84"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/529.xml)"
 status: current
-anchors: "sigla.reference — {#pl.84.colN}"
+anchors: "migne-column — {#pl.84.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.84.colN}"
 **Author**: Faustino Arevalo  
 **Series**: PL 84  
 **Columns**: 84  
-
 [84] {#pl.84.84}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM QUAE SEPTEM TOMIS HUJUS EDITIONIS OPERUM S. ISIDORI HISPALENSIS CONTINENTUR. Numerus romanus tomum indicat, arabicus paginam. Quaedam voces exoticae in Glossario videri possunt hoc tom. VII, a pag. 443.
@@ -118,5 +117,5 @@ Z Zaccaria Franciscus Antonius. Ejus apparatus ad Editionem sancti Isidori uberr
 FINIS TOMI OCTOGESIMI QUARTI.
 
 
-[84] {#pl.84.84}
+[84] {#pl.84.84.2}
 Hujus editionis, Arevali scilicet. Hi septem tomi comprehenduntur tribus praecedentibus Patrologiae: primus et secundus, nostro LXXXI; tertius et quartus, nostro LXXXII; quintus, sextus et septimus, nostro LXXXIII. Caeterum uniuscujusque voluminis servavimus titulum et paginas (crassiore typo in textu repraesentatas), quibus respondent numeri indicis. [EDIT.]

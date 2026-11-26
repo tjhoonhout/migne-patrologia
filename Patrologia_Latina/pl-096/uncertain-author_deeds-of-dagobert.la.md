@@ -1,17 +1,17 @@
 ---
-id: pl.096.1200
-sigla: pl.96.deeds-of-dagobert
+id: pl.096.1200.la
+work: pl.096.1200
 title: "Deeds of Dagobert"
-work: "Deeds of Dagobert"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1422A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1200.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Deeds of Dagobert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96–1422A  
-
 [96] {#pl.96.96}
 Gesta Dagoberti
 VII. GESTA DOMNI DAGOBERTI REGIS FRANCORUM, FILII CLOTARII II. Scripta a monacho coenobii sancti Dionysii, anonymo quidem, sed contemporaneo. (Ex Duchesn., Hist. Franc. Script.)

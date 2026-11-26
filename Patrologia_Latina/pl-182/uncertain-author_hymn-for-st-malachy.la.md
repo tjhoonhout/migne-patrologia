@@ -1,17 +1,17 @@
 ---
-id: pl.182.1219
-sigla: pl.182.hymn-for-st-malachy
+id: pl.182.1219.la
+work: pl.182.1219
 title: "Hymn for St. Malachy"
-work: "Hymn for St. Malachy"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182–1118"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1219.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Hymn for St. Malachy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Uncertain author  
 **Series**: PL 182  
 **Columns**: 182–1118  
-
 [182] {#pl.182.182}
 Hymnus de S. Malachia
 HYMNUS DE S. MALACHIA.(MARTENE Amplissima collectio, tom. I, col. 746, ex ms. Veteris-Montis.)

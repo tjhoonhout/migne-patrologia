@@ -1,17 +1,17 @@
 ---
-id: pl.042.2251
-sigla: pl.42.on-ecclesiastical-dogmas
+id: pl.042.2251.la
+work: pl.042.2251
 title: "On Ecclesiastical Dogmas"
-work: "On Ecclesiastical Dogmas"
 creator: "Uncertain author (Gennadius of Marseille?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2251.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # On Ecclesiastical Dogmas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Uncertain author (Gennadius of Marseille?)  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 De ecclesiasticis dogmatibus
 DE ECCLESIASTICIS DOGMATIBUS LIBER GENNADIO TRIBUTUS.
@@ -280,5 +279,5 @@ CAPUT LV (al. 88).
 Propter novellos legislatores, qui ideo animam tantum ad imaginem Dei creatam dicunt, ut quia Deus incorporeus recte creditur, etiam incorporea anima esse credatur, libere confitemur, imaginem in aeternitate, similitudinem in moribus inveniri.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Editi hic addunt, procedens, Patri et Filio coaeternus; quod abest a Mss. Aliquot Mss., diversa. Mss., in natura. Editi addunt, Patris. Editi, aeterna nativitate Filius; omisso, Dei. Editi addunt, fatemur. Hic editi inserunt: Creditur a nobis sine confusione conjuncta sancta Trinitas, sine separatione distincta. Abest a Mss. Plures Mss., sicut Marcion, Origenes, eorumque sectatores. Vid. Cyrill. catech. 4. Nicet. in Nazianz. de S. Bapt. Sic Mss. At editi, inaequale. Alias, persuasione. Forte, Anthropomorphitae. Editi addunt, a creaturis. Editi addunt, ex toto. Editi, non homo factus praeter Deum. Quidam Mss., non homo factus propter Deum. Et nonnulli postea, vel Christus sine Deo. Mss., ut fabula somniatur. Hic Mss. quidam addunt, praesentis vitae. Plures Mss., injusti. Mss. aliquot, corpore. Mss. sex, consequentia servientes. Alii tres, consequentia serviente. Mss. omnes, in sua substantia. Mss. omnes, Arabs. Mss. aliquot, substantiae. Alii, substantes. Ita Mss. plures. At editi, evitaret. Nonnulli codices sic prosequuntur: Non tamen ad obtinendam sine illo qui quaerentes facit invenire, qui pulsantibus aperit, qui petentibus donat. Sicut ergo initium Deo miserante et inspirante habere nos credimus, ita arbitrium naturae nostrae sequax esse divinae inspirationis libere confitemur. Igitur ut non labamur, etc. Id vero ab homine catholico insertum putant propter latentem illic Pelagianorum errorem. Sic Mss. At editi, Paulini. Mss., Theodotus; vel, Theudotus. Sic Mss. At edit, sine affectu peccandi sit. Mss., delectantur. Vide Hieronymum, lib. de Scriptoribus Ecclesiasticis. Ante editis tria isthaec capitula quae a manuscriptis absunt, adjecta fuerant: « Fides vera, quae est catholica, omnium creaturarum sive spiritualium sive corporalium bonam confitetur substantiam, et mali nullam esse naturam; quia Deus, qui universitatis est conditor, nihil non bonum fecit. Unde et diabolus bonus esset, si in eo quod factus est permaneret. Sed quia naturali excellentia male usus est, et in veritate non stetit; non in contrariam substantiam transiit, sed a summo bono cui debuit adhaerere discessit. Virtutes angelicae quae in divino amore fixae perstiterunt lapsis superbientibus angelis, hoc munere retributionis acceperunt, ut nulla jam rubigine subripientis culpae mordeantur: ut et in contemplatione Conditoris sine felicitatis fine permaneant, et in hoc sic conditae aeterna stabilitate subsistant. Tales creati sunt angeli: ut si vellent, in beatitudinis luce persisterent; si autem vellent, etiam labi potuissent. Unde et Satan cum sequentibus legionibus cecidit. Sed post ejus lapsum ita confirmati sunt Angeli qui perstiterunt, ut cadere omnino non possent; quia ne omnino jam caderent, virtutem incommutabilitatis acceperunt. » Quidam Mss., non concupiscentiae et fornicationis obtentu. Mss., Moderari vero carnium usum. Editi, vel malitias causare percipientibus. Editi, Hierachitarum. Editi, insimul donare. Colbertinus Ms., justo injustove judicio. Abest, credimus, a Mss. Mss., vel intingitur igne. Sic Mss. Editi, habitaculum. Mss., Ophinianus. Sic Mss. At editi, Florianus. Aliquot Mss., excusatione commercii. Quidam autem exsecutione commercii. Quidam Mss., perfectam. Mss., convertantur. Aliquot Mss., sive publica. Habent Mss., per energiam, et omittunt, operationem. In codicibus Mss., et quintae decimae (vel, sextae decimae) lunae initium non potest celebrari.

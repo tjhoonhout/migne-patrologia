@@ -1,17 +1,17 @@
 ---
-id: pl.158.6624
-sigla: pl.158.admonition-on-the-meditation-on-the-miserere
+id: pl.158.6624.la
+work: pl.158.6624
 title: "Admonition on the Meditation on the Miserere"
-work: "Admonition on the Meditation on the Miserere"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6624.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Admonition on the Meditation on the Miserere
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Monitum
 MONITUM IN OPUSCULUM SUBSEQUENS.(Edidit emin. cardinalis Angelo Mai, Nova Bibliotheca Patrum t. I, p. 505; Romae 1852)

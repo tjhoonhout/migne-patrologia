@@ -1,17 +1,17 @@
 ---
-id: pl.094.3900
-sigla: pl.94.to-the-reader
+id: pl.094.3900.la
+work: pl.094.3900
 title: "To the reader"
-work: "To the reader"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3900.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: The Editors  
 **Series**: PL 94  
 **Columns**: 94  
-
 [94] {#pl.94.94}
 Ad lectorem
 PATROLOGIAE EDITOR LECTORI.

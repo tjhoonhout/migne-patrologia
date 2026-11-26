@@ -1,17 +1,17 @@
 ---
-id: pl.129.2381
-sigla: pl.129.chronicle
+id: pl.129.2381.la
+work: pl.129.2381
 title: "Chronicle"
-work: "Chronicle"
 creator: "Uncertain author (Sebastian of Salamanca?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2381.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author (Sebastian of Salamanca?)  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Chronicon
 CHRONICON SEBASTIANI SALMANTICENSIS EPISCOPI Sub nomine Alphonsi tertii vulgatum.
@@ -167,5 +166,5 @@ Multas et alias civitates jam saepedictus Ordonius rex praeliando cepit, id est,
 Ordonius suprafatus rex post sexto decimo anno regni expleto, morbo podagrico correptus, Oveto est defunctus ( ann. 866), et in basilica S. Mariae cum prioribus regibus est tumulatus. Felicia tempora duxit in regno, felix stat in coelo, et qui hic nimium dilectus fuit a populis, nunc autem laetatur cum sanctis angelis in coelestibus regnis: praestante Domino nostro Jesu Christo, qui cum Deo Patre et Spiritu sancto in unitate Deitatis vivit et gloriatur per nunquam finienda semper saecula saeculorum. Amen.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Addidit hic Mariana divae memoriae. Idem et codex regiae biblioth. Matrit., Salmanticensi episcopo. Sic Mar. Perez et Ferreras. Berganza, notuit pigritiaeque. Sic Mar. et codex reg. biblioth. Matrit. Alii noluerint. Fallitur auctor. In Salmanticensi territorio sita. Ex D. Jul. in Vamba. [FLOREZ.] Adic. ms Mariana, Cauro. Sic Mariana et cod. reg. bibl., Ferreras et Berg., eruditus. Vambanum hic addit cod. Reg. Bibl. Deest Pampligiae, apud Mar. et cod. Reg. bibl. Dies XIV ibi quoque desunt. Hanc addit aeram cod. Reg. Bibl. Cum autem ex aureo Chronicae Wisigothorum libello annos constet regnasse VIII m. 1, d. XIV, uno tantum anno vixit monasterio. Id et aera persuadet 719 qua decessisse hic dicitur: in praecedenti namque 718 poenitentiam accepit. Mar. Regnavit an. VI, m. III, cod. Reg., mens. III. Chronica autem Wisigothor. ann. VII, d. XXV, cui standum. Sic Mar. et cod. Reg. Ferreras et Berg., decessit aera 738, verbis caeteris praetermissis. Uncis inclusa desunt apud Berg. Mariana addit et ibi sepultus fuit aera 749, quae omnia apud Berg. desiderantur, cum tamen in Ferr. sit aera 749. Berg, in Regem. Iste vero in, etc. Corrupte in Berganzae textu, Sacerdotes vero. Id est instaurata. Ita cod. Reg. Alii addunt ultimus, sed incongrue. Berg. et Ferr. Asturiensem. Codex Reg. tunc Pelagium. Eodem quoque modo Sandovalis editio, quae hinc incipit, omnibus supra allatis praetermissis. Sic Mar. et cod. Reg. Alii eam. Forte dum: paulo namque infra codex Marianae addit, et cum omnis. Deest non apud Berg. Cod. Reg. etsi; caeteri, ut, quod multo incongruentius. Sic Mariana; alii, egressique fideles. Deest ipsi apud Berg. Sic cod. Reg. Alii, minus congruenter, stupentes. Berg., projecerit . . . . oppresserit. Deest apud Berg. prius. Deest apud eumdem Reg. Berg. Adefonsus, qui dicitur Catholicus, Ferr. qui dicitur magnus. Nihil tale apud Mar. et Perez. Qui tempore regis Egicani princeps militiae fuit, Pater erat Adefonsi, non filius, ut ex aetate apparet. Ita ergo legendum: progenitus (qui tempore regum Egicani et Witisani princeps militiae fuit) cum gratia etc. FLOREZ Adic. ms. Sic Mar. et cod. Reg. Alii Flaviam. Ita praedicti codd. et Ferreras Berg. Abulam. Ber. Alanense. Sic Mar. et cod. Reg. Alii, Abticam, Abeicam. Berg. exceptis cunctis castris. Fer. exceptis ex cunctis castris. Sic Mar., Ber. et Fer. Bardulies. Sandoval dictum est. Ita Mar. et cod. R. Ber. gloriosam vitam merito inimitabilem duxit. Berg. decessionis. Perez, Pontrivio. Deest apud Berganzam gladio. Hic naenias suas intrusit Pelagius Ovetensis: « Rex (inquit) iste episcopatum in Ovetum transtulit a Lucensi civitate, quae est in Asturiis, et ab Wandalis aedificata fuit, » ut apud Sandovalium, et Ber. legimus. Vacat tamen cod. Goth. Soriensis, quo Mariana fuit usus, sicut et cod. Reg. Bibl. et exemplaria cl. V. Joan. Bap. Perez. Apud Mar. deest in primo gradu. Hic iterum ex Pelagii Ovetensis cod. Sandovalius, et Ber. haec, quae apud alios non legimus, ediderunt: « Deinde congregavit exercitum militum et peditum multum nimis, et fuit in civitatem quae dicitur Emerita, et beatissimam virg. Eulaliam, quae ibi a Calpurnio praefecto fuerat interfecta, et a Christianis sepulta, extraxit e sepulcro, in quo jacebat recondita et misit in capsella argentea, quam ipse facere jusserat, et quartam partem cunabuli ipsius virginis ibi invenit, quod cum corpore beatae virginis Eulaliae secum in Asturiis territorio Praviae adduxit, et in ecclesia S. Joan. apostoli et evang. et SS. apostolorum Petri, et Pauli, et Andreae, quam ipse fundavit, eam posuit. » Ber. in praedicto monasterio S. Joann. in Pravia, etc. Ita Mar. Cod. Reg. et Ferr. Apud Ber. XXV, Sandov. XXVII. Favet autem vigesimae sextae codicum auctoritas, ac praecedentium, et subsequentium regum chronologia. Haec desunt apud Marian. et Perezium. Addit Berg., ex Sandov., Sepultus est Oveti. Al. Makehit, Moet, et Mugaiz. Al. praecipitati. Ber, cum Sandov. ex Pelagio Episc. Ovet.: Iste multiplici virtutum flore ornatus, ab omni fraude alienus, primus solium. Desunt haec in codice Soriensi apud Marianam. Al. pulchritudo. Ber. unam. Mar. et Perez, Spaniensis. Perez et Mar., Premoriensi. Sand. et Berg. Praviensi. Sic Perez, et Mar. Alii, « sine calce lapide constructa. » Addit hic Berg. ex Sand. « Uxorem quoque Muniadonam habuit, ex qua hos suscriptos filios genuit, Adefonsum, Veremundum, Nunnium, Odoarium, Froilanum, sive et Aragon jam filiam, » quae Pelagii Ovetensis tela est. Gothus, seu Gotus, dicitur in tribus mss. Editiones Gaetulus. Silensis autem monachus Gothum eum fuisse origine satis aperte indicat, cum ait: « Natione Gothus, sed ut variis daemonum erroribus nonnulli illaqueantur, Mahometica superstitiosa secta cum omni domo sua ab Abderramen deceptus, Muza per impositionem vocatus est amittens Christi sectam, » etc. Sic Mar. Perez, cum omni gentis suae. Alii, gente sua. Ita codices mss. Ber., Eylonem. Mar. ob tantae; alii, ob actae Cod. Reg., ob tanti. Sandoval ad oram, Fortassis Maurorum. Ita mss. Berg., gladiatores. Salmanticam praeferrem, ex confinitate quam invenire videtur, dum consimilem appellat. [FLOREZ.], Adic. mss. Sand. et mss., Talamancam, sicut Chr. Albeldense Ferr. et Ber., Salamancam. Ita Chr. Albeld. Fer. et Ber., Muzerot. Perez Mozror.

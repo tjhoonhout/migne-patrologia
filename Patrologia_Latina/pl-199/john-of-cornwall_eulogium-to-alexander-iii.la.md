@@ -1,17 +1,17 @@
 ---
-id: pl.199.6114
-sigla: pl.199.eulogium-to-alexander-iii
+id: pl.199.6114.la
+work: pl.199.6114
 title: "Eulogium to Alexander III"
-work: "Eulogium to Alexander III"
 creator: "John of Cornwall"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6114.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Eulogium to Alexander III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: John of Cornwall  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Eulogium ad Alexandrum III
 EJUSDEM EULOGIUM AD ALEXANDRUM III PAPAM QUOD CHRISTUS SIT ALIQUIS HOMO.(D. Edm. MARTEN., Thesaur. Anecdot., V, 1655.)
@@ -434,5 +433,5 @@ Quoties autem verba sanctorum vel ipsius Domini hujusmodi determinationes non ha
 Haec conclusio est inserta petitioni, ex qua scribentis intentio plenius quam prooemio declaratur. Explicit feliciter.
 
 
-[199] {#pl.199.199}
+[199] {#pl.199.199.2}
 Is fuit abbas S. Victoris, deinde episcopus Abrincensis. Electus est episcopus anno 1164.

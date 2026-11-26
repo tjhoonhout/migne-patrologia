@@ -1,17 +1,17 @@
 ---
-id: pg.014.3865
-sigla: pg.14.notice-on-the-commentary-on-john
+id: pg.014.3865.grc
+work: pg.014.3865
 title: "Notice on the Commentary on John"
-work: "Notice on the Commentary on John"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 14"
+authority-type: father
+edition: "PG 14"
 columns: "13–19"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3865.xml)"
 status: current
-anchors: "sigla.reference — {#pg.14.colN}"
+anchors: "migne-column — {#pg.14.colN}"
 ---
 
 # Notice on the Commentary on John
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.14.colN}"
 **Author**: Origen  
 **Series**: PG 14  
 **Columns**: 13–19  
-
 [13] {#pg.14.13}
 
 

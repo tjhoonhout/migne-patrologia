@@ -1,17 +1,17 @@
 ---
-id: pl.084.528
-sigla: pl.84.index-of-passages-of-holy-scripture
+id: pl.084.528.la
+work: pl.084.528
 title: "Index of passages of Holy Scripture"
-work: "Index of passages of Holy Scripture"
 creator: "Faustino Arevalo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 84"
+authority-type: father
+edition: "PL 84"
 columns: "84"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/528.xml)"
 status: current
-anchors: "sigla.reference — {#pl.84.colN}"
+anchors: "migne-column — {#pl.84.colN}"
 ---
 
 # Index of passages of Holy Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.84.colN}"
 **Author**: Faustino Arevalo  
 **Series**: PL 84  
 **Columns**: 84  
-
 [84] {#pl.84.84}
 Index locorum sacrae Scripturae
 INDEX PRAECIPUORUM SACRAE SCRIPTURAE LOCORUM. QUI IN OPERIBUS S. ISIDORI HISPALENSIS OCCURRUNT.
@@ -154,5 +153,5 @@ JUDAE EPISTOLA.
 APOCALYPSIS. afferens, non eum recipiatis, neque ei ave dixeritis, VI, 568 . CAP. I.-- Vers. 5. Jesus populum de terra Aegypti liberans, secundo eos, qui non crediderunt, perdidit, VI, 262 . CAP. I.-- Vers. 1. Apocalypsis Jesu Christi, quam dedit illi Deus palam facere servis suis, III, 248 . CAP. II.--6. Sed hoc habes, quia odisti facta Nicolaitarum, III, 352 .-- 9 . Qui dicunt se Judaeos esse, et non sunt, sed sunt synagoga Satanae, V, 499 . CAP. III.-- 19 . Ego, quos amo, arguo, et castigo, VI, 262 . CAP. V.--3. Quod neque in coelo, neque in terra, neque subtus terram inventus est, qui possit aperire librum, et solvere signacula ejus, VI, 613 . CAP. X.--9 et 10 . Accipe librum, et comede illum, et erit in ore meo dulcis, quasi mel, et amarus in ventre, V, 253 . CAP. XII.-- 10 . Projectus est accusator fratrum nostrorum, qui accusabat illos in conspectu Dei nostri die ac nocte, III, 378 . CAP. XIX.-- 10 . Vide, ne feceris, conservus enim tuus sum, et fratrum tuorum. Deum adora, VI, 140 et 404 . CAP. XXII.-- 13 . Ego sum Alpha et Omega, primus et novissimus, III, 303 .
 
 
-[84] {#pl.84.84}
+[84] {#pl.84.84.2}
 In this index, Roman numerals refer to the volume numbers of the edition of Faustinus Arevalus. Arabic numbers refer to column numbers printed in the text in bold type. For an explanation of the correlation between the volumes of the edition of Faustinus Arevalus and this edition, see note * on column XXIX of this volume.

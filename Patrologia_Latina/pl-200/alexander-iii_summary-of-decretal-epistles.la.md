@@ -1,17 +1,17 @@
 ---
-id: pl.200.279
-sigla: pl.200.summary-of-decretal-epistles
+id: pl.200.279.la
+work: pl.200.279
 title: "Summary of Decretal Epistles"
-work: "Summary of Decretal Epistles"
 creator: "Alexander III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 200"
+authority-type: father
+edition: "PL 200"
 columns: "200"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/279.xml)"
 status: current
-anchors: "sigla.reference — {#pl.200.colN}"
+anchors: "migne-column — {#pl.200.colN}"
 ---
 
 # Summary of Decretal Epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.200.colN}"
 **Author**: Alexander III  
 **Series**: PL 200  
 **Columns**: 200  
-
 [200] {#pl.200.200}
 Summaria epistolarum decretalium
 ALEXANDRI III ROMANI PONTIFICIS EPISTOLARUM DECRETALIUM SERIES SUMMATIM EXPOSITA.(Juxta Philippi JAFFÉ recensionem ( Regesta Rom. pontif., p. 679).
@@ -1058,5 +1057,5 @@ DI. P(aulo), episcopo Praenestino, aliisque haeredibus bon. mem. Jo(annis), SS. 
 DII. (Rogero) Eboracensi et (Hugoni) Dunelmensi episcopis significat, « se censuisse, ut coram iis exhibeantur privilegia monasterii S. Augustini Cantuariensis, quae Richardus archiepiscopus duxerit arguenda, in claustro fratrum vel in alio loco ipsis fratribus securo usque ad proximum festum nativitatis b. Joannis Baptistae (24 Junii). » Haec addit: « Deinde usque ad purificationem b. Mariae sequentis anni (2 Febr. 1182) archiepiscopus ad redarguenda privilegia per se vel sufficientem responsalem ad apostolicam sedem accedat. » Chronica W. Thorn ap. Twysden H. A. Scr. II. 1832, (Augustini Tarr. Opp. IV. 374, Decr. Greg. L. II. t. 22. c. 4).-- « Recepimus litteras » -- « Accepimus litteras. »
 
 
-[200] {#pl.200.200}
+[200] {#pl.200.200.2}
 Decretales epistolae Alexandri III, quae ad nostras conciliorum et juris canonici collectiones mox edendas spectant, hic integras exhibere superfluum duximus. [EDIT. PATR.]

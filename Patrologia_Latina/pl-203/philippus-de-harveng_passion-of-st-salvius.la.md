@@ -1,17 +1,17 @@
 ---
-id: pl.203.7676
-sigla: pl.203.passion-of-st-salvius
+id: pl.203.7676.la
+work: pl.203.7676
 title: "Passion of St. Salvius"
-work: "Passion of St. Salvius"
 creator: "Philippus de Harveng"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203–1323C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7676.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Passion of St. Salvius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Philippus de Harveng  
 **Series**: PL 203  
 **Columns**: 203–1323C  
-
 [203] {#pl.203.203}
 Passio S. Salvii
 PASSIO S. SALVII MARTYRIS.

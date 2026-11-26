@@ -1,118 +1,117 @@
 ---
-id: pl.127.3255
-sigla: pl.127.notes
+id: pl.127.3255.la
+work: pl.127.3255
 title: "Notes"
-work: "Notes"
 creator: "Francesco Bianchini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
-columns: "127–0132D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 127"
+columns: "127–132D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3255.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Notes
 
 **Author**: Francesco Bianchini  
 **Series**: PL 127  
-**Columns**: 127–0132D  
-
+**Columns**: 127–132D  
 [127] {#pl.127.127}
 Notae
 FRANCISCI BLANCHINI BREVES NOTAE In chronologiam Catalogi Romanorum pontificum ductam ex epocha Passionis Christi Domini VIII Kalendas Aprilis duobus Geminis Coss.
 Celeberrimo huic opusculo exornando tot vigilias insumpserunt Bucherius primus editor, aliique eruditi viri, ut novas addere lucubrationes supervacaneum videri possit. Satis enim est consulere dissertationem Schelestratii, infra recusam, ut illius pretium intelligatur, vindicetur auctoritas, obscura loca fiant apertiora, lacunaeque detegantur ac suppleantur.
 
 
-[0123C] {#pl.127.0123c}
+[123C] {#pl.127.123c}
 Breves tantummodo notas apponam ad ejusdem opusculi Chronologiam, ductam ex Epocha Passionis Christi, constituta ad diem VIII Kalendas Aprilis duobus Geminis consulibus. De hac vero si cupias documenta uberiora, spero ampla satis et certa a me productum iri in Dissertatione ejusdem argumenti, quam infra imprimendam reservo, utpote dicato Christianae Chronologiae, cujus clavus et cardo est epocha Passionis Christi Domini, statuenda cum Victorio Aquitano vulgaris aerae anno 28 bissextili, duobus Geminis consulibus: quo anno aerae communis 28, sed vitae Christi Domini 33, inchoato ex ante diem VIII Kalendas Januarii (nam solido quinquennio ante aeram communem eum natum fuisse nemo jam dubitat, qui nummum Herodis Antipae inspexerit, a card. Norisio feliciter declaratum post epochas Syro-Macedonum, cusum sub C. Caligula, et consignatum ejusdem HERODIS TETRARCHAE ANNO XLIII, die VIII Kalendas Aprilis, feria V, primo vero Azymorum die Dominus noster Jesus Christus coenans cum discipulis suis, postquam sui corporis et sanguinis sacramenta patefecit, ad montem Oliveti, sicut Evangelia sancta testantur, progressus, ibique detentus est a Judaeis, tradente discipulo. Dehinc sexta feria subsequente, id est VII Kalendas Aprilis, crucifixus est et sepultus; tertia die, hoc est V Kalendas Aprilis, Dominica surrexit a mortuis. Verba sunt Victorii ad Hilarum, sancti Leonis Magni tunc archidiaconum, deinde successorem, in praefatione paschalis Festi, edita per Bucherium, pag. 9.
 
 
-[0125A] {#pl.127.0125a}
+[125A] {#pl.127.125a}
 Ne tamen differam specimen aliquod firmitatis dare hujus chronologiae, unde ratio temporum pontificalis historiae initium ducit, in medium proferam, vel indicabo summa saltem capita probationum, quibus Victoriana chronotaxis ac nostra solide innititur, et quantum patitur historiae ratio, demonstratur.
 
 
-[0125B] {#pl.127.0125b}
+[125B] {#pl.127.125b}
 In epocha passionis Christi stabilienda, duo sunt auctoritate divina nobis traditi characteres necessario observandi, nempe Paschalis Judaeorum dies, seu decima quarta dies lunae mensis primi, qua necesse erat agnum immolari; et feria V, coenae Dominicae tempus, ac passionis initium, quae deinde passio compleretur postridie in cruce feria VI, ut, Sabbato quieti dato, tertia die, quae erat Dominica, Christus a mortuis resurgeret.
 His duobus indiciis temporum, divina auctoritate firmatis in Evangelio, duo alia accedunt, non ea quidem revelatione percepta, sed tradita communi testimonio Patrum, praecipue illorum qui accuratiores fuerunt in temporum ratione colligenda, et saeculo Christi proximiores. Sunt vero Geminorum consulatus, Fufii scilicet ac Rubellii (quod est primum); et dies VIII Kalendas Aprilis passione Domini consecrata (quod est secundum). Paschale festum, in eamdem vesperam incidens, qua post supremam coenam Christus Dominus passionem inchoaturus in hortum Gethsemani concessit, pariandum esse cum quarta decima die lunae, et VIII Kalendas Aprilis, collegit Hippolytus martyr, ita incisum relinquens anno aerae vulgaris 222 ordinem Paschatum superiorum in suo Cyclo
 
 
-[0125C] {#pl.127.0125c}
+[125C] {#pl.127.125c}
 Η ΚΑΛ. ΑΠΡΕ Ι ΠΑΘΟΣ Χ
 DIE VIII KAL APRIL PASSIO CHRISTI.
 
 
-[0125D] {#pl.127.0125d}
+[125D] {#pl.127.125d}
 Plura ad eum Cyclum contuli in dissertatione de Cyclo S. Hippolyti martyris cap. 2, pag. 107. Hippolyto synchronus Tertullianus in libro adversus Judaeos eamdem diem Paschati attribuit Christi supremo (VIII Kalendas Aprilis ), eosdemque consules ( duos Geminos ). Patres et scriptores qui proximi ab his floruerunt, atque ii potissimum qui res chronologicas penitus inspexerunt, eosdem consules Geminos eamdemque diem VIII Kalendas Aprilis cum Christi passione componunt.
 E patribus Latinis S. Augustinus sit instar omnium in lib. IV de Trinitate, cap. 5: Sicut a majoribus, inquit, traditum suscipiens Ecclesiae custodit auctoritas, octavo Kalendas Aprilis conceptus traditur qua et passus. Licet vero passionem inchoatam die VIII Kalendas feria quinta, in horto Gethsemani, confuderit aetas posterior cum passione in cruce consummata die VII Kalendas, feria VI, in monte Calvariae; attamen Victorius, uti vidimus, et cum eo chronologi diligentiores distinguunt diem VIII Kalendas Passionis initium in horto, a die VII Kalendas, Passionis termino in Golgotha. Et castigatiores Lactantii editiones (uti Lugdunenses duae, Joannis Tornaesii, anno 1587, et Thomae Soubron anno 1594, quae dicuntur ex fide et auctoritate librorum manuscriptorum emendatae, lib. IV, cap. 10, divinarum Institutionum haec habent: Exinde tetrarchas habuerunt (Judaei) usque ad Herodem, qui fuit sub imperio Tiberii Caesaris, cujus anno quinto decimo, id est duobus Geminis consulibus, ante diem septimam Kalendas Aprilis Judaei Christum cruci affixerunt. Betuleius quoque, necnon alii scriptores observant, in melioribus Lactantii editionibus legi, ante diem septimam Kalendas; licet alii praeferant eas quae X Kalendas perscriptum habent.
 
 
-[0126B] {#pl.127.0126b}
+[126B] {#pl.127.126b}
 E Patribus autem Graecis S. Joannes Chrysostomus in homilia de Nativ. S. Joannis Baptistae loquens de Annuntiatione Deiparae Virginis ait: Fuit igitur quando haec angelus ad Mariam annuntiavit VIII Kalendas Aprilis, mense Martio, qui est dies Paschae Domini et conceptionis ejus. In qua enim die conceptus, in eadem et passus est. S. Proterius ex Alexandrinis in epistola Paschali, ad S. Leonem Magnum perscripta, et apud Bucherium edita pag. 83, diem susceptae carnis a divino Verbo cum die coenae sub vespera passionis ab eo celebratae pariat his verbis: Dominus plenitudo legis existens, quando dignatus est homo fieri, quinta feria, decima quarta luna mensis primi, in coenaculo cum discipulis Pascha manducans, paulo post a Juda traditur; et sequenti die, quinta decima luna crucifigitur, id est sexta feria, etc. Tempero a pluribus referendis; cum indicentur apud La Barre in notis ad Tertulliani locum libr. adversus Judaeos pag. 110 illius editionis; et apud R. P. le Nourry in notis ad librum Lucii Caecilii de Mortibus persecutorum, cap. 4, pag. 159, quae fusius prosequor ac diligentius expendo in Dissertatione de Epocha Dominicae Passionis inchoatae recte constituenda die VIII Kalendas, et passionis consummatae, sive crucifixionis, die VII Kalendas Aprilis, duobus Geminis consulibus, anno vulgaris aerae 28, aetatis vero Christi Domini 33 labente.
 
 
-[0126D] {#pl.127.0126d}
+[126D] {#pl.127.126d}
 Quatuor igitur characteres diei et anni Dominicae passionis ac mortis, duos quidem divina revelatione certos, duos autem ex traditione ac sententia Patrum receptos, tum in Oriente, tum in Occidente, student chronologi conciliare. Sed irrito conatu res illis hactenus tentata est, ex quo recesserunt a Victorio in pariandis duobus Geminis consulibus cum anno bissextili vulgaris aerae Christi 28. Hos enim ille cum recte tribuerit eidem anno, differunt ipsi in consequentem, a bissextili proximum, aerae communis 29, et retinent epocham passionis die VIII Kalendas Aprilis; quae dies componi nequaquam potest cum quatuor indicatis characteribus, si consules ita collocentur. Nam si passionem conferant in annum 28 bissextilem (quo luna quarta decima paschalis Judaeorum recte pariatur cum VII Kalendas Aprilis, et cum praecedenti vespera diei VIII Kalendas, ut infra ostendam), deserunt jam characterem illius consulatus, assertum a Tertulliano, Lactantio, Lucio Caecilio, Augustino, Sulpicio Severo, Victorio aliisque Patribus et chronologis: insuper feriam sextam, quae certus est character Dominicae crucifixionis, in Evangelio perscriptus, non retinent, si assignant diem VIII Kalendas Aprilis anni bissextilis 28 (quae fuit feria V) confixioni Unigeniti Dei in cruce. Sin vero hanc differunt ad VIII Kalendas Aprilis anni proximi 29, quem signant duobus Geminis consulibus, hos quidem retinent, et characterem feriae VI, sed alium characterem perinde certum in Evangelio, Paschatis scilicet Judaeorum, non modo arcent a die 25 Martii, sed a toto mense excludunt. Ostendunt enim tabulae motuum lunisolarium, totis undecim diebus ante VIH Kalendas Aprilis lunam quartam decimam praecessisse Martio Juliano anni 29, nec propterea fuisse Paschalem; cum ea luna aequinoctium antecederet diebus plus quam decem. Quare decima quarta Paschalis quaeri debet anno 29, circa Idus Aprilis. Retinere igitur nequeunt diem VIII Kalendas sub iis consulibus, quos collocant in Fastis ad annum 29 aerae vulgaris. Quare impossibile omnino redditur quatuor illos characteres componere cum Geminorum consulatu ita dilato.
 
 
-[0127C] {#pl.127.0127c}
+[127C] {#pl.127.127c}
 Retractis vero iisdem Geminis consulibus in annum praecedentem, eumque bissextilem, vulgaris aerae, Christi 28, cum Victorio, res omnes nitide ac aequabiliter procedunt, et singulis ex quatuor characteribus sua fides constat. Cum enim feria V anno 28 incidat in diem 25 Martii, seu VIII Kalendas Aprilis; et cum decima quarta luna mensis Nisan eo anno referatur exacte ad diem 26 Martii sive VII Kalendas Aprilis feria VI (ut mox ostendam) jure dies coenae Dominicae et passionis in horto inchoatae incidit in feriam V, sub vespera diei 25 Martii, seu VIII Kalendas Aprilis, uti praefert Canon Paschalis S. Hippolyti, enumerans quartam decimam lunam Paschatum praecedentium aetatem suam, annum scilicet aerae Christi 222, quo scribebat: et jure dies consummatae passionis in cruce refertur ad feriam VI proxime consequentem, quae anno 28 fuit 26 Martii Juliani, sive VII Kalendas Aprilis, uti Victorius docet et indicatae editiones Lactantii praeferunt.
 
 
-[0127D] {#pl.127.0127d}
+[127D] {#pl.127.127d}
 Demonstrandum mihi est igitur primo, quartam decimam diem lunae mensis Nisan, seu Paschalis Judaeorum mensis, incidisse anno 28 aerae communis in diem 26 Martii, ad quam scilicet cum pertineret vespera praecedens diei 25 (ex instituto legis Sabbata numerantis a vespera in vesperam) rite celebrata coena Feria V ad vesperam diei 25 Christus Dominus sacramenta corporis et sanguinis sui juge sacrificium et memoriam passionis instituit: quam in horto inchoans eadem nocte diei 25, prosecutus est in praetorio illucescente feria VI et die 26, ab hora sexta ad nonam in cruce pendens, et Consummatum est pronuntians, mortem obeundo complevit, VII Kalendas Aprilis numerantibus Romanis in anno juliano bissextili aerae Christi communis 28.
 
 
-[0128A] {#pl.127.0128a}
+[128A] {#pl.127.128a}
 Ostendendum erit, secundo loco, duos Geminos consules non pertinere ad annum 29, ut communiter opinantur chronologi, sed ad annum 28, uti collocavit Victorius.
 Utramque assertionem ejusque documenta contraham ex diffusiori demonstratione, quam attuli in Dissertatione indicata de epocha passionis Christi componenda cum anno vulgaris aerae 28, duobus Geminis consulibus.
 
 
-[0128B] {#pl.127.0128b}
+[128B] {#pl.127.128b}
 Priorem illam assertionem ita demonstro in eadem dissertatione, sectione 3, num. 4.
 Rationes lunae decimae quartae Paschalis anno 28 aerae communis ita sunt apertae, ut qui tabulas ea de re concinnarunt, tam veteres quam recentes, de festo Paschatis, tum Judaici tum Christiani, eo anno inter se non dissentiant. Victorii Canon Paschalis, inde exorsus Periodum, attribuit diei Dominicae 28 Martii aetatem lunae decimae sextae, et consequenter lunam quartam decimam alligat feriae VI Martii 26, qua Dominus in crucem actus passionem morte complebat, inchoatam vespere praecedenti, et mysterio incruenti sacrificii a se dedicatam: quae vespera licet, Romanorum more, numerantium dies a media nocte in mediam (uti testantur Macrobius Saturn. cap. 3, et Aulus Gellius Noct. Atticarum lib. III, cap. 2, et ante hos Plinius lib. II, cap. 77) , pertineret ad diem 25, attamen Hebraeorum legibus referebatur ad initium diei subsequentis, ita praecipiente Domino Levitici XXIII, 32: A vespera usque in vesperam celebrabitis Sabbata vestra. E recentioribus vero P. Franciscus Bordonus, generalis tertii ordinis S. Francisci in Tabulis Paschalibus ab anno incarnationis Dominicae ordinatis ad annos bis mille consequentes juxta annum Julianum ante correctionem Gregorii, et juxta Gregorianum post hujus pontificis emendationem, iisdem plane numeris effert epactam XVI et Pascha Christianum die Dominica 28 Martii, anno vulgaris aerae Christi 28
 
 
-[0128D] {#pl.127.0128d}
+[128D] {#pl.127.128d}
 Eaedem certe rationes apprime respondent motibus luminarium, ut calculi ostendent, subducti ex tabulis astronomicis, ad caput anni Judaici ita reddentibus neomeniam Thisri seu primi mensis anni civilis Judaeorum per annum vulgaris aerae Christianae 27, a qua neomenia Thisri dies 177 proxime consequens ostendit neomeniam Nisan (sex lunationibus ab illa dissitam, et quae caput est anni sacri, seu exordium mensis primi, ita appellati in sacris litteris) die 13 Martii Juliani, in annum bissextilem 28 ejusdem aerae Christianae se diffundentis. Consulamus numeros lunisolares, in Tabulis D. de la Hire, ab regia Scientiarum academia aliisque passim approbatis, ita colligendos.
 
 
-[0129] {#pl.127.0129}
+[129] {#pl.127.129}
 Vera itaque synodus luminarium contigit anno 27 aerae Christi vulgaris, die 18 Septembris Juliani, horis 8 et minutis 24 post meridiem Parisiis, Romae, vero horis 9 5' , post meridiem, et Hierosolymis hora post meridiem 10 40' , cum Hierosolyma sit orientalior quam Lutetia Parisiorum gradibus longitudinis 34 40' , sive horis 2 et minutis horariis 16.
 
 
-[0129A] {#pl.127.0129a}
+[129A] {#pl.127.129a}
 Ab ea synodo auspicari debuerunt Judaei mensem Thisri et suum Roscheaschana, seu Caput anni civilis Lunaris, quo utebantur, exemplo Syromacedonum, ab autumno pariter exordientium. Cum itaque novilunium Thisri, juxta motus veros lunisolares, parietur cum die 18 Septembris Juliani anni 27 aerae Christi vulgaris, necesse est ut in diem 177, numeratum post 18 Septembris, incidat mensis Paschalis novilunium anno 28. Sex enim lunationes, quae numerandae sunt a Thisri ad Nisan, tot dies requirunt. Adde enim dies 12 superstites mensis Septembris post diem novilunii 18 ad finem Mensis; deinde Octobris Juliani dies 31, Novembris 30, Decembris 31, totidem Januarii; Februarii bissextilis dies 29, et 13 Martii: erit summa dierum 177, quae complet sex lunationes civiles, alternis cavas et plenas.
 
 
-[0129B] {#pl.127.0129b}
+[129B] {#pl.127.129b}
 Demonstratum est igitur asssumptum primum, nempe motus veros luminarium anno aerae Christi 27 ostendere novilunium Thisri die 18 Septembris Juliani horis 10 40, post meridiem Hierosolymis: eoque nomine diem eamdem 18 Septembris fuisse caput anni Judaici labente anno 27 aerae Christi communis: quare diem 177 inde numeratam (quae incidit in diem 13 Martii anni bissextilis 28) esse primam diem lunae Nisan, seu mensis Paschalis. Adde dies 13 solidos huic diei 13 Martii, ut assequaris initium quartae decimae lunaris, seu diem legitimam Paschatis Judaeorum. Istius terminus ostendit diem 26 Martii, qua Christus Dominus, Agnus Dei qui tollit peccatum mundi, feria VI in cruce pro nobis immolabatur, ex Victorii sententia et nostra, die VII Kal. Aprilis; cum vespera praecedenti (ex ritu legis Mosaicae ad hanc ipsam diem referenda, sed Romano more ad VIII Kal. Aprilis, seu 25 Martii) Pascha ipse cum discipulis celebrasset, et passionem inchoasset, cujus sacramenta instituerat.
 
 
-[0129C] {#pl.127.0129c}
+[129C] {#pl.127.129c}
 Colligas etiam licet ex calculis indicatis cur aliqui dixerint Hebraeorum nonnullos distulisse eodem anno immolationem Agni ad vesperam diei 26 Juliani (unde apud Joannem dicuntur feria VI non introisse praetorium, ut manducarent Pascha ), licet alii cum Christo Domino agnum comedissent Paschalem ad vesperam feriae V, die 25 Romana. Causa utriusque sententiae obscura esse non potest ex duplici putatione et commensu vel solius diei Paschalis, vel diei simul et horarum, in quas inciderant juxta motus veros neomeniae Thisri et Nisan. Thisri neomenia die 18 Septembris commissa horis 10 40, post meridiem ferebat post 177 dies novilunium Nisan die 13 Martii bissextilis Juliani et civilis, si dierum tantummodo solidorum (quod in civili putatione fit) annorum et mensium ratio habeatur. At si horarum etiam quatuor et minutorum 24 additamentum curemus, quod praeter solidos dies 177 requirunt lunationes mediae sex, a Thisri ad Nisan; tunc additis hisce hor. 4 et min. 24, epochae horariae lunationis Thisri hor. 10 et min. 40 post meridiem diei 18 Sept. fiunt hor. 15. et min. 4 post meridiem diei 26 Martii initium quartae decimae Paschalis, adeoque extenditur ultra terminum mediae noctis claudentis more Romano diem 26 et aperientem diem 27 Martii. Apertum itaque sit cur Judaeorum alii potuerint rite ex novilunio vero mensis Thisri, et putatione civili dierum tantummodo solidorum quartam decimam paschalem referre ad diem 26 Martii feriam VI, et vesperam praecedentem diei 25 feriae V cum Christo Domino ac discipulis; alii vero cum Judaeis praetorium non introeuntibus feria VI 26 Martii, ut manducarent Pascha eadem vespera, quam referebant ad diem 27, attendentes horas 3 post mediam noctem, quae initium quartae decimae ita comparatae differebant ad diem 27 more Romano definitam, eo quem dicimus anno bissextili, communis aerae Christi XXVIII, duobus Geminis consulibus.
 
 
-[0130C] {#pl.127.0130c}
+[130C] {#pl.127.130c}
 Secundum hoc assertum de consulatu Fufii Gemini et Rubellii Gemini pariando cum anno aerae Christianae 28, est alterum ex demonstrandis quod proposueram, secutus chronologiam Victorii, eosdem similiter ascribentis anno bissextili 28, quos reliqui chronologi differunt ad annum proximum a bissextili aerae Christi communis 29. Ita vero a me demonstratum fuisse judico in dissertatione indicata.
 Constat duos Sextos consules, Sextum Pompeium et Sextum Apuleium (quo anno historici omnes consignant mortem Augusti, Velleius scilicet, Tacitus, Suetonius, Dio caeterique) distare spatio annorum quindecim a duobus Geminis consulibus, Fufio Gemino et Rubellio Gemino. Series enim non interrupta istorum quindecim annorum legitur in Fastorum Collectionibus, quae resultat etiam ex historicis aetatis Augusti. Nam Velleius, qui Marco Vinicio consuli, post duos geminos annum proximum aperienti, suum opus nuncupat, cum libr. II, cap. 123, Pompeio Apuleioque consulibus Augusti mortem retulisset, et initium imperii Tiberii, cap. 126, ejusdem libri sedecim annos diserte inde numerat ad consulem Vinicium. Quindecim propterea statuit a duobus Sextis ad duos Geminos, quos Vinicius continenter consequitur. Quare si duo Sexti consules pertinent ad annum aerae Christi vulgaris decimum quartum, duo Gemini sunt necessario componendi cum anno ejusdem aerae 29, uti omnes fere chronologi pariant. Sin duo Sexti sint evidenter retrahendi cum morte Augusti ad annum aerae communis, Christi XIII, consequitur et duos Geminos pertinere ad annum bissextilem 28, uti Victorius constituit. Esse autem ita retrahendos duos Sextos consules et Augusti mortem ad annum 13 aerae Christianae, ex charactere temporis in Dionis Historia relato fit evidens.
 
 
-[0131B] {#pl.127.0131b}
+[131B] {#pl.127.131b}
 Dio libro LVI inter prodigia quae et praejudicata vulgi opinione ac superstitione mortem Augusti portendere credebantur, Sexto Apuleio et Sexto Pompeio consulibus, enumerat totalem eclipsim solis: Anno insequenti, ait, Sexto Apuleio, Sexto Pompeio consulibus, in Campaniam profectus Augustus, exhibito Neapoli spectaculo, Nolae morti concessit. Prodigia quae id ei praedicerent neque minima, neque obscura evenerant. SOL TOTUS DEFECERAT. Ὅτε γὰρ ἥλιος πᾶς ἐξέλιπε, etc. Torquet ingenia chronologorum pariter et astronomorum eclipseos istius indagatio per annum quartum decimum aerae Christianae: quo certe nulla ejusmodi eclipsis juxta quascunque tabulas coelestium motuum spectari potuit. At si hanc inquirant juxta easdem tabulas anno vulgaris aerae tertio decimo, collectis numeris cognoscent evidenter, die 28 Aprilis defectum solis in pluribus Europae provinciis spectabilem contigisse, dum vergeret ad occasum. Totalem disci obscurationem sole occidente visam parvis insulis ab occasu adjacentibus Britanniae circa borealem Scotorum tractum, discent ex supputatione ac diagrammate in dissertatione nostra relato: similem alteri eclipsi spectandae die 22 Maii, anno 1724, sole pariter occidente, spectatoribus positis in littore occiduo Etruriae, circa Liburnum. Ex iisdem Tabulis Cassinianis, Hirianis, Bononiensibus et Britannicis utraque eclipsis totalis perinde colligitur: quae partialis, ut necesse est evenire, fuerit terrarum tractibus in vicinia positis Britanniae, inferioris Germaniae, Galliae ac Lusitaniae; sed phases partialis observatae his in regionibus, totalem demonstrant in proximo climate ac meridiano indicato Orcadum insularum spectari debuisse.
 
 
-[0132A] {#pl.127.0132a}
+[132A] {#pl.127.132a}
 Quis itaque negare possit characterem hunc coelestium motuum, Dionis in Historia diserte memoratum, indicare evidenter consulatum utriusque Sexti esse pariandum cum anno vulgaris aerae tertio decimo? duosque Geminos esse componendos cum anno bissextili ejusdem aerae 28, uti Victorius constituit?
 Quaeres num duobus Geminis consulibus per annum retractis, series quoque consulum praecedentium usque ad Caesariana tempora sit tantumdem insimul retrahenda? Id vero ipsum asserimus. Quin etiam novum argumentum ac demonstrationem producimus ejusmodi retrocessionis necessario adhibendae in disponendis consulatibus C. Julii Caesaris: cujus comes individuus expeditionis Hispanicae Aulus Hirtius, idemque historicus diligentissimus, per dies singulos enumerans obsidiones oppidorum et militaria gesta sui imperatoris, ministrat in castris apud Hispalim motis die III Nonas Martii, hora circiter sexta nocturna quando luna conspecta fuit, indicium manifestum anni, quem vocant confusionis, pariandi cum hac expeditione Hispaniensi: et alligandi annum Caesaris emortualem cum Julianae correctionis primo ante aeram Christi 45; unde consequitur et duos Sextos obtinere tertium decimum, et duos Geminos duodetricesimum aerae vulgaris. Fusius haec disputata et ab omni difficultate expedita leges in dissertatione nostra memorata, in qua horum coelestium motuum atque eclipsium calculos accurate, ut spero, subductos ostendam.
 
 
-[0132C] {#pl.127.0132c}
+[132C] {#pl.127.132c}
 Constant igitur in chronologia Victorii ac nostra, consignante feria V, die 25 Martii Juliani, anno aerae vulgaris 28 eoque bissextili, duobus Geminis consulibus coenam Dominicam et passionis exordium, dieque proximo 26 Martii, feria VI, crucifixionem ac mortem Domini, quatuor illi characteres amice compositi: quos in dilato Geminorum collegio ad annum 29 frustra requirebant chronologi, duos scilicet in sanctis Evangeliis divina fide firmatos Paschatis ac Passionis, coenae et feriarum V et VI cum ejus initio ac termino componendarum; duos vero a Patribus aetati apostolicae proximis, et a chronologis peritioribus cum Victorio memoratos, diei scilicet 25 Martii cum coena Dominica, et exordio passionis, et diei 26 ejusdem mensis cum affixione Redemptoris nostri in cruce, et consummata passione componendae.
 
 
-[0132D] {#pl.127.0132d}
+[132D] {#pl.127.132d}
 His vero animadversionibus Catalogi nostri chronologiam ab epocha passionis similiter consignata illustrari et comprobari confidimus.
 Essent quoque notae adhibendae ad aliquot pontificum ibi recensitorum, et ad omissorum aeram stabiliendam. Verum suis locis aptius collocabuntur vel disponentur in dissertatione de Catalogis antiquis pontificum Romanorum, quam paulo infra attexam, post illam quae a praesule Schelestratio petenda est.

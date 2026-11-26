@@ -1,17 +1,17 @@
 ---
-id: pl.198.4667
-sigla: pl.198.notice-on-godfrey-of-viterbo
+id: pl.198.4667.la
+work: pl.198.4667
 title: "Notice on Godfrey of Viterbo"
-work: "Notice on Godfrey of Viterbo"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4667.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Notice on Godfrey of Viterbo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Notitia
 NOTITIA(FABRIC., Biblioth. med. et inf. Lat., t. III, p 69)

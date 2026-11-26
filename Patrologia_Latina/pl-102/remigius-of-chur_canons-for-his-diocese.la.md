@@ -1,17 +1,17 @@
 ---
-id: pl.102.7946
-sigla: pl.102.canons-for-his-diocese
+id: pl.102.7946.la
+work: pl.102.7946
 title: "Canons for his diocese"
-work: "Canons for his diocese"
 creator: "Remigius of Chur"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7946.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Canons for his diocese
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Remigius of Chur  
 **Series**: PL 102  
 **Columns**: 102  
-
 [102] {#pl.102.102}
 Canones pro sua dioecesi
 REMIGII CANONES PRO SUA DIOECESI.(Hartzheim, ibid.)
@@ -354,5 +353,5 @@ XLIX. De sede episcopi .(Ex eadem epistola.)
 Quod autem sedes in episcoporum ecclesiis excelsae constitutae, et praeparatae inveniuntur in throno, speculationem, et potestatem judicandi et solvendi, atque ligandi a Domino sibi datam materiae docet; unde Salvator in Evangelio ait: Quaecunque ligaveritis super terram, erunt ligata in coelo. 1
 
 
-[102] {#pl.102.102}
+[102] {#pl.102.102.2}
 Caetera desiderantur, ut et Notingi episcopi capitula quae Remedio adjecit fide Goldasti.

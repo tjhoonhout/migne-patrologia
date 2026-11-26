@@ -1,17 +1,17 @@
 ---
-id: pl.196.5171
-sigla: pl.196.letters-of-abbot-gilduin
+id: pl.196.5171.la
+work: pl.196.5171
 title: "Letters of Abbot Gilduin"
-work: "Letters of Abbot Gilduin"
 creator: "Gilduin of Saint-Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5171.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Abbot Gilduin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Gilduin of Saint-Victor  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Epistolae Gilduini abbatis
 EPISTOLAE GILDUINI ABBATIS.
@@ -41,5 +40,5 @@ G. coenobii S. Victoris dictus abbas cum fratribus suis omnibus fidelibus tam po
 Omnium bonorum et maxime religiosorum proprium est totius sanctitatis et religionis propagationi et profectui congaudere. Gaudium hoc nostris, Deo miserente, temporibus in mutatione ecclesiae B. Petri de Monte Letherico piis desideriis oblatum est donatum. Siquidem ipsa ecclesia per Dei gratiam et piissimi Ludovici Francorum regis voluntatem, consilio et assensu, de saeculari statu in religionis statum promota est, et ad haec servis Dei monachis scilicet de Longo Ponte 2 assignata est, et in perpetuum donata. Nos itaque qui in praedicta S. Petri ecclesia praebendam unam et integram et aliarum praebendarum annualia habemus, mutationem illam in melius volumus et approbamus, et per manum domini nostri Theobaldi Parisiensis episcopi supradictam praebendam et annualia ecclesiae de Longo-Ponte in perpetuum habenda concedimus. Ne autem ecclesia nostra pro illius ecclesiae mutatione et nostra benevola concessione redituum suorum diminutione nimia gravaretur, consulente, mediante, imo faciente praedicto Parisiensi episcopo, in cujus arbitrio et potestate, utriusque partis assensu, totum in hoc consistebat negotium, monachi de Longo-Ponte nobis recompensationem vicariam reddiderunt, et rebus ecclesiae suae et ecclesiae S. Petri ea quae subscripta sunt ecclesiae nostrae communi assensu perpetuo possidenda dederunt. Apud Athegias terras, vineas, decimam et quidquid omnino ecclesia de Longo Ponte ibidem habebat. Apud eamdem villam duos solidos census, quos praedicta ecclesia S. Petri ibidem habebat. Haec omnia, sicut dictum est, ecclesia de Longo-Ponte ecclesiae nostrae libere et quiete semper habenda donavit, et donum semper commendans sigilli sui impressione firmavit. Ut autem mutationis praedictae ecclesiae S. Petri et praebendae et annualium nostra concessio rata in perpetuum habeatur, chartulam istam concessionis nostrae tenorem continentem conscripsimus, eamque sigilli nostri impressione firmavimus, et monachis de Longo Ponte habendam et conservandam tradidimus. Nomina etiam fratrum nostrorum, ad hujus rei testimonium et ad majorem firmitatem subscripsimus. Signum G. abbatis, etc.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Insigne canonicorum regularium monasterium juxta Bellovacum, a Guidone hujus urbis episcopo anno 1067 fundatum, cujus primus abbas fuit Ivo celeberrimus postea Carnotensium episcopus. Longus Pons est insignis cella ordinis Cluniacensis in dioecesi Parisiensi, in qua cum priore erant olim viginti duo monachi. Est et alius Longus-Pons tribus a Suessione leucis distans, ubi est celebris abbatia ordinis Cisterciensis.

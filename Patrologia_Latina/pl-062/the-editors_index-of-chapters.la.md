@@ -1,17 +1,17 @@
 ---
-id: pl.062.3971
-sigla: pl.62.index-of-chapters
+id: pl.062.3971.la
+work: pl.062.3971
 title: "Index of chapters"
-work: "Index of chapters"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62–1162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3971.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Index of chapters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: The Editors  
 **Series**: PL 62  
 **Columns**: 62–1162  
-
 [62] {#pl.62.62}
 Index capitum
 INDEX CAPITUM IN DUOBUS EUGYPPII TOMIS CONTENTORUM Prout auctor ipse digessit.

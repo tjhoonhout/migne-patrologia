@@ -1,17 +1,17 @@
 ---
-id: pl.098.4623
-sigla: pl.98.on-the-synod
+id: pl.098.4623.la
+work: pl.098.4623
 title: "On the Synod"
-work: "On the Synod"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4623.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # On the Synod
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 De synodo
 DE EADEM SYNODO.Ex Fabricio Biblioth. med. et inf. Latinitatis.

@@ -1,17 +1,17 @@
 ---
-id: pl.197.5767
-sigla: pl.197.explanation-of-the-athanasian-creed
+id: pl.197.5767.la
+work: pl.197.5767
 title: "Explanation of the Athanasian Creed"
-work: "Explanation of the Athanasian Creed"
 creator: "Hildegard of Bingen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 197"
+authority-type: father
+edition: "PL 197"
 columns: "197–1078B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5767.xml)"
 status: current
-anchors: "sigla.reference — {#pl.197.colN}"
+anchors: "migne-column — {#pl.197.colN}"
 ---
 
 # Explanation of the Athanasian Creed
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.197.colN}"
 **Author**: Hildegard of Bingen  
 **Series**: PL 197  
 **Columns**: 197–1078B  
-
 [197] {#pl.197.197}
 Explanatio symboli S. Athanasii
 SANCTAE HILDEGARDIS EXPLANATIO SYMBOLI SANCTI ATHANASII AD CONGREGATIONEM SORORUM SUARUM.( Biblioth. Patr., ed. Lugdun., XXIII, 594.)

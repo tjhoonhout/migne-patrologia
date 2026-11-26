@@ -1,17 +1,17 @@
 ---
-id: pl.073.7318
-sigla: pl.73.lausiac-history
+id: pl.073.7318.la
+work: pl.073.7318
 title: "Lausiac History"
-work: "Lausiac History"
 creator: "Palladius of Helenopolis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73–1217A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7318.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Lausiac History
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Palladius of Helenopolis  
 **Series**: PL 73  
 **Columns**: 73–1217A  
-
 [73] {#pl.73.73}
 Historia Lausiaca
 HISTORIA LAUSIACA.

@@ -1,17 +1,17 @@
 ---
-id: pg.086.2945
-sigla: pg.86.saint-barsanuphius-s-barsanuphius
+id: pg.086.2945.grc
+work: pg.086.2945
 title: "Saint Barsanuphius (S. Barsanuphius)"
-work: "Saint Barsanuphius (S. Barsanuphius)"
 creator: "Barsanuphius of Gaza"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "887–891"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2945.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Saint Barsanuphius (S. Barsanuphius)
@@ -19,12 +19,10 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: Barsanuphius of Gaza  
 **Series**: PG 86  
 **Columns**: 887–891  
-
 [887] {#pg.86.887}
 ὄψεται τὸν Κύριον. Ὅπερ συμβαίνει τῷ ἰχθύϊ ἐξεληλυθότι τοῦ ὕδατος, τοῦτο καὶ τῷ νῷ συμβαίνει ἐξεληλυθότι τῆς μνήμης Θεοῦ καὶ μετεωριζομένῳ ἐν τῇ μνήμῃ τοῦ κόσμου. Φοβερός ἐστι τοῖς δαίμοσι καὶ ποθεινὸς τῷ Θεῷ καὶ τοῖς ἀγγέλοις αὐτοῦ ὁ μετὰ θερμοῦ ζήλου ἐκριζῶν ἀφ’ ἑαυτοῦ τὰς ἐκ τοῦ ἐχθροῦ φυομένας ἀκάνθας. Αὕτη ἐστὶν ἡ Ἱερουσαλὴμ, καὶ ἡ τοῦ Θεοῦ βασιλεία ἐντὸς ἡμῶν κεκρυμμένη, κατὰ τὸν τοῦ Κυρίου λόγον. Αὕτη ἡ χώρα νεφέλη ἐστὶ τῆς δόξης τοῦ Θεοῦ εἰς ἣν μόνοι οἱ καθαροὶ τῇ καρδίᾳ εἰσελεύσονται τοῦ θεάσασθαι τὸ πρόσωπον τοῦ Δεσπότου αὐτῶν.
 
-### NOTITIA.
-(GALLAND. Vet. Patrum Bibliotheca, t. XI, p. XXI, 592.)
+### NOTITIA. (GALLAND. Vet. Patrum Bibliotheca, t. XI, p. XXI, 592.)
 
 ### ANNO DOMINI DL.
 

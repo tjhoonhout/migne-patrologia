@@ -1,17 +1,17 @@
 ---
-id: pl.153.3392
-sigla: pl.153.sermon-on-the-contempt-of-riches
+id: pl.153.3392.la
+work: pl.153.3392
 title: "Sermon on the Contempt of Riches"
-work: "Sermon on the Contempt of Riches"
 creator: "Bruno of Cologne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3392.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Sermon on the Contempt of Riches
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Bruno of Cologne  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Sermo de contemptu divitiarum
 SERMO DE CONTEMPTU DIVITIARUM.

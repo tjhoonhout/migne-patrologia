@@ -1,17 +1,17 @@
 ---
-id: pl.141.1415
-sigla: pl.141.praise-of-the-monastic-life
+id: pl.141.1415.la
+work: pl.141.1415
 title: "Praise of the Monastic Life"
-work: "Praise of the Monastic Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1415.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Praise of the Monastic Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Laus vitae monasticae
 LAUS VITAE MONASTICAE.(Apud R. P. Sirmund., Opp. Godofr. Vindocin., not. ad lib. II.)

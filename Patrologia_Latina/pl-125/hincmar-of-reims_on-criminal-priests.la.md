@@ -1,17 +1,17 @@
 ---
-id: pl.125.5796
-sigla: pl.125.on-criminal-priests
+id: pl.125.5796.la
+work: pl.125.5796
 title: "On Criminal Priests"
-work: "On Criminal Priests"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1110B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5796.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # On Criminal Priests
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1110B  
-
 [125] {#pl.125.125}
 De presbyteris criminosis
 XV. DE PRESBYTERIS CRIMINOSIS, de quibus approbatio non est. (Apud eumdem, ex editione Moguntina Joannis Busaei.)

@@ -1,25 +1,24 @@
 ---
-id: pg.158.2734
-sigla: pg.158.letters-of-michael-glycas-michaelis-glycae-epistolae
+id: pg.158.2734.grc
+work: pg.158.2734
 title: "Letters of Michael Glycas (Michaelis Glycae Epistolae)"
-work: "Letters of Michael Glycas (Michaelis Glycae Epistolae)"
 creator: "Michael Glycas"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 158"
-columns: "647–958"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PG 158"
+columns: "647–960"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2734.xml)"
 status: current
-anchors: "sigla.reference — {#pg.158.colN}"
+anchors: "migne-column — {#pg.158.colN}"
 ---
 
 # Letters of Michael Glycas (Michaelis Glycae Epistolae)
 
 **Author**: Michael Glycas  
 **Series**: PG 158  
-**Columns**: 647–958  
-
+**Columns**: 647–960  
 [647] {#pg.158.647}
 ΤΟΥ ΣΟΦΩΤΑΤΟΥ ΚΑΙ ΛΟΓΙΩΤΑΤΟΥ
 ΚΥΡΟΥ ΜΙΧΑΗΛ ΤΟΥ ΓΛΥΚΑ
@@ -49,43 +48,16 @@ rium; quæ quidem persecutio anno ix Anastasii imperatoris, indictione 11 contig
 [649] {#pg.158.649}
 ὄρνεον τὸ ἀμορφότατον ζῶον μέγα τι χρῆμα οἴεται ὁ ἀετὸς καὶ παράδοξον· καὶ καθάπερ τινὰ φύσιν θαύματος ἀξίαν κερέπει ταύτην καὶ τέθηπε, καὶ ταῦτα μηδέ τι ἕτερον ἦν γλαῦκα, δυσειδῆ, καὶ καταφρόνητον τοῖς πολλοῖς. Καὶ μή μοι λέγε τὴν ἱστορίαν εἶναι ψευδῆ, μηδὲ πρὸς ἡδονὴν τῶν ἀκουόντων μυθοπλασθῆναι ταύτην ἀνέκαθεν. Ἐξ ἡμῶν γὰρ αὐτῶν ἐπιδεικνῦουσι τὰ κατ’ αὐτήν, καὶ τὸ αὐτόπιστον ἔχουσιν. Ἰδοὺ γὰρ ὁ ὑψιπέτης σὺ καὶ μετάρσιος, ὁ δίκην ἀετοῦ τὸν ἀέρα τέμνων, ὁ τὸν αἰθέρα ταῖς νοηταῖς ὑπεριπτάμενος πτέρυξιν, ὁ πρὸς ὑπαντὴν τοῦ οὐρανοῦ ἐλευσομένου πτώματος ἕτοιμος, μέγα τι νομίζεις ἐμέ, καὶ διὰ πολλοῦ τοῦ καύματος ἔχεις, καὶ καθάπερ τι χρῆμα ἐράσμιον, πανταχοῦ περιάγεις καὶ τὰς τῶν πολλῶν ἀκοὰς ξένοις τισὶ καταγοητεύεις ἀκούσμασι. Καὶ σὺ μὲν οὕτω
 fuit sanctus Simeon cognomento Stylita. Theodorus Lector : Συμεὼν ἀπὸ κώμης ἦν Σιζᾶν, καὶ πρῶτος τὸν κίονα ἐπιτήδευμα ἐπενόησεν. Evagrius lib. 1, cap. 13, de eodem S. Simeone : Πρῶτος τὴν ἐπὶ κίονος στάσιν ἐπιτηδεύσας δίηκυ μόλις ἐνδιαίτημα τὸ περίμετρον. Adde lib. v, cap. 23. Adeundi Nilus monachus lib. 11, epist. 114, ad Nicandrum stylitam, cap. 28, 29, 36, 118, 129; Niceph. lib. xiv, cap. 15; Eulogius Alexandrinus apud Photium Orat. IX; Theodorus Petricorum episcopus; Gregorius Turonensis De gloria confessorum, cap. 36; Suidas, Cedrenus. Vixit Simeon hic sub Theodosio et Leone imperatoribus, mortuus est anno IV imperii Leonis.
-Τὴν γλαῦκ’ ἐπέσκωπτέ τις· ἡ δὲ ἐφύγγανε
-Τῶν σκωμμάτων ἕκαστον εὐστόχῳ λόγῳ.
-Ὅσσον κάρηνον· τοῦ Διὸς δὲ πηλίκον.
-Ἡ γλαυκώτης δέ· Τοῦτο τῆς Γλαυκώπιδος.
-Φθέγγῃ δύσηχον. Ἡ δὲ χίττα καὶ πλέον.
-Τὸ λεπτόπουν πῶς; Ψῆρ δέ σοι τὰ φαίνεται·
-Ἐπεὶ δὲ πάντα διέδρασε ῥᾳδίως,
-Ἐνὶ κρατεῖται καὶ σοφῇ οὐσ’ ἄρως.
-Ἀλλ’ ὡς σοφή, σκόπησον· ὡς τούτων μὲν ἐν
-Ἐνὶ πρόσεστι, σοὶ δὲ ἅπαντα καὶ λίαν·
-Γλαυκή, δύσηχος, λεπτόπους, βαρύκρανος.
-Τοῦτοις ἀπῆλθεν ἐντραπεῖσ’ ἡ φιλτάτη.
-Noctum aliquis irridebat, illa autem eludebat
-Unumquodque scoinmatum solerti sermone.
-Quale caput! Jovis autem caput quale est.
-Glaucedo autem? Hoc Deae caesiis oculis proprium.
-Insuaviter cantas. Pica etiam insuavius.
-Pedis tenuitas quomodo? De sturno quid tibi videtur?
-At postquam omnia facile diluisset
-In uno victa est, quantumvis sapiens.
-Sed ut sapiens animadverte, harum singula,
-Singulis inesse, in te vero omnia, et supra modum;
-Cum et glauca sis, et cantu rudis, et pede tenuis, et capite gravis.
-Ad quae verba pudore suffusa abiit bona noctua.
-Ὁ δὲ μὲν ἦττε γλαῦκα, περὶ σπίζαι τερατοῦντο.
-Illum autem mirabantur, ut aviculae, quae noctuum
+Τὴν γλαῦκ’ ἐπέσκωπτέ τις· ἡ δὲ ἐφύγγανε Τῶν σκωμμάτων ἕκαστον εὐστόχῳ λόγῳ. Ὅσσον κάρηνον· τοῦ Διὸς δὲ πηλίκον. Ἡ γλαυκώτης δέ· Τοῦτο τῆς Γλαυκώπιδος. Φθέγγῃ δύσηχον. Ἡ δὲ χίττα καὶ πλέον. Τὸ λεπτόπουν πῶς; Ψῆρ δέ σοι τὰ φαίνεται· Ἐπεὶ δὲ πάντα διέδρασε ῥᾳδίως, Ἐνὶ κρατεῖται καὶ σοφῇ οὐσ’ ἄρως. Ἀλλ’ ὡς σοφή, σκόπησον· ὡς τούτων μὲν ἐν Ἐνὶ πρόσεστι, σοὶ δὲ ἅπαντα καὶ λίαν· Γλαυκή, δύσηχος, λεπτόπους, βαρύκρανος. Τοῦτοις ἀπῆλθεν ἐντραπεῖσ’ ἡ φιλτάτη. Noctum aliquis irridebat, illa autem eludebat Unumquodque scoinmatum solerti sermone. Quale caput! Jovis autem caput quale est. Glaucedo autem? Hoc Deae caesiis oculis proprium. Insuaviter cantas. Pica etiam insuavius. Pedis tenuitas quomodo? De sturno quid tibi videtur? At postquam omnia facile diluisset In uno victa est, quantumvis sapiens. Sed ut sapiens animadverte, harum singula, Singulis inesse, in te vero omnia, et supra modum; Cum et glauca sis, et cantu rudis, et pede tenuis, et capite gravis. Ad quae verba pudore suffusa abiit bona noctua.
+Ὁ δὲ μὲν ἦττε γλαῦκα, περὶ σπίζαι τερατοῦντο. Illum autem mirabantur, ut aviculae, quae noctuum
 A ctuan, deformissimum (6) animal, aquilae eximium quidpiam, et admirabile videri (7) : quam ut natura suscipiendam honorabunda prosequatur et obstupescat, cum tamen aliquid nihil sit, nisi turpis et vulgo despicabilis noctua. Nolim mihi occurras, narrationem hanc, falsam atque ad voluptatem audientium jam olim excogitatam esse fabulam : ex nobis enim ipsis, si alia argumenta desint firmitatem probabilitatemque sumit. Nam ecce alivolans tu, et sublimis, qui instar aquilae aerem trahas : qui pennis sub intelligentiam cadentibus ad aethera (8) subvolas : qui ad occursum (9) corporis de (10) coelo quodam venturi paratus et expeditus es, me plurimi facis, et magnopere admiraris; nec secus atque amabile aliquid ubique circumfers, multorumque aures novis quibusdam de
 Dio Chrysostomus in Olympico sermone : Οἱ δὲ ἄνθρωποι φασιν, ὅτι θαυμάζει τὴν γλαῦκα τὰ ὄρνεα: Homines autem dicunt aves mirari noctuam. Aristoteles lib. ix Hist. Animal. cap. 1 : Τὰ ἄλλα ὀρνίθα τὴν γλαῦκα περιπέτεται ὀκαλεῖται θαυμάζειν. Cetera aviculae noctuam circumvolant, quod mirari vocatur. Hujus autem rei rationem prorsus fabulosam affert Servius in 1 Georgicorum : Nyctimene, postquam cum patre concubuit, et agnovit facinus, in sylvis se abdidit, et lucem refugit, ubi deorum voluntate conversa est in avem, quae tanto scelere omnibus avibus est admirationi. Aliam causam ex Aesopo tradit Dio laudatus in citato sermone, non minus fabulosam. Hinc Noctua Hebrais תנשמת Thinsemeth dicta est, tanquam stupenda et mirabilis, doctissimo Sam. Bocharto auctore. Glycas videtur hoc initio imitatus Dionem Chrysostomum in Oratione Olympica.
-Λέοντες; θῆρες σὺν αὐτοῖς καὶ ἀετῶν τὸ γένος
-Νεκρῶν οὐκ ἀπογεύονται τὰ σύνολον σωμάτων.
-Leones fere, et cum ipsis aquilarum genus
-Mortua corpora plane non gustant.
+Λέοντες; θῆρες σὺν αὐτοῖς καὶ ἀετῶν τὸ γένος Νεκρῶν οὐκ ἀπογεύονται τὰ σύνολον σωμάτων. Leones fere, et cum ipsis aquilarum genus Mortua corpora plane non gustant.
 Quare de illis intelligenda veniunt, quae leguntur in Jobo de aquila, cap. xxxix, 30 : Et ubi sunt confossi, ibi est, hoc est, confossorum, vel occisorum cadavera. Et ubi locum palam alludunt Christi verba Matth. xxiv, 28 et Luc. xvii, 37 : Ubicunque est cadaver, ibi congregabuntur et aquilae. Quae firmantur insuper ex verbis Salomonis, Proverb. xxx, 17 : Oculum qui patrem deridet, matrisque disciplinam spernit, hunc effodient corvi vallis, et aquilae pulli comedent. Dixi autem cum ἀλληγορίαν continuare, quod aperte his verbis justorum occursum, quo Domino de coelo ad homines judicandos descendenti isti in aera obviam ibunt, significet, juxta id ud Apostoli I Thessal. cap. iv, de resurrectione agentes : Nos qui vivimus, qui relinquimur, simul rapiemur cum illis in nubibus obviam Christo in aera, et sic semper cum Domino erimus.
 
 
 [651] {#pg.158.651}
-651 MICHAELIS GLYCE 652 ure commemorationibus, ceu magico carmine de- Α πρός με διάκεισαι· ἐγὼ δὲ οὐδὲν ἄλλο ἡ γλαύξ είμι, linis atqué demulces. At tua quidem de me talis est opinio. Ego vero plane nihil, præter quam noctua (11) sum, iutus deformis undequaque, et ad ipsum hoc diei lumen cæcutiens; quamobrem et nunc ad opera lucis invitatus tergiversor, et negotium supra ingenium, supraque vires meas, refugio. Quare noli amore nostri victus excellentes arbitrari, qui nihil sumus nec velis ad divinos sensus pertractandos compellere, quorum et vita impura, et lingua similiter ad res istiusmodi explicandas imperita, invenitur. Haud enim eo insaniæ progrediemur, ut et qui sumus, et quo malorum peccando devenerimus, funditus nesciamus. Equidem metuo, ne adversum nos propheticum illud proferatur : Quare tu enarras justitias meas, Β et assumis testamentum meum per os tuum '? Itaque præstaret nos laudationes scribere, quanı adeo libere et absolute nihil recusare, et inconsulto viribus superiora suscipere. Verum enimvero, ne jussa tua aspernantes, inobedientiæ culpam commereamur, en confisi sanctitate tua audemus aggredi, ad quæ pertingere nequimus, et ut possuņus, quæsita tua dissolvimus. Proinde hinc aures mili da. • lnt peccatis (12) se volutantibus, vir sanctissi me, ut in stupris, ut in adulteriis, protinus condescendere non esse fas, sed tales potius iis reprehensionibus consectandos, quibus animæ vulnera sanari consueverunt, sacra Scriptura satis superque demonstravit, et nihilominus idem corporum medici evidenti documento ostendunt. Vides enim illos secare aliquando, cum necessitas sectionem flagitat. Præterea ustiones et amara medicamienta adhibent; valetudinem sæpe desperant, et ægrotis mortem augurantur. Cur tandem? Ut eos mein? In Olympica enim oratione sic ait: 'n; dè xai ὑμεῖς τοσαῦτα θεάματα έχοντες τερπνά, τοσαῦτα δὲ ἀκούσματα, τοῦτο ρήτορας δεινούς, τοῦτο δὲ ξυγγρα. φέας ἡδίστους ἐμμέτρων καὶ ἀμέτρων λόγων, τοῦτο δὲ ταὼς ποικίλους, τοῦτο δὲ ὡς πολλούς σοφιστάς δόξῃ καὶ μαθηταί, ἐπαιρομένους, οἷον πτεροίς. Ὑμεῖς δ' ἐμαὶ πρόσιτα καὶ βούλεσθε ἀκούειν τοῦ μηδὲ εἰδότος μηδὲ φάσκοντος εἰδέναι· ἄρ᾽ οὐκ ὀρθῶς ἀπεικάζω τὴν σπουδὴν ὑμῶν τῷ περὶ τὴν γλαῦκα γινομένῳ, σχεδόν οὐκ ἄνευ δαιμονίας τινός βουλήσεως, κτλ. Sic vos quoque, cum tot amoena habeatis spectacula, tot quoque auditiones, partim quidem vehementes rhetores, partim autem conscriptores jucundissimos et carminibus et prosa : partum autem varios pareues, nempe multos sophistas, gloria et discipulis elatos, quasi pennis; vos, inquam, his relictis me convenitis,et audire eum vultis, qui nihil scit, neque se scire affirmat. At non recte adsımilo studium vestrâm ei quod noctuæ accidere solet, fere haud absque divina quadum voluntate ? modi homines severitatem exercebat, neciis tantum qui frequenter in id genus peccata laberentur, sed etiam illis, qui semel vel adulterium vel homicidium admisissent, vel ad deorum cultum defecissent, aut reconciliationem „omnino denegabat, aut jn morte tantum communionem concedebat, aut * Psal. XLIX, 16. ἀμορφίαν τε τὴν ἐντὸς περικείμενος αὐτὸ τὸ τῆς ἡμέρας ἀμβλυώττων ἀπαύγασμα· ταύτῃ τοι καὶ πρὸς ἔργα φωτὸς ἤδη καλούμενος ἐκνῶ καὶ ἀναδύο μαι, ἅτε τοῦ πράγματος ὑπὲρ ἐμὴν ὄντως καὶ φύ σιν καὶ δύναμιν. Μὴ τοίνυν τῷ περὶ ἡμᾶς φίλτρῳ νιο χώμενος, μέγα τι νόμιζε εἶναι τοὺς μηδὲν ὄντας ἡμᾶς· μηδὲ θειοτέρων ἅπτεσθαι νοημάτων ἀνάγκαζε τούς τε βίον ἀκάθαρτον ἔχοντας, καὶ γλῶσσαν ὡταςτως ἐν τοῖς τοιούτοις ἀπαίδευτον φέροντας. Μηδέ γὰρ εἰς τοσοῦτον μανείημεν ὡς τίνες τε ἡμεῖς ἐσμεν καὶ ὅπη κακῶν ἐλήλακε τὰ καθ' ἡμᾶς ἠγνοηκέναι παντάπασιν. Ἐγὼ δέδοικα μὴ καθ' ἡμῶν ὁ προφη τικὸς ἐκεῖνος ἐξενεχθείη λόγος ὁ λέγων· "Ινα τί σὺ έκδιηγῇ τὰ δικαιώματά μου, καὶ ἀναλαμβάνεις τὴν διαθήκην μου διὰ στόματός σου; Όθεν έγκω μιάζειν ἡμᾶς ἄμεινον ἦν· οὐ μὴν ὅπως παρρησιάζε σθαι καὶ τῶν ὑπὲρ ὑμᾶς ἀπερισκέπτως κατατολμαν. 'Αλλ' ἵνα μὴ τὸ σὸν ἐπίταγμα παρ' οὐδὲν θέμενοι τῷ τῆς ἀνηκοΐας ἐγκλήματι περιπέσωμεν, ἰδοῦ τῇ σε θαῤῥήσαντες ὁσιότητι, καὶ τῶν ἀνεφίκτων κατα τολμῶμεν, καὶ ὡς δυνάμεις περὶ ὧν ἠρώτηκας ποιούμεθα τὴν ἀπόκρισιν. Ενθεν τοι καὶ ἄκους. Ὅτι μὲν οὖν, ὁσιώτατε, τοῖς ἐν ἁμαρτία ζῶσι πόρνῃ τυχὸν ἢ μοιχεία συγκαταβαίνειν οὐκ ἔννομον, εἰ μὴ καὶ μᾶλλον ἐπιτιμήσεις επάγειν αὐτοῖς, ἀφ᾽ ὧν είωθε τὰ ψυχικά θεραπεύεσθαι τραύματα, δέδει κται μὲν ἀρκούντως ἀπό τε τῶν ἱερῶν Γραφών C οὐχ ἧττον δὲ καὶ ἐξ αὐτῶν τῶν σωματικῶν ἰατρῶν εναργές σοι πρόκειται τὸ ὑπόδειγμα. "Ορα γὰρ ὅτι καὶ τέμνουσιν οὗτοι κατά καιρούς, είγε τέμνειν ἀνάγκη, καυτηρί τε κέχρηνται, καὶ πικρὰ διδόασι φάρμακα· τῇ νόσῳ τε πολλάκις ἀπαγορεύουσι, καὶ τοῖς κάμνουσι μηνύουσι θάνατον. Τίνος ένεκεν; nonnisi expiatis longa pœnitentia delictis resipiscentes absolvebat. Negatam esse alicubi et aliquando reconciliationem, vel in ipso mortis articulo, constat ex D. Cypriano epist. 52, ad Antonianum; ex concilio Arelatensi 1, canone oltimo; ex Innocentio 1, epis. 3, ad Exsuperium Tolosanum cap. 2. Ει id quidem in usu erat, non quod Novațiani deliramentis acquieverint, sed ne ecclesiastica discı- plina labefieret. Non desperatione indulgentiae, sed rigore disciplinae, ut in simili causa loquitur Augu stinus epist. 50. Quod secundo loco asseruimus, liquet ex Gregorio Nysseno Epistola canonica ad Lelvium, can. 1; ex concilio Carthaginensi IV, can. 76 et 77; ex concilio Arausicano 1, can. 3; ex concilio Epaonensi, can. 36, sed in primis ex concilio liberitano, can. 1 et 2, quibus quidem Eucharistia in vitæ exitu denegatur, sed non absolutio interdicitur. De eo quod tertio loco pronuntiavimus, nemo dubitaverit, qui historiam eccle siasticam saltem a limine salutaverit, et vel semel tot canones penitentiales, quorum celeber in antqua Ecclesia usus fuit, inspexerit. Sed ex ipsis bæresibus in Ecclesia exortis antiquæ discipline rigor elucet: nisi enim bunc nimis producere el ampliare voluissent, non adeo desipuisset Montanu-, et ejus assecla Tertullianus ; non adeo Novatianus delirasset ; non adeo Donatiştæ insanavissept; non exitiale schisma Lucifer Calaritagus excitasset. D
+ure commemorationibus, ceu magico carmine de- Α πρός με διάκεισαι· ἐγὼ δὲ οὐδὲν ἄλλο ἡ γλαύξ είμι, linis atqué demulces. At tua quidem de me talis est opinio. Ego vero plane nihil, præter quam noctua (11) sum, iutus deformis undequaque, et ad ipsum hoc diei lumen cæcutiens; quamobrem et nunc ad opera lucis invitatus tergiversor, et negotium supra ingenium, supraque vires meas, refugio. Quare noli amore nostri victus excellentes arbitrari, qui nihil sumus nec velis ad divinos sensus pertractandos compellere, quorum et vita impura, et lingua similiter ad res istiusmodi explicandas imperita, invenitur. Haud enim eo insaniæ progrediemur, ut et qui sumus, et quo malorum peccando devenerimus, funditus nesciamus. Equidem metuo, ne adversum nos propheticum illud proferatur : Quare tu enarras justitias meas, Β et assumis testamentum meum per os tuum '? Itaque præstaret nos laudationes scribere, quanı adeo libere et absolute nihil recusare, et inconsulto viribus superiora suscipere. Verum enimvero, ne jussa tua aspernantes, inobedientiæ culpam commereamur, en confisi sanctitate tua audemus aggredi, ad quæ pertingere nequimus, et ut possuņus, quæsita tua dissolvimus. Proinde hinc aures mili da. • lnt peccatis (12) se volutantibus, vir sanctissi me, ut in stupris, ut in adulteriis, protinus condescendere non esse fas, sed tales potius iis reprehensionibus consectandos, quibus animæ vulnera sanari consueverunt, sacra Scriptura satis superque demonstravit, et nihilominus idem corporum medici evidenti documento ostendunt. Vides enim illos secare aliquando, cum necessitas sectionem flagitat. Præterea ustiones et amara medicamienta adhibent; valetudinem sæpe desperant, et ægrotis mortem augurantur. Cur tandem? Ut eos mein? In Olympica enim oratione sic ait: 'n; dè xai ὑμεῖς τοσαῦτα θεάματα έχοντες τερπνά, τοσαῦτα δὲ ἀκούσματα, τοῦτο ρήτορας δεινούς, τοῦτο δὲ ξυγγρα. φέας ἡδίστους ἐμμέτρων καὶ ἀμέτρων λόγων, τοῦτο δὲ ταὼς ποικίλους, τοῦτο δὲ ὡς πολλούς σοφιστάς δόξῃ καὶ μαθηταί, ἐπαιρομένους, οἷον πτεροίς. Ὑμεῖς δ' ἐμαὶ πρόσιτα καὶ βούλεσθε ἀκούειν τοῦ μηδὲ εἰδότος μηδὲ φάσκοντος εἰδέναι· ἄρ᾽ οὐκ ὀρθῶς ἀπεικάζω τὴν σπουδὴν ὑμῶν τῷ περὶ τὴν γλαῦκα γινομένῳ, σχεδόν οὐκ ἄνευ δαιμονίας τινός βουλήσεως, κτλ. Sic vos quoque, cum tot amoena habeatis spectacula, tot quoque auditiones, partim quidem vehementes rhetores, partim autem conscriptores jucundissimos et carminibus et prosa : partum autem varios pareues, nempe multos sophistas, gloria et discipulis elatos, quasi pennis; vos, inquam, his relictis me convenitis,et audire eum vultis, qui nihil scit, neque se scire affirmat. At non recte adsımilo studium vestrâm ei quod noctuæ accidere solet, fere haud absque divina quadum voluntate ? modi homines severitatem exercebat, neciis tantum qui frequenter in id genus peccata laberentur, sed etiam illis, qui semel vel adulterium vel homicidium admisissent, vel ad deorum cultum defecissent, aut reconciliationem „omnino denegabat, aut jn morte tantum communionem concedebat, aut * Psal. XLIX, 16. ἀμορφίαν τε τὴν ἐντὸς περικείμενος αὐτὸ τὸ τῆς ἡμέρας ἀμβλυώττων ἀπαύγασμα· ταύτῃ τοι καὶ πρὸς ἔργα φωτὸς ἤδη καλούμενος ἐκνῶ καὶ ἀναδύο μαι, ἅτε τοῦ πράγματος ὑπὲρ ἐμὴν ὄντως καὶ φύ σιν καὶ δύναμιν. Μὴ τοίνυν τῷ περὶ ἡμᾶς φίλτρῳ νιο χώμενος, μέγα τι νόμιζε εἶναι τοὺς μηδὲν ὄντας ἡμᾶς· μηδὲ θειοτέρων ἅπτεσθαι νοημάτων ἀνάγκαζε τούς τε βίον ἀκάθαρτον ἔχοντας, καὶ γλῶσσαν ὡταςτως ἐν τοῖς τοιούτοις ἀπαίδευτον φέροντας. Μηδέ γὰρ εἰς τοσοῦτον μανείημεν ὡς τίνες τε ἡμεῖς ἐσμεν καὶ ὅπη κακῶν ἐλήλακε τὰ καθ' ἡμᾶς ἠγνοηκέναι παντάπασιν. Ἐγὼ δέδοικα μὴ καθ' ἡμῶν ὁ προφη τικὸς ἐκεῖνος ἐξενεχθείη λόγος ὁ λέγων· "Ινα τί σὺ έκδιηγῇ τὰ δικαιώματά μου, καὶ ἀναλαμβάνεις τὴν διαθήκην μου διὰ στόματός σου; Όθεν έγκω μιάζειν ἡμᾶς ἄμεινον ἦν· οὐ μὴν ὅπως παρρησιάζε σθαι καὶ τῶν ὑπὲρ ὑμᾶς ἀπερισκέπτως κατατολμαν. 'Αλλ' ἵνα μὴ τὸ σὸν ἐπίταγμα παρ' οὐδὲν θέμενοι τῷ τῆς ἀνηκοΐας ἐγκλήματι περιπέσωμεν, ἰδοῦ τῇ σε θαῤῥήσαντες ὁσιότητι, καὶ τῶν ἀνεφίκτων κατα τολμῶμεν, καὶ ὡς δυνάμεις περὶ ὧν ἠρώτηκας ποιούμεθα τὴν ἀπόκρισιν. Ενθεν τοι καὶ ἄκους. Ὅτι μὲν οὖν, ὁσιώτατε, τοῖς ἐν ἁμαρτία ζῶσι πόρνῃ τυχὸν ἢ μοιχεία συγκαταβαίνειν οὐκ ἔννομον, εἰ μὴ καὶ μᾶλλον ἐπιτιμήσεις επάγειν αὐτοῖς, ἀφ᾽ ὧν είωθε τὰ ψυχικά θεραπεύεσθαι τραύματα, δέδει κται μὲν ἀρκούντως ἀπό τε τῶν ἱερῶν Γραφών C οὐχ ἧττον δὲ καὶ ἐξ αὐτῶν τῶν σωματικῶν ἰατρῶν εναργές σοι πρόκειται τὸ ὑπόδειγμα. "Ορα γὰρ ὅτι καὶ τέμνουσιν οὗτοι κατά καιρούς, είγε τέμνειν ἀνάγκη, καυτηρί τε κέχρηνται, καὶ πικρὰ διδόασι φάρμακα· τῇ νόσῳ τε πολλάκις ἀπαγορεύουσι, καὶ τοῖς κάμνουσι μηνύουσι θάνατον. Τίνος ένεκεν; nonnisi expiatis longa pœnitentia delictis resipiscentes absolvebat. Negatam esse alicubi et aliquando reconciliationem, vel in ipso mortis articulo, constat ex D. Cypriano epist. 52, ad Antonianum; ex concilio Arelatensi 1, canone oltimo; ex Innocentio 1, epis. 3, ad Exsuperium Tolosanum cap. 2. Ει id quidem in usu erat, non quod Novațiani deliramentis acquieverint, sed ne ecclesiastica discı- plina labefieret. Non desperatione indulgentiae, sed rigore disciplinae, ut in simili causa loquitur Augu stinus epist. 50. Quod secundo loco asseruimus, liquet ex Gregorio Nysseno Epistola canonica ad Lelvium, can. 1; ex concilio Carthaginensi IV, can. 76 et 77; ex concilio Arausicano 1, can. 3; ex concilio Epaonensi, can. 36, sed in primis ex concilio liberitano, can. 1 et 2, quibus quidem Eucharistia in vitæ exitu denegatur, sed non absolutio interdicitur. De eo quod tertio loco pronuntiavimus, nemo dubitaverit, qui historiam eccle siasticam saltem a limine salutaverit, et vel semel tot canones penitentiales, quorum celeber in antqua Ecclesia usus fuit, inspexerit. Sed ex ipsis bæresibus in Ecclesia exortis antiquæ discipline rigor elucet: nisi enim bunc nimis producere el ampliare voluissent, non adeo desipuisset Montanu-, et ejus assecla Tertullianus ; non adeo Novatianus delirasset ; non adeo Donatiştæ insanavissept; non exitiale schisma Lucifer Calaritagus excitasset. D
 
 
 [653] {#pg.158.653}
@@ -97,7 +69,7 @@ Jam si talis ac tanta diligentia a corporum medicis præstatur (neque enim unqua
 
 [655] {#pg.158.655}
 ladigere autem nos ista medicina, constat omnima is. Postquam enim malorum multorum machinator draco ille a principio exitium nobis in os immisit, vicissim curatio per os excogitata, et inventa est. Hoc enim sensu etiam Judaeis Dominus dixit : Nisi manducaveritis carnem Filii hominis, et biberitis ejus sanguinem, non habebitis vitam in vobis. Quid ita? Quoniam serpentis, quem mente percipimus, veneno ante tempus moriui estis. Quod cum ita sit, de caetero praepurgatione opus est. Novit enim probe sanctitas tua, et jam volentes antidotum recipere, eo non similiter et fortuito uti, priusquam videlicet malignis humoribus, a vitiosa victus ratione collectis sese purgaverint : sed attenuantur et purgantur ante, et sic demum pharmacum accipiunt. Quod sine dubio idcirco faciant, ne pro pharmaco utili noxium accipiatur. Quare sacrum gustare calicem nihil prodest, nisi prius bene purgatus sit 1. Haec porro dicimus, non ut nos in desperationem abjiciamus, verum ut modos potius ac rationes doceamus per quas vita et mors invehi solet. Quod si affirmaremus, etiam ejectis humoribus vitiosis, et inde nobis aptitudine conciliata, nondum permitti nos sacro poculo frui, tum sequeretur ut desperandum esset. Quod si nihil est hujusmodi, et qui accedit, tantummodo discit quomodo accedendum sit, ne inde mortem pro vita lucretur (nam juxta beatum Paulum ideo inter nos multi infirmi, et imbecilles, et dormiunt multi 2) qualis est ista desperatio? Imo potius salutis concipienda spes, quam veritatis cognitio parit.
-Quam ob causam vigilandum est. Quantum enim habet boni ejus quo facto opus est agnitio, tantum contra habet mali ejus quod conducibile est ignoratio. Reputa enim tecum, non paucos infirmorum adiisse mortis periculum, quia cum in medicos inexercitatos incidissent, congruentia morbo remedia non sunt adepti. Quod si isthue ita se habet, nulli rei parcere aequum videretur, si quid potius tum ipsi male valenti, tum pharmaca ministranti manifeste periculum imminet. Ac si placet, admonitionem ausculta, qua Basilius Magnus  sacerdotem unumquemque compellat, in haec verba : Vide ne paveas hominem, ad lapsum et deictum tuum, neve tradas Filium Dei in manus indignorum. Ne revereare quemquam gloriosum terrae in hora illa, et ut paucis comprehendam, qubs sacri canones excludant, ne illos fac participes. Insuper et Joannem aurea fundentem flumina divina dona administrantem affatum constat : Si enim consilii nescitia cujuspiam, hujus mensae eum participem fieri permiseritis, sanguis ejus de manibus vestris
+Quam ob causam vigilandum est. Quantum enim habet boni ejus quo facto opus est agnitio, tantum contra habet mali ejus quod conducibile est ignoratio. Reputa enim tecum, non paucos infirmorum adiisse mortis periculum, quia cum in medicos inexercitatos incidissent, congruentia morbo remedia non sunt adepti. Quod si isthue ita se habet, nulli rei parcere aequum videretur, si quid potius tum ipsi male valenti, tum pharmaca ministranti manifeste periculum imminet. Ac si placet, admonitionem ausculta, qua Basilius Magnus sacerdotem unumquemque compellat, in haec verba : Vide ne paveas hominem, ad lapsum et deictum tuum, neve tradas Filium Dei in manus indignorum. Ne revereare quemquam gloriosum terrae in hora illa, et ut paucis comprehendam, qubs sacri canones excludant, ne illos fac participes. Insuper et Joannem aurea fundentem flumina divina dona administrantem affatum constat : Si enim consilii nescitia cujuspiam, hujus mensae eum participem fieri permiseritis, sanguis ejus de manibus vestris
 1 I Cor. xi. 2 Ibid.
 
 
@@ -129,7 +101,7 @@ Primum (18) quidem hominem illum ab interitu et corruptione initio liberum, post
 
 
 [663] {#pg.158.663}
-663 MICHAELIS GLYCE 664 nodus quæ dicta sunt confirmat; cujus illa verba ca- Α σα κατὰ λέξιν· ο Ε' τις λέγει τὸν 'Αδάμ θνητὸν none centesimo nono leguntur : Si quis dicit Adamum mortalem a Deo formatum, et non post peccatum corruptioni factum obnoxium, anathema esto. Sic etiam, vir sanctissime, quotquot Adamum medium inter immortalitatem et mortalitatem constituunt, procul a vera ratione discedunt. πλασθῆναι παρὰ Θεοῦ, καὶ μὴ μετὰ τὴν ἁμαρτ τίαν ἐλθεῖν εἰς φθορὰν, ἥτω ἀνάθεμα. » Οὕτω μὲν οὖν, ὁσιώτατε, καὶ ὅσοι τὸν ᾿Αδὰμ μέσον ἀθανασίας εἶναι καὶ θνητότητος λέγουσι, πόῤῥω που πίπτουσι τοῦ ὀρθοῦ λογισμού. Καὶ διστάζειν ἐπὶ τούτοις οὐ δέον σοι. Εἰ μὲν γὰρ ὅτε παρήαγγε τὸν ἄνθρωπον ὁ Θεὸς, τότε πρὸς αὐτὸν ἔλεγεν· Η δ' ἂν ἡμέρᾳ φάγητε ἀπὸ τοῦ φυτοῦ, θανάτῳ ἀποθανεῖσθε· εἶχον ἄν τι καὶ λέγειν οἱ θνητὸν ὁμοῦ καὶ ἀποθάνατον ἀρχῆθεν αὐτὸν εἶναι δοξάζοντες· ἐπεὶ δὲ πολλῷ μετὰ τὴν αὐτοῦ παραγωγὴν ὕστερον ἐδίδοτο τὰ τῆς ἐντολῆς, ἀφ᾿ ἧς ἄρα καὶ χώραν ὁ θάνατος ἐλάμβανε καθ' ἡμῶν, Ἐὰν · Quapropter tibi dubitandum non est. Etenim si Deus, cum preduceret hominem, tunc illi dixisset : Quo die comederitis de arbore, morte moriemini, attulissent isti aliquid, qui principio mortalem eum simul et immortalem fuisse opinantur. Quia vero multo post ejus creationem mandatum dedit, unde et mors occasionem contra nos nacta est, (ait enim: Si comederitis, morte moriemini), curiosius indagare primi hominis conditionem prorsus non decebat eos β γὰρ φάγητε, φησί, θανάτῳ ἀποθανεῖσθε, πολυ- qui sacram Scripturam interim legunt et perscrutantur, cum hine perfecte scirent quali natura esset conditus qui secundum imaginem Dei scilicet factus esset. Patet enim, Deum manuum suarum figmentum honorare volentem, a primordiis statim atque ab ipso principio illud incorruptionis munere.condecorasse. Atque huic universus sanctorum chorus astipulatur; nec tu fidem dictis non adhibe. Quoniam namque Deus hominem omnium terreno. rum principem constituere voluit ob id (ut auream orationem ſundens Joannes inquit) animæ essentiam illi largitus est, hinc ipsum etiam jugiter immortalem esse volens. Nam si hoc non fuisset, si animum mentis compotem a Deo Adamus non accepisset, nihil (22) erat futurus, juxta divinissinium Joannem : utpote formatus de pulvere, unde nimirum bestiæ quoque procreatæ sunt. Intellige igitur, o sacrum caput, ex multa bonitate Dei talibus munerantis, incorruptionem tunc Adamo, quem primum finxit, impertitam esse, et gratiam statim in ipso perfectam simul et omnibus numeris consummatam penitus fuisse. Alioqui non ille sacer paradisus (23) ad habitandum contigis- Carthaginiensi plenaria, ut eam vocat Augustinus, et quam diximus anno 418 coactam, ascribendos esse; et canonem illum, ques modo retulimus, et concilio Milevitano na multis, et a Gratiano in primis Dist. iv, De Consecrat., Aribuitur, esse hujus concilii Carthaginiensis; et id notant Labbeus et Cossartius, et pluribus probat Paschasius Quesnellius Dissert. Iii addita tom. 11 Operum D. Leonis. Et quidem in codice canonum Ecclesiæ Africanæ, quem Christophorus Justellus primum edidit, ac deinde alii eruditi viri, et præcipue Phil. Labbeus laudatus Græce ac Latine (Græce enim conversus fuerat a Græcis) suæ collectioni Conciliorum inseruit, laudatus canon sub numero 109 concilio plenario Carthaginiensi vindicatur, et est idem canon qui a Glyca citatur. Sed de hoc præter scriptores modo citatos consulatur etiam Van Espen Tract. historico-canonico, part. us, cap. 5, § 3. ldem jam definiverat contra eumdem Pelagium synodus Palæstina, ut docet Augustinus lib. De gestis Pelagii, cap. 3. Idem etiam sanxit synodus Tridentina sess. v, Can. 1. πραγμονεῖν ὅλως οὐκ ἔπρεπε περὶ τοῦ πρώτου αν θρώπου τοὺς ἐρευνητικῶς τέως επερχομένους τὴν ἁγίαν Γραφήν ἀκριβῶς εἰδότας ἐντεῦθεν ὁποῖος ἐπλάσθη τὸ κατὰ φύσιν ὁ κατ' εἰκόνα δηλαδή γεγεν νημένος Θεοῦ. Πρόδηλον γὰρ, ὅτι τιμῆσαι βουλόμε νος ὁ Θεὸς τῶν ἰδίων χειρῶν τὸ πλαστούργημα ἐπ προοιμίων αὐτίκα καὶ ἐξ αὐτῆς ἀρχῆς τῇ ἀφθαρσία τετίμηκε. Καὶ βεβαιοῖ τὸν λόγον ὁ τῶν ἁγίων ἅπας χορός· ἀλλὰ μὴ ἀπίστει τοῖς λεγομένοις. Επειδή καὶ γὰρ ὁ Θεὸς ἠβουλήθη πάντων τῶν ἐπιγείων ἄρ χοντα καταστῆσαι τὸν ἄνθρωπον, τούτου χάριν, ὡς ὁ χρυσοῤῥήμων Ἰωάννης φησί, τὴν τῆς ψυχῆς οὐσ σίαν αὐτῷ ἐχαρίσατο· βουλόμενος ἐντεῦθεν αὐτὸν εἶναι καὶ ἀθάνατον ἐς τὸ διηνεκές. Καὶ γὰρ εἰ μὴ C τοῦτο ἦν, εἰ μὴ ψυχὴν ἐδέξατο παρὰ Θεοῦ νοερὰν ὁ Αδάμ, οὐδέν τι ἔμελλεν εἶναι κατά γε τὸν θειότατον Ιωάννην, ἅτε δὴ πλασθεὶς ἀπὸ χούς, ὅθεν ἄρα καὶ τὰ ἄλογα ζώα παρήχθησαν. D Επίγνωθι οὖν, ὦ ἱερὰ κεφαλή, ὅτι διὰ πολλὴν ἀγαθότητα τοῦ τὰ τοιαῦτα δωρουμένου Θεοῦ ἡ ἀφθαρσία ἐδίδοτο τηνικαῦτα πλαττομένῳ τῷ πρώτη Αδάμ, καὶ ἦν ἡ χάρις εὐθέως ἐν αὐτῷ τελεία τε ἅμα καὶ ἀπηρτισμένη παντάπασι. Καὶ γὰρ εἰ μὴ τοῦτο ἦν, οὐκ ἂν ὁ θεῖος αὐτῷ παράδεισος ἐδίδοτα Gigni De nihilo nihil, in nihilum nil posse reverti. Non nihil igitur erat futurus, sed in ea, quibus constabat, principia resolvendus. Adamum post 40 dies paradisum esse ingressum, Evam vero post 80, ut refert Glycas ut par. Annal. Multum discrepant inter se divini interpretes dum quid nomine paradisi intelligatur, expedire volunt. Audiatur Augustinus lib. vin De Genesi ad litteram, cap. 1 : Non ignoro de paradiso multos multa dixiss se. Tres tamen de hac re quasi generales sunt sententiæ : una eorum qui tantummodo corporaliter paradisum intelligi volunt; alia eorum qui spiritualiter tantum; tertia eorum qui utroque modo paradisum accipiunt, alias corporaliter, alias autem spiri. tualiter. Breviter ergo ut dicam, tertiam mihi fateor placere sententiam. In hac se esse opinione Augustinus fatetur etiam lib. De Genesi contra Manichæos, et lib. xui le civil. Dei, cap. 21. In eadem quoque fuere Ambrosius lib. De paradiso et Hieronymus epistola 61, ad Pammachium, et Comment. ad cap. 10 Danielis, et Ds ocis Hebrai-
+nodus quæ dicta sunt confirmat; cujus illa verba ca- Α σα κατὰ λέξιν· ο Ε' τις λέγει τὸν 'Αδάμ θνητὸν none centesimo nono leguntur : Si quis dicit Adamum mortalem a Deo formatum, et non post peccatum corruptioni factum obnoxium, anathema esto. Sic etiam, vir sanctissime, quotquot Adamum medium inter immortalitatem et mortalitatem constituunt, procul a vera ratione discedunt. πλασθῆναι παρὰ Θεοῦ, καὶ μὴ μετὰ τὴν ἁμαρτ τίαν ἐλθεῖν εἰς φθορὰν, ἥτω ἀνάθεμα. » Οὕτω μὲν οὖν, ὁσιώτατε, καὶ ὅσοι τὸν ᾿Αδὰμ μέσον ἀθανασίας εἶναι καὶ θνητότητος λέγουσι, πόῤῥω που πίπτουσι τοῦ ὀρθοῦ λογισμού. Καὶ διστάζειν ἐπὶ τούτοις οὐ δέον σοι. Εἰ μὲν γὰρ ὅτε παρήαγγε τὸν ἄνθρωπον ὁ Θεὸς, τότε πρὸς αὐτὸν ἔλεγεν· Η δ' ἂν ἡμέρᾳ φάγητε ἀπὸ τοῦ φυτοῦ, θανάτῳ ἀποθανεῖσθε· εἶχον ἄν τι καὶ λέγειν οἱ θνητὸν ὁμοῦ καὶ ἀποθάνατον ἀρχῆθεν αὐτὸν εἶναι δοξάζοντες· ἐπεὶ δὲ πολλῷ μετὰ τὴν αὐτοῦ παραγωγὴν ὕστερον ἐδίδοτο τὰ τῆς ἐντολῆς, ἀφ᾿ ἧς ἄρα καὶ χώραν ὁ θάνατος ἐλάμβανε καθ' ἡμῶν, Ἐὰν · Quapropter tibi dubitandum non est. Etenim si Deus, cum preduceret hominem, tunc illi dixisset : Quo die comederitis de arbore, morte moriemini, attulissent isti aliquid, qui principio mortalem eum simul et immortalem fuisse opinantur. Quia vero multo post ejus creationem mandatum dedit, unde et mors occasionem contra nos nacta est, (ait enim: Si comederitis, morte moriemini), curiosius indagare primi hominis conditionem prorsus non decebat eos β γὰρ φάγητε, φησί, θανάτῳ ἀποθανεῖσθε, πολυ- qui sacram Scripturam interim legunt et perscrutantur, cum hine perfecte scirent quali natura esset conditus qui secundum imaginem Dei scilicet factus esset. Patet enim, Deum manuum suarum figmentum honorare volentem, a primordiis statim atque ab ipso principio illud incorruptionis munere.condecorasse. Atque huic universus sanctorum chorus astipulatur; nec tu fidem dictis non adhibe. Quoniam namque Deus hominem omnium terreno. rum principem constituere voluit ob id (ut auream orationem ſundens Joannes inquit) animæ essentiam illi largitus est, hinc ipsum etiam jugiter immortalem esse volens. Nam si hoc non fuisset, si animum mentis compotem a Deo Adamus non accepisset, nihil (22) erat futurus, juxta divinissinium Joannem : utpote formatus de pulvere, unde nimirum bestiæ quoque procreatæ sunt. Intellige igitur, o sacrum caput, ex multa bonitate Dei talibus munerantis, incorruptionem tunc Adamo, quem primum finxit, impertitam esse, et gratiam statim in ipso perfectam simul et omnibus numeris consummatam penitus fuisse. Alioqui non ille sacer paradisus (23) ad habitandum contigis- Carthaginiensi plenaria, ut eam vocat Augustinus, et quam diximus anno 418 coactam, ascribendos esse; et canonem illum, ques modo retulimus, et concilio Milevitano na multis, et a Gratiano in primis Dist. iv, De Consecrat., Aribuitur, esse hujus concilii Carthaginiensis; et id notant Labbeus et Cossartius, et pluribus probat Paschasius Quesnellius Dissert. Iii addita tom. 11 Operum D. Leonis. Et quidem in codice canonum Ecclesiæ Africanæ, quem Christophorus Justellus primum edidit, ac deinde alii eruditi viri, et præcipue Phil. Labbeus laudatus Græce ac Latine (Græce enim conversus fuerat a Græcis) suæ collectioni Conciliorum inseruit, laudatus canon sub numero 109 concilio plenario Carthaginiensi vindicatur, et est idem canon qui a Glyca citatur. Sed de hoc præter scriptores modo citatos consulatur etiam Van Espen Tract. historico-canonico, part. us, cap. 5, § 3. ldem jam definiverat contra eumdem Pelagium synodus Palæstina, ut docet Augustinus lib. De gestis Pelagii, cap. 3. Idem etiam sanxit synodus Tridentina sess. v, Can. 1. πραγμονεῖν ὅλως οὐκ ἔπρεπε περὶ τοῦ πρώτου αν θρώπου τοὺς ἐρευνητικῶς τέως επερχομένους τὴν ἁγίαν Γραφήν ἀκριβῶς εἰδότας ἐντεῦθεν ὁποῖος ἐπλάσθη τὸ κατὰ φύσιν ὁ κατ' εἰκόνα δηλαδή γεγεν νημένος Θεοῦ. Πρόδηλον γὰρ, ὅτι τιμῆσαι βουλόμε νος ὁ Θεὸς τῶν ἰδίων χειρῶν τὸ πλαστούργημα ἐπ προοιμίων αὐτίκα καὶ ἐξ αὐτῆς ἀρχῆς τῇ ἀφθαρσία τετίμηκε. Καὶ βεβαιοῖ τὸν λόγον ὁ τῶν ἁγίων ἅπας χορός· ἀλλὰ μὴ ἀπίστει τοῖς λεγομένοις. Επειδή καὶ γὰρ ὁ Θεὸς ἠβουλήθη πάντων τῶν ἐπιγείων ἄρ χοντα καταστῆσαι τὸν ἄνθρωπον, τούτου χάριν, ὡς ὁ χρυσοῤῥήμων Ἰωάννης φησί, τὴν τῆς ψυχῆς οὐσ σίαν αὐτῷ ἐχαρίσατο· βουλόμενος ἐντεῦθεν αὐτὸν εἶναι καὶ ἀθάνατον ἐς τὸ διηνεκές. Καὶ γὰρ εἰ μὴ C τοῦτο ἦν, εἰ μὴ ψυχὴν ἐδέξατο παρὰ Θεοῦ νοερὰν ὁ Αδάμ, οὐδέν τι ἔμελλεν εἶναι κατά γε τὸν θειότατον Ιωάννην, ἅτε δὴ πλασθεὶς ἀπὸ χούς, ὅθεν ἄρα καὶ τὰ ἄλογα ζώα παρήχθησαν. D Επίγνωθι οὖν, ὦ ἱερὰ κεφαλή, ὅτι διὰ πολλὴν ἀγαθότητα τοῦ τὰ τοιαῦτα δωρουμένου Θεοῦ ἡ ἀφθαρσία ἐδίδοτο τηνικαῦτα πλαττομένῳ τῷ πρώτη Αδάμ, καὶ ἦν ἡ χάρις εὐθέως ἐν αὐτῷ τελεία τε ἅμα καὶ ἀπηρτισμένη παντάπασι. Καὶ γὰρ εἰ μὴ τοῦτο ἦν, οὐκ ἂν ὁ θεῖος αὐτῷ παράδεισος ἐδίδοτα Gigni De nihilo nihil, in nihilum nil posse reverti. Non nihil igitur erat futurus, sed in ea, quibus constabat, principia resolvendus. Adamum post 40 dies paradisum esse ingressum, Evam vero post 80, ut refert Glycas ut par. Annal. Multum discrepant inter se divini interpretes dum quid nomine paradisi intelligatur, expedire volunt. Audiatur Augustinus lib. vin De Genesi ad litteram, cap. 1 : Non ignoro de paradiso multos multa dixiss se. Tres tamen de hac re quasi generales sunt sententiæ : una eorum qui tantummodo corporaliter paradisum intelligi volunt; alia eorum qui spiritualiter tantum; tertia eorum qui utroque modo paradisum accipiunt, alias corporaliter, alias autem spiri. tualiter. Breviter ergo ut dicam, tertiam mihi fateor placere sententiam. In hac se esse opinione Augustinus fatetur etiam lib. De Genesi contra Manichæos, et lib. xui le civil. Dei, cap. 21. In eadem quoque fuere Ambrosius lib. De paradiso et Hieronymus epistola 61, ad Pammachium, et Comment. ad cap. 10 Danielis, et Ds ocis Hebrai-
 
 
 [665] {#pg.158.665}
@@ -138,8 +110,7 @@ Primum (18) quidem hominem illum ab interitu et corruptione initio liberum, post
 cis, ut de Methodio, Chrysostomo, Epiphanio, Theodoretο, Beda, nihil dicam. Cæterum Philo Judæus et Origenes memoratam secundo loco sententiam amplexi sunt, quibus licet alibi paulo iniquior Hieronymus, tamen in libro De locis Hebraicis ita scribit: Euphrates fluvius Mesopotamiæ in paradiso oriens. Porro Salustius, auctor certissimus, asserit tam Tigris quam Euphratis in Armenia fontes demonstrari. Ex quo animadvertamus, aliter de paradiso et fluminibus ejus intelligendum. Hinc inventus est qui nostra etiam ætate hanc opinionem temere defendere ausus sit. Sed quoniam apocryphi libri deliramenta quædam superius adduximus, et aliud polymatheias gratia subdere non pigeat Judæorum somnium, paradisum videlicet, ante cœlum et terram a Deo conditum fuisse, ut lib. iv Esdræ cap. 5 legitur. De quo tamen hæc habentur apud eruditissimum Hieronymum in Quæstionibus Hebraicis: Ex quo manifestissime comprobatur, quod priusquam cœlum et terram Deus faceret, paradisum ante condiderat, sicut et legitur in Hebræo: Plantaverat autem Deus paradisum in Eden a principio. Vide quæ de paradiso inferius ex D. Augustino pariter adnotantur.
 non ei honoris ergo in omnia terrena imperium datum esset: non illi tunc amplitudo, secundum imaginem æternitatis Dei collata fuisset. Verum hæc quidem a principio ipso ex gratia Adamo a Deo concessa sunt, ut diximus. Divina autem vox illa, ne comederet de ligno scientiæ ne morte moreretur, molto post creationem istam ei legem imposuit, ut supra meminimus. Imposuit autem iis de causis, quas novit ille, qui novit omnia, etiam antequam fiant. Quamobrem sine illis: noli tu quoque sermone imperitorum simul auferri. Creavit enim Deus hominem in incorruptione, hoc est illico incorruptibilem ipsum produxit. Atque idcirco a ratione alienum dubitare. Si enim Deus, ut jam significavimus, primum hominem secundum imaginem æternitatis suæ ab initio condidit, quid, quæso, dicere attinet, qualem secundum imaginem æternitatis suæ illum tunc condidit? quæ quidem ab omni corruptione extranea est, ut oratio paulo infra sanctitati tuæ luculentissime demonstrabit. Ne itaque mireris, quandoquidem et divinum Anastasium (24) Sinaitam habes, cujus in oratione De resurrectione hæc sunt ad verbum: Et fecit Deus hominem, ad imaginem suam fecit illum. Prima est hæc fictio, simplex, omni jugo soluta, incorruptibilis.
 si ergo prima creatio corruptione vacabat, ut divinus vir de primo homine disserens dixit, quid requirimus amplius? incorruptibilem enim illum jam tum Deus produxit, ut jam docuimus: quin et immortalitate cohonestavit. Nec mea isthæc verba sunt: sanctissimus Andreas Cretensis sermone De defunctis ita locutus reperitur: Ficto ab se homini Deus rationis, et intelligentiæ, et immortalitatis, et immunitatis ab interitu, ornamenta contulit. Jam si Deus homini immortalitatis ornamenta præbuit, ut divinus hic vir affirmavit, unde postea disputatores illi, aut quali tandem magistro usi, mortalitatem immortalitati admiscuerint, idque priusquam
-(23*) Noster Glycas sentire videtur hominis cum Deo similitudinem in ejus quoque immortalitate consistere: et corpus etiam, quatenus corruptionis expers permansit, aliqualem Dei imaginem retulisse, quod quidem recte dici potest, nec ideo in Anthropophitarum errores prolabi periclitamur. Nam nec magnus Augustinus De diversis quæstionibus octoginta tribus, quæst. II, divinam quamdam imaginem in humano corpore considerari aliquo modo posse inficiatur. Ejus verba sunt: Non modo qua est in quantum est, utique bonum est (scilicet hominis corpus), sed etiam quia tale est, ut ad contemplandum cœlum sit aptius, magis in hoc ad imaginem et similitudinem Dei, quam cetera corpora animalium, factum jure videri potest.
-(24) Anastasius Sinaita, patriarcha Antiochenus, qui quinque orationes dogmaticas scripsit, inter quas et illa De resurrectione Christi reperitur, videtur fuisse junior Anastasius, qui sub initium sæculi xi floruit, ut constare potest consulenti Cas. Oudinum De scriptoribus ecclesiasticis.
+(23*) Noster Glycas sentire videtur hominis cum Deo similitudinem in ejus quoque immortalitate consistere: et corpus etiam, quatenus corruptionis expers permansit, aliqualem Dei imaginem retulisse, quod quidem recte dici potest, nec ideo in Anthropophitarum errores prolabi periclitamur. Nam nec magnus Augustinus De diversis quæstionibus octoginta tribus, quæst. II, divinam quamdam imaginem in humano corpore considerari aliquo modo posse inficiatur. Ejus verba sunt: Non modo qua est in quantum est, utique bonum est (scilicet hominis corpus), sed etiam quia tale est, ut ad contemplandum cœlum sit aptius, magis in hoc ad imaginem et similitudinem Dei, quam cetera corpora animalium, factum jure videri potest. (24) Anastasius Sinaita, patriarcha Antiochenus, qui quinque orationes dogmaticas scripsit, inter quas et illa De resurrectione Christi reperitur, videtur fuisse junior Anastasius, qui sub initium sæculi xi floruit, ut constare potest consulenti Cas. Oudinum De scriptoribus ecclesiasticis.
 
 
 [668] {#pg.158.668}
@@ -152,111 +123,10 @@ Ergo primus homo, vir sanctissime, corruptionis et interitus expers a Deo creatu
 
 
 [672] {#pg.158.672}
-Ψυχῇ δισχυρίζονται, καὶ εὐ παντάπασι τὸν Ἀδὰμ
-ἀθάνατον ἀποφαίνονται, κατὰ τὸ δοθὲν αὐτῷ πρὸ
-τῆς ἁμαρτίας ἀξίωμα; Δότωσαν ἐπὶ τούτοις ἀπόκρισιν. Ἀλλ' οὐκ ἔχειν ἄν τι καὶ λέγειν. Ἐκεῖνοι
-γὰρ, ὡς ὁρᾷς, οὐ μέσον αὐτῶν εἶναι δισχυρίζονται
-μόνον, ἀλλὰ καὶ πάθη φυσικὰ προσάπτειν οὐ παραιτοῦνται τῷ πρὸ τῆς ἁμαρτίας ἀφθάρτῳ καὶ ἀναλέθρῳ καὶ ἀπαθεῖ. Καὶ ταῦτα χωρὶς ἀποδείξεως, ὡς
-εἴρηται, γραφικῆς. Ἀλλὰ μὴ δέδιθι τούτου ἕνεκεν.
-Ὅτι μὲν γὰρ τοιαύτης ὑπῆρχε φύσεως ὁ ἄνθρωπος
-ἀπ' ἀρχῆς, ἀφθάρτου δηλαδὴ καὶ ἀπαθοῦς, καὶ ὅτι
-καθ' οἷον δή τινα τρόπον ἐκεῖνος οὐκ ἔπασχε φθορᾶς
-ἁπάσης ὑπέρτερος ὤν, ἔδειξεν μὲν ὁ τὴν γλῶτταν
-χρυσοῦς ἦν τῇ εἰς τὴν Ἑξάημερον ἑπτακαιδεκάτῃ
-αὐτοῦ ὁμιλίᾳ λέγων, ὅτι τοιαύτην ἀπάθειαν εἶχε πρὸ
-τῆς ἁμαρτίας ὁ ἄνθρωπος ὁποίαν ἔχουσι καὶ ἀγγελοι· καὶ ἔτι δόξης μέτοχος ἀφάτου· ἔδειξε δὲ πολλῷ
-πλέον ἐν τῷ βιβλίῳ Τῶν ἀνδριάντων σαφέστερον,
-ἅτε δὴ τὴν περὶ τούτου λόγον ποιούμενος. Ἐπειδὴ
-γὰρ τὸ σῶμα τοῦτο τὸ φθαρτὸν διασύροντες ἐπὶ τὸ
-σοῦτον ἦσάν τινες· ὥστε καὶ ἀνάξιον αὐτὸν τῆς τοῦ
-Θεοῦ δημιουργίας ἀποκαλεῖν· ἔλεγον γὰρ ὡς εἴγε
-πλάσμα τῶν θείων ὑπῆρχε χειρῶν, οὐκ ἂν οὕτω
-μυρίοις ὑπέκειτο πάθεσι· τοιοῖσδε πρὸς αὐτοὺς ἐκεῖνος λόγοις ἐχρήσατο· Μή μοι τὸν ἄνθρωπον τουτονὶ λέγέτω τις πρὸς τὸν κεκρουκότα, τὸν καταδικασθέντα, τὸν ἠτιμωμένον. Ἀλλ' εἰ βούλεσθε
-μαθεῖν ὁποῖον ἐξ ἀρχῆς ἔπλασε τὸ σῶμα ἡμῶν ὁ
-Θεός, ἐπὶ τὴν παράδεισον ἔλθωμεν, καὶ τὸν ἐξ
-ἀρχῆς γενόμενον ἄνθρωπον ἴδωμεν. Οὐ γὰρ οὗτως τὸ σῶμα ἐκεῖνο φθαρτὸν καὶ ἐπίκαιρον ἦν,
-ἀλλὰ καθάπερ τις χρυσοῦς ἀνδριὰς ἀπὸ χωνευτηρίου προελθὼν καὶ λαμπρὸς ἀποστίλβων οὕτω
-πάσης φθορᾶς τὸ σῶμα ἐκεῖνο ἀπήλλακτο· καὶ
-οὔτε πόνος ἠνώχλει οὔτε ἱδρὼς ἐλυμαίνετο, οὐ
-φροντίδες ἐπεβούλευον, οὐκ ἀθυμίαι ἐπολιόρκουν·
-οὐ ρύπος, οὐ δάκρυον, οὐδ' ἄλλο τι τῶν τοιούτων
-ἐλύπει παθῶν· ἀλλ' ἐπειδὴ πρὸς τὸν εὐεργέτην
-ἐξύβρισε, Θεός τε γενέσθαι ἤλπισε, καὶ μείζω τῆς
-οἰκείας ἀξίως ἔλαβεν ἔννοιαν· τότε δὴ τότε σωφρονίζων αὐτὸν ὁ Θεὸς φθαρτὸν ἐποίησε καὶ θνητόν· καὶ ταῖς πολλαῖς ταύταις ἀνάγκαις κατέδησε.
-Ταῦτα μὲν οὖν ὁ θειότατος Ἰωάννης. Ἐφ' ᾧ καὶ ἄφθαρτον ἐκεῖνο τὸ σῶμα δικαίως ὁ λόγος ἐκάλεσε. Τὸ
-γὰρ οἷ δή τινι φθορᾷ μὴ ὑποκείμενον ἄφθαρτον πῶς
-ἄρα καὶ τίνα τρόπον ἔπασχε, τοῦτο μαθεῖν ἀξιοῦμεν. Ἡμεῖς γὰρ ἀφ' ἑαυτῶν ἐννῆσαι πῶς ὑπέ-
-siones quibus natura vel absolvitur potius vel refi-
-citur, ut docet Thomas 1, 4, Q xcii, art. II. Hinc
-magnus Augustinus lib. xiv De civ. Dei, cap. 10, de
-protoplastis scribit: Quam igitur felices erant, et
-nullis agitabantur perturbationibus animorum, nullis
-corporum labebantur incommodis, tam felix universa
-so ietas esset humana, si nec illi malum quod etiam
-in posteros trajiceret, nec quisquam ex eorum stirpe
-iniquitatem committeret, quæ damnationem reciperet.
-Non discrepat Chrysostomus, ho il. 16 et 17 in Gen.
-(55) Legendum, ut videtur, sexta decima, in qua
-homilia ejusmodi habentur.
-(54) Ut apud Tertullianum De resurrect. carnis
-hæretici quidam.
-litalem fuisse toto pectore contendunt, et non om-
-nimodis immortalem secundum dignitatem ei ante
-precatam impertitam pronuntiant? Ad hæc re-
-spondeant velim. Atqui nihil afferre queant. Neque,
-ut nosti, tantummodo mediam ipsum inter hæc duo
-extrema naturam habuisse affirmant: sed insuper
-etiam (52) perpessiones naturales affingere eidem
-non pertimescunt, qui ante peccatum a corruptione
-interituque liber, nec pati poterat. Nec sententiam e
-Scripturis probant, ut diximus. Sed tu ne timueris.
-Tali namque natura fuisse homines ab initio, in-
-corruptibili puta et impassibili, et nullo modo pas-
-sum, ab omni corruptione remotum, Lingua au-
-rens, homilia (53) decima septima in Hexaemeron,
-id docuit, ubi ait, hominem ante peccatum adeo
-segregatum et liberum a perpessionibus fuisse, ut
-sunt angeli, gloria perfruentem ineffabili. Et longe
-fusius in libro De statuis, ubi hæc de re dilucidus
-verba facit, Cum enim corpus hoc corruptibile (54)
-tantopere quidam calumniarentur, ut etiam divina
-fabricatione indignum dictitarent (aiebant enim, si
-plasma divinarum manuum esset, non ita innume-
-ris malis subjiceretur), sic eos est aggressus: Ne
-quis mihi hominem hunc dicat qui offendit, qui dam-
-natus est, qui ignominia affectus. Sed si noscere
-quæritis, quale a principio corpus nostrum finxerit
-Deus, paradisum ingrediamur, et ab initio hominem
-conditum inspiciamus. Non enim, ut nunc, corpus
-illud corruptibile et fluxum erat; sed tanquam au-
-rea quædam statua, recens e conflutorio educta, et
-clare fulgens, ita omni corruptione vacabat: non
-labor molestabat, non sudor labefactabat, non solli-
-citudines incumbebant, non tristitiæ obsidebant, non
-sordes, non lacrymæ, non aliud quidpiam malorum
-similium. Verum postquam in benefactorem se con-
-tumeliose gessit, et Deum fieri se posse speravit, ex-
-celentioraque quam pro dignitate sua meditatus est,
-tunc nimirum, tunc sapiens Deus adhibita illi corre-
-tione, corruptibilem mortalemque fecit, et his iam
-multis necessitatibus alligavit. Hactenus Joannes
-ille divinissimus. Ergo incorruptibile illud corpus
-jure vocavit. Quod enim quasi corruptioni cuidam
-expositum non est, pro certo incorruptibile est.
-Quod si incorruptibile, quomodo, obsecro, et qua
-at one patiebatur? Discere ist huc cupimus. Nos
-iam per nosmet cogitando consequi non possu-
-mus, quo pacto corpus ab omni corruptione alie-
-secundum naturam corporis terreni immortalis fuit
-quodammodo, secundum aliquid, quia potuit non
-mori, et mortalis quodammodo, quia potuit
-mori. In illo namque primo statu habuit posse
-mori, et posse non mori. Ideo de eo dicit
-Augustinus lib. xiv De Civit. Dei, cap. 23: Non im-
-mortalitate illa absoluta atque indissolubili, sed li-
-gno vitæ a mortis necessitate prohibebatur. Micari
-igitur subit, quod Glycas hæc tam manifesta im-
-pugnare non vereatur. Vide paulo uterius.
+Ψυχῇ δισχυρίζονται, καὶ εὐ παντάπασι τὸν Ἀδὰμ ἀθάνατον ἀποφαίνονται, κατὰ τὸ δοθὲν αὐτῷ πρὸ τῆς ἁμαρτίας ἀξίωμα; Δότωσαν ἐπὶ τούτοις ἀπόκρισιν. Ἀλλ' οὐκ ἔχειν ἄν τι καὶ λέγειν. Ἐκεῖνοι γὰρ, ὡς ὁρᾷς, οὐ μέσον αὐτῶν εἶναι δισχυρίζονται μόνον, ἀλλὰ καὶ πάθη φυσικὰ προσάπτειν οὐ παραιτοῦνται τῷ πρὸ τῆς ἁμαρτίας ἀφθάρτῳ καὶ ἀναλέθρῳ καὶ ἀπαθεῖ. Καὶ ταῦτα χωρὶς ἀποδείξεως, ὡς εἴρηται, γραφικῆς. Ἀλλὰ μὴ δέδιθι τούτου ἕνεκεν. Ὅτι μὲν γὰρ τοιαύτης ὑπῆρχε φύσεως ὁ ἄνθρωπος ἀπ' ἀρχῆς, ἀφθάρτου δηλαδὴ καὶ ἀπαθοῦς, καὶ ὅτι καθ' οἷον δή τινα τρόπον ἐκεῖνος οὐκ ἔπασχε φθορᾶς ἁπάσης ὑπέρτερος ὤν, ἔδειξεν μὲν ὁ τὴν γλῶτταν χρυσοῦς ἦν τῇ εἰς τὴν Ἑξάημερον ἑπτακαιδεκάτῃ αὐτοῦ ὁμιλίᾳ λέγων, ὅτι τοιαύτην ἀπάθειαν εἶχε πρὸ τῆς ἁμαρτίας ὁ ἄνθρωπος ὁποίαν ἔχουσι καὶ ἀγγελοι· καὶ ἔτι δόξης μέτοχος ἀφάτου· ἔδειξε δὲ πολλῷ πλέον ἐν τῷ βιβλίῳ Τῶν ἀνδριάντων σαφέστερον, ἅτε δὴ τὴν περὶ τούτου λόγον ποιούμενος. Ἐπειδὴ γὰρ τὸ σῶμα τοῦτο τὸ φθαρτὸν διασύροντες ἐπὶ τὸ σοῦτον ἦσάν τινες· ὥστε καὶ ἀνάξιον αὐτὸν τῆς τοῦ Θεοῦ δημιουργίας ἀποκαλεῖν· ἔλεγον γὰρ ὡς εἴγε πλάσμα τῶν θείων ὑπῆρχε χειρῶν, οὐκ ἂν οὕτω μυρίοις ὑπέκειτο πάθεσι· τοιοῖσδε πρὸς αὐτοὺς ἐκεῖνος λόγοις ἐχρήσατο· Μή μοι τὸν ἄνθρωπον τουτονὶ λέγέτω τις πρὸς τὸν κεκρουκότα, τὸν καταδικασθέντα, τὸν ἠτιμωμένον. Ἀλλ' εἰ βούλεσθε μαθεῖν ὁποῖον ἐξ ἀρχῆς ἔπλασε τὸ σῶμα ἡμῶν ὁ Θεός, ἐπὶ τὴν παράδεισον ἔλθωμεν, καὶ τὸν ἐξ ἀρχῆς γενόμενον ἄνθρωπον ἴδωμεν. Οὐ γὰρ οὗτως τὸ σῶμα ἐκεῖνο φθαρτὸν καὶ ἐπίκαιρον ἦν, ἀλλὰ καθάπερ τις χρυσοῦς ἀνδριὰς ἀπὸ χωνευτηρίου προελθὼν καὶ λαμπρὸς ἀποστίλβων οὕτω πάσης φθορᾶς τὸ σῶμα ἐκεῖνο ἀπήλλακτο· καὶ οὔτε πόνος ἠνώχλει οὔτε ἱδρὼς ἐλυμαίνετο, οὐ φροντίδες ἐπεβούλευον, οὐκ ἀθυμίαι ἐπολιόρκουν· οὐ ρύπος, οὐ δάκρυον, οὐδ' ἄλλο τι τῶν τοιούτων ἐλύπει παθῶν· ἀλλ' ἐπειδὴ πρὸς τὸν εὐεργέτην ἐξύβρισε, Θεός τε γενέσθαι ἤλπισε, καὶ μείζω τῆς οἰκείας ἀξίως ἔλαβεν ἔννοιαν· τότε δὴ τότε σωφρονίζων αὐτὸν ὁ Θεὸς φθαρτὸν ἐποίησε καὶ θνητόν· καὶ ταῖς πολλαῖς ταύταις ἀνάγκαις κατέδησε. Ταῦτα μὲν οὖν ὁ θειότατος Ἰωάννης. Ἐφ' ᾧ καὶ ἄφθαρτον ἐκεῖνο τὸ σῶμα δικαίως ὁ λόγος ἐκάλεσε. Τὸ γὰρ οἷ δή τινι φθορᾷ μὴ ὑποκείμενον ἄφθαρτον πῶς ἄρα καὶ τίνα τρόπον ἔπασχε, τοῦτο μαθεῖν ἀξιοῦμεν. Ἡμεῖς γὰρ ἀφ' ἑαυτῶν ἐννῆσαι πῶς ὑπέ-
+siones quibus natura vel absolvitur potius vel refi- citur, ut docet Thomas 1, 4, Q xcii, art. II. Hinc magnus Augustinus lib. xiv De civ. Dei, cap. 10, de protoplastis scribit: Quam igitur felices erant, et nullis agitabantur perturbationibus animorum, nullis corporum labebantur incommodis, tam felix universa so ietas esset humana, si nec illi malum quod etiam in posteros trajiceret, nec quisquam ex eorum stirpe iniquitatem committeret, quæ damnationem reciperet. Non discrepat Chrysostomus, ho il. 16 et 17 in Gen. (55) Legendum, ut videtur, sexta decima, in qua homilia ejusmodi habentur. (54) Ut apud Tertullianum De resurrect. carnis hæretici quidam.
+litalem fuisse toto pectore contendunt, et non om- nimodis immortalem secundum dignitatem ei ante precatam impertitam pronuntiant? Ad hæc re- spondeant velim. Atqui nihil afferre queant. Neque, ut nosti, tantummodo mediam ipsum inter hæc duo extrema naturam habuisse affirmant: sed insuper etiam (52) perpessiones naturales affingere eidem non pertimescunt, qui ante peccatum a corruptione interituque liber, nec pati poterat. Nec sententiam e Scripturis probant, ut diximus. Sed tu ne timueris. Tali namque natura fuisse homines ab initio, in- corruptibili puta et impassibili, et nullo modo pas- sum, ab omni corruptione remotum, Lingua au- rens, homilia (53) decima septima in Hexaemeron, id docuit, ubi ait, hominem ante peccatum adeo segregatum et liberum a perpessionibus fuisse, ut sunt angeli, gloria perfruentem ineffabili. Et longe fusius in libro De statuis, ubi hæc de re dilucidus verba facit, Cum enim corpus hoc corruptibile (54) tantopere quidam calumniarentur, ut etiam divina fabricatione indignum dictitarent (aiebant enim, si plasma divinarum manuum esset, non ita innume- ris malis subjiceretur), sic eos est aggressus: Ne quis mihi hominem hunc dicat qui offendit, qui dam- natus est, qui ignominia affectus. Sed si noscere quæritis, quale a principio corpus nostrum finxerit Deus, paradisum ingrediamur, et ab initio hominem conditum inspiciamus. Non enim, ut nunc, corpus illud corruptibile et fluxum erat; sed tanquam au- rea quædam statua, recens e conflutorio educta, et clare fulgens, ita omni corruptione vacabat: non labor molestabat, non sudor labefactabat, non solli- citudines incumbebant, non tristitiæ obsidebant, non sordes, non lacrymæ, non aliud quidpiam malorum similium. Verum postquam in benefactorem se con- tumeliose gessit, et Deum fieri se posse speravit, ex- celentioraque quam pro dignitate sua meditatus est, tunc nimirum, tunc sapiens Deus adhibita illi corre- tione, corruptibilem mortalemque fecit, et his iam multis necessitatibus alligavit. Hactenus Joannes ille divinissimus. Ergo incorruptibile illud corpus jure vocavit. Quod enim quasi corruptioni cuidam expositum non est, pro certo incorruptibile est. Quod si incorruptibile, quomodo, obsecro, et qua at one patiebatur? Discere ist huc cupimus. Nos iam per nosmet cogitando consequi non possu- mus, quo pacto corpus ab omni corruptione alie-
+secundum naturam corporis terreni immortalis fuit quodammodo, secundum aliquid, quia potuit non mori, et mortalis quodammodo, quia potuit mori. In illo namque primo statu habuit posse mori, et posse non mori. Ideo de eo dicit Augustinus lib. xiv De Civit. Dei, cap. 23: Non im- mortalitate illa absoluta atque indissolubili, sed li- gno vitæ a mortis necessitate prohibebatur. Micari igitur subit, quod Glycas hæc tam manifesta im- pugnare non vereatur. Vide paulo uterius.
 
 
 [673] {#pg.158.673}
@@ -531,157 +401,22 @@ non nisi sancti Spiritus infusionem fuisse, nec illam vult homini in animam cess
 
 
 [720] {#pg.158.720}
-cta Scriptura : Vixit vero Adamus ducentis et
-triginta annis (6), et genuit filium juxta formam
-et imaginem suain, hoc est, juxta eam imaginem, et
-Splendorem quem habuit ab initio, et vocavit nomen ejus Sethum, quod dicitur, resurrectio: quoniam vidit renovalam mirabilem illam formain,
-cujus causa ipsum homines qui eo tempore vivebant (7) Deum appellavere. . Hæc eadem igitur prodere videtur etiam divinus ille Macarius
-Ægyptius. Etenim cum de illa gloria quam vultu
-suo Dei contemplator Moses coruscabat, et quam
-nemo poterat fixis oculis intueri, loqueretur, hæc
-duo etiam disseruit, qua scilicet gloria a principio Adamus fuerit insignitus, et quam novissime
-justorum habiturus est chorus. Audi igitur ipsissima divini hujus viri verba, quibus in suis capitulis ita infit: Opinor autem glorificatum Mosis
-vultum formam esse et exemplum Hlius hominis,
-quem Deus suis manibus condidit. » Et iterum:
-Beatus Moses illa divini Spiritus gloria, quæ in
-ejus vultu refulgebat, specimen praebuit, quomodo
-in resurrectione justorum, corpora Sanctorum
-glorificanda sint. » Bellus igitur sermo ferebat resurrectionem esse ad antiquam illam primamque
-vitam regressum. Præter ea vero quæ hactenus
-diximus, aliquid etiam aliud hujusmodi trausiguratus Servator ostendit, gloriam scilicet illam
-quam, cum secundo venerit, manifestabit; super
-quod fidem adhibe theologo Gregorio dicenti :
-• Veniet igitur cum corpore Christus talis qualis
-discipulis apparuit in monte, divinitate carnem
-longo intervallo superante s.
-Bene igitur dicebat insuper Dominus fore ut
-tanquam sol justi refulgeant. Cum enim splendorem ex Dominico corpore procedentem exceperint, ita ii tunc transformabuntur, et palam apparebunt, ut corpus quoddam pellucidum splendore
-solis illustratum. His magnus etiam Paulus concinens dicebat, tunc a Servatore nostrum bumile
-corpus ita transformatum iri, ut suo futurum sit
-corpori glorioso conforme. Quamobrem in his se
-ancipitem traducere baud dignum est. Si enim ab
-ipso initio Adamus, cum videlicet divinis fictus est
-manibus, tantam ex divino amatu claritatem recepit : elucet omnino hominem etiam a mortuis D
-resurrecturum, ejusdem fulgoris gloria, Spiritus
-vocatus est ab illius temporis hominibus Deus. ›
-litteras et appellationes siderum prinos invenisset,
-cœlum translatum, inde micanti vultu,
-cum Domino redi-
-Græcus contextus juxta LXX habet, τριά-
-(7) De Enos id tradit Cyrillus Alexandrinus lib.
-aders. Anthropomorphitas, cap. 17: Ενώς, ὃς διὰ
-πολλὴν ἄγαν δικαιοσύνην ὠνόμασται παρὰ τοῖς τὸ
-Enos qui ol eximiam justitiam
-- Fidunt aulem bi illo Geneseos loco de Enos : Ηλπισε ἐπικαλεῖσθαι τὸ ὄνομα Κυρίου τοῦ Θεοῦ αὐτοῦ.
-Vulgata habet : c iste coepit invocare nomen Domini. Vulgata antiquior : • Captum est invocari nomen Domini, Alii vertunt: Coeptum est
-profanari nomen Dei. Cæterum de ipso Setho Glycas noster parte u Annalium, hæc habet : Ο μέντοι
-Σηθ ἔτη ζήσας ἐννιακόσια δώδεκα τελευτα, Θεό;
-εἶναι διὰ τὴν ἀρετὴν αὐτοῦ νομιζόμενος, καὶ διὰ
-τὸ πρῶτος εὑρηκέναι τὰ Εβραϊκά γράμματα και
-τὰς τῶν ἀστέρων ὀνομασίας. Οὗτος ὁ Σήθ γεννά
-τὸν Ἐνώς, καὶ αὐτὸν διὰ τὴν ἀρετὴν αὐτοῦ νομι
-Hic Sethus cum annos 912 vixisset,
-ζόμενον Θεόν.
-propter virtutem pro Deo habitus, quod Hebraicas
-Procreavit autem Enosum, qui et ipse pro Deo
-virtutis nomine haberi meruit., Cæterum hæc
-quæ de Setho Glycas habet, ex
-apocryphis et ha
-reticorum libris deducta videntur, ex quibus peliit
-etiain vetus chronicon quod narrat, Sethum in
-Moysis post colloquium
-isse.
-instar
+cta Scriptura : Vixit vero Adamus ducentis et triginta annis (6), et genuit filium juxta formam et imaginem suain, hoc est, juxta eam imaginem, et Splendorem quem habuit ab initio, et vocavit nomen ejus Sethum, quod dicitur, resurrectio: quoniam vidit renovalam mirabilem illam formain, cujus causa ipsum homines qui eo tempore vivebant (7) Deum appellavere. . Hæc eadem igitur prodere videtur etiam divinus ille Macarius Ægyptius. Etenim cum de illa gloria quam vultu suo Dei contemplator Moses coruscabat, et quam nemo poterat fixis oculis intueri, loqueretur, hæc duo etiam disseruit, qua scilicet gloria a principio Adamus fuerit insignitus, et quam novissime justorum habiturus est chorus. Audi igitur ipsissima divini hujus viri verba, quibus in suis capitulis ita infit: Opinor autem glorificatum Mosis vultum formam esse et exemplum Hlius hominis, quem Deus suis manibus condidit. » Et iterum: Beatus Moses illa divini Spiritus gloria, quæ in ejus vultu refulgebat, specimen praebuit, quomodo in resurrectione justorum, corpora Sanctorum glorificanda sint. » Bellus igitur sermo ferebat resurrectionem esse ad antiquam illam primamque vitam regressum. Præter ea vero quæ hactenus diximus, aliquid etiam aliud hujusmodi trausiguratus Servator ostendit, gloriam scilicet illam quam, cum secundo venerit, manifestabit; super quod fidem adhibe theologo Gregorio dicenti : • Veniet igitur cum corpore Christus talis qualis discipulis apparuit in monte, divinitate carnem longo intervallo superante s. Bene igitur dicebat insuper Dominus fore ut tanquam sol justi refulgeant. Cum enim splendorem ex Dominico corpore procedentem exceperint, ita ii tunc transformabuntur, et palam apparebunt, ut corpus quoddam pellucidum splendore solis illustratum. His magnus etiam Paulus concinens dicebat, tunc a Servatore nostrum bumile corpus ita transformatum iri, ut suo futurum sit corpori glorioso conforme. Quamobrem in his se ancipitem traducere baud dignum est. Si enim ab ipso initio Adamus, cum videlicet divinis fictus est manibus, tantam ex divino amatu claritatem recepit : elucet omnino hominem etiam a mortuis D resurrecturum, ejusdem fulgoris gloria, Spiritus vocatus est ab illius temporis hominibus Deus. › litteras et appellationes siderum prinos invenisset, cœlum translatum, inde micanti vultu, cum Domino redi- Græcus contextus juxta LXX habet, τριά- (7) De Enos id tradit Cyrillus Alexandrinus lib. aders. Anthropomorphitas, cap. 17: Ενώς, ὃς διὰ πολλὴν ἄγαν δικαιοσύνην ὠνόμασται παρὰ τοῖς τὸ Enos qui ol eximiam justitiam - Fidunt aulem bi illo Geneseos loco de Enos : Ηλπισε ἐπικαλεῖσθαι τὸ ὄνομα Κυρίου τοῦ Θεοῦ αὐτοῦ. Vulgata habet : c iste coepit invocare nomen Domini. Vulgata antiquior : • Captum est invocari nomen Domini, Alii vertunt: Coeptum est profanari nomen Dei. Cæterum de ipso Setho Glycas noster parte u Annalium, hæc habet : Ο μέντοι Σηθ ἔτη ζήσας ἐννιακόσια δώδεκα τελευτα, Θεό; εἶναι διὰ τὴν ἀρετὴν αὐτοῦ νομιζόμενος, καὶ διὰ τὸ πρῶτος εὑρηκέναι τὰ Εβραϊκά γράμματα και τὰς τῶν ἀστέρων ὀνομασίας. Οὗτος ὁ Σήθ γεννά τὸν Ἐνώς, καὶ αὐτὸν διὰ τὴν ἀρετὴν αὐτοῦ νομι Hic Sethus cum annos 912 vixisset, ζόμενον Θεόν. propter virtutem pro Deo habitus, quod Hebraicas Procreavit autem Enosum, qui et ipse pro Deo virtutis nomine haberi meruit., Cæterum hæc quæ de Setho Glycas habet, ex apocryphis et ha reticorum libris deducta videntur, ex quibus peliit etiain vetus chronicon quod narrat, Sethum in Moysis post colloquium isse. instar
 
 
 [721] {#pg.158.721}
-ἂν ἠξιώθη λαμπρότητος διὰ τῆς τοῦ παναγίου Πνεύματος χάριτος. Καὶ πείθου τῷ μακαρίῳ Δαβὶδ οὕτω
-περὶ τούτου λέγοντι· « Ἐξαποστελεῖς τὸ Πνεῦμά
-σου, καὶ κτισθήσονται, καὶ ἀνακαινίσεις τὸ πρόσωπον τῆς γῆς. » Πρόσεχε οὖν. Ἐπειδὴ γὰρ ἐπὶ τοῦ
-ὄρους ἔδειξεν ὁ Σωτὴρ ἐν ἑαυτῷ μεταμορφούμενος
-οἷον εἶχε κάλλος ἀπ’ ἀρχῆς ὁ Ἀδάμ, καὶ οἷον οἱ δίκαιοι μέλλουσι τότε λαβεῖν, διὰ τοῦτο καὶ ὁ θεῖος
-Γρηγόριος ὁ Νύσσης, ἐπίσης ἔλεγε παρ’ ἑαυτοῖς τὴν
-θείαν εἰκόνα φορεῖν, τὸν πρὸ τῆς παραβάσεως
-ἄνθρωπον, καὶ τὸν ἐκ νεκρῶν ἐφ’ ὕστερον ἀναστησόμενον.
-Ὅτι δὲ ταῦτα οὕτως ἔχει, καὶ ὅτι ἐπάνοδός ἐστι
-πρός γε τὴν πρώτην ζωὴν ἡ ἐλπιζομένη χάρις, ὡς
-πολλάκις εἰρήκαμεν, αὐτὸς ἔδειξε πρὸ τῶν ἄλλων ὁ
-Κύριος. Ἡνίκα γὰρ ἐπιστρέφοντα τὸν ἄσωτον ἠγκαλίξατο, καὶ τάδε πρὸς τοῖς ἄλλοις ἔλεγε· « Ἐνδύσατε αὐτὸν τὴν πρώτην στολήν.» Μὴ οὖν ἐπὶ πλέον
-ἀμφίδαλλε. Στολὴν γὰρ τὴν πρώτην εἰπών, ἔδειξε
-προφανῶς; μηδὲν ἄλλο τὴν ἀνάστασιν εἶναι ἢ πρὸς
-τὸ ἀρχαῖον τῶν πεπτωκότων ἀποκατάστασιν.
+ἂν ἠξιώθη λαμπρότητος διὰ τῆς τοῦ παναγίου Πνεύματος χάριτος. Καὶ πείθου τῷ μακαρίῳ Δαβὶδ οὕτω περὶ τούτου λέγοντι· « Ἐξαποστελεῖς τὸ Πνεῦμά σου, καὶ κτισθήσονται, καὶ ἀνακαινίσεις τὸ πρόσωπον τῆς γῆς. » Πρόσεχε οὖν. Ἐπειδὴ γὰρ ἐπὶ τοῦ ὄρους ἔδειξεν ὁ Σωτὴρ ἐν ἑαυτῷ μεταμορφούμενος οἷον εἶχε κάλλος ἀπ’ ἀρχῆς ὁ Ἀδάμ, καὶ οἷον οἱ δίκαιοι μέλλουσι τότε λαβεῖν, διὰ τοῦτο καὶ ὁ θεῖος Γρηγόριος ὁ Νύσσης, ἐπίσης ἔλεγε παρ’ ἑαυτοῖς τὴν θείαν εἰκόνα φορεῖν, τὸν πρὸ τῆς παραβάσεως ἄνθρωπον, καὶ τὸν ἐκ νεκρῶν ἐφ’ ὕστερον ἀναστησόμενον.
+Ὅτι δὲ ταῦτα οὕτως ἔχει, καὶ ὅτι ἐπάνοδός ἐστι πρός γε τὴν πρώτην ζωὴν ἡ ἐλπιζομένη χάρις, ὡς πολλάκις εἰρήκαμεν, αὐτὸς ἔδειξε πρὸ τῶν ἄλλων ὁ Κύριος. Ἡνίκα γὰρ ἐπιστρέφοντα τὸν ἄσωτον ἠγκαλίξατο, καὶ τάδε πρὸς τοῖς ἄλλοις ἔλεγε· « Ἐνδύσατε αὐτὸν τὴν πρώτην στολήν.» Μὴ οὖν ἐπὶ πλέον ἀμφίδαλλε. Στολὴν γὰρ τὴν πρώτην εἰπών, ἔδειξε προφανῶς; μηδὲν ἄλλο τὴν ἀνάστασιν εἶναι ἢ πρὸς τὸ ἀρχαῖον τῶν πεπτωκότων ἀποκατάστασιν.
 
 ### ΕΠΙΣΤΟΛΗ Δ’.
-Τῷ αὐτῷ. — Τίνος ἕνεκεν ὁ διάβολος διὰ τοῦ
-ὄφεως καὶ οὐ ἑτέρου τῶν ζώων προσέβαλε
-τῷ Ἀδάμ, (10) καὶ τέως πόθεν δῆλον, ὅτι διὰ
-τοῦ ὄφεως προσέβαλε τῷ Ἀδάμ, τῆς Γραφῆς
-ὁπουδήποτε μὴ σαφῶς οὕτω λεγούσης· καὶ
-εἰ ἀληθῶς τίνος ἕνεκεν ἡ Γραφὴ τοῦτο τέλεον
-ἔκρυψεν.
-Ἐπειδὴ τοῦ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ ἐν
-Εὐαγγελίοις ἀκούσατε λέγοντος, « Ἐχθροὶ τοῦ ἀνθρώπου οἰκειακοὶ αὐτοῦ, » καὶ ὅτι διὰ τῶν τοιούτων
-ναὶ βασιλεῖς καὶ ἕτεροί τινες ἐπιβουλεύονται ἀνθρώποις, οὐ τοσοῦτον ἀποπορεῖν ἄξιον, εἴγε καὶ αὐτὸς
-ὁ πολυμήχανος δράκων ὀργάνῳ τῷ ὄφει χρησάμενος
-τὸν πρῶτον ἠπάτησε ἄνθρωπον. Κατὰ γὰρ τὸν θεῖο-
-sancti gratia, dignandum. Crede autem beato Da-
-vid ita de hoc ipso pronuntianti: « Emittes Spiri-
-tum tuum et creabuntur, et renovabis faciem
-terræ. » Attende igitur: cum enim supra montem
-Servator in seipso transformatus ostenderit, qua-
-lem a principio Adamus pulchritudinem habuerit,
-et qualem justi olim accepturi sint, propterea
-divinus etiam Gregorius Nyssenus, æqualiter, di-
-cebat, divinam imaginem ferre et ante peccatum
-hominem et illum qui novissime a mortuis resurrec-
-turus esset.
-Hæc autem omnia ita se habere, et gratia quæ
-speratur ad primam illam, ut sæpius diximus, vi-
-tam esse regressum, ipse præ aliis Dominus osten-
-dit. Cum enim redeuntem prodigum olvis ulnis
-excepisset, et hæc insuper inquiebat: « Induite eum
-stola illa priori (8). » Ne igitur amplius dubita:
-priorem enim stolam dicens, dilucide significavit,
-nihil aliud esse resurrectionem quam eorum qui
-ceciderunt, in pristinum statum restitutionem (9).
+Τῷ αὐτῷ. — Τίνος ἕνεκεν ὁ διάβολος διὰ τοῦ ὄφεως καὶ οὐ ἑτέρου τῶν ζώων προσέβαλε τῷ Ἀδάμ, (10) καὶ τέως πόθεν δῆλον, ὅτι διὰ τοῦ ὄφεως προσέβαλε τῷ Ἀδάμ, τῆς Γραφῆς ὁπουδήποτε μὴ σαφῶς οὕτω λεγούσης· καὶ εἰ ἀληθῶς τίνος ἕνεκεν ἡ Γραφὴ τοῦτο τέλεον ἔκρυψεν.
+Ἐπειδὴ τοῦ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ ἐν Εὐαγγελίοις ἀκούσατε λέγοντος, « Ἐχθροὶ τοῦ ἀνθρώπου οἰκειακοὶ αὐτοῦ, » καὶ ὅτι διὰ τῶν τοιούτων ναὶ βασιλεῖς καὶ ἕτεροί τινες ἐπιβουλεύονται ἀνθρώποις, οὐ τοσοῦτον ἀποπορεῖν ἄξιον, εἴγε καὶ αὐτὸς ὁ πολυμήχανος δράκων ὀργάνῳ τῷ ὄφει χρησάμενος τὸν πρῶτον ἠπάτησε ἄνθρωπον. Κατὰ γὰρ τὸν θεῖο-
+sancti gratia, dignandum. Crede autem beato Da- vid ita de hoc ipso pronuntianti: « Emittes Spiri- tum tuum et creabuntur, et renovabis faciem terræ. » Attende igitur: cum enim supra montem Servator in seipso transformatus ostenderit, qua- lem a principio Adamus pulchritudinem habuerit, et qualem justi olim accepturi sint, propterea divinus etiam Gregorius Nyssenus, æqualiter, di- cebat, divinam imaginem ferre et ante peccatum hominem et illum qui novissime a mortuis resurrec- turus esset.
+Hæc autem omnia ita se habere, et gratia quæ speratur ad primam illam, ut sæpius diximus, vi- tam esse regressum, ipse præ aliis Dominus osten- dit. Cum enim redeuntem prodigum olvis ulnis excepisset, et hæc insuper inquiebat: « Induite eum stola illa priori (8). » Ne igitur amplius dubita: priorem enim stolam dicens, dilucide significavit, nihil aliud esse resurrectionem quam eorum qui ceciderunt, in pristinum statum restitutionem (9).
 EPISTOLA IV*.
-Ad eumdem. — Qua de causa diabolus per serpen-
-tem, et non per aliud animal Adamum incesserit,
-et ex quo tandem constet Adamum ab eo per ser-
-pentem oppugnatum fuisse, cum Scriptura id ma-
-nifeste non dicat: et an aliqua vere de causa
-Scriptura istue ipsum omnino celaverit.
-Quoniam Servatorem nostrum Jesum Christum
-audistis in Evangeliis dicentem: « Inimici homi-
-nis domestici ejus, » quia ejusmodi hominum
-opera, et reges, et alii mortales adpetantur in-
-diis, dubitare non decet; siquidem et ipse callidus
-draco, serpentis instrumento (11) usus, hominem
-primum decepit. Etenim, juxta divissimum Chry-
-spiritualis corporis recipimus, quam nondum ha-
-buit homo, sed recipimus justitiam, ex qua per
-peccatum lapsus est homo. Renovabimur ergo a
-vetustate peccati, non in pristinum corpus anima-
-le, in quo fuit Adam; sed in melius, id est, in
-corpus spiritale, cum efficiemur æquales angelis
-Dei, apti cœlesti habitationi, ubi esca quæ cor-
-rumptur non egebimus. Renovabimur ergo spirito
-meuis nostræ secundum imaginem ejus qui fecit
-nos, quam Adam perdidit. Renovabimur autem
-carne, cum hoc corruptibile induet incorruptionem,
-ut sit spiritale corpus, in quod nondum mutatus,
-sed mutandus erat Adam, nisi mortem etiam cor-
-poris animalis peccato meruisset, etc. Cæterum
-prope spiritale protoplasta Adamo vindicavit, et,
-quod omnem fidem exsuperat, claram apertamque
-in paradiso Dei visionem, ut videre est tom. II
-Theolog. dogm. cap. 7 et seqq.; unde ea Adami
-gloria decusque, et beatitas processisset, quam
-verbis explicare non est.
-(10) Quod sequitur usque ad Ἀδάμ deest apud
-Lambecium Cod. theolog. CLIX.
-(11) Hæc de causa diabolus serpens antiquus in
-sacris Litteris appellatur, ut Apoc lyps. XII, IX.
+Ad eumdem. — Qua de causa diabolus per serpen- tem, et non per aliud animal Adamum incesserit, et ex quo tandem constet Adamum ab eo per ser- pentem oppugnatum fuisse, cum Scriptura id ma- nifeste non dicat: et an aliqua vere de causa Scriptura istue ipsum omnino celaverit.
+Quoniam Servatorem nostrum Jesum Christum audistis in Evangeliis dicentem: « Inimici homi- nis domestici ejus, » quia ejusmodi hominum opera, et reges, et alii mortales adpetantur in- diis, dubitare non decet; siquidem et ipse callidus draco, serpentis instrumento (11) usus, hominem primum decepit. Etenim, juxta divissimum Chry-
+spiritualis corporis recipimus, quam nondum ha- buit homo, sed recipimus justitiam, ex qua per peccatum lapsus est homo. Renovabimur ergo a vetustate peccati, non in pristinum corpus anima- le, in quo fuit Adam; sed in melius, id est, in corpus spiritale, cum efficiemur æquales angelis Dei, apti cœlesti habitationi, ubi esca quæ cor- rumptur non egebimus. Renovabimur ergo spirito meuis nostræ secundum imaginem ejus qui fecit nos, quam Adam perdidit. Renovabimur autem carne, cum hoc corruptibile induet incorruptionem, ut sit spiritale corpus, in quod nondum mutatus, sed mutandus erat Adam, nisi mortem etiam cor- poris animalis peccato meruisset, etc. Cæterum prope spiritale protoplasta Adamo vindicavit, et, quod omnem fidem exsuperat, claram apertamque in paradiso Dei visionem, ut videre est tom. II Theolog. dogm. cap. 7 et seqq.; unde ea Adami gloria decusque, et beatitas processisset, quam verbis explicare non est. (10) Quod sequitur usque ad Ἀδάμ deest apud Lambecium Cod. theolog. CLIX. (11) Hæc de causa diabolus serpens antiquus in sacris Litteris appellatur, ut Apoc lyps. XII, IX.
 
 
 [723] {#pg.158.723}
@@ -693,93 +428,12 @@ taton Chrysostomon kai ton Damaskēnon Iōannēn synēthēs ēn ap' archēs ho o
 
 
 [725] {#pg.158.725}
-ἐδέχοντο. Δύτῃ οὖν ἡ αἰτία κατὰ τοὺς διαληφθέντας
-ἄνωθεν Πατέρας καὶ διδασκάλους ἡμῶν, δι’ ἣν ὀργάνῳ τῷ ὄφει καὶ οὐχ ἑτέρῳ τινὶ χρησάμενος ὁ
-παμπόνηρος τοὺς πρωτοπλάστους ἠπάτησε.
-Καὶ πόθεν δῆλον ὅτι ὁ διάβολος ἐν τῷ ὄφει ἐλάλησε, τῆς Γραφῆς ὁπουδήποτε τοῦτο μὴ λεγούσης;
-Ἴδε γὰρ ὅτι καὶ ὁ Παῦλος ὄφεως μνημονεύει λέγων·
-« Φοβοῦμαι μήπως ὁ ὄφις ἐξηπάτησεν Εὔαν τῇ
-πανουργίᾳ αὐτοῦ. » Πόθεν οὖν δῆλον ὅτι ὁ διάβολος
-λαλεῖ διὰ τοῦ ὄφεως; Αὐτὸς ὁ Δεσπότης ὑπεσαφήνισε
-τὴν ἀπορίαν, ἵνα μή τις ἐπὶ τὸν ὄφιν καὶ μόνον
-ἀνενέγκῃ τὴν ἁμαρτίαν. Πρὸς γὰρ τοὺς Ἰουδαίους,
-ἡνίκα εἶπον αὐτῷ, « Ἐκ τοῦ Θεοῦ ἐσμεν, » ἔλεγεν·
-« Εἰ ἦτε ἐκ τοῦ Θεοῦ, τὸ θέλημα τοῦ Θεοῦ ἐποιεῖτε
-ἄν. Νῦν οὐ τοῦ πατρὸς ὑμῶν ἐστε τοῦ διαβόλου.
-Ἐκεῖνος ἀπ’ ἀρχῆς ἀνθρωποκτόνος ἦν. » Ἐντεῦθεν
-οὖν σαφῶς ἐπιδείκνυται ὅτι ἐν αὐτῷ τῷ ὄφει λαλήσας
-ὁ διάβολος θανάτῳ τὸν ἄνθρωπον ὑποπεσεῖν κατεσκεύασεν. Εἰ μὴ γὰρ τοῦτο ἦν, οὐκ ἂν ἐγεγόνει
-θνητὸς ὁ ἀθάνατος. Καὶ εἰ μὴ πείθῃ τοῖς λεγομένοις, τῷ σοφῷ Σολομῶντι πείσθητι λέγοντι· « Ὁ
-Θεὸς θάνατον οὐκ ἐποίησεν, ἀλλ’ ἐπ’ ἀφθαρσίᾳ τὸν
-ἄνθρωπον ἔκτισε. Φθόνῳ δὲ τοῦ διαβόλου θάνατος
-εἰς τὸν κόσμον εἰσῆλθεν. » Εὔδηλον οὖν ὡς αὐτὸς
-ἐλάλησε διὰ τοῦ ὄφεως ὁ παμπόνηρος. Εἰ μὴ γὰρ
-τοῦτο ἦν, οὐκ ἂν αὐτὴν ὁ Κύριος ἀνθρωποκτόνον
-ἐκάλεσε. Καὶ ἐπεὶ ταῦτα οὕτως ἔχει, τίνος ἕνεκεν
-μνημονεύουσα ἡ Γραφὴ τοῦ ὄφεως μόνον τὰ κατὰ
-τὸν διάβολον τέλεον ἀπεσιώπησε; Διὰ τὴν Ἰουδαίων
-εἰδωλομανίαν; « Ἵνα γὰρ μὴ μαθόντες, ὥς φησιν ὁ
-Συναΐτης θεῖος Ἀναστάσιος, καί τινας εἶναι φύσεις
-ἀΰλους, κἀντεῦθεν ταύτας θεοποιήσωσιν, οὔτε περὶ
-δαιμόνων, οὔτε περὶ φύσεως ἀγγέλων ἡ Μωσαϊκὴ
-βίβλος διείληφεν. Εἰ γὰρ καὶ μετὰ τοσαῦτα θαύματα τὴν εἰκόνα τοῦ μόσχου Θεὸν ἀηγόρευσαν, τί
-οὐκ ἂν ἔδρασαν εἴγε τῶν ἀοράτων φύσεων τὴν γνῶσιν ἐδέξαντο; Ὅτι δὲ ταῦτα οὕτως ἔχει, δῆλον ἐξ ὧν
-Γένεσις inscribitur sententiam secutus, quam ta-
-men confutat Glycas noster parte I Annalium,
-Chrysostomi sententiam amplexus, qui censet
-serpentem olim orbibus quibusdam factarum infe-
-rius convolutionum erectum extenso pectore velut
-inequitasse.
-oportet suggerere. Nisi enim ita res se habuisset,
-haud profecto cum eis blande confabulatus fuisset,
-neque ita leniter illi ejus consilium admisissent.
-Hæc igitur causa fuit, juxta superius laudatorum
-Patrum et magistrorum nostrorum opinionem, propter quam Malus ille (21) serpente et non aliquo
-alio usus e instrumento ut protoplastos deciperet (22).
-At unde liquet, diabolum in serpente esse locu-
-tum, cum id ullibi Scriptura non dicat? Vide
-enim et Paulum ipsum, cum serpentis meminis-
-set, dicentem: « Timeo ne forte, ut serpens Evam
-sua calliditate seduxit ». Unde igitur constat
-diabolum per serpentem ipsum esse locutum? Ipse
-Dominus e medio perplexitatem sustulit, ne quis
-peccatum in serpentem, et quidem solum, rejiciat.
-Judæis enim, cum illi dixerant: « Ex Deo sumus, »
-dicebat: « Si ex Deo essetis, Dei certe voluntatem
-faceretis: nunc autem ex patre vestro diabolo
-estis: ille erat homicida ab initio ». Hinc igitur
-aperte constitit, cum diabolus in ipso serpente
-locutus esset, id contexuisse ut morti homo suc-
-cumberet (23). Nisi enim res ita se habuisset, nun-
-quam ille, qui immortalis fuerat, mortalis evasis-
-set. Et si minus his quæ dicuntur, fidem adhibe
-sapienti Salomoni, cum dicit: « Deus mortem non
-fecit, sed hominem in incorruptione creavit: invi-
-dia autem diaboli mors intravit in mundum ».
-Manifestissimum est igitur malum illum per ser-
-pentem ipsum esse locutum: nisi enim ita esset,
-illum Dominus homicidam non appellasset. Et
-quandoguidem hæc ita se habent, qua de causa
-Scriptura solius serpentis mentionem faciens, ea
-quæ diabolum attinent, omnino reticuit? Propter
-inexpletam Judæorum idololatriæ inhantium in-
-saniam. Etenim ne cum didicissent, ut divinus
-Anastasius Sinaita ait, esse quasdam naturas (24)
-materia minime constantes, hasce exinde divinis
-honoribus prosequerentur, neque de dæmonum,
-neque de angelorum natura Mosaicus liber disse-
-ruit (25). Si enim post tanta etiam miracula, vituli
-suum Ὀφιοῦα, serpentem mali auctorem, com-
-memorat, qui adversas acies in cœlo instruxerit,
-eadem exhibere videtur. Nam ita scribit Origenes
-lib. VI contra Celsum: « Vide, an non iste, qui no-
-bis impium errorem impingit ut ænigmata male
-intelligentibus, ipse manifeste fallatur, non intelli-
-gens quad Mosaicæ litteræ, multo antiquiores vel
-Heraclito, vel Homero etiam, uarrarunt de Malo illo qui de cœlo expulsus est. Nam
-serpens ille a quo Pherecydes suum denominavit
-Ophionem, qui fuit in causa ut primus homo ex
-Dei paradiso ejiceretur, » etc.
+ἐδέχοντο. Δύτῃ οὖν ἡ αἰτία κατὰ τοὺς διαληφθέντας ἄνωθεν Πατέρας καὶ διδασκάλους ἡμῶν, δι’ ἣν ὀργάνῳ τῷ ὄφει καὶ οὐχ ἑτέρῳ τινὶ χρησάμενος ὁ παμπόνηρος τοὺς πρωτοπλάστους ἠπάτησε.
+Καὶ πόθεν δῆλον ὅτι ὁ διάβολος ἐν τῷ ὄφει ἐλάλησε, τῆς Γραφῆς ὁπουδήποτε τοῦτο μὴ λεγούσης; Ἴδε γὰρ ὅτι καὶ ὁ Παῦλος ὄφεως μνημονεύει λέγων· « Φοβοῦμαι μήπως ὁ ὄφις ἐξηπάτησεν Εὔαν τῇ πανουργίᾳ αὐτοῦ. » Πόθεν οὖν δῆλον ὅτι ὁ διάβολος λαλεῖ διὰ τοῦ ὄφεως; Αὐτὸς ὁ Δεσπότης ὑπεσαφήνισε τὴν ἀπορίαν, ἵνα μή τις ἐπὶ τὸν ὄφιν καὶ μόνον ἀνενέγκῃ τὴν ἁμαρτίαν. Πρὸς γὰρ τοὺς Ἰουδαίους, ἡνίκα εἶπον αὐτῷ, « Ἐκ τοῦ Θεοῦ ἐσμεν, » ἔλεγεν· « Εἰ ἦτε ἐκ τοῦ Θεοῦ, τὸ θέλημα τοῦ Θεοῦ ἐποιεῖτε ἄν. Νῦν οὐ τοῦ πατρὸς ὑμῶν ἐστε τοῦ διαβόλου. Ἐκεῖνος ἀπ’ ἀρχῆς ἀνθρωποκτόνος ἦν. » Ἐντεῦθεν οὖν σαφῶς ἐπιδείκνυται ὅτι ἐν αὐτῷ τῷ ὄφει λαλήσας ὁ διάβολος θανάτῳ τὸν ἄνθρωπον ὑποπεσεῖν κατεσκεύασεν. Εἰ μὴ γὰρ τοῦτο ἦν, οὐκ ἂν ἐγεγόνει θνητὸς ὁ ἀθάνατος. Καὶ εἰ μὴ πείθῃ τοῖς λεγομένοις, τῷ σοφῷ Σολομῶντι πείσθητι λέγοντι· « Ὁ Θεὸς θάνατον οὐκ ἐποίησεν, ἀλλ’ ἐπ’ ἀφθαρσίᾳ τὸν ἄνθρωπον ἔκτισε. Φθόνῳ δὲ τοῦ διαβόλου θάνατος εἰς τὸν κόσμον εἰσῆλθεν. » Εὔδηλον οὖν ὡς αὐτὸς ἐλάλησε διὰ τοῦ ὄφεως ὁ παμπόνηρος. Εἰ μὴ γὰρ τοῦτο ἦν, οὐκ ἂν αὐτὴν ὁ Κύριος ἀνθρωποκτόνον ἐκάλεσε. Καὶ ἐπεὶ ταῦτα οὕτως ἔχει, τίνος ἕνεκεν μνημονεύουσα ἡ Γραφὴ τοῦ ὄφεως μόνον τὰ κατὰ τὸν διάβολον τέλεον ἀπεσιώπησε; Διὰ τὴν Ἰουδαίων εἰδωλομανίαν; « Ἵνα γὰρ μὴ μαθόντες, ὥς φησιν ὁ Συναΐτης θεῖος Ἀναστάσιος, καί τινας εἶναι φύσεις ἀΰλους, κἀντεῦθεν ταύτας θεοποιήσωσιν, οὔτε περὶ δαιμόνων, οὔτε περὶ φύσεως ἀγγέλων ἡ Μωσαϊκὴ βίβλος διείληφεν. Εἰ γὰρ καὶ μετὰ τοσαῦτα θαύματα τὴν εἰκόνα τοῦ μόσχου Θεὸν ἀηγόρευσαν, τί οὐκ ἂν ἔδρασαν εἴγε τῶν ἀοράτων φύσεων τὴν γνῶσιν ἐδέξαντο; Ὅτι δὲ ταῦτα οὕτως ἔχει, δῆλον ἐξ ὧν
+Γένεσις inscribitur sententiam secutus, quam ta- men confutat Glycas noster parte I Annalium, Chrysostomi sententiam amplexus, qui censet serpentem olim orbibus quibusdam factarum infe- rius convolutionum erectum extenso pectore velut inequitasse.
+oportet suggerere. Nisi enim ita res se habuisset, haud profecto cum eis blande confabulatus fuisset, neque ita leniter illi ejus consilium admisissent. Hæc igitur causa fuit, juxta superius laudatorum Patrum et magistrorum nostrorum opinionem, propter quam Malus ille (21) serpente et non aliquo alio usus e instrumento ut protoplastos deciperet (22).
+At unde liquet, diabolum in serpente esse locu- tum, cum id ullibi Scriptura non dicat? Vide enim et Paulum ipsum, cum serpentis meminis- set, dicentem: « Timeo ne forte, ut serpens Evam sua calliditate seduxit ». Unde igitur constat diabolum per serpentem ipsum esse locutum? Ipse Dominus e medio perplexitatem sustulit, ne quis peccatum in serpentem, et quidem solum, rejiciat. Judæis enim, cum illi dixerant: « Ex Deo sumus, » dicebat: « Si ex Deo essetis, Dei certe voluntatem faceretis: nunc autem ex patre vestro diabolo estis: ille erat homicida ab initio ». Hinc igitur aperte constitit, cum diabolus in ipso serpente locutus esset, id contexuisse ut morti homo suc- cumberet (23). Nisi enim res ita se habuisset, nun- quam ille, qui immortalis fuerat, mortalis evasis- set. Et si minus his quæ dicuntur, fidem adhibe sapienti Salomoni, cum dicit: « Deus mortem non fecit, sed hominem in incorruptione creavit: invi- dia autem diaboli mors intravit in mundum ». Manifestissimum est igitur malum illum per ser- pentem ipsum esse locutum: nisi enim ita esset, illum Dominus homicidam non appellasset. Et quandoguidem hæc ita se habent, qua de causa Scriptura solius serpentis mentionem faciens, ea quæ diabolum attinent, omnino reticuit? Propter inexpletam Judæorum idololatriæ inhantium in- saniam. Etenim ne cum didicissent, ut divinus Anastasius Sinaita ait, esse quasdam naturas (24) materia minime constantes, hasce exinde divinis honoribus prosequerentur, neque de dæmonum, neque de angelorum natura Mosaicus liber disse- ruit (25). Si enim post tanta etiam miracula, vituli
+suum Ὀφιοῦα, serpentem mali auctorem, com- memorat, qui adversas acies in cœlo instruxerit, eadem exhibere videtur. Nam ita scribit Origenes lib. VI contra Celsum: « Vide, an non iste, qui no- bis impium errorem impingit ut ænigmata male intelligentibus, ipse manifeste fallatur, non intelli- gens quad Mosaicæ litteræ, multo antiquiores vel Heraclito, vel Homero etiam, uarrarunt de Malo illo qui de cœlo expulsus est. Nam serpens ille a quo Pherecydes suum denominavit Ophionem, qui fuit in causa ut primus homo ex Dei paradiso ejiceretur, » etc.
 
 
 [727] {#pg.158.727}
@@ -802,171 +456,11 @@ ctorinus, tract. 11 Summæ sententiarum; Thomas Aquinas, 1, 1, Q. LXI, art. 5, a
 
 
 [730] {#pg.158.730}
-pus exsilivit, perspicuum omnino est illud amplius
-cujuscunque ejusmodi operimenti, prout in
-antecessuni, non indiguisse: quale utique et illud
-corpus erat quo ante pravaricationem Adamus
-instructus fuit. Si vero neque expers fuit illius,
-quæ divino munere conceditur, immortalitatis,
-corruptionis igitur expertes resurgent omnes, nihil
-ætate invicem et specie differen:es Neque
-hac de causa mirare, neque rem absurdam arbi
-trare: si enim diligenter expenderis quomodo bre
-via tritici grana, et exigua admodum, posiquam
-terræ mandata fuerunt, æquales spicas, et omnino
-similes proferunt, haud utique tanta de re dabi
-tabis, an ille scilicet qui maturis annis, et ille qui
-in incunabalis ante diem naturæ concessit, florenti
-æque integraque ætate in resurrectione revicturi
-sint secundum primum illum Adamnum qualis
-fuit ante transgressionem videlicet. Resurrectio
-enim nihil est aliud quam eorum qui ceciderunt,
-in integrum restitutio (31'), quemadmodum etiam
-tritici granum terra obrutum et putrescens,
-in eamdem spicam iterum vertitur, unde scilicet
-excidit. Et si minus his quæ dicuntur fidem habes,
-crede beato Paulo dicenti:: Seminantur in in
-fruitate, resurgunt in virtute'.» Quid hoc mira
-spiritali illa ætate, ‹ Emittes, enim inquit, spiri
-bilius? In virtute enim dicens dilucide ostendit
-Cum tuum et creabuntur:,, perfectos omnino omnes resurrecturos.
-' 1 Cor. xv, 43. ' Psal. cin, 30.
-Judaei tamen somniaut homines vestibus,
-cum quibus sepulti fuere, vel a Deo recens creatis,
-indulos, resurreclurus esse, ut in traet. Sanhedrin,
-B. Jonathan m Cohel. Rabba, Talmud. Jerosol.
-Chilai cap. 9 videre est.
-Vide Augustinum a nobis inferius advo
-alumn.
-Vide superius epist. 2 et 3.
-(31°) Superius col. 715 A.
-Celeberrima comparatio a Paulo apostolo
-primum usurpata, et deinde ab omnibus eccle
-siasticis scriptoribus, et præcipue Athenagora De
-resurrectione. Tertulliano item De resurrect., Rul
-fino in Sy»bolum, et Joan. Damasceno pariter De
-resurrectione.
-De perfectione et decore corporum justo
-rui post resurrectionem, vide quæ late disputat
-Tertullianus De resurrectione carnis, Augustinus
-lib. xxn De civ. Dei, cap. 19 et 20, et Enchirid.
-cap. 90.
-Vile superius, epist. 2.
-Vide adnotata interius.
-In aliam it sententiam magnus Augustinus
-Lib. xiii De civit. Dei, cap. 22: • Corpora ergo
-Incorruptibiles igitur omnes resurgent, neque
-alimento, neque potione, ut diximus, utentes. Sedl
-ne fidem abroga his quæ dicuntur: si enim adhuc
-naturalibus passionibus subjicerentur, fami, in
-quam, ac siti, et aliis ut uno verbo dicam,
-quibus homo ob peccatum succumbere condemna
-tus est, igitur incorruptibiles a mortuis non esse
-resu recturos jure quis dicat. Juxta enim Daniasce
-num Joannem, impossibile est incorruptibilem
-permanere eum qui sensile alimentum partici
-pal Sed res profecto haud ita se habet
-justorum quæ in resurrectione futura sunt, neque
-ullo ligno indigebunt, quo fiat, ut nullo morbo vel
-senectute inveterata moriantur: neque ullis aliis
-corporalibus alimentis, quibus esuriendi ac sitlendi
-qualiscunque molestia devitetur: quoniam certo,
-et omni modo inviolabili munere immortalitatis
-induentur, ut nonnisi velint possibilitate, non ne
-cessitate vescantur. Quod angeli quoque visibiliter
-et tractabiliter apparentes, non quia indigebant,
-sed quia volebant et poterant, ut homin bus con
-gruerent, sui miuisterii quadam humanitate fece
-runt. Neque enim in pbantasmate angelos edisse
-credendum est, quando homines eus hospitio su
-sceperunt, quamvis utrum angeli essent ignoran
-tibus consumili nobis indigentia vesci viderentur.
-Unde est quod ait angelus in libro Tobie: «Vide
-batis me manducare, sed vestro visu nie vid ba
-Lis, a id est necessitate corporis reficiendi sicut vos
-facitis, me cibum sumere putabatis. Sed si forte
-de angelis aliud credibilius disputari potest, corte
-Ides Christiana de ipso Salvatore non dubitat,qui
-etiam post resurrectionem, jam quidem in spirt
-tah carne, sed tamen vera, cibum ac potum cum
-disc.puls sumpsit.
+pus exsilivit, perspicuum omnino est illud amplius cujuscunque ejusmodi operimenti, prout in antecessuni, non indiguisse: quale utique et illud corpus erat quo ante pravaricationem Adamus instructus fuit. Si vero neque expers fuit illius, quæ divino munere conceditur, immortalitatis, corruptionis igitur expertes resurgent omnes, nihil ætate invicem et specie differen:es Neque hac de causa mirare, neque rem absurdam arbi trare: si enim diligenter expenderis quomodo bre via tritici grana, et exigua admodum, posiquam terræ mandata fuerunt, æquales spicas, et omnino similes proferunt, haud utique tanta de re dabi tabis, an ille scilicet qui maturis annis, et ille qui in incunabalis ante diem naturæ concessit, florenti æque integraque ætate in resurrectione revicturi sint secundum primum illum Adamnum qualis fuit ante transgressionem videlicet. Resurrectio enim nihil est aliud quam eorum qui ceciderunt, in integrum restitutio (31'), quemadmodum etiam tritici granum terra obrutum et putrescens, in eamdem spicam iterum vertitur, unde scilicet excidit. Et si minus his quæ dicuntur fidem habes, crede beato Paulo dicenti:: Seminantur in in fruitate, resurgunt in virtute'.» Quid hoc mira spiritali illa ætate, ‹ Emittes, enim inquit, spiri bilius? In virtute enim dicens dilucide ostendit Cum tuum et creabuntur:,, perfectos omnino omnes resurrecturos. ' 1 Cor. xv, 43. ' Psal. cin, 30. Judaei tamen somniaut homines vestibus, cum quibus sepulti fuere, vel a Deo recens creatis, indulos, resurreclurus esse, ut in traet. Sanhedrin, B. Jonathan m Cohel. Rabba, Talmud. Jerosol. Chilai cap. 9 videre est. Vide Augustinum a nobis inferius advo alumn. Vide superius epist. 2 et 3. (31°) Superius col. 715 A. Celeberrima comparatio a Paulo apostolo primum usurpata, et deinde ab omnibus eccle siasticis scriptoribus, et præcipue Athenagora De resurrectione. Tertulliano item De resurrect., Rul fino in Sy»bolum, et Joan. Damasceno pariter De resurrectione. De perfectione et decore corporum justo rui post resurrectionem, vide quæ late disputat Tertullianus De resurrectione carnis, Augustinus lib. xxn De civ. Dei, cap. 19 et 20, et Enchirid. cap. 90. Vile superius, epist. 2. Vide adnotata interius. In aliam it sententiam magnus Augustinus Lib. xiii De civit. Dei, cap. 22: • Corpora ergo Incorruptibiles igitur omnes resurgent, neque alimento, neque potione, ut diximus, utentes. Sedl ne fidem abroga his quæ dicuntur: si enim adhuc naturalibus passionibus subjicerentur, fami, in quam, ac siti, et aliis ut uno verbo dicam, quibus homo ob peccatum succumbere condemna tus est, igitur incorruptibiles a mortuis non esse resu recturos jure quis dicat. Juxta enim Daniasce num Joannem, impossibile est incorruptibilem permanere eum qui sensile alimentum partici pal Sed res profecto haud ita se habet justorum quæ in resurrectione futura sunt, neque ullo ligno indigebunt, quo fiat, ut nullo morbo vel senectute inveterata moriantur: neque ullis aliis corporalibus alimentis, quibus esuriendi ac sitlendi qualiscunque molestia devitetur: quoniam certo, et omni modo inviolabili munere immortalitatis induentur, ut nonnisi velint possibilitate, non ne cessitate vescantur. Quod angeli quoque visibiliter et tractabiliter apparentes, non quia indigebant, sed quia volebant et poterant, ut homin bus con gruerent, sui miuisterii quadam humanitate fece runt. Neque enim in pbantasmate angelos edisse credendum est, quando homines eus hospitio su sceperunt, quamvis utrum angeli essent ignoran tibus consumili nobis indigentia vesci viderentur. Unde est quod ait angelus in libro Tobie: «Vide batis me manducare, sed vestro visu nie vid ba Lis, a id est necessitate corporis reficiendi sicut vos facitis, me cibum sumere putabatis. Sed si forte de angelis aliud credibilius disputari potest, corte Ides Christiana de ipso Salvatore non dubitat,qui etiam post resurrectionem, jam quidem in spirt tah carne, sed tamen vera, cibum ac potum cum disc.puls sumpsit.
 
 
 [732] {#pg.158.732}
-Si enim credimus universos homines corruptione
-superiores esse resurrecturos, responde jam, quid
-nam futurum sit, quod eos sensilem cibum su
-mere compellat (37)? Si vero secundum etiam
-angelorum similitudinem, ut divus Gregorius Nys
-senus ait, vivet in resurrectione homo (inquit
-enim: Et erunt omnes ut angeli Dei), quomodo
-ipsum cibi et potionis indigentem affirmamus?
-Impossibile hoc omnino, impossibile. Si enim ali
-mentis utimur in præsentiarum, ex eo est quod
-naturam ipsam habemus quæ nos compellit; sed,
-quemadmodum Nyssenus inquit, hoc tum ministe
-rio liberabitur homo, et æque ac angeli se habebit,
-sicut in Evangelio Dominus dicit. Sed Joannes
-quoque Damascenus in suo capite centesimo De
-resurrectione ita dicit ad verbum: «Seminatur
-corpus animale, crassum videlicet et mortale
-resurgit corpus spirit:le, quale fuit Domini corpus
-post resurrectionem, clausas januas pervadens,
-indefatigabile, nutrimenti, somni et potionis haud
-indigum. Vitam enim æqualem angelis in omnibus
-homo tunc vivet, juxta eum qui dicit: Et erunt
-omnes ut angeli Dei ›
-Sed quid multis opus est verbis? Si Christum
-ipsum præ cunctis habere debemus, qui bona illa
-accepturi sunt, quæ oculus non vidit, nec auris
-audivit, nec in cor hominis ascenderunt, aliam
-vivendi rationem, ut arbitror, paruicipare nunquam
-compellentur. Beatitatem vero illam, non sensiles
-epulas esse, sed intelligibilem potius ex ipsa
-visione lætitiam in sanctis excitatam, ipse Domi
-nus demonstravit cum ita dixit: «Pater, quos de
-disti mihi, volo ut ubi ego sum, etiam illi sint
-niccum, ut meam gloriam contemplentur.» Allen
-de igitur: non dixit, c ut participent, sed, cut
-contemplentur gloriam meam. Inde igitur demon
-stravit, ut aurea vérba fundens Joannes ait tale
-divinum dictum enarrans, omnem hanc requiem
-in Dei Filii contemplatione consistere Uti
-enim ii qui solis radios speculantur, aereque fruun
-tur, tenuissimam ex aspectu habent delectatio
-nem, ita quoque tunc erit. Etenim intelligibilis
-ibi ex contemplatione lætitia in sanctis, ut dictum
-est, excitabitur. Hoe ipsum utique consultum sta
-Bulit etiam divinissimus Joannes Damascenus de
-intemeratis Christi mysteriis verba faciens, et ea
-quæ sequuntur dicit:. Sancta hæc sacramenta si
-mulacra futurorum dicuntur, non quia vere non
-Superius col. 702.
-Tertullianus. De resur. carn. • Transituri in
-statum angelicum per indumentum illud incorru
-ptibilitatis, per substantiæ resuscitatæ tamen de
-Inutationem.» Rulinus Expos. in Symbol.: • e
-surrectionis ergo virtus angelicum hominibus con
-fert statum, ut qui de teira resurrexerunt, non
-iterum in terra cum quadrupedibus, sed in cœlo
-cun angelis, vivant.;
-Perperam igitur theologi quidam pertendunt
-gustus laciusque voluptatibus et ejusmodi deliciis
-beatos in cœlo etiam fruituros: et hinc exculcatur
-Cerinthi hæresis, et corum Chiliastarum, qui
-c
-homines postquam resurrexerint cum Christo in
-hoc mundo regnaturos, deliciis omnibus et volupta
-tibus affluentes, affirmant, de quibus vide Ensebiu
-Cæsariensem lib. in Histor. eccles., cap. 21et 50, et
-lib. vii, cap. 21, et Augustinuin lib. xix De civil.
-Dei, cap. 7, ut reliquos omittam.
-İline recte vir doctus Avicenna justorum
-secundum obitum felicitatem juxta Muhammedis
-placita exponens, in una Dei contemplatione eam
-collocat, et interpretatur, gar
-ille de sensibilibus voluptatibus
-v.detur ingerere. Vide ejus opus de Almahad.
+Si enim credimus universos homines corruptione superiores esse resurrecturos, responde jam, quid nam futurum sit, quod eos sensilem cibum su mere compellat (37)? Si vero secundum etiam angelorum similitudinem, ut divus Gregorius Nys senus ait, vivet in resurrectione homo (inquit enim: Et erunt omnes ut angeli Dei), quomodo ipsum cibi et potionis indigentem affirmamus? Impossibile hoc omnino, impossibile. Si enim ali mentis utimur in præsentiarum, ex eo est quod naturam ipsam habemus quæ nos compellit; sed, quemadmodum Nyssenus inquit, hoc tum ministe rio liberabitur homo, et æque ac angeli se habebit, sicut in Evangelio Dominus dicit. Sed Joannes quoque Damascenus in suo capite centesimo De resurrectione ita dicit ad verbum: «Seminatur corpus animale, crassum videlicet et mortale resurgit corpus spirit:le, quale fuit Domini corpus post resurrectionem, clausas januas pervadens, indefatigabile, nutrimenti, somni et potionis haud indigum. Vitam enim æqualem angelis in omnibus homo tunc vivet, juxta eum qui dicit: Et erunt omnes ut angeli Dei › Sed quid multis opus est verbis? Si Christum ipsum præ cunctis habere debemus, qui bona illa accepturi sunt, quæ oculus non vidit, nec auris audivit, nec in cor hominis ascenderunt, aliam vivendi rationem, ut arbitror, paruicipare nunquam compellentur. Beatitatem vero illam, non sensiles epulas esse, sed intelligibilem potius ex ipsa visione lætitiam in sanctis excitatam, ipse Domi nus demonstravit cum ita dixit: «Pater, quos de disti mihi, volo ut ubi ego sum, etiam illi sint niccum, ut meam gloriam contemplentur.» Allen de igitur: non dixit, c ut participent, sed, cut contemplentur gloriam meam. Inde igitur demon stravit, ut aurea vérba fundens Joannes ait tale divinum dictum enarrans, omnem hanc requiem in Dei Filii contemplatione consistere Uti enim ii qui solis radios speculantur, aereque fruun tur, tenuissimam ex aspectu habent delectatio nem, ita quoque tunc erit. Etenim intelligibilis ibi ex contemplatione lætitia in sanctis, ut dictum est, excitabitur. Hoe ipsum utique consultum sta Bulit etiam divinissimus Joannes Damascenus de intemeratis Christi mysteriis verba faciens, et ea quæ sequuntur dicit:. Sancta hæc sacramenta si mulacra futurorum dicuntur, non quia vere non Superius col. 702. Tertullianus. De resur. carn. • Transituri in statum angelicum per indumentum illud incorru ptibilitatis, per substantiæ resuscitatæ tamen de Inutationem.» Rulinus Expos. in Symbol.: • e surrectionis ergo virtus angelicum hominibus con fert statum, ut qui de teira resurrexerunt, non iterum in terra cum quadrupedibus, sed in cœlo cun angelis, vivant.; Perperam igitur theologi quidam pertendunt gustus laciusque voluptatibus et ejusmodi deliciis beatos in cœlo etiam fruituros: et hinc exculcatur Cerinthi hæresis, et corum Chiliastarum, qui c homines postquam resurrexerint cum Christo in hoc mundo regnaturos, deliciis omnibus et volupta tibus affluentes, affirmant, de quibus vide Ensebiu Cæsariensem lib. in Histor. eccles., cap. 21et 50, et lib. vii, cap. 21, et Augustinuin lib. xix De civil. Dei, cap. 7, ut reliquos omittam. İline recte vir doctus Avicenna justorum secundum obitum felicitatem juxta Muhammedis placita exponens, in una Dei contemplatione eam collocat, et interpretatur, gar ille de sensibilibus voluptatibus v.detur ingerere. Vide ejus opus de Almahad.
 
 
 [733] {#pg.158.733}
@@ -978,41 +472,7 @@ Ne igitur in sensili alimento et poculo ancipitem te traducito. Si enim comediss
 
 
 [736] {#pg.158.736}
-A στάσεως αὐτοῦ λόγῳ κατὰ λέξιν οὕτω διέξεισιν· «Εἰσῆλθεν ὁ Κύριος τῶν θυρῶν κεκλεισμένων, καὶ τὰς χεῖρας ὑπέδειξε τοῖς μαθηταῖς, τὰ μὲν κατὰ φύσιν ποιήσας, πέφυκε γὰρ τὸ πνευματικὸν σῶμα διὰ τῶν στεγανῶν ἀκωλύτως διέρχεσθαι· τὰ δὲ κατ’ οἰκονομίαν, ἵνα
-πιστεύσωσιν ὅτι τὸ πεπονθὸς ἀνέστη σῶμα, δείκνυται.» Ταῦτα λοιπὸν, ὡς αἱ διαληφθέντες θεῖοι Πατέρες φασὶν, ὥστε πιστευθῆναι τὴν ἀνάστασιν, καὶ
-ὥστε μαθεῖν ὅτι αὐτὸς ἦν ὁ σταυρωθεὶς, καὶ οὐκ
-ἄλλος ὧν τούτου ἀνέστη. Κατὰ τοῦτο καὶ ὁ Κύριος
-ἔλεγε τοῖς μαθηταῖς, «Ἴδετε τὰς χεῖράς μου, ὅτι
-ἐγώ εἰμι.» Εἰ δὲ ταῦτα οὕτως ἔχει, πάντως οὐκ
-εὔλογον τῷ ἰδίῳ λογισμῷ πειθομένους ἡμᾶς ἑτέρως
-ἐκλαμβάνειν τὰ εὐαγγελικὰ καὶ θεῖα ῥητά· εἴ γε
-τὰ τοιαῦτα καὶ μᾶλλον αὐτοὺς ἔχομεν ἐπεξηγουμένους τῷ Πνεύματι. Καὶ τί χρὴ πολλὰ λέγειν; Εἰ μὴ
-κατὰ τὸν χρυσορρήμονα Ἰωάννην οἰκονομικῶς εἴπωμεν τοὺς τύπους τῶν ἥλων ὑποδεικνύεσθαι χάριν
-τῶν μαθητῶν, ἀνάγκη πᾶσα καὶ τοὺς ἐκ νεκρῶν
-ἐγειρομένους, ὧν γέ, ὅνε πρωτότοκος αὐτὸς Χριστὸς,
-οὕτως ἐγερθῆναι τότε, καθὼς ἄρα καὶ τῇ γῇ καταληφθῆναι ἐφθάκεισαν, εἴτε λώβην ἔχοντες εἴτε καὶ
-ἄλλως πως ἠκρωτηριασμένα τὰ σώματα φέροντες.
-Καὶ πνεῦμα μὲν οὐκ ἦν τὸ τοῦ Κυρίου σῶμα, καθάπερ οἱ μαθηταὶ πτοούμενοι ὑπελάμβανον. Εἰ γὰρ
-τοῦτο ἦν, οὐκ ἂν ἐνώπιον αὐτῶν ἔφαγεν, οὐκ ἂν
-αἱ γυναῖκες ἐκεῖναι τοὺς πόδας αὐτοῦ κατησπάζοντο,
-οὐκ ἂν αὐτὸς ὁ Κύριος ἔλεγεν ὅτι «Τὸ πνεῦμα σάρκα
-καὶ ὀστέα οὐκ ἔχει, καθὼς ἐμὲ θεωρεῖτε ἔχοντα.»
-Ὅθεν πνεῦμα μὲν οὐκ ἦν τὸ τοῦ Κυρίου σῶμα·
-λεπτὸν δὲ ὅμως καὶ κοῦφον καὶ πνευματικὸν ὡς τῷ
-παναγίῳ Πνεύματι διοικούμενον. Εἰ δὲ γὰρ τοῦτο
-ἦν, οὐκ ἂν ἐν μιᾷ ὥρᾳ κατὰ διαφόρους τόπους ἐφαίνετο, οὐκ ἂν τὰ χθὲς ὁριζόμενον τε καὶ γνωριζόμενον
-ἀόρατόν τε σήμερον καὶ ἄγνωστον ἦν. Ἄφθαρτον
-γὰρ, ὡς εἴρηται, γεγονὸς, φθαρτοῖς ὄμμασιν εὐχερῶς οὐ μὲν οὖν ἐβλέπετο τε καὶ ἐγνωρίζετο, ἀλλ’
-ἡνίκα πάντως ἤθελε, καὶ αὐτὸς αὐτοὺς συνεχώρει
-τοῖς μαθηταῖς αὐτὸν καθορᾶν. Καὶ τοῦτο ὅπερ ἕπερ
-ὁ εὐαγγελιστὴς Ἰωάννης ἔλεγεν· «Ἐφανέρωσεν
-ὁ Ἰησοῦς ἑαυτὸν τοῖς μαθηταῖς αὐτοῦ ἐγερθεὶς ἐκ
-νεκρῶν.» Ὁ γὰρ «ἐφανέρωσεν» εἰπὼν, ἔδειξε προφανῶς ὡς οὐκ ἂν ἑώρων αὐτὸν οἱ μαθηταὶ μετ’ αὐτὴν ἀνάστασιν, εἰ μὴ συγκαταβάσει χρώμενος ἦν, εἰ
-μὴ πρὸς ἑτέραν ἠλλοιοῦτο μορφήν. Κατὰ γὰρ τοῦτο
-καὶ ἡ εὐαγγελικὴ φησὶν ἱστορία ὅτι ὤφθη τοῖς μαθηταῖς ἐν ἑτέρᾳ μορφῇ. Δείκνυσι γὰρ ὅτι
-τὸ πνευματικὸν σῶμα σαρκὸς ὀφθαλμοῖς οὐχ ὁρᾶται,
-εἰ μὴ πρὸς ἑτέραν ἀλλοιωθῇ παραδόξως μορφήν.
-Ἀλλοιοῦται καὶ γὰρ κατὰ πρόδοσιν τῆς κεκριμένης
+A στάσεως αὐτοῦ λόγῳ κατὰ λέξιν οὕτω διέξεισιν· «Εἰσῆλθεν ὁ Κύριος τῶν θυρῶν κεκλεισμένων, καὶ τὰς χεῖρας ὑπέδειξε τοῖς μαθηταῖς, τὰ μὲν κατὰ φύσιν ποιήσας, πέφυκε γὰρ τὸ πνευματικὸν σῶμα διὰ τῶν στεγανῶν ἀκωλύτως διέρχεσθαι· τὰ δὲ κατ’ οἰκονομίαν, ἵνα πιστεύσωσιν ὅτι τὸ πεπονθὸς ἀνέστη σῶμα, δείκνυται.» Ταῦτα λοιπὸν, ὡς αἱ διαληφθέντες θεῖοι Πατέρες φασὶν, ὥστε πιστευθῆναι τὴν ἀνάστασιν, καὶ ὥστε μαθεῖν ὅτι αὐτὸς ἦν ὁ σταυρωθεὶς, καὶ οὐκ ἄλλος ὧν τούτου ἀνέστη. Κατὰ τοῦτο καὶ ὁ Κύριος ἔλεγε τοῖς μαθηταῖς, «Ἴδετε τὰς χεῖράς μου, ὅτι ἐγώ εἰμι.» Εἰ δὲ ταῦτα οὕτως ἔχει, πάντως οὐκ εὔλογον τῷ ἰδίῳ λογισμῷ πειθομένους ἡμᾶς ἑτέρως ἐκλαμβάνειν τὰ εὐαγγελικὰ καὶ θεῖα ῥητά· εἴ γε τὰ τοιαῦτα καὶ μᾶλλον αὐτοὺς ἔχομεν ἐπεξηγουμένους τῷ Πνεύματι. Καὶ τί χρὴ πολλὰ λέγειν; Εἰ μὴ κατὰ τὸν χρυσορρήμονα Ἰωάννην οἰκονομικῶς εἴπωμεν τοὺς τύπους τῶν ἥλων ὑποδεικνύεσθαι χάριν τῶν μαθητῶν, ἀνάγκη πᾶσα καὶ τοὺς ἐκ νεκρῶν ἐγειρομένους, ὧν γέ, ὅνε πρωτότοκος αὐτὸς Χριστὸς, οὕτως ἐγερθῆναι τότε, καθὼς ἄρα καὶ τῇ γῇ καταληφθῆναι ἐφθάκεισαν, εἴτε λώβην ἔχοντες εἴτε καὶ ἄλλως πως ἠκρωτηριασμένα τὰ σώματα φέροντες. Καὶ πνεῦμα μὲν οὐκ ἦν τὸ τοῦ Κυρίου σῶμα, καθάπερ οἱ μαθηταὶ πτοούμενοι ὑπελάμβανον. Εἰ γὰρ τοῦτο ἦν, οὐκ ἂν ἐνώπιον αὐτῶν ἔφαγεν, οὐκ ἂν αἱ γυναῖκες ἐκεῖναι τοὺς πόδας αὐτοῦ κατησπάζοντο, οὐκ ἂν αὐτὸς ὁ Κύριος ἔλεγεν ὅτι «Τὸ πνεῦμα σάρκα καὶ ὀστέα οὐκ ἔχει, καθὼς ἐμὲ θεωρεῖτε ἔχοντα.» Ὅθεν πνεῦμα μὲν οὐκ ἦν τὸ τοῦ Κυρίου σῶμα· λεπτὸν δὲ ὅμως καὶ κοῦφον καὶ πνευματικὸν ὡς τῷ παναγίῳ Πνεύματι διοικούμενον. Εἰ δὲ γὰρ τοῦτο ἦν, οὐκ ἂν ἐν μιᾷ ὥρᾳ κατὰ διαφόρους τόπους ἐφαίνετο, οὐκ ἂν τὰ χθὲς ὁριζόμενον τε καὶ γνωριζόμενον ἀόρατόν τε σήμερον καὶ ἄγνωστον ἦν. Ἄφθαρτον γὰρ, ὡς εἴρηται, γεγονὸς, φθαρτοῖς ὄμμασιν εὐχερῶς οὐ μὲν οὖν ἐβλέπετο τε καὶ ἐγνωρίζετο, ἀλλ’ ἡνίκα πάντως ἤθελε, καὶ αὐτὸς αὐτοὺς συνεχώρει τοῖς μαθηταῖς αὐτὸν καθορᾶν. Καὶ τοῦτο ὅπερ ἕπερ ὁ εὐαγγελιστὴς Ἰωάννης ἔλεγεν· «Ἐφανέρωσεν ὁ Ἰησοῦς ἑαυτὸν τοῖς μαθηταῖς αὐτοῦ ἐγερθεὶς ἐκ νεκρῶν.» Ὁ γὰρ «ἐφανέρωσεν» εἰπὼν, ἔδειξε προφανῶς ὡς οὐκ ἂν ἑώρων αὐτὸν οἱ μαθηταὶ μετ’ αὐτὴν ἀνάστασιν, εἰ μὴ συγκαταβάσει χρώμενος ἦν, εἰ μὴ πρὸς ἑτέραν ἠλλοιοῦτο μορφήν. Κατὰ γὰρ τοῦτο καὶ ἡ εὐαγγελικὴ φησὶν ἱστορία ὅτι ὤφθη τοῖς μαθηταῖς ἐν ἑτέρᾳ μορφῇ. Δείκνυσι γὰρ ὅτι τὸ πνευματικὸν σῶμα σαρκὸς ὀφθαλμοῖς οὐχ ὁρᾶται, εἰ μὴ πρὸς ἑτέραν ἀλλοιωθῇ παραδόξως μορφήν. Ἀλλοιοῦται καὶ γὰρ κατὰ πρόδοσιν τῆς κεκριμένης
 nissimus Anastasius astipulator, in suo De resurrectione libello ita ad verbum dissertans: «Clausis januis ingressus est Dominus, et discipulis manus ostendit; et illud quidem secundum naturam fecit. Natura enim comparatum est, ut spirituale corpus solida quæque, nullo prohibente, pervadat; hoc vero secundum dispensationem ostenditur, ut corpus, quod perpessum fuerat, resurrexisse jam crederent.» Reliquum est igitur ut hæc facta fuerint, quemadmodum laudati divini Patres affirmant, ut resurrectio crederetur, et ut illum ipsum qui crucifixus fuerat, et non alium, resurrexisse intelligerent. His concinens et Dominus ipse discipulis inquiebat: «Videte manus meas, quia ego sum.» Si hæc autem ita se habent, absurdum omnino est proprio nos ratiocinio persuasos aliter evangelica et divina dicta accipere; siquidem talia et eos ipsos in primis sancto Spiritu afflatos edisserentes habemus. Sed quid multis hæc diducere oportet? Nisi, secundum aurea eloquentiæ flumina fundentem Joannem, dicimus clavorum formas discipulorum gratia certo consilio ostensas fuisse, necessarium omnino est affirmare, fore ut ex mortuis resurrecturi, quorum ipse Christus primogenitus fuit, tune ita resurgant quemadmodum et terra defossi sunt in antecessum, sive nocumentum habentes, sive alio modo corpora detruncata ferentes (44). Et spiritus quidem non erat Domini corpus, ut trepidi discipuli existimabant, secus enim coram illis non manducasset; non vulneres illæ ejus pedes exosculate essent; non ipse Dominus dixisset: «Spiritus carnem et ossa non habet, sicut me videtis habere.» Quamobrem spiritus quidem Domini corpus non erat, subtile vero pariter, et leve, et spirituale, etpote a sanctissimo Spiritu (45) gubernatum. Nisi enim res ita se habuisset, haud equidem unius horæ spatio in diversis locis apparuisset; non heri visum et cognitum, inadspicuum hodie visumque fuisset. Cum enim, ut diximus, in- corruptibile evasisset, corruptibilibus oculis facile nec videbatur nec cognoscebatur, sed quando tantum ipse volebat, quemadmodum cum discipulis concedebat ut ipsum intuerentur. Et istinc ipsum est quod evangelista Joannes dicebat: «Manifestavit Jesus semetipsum discipulis suis, cum a mortuis resurrexisset.» Manifestavit enim dicens aperte ostendit, eum a discipulis non aliter post resurrectionem visum fuisse quam si indulgentia quadam in eos uteretur, quam si in aliam (46)
 
 
@@ -1034,8 +494,7 @@ dicunt fieri hoc mediante cerebro. Alii voluerunt nervos nihil esse aliud quam v
 I. Cum in cerebro arteriarum nervorumque nulla appareat per anastomoses conjunctio.
 II. Læsa vel secta in capite arteria convulsionem non excitet.
 III. Distinctus nervorum in cerebro exortus, ut arteriarum in corde, videatur.
-Erasistratus putavit a dura matre prodire.
-Hodie cum Galeno statuunt medici complures, alios nervos oriri a cerebro, alios a medulla spinali. Q[u]os omnes refutat αὐτοψία.
+Erasistratus putavit a dura matre prodire. Hodie cum Galeno statuunt medici complures, alios nervos oriri a cerebro, alios a medulla spinali. Q[u]os omnes refutat αὐτοψία.
 Finis et usus est, facultatem animalem cum spiritu animali a cerebro acceptam instar canalium afferre ad partes :
 I. Sensorias, ut oculos, aures; etc.
 II. Motorius, ut musculos ad motum.
@@ -1086,7 +545,7 @@ Et hæc quidem de iis qui vitam Deo gratam hic vixere, sufficienter oratio demon
 
 
 [753] {#pg.158.753}
-753 EPISTOLA VI. 754 ρίσκονται. Οἱ μὲν γὰρ φωτὸς ἔργα διαπραξάμενος ή dem, ii qui mundati fuerint, habere comperientur. πλήρεις φωτὸς ἐξανίστανται· οἱ δὲ σκότους ἔργα θησαυρίσαντες ἑαυτοῖς σκότου τηνικαῦτα μεστοί, καὶ ἁπλῶς εἰπεῖν, τοιοῦτοι κατὰ τὴν κρίσιν ἀνί. στανται ἅπαντες ὁποῖοι τῇ γῇ κατεβλήθησαν ἐν τῷ τῆς ἐξόδου καιρῷ. Καὶ τοῦτο δηλῶν ὁ πάμμεγας Παύλος έλεγεν· «Εκαστος ἐν τῷ ἰδίῳ τάγματι ἀναστήσεται. ο 'Αρκεῖ τοσαῦτα. Τοῖς γὰρ ἐχέφροσι κατὰ σὲ καὶ εἰς λόγος ἀρκεῖ πρὸς τὴν κρείττονος εὕρεσιν. Κατὰ γὰρ τὸν σοφὸν Σολομῶντα, ο Δίδου σοφῷ ἀφορμὴν, καὶ σοφώτερος ἔσται. ο - ΕΠΙΣΤΟΛΗ Γ. Τῷ αὐτῷ Ἰωάννῃ τῷ Ασπιώτη Ετι καὶ τοῦτο ἡπόρηται, εἰ ἄρσεν καὶ θῆλυ τὰ τῶν ἀνθρώπων ἐγερθήσονται σώματα. B Ili enim qui lucis opera egerint, luce ple: i excitahuntur; qui autem tenebrarum opera sibi congesserint, tenebris tunc obsiti erunt. Et. ut uno verbo dicam, tales jndicii die omnes resurgent, quales tempore obitus terra sepulti fuerint. Et hoc manifestans maximus Paulus dicebat: Unusquisque in suo ordine resurget '. . Talia ac tanta suffic iunt. Prudentibus enim viris, qualis tu es, et unum verhum ad ejus, quod sufficit, inventionem satis est. Juxta enim sapientem Salomonem, ‹ Da causam sapienti, et sapientior erit (69). » EPISTOLA VI. - Aa eumdem Joannem Aspiotam. Adhuc et hoc quæritur, an cum maris et feminæ discrimine hominum corpora resurrectura sint. Εφ' οἷς ἀπόρηκας, ὦ ὁσιώτατε ἄνερ, Πῶς ἐκ νε· οκρῶν ἀναστήσονται τὰ τῶν ἀνθρώπων, λέγων, σώματα, καὶ ποίῳ σχήματι ; καὶ εἰ ἔστι διαφορὰ ἄῤῥε νός τε καὶ θήλεος· ἀμηχανία καὶ ἡμᾶς οὐ μικρά πολύν ἤδη κατέχει καιρόν· ἐφ᾽ ᾧ καὶ πρὸς ἰσχύος οὐκ ἔχομεν εὐχερῶ; ἐπὶ τούτοι; ἀπόκρισιν δοῦναι σαι. Εἰ γὰρ καὶ αὐτὸς ὁ μέγας Αθανάσιος, ὁ Συναΐτης το θεῖος Αναστάσιος, ὁ Νύσσης θεῖος Γρηγόριος, καὶ τῶν ἁγίων ἕτεροι ἐπιλύειν ἐοί. κασι τὸ παρὰ σοῦ σήμερον ἐπαπορούμενον, ἀλλὰ καὶ οὕτως ὀκνηρότερον διακείμεθα πρός γε τὸ τὰ τοιαῦτα κατεξετάζειν καὶ ὑπὲρ τῶν τοιούτων μάχεσθαι. Τίνος ἕνεκεν ; Οτι παρὰ πᾶσιν σχεδόν ἀμφιβάλλεται ταῦτα, τῆς ἐκκλησιαστικῆς ἅτε δή – παραδόσεως ἔξω φέρεσθαι λογιζόμενα. Αλλ' · ἐπειδὴ καταναγκάζεις τέως ἡμᾶς ἐπὶ μέσου προ θεἶναί σοι τὰ τῶν διαληφθέντων ἁγίων ῥητά, ὡς ἐντεῦθεν ἐπιγνῶναι σε τίς τε ἡ δύναμις αὐτῶν καὶ ὅπως λαμβάνειν αὐτὰ χρή, καὶ τί τὸ συναγόμενον ἐκεῖθεν ἡμῖν, ἰδοὺ καταπειθεῖ; ἔχεις πρὸς τοῦτο καὶ μὴ βουλομένους ἡμᾶς. Καὶ εἰ βούλῃ πρὸ τῶν ἄλλων αὐτῷ τῷ θειοτάτῳ πρόσχες Αθανασίῳ. Ἐν γὰρ τοῖς πρὸς Ἀντίοχον Κεφαλαίοις οὕτω λέγων εὔρηται· « "Ωσπερ ἕνα ἄνθρωπον ἐποίησεν ἀπ' ἀρχῆς ὁ Θεός, οὕτως ἐν τῇ παλιγγενεσίᾳ πάντες εἰς ἄνθρω τὸς ἀνιστάμεθα·, τοῦτ' ἔστι, πᾶσα ἀνθρώπου εἰκὼν ὁμοία ἔσται τότε τῆς τοῦ Ἀδὰμ εἰκόνος καὶ πλάσεως καὶ μεγέθους καὶ σχήματος. Δίδ οὐκ ἔστιν ἐν τῇ ἀναστάσει ἄρσεν καὶ θῆλυ, καὶ μικρὺς καὶ μέ- D erunt, nec facierum figurarumque discrimen (70). Circa ea de quibus, vir sanctissime, dubitasti, quomodo, quærens, a mortuis corpora hominum resurrectura sint, et quali figura, et an masculi et . feminæ discrimen in iis futurum sit, diu est quod hæsitatio non modica et inopia consilii nos torquent, quandoquidem eæ nobis vires non suppe . tant, ut facile tibi super his respondere valeamus. Si enim et magnus ipse Athanasius, et divinus ille Anastasius Sinaites, et divinus Gregorius Ny、senus, et sanctorum reliqui controversiam quæ iodie a te proponitur, resolvere viderentur, tamen ejusmodi scrutari et super talibus concurrere pigrarenιur. Cur? Quia fere ab omnibus de iis ambigitnr quæ estra ecclesiastica traditionis Gnes C evagari reputantur. Sed quia nos interim laudatorum sanc:orum dicta in medium tibi proferre co· gis, ut quæ eorum vis, ėt quomodo ea accipienda sint, et quid nos ex illis colligamus, exinde cognoscas, ecce nos, licet inviti, morem in hoc tibi gerimus. Et, si vis, ipsi in primis divinissimo Athanasio aurem præbe; in Capitibus enim ad Antiochum ita dicere deprehenditur : « Quemadmodum Deus ab initio unum tantum hominem. fecit, ita in regeneratione unus homo omnes resurgemus ; › hoc est euñcia bominis imago similis · erit tunc imaginis, et dctionis, et magnitudinis, et Siguræ Adami. Propterea mas et ſemina, parvus et magnus, niger et flavus, in resurrectione non 1 1 Cor. xv, 25. sunt, nuptias a Deo fuisse primis parentibus interdictas, easque nomine arboris scientia: boni et mali significatas, ut Moses Bar-Cephas libro De Paradiso, et Aben-Ezra, cujus opinionis meminit August. lib. xt, De Genes. ad lite Nil autem magis ridiculum quam quod Glycas probare contendit, primum hominem nullo sexu creatum fuisse alioque modo quam conjugali satione, genus humanum multiplicandum fuisse, si Adamus non peccasset. Mirabilis Augustinus lib. τιν, De civil. Dei, capp. 21-20, nulla egregie preclare disputat, unde hujus sententiæ falsitatem facile est arguere. Nihil est enim unde suspicemur ind: ccus fuisse innocentibus hominibus conjugali complexu copulari, cum nullum tum libidinis malum, peccato non admisso interventurum fuisset. Poterit cruditus lector fandata loca consulere ; nam ipse prolixitatis metu haec tantum ex capite 21 adducere contentus sum : Absit itaque ut credamus illos conjuges in paradiso constitutos per hanc libidinem, de qua erubescendo eadem membra texerunt, impleturos fuisse quod in sua benedictione Deus dixit, ‹ Crescite et multiplicamini, et implete terram. » Post peccatum quippe orta est hæc libido: post peccatum eam natura non imprudens, anissa potestate, cui corpus ex omni parte serviebat, sonsit, attendit, erubuit, operuit. Illa vero benedictio nuptiarum, ut conjugati crescercnt, et multiplicarentur, et implerent
+ρίσκονται. Οἱ μὲν γὰρ φωτὸς ἔργα διαπραξάμενος ή dem, ii qui mundati fuerint, habere comperientur. πλήρεις φωτὸς ἐξανίστανται· οἱ δὲ σκότους ἔργα θησαυρίσαντες ἑαυτοῖς σκότου τηνικαῦτα μεστοί, καὶ ἁπλῶς εἰπεῖν, τοιοῦτοι κατὰ τὴν κρίσιν ἀνί. στανται ἅπαντες ὁποῖοι τῇ γῇ κατεβλήθησαν ἐν τῷ τῆς ἐξόδου καιρῷ. Καὶ τοῦτο δηλῶν ὁ πάμμεγας Παύλος έλεγεν· «Εκαστος ἐν τῷ ἰδίῳ τάγματι ἀναστήσεται. ο 'Αρκεῖ τοσαῦτα. Τοῖς γὰρ ἐχέφροσι κατὰ σὲ καὶ εἰς λόγος ἀρκεῖ πρὸς τὴν κρείττονος εὕρεσιν. Κατὰ γὰρ τὸν σοφὸν Σολομῶντα, ο Δίδου σοφῷ ἀφορμὴν, καὶ σοφώτερος ἔσται. ο - ΕΠΙΣΤΟΛΗ Γ. Τῷ αὐτῷ Ἰωάννῃ τῷ Ασπιώτη Ετι καὶ τοῦτο ἡπόρηται, εἰ ἄρσεν καὶ θῆλυ τὰ τῶν ἀνθρώπων ἐγερθήσονται σώματα. B Ili enim qui lucis opera egerint, luce ple: i excitahuntur; qui autem tenebrarum opera sibi congesserint, tenebris tunc obsiti erunt. Et. ut uno verbo dicam, tales jndicii die omnes resurgent, quales tempore obitus terra sepulti fuerint. Et hoc manifestans maximus Paulus dicebat: Unusquisque in suo ordine resurget '. . Talia ac tanta suffic iunt. Prudentibus enim viris, qualis tu es, et unum verhum ad ejus, quod sufficit, inventionem satis est. Juxta enim sapientem Salomonem, ‹ Da causam sapienti, et sapientior erit (69). » EPISTOLA VI. - Aa eumdem Joannem Aspiotam. Adhuc et hoc quæritur, an cum maris et feminæ discrimine hominum corpora resurrectura sint. Εφ' οἷς ἀπόρηκας, ὦ ὁσιώτατε ἄνερ, Πῶς ἐκ νε· οκρῶν ἀναστήσονται τὰ τῶν ἀνθρώπων, λέγων, σώματα, καὶ ποίῳ σχήματι ; καὶ εἰ ἔστι διαφορὰ ἄῤῥε νός τε καὶ θήλεος· ἀμηχανία καὶ ἡμᾶς οὐ μικρά πολύν ἤδη κατέχει καιρόν· ἐφ᾽ ᾧ καὶ πρὸς ἰσχύος οὐκ ἔχομεν εὐχερῶ; ἐπὶ τούτοι; ἀπόκρισιν δοῦναι σαι. Εἰ γὰρ καὶ αὐτὸς ὁ μέγας Αθανάσιος, ὁ Συναΐτης το θεῖος Αναστάσιος, ὁ Νύσσης θεῖος Γρηγόριος, καὶ τῶν ἁγίων ἕτεροι ἐπιλύειν ἐοί. κασι τὸ παρὰ σοῦ σήμερον ἐπαπορούμενον, ἀλλὰ καὶ οὕτως ὀκνηρότερον διακείμεθα πρός γε τὸ τὰ τοιαῦτα κατεξετάζειν καὶ ὑπὲρ τῶν τοιούτων μάχεσθαι. Τίνος ἕνεκεν ; Οτι παρὰ πᾶσιν σχεδόν ἀμφιβάλλεται ταῦτα, τῆς ἐκκλησιαστικῆς ἅτε δή – παραδόσεως ἔξω φέρεσθαι λογιζόμενα. Αλλ' · ἐπειδὴ καταναγκάζεις τέως ἡμᾶς ἐπὶ μέσου προ θεἶναί σοι τὰ τῶν διαληφθέντων ἁγίων ῥητά, ὡς ἐντεῦθεν ἐπιγνῶναι σε τίς τε ἡ δύναμις αὐτῶν καὶ ὅπως λαμβάνειν αὐτὰ χρή, καὶ τί τὸ συναγόμενον ἐκεῖθεν ἡμῖν, ἰδοὺ καταπειθεῖ; ἔχεις πρὸς τοῦτο καὶ μὴ βουλομένους ἡμᾶς. Καὶ εἰ βούλῃ πρὸ τῶν ἄλλων αὐτῷ τῷ θειοτάτῳ πρόσχες Αθανασίῳ. Ἐν γὰρ τοῖς πρὸς Ἀντίοχον Κεφαλαίοις οὕτω λέγων εὔρηται· « "Ωσπερ ἕνα ἄνθρωπον ἐποίησεν ἀπ' ἀρχῆς ὁ Θεός, οὕτως ἐν τῇ παλιγγενεσίᾳ πάντες εἰς ἄνθρω τὸς ἀνιστάμεθα·, τοῦτ' ἔστι, πᾶσα ἀνθρώπου εἰκὼν ὁμοία ἔσται τότε τῆς τοῦ Ἀδὰμ εἰκόνος καὶ πλάσεως καὶ μεγέθους καὶ σχήματος. Δίδ οὐκ ἔστιν ἐν τῇ ἀναστάσει ἄρσεν καὶ θῆλυ, καὶ μικρὺς καὶ μέ- D erunt, nec facierum figurarumque discrimen (70). Circa ea de quibus, vir sanctissime, dubitasti, quomodo, quærens, a mortuis corpora hominum resurrectura sint, et quali figura, et an masculi et . feminæ discrimen in iis futurum sit, diu est quod hæsitatio non modica et inopia consilii nos torquent, quandoquidem eæ nobis vires non suppe . tant, ut facile tibi super his respondere valeamus. Si enim et magnus ipse Athanasius, et divinus ille Anastasius Sinaites, et divinus Gregorius Ny、senus, et sanctorum reliqui controversiam quæ iodie a te proponitur, resolvere viderentur, tamen ejusmodi scrutari et super talibus concurrere pigrarenιur. Cur? Quia fere ab omnibus de iis ambigitnr quæ estra ecclesiastica traditionis Gnes C evagari reputantur. Sed quia nos interim laudatorum sanc:orum dicta in medium tibi proferre co· gis, ut quæ eorum vis, ėt quomodo ea accipienda sint, et quid nos ex illis colligamus, exinde cognoscas, ecce nos, licet inviti, morem in hoc tibi gerimus. Et, si vis, ipsi in primis divinissimo Athanasio aurem præbe; in Capitibus enim ad Antiochum ita dicere deprehenditur : « Quemadmodum Deus ab initio unum tantum hominem. fecit, ita in regeneratione unus homo omnes resurgemus ; › hoc est euñcia bominis imago similis · erit tunc imaginis, et dctionis, et magnitudinis, et Siguræ Adami. Propterea mas et ſemina, parvus et magnus, niger et flavus, in resurrectione non 1 1 Cor. xv, 25. sunt, nuptias a Deo fuisse primis parentibus interdictas, easque nomine arboris scientia: boni et mali significatas, ut Moses Bar-Cephas libro De Paradiso, et Aben-Ezra, cujus opinionis meminit August. lib. xt, De Genes. ad lite Nil autem magis ridiculum quam quod Glycas probare contendit, primum hominem nullo sexu creatum fuisse alioque modo quam conjugali satione, genus humanum multiplicandum fuisse, si Adamus non peccasset. Mirabilis Augustinus lib. τιν, De civil. Dei, capp. 21-20, nulla egregie preclare disputat, unde hujus sententiæ falsitatem facile est arguere. Nihil est enim unde suspicemur ind: ccus fuisse innocentibus hominibus conjugali complexu copulari, cum nullum tum libidinis malum, peccato non admisso interventurum fuisset. Poterit cruditus lector fandata loca consulere ; nam ipse prolixitatis metu haec tantum ex capite 21 adducere contentus sum : Absit itaque ut credamus illos conjuges in paradiso constitutos per hanc libidinem, de qua erubescendo eadem membra texerunt, impleturos fuisse quod in sua benedictione Deus dixit, ‹ Crescite et multiplicamini, et implete terram. » Post peccatum quippe orta est hæc libido: post peccatum eam natura non imprudens, anissa potestate, cui corpus ex omni parte serviebat, sonsit, attendit, erubuit, operuit. Illa vero benedictio nuptiarum, ut conjugati crescercnt, et multiplicarentur, et implerent
 
 
 [756] {#pg.158.756}
@@ -1118,96 +577,11 @@ servandos genusque propagandum blanda quadam illecebra potenter attraherentur. (
 
 
 [761] {#pg.158.761}
-ἐνεχθείη καὶ ἄλογον γένεσιν. Εἰ γὰρ ἅμα τῇ παραγωγῇ τοῦ Ἀδὰμ καὶ ἡ ἄλογος αὕτη συμπαρήγετο
-κατασκευή, Θύραν ἀντιλογίας ἦν ἐντεῦθεν ἀνεῳγμένην ἰδεῖν· ἐπ' αὐτὸν γὰρ τὴν Θεὸν ἡ αἰτίασις διεβαινεν ἄν, ὡς μετὰ τοιαύτης παραγαγόντα κατασκευῆς τὸν Ἀδάμ· ἐφ' ᾧ οὐκ ἔδει τηνικαῦτα συμπαραχθῆναι αὐτήν, ὥς γε δοκεῖ τέως ἡμῖν.
-Εἰ δὲ καὶ τοῦτο προτείνουσί τινες, ὅτι κατὰ τὴν
-ἑαυτοῦ πρόγνωσιν ὁ Θεὸς τὴν τοιαύτην δέδωκε τῷ
-ἀνθρώπῳ κατασκευὴν ἀπ' ἀρχῆς, καλῶς τοῦτο προτείνουσι, καὶ δεχόμεθα τὸν λόγον αὐτῶν εὐπαράδεκτος γάρ. Ἀλλ' εὐθὺς ἀνθυποφέρομεν οὕτω καὶ
-ἡμεῖς, λέγοντες, Εἰ κατὰ θείαν πρόγνωσιν ἡ κτηνώδης αὐτὴ κατασκευὴ τῷ Ἀδὰμ ἐδίδοτο καταρχάς, ἵνα
-τί μὴ καὶ θνητὴν αὐτὴν ἔπλασε, καὶ φθορᾷ ὑποκείμενην,
-ἐπειδὴ φθορᾷ καὶ θνητότητι περιπίπτοντα τοῦτον ἑώρα
-μετὰ βραχύ; ἵνα τί μὴ καὶ τὴν Εὔαν αὐτίκα παρήγαγε, καὶ γίμῳ γάμου συνέζευξεν αὐτούς, ἐπειδήπερ
-οὐκ ᾔνδει τὸ συμβησόμενον; ἵνα τί μὴ καὶ σάρκα
-παχεῖαν ἐνέδυσεν αὐτοὺς ἐξ ἀρχῆς, καὶ τὰ λοιπὰ
-πάντα παρήγαγεν, ἐν οἷς αὐτοὺς κατεδίκασεν ὕστερον; Ἀλλ' οὐδέν τι τοιαῦτον ἐποίησε, δόξαι θέλων
-ἐντεῦθεν ὁποῖον εἶναι ἐβούλετο τὸ τῶν χειρῶν αὐτοῦ φιλοτέχνημα. Διὰ γὰρ τοῦτο καὶ μόνον αὐτὸν
-παρήγαγε καὶ ἀφθαρσίᾳ τετίμηκε καὶ κατὰ τοὺς
-ἀγγέλους πληθύνεσθαι ἤθελε· διὰ τοῦτο καὶ ψυχῆς
-αὐτῷ μετέδωκε νοερᾶς, βουλόμενος αὐτὸν εἶναι καὶ
-ἀθάνατον ἐς τὸ διηνεκές, ὡς ὁ χρυσοῦς τὴν γλῶττάν
-φησι. Καὶ οὐ ταῦτα δὲ μόνον, ἀλλὰ καὶ βασιλέα τῶν
-ἐπιγείων πάντων κατέστησε τὸν ἄνθρωπον ὁ Θεός.
-Ὅρα γὰρ ὅτι καὶ λέων αὐτῷ καὶ πάρδαλις ὑπετάσσετο, καὶ τὰ λοιπὰ πάντα θηρία δουλικῷ παρίσταντο σχήματι. Καὶ ἤγαγε γάρ, φησί, τὰ ζῶα πρὸς
-τὸν Ἀδὰμ τοῦ ἰδεῖν τί καλέσει αὐτά. Οὕτω μὲν
-οὖν ἀπ' ἀρχῆς ἤθελε καὶ εἶναι καὶ διάγειν τὸν ἄνθρωπον ὁ Θεός· ἀλλ' ἐξ ἀβουλίας ἐκεῖνος ὑποτέμνει
-τὰ τῆς ἀρχῆς, σχημάτων ὑποπίπτει διαφορᾷ,
-καὶ ἄλλος ἐξ ἄλλου γίνεται. Καὶ τοῦτο Δαβὶδ ὁ
-θεῖος ὑπεμφαίνων ἔλεγεν· Ἄνθρωπος ἐν τιμῇ ὢν οὐ
-συνῆκε. Παρασυνεβλήθη τοῖς ἀνοήτοις κτήνεσι, καὶ
-ὡμοιώθη αὐτοῖς. Εἰ δὲ ταῦτα οὕτως ἔχει, πάντως
-οὐκ εὔλογον ἀπερισκέπτως οὕτω καὶ συναρπάζεσθαι τοῖς λόγοις, ὅτι ἐκ προγνώσεως ὁ Θεὸς μετὰ
-τοιαύτης κατασκευῆς παρήγαγε τὸν Ἀδὰμ ἀπ' ἀρχῆς· εἴ γε καὶ μᾶλλον ὁ Συνατὴς Θεῖος Ἀναστάσιος
-ἐν τῷ Περὶ ἀναστάσεως λόγῳ αὐτοῦ καὶ τάδε κατὰ
-ῥῆμα λέγων εὕρηται· Διπλῆ τίς ἐστιν ἡ τῆς φύσεως ἡμῶν κατασκευή, ἥ τε πρὸς τὸ θεῖον ὡμοιωμένη καλὴ πρὸς τὴν διαφορὰν ταύτην τῶν σχημά-
-A set, si unquam ab animæ quiete excidens ad bel-
-luinam hanc et irrationalem generationem devo-
-veretur. Si enim una cum Adami productione et
-structura ipsa irrationalis producta fuisset, con-
-tradictionis portam inde apertam videre erat (77). In
-ipsuni enim Deum culpa refunderetur, utpote il-
-lum, qui Adamum ita constructum produxisset.
-Quamobrem hanc tunc structuram una cum illo
-produci non oportebat, ut nobis quidem videtur.
-Si qui vero, eo quod omnia præsenserit Deus,
-ita hominem a principio construxisse pertendunt,
-recte hæc pertendunt, et eorum sermonem recipi-
-mus; dignus enim est, qui facile recipiatur; sed
-statim contra subinferimus, ita nos etiam dicen-
-tes: Si secundum divinam præsensionem belluina
-hæc structura Adamo a principio data est, cur-
-nam mortalem etiam ipsum, et corruptioni
-obnoxium Deus non formavit, quando corruptioni
-et mortalitati paulo post hunc subjiciendum
-intuebatur? Quidnam et Evam non statim pro-
-duxit, eósque nuptiarum lege conjugavit, siquidem
-quod eventurum esset, non ignorabat? Cur et
-crassa carne eos a principio non induit, et cetera
-omnia produxit, ad quæ eos postea damnavit?
-Sed nihil hujusmodi fecit, ostendere exinde vo-
-lens, quale manuum suarum opificium esse vellet.
-Propterea enim et solum ipsum produxit, et im-
-mortalitate honoravit, et angelorum instar multi-
-plicari volebat. Propterea et animam ipsi, quæ in-
-telligentia præstaret, tribuit, immortalem eum in
-perpetuum esse volens, quemadmodum aurea lin-
-gua conspicuus affirmat, Et non ista tantum, ve-
-rum etiam terrenorum omnium regem Deus ho-
-minem constituit (78). Vide enim et leonem, et
-pardalin ei subjectos fuisse, et reliquas immanes
-bestias ipsi servili figura astitisse. « Adduxit
-enim, inquit, animalia ad Adam, ut videret quo-
-modo ea vocaret. » Ita igitur a principio et esse
-et vivere hominem Deus volebat. Sed propter
-imprudentiam et temeritatem, principatus ille di-
-gnitatem præcidit, figurarum discrimini subjacet,
-et ex alio alius evadit. Et hoc divinus David signi-
-ficans dicebat: « Homo cum in honore esset non
-intellexit, comparatus est jumentis insipientibus,
-et similis factus est illis. » Si vero hæc ita se ha-
-bent, absurdum omnino est tam inconsiderate
-illis sermonibus abripi, ex præsensione videlicet
-Deum hujusmodi forma instructum Adamum a
-principio produxisse; siquidem divinus ille
-Anastasius Sinaites, in suo De resurrectione libro,
-et hæc ipsa ad verbum dicere comperitur: « Du-
-est ad ipsum. » Hæc sententia ex Platone in Sy n-
-posio petita esse videtur, cui perperam assensum
-præstitit Eugubinus in Cosmopœa; quanquam Plato-
-nis fabellam ab divina historia non multum ablu-
-dere censet Eusebius libro xii τῆς Προπαρσκ.,
-cap. 12.
-(78) Vide Isidoram Pelusiotam Epistola xv
-L. b. lll. Vide Epist. ii et Epist. iv nostri Glyca
+ἐνεχθείη καὶ ἄλογον γένεσιν. Εἰ γὰρ ἅμα τῇ παραγωγῇ τοῦ Ἀδὰμ καὶ ἡ ἄλογος αὕτη συμπαρήγετο κατασκευή, Θύραν ἀντιλογίας ἦν ἐντεῦθεν ἀνεῳγμένην ἰδεῖν· ἐπ' αὐτὸν γὰρ τὴν Θεὸν ἡ αἰτίασις διεβαινεν ἄν, ὡς μετὰ τοιαύτης παραγαγόντα κατασκευῆς τὸν Ἀδάμ· ἐφ' ᾧ οὐκ ἔδει τηνικαῦτα συμπαραχθῆναι αὐτήν, ὥς γε δοκεῖ τέως ἡμῖν.
+Εἰ δὲ καὶ τοῦτο προτείνουσί τινες, ὅτι κατὰ τὴν ἑαυτοῦ πρόγνωσιν ὁ Θεὸς τὴν τοιαύτην δέδωκε τῷ ἀνθρώπῳ κατασκευὴν ἀπ' ἀρχῆς, καλῶς τοῦτο προτείνουσι, καὶ δεχόμεθα τὸν λόγον αὐτῶν εὐπαράδεκτος γάρ. Ἀλλ' εὐθὺς ἀνθυποφέρομεν οὕτω καὶ ἡμεῖς, λέγοντες, Εἰ κατὰ θείαν πρόγνωσιν ἡ κτηνώδης αὐτὴ κατασκευὴ τῷ Ἀδὰμ ἐδίδοτο καταρχάς, ἵνα τί μὴ καὶ θνητὴν αὐτὴν ἔπλασε, καὶ φθορᾷ ὑποκείμενην, ἐπειδὴ φθορᾷ καὶ θνητότητι περιπίπτοντα τοῦτον ἑώρα μετὰ βραχύ; ἵνα τί μὴ καὶ τὴν Εὔαν αὐτίκα παρήγαγε, καὶ γίμῳ γάμου συνέζευξεν αὐτούς, ἐπειδήπερ οὐκ ᾔνδει τὸ συμβησόμενον; ἵνα τί μὴ καὶ σάρκα παχεῖαν ἐνέδυσεν αὐτοὺς ἐξ ἀρχῆς, καὶ τὰ λοιπὰ πάντα παρήγαγεν, ἐν οἷς αὐτοὺς κατεδίκασεν ὕστερον; Ἀλλ' οὐδέν τι τοιαῦτον ἐποίησε, δόξαι θέλων ἐντεῦθεν ὁποῖον εἶναι ἐβούλετο τὸ τῶν χειρῶν αὐτοῦ φιλοτέχνημα. Διὰ γὰρ τοῦτο καὶ μόνον αὐτὸν παρήγαγε καὶ ἀφθαρσίᾳ τετίμηκε καὶ κατὰ τοὺς ἀγγέλους πληθύνεσθαι ἤθελε· διὰ τοῦτο καὶ ψυχῆς αὐτῷ μετέδωκε νοερᾶς, βουλόμενος αὐτὸν εἶναι καὶ ἀθάνατον ἐς τὸ διηνεκές, ὡς ὁ χρυσοῦς τὴν γλῶττάν φησι. Καὶ οὐ ταῦτα δὲ μόνον, ἀλλὰ καὶ βασιλέα τῶν ἐπιγείων πάντων κατέστησε τὸν ἄνθρωπον ὁ Θεός. Ὅρα γὰρ ὅτι καὶ λέων αὐτῷ καὶ πάρδαλις ὑπετάσσετο, καὶ τὰ λοιπὰ πάντα θηρία δουλικῷ παρίσταντο σχήματι. Καὶ ἤγαγε γάρ, φησί, τὰ ζῶα πρὸς τὸν Ἀδὰμ τοῦ ἰδεῖν τί καλέσει αὐτά. Οὕτω μὲν οὖν ἀπ' ἀρχῆς ἤθελε καὶ εἶναι καὶ διάγειν τὸν ἄνθρωπον ὁ Θεός· ἀλλ' ἐξ ἀβουλίας ἐκεῖνος ὑποτέμνει τὰ τῆς ἀρχῆς, σχημάτων ὑποπίπτει διαφορᾷ, καὶ ἄλλος ἐξ ἄλλου γίνεται. Καὶ τοῦτο Δαβὶδ ὁ θεῖος ὑπεμφαίνων ἔλεγεν· Ἄνθρωπος ἐν τιμῇ ὢν οὐ συνῆκε. Παρασυνεβλήθη τοῖς ἀνοήτοις κτήνεσι, καὶ ὡμοιώθη αὐτοῖς. Εἰ δὲ ταῦτα οὕτως ἔχει, πάντως οὐκ εὔλογον ἀπερισκέπτως οὕτω καὶ συναρπάζεσθαι τοῖς λόγοις, ὅτι ἐκ προγνώσεως ὁ Θεὸς μετὰ τοιαύτης κατασκευῆς παρήγαγε τὸν Ἀδὰμ ἀπ' ἀρχῆς· εἴ γε καὶ μᾶλλον ὁ Συνατὴς Θεῖος Ἀναστάσιος ἐν τῷ Περὶ ἀναστάσεως λόγῳ αὐτοῦ καὶ τάδε κατὰ ῥῆμα λέγων εὕρηται· Διπλῆ τίς ἐστιν ἡ τῆς φύσεως ἡμῶν κατασκευή, ἥ τε πρὸς τὸ θεῖον ὡμοιωμένη καλὴ πρὸς τὴν διαφορὰν ταύτην τῶν σχημά-
+A set, si unquam ab animæ quiete excidens ad bel- luinam hanc et irrationalem generationem devo- veretur. Si enim una cum Adami productione et structura ipsa irrationalis producta fuisset, con- tradictionis portam inde apertam videre erat (77). In ipsuni enim Deum culpa refunderetur, utpote il- lum, qui Adamum ita constructum produxisset. Quamobrem hanc tunc structuram una cum illo produci non oportebat, ut nobis quidem videtur.
+Si qui vero, eo quod omnia præsenserit Deus, ita hominem a principio construxisse pertendunt, recte hæc pertendunt, et eorum sermonem recipi- mus; dignus enim est, qui facile recipiatur; sed statim contra subinferimus, ita nos etiam dicen- tes: Si secundum divinam præsensionem belluina hæc structura Adamo a principio data est, cur- nam mortalem etiam ipsum, et corruptioni obnoxium Deus non formavit, quando corruptioni et mortalitati paulo post hunc subjiciendum intuebatur? Quidnam et Evam non statim pro- duxit, eósque nuptiarum lege conjugavit, siquidem quod eventurum esset, non ignorabat? Cur et crassa carne eos a principio non induit, et cetera omnia produxit, ad quæ eos postea damnavit? Sed nihil hujusmodi fecit, ostendere exinde vo- lens, quale manuum suarum opificium esse vellet. Propterea enim et solum ipsum produxit, et im- mortalitate honoravit, et angelorum instar multi- plicari volebat. Propterea et animam ipsi, quæ in- telligentia præstaret, tribuit, immortalem eum in perpetuum esse volens, quemadmodum aurea lin- gua conspicuus affirmat, Et non ista tantum, ve- rum etiam terrenorum omnium regem Deus ho- minem constituit (78). Vide enim et leonem, et pardalin ei subjectos fuisse, et reliquas immanes bestias ipsi servili figura astitisse. « Adduxit enim, inquit, animalia ad Adam, ut videret quo- modo ea vocaret. » Ita igitur a principio et esse et vivere hominem Deus volebat. Sed propter imprudentiam et temeritatem, principatus ille di- gnitatem præcidit, figurarum discrimini subjacet, et ex alio alius evadit. Et hoc divinus David signi- ficans dicebat: « Homo cum in honore esset non intellexit, comparatus est jumentis insipientibus, et similis factus est illis. » Si vero hæc ita se ha- bent, absurdum omnino est tam inconsiderate illis sermonibus abripi, ex præsensione videlicet Deum hujusmodi forma instructum Adamum a principio produxisse; siquidem divinus ille Anastasius Sinaites, in suo De resurrectione libro, et hæc ipsa ad verbum dicere comperitur: « Du-
+est ad ipsum. » Hæc sententia ex Platone in Sy n- posio petita esse videtur, cui perperam assensum præstitit Eugubinus in Cosmopœa; quanquam Plato- nis fabellam ab divina historia non multum ablu- dere censet Eusebius libro xii τῆς Προπαρσκ., cap. 12. (78) Vide Isidoram Pelusiotam Epistola xv L. b. lll. Vide Epist. ii et Epist. iv nostri Glyca
 
 
 [764] {#pg.158.764}
@@ -1218,218 +592,17 @@ Hujusmodi igitur formavit hominem Deus a principio, et talem ipsi sublimem et an
 
 
 [765] {#pg.158.765}
-δερματίνου χιτῶνος περβολή· οὐδὲ γὰρ συμπεφυκὼς οὗτος τῇ νοερᾷ φύσει καθὰ τοῖς ἀλόγοις ἐγένετο·
-ἀλλ᾽ ὕστερον ἐπετίθη κολάζων τὴν μὴ συνιέντα, τίς
-τε πρότερον ἦν, καὶ οἵας ἀρχῆθεν ἠξίωτο παρὰ τοῦ
-Θεοῦ τιμῆς. Ἀλλὰ κἀνταῦθα προσέχειν ἄξιον. Εἰ
-γὰρ ἐξ ἀβουλίας ὁ πρῶτος ἄνθρωπος, ὡς ὁ λόγος
-ἔδειξε, τὴν πρὸς τὰ ἄλογα ζῷα κατεκρίθη ὁμοίωσιν, πῶς λοιπὸν ἀπ᾽ ἀρχῆς προτεῖναι ταύτην ἐκείνῳ
-εἴπωμεν, τῷ κατ᾽ εἰκόνα δηλαδὴ γεγενημένῳ Θεοῦ,
-συνιδεῖν ὅλως οὐκ ἔχομεν· εἴγε καὶ μᾶλλον οὐ θέλει
-κατακρίνειν ἐκ προγνώσεως ὁ Θεός. Εἰ γὰρ τοῦτο
-ἦν, οὐκ ἂν ὅλως ἔπλασε τὸν Ἀδάμ, οὐκ ἂν αὐτῷ
-προητοίμασε τὸν παράδεισον· ἅτε δὴ καὶ ἐκ προγνώσεως ὁρῶν αὐτὸν εἰς ἁμαρτίαν κατόλισθαίνοντα.
-Δέδεικται οὖν ἐκ πολλῶν ὅτι πρὸ τῆς ἁμαρτίας ὁ
-ἄνθρωπος θειότερόν τι χρῆμα καὶ ὑψηλότερον ἦν·
-ὅτι καὶ κατ᾽ εἰκόνα Θεοῦ παραχθῆναι αὐτὸν ἡ ἁγία
-διδάσκει Γραφή· μετὰ δὲ ταῦτα, ἡνίκα δηλαδὴ τῆς
-πρὸς τοὺς ἀγγέλους ὁμοτιμίας ἐξέστη, τοῖς ἀνοήτοις
-κτήνεσιν ὅμοιος γέγονε· καὶ τούτου χάριν ὁ μακάριος ἐθρήνει Δαβίδ, «Οἴμοι, » λέγων, « ὅτι ἄνθρωπος
-ἐν τιμῇ ὢν οὐ συνῆκε. Παρασυνεβλήθη τοῖς ἀνοήτοις κτήνεσι καὶ ὡμοιώθη αὐτοῖς. »
-Ἀλλὰ φορτικὰ ταῦτά τινες ἡγοῦνται καὶ τοῦ ὀρθοῦ λόγου πόῤῥω που πίπτοντα. Καλῶς ἐπὶ τούτῳ
-ποιοῦσι· πλὴν ἀξιοῦμεν αὐτοὺς εἰπεῖν τίς ἡ κατὰ
-τὸ ἄρσεν καὶ θῆλυ διαφορὰ, καὶ πῶς αὐτὴν, ἐκ τοῦ
-ἀλόγου μέρους ὑπάρχουσαν, ὡς ὁ Νύσσης φησὶ, τῇ
-ἰδίᾳ εἰκόνι κατέμιξεν ὕστερον· τέ τὸ ὑψηλὸν τῆς
-κτίσεως, ὅπερ εἶχε πρότερον ὁ Ἀδάμ· καὶ τίς ὁ
-κτηνώδης καὶ ἄλογος τῆς ἐξ ἀλλήλων διαδοχῆς τρόπος ὁ ἐμφυτευθεὶς μετὰ ταῦτα τῇ ἀνθρωπότητι· τίς
-ἡ ἀγγελικὴ μεγαλοφυΐα ἣν εἶχε πρότερον ὁ κατ᾽
-εἰκόνα γεγενημένος Θεοῦ· καὶ τί τὸ τῆς ἀλόγου
-κατασκευῆς ἴδιωμα τὸ μετὰ ταῦτα ἐπὶ τὸν ἄνθρωπον ἐνεχθέν; Τίς ἡ τιμὴ ἐκείνη δι᾽ ἣν ὀδύρεται ὁ
-Δαβίδ, καὶ κατὰ τί τοῖς ἀνοήτοις ὡμοιώθη κτήνεσι
-πεσὼν ἐκεῖθεν ὁ ἄνθρωπος; Ἔτι λεγέτωσαν ἡμῖν τίς
-ἡ αἰτία δι᾽ ἣν ὁ Θεὸς μετὰ τὸ παραγαγεῖν, ὡς εἴρηται, τὸν κατ᾽ εἰκόνα τῶν τῶν σχημάτων ὑπήνεγκε
-διαφοράν. Τοῦτο ἀξιοῦμεν μαθεῖν, ὅτε τῆς ἀκολουθίας ἐκπίπτειν ἔοικε, κατὰ τὸ δοκοῦν τέως ἡμῖν. Εἰ
-γὰρ ἄγαμον ἐβούλετο κατὰ τοὺς ἀγγέλους ἔχον τὸ
-γένος τὸ ἀνθρώπινον, καὶ τίνος ἕνεκεν εἰσάγει τὸ
-θῆλυ, καὶ βοηθὸν αὐτὸν ἐπονομάζει; Ἢ παραπλησίως
-τοῖς κτήνεσι καὶ αὐτὸν ἤθελε διάγειν τὸν ἄνθρωπον,
-καὶ πῶς λοιπὸν ἔπλαττε μόνον αὐτὸν κατ᾽ ἀρχάς,
-καὶ τοῦτο πλάσιν ὑψηλὴν καὶ ἰσάγγελον; Πῶς δὲ καὶ
-αὐτὸς ὁ Κύριος πρὸς τὸ τέλειον ἐνάγων τὸν ἄνθρωπον, « Ἄφες τὰ πάντα, » φησὶ, « καὶ δεῦρο ἀκολούθει μοι; » Τίς ἡ τελειότης ἐκείνη; Καὶ ποῖος ὁ
-ταύτης καιρός; Εὔδηλον οὖν ὅτι πρὸ τῆς τοῦ θήλεος
-παραγωγῆς ὑψηλοτέρα τις ἦν ἡ τοῦ ἀνθρώπου ζωή.
-Εἰ γὰρ ἄρσεν καὶ θῆλυ ἐξ ἀρχῆς αὐτῆς ἐποίησε αὐτοὺς, πῶς ἡ Εὔα παρῆγε τὸ ὕστερον, μετὰ τὸ
-πλασθῆναι δηλαδὴ τὸν Ἀδάμ, μετὰ τὸ καθίσαι βασιλέα, μετὰ τὸ ἀγαγεῖν τὸν Θεὸν τὰ ζῷα πάντα πρὸς
-intelligenti naturæ ita cogitatum, quemadmodum
-ratione carentibus animalibus. Sed novissime ea
-Deus addidit, puniens eum, qui quisiam antea es-
-set, et quali a principio honore a Deo dignatus
-fuerat, non intellexit. Sed propterea animus inten-
-dendus est. Si enim primus homo, ut jam nostra
-demonstravit oratio, propter temeritatem et stul-
-titiam similitudine cum brutis animantibus damna-
-tus est, quomodo reliquum sit, ut hanc illi a prin-
-cipio affuisse dicamus, illi videlicet qui ad Dei
-imaginem conditus fuerat, intelligere omnino non
-possumus. Et eo magis, quod præscientia Deus
-condemnare non vult. Si enim res ita se haberet,
-omnino utique non formasset Adamum, non ei uti-
-que paradisum præparasset, ut ille qui sua præ-
-scientia eum in peccatum prolabentem videbat.
-Ostensum est igitur multimodis, ante peccatum
-hominem divinius quiddam, sublimiusque fuisse;
-et quia ad Dei etiam imaginem ipsum productum
-fuisse sancta Scriptura nos docet. Postea vero eum
-ex æquali cum angelis honore dejectus est, jumentis
-evasit insipientibus similis. Et hac de causa beatus
-David lamentabatur, « Hei mihi! dicens, quod homo
-cum in honore esset non intellexit, comparatus est
-jumentis insipientibus, et similis factus est illis. »
-Sed gravia hæc quidam existimant, et quæ
-procul a recta ratione ferantur. Bene insuper
-faciunt; verumtamen eos, ut dicant, rogamus,
-quodnam est maris et feminæ discrimen, et quo-
-modo illud ex irrationali parte constans, ut Nysse-
-nus ait, propriæ imagini novissime admiscuit?
-quæ conditionis sublimitas quam prius Adamus
-habebat? quis belluinus et irrationalis successonis
-ex invicem modus qui postea humanæ naturæ insi-
-tus est? quæ angelica excellentia, quam prius
-habebat ille, qui ad Dei imaginem factus fuerat?
-et quæ irrationalis structuræ proprietas quæ ho-
-mini deinceps inducta fuit? quis honor ille de quo
-David queritur, et secundum quid jumentis insi-
-pientibus similis evasit, qui inde excidit homo?
-Dicant insuper nobis quid in causa fuerit, cur Deus,
-postquam hominem ad imaginem suam, ut dictum
-est, produxisset, hoc figurarum discrimen subintro-
-duxerit. Hæc discere volumus. Consectaria enim
-exsistere non videntur, ut et nos quidem opinamur.
-Si enim volebat Deus ut angelorum instar genus
-humanum sine nuptiis permaneret, qua de causa
-feminam induxit, et adjutorium illam nominavit?
-Si vero simili cum jumentis ratione ipsum homi-
-nem degere volebat, quidnam solum ipsum ab
-initio formavit, et conditione quidem sublimi et
-angeliis pari? Quomodo vero et ipse Dominus ad
-perfectionem id ducens, « Dimitte omnia, inquit,
-et veniens sequere me. » Quænam est illa perfectio?
-et quale hujus tempus? Patet igitur ante feminæ
-productionem, sublimiorem quandam vitam homi-
-nem vixisse. Si enim ab ipso initio masculum et
-feminam fecit eos, cur Eva novissime processit,
-postquam Adamus videlicet formatus fuerat; post-
+δερματίνου χιτῶνος περβολή· οὐδὲ γὰρ συμπεφυκὼς οὗτος τῇ νοερᾷ φύσει καθὰ τοῖς ἀλόγοις ἐγένετο· ἀλλ᾽ ὕστερον ἐπετίθη κολάζων τὴν μὴ συνιέντα, τίς τε πρότερον ἦν, καὶ οἵας ἀρχῆθεν ἠξίωτο παρὰ τοῦ Θεοῦ τιμῆς. Ἀλλὰ κἀνταῦθα προσέχειν ἄξιον. Εἰ γὰρ ἐξ ἀβουλίας ὁ πρῶτος ἄνθρωπος, ὡς ὁ λόγος ἔδειξε, τὴν πρὸς τὰ ἄλογα ζῷα κατεκρίθη ὁμοίωσιν, πῶς λοιπὸν ἀπ᾽ ἀρχῆς προτεῖναι ταύτην ἐκείνῳ εἴπωμεν, τῷ κατ᾽ εἰκόνα δηλαδὴ γεγενημένῳ Θεοῦ, συνιδεῖν ὅλως οὐκ ἔχομεν· εἴγε καὶ μᾶλλον οὐ θέλει κατακρίνειν ἐκ προγνώσεως ὁ Θεός. Εἰ γὰρ τοῦτο ἦν, οὐκ ἂν ὅλως ἔπλασε τὸν Ἀδάμ, οὐκ ἂν αὐτῷ προητοίμασε τὸν παράδεισον· ἅτε δὴ καὶ ἐκ προγνώσεως ὁρῶν αὐτὸν εἰς ἁμαρτίαν κατόλισθαίνοντα.
+Δέδεικται οὖν ἐκ πολλῶν ὅτι πρὸ τῆς ἁμαρτίας ὁ ἄνθρωπος θειότερόν τι χρῆμα καὶ ὑψηλότερον ἦν· ὅτι καὶ κατ᾽ εἰκόνα Θεοῦ παραχθῆναι αὐτὸν ἡ ἁγία διδάσκει Γραφή· μετὰ δὲ ταῦτα, ἡνίκα δηλαδὴ τῆς πρὸς τοὺς ἀγγέλους ὁμοτιμίας ἐξέστη, τοῖς ἀνοήτοις κτήνεσιν ὅμοιος γέγονε· καὶ τούτου χάριν ὁ μακάριος ἐθρήνει Δαβίδ, «Οἴμοι, » λέγων, « ὅτι ἄνθρωπος ἐν τιμῇ ὢν οὐ συνῆκε. Παρασυνεβλήθη τοῖς ἀνοήτοις κτήνεσι καὶ ὡμοιώθη αὐτοῖς. »
+Ἀλλὰ φορτικὰ ταῦτά τινες ἡγοῦνται καὶ τοῦ ὀρθοῦ λόγου πόῤῥω που πίπτοντα. Καλῶς ἐπὶ τούτῳ ποιοῦσι· πλὴν ἀξιοῦμεν αὐτοὺς εἰπεῖν τίς ἡ κατὰ τὸ ἄρσεν καὶ θῆλυ διαφορὰ, καὶ πῶς αὐτὴν, ἐκ τοῦ ἀλόγου μέρους ὑπάρχουσαν, ὡς ὁ Νύσσης φησὶ, τῇ ἰδίᾳ εἰκόνι κατέμιξεν ὕστερον· τέ τὸ ὑψηλὸν τῆς κτίσεως, ὅπερ εἶχε πρότερον ὁ Ἀδάμ· καὶ τίς ὁ κτηνώδης καὶ ἄλογος τῆς ἐξ ἀλλήλων διαδοχῆς τρόπος ὁ ἐμφυτευθεὶς μετὰ ταῦτα τῇ ἀνθρωπότητι· τίς ἡ ἀγγελικὴ μεγαλοφυΐα ἣν εἶχε πρότερον ὁ κατ᾽ εἰκόνα γεγενημένος Θεοῦ· καὶ τί τὸ τῆς ἀλόγου κατασκευῆς ἴδιωμα τὸ μετὰ ταῦτα ἐπὶ τὸν ἄνθρωπον ἐνεχθέν; Τίς ἡ τιμὴ ἐκείνη δι᾽ ἣν ὀδύρεται ὁ Δαβίδ, καὶ κατὰ τί τοῖς ἀνοήτοις ὡμοιώθη κτήνεσι πεσὼν ἐκεῖθεν ὁ ἄνθρωπος; Ἔτι λεγέτωσαν ἡμῖν τίς ἡ αἰτία δι᾽ ἣν ὁ Θεὸς μετὰ τὸ παραγαγεῖν, ὡς εἴρηται, τὸν κατ᾽ εἰκόνα τῶν τῶν σχημάτων ὑπήνεγκε διαφοράν. Τοῦτο ἀξιοῦμεν μαθεῖν, ὅτε τῆς ἀκολουθίας ἐκπίπτειν ἔοικε, κατὰ τὸ δοκοῦν τέως ἡμῖν. Εἰ γὰρ ἄγαμον ἐβούλετο κατὰ τοὺς ἀγγέλους ἔχον τὸ γένος τὸ ἀνθρώπινον, καὶ τίνος ἕνεκεν εἰσάγει τὸ θῆλυ, καὶ βοηθὸν αὐτὸν ἐπονομάζει; Ἢ παραπλησίως τοῖς κτήνεσι καὶ αὐτὸν ἤθελε διάγειν τὸν ἄνθρωπον, καὶ πῶς λοιπὸν ἔπλαττε μόνον αὐτὸν κατ᾽ ἀρχάς, καὶ τοῦτο πλάσιν ὑψηλὴν καὶ ἰσάγγελον; Πῶς δὲ καὶ αὐτὸς ὁ Κύριος πρὸς τὸ τέλειον ἐνάγων τὸν ἄνθρωπον, « Ἄφες τὰ πάντα, » φησὶ, « καὶ δεῦρο ἀκολούθει μοι; » Τίς ἡ τελειότης ἐκείνη; Καὶ ποῖος ὁ ταύτης καιρός; Εὔδηλον οὖν ὅτι πρὸ τῆς τοῦ θήλεος παραγωγῆς ὑψηλοτέρα τις ἦν ἡ τοῦ ἀνθρώπου ζωή. Εἰ γὰρ ἄρσεν καὶ θῆλυ ἐξ ἀρχῆς αὐτῆς ἐποίησε αὐτοὺς, πῶς ἡ Εὔα παρῆγε τὸ ὕστερον, μετὰ τὸ πλασθῆναι δηλαδὴ τὸν Ἀδάμ, μετὰ τὸ καθίσαι βασιλέα, μετὰ τὸ ἀγαγεῖν τὸν Θεὸν τὰ ζῷα πάντα πρὸς
+intelligenti naturæ ita cogitatum, quemadmodum ratione carentibus animalibus. Sed novissime ea Deus addidit, puniens eum, qui quisiam antea es- set, et quali a principio honore a Deo dignatus fuerat, non intellexit. Sed propterea animus inten- dendus est. Si enim primus homo, ut jam nostra demonstravit oratio, propter temeritatem et stul- titiam similitudine cum brutis animantibus damna- tus est, quomodo reliquum sit, ut hanc illi a prin- cipio affuisse dicamus, illi videlicet qui ad Dei imaginem conditus fuerat, intelligere omnino non possumus. Et eo magis, quod præscientia Deus condemnare non vult. Si enim res ita se haberet, omnino utique non formasset Adamum, non ei uti- que paradisum præparasset, ut ille qui sua præ- scientia eum in peccatum prolabentem videbat.
+Ostensum est igitur multimodis, ante peccatum hominem divinius quiddam, sublimiusque fuisse; et quia ad Dei etiam imaginem ipsum productum fuisse sancta Scriptura nos docet. Postea vero eum ex æquali cum angelis honore dejectus est, jumentis evasit insipientibus similis. Et hac de causa beatus David lamentabatur, « Hei mihi! dicens, quod homo cum in honore esset non intellexit, comparatus est jumentis insipientibus, et similis factus est illis. »
+Sed gravia hæc quidam existimant, et quæ procul a recta ratione ferantur. Bene insuper faciunt; verumtamen eos, ut dicant, rogamus, quodnam est maris et feminæ discrimen, et quo- modo illud ex irrationali parte constans, ut Nysse- nus ait, propriæ imagini novissime admiscuit? quæ conditionis sublimitas quam prius Adamus habebat? quis belluinus et irrationalis successonis ex invicem modus qui postea humanæ naturæ insi- tus est? quæ angelica excellentia, quam prius habebat ille, qui ad Dei imaginem factus fuerat? et quæ irrationalis structuræ proprietas quæ ho- mini deinceps inducta fuit? quis honor ille de quo David queritur, et secundum quid jumentis insi- pientibus similis evasit, qui inde excidit homo? Dicant insuper nobis quid in causa fuerit, cur Deus, postquam hominem ad imaginem suam, ut dictum est, produxisset, hoc figurarum discrimen subintro- duxerit. Hæc discere volumus. Consectaria enim exsistere non videntur, ut et nos quidem opinamur. Si enim volebat Deus ut angelorum instar genus humanum sine nuptiis permaneret, qua de causa feminam induxit, et adjutorium illam nominavit? Si vero simili cum jumentis ratione ipsum homi- nem degere volebat, quidnam solum ipsum ab initio formavit, et conditione quidem sublimi et angeliis pari? Quomodo vero et ipse Dominus ad perfectionem id ducens, « Dimitte omnia, inquit, et veniens sequere me. » Quænam est illa perfectio? et quale hujus tempus? Patet igitur ante feminæ productionem, sublimiorem quandam vitam homi- nem vixisse. Si enim ab ipso initio masculum et feminam fecit eos, cur Eva novissime processit, postquam Adamus videlicet formatus fuerat; post-
 
 
 [768] {#pg.158.768}
-αὐτὸν, μετὰ τὸ ὑποταγῆναι ταῦτα αὐτῷ, μετὰ τὸ
-λαχεῖν ἐξ αὐτοῦ τὰς ἐπονομασίας αὐτῶν; πῶ. Ἔλεγε
-μετὰ ταῦτα πάντα, «Ποιήσωμεν αὐτῷ βοηθόν; »
-εἴγε καὶ ἤθελυ παρῂν ἐξ ἀρχῆς. Κατὰ τί δὲ καὶ
-βοηθῆσαι τῷ Ἀδὰμ ἔμαλλεν, εἰ μή γε τῆς ψυχῆς
-ἐξέπιπτε λήξεως; «Ἡνίκα γὰρ ἡ τελειότης αὐτῷ
-ἀπεγινώσκετο, τηνικαῦτα καὶ βοηθὸν αὐτῷ παρὰ
-Θεοῦ ἐδίδετο. Τίνος ἕνεκεν; Ὥστε τὸ τῶν ἀνθρώπων
-γένος ἐντεῦθεν εἰς πλῆθος ἐλθεῖν. Φαίνεται λοιπὸν
-ὡς, εἴπερ ὑπακούων ἔμεινεν ὁ Ἀδάμ, εἴπερ οὐκ
-ἐξέστη τῆς πρὸς τοὺς ἀγγέλους ὁμοτιμίας; οὐκ
-ἂν ἐδέηθη τῆς ἀπὸ τοῦ θήλεος βοηθείας. Ἐδεήθη
-δὲ ὅμως ὡς ἤδη ἐκπίπτων ἐκείνου τοῦ τρόπου
-καθ' ὃν οἱ ἄγγελοι πρὸς πλῆθος ηὐξήθησαν. Καὶ
-τοῦτό ἐστιν ὃ ὁ Νύσσης ἄνωθεν ἔλεγε «Διὰ τοῦτο
-κατέμιξέ τι καὶ τοῦ ἀλόγου τῇ ἰδίᾳ εἰκόνι ὁ Θεὸς,
-τουτέστιν ἄρσεν καὶ θῆλυ αὐτοὺς ἐποίησε » τοῦτο
-γὰρ μοίρας ἀλόγου δοκεῖ τῷ θείῳ Πατρί· ἐπεὶ
-τοιοῦτον οὐκ ἔστιν οὐδὲν ἐν τῇ θείᾳ καὶ μακαρίᾳ
-φύσει, ὥστε πρὸς ἐκείνην ὁμοίωσιν τινα φέρειν ἐκ
-τούτου τὸν ἄνθρωπον. Οὐκοῦν εἰ διὰ τὴν παρεκτροπὴν ἡ κατὰ τὸ ἄρρεν καὶ θῆλυ διαφορὰ κατεμίγη
-παρὰ Θεοῦ τῇ εἰκόνι αὐτοῦ, φαίνεται πάντως ὅτι
-καταρχὰς ἐλευθέρα τῆς τοιαύτης ἐτύγχανε διαφορᾶς,
-ἡ εἰκὼν· εἰ δὲ παχυμερῶς οὕτω τὸ Γράμμα φησι
-τὸ ἱερὸν, ὅτι ὁ Θεὸς ἀπ' ἀρχῆς ἐποίησεν, ἀλλ' οὐκ
-ἐντεῦθεν, ὡς οἶμαι, τῇ τοῦ λόγου συγκαταβάσει
-κεχρῆσθαι πρὸς ἀπολο; ἴαν ἄξιαν - ὅρα γὰρ ὅτι πρὸς
-Ἰουδαίους ἐποιεῖτο τὸν λόγον ὁ Κύριος, ἡνίκα προσελθόντες αὐτῷ ἐπηρώτων αὐτὸν εἰ ἔξεστι τῷ ἀνδρὶ
-κατὰ πᾶσαν αἰτίαν ἀπολύειν τὴν γυναῖκα αὐτοῦ.
-Ἔνθεν τοι καὶ παιδεύων αὐτοὺς μὴ τοιαῦτα φρονεῖν,
-«Ἄρσεν, » ἔλεγε, «καὶ θῆλυ ἐποίησε κατ' ἀρχάς; ὁ
-Θεὸς· » καὶ, «Οὓς ὁ Θεὸς ἥνωσεν, ἄνθρωπος μὴ
-χωριζέτω. » Συγκαταβάσεως οὖν, ὡς οἶμαι, ταῦτα
-τὰ ῥήματα. Εἰ μὴ γὰρ τοῦτο ἦν, εἰ κατὰ πρῶτον
-σκοπὸν ἡ τοῦ θήλεος γέγονε παραγωγὴ τῷ θείῳ, οὐκ
-ἂν αὐτὸς ὁ Κύριος ὕστερον τὴν ἀπ' αὐτοῦ διάστασιν
-ἐπραγματεύετο· ὃ γὰρ ἐπέτρεπε κατ' ἀρχὰς, πῶς
-εὐμεθόδως ἐκώλυεν ὕστερον, «Ἄφες τὰ πάντα, »
-λέγων, «καὶ ἄρας τὸν σταυρὸν ἀκολούθει μοι; » Κατὰ
-συγχώρησιν οὖν ἡ τοῦ θήλεος παραγωγή, κατὰ συγχώρησιν ὁ γάμος. Ὅθεν ἐπαίνων ἐστέρηται· ὡς
-χρυσοῦς τὴν γλῶτταν φησι. Πρὸς δέ γε τοῖς εἰρημένοις καὶ ὁ θειότατος ἔλεγε Κύριλλος «Εἰ κατὰ
-συγγνώμην ὁ γάμος, ὡς ὁ μακάριος Παῦλός φησι,
-πῶς ἀρετὴ δύναται εἶναι τὸ συγγνώμην θεραπευόμενον; » Εὐλόγως οὖν ὁ γάμος ἐπαίνων ἐστέρηται·
-ὅτι οὐκ ἔστιν ἀρετὴ κατὰ συγχώρησιν γάρ. Ἀλλὰ
-μὴ τὸν λόγον ἀπόπεμπε τοῦτον. Ὅρα γὰρ ὅτι καὶ
-ὁ Θεολόγος Γρηγόριος τὴν ἐκ τοῦ γάμου γενομένην
-ἡμῖν γένεσιν νυκτερινὴν ὀνομάζει καὶ δούλην καὶ
-ἐμπαθῆ. Καὶ οὐκ ἀντιλέγομεν αὐτῷ τούτου ἕνεκεν.
-Εἰ γὰρ καὶ γέγονε τίμιος ὁ γάμος ὡς εὐλογηθεὶς
-ἀπὸ Θεοῦ διά τε τὴν πιδοπικίαν· εἰ καὶ ἀνέγκλητόν ἐστι τὸ πρᾶγμα, κατὰ τὸν οὕτως εἰπόντα· Εἰ δὲ
-inducens. (GLYCAS, part. I Annat.)
-quam rex consederat; postquam animalia omnia
-veus ad ipsum adduxerat; postquam hæc eidem
-subjecta fuerant; postquam ab ipso sua nomina
-acceperant? Quomodo post hæc omnia dixit:
-«Faciamus ei adjutorium (79), » si quidem femina a
-principio aderat? In quonam Adamo auxiliari vo-
-luisset, si animæ quiete et tranquillitate minime
-exciderat? Quando enim perfectio valere ab ipso
-jussa est, tunc ei adjutorium a Deo datum est. Qua
-de causa? Ut hominum exinde genus multiplicare-
-tur. Cæterum elucet, si obediens Adamus perman-
-sisset, si ex pari cum angelis honore non se deje-
-cisset, fore ut feminæ adjutorio minime indigeret.
-Indignit vero ut ille, qui ea ratione jam exciderat,
-qua angeli multiplicati sunt. Et hoc est, quod su-
-perius Nyssenus dicebat: Propterea irrationalis eli-
-quid propriæ imagini Deus admiscuit, hoc est,
-masculum et feminam fecit eos. Hoc enim sortis
-esse irrationalis divino Patri videtur, quandoquidem
-nihil tale in illa divina et beata natura reperitur,
-ut aliquam cum illa, similitudinem homo ex hoc
-ferre possit. Si igitur propter a recto tramite erro-
-rem, maris et feminæ differentia (80) a Deo propriæ
-imagini admista est, elucet omnino hanc imagi-
-nem hæc discrimine liberam a principio fuisse. Si
-vero ita crasso modo sacra Littera dicit, Deum id
-ab initio fecisse, non hinc tamen, ut arbitror, hac
-sermonis indulgentia ad defensionem abutendum
-est. Vide enim sermonem ad Judæos habuisse
-Dominum, cum attendentes ad illum interrogave-
-runt an liceret viro quæcunque de causa suam
-uxorem dimittere, adque eosdem ejusmodi minime
-sentire docentem dixisse: «Masculum et feminam
-fecit a principio Deus; » et: «Quos Deus conjunxit,
-homo non separet. » Condescensionis hæc, ut arbi-
-tror, verba sunt. Nisi enim ita esset, si secundum
-primam intentionem femina a Deo producta esset,
-non ipse Dominus deinde separationem ab illa
-quæsivisset. Quod enim principio permisit, quo-
-modo recte novissime vetuit, Dimitte omnia, dicens,
-et tollens crucem me sequere. Secundum veniam igitur
-feminæ productio, secundum veniam nuptiæ, quare
-laude privatæ sunt, ut linguam aurens ait. Præter
-ea vero quæ dicta sunt, divinissimus etiam Cyril-
-lus dicebat: «Si secundum veniam nuptiæ, ut
-beatus Paulus inquit, quomodo virtus esse potest
-quod venia curatum est? » Jure igitur nuptiæ non
-laudantur, quia virtus non sunt, siquidem ex ve-
-nia. Neque hunc sermonem abjicio. Vide enim
-Theologum etiam Gregorium nostrum ex nuptiis
-generationem nocturnam, et servam, et ægrotam
-nominare, nec propterea ipsi contradicimus. Si
-enim honorabiles nuptiæ fuere, utpote quæ propter
-sobolis susceptionem a Deo benedictæ fuere; si res
-est justa eum qui ita loquitur, inculpabilis. Si
-vero et uxorem duxeris, non peccasti, sed in pec-
+αὐτὸν, μετὰ τὸ ὑποταγῆναι ταῦτα αὐτῷ, μετὰ τὸ λαχεῖν ἐξ αὐτοῦ τὰς ἐπονομασίας αὐτῶν; πῶ. Ἔλεγε μετὰ ταῦτα πάντα, «Ποιήσωμεν αὐτῷ βοηθόν; » εἴγε καὶ ἤθελυ παρῂν ἐξ ἀρχῆς. Κατὰ τί δὲ καὶ βοηθῆσαι τῷ Ἀδὰμ ἔμαλλεν, εἰ μή γε τῆς ψυχῆς ἐξέπιπτε λήξεως; «Ἡνίκα γὰρ ἡ τελειότης αὐτῷ ἀπεγινώσκετο, τηνικαῦτα καὶ βοηθὸν αὐτῷ παρὰ Θεοῦ ἐδίδετο. Τίνος ἕνεκεν; Ὥστε τὸ τῶν ἀνθρώπων γένος ἐντεῦθεν εἰς πλῆθος ἐλθεῖν. Φαίνεται λοιπὸν ὡς, εἴπερ ὑπακούων ἔμεινεν ὁ Ἀδάμ, εἴπερ οὐκ ἐξέστη τῆς πρὸς τοὺς ἀγγέλους ὁμοτιμίας; οὐκ ἂν ἐδέηθη τῆς ἀπὸ τοῦ θήλεος βοηθείας. Ἐδεήθη δὲ ὅμως ὡς ἤδη ἐκπίπτων ἐκείνου τοῦ τρόπου καθ' ὃν οἱ ἄγγελοι πρὸς πλῆθος ηὐξήθησαν. Καὶ τοῦτό ἐστιν ὃ ὁ Νύσσης ἄνωθεν ἔλεγε «Διὰ τοῦτο κατέμιξέ τι καὶ τοῦ ἀλόγου τῇ ἰδίᾳ εἰκόνι ὁ Θεὸς, τουτέστιν ἄρσεν καὶ θῆλυ αὐτοὺς ἐποίησε » τοῦτο γὰρ μοίρας ἀλόγου δοκεῖ τῷ θείῳ Πατρί· ἐπεὶ τοιοῦτον οὐκ ἔστιν οὐδὲν ἐν τῇ θείᾳ καὶ μακαρίᾳ φύσει, ὥστε πρὸς ἐκείνην ὁμοίωσιν τινα φέρειν ἐκ τούτου τὸν ἄνθρωπον. Οὐκοῦν εἰ διὰ τὴν παρεκτροπὴν ἡ κατὰ τὸ ἄρρεν καὶ θῆλυ διαφορὰ κατεμίγη παρὰ Θεοῦ τῇ εἰκόνι αὐτοῦ, φαίνεται πάντως ὅτι καταρχὰς ἐλευθέρα τῆς τοιαύτης ἐτύγχανε διαφορᾶς, ἡ εἰκὼν· εἰ δὲ παχυμερῶς οὕτω τὸ Γράμμα φησι τὸ ἱερὸν, ὅτι ὁ Θεὸς ἀπ' ἀρχῆς ἐποίησεν, ἀλλ' οὐκ ἐντεῦθεν, ὡς οἶμαι, τῇ τοῦ λόγου συγκαταβάσει κεχρῆσθαι πρὸς ἀπολο; ἴαν ἄξιαν - ὅρα γὰρ ὅτι πρὸς Ἰουδαίους ἐποιεῖτο τὸν λόγον ὁ Κύριος, ἡνίκα προσελθόντες αὐτῷ ἐπηρώτων αὐτὸν εἰ ἔξεστι τῷ ἀνδρὶ κατὰ πᾶσαν αἰτίαν ἀπολύειν τὴν γυναῖκα αὐτοῦ. Ἔνθεν τοι καὶ παιδεύων αὐτοὺς μὴ τοιαῦτα φρονεῖν, «Ἄρσεν, » ἔλεγε, «καὶ θῆλυ ἐποίησε κατ' ἀρχάς; ὁ Θεὸς· » καὶ, «Οὓς ὁ Θεὸς ἥνωσεν, ἄνθρωπος μὴ χωριζέτω. » Συγκαταβάσεως οὖν, ὡς οἶμαι, ταῦτα τὰ ῥήματα. Εἰ μὴ γὰρ τοῦτο ἦν, εἰ κατὰ πρῶτον σκοπὸν ἡ τοῦ θήλεος γέγονε παραγωγὴ τῷ θείῳ, οὐκ ἂν αὐτὸς ὁ Κύριος ὕστερον τὴν ἀπ' αὐτοῦ διάστασιν ἐπραγματεύετο· ὃ γὰρ ἐπέτρεπε κατ' ἀρχὰς, πῶς εὐμεθόδως ἐκώλυεν ὕστερον, «Ἄφες τὰ πάντα, » λέγων, «καὶ ἄρας τὸν σταυρὸν ἀκολούθει μοι; » Κατὰ συγχώρησιν οὖν ἡ τοῦ θήλεος παραγωγή, κατὰ συγχώρησιν ὁ γάμος. Ὅθεν ἐπαίνων ἐστέρηται· ὡς χρυσοῦς τὴν γλῶτταν φησι. Πρὸς δέ γε τοῖς εἰρημένοις καὶ ὁ θειότατος ἔλεγε Κύριλλος «Εἰ κατὰ συγγνώμην ὁ γάμος, ὡς ὁ μακάριος Παῦλός φησι, πῶς ἀρετὴ δύναται εἶναι τὸ συγγνώμην θεραπευόμενον; » Εὐλόγως οὖν ὁ γάμος ἐπαίνων ἐστέρηται· ὅτι οὐκ ἔστιν ἀρετὴ κατὰ συγχώρησιν γάρ. Ἀλλὰ μὴ τὸν λόγον ἀπόπεμπε τοῦτον. Ὅρα γὰρ ὅτι καὶ ὁ Θεολόγος Γρηγόριος τὴν ἐκ τοῦ γάμου γενομένην ἡμῖν γένεσιν νυκτερινὴν ὀνομάζει καὶ δούλην καὶ ἐμπαθῆ. Καὶ οὐκ ἀντιλέγομεν αὐτῷ τούτου ἕνεκεν. Εἰ γὰρ καὶ γέγονε τίμιος ὁ γάμος ὡς εὐλογηθεὶς ἀπὸ Θεοῦ διά τε τὴν πιδοπικίαν· εἰ καὶ ἀνέγκλητόν ἐστι τὸ πρᾶγμα, κατὰ τὸν οὕτως εἰπόντα· Εἰ δὲ inducens. (GLYCAS, part. I Annat.)
+quam rex consederat; postquam animalia omnia veus ad ipsum adduxerat; postquam hæc eidem subjecta fuerant; postquam ab ipso sua nomina acceperant? Quomodo post hæc omnia dixit: «Faciamus ei adjutorium (79), » si quidem femina a principio aderat? In quonam Adamo auxiliari vo- luisset, si animæ quiete et tranquillitate minime exciderat? Quando enim perfectio valere ab ipso jussa est, tunc ei adjutorium a Deo datum est. Qua de causa? Ut hominum exinde genus multiplicare- tur. Cæterum elucet, si obediens Adamus perman- sisset, si ex pari cum angelis honore non se deje- cisset, fore ut feminæ adjutorio minime indigeret. Indignit vero ut ille, qui ea ratione jam exciderat, qua angeli multiplicati sunt. Et hoc est, quod su- perius Nyssenus dicebat: Propterea irrationalis eli- quid propriæ imagini Deus admiscuit, hoc est, masculum et feminam fecit eos. Hoc enim sortis esse irrationalis divino Patri videtur, quandoquidem nihil tale in illa divina et beata natura reperitur, ut aliquam cum illa, similitudinem homo ex hoc ferre possit. Si igitur propter a recto tramite erro- rem, maris et feminæ differentia (80) a Deo propriæ imagini admista est, elucet omnino hanc imagi- nem hæc discrimine liberam a principio fuisse. Si vero ita crasso modo sacra Littera dicit, Deum id ab initio fecisse, non hinc tamen, ut arbitror, hac sermonis indulgentia ad defensionem abutendum est. Vide enim sermonem ad Judæos habuisse Dominum, cum attendentes ad illum interrogave- runt an liceret viro quæcunque de causa suam uxorem dimittere, adque eosdem ejusmodi minime sentire docentem dixisse: «Masculum et feminam fecit a principio Deus; » et: «Quos Deus conjunxit, homo non separet. » Condescensionis hæc, ut arbi- tror, verba sunt. Nisi enim ita esset, si secundum primam intentionem femina a Deo producta esset, non ipse Dominus deinde separationem ab illa quæsivisset. Quod enim principio permisit, quo- modo recte novissime vetuit, Dimitte omnia, dicens, et tollens crucem me sequere. Secundum veniam igitur feminæ productio, secundum veniam nuptiæ, quare laude privatæ sunt, ut linguam aurens ait. Præter ea vero quæ dicta sunt, divinissimus etiam Cyril- lus dicebat: «Si secundum veniam nuptiæ, ut beatus Paulus inquit, quomodo virtus esse potest quod venia curatum est? » Jure igitur nuptiæ non laudantur, quia virtus non sunt, siquidem ex ve- nia. Neque hunc sermonem abjicio. Vide enim Theologum etiam Gregorium nostrum ex nuptiis generationem nocturnam, et servam, et ægrotam nominare, nec propterea ipsi contradicimus. Si enim honorabiles nuptiæ fuere, utpote quæ propter sobolis susceptionem a Deo benedictæ fuere; si res est justa eum qui ita loquitur, inculpabilis. Si vero et uxorem duxeris, non peccasti, sed in pec-
 
 
 [769] {#pg.158.769}
@@ -1443,95 +616,11 @@ Opus erat igitur, o vir sanctissime, ut plerique tradunt, ut Adami ruina prius c
 
 
 [772] {#pg.158.772}
-insuper necessarium ut benedictionem ipsi partinuptiæ principium habuere. Quoniam igitur talis
-etiam antequam Adamus caderet, præveniens effecit. Post ejus enim lapsum creandi tempus amplius
-non erat; sed maledictio, et ira, dolor et moeror,
-vultus sudor in afflicta vita, pellicearum tunicarum
-amictus, et in terram reversio. Tali vero tempore
-costam auferre, Evam fabricare, et eis benedicere,
-que enim tunc benedictionis tempus, sed iræ et
-et antequam Adamus caderet, ex ejus costa
-Evam produxit, secundum veniam tamen omnires se habuisset, non maximus ille Paulus
-dixisset : • Bonum est mulieren non attingere. » Ει
-batur, et nisi secundum veniam feminam tunc
-mulierem minime attingere suasisset? Hinc enim
-sublimem et angelicæ conditioni parem vitam
-bere, et sublimem angelicæque parem vitam ante
-speratur, manifestius ostendit. Neque admirere proest? Animum adverte igitur. Qualis enim Adami
-illius constitutio fuerit gratia, quam exspectamus,
-et nuptiarum lege ligamur hodie, non utique ab
-ipso principio hæc lex data est, sed per indulgentiam posterius propter lapsum a perfectione. Quamait. Si igitur ut dictum est, per indulgentiam ipsum
-femineus sexus inductus est, et nuptiæ datæ sunt,
-necessarium omnino est et præterire aliquando
-hæc omnia, et tales inveniri tunc ex mortuis resur-
-Athanasius ad Antiochum inquit. Sed et divinissi-
-⚫ Omne alienum quod per peccatum in nos irreciparent, ut natura potens reperiretur, quando
-Evæ ædificatio festinabat, ut dictum est, Deus eam
-baud satis, ut arbitror, erat opportunum. Nemaledictionis, et aversionis, et mortis. Terra
-enim, inquit, es, et in terram abibis. Propterea
-ut superius dictum est. Etenim, nisi ita
-quid opus est prolixiori sermone uti, quandoquidem qui a principio produxit, ille in Paulo loqueproduxisset, haud posterius equidem per Paulum
-ostendit ante feminæ productionem aliam quamdam
-fuisse. Frop!erea enim alibi illam adducens dixit :
-• Qui potest capere capiat. > Hee autem ita se liafeminæ productionem fuisse, constitutio illa, quæ C
-pterea si cælibatum in futura vita Dominus promittit : Erunt, inquit,omnes ut angeli Dei (82). Quapropter Nyssenus ait, eam esse ad antiquam et priorem illam vitam regressum; quid pluribus deducere
-oportet primum hominem, et ejus vitæ institutionem æquali fuisse honore cum angelis, et vitam
-angelicam vixisse, quemadmodum superius dictum
-aperte demonstrat, utpote quæ profecto ad priorem
-illam regressus est, ut jam prædiximus. Si enim
-obrem et coronis privatur ut linguam aureus.
-gentes, qualis erat primus ille Adam, ut magnus
-mus Anastasius ita de his loqui deprehenditur.
-psit, tunc deponemus. » Si vero hæc ita se habent
-de femina ipsa quid dicere oportet? Si propter hoc
-tra quem egregie disputat Natal. Alexander, tom. 1.
-Histor. Eccles. Prim. Elat, dissert. 111, art. 2.
-(82) Quid hæc verba significent exponit Augustinus, lib. xxii De Civil. Dei, cap. 17.
+insuper necessarium ut benedictionem ipsi partinuptiæ principium habuere. Quoniam igitur talis etiam antequam Adamus caderet, præveniens effecit. Post ejus enim lapsum creandi tempus amplius non erat; sed maledictio, et ira, dolor et moeror, vultus sudor in afflicta vita, pellicearum tunicarum amictus, et in terram reversio. Tali vero tempore costam auferre, Evam fabricare, et eis benedicere, que enim tunc benedictionis tempus, sed iræ et et antequam Adamus caderet, ex ejus costa Evam produxit, secundum veniam tamen omnires se habuisset, non maximus ille Paulus dixisset : • Bonum est mulieren non attingere. » Ει batur, et nisi secundum veniam feminam tunc mulierem minime attingere suasisset? Hinc enim sublimem et angelicæ conditioni parem vitam bere, et sublimem angelicæque parem vitam ante speratur, manifestius ostendit. Neque admirere proest? Animum adverte igitur. Qualis enim Adami illius constitutio fuerit gratia, quam exspectamus, et nuptiarum lege ligamur hodie, non utique ab ipso principio hæc lex data est, sed per indulgentiam posterius propter lapsum a perfectione. Quamait. Si igitur ut dictum est, per indulgentiam ipsum femineus sexus inductus est, et nuptiæ datæ sunt, necessarium omnino est et præterire aliquando hæc omnia, et tales inveniri tunc ex mortuis resur- Athanasius ad Antiochum inquit. Sed et divinissi- ⚫ Omne alienum quod per peccatum in nos irreciparent, ut natura potens reperiretur, quando Evæ ædificatio festinabat, ut dictum est, Deus eam baud satis, ut arbitror, erat opportunum. Nemaledictionis, et aversionis, et mortis. Terra enim, inquit, es, et in terram abibis. Propterea ut superius dictum est. Etenim, nisi ita quid opus est prolixiori sermone uti, quandoquidem qui a principio produxit, ille in Paulo loqueproduxisset, haud posterius equidem per Paulum ostendit ante feminæ productionem aliam quamdam fuisse. Frop!erea enim alibi illam adducens dixit : • Qui potest capere capiat. > Hee autem ita se liafeminæ productionem fuisse, constitutio illa, quæ C pterea si cælibatum in futura vita Dominus promittit : Erunt, inquit,omnes ut angeli Dei (82). Quapropter Nyssenus ait, eam esse ad antiquam et priorem illam vitam regressum; quid pluribus deducere oportet primum hominem, et ejus vitæ institutionem æquali fuisse honore cum angelis, et vitam angelicam vixisse, quemadmodum superius dictum aperte demonstrat, utpote quæ profecto ad priorem illam regressus est, ut jam prædiximus. Si enim obrem et coronis privatur ut linguam aureus. gentes, qualis erat primus ille Adam, ut magnus mus Anastasius ita de his loqui deprehenditur. psit, tunc deponemus. » Si vero hæc ita se habent de femina ipsa quid dicere oportet? Si propter hoc tra quem egregie disputat Natal. Alexander, tom. 1. Histor. Eccles. Prim. Elat, dissert. 111, art. 2. (82) Quid hæc verba significent exponit Augustinus, lib. xxii De Civil. Dei, cap. 17.
 
 
 [774] {#pg.158.774}
-•
-77%
-A producta est, propterea videlicet, quod homo jam
-transgressus fuerat, et corruptioni subjectus, ut
-Damascenus Joannes ait, omnino nihil aliud, quam
-quia habitus hic præteribit, quia per peccatum in
-nos irrepsit, et tales omnes resurgent, qualis erat
-primus homo, ille videlicet qui ad imaginem Dei
-factus fuit. Etenim nisi id fuisset, haud certe Nyssenus regressum esse dixisset ad antiquam et
-priorem vitam, illam constitutionem quam spera -
-mus.
-Ostensum est igitur ex multis Deum æquali
-honore cum angelis primum hominem finxisse,
-qui volebat etiam eum eodem modo ac illos multiplicari. Propter transgressionem, quam sponte
-subiit, ut superius dictum est, talis inducta est
-condemnatio, mutarum scilicet pecudum similitudo.
-Nisi enim id fuisset, haud utique David lamentans :
-‹ Hei mihi, dixisset, homo cum_in honore esset
-non intellexit, comparatus est jumentis insipientibus, et similis factus est illis. » Et respice, sodes,
-ad ipsum primum hominem. Nisi enim assimilatus
-fuisset per peccatum jumentis; nisi per inobedientiam irrationalis constitutionis proprietatem ad se
-ipsum attraxisset; nisi angelico illo indumento se
-exutum vidisset, et alium ex alio statim factum,
-haud utique tantum erubuisset; haud utique folia
-ficus consuisset; haud utique a Deo ita se abscondisset. Et quomodo enim se non celaturus fuis -
-set? Sciunt omnes, qui ex illo genus deducunt,
-quanta verecundia illius fuerit magnitudo. Itaque
-ex condemnatione irrationalis hæc constitutio; et
-per hoc in ipsa etiam sola pudoris census circum -
-stetit. Sed hæc quidem peccatum conciliavit. Quoniam vero ante lapsum, sermo jam antevertens
-declaravit angelicæ magnificentiæ proximum primum illum hominem fuisse, qui ad imaginem videlieet Dei factus erat, exploratum omnino perspectumque est etiam in universitatis consummatione
-talem futurum a mortuis excitatum. Resurrectionis enim gratia nihil nobis aliud pollicetur, quam
-eorum qui ceciderunt in pristinum statum resurrectionem.
-Præter autem dicta etiam divinissimum Anastasium babemus his verbis disserentem : • Quoniam
-igitur in eo, qui ad imaginem Dei factus fuerat,
-non erat discrimen hoc, masculus videlicet et femina: neque enim in divina et beata imagine hujusmodi aliquid concipitur : neque post resurrectionem tale aliquid reliquum requirere oportet; quoniam transformabit tunc corpus humilitatis nostræ
-Servator. Si enim Nyssenus ait, Habitum irrationalis
-naturæ induit. post peccatum nos Deus, ex quo
-coilus et conceptio; partio, et sordes ; femina et
-nutrimentɑm, et tacitum ad perfectionem augmentum;
-florens alas, et senectus ; morbus et mors :
-manifestum omnino est nos esse iterum transformaturum, cum superinductam et irrationalem tuni-
+• 77% A producta est, propterea videlicet, quod homo jam transgressus fuerat, et corruptioni subjectus, ut Damascenus Joannes ait, omnino nihil aliud, quam quia habitus hic præteribit, quia per peccatum in nos irrepsit, et tales omnes resurgent, qualis erat primus homo, ille videlicet qui ad imaginem Dei factus fuit. Etenim nisi id fuisset, haud certe Nyssenus regressum esse dixisset ad antiquam et priorem vitam, illam constitutionem quam spera - mus. Ostensum est igitur ex multis Deum æquali honore cum angelis primum hominem finxisse, qui volebat etiam eum eodem modo ac illos multiplicari. Propter transgressionem, quam sponte subiit, ut superius dictum est, talis inducta est condemnatio, mutarum scilicet pecudum similitudo. Nisi enim id fuisset, haud utique David lamentans : ‹ Hei mihi, dixisset, homo cum_in honore esset non intellexit, comparatus est jumentis insipientibus, et similis factus est illis. » Et respice, sodes, ad ipsum primum hominem. Nisi enim assimilatus fuisset per peccatum jumentis; nisi per inobedientiam irrationalis constitutionis proprietatem ad se ipsum attraxisset; nisi angelico illo indumento se exutum vidisset, et alium ex alio statim factum, haud utique tantum erubuisset; haud utique folia ficus consuisset; haud utique a Deo ita se abscondisset. Et quomodo enim se non celaturus fuis - set? Sciunt omnes, qui ex illo genus deducunt, quanta verecundia illius fuerit magnitudo. Itaque ex condemnatione irrationalis hæc constitutio; et per hoc in ipsa etiam sola pudoris census circum - stetit. Sed hæc quidem peccatum conciliavit. Quoniam vero ante lapsum, sermo jam antevertens declaravit angelicæ magnificentiæ proximum primum illum hominem fuisse, qui ad imaginem videlieet Dei factus erat, exploratum omnino perspectumque est etiam in universitatis consummatione talem futurum a mortuis excitatum. Resurrectionis enim gratia nihil nobis aliud pollicetur, quam eorum qui ceciderunt in pristinum statum resurrectionem. Præter autem dicta etiam divinissimum Anastasium babemus his verbis disserentem : • Quoniam igitur in eo, qui ad imaginem Dei factus fuerat, non erat discrimen hoc, masculus videlicet et femina: neque enim in divina et beata imagine hujusmodi aliquid concipitur : neque post resurrectionem tale aliquid reliquum requirere oportet; quoniam transformabit tunc corpus humilitatis nostræ Servator. Si enim Nyssenus ait, Habitum irrationalis naturæ induit. post peccatum nos Deus, ex quo coilus et conceptio; partio, et sordes ; femina et nutrimentɑm, et tacitum ad perfectionem augmentum; florens alas, et senectus ; morbus et mors : manifestum omnino est nos esse iterum transformaturum, cum superinductam et irrationalem tuni-
 
 
 [776] {#pg.158.776}
@@ -1557,212 +646,17 @@ MICHAELIS GLYCÆ. 780 rum peritus Joannes ait; quid oportet amplius lo- qui? an 
 
 
 [784] {#pg.158.784}
-δεῖγμένον εἰσὶ παραβολαί· οὕτω γὰρ παριστῶσιν
-αὗται τὰ πράγματα, καθὰ δὴ καὶ γενέσθαι ὀψέ ποτε
-μέλλουσιν· ἔνθεν τοι καὶ οἱ τῆς Ἐκκλησίας διδάσκαλοι ἀφορμῆς ἐντεῦθεν δραξάμενοι καὶ τὸ περὶ
-τοῦ ἀναγνωρισμοῦ ἐκείνου δόγμα πρὸς τοῖς ἄλλοις
-διεβεβαιώσαντο· εἰ γὰρ ἐκ συσήμων ἐνταῦθα τοῖς
-ἀνθρώποις πρόσεστι τὸ γνωρίζειν ἀλλήλους, ἅτε τοῦ
-διορατικοῦ τῆς ψυχῆς ἡμῶν ὀφθαλμοῦ διὰ τὴν ἁμαρτίαν ἀμαυρωθέντος, κἀντεῦθεν ὁρᾶν οὐκ ἰσχύοντος,
-ὥσπερ δὴ καὶ τὸ πρότερον· ἀλλ’ ἐκεῖ καὶ συσήμων
-ἄνευ· μία γὰρ ἡλικία παρὰ πᾶσι καὶ εἶδος ἓν, ὥς
-φασιν αἱ Γραφαί, οἱ πάντες γνωριοῦσι τοὺς πάντας,
-ὡς ὁ λόγος ἤδη μετ’ οὐ πολὺ παραστήσει σοι· ἐνταῦθα μὲν γὰρ εἰ τὸν αὐτὸν καὶ ἕνα εἶχον ἅπαντες
-χαρακτῆρα, οὐχ ἡ τυχοῦσα ἂν τῷ βίῳ τούτῳ συνέπιπτε σύγχυσις. Τίνος ἕνεκεν; Ὅτι τὸ διακριτικ’ν
-ὁ νοῦς ὁ ἡμέτερος ὑγιὴς ἄρτι, καθὰ καὶ πρώην, οὐ
-κέκτηται. Ταῖς οὖν ἀσθενείαις ἡμῶν ἡ θεία βοηθοῦσα
-πρόνοια, καὶ τὴν παραλλαγὴν τῶν σωμάτων οἰκονομικῶς προσεγένεσθαι ἡμῖν συγκεχώρηκεν, ὡς ἐπευθῶς ἅπαντας ἐντεῦθεν ἀπ’ ἀλλήλων γνωρίζεσθαι.
-Ἀλλ’ ἐκεῖ, θεοσεκελε ἄνερ, τοιοῦτον οὐκ ἔστιν οὐδέν.
-Καὶ εἰ βούλει χρυσοῤῥήμονος Ἰωάννου πρότερον
-ἄκουε, τὰ περὶ τούτων οὕτω διαβεβαιουμένου καὶ
-λέγοντος, ὡς οὐ μόνον τοὺς ὧδε γνωστοὺς γνωριοῦμεν, ἀλλὰ καὶ οὓς οὐδέποτε εἴδομεν· καὶ γὰρ τὸν
-Ἀβραὰμ οὐχ ἑώρακας, οὐδὲ τὸν Ἰσαὰκ, οὐδὲ τοὺς
-λοιποὺς ἀρχαιοπάτορας· ἀλλ’ ἰδὼν αὐτοὺς ἐπὶ τῆς
-φρικτῆς ἐκείνης καὶ καινῆς συνελεύσεως γνωρίσεις, καὶ γνωρίσας ἐρεῖς· Ἰδοὺ Ἀβραὰμ, ἰδοὺ Ἰσαὰκ,
-ἰδοὺ Ἰακώβ, ἰδοὺ Πέτρος καὶ Παῦλος, καὶ οἱ λοιποὶ
-καθεξῆς. Καὶ τούτου χάριν μὴ θαύμαζε, μηδὲ ξένον
-τι ἡγοῦ. Εἰ γὰρ ἐκεῖνα τὰ κατά γε τὸ σωτήριον πάθος ἐκ νεκρῶν ἀναστάντα σώματα προτύπωσις ὄντα
-τῆς τελευταίας καὶ κοινῆς ἀναστάσεως· εἰς τὴν ἁγίαν
-πόλιν εἰσῆλθον καὶ ἐνεφανίσθησαν πολλοῖς, τουτέστιν
-ἐγνώσθησαν, εἰ μὴ γὰρ γνωσθῆναι ἔμελλον οὐκ ἂν
-ἐνεφανίσθησαν, ἐμφανισθέντες δὲ ὅμως ἐγνώσθησαν·
-καὶ ταῦτα παρὰ τοῖς μηδεμίαν θεαθέντων διάγνωσιν
-ἔχουσιν· οὐδεὶς γὰρ τῶν τότε παρευρεθέντων, ὡς ὁ
-χρυσοῤῥήμων εὕρηται λέγων ἐν τῇ εἰς τὸ κατὰ Ματθαῖον ἅγιον Εὐαγγέλιον ὀγδοηκοστῇ ὀγδόῃ ὁμιλίᾳ, τὴν ὅθεν τῶν πάλαι κοιμηθέντων δικαίων ἐγίνωσκε· πολλῷ μᾶλλον ὁ τοιοῦτος ἀναγνωρισμὸς κατ’
-ἐκείνην γενήσεται τὴν ἀληθῆ καὶ τελευταίαν ἀνάστασιν· τῆς γὰρ παχείας ταύτης σαρκὸς λεπτῆς καὶ
-κούφης τηνικαῦτα καὶ πατριαρχικῆς γεγονυίας, ὁ
-διορατικὸς τῆς ψυχῆς ἡμῶν ὀφθαλμὸς τρανότατα
-οὐ κωλύεται. Καὶ πείθετω σε ὁ πρῶτος ἐκεῖνος
-Ἀδάμ· ἔξυπνος γὰρ γεγονὼς καὶ τὴν Εὐαν ἐκείνην
-ἰδὼν ἐγνώρισε, καὶ γνωρίσας ἔλεγε· «Τοῦτο οὖν
-ὀστοῦν ἐκ τῶν ὀστέων μου, καὶ σὰρξ ἐκ τῆς σαρκός
-μου.» Μὴ οὖν ἀπίστει τοῖς λεγομένοις· ὁπηνίκα
-γὰρ ἐπὶ τὸν Ἀδὰμ ἐκεῖνον ἐπέλθωμεν, ἡ γὰρ ἀνάστασις οὐδὲν ἄλλο ἐστὶν ἢ πρὸς τὸ ἀρχαῖον τῶν πεπτωκότων ἀποκατάστασις, ἐξ ἀνάγκης γνωρίσομεν
-καὶ οὓς οὐδέποτε εἴδομεν, ἀδελφοί· καὶ γὰρ ἐσμεν
-σῶμα ἓν, οἱ πάντες μίαν ἔχομεν κεφαλὴν τὸν Χριστόν. Ἐξ ἀνάγκης οὖν οἱ πάντες γνωρίσομεν τοὺς
-Hinc et Ecclesiæ doctores occasionem inde arri-
-pientes de recognitione illa placitum inter se stabili-
-verunt. Si enim ex insignibus hic homines invicem
-se cognoscunt, ubi perspicax animæ nostræ oculus
-per peccatum offuscatus est, atque inde videre non
-potest, ut prius; sed ibi et sine signis. Una enim
-ætas apud omnes, et forma una, ut Scripturæ
-dicunt, Omnes ab omnibus cognoscentur, ut mox
-sermo tibi ostendet. Hic enim si eamdem et unam
-omnes figuram haberent, non minima vitæ confu-
-sio contingeret. Cur? Quia discernendi facultatem
-mens nostra sanam adhuc, ut prius, non possidet.
-Infirmitatibus igitur nostris divina providentia
-opem ferens, et diversitatem corporum per dis-
-pensationem adesse nobis concessit, ut inde omnes
-ab invicem cognoscerentur; sed ibi, divine vir,
-nihil hujusmodi erit. Et si vis auro fluentem Joan-
-nem prius audi, hæc ita confirmantem et dicentem,
-quod non solum eos qui hic noti nobis sunt, co-
-gnoscemus, sed eos quos nunquam vidimus. Ete-
-nim Abrahamum non vidisti, neque Isaacum, ne-
-que reliquos antiquos patres; sed videns ipsos in
-illo horribili et communi conventu, cognosces, et
-cum cognoveris dices: Ecce Abraham, ecce Isaac,
-ecce Jacob, ecce Petrus, et Paulus, et reliqui de-
-inceps. Et hujus rei gratia ne mirere, neque ino-
-lens id existima. Si enim illa, quæ in Dominica
-passione a mortuis resurrexerunt corpora, cum
-praefiguratio essent ultimæ et communis resurrec-
-tionis in sanctam civitatem ingressa sunt, et multis
-apparuerunt, hoc est, cognita sunt; nisi enim co-
-gnoscenda fuissent, haud apparuisset utique;
-eam autem apparuissent, simul cognita sunt. Et
-hæc apud eos qui nullam habent rerum spectata-
-rum cognitionem. Nemo enim eorum qui tunc adin-
-venti fuerunt, ut auriflaus, invenitur dicere, in
-homilia 88 in sanctum Evangelium secundum
-Matthæum, de visu eos qui olim obdormiverunt,
-justos cognovit. Multo magis hujusmodi recognitio
-in illa vera et extrema resurrectione erit. Crassa
-enim hac carne, tenui et levi tunc et patriarchica
-effecta, perspicax animæ nostræ oculus apertissime
-non prohibebitur. Et persuadeat te primus ille Ada-
-mus. Cum enim asomno excitatus fuisset, et Evam il-
-lam vidisset, cognovit, et cum cognovisset, dicebat:
-«Hoc igitur os ossibus meis, et caro de carne mea.»
-Né igitur fidem adhibere renuas iis quæ dicuntur.
-Tunc enim ad Adamum illum regrediemur. Si enim
-resurrectio nihil aliud est quam ad antiquum statum
-eorum qui ceciderunt, restitutio, necessario co-
-gnoscemus et quos nunquam vidimus fratres. Ete-
-nim in corpore uno omnes unum habemus caput
-Christum. Necessario igitur cuncti cunctos co-
-gnoscemus. Si enim et diversis temporibus geniti
-fuimus; sed omnium unus est pater Deus. Quare
-et convenire simul omnes a sæculo usque in finem
-conveniens; et efferri communiter patriarchico
-illo gaudio. Propterea enim et qui promissionem
-praeceperant, illi juxta magnum Paulum non de-
+δεῖγμένον εἰσὶ παραβολαί· οὕτω γὰρ παριστῶσιν αὗται τὰ πράγματα, καθὰ δὴ καὶ γενέσθαι ὀψέ ποτε μέλλουσιν· ἔνθεν τοι καὶ οἱ τῆς Ἐκκλησίας διδάσκαλοι ἀφορμῆς ἐντεῦθεν δραξάμενοι καὶ τὸ περὶ τοῦ ἀναγνωρισμοῦ ἐκείνου δόγμα πρὸς τοῖς ἄλλοις διεβεβαιώσαντο· εἰ γὰρ ἐκ συσήμων ἐνταῦθα τοῖς ἀνθρώποις πρόσεστι τὸ γνωρίζειν ἀλλήλους, ἅτε τοῦ διορατικοῦ τῆς ψυχῆς ἡμῶν ὀφθαλμοῦ διὰ τὴν ἁμαρτίαν ἀμαυρωθέντος, κἀντεῦθεν ὁρᾶν οὐκ ἰσχύοντος, ὥσπερ δὴ καὶ τὸ πρότερον· ἀλλ’ ἐκεῖ καὶ συσήμων ἄνευ· μία γὰρ ἡλικία παρὰ πᾶσι καὶ εἶδος ἓν, ὥς φασιν αἱ Γραφαί, οἱ πάντες γνωριοῦσι τοὺς πάντας, ὡς ὁ λόγος ἤδη μετ’ οὐ πολὺ παραστήσει σοι· ἐνταῦθα μὲν γὰρ εἰ τὸν αὐτὸν καὶ ἕνα εἶχον ἅπαντες χαρακτῆρα, οὐχ ἡ τυχοῦσα ἂν τῷ βίῳ τούτῳ συνέπιπτε σύγχυσις. Τίνος ἕνεκεν; Ὅτι τὸ διακριτικ’ν ὁ νοῦς ὁ ἡμέτερος ὑγιὴς ἄρτι, καθὰ καὶ πρώην, οὐ κέκτηται. Ταῖς οὖν ἀσθενείαις ἡμῶν ἡ θεία βοηθοῦσα πρόνοια, καὶ τὴν παραλλαγὴν τῶν σωμάτων οἰκονομικῶς προσεγένεσθαι ἡμῖν συγκεχώρηκεν, ὡς ἐπευθῶς ἅπαντας ἐντεῦθεν ἀπ’ ἀλλήλων γνωρίζεσθαι. Ἀλλ’ ἐκεῖ, θεοσεκελε ἄνερ, τοιοῦτον οὐκ ἔστιν οὐδέν. Καὶ εἰ βούλει χρυσοῤῥήμονος Ἰωάννου πρότερον ἄκουε, τὰ περὶ τούτων οὕτω διαβεβαιουμένου καὶ λέγοντος, ὡς οὐ μόνον τοὺς ὧδε γνωστοὺς γνωριοῦμεν, ἀλλὰ καὶ οὓς οὐδέποτε εἴδομεν· καὶ γὰρ τὸν Ἀβραὰμ οὐχ ἑώρακας, οὐδὲ τὸν Ἰσαὰκ, οὐδὲ τοὺς λοιποὺς ἀρχαιοπάτορας· ἀλλ’ ἰδὼν αὐτοὺς ἐπὶ τῆς φρικτῆς ἐκείνης καὶ καινῆς συνελεύσεως γνωρίσεις, καὶ γνωρίσας ἐρεῖς· Ἰδοὺ Ἀβραὰμ, ἰδοὺ Ἰσαὰκ, ἰδοὺ Ἰακώβ, ἰδοὺ Πέτρος καὶ Παῦλος, καὶ οἱ λοιποὶ καθεξῆς. Καὶ τούτου χάριν μὴ θαύμαζε, μηδὲ ξένον τι ἡγοῦ. Εἰ γὰρ ἐκεῖνα τὰ κατά γε τὸ σωτήριον πάθος ἐκ νεκρῶν ἀναστάντα σώματα προτύπωσις ὄντα τῆς τελευταίας καὶ κοινῆς ἀναστάσεως· εἰς τὴν ἁγίαν πόλιν εἰσῆλθον καὶ ἐνεφανίσθησαν πολλοῖς, τουτέστιν ἐγνώσθησαν, εἰ μὴ γὰρ γνωσθῆναι ἔμελλον οὐκ ἂν ἐνεφανίσθησαν, ἐμφανισθέντες δὲ ὅμως ἐγνώσθησαν· καὶ ταῦτα παρὰ τοῖς μηδεμίαν θεαθέντων διάγνωσιν ἔχουσιν· οὐδεὶς γὰρ τῶν τότε παρευρεθέντων, ὡς ὁ χρυσοῤῥήμων εὕρηται λέγων ἐν τῇ εἰς τὸ κατὰ Ματθαῖον ἅγιον Εὐαγγέλιον ὀγδοηκοστῇ ὀγδόῃ ὁμιλίᾳ, τὴν ὅθεν τῶν πάλαι κοιμηθέντων δικαίων ἐγίνωσκε· πολλῷ μᾶλλον ὁ τοιοῦτος ἀναγνωρισμὸς κατ’ ἐκείνην γενήσεται τὴν ἀληθῆ καὶ τελευταίαν ἀνάστασιν· τῆς γὰρ παχείας ταύτης σαρκὸς λεπτῆς καὶ κούφης τηνικαῦτα καὶ πατριαρχικῆς γεγονυίας, ὁ διορατικὸς τῆς ψυχῆς ἡμῶν ὀφθαλμὸς τρανότατα οὐ κωλύεται. Καὶ πείθετω σε ὁ πρῶτος ἐκεῖνος Ἀδάμ· ἔξυπνος γὰρ γεγονὼς καὶ τὴν Εὐαν ἐκείνην ἰδὼν ἐγνώρισε, καὶ γνωρίσας ἔλεγε· «Τοῦτο οὖν ὀστοῦν ἐκ τῶν ὀστέων μου, καὶ σὰρξ ἐκ τῆς σαρκός μου.» Μὴ οὖν ἀπίστει τοῖς λεγομένοις· ὁπηνίκα γὰρ ἐπὶ τὸν Ἀδὰμ ἐκεῖνον ἐπέλθωμεν, ἡ γὰρ ἀνάστασις οὐδὲν ἄλλο ἐστὶν ἢ πρὸς τὸ ἀρχαῖον τῶν πεπτωκότων ἀποκατάστασις, ἐξ ἀνάγκης γνωρίσομεν καὶ οὓς οὐδέποτε εἴδομεν, ἀδελφοί· καὶ γὰρ ἐσμεν σῶμα ἓν, οἱ πάντες μίαν ἔχομεν κεφαλὴν τὸν Χριστόν. Ἐξ ἀνάγκης οὖν οἱ πάντες γνωρίσομεν τοὺς
+Hinc et Ecclesiæ doctores occasionem inde arri- pientes de recognitione illa placitum inter se stabili- verunt. Si enim ex insignibus hic homines invicem se cognoscunt, ubi perspicax animæ nostræ oculus per peccatum offuscatus est, atque inde videre non potest, ut prius; sed ibi et sine signis. Una enim ætas apud omnes, et forma una, ut Scripturæ dicunt, Omnes ab omnibus cognoscentur, ut mox sermo tibi ostendet. Hic enim si eamdem et unam omnes figuram haberent, non minima vitæ confu- sio contingeret. Cur? Quia discernendi facultatem mens nostra sanam adhuc, ut prius, non possidet. Infirmitatibus igitur nostris divina providentia opem ferens, et diversitatem corporum per dis- pensationem adesse nobis concessit, ut inde omnes ab invicem cognoscerentur; sed ibi, divine vir, nihil hujusmodi erit. Et si vis auro fluentem Joan- nem prius audi, hæc ita confirmantem et dicentem, quod non solum eos qui hic noti nobis sunt, co- gnoscemus, sed eos quos nunquam vidimus. Ete- nim Abrahamum non vidisti, neque Isaacum, ne- que reliquos antiquos patres; sed videns ipsos in illo horribili et communi conventu, cognosces, et cum cognoveris dices: Ecce Abraham, ecce Isaac, ecce Jacob, ecce Petrus, et Paulus, et reliqui de- inceps. Et hujus rei gratia ne mirere, neque ino- lens id existima. Si enim illa, quæ in Dominica passione a mortuis resurrexerunt corpora, cum praefiguratio essent ultimæ et communis resurrec- tionis in sanctam civitatem ingressa sunt, et multis apparuerunt, hoc est, cognita sunt; nisi enim co- gnoscenda fuissent, haud apparuisset utique; eam autem apparuissent, simul cognita sunt. Et hæc apud eos qui nullam habent rerum spectata- rum cognitionem. Nemo enim eorum qui tunc adin- venti fuerunt, ut auriflaus, invenitur dicere, in homilia 88 in sanctum Evangelium secundum Matthæum, de visu eos qui olim obdormiverunt, justos cognovit. Multo magis hujusmodi recognitio in illa vera et extrema resurrectione erit. Crassa enim hac carne, tenui et levi tunc et patriarchica effecta, perspicax animæ nostræ oculus apertissime non prohibebitur. Et persuadeat te primus ille Ada- mus. Cum enim asomno excitatus fuisset, et Evam il- lam vidisset, cognovit, et cum cognovisset, dicebat: «Hoc igitur os ossibus meis, et caro de carne mea.» Né igitur fidem adhibere renuas iis quæ dicuntur. Tunc enim ad Adamum illum regrediemur. Si enim resurrectio nihil aliud est quam ad antiquum statum eorum qui ceciderunt, restitutio, necessario co- gnoscemus et quos nunquam vidimus fratres. Ete- nim in corpore uno omnes unum habemus caput Christum. Necessario igitur cuncti cunctos co- gnoscemus. Si enim et diversis temporibus geniti fuimus; sed omnium unus est pater Deus. Quare et convenire simul omnes a sæculo usque in finem conveniens; et efferri communiter patriarchico illo gaudio. Propterea enim et qui promissionem praeceperant, illi juxta magnum Paulum non de-
 
 
 [785] {#pg.158.785}
-ἅπαντας. Εἰ γὰρ καὶ κατὰ διαφόρους καιροὺς ἐγεγόνειμεν, ἀλλὰ πάντων εἷς ἐστι πατὴρ ὁ Θεός, ἐφ’
-ᾧ καὶ συνελλθεῖν ἅμα τοῖς ἀπ’ αἰῶνος καὶ μέχρι τέλους εἰκὸς ἐμφορηθῆναι κοινῶς τῆς πατριαρχικῆς
-ἐκείνης χαρᾶς· ἐπεὶ γὰρ τοῦτο καὶ τὴν ἐπαγγελίαν
-οἱ προλαβόντες ἐκεῖνοι κατὰ τὸν μέγαν Παῦλον οὐκ
-ἐκομίσαντο, ἵνα μὴ χωρὶς ἡμῶν τελειωθῶσι. Εἰ δὲ
-ταῦτα οὕτως ἔχει, πῶς οὐχὶ καὶ γνωριοῦσιν οἱ πάντες τοὺς πάντας; Μὴ οὖν ἐπὶ πλέον ἀμφίβαλλε·
-τὸν κοινὸν ἐκεῖνον ἀναγνωρισμὸν καὶ ὁ μακάριος Ἐφραὶμ παριστῶν ἔλεγε· « Τότε τέκνα κατακρινοῦσι γονεῖς, ὡς μὴ τὰ χρηστὰ διαπραξαμένους
-ἔργα · καὶ γὰρ εἰ μὴ γνωρίσουσιν ἀλλήλους, πῶς
-ἔσονται τοῖς γονεῦσι παρὰ τῶν τέκνων ἡ τοιαύτη κατάκρισις; Οὐ ταῦτα δὲ μόνον, ἀλλὰ καὶ ἀδελφοὺς
-ἐκεῖσε γνωρίσουσιν ἀδελφοί, καὶ μεγίστη διὰ τοῦτο
-συνέσεται χαρμονή. Καὶ βεβαιοῖ τὸν λόγον ὁ πολὺς
-ἐν θεολογίᾳ Γρηγόριος · ἐν γὰρ τῷ εἰς τὸν αὐτάδελφον αὐτοῦ Καισάριον ἐπιταφίῳ λόγῳ καὶ τάδε διαλαμβάνων εὕρηται · « Τότε Καισάριον ὄψομαι λαμπρὸν, ἔνδοξον, ἀγαλλόμενον, οἷός μοι καὶ κατ’ ὄναρ
-ὤφθης, ἀδελφῶν φίλτατε. » Ὅτι δὲ οὐ τότε μόνον,
-ἀλλὰ καὶ νῦν οἱ ἐν Κυρίῳ κοιμηθέντες ἐν τούτῳ συνευφραίνονται, ὁ μέγας Ἀθανάσιος ἔδειξεν οὕτως εἰπών · « Ὅτι καὶ τοῦτο τοῖς σωζομένοις κεχάρισται
-παρὰ Θεοῦ, τὸ μέχρι τῆς κοινῆς ἀναστάσεως ψυχικῶς ἀλλήλους συνεῖναι καὶ συνευφραίνεσθαι · οἱ δὲ
-ἁμαρτωλοὶ καὶ ταύτης παραμυθίας ἐστέρηνται· οὐδὲ
-γὰρ καθά φησιν ὁ Δαμασκηνὸς Ἰωάννης, τὸ διαγνωστικὸν καὶ οὗτοι, καθάπερ οἱ ἅγιοι, κέκτηνται · ἐν
-ἐκείνῳ δὲ τῷ πανδήμῳ θεάτρῳ καθὼς αἱ πράξεις
-πάντων ἀνακεκαλυμμέναι εἰσὶν, οὕτω καὶ τὰ πρόσωπα γνώριμα πᾶσι καθίστανται ἕως οὗ ἡ ἀπ’ ἀλλήλων διάζευξις γένηται · καὶ ἀποπεμφθήσεται ἕκαστος
-εἰς ὃν ἑαυτῷ τόπον ἡτοίμακεν. Ὅτι δὲ ὑπὸ πάντων
-θεατρισθήσονται τὰ ἡμέτερα, καὶ ὁ μέγας Μάξιμος
-ἀριδήλως τοῦτο παρίστησιν · ἐν γὰρ τῷ περὶ τῆς
-κατὰ Θεὸν λύπης λόγῳ αὐτοῦ, καὶ τάδε κατὰ ῥῆμα
-διέξεισι · « Τηνικαῦτα βίβλοι ἀνοίγονται, δηλονότι
-ἐν τῇ ἡμέρᾳ τῆς κρίσεως, τῶν ἡμετέρων ἔργων τε
-καὶ λόγων, καὶ λογισμῶν ἔχουσι μετὰ πάσης ἀκριβείας τὰ ἔγγραφα, δι’ ὧν ἁπάντων γύμνωσις γίνεται
-τῶν πεπραγμένων ἡμῖν ἐπὶ πάσης κτίσεως, ὥστε
-τοσοῦτον ἀλλήλων γινώσκειν πάσας τὰς ἁμαρτίας,
-ὅσον ἕκαστος τὰς ἑαυτοῦ τὴν βίβλον ἀναγινώσκων
-τῆς ἑαυτοῦ συνειδήσεως. » Καὶ οὕτω μὲν ὁ θειότατος Μάξιμος · ὁ δέ γε προφήτης Ἠσαΐας ἀριδηλότερον, εἴ γε προσέχοις, τὸ δόγμα τοῦτο διδάξει σε ·
-περί τινων γὰρ ἐν ἁμαρτίαις τεθνηκότων τὸν λόγον
-ποιούμενος, οὕτως εὕρηται λέγων · « Ὁ σκώληξ
-αὐτῶν οὐ τελευτήσει, καὶ τὸ πῦρ αὐτῶν οὐ σβεσθήσεται, καὶ ἔσονται εἰς ἔρασιν πάσῃ σαρκί. » Αὐτὸ
-τοῦτο καὶ τὸ εὐαγγελικὸν ἐκεῖνο καὶ θεῖον ῥητὸν
-ὑπεμφαίνει τὸ λέγον · « Ὁ Πατήρ σου ὁ βλέπων σε
-ἐν τῷ κρυπτῷ ἀποδώσει σοι ἐν τῷ φανερῷ · » τουτἐστιν ἐπὶ πάσης κτίσεως · κατὰ γὰρ τὸν χρυσορῥήμονα Ἰωάννην, εἴτε στεφανωθῆναι μέλλεις εἴτε
-κατακριθῆναι, πᾶσα τοῦτο τότε σὰρξ γνωριεῖ · καὶ
-γὰρ ἕκαστος, εἴτε δίκαιος, εἴτε καὶ ἁμαρτωλὸς, γνω-
-lati sunt, ne sine nobis perficiantur. Si vero hæc
-ita habent, quomodo universi ab universis non
-cognoscentur? Ne igitur amplius dubita. Commu-
-nem enim illam recognitionem et beatus Ephræm
-demonstrans dicebat: « Tunc filii condemnabunt
-parentes, ut eos qui bona opera non fecerunt. » Et-
-enim nisi cognoscent invicem, quomodo parentes a
-filiis ita condemnabuntur? Non hæc vero solum,
-sed et fratres ibi a fratribus cognoscentur, et maxi-
-mo propterea simul afficientur gaudio, et confirmat
-sermonem magnus Theologus Gregorius. In fu-
-nebri enim oratione in suum fratrem Cæsarium,
-et hæc disserens reperitur: « Tunc Cæsarium vi-
-debo splendidum, gloriosum, exsultantem, qualis
-mihi et secundum quietem visus est, fratrum cha-
-rissime. » Quod vero non solum tunc, sed et modo,
-qui in Domino dormierunt in hoc simul lætantur,
-magnus Athanasius ostendit ita dicens: Quod et
-hoc iis qui salvantur, largitur Deus usque ad com-
-munem resurrectionem, scilicet spiritaliter invicem
-conversari, et simul lætari; peccatores vero et hac
-consolatione carere. Neque enim, ut ait Damasce-
-nus Joannes, discernendi facultatem hi, sicuti
-sancti, possident. In illo vero communi theatro,
-sicuti actus omnium revelati sunt, ita et facies
-notæ omnibus astabunt, donec ab invicem disjun-
-gantur; et dimittetur quilibet in locum, quem sibi
-præparavit. Ab omnibus vero nos spectatum iri
-etiam magnus Maximus manifeste docet. In sua
-enim oratione de tristitia quæ secundum Deum est,
-et hæc ad verbum dissertat: « Tunc libri aperien-
-tur (die judicii videlicet) nostrorum operum, et ser-
-monum, et cogitationum, scripta diligentissime
-continentes ea, per quæ omnium revelatio fiet
-eum quæ a nobis facta fuerint in omni creatura,
-adeo ut invicem in tantum omnium peccata omnia
-cognoscant, quantum quilibet sua, librum suæ
-conscientiæ legens. » Atque ita quidem divinissi-
-mus Maximus. Propheta vero Isaias manifestius,
-si animadvertis, placitum hoc te docebit. De qui-
-busdam enim in peccato mortuis verba faciens ita
-dicere deprehenditur: « Vermis eorum non mo-
-rietur, et ignis eorum non exstinguetur, et erunt in
-spectaculum omni carni. » Isthuc ipsum et illud
-evangelicum divinumque dictum indicavit habens:
-« Pater tuus qui te videt in occulto, reddet tibi in
-manifesto. » Hoc est coram omni creatura. Juxta
-enim auriloquum Joannem, sive coronandus, sive
-condemnandus es, id tunc omnis caro cognoscet.
-Etenim quilibet sive justus, sive peccator cognos-
-cet tunc omnes, ut jam dictum est, et ab omnibus
-pariter ipse cognoscetur. Et hoc manifestius lin-
-guam aureus, in sua homilia 30 in Hexaemeron,
-ostendit. Dicit enim conversationem nostram, seu
-bona, seu mala est, ab omnibus ibi visum iri, qui
-ab Adamo videlicet usque ad consummationem
-fuerint. Et hoc est quod dicebat divina Littera:
-« Pater tuus qui videt te in occulto, reddet tibi in
-manifesto. »
+ἅπαντας. Εἰ γὰρ καὶ κατὰ διαφόρους καιροὺς ἐγεγόνειμεν, ἀλλὰ πάντων εἷς ἐστι πατὴρ ὁ Θεός, ἐφ’ ᾧ καὶ συνελλθεῖν ἅμα τοῖς ἀπ’ αἰῶνος καὶ μέχρι τέλους εἰκὸς ἐμφορηθῆναι κοινῶς τῆς πατριαρχικῆς ἐκείνης χαρᾶς· ἐπεὶ γὰρ τοῦτο καὶ τὴν ἐπαγγελίαν οἱ προλαβόντες ἐκεῖνοι κατὰ τὸν μέγαν Παῦλον οὐκ ἐκομίσαντο, ἵνα μὴ χωρὶς ἡμῶν τελειωθῶσι. Εἰ δὲ ταῦτα οὕτως ἔχει, πῶς οὐχὶ καὶ γνωριοῦσιν οἱ πάντες τοὺς πάντας; Μὴ οὖν ἐπὶ πλέον ἀμφίβαλλε· τὸν κοινὸν ἐκεῖνον ἀναγνωρισμὸν καὶ ὁ μακάριος Ἐφραὶμ παριστῶν ἔλεγε· « Τότε τέκνα κατακρινοῦσι γονεῖς, ὡς μὴ τὰ χρηστὰ διαπραξαμένους ἔργα · καὶ γὰρ εἰ μὴ γνωρίσουσιν ἀλλήλους, πῶς ἔσονται τοῖς γονεῦσι παρὰ τῶν τέκνων ἡ τοιαύτη κατάκρισις; Οὐ ταῦτα δὲ μόνον, ἀλλὰ καὶ ἀδελφοὺς ἐκεῖσε γνωρίσουσιν ἀδελφοί, καὶ μεγίστη διὰ τοῦτο συνέσεται χαρμονή. Καὶ βεβαιοῖ τὸν λόγον ὁ πολὺς ἐν θεολογίᾳ Γρηγόριος · ἐν γὰρ τῷ εἰς τὸν αὐτάδελφον αὐτοῦ Καισάριον ἐπιταφίῳ λόγῳ καὶ τάδε διαλαμβάνων εὕρηται · « Τότε Καισάριον ὄψομαι λαμπρὸν, ἔνδοξον, ἀγαλλόμενον, οἷός μοι καὶ κατ’ ὄναρ ὤφθης, ἀδελφῶν φίλτατε. » Ὅτι δὲ οὐ τότε μόνον, ἀλλὰ καὶ νῦν οἱ ἐν Κυρίῳ κοιμηθέντες ἐν τούτῳ συνευφραίνονται, ὁ μέγας Ἀθανάσιος ἔδειξεν οὕτως εἰπών · « Ὅτι καὶ τοῦτο τοῖς σωζομένοις κεχάρισται παρὰ Θεοῦ, τὸ μέχρι τῆς κοινῆς ἀναστάσεως ψυχικῶς ἀλλήλους συνεῖναι καὶ συνευφραίνεσθαι · οἱ δὲ ἁμαρτωλοὶ καὶ ταύτης παραμυθίας ἐστέρηνται· οὐδὲ γὰρ καθά φησιν ὁ Δαμασκηνὸς Ἰωάννης, τὸ διαγνωστικὸν καὶ οὗτοι, καθάπερ οἱ ἅγιοι, κέκτηνται · ἐν ἐκείνῳ δὲ τῷ πανδήμῳ θεάτρῳ καθὼς αἱ πράξεις πάντων ἀνακεκαλυμμέναι εἰσὶν, οὕτω καὶ τὰ πρόσωπα γνώριμα πᾶσι καθίστανται ἕως οὗ ἡ ἀπ’ ἀλλήλων διάζευξις γένηται · καὶ ἀποπεμφθήσεται ἕκαστος εἰς ὃν ἑαυτῷ τόπον ἡτοίμακεν. Ὅτι δὲ ὑπὸ πάντων θεατρισθήσονται τὰ ἡμέτερα, καὶ ὁ μέγας Μάξιμος ἀριδήλως τοῦτο παρίστησιν · ἐν γὰρ τῷ περὶ τῆς κατὰ Θεὸν λύπης λόγῳ αὐτοῦ, καὶ τάδε κατὰ ῥῆμα διέξεισι · « Τηνικαῦτα βίβλοι ἀνοίγονται, δηλονότι ἐν τῇ ἡμέρᾳ τῆς κρίσεως, τῶν ἡμετέρων ἔργων τε καὶ λόγων, καὶ λογισμῶν ἔχουσι μετὰ πάσης ἀκριβείας τὰ ἔγγραφα, δι’ ὧν ἁπάντων γύμνωσις γίνεται τῶν πεπραγμένων ἡμῖν ἐπὶ πάσης κτίσεως, ὥστε τοσοῦτον ἀλλήλων γινώσκειν πάσας τὰς ἁμαρτίας, ὅσον ἕκαστος τὰς ἑαυτοῦ τὴν βίβλον ἀναγινώσκων τῆς ἑαυτοῦ συνειδήσεως. » Καὶ οὕτω μὲν ὁ θειότατος Μάξιμος · ὁ δέ γε προφήτης Ἠσαΐας ἀριδηλότερον, εἴ γε προσέχοις, τὸ δόγμα τοῦτο διδάξει σε · περί τινων γὰρ ἐν ἁμαρτίαις τεθνηκότων τὸν λόγον ποιούμενος, οὕτως εὕρηται λέγων · « Ὁ σκώληξ αὐτῶν οὐ τελευτήσει, καὶ τὸ πῦρ αὐτῶν οὐ σβεσθήσεται, καὶ ἔσονται εἰς ἔρασιν πάσῃ σαρκί. » Αὐτὸ τοῦτο καὶ τὸ εὐαγγελικὸν ἐκεῖνο καὶ θεῖον ῥητὸν ὑπεμφαίνει τὸ λέγον · « Ὁ Πατήρ σου ὁ βλέπων σε ἐν τῷ κρυπτῷ ἀποδώσει σοι ἐν τῷ φανερῷ · » τουτἐστιν ἐπὶ πάσης κτίσεως · κατὰ γὰρ τὸν χρυσορῥήμονα Ἰωάννην, εἴτε στεφανωθῆναι μέλλεις εἴτε κατακριθῆναι, πᾶσα τοῦτο τότε σὰρξ γνωριεῖ · καὶ γὰρ ἕκαστος, εἴτε δίκαιος, εἴτε καὶ ἁμαρτωλὸς, γνω-
+lati sunt, ne sine nobis perficiantur. Si vero hæc ita habent, quomodo universi ab universis non cognoscentur? Ne igitur amplius dubita. Commu- nem enim illam recognitionem et beatus Ephræm demonstrans dicebat: « Tunc filii condemnabunt parentes, ut eos qui bona opera non fecerunt. » Et- enim nisi cognoscent invicem, quomodo parentes a filiis ita condemnabuntur? Non hæc vero solum, sed et fratres ibi a fratribus cognoscentur, et maxi- mo propterea simul afficientur gaudio, et confirmat sermonem magnus Theologus Gregorius. In fu- nebri enim oratione in suum fratrem Cæsarium, et hæc disserens reperitur: « Tunc Cæsarium vi- debo splendidum, gloriosum, exsultantem, qualis mihi et secundum quietem visus est, fratrum cha- rissime. » Quod vero non solum tunc, sed et modo, qui in Domino dormierunt in hoc simul lætantur, magnus Athanasius ostendit ita dicens: Quod et hoc iis qui salvantur, largitur Deus usque ad com- munem resurrectionem, scilicet spiritaliter invicem conversari, et simul lætari; peccatores vero et hac consolatione carere. Neque enim, ut ait Damasce- nus Joannes, discernendi facultatem hi, sicuti sancti, possident. In illo vero communi theatro, sicuti actus omnium revelati sunt, ita et facies notæ omnibus astabunt, donec ab invicem disjun- gantur; et dimittetur quilibet in locum, quem sibi præparavit. Ab omnibus vero nos spectatum iri etiam magnus Maximus manifeste docet. In sua enim oratione de tristitia quæ secundum Deum est, et hæc ad verbum dissertat: « Tunc libri aperien- tur (die judicii videlicet) nostrorum operum, et ser- monum, et cogitationum, scripta diligentissime continentes ea, per quæ omnium revelatio fiet eum quæ a nobis facta fuerint in omni creatura, adeo ut invicem in tantum omnium peccata omnia cognoscant, quantum quilibet sua, librum suæ conscientiæ legens. » Atque ita quidem divinissi- mus Maximus. Propheta vero Isaias manifestius, si animadvertis, placitum hoc te docebit. De qui- busdam enim in peccato mortuis verba faciens ita dicere deprehenditur: « Vermis eorum non mo- rietur, et ignis eorum non exstinguetur, et erunt in spectaculum omni carni. » Isthuc ipsum et illud evangelicum divinumque dictum indicavit habens: « Pater tuus qui te videt in occulto, reddet tibi in manifesto. » Hoc est coram omni creatura. Juxta enim auriloquum Joannem, sive coronandus, sive condemnandus es, id tunc omnis caro cognoscet. Etenim quilibet sive justus, sive peccator cognos- cet tunc omnes, ut jam dictum est, et ab omnibus pariter ipse cognoscetur. Et hoc manifestius lin- guam aureus, in sua homilia 30 in Hexaemeron, ostendit. Dicit enim conversationem nostram, seu bona, seu mala est, ab omnibus ibi visum iri, qui ab Adamo videlicet usque ad consummationem fuerint. Et hoc est quod dicebat divina Littera: « Pater tuus qui videt te in occulto, reddet tibi in manifesto. »
 
 
 [789] {#pg.158.789}
-ἄφθαρτοι γνωρίσουσιν ἀλλήλους, ὁπηνίκα Ἰουδαῖος:  οὐκ ἔνι καὶ Ἕλλην, οὐ Σκύθης, οὐ βάρβαρος, οὐ μικρός, καὶ μέγας, οὐκ ἄρσεν, καὶ θῆλυ, οὐ μέλας, καὶ ξανθός, οὐ δοῦλος, καὶ ἐλεύθερος· ἀλλὰ πάντες ἀγγελοειδεῖς εἰσι; Τοὺς τοιούτους πάντως ἀδύνατον ἐ γνωρίσαι ἢ γνωρισθῆναι. Καὶ οὕτω μὲν ἐκεῖνοι φρονοῦσι, καὶ λέγουσιν· ἡμεῖς δὲ πρὸς αὐτοὺς ἀντιτε!- νοντες οὕτω λέγομεν· Οἱ λογισμοῖς ἀνθρωπίνοις ἐπιδιδόμενοι κἀκ τούτου τὸ μὴ γνωρίζειν ἀλλήλους ἐκῖσε διατεινόμενοι, πρώτην αὐτὴν ἀθετήσουσιν ἐκ νεκρῶν τῶν σωμάτων ἀνάστασιν· καὶ θαυμαστὸν οὐ τοσοῦτόν ἐστι κατά γε τέως τὸ δοκοῦν αὐτοῖς· σῶμα γὰρ διαῤῥυὲν, σῶμα βρωθὲν ὑπὸ θηρίου τυχὸν, ἢ ἰχθύος ἢ πετηνοῦ, πῶς αὖθις εἰς ἓν αὐτῷ συναχθείη καὶ ἀναστήσαιτο; Καὶ πῶς οὕτω διαχυθὲν εἰς τὴν προτέραν ἐπανέλθῃ κατάστασιν; Ἀλλ᾿ ἄφες, εἰ βούλει, τοὺς τοιαῦτα περιεργαζομένους· ψυχικοὶ καὶ γὰρ ὄντες αὐτοὶ κατὰ τὸν ἀπόστολον Παῦλον, εἰ γε δὴ τὸν μέγαν εἰπεῖν οὐ δέχονται τὰ τοῦ πνεύματος· ἄφες αὐτοὺς εἰ γε τὸ τοιοῦτον φρόνημα. Λέγω δὴ τῇ μὴ γνωρίζειν ἀλλήλους ἐκεῖσε, καὶ αὐτῆς ἀναιρετικὸν ἐστι τῆς μελλούσης κρίσεως, ὡς ὁ διαληφθεὶς ἔφη θεῖος ἀνήρ· κρίσις γὰρ ἐπεγνωσμένων προσώπων εἴωθε γίνεσθαι, καθὰ καὶ γέγραπται· «Ἐλέγξω σε, καὶ παραστήσω κατὰ πρόσωπόν σου τὰς ἁμαρτίας σου, ὥστε εἰ οὐ γνωρίσμεν ἀλλήλους, οὐδὲ κριθησόμεθα· μὴ κρινάμενοι δὲ οὐ ληψόμεθα τὰ κατάξια τῶν βεβιωμένων ἡμῖν. Πῶς δὲ καὶ οἱ ἀπόστολοι ἐπὶ δώδεκα θρόνων καθίσουσι τὰς δώδεκα φυλὰς κρίνοντες τοῦ Ἰσραὴλ, εἴπερ οὐ γνωρίσουσιν  οὓς κρίνουσι; Πῶς δὲ καὶ ὁ μακάριος Ἰὼβ διπλασίους τοὺς παῖδας ἀπολήψεται, εἴπερ οὐ γνωρίσει αὐτοὺς ἐν τῇ βασιλείᾳ τῶν οὐρανῶν; Ἐπειδὴ τοὺς μὲν ἐνταῦθα ἀπείληφε· τοὺς δὲ ἀπήγγελτο ἐν τῷ μέλλοντι αἰῶνι λήψεσθαι. Οὐκ οὖν, ἀδελφοὶ, πιστεύοντες πιστεύσομεν, ὅτι καὶ ἀναστησόμεθα καὶ γνωριζοῦμεν ἡμᾶς· ἐφ᾿ οἷς ἐσμεν· ἀλλ᾿ ἐν τοῖς τῆς ἀφθαρσίας κάλλεσι, καθὰ δὴ καὶ προείρηται. Οἱ προπάτορες ἡμῶν ἐν τῷ παραδείσῳ καὶ πρὸ τῆς παραβάσεως γὰρ ἀλλήλους ἐγνώριζον ἄφθαρτοι ὄντες, καὶ μετὰ τὴν παράβασιν φθορᾷ ὑποκείμενοι ὡσαύτως ἐγνώριζον· ὅθεν πιστευτέον ὅτι γνωρίσει ἀδελφὸς ἀδελφὸν, καὶ πατὴρ τέκνον, καὶ γυνὴ τὸν σύνευνον, καὶ φίλος τὸν φίλον· προσθείην δ᾿ ἂν καὶ ἀσκητὴς τὸν ἀσκητὴν, καὶ ὁμολογητὴς τὸν ὁμολογητήν· μάρτυρ τὸν σύναθλον, καὶ ἀπόστολον ὁ συναπόστολος, καὶ πάντες τοὺς πάντας, ἵνα ᾖ πάντων κατοικία ἐν τῷ Θεῷ τῷ μετὰ πάντων τῶν ἀγαθῶν διωρουμένῳ καὶ τὸ γνωρίζειν ἀλλήλους· ἀλλὰ καὶ διαθέμενος καθ᾿ ὃν ἐξεδήμει καιρὸν ὁ θεῖος οὗτος ἀνὴρ καὶ τάδε κατὰ λέξιν ἔλεγεν· «Ἐὰν ἐπιτύχω σωτηρίας, οὐ σιγήσει δέεσθαι τοῦ Κυρίου τολμηρῶς ὑπὲρ πάντων ὑμῶν, προσδεχόμενος· ἵνα καθ᾿ ἕνα διὰ τῆς ἀπὸ τοῦ κόσμου ἀναχωρήσεως θεωρεῖν, καὶ προσλαμβάνεσθαι, καὶ προταπιζέσεθαι· πεποίθησῃ γὰρ τοιαύτην ἔχω, ὅτι ἡ ἀγαθότης αὐτοῦ ἐπὶ τὰ αὐτὸ αἰῶνι τὰς ἐντολὰς αὐτοῦ τετηρηκότας. »
+ἄφθαρτοι γνωρίσουσιν ἀλλήλους, ὁπηνίκα Ἰουδαῖος: οὐκ ἔνι καὶ Ἕλλην, οὐ Σκύθης, οὐ βάρβαρος, οὐ μικρός, καὶ μέγας, οὐκ ἄρσεν, καὶ θῆλυ, οὐ μέλας, καὶ ξανθός, οὐ δοῦλος, καὶ ἐλεύθερος· ἀλλὰ πάντες ἀγγελοειδεῖς εἰσι; Τοὺς τοιούτους πάντως ἀδύνατον ἐ γνωρίσαι ἢ γνωρισθῆναι. Καὶ οὕτω μὲν ἐκεῖνοι φρονοῦσι, καὶ λέγουσιν· ἡμεῖς δὲ πρὸς αὐτοὺς ἀντιτε!- νοντες οὕτω λέγομεν· Οἱ λογισμοῖς ἀνθρωπίνοις ἐπιδιδόμενοι κἀκ τούτου τὸ μὴ γνωρίζειν ἀλλήλους ἐκῖσε διατεινόμενοι, πρώτην αὐτὴν ἀθετήσουσιν ἐκ νεκρῶν τῶν σωμάτων ἀνάστασιν· καὶ θαυμαστὸν οὐ τοσοῦτόν ἐστι κατά γε τέως τὸ δοκοῦν αὐτοῖς· σῶμα γὰρ διαῤῥυὲν, σῶμα βρωθὲν ὑπὸ θηρίου τυχὸν, ἢ ἰχθύος ἢ πετηνοῦ, πῶς αὖθις εἰς ἓν αὐτῷ συναχθείη καὶ ἀναστήσαιτο; Καὶ πῶς οὕτω διαχυθὲν εἰς τὴν προτέραν ἐπανέλθῃ κατάστασιν; Ἀλλ᾿ ἄφες, εἰ βούλει, τοὺς τοιαῦτα περιεργαζομένους· ψυχικοὶ καὶ γὰρ ὄντες αὐτοὶ κατὰ τὸν ἀπόστολον Παῦλον, εἰ γε δὴ τὸν μέγαν εἰπεῖν οὐ δέχονται τὰ τοῦ πνεύματος· ἄφες αὐτοὺς εἰ γε τὸ τοιοῦτον φρόνημα. Λέγω δὴ τῇ μὴ γνωρίζειν ἀλλήλους ἐκεῖσε, καὶ αὐτῆς ἀναιρετικὸν ἐστι τῆς μελλούσης κρίσεως, ὡς ὁ διαληφθεὶς ἔφη θεῖος ἀνήρ· κρίσις γὰρ ἐπεγνωσμένων προσώπων εἴωθε γίνεσθαι, καθὰ καὶ γέγραπται· «Ἐλέγξω σε, καὶ παραστήσω κατὰ πρόσωπόν σου τὰς ἁμαρτίας σου, ὥστε εἰ οὐ γνωρίσμεν ἀλλήλους, οὐδὲ κριθησόμεθα· μὴ κρινάμενοι δὲ οὐ ληψόμεθα τὰ κατάξια τῶν βεβιωμένων ἡμῖν. Πῶς δὲ καὶ οἱ ἀπόστολοι ἐπὶ δώδεκα θρόνων καθίσουσι τὰς δώδεκα φυλὰς κρίνοντες τοῦ Ἰσραὴλ, εἴπερ οὐ γνωρίσουσιν οὓς κρίνουσι; Πῶς δὲ καὶ ὁ μακάριος Ἰὼβ διπλασίους τοὺς παῖδας ἀπολήψεται, εἴπερ οὐ γνωρίσει αὐτοὺς ἐν τῇ βασιλείᾳ τῶν οὐρανῶν; Ἐπειδὴ τοὺς μὲν ἐνταῦθα ἀπείληφε· τοὺς δὲ ἀπήγγελτο ἐν τῷ μέλλοντι αἰῶνι λήψεσθαι. Οὐκ οὖν, ἀδελφοὶ, πιστεύοντες πιστεύσομεν, ὅτι καὶ ἀναστησόμεθα καὶ γνωριζοῦμεν ἡμᾶς· ἐφ᾿ οἷς ἐσμεν· ἀλλ᾿ ἐν τοῖς τῆς ἀφθαρσίας κάλλεσι, καθὰ δὴ καὶ προείρηται. Οἱ προπάτορες ἡμῶν ἐν τῷ παραδείσῳ καὶ πρὸ τῆς παραβάσεως γὰρ ἀλλήλους ἐγνώριζον ἄφθαρτοι ὄντες, καὶ μετὰ τὴν παράβασιν φθορᾷ ὑποκείμενοι ὡσαύτως ἐγνώριζον· ὅθεν πιστευτέον ὅτι γνωρίσει ἀδελφὸς ἀδελφὸν, καὶ πατὴρ τέκνον, καὶ γυνὴ τὸν σύνευνον, καὶ φίλος τὸν φίλον· προσθείην δ᾿ ἂν καὶ ἀσκητὴς τὸν ἀσκητὴν, καὶ ὁμολογητὴς τὸν ὁμολογητήν· μάρτυρ τὸν σύναθλον, καὶ ἀπόστολον ὁ συναπόστολος, καὶ πάντες τοὺς πάντας, ἵνα ᾖ πάντων κατοικία ἐν τῷ Θεῷ τῷ μετὰ πάντων τῶν ἀγαθῶν διωρουμένῳ καὶ τὸ γνωρίζειν ἀλλήλους· ἀλλὰ καὶ διαθέμενος καθ᾿ ὃν ἐξεδήμει καιρὸν ὁ θεῖος οὗτος ἀνὴρ καὶ τάδε κατὰ λέξιν ἔλεγεν· «Ἐὰν ἐπιτύχω σωτηρίας, οὐ σιγήσει δέεσθαι τοῦ Κυρίου τολμηρῶς ὑπὲρ πάντων ὑμῶν, προσδεχόμενος· ἵνα καθ᾿ ἕνα διὰ τῆς ἀπὸ τοῦ κόσμου ἀναχωρήσεως θεωρεῖν, καὶ προσλαμβάνεσθαι, καὶ προταπιζέσεθαι· πεποίθησῃ γὰρ τοιαύτην ἔχω, ὅτι ἡ ἀγαθότης αὐτοῦ ἐπὶ τὰ αὐτὸ αἰῶνι τὰς ἐντολὰς αὐτοῦ τετηρηκότας. »
 Ὅτι δὲ οἱ πάντες τοὺς πάντας γνωριοῦμεν, καὶ οὐ δίκαιοι δικαίους μόνον, καθά τινες οἴονται, καὶ
 
 
@@ -1779,45 +673,12 @@ Epistola ad Cyriacum episcopum aurea verba fundens Joannes apertissime ostendit 
 [793] {#pg.158.793}
 συγγενὴς ἐκείνου, ἀλλ' ὡς τὴν αὐτὴν πάντως
 δεξ-
-μένη πολιτείαν. Εἰ γὰρ τὸν Λάζαρον ἀγνῶτα ὄντα
-τῷ Ἀβραὰμ εἰς τοὺς αὐτοὺς κόλπους αὐτῷ ἤγαγε,
-καὶ πολλοὺς ἀπ' ἀνατολῶν καὶ δυσμῶν ἀνακλιθῆναι
-μετ' αὐτοῦ παρασκευάζει τὸ τῆς πολιτείας ἀπαράλλακτον, καί σε μετὰ τοῦ καλοῦ Θηρασίου ὁ τῆς
-ἀναστάσεως ἐκδέξεται τόπος, ἂν ἐκείνῳ τῷ βίῳ θέλῃς τὸν αὐτὸν ἐπιδείξεσθαι· οὕτω καὶ τὴν αὐτὴν
-ἐκείνῳ κατοικήσεις σκηνήν, καὶ συναφθῆναι πάλιν
-αὐτῷ δυνήσει εἰς τοὺς ἀθανάτους ἐκείνους αἰῶνας
-οὐ ταύτην τὴν τοῦ γάμου συνάφειαν, ἀλλ' ἑτέραν
-πολλῷ βελτίονα. Αὕτη μὲν γὰρ σωμάτων ἐστὶ συμπλοκὴ μόνον· τότε δὲ ψυχῆς ἐστι πρὸς ψυχὴν ἕνωσις ἀκριβεστέρα καὶ ἦν πολλῷ βελτίων.
-Εἰ δὲ ταῦτα οὕτως ἔχει, σιωπᾶν ἡμᾶς ἄμεινον στέργειν τε τὰ γεγραμμένα, καὶ μὴ τἀναντία φρονεῖν
-τοῖς ὑποφήταις τοῦ Πνεύματος· ἵνα μὴ καὶ καθ' ἡμῶν ὁ προφητικὸς ἐξενεχθείη λόγος ὁ λέγων· Οὐαὶ
-οἱ παρ' ἑαυτοῖς σοφοί, καὶ ἐνώπιον αὐτῶν ἐπιστήμονες.
+μένη πολιτείαν. Εἰ γὰρ τὸν Λάζαρον ἀγνῶτα ὄντα τῷ Ἀβραὰμ εἰς τοὺς αὐτοὺς κόλπους αὐτῷ ἤγαγε, καὶ πολλοὺς ἀπ' ἀνατολῶν καὶ δυσμῶν ἀνακλιθῆναι μετ' αὐτοῦ παρασκευάζει τὸ τῆς πολιτείας ἀπαράλλακτον, καί σε μετὰ τοῦ καλοῦ Θηρασίου ὁ τῆς ἀναστάσεως ἐκδέξεται τόπος, ἂν ἐκείνῳ τῷ βίῳ θέλῃς τὸν αὐτὸν ἐπιδείξεσθαι· οὕτω καὶ τὴν αὐτὴν ἐκείνῳ κατοικήσεις σκηνήν, καὶ συναφθῆναι πάλιν αὐτῷ δυνήσει εἰς τοὺς ἀθανάτους ἐκείνους αἰῶνας οὐ ταύτην τὴν τοῦ γάμου συνάφειαν, ἀλλ' ἑτέραν πολλῷ βελτίονα. Αὕτη μὲν γὰρ σωμάτων ἐστὶ συμπλοκὴ μόνον· τότε δὲ ψυχῆς ἐστι πρὸς ψυχὴν ἕνωσις ἀκριβεστέρα καὶ ἦν πολλῷ βελτίων.
+Εἰ δὲ ταῦτα οὕτως ἔχει, σιωπᾶν ἡμᾶς ἄμεινον στέργειν τε τὰ γεγραμμένα, καὶ μὴ τἀναντία φρονεῖν τοῖς ὑποφήταις τοῦ Πνεύματος· ἵνα μὴ καὶ καθ' ἡμῶν ὁ προφητικὸς ἐξενεχθείη λόγος ὁ λέγων· Οὐαὶ οἱ παρ' ἑαυτοῖς σοφοί, καὶ ἐνώπιον αὐτῶν ἐπιστήμονες.
 
 ### ΕΠΙΣΤΟΛΗ ΙΙ'.
-Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Ἡσαΐα. — Περὶ τοῦ
-εἴτε προκόπτειν οἱ δίκαιοι μέλλουσι κατά γε
-γνῶσιν, καὶ δόξαν, εἴτε καὶ μὴ μετὰ τὴν ἐκείνης ἀποκατάστασιν.
-Πρῶτον μὲν οὖν ἐπὶ τούτοις ἀναγκαῖον εἰπεῖν,
-Θεοσίκελε ἄνερ, ὁποία τίς ἐστιν ἡ ἐκεῖσε τοῖς δικαίοις ἀποταμιευομένη κατάστασις· καὶ ὅπως αὐτῶν ἕκαστος καί τίνα τρόπον μετὰ ἐνθένδε βιοτὴν
-ἀναπαύσεται· οὕτω γὰρ ἂν καλὴ περὶ τοῦ κεφαλαίου
-τοῦδε συζήτησις ἐφαντικωτέρα γενήσεται τοῖς
-προσέχουσιν. Εἰ γὰρ καὶ Σωτῆρος ἡμῶν Ἰησοῦ
-Χριστοῦ ἐν Εὐαγγελίοις ἀκούσαιμεν λέγοντος, ὅτι
-«Ἐν τῇ οἰκίᾳ τοῦ Πατρός μου πολλαί μοναί εἰσιν»,
-ἀλλ' οὐ διαφορὰν οἰκημάτων ἔνθεν κακεῖθεν ἐγηγερμένων καὶ τοῖς δικαίοις ἀποκεκληρωμένων, χαρισμάτων δὲ ἰδιότητας· ὁ εὐαγγελικὸς καὶ θεῖος λόγος
-ἐντεῦθεν ὑπεμνήσατο. Περὶ τοῖς χαρίσμασι· λοιπὸν
-τὸ διάφορον· ἡ γὰρ μονὴ μία καὶ οὐ πολλαί. Τίς δὲ ἡ μονὴ ἐκείνη καὶ πόθεν τοῖς δικαίοις ἀπονενέμηται τὰ χαρίσματα, αὐτὸς ὁ Κύριος
-ἡμῶν Ἰησοῦς Χριστὸς τοῖς πᾶσι πάντα τότε καθίσταται. Αὐτός ἐστιν ἡ μονή, καὶ ἡ ἀγεκλάλητος τῶν
-δικαίων χαρά· αὐτός ἡ ἀπόλαυσις, αὐτός ἡ πάντων
-ἀνάστασις. Καὶ τοῦτο δῆλον ἐξ ὧν ὁ Θεολόγος Γρηγόριος οὕτως εὕρηται λέγων· «Οὐκέτι λοιπὸν ἀθετήσω τὰ ὁμολογηθέντα μοι ἐν τῷ βαπτίσματι, ἵνα
-μὴ τῆς ἐκεῖθεν ἐκπέσω μακαριότητος. Ἡ δέ ἐστιν
-ἡ τῆς Τριάδος ἐκτυπωτέρα κατάληψις.» Πρὸς
-τούτοις δὲ καὶ ὁ ὁσιώτατος Βαρλαάμ, τίς ἐστιν ἡ
-βασιλεία τῶν οὐρανῶν ἐρωτηθείς, τοιαύτην πρὸς
-τὸν Ἰωάσαφ ἐκεῖνον ἐποιήσατο τὴν ἀπόκρισιν,
-«Ὡς ἐκ Γραφῆς μεμάθηκα ἔγωγε τὸ πλησίον γενέσθαι τῆς θεωρίας τῆς ἁγίας Τριάδος· καὶ ἀνακεκαλυμμένῳ τῷ προσώπῳ τὴν δόξαν αὐτῆς ἐποπτείζεσθαι. Ἔνθεν τοι καὶ τῷ νοητῷ μὲν ἡλίῳ ἐπεντρανίσουσιν ἅπαντες δίκαιοι, καὶ τοῦ Θεοῦ ἐκείνου
-φωτὸς γενήσονται μέτοχοι, εἰ καὶ μὴ ἐπίσης ἅπαντες· ἀλλὰ κατὰ τὴν ἑαυτοῦ ὅμως καθαρότητα ἕκαστος. Καθάπερ γὰρ ὁ αἰσθητὸς οὗτος ἥλιος κοινὸς
-εἰς θέαν ἅπασι πρόκειται, καὶ οὕτω μὲν ἔλασσον, τῷ
-δὲ σφοδρότερον τὰς ἀκτῖνας αὐτοῦ ἐπαφίησιν· ἀλλ'.
+Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Ἡσαΐα. — Περὶ τοῦ εἴτε προκόπτειν οἱ δίκαιοι μέλλουσι κατά γε γνῶσιν, καὶ δόξαν, εἴτε καὶ μὴ μετὰ τὴν ἐκείνης ἀποκατάστασιν.
+Πρῶτον μὲν οὖν ἐπὶ τούτοις ἀναγκαῖον εἰπεῖν, Θεοσίκελε ἄνερ, ὁποία τίς ἐστιν ἡ ἐκεῖσε τοῖς δικαίοις ἀποταμιευομένη κατάστασις· καὶ ὅπως αὐτῶν ἕκαστος καί τίνα τρόπον μετὰ ἐνθένδε βιοτὴν ἀναπαύσεται· οὕτω γὰρ ἂν καλὴ περὶ τοῦ κεφαλαίου τοῦδε συζήτησις ἐφαντικωτέρα γενήσεται τοῖς προσέχουσιν. Εἰ γὰρ καὶ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ ἐν Εὐαγγελίοις ἀκούσαιμεν λέγοντος, ὅτι «Ἐν τῇ οἰκίᾳ τοῦ Πατρός μου πολλαί μοναί εἰσιν», ἀλλ' οὐ διαφορὰν οἰκημάτων ἔνθεν κακεῖθεν ἐγηγερμένων καὶ τοῖς δικαίοις ἀποκεκληρωμένων, χαρισμάτων δὲ ἰδιότητας· ὁ εὐαγγελικὸς καὶ θεῖος λόγος ἐντεῦθεν ὑπεμνήσατο. Περὶ τοῖς χαρίσμασι· λοιπὸν τὸ διάφορον· ἡ γὰρ μονὴ μία καὶ οὐ πολλαί. Τίς δὲ ἡ μονὴ ἐκείνη καὶ πόθεν τοῖς δικαίοις ἀπονενέμηται τὰ χαρίσματα, αὐτὸς ὁ Κύριος ἡμῶν Ἰησοῦς Χριστὸς τοῖς πᾶσι πάντα τότε καθίσταται. Αὐτός ἐστιν ἡ μονή, καὶ ἡ ἀγεκλάλητος τῶν δικαίων χαρά· αὐτός ἡ ἀπόλαυσις, αὐτός ἡ πάντων ἀνάστασις. Καὶ τοῦτο δῆλον ἐξ ὧν ὁ Θεολόγος Γρηγόριος οὕτως εὕρηται λέγων· «Οὐκέτι λοιπὸν ἀθετήσω τὰ ὁμολογηθέντα μοι ἐν τῷ βαπτίσματι, ἵνα μὴ τῆς ἐκεῖθεν ἐκπέσω μακαριότητος. Ἡ δέ ἐστιν ἡ τῆς Τριάδος ἐκτυπωτέρα κατάληψις.» Πρὸς τούτοις δὲ καὶ ὁ ὁσιώτατος Βαρλαάμ, τίς ἐστιν ἡ βασιλεία τῶν οὐρανῶν ἐρωτηθείς, τοιαύτην πρὸς τὸν Ἰωάσαφ ἐκεῖνον ἐποιήσατο τὴν ἀπόκρισιν, «Ὡς ἐκ Γραφῆς μεμάθηκα ἔγωγε τὸ πλησίον γενέσθαι τῆς θεωρίας τῆς ἁγίας Τριάδος· καὶ ἀνακεκαλυμμένῳ τῷ προσώπῳ τὴν δόξαν αὐτῆς ἐποπτείζεσθαι. Ἔνθεν τοι καὶ τῷ νοητῷ μὲν ἡλίῳ ἐπεντρανίσουσιν ἅπαντες δίκαιοι, καὶ τοῦ Θεοῦ ἐκείνου φωτὸς γενήσονται μέτοχοι, εἰ καὶ μὴ ἐπίσης ἅπαντες· ἀλλὰ κατὰ τὴν ἑαυτοῦ ὅμως καθαρότητα ἕκαστος. Καθάπερ γὰρ ὁ αἰσθητὸς οὗτος ἥλιος κοινὸς εἰς θέαν ἅπασι πρόκειται, καὶ οὕτω μὲν ἔλασσον, τῷ δὲ σφοδρότερον τὰς ἀκτῖνας αὐτοῦ ἐπαφίησιν· ἀλλ'.
 
 
 [800] {#pg.158.800}
@@ -1837,111 +698,21 @@ Si autem et de ipso paradiso vis discere qualisque natura sit, et ubi hucusque s
 A brutorum animantium nullum versabatur; homo vero tantum divinarum manuum opificium.
 Et hæc quidem laudatus hic divinus vir de paradiso dissertat. Ex quibus licet animadvertenti ediscere, creaturam ipsum esse diviniorem, et hæc corrupta natura superiorem. Nisi enim hoc esset, non utique Adamus ille in eo commorans exsultasset et lætaretur, non utique incorruptus incorruptibili degens beata vita frueretur. Hæc autem ita habere, et locum illum hujusmodi esse, et ipse magnus Basilius manifeste demonstravit, etiam hæc dissertans: Ita et habitaculum hominis suæ propriæ manus opus fecit, locum omni creatura excellentiorem in circumspectabili positum, tenebris inaccessum et ob sublimitatem maxime spectabilem; non ibi procella, non turbo, non grando, non hiberna concretio; terra pinguis ac mollis, irrigua aquis fecundissimis. Sed quomodo in conspectum tuum quæ in illa patria sunt adducam? Quomodo ex hoc exsilio in ipsum te revocem?
 Disce igitur inde, o sacrum caput, qualis natura sit paradisus. Licet enim concedamus una cum aliis omnibus, etiam ipsum oceano, qui terram universam ambit, circumscribi, sicuti plures arbitrati sunt, tamen hæc, quæ variatur, et qualibet hora immutatur, vita, præstantiorem exis ima. Nisi enim hoc esset, non utique in loco circumspectabili positus diceretur; non utique universa terra sublimior; non utique semper virentibus plantis et immortalibus exornatus. Hæc autem ita habere, et hæc terra sublimiorem esse paradisum, etiam divinarum rerum peritus Theodoretus indicavit ita dicens: Ex universa igitur terra, veluti quendam excellentem locum, in Oriente, Dens cum elegisset Edem cognominatum, in ipso paradisum construxit; in quo cum vellet honorare hominem quem fecerat, eum habitare jussit. Attende igitur. Apparet enim inde corruptionis expertem fuisse paradisum. Nisi enim hoc esset, non utique in ipso, cum honore afficere vellet, hominem collocasset. Et hæc de omni sancta Scriptura, productum fuisse hunc corruptionisexpertem attestante. Et quid oportet multa dicere? Corruptionis expers erat paradisus; et si ambiente terram universam, ut dicunt, oceano circumscribebatur, debuit utique necessario generale illud diluvium et illum una cum aliis corrumpere, ut corruptioni subjectum, siquidem tunc aqua, ut Scriptura ait, elevata est super universum quindecim cubitis. Exploratum igitur est hinc, mutabili hæc vita sublimiorem esse paradisum. Si vero hac vita superior, manifestum est esse corruptionis expertem; si vero corruptionis expers, necessarium omnino est, et omnes plantas, quæ in eo sunt, corruptione superiores esse. Si enim, ut quidam putant, corruptioni et mutationi hæc subjiciebantur, et eum, qui in mutatione positus erat, gustasse sensilem cibum omnino dicendum est. Et quid opus est
+
+
+[801] {#pg.158.801.2}
 μόνον δὲ ὁ ἄνθρωπος τῶν θείων χειρῶν τὸ πλάστούργημα.
 Καὶ ταῦτα μὲν ὁ διαληφθεὶς οὗτος θεῖο; ἀνὴρ περὶ τοῦ παραδείσου διέξεισιν· ἀφ᾿ ὧν ἔξεστι τῷ προσέχοντι καταμαθεῖν, κτίσμα τε θειότερον αὐτόν εἶναι, καὶ τῆς διεφθαρμένης ταύτης ἀνώτερον κτίσεως. Εἰ μὴ γὰρ τοῦτο ἦν, οὐκ ἂν ὁ Ἀδὰμ ἐκεῖνος ἐν αὐτῷ διατρίβων ἠγαλλιάσατο καὶ ἔχαιρεν· οὐκ ἂν ὁ ἄφθαρτος ἐν φθαρτῷ διαιτώμενος μακάριος ἦν ἀπολαύων ζωῆς. Ὅτι δὲ ταῦτα οὕτως ἔχει, καὶ ὅτι τὸ χωρίον ἐκεῖνο τοιοῦτον ἦν, καὶ αὐτὸς ὁ μέγας Βασίλειος ἀριθμήλως ὑπέδειξε περὶ παραδείσου, καὶ τάδε διαληφθείς· Οὕτω καὶ τὸ ἐνδιαίτημα τοῦ ἀνθρώπου τῆς ἰδίας αὐτοῦ χειρὸς ἔργον ἐποίησε, τόπον ὑπερφέροντα τῆς ὅλης κτίσεως, ἐν περιόπτῳ κείμενον ἀνεπισκόπητον, διὰ τὸ ὕψος· εὐδράτον· οὐ λαῖλαψ ἐκεῖσε, οὐ πρηστήρ, οὐ χάλαζα, οὐ χειμερινὴ πῆξις· γῆ πίων καὶ μαλακή, κατάῤῥυτος ὕδασιν γονιμωτάτοις. Ἀλλὰ πῶς εἰς ὄψιν τὰ τῆς πατρίδος ἐκείνης ἀγάγω σοι; ὅπως ἐκ τῆς ἐξορίας ταύτης ἐς αὐτὸν ἀνακαλῶ σε;
 Μάνθανε οὖν ἐντεῦθεν, ὦ ἱερὰ κεφαλή, ὁποίας ἐστὶ φύσεως ὁ παράδεισος· εἰ γὰρ καὶ δῶμεν πρὸς τοῖς ἄλλοις ἅπασι καὶ αὐτὸν τὴν κυκλοῦντα πᾶσαν τὴν γῆν ὠκεανῷ περιωρίζεσθαι, καθάπερ οἱ πλείους ᾠήθησαν, ἀλλὰ τῆς ἀλλοιουμένης ταύτης, καὶ καθ᾿ ὥραν μεταβαλλομένης ζωῆς, ἀνώτερον ὑπολάμβανε· εἰ μὴ γὰρ τοῦτο ἦν, οὐκ ἂν ἐν περιόπτῳ κεῖσθαι ἐλέγετο, οὐκ ἂν ἁπάσης τῆς γῆς ὑψηλότερος, οὐκ ἂν ἀειθαλὲς φυτοῖς καὶ ἀθανάτοις κατακοσμούμενος. Ὅτι δὲ ταῦτα οὕτως ἔχει, καὶ ὅτι τῆς γῆς ταύτης ὕπερθεν ὁ παράδεισος, καὶ ὁ τὰ θεῖα σοφὸς ὑπέδειξε Θεοδώρητος οὕτως εἰπών· Ἐξ ἁπάσης μὲν οὖν τῆς γῆς ὥσπερ τινὰ ἔξοχον τόπον κατ᾿ ἀνατολὰς ὁ Θεὸς ἐκλεξάμενος Ἐδὲμ ὀνομαζόμενον, ἐν αὐτῷ δὴ τὸν παράδεισον κατεσκεύασεν· ἐν ᾧ δὴ τιμῆσαι βουληθεὶς γεγονότα τὸν ἄνθρωπον ἔταξεν οἰκεῖν. Πρόσεχε οὖν· φαίνεται γὰρ ἐντεῦθεν ὡς ἄφθαρτος ἦν ὁ παράδεισος· εἰ μὴ γὰρ τοῦτο ἦν, οὐκ ἂν ἐν αὐτῷ τιμῆσαι βουλόμενος τὸν ἄνθρωπον ἔθετο· καὶ ταῦτα περὶ πάσης τῆς ἁγίας Γραφῆς παραχυθῇναι τοῦτον ἄφθαρτον μαρτυρουμένης. Καὶ τί χρὴ πολλὰ λέγειν; Ἄφθαρτο; ἦν ὁ παράδεισος· εἰ τῷ κυκλοῦντι πᾶσαν τὴν γῆν, ὡς φασιν, ὠκεανῷ περιεγράφετο, ἔφθασεν ἂν ἐξ ἀνάγκης ὁ παγκόσμιος ἐκεῖνος κατακλυσμός, καὶ αὐτὴν συνδιαφθεῖρε μετὰ τῶν ἄλλων ὡς φθορᾷ ὑποκείμενον, εἴγε τηνικαῦτα τὸ ὕδωρ, ὡς φησιν ἡ Γραφή, ὄρους ὕπερθεν ὑψώθη ἐπὶ πήχεσι πέντε καὶ δέκα. Εὔδηλον οὖν κἀντεῦθεν ὁ τῆς ἀλλοιουμένης ταύτης ζωῆς ἀνώτερος ὁ παράδεισος. Εἰ δὲ τῆς ζωῆς ταύτης ἀνώτερος, εὔδηλον ὅτι καὶ ἄφθαρτος· εἰ δὲ ἄφθαρτος, ἀνάγκη πᾶσα καὶ τὰ ἐν αὐτῷ πάντα φυτὰ φθορᾶς εἶναι ὑπέρτερα. Εἰ γάρ, καθά τινες οἴονται, φθορᾷ καὶ ἀλλοιώσει ταῦτα ὑπέκειντο, καὶ τὸ γευόμενον πάντως αὐτὸν τὴν αἴσθητῆς βρώσεως ἐν μετουσίᾳ γενόμενον. Καὶ τί χρὴ πολλὰ λέγειν; Εἰ φθαρτὸς ἦν ὁ παράδεισος, οὐκ ἂν ὁ θειότατος Ἀμβρόσιος καὶ ὁ τοῦ Χριστοῦ μάρτυρ Ἰουστῖνος αἰσχρὸν εἶναι ἔλεγον τὸ φάσκειν τὴν τοῦ
 
 
 [804] {#pg.158.804}
-θειου Λόγου προσκηνὴ τὴν θεότητα σὺν αὐτῷ τῷ
-δικαίῳ λῃστῇ εἰς ῥευστὸν παράδεισον εἰσελθεῖν· καὶ
-τὸν μακάριον Παῦλον ὡσαύτως ἐν ῥευστῷ παραδείσῳ ἀκοῦσαι, ἅπερ ἐν τῷ τρίτῳ οὐκ ἤκουσεν οὐρανῷ.
-Ἀλλὰ μὴ ἔνθεν κἀκεῖθεν περιπλανάσθω σου ἡ
-διάνοια· μὴ παράδεισος ἄλλος ἀσυντάκτως οὕτω
-ζητεῖσθω σοι· ὃν γὰρ ἡ τοῦ πρωτοπλάστου παράβασις ἔκλεισε, τοῦτον ἡ τοῦ λῃστοῦ μετάνοια παραδόξως ἀνέῳξε· τηνικαῦτα καὶ ἡ φλογίνη ῥομφαία
-στρεφομένη τε ἦν, ἀληθῶς· καὶ τοῖς ἀφικομένοις
-ἐκεῖσε παρέχουσα πάροδον· ἅμα τε γὰρ κατὰ πλευρὰς ὁ Κύριος τὴν ῥομφαίαν ἐδέχετο, καθά φησιν ὁ
-τὴν γλῶτταν χρυσοῦς, καὶ ἅμα στρεφομένη ἐφαίνετο
-ἡ φλογίνη ῥομφαία, τὰ νῶτα πᾶσιν ἐδείκνυεν ἡ κατὰ
-πρόσωπον ἀπαντῶσα τὸ πρῶτον, Μή τοίνυν ἐν οὐρανοῖς παράδεισον ἕτερον φύτευε· μηδὲ τὸν λῃστὴν
-ἐκεῖσε παράπεμπε, κεκλεισμένον ἐκεῖνον ἀφεὶς τῇ
-φλογίνη ῥομφαίᾳ πεφυλαγμένον καθ' ὃν ἡ παράβασις
-γέγονεν. Ἐκεῖ γὰρ εἰσῆλθε λῃστὴς ὅθεν Ἀδὰμ
-ἐξελήλυθε. Ὡς ἐντεῦθεν, εἴγε χρὴ καὶ μικρόν τι χαριεντίσασθαι, τὸ παροιμιῶδες ἐκεῖνο πέρας ἐπὶ τῷ
-διαβόλῳ τὸ λέγον· « Ὁ ποιήσεις, ἐκεῖνο πάντως καὶ
-πάθης. » Ἔφθασε μὲν γὰρ ἐν παραδείσῳ ποιήσας τήν
-κλοπὴν τοῦ Ἀδάμ· ἀλλ' ἔπαθεν ὕστερον τὴν ἀφαίρεσιν τοῦ λῃστοῦ· κατὰ γὰρ τὴν τοῦ Κυρίου φωνήν,
-ἐδέθη μὲν ὁ ἰσχυρὸς τὰ σκεύη, καὶ αὐτοῦ δ' ἅρπαγμα
-γέγονεν. Ὅθεν οὖν τὸν Ἀδὰμ ἐκπεσεῖν ἐποίησε
-διὰ τῆς παρακοῆς, ἐκεῖ διὰ μετανοίας ὁ Κύριος εἰσήγαγε τὸν λῃστήν. Μηκέτι λοιπὸν ἀμφίδαλλε περὶ
-τούτου· μηδὲ λογισμοῖς ἀλόγοις ἑπόμενος ἀποφάσει
-μόνῃ νόμιζε τὸν λῃστὴν τοῦ παραδείσου γενέσθαι
-οἰκήτορα, καὶ πείθου τῷ χρυσορρήμονι πρὶ τῶν ἄλλων Ἰωάννῃ ἐν τῷ εἰς τὴν μεγάλην Παρασκευὴν
-λόγῳ αὐτοῦ περὶ τούτων οὕτω διαλαμβάνοντι·
-« Δύο σήμερον θαύματα ὁ Κύριος ἐκάλεσε πράγματα·
-καὶ τὸν παράδεισον ἀνέῳξε, καὶ τὸν λῃστὴν εἰσήγαγε σήμερον. » Ὁράσετε οὖν· τὸ γὰρ σήμερον δὶς
-εἰπών, ἔδειξε προφανῶς, ὅτι τὸν παράδεισον οὕτως
-Ἔκτοτε οὖν ἀκωλύτως οἱ δίκαιοι πρὸς αὐτὸν εἰσάγονται τὸν παράδεισον· οὐδὲ γὰρ πρὸς τὸν λῃστὴν
-μόνον, ἀλλὰ καὶ πρὸς πᾶσαν ἁγίου ψυχὴν διεβιβάσθη ἡ λέγουσα θεία φωνή· « Σήμερον μετ' ἐμοῦ ἔσῃ
-ἐν τῷ παραδείσῳ. » Καὶ τούτου χάριν μὴ θαύμαζε.
-Καθάπερ γὰρ ἡ ἀρχαία ἐκείνη κατάρα πρὸς αὐτὴν
-μὲν ἀπελύετο τὸν πρῶτον ἄνθρωπον· « Γῆ γάρ, φησιν,
-εἶ, καὶ εἰς γῆν ἀπελεύσῃ· » ἀλλ' ὅμως τὴν ἀρχὴν
-ἐκεῖθεν λαβοῦσα κατὰ παντὸς ἐχώρει τοῦ γένους
-ἡμῶν· οὕτω καὶ ἡ πρὸς τὸν παράδεισον εὐτάγουσα
-θεία φωνὴ ἐπ' αὐτοῦ μὲν τοῦ λῃστοῦ λαμβάνει τὴν
-ἀρχήν· δι' αὐτοῦ δὲ πρὸς πᾶσαν ἁγίου διαβαίνει ψυχήν. Καὶ ὥσπερ οὐκ ἀπόφασις ἐτύγχανε μόνον
-ἐκεῖνα δὴ τὰ κατὰ τοῦ Ἀδάμ, ἀλλ' ἐπηκολούθει τῷ
-λόγῳ καὶ τῆς μάστιγος, οὕτως οὐ λόγοι μόνον ψιλοὶ ταῦτα δὴ τὰ ὑπὲρ αὐτοῦ τοῦ λῃστοῦ. Εἰ γὰρ
-τοῦτο δώσομεν, καὶ ἄδικος ἂν ὁ δίκαιος εὑρεθείη
-Θεός· εἴγε τὸν μὲν Ἀδὰμ ἁμαρτήσαντα τηνικαῦτα
-multi dicere? Si corruptibilis erat paradisus, non
-udique divinissimus Ambrosius, et Christi martyr
-Justinus, turpe esse dixissent affirmare, divini
-Verbi inhabitantem divinitatem cum ipso justo la-
-trone in fluxum paradisum inirare; et beatum
-Paulun pariter in fluxo paradiso audiisse, quæ in
-tertio cœlo non audivit.
-Sed ne huc et illuc animum tuum divide, nec
-alius paradisus temere ita quæratur abs te. Quem
-enim protoplasti transgressio clausit, hunc latronis
-pœnitentia mirabiliter aperuit. Tunc et flammeus
-gladius versatilis erat vere, et adeuntibus ibi trans-
-itum præbens. Simul enim latere Dominus gla-
-dium excepit, sicuti linguam aureus dicit, et simul
-versatilis apparuit flammeus gladius, et terga cun-
-ctis monstrabat contra faciem primum occurrens.
-Ne igitur in cœlis paradisum alium planta, neque
-latronem illuc mitte. Clausum illum dimitte flam-
-meo custoditum, in quo transgressio facta
-est. Illuc etenim intravit latro, unde Adamus exi-
-vit. Ita inde, si oportet et parum aliquid gratili-
-cari, proverbialis ille finis de diabolo dicens: « Quod
-facies, illud omnino passurus es. » Prævenit enim
-in paradiso facere Adami furtum, sed passus est
-posterius sibi latronem auferri. Juxta enim Do-
-mini vocem, colligavit quidem fortis vasa, et ejus
-rapina fuerunt. Unde igitur Adamum excidere fecit
-per inobedientiam, illue per pœnitentiam Dominus
-latronem introduxit. Ne ulterius igitur dubita.
-Neque ratiocinationibus irrationabilibus inhærens
-enuntiatione, non mansione, puta latronem para-
-disi esse habitatorem, et crede aurea verba fun-
-denti præ aliis Joanni, in Oratione in magnam
-Parasceven de his ita disserenti: « Duo hodie mira-
-cula Dominus actiones vocavit, et paradisum ape-
-ruit, et latronem in eum hodie induxit. » Attende
-igitur, bis enim hodie dicens ostendit manifeste
-ita vere a latrone paradisum inventum fuisse, ut
-vere ipsum Adamus perdidit.
-Ex tunc igitur sine ullo impedimento justi in
-ipsum paradisum introducuntur. Neque enim ad
-latronem tantum, sed etiam ad omnem sancti ani-
-mam confirmata est divina vox dicens: « Hodie
-mecum eris in paradiso. » Nec propterea mirare.
-Sicut enim antiqua illa maledictio ad ipsum qui-
-dem primum hominem amandata est: « Terra
-enim, inquit, es, et terram reverteris; » sed pa-
-riter cum inde initium accepisset in universum no-
-strum genus concessit; ita et in paradisum indu-
-cens divina vox, ab ipso latrone exordium sumit;
-per ipsum vero in omnem sancti animam pertrans-
-it; et sicuti non enuntiatio fuere tantum illa quæ
-contra Adamum gesta sunt, sed sermonem flagel-
-lum consecutum est; ita non sermones quidem
-nudi tantum hæc profecto quæ cum latrone gesta
-sunt. Si enim hoc censeamus, et injustus utique
-Justus Deus reperiatur, siquidem Adamum, cum
+θειου Λόγου προσκηνὴ τὴν θεότητα σὺν αὐτῷ τῷ δικαίῳ λῃστῇ εἰς ῥευστὸν παράδεισον εἰσελθεῖν· καὶ τὸν μακάριον Παῦλον ὡσαύτως ἐν ῥευστῷ παραδείσῳ ἀκοῦσαι, ἅπερ ἐν τῷ τρίτῳ οὐκ ἤκουσεν οὐρανῷ.
+Ἀλλὰ μὴ ἔνθεν κἀκεῖθεν περιπλανάσθω σου ἡ διάνοια· μὴ παράδεισος ἄλλος ἀσυντάκτως οὕτω ζητεῖσθω σοι· ὃν γὰρ ἡ τοῦ πρωτοπλάστου παράβασις ἔκλεισε, τοῦτον ἡ τοῦ λῃστοῦ μετάνοια παραδόξως ἀνέῳξε· τηνικαῦτα καὶ ἡ φλογίνη ῥομφαία στρεφομένη τε ἦν, ἀληθῶς· καὶ τοῖς ἀφικομένοις ἐκεῖσε παρέχουσα πάροδον· ἅμα τε γὰρ κατὰ πλευρὰς ὁ Κύριος τὴν ῥομφαίαν ἐδέχετο, καθά φησιν ὁ τὴν γλῶτταν χρυσοῦς, καὶ ἅμα στρεφομένη ἐφαίνετο ἡ φλογίνη ῥομφαία, τὰ νῶτα πᾶσιν ἐδείκνυεν ἡ κατὰ πρόσωπον ἀπαντῶσα τὸ πρῶτον, Μή τοίνυν ἐν οὐρανοῖς παράδεισον ἕτερον φύτευε· μηδὲ τὸν λῃστὴν ἐκεῖσε παράπεμπε, κεκλεισμένον ἐκεῖνον ἀφεὶς τῇ φλογίνη ῥομφαίᾳ πεφυλαγμένον καθ' ὃν ἡ παράβασις γέγονεν. Ἐκεῖ γὰρ εἰσῆλθε λῃστὴς ὅθεν Ἀδὰμ ἐξελήλυθε. Ὡς ἐντεῦθεν, εἴγε χρὴ καὶ μικρόν τι χαριεντίσασθαι, τὸ παροιμιῶδες ἐκεῖνο πέρας ἐπὶ τῷ διαβόλῳ τὸ λέγον· « Ὁ ποιήσεις, ἐκεῖνο πάντως καὶ πάθης. » Ἔφθασε μὲν γὰρ ἐν παραδείσῳ ποιήσας τήν κλοπὴν τοῦ Ἀδάμ· ἀλλ' ἔπαθεν ὕστερον τὴν ἀφαίρεσιν τοῦ λῃστοῦ· κατὰ γὰρ τὴν τοῦ Κυρίου φωνήν, ἐδέθη μὲν ὁ ἰσχυρὸς τὰ σκεύη, καὶ αὐτοῦ δ' ἅρπαγμα γέγονεν. Ὅθεν οὖν τὸν Ἀδὰμ ἐκπεσεῖν ἐποίησε διὰ τῆς παρακοῆς, ἐκεῖ διὰ μετανοίας ὁ Κύριος εἰσήγαγε τὸν λῃστήν. Μηκέτι λοιπὸν ἀμφίδαλλε περὶ τούτου· μηδὲ λογισμοῖς ἀλόγοις ἑπόμενος ἀποφάσει μόνῃ νόμιζε τὸν λῃστὴν τοῦ παραδείσου γενέσθαι οἰκήτορα, καὶ πείθου τῷ χρυσορρήμονι πρὶ τῶν ἄλλων Ἰωάννῃ ἐν τῷ εἰς τὴν μεγάλην Παρασκευὴν λόγῳ αὐτοῦ περὶ τούτων οὕτω διαλαμβάνοντι· « Δύο σήμερον θαύματα ὁ Κύριος ἐκάλεσε πράγματα· καὶ τὸν παράδεισον ἀνέῳξε, καὶ τὸν λῃστὴν εἰσήγαγε σήμερον. » Ὁράσετε οὖν· τὸ γὰρ σήμερον δὶς εἰπών, ἔδειξε προφανῶς, ὅτι τὸν παράδεισον οὕτως
+Ἔκτοτε οὖν ἀκωλύτως οἱ δίκαιοι πρὸς αὐτὸν εἰσάγονται τὸν παράδεισον· οὐδὲ γὰρ πρὸς τὸν λῃστὴν μόνον, ἀλλὰ καὶ πρὸς πᾶσαν ἁγίου ψυχὴν διεβιβάσθη ἡ λέγουσα θεία φωνή· « Σήμερον μετ' ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ. » Καὶ τούτου χάριν μὴ θαύμαζε. Καθάπερ γὰρ ἡ ἀρχαία ἐκείνη κατάρα πρὸς αὐτὴν μὲν ἀπελύετο τὸν πρῶτον ἄνθρωπον· « Γῆ γάρ, φησιν, εἶ, καὶ εἰς γῆν ἀπελεύσῃ· » ἀλλ' ὅμως τὴν ἀρχὴν ἐκεῖθεν λαβοῦσα κατὰ παντὸς ἐχώρει τοῦ γένους ἡμῶν· οὕτω καὶ ἡ πρὸς τὸν παράδεισον εὐτάγουσα θεία φωνὴ ἐπ' αὐτοῦ μὲν τοῦ λῃστοῦ λαμβάνει τὴν ἀρχήν· δι' αὐτοῦ δὲ πρὸς πᾶσαν ἁγίου διαβαίνει ψυχήν. Καὶ ὥσπερ οὐκ ἀπόφασις ἐτύγχανε μόνον ἐκεῖνα δὴ τὰ κατὰ τοῦ Ἀδάμ, ἀλλ' ἐπηκολούθει τῷ λόγῳ καὶ τῆς μάστιγος, οὕτως οὐ λόγοι μόνον ψιλοὶ ταῦτα δὴ τὰ ὑπὲρ αὐτοῦ τοῦ λῃστοῦ. Εἰ γὰρ τοῦτο δώσομεν, καὶ ἄδικος ἂν ὁ δίκαιος εὑρεθείη Θεός· εἴγε τὸν μὲν Ἀδὰμ ἁμαρτήσαντα τηνικαῦτα
+multi dicere? Si corruptibilis erat paradisus, non udique divinissimus Ambrosius, et Christi martyr Justinus, turpe esse dixissent affirmare, divini Verbi inhabitantem divinitatem cum ipso justo la- trone in fluxum paradisum inirare; et beatum Paulun pariter in fluxo paradiso audiisse, quæ in tertio cœlo non audivit.
+Sed ne huc et illuc animum tuum divide, nec alius paradisus temere ita quæratur abs te. Quem enim protoplasti transgressio clausit, hunc latronis pœnitentia mirabiliter aperuit. Tunc et flammeus gladius versatilis erat vere, et adeuntibus ibi trans- itum præbens. Simul enim latere Dominus gla- dium excepit, sicuti linguam aureus dicit, et simul versatilis apparuit flammeus gladius, et terga cun- ctis monstrabat contra faciem primum occurrens. Ne igitur in cœlis paradisum alium planta, neque latronem illuc mitte. Clausum illum dimitte flam- meo custoditum, in quo transgressio facta est. Illuc etenim intravit latro, unde Adamus exi- vit. Ita inde, si oportet et parum aliquid gratili- cari, proverbialis ille finis de diabolo dicens: « Quod facies, illud omnino passurus es. » Prævenit enim in paradiso facere Adami furtum, sed passus est posterius sibi latronem auferri. Juxta enim Do- mini vocem, colligavit quidem fortis vasa, et ejus rapina fuerunt. Unde igitur Adamum excidere fecit per inobedientiam, illue per pœnitentiam Dominus latronem introduxit. Ne ulterius igitur dubita. Neque ratiocinationibus irrationabilibus inhærens enuntiatione, non mansione, puta latronem para- disi esse habitatorem, et crede aurea verba fun- denti præ aliis Joanni, in Oratione in magnam Parasceven de his ita disserenti: « Duo hodie mira- cula Dominus actiones vocavit, et paradisum ape- ruit, et latronem in eum hodie induxit. » Attende igitur, bis enim hodie dicens ostendit manifeste ita vere a latrone paradisum inventum fuisse, ut vere ipsum Adamus perdidit.
+Ex tunc igitur sine ullo impedimento justi in ipsum paradisum introducuntur. Neque enim ad latronem tantum, sed etiam ad omnem sancti ani- mam confirmata est divina vox dicens: « Hodie mecum eris in paradiso. » Nec propterea mirare. Sicut enim antiqua illa maledictio ad ipsum qui- dem primum hominem amandata est: « Terra enim, inquit, es, et terram reverteris; » sed pa- riter cum inde initium accepisset in universum no- strum genus concessit; ita et in paradisum indu- cens divina vox, ab ipso latrone exordium sumit; per ipsum vero in omnem sancti animam pertrans- it; et sicuti non enuntiatio fuere tantum illa quæ contra Adamum gesta sunt, sed sermonem flagel- lum consecutum est; ita non sermones quidem nudi tantum hæc profecto quæ cum latrone gesta sunt. Si enim hoc censeamus, et injustus utique Justus Deus reperiatur, siquidem Adamum, cum
 
 
 [805] {#pg.158.805}
@@ -1956,106 +727,10 @@ Supra corruptionem igitur paradisus est, et ejus fructus omnes. Nisi enim ita re
 
 
 [809] {#pg.158.809}
-ἄγεσθαι οὐ παρητήσαντο. Καὶ ἄλλοι δὲ ἄλλα τοιαῦτα κακοβούλως ἐφρόνησαν. Ἔνθεν τοι καὶ οἱ ἀρχαιότεραι τῶν ἐκκλησιαστικῶν ἐξηγητῶν, Φίλων τε ὁ φιλόσοφος καὶ τῶν ἀποστόλων ὁμόχρονος Παπίας Ἱεραπολίτης, Εἰρηναῖος ὁ Λουγδουνεύς, Ἰουστῖνος ὁ
-μάρτυρ καὶ φιλόσοφος, Κλήμης τε ὁ γραμματεὺς (86),
-καὶ οἱ Καππαδόκες θεῖοι Γρηγόριοι, ἀνατρέψαι μὲν
-καὶ αἴσχιστα βουληθέντες ταῦτα φρονήματα,
-ἐπεντρανίσαι δὲ ὅμως καὶ τῇ θεοπνεύστῳ Γραφῇ,
-καθάπερ Παῦλος παρακελεύεται, τὰ περὶ τοῦ παραδείσου πάντα πνευματικῶς ἐθεώρησαν, οἰκονομικῶς
-τῷ ὄντι τὰ ἑαυτῶν συντάγματα μεταχειρισάμενοι.
-Ἀλλὰ τὸν μέγαν ἴσως παράγεις Βασίλειον, τὸν
-χρυσοῤῥήμονα καὶ θεῖον Ἰωάννην, τὸν μακάριον
-Ἐπιφάνιον, καὶ τὸν θειότατον Κύριλλον, καὶ λέγεις
-ὅτι κατὰ γράμμα τὰ ἐν παραδείσῳ πάντα διῆλθον.
-Οἴδαμεν τοῦτο καὶ ἡμεῖς, καὶ οὐκ ἂν ἀρνησαίμεθα.
-Ἀλλ’ ὅρα τὴν τῶν θείων θεοφρόνων Πατέρων οἰκονομίαν· ὅρα τὸ Δαβιτικὸν ἐκεῖνο ῥητὸν πέρας ἐπ’
-αὐτοῖς λαμβάνον, τὸ λέγον· « Σοφὸς ἀνὴρ οἰκονομήσει
-τοὺς λόγους αὐτοῦ ἐν κρίσει. » Τὸν γὰρ κατάρατον
-εὑρόντες Ὠριγένην εἰς μυθικὰς τραγῳδίας πᾶσαν
-ἀλληγορήσαντα τὴν Ἑξαήμερον, μηδέ τι κατὰ τὸ
-γράμμα νοήσαντα· τόν γε γὰρ Ἀδὰμ καὶ τὸν παράδεισον ἀσωμάτους ἐξενολόγησε, τὰ λοιπὰ δὲ πάντα
-νοητῶς ἐξελάθετο· τὰς ἀλληγορίας ἀφέντες τὰ εἰς
-τὴν Ἑξαήμερον αὐτῶν συντάγματα κατὰ τὸ γράμμα
-καὶ πάνυ σοφῶς ἐκλαβέσθαι διενοήσαντο. Καὶ γὰρ
-τὴν συκῆν οὐκ ἂν συκῆν ἐκάλεσαν, καὶ σῦκον αὖθις
-τὸ ξύλον τῆς βρώσεως, εἴπερ τινὲς ἤκουσαν ξύλου
-βριούσης τὴν πρώτην ἐκείνην γυναῖκα ματαιολογσαντος. Ὅτι δὲ βρῶσιν αἰσθητὴν οὐκ ἤσθιεν ὁ Ἀδὰμ
-ἐν παραδείσῳ, καὶ αὐτὸς ὁ χρυσοῤῥήμων Ἰωάννης,
-ὁ συγκαταβάσει τοσαύτῃ χρησάμενος, ἐπὶ ταῖς εἰς
-τὴν Ἑξαήμερον ὁμιλίαις αὐτοῦ προφανῶς ἔδειξεν,
-οὕτως εἰπών· « Βίον εἶχε θαυμαστὸν ὁ Ἀδὰμ·
-καθάπερ γὰρ ἄγγελος τις, οὕτως ἐπὶ τῆς γῆς
-διέτριβεν ὁ ἄνθρωπος, σῶμα μὲν περικείμενος,
-ἔξω δὲ τῶν σωματικῶν ἀναγκῶν ὑπάρχων. » Εἰ
-τοίνυν τῶν σωματικῶν ἀναγκῶν ἀνώτερος ἦν,
-πῶς ἢ τίνι τρόπῳ εἰς βρῶσιν ἐφέλκετο, μήτε διαπνεόμενος τὴν ἑαυτοῦ σάρκα, μήτε παρὰ τῆς φύσεως αὐτῆς βιαζόμενος, ὡς ἄκραν ἔχων ἀπάθειαν;
-φαίνεται οὖν ἐντεῦθεν ὡς ἄλλη τις ἡ βρῶσις ἐκείνη
-ἐτύγχανεν, ἣν τὰ ἐν παραδείσῳ φυτὰ παρεῖχον τῷ
-Ἀδάμ, εἴπερ ἡ αἰσθητὴ βρῶσις αὐτὴ τοῦ ὑπεκρεύσαντος ἐστιν ἀναπλήρωσις. Καὶ ταῦτα μὲν οὕτως
-ἔχει τὸν τρόπον. Οὐδὲ μὴ παροδικῶς τὴν θείαν
-Γραφὴν, μηδὲ τοῖς μὲν τῶν διδασκάλων
-προσέχειν αἱροῦ, τοὺς δὲ παρορᾶν ἀπερισκέπτως
-καὶ ἀποστρέφεσθαι· τοῦτο καὶ γὰρ οὐκ ἀκίνδυνον·
-ἀλλὰ πάντας ὁμοῦ σπουδάζε συμβιβάζειν κατορθωλῶς
-ὡς ἐν ἑνὶ καὶ τῷ αὐτῷ λαλήσαντας Πνεύματι. Εἰ δὲ
-διαφωνεῖν ἴσως πρὸς ἀλλήλους δοκοῦσι, μὴ τοὺς διδασκάλους αὐτοὺς, ἀλλὰ τοὺς καιροὺς αἰτιῶ καὶ τὰ
-πράγματα. Κερδῆσαι γὰρ καὶ οὗτοι κατὰ τὸν μακά-
-ecclesiis nudos congregari non detrectarunt; alii
-vero alia hujusmodi malo consilio fecere. Hinc
-et vetustiores ecclesiasticorum expositorum, Phi-
-loque philosophus, et apostolis temporalis Pa-
-pias Hierapolitanus, Irenæus Lugdunensis, Justi-
-nus martyr et philosophus, Clemensque Stroma-
-teus, et Cappadoces divini Gregorii, cum vellent
-evertere turpissimas has cogitationes, et respicere
-simul in divinitus inspiratam Scripturam, sicut
-Paulus jubet, ea quæ paradisum attinent, omnia
-spiritualiter contemplati sunt, vere œconomice sua
-opera aggredientes.
-Sed magnum forte producis Basilium, aurea
-verba fundentem et divinum Joannem, beatum
-Epiphanium, et divinissimum Cyrillum, et dicis ad
-litteram omnia de paradiso exposuisse. Scimus hoc
-etiam nos, et non negamus. Sed vide divorum di-
-vinaque cogitantium Patrum œconomiam. Consi-
-dera Davidicum illud dictum terminum in ipsis re-
-cipiens, quod ait: « Sapiens vir disponet sermones
-suos in judicio. » Cum enim reperissent exacerba-
-lissimum Origenem in fabulosas tragœdias Hexae-
-meron per allegorias convertisse, et nihil ad lit-
-teram intellexisse, et Adamum et paradisum in-
-corporales dixisse, reliqua vero omnia spiritualiter
-accepisse; allegorias valere jubentes suas in Hexae-
-meron lucubrationes secundum litteram, et sa-
-pienter omnino, accipere deliberaverunt. Eleni
-ficum non ficum vocaverant, et ficum iterum li-
-gnum comestionis, si quod audierunt lignum co-
-mestionis, in primam illam feminam inani inter-
-pretatione converterant. Cibum autem sensilem
-ab Adamo manducatum non fuisse in paradiso, et
-ipse aurea verba fundens Joannes, qui tanta in-
-dulgentia usus est, in suis homiliis in Hexaemeron
-manifeste ostendit, ita dicens: « Vitam habuit mira-
-bilem Adamus; sicuti enim angelus aliquis, ita in
-terra versatus est homo; corpore quidem circum-
-datus, extra vero corporales necessitates exsistens. »
-Si igitur corporalibus necessitatibus superior erat,
-quomodo et qua ratione ad cibum transibat, ne-
-que per transpirationem suam carnem exhalans,
-neque ab ipsa natura compulsus, ut summam ha-
-bens passionum vacuitatem? Patet igitur hinc alium
-quemdam cibum illum fuisse, quem paradisi plan-
-tæ præbebant Adamo, siquidem sensilis cibus ipso
-ejus, quod occulte effluit, repletio est. Et hæc qui-
-dem ita habent. Ne vero obiter ad divinam Scri-
-pturam accedas, neque elige attendere his magi-
-stris, illos vero inconsulte despicere et aversari.
-Id enim periculo non caret. Sed omnes æque stude
-conciliare bona voluntate, ut eos qui uno eodem-
-que Spiritu locuti sunt. Si vero et dissentire forte
-videntur, non doctores ipsos, sed tempora
-et res causare. Lucrari enim et hi, juxta beatum
-Paulum, cunctos contendentes, per dispensationem
+ἄγεσθαι οὐ παρητήσαντο. Καὶ ἄλλοι δὲ ἄλλα τοιαῦτα κακοβούλως ἐφρόνησαν. Ἔνθεν τοι καὶ οἱ ἀρχαιότεραι τῶν ἐκκλησιαστικῶν ἐξηγητῶν, Φίλων τε ὁ φιλόσοφος καὶ τῶν ἀποστόλων ὁμόχρονος Παπίας Ἱεραπολίτης, Εἰρηναῖος ὁ Λουγδουνεύς, Ἰουστῖνος ὁ μάρτυρ καὶ φιλόσοφος, Κλήμης τε ὁ γραμματεὺς (86), καὶ οἱ Καππαδόκες θεῖοι Γρηγόριοι, ἀνατρέψαι μὲν καὶ αἴσχιστα βουληθέντες ταῦτα φρονήματα, ἐπεντρανίσαι δὲ ὅμως καὶ τῇ θεοπνεύστῳ Γραφῇ, καθάπερ Παῦλος παρακελεύεται, τὰ περὶ τοῦ παραδείσου πάντα πνευματικῶς ἐθεώρησαν, οἰκονομικῶς τῷ ὄντι τὰ ἑαυτῶν συντάγματα μεταχειρισάμενοι.
+Ἀλλὰ τὸν μέγαν ἴσως παράγεις Βασίλειον, τὸν χρυσοῤῥήμονα καὶ θεῖον Ἰωάννην, τὸν μακάριον Ἐπιφάνιον, καὶ τὸν θειότατον Κύριλλον, καὶ λέγεις ὅτι κατὰ γράμμα τὰ ἐν παραδείσῳ πάντα διῆλθον. Οἴδαμεν τοῦτο καὶ ἡμεῖς, καὶ οὐκ ἂν ἀρνησαίμεθα. Ἀλλ’ ὅρα τὴν τῶν θείων θεοφρόνων Πατέρων οἰκονομίαν· ὅρα τὸ Δαβιτικὸν ἐκεῖνο ῥητὸν πέρας ἐπ’ αὐτοῖς λαμβάνον, τὸ λέγον· « Σοφὸς ἀνὴρ οἰκονομήσει τοὺς λόγους αὐτοῦ ἐν κρίσει. » Τὸν γὰρ κατάρατον εὑρόντες Ὠριγένην εἰς μυθικὰς τραγῳδίας πᾶσαν ἀλληγορήσαντα τὴν Ἑξαήμερον, μηδέ τι κατὰ τὸ γράμμα νοήσαντα· τόν γε γὰρ Ἀδὰμ καὶ τὸν παράδεισον ἀσωμάτους ἐξενολόγησε, τὰ λοιπὰ δὲ πάντα νοητῶς ἐξελάθετο· τὰς ἀλληγορίας ἀφέντες τὰ εἰς τὴν Ἑξαήμερον αὐτῶν συντάγματα κατὰ τὸ γράμμα καὶ πάνυ σοφῶς ἐκλαβέσθαι διενοήσαντο. Καὶ γὰρ τὴν συκῆν οὐκ ἂν συκῆν ἐκάλεσαν, καὶ σῦκον αὖθις τὸ ξύλον τῆς βρώσεως, εἴπερ τινὲς ἤκουσαν ξύλου βριούσης τὴν πρώτην ἐκείνην γυναῖκα ματαιολογσαντος. Ὅτι δὲ βρῶσιν αἰσθητὴν οὐκ ἤσθιεν ὁ Ἀδὰμ ἐν παραδείσῳ, καὶ αὐτὸς ὁ χρυσοῤῥήμων Ἰωάννης, ὁ συγκαταβάσει τοσαύτῃ χρησάμενος, ἐπὶ ταῖς εἰς τὴν Ἑξαήμερον ὁμιλίαις αὐτοῦ προφανῶς ἔδειξεν, οὕτως εἰπών· « Βίον εἶχε θαυμαστὸν ὁ Ἀδὰμ· καθάπερ γὰρ ἄγγελος τις, οὕτως ἐπὶ τῆς γῆς διέτριβεν ὁ ἄνθρωπος, σῶμα μὲν περικείμενος, ἔξω δὲ τῶν σωματικῶν ἀναγκῶν ὑπάρχων. » Εἰ τοίνυν τῶν σωματικῶν ἀναγκῶν ἀνώτερος ἦν, πῶς ἢ τίνι τρόπῳ εἰς βρῶσιν ἐφέλκετο, μήτε διαπνεόμενος τὴν ἑαυτοῦ σάρκα, μήτε παρὰ τῆς φύσεως αὐτῆς βιαζόμενος, ὡς ἄκραν ἔχων ἀπάθειαν; φαίνεται οὖν ἐντεῦθεν ὡς ἄλλη τις ἡ βρῶσις ἐκείνη ἐτύγχανεν, ἣν τὰ ἐν παραδείσῳ φυτὰ παρεῖχον τῷ Ἀδάμ, εἴπερ ἡ αἰσθητὴ βρῶσις αὐτὴ τοῦ ὑπεκρεύσαντος ἐστιν ἀναπλήρωσις. Καὶ ταῦτα μὲν οὕτως ἔχει τὸν τρόπον. Οὐδὲ μὴ παροδικῶς τὴν θείαν Γραφὴν, μηδὲ τοῖς μὲν τῶν διδασκάλων προσέχειν αἱροῦ, τοὺς δὲ παρορᾶν ἀπερισκέπτως καὶ ἀποστρέφεσθαι· τοῦτο καὶ γὰρ οὐκ ἀκίνδυνον· ἀλλὰ πάντας ὁμοῦ σπουδάζε συμβιβάζειν κατορθωλῶς ὡς ἐν ἑνὶ καὶ τῷ αὐτῷ λαλήσαντας Πνεύματι. Εἰ δὲ διαφωνεῖν ἴσως πρὸς ἀλλήλους δοκοῦσι, μὴ τοὺς διδασκάλους αὐτοὺς, ἀλλὰ τοὺς καιροὺς αἰτιῶ καὶ τὰ πράγματα. Κερδῆσαι γὰρ καὶ οὗτοι κατὰ τὸν μακά-
+ecclesiis nudos congregari non detrectarunt; alii vero alia hujusmodi malo consilio fecere. Hinc et vetustiores ecclesiasticorum expositorum, Phi- loque philosophus, et apostolis temporalis Pa- pias Hierapolitanus, Irenæus Lugdunensis, Justi- nus martyr et philosophus, Clemensque Stroma- teus, et Cappadoces divini Gregorii, cum vellent evertere turpissimas has cogitationes, et respicere simul in divinitus inspiratam Scripturam, sicut Paulus jubet, ea quæ paradisum attinent, omnia spiritualiter contemplati sunt, vere œconomice sua opera aggredientes.
+Sed magnum forte producis Basilium, aurea verba fundentem et divinum Joannem, beatum Epiphanium, et divinissimum Cyrillum, et dicis ad litteram omnia de paradiso exposuisse. Scimus hoc etiam nos, et non negamus. Sed vide divorum di- vinaque cogitantium Patrum œconomiam. Consi- dera Davidicum illud dictum terminum in ipsis re- cipiens, quod ait: « Sapiens vir disponet sermones suos in judicio. » Cum enim reperissent exacerba- lissimum Origenem in fabulosas tragœdias Hexae- meron per allegorias convertisse, et nihil ad lit- teram intellexisse, et Adamum et paradisum in- corporales dixisse, reliqua vero omnia spiritualiter accepisse; allegorias valere jubentes suas in Hexae- meron lucubrationes secundum litteram, et sa- pienter omnino, accipere deliberaverunt. Eleni ficum non ficum vocaverant, et ficum iterum li- gnum comestionis, si quod audierunt lignum co- mestionis, in primam illam feminam inani inter- pretatione converterant. Cibum autem sensilem ab Adamo manducatum non fuisse in paradiso, et ipse aurea verba fundens Joannes, qui tanta in- dulgentia usus est, in suis homiliis in Hexaemeron manifeste ostendit, ita dicens: « Vitam habuit mira- bilem Adamus; sicuti enim angelus aliquis, ita in terra versatus est homo; corpore quidem circum- datus, extra vero corporales necessitates exsistens. » Si igitur corporalibus necessitatibus superior erat, quomodo et qua ratione ad cibum transibat, ne- que per transpirationem suam carnem exhalans, neque ab ipsa natura compulsus, ut summam ha- bens passionum vacuitatem? Patet igitur hinc alium quemdam cibum illum fuisse, quem paradisi plan- tæ præbebant Adamo, siquidem sensilis cibus ipso ejus, quod occulte effluit, repletio est. Et hæc qui- dem ita habent. Ne vero obiter ad divinam Scri- pturam accedas, neque elige attendere his magi- stris, illos vero inconsulte despicere et aversari. Id enim periculo non caret. Sed omnes æque stude conciliare bona voluntate, ut eos qui uno eodem- que Spiritu locuti sunt. Si vero et dissentire forte videntur, non doctores ipsos, sed tempora et res causare. Lucrari enim et hi, juxta beatum Paulum, cunctos contendentes, per dispensationem
 
 
 [811] {#pg.158.811}
@@ -2077,58 +752,10 @@ A ριον Παῦλον ἅπαντας μηχανώμενοι οἰκονομ�
 
 
 [813] {#pg.158.813}
-Κύριον ὅσοι δι' ἄγνοιαν ἐν ἀσεβείᾳ τὸν βίον κατέστρεψαν; τοιαύτην ἐνώπιον αὐτοῦ τὴν ἀπόκρισιν
-ἐποιήσαμεν λέγοντες·
-(90) Ἐπ' ἐσχάτων μὲν οὖν (91) ὁ θεῖος Λόγος ἐπὶ
-σωτηρίᾳ τῶν ἀνθρώπων ἀληθῶς ἐνανθρώπησεν· ἐφ'
-ᾧ καὶ ἀπορήσειεν ἄν τις, Ἵνα τί, λέγων, μὴ κατὰ
-τοὺς ἔμπροσθεν χρόνους τὰ τῆς ἐνσάρκου οἰκονομίας (92) ἐγένετο, ὡς ἐντεῦθεν ἅπαντας τὰ κατὰ
-Χριστὸν ἐπιγνῶναι μυστήριον; Ἀλλ' ἐπειδὴ τοῦ Κυρίου ἐν Εὐαγγελίοις ἠκούσαμεν λέγοντος· Πάτερ,
-ἐλήλυθεν ἡ ὥρα, τουτέστιν ὁ προσήκων καιρός, ὃ καὶ
-πρὸ καταβολῆς κόσμου ἐπὶ σωτηρίᾳ τῶν ἀνθρώπων
-προωρισμένος (εἰ μὴ γὰρ ταῦτο ἦν, οὐκ ἂν ἔλεγεν «Ὁ
-μὲν Υἱὸς τοῦ ἀνθρώπου ὑπάγει κατὰ τὸν (93) ὡρισμένον »), τίς ἐπὶ τοσοῦτον ἑαυτῷ τεθάρρηκεν, ὡς οὕτω
-φανερῶς ἀντιπίπτειν, ἐν οἷς ἂν αὐτὸς (94) ὁ Κύριος
-ἀποφαίνηται; Προσήκων δὲ ὁ καιρὸς οὗτος ἐφαίνετο,
-καὶ πρό; γε τὸ θεῖον βούλημα εὔθετος, ὅτι ἡ Πάναγνος ἡ τῷ κατὰ Χριστὸν μυστηρίῳ ὑπηρετήσουσα
-τότε παρήχθη τῷ κόσμῳ, καὶ ὅτι τηνικαῦτα ἡ τῆς
-κακίας νόσος παρήκμαζε (κατὰ τὸν Νυσσαέα θεῖον
-Γρηγόριον), ἡ ἀρχῆθεν ἐνσκήψασα τῇ φύσει τῆς
-ἀνθρωπότητος. Εἰ γὰρ προλαβὼν ἐνηνθρώπησεν,
-οὐκ ἂν ἐνδομυχοῦσα ἡ κακία εὐπετῶς τοῖς φαρμάκοις ὑπέπιπτεν· οὐκ ἂν τὰ ἔθνη τηνικαῦτα καλούμενα ἤκουσεν· οὐ γὰρ ἐνδίδοι ὠμὸν ἐὸν τὸ πάθος, καθά τίς ἔφη σοφός, τουτέστιν, εἰς βάθος ὁ
-διεφθορὼς χυμὸς ἡδρασμένος ὢν ταῖς ὀλκαῖς τῶν
-φαρμάκων οὐ ῥᾳδίως ἀφέλκεται.
-A in impietate finierunt, agnoscerent Dominum?
-calem coram ipso responsionem dedimus, atque
-ita disseruimus :
-Novissimis quidem temporibus divinum Verbum
-pro salute hominum humanam vere naturam
-adsumpsit, eaque de causa etiam dubitaverit ali-
-quis, dicens : Quare in prioribus temporibus sive
-humanae carnis adsumptio non contigit, ut hinc
-omnes Christi mysterium cognoscerent? Ce-
-terum cum Dominum in Evangeliis dicentem
-audiverimus : Pater, venit hora, hoc est, con-
-veniens tempus quod ante constitutionem mundi
-pro salute hominum est praefinitum (nisi enim
-hoc ita esset, non dixisset : Filius quidem hominis
-vadit secundum tempus praefinitum), quisnam tan-
-tum sibi ipsi est confisus, ut ita manifeste relucte-
-tur iis (95) quae ipse Dominus affirmat? Conveniens
-autem tempus hoc visum est, et divinae voluntati
-accommodatum, quod et purissima illa Virgo quae
-Christi mysterio inservitura erat, tunc temporis
-mundo producta est, et quod tunc nequitiae mor-
-bus [quemadmodum divinus ille Gregorius Nysse-
-nus ait (95)] defuerat, qui ab initio naturae hu-
-manitatis inhaeserat. Si enim anticipato hoc tem-
-pore incarnatus fuisset, malitia quae intus insede-
-rat non facile medicamentis cessisset, neque gentes
-tunc vocatae audissent; neque enim cedit crudus
-existens vitiosus affectus, quemadmodum doctus
-quidam ait, hoc est, malum alte humoribus im-
-pactum, attractionibus medicamentorum non facile
-evehitur.
+Κύριον ὅσοι δι' ἄγνοιαν ἐν ἀσεβείᾳ τὸν βίον κατέστρεψαν; τοιαύτην ἐνώπιον αὐτοῦ τὴν ἀπόκρισιν ἐποιήσαμεν λέγοντες·
+(90) Ἐπ' ἐσχάτων μὲν οὖν (91) ὁ θεῖος Λόγος ἐπὶ σωτηρίᾳ τῶν ἀνθρώπων ἀληθῶς ἐνανθρώπησεν· ἐφ' ᾧ καὶ ἀπορήσειεν ἄν τις, Ἵνα τί, λέγων, μὴ κατὰ τοὺς ἔμπροσθεν χρόνους τὰ τῆς ἐνσάρκου οἰκονομίας (92) ἐγένετο, ὡς ἐντεῦθεν ἅπαντας τὰ κατὰ Χριστὸν ἐπιγνῶναι μυστήριον; Ἀλλ' ἐπειδὴ τοῦ Κυρίου ἐν Εὐαγγελίοις ἠκούσαμεν λέγοντος· Πάτερ, ἐλήλυθεν ἡ ὥρα, τουτέστιν ὁ προσήκων καιρός, ὃ καὶ πρὸ καταβολῆς κόσμου ἐπὶ σωτηρίᾳ τῶν ἀνθρώπων προωρισμένος (εἰ μὴ γὰρ ταῦτο ἦν, οὐκ ἂν ἔλεγεν «Ὁ μὲν Υἱὸς τοῦ ἀνθρώπου ὑπάγει κατὰ τὸν (93) ὡρισμένον »), τίς ἐπὶ τοσοῦτον ἑαυτῷ τεθάρρηκεν, ὡς οὕτω φανερῶς ἀντιπίπτειν, ἐν οἷς ἂν αὐτὸς (94) ὁ Κύριος ἀποφαίνηται; Προσήκων δὲ ὁ καιρὸς οὗτος ἐφαίνετο, καὶ πρό; γε τὸ θεῖον βούλημα εὔθετος, ὅτι ἡ Πάναγνος ἡ τῷ κατὰ Χριστὸν μυστηρίῳ ὑπηρετήσουσα τότε παρήχθη τῷ κόσμῳ, καὶ ὅτι τηνικαῦτα ἡ τῆς κακίας νόσος παρήκμαζε (κατὰ τὸν Νυσσαέα θεῖον Γρηγόριον), ἡ ἀρχῆθεν ἐνσκήψασα τῇ φύσει τῆς ἀνθρωπότητος. Εἰ γὰρ προλαβὼν ἐνηνθρώπησεν, οὐκ ἂν ἐνδομυχοῦσα ἡ κακία εὐπετῶς τοῖς φαρμάκοις ὑπέπιπτεν· οὐκ ἂν τὰ ἔθνη τηνικαῦτα καλούμενα ἤκουσεν· οὐ γὰρ ἐνδίδοι ὠμὸν ἐὸν τὸ πάθος, καθά τίς ἔφη σοφός, τουτέστιν, εἰς βάθος ὁ διεφθορὼς χυμὸς ἡδρασμένος ὢν ταῖς ὀλκαῖς τῶν φαρμάκων οὐ ῥᾳδίως ἀφέλκεται.
+A in impietate finierunt, agnoscerent Dominum? calem coram ipso responsionem dedimus, atque ita disseruimus :
+Novissimis quidem temporibus divinum Verbum pro salute hominum humanam vere naturam adsumpsit, eaque de causa etiam dubitaverit ali- quis, dicens : Quare in prioribus temporibus sive humanae carnis adsumptio non contigit, ut hinc omnes Christi mysterium cognoscerent? Ce- terum cum Dominum in Evangeliis dicentem audiverimus : Pater, venit hora, hoc est, con- veniens tempus quod ante constitutionem mundi pro salute hominum est praefinitum (nisi enim hoc ita esset, non dixisset : Filius quidem hominis vadit secundum tempus praefinitum), quisnam tan- tum sibi ipsi est confisus, ut ita manifeste relucte- tur iis (95) quae ipse Dominus affirmat? Conveniens autem tempus hoc visum est, et divinae voluntati accommodatum, quod et purissima illa Virgo quae Christi mysterio inservitura erat, tunc temporis mundo producta est, et quod tunc nequitiae mor- bus [quemadmodum divinus ille Gregorius Nysse- nus ait (95)] defuerat, qui ab initio naturae hu- manitatis inhaeserat. Si enim anticipato hoc tem- pore incarnatus fuisset, malitia quae intus insede- rat non facile medicamentis cessisset, neque gentes tunc vocatae audissent; neque enim cedit crudus existens vitiosus affectus, quemadmodum doctus quidam ait, hoc est, malum alte humoribus im- pactum, attractionibus medicamentorum non facile evehitur.
 
 
 [816] {#pg.158.816}
@@ -2142,6 +769,9 @@ At ne idcirco mihi dixeris omnes, qui ante Christum fuere, culpa vacare: si enim
 crediderunt salutis auctor exstitit: inobedientes vero incredulitatis arguit; ita etiam iis qui sunt in inferno. Optimo itaque ordine omnia dispensans, ita ut neque bonis per ignorantiam bonitas ipsorum pereat, neque mali ullam omnino excusationem habeant, dicentes: «Si scivisseus, credidissemus utique,» prædicat etiam in inferno, ut diximus, similiter atque iis qui in terris degunt; atque hinc extrahit, qui apti sunt beneque conparati ad trahendum, et veluti illustris quidam princeps cum eis illine ascendit. Tametsi enim etiam omnibus communiter largitus est, suscitatus e mortuis, extremam illam resurrectionem, non tamen etiam omnes cum ipso venerunt ex inferno redeunte, soli vero qui crediderunt, ut inquit Gregorius Theologus. Ex his itaque demonstratum est, quod et convenienti tempore homo factus sit, quodque nemo per ignorantiam perierit, siquidem, ut diximus, divinæ prædicationi obedientes fuerint (99). Et nos quidem tale ad quæstionem sive dubium responsum dedimus. Imperator vero omni prudentia plenus non ultra est refragatus, quin potius summopere admiratus est Deum hoc rationibus ac modis ipsi cognitis dispensare.
 Admodum honorando Patri domino Gregorio Acropolitæ. — Utrum cœlum rotundum sit et immobile, necne, juxta D. Chrysostomum (1).
 Lingua aureum igitur, divinumque Joannem, occasione quasi sumpta, et a propheta Isaia dicente: «Qui suspendit cœlum quasi fornicem;» et ab ipso quoque magno Paulo, qui tabernaculum prius appellat cœlum, et deinde dicit: «Quod fixit Dominus, et non homo;» immobile omne cœlum dicere, et hoc esse, quod desuper apparet, hemisphærium (2), neque ipsum sphæri-
+
+
+[817] {#pg.158.817.2}
 μήτε τοὺς ἀγαθοὺς ἐξ ἀγνοίας ἀπολέσαι τὴν αὐτῶν ἀγαθότητα, μήτε τοὺς πονηροὺς οἷαν δή τινα ἔχειν πρόφασιν λέγοντας, Εἰ εἴδομεν, ἐπιστεύσαμεν ἄν. κηρύττει καὶ ἐν αὐτῷ τῷ ᾅδῃ, ὡς εἴρηται, παραπλησίως τοῖς ἄνω· κἀντεῦθεν ἐπισπᾶται τοὺς ἐπιτηδείους ἕλκεσθαι· καὶ οἷά τις λαμπρὸς ἀριστεὺς σὺν αὐτοῖς ἐκεῖθεν ἐπάγεισιν. Εἰ γὰρ καὶ πᾶσι κοινῶς ἐχαρίσαντο ἐγερθεὶς ἐκ νεκρῶν τὴν τελευταίαν ἐκείνην ἀνάστασιν, ἀλλ᾿ οὐχὶ πάντες αὐτῷ συνανῆλθον ἐξ ᾅδου ἀνερχομένῳ, μόνοι δὲ οἱ πιστεύσαντες, ὡς ὁ Θεολόγος ἔφη Γρηγόριος. Ἐντεῦθεν οὖν ἀποδέδεικται, ὅτι καὶ κατὰ καιρὸν ἐνηνθρώπησε τὸν προσήκοντα, καὶ ὡς οὐδεὶς ἐξ ἀγνοίας ἀπώλετο, εἴγε ὡς εἴπομεν, κατήκοοι γεγονᾶσι τοῦ θείου κηρύγματος. Καὶ ἡμεῖς μὲν τοιαύτην τὴν ἀπορίαν δεδώκαμεν τὴν ἀπόκρισιν· ὁ δὲ πλήρης πάσης συνέσεως βασιλεὺς οὐκ ἐπὶ πλέον ἀντέπεσε, μᾶλλον μὲν οὖν ὑπερηγάσατο τοῦ Θεοῦ τοῦτο καθ᾿ οὓς οἶδε τρόπους οἰκονομήσαντος.
 Σεπεντες epistolas 11, 12, 13 et 14 edidit Franciscus Fontanus, in Novis Eruditorum Deliciis, Florentiæ, 1785. Duæ jam lucem viderant, altera ope Lamii tom. VIII Operum Meursii, p. 261; altera opera Dominici Becuccii, præpositi ecclesiæ S. Felicis ad Imam, quidam una cum Orthodoxis doamatibus quæ SS. Apostoli exposuerunt vulgaverat Florentiæ, anno 1786.
 
@@ -2151,7 +781,7 @@ Lingua aureum igitur, divinumque Joannem, occasione quasi sumpta, et a propheta 
 
 
 [819] {#pg.158.819}
-cum esse, neque, dum suum diei noctisque iter  peragit, circulatim ex oriente ingredi, et in occidentem quiescere, ita ut exinde celeri hujus latione sol ipse commoveatur; a nullo prorsus, qui sacris ipsis libris operam navarit, ignoratum est. Verumtamen non sine consilio, ut mihi videtur, ab aurea fontede verba hæc de cœlo exarata sunt; quamobrem ne mireris. Si enim maximus Paulus hic ait: « Si circumidamini, Christus nihil vobis profuit; » illic vero Timotheum circumcidens cernitur: et aliquando quidem inter Judæos ut Judæus, aliquando inter leges expertes ut legis fit expers, et alibi se Romanum cognominabat, cum ex Judaico genere vere derivaretur: quid novi, si divinissimus Joannes quosdam cœlorum motui attendentes, et ex adverso de universitate  ratiocinantes, corrigens, cœlum semisectum dicat et immobile (5)? Non sine consilio igitur sermo hic, ut diximus, a laudato Patre habitus fuit; doctoris enim more, etiam hic ad Apostoli exemplum omnes ad divinam cognitionem perducere cuitens Chrysostomus, talem non habuit exacte orationis et sententiæ curam, qualem sane et in productione magni luminaris adhibuit, et in factura et fictione Adami, atque in ipsis intemeratis Christi mysteriis. Illico enim dicit, luminare hoc productum esse, ut diem lucidiorem efficiat; dicit, hominis corpus esse anima antiquius; sanctificationem autem mysticum sacrificium per vinum tantum fidelibus tradens videtur, ut exinde impii Armenii in sua ipsorum, ut aiunt, hæresi validius confirmentur.
+cum esse, neque, dum suum diei noctisque iter peragit, circulatim ex oriente ingredi, et in occidentem quiescere, ita ut exinde celeri hujus latione sol ipse commoveatur; a nullo prorsus, qui sacris ipsis libris operam navarit, ignoratum est. Verumtamen non sine consilio, ut mihi videtur, ab aurea fontede verba hæc de cœlo exarata sunt; quamobrem ne mireris. Si enim maximus Paulus hic ait: « Si circumidamini, Christus nihil vobis profuit; » illic vero Timotheum circumcidens cernitur: et aliquando quidem inter Judæos ut Judæus, aliquando inter leges expertes ut legis fit expers, et alibi se Romanum cognominabat, cum ex Judaico genere vere derivaretur: quid novi, si divinissimus Joannes quosdam cœlorum motui attendentes, et ex adverso de universitate ratiocinantes, corrigens, cœlum semisectum dicat et immobile (5)? Non sine consilio igitur sermo hic, ut diximus, a laudato Patre habitus fuit; doctoris enim more, etiam hic ad Apostoli exemplum omnes ad divinam cognitionem perducere cuitens Chrysostomus, talem non habuit exacte orationis et sententiæ curam, qualem sane et in productione magni luminaris adhibuit, et in factura et fictione Adami, atque in ipsis intemeratis Christi mysteriis. Illico enim dicit, luminare hoc productum esse, ut diem lucidiorem efficiat; dicit, hominis corpus esse anima antiquius; sanctificationem autem mysticum sacrificium per vinum tantum fidelibus tradens videtur, ut exinde impii Armenii in sua ipsorum, ut aiunt, hæresi validius confirmentur.
 Sed hæc quidem œconomice ab aureis verbis fluente dicta esse confirmamus. Cur? Quia ceterorum sanctorum Patrum concilium hæc admit-
 Ictibus æternis: neque quoquam posse resolvi Summa atque ima, quod in medium sint omnia nixa, Ipsum si quidquam posse in-se sistere credis: Et quæ pondera sunt sub terris, omnia sursum Nitier, in terraque retro requiesse reposta. Et per aquas quæ nunc rerum simulacra videmus, Et simili ratione animalia cuncta vagari Contendunt: neque posse e terris in loca cœli Recidere inferiora magis, quam corpora nostra Sponte sua possint in cœli templa volare. Ili cum videant solem, nos sidera noctis Dividere, et nocteis pariles agitare diebus. Sed vanus stolidis hæc omnia parturit error. (5) Non unus Chrysostomus semisectum cœlum asseruit, verum et martyr Justinus, qui in lib. Quæst. et Respons. ad orthodox, cum quæstione 59 sibi objecisset: Εἰ ἐν τῇ νυκτὶ ὁ ἥλιος ἀποκρύπτεται, πῶς οὐ σφαῖρα ὁ οὐρανὸς ἀποδείκνυται; idest: Si noctu sol occultatur, quomodo cœlum non probatur globus esse? ἀναρμόστως respondet id intervalli longitudine fieri, atque oculorum vitio. Et ὁμολογουμένως πολλὰ ἐστιν ἕτερα τὰ ἐν τῷ αὐτῷ καὶ ἴσῳ ἐπιπέδῳ ὄντα, καὶ διὰ τὸ μῆκος τοῦ διαστήματος κεκρυμμένα ὄντα τῆς ὄψεως, ὡς τὰ πλοῖα τὰ ἐν τῇ θαλάσσῃ ὑπὸ ἀλλήλων μὴ ὁρώμενα, τοῦ πλάτους τῇ τῶν ὑδάτων ἐπιφανείᾳ ποιουμένου τὴν ὄψιν
 
@@ -2164,6 +794,9 @@ Ictibus æternis: neque quoquam posse resolvi Summa atque ima, quod in medium si
 
 [821] {#pg.158.821}
 A tere nequaquam compertum est. Sed maximus Joannes omnia hæc, festinationi semper insistens, optin a ratione aggressus est. Aliter enim, nisi hujusmodi indulgentia in bis beatum Joannem usum esse dicamus, ubi de hoc ipso cæterorum sanctorum Patrum dicta locabimus, vel quonam modo ipsa accipiemus? Utique ergo, qui in uno eodemque Spiritu locuti sunt, sibi invicem adversari dicamus? Nequaquam omnino. Magno Basilio in primis, si tibi lubeat, aures præbe, qui Mosis dictum exponens: «Et factum est vespere, et mane dies unus,» hisce iisdem verbis edisserit: «Viginti quatuor horarum mensura unius diei est intervallum; cœli igitur ex eodem in idem punctum una tantum die fit iterum restitutio.» Nullus B ergo indulgens opinioni hæc secundum philosophos magnum Basilium diseruisse, et exinde Spiritus doctrinam in capturam circumferre, affirmet. Ipse enim vir divinus suspicionem præoccupando expulit. Etenim in sexta in Hexaemeron homilia hæc inft: «Quoniam proponitur nobis in mundi constitutionem inquisitio, et contemplatio universitatis, non ex mundi sapientia initia habens, sed ex iis, quæ Deus non per ænigmata, sed in specie locutus, famulum suum edocuit; necesse ommino est ad illorum, quæ nobis proponuntur, cognitionem non inexercitatam mentem habere.» Quid plura? Si theologia excellens magnus Gregorius tunc cognoscere creationis rationes, et C simul cum Creatore intelligere, cum hujusmodi sex dies aggrederetur asserebat, et in hoc ferebat: quis tantum sibi ipsi confidat, ut aliquid amplius quam laudatus vir sentire simul et exponere speret? Ne igitur dissentiamus, cum perspicue, unde et quomodo magni hujus viri opera comparata sint, intelligamus. Insuper vero quoque divinissimum Gregorium Nyssenum dicentem audi: «Continere scilicet omnia in orbe cœleste corpus, mediam vero universi regionem gravia et deorsum tendentia corpora tenuisse: terram autem et aquam a se invicem contineri, et hanc, quæ in orbem circumfertur, substantiam ob motus velocitatem terræ discum circulatim ambire, et neque de sua basi dimoveri terram, neque cœlum unD quam vehementiam motus remittere et coercere.» Hæc autem ita sese habere, mediamque universi regionem terram occupasse divinissimus Joannes Damascenus in capite de terra ita loquens manifestissime significavit: «Inferior omnino et minor cœlo terra est, et veluti punctum quoddam in hujus medio suspensum;» qua in re ambiguum se traducere alienum est. Vides enim et ea, quæ magnus Basilius habet ex hac intelligentia pendere; in laudata enim homilia ita ait: «Nullus est proximior, et nullus est remotior a sole, sed æqualiter his omnibus, qui singulas orbis terrarum partes habitant, occurrit.» Hinc ergo manifestissimum est, quod, si terra in universi medio non suspenderetur, neque profecto sol a nobis, ut
+
+
+[821] {#pg.158.821.2}
 ταῦτα καταδεχόμενος. Ἀλλὰ πάμμεγας Ἰωάννης εὐμέθως τὰ πάντα μετεχειρίζετο, πρὸς τὸ κατεπείγον ἀεὶ ἐνιστάμενος. Ἄλλως τε εἰ μὴ τοιαύτη συγκαταβάσει τὸν μακάριον Ἰωάννην ἐπὶ τούτοις χρήσασθαι εἴπωμεν, ποῦ θήσομεν τὰς ἐπ᾿ αὐτῷ τούτῳ τῶν λοιπῶν Πατέρων ἐκφωνηθείσας φωνάς, ἢ πῶς αὐτὰς ἐκδεξόμεθα; Ἄρ᾿ οὖν ἐναντιοῦται πρὸς ἀλλήλους εἴπωμεν τοὺς ἐν ἑνὶ καὶ τῷ αὐτῷ λαλήσαντας Πνεύματι; Οὐ μὲν οὖν πάντως, οὐ μὲν οὖν. Καὶ εἰ βούλει τοῦ μεγάλου Βασιλείου πρὸ τῶν ἄλλων ἄκουε· ἐπεξηγούμενος γὰρ τὸ Μωσαϊκὸν ῥητὸν τὸ λέγον, «Καὶ ἐγένετο ἑσπέρα καὶ πρωΐ, ἡμέρα μία,» καὶ τάδε κατὰ δῆμα διέξεισι· «Τὸ τῶν εἴκοσι τεσσάρων ὡρῶν μέτρον μιᾶς ἡμέρας ἐστὶ διάστημα· ἤγουν ἡ τοῦ οὐρανοῦ ἀπὸ τοῦ αὐτοῦ σημείου ἐπὶ τὸ αὐτὸ πάλιν ἀποκατάστασις ἐν μιᾷ ἡμέρᾳ γίνεται.» Μηδεὶς οὖν τῷ ἰδίῳ χαριζόμενος λογισμῷ, κατὰ φιλοσόφους ταῦτα τὸν μέγαν λεγέτω διεξιέναι Βασίλειον, καὶ ἐντεῦθεν οὐκ ἐναργῆ περιφέρειν τὴν διδασκαλίαν τοῦ Πνεύματος. Ὁ γὰρ θ.ῖος οὗτος ἀνὴρ καὶ ταύτην ἔλυσε προλαβὼν τὴν ὑπόνοιαν· ἐν γὰρ τῇ εἰς τὴν Ἑξαήμερον ἕκτῃ αὐτοῦ ὁμιλίᾳ, καὶ τάδε φησίν· «Ἐπειδὴ πρόκειται ἡμῖν εἰς τὴν τοῦ κόσμου σύστασιν ἐξέτασις καὶ θεωρία τοῦ παντός, οὐκ ἐκ τῆς τοῦ κόσμου σοφίας τὰς ἀρχὰς ἔχουσα, ἀλλ᾿ ἐξ ὧν τὸν ἑαυτοῦ θεράποντα ὁ Θεὸς ἐξεπαίδευσεν, ἐν εἴδει λαλήσας αὐτῷ, καὶ δι᾿ αἰνιγμάτων, ἀνάγκη πάντως μὴ ἀγύμνασ-ον ἔχειν τὸν νοῦν πρὸς τὴν τῶν ὑποκειμένων ἡμῖν κατανόησιν.» Καὶ τί χρὴ πολλὰ λέγειν; ὁ ἐν θεολογίᾳ διαπρέψας μέγας Γρηγόριος· τότε γινώσκειν κτίσεως λόγους, ἔλεγε, καὶ μετὰ τοῦ Κτίστου συνεῖναι, ἡνίκα τὴν τριαύτην ἑξαήμερον μετεχειρίζετο, καὶ διὰ γλὐττης ταύτην ἔφερε· ἐπὶ τοσοῦτον ἑαυτοῦ τεθάρρηκεν, ὥστε καὶ πλεῖον τι τοῦ διαληφθέντος ἀνδρὸς καὶ φρονεῖν ἅμα καὶ ἀποφαίνεσθαι; Μὴ οὖν ἀπίπτωμεν ἀκριβῶς εἰδότες, ὅθεν καὶ ὅπως τὰ τοῦ μεγάλου πονήματα συγκέκριται. Πρὸς τούτοις δὲ καὶ αὐτοῦ τοῦ θειοτάτου Γρηγορίου τοῦ Νύσσης ἄκουε λέγοντος, ὅτι «Περιέσχεν ἐν κύκλῳ τὰ πάντα τὸ οὐράνιον σῶμα, τὴν δὲ μέσην τοῦ παντὸς ἀπέλαβε χώραν τὰ βαρέα καὶ καταφερῆ τῶν σωμάτων· γῆ τε καὶ ὕδωρ ἀλλήλοις διακρατούμενα· καὶ ἡ μὲν κυκλοφορουμένη οὐσία διὰ τῆς ὀξείας κινήσεως· τὸν ἀστὸν τῆς γῆς ἐν κύκλῳ περισφίγγει· καὶ οὔτε ἡ γῆ τῆς ἰδίας βάσεως μετατίθεται, οὔτε οὐρανός ποτε τὸ σφοδρ νενίδωσι καὶ ὑποκαλᾷ τῆς κινήσεως.» Ὅτι δὲ ταῦτα οὕτως ἔχει, καὶ τὴν μέσην ἀπέλαβε χώραν τοῦ παντὸς ἡ γῆ, καὶ ὁ θειότατος Ἰωάννης Δαμασκηνὸς ἐν τῷ περὶ γῆς κεφαλαίῳ σαφέστατα ἔδειξεν, οὕτως εἰπών· «Ἥττων δὲ ἡ γῆ, καὶ πάνυ σμικροτέρα ἐστὶ τοῦ οὐρανοῦ, ὥσπερ τις στιγμὴ ἐν μέσῳ τούτου κρεμαμένη.» Καὶ τούτου χάριν ἀμφιβάλλειν οὐκ εὔλογον· ὅρα γὰρ ὅτι καὶ τὰ τοῦ μεγάλου Βασιλείου τῆς αὐτῆς ἐννοίας ἐξήρηται· ἐν γὰρ τῇ διαληφθείσῃ ὁμιλίᾳ καὶ τάδε περὶ τούτου φησίν· «Ἡ γῆ δὲ ἥλῳ οὐδείς ἐστιν ἐγγυτέρω, καὶ οὐδείς ἐστι παρφωτέρω, ἀλλ᾿ ἀξίσου τοῦ διαστήματος τοῖς κατὰ πᾶν μέρος τῆς γῆς ᾠκισμένοις προσάλλει.» Εὔδηλον οὖν ἐντεῦθεν,
 
 
@@ -2237,119 +870,22 @@ minat, aperte sane ostendit et Theodoretus de hac ipsa luce dicens : « Quod dis
 [838] {#pg.158.838}
 
 
-[837] {#pg.158.837}
-ὅτι φωστὴρ οὐκ αὐτὸ τὸ φῶς ἐστιν, ἀλλὰ ὁ φω-
-τὸς ἄγγελον, ἐν ᾧ τὸ πρωτόγονον ἐκεῖνο φῶς ὁ
-Θεὸς ἐναπέθετο. Καὶ οὗτοι μὲν οὕτω· ὁ δὲ θειό-
-τατος Ἀναστάσιος ὑψηλότερον ἐκλαμβάνων αὐτά τε
-περὶ τοῦ φωτὸς ἐκείνου, καὶ τὰ περὶ τοῦ ἡλιακοῦ
-δίσκου, καὶ τάδε φησίν· «Ἐπειδὴ γὰρ φῶς ἐλήλυ-
-θεν εἰς τὸν κόσμον ὁ Λόγος, ἐκ φωτὸς ἐκλάμψαν
-τοῦ ἀναιτίου, φῶς εἶναι καὶ τὸ παράδειγμα βούλο-
-μαι τῆς ἑνώσεως». Νοείσθω τοίνυν ὁ Λόγος φῶς εἶναι
-τὸ ἀρχέγονον, ᾗ πρώτη φωνὴ τοῦ Θεοῦ δι’ αὐτοῦ
-τοῦ Λόγου γεγένηται· σῶμα δὲ ἡλιακὸν τὸ σῶμα τὸ
-ἀνθρώπινον, ᾧ κατ’ ἀπόῤῥητον ὁ Λόγος ἡνώθη.
-Πρὸς τούτοις δὲ καὶ τοῦ μακαρίου Δαβὶδ ἀκούεις
-συμφωνοῦντος τοῖς προειρημένοις καὶ λέγοντος·
-«Αἰνεῖτε αὐτὸν πάντα τὰ ἄστρα καὶ τὸ φῶς». Τοὺς
-φωστῆρας γὰρ ἔοικε προφανῶς καὶ λέγειν, καὶ τὸ
-πρωτόγονον ἐκεῖνο φῶς τὸ κατὰ τὴν τετάρτην αὐ-
-τοῖς ἐμβληθέν, ὥστε φαίνειν ἐπὶ τῆς γῆς.
-Μηκέτι λοιπὸν ἀντίπιπτε, μηδὲ τὸν χρυσοῤῥή-
-μονα Ἰωάννην ἀπερισκέπτως ἐντεῦθεν παράγαγε,
-εἴπερ οἰκονομικῶς τὰ ἐκείνου, ὡς προείπομεν,
-ἐσκεδάσται· μηδὲ τούτου τοῦ φαίνοντος τοῦ ἡλίου
-ἄνευ ἡμέραν λέγε συνίστασθαι. Τῷ θειοτάτῳ γὰρ
-Ἰωάννῃ ἑπόμενος αὐτὸς καὶ ὁ μέγας Βασίλειος, καὶ
-περὶ τούτου σαφῶς οὕτω διέξεισι λέγων· «Καὶ νῦν
-μὲν μετὰ τὴν τοῦ ἡλίου γένεσιν ἡμέρα ἐστὶν ὁ ὑπὸ
-ἡλίου πεφωτισμένος ἀὴρ ἐν τῷ ὑπὲρ γῆν ἡμισφαι-
-ρίῳ λάμποντος, καὶ νὺξ σκίασμα γῆς ἀποκρυπτομέ-
-νου ἡλίου γινόμενον. Τότε δὲ οὐ κατά κίνησιν ἡλια-
-κήν, ἀλλ’ ἀναγομένου τοῦ πρωτογόνου φωτὸς ἐκεί-
-νου, καὶ πάλιν συστελλομένου κατὰ τὸ ὁρισθὲν
-μέτρον παρὰ Θεοῦ, ἡμέρα ἐγένετο καὶ νὺξ ἀντεπήρ-
-χετο. Καὶ ἐγένετο γάρ, φησίν, ἑσπέρα, καὶ ἐγέ-
-νετο πρωῒ ἡμέρα μία». Μάνθανε οὖν ἐντεῦθεν, ὅτι
-τὸ ποιοῦν τὴν ἡμέραν καὶ πρώτης καὶ τετάρτης,
-καὶ μετὰ τὴν τετάρτην ἐκεῖνό ἐστι τὸ πρωτόγονον
-φῶς· ἀνήλιον μὲν πρότερον, ὕστερον δὲ καὶ ἡλίῳ
-δοθέν, ὡς πολλάκις ἄνω διείληπται.
+[837] {#pg.158.837.2}
+ὅτι φωστὴρ οὐκ αὐτὸ τὸ φῶς ἐστιν, ἀλλὰ ὁ φω- τὸς ἄγγελον, ἐν ᾧ τὸ πρωτόγονον ἐκεῖνο φῶς ὁ Θεὸς ἐναπέθετο. Καὶ οὗτοι μὲν οὕτω· ὁ δὲ θειό- τατος Ἀναστάσιος ὑψηλότερον ἐκλαμβάνων αὐτά τε περὶ τοῦ φωτὸς ἐκείνου, καὶ τὰ περὶ τοῦ ἡλιακοῦ δίσκου, καὶ τάδε φησίν· «Ἐπειδὴ γὰρ φῶς ἐλήλυ- θεν εἰς τὸν κόσμον ὁ Λόγος, ἐκ φωτὸς ἐκλάμψαν τοῦ ἀναιτίου, φῶς εἶναι καὶ τὸ παράδειγμα βούλο- μαι τῆς ἑνώσεως». Νοείσθω τοίνυν ὁ Λόγος φῶς εἶναι τὸ ἀρχέγονον, ᾗ πρώτη φωνὴ τοῦ Θεοῦ δι’ αὐτοῦ τοῦ Λόγου γεγένηται· σῶμα δὲ ἡλιακὸν τὸ σῶμα τὸ ἀνθρώπινον, ᾧ κατ’ ἀπόῤῥητον ὁ Λόγος ἡνώθη. Πρὸς τούτοις δὲ καὶ τοῦ μακαρίου Δαβὶδ ἀκούεις συμφωνοῦντος τοῖς προειρημένοις καὶ λέγοντος· «Αἰνεῖτε αὐτὸν πάντα τὰ ἄστρα καὶ τὸ φῶς». Τοὺς φωστῆρας γὰρ ἔοικε προφανῶς καὶ λέγειν, καὶ τὸ πρωτόγονον ἐκεῖνο φῶς τὸ κατὰ τὴν τετάρτην αὐ- τοῖς ἐμβληθέν, ὥστε φαίνειν ἐπὶ τῆς γῆς.
+Μηκέτι λοιπὸν ἀντίπιπτε, μηδὲ τὸν χρυσοῤῥή- μονα Ἰωάννην ἀπερισκέπτως ἐντεῦθεν παράγαγε, εἴπερ οἰκονομικῶς τὰ ἐκείνου, ὡς προείπομεν, ἐσκεδάσται· μηδὲ τούτου τοῦ φαίνοντος τοῦ ἡλίου ἄνευ ἡμέραν λέγε συνίστασθαι. Τῷ θειοτάτῳ γὰρ Ἰωάννῃ ἑπόμενος αὐτὸς καὶ ὁ μέγας Βασίλειος, καὶ περὶ τούτου σαφῶς οὕτω διέξεισι λέγων· «Καὶ νῦν μὲν μετὰ τὴν τοῦ ἡλίου γένεσιν ἡμέρα ἐστὶν ὁ ὑπὸ ἡλίου πεφωτισμένος ἀὴρ ἐν τῷ ὑπὲρ γῆν ἡμισφαι- ρίῳ λάμποντος, καὶ νὺξ σκίασμα γῆς ἀποκρυπτομέ- νου ἡλίου γινόμενον. Τότε δὲ οὐ κατά κίνησιν ἡλια- κήν, ἀλλ’ ἀναγομένου τοῦ πρωτογόνου φωτὸς ἐκεί- νου, καὶ πάλιν συστελλομένου κατὰ τὸ ὁρισθὲν μέτρον παρὰ Θεοῦ, ἡμέρα ἐγένετο καὶ νὺξ ἀντεπήρ- χετο. Καὶ ἐγένετο γάρ, φησίν, ἑσπέρα, καὶ ἐγέ- νετο πρωῒ ἡμέρα μία». Μάνθανε οὖν ἐντεῦθεν, ὅτι τὸ ποιοῦν τὴν ἡμέραν καὶ πρώτης καὶ τετάρτης, καὶ μετὰ τὴν τετάρτην ἐκεῖνό ἐστι τὸ πρωτόγονον φῶς· ἀνήλιον μὲν πρότερον, ὕστερον δὲ καὶ ἡλίῳ δοθέν, ὡς πολλάκις ἄνω διείληπται.
 
 ### ΕΠΙΣΤΟΛΗ ΙΓ.
-Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Ἠσαΐᾳ. — Εἰ κατ’
-εἰκόνα τοῦ Θεοῦ ὁ ἡμέτερος ἔκτισται νοῦς, πῶς
-ἐν τῷ μὲν συνετὸς ὁ τοιοῦτός ἐστιν, ἐν τῷ δὲ
-ἀσύνετος, καὶ τίνος ἕνεκεν εἴδει καὶ ἡλικίᾳ
-καὶ τοῖς λοιποῖς πρὸς ἀλλήλους διενηνόχασιν
-ἅπαντες.
+Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Ἠσαΐᾳ. — Εἰ κατ’ εἰκόνα τοῦ Θεοῦ ὁ ἡμέτερος ἔκτισται νοῦς, πῶς ἐν τῷ μὲν συνετὸς ὁ τοιοῦτός ἐστιν, ἐν τῷ δὲ ἀσύνετος, καὶ τίνος ἕνεκεν εἴδει καὶ ἡλικίᾳ καὶ τοῖς λοιποῖς πρὸς ἀλλήλους διενηνόχασιν ἅπαντες.
 Ὅτι μὲν οὖν κατ’ εἰκόνα τοῦ Θεοῦ ὁ ἡμέτερος
 
 
-[838] {#pg.158.838}
-A vero Anastasius altius desumens et ea quæ ad lucem
-illam, et ea quæ ad solarem discum spectant, ita
-inquit: «Quia enim Verbum, ipsum lumen in
-mundum venit, quod e lumine, cujus causa alia
-non exstat, reluxit, lumen quoque exemplum unio-
-nis istius esse volo. Consideret ergo mente sua
-ratio, originariam esse lucem, quam prima voce
-Deus per Verbum ipsum creavit: corpus autem
-solis, corpus humanum, cui inenarrabili ratione
-Verbum sit unitum.» Præterea audi et beatum
-David ita prædictis concinentem ac dicentem:
-«Laudate eum omnes stellæ et lumen.» Luminaria
-enim videtur aperte dicere, et de primigenia illa
-luce loqui, quæ die quarta ipsa injecta est, ut
-lucerent super terram.
-Ne amplius igitur de cetero contra innitaris,
-neve aurea fundentem verba Joannem inconsid-
-erate traducas, siquidem non sine consilio, ut
-antea innuimus, hæc explicata fuere; neque sine
-hoc apparente sole diem effici dicas: divinissimo
-enim Joanni consentiens ipse magnus Basilius, ita
-hoc liquido explanat dicens: «Nunc quidem ex
-illo tum dies post solum factum, is aer est, quem
-sol ipse illuminat in nostro dum est hemisphærio
-supra terram relucens, et nox, umbra est terræ,
-quæ diei sole se occultante succedit. Tunc vero
-fiebat dies, cui cedenti nox vicissim succedebat,
-non quidem secundum motionem solis, sed pri-
-migenia illa luce suum splendorem diffundente,
-seque rursus contrahente, idque pro mensura a
-Deo definita (15). Et facta est, inquit, vespera,
-et factus est mane dies unus.» Exinde ergo percipe
-quod quæ fecit diem, ea est ipsa primigenia lux
-quæ et in primo, et in quarto, et post quartum;
-antea quidem sine sole, postea vero indita soli, ut
-ex pluribus superius allatis demonstratum est.
+[838] {#pg.158.838.2}
+A vero Anastasius altius desumens et ea quæ ad lucem illam, et ea quæ ad solarem discum spectant, ita inquit: «Quia enim Verbum, ipsum lumen in mundum venit, quod e lumine, cujus causa alia non exstat, reluxit, lumen quoque exemplum unio- nis istius esse volo. Consideret ergo mente sua ratio, originariam esse lucem, quam prima voce Deus per Verbum ipsum creavit: corpus autem solis, corpus humanum, cui inenarrabili ratione Verbum sit unitum.» Præterea audi et beatum David ita prædictis concinentem ac dicentem: «Laudate eum omnes stellæ et lumen.» Luminaria enim videtur aperte dicere, et de primigenia illa luce loqui, quæ die quarta ipsa injecta est, ut lucerent super terram.
+Ne amplius igitur de cetero contra innitaris, neve aurea fundentem verba Joannem inconsid- erate traducas, siquidem non sine consilio, ut antea innuimus, hæc explicata fuere; neque sine hoc apparente sole diem effici dicas: divinissimo enim Joanni consentiens ipse magnus Basilius, ita hoc liquido explanat dicens: «Nunc quidem ex illo tum dies post solum factum, is aer est, quem sol ipse illuminat in nostro dum est hemisphærio supra terram relucens, et nox, umbra est terræ, quæ diei sole se occultante succedit. Tunc vero fiebat dies, cui cedenti nox vicissim succedebat, non quidem secundum motionem solis, sed pri- migenia illa luce suum splendorem diffundente, seque rursus contrahente, idque pro mensura a Deo definita (15). Et facta est, inquit, vespera, et factus est mane dies unus.» Exinde ergo percipe quod quæ fecit diem, ea est ipsa primigenia lux quæ et in primo, et in quarto, et post quartum; antea quidem sine sole, postea vero indita soli, ut ex pluribus superius allatis demonstratum est.
 
 ### EPISTOLA XIII.
-Admodum venerando monacho domno Esaia. — Si
-secundum Dei imaginem mens nostra creata sit,
-quomodo eadem in altero quidem intelligens est,
-in altero vero non intelligens; et qua de causa
-forma, ætate cæterisque rebus omnes differunt inter
-se (16).
-Quod sane ad imaginem Dei mens nostra creata
-parentiis vers. 10, ubi ait.
-Αὐτὸς γὰρ τάγε σήματ’ ἐν οὐρανῷ ἐστήριξεν,
-Ἄστρα διακρίνας· ἐσκέψατο δ’ εἰς ἐνιαυτὸν
-Ἀστέρας, οἵ γε μάλιστα τετυγμένα σημαίνοιεν
-Ἀνδράσιν ὡράων, ὄφρ’ ἔμπεδα πάντα φύωνται.
-Ipse enim signa in cœlo firmavit,
-Sidera dispertitus: providit verò ad annum
-Stellas, quæ potissimum facienda indicarent
-Hominibus temporum, quo statu cuncta nascerentur.
-Vel ut Eugubinus lib. vit Philosophæ cap. 14, me-
-trice vertit:
-ille quidem cœlo defixit signa superno
-Partitis astris, stellas providit in annum,
-Quæ tempestates homines et signa docerent,
-Ut firma in terris essent certo ordine cuncta.
-(16) Ab instituto nostro omnium profecto recede-
-remus, si omnia quæ antiquitas philosophi de ani-
+Admodum venerando monacho domno Esaia. — Si secundum Dei imaginem mens nostra creata sit, quomodo eadem in altero quidem intelligens est, in altero vero non intelligens; et qua de causa forma, ætate cæterisque rebus omnes differunt inter se (16).
+Quod sane ad imaginem Dei mens nostra creata parentiis vers. 10, ubi ait. Αὐτὸς γὰρ τάγε σήματ’ ἐν οὐρανῷ ἐστήριξεν, Ἄστρα διακρίνας· ἐσκέψατο δ’ εἰς ἐνιαυτὸν Ἀστέρας, οἵ γε μάλιστα τετυγμένα σημαίνοιεν Ἀνδράσιν ὡράων, ὄφρ’ ἔμπεδα πάντα φύωνται. Ipse enim signa in cœlo firmavit, Sidera dispertitus: providit verò ad annum Stellas, quæ potissimum facienda indicarent Hominibus temporum, quo statu cuncta nascerentur. Vel ut Eugubinus lib. vit Philosophæ cap. 14, me- trice vertit: ille quidem cœlo defixit signa superno Partitis astris, stellas providit in annum, Quæ tempestates homines et signa docerent, Ut firma in terris essent certo ordine cuncta. (16) Ab instituto nostro omnium profecto recede- remus, si omnia quæ antiquitas philosophi de ani-
 
 
 [839] {#pg.158.839}
@@ -2432,7 +968,7 @@ innuendam Judæorum rejectionem, Patrum permulti secuti sunt.
 
 [853] {#pg.158.853}
 σχον, οὐκ ἂν αὐτῷ συνέπασχε καὶ τὰ κτίσματα. A Περὶ μέντοι τοῦ κατὰ τὸν σταυρὸν σκοτασμοῦ προηγόρευται μὲν καὶ τῷ Ἠσαΐᾳ λέγοντι· «Ἐνδύσω τὸν οὐρανὸν σκότος, καὶ ὡς σάκκον θήσω τὸ περιβόλαιον αὐτοῦ.» Προείρηται δὲ καὶ αὐτῷ τῷ Ἀμώς· «Δύσεται γάρ, φησίν, ὁ ἥλιος μεσημβρίας, καὶ συσκοτάσει ἐπὶ τῆς γῆς ἐν ἡμέρᾳ τὸ φῶς.» Τί τοῦτου παραδοξότερον εἰπὼν ὁ προφήτης, «Δύσεται ὁ ἥλιος μεσημβρίας,» καὶ αὐτὴν τὴν ὥραν καθ’ ἣν ἐσταυροῦτο ὁ Κύριος· «Ὡσεὶ ὥρα ἕκτη ἦν.»
-Ἀλλ’ οὐ δέῃ τὰ λεγόμενα· φενάκῃ δὲ ταῦτα, καὶ ψεῦδος δοκεῖ σοι, καὶ οὐ πιστεύεις αὐτοῖς, μηδὲ πιστεύσειας πώποτε· Ἔπαλαι σκληροκάρδιος εἶ· ἀρχῆθεν ἀπιστίᾳ νοσεῖς· ἐν ἐρήμῳ πάλαι τοσούτων ἀγαθῶν ἀπολαύσας, τοσούτων τεράτων θεατής γεγονώς, οὐκ ἐνέμεινας τῷ ἐνεργοῦντι ταῦτα θεῷ,  ἀλλὰ καθ’ ὥραν ἐγγύγυζες, καὶ ἐπείραζες τὸν Κύριον λέγων· «Εἰ ἔστιν ἐν ἡμῖν Κύριος, ἢ οὔ;» Καὶ τὸ μεῖζον πάντων, θεοὺς ἐζήτησες οὓς προπορεύσονταί σου. Καὶ τί χρὴ περὶ τῶν θαυμάτων φιλονεικεῖν; Αὐτὴν ταύτην, εἰ βούλει, τὴν ἐν τῷ ἀπὸ κτίσεως κόσμου πεντακισχιλιοστῷ πεντακοσιοστῷ ἔτει γεγονυῖαν πρὸς ἡμᾶς ἄφιξιν τοῦ Κυρίου καὶ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ διασυρίζου μηκέτι ἐλθεῖν, καὶ οὕτω δείξεις ἡμᾶς ἐπὶ πᾶσι ματαιάζοντας. Ἀλλ’ ἔλαβες ἑαυτόν, ὦ δύσερι σὺ, καὶ σοβαρὲ καὶ ὑπέρογκε· ταύτην ὑμῶν τὴν βουλὴν ἐματαίωσε Κύριος, ὡς πάλαι τὴν βουλὴν Ἀχιτόφελ, ἐφ’ ᾧ καὶ τῷ τῆς ἀμηχανίας βρόχῳ κατ’ ἐκεῖνον συμπανίγεσθε.
+Ἀλλ’ οὐ δέῃ τὰ λεγόμενα· φενάκῃ δὲ ταῦτα, καὶ ψεῦδος δοκεῖ σοι, καὶ οὐ πιστεύεις αὐτοῖς, μηδὲ πιστεύσειας πώποτε· Ἔπαλαι σκληροκάρδιος εἶ· ἀρχῆθεν ἀπιστίᾳ νοσεῖς· ἐν ἐρήμῳ πάλαι τοσούτων ἀγαθῶν ἀπολαύσας, τοσούτων τεράτων θεατής γεγονώς, οὐκ ἐνέμεινας τῷ ἐνεργοῦντι ταῦτα θεῷ, ἀλλὰ καθ’ ὥραν ἐγγύγυζες, καὶ ἐπείραζες τὸν Κύριον λέγων· «Εἰ ἔστιν ἐν ἡμῖν Κύριος, ἢ οὔ;» Καὶ τὸ μεῖζον πάντων, θεοὺς ἐζήτησες οὓς προπορεύσονταί σου. Καὶ τί χρὴ περὶ τῶν θαυμάτων φιλονεικεῖν; Αὐτὴν ταύτην, εἰ βούλει, τὴν ἐν τῷ ἀπὸ κτίσεως κόσμου πεντακισχιλιοστῷ πεντακοσιοστῷ ἔτει γεγονυῖαν πρὸς ἡμᾶς ἄφιξιν τοῦ Κυρίου καὶ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ διασυρίζου μηκέτι ἐλθεῖν, καὶ οὕτω δείξεις ἡμᾶς ἐπὶ πᾶσι ματαιάζοντας. Ἀλλ’ ἔλαβες ἑαυτόν, ὦ δύσερι σὺ, καὶ σοβαρὲ καὶ ὑπέρογκε· ταύτην ὑμῶν τὴν βουλὴν ἐματαίωσε Κύριος, ὡς πάλαι τὴν βουλὴν Ἀχιτόφελ, ἐφ’ ᾧ καὶ τῷ τῆς ἀμηχανίας βρόχῳ κατ’ ἐκεῖνον συμπανίγεσθε.
 
 
 [854] {#pg.158.854}
@@ -2479,7 +1015,7 @@ Spiritus qui ipsos afflavit mirandam vim prædicare non destiterunt. Nemo tamen 
 
 
 [863] {#pg.158.863}
-Simillima jam demonstratis divinissimus Malachia  alta inclamans voce dixit : « Non est mihi voluntas in vobis, dicit Dominus, neque summam sacrificium de manibus vestris, quoniam ab ortu solis usque ad occasum nomen meum gloriosum est in gentibus, et in omni loco sacrificium et oblatio munda offertur nomini meo : vos autem ea contaminastis. » Facta sunt hæc, an non ? Offertur ne incruentum et mundum sacrificium Deo in omni nationum loco, an non ? Verum quid plura ? Audiamus prophetam dicentem : « Ex Sion exibit lex, et Verbum Domini de Jerusalem ; et judicium faciet in medio nationum, et arguet populum multum. » Dicite ergo, quænam est lex exiens ex Sion, et quinam sunt qui eam receperunt ? Nationes sane ; ipsæ enim redargutæ sunt velut errantes a fide, et Christi legem receperunt, quam quidem discipulis dedit in Jerusalem, et per ipsos omnibus gentibus. « Ex Sion exibit lex ; » oportebat enim novam dari legem novo ex nationibus populo, quemadmodum Jeremias dicit : « Ecce dies veniunt, et feriam cum domo Juda fœdus novum, non secundum pactum quod pepigi cum patribus eorum in diebus in quibus apprehendente me manum eorum, eduxi illos de terra Ægypti. » Vel igitur dicant quæ lex data sit ex Sion, vel novam a Christo legislationem recipiant. Post enim resurrectionem ejus a mortuis, quemadmodum prophetæ prædixerant, ascendit ad cœlos, et intonuit, hoc est, ipsum hoc Novum Testamentum per omnino sanctum Spiritum elargitus  est. Verum mihi dicis, quod si Dei Filius erat, vere etiam surrexit. Sed audi ; si hoc factum fuit, continuo debueras credere ? Profecto non ; qui enim iis quæ præcesserant non credidit, neque illius resurrectioni crediderit, et si in conspectu omnium factum id sit. Nonne vidisti Lazarum quatriduanum a mortuis resurgentem ? Quomodo non credidisti ? Quid hoc incredibilius, solem crucifixo Christo obtenebratum esse ? Quid majus, mortuos resurrexisse, petras scissas esse, et ipsum templi velum in duas partes divisum esse ? Nonne omnium miraculorum, ne ipsa quidem excepta resurrectione, hæc sunt maxime mirabilia ? Quomodo horum signorum spectator factus non credidisti ? Vere adimpletum est quod Isaias dixit : « Cor eorum  impinguatum est : aures habent, et non audiunt ; habent oculos, et non vident. » De resurrectione quidem mortuorum quæ Christi Servatoris tempore contigit, a divinissimo propheta dictum est : « Curabit et sanabit nos post duos dies ; in die vero tertia suscitabitur, et vivemus in conspectu ejus. » Verum enimvero et hoc protendis mihi dicens : Quid hic novi ? Si vester hic Christus signa cum fecerit populum non parvum in errorem impulit ? Ecce enim et Maomethum signa multa fecisse discimus, atque inde non parvum populum decepisse. Si igitur Christus est Deus propter signa ab eo patrata, Deus eodem prorsus modo erit et Maomethus. Sed aut, Maomethi signa, manifesta
+Simillima jam demonstratis divinissimus Malachia alta inclamans voce dixit : « Non est mihi voluntas in vobis, dicit Dominus, neque summam sacrificium de manibus vestris, quoniam ab ortu solis usque ad occasum nomen meum gloriosum est in gentibus, et in omni loco sacrificium et oblatio munda offertur nomini meo : vos autem ea contaminastis. » Facta sunt hæc, an non ? Offertur ne incruentum et mundum sacrificium Deo in omni nationum loco, an non ? Verum quid plura ? Audiamus prophetam dicentem : « Ex Sion exibit lex, et Verbum Domini de Jerusalem ; et judicium faciet in medio nationum, et arguet populum multum. » Dicite ergo, quænam est lex exiens ex Sion, et quinam sunt qui eam receperunt ? Nationes sane ; ipsæ enim redargutæ sunt velut errantes a fide, et Christi legem receperunt, quam quidem discipulis dedit in Jerusalem, et per ipsos omnibus gentibus. « Ex Sion exibit lex ; » oportebat enim novam dari legem novo ex nationibus populo, quemadmodum Jeremias dicit : « Ecce dies veniunt, et feriam cum domo Juda fœdus novum, non secundum pactum quod pepigi cum patribus eorum in diebus in quibus apprehendente me manum eorum, eduxi illos de terra Ægypti. » Vel igitur dicant quæ lex data sit ex Sion, vel novam a Christo legislationem recipiant. Post enim resurrectionem ejus a mortuis, quemadmodum prophetæ prædixerant, ascendit ad cœlos, et intonuit, hoc est, ipsum hoc Novum Testamentum per omnino sanctum Spiritum elargitus est. Verum mihi dicis, quod si Dei Filius erat, vere etiam surrexit. Sed audi ; si hoc factum fuit, continuo debueras credere ? Profecto non ; qui enim iis quæ præcesserant non credidit, neque illius resurrectioni crediderit, et si in conspectu omnium factum id sit. Nonne vidisti Lazarum quatriduanum a mortuis resurgentem ? Quomodo non credidisti ? Quid hoc incredibilius, solem crucifixo Christo obtenebratum esse ? Quid majus, mortuos resurrexisse, petras scissas esse, et ipsum templi velum in duas partes divisum esse ? Nonne omnium miraculorum, ne ipsa quidem excepta resurrectione, hæc sunt maxime mirabilia ? Quomodo horum signorum spectator factus non credidisti ? Vere adimpletum est quod Isaias dixit : « Cor eorum impinguatum est : aures habent, et non audiunt ; habent oculos, et non vident. » De resurrectione quidem mortuorum quæ Christi Servatoris tempore contigit, a divinissimo propheta dictum est : « Curabit et sanabit nos post duos dies ; in die vero tertia suscitabitur, et vivemus in conspectu ejus. » Verum enimvero et hoc protendis mihi dicens : Quid hic novi ? Si vester hic Christus signa cum fecerit populum non parvum in errorem impulit ? Ecce enim et Maomethum signa multa fecisse discimus, atque inde non parvum populum decepisse. Si igitur Christus est Deus propter signa ab eo patrata, Deus eodem prorsus modo erit et Maomethus. Sed aut, Maomethi signa, manifesta
 
 
 [864] {#pg.158.864}
@@ -2510,6 +1046,9 @@ Sed de hisce satis dictum sit, non enim decet margaritas aute porcos projicere. 
 [869] {#pg.158.869}
 demisse et œconomice propter nostram infirmitatem dicuntur, neque enim aliter divina noscere possumus, ita et hic. Præterea audias: Deus plasmas hominem, physicam ei constituit legem, ut videns cœlum, terram, mare et omnia quæ in eo sunt, glorificet, ac veneretur opificem et conditorem eorum; ex pulchritudine enim, ait, et amplitudine conditarum rerum non incongrue ipsarum opifex dignoscitur. Quoniam vero vidit nos ex his minime profecisse in ejus cognitione, imo in quovis malo implicatos, alteram curationis speciem adhibet, et Moysen legislatorem statuit, et per opera nobis loquitur. Sed cum neque ex hoc facto quidquam utilitatis ceperimus, non propter medici artem, verum propter vitæ nostræ improbitatem; malum vero in dies augeretur, et morbus ingravesceret: alio validiori et mirifico utitur remedio, et per se ipsum ad nos venit. « Ipse enim, Isaias ait, veniet, et salvabit nos, » ipse et non alius, exinaniens se et ipsum, et apud nos agens ut homo, ut omnem a nobis auferat animi commotionem.
 Ne amplius igitur dubites, neque turberis in temetipso carnalem audiens generationem Dei, et quæ hujusce carnalis generationis sunt propria, annuntiante Isaia: « Ecce virgo in ventre concipiet, et pariet filium, et vocabunt nomen ejus Emmanuel; mel et butyrum comedet; » et iterum: « Puer natus est nobis; filius datus est nobis, cujus principatus super humerum ejus, admirabilis consiliarius, Deus fortis, pater futuri sæculi. » Si igitur natum filium, Deum fortem dixit propheta, et futuri sæculi patrem, quomodo non Dei parens et virgo vocabitur, quæ filium hunc genuit? Cæterum quid inania captas, et in inanibus male operaris? Quid dictiones invertis, et puellam pro virgine legis, cum magistro tuo et in his consentiens; Aquila, dico, desipienti? Nos circa dictionem non rixamur, eadem enim puellæ atque virginis significatio juxta Deuteronomii traditionem. Verum quid plura? Nisi partum admirandum dicamus, nisi mulierem virginem pueri matrem fuisse confiteamur, mentitur propheta signum dari dicens Achaz a Deo. Sed quodnam hoc et quale est signum? Attende, si libet, Isaiæ; prophetiam lege per ordinem; quæ sibi constant ne detorqueas; inferiorihus superiora conjuge: ac sic edisces mysterii potentiam. Quando enim Achaz cogebatur a propheta ut peteret signum, cum dixisset: « Non petam, neque omnino tentabo Dominum, » propheta iterum subdidit dicens: « Propter hoc ipse Dominus dabit vobis signum: ecce virgo in utero concipiet. » Disce igitur ex hoc, quod signum datum Achaz nullum aliud est quam quod mulier quidem concipiet in ventre, sed alio quodam modo diverso et insolito. Si enim signum novum est aliquid et inusitatum, partus etiam sane debet esse quid simile. Quod vero nascitur ex voluntate viri, quando nimirum cum uxore conjungitur, vel etiam cum puella, nunquam sane signum, neque
+
+
+[869] {#pg.158.869.2}
 οὐδὲ γὰρ ἄλλως τὰ θεῖα γνωρίσαι δυνάμεθα· οὕτω κἀνταῦθα. Πλὴν ἄκουε· Ὁ Θεὸς πλάσας τὴν ἀνθρωπον, φυσικὸν αὐτῷ νόμον ἐνέθηκεν, ὅπως ὁρῶν οὐρανόν, γῆν, θάλασσαν καὶ πάντα ἐν αὐτῇ, δοξάζῃ, καὶ προσκυνῇ τὸν δημιουργὸν καὶ κτίστην αὐτῶν. Ἐκ μεγέθους γὰρ, φησί, καὶ καλλονῆς κτισμάτων ἀναλόγως ὁ γενεσιουργὸς αὐτῶν θεωρεῖται. Ἐπεὶ δὲ εἶδε μηδὲν ἡμᾶς ἐκ τούτων ἐπὶ τὴν αὐτοῦ γνῶσιν προκόπτοντας, εἰς κακίαν δὲ πᾶσαν ἐγκυλουμένους, ἑτέραν θεραπείαν μετάρχεται, καὶ τὸν Μωσέα νομοθέτην καθιστᾷ, καὶ διὰ πραγμάτων ἡμῖν ὁμιλεῖ. Ἐπεὶ δὲ καὶ τοῦ γεγονότος οὐδὲ τούτου ὠφελήθημεν, οὐ παρὰ τὴν τοῦ ἰατροῦ τέχνην, παρὰ δὲ τὴν μοχθηρὰν ἡμῶν δίαιταν· ηὔξησε δὲ τὸ κακόν, ἔτι καὶ ἔτι ἡ νόσος προέκοπτεν· ἑτέρῳ μείζονι καὶ θαυμασίων χρᾶται φαρμάκῳ, καὶ δι᾿ ἑαυτοῦ ἡμῖν ἐπιδημεῖ. « Αὐτὸς γάρ, φησὶν ὁ Ἠσαΐας, ἥξει, καὶ σώσει ἡμᾶς· » αὐτὸς καὶ οὐχ ἕτερος κενώσας ἑαυτὸν καὶ καθ᾿ ἡμᾶς χρηματίσας ἄνθρωπος, ἵνα περιέλῃ πᾶσαν ἡμῶν ἀφορμήν.
 Μηκέτι λοιπὸν ἀμφίδαλλε, μὴ θορυβοῦ καθ᾿ ἑαυτὴν σάρκωσιν ἀκούων Θεοῦ, καὶ τὰ τῆς σαρκώσεως ἴδια. Ἠσαΐας βοᾷ σοι· « Ἰδοὺ ἡ παρθένος ἐν γαστρὶ λήψεται καὶ τέξεται υἱὸν, καὶ καλέσουσι τὸ ὄνομα αὐτοῦ Ἐμμανουήλ· μέλι καὶ βούτυρον φάγεται· » καὶ αὖθις· « Παιδίον ἐγεννήθη ἡμῖν, καὶ υἱὸς ἐδόθη ἡμῖν, οὗ ἡ ἀρχὴ ἐπὶ τοῦ ὤμου αὐτοῦ, θαυμαστὸς σύμβουλος, Θεὸς ἰσχυρός, πατὴρ τοῦ μέλλοντος αἰῶνος. » Εἰ τοίνυν τὸ γεννηθὲν παιδίον Θεὸν ἰσχυρὰν ὁ προφήτης φησὶ καὶ τοῦ μέλλοντος αἰῶνος πατέρα, πῶς οὐχὶ θεοτόκος καὶ παρθένος κληθείη ἂν ἡ τὸ παιδίον τοῦτο γεννήσασα; Ἵνα τί λοιπὸν ματαιάζεις καὶ ἐπὶ κενὰς κακουργεῖς; Ἵνα τί τὰς λέξεις ὑπαλλάττεις, καὶ νεᾶνιν ἀντὶ παρθένου ἀναγινώσκεις, τῷ σῷ διδασκάλῳ κἂν τούτοις ἀκολουθῶν, ᾿Ακύλα λέγω τῷ ματαιόφρονι; Ἡμεῖς περὶ τὴν λέξιν οὐ ζυγομαχοῦμεν· ταύτην γὰρ νεάνιδος καὶ παρθένου τὸ σημαῖνον κατὰ τὴν τοῦ Δευτερονόμου παράδοσιν. Καὶ τί χρὴ πολλὰ λέγειν; Εἰ μὴ τὸν τόκον παράδοξον ἐξπομεν, εἰ γυναῖκα παρθένον μητέρα παιδίου γενέσθαι ὁμολογήσομεν, ψεύδεται ὁ προφήτης σημεῖον τῷ Ἄχαζ δοθῆναι λέγων παρὰ Θεοῦ. Ἀλλὰ τί τοῦτο, καὶ ποταπόν ἐστι τὸ σημεῖον; Πράσσεις, εἰ βούλει, τῷ Ἠσαΐᾳ, τὴν προφητείαν ἀνάγνωθι καθ᾿ εἱρμὸν, μὴ καλῶς ἐστῶτα διάστρεφε, τὸ κάτω τὰ ἄνω σύναπτε· καὶ οὕτω μαθήσῃ τοῦ μυστηρίου τὴν δύναμιν. Τοῦ γὰρ Ἄχαζ, ἡνίκα παρὰ τοῦ προφήτου σημεῖον αἰτῆσαι παρεβιάζετο, εἰπόντος, « Οὐ μὴ αἰτήσω, οὐδὲ οὐ μὴ πειράσω τὸν Κύριον· » ὁ προφήτης αὐθις ἐπήγαγε λέγων· « Διὰ τοῦτο δώσει Κύριος αὐτὸς ὑμῖν σημεῖον· ἰδοὺ ἡ παρθένος ἐν γαστρὶ λήψεται. » Μάνθανε οὖν ἐντεῦθεν ὅτι τὸ δοθὲν σημεῖον τῷ Ἄχαζ οὐχ ἕτερόν ἐστιν ἢ τὸ γυναῖκα μὲν λαβεῖν ἐν γαστρί, ἑτέρῳ δέ τινι τρόπῳ παρηλλαγμένη καὶ οὐ συνήθει. Εἰ γὰρ τὸ σημεῖον ξένον τί ἐστι πρᾶγμα, ἄχθες, τοιοῦτος ὀφείλει καὶ ὁ τόκος εἶναι λοιπόν. Τὸ δὲ ἐκ θελήματος ἀνδρὸς γεννηθὲν, ὑπηνίκα δῆλον ὅτι γυναικὶ συμπλαγείη, καὶ ταῦτα νεᾶνι, οὐκ ἂν
 
@@ -2529,140 +1068,19 @@ Emmanuel vocabitur cuicunque rationis est compos; commune enim hoc et familiare,
 [874] {#pg.158.874}
 
 
-[873] {#pg.158.873}
-ἐπικρύψεως διὰ στόματος τῶν προφητῶν προηγό-
-ρευεν. Εἰ γὰρ ἔγνω τὴν ἑαυτοῦ ἔκπτωσιν τὸ φθό-
-νῳ μεστὸν, καὶ πλήρες ἁμαρτίας γένος ὑμῶν, πυ-
-ρικαύστους ἂν τὰς βίβλους πάσας πεποιήκει, ἅτε δὴ
-μὴ γράμματα φέρειν καθ’ ἑαυτοῦ ἀνεχόμενον, κἂν-
-τεῦθεν ζημίαν οὐ τὴν τυχοῦσαν τοῖς μετὰ ταῦτα
-ἐπήνεγκεν. Αὕτη μὲν οὖν αἰτία, δι’ ἣν σαφῶς αἱ
-προφητικαὶ συνετέθησαν βίβλοι. Καὶ εἰ μή πείθει
-τοῖς λεγομένοις, τῷ λέγοντι πείθου προφήτῃ· « Οὔτε
-ἔγνως, οὔτε ἠπίστασο, οὔτε ἀπ’ ἀρχῆς ἀνέῳξά
-σου τὰ ὦτα· ἔγνων γὰρ ὅτι ἀπειθῶν ἀπειθήσεις. »
-Καὶ νῦν μὲν, ὅτι ἐκ γυναικὸς γεννᾶται, σκανδαλίζῃ
-καὶ ἀποπηδᾷς· κατὰ δὲ τὴν ἔρημον, ὅτε σοὶ ἀόρατος
-καὶ οὐ διὰ σαρκὸς συνανεστρέφετο ὁ Θεὸς, καὶ τὰ
-παράδοξα ἐκεῖνα διά σε ἐτερατούργει, τίνος ἕνεκεν
-ἐφρόνεις κατὰ Θεοῦ; Πῶς ἠγριαίνου κατὰ Μωσέως,
-ὡς μικροῦ καὶ λιθολευστήσαι αὐτόν; Πῶς τὸν εὐερ-
-γέτην ἀπολιμπάνων ἐπὶ τὴν Αἴγυπτον παλινδρομή-
-σαι ἐφιλονείκεις; Ἀπόκρινα.
-Εὔδηλον οὖν ὅτι αὐτὸς εἶ, καὶ οὐκ ἤλλοιωσαι, ὁ τότε
-σκληροκάρδιος καὶ περὶ τὸν εὐεργέτην ἀγνώμων, ὁ
-αὐτὸς δηλονότι καὶ νῦν· ὁ ἐκπειράζων τὸν Θεὸν τότε
-καὶ λέγων· « Εἴ ἐστιν ἐν ἡμῖν Κύριος, ἢ οὔ; » τὰ
-αὐτὰ ποιεῖς ἐπ’ αὐτῷ καὶ νῦν, ὅτε δι’ ἡμᾶς ἐνηνθρώ-
-πησεν, ὀφείλων ὁλοσχερῶς εὐχαριστεῖν αὐτῷ τούτου
-ἕνεκεν, καθά που πάντως καὶ ἐπὶ τῶν σωματικῶν
-παθῶν ἰατρῷ ποιεῖν εἰώθαμεν, ἡνίκα καὶ μᾶλλον ἐπὶ
-τὸν νοσοῦντα βαδίζει συχνῶς, καὶ μὴ πρὸς τὸ ἑαυτοῦ
-ἀφορῶν ἀξίωμα, συγκύπτει ἐπὶ πάθη, καὶ δυσωδίας
-ἀνέχεται, ἵνα δῷ τὴν ὑγίειαν τῷ κάμνοντι. Εἰ δὲ ταῦτα
-οὕτως ἔχει, πῶς ἀμφιβάλλεις ἔτι περὶ τῆς τρισυπο-
-στάτου Θεότητος; Πῶς οὐ προσκυνεῖς, πῶς οὐ πι-
-στεύεις τῷ Πνεύματι; Ἀλλ’ ἕνα κηρύσσει Θεὸν ἡ
-Γραφή Καὶ τί χρὴ πολλὰ λέγειν; Ἄφες τὸν Ἠσαΐαν,
-παράδραμε τὸν Δαβὶδ, καὶ πᾶσαν ἑτέραν Γραφὴν,
-δι’ ὧν ἡ ζωαρχικὴ Τριὰς μεγαλοφώνως κηρύσσεται.
-Ἐπὶ τὴν σκηνὴν ἄνελθε τοῦ Ἀβραὰμ, καὶ σκόπησον
-ἀκριβῶς, τίνες τε ἦσαν οἱ ὀφθέντες αὐτῷ, καὶ πό-
-σοι τὸν ἀριθμὸν, ὅτε τε καὶ οἵα πρὸς αὐτοὺς ὁ πα-
-τριάρθης λελάληκε. Καθάπερ γὰρ τῷ τελείῳ τὴν γνῶσιν
-ὄντι τῷ Ἀβραὰμ, καὶ ὡς τρεῖς ἐφαίνοντο, καὶ ὡς εἷς
+[873] {#pg.158.873.2}
+ἐπικρύψεως διὰ στόματος τῶν προφητῶν προηγό- ρευεν. Εἰ γὰρ ἔγνω τὴν ἑαυτοῦ ἔκπτωσιν τὸ φθό- νῳ μεστὸν, καὶ πλήρες ἁμαρτίας γένος ὑμῶν, πυ- ρικαύστους ἂν τὰς βίβλους πάσας πεποιήκει, ἅτε δὴ μὴ γράμματα φέρειν καθ’ ἑαυτοῦ ἀνεχόμενον, κἂν- τεῦθεν ζημίαν οὐ τὴν τυχοῦσαν τοῖς μετὰ ταῦτα ἐπήνεγκεν. Αὕτη μὲν οὖν αἰτία, δι’ ἣν σαφῶς αἱ προφητικαὶ συνετέθησαν βίβλοι. Καὶ εἰ μή πείθει τοῖς λεγομένοις, τῷ λέγοντι πείθου προφήτῃ· « Οὔτε ἔγνως, οὔτε ἠπίστασο, οὔτε ἀπ’ ἀρχῆς ἀνέῳξά σου τὰ ὦτα· ἔγνων γὰρ ὅτι ἀπειθῶν ἀπειθήσεις. » Καὶ νῦν μὲν, ὅτι ἐκ γυναικὸς γεννᾶται, σκανδαλίζῃ καὶ ἀποπηδᾷς· κατὰ δὲ τὴν ἔρημον, ὅτε σοὶ ἀόρατος καὶ οὐ διὰ σαρκὸς συνανεστρέφετο ὁ Θεὸς, καὶ τὰ παράδοξα ἐκεῖνα διά σε ἐτερατούργει, τίνος ἕνεκεν ἐφρόνεις κατὰ Θεοῦ; Πῶς ἠγριαίνου κατὰ Μωσέως, ὡς μικροῦ καὶ λιθολευστήσαι αὐτόν; Πῶς τὸν εὐερ- γέτην ἀπολιμπάνων ἐπὶ τὴν Αἴγυπτον παλινδρομή- σαι ἐφιλονείκεις; Ἀπόκρινα.
+Εὔδηλον οὖν ὅτι αὐτὸς εἶ, καὶ οὐκ ἤλλοιωσαι, ὁ τότε σκληροκάρδιος καὶ περὶ τὸν εὐεργέτην ἀγνώμων, ὁ αὐτὸς δηλονότι καὶ νῦν· ὁ ἐκπειράζων τὸν Θεὸν τότε καὶ λέγων· « Εἴ ἐστιν ἐν ἡμῖν Κύριος, ἢ οὔ; » τὰ αὐτὰ ποιεῖς ἐπ’ αὐτῷ καὶ νῦν, ὅτε δι’ ἡμᾶς ἐνηνθρώ- πησεν, ὀφείλων ὁλοσχερῶς εὐχαριστεῖν αὐτῷ τούτου ἕνεκεν, καθά που πάντως καὶ ἐπὶ τῶν σωματικῶν παθῶν ἰατρῷ ποιεῖν εἰώθαμεν, ἡνίκα καὶ μᾶλλον ἐπὶ τὸν νοσοῦντα βαδίζει συχνῶς, καὶ μὴ πρὸς τὸ ἑαυτοῦ ἀφορῶν ἀξίωμα, συγκύπτει ἐπὶ πάθη, καὶ δυσωδίας ἀνέχεται, ἵνα δῷ τὴν ὑγίειαν τῷ κάμνοντι. Εἰ δὲ ταῦτα οὕτως ἔχει, πῶς ἀμφιβάλλεις ἔτι περὶ τῆς τρισυπο- στάτου Θεότητος; Πῶς οὐ προσκυνεῖς, πῶς οὐ πι- στεύεις τῷ Πνεύματι; Ἀλλ’ ἕνα κηρύσσει Θεὸν ἡ Γραφή Καὶ τί χρὴ πολλὰ λέγειν; Ἄφες τὸν Ἠσαΐαν, παράδραμε τὸν Δαβὶδ, καὶ πᾶσαν ἑτέραν Γραφὴν, δι’ ὧν ἡ ζωαρχικὴ Τριὰς μεγαλοφώνως κηρύσσεται. Ἐπὶ τὴν σκηνὴν ἄνελθε τοῦ Ἀβραὰμ, καὶ σκόπησον ἀκριβῶς, τίνες τε ἦσαν οἱ ὀφθέντες αὐτῷ, καὶ πό- σοι τὸν ἀριθμὸν, ὅτε τε καὶ οἵα πρὸς αὐτοὺς ὁ πα- τριάρθης λελάληκε. Καθάπερ γὰρ τῷ τελείῳ τὴν γνῶσιν ὄντι τῷ Ἀβραὰμ, καὶ ὡς τρεῖς ἐφαίνοντο, καὶ ὡς εἷς
 
 
-[874] {#pg.158.874}
-matice per os prophetarum prænuntiavit. Si enim
-suam ipsius novisset dejectionem invidissimum, et
-plenum peccatis genus vestrum, igui forte devo-
-visset omnes libros, utpote scripta ea quæ contra
-seipsum facerent apud se habere minime perferens,
-maximumque inde damnum posteris attulisset. Ea
-igitur causa fuit, propter quam manifeste prophetici
-constituti sunt libri. Quod si dictis fidem non adhi-
-bes, auditum saltem præbeas prophetæ dicenti :
-« Neque novisti, neque intellexisti, neque ab initio
-aperui aures tuas; scio enim quia prævaricans præ-
-varicaberis. » Et nunc quidem, quæ ex muliere na-
-scitur scandalizaris et refugis; in eremo autem,
-quando invisibilis nec carne amictus tecum versa-
-batur Deus, et mira illa nec opinata tui gratia
-operabatur, qua de causa superbichas contra Deum?
-Quare contra Moysem sæviebas, ut pene ipsum la-
-pidibus peteres? Cur benefactorem derelinquens in
-Ægyptum iterum redire contendebas? Responde.
-Dicendum igitur quod idem es, nec immutatus
-es, qui tunc duri cordis et benefactori infensus,
-idem nimirum et nunc; tunc tentans Deum et di-
-cens: « Estne in nobis Deus an non? » eadem et
-nunc in eum facis, quando propter nos homo factus
-est, cum deberes ei omnimode gratias agere ob hoc,
-eadem sane ratione qua solemus corporalium in-
-firmitatum medico, præsertim quando ad ægrotum
-accedit assidue, neque ad suam ipsius dignitatem
-respiciens, naturæ morbi se aptat, et malos odor
-tolerat, ut infirmo sanitatem restituat. Quod si hæ
-ita se habent, quid adhuc de divinissima Trinitate
-dubitas, quid non veneraris nec Spiritui credis?
-Sed, unum Deum tantummodo præd cat Scriptura.
-Quid plura? Mitta Isaiam, præteri Davidem et
-omnem aliam Scripturam, per quam omnis vi e
-principium Trinitas magna utique voce prædica-
-tur (20). Ingredere in tentorium Abrahami, atque
-attente scrutare et quinam sint qui conspiciendos
-se ei præbuerunt, et quot numero, et quæ qualiaque
-ad ipsos locutus sit patriarcha. Quemadmodum
-enim perfectam habenti notionem Abrahamo tan-
-mus Deo, in adoptionem filiorum sumus vocati.
-Miram hanc in nos Dei indulgentiam apte Justinus
-exponit in sua ad Græcos cohortatione, ac de sa-
-eris Libris nobis ab Judæis traditis sic loquitur :
-Et δὲ τις φάσκει τῶν προχείρως εἰθισμένων, μὴ
-ἡμῖν τὰς βίβλους ταῦτα;, ἀλλὰ Ἰουδαίοις προσή-
-κειν, διὰ τὸ ἔτι νῦν ἐν ταῖς συναγωγαῖς αὐτῶν
-σώζεσθαι, καὶ μάτην ἡμᾶς ἐκ τούτων φάσκειν τὴν
-Θεοσέβειαν μεμαθηκέναι λέγει, γνώτω ἀπ’ αὐτῶν
-τῶν ἐν ταῖς βίβλοις γεγραμμένων, ὅτι οὐκ αὐτ τοῖς,
-ἀλλὰ ἡμῖν ἡ ἐκ τούτων διαφέρει διδασκαλία. Τὸ
-δὲ παρ’ Ἰουδαίοις ἔτι καὶ νῦν τὰς τῇ ἡμετέρᾳ θεο-
-σεβείᾳ διαφερούσας σώζεσθαι βίβλους οὐε θείας προ-
-νοίας ἔργον ὑπὲρ ἡμῶν γέγονεν. Ἵνα γὰρ μὴ
-ἐκ τῆς Ἐκκλησίας προκομίζοντες, πρόφασιν ῥα-
-διουργίας τοῖς βουλομένοις βλασφημεῖν ἡμᾶς παρέ-
-σχωμεν, ἀπὸ τῆς τῶν Ἰουδαίων συναγωγῆς; ταύτας
-ἀξιοῦμεν προκομίζεσθαι, ἵνα ἀπ’ αὐτῶν τῶν ἔτι
-παρ’ αὐτοῖς σωζομένων βιβλίων, ὡς ἡμῖν τὰ πρὸς
-διδασκαλίαν ὑπὸ τῶν ἁγίων ἀνδρῶν γραφέντα οὐ-
-και ταρῶς καὶ φανερῶς προσήκει, φανῇ. Scilicet:
-« At si quis eorum qui temere contradicere con-
-suerunt, nobis objiciat, non nostros hos esse,
-sed Judæorum libros, eo quod ad hoc usque tempus
-in synagogis eorum asserventur: et incassum nos
-jactare religionem ab eis hausisse dicat: is scire
-debet, ex rebus ipsis quæ in libros hosce sunt rela-
-tæ, non a Judæis, verum ad nos Christianos do-
-ctrinam eorum pertinere. Nam quod etiam nunc
-apud Judæos religionis nostræ libri asservantur,
-divine id de nobis est providentiæ. Ne enim ex
-Ecclesia eos proferentes, occasionem, quasi suppo-
-siti a nobis aut corrupti sint, maledictis nos inces-
-sere volentibus præbeamus, ex illorum synagoga
-proferimus; ut ex ipsis hucusque apud eos conser-
-vatis libris ad nos nostramque doctrinam a sanctis
-viris edita jura liquido et manifesto pertinere a-
-pareat. » Eadem videre est penes Chrysostomum,
-Augustinum, Hieronymum aliosque innumeros, quos
-adeas si vacat.
-(20) Antiquis illis Judæis divinam Trinitatem
-compertam fuisse, apertissime docent omnes Ec-
-clesiæ Patres, præcipue Augustinus, lib. II, De
-Trinit. cap. 10, 11, 12; Epiphanius Salaminius
+[874] {#pg.158.874.2}
+matice per os prophetarum prænuntiavit. Si enim suam ipsius novisset dejectionem invidissimum, et plenum peccatis genus vestrum, igui forte devo- visset omnes libros, utpote scripta ea quæ contra seipsum facerent apud se habere minime perferens, maximumque inde damnum posteris attulisset. Ea igitur causa fuit, propter quam manifeste prophetici constituti sunt libri. Quod si dictis fidem non adhi- bes, auditum saltem præbeas prophetæ dicenti : « Neque novisti, neque intellexisti, neque ab initio aperui aures tuas; scio enim quia prævaricans præ- varicaberis. » Et nunc quidem, quæ ex muliere na- scitur scandalizaris et refugis; in eremo autem, quando invisibilis nec carne amictus tecum versa- batur Deus, et mira illa nec opinata tui gratia operabatur, qua de causa superbichas contra Deum? Quare contra Moysem sæviebas, ut pene ipsum la- pidibus peteres? Cur benefactorem derelinquens in Ægyptum iterum redire contendebas? Responde.
+Dicendum igitur quod idem es, nec immutatus es, qui tunc duri cordis et benefactori infensus, idem nimirum et nunc; tunc tentans Deum et di- cens: « Estne in nobis Deus an non? » eadem et nunc in eum facis, quando propter nos homo factus est, cum deberes ei omnimode gratias agere ob hoc, eadem sane ratione qua solemus corporalium in- firmitatum medico, præsertim quando ad ægrotum accedit assidue, neque ad suam ipsius dignitatem respiciens, naturæ morbi se aptat, et malos odor tolerat, ut infirmo sanitatem restituat. Quod si hæ ita se habent, quid adhuc de divinissima Trinitate dubitas, quid non veneraris nec Spiritui credis? Sed, unum Deum tantummodo præd cat Scriptura. Quid plura? Mitta Isaiam, præteri Davidem et omnem aliam Scripturam, per quam omnis vi e principium Trinitas magna utique voce prædica- tur (20). Ingredere in tentorium Abrahami, atque attente scrutare et quinam sint qui conspiciendos se ei præbuerunt, et quot numero, et quæ qualiaque ad ipsos locutus sit patriarcha. Quemadmodum enim perfectam habenti notionem Abrahamo tan-
+mus Deo, in adoptionem filiorum sumus vocati. Miram hanc in nos Dei indulgentiam apte Justinus exponit in sua ad Græcos cohortatione, ac de sa- eris Libris nobis ab Judæis traditis sic loquitur : Et δὲ τις φάσκει τῶν προχείρως εἰθισμένων, μὴ ἡμῖν τὰς βίβλους ταῦτα;, ἀλλὰ Ἰουδαίοις προσή- κειν, διὰ τὸ ἔτι νῦν ἐν ταῖς συναγωγαῖς αὐτῶν σώζεσθαι, καὶ μάτην ἡμᾶς ἐκ τούτων φάσκειν τὴν Θεοσέβειαν μεμαθηκέναι λέγει, γνώτω ἀπ’ αὐτῶν τῶν ἐν ταῖς βίβλοις γεγραμμένων, ὅτι οὐκ αὐτ τοῖς, ἀλλὰ ἡμῖν ἡ ἐκ τούτων διαφέρει διδασκαλία. Τὸ δὲ παρ’ Ἰουδαίοις ἔτι καὶ νῦν τὰς τῇ ἡμετέρᾳ θεο- σεβείᾳ διαφερούσας σώζεσθαι βίβλους οὐε θείας προ- νοίας ἔργον ὑπὲρ ἡμῶν γέγονεν. Ἵνα γὰρ μὴ ἐκ τῆς Ἐκκλησίας προκομίζοντες, πρόφασιν ῥα- διουργίας τοῖς βουλομένοις βλασφημεῖν ἡμᾶς παρέ- σχωμεν, ἀπὸ τῆς τῶν Ἰουδαίων συναγωγῆς; ταύτας ἀξιοῦμεν προκομίζεσθαι, ἵνα ἀπ’ αὐτῶν τῶν ἔτι παρ’ αὐτοῖς σωζομένων βιβλίων, ὡς ἡμῖν τὰ πρὸς διδασκαλίαν ὑπὸ τῶν ἁγίων ἀνδρῶν γραφέντα οὐ- και ταρῶς καὶ φανερῶς προσήκει, φανῇ. Scilicet: « At si quis eorum qui temere contradicere con- suerunt, nobis objiciat, non nostros hos esse, sed Judæorum libros, eo quod ad hoc usque tempus in synagogis eorum asserventur: et incassum nos jactare religionem ab eis hausisse dicat: is scire debet, ex rebus ipsis quæ in libros hosce sunt rela- tæ, non a Judæis, verum ad nos Christianos do- ctrinam eorum pertinere. Nam quod etiam nunc apud Judæos religionis nostræ libri asservantur, divine id de nobis est providentiæ. Ne enim ex Ecclesia eos proferentes, occasionem, quasi suppo- siti a nobis aut corrupti sint, maledictis nos inces- sere volentibus præbeamus, ex illorum synagoga proferimus; ut ex ipsis hucusque apud eos conser- vatis libris ad nos nostramque doctrinam a sanctis viris edita jura liquido et manifesto pertinere a- pareat. » Eadem videre est penes Chrysostomum, Augustinum, Hieronymum aliosque innumeros, quos adeas si vacat. (20) Antiquis illis Judæis divinam Trinitatem compertam fuisse, apertissime docent omnes Ec- clesiæ Patres, præcipue Augustinus, lib. II, De Trinit. cap. 10, 11, 12; Epiphanius Salaminius
 
 
 [875] {#pg.158.875}
-dit, et eamdem in fuit, et æque ac nos homo factus  est, extollit factum, et impense admiratur. Et quam ob causam in admiratione habere non debebat magnum arcanum, quod et audientibus tantum incredibile videbatur? Audi, quid Deus ipse per magniloquentissimum prophetarum omnium Judæis dicit: Videte despectores, et admiramini, quod opus operer in diebus vestris, quod non creditis, si quis narraverit vobis¹. Hinc et lapidem illum offensionis, et petram scandali, sacra Scriptura nuncupat, non ob aliud, quam ob illos, qui propter id scandalizantur, et non excipiunt inoffense mysterium, quod Deus homo factus est. Attendite itaque. Non enim tanta, Filium Dei aquis ablui, admiratione dignum est, quanta, hominem perinde atque nos factum esse. Nam si homo factus non fuisset, ad baptismum nunquam processisset. Quod manifestum fit ex verbis Domini: Conveniens nobis est, adimplere omnem justitiam *. Hoc est: postquam homo factus est, necesse est et humana omnia complere. Et hæc est causa, propter quam divinissimus Joannes tantum natales Christi extollit: ipsi enim et mentem et auditionem et cogitationem omnem in stuporem agunt. At enim Gregorius Theologus, non res ipsas, natales inquam atque baptismum, sed quæ subsecuta sunt, comparans, splendidiorem appellavit diem Luminun; et merito. Ibi enim, in natalibus scilicet, cursus stellæ de novo apparentis, Magorum accessus, pastorum stupor, et angelorum laudatio: hic vero, nempe in baptismo, non stellæ cursus, sed vox desuper ipsius Patris, Hic est Filius meus ³, apertissime intonans, et Spiritus sanctus ad Filium descendens, ac dicta Patris comprobans. Ideoque et Præcursor dicebat: Ipse non noveram eum, sed, qui misit me baptizare, ille mihi dixit, Super quem videris Spiritum descendentem, ille est Filius meus dilectus ⁴. Et, ut me expediam, in Jordane sanctæ Triadis agnitio facta est. Cum itaque hæc majora sint illis, quæ visa et acta sunt in natalibus, ideo splendidiorem solemnitatem Luminum Theologus vocavit. Tunc enim revelata sunt ad illud usque tempus abscondita. Licet enim natalium mysterium magnum sit, at nulli illud innotuit. Ineffabilem enim partum adumbravit; quod non ita facile admitti poterat ob miraculi incredibilitatem. Namque, si id non fuisset, quæ virum experta non est, uxor Josephi non fuisset. Sic ergo, homo componens, nunquam a veritate aberrabis. nobilissime, sanctorum dicta accipiens, et ita æquo animo componens, nunquam a veritate aberrabis. […]. El μὴ γὰρ τοῦτο ἦν, οὐκ οὕτω τοίνυν, εὐγενέστατε, τὰ τῶν ἁγίων ἐκλαμβάνων ῥητὰ καὶ οὕτως κηλοθελῶς συμβιδάζων αὐτά, τῆς ἀκριβείας οὐκ ἐκπέσῃ ποτέ.
+dit, et eamdem in fuit, et æque ac nos homo factus est, extollit factum, et impense admiratur. Et quam ob causam in admiratione habere non debebat magnum arcanum, quod et audientibus tantum incredibile videbatur? Audi, quid Deus ipse per magniloquentissimum prophetarum omnium Judæis dicit: Videte despectores, et admiramini, quod opus operer in diebus vestris, quod non creditis, si quis narraverit vobis¹. Hinc et lapidem illum offensionis, et petram scandali, sacra Scriptura nuncupat, non ob aliud, quam ob illos, qui propter id scandalizantur, et non excipiunt inoffense mysterium, quod Deus homo factus est. Attendite itaque. Non enim tanta, Filium Dei aquis ablui, admiratione dignum est, quanta, hominem perinde atque nos factum esse. Nam si homo factus non fuisset, ad baptismum nunquam processisset. Quod manifestum fit ex verbis Domini: Conveniens nobis est, adimplere omnem justitiam *. Hoc est: postquam homo factus est, necesse est et humana omnia complere. Et hæc est causa, propter quam divinissimus Joannes tantum natales Christi extollit: ipsi enim et mentem et auditionem et cogitationem omnem in stuporem agunt. At enim Gregorius Theologus, non res ipsas, natales inquam atque baptismum, sed quæ subsecuta sunt, comparans, splendidiorem appellavit diem Luminun; et merito. Ibi enim, in natalibus scilicet, cursus stellæ de novo apparentis, Magorum accessus, pastorum stupor, et angelorum laudatio: hic vero, nempe in baptismo, non stellæ cursus, sed vox desuper ipsius Patris, Hic est Filius meus ³, apertissime intonans, et Spiritus sanctus ad Filium descendens, ac dicta Patris comprobans. Ideoque et Præcursor dicebat: Ipse non noveram eum, sed, qui misit me baptizare, ille mihi dixit, Super quem videris Spiritum descendentem, ille est Filius meus dilectus ⁴. Et, ut me expediam, in Jordane sanctæ Triadis agnitio facta est. Cum itaque hæc majora sint illis, quæ visa et acta sunt in natalibus, ideo splendidiorem solemnitatem Luminum Theologus vocavit. Tunc enim revelata sunt ad illud usque tempus abscondita. Licet enim natalium mysterium magnum sit, at nulli illud innotuit. Ineffabilem enim partum adumbravit; quod non ita facile admitti poterat ob miraculi incredibilitatem. Namque, si id non fuisset, quæ virum experta non est, uxor Josephi non fuisset. Sic ergo, homo componens, nunquam a veritate aberrabis. nobilissime, sanctorum dicta accipiens, et ita æquo animo componens, nunquam a veritate aberrabis. […]. El μὴ γὰρ τοῦτο ἦν, οὐκ οὕτω τοίνυν, εὐγενέστατε, τὰ τῶν ἁγίων ἐκλαμβάνων ῥητὰ καὶ οὕτως κηλοθελῶς συμβιδάζων αὐτά, τῆς ἀκριβείας οὐκ ἐκπέσῃ ποτέ.
 
 ### EPISTOLA XXV.
 Ad Esaiam monachum. — De monachatu baptismi non assimilando (1).
@@ -2674,11 +1092,11 @@ Et sane, lumine divino collustratum et sanctum Habac. 1, 5. * Matth., iii, 15. �
 
 
 [877] {#pg.158.877}
-Ἔχω δέ σοι καὶ ἕτερον ἐπὶ τούτοις εἰπεῖν. Ἐπειδὴ ὁ Χριστὸς ἄνθρωπον ἑαυτόν, οὐ μέντοι Θεόν, ὡς σὺ μαρτυρεῖς, ἔλεγεν εἶναι, πῶς αὐτὸν ἐσταύρωσαν; Ἀλλ᾿ οὐ διὰ τοῦτο. Καὶ τίνος ἕνεκεν; Ὦ; παρανομοῦντα καὶ τὰ Σάββατα λύοντα. Καὶ πῶς; καὶ τίνα τρόπον; εἰπέ. Ὅτι τὸν παράλυτον ἐν Σαββάτῳ βαδίζειν ἐποίησεν· ὅτι τὴν συγκύπτουσαν ὤρθωσεν· ὅτι νεκρὸν τετραήμερον ἤγειρε. Καὶ ποῖα τούτων παρανομία; Ὁ τὸ κτῆνος ἀνάγων ἐκ βόθρου κατὰ τὸ Σάββατον παρανομεῖν οὐ λέγεται, καὶ ὁ νεκρὸν ὀδωδότα ζώσας παρανομεῖ; Ὦ τῆς ἀδίκου κρίσεως, ὦ τῆς παραπλησίας ὑμῶν, ὅτι τὸ κτῆνος κρεῖττον ἀνθρώπου παρ᾿ ὑμῖν τοῖς κτήνεσι κρίνεται! Ἀλλὰ τί τοσοῦτον ἀντέχῃ τῇ τοῦ Σαββάτου τιμῇ, ὦ ἄλις σὺ καὶ ἀνόητε; Πάλαι ὁ Θεὸς ἐντειλάμενος τιμᾶσθαι τὸ Σάββατον, καὶ ἐν αὐτῷ  μηδὲν ἡμᾶς ἐργάζεσθαι, παίδιον ἐξ εἰ τύχοι ὀκταήμερον, λύειν τὸ Σάββατον, καὶ ἀκωλύτως; αὐτὸ περιτέμνενε, σαφῶς ἐδήλωσεν, ὡς ἐλούσης ὀψέ ποτε τῆς ὄντως ὀγδόης περιτομῆς, ἥτις ἐστὶν ἡ ἁγία Κυριακή, μετὰ γὰρ τὴν ἑβδόμην αὕτη, ἐφ᾿ ᾗ καὶ ὀγδόη καλεῖται, ἡ τοῦ Σαββάτου τιμὴ καταλυθήσεται. Περιτομὴ δὲ λέγοιτ᾿ ἂν καὶ μάλα εἰκότως· ἐν αὐτῇ γὰρ ἐκ νεκρῶν ἐγερθέντος τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ ἡ ἁμαρτία περιελύθη, καὶ ἡ τῶν δαιμόνων ὀφρὺς καθηρέθη. Καὶ τί χρὴ πολλὰ λέγειν; Πάλαι ὁ Θεὸς τὴν τοῦ Σαββάτου κατάλυσιν ᾐνίξατο μὲν καὶ διὰ τῆς ὀκταημέρου περιτομῆς, ὡς ἤδη φθάσαντες εἴπομεν, οὐχ ἧττον δὲ καὶ διὰ τοῦ Ἰερεμίου ὕστερον, ἡνίκα διαθήσειν διαθήκην  καινὴν ἐπηγγείλατο. Μὴ οὖν δυσχέραινε, μηδὲ καθ᾿ ἡμῶν ἐριστικῶς διαμάχου, ἔλεγε πρὸς τοῖς ἄλλοις καὶ τὸ Σάββατου τιμὴ μετατίθεται· καινῆς γὰρ οὔσης τῆς διαθήκης, καινά τινα εἶναι ὀφείλουσι καὶ τὰ ταύτης θεσπίσματα. Καινὸν δὲ πάντως ἐκεῖνό
+Ἔχω δέ σοι καὶ ἕτερον ἐπὶ τούτοις εἰπεῖν. Ἐπειδὴ ὁ Χριστὸς ἄνθρωπον ἑαυτόν, οὐ μέντοι Θεόν, ὡς σὺ μαρτυρεῖς, ἔλεγεν εἶναι, πῶς αὐτὸν ἐσταύρωσαν; Ἀλλ᾿ οὐ διὰ τοῦτο. Καὶ τίνος ἕνεκεν; Ὦ; παρανομοῦντα καὶ τὰ Σάββατα λύοντα. Καὶ πῶς; καὶ τίνα τρόπον; εἰπέ. Ὅτι τὸν παράλυτον ἐν Σαββάτῳ βαδίζειν ἐποίησεν· ὅτι τὴν συγκύπτουσαν ὤρθωσεν· ὅτι νεκρὸν τετραήμερον ἤγειρε. Καὶ ποῖα τούτων παρανομία; Ὁ τὸ κτῆνος ἀνάγων ἐκ βόθρου κατὰ τὸ Σάββατον παρανομεῖν οὐ λέγεται, καὶ ὁ νεκρὸν ὀδωδότα ζώσας παρανομεῖ; Ὦ τῆς ἀδίκου κρίσεως, ὦ τῆς παραπλησίας ὑμῶν, ὅτι τὸ κτῆνος κρεῖττον ἀνθρώπου παρ᾿ ὑμῖν τοῖς κτήνεσι κρίνεται! Ἀλλὰ τί τοσοῦτον ἀντέχῃ τῇ τοῦ Σαββάτου τιμῇ, ὦ ἄλις σὺ καὶ ἀνόητε; Πάλαι ὁ Θεὸς ἐντειλάμενος τιμᾶσθαι τὸ Σάββατον, καὶ ἐν αὐτῷ μηδὲν ἡμᾶς ἐργάζεσθαι, παίδιον ἐξ εἰ τύχοι ὀκταήμερον, λύειν τὸ Σάββατον, καὶ ἀκωλύτως; αὐτὸ περιτέμνενε, σαφῶς ἐδήλωσεν, ὡς ἐλούσης ὀψέ ποτε τῆς ὄντως ὀγδόης περιτομῆς, ἥτις ἐστὶν ἡ ἁγία Κυριακή, μετὰ γὰρ τὴν ἑβδόμην αὕτη, ἐφ᾿ ᾗ καὶ ὀγδόη καλεῖται, ἡ τοῦ Σαββάτου τιμὴ καταλυθήσεται. Περιτομὴ δὲ λέγοιτ᾿ ἂν καὶ μάλα εἰκότως· ἐν αὐτῇ γὰρ ἐκ νεκρῶν ἐγερθέντος τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ ἡ ἁμαρτία περιελύθη, καὶ ἡ τῶν δαιμόνων ὀφρὺς καθηρέθη. Καὶ τί χρὴ πολλὰ λέγειν; Πάλαι ὁ Θεὸς τὴν τοῦ Σαββάτου κατάλυσιν ᾐνίξατο μὲν καὶ διὰ τῆς ὀκταημέρου περιτομῆς, ὡς ἤδη φθάσαντες εἴπομεν, οὐχ ἧττον δὲ καὶ διὰ τοῦ Ἰερεμίου ὕστερον, ἡνίκα διαθήσειν διαθήκην καινὴν ἐπηγγείλατο. Μὴ οὖν δυσχέραινε, μηδὲ καθ᾿ ἡμῶν ἐριστικῶς διαμάχου, ἔλεγε πρὸς τοῖς ἄλλοις καὶ τὸ Σάββατου τιμὴ μετατίθεται· καινῆς γὰρ οὔσης τῆς διαθήκης, καινά τινα εἶναι ὀφείλουσι καὶ τὰ ταύτης θεσπίσματα. Καινὸν δὲ πάντως ἐκεῖνό
 
 
 [878] {#pg.158.878}
-Praterea aliud est quod dicam. Quoniam Christus hominem se ipsum, non tamen Deum, ut fateris, dicebat esse, cur ipsum crucifixerunt? At non ob hoc; quanam igitur de causa? Utpote contra legem agentem et solventem Sabbata. At quomodo et qua ratione? Dic, quæso. Quia paralyticum Sabbato ire fecit, quia curvam erexit, quia mortuum quatriduanum excitavit. Sed in hisce quænam legis prævaricatio? Jumentum e fovea educens in Sabbatum prævaricari non dicitur, et contra legem peccat qui mortuum fœtentem ad vitam revocat? Heu quam injustum judicium, heu quænam vestræ mentis seductio, ut præstantius a vobis vere brutis jumentum judicetur quam homo! Sed quid ita mordicus Sabbati honorem tueris, o miser et inne? Antiquitus mandans Deus honorari Sabbatum, nullumque in eo a nobis opus patrari, si tamen octavus ab ortu pueri fuerit dies, solvere Sabbatum, et consequenter ipsum circumcidere, manifeste ostendit, quod adveniente sub vespere octavæ diei circumcisione, quæ quodammodo est sancta Dominica, ipsa enim post septimam, ex quo et octava vocatur, Sabbati honor dissolvetur. Circumcisio vero merito sane dicitur; in ipsa enim ex mortuis Dominus noster Jesus Christus cum resurrexisset, et peccatum sublatum foit, et dæmonum superbus fastus contritus est. Verum quid plora? Olim Deus Sabbati solutionem invuit per circumcisionem octava die faciendam (22), ut jam superius diximus,  æque ac per Jeremiam postea, cum nuntiavit novum fœdus constituendum. Ne graveris igitur, neque contra nos cristice pugnes, si una cum aliis Sabbati etiam honor immutatur; novo enim constituto fœdere, novæ etiam quædam constitutiones ejus esse debent. Novum vero prorsus illud
+Praterea aliud est quod dicam. Quoniam Christus hominem se ipsum, non tamen Deum, ut fateris, dicebat esse, cur ipsum crucifixerunt? At non ob hoc; quanam igitur de causa? Utpote contra legem agentem et solventem Sabbata. At quomodo et qua ratione? Dic, quæso. Quia paralyticum Sabbato ire fecit, quia curvam erexit, quia mortuum quatriduanum excitavit. Sed in hisce quænam legis prævaricatio? Jumentum e fovea educens in Sabbatum prævaricari non dicitur, et contra legem peccat qui mortuum fœtentem ad vitam revocat? Heu quam injustum judicium, heu quænam vestræ mentis seductio, ut præstantius a vobis vere brutis jumentum judicetur quam homo! Sed quid ita mordicus Sabbati honorem tueris, o miser et inne? Antiquitus mandans Deus honorari Sabbatum, nullumque in eo a nobis opus patrari, si tamen octavus ab ortu pueri fuerit dies, solvere Sabbatum, et consequenter ipsum circumcidere, manifeste ostendit, quod adveniente sub vespere octavæ diei circumcisione, quæ quodammodo est sancta Dominica, ipsa enim post septimam, ex quo et octava vocatur, Sabbati honor dissolvetur. Circumcisio vero merito sane dicitur; in ipsa enim ex mortuis Dominus noster Jesus Christus cum resurrexisset, et peccatum sublatum foit, et dæmonum superbus fastus contritus est. Verum quid plora? Olim Deus Sabbati solutionem invuit per circumcisionem octava die faciendam (22), ut jam superius diximus, æque ac per Jeremiam postea, cum nuntiavit novum fœdus constituendum. Ne graveris igitur, neque contra nos cristice pugnes, si una cum aliis Sabbati etiam honor immutatur; novo enim constituto fœdere, novæ etiam quædam constitutiones ejus esse debent. Novum vero prorsus illud
 
 
 [879] {#pg.158.879}
@@ -2700,7 +1118,7 @@ carnalem circumcisionem, neque te efferas contra nos incircumcisos, itemque cont
 
 
 [883] {#pg.158.883}
-ne dicam, ni tu exquirens deos vim intulisses  Aaroni, ni choros instituisses circa vitulum : Sed t enim, inquit, popules manducare et bibere, et surrexerunt ludere ; non utique Deus litationibus te operam dare ac musicis organis jussisset. Effervescentem etenim morbum peritissimus noscens medicus, non statim violentis utitur medicamentis, non sectionibus vim morbi coercet, sed leniter potius ac placide mali circumstantias expendit, ne diuturnior infirmitas fiat, et medicorum artibus intractabilis ; data autem opportunitate tandem molliora et lenia relinquens cauterio utitur, et exinde sanitatem opportune restituit. Verum quid plura ? Cum ipse per Jeremiam dixisset : « Feriam novum fœdus, » legis observationes prorsus  abolevit, quas antiquitus in tui gratiam permiserat. Ita igitur te, qui tunc carnalis eras, carnali, ut diximus, munivit signo, scilicet circumcisione. Ne igitur nos, quippe incircumcisos, vocites immundos : incircumcisi quidem sumus, sed justificati ex fide, tanquam Abraham, apud ipsum Christum, et in ut vivimus et vivemus ; imminorigerum vero genus vestrum, et habenarum de more impatiens, et deletum omnino est, juxta Mosis prædictionem, et penitus succubuit interitui. « Suscitabit enim, Dominus Deus vester prophetam ex fratribus vestris, ut me, et quævis anima non exaudierit ipsum, delebitur. » Neque mihi dicas in Jesu Nave hanc prophetiam adimpletam esse ; hic enim neque hujusmodi Dei apparitione dignus habitus est, neque factus est legislator ut ille, neque gratiam qualem dignatus Dei visione Moses invenit. Cæterum ex tunc prænuntiabatur meus Jesus  Salvator mundi, Christus vere et Dominus. « Suscitabit Dominus Deus vobis prophetam ex fratribus vestris, ut me, » scilicet mihi per omnia similem. Quemadmodum enim ego propter infanticidam Pharaonem ab ipsis incunabulis in palustrem locum projectus fui, ita et ille propter infanticidam Herodem in Ægyptum fugiet. Hoc autem et Isaias jam ante vaticinatus est dicens : « Ecce Dominus descendet super nubem levem, et veniet in Ægyptum, » et commovebuntur simulacra Ægypti. « Si igitur aliquis e medio Ægypti idola sublaturus erat, atque ut illic uni soli Deo cultus haberetur, dispositurus, vel invito adventum mei Christi admitte ; hic  enim vere contigit, neque est quod hisce contradici possit. Hoc ipsum apertius patefaciens dixit : « In die illa erit altare Domino in regione Ægyptiorum, et timebunt Dominum Ægyptii. » Quemadmodum enim ego Ægyptium arena maris obrutum de medio sustuli, sic et ille malorum spirituum legionem in profundo maris una cum ipsis porcis abscondet. Et merito sane ; ubi enim obscena vita, ibi utique et dæmones. « Ut me. » Quemadmodum ego rixantes Israelitas concilians, gravis et fastuosus unicuique apparui, ac propterea in Ethiopiam abiens, ibique populum duxi alienige-
+ne dicam, ni tu exquirens deos vim intulisses Aaroni, ni choros instituisses circa vitulum : Sed t enim, inquit, popules manducare et bibere, et surrexerunt ludere ; non utique Deus litationibus te operam dare ac musicis organis jussisset. Effervescentem etenim morbum peritissimus noscens medicus, non statim violentis utitur medicamentis, non sectionibus vim morbi coercet, sed leniter potius ac placide mali circumstantias expendit, ne diuturnior infirmitas fiat, et medicorum artibus intractabilis ; data autem opportunitate tandem molliora et lenia relinquens cauterio utitur, et exinde sanitatem opportune restituit. Verum quid plura ? Cum ipse per Jeremiam dixisset : « Feriam novum fœdus, » legis observationes prorsus abolevit, quas antiquitus in tui gratiam permiserat. Ita igitur te, qui tunc carnalis eras, carnali, ut diximus, munivit signo, scilicet circumcisione. Ne igitur nos, quippe incircumcisos, vocites immundos : incircumcisi quidem sumus, sed justificati ex fide, tanquam Abraham, apud ipsum Christum, et in ut vivimus et vivemus ; imminorigerum vero genus vestrum, et habenarum de more impatiens, et deletum omnino est, juxta Mosis prædictionem, et penitus succubuit interitui. « Suscitabit enim, Dominus Deus vester prophetam ex fratribus vestris, ut me, et quævis anima non exaudierit ipsum, delebitur. » Neque mihi dicas in Jesu Nave hanc prophetiam adimpletam esse ; hic enim neque hujusmodi Dei apparitione dignus habitus est, neque factus est legislator ut ille, neque gratiam qualem dignatus Dei visione Moses invenit. Cæterum ex tunc prænuntiabatur meus Jesus Salvator mundi, Christus vere et Dominus. « Suscitabit Dominus Deus vobis prophetam ex fratribus vestris, ut me, » scilicet mihi per omnia similem. Quemadmodum enim ego propter infanticidam Pharaonem ab ipsis incunabulis in palustrem locum projectus fui, ita et ille propter infanticidam Herodem in Ægyptum fugiet. Hoc autem et Isaias jam ante vaticinatus est dicens : « Ecce Dominus descendet super nubem levem, et veniet in Ægyptum, » et commovebuntur simulacra Ægypti. « Si igitur aliquis e medio Ægypti idola sublaturus erat, atque ut illic uni soli Deo cultus haberetur, dispositurus, vel invito adventum mei Christi admitte ; hic enim vere contigit, neque est quod hisce contradici possit. Hoc ipsum apertius patefaciens dixit : « In die illa erit altare Domino in regione Ægyptiorum, et timebunt Dominum Ægyptii. » Quemadmodum enim ego Ægyptium arena maris obrutum de medio sustuli, sic et ille malorum spirituum legionem in profundo maris una cum ipsis porcis abscondet. Et merito sane ; ubi enim obscena vita, ibi utique et dæmones. « Ut me. » Quemadmodum ego rixantes Israelitas concilians, gravis et fastuosus unicuique apparui, ac propterea in Ethiopiam abiens, ibique populum duxi alienige-
 
 
 [884] {#pg.158.884}
@@ -2716,8 +1134,8 @@ ita de eo loquitur: Mittentur Henoch et Elias, et corda patrum in filios convert
 
 
 [887] {#pg.158.887}
-Justa Isaiæ prædictionem, et quæ pacis erant  splendide oriri fecit; quomodo vero, audi. Adveniens Christi lex, et omnes in unum congregans, et Judæos et gentes, ut ad invicem pacem haberent, velut simul sentientes in fide, fecit. Verum non assentiris dictis; atqui dicendis et invitus assentire. Romanum imperium multiplices dissoluturum dominatus, bellicis instrumentis contra se mutuo populos ut non sivit. Nonne vides, quomodo, dum hæc prædicebantur, alter quidem in Jerusalem dominabatur, alter in Samaria, alter vero imperabat Moabitis Arabibus, alter Ascalone; facto autem in carne Domino, Romano imperio omnes gentium principatus paruerunt? Huic igitur adacti omnes sese subjicere potestati, vel inviti ad invicem pacem habere, et agriculturæ laboribus se penitus dedidere, bellica instrumenta a se longe abjicientes.
-Et hæc sane ita se habent. Si vere nondum putas advenisse Christum, quia universalis pax nondum constituta (26), quid non dicis neque Mosem juxta divinum imperium et ad Pharaonem ingressum esse, et Israelem eduxisse ex Ægypto? Cum enim Deus dixisset ad Mosem: « Videns vidi afflictionem populi mei in Ægypto, et descendi ut liberem eos, et ducam in terram bonam, in terram fluentem lac et mel; » id nondum factum est, ut ex historia discimus; quippe omnes qui exierunt ex Ægypto prostrati fuerunt in eremo, ac nemo ex  iis in terram illam ingressus est præter Chalebum filium Jephani, et Jesum filium Nave. Duorum igitur alterutrum respondendum, vel Deum mentiri et seducere homines, vel tempus illud nondum advenisse, de quo Deus locutus est ad Mosem. Sed quemadmodum tunc volebat quidem Deus auferre Israelem ex angustia qua premebatur, et deducere in terram quietis et in pacificam conditionem; effectum vero sortita non est ejus voluntas, omnes enim in eremo animam efflarunt, postquam concupie-
+Justa Isaiæ prædictionem, et quæ pacis erant splendide oriri fecit; quomodo vero, audi. Adveniens Christi lex, et omnes in unum congregans, et Judæos et gentes, ut ad invicem pacem haberent, velut simul sentientes in fide, fecit. Verum non assentiris dictis; atqui dicendis et invitus assentire. Romanum imperium multiplices dissoluturum dominatus, bellicis instrumentis contra se mutuo populos ut non sivit. Nonne vides, quomodo, dum hæc prædicebantur, alter quidem in Jerusalem dominabatur, alter in Samaria, alter vero imperabat Moabitis Arabibus, alter Ascalone; facto autem in carne Domino, Romano imperio omnes gentium principatus paruerunt? Huic igitur adacti omnes sese subjicere potestati, vel inviti ad invicem pacem habere, et agriculturæ laboribus se penitus dedidere, bellica instrumenta a se longe abjicientes.
+Et hæc sane ita se habent. Si vere nondum putas advenisse Christum, quia universalis pax nondum constituta (26), quid non dicis neque Mosem juxta divinum imperium et ad Pharaonem ingressum esse, et Israelem eduxisse ex Ægypto? Cum enim Deus dixisset ad Mosem: « Videns vidi afflictionem populi mei in Ægypto, et descendi ut liberem eos, et ducam in terram bonam, in terram fluentem lac et mel; » id nondum factum est, ut ex historia discimus; quippe omnes qui exierunt ex Ægypto prostrati fuerunt in eremo, ac nemo ex iis in terram illam ingressus est præter Chalebum filium Jephani, et Jesum filium Nave. Duorum igitur alterutrum respondendum, vel Deum mentiri et seducere homines, vel tempus illud nondum advenisse, de quo Deus locutus est ad Mosem. Sed quemadmodum tunc volebat quidem Deus auferre Israelem ex angustia qua premebatur, et deducere in terram quietis et in pacificam conditionem; effectum vero sortita non est ejus voluntas, omnes enim in eremo animam efflarunt, postquam concupie-
 
 
 [888] {#pg.158.888}
@@ -2749,7 +1167,7 @@ Cæterum dimitte prophetas, eorum frustra libros pervolvis, nullum enim tibi ind
 
 
 [895] {#pg.158.895}
-supercilium contrahas, neque manifesta quæque  facia oppugnes; primogeniti enim ipsa vox alierum docet filium mente concipere; nisi alter ab initio constitutus esset filius a Deo, non utique Israel vocaretur primogenitus; nemo enim vocari potest primus, uti vides, nisi primum consectetur secundus; mutuam enim rationem inter se habent primus ad secundum, secundus ad primum. Verum adhuc labra moves, et ad alios sermones tendis; nos tamen tacebimus; nemo enim ad surdi januam vel si validius pulset, unquam exaudietur. Divinus vero Amos pro nobis pugnabit dicens: « Domus Israel cecidit, neque amplius adjiciet ut resurgat. »
+supercilium contrahas, neque manifesta quæque facia oppugnes; primogeniti enim ipsa vox alierum docet filium mente concipere; nisi alter ab initio constitutus esset filius a Deo, non utique Israel vocaretur primogenitus; nemo enim vocari potest primus, uti vides, nisi primum consectetur secundus; mutuam enim rationem inter se habent primus ad secundum, secundus ad primum. Verum adhuc labra moves, et ad alios sermones tendis; nos tamen tacebimus; nemo enim ad surdi januam vel si validius pulset, unquam exaudietur. Divinus vero Amos pro nobis pugnabit dicens: « Domus Israel cecidit, neque amplius adjiciet ut resurgat. »
 Et hæc quidem hactenus, divinissime vir; plura enim scribere non possumus, multis, testis est Dominus, animi dejectione sagittis confixi; ac nisi præ manibus haberemus sacras Scripturas, et exinde non parvam caperemus animi erectionem, forte suspendio utentes, ipsam quoque vitam turpiter finiremus. Neque sane fabulam jam dicta putes; hoc enim ipsum et beatus David adumbrans dicebat: « Ni-i quod lex tua meditatio mea est, tunc forte periissem in humilitate mea. » Ne igitur aspernemur lectionem; redeundum est enim unde paulo ante discessimus; Salomoni credamus dicenti: « Sapiens fias, o fili, ut lætetur cor tuum. » Si enim Candacis ille adeo lectioni incumbebat, ut et per viam curru vectus prophetam Isaiam meditatur, qua nos venia donabimur nec sustinentes domi libros videre? Quis Æthiopi illi munditiem ex divino lavacro conciliavit? nonne lectio? Quis apostolum Philippum duxit? nonne in sermonibus lector? Pudore nos afficiat ipse et legens et luce illustratus; nos quoque Æthiopes in anima multam ex peccato rubiginem contraximus. Discamus non alia ratione posse nos in tuto fieri, et alia veste vestiri. « Habent enim, ait, Mosem et prophetas. » Ad lectionem igitur properemus, pulchram immutationem immutemus. Pro piscina libros habemus; pro Philippo annuntiatom ab eo. Percurramus, si possibile est, universam Scripturam, ut et nos ipsos meliores reddamus, et blasphema nobis adversantium ora obstruamus. Si enim et arbores quasdam industria et arte a naturali malignitate sanatas novimus, malto magis vulnera quæ ex præconcepta opinione contraximus, sanabit contraria Spiritus disciplina. Si semel et iterum legerimus et non intellexerimus, ne animum despondeamus, invalescamus, invigilemus: « Prævenerunt enim, ait, oculi mei diluculo, ut meditarer elogia tua. » Quantum vero perseverare juvet, vidua illa docuit, quæ judicem injustitiæ emollire potuit, petra duriorem. Meditemur, percontemur, nobis sapientiores adeamus, « S: videris enim, inquit, pluviam, vade diliculo ad ipsam. » Quod si ita semper fecerimus, si ita animæ nostræ solum quodammodo præparaverimus, in eoque hujusmodi semina jecerimus, pro certo habemus virilem quoque fructum nos alla-
 
 
@@ -2784,6 +1202,9 @@ Minime nos fugit quod ille qui res gestas apostolorum memoria mandavit, et ipse 
 
 [901] {#pg.158.901}
 A ita de eo loquitur: Mittentur Henoch et Elias, et corda patrum in filios convertent, et ab Antichristo peribunt. Evangelistæ tamen Joannis nullam mentionem facit; aut ipsius igitur oblitus est, cum tantum Henoch et Eliam memorasse inveniatur, vel ipsum Joannem vivis non adnumerat. Sed magnus apostolus duos testes in Apocalypsi inducit qui ultimis diebus prophetabunt et signa facient per tres annos ac medium, hisce verbis: « Et dabo duobus testibus meis, et prophetabunt diebus mille ducentis sexaginta, amicti saccis. » Per hos testes Henoch et Eliam intellexerunt commentatores, alius vero in Apocalypsi non designatur. Et paulo post addit, « Et inhabitantes terram gaudebunt super illos interemptos, et munera sibi mittent invicem: » quoniam hi duo prophetæ cruciaverunt eos qui habitabant super terram; postea vero resurgent. » Aliunde Hippolytus historicus de apostolis loquens, beatum Joannem evangelistam, Nerone imperatore, ab exsilio revocatum fuisse testatur, ipsumque postea ita vitam finiisse, ut ejus reliquiæ nusquam sint repertæ. His consentanea Prochorus etiam tradidit. Dicit enim quod illius jussu foveam effoderant, in quam prolapsus moleque obrutus a nobis emisit spiritum. Cum hæc postea civitatis incolis annuntiata essent, reversi locum vacuum invenimus. Sed divini Gregorii frater Cæsarius de hoc Constantinopoli secrete interrogatus, dixit, ipsum Joannem in Evangelio suo de hoc aperte declarasse his verbis: « Exiit ergo sermo inter fratres, illum discipulum non moriturum esse. Et non dixit ei Jesus: Non moritur; sed, Si eum volo manere donec ipse veniam, quid ad te? tu me sequere. » Et jure id dixit, falsas eorum suspiciones redarguens, quod sæpius egit, stultos ipsos vocans et duros corde. In epistula vero Polycratis successoris Ephesique archiepiscopi ad Victorem successorem magnæ Romæ archiepiscopum hæc etiam scripta sunt: Magna per Asiam elementa dormierunt, quæ ultimo die resurget. Philippus unus ex duodecim apostolis, qui Hierapoli una cum filiabus suis dormivit; Joannes etiam qui supra pectus Jesu recubuit, Ephesi quoque dormit. Magnus Athanasius, in libro De resurrectione, Henoch et Eliam inter vivos versari dixit, nec alium quemcunque ullo modo memoravit. Ipse etiam Gregorius Magnus Sermocinator Jacobum necatum esse dicit, Joannem vero in pace et vita decessisse. Divinissimus tandem Ephræm in sermone de secundo adventu duos tantum viros prænuntiatos, Henoch scilicet et Eliam, citasse reperitur. Et hæc quidem de beato evangelista Joanne a Patribus supradictis tradita sunt. Sive adhuc vivus Henoch et Eliæ consocietur, sive non, a sublimitate tua dijudicandum est, nec non ex more nescientium oculis subministrandum relinquo. ἀναστήσονται τῇ ἐσχάτῃ ἡμέρᾳ. Φίλιππος εἷς
+
+
+[901] {#pg.158.901.2}
 ἄχρις οὗ ἐλεύσομαι διὰ τῆς Ῥωμαϊκῆς ῥάβδου πατάξων τοὺς σταυρώσαντας με. Ἀλλὰ καὶ ὁ πρεσβύτερος Ἀμμώνιος τὸ τοιοῦτον εὐαγγελικὸν ῥητόν, τῷ, Ἐὰν αὐτὸν θέλω μένειν, ἕως ἔρχομαι, τὸ μακρόβιον τῆς αὐτοῦ ζωῆς ἐντεῦθεν λέγει αἰνίττεσθαι. Ἐν γὰρ τοῖς χρόνοις Τραϊανοῦ ἀπέθανε τιμωρίας ἄνευ. Πρὸς τούτοις δὲ καὶ ὁ Ἀπολλινάριός φησι, ὅτι ἐξ ἀγνοίας ὑπέλαβον οἱ ἀδελφοί, ὅτι οὐκ ἀποθανεῖται. Καὶ ἐν ἁγίοις δὲ Ἰωάννης ὁ Δαμασκηνὸς καὶ τάδε περὶ τούτου φησίν, Ἀποστρέλήσεται Ἐνὼχ δηλαδὴ καὶ Ἠλίας, καὶ ἐπιστρέψουσι καρδίας πατέρων ἐπὶ τέκνα, καὶ ὑπὸ τοῦ Ἀντιχρίστου ἀναιρεθήσονται. Τοῦ μέντοι εὐαγγελιστοῦ Ἰωάννου οὐδαμῶς μνημονεύει, ᾗ γοῦν ἐπελάθετο τοῦ τοιούτου, κἀντεῦθεν τῶν δύο μόνων ἐκείνων, Ἐνὼχ δηλαδὴ καὶ Ἠλία, μνημονεύειν εὐρίσκεται. Τοῖς ζῶσιν οὐκ εἶχεν αὐτὸν ἐναρίθμιον. Ἀλλὰ καὶ αὐτὸς ὁ μέγας ἀπόστολος ἐν τῇ Ἀποκαλύψει αὐτοῦ τινὰς παρεισάγει προφητεύοντας ἐν ἐσχάταις ἡμέραις καὶ σημεῖα ἐπιτελοῦντας ἔτη τρία καὶ ἥμισυ, λέγων οὕτως· Καὶ δώσω τοῖς δυσὶ μάρτυσί μου, καὶ προφητεύουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα, περιβεβλημένοι σάκκους. Τούτους μὲν οὖν Ἐνὼχ καὶ Ἠλίαν ἐνόησαν οἱ τὰ τοιαῦτα ἐπεξηγησάμενοι· ἕτερος δέ τις τῇ τοιαύτῃ Ἀποκάλυψει οὐκ ἐκφέρεται. Καὶ μετ᾿ ὀλίγα· Καὶ οἱ κατοικοῦντες ἐπὶ τῆς γῆς χαίρουσιν ἐπ᾿ αὐτοῖς ἀναιρεθεῖσι, καὶ δῶρα πέμψουσιν ἀλλήλοις, ὅτι οὗτοι οἱ δύο προφῆται ἐβασάνισαν τοὺς κατοικοῦντας ἐπὶ τῆς γῆς, εἶτα ἀναστήσονται. Ἀλλὰ καὶ ὁ ἱστορικὸς Ἱππόλυτος περὶ τῶν ἀποστόλων διεξιών λέγει τὸν εὐαγγελιστὴν Ἰωάννην ἐπανακληθῆναι τῆς ἐξορίας ὑπὸ Νερουα, καὶ οὕτω μετὰ ταῦτα τελευτῆσαι, οὗ καὶ τὸ λείψανον ζητηθὲν οὐχ εὑρέθη. Τὰ αὐτὰ τοῖς διαληφθεῖσι καὶ τῷ προχώρῳ διελήπται. Λέγει γὰρ, ὅτι κατ᾿ ἐπιταγὴν ἐκείνου λάκκος ὤρυκτο, ἐν ᾧ πεσὼν καὶ χώματι σκεπασθεὶς παρ᾿ ἡμῶν παρέδωκε τὸ πνεῦμα. Εἶτα διηγησάμενος ταῦτα τοῖς ἐν τῇ πόλει, καὶ ὑποστρέψαντες κενὸν τὸν τόπον εὑρήκαμεν. Ἀλλὰ καὶ ὁ τοῦ Θεολόγου Γρηγορίου ἀδελφὸς· Καισάριος, ἐρωτηθεὶς ἐπὶ σεκρέτου ἐν Κωνσταντινουπόλει περὶ τούτου, εἶπεν, ὅτι αὐτὸς ὁ Ἰωάννης ἐν τῷ κατ᾿ αὐτὸν Εὐαγγελίῳ διεσαφήσετά περὶ τούτου, ἐν οἷς οὕτω διέξεισιν· Ἐξῆλθεν οὖν ὁ λόγος εἰς τοὺς ἀδελφούς, ὅτι ὁ μαθητὴς ἐκεῖνος οὐκ ἀποθνήσκει. Καὶ οὐκ εἶπεν αὐτῷ ὁ Ἰησοῦς, ὅτι οὐκ ἀποθνήσκει, ἀλλ᾿ Ἐὰν αὐτὸν θέλω μένειν, ἕως ἔρχομαι, τί πρός σέ; Σὺ ἀκολούθει μοι. Τοῦτο γὰρ εἶπεν ἄριστα, διορθούμενος τὴν ἐσφαλμένην αὐτῶν ὑπόνοιαν, ὡς πολλαχοῦ τοῦτο πεποίηκεν, ἀνοήτους καλῶν αὐτοὺς καὶ βραδεῖς τῇ καρδίᾳ. Ἀλλὰ καὶ ἐν τῇ πρὸς Βίκτορα τὸν διάδοχον καὶ ἀρχιεπίσκοπον τῆς μεγάλης Ῥώμης ἐπιστολῇ Πολυκράτους διαδόχου ἀρχιεπισκόπου Ἐφέσου καὶ τάδε γέγραπται· Κατὰ τὴν Ἀσίαν μεγάλα στοιχεῖα κεκοίμηνται, ὧν τῶν δώδεκα ἀποστόλων, ὃς κεκοίμηται ἐν Ἱεραπόλει καὶ θυγατέρες αὐτοῦ. Ἔτι δὲ καὶ Ἰωάννης ὁ ἐπὶ τῷ στήθει τοῦ Ἰησοῦ ἀναπεσών· οὗτος ἐν Ἐφέσῳ κεκοίμηται. Καὶ ὁ μέγας δὲ Ἀθανάσιος ἐν τῷ
 
 
@@ -2870,8 +1291,8 @@ Maxime venerando monacho et domestico domno Isaiæ.— Num adhibenda fides sit d
 
 
 [915] {#pg.158.915}
-esse cum Christo. Quid ad hæc, o sacrum caput,  quis dixerit? Quodsi igitur hinc profectæ sanctorum animæ coram Christo astant et ipsius gloriam, uti ipsi expetierunt, aspiciunt, quare non pro nobis legatione fungantur? quare non etiam in delicta nostra propitium ipsum nobis reddant? Si enim Moyses ille, Domini conspectu insignitus, tam proximus Dei astabat, ut vivens ore ad os, et facie ad faciem cum ipso colloqueretur, ac pro Israel inconsiderate his verbis exoraret: « Si dimittis ipsis, Domine, dimitte; si non, me quoque cum ipsis trucida » : cur non et ipsos qui in Domino vitam deseruerunt, Deique magis proximi effecti sunt, pro nobis Deum deprecari dicamus? Nonne qui coram ipsis regibus astant, fiduciæque participes  sunt, ipsis rationem reddunt etiam de reis quos aliquando pœna liberant?
-4. Et quis hæc negare poterit? idque dum sanctus Theodorus Studita discipulis suis tempore quo peregre vivebat, hæc dicebat: Cum inde profectus apud Deum gratiam invenero, pro vobis deprecari non desinam. Quod autem hæc ita se habeant, etiam theologus Gregorius in funebri sermone de Basilio magno clare ostendit, de divino illo viro dicens: Et nunc quidem in cœli sedibus versatur, ad sanctuarii penetralia, in facie Dei pro nobis orans. Et de his noli mirari, nec dicere: Quomodo isti omnino jam corpore soluti, in corporibus vitam  degentium adhuc recordantur? Si enim dives ille flammis gehennæ combustus, adeo vitam anteactam secum volveret, ut et paternæ domus meminerit, ac fervide pro fratribus oraverit, dicens: Pater Abraham, mitte Lazarum in domum patris mei, habeo enim quinque fratres, ut testetur illis, ne paria patiantur, nec et ipsi veniant in hunc locum tormentorum: quare non inde profectas sanctorum animas et ipsas harum quæ supra terram manifestius recordari non dixerimus, Deumque ardentius deprecari pro quibus volunt?
+esse cum Christo. Quid ad hæc, o sacrum caput, quis dixerit? Quodsi igitur hinc profectæ sanctorum animæ coram Christo astant et ipsius gloriam, uti ipsi expetierunt, aspiciunt, quare non pro nobis legatione fungantur? quare non etiam in delicta nostra propitium ipsum nobis reddant? Si enim Moyses ille, Domini conspectu insignitus, tam proximus Dei astabat, ut vivens ore ad os, et facie ad faciem cum ipso colloqueretur, ac pro Israel inconsiderate his verbis exoraret: « Si dimittis ipsis, Domine, dimitte; si non, me quoque cum ipsis trucida » : cur non et ipsos qui in Domino vitam deseruerunt, Deique magis proximi effecti sunt, pro nobis Deum deprecari dicamus? Nonne qui coram ipsis regibus astant, fiduciæque participes sunt, ipsis rationem reddunt etiam de reis quos aliquando pœna liberant?
+4. Et quis hæc negare poterit? idque dum sanctus Theodorus Studita discipulis suis tempore quo peregre vivebat, hæc dicebat: Cum inde profectus apud Deum gratiam invenero, pro vobis deprecari non desinam. Quod autem hæc ita se habeant, etiam theologus Gregorius in funebri sermone de Basilio magno clare ostendit, de divino illo viro dicens: Et nunc quidem in cœli sedibus versatur, ad sanctuarii penetralia, in facie Dei pro nobis orans. Et de his noli mirari, nec dicere: Quomodo isti omnino jam corpore soluti, in corporibus vitam degentium adhuc recordantur? Si enim dives ille flammis gehennæ combustus, adeo vitam anteactam secum volveret, ut et paternæ domus meminerit, ac fervide pro fratribus oraverit, dicens: Pater Abraham, mitte Lazarum in domum patris mei, habeo enim quinque fratres, ut testetur illis, ne paria patiantur, nec et ipsi veniant in hunc locum tormentorum: quare non inde profectas sanctorum animas et ipsas harum quæ supra terram manifestius recordari non dixerimus, Deumque ardentius deprecari pro quibus volunt?
 5. Nec mihi objicias hæc de divite in parabola dici, nec inde sane veritatem dari; habes enim et ipsum magnum Basilium qui parabolam istam recipit, dicentem: Quodsi enim et justas pœnas pro debitis dederunt qui juxta hunc divitem egerunt, non jam in amentiam ipsis pro pœna mens vertitur: quorum enim in carne firmam scientiam habuerunt, priori agnitioni inferiores non apparent, imo clariorem visionem habebunt. Non igitur objicias, quod coram Christo astent nunc sanctorum animæ, beato Paulo dicente, ut supra dictum est, « Cupio dissolvi, et esse cum Christo, » Et in paradiso morantur: ipsi enim beato latroni et cuique sancto dicit Dominus: « Hodie mecum eris in paradiso; » sed insuper et ipsum ingredi cœlum non prohibetur. Hanc enim viam ipse se-
 
 
@@ -2907,12 +1328,12 @@ A. Φέρεσθαι enim, inquit, omnibus sam diebus usque ad consummationem sæ
 
 
 [921] {#pg.158.921}
-τῶν ὑπὲρ κατάληψιν ὅλως μὴ ἅπτεσθαι, ἀλλ᾿ ἐπὶ  τούτοις τὴν ἧτταν ὁμολογεῖν, καὶ μετὰ τοῦ θείου λέγειν Δαβίδ · Ἐθαυμαστώθη ἡ γνῶσίς σου ἐξ ἡμῶν · ἐκραταιώθη, οὐ μὴ δυνάμεθα πρὸς αὐτήν. Τοῖς γὰρ ἐν Χριστῷ κοιμηθεῖσιν ἁγίοις μεταδέδοται καὶ ὑπερφυῆ τὰ χαρίσματα · καὶ δεομένων γὰρ ἡμῶν ἐπακούουσι, καὶ θλιβομένοις ἐφίστανται παρηγορίας ἕνεκεν, ὡς ἄνωθεν εἴρηται. Ἐὰν γὰρ οἱ κατ᾿ ἐμὲ ῥᾳθύμως τὸν βίον ἀνύσαντες τὸν δι᾿ αὐτοὺς ἐνταῦθα τελουμένων εὐποιϊῶν ἐπαισθάνωνται, ὡς ἐκ τῶν ἱερῶν Γραφῶν διδασκόμεθα, πολλῷ μᾶλλον οἱ ἐν αὐτῷ τῷ Χριστῷ τῷ χρεὼν λειτουργήσαντες. Ἔνθεν τοι καὶ ὁ Θεολόγος Γρηγόριος ἐν τῷ πρὸς τὴν ἀδελφὴν αὐτοῦ ἐπιταφίῳ λόγῳ καὶ τάδε πρὸς τοῖς ἄλλοις ἔλεγεν · Δέδεξο τὸν παρόντα λόγον, ὦ μακαρία · καὶ τοιούτων αἰσθάνεσθαι.
+τῶν ὑπὲρ κατάληψιν ὅλως μὴ ἅπτεσθαι, ἀλλ᾿ ἐπὶ τούτοις τὴν ἧτταν ὁμολογεῖν, καὶ μετὰ τοῦ θείου λέγειν Δαβίδ · Ἐθαυμαστώθη ἡ γνῶσίς σου ἐξ ἡμῶν · ἐκραταιώθη, οὐ μὴ δυνάμεθα πρὸς αὐτήν. Τοῖς γὰρ ἐν Χριστῷ κοιμηθεῖσιν ἁγίοις μεταδέδοται καὶ ὑπερφυῆ τὰ χαρίσματα · καὶ δεομένων γὰρ ἡμῶν ἐπακούουσι, καὶ θλιβομένοις ἐφίστανται παρηγορίας ἕνεκεν, ὡς ἄνωθεν εἴρηται. Ἐὰν γὰρ οἱ κατ᾿ ἐμὲ ῥᾳθύμως τὸν βίον ἀνύσαντες τὸν δι᾿ αὐτοὺς ἐνταῦθα τελουμένων εὐποιϊῶν ἐπαισθάνωνται, ὡς ἐκ τῶν ἱερῶν Γραφῶν διδασκόμεθα, πολλῷ μᾶλλον οἱ ἐν αὐτῷ τῷ Χριστῷ τῷ χρεὼν λειτουργήσαντες. Ἔνθεν τοι καὶ ὁ Θεολόγος Γρηγόριος ἐν τῷ πρὸς τὴν ἀδελφὴν αὐτοῦ ἐπιταφίῳ λόγῳ καὶ τάδε πρὸς τοῖς ἄλλοις ἔλεγεν · Δέδεξο τὸν παρόντα λόγον, ὦ μακαρία · καὶ τοιούτων αἰσθάνεσθαι.
 ια΄. Εἰ δὲ ταῦτα οὕτως ἔχει, πόθεν ἡμεῖς ὁρμώμενοι τοιαύτης ἀποστεροῦμεν χάριτος τὰς ἀπελθούσας τῶν ἁγίων ψυχάς; καὶ ταῦτα τοῦ κορυφαίου τῶν ἀποστόλων Πέτρου λέγοντος, ὅτι Ἀγαθὰ τοῖς ἀνθρώποις ὁ Θεὸς ἐχαρίσατο, εἰς ἃ ἐπιθυμοῦσιν ἄγγελοι παρακύψαι. Καὶ τί χρὴ πολλὰ λέγειν; Εἰ γὰρ καὶ περί τινων ἁγίων ἔτι τῷ βίῳ τούτῳ περιόντων ἠκούσαμεν, ὅτι δι᾿ εὐχῆς αὐτῶν καὶ τινας ἐν ἀσεβείᾳ τὸν βίον καταλύσαντας αἰωνιζούσης κολάσεως ἠλευθερώσασαν (1), τέ τῷ κωλύον μὴ καὶ τὸν βίον ἀλλάξαντας, καὶ τοῦ Θεοῦ ἐγγύτερον γεγονότας, τὰ αὐτὰ τοῖς προλαβοῦσι ποιεῖν, καὶ τὴν αὐτὴν ἔχειν ἐνέργειάν τε καὶ δύναμιν, ἵνα μὴ λέγω πολλῷ μείζονα, διὰ γε τὴν τῆς σαρκὸς ταύτης ἀπόθεσιν; Μὴ οὖν ἀντιπίπτωμεν ταῖς πατρικαῖς παραδόσεσι, μηδὲ ὅπως ἔχοιεν αὗται περιεργαζώμεθα · ἐγράφη γὰρ ταῦτα οὐχ ἵνα πολυπραγμονῶμεν, ἀλλ᾿ ἵνα πιστεύωμεν, καὶ ἵνα πιστεύοντες ζωὴν αἰώνιον ἔχομεν ἐν αἰῶνας. Ἀμήν.
 
 ### EPISTOLA XIX.
 Ad Nilum monachum. — Preces pro mortuis et eleemosynas non frustra fieri (2).
-*Ὅτι μὲν οὖν οὐ χρὴ κατά τι διστάζειν ἐπὶ ταῖς γινομέναις εὐποιΐαις παρὰ τινῶν, χάριν μὲν εὐσεβῶν, ἁμαρτωλῶν δὲ, πειθέτωσαν ἡμᾶς πρὸ τῶν ἄλλων οἱ μαθηταὶ Χριστοῦ καὶ ἀπόστολοι, τρίτα,  ἔννατα καὶ τεσσαρακοστά, καὶ μὴν καὶ ἐνιαύσια τελεῖσθαι κοινῶς ἐπὶ τοῖς τεθνεῶσι διαταξάμενοι. Εἰ γὰρ ὁ Νυσσαεὺς θεῖος Γρηγόριος, τοῖς ἱεροῖς ἀποστόλοις ἑπόμενος οὕτως εἴρηται λέγων, Οὐδὲν ἀλογίστως οὐδὲ ἀκερδῶς ἀπὸ τῶν τοῦ Χριστοῦ μαθηλές, τὸ μνήμην ποιεῖν ἐπὶ τῆς θείας μυσταγωγίας τῶν πιστῶν κεκοιμημένων · πολλῷ μᾶλλον ἡμᾶς ἀλογοπραγήτως ἕπεσθαι χρή. Εἰ γὰρ, καθάπερ εἰρήκαμεν, ὑπὲρ τῶν ἁμαρτίας ἀποθανόντων θυσίαν προσάγειν οὐκ ἀποκλειόμεθα, καὶ ὁ μέγας Βασίλειος ἐν τῇ τρίτῃ εὐχῇ τῇ λεγομένῃ κατὰ τὴν
+*Ὅτι μὲν οὖν οὐ χρὴ κατά τι διστάζειν ἐπὶ ταῖς γινομέναις εὐποιΐαις παρὰ τινῶν, χάριν μὲν εὐσεβῶν, ἁμαρτωλῶν δὲ, πειθέτωσαν ἡμᾶς πρὸ τῶν ἄλλων οἱ μαθηταὶ Χριστοῦ καὶ ἀπόστολοι, τρίτα, ἔννατα καὶ τεσσαρακοστά, καὶ μὴν καὶ ἐνιαύσια τελεῖσθαι κοινῶς ἐπὶ τοῖς τεθνεῶσι διαταξάμενοι. Εἰ γὰρ ὁ Νυσσαεὺς θεῖος Γρηγόριος, τοῖς ἱεροῖς ἀποστόλοις ἑπόμενος οὕτως εἴρηται λέγων, Οὐδὲν ἀλογίστως οὐδὲ ἀκερδῶς ἀπὸ τῶν τοῦ Χριστοῦ μαθηλές, τὸ μνήμην ποιεῖν ἐπὶ τῆς θείας μυσταγωγίας τῶν πιστῶν κεκοιμημένων · πολλῷ μᾶλλον ἡμᾶς ἀλογοπραγήτως ἕπεσθαι χρή. Εἰ γὰρ, καθάπερ εἰρήκαμεν, ὑπὲρ τῶν ἁμαρτίας ἀποθανόντων θυσίαν προσάγειν οὐκ ἀποκλειόμεθα, καὶ ὁ μέγας Βασίλειος ἐν τῇ τρίτῃ εὐχῇ τῇ λεγομένῃ κατὰ τὴν
 
 
 [922] {#pg.158.922}
@@ -2946,8 +1367,8 @@ Et quid multis opus est? Magnus Macarius, pro mortuis Deum exorans, cupiebat dis
 
 
 [927] {#pg.158.927}
-quod cum vellet Deus ostendere, certumque suum  servum ea de re reddere, idolorum præsulis exsiccatæ calvariæ, quam ipse in itinere offenderat, verbum veritatis inspiravit; quæ interrogata respondit: Cum pro mortuis sacrificia offers, tum pusillam consolationem persentiscimus. Mutuæ itaque operæ tradendæ sunt pro viribus, et modo, quo diximus, mortuis auxilia præstanda. Nam secundum Joannem Damascenum, suscipit facile vel pro iis qui improvide ac imparate decesserunt, si qua per necessarios et propinquos suos in supplementum debitorum offerantur, iisque ipsis in operum actionumque locum ascribit et computat. Attende itaque. Namque hic Deo plenus auctor, in oratione sua de mortuis, affert magnum Athanasium, de illis iisdem ita disserentem: Tametsi in aere quis deponatur, modo insigni fuerit pietate, tu nequaquam tamen asperneris, invocato prius Christo Deo, oleum et cereos ad sepulcrum appendere. Accepta enim isthæc Deo sunt, efficunique, ut ille plus nobis reddat, quam acceperit. Nam oleum et cereos, quasi holocaustum, imponimus; hostia vero, quæ sanguinis expers sit, Deum placamus ac lenimus; beneficientia in pauperes, majorem bonorum omnium retributionem consequimur. Hinc non parum utilitatis afferunt, licet ea Deo ab aliis offerantur.
-Hæc eadem magnus Cyrillus confirmans, ostendensque, memorias maximum in modum defunctis prodesse, nec esse mirum, si ab alio quidem sacrifium Deo offeratur, commodum tamen in alium  transfundatur, hæc etiam addit: Dominus noster Jesus Christus; hunc in modum ad centurionem respondens, cum ille ad eum dicebat: Non sum dignus, ut intres sub tectum meum, sed tantum dic verbum, et sanabitur puer meus: I fili, et ut credidisti, fat tibi; apertissime commonstravit, per alterius fidem et absentem salvari. Ne itaque in posterum hesites: nam si, quæ ab alio pro alio offeruntur, inutilia sunt, ipsa etiam, quæ in divino lavacro propter illuminatum illuminatum peraguntur, nihil illi proficient, cum assensus et abrenuntiatio ab aliis, et non ab iis qui illuminationem accipiunt, peragantur. Hæc si ita se habent, et memoriæ mortuorum maxime proficue sunt, vereque acceptæ sunt: si id enim non essent, nunquam, ut supra dictum est,  commemorationes præscriptis temporibus constituissent mortuorum fieri apostoli Christi discipuli, cui sit gloria in sæcula sæculorum. Amen.
+quod cum vellet Deus ostendere, certumque suum servum ea de re reddere, idolorum præsulis exsiccatæ calvariæ, quam ipse in itinere offenderat, verbum veritatis inspiravit; quæ interrogata respondit: Cum pro mortuis sacrificia offers, tum pusillam consolationem persentiscimus. Mutuæ itaque operæ tradendæ sunt pro viribus, et modo, quo diximus, mortuis auxilia præstanda. Nam secundum Joannem Damascenum, suscipit facile vel pro iis qui improvide ac imparate decesserunt, si qua per necessarios et propinquos suos in supplementum debitorum offerantur, iisque ipsis in operum actionumque locum ascribit et computat. Attende itaque. Namque hic Deo plenus auctor, in oratione sua de mortuis, affert magnum Athanasium, de illis iisdem ita disserentem: Tametsi in aere quis deponatur, modo insigni fuerit pietate, tu nequaquam tamen asperneris, invocato prius Christo Deo, oleum et cereos ad sepulcrum appendere. Accepta enim isthæc Deo sunt, efficunique, ut ille plus nobis reddat, quam acceperit. Nam oleum et cereos, quasi holocaustum, imponimus; hostia vero, quæ sanguinis expers sit, Deum placamus ac lenimus; beneficientia in pauperes, majorem bonorum omnium retributionem consequimur. Hinc non parum utilitatis afferunt, licet ea Deo ab aliis offerantur.
+Hæc eadem magnus Cyrillus confirmans, ostendensque, memorias maximum in modum defunctis prodesse, nec esse mirum, si ab alio quidem sacrifium Deo offeratur, commodum tamen in alium transfundatur, hæc etiam addit: Dominus noster Jesus Christus; hunc in modum ad centurionem respondens, cum ille ad eum dicebat: Non sum dignus, ut intres sub tectum meum, sed tantum dic verbum, et sanabitur puer meus: I fili, et ut credidisti, fat tibi; apertissime commonstravit, per alterius fidem et absentem salvari. Ne itaque in posterum hesites: nam si, quæ ab alio pro alio offeruntur, inutilia sunt, ipsa etiam, quæ in divino lavacro propter illuminatum illuminatum peraguntur, nihil illi proficient, cum assensus et abrenuntiatio ab aliis, et non ab iis qui illuminationem accipiunt, peragantur. Hæc si ita se habent, et memoriæ mortuorum maxime proficue sunt, vereque acceptæ sunt: si id enim non essent, nunquam, ut supra dictum est, commemorationes præscriptis temporibus constituissent mortuorum fieri apostoli Christi discipuli, cui sit gloria in sæcula sæculorum. Amen.
 Ad..... — Preces justorum etiam impiis demortuis proficuas esse (1).
 Et quid de hominibus piis loquor, cum et quibusdam demortuis impiis, ut oratio jam exponet, peccatorum solutionem apportarint preces justi?
 
@@ -2959,15 +1380,15 @@ Et quid de hominibus piis loquor, cum et quibusdam demortuis impiis, ut oratio j
 
 
 [929] {#pg.158.929}
-Ἀλλ᾿ ὑπὲρ τοιούτων ἀπίστων δηλαδή, ἂν τὰ τοῦ κόσμου πένησι δώσεις, ὡς οἱ μαθηταὶ διαγορεύουσι τοῦ Χριστοῦ, κατ᾿ οὐδὲν ὠφελήσει αὐτούς. Εἰ δὲ ταῦτα οὕτως ἔχει, τί χρὴ καὶ λέγειν περὶ τῆς ἰσχύος τῶν ἱερῶν εὐχῶν; Ὃ γὰρ ποιῆσαι τὰ τοῦ κόσμου διδόμενα πένησιν οὐκ ἰσχύουσιν, τοῦτο εὐχὴ δικαίου παραδόξως ἐποίησεν. Ὁ γὰρ Διάλογος· μέγας Γρηγόριος τοῦ Θεοῦ δεηθεὶς ὑπὲρ συγχωρήσεως ἁμαρτιῶν Τραϊανοῦ βασιλέως τοῦ ἐν ἀσεβείᾳ τὸν βίον καταλύσαντος, οὐ διήμαρτε τῆς αἰτήσεως. Ἀλλὰ καὶ ἡ πρωτομάρτυς Θέκλα ὑπὲρ Ἑλληνίδος τινός, ᾗ Φαλκοννέλλη τὸ ὄνομα, τοῦ Θεοῦ δεηθεῖσα, τῶν αἰωνίων αὐτὴν βασάνων ἀπήλλαξεν. Καὶ ὁ μέγας δὲ Μακάριος ἐντυχὼν καθ᾿ ὁδὸν τῷ τοῦ ἀρχιερέως τῶν εἰδώλων ἐξῃρανθέντι κρανίῳ, καὶ ἐρωτήσας αὐτό, περὶ ὧν ἐζήτει μαθεῖν, ἤκουσεν ἐξ αὐτοῦ,  λόγον γὰρ ἀληθείας ἐνέπνευσεν αὐτῷ τηνικαῦτα ὁ Θεός, ὡς Ἡνίκα προσφέρεις τὰς θυσίας ὑπὲρ τῶν νεκρῶν, τότε παραμυθίας μικρὰς αἰσθανόμεθα. Ἀλλὰ καὶ ὁ βασιλεὺς Μαυρίκιος ἁμαρτίᾳ περιπεσὼν μείζονι τοῦ ἀφεθῆναι αὐτῷ, μυριοπληθῆ γὰρ στρατὸν μαχαίρᾳ παρέδωκε βαρβαρικῇ, εὐχαῖς ἀνδρίων ὁσίων ἐξέφυγε τὴν αἰωνίζουσαν κόλασιν.
+Ἀλλ᾿ ὑπὲρ τοιούτων ἀπίστων δηλαδή, ἂν τὰ τοῦ κόσμου πένησι δώσεις, ὡς οἱ μαθηταὶ διαγορεύουσι τοῦ Χριστοῦ, κατ᾿ οὐδὲν ὠφελήσει αὐτούς. Εἰ δὲ ταῦτα οὕτως ἔχει, τί χρὴ καὶ λέγειν περὶ τῆς ἰσχύος τῶν ἱερῶν εὐχῶν; Ὃ γὰρ ποιῆσαι τὰ τοῦ κόσμου διδόμενα πένησιν οὐκ ἰσχύουσιν, τοῦτο εὐχὴ δικαίου παραδόξως ἐποίησεν. Ὁ γὰρ Διάλογος· μέγας Γρηγόριος τοῦ Θεοῦ δεηθεὶς ὑπὲρ συγχωρήσεως ἁμαρτιῶν Τραϊανοῦ βασιλέως τοῦ ἐν ἀσεβείᾳ τὸν βίον καταλύσαντος, οὐ διήμαρτε τῆς αἰτήσεως. Ἀλλὰ καὶ ἡ πρωτομάρτυς Θέκλα ὑπὲρ Ἑλληνίδος τινός, ᾗ Φαλκοννέλλη τὸ ὄνομα, τοῦ Θεοῦ δεηθεῖσα, τῶν αἰωνίων αὐτὴν βασάνων ἀπήλλαξεν. Καὶ ὁ μέγας δὲ Μακάριος ἐντυχὼν καθ᾿ ὁδὸν τῷ τοῦ ἀρχιερέως τῶν εἰδώλων ἐξῃρανθέντι κρανίῳ, καὶ ἐρωτήσας αὐτό, περὶ ὧν ἐζήτει μαθεῖν, ἤκουσεν ἐξ αὐτοῦ, λόγον γὰρ ἀληθείας ἐνέπνευσεν αὐτῷ τηνικαῦτα ὁ Θεός, ὡς Ἡνίκα προσφέρεις τὰς θυσίας ὑπὲρ τῶν νεκρῶν, τότε παραμυθίας μικρὰς αἰσθανόμεθα. Ἀλλὰ καὶ ὁ βασιλεὺς Μαυρίκιος ἁμαρτίᾳ περιπεσὼν μείζονι τοῦ ἀφεθῆναι αὐτῷ, μυριοπληθῆ γὰρ στρατὸν μαχαίρᾳ παρέδωκε βαρβαρικῇ, εὐχαῖς ἀνδρίων ὁσίων ἐξέφυγε τὴν αἰωνίζουσαν κόλασιν.
 
 ### EPISTOLA XXI.
 (Fragiu.) Ad..... Virginis animam post mortem ad inferos descendisse tradit (2).
-Εἰ δὲ καὶ εἰς ᾅδην λέγει τὴν μακαρίαν αὐτῆς  ψυχὴν κατελθεῖν ὁ θειότατος Ἀνδρέας ὁ Κρήτης, ἅτε τὰ ἐκεῖσε παρὰ Χριστοῦ τελεσθέντα μυηθισομένη μυστήρια, πῶς τε νενίκηκε, καὶ ὅπως τοὺς μοχλούς; ἐκείνους συντρίψας ἐγείρεται, μὴ θαύμαζε τοῦτον ἐκεῖνον, μηδὲ ξένον τὸ πρᾶγμα ἡγοῦ, ἀμήχανον εἶναι λέγων καὶ ταῖς τοῦ Κυρίου παρατεθῆναι χερσί, καὶ εἰς ᾅδην αὐτὴν κατελθεῖν. Ὃν γὰρ τρόπον ὁ Κύριος, Εἰς χεῖράς σου, Πάτερ, παρατίθημι τὸ πνεῦμά μου, ἔλεγε, εἰς ᾅδην δὲ ὅμως τηνικαῦτα κατήρχετο· οὕτω δὴ καὶ τὰ κατὰ τὴν Μαρθένον διανοεῖσθαί σε ἄξιον.
+Εἰ δὲ καὶ εἰς ᾅδην λέγει τὴν μακαρίαν αὐτῆς ψυχὴν κατελθεῖν ὁ θειότατος Ἀνδρέας ὁ Κρήτης, ἅτε τὰ ἐκεῖσε παρὰ Χριστοῦ τελεσθέντα μυηθισομένη μυστήρια, πῶς τε νενίκηκε, καὶ ὅπως τοὺς μοχλούς; ἐκείνους συντρίψας ἐγείρεται, μὴ θαύμαζε τοῦτον ἐκεῖνον, μηδὲ ξένον τὸ πρᾶγμα ἡγοῦ, ἀμήχανον εἶναι λέγων καὶ ταῖς τοῦ Κυρίου παρατεθῆναι χερσί, καὶ εἰς ᾅδην αὐτὴν κατελθεῖν. Ὃν γὰρ τρόπον ὁ Κύριος, Εἰς χεῖράς σου, Πάτερ, παρατίθημι τὸ πνεῦμά μου, ἔλεγε, εἰς ᾅδην δὲ ὅμως τηνικαῦτα κατήρχετο· οὕτω δὴ καὶ τὰ κατὰ τὴν Μαρθένον διανοεῖσθαί σε ἄξιον.
 
 ### EPISTOLA XXII.
 (Fragiu.) Nec Virginis tantum, sed et reliquorum hominum animas post mortem in infernum descendere enim iut et probat, ea tamen differentia quod justis ad contemplanda Christi mysteria etiam in illa regione pairata, loco transitus ad cœlestia concedatur; impiis tanquam sedes, in qua remanent æternis suppliciis cruciandi (3).
-Ὕστερον δὲ τοῦ Κυρίου κατά γε τὸν τοῦ πάθους  καιρὸν εἰπόντος, Πάτερ, εἰς χεῖράς σου παρατίθημι τὸ πνεῦμά μου, ταῖς μὲν τῶν δικαίων τηνικαῦτα ψυχαῖς ἡ πρὸς τὰ ἄνω πορεία κεχάρισται, οὐδὲ γὰρ δωρεὰν ὁ Χριστὸς ὑπὲρ αὐτῶν ἀπέθανεν· αἱ δὲ τῶν ἁμαρτωλῶν ψυχαὶ καθάπερ καὶ πρότερον τοῖς κάτω ἐναπομένουσιν. Καὶ δῆλον ἐξ ὧν ἐν τῷ εἰς τὴν κόμησιν τῆς ὑπεραγίας Θεοτόκου λόγῳ αὐτοῦ δείξεισιν ὁ θειότατος Ἀνδρέας ὁ Κρήτης. Λέγει γὰρ οὑτωσί· Καὶ νῦν μὲν ἁπάντων ἀνθρώπων, καὶ αὐ-
+Ὕστερον δὲ τοῦ Κυρίου κατά γε τὸν τοῦ πάθους καιρὸν εἰπόντος, Πάτερ, εἰς χεῖράς σου παρατίθημι τὸ πνεῦμά μου, ταῖς μὲν τῶν δικαίων τηνικαῦτα ψυχαῖς ἡ πρὸς τὰ ἄνω πορεία κεχάρισται, οὐδὲ γὰρ δωρεὰν ὁ Χριστὸς ὑπὲρ αὐτῶν ἀπέθανεν· αἱ δὲ τῶν ἁμαρτωλῶν ψυχαὶ καθάπερ καὶ πρότερον τοῖς κάτω ἐναπομένουσιν. Καὶ δῆλον ἐξ ὧν ἐν τῷ εἰς τὴν κόμησιν τῆς ὑπεραγίας Θεοτόκου λόγῳ αὐτοῦ δείξεισιν ὁ θειότατος Ἀνδρέας ὁ Κρήτης. Λέγει γὰρ οὑτωσί· Καὶ νῦν μὲν ἁπάντων ἀνθρώπων, καὶ αὐ-
 
 
 [930] {#pg.158.930}
@@ -3030,123 +1451,10 @@ virum illum affirmasse, quam in baptismo viderat virtutem, eamdem se vidisse, du
 
 
 [940] {#pg.158.940}
-tumulo moerorem ac lacrymas notat; omnes si-
-quidem, qui suos mortuos deplorant, nigris vesti-
-mentis awiciuntur. Quare nigris induuntur vesti-
-bus, qui ad poenitentiam veniunt, quod, semetipsos
-deplorare, in animo posuerunt, jam delictis demor-
-tuos. Non itaque aliud quam moerores nigrum, ut
-jam diximus, significat. Quod si hoc peccatorum
-exhiberet veniam, nunquam
-id vocasset laboriosum baptisma; verumtamen la-
-boriosum vocans, manifesto ostendit, illud sine la-
-bore et lacrymis peccata dimittere non posse. Nam
-sanctorum Patrum decreto unum baptisma veniam
-iniquitatum laboriosum et non laboriosam exhibet.
-De hoc os aureum, Joannes, in expositione Evan-
-gelii secundum Matthaeum, ad verbum haec ait: Mo-
-chatur et aliquis post baptismum? consolatio nulla
-peccato relinquitur.
-Ne itaque hebetiores nos hujusce monachici ha-
-bitus sacrae ceremoniae demulceant: easdem nihilo-
-minus detonsam divinae prudentiae participem face-
-re, audaciae nimia adversus intellectuales hostes
-replere, ipse quoque non inficior; at eas posse illi,
-qui initatur, peccata dimittere, nondum capio.
-Namque si id ita esset, multo foret convenientius,
-eum, qui quacunque ratione ad ordines promove-
-tur, propter eas que supra ipsum fiunt sacras sup-
-plicationes, et Spiritus sancti adventum, a suis ini-
-quitatibus absolute liberari; et nihilominus fle-
-rursum, tanquam funem oblongum, suas iniquitates
-atrahit, licet omnium sanctissimus pontifex super
-eum excantet, ut ita dicam, verba et incantamenta
-carminum, et sanctissimum Spiritus gratiam advocet.
-Imo vero divinus Nyssae Gregorius, nounullis scele-
-ribus immanibus obnoxiis in exitu vite sacramen-
-torum communionem concedens, eos, ubi insperato
-convaluerint, ab eorundem communione arcens,
-manifeste ostendit, accessionem ad poenitentiam
-veniam delictorum absque labore non tribuere. Et-
-enim si statim ea ratione, qua et sacrum lavacrum,
-libueret, non arceret ille a sacris Christi myste-
-riis eos qui rursus sanitati restituti sunt. Animae
-porro errores, quemadmodum et corporis vulnera,
-multa indigent diligentia, etiam postquam vulgata
-sunt; neque enim, statim atque apparuerint, cica-
-trix coit, videturque ex iis, quae postea consequun-
-tur. Et Davidica historia hoc idem apertissime con-
-firmat Neque enim illi citra laborem, ut plerique
-opinantur, delictorum venia concessa est, cum Na-
-than propheta eum reprehendit, ipséque assensum
-prabuit, sed multo labore, et inamurorum infor-
-tuniorum exaggerationibus; et nihilominus consi-
-deratione erat non indignum, regem, ab homine
-vulgari reprehensum, iracundiam repressisse, indi-
-gnationem reslasisse; imo vero, animo demisso
-iniquitatem fassum fuisse. Sed nec ista ratione facilis
-illi sceleris solutio data est. Quando enim, quae a
-Nathan exprobrabantur, audiens David dixit: Vivit
-Α τυγχάνοντα γνώρισμα· ἐνταῦθα δὲ μέλαν ὑπάρχον
-τὸ ἄμφιον πένθους ἂν εἴη καὶ δακρύων μόνον ση-
-μαντικόν. Ὅρα γὰρ ὅτι καὶ πάντες οἱ τοὺς ἑαυτῶν
-πενθοῦντες νεκροὺς ἐπιβλήματα μέλανα περιβάλλον-
-ται. Μελενοῦτοῦσι λοιπὸν οἱ τῇ μετανοίᾳ προσερχό-
-μενοι, ἐπειδὴ πενθεῖν ἑαυτοὺς ἠρετίσαντο, νεκρῶ
-θέντα: ἤδη τοῖς παραπτώμασιν. Οὐκ ἄλλου τοίνυν
-τὸ μέλαν ἢ πένθους, ὡς εἴρηται, καὶ δακρύων ση-
-μαντικόν. Εἰ γὰρ πταισμάτων καὶ τοῦτο παρεῖχε
-συγχώρησιν, ὥσπερ δὴ τὸ θεῖον λουτρόν, οὐκ ἂν
-ἐκάλεσε τὸ τοιοῦτον ἐπίπονον βάπτισμα. Ἐπί νουν
-δὲ καλέσας αὐτό, σαφῶς ἔδειξεν, ὅτι μόχθου καὶ
-δακρύων χωρὶς ἁμαρτίας ἀφιέναι οὐ δύναται. Κατὰ
-γὰρ τοὺς θείους Πατέρας ἐν ὡμολόγηται βάπτισμα
-λύσιν ἁπλακημάτων ἐπίπονον καὶ ἄπονον χαριζό-
-Β μενον. Ἐπὶ τοῦτο καὶ ὁ χρυσοῤῥήμων Ἰωάννης ἐν
-τῇ τοῦ κατὰ Ματθαῖον ἑρμηνείᾳ κατὰ ῥῆμα διέξει-
-σιν δὐτωσί· Ἐπόρνευσέ τις μετὰ τὸ βάπτισμα, οὐδὲ
-παραμυθία λοιπὸν ἐνταῦθα τῷ ἁμαρτήματι λέιπε-
-ται.
-Μὴ οὖν θελέτω τοὺς νωθεστέρους ἡμᾶς ἡ τοῦ
-μοναχικοῦ τοῦδε σχήματος ἱερὰ τελετή. Ὅτι μὲν
-γὰρ αὕτη ὀξείας ἐξοῦ συνέσεως τῶν κηρυγμένων,
-θάρσους τε πολλοῦ κατὰ τῶν νοητῶν ἐχθρῶν ἐμπι-
-πλᾷ, καὶ αὐτὸς ἤδη συντίθεμαι. Εἰ δὲ καὶ ἁμαρτίας
-ἀφιέναι τῷ τελουμένῳ δύναται, συνιδεῖν ὅλως οὐκ
-ἔχω. Καὶ γὰρ εἰ τοῦτο ἦν, πολλῷ πλέον ἔπρεπε τὸν
-ὁπωτοῦν χειροτονούμενον, διά γε τὴν ἐπ' αὐτῷ τε-
-λουμένην ἱερολογίαν, καὶ τὴν τοῦ παναγίου Πνεύ-
-ματος ἐπιφοίτησιν, τῶν αὐτοῦ πλημμελειῶν τέλεον
-ἀπαλλάττεσθαι. Καὶ μὴν ὡς σχοινίον αὖθις μακρὸν
-τὰς ἀνομίας αὐτοῦ ἐπισύρεται, κἂν ὁ πάντων ἁγιώ-
-τατος ἀρχιερεὺς ἐπὰν αὐτῷ τὰ θεῖα ἐπάσματα,
-καὶ τὴν τοῦ παναγίου Πνεύματος χάριν ἐπικαλού-
-μενος. Ἀλλὰ καὶ τινας ὁ Νύσσης θεῖος Γρηγόριος
-ἐγκλήμασι περιπεσόντας δεινοῖς, ἐν τῷ τῆς ἐξόδου
-καιρῷ τῶν ἁγιασμάτων συγχωρῶν μετασχεῖν, ἀναρ-
-ῥωσθέντας δὲ παρ' ἐλπίδα, ἀκοινωνήτους εἶναι λέ-
-γειν αὐτούς, δείκνυσι προφανῶς, ὅτι τὸ προσέλθειν
-τῇ μετανοίᾳ λύσιν ἀμόχλως τῶν ἐσφαλμένων οὐ
-δίδωσιν. Εἰ γὰρ εὐθέως οὕτως ἐδίδου, καθὰ δὴ τὸ
-θεῖον λουτρόν, οὐκ ἂν ἐκείνους τοὺς ἀναῤῥωσθέντας
-τῶν ἁγίων τοῦ Χριστοῦ μυστηρίων μετέχειν ἐκώ-
-λυεν. Ὅτι δὲ τὰ ψυχικὰ σφάλματα, καθὰ ἐπὶ τοῦ
-τὰ σωματικὰ τραύματα, πολλῆς ἐπιμελείας καὶ
-μετὰ τὸ θριαρθεῦθῆναι χρήζουσιν, οὐδὲ γὰρ φα-
-νέντα μόνον αὐτίκα πρὸς ὕγλωσιν ἔρχονται, καὶ
-δῆλον ἐκ τῶν ἐπακολουθούντων αὐτοῖς ὕστερον· ἡ
-κατὰ τὴν προφήτην Δαυῒδ ἱστορία παρίστησι τοῦτο
-τρανότατα. Οὐδὲ γὰρ ἀμόχλως αὐτῷ, καθάπερ οἱ
-πλείους νομίζουσι, συγγνώμη τῶν ἐπαισμένων ἐδί-
-δοτο, ἥνικα Νάθαν ὁ προφήτης αὐτὸν ἤλεγξε, κἀ-
-κεῖνος ἁμαρτήσει κατέθετο, ἀλλ' ἐν μόχθῳ πολλῷ,
-καὶ μυρίων ἐπαγωγαῖς συμφορῶν. Καίτοι γε μέγα
-ἦν τὸ, βασιλέα παρ' ἰδιώτου ἀνδρὸς ἐλεγχθέντα, μὴ
-ἐριορθῆναι: μηδ' ἀγανακτῆσαι, ταπεινωθῆναι δὲ
-μᾶλλον καὶ ὁμολογῆσαι τὴν ἁμαρτίαν. Ἀλλ' οὐδ'
-οὕτως αὐτῷ ῥᾴδια ἡ λύσις ἐβραβεύθη τοῦ ἁ, αρτή-
-ματος. Ἐπειδὴ γὰρ καὶ τὰ ἐιγκλούμενα τάχα
-παρα τοῦ Νάθαν ἀκούσας ὁ Δαυῒδ, εἶπεν, ὅτι Ζῇ
+tumulo moerorem ac lacrymas notat; omnes si- quidem, qui suos mortuos deplorant, nigris vesti- mentis awiciuntur. Quare nigris induuntur vesti- bus, qui ad poenitentiam veniunt, quod, semetipsos deplorare, in animo posuerunt, jam delictis demor- tuos. Non itaque aliud quam moerores nigrum, ut jam diximus, significat. Quod si hoc peccatorum exhiberet veniam, nunquam id vocasset laboriosum baptisma; verumtamen la- boriosum vocans, manifesto ostendit, illud sine la- bore et lacrymis peccata dimittere non posse. Nam sanctorum Patrum decreto unum baptisma veniam iniquitatum laboriosum et non laboriosam exhibet. De hoc os aureum, Joannes, in expositione Evan- gelii secundum Matthaeum, ad verbum haec ait: Mo- chatur et aliquis post baptismum? consolatio nulla peccato relinquitur.
+Ne itaque hebetiores nos hujusce monachici ha- bitus sacrae ceremoniae demulceant: easdem nihilo- minus detonsam divinae prudentiae participem face- re, audaciae nimia adversus intellectuales hostes replere, ipse quoque non inficior; at eas posse illi, qui initatur, peccata dimittere, nondum capio. Namque si id ita esset, multo foret convenientius, eum, qui quacunque ratione ad ordines promove- tur, propter eas que supra ipsum fiunt sacras sup- plicationes, et Spiritus sancti adventum, a suis ini- quitatibus absolute liberari; et nihilominus fle- rursum, tanquam funem oblongum, suas iniquitates atrahit, licet omnium sanctissimus pontifex super eum excantet, ut ita dicam, verba et incantamenta carminum, et sanctissimum Spiritus gratiam advocet. Imo vero divinus Nyssae Gregorius, nounullis scele- ribus immanibus obnoxiis in exitu vite sacramen- torum communionem concedens, eos, ubi insperato convaluerint, ab eorundem communione arcens, manifeste ostendit, accessionem ad poenitentiam veniam delictorum absque labore non tribuere. Et- enim si statim ea ratione, qua et sacrum lavacrum, libueret, non arceret ille a sacris Christi myste- riis eos qui rursus sanitati restituti sunt. Animae porro errores, quemadmodum et corporis vulnera, multa indigent diligentia, etiam postquam vulgata sunt; neque enim, statim atque apparuerint, cica- trix coit, videturque ex iis, quae postea consequun- tur. Et Davidica historia hoc idem apertissime con- firmat Neque enim illi citra laborem, ut plerique opinantur, delictorum venia concessa est, cum Na- than propheta eum reprehendit, ipséque assensum prabuit, sed multo labore, et inamurorum infor- tuniorum exaggerationibus; et nihilominus consi- deratione erat non indignum, regem, ab homine vulgari reprehensum, iracundiam repressisse, indi- gnationem reslasisse; imo vero, animo demisso iniquitatem fassum fuisse. Sed nec ista ratione facilis illi sceleris solutio data est. Quando enim, quae a Nathan exprobrabantur, audiens David dixit: Vivit
+Α τυγχάνοντα γνώρισμα· ἐνταῦθα δὲ μέλαν ὑπάρχον τὸ ἄμφιον πένθους ἂν εἴη καὶ δακρύων μόνον ση- μαντικόν. Ὅρα γὰρ ὅτι καὶ πάντες οἱ τοὺς ἑαυτῶν πενθοῦντες νεκροὺς ἐπιβλήματα μέλανα περιβάλλον- ται. Μελενοῦτοῦσι λοιπὸν οἱ τῇ μετανοίᾳ προσερχό- μενοι, ἐπειδὴ πενθεῖν ἑαυτοὺς ἠρετίσαντο, νεκρῶ θέντα: ἤδη τοῖς παραπτώμασιν. Οὐκ ἄλλου τοίνυν τὸ μέλαν ἢ πένθους, ὡς εἴρηται, καὶ δακρύων ση- μαντικόν. Εἰ γὰρ πταισμάτων καὶ τοῦτο παρεῖχε συγχώρησιν, ὥσπερ δὴ τὸ θεῖον λουτρόν, οὐκ ἂν ἐκάλεσε τὸ τοιοῦτον ἐπίπονον βάπτισμα. Ἐπί νουν δὲ καλέσας αὐτό, σαφῶς ἔδειξεν, ὅτι μόχθου καὶ δακρύων χωρὶς ἁμαρτίας ἀφιέναι οὐ δύναται. Κατὰ γὰρ τοὺς θείους Πατέρας ἐν ὡμολόγηται βάπτισμα λύσιν ἁπλακημάτων ἐπίπονον καὶ ἄπονον χαριζό- Β μενον. Ἐπὶ τοῦτο καὶ ὁ χρυσοῤῥήμων Ἰωάννης ἐν τῇ τοῦ κατὰ Ματθαῖον ἑρμηνείᾳ κατὰ ῥῆμα διέξει- σιν δὐτωσί· Ἐπόρνευσέ τις μετὰ τὸ βάπτισμα, οὐδὲ παραμυθία λοιπὸν ἐνταῦθα τῷ ἁμαρτήματι λέιπε- ται.
+Μὴ οὖν θελέτω τοὺς νωθεστέρους ἡμᾶς ἡ τοῦ μοναχικοῦ τοῦδε σχήματος ἱερὰ τελετή. Ὅτι μὲν γὰρ αὕτη ὀξείας ἐξοῦ συνέσεως τῶν κηρυγμένων, θάρσους τε πολλοῦ κατὰ τῶν νοητῶν ἐχθρῶν ἐμπι- πλᾷ, καὶ αὐτὸς ἤδη συντίθεμαι. Εἰ δὲ καὶ ἁμαρτίας ἀφιέναι τῷ τελουμένῳ δύναται, συνιδεῖν ὅλως οὐκ ἔχω. Καὶ γὰρ εἰ τοῦτο ἦν, πολλῷ πλέον ἔπρεπε τὸν ὁπωτοῦν χειροτονούμενον, διά γε τὴν ἐπ' αὐτῷ τε- λουμένην ἱερολογίαν, καὶ τὴν τοῦ παναγίου Πνεύ- ματος ἐπιφοίτησιν, τῶν αὐτοῦ πλημμελειῶν τέλεον ἀπαλλάττεσθαι. Καὶ μὴν ὡς σχοινίον αὖθις μακρὸν τὰς ἀνομίας αὐτοῦ ἐπισύρεται, κἂν ὁ πάντων ἁγιώ- τατος ἀρχιερεὺς ἐπὰν αὐτῷ τὰ θεῖα ἐπάσματα, καὶ τὴν τοῦ παναγίου Πνεύματος χάριν ἐπικαλού- μενος. Ἀλλὰ καὶ τινας ὁ Νύσσης θεῖος Γρηγόριος ἐγκλήμασι περιπεσόντας δεινοῖς, ἐν τῷ τῆς ἐξόδου καιρῷ τῶν ἁγιασμάτων συγχωρῶν μετασχεῖν, ἀναρ- ῥωσθέντας δὲ παρ' ἐλπίδα, ἀκοινωνήτους εἶναι λέ- γειν αὐτούς, δείκνυσι προφανῶς, ὅτι τὸ προσέλθειν τῇ μετανοίᾳ λύσιν ἀμόχλως τῶν ἐσφαλμένων οὐ δίδωσιν. Εἰ γὰρ εὐθέως οὕτως ἐδίδου, καθὰ δὴ τὸ θεῖον λουτρόν, οὐκ ἂν ἐκείνους τοὺς ἀναῤῥωσθέντας τῶν ἁγίων τοῦ Χριστοῦ μυστηρίων μετέχειν ἐκώ- λυεν. Ὅτι δὲ τὰ ψυχικὰ σφάλματα, καθὰ ἐπὶ τοῦ τὰ σωματικὰ τραύματα, πολλῆς ἐπιμελείας καὶ μετὰ τὸ θριαρθεῦθῆναι χρήζουσιν, οὐδὲ γὰρ φα- νέντα μόνον αὐτίκα πρὸς ὕγλωσιν ἔρχονται, καὶ δῆλον ἐκ τῶν ἐπακολουθούντων αὐτοῖς ὕστερον· ἡ κατὰ τὴν προφήτην Δαυῒδ ἱστορία παρίστησι τοῦτο τρανότατα. Οὐδὲ γὰρ ἀμόχλως αὐτῷ, καθάπερ οἱ πλείους νομίζουσι, συγγνώμη τῶν ἐπαισμένων ἐδί- δοτο, ἥνικα Νάθαν ὁ προφήτης αὐτὸν ἤλεγξε, κἀ- κεῖνος ἁμαρτήσει κατέθετο, ἀλλ' ἐν μόχθῳ πολλῷ, καὶ μυρίων ἐπαγωγαῖς συμφορῶν. Καίτοι γε μέγα ἦν τὸ, βασιλέα παρ' ἰδιώτου ἀνδρὸς ἐλεγχθέντα, μὴ ἐριορθῆναι: μηδ' ἀγανακτῆσαι, ταπεινωθῆναι δὲ μᾶλλον καὶ ὁμολογῆσαι τὴν ἁμαρτίαν. Ἀλλ' οὐδ' οὕτως αὐτῷ ῥᾴδια ἡ λύσις ἐβραβεύθη τοῦ ἁ, αρτή- ματος. Ἐπειδὴ γὰρ καὶ τὰ ἐιγκλούμενα τάχα παρα τοῦ Νάθαν ἀκούσας ὁ Δαυῒδ, εἶπεν, ὅτι Ζῇ
 
 
 [941] {#pg.158.941}
@@ -3246,3 +1554,10 @@ sacrificium offerebantur; apud nos vero, qui vere celebramus, Christus ipse sua 
 (Fragm.)
 Ad..... — De processione Spiritus sancti (1).
 Quod si non aspernandos et hi, ut videtur, testes adducunt, qui novam eorundem additionem (2) propugnant, Augustinum, Ambrosium, et Hieronymum, inque eo se jactant, indecoreque nobis insultant; non propterea timore per-eneri te addecet. Habes tu quoque pro veritate contra opponere, dummodo libeat, testes multo plures. Complectitor mente sanctas omnes synodos: constiderato omnes, qui sancti Patres illustres fuere, et quot numero, et quodnam suæ vitæ, tum verbo tum rebus gestis, specimen dederunt: omnes illos ex adverso ordine, ex solo Patre Spiritum sanctum procedere, affirmantes. Et, ut æstimo, nemo simili testium copia contra hiscere audebit unquam. Cum enim illi cum veritate consentiant, reverebitur Augustinus, tacebit Ambrosius, non repugnabit Hieronymus. Etenim si in omnibus plerorumque sententia prævalet, ut reliqua sileam, multo magis innumera hæc Patrum multitudo tribus hisce potior fuerit, de eodem Spiritu sententiam ferens. Statim enim sancta secunda synodus pro sanctissimo Spiritu coacta, in qua consubstantialis ille Deo et Patri affirmatus, et ex solo Patre procedere essentialiter, traditus est. Quod si productor, etc.
+
+
+[959] {#pg.158.959}
+HADRIANOPOLEOS IN LAUDEM JOANNIS PALEOLOGI - CARMEN POLITICUM. (Edidit Ang Mar. Bandinius Florentiæ 1765, 4º, eum aliis opusculis Græcis.) - ARGUMENTUM. Codicem XXIII, plutei vin, bibliothecæ Mediceæ-Laurentiane, varii generis opuscula, ac præsertim theologica continentem, claudit poema satis longum, versibus politicts expressum, in laudem, uti videtur, imper. Joannis Palæologi, illius nimirum qui, Eugenio IV Pont. Max. hortante, ut, Orientalis et Occidentalis Ecclesiæ dissidiis tandem sublatis, utraque uno veluti dilectionis vinculo colligata, eadema sentiret ac coleret, in Italiam ad concilium profectus est (an. 1439). Auctor poematis, ut ex titate ejusdem item metrico eruitur, est Joannes quidam oeconomus et diaconus ecclesiæ Hadrianopolitana (¡ta enim ‘Upzorzáǹos vocem interpretamur). Hic igitur, ut Polycarpo ejusdem ecclesiæ antistiti morem gererct, a quo id sibi munus demandatum fuerat, imperatoris laudes ita carmine prosequitur, ut omnes ingenii vires industriæque suæ nervos in hac provincia naviter obeunda intenderit. A generis namque nobilitate majorumque regali splendore poematis initium auspicatus, ad ipsiųs proprias dotes, tam corporis, tum animi, telebrandas progreditur; quem propterea-ab oris forma ac decore, incessu, mota et alloquio commendat, Josepho illi, cujus in sacris Litteris pulchritudo memoratur, similimum prælicans. Animi vero ejus præstantiam jis effert laudibus, ut fortitudine Sampsonein, morum suavitate Davidem, sapientia Salomonem ab ipso referri pronuntiet. In ejusdem postea munificentia erga subditos ac profusa liberalitate decantanda multus immoratur, quem Tito Romanorum principi, ac poetico more, Pactolo Niloque, auro manantibus Auviis, comparare minime dubitat. Magnam quoque puemațis parţom complectuntur ea quæ ipse pro salute et incolumitate populorum suscepit itinera ac navigationes, pericula quæ adiit, labores quos exantlavit, bella quæ gessit; quo quidem in loco sub oculos ponit quomodo exteræ nationes, ejus humanitate devinctæ, sponte sese illi dediderint, regesque ipsi, novam fanti imperatoris virtutem, sapientiam moderationemque admirantes, cjus non modo consiliis conatibusque non obstiterint, sed libenti animo operam suam præstare, obsequium exhibere studuerint. Ad þæc, rerum quoque ratione carentium propensum quodammodo studjum eṛga ipsum, et quamdam lenevolentia speciem adjungit, ita ut, quemadmodum de magno Pompeio affirmat Cicero, ejus ut ita dicam cursibus venti obsecundarint, Quctus obedierint, maria obtemperariat. Quibus expositis Davidem ab inferis excitat, et ad concinenda præclara regis facinora invitat poeta, unaque Romam ipsam (Constantinopolim intellige), ut ipsum veluti supın libertatis vindicem ac liberatorem plausibus excipiat, cohortatur. Tandem ad Deum optimum maximum preces effundit, et ipsum incolumem multos in annos ac sospitem tueri, ejusque imperium contra omnes inimicorum conatus firmum ac tutum præstare re- ļit, ubi fere omnia ex divin's Litteris hausit, ac præcipue ex regii vatis Psalterio, ex quo, præter alia multa, totum psalmum cvii fere ad yerbum in suum poema derivavit: cujus in fine nonnulla etiam ia Polycarpi laudem attingens, singularem ejus pietatem in Deum, mirumque pro secundis imperatoris rebus studium ita effert, ut illum, novum veluti Moysen extensis manibus pro Israelitico populo vota. facientem, nobis exhibeat, ac graphice quodammodo depingat. llæc totius operis summa est atque compendium. Nanc sermonis ratio postularet, ut aliquid de ipsius auctore diceremus: sed cum nulla ipsiqs mentip apud scriptores, Caveum, Qudinum ac Fabricjum occurrat (quo libentius auctoris antea ignoti opus in medium proferre animum induximus), pauca quædam de dignitate qua in Ecclesia Hadrianopolitana fulgebat, delibabimus. QEconomi igitur seu dispensatoris Ecclesiæ munus erat, ecclesiasticarum rerum ac pecuniarum sacrarum administrationem habcre, easque secundum proprii episcopi sententiam io singulos Christi fideles distribuere atque erogare, caque omnia peragere quæ Isidorus in quadam epistola ad
+
+
+[960] {#pg.158.960}

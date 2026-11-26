@@ -1,17 +1,17 @@
 ---
-id: pl.087.4908
-sigla: pl.87.appendix-i
+id: pl.087.4908.la
+work: pl.087.4908
 title: "Appendix I"
-work: "Appendix I"
 creator: "Frigobertus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4908.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Appendix I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Frigobertus  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Appendix I
 APPENDIX PRIMA.
@@ -42,5 +41,5 @@ In Christi nomine Agibertus, ac si peccator episcopus, subscripsi. Signum vir in
 Frigobertus rogante et presente Chrothilde scrip. et subscripsi.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Edidit primum Mabillonius, de Re dipl., p. 468, ex autographo in archivis Sandionysianis reposito, et hujus specimen litteris Merovingicis exaratum aeri incidi curavit, ibid. pag. 379. Recudit Germonius, de vet. reg. Fr. Dipl. t. I, pag. 291, t. II, pag. 217 et seq., et magno conamine impugnavit. Lectionem Mabillonii sequimur, qui diphthongum ae saepe typis expressit, quam Merovingicum autographum non exhibet. Chartam calumniandi ansa fuit Germonio nota chronologica, quae annum 16 regni Clotarii III indicat, cum non ultra ann. 14 regem hunc regnavisse contendat Germonius. De hujus notae interpretatione disputatum est, sed hanc non alium quam decimum sextum numerum indicare recte probaverunt auctores Diplomaticae novae, t. III, pag. 514, et auctores ibi cit. An vero Clotarius III decimum sextum annum regni sui exorsus? Vulgo regni ejus initium sumitur anno Christi 656, et vitae terminus anno 670 illigatur; quidam tamen regnum ab anno 655 repetunt; quidam illud protendunt ad annum 671. Sic vir eruditissimus Longuemarus, de Chronol. regum Meroving., cui suffragatur diarium Trivoltianum, ann. 1749, Jun. pag. 1291; sic olim Mabillonius qui tamen posteriori judicio, t. I, Annal. pag 481, chartam de qua agitur Clotario potius secunde tribuendam arbitratus est. Subscribit huic chartae unus tantum episcopus, qui censeri merito potest Parisiensis episcopus, in cujus dioecesi situs erat Brocariensis locus. Porro hic episcopus dicitur Agibertus, qui revera episcopus Parisiensis exstitit, pluribus annis regnante Clotario III, pluribus annis post annum 671, Mabillonius, Opera posth. t. II, pag. 346: nec alter hujus nominis infulas Parisienses gessit toto Clotarii III tempore. Hinc chartam Chrothildis sub Clotario III emissam judicaverunt Novae Galliae Christianae auctores, t. VII, pag. 27. Cum ergo sinceritas hujus chartae his quae diximus defendi posse videatur, instrumentum hoc spuriis cum Germonio non annumeramus; illud autem anno Christi 670 aut 672 adjudicamus.

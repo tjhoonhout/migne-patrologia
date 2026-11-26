@@ -1,17 +1,17 @@
 ---
-id: pl.008.6759
-sigla: pl.8.on-receiving-the-homoousion
+id: pl.008.6759.la
+work: pl.008.6759
 title: "On Receiving the Homoousion"
-work: "On Receiving the Homoousion"
 creator: "Marius Victorinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8–1140A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6759.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # On Receiving the Homoousion
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Marius Victorinus  
 **Series**: PL 8  
 **Columns**: 8–1140A  
-
 [8] {#pl.8.8}
 De homoousio recipiendo
 VICTORINI DE ΟΜΟΟΥΣΙΩ RECIPIENDO.

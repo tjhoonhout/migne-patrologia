@@ -1,17 +1,17 @@
 ---
-id: pl.054.7792
-sigla: pl.54.preface
+id: pl.054.7792.la
+work: pl.054.7792
 title: "Preface"
-work: "Preface"
 creator: "Pasquier Quesnel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7792.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # Preface
@@ -19,191 +19,190 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: Pasquier Quesnel  
 **Series**: PL 54  
 **Columns**: 54  
-
 [54] {#pl.54.54}
 Praefatio
 P. QUESNELLI PRAEFATIO GENERALIS IN SUAM EDITIONEM OPERUM S. LEONIS MAGNI.
 1. Sanctae Ecclesiae catholicae fundamentum a Christo positum unum est, fides divina. Fidei porro fons unicus, verbum Dei, seu illud quod sacris litteris expressum legitur, seu quod apostolis viva voce creditum per sanctorum Patrum traditionem ad nos usque transmissum accepimus. Quamobrem hic labor, haec opera homine ecclesiastico digna in primis censenda est, quae in eo ponitur, ut geminus ille catholicae fidei alveus ab adventitia colluvie purior semper evadat: ne, vivis illis ac coelestibus veritatis divinae aquis peregrinarum doctrinarum luto turbatis, inficiantur potius quam reficiantur fidelium mentes.
 
 
-[0032A] {#pl.54.0032a}
+[32A] {#pl.54.32a}
 Secernendis eluendisque mendis quibus sacrae paginae seu temporum ignorantia, seu malitia haereticorum inspersae fuerant, tam diligenti cura, tam felici successu laboratum est ab eruditis Ecclesiae catholicae alumnis, ut ab isto jam limpidissimo fonte scientiam salutis haurire cuique sine ulla erroris formidine liceat. At SS. Patrum scripta, per quae velut per alterum alveum veritas a Christo capite ad nos usque volventibus saeculis traducitur, nondum ab erratorum et interpolationum faece satis purgata sunt, nondum suae puritati plene reddita: tametsi jam a centum quinquaginta et amplius annis hoc moliri coeperint haud mediocribus vigiliis viri impense docti, ut nobis sancti Patres toti quasi renascerentur. Aetati nostrae servata palma haec videtur; in qua praecipuorum ex illis Opera accurata recensione, luculentisque eruditorum virorum commentariis illustrata vel prodierunt non ita pridem, vel brevi sunt proditura. Mihi pro mearum tenuitate virium haec tam multiplicis laboris particula contigit, ut S. Leonis papae Opera expurganda pristinoque, si possent, nitori restituenda susciperem: Leonis, inquam, scriptorum mole minimi, cognomine Magni, vitae sanctimonia, gestisque juxta et scriptis rebus maximi; cujus scripta tanto sunt majoris in sacra traditione momenti, quanto et majores apostoli quibus successit, et Romana quam rexit Ecclesia, caeteris Occidentalibus antiquior, omnibus eminentior propter potentiorem, ut loquitur Irenaeus, principalitatem semper est habita.
 
 
-[0033B] {#pl.54.0033b}
+[33B] {#pl.54.33b}
 In eo autem, quem nobis sumpsimus, labore tot antecessores habuimus, ut vix inter sanctos Patres unus sit cujus scriptis medicam manum plures adhibuerint, nec alius tamen qui ea cura magis indigeret. Antequam igitur nostri in hac editione instituti ac laboris rationem reddamus, operae pretium est brevi hic elencho repraesentare quid ab aliis praestitum in suis editionibus, tum ne sua cuiquam debita laus pereat, tum ut quid opella nostra huic accesserit, facilius quisque possit intelligere.
 
 
-[0033C] {#pl.54.0033c}
+[33C] {#pl.54.33c}
 II. JOHANNES ANDREAS Aleriensis in Corsica insula episcopus primam Operum S. Leonis I editionem procuravit 1 Venetiis ann. 1485; typis Andreae Parmensis socii artis impressoriae. Haec prima editio paucas admodum Epistolas continet Sermonibus adjectas.
 Eadem editio ibidem repetita est an. 1505, in typographeio Bartholomaei de Zanis de Portesio, librariae artis peritissimo, expensis haeredum nobilis viri Q. Domini Octaviani Scoti.
 
 
-[0033D] {#pl.54.0033d}
+[33D] {#pl.54.33d}
 Prodiit Parisiis anno 1511 alia editio, in qua insertus habetur tractatus de Conflictu virtutum et vitiorum.
 JACOBUS MERLINUS, theologiae doctor Parisiensis, evulgavit Parisiis an. 1524 Isidorianam Conciliorum et Epistolarum pontificiarum Collectionem, in qua Epistolae Leonis nonaginta quatuor habentur, multis quidem locis mendosae, sed vicissim in aliquibus multo recentioribus emendatiores. Prelo haec iterum subjecta Coloniae an. 1530, et Parisiis 1535.
 
 
-[0034A] {#pl.54.0034a}
+[34A] {#pl.54.34a}
 PETRUS CRABBE, Minorita, Mechliniensis ampliorem Conciliorum editionem accuravit an. 1538, excuditque Coloniae; in qua, ut monet ille, Epistolarum Leonis papae I magis propria et apta ordinatio; quae enim addit idem, prius confuse conscriptae sunt, nunc secundum consulum (modo sciri possint) ac mensium debitum ordinem sunt constitutae; quibus deficientibus ordo reliquarum Epistolarum, qui aptior visus est, servatur. Prima igitur laus tentati Epistolarum istarum ordinis Crabbeo debetur, cujus editio denuo excusa est an. 1551.
 
 
-[0034B] {#pl.54.0034b}
+[34B] {#pl.54.34b}
 PETRUS CANISIUS Noviomagensis, clericus tunc Coloniensis dioecesis, qui postea societati Jesu nomen dedit, ac pietate doctrinaque insignis fuit, uberiorem Operum S. Leonis collectionem publicavit Coloniae ann. 1546 et 1547: Adminiculo, ut scribit, admodum vetustorum et emendatissimorum exemplariorum adjutus, quamquam haud sine gravi labore. Laudanda viri adhuc tum junioris diligentia; non laudandus ubique successus: dum enim auctiorem vult promere Leonem, ejusdem scriptis inseruit libellum illum De conflictu vitiorum et virtutum, quem vel sola mentio Regulae S. Benedicti non esse Leonis nostri persuadere debuerat. Plura etiam menda magnificasque aliquot epistolarum inscriptiones continet, quae nec in anterioribus Canisiana editionibus, nec in codicibus mss. leguntur, ut suis locis annotabimus.
 
 
-[0034C] {#pl.54.0034c}
+[34C] {#pl.54.34c}
 LAURENTIUS SURIUS Carthusianus tota Ecclesia celebris operam suam in Leonis editione navavit an. 1561, in qua multum se temporis ac operae posuisse profitetur in corrigendis illius operibus, licet ante annos aliquot, inquit, doctorum virorum studio emendata prodiissent. Fatetur tamen non se totum Leonem suae ubique integritati ita restituisse, ut nihil jam reliquum esset castigatione dignum: Nec mirum, inquit, cum ipse Leo fateatur etiam tum cum adhuc in humanis ageret, vitiatam fuisse epistolam illam suam, quae est ad Flavianum.
 Idem Leonis Epistolas inseruit suae conciliorum Collectioni, quae anno 1567 Coloniae prodiit et priorem editionem omnium illius Operum anno 1569 Coloniae recudit.
 
 
-[0034D] {#pl.54.0034d}
+[34D] {#pl.54.34d}
 JOANNES SICHARDUS Clementis Romani Opera collegit, quibus et veterum pontificum pseudoepistolas adjecit. Haec post plures editiones 2 in Germania emissas Parisiis etiam prodierunt anno 1568, cum plurium pontificiarum epistolarum praesertimque Leonis nostri accessione, quas ad fidem veterum exemplarium Victorinorum restitutas fuisse testatur editionis hujus procurator anonymus. Haec ipsa est editio quam Sichardi nomine designavimus in notis et variis lectionibus.
 
 
-[0035A] {#pl.54.0035a}
+[35A] {#pl.54.35a}
 JOANNES ULIMMERIUS prior S. Martini Lovaniensis, caeterique ejusdem coenobii canonici regulares anno 1575 Leonis Opera cum mss. codicibus contulerunt, inter quos vetustum Epistolarum codicem Joannis Vuamesii J. U. doctoris laudat Ulimmerius. Haec editio Lovanii annis 1575 et 1577, et Antuerpiae 1583, prodiit.
 Insertae quoque habentur Litterae Leonis editioni Conciliorum Venetiis emissae an. 1585, apud Dominicum Nicolinum, qui operam DOMINICI BOLANI ex ordine Praedicatorum in illorum recensione positam maxime commendat.
 
 
-[0035B] {#pl.54.0035b}
+[35B] {#pl.54.35b}
 Successit his omnibus celebris illa Epistolarum Decretalium summorum pontificum Collectio, quae Romae prodiit ex Aedibus Populi Romani an. 1591, a doctissimo cardinale ANTONIO CARAFA sacrorum Bibliorum et sanctorum Patrum editionibus notissimo adornata, ope vetustissimorum codicum Vaticanae bibliothecae et aliorum ex diversis et longinquis regionibus undique conquisitorum. Id quidem in epistola ad Innocentium IX nuncupatoria testatum reliquit ANTONIUS DE AQUINO, qui rapto praematura morte Carafae, quem incumbentem operi adjuverat, ejus in lucem emittendi provinciam suscepit.
 SEVERINUS BINIUS, ineunte praesente saeculo, suam illam Conciliorum edit. Latinam an. 1606 in publicum emisit Coloniae, quam altera Graeco-Latina post duodecim fere annos subsecuta est, anno scilicet 1618. Quae postrema Morellianis typis Parisiis excusa est anno 1638. His porro insertam habemus Epistolarum S. Leonis collectionem.
 
 
-[0035C] {#pl.54.0035c}
+[35C] {#pl.54.35c}
 Integra Leonis opera Parisiis ante annum 1614 et 1618 edita fuisse non novi: illa autem una cum Maximi Taurinensis et Petri Chrysologi homiliis edita sunt tribus auctiora sermonibus ex veteri ms. Nicolai Fabri codice, quem nunc celeberrima Thuanorum bibliotheca Parisiensis servat charactere quasi Saxonico exaratum. Haec postmodum prelis saepe saepius repetitis excusa tum Lugduni, tum etiam Lutetiae Parisiorum annis 1623, 1633, 1651, 1661, 1671 et 1672. Demum postrema Parisiensis Conciliorum omnium congeries locum Epistolis S. Leonis PP. dedit tom. IV.
 
 
-[0035D] {#pl.54.0035d}
+[35D] {#pl.54.35d}
 De Leone nostro optime etiam meriti sunt doctissimus cardinalis Baronius, qui plures sancti pontificis epistolas suis Annalibus inseruit ex codice Arelatensis Ecclesiae, descriptas, et Gerardus Vossius Tungrensis praepositus, qui nonnullas ex mss. codicibus cardinalis Sirleti magni apud eruditos nominis publicavit suis notis illustratas. Immo spoponderat idem Vossius editurum se opera omnia S. Leonis in multis suo studio atque labore recognita, aucta, et illustrata. Ita profitebatur ad calcem Operum S. Ephrem a se editorum; sed morte praeventus, ut opinor fidem liberare non potuit.
 
 
-[0036A] {#pl.54.0036a}
+[36A] {#pl.54.36a}
 Sua laus pariter hoc nomine debetur doctissimo Jacobo Sirmondo e S. J. quod Leonis Epistolas Gallicanam Ecclesiam attinentes. ad mss. codices antiquos emendavit, unius additione auxit, et notis etiam suis exornavit, quas uberiores repraesentat appendix tomi IV Labbeanae Conciliorum editionis.
 Denique praecipuae Leonis epistolae ad Flavianum emendandae et illustrandae operam suam contulerunt, ac partim Latinam, partim Graeco-Latinam ediderunt Josias Simlerus in Collectione Scriptorum de duabos in Christo naturis Tiguri an. 1571, et Joannes Leunclavius anno 1578, uterque extra Ecclesiae castra positus: necnon et duo catholici doctique viri Gerardus Vossius jam laudatus, et Petrus Franciscus Chiffletius S. J. ad calcem Operum Vigilii Tapsensis
 
 
-[0036B] {#pl.54.0036b}
+[36B] {#pl.54.36b}
 III. Post tot tantorumque virorum curam ac diligentiam in emendando Leone illustrandoque collocatam, aliquid operae reliquum nobis fuisse nemo facile credet, nisi quid a nobis fuerit praestitum vel jam oculis ipse lustraverit, vel hic quae pro reddenda consilii nostri ratione praefari tenemur, perlegerit.
 TOTUM Opus in duos tomos partiti sumus: quorum primus quidquid Leonis est complectitur; in alterum quae Leoni accedunt, vel appendicis nomine, vel illustrandi Scriptoris nostri gratia, non sine lectoris commodo conjecimus.
 
 
-[0036C] {#pl.54.0036c}
+[36C] {#pl.54.36c}
 Libelli duo plane aurei 3 , DE VOCATIONE OMNIUM GENTIUM caeteris Leonis Operibus praeeunt: quoniam scripti ab eo videntur cum adhuc archidiaconi munere fungeretur in Ecclesia Romana. Jampridem editi fuerant, primum inter S. Ambrosii Opera, postmodum inter Prosperiana, ubique cum mendis longe plurimis ac gravissimis, quas ope praeclari codicis ms. Thuaneae Bibliothecae eluimus, collatis etiam antiquis editionibus, quae nonnumquam in dubiis subsidio fuerunt. Breviores Notas sparsimus, ubi lucem obscurior textus poscero visus est; ab uberioribus, quibus patebat celebris materies et diuturnis vexata disputationibus, consulto abstinuimus, ne contentioni studere magis videremur, quam illustrando Scriptori.
 
 
-[0036D] {#pl.54.0036d}
+[36D] {#pl.54.36d}
 AUCTORITATES DE GRATIA ET LIBERO VOLUNTATIS ARBITRIO subsequuntur. In quibus recensendis minus a nobis laboratum: quia et jam olim ab omnibus Conciliorum et Epistolarum Pontificiarum editoribus emendatae, et mss. earumdem codicibus abundant bibliothecarum foruli.
 EPISTOLA seu LIBELLUS AD DEMETRIADEM VIRGINEM succedit utrique illi opusculo. Mss. porro codicum, qui illum contineant, tanta penuria est, ut ne unum quidem nancisci potuerimus, qui in locis obscuris depravatisque restituendis opem ferret. Sola exemplaria antiquitus edita adminiculo fuerunt, cum scholiis perbrevibus Petri Nannii Alcmariani in S. Ambrosii Opera Basileae excusa an. 1551. Ubi haec defuerunt, conjecturae indulgendum fuit: an infelici successu, unusquisque judicabit.
 
 
-[0037A] {#pl.54.0037a}
+[37A] {#pl.54.37a}
 Erunt fortasse non pauci, qui reum me poscant temeritatis ac non exspectati doctiorum judicii, quod tria opuscula proxime numerata Leonis operibus indubitanter accensuerim, ne uno quidem in Leonis gratiam clamante codice vel excuso vel ms. reclamante ab octingentis et amplius annis conciliorum scriptorumque plurium testimonio. Hoc unum in praesenti postulo, ut se paulisper ab omni praejudicio sustineant, qui ita sentiunt, usque dum dissertationes 2, 3 et 4 quibus consilii nostri rationes continentur, perlegerint. Interim temeritatis notam abs me deprecor doctissimorum virorum exemplo, qui scriptoribus celeberrimis nonnulla opuscula ex unius styli suffragio vindicare ac sub eorum nomine publicare non dubitarunt.
 
 
-[0037B] {#pl.54.0037b}
+[37B] {#pl.54.37b}
 SERMONES Pontificis nostri 4 excipiunt praemissos libellos: quae pars Operum Leonis, quia magis in omnium usu omniumque teri solita manibus, magis etiam varietati lectionum, interpolationibus, mendisque fuit obnoxia. Quod ad eosdem spectat, duo sunt genera codicum mss. qui occurrunt in bibliothecis: alii continent omnes sermones Leonis in unum corpus collectos, et secundum solemnitatum anni seriem ordinatos, eo fere modo, qui in editis conspicitur; alii vero sunt Lectionarii libri ad usum Ecclesiarum descripti, qui variorum Patrum Leonisque imprimis sermones et homilias habent in nocturnis officiis recitandas. Id priores commodi habent, quod sub uno conspectu omnes Auctoris nostri sermones complectantur; incommodi vero, quod recentiores plerumque sint, et quia longius a fonte recedunt, minus emendandis erratis idonei. Posteriores antiquitate proculdubio praestant caeteris; at non uno laborant incommodo. Primum est quod non omnes continent sermones, et hi quidem aliquos, illi alios pro diverso Ecclesiarum more, quarum usui descripti sunt: adeo ut immensa et innumera plerumque evolvenda tibi sint volumina, ut paucos aliquos sermones ad illos codices recenseas. 2o Cum iidem variis propriisque Iocorum solemnitatibus accommodati sint, saepe saepius peregrinis quibusdam additamentis et ab auctoris mente prorsus alienis auctiores habentur: quibus nonnumquam discernendis vix sufficias. Insigne hujusmodi exemplum habes in sermone 41 qui quartus est de quadragesima. 3o Quia iis sermonibus describendis addicti sunt saepissime rudiores monachi, nec satis linguae Latinae periti, hinc maculosi mendisque scatentes frequenter hujusmodi libri occurrunt. Iis igitur ex aequo et bono usi sumus, nec fidem cuiquam habuimus, nisi re pensiculatius examinata.
 
 
-[0038A] {#pl.54.0038a}
+[38A] {#pl.54.38a}
 Sermones omnes sub una numerorum serie ordinavimus, non omissa tamen usitata prius numerandi ratione. Nulli suo loco moti sunt, tribus solummodo exceptis, scilicet quarto in anniversario assumptionis suae, sexto de collectis et eleemosynis, et nono de jejunio decimi mensis: qui olim ex codice ms. v. cl. Nicolai Fabri ad calcem caeterorum adjecti erant; nunc vero suo loco jacent col. 19, 37 et 61. Numerum sermonum non auximus, immo vero minuimus, uno et altero in appendicem rejectis. Unicum sermonem 96 in cathedra S. Petri 5 , ex Regio codice descriptum caeteris accensuimus, nec accensuisse poenitet. Etsi enim hoc ipso praefationis loco primae editionis nostram ipsi censuram castigassemus, re tamen iterum examinata styloque perpenso, ad priorem mentem redimus, hunc sermonem Leoni adjudicare non ausi
 
 
-[0038B] {#pl.54.0038b}
+[38B] {#pl.54.38b}
 Quid ex Pontificali Romano, quamque ob rationem Sermonibus attexuerimus, quid istorum appendicula contineat, admonitiones suis quaeque locis praefixae satis superque explicant.
 IV. EPISTOLAE 6 , quae ultimam tomi primi partem occupant, primum merito locum inter Leonis Opera omnium sententia tenent, eo quod plurima habeant decreta, quae ad totius ecclesiasticae disciplinae seu generalis seu sacramentalis notitiam conferant, ac praesertim poenitentialis, in quam quasi fibulam, totius Ecclesiae disciplinam coarctari jam olim Pacianus monuit. Nec disciplinam solam perdocent epistolae, sed et quidquid rerum majoris momenti, ab anno 440, per viginti et amplius annos actum est in Ecclesia, id fere totum his epistolis vel continetur, vel illustratur.
 
 
-[0038C] {#pl.54.0038c}
+[38C] {#pl.54.38c}
 Sed porro circa eas a nobis praestita sunt. 1o Rejectae spuriae ac subdititiae. 2o A germanis abstersae mendorum et interpolationum maculae. 3o Mutatus ordo et ad genuinum quoad fieri potuit revocatus. 4o Auctus est plurium accessione earum numerus. 5o Suam cuique synopsim praefiximus, quod nec in Sermonibus est omissum. 6o Quotquot occurrerunt ad S. Leonem datae ab aliis Epistolae, relativis ejus litteris inseruimus, quibus intelligendis saepe sunt necessariae, nec legenti Leonem plerumque ad manum sunt.
 
 
-[0038D] {#pl.54.0038d}
+[38D] {#pl.54.38d}
 Unam, quae est ad Germaniarum et Galliarum episcopos, de chorepiscopis, omnino rejecimus: quia de ejus suppositione dubitari non potest; rejectionis que causas dissertatione 11, quae tom. II habetur, exposuimus. Septimam 7 , quae ad Septimium scripta legitur, et decimam septimam, quae ad universos Siciliae episcopos, ex epistolarum Leonis nostri numero expungendas censuimus in notis, suum tamen eis locum servavimus, ne doctiorum judicio, quibus rationes nostras subjicimus, praejudicare videremur.
 
 
-[0039A] {#pl.54.0039a}
+[39A] {#pl.54.39a}
 De genuinarum emendationibus abunde a nobis ratio reddita in notis, ad quas lectorem remittimus.
 Immutatum epistolarum ordinem incusabit aliquis, tum quia molesta res videtur antiquo numero assuetis, novum menti velut inscribere, tum quod difficile futurum sit loca a Scriptoribus sub priori numero citata adire, epistolis scilicet novo notatis numero, et ignoto jam ordine collocatis. Verum omnem incommodi metum auferent indices praefationem secuturi, qui non posteriorum modo editionum ordinem repraesentabunt, sed et antiquiorum, quod in nullis aliis invenias. Jam vero quam necessario ineunda fuerit nova epistolarum ordinatio, facile intelliget quisquis recentiorem nostram cum antiqua contulerit, perpenderitque quantopere chronicus epistolarum historicarum ordo et memoriam adjuvet, et ad claram rerum notitiam conferat, et enodandis plerumque gravissimis difficultatibus prodesse consueverit. Innovandi ordinis necessitatem auxit, et earum accessio epistolarum quas primum publicamus, et veterum confusio: ut enim quaeque secundum annorum ordinem positae unam historiae seriem constituunt; ita si triginta de novo additae, et triginta ex antiquis, quae nullo temporum ordine servato prius editae sunt, promiscue collocarentur, informe omnino et inconditum epistolarum corpus conflarent. Tantum vero interest epistolas restituta genuina serie recenseri, ut Pelagius II PP. seu sub ejus nomine Gregorius Magnus, in epistola ad Eliam et caeteros Istriae episcopos, hoc in eis arguat, quod fuci faciendi causa aliqua ex S. Leonis epistolis ac encycliis testimonia sumpsissent permixto confusoque ordine. Et statim recensens ipse testimonia ab Istricis episcopis prolata ex epistola ad Leonem Augustum, quae antea 78 numerata, nunc vero 132 nostrae editionis est 8 , hanc ultimam Leonis epistolam vocat; ultimam procul dubio codicis epistolarum, qui Romae pontificum manibus volvebatur, qualis nullus 9 , puto, ad hanc usque diem emersit e tenebris. In Thuaneo exemplari ms. Codicis Romani, huic adjicitur: Collectio triginta et trium epistolarum Leonis nostri, quae antiquissima est et vix ab ipso Canonum et aliorum Constitutorum Codice divellenda: eamdem tamen esse, quam Pelagius II et Gregorius I prae manibus habebant, non ausim affirmare: quia licet epistola ultima ab illo appellata, ultima sit earum, quae ad Leonem Augustum datae sunt, in laudato Codice, non omnium tamen ultima est: duae enim ad Anatolium, tertia ad episcopos qui Chalcedonensi concilio interfuerant, quarta ad Dorum Beneventanum, et post aliqua interjecta, quinta ad Theodoritum habentur in eo exemplari ms. An ei postmodum superadditae fuerint, asseri vel negari a quoquam nisi divinando posse non existimo.
 
 
-[0040A] {#pl.54.0040a}
+[40A] {#pl.54.40a}
 Jam de aucto epistolarum numero paulo fusius disserendum. Duas ex Collectione Romana Lucae Holstenii viri doctissimi accepimus: tertiam enim ante ipsum non editam ex Grimanico Codice emendatiorem habemus. Unam ex Codice Bonaevallensi descriptam subministravit Tomus I antiquorum Conciliorum Galliae J. Sirmondi. Unicam etiam transcripsimus ex Bibliotheca Floriacensi; sed cujus fides plurimum vacillat.
 
 
-[0040B] {#pl.54.0040b}
+[40B] {#pl.54.40b}
 V. Sed viginti et octo insignes epistolas debet Ecclesia Codici Cardinalis Dominici Grimani, quem bibliotheca domus Institutionis Oratorii D. Jesu in Parisiensi S. Michaelis suburbio nunc possidet dono acceptum a R. P. Andrea de Berziau Oratorii presbytero de eadem domo bene merito. Huic Codex, paternae haereditatis pars non ignobilis, obvenit a nobilissimo viro, parente suo, Theodoro de Berziau Classium Inquisitoriarum in curia Parisiensi praeside, non avita solum nobilitate, sed propria etiam laude propter eximias animi dotes, litterarumque studium singulare clarissimo. Is porro Codicem Leoninum cum aliis optimae notae habuit a Vitrico suo illustrissimo Andrea Huralto Messaeo Regibus Christianissimis Carolo IX, Henrico III et Henrico IV, a sanctioribus consiliis, viro in tractandis publicis rebus prudentiae dexteritatisque non vulgaris, quem celeberrimus Huraltus Chevernius Franciae cancellarius regii sigilli custodem etiam se vivente deligi peroptarat, quem denique gemina ad rempublicam Venetam legatio difficillimis temporibus feliciter obita clarum reddidit. Is cum ea occasione Venetiis ageret, ut erat litterarum studiosissimus, plurima selectorum librorum volumina, partim excusa, partim manuscripta diligenter conquisivit, pecunia redemit, inque Gallias exportata suae intulit bibliothecae. Ex hujus penu jam a septuaginta et quinque annis aliqua Synesii Opuscula Graeca prodiere studio Frederici Morelli Regii tunc in Academia professoris, ope ms. codicis Graeci, qui Epistolas et Tractatus aliquot continet, quo etiam usus est, mutuante eodem Morello, doctissimus Petavius in sua omnium Synesii Operum editione anni 1612, annis 1631 et 1640 repetita. Servatur modo codex iste in Oratoriana eadem Sammichaelini suburbii bibliotheca.
 
 
-[0041A] {#pl.54.0041a}
+[41A] {#pl.54.41a}
 Venetiis igitur asportatus in Gallias nostras codex Epistolarum S. Leonis, qui olim fuerat celebris illius Dominici Grimani cardinalis: ita enim codicem notatum num. 1124 propria, ut videtur, manu inscripserat: Liber DOMINICI GRIMANI CARDINALIS S. MARCI. Is fuit Antonii Venetiarum ducis filius, Sabellici, Niphi, Erasmi, Pici Mirandulae, aliorumque scriptis celebratissimus, episcopus Portuensis et patriarcha Aquileiensis, vir inculpatissimae vitae, rarae in patrem pietatis, omnium scientiarum peritissimus; qui instructissimam 8000 voluminum bibliothecam, omnijugis, ut de ea loquitur Erasmus, omnium linguarum libris refertam reliquit, quam nescio an eamdem illam esse recte crediderim bibliothecam, quam in coenobio D. Antonii Venetiarum idem Dominicus Grimanus cardinalis exstruxit, instruxitque marmoreis signis ac libris exquisitissimis publicae commoditati, sumptu maximo: quod ita testatur Joannes Dominicus Trajanus in praefatione Operum Guillelmi Alverni episcopi Parisiensis, quorum editionem Venetiis procuravit an. 1591, ope imprimis Grimanici hujus bibliothecae codicis. Ex his libris manuscriptus unus fuit, quem laudamus, quemque ut eximiae notae codicem cardinali obtulerat quidam Antonius Bellonus Utinensis Tabellio 10 , quod ejusdem epistola seu Donationis libellus codici praefixus testatur. Hunc describimus, posteris scilicet significaturum ex quo primum fonte, quem quidem noverimus, prodierint tot egregiae Leoni Magni epistolae.
 
 
-[0041C] {#pl.54.0041c}
+[41C] {#pl.54.41c}
 Reverendissimo D. D. Dominico Grimano cardinali Sancti Marci Antonius Bellonus Utinensis Tabellio S. P. D.
 Audio te Venetiis erigere bibliothecam, pulcherrimum Grimanae virtutis atque munificentiae monimentum, et maxime laetor: ipsa enim artes liberales, unde clarus honos, colentur in omne tempus. Debebunt et tibi plurimum studiosi, qui posteros omnes multorum participatione voluminum quaesiveris fieri sapientes. Nec mirum: quippe ille es, in quo sapientia cum liberalitate, liberalitas cum sapientia de principatu contendunt. Ut autem ipse quantulocumque possum munusculo tuam augeam istam bibliothecam (librorum namque vetustate, copia, delectu condecoratur) divi Leonis codicem hunc antiquitate venerabilem ad te do. Videbis, et si dignus visus fuerit, delectis inseres. Caeterum spero, si virtuti fortuna se subscribere dignata fuerit, te quemadmodum scientia et sanctitate, ita gradu et sede, quo nil sane bonis omnibus desideratius, relaturum quondam Leonem ipsum, decimo, qui sedet, si forsan majorem non licet dicere, in nihilo certe inferiorem. Vale.
 
 
-[0042A] {#pl.54.0042a}
+[42A] {#pl.54.42a}
 E regione istius epistolae habetur etiam nuncupatorium codicis ejusdem epigramma Germani Belloni, Antonii, ut promptum est credere, consanguinei. Et hoc lectori repraesento. En, Grimane, Leo, veteri qui scriptus in Albo Ad te coelesti convolat e specula. Cujus diva tibi fauste dat dextra Libellum, Felicemque novo nuntiat ore senem; Perpetuumque tibi tandem promittit honorem, Qui celer a laevo Juppiter axe tonat. Ergo cape, atque inter sacrata volumina Pallas Condet, et in propriis haec dabit esse locis. At quae hunc dextra dedit, propria te sede reponet, Et te felicem Juppiter usque dabit.
 
 
-[0042B] {#pl.54.0042b}
+[42B] {#pl.54.42b}
 Leoninus iste Grimani codex annorum fere est nongentorum, continetque centum et septem Leonis epistolas, quarum viginti et octo antehac numquam editae; quas authenticas germanasque esse et stylus, et materies, et codicis antiquitas, et quidquid optimae notae sinceritati fetus suffragari potest, manifestissime demonstrant. Earum praeterea nonnullas indubitatae fidei asserunt testes locupletissimi ex variis orbis Christiani regionibus, ex Africa, inquam, Italia, Gallia, et Anglia advocati, sedis apostolicae pontifices Vigilius papa et Pelagius II, Facundus Hermianensis episcopus, Prudentius Tricassinus episcopus, et Beda presbyter, qui fragmenta earum aliqua protulerunt suis locis notanda. Leo ipse plures earumdem indicat in aliis ejusdem materiae epistolis, ut in notis nostris observatum lector inveniet.
 
 
-[0042C] {#pl.54.0042c}
+[42C] {#pl.54.42c}
 Nec hoc solum debemus Grimanico codici, quod plurimis magnique momenti epistolis auctiora Leonis scripta reddiderit, sed etiam quod longe emendatiora quam ante essent. Nullus enim codex occurrit ex quo plures insignioresque castigationes hauserimus.
 Post epistolas habes aliarum aliquot fragmenta, ut et Commonitorii legatis ad Chalcedonense concilium proficiscentibus dati; quibus et unica adjicitur quae restat Juliani episcopi Coensis ad Leonem Augustum epistola; cujus Juliani tot ad Leonem nostrum datae ex legationis officio litterae nisi temporum injuria excidissent, et Leonis nostri epistolae, et rerum tunc in Ecclesia gestarum memoria maximam inde lucem mutuarentur.
 
 
-[0043A] {#pl.54.0043a}
+[43A] {#pl.54.43a}
 Tomum primum fere claudit Vita S. Hilarii Arelatensis episcopi scriptore S. Honorato episcopo Massiliensi illius discipulo. Haec ut Leonis Operibus subjiceretur, postulavit initum a nobis Apologiae Hilarianae conscribendae consilium; cujus occasione cum plurima ex ejus Vita decerpserimus in dissertatione quinta lectori fontem ipsum adire cupienti commodum erit eum sub oculis invenire. Nec fas fuit ejus consanguinei, magistri, et in episcopatu Arelatensi praedecessoris Honorati Vitam ab ipso Hilario conscriptam ab hujus Vita sejungere, tum propter arctum utriusque nexum, tum ut quod reliquum habemus Opusculorum Hilarii si quis cum ejus Vita et Apologia conferre voluerit, ea ad manum habeat, et quidem castigatiora antiquis exemplaribus, quae etiam rara sunt. Habes eodem loco Metrum de Genesi ad S. Leonem papam, quod sub Hilarii nomine circumfertur, et perbrevem ejusdem epistolam ad Eucherium Lugdunensem episcopum scriptam.
 
 
-[0043B] {#pl.54.0043b}
+[43B] {#pl.54.43b}
 VI. TOMUS ALTER hujus operis complectitur Appendicem seu Codicem canonum et constitutorum sedis apostolicae ex codicibus mss. Thuaneo et Oxoniensi nunc primum editum, deinde Dissertationes tum in ipsum hunc Codicem, tum in Leonem nostrum; denique notas, varias lectiones et observationes nonnullas.
 Codicem illum 11 amplissimum vetustissimumque inscripsi omnium qui huc usque editi sunt in lucem, nec contra aliquem dicturum confido. Certe si de codicibus canonum et constitutorum Romanae Ecclesiae loqui velimus, amplius aliquid audeo: nec enim vetustissimum modo et amplissimum, sed unicum dicere debueram. De Justelli prisco codice quid sentiendum, dissertatio nostra duodecima explicat. Dionysii vero Exigui uterque codex, unus canonum synodicorum, alter Epistolarum pontificiarum, numquam conditus est ad usum Ecclesiae Romanae vel episcoporum Romanorum seu mandato seu consilio; sed ille quidem instantia Stephani episcopi Salonitani, hic vero Juliani presbyteri Sanctae Anastasiae piis, ut ipse ait, studiis et sollicitudine; quos postmodum usu celeberrimo Ecclesia Romana complexa est: ita enim ex Cassiodoro (Div. Lect. cap. 3) asserunt vulgo scriptores rei canonicae; licet de solo canonum ecclesiasticorum codice precibus Stephani adornato, non de altero, id Cassiodorus asseveret. Verum sit ita de utroque; haec tamen una laus Codicis Dionysiani, quod privati hominis industria conditus, ab Ecclesia Romana meruerit adoptari, suisque deputari usibus sexto saeculo jam mediam partem elapso. At codex noster is ipse est quem sibi confecit Ecclesia Romana statim atque scripto jure et ipsa administrari coepit et Ecclesias ad suam ordinationem pertinentes regere. Enim vero ante Nicaenos Sardicensesque conditos canones sola consuetudine ecclesiastica, solis regulis partim a principibus apostolorum, partim a proximis eorum successoribus usu ipso vivaeque traditionis manu acceptis jus ecclesiasticum dictum videtur in Ecclesia Romana; post Sardicensem vero synodum, de condendo canonum codice cogitari coepit, qui ex Nicaenis Sardicensibusque canonibus sub una numerorum serie colligatis conflatus, solus per aliquod tempus rerum ecclesiasticarum regendarum legem sanxit, ac variis per succedentes aetates accessionibus auctus eam formam induit, quam nunc habes prae oculis, quaeque ducentorum beatioris illius aevi annorum disciplinam genuine repraesentat.
 
 
-[0044A] {#pl.54.0044a}
+[44A] {#pl.54.44a}
 Vel ex hoc uno intelligit quisque cujus palato sapiunt antiquitas ecclesiastica et canonica disciplina vetus, quo in pretio habendum egregium istud utriusque καμήλιον, quo melius aliquid et ecclesiasticae rei convenientius haud scio an praesente saeculo fuerit a tenebris vindicatum. Plura tamen adhuc sunt quae codicem commendent. Quid enim quod exhibet antiquam illam canonum Orientalium versionem, quae in usu fuit per plures Ecclesias Occidentales ante Dionysianam? Hanc quidem ex parte habemus in Isidoriana Collectione; sed nec hanc illam antiquam esse confidentius quis pronuntiare ausus esset, antequam id ex ejus collatione cum nostra appareret; nec sincera omnino habetur apud Isidorum, sed mendis, interpolationibus, aliisque corruptelis vitiata. Praeterea antiqua Romanae Ecclesiae disciplina ex ista versione innotescit, dum aliquos canones Orientales ab ea rejectos docet, alios mutatos suoque accommodatos usui: quod ex Dionysii versione obscurum manet, quippe qui canones ad fidem Graeci textus transtulit, non habita ratione receptae ab Ecclesia Romana disciplinae. Mitto quod antiquas primasque habet versiones opusculorum sanctorum aliquot Patrum, qui saeculi quinti initio celebres fuere, et pontificum Romanorum conciliorumque usu consecratae; quod Romanae Africanaeque disciplinae nexum notiorem facit; quod plures fidei libellos qua editos, qua non antehac editos continet; quod aliqua Africanorum decreta in editis praetermissa redintegrat; quod epistolas aliquot Romanorum pontificum aliaque monumenta egregie interpolata sinceritati suae restituit; quod non ea solum exhibet quae ad disciplinam ecclesiasticam pertinent, sed etiam quidquid fere pro fidei causa actum scriptumque est vel ab apostolica sede, vel ab aliis episcopis per illa tempora, id codex comprehendit; in quo praestat et Dionysiano et caeteris canonum constitutorumque codicibus, qui nihil de rebus fidei attingunt, si capitula de gratia et libero arbitrio Coelestini epistolae annexa excipias, quae apud Dionysium habentur et desiderantur in nostro, et Gangrenses anathematismos.
 
 
-[0044D] {#pl.54.0044d}
+[44D] {#pl.54.44d}
 Haec et alia hujusmodi, quae suis locis occurrent, praeclara quidem sunt. Duo tamen praeter illa sunt quae Ecclesiae Romanae studiosos (ecquis porro hujus studiosus non sit, si catholicus?) et antiquitatis ecclesiasticae amatores magis afficient. Unum, quod ope hujus codicis dignoscitur, quae quove tempore Orientales synodi in usum receptae fuerint in Ecclesia Romana, quo Antiocheni canones, Constantinopolitani, Africani, et si qui alii in controversiam vocantur.
 
 
-[0045A] {#pl.54.0045a}
+[45A] {#pl.54.45a}
 Alterum est, ex eodem nostro codice repelli ac funditus convelli impudentem calumniam, quam famosi illi Magdeburgenses centuriatores adversus sanctissimos pontifices Romanos Zosimum, Bonifacium et Coelestinum sceleratissime struxerunt, cum eos palam et publice traducunt velut Nicaenorum canonum adulteratores, falsatores, corruptores; quasi per immane scelus et impietatem, ac furiosam ambitionem a Zosimo papa sciente ac volente suppositi sint Sardicenses canones pro Nicaenis, cum illos sub Nicaenorum nomine Carthaginensi concilio per legatos suos obtulit in celebratissima illa Appiarii presbyteri causa: In qua nefaria decretorum Nicaenorum adulteratione pervicaciter perstiterit Bonifacius, homo ambitiosus, inquiunt, et impius, ac pertinaciter perseveraverit Coelestinus: licet Africanam synodum veriora exemplaria Nicaenorum canonum Constantinopoli et Alexandria accepisse, ac sceleratam fraudem falsatorum canonum detectam esse, probe sciret. Certa erit deinceps ex codicis inspectione non dicam modo apud catholicos, sed et apud quosvis non desperatae conscientiae homines, et scelerata hominum mente corruptorum protervia, et sinceritas candorque episcoporum Romanorum, qui quod acceptum a majoribus in suo codice legebant, bona fide protulerunt; quos eam ob rem ignorantiae accusare non possis, quin Africanos episcopos, Orientales, ac plerosque Occidentales pariter insimules, quibus vel nullatenus vel obscure admodum innotuerant Sardicenses canones ac Nicaenorum numerus, de quo ad nostram usque aetatem perseveravit eruditorium controversia.
 
 
-[0045C] {#pl.54.0045c}
+[45C] {#pl.54.45c}
 VII. Haec quidem optime, dicet aliquis, ac probata manet utilitas sinceritasque codicis: sed quamobrem Leonis Operibus annexus, ut simul prodirent? si quidem ille una cum dissertationibus sibi propriis volumini seorsim excudendo sufficere poterat.
 Non una profecto ratio id consilii persuasit. Non dicam per id temporis a me codicem inventum, cum Leoni edendo incubarem, et inde natam utrumque uno partu emittendi cogitationem; eodem codice usum esse Leonem nostrum; nonnullam lucem ex eo conciliari Leonis Operibus, ac praesertim eo loci ubi Sardicenses canones pro Nicaenis ab eo laudantur: multa ejus aetate in codicem fuisse illata, magnam partem ab eodem illi insertam; maximam Eutychis sectatorumque ejus damnata dogmata attinere, quae propria est et Leonis victoria et scriptorum ejus materies. Sed potior ratio fuit, quod Leonis Epistolae quae Operum ejus pars est insignior, sunt velut necessarium codicis supplementum; quo resecto, codex nobiliore sui parte minutus mancusque erit; quo adjecto, jam perfectus est, integramque exhibet juris canonici veteris Romani bibliothecam, ex qua ecclesiasticae administrationis leges depromptae per tot saecula fuerunt ab apostolicae sedis praesulibus.
 
 
-[0046A] {#pl.54.0046a}
+[46A] {#pl.54.46a}
 Epistolas Leonis necessarium dixi codicis supplementum, quia nihil omnino quod Leonis sit codici insertum habemus 12 : cum tamen omnium a Siricio papa usque ad Anastasium II praesulum Romanorum epistolas praecipuas complectatur, exceptis Anastasio, I, cujus nihil superest, Sixto III, qui vix duas epistolas, et Hilaro PP., qui plures scripsit. Et tamen cujus potius epistolae suum in codice locum obtinere debuerant, quam Leonis, qui et plura caeteris scripsit de disciplinae ecclesiasticae observantia, et in Pelagianis Eutychianisque damnandis (quae haereses reliquum fere codicis occupant) pars magna fuit, et in posteriori etiam praecipua? Istam omissionem non ex casu vel oblivione contigisse, multo minus ex contemptu natam quisquam dixerit. Ex industria igitur factum ab iis qui codicis capitibus 41 et 42 (quae adversus Euthychen gesta continent et a Leone videntur inserta) satius duxerunt una serie subjungere, quae adversus eosdem haereticos acta erant Simplicio, Felice et Gelasio Romanis pontificibus, quam actorum filum interrumpere prolixis Leonis nostri de multiplici materia epistolis; ex quibus si tantum aliquid delibassent codici inserendum, rem minus utilem et commodam facturi essent, quam cum plerasque ejusdem epistolas in unum corpus collectas ad calcem codicis posuere, ut ego factum suspicor.
 
 
-[0046C] {#pl.54.0046c}
+[46C] {#pl.54.46c}
 Conjecturae huic nostrae suffragatur utrumque codicis exemplar ms. Thuaneum et Oxoniense, ad quorum calcem Leonis epistolae instar supplementi descriptae sunt; ut in dissertatione duodecima diximus, et in indice integro Thuanei, quem codici praefiximus, quisque cernere potest.
 De caeteris hujus voluminis partibus vix aliquid hic habemus praefandum. Dissertationum materiem exhibet illarum index mox secuturus. Notae, observationes lectionesque variae per se clarae sunt. Plerumque codices mss. ex quibus istae manant, vel quae genuinam restituere, designavi; saepe hos omisi recensere, cum videlicet indubitatae certitudinis est emendatio et ad eam codices omnes conspirant. Earum aliquae prolixiores fortassis videbuntur et aliquatenus alienae: in hoc plurimorum eruditorumque scriptorum exemplo obsecutus sum, qui perspicuitati magis studuere quam brevitati, nefasque duxerunt non ea vel alieno loco illustrare, quae illustranda quavis occasione occurrebant.
 
 
-[0046D] {#pl.54.0046d}
+[46D] {#pl.54.46d}
 In his nonnumquam a doctissimorum virorum opinionibus recedimus, eas aliquando etiam impugnamus; non alio ducti quam veritatis aperiendae studio. Hanc dum sincere quaerimus, si ab ea quandoque aberrare contigit, quod saepe accidisse mihi merito vereor, de errore a quolibet, sive amico animo, sive inimico admoneri, id laudis ac beneficii loco referam; eumdem agnoscere ac delere, victoriae deputabo.
 
 
-[0047A] {#pl.54.0047a}
+[47A] {#pl.54.47a}
 VIII. Praefari desinam, si prius praestitero ne litterarius orbis ignoret, quorum beneficio promota et adjuta sit nostra in expurgando Leone opera, dum codicum mss. copiam fecerunt, omnemque opem benevole contulerunt. Regia librorum mss. Gaza uti libentissime permisit vir clariss. D. Carcavi hujus gazophylacii vigilantissimus praefectus. Quidquid e celeberrima Sangermanensis coenobii bibliotheca usui nobis esse potuit, qua excusum, qua manuscriptum, id omne liberalissime profudit R. P. Domnus Lucas Dacheri, cujus doctrinam et pietatem cum omnibus suspicio, cujus amicitia cum paucis glorior. Codicem Leonis manuscriptum perhumaniter communicavit ditissimae S. Victoris bibliothecae scientissimus custos D. le Tonnellier. Quantum debeam viro doctissimo Eduardo Bernardo astronomiae in Oxoniensi academia Saviliano professori, dicere non valeo. Non tantum enim codicis Romani aurum contra aestimandi apographum cura sua descriptum ad me transmisit, sed et bibliothecas Oxonienses summa diligentia ipse scrutatus est, archiva Laudina, Bodleiana, Orielensia, Baliolensia, Pembrochiana, etc., excussit, edita cum mss. codicibus contulit, varias lectiones propria descripsit manu, ea cura, eo studio, ea humanitate, cui parem vix ac ne vix quidem invenias. Nec satis fuit viro liberalissimo sua profudisse, nisi et amicorum studium ac laborem impendisset, quorum oculis Cantabrigenses bibliothecas et codices mss. lustravit, indeque excerptas misit variantes lectiones. Humanissimo D. Thomae Gale hanc me opem debere quando Bernardus significat, ingratus sim, si viri nomen hoc loco reticeam. Neque tuum, Josephe mi Quesnelle, charissime agnate, vel silentio premere queam, vel sine grati animi significatione commemorare, qui ex ditissimo illo illustrissimi Thuani penu litterario, cujus fidissimus es promus condus, et codicis Romani exemplar ms. et tot Leonis mss. codices subministrasti, non singulari in me solum, sed et in litteras amore. Clarissimum virum D. Vion d' Herouval si pro collata codicum ope laudare omisero, solus ero omnium qui vel eruendae vel illustrandae antiquitati adlaborant, qui, nec si velint, se subtrahere queant beneficentissimo ejus erga litteras litteratosque studio. Caeteros, quibus aliquid officiosae opis debemus, sua laus manet propriis locis commemoranda.
 
 
-[0048A] {#pl.54.0048a}
+[48A] {#pl.54.48a}
 Quod nec Caesaream Viennae bibliothecam 13 , nec Romanas laudo, erit qui succenseat, quasi opulentissima illa ἀρχεῖα adire neglexerim. Non profecto peperci operae, non amicis, quo ad illa litterarum adyta liceret penetrare; sed irrito conatu. Optassem in primis particeps fieri codicis Operum S. Leonis, quem a doctissimo viro Francisco Pegna cum Romanarum bibliothecarum mss. codicibus olim collatum didiceram a cl. viro Emerico Bigotio Rothomagensi eruditionis omnibus notissimae. Codex ille mortuo Francsico Pegna ad Marium S. Angeli canonicum venerat, huncque in ejus bibliotheca prae manibus habuit Bigotius, qui post Marii mortem de codice per litteras sciscitans, aliud responsum non retulit, nisi quid de illo factum esset, ignorari. Forsan quae primae huic editioni non adfuere, alteri adornandae, si quando id contingat, suppeditabuntur: quod ut ab eruditis omnibus prompto animo praestetur, pro sua eos in sanctissimum apostolicae sedis pontificem doctoremque Ecclesiae reverentia, pro suo in Ecclesiam ipsam studio enixis precibus cohortamur.
 
 
-[54] {#pl.54.54}
+[54] {#pl.54.54.2}
 Dicendum est Romae ante annum 1472, ut patebit ex dicendis in praefatione ad Sermones S. Leonis num. 22. Addenda est etiam altera ejusdem editionis repetitio Venetiis an. 1482, quae praecessit Venetam anni 1485. Hoc loco memoranda pariter est interpretatio Italica Sermonum S. Leonis ex eadem Aleriensis editione Latina; ita ut et quinque epistolae ejusdem pontificis, et ipsa Aleriensis nuncupatoria epistola Italice redditae fuerint. Hujus autem rarissimae editionis in-folio, quam apud cl. virum apostolum Zenum inspicere licuit, hic titulus est: Corsini di Bartolomeo Fiorentino. Sermoni del Beato Leone papa di lingua Latina in lingua Toscana da lui tradotti adi 21 di Maggio 1485. De Sincera Sichardi editione Basileensian. 1536, vide praefationem ad Epistolas S. Leonis num. 28. Hi libelli et duo sequentes, utpote Leoni perperam afficti, inter supposititia opera in tomum secundum rejicientur, ubi et Quesnelli argumenta ac dissertationes ad eos Leonis asserendos lucubratae confutabuntur. Confer nostram praefationem Sermonibus praemissam. Hic sermo suppletus et integer in appendice supposititiorum sermonum edetur serm. 14. Admonitio eidem praefixa legenda erit. Vide praefationem Epistolis praemissam. Hanc, quae in nostra editione est epist. 2, et sequentem ad episcopos Siculos, quae nobis quoque est epist. 17, Leoni prorsus adjudicandas in peculiaribus admonitionibus demonstrabimus. Nobis est epist. 162. Ratisponensem praestantissimam collectionem invenire nobis feliciter contigit: in qua quidem ultima Leonis epistola est illa. quae a Pelagio II indicatur; eamque esse collectionem a Vigilio papa compactam et indicatam ab eodem Pelagio ostendemus in praefatione ad Epistolas numer. 42. Hinc Quesnelli inquisitio, num haec collectio exhibeatur in Thuaneo codice, omnino superflua, et aliunde etiam inanis est. Cum enim in hoc codice continetur collectio 5 quam non Romanam sed Gallicanam tomo tertio probabimus; tum vero Leonis epistolae 32 in eadem collect. 5 primitus descriptae desinunt, non in epistola ad Leonem Augustum, sed in epistola ad Dorum; adeo ut ea solum, quae huic epistolae in Thuaneo codice subjiciuntur, additamenta sint, quae in puris ejusdem collectionis manuscriptis desunt, nec indicantur in ipsa Thuanei codicis tabula, ubi primaevae originis monumenta recensentur. De hoc praestanti viro vide Muratorium Rerum Italic. tom. XVI, pag. 23 et 68. Alias vero ejusdem Bellonis litteras scriptas anno 1515, iis anteriores, quas Quesnellus huic praefationi inseruit, hic appendimus. Ex his enim inter caetera discimus, eximium hunc Leoninum codicem antequam in ipsius Belloni et cardinalis Grimani potestatem veniret, fuisse Petri Passerini, celebris Forojuliensis patriae antiquarii, de quo idem Bellonus in epistola eodem anno data ad Jacobum Purlilianum comitem scripsit: Nihil est in universa patria librorum vetustorum, nihil antiquae sculpturae, quod non accurate viderit, adamussim collegerit, etc. Antonius Bellonus Petro Passerino Sal. Librum sanctissimi Leonis papae, dono quamvis abs te mihi quondam datum, non ut meum, sed ut tuum adhuc reverenter custodivi. Ita enim accipere servareque nolui, ut de Leone tibi liceret non minus quam de me ipso disponere. Cupio nunc ad tui imitationem Angelum Gabrielem illius munere, si concedas, afficere. Poterit enim, cum sit patricius in republica Veneta et litteraria praestantissimus, et Leonem suae dignitati restituere, et nobis prodesse plurimum. Tu vero de libro non amplius poteris, de me tamen ut semper disponere. Vale. Hanc Belloni epistolam, sicut et recitatum alterius epistolae fragmentum, nobis pro humanitate sua communicavit comes Franciscus Florius cathedralis Utinensis primicerius, qui de optimis studiis, ac de vetustis documentis rebus pluribus bene meritus est. Hunc codicem vetustum quidem et eximium esse nemo inficiari potest. At nec amplissimum esse omnium collectionum, nec Romanam collectionem exhibere, patebit ex iis quae tomo tertio de eodem codice ac de aliis incognitis collectionibus canonum et constitutionum apostolicae sedis fuse disputabuntur; ubi etiam ea confutabimus quae Paschasius Quesnellus ex eodem suo praejudicio subinde colligit. Leonis epistolas triginta duas huic collectioni fuisse insertas innuimus annot. 8. Quesnelli praejudicium unde originem duxerit, explicabimus in observationibus ad dissertationem ejusdem duodecimam, quae tomo tertio edetur. De Vindebonensis et Romanarum bibliothecarum codicibus, qui nobis usui fuerunt, in generali praefatione aliquid attigimus; sed in praefationibus peculiaribus ad Sermones et Epistolas plura. Codicem vero qui Joannis Baptistae Mari canonici S. Angeli variantes, lectiones Sermonum S. Leonis tantummodo praefert, in bibliotheca Barberina invenimus. Vide hac super re praefationem ad Sermones, num. 27.

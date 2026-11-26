@@ -1,17 +1,17 @@
 ---
-id: pl.015.921
-sigla: pl.15.concordance-of-st-ambrose-and-josephus
+id: pl.015.921.la
+work: pl.015.921
 title: "Concordance of St. Ambrose and Josephus"
-work: "Concordance of St. Ambrose and Josephus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/921.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Concordance of St. Ambrose and Josephus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: Uncertain author  
 **Series**: PL 15  
 **Columns**: 15  
-
 [15] {#pl.15.15}
 Concordantiae S. Ambrosii et Josephi
 CONCORDANTIAE S. AMBROSII ET JOEPHI DE EXCIDIO URBIS HIEROSOLYMITANAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.148.7424
-sigla: pl.148.admonition-on-bernold-of-constances-unpublished-works
+id: pl.148.7424.la
+work: pl.148.7424
 title: "Admonition on Bernold of Constance's Unpublished Works"
-work: "Admonition on Bernold of Constance's Unpublished Works"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7424.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Admonition on Bernold of Constance's Unpublished Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Monitum
 MONITUM EDITORIS GERMANIAE SACRAE. (II, 356.)

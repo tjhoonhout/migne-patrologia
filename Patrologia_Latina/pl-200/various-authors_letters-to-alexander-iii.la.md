@@ -1,17 +1,17 @@
 ---
-id: pl.200.2541
-sigla: pl.200.letters-to-alexander-iii
+id: pl.200.2541.la
+work: pl.200.2541
 title: "Letters to Alexander III"
-work: "Letters to Alexander III"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 200"
+authority-type: father
+edition: "PL 200"
 columns: "200"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2541.xml)"
 status: current
-anchors: "sigla.reference — {#pl.200.colN}"
+anchors: "migne-column — {#pl.200.colN}"
 ---
 
 # Letters to Alexander III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.200.colN}"
 **Author**: Various authors  
 **Series**: PL 200  
 **Columns**: 200  
-
 [200] {#pl.200.200}
 Epistolae ad Alexandrum III
 VARIORUM EPISTOLAE AD ALEXANDRUM III.(Epistolae quibus fons unde haurimus non praemittitur, ex Collectione epistolarum S. Thomae Cantuariensis et Gilberti Foliot huc adducuntur, quam complectitur Patrologiae tom. CXC.)
@@ -1029,5 +1028,5 @@ Is est R. ecclesiae nostrae ab adolescentia sua monachus, et apud nos ad omnes p
 Pietatis itaque vestrae pedibus provoluti supplicamus attentius, et tota nobiscum supplicat Ecclesia Anglicana, quatinus provisum a Deo nobis pastorem data plenitudine potestatis, prout sanctitas vestra melius viderit expedire, auctoritate apostolica adversus eos qui ruinas ecclesiarum perpetuare machinantur, roborare dignetur, ut praedecessorum suorum apostolico munimine fretus secundum quod ei Deus inspiraverit, vestigia valeat imitari. Supplicamus, inquam, nos, Ecclesia supplicat, supplicant et patroni ecclesiae nostrae gloriosi martyres et confessores, et consona voce omnium sanctus Thomas iterat et multiplicat preces. Donec sacratissimum cor vestrum verbum bonum, verbum consolatorium nobis eructet, squalida lugebit sponsa Christi, nec est qui eam consolari valeat, donec antistitem suum recipiat in plenitudine potestatis. Quia pedes vestros nequimus, ut volumus, lacrymis rigabimus genas nostras, nec erit eis requies quoadusque eas Deo miserante abstergat dextera clementiae vestrae.
 
 
-[200] {#pl.200.200}
+[200] {#pl.200.200.2}
 Verba uncis inclusa videntur omittenda. De his Populicanis Chronicon Antiss. loquitur ad an. 1198. Adriano vel Anastasio vel Alexandro qui successive post annum 1153 sedem apostolicam obtinuerunt. Alexandro tamen credimus ese directum. Robertus, filius Roberti de Melento, de quo Willelmus Gemmeticensis libro octavo Historiae Normannorum, cap. 41. Postea Remensis archiepiscopi. Vide Patrol. t. CCIX.

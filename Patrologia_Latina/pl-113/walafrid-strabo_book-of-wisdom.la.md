@@ -1,17 +1,17 @@
 ---
-id: pl.113.8828
-sigla: pl.113.book-of-wisdom
+id: pl.113.8828.la
+work: pl.113.8828
 title: "Book of Wisdom"
-work: "Book of Wisdom"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113–1184B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8828.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Book of Wisdom
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 113  
 **Columns**: 113–1184B  
-
 [113] {#pl.113.113}
 Liber Sapientiae
 LIBER SAPIENTIAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.045.7746
-sigla: pl.45.on-grace-and-free-will
+id: pl.045.7746.la
+work: pl.045.7746
 title: "On Grace and Free Will"
-work: "On Grace and Free Will"
 creator: "Prosper of Aquitaine"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7746.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # On Grace and Free Will
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Prosper of Aquitaine  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 De gratia et libero arbitrio
 PROSPERI AQUITANI AD RUFINUM EPISTOLA DE GRATIA ET LIBERO ARBITRIO.
@@ -136,5 +135,5 @@ EPILOGUS.
 20. Unde quia perspicit Sanctitas tua (si tamen sermonis mei non obsistit obscuritas), frustra quosdam de nobis conqueri, et omnes illas ineptas criminationes, ad exasperandos avertendosque animos eorum quibus aliud volunt persuadere, contexi; confido ego in virtute misericordiae Dei, quoniam haec contradictio, sicut in aliis mundi partibus, ita et in his regionibus conquiescet: ut praedicatio summi hoc tempore in Ecclesia viri, etiam ab his a quibus ad praesens repellitur 21 , adjuvetur. Tu autem, dilectissime et venerandissime mihi frater, si vere de his quaestionibus instrui desideras, sicut desiderare te convenit; ipsis beati Augustini disputationibus cognoscendis impende curam, ut in confitenda Dei gratia defaecatissimam ac saluberrimam evangelicae apostolicaeque doctrinae intelligentiam consequaris Gratia Dei, et pax Domini nostri Jesu Christi custodiat te in omni tempore, et per viam veritatis dirigat in vitam aeternam.
 
 
-[45] {#pl.45.45}
+[45] {#pl.45.45.2}
 Scripta vivente Augustino, circiter annum Christi 429. Epistola per nos recognita est ad antiquissimum exemplar Remensis abbatiae sancti Remigii, quod hoc loco praeterit, fratri: sed sub finem tamen cum editis consentiens habet, venerantissime mihi frater. Sic Remigianus Ms. Editi autem, quomodo. Editi, per creaturam, per contemplationem. Editi, ostendat. --Juxta Morel, ostentet. Vide Element. Critic., pag. 102. [M.] Remigianus Ms.: Copiosa et pulchra in multis voluminum disputatione destruxit. Collationes Patrum intelligit, a Joanne Cassiano presbytero editas anno fere quadringentesimo vigesimo sexto. Earum scilicet ille classem secundam, quae ab undecima Collatione incipit, Honorato et Eucherio inscripsit nondum episcopis; quandoquidem eos in praefatione fratres appellat: ipse autem Honoratus Arelatensem episcopatum dicto anno quadringentesimo vigesimo sexto obtinuit. Definitionibus porro tertiae decimae Collationis Augustino contrariis Prosper voce ac sermone primum, deinde vero post Augustini obitum scripto volumine, quod « Contra Collatorem » vocant, resistendum existimavit Vide supra, synodum Arausicanam. In codice Ms. deest, juste. Editi, introductus ad dilectionem in Deum. Forte, justitiam. Editi, Icomis. Remigianus codex, et quidem sine testimonio; omisso, non. Editi, corda eorum. In editis deerat, natura humana. Forte, retardati atque aversi Evangelii Ex vetere Ms. addidimus, aliter velle. Editi, intenti viri iujuriae jactitant. Emendantur ad veterem codicem, nisi quod, jacitantur, habet pro, jactitantur. Vide Aug., lib. 2 contra Duas Epistolas Pelagianorum, capp. 6 et 7; ac lib. 4 contra Julianum, cap. 8. Sic Ms. Editi autem, sperando. Sic Ms. Editi, revellitur.

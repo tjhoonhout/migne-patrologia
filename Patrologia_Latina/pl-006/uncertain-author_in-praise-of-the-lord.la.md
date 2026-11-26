@@ -1,30 +1,29 @@
 ---
-id: pl.006.993
-sigla: pl.6.in-praise-of-the-lord
+id: pl.006.993.la
+work: pl.006.993
 title: "In Praise of the Lord"
-work: "In Praise of the Lord"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
-columns: "6–0045D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 6"
+columns: "6–45D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/993.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # In Praise of the Lord
 
 **Author**: Uncertain author  
 **Series**: PL 6  
-**Columns**: 6–0045D  
-
+**Columns**: 6–45D  
 [6] {#pl.6.6}
 De laudibus Domini
 ANONYMI CARMEN DE LAUDIBUS DOMINI.
 Quis queritur sera virtutis dote juvari? Quis promissa Dei lento procedere passu? Quis fine humano metitur judicis urnam Perpetui, tardumque putat quod saecula debent Accelerare diem, meritis qui praemia reddat? Nobilis ingenti testatur gloria facto. Nam qua stagnanti praelabitur agmine ripas Tardus Arar, pigrumque diu vix explicat amnem, Qua fratrum Rheno progignitur Hedua pubes. Conjugium memini 1 summa pietate fideque: Lex divina tamen meritum cumulabat amoris. Et votum ambobus, socium praecedere morte, Moerorique pio curam mandare sepulcri: Sed prior uxorem decreti pagina legit. Tunc vir sollicitus largo jubet ore cavari, Post mortem fiunt quae membris hospita saxa: Suscipies veniens, aeternaque foedera junges; Ut quos viventes tenuisset lectulus idem, Post praecepta Dei, bustum commune levaret. Sensit vota sui conjux praesaga mariti, Magnaque temporibus tribuit miracula castis. Nam cum defunctis jungantur brachia membris, Et repetita manus constringat vincula trunco, Ne quibus humanae complentur munera vitae, Accidat informis fluitatio dissociatis. Immensum dictu, quo tempore vita peracta est, Jungendus sociae prospecta sede maritus. Postquam morte viri reserata est janua leti, Horrendumque larem jam lux ingrata retexit: Depraensa est laevam protendens femina palmam, Invitans socium gestu viventis amoris. Quis dedit affectum tumulo? quis vincula solvit? Unde sepulta videt venturae conjugis umbram? Tu facis haec, tu Christe Deus, tua signa moventur, Paulatimque doces sopita resurgere membra: Tu quem venturum sancti cecinere prophetae, Incorrupta Dei soboles, rectorque regentis, Quo sine nil magnum genitor deliberat ingens. Cujus ad imperium certis mare constitit oris, Nec licet immenso terris excurrere ponto, Planaque montanos includunt littora fluctus: Qui vario stabilem dotasti munere terram In nostros usus, largus pietate paterna. Te vade, mortales committunt semina sulcis, Et novus arenti procedit cespite partus. Tu manare jubes secundo nectare vites: Tu gratos epulis hominum, medicosque saluti Arboribus succos: tu trudis dulcia mella. Tu servire jubes homini genus omne animantum, Insuper et gravibus lucos curvescere pomis, Atque novos reditus nullo de semine nasci. Tu varios amnes nostro prodesse labori, Et renovare sacris benedictum fontibus aevum. Te duce velivolis patuerunt aequora rostris, Divisosque fretis lustravit navita portus. Tu postquam certis sunt acta elementa figuris, Ne torpere rudi coelestis machina vultu Inciperet, vario signasti munere mundum: Et quidquid coelo radiat, tua dextera finxit. His aulam Domini placuit contexere signis. Jam freta ne nullis agerentur inhospita terris, Assiduumque alacer numeraret navita portum: Crebra satis tumido defigitur insula ponto; Nec tamen insano metuit circumdata fluctu, Exiguoque fretis innitens orbe resistit, Te duce confidens; cujus venerabile pactum Nexum lege pari summumque imumque peraequat, Nec sinit impositos quoquam transcendere fines. Ac ne plana nimis tellus vel nuda jaceret, Vitibus aptandos jussisti assurgere colles Grandibus, et largos umbracula texere lucos. Tum ne vastus agat silvis torpentibus horror, Innumeros fetus proceris tu saltibus addis: Incola ne nemori, neu desit praeda petenti. Tum volucres multas, tum mille examina vocum Mortali harmonia lucis resonare canoris: Sic annum placuit variis intexere formis, Et vice jucunda mortalibus addere fructum: Neu semper prolixa dies nimis ureret orbem, Neu brevis invisum raperet nascentibus ignem. Ac ne perpetuo quateret labor omnia nisu, Dat requiem fessis hominum nox roscida curis: Utque humana salus securum duceret aevum, Sponte salutares de cespite surgitis herbae. Has Pater ipse serit nutu, non vomere dives. Non ego ferrato tegerer si viscera muro, Ferrea vox linguaeque forent mihi mille canenti, Munera cuncta queam vestrae pietatis obire. Sed Pater ille tuus secreta in sede locatus, Nec cuiquam visu facilis, cunctisque tremendus Te misit Dominum terris vitaeque magistrum. Et quisquis natum justo veneratur honore, Ambobus sua vota dicat vitamque perennem. Tu casti rectique tenax, et flectere leges Post crimen facilis, si quem vecordia praeceps Depulit a vobis praescripto limite vitae. Te genitor nostra, paterentur ut ora tueri, Induit humana facie membrisque caducis. Quis tentaret enim fragiles attollere visus, Si talem trepidis voluisset sistere terris, Qualis es, ingenti cum torques fulmina dextra, Praesentemque jubes directa pavescere poenam: Vel cum placatus, campis sitientibus imbres Dividis, et dubias sulcis producis aristas? Ne tamen insignem res nulla ostenderet ortum, Virgine conciperis: non sufficit esse pudicam, Nec quae nupta queat Domino conjungere fratrem, Ne procul ex utero contagio turpis abesset. Mox ubi processu felix maturuit aetas, Indociles animos monitis servare paternis Aggrederis, rectamque viam labentibus offers. Atque ut missa Deo penitus praecepta paterent, Imperium tu morti adimis, morboque soluto Desperata jubes apprendere munia vitae, Restituisque diem caecis: et ne quid inausum Restaret penitus, quod perfidus error obiret, Indicis sensum tumulis, et condita pridem Membra jubes iterum superas consurgere in auras, Agnoscuntque suum dilecta cadavera nomen. At postquam legem sectator idoneus hausit, Ut se mortali coelestis spiritus aula Exueret, legi intentum quo cuncta doceres Pro summo toleranda Deo, recteque perennem Contemptu mortis sibi quemque assumere vitam: Sic completa ferens genitoris jussa, redisti Ad summi secreta poli, qua lucidus aether Pigra vetat proprio succendere nubila coelo. Atque ut certa foret pereuntis copia turbae, Quae praecepta Dei miserandis auribus arcet, Nec nova defunctos jampridem jura tenerent: Carceris inferni feralia, libera nobis, Innumeramque jubes tenebris emergere plebem, His tantum clausis, quos impia vita notarit: Et loca poenarum venturis dividis umbris, Quae tibi non credant, vel quae se credere fingant. Sancte Deus, summique Dei venerabile pignus, Ad cujus nomen violenta morte fugatae, Pectoribus propriis alienaque pectora nactae, Exclamant, pallentque animae, jussaeque recedunt, Sicut multa prius de te miracula produnt, Cum terram coelumque inter suspensa tenentur, Obstricto per te quia nil permittitur hosti. At nunc tu Dominum meritis, pietate parentem, Imperio facilem, vivendi lege magistrum, Edictisque parem quae lex tibi condita sancit: Victorem laetumque pares mihi Constantinum: Hoc melius fetu, terris nihil ante dedisti, Nec dabis: exaequent utinam sua pignora patrem!
 
 
-[0045D] {#pl.6.0045d}
+[45D] {#pl.6.45d}
 Celebrat auctor conjugium S. Rheticii, qui deinceps ad episcopatum Augustodunensem fuit evectus. Qua de re Gregorius Turonensis lib. de Glor. Confessor., cap. 72.

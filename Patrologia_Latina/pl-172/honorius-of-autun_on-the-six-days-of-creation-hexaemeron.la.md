@@ -1,17 +1,17 @@
 ---
-id: pl.172.5835
-sigla: pl.172.on-the-six-days-of-creation-hexaemeron
+id: pl.172.5835.la
+work: pl.172.5835
 title: "On the Six Days of Creation (Hexaemeron)"
-work: "On the Six Days of Creation (Hexaemeron)"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5835.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # On the Six Days of Creation (Hexaemeron)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Hexaemeron
 HEXAEMERON.(Ex codice ms. inclytae Carthusiae Gemnicensis in Austria eruit venerabilis D. P. Leopoldus Wydemann ejusdem loci presbyter et bibliothecarius, edidit R. P. Bernardus Pezius Thesauri Anecdot. novissimi tom. II, parte I, pag. 69.)
@@ -28,7 +27,7 @@ HEXAEMERON.(Ex codice ms. inclytae Carthusiae Gemnicensis in Austria eruit vener
 PRAEFATIO.
 
 
-[0253A] {#pl.172.0253a}
+[253A] {#pl.172.253a}
 Quadraginta et sex annis aedificatum est templum hoc. Maria duodecim annorum fuit, cum Christum genuit: Christus autem triginta et quatuor annorum in passione solutus occubuit. Duodecim autem et triginta et quatuor, quadraginta sex fiunt, quibus annis templum corporis Christi aedificabatur, quod a Judaeis solvebatur. In nomine quoque Adae quadraginta et sex inveniuntur: nam apud Graecos A unum significat, D quatuor, A iterum unum quod sex fiunt: M vero quadraginta significat. Quadraginta ergo et sex annis templum aedificatur, dum Christus ab Adam generatur.
 
 ### CAPUT PRIMUM. De neocosmo.
@@ -36,136 +35,136 @@ CAPUT PRIMUM. De neocosmo.
 Quia multi multa de primis sex diebus disseruerunt, et diversa sentientes, obscuriora simplicibus reddiderunt; postulat coetus vester litteris promendum, quid potissimum de his sit sentiendum. Majorum itaque sequens auctoritatem, pando vobis hujus textus obscuritatem. Cui vero hoc placeat, elucidario nostro in capite praefigat Hexaemeron.
 
 
-[0253B] {#pl.172.0253b}
+[253B] {#pl.172.253b}
 primis quaeritur, cur Moyses de lapsu hominis scripserit, casum vero angeli reticuerit? sed sciendum est, auctores librorum praecipue concordiam in scriptis suis attendere, quo possit intentio cum materia uniformiter concurrere. Intentio quippe Moysis est restaurationem humani generis per Christum figuraliter narrare, quam intentionem omnimode satagit suae materiae adaptare. Cum in principio, id est in Christo, omnia asserit creata, et postmodum cuncta in eo astruit reparata. In toto quoque textu suae narrationis nihil aliud ponitur, nisi quod Christo vel Ecclesiae figuraliter congruit. Unde etiam narrationem suam usque ad liberationem populi de Pharaone et principium Jesu perducit: Qui populum in terram repromissionis introducit, significans videlicet verum Jesum, qui populum credentium de diabolo eripuit: cui Pater principatum super coelestia et terrestria tribuit, et in novissimo tempore Ecclesiam in terram viventium introducturus erit. Igitur, quia Dei Filius, per quem omnia, hominem misericorditer de interitu redemit; angelum vero in reatu juste deseruit, Moyses redempti lapsum describit; deserti autem casum silentio premit.
 
 
-[0254A] {#pl.172.0254a}
+[254A] {#pl.172.254a}
 Materia autem sua est hic sensibilis mundus, in quem homo post lapsum est pulsus; et adventus Dei unigeniti in hunc mundum, mundi fabricatoris et humani generis liberatoris: quem variis et mysticis sententiis praesignat, et ipsis rebus praefigurat: dum populum de Aegypto per paschalem agnum liberat, et ad amissam patriam revocat; atque universum Ecclesiae statum per mirabile tabernaculum praenotat: cunctaque ejus sacramenta per legalia sacrificia praenuntiat. Unde et Novum Testamentum sic Veteri continuatur; ut quidquid Vetus proponit, Novum solvere videatur. Ob quam rem etiam utrumque a principio incipitur, cum illud, in principio creavit Deus coelum et terram, istud, in principio erat Verbum, inchoatur. Joannis quippe Evangelium in canone primum ponitur. Et notandum, quod Moyses propheta Filium principium, et in eo omnia creata commemorat: Joannes autem apostolus Patrem principium, et Filium in eo semper, ei coaequalem mansisse, et omnia per ipsum facta praedicat. Quia nimirum unam utriusque substantiam concorditer nobis denuntiant. Dicitur itaque (Gen. I) : In principio creavit Deus coelum et terram, hoc est, Deus Pater creavit in Filio simul coelestia, et terrestria, visibilia et invisibilia. Et Spiritus Domini ferebatur super aquas, vel aquas fovebat, id est cuncta de aquis procreanda animabat. Et nota Trinitatem. Deo Patri ascribitur mundi creatio, Filio rerum dispositio, Spiritui sancto omnium vivificatio, vel ornatio. Simpliciter autem sic ad litteram exponitur. In principio creavit Deus coelum et terram, hoc est, in momento fecit Deus omnia corporalia et incorporalia. Coeli etenim appellatione, incorporea, ut sunt angeli, intelliguntur, et cuncta spiritualia quae a nobis non conspiciuntur. Terrae autem vocabulo corporea, ut hoc coelum et terra, innuuntur, et cuncta quae a nobis cernuntur. Aliter: In principio, id est in primis, fecit Deus coelum et terram, deinde caetera. Terra autem erat inanis, scilicet a fructibus, et vacua, videlicet ab animalibus. Hoc ideo de coelo non scribitur, quia superius coelum, quod coelum coeli dicitur, mox creatum plenum suis laudatoribus, id est angelis reperitur. Ipsi enim astra matutina exstiterunt, quae in creatione mundi Deum laudaverunt; et pro mirabili opere Dei, quod subito ex nihilo processisse viderunt, omnes filii Dei magna voce jubilaverunt. Astra vero vespertina ad laudem Conditoris processerunt, dum homines electi postmodum creati sunt: qui in morte, ut sidera, occubuerunt, et ad hoc in exortu aeterni diei ad congaudendum per resurrectionem effulgebunt.
 
 
-[0255A] {#pl.172.0255a}
+[255A] {#pl.172.255a}
 Et tenebrae erant super faciem abyssi, hoc est, terra erat abysso immersa, id est profunditate aquarum operta: quae aqua erat tenebrosa, quia adhuc nulla luce illustrata. Nulla autem creatura erat, quae tenebrae appellaretur, cum tenebrae nihil aliud, quam absentia lucis comprobentur. Sed haec tetra rerum imago chaos vel informis materia cognominatur. Porro forma elementorum tunc temporis erat talis: Terra ipsis, quibus nunc, terminis erat circumscripta, sed tota aquis operta: et ejus species talis, qualis adhuc sub profundo maris. Porro ignis in lapidibus et ferro latebat; aer vero et terrae et aquae mistus inhaerebat. Aqua autem universam superficiem terrae contegebat, et totum spatium usque ad coelum replebat; seque aquis superioribus, quae adhuc super coelos sunt conjungebat. Non autem crassitudine uti nunc spissabatur sed in modum nebulae tenuis diffundebatur
 
 ### CAPUT II.
 
 
-[0255C] {#pl.172.0255c}
+[255C] {#pl.172.255c}
 CAPUT II.
 Et dixit Deus: Fiat lux. Cum de Deo, dixit, scribitur, nostro more dicitur, et efficacia jubentis exprimitur. Dei autem dicere nihil est aliud, quam per verbum suum omnia condere. Per hoc verbum hanc corporalem lucem de elemento ignis protulit, et eam huic mundo intulit. Quae lux tunc talem claritatem, qualem nunc ante solis exortum, exhibuit: et tenues tunc aquas, ut nunc aerem, illustravit. Per duodecim autem horas super terram, ut nunc sol mansit: per duodecim vero, inferiora orbis illuminavit.
 
 
-[0255D] {#pl.172.0255d}
+[255D] {#pl.172.255d}
 Et vidit Deus lucem, quod esset bona. Hoc est, rationali creaturae intelligere dedit: quam bona sint cuncta, quae per lucem cernit. Et divisit lucem ac tenebras: scilicet ut lux duodecim horas super terram, et duodecim sub terra splendesceret: tenebrae quoque a luce fugatae duodecim horas sub terra totidemque super terram delitescerent. Zona quoque, quae in medio orbe, igne candet, per eum aequinoctio gaudet.
 Appellavitque lucem diem, et tenebras noctem: id est appellare fecit. Sicut nos dicimus, domum fecit cum quis facere jusserit. Factumque est vespere et mane, dies unus. Vespere est finis diei; mane autem finis noctis: quae duo juncta, viginti quatuor horae fiunt, et unum diem conficiunt. Ideo autem non primus, sed unus dies dicitur, quia idem semper repetitur; ut scribitur: Ordinatione tua perseverat dies (Psal. CXVIII, 91) . Illo primo triduo nox prorsus tenebrosa manebat; quia eam nec luna, nec sidera illuminabant. Notandum autem, quod dies a luce inchoatur et in luce terminatur: quia omnia opera Dei a Christo, qui est lux vera, inchoantur, et in eodem cuncta consummantur.
 
 
-[0256A] {#pl.172.0256a}
+[256A] {#pl.172.256a}
 Dixitque Deus: Fiat firmamentum in medio aquarum. Hoc est: firmamentum, quod in medio aquarum locatur, atque coelum appellatur, de ipsis aquis in modum crystalli induratum affirmatur: quod ideo apud Josephum crystallinum coelum nominatur. Aquae autem, quae super hoc coelum remanserunt, formam prioris aquae in raritate retinuerunt. Quae autem inferius spatium occupaverunt, in densitatem, quam hodie habent, collectae sunt. Unde sequitur: Congregentur aquae, quae sub coelo sunt, in locum unum, et appareat arida. Jussu quippe Dei aquae, quae prius instar nebulae rarae diffundebantur, in unum locum spissando subito colligebantur. Qui locus oceanus appellatur, et terra prius limosa arescens, apta germinibus reddebatur. Postquam autem media spatia inter coelum et terram vacua apparuerunt, ignis et aer, quae prius sub aquis pressa in terris latuerunt, congrua sibi loca libere occupaverunt. Et ignis quidem altiora, aer vero inferiora mundi naturaliter repleverunt, et tunc luce nuper creata clarius cuncta illustrari meruerunt. Sciendum autem quod omnes fontes vel flumina de oceano fluunt, et in eumdem etiam refluunt. Amaritudinem vero naturalem in terra deponunt, per quam occultis meatitibus currunt. Similiter autem aqua a tractu spiraminis ventorum in nubes tollitur, et iterum ad terram per pluviam deponitur. Flumina autem, quae hodie regiones dirimunt, maxima ex parte in diluvio eruperunt. Quaeritur, cum flumina omnia mare intrent, cur mare non redundet? Sed traditur, quod sol naturali attractu totum in die ebibat, quod tota nocte de dulcibus aquis mari influit, iterumque per pluvias ad terras descendit.
 
 
-[0256C] {#pl.172.0256c}
+[256C] {#pl.172.256c}
 Et vocavit Deus aridam terram, congregationesque aquarum appellavit maria: hoc est, sic appellari fecit, sicut jam dictum est.
 
 
-[0256D] {#pl.172.0256d}
+[256D] {#pl.172.256d}
 Et vidit Deus, quod esset bonum: hoc est, menti rationalis creaturae indidit, quam bona sunt cuncta, quae Deus condidit. Et ait: Germinet terra herbam viridem et lignum pomiferum. Mox ut aqua a terris recessit, confestim terra jussu Dei cunctas species herbarum et arborum, insuper et fructus earum jam maturos protulit. Notandum autem, quod hoc verno tempore contigit: et ideo eodem tempore hoc idem annus observare consuevit.
 Dixit autem Deus: Fiant luminaria magna in firmamento coeli: hoc est, infra firmamentum coeli. Sol quippe in medio mundo locatus, luna autem in hoc aere constituta; planetae quoque suis circulis affixi traduntur: sidera solummodo firmamento impressa feruntur. Notandum autem, quod cuncta ternis, et ternis diebus in creatione absolvuntur; quia videlicet omnia per Trinitatem perficiuntur. Tribus enim diebus elementa, et tribus quae infra ea sunt, sunt perfecta. In principio namque coelum et terra, ad materiam ex nihilo creantur, ignis et aer in terra aquis operiebantur. Deinde prima die lux ab igne serenatur, secunda coelum ex aqua instar crystalli solidatur; tertia terra fundatur et aqua ab ea segregatur, ipsaque terra floribus et nemoribus condecoratur. Quarta coelum et aer superior sole, luna et stellis ex igne productis, illustratur. Quinta aer inferior, avibus, aqua piscibus fecundatur. Sexta terra animalibus ex ipsa procreatis onustatur. Primi autem tres dies, qui ante solis exortum transierunt, aequinoctiali lege, id est aequali diei ac noctis spatio, praeterierunt. Sed et quartus, qui lampas solis et lunae protulit, aequinoctio insignis fuit. Quaeritur quid de luce nuper creata actum sit, quae post jubar solis effulsit? Fertur quod, sicut raritas aquarum in spissitudinem oceani prius est redacta, ita tenuitas lucis in corpolentiam solis sit compacta, et in globos lunae ac stellarum sit densata, ejusque clara gloria his praeclaris gemmis sit amplius adornata.
 
 ### CAPUT III.
 
 
-[0257B] {#pl.172.0257b}
+[257B] {#pl.172.257b}
 CAPUT III.
 Et fecit duo luminaria magna: majus ut praeesset diei, et minus ut praeesset nocti. Magna luminaria ideo dicuntur, quia nobis magna videntur. Caeterum luna minima stellarum fertur; septentrionales autem stellae majores sole scribuntur. Quaeritur quidnam obscuri in corpore lunae conspiciatur? Sed dicitur lunae globus ex igne et aqua esse formatus. Quia si totus esset igneus, terra ejus vicinitate exusta torreretur; nunc autem ejus calor aquae elemento temperatur, et inde obscurum illud in ea videatur. Hincque fit, quod luna propria luce careat, nec, nisi a sole illustrata, resplendeat, et ab ea etiam ros nocturnus perfluat, et super terram luceat. Aliquando quidem super terram lucent; aliquando oppositis nubibus non lucent; semper autem illa loca splendore replent, quo fixa manent.
 
 
-[0257C] {#pl.172.0257c}
+[257C] {#pl.172.257c}
 Et sint in signa et tempora: In signa sunt, quia pascha nobis certo tempore celebrandum, aliquando quoque tempestatem vel serenitatem, aliquando etiam aliquid futuri ostendunt. In signa sunt quoque navigantibus et in arenosis regionibus iter agentibus. In tempora vero sunt aequinoctia; et solstitia certa dimensione veris, aestatis, autumni, et hiemis proferunt. In dies sunt, quia nunc longiores, nunc breviores suo ortu vel occasu efficiunt. In annos sunt, quia luna suum annum communem trecentis quinquaginta quatuor diebus peragit; sol vero trecentis sexaginta quinque diebus suum annum percurrit; stella Martis duobus annis, Jovis duodecim, Saturni triginta annis suum cursum perficit.
 
 
-[0257D] {#pl.172.0257d}
+[257D] {#pl.172.257d}
 Dixitque Deus: Producant aquae reptilia et volatilia. Hic Scriptura aperit, cur Spiritus Dei aquas foverit; quia nimirum primum de hoc elemento voluit animantia producere, et cuncta hujus admistione fecundare. Genera erga piscium et reptilium in aquis natare permisit, volucrum vero in aere volare jussit. Aeris etenim natura nihil aliud, quam aqua esse fertur, et haec cunctis animantibus vitalem flatum dare perhibetur. Atque idcirco tempestates in aere, uti in mari. procreari traditur. Aqua quippe in nubes condensatur, et iterum ventis in pluviam dissipatur. Ex ipsarum quoque nubium collisione tonitrua concrepant, et ex ignis excussione fulgura coruscant. Ex procellis autem venti procreantur, ipsorumque in imbres, in grandinem formantur, ex frigoris vero inclementia pluvia in nivem commutatur. Haec autem turbulentia in aere tantum versatur. Caeterum spatia inter coelum et aerem perpetua luce et tranquillitate plena creduntur. Aer quoque iste nocte tantum obscuratur, quae ab umbra terrae generatur. Superior vero aether jugi die laetatur. Quod autem in nocte stellae videntur cadere, stellae non sunt, sed igniculi ab aethere flatu ventorum in aera tracti.
 
 
-[0258B] {#pl.172.0258b}
+[258B] {#pl.172.258b}
 Dixitque Deus: Producat terra jumenta, et reptilia, et bestias terrae. Notandum, quod de aquis duo genera producuntur, scilicet natantia et volantia: de terra autem tria formantur videlicet gradientia, reptantia, serpentia.
 Igitur omnibus creatis ad usum hominis necessariis, ipse etiam de terra educitur, qui caeteris omnibus ut dominus praeficitur. Qui etiam ad imaginem et similitudinem Dei creatus memoratur, ut coeleste animal intelligatur: dum ratione et intellectu a caeteris animantibus sequestratur. Et quia ei Dominus quandoque couniri disposuit, ei participium cum omni creatura tribuit: Scilicet discernere cum angelis, sentire cum animantibus, crescere cum herbis et arboribus, esse cum lapidibus. Corpus ejus de quatuor elementis compegit, animam scientia replevit, et omni corporali creaturae praefecit. Traditur etiam, quod quasi triginta annorum fuerit, quando creatus sit, atque sapientiam Salomonis, Samsonis fortitudinem, Absalonis pulchritudinem habuerit.
 
 
-[0258C] {#pl.172.0258c}
+[258C] {#pl.172.258c}
 Dixitque Deus: Ecce dedi vobis potestatem super universa. Ante peccatum homo omnia subjecta habuit; post peccatum vero ipse omnibus subjacuit. Ante reatum hominis terra nil noxium, nullam herbam venenatam, nullam arborem sterilem protulit: quae postmodum in poenam hominis venenum herbis intulit, fructus arboribus abstulit. Aves quoque non raptu alitum vivebant, nec ferae bestiolas ad esum lacerabant, sed omnia communiter de herbis terrae alimenta sumebant. Unde sequitur.
 
 
-[0258D] {#pl.172.0258d}
+[258D] {#pl.172.258d}
 Et erunt tam vobis, quam illis in escam. Postea vero non solum aves avibus, vel ferae bestiis insidias ponunt; sed etiam ipsi homini domestica animalia violenter rapiunt. Et vidit Deus cuncta, quae fecit, et erant valde bona. Cuncta, quae fecit Deus per se considerata, sunt bona singula, in universitate autem numerata sunt valde bona: quia licet unum alteri contrarium videatur, unumquodque tamen necessarium comprobatur. Hinc quaeritur, cum diabolus inter bonas Dei creaturas sit creatus, qualiter dicatur bonus, cum ultra quam dici potest, sit malus? Similiter quaeritur de serpentibus vel aliis animantibus, quae sunt nociva et ideo putantur esse mala. Sed sciendum est, quod diabolus a Deo quidem bonus sit creatus, a se ipso autem in malum commutatus. Qui tamen aliquo modo dicitur bonus, quia in Dei republica comprobatur necessarius; dum adversarios Dei juste punit, velut tortor crudelissimus. Serpentes vero vel caetera animalia his similia comprobantur bona; quod justa ab hominibus exigant supplicia, vel ad diversas medicinas sunt utilia.
 
 
-[0259A] {#pl.172.0259a}
+[259A] {#pl.172.259a}
 Et requievit Deus die septimo, et sanctificavit illum (Gen. II) . Septimum diem Deus Pater antiquo populo celebrandum instituit: octavum vero, qui et primus est, Deus Filius novo populo observabilem fecit. Uterque autem maximo sacramento gravidus existit. Sicut enim septimo die Deus opera hujus mundi consummasse scribitur, ita hic mundus per septem millia annorum extendi dicitur. Et sicut septima die Deus ab opere suo requievisse legitur, ita justorum corpora in sepulcris, animae vero illorum in gaudio post laborem requiescere creduntur. Per diem etiam septimum dies judicii designatur, in qua omne opus Ecclesiae consummabitur, eique requies aeterna recompensabitur. Per diem vero Dominicam, quae et prima et octava notatur, aeternitas praefiguratur: quando finito labore post septem millia annorum octavum secundum inchoatur; in quo una dies melior super millia speratur, quae per solum Filium omnibus credentibus datur. Ergo per requiem septimi diei requies animarum in septem donis Spiritus sancti innuitur, per requiem octavi diei requies aeterna in octo beatitudinibus exprimitur.
 
 
-[0259C] {#pl.172.0259c}
+[259C] {#pl.172.259c}
 Sex quoque dies primi designant sex aetates mundi. Prima die lux creatur, et prima aetate homo in paradiso ad perfruendam aeternam lucem collocatur. Haec dies vespera clauditur, quando humanum genus in diluvio mergitur. Secunda die firmamentum intra aquas solidatur, et secunda aetate humanum genus in Arca ab undis conservatur. Haec dies vespera finitur, dum Pentapolis cum omnibus incolis suis incendio consumitur. Tertia die terra ab aquis separatur, et tertia aetate fidelis populus ab infidelibus segregatur: dum Abraham et sua posteritas circumcisione, deinde filii Israel lege a gentibus sequestrantur. Haec dies vespera terminatur, dum idem populus a gentibus undique vastatur. Quarta dies sole et luna illustratur, et quarta aetas regno David et templo Salomonis decoratur. Haec dies vespera concluditur, dum destructo templo populus in Babylonem captivus ducitur. Quinta die aves de aquis producuntur, pisces inibi relinquuntur; et quinta aetate multi de captivitate relaxantur, plurimi in ea retentantur. Haec dies per vesperam desiit, dum Judaea gentili regi subdi promeruit. Sexta die homo de munda terra formatur, et sexta aetate Christus de Virgine generatur. Ea etiam die Deus animalia fecit, et sexta aetate fideles, animalia sua, ad pascua vitae vocavit, quae pastu corporis sui refecit. Haec dies per vesperam complebitur, cum hic mundus igne extremo delebitur. Septima die requievit Deus ab omnibus operibus suis, et septima aetate requiescet in Sanctis omnibus pro sex dierum operibus, cum Deus erit omnia in omnibus. Haec dies vespera non terminatur, quia illa requies nullo fine coangustatur.
 
 ### CAPUT IV.
 
 
-[0260A] {#pl.172.0260a}
+[260A] {#pl.172.260a}
 CAPUT IV.
 Quid vero beatus Augustinus sentiat de his diebus, quam brevissime studiosis dicemus. Suas autem sententias nostro stylo permutamus, quo lectori fastidium tollamus. Si enim ipsius verba posuero, nec pagina capit prolixitatem disputantis; nec infirmus intellectus gravitatem argumentantis. In principio creavit Deus coelum et terram. Hoc est, in Filio suo, scilicet in Sapientia sua, Deus Pater creavit omnia simul spiritualia et corporalia; sicut scriptum est: Qui manet in aeternum, creavit omnia simul (Eccli. XVIII, 1) . Et iterum: Omnia per ipsum facta sunt, et sine ipso factum est nihil, quod factum est; in ipso vita erat (Joan. I, 3, 4) . Hoc est dicere: Omne quod postmodum factum est, materialiter ac formabiliter, semper in verbo Dei fuit causaliter ac praedestinaliter. Unde scriptum est, qui fecit quae futura sunt. Coeli autem ac terrae nomine universaliter omnis creatura comprehenditur. Non est autem aestimandum aliud insensibile a Deo ante angelos creatum: omne enim sensibile dignius insensibili praedicatur. Angelica itaque natura, quae est intellectualis, in primis conditur, ubi Deus in principio coelum creasse legitur. Sicut de primo angelo scribitur: Ipse est principium viarum Dei (Job XL, 14) . Quae idcirco coelum appellatur, quia Deus in ea habitat, et divina secreta in ea celantur: et haec coelum coeli dicitur.
 
 
-[0260C] {#pl.172.0260c}
+[260C] {#pl.172.260c}
 Terra autem erat inanis et vacua: Hoc est corporalis creatura adhuc informata, sed in verbo Dei causaliter posita. Et tenebrae erant super faciem abyssi: Hoc est, cuncta ab aquis creanda non erant ad hoc per formas discreta. Et Spiritus Domini ferebatur super aquas: Hoc est Spiritus Domini cuncta in formas discrevit, quae de aquis vel per aquae commistionem fieri disposuit. Sciendum vero quod Deus non prius materiam, deinde formam fecit; sed simul omnia formata protulit, sicut cantus cum voce simul procedit. Porro quod hoc vel hoc, illa vel illa die fecisse legitur, hoc nostro more dicitur: a quibus minime intelligitur, quod omnia simul fecisse scribitur. Nullum autem hominum scire posse puto, quantum inter creationem angelorum et hujus mundi tempus defluxerit, nisi cui Deus revelaverit; praesertim cum adhuc tempus non fuerit, sed cum isto mundo coeperit, et nihil aliud tempus sit nisi diei ac noctis, vel anni, ut puta veris, aestatis, autumni, hiemis vicissitudo; vel rerum de praeterito in praesens, de praesenti in futurum transmutatio. Omnia enim quae Deus creavit in aeternum permanere creduntur, licet alia in alia permutentur. Et cum hic mundus vix ante sex millia annorum formatus sit, frivolum videtur, quod angelica natura cum eo esse coeperit. Igitur angeli diu ante hunc corporeum mundum in beata et aeterna vita traduntur; unde etiam in creatione hujus Deum magna voce laudasse scribuntur. Ad Job namque Deus creator dicit, cum ponerem fundamenta terrae et cardines orbis, laudaverunt me astra matutina et jubilaverunt omnes filii Dei.
 
 
-[0261A] {#pl.172.0261a}
+[261A] {#pl.172.261a}
 Et dixit Deus: Fiat lux, et appellavit lucem diem. Quaeritur utrum Deus aliquam spiritualem vel corporalem lucem fecerit, cujus visione angeli fruerentur: vel aliquam diem formaverit, cujus praesentia delectarentur? Sed hoc ab intellectu excluditur, cum intelligibile melius insensibili couniatur. Ergo ipse Deus lux intelligitur, qui lux vera scribitur: de cujus visione ita angelica natura illuminatur, ut hic corporeus dies a sole illustratur. Dicitur itaque: Dixit Deus: Fiat lux: Hoc est per verbum suum Deus lucem suae sapientiae angelicae naturae infudit, et dein adhuc omnibus creandis scientiam dedit. Et facta est lux. Vera quippe lux et aeterna Dei sapientia lucidam sapientiam, scilicet rationalem intellectum condidit, quem angelicis spiritibus indidit; quo creaturam a creatura discernere possint; sicut scriptum est: prior omnium creata est sapientia. Deus itaque dixit, fiat lux, cum angelos luce sapientiae illustravit. Ipsa est enim candor lucis aeternae. Facta est autem lux, cum cognoverunt Deum omnia in sapientia jam fecisse, quae adhuc futura erant: In quo omnes causas et rationes rerum jam conspiciebant. Et vidit Deus quod esset bonum: scilicet quod Creatorem a creatura discernebant, et creaturam despicientes, Creatorem laudantes, diligebant. Et divisit lucem a tenebris: Hoc est formatam et intelligibilem creaturam ab informata discrevit, dum ei adhuc creandae scientiam dedit.
 
 
-[0261C] {#pl.172.0261c}
+[261C] {#pl.172.261c}
 Appellavitque lucem diem, et tenebras noctem. Hic quaeritur utrum ante hunc mundum dies vel nox fuerint quae hoc vocabulo appellata sint, et quae sibi per vices successerint. Sed cum ante hunc sensibilem mundum tempus non fuisse comprobetur, diem autem et noctem tempus esse non dubitetur: non hic temporalis, sed aeternus dies intelligi necessario monetur. Angelica quippe natura est aeterna dies, quam fecit Dominus, in qua nos laetabimur et exsultabimus, quando post resurrectionem aequales angelis erimus, et Deum facie ad faciem, sicuti est, videbimus. Lucem itaque Deus diem appellavit, dum ipse vera lux habitans lucem inaccessibilem et sempiterna dies angelos luce sapientiae splendentes claritate sua aeternus Sol ut hic corporeus sol hunc diem illustravit. Tenebras quoque noctem appellavit, quia corpoream creaturam adhuc in informi materia latentem maxima distantia spirituali separavit. Omnis namque corporea creatura, si spirituali comparatur, jure tenebrae appellatur.
 
 
-[0261D] {#pl.172.0261d}
+[261D] {#pl.172.261d}
 Factumque est vespere et mane dies unus. Notandum quod non primus dies, sed unus dicatur, quia angelica natura, quae dies vocatur, sic ab aeterna die, Deo inchoatur, quod nullo fine terminatur. Et haec est illa, unus dies melior in atriis Dei super millia, quia profecto particula angelicae vitae melior comprobatur, quam multa millia annorum, quae hic in afflictione peraguntur. Quaeritur, cum corporea lux non esse in coelo dicatur, cujusmodi splendor angelis lucere credatur? et utrum illa patria obscura sit et angeli in tenebris latere arbitrandi sint? Sed sciendum est, quod innumerabilia angelorum sunt, qui singuli hunc solem septuplo sua claritate vincunt, et ineffabilem splendorem ab aeterno recipiunt. Nam civitas illa non eget sole, neque luna, sed Deus omnipotens lumen ejus est, cujus pulchritudinem sol et luna mirantur, et in quem angeli desiderare prospicere praedicantur. Si autem hic mundus tot solibus illuminaretur, quot diebus annus volvitur, qua gloria putas perornaretur? et revera si ita esset, tota illa lux illi supernae luci collata tenebrae essent. Ergo nulla alia lux vel dies ibi creditur, quam claritas Dei et splendor angelorum atque sanctorum, qui ineffabiliter vincunt omnem fulgorem visibilium.
 
 
-[0262B] {#pl.172.0262b}
+[262B] {#pl.172.262b}
 Quaeritur etiam quid sit regnum coelorum, vel quod praemium ibi tribuatur spiritibus beatorum? si ibi amoena loca aut splendida moenia aestimanda sint, vel vestes pretiosae, aut variae deliciae ibi praesentandae sint? Sed cum regnum coelorum non aliud quam pax et gaudium legatur, nulla locorum vel aedificiorum amoenitas aut pretiosissimarum rerum corporalium vel incorporalium consuetudo esse comprobatur; sed sola visio omnipotentis Dei declaratur, in cujus contemplatione beati aeterna pace et pleno gaudio et omni abundantia omnium bonorum perpetualiter perfruuntur, et perfruendo semper insatiabiliter sine fine saturabuntur. Unde et vespere et mane hic nominatur, nox autem in his sex diebus non memoratur. Quasi enim in vespera, sic illa aeterna dies inclinat, cum angelica natura creaturam per se considerat. Quasi vero in mane exsurgit, cum in laudem creatoris pro mirabili creatione erumpit. Quasi autem dies clarescit, cum hanc in verbo Dei per ipsam veritatem aeternaliter subsistere conspicit; nox vero non interseritur, quia illorum scientia nulla ignorantia obtegitur. Sacra Scriptura se conformat hominum intellectibus, ut mater infantium moribus aut veluti cera reversis sigillorum impressionibus. Materno namque incessu cum tardis ambulat, cum capacibus ad alta volat, altitudine superbos irridet, profunditate attentos terret, veritate magnos pascit, affabilitate parvulos nutrit.
 
 
-[0262D] {#pl.172.0262d}
+[262D] {#pl.172.262d}
 Haec ergo una die Deum cuncta insimul creasse sapientibus narrat, haec tardioribus sex diebus Deum opera sua explevisse commemorat: a capacibus quippe vix intelligitur, quod Deus una die, imo uno ictu oculi, omnia insimul creasse legitur. A tardioribus autem facile capitur, ut pomum fractum a parvulis manditur, quod sex diebus omnis factura absoluta traditur. Ergo per unam diem, in qua cuncta creata indicat, lucidam angelicae substantiae naturam insinuat, quam aeternus sol justitiae suo splendore irradiat. In qua die ipse cuncta condidit, dum angelis in verbo suo cuncta adhuc creanda praenoscere tribuit. Per sex autem dies, quibus Dominum opera sua perfecisse dicit, perfectionem tantam facturae Dei innuit, quantam per senarium numerum exprimit. Qui in numeris ideo perfectissimus memoratur, eo quod suis partibus per omnia compleatur. In unitatem quippe et binarium et ternarium solvitur, et ab eisdem in integrum restituitur. Unum enim et duo et tria sex faciunt. Quam regulam peritissimus philosophorum Plato non ignoravit, qui ob perfectionem ejusdem numeri librum suum sic, unus, duo, tres inchoavit. Per unitatem itaque ipse fons et principium omnium rerum Deus intelligitur, qui vere solus unus esse dicitur, a quo binarius nascitur, dum spiritualis creatura ab eo producitur, a quo item ternarius gignitur, dum corporeus mundus conditur. Qui numerus replicatur, dum omnia ex Patre per Filium in Spiritu sancto subsistere intelligibili naturae manifestatur. Senarius ergo numerus consummatur, dum triplex factura, scilicet spiritualis, sensibilis, insensibilis, a triplici factore, Patre videlicet, et Filio et Spiritu sancto contineri consideratur. Unde etiam septima die Deus ab operibus requievisse describitur, quia post perfectionem Deus a creatura sua in se requiescere, et ipse in eo solummodo requiem habere cognoscitur.
 
 ### CAPUT V.
 
 
-[0263C] {#pl.172.0263c}
+[263C] {#pl.172.263c}
 CAPUT V.
 Dixit quoque Deus: Fiat firmamentum in medio aquarum, et dividat aquas ab aquis. Et factum est ita; et fecit Deus firmamentum, et vocavit illud coelum. Quod totum sic iteratur: Dixit Deus: Fiat firmamentum, id est in verbo suo aeternaliter constituit fiendum. Et factum est ita: scilicet in cognitione angelica, qui videlicet conspiciebant jam in verbo Dei subsistere, quod adhuc futurum erat in re. Et fecit Deus firmamentum, postea videlicet in ea forma, qua hodie cernitur. Et vocavit illud coelum: id est ab hominibus sic appellari docuit. Et factum est vespere; cum angelica societas, quae lux vel dies appellatur, creaturam firmamenti in propria natura consideravit; et factum est mane, cum Creatorem inde laudavit. Et sic factus est dies secundus, cum ab aeterno die Dei de luce sapientiae angelici illustrantur spiritus: qui ab eo dies vel lux denominantur; et adhuc condenda, eis per ipsum revelantur. Dixit vero Deus: Congregentur aquae, quae sub coelo sunt, in locum unum; et appareat arida. Factumque est ita. Congregataque est aqua in locum unum, et vocavit Deus aridam terram. Hoc eodem modo, ut superius, interpretatur. Dixit Deus, congregentur aquae, id est in verbo suo ab aeterno eas congregandas praefixit. Factumque est ita, scilicet natura angelica ita fiendum in verbo Dei cognovit Et congregata est aqua, quae apparuit arida; postea videlicet in ea forma, qua nunc utraque creatura producit germina vel animalia. Et factum est vespere, cum creatura aquae et terrae per se ab angelis, qui dies nuncupantur, consideratur: Et factum est mane, cum Creator inde laudatur. Fitque dies tertius cum ipsa intelligibilis natura a Trinitate illustratur; et ei singula condenda praemonstrantur. Sic quoque de caeteris diebus sentiendum. Notandum autem, quod septimae diei mane, et non vespere, ascribitur; et in hac die Deus requievisse dicitur: quia nimirum omnis creatura mane per exordium ab aeterno die Deo habuit; sed nullum vespere alicujus finis habebit, et per septiformem Spiritum in factore suo aeternaliter requiescit. Sacra Scriptura Deum omnia insimul creasse affirmat, et ecce, eum sex diebus opera sua consummasse denuntiat. Omnia eum simul creasse in veritate accipitur. Sex autem dierum distributio nihil aliud intelligitur, quam quaedam discretio, vel quidam rerum ordo contexitur; cum quaeque creatura ab alia vel a Creatore, in intellectu angelicae rationis discernitur: unde et vespere et mane interseritur. Vespere, cum creatura in sui natura ab angelis conspicitur; mane, cum Creator inde laudibus extollitur. Dies autem ideo nominantur, cum ab ipsis cuncta in Verbo Dei contemplantur.
 
 
-[0264B] {#pl.172.0264b}
+[264B] {#pl.172.264b}
 Primo itaque lux in ordine ponitur, quae dies etiam nuncupatur, et angelica substantia declaratur; quaeque a luce aeternae sapientiae illustratur. Secundo firmamentum locatur, a quo hic corporeus mundus inchoatur. Tertio species maris et terrae, in qua non realiter, sed potentialiter herbarum et lignorum natura formatur. Quarto sol et luna cum sideribus in igneo elemento, potentialiter quidem, locantur. Quinto de humido aere volatilia, de aqua vero natatilia, iterum potentialiter educuntur. Sexto de terra animalia, cum homine nihilominus potentialiter, proferuntur. Qui ordo, quia ab angelica natura, quae dies dicitur, in verbo Dei per senarium numerum discernitur; recte idem dies sexies repetitus describitur. Quem eumdem septimum Dominus benedicit, et in eo requiescit: quia angelicam naturam Dominus septiformi Spiritu replens sanctificat, atque eam in se requiescere praestat. Haec cuncta sic intelligenda, sequens Scriptura manifestat
 
 
-[0264D] {#pl.172.0264d}
+[264D] {#pl.172.264d}
 Hic est, inquit, liber generationis coeli et terrae in die; quando fecit Deus coelum et terram, et omne virgultum agri, antequam oriretur in terra. Hoc utique de illa una et aeterna die dicitur, in qua omnia insimul Deus creasse scribitur. Ergo sicut homo ad similitudinem Dei conditur; ita etiam isti temporales dies, ad similitudinem illorum sex, vel potius septem, in verbo Dei aeternaliter manentium, creati dicuntur; et omnia etiam in hoc, in mundo, formata ad similitudinem formarum in Deo consistentium, creata non absurde dicuntur.
 Abhinc jam series corporeae creaturae texitur, ubi fons erumpens de terra, totam terram irrigasse; et Deus hominem formasse, et paradisum plantasse asseritur; et animantia et ligna de terra produxisse legitur.
 
 
-[0265A] {#pl.172.0265a}
+[265A] {#pl.172.265a}
 Qua autem die hebdomadae, vel quo ordine, utrumne una die vel pluribus, cuncta in species formaverit, ignoratur. Sed prius facta mundi machina cum luminaribus, deinde in primis hominem in hoc mundo, ut puta, dominum mundi; et ejus habitationem, scilicet paradisum, fecisse; deinde ad ejus subjectionem, animantia volucrum, piscium et bestiarum, et eorum victum, videlicet herbas et arbores, produxisse putatur. Quae cuncta mox creata, ad hominem ducta leguntur: post quae et mulier formata, et cuncta ei subjecta referuntur. Utrum vero homo diutius in paradiso manserit, dubitatur; licet multo tempore inibi habitasse a pluribus astruatur. Igitur in his aeternis sex diebus Deus cuncta causaliter creavit, et ab omni opere in septimo requievit. In istis autem temporalibus omnia temporalia et corporalia realiter per species et formas fecit; legem crescendi, permanendi, alia ex se gignendi dedit. Et haec cuncta Filius cum Patre usque modo operatur: per quem adhuc omnis corporea creatura in meliorem statum transformatur.
 
 ### CAPUT VI. De Incarnatione Christi.
 
 
-[0265B] {#pl.172.0265b}
+[265B] {#pl.172.265b}
 CAPUT VI. De Incarnatione Christi.
 Ingressa Sapientia Dei, octavo Kalendas Aprilis, in uterum B. virginis Mariae, anno ab origine mundi quater millesimo centesimo octogesimo quarto, octavi magni paschalis cycli quingentesimo tertio decimo, Octaviani Augusti quadragesimo secundo, cycli solaris octavo, cycli decennovenalis octavo decimo, cycli lunaris quinto decimo, indictione secunda, concurrentibus . . . Epactis septenis, feria sexta, luna decima, anno etiam aetatis ejusdem virginis duodecimo. In quo utero corpus suum per novem menses et sex dies, id est, per quadragies sexies senos, hoc est per ducentos septuaginta sex dies aedificavit. Hoc enim tempus computatur ab octavo Kalendas Aprilis quando conceptus est, usque ad octavam Kalendas Januarii, quando natus fuit Christus. Natus est ergo VII Kal. Januarii, indictione tertia, dominica vel infra, nocte. A qua nativitate, die octava circumciditur, et die quadragesimo in templo praesentatur. In quo templo duodennis adolescens, sapientes interrogans invenitur; et anno vicesimo octavo 1 , et tertia Christi die tricesimi anni a Joanne baptizatur, et tricesimo tertio anno et dimidia octava Kal. Aprilis, qua die conceptus fuerat, a Judaeis comprehenditur: quorum lingua primum, hora tertia crucifigitur, et sexta per milites in cruce sustollitur. In qua cruce per tres horas, id est sextam, septimam et octavam, fuit, atque hora nona exspiravit. A qua hora usque ad diluculum resurrectionis sunt quadraginta horae, ipsa quoque hora nona connumerata. His enim horis corpus Christi exanime jacuit, quod positum est in sepulcro vesperi; in quo per triginta sex horas requievit. Resurgens autem diluculo, prima Sabbati per quadraginta dies in terris conversatus est, ubi voluit, et quomodo voluit. Quadragesimo vero die, videntibus apostolis suis, coelos ingressus est, atque in dextera sui Patris resedit. Unde die ab ascensione decima Spiritum sanctum super apostolos misit. Qua die factus est homo primus, eadem die conceptus est homo secundus. Sexta enim die et homo vetus factus est in paradiso, et homo novus conceptus in utero Virginis. Et qua hora terrenus homo invasit pomum, humanum genus interempturus; eadem hora toleravit crucem et mortis amaritudinem coelestis homo, universum mundum redempturus. Ergo, ut videtur, eadem die et homo obediens cum latrone in paradisum revertitur: et homo inobediens cum muliere, suae damnationis exsilium intrare compellitur.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Mendum.

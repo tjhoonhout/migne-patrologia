@@ -1,17 +1,17 @@
 ---
-id: pl.051.708
-sigla: pl.51.admonition-on-prosper-of-aquitaines-poem-against-the-ungrate
+id: pl.051.708.la
+work: pl.051.708
 title: "Admonition on Prosper of Aquitaine's Poem against the Ungrateful"
-work: "Admonition on Prosper of Aquitaine's Poem against the Ungrateful"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/708.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on Prosper of Aquitaine's Poem against the Ungrateful
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Uncertain author  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN CARMEN S. PROSPERI DE INGRATIS.
@@ -30,11 +29,11 @@ Sed forte in hoc nos felici successu fallimur, nec erunt nisi paucissimi, quos t
 Nec enim est, nisi fallimur, quod suspicemur, fore catholicos inter, qui egregii poematis fidem elevare audeat, ea animi praesumptione et temeritate, qua hujus temporis haeretici; qui quaecumque ipsis objiciuntur e Patrum versibus testimonia, hoc solo viribus omnibus carere contendunt, quod pro jocis poeticis haberi velint: nec eadem responsione eos refelli necesse sit, quam doctissimus cardinalis Perronius in Ecclesiae hostes usurpavit (In Repl. ad Reg. Angl. lib. V, cap. 20) , vanam omnino exceptionem ab iis offerri ostendens quia multum interest profanos paganosque poetas inter, quibus sola delectatio, quae fictionis eorum finis erat, et quae in hocce scribendi genere praecipue delectat, et poetas sacros Christianosque, quibus sola in votis erat veritas et aedificatio, quorum scripta tanto apud Ecclesiam in pretio fuere, ut haec in officii sui precumque partem assumere non dubitaverit.
 
 
-[0091] {#pl.51.0091}
+[91] {#pl.51.91}
 Quibus adde quod, ut recte observat illustrissimus eminentissimusque praesul mox citatus, cum poetarum Christianorum defensionem exsequitur, eadem illi saepe alibi oratione soluta tradiderunt, quod alibi strictae commiserant: quod ipsum sancti Paulini, de quo ibi apud ipsum sermo erat, exemplo manifestum efficit. Quae ratio maxime Prosperiano huic poemati congruit: cum in eo nihil ille scripserit, quod in aliis suis operibus prosa exaratis, et praesertim in epistola sua ad Rufinum non docuerit.
 Praeter haec nos id addendum credimus, quod cum ex hoc carmine catholicis suppetat validissimum certissimumque antiquitatis contra Heterodoxos testimonium, asserendae supremae sancti Petri successorum supra omnes orbis Ecclesias auctoritati convenientissimum: non alias sanctae sedis adversariis faveri magis posset, quam si vanae huic opinationi locus daretur, tam eximio operi minorem fidem deberi eo quod versibus exaratum legatur. Unde fit ut eodem in opere discamus qua reverentia quoque honore suscipienda sit sana doctrina circa gratiam Jesu Christi, quae Ecclesiae cor merito dici potest; in quo docetur qua suspicienda est Romana Ecclesia, quae illi esse caput agnoscitur; et utriusque doctrinae ita inseparabilis hoc in negotio fortuna est, ut nihil contra alteram statui queat, quae alteri statim non noceat.
 Sed quo majori in pretio habendum hocce opus, et omnium piorum amore venerationeque dignius, eo aequius fuit illud tam clarum et omnium intellectui accommodatum effici, ut nullus esset cujus fidei et aedificationi non inserviret. Hinc in quatuor partes divisum exhibetur non solum ut lectoris commodo consulatur, sed etiam quia haecce divisio naturaliter nasci visa est ex diverso quaestionum genere de quibus in eo agitur. Singulis partibus argumentum praeire voluimus, in quo sub uno quasi conspectu, quae fusius in ea parte tractantur oculis legentium subjiciantur; et his omnibus praefigitur index generalis capitum totius operis. Nec etiam inutile aut ingratum fore lectoribus putavimus, si ad pleniorem tam eximii operis intelligentiam procurandam, et omnimodam cum caeteris ejusdem sanctissimi auctoris nostri libris concordiam comprobandam, notas 1 etiam viri doctissimi Martini Steyaert, in Lovaniensi academia quondam doctoris et regii professoris, singulis versibus qui his juvarentur subjiceremus. Idemque observare non piguit etiam circa tria quae hoc carmen sequentur epigrammata, quorum unum epitaphii nomen obtinuit.
 
 
-[51] {#pl.51.51}
+[51] {#pl.51.51.2}
 Prodierunt Lovanii anno 1703 cum caeteris ejusdem Opusculis.

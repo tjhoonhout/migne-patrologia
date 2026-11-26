@@ -1,17 +1,17 @@
 ---
-id: pl.008.4164
-sigla: pl.8.index-of-things
+id: pl.008.4164.la
+work: pl.008.4164
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8–1436"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4164.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: The Editors  
 **Series**: PL 8  
 **Columns**: 8–1436  
-
 [8] {#pl.8.8}
 Index rerum
 INDEX RERUM QUAE IN HOC TOMO CONTINENTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.064.1474
-sigla: pl.64.admonition-on-the-theological-tractates-of-boethius
+id: pl.064.1474.la
+work: pl.064.1474
 title: "Admonition on the Theological Tractates of Boethius"
-work: "Admonition on the Theological Tractates of Boethius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1474.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # Admonition on the Theological Tractates of Boethius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Uncertain author  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Monitum
 IN LIBROS SEQUENTES MONITUM.

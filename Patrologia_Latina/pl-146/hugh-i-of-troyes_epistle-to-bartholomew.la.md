@@ -1,17 +1,17 @@
 ---
-id: pl.146.5908
-sigla: pl.146.epistle-to-bartholomew
+id: pl.146.5908.la
+work: pl.146.5908
 title: "Epistle to Bartholomew"
-work: "Epistle to Bartholomew"
 creator: "Hugh I of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1435B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5908.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Epistle to Bartholomew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Hugh I of Troyes  
 **Series**: PL 146  
 **Columns**: 146–1435B  
-
 [146] {#pl.146.146}
 Epistola ad Bartholomaeum
 EPISTOLA HUGONIS EPISCOPI TRECENSIS AD BARTHOLOMAEUM TURONENSEM ARCHIEPISCOPUM. (Anno 1059.) De cella Credonensi in concilio Romano sub Nicolao papa Vindocinensibus monachis asserta. (MARTEN. Thesaurus Anecdot., tom. IV, col. 91, ex chartario Vindocinensi.)

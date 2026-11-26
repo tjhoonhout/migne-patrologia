@@ -1,25 +1,24 @@
 ---
-id: pl.144.2556
-sigla: pl.144.additional-letters
+id: pl.144.2556.la
+work: pl.144.2556
 title: "Additional letters"
-work: "Additional letters"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 144"
-columns: "144–0502B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 144"
+columns: "144–502B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2556.xml)"
 status: current
-anchors: "sigla.reference — {#pl.144.colN}"
+anchors: "migne-column — {#pl.144.colN}"
 ---
 
 # Additional letters
 
 **Author**: Various authors  
 **Series**: PL 144  
-**Columns**: 144–0502B  
-
+**Columns**: 144–502B  
 [144] {#pl.144.144}
 Epistolae additae
 ADDITIO AD TOM. I OPERUM S. PETRI DAMIANI.( Annales Camaldulenses, tom. II, Preuves, pag. 170 et 188.)
@@ -28,23 +27,23 @@ ADDITIO AD TOM. I OPERUM S. PETRI DAMIANI.( Annales Camaldulenses, tom. II, Preu
 I. Petrus episcopus Faventinus donat S. Petro Damiano ejusque eremo S. Barnabae de Gamugno medietatem plebis S. Valentini, et alia bona. (Anno 1060, 6 Maii.)[Ex veteri apographo penes canonicos S. Laurentia de Florentia, n. 5.] Hoc est exemplum cujusdam instrumenti infra scripti tenoris.
 
 
-[0497C] {#pl.144.0497c}
+[497C] {#pl.144.497c}
 In nomine Domini. Anno secundo pontificatus domni nostri Alexandri secundi papae, indictione prima, mense Maio, die sexta.
 Ea quae inter pia et venerabilia loca verbum conveniunt, illa potius perpetuitate mandantur, qua chartis intervenientibus scripturae testimoniis roboratur, quatenus oblivione repulsa futuris temporibus nulla rerum incertitudo aut qualibet jurgium ambiguitas generetur. Nam et divus imperator Justinianus Augustus in centesimo octogesimo octavo capitulo primae partis Novellae, ita promulgavit, et talem legem dedit, ut liceat ecclesiis et aliis venerabilibus locis perpetuo inter se contractos enfiteoseos ( sic ) facere, decreto scilicet ante celebrato, dum tamen ita fiat enfiteosis, ut ad privatam possessionem omnino non excludatur. Ad hujus legis licentiam excipiatur magno ( sic ) Constantinopolitanam Ecclesiam quemadmodum in anterioribus constitutionibus. Placuit idcirco domnus Petrus divina gratia sanctae Faventinae Ecclesiae episcopus, per consensum et voluntatem omnium presbyterorum ejusdem episcopii, concedere atque largiri domno Petro Damiano Ostiensis Ecclesiae episcopo ejusque monachis eremitariis, qui in eremo Gamonio, quae est vocabulum sancti Barnabae apostoli in perpetuum; id est, medietatem de plebe sancti Valentini nominatim cum medietate de terra et decimatione sua, et terra et quidquid ab eodem episcopio habere videtur in Riutilio infra comitatum Faventiae, excepta quarta parte decimationis, et medietate de terra, quam detinet archipresbyter ipsius episcopii, et excepto Trebana, et Madrignano et Vidiglano, sicuti trahitur per stratam usque Cantulo; caetera vero medietate de omni decimatione et terra, sicuti ad ipsam medietatem de jam dicta plebe pertinere videtur. Ea scilicet ratione, si quocunque tempore peccatis imminentibus ipsum eremum destructum fuerit, tunc supra dicta medietas de jam dicta plebe sancti Valentini cum medietate de terra et medietate decimatione sua, sicuti ad ipsam medietatem pertinere videtur cum hac scriptura in monasterium sancti Joannis deveniat juris auctoritate episcopi, ita ut suo studio, suoque labore memorato Petro Damiano episcopo plebem ipsam medietatem nominatim cum medietate de terra et medietate decimatione sua in omnibus tenere et possidere debeant ipse et sui monachi eremitarii in perpetuum. Qua pro causa . . . . . missum est dare atque inferre debeant supradicto Petro Damiano episcopo suisque monachis, rationibus, infra scripto venerabili episcopo singulis quibusque annis sine aliqua mora vel dilatione pensionis nomine in festivitate sancti Petri denariorum Veneticorum solidos numero tres minutorum. Quod si quisquam eorum contra hanc placiti conventionisque chartulae seriem in tota parte plebis ejus quolibet modo venire tentaverit, tunc daturi . . . ejus promittunt . . . . . partis idem servare ante omne litis initium poenae nomine auri boni libras sex, et post solutam poenam hanc inficteosis cartulae seriem in suam maneat firmitatem. Has autem duas uniforme uno tenore conscriptas chartas mihi Stephano scriptori sanctae Romanae Ecclesiae scribendum pariter dictaverunt, easque propriis manibus roborantes testium . . . . . obtulerunt subscribendum, et sibi invicem tradiderunt sub stipulatione et sponsione solemniter interponentis, etc., sub die anno pontificatus in mense et indictione supradicta prima. Ego Petrus Faventinae Ecclesiae episcopus ss., et Riculfus archiplebanus interfuit testis ss. + Ego Gregorius presbyter canonice sancti Martini Egubiensis Ecclesiae testis rogatus manu mea subscripsi. + Drudus filius quondam Guizo testis rogatus. Signum + Nero filius Corbus civitate Eugubina testis rogatus. Signum + Rusticellus testis.
 
 
-[0499D] {#pl.144.0499d}
+[499D] {#pl.144.499d}
 Ego Stephanus scriptor sanctae Romanae Ecclesiae post testium complevi et absolvi.
 
 ### II. Concordia statuta a S. Petro Damiano inter eremum Gamugni, et inter monasterium de Acereta. (Anno 1060.)Ex antiquissimo exemplo archivi S. Laurentii de Florentia, n. 4.
 II. Concordia statuta a S. Petro Damiano inter eremum Gamugni, et inter monasterium de Acereta. (Anno 1060.)[Ex antiquissimo exemplo archivi S. Laurentii de Florentia, n. 4.]
 
 
-[0500A] {#pl.144.0500a}
+[500A] {#pl.144.500a}
 In nomine sanctae et individuae Trinitatis.
 Non est mirum, si inter homines licet sanctos, humana tamen fragilitate circumdatos, locum livor inveniat, cum inter ipsos etiam angelos, quantum ad litteram videatur obrepsisse dissensio; unde est quod ad Daniel angelus: « Princeps, inquit, regni Persarum restitit mihi viginti et uno diebus; » et paulo post: « Nunquid scis quare venerim ad te? Et nunc revertar ut praelier adversus principem Persarum. » Verumtamen nullo modo credendum est inter angelos quos summa Dei pax tenet, qui scilicet exsuperat omnem sensum, intervenire posse discordiam. Quia vero populi, quibus illi angeli praeerant, diversi a se invicem discordabant, idcirco angelus dicitur adversus angelum qui sibi restiterat praeliari. Hoc itaque modo et abbas monasterii, et prior eremi inter se invicem saepe dissentiunt, quoniam et eorum subditi, diversis utentes regulis, non ejusdem conversationis instituta custodiunt. Unde nos eorum paci, quod nobis commissi sunt, necesse est providere, et futuris scandalorum vepribus, ne per incrementa ipsorum, quod absit, pestilenter oboriantur, occurrere. Quapropter ego Petrus peccator monachus in nomine Dei omnipotentis Patris et Filii et Spiritus sancti, ex auctoritate summorum apostolorum Petri et Pauli, quorum ego licet indignum famulum me esse profiteor, praesentibus et consentientibus atque laudantibus Guidone clarissimo comite et Ermellina ejus serenissima uxore, constituo, ordino atque decerno, ut amodo et deinceps in perpetuum eremus Gammugni quodam discretionis moderamine et libera sit, et subjecta. Libera quidem, si in suo statu permanserit, hoc est si conventum monachorum habuerit, qui vitam eremeticam teneant et sub priore regulariter vivant; subjecta vero in hoc tantummodo, ut per unumquemque annum monasterium Aceretae duodecim Denarios Veneticorum pro pensione persolvat. Praeter haec nullum jus nullamque potestatem vel ditionem abbatem dicti monasterii super ipsum eremum ejusque pertinentias vel habitatores ejus habere concedimus; nulium itaque jus dominici, virtutis ac potestatis abbas jam dicti monasterii sive per se, sive per suos, qui vitam eremeticam fortassis elegerint, illic ad habitandum constituere liceat. Neuter itaque locus alteri nisi, sicut dictum est, dominando praesideat, sed fraterna charitas utrumque in amore Christi connectat. Adjacentes autem utriusque loci possessiones ita dividimus, ut monasterium, quae sui juris sunt, in circuitu cuncta possideat usque ad locum qui Jumentella dicitur. Inde etiam per medium radium usque ad montem Rotundum, et usque ad flumen per rivum, ipso tamen monte in possessione monasterii permanente. Ab istis itaque locis omnia quae ad montana contendunt eremus teneat, id est a praedicta Jumentella et praedicto monte Rotundo per ipsam currentiam fluminis usque ad montem Ceresam; aliae vero Alpes aequaliter inter eremum et monasterium dividantur. Habeat etiam eremus ecclesiam sancti Donati in Mutiliano cum omnibus suis pertinentiis, exceptis duobus molendinis, quae ipsum monasterium tenet, et insulam juxta molendina positam, in qua qui ea custodiunt, modo habitare videntur, et quae per donationis paginam a donatoribus obvenit praefato eremo in loco Fagnaula et in Pozolo simili modo permaneat jam dicto monasterio, nam campum Liverani permaneat eremo. Cuncta vero quaecunque nostri juris sunt sive in Treudacio, sive in Rivagutti, sive in Rosamo, sive etiam in Castagnaria, sive in Corenla . . . . . vel in quibuslibet locis omnia monasterium sine ulla prorsus contradictione possideat cum toto jure quod habemus in monasterio sancti Benedicti. Hac etiam nostra praeceptione decernimus ut monasterium et eremus hoc inter se invicem debeant, quatenus cum necessarium fuerit ut monasterium infirmos fratres eremi ad refocillandum et sustentandum usque ad sanitatem cum licentia prioris fraterna benignitate suscipiat, et eremitae fratres monachos de monasterio venientes cum licentia abbatis libenter admittant. Quod si praedicta eremus ad defectum evenerit, ita ut conventum monachorum non habeat, et saltem tres ibi fratres non sint qui secundum consuetam ipsius loci eremiticam regulam vivant, tunc et eo casu ipsa eremus cum suis pertinentiis juribus . . . . . ipsumque locum . . . . . sub sua . . . . . Insuper nos Guido et Ermelina comitissa mea uxor spondimus, promittimus atque obligamus abbatibus praedicti monasterii, quod si definitio praedicta a domno Petro venerabili pontifici nobis consentientibus, ut dictum est, inter monasterium et eremum facta custodire modisque omnibus observare; et si, quod absit, aliqua occasione eremum jam dictum ad nihilum devenerit, non habeamus licentiam nec potestatem aliae ecclesiae illam ecclesiam vel quoquo modo consentire, vel si contra haec fecerimus, componere nos cum nostris filiis et haeredibus promittimus abbatibus, ibi per tempora deservientibus, auri optimi libras decem, ita tamen ut post solutam poenam, definitio et obligatio in sua firmitate perduret.
 
 
-[0502B] {#pl.144.0502b}
+[502B] {#pl.144.502b}
 Ego Cinnamellus notarius de territorio Faventino rogatus a praedicto Guidone comiti et sua uxore, nec non a domno venerabili Petro pontifice, hanc definitionem et obligationem scripsi.
 Guido comes et Ermelina comitissa hanc definitionem inter monasterium et eremum, et obligationem scribere rogaverunt.

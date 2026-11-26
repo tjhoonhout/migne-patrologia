@@ -1,17 +1,17 @@
 ---
-id: pl.068.7733
-sigla: pl.68.preface
+id: pl.068.7733.la
+work: pl.068.7733
 title: "Preface"
-work: "Preface"
 creator: "Primasius of Hadrumetum"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 68"
+authority-type: father
+edition: "PL 68"
 columns: "68"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7733.xml)"
 status: current
-anchors: "sigla.reference — {#pl.68.colN}"
+anchors: "migne-column — {#pl.68.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.68.colN}"
 **Author**: Primasius of Hadrumetum  
 **Series**: PL 68  
 **Columns**: 68  
-
 [68] {#pl.68.68}
 Praefatio
 PRAEFATIO.

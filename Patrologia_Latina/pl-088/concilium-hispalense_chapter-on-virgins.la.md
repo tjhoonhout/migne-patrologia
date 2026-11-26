@@ -1,17 +1,17 @@
 ---
-id: pl.088.3688
-sigla: pl.88.chapter-on-virgins
+id: pl.088.3688.la
+work: pl.088.3688
 title: "Chapter on virgins"
-work: "Chapter on virgins"
 creator: "Concilium Hispalense"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3688.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Chapter on virgins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Concilium Hispalense  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Capitulum de virginibus
 CONCILIUM HISPALENSE. CAP. XI.

@@ -1,17 +1,17 @@
 ---
-id: pl.108.7843
-sigla: pl.108.preface
+id: pl.108.7843.la
+work: pl.108.7843
 title: "Preface"
-work: "Preface"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 108"
+authority-type: father
+edition: "PL 108"
 columns: "108–1109B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7843.xml)"
 status: current
-anchors: "sigla.reference — {#pl.108.colN}"
+anchors: "migne-column — {#pl.108.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.108.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 108  
 **Columns**: 108–1109B  
-
 [108] {#pl.108.108}
 Praefatio
 PRAEFATIO AD HUNBERTUM EPISCOPUM DICTATA.

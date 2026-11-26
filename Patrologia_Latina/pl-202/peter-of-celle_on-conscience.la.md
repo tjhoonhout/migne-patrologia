@@ -1,17 +1,17 @@
 ---
-id: pl.202.7500
-sigla: pl.202.on-conscience
+id: pl.202.7500.la
+work: pl.202.7500
 title: "On Conscience"
-work: "On Conscience"
 creator: "Peter of Celle"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7500.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # On Conscience
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Peter of Celle  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 De conscientia
 PETRI CELLENSIS DE CONSCIENTIA AD ALCHERUM MONACHUM CLARAEVALLENSEM LIBER.
@@ -150,5 +149,5 @@ Pingit trinum et unum Deum in capite, pingit Jesum passum in oculis, pingit libr
 Verminium sive rubeum habet colorem in sanguine, nigrum in passione seu in morte, viride in resurrectione et in ascensione; terrenum in conversatione mortali, purpureum in vexatione assidui certaminis, sive cum hominibus, seu cum malignis spiritibus. Ecce colores. Sed ubi vascula, imo cornua ubi sunt in quibus servantur colores isti? Quae cornua justitiae colores continent, nisi cornua justi, nisi corda justa? Verum cornu in quo melius reponuntur ista, est illud modicum humilitatis cornu, de quo Daniel loquitur, quod factum est grande contra meridiem, et contra orientem, et contra fortitudinem. Vere humilis conscientia, quae sicut cornu de carne quidem procedit, sed carnem fortitudine, duritia et longitudinis quadam prominentia excedit, grande efficitur contra meridiem, quando vicerit calorem nocivum libidinis; contra orientem, quando inanem gloriam; contra fortitudinem, quando omnem tentationem diabolicam. Virtus conscientiae tanta in facie Moysi apparebat ut cornuta diceretur, ut oculos reverberaret insipientium exuberans sanctitas legislatoris. Est tamen subintelligendum, ferventis gratiae velut musti novi impetus sanctorum pectoribus cohiberi carnis ponderibus, si lex cum gratia montem mentis conscenderit et totas tabulas descriptione mandatorum impleverit. Sicuti etenim instabilis littera vel pictura mandatur ad informationem mentium, vel delectationem oculorum; sic in corde memoria bonorum coelestium retinetur, vel ad meritum gloriae, vel ad munimentum ipsius conscientiae. Poenitet autem meritum gloriae, etc.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 Deest aliquid.

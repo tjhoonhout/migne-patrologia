@@ -1,17 +1,17 @@
 ---
-id: pl.171.6729
-sigla: pl.171.life-of-st-licinius
+id: pl.171.6729.la
+work: pl.171.6729
 title: "Life of St. Licinius"
-work: "Life of St. Licinius"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6729.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Life of St. Licinius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Vita S. Licinii
 VITA SANCTI LICINII EPISCOPI ANDEGAVENSIS, Auctore MARBODO archidiacono Andegavensi, ac postea Redonensi episcopo.(E duobus veteribus manuscriptis, apud Bollandum, 13 Februarii.)
@@ -136,5 +135,5 @@ CAPUT IV. Alia sancti Licinii miracula, morbus, mors, sepultura.
 24. Ego Marbodus indignus archidiaconus Andegavensis Ecclesiae, Vitam B. Licinii episcopi descripsi et recognovi, rogatu canonicorum ejusdem Ecclesiae. Unde mihi illi pro laboris mei mercede promiserunt et dederunt partem, et communionem orationum et benefactorum, quaecunque in ipsa Ecclesia fient omni tempore et singulis diebus, dum vixero, unam Collectam in missa matutinali, Deus qui justificas impium; post obitum vero meum, totum servitium quod fit pro uno canonicorum in orationibus et missis, et per singulos annos commemorationem anniversarii mei facere, sicut unius canonici. Insuper omnibus et singulis diebus, praeter festos dies, usque ad finem saeculi, cantare mihi post Primam, dum vadent in capitulum, psalmum De profundis, cum capitulo, Requiem aeternam, et Collecta, Absolve, Domine. Hujus conventionis inter me et canonicos, sit dominus meus S. Licinius mediator et testis, et sponsor. Amen.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Marbodus priorem sancti Licinii Vitam expolivit rogatu canonicorum Audegavensium. Grandimus, Audouyno; Gazetus, Andouino; Saussaius, et Chesn. t. I Francic. Audouino; Claud. Robertus, Audoeno et Audonino. Hujus meminit idem Marbodus in Vita sancti Magnobodi 16 Octobris. In suburbio, inquit, civitatis suae coepit aedificare monasterium, exemplo videlibet beati magistri et praedecessoris sui Licinii. Usum aquae benedictae, et post preces lotum sanat.

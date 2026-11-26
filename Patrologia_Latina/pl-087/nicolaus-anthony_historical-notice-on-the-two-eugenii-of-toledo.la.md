@@ -1,25 +1,24 @@
 ---
-id: pl.087.498
-sigla: pl.87.historical-notice-on-the-two-eugenii-of-toledo
+id: pl.087.498.la
+work: pl.087.498
 title: "Historical notice on the two Eugenii of Toledo"
-work: "Historical notice on the two Eugenii of Toledo"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
-columns: "87–0351C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 87"
+columns: "87–351C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/498.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on the two Eugenii of Toledo
 
 **Author**: Nicolaus Anthony  
 **Series**: PL 87  
-**Columns**: 87–0351C  
-
+**Columns**: 87–351C  
 [87] {#pl.87.87}
 Notitia historica
 NOTITIA HISTORICA.Ex Antonio, Bibliotheca vetus Hispana.
@@ -27,47 +26,47 @@ NOTITIA HISTORICA.[Ex Antonio, Bibliotheca vetus Hispana.]
 Eugenios duos, Toletanae sedis alterum post alterum praesules, S. Ildephonsus miris extulit laudibus, quorum prior Cinthilae, Tulganis, ac Cindasvinthi regum tempore huic praefuit Ecclesiae. Non hic prior Eugenius scriptor fuit, quamvis scientia clarus et ingenio callens; Numeros enim, statum, incrementa, decrementaque, cursus recursusque lunarum tanta peritia novit: ut considerationes disputationis ejus auditorem in stuporem verterent, et in desiderabilem doctrinam inducerent.
 
 
-[0347C] {#pl.87.0347c}
+[347C] {#pl.87.347c}
 Primum Gothis inter Toletanos antistites hunc Eugenium (eo enim antiquiorem alium haud noverunt) secutus est alter sive secundus Eugenius, vulgo tertius. Quem ita describit Ildephonsus: Item Eugenius alter post Eugenium pontifex subrogatur. Hic cum Ecclesiae regiae clericus esset egregius, vita monachi delectatus est. Qui sagaci fuga urbem Caesaraugustanam petens, illic martyrum sepulcris inhaesit, ibique studia sapientiae, et propositum monachi decenter incoluit. (Monasterium incoluisse innuit S. Engratiae, alias anctarum Massarum XVIII, martyrum Engratiae sociarum, quod tunc temporis praecipuo cultu frequentabatur 1 . Vide Anton. de Jepes, cent. 2 ord. Benedictini, ad annum 657, cap. I). Unde principali violentia reductus, atque in pontificatum adscitus, vitam plus virtutum meritis quam viribus egit. Fuit namque corpore tenuis, parvus robore, sed valide fervescens spiritus virtute. Deinde refert ejus opera, quibusde nos postea, et absolvit his caput: Clarus habitus fuit temporibus Cindasvinthi et Reccesvinthi regum, fere duodecim annis tenens dignitatem simul et gloriam sacerdotis; sicque post lucis mundialis occasum in basilica sanctae Leocadiae tenet habitatione sepulcrum. Era nempe 671, hoc est anno 633. Toleti adhuc sedebat Justus, cum celebraretur quartum Toletanum concilium, Sisenandi tempore. Inter hunc annum et 636 necessario ei successit prior Eugenius, qui Toletano V provinciali praefuit, sextoque nationali anno 638, tertio loco subscribens interfuit. Diem autem suum ante annum 646 obiens, vacuum jam hoc anno reliquerat Eugenio nostro locum: quo scilicet, tertius etiam ordine subscribendi, septimi Toletani pars fuit. Falsus ergo Pseudo-Luitprandus, qui ad annum 649 Eugenii prioris mortem constituit. Patet autem non hunc, sed posteriorem esse hujus concilii Eugenium, ex eo quod in sexto posterior Eugenio legitur Honoratus Hispalensis; in septimo vero Antonius Hispalensis Eugenium praecedit; quod, nisi decedente post Antonii creationem priore Eugenio, contingere haud posset. Ordo enim inter metropolitanos juxta ordinationis aetatem servabatur proedriae. Interfuit quoque Toletano VIII, anno 653, Reccesvinthi tempore. Praefuit nono provinciali 655, decimoque nationali 656, sub eodem rege. De his omnibus agit Rodericus Toletanus episcopus, lib. II, cap. 22. Isidorus autem Pacensis, quamvis crebra memoret facta sub Eugenio concilia, unum tamen octavum descripsisse videtur; licet de Episcoporum numero inter ejus Chronici et conciliorum editiones aliquantulum intersit.
 
 
-[0349B] {#pl.87.0349b}
+[349B] {#pl.87.349b}
 Die XIII Novembris, quo obiisse dicitur, celebrat viri clarissimi sanctitatem Ecclesia Toletana, ejus olim sedes, ab anno 1613 2 . Habeturque ejus memoria in additionibus ad Usuardum, in Romano martyrologio, et aliis quae noviores laudant 3 . In divorumque numerum eum relatum fuisse Vasaeus annotavit in Chronico ad annum 651, cujus rei auctorem producere debuit, ne Ambrosio Morali, qui sciebat nondum aetate sua festum de eo in Toletana Ecclesia diem agi, temere ac sine auctore ullo id scripsisse videretur. Idem Joannes Mariana observat lib VI, cap. 9, sed nonnisi ad memoriam ejus sancti a martyrologis factam Vasaeus respexit; recentioribus nempe, Maurolyco et aliis nostratibus, non primo Cabilonensi, aut Equilino, aut Galesinio. Exstat quidem in Romani martyrologii ab Alexandro de Peregrinis facta editione Veneta anni 1560. Natum quoque Eugenium e regiae stirpis parentibus avunculumque S. Ildephonsi fuisse, iis credendum relinquimus, qui Pseudo-Juliani naenias 4 aliquo pretio habent, aut quidquid alicubi scriptum est, e larario ipso veritatis desumptum existimant.
 
 
-[0349D] {#pl.87.0349d}
+[349D] {#pl.87.349d}
 De operibus vero sic prosequitur Ildephonsus: Studiorum bonorum vim persequens, cantus pessimis usibus vitiatos melodiae cognitione correxit; officiorum omissos ordines curamque discrevit. Scripsit De sancta Trinitate libellum, et eloquio nitidum, et rei veritate perspicuum, qui Libyae et Orientis partibus mitti quantocius poterat (ubi forsan Arianorum haeresis aliave Trinitati sacrosanctae inimica etiamtum serpebat), nisi procellis resultantia freta incertum pavidis iter viatoribus distulissent. Scripsit et duos libellos; unum diversi carminis metro, alium diversi operis prosa concretos, qui ad multorum industriam ejus ex hoc tenaciter sanctam valuerunt commendare memoriam. Cuncta haec periere. Nisi ex aliquo eorum sint testimonia illa quae de resurrectione carnis et beatitudinis statu, S. Julianus ejusdem Ecclesiae Toletanae praesul egregio et sacro praeceptori suo Eugenio ascribit lib. III Prognosticorum futuri saeculi, cap. 17 et 24. Unum autem exstat, de quo tandem Ildephonsus: Libellos quoque Dracontii. De creatione mundi conscriptos, quos antiquitas protulerat vitiatos, ea quae inconvenientia reperit subtrahendo, immutando, vel meliora conjiciendo (conficiendo melius est), ita in pulchritudinis formam coegit, ut pulchriores de artificio corrigentis, quam de manu processisse videantur auctoris. Et quia de die septimo idem Dracontius omnino reticendo semiplenum opus visus est reliquisse: iste et sex dierum recapitulationem singulis versiculis renotavit, et de die septimo, quae illi visa sunt, eleganter dicta subjunxit 5 Cujus viri sanctissimi judicio de utroque poeta non parum detrahit αὐτοψία ipsa: quae docet affatim quantum valuerit unusquisque eorum facultate pangendi carminis, aetatisque barbarae sub qua natus Eugenius fuit, consideratio.
 
 
-[0350B] {#pl.87.0350b}
+[350B] {#pl.87.350b}
 Dracontium temere aiunt gente Hispanum fuisse nonnulli, credentes auctoribus heri et nudius tertius conflictis: quorum ex numero Haubertus Hispalensis fabulosissimus omnium caeterorum ad annum Chronici sui 430, num. 24: S. vir Dracontius (ait) Oscae Celtiberorum obiit, ubi erat presbyter. Pertinet ad eumdem poetam Julianus archipresbyter Toletanus Adversario 498. Dracontii autem hoc opus inventum videtur fuisse anno 1494, in Bobiensi coenobio Longobardiae, si non aliud est Dracontii varium opus, quem inter alios ibi tunc repertos libros Raphael Volaterranus in Geographia sua, sive Commentariis versus finem enumerat. Meminit sane Dracontii noster Isidorus, operisque ejus De creatione mundi, cap. 24, De Scriptor. Eccles. Multa de Hexaemero Dracontii Gaspar Barthius lib. VII, cap. 20; lib. IX, cap. 7, et lib. XXIII, cap. 19, Adversariorum. Quem quidem poetam ad incertae aetatis auctores minime debuit Vossius referre 7 ; cum ex versibus ejus constet sub Theodosio juniore, qui ad quinquagesimum quinti saeculi annum vitam produxit, ipsum floruisse.
 
 
-[0350C] {#pl.87.0350c}
+[350C] {#pl.87.350c}
 Editum fuit duobus libellis constans, cum Eugenii recognitione, et septimi diei appendice, aliisque ejusdem poematiis. Ex bibliotheca S. Victoris Parisiensi primum prodiit auctore Gesnero, deinde Basileae cum poetis Christianis aliis Georgii Fabricii opera, et in Bibliotheca veterum Patrum, editionis secundae, anni 1624, quam praecessit altera editio Jacobi Sirmondi Pariensis anni 1619. Horum aliqua carmina inseruit actis Eugenii ad diem XIII Novembris Joannes Tamaius Salazarius. Poetica sane ejus facultas 8 pro captu illius temporis tam ex his apparet, quam ex carmine quodam artificiose elaborato, quod ex ms. codice Michaelis Ruizii Agrazii dedit nobis Ambrosius Morales lib. XII, cap. 34, in quo singulorum versuum initiales et postremae litterae EUGENIUS MISELLUS conficiunt 10 .
 
 
-[0351A] {#pl.87.0351a}
+[351A] {#pl.87.351a}
 Michael enim Ruizius Azagra paraverat olim editionem horum Dracontii et Eugenii carminum ex codice Gothico ante septingentos annos, ut ipse credebat, scripto, quae quidem cunt epistola ejus ad Decanum et Capitulum Toletanae Ecclesiae Kalendis Aprilis 1577, data, vidimus in mss. bibliothecae Villumbrosanae tomo VII Miscellaneorum. Adjunxerat et breves notulas: non utique a veteri proposito edendi deterritus notitia duarum editionum quae praecesserant, Gallicae et Germanicae: de quibus certior factus fuit ex Belgio a Benedicto Aria Montano; cum exemplum Parisiense ad se transmissum agnoverit mutilum sane et incorrectum editum fuisse, ac in eo alterum Dracontii librum, et epistolam Eugenii, praefationemque deesse; sed omnia haec supplevit editione sua Sirmondus, correctiore, ut existimo, quam illa esset ab Azagra promissa. Nescio autem an Sirmondianam hanc praecesserit Joannis Weitzii alia, adjectis ejus notis, cujus ipse meminit ad S. Hilarii Pictaviensis Genesim Francofurti anno 1625 editam. Thomas sane Reinesius, vir singularis eruditionis, hanc editionem alicubi 11 laudans, Sirmondiana priorem facit.
 
 
-[0351B] {#pl.87.0351b}
+[351B] {#pl.87.351b}
 More autem suo Pseudo Julianus, hoc est incautus et immemor, id quod priori Eugenio Ildephonsus, posteriori ipse attribuit 12 : dum non solum magnum poetam in quo se continere debuit, sed et magnum astrologum vocat, confundens utriusque inter se laudes. Posterior enim poeta, prior autem astrologiae doctrina insignis fuit.
 
 
-[0352A] {#pl.87.0352a}
+[352A] {#pl.87.352a}
 Missam S. Hippolyti martyris scripsisse etiam dicitur instante Protasio Tarraconensi metropolitano; ad quem data epistola XX Maii aera 686, hoc est anno 648, exstare dicitur in codice gothico Ms. S. Aemiliani cucullati, qui hodie ad regiam Scorialensem bibliothecam pertinet 13 .
 Merae autem nugae impostoris Pseudo-Juliani hae sunt, quae his verbis ejusdem supposititii Chronici continentur 15 : S. Eugenius correxit Itinerarium provinciarum factum jussu Trajani Antonini Augusti et senioris Theodosii imperatoris. Nam quidquid de Itinerarii istius auctore, inter varios omnium aetatum scriptores nunquam non controverso 16 , divinare huic fabulatori eruditum antiquitatis hominem ridicule ostentanti licuerit: nullo tamen veteri monumento, sive inciso, sive fuso, sive scripto, usquam unquam auditum lectumve fuisse credimus Antoninum aliquem, sive Pium, sive Philosophum, multoque minus iis inferiores Trajani sibi adaptasse nomen. Leguntur quidem passim inscripti lapides Pii 17 , quibus sese Hadriani filium, Trajani nepotem, Nervae pronepotem Philosophique 18 , quibus Antonini Pii filium, Hadriani nepotem, Trajani pronepotem, Nervae abnepotem vocant: hoc tamen fuit familiam, seu adoptionis honorem jactare ac posteris transmittere; non tamen ita sese nuncupatos ostendere velle.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Videtur hoc loc Noster sanctas Innumerabilium (ita enim vocantur), sed Innominatorum, Martyrum Caesaraugustanorum massas, confundere cum duodeviginti ejusdem urbis martyribus quorum laudes panxit, et nomina quae metro claudi poterant expressit Prudentius, Peristeph., Hymn. XVIII. (MM. Caesaraug ) Quintanadueñas Santos de Toledo, siglo VII, dia XIII de Nov. Idem Quintanadueñas et Tamaius, hoc die. In Collect. veter. carm. ad finem edit. ejus operum. Vide Moralem, lib. XII, cap. 34, principio; Marian., lib. VI, cap. 9; Padilla, centur. VII, cap. 45. Habetur in novissima Matritensi sanctorum Patrum Collectione 1782, de qua mox tom. I, pag. 34, Cindasuintho, non Reccesuintho inscripta. Epistolam Eugenii ad regem (Reccesvinthum forte aut Chindasvinthum) de emendatione Dracontii inter apographa nostra habemus ex codice Gothico bibliothecae Toletanae. Item praefationem ad idem opus versibus scriptam, licet ἀκέφαλον. Ac tandem recapitulationem septem dierum, ad finem libri Dracontii appensam. [CARD. DE AGUIR] 6 . Ult. cap., De aetate poetar. latin. Poematiωn Eugenii III Toletani sesquicenturiam cum triplici ejusdem Epitaphio, praeter Eugenii Miselli acrostichida; necnon cum Epistola ad Protasium, atque alia ad Braulionem Caesaraugustanum, e pervetusto Legionensis Ecclesiae codice a Cl. Fr. Emm. Risco Augustiniano Hispaniae sacrae Florezii continuatore ab anno 1775 primum evulgata; cumque aliis bene multis e Toletano Ruizio-Azagrensi codice et aliunde haustis, corrasisque; et cum eruditis notis primus omnium splendidis typis edi curavit excellentissimus atque illustriss. dominus Franciscus Antonius de Lorenzana et Butron archiepiscopus Toletanus Hispaniarum primas in amplissima sanctorum Patrum Toletanorum Collectione Matritensi anno 1782 et 1785. Ejusdem ussu atque impensis procurata, duobus voluminibus fol. Eugenii III Toletani poemata emaculare tentavit Barthius Adversar. lib. LI, c. 5, ibique nonnulla expendit ejusdem loca, fontesque unde hausta sunt indicat, haec insuper de ipsius ingenio ac lectione addens: Fuit autem apud Eugenium aliquod ingenium et lectio quoque non poenitenda; quae tamen ambo gurges barbariae saeculi faece poene oblimavit. Felicior mihi in iambicis et trochaicis quam in epicis visus semper est. Exemplo sint frustum in Lamento de adventu propriae senectutis: Crudelis aetas, etc., atque in De brevitate vitae: Criminum mole gravatus, etc. Habemus penes nos, ex codice supra laudato, poematiorum Eugenii sesquicenturiam; inter quae lepidissima multa, et nullo non sale condita: quae aliquando e tenebris situque, in queis tandiu latuerunt, emersura speramus. Simulque epistolam quamdam ad Protasium episcopum. [CARD. DE AGUIRRE] 9 . Illud carmen videsis infra, in vita S. Eugenii.[EDIT.] Epist. 7 ad Daumium, pag. 18 In Chronico num. 320. Epigramma illud inter opera S. Eugenii require, honoratissime lector. [EDIT.]
 
 
-[0351B] {#pl.87.0351b}
+[351B] {#pl.87.351b.2}
 Quintanadueñas, ubi supra.
 Exstat item in Regia Bibliotheca Matritensi hujus Eugenii ad Protasium Epistolae exemplum e Toletana veterum opusculorum Cl. Joannis Baptistae Perezii collectione mutuatum; in qua totidem verbis atque in novissima Poematiωn Eugenii editione legitur: Missam sancti Hippolyti vel orationes, si nobis oratu vestro vita comes adfuerit, ut potuero pro vestra jussione parabo. Fugisse tamen videtur clarissimi Matritensis editoris diligentiam Eugenii poemation inscriptum Epitaphium (id est Epigramma) conjugale in vetusto Escurialensi Fori Judicum codice Lit. M, Plut. III, num. 2, anno 1188, ut in eodem legitur, exarato exstans 14 .
 
 
-[0351C] {#pl.87.0351c}
+[351C] {#pl.87.351c}
 Item in Londinensi poetarum Latinorum sylloge 1713, pag. 1574, prioris numerationis, col. 2, habetur elegans Hexadecastichon elegiacum De Scaeva, Rufino et Ati, in quo eorum patria, genus, aetas, mors, resque ab iisdem gestae pulchre describuntur, sub hac rubrica: EUGENII V. C. ( Viri consularis, seu clarissimi ). Hic autem EUGENIUS ex mea conjectura NOSTER quode agimus, sive TOLETANUS est: itidem ac DOMINUS EVANTIUS v. c., cui continuo in eadem sylloge inscribitur heptastichon De ambigenis, in Toletano quoque Ruizii-Azagrae codice exstans, et in novissima SS. PP. Toletanorum Editione, t. I, pag. 30, inter EUGENII NOSTRI poematia relatum, EVANTIUS procul dubio ille, sive EFANTIUS Toletanus archidiaconus est, Ilde honsi ejusdem Ecclesiae praesulis coaevus patratorumque ab eo miraculorum testis, cujus postea mentio incidet. Ac si carmen De ambigenis, licet EVANTIO inscriptum, TOLETANO EUGENIO tribuimus: cur non potius eidem poemation De Scaeva, Rufino et Ati tribuamus, cum expressum EUGENII nomen in fronte gerat? Demum in Bibliothecae Cottonianae Historia eidem praefixa pag. XXXV, col. 2 memoratur codex Psalterii Davidici ante mille et amplius annos exaratus, eique assutus dicitur quinternio satis antiquus cum hac epigraphe: Oratio Eugenii Toletani, versibus; cujus initium: Rex Deus inmense quo constat machina mundi, Quod miser imploro Tu Christe perfice clemens, etc. Quae corte non abludunt ab Eugenii Toletani genio. Num. 329, ad an. 659. Flodoardus, lib. I Histor. Rhemens., cap. I, Aethico tribuit. Videndi Vossius, D. H. L. lib. III, pag. 691. Barthius, lib. XLV Advers. 13. Userius, De Britann. Eccl. origin., cap. V, pag. 78. Simlerus ad Aethici Itiner. Schotus ad hoc Antonini Itiner. a Surita illustratum. Apud Onuphrium, lib. II, Fastor. pag. 339 et seqq., et in Thes. Gruter. Apud eumdem Onuphrium, pag. 345, et in Thes. Gruter.

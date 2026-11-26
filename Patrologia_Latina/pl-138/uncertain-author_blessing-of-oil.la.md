@@ -1,17 +1,17 @@
 ---
-id: pl.138.819
-sigla: pl.138.blessing-of-oil
+id: pl.138.819.la
+work: pl.138.819
 title: "Blessing of oil"
-work: "Blessing of oil"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1065D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/819.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Blessing of oil
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1065D  
-
 [138] {#pl.138.138}
 Benedictio olei
 BENEDICTIO OLEI.
@@ -156,6 +155,6 @@ Media nocte surgendum est; dicuntur novem psalmi cum responsoriis, tres lectione
 Ipsa expleta tangit singulis nares et aures de sputo, et dicit: Epheta, quod est adaperire in odorem suavitatis. Tu autem effugare diabole, adpropinquabit enim judicium Dei. Postea tangit de oleo sancto scapulas et pectus, et dicit: Abrenuntias satanae? R\. Abrenuntio: et omnibus pompis ejus: R\. et omnibus operibus ejus? R\. Et ego te linio oleo salutis in Christo Jesu nostro propitiatus in vitam aeternam, pax tibi. Hac expleta, ambulet id circuitum inposita manu super capita eorum decantando excelsa voce: Credo in Deum, vertit se ad feminas, et facit similiter. Postea dicitur eis ab archidiacono: Orate electi, flectite genua, et post paululum dicit: Levate, complete orationem vestram in unum, et dicite amen; et respondent omnes amen. Iterum admonentur ab archidiacono his verbis: Caticumini recedant; si quis caticuminus est, recedat; omnes caticumini exeant foras. Iterum dicit diaconus: Filii karissimi revertimini in locis vestris expectantes horam, qua possit circa vos Dei gratia baptismi operari. Hora nona ingrediuntur in sacrarium sacerdotes et levitae, et induunt se vestimentis, cum quibus vigilias celebrare debent, et accenso cereo procedunt omnes simul de sacrario cum ipso cereo in ecclesiam cum silentio, nihil canentes, et ponitur in candelabre ante altare, et unus diaconus rogat unum de sacerdotibus vel levitis, qui ibidem revestiti adstant, pro se orare; et ut surrexit, dicit ipse diaconus: Dominus vobiscum. R\. Et cum spiritu tuo. Et dicit orationem istam:
 
 
-[1065D] {#pl.138.1065d}
+[1065D] {#pl.138.1065d.2}
 In cod. Vind. th. 277. saec. XII vel XIII, alio sequentia adduntur.
 Et non peragatur conclusio; item benedictio ejusdem olei: « Domine qui studio salutis humanae creaturis tuis vim benedictionis indidisti, ut animarum nostrarum sanctificationis utilitas creaturarum etiam corporalium ministerio nostris salus temporibus tribueretur; infunde sanctificationem tuam huic oleo, ut quae unxerit membra, fugatis insidiis adversariae potestatis susceptione praesentis olei Spiritus sancti gratia salutaris debilitatem expellat, et plenam conferat sospitatem in nomine Domini nostri Jesu Christi. » Et non peragatur conclusio. Item benedictio ejusdem olei ad omnem languorem quocunque tempore, et nulla in hujus olei benedictione conclusio dicatur antequam subinferatur. « Per quem haec omnia, Domine, semper bona creas. In tuo nomine, Deus Pater omnipotens, et Jesu Christi filii tui Domini nostri signo et in virtute Spiritus sancti hanc creaturam olei exorcizamus. » Hic dicatur: « Per quem, » etc. Tota missa in M. R. orationes autem sequentes peraeque eaedem in Pontificali R. leguntur.

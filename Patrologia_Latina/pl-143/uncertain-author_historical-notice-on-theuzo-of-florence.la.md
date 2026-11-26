@@ -1,17 +1,17 @@
 ---
-id: pl.143.1634
-sigla: pl.143.historical-notice-on-theuzo-of-florence
+id: pl.143.1634.la
+work: pl.143.1634
 title: "Historical notice on Theuzo of Florence"
-work: "Historical notice on Theuzo of Florence"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1634.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on Theuzo of Florence
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Uncertain author  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia historica
 NOTITIA HISTORICA( Annales Camaldulenses, tom. II, pag. 163.)

@@ -1,17 +1,17 @@
 ---
-id: pg.080.1834
-sigla: pg.80.dissertation-on-the-life-and-writings-of-theodoret-dissertat
+id: pg.080.1834.grc
+work: pg.080.1834
 title: "Dissertation on the Life and Writings of Theodoret (Dissertatio de Vita et Scriptis Theodoreti)"
-work: "Dissertation on the Life and Writings of Theodoret (Dissertatio de Vita et Scriptis Theodoreti)"
 creator: "Theodoret of Cyrus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 80"
+authority-type: father
+edition: "PG 80"
 columns: "35–65"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1834.xml)"
 status: current
-anchors: "sigla.reference — {#pg.80.colN}"
+anchors: "migne-column — {#pg.80.colN}"
 ---
 
 # Dissertation on the Life and Writings of Theodoret (Dissertatio de Vita et Scriptis Theodoreti)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.80.colN}"
 **Author**: Theodoret of Cyrus  
 **Series**: PG 80  
 **Columns**: 35–65  
-
 [35] {#pg.80.35}
 
 ### Idem in librum II Regum, quæst. XLIII, de hymno loquens, seu cantico Davidis ob victoriam.

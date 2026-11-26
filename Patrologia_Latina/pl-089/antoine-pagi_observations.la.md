@@ -1,50 +1,49 @@
 ---
-id: pl.089.7314
-sigla: pl.89.observations
+id: pl.089.7314.la
+work: pl.089.7314
 title: "Observations"
-work: "Observations"
 creator: "Antoine Pagi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
-columns: "89–0045A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 89"
+columns: "89–45A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7314.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Observations
 
 **Author**: Antoine Pagi  
 **Series**: PL 89  
-**Columns**: 89–0045A  
-
+**Columns**: 89–45A  
 [89] {#pl.89.89}
 Observationes
 ANTONII PAGI OBSERVATIONES.
 Sedente Romae Joanne VI papa, sancti Wilfridi causa ventilari iterum ab episcopis coepta. Exsulaverat ille a sede sua Eboracensi jam ab anno 692, et dudum Sergius papa eum restituendum decreverat; sed Aldfridus Northumbriae rex, et Brithualdus Cantuariae archiepiscopus hactenus moras nectendo, pontificis jussa suspenderant: nunc vero pietatis speciem praetexentes, episcoporum concilium cogunt: eo Wilfridum vocant, conanturque eum, quem vi expulerant, vel blandimentis ad libitum suum inflectere, vel si non consentiret, opprimere. Rem gestam narrat Eddius in ejus Vita, cap. 44: Alfredo rege cum sancto Berthualdo archiepiscopo et totius pene Britanniae episcopis congregata synodo in campo, qui dicitur Onestrefelda (hodie Nestrefeld, qui locus quinque milliaribus distat a Ripo versus boream); deinde legatis ad praesentiam sancti Wilfridi episcopi missis, rogantibus humiliter, ut eorum obtutibus dignaretur praesentari, promittentes per nuntios suos statuta canonica de fraude antiqua rationem se reddituros, si ad illorum conventum non negaret pervenire, etc. Postquam vero in locum ubi synodalis disputatio debuerit esse, conveniret; deinde non ita contigit, sicut ei promissum fuerat: sed multae et magnae altercationum quaestiones ab eis exortae emerserunt, maxime ab illis pontificibus Ecclesiarum (quibus spoliatus fuerat Wilfridus): cum voluntate tamen Alfridi regis et consensu quorumdam abbatum id fecisse (Episcopos istos) non dubium habetur, qui pacem Ecclesiarum, avaritia instigante, nullatenus habere concupiverunt, et multa falsa objicientes, quae nulla ratione veritatis comprobare potuerunt; insuper secundum statuta et jussiones Theodori archiepiscopi censendum pontificem nostrum confirmaverunt, etc.
 
 
-[0042D] {#pl.89.0042d}
+[42D] {#pl.89.42d}
 Wilfridus deinde multis et duris sermonibus eorum pertinaciam obstinationis, quia per viginti et duos annos apostolicam potestatem non timuerunt contentiose resistendo exercere, increpavit. Hinc habemus tempus quo celebrata est synodus Onestrefeldensis. Nam sub finem anni 679 episcopi Britannici in synodo sub Egefrido Northumbriae rege congregati coeperunt sese immorigeros exhibere praeceptis apostolicae sedis circa causam Wilfridi: Postquam, inquit Eddius, cap. 32, quaedam difficilia sibi et suae voluntati contraria lecta audiverunt, contumaciter respuerunt, etc.; quare hujusce contentiosae pertinaciae annus 22 completus est sub finem anni 701, et hoc anno vere saltem habita haec synodus. Nec obstat quod dixerit in hac synodo Wilfridus, Nonne sine aliquo reatu suspicionis offendiculum faciam cunctis audientibus nominis mei divulgationem, qua episcopi vocabulo, quamvis indignum, per 40 prope annos nuncupabar? Nam non solum qui 38 annos in episcopatu exegit, sed qui 35 aut 36, dici potest per 40 prope annos episcopum fuisse; nullum enim annum determinatum signat haec locutio.
 
 
-[0043B] {#pl.89.0043b}
+[43B] {#pl.89.43b}
 Gesta hujus synodi sic narrare pergit Eddius: Unus ex ministris regis pontifici nostro valde devotus, quem ille a primaevo vagientis aetatulae incunabulo enutrivit, ex tentorio regis latenter erupit . . . dicens: Hac omnino fraude te moliuntur decipere, ut primitus per scriptionem propriae manus confirmes eorum tantummodo judicium . . . ut postquam isto alligatus fueris districtionis vinculo, de caetero imposterum permutare nullatenus queas. Ita siquidem erit illorum judicii apertio, ut quidquid in Ultra-Umbrensium aliquando terra possidere visus fuisti, vel in episcopatu, vel in monasteriis, vel in qualibet re, cuncta dimittas; et si quid in Merciorum regno subsecutus eras sub Ethelredo rege, omnia reddendo archiepiscopo coacte relinquas, ab ipso donandum cui vult: et ad postremum temetipsum dotando, de tuo tu sanctitatis honore cum subscriptione degraderis . . . Ad ultimum dum diutius multis agnoscentibus causam celare non poterant, primo dixerunt (inimici scilicet Wilfridi) Sanctum famulum Dei omnibus facultatibus spoliare taliter velle, ut nec in Ultra-Umbrensium regno, nec in Merciorum minimam quidem unius domunculae portiunculam haberet. Hujus autem judicii inclementia ab archiepiscopo et rege diffinita, et ipsos jam inimicos horruit, dicentes impium esse, tam famosum virum in circuitu nationibus absque ullo capitali crimine omnibus bonis suis privare. Novissimum vero aliquid humanius pertractantes censuerunt, ut monasterium tantummodo, quod construxit (Wilfridus) in Rypis, et dudum cum omnibus ad illud pertinentibus, sancto Petro donans commendaverit, perceptumque privilegium a sancto Agathone papa abbati familiaeque ibidem conversatae detulit; redderent in possessionem, ea tamen interposita dictione, ut propria manus conscriptione firmiter contestaretur, quod illic quietus consederet, septa monasterii absque licentia regis non transmearet, nec aliquid sacerdotalis officii attingeret; sed ut suum de semetipso (quod dictu horribile erat) gradum honoris abjiceret, sub testimonio confirmationis plurimum cogentes compulerunt.
 
 
-[0043D] {#pl.89.0043d}
+[43D] {#pl.89.43d}
 Quo audito, sanctus Wilfridus episcopus noster constanter et intrepida voce elevata locutus erat, dicens: Qua ex causa me compellitis, ut tam lugubri calamitatis miseria in memetipsum gladium dirae interfectionis, hoc est subscriptionem propriae damnationis, convertam? . . . Sed de hac noviter orta quaestione, qua me vos sanctitatis habitum violare estis conati, fiducialiter sedem appello apostolicam . . . . . Haec audientes archiepiscopus et rex dixerunt: Modo utique culpabilis factus a nobis notatus damnetur, quod magis illorum (scilicet Romanorum) quam nostrum eligit judicium, etc. Post has sermocinationes, inquit Eddius, cap. 45, solvitur inutile concilium ex utraque parte, etc., noster autem sanctus pontifex pergens devenit ad Ethelredum regem, denuntians ei cunctam dirae locutionis infestationem, quae a praesulibus contra illius praeceptum illata erat. Promisit autem rex se Romam nuntios proprios vel scripta praemissurum, et inimici sancti Wilfridi annuntiabant interim eum et socios a sorte fidelium esse segregatos, et vasa Dei quibus vescebantur, lavari prius, quasi sorde polluta, jubebant, antequam ab illis contingerentur, ait Eddius, cap. 46, qui cap. sequenti subdit, Wilfridum cum suis navem ascendisse, et ad sedem apostolicam venisse, primo vere scilicet, et mari aperto, ut conjicere licet.
 
 
-[0044A] {#pl.89.0044a}
+[44A] {#pl.89.44a}
 Anno Christi 704 S. Wilfridi causa coram Joanne papa examinata, accusationum capita excussa, isque innocens pronuntiatus. Baronius quidem Wilfridi protectionem Romanam, ejusque absolutionem in annum sequentem, quo Joannes VII Ecclesiam Romanam administrabat, refert. Verum recte observat Malmesburiensis, lib. III de Gest. pontif. Angl., p. 266, Wilfridum jam septuagenarium mare transisse, Urbemque introiisse, ideoque hoc vel superiori anno, cum Wilfridus, teste Eadmero in ejus Vita, quod et ex Eddio etiam colligitur, natus sit anno 634. Eddius in ejus Vita, cap. 50, ait: Per plura spatia dierum et mensium ab omni piaculo scelere degradandi pure perfecteque excusatus probabilis sanctus pontifex noster apparuit. Nam per menses quatuor, et septuaginta conciliabula sanctissimae sedis, de fornace ignis examinandi (vel examinandus) apostolica potestate hoc modo auxiliante purificatus (ut dicam) evasit; recitatumque breviter, quia in sancto pascha, tertia die, ter beatissimi Agathonis synodus adversum pravitates haereticorum cum CXXV orthodoxis episcopis constituta est: ex quibus unusquisque pro sua provincia et civitate veram fidem confessus est, et subscriptione sua confirmavit, . . . qui per 40 et 50 amplius annos Episcopatus officio fungebatur . . . et ideo digni sunt poenas luere, in ima carceris angustia usque ad finem mortis incarcerati, accusatores scilicet ejus, ut nonnulli dixere. Quibus ex verbis aliqui perperam deduxere inde certo constare synodum Romanam sub Joanne VI hoc anno absolutam fuisse. Nam haec locutio 40 et amplius annos non minus annum 41 currentem, quam 42 aut 43 designare potest. Sed alia mox momenta afferemus, quibus constabit hanc Synodum huic anno necessario alligandam esse.
 
 
-[0044C] {#pl.89.0044c}
+[44C] {#pl.89.44c}
 Tandem Eddius cap. 50 refert sententiam absolutionis Wilfridi a Joanne VI prolatam: B. Wilfridus, Deo amabilis episcopus, in quo nullam criminis per tot conciliabula nostra examinando tam diligenter objectionem invenimus, B. Petri apostoli et apostolorum principis auctoritate, qui habet potestatem solvendi ligandique, ab occultis delictis exsolutus sit. Tum, cap. 51, epistolam, seu decretum Joannis papae ad Ethelredum regem Merciorum, et Alfridum Deirorum et Berniciorum, id est Northumbriae regem, scriptam producit, qua eosdem monet, Wilfridum fuisse absolutum, saltem provisorie, donec, inquit Joannes, ipsae principales personae, de quibus contentio exorta est, praesentes adfuerint (Romae scilicet), quas necesse erat, ut contentio finem accipiat, advenire et consedere; et idcirco admonemus Berthualdum praesulem S. Cantuariorum Ecclesiae, quem auctoritate principis apostolorum archiepiscopum ibidem confirmavimus reverentissimum (haec confirmatio Anastasium in errorem induxit: scripsit enim Berthualdum fuisse a Sergio consecratum; cum tamen confirmatus tantum fuerit a Joanne VI multis post ejusdem Berthualdi ordinationem annis) ut synodum convocet una cum Wilfrido episcopo: at concilio regulariter celebrato, Bozam (Eboracensem) atque Joannem (Haugustaldensem) episcopos in Synodum faciat advenire, vocesque partium audiat, ut haec causa synodaliter terminetur; et si non possit, ad hanc sedem apostolicam simul occurrant, ut ampliori concilio flagitetur ac decidatur, etc. Sed loco flagitetur, videtur legendum, agitetur. Cum igitur Joannes papa ad Ethelredum regem de absolutione Wilfridi, et de iis, quae agenda restarent, litteras scripserit, isque anno Christi 704 regnum abdicarit, ut tam ex Beda quam ex auctoribus Anglicis supra citatis liquet, certum est, non tantum Joanne VI Romanae Ecclesiae praesidente causam Wilfridi agitatam esse, sed etiam synodum ad eam decidendam coactam. hoc anno finem accepisse.
 
 
-[0045A] {#pl.89.0045a}
+[45A] {#pl.89.45a}
 Beda, lib. V, cap. 20, uno tenore recitat, quae contigere in causa S. Wilfridi; sed quia strictim et breviter res narrat, non mirum si Baronius, destitutus quibus nunc abundamus subsidiis, discernere non potuerit, an synodus Romana, in qua Wilfridus absolutus, Joanne VI aut Joanne VII sedente, quove anno celebrata fuerit, et suspicatus sit, actum in ea de canonibus in Quini-sexta synodo ad sextam generalem adjectis; cum tamen certum sit, lecta quidem esse in synodo Romana anno 704 habita, quaedam contenta in concilio Romano contra Monothelitas ab Agathone papa coacto, sed ea tantum quae ad causam Wilfridi facerent, non vero ad Monothelitarum damnationem.

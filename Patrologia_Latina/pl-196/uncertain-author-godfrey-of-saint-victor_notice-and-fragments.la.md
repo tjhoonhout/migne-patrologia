@@ -1,17 +1,17 @@
 ---
-id: pl.196.2409
-sigla: pl.196.notice-and-fragments
+id: pl.196.2409.la
+work: pl.196.2409
 title: "Notice and fragments"
-work: "Notice and fragments"
 creator: "Uncertain author; Godfrey of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2409.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Notice and fragments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Uncertain author; Godfrey of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notitia et fragmenta
 NOTITIA ET FRAGMENTA.
@@ -47,5 +46,5 @@ Ad calcem operis, fol. 221: Praeconium metricum divi Augustini, quod ita incipit
 Ita autem persequitur historiographus ms. Sancti Victoris Parisiensis, pag. 102 Historiae suae: « Habentur etiam de eo alia opuscula rhythmicis iisdem versibus edita, et quidem Canticum ad Deiparam Virginem, Planctus beatae Mariae Virginis, et Praeconium de sancto Augustino episcopo et Ecclesiae doctore. Itemque: Sermones triginta et unus in variis anni solemnitatibus apud nos habiti; quae omnia mss. servat bibliotheca nostra. In archivis Ecclesiae nostrae anno 1194, Godefridus sacrista cum Roberto abbate, Anselmo priore et Guillelmo subpriore subscriptus legitur, nec alius apud nos ejusdem nominis ea aetate reperitur: quo pateat eum officio subprioris cessisse anno 1186, ut in Annalibus nostris observavimus, et supremum diem clausisse post annum praefatum 1194, idque undecimo Kalendas Decembris, uti in Necrologio Victorino commendatur his verbis: Obiit Godefridus sacerdos canonicus noster professus. » Haec nos ferme verbotenus ex ms. Historia abbatiae regalis Sancti Victoris Parisiensis, quam scripsit Joannes de Tolosa, ejusdem Ecclesiae canonicus.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Id est monte S. Genovefae.

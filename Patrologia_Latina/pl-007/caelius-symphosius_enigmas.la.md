@@ -1,25 +1,24 @@
 ---
-id: pl.007.3653
-sigla: pl.7.enigmas
+id: pl.007.3653.la
+work: pl.007.3653
 title: "Enigmas"
-work: "Enigmas"
 creator: "Caelius Symphosius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
-columns: "7–0298A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 7"
+columns: "7–298A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3653.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Enigmas
 
 **Author**: Caelius Symphosius  
 **Series**: PL 7  
-**Columns**: 7–0298A  
-
+**Columns**: 7–298A  
 [7] {#pl.7.7}
 Aenigmata
 COELII SYMPHOSII AENIGMATA.
@@ -28,7 +27,7 @@ Haec quoque Symphosius de carmine lusit inepto; Sic tu, Sexte, doces, sic te del
 ### 1. Graphium sive stylus.
 
 
-[0289C] {#pl.7.0289c}
+[289C] {#pl.7.289c}
 1. Graphium sive stylus.
 De summo planus, sed non ego planus in imo, Versor utrinque manu, diversa et munera fungor; Altera pars revocat quicquid pars altera fecit.
 
@@ -39,14 +38,14 @@ Littora semper amo, ripis vicina profundis, Suave canens Musis; nigro perfusa co
 ### 3. Annullus cum gemma.
 
 
-[0289D] {#pl.7.0289d}
+[289D] {#pl.7.289d}
 3. Annullus cum gemma.
 Corporis extremi non magnum pondus adhaesi; Ingenitum dicas, ita pondere nemo gravatur: Una tamen facies, plures habitura figuras.
 
 ### 4. Clavis.
 
 
-[0290B] {#pl.7.0290b}
+[290B] {#pl.7.290b}
 4. Clavis.
 Virtutes magnas de viribus affero parvis. Pando domos clausas: iterum sed claudo patentes; Servo domum domino: sed rursus servor ab ipso.
 
@@ -61,7 +60,7 @@ Terra mihi corpus, vires mihi praestitit ignis: Alta domus quaero, sedes est sem
 ### 7. Fumus.
 
 
-[0290C] {#pl.7.0290c}
+[290C] {#pl.7.290c}
 7. Fumus.
 Sunt mihi, sunt lacrymae, sed non est causa doloris. Est iter ad coelum, sed me gravis impedit aer; Et qui me genuit, sine me non nascitur ipse.
 
@@ -76,14 +75,14 @@ Ex alto venio, longa delapsa ruina. De coelo cecidi medias transmissa per auras:
 ### 10. Glacies.
 
 
-[0290D] {#pl.7.0290d}
+[290D] {#pl.7.290d}
 10. Glacies.
 Unda fui quondam, quod me cito credo futuram: Nunc rigidi coeli duris connexa catenis, Nec calcata pati possum, nec nuda teneri.
 
 ### 11. Flumen et piscis.
 
 
-[0291A] {#pl.7.0291a}
+[291A] {#pl.7.291a}
 11. Flumen et piscis.
 Est domus in terris, clara quae voce resultat: Ipsa domus resonat, tacitus sed non sonat hospes; Ambo tamen currunt, hospes simul et domus una.
 
@@ -98,7 +97,7 @@ Longa feror velox formosae filia silvae, Innumera pariter comitum stipante cater
 ### 14. Pullus in ovo.
 
 
-[0291B] {#pl.7.0291b}
+[291B] {#pl.7.291b}
 14. Pullus in ovo.
 Mira tibi referam nostrae primordia vitae. Nondum natus eram, nec eram tum matris in alvo: Jam posito partu, natum me nemo videbat.
 
@@ -117,7 +116,7 @@ Pallas me docuit texendi nosse laborem. Nec pepli radios poscunt, nec licia tela
 ### 18. Cochlea.
 
 
-[0291C] {#pl.7.0291c}
+[291C] {#pl.7.291c}
 18. Cochlea.
 Porto domum mecum, semper migrare parata, Mutatoque solo non sum miserabilis exsul, Sed mihi consilium de coelo nascitur ipso.
 
@@ -136,7 +135,7 @@ Caeca mihi facies atris obscura tenebris. Nox est ipsa dies, nec sol mihi cernit
 ### 22. Formica.
 
 
-[0291D] {#pl.7.0291d}
+[291D] {#pl.7.291d}
 22. Formica.
 Provida sum vitae, duro non pigra labori, Ipsa ferens humeris securae praemia brumae: Nec gero magna simul, sed congero multa vicissim.
 
@@ -151,7 +150,7 @@ Non bonus agricolis, non frugibus utilis hospes: Non magnus forma, non recto nom
 ### 25. Mus.
 
 
-[0292A] {#pl.7.0292a}
+[292A] {#pl.7.292a}
 25. Mus.
 Parva mihi domus est, sed janua semper aperta. Exiguo sumptu furtiva vivo sagina. Quod mihi nomen inest, Romae quoque consul habebat.
 
@@ -170,7 +169,7 @@ Nox mihi dat nomen primo de tempore noctis. Pluma mihi non est, cum sit mihi pin
 ### 29. Ericius.
 
 
-[0292B] {#pl.7.0292b}
+[292B] {#pl.7.292b}
 29. Ericius.
 Plena domus spinis, parvi sed corporis hospes, Incolumi dorso telis confixus acutis. Sustinet armatas segetes habitator inermis.
 
@@ -189,7 +188,7 @@ Moechus eram regis, sed lignea membra sequebar; Et Cilicum mons sum, sed non sum
 ### 33. Lupus.
 
 
-[0292C] {#pl.7.0292c}
+[292C] {#pl.7.292c}
 33. Lupus.
 Dentibus insanis ego sum, qui vinco bidentes, Sanguineas quaerens praedas victusque cruentos Multa cum rabie: vocem quoque tollere possum.
 
@@ -208,7 +207,7 @@ Setigerae matris foecunda natus in alvo, Desuper ex alto virides exspecto sagina
 ### 37. Mula.
 
 
-[0292D] {#pl.7.0292d}
+[292D] {#pl.7.292d}
 37. Mula.
 Dissimilis patri, matri diversa figura, Confusi generis, generi non apta propago, Ex aliis nascor, nec quicquam nascitur ex me.
 
@@ -223,7 +222,7 @@ Quattuor insignis pedibus, manibusque duabus, Dissimilis mihi sum, quia sum non 
 ### 40. Papaver.
 
 
-[0293A] {#pl.7.0293a}
+[293A] {#pl.7.293a}
 40. Papaver.
 Grande mihi caput est, intus sed membra minuta: Pes unus solus, sed pes longissimus unus: Et me somnus amat, proprio nec dormio somno.
 
@@ -242,7 +241,7 @@ Pendeo, dum nascor: rursus pendendo tumesco. Pendens commoveor ventis, et nutrio
 ### 44. Cepa.
 
 
-[0293B] {#pl.7.0293b}
+[293B] {#pl.7.293b}
 44. Cepa.
 Mordeo mordentes, ultro non mordeo quemquam; Sed sunt mordentem multi mordere parati: Nemo timet morsum, dentes quia non habeo ullos.
 
@@ -257,7 +256,7 @@ Magna quidem non sum, sed inest mihi maxima virtus. Spiritus est magnus, quamvis
 ### 47. Thus.
 
 
-[0293C] {#pl.7.0293c}
+[293C] {#pl.7.293c}
 47. Thus.
 Dulcis odor nemoris flamma fumoque fatigor: Et placet hoc superis, medios quod mittor in ignes, Cum mihi peccandi meritum natura negarit.
 
@@ -276,7 +275,7 @@ Herba fui quondam viridi de gramine terrae; Sed chalybis duro mollis praecisa me
 ### 51. Mola.
 
 
-[0293D] {#pl.7.0293d}
+[293D] {#pl.7.293d}
 51. Mola.
 Ambo sumus lapides, una sumus, ambo jacemus; Quam piger est unus, tantum non segnis it alter. Hic manet immotus, non desinit ille moveri.
 
@@ -295,7 +294,7 @@ Exiguum corpus, flexu mucronis adunci Fallaces escas medio circumfero fluctu: Bl
 ### 55. Acus.
 
 
-[0294A] {#pl.7.0294a}
+[294A] {#pl.7.294a}
 55. Acus.
 Longa, sed exilis, tenui producta metallo, Mollia duco levi comitantia vincula ferro: Et faciem laesis, et nexum reddo solutis.
 
@@ -310,7 +309,7 @@ In caput ingredior, qui de pede pendeo solo: Vertice tango solum: capitis vestig
 ### 58. Capillus.
 
 
-[0294B] {#pl.7.0294b}
+[294B] {#pl.7.294b}
 58. Capillus.
 Findere me nulli possunt, praecidere multi. Sed sum versicolor, albus quandoque futurus. Malo manere niger: minus ultima fata verebor.
 
@@ -329,7 +328,7 @@ Stat nemus in lymphis, stat in alto gurgite silva, Et manet in mediis undis immo
 ### 62. Spongia.
 
 
-[0294C] {#pl.7.0294c}
+[294C] {#pl.7.294c}
 62. Spongia.
 Ipsa gravis non sum, sed aquae mihi pondus inhaeret; Viscera tota tument patulis diffusa cavernis. Intus lympha latet, sed non se sponte refundit.
 
@@ -348,7 +347,7 @@ De pecudis dorso pecudes ego terreo cunctas, Obsequium reddens moderati lege dol
 ### 66. Laterna.
 
 
-[0294D] {#pl.7.0294d}
+[294D] {#pl.7.294d}
 66. Laterna.
 Cornibus apta cavis, tereti perlucida gyro, Lumen habens intus divini sideris instar, Noctibus in mediis faciem non perdo dierum.
 
@@ -363,7 +362,7 @@ Nulla mihi certa est, nulla est peregrina figura. Fulgor inest intus radianti lu
 ### 69. Clepsydra.
 
 
-[0295A] {#pl.7.0295a}
+[295A] {#pl.7.295a}
 69. Clepsydra.
 Lex bona dicendi, lex sum quoque dura tacendi. Jus avidae linguae, finis sine fine loquendi, Ipsa fluens, dum verba flunt, ut lingua quiescat.
 
@@ -382,7 +381,7 @@ Non ego continuo morior, dum spiritus exit; Nam redit assidue, quamvis et saepe 
 ### 73. Lapis.
 
 
-[0295B] {#pl.7.0295b}
+[295B] {#pl.7.295b}
 73. Lapis.
 Deucalionis ego crudeli sospes ab unda, Affinis terrae, sed longe durior illa. Littera decedat: volucris quoque nomen habebo.
 
@@ -401,7 +400,7 @@ Quattuor aequales currunt ex arte sorores, Sic quasi certantes, cum sit labor om
 ### 77. Scalae.
 
 
-[0295C] {#pl.7.0295c}
+[295C] {#pl.7.295c}
 77. Scalae.
 Nos sumus, ad coelum quae tendimus alta petentes, Concordi fabrica quas unus continet ordo, Ut simul haerentes per nos scandatur ad auras.
 
@@ -420,7 +419,7 @@ Tres olim fuimus, qui nomine jungimur uno. Ex tribus est unus, et tres miscentur
 ### 81. Vinum conversum in acetum.
 
 
-[0295D] {#pl.7.0295d}
+[295D] {#pl.7.295d}
 81. Vinum conversum in acetum.
 Sublatum nihil est, nihil est extrinsecus auctum; Nec tamen invenio, quidquid prius ipse reliqui. Quod fuerat, non est: coepit, quod, non erat, esse.
 
@@ -435,7 +434,7 @@ Nobile duco genus magni de gente Catonis. Una mihi soror est, plures licet esse 
 ### 84. Malleus.
 
 
-[0296A] {#pl.7.0296a}
+[296A] {#pl.7.296a}
 84. Malleus.
 Non ego de toto mihi corpore vindico vires, Sed capitis pugna nulli certare recuso. Grande mihi caput est: totum quoque pondus in ipso.
 
@@ -454,7 +453,7 @@ Per totas aedes innoxius introit ignis: Est calor in medio magnus quem nemo vere
 ### 88. Tessera.
 
 
-[0296B] {#pl.7.0296b}
+[296B] {#pl.7.296b}
 88. Tessera.
 Dedita sum semper voto, non certa futuri: Jactor in ancipites varia vertigine casus, Nunc ego moesta malis, nunc rebus laeta secundis.
 
@@ -473,7 +472,7 @@ Bellipotens olim, saevis metuendus in armis Quinque pedes habui, quos unquam nem
 ### 92. Luscus allium vendens.
 
 
-[0296C] {#pl.7.0296c}
+[296C] {#pl.7.296c}
 92. Luscus allium vendens.
 Cernere jam fas est, quod vix tibi credere fas est. Unus inest oculus, capitum sed millia multa. Qui quod habet vendit, quod non habet, unde parabit?
 
@@ -488,7 +487,7 @@ Insidias nullas vereor de fraude latenti, Nam Deus attribuit nobis haec munera f
 ### 95. Echo.
 
 
-[0296D] {#pl.7.0296d}
+[296D] {#pl.7.296d}
 95. Echo.
 Virgo modesta nimis legem bene servo pudoris. Ore procax non sum, nec sum temeraria lingua; Ultro nolo loqui, sed do responsa loquenti.
 
@@ -511,26 +510,26 @@ Mater erat tellus, genitor fuit ipse Prometheus, Auriculaeque regunt redimitae v
 ### 100.
 
 
-[0298A] {#pl.7.0298a}
+[298A] {#pl.7.298a}
 100.
 Nunc mihi jam credas, fieri quod posse negatur. Octo tenes manibus, sed me monstrante magistro, Sublatis septem reliqui tibi sex remanebunt 2 .
 
 
-[7] {#pl.7.7}
+[7] {#pl.7.7.2}
 [Variorum Notae to columns 289-290]
 
 
-[0289D] {#pl.7.0289d}
+[289D] {#pl.7.289d.2}
 Coelii Symphosii. Primus, quod sciam, Christophorus Heumannus hos versus Lactantio tribuit, quorum quidem meminit S. Hieronymus. Hi prius editi fuerant sub nomine Coelii Firmiani Symposii Poetae a Nicolao Caussino e Societ. Jesu, atque adjecti- Hieroglyphicis Hori Apollinis. Jam ab anno 1533, publici juris fecerat haec aenigmata sub nomine Symphosii poetae Joachimus Perionius. Alii vero non Symphosium, sed Symposium vocarunt. Ansam vero arripuit haud dubie Heumannus Lactantio tribuendi haec aenigmata, quod in quibusdam editionibus Coelii Firmiani titulum praeferant; et nomen Poetae qui Symposius dicebatur putavit Symposium, id est, convivium inscribendum esse. Sic etiam recentiores quidam ediderunt Sermo nes convivales. Attamen eruditi omnes, ac praesertim Joan. Albert. Fabricius, non descenderunt in Heumanni sententiam.
 
 
-[0290D] {#pl.7.0290d}
+[290D] {#pl.7.290d.2}
 Dulcia mensae. Hinc patet hos versus nihil aliud esse, quam sermones convivales: proindeque Symposium nomen esse operis, non poetae.
 
 
-[0297A] {#pl.7.0297a}
+[297A] {#pl.7.297a}
 Multis verbis de hoc aenigmate explanando dixit Heumannus, qui varias v. d. interpretationes attulit. Heynazius ita explicat: « Veteres per digitos numerabant: sex significabant omnibus sinistrae praeter annularem, seu minimo proximum expansis: septem solo minimo depresso; octo depresso annulari et minimo, seu auriculari. Si ergo auricularem septem exprimentem erigebant, relictus est annularis digitus depressus, ergo numerus senarius. » Ceterum in editione Perionii neque hoc, neque illud aenigma invenitur, quod in ed. Lemairii n. 100 legitur, ut Reusnerus hoc ex illa ed. transcripsisse falso dicatur. AEnigma hoc est:
 
 
-[0298A] {#pl.7.0298a}
+[298A] {#pl.7.298a.2}
 Cuculus. Frigore digredior, redeunte calore revertor. Desero quod peperi; hoc tamen educat altera mater. Quid tibi vis aliud dicam? me vox mea prodit.

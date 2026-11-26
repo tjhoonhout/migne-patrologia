@@ -1,17 +1,17 @@
 ---
-id: pl.062.1316
-sigla: pl.62.index-to-the-three-short-works-of-p-f-chifflet
+id: pl.062.1316.la
+work: pl.062.1316
 title: "Index to the three short works of P. F. Chifflet"
-work: "Index to the three short works of P. F. Chifflet"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1316.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Index to the three short works of P. F. Chifflet
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: Uncertain author  
 **Series**: PL 62  
 **Columns**: 62  
-
 [62] {#pl.62.62}
 Index in tria opuscula P. F. Chiffletii
 INDEX IN TRIA OPUSCULA P. F. CHIFFLETII.
@@ -66,5 +65,5 @@ X
 Z Valens et Ursacius episcopi Arriani, 50. Valentinianus et Valens imperium inter se dividunt, 48. Veranus episcopus, 84. Victor Schotti, 79, 125, 128. Vigilius episcopus Tapsensis, 26, 30. Pleraque ejus opera cur diu latuerint, 27. Ejus librorum ordo et series, 72. Eum nebulo quidam Dormilium appellavit per contemptum, 76. An pro sancto habendus, 73. Vigilius Tridentinus, 28, 29. Virgilius, 77, 159. Xystus papa, 43. Zonaras, 123. Zosimus, 39, 48, 131.
 
 
-[62] {#pl.62.62}
+[62] {#pl.62.62.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

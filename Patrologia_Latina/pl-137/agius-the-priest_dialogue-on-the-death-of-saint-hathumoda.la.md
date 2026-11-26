@@ -1,17 +1,17 @@
 ---
-id: pl.137.141
-sigla: pl.137.dialogue-on-the-death-of-saint-hathumoda
+id: pl.137.141.la
+work: pl.137.141
 title: "Dialogue on the Death of Saint Hathumoda"
-work: "Dialogue on the Death of Saint Hathumoda"
 creator: "Agius the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137–1193B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/141.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Dialogue on the Death of Saint Hathumoda
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Agius the Priest  
 **Series**: PL 137  
 **Columns**: 137–1193B  
-
 [137] {#pl.137.137}
 Dialogus de obitu S. Hathumodae
 DIALOGUS AGII DE OBITU SANCTAE HATHUMODAE ABBATISSAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.103.1915
-sigla: pl.103.sermon-on-the-ten-virgins
+id: pl.103.1915.la
+work: pl.103.1915
 title: "Sermon on the Ten Virgins"
-work: "Sermon on the Ten Virgins"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
+authority-type: father
+edition: "PL 103"
 columns: "103"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1915.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Sermon on the Ten Virgins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.103.colN}"
 **Author**: Uncertain author  
 **Series**: PL 103  
 **Columns**: 103  
-
 [103] {#pl.103.103}
 Sermo de decem virginibus
 INCERTI AUCTORIS SERMO DE DECEM VIRGINIBUS.

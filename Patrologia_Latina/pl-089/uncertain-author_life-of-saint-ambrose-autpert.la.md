@@ -1,17 +1,17 @@
 ---
-id: pl.089.2008
-sigla: pl.89.life-of-saint-ambrose-autpert
+id: pl.089.2008.la
+work: pl.089.2008
 title: "Life of Saint Ambrose Autpert"
-work: "Life of Saint Ambrose Autpert"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2008.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Life of Saint Ambrose Autpert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Uncertain author  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Vita S. Ambrosii Autperti
 VITA S. AMBROSII AUTPERTI ABBATIS MONASTERII S. VINCENTII AD VULTURNUM IN BENEVENTO.(Ex Chronico ejusdem Monasterii scripto saeculo XI, apud Mabill. A.B. saec. III.)
@@ -141,5 +140,5 @@ Adest, dilectissimi fratres, venerabilis dies omnium sanctorum solemnitates prae
 Ex hac homilia colligimus primo, Assumptionis vocabulum tempore Autperti jam tum in usu Ecclesiae fuisse. Secundo, auctorem ita sententiam suam moderari, ut nihil de corporea Deiparae Assumptione definiat: sed ut sive in corpore, sive extra corpus, assumptam super coelos credamus. Quae etiam sententia fuit Adamnani in lib. I de Locis sanctis; et Anonymi, qui Itinerarium S. Willibaldi litteris mandavit, infra, tametsi aliter sensit sanctimonialis ejusdem Itinerarii auctor.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Ut Caroli fuerit praeceptor, certe archicancellarius non fuit Autpertus, qui prius monachus erat quam Carolus capesseret Francorum imperium, ut constat ex clausula Expositionis in Apocalypsin superius relata. Iste liber, ut quidem putamus, adhuc in tenebris latet; quem utinam aliquis vel typis vulgaret, vel ad nos transmitteret. Hic temporum ordinem perturbat auctor. Carolus teste Eginhardo Arichisum impugnavit anno 786, et (si Leoni Marsicano in Chronici Casinensis lib. I, cap. 12, credimus) Casinum profectus est anno 774. Quanquam potius accedo Paulo Warnefridi seu cuivis alii auctori, cujus supplementum ad Historiam Longobardorum exstat apud Marquardum Frenerum in corpore Historicorum Franc., in quo haec verba: Anno 787 Carolus rex Romam veniens, in terram Beneventi profectus est, monasterium S. Benedicti adiit. Lambertus Scafnaburgensis consentit. Et tamen Autpertus jam pluribus ante annis monasticam vitam amplexus erat, ex dictis. In exemplo ad nos transmisso legebatur Alcuinum; at praeferenda haec Chesnii lectio. In epistola Pauli papae ad Carolum Magnum, quae apud Chesnium in tomo III Hist. Franc. est ordine 44, dicitur: Itherius cum suis concomitibus et reliquis Caroli missis pro exsequendis faciendisque justitiis, in partes Beneventani ducatus profectus esse. An ille qui inter subdititia Augustini opera exstat hoc nomine in tomo IX, qui etiam in pluribas mss. Codicibus S. Ambrosio tribuitur? Librum ejus de gestis Paldonis, etc. dedimus supra ad annum 720, qui liber laudatur a Paulo Warnefridi in lib. VI de gestis Longobardorum, cap. 40, ubi Autpertum eruditissimum virum appellat. De commentario ejus in Apocalypsin et de homilia in Transfiguratione habita dictum supra. Caetera adhuc latent. Nimirum Paldoni successere Tato, Taso, Atto, Herempertus, et Joannes, quibus suffectus Autpertus anno 776, postquam plures annos Domino istic deservierat. Istius diplomatis fit mentio in praedicta martyrum historia, referenda in saeculo proximo ad annum 882. Chesnio mendose, Iritae. In historia martyrum praecitata Desiderius rex Longobardorum fertur ex jussione principis apostolorum Petri monasterium aedificasse in honorem nominis ipsius in valle Tritana justa Siler fluvium, etc. Neque indictio, nec annus incarnationis apponi tum solebat, sed annus regni. Alia suspectae omnino fidei diplomata hic inserta omisimus, Chesnium secuti. Unum erat Caroli Magni, si Deo placet, in quo recitatur inventio corporis S. Peregrini monitu coelesti ab ipso facta, quae Carolo tertio regi tribuitur in tomo VI Italiae sacrae, col. 139 et 140

@@ -1,17 +1,17 @@
 ---
-id: pl.022.1287
-sigla: pl.22.index-of-letters-by-the-beginning-of-each-letter
+id: pl.022.1287.la
+work: pl.022.1287
 title: "Index of letters by the beginning of each letter"
-work: "Index of letters by the beginning of each letter"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1287.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Index of letters by the beginning of each letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Uncertain author  
 **Series**: PL 22  
 **Columns**: 22  
-
 [22] {#pl.22.22}
 Index epistolarum juxta initium cujusque epistolae
 S. HIERONYMI EPISTOLARUM INDEX SECUNDUS ALPHABETICUS JUXTA INITIUM CUJUSQUE EPISTOLAE.
@@ -62,5 +61,5 @@ V.
 Z. Sanctus Episcopus. De damnandis Origenistis. Theophili ad Hieronymum. LXXXVII Sanctus filius. Consolatio in adversis, ad Castrucium. LXVIII Sanctus Innocentius. De extincta haeresi Coelestiana, ad Alypium et Augustin. CXLIII Schedulae quas. De Origenis erroribus, responsio ad Pammach. et Ocean. LXXXIV Scio me Principia. Expositio Psalmi quadragesimi primi, ad Principiam. XLIV Scio quam plurimos. Praefatio Ruffini in libros περί Αρχῶν. LXX Sebesium nostrum. Quatenus utendum litteris profanis, ad Magnum. LXX Si cuncta corporis. Epitaphium S. Paulae, ad Eustochium. CVIII Sicut praesens. Familiaris Augustini, ad Praesidium. CXI Si tibi putem. De suorum adversariorum invidentia, ad Asellam. XLV Tandem ex Africa. Familiaris, ad Marcellinum et Anapsychiam. CXXVI Testimonia. De Montani erroribus, ad Marcellam. XLI Tres simul epistolas. De expositione cujusdam loci Epistolae ad Galatas, ad Augustin. CXII Turpilius Comicus. Familiaris epistola, ad Niceam. VIII Usque hodie. De vestitu Sacerdotum, ad Fabiolam. LXIV Ut absentiam. De munusculis acceptis, ad Marcellam. XLIV Ut tam parvam. Familiaris epistola, ad eamdem. XXXII Vere in vobis. Emendatio Psalterii, ad Sunniam et Fretelam. CVI Vereor ne officium. De servanda viduitate ad Salvinam. LXXIX Vetus Scripturae. Institutio matris familias, ad Celantiam. CXLVIII Virum honorabilem. Familiaris, ad S. Augustinum. CXXXIV Voce me provocas. De duabus quaestrunculis, ad Paulinum. LXXXV Zenon Nauclerus. De Salomone et Achaz, ad Vitalem. LXXIII
 
 
-[22] {#pl.22.22}
+[22] {#pl.22.22.2}
 This index refers to the Epistolae S. Hieronymi between columns 325 and 1224 of this volume.

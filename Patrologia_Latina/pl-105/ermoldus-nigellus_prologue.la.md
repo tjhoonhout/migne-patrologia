@@ -1,17 +1,17 @@
 ---
-id: pl.105.4549
-sigla: pl.105.prologue
+id: pl.105.4549.la
+work: pl.105.4549
 title: "Prologue"
-work: "Prologue"
 creator: "Ermoldus Nigellus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4549.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Prologue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Ermoldus Nigellus  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Prologus
 ERMOLDI NIGELLI PROLOGUS. REGIA ERMOLDI.

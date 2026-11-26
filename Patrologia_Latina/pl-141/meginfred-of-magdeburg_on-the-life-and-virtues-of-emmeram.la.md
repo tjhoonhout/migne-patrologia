@@ -1,17 +1,17 @@
 ---
-id: pl.141.7007
-sigla: pl.141.on-the-life-and-virtues-of-emmeram
+id: pl.141.7007.la
+work: pl.141.7007
 title: "On the Life and Virtues of Emmeram"
-work: "On the Life and Virtues of Emmeram"
 creator: "Meginfred of Magdeburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7007.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # On the Life and Virtues of Emmeram
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Meginfred of Magdeburg  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 De vita et virtutibus Emmerammi
 MEGINFREDI DE VITA ET VIRTUTIBUS BEATI EMMERAMMI LIBER UNUS.(CANIS. BASNAG. Antiq. Lect. tom. III, pag. 87.)
@@ -31,46 +30,46 @@ Domino Purchardo ad optima quaeque haud tardo, pro paterna quidem dignitate reve
 ### INCIPIT EPISTOLA ET PROLOGUS MEGINFREDI PARTHENOPOLITANI MAGISTRI ET PRAEPOSITI AD ARNOLDUM S. EMMERAMMI MONACHUM EUMDEM ET PRAEPOSITUM ATQUE MAGISTRUM.
 
 
-[0972A] {#pl.141.0972a}
+[972A] {#pl.141.972a}
 INCIPIT EPISTOLA ET PROLOGUS MEGINFREDI PARTHENOPOLITANI MAGISTRI ET PRAEPOSITI AD ARNOLDUM S. EMMERAMMI MONACHUM EUMDEM ET PRAEPOSITUM ATQUE MAGISTRUM.
 
 
-[0971] {#pl.141.0971}
+[971] {#pl.141.971}
 Charissimo suo A. M. [Arnoldo magistro] salutem in Christo.
 Sanctorum dicta, quae videntur simplicia, vivifico fecunda spiritu, pondere veritatis religiosa, non illice compositionis sunt astu pomposa. Quae quando incommutabilium sunt signa virtutum, neque favor eis nutrit meritum, neque indignatio detrimentum; quibus velut ex sanctitate fluxit dignitas, ita ex rerum existentia venit integritas quorum sicut compositio spiritualis, sic potentia mirabilis, dum per eadem locutionis membra et ad genituram imaginis Dei gremium fidei maritat, et per fidei sinum indurat. Unde conjicere possum, frater, quam vera debeatur sanctitati religio, quam sancta veritati confessio; ne videar vel in spiritum esse praesumptor, vel in simplicitatem impostor. Sed quia mihi dilectio tua pondus imposuit, quod beati martyris et pontificis Emmerammi desiderio libenter subivi, et ab ipsius sanctitate et sanctitatis ejus scriptore veniam quaero; quatenus illius me reverentia cultorem, istius sapientia dignetur imitatorem. Equidem si sanctorum gesta non possumus imitari, licebit saltem meditari, licebit mirari, quod volumus, ut quandoque liceat velle, quod miramur. Non enim est circumscripta divina misericordia, quae juvat etiam ubi nulla sunt merita. Proinde flagito quatenus orationi meae succurras, ne vel professio mea debilitata succumbat, et per occasionem imperitiae, pia voluntas invidiae dentes imbuat, unde et tecum latere desiderat, ne in publico erubescat.
 
 
-[0972B] {#pl.141.0972b}
+[972B] {#pl.141.972b}
 Explicit epistola.
 
 ### INCIPIT PROLOGUS.
 
 
-[0971] {#pl.141.0971}
+[971] {#pl.141.971.2}
 INCIPIT PROLOGUS.
 Militiam Christi licet varius pugnandi modus exerceat, diversa triumphandi gloria coronet, par est tamen disciplina, similis affectus, eadem forma; quomodo sui regis impressi patientiae sigillo, ad ipsum inrequietis anhelantes animis similitudinem suam, ad unam faciem primae pietatis instaurant. Unde patriarchae et prophetae latores legum, victores regum, Ecclesiam Novi Testamenti per mediatorem Jesum Christum, in unum corpus aduniendam benedicendo, piae prolis successionem sancti Spiritus oraculo et verae professionis organo de longe salutant, ut variis aut verborum aut rerum ostentis exprimant, quos sibi videlicet moribus concordes futuros esse praeviderant. Inter quos et sanctos martyres per exemplum praeteritorum, aliqui ita describunt, ut sole luceat splendidius, quod in omnibus unus fuerit spiritus. Hi ergo per contemptum cognati doloris et amarae necis, ad thronum aeternae charitatis familiarius aspirant; nam inter cruciatus libera spei contemplatio, pro difficili conditione processit ad altitudinem gloriae. Quare si ab illis tantum venerationis habuerunt cum adhuc non essent, quid a nobis habituri sunt, qui doctrinis eorum et exemplis instituti quotidie patrociniis fovemur. Ex quibus beatus pontifex Emmerammus, auream in saeculo famam dereliquit, qui pro fratre suo pretiosum sanguinem fudit. Et ut duplex pietatis foret auctoritas, crimen alienum innocentiae suae imposuit, quatenus eum liberaret a morte corporis, quem antea sustulerat ab interitu mentis. De cujus moribus, certamine, triumpho et meritis, quod scriptis et recenti memoria nobis potuit pervenire, futuris temporibus providemus.
 
 
-[0972D] {#pl.141.0972d}
+[972D] {#pl.141.972d}
 Explicit prologus.
 
 ### INCIPIUNT CAPITULA.
 
 
-[0971] {#pl.141.0971}
+[971] {#pl.141.971.3}
 INCIPIUNT CAPITULA.
 CAP. I. Quomodo beatus Emmerammus apud Pictavium nutritur, ac litteris erudi ur, et universis factus est amabilis.
 
 
-[0971D] {#pl.141.0971d}
+[971D] {#pl.141.971d}
 CAP. II. Quod post pueritiae flores, et adolescentiae bonos odores, pro morum maturitate sublimatur episcopatus dignitate.
 
 
-[0972D] {#pl.141.0972d}
+[972D] {#pl.141.972d.2}
 CAP. III. Qualiter semetipsum palaestro virtutum exercuit et subditis et caeteris harum exemplar demonstravit.
 
 
-[0973A] {#pl.141.0973a}
+[973A] {#pl.141.973a}
 CAP. IV. Quia non contentus cura ovium commissarum alias duxit in ovile Dominicum, et insuper pro nomine Christi desideravit peregrinari.
 CAP. V. Quod post nobilem animi disceptationem exul veniens in Bajoariam intravit Radasponam.
 CAP. VI. Quod a principe Pannoniam petendi licentiam postulavit, et hanc non obtinens dispositioni divinae animum supposuit.
@@ -80,7 +79,7 @@ CAP. IX. Quod ducis filia est sceleris publicata, et quia Lambertus virum Dei es
 CAP. X. Quod praesul almus celebrat hymnos, et sermone confortat discipulos.
 
 
-[0974A] {#pl.141.0974a}
+[974A] {#pl.141.974a}
 CAP. XI. Quod tyrannus sanctum Dei mordaciter excipiens, tradidit suis puniendum, et de fuga comitum.
 CAP. XII. Quod vir Dei membratim sectus est, et quod duo e carnificibus per poenitens cor salvati sunt, et Vitalis presbyter.
 CAP. XIII. De miraculo in membris viri Dei facto, et exitu sanctae illius animae, et quod apud Aschein sepultus est, et de natura orbis mutata.
@@ -94,127 +93,127 @@ INCIPIT LIBER DE VITA ET VIRTUTIBUS B. EMMERAMMI.
 ### CAPUT PRIMUM.
 
 
-[0973] {#pl.141.0973}
+[973] {#pl.141.973}
 CAPUT PRIMUM.
 
 
-[0973B] {#pl.141.0973b}
+[973B] {#pl.141.973b}
 Emmerammi patria. --Est in Aquitaniae partibus urbs virorum illustrium titulis celeberrima, nomine Pictavis, in qua B. Emmerammus sinu Christianorum parentum est nutritus, et ad discendas sacrae institutionis litteras scholis traditus: ubi quam docilis fuerit, finis disciplinae, virtutis socia dignitas ostendit. Nam in ipsa simplicitate, sic puerilis collatio mentem ad alta Scripturarum suspendit, ut cunctorum aestimatio, quid esset futurus, praesagiret, cunctorum oculi notarent, omnium affectus diligeret. Hic tamen oblatus ex patria, favor sic ab eo prudenter accipitur, et acceptus augetur, ut nec humilitas minueret gloriam, nec gravitas excitaret invidiam.
 
 ### CAPUT II.
 CAPUT II.
 
 
-[0973C] {#pl.141.0973c}
+[973C] {#pl.141.973c}
 Fit episcopus. --Successit igitur in tam perspicaci puero felix adolescentia, et incrementa temporum florent incremento virtutum; et praevenit virum maturitas morum, nam collactanea teneritudinis ejus prudentia facile suadebat juveni, rationis pondere, transitorium omne quam fuisset leve. Unde factum est ut nec ad spem et gaudia mundi inclinaret oculum, tristitiam quoque vel metum nullius haberet pensi. Quare fuit et in correctione amicorum liber animus, dulcis exhortatio, moderata locutio. Tum praeterea pretium cordis commendat pulchritudo corporis, et suavissima dona sapientia praebuit ex honestissimo ferculo. His ornamentis conspicuus, per ecclesiasticos gradus ascendens vir Dei, post dilectionem meruit reverentiam, donec disponente Domino, confessu cunctorum, morum custos et exemplum vitae ordinatur episcopus.
 
 ### CAPUT III.
 
 
-[0973D] {#pl.141.0973d}
+[973D] {#pl.141.973d}
 CAPUT III.
 
 
-[0974B] {#pl.141.0974b}
+[974B] {#pl.141.974b}
 Ejus virtutes. --Disposita vero in sublimi lucerna, quibus radiis effulserit, qua serenitate patriam illustraverit, omni orationi materiam dabit. Igitur et quis erga se ipsum, deinde qualis ad subditos, et ad caeteros fuerit proloquamur. Duplicem custodiam corpori, duplicem menti disposuit. Nam ne lex corporis enervaret legem mentis, et plena voluptas exhauriret ubertatem cordis, continuo jejuniorum et vigiliarum praesulatu praevidit. Porro lectionis et orationis vicaria successione, et expatiantis animi discursus inhibuit, et suggestionis adversae militiam exclusit; et inter agendum quid, solemnis ei semper ad utrumque fuit opus psalmodiae dilecta materia. Sane singularis pauperum thesaurus, pupillorum pater, refocillatio senum, viduarum unicus, desperatorum spes, medicina languentium, miserorum confugium, sic hospitalis, ut neque manum a munere domus exhausta retraheret, neque frequentia frontem rugaret; dum venientibus et animae delicias affatim, et naturae debita praeberet. Ad excubias commissi gregis pervigili sollicitudine porrectus, aditum tetrae rapacitatis ita pastoralibus armis obsedit, ut per vicos singulasque domos fidelium coelestis discursus sideris tenebras reverberaret et erroris.
 
 ### CAPUT IV.
 
 
-[0974C] {#pl.141.0974c}
+[974C] {#pl.141.974c}
 CAPUT IV.
 Convertit ad fidem plurimos. --Nullus erat locus tam vilis, nulla persona tam humilis, quo eum non declinaret salus animarum, redimentem tempus ne ad horreum domini vacuus rediret. Sufficeret hoc quibusdam non immerito, si circumscriptum sibi terminum cultura sacerdotali tam diligenter ambiret, verum illi tanta sedulitas Dominicae messis inarsit, ut adjacentes Gallorum aliarumque gentium provincias ad littus solidae conversationis hamo Petri attraheret. Quapropter frequentabant sedem ejus religiosae simul et indifferentes personae complures, quas odor aromatum ejus a remotioribus locis adduxit, quibus fidelis dispensator ad mensuram cujusque depositum suum prudenter distribuit, ut non minus de illo quam de aliis apostolicis viris dici posset illud psalmi: « Illuxerunt coruscationes tuae orbi terrae (Psal. LXXVI) . » Nam candens amoris igne superni dum in colligendis animabus singulis paucitatem fructus ad magnitudinem voluntatis excrevisse non cerneret, et indignatio secum reputantis studio suo nullius momenti donaret pretium, inter angustias disceptantis conscientiae perlatum est ad eum, Avares, quos aliis nominibus Hunos et Ungros appellamus, Pannoniae incolatu idololatriae squalere veterno, et in luce multarum id locorum gentium, hanc solam veritatis diem non habere. His auditis tanto compassus animarum dispendio, aegritudinem cordis spe recuperandae gentis interdum lenivit, interdum difficultates itinerum, peregrini mores locorum, affectus eorum, quos relicturus erat, respectus infirmitatis humanae, pedem aliquantulum retrahunt ab inceptis. Porro facultatem oblatam sibi, cum in sarrienda deceptae gentilitatis humo fidei sarculo uteretur impigre, nec posse nec oportere negligi putavit, quando et ipse hoc saepe optaverit, ut pro amore fraternitatis et Dei, periculum subiret.
 
 ### CAPUT V.
 
 
-[0975B] {#pl.141.0975b}
+[975B] {#pl.141.975b}
 CAPUT V.
 
 
-[0975C] {#pl.141.0975c}
+[975C] {#pl.141.975c}
 Bajoariam petit. --Vicit ergo in optimo ingenio, et ardua via, et potior causa: nam constituto pro se examinatae personae viro, ipse ad nova tyrocinia strenuus miles succingitur; et ascito inter alios necessitatis suae comites, quia linguam Teutonicam non noverat, Vitale quodam presbytero interprete, perrexit; in barbarie disciplinam, in exsilio patriam, inter immanes cognationem facturus. Quae omnia licet prius bene tenuerit, melius tamen dereliquit; et quae sine appetitu jucunde licerent, abdicata jocunditate cum licentia, ne ubi rerum praesens affluentia thesaurum beatae remunerationis obaeraret, pauperes divitias dives pauper exposuit. Inde viam, ne quo pigresceret otio inrequietus agricola, praesumit, et Galliam, qua tendebat iter, et Rheni fluminis contigua, plantis verbi Dei silvescere et insitivam novi hominis gemmam, protoplasti e mortuo stipite, frondescere ipse quidem studuit; sed incrementi datorem Christum operis summa comprobavit: quippe qui, ubi Dei scientia meritis accessit, sobolem regenerationis edidit. Hoc igitur modo fidelis in Bajoarios fines, qui meridiem versus, Alpibus; ad orientem Ungris; ad aquilonem vero Hircano nemori limitem Germaniae protendunt, non hac conterritus meta, devenit. Ubi cum defluentis Histri fluminis imperium sequeretur, Ratisbonam 2 accessit urbem quae olim totius Germaniae, et nomine et dignitate principum, et adhuc ejusdem gentis metropolis, antiquae prosapiae caput, adventu beatissimi sacerdotis ornatioribus illustravit fastus et insignia victoriosae gentis triumpho concepta, novo pacis praeconio in melius commutata, fidei spoliis et ornatu sanctae religionis ampliavit.
 
 ### CAPUT VI.
 
 
-[0976A] {#pl.141.0976a}
+[976A] {#pl.141.976a}
 CAPUT VI.
 Pannoniam petit.--Fines inter Ungros et Bajorios deserti. --Hujus monarchiam Theodo dux provinciae, qui tunc possedit, comperto sancti pontificis introitu, adhibitoque conspectu, inter alia, quae sit causa exsilii, percontatus est. Qui nomine et natione exposita, incolatum nativi liminis propterea deseruisse se perhibuit, ut Pannoniae populos, qui gentili feritate adhuc effremuerant, conditori Christo reconciliaret, et in hoc proposito suam conjurasse sententiam, ut aut voti compos professionem vitae cum fructuosa pace finiret, aut devoto certamine, sanguinem martyr effunderet. Ad haec divino consilio praeventus, dux infit, se tam pio studio nihil opponere, nihil tantae virtuti resistere; nisi quod commeandi facultatem inpossibilitas quaedam obstrueret, propter discordiam scilicet, et longam inter se et Avares bellorum controversiam, fines in utroque limite desertos, ita ut circa Anesim fluvium urbes et loca olim cultissima, tantis bestiarum immanitatibus horrerent, ne viantibus ullus transeundi aditus pateret: monere autem potius et supplicare, quatenus apud se suosque B. Pater morari dignaretur, quos tam rudes et imperfectos in fide praeteriri fas non esset: maxime cum isti necessarium optarent, et illi forte quasi superfluum recusarent. Provideret autem ne indiscreta pietas praemium amitteret, si offerret invitis taedium, qui volentibus poterat afferre praesidium: neve sic diligeret impios, ut negligeret pios. Vir autem Dei, in sua sententia fixus, nullo nutu declinari potuit, ut aliud vellet, quam quod coeperat; nisi forte coelestis obviaret censurae contradictio. Quibus acceptis ducis prudentia populique frequentia cum exhortationes ejus adientium mentibus et pabulum sufficere docilitate, et dulcedine desiderium conspicerent, salutem suam, quam supplicatione non poterant, violenter obtinuerant, et ex verbis Salvatoris, vim passum est regnum coelorum (Matth. XI) . Nam egrediendi provinciam, ne beato viro occasio proveniret, obstiterant; et bene praevaluit humana praesumptio, quo ex fonte ejus salutis ascendit conditio. At Pater sanctus, quem prohibiti callis injuria conturbavit, aestimare coepit, quidnam haec justae voluntati difficultas obvia portenderet, maxime cum e sinu veritatis strenuis votis placabilis promitteretur effectus, quem ipse quoque non infirma fide prosequeretur. Haec agitantem subit exemplum apostolorum, quos aut responsis, aut difficultatibus superna moderatio nunc et ad quasdam gentes misit, nunc a quibusdam prohibuit. Gratulatus ergo, supernae dispositioni supposuit animum, et gentis studio praebuit consensum, et in altari obedientiae Deo consilium salutis oblaturus, mutua se charitate populo devinxit, cujus devotioni conflictum ministerii sui etiam vitae periculo diffinivit.
 
 ### CAPUT VII.
 
 
-[0977A] {#pl.141.0977a}
+[977A] {#pl.141.977a}
 CAPUT VII.
 Romam vult ire. --Erant autem memoratae civitatis et patriae totius accolae affluentia quidem mundanae felicitatis illustres, sed noviter ad fidem adducti, delusae vetustatis frutices nondum radicitus exstirpabant, et consuetudinem tenaciter haerentem ignorantia fovit. Ad quod opus omnia ferramenta Christianae religionis robustus cultor succingitur, et excisis inutilibus paganismi surculis, erigitur sacramentum fidei, quod universo justitiae flore distinxit, et quoniam magnam circa perficiendam Deo plebem solertiam habuit, lucidissimo conversationis exemplo formam vivendi praebuit, et suavissimo loquendi modo edocuit. Unde non sufficiebat tam ardenti lampadi normam praedicationis communiter exhibere, quin omnium mores notavit, omnium ingenia discussit. Deposita non auctoritate, sed rigiditate, ad intrandam cujusque privati domum reverentiam episcopalem humiliavit. In Ecclesia, quae communia fuerunt, ordinavit, apud singulos de propriis admissis disceptavit, et cognoscere suos, et a suis cognosci, sicut pastor bonus maluit, ne taciturnitas vitiis permitteret assensum, perurgeret interitum. Itaque nemo subditotum ejus erat, qui vel de actibus vel a verbis magistri, lineam rectitudinis non traheret. Proinde celebris illi fuit contentio sobrietatis cum sobrio, extenuationis cum humili, liberalitatis cum omnibus. Verum in contumaces magnanimo conatu surrexit et superciliosae procacitati virgam auctoritatis intendit, spem votis proponens, ut in hac area certaminis per diversum agonem, quandoque perveniret ad palmam. His et horum similibus per triennium fines Bajoariae perlustrans, ad laudem coelestis patriae non ultima pars accessurus, per spiritum, qui loquitur ad cor Hierusalem, ad littus aeternae quietis tempora sua jam jam declinari praesensit, et ut judici pulsanti expeditius aperiret, pervigili custodia insidiosum tempus exspectabat, ne moram faciente sponso, fragilitas obdormiret humana. Et quia noverat fatigatione corporis excitatiorem animum reddi, et in negotiis honestae sollicitudinis minus obrepere somnum pigredinis, tum praeterea quatenus in via bonae intentionis eum fraus inimica calcaneo calceatum et cautum offenderet, licentiam a duce pariter et populo quaesivit, quatenus Romam ad beatorum limina apostolorum ire permitteretur, coelestis aulae janitorem, ut pulsationem [ al., supplicationem] suam intromitteret supplicaturus.
 
 ### CAPUT VIII.
 
 
-[0978A] {#pl.141.0978a}
+[978A] {#pl.141.978a}
 CAPUT VIII.
 Ejus praedictiones. --Sub idem tempus invida pars supremo congressu tanto periculosius conflictura, quanto gloriosius erat vincenda, subdola occasione nacta, tale pugnandi genus invenit, ubi aut viscera charitatis occludenda, aut infamia sacri ordinis, in Ecclesiae scandalum, foret displodenda. Nam supra memorati principis filia, nomine Uta, a cujusdam judicis filio Sigibaldo compressa, consuetae turpitudinis maculam utero ingravescente, detegendam non solum generositatis damno, verum etiam mensura mortis ponderabat. Quid facerent? quod consilium caperent? tempus urgebat partum, et culpa minabatur interitum. Supererant sola in beati Emmerammi et pietate fiducia, et in sanctitate consilia. Huc desperatio pallida provolvitur, pedes osculando demulcentur, crimen exponitur, venia rogatur. Postremo de vitae remedio pia paternitas consulitur, tantoque exstitit querelantium modus flebilior, quanto de admissis poenarum opinio praesentior. Horum beatus Pater acceptis gemitibus compati coepit interius, et licet parturiret spiritum doloris, obfirmavit tamen delictis faciem arguentis; laesum quippe ingenuae regenerationis pudorem referens magis erubescendum et aeternam justi judicis animadversionem vehementius esse pertimescendam, maxime cum hujus temporis supplicia sicut quantitate, sic etiam ab aeternis diversa sunt, qualitate. Proinde, sicut mos est, poenitentibus viam reconciliationis ostendit, ipse alto dilectionis consilio alteritatis onera suscepturus, mandavit secretius, ut maculam hanc in se transferrent, quo facilius furorem ducis evaderent; quem noverat inexorabilem, cum ignominia cumularet dolorem. Sed ne pietati providentia deesset, et innocentia muta fidem et exemplum culpae donaret, si alieno crimini sternens humeros, in offendiculum sui sileret, testificatae veritatis et verae aestimationis virum Wolflaicum quemdam presbyterum familiarius adscivit, cui secretum suum, quatenus divina revelatione noverat, cautius exposuit. Nam dixit articulum vitae praesentis propter crimen alienum diverso se cruciatu egressurum, et poenas pro quadam ficta culpa se laturum: rogatque ut post obitum suum cunctis Ecclesiae gradibus denuntiet, ne quis fidem hujus infamiae de eo contendat habere, et imitaturus exemplum impingat offendiculum, se autem vivo omnibus hoc esse celatum persuadet. Quod ille idem presbyter ita ut jusserat, testimonium innocentia ejus et fideliter tacuit, dum debuit; et aperte praedicavit, cum decuit. Post haec Deo dignus, accepta licentia principis et populi optatam arripuit viam, et ut par fuit, cum justo deducitur affectu. Nam ex tota urbe utriusque sexus effusa multitudo precibus lachrymisque prosequitur euntem, et in omnibus mensuram doloris expendit pretium acceptae charitatis, cum pariter et minoris fortunae populares aut amovendae paternitatis damno gemebant, aut pro reditu ei vota geminabant, et ab uno dilectionis fonte lachrymarum duplex inundat materies, mixtamque vim luctibus, et de reditu dubia spes, et de abscessu tristitia praesens administrat. Hos ille, sicut noverat pius pastor, amplo commendationis ordine demulcet, et salutatis omnibus, viam ingreditur.
 
 ### CAPUT IX.
 
 
-[0979A] {#pl.141.0979a}
+[979A] {#pl.141.979a}
 CAPUT IX.
 Ducis filia stuprata. --Quo longius procedente, supra dicti ducis filia commissi sceleris publicata, et ante patris tribunal constituta, de auctore tam solemnis injuriae convenitur. Cumque diu, femineo metu, spiritus obtupesceret, et alternante timore pariter et amore lingua haereret, arguentium impetu coartata, in innocentis episcopi personam dedecus suum conjecit. Quo pater audito, tanto vehementiori indignatione flammescit, quanto altioris dignitatis fastu intumuit; acceptoque mucrone ad extinguendam propriam sobolem ruit, perficeretque facinus, nisi manus assistentium puellam imminenti periculo subduceret. Prosequitur autem tantum sententia furorem saeva, nam exhaeredatam in Ausoniae longinqua relegat, perpetuo puniendam exilio, quam nunquam miseratio paterna revocavit: quia inconsolabilis est dolor, quem altus nutriverat pudor. Huic judicio Lampertus puellae germanus interfuit, quem grandis, pro confusione sororis, invasit tristitia; et quod juventuti familiare est, pro falsa fide cepit eum temerarius furor, nam mixto dolore postquam bestialiter effremuit, iram subit amentia, fletuque deposito prosilit ad vindictam. Sumpto itaque comitatu non pauco, properat virum Dei persequi.
 
 ### CAPUT X.
 
 
-[0979C] {#pl.141.0979c}
+[979C] {#pl.141.979c}
 CAPUT X.
 Hymnos canit Emmerammus. --Interea sanctae memoriae Pater trium dierum cursum explicuit, et in vicum quemdam Helphandorf nuncupatum, ubi fons perspicuis manabat aquis, morarum causas innectit sociis, inventa gerendi quidlibet occasione. Mens enim divino amore lustrata, ubi certaminis campum invenit, in adventum temporis, arma fidei et constantiae, spei et orationis opera, subornavit, ita ut stupor discipulos invaderet, tantum quod pontificem gravaret. Igitur circiter horam diei tertiam celebrante illo canonicos hymnos, et debitum officium sub sanctarum testimonio reliquiarum solvente, juvenis praefatus superveniens praecipitium cordis vesano tumultu designavit, nam multitudinis arma collisa, minaciter inquirit nomen pontificis, comitatui ejus magnum pavorem incussit. Unde festina trepidatione, sicut fit, ad ostium domus occurrentes, postquam habitum furoris et turbam cognoverunt, illum haec inimica intendere timidi praenuntiabant. Quorum ille pavori ex arcano solidae spei retulit orsa, dicens, adventum eorum non afferre sibi timorem per quem et molestia pereat, et gaudia sine fine succedant: dolorem corporis, qui momento pertransit, esse brevem, et poenam, quae vitam perennem affert, esse levem. Discrimen est, inquit, parvum, mortis hujus hora, quam bonae fidei pectus dum patienter excipit aeternitatis desiderio transilit. Unde videndum est ne nos timor strangulet antequam timoris causa conveniat; cui si manus dantur, periculosius punit, quam interemptor. Hic etenim ex adversa militia tetricus pariter et turpissimus profligatur; quem ille ceperit, antea moritur quam puniatur. Moritur, inquam, non solum turpiter, verum infeliciter, quia et sponte simul et sine spe tollitur. Qui enim diversa pati pro justitia diffidit, et sine fide moritur et sine fine punitur.
 
 ### CAPUT XI.
 
 
-[0980A] {#pl.141.0980a}
+[980A] {#pl.141.980a}
 CAPUT XI.
 Dux juvenis plecti jubet. --Haec eo prosequente funestus irrupit juvenis, et ut in ea domo lapis jacuit, super eum baculo inclinis stans, adduci sibi beatum Emmerammum turbulenter proclamat. Quo adducto ardentibus et oculis et animis exceptum mordaciter irridens generum appellat. Quod Dei sacerdos justa detestatione cum denegaret, ille prosequitur, ira contumaciam dispumante et ignita jaculatur opprobria, tandemque intulit: « Ruinam nostrae domus sustulimus, calamitatem nostram proveximus, incendium gloriae nostrae in sinu fovimus. Utquid ergo patri filiam, mihi sororem meam foedasti? Plena libidinum tuarum virgo regia, dedecus generis et damnum pudoris exposuit. Risus hostium, moeror patris, luctus fratris, pignus nobile damnatur ut scortum. Hoccine est episcopum esse? Hoccine est amicum esse? Hoc est testimonium religionis? Hoc indicium pietatis tuae? Hanc gratiam meritis nostris rependis? qui te advenam et egenum nostris bonis in reverentiam totius populi aedificavimus. Sub haec miles Christi: Imo, inquit, fili, aliam et longe dissimilem gratiam et vestra merita et nostra voluntas exquirit. Proinde bonae spei, bonam fidem habere debuisti; nam illa suspicio non probatur, quae neque fidem trahit a praeteritis, neque causam habet ex meritis. Cur enim bene merentibus obessem, qui vel male merentibus saepe profueram? Proinde tu, quem neque propter minas timeo, neque propter timorem moneo, depone pertinaciam, differ animum suspicionis, et redi ad experimentum veritatis, ne propter temeritatem tuam incurras in exitium. Ad limina sanctorum apostolorum Romam ire decrevi, ubi cathedram Petrus habuit, quem in Ecclesia sua censorem veritatis Veritas ipsa disposuit. Hujus vicarius sicut ab eodem loco et ordine trahit honorem, sic ab eadem tenet auctoritatem et ejus judicium non fallitur, quod auctore Christo solidatur. Ibi ergo vel per te vel per nuntium canonicae examinationis pondus de objectis experiri licebit, quatenus obligatus aut absolutus inveniar. Accepto autem mansuetudinis oraculo, vim animositatis caeca tyranni praesumptio furore lavabat, baculumque, quem manu gestabat, tanti patris in pectus impegit, et non reveritus templo Domini funestas injicere manus, socios nefandis instigat vocibus, quatenus vinculatum deformiter traherent. Factumque est sic, ut assentatio semper declivem tyrannis impetum facit, ut a militibus illico vallatus, et religionis vestibus exutus, in hospitio ipsorum super scalam funibus stringeretur. Hoc ausu tam scelerato perterriti comites sancti viri, diffugiunt, exempli majoris imagine, propheticum implentes praesagium, quo dicitur: « Percute pastorem, et dispergentur oves gregis (Matth. XXVI) . » Pretiosus autem Christi martyr, olim devotam animam oblatum iri Deo perpendens, quanto arctiori discrimine confligendum sibi cognovit, tanto attentiori sollicitudine, ad victoriae suae ducem Christum se contulit, foris patientia, precibus intus armatus, toto videlicet spiritu illi inhaerens, cujus amor animum deliniret, dum crudelis poena corpus laniaret.
 
 ### CAPUT XII.
 
 
-[0981B] {#pl.141.0981b}
+[981B] {#pl.141.981b}
 CAPUT XII.
 Emmerammi corpus secatum. --Interea quinque carnificibus ad secandum membratim atque articulatim tanti sacerdotis corpusculum, ut bestialem tyranni animum multiplici vulnere pascerent, electis, divisa est sententia tortorum. Quippe duo ex ipsis, detestantes tam crudele officium, veniam postulabant, ne pro illo facinore puniret eos justitia, ad quod non voluntas, sed Domini sui cogeret saevitia; caeteri vero vana pro veris aestimantes, Manus, inquiunt, impudice mulieribus insertas, ad deterrenda incestorum facinora praecidi oportet. Itaque digitorum articulos vulneribus numerant, et simul nata dividunt, per tempora morti moras facientes, ut amarior per tormenta veniret. Sed cur moratur hic facundia, ubi locus est voci suspiriis interclusae, non compositionis arte depictae? Ergo pedibus et manibus abscissis, luminibus effossis, auribus amputatis, naribus truncatis, tandem pudicitia martyris est invasa, et secreta pudoris detestabili sunt acie recisa. Inter quae omnia in laudem Creatoris, vox quamvis modica, Davidicum melos exercuit. Quo ipsi invidentes linguam radicitus evulsam resecaverunt, relictoque tam multipliciter caeso recesserunt. Ipse vero Dei bellator in eodem victoriae campo cruore involvebatur, donec socii beati viri e latebris et angulis emersi, cum vicinis mulieribus causa humanitatis excitis, aderant. Quos adesse cognoscens, aquam ad refocillandum pectus requirit. Cui Vitalis supradictus presbyter: « Mirari satis nequeo, cunctis pene membris amissis, atque ipsum lucis limen egressurus, quidnam potum exoptes; quasi dilaniatae morulis vitae fruiturus, cum tot cruciatibus exhaustus, finem doloribus, potius quam spatium exoptare deberes. » Ad haec athleta Dei tam magnus ad prosternenda in subditis vitia, quam invictus ad patienda tormenta, spiritum collegit, et animosam virtutem rationis, parvo quo potuit corporis nisu erexit, temptatum robur mentis gravius ferens, quam membrorum sectiones. » Impatientis est, inquit, cogente dolore, quempiam velle metas vitae praesentis erumpere, et concessam poenitentiae salutaris hostiam fastidire, cum e contra magnae sit obedientiae sententiam judicis exspectare. At quomodo grave est pigritiae tuae, officium nobis humanitatis et exhausto tormentis pectori refrigerandi copiam praebere? dies tuos haec exactio torqueat, ut quoties cujuslibet generis potum sumas, alienationem mentis incurras, nulli periculum laturus, sed exemplum inobedientiae hoc typo futurus. » Cujus sententiae vim idem Vitalis multis, quibus postea vixerat annis, expertus est. Nam quoties aliquem gustabat potum, illico mente captus per urbis plateas perque loca petrarum abrupta, et monumenta mortuorum discurrendo terribiliter perstrepebat, et tamen ita stupidus, nulli fuit periculosus. Saepe quoque sic evagatus est, ut per cacumina turrium curreret, et praecipitium minime toleraret. Caeterum vir idem callem piae conversationis recte gradiebatur, et missarum officia caeteraque Ecclesiastica strenue peragendo, charitatis munia cuncta, quantum valuit, adimplevit: hoc tantum solum usque ad finem vitae, ut nobis aestimare conceditur, et pro exemplo et oro humilitatis custodia, pertulit.
 
 ### CAPUT XIII.
 
 
-[0982B] {#pl.141.0982b}
+[982B] {#pl.141.982b}
 CAPUT XIII.
 Emmerammi sepultura. --Interea locorum incolae pretiosa martyris membra humanitate compuncti in arborem, quae Spina Alba vocatur, collecta, dum conderent, conditisque non diu recessissent, duo pulcherrimi viri antea non visi viam regiam equitantes de utroque arantes latere, pro membris beati pontificis, ubi posita fuissent, conveniebant. Quibus in arbore praedicta monstratis, videntibus cunctis, illuc pervenientes, subito non comparuerunt. Hac disparitione, qui praesto fuerant omnes stupefacti, ad arborem illico convolantes membra paulo ante posita non invenerunt; factique sunt hujus rei testes et notitia et novitate pene omnes, qui ejusdem loci fuerant habitatores, consulente divina dispositione membris illis pretiosis, quae non amittit in sanctis etiam capillum capitis (Luc. XXI) . Dum haec geruntur, qui circa sanctum Dei fuerant, tollentes eum de certaminis campo, in plaustro ponebant, perducturi eum in villam Ascheim, quae distabat inde XII milliaribus, ubi et ecclesia fuit B. Petro apostolorum principi dedicata, ne in vilibus rusticorum casis, tanta talisque persona deficeret. Proinde mulieres ex vicinia collectae, et viri circiter ducenti, venerabiles exequias prosecuti, viscera commiserationis votis indulsere fidelibus. Emensa jam magna itineris parte, in campum quemdam gramineum tribus millibus distantem a vico Ascheim perveniebant: et ecce transmigraturus ad coelestia beatus pontifex voce qua valuit ejulare coepit, innuens horam vocationis suae advenisse. Quod quidam commeantium subtiliter discernens, ut de plaustro levatum Christi martyrem dimitterent telluri, cum praemonuisset socios, mox herbido in aprico loco tremebunda religione resolvi coepit. In exitu vero sanctae animae illius de Aegypto hujus mundi, lucem quasi lampadis immensae ex ore sancti viri processisse, coelumque ipsum penetrasse, cuncti assistentes videbant, tantaque vis jubaris erat, ut intuentium oculos quasi fulminando reverberaret, pavorque membra eorum tremore concuteret, ut vix beati viri corpus in plaustrum auderent reponere. Itaque inde digna patre reverentia ad praefatum Ascheim perductum in ecclesia Beati Petri apostoli, confaventibus ejus loci populis, debito sepelierunt honore. Sed quoniam ejus resurrectionis diem beatissimus pontifex praestolari minime voluit, exigente justitia, ut quos fidei gremio nutrierat, eis quoque sacri corporis patrocinaretur reliquiis, coepit orbis natura moveri, atque elementorum violentia tanti sacerdotis nutum praedicare; nam coorta subito ventorum procella, lucida regio poli nubibus obducitur, et contenebratur coeli facies, mugitu tonitrui, fulguribusque, mortalium corda terrentibus; dissoluto interim in pluvias et defluentes amnes aere continuis quadraginta diebus.
 
 ### CAPUT XIV.
 
 
-[0983B] {#pl.141.0983b}
+[983B] {#pl.141.983b}
 CAPUT XIV.
 Ejus translatio. --Tunc sicut in angustia semper humanum genus de insuetis attendit, et de periculis requirit, consulta est divina potentia et pietas exorata, donec visu nocturnae revelationis declaratum est, deberi felices reliquias festinato ad urbem Ratisbonam inde transferri. Unde primates loci illius adunati, sublatum a sepulcro venerandum corpus ad Isuram fluvium navi imposuerunt, accensis, juxta religionis modum, caereis. Ibi cum defluum iter, amne in propria ruente, sequerentur, per ostia ipsius ad Danubium intraverunt. Inde contra ortum fluminis enitentibus, quod sine magno labore consuetodo naturae non praestat, tanta celeritate res immobilis contra mobilem meritis martyris propellitur, ac si velum ventus post flumen intenderet. Auxit hunc stuporem in eo comitatu res admodum mirabilis, sed tamen sancti viri moribus comparabilis. Nam sicut ille in hoc mundo conversatus inter grassantis stultitiae turbines, nec ignem superni amoris, nec veritatis lumen amisit, ita candelae juxta sacrum illius corpus accensae tempestatum flamina atque imbrium flumina jugi sereno despexerant, consalutantibus tam clarum signum, et conjubilantibus utrisque littoribus. Hac alacritate urbem praedictam ingressi, obviam habuerunt sacros cleri ordines, et praevia religionis vexilla, cum reliquo processionis ritu, principemque Theodum provinciae cum optimatibus, effusa in adventum sui patroni tota regione; quorum hymnisonis vocibus tellus videbatur esse concussa. Itaque in Beati Gregorii [Georgii] martyris ecclesia, quam ipse quondam orationum familiaritate frequentabat, solempni celebritate composito truculentia furentis aurae quievit reditque pax aetheris et arbitrium luminis. Traditur autem firmaque assertione probatur, quod in illa via, qua levatus a navi ferebatur ad ecclesiam triginta signis divina eum pietas clarificaret.
 
 ### CAPUT XV.
 
 
-[0983D] {#pl.141.0983d}
+[983D] {#pl.141.983d}
 CAPUT XV.
 
 
-[0984A] {#pl.141.0984a}
+[984A] {#pl.141.984a}
 Carnificum poena. --Quoniam de exercitio certaminis pontificis atque triumpho cognita et credita contexuit oratio, consequens esse videtur, quis rerum finis persecutores ejus praesentialiter ceperit, enarrare; quatenus et haec cognitio et fraenet improbos, et tueatur probos; dum non audent isti, quae volunt; et non patiantur illi, quae non debent. Sicut superius diximus, quinque sunt electi, qui eum torquerent, ex quibus duos facinus terruit, tres vero et ad audendum et ad perpetrandum scelus foris, imperium senioris incitat, atque insita medullitus iniquitas exacuit. Unde timidi duo illi, preces pro his fundente sancto martyre, venia donati, in pace deduxerunt tempora; reliqui vero intra septem dies spiritui cui servierunt in mundo traditi, atque horribiliter diuque vexati, tandem quodam intempestae noctis silentio in desertum ruunt; ubi per loca confragosa et inaccessibilia lymphando perierunt: neque postea aliquo in loco vel vivi, vel defuncti comparuerunt; duplici contritione, sicut ait propheta (Jerem. XVII) , contriti. Sed et Lambertus eorum dominus, consurgente contra eum nata ex sceleribus suis occasione, perpetuo damnatus exilio, procul a suis digno despectu evanuit; hac in posteros haereditate poenarum relicta, ut infra paucos annos immature mortis falce praecisi, pene omnis vita difficulter extorta, pro innocuo martyris sanguine discerperentur. Qui vero superesse poterant, vel adhuc supersunt, eadem infelicitatis forma miseram testantur prosapiam, et calamitosam brevitatem imbecillis vitae suspiriis debent potius quam usibus. Et quid mirum? si consanguineos ejus sanguis innocens tetigit, cum et aedificia ipsius secundum illud propheticum: « Fiat habitatio ejus deserta, et in tabernaculo ejus non sit qui inhabitet (Psal. LXVIII) , » damna impietatis ejus tulerint; ita ut virgultis et urticis ascendentibus ruinosa deformitate delapsa humana conversatione sint incongrua, damnabilemque ac detestandum hominem, et jam insensibilium neglecta figura declamet.
 
 ### CAPUT XVI.
 
 
-[0984C] {#pl.141.0984c}
+[984C] {#pl.141.984c}
 CAPUT XVI.
 Miracula. --Diximus de insensati hominis sedibus et loci ipsius aedibus, quia desolatione visibili testentur invisibilem ejus interitum; deinceps dicturi sumus ex adverso quanta gloria polleant area certaminis beati viri et locus vocationis, ut, dum locorum illorum reverentia praedicatur, quo incolatu martyris anima tripudiet, conjiciatur. Ergo ubi incisus est felix sacerdos, locum illum haec solemnitas colit atque haec immunitas tegit, scilicet ut in altitudinem cubiti unius excretus eminentia sua, fidem ibi sperandae veniae petentibus promittat: tum praeterea nescit jura saevientis aurae, neque nive candescit, nec autumno flacessit; non hieme gelatur, non aestu torretur; solum vernale decus, et semper virentia gramina, cespitem illum jucundum praebuerunt: unde etiam fidelium plebs vicina, ecclesiam ibi ob frequentes votivae congregationis accessus, in honorem ibidem triumphantis martyris construxerunt. Proinde locus ubi spiritus ejus sideream plagam adiit, multo tempore neglectui traditus, et pene oblivione obsoletus, hoc modo dignitatem suam vindicavit. Hiemali tempestate, sicut natura est Germaniae, cum totam terrae superficiem nivium operiret immensitas, sola corporis areola tali conditione libera, dum praetereuntibus hac et illac miraculi sui stuporem ingessit, causam pariter suae viriditatis, et memoriam obitus beati martyris edocuit. Quapropter et ibi basilicam posuit fides, quatenus efficacius animaretur spes, quae in utrisque locis ita votorum fructibus viguit, ut si numerari deberent, numerantis industriam premerent.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Arnolfus comes de Cham et Vochburg, monachus S. Emmerammi, praepositus et magister. Haec in ms. alia litera in margine ad scripta fuerant: Haec est civitas quam olim Teutones a Germano sive Germanico Germanisheim vocabant. Hujus vocabulum modernis temporibus lingua nostra Reganisbure teutonizat, quam antiquitas Romana, ut quidam scriptis testantur, Tiburniam vocabant.

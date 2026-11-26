@@ -1,17 +1,17 @@
 ---
-id: pl.184.576
-sigla: pl.184.mirror-of-monks
+id: pl.184.576.la
+work: pl.184.576
 title: "Mirror of Monks"
-work: "Mirror of Monks"
 creator: "Arnulf de Boeriis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1178A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/576.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Mirror of Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Arnulf de Boeriis  
 **Series**: PL 184  
 **Columns**: 184–1178A  
-
 [184] {#pl.184.184}
 Speculum monachorum
 ARNULFI MONACHI DE BOERIIS SPECULUM MONACHORUM. Auctorem indicavit R. P. Tissier in Bibliotheca Patrum Cisterciensium, tomo VI.

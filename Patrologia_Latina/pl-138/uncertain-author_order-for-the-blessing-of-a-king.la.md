@@ -1,17 +1,17 @@
 ---
-id: pl.138.1707
-sigla: pl.138.order-for-the-blessing-of-a-king
+id: pl.138.1707.la
+work: pl.138.1707
 title: "Order for the Blessing of a King"
-work: "Order for the Blessing of a King"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1707.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Order for the Blessing of a King
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Ordo ad regem benedicendum
 ORDO AD REGEM BENEDICENDUM.
@@ -105,5 +104,5 @@ Oratio. Concedatque tibi contra omnes fidei christianae hostes visibiles et invi
 Ad Complendum. Haec Domine salutaris sacrificii perceptio famuli tui N. peccatorum maculas diluat, ut ad regendum secundum tuam voluntatem populum idoneum illum reddat; ut hoc salutari mysterio contra visibiles et invisibiles hostes reddatur invictus per quod mundus divina dispositione redemtus. Per.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Sic theotisce olim dicebantur Phaphen. In charta e. c. vernacula fundationis monasterii Weingartensis anni 1090. « Welf Gotes gnaden Herzoge von Nornegouve entbietet allen fürsten, grauen unde friegen phaphen. » Videtur derivanda haec vox nostra Pfaff ex Graeco vocabulo papa, duriore Germanorum pronuntiatione ac contractione quadam veluti Kyrch dicimus ex Graeco κυριακὸν, priester πρεσβύτερὸς, veluti sunt alia vocabula ecclesiastica Graecae originis, quae argumento sunt a Graecis primam apud nos fidei sementem factam, ut t. I Disquis. 1, ostendimus. Phaphones autem honoratiores fuisse ex clero hic locus manifestat, cum jam nomen pfaff probro accipi soleat. Eaedem interrogationes in antiquo Ordine Rom. habentur. In pontificali Rom. haec oratio contractior est quam hic, in antiquo Ordine Romano, cod. Ratoldi, etc. apud Hug. Menardum inscripta consecratio regis, quod ad eam ungeretur rex. Plura in eamdem orationem notat laudatus Menardus, pag. 401, etc. Convenit hic ungendi ritus cum antiquo Ordine Romano, a quo differt Pontificale Rom. in quo unctio tantum brachii dexteri inter juncturas manus, et juncturam cubiti atque inter scapulas praescribitur. Vocem hanc ex Pontificali Rom. supplevimus, in quo eadem accingendi regem formula adhuc expressius describitur. Hucusque congruit Pontif. Rom., in quo deest benedictio sequens, ex tribus constans orationibus, ut antiquae benedictiones episcopales in missa fieri solitae diversae pro diversitate dierum ac festorum, ut vol. I Monum. p. 331 videre est, ac mox hic alia sequitur suo loco in celebratione missae posita ante Pax Domini, etc. Verba quae pertinent ad paternam successionem jusque haereditarium desiderantur in Pontif. Rom.; habentur vero in cod. Bibl. regis Gall. cum iis quae sequuntur de rege in sedem constituto, ceu solium regni.

@@ -1,17 +1,17 @@
 ---
-id: pl.174.5465
-sigla: pl.174.life-of-st-madelgisilus
+id: pl.174.5465.la
+work: pl.174.5465
 title: "Life of St. Madelgisilus"
-work: "Life of St. Madelgisilus"
 creator: "Hariulf of Oudenburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5465.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Life of St. Madelgisilus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Hariulf of Oudenburg  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Vita S. Madelgisili
 VITA S. MADELGISILI CONFESSORIS ET EREMITAE IN PONTIVO, AUCTORE HARIULFO.(MABILLON Acta SS. ordinis S. Bened., Saec. IV, parte II, pag. 537, ex mss. codice Centulensi
@@ -111,5 +110,5 @@ EPIGRAMMA LECTI EJUS.
 Ossa Madelgisili tenet haec lectica beati, Quem confessorem sibi Christus rite beavit, Anscherusque novam sibi capsam jure paravit
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Ingelramnus, cognomento Sapiens, Centulensibus praesuit regnante Roberto rege, laudatus ab Hariulfo in Chronici lib. I, cap. 1 et sequentibus. Falsus est Hariulfus aequivocatione nominis. Neque enim Furseus a Sigeberto Austrasiae rege acceptus est, sed a Sigiberto Saxonum in Britannia insula rege, ut patet ex Actis S. Fursei in Saeculo II relatis, ubi agitur de origine monasterii a Furseo constructi, opitulante Sigeberto. Monasteriolus dicitur in Hariulfi lib. III, cap. 20, vulgo Monstrelet. Wlganium in catalogo episcoporum Dorobernensium frustra quaeras, et tamen id etiam legi in S. Wlganii Actis mss. Sancti Wlganii corpus postea translatum est in castrum Lenense ( Lens ), dioecesis Atrebatensis. Baldricus in Chronici lib. II, cap. 22: Apud castrum Lenense habetur quoque Monasterium canonicorum, ubi sanctus quiescit Volganius, qui Scotus traditur exstitisse. Nimirum Laus perennis olim a sancto Angilberto, ut diximus, instituta: quae haud scio an vigebat adhuc per id tempus. Ingelardus abbas, labente saeculo decimo, successorem habuit Ingelramnum, de quo supra. Lege Hariulfi Chronicon in lib. III, cap. 29, ubi totidem verbis haec referuntur.

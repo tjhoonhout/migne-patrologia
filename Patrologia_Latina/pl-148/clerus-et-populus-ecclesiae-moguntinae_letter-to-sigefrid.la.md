@@ -1,17 +1,17 @@
 ---
-id: pl.148.3623
-sigla: pl.148.letter-to-sigefrid
+id: pl.148.3623.la
+work: pl.148.3623
 title: "Letter to Sigefrid"
-work: "Letter to Sigefrid"
 creator: "Clerus et populus ecclesiae Moguntinae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3623.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Letter to Sigefrid
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Clerus et populus ecclesiae Moguntinae  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Epistola ad Sigefridum
 EPISTOLA CLERI ET POPULI MOGUNTINI AD SIGEFRIDUM ARCHIEPISCOPUM.
@@ -42,5 +41,5 @@ O Pater sanctissime, oramus te per Deum perque salutem animae tuae, ut eorum qua
 Nunc ergo te Patrem rogamus nos filii, te pastorem oves gregis tui ut quantocius ad nos redeas et dolorem et moestitiam cordis nostri serenitate tui vultus detergas. Sin autem, primo invocabimus Deum Patrem omnium, inclinabimur Christo Principi pastorum, Apostolicum adversum te adibimus, in adjutorium nostrum invocabimus omnem ordinem et dignitatem, nullum in toto regno quem non rogemus dimittemus; episcopum, te vivente, nunquam pro pastore recipiemus mercenarium.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Anno 1072 recesserat Sigefridus in Cluniacense monasterium; reliquam illic vitam consumpturus. Sed a clero et populo Moguntino revocatus, sedem suam recepit. De quo vide Lambertum et Marianum in Chronicis.

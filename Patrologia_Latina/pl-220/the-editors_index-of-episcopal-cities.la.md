@@ -1,17 +1,17 @@
 ---
-id: pl.220.4204
-sigla: pl.220.index-of-episcopal-cities
+id: pl.220.4204.la
+work: pl.220.4204
 title: "Index of episcopal cities"
-work: "Index of episcopal cities"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4204.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index of episcopal cities
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index urbium episcopalium
 CLXXXI. INDEX URBIUM EPISCOPALIUM. ABBATIARUM, COENOBIORUM, DE QUIBUS MENTIO IN PATROLOGIA, GALLICO SERMONE EXARATUS, ET ORDINE NOMINUM LATINORUM DIGESTUS ALPHABETICO.

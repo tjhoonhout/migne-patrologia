@@ -1,17 +1,17 @@
 ---
-id: pl.151.5510
-sigla: pl.151.constitutions
+id: pl.151.5510.la
+work: pl.151.5510
 title: "Constitutions"
-work: "Constitutions"
 creator: "Henricus IV imperator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5510.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Constitutions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Henricus IV imperator  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Constitutiones
 HEINRICI IV. IMP. CONSTITUTIONES(PERTZ, Monum. Germ. hist., Leg. t. II, p. 49.)
@@ -114,7 +113,7 @@ Hic finis juramenti. Quae vero sequuntur, ore omnium laudata et in manus episcop
 + Juramentum pacis Dei.
 
 
-[1134B] {#pl.151.1134b}
+[1134B] {#pl.151.1134b.2}
 Ab adventu Domini usque ad proximum diem lunae post epiphaniam, item a septuagesima usque ad octavam pentecostes, ut in omnibus vigiliis et ferialibus festis et tribus diebus in omni septimana, scilicet a vespera quintae feriae usque ad diluculum secundae feriae, pax sit ubique, ita ut nemo ledat inimicum suum. Qui occiderit, capitalem subeat sentenciam. Qui vulneraverit, manum perdat. Qui pugno percusserit, si nobilis est, libra componat. Si liber, aut ministerialis, decem solidis. Si servus, cute et capillis. Omnis domus, omnis area, pacem infra septa sua habeat firmam. Nullus invadat, nullus effringat, nullus infra positos temere inquirere, aut violenter opprimere praesumat. Qui praesumpserit, cujuscumque sit condicionis, capite plectatur. Si fugiens aliquis inimicum, vel suum vel cujuslibet septum intraverit, securus inibi sit. Qui vel hastam vel quidlibet armorum ultra sepem post eum immiserit, manum perdat. Cuicumque vero violacio hujus pacis inposita fuerit et ipse negaverit, si ingenuus est sive liber est, duodecim probatis se expurget; si servus, tam leto quam ministerialis, judicio aquae frigidae, ita scilicet ut ipse mox in aquam mittatur. Si furtum acciderit aut rapina, aut bellum patriae ingruerit, et clamor more patriae exortus fuerit, armati omnes insequantur, et in eundo et redeundo unusquisque pacem habeat. Qui vero absque inevitabili necessitate se subtraxerit, si principum terrae aliquis est decem libras, si nobilis quinque, si liber aut ministerialis duas, si servus aut lito quinque solidos persolvat, aut cutem et capillos perdat. Qui excommunicatum vel quibuslibet sceleribus dampnatum sciens receperit et contra leges vel divinas vel humanas deffenderit 19 , sententiam damnati defensor subeat. Viatori nemo hospicium deneget, necessaria si habet, aequo sibi praecio vendat; si non habet, a vicinis qui habent eadem convencione aquirat. Si hospicium negaverit et necessaria vendere vel aquirere neglexerit, magistrum villae viator appellet, qui convocatis civibus 20 suis quesita negantem ad praesens decapillatum excoriet. Viator vero si importunus exstiterit et violenciam in hospicio exercuerit, vicinos suos hospes convocet, injuriam denunciet, quorum consilio satisfactionem exigat et recipiat. Quibus si viator non aquieverit, ut raptor dampnetur. Fugitivum servum nullus defendat. Qui defenderit, penam fugitivi subeat. Viator si necesse habuerit, duos in agro manipulos, aut si 21 multum tres, equis suis tollat, quos in eodem agro aut in proxima villa depascat. Pascua pratorum nullus prohibeat. Qui convicia in alium dixerit, si miles, baculis multetur, si rusticus scopis verberetur.
 
 
@@ -125,7 +124,7 @@ Hic finis juramenti. Quae vero sequuntur, ore 22 omnium laudata 23 , per manus e
 V. CURIA MOGUNTINA 27 . (An. 1100, Dec. 25.)
 
 
-[1135C] {#pl.151.1135c}
+[1135C] {#pl.151.1135c.2}
 HEINRICUS Dei gratia imperaror augustus, Tegrinsensi abbati gratiam et omne bonum.
 
 
@@ -181,5 +180,5 @@ Statutum est, ut ad placitum cujuslibet advocati 32 pertinentes semel in anno qu
 Haec autem acta sunt in civitate Ratisbona, anno dominicae incarnationis 1104, indict. 12, praesidente papa Paschali 11o, praesente 38 autem Heinrico imperatore IIIo, multis hoc tam aecclesiae quam regni principibus conlaudantibus et confirmantibus, quorum nomina 39 scripta sunt in majori privilegio.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Promissio regis de obedientia papae praestanda et edictum de cassata in Gregorium VII sententia conventui Oppenheimensi ascribenda esse videntur. Servantur in 1) codice epistolari Udalrici Babenbergensis n. 145 et 155 atque 2) in codice regio Hannoverano fol. 53 et 54; edictum quoque Tegnagelli Collectioni p. 342 insertum est. p. s. o. 2. temporis 1. recusetis 2. Acta haec, in membrana saeculi XI archivi cathedralis ecclesiae Parmensis ab Irenaeo Affo reperta, edidit Canciani, t. V, p. 45, 46; unde ea, distinctione meliori instituta, proponimus. Aetas eorum cum incerta sit, ea expeditioni Heinrici Italicae anni 1081, qua Romanum iter aggressurus, cum episcopis caeterisque Langobardiae primoribus de rebus eorum tractavit (NORBERTI, Vita Bennonis, c. 22) , potissimum ascribenda censuimus. ita distinxi; Canciani habet: Heinricus de--fieri. Jussum--interdicimus de haeresi, etc. ita supplevi; Canciani dec . . . . d. a. ita explevi lacunam apud Canc. violaverit Canc. i. e. Roberto. intersunt c. Vindobon, et Goldastus. Heinricus III imperator, testibus Annalibus Sangallensibus et Babenbergensibus, Hermanno Contracto et Lamberto Aschafnaburgensi, in conventu Constantiae, habito anno 1043, pacem hactenus inauditam tam in tota Suevia quam in aliis regni sui provinciis per edictum regiae censurae confirmavit. Cujus tenor cum hodie lateat, eo magis gratulandum est de constitutione Heinrici IV, eadem de re, annalista Babenbergensi teste, in synodo Moguntiacensi, primis anni 1085 mensibus promulgata. Reperimus eam a. 1833 in codice bibl. reg. Babenbergensis S. Ambrosii libros De officiis ministrorum continente saeculo duodecimo exaratam, ejusque e latere constitutionem cujus ad normam exacta est, scilicet synodi Coloniensis sub Sigewino archiepiscopo habitae, ex codice saeculi XII, olim Abdinghofensi, jam vero viri clarissimi D. Meyer capitularis Paderbornensis, denuo descriptam collocavimus. Formulam juramenti, quae in codice Babenbergensi desideratur, aestate praeterita Lugduni Batavorum ex codice olim Werthinensi saeculi XI exscripsimus, in quo et saeculo XIII iterum descripta habetur. The following divisions are printed in parallel in Migne. Monasteriensi qui a. 1804 obiit. Schaten. I, 612. Feria IIII. quatuor codex. impugnetur cod. abseque c. jurent c. deffenderet corr. deffenderit codex. vicibus codex; at copia sec. XIII. civibus. vox obscura. deest in c. hic finis copiae saeculi XIII. robrata cod. vox obscurior. ita legi videtur, at legendum ut in juramento anni 1081. Litteras ad eam invitatorias B. Pez in Codice Dipl. II, p. 47, ex codice Tegernseensi vulgavit, sed Heinrico VI et anno 1191 perperam ascripsit, cum nonnisi ad Heinricum IV et annum 1100, quo ad finem vergente Clemens III papa defunctus est, pertinere posse videantur. Imperatorem eo anno natalem Domini Moguntiae celebrasse ex Dodechino discimus. Annales Augustani in cod. bibl. regiae Monacensis, Heinricum anno 1103 Mogontiae commorantem, in Epiphania regnum per quadriennium cum juramento pacificari constituisse, cunctisque gratia sua carentibus commissa dimisisse tradunt. Constitutionis ejus textum jam deperditum ope documentorum mox subsequentium supplere conamur, quae in codice bibl. regiae Monacensis, olim Augustano, Isidorum De ortu et obitu Patrum Veteris et Novi Testamenti continente s. IX, manu s. XII ineuntis, marginibus ascripta invenimus. Exhibent notitias tum de pace in universo regno statuta, tum de pace inter principes nonnullos Sueviae et Franconiae inita. Appendicis loco subjicimus pacem in episcopatu Constantiensi a Gebehardo episcopo constitutam. in? cod. reolos Statutum de advocatis ecclesiarum in conventu Ratisponensi primis anni 1104 mensibus editum, atque in codice bibliothecae regiae Monacensis olim Augustano, jam vero inter codices Latinos n. 2 asservato, fol. 891, manu saeculi XII exaratum anno 1833 inveni. Praecedunt ibi haec verba: Ex concilio Affricano. Visum est universis, ab imperatoribus postulandum propter afflictionem pauperum, quorum molestiis sine intermissione fatigatur Aecclesia, ut defensores eis adversus potentias divitum cum episcoporum provisione deligerentur. Primae constitutionis lineae in codice Altahensi an. 1260 ab Hermanno abbate conscripto servantur, atque vulgatae sunt in Monumentis Boicis t. XI, p. 26, n. 10; alteram editionem ex libro Frisingensi dedit Meichelbeck Hist. Frising. t. I, p. II, n. 1272. magnarum ecclesiarum p. Altah. i. advocati p. Altah. vel Altah. a. in pabulum triginta equorum reliqua desunt in Altha. sicut Meich. sibi cod. regnante M. n. in libro traditionum continentur M.

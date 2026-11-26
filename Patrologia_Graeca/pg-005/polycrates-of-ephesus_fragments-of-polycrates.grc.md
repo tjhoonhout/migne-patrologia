@@ -1,17 +1,17 @@
 ---
-id: pg.005.93
-sigla: pg.5.fragments-of-polycrates
+id: pg.005.93.grc
+work: pg.005.93
 title: "Fragments of Polycrates"
-work: "Fragments of Polycrates"
 creator: "Polycrates of Ephesus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 5"
+authority-type: father
+edition: "PG 5"
 columns: "1355–1361"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/93.xml)"
 status: current
-anchors: "sigla.reference — {#pg.5.colN}"
+anchors: "migne-column — {#pg.5.colN}"
 ---
 
 # Fragments of Polycrates
@@ -19,24 +19,20 @@ anchors: "sigla.reference — {#pg.5.colN}"
 **Author**: Polycrates of Ephesus  
 **Series**: PG 5  
 **Columns**: 1355–1361  
-
 [1355] {#pg.5.1355}
 ἀλλήλου ἀναιρετικά, τὰ δὲ τῆς ὕλης μέρη ἀναιρετικὰ ἀλλήλων ἐστὶν, οὐκ ἔσται ἀλλήλων μέρη· εἰ δὲ οὐκ ἔστιν ἀλλήλων μέρη, οὐκ ἔσονται ὕλης μιᾶς· ἀλλὰ μὴν, οὐδὲ αὐτὰ ἔσονται ὕλη, τῷ μηδέν τι τῶν ὄντων αὐτὸ ἑαυτοῦ ἀναιρετικὸν ὑπάρχειν, κατὰ τὸν τοῦ ἀντικειμένου λόγον. Οὐδὲ γὰρ ἐστί τι αὐτῷ ἀντικείμενον· τὰ γὰρ ἀντικείμενα, ἑτέροις ἀντικεῖσθαι πέφυκεν· οἷον τὸ λευκὸν, αὐτὸ ἑαυτῷ οὐκ ἀντίκειται, πρὸς δὲ τὸ μέλαν ἀντικείμενον λέγεται· καὶ τὸ φῶς ὁμοίως, ἑαυτῷ μὴ ἀντικεῖσθαι δείκνυται, πρὸς δὲ τὸ σκότος οὕτως ἔχον φαίνεται· καὶ ἄλλα γοῦν ὁμοίως πλεῖστα ὅσα. Εἰ τοίνυν καὶ ὕλη μία τις ἦν, οὐκ ἂν αὐτὴ αὑτῇ ἀντέκειτο. Οὕτω δὲ τῶν ἀντικειμένων ἐχόντων, τὸ μὴ εἶναι τὴν ὕλην δείκνυται.
 
-### NOTITIA
-(GALLAND., Vet. Patrum Biblioth., II, Proleg., p. xix.)
+### NOTITIA (GALLAND., Vet. Patrum Biblioth., II, Proleg., p. xix.)
 
 
 [1357] {#pg.5.1357}
 
 ### POLYCRATIS FRAGMENTA.
 
-### EX EPISTOLA AD VICTOREM AC ROMANAM ECCLESIAM,
-De Pascha eo die quo Judæis præscriptum erat celebrando, traditionem in Asia ad sua usque tempora propagatam exponentis.
-(Apud EUSEBIUM Hist. eccl. lib. V, cap. 24.
+### EX EPISTOLA AD VICTOREM AC ROMANAM ECCLESIAM, De Pascha eo die quo Judæis præscriptum erat celebrando, traditionem in Asia ad sua usque tempora propagatam exponentis. (Apud EUSEBIUM Hist. eccl. lib. V, cap. 24.
 
 ### I.
-Ἡμεῖς οὖν ἀῤῥαδιούργητον ἄγομεν τὴν ἡμέραν·  μή τε προστιθέντες, μή τε ἀφαιρούμενοι. Καὶ γὰρ κατὰ τὴν Ἀσίαν (12) μεγάλα στοιχεῖα (13) κεκοίμηνται· ἅτινα ἀναστήσεται τῇ ἡμέρᾳ (14) τῆς παρουσίας τοῦ Κυρίου, ἐν ᾗ ἔρχεται μετὰ δόξης ἐξ οὐρανῶν, καὶ ἀναστήσει (15) πάντας τοὺς ἁγίους· Φίλιππον τῶν τῶν δώδεκα ἀποστόλων (16), ὃς κεκοίμηται ἐν Ἱεραπόλει, καὶ δύο θυγατέρες αὐτοῦ γεγηρακυῖαι παρθένοι· καὶ ἡ ἑτέρα αὐτοῦ (17) θυγάτηρ ἐν ἁγίῳ Πνεύματι πολι-
+Ἡμεῖς οὖν ἀῤῥαδιούργητον ἄγομεν τὴν ἡμέραν· μή τε προστιθέντες, μή τε ἀφαιρούμενοι. Καὶ γὰρ κατὰ τὴν Ἀσίαν (12) μεγάλα στοιχεῖα (13) κεκοίμηνται· ἅτινα ἀναστήσεται τῇ ἡμέρᾳ (14) τῆς παρουσίας τοῦ Κυρίου, ἐν ᾗ ἔρχεται μετὰ δόξης ἐξ οὐρανῶν, καὶ ἀναστήσει (15) πάντας τοὺς ἁγίους· Φίλιππον τῶν τῶν δώδεκα ἀποστόλων (16), ὃς κεκοίμηται ἐν Ἱεραπόλει, καὶ δύο θυγατέρες αὐτοῦ γεγηρακυῖαι παρθένοι· καὶ ἡ ἑτέρα αὐτοῦ (17) θυγάτηρ ἐν ἁγίῳ Πνεύματι πολι-
 
 
 [1359] {#pg.5.1359}

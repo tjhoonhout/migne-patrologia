@@ -1,17 +1,17 @@
 ---
-id: pl.178.3092
-sigla: pl.178.apology-for-peter-abelard
+id: pl.178.3092.la
+work: pl.178.3092
 title: "Apology for Peter Abelard"
-work: "Apology for Peter Abelard"
 creator: "Berengar the Scholastic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3092.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Apology for Peter Abelard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Berengar the Scholastic  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Apologeticus pro Petro Abaelardi
 BERENGARII SCHOLASTICI APOLOGETICUS Contra beatum Bernardum, Claraevallensem abbatem, et alios qui condemnaverunt Petrum Abaelardum.
@@ -80,5 +79,5 @@ Augustinus erroribus suis inimicus eos libro Retractationum purgandos committit.
 His ita decursis, silentium imperat prolixitas orationis. Et quoniam vox lassata refrigerii portum jam expetit, ob recreandum lectoris fastidium debitus primo volumini terminus affigetur, ut ad ea quae promisimus enodanda secundi 2 luctamen laboris officiosius accingatur.
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Hic deest aliquid. Secundus hic non exstat nec a Berengario scriptus est, ut ex epist. seq. patet.

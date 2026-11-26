@@ -1,17 +1,17 @@
 ---
-id: pl.179.4930
-sigla: pl.179.explanation-of-the-lords-prayer
+id: pl.179.4930.la
+work: pl.179.4930
 title: "Explanation of the Lord's Prayer"
-work: "Explanation of the Lord's Prayer"
 creator: "Frowin of Engelberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179–1802A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4930.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Explanation of the Lord's Prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Frowin of Engelberg  
 **Series**: PL 179  
 **Columns**: 179–1802A  
-
 [179] {#pl.179.179}
 Explanatio Dominicae orationis
 INCIPIT PROLOGUS FROWINI ABBATIS IN MONTE-ANGELORUM IN EXPLANATIONEM DOMINICAE ORATIONIS.

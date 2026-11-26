@@ -1,17 +1,17 @@
 ---
-id: pl.174.2497
-sigla: pl.174.diplomatic-code
+id: pl.174.2497.la
+work: pl.174.2497
 title: "Diplomatic Code"
-work: "Diplomatic Code"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2497.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Diplomatic Code
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Various authors  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Codex diplomaticus
 CODEX DIPLOMATICUS.
@@ -290,5 +289,5 @@ Plus bas était:
 Vu par nous commissaires au recollement, nommés par arrêté de l' administration municipale du canton de Ghistelles, en date du 26 de ce mois. Oudenburg, le 28 pluviose an V de la République française une et indivisible. Et était signé: Jean Allaert, agent municipal. J. F. Kemel, agent municipal.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Haec charta asservatur in archivis Camerae rationum Insulis et reperitur edita apud Miraeum Tom. III. Haec charta reperitur t. l. Diplomatum Miraei.

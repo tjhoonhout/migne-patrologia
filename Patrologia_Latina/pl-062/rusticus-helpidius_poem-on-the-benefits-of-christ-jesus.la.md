@@ -1,17 +1,17 @@
 ---
-id: pl.062.8107
-sigla: pl.62.poem-on-the-benefits-of-christ-jesus
+id: pl.062.8107.la
+work: pl.062.8107
 title: "Poem on the Benefits of Christ Jesus"
-work: "Poem on the Benefits of Christ Jesus"
 creator: "Rusticus Helpidius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8107.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Poem on the Benefits of Christ Jesus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: Rusticus Helpidius  
 **Series**: PL 62  
 **Columns**: 62  
-
 [62] {#pl.62.62}
 Carmen de Christi Jesu beneficiis
 RUSTICI HELPIDII DE CHRISTI JESU BENEFICIIS CARMEN.

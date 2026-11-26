@@ -1,17 +1,17 @@
 ---
-id: pl.087.4583
-sigla: pl.87.epitaph
+id: pl.087.4583.la
+work: pl.087.4583
 title: "Epitaph"
-work: "Epitaph"
 creator: "Eugene III of Toledo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4583.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Epitaph
@@ -19,14 +19,13 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Eugene III of Toledo  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Epitaphium
 ITEM ALIUD EUGENII EPITAPHIUM.
 I. Mole culparum graviter onustus, Crimine summus, vitiis abundans, Quem bona nusquam recoles amasse, Occubat 2 isto.
 
 
-[0389A] {#pl.87.0389a}
+[389A] {#pl.87.389a}
 Vixit horrendo madidus tepore, Tardus ad sanctum, celer ad malignum, Ore, non corde monachi retentans Religionem.
 Imprecor inde tumulatus ipse, Propter has culpas Dominum precari, Quisque funesto relegis amarum Carmine Threnum.
 
@@ -37,7 +36,7 @@ Nulla bona grata, quae senilis devebit aetas, Sed dura generat, duraque cuncta p
 ### III. Versus supra lectum.
 
 
-[0389B] {#pl.87.0389b}
+[389B] {#pl.87.389b}
 III. Versus supra lectum.
 Inclyti parentis, alme Christe, pignus unicum, Membra, quae labore fessa nunc praepono lectulo, Cerne mitis, et benignus, atque clementissimus; Tolle monstra, stringe fibras, et soporem tempera, Improba ne dum quiete praegravantur viscera, Daemonum fraude maligna sentiant piacula
 
@@ -56,21 +55,21 @@ Insomnem Philomela trahit dum carmine noctem, Nos dormire facit, se vigilare doc
 ### VII. Item dialogon tetrastichon.
 
 
-[0389C] {#pl.87.0389c}
+[389C] {#pl.87.389c}
 VII. Item dialogon tetrastichon.
 Dic, Philomela, velis cur noctem vincere cantu? Ne noceat ovis vis inimica meis. Dic, age, num cantu poteris depellere pestem? Aut possim, aut nequeam, me vigilare juvat.
 
 ### VIII. Item carmen Philomelaicum.
 
 
-[0390A] {#pl.87.0390a}
+[390A] {#pl.87.390a}
 VIII. Item carmen Philomelaicum.
 Vox, Philomela, tua cantus edicere cogit: Inde tui laudem rustica lingua canit. Vox, Philomela, tua citharas in carmine vincit, Et superat miris musica flabra modis. Vox, Philomela, tua curarum semina pellit, Recreat et blandis anxia corda sonis. Florea rura colis, herboso cespite gaudes; Frondibus arboreis pignora parva foves. Cantibus ecce tuis recrepant arbusta canoris, Consonat ipsa suis frondea silva comis. Judice me, cignus, et garrula cedat hirundo, Cedat et illustri Psittacus ore tibi. Nulla tuos unquam cantus imitabitur ales, Murmure namque tuo dulcia mella fluunt. Dic ergo tremulos lingua vibrante susurros, Et suavi liquidum gutture pange melos. Porrige dulces sonus, attentis auribus escas; Nollo tacere velis, nollo tacere velis. Gloria summa tibi, laus, et benedictio, Christe, Qui praestas servulis haec bona grata tuis.
 
 ### IX. De ulmis, et passeribus.
 
 
-[0390B] {#pl.87.0390b}
+[390B] {#pl.87.390b}
 IX. De ulmis, et passeribus.
 En per frondisonas herbosi cespitis ulmos Concentu pariles dulce queruntur aves. Hic fessa gelidis tradamus corpora flabris, Promentes verbis carmina dulcifluis.
 
@@ -81,14 +80,14 @@ Non sensus, lector, quaeso, non verba requiras, Scribere nam versus impulit, ecc
 ### XI. De partibus humani corporis.
 
 
-[0391A] {#pl.87.0391a}
+[391A] {#pl.87.391a}
 XI. De partibus humani corporis.
 Partibus 4 constat humanae machina carnis, Sed multipliciter quae numerentur habes. Portio prima caput, collus, ac brachia, truncus, Intera, sensus iners, femora, crura, pedes.
 
 ### XII. De Phoenice ave.
 
 
-[0391B] {#pl.87.0391b}
+[391B] {#pl.87.391b}
 XII. De Phoenice ave.
 Unica sum Phoenix immensi temporis ales, Cum volo tum morior, et vitam morte resumo.
 
@@ -103,7 +102,7 @@ Arboreas exosa comas, et rura relinquens, Vestrae tecta domus hospes hirundo col
 ### XV. De turture.
 
 
-[0391C] {#pl.87.0391c}
+[391C] {#pl.87.391c}
 XV. De turture.
 Utile conjugibus exemplum praebeo turtur: Non repeto thalamum, nec conjux casta maritum.
 
@@ -126,7 +125,7 @@ Parvulus echitnas, ingentem pondere navem Fluctibus in mediis ore tenere vales.
 ### XX. De stellione.
 
 
-[0391D] {#pl.87.0391d}
+[391D] {#pl.87.391d}
 XX. De stellione.
 Stellio guttatus nomen de corpore sumpsit, Stellata maculis languida membra trahens.
 
@@ -145,7 +144,7 @@ Mane rubens coelum venturos nuntiat imbres, Vespere puniceum signat consurgere v
 ### XXIV. Item prognosticon.
 
 
-[0392A] {#pl.87.0392a}
+[392A] {#pl.87.392a}
 XXIV. Item prognosticon.
 Cum terras nebula pressant, lux clara propinquat; Aethera cum densant, imbribus arva rigant.
 
@@ -168,7 +167,7 @@ Magnes ferricolor ferrum suspendere novit: Sit praesens adamans, quod tenet ille
 ### XXIX. De asbeston.
 
 
-[0392B] {#pl.87.0392b}
+[392B] {#pl.87.392b}
 XXIX. De asbeston.
 Asbeston callido si sit succensus ab igne Nec valet exstingui, nec sua flamma perit.
 
@@ -191,7 +190,7 @@ Candida conspicuum produxit massa catinum, Quo parce nitidus transit in ora cibu
 ### XXXIV. In vase salario.
 
 
-[0392C] {#pl.87.0392c}
+[392C] {#pl.87.392c}
 XXXIV. In vase salario.
 Congrua pulmentis introrsus grana geruntur, Concreta limphis, aut nutrita montibus.
 
@@ -210,7 +209,7 @@ Arula sex rebus semper candescit, asello, Ignibus, et lignis cum forcipe, folle,
 ### XXXVIII. Interrogatio pro coeli qualitate.
 
 
-[0392D] {#pl.87.0392d}
+[392D] {#pl.87.392d}
 XXXVIII. Interrogatio pro coeli qualitate.
 Suspice, si rutilis refulgent aethera flammis.
 Responsio pro serenitate. Lucida lucifluis perlucent sidera signis.
@@ -228,7 +227,7 @@ Vivas innumero saeculorum tramite, rector Effracta nobis aemula colla premens; S
 ### XLI. Ad sabana.
 
 
-[0393A] {#pl.87.0393a}
+[393A] {#pl.87.393a}
 XLI. 5 Ad sabana.
 Omnibus effectis, quae poscit cura lavacri, Praetende membris lintea clara tuis. 6 Et haec candifico praeniteant tegmina cultu, Vestrum sic meritum promicet ante Deum.
 
@@ -239,7 +238,7 @@ Omnipotens rerum factor, regumque creator, Accipe propitius quae tibi summe loqu
 ### XLIII. De superbia et humilitate.
 
 
-[0393B] {#pl.87.0393b}
+[393B] {#pl.87.393b}
 XLIII. De superbia et humilitate.
 Qui petit excelsa debet vitare ruinam; In terra recubans non timet unde ruat.
 
@@ -254,7 +253,7 @@ Frigidus in bellis frustra praecingitur armis; Nil valet exterius, deficit ubi p
 ### XLVI. Proverbium III.
 
 
-[0393C] {#pl.87.0393c}
+[393C] {#pl.87.393c}
 XLVI. Proverbium III.
 Ille jubere nefas, ille perhibetur amare, Qui prohibere valet, nec prohibere volet.
 
@@ -277,7 +276,7 @@ Carduus et spina cum pastum praebet asello Lactuca labris compar est.
 ### LI. Proverbium VIII.
 
 
-[0393D] {#pl.87.0393d}
+[393D] {#pl.87.393d}
 LI. Proverbium VIII.
 Ipse manus sibimet immundo stercore fedat, Qui canem cauda retentat.
 
@@ -288,7 +287,7 @@ Esca fies canibus, fueris si furmure mistus. Detrahit adversus famam, componit a
 ### DISTICHON DIVERSUM. LIII. Distichon primum.
 
 
-[0394A] {#pl.87.0394a}
+[394A] {#pl.87.394a}
 DISTICHON DIVERSUM. LIII. Distichon primum.
 Divina bonitas, ne feriat, exerit iram, Hicque pie cruciat, ne perpetualiter urat.
 
@@ -303,7 +302,7 @@ Omnia quae metuunt homines, haec rite caventur, Namque Deum metuens, post ipsum 
 ### LVI. Distichon IV.
 
 
-[0394B] {#pl.87.0394b}
+[394B] {#pl.87.394b}
 LVI. Distichon IV.
 Virginitas carnis intacto corpore habetur, Virginitas animi fidei integritate tenetur.
 
@@ -322,7 +321,7 @@ Regula quos fidei commendat noscere libros, Hos nostra praesens bibliotheca tene
 ### LX. De dilectione.
 
 
-[0395B] {#pl.87.0395b}
+[395B] {#pl.87.395b}
 LX. De dilectione.
 Impleat ut vestrum Domini dilectio pectus, Rex ipsum Dominum jugiter rogitare memento. Diligit ille prior tribuens praecepta suorum Maxime natorum, cupiunt qui currere callem, Quem coeli rectam regnator et ipse cucurrit, Semper amans natos, ut semper ametur ab ipsis.
 
@@ -333,7 +332,7 @@ Ut timeas Dominum legis praecepta secutus, Maxime 18 Daniticos debes percurrere 
 ### LXII. De observandis mandatis Domini.
 
 
-[0395C] {#pl.87.0395c}
+[395C] {#pl.87.395c}
 LXII. De observandis mandatis Domini.
 Quisquis amat Dominum, debet sermonibus ejus Cernuus in cunctis jugiter parere libenter. Verba sonant Domini: Si quis me diligit, inquit, Nostra suis curet discribere munia fibris. Servus enim factis utillimus esse probatur, Si cupit exsequier factis, quod auribus hauxit.
 
@@ -344,14 +343,14 @@ Ut valeas vero regi conjugier uno, Regia sit semper regnans sapientia tecum, Qua
 ### LXIV. De prudentia.
 
 
-[0395D] {#pl.87.0395d}
+[395D] {#pl.87.395d}
 LXIV. De prudentia.
 Temperet interea virtus prudentia regem Actibus in cunctis, et sanctis moribus ornet Componat mores, sermones ordinet omnes, Componat linguam, sensusque ministret acumen. Exornet habitum, gressum componat honestum, Ipsa Dei virtus tibimet concedat utrumque.
 
 ### LXV. De simplicitate.
 
 
-[0396A] {#pl.87.0396a}
+[396A] {#pl.87.396a}
 LXV. De simplicitate.
 Simplicitas animae virtutum semina nutrit, Simplicitas regum mores componit, et ornat. Sermones nitidos puro de corde ministrat, Odia non retinet, laudes nec captat inanes, Nec cupit absentum fratrum derodere vitam, Aufert et illuvies hominis de pectore totas.
 
@@ -362,7 +361,7 @@ Vir patiens patriam poterit conscendere celsam, Si hic nitidam primum teneat sin
 ### LXVII. De judicio.
 
 
-[0396B] {#pl.87.0396b}
+[396B] {#pl.87.396b}
 LXVII. De judicio.
 Dilige judicium, si vis conscendere coelum, Taliter et vestris censoribus ipse minator: Discite, si cupitis nostrum conquirere munus Judicii callem recto percurrere gressu. Ipse tamen sacras debes perquirere leges, Ex quibus auxilium valeas conferre subactis.
 
@@ -373,7 +372,7 @@ Justitia totum cura disponere regnum, Quod tibi Rex regum commisit jure regendum
 ### LXIX. De misericordia.
 
 
-[0396C] {#pl.87.0396c}
+[396C] {#pl.87.396c}
 LXIX. De misericordia.
 Omnia praevideat solers industria regis, Magna ferat magnis, et praestet parva pusillis: Non cesses miseros a famis clade levare, Si cupis in coelo fructum mercedis habere. Ille poli poterit regnum conscendere celsum, Noverit hic miseris qui plenam tradere dextram.
 
@@ -384,21 +383,21 @@ Da decimas Domino, tibimet qui plura subegit Regna, tibi populos jussit servire 
 ### LXXI. De thesauro in coelo collocando.
 
 
-[0396D] {#pl.87.0396d}
+[396D] {#pl.87.396d}
 LXXI. De thesauro in coelo collocando.
 Felix qui poterit thesaurum condere coelo, Clanculo quem rapiens nequeat disrumpere latro, Tinea nec maculans valeat corrodere mordax. Est tibi praedives nimium thesaurus et ingens, Angelicus panis, potusque et vita perennis, Sufficiens cunctis per grandia saecula justis. Aurea regna tenet supero thesaurus in aevo, Illic angelica praefulgida vestis habetur, Incorrupta manens semper sine fine beatis Illic gemma nitet, pendentia pallia lucent, Annulus, armillae, torquex, dextralia, mitra, Aurea cuncta micant, lucentia cuncta coruscant.
 
 ### LXXII. De defendendo pupillos et viduas.
 
 
-[0397A] {#pl.87.0397a}
+[397A] {#pl.87.397a}
 LXXII. De defendendo pupillos et viduas.
 Fortis ad auxilium regalia brachia tende, Et viduas, miseros pariter defende pupillos: Sis clypeus justis, et turris, et arcus, et arma, Ne valeant actus pravi defendere pravos. Eripiat cunctos praeclara potentia regis, Qui jacuere diu pravo sub pondere pressi.
 
 ### LXXIII. De avaritia.
 
 
-[0397B] {#pl.87.0397b}
+[397B] {#pl.87.397b}
 LXXIII. De avaritia.
 Pestis avaritiae ne regia pectora tangat, Munificans cunctis, dilargus et omnibus esto: Parva dabis parvis, et magnis magna parabis. Inferat auxilium regalis dextera cunctis, Omnia discreta regis industria servet, Munere jucundos faciens per regna ministros.
 
@@ -409,7 +408,7 @@ Pax tecum maneat, rex, pacem semper amato: Pax regnum solidat, regni pax cornua 
 ### LXXV. De zelo bono.
 
 
-[0397C] {#pl.87.0397c}
+[397C] {#pl.87.397c}
 LXXV. De zelo bono.
 Zelus et in numerum virtutum transeat, ante Ferveat ignifero fratris succensus amore. Pacis amator homo debet zelare propinquos, Qui moneat fratres germano foedere junctos Arguat et reprobos frontosa voce superbos, Pacis et amplexus pariter convertat 20 adulteros.
 
@@ -420,7 +419,7 @@ Luceat in vestro semper clementia vultu Laetificans vestros per cuncta palatia s
 ### LXXVII. De consilio.
 
 
-[0397D] {#pl.87.0397d}
+[397D] {#pl.87.397d}
 LXXVII. De consilio.
 Accipe consilium multis de cordibus unum, Quod tibi disponens faciat discretio gratum. Utile consilium regis confirmat honorem, Totius et regni fines defendit ab hoste. Alto consilio debes disponere regnum, Rex, tibi commissum, regnum per compita totum.
 
@@ -431,28 +430,28 @@ Praesidio Domini firmantur brachia regis, Ejus et in manibus victrix servabitur 
 ### LXXIX. De oratione.
 
 
-[0398A] {#pl.87.0398a}
+[398A] {#pl.87.398a}
 LXXIX. De oratione.
 Oremus pariter toto 22 corde rogantes, Ut tibi praesidio coelestia porrigat arma Arbiter omnipotens, ut possis fortiter hostes Debacchare tuos 23 foro de cuspide fossos, Et valeas regum multorum frangere colla, Qui Dominum verum nolunt cognoscere Christum Qui Deus est unus vere cum Patre colendus, Quem superus totus cognoscit, et infimus ordo, Quem chorum angelicum collaudans semper adorat Et Genitum Patris totum diffusa per orbem Ecclesia Christum cognoscit et omnipotentem. Qui mare, tellurem, coelum, qui cuncta creavit, Quae mundus totus per totum continet iste. Qui posuit celso lucentia sidera coelo, Et roseis totum coloravit floribus orbem, Sideribus variis superum depinxit Olympum, Muneribus sacris mundum ditavit et imum; Qui concessit aquis geminos producere fructus, Et diversa locis diversa ponere sanxit; Scilicet, altilium sursum, laticumque deorsum, Ut plebs pinnibula coeli concrescat in auris, Et squamosalosum fluidis concrescat in undis; Illa poli volitans siccas transverberet auras, Ista maris bibulas natans transcurrat arenas. Cujus ad imperium rutilans allampadat ignis, Et tremulas mittunt timidas tonitrua voces. Nebula discurrens properat dispergere nimbos, Grandinis ut fractos jaculet de ventre lapillos. Arcus in excelso servato foedere durat, Ne cataclysmus aquae terrarum germina perdat. Tendit et igniferos mundi per compita crines Sol nimium rutilus, pulcherrimus atque coruscus Impleat ut totum proprio de lumine mundum. Plura quid enumerem Christo parere potenti? Omnia festinant quae nunc per saecula durant.
 
 ### LXXX. De sacerdotibus.
 
 
-[0398C] {#pl.87.0398c}
+[398C] {#pl.87.398c}
 LXXX. De sacerdotibus.
 Tu decus Ecclesiae, virtus et gloria regni, Semper ama Dominum te quia semper amat. Praecipe praecipue primum conservet et ornet Jura sacerdotii pontificalis honor.
 
 ### LXXXI. De pontificibus.
 
 
-[0398D] {#pl.87.0398d}
+[398D] {#pl.87.398d}
 LXXXI. De pontificibus.
 Ipse prior nitidam ducat sine crimine vitam, Ut sit commissi splendida forma gregis. Formoso et nitido perfuso semper olivo, Culmen apostolicum debet habere caput. Ambrosium populis praesul conflagret odorem, Ejus et exemplo concio salva fiat. Tu decus egregium, virtus et gloria regni, Semper ama Dominum, te quia semper amat.
 
 ### LXXXII. De presbyteris.
 
 
-[0399A] {#pl.87.0399a}
+[399A] {#pl.87.399a}
 LXXXII. De presbyteris.
 Dicito presbyteris, vestram fuscare serenam Non debet haeresis simoniaca fidem. Tollitur aeternum terreno munere munus, Et maculat parva sportula multa bona. Deditus esse Dei servus non debet usuris Terrenis, cujus est super astra locus. Nec vitio clerus debet succumbere, sacra Assidue cujus infula colla premit. Tu decus Ecclesiae, virtus et gloria regni, Semper ama Dominum, te quia semper amat.
 
@@ -463,35 +462,35 @@ Admoneat monachos dulcis vox regia cunctos, Ut rebus careant, regna superna peta
 ### LXXXIV. De judicibus.
 
 
-[0399B] {#pl.87.0399b}
+[399B] {#pl.87.399b}
 LXXXIV. De judicibus.
 Judicibus jubeat vestra praeclara potestas, Rite regant populum semper ubique tuum. Non hos decipiat auri decoctio pura, Noxius argenti nec male captet amor. Censoribus populi obediant, ut postulat ordo; Sic pax obtineat omnia regna tua. Et tibi sit laus, virtus, et gloria, Christe, Hic et in aeternum sit tibi semper honor.
 
 ### EPITAPHIA. LXXXV. Epitaphium Chindasvinto regi conscriptum.
 
 
-[0399C] {#pl.87.0399c}
+[399C] {#pl.87.399c}
 EPITAPHIA. LXXXV. Epitaphium Chindasvinto regi conscriptum.
 Plangite me cuncti, quos terrae continet orbis, Sic vestra propriis probra laventur aquis. Sic Christus vobis dimittat debita clemens, Sic pateat summi fulgida porta poli. Promite funereum contrito pectore fletum, Et faciat luctum collacrymando pium. Suspirate Deo, gemitum producite moestum, Ac pro me misero dicite: Parce, precor. Chindasvintus ego noxarum semper amicus, Patrator scelerum Chindasvintus ego. Impius, obscenus, probrosus, turpis, iniquus, Optima nulla volens, pessima cuncta valens. Quidquid agit qui prava cupit, qui noxia quaerit, Omnia commisi, pejus et inde fui. Nulla fuit culpa, quam non committere vellem, Maximus in vitiis et prior ipse fui. En cinis hic redii sceptra qui regia gessi; Purpura quem exuit, jam modo terra premit. Non mihi nunc prosunt biblatea tegmina regni, Non gemmae virides, non diadema nitens. Non juvat argentum, non fulgens adjuvat aurum, Aulica fulcra nocent, nec mihi gaza placet. Omnis enim luteae deceptrix gloria vitae, Et flatus abiit, mox liquefacta perit. Felix ille nimis, et Christi munere felix, Qui terrae fragiles semper abhorret opes.
 
 ### LXXXVI. Epitaphium Nicolao avo.
 
 
-[0400A] {#pl.87.0400a}
+[400A] {#pl.87.400a}
 LXXXVI. 24 Epitaphium Nicolao avo.
 Quisquis Romulidum fasces, clarumque senatum Concelebrare cupis, quod venereris habes. Si tibi bella placent, aut te prudentia mulcet, Perfer ad hunc tumulum funeris obsequium. Nicolaus ille, perpes quem fama loquetur, Cuique alium similem saecula nulla ferent; Postquam magnificos gessit ex hoste triumphos, Dura sorte necis hic tumulatus inest. O felix vita! o mortis sententia dira! Sic vixisse placet, sic abiisse dolet.
 
 ### LXXXVII. Epitaphium Evantio.
 
 
-[0400B] {#pl.87.0400b}
+[400B] {#pl.87.400b}
 LXXXVII. Epitaphium Evantio.
 Ecce patet aditus, et sacri janua templi, Reddite vota Deo, ecce patet aditus. Hanc in honore Dei supplex Evantius aulam Sacram fabricans hanc in honore Dei; Hic patrios cineres praeciso marmore clausit, Servet ut omnipotens hic patrios cineres. Nicolae genitor, pro te devotio summa est, Hic tibi fructus erit, Nicolae genitor. Jure mea tua sunt, quo non serente, nec essem, Sed qui sum fateor, jure mea tua sunt.
 
 ### LXXXVIII. Epitaphium Basillae.
 
 
-[0400C] {#pl.87.0400c}
+[400C] {#pl.87.400c}
 LXXXVIII. Epitaphium Basillae.
 Sparge rosas, lector, et lilia candida pone, Et rite sacrum sic venerare locum. Hic dilecta Deo recubans Basilla quiescit, Clara parentatu, clarior et merito. Virtutum gemmis, et morum flore venusta: Hanc imitare velis, si bonus esse cupis.
 
@@ -500,5 +499,5 @@ LXXXIX. Fragmentum epitaphii.
 . . . . . . . . lacrymas subduc suspiria, lector, Non jacet in tumulo res lacrymanda . . . . Hic raptus recubat felici sorte sacerdos, Quem laetum coelis intulit alma fides. Nomine Baptistam referens et mente Joannem, Doctrina pollens, virginitate nitens. Corde pius, vultu placidus, et mente benignus, Prudenter simplex, simpliciter sapiens. Omnibus in studiis tantum celebratus habetur, Cedat ut ingenio Graecia docta suo.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Quicunque haec priora epigrammata cum praecedentibus similis argumenti XII, XIV, XV, XXIX, aliisque conferre voluerit, non dubitabit eumdem Eugenium utrorumque parentem exstitisse. Forte scripsit Eugenius istoc, non isto. In Codice legitur et torpentia: sed illud et librarii oscitantia invexit contra omnem carminis et syntaxeos rationem. Hoc loco desideratur aliquid ad carminis integritatem; nos legeremus: Partibus haec constat. Non a poeta, sed ab imperito librario haec inscriptio potuit apponi, sabana scribente pro sindonem, quod de plerisque aliis similiter judicamus. Forte et scriptum pro ut. Mendum hoc loco videmus in verbo texis, nobis absque alterius Codicis auxilio insanabile. In quodam fragmento Jonae Aurelianensis, apud P. Florez, in app. 10 tom. V Hisp. Sacr., leguntur hi duo versus absque poetae nomine, hexametro aliquantum immutato: Frons hominis propriae mentis depromit amictum. Ita legimus pro eo quod est in Codice: scripta vi. Ordine legimus pro orreae nullius significationis. Magnitudo habet Codex, inepte. Invenies edimus pro invenire. Vel sacrandi juris: utramque lectionem suscipit codex. Et hic locus corruptus est, a quo tamen emendando abstinere maluimus. Nos libenter legeremus: et male suasa cavens, quod non improbabunt docti. Totus hic versus indiget correctione, quam frustra tentabit, qui aliud exemplar, quocum haec conferat, non habuerit. Non dubitamus quin legendum sit augustae pro vastae, quod librario excidit: quae lectio cum carminis mensura aeque consonat, ac cum communi urbis illius appellatione; nos enim aliam Caesaream quae vasta dicta sit non reperimus. Itaque non longe a vero aberrabimus, si dixerimus fuisse hosce versus ab Eugenio elaboratos, dum Caesaraugustae privatus commoraretur; illumque Joannem, cujus munificentiam ac liberalitatem commendare voluit, fuisse sancti Braulionis fratrem, cui Braulio in episcopatu Caesaraugustano successit. Nos legeremus dominicos, vel quid simile. Ut petit nihil sonat, sed nec conjectura probabilis occurrit exponenda. Adulteros ferri non potest; sed sive legamus adultos, nullus sensus elici valet. Mendum absurdissimum in verbo annet; sed nulla melioris lectionis conjectura occurrit, nisi effingatur, ut si legeremus auget. vel quid simile. Hic syllaba una desideratur; forte scripsit Eugenius toto de corde. Nos lubentes legeremus forti vel ferri pro foro. Scilicet domni Evantii parenti, eidem quem filii nomine celebravit versibus acrostichis tanquam virum et consilio abundantem, et manu fortissimum: Ingens consiliis et dextrae belliger actu. (Vid. epigramm. XVII primae partis.)

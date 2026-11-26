@@ -1,17 +1,17 @@
 ---
-id: pl.114.8838
-sigla: pl.114.life-of-st-mammas
+id: pl.114.8838.la
+work: pl.114.8838
 title: "Life of St. Mammas"
-work: "Life of St. Mammas"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8838.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Life of St. Mammas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Vita S. Mammae
 VITA S. MAMMAE MONACHI.(Apud Canis., Antiq. Lect., tom. II.)
@@ -225,5 +224,5 @@ STRABI HYMNUS IN NATALEM SANCTI MAMMAE.
 Laudem beati martyris Ad Trinitatis gloriam Sanctae canamus supplices Quae dat coronam testibus. Adversa mundi pertulit, Calcavit ejus prospera. Mammes Tonanti reddidit Quod pro reis hic passus est. Virtute, vita, moribus, Sermone jucundissimus, In charitatis gratia Semper manens ditissimus. Spernens opes cum casibus Mundi, supernis institit. Liber caducis exiit, Nil ambiens ex infimis. Mitis domans immitia Illisque promens mystica, Vivebat inter bestias Quo cive gaudent angeli. Adjutus armis spiritus Vicit furores principum, Saevi draconis conterens Sacris caput conatibus. Magni favor praeconii Debetur isti martyri, Cui Christus esset vivere, Lucrum resolvi maximum. Mansit fides in pectore Spes mente felix, integra His major illum charitas Intus foris possederat. Exsultet omnis supplicum Coetus sereno gaudio, Hujus patris suffragia Pronis rogando cordibus. Te martyr, ergo, quaesumus Mammes, fave poscentibus Sacro precatu protege, Quos instruis certamine. Impende curam dapsilis, Aufer malum placabilis, Confer boni solatia Vitae parando praemia. Sit Trinitati gloria, Virtus, honor, per saecula Quae nos beatis martyrum Semper juvet suffragiis. Amen.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Hank. legit, Mammem in not. ms.; sed retinenda vetus lectio. [BASN.] Versus mutilus.

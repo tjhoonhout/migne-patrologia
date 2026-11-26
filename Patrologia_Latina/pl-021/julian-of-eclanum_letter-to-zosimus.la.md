@@ -1,17 +1,17 @@
 ---
-id: pl.021.6232
-sigla: pl.21.letter-to-zosimus
+id: pl.021.6232.la
+work: pl.021.6232
 title: "Letter to Zosimus"
-work: "Letter to Zosimus"
 creator: "Julian of Eclanum"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6232.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Letter to Zosimus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Julian of Eclanum  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Epistola ad Zosimum
 EPISTOLA AD ZOSIMUM.

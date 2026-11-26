@@ -1,25 +1,24 @@
 ---
-id: pl.099.7368
-sigla: pl.99.fragments-of-epistles
+id: pl.099.7368.la
+work: pl.099.7368
 title: "Fragments of Epistles"
-work: "Fragments of Epistles"
 creator: "Paulinus of Aquileia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
-columns: "99–0510D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 99"
+columns: "99–510D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7368.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Fragments of Epistles
 
 **Author**: Paulinus of Aquileia  
 **Series**: PL 99  
-**Columns**: 99–0510D  
-
+**Columns**: 99–510D  
 [99] {#pl.99.99}
 Fragmenta epistolarum
 187 SANCTI PAULINI EPISTOLARUM FRAGMENTA.
@@ -30,13 +29,13 @@ EPISTOLA PRIMA. PAULINUS AD CAROLUM REGEM.
 1
 
 
-[0503D] {#pl.99.0503d}
+[503D] {#pl.99.503d}
 Moneo te et deprecor obnixe, piissime princeps, per eum qui discipulis et apostolis suis, quorum indigni vicem gerimus, ait, Vos estis sal terrae (Matth. VI, 24) ; et: Qui vos audit, me audit, et qui vos spernit, me spernit (Luc. X) ; ut tu pro nobis contra visibiles hostes pro Christi amore Domino opitulante dimices, et nos pro te contra invisibiles hostes Domini deprecantes potentiam spiritalibus armis pugnemus: liceatque Domini sacerdotes juxta evangelicas et apostolicas canonicasque regulas simpliciter Domino deservire et militare in solis castris Dominicis, quia juxta ejusdem Domini vocem, Nemo potest duobus dominis servire (Matth. VI, 24) ; et Paulus: Nemo militans Deo implicat se negotiis saecularibus, ut placeat ei cui se probavit (II Tim. II, 4) . Nemo sibi blandiatur quod utrumque possit et Deo et mundo servire, quia Veritas est et mentiri non potest qui hoc fieri non posse testatur.
 
 ### EPISTOLA II. IDEM QUI SUPRA DE RECTORIBUS.
 
 
-[0505A] {#pl.99.0505a}
+[505A] {#pl.99.505a}
 EPISTOLA II. IDEM QUI SUPRA DE RECTORIBUS.
 2
 Primum est quod non verbis bene, sed exemplis male doceant. Secundo quod contra divinam voluntatem, et sacram institutionem atque apostolicam et canonicam auctoritatem non tribus saltem hebdomadibus, sed multo tempore ab Ecclesia sibi commissa, dimissis propriis sedibus et plebibus, postposito divino consilio et auctoritate, postposita etiam praedicatione, doctrina, correctione, Spiritus paracliti assignatione, et sacra sancti chrismatis consecratione, omnique sacra institutione, inretractabiliter abesse non erubescunt, et indifferenter, non utcunque, sed quasi rapaces et milites armorum, ad excitandos et provocandos eos qui sanguinem effundunt, et multa flagitia committunt discurrere non metuunt, et qui orando, docendo et praedicando populum Dei et Ecclesiam sibi commissam regere, Deique clementiam circa 188 genus humanum placare debuerant, ipsi e contra male agendo, ut praefati sumus disciplinam, ultionem et iram divinae animadversionis exaggerare non desinunt. Ut impleatur illud quod prophetia per Spiritum sanctum comminatur: Erit sicut populus, sic et sacerdos (Isa. XV) . Res Ecclesiae, quae vocatae sunt vota fidelium, pretia peccatorum, et patrimonia pauperum, quibus fideles fidei ardore et Christi amore succensi ob animarum suarum remedium et coelestis patriae desiderium sanctam ditaverunt Ecclesiam, ut his ecclesia Dei exornaretur, et milites Christi alerentur, pauperes recrearentur, et captivi pro temporum opportunitate redimerentur, rapientes, non ut pastores, sed ut praedones, in militiam et vanitatem mundanam contra jus divinum expendere non detrectant. Unde facillime conjici potest quod plus terrena quam coelestia diligunt, plus mortales homines quam Dominum metuunt, cum scriptum sit: Obedire oportet Deo magis quam hominibus (Act. V) . Et iterum apostoli inquiunt: Non enim oportet nos relinquere verbum Dei et ministrare mensis (Act. VI) . Hinc est quod nec praecipuis festivitatibus et solemnitatibus anni, nec saltim diebus quadragesimae observationis, qui saluti et poenitentiae consecrati sunt, et magna devotione transigi debent, in quibus specialiter circa animarum procurationem propensius et attentius invigilare debemus, in propriis non meremur residere parochiis ac civitatibus, pro quo et destitutio divini cultus et praedicatio in plebibus, et cura subjectorum negligitur: praesertim cum nec sacerdotali ministerio hujusmodi congruant discursus, nec canonicae sit auctoritatis. Legitur enim in concilio Sardicensi, capitulo 15, non debere episcopum a sua Ecclesia plus tribus hebdomadibus abesse. Et capitulo 8 ejusdem concilii constitutum est quando et pro quibus causis episcopi ad palatium ire debeant. Legitur enim in Africano concilio capitulo 62 concilium universale non nisi necessitate faciendum. Item in eodem. Ne episcopi diutius in concilio teneantur. Legitur etiam in ecclesiastica historia, quod cum Julianus destitutionem religionis Christi vellet inferre, festinabat praesules Ecclesiarum a civitatibus distrahendo suspendere, ut eorum absentia solveretur Ecclesia, et dum qui docerent non essent, per hoc longo tempore paterentur populi propriae religionis oblivionem.
@@ -44,7 +43,7 @@ Primum est quod non verbis bene, sed exemplis male doceant. Secundo quod contra 
 ### EPISTOLA III. IDEM AD CAROLUM IMPERATOREM.
 
 
-[0508B] {#pl.99.0508b}
+[508B] {#pl.99.508b}
 EPISTOLA III. IDEM AD CAROLUM IMPERATOREM.
 3
 Expedit tibi, venerande princeps, ut exerceas praesules ad sanctarum Scripturarum indagationem et sanam sobriamque doctrinam, omnem clerum ad disciplinam, philosophos ad rerum divinarum humanarumque cognitionem, monachos ad religionem, omnes generaliter ad sanctitatem: primates ad consilium, judices ad justitiam, milites ad armorum experientiam, praelatos ad humilitatem, subditos ad obedientiam, omnes generaliter ad prudentiam, justitiam, fortitudinem, temperantiam, pacem, atque concordiam. His et his similibus, virorum optime, Deo tibi propitio, sanctae Ecclesiae fastigium accumulare non cesses, ut admirabili in rerum ecclesiasticarum sive civilium administratione strenuus et sapientiae fonte redundes, et virtutis exhibitione triumphes.
@@ -52,47 +51,47 @@ Expedit tibi, venerande princeps, ut exerceas praesules ad sanctarum Scripturaru
 ### EPISTOLA IV. PAULINI, UT VIDETUR, AD LEONEM III PONTIFICEM.
 
 
-[0509A] {#pl.99.0509a}
+[509A] {#pl.99.509a}
 EPISTOLA IV. PAULINI, UT VIDETUR, AD LEONEM III PONTIFICEM.
 4
 Sciendum namque est, quoniam et ille qui ab Hierosolyma descendens, hoc est a pacifica contemplatione sanctae Ecclesiae recessit, et iste qui a paradisi moeniis eliminatus dicitur, id est, ab ovili Ecclesiae et consortio fratrum segregatus exiit, et omne membrum quod abscisum de corpore fuerit, hoc est ab unitate Ecclesiae separatum, nisi per poenitentiam et dignam satisfactionem donum gratiae omnipotentis Dei ascendat Hierosolymam, videlicet ad contemplationem sese pacis suspendat, et ad eum quod reliquerat recurrat ovile, hoc est, charitatis vinculo religatus in gremio suspicatur Ecclesiae, et in eo, a quo praecisus est, corpore inseratur, in unitatem scilicet, et reconciliatus consocietur fratrum, salvus esse posse, quemadmodum et vos satis excellenter 190 sacratius capaciusque scitis, nullo falsitatis quodlibet modo sibi blandiatur fraude deceptus. Vae ergo illis, nisi altissima illis pietas benigno succurrat paradigmate, quo et semivivo relicto, et erranti perditaeque oviculae, et abscisso de corpore membro pretioso subvenit misericorditer sanguinis ostro. Dignetur itaque et vestra serenitas super has plagas vulnusque peccati infundere vinum et oleum. Aspersa siquidem ac lenia documentorum instillare fomenta, necnon fasciolis charitatis fracturus infarcire medicinali manu curate; quatenus subvecti patientiae vestrae jumento, ad stabulum perducantur Ecclesiae, curamque vestrae exhibitam beatitudinis, ac per hoc assimilatus bono singulariter pastori, erraticam subvehens humeris ovem ad ovile proprium, quippini ad sinum scilicet matris Ecclesiae, reportare gaudere, dissociata nempe de corpore membra; imitantes per omnia Paulum apostolum per unitatem fidei et charitatis concordiam summo ac singulari unire capiti festinare; quatenus reddita per vestram industriam omnibus pace, et illis sicut decet summo tantoque pontifici honoris debitum et obedientiae offerant fructus, et ut Dominum timeant, et veluti patrem multa impensi amoris dulcedine diligant, et vestra eos benignitas tranquillitas quasi proprios refovens filios perpetua protectione gubernet, vobisque pro dignae retributionis praemio coelestia regna aeternus arbiter largiri dignetur.
 
 
-[99] {#pl.99.99}
+[99] {#pl.99.99.2}
 Fragmentum hoc Paulinianae cujusdam epistolae exhibet Stephanus Baluzius tomo L Miscellaneor., pag. 362, edit. Paris. 1678, ex veteri codice ms. clariss. viri Aymonis a Campo burgo antecessoris Aurelianensis. Nonnulla in eo produntur quae ad verbum conveniunt cum iis quae adjecit in fine libelli Sacrosyllabi, in concilio Francofordiensi exhibiti. Hinc fit ut circa id tempus datam fuisse epistolam videatur probabile. Verum quia Baluzius in capitul. reg. Francor. prodit supplicationem populi ad imperatorem, ut episcopi non vexentur hostibus, id est ne cogantur ad profectionem in castra, Quam formam et de sacerdotibus tenere optabant, et Carolus concedat, his verbis utens: « Apostolica auctoritate, et multorum sanctorum episcoporum admonitione instructi . . . nosmet ipsos corrigentes . . . volumus ut nullus sacerdos in hostem pergat, » suspicamur, unum ex his monitoribus episcopis hac epistola fuisse Paulinum; et Carolum se corrigentem respexisse ad priorem admonitionem in concilio Francofordiensi propositam a Paulino, cui forte non ita cito annuerat, adeoque circa hoc tempus esse scriptam epistolam. Tempus autem hujus supplicationis (in qua obiter nota ex observatione D. Borjon, ut habetur in Ephemeride III, vulgo Journal des savants, an. 1683, art. 157, tunc prima vice titulo majestatis, qui nulli principi antea delatus fuerat, Carolum Magnum decoratum) putamus esse an. 800. Quamvis enim supplicatio populi ponatur a Baluzio sub capitulari VIII an. 803, ex decretis Wormatiae latis, hoc fit quia Carolus antea promiserat, se in pleniore synodo, quod jam pridem concesserat, firmaturum, quod an. 803 praestitit. Caeterum jam antea facta erat a populo haec petitio, ut patet ex responsione prima Caroli, qua et interim concedit quod petitur, et ad synodum pleniorem remittit firmandum quod concedit. Ea autem synodus est ipsa Wormatiensis an. 803, sub cujus nomine ex concessione confirmata eo anno, reponitur a Baluzio. In Concil. Gall. tomo. II, citat. a Thomasino veteris et novae Eccl. Discipl., p. III, lib. I, cap 40 ad an. 800 refertur. Ergo forte hoc anno Paulini monitio prodiit, et quidem antequam Carolus diceretur imperator; nam ad regem inscribitur.
 
 
-[0505B] {#pl.99.0505b}
+[505B] {#pl.99.505b}
 Hanc epistolam suspicamur scriptam a Paulino paulo ante synodum Francofordiensem, et forte exhibitam concilio, vicemque habuisse cujusdam quaerimoniae apud eos ad quos dirigebatur, puta Carolum et episcopos concilii. Effectum autem optatum sortitam esse apparet, quia in canonibus concilii plura statuta fuerunt ad votum mentemque Paulini. Movet nos ut credamus eam praecessisse, vel saltem non successisse concilio, observatio Baluzii, qui in praefatione lib. I Miscellaneorum asserit, « Haec fragmenta tanti visa esse antiquis, ut descripta sint in synodis Gallicanis illorum temporum, et in capitulis regum Francorum. » Ubi vides non Paulinum ex synodis Gallicis, sed synodos Gallicas a Paulino mutuatas esse sententias. Cum autem in concilio Francofordiensi, quod Gallicis est annumerandum, sententiae, quandoque ex ipsis verbis Paulini inserantur, ut mox patebit, consequens est ut canones concilii, epistolae, et scripta, quibus illa continentur, necessario praecesserint.
 
 
-[0505C] {#pl.99.0505c}
+[505C] {#pl.99.505c}
 Duo praecipue sunt vitia quae exagitat Paulinus et exstirpare conatur, nempe abusus proventuum ecclesiasticorum, et defectus personalis residentiae. De primo conqueritur his verbis: « Res ecclesiae, quae vocatae sunt vota fidelium, pretia peccatorum, et patrimonia pauperum, quibus fideles fidei ardore succensi ob animarum suarum remedium et coelestis patriae desiderium sanctam ditaverunt Ecclesiam, ut his ecclesia Dei exornaretur, et milites Christi alerentur, pauperes recrearentur, et captivi pro temporum opportunitate redimerentur, rapientes, non ut pastores, sed ut praedones, in militiam et vanitatem mundanam contra jus divinum expendere non detrectant, » Haec, ut notat in margine Baluzius, habentur etiam lib. I Capitul., c. 77, et ferme ad verbum in lib. I concilii Aquisgranensis an. 816, cap. 116. Confer, quaeso, locum allegatum concilii cum verbis Paulini, et videbis Patres ex ipsis canonem suum concinnasse, adeo sibi complacuerunt in ejus sententia. Nam si demas haec verba: « Res ecclesiae sunt vota fidelium, pretia peccatorum et patrimonia pauperum, » quae quidem Paulini non sunt, sed Prosperi, seu verius Juliani Pomerii, lib. II de Vita contemplat., cap. 9, quae etiam inseruntur in supposititia decretali epistola Urbani I papae, c. 2, caetera quae sequuntur in canone concilii Aquisgranensis reperies usque ad τὸ redimerentur.
 
 
-[0506B] {#pl.99.0506b}
+[506B] {#pl.99.506b}
 Usus autem, in quos expendenda bona Ecclesiae asserebat Paulinus, et ex eo concilium Aquisgranense, nempe in ecclesiae ornatum, alimoniam militum fidei, recreationem pauperum, redemptionem captivorum, vetustiorem institutionem agnoscebant, quippe ab antiquioribus Ecclesiae Patribus memorantur. Tertullianus enim in Apologetico cap. 39 de sui temporis collectis et earum usu sic ait: « Modicam unusquisque stipem menstrua die, vel cum velit, et si modo velit, et si modo possit, apponit: nam nemo compellitur, sed sponte confert. Haec quasi deposita pietatis sunt; nam inde non epulis, nec potaculis, nec ingratis voratrinis dispensantur, sed egenis alendis humandisque, et pueris ac puellis re ac parentibus destitutis, jamque domesticis senibus, item naufragis, et si qui in metallis, et si qui in insulis, vel in custodiis, duntaxat ex causa Dei sectae, alumni confessionis suae fiunt. » Sanctus quoque Ambrosius scribens Valentiniano Augusto, epist. 18, clas. 1, edit. noviss., insurgit in detractores Ecclesiae, ostendens largitiones fidelium quos in usus fuissent expensae. « Possessio ecclesiae, ait, sumptus est egenorum. Numerent quos redemerint templa captivos, quae contulerint alimenta pauperibus, quibus exsulibus vivendi subsidia ministraverint. »
 
 
-[0506C] {#pl.99.0506c}
+[506C] {#pl.99.506c}
 Sed hac in re audiendus sanctus Agobardus, qui et veteres sanctiones canonum, et suorum temporum praxim commemorat lib. de dispensatione ecclesiasticarum rerum, praecipue n. 19, ubi sic ait: « Statuerunt sacri canones modum res ecclesiasticas dispensandi, scilicet ut in alendis egenis, in sustentandis clericis, in reparandis fabricis, atque in rectorum supplendis necessitatibus expenderentur, prout sanctorum exempla commendant, et usque ad proxima tempora custoditum esse non dubium est. » Haec ultima verba videntur innuere respexisse Agobardum ad constitutiones vel in conciliis, vel in capitularibus latas tempore Caroli Magni et Paulini, quarum editionem hoc monitorio Paulinus forte sollicitavit ad custodiam veterum canonum. Etenim Agobardum « natum aurea Caroli Magni aetate, illustrium et doctissimorum Apollinum alumna, floruisse aetate argentea Ludevici, exstinctum vero inter ferrea filiorum Ludeuvici certamina apud Sanctonas » observavit Papirius Massonus in praeambulis ad Agobard., memor ergo recentium constitutionum latarum a Carolo, vel Caroli auctoritate et auspiciis, et promotarum a Paulino, optime dicere poterat usque 189 ad proxima tempora curatum modum custodiendi veteres canones circa dispensationes rerum ecclesiasticarum. Concilium quidem Francofordiense hac in re nonnulla statuit, praesertim can. 27, 42 et 49.
 
 
-[0506D] {#pl.99.0506d}
+[506D] {#pl.99.506d}
 Quod autem attinet ad aliud caput querelae Paulini, in eos scilicet qui commorari in paroeciis suis renuebant, confer canones synodi Francofurtanae cum querimonia Paulini, et statim cognosces unde illi emanarint. Dolebat Paulinus, « Quod non verbis bene, sed exemplis male doceant. » Cui malo occurrit concilium can. 30: « Ut unusquisque episcopus bene doceat et instruat: ita ut in domo Dei semper inveniantur digni, qui canonice possint fieri electi. » Insuper ut bene doceant verbis vide can. 34 et 54 ut non male doceant exemplis vide can. 20, 35, 37. Conquerebatur etiam Paulinus, quod « contra divinam voluntatem et sacram institutionem atque apostolicam et canonicam auctoritatem non tribus saltem (pro solum ) hebdomadibus, sed multo tempore ab Ecclesia sibi commissa, dimissis propriis sedibus et plebibus . . . abesse non erubescerent. » Et concilium ad normam querelae statuit can. 7: « ut episcopus non migret de civitate in civitatem, sed curam habeat Ecclesiae suae: Similiter presbyter et diaconus maneat in sua Ecclesia canonice. » Et iterum specialius can. 42: « ut nullus episcopus propriam sedem amittat, aliubi frequentando, aut in propriis rebus suis manere audeat amplius quam tres hebdomadas. » Conquerebatur ulterius de praedicatione neglecta; et concilium mandat can. 34, « ut fides catholica sanctae Trinitatis et oratio Dominica atque symbolum fidei praedicetur et tradatur. » De destitutione divini cultus; et concilium statuit can. 22, « ut dies Dominica a vespera usque ad vesperam servetur. » In summa quae statuta sunt a concilio, saltem potiori ex parte videntur excerpta ex Paulini monitorio.
 
 
-[0507D] {#pl.99.0507d}
+[507D] {#pl.99.507d}
 Sed prae omnibus notandum est quod in calce hujus fragmenti dicit Paulinus ex conciliis Sardicensi et Africano, videlicet definitum esse ab illis quot hebdomades abesse possit episcopus ab Ecclesia sua, et quando et quibus de causis ad palatium regis accedere, et commorari. Cum autem ex can. 56 concilii Francofordiensis videas Carolum sollicitum, ut sibi synodus concedat apud se habere Hildeboldum episcopum, sicuti petita venia a pontifice detinebat Angilramnum archiepiscopum, satis clare patere potest Carolo scrupulum injectum a Paulini querela, ut inde se moverit ad talia dicenda et petenda a concilio. Adde quod docemur a Benedicto levita in praefatione trium posteriorum librorum Capitularium, ipsum Paulinum una cum Alcuino ex sententia Caroli collegisse plura capitula, inde in capitularibus inserta. Majori autem jure credendum est, ipsos canones Francofordienses opus esse Paulini, qui synodo interfuit, et quasi primas tenuit. Cum vero hi suo monitorio correspondeant, signum est, auctoritate Patrum remedium apposuisse, ubi prius ulcus detexerat. Haec epistola, sive fragmentum epistolae, habet in fronte ad Carolum imperatorem, satis per hoc innuens scriptam fuisse post anni 800 diem 25 Decembris, quo Romae a Leone III coronatus et a populo imperator salutatus est Carolus. Si tamen attentius expendantur monita, imo et verba epistolae, videtur non obscure indicari datam sub ipsa imperatoria inauguratione. Etenim cum Paulinus summopere Carolo se charum esse probe cognosceret, quaedam hic ex data familiaritate suggerere videntur, quae neo-imperatorem decerent, ipsumque in novo regimine recte obeundo instruerent, ut sanctae Ecclesiae fastigium, quod in temporalibus est quoque imperialis dignitas et majestas, virtutibus imperatore dignis accumulare non cessaret. Quod etsi semper antea praestitisset, post collationem tamen augusti diadematis Carolum diligentius obiisse patet ex eo, quod scripsit postea Dungalus diaconus et monachus San-Dionysianus Parisiensis in epistola de eclipsi anni 810, quam profert Dacherius tom. X Spicilegii, pag. 156, et memorat Thomasini V. et N. Eccles. Discipl., par. II, lib. I, cap. 100, n. 7, quae inter caetera sic habet. « Qui (Carolus) omnibus aequaliter omnium bonorum operum, et virtutum, et honestarum disciplinarum doctor praecipuus, et perfectum habetur exemplar, rectoribus ad suos subjectos regendos, militibus ad suam exercendam legitime militiam, clericis ad universalis Christianae religionis ritum recte observandum, philosophis et scholasticis ad honeste de humanis philosophandum et sapiendum, reverenterque atque orthodoxe de divinis sentiendum et credendum. » Quae sunt profecto ferme omnia ea quae in sua epistola desiderat in Carolo Paulinus.
 
 
-[0509C] {#pl.99.0509c}
+[509C] {#pl.99.509c}
 Offendimus in hanc epistolam, sive epistolae fragmentum, cum percurreremus tomum IV Miscellaneorum Stephani Baluzii, hoc titulo propositam, pag. 412: Ex epistola Paulini ad Leonem patriarcham. Nomen Paulini statim impulit, ut epistolam ad examen revocaremus; et collato stylo cum caeteris Paulini operibus, deprehendimus non mediocrem, imo permagnam analogiam, ut conferenti patere potest. Et quia in processu epistolae non unus error irrepsit, et in titulo putavimus irrepsisse, et scribendum fuisse ex epistola Paulini patriarchae ad Leonem, quod ὑστερονπρότερον factum fuisse imperitia vel festinatione amanuensis putamus. Contulimus insuper quotquot Paulinos alicujus nominis inter scriptores ecclesiasticos reperire potuimus dignitate patriarchali insignitos inter Latinos (Latini quippe scriptoris opus esse hanc epistolam non dubitandum) iis temporibus, quibus Romae sederunt pontifices, qui Leonis nomen haberent, nec ullum invenimus cui possit adjudicari hoc scriptum, praeter Paulinum nostrum, qui Leonis III papae aetate floruit; cujus etiam dignitatem innuit Paulinus in corpore epistolae, cum eum vocat summum pontificem. Et illi, ait, sicut decet summo tantoque pontifici honoris debitum . . . offerant. Summus pontifex papa est, qui vocari etiam patriarcha potest, ut princeps Patrum totius Ecclesiae; et de facto patriarcha Romanus sic vocatus passim occurrit. Quod forte nonnullis magis arridebit, et probabilius videbitur, quam transpositionis vitium, de quo supra meminimus, scripto inesse. Quidquid tamen sit, quamvis non alii quam Paulino nobis epistola videatur assignanda, modeste proponimus, et ut videtur apponimus, ne cum iis negotium nobis sit, qui de facili nodum in scirpo quaerere affectant.
 
 
-[0510C] {#pl.99.0510c}
+[510C] {#pl.99.510c}
 Haec epistola, si vere scopum attingimus, scripta videtur in causa Felicis Urgellensis episcopi, contra quem scripserat pluries ipse Paulinus. Is enim erat, qui velut ovis errabunda a gremio Ecclesiae, et velut sauciatus ille inter Hierosolymam et Hierico jacens, reduci et sanari indigebat. Ille membrum erat ab Ecclesiae corpore recisum, quod denuo incorporati et caeteris membris uniri satagebat Paulinus per mansuetudinem et charitatem Leonis. Cum autem Leo an. 799 concilium in causa Felicis coegisset, cujus trium actionum fragmenta adhuc supersunt, putamus ante hoc tempus scriptam hanc epistolam, et forte per eam emotum pontificem ad synodum cogendam, et postremum lapidem movendum, ut infelix homo resipisceret.
 
 
-[0510D] {#pl.99.0510d}
+[510D] {#pl.99.510d}
 Errores non paucos in transcriptione epistolae irrepsisse, legenti manifestum erit. Eos satius duximus inemendatos relinquere exemplaribus destituti, quam aliquid producere ex arbitrio.

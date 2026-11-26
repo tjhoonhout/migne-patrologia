@@ -1,59 +1,58 @@
 ---
-id: pl.138.1430
-sigla: pl.138.litanies-established-by-the-holy-fathers
+id: pl.138.1430.la
+work: pl.138.1430
 title: "Litanies Established by the Holy Fathers"
-work: "Litanies Established by the Holy Fathers"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
-columns: "138–0895A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 138"
+columns: "138–895A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1430.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Litanies Established by the Holy Fathers
 
 **Author**: Uncertain author  
 **Series**: PL 138  
-**Columns**: 138–0895A  
-
+**Columns**: 138–895A  
 [138] {#pl.138.138}
 Litaniae constitutae a S. patribus
 INCIPIUNT LITANIAE A SANCTIS PATRIBUS CONSTITUTAE.(Apud Bandini, Catalog. bibl. Laurent., pag. 326.)
 miserere nobis. mis. nob. mis. nob. mis. nob. ora pro nob. or. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0891A] {#pl.138.0891a}
+[891A] {#pl.138.891a}
 Nomina justorum.
 Nomina prophetarum. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0891C] {#pl.138.0891c}
+[891C] {#pl.138.891c}
 Nomina apostolorum. or. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0891D] {#pl.138.0891d}
+[891D] {#pl.138.891d}
 Nomina levitarum. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0892A] {#pl.138.0892a}
+[892A] {#pl.138.892a}
 Nomina sacerdotum. or. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0892B] {#pl.138.0892b}
+[892B] {#pl.138.892b}
 Nomina martyrum or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0893D] {#pl.138.0893d}
+[893D] {#pl.138.893d}
 Nomina confessorum. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0894B] {#pl.138.0894b}
+[894B] {#pl.138.894b}
 Nomina monachorum. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or.
 
 
-[0895A] {#pl.138.0895a}
+[895A] {#pl.138.895a}
 Nomina virginum. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. or. parce nobis Domine. libera nos Domine. libera. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. lib. Ut regibus nostris, et principibus pacem et lib. lib. te rogamus, audi nos. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. te rog. Ut civitatem istam protegere, atque defendere te rog. te rog. te rog. te rog. te rog. te rog. Agnus Dei qui tollis peccata mundi, exaudi nos, te rog. te rog. te rog. te rog. te rog. Kirie eleison ter. Christe eleison.

@@ -1,17 +1,17 @@
 ---
-id: pg.017.3466
-sigla: pg.17.annotations-on-exodus
+id: pg.017.3466.grc
+work: pg.017.3466
 title: "Annotations on Exodus"
-work: "Annotations on Exodus"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 17"
+authority-type: father
+edition: "PG 17"
 columns: "15"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3466.xml)"
 status: current
-anchors: "sigla.reference — {#pg.17.colN}"
+anchors: "migne-column — {#pg.17.colN}"
 ---
 
 # Annotations on Exodus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.17.colN}"
 **Author**: Origen  
 **Series**: PG 17  
 **Columns**: 15  
-
 [15] {#pg.17.15}
 
 ### ΩΡΙΓΕΝΟΥΣ ΕΚΛΟΓΑΙ ΕΙΣ ΤΗΝ ΕΞΟΔΟΝ.

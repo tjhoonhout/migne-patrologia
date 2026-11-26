@@ -1,17 +1,17 @@
 ---
-id: pl.160.8847
-sigla: pl.160.diplomas
+id: pl.160.8847.la
+work: pl.160.8847
 title: "Diplomas"
-work: "Diplomas"
 creator: "Walter of Chalon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1170D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8847.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Walter of Chalon  
 **Series**: PL 160  
 **Columns**: 160–1170D  
-
 [160] {#pl.160.160}
 Diplomata
 WALTERII DIPLOMATA.( Gall. Christ. nov., IV, Instrum., p. 231 seqq)

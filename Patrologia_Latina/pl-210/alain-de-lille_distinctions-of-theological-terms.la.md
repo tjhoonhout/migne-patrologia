@@ -1,25 +1,24 @@
 ---
-id: pl.210.205
-sigla: pl.210.distinctions-of-theological-terms
+id: pl.210.205.la
+work: pl.210.205
 title: "Distinctions of Theological Terms"
-work: "Distinctions of Theological Terms"
 creator: "Alain de Lille"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
-columns: "210–0686B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 210"
+columns: "210–686B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/205.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Distinctions of Theological Terms
 
 **Author**: Alain de Lille  
 **Series**: PL 210  
-**Columns**: 210–0686B  
-
+**Columns**: 210–686B  
 [210] {#pl.210.210}
 Distinctiones dictionum theologicalium
 VENERABILIS ALANI LIBER IN DISTINCTIONIBUS DICTIONUM THEOLOGICALIUM.(Ex editione in folio sine anni vel loci nota, quam nobiscum perhumaniter communicavit D. JUNG, bibliothecae Argentinensi praefectus. De hoc typographicae artis incunabulorum pretioso specimine sic D. Jung in epistola ad nos transmissa: « Editio haec Distinctionum Alani, nunquam postea alias repetita. Daventriae prodiit, circa annum 1477, ex officina Richardi PAFFROET, Coloniensis, et inter primos hujus impressoriae artis magistri labores annumeranda, quem ante hunc annum nihil edidisse constat. Ejus typi ab iis adhuc non absimiles quibus Guttenberg et Fust utebantur. » --Eidem volumini inest liber Mammotrectus dictus, quem bibliopega saeculi decimi quinti cum Alano in unum compegit.)
@@ -29,23 +28,23 @@ PROLOGUS ALANI Ad Hermengaldum abbatem Sancti Aegidii.
 Reverendissimo Patri et domino HERMENGALDO 1 , Dei gratia Sancti Aegidii abbati, ALANUS dictus magister, sic in praesenti multiplici insigniri gratia ut in futuro praemietur in gloria.
 
 
-[0685A] {#pl.210.0685a}
+[685A] {#pl.210.685a}
 Cum mundus diversis olim prudentum floreret virtutibus, et quasi alterum firmamentum suis fulguraret sideribus, nunc, variis vitiorum ingruentibus tenebris fugatisque virtutum stellis, totus in nocte profundae caecitatis involvitur et a luce totius veritatis proscribitur. Proscriptis tamen caeteris, tu solus, quasi novus Lucifer, mundum radiis tuae discretionis illuminas, et ab eo, quantum in te est, tenebras indiscretionis climinas. Tali igitur sideri mei operis sidus devoveo, divinis stellarum sententiis theologicarum auctoritatum praeditum munimentis; et sicut tuo titulatur sub nomine, ita tuo insigniatur munimine, quatenus tui libra judicii mei libri libret sententias, ut si aliquid minus fuerit igne rationis decoctum, sepeliatur silentio; quod vero videbitur in fabrica prudentiae expolitum, celebretur in publico. Non enim volo ut opus meum prius in aures publicas exeat divulgatum quam a statera tuae examinationis exierit trutinatum, ut vel valeat tuae prudentiae judicio comprobatum, vel vileat tuae auctoritatis sententia reprobatum. Tibi enim inter primates primo primum mei operis primitias offero, ut sicut es inter praelatos primus, ita hujus libri novitatem delibes primitus. Quoniam tuae magnanimitati ignava opum pondera praesentare minime volui quibus ad facinus nihil instructius cum habendi sitis incanduit 2 , nihil vilius cum ea victor animus sibi calcata subjecit. Hoc solum autem tuam paternitatem tota mentis devotione deposco, ut tuae amicitiae foedus gloriosum, quod non solum in libro scientiae, verum etiam in libro experientiae legi, tua benignitas inconcusse servet illaesum, quoniam quandiu spiritus meus afflaverit artus, quandiu temporalis vitae diversos patiar discursus, semper apud me gloria tua nomenque tuum laudesque manebunt. Ut volo, sic valeas in aeternum.
 
 ### EJUSDEM PROLOGUS ALTER.
 
 
-[0688A] {#pl.210.0688a}
+[688A] {#pl.210.688a}
 EJUSDEM PROLOGUS ALTER.
 
 
-[0687] {#pl.210.0687}
+[687] {#pl.210.687}
 Quoniam juxta Aristotelicae auctoritatis praeconium, qui virtutum nominum sunt ignari cito paralogizantur, in sacra pagina periculosum est theologicorum nominum ignorare virtutes, ubi periculosius aliquid quaeritur, ubi difficilius invenitur, ubi non habemus sermones de quibus loquimur, ubi rem ut est sermo non loquitur, ubi vocabula a propriis significationibus peregrinantur et novas admirari videntur; ubi divina descendit excellentia ut humana ascendat intelligentia; ubi nomina pronominantur, ubi adjectiva substantivantur, ubi verbum non est nota ejus quod de altero dicitur, ubi sine inhaerentia praedicatio, ubi sine materia subjectio, ubi affirmatio impropria, negatio vera, ubi constructio non subjacet legibus Donati, ubi translatio aliena a regulis Tullii, ubi enuntiatio peregrina ab Aristotelis documento, ubi fidei remota a rationis argumento. Et ideo ne falsum pro vero affirmet theologus, ne ex falsa interpretatione errorem confirmet haereticus, ut a litterali intelligentia arceatur Judaeus, ne suum intellectum sacrae Scripturae ingerat superbus, dignum duximus theologicorum verborum significationes distinguere, metaphorarum rationes assignare, occultas troporum positiones in lucem reducere, ut liberior ad sacram paginam pandatur introitus, ne ab aliena positione fallatur theologus, et sit facilior via intelligendi; minus intelligentes invitet, torpentes excitet, peritiores delectet; et sic diversae vocabulorum acceptiones, quae in diversis sacrae paginae locis jacent incognitae, in lucem manifestationis reducantur praesentis opusculi explanatione; ut brevior explanatio prolixitatem excludat, brevitas fastidium tollat, expositio obscurum, compendiosa doctrina [ f. ad. temporis] dispendium. Nostri autem operis exsecutio hac ordinationis serie texetur ut juxta litterarum alphabeti ordinem diversae theologicarum dictionum significationes secundum positionum rationes et causas fideliter distinguantur, et diversis titulorum capitulis adnotata prosecutio lectori quod voluerit offeratur distinctionis subsidio. Sequitur A.
 
 ### VENERABILIS ALANI LIBER IN DISTINCTIONIBUS DICTIONUM THEOLOGICALIUM. Feliciter incipit.
 
 
-[0688C] {#pl.210.0688c}
+[688C] {#pl.210.688c}
 VENERABILIS ALANI LIBER IN DISTINCTIONIBUS DICTIONUM THEOLOGICALIUM. Feliciter incipit.
 
 ### A
@@ -53,2981 +52,2981 @@ A
 A quandoque notat locum; unde in Evangelio: Homo quidam descendebat a Jerusalem in Jericho. Notat etiam tempus; unde in Michaea propheta: A diebus antiquis. Notat aeternitatem; unde idem Michaeas: Egressus ejus ab initio a diebus aeternitatis. Notat auctoritatem; unde in Psal.: A Domino factum est istud. Notat nativitatem sive originem; unde in Evangelio: Exivi a Patre et veni in mundum. Notat spirationem sive processionem; unde in Evangelio: Responsum accepit Simeon a Spiritu sancto. Notat separationem sive remotionem; unde in Psal.: Et emundabor a delicto maximo. Notat partitionem rei ab universitate cum exceptione, ut cum dicitur justus, separatur a massa perditionis. Omnes significationes quas habet haec praepositio a, habet ista praepositio ab. Sed notandum quod a habet praeponi dictionibus incipientibus a consonante; ab habet praeponi dictionibus incipientibus a vocali. Et quandoque ab ponitur pro sine, unde in Catone: Noli irasci ab re, id est sine occasione.
 
 
-[0689A] {#pl.210.0689a}
+[689A] {#pl.210.689a}
 Abies, proprie, dicitur contemplator; unde Isaias: Ponam in desertum abietem. Abies, ratione sublimitatis, contemplatores significat, qui adhuc in terrenis corporibus positi coelestia contemplantur. Dicitur etiam contemplatio, unde Isaias: Pro saliunca ascendit abies, dum in sanctorum cordibus pro abjectione terrenae cogitationis oritur altitudo supernae contemplationis. Dicitur etiam coelestis virtus, sicut per prophetam de apostata angelo dicitur: Cedri non fuerunt altiores in paradiso Dei, abietes non adaequaverunt summitatem ejus, quia caeteri angeli Lucifero in dignitate pares non fuerunt.
 
 
-[0689B] {#pl.210.0689b}
+[689B] {#pl.210.689b}
 Abire proprie notat motum localem de loco vel etiam recessum; unde abiit, id est ab illo loco recessit. Notat recessum mentalem, unde in Joanne: Dixit Jesus discipulis suis: Qui manducat meam carnem, etc. Multi ergo audientes ex discipulis ejus dixerunt: Durus est hic sermo, quis potest eum audire? et abierunt, non localiter, sed mentaliter. Notat discursum per vitia, unde in Evangelio de prodigo qui abiit in regionem longinquam. Notat consensum in malum, unde in principio Psalmorum: Beatus vir qui non abiit.
 Absinthium, proprie, dicitur diabolus ratione amaritudinis, cujus amara est doctrina; unde in Apocalypsi: Et nomen stellae dicitur absinthium, id est diabolus. Dicitur amara doctrina; unde ibidem: Et facta est tertia pars aquarum absinthium, id est amara doctrina. Dicitur etiam poena, unde Jeremias: Absinthii et fellis, etc.
 
 
-[0689C] {#pl.210.0689c}
+[689C] {#pl.210.689c}
 Absque ponitur pro extra, unde in Evangelio: Absque synagogis facient vos, id est extra synagogam. Quandoque ponitur pro sine, unde Job: Dies mei velocius transierunt quam a texente absque ulla spe. Notat etiam praeter, unde in Canticis: Absque eo quod intrinsecus latet.
 Abyssus dicitur proprie aquarum profunditas, unde in Exodo: Abyssi operuerunt eos; profunditas aquarum dicitur abyssus quasi sine bysso, id est sine candore. Dicitur mundana machina prout primo fuit creata, unde in Genesi: Tenebrae erant super faciem abyssi. Mundanam machinam vocat abyssum propter sui confusionem et obscuritatem; unde eam Graecus chaos dixit, quod est confusio. Dicitur cor hominis profundum et inscrutabile, unde in Daniele: Qui intueris abyssos et sedes super cherubim, id est scrutaris abyssum humani cordis et sedes super plenitudinem scientiae. Dicitur etiam occulta Dei judicia, unde in Psalmo: Judicia tua abyssus multa. Dicitur infernus, unde Job: Nunquid ingressus es in profundum maris et in novissimis abyssi ambulasti; quasi dicat: Ut ego non solum mare, id est saeculum per assumptam humanitatem ingressus, sed etiam per eam sponte in morte positus, usque ad ultima inferni, quasi ad magna profunda descendi, et in novissimis abyssi deambulavi. Sicut aquarum abyssus nulla nostra visione comprehenditur, ita et occulta inferni nullo a nobis sensu cogitationis penetrantur, etc. Dicitur rationis humanae judicium, unde in Psalmo: Abyssus abyssum invocat. Abyssus namque abyssum invocare est de judicio in judicium pervenire. In peccato enim quod homo committit, contra se judicium suae rationis invenit, et post ad judicis aeterni districtionem producitur, [nisi] in vita sua convertatur. Dicitur etiam profunda diaboli astutia, unde in Job: Sicut superficies abyssi restringitur, quia quasi bono persuasionis ejus species, dum velut solida desuper glacies ostenditur, in profunda latens ejus malitia non videtur. Dicitur cor pravi hominis, unde in Job: Abyssus dixit: Non est in me; eleganter cor pravum abyssus dicitur, quia per lapsum fluidum, et per duplicitatis caliginem est tenebrosum. Dicitur testamentum, unde in Psalmo: Abyssus abyssum invocat, id est unum testamentum alii consonat, quod eleganter dicitur abyssus, quia in utroque testamento multa latent quae nullo modo homini patent. Dicitur etiam persecutio, unde in Psalmo: Abyssus sicut vestimentum amictus ejus; quasi diceret: Non inclinabitur in saeculum saeculi, licet abyssus persecutorum sit amictus ejus sicut vestimentum. Dicitur mens desperata, unde in Job: Nunquid ingressus es profundum maris? Mare quippe est mens humana, cujus profunda Deus ingreditur, quando homo per cogitationem suam ac lamenta poenitentiae ab intimis cogitationibus perturbatur; quando prioris vitae nequitias ad memoriam reducit, fluctuantem in confessione sua animum concutit. Profundum maris Deus penetrat, quoniam desperata corda permutat. Hoc autem mare intrat, quando cor saeculare humiliat; profundum maris ingreditur, quando visitare mentes etiam sceleribus pressas non dedignatur; unde sequitur: Et in novissimo abyssi deambulasti? Abyssus est mens scelerata quae, dum semetipsam comprehendere non valet, sese in omne quod est velut obscura abyssus latet; in novissimis ergo abyssi deambulare est etiam nequissimorum hominum corda convertere, et desperatas mentes visitationis suae vestigiis tangendo mirabiliter reformare. Cum enim post immensa scelera unusquisque compungitur, quid aliud quam in novissimis abyssi deambulasse videtur? Dicitur abyssus homo secundum aliam expositionem in Psalmo: Abyssus abyssum invocat, id est homo hominem ad Deum vocat, dum aliquid veritatis praedicat; et homo dicitur abyssus, quia neutrius illorum, scilicet vocantis vel vocati, cor sciri potest. Profundum enim est cor hominis et inscrutabile, ut in Jeremia habetur. Dicitur poena, ut in Psalmo secundum aliam expositionem: Abyssus abyssum invocat, id est poena inflicta Adae ita gravis pro solo edulio pomi poenam malis infligendam significat. Dicitur ventus, qui de occultis causis procedit, unde in Psalmo: Ponens in thesauris abyssos, id est ventos collocans in occultis sinibus naturae. Dicitur homo profundus in peccato secundum aliam expositionem: Ponens in thesauro abyssos, id est qui erant in profundis peccatis per bona ponit inter sanctos; et in Canticis filiorum Israel alibi: Descenderunt in profundum vitiorum.
 
 
-[0691A] {#pl.210.0691a}
+[691A] {#pl.210.691a}
 Accedere proprie significat motum localem, unde in Evangelio: Accesserunt Pharisaei ad Jesum. Notat accessum scientiae vel considerationis, unde in Psalmo: Accedet homo ad cor altum. Notat accessum unionis, ut ibi secundum aliam expositionem: Accedet homo ad cor altum. Notat accessum fidei, unde in Psalmo: Accedite ad eum et illuminamini; per fidem enim accedit homo ad Deum, unde vox est Prophetae ad incipientes in fide.
 
 
-[0691B] {#pl.210.0691b}
+[691B] {#pl.210.691b}
 Accipere, proprie, unde in Evangelio: Accepit Jesus panem et fregit. Signat dare, unde Apostolus: Accepit dona in hominibus. Notat inhaerentiam proprietatis subjecto, unde Apostolus: Nil habes quod non accepisti a Deo. Notat infusionem gratiae, unde in Psalmo. Respexit Dominus de coelo et accepit me. Notat unionem secundum aliam expositionem: Respexit Dominus de coelo et accepit me, id est univit me, etc.
 Accipiter, proprie, dicitur justus; unde Greg.: Penna struthionis est similis pennae herodii vel accipitris: haec auctoritas exponetur quando de herodio tractabitur.
 
 
-[0691C] {#pl.210.0691c}
+[691C] {#pl.210.691c}
 Accubitus, proprie; unde Dominus ait quod Pharisaei appetunt primos accubitus in mensa. Dicitur Incarnatio Christi, unde in Cantico amoris: Dum esset rex in aceubitu suo, etc. Dicitur passio Christi, ut in praedicto exemplo secundum aliam expositionem. Dicitur ascensio sive ad dexteram Patris sessio, his enim modis omnibus potest exponi praedicta auctoritas.
 Acervus, proprie, dicitur Ecclesia, quia sicut acervus in imo est latus, in summo angustus, quae pauciores habet in arctioribus praeceptis, plures in communibus mandatis. Dicitur etiam cumulus peccatorum vel idololatria; unde in Proverbiis Salomonis: Qui immolat diis, velut qui mittit lapidem in acervum Mercurii. Lapidem mittit in acervum Mercurii, qui peccata addit peccatis, vel qui auget idololatriam quae signatur per Mercurium, quia Mercurius, qui dicebatur deus eloquentiae, specialius colebatur quam alius.
 
 
-[0691D] {#pl.210.0691d}
+[691D] {#pl.210.691d}
 Acetum, proprie, ut ibi in Evangelio: Et dederunt ei acetum cum felle mistum. Dicitur prava voluntas quam obtulerunt 3 Judaei Christo in passione, unde in Psalmo: In siti mea potaverunt me aceto.
 Acies, proprie, dicitur cuneus bellatorum, unde poeta ait: Fraternas acies. Et in Canticis: Ut castrorum acies ordinata. Dicitur acumen visus, unde legitur quod aquila irreverberata oculorum acie radios solis penetrat, etc. Dicitur etiam Ecclesia, unde in Cantico desideratissimi: Terribilis ut castrorum acies ordinata, etc.
 
 
-[0692A] {#pl.210.0692a}
+[692A] {#pl.210.692a}
 Aculeus, proprie, dicitur peccatum, unde in [hymno] Ambrosiano: Tu devicto mortis . . . Et Apostolus in Epistola ad Corinthios: Ubi est, mors, aculeus tuus. Dicitur pungitiva haeretici deceptio, unde in Apocalypsi: Et aculei erant de caudis earum, scilicet locustarum; ibi per locustas intelliguntur haeretici, per aculeos pravae deceptiones haereticorum.
 Acus, proprie, dicitur cordis compunctio, unde in Marco: Facilius est camelum per foramen acus transire, id est peccatorem, deposito onere peccati, per poenitentiam transire in regnum coelorum, quam divitem, id est divitias amantem, in regnum coelorum. Dicitur etiam passio Christi, ut ibidem secundum aliam expositionem: Facilius est camelum, etc. Dicitur malitia persecutorum vel haereticorum, unde in Isaia: In die illa auferet acus et spicula, in die judicii auferet Dominus persecutiones malorum et delectationes eorum vel ipsorum superbias.
 
 
-[0692B] {#pl.210.0692b}
+[692B] {#pl.210.692b}
 Ad quandoque notat motum localem, unde in Joanne: Venit Nicodemus ad Jesum nocte; quandoque motum mentalem, unde in Psalmo: Quoniam ad te orabo, Domine; quandoque motum temporalem, unde in Daniele: Erunt septuaginta hebdomadae ad Christum; quandoque motum vocalem, unde in Pentateucho: Locutus est Dominus ad Moysen; quandoque motum sensualem, secundum quod soliti sumus dicere: Iste respicit ad pauperem; quandoque motum finalem, unde Apostolus: Quaecunque scripta sunt, ad nostram doctrinam scripta sunt, etc.; quandoque motum collationis rei ad rem, unde in Symbolo apostolorum: Sedet ad dexteram Dei Patris omnipotentis, etc.; quandoque similitudinem, unde dicitur: Istud fit ad instar illius, etc.; quandoque ponitur pro juxta, unde in Gen.: Faciamus hominem ad imaginem et similitudinem nostram; quandoque ponitur pro ante, unde in Samuele: Semper cubabant filii Heli ad ostium tabernaculi, id est ante; et in Pentateucho: Locutus est Dominus ad Moysen stans ad ostium tabernaculi, etc.; quandoque notat contra, unde Apostolus: Frustra pugnavi ad bestias Ephesi, id est contra homines bestiales Ephesi; quandoque ponitur pro versus, unde Isaias propheta: Ponam sedem meam ad aquilonem. Ponitur etiam pro pro (per?), unde Psalmista: Tentaverunt me ad aquas contradictionis.
 
 
-[0692D] {#pl.210.0692d}
+[692D] {#pl.210.692d}
 Adamas, proprie, dicitur aeternitas, sicut per Jeremiam prophetam dicitur: Peccatum Judae scriptum stylo ferreo in ungue adamantino. Adamas lapis solidus est in tantum ut ferro non valeat secari. Per stylum autem ferreum fortis sententia, et per unguem adamantinum significatur finis aeternus. Peccatum autem Judaeorum stylo ferreo in ungue adamantino scriptum esse dicitur, quia culpa Judaeorum per fortem Dei sententiam in fine punienda servatur.
 Adeps dicitur pinguedo intestinorum. Dicitur etiam superbia, unde de superbo et divite dicitur in Job: Viscera ejus repleta sunt adipe, id est superbia. Dicitur carnalis sensus quem Judaei habuerunt in lege, unde in Psalmo: Adipem suum concluserunt, id est carnalem sensum suum in littera legis retinuerunt, etc. Dicitur medulla sacrae Scripturae, unde Psalmista: Ex adipe frumenti satiat te; secundum aliam expositionem dicitur charitas in eadem auctoritate. Dicitur etiam abundantia, unde in Psalmo: Prodiit quasi ex adipe iniquitas eorum. Dicitur sapientia quae in abscondito est, quae est pinguedo animae, sine qua anima marcescit; unde in Psalmo: Sicut adipe et pinguedine repleatur anima mea. Dicitur fortitudo, unde: Regnum David super Saul et Joathan, id est ex adipe pinguium et sanguine interfectorum.
 
 
-[0693B] {#pl.210.0693b}
+[693B] {#pl.210.693b}
 Adesse notat loci praesentiam. Notat pronitatem ad obediendum, unde in Gen.: Abraham, Abraham; qui respondit: Ecce adsum. Notat collationem auxilii, unde in quadam oratione Dei: Adesto nobis, Deus. Notat naturae similitudinem, unde in Job: Quadam die cum venissent filii Dei, id est angeli, coram Domino adfuerunt, inter eos et Satan, non principaliter vel localiter, sed similitudine naturae, quia spiritualis naturae est ut angelus. Dies vero hic non notat tempus, sed naturae claritatem angelicae.
 Adolescentula, proprie, dicitur fidelis noviter ad fidem conversus: unde in Cant.: Adolescentulae dilexerunt te nimis. Adolescentulae dicuntur illi qui jam in Christo sunt renati, sed nondum fortes sunt ut praedicent nomen Christi.
 
 
-[0693C] {#pl.210.0693c}
+[693C] {#pl.210.693c}
 Adorare proprie debitum cultum Deo exhibere, vel theosebia, vel theosis, vel latriosis: haec consistit in contemplatione, oratione, oblatione et hujusmodi, unde in Psalmo: Venite, adoremus et procidamus ante Deum. Signat etiam homini vel alicui rationali creaturae cultum exhibere, et dicitur dulia: haec autem consistit in obedientia, in genuflexione, in capitis inclinatione et hujusmodi; unde in Gen.: Abraham tres angelos vidit et unum adoravit, id est eis cultum debitum exhibuit. Dicitur venerari, unde in Antiphon.: Crucem tuam, Domine, adoramus, id est veneramur. Dicitur ad Deum orare, unde: Introibo in domum tuam, adorabo. Ad Deum orare, id est fide, spe et charitate ad Deum tendere.
 
 
-[0693D] {#pl.210.0693d}
+[693D] {#pl.210.693d}
 Adversus vel adversum ponitur pro contra, ut communiter dicimus: Iste pugnat adversus talem dominum, id est contra; adversum non praeponitur dictioni incipienti a vocali.
 Aegyptus, proprie, mundus, unde Isaias: Ascendam nubem levem, et ingrediar Aegyptum, id est humanam naturam, et veniam in mundum per assumptam humanitatem. Dicitur gentilitas, unde in Psalmo: Venient legati ex Aegypto, id est sancti praedicatores ex gentilitate ad fidem conversi erunt misericordia Christi.
 Aemulari notat diligere, unde Apostolus: Aemulor vos Dei aemulatione; notat etiam indignari, unde Psalmista: Nolite aemulari in malignantibus; notat invidere, ut in praedicta auctoritate.
 
 
-[0694A] {#pl.210.0694a}
+[694A] {#pl.210.694a}
 Aer, proprie, unde Paulus: Non est vobis colluctatio adversus carnem et sanguinem, sed adversus principatus et potestates aeris hujus. Dicitur propheta, unde in Psalmo: Tenebrosa aqua in nubibus aeris, id est subtilis intelligentia in prophetarum Scripturis. Dicitur anima fluxibilis sive mobilitas saecularis mentis, unde: Subito colligitur aer in nubes. Aer colligitur cum fluxae mentes, superni respectus gratia, virtutis soliditate roborantur. Dicitur sublimitas contemplationis qua contemplamur Deum, unde Paulus: Rapiemur cum illis in nubibus obviam Christo in aera. Dicitur inanitas sive vanitas, unde idem: Eritis in aere loquentes tam multa ut sunt genera linguarum. Dicitur etiam daemon, unde idem Paulus: Sic non quasi aerem verberans, id est non tantum resisto daemoni, sed castigo corpus meum, et in servitutem redigo.
 
 
-[0694B] {#pl.210.0694b}
+[694B] {#pl.210.694b}
 Aerugo est rubigo quae consumit aurum vel argentum. Dicitur superbia, quae omnes bonos mores in homine consumit, juxta illud: Inquinat egregios adjuncta superbia mores. Et in Evangelio Matthaei legitur: Thesaurizate vobis thesauros in coelo, ubi nec aerugo, nec tinea demolitur. Dicitur luxuria, quae thesauros sensuum humanorum consumit; in praedicta auctoritate per aeruginem potest intelligi luxuria.
 Aes, proprie, praelatus cujus opus verbo non respondet, unde Apostolus, loquens in persona pseudopraedicatoris, ait: Ero quasi aes sonans aut cymbalum tinniens. Dicitur durum et insensibile cor pravorum, unde Job: Nec fortitudo lapidum fortitudo mea, nec caro aenea est. Hic per aes insensibilium corda designantur, qui saepe et supernos ictus accipiunt, et tamen nulla disciplinae percussione mollescunt. Dicuntur aes perseverantes in bono, unde in Job de Antichristo dicitur: Reputabit ut paleas ferrum et quasi lignum putridum aes. Perseveranter ferrum acuitur ut adversarius vulneretur, aes autem rubigine pene nulla consumitur; ferro autem praedicationis jaculum, aere perseverantia in bono designatur. Dicitur sonora vox praedicantium, unde Ezechiel: Et scintillae quasi aspectus aeris candentis; per aes, quod est sonorum metallum, voces praedicatorum designantur, quia in omnem terram exivit sonus eorum. Et bene aes candens dicitur, quia vita praedicatoris sonat et ardet: ardet desiderio, sonat verbo. Aes ergo candens est praedicatio divino calore accensa; sed candente aere scintillae prodeunt, quia ab eorum exhortationibus verba flammantia ad aures audientium procedunt. Recte praedicatorum verba scintillae appellata sunt, quia eos quos in corde tetigerint, in amorem divinum accendunt. Dicitur etiam ille aes qui non derelinquit malitiam suam, unde Isaias: Domus Israel versa est in scoriam.
 
 
-[0694D] {#pl.210.0694d}
+[694D] {#pl.210.694d}
 Aestas, proprie, dies judicii, unde Salomon: Propter frigus piger arare noluit, mendicabit ergo aestate et non dabitur ei. Qui enim modo bene operari negligit, in die judicii vita aeterna carebit.
 
 
-[0695A] {#pl.210.0695a}
+[695A] {#pl.210.695a}
 Aestus, proprie, labor vel tribulatio, unde in Matthaeo: Eos nobis pares fecisti qui portavimus pondus diei et aestus, id est diurni laboris. Dicitur fervor vitiorum, unde Isaias: Tabernaculum erit umbraculum diei ab aestu. Turbatio maris etiam aestus appellatur.
 Aeternum, quod caret principio et fine in natura, ut Deus. Dicitur perpetuum, unde Moyses: Dominus regnabit in aeternum et ultra, id est quando erit creatura, et ipse erit et ultra, id est quando alia desinent esse, ipse nunquam; hoc est dicere: Cum omnis creatura possit habere finem licet naturae 4 . Dicitur sempiternum, unde: In aeternum et in saeculum saeculi, id est in sempiternum et in saeculum consecutivum hujus saeculi. Dicitur continuatio vitae temporalis, unde Horatius: Serviet aeterno qui parvo nesciet uti, id est toto tempore vitae suae. Nota quod est differentia inter aeternum, perenne et perpetuum, quae notantur in his versibus: Aeternum sine principio da fine carere, ut Deus; Perpetuo da principium, sed fine carebit, ut angeli et anima, Nec sine principio, nec erit sine fine perenne, ut aliqua corpora;
 
 
-[0695B] {#pl.210.0695b}
+[695B] {#pl.210.695b}
 Ager, proprie, dicitur gentilitas, unde in Psalmo: Species agri mecum est, quia Christus magis gentilitati profuit [quam] Judaeae. Dicitur praesens saeculum, unde in Evangelio Christus: Ager est mundus. Dicitur corpus nostrum, unde Salomon: Diligenter exerce agrum tuum, ut postea aedifices domum tuam, id est a spinis vitiorum corpus tuum munda, ut intus construatur virtutum fabrica. Dicitur etiam sacra Scriptura, unde Job de haereticis: Agrum suum non demetunt, id est sacram Scripturam, quam pervertendo non suam faciunt. Dicitur Christus, unde in Gen.: Ecce odor filii mei sicut odor agri pleni. Recte Christus ager dicitur plenus, quia floribus virtutum refectus, cui benedixit Dominus diversis spiritualium donorum generibus. Dicitur etiam Ecclesia, unde in Cant.: Ego flos agri et lilium convallium; et alibi: Pulchritudo agri mecum est.
 
 
-[0695C] {#pl.210.0695c}
+[695C] {#pl.210.695c}
 Agere, proprie, ut in Psalmo: Noluit intelligere ut bene ageret. Agere dictum de Deo, non notat actionem, sed auctoritatem; unde Deus dicitur auctor, non ab ago, agis, sed ab authentia. Dicitur solvere, unde Paulus apostolus: Gratias ago Deo meo, id est solvo. Dicitur passionem sustinere, unde: Ago quod nolo. Concupisco etenim notat, quod concupiscere non actionem, sed passionem notat, quemadmodum nec timere, nec velle, nec desiderare, nec gaudere. Passionum quaedam sunt mulcibres, ut gaudium; quaedam peremptoriae, ut timor et hujusmodi. Quis agit non agendo, sed omittendo, ut quis dimittit ire ad ecclesiam. Dicitur etiam ducere, unde in Exodo: Moyses agebat pecora ad interiora deserti, id est ducebat. Dicitur regere, unde: Qui Spiritu Dei aguntur, legi subjecti non sunt, id est reguntur. Dicitur etiam dicere, unde solet dici: Agitur in hoc libro de hoc, id est dicitur.
 
 
-[0696A] {#pl.210.0696a}
+[696A] {#pl.210.696a}
 Agnus, proprie, unde in lege dicitur quod agnus anniculus offerebatur. Dicitur Christus, unde in Evangelio: Ecce Agnus Dei; et in Apoc.: Vidi Agnum stantem, et alibi: Laverunt stolas suas in sanguine Agni. Dicitur mansuetus, innocens, unde in Joanne Dominus ad Petrum: Si diligis me, pasce agnos meos, id est minores in Ecclesia Dei. Per oves majores intelligimus, per agnos minores. Dicitur fidelis praedestinatus, unde in Evangelio: Ponet Dominus agnos, id est electos, a dextris.
 Agricola, proprie, dicitur Deus Pater, unde in Evangelio: Ego sum vitis vera et Pater meus agricola est. Dicitur praedicator, unde Apostolus: Justum est ut agricola de fructu suo edat.
 
 
-[0696B] {#pl.210.0696b}
+[696B] {#pl.210.696b}
 Agricultura, proprie, dicuntur fideles, unde Apostolus: Vos estis agricultura Dei. Dicitur esse sacrae Scripturae expositio secundum quod sacra Scriptura dicitur ager.
 Ala, proprie, ut ibi: Jerusalem, quoties volui congregare filios tuos. Dicitur etiam protectio charitatis et misericordiae Dei, unde in Psalmo: Sub umbra alarum tuarum protege me, id est sub munimento protectionis tuae. Est etiam justitia vel misericordia Dei secundum aliam expositionem: Sub umbra alarum tuarum, id est sub protectione justitiae vel misericordiae tuae; et est misericordia ala dextera, justitia ala sinistra. Dicitur praeceptum Dei, unde in Psalmo: In protectione alarum tuarum superabunt. Dicuntur etiam cogitationes hominum, unde in Job: Nunquid per sapientiam tuam plumescit accipiter expandens alas suas ad austrum. Accipiter singulis annis tempore austri veterem pennam nova nascente projicit, et est sensus: Nunquid cuilibet electo tu intelligentiam contulisti ut, fiante Spiritu sancto, cogitationum alas aperiat confitendo, quatenus pondera vetustae conversationis abjiciat et virtutum plumas inducat. Dicitur etiam actus superbiae et inanis gloriae, unde Zacharias: Levavi oculos meos et vidi, et ecce duae mulieres egredientes et spiritus in alis earum, id est superbia et inanis gloria, in quarum alis, id est actibus, est spiritus, id est diabolus, cui semper famulantur. Dicuntur superstitiones hypocritarum, unde in Job: Cum tempus habuerint, extendent alas suas in altum; quia, cum hypocrita temporis opportunitatem invenit, superstitiosam religionem exponit exterius.
 
 
-[0696D] {#pl.210.0696d}
+[696D] {#pl.210.696d}
 Alias significat locum, unde dicitur: Alias factum est, id est alio loco. Notat tempus, sicut dicimus: Alias dictum est, id est alio tempore. Notat modum, unde in Gen.: Ait Abraham: Alias soror mea est, id est alio modo possum dicere quod soror mea est, etc.
 Aloes dicitur gummi species. Dicitur bona opinio, unde in Canticis: Myrrha et aloes cum universis primis unguentis.
 Altare dicitur terra, unde in Gen.: Altare facietis mihi de terra. Dicitur fides. Sicut in Veteri Testamento Judaei offerebant materiales vitulos, sic nos offerimus vitulos animorum nostrorum, id est bonas cogitationes cordis; et sicut in altari materiali offeruntur victimae, ita in altari fidei offeruntur bona opera, unde in Evangelio: Si offers munus tuum ad altare, id est opus tuum bonum in altari fidei. Dicitur Christus, unde in Apoc.: Sub altare Dei audivi voces occisorum. Dicitur corpus Christi, unde in Psalmo: Usque ad cornu altaris, id est usque ad eminentiam sacrificii. Dicitur Deus in Psalmo: Introibo ad altare Dei, quod exponendo subdit: Ad Deum qui laetificat juventutem. Dicitur vita aeterna, unde in Psalmo: Tunc imponent super altare tuum vitulos. Dicitur Ecclesia, unde ista auctoritas sic potest exponi: Tunc imponent, id est majores praelati, vitulos, id est minores, super altare tuum, id est Ecclesiam, id est minores praedicatione praelatorum erunt de Ecclesia, etc. Dicitur mens, unde in Psalmo: Circumdabo altare tuum, Domine, id est mentem meam, in quo vel in qua offero tibi sacrificium laudis, ornabo virtutibus; et sicut altare dicitur alta ara, sic et mens est altius quiddam et dignius in homine, juxta quod potest exponi illud Evangelii: Si offers munus tuum ad altare, id est orationem in mente. Dicitur etiam ecclesiasticum sacramentum, unde in Psalmo: Altaria tua, Domine virtutum. Dixerat superius fidelis quod passer invenit sibi domum et turtur nidum, id est fidelis invenit ecclesiastica sacramenta in quibus reponit bonorum operum incrementa; et ne quis diceret: Quis est iste nidus, additur: altaria tua, Domine virtutum, etc.
 
 
-[0697C] {#pl.210.0697c}
+[697C] {#pl.210.697c}
 Altile, proprie, etc., dicitur martyr, unde in Evangelio: Tauri et altilia occisa sunt. Tauri majores, altilia minores qui pro fide Christi occisi sunt.
 Altitudo proprie dicitur profunditas, id est incomprehensibilitas secretorum Dei, unde Apostolus: O altitudo divitiarum sapientiae Dei! Dicitur sublimitas potestatis, unde Paulus: Neque altitudo, neque profundum separabit nos a charitate Dei. Dicitur malitia Judaeorum, unde in Psalmo: Veni in altitudinem maris, id est in malitiam Judaeorum. Dicitur magnitudo tribulationum, ut in praedicto exemplo, secundum aliam expositionem, et est sensus: Veni in altitudinem maris, id est, exposui me multiplici tribulationi Judaeorum active.
 
 
-[0697D] {#pl.210.0697d}
+[697D] {#pl.210.697d}
 Altum proprie, unde in Psalmo: Ascendens Jesus in altum. Dicitur altum mare, unde Virgilius: Vix e conspectu Siculae telluris in altum. Dicitur nobile, unde idem: Alto de sanguine, id est de nobili genere. Dicitur superbe, unde Apostolus: Noli altum sapere, id est superbe, sed time.
 Amaritudo, proprie, dicitur miseria saeculi, unde in Job: Non peccavi, et in amaritudinibus moratur oculus meus, etc. Dicitur mala cupiditas temporalium quae non quis possit habere; unde alius: Moritur in amaritudine animae suae absque ullis opibus. Dicitur asperitas poenae, unde in Job: Confabulabor cum amaritudine animae meae. Dicitur poena gehennalis, unde Job: Scribis enim contra me amaritudines. Dicitur asperitas locutionis, unde in Psalmo de Antichristo dicitur: Cujus os maledictione et amaritudine plenum est.
 
 
-[0698A] {#pl.210.0698a}
+[698A] {#pl.210.698a}
 Ambitio, proprie, dicitur apparatus, unde legitur de uxore Felicis in Actibus apostolorum quod venit cum multa ambitione, id est cum multo apparatu, vel cum multa ambitione, id est cum multis ambientibus.
 Ambitus, proprie. In Esther, quae coeli ambitu, id est circumvolutione, continentur; dicitur etiam cupiditas lionoris secundum quod cupiditas solet dividi in avaritiam et ambitum, id est ambitionem.
 Ambulare proprie notat profectum virtutum, unde in Psalmo: Ambulabam in medio cordis mei. Notat profectum bonorum operum, unde in Psalmo: Beati immaculati in via, qui ambulant in lege Domini. Notat actum, unde Dominus Petro in Joanne: Cum esses junior, cingebas te, et ambulabas ubi volebas, quidquid volebas faciebas.
 
 
-[0698B] {#pl.210.0698b}
+[698B] {#pl.210.698b}
 Amen dicitur ab a, quod est sine, et mene, defectus, unde: Jam cito venio, Amen, id est sine defectu, id est non cesso venire ad fideles; quandoque est nomen indeclinabile, unde: Ego sum amen, id est veritas; quandoque est adverbium affirmandi, cum affirmative ponitur, ut ibi: Amen dico vobis; quandoque est verbum conclusivum dum conclusive ponitur in fine orationis amen, id est fiat.
 Amethystus, quae tota est rubens, et tanquam rosa flammulas quasdam de se effundit, significat eos qui inter tormenta passionis quae pro Deo sustinent, tanquam flammas charitatis de se emittunt, orantes pro eis qui se caedunt, et plus dolent de peccato persecutorum quam de poenis quas sustinent. Hic ponitur extremus in aedificio coelestis Jesuralem, quia significat eos qui pro inimicis orant. Nam virtus virtutum est pro inimicis orare et persequentibus, et pauci inveniuntur hoc fecisse. Tamen duos in Veteri Testamento, Moysen et Samuelem; duos vero in Novo, Christum videlicet et Stephanum, invenimus.
 
 
-[0698C] {#pl.210.0698c}
+[698C] {#pl.210.698c}
 Amicus proprie dicitur ratione cognationis, unde dicitur Judaico populo in Exodo: Diliges amicum tuum, id est proximum tuum genere, scilicet in Deum et odio habebis inimicum tuum, id est gentilem. Dicitur amicus ratione naturae, unde in Luca: Amice, accommoda mihi tres panes. Amicus dicitur hic ratione naturae anima, quia quando anima rediit ad se ipsam de via, id est vagatione mundana, dicitur redire; per tres panes intelligitur fides Trinitatis. Dicitur amicus exhibitione operis, unde in Evangelio: Vos, amici mei estis, si feceritis quae ego praecipio vobis. Dicitur amicus simulatione, unde in Evangelio de hypocrita dicitur: Amice, ad quid intrasti? Dicitur amicus ratione sacramenti, id est sacramento fidei, non fide sacramenti, secundum quam expositionem ista auctoritas sic exponi potest: Amice, quomodo huc intrasti non habens vestem nuptialem, id est charitatem. Dicitur amicus ratione familiaritatis, unde Christus in Evangelio ait: Amice, ad quid venisti? Familiaris enim fuerat Judas Jesu. Dicitur ratione collati beneficii, unde in Joanne: Majorem charitatem nemo habet ut animam suam ponat quis pro amicis suis.
 
 
-[0699A] {#pl.210.0699a}
+[699A] {#pl.210.699a}
 Amor proprie dicitur cupiditas, juxta quod soliti sumus [dicere]: Iste detentus est amore terrenorum; dicitur charitas, unde in Cant.: Fulcite me floribus, stipate me malis, quia amore langueo; dicitur Spiritus sanctus, unde in quadam prosa dicitur Spiritus sanctus amor Patris et Filii. Dicitur Christus, unde in hymno Ambrosiano: Jesu, nostra redemptio, amor. Dicitur naturalis affectus, unde in libro Regum: Doleo super te, frater mi Jonatha, amabilis valde super amorem mulierum.
 
 
-[0699B] {#pl.210.0699b}
+[699B] {#pl.210.699b}
 Amygdalus, proprie, dicitur primitiva Ecclesia, unde: Florebit amygdalus, impinguabitur locusta, dissipabitur capparis. In Moralibus: Amygdalus primo floret quam alia arbor, et ideo primitivam Ecclesiam designat, in qua mox locusta impinguata est, quia sicca gentilitas pinguedine coelestis gratiae est infusa. Capparis vero dissipabitur, quia Judaea, in sui sterilitate remanens, vivendi ordinem amisit.
 Angelus non est nomen naturae, sed officii. Angeli possunt dici omnes administratorii spiritus, unde in Psalmo: Qui facit angelos suos spiritus. Restringitur tamen ad designandum inferiorem ordinem, quia frequentius de illo ordine mittuntur. Dicitur Christus, unde: Magni consilii Angelus; et in Malachia: Angelus quem vos vultis. Dicitur Joannes Baptista, unde in Malach.: Ecce ego mitto angelum meum qui praeparabit viam. Dicitur etiam sacerdos sive episcopus, unde in Apostolo: Mulieres non debent esse in ecclesia, nisi velato capite, propter angelos circumstantes, id est sacerdotes; et in Apoc.: Et angelo Ephesi scribe; et in Malach.: Labia sacerdotis custodiunt scientiam, quia angelus Domini exercituum est. Dicitur concupiscentia vel fomes peccati, unde in Apostolo: Datus est mihi stimulus, angelus Satanae, qui me colaphizet. Dicitur anima, unde in Actibus apostolorum dixit ostiaria de Petro soluto a vinculis, et veniente ad ostium: Angelus ejus est, id est anima ejus; angeli etiam dicuntur daemones, ut in pluribus locis.
 
 
-[0699D] {#pl.210.0699d}
+[699D] {#pl.210.699d}
 Angulus proprie dicitur fides, duos populos, Judaicum videlicet et gentilem, in unum colligens, unde in Psalmo: Lapidem, quem reprobaverunt aedificantes, hic factus est in caput anguli. Dicitur etiam absconsio vel obscuritas, secundum quod soliti sumus dicere: Veritas non quaerit angulos. Dicitur declinatio a rectitudine operis, unde legitur de illo qui deserit angustam viam quae ducit ad vitam, quia transit per plateas juxta angulum et prope viam domus illius.
 Anima proprie dicitur spiritus rationalis, qui cum corpore venit in constitutionem hominis, unde in Evangelio: Potestatem habeo ponendi animam meam. Dicitur homo, quia est pars hominis, unde legitur in Gen. quod octo animae fuerunt in arca, id est octo homines. Dicitur spiritus animalis quo vegetatur brutum animal, unde in Gen.: Producant aquae reptilia animae viventis, id est habentia animam viventem, id est spiritum vegetantem. Et in eodem: Creavit Deus omnem animam viventem atque motabilem. Dicitur pauper, unde distinguitur in Levitico inter hostiam principis et animae, id est pauperis. Dicitur autem anima pauper, ideo quia sicut anima quid incomprehensibile est, sic pauper incomprehensibilis dicitur, nec inter homines reputatur. Dicitur etiam vita per causam, quia anima est causa vitae, ut in Evangelio: Qui odit animam suam in hoc mundo, id est qui non curat de vita temporali, intuitu Dei, consequitur vitam aeternam. Dicitur sensualitas, quae est potentia animae inferior, ut nomen subjecti sumatur in designationem proprietatis ipsius subjecti; unde in cantico beatae Mariae Virginis: Magnificat anima mea Dominum, id est magnifico Dominum secundum animalem animae meae portionem. Dicitur etiam daemon, unde in Asclepio 5 Mercurii dicuntur animae inclusae. Dicitur sanguis, unde Virgilius: Purpuream vomit ille animam. Dicitur ratio, unde Job: Suspendium eligit anima mea, id est ratio, superior pars animae meae, ab appetitu terrenorum suspenditur et ad coelestia erigitur. Dicitur voluntas quae procedit ex anima, unde in Gen.: Simeon et Levi vasa iniquitatis bellantia, in consilium vestrum anima mea non venit, id est voluntas mea non consensit in consilio vestro, quando interfecistis Sichimitas. Dicitur etiam animal, unde in Gen.: Creavit Deus cete grandia et omnem animam viventem, id est animal vivens, quia anima pars est animalis. Nomen enim partis sumitur in designatione totius. Dicitur animalis natura, quam habuit homo a sui origine; homo enim a prima origine habuit animalitatem, scilicet naturam animalem, id est cibo et potu indigentem; unde homo ante peccatum dicitur fuisse animalis, id est alimonialis, quasi alimonia cibi indigens, unde: Factus est homo in animam viventem, id est habens animalitatem. Dicitur gulositas, unde in Evangelio: Anima mea, habes multa bona reposita in annos plurimos, quasi dicat: Per victualia, quae mihi abundant in annos plurimos, satisfaciam animae meae, id est gulositati meae vel meo appetitui. Dicitur voracitas quae ex gulositate procedit, ideo sumitur hoc nomen anima in designatione voracitatis, unde Psal.: Dilatavit infernus animam suam, id est voracitatem. Dicitur vita corporis, unde in Levit.: Omnis anima in sanguine est, id est omnis vita. Dicitur mens vel cogitatio, unde in Psalmo: Quandiu ponam consilia in anima mea, id est in mente mea vel cogitatione. Etiam illi dicuntur anima quorum exemplo alii in Ecclesia spiritualiter vivunt, sicut oculus Ecclesiae dicuntur doctores quorum doctrina alii spiritualiter vident; et venter Ecclesiae dicuntur debiles in Ecclesia, unde in Psalmo: Turbatus est in ira oculus meus, anima mea, id est in mente mea, et venter meus. Dicitur intentio, unde in Job: Animam meam in manibus meis porto; animam portare in manibus nihil aliud est quam intentionem cordis in operatione ostendere.
 
 
-[0701A] {#pl.210.0701a}
+[701A] {#pl.210.701a}
 Animal proprie dicitur substantia animata sensibilis, unde homo dicitur animal. Dicitur quandoque brutum animal tantum, unde Moyses, loquens de Noe et filiis suis, ait in Gen.: Ipsi et omne animal ingressi sunt in arcam. Dicitur quandoque rationale animal tantum, unde in Psalmo: Aperis tu manum tuam et imples omne animal benedictione, quia benignitatem suae potentiae omnibus hominibus aperuit; nam omnia in ejus potestate sunt, et implet benedictione temporali et spirituali omne animal rationale secundum quod potest benedici.
 
 
-[0701B] {#pl.210.0701b}
+[701B] {#pl.210.701b}
 Dicitur similitudo animalis, unde in Apoc.: Et quartum animal simile aquilae volanti, id est similitudo quarta animalis. Dicitur etiam simplex, mansuetus et humilis, unde in Psalmo: Animalia tua habitabunt in Ecclesia. Dicitur testamentum, unde Habacuc ad Christum ait: In medio duorum animalium cognosceris, id est inter Vetus Testamentum et Novum; animalia dicuntur etiam fideles in Ecclesia, unde in Psal.: Animalia pusilla cum magnis, id est majores et minores. Dicuntur cogitationes, aliquantulum a terra suspensae, sed adhuc terrenae mercedis praemia requirentes, unde Ezech.: Et ingressus vidi, et ecce omnis similitudo reptilium et animalium abominatio. In reptilibus quippe cogitationes omnino terrenae designantur, in animalibus vero cogitationes aliquantulum a terra suspensae, sed adhuc terrenae mercedis praemia requirentes. Nam reptilia toto ex corpore terrae inhaerent, animalia vero ventre a terra suspensa sunt, appetitu tamen gulae semper ad terram inclinantur. Dicuntur justi, unde Ezechiel: Et audivi vocem aliorum animalium percutientium alterius ad alterum. Per alas animalium sanctorum virtutes debemus intelligere qui, dum terrena despiciunt, ad coelestia volando sublevantur. Sed volantia animalia se vicissim alis suis feriunt, quia sanctorum mentes, eo quod superna appetunt, consideratis invicem alterius virtutibus excitantur. Ala enim sancti me percutit exemplo sanctitatis, proprie me ad melius accendit, et ala mea vicinum meum ferio, si aliquando opus bonum quod imitetur, alicui ostendo.
 
 
-[0701D] {#pl.210.0701d}
+[701D] {#pl.210.701d}
 Animale dicitur proprie res ad animam vel ad animal pertinens, unde in physica distinguitur inter animalem spiritum qui vegetat brutum animal et inter rationalem qui vegetat hominem. Dicitur etiam animal secundum sensum animae, qui de Deo judicat secundum terrenorum considerationem vel physicam rationem; unde Apostolus: Animalis homo non percipit ea quae sunt Spiritus Dei. Dicitur homo qui deditus est sensibus carnis, qui non credit aliquid posse fieri, nisi secundum causam naturae, secundum quam acceptionem potest intelligi superior auctoritas Apostoli, scilicet animalis homo non percipit, etc. Dicitur quasi alimoniale, id est alimonia indigens, id est cibo vel potu, quale corpus nostrum est modo; unde Apostolus: Seminatur animale corpus, in futuro spirituale. Dicitur carnale, unde Apostolus: Primum quidem animale, deinde spirituale; in homine etenim primo est animale vel carnale, ut vitium ante baptismi susceptionem, post baptismum vero spirituale, id est virtus.
 
 
-[0702A] {#pl.210.0702a}
+[702A] {#pl.210.702a}
 Annulus proprie, unde legitur in Gen., quod Judas in arrhabonem, id est in vadimonium, dedit annulum, id est armillam, Thamar. Dicitur fides, unde legitur in Luca quod paterfamilias, congaudens filio revertenti, ait: Producite stolam primam et annulum; ibi annulus fidem significat.
 
 
-[0702B] {#pl.210.0702b}
+[702B] {#pl.210.702b}
 Annus proprie in Luca: Anno quinto decimo. Dicitur praedicatio supernae gratiae, quia sicut in anno congestis diebus tempus efficitur, ita in superna gratia virtutum multiplex vita completur; unde Isaias: Spiritus Domini super me, eo quod unxerit me, etc., ut praedicarem annum placabilem Domino; annus placabilis Domino praedicatur, cum fidelis populus gratia illustrandus esse praedicitur. Vel annus dicitur multitudo fidelium, quia sicut ex dierum multitudine annus dicitur, ita ex collectione fidelium Ecclesia completur, unde Job, de diabolo loquens, ait: Non computetur in diebus anni, nec connumeretur in mensibus, quia diabolus, superbiae suae tenebris pressus, adventum quidem Redemptoris conspicit, sed nequaquam ad veniam cum electis Dei perveniet. Dicitur tempus gratiae, unde in Psalmo: Benedices coronae anni benignitatis tuae, id est multitudini fidelium ad te conversorum in tempore gratiae. Dicitur circumvolutio, unde Jacob in Gen. uxoribus suis ait: Laban pater vester mutavit mihi mercedem meam X annis, id est X vicibus vel circumvolutionibus, quia singulis annis mutavit mercedem bis, et ex dicto VII annos deberet ei servire, quia mutavit VI anno, recessit, et ita in V anno decies mutavit. Dicitur etiam pars anni per synecdochen, ut quod est partis attribuatur toti; unde Christus dicitur vixisse triginta tribus annis, cum non vixerit nisi triginta duobus et tribus mensibus, qui accipiuntur pro anno. Dicitur mensis, unde in Daniele Nabuchodonosor dicitur fuisse bos septem annis, id est septem mensibus. Dicitur aeternitas Dei, unde in Psalmo: Tu idem ipse es, et anni tui non deficient, id est aeternitas.
 
 
-[0702D] {#pl.210.0702d}
+[702D] {#pl.210.702d}
 Ante praepositio notat locum, unde: Iste vadit ante illum. Notat tempus, unde in Joanne: Ante diem festum Paschae venit illuc in Bethaniam. Notat aeternitatem, unde in Psalmo: Ante Luciferum genui te. Notat praesentiam, unde in Psalmo: Venite, adoremus et procidamus ante Deum. Notat indignitatem, unde in Evangelio: Qui post me venit, ante me, etc.
 Ante adverbium quandoque notat locum, unde dicitur: Iste vadit ante, ille vadit post, id est iste hoc loco, ille alio loco. Etiam notat ordinem, ut cum dicitur: Isti incedunt ante, illi retro, etc. Quandoque notat tempus, ut cum dicitur: Ego veni antequam ille, id est priori tempore. Quandoque notat aeternitatem, unde in Sapientia: Antequam quidquam faceret. Quandoque ponitur negative, unde in Evangelio: Antequam convenirent, id est nunquam convenerunt, inventa est in utero habens de Spiritu sancto.
 
 
-[0703A] {#pl.210.0703a}
+[703A] {#pl.210.703a}
 Antemurale, proprie, dicitur propheta, unde Isaias: Ponetur in ea murus et antemurale; Christus dicitur murus propter munimen suae protectionis, vetat quippe incursum malignorum spirituum ad corda nostra pertingere: propheta quilibet dictus est antemurale, quia, priusquam Dominus appareret in carne, ad conservandam fidem prophetizando missus est.
 
 
-[0703B] {#pl.210.0703b}
+[703B] {#pl.210.703b}
 Antrum, proprie, dicitur cor pravum, unde Job de diabolo ait: Ingredietur bestia latibulum suum et in antro suo morabitur, quia diabolus omnium reproborum corda inhabitat. Dicitur cogitatio sive cor justi, unde Dominus: Nunquid capies leaenae praedam, et animam catulorum ejus implebis qui cubant in antris.
 Aperire, proprie, notat aperitionem sacrae Scripturae, unde: Post resurrectionem Christus aperuit, id est exposuit, euntibus in Emmaus Scripturas ut intelligerent. Notat praeparationem mentis ad fidem et dilectionem Dei, unde in Psalmo: Aperite portas, principes, vestras; alibi: Aperite portas justitiae. Notat resolutionem, unde in Gen.: Apertae sunt cataractae coeli, id est nubes resolutae sunt in pluvias. Cataractae quaere infra. Notat apparitionem, unde: Christo baptizato, aperti sunt coeli, et tantus splendor apparuit in aere, ac si, coelo aereo et sidereo reseratis, coelum empireum appareret.
 
 
-[0703C] {#pl.210.0703c}
+[703C] {#pl.210.703c}
 Apes, proprie, dicuntur Judaei qui Christi crucifixionem machinati sunt, non in sui utilitatem, sed aliorum, sicut apes sibi non mellificant, sed aliis, et hoc est quod Christus in Psalmo: Circumdederunt me Judaei in passione, non sibi utilitatem sed aliis molientes, sicut apes quae, dum sibi putant mel reponere, aliis faciunt.
 Apud quandoque notat locum, unde in Actibus: Mansit apud eum quindecim diebus, etc. Notat etiam personam, unde in Gen. Jacob ad Laban: apud quem inventi fuerint dii tui occidatur. Notat inhaerentiam proprietatis in subjecto secundum quod soliti sumus dicere: Iste habet magnum consilium apud se, etc. Notat identitatem, unde in Psalmo: Apud Dominum misericordia, id est quia Dominus est misericordia. Notat auctoritatem, unde in Psalmo: Apud Dominum gressus hominis dirigentur. Notat diversitatem, unde in Joanne: In principio erat Verbum, et Verbum erat apud Deum. Augustinus sic exponit: tanquam alius apud alium.
 
 
-[0703D] {#pl.210.0703d}
+[703D] {#pl.210.703d}
 Aqua proprie mundana machina, unde in Gen.: Spiritus Domini ferebatur super aquas, id est Spiritus, qui est Dominus, super materiam mundanae machinae, ut mens artificis super arcam. Alius liber habet fovebat aquas. Dicitur etiam primordialis materia, quia sicut humor materiam praestat omni rei corporeae, sic illa primordialis materia corpori omni. Et sicut aqua cujuslibet rei cui infunditur formam capit, sic illa materia apta erat recipere omnes formas. Dicitur sapientia, quia ad similitudinem aquae sapientiae salutaris potavit illum. Et alibi: Omnes sitientes, venite ad aquas. Dicitur etiam Spiritus sancti infusio, unde in Evangelio: Qui credit in me, flumina de ventre ejus fluent aquae vivae, quod exponitur cum subditur: Hoc autem dixit de Spiritu quem accepturi erant credentes in eum, etc. Dicitur haeresis, unde mulier quae typum haereseos tenet, callidis persuasionibus blanditur, dicens in Salomone: Aquae furtivae dulciores sunt, id est sententiae haereticorum dulciores sunt simplicibus et idiotis dogmatibus Catholicorum, quia haeretici semper volunt esse in delectatione carnis, sed Ecclesiae doctrina jubet abstinere a carnalibus desideriis.
 
 
-[0704B] {#pl.210.0704b}
+[704B] {#pl.210.704b}
 Dicitur tribulatio, unde in Psalmo: Salvum me fac, Deus, quoniam intraverunt aquae usque ad animam meam. Dicitur populus, unde in Apoc.: Aquae multae, id est populi multi, quia populus multus et in vita sonum habet ex tumultu carnis, et quotidie defluit ex defectu mortalitatis. Dicitur etiam mens justi, unde Job: Aquas appendit in mensura, id est bonorum mentes, ne dum rapiuntur ad summa superbiant, tentationibus pressae, sub quadam mensura virtutum appenduntur; quia sancti qui, sublevante Spiritu, ad summa rapiuntur, quandiu in hac vita sunt, ne aliqui superbiant, quibusdam tentationibus reprimuntur, ut non tantum proficere valeant quantum volunt. Sed ne extollantur superbia, fit in eis quaedam mensura virtutum; ad ima trahit caro ne extollat spiritus; et ad summa trahit spiritus, ne prosternat caro. Spiritus levat, ne jaceamus in infimis; caro aggravat, ne extollamur ex summis; sed, non levante spiritu, caro nos tentaret et procul dubio tentatione sua nos ad ima dejiceret. Dicitur etiam mollia corda Judaeorum, unde Job: In similitudine lapidis aquae indurantur, quia corda Judaeorum, quae plus fuerunt mollia et fide penetrabilia, in densitatem gentium, et gentes credendo in mollitiem vertuntur Judaeorum. Dicitur sacra Scriptura sine intelligentia, unde in Psalmo: Tenebrosa aqua in nubibus aeris, id est obscura intelligentia in prophetis. Dicitur falsitas, unde Isaias: Caupones tui miscent vino aquam, id est tui praedicatores intermiscent falsitatem veritati. Dicitur prava locutio, est etiam influxus locutionis unde Salomon: Qui dimittit aquam, caput est jurgiorum, id est qui locutionem non refrenat, concordiam dissipat. Dicitur lubrica pravorum desideria, unde in Psalmo: Statuit aquas quasi in ventre, quod fit cum lubrica desideria pravorum ad mala peragenda impossibilitatis angustatione compescit et coarctat Deus. Dicitur infidelitas, unde in Job: Transibunt ab aquis nivium, quasi dicat: Qui humiliter sub disciplinae vinculis non restringitur ab infidelitate sua, per immoderatam sapientiam in errorem labitur.
 
 
-[0705A] {#pl.210.0705a}
+[705A] {#pl.210.705a}
 Dicitur fletus, unde Job: Quasi inundantis aquae, sic rugitus meus. Dicitur cruciatus infernalis inopiae, unde Job in damnatione iniqui divitis ait: Apprehendit quasi aqua inopia eum qui inopia inferni cruciabitur. Dicitur humilitas vel compunctio, unde Job: Si lotus fuero aquis nivis. Notat quod aqua fontis de terra oritur, aqua nivis de aere proruit. Qui igitur pro terrenis plorat, quasi aquis fontis se abluit; qui pro aeternis flet, abluit se aquis nivis. Dicitur etiam terrena delectatio, unde Christus in Evangelio: Qui biberit ex aqua hac sitiet iterum, quia terrena delectatio sitim concupiscentiae non aufert. Dicitur praedicator, unde in Psalmo: Et apparuerunt fontes aquarum, id est apparuit vera doctrina praedicatorum.
 
 
-[0705B] {#pl.210.0705b}
+[705B] {#pl.210.705b}
 Dicitur Spiritus sanctus, unde in Psalmo: Et erit tanquam lignum quod plantatum est secus decursus aquarum; Spiritus sanctus dicitur aqua propter tria quae ei et aquae conveniunt. Aqua refrigerat, unde in Evangelio: Spiritus sanctus superveniet in te. Aqua satiat, unde Eccli.: Aqua sapientiae salutaris potavit illum, et illud Evangelii: Qui sitit, veniat ad me, et bibat. Et propter liberum cursum, unde in Evangelio: Spiritus ubi vult spirat.
 Dicitur infernus, unde in Exodo: Descenderunt quasi plumbum in aquis vehementibus. Dicitur refrigerium, unde in Evangelio: Pater Abraham, miserere mei, et mitte Lazarum. Dicitur sacramentum baptismi, unde in Psalmo: Assumpsit me de aquis multis. Dicitur congelata corda infidelium, unde in Psalmo: Flabit spiritus ejus, et fluent aquae. Quando enim Spiritus sanctus inspiratur peccatoribus, qui dicuntur aquae propter fluxum peccatorum, aquae fluunt, id est peccatores advertuntur, fluunt propter fluxum lacrymarum per poenitentiae lamentum.
 
 
-[0705C] {#pl.210.0705c}
+[705C] {#pl.210.705c}
 Aquila, proprie, diabolus, unde in Threnis: Velociores fuerunt aquilis persecutores nostri, id est maligni spiritus alios in inventionibus malitiae contra nos praeeundo, vel aliter, ut alius propheta, scilicet Ezechiel, dicit: Aquila magnarum alarum comedit medullam cedri, id est diabolus incorporare sibi desiderat sanctos et meliores in Ecclesia; unde in Job: Behemoth habet fiduciam ut influat Jordanis in os ejus. Nabuchodonosor secundum aliam expositionem dicitur. Unde et praedicta auctoritas potest sic exponi, scilicet: Aquila magnarum alarum comedit medullam cedri, id est Nabuchodonosor templum destruxit, quod templum tabulis cedrinis erat coopertum, ut in Ezechiele etiam dicitur Nabuchodonosor aquila, ubi dicitur: Aquila grandis magnarum alarum, longo membrorum ductu, plena plumis et varietate, venit ad Libanum, et tulit medullam cedri, et summitatem frondium ejus avulsit, id est: Nabuchodonosor multis imperans nationibus, multo vallatus exercitu, plenus divitiis et innumera terrenae gloriae compositione, ad celsitudinem Judaeae et nobilitatem regni ejus venit, et tenerrimam regis prolem a sui regni culmine captivando sustulit, Jechoniam scilicet regem cum matre ejus, etc. Dicitur Christus, qui fuit homo nascendo, vitulus moriendo, leo resurgendo, aquila ascendendo. Dicitur autem Christus aquila, quia, irreverberato mentis intuitu, arcana solis justitiae penetrat; unde in Job: Pulli aquilae lambunt sanguinem, id est martyres qui per passionem Christum imitantur; vel pulli aquilae dicuntur fideles qui reficiuntur corpore et sanguine Christi. Dicitur Joannes Evangelista, unde Ezechiel, sub specie quatuor animalium quatuor evangelistas describens, quartum animal faciem aquilae habere dicit. Dicitur dignitas humanae conditionis, unde in Job: Dies pertransierunt sicut aquila volans ad escam. Aquila enim alto volatu suspenditur, per appetitum mentis ad terras et ad ima descendit. Sic genus humanum in primo parente ad ima e sublimioribus corruit, quod conditionis suae dignitas ad rationis celsitudinem suspenderat. Sicut aquila volans ad escam, sic dies nostri velociter transeunt, quia quo ima petimus, in arduis prohibemur. Dicitur etiam subtilis sanctorum intelligentia, unde in Job: Ad praeceptum tuum elevabitur aquila, id est sanctorum subtilis intelligentia, jussionibus Dei obtemperans, in altis suspenditur. Dicitur etiam anima electi, unde in Evangelio: Ubicunque fuerit corpus, congregabuntur et aquilae, quia ibi in coelesti sede incarnatus praesideo, electorum animas, cum a carne solvero, ad coelestia elevabo. Dicitur sanctus qui volat pennis charitatis ad coelestia, unde in Evangelio: Ubicunque fuerit corpus, id est Christus, congregabuntur et aquilae, id est sancti renovati per gratiam, sicut aquila se renovat in senectute.
 
 
-[0706C] {#pl.210.0706c}
+[706C] {#pl.210.706c}
 Aquilo proprie dicitur ventus frigidissimus quo aquae congelantur, unde dicitur Aquilo quasi aquas ligans. Dicitur regio in qua flat, unde Jeremias: Ecce ventus turbinis veniebat ab aquilone, etc. Dicitur daemon, unde in Cantilena dilecti: Surge, aquilo, et veni, auster, id est recede, daemon, et veni, sancte Spiritus; vel aliter: Surge, maligne spiritus, a cordibus Christianorum, quae gelicidio iniquitatis astringis. Dicitur autem diabolus aquilo quasi aquas ligans, id est mentes fluidas rigore peccati. Dicitur gentilitas, unde Job: Ab aquilone aurum venit, a gentilitate vera fides in Domino clarescit; et alibi dicitur in David: Dic aquiloni veni, et latera aquilonis, civitas regis. Dicitur etiam contrarium, unde in Psalmo: Ponam sedem meam ad aquilonem, et similis ero Altissimo. Dicitur Synagoga frigore infidelitatis congelata, unde diabolus in Isaia: Sedebo in monte Testamenti, in lateribus aquilonis, id est in cordibus Judaeorum, quibus lex data est.
 
 
-[0706D] {#pl.210.0706d}
+[706D] {#pl.210.706d}
 Aranea, proprie, dicitur inutile et infructuosum, unde in Psalmo: Anni nostri sicut aranea meditabuntur. Aranea texit inanes telas ut dolo capiat muscas, et est sensus: Anni nostri sicut aranea meditabuntur, id est nos in annis nostris studemus dolosis et inanibus cogitationibus; vel passive accipi potest meditabuntur, id est reputabuntur anni nostri sicut aranea, id est sicut inanes et inutiles. Dicitur etiam hypocrita, qui sua simulatione alios decipit, unde Job de eo ait: Sicut tela aranearum fiducia ejus. Dicitur etiam tela araneae, unde in Psalmo: Et tabescere fecisti sicut araneam animam ejus, id est sicut telam araneae, id est fecisti ut anima tabesceret, id est infirma fieret per humilitatem, deposita superbia, quasi aranea qua nihil est tabidius, quae leviter tacta digito et mactatur et annihilatur.
 
 
-[0707A] {#pl.210.0707a}
+[707A] {#pl.210.707a}
 Arare, proprie, unde in Deut.: Non arabis in bove et asino. Dicitur praedicare, unde Apostolus: Justum est ut qui arat de fructu suo comedat; aliquando notat cognoscere, unde in Judicum dixit Samson Philisthaeis: Nisi arassetis in vitula mea, non intellexissetis propleuma meum, id est nisi sponsam meam cognovissetis, propositionem meam non intellexissetis.
 
 
-[0707B] {#pl.210.0707b}
+[707B] {#pl.210.707b}
 Aratrum, proprie, significat memoriam Dominicae passionis. In aratro sunt duo: ferrum et lignum, ferrum pungens memoriam, lignum crucem significat, juxta illud Evangelii: Nemo mittens manum suam in aratrum. Dicitur evangelica doctrina secundum aliam expositionem: Nemo mittens manum, etc.
 Arbor, proprie, dicitur homo, unde Graece anthropos dicitur, id est arbor conversa; quia, sicut caput arboris terrae adhaeret, et membra superius, ita per contrarium homo habet caput superius et membra inferius, unde in Evangelio: Jam securis ad radicem arboris posita est, id est judiciaria potestas parata est, vel sententia judicis imminet; et alibi: Omnis arbor quae non, etc. Dicitur etiam intentio bona vel mala, unde in Evangelio: Arbor mala fructus bonos facere non potest. Dicitur etiam sacra Scriptura vel Synagoga, unde in Cant.: Sub arbore malo, id est sub sacra Scriptura, ubi requievit gentilitas saeculi, ibi vulnerata est mater mea, id est Synagoga. Dicitur etiam ille qui sublimia appetit, unde Job: Mandebant herbas et arborum cortices. Histri ( sic ) mali qui, dum malorum actibus oriri bona conspiciunt, mox ea manu pestiferae exprobrationis evellunt; dicitur crux Christi, unde in hymno: Arbor decora, et ibi sub arbore malo secundum aliam expositionem.
 
 
-[0707D] {#pl.210.0707d}
+[707D] {#pl.210.707d}
 Arca dicitur Ecclesia, unde in Psalmo: Tu et arca sanctificationis tuae; ideo Ecclesia dicitur arca, quia, sicut arca Noe eos qui in ea erant defendit a diluvio, ita Ecclesia defendit suos a mortis aeternae periculo.
 Arcturus idem est quod septentrio, id est septem stellae quae sunt versus aquilonem. Dicitur Ecclesia, unde in Job: Nunquid poteris conjungere micantes stellas Pleiadis, aut gyrum Arcturi dissipare? Arcturus semper vergitur et non mergitur, sic Ecclesia variis tribulationibus fatigatur, sed non ad defectum inclinabitur. Dicitur lex Mosaica, ut in praedicto exemplo secundum aliam expositionem: Arcturus versus aquilonem apparet, et lex vetus ab aquilone venit, quae subditos multa districtionis asperitate terruit.
 
 
-[0708A] {#pl.210.0708a}
+[708A] {#pl.210.708a}
 Arcus, proprie, unde Isaac ad Esau: Tolle arma tua, pharetram et arcum. Dicitur Iris, unde in Gen.: Ponam arcum in nubibus; et est signum judicii futuri et illius quod praecessit. Dicitur sacra Scriptura: In arcu sunt duo, scilicet chorda et lignum; chorda significat Novum Testamentum, lignum, Vetus. Sicut chorda emollit lignum, sic Novum Testamentum emollit Vetus; unde in Psalmo: Arcum suum tetendit, et paravit illum, id est sacram Scripturam nobis dedit et illam nobis exposuit. Et alibi: Intenderunt arcum, rem amaram, scilicet haeretici prave sacram Scripturam exponendo. Et alibi: Intenderunt arcum suum, paraverunt sagittas suas in pharetra, id est haeretici sacram Scripturam ad se diverterunt.
 
 
-[0708B] {#pl.210.0708b}
+[708B] {#pl.210.708b}
 Dicitur Christus, unde in Psalmo: Nisi conversi fueritis, gladium suum vibrabit, arcum suum tetendit. Dicitur persecutio in alia expositione ut ibi: Arcum suum tetendit et paravit illum. Dicitur prava intentio, unde in Psalmo: Conversi sunt in arcum pravum, id est in pravam intentionem. Dicitur deceptio, unde secundum aliam expositionem: Intenderunt arcum, rem amaram. Dicitur occulta impugnatio, unde in Psalmo: Arcum conteret et confringet arma, impugnatio per arcum, occulta per arma manifesta, per scutum improba defensio intelligitur. Dicitur potestas, unde in Gen. Jacob dixit filio suo Joseph: Do tibi agrum quem possedi a Sichimis in gladio et arcu, id est potestatem. Dicitur fortitudo vel inflexibilitas boni operis, unde in Psalmo: Posuisti ut arcum aereum brachia mea, id est bona opera mea inflexibilia fecisti. Dicitur comminatio vel promissio, unde in Psalmo: Filii Ephrem intendentes et mittentes arcum, id est mittentes vel facientes comminationem vel promissionem, dicentes: Quidquid dices nobis, faciemus et audiemus.
 
 
-[0708C] {#pl.210.0708c}
+[708C] {#pl.210.708c}
 Dicitur insidiae vel dolus, ut iterum in Psalmo: Intenderunt arcum, rem amaram, id est insidias vel dolos. Dicitur dies judicii, unde in Psalmo: Ut fugiant a facie arcus, id est timeant diem judicii. Dicitur supernum judicium, unde de perversis legitur in Job: Fugerunt arma ferrea et irruerunt in arcum. Figuratur aeterna damnatio, qui praesentem tribulationem subterfugit, in aeternam damnationem ruit.
 
 
-[0708D] {#pl.210.0708d}
+[708D] {#pl.210.708d}
 Area proprie campi lata planities, in qua solet triticum ventilari, unde dicitur in Judicum de Gedeone quod ipse petens signum a Deo posuit vellus in area. Dicitur triticum quod ventilatur in area, ut nomen contenti signetur vel sumatur in designatione continentis, unde in Regum rex loci respondit mulieri ad se clamanti: Unde, unde possum te salvare, an de torculari? id est de hoc quod continetur in torculari; an de area, id est de tritico quod continetur in area, id est Ecclesia, in qua adhuc grana cum paleis, id est boni cum malis, unde Joannes in Evangelio loquens de Christo, ait: Cujus ventilabrum in manu ejus, et purgabit aream suam, et paleas comburet igni inexstinguibili. Hoc fiet in die judicii, cum mali separabuntur ab Ecclesia, non tantum merito sed etiam loco, etc. Dicitur judicium, quia, sicut in area grana separantur a paleis, ita in judicio boni a malis, unde dicitur segetes congregandae sunt ad aream, id est populi ad judicium.
 
 
-[0709A] {#pl.210.0709a}
+[709A] {#pl.210.709a}
 Arena, proprie, dicitur malus propter sterilitatem et innumerositatem arenae comparatus, unde in Gen.: Multiplicabo semen tuum sicut stellas coeli et sicut arenam maris, hoc ultimum refertur ad malos qui innumerabiles et steriles sunt. Dicitur prudentia quae signatur in arena et ratione multitudinis et ratione salsuginis, unde in Psalmo: Pluit sicut arenam maris.
 Areola, proprie, dicitur fidelis qui verecundatur de peccatis suis et aliorum, et per eum teritur cibus spiritualis et propinatur. Qui eleganter areolae comparatur, quia sicut areola aromatum optime composita et ordinata aspectum intuentium delectat eisque odorem suum propinat propter multitudinem herbarum aromaticarum, ita illi qui sunt genae speciosae, redolent Deo ex multitudine virtutum et bonorum operum, unde in Cant. amoris: Genae illius sicut areolae aromatum. Dicitur anima Christi, quae disciplina vel disciplinis exculta est et diligenter composita, unde in Cantilena Salomonis: Dilectus meus descendit in hortum suum ad areolam aromatum. Hortus in quem descendit Dei Filius, humana natura est, in quam descendit quando humanando seipsum, exinanivit, quae quasi hortus aromaticis speciebus plena fuit germinibus virtutum referta; descendendo ergo in hortum ad areolam aromatum venit, quando assumendo humanam naturam sibi animam univit.
 
 
-[0709C] {#pl.210.0709c}
+[709C] {#pl.210.709c}
 Arescere notat ariditatem proprie. Notat mortem, unde in Psalmo: Quoniam tanquam fenum velociter arescent, id est morientur. Notat defectum mentis, unde in Evangelio: Arescentibus hominibus prae timore. Notat consoliditatem, unde in Psalmo: Aruit tanquam testa virtus mea, id est per ignem tribulationis consolidata fuit virtus mea, sicut testa consolidatur igne materiali. Notat incinerationem, unde in Psalmo: Mane sicut herba transeat, decidat per mortem, induret per putredinem, arescat per incinerationem.
 
 
-[0709D] {#pl.210.0709d}
+[709D] {#pl.210.709d}
 Argentum, proprie, unde in Actibus apostolorum: Argentum et aurum non est mihi. Dicitur eloquentia, unde in Cant. amantissimum ( sic): Murenulas aureas faciemus tibi vermiculatas argento, id est subtiles sententias in sacra Scriptura, sicut murenula subtilis est; aureas dicit propter sapientiam, argenteas propter eloquentiam. Et alibi: Super millia auri et argenti. Dicuntur divini eloquii scriptores, unde in Job: Non appendetur argentum in commutatione ejus, quo argento saepe eloquia divina designantur. Possunt argenti vocabulo ejusdem scriptores intelligi, quorum vita inter turbas hominum resplenduit luce virtutum. Et nota in Moralibus quod per argentum significatur sacra Scriptura Novi Testamenti, per aes Scriptura. Veteris Testamenti. Argentum sonat et lucet, aes sonat et non lucet, quia praedicatores Novi Testamenti aperte locuti sunt quae etiam monstrare poterant; praedicatores vero Veteris Testamenti, quia per allegoricam umbram de coelesti mysterio obscura protulerunt, quasi sine luce sonitum dederunt. Dicitur opus bonum, unde propheta: Argentum tuum versum est in scoriam, loquitur propheta ad Synagogam. Argentum divitiae temporales dicuntur secundum aliam expositionem: Super millia auri et argenti. Dicitur humanitas Christi, unde: In medio ejus species electri. Electrum est metallum ex auro et argento confectum. Dicitur sacra Scriptura, unde in Psalmo: Argentum igne examinatum.
 
 
-[0710B] {#pl.210.0710b}
+[710B] {#pl.210.710b}
 Aries, proprie, unde in Gen.: Abraham vidit arietem haerentem cornibus inter vepres. Dicitur etiam apostolus vel praelatus qui inimicos ventilat cornibus, utriusque Testamenti auctoritatibus, unde in Psalmo: Afferte Domino, filii Dei, afferte Domino filios arietum. Alibi dicitur praelatus qui immolari debet pro subditis, unde in Parabolis: Tria sunt quae bene gradiuntur: leo fortissimus, gallus succinctus et aries; nec est qui resistat ei. Dicitur etiam homo vel devotio causae prout offert se Deo, unde in Daniele: Suscipe nos tanquam holocausta arietum. Dicitur etiam princeps de gentibus ad fidem conversus, unde Isaias: Omne pecus cedat arietes Nabaioth. Dicitur Christus, unde dicitur in quadam prosa: Aries, leo, vermis; dicitur machina, unde Ezechiel: Fili hominis, sume tibi laterem, et scribe in eo civitatem, et dispone arietes.
 
 
-[0710C] {#pl.210.0710c}
+[710C] {#pl.210.710c}
 Arista, proprie, dicitur reprobus dives, unde Job: Et sicut summitates spicarum conterentur. Cum arista frangitur, granorum candor ostenditur, sic iniquis in supplicia aeterna cadentibus sanctorum justitia quanta veritate candeat, demonstratur. Et est sensus: Summitates spicarum conterentur, id est rigiditas superborum formidine ultimae triturae frangetur, quae nunc electorum vitam despiciens elevatur.
 Arma proprie dicitur, unde Isaac ad Esau: Tolle arma tua, pharetram. Dicitur etiam doctrina, ut in Psalmo: Apprehendite arma, id est doctrinam, et scutum, id est constantiam. Dicitur aperta insultatio vel impugnatio spiritualium inimicorum, unde in Psalmo: Arcum conteret, id est occultas impugnationes, et confringet arma, id est apertas insultationes, et scuta eorum, id est defensiones, comburet igni. Dicuntur nativitates praesentis vitae, unde in Job: Fugiet arma ferrea et irruet in arcum aereum. Nativitates enim praesentis vitae in opere premunt et insequuntur. Dicuntur etiam membra corporis humani, unde propheta: Descenderunt in inferna cum armis suis. Arma quippe peccantium sunt membra corporis, quibus perversa desideria exsequuntur. Dicuntur autem virtutes quae sunt munimenta contra insidias diaboli, secundum aliam expositionem in Psalmo: Apprehende arma et scutum, id est spirituales virtutes; Apostolus: Accipite armaturam Dei, etc. Dicitur etiam auctoritas divinae Scripturae, unde: Mille clypei pendent ex ea, omnis armatura fortium. Dicitur status poenitentium in contritione, in confessione et in satisfactione, unde: Cinis et cilicium sunt arma poenitentium, unde patet in Theol. Dicuntur etiam vitia vel suggestiones quibus nos impugnat diabolus, unde Job dixit esse Behemoth et Leviathan arma, id est suggestiones diaboli.
 
 
-[0711A] {#pl.210.0711a}
+[711A] {#pl.210.711a}
 Aroma proprie confectio ex aromaticis confecta speciebus, et dicitur quasi aeroma vel agrimonia, unde legitur in Gen. quod Ismaelitae venerunt de Galaad portantes in camelis aromata. Dicitur aliquid delectabile, unde in Cantilena Christi: Odor unguentorum tuorum super omnia aromata. Dicitur virtus, unde in Cant.: Surge, aquilo, id est recede, diabole; veni auster, id est sancte Spiritus, et perfla hortum meum, id est Ecclesiam; et fluent aromata illius, id est dona sancti Spiritus in Ecclesia. Dicuntur etiam sancti alios incitantes ad bona opera, unde in Cant. amoris: Ibo ad areolas aromatum sanctorum. Dicuntur orationes sanctorum, unde in Apoc.: Ascendit fumus aromatum in conspectu Domini, id est orationes sanctorum. Dicitur etiam poenitentia, unde in Cant.: Quae est quae ascendit per desertum sicut virgula fumi ex aromatibus myrrhae et thuris. Per myrrham, quae est species amara, intelligitur amaritudo contritionis, confessionis, satisfactionis.
 
 
-[0711B] {#pl.210.0711b}
+[711B] {#pl.210.711b}
 Artifex, proprie, dicitur Deus Pater, unde in Epithalamio Salomonis: Quae fabricata sunt in manu artificis, id est Dei omnipotentis, cujus largitate omnis virtus confertur homini, vel manu artificis, id est Filii Dei. Ipse est enim manus Dei Patris qui, sicut artifex, operatur per manum, id est Deus Pater per Filium. Dicitur praedicator, unde in libro Sapientiae: In manu artificum opera laudabuntur.
 
 
-[0711C] {#pl.210.0711c}
+[711C] {#pl.210.711c}
 Arundo, proprie, dicitur sacra Scriptura, unde in Psalmo: Increpa feras arundinis, id est haereticos, qui sunt quasi ferae in Scripturis. Dicitur homo instabilis, unde in Evang.: Quid existis in desertum videre? arundinem vento agitatam. Qui eleganter arundo dicitur, quia sicut arundo ad venti flatum agitatur, sic instabilis ad quemlibet flatum fortunae concurrit. Dicitur Judaeus, unde in Matthaeo: Arundinem quassatam non confringet, et mox Judaeus non damnabitur. Dicitur ordinatio Ecclesiae, unde in Ezechiele: Et qui loquebatur mecum, habebat mensuram arundinem auream, ut metiretur civitatem. Arundo ista aurea nihil aliud est quam dispositio divina, qua ordinavit civitatem, id est Ecclesiam. Dicitur peccatum, unde sic potest exponi: Arundinem quassatam non confringet, id est peccatori poenitentiam non negabit.
 
 
-[0711D] {#pl.210.0711d}
+[711D] {#pl.210.711d}
 Arvina proprie pinguedo interiorum animalis. Dicitur etiam superbia, unde: Operuit faciem ejus crassitudo, et de latere ejus arvina dependet.
 Ascendere proprie, unde in Psalmo: Ascendisti in altum. Dicitur excedere, unde in Psalmo: Ascendit super cherubim, super plenitudinem scientiae. Notat gradus virtutum, unde: Ascendamus de virtute in virtutem, donec videbimus Deum deorum in Sion, etc. Notat etiam excessum superbiae, unde in Isaia: Ascendam ad aquilonem, et similis ero Altissimo. Notat aequalitatem Patris ad Filium, unde in Evangelio: Noli me tangere, nondum enim ascendi ad Patrem meum, id est noli me tangere tactu corporis, quae non tangis me tactu mentis, quasi diceret: Nondum me cognoscis esse aequalem Patri. Notat excellentiam virtutum, unde in Isaia: Ascende in montem qui evangelizas Sion. Notat praesentiam subtrahere, unde in Psalmo: Ascendit Deus, id est praesentiam suam subtraxit vel non apparuit. Notat crescere, unde in Evangelio: Quid ascendunt cogitationes in cordibus vestris. Notat excellentiam honoris, unde: Amice, ascende superius.
 
 
-[0712B] {#pl.210.0712b}
+[712B] {#pl.210.712b}
 Asinus proprie dicitur animal, unde in Gen.: Abraham stravit asinum suum. Dicitur homo fatuus, unde: Non arabis in bove et asino, id est non mittes sapientem ad praedicandum cum fatuo. Dicitur etiam homo luxuriosus et petulans, unde in Ezechiele: Quorum carnes sunt quasi asinorum. Dicitur etiam populus gentilis, unde in Isaia: Cognovit bos possessorem suum, et asinus praesepe domini sui. Bos dicitur Judaeus sub jugo legis constitutus; asinus gentilis populus quem quilibet seductor tanquam brutum, vel quo voluit errore substravit; hic Deum, quem colebat, repulit, ille quem non habebat, accepit. Ille est asinus qui necessitates aliorum sustentat, unde de haereticis dicitur in Job: Abegerunt asinum pupillorum; asinus qui onera portat, est ille qui de rebus quas hic possidet quaerenti coelestia terrenaque spernenti hujus vitae adjutorium praebet, quem haereticus abigit dum a gremio sanctae Ecclesiae avertit. Dicitur generaliter populus Christianus, unde propheta: Laetare, Jerusalem, ecce rex tuus venit sedens super asinum.
 
 
-[0712C] {#pl.210.0712c}
+[712C] {#pl.210.712c}
 Aspis, proprie, dicitur diabolus, unde Isaias: Delectabitur infans ab ubere super foramen aspidis et in caverna reguli. Quid per infantem nisi Christum; quid per foramen aspidis nisi astutiam diaboli; quid per cavernam reguli nisi corda iniquorum intelligimus? Dicitur ille qui verbum Dei dedignatur audire, unde in Psalmo: Furor illis secundum similitudinem serpentis sicut aspidis. Dicitur latens et blanda suggestio, vel fortes et subitae immundorum spirituum tentationes, unde in Job de hypocrita dicitur: Caput aspidum suget, et occidet eum lingua viperae. Aspis parvus est serpens, et vipera prolixioris est corporis, per aspidem ergo latens suggestio designatur.
 
 
-[0712D] {#pl.210.0712d}
+[712D] {#pl.210.712d}
 Assumere proprie de inferiori statu ad altiorem statum promovere, unde in Psalmo: De post fetantes assumpsit me. Et alibi: Assumpta est Maria in coelum. Dicitur convertere de infidelitate ad fidem, unde in Psalmo: Assumpsit me de aquis multis. Dicitur etiam de se sumere uniendo humanam naturam divinae, unde in Psalmo: Beatus quem elegisti et assumpsisti. Signat a tribulatione liberare, unde in Psalmo: De tribulatione liberavit me et assumpsit me.
 
 
-[0713A] {#pl.210.0713a}
+[713A] {#pl.210.713a}
 Astare proprie, ut ille astat illi. Notat obsequium praestare, unde in Psalmo: Astitit regina a dextris tuis, etc., id est Ecclesia Christo. Notat moram vel perseverantiam in malo, unde in Psalmo: Astiterunt reges terrae, id est perseveraverunt in malo. Notat erectionem mentis ad Deum, unde in Psalmo: Mane astabo tibi, id est dirigam mentem meam ad Deum. Notat diligentiam vel deliberationem in malo, unde in Psalmo: Astitit omni viae non bonae.
 At. Ista conjunctio quandoque ponitur copulative, unde in Luca: At ille dixit: Quinimo beati, etc. Quandoque adversitatem signat, unde in Evangelio: Amice, quomodo huc intrasti, etc., at ille obmutuit; quasi diceret: Non respondit ei verbum, sed obmutuit et tacuit, etc.
 
 
-[0713B] {#pl.210.0713b}
+[713B] {#pl.210.713b}
 Atrium proprie larga platea circa palatium, unde in Evangelio de Joanne dicitur quod Joannes introivit cum Jesu in atrium principis sacerdotum; unde et spatium illud amplum quod erat circa tabernaculum, vel templum, dicebatur atrium; et in Exodo dicitur: Facies et atrium tabernaculi. Dicitur initium bonae conversationis, unde in Psalmo: Introite portas ejus in confessione, atria ejus, etc. Dicitur cor humanum charitate dilatatum, unde in Psalmo: Adorate Dominum in atrio sancto ejus, id est in dilatato corde et sanctificato. Dicitur vita aeterna, unde in Psalmo: Melior est dies una in atriis tuis super millia: Et idem: Concupiscit et deficit anima in atria Domini. Dicitur praesens Ecclesia, unde et in Psalmo: Stantes erant pedes nostri in atriis tuis, Jerusalem. Dicitur sensus divinitatis, unde in Psalmo: Beatus quem elegisti et assumpsisti, inhabitabit in atriis tuis.
 
 
-[0713C] {#pl.210.0713c}
+[713C] {#pl.210.713c}
 Audire proprie, unde in libro Regum: Audivi vocem tuam. Dicitur intelligere, unde in Joanne: Durus est hic sermo; quis potest eum audire? Et alibi: Domine, audivi auditionem tuam; et in Psalmo: Audi, filia, et vide; ibidem: Audiam quid loquatur in me Dominus Deus; et in Evangelio: Omnia quae audivi a Patre meo. Notat exaudire, unde Reg.: Audi preces servorum tuorum id est exaudi. Signat judicare, unde in Psalmo: Qui fecit oculum non videt, qui plantavit aurem non audiet? id est judicabit, etc.
 
 
-[0713D] {#pl.210.0713d}
+[713D] {#pl.210.713d}
 Auditus proprie auris, unde Apostolus ad Cor.: Si totum corpus oculus, ubi auditus, id est auris. Dicitur divina inspiratio vel praeceptum divinum, unde Habacuc: Domine, auditum audivi, vel: Domine, audivi praeceptum tuum divinum, id est intellexi. Dicitur etiam intellectus, unde in Psalmo: Auditui meo dabis gaudium, id est intellectui meo. Dicitur obedientia, unde in Psalmo: Populus quem non cognovi, servivit mihi in auditu auris.
 Aula, proprie, dicitur virtus beatae Virginis, unde in quadam oratione legitur: Deus, qui virginalem aulam. Dicitur Ecclesia, unde in Psalmo: Adorate Dominum in aula; et in oratione legitur: Defendet omnes habitantes in hac aula Dei. Dicitur vitae aeterna, unde in quadam prosa: In poli aula laeti jubilemus. Alleluia.
 
 
-[0714A] {#pl.210.0714a}
+[714A] {#pl.210.714a}
 Aura, proprie, dicitur sententia judiciaria levis, unde in Gen.: Dum deambularet Dominus in paradiso ad auram post meridiem, ut, scilicet leviter judicaret Adam. Dicitur Spiritus sancti Scriptura quae mulcet non terret, unde in Job: Vocem quasi aurae levis audivi. Dicitur adulatio, unde in Isaia: Dies nostros aufert ventus hostium, tollet aura. Eleganter adulatio aura dicitur; quia, sicut aura separat grana a paleis, sic adulatio separat a gravibus leves, a firmis instabiles.
 Aurichalcum dicitur proprie, quod multis meditationibus ad aurum producitur, et signat sanctos qui in tribulatione purgantur; in Apoc.: Pedes ejus similes aurichalco. Aurichalcus etiam dicitur finalis hypocrita, qui erit tempore Antichristi, qui finget se justum et non erit; secundum quam acceptionem praedicta auctoritas sic exponi potest.
 
 
-[0714B] {#pl.210.0714b}
+[714B] {#pl.210.714b}
 Auris, proprie, unde in Exodo: Si volueris servum manere in servitute, applicabit eum sacerdos ad ostium templi, et perforabit aurem ejus subula; et alibi Dominus ad Moysen, cum mitteret eum ad Pharaonem: Qui fecit aurem non audiet? Dicitur spiritualis intelligentia, unde in Evangelio: Qui habet aures audiendi audiat, id est intelligat. Dicitur obedientia, unde Psalmista: Populus quem non cognovi, in auditu auris obedivit mihi. Dicitur exaudiendi clementia, unde in Psalmo: Auribus percipe vocem orationis meae. Dicitur similitudo aurium, unde in Psalmo: Aures habent et non audient. Dicitur quaedam obstinatio, sive hominis negligentia, unde in Psalmo: Furor illis secundum similitudinem serpentis obturantis aures suas, etc. Dicitur praesentia divinae clementiae, unde in Psalmo: Verba mea auribus percipe, Domine, etc.
 
 
-[0714C] {#pl.210.0714c}
+[714C] {#pl.210.714c}
 Aurora, proprie, unde in Gen.: Vir luctabatur cum Jacob, id est angelus in specie viri; et hic dicitur aurora ante ortum solis. Aurora temporis, quando est ortus solis, unde in Gen.: Dixit angelus ad Jacob: Dimitte me, jam enim aurora ascendit. Aurora corporis, anima fidelis, unde in Job: Ostendisti aurorae locum suum, id est fideli animae coelestem patriam. Aurora animi, initium gratiae, unde in Psalmo: Tu fabricatus es auroram et solem, id est initium et perfectionem. Aurora coeli, Ecclesia, unde in Sir hasirim: Quae est ista quae ascendit sicut aurora consurgens. Dicitur Christus, unde in hymno: Aurora totus prodeat; quia, sicut sol materialis mundum illuminat, ita spiritualis sol, scilicet Christus, sanctam Ecclesiam.
 
 
-[0714D] {#pl.210.0714d}
+[714D] {#pl.210.714d}
 Aurum dicitur contemplatio, unde in Apostolo: Alii sunt qui aedificant aurum, alii argentum, alii lapides pretiosos, id est contemplantur. Dicitur aurum etiam fides, unde in Job: Ab aquilone aurum veniet, id est fides a gentilitate. Dicitur etiam ingenium, unde in Job: Si putavi aurum robur meum, id est fortitudinem meam constitui praeclari intellectus ingenium. Dicitur etiam sensus bene operantis, unde Salomon: Sicut probatur argentum in conflatorio et in fornace aurum, ita probatur homo ore laudantis. Argentum quippe vel aurum igne probatur, sic nimirum est sensus bene operantis. Nam qualis sit in eo quod laudatur, ostenditur. Dicitur splendor supernae civitatis, unde in Apoc. dicitur ipsa civitas constare ex auro mundo simili vitro mundo. Dicitur nitor gloriae temporalis, unde in Apoc. de calice aureo Babylonis legitur. Temporalis enim gloria ideo calix aureus dicitur, quia dum pulchra esse temporalia ostendat, stultus mentes in sui concupiscentia deebriat. Dicitur claritas innocentiae, unde in Thren.: Quomodo obscuratum est aurum, id est claritas innocentiae versa est in nigredinem culpae. Dicitur sapientia, unde in Isaia: Reges de Saba venient, aurum, etc., id est spiritualiter se regentes aurum optimum in Ecclesia Dei offerunt. Aurum dicuntur sancti, qui alio praecellunt, unde in Canticis: Caput tuum aurum optimum. Divinitas etiam dicitur aurum, secundum aliam expositionem in eadem auctoritate, scilicet: Caput tuum aurum optimum. Dicitur Deus, ut in praedicto exemplo, secundum aliam expositionem. Et in Ezechiele: Et in medio ignis quasi electri. Ibi electrum dicitur Christus, quia, sicut in electro aurum unitur argento, sic in Christo est divina natura humanae unita, et per aurum divinitas, per argentum intelligatur humanitas. Dicitur angelica natura, unde in Job: Non dabit aurum obryzum pro ea; per aurum obryzum angelica natura intelligitur, quae fulget claritate justitiae, sicut aurum obryzum, quia nullum unquam habuit contagium culpae. Sancti qui sunt in patria dicuntur aurum, unde in Job: Non adaequabitur ei aurum vel vitrum; per quod intelligimus sanctos qui sunt in patria, quorum corda claritate fulgent et puritate translucent. Dicitur charitas quae caeteris virtutibus praeeminet, unde Psalmista: Dabitur ei de auro Arabiae. Dicuntur etiam terrenae divitiae aurum, unde in Psalmo: Desiderabilia super aurum, etc., id est super omnes divitias. Dicitur claritas virtutis, unde in Job: Glebae illius aurum, quia collectio singulorum ordinum in Judaea tanto majore virtute claruit, quanto se in Deum et proximum unanimitate constrinxit. Etiam ille qui tribulationem patitur dicitur aurum, unde in libro Sapientiae: Tanquam aurum in fornace probavit eos.
 
 
-[0715D] {#pl.210.0715d}
+[715D] {#pl.210.715d}
 Auster proprie ventus calidissimus. Dicitur australis regio, unde in Evangelio: Regina Saba venit ab austro. Dicitur charitas, unde Habacuc: Dominus ab austro veniet, id est a furore charitatis. Dicitur Filius, unde in Psalmo: Converte, Domine, captivitatem nostram sicut torrens in austro. Dicitur Spiritus sanctus, unde in Canticis: Surge, aquilo, et veni, auster, id est veni, sancte Spiritus, reple mentes hominum. Dicitur Ecclesia, unde in Job Interiora austri vocantur spirituales qui latent in Ecclesia. Dicitur Judaea. Isaias de gentium conversione ait: Dicam aquiloni: Da, et austro: Noli prohibere, id est dicam gentilitati: Offer munus Deo, et austro, id est Judaeae, quae a vero sole fervorem fidei prima suscepit; noli prohibere, id est repellendo damnare vitam gentilium, quod faciebant qui erant idololatrae. Dicitur vita remissa, unde in Job: Considerate semitas Thema, itinera Saba, et exspectate paulisper. Thema auster, Saba rete interpretatur. Per austrum, qui tepore suo afflata dissolvit, fluxa vivendi remissio; per rete actionis obligatio intelligitur; dissolutis gressibus in rete ambulant qui, dum mundum perfecte non deserunt, mundanis actionibus se obligant.
 
 
-[0716A] {#pl.210.0716a}
+[716A] {#pl.210.716a}
 Aut conjunctio quandoque ponitur conjunctive, unde in Evangelio: Aut facite arborem bonam et fructum ejus bonum, aut facite arborem malam et fructum ejus matum; quandoque ponitur expositive, unde in Psalmo: Nunquid obliviscetur misereri Deus, aut continebit? quandoque similitudinarie, unde Moyses ad Dominum: Aut dimitte eis hanc noxam, aut dele me de libro vitae, id est sicut verum est me non esse delendum de libro vitae, ita verum est quod dimittes eis hanc noxam, cum non per se sed per alium peccaverunt.
 
 
-[0716B] {#pl.210.0716b}
+[716B] {#pl.210.716b}
 Autem ponitur copulative, unde in Evangelio: Dixit autem Maria ad angelum, quia ibi copulat Mariam; quandoque adversitive, unde in Evangelio: Cui autem similem aestimabo generationem istam? quandoque affirmative, unde Apostolus: Nolo autem vos ignorare, fratres, id est affirmo quod non ignoretis.
 
 
-[0716C] {#pl.210.0716c}
+[716C] {#pl.210.716c}
 Avis, proprie, dicitur Christus, unde de Judaico populo dicitur in Job: Semitam ignoravit avis, id est Christi; quia corpus quod assumpsit, ascendendo in aethera levavit, et humilitas ejus vias quibus nos ad alta levat, considerare noluit; vel Christus dicitur avis propter pennas virtutum.
 Dicitur etiam diabolus, unde in Job: Nunquid illudes ei quasi avi. Diabolus dicitur avis, quia suae naturae subtilitate superbe se extollit, dum per superbiam angelum lucis se simulat. Et quasi avi illusit Deus, dum in passione ei escam quam morderet ostendit, sed laqueum divinitatis quo caperetur abscondit. Et in Evangelio: Aves coeli, id est diaboli, comederunt illud. Dicitur mens humana, unde in Job: Homo nascitur ad laborem et avis ad volandum; quia, in eo quod caro flagellis afficitur, mens appetendo altiora sublevatur. Dicitur etiam superbia, unde in Jeremia: Vae qui in avibus coeli ludunt, quia superbus elevat se super se.
 
 
-[0716D] {#pl.210.0716d}
+[716D] {#pl.210.716d}
 Axella, proprie, dicitur opus bonum, unde in Levitico dicitur quod os turturis retorquendum est ad axellas, id est praedicator debet habere illa in opere quae proponit in praedicatione. Dicitur etiam privatio boni operis, unde in Parabolis: Piger ponit manum sub axella, id est se a bono opere privat, etc.
 Azyma dicitur proprie panis sine fermento, ab a quod est sine et zyma quod est fermentum; unde dicitur in Marco: Erant autem dies azymorum, id est dies quibus non licebat uti fermento; in hoc loco est neutrius generis, haec azyma, horum azymorum; azyma significat panem azymum, id est panem sine fermento. Dicitur etiam festum paschale, unde in Evangelio: Erat azyma post biduum, et est feminini generis et declinatur haec azyma, hujus azymae. Quandoque est adjectivum: azymus, a, um, ut in Veteri Testamento: Comederunt azymos panes. Dicitur etiam sanctus, unde Apostolus: Expurgate vetus fermentum, etc., sicut estis azymi, id est sancti et a vitiis purgati, et tunc est masculini generis: hi azymi, horum azymorum. Quandoque etiam significat opus bonum, unde Apostolus: Non in fermento veteri, etc., sed in azymis sinceritatis et veritatis, etc.
 
 ### B
 
 
-[0718A] {#pl.210.0718a}
+[718A] {#pl.210.718a}
 B
 
 
-[0717] {#pl.210.0717}
+[717] {#pl.210.717}
 Babylon, proprie; dicitur etiam mundus, in quo multiplex confusio, unde in Psalmo: Super flumina Babylonis. Dicitur etiam peccator, unde in Psalmo: Memor ero Raab et Babylonis. Dicitur etiam idololatria vel haeresis, unde in Apoc.: Cecidit Babylon illa magna, quae a vino, etc. Dicitur terrena delectatio, unde in Apoc.: De aureo calice Babylonis.
 
 
-[0717B] {#pl.210.0717b}
+[717B] {#pl.210.717b}
 Baculus proprie, unde Jacob in Genesi: In baculo meo transivi Jordanem hunc. Dicitur etiam pastorale regnum quod consistit in sustentatione et correctione, unde in Psalmo: Virga tua et baculus tuus, etc., id est correctio et sustentatio; vel per baculum major, per virgam minor correctio intelligitur. Dicitur consolatio vel sustentatio, unde in Tob.: Mater Tobiae ait: Fili mi, nunquam fuisset pecunia illa, pro qua misimus te peregrinari, baculum senectutis nostrae, id est consolationem; et alibi dicit propheta Aegyptiis: Auferam a vobis baculum panis, id est sustentationem. Dicitur terrena potestas, unde in Isaia: Vae vobis qui innitimini baculo arundineo Aegypti, id est terrenae potestati. Dicitur diabolus, unde in propheta: Conteret Dominus baculum impiorum, id est diabolum.
 
 
-[0717C] {#pl.210.0717c}
+[717C] {#pl.210.717c}
 Baptismus proprie sola exterior ablutio corporis sine interiori ablutione mentis; unde Dominus volens concludere Judaeis et Pharisaeis de baptismo Joannis ait: Baptismus Joannis e coelo est an ex hominibus? Quandoque est ablutio mentis cum exteriori ablutione corporis, unde in Evangelio: Ite, docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus sancti, etc.; et alibi: Erat Joannes in deserto, praedicans baptismum poenitentiae. Dicitur effusio sanguinis sive martyrium, unde Christus ait in Evangelio: Baptismo habeo baptizari, et coarctor donec perficiam illud. Dicitur sola interior mentis contritio, quae sufficit quando aliquis, in extremo articulo mortis positus, habet voluntatem se baptizandi, sed morte praevenitur, unde Apostolus: Patres nostri baptizati sunt in nube et mari in deserto. Notandum quod triplex est baptismus: baptismus fluminis, qui fit in aqua; baptismus flaminis, qui fit in poenitentia ex sancti Spiritus gratia; baptismus sanguinis, qui fit in martyrii lucta.
 
 
-[0717D] {#pl.210.0717d}
+[717D] {#pl.210.717d}
 Barba, proprie, dicitur fortitudo, unde: Auferam ab Ephraim barbam, id est a filiis Israel fortitudinem, etc. Dicitur major praelatus, unde in Psalmo: Sicut unguentum in capite, quod descendit in barbam Aaron, id est unguentum divinae gratiae, quod descendit a Patre in caput, id est in Christum; et a capite in barbam, id est in populos, qui dicuntur Dei barba, id est fortitudo, quia in barba fortitudo notatur hominis et plena aetas; a barba in vestimenta, id est in apostolorum successores, et in alios praelatos; a vestimentis in oram vestimenti, id est in finales fideles, hoc est Christianos.
 
 
-[0718B] {#pl.210.0718b}
+[718B] {#pl.210.718b}
 Barbarus dicitur quilibet homo praeter Graecum et Latinum. Dicitur alienus a fide, et ponitur pro populo infideli, unde Psalmista: In exitu Israel de Aegypto, etc; de populo barbaro, id est de populo infideli. Dicitur aliquis non subjectus Romano imperio, unde dicitur in persona Ecclesiae: Oremus pro imperatore nostro, ut Deus et Dominus noster sibi subjiciat omnes barbaras nationes. Dicitur etiam aliquis non intelligens, unde Paulus: Ille erit mihi barbarus. Dicitur etiam populus bestialis vel rudis, unde Paulus: Barbarus an Scytha.
 
 
-[0718C] {#pl.210.0718c}
+[718C] {#pl.210.718c}
 Basiliscus, proprie, unde Lucanus: . . . . Regnat basiliscus arena. Et derivatur basiliscus a Graeco basileos, quod interpretatur rex in Latino, id est quasi rex serpentum dicitur, quia omnes superat veneno, et sui natura est quod solo visu vel flatu interficit hominem; unde in Physiologo, quod aves supervolantes suo flatu interficit. Dicitur etiam diabolus, unde in Psalmo: Super aspidem et basiliscum ambulabis.
 Basis, proprie, dicitur doctor Ecclesiae, unde in Job: Super quem bases illius solidatae sunt; in basibus columnae, in columnis tota fabrica erigitur; sic doctores, dum recte praedicant, omne pondus Ecclesiae sustentant. Dicitur etiam propheta, quia, dum proprie primo de Christi incarnatione locuti sunt, quasi quasdam bases nostrae fidei se posuerunt, unde ad hanc expositionem potest referri praemissa auctoritas. Dicitur etiam intentio animae, quia bonae intentioni innititur virtus, quasi columna basi, unde Job: Super quem bases illius solidatae sunt? id est nisi super me, dicit Dominus, cui, dum justa anima intendit, super eum bonam intentionem quasi basem construit.
 
 
-[0718D] {#pl.210.0718d}
+[718D] {#pl.210.718d}
 Beatus notat beatitudinem patriae, unde in Psalmo: Beati qui habitant in domo tua. Notat beatitudinem viae, unde iterum in Psalmo: Beati immaculati in via. Notat beatitudinem conscientiae, unde in Psalmo: Beati quorum remissae sunt iniquitates. Notat beatitudinem innocentiae, unde in Eccli.: Beatus vir qui inventus sine macula. Notat beatitudinem experientiae, unde ibidem: Beatus vir qui in sapientia sua morabitur.
 
 
-[0719A] {#pl.210.0719a}
+[719A] {#pl.210.719a}
 Bellum proprie, unde in lib. Reg. David de Saul et Jonatha: Quomodo ceciderunt fortes in bello? Dicitur controversia Christi et diaboli, unde Psalmista: Benedictus Dominus Deus meus, etc., et digitos meos ad bellum; dicitur Dominus quoad creationem, Deus meus quoad sanctificationem. Dicitur controversia bonorum angelorum et malorum, unde in Apoc.: Factum est silentium in coelo, dum draco committeret bellum. Dicitur controversia carnis et spiritus, unde in Psalmo: Aufers bella usque ad fines terrae. Et notandum quod, sicut in auctoribus est multiplex bellum, ita et in theologia secundum diversos diversorum afflictus. Exterum, quod fit inter Jerusalem et Babyloniam; intestinum, quod fit inter proximum et proximum, quod dicitur civile; et plus quam civile, quod fit inter corpus et animam.
 
 
-[0719B] {#pl.210.0719b}
+[719B] {#pl.210.719b}
 Benedicere, bona optare, unde Isaac in Genesi: Benedixit filiis suis Jacob et Esau, id est bona optavit, dicens de rore coeli et de pinguedine terrae etc. Signat vera dicere, unde idem Jacob benedixit filiis suis, id est vera eis dixit. Non enim bona omnibus optavit, quod patet per hoc quod dixit in Genesi: Simeon et Levi, in consilium vestrum non veniat anima mea. Signat bona dare, unde legitur in lib. Reg. quod David benedictionem petiit a Nabal. Signat multiplicare, unde in Genesi: Benedixit Deus Adae et Evae, et dixit: Crescite et multiplicamini; et sacerdos dicit: Benedic, Domine, dona, id est multiplica. Signat laudare, unde dicitur Dan.: Benedicamus Patrem et Filium cum sancto Spiritu. Signat gratias agere, cum dicitur Benedicamus Domino, id est gratias agamus Domino. Signat materiam laudis divinae praebere, unde in hymno puerorum: Benedicite omnia opera Domini Domino, et in eodem: Benedicite, sol et luna, Domino, id est materiam laudis divinae praebete, etc. Signat [diem] solemnem et celebrem instituere, unde in Genesi: Benedixit Deus diei septimo, id est solemnem et celebrem instituit eum. Signat consecrare, unde sacerdos: Benedic, Domine, panem in altari, id est consecra. Signat maledicere, unde in Job: Dixit uxor Job ad eum: Benedic Deo et morere, id est maledic, id est cito libereris a praesenti angustia. Item III Reg. XXI: Benedixit Naboth Deum et regem, id est maledixit.
 
 
-[0719D] {#pl.210.0719d}
+[719D] {#pl.210.719d}
 Berillus lucet quasi aqua sole percussa; calefacit manum tenentis, et significat eos qui frigidi sunt, sed percussi gratia veri solis, lucent bonis operibus et calefaciunt eos cum quibus conversantur exemplo bonae vitae. De hoc habetur in Apoc.
 Bestia proprie, unde in Genesi: Creavit Deus bestias et reptilia terrae. Et dicitur bestia quasi vastia a vasto, vastas. Dicitur diabolus, unde in Psalmo: Ne tradas bestiis animas confitentes tibi; et alibi Dominus ad Job: Omnes bestiae agri ludent ibi; per bestias immundi spiritus, per agrum praesens saeculum designatur. Bestiae ergo agri in herbis ludunt, cum reprobi spiritus humana corda ad illicitas cogitationes pertrahunt, modo per terrorem, modo per transitoria gaudia decipiunt. Dicitur bestialis homo fatuus, unde Apostolus in secunda Epistola ad Corinthios: Si pugnavi ad bestias Ephesi, id est contra bestiales homines Ephesi, etc. Dicitur etiam Antichristus, unde in Apoc.: Vidi bestiam decem cornua habentem. Dicitur Romanum imperium, secundum aliam expositionem, quod divisum est in decem regna; dicitur etiam haeresis vel conventus haereticorum, unde in Apoc.: Bestia egrediebatur de abysso quae universa devoravit. Dicitur bestialis motus, unde in Job quod justo non nocebunt bestiae, id est motus bestiales.
 
 
-[0720A] {#pl.210.0720a}
+[720A] {#pl.210.720a}
 Bibere, proprie, dicitur Ecclesiae uniri, quia sicut ut vinum constat ex multis guttis, ita Ecclesia ex multis fidelibus; unde in Evangelio: Nisi manducaveritis carnem Filii hominis et biberitis ejus sanguinem, etc., id est nisi fueritis de unione ecclesiastica, non habebitis vitam aeternam. Dicitur etiam spiritualiter incorporari, unde in Evangelio: Non bibam amodo de hoc genimine vitis, id est non incorporabo mihi Judaeos, vel aliquem Judaeorum, donec bibam illud, id est incorporem me vobiscum, et hoc novum, id est innovatos, incorporem, inquam, in regno Patris mei, id est in statu immortalitatis. Dicitur spiritualiter reficere, unde in Joanne: Qui biberit ex aqua hac non sitiet in aeternum. Signat passionem suscipere, unde in Evangelio: Potestis bibere calicem quem ego bibiturus sum, calicem quidem meum bibetis, id est passionem suscipietis. Signat instrui, unde in Joanne: Si quis sitit, veniat ad me et bibat, id est si quis doctrinam desiderat, veniat et instruatur.
 
 
-[0720C] {#pl.210.0720c}
+[720C] {#pl.210.720c}
 Biblus juncus qui crescit in Nilo, unde quidam: Pluraque Niliacis tradam mendacia biblis. Dicitur liber, cujus materia est biblus, unde Bibliotheca est repositio biblorum in hoc libro, etc.
 Bilibris dicitur pondus duarum librarum, de quo in Apoc. legitur. Praedicatores utriusque Testamenti dicuntur bilibres, qui moluntur tribulatione vitae praesentis et excoquuntur igne passionis; in Apoc. ergo una bilibris ex duobus sextariis intelligitur Ecclesia ex duobus populis; sub duali ergo numero comprehenditur propter duo Testamenta vel propter geminum dilectionis praeceptum. Bilibris itaque tritici denario valet, quia omnes sancti pretioso sanguine sunt redempti; unde Bilibris tritici denario uno dicitur meritum quod consistit in bona cogitatione et bono opere; secundum aliam expositionem potest exponi haec auctoritas: Bilibris tritici denario uno, id est meritum quod consistit in bono opere adimplendo praecepta Novi Testamenti, quod per frumentum significatur, acquirit nobis aeternae beatitudinis denarium.
 
 
-[0720D] {#pl.210.0720d}
+[720D] {#pl.210.720d}
 Bilis dicitur receptaculum fellis. Dicitur etiam ira, sicut dicitur: Iste non potest continere bilem, id est iram, etc.
 Bini, proprie, unde in Evang.: Misit eos binos et binos ante faciem suam; hic enim hoc separative ponitur. Dicuntur duo, unde in Evangelio: Erant ibi lapideae hydriae sex positae, capientes singulae metretas binas vel ternas, id est duas vel tres, etc.
 
 
-[0721A] {#pl.210.0721a}
+[721A] {#pl.210.721a}
 Biothanatus vel biothematus, simplex nomen quod est expositivum ex bis et ota, otae, quod est auris, quia habet divisas otas, id est aures; et in simplici quod intrat per unam et exit per aliam; unde et idiota dicitur qui habet divisas aures ab iduor, iduaris quod est divido, dividis, et ota, otae quod est auris, vel biota, biotae idem est quod ovis, unde dicitur biothanatus, id est fatuus, unde legitur in passione sanctorum Gervasii et Protasii: Vis tu biothanatus fieri, id est fatuus, sicut frater tuus? Dicitur damnatus in corpore et anima; secundum hoc componitur hoc nomen ex bis et thanatos, quod est mors, quasi bis mortuus in corpore, scilicet anima; unde legitur quod Aegeas sepultus fuit inter biothanatos, id est inter damnatos corpore et anima, et de hoc in legenda sancti Andreae.
 
 
-[0721B] {#pl.210.0721b}
+[721B] {#pl.210.721b}
 Bonus quandoque ponitur essentialiter et substantive cum dicitur de Deo, unde in Evangelio: Quid me vocatis bonum? Nemo bonus nisi solus Deus, quia ipse bonitas est. Quandoque ponitur negative, unde: Bonum erat ei, id est minus malum, quod non puniretur, nisi pro originali; quandoque denominative, vel notat initium boni principii, unde in Genesi: Vidit Deus cuncta quae fecerat, et erant valde bona, id est a valde bono facta. Quandoque notat actum justitiae, unde: Iste est bonus, id est justus. Quandoque notat usum rei, unde: Hoc est bonum, id est utile; vel opera sunt bona, id est utilia. Quandoque notat delectabile, unde in Psalmo: Ecce quam bonum et jucundum! Quandoque notat occasionem, ut cum dicitur malum esse bonum, id est occasio boni; unde Augustinus: Qui summe bonus est nunquam malos esse sineret, nisi ex malis bona eliceret.
 
 
-[0721C] {#pl.210.0721c}
+[721C] {#pl.210.721c}
 Bos dicitur praedicator, quia sicut bos, vomere mediante, proscindit terram et germinare facit eam, ita praedicator vomere praedicationis suae proscindit terram, ut fructificet eam virtutibus; unde in Apostolo: Non alligabis os bovis triturantis, id est non prohibebis praedicatorem vivere ex Evangelio, id est praedicatione, sed ei providebis, nam idem dicit Apostolus: Si spiritualia vobis seminemus, non est magnum si a vobis carnalia metamus. Dicitur diabolus, unde in Job: Fenum sicut bos comedit; fenum ergo sicut bos comedere appetit, quia dente suggestionis conterere mundam vitam quaerit.
 
 
-[0721D] {#pl.210.0721d}
+[721D] {#pl.210.721d}
 Dicitur Judaicus populus, unde in Isaia: Bos cognovit possessorem suum, id est Judaeus, et asinus praesepe domini sui. Dicitur Christus, quia sicut bos in Veteri Testamento immolabatur, ita in Novo Testamento Christus immolatus fuit pro peccatis nostris. Dicitur luxuriosus, unde [Salomon] loquens de luxuriosa et petulante muliere, ait: Sequitur eam quasi bos ductus ad victimam. Dicitur virtuosus vel justus, unde in Psalmo: Omnia subjecisti sub pedibus ejus, oves et boves; per oves innocentes, per boves virtuosos intelligere debemus. Dicitur etiam bonis operibus fecundatus ibidem.
 
 
-[0722A] {#pl.210.0722a}
+[722A] {#pl.210.722a}
 Botrus proprie dicitur gemmula illa quae in vere apparet in vite, unde in Cantico Moysi: Uva eorum uva fellis et botrus amarissimus. Dicitur gentilis populus, unde in sequentia magistri Adami 6 : Botrus Cypri refrigescit, Dilatatur et excrescit. Synagogae flos marcescit, Et floret Ecclesia. Dicitur Christus in Canticis: Botrus Cypri dilectus meus mihi, id est comparabilis botro propter multiplices rationes sed causas. Dicitur uva, unde in Numeris dicitur de exploratoribus: Botrum tulerunt in phalanga. Dicitur reprobus, unde in Apoc.: Mitte falcem tuam et vindemia botros vinearum terrae. Botri hic dicuntur mali, de quibus legitur in Deut.: De vinea Sodomorum vitium [vinea] eorum. Dicitur initium gratiae, quia sicut botrus praecedit uvam, ita tempus gratiae praecedit vitam gloriae.
 
 
-[0722B] {#pl.210.0722b}
+[722B] {#pl.210.722b}
 Brachium, proprie, dicitur Filius Dei, unde in Isaia: Et brachium Domini tui revelatum est. Et dicitur ideo brachium, quia, sicut brachium exit a corpore, et remanet ejusdem naturae cum corpore, ita Filius exit a Patre sine omni diminutione, et remanet ejusdem naturae cum Patre; et sicut homo operatur per brachium, ita Pater per Filium. Dicitur Antichristus, unde Dominus: Et brachium excelsum confringetur. Quid aliud per excelsum brachium intelligitur, nisi superbia Antichristi et celsitudo quae super reprobas mentes hominum fastu gloriae saecularis erigitur, ita ut homo peccator tum homo aestimari despiciens, se Deum super homines mentiatur? Dicitur gravis vindicta, unde in Psalmo. Initium potenti et brachio excelso, etc. Dicitur potestas sive potentia, unde in Psalmo: Quoniam brachia peccatorum conterentur, etc. Dicitur bona operatio, unde in Psalmo: Posuisti ut arcum aereum brachia mea.
 
 
-[0722C] {#pl.210.0722c}
+[722C] {#pl.210.722c}
 Bruchus proprie, unde Psalmista: Bruchi non erat numerus, etc. Dicitur locusta atelebus idem, sed diversas significationes habent. Bruchus dicitur fetus et dicitur abromum, quod est consumere. Dicitur locusta quasi longa hasta; alae ejus sunt innatae. Atelebus dicitur quasi alte labens. Dicitur luxuria, quia sicut bruchus nascitur ex locusta arefacta in pariete, qui, cum alas non habeat, inhaeret terrae, et consumit et comedit quidquid in terra invenit; ita luxuria hominem devastat, famam aufert, bursam evacuat, corpus enervat, animam commaculat, visum obtenebrat, Deum perdit, proximum offendit: cibus est diaboli, odium angelis; unde Joel: Residuum bruchi, id est luxuriae, comedit locusta, id est superbia, quia peracta luxuriae poenitentia, invadit hominem superbia et infestat. Dicitur timor vel tristitia de rebus amissis secundum aliam expositionem. Et notandum quod quatuor sunt hominis status, scilicet spes de futuris bonis, timor de futuris malis, gaudium de habitis bonis ac tristitia de amissis, unde Boetius De consolatione: Gaudia pelle, Pelle timorem, Spemque fugato. Nec dolor adsit.
 
 
-[0723A] {#pl.210.0723a}
+[723A] {#pl.210.723a}
 Buccina proprie, a bucca, quae alio nomine dicitur tuba. Dicitur etiam praedicatio, unde in Psalmo: Buccinate in neomenia tuba, id est praedicate Novum Testamentum. Dicitur aliquid eminens signum, unde: Canet buccina, et sancti, qui mortui sunt in Christo, resurgent primi; sed non sic erit ad litteram, sed erit ad aliquod signum eminens quo resuscitabuntur sancti omnes, quod alibi clamor dicitur in Evangelio: Media nocte clamor factus est.
 
 
-[0723B] {#pl.210.0723b}
+[723B] {#pl.210.723b}
 Butyrum proprie quaelibet esca, unde in Isaia: Butyrum et mel comedit, id est quamlibet escam sumet, ut verus homo ostendatur; et sic erit verus homo ut sit verus Deus. Significat contumelias quas passus est, et est sensus secundum aliam expositionem: Butyrum comedet in contumeliis, et butyrum acre est, mel in miraculis. Signat amaritudinem activae vitae, mel dulcedinem contemplativae vitae. Tunc enim butyrum et mel comedimus cum amaritudine activae vitae afficimur et dulcedine contemplativae refovemur, ut sciamus reprobare malum, id est praesentem vitam contemnere; et eligere bonum, id est futuram vitam. Dicitur etiam doctrina majorum, unde in Deut.: Butyrum de armento et lac de ovibus, id est fideles majorem doctrinam a majoribus, et minorem a minoribus accipiant. Dicitur bonum opus, unde per butyrum bona operatio, per mel dulcis sermo Christi intelligitur, ut sciat malum reprobare, id est damnare, et eligere bonum ad vitam. Dicitur etiam pinguedo lactis, primi motus dicuntur butyrum, unde quis dicitur comedere butyrum, id est primos motus destruere, et mel, id est delectationes carnis.
 
 
-[0724A] {#pl.210.0724a}
+[724A] {#pl.210.724a}
 Buxus proprie ille qui, excaecatus infirmitate, bona opera facere non potest, sed tamen parentum fidem tenet, unde in Isaia: Ponam in deserto ulmum et buxum simul. Buxus arbor simplex est et humilis; non fructificat, viret tamen, et significat illos qui fidem tenent et virent, excaecati tamen infirmitate, bona opera facere non valent, etc.
 
 
-[0724B] {#pl.210.0724b}
+[724B] {#pl.210.724b}
 Byssus dicitur species lini quod crescit in Aegypto, quod multa attritione vertitur in candorem. Dicitur vestis facta de bysso, unde in Luc.: Homo quidam erat dives, qui induebatur purpura et bysso. Dicitur filum byssinum, unde in Exodo legitur quod cortina erat ex bysso, et purpura, et hyacintho, et cocco, id est ex filo byssino purpureo, hyacinthino et coccineo.
 
 ### C
 C
 
 
-[0723] {#pl.210.0723}
+[723] {#pl.210.723}
 Cadaver proprie, dicitur damnatus, unde Isaias propheta: Et egredientur et videbunt cadavera mortuorum qui praevaricati sunt in me.
 
 
-[0723B] {#pl.210.0723b}
+[723B] {#pl.210.723b.2}
 Cadere, proprie, unde in lib. Reg.: Cecidit Heli resupinus a cathedra, et mortuus est. Quandoque significat casum ab honore, unde Isaias: Quomodo cecidisti, Lucifer, qui mane oriebaris, id est a quo honore. Quandoque casum a virtute, unde Paulus: Qui stat videat ne cadat, id est qui stat in virtute, videat ne cadat a virtute. Quandoque casum a peccati immunitate, quamvis non in mortale, tamen in veniale peccatum. Quandoque casum a statu praesentis vitae, unde: Ubi ceciderunt fortes in bello. Quandoque casum ab utilitate, unde Isaias: Verbum misit Dominus in Jacob, id est verbum evangelicum praedicavit Christus Judaeis qui descenderunt de Jacob, et cecidit in Israel, et periit vel fructum non fecit; vel aliter: Verbum misit Dominus in Jacob, id est in Synagogam, et cecidit in Israel, id est in gentibus quae conversae fuerunt, et fructum fecit, Israel enim interpretatur Deum videns.
 
 
-[0723D] {#pl.210.0723d}
+[723D] {#pl.210.723d}
 Caecus proprie mente excaecatus, unde in Evangelio: Si caecus caecum ducit, ambo in foveam cadunt; et alibi. Caeci sunt duces caecorum.
 Caedere proprie verberare, unde Christus in Joanne: Cur me caedis, et alibi: Sine causa flagellis ceciderunt me. Dicitur evenire 7 , unde dicitur quod male cessit Herodi Agrippae propter mortem Domini. Signat locum dare, unde in Catone: Cede, cede majori. Signat etiam loqui, ut in multis locis in Terentio, etc.
 
 
-[0724C] {#pl.210.0724c}
+[724C] {#pl.210.724c}
 Calamus proprie arundo qui de facili agitatur et flectitur. Dicitur doctoris peritia, unde Isaias ait quod in cubilibus, in quibus dracones habitabant, orietur viror calami et junci; oritur, quia in eis populis, quos antiqui hostis malitia possidebat et doctorum scientia et auditorum obedientia coacervatur. Dicitur miseria gloriae temporalis, unde Isaias: Calamum quassatum non confringet: regnum Judaeae quassatum calamum vocat, quia ipsi de suo genere regem non habebant, sed alienigena regnum possidebat; Christus autem veniens istud regnum non fregit potestate judicii, sed cum patientia toleravit. Recte per calamum temporalis gloria designatur, quia intus in conscientia per fatuitatem vacua est, sed foris per speciem et ostentationem pulchra. Dicitur homo mundanus qui more calami leviter flectitur ad bonum et ad malum, ad prosperitates et adversitates, unde: Behemoth latet sub umbra calami, quia ibi delectatur, ibi requiescit, scilicet in homine mundano. Dicitur propheta David, unde in Psalmo: Lingua mea calamus scribae, velociter scribentis, quia sancti Spiritus fuit scriptor. Dicitur Filius Dei, ut in eodem exemplo secundum aliam expositionem, quia per eam nobis manifestatur et demonstratur voluntas Patris sui omnipotentis.
 
 
-[0725A] {#pl.210.0725a}
+[725A] {#pl.210.725a}
 Calcaneus proprie dicitur a calce, id est ab extremitate pedis dictus. Dicitur finale opus, unde in Gen.: Inimicitias ponam inter te, o daemon, et mulierem, id est Ecclesiam; et ipsa conteret caput tuum, id est tuas primitivas suggestiones, et tu insidiaberis calcaneo ejus, id est finali operi.
 Dicitur mors Christi vel passio secundum aliam expositionem: Ponam inimicitias inter te et mulierem, id est gloriosam Virginem; et ipsa conteret caput tuum, quia per ipsam, o daemon, potestas tua debilitata est; et tu insidiaberis calcaneo ejus, id est insidiaberis ut ipsum Christum occidi facias. Et alibi de Judaeis Christus ait: Observaverunt calcaneum meum, id est mortem meam. Dicitur malitia occulta vel dolosa cogitatio, unde Christus de Juda in Psalmo: Qui edebat panes meos mecum, erexit adversum me, id est contra me, calcaneum suum, id est occultam malitiam suam.
 
 
-[0725B] {#pl.210.0725b}
+[725B] {#pl.210.725b}
 Calceamentum, proprie, dicitur incarnatio Christi, unde in Evangelio: Non sum dignus solvere corrigiam calceamenti ejus, id est mysterium vel secretum incarnationis Christi. Et Gregorius: Venit ad nos calceata Deitas, id est Christus in carne; et in Psalmo: In Idumaea extendam calceamentum meum, id est in mundo extendam fidem incarnationis et passionis meae. Dicuntur virtutes Dei, unde Apostolus: Calceati pedes in evangelium pacis, et in Canticis: Quam pulchra es in calceamentis, filia principis!
 
 
-[0725C] {#pl.210.0725c}
+[725C] {#pl.210.725c}
 Calcedonius lapis est qui, quandiu in domo est, non lucet, volentes eum sculpere contristat; calefactus radio solis vel fricatu digitorum paleas ad se tollit. Signat eos qui suam bonitatem celant, et sua bona faciunt in abscondito, et nolunt videri ab hominibus, juxta illud Veritatis: Tu autem, cum jejunas, etc.; et iterum: Cum facis eleemosynam, etc. Tu autem cum oraveris. Et si quis voluerit talibus adulari vel laudare eos, quasi sculpere et pingere, non recipiunt eorum laudem et vanam gloriam; et isti a flatu veri solis vel digitis, id est donis Spiritus sancti, quasi tacti, verbo suae praedicationis et exemplo suae bonitatis peccatores attrahunt ad se, et hic lapis pallidus qui pallore patientiam demonstrat.
 
 
-[0725D] {#pl.210.0725d}
+[725D] {#pl.210.725d}
 Calculus, proprie, carbo, unde Isaias: Volavit ad me unus de seraphin, et sumpto calculo de altari, tetigit labia mea. Dicitur praemium aeternae beatitudinis, unde in Apoc.: Vincenti dabo manna absconditum, dabo ei calculum candidum. Dicitur sententia secundum quod soliti sumus dicere, nondum ventum est ad diffinitivum calculum.
 Caligo, proprie, dicitur diabolus qui in se caliginosus est, et per obstinationem est obcaecatus et alios per pravam suggestionem excaecat; unde in Psalmo: Et caligo sub pedibus ejus, id est diabolus Deo submissus. Dicuntur mali homines per infidelitatem excaecati secundum aliam expositionem, et est sensus: Caligo sub pedibus, id est damnati erunt Deo subjecti. Dicitur stupor, unde Sophonias propheta de die judicii dicit: Dies illa, dies erroris et caliginis. Dicitur obtenebratio visus, unde in Gen.: Genuit Isaac, et caligaverunt oculi ejus. Dicitur erroris confusio, unde Job de diabolo sub figura diei in qua natus est dicit: Occupet eum caligo, quia dum diabolus a lucis intimae ordine cecidit, semetipsum intrinsecus erroris caligine confudit. Dicitur mentis confusio ex poenitentia nascens, unde sic potest exponi praedicta auctoritas de poenitenti: Occupet eum caligo, id est poenitens pro peccato confundatur.
 
 
-[0726B] {#pl.210.0726b}
+[726B] {#pl.210.726b}
 Calix proprie dicitur vas quo mensurate potus distribuitur. Dicitur passio sanctorum, unde Christus in Evangelio: Calicem quidem meum bibetis, id est passionem pro me sustinebitis. Recte calix dicitur passio, quia sicut calice potus mensuratur bibentis, ita mensurate cuique patienti, juxta quod sustinere potest, passio datur. Dicitur sanguis Christi, unde Paulus: Probet se unusquisque homo et de calice bibat; et alibi: Hic est calix novi testamenti; et item: Calix meus inebrians quam praeclarus est. Dicitur species vini sub qua latet sanguis Christi, unde in Evangelio de Christo dicitur: Accepit calicem et dedit discipulis suis. Dicitur sacra Scriptura, unde in Psalmo: Calix in manu Domini vini meri plenus misto; per merum intelligitur spiritualis intelligentia, per mistum litteralis observantia, unde ibidem: Verumtamen faex ejus non est exinanita, id est litteralis intelligentia quam adhuc Judaei observant. Dicitur aeterna beatitudo, unde David: Calicem salutaris accipiam, id est fruar aeterna beatitudine. Dicitur terrena voluptas, unde in Apoc. dicitur de calice aureo Babylonis quo inebriavit Deus omnes gentes, quia terrena voluptate omnes inebriantur. Dicitur etiam vas in quo sacramentum celebratur Eucharistiae in altari.
 
 
-[0726C] {#pl.210.0726c}
+[726C] {#pl.210.726c}
 Callis dicitur via. Calles dicuntur sanctorum exempla, unde in Proverbiis: Et calles justorum custodiat.
 
 
-[0726D] {#pl.210.0726d}
+[726D] {#pl.210.726d}
 Calor, proprie, dicitur Spiritus sanctus, unde Psalmista: Nec est qui se abscondat a calore ejus, id est non sunt in corde alicujus cogitationes quas ipse non videat. Dicitur concupiscentia, unde in Paralip.: Hi sunt qui descenderunt de calore Rechab, quia concupiscentia celebratur, calore mediante. Dicitur etiam charitas secundum aliam expositionem, et melius in praedicto exemplo, ut sit sensus: Qui imitatur Rechab qui voverat se non bibiturum aliquid quo posset inebriari, et semper sub dio habitabat, quod posteritas ejus tota sic faciebat, et est sensus historicus: Qui descenderunt de calore Rechab, id est qui observant religionem vel charitatem Rechab.
 
 
-[0727A] {#pl.210.0727a}
+[727A] {#pl.210.727a}
 Camelus, proprie, dicitur peccator pondere peccatorum oneratus, unde in Marco: Facilius est camelum per foramen acus transire. Dicitur etiam Christus, unde Dominus ait quod Judaei colant culicem et deglutiunt camelum. Culex susurrando vulnerat, camelus sponte se ad onera inclinat. Colaverunt ergo Judaei culicem qui seditiosum Barrabam petierunt; camelum vero glutierunt, quia eum qui nostrae immortalitatis onera sponte suscepit exstinguere clamando conati sunt, dicentes: Crucifige, crucifige.
 Caminus, proprie, unde in Daniele dicitur quod Nabuchodonosor misit tres pueros in caminum ignis. Dicitur tribulatio, unde in lib. Sapientiae: Quoniam in igne probatur aurum et argentum, homines vero reptibiles in camino humiliationis. Dicitur humiliationis tribulatio, quia in ea humiliatur homo. Dicitur charitas, unde in Isaia de ipsa legitur quod nunc Est ignis in Sion et erit caminus in Jerusalem. Dicitur infernus, unde in Evangelio legitur quod mali detrudentur in caminum ignis.
 
 
-[0727B] {#pl.210.0727b}
+[727B] {#pl.210.727b}
 Campus proprie, unde in Gen.: Egressus est Abel cum Cain fratre suo in campum. Dicitur mundus propter sui amoenitatem, unde a Graecis dicitur cosmos, id est ornatus, unde in Psalmo: Omnia subjecisti sub pedibus ejus: oves, id est innocentes; boves, id est virtuosos; et pecora campi, id est mundanos homines. Dicitur etiam Ecclesia Dei, quia sicut in campo varii sunt flores, sic in Ecclesia Dei; est enim ibi rosa martyrii, viola humilitatis, lilium virginitatis, uva castitatis, unde in Cant.: Ego flos campi et lilium convallium, etc. Dicitur amplitudo vel latitudo vitiorum, unde in Psalmo: Invenimus eam in campis silvae, id est vagantem in vitiis. Dicitur gentilitas, ad quam expositionem potest referri praedicta auctoritas; invenimus eam in campis silvae, id est Ecclesiam in gentilitate, id est in silvestribus hominibus, et loquitur in persona apostolorum. Dicitur aliquis a tumore superbiae in humilitate descendens, unde in Psalmo: Ascendunt montes et descendunt campi. Dicuntur sancti, unde David: Et campi tui replebuntur ubertate, id est sancti replebuntur ubertate virtutum et bonorum operum, etc.
 
 
-[0727C] {#pl.210.0727c}
+[727C] {#pl.210.727c}
 Canalis, proprie, dicitur cor humanum, quia sicut per canalem decurrit aqua, ita per cor compunctio et passionis Christi recordatio; unde in laudibus sponsae: Comae capitis tui, sicut purpura regis juncta canalibus. Purpura regis jungitur canalibus quando passio Christi intimatur nostris cordibus, ita ut vera charitate Christo compatiamur. Dicitur etiam praedicator per quem descendit spiritualis aqua in areolas aromatum, id est in mentes sanctorum; unde dicitur quod per canales descendit aqua ad areolas, secundum quam significationem potest exponi illa auctoritas: Purpura regis canalibus jungitur, quando praedicatores Christi passionem exponunt.
 
 
-[0727D] {#pl.210.0727d}
+[727D] {#pl.210.727d}
 Cancellus, fenestra interius lata, exterius stricta. Dicitur deambulatorium, unde in lib. Reg. [dicitur] quod rex Israel cecidit per cancellos. Dicitur obscura doctrina, unde in Cant.: En ipse stat post parietem nostrum, aspiciens per fenestras et cancellos. Fenestrae ampliores sunt, cancelli strictiores; per fenestras ergo intelligitur manifesta doctrina, quae minoribus a Christo est proposita; per cancellos altior et obscurior doctrina, quae majoribus est oblata. Dicitur etiam cor humanum, unde in Proverbiis: De fenestra domus prospexi per cancellos; verba sunt prospicientis Dei de altitudine coeli per meritorum intuitum corda hominum.
 
 
-[0728A] {#pl.210.0728a}
+[728A] {#pl.210.728a}
 Candelabrum, proprie. Quandoque etiam significat crucem, ut in Evangelio: Nemo lucernam accendit et in abscondito ponit eam, sed super candelabrum. Dicitur etiam Christus, ad quam significationem potest referri praedicta auctoritas, quia in fide Christi debet aliquis lucernam accendere. Dicitur caro, quia homo praedicationem verbi Dei amori carnis debet praeponere. Quandoque significat donum Spiritus sancti, unde in Apoc. septem candelabra significant septem dona Spiritus sancti.
 
 
-[0728B] {#pl.210.0728b}
+[728B] {#pl.210.728b}
 Canere, proprie, manifestare, unde in Evangelio: Cum facis eleemosynam, noli tuba canere ante te, id est noli opus tuum manifestare intuitu favoris humani vel terreni emolumenti. Nota quod eleemosyna quandoque fit in occulto, quandoque in aperto; in occulto, ut in praedicto exemplo, scilicet cum facis, in aperto, ut in Evangelio: Luceant opera vestra coram hominibus ut glorificetur Pater vester qui in coelis est. Signat prophetizare, unde in prosa: Isaias cecinit, id est prophetizavit, Synagoga meminit, nunquam tamen desinit esse caeca; et alibi de Sibylla: Diva, cane et vaticinare, etc. Signat metrice describere, unde: Cecinit Moyses carmen Domino, id est proposuit carmen Domino metrice scriptum. Et Virgilius: Arma virumque cano. Signat laudare, unde Virgilius . . . . . . Regemque canebant, id est laudabant.
 
 
-[0728C] {#pl.210.0728c}
+[728C] {#pl.210.728c}
 Canis, proprie, dicitur praedicator vel bonus praelatus. Canis insignes habet proprietates: bonos significat pastores; secundum dejectos mercenarios et fures. Canis autem hae sunt insignes proprietates. Canis est animal exhibens homini familiaritatem, domini custodiens aedem, furem arcens, latrans contra lupum venientem, fugans latronem, linguam medicinalem habens: secundum has proprietates signat bonum pastorem qui tenetur subditis exhibere compassionis familiaritatem, judicare subditorum infirmitatem, congaudere sanis, compati aegris, regere viantes, corrigere deviantes; hic etiam tenetur custodire domum Domini, id est Ecclesiam Dei ne fur, id est haereticus, aliquem subripiat de Ecclesia per suggestionem; ne lupus, id est diabolus, aliquem devoret per tentationem; ne latro, id est tyrannus, in Ecclesia irruat per violentam tyrannidem, unde Psalmista: Famem patientur ut canes, et alibi: Lingua canum tuorum. Sed nostris temporibus canis lupum induit, latroni consentit, furi obedit; in furem vertitur, et si non per sensum, saltem per consensum; quia vel negligentia ductus non arguit, vel ignorantia obtenebratus arguere nescit, vel pecunia tactus in Ecclesia esse permittit; contra lupum venientem non latrat, quia diaboli insidias non denudat, quia negligit vel denudare nescit, vel daemonis insidias sequendo ejus tentationi succumbit; et latronem, id est tyrannum, fugit, non fugat, quia negligentia laborat, vel ignorantia errat, vel prece vel pretio remissus, vel cupiditate illectus; de quibus dicitur in Isaia: Vae vobis canes muti non valentes latrare, quia contemnitis. Canis dicitur etiam pravus praelatus secundum dejectas proprietates. Canis est animal lunaticum, immundum, revertens ad vomitum. Sic praelati nostri temporis indiscrete in subditos saeviunt, et tanquam lunatici canes, legitimum ordinem praetermittunt et indiscrete latrant, quia quos deberent arguere mulcent, et quos deberent mulcere latratu inordinatae apprehensionis mordent. Canis est animal immundum natura, sic praelati immundi sunt multiplici causa: effluunt enim luxuria, defluunt gula, incandescunt ira, ardent avaritia; de istis dicitur: Vae vobis canes muti non valentes latrare. Dicitur etiam haereticus propter immunditiam, unde Christus apostolis dixit in Evangelio: Nolite sanctum dare canibus. Dicitur gentilis populus, unde Christus in Evangelio Chananeae dixit: Non est bonum sumere panem filiorum, id est Judaeorum, et mittere canibus, id est gentilibus; panem, id est praedicationem divinam tam Judaeis quam gentilibus. Dicitur apostata, unde dicit Petrus: Tanquam canis revertitur ad vomitum. Dicitur vilis, unde in lib. Reg. Abner dicit Isboseth: Reputasti me quasi caput canis, unde in eodem dicit David de Saul: Melior est canis vivus leone mortuo, id est melior est aliquis vivens in praesenti quam aliquis mortuus, quantum ad possibilitatem merendi, quia iste potest mereri majorem beatitudinem quam aliquis habeat in aeterna beatitudine. Ille vero qui est in patria non potest, econtra aliquis qui est in patria dicitur melior ratione certitudinis et beatitudinis. Ad hoc potest assignari quod dicitur de Joanne Baptista: Inter natos mulierum non surrexit major Joanne Baptista, et statim quasi contrarium sequitur: Qui minor est in regno coelorum major est illo; hoc ita exponitur: Ille qui est in patria dicitur minor in possibilitate merendi, et ideo dicitur mortuus, sed major est ratione hujus dignitatis; vocat eum leonem; ille qui est in via est minor possibilitate peccandi, major potestate merendi, et dicitur canis propter immunditiam, quia quandiu sumus in hac vita immundi sumus.
 
 
-[0729D] {#pl.210.0729d}
+[729D] {#pl.210.729d}
 Canticum dicitur mentis exsultatio proprie habita de aeternis in vocem prorumpens. Dicitur praedicatio Novi Testamenti, unde Psalmista: Immisit in os meum canticum novum. Dicitur oratio exprimens Dei laudem, unde in cantico Moysi: Cantemus Domino gloriose. Dicitur exsultatio aeternae beatitudinis, unde in Apoc.: Cantabunt sancti canticum novum in conspectu Agni. Quandoque, antonomastice, Cantica canticorum, scilicet epithalamium Salomonis quod canit de ineffabili conjunctione Christi et Ecclesiae, scilicet: Osculetur me, et hoc ratione dignitatis; et nota quod Cantica canticorum dicuntur duobus modis: aut temporis antiquitate, ut illud Moysi, quia ante non legitur aliquod fuisse editum; aut mysterii dignitate, ut illud Salomonis quod dicitur Sir Hasirim, id est Cantica canticorum, Cantilena Sponsi vel Sponsae, Carmen dilecti, Canticum amoris, Canticum dilectissimi, vel amantissimi, vel desiderantissimi, vel laudes Sponsi vel Sponsae, etc.
 
 
-[0730B] {#pl.210.0730b}
+[730B] {#pl.210.730b}
 Capere proprie, unde: Capite nobis vulpeculas parvas quae demoliuntur vineam meam, id est haereticos qui demoliuntur Ecclesiam meam. Signat contingere, et capitur impersonaliter, unde Christus discipulis sibi dicentibus ne rediret in Galilaeam propter Herodem qui sibi insidiabatur, ait: Dicite vulpi illi, id est Herodi qui dicitur vulpis propter dolositatem et fraudulentiam, quoniam non capit, id est contingit, prophetam, id est me, qui antonomastice dicor propheta, perire extra Jerusalem, id est Jerusalem patiar et non alibi. Signat fructum facere, unde in Joanne Christus ad incredulos: Sermo meus non capit in vobis, id est non proficit vel fructum non facit, etc. Signat aliquem in exemplum habere, unde Apostolus in II Epist. ad Cor.: Capite me, exemplum signat, etc.
 
 
-[0730C] {#pl.210.0730c}
+[730C] {#pl.210.730c}
 Capillus proprie. Dicuntur sancti vel fideles, qui attenuant corpus suum per abstinentiam ad exornationem capitis sui, id est Christi; unde in Canticis: Capilli tui sicut grex caprarum. Sicut enim capilli in ornamentum capitis, sic sancti in ornamentum Christi; dicuntur peccata venialia, unde in Psalmo: Multiplicati sunt super capillos capitis mei, id est peccata et iniquitates; unde clericis praeceptum est ut removeant capillos (longitudo enim capillorum multitudinem significat peccatorum), ad hoc significandum quod ipsi tenentur deponere peccata mortalia et quaedam venialia. Capilli dicuntur mali, unde in Psalmo secundum aliam expositionem: Multiplicatae sunt super capillos capitis mei. Capillis capitis comparat inimicos, qui a Christo rasi sunt, per ipsorum infidelitatem. Dicitur cogitationum sublimitas, unde in Canticis: Capilli tui sicut grex caprarum, quae ascenderunt de lavacro. Est enim sensus: Capilli tui, cogitationes tuae, sunt sicut greges caprarum, id est comparabiles sunt motibus contemplationum, quia ad contemplationes tales cogitationes pertinent, quae eleganter per capreas significantur. Sicut enim capreae in montibus pascuntur et subtiliter intuentur, ita et tales motus in coelestibus delectantur et coelestia speculantur; quae ascenderunt de lavacro; quia, mente purgata ab amore terrenorum, procedunt diversi motus contemplationum.
 
 
-[0731A] {#pl.210.0731a}
+[731A] {#pl.210.731a}
 Capparis proprie est herba in cujus vertice oritur lanugo quae flatu venti spargitur. Dicitur etiam Synagoga, unde in Eccle.: Florebit amygdalus, impinguabitur locusta, dissipabitur capparis, id est Synagoga in infidelitate vivendi ordinem amisit.
 Caprea proprie, unde in lib. Reg.: Erat Azael quasi unus de capreis, etc. Dicitur Christus qui capreae similatur secundum divinitatem; asserunt namque hi quibus peritia medicinae est, inesse animali huic inter viscera humorem quemdam, qui caliginem depellit oculorum, et obtusiones visus acuit. Merito ergo Christus capreae assimilatur, quia non solum ipse videt Patrem, sed videri ab his facit quorum visus ipse curavit, unde in casu [Cant.]: Similis est dilectus meus capreae hinnuloque cervorum. Prophetae comparantur capreae propter propheticam revelationem; quia sicut caprea subtilem habet visum, ita propheta in praevidendis futuris subtilem habet intellectum.
 
 
-[0731B] {#pl.210.0731b}
+[731B] {#pl.210.731b}
 Caput, proprie, dicitur Dei judicium. Dicitur principium, unde David in persona Christi: In capite libri scriptum est de me, id est in principio Psalterii, ubi dicitur: Beatus vir, etc. Dicitur mens humana vel ratio: Convertetur dolor ejus in caput ejus, id est poena peccati hominis; convertetur in caput ejus, id est ratio obtenebrabitur. Dicitur prima suggestio a diabolo, unde in Gen. dixit Deus diabolo, qui erat in serpente: Ponam inimicitias inter te et mulierem, id est Ecclesiam; et ipsa conteret caput tuum, id est suggestionem primam; et tu insidiaberis calcaneo ejus, id est finali operi. Dicitur maritus uxoris, unde Apostolus: Vir est caput mulieris, caput viri Christus, caput Christi Deus. Dicitur terminus rei, unde in Threnis: In capite omnium platearum, id est in termino. Dicitur Synagoga respectu cujus gentilitas dicitur cauda, unde: Caput mutatur in caudam et cauda in caput, id est Synagoga, quae erat caput ante Christi adventum, facta est cauda gentilitate ad fidem conversa, juxta illud Evangelii: Erunt primi novissimi.
 
 
-[0731C] {#pl.210.0731c}
+[731C] {#pl.210.731c}
 Carbo, proprie, est charitas; unde Jacobus [Paulus]: Hoc faciens, carbones ignis congeres super caput ejus, id est patientia tua accendens eum in charitate divina. Dicitur mens in peccatis frigida, unde in Threnis: Denigrata est super carbones facies eorum. Mentes peccatorum nigrae post candorem fiunt, quia, amissa Dei justitia, cum peccatores de se praesumunt, in ea etiam quae non intelligunt peccata dilabuntur. Dicitur illuminatio fidei, unde in Psalmo: Prae fulgore in conspectu ejus nubes transierunt, grando et carbones ignis, id est praefulgidi praedicatores, scilicet apostoli transierunt per universum orbem comminando, quod significatur cum dicit grando; et post grandinem comminantem secuti sunt carbones ignis, id est illuminatio fidei quae significatur per carbones; apostoli dicuntur praefulgidi et respectu prophetarum, quia in dictis suis fuerunt obscuri, unde David: Tenebrosa aqua in nubibus aeris, id est obscura intelligentia in prophetis. Dicitur praedicator qui sua praedicatione alios accendit in amorem Dei, unde Psalmista: Sagittae potentis acutae cum carbonibus desolatoriis, id est praedicatoribus Dei, qui desolantur peccatores ab amore terrenorum, praedicatione sua consolantur ad coelestia capessenda. Carbones dicuntur praedicatores prius vivi per fidem et gratiam, et postea mortui per infidelitatem, unde David: Carbones succensi sunt ab eo, id est diu mortui per gratiam Dei illuminati a Christo Salvatore nostro.
 
 
-[0732A] {#pl.210.0732a}
+[732A] {#pl.210.732a}
 Carcer, proprie, quandoque significat carnem, unde in Psal.: Educ de carcere animam meam. Quandoque significat peccatum vel infernum ut: Educ vinctos de domo carceris et umbra mortis, id est de carcere peccati vel inferni. Dicitur tribulatio, unde Apoc.: Ecce missurus est diabolus ex vobis in carcerem.
 
 
-[0732B] {#pl.210.0732b}
+[732B] {#pl.210.732b}
 Cardo proprie materia quae circa cardinem vertitur ostii, et circa materiam opus vertitur, unde. Cardo disputationis externae res erat publica. Dicitur oriens, unde in hymno: A solis ortus cardine, id est ab oriente ubi oritur sol.
 Carmelus est mons Christus, qui vera circumcisione ab omnibus vitiis fideles suos circumcidere novit. Carmelus enim interpretatur cognitio circumcisionis, unde in Cant. amantissimi: Caput tuum sicut Carmelus.
 
 
-[0732C] {#pl.210.0732c}
+[732C] {#pl.210.732c}
 Carmen dicitur oratio metrice scripta, unde Boetius [ De consol. Philos. ]: Carmina qui quondam studio florente peregi, Flebilis, heu! miseros cogor inire modos. Dicitur sacra Scriptura, unde in libro Sapientiae: Requirentes modos musicos et narrantes carmina Scripturarum. Dicitur laus divina, unde in Psalmo: Immisit in os meum canticum novum, carmen Deo nostro. Dicitur verbum incantationis, unde dicitur quod incantatores carminibus suis decipiunt homines.
 Caro, proprie, dicitur reprobus, unde in Job de Behemoth dicitur: Membra carnium ejus cohaerentia sibi. Carnes enim diaboli sunt omnes reprobi qui in prava operatione sunt ei conjuncti. Dicuntur discipuli Domini, unde in persona Christi Job ait: Pelli meae, consumptis carnibus, adhaesit os meum, quasi dicat: Discipuli mei in passione mea per infidelitatem consumpti sunt. Dicitur poena carnis, unde Job amicis ait: Quare persequimini me, sicut Deus, et carnibus meis saturamini, id est poenis carnis meae. Dicitur carnalis delectatio, unde in Job: Tabescet caro illius, et ossa, quae tecta fuerant, nudabuntur. Tabescit caro et ossa nudantur, quando per flagella carnalis delectatio extenuatur, et ea quae sub carne latuerant, virtutum forma patefiunt. Dicitur vita carnalis, unde Job: Induta est caro mea putredine et sordibus pulveris, ac si aperte diceret: Carnalem vitam quam patior aut tabes lubricae operationis polluit, aut ex vitiorum memoria caligo miserae cogitationis premit. Dicitur substantia, unde Apostolus: Alia caro hominum, alia volucrum, alia piscium, alia quadrupedum, id est substantia. Dicitur homo, unde in Joanne: Verbum caro factum est; et propheta: Omnis caro fenum. Dicitur infirmus, unde in Genesi: Non permanebit spiritus meus in homine in aeternum, quia caro est, id est infirmus; spiritus meus, id est ira mea, quia fragilis naturae est et peccavit per infirmitatem; diabolus vero ex adipe iniquitatis. Dicitur homo carnalis, unde Paulus: Caro et sanguis regnum Dei non possidebunt, id est carnales homines. Dicitur carnalitas vel sensualitas, unde Apostolus: Caro pugnat adversus spiritum, spiritus autem adversus carnem; et Psalmista: Non est sanitas in carne mea. Dicitur corruptio carnis, unde secundum aliam expositionem: Caro et sanguis regnum Dei non possidebunt, quia ibi non erit corruptio. Dicitur carnalis scientia, unde in Matthaeo: Beatus es, Simon Barjona, quia caro et sanguis non revelavit tibi, id est carnalis scientia. Dicitur legalis observantia, unde Apostolus: Renuntiavit carni et sanguini, id est legali observationi. Dicitur forma panis, in qua latet corpus Christi Jesu. Dicitur opus carnale, unde in Genesi: Et erunt duo in carne una, id est in uno opere carnali. Dicitur etiam homo justus, unde in Psalmo: Ad te omnis caro veniet, id est homo vincens carnem. Dicitur cognatus, unde in Isaia. Cum videris nudum, operi eum, et carnem tuam ne despexeris. Dicitur frater, unde in Genesi Ruben volens liberare Joseph, dixit: Caro enim et frater noster est. Dicitur mulier, unde in Joanne: Qui non ex sanguinibus, neque ex voluntate carnis, id est mulieris in qua major est voluptas quam in viro, unde in emissione partus duplici dolore cruciatur.
 
 
-[0733C] {#pl.210.0733c}
+[733C] {#pl.210.733c}
 Cartilago, proprie. Dicitur simulatio, quia sunt quidam qui ostendunt in se rectitudinis speciem sub qua vitia velant, unde in Job: Cartilago ejus quasi laminae ferreae. Dicuntur minores Antichristi, unde Greg.: Cartilago ossis speciem habet, sed ossis fortitudinem non habet; et sunt nonnulli Antichristi tempore non dignitatibus clari, sed tamen videri quales non sunt ambiunt, et ideo contra bonorum vitam nequiores fiunt.
 
 
-[0733D] {#pl.210.0733d}
+[733D] {#pl.210.733d}
 Cassia est species aromatica. Est quae datur in aquis fides baptismi vel nutritur, eo quod cassia nutritur in aquis, unde in Psalmo: Myrrha et gutta, et cassia.
 Castra, proprie. Dicitur Ecclesia Dei, unde in Cant.: Terribilis ut castrorum acies ordinata. Dicitur daemon, unde dicitur quod daemones sunt castra militantia Deo. Dicitur exercitus angelorum, unde in Genesi legitur quod exercitus angelorum apparuit Jacob revertenti a Mesopotamia, unde locus ille ubi apparuerunt angeli dicitur Manaim, id est castra, etc.
 Casus, proprie, fortunae a prosperitate in adversitate, de quo Boetius in lib. De cons. Philos.: Qui cecidit, stabili non erat ille gradu. Casus naturae de vita in mortem, de quo legitur in libro Reg.: Quomodo ceciderunt fortes in Israel? Casus gratiae de virtutibus in vitia, unde Apostolus: Qui stat, videat ne cadat. Casus gloriae, unde Isaias: Quomodo de coelo, Lucifer, cecidisti qui mane oriebaris? Casus in ruinam gehennae, unde in Psalmo: Cadet cum dominatus fuerit pauperum.
 
 
-[0734A] {#pl.210.0734a}
+[734A] {#pl.210.734a}
 Cataclysmus, dicitur diluvium a cata quod fluxus; unde in lib. Sapientiae: Cataclysmus aridam inebriavit. Dicitur infernus, unde in lib. Philonis qui et Salomon dicitur: Super iniquos creata sunt omnia haec, et propter illos est cataclysmus, id est infernus, quia propter malos puniendos creatus est, etc.
 
 
-[0734B] {#pl.210.0734b}
+[734B] {#pl.210.734b}
 Cataractae dicuntur brachia Nili; septem enim rivuli in quibus divisus est Nilus ab Alexandro, dicuntur proprie cataractae et cataduplae a cata, quod est fluxus, etc. Sunt etiam meatus terrae subterranei per quos defluit aqua, sive dracones vel scaturigines dicuntur. Cataractae dicuntur etiam nubes quae apertae sunt, id est resolutae in pluviam, tempore diluvii, unde in Genesi: Cataractae coeli apertae sunt. Signant praedicatores, quia per praedicatores descendit pluvia coelestis doctrinae in subjectos, unde in Psalmo: Abyssus abyssum invocat, in vose cataractarum. Sunt etiam duo Testamenta quae nos irrigant coelesti doctrina, ut sit sensus: Abyssus abyssum invocat, id est gravis poena quae inflicta est Adae pro uno peccato, significat quanta poena infligenda sit peccatoribus pro multis gravioribus peccatis, et hoc attestantur duo Testamenta, etc.
 
 
-[0734C] {#pl.210.0734c}
+[734C] {#pl.210.734c}
 Catena, proprie, dicitur infirmatio potestatis daemonis, unde: Vidi angelum descendentem de coelo, habentem clavem abyssi, et catenam magnam in manu sua, etc.
 Cathedra, proprie, dicitur doctrina vel amor dominandi, unde in Psalmo: In cathedra pestilentiae non sedit, id est doctrinam pestiferam non dedit vel amorem dominandi non habuit, qui amor pestilentiae nomine dicitur; quia, sicut morbus qui pestilentia dicitur quasi pestilenti lacte vagatur et totum gregem corrumpit, sic amor dominandi plures inficit. Dicitur etiam regnum, unde in Psalmo: In cathedra seniorum laudent eum, id est regimine pastorali.
 
 
-[0734D] {#pl.210.0734d}
+[734D] {#pl.210.734d}
 Catulus proprie leonis. Dicitur etiam Christus, quia sicut leo tertia die a nativitate catulos suos suscitat, ita Deus Pater Filium suum Jesum die tertia suscitavit; unde in benedictionibus Jacob: Juda, te laudabunt fratres tui, catulus leonis Juda. Dicitur aliquis inspiratus a daemone, unde in Psalmo: In medio catulorum leonum dormivi, conturbatus, et in pluribus aliis locis. Dicuntur etiam minores daemones, unde David: Catuli leonum rugientes, ut quaerant a Deo escam sibi. Dicuntur discipuli haereticorum, unde in Threnis: Lamiae nudaverunt mammas et lactaverunt catulos suos. Lamia est quoddam animal vultum virgineum habens et pedes equinos, per quod figurantur qui in primis vera proponunt et in fine falsa concludunt, juxta illud: Latent sepe vineam circumlita melle verborum; et tandiu praeceptor vera simulat quandiu verba falsa dicit.
 
 
-[0735A] {#pl.210.0735a}
+[735A] {#pl.210.735a}
 Cauda, proprie, dicitur Antichristus, unde legitur in Apoc. quod draco traxit cauda sua secum tertiam partem stellarum, quia maxime diabolus per Antichristum in fine mundi despiciet justos. Dicitur potestas terrena, unde in Apoc. dicitur quod in caudis scorpionum erant aculei, quia haeretici, qui maxime significantur per scorpiones, infestabunt sanctos per terrenam potestatem. Dicitur etiam gentilis populus, unde Isaias: Cauda vertetur in caput et caput in caudam; quia Judaei, qui fuerunt primi sancti, sunt novissimi: et gentiles, qui erant novissimi, facti sunt primi.
 
 
-[0735B] {#pl.210.0735b}
+[735B] {#pl.210.735b}
 Cauma dicitur fervor, unde in catalogo creaturarum: Benedicite cauma et frigus Domino. Dicitur etiam tribulatio, unde Job: Cutis mea denigrata est super me, et ossa mea aruerunt prae caumate, etc.
 Caupo, proprie. Dicitur falsus praedicator qui admiscet falsa veris, unde Isaias: Caupones tui miscent aquam vino, etc.
 Caverna, proprie. Dicitur vulnus Christi factum lancea, unde in Cant.: In foraminibus petrae, in caverna maceriae. Per foramina intelliguntur vulnera Christi, quae sunt facta clavorum perforatione; per cavernam, vulnus factum cum lancea intelligitur. Est ergo sensus: In fide habita de vulneribus factis sive per clavos sive per lanceam judicabunt, id est habitant per fidem. Dicuntur etiam imperfectiores qui minora de Deo sentiunt, ut in eadem auctoritate secundum aliam expositionem: per foramina enim intelliguntur magis perfecti, per cavernam non ita perfecti in fide Christi.
 
 
-[0735C] {#pl.210.0735c}
+[735C] {#pl.210.735c}
 Dicitur pravum cor hominis quod inhabitat diabolus, unde in Isaia: Puer ablactatus, mittens manum in cavernam reguli; id est Christus, postquam ablactatus fuerit, extrahet hominem a daemonis potestate, etc.; vel Christus ejiciens diabolum in caverna reguli, id est ab homine pravo quem inhabitat Lucifer qui dicitur regulus; unde magister Adamus 8 : Anguem forat in maxilla, Christus hamus et armilla. In cavernam reguli Manum mittit ablactatus, Et sic fugit exturbatus Vetus hospes saeculi. Hamus; dicit, juxta illud: Quis capiet Leviathan hamo, ad idem dicit magister: Manum mittit ablactatus, etc.
 
 
-[0735D] {#pl.210.0735d}
+[735D] {#pl.210.735d}
 Cedrus, proprie, unde legitur in lib. Reg. quod Salomon fecit templum de cedris Libani. Dicitur angelus, unde Isaias: Quid faciet virgula deserti, cum movebitur cedrus paradisi? id est: Quid faciet homo peccator in die judicii quando sic tremebunt angeli; et alibi de Lucifero dicitur: Cedri non fuerunt altiores illo in paradiso, id est angeli. Dicitur etiam aliquis ex altatus in terrenis honoribus, unde in Psalmo: Vidi impium superexaltatum et elevatum sicut cedrus. Cedrus radicata ad modicum utilis est, eradicata vero magnam affert utilitatem; sicut aliquis potens in terrenis inutilis est, humiliatus vero per poenitentiam magnam confert utilitatem, unde in Psalmo: Vox Domini confringentis cedros. Dicitur aliquis habens potestatem super multos, unde in lib. Reg.: Carduus venit ad cedrum Libani, dicens: Da filio meo filiam tuam in uxorem; hoc dicit Joas rex Israel, qui valde potens erat, Amasiae regi Juda minus se potenti et cum eo pugnare volenti. Dicitur sanctus; quia sicut cedrus arbor procera et odorifera est et suo odore fugat serpentes: sic sanctus celsitudine virtutum eminet, bonae opinionis odorem mittit, verbo, opere et exemplo fugat serpentes, id est daemones; unde Cant.: Tigna domorum nostrarum sunt cedrina laquearia cupressina; et Psalmista: Justus ut palma florebit, sicut cedrus Libani multiplicabitur. Dicitur virtutes sanctorum, unde Ezechiel: Aquila magnarum alarum comedit medullam cedri, id est diabolus, qui dicitur aquila magnarum alarum propter subtilitatem suggestionum, comedit medullam cedri, id est abundantiam virtutum. Dicitur templum ex cedro coopertum, ut ponatur materia pro materiato, ut in praedicto exemplo, quantum ad litteram, aquila magnarum alarum dicitur Nabuchodonosor, propter multitudinem potentiae; qui comedit medullam cedri, id est templum destruxit de cedro coopertum et constructum, mediante Nabuzardan principe suo, etc.
 
 
-[0736C] {#pl.210.0736c}
+[736C] {#pl.210.736c}
 Censere significat numerare, unde legitur quod multa millia filiorum Israel recensita sunt, id est numerata. Secundum hoc census dicitur a censio, quia antiquitus pecunia tradebatur numero vel pondere, unde dicitur appropensa. Signat repetere, unde in oratione Natalis Domini dicitur: Recensita nativitas. Nota quod dicitur, recensita per i productum, et secundum hoc descendit a recensio, is, quod est quartae conjugationis; alii dicunt quod corripitur, et est supinum hujus verbi recenseo, es, quod est secundae conjugationis, et facit praeteritum recensui et supinum recensitum; alii dicunt recensetum et venit a recenseo, es, recensui, et secundum hoc potest dici recensita nativitas, i producto vel correpto.
 
 
-[0736D] {#pl.210.0736d}
+[736D] {#pl.210.736d}
 Cera, proprie, dicitur cor vel mens hominis per poenitentiam ad ignem charitatis emollita vel liquefacta, unde David: Factum est cor meum tanquam cera liquescens. Dicuntur mali, unde in Psalmo: Sicut cera quae fluit a facie ignis, sic pereant peccatores a facie Dei, et fluent a facie ignis gehennalis, etc.
 
 
-[0737A] {#pl.210.0737a}
+[737A] {#pl.210.737a}
 Cervix, proprie, dicitur superbia; unde in Deut. dixit Moyses populo Israel: Scio enim contentionem tuam et cervicem tuam durissimam; et in Psalmo: Dominus concidet cervices peccatorum. Dicitur potentia, unde in benedictionibus Jacob: Manus tua in cervicibus inimicorum tuorum. Dicitur etiam libertatis erectio, unde Job in persona Ecclesiae ait: Tenuit cervicem meam, confregit me, id est quam infirmus habui, discretio suae passionis inclinavit.
 Cervus, proprie, dicitur Christus, vel humana Christi natura, ut habetur in titulo: Deus, Deus meus, respice in me; dicitur ibi in fine psalmi David pro cerva matutina. Eleganter comparatur humana Christi natura cervae matutinae; quia, sicut cerva matituna surgens in mane, cornibus suis penetrat et pertransit dumeta, et constituit se super montium excelsa; sic Christus, mane surgens, a somno mortis transivit spineta poenarum et mortalitatis, et constituit se in excelso montis; quia post resurrectionem transiit in coelum, penetravit etiam dumeta, id est humanos defectus cornibus imposita divinitas evasit: ideo Christus comparatur cervae et non cervae, ut notetur quod humana natura inferior est divina, etc.
 
 
-[0737B] {#pl.210.0737b}
+[737B] {#pl.210.737b}
 Dicuntur etiam prophetae, unde in Cant.: Adjuro vos, filiae Jerusalem, per capras hinnulosque cervorum. Dicuntur etiam sancti, unde in Psalmo: Montes etiam excelsi cervis, et petra refugium erinaceis. Montes cervis sunt refugium, id est sancti qui tribulantur, recurrere debent ad montes excelsos, id est ad apostolos vel ad eorum exempla, petra, id est Christus, est refugium erinaceis, id est peccatoribus conversis et poenitentibus, qui sic hic figurantur per erinaceos propter ericii proprietatem. Dicitur neophytus vel perfectus secundum quod illud dupliciter exponitur: Quemadmodum desiderat cervus ad fontes aquarum; hoc enim exponitur de neophytis, quantum ad baptismum, vel de perfectis quantum ad vitam aeternam.
 
 
-[0737C] {#pl.210.0737c}
+[737C] {#pl.210.737c}
 Chamus, proprie, dicitur minor tribulatio, quia chamus non ita constringit fauces equi sicut frenum; unde per chamum minor tribulatio, per frenum major tribulatio intelligitur; unde in Psalmo: In chamo et freno maxillas eorum constringe, id est in minori et majori tribulatione. Dicitur minoratio potestatis, unde in lib. Reg. Dominus de Sennacherib ait: Ego ponam chamum in caput ejus, id est potestatem ejus diminuam, et hoc factum fuit cum angelus Domini in una nocte percussit Sennacherib, cum obsedisset Jerusalem, et occidit octoginta millia de exercitu ipsius regis.
 
 
-[0737D] {#pl.210.0737d}
+[737D] {#pl.210.737d}
 Character, figura. Dicitur imitatio Antichristi, unde in Apoc.: Et factum est vulnus saevum in homines ac pessimum qui habent characterem, id est qui imitantur bestiam, id est Antichristum. Dicitur susceptio sacramentorum, unde fideles dicuntur habere Christianae religionis vel fidei characterem
 
 
-[0738A] {#pl.210.0738a}
+[738A] {#pl.210.738a}
 Charitas virtus, unde Apostolus: Charitas non agit perperam. Dicitur etiam Deus, unde in Epistola canonica: Deus charitas est et qui, etc. Dicitur etiam signum charitatis, unde in Evangelio: Majorem charitatem nemo habet, id est majus signum charitatis.
 Cherubin, ordo angelorum; dicitur etiam plenitudo scientiae, unde David: Ascendit super cherubin, et volavit super pennas ventorum, quia quantacunque scientia sit praeditus aliquis, Deum comprehendere non potest; dicitur scientia divina referti, quia super illos ascendit Deus, id est ascendere dicitur super cherubin. Dicitur charitas, quia est plenitudo scientiae sine qua meritoria non est scientia vel perfecta, unde in Psalmo: Qui sedes super cherubin, manifestare coram Ephraim, etc. Dicitur imago angeli, unde in Exod.: Fecit Moyses duos cherubin ex auro ductili.
 
 
-[0738B] {#pl.210.0738b}
+[738B] {#pl.210.738b}
 Chorda, proprie, praeceptum Decalogi, unde in Psalmo: In psalterio decem chordarum psallite illi, id est adimplete Decalogum, qui designatur nomine decem chordarum, quia docet observantiam decem praeceptorum. Dicitur consonantia vocis et operis, unde in Psalmo: In chordis et organo. Dicitur virtus, unde super illum locum Isaias: Venter meus de Moab sicut cithara clamabit. Sicut cithara sonum compositum non emittit si una chordarum rupta fuerit, sic spiritualis venter prophetae dulce melos non resonabit si una chorda virtutum defuerit. Philosophorum quoque sententiae confirmant virtutes cohaerere, ut, si una defuerit, omnes deessent.
 
 
-[0738C] {#pl.210.0738c}
+[738C] {#pl.210.738c}
 Chorus proprie conventus aliquorum, unde Augustinus et Ambrosius: Te gloriosus apostolorum chorus. Dicitur chorea, unde legitur quod puellae ducebant choros. Dicitur organicum instrumentum, unde in Psalmo: In tympano et choro. Dicitur ordo, unde dicitur: Chorus angelorum eam suscipiat. Est nomen mensurae, unde in Luca: Quantum debes domino meo? qui ait: Centum choros [coros] tritici. Dicitur ventus, unde in Act. apostolorum ubi describitur Pauli naufragium, legitur quod illi qui erant cum Paulo in navi volebant . . . hiemare, portum Cretae respicientem ad Africum et Corum. Est etiam nomen loci, unde: Usus dedit ei stallum in choro et vocem in capitulo.
 
 
-[0738D] {#pl.210.0738d}
+[738D] {#pl.210.738d}
 Christus est nomen notum et exortum a Graeco Christus, quod interpretatur unctus; Christus enim Graece, unctus Latine, Messias Hebraice, et secundum hoc generaliter quilibet unctus oleo potest dici christus. In distincta vero significatione et specialiter sic appellantur in Veteri Testamento reges et sacerdotes quorum capita ungebantur; unde David ait nuntianti sibi mortem Saulis in lib. Reg.: Nunquid ausus fuisti manum mittere in christum Domini; item in Psalmo: Faciens misericordiam in christo suo David. Isti dicebantur christi in signum honoris et spiritualis gratiae, in unctione collatae. Christus restringitur quandoque ut soli sancti dicantur christi, non a materiali oleo inuncti, sed a spirituali, unde in Psalmo: Nolitetangere christos meos. Quandoque Christus dicitur antonomastice Filius Dei, Christus qui inunctus plenitudine gratiarum, unde Petrus in Matthaeo: Tu es Christus Filius Dei vivi, et notavit in nomine Christi trinitatem, scilicet inungentem Filium inunctum quantum ad humanitatem, Spiritum sanctum quo est inunctus. Nota quod Jesus fuit proprium nomen personae et fuit ab aeterno Jesus, quia persona fuit ab aeterno: hoc nomen Christus fuit agnomen, quia ab eventu habuit hoc nomen, quia ex tempore incoepit esse inunctus plenitudine gratiarum, de qua inunctione dicit Psalmista: Unxit te Deus, Deus tuus, oleo laetitiae, et ita non fuit ab aeterno Christus: cognomen fuit filius hominis vel filius virginis. Humana Christi natura dicitur Christus, unde Hieronymus: Qui negaverit Filium Dei assumpsisse Dominum nostrum Jesum Christum, anathema sit. Certe Dominus noster Jesus Christus non fuit assumptus sed assumens. Est sensus: Quicunque negaverit Filium Dei assumpsisse humanam naturam, secundum quam Dominus noster Jesus, id est Salvator et Christus, quia humana natura inuncta, divina inungens 9 non enim credibile est quod assumpserit personam hominis hominem, scilicet unum, scilicet humanam naturam, id est corpus et animam, anathema sit.
 
 
-[0739B] {#pl.210.0739b}
+[739B] {#pl.210.739b}
 Chrysolithus resplendet quasi aurum et emittit de se scintillas argenteas. Signat sapientes et charitativos et qui quod sciunt et intelligunt aliis in opere et sermone demonstrant, et hoc est scintillas emittere: chrysos enim aurum, et per aurum sapientia et charitas intelligitur quae est major omnibus virtutibus; de quo etiam in Apoc. legitur, etc.
 
 
-[0739C] {#pl.210.0739c}
+[739C] {#pl.210.739c}
 Chrysoprasus est purpurei coloris et interguttatus guttulis aureis, etc. Signat eos qui semper in tribulatione et labore passionum vitam suam ducunt manendo semper in charitate. Signat illos qui puri sunt, quod per aurum demonstratur. Chrysos aurum, prasus marrubium; per aurum puritas, per marrubium colorem viriditas fidei et candidatio castitatis denotantur; marrubium enim candidum est et viride: de hoc legitur in Apoc.
 Cibare, proprie, ut in Evangelio: Si esurierit frater tuus, ciba illum. Notat spiritualem refectionem, unde in libro Eccli.: Cibavit illum Dominus pane vitae et intellectus.
 
 
-[0739D] {#pl.210.0739d}
+[739D] {#pl.210.739d}
 Cibus, proprie, dicitur spiritualis Christi refectio, unde in Evangelio: Hic est cibus meus ut faciam voluntatem Patris mei; et: Alium cibum habeo manducare quem vos nescitis. Dicitur caro Christi, tam spiritualis quam materialis; unde in Evangelio: Caro mea vere est cibus. Dicitur spiritualis sapientiae refectio, unde in lib. Eccli.: Cibavit illum pane vitae et intellectus. Dicitur vita aeterna, Tobiae dixit angelus: Ego cibo invisibili; et in Evangelio: Ut edatis et bibatis.
 Cilicium, proprie, humana Christi natura propter poenae asperitatem, unde in Psalmo: Ego autem, cum mihi molesti essent, induebar cilicio; et alibi: Posui testamentum cilicium.
 
 
-[0740A] {#pl.210.0740a}
+[740A] {#pl.210.740a}
 Cincinnus vel cirrus dicitur proprie capillorum congeries vel intricatio quam solent deferre puellae. Dicuntur sancti sibi invicem conglutinati, unde in Cant.: Cincinni mei pleni sunt guttis noctium, quia sancti quandoque trahuntur amore terrenorum quae oculos rationis obtenebrant, et ideo dicuntur guttae noctium. Dicuntur etiam mali magnis inter se vitiis implicati, et qui sunt capilli specietenus, sed distorti ad illicita, unde sic potest exponi praedicta auctoritas.
 Cingulum, proprie, castitas; quia, sicut cingulum restringit fluxus vestium, nec sinit vagari huc vel illuc, sic castitas fluxum et motum concupiscentiarum stringit et refrenat, unde Salomon: Mulierem fortem quis inveniet? Per mulierem figuratur Ecclesia Dei quae venit audire sapientiam Salomonis, id est Christi pacifici, de finibus terrae. Et cingulum tradidit Chananaeo, id est Ecclesia Christo obtulit castitatem, et de hac dicitur in Luca: Sint lumbi praecincti. Dicitur etiam justitia; quia, sicut cingulum vestes ordinate tenet, sic justitia restringit superflua, tribuens unicuique quod suum est; unde Psalmista: Erit justitia cingulum.
 
 
-[0740B] {#pl.210.0740b}
+[740B] {#pl.210.740b}
 Cinis, proprie, homo ratione materiae, unde in Gen.: Memento quia cinis es. Dicitur homo ratione humilitatis, unde in Gen.: Dixit ad Deum Abraham: Quia semel coepi, loquar ad Dominum, cum sim pulvis et cinis. Dicitur poenitentia, unde dicitur: Cinis et cilicium sunt arma poenitentium; et Job in persona poenitentis dicit: Saccum consui super cutem meam, et operui cinere carnem meam. Dicitur miseria, unde in Psalmo: Quia cinerem tanquam panem manducabam. Nimis subtiles et inutiles inquisitiones de humana Christi natura dicuntur cinis, unde Amos: Ne ossa regis Idumaeae redigantur in cineres. Legitur in lib. Reg. quod rex Jerusalem cum rege Idumaeorum, qui erat ei tributarius, voluerunt obsidere civitatem Moabitarum eo quod Moabitae volebant a tributo resilire; rex vero Moab, non potens sufferre insultus obsidentium, voluit egredi per portam cum familia sua; rex autem Idumaeae, qui deputatus fuerat ad custodiam illius, viriliter restitit ei, nec permisit eum egredi, imo coegit eum in civitatem redire. Rex vero prae timore, ira succensus, summitatem muri ascendit, et ibi in conspectu totius obsidentis exercitus, proprium filium immolavit, quia speravit Hebraeos pietate moveri, quod videntes filii Israel ab obsidione recesserunt. Post multum vero temporis mortuus est rex Idumaeae. Moabitae vero, in vindictam illius facti, extraxerunt eum e sepulcro, et ossa ipsius combusserunt, et cineres disperserunt. Per regem Idumaeorum intelligitur Christus, quia ipse dixit ad Idumaeam: Extendam calceamentum in Idumaea; Idumaea enim interpretatur terra; per regem Moabitarum intelliguntur haeretici et eorum fautores; et est sensus: Ne ossa regis Idumaeorum redigerentur in cineres, id est in nimis subtiles et inutiles sententias de humana Christi natura excogitatas: hoc enim esset ossa regis Idumaei in cineres et in vanitates redigere. Per ossa enim subtiles et vanae quaestiones et inutiles et occultae sententiae intelliguntur, quae sparguntur a Moabitis, id est ab haereticis.
 
 
-[0741A] {#pl.210.0741a}
+[741A] {#pl.210.741a}
 Cinnamomum est species aromatica, interna contemplatio; quia cinnamomum est dulcissimi corticis, ideo significat internae contemplationis dulcedinem, unde in Cant.: Nardus, crocus, fistula, cinnamomum. Dicitur etiam bona fama sive opinio, unde: Sicut cinnamomum et balsamum.
 
 
-[0741B] {#pl.210.0741b}
+[741B] {#pl.210.741b}
 Circuire, proprie, omnia bona vel beneficia divina memoriae commendare, unde in Psalmo: Circuivi et immolavi, id est omnia beneficia divina memoriae dando pertractavi. Signat mente exquirere, ut: Omnes voluntates Dei homo adimpleat, secundum quam significationem potest exponi praedicta auctoritas: Circuivi, id est mentem meam exquisivi, ut omnes voluntates ejus adimplerem. Signat exempla praecedentium sanctorum circumspicere ut quilibet homo informet vitam suam, et hoc est: Circuivi et immolavi. Aliquando significat circumventionem vel daemonis suggestionem, unde dicit apostolus de diabolo: Circuit quaerens quem devoret, id est decipiat per suggestionem quos sibi incorporet; Et in Job Dominus ad Satan: Unde venis? et respondit: Circuivi terram, id est terrenos circumveni. Signat custodire, unde dicitur de praedicatoribus in Psalmo: Et famem patientur ut canes, id est famem patientur seminandi verbum Dei et convertendi subditos ad fidem; et circuibunt civitatem, id est custodiunt Ecclesiam. Signat considerare, unde in Cant.: Surgam et circuibo civitatem. Signat inhaerere terrenis rebus volubilibus, unde in Psalmo: In circuitu impii ambulabant. Signat vagari, unde Apostolus. Circuierunt in melotis, in pellibus caprinis, id est vagabantur de loco in locum.
 
 
-[0741C] {#pl.210.0741c}
+[741C] {#pl.210.741c}
 Circuitus, proprie, mutabilitas temporalium, unde in Psalmo: In circuitu impii ambulabant. Dicitur etiam humana Christi natura quae fuit mutabilis, in qua latuit divinitas quasi punctum immobile, unde David: Factus sum tanquam vas perditum, quoniam audivi vituperationem multorum commorantium in circuitu, id est Judaeorum qui in me tantum consideraverunt humanam naturam humanis defectibus mutabilem, nec pervenerunt ad punctum divinitatis. Dicitur etiam fallacia, unde in Psalmo: In circuitu impii ambulabant.
 
 
-[0741D] {#pl.210.0741d}
+[741D] {#pl.210.741d}
 Circulus proprie cum quaelibet pars aequaliter distat a centro. Dicitur nitor eloquii quo utitur haereticus qui, ut falsitatem suam velet, utitur splendore verborum ut decipiat corda simplicium, unde Salomon: Circulus aureus in naribus suis, mulier pulchra et fatua; haeretica pravitas velat fatuitatem colore verborum. Dicitur refrenatio, unde Dominus loquens ad Job ait: Nunquid pones circulum in naribus ejus, id est nunquid potes refrenare diabolum sicut et ego. Dicitur circumvolutio, unde solet dici: Istud cantatur per circulum anni. Dicitur terminus vel rotunditas, unde: Evangelium hoc praedicatur per circulum orbis, id est per circulares partes vel terminos orbis.
 
 
-[0742A] {#pl.210.0742a}
+[742A] {#pl.210.742a}
 Cithara, proprie, significat Filium Dei qui fuit cithara moriendo; quia cithara resonat ab inferiori; psalterium resurgendo, quia psalterium resonat a superiori; gloria ascendendo, unde in Psalmo: Exsurge, gloria mea, exsurge, psalterium et cithara. Dicitur tempus tribulationis, unde David: Confitebor tibi in cithara, Deus. Deus meus, id est in tempore tribulationis. Dicitur etiam servitium pro terrenis, psalterium servitium pro aeternis, unde Psalterium jucundum cum cithara. Dicitur carnis mortificatio, unde in Psalmo: Laudate eum in psalterio et cithara, id est in mentis devotione et carnis mortificatione. Dicitur carnis exsultatio, unde Job: Versa est in luctum cithara mea. Dicitur passio, unde Isaias: Venter meus ad Moab et cithara clamabat.
 
 
-[0742B] {#pl.210.0742b}
+[742B] {#pl.210.742b}
 Cito notat imminentiam temporis. Aliquando notat totum tempus usque ad diem judicii, unde in Apoc.: Quae oportet fieri cito, id est in praesenti tempore. Omne enim tempus praesentis vitae comparatum aeternitati, quasi unius horae parvissimum est momentum.
 
 
-[0742C] {#pl.210.0742c}
+[742C] {#pl.210.742c}
 Civitas, proprie, Ecclesia militans, unde in Psalmo: Gloriosa dicta sunt de te, civitas Dei; et alibi: Latera aquilonis civitas Regis magni, et iterum: Magnus Dominus noster et laudabilis nimis in civitate, etc. Dicitur mundus iste, unde ibidem: In civitate munita.
 Dicitur conventus malorum, unde in Apoc.: Cecidit Babylon, civitas illa magna. Dicitur vita aeterna, unde in Psalmo: Jerusalem quae aedificatur ut civitas, etc. Dicitur anima cujuslibet fidelis, ut in Psalmo: Ut disperderem de civitate Domini, id est de anima fideli, omnes operantes iniquitatem, id est omnes malas cogitationes, quae sunt mali cives. Dicitur infernus, unde in Psalmo: Quis deducet me in civitatem munitam? Infernus civitas munita dicitur, quia ante passionem Christi nullus egrediebatur. Dicitur congregatio infidelium; unde Isaias: Ego Dominus et civitatem non ingredior, id est congregationem infidelium.
 
 
-[0742D] {#pl.210.0742d}
+[742D] {#pl.210.742d}
 Clamare, proprie, quandoque significat mentis devotionem, unde dixit Dominus ad Moysen, in Exod.: Quid clamas ad me? et in Dan. legitur quod Susanna clamavit ad Dominum. Quandoque rei evidentiam, unde dixit Dominus ad Cain, in Gen.: Vox sanguinis fratris tui clamavit ad me de terra, id est evidens est factum facinus tuum nec indiget clamore accusatoris, unde Augustinus: Evidentia patrati sceleris non indiget clamore accusatoris. Quandoque significat orationem, unde in Psalmo: Clamavi ad te, Domine, et exaudi. Quandoque auxilii invocationem, unde in Psalmo: De finibus terrae ad te clamavi. Quandoque mentis perfectionem, unde in Psalmo: Clamavi in corde meo. Quandoque audaciam vel animositatem, unde Dominus ad Isaiam: Clama, ne cesses, id est audacter praedica; et alibi: Vox clamantis. Et dixi: Quid clamabo? Omnis caro fenum.
 
 
-[0743A] {#pl.210.0743a}
+[743A] {#pl.210.743a}
 Clamor, proprie, signum evidens et manifestum ad quod resurgent omnes qui mortui sunt ante diem judicii, unde in Evangelio: Media nocte clamor factus. Dicitur etiam illa vox quae profertur in die judicii, unde Sophon.: A prima porta erit clamor et ululatus a secunda; [a prima] scilicet a visu, quando videbunt se detrudendos in abyssum inferni; erit clamor a secunda, scilicet ab auditu erit ululatus, quando audient illud verbum horribile: Ite, maledicti. Dicitur etiam religio, unde David: Clamor meus in conspectu ejus; et alibi: Intellige clamorem meum. Dicitur manifestatio sive evidentia peccati, unde Dominus ad Abraham, in Gen.: Clamor Sodomorum venit ad me; et alibi: Publicaverunt peccata sua ut Sodoma, etc.
 
 
-[0743B] {#pl.210.0743b}
+[743B] {#pl.210.743b}
 Claritas, proprie, dicitur divina natura, unde in Joanne: Pater, clarifica Filium tuum claritate quam habui antequam mundus fieret. Dicitur nobilitas, unde in quadam prosa: Clara ex stirpe David.
 Clavus, proprie, dicitur verbum Dei, unde: Verba sapientium sunt quasi stimuli in altum defixi. Dicitur amor hujus saeculi, unde Salomon: Clavus clavo retunditur, id est amor hujus saeculi amore Domini excluditur.
 
 
-[0743C] {#pl.210.0743c}
+[743C] {#pl.210.743c}
 Clerus proprie conventus clericorum, et est nomen collectivum, et dicitur clerus a cleros Graece, quod sors Latine, unde dicuntur clerici, id est sorte Dei electi; et secundum aliam translationem, quia clerus interpretatur sors, ponitur hoc nomen cleri pro hac dictione sortes, unde: In manibus tuis cleri mei, ubi nos dicimus sortes mei. Dicitur Novum vel Vetus Testamentum quasi per sortem datum, quia per gratiam Dei, quae sorti comparatur, unde in Psalmo: Si dormiatis inter medios cleros, pennae columbae deargentatae, et posteriora dorsi ejus in pallore auri, vel virore auri; construe sic: O vos praedicatores, si dormiatis, id est per contemplationem quiescatis, inter medios cleros, id est in consideratione et intelligentia utriusque Testamenti, Novi scilicet et Veteris, vos eritis pennae columbae spiritualis, id est Ecclesiae, quibus ipsa sustentatur, quae dicitur columba propter multiplices proprietates columbae quibus pennis mediantibus ad superiora progreditur; pennae dico deargentatae, id est propter eloquentiam argento comparatae; argentum enim sonorum metallum est. Et posteriora dorsi ejus, id est perfecti qui sunt in Ecclesia, scilicet activi qui sustinent pondus diei et aestus pro subditis suis, sunt posteriora dorsi ejus, id est Ecclesiae, et isti sunt in pallore auri vel virore auri, in charitate perseverantes.
 
 
-[0744A] {#pl.210.0744a}
+[744A] {#pl.210.744a}
 Clibanus, proprie, ardens conscientia, unde in Psalmo: Pones eos ut clibanum ignis in tempore vultus tui, id est facies eos ardentes in conscientiis, et hoc in tempore vultus tui, id est vultuositatis tuae, cum apparebis in judicio vel in die judicii. Dicitur cumulus feni, unde in Evangelio: Si fenum quod hodie viret, cras in clibanum mittitur, Deus sic vestit . . . . Signat etiam quamlibet gravem poenam ut Haec dies judicii erit clibanus. Signat diabolum, unde in Thren.: Pellis nostra est velut clibanus a facie tempestatum, id est carnalitas nostra, id est diabolus.
 Clypeus, proprie, diaboli repugnatio, unde de sancto praedicatore sub equi nomine dicitur: Super ipsum sonabit pharetra, vibrabit hasta et clypeus; pharetra, occulta pravorum imaginatio contra equum Dei, id est contra praedicatorem disputatio. Ergo super praedicatorem pharetra vibrat, hasta et clypeus, quia pravorum consilia perstrepunt aperte, unde exoritur disputatio [qua] quasi clypeo praedicatori resistitur.
 
 
-[0744B] {#pl.210.0744b}
+[744B] {#pl.210.744b}
 Coelum aer dicitur, unde in Psalmo: Aves coeli comederunt illud. Dicitur firmamentum, unde in Gen.: Vocavit Deus firmamentum coelum, id est firmamentum quod est coelum. Dicitur coeleste judicium, unde in Job, Domino interrogante, scriptum est: Nunquid nosti ordinem coeli? Coeli ordinem nosse est supernarum dispositionum occultas praedestinationes videre. Dicitur immensitas divina, unde in Isaia de diabolo dicitur: Ascendam in coelum, id est immensitatem divinam, et similis ero Altissimo. Dicitur coelestis vita, unde in Job de hypocrita dicitur: Si ascenderit usque ad coelum superbia ejus, quasi sterquilinium in fine perdetur. Superbia hypocritae usque ad coelum ascendere dicitur, quia ejus elatio vitam coelestem agere videtur, sed quasi sterquilinium in fine perdetur, quia de morte in tormenta deducetur. Dicitur sacra Scriptura, unde in Isaia dicitur: Coelum sicut liber plicabitur, et hoc tempore Antichristi, quia tunc nullus erit expositor sacrae Scripturae; et in Psalmo: Extendens coelum sicut pellem; per coelum sacra Scriptura signatur nobis, et sol sapientiae, et luna scientiae, et antiquis Patribus stellae exemplorum atque virtutum lucent. Istud coelum sicut pellis extenditur, quia per scriptores suos carnis lingua formatum, ante oculos nostros per verba doctorum exponendo displicatur; per aquas angeli designantur, unde in Psalmo: Qui tegis aquis superiora ejus; hujus coeli superiora Dominus tegit aquis, quia ea quae de natura divinitatis vel de aeternis gaudiis narrat, nobis adhuc nescientibus, solis angelis in secreto sunt cognita. Coelum ergo et coram nobis extenditur, et tamen aquis superiora ejus teguntur, quia quaedam sacri eloquii jam nobis per apertionem spiritus patent, et quaedam, quae solis angelis possunt esse manifesta, nobis adhuc servantur. Dicitur etiam Deus, unde in Psalmo: Posuerunt in coelum os suum. Dicitur sanctus, unde in Psalmo: Qui habitat in coelis irridebit eos; et alibi: Dominus de coelo sedes ejus. Dicuntur coeli apostoli, unde in Psalmo: Coeli enarrant gloriam Dei. Dicitur Ecclesia, unde in Apoc.: Factum est silentium in coelo. Dicitur vita aeterna, unde in quadam antiph.: Gaudent in coelis animae sanctorum. Dicitur empireum coelum, unde in Gen.: Creavit Deus coelum et terram, id est mundanam machinam. Dicitur ratio, unde in Evangelio: Fiat voluntas tua sicut in coelo et in terra, id est fac ut sicut ratio nostra est tibi obediens, ita sensualitas, quod erit in futuro. Dicitur incorporea substantia, unde in Pentateucho: In principio creavit Deus coelum et terram; coelum, id est spiritualia, scilicet et angelicam naturam; et corporalia, scilicet materiam omnium corporum. Dicitur mens humana, unde in Psalmo: Veritas de terra orta est, et justitia de coelo prospexit, id est confessio de mente. Moraliter dicitur Christus, unde David: Dominus de coelo prospexit super filios hominum, etc. Coeli dicuntur angeli, unde in Psalmo: Elevata est magnificentia tua super coelos, id est super angelos. Dicitur Spiritus sanctus vel operatio Spiritus sancti, unde Apostolus in secunda Epistola ad Cor.: Primus homo de terra est terrenus, secundus homo de coelo coelestis ad regnandum, id est operatione coelesti vel Spiritus sancti; vel de coelo, id est coelestis naturae, quia divinae et humanae.
 
 
-[0745B] {#pl.210.0745b}
+[745B] {#pl.210.745b}
 Coena, proprie, evangelica doctrina; unde in Evangelio de patrefamilias legitur qui fecit coenam magnam et vocavit multos. Dicitur communicatio corporis et sanguinis Domini vel ipsum sacramentum Eucharistiae, unde Paulus: Convenientibus vobis in unum, jam non est Dominicam coenam manducare, etc.
 
 
-[0745C] {#pl.210.0745c}
+[745C] {#pl.210.745c}
 Cognoscere dicitur Deus per scientiam, unde David: Tu cognovisti omnia novissima et antiqua. Dicitur Deus per approbationem, unde in Psalmo: Domine, probasti me et cognovisti me, id est approbasti sessionem meam, id est humiliationem in passione, et resurrectionem meam, id est glorificationem in resurrectione. Dicitur Deus per causam, unde in Gen. dixit Dominus ad Abraham: Nunc cognovi quod times Dominum, id est cognoscere feci; et alibi: Cognovi te ex nomine. Dicitur Deus per aeternam beatitudinem, unde Apostolus: Tunc cognoscam sicut cognitus sum. Dicitur homo cognoscere per carnale commercium, unde in Gen.: Cognovit Adam uxorem suam. Dicitur animal cognoscere per imaginem, unde in Jer.: Milvus et hirundo cognoverunt tempus adventus sui: Israel autem me non cognovit.
 
 
-[0745D] {#pl.210.0745d}
+[745D] {#pl.210.745d}
 Colare, proprie, unde quidam versificator ait: Scit bene colare culicem, glutire camelum, Qui de justitiis praecipit tollere velum. Notat reprobare vel purgare, unde in Evangelio dicitur de Scribis et Pharisaeis: Colant culicem et deglutiunt camelum, id est minora peccata reprobant et confitentur et purgant; majora vero retinent et faciunt.
 Colere, proprie, frequentare, unde dicitur: Colo domum, id est frequento. Notat celebrare, unde: Festum tale colitur, id est celebratur. Notat debitum cultum Deo exhibere, unde Apostolus: Creaturam potius coluerunt quam Deum. Nota quod apud grammaticos haec eadem distinctio habetur, unde versus: Agros, rus, formam, superos colit atque parentes, Hos arat, hoc habitat, ornat, honorat, amat.
 
 
-[0746A] {#pl.210.0746a}
+[746A] {#pl.210.746a}
 Colligere, proprie, removere, unde in Evangelio: Mittet Dominus angelos suos messores, et colligent de regno ejus omnia scandala, id est de Ecclesia removebunt omnia nociva. Signat ecclesiasticam unionem ducere, unde in Evangelio: Qui non colligit mecum, dispergit. Notat acquirere, unde in Evangelio: De fructu colligent vitam aeternam, id est acquirent. Notat probare, unde: In decretis hinc colligitur, id est probatur; et Boetius: Omnis logica aut diffinit, aut dividit, aut colligit, id est probat.
 
 
-[0746B] {#pl.210.0746b}
+[746B] {#pl.210.746b}
 Collis, proprie, dicitur superbus, unde in Luc.: Omnis vallis implebitur, et omnis mons et collis humiliabitur; per vallem humiles, per montes et colles superbos habemus, etc. Dicuntur minus perfecti in Ecclesia, unde in Evangelio, de die judicii: Tunc dicent montibus: Cadite super nos; et collibus: Cooperite nos; per montes intelliguntur hic magis perfecti, per colles minus perfecti. Dicuntur apostoli et vicarii eorum propter eminentiam virtutum, unde in Psalmo: Montes exsultaverunt ut arietes, et colles sicut agni ovium. Dicitur sacrae Scripturae excellentia, unde in Joele: In illa die: stillabunt montes dulcedinem, et omnes colles fluent lac, id est sacra Scriptura diversa pocula propinat. Dicitur vita aeterna propter eminentiam gloriae, unde inter benedictiones Jacob, in illa scilicet quam fecit Joseph, dicitur: Benedictiones patris tui confortatae sunt benedictionibus patrum ejus, donec veniret desiderium collium aeternorum, id est aeterna vita desiderata a sanctis, quae per colles significatur et dicitur multipliciter propter diversitatem beatitudinum, etc.
 
 
-[0746C] {#pl.210.0746c}
+[746C] {#pl.210.746c}
 Collum, proprie, dicitur praedicator, quia sicut per materiale collum trajicitur cibus, ita praedicatio in stomachum mentis auditorum; unde de Ecclesia in Cant. dicitur: Collum tuum sicut turris eburnea propter candorem castitatis; in collo guttur, in gutture vox est; per collum ergo sanctae Ecclesiae sacra eloquia designantur. Dicitur superbia, unde in Prov.: Sublimium colla propria virtute calcavi, id est humiliavi. Dicitur discretio humana, unde in Dan.: Dabitur torques collo ejus, id est humanae discretioni remuneratio dabitur.
 
 
-[0746D] {#pl.210.0746d}
+[746D] {#pl.210.746d}
 Coluber, proprie, Antichristus, unde in Gen.: Dan coluber in via, cerastes in semita. Dicitur diabolus, unde in Job: Et obstetricante manu ejus, eductus est coluber tortuosus. Dicitur autem draco, unde devorat negligentes, aspis cum occulte percutit, avis cum per superbiam decipit, basiliscus cum palam venenat, leo cum persequitur violenter. Dicitur etiam Achab pater Ezechiae, unde legitur quod de radice colubri nascetur regulus, id est de rege Achab Ezechias qui subjugabit sibi hostes.
 
 
-[0747A] {#pl.210.0747a}
+[747A] {#pl.210.747a}
 Columba, proprie, dicitur Ecclesia; unde in Cant.: Columba mea, dilecta mea in foraminibus petrae, in caverna maceriae; et alibi: Oculi tui columbarum; et in Psalmo: Si dormiatis inter medios cleros, pennae columbae, quia Ecclesia dicitur columba propter multiplices columbae proprietates. Dicitur aliquis sanctus propter simplicitatem, unde in Psalmo: Quis dabit mihi pennas sicut columbae? et alibi: Et quasi columbae ad fenestras suas. Dicitur Deus, unde in Jer.: Deserta facta est terra a facie irae columbae, id est a praesentia irae Domini. Columba namque valde simplex animal est, et quia in nullo Domini furoris inaequalitas serpit, furorem Domini iram nominavit, ut diei discretionis vim imperturbabilem demonstraret, etc
 
 
-[0747B] {#pl.210.0747b}
+[747B] {#pl.210.747b}
 Columna, proprie. Dicitur donum Spiritus sancti; quia, sicut materiale aedificium sustentatur materialibus columnis, ita spirituale aedificium donis Spiritus sancti tanquam spiritualibus columnis; unde: Sapientia aedificavit sibi domum, excidit columnas septem, id est humanam naturam aedificavit sibi Filius Dei domum, et in ea excidit dona Spiritus sancti, quod insinuat Isaias, dicens: Egredietur virgo de radice Jesse, etc., et requiescet super eum Spiritus Domini. Dicitur etiam quilibet contra diaboli tentamenta fortis, unde in Domino dicitur: Qui vicerit, faciam illum columnam in templo Dei. Nam quisquis in Dei opere recta intentione firmatur, columna in structura fabricae spiritualis erigitur; vel in hoc templo, quod est Ecclesia, positus sit, et utilitati et decori, etc. Columnae dicuntur quatuor evangelistae, unde Dominus ad Moysem in Exod.: Facies columnas quatuor et bases earum, vestitas argento: in argento claritas divini sermonis accipitur, per bases doctores sanctae Ecclesiae intelligimus, per quatuor columnas quatuor evangelistarum dicta intelligi oportet; dicuntur summi Ecclesiae praedicatores super quos in coelestibus crescens universa spiritualis fabricae structura surgit, unde in Job: Columnae coeli contreniscunt; sed iste tremor non est poenalis, nec timoris, sed admirationis. Dicuntur apostoli, quia primitiva Ecclesia innitebatur in apostolis tanquam in columnis, unde in Psalmo: Confirmavit columnas ejus, id est apostolos. Dicuntur specialiter Petrus et Joannes, unde dicitur in Act. quod Apostolus veniens Jerusalem neminem invenit nisi Petrum et Joannem qui erant columnae Ecclesiae. Dicuntur angeli, unde Job: Columnae coeli contremiscunt ante Deum, id est angeli. Dicitur sanctus, unde: Ego in altissimis habitabo, Sapientia dixit, et thronus meus in columna nubis, id est in sancto, qui est columna Ecclesiae; quem obumbrat nubes, id est gratia Spiritus sancti. Dicitur prophetia: est enim lex Mosaica tanquam basis supposita, prophetia vero statuitur vel columna vel super basim, Evangelium vero tanquam epistylium: unde post legem addita est prophetia tanquam columna, post prophetiam Evangelium capitellum.
 
 
-[0748A] {#pl.210.0748a}
+[748A] {#pl.210.748a}
 Coma, proprie. Dicuntur coma fideles Christo adhaerentes et in ejus ornatum credentes, unde in Cant.: Comae ejus sicut elatae palmarum, etc.
 Comedere, proprie, delere vel destruere; unde in Psalmo de Chaldaeis dicitur: Comederunt Jacob, id est destruxerunt Judaeos descendentes a Jacob. Significat occidere, unde David: Zelus domus tuae comedit me, id est invidia Judaeorum Synagogae occidit me. Significat pati vel compati, unde in eodem exemplo secundum aliam expositionem ut sit sensus: Amor Synagogae invitavit me passioni vel incendit me amore charitatis ad passionem Synagogae. Quandoque notat spiritualem incorporationem, unde in glossa de Christo legitur quod non comedit nisi unum latronem tempore passionis, id est Ecclesiae incorporavit. Quandoque notat ecclesiasticam unionem, unde in Joanne: Nisi comederitis carnem, id est nisi fueritis de unione ecclesiastica, non habebitis vitam in vobis. Quandoque notat spiritualem cibum, unde Sap.: Qui edunt me, adhuc esurient, etc.
 
 
-[0748B] {#pl.210.0748b}
+[748B] {#pl.210.748b}
 Compes, proprie, miseria saeculi vel culpa; unde in Psalmo: Ut audiret gemitus compeditorum. Dicitur etiam divinum praeceptum, unde in Psalmo: Ad alligandos reges eorum in compedibus, id est in praeceptis Dei; et Salomon ait: Injice pedes tuos in compedes, id est in praecepta Dei, etc.
 Con, inseparabilis praepositio; semper notat completionem, quod patet in his nominibus: contritio, confessio, contristatus. Potest etiam concomitantiam notare, ut sit sensus contristatus, id est cum alio tristatus. Notat pluralitatem, unde contristatus, id est pluribus tristatus; conturbatus, id est pluribus turbatus.
 
 
-[0748C] {#pl.210.0748c}
+[748C] {#pl.210.748c}
 Concubina, proprie, anima quae non caste, id est vera dilectione Deo servit, sed pro terrena commoditate aut humana laude, unde: Sexaginta sunt reginae et octoginta concubinae, in Cant.
 Concupiscere, quandoque notat ferventissimum motum caliditatis, unde in Psalmo: Concupiscit et deficit. Quandoque notat primum motum concupiscentiae, unde Apostolus: Quod nolo hoc concupisco, id est primis motibus moveor ad concupiscentiam, non ad actum vel consensum. Quandoque consensum et actum, unde in lege: Non concupisces rem proximi tui; et Apostolus: Nesciebam concupiscentiam esse peccatum, nisi lex diceret: Non concupisces, id est primos motus concupiscentiae non produces ad actum vel ad consensum. Quandoque primum motum rationis, unde in Psalmo: Concupivit anima mea desiderare justificationes tuas. Nota quod primus motus rationis in existente in peccato mortali non exstinguitur, vult enim homo existens in mortali peccato malum: facit etenim, sed vellet facere bonum vel velle bonum; vult velle esse bonum sed non vult esse bonus, quod provenit primo motu rationis qui ad effectum non producitur propter mortale peccatum; unde in praedicto exemplo: Concupivit anima mea, etc.; non dicit desiderat, sed concupivit desiderare; loquitur enim in persona peccatoris. Et ad illud idem facit illud Pauli: Velle bonum adjacet mihi, ex primo motu rationis qui in me exstingui non potuit, perficere autem non invenio ex velle naturae, nisi adsit velle gratiae.
 
 
-[0749A] {#pl.210.0749a}
+[749A] {#pl.210.749a}
 Conferre, id est dare vel ligare, unde in quibusdam orationibus dicitur: Deus dignetur nobis conferre gratiam suam. Notat prodesse, unde dicitur: Nihil mihi contulit haec medicina, id est profuit. Notat colloqui, unde legitur in Evangelio de euntibus in Emmaus: Qui sunt hi sermones quos confertis ad invicem? Notat ponere, unde in Jure: Contulerunt se ad arbitros, id est posuerunt. Notat symbolizare, id est portionem ponere; unde ponentes in duodena dicuntur conferre, et Credo in Deum dicitur Symbolum, id est collectio apostolorum, a sin quod est simul, et bolus quod est portio, quia unusquisque apposuit in eo partem suam. Signat etiam congregare, unde in Bucolic.: Contuleruntque greges Corydon.
 
 
-[0749B] {#pl.210.0749b}
+[749B] {#pl.210.749b}
 Confessio exactionis est quae ex coactione provenit, ut illa qua daemones confessi sunt Filium Dei, dicentes: Jesu, Fili Dei vivi, utquid venisti ante tempus torquere nos? Dicitur desperationis quae ex desperatione provenit, ut illa qua confessus est Judas: Peccavi tradens sanguinem justum, etc.; et Cain ait: Major est iniquitas mea quam ut veniam merear. Dicitur poenitudinis quae ex poenitudine, id est poenitentia procedit, de qua Jacobus in sua canonica Epistola: Confitemini alterutrum peccata. Dicitur confessio laudis qua confitemur Dei bonitatem, unde in Psalmo: Confitemini Domino quoniam bonus.
 
 
-[0749C] {#pl.210.0749c}
+[749C] {#pl.210.749c}
 Confiteri, aliquid fateri vel profiteri et non negare, unde dicitur de Joanne in Evangelio: Confessus est et non negavit, id est professus est. Notat universaliter omnia peccata confiteri; nullus enim confiteri dicitur, nisi omnia peccata confiteatur; unde Jacobus: Confitemini alterutrum peccata vestra. Notat materiam laudis divinae praestare, unde David: Confiteantur tibi, Domine, omnia opera tua. Notat laudare, unde in Psalmo: Confitebor tibi, Domine, in todo corde meo; et alibi: Confitemini Domino quoniam bonus. Notat etiam gratiarum actionem, ut inquit Joannes episcopus super homiliam Matth., Confitebor tibi, Domine Deus.
 
 
-[0749D] {#pl.210.0749d}
+[749D] {#pl.210.749d}
 Confundere notat confusionem naturae vel aliquarum rerum commistionem ubi utraque corrumpitur, ut fit in hydromelite quod fit ex aqua et melle. Quandoque notat permistionem personae, unde Athanasius: Neque confundentes personas, ut Sabellius, neque substantiam separantes, ut Arius. Quandoque notat confusionem erubescentiae, unde Paulus: Spes autem non confundit, id est spes humana de Christo nullum facit erubescere. Quandoque confusionem poenitentiae quando aliquis de peccato confunditur, unde David: Confundantur et erubescant. Quandoque confusionem damnationis, unde in Psalmo: In te, Domine, speravi, non confundar.
 Considerare significat intelligere, unde Abdias Considera opera tua; et in Cant. amoris: Nolite me considerare, quod fusca sum, etc. Dicitur videre, unde: Qui finxit oculum, non considerat. Dicitur insidiari, unde David: Ipsi consideraverunt me; et alibi: Considerat peccator justum.
 
 
-[0750A] {#pl.210.0750a}
+[750A] {#pl.210.750a}
 Consilium, proprie, dicitur suggestio; unde in Psalmo: Beatus vir, qui non abiit in consilio impiorum. Dicitur consensus, unde in benedictionibus Jacob dicitur Simeon et Levi: In consilium vestrum non veniat anima mea. Dicitur judicium, unde in Psalmo: Ideo non resurgent impii in judicio, neque peccatores in consilio justorum; quia judicium non debet fieri sine consilio, judicium consilium dicitur. Dicitur humilis Christi adventus ab ipso Dei Filio cum summa dispensatione factus, unde in Psalmo: Consilium inopis confudistis. Dicitur praeceptum arctius, unde Apostolus: De virginibus praeceptum Domini non habeo: consilium autem do. Dicitur deliberatio, unde David: Quandiu ponam consilia in anima mea. Dicitur donum Spiritus sancti, unde Isaias: Spiritus consilii et fortitudinis. Dicitur etiam illud quod subjacet consilio, unde Psalmista: Comprehenduntur in consiliis quibus cogitant.
 
 
-[0750B] {#pl.210.0750b}
+[750B] {#pl.210.750b}
 Constare, proprie. Quandoque notat compositionem, unde Augustinus: Sicut homo constat ex anima et corpore, ita Christus ex Deo et homine. Quandoque notat constantiam, unde in Paralip.: Constantes estote, videbitis. Quandoque immobilitatem, unde in lib. Reg.: Constat ex agro lentis. Quandoque comparationem, unde communiter dicitur: Quantum constitit hoc vas? Quandoque manifestationem vel certitudinem, unde dicitur: Hoc constat, id est certum et manifestum est.
 
 
-[0750C] {#pl.210.0750c}
+[750C] {#pl.210.750c}
 Consul, proprie. Dicitur angelus; unde Job: Nunc dormiens silerem, et somno meo quiescerem, cum regibus et consulibus terrae, quia nisi homo peccasset cum angelis quiesceret; angeli recte consules vocantur qui spirituali reipublicae consulunt, dum nos sibi ad regnum aeternum socios jungunt, quia, ipsis nuntiantibus, voluntatem Conditoris agnoscimus, et in eis procul dubio consultum ab hac angustia nostrae tribulationis invenimus.
 Conterere, proprie, damnare; unde Jeremias: Duplici contritione conteres eos, Domine, id est damnabis in corpore et anima; et alibi: Super quem ceciderit lapis, conteret. Signat poenitere, unde David: Cor contritum et humiliatum.
 
 
-[0750D] {#pl.210.0750d}
+[750D] {#pl.210.750d}
 Contingere, id est evenire: Contigit autem ut moreretur mendicus. Notat pertinere, unde in Luca de filio prodigo: Da mihi portionem substantiae quae me contingit, id est quae ad me pertinet. Significat tangere, unde in Levit.: Contingebant se parietes templi, id est tangebant. Quandoque notat habitudinem cognationis, unde dicitur: Isti contingunt se in primo gradu.
 Contra proprie notat contrarietatem, unde in Job: In omnibus his non peccavit Job labiis suis neque stultum quid contra Deum locutus est. Notat etiam rei praesentiam, unde David: Peccatum meum contra me est semper, id est coram me in facie, quia peccatum debeo semper in memoria habere, etc. Quandoque notat materiam, unde Job: Contra folium quod a vento rapitur, id est in folio. Quandoque proprietatis rei inhaerentiam, unde Job: Scribis enim contra me amaritudines, id est poenas amaras infligis. Quandoque notat coram, unde in Psalmo: Tota die verecundia mea contra me est, id est coram me est verecundia mea.
 
 
-[0751A] {#pl.210.0751a}
+[751A] {#pl.210.751a}
 Contritio. Est contritio poenitentium, unde in Psalmo: Cor contritum et humiliatum Deus. Est contritio perfectorum, unde in Cant.: Quae est ista quae ascendit . . . . et universi pulveris; per pulverem contritio figuratur. Dicitur contritio malorum in praesenti, unde in Psalmo: Contritio et infelicitas in viis eorum, etc. Dicitur contritio malorum in futuro, unde Jeremias: Duplici contritione contere eos, etc.
 
 
-[0751B] {#pl.210.0751b}
+[751B] {#pl.210.751b}
 Convenire, proprie, consentire, unde David: Astiterunt reges terrae, et principes convenerunt in unum. Signat pactum facere, unde Matthaeus: Serve nequam, nonne ex denario convenisti mecum? Signat in causam trahere, unde Augustinus: Vos, inquam, convenio, o Judaei. Signat competere vel aptari, unde a vulgo: Haec vestis convenit isti, etc.
 Cophinus proprie vas contextum ex foliis palmarum et junco, unde in Evang.: et impleverunt duodecim cophinos fragmentorum. Dicitur immunditia vitae, unde in Psalmo: Manus ejus in cophino servierunt et in operibus peccati Pharaoni, id est diabolo, etc.
 Cor proprie. Dicitur anima humana, unde in Psalmo: Qui finxit sigillatim corda eorum, id est qui singulis creat animas, et est contra eos qui dicunt animas per traducem infundi, imo quotidie creat animas, et creando infundit et infundendo creat. Dicitur ratio, unde David: Cor meum conturbatum est in me. Dicitur voluntas, unde in Evangelio: De corde exeunt adulteria, furta. Dicitur cogitatio, unde Psalmista: Scrutans corda et renes Deus. Dicitur intellectus, unde in Exod.: Diliges Dominum Deum tuum ex toto corde tuo. Dicitur etiam cor Jerusalem, unde in Evangelio: Sicut fuit Jonas in ventre ceti, sic erit Filius hominis in corde terrae, id est intra Jerusalem sepultus, quae dicitur cor terrae, quia est in medio terrae, scilicet inter occidentem et orientem, non inter plagam septentrionalem et australem. Dicitur etiam superior animi potentia qua contemplatur Deum et coelestia quae variis censentur nominibus. Dicitur intellectus, intelligentia, intellectualitas, unde: Intellectus solius Dei est et admodum paucorum hominum.--Accedet homo ad cor altum, et ad illud fuit raptus Paulus. Dicitur Filius Dei ut in eodem exemplo secundum aliam expositionem, et erit alia littera: Accedet homo ad cor altum, id est divina et humana natura simul accedunt in Christo. Dicitur profunditas vitiorum, unde in Psalmo: Transferentur montes in cor maris; vel cor maris dicuntur minores in gentibus ad quos convertendos transferentur montes, id est praedicatores, etc.
 
 
-[0751D] {#pl.210.0751d}
+[751D] {#pl.210.751d}
 Coram, quandoque notat praesentiam rei, unde in lib. Sapientiae: Et si coram hominibus. Notat rei contrarietatem, unde legitur de filio prodigo: Pater peccavi in coelum, id est contra coelum, et coram te, id est contra te. Quandoque approbationem, unde Apostolus: Providemus enim bona non solum coram Deo, id est ut Deus approbet, sed etiam coram omnibus hominibus, id est ut homines approbent.
 
 
-[0752A] {#pl.210.0752a}
+[752A] {#pl.210.752a}
 Cornu, proprie. Dicitur humana Christi natura; sicut enim cornu in eminentiori parte corporis habet locum, et est durius carne et mollius osse, et cum eo animal ventilat animalia sibi nociva; sic Christus de eminentiori genere naturae humanae assumpsit sibi carnem, et est dignior omni humana natura, et inferior divina secundum humanitatem. Et Christus cornu, id est humana natura, ventilavit omnes inimicos suos, tam visibiles quam invisibiles, unde in Cant. Zachariae: Erexit cornu salutis nobis in domo David pueri sui, id est familia David. Dicitur brachium crucis, unde Habac.: Cornua in manibus ejus, et est hypallage, id est manus Christi in cornibus, id est in brachiis crucis. Cornua vel superbia potestas terrena, unde in Psalmo: Cornua peccatorum confringam. Dicuntur bona opera justi, scilicet virtutes, unde David: Et exaltabuntur cornua justi, id est virtutes Christi, quibus tanquam cornibus ventilat inimicos. Dicitur repugnatio vel insultus inimicorum, unde in Psalmo: Erue animam a cornibus inimicorum, id est Judaeorum. Dicitur eminentia, unde in Psalmo: Constituite diem solemnem . . . , usque ad cornu altaris. Dicitur abundantia, unde Isaias: Plantavi vineam meam, id est Ecclesiam vel Synagogam, dicit Pater dilecto meo, id est Jesu Christo, in cornu filio olei, id est in abundantia plenitudinis gratiarum quam habuit Christus, qui dicitur filius olei, id est charitatis, quae per oleum significatur. Dicitur regnum, unde in Apoc.: Vidi de mari bestiam . . . , habentem capita septem et cornua decem, id est Antichristum qui subjugabit sibi decem regna mundi. Dicitur Spiritus sanctus vel donum Spiritus sancti, unde legitur quod Joannes vidit anum habentem septem cornua, id est septiformem Spiritum sanctum vel septem dona Spiritus sancti.
 
 
-[0752D] {#pl.210.0752d}
+[752D] {#pl.210.752d}
 Corona, proprie, unde in lib. Mach.: Ornaverunt faciem templi coronis aureis. Dicitur vita aeterna, unde Jacobus: Beatus vir, qui suffert tentationem, etc.; quia sicut victori datur corona, ita triumphantibus in Christo datur vita aeterna. Dicitur elatio superbiae, unde Isaias: Vae coronae superbiae ebriis Ephraim. Dicitur sublimitas gloriae, unde Isaias: In die illa erit Dominus exercituum corona gloriae. Dicitur ordo sanctorum, unde in Psalmo: Posuisti, Domine, super caput ejus coronam de lapide pretioso, quia sancti sunt quasi lapides in corona Christi. Dicitur tempus gratiae, unde David: Benedices coronae anni benignitatis tuae, etc.
 Corpus, proprie. Dicitur corpus Christi; unde in Evangelio: Ubi fuerit corpus, et congregabuntur aquilae, id est in empireo cum Christo erunt sancti renovati sicut aquilae. Dicitur Ecclesia, unde Apostolus: Nos sumus unum corpus. Dicitur bonum opus, unde in Evangelio: Si oculus tuus, id est intentio, simplex fuerit, totum corpus tuum lucidum erit. Dicitur universitas peccati, unde Paulus: Destruatur corpus peccati. Signat perfectionem et plenitudinem propter soliditatem, unde Apostolus: In quo habitat plenitudo divinitatis corporaliter, id est solide, plene et perfecte. Signat conjugem, unde in Apostolo: Qui fornicatur, in corpus suum peccat, id est contra honorem conjugis.
 
 
-[0753A] {#pl.210.0753a}
+[753A] {#pl.210.753a}
 Corruptio proprie putredo, unde in Psalmo: Nec dabis sanctum tuum videre corruptionem. Dicitur vulneratio, unde David: Quae utilitas in sanguine meo, dum descendo in corruptionem? Dicitur peccatum, unde in Psalmo: Corrupti sunt et abominabiles facti sunt. Dicitur defloratio, unde in passione Nerei et Achillei: Cum Deus omnia potest, non potest de corrupta facere virginem.
 
 
-[0753B] {#pl.210.0753b}
+[753B] {#pl.210.753b}
 Cortex, proprie, sanctus qui non erubescit passionem Christi, unde in Sir hasirim: Genae tuae sunt cortex mali punici, quia doctores sanctae Ecclesiae qui sacram Scripturam exponunt, memoriam habent passionis Christi, non solum credendo sed etiam imitando. Dicitur litteralis sensus, unde in Job: Qui mandebant herbas et arborum cortices: cortices arborum comedunt, qui in sacris voluminibus solam litterae superficiem venerantur, nec quidquid de spirituali intellectu custodiunt, cum nihil in verbis Dei amplius, ubi hoc quod exterius audierunt, esse suspicantur. Dicitur bene inchoantis opus, unde secundum aliam expositionem: Et mandebant herbas et arborum cortices; herbas comedere est minima praecepta vel opera non servare; cortices arborum mandere est majora praecepta vel bona opera contemnere.
 
 
-[0753C] {#pl.210.0753c}
+[753C] {#pl.210.753c}
 Cortina, proprie, fidelis, unde in Apoc.: Qui audit, dicat: Veni, et cortina cortinam trahat, id est fidelis fidelem aedificat, quod significabatur per cortinas in Veteri Testamento ansulis hyacinthinis connexas quod una tracta aliae sequebantur.
 Corvus, proprie. Dicitur gentilitas; unde in Job, Domino Job interrogante, dicitur: Quis praeparavit corvo escam suam, quando pulli ejus clamant ad Deum? per corvos pullosque eorum gentilitas in gratia ex peccatorum fuligine designatur; pullis corvorum esca datur, cum desideria eorum nostra conversatione reficiuntur. Isti corvo (?) esca fuit praeparata, quando ipsum Ecclesia ad fidem suam convertit. Dicitur praedicator sanctus, unde Salomon: Oculum qui subsannat patrem, et qui despicit partum matris suae, effodiant illum corvi de torrentibus. Qui Dei judicia contemnunt, subsannant Patrem; qui sanctae Ecclesiae praedicationem derident, partum matris despiciunt; sancti vero praedicatores, dum fluentis sacrae Scripturae istos impugnant, qui corvi de torrentibus oculos eorum, id est rationes exstinguunt, qui corvi ideo dicuntur, quia per gratiam humilitatis se peccatores esse cognoscunt. Dicitur praedicator mercenarius. Corvus tria habet: raucam emittit vocem, est niger, utitur cadaveribus; sic praedicator mercenarius raucus efficitur, vel quia non valet vel quia non vult, quia praedicat favore terreni emolumenti. Niger est fuligine peccatorum, utitur terrenis honoribus qui cadaveribus comparantur; unde Psalmista: Et pullis corvorum invocantibus eum; pulli corvorum dicuntur praelatorum mercenariorum subditi. Dicitur etiam corvus aliquis extenuans carnem suam per abstinentiam et in servitutem redigens, unde in Cant.: Comae tuae sicut elatae palmarum, nigrae sicut corvus, id est sicut illi macerantes carnem fuligine tribulationum sunt denigrati; de simili nigredine legitur in Sir hasirim: Nigra sum, sed formosa, filiae.
 
 
-[0754B] {#pl.210.0754b}
+[754B] {#pl.210.754b}
 Costa, proprie. Dicitur animi sensus, unde: Attenuet fames robur ejus, et inedia invadat costas ejus; invadit inedia costas quando, omni spirituali refectione subtracta, sensus mentis deficiunt et cogitationes suas regere vel tueri non possunt: costae uniuscujusque sunt sensus animae qui latentes cogitationes muniunt; inedia invadit iniqui costas, quia fames interna sensus mentis extenuat ut cogitationes suas nullatenus regat. Nam, dum sensus mentis obtusi fuerunt, cogitationes ad exteriora prodeunt, et quasi costis infirmantibus, ea quae in occulto sana latere poterant, foras viscera funduntur.
 Cras aliquando notat futurum, unde in Genesi: Cras respondebit mihi, id est in futuro. Aliquando ponitur pro incerto, unde curare de crastino, id est de incerto. Aliquando notat sequentem annum, unde Christus in Evangelio ait: Ego hodie et cras daemonia ejicio et sanitates perficio, id est primo et secundo anno meae praedicationis faciam miracula, tertia die consumor, id est tertio anno moriar et resurgam.
 
 
-[0754C] {#pl.210.0754c}
+[754C] {#pl.210.754c}
 Crassitudo, proprie, pinguedo. Dicitur etiam charitas, unde Isaias: Audite audientes me, et delectabitur in crassitudine anima vestra. Dicitur mors martyris, quae ideo dicitur crassitudo, quia, sicut crassitudo fecundat terram, ita mors unius sancti fecundat Ecclesiam, et per mortem unius multi convertebantur ad vitam; unde in Psalmo: Sicut crassitudo terrae erupta est super terram. Dicitur superbia, unde Job: Operuit faciem ejus crassitudo, id est superbia excaecat mentem humanam.
 
 
-[0754D] {#pl.210.0754d}
+[754D] {#pl.210.754d}
 Crater, proprie. Dicitur praedicator qui aliis propinat poculum salutis; unde in Cant.: Umbilicus tuus sicut crater tornatilis, etc.
 Creare proprie ex nihilo aliquid facere, quando scilicet materia et forma creantur insimul, unde potest dici Deus creator, opus ejus creatio. Dicitur res creata creatura, quasi concreatura, quia simul materia et forma creantur, unde in Genesi: In principio creavit Deus coelum et terram. Dicitur plasmare vel procreare, unde in Genesi: Creavit Deus cete grandia. Dicitur recreare, unde in Psalmo: Dixit et facta sunt; ipse mandavit, et creata sunt, id est recreata. Signat innovare, unde Isaias: Creo coelum novum et terram novam, id est innovo. Signat permittere, unde Isaias: Faciens pacem et creans malum, id est permittens. Signat exaltare, unde in lib. Reg. de David: Creavi te de nihilo, id est exaltavi te, etc. Signat gignere, unde dicit Sapientia: Ab initio et ante saecula creata sum; et alibi: Primo omnium creata est sapientia, id est genita; et sic exponit Hilarius: Hinc sumpsit fomentum erroris sui Arius, qui dicit Filium Dei non esse ab aeterno, sed creatum ante omnia temporalia.
 
 
-[0755A] {#pl.210.0755a}
+[755A] {#pl.210.755a}
 Creatura, proprie, homo, quia habet similitudinem cum omni creatura esse cum lapidibus, vivere cum herbis et arboribus, sentire cum brutis, ratiocinari cum angelis; unde in Evangelio: Ite, praedicate Evangelium omni creaturae. Dicitur sanctus propter quem facta est creatura, unde in Apoc.: Vanitati creatura subjecta est.
 
 
-[0755B] {#pl.210.0755b}
+[755B] {#pl.210.755b}
 Credere quandoque notat informem qualitatem, unde Jacobus in Epistola canonica: Daemones credunt, et contremiscunt, et secundum hoc fides est perceptio rerum cum assentatione sine causarum cognitione. Quandoque notat virtutem fidei, id est fidem operantem per dilectionem, unde in Evangelio: Qui crediderit et baptizatus fuerit, salvus erit. Quandoque notat sponsionem certi voti, unde patrinus respondet pro parvulo: Credo, id est istum crediturum spondeo. Quandoque notat certitudinem rei, unde Paulus: Scio cui credidi et certus sum; et in Psalmo: Credidi, propter quod locutus sum; hic credidi non notat fidem, sed certitudinem.
 
 
-[0755C] {#pl.210.0755c}
+[755C] {#pl.210.755c}
 Cribrare, proprie. Quandoque significat dejectionem in amorem terrenorum, unde Christus Petro dixit in Evangelio: Simon, ecce Satanas expetivit vos ut cribraret sicut triticum, et ut cogeret te descendere in amorem terrenorum vel inclinaret in appetitum terrenorum. Sicut triticum in cribro descendit dum cribratur vel residiat ( sic ), ita contigit de Petro, quia dejectus fuit in amorem terrenorum dum Christum negavit.
 Crocus, proprie. Dicitur divina Sapientia, unde in Epithalamio Christi et Ecclesiae: Nardus et crocus, fistula et cinnamomum. Crocus est aurei coloris, ideo significat divinam Sapientiam.
 
 
-[0755D] {#pl.210.0755d}
+[755D] {#pl.210.755d}
 Crus, proprie. Dicitur ille qui portat nomen Christi; unde in Cant.: Crura illius columnae marmoreae.
 Crux dicitur patibulum, dicitur carnis mortificatio; unde in Evangelio: Qui vult venire post me, abneget semetipsum, et tollat crucem suam. Dicitur fides vel praedicatio crucis, unde Apostolus: Absit mihi gloriari nisi in cruce Domini; dicitur etiam signum crucis.
 Crystallus, proprie. Dicitur obstinatus quem Deus aliquando convertit ad fidem; unde in Psalmo: Mittit crystallum sicut buccellas, quia obstinatum frequenter per gratiam sibi incorporat.
 Cubile, dicitur conscientia, unde in Psalmo: Exsultabunt sancti in gloria, laetabuntur in cubilibus suis. Dicitur luxuria vel torpor, unde Apostolus: Non in cubilibus et impudicitiis. Dicuntur malorum corda in quibus habitant daemones, unde in Cant.: A cubilibus leonum et a montibus pardorum, etc.
 
 
-[0756A] {#pl.210.0756a}
+[756A] {#pl.210.756a}
 Culmus, proprie, dicitur hypocrita; unde Osee: Culmus stans non est in eis germen, et non faciet farinam: culmus quippe germen non habet, cum hypocritae vita virtutibus caret; farinam culmus non facit, cum eis, qui in praesenti saeculo proficiunt nullum boni operis, fructum reddit.
 Cum, praepositio, quandoque notat rerum pluralitatem vel diversitatem, et tenetur copulative, ut ibi in catalogo creaturarum: Benedicamus Patrem et Filium cum sancto Spiritu, id est Spiritum sanctum. Quandoque notat auctoritatem vel dignitatem illius rei cui adjungitur, ut ibi: Qui tecum vivit et regnat, auctoritas intelligatur penes Patrem et ne minor intelligatur Filius; non evenit econtrario, unde in Psalmo: Tecum principium, ut sit sensus: O Fili, tecum est mecum principium cum Spiritu sancto qui est splendor sanctorum. Quandoque notat contrarietatem, unde in Apoc.: Factum est silentium in coelo, dum committeret draco bellum cum Michaele, id est contra Michaelem. Quandoque notat identitatem rei, unde in lib. Sap.: Qui cum tranquillitate omnia judicas, id est in judicio es tranquillus. Quandoque notat abundantiam proprietatis, unde in Psalmo: Venient cum exsultatione. Quandoque notat habitum, unde in Josepho legitur quod uxor Agrippae venit cum magna ambitione, id est cum magno apparatu. Quandoque concomitantiam loci, unde in Evangelio: Ancilla dixit Petro: Nunquid et tu cum illo eras? Quandoque temporis concomitantiam, unde in Luca legitur quod Anna vixit cum viro suo a virginitate sua septem annos. Quandoque notat temporis instantiam. Quandoque notat in compositione personarum diversitatem et substantiae identitatem, ut Filius est consubstantialis Patri, id est ejusdem naturae cum Patre. Similiter cum dico Filius est coaeternus Patri, id est cum eo aeternus. Quandoque notat conformitatem naturae, unde dicitur: Filius est consubstantialis Patri. Quandoque notat utilitatem vel profectum rei, unde in cant. Zachariae: Ad faciendam misericordiam cum patribus nostris. Quandoque auctoritatem, ut ibi: Filius est coaeternus Patri. Raro enim dicitur: Pater est coaeternus Filio. Similiter: Haec statua similis est Hectori, non tamen dicitur: Hector est similis huic statuae; et vere haec dictio cum easdem habet significationes in compositione quas habet in appositione.
 
 
-[0756D] {#pl.210.0756d}
+[756D] {#pl.210.756d}
 Cum, adverbium, aliquando notat tempus, unde in Joanne: Cum venerit Paracletus, etc. Quandoque notat causam et tempus simul, unde in Psalmo: Confitebuntur tibi cum benefeceris ei. Quandoque tenetur adversative, unde in Evangelio dicit centurio: Cum ego homo sum sub potestate constitutus. Similiter: Cum esset Deus, factus est homo. Et nota quod sequente hac dictione tamen, cum semper ponitur adversative. Quandoque conjunctive vel consecutive, unde in Joanne: Cum gustasset, noluit bibere. Quandoque tenetur copulative, ut: Cum Socrates currit, Plato disputat; igitur Socrates currit et Plato disputat.
 
 
-[0757A] {#pl.210.0757a}
+[757A] {#pl.210.757a}
 Cuneus, proprie, prophetarum, unde in lib. Reg.: Cuneus prophetarum venit obviam Eliseo. Dicitur acies in bello, unde in Vita sancti Martini: Disposuit cuneos, in acie; et alibi: Hostium cuneos penetrabo securus. Et dicitur cuneus ratione similitudinis; est enim cuneus latus a superiori parte, acutus ab inferiori, et sic in cuneis acierum, nam in persona ( sic ) parte ponitur.
 Cur notat aliquando finalem causam vel ratiocinativam, unde gloriosa Virgo mater Filio suo: Fili, cur vel quid fecisti nobis sic? et in Job: Cur faciem tuam abscondis? Quandoque notat causam impulsivam quae alicui convenit, unde Dominus: Mulier, quid ploras? Causa impulsiva est qua aliud subitanee fit, ut verecundia causa est ruboris, timoris, palloris; unde dicitur: Cur pallet iste? Quandoque notat auctoritatem, unde in Evangelio: Cur ergo baptizas, si non es Christus neque propheta, id est qua auctoritate vel praesumptione.
 
 
-[0757B] {#pl.210.0757b}
+[757B] {#pl.210.757b}
 Curare notat curam et sollicitudinem, unde in Evangelio: Nolite curare de crastino. Quandoque notat curationem et sanationem, unde Dominus per prophetam: Curavi Babylonem, et non est curata, id est de curantibus nihil omisi quantum ad me, nec tamen est curata. Et sic ibi notat curam et diligentiam medentis, ut sensus sit: Curam adhibui, non tamen curavi. Signat purgare, unde dicitur: Cura triticum, cura domum.
 Currere, proprie, unde in Evangelio: Joannes cucurrit citius Petro. Significat transire stadium hujus vitae, unde Apostolus: Sic currite per stadium hujus vitae ut comprehendatis bravium aeternae vitae. Quandoque notat impetum et sollicitudinem male agendi, unde in Psalmo: Si videbas furem, currebas cum eo.
 
 
-[0757C] {#pl.210.0757c}
+[757C] {#pl.210.757c}
 Currus, proprie, voluptas saeculi, vel vana gloria, vel pompa saecularis, unde in Psalmo: Hi in curribus et hi in equis. Dicitur exercitus bonorum, unde in Psalmo: Currus Dei decem millibus multiplex. Dicitur conventus malorum, unde in Cant.: Equitatui meo in curribus Pharaonis. Dicitur similitudo currus, unde in lib. Reg.: Vidit Eliseus currum igneum. Dicitur angelorum exercitus, unde: Vidi currus et equites eorum.
 
 
-[0757D] {#pl.210.0757d}
+[757D] {#pl.210.757d}
 Cursus, proprie. Dicitur status praesentis vitae; unde Apostolus: Cursum consummavi, fidem servavi. Dicitur fluxus nostrae mortalitatis, unde in Psalmo: Et erit tanquam lignum quod plantatum est secus decursus aquarum. Dicitur spatium majus diaeta, unde Vegetius De re militari: Spatium diaetae exercitus sunt tantum duodecim milliaria; si autem una die amplius procedat exercitus, non est diaeta sed cursus, et in hac significatione sumitur in Lucano, unde Lucanus: . . Gelidas cursu superaverat Alpes, cucurrerat per Alpes.
 Custos, proprie. Dicitur Deus, unde Isaias: Quid de nocte est vox Idumaeorum in captivitate existentium et clamantium: Quid erit de nocte nostra, o custos, id est de miseria nostra, o Deus. Cum Judaei sint a captivitate liberati a Domino, qui custos est hominum. Quid disposuisti de nocte? id est de recta captivitate. Quibus respondit custos: Venit mane, id est liberatio vestra, et nox captivitatis recedit. Si quaeritis per clamorem, quaerite per devotionem: convertimini per fidem et venite per bonam operationem. Vel potest intelligi de patribus Veteris Testamenti qui erant in ora inferni clamantibus: Custos, quid de nocte? id est quid erit de nostra miseria? Respondit custos: Venit mane tempus liberationis, id est tempus gratiae, fugit nox culpae, poenae et ignorantiae. Si quaeritis ore, quaerite corde: convertimini et venite. Dicitur etiam alibi Christus custos, unde in Evangelio dictum est ei: Samaritanus es tu et daemonium habes, unde consensit se esse Samaritanum, quod interpretatur custos. Dicitur praelatus Ecclesiae, unde in Cant. amoris: Invenerunt me custodes civitatis, id est Ecclesiae, cum quaererem dilectum meum. Dicitur angelus, unde Isaias: Super muros tuos constitui custodes. Praeest angelus custos provinciae civitati hominum, et sic de similibus.
 
 
-[0758B] {#pl.210.0758b}
+[758B] {#pl.210.758b}
 Cutis, proprie. Dicitur mollities infirmitatis, unde in Thren. per Jeremiam de Nazaraeis dicitur: Adhaesit cutis eorum ossibus, aruit, et facta est quasi lignum: per ossa duritia fortitudinis, per cutem mollities carnis exprimitur. Cutis ergo adhaerere ossibus dicitur, quia ab eis prava sentientibus infirmitas vitii duritia virtutis putatur. Infirma enim sunt quae faciunt, secundum elationis fiduciam decepti, fortibus ea suspicionibus jungunt. Et quo de se magna sentiunt ea, eo ab se nequitiam emendari contemnunt, unde sequitur: Aruit, et facta est quasi lignum, culpa quippe eorum tanto insensibilior redditur, quanto apud eos laudabilis habetur. Dicitur etiam peccatum carnis, unde Job in persona poenitentis: Saccum consui super cutem meam, et operui cinere carnem meam: per saccum et cinerem poenitentia, per cutem et carnem peccatum carnis intelligitur. Cum ergo quidam post lapsum carnis ad poenitentiam redeunt, quasi saccus super cutem consuitur, et cinere caro operitur, quia culpa carnis per poenitentiam tegitur, ne indiscreti judicii examine ad ultionem videatur. Dicitur etiam de his qui in sanctae Ecclesiae corpore exteriori curae deserviunt, unde Job: Cutis mea aruit et contracta est, in sanctae Ecclesiae corpore; quippe qui solis exterioribus curis deserviunt congrue cutis vocantur, quae nimirum cutis arescendo contrahitur; quia mentes carnalium cum praesentia diligunt, quae quasi juxta posita concupiscunt, ad futura tendere, per pusillanimitatem nolunt, qui, dum internae spei pinguedine negligunt ut attrahantur, arefiunt; quia si eorum corda desperatio non siccaret, nequaquam aestus haec pusillanimitatis attraheret. Cutis ergo arescens contrahitur cum cor, rebus exterioribus deditum atque ex desperatione siccatum, in auctoris sui amorem non tendit sed in semetipso, ut ita dixerim, rugosa cogitatione replicatur.
 
 
-[0758D] {#pl.210.0758d}
+[758D] {#pl.210.758d}
 Cymbala proprie dicuntur parvae campanae quae acutum reddunt sonum. Dicuntur etiam illi qui praedicant ore et dissonant opere a praedicatione, unde de talibus dicit Apostolus quod ipsi sunt aes sonans et cymbalum tinniens. Dicuntur etiam spirituales fidelium concordiae, unde David: Laudate eum in cymbalis bene sonantibus. Dicuntur laudes ineffabiles quae ore plenarie exprimi non possunt, unde: Laudate eum in cymbalis jubilationis.
 
 ### D
 
 
-[0760A] {#pl.210.0760a}
+[760A] {#pl.210.760a}
 D
 
 
-[0759] {#pl.210.0759}
+[759] {#pl.210.759}
 Daemonium proprie significat unum daemonem, unde Judaei de Christo in Joanne: Nonne benedicimus nos, quia daemonium habes. Nota quod daemon interpretatur sciens, et a daemone venit daemonium, et secundum hoc tam boni angeli quam mali possunt daemones dici, id est scientes. Ipse enim Deus dicitur daemon, unde in Asclepia: Qui in praesenti nolunt credere verbis, in futuro cogentur credere poenis; transibunt enim ad summi judicis potestatem, id est Dei, unde boni angeli dicuntur calodaemones a calo, id est bonum, id est bona scientes, et bene, quia in bonos usus convertunt scientiam suam; mali vero daemones dicuntur cacodaemones a caco quod est malum, quia male scientia sua utuntur. Dicitur etiam diabolus, quia, quamvis omnis sciens potest dici daemon, restringitur tamen ad significandum malignos spiritus tantum, ut per antiphrasim daemones dicantur, quia in pravos usus scientiam suam convertunt. Quandoque daemonium notat multitudinem daemonum, unde in Luca: Erat Jesus ejiciens daemonium et illud erat mutum, ab effectu, quia obsessum hominem reddebat mutum. A quo cum Christus quaereret quomodo vocaretur, respondit daemonium: Legio mihi nomen est, quasi dicat: Multi sumus. Dicitur etiam peccatum mortale, unde legitur in Marco quod Christus ejecit a Maria Magdalena septem daemonia, id est septem peccata mortalia, quae proveniunt ex daemonis suggestione, sine quibus raro est mulier delicati corporis. Dicitur manifesta et gravis tentatio, unde in Psalmo: A sagitta volante, etc., et daemonio meridiano. Hic notantur quatuor genera tentationum. Aperta et levis cum dicitur: A sagitta volante in die, id est ab aperta et levi tentatione a negotio perambulante in tenebris, id est ab occulta et levi tentatione; ab incursu, id est ab occulta et gravi; et daemonio meridiano, id est ab aperta et gravi. Dicitur etiam luxuria, unde in Evangelio: Hoc genus daemonii non ejicitur nisi in oratione et jejunio, et dicitur daemon, quia difficile recedit, et quia frequenter per hanc diabolus decipit, et quia aliis vitiis materiam praestat.
 
 
-[0759D] {#pl.210.0759d}
+[759D] {#pl.210.759d}
 Damnare, proprie, damnum inferre, unde: Iste damnatur poena pecuniaria. Notat etiam aeterna poena punire, ut in hoc exemplo: Qui venisti salvare perditos, noli damnare redemptos in corpore et anima.
 Dare, proprie, proferre cum utilitate, unde David: Dedit vocem suam, mota est terra. Dicitur gignere, unde Joannes: Sicut Pater habet vitam in semetipso, sic dedit et Filio, id est genuit Filium vitam habentem in semetipso. Notat discernere vel dividere, unde in Eccle.: Da partes septem, necnon et octo, id est distingue inter Vetus Testamentum et Novum. In Veteri enim Testamento patres deservierunt septenario, patres Novi Testamenti deservierunt octonario. Notat datum manifestare, unde Apostolus: Propter quod Deus dedit illi nomen, id est manifestavit ei datum in resurrectione, quod nulli alii datum est; et alibi in Evangelio: Data est mihi omnis potestas in coelo et in terra, id est manifestatum est me habere potestatem in coelo et in terra.
 
 
-[0760B] {#pl.210.0760b}
+[760B] {#pl.210.760b}
 David, dicitur Christus, unde in titulo hujus psalmi: Deus, Deus meus, in fine psalmi David pro susceptione et assumptione matutina, ibi enim hoc nomen David, sumitur in designatione Christi; dicitur poenitens, ut in titulo hujus psalmi ubi dicitur in fine psalmi David: pro octava: hic enim hoc nomen sumitur in designatione poenitentis. Dicitur populus sub lege Mosaica constitutus, ut in titulo illius psalmi: Usquequo, Domine, oblivisceris; in fine psalmi David: hic enim per David Judaicus populus intelligitur, Christi adventum exspectans.
 De, quandoque notat locum, ut ibi in Psalmo: De post fetantes accepit me. Notat tempus, unde David: De die in diem salutare ejus. Notat auctoritatem vel efficientiam, unde in Symbolo: Qui conceptus est de Spiritu sancto, id est auctoritate operis Spiritus sancti. Notat materiam, unde ibidem: Natus de Maria virgine; et in Cant.: Fecit sibi ferculum de lignis Libani. Notat originem, unde in Symbolo: Deum de Deo, lumen de lumine. Notat decisionem, unde in Evangelio: Ramos caedebant de arboribus. Notat integritatem, unde Apostolus: Si dicat auris: Non sum de corpore, nunquid non est de corpore, id est de corporis integritate. Notat sermonem fieri de aliquo, unde Christus in Evangelio: Unus ex vobis me traditurus est; hoc autem dixit de Juda. Notat causam finalem, unde Joannes: Cum venerit Paracletus, arguet mundum de peccato, id est pro peccato. Notat causam quasi formalem, unde De adipe iniquitatis. Notat exinanitionem vel humiliationem, unde: Christus descendit de coelis. Notat transitum de statu in statum, unde in Evangelio: Nemo ascendit in coelum nisi qui descendit de coelo.
 
 
-[0760D] {#pl.210.0760d}
+[760D] {#pl.210.760d}
 Decor, proprie, dignitas immortalis, unde in Psalmo: Dominus regnavit, decorem indutus est, id est dignitatem immortalitatis. Dicitur species et pulchritudo virtutum, unde in Psalmo: Domine, dilexi decorem domus tuae, id est Ecclesiae. Dicitur conventus sanctorum qui sunt diadema Christi et corona, unde Isaias: Regem in decore suo videbunt. Dicitur divinitas, unde in Isaia: Vidimus eum non habentem speciem neque decorem, id est divinitatem.
 Dedicare, proprie rem alicui usui applicare, unde legitur in Deut. quod formidolosi non ibant ad bellum, et qui vineam de novo plantaverat, et qui uxorem duxerat et non humiliaverit ( sic ) eam, et qui domum aedificavit et non dedicavit, id est communi habitationi non deputavit. Dicitur consecrare, unde ecclesia dicitur dedicari, id est consecrari, quasi communi usui populi deputari. Dicitur glorificare, unde in titulo Psalmi Exsultate, qui talis est: Psalmus cantici in dedicatione domus David, quod intelligitur de glorificatione militantis Ecclesiae quam in futuro in corpore, id est anima, habebit.
 
 
-[0761A] {#pl.210.0761a}
+[761A] {#pl.210.761a}
 Deducere significat in altum ducere, unde in Psalmo: Deduc me in semita mandatorum tuorum; et alibi: Deduxit me super semitas justitiae, id est arctiora praecepta et perfectiora consilia quibus a [ f. in quorum] semitis pauci ambulant. Notat per diversa ducere, id est de bono in melius, scilicet de virtute in virtutem ducere, unde in lib. Sapientiae: Justum deduxit Dominus per vias rectas. Notat ducatum vel securitatem praestare, unde: Servi Pharaonis deduxerunt Abraham in exitu Aegypti, etc.
 
 
-[0761B] {#pl.210.0761b}
+[761B] {#pl.210.761b}
 Deficere notat proprie defectum corporis, unde in Evangelio: Et si dimisero eos jejunos, deficient in via. Deficere ab amore terrenorum, unde in Psalmo: Concupiscit, et deficit anima mea, tendens scilicet in atria Domini, id est anima mea deficiens a terrenorum area, tendit in atria Domini. Et David alibi: Deficit in salutare tuum anima mea; hujusmodi concupiscentiam et defectum non intelligit nisi Spiritus sanctus, sicut nec illud: Liquefacta est anima mea propter quadrigas Aminadab, id est amore et furore charitatis anima justi liquefacta est ita, sicut cera a facie ignis. Notat defectum in malo quo aliquis habet propositum faciendi malum, et non potest, in Psalmo: Defecerunt scrutantes scrutinio, id est Judaei defecerunt in consiliis et cogitationibus suis quibus Christum voluerunt delere. Notat defectum a bono, unde in Psalmo: Defecerunt oculi mei prae inopia; verba sunt Christi qui dicit oculi, id est apostoli, defecerunt in fide prae inopia animi.
 
 
-[0761C] {#pl.210.0761c}
+[761C] {#pl.210.761c}
 Delere, proprie, in divina pagina notat privationem effectus praedestinationis aeternae, quando aliquis deletur de libro vitae, unde in Exod. Moyses: Aut dimitte eis hanc noxam, aut dele me de libro vitae, etc. Nota quod liber vitae dicitur aeterna praedestinatio, quia, sicut in libro multa continentur, ita multi in aeterna praedestinatione; et sicut scribitur manu alicujus, ita aeterna praedestinatio facta auctoritate divina; in hoc libro scribitur quis duobus modis: quantum ad aeternam praedestinationem, et secundum hoc impossibile est aliquem deleri de libro vitae; quantum ad justitiam praesentem vel hominum opinionem, et secundum hoc aliquem possibile est deleri. Juxta duos modos scribendi duo dicuntur modi delendi, unus quantum ad aeternam reprobationem, alter quantum ad praesentem justitiam. De primo habemus, ut dicit Moyses: Obsecro te. Domine, aut dimitte eis hanc noxam, aut dele me de libro tuo quem scripsisti; quasi dicat: Sicut impossibile est me deleri de libro vitae, quantum ad aeternam praedestinationem, ita impossibile quin dimittes eis hanc noxam; videtur tamen quis posse deleri de libro vitae licet fuerit scriptus, quantum ad aeternam praedestinationem, secundum quod dicit Propheta: Deleantur de libro viventium, quod sic intelligendum: Deleti sunt et cum justis non scribantur, id est non sunt scripti. Secundo modo delendi multi delentur, quia, licet in praesenti videantur deleti, quantum ad praesentem justitiam et hominum opinionem sunt tamen praedestinati, ut fuit Paulus et omnes salvandi, quia, Exitus acta, finis non pugna coronat, quod ex hoc patet quia, quamvis Judas fuerit scriptus in libro vitae quantum ad praesentem justitiam, non tamen fuit scriptus quantum ad praedestinationem aeternam.
 
 
-[0762B] {#pl.210.0762b}
+[762B] {#pl.210.762b}
 Delictum large peccata et delicta comprehendit, id est commissiones non committendorum, quae proprie dicuntur peccata, unde in Psalmo: Delicta juventutis meae. Stricte vero dicitur delictum quando omittimus quod non debemus omittere, unde David: Delicta quis intelligit? quasi dicat: Aut rarus aut nullus; unde dicuntur delicta quasi derelicta. Dicuntur peccatum proveniens ex ignorantia, unde distinguitur inter hostiam pro delicto, quod peccatum ignorantiae appellatur, et hostiam pro peccato ex industria proveniente. Dicitur peccatum ex impotentia et infirmitate proveniens, et secundum hoc restringitur ad peccatum proveniens ex adipe iniquitatis; unde distinguitur inter hostiam pro peccato impotentiae, quod ibi delictum dicitur, et hostiam pro peccato iniquitatis. Dicitur etiam superbia, unde in Psalmo: Et emundabor a delicto
 
 
-[0762C] {#pl.210.0762c}
+[762C] {#pl.210.762c}
 Denarius est genus nummi valens decem nummos usuales vel cursales, unde in Evangelio: Utquid perditio haec? potuit enim venundari trecentis denariis. Dicitur vita aeterna, unde in Matth.: Nonne ex denario convenisti mecum. Nota quod vita aeterna dicitur a denario numero propter adimpletionem Decalogi; vel a denario nummo, quia in eo sunt duo, scilicet imago regis et nomen. Sic et sancti erunt in vita aeterna imago Christi quantum ad naturalia, et similitudo quantum ad gratuita, et habebunt sancti nomen Christi qui dicentur nomine Christi. Dicitur passio Christi vel Christus, unde in Apoc.: Bilibris tritici ex denario uno, id est sancti Veteris et Novi Testamenti, qui per triticum significantur, emuntur denario, id est per passionem Christi vel per Christum. Recte ergo sancti per frumentum significantur, quia sicut frumentum primo molitur, consequenter in pastam formatur, post in clibano coquitur, tandem ad mensam transfertur: sic sanctus in tribulatione molitur, in passione decoquitur, tandem ad mensam aeternae beatitudinis transfertur. Signat peccatum, unde in Evangelio legitur quod unus debebat quingentos denarios, alius quinquaginta. Non habentibus illis unde redderent, donavit utrisque, quod intelligendum est de peccato; unde diabolus dicitur exactor, qui primis parentibus mutuo dedit denarium et quotidie a nobis exigit.
 
 
-[0763A] {#pl.210.0763a}
+[763A] {#pl.210.763a}
 Dens, dicuntur maledicta verba vel detractiones, unde Psalmista: Dentes peccatorum, id est Judaeorum, o Christe, contrivisti, id est maledicta verba Judaeorum per passionem, resurrectionem et ascensionem tuam contrivisti; quia tunc, scilicet in resurrectione, obstructum est os loquentium iniqua. Mali praedicatores dicuntur dentes, etiam falsi praedicatores, unde in Job de Antichristo dicitur: Per gyrum dentium ejus formido, id est formido evenit per falsos praedicatores Antichristi qui circuibunt terram. Timebunt enim omnes praedicationem quam facient praedicatores Antichristi in gyro, id est circuitu, scilicet per diversas mundi partes. Dicitur persecutor, unde propheta: Infremuit contra me dentibus suis, id est persecutionibus; et loquitur Ecclesia de diabolo. Nota quod dicitur diabolus habere dentes quia comedit hominem per mortale peccatum, incorporat per pravam consuetudinem vel suggestionem dirigit in infernum per pravum finem. Dicitur prava suggestio, unde Job: Rugitus leonis, id est diaboli, vox et leaenae, id est Synagogae, quae adversus Christum intonuit, et dentes catulorum leonum, id est pravae suggestiones daemonum, contriti sunt. Dicitur opus malum, unde Job: Conterebam molam, id est peccatorem, et a dentibus ejus, id est a pravis operibus ejus, praedam auferebam, id est impediebam ne peccarent; vel a dentibus ejus praedam auferebam, id est mentem humanam liberabam quam homo per prava opera depraedatur. Dicitur etiam praedicator Ecclesiae, unde in Cant.: Dentes tui sicut grex tonsarum quae ascenderunt de lavacro, omnes gemellis fetibus; per dentes Ecclesiae praedicatores sanctos accipimus qui praedicationibus suis peccantium duritiam convertunt; qui non immerito detonsis ac lotis ovibus comparantur, quia innocuam vitam sumentes in lavacro baptismi, conversationis pristinae vellera vetusta deponunt. Dicitur apostolus, unde Job in persona Christi loquens, ait: Derelicta sunt tantummodo labia circa dentes meos. Quid enim per labia nisi locutio, quid per dentes nisi apostoli designantur. In passione ergo circa dentes labia derelicta sunt, quia adhuc quidem confabulari noverant, sed praedicare jam eum aut 10 infidelium vitia formidabant. Dicitur interius sensus sicut per Job dicitur: Quare lacero carnes meas dentibus meis? ac si patenter dicat: Cur interius sensibus carnalia si qua feriunt in me facta discussio, si meis spectatoribus prodesse non possunt.
 
 
-[0763D] {#pl.210.0763d}
+[763D] {#pl.210.763d}
 Deponere proprie a se aliud removere, unde in Act.: Deposuerunt vestimenta sua secus. Notat ab honore removere, unde beata Virgo Maria: Deposuit potentes. Notat ab onere carnis removere vel privare, unde dicitur sanctorum depositio, quia tunc removentur ab onere carnis vel privantur. Notat aliquid alicui commendare, unde Apostolus: Potens est depositum meum servare, id est animam. Notat cautionem dare, id est sponsionare, unde in Bucolicis: De grege non ausim quidquam deponere tecum. Notat deorsum ponere, unde in Evangelio: Deposuit Joseph corpus de cruce; potest ita poni in litteris: Ego deponam tecum pro centum mancis quod ita sit.
 
 
-[0764A] {#pl.210.0764a}
+[764A] {#pl.210.764a}
 Descendere dicitur Deus per assumptam humanitatem, unde in Evangelio: Nemo ascendit ad coelum nisi qui descendit de coelo. Dicitur descendere per angelorum apparitionem, unde in lege descendit Deus super tabernaculum Moysi. Notat punire per vindictae exsecutionem, unde in Gen.: Descendam et videbo, utrum peccata opere compleverint, id est puniam et poena probabo, scilicet per vindictam cognoscere faciam quod tale commiserunt peccatum. Notat revelare, unde in Gen.: Descendamus et confundamus linguas eorum, e t revelemus angelis ut descendant et confundant linguas eorum. Notat descendere per gratiae collationem, unde in Act. descendit Spiritus sanctus super apostolos. Nota quod Spiritus sanctus dicitur descendere quia significat descendisse, unde: Spiritus sanctus descendit corporali specie sicut columba in ipsum, id est columba quae apparuit in corporali specie signavit Spiritum sanctum descendisse in eum ab articulo Incarnationis, sed non tunc primum; et ideo dicitur descendisse corporali specie, quia columba fuit illius descensus signum. Dicitur descendere homo per humilitatem, unde Isaias: Descende, filia Sion, sede in pulvere, id est humiliare. Dicitur descendere homo de bono in malum, unde in Evangelio: Homo quidam descendebat a Jerusalem in Jericho, id est a visione pacis in defectum culpae. Dicitur descendere homo a statu honoris in statum dejectionis, unde in Jona: Descendit rex Ninivitarum de throno suo et sedit in sacco et pulvere.
 
 
-[0764C] {#pl.210.0764c}
+[764C] {#pl.210.764c}
 Describere significat rem manifestare vel proprietatem rei declarare, et secundum quod dicitur apud logicos, descriptio. Notat professionem subjectionis Romano imperio per censum capitis factam et in scriptis redactam, unde in Evangelio: Exiit edictum a Caesare Augusto, ut describeretur universus orbis. Notat praedestinationem aeternam, unde Greg.: Justum est ut universus describeretur orbis a Caesare Augusto in nativitate illius qui suos descripserat et praedestinaverat in aeternitate.
 
 
-[0764D] {#pl.210.0764d}
+[764D] {#pl.210.764d}
 Desertum, proprie, ut in Evangelio: Ductus est Jesus in desertum a spiritu; et alibi: Erat Joannes in deserto praedicans. Dicitur Judaea vel Judaicus populus a Deo desertus, unde in Evangelio: Vox clamantis in deserto, id est in Judaea a rege et a Deo derelicta. Dicitur mundus, id est mundi homines a Deo deserti, ut in praedicto exemplo; secundum aliam expositionem in Isaia: Vox clamantis in deserto, id est in mundo, id est in mundanis hominibus. Dicitur gentilis populus desertus a Deo, et a Dei cognitione et amore et cultu alienus, unde Isaias: Emitte Agnum, Domine, dominatorem terrae de petra deserti. O Pater, dicunt sancti, emitte de sinu tuo in sinum uteri virginalis Agnum, id est Filium tuum innocentem, dominatorem terrae, de petra deserti, id est a gentilitate deserta, ad montem filiae Sion, id est ad populum Judaicum: haec ideo dicunt quia Christus descensurus erat ab utroque genere gentilium propter Rahab et Ruth, et Judaeorum; quod satis patet in Job: Quis dedit inundanti aquae cursum, et quis fecit viam sonanti tonitruo ut ros plueret super terram absque humore in deserto? Aqua inundans est divina gratia, sonans tonitruum, divina comminatio. Est ergo sensus: Quis dedit cursum divinae gratiae ut per inundantiam perveniret ad populum gentilem, et quis fecit viam ut divina comminatio perveniret ad eumdem, ut ros divinae gratiae plueret super terram absque humore aridam, scilicet sine humore divinae gratiae, in deserto, id est in gentilitate, id est quis fecit ut gentiles converterentur ad fidem? Dicitur etiam paradisus, quia desertus fuit ab angelo et homine. Quis ex vobis homo habet centum oves, etc., in deserto? quis notat hic dignitatem: iste habens centum oves est divina Sapientia, quae habuit angelicam et humanam naturam per centum oves significatam; in centenario enim numero notatur perfectio, in ovibus primitiva utriusque Ecclesiae innocentia. Amisit ergo unam ovem per primi hominis lapsum; nonaginta novem ovibus in deserto 11 , id est novem ordinibus angelorum in coelo; assumendo humanam naturam, venit quaerere ovem perditam, id est genus humanum, et eam inventam in humeris suis impositam reportavit ad caulam, id est Ecclesiam. Dicitur etiam mundana felicitas vel terrena voluptas quae facit homines a Deo desertos, unde Job: In desertis torrentium, id est terrenis voluptatibus. Comparatur autem infelicitas torrenti, quia modo superabundat et cum impetu movetur, modo deficit ut torrens. Dicitur animus alicujus sancti a curis mundanorum et a tumultu pravarum cogitationum desertus, unde in Threnis: Sicut struthio in deserto.
 
 
-[0765C] {#pl.210.0765c}
+[765C] {#pl.210.765c}
 Deus ponitur substantive, unde in Exod.: Audi, Israel: Dominus Deus tuus unus est. Supponit divinitatem, ut: Deus est trinitas. Supponit trinitatem, unde in Gen.: Deus dixit, scilicet, Faciamus hominem ad imaginem nostram. Supponit Patrem, unde in Gen.: In principio creavit Deus coelum et terram. Supponit Filium, ut ibi: Deum de Deo. Supponit Spiritum sanctum, unde Apostolus: Templum Dei sanctum est, quod estis vos. Tenetur etiam adjective, unde: In principio creavit Deus coelum et terram. In Hebraeo habetur heloim, plurale hujus nominis hel quod significat dii, et non notatur dii pluralitas divinitatis, sed personarum, ut sit sensus: Creaverunt dii, id est divinae tres personae, sicut dicitur divus Adrianus, id est divinus. Tenetur etiam adoptive pro perfectis, unde Psalmista: Ego dixi: Dii estis, et alibi: Deus stetit in Synagoga deorum, et Apostolus: Sive plures, sive dii, sive in coelo, sive in terra. Tenetur nuncupative pro daemonibus nomine tantum et non significatione, unde: Dii gentium daemonia. Sumitur pro idolis, unde in Gen.: Dixit Laban ad Jacob: Cur furatus es deos meos? id est idola. Sumitur potestative, unde in Exod.: Dominus ad Moysem: Constitui te deum Pharaonis, id est potentem super Pharaonem. Et Jacob ad Esau, in Gen.: Vidi faciem Dei, id est alicujus potentissimi. Sumitur pro sacerdote, unde in Levit.: Si servus voluerit manere cum domino suo, in perpetuum vivet, perforet auriculam suam subula et offerat eum dominus diis, id est sacerdotibus praesentabit.
 
 
-[0766B] {#pl.210.0766b}
+[766B] {#pl.210.766b}
 Dextera, proprie, propitiatio divina; unde in Psalmo: Manus tua protexit me; et alibi: Cadent a latere tuo mille et decem millia a dexteris tuis. Dicitur vita aeterna, unde in Cant.: Laeva ejus sub capite meo, in praesenti scilicet, dum confert mihi temporalia, dicit Ecclesia; et dextera illius amplexabitur me, in aeterna beatitudine. Dicitur potentia vel Filius Dei, unde in Psalmo: Et educet te mirabiliter dextera tua. Dicitur aequalitas Filii cum Patre, unde in Psalmo: Sede a dextris meis; quos enim a dextris collocamus, nobis aequales facimus vel reputamus. Dicitur prosperitas, unde: Non declines a via regia, scilicet neque ad dexteram sequendo prospera, nec ad sinistram timendo adversa. Spiritualia dicuntur dextera, unde in Evangelio: Si quis te percusserit in dexteram, praebe ei et aliam, id est si quis haereticus voluerit te vulnerare in spiritualibus, praepone temporalibus spiritualia ut ante vulnereris in temporalibus quam in spiritualibus. Dicitur vita contemplativa secundum aliam expositionem, ut sit sensus: Si quis voluerit te scandalizare in contemplativa, transfer te ad activam, id est si non potes tollere contemplativam, transfer te ad activam, etc.
 
 
-[0766C] {#pl.210.0766c}
+[766C] {#pl.210.766c}
 Diabolus interpretatur deorsum ruens. Dicitur Leviathan, id est addimentum. Dicunt quidam quod Leviathan est piscis qui vocatur cete, quia, sicut cetus adjicit sibi alios pisces per incorporationem, sic diabolus malos sibi incorporat per suggestionem. Dicitur Satan, id est adversarius, et Satanas quod idem est, quia nobis adversatur. Dicitur etiam Sathael, id est contrarius Deo. Dicitur peccator qui a throno justitiae ruit in lutum culpae, unde: Nonne vos duodecim elegi de mundo, et unus vestrum diabolus est, scilicet Judas qui cecidit a dignitate apostolatus in apostasiam.
 
 
-[0766D] {#pl.210.0766d}
+[766D] {#pl.210.766d}
 Diadema proprie corona, et dicitur diadema quasi duo demens: principium et finem. Dicitur diaetas vel aeternitas quia caret principio et fine, unde Martianus 12 : Jupiter detraxit diadema a capite primitivae filiae Aeternitatis, et posuit illud in capite Siches Endelechiae, filiae Solis. Dicitur vita aeterna, unde Isaias: Et diadema regni in manu Dei tui. Signat aeternam beatitudinem, quia regnum est; in significatione habet duos circulos, et nos erimus in futuro beati in corpore et anima; unde dictum est de sanctis in libro Sapientiae: Accipient diadema speciei, id est speciosam beatitudinem, de manu Domini. Dicitur humana Christi natura quasi duo demens, scilicet culpam incipiendo et mortem perseverando, unde: Egredimini, filiae Sion, et videte regem Salomonem; et o vos fideles animae, egredimini a contuitu terrenorum ad amorem coelestium, id est videte regem Salomonem, id est verum pacificum Jesum Christum, qui reformavit pacem inter Deum et hominem, inter angelum et hominem, inter hominem et hominem, in diademate suo, id est humana natura, quo coronavit eum mater sua, Virgo gloriosa, in die desponsationis ejus et in die laetitiae cordis ejus, quia nunquam habuit tantum gaudium quantum in illa die quando dictum est ab angelo: Ecce concipies; vide textum, vel: In diademate, id est in carne quam assumpsit a matre sua virgine; in die desponsationis suae, id est quando sibi desponsavit Ecclesiam. Dicitur etiam corona, ut in praefata auctoritate: Egredimini, filiae Sion, id est o vos mulieres, quae solebatis esse in comitatu Jesu Christi, egredimini a civitate et videte regem Salomonem, id est Christum; in diademate, id est in spinea corona, qua coronavit eum mater sua, id est Synagoga de qua secundum carnem natus est; in die desponsationis suae, id est conceptionis, quia revolutis annis eo die quo conceptus fuit et passus est.
 
 
-[0767C] {#pl.210.0767c}
+[767C] {#pl.210.767c}
 Dicere, proprie, promittere; unde in Psalmo: Dixit Dominus ad me: Dabo tibi gentes, id est promisit mihi. Dicitur praeordinare, unde David: Dixit et facta sunt. Significat aliud de facili facere, unde in Genesi: Dixit Deus: Fiat lux et facta est lux, id est ita fecit lucem de facili sicut quis profert vocem de facili. Notat Filium aequalem sibi gignere, unde in Psalmo: Dixit Dominus Domino meo, id est Deus Pater genuit Deum Filium sibi in omnibus aequalem. Significat etiam praecipere, unde in Evangelio: Dic verbo et sanabitur puer meus. Notat inspirare, unde in prophetis: Et dixit Dominus ad me, id est inspiravit mihi. Notat manifestare, unde dicitur in Job quod Dominus dixit ad Satan: Unde venis, Satan, quod nihil aliud est quam perversas vias diaboli omnibus revelare. Notat posse dicere, unde in Evangelio Dominus ad Pilatum: Tu dicis, id est, brevi facta permutatione modi pronuntiandi, dicere potes.
 
 
-[0767D] {#pl.210.0767d}
+[767D] {#pl.210.767d}
 Dies, proprie, tempus praesentis vitae, unde in Psalmo: Quandiu ponam consilia, etc. Per diem dicitur tempus indeterminatum, unde Isaias: In illa die stillabunt montes dulcedinem. Dicitur tempus gratiae ut in praedicto exemplo secundum aliam expositionem; et alibi: Haec est dies quam fecit Dominus. Dicitur tempus judicii, unde Sophon.: Dies illa, dies irae, non quod certum sit quod de die fiat, quia scriptum est de eo: Dies Domini fur in nocte, ita veniet, et de eo dicitur in Evangelio: Media autem nocte clamor factus est, sed ideo dicitur dies, quia tunc libri conscientiarum erunt aperti, clari, manifesti. Dicitur lux gratiae, unde Apostolus: Nox praecessit, scilicet ignorantiae dies, lux, id est gratiae, appropinquabit. Dicitur vita aeterna, unde in Psalmo: Melior est dies una in atriis, et alibi: Et numerus dierum quis est, et dicuntur ibi dies pluraliter propter diuturnitatem, etc. Dicitur prava conscientia, unde Statius: . . . Assiduis circumvolat alis Saeva dies animi. Dicitur prosperitas, unde in Psalmo: In die mandavit Dominus misericordiam suam. Dicitur intellectus humanus, unde Apostolus: Mihi autem pro minimo est ut a vobis judicer aut ab humano die, id est ab humano intellectu. Judaei ad fidem conversi dicuntur dies, unde: Et nox sicut dies illuminabitur, sicut apostoli de Judaeis ad fidem conversi. Dicitur spiritualis doctor, unde in Psalmo: Dies diei eructat verbum, id est spiritualis spirituali de pleno profert Verbum quod erat in principio apud Deum. Dicuntur animae electorum, unde Job de nocte conquestus ait: Non computetur in diebus anni, nec numeretur in mensibus; per annum praedicationem supernae gratiae intelligimus, quia sicut in anno congestis diebus mensis, et tempus perficitur, ita in superna gratia multiplex virtutum vita completur; per dies ergo electorum mentes, per menses multiplicatae eorum Ecclesiae quae unam Ecclesiam catholicam faciunt designantur. Illa ergo nox non computetur in diebus anni, nec numeretur in mensibus, quia antiquus hostis, qui per noctem intelligitur, superbiae suae tenebris pressus, adventum Salvatoris conspicit, sed nequaquam ad veniam cum electis rediit. Dicitur aeternitatis longitudo, unde Job: Ab Omnipotente non sunt abscondita tempora; qui autem noverunt eum ignorant dies illius, quia cum ipse sit aeternitas, qualiter tamen sit ipsa aeternitas ignoramus, quia, etsi Deum per fidem novimus, qualiter sit aeternitas, sine praeterito ante saecula, sine futuro post saecula, sine mora longa, sine praestolatione perpetua non videmus. Dicitur miseria temporis vel peccati delectatio, unde Job: Pereat dies in qua natus sum et nox in qua dictum est: Conceptus est homo. Per diem peccati delectatio designatur; per noctem caecitas mentis, per quam se homo patitur in culpae perpetratione positum. Dicitur etiam status angelicae naturae, unde Job: Cum quadam die assisterent filii Dei, id est angeli, coram Domino, adfuit Satan inter eos non per essentiam, non per gratiam, sed naturam habendo angelicam sicut ipsi, etc.
 
 
-[0768D] {#pl.210.0768d}
+[768D] {#pl.210.768d}
 Digitus, proprie. Dicitur Spiritus sanctus quia, sicut in digito sunt diversae juncturae et unciae, ita diversa sunt Spiritus sancti dona; et sicut digitus procedit a manu et corpore, manens ejusdem naturae cum utroque, ita Spiritus sanctus a Patre et Filio, manens ejusdem naturae cum utroque; et sicut digitis operamur, ita Spiritu sancto operantur Pater et Filius; unde in Evangelio: Si in digito Dei ejicio daemonia, id est virtute Spiritus sancti, filii vestri in quo ejiciunt. Et magi Pharaonis in tertio signo deficientes, dixerunt: Digitus Dei est hic, id est opere Spiritus sancti fit hoc. Dicitur aeternitas beata, quia sicut diversi digiti sunt distincti in eadem manus substantia, ita diversae personae in eadem natura; et sicut operamur digitis, ita omnia fiunt opere Trinitatis, unde Isaias: Quis appendit terrae molem digitis tribus, id est quis creavit terram et reddidit eam immobilem? Trinitas. Dicitur opus bonum, unde per minimum digitum significatur minimum opus bonum, unde dives in Evangelio ait ad Abraham: Mitte Lazarum ut intingat extremum digiti sui in aquam, ut refrigeret linguam meam, quia crucior in hac flamma, id est: Si ego haberem unum minimum bonorum suorum operum, haberem refrigerium cruciatus quem sustineo pro peccato linguae; et alibi Dominus Jesus Pharisaeis: Imponunt hominibus onera importabilia, digito autem suo nolunt ea movere, id est nec minimum opus bonum facere volunt. Dicitur discretio, unde in Job: Attendite me et obstupescite, superponite digitum ori vestro, id est considerate quae ego egi et admiramini; considerantes mala quae patior, vosmet a vestra culpa considerate.
 
 
-[0769B] {#pl.210.0769b}
+[769B] {#pl.210.769b}
 Diligere Deus dicitur, id est praedestinare, unde in Malach.: Jacob dilexi, id est praedestinavi ab aeterno; Esau autem odio habui, id est reprobavi ab aeterno. Notat in suo esse conservare, et secundum hoc Deus diligit universa et etiam secundum hoc diligit diabolum, unde in lib. Sap.: Nihil odisti eorum quae fecisti, id est omnia in suo esse conservasti. Notat approbare, unde in Psalmo: Dilexisti justitiam, id est approbasti, et odisti iniquitatem, id est reprobasti. Notat spiritualia bona conferre, et secundum hoc dicitur Deus Judam dilexisse, id est bona spiritualia ei contulit; unde in Gn (?): Exhibitio operis probatio est dilectionis. Notat signa dilectionis exhibere, unde in Joanne: Hic est discipulus ille quem diligebat Jesus, id est cui signa dilectionis exhibuit; et alibi de Maria Magdalena: Dimissa sunt ei peccata multa, quoniam dilexit multum. Nota quod hic potest praeponi talis quaestio: Hic sunt duo quorum alter sit praedestinatus ad gloriam majorem, et sit minus bonus quantum ad praesentem justitiam; alter praedestinatus ad minorem gloriam, magis tamen bonus quantum ad praesentem justitiam, quaeritur utrum unum istorum magis diligat Deus. Solutio: Dicimus quod semper magis diligit illum quem ad majus bonum praeparat.--Signat etiam specialem motum charitatis in aliquem dirigere, unde in Exodo: Diliges Dominum Deum tuum. Dicitur homini bona optare, unde in Evangelio: Diliges proximum tuum sicut te ipsum, id est ad tantum, non ex tanto, id est tantum bonum debes optare proximo tuo quantum et tibi, sed non ex tanto motu charitatis. Si enim majus bonum velles proximo tuo quam tibi, stultitia esset, si non tantum invidia. Et est sensus: Diliges proximum tuum sicut te ipsum, scilicet ad vitam aeternam. Signat appetere, unde dicitur: Iste diligit vitam aeternam, id est appetit; et alibi dicitur: Diligentium bona, id est appetentium. Dicitur laudare, et secundum hoc tenemur diligere omnem creaturam, id est ex omni creatura tenemur sumere materiam laudis divinae; unde in catalogo creaturarum: Benedicite, omnia opera Domini, Domino. Sensus est: Vos omnes creaturae ex omnibus materiam laudis divinae praebete. Notat gratias Deo exhibere, unde in Evangelio: Cui plus committitur, magis Deum diligere tenetur, id est magis gratus debet esse Deo et majores gratias ei exhibere tenetur quam ille cui minus committitur, sed majori motu charitatis eum non tenetur diligere. Notat approbare, unde dicitur quod quilibet tenetur magis bonum extraneum diligere quam patrem malum; unde dicitur quod chariora membra majori charitate sunt amplectenda; sed hoc dicimus quod Linus magis debet diligere Petrum quam se, id est approbare, quia Deus magis approbat Petrum quam Linum, etc. Signat bona conferre vel exhibere, et secundum hoc potest dici quod magis tenemur diligere injustum notum quam extraneum justum, id est majora bona ei conferre vel exhibere. Hic queritur in qua acceptione hic teneatur vel accipiatur, cum dicitur: Homo diligit Deum. Dicimus quod sic exponi approbant: Appetit gratias, exhibet, laudat: ideo dicitur aliquis diligere Deum, scilicet majorem charitatis motum meum dirigendo, ipsum appetendo, approbando, laudando, ei gratias exhibendo. Item queritur in qua acceptione hic accipiatur, cum dicitur: Ego teneor diligere Deum magis quam me. Dicimus quod sic potest exponi: Debeo diligere, id est majorem motum charitatis in Deum quam in me dirigere.
 
 
-[0770C] {#pl.210.0770c}
+[770C] {#pl.210.770c}
 Diluculum proprie significat idem quod aurora. Dicitur lux divinae cognitionis, unde in Job: Visitas eum diluculo, id est luce divinae cognitionis visitas aliquem justum illuminando eum, scilicet justum justificans et subito probans illum. Primo homo justificatur, postea probatur. Dicitur initium divinae gratiae, unde in Psalmo: Adjuvabit eum Dominus mane diluculo. Dicitur Christi resurrectio, unde Job: Orietur tanquam diluculum; dicitur enim resurrectio diluculum, quia diluculo facta est. Dicitur Ecclesia Dei quantum ad primitivum statum, quia, sicut diluculum est initium diei, ita primitiva Ecclesia est initium triumphantis Ecclesiae, unde Job: Nunquid post ortum suum providisti diluculo, id est primitivae Ecclesiae de Judaeis assumptae, id est apostolis locum suum, id est statum; et hoc post ortum, id est post assumptionem humanitatis, quasi dicat; imo post ortum meum, id est post assumptam humanitatem.
 
 
-[0770D] {#pl.210.0770d}
+[770D] {#pl.210.770d}
 Diluvium, proprie, fluxus carnalium concupiscentiarum, unde in Psalmo: Verumtamen in diluvio aquarum multarum, id est qui manent in carnalibus concupiscentiis ad Deum non approximabunt. Dicitur error diversarum sectarum in quibus confidebant Pharisaei, unde sic potest exponi praedicta auctoritas: Verumtamen in diluvio aquarum multarum, id est tales qui confidunt in erroribus diversarum sectarum non approximabunt ad Deum. Dicitur aliquis fluens per carnales concupiscentias, unde David: Dominus diluvium inhabitare facit, id est sanctos inhabitare illaesos facit inter fluentes submersores, id est arcam Noe servavit inter fluctus et aquarum inundationes. Dicitur baptismus, unde secundum aliam litteram: Dominus diluvium inhabitare facit, id est aquas baptismi; per gratiam quae crimina mundi purgant, sicut per diluvium mundatus est mundus.
 
 
-[0771B] {#pl.210.0771b}
+[771B] {#pl.210.771b}
 Dimittere, proprie, petitioni satisfacere; unde in Evangelio: Dimitte eam, quia clamat post nos. Significat poenitentiam suam subtrahere, unde in Exodo legitur de angelo qui dimisit Moysem, id est ei apparere desiit. Notat remittere, unde: Dimitte nobis debita nostra. Notat aliquem sibi relinquere vel consilium suum ei subtrahere, juxta quod solet dici: Ille dimisit illum sibi, etc.
 Diplois, duplex vestis, quasi duplex plica. Plois enim Graece, plica Latine, qualis est mantellus cum serico vel cum pellibus. Dicitur duplex confusio damnatorum, scilicet confusio corporis et animae; unde in Psalmo: Operientur sicut diploide confusione sua. Dicitur fraus hypocritarum qui aliud habent in corde et aliud in ore, unde dicitur: Induti diploide, id est duplicitate; in corde enim aliud cogitant et aliud ore loquuntur.
 
 
-[0771C] {#pl.210.0771c}
+[771C] {#pl.210.771c}
 Discus proprie dicitur scutella magna. Dicitur mensa, unde legitur in Evangelio: Da mihi in disco caput Joannis Baptistae, id est mensa vel scutella. Dicitur mantile vel mappa, unde legitur quod Dominus ostendit Petro omnia genera animalium in disco quatuor initiis dependenti, id est quatuor angelis vel funiculis subtilissimis. Dicitur plumbatum corpus, scilicet rotundum ex plumbo factum quo ludebant antiqui, unde legitur quod ludebant in disco Graeci.
 Dispergere proprie in diversa spargere, juxta quod dicitur: Iste dispersit semina. Significat in diversa partiri, unde in Psalmo: Dispersit, dedit pauperibus, id est diversis partitus est; non enim omnia debent uni dari, juxta illud Isaiae: Frange esurienti panem tuum. Notat schisma facere, unde in Evangelio: Qui non colligit mecum, dispergit, id est qui non manet mecum in unitate Ecclesiae, schisma facit. Nota quod triplex est vinculum Ecclesiae, unde Salomon: Funiculus triplex difficile rumpitur. Primum est fidei quod haeresis dissolvit, secundum charitatis quod schisma rumpit, tertium obedientiae quod contumacia dividit. Notat destruere, unde in Psalmo: In virtute tua disperge illos. Notat dividere, unde in Genesi: Dividam eos in Jacob et dispergam eos in Israel, id est non habebunt sortem propriam in terra promissionis, et loquitur ibi Jacob in persona Christi vel in propria persona, ut sit sensus: Dividam eos, id est praedices eos dividendos, et intelligitur hoc de tribu Simeon et Levi; quoniam ideo quod fraudulenter interfecerunt Sichimitas, proprias non habuerunt sortes, sed dispersi sunt inter alias sortes; unde in benedictionibus Jacob: Simeon et Levi, in consilium vestrum non veniat anima mea; vel hoc intelligitur de Scribis et Pharisaeis qui descenderunt de Simeon et Levi, qui, quia machinati sunt in mortem Christi, dispersi sunt.
 
 
-[0772A] {#pl.210.0772a}
+[772A] {#pl.210.772a}
 Dissipare, proprie, dilaniare vel in diversa dividere, et componitur ex dis et seps, sepis, quia sepes in diversas partes de facili dividuntur, Signat destruere, unde in Psalmo: Dissipata sunt ossa mea, id est fortitudo destructa. Signat diversis modis et inutiliter expendere, unde in Evangelio de filio prodigo qui dissipavit substantiam, etc., id est diversis modis et inutiliter.
 
 
-[0772B] {#pl.210.0772b}
+[772B] {#pl.210.772b}
 Dives proprie amans divitias, unde in Evangelio: Facilius est camelum per foramen, etc. Dicitur habens et amans divitias, unde in Luca: Erat quidam dives, ut notetur habitus ibi et amor. Dicitur superbus, quia ex divitiis nascitur superbia, unde beata virgo Maria: Esurientes implevit bonis et divites dimisit inanes. Dicitur aliquis habens spirituales divitias, unde in Psalmo: Vultum tuum deprecabuntur omnes divites plebis, id est qui amant divitias spirituales. Dicitur Deus propter totius boni plenitudinem et abundantiam, propter scientiam et potentiam; unde dicit Apostolus: Deus autem qui dives est in misericordia. Dicitur etiam divina natura, unde in Psalmo: Simul in unum dives et pauper, id est divina natura secundum quam Christus dicitur dives et pauper, id est humana Christi natura secundum quam fuit pauper.
 
 
-[0772C] {#pl.210.0772c}
+[772C] {#pl.210.772c}
 Divitiae, proprie, unde in Psalmo: Divitiae si affluant, nolite cor apponere; unde Job: Si laetatus fuero super multis divitiis, quasi dicat: Et si multa cognovi quae facere debui, intelligentia cor non extulit meum. Sancti enim minime exsultant cum cognoscunt quae faciunt, sed cum bona faciunt quae cognoverunt. Dicuntur divitiae divinum eloquium, unde Job: Et bibent scientes divitias ejus; Judaeorum namque divitias gentiles scientes bibunt, quia fluentis sacrae locutionis quae prius habuerunt Judaei conversae gentilium mentes irrigantur. Dicitur abundantia, unde Apostolus: O altitudo divitiarum sapientiae et scientiae! et alibi: An divitias bonitatis ejus et patientiae et longanimitatis contemnitis?
 
 
-[0772D] {#pl.210.0772d}
+[772D] {#pl.210.772d}
 Dolare proprie lignum rude non perfecte nec plenarie, sed semiplene exspoliare, inde dolabrum; unde legitur in Legenda Dionysii: Hebetatis dolabris. Notat praeparare, unde Osee: Propter hoc dolavi in prophetis, dicit Dominus, id est intelligentia divinarum Scripturarum quae rudis erat in prophetis fuit dolata, id est sacra Scriptura in prophetis ad intelligendum praeparata, quae antea rudis fuerat, adhuc tamen mansit occulta et quasi inexspoliata usque ad apostolorum tempora per quos fuit exspoliata, id est manifestata et aperte declarata, et per alios sacrae Scripturae doctores.
 
 
-[0773A] {#pl.210.0773a}
+[773A] {#pl.210.773a}
 Doma, tis, proprie tectum planum, unde, Joab cepit civitatem Jerusalem per domata saliens. Dicitur tropologia vel mortalitas, unde in scholastica Historia legitur quod tropologia est doma culmini superpositum; historia est fundamentum, allegoria parietes erigit. Tropologia est doma quod tectum consummat et perficit.
 Domus, proprie, corpus humanum; unde Job: Qui habitat domos luteas. Dicitur homo peccator, unde in Luca: Diabolus dicit: Revertar in domum meam unde exivi. Dicitur Ecclesia militans, unde Psalmista: Laetatus sum in his, etc. Dicitur ecclesia materialis vel templum Dei, unde in Evangelio: Domus mea, domus orationis. Dicitur anima, unde in Psalmo: A domibus eburneis; eadem est templum Dei, unde: Dominus in templo sancto suo. Dicitur conscientia, unde Salomon de anima perfecta: Consideravit semitas domus suae, etc., semitas domus suae considerat, quia omnes conscientiae cogitationes subtiliter investigat; panem otiosa non comedit, quia hoc quod de sacro eloquio intelligendo per praeceptum, foras in opere ostendit. Dicitur coeli habitaculum, unde in Psalmo: Passer invenit sibi domum, et turtur nidum. Per passerem Redemptor noster, per turturem sancta Ecclesia exprimitur: Passer invenit sibi domum, quia coeli habitaculum noster Redemptor intravit; et turtur nidum, quia sancta Ecclesia, amore Conditoris affecta, crebris gemitibus utitur et velut nidum pacatissimum fidei quietem construit, in qua crescentes filios quasi pullos, quoadusque ad superiora evolent, charitatis gremio calefactos fovet. Dicitur virtutum fabrica, unde Salomon: Diligenter exerce agrum tuum, ut postea aedifices domum tuam, id est castiga carnem tuam ut postea aedifices virtutum structuram. Dicitur corpus Christi, unde in Parabolis: Sapientia aedificavit sibi domum: Sapientia sibi domum condidit cum unigenitus Dei Filius in utero virginis, mediante anima, humanum sibi corpus creavit. Dicitur Ecclesia triumphans, unde in Psalmo: Introibo in domum tuam, et hoc secundum unam expositionem, secundum aliam intelligitur de militante. Et alibi in Joanne: In domo Patris mei, et hoc de triumphanti. Dicitur sacra Scriptura, unde in Psalmo: In domo Dei ambulavimus cum consensu, id est uno modo exponentes. Dicitur sepulcrum mortuorum, unde David: Sepulcra eorum domus in aeternum. Dicitur infernus, unde Job: Infernus domus mea est. Domus etiam significat corpus et coelum, unde Apostolus: Scimus quod si domus nostra terrestris dissolvatur, habemus domum non manufactam in coelis.
 
 
-[0773D] {#pl.210.0773d}
+[773D] {#pl.210.773d}
 Donec aliquando ponitur exclusive, unde de Joanne in Evangelio: Sic eum volo manere donec veniam, quasi dicat: Christus non morietur nisi in adventu meo. Ponitur etiam inclusive et tunc notat finis carentiam vel aeternitatem, unde in Psalmo: Donec ponam inimicos tuos, id est aeternaliter. Ponitur etiam negative et tunc notat impossibilitatem, unde in Evangelio dicitur: Donec coelum et terram coeant non faciam istud, id est nunquam. Similiter habetur ibi: Antequam convenirent, id est nunquam convenerunt. Ponitur aliquando copulative, unde in Genesi: Det tibi Deus et de rore coeli et de pinguedine terrae abundantiam, donec veniat desiderium collium aeternorum, id est desiderium vitae aeternae per colles significatum.
 
 
-[0774A] {#pl.210.0774a}
+[774A] {#pl.210.774a}
 13 Donum vel datum dicitur large quidquid datur. Sunt dona naturalia, scilicet memoria, intellectus, ratio, intelligentia; unde in Epistola canonica Jacobus: Omne datum optimum, omne donum perfectum; ibi vocat dona gratuita, scilicet virtutes. Notat quandoque usum gratiae Spiritus sancti, unde Spiritus sanctus ab aeterno fuit donum, id est donabile, ut notetur aptitudo donationis, sed ipse fuit datum ut notetur usus donationis.-- Donum proprie dicitur, ut omne quod datur dicatur donum. Spiritualia dona ut virtutes Spiritus sancti, unde Jacobus: Omne datum optimum et omne donum perfectum desursum est, scilicet gratuita. Dicitur Spiritus sanctus qui est donum Patris et Filii, et notat aptitudinem et non actum, quia ab aeterno fuit donabile, unde Filius dat donum aequale sibi. Restringitur tamen ad designandum septem dona Spiritus sancti antonomastice.
 
 
-[0774C] {#pl.210.0774c}
+[774C] {#pl.210.774c}
 Dormire, proprie mori, unde in Psalmo: Ego dormivi et soporatus sum. Notat carnale commercium celebrare, unde in Genesi ait Rachel ad Liam: Dormiat tecum hac nocte pro mandragoris filii tui. Notat jacere in vitiis, unde Apostolus: Surge, qui dormis. Notat etiam sanctos tribulationibus exponere, unde in Psalmo: Exsurge, quare obdormis? Notat in proximo a morte suscitare, unde ait Christus in Evangelio: Non est mortua puella, sed dormit. Notat a curis saecularibus vacare, unde in Cant.: Ego dormio et cor meum vigilat, quasi dicat: A curis saecularibus vaco et ita divinis intendo. Notat quiescere, unde in Psalmo: In pace in idipsum dormiam. Notat delectari, unde Salomon: Cave ab ea quae dormit in sinu tuo, id est carnalitate quae delectatur in te et per quam delectaris.
 
 
-[0774D] {#pl.210.0774d}
+[774D] {#pl.210.774d}
 Dorsum, proprie, fortiores qui sunt in Ecclesia; unde dicit Christus vel Ecclesia in Psalmo: Supra dorsum meum fabricaverunt peccatores, id est infideles persecuti sunt fortiores in Ecclesia, quia sicut dorsum fortius est membrorum in animali et expositum oneribus ferendis, ita praelati Ecclesiae fortes esse debent et sustinere onera tribulationum et adversitatum caeterorum. Dicitur libertas arbitrii, unde in Psalmo: Et dorsum eorum semper incurva, id est permitte semper incurvari libertatem arbitrii Judaeorum, cui tam bona opera quam mala innituntur, id est tanquam dorsum incurva in appetitu. Dicuntur aliqui a Deo postpositi, quos scilicet non respicit oculo misericordiae, unde: Pono eos deorsum, id est postpono eos. Dicuntur activi, unde in Psalmo: Posteriora dorsi ejus.
 
 
-[0775A] {#pl.210.0775a}
+[775A] {#pl.210.775a}
 Draco proprie, unde: Laudate Dominum de terra, dracones, nec est ibi dracones 14 . Dicit enim Augustinus: A draconibus incoepit, quia non majora animantia super terram. Dicitur etiam malitia, unde: Erit cubile draconum et pascua struthionum. Per dracones malitia, per struthiones hypocrisis cunctis intuentibus imaginem designat. Struthio enim speciem volandi habet, usum non habet, quia hypocrisis cunctis intuentibus de se imaginem sanctitatis insinuat, sed tenere vitam sanctitatis ignorat. In perversa igitur mente draco cubat et struthio pascitur, quia latens malitia callide tegitur et intuentium oculis simulatio bonitatis antefertur. Dicitur etiam diabolus, unde in Psalmo: Super aspidem et basiliscum ambulabis, et conculcabis leonem et draconem; et in Apoc.: Factum est silentium in coelo, etc.; et in Isaia: In cubilibus, in quibus prius habitabant dracones, orietur, etc.; per calamum praedicator, per juncum, qui juxta aquae humorem semper pascitur vel nascitur, pusilli ac teneri designantur auditores sacri eloquii, per dracones daemonum malitia exprimitur. In draconum ergo cubilibus calami et junci viror oritur, quia in his populis quos antiqui hostis malitia possidebat, et doctorum scientia et auditorum obedientia coacervatur. Dicitur gentilis populus, unde: Glorificabunt te bestiae agri, dracones et struthiones, et Judaicus populus et gentilis ad fidem conversi. Per dracones mentes malitiosae in aperto exprimuntur, quae per terram in infimis cogitationibus reputantur. Per struthiones hi qui se bonos simulant designantur, qui sanctitatis vitam quasi volatus pennam per speciem retinent, sed per opera non exercent. Glorificari itaque Dominus se a dracone vel struthione asserit, id est aperte malos et ficte bonos plerumque ad sua obsequia ex intima cogitatione convertit. Dicitur etiam Antichristus, unde in Apoc.: Draco movit caudam et traxit secum tertiam partem stellarum, id est maximam partem sanctorum, quia tunc vix justus salvabitur. Et nisi Deus abbreviasset dies non fieret salva caro. Dicitur enim draco, quia quosdam alliciet per miracula occulte, quosdam manifeste minis et muneribus. Per draconem intelligitur Antichristus, per caudam extrema ejus persuasio, per stellas hypocritarum fictio designatur, qui bona quae faciunt ad percipiendas laudes hominibus ostendunt. Per caudam ergo draconis tertia pars stellarum trahitur in terram, quia extrema persuasione Antichristi quidam qui videbuntur lucere rapientur in terram. Stellas namque in terram trahere est eos qui videntur studio coelestis vitae inhaerere, ex amore terreno iniquitate aperti erroris involvere. Nequissimi Judaeorum principes dicuntur dracones, unde in Jerem.: Onagri steterunt in rupibus, traxerunt ventos quasi dracones. Per onagros vel dracones superbi Judaei intelliguntur, ipsi onagri pro mentis elatione, ipsi dracones pro lutulenta contagione vocati sunt; hi steterunt in rupibus, quia non in Deo sed in summis potestatibus hujus mundi confisi sunt, dicentes: Non habemus regem nisi Caesarem, etc.
 
 
-[0776A] {#pl.210.0776a}
+[776A] {#pl.210.776a}
 Dragma, mae, proprie nomen ponderis, unde in Machab.: Vir fortissimus Judas concionem fecit, etc. Dragmatis est medietas dragmae. Didragmatis est una dragma; didragma, mae, est duplex dragma. Dicitur species cantus secundum quosdam, ut in antiph.: Ante torum hujus Virginis frequentate nobis dulcia cantica dragmis, ablativi casus, vel dragmatis genitivi casus. Sed verius est ut significet ibi dragma ponderationem cantus vel versuum, et dicitur ibi dragma componderatio metaphorice; quia sicut dragma ponderatur, ita versus ibi ponderantur, cum unus dicit unum et alius dicit alium, et erit sensus: Offerte dulcia cantica dragmis, id est componderationibus cantus; vel potest ibi notare componderationem modulationis. Sunt enim in musica componderationes symphoniarum et proportionum factae juxta regulas musicae quae dicuntur axiomata. Dicitur interrogatio, unde dicitur dragmaticum loquendi genus. Sunt enim tria genera loquendi: didascalicon a didascalo, quod est magister, sic dictum quale in majori Donato et Lucidario et dialogo invenitur, ubi diabolus interrogat et magister respondet hermeneticum, id est interpretativum, ab Herme, id est Mercurio, qui dictus est Hermes, quod est interpres sic dictum quale est in Evangelio, Christo parabolice loquente. Est et dragmaticum genus loquendi, id est interrogativum, quale in Bucolicis ut ibi: Dic mihi, Damoeta; sed melius, ut dicatur ibi dragma componderatio, cum unus dicit unum versum et alius alium, ut patet in praedicto exemplo Virgilii et in Theodolo, ubi in persona Pseusti dicit quatuor versus, Alathiae quatuor. Dicitur etiam pensum, unde in Luca: Aut quae mulier habens dragmas decem. Dicitur angelica vel humana natura metaphorice, ut in eodem exemplo secundum aliam expositionem. Et dicitur ibi mulier Sapientia Dei; quae fecit IX pensa, id est novem choros angelorum et humanam naturam quae componderando fecit. Amisso vero uno penso, id est humana natura, accendit lucernam assumendo humanam naturam. Ante assumptionem enim Christus erat lux, post fuit lucerna, id est lux in testa, et evertit domum, id est potestatem diaboli vel Synagogam, vel quod melius est, id est Ecclesiam.
 
 
-[0776D] {#pl.210.0776d}
+[776D] {#pl.210.776d}
 Dromedarius proprie camelus cursarius, dictus a dromos Graece, quod Latine velox dicitur. Sunt duo genera camelorum: unum quod deputatur oneribus ferendis, et aliud cursui faciendo, unde dicuntur dromones naves velocissimae, et hippodromus, id est circulus equorum; unde legitur quod beatus Sebastianus fuit positus in hippodromo, id est in lata platea ubi equi circuibant.
 
 
-[0777A] {#pl.210.0777a}
+[777A] {#pl.210.777a}
 Dulcis, proprie. Dicitur utilis, unde David: Qui mecum dulces capiebas cibos. Dicitur placens, unde David: Quam dulcia faucibus meis eloquia tua. Dicitur misericors, unde David: Dulcis et rectus Dominus. Dicitur prosperum, unde Isaias: Qui dicunt dulce amarum et amarum dulce.
 Dulia large accepta dicitur cultus Creatori debitus qui dicitur latria vel theosebia, id est pietas Christi; unde in Psalmo: Benedictus Dominus Deus.--Dominus, dicit Gloss., cui debetur dulia, Deus cui debetur latria. Et consistit in oratione, in corporis prostratione, in genuflexione, in oblatione, ut in decimis et primitiis, in speciali dilectione, in speciali timore. Theos enim dicitur timens vel videns, et secundum hoc potest intelligi: Primus in orbe deos fecit timor; videtur tamen velle Augustinus: Latria debetur Christo, non tantum in eo quod est Deus, sed etiam in eo quod est homo, restringitur tamen ad significandum cultum Deo debitum secundum humanitatem qui similiter consistit in praedictis. Stricte dicitur servitus quae tantum debetur rationabili creaturae, ut episcopis, praelatis et aliis, et secundum hoc dicitur a doulon quod est servitus. Et haec est quasi positiva quam majoribus debemus, quae consistit in dilectione, in servitio, in obedientia et hujusmodi. Media vel comparativa est quae debetur angelicae naturae. Maxima vel superlativa est quae debetur humanae Christi naturae.
 
 
-[0777C] {#pl.210.0777c}
+[777C] {#pl.210.777c}
 Durus, proprie, dicitur horribilis, unde Isaias: De terra horribili visio dura annuntiata est mihi. Dicitur graviter percutiens, unde Isaias: In die illa visitabit Dominus in gladio suo duro et grandi. Dicitur obscurus vel non intelligibilis, unde in Evangelio: Durus est sermo ille, quis potest eum audire? Dicitur inflexibilis, unde in Exod.: Vidi contentionem tuam et cervicem tuam durissimam. Dicitur impossibile, unde in Act. apost.: Durum est tibi contra stimulum calcitrare.
 
 
-[0778A] {#pl.210.0778a}
+[778A] {#pl.210.778a}
 Dux, proprie, apostolus; unde in Psalmo: Principes Juda, duces eorum; per principes Juda et Zabulon et Nephthalim intelliguntur apostoli, qui forsitan fuerunt ex his tribubus; et isti sunt duces eorum qui in ecclesiis benedicunt Deum. Dicitur auctor erroris, unde in persona Ecclesiae ait Job: Vocem suam cohibebant duces, quia nimirum haeretici qui post se errantes populos trahere conabantur, nec loqui nunc perversa non audent, et auctoritatis frenantur pondere et rationis virtute. Dicitur principale vitium, unde Job de sancto viro sub equi appellatione dicit: Procul odoratur bellum, exhortationem ducum, et ululatum exercitus. Perpendit enim sanctus qua turba iniquitatum cor proruat, unde sequitur: Exhortationem ducum et ululatum exercitus. Tentantia quippe vitia quae visibili praelio contra nos militant, alia more ducum praeeunt, alia more exercitus subsequuntur. Dicitur Christus, unde in Psalmo: Herodii domus dux est eorum, herodius avis est rapacissima, omnium volatilium major, quae etiam vincit. Per quam intelliguntur rapaces; sed nec tales Dominus deserit; et est sensus: Quasi passeres nidificabunt in cedris, et eorum passerum dux est domus herodii, id est Christus qui est domus rapacissimorum ad fidem conversorum. Et nota ubi nos habemus domus herodii, alia littera habet domus fulicae. Fulica est avis quae in aquis habitat: hi sunt qui in gratia baptismi confidunt, quorum est domus baptismus; unde sic potest legi haec littera: Qui sunt cedri, qui sunt passeres, illi qui baptizantur, et horum est fulicae domus, id est baptismus, qui est domus regeneratorum, dux est eorum, scilicet passerum, id est Christianorum, videlicet ad coelos ascendentium.
 
 ### E
 
 
-[0778C] {#pl.210.0778c}
+[778C] {#pl.210.778c}
 E
 
 
-[0777] {#pl.210.0777}
+[777] {#pl.210.777}
 Ebur, proprie, castus sive castitas, unde in Psalmo: Myrrha et gutta a domibus eburneis. Dicitur aliquis de modernis Patribus ad sustinendum martyrium paratus vel martyrio expositus, unde de praedicatoribus Novi Testamenti legitur in Threnis: Rubicundiores ebore antiquo, quia magis parati ad martyrium vel expositi martyrio quam antiqui patres.
 
 
-[0777D] {#pl.210.0777d}
+[777D] {#pl.210.777d}
 Ecce quandoque notat evidentiam, ut hic: Ecce enim ex hoc. Quandoque notat admirationem, ut in Evangelio: Ecce mulier Chananaea a finibus regni. Joannes Chrysostomus dicit evangelistam dixisse admirantem: Ecce quam mirum! Quandoque excitationem, unde Isaias: Ecce virgo concipiet. Scriptura etiam, ut ait Jeremias, omnes excitat quasi a somno audire prodigium: Ecce virgo concipiet.
 Ecclesia est materialis locus in quem conveniunt fideles, unde: Mulieres in ecclesiis taceant. Dicitur etiam conventus fidelium, unde in Psalmo: In medio Ecclesiae laudabo te; alibi: In ecclesiis benedicite Domino. Dicitur conventus malorum, unde David: Odivi ecclesiam malignantium. Dicitur praelatus ecclesiae, unde in Evangelio: Et si sic non acquieverit, dic ecclesiae, id est praelato vel superiori, etc.
 
 
-[0778D] {#pl.210.0778d}
+[778D] {#pl.210.778d}
 Effundere, proprie. Notat filium luxuriae, unde in benedictionibus Jacob: Ruben, effusus es sicut aqua; sicut enim aqua viliter effunditur, ita tu totus vili libidine effusus es, quia ascendisti cubile patris tui. Notat parturire, unde in Praefatione beatae Virginis: Huic mundo lumen aeternum effudit, id est parturivit Jesum Christum. Notat divinae vindictae inundationem, unde David: Effunde iram tuam in gentes, quae te non noverunt, etc. Notat ardorem charitatis in animam ponere, unde David: Et effudi in te animam meam.
 
 
-[0779A] {#pl.210.0779a}
+[779A] {#pl.210.779a}
 Egredi, proprie. Notat etiam aeternum egressum Filii a Patre, unde in Psalmo: A summo coelo egressio ejus, et alibi in Michaea propheta: Egressus ejus sicut a principio a diebus aeternitatis. Dicitur nasci, id est temporalis Filii egressio, unde Isaias: Egredietur virga de radice Jesse, etc. Notat praestationem auxilii, unde David: Non egredieris, Deus, in virtutibus nostris, quasi de prophetis auxilium praestabas in tribulatione, sed modo non egredieris in virtutibus nostris, id est non praestabis nobis auxilium a martyribus nostris. Notat transitum a contemplativa vita ad activam, unde Christus ad Ecclesiam, in Cant.: Egredere, egredere, ut intueamur te, id est, tu vir contemplative, qui lates in contemplatione, veni de sinu contemplationis ut appareat quomodo te exercebis in exercitio vitae activae, et hoc est ut intueamur te, et respondet in Cant.: Lavi pedes meos, quomodo coinquinabo, id est mundavi mentis affectiones, quomodo coinquinabo temporalia exercendo.
 
 
-[0779B] {#pl.210.0779b}
+[779B] {#pl.210.779b}
 Emissarius dicitur hircus, unde in Veteri Testamento duo hirci decima die mensis Septembris adducebantur sacerdoti; quorum unus pro peccato offerebatur, fronti vero alterius apponebatur charta continens populi peccata quae populo credebantur esse dimissa. Per hircum emissarium divina Christi natura significatur, quae in nullo laesa fuit; per illum qui immolabatur, humanitas intelligitur quae passa fuit; unde in prosa magistri Joannis [Adami]: Zyma vetus expurgetur, . . . . . . . . Hircus emissarius, Et passer effugiunt. Per passerem qui emittebatur divina Christi natura, per illum qui immolabatur natura humana intelligitur. Dicitur equus qui ponitur in equitio ad cognoscendas equas, unde de Judaeis dicit Jeremias, quod sunt velut equi emissarii hinnientes in feminas. Dicuntur satellites vel etiam officiarii, qui etiam quaestionarii, quia in omnibus extorquent veritatem et tormentis homines cruciant. Dicuntur etiam litores a lita, litae, quod est poena, vel dicuntur lictores, a lito, litas; et apparitores, id est assistentes apparituris, id est poenis, a paritura, rae, quod est poena; vel quia faciunt reos in curia apparere, unde in Samuele: Praecepit Saul emissariis ut interficerent sacerdotes, id est interfectores.
 
 
-[0779D] {#pl.210.0779d}
+[779D] {#pl.210.779d}
 Emittere, proprie. Notat infusionem vel inspirationem Spiritus sancti, unde in Psalmo: Emitte spiritum tuum, et creabuntur. Notat Filii hominis incarnationem, unde Isaias: Emitte agnum, Domine. Notat bonum operari vel virtutum redolentiam et bonorum operum diversitatem; unde in Cant.: Ecce emissiones tuae paradisus, dicit Christus, id est virtutes tuae vel opera sunt delectabiles ut paradisus.
 Energia, furor, unde et energumenus dicitur arreptus a daemonio, quasi interius laborans ex mentis defectu. Epiphania dicitur illa intelligentia quam habent superiores ordines angelorum, unde Joannes Scotus dividit theophaniam in epiphaniam, hyperphaniam, hypophaniam. Est autem epiphania incalescentis affectionis altiorisque intellectus judiciique libera resultatio distributa; per primam partem hujus descriptionis intelligimus seraphim, quod interpretatur ardens; per secundam cherubin, per tertiam thronos; resultatio dicitur quia sicut radii solares retro saliunt a clypeo, ita intellectus istorum ordinum retro videtur saltare cum notitiam de Deo plene habere non possit. Dicitur Antiochia, quae primo dicta est Reblata, post Emath, unde Emathii campi, unde Lucanus: Bella per Emathios; post Antiochia ab Antiocho Magno qui eam reparavit. Et dicitur Antiochia quasi contra ochis, ochis enim interpretatur mare vel velox, et inde oceanus mare; post Epiphania ab Antiocho Epiphane, qui dictus Epiphanes quasi superillustris. Dicitur etiam solemnitas apparitionis stellae supra domum diversorii.
 
 
-[0780B] {#pl.210.0780b}
+[780B] {#pl.210.780b}
 Equus, proprie. Dicitur praeparatio rectae intentionis, unde Job: Equus paratus est in die belli, sed Dominus salutem tribuit, quia contra tentationem se animus praeparat, sed nisi adjuvetur desuper, salubriter non decertat. Dicitur praedicator, unde Habac.: Misisti in mare equos tuos, quia in mare hujus mundi missi sunt praedicatores sancti per quorum praedicationem turbati sunt populi. Dicitur potentia terrena, unde in Psalmo: Fallax equus ad salutem; et alibi: Dormitaverunt qui ascenderunt equos, id est in mortem animae mentem a veritatis luce clauserunt qui in praesentis vitae honore confisi sunt. Dicitur honor terrenorum, unde David: Hi in curribus, et hi in equis. Dicitur peccator, unde Moyses: Equum et ascensorem projecit, id est peccatorem et diabolum. Dicitur sanctus, unde dicitur quod Judas aliquando fuit equus Christi dum bonus fuit. Dicitur etiam humanitas Christi, unde in Gen.: Dan coluber in via, cerastes in semita, mordens ungulas equi, id est humanam Christi naturam, ut cadat ascensor ejus retro, id est anima Christi separetur a corpore; et secundum 15 per Dan intelligitur Judas; Judas tamen legitur fuisse de Issachar. Dicitur etiam corpus sancti, unde in Apoc. dicitur quod Agnum sequebantur sancti in equis albis; et certe in equis albis sancti sedere referuntur, quia eorum corpora luce justitiae et castimoniae candore claruerunt. Dicitur superbus, unde in Psalmo: Nolite fieri sicut equus et mulus, id est superbi et stolidi.
 
 
-[0780D] {#pl.210.0780d}
+[780D] {#pl.210.780d}
 Ericius vel erinacius dicitur cuniculus secundum quosdam, qui alio nomine dicitur cyrogrillus. Dicitur etiam cuniculus, quia vadit per cuniculos, id est per meatus subterraneos. Sed verius est ut dicatur ericius. Est enim ericius animal spinosum, unde legitur in Passione beati Sebastiani quod beatus Sebastianus coopertus erat sagittis sicut ericius spinis. Dicitur peccator spinis peccatorum obsitus, unde Psalmista: Petra refugium erinaciis, id est Christus malis, etc.
 
 
-[0781A] {#pl.210.0781a}
+[781A] {#pl.210.781a}
 Eruca, vermis, ab eruo, is, quia flores herbarum eruit. Dicitur radix cujusdam herbae esibilis. Dicitur luxuria, unde in Joele: Residuum erucae comedit locusta. Et dicitur eruca luxuria, quia sicut eruca terrae insidet, ita luxuria carni adhaeret.
 Esca, proprie. Dicuntur sancti esca, unde in Job de Behemoth legitur, id est de diabolo, quod delicatas quaerit, id est sanctos vult sibi incorporari; et alibi David: Qui devorant plebem meam sicut escam panis. Dicuntur necessaria, unde in Psalmo: Qui dat escam omni carni. Dicitur verbum divinum, unde in Psalmo: Qui dat jumentis escam ipsorum, id est simplicibus pabulum verbi divini. Dicitur benignitas divina quam exhibet Deus omnibus, unde David: Oculi omnium in te sperant, et tu das escam ipsorum.
 
 
-[0781B] {#pl.210.0781b}
+[781B] {#pl.210.781b}
 Et quandoque copulat sine distributione, ut: Et Pater et Filius et Spiritus sanctus. Quandoque cum distributione, ut Socrates, et Plato currit. Est enim et terminorum copulatio et rei distributio. Quandoque ponitur causaliter, unde in Psalmo: Comparatus est jumentis insipientibus, quia factus est similis illis. Quandoque copulat naturas, unde: Christus Deus est et homo, et Socrates est justus et bonus. Quandoque tenetur expositive, unde Marcus et Tullius; et in Psalmo: Judica me, Deus, et, id est, discerne. Quandoque copulat prolatum cogitationi, ut in principio Ezechielis: Et factum est; et in Psalmo: Et scitote quoniam mirificavit Dominus sanctum suum. Cum ibi sit diapsalma, non continuatur praemisso, sed potius ei quod Psalmista revelaverat in mente de Christo. Quandoque notat diversitatem personarum, ut in Evangelio: Qui videt me videt et Patrem; quod ponitur ad signandum unitatem essentiae et ad probandum pluralitatem personae, quia si diceretur: Qui videt me videt Patrem meum, videretur eadem persona Patris et Filii, sicut de Deo: Qui videt me videt Filium; quandoque effectum rei, ut: Deus est justus et bonus, id est efficiens causa justitiae et bonitatis, etc. Quandoque causam cum effectu, ut: Misericors natura et miserator effectu, vel potest teneri distributive et repetetur sic: Et misericors et miserator. Quandoque notat diversos usus, unde Paulus: O altitudo divitiarum sapientiae et scientiae Dei! Sapientia dicitur propter coelestia quae sunt ejus notitiae subjecta; scientia propter terrena. Sapientia et scientia idem de Deo praedicantur. Quandoque notat vocabula et non vocabulorum significationes, unde Boetius in lib. De Trinit.: Marcus et Tullius sunt idem numero, eadem ratione posset dici: Marcus est idem Tullio, vel est fortior Tullio, sed incongrue dicetur: Marcus est idem Marco, vel est fortior Marco.
 
 
-[0781D] {#pl.210.0781d}
+[781D] {#pl.210.781d}
 Euge quandoque notat irrisionem, quandoque testatur adulationem, ut in hoc exemplo potest notari: Confundantur omnes qui dicunt mihi: Euge, euge; primum euge est irrisorium, secundum vero adulatorium. Quandoque significat congratulationem, ut in Evangelio: Euge, serve bone et fidelis. Quandoque notat exhortationem ut: Euge quod facite.
 
 
-[0782A] {#pl.210.0782a}
+[782A] {#pl.210.782a}
 Evellere proprie extrahere. Significat peccata destruere, unde Isaias: Ut evellas et destruas, et disperdas, et dissipes, et aedifices, et plantes.
 Ex quandoque notat causam materialem, unde: Quod natum est ex carne caro est; Paulus: Factum ex muliere; et in Symbolo: Natus ex Maria virgine. Notat causam efficientem, unde: Ex quo omnia, per quem omnia, in quo omnia, ipse est efficiens causa. Notat originem, unde: O sapientia, quae ex ore Altissimi prodisti! et in Symbolo: Qui ex Patre Filioque procedit. Notat causam formalem, unde Paulus: Justus ex fide vivit, id est justificatus ex fide vivit, scilicet vita aeterna; fides est causa formalis suae justificationis. Notat causam instrumentalem, unde dicitur: Ex veneno huic dato imminet huic mors. Notat causam occasionalem, unde Apostolus: Periculis ex genere; Judaei enim, ex quorum genere, fuerunt occasio periculorum. Notat remotionem vel separationem rei abs re, unde David: Ex usuris et iniquitate redimet animas eorum. Notat transitum rei, unde: Inclinavit ex hoc in hoc. Notat statum immutationis alicujus rei, unde in Actibus apostolorum: Factus est ex Saulo Paulus. Notat partes constitutionis, unde in Symbolo Athanasii: Perfectus Deus, perfectus homo ex anima rationali, etc., id est divina et humana natura constituit Christum. Notat convenientiam vel exigentiam aliquorum in unum, unde Christus constat ex tribus substantiis, id est divina natura, corpore et anima, id est tres substantiae conveniunt ad hoc ut sit Christus; divina natura non erat pars Christi, sed Christus. Nullum enim totum est sua pars. Similiter nec humana natura. Alioquin, ut dicit Augustinus: Christus crevit cum ei accessit humana natura. Simile habemus in Porphyrio, ubi dicit quod statua constat ex materia et forma; non enim materia et forma sunt partes constitutivae statuae, sed exiguntur ad ejus esse; aes enim est materia statuae et ipsa statua.
 
 
-[0782C] {#pl.210.0782c}
+[782C] {#pl.210.782c}
 Excludere, proprie, manifestare, unde David: Excludas eos qui probati sunt argento, id est manifestes doctores qui probati sunt eloquio sacrae Scripturae, quod fit tempore haereticorum, quia tunc manifestantur boni clerici; per argentum eloquium intelligitur, juxta illud Psalmistae: Eloquia Domini, eloquia casta, argentum igne examinatum. Nota igitur quod ponitur excludere pro manifestare, quia per aliquarum rerum exclusionem manifestantur illa quae prius in materia latebant, et inde dicuntur exclusores aurifabri, proprie illi qui imagines in lignis vel lapidibus per artificiosam subtractionem sculpant.
 
 
-[0782D] {#pl.210.0782d}
+[782D] {#pl.210.782d}
 Excutere, proprie. Signat a veniali peccato abstinere vel cavere, unde in Evangelio: Excutite pulverem de pedibus vestris, id est in praedicatione vestra debetis cavere a vana gloria. Aliqui sunt qui vanam gloriam non appetunt, sed nulli sunt qui oblatam respuant, ut ait Hieronymus; et alibi: Hoc solum gloriosum retinet sibi humana gloria ut appetitores suos contemnat et appetat contemptores; unde apostoli dicuntur excussores vel filii excussorum, id est prophetarum, qui erant pleni sacri frumenti, id est intelligentia spirituali, qui praedicatione apostolorum aperti sunt et excussi: hi apostoli aperuerunt spiritualem intelligentiam prophetarum quae in prophetis latebat.
 
 
-[0783A] {#pl.210.0783a}
+[783A] {#pl.210.783a}
 Exire, proprie. Notat aeternam Filii generationem, unde in Evangelio: Exiit, qui seminat, seminare semen suum, id est Filius Dei assumpsit humanam naturam ut seminaret divinam doctrinam, unde in Michaea: Et tu Bethlehem, terra Juda; ex te enim exiet dux. Notat divulgationem verbi, unde in Evangelio: Exiit sermo inter fratres, id est sermo divulgatus est; et alibi; Exitum mortis; et in Prisciano: Exivit hominem. Notat liberare, unde in Evangelio: Projicite eum in tenebras exteriores et non exeat inde, id est non liberetur. Signat transire de quiete ad laborem, unde Psalmista: Exibit homo ad opus suum.
 
 
-[0783B] {#pl.210.0783b}
+[783B] {#pl.210.783b}
 Expellere, proprie. Notat ducere sive inundantiam charitatis, unde in Marco: Tunc expulsus est Jesus in desertum a spiritu, id est nimio affectu charitatis se tentari permisit. Et notat ibi expulsus, id est a consortio hominum, expulsionem et furorem propriae charitatis.
 
 
-[0784A] {#pl.210.0784a}
+[784A] {#pl.210.784a}
 Exponere significat manifestare, unde in Evangelio: Expone nobis parabolam hanc. Notat publicare, unde dicitur: Meretrix exponebat se omnibus. Notat exhibere, unde dicitur: Iste exponit equum suum venalem, id est exhibet venalem.
 Exsurgere, proprie. Dicitur Deus a mortuis resuscitari, unde in Psalmo: Ego dormivi, et somnum cepi, et exsurrexi; et alibi: Exsurrexi et Dominus suscepit me. Deus dicitur exsurgere quando fidem tepescentem in homine excitat. Deus dicitur dormire quando fides ejus tepescit in nobis, unde in Psalmo: Exsurge, quare obdormis, Domine. Deus dicitur exsurgere, patrocinium alicui conferendo, unde David: Exsurge in adjutorium mihi. Dicitur Deus auxilium per vindictam ferre, unde David: Exsurge, Deus, et dissipentur inimici ejus.
 
 
-[0784B] {#pl.210.0784b}
+[784B] {#pl.210.784b}
 Extra aliquando notat locum, aliquando notat immensitatem, ut cum dicitur de Deo: Inter cuncta non inclusus, extra cuncta non inclusus. Aliquando ponitur exclusive, unde in Joanne: Extra Synagogam facient vos. Aliquando notat separationem animae a corpore, ut cum dicitur: Anima extra suum corpus, id est a suo corpore separata est. Aliquando notat mentis alienationem, ut cum dicitur: Iste est extra se, id est Der ist nit pei im selber.
 
 ### F
 F
 
 
-[0783] {#pl.210.0783}
+[783] {#pl.210.783}
 Fabula, proprie, et dicitur ab olon, quod est totum, et for, faris, quia narratio falsorum tota est in verbo et non in facto; unde dicit Apostolus ad Timotheum: Aniles fabulas devita. Dicitur etiam historia, unde in Joanne apostolo dicitur: Audi fabulam et non fabulam.
 
 
-[0783C] {#pl.210.0783c}
+[783C] {#pl.210.783c}
 Facere dicitur Deus ratione praedestinationis, unde David: Qui fecit coelos in intellectu. Dicitur facere ratione operationis, unde in Genes.: Vidit Deus cuncta quae fecerat. Dicitur ratione locutionis, unde: Et factum est verbum Domini ad me, id est prophetae locutus est, etc. Dicitur ratione permissionis, unde Amos: Non est malum in civitate quod Deus non faciat, etc. Homo dicitur facere ratione cogitationis, unde Dominus ad Judam: Quod facis, fac citius, id est quod facere intendis. Homo dicitur facere etiam ratione locutionis, unde: Noli facere verbum super hoc, id est non loquaris super hoc. Ratione operationis, unde Psalmista: Haec fecisti et tacui, etc.
 
 
-[0783D] {#pl.210.0783d}
+[783D] {#pl.210.783d}
 Facies, proprie. Dicitur mentis intentio; unde legitur in Job: Operuit faciem ejus crassitudo, quia facies honorabilior pars corporis est; per faciem mentis intentio significatur, per crassitudinem abundantia. Faciem ergo crassitudo operit cum desiderata terrenorum abundantia oculos mentis premit. Dicitur etiam sanctus praelatus, unde in persona Ecclesiae ait: Facies mea intumuit a fletu. Facies Ecclesiae sunt hi qui aliis praelati peccata infirmorum plangunt, et hoc est: Facies mea intumuit a fletu. Dicitur etiam cogitatio diaboli, unde Job: Faciem ejus praecedat egestas. Egestas dicitur carentia aeternae beatitudinis vel virtutum. Faciem ergo diaboli praecedit egestas, quia nemo cogitatione diabolo per expergentiam jungitur nisi prius virtutum divitiis denudetur. Dicitur etiam Filius Dei, quia facies Patris sive voluntas in Filio demonstratur; unde in Malachia: Ecce ego mittam angelum meum ante faciem meam, id est Joannem Baptistam ante Filium meum. Dicitur familiaritas, unde in Exodo Deus locutus est ad Moysen facie ad faciem, id est familiariter cum eo loquebatur. Dicitur manifestatio, unde Apostolus: Videbimus eum facie ad faciem, id est manifeste. Dicitur divina propitiatio, unde David: Quare avertis faciem tuam a me? Dicitur alias simillimus Deo, unde in Exodo Moyses ad Dominum dixit: Ostende mihi faciem tuam; et Dominus respondit: Non videbit me homo et vivet, etc.; et Moyses: Facies tua nos praecedat, id est aliquis simillimus tibi, scilicet angelus. Dicitur praesentia, unde diabolus de Job: Nisi in facie tua benedixerit tibi; et alibi: Tunc videbis quod in facie benedicat tibi, id est in praesentia, etc. Dicitur cor humanum, unde in Gen.: Et inspiravit in faciem ejus spiraculum vitae; ibi enim per faciem totum corpus intelligitur, secundum figuram quae dicitur synodoche ( sic ). Dicitur etiam animadversio, unde in Psalmo. Avertit faciem suam ne videat in finem; et alibi: Averte faciem tuam a peccatis meis, etc.
 
 
-[0785A] {#pl.210.0785a}
+[785A] {#pl.210.785a}
 Factum, proprie. Dicitur incarnatum, unde in Evangelio: Videamus hoc verbum quod factum est; et in Joanne: Verbum caro factum est, etc. Dicitur inspiratum, unde in Luca: Factum est verbum Domini super Joannem. Dicitur praefatum, unde Deus dicitur creare quae facta, id est quae ab eo praedestinata vel ordinata sint, etc.
 Facula, proprie. Dicitur diabolus; unde in Apoc.: Et cecidit de coelo stella magna ardens tanquam facula. Diabolus dicitur stella propter sui originem et naturae subtilitatem, quae cecidit de coelo per superbiam; et est ardens per invidiam et malitiam ut facula, quia alios incendit ad nequitiam et opera iniquitatis.
 
 
-[0785B] {#pl.210.0785b}
+[785B] {#pl.210.785b}
 Faex proprie. Dicuntur faex caerimonialia legis, unde in Psalmo: Et inclinavit ex hoc in hoc, verumtamen faex ejus non est exinanita. Dicitur etiam mortale peccatum vel poena aeterna quae non est exinanita a Judaeis; unde Origenes super illum locum in Glos.: Verumtamen faex ejus, id est poena pro peccato. Dicitur carnalis concupiscentia, unde in Psalmo: De lacu miseriae et de luto faecis.
 Falx, proprie. Dicitur ligatio vel solutio; unde: Nemo debet dimittere falcem in manu alterius, id est non licet alicui ligare vel solvere alterius parochianum. Dicitur judiciaria potestas, unde in Apoc.: Et habebat in manu ejus, in potestatem suae dispositionis, falcem, id est judiciariam potestatem; acutam, id est amputare paratam, id est separare bonos a malis, etc. Dicitur dies mortis vel dies judicii, unde Isaias: Conflabunt gladios suos in vomeres, et lanceas suas in falces; quia tunc cessabunt rebelliones ad hoc ut habeamus fructum in die judicii, quando erit tempus messionis, quia secamus falce, etc.
 
 
-[0785C] {#pl.210.0785c}
+[785C] {#pl.210.785c}
 Fama, proprie, laus; unde legitur: Crudelis est qui famam negligit. Dicitur omnis divulgatio. Philosophus in libro septimo Ethic.: Fama quam omnes famant in toto non perditur.
 Fames, proprie. Dicitur angelus famis, unde in propheta: Mittam famem in terram eorum, id est angelum qui deputatur huic. Dicitur desiderium convertendi aliquos, unde in Psalmo: Famem patientur ut canes, id est desiderium convertendi habebunt.
 
 
-[0785D] {#pl.210.0785d}
+[785D] {#pl.210.785d}
 Familia, proprie. Dicitur etiam fidelis populus suo praelato subjectus; unde in Evangelio: Quis, putas, est fidelis servus, et prudens, quem constituit dominus suus super familiam suam? Dicitur gentilis populus, unde in Psalmo: Et adorabunt in conspectu ejus universae familiae gentium.
 Farina, proprie. Dicitur fides, vel anima, vel populus propter multitudinem; unde in Evangelio: Simile est regnum coelorum fermento quod acceptum mulier abscondit in farinae satis tribus. Satum est genus mensurae modium unum et dimidium continens. Est ergo sensus: Similis est Ecclesia doctrinae quam ipsa abscondit in fide Patris et Filii et Spiritus sancti, vel in tribus satis farinae, id est in tribus potentiis animae, vel in hominibus ex tribus filiis Noe, vel in tribus ordinibus Ecclesiae, scilicet, virginum, conjugatorum, continentium.
 
 
-[0786A] {#pl.210.0786a}
+[786A] {#pl.210.786a}
 Fasciculus, proprie, congeries plurium. Dicitur Christus, unde: Fasciculus myrrhae dilectus meus mihi, id est dilectus meus, dicit Ecclesia, fasciculus myrrhae mihi fuit, id est ad utilitatem meam Christus sustinuit amaritudinem passionis. Dicuntur mali coadunati in poena, sicut coadunati fuerunt in culpa; unde in Evangelio legitur quod angeli colligent zizania per fasciculos ad comburendum, id est malos ad puniendum, etc. Dicitur conventus bonorum in patria, unde David, in lib. Regum, cum vellet occidere Nabal, virum stultum, occurrit uxor ejus ei, scilicet Abigail, et procidens adoravit eum, dicens: Domine, parce viro, ut sit anima tua custodita quasi in fasciculo viventium, id est sis in congregatione istorum qui vivunt, id est semper virent, sicut fasciculi vitium in aquam mittuntur ut perpetuum habeant virorem.
 
 
-[0786B] {#pl.210.0786b}
+[786B] {#pl.210.786b}
 Fascinare, proprie, verbo vel visu alicui nocere, unde Virgilius: Nescio quis teneros oculus mihi fascinat agnos. Dicitur decipere, unde Apostolus: O insensati Galatae, quis vos fascinavit veritati non obedire? id est decepit. Significat invidere, unde secundum aliam expositionem: Quis vos fascinavit? id est quis pseudopropheta vobis invidit?
 
 
-[0786C] {#pl.210.0786c}
+[786C] {#pl.210.786c}
 Fatum dicitur temporalium rerum series secundum divinam Providentiam procedens, unde Boetius, in lib. De consol. philos., distinguit inter providentiam et fatum. Dicitur divina providentia, unde Statius: Parcarum praenosce manus fatumque quod ultra est. Solet etiam dici generatio essendi, continuatio, corruptio; unde apud auctores tria assignantur fata: Clotho, Lachesis, Atropos.
 Fauces, proprie. Dicitur etiam mens humana sive cogitatio, unde in Psalmo: Quam dulcia faucibus meis eloquia tua! Dicuntur apostoli, quia per ipsos, tanquam per fauces, emittit Christus vocem suam in universum mundum; unde in Psalmo: Raucae factae sunt fauces meae, id est apostoli in passione in fide defecerunt. Dicitur mortis devoratio, unde: Eripuit nos de faucibus mortis. Dicuntur etiam praerupta montium, unde: Jonathas descendebat per fauces montium, id est per praerupta montium, contra Philisthaeos.
 
 
-[0786D] {#pl.210.0786d}
+[786D] {#pl.210.786d}
 Favilla, proprie, fragile; ut: Et erit fortitudo vestra ut favilla, id est fragilis. Dicitur vile, unde Job: Et assimilatus sum favillae et cineri. Dicitur annihilatum vel annihilatio, unde: Fit radix eorum quasi favilla, id est intentio eorum annihilabitur vel erit inutilis.
 Favus proprie mel in cera. Dicitur pagina Veteris Testamenti quod in se, quasi mel, doctrinam evangelicam continebat; unde in Cant.: Comedi favum meum cum melle meo, id est scientiam Veteris Testamenti, quae per favum; et scientiam Novi Testamenti, quae per mel intelligitur, mente incorporavi. Dicitur aliquid desiderabilius in mundo, ut in Psalmo: Desiderabilia super aurum, etc., et dulciora super mel et favum. Dicitur divinum eloquium, unde in Cant.: Favus distillans labia tua, quod de Ecclesia dicitur. Dicitur resurrectio Christi, propter illam ineffabilem delectationem et gaudium, quod habuit Christus in resurrectione; unde secundum aliam expositionem: Bibi vinum meum cum lacte meo, id est resurrectionem; unde etiam dicitur Christus comedisse favum mellis post resurrectionem.
 
 
-[0787A] {#pl.210.0787a}
+[787A] {#pl.210.787a}
 Fel, proprie. Dicitur amaritudo mentis vel malitia quam obtulerunt Christo pro esca; unde David: Et dederunt in escam meam fel. Dicitur tribulatio, unde Christus: Et circumdedit me felle et labore.
 
 
-[0787B] {#pl.210.0787b}
+[787B] {#pl.210.787b}
 Femur, proprie. Dicitur carnis infirmitas; unde in Cant.: Lectulum Salomonis sexaginta fortes ambiunt, etc., super femur suum, id est super carnis infirmitatem. Dicitur etiam humana natura, unde in Psalmo: Accingere gladio tuo super femur tuum, potentissime, id est deitate super humanitatem. Dicitur Christus, unde in Genes.: Abraham dixit servo suo: Pone manum tuam sub femore meo, id est jura super illum qui descensurus est de femore meo. Dicitur propagatio carnis, unde de Domino dicitur in Apoc.: Qui habet in vestimento et in femore suo scriptum: Rex regum et Dominus dominantium. Quia ergo propagatio generis humani venit in mundum ex virgine, id est per incarnationis suae mysterium, quia rex esset et Dominus, cunctis gentibus indicavit; in vestimento, id est in carne, et in femore scriptum habuit: Rex regum et Dominus dominantium.
 
 
-[0787C] {#pl.210.0787c}
+[787C] {#pl.210.787c}
 Fenestra, proprie. Dicuntur quinque sensus corporis; unde Jeremias: Mors intravit per fenestras. Quinque enim sensus sunt occasio mortaliter peccandi. Dicuntur sententiae apertae sacrae Scripturae, sicut cancelli dicuntur obscurae; unde in Cant.: Dilectus meus stat post parietem, respiciens per fenestras, id est per loca manifesta sacrae Scripturae; prospiciens per cancellos, id est per obscura loca sacrae Scripturae, quia Deus respicit nos per apertas et obscuras Scripturas. Dicuntur virtutes, unde Isaias: Qui sunt hi qui ut nubes volant, id est apostoli quorum praedicatio ubique diffusa est; et quasi columbae ad fenestras suas, id est in virtutibus perseverantes. Notat praelatos sanctae Ecclesiae, unde Ezechiel, revelatione ultima, templum videns dixit: Terra usque ad fenestras et fenestrae clausae in hoc templo, scilicet in Ecclesia. Fenestrae sunt sacerdotes qui in populo fidelium lumen praedicationis fundunt; sed cum terra usque ad fenestras et fenestrae clausae sunt, quia cum terrena cogitatio sacerdotum cordibus excrescit, fenestrae lumen non fundunt, quia sacerdotes ab officio praedicationis obmutescunt. Dicitur mens contemplativa, unde in Ezech.: Fenestras obliquas in thalamis, per quas corda Dei amore ferventia intelligunt. In [fenestris] autem obliquis pars illa per quam lumen intrat angusta est, sed pars interior quae lumen suscipit ampla; quia nimirum mentes contemplativorum quamvis aliquid tenue de vero lumine videant in semetipsis, tamen in magna amplitudine dilatantur. Etiam dicitur beata Virgo, unde in hymno: Coeli fenestra facta es.
 
 
-[0788A] {#pl.210.0788a}
+[788A] {#pl.210.788a}
 Fenum, proprie. Dicitur etiam natura humana propter sui corruptionem; quia, sicut fenum modo floret, modo effloret, et nunc in clibanum mittitur: ita humana natura modo floret per juventutem, modo effloret per senectutem, modo elevatur in prosperis, modo deprimitur in adversis; unde Isaias: Omnis caro fenum. Dicitur veniale peccatum, unde: Quidam aedificant lignum, fenum et stipulam. Aedificant fenum, id est faciunt veniale peccatum minus; alii lignum, id est majus veniale. Dicitur terrenum bonum, unde David: Qui producit in montibus fenum, id est principibus bonum terrenum. Dicitur terrenus honor, unde in Psalmo: Fiant sicut fenum tectorum. Dicitur debilis, unde in Apoc.: Et praecepit illis ne laederent fenum terrae; hic per fenum sacrae Scripturae designantur debiles, qui non possunt cibum solidum capere.
 
 
-[0788B] {#pl.210.0788b}
+[788B] {#pl.210.788b}
 Fera, proprie. Dicitur etiam haereticus; unde in Psalmo: Increpa feras arundinis. Etiam dicitur indomitus populus, id est gentilis; unde in Psalmo: Quoniam meae sunt omnes ferae silvarum.
 Ferculum proprie. Potest dici tribunal quod fertur de loco ad locum, vel lectus, secundum quam significationem exponitur ad litteram quod legitur in Cant.: Ferculum fecit sibi Salomon de lignis Libani.
 
 
-[0788C] {#pl.210.0788c}
+[788C] {#pl.210.788c}
 Fermentum, proprie. Etiam dicitur peccatum; unde Paulus: Non fermento veteri. Etiam dicitur prava suggestio et modica, unde in Evangelio: Modicum fermentum totam massam corrumpit, modica et prava persuasio, vel suggestio, totum gregem fidelium corrumpit. Dicitur publicus fornicator, unde Apostolus: Expurgate vetus fermentum. Etiam dicitur hypocrisis, unde in Evangelio: Attendite a fermento Pharisaeorum, quod est hypocrisis. Dicitur charitas, unde legitur quod mulier miscuit fermentum in farinae satis tribus, donec fermentaretur totum. Sicut enim fermentum totam massam cui adjungitur sua ariditate in sui naturam convertit, ita charitas sui fervore opera bona consolidat, et totum hominem accendit, et ad amorem Dei invitat.
 
 
-[0788D] {#pl.210.0788d}
+[788D] {#pl.210.788d}
 Ferramenta, proprie. Etiam dicuntur minora Domini flagella; unde legitur de aedificatione templi Salomonis: Malleus et securis et omne ferramentum non sunt audita in domo Domini cum aedificaretur. Per domum illam sancta Ecclesia designatur quam Dominus habitat in coelestibus, ad cujus aedificationem electorum animae, quasi quidam expoliti lapides, deferuntur; qui, cum aedificantur in coelis, nulli ictus audiuntur, quia in aeterna patria omnes persecutionum strepitus conticescunt. Nequaquam ibi malleus percutit, quia nulla animadversio affligitur; non securis incidit, quia receptos interius nulla foris severitatis sententia projicit; non ferramenta perstrepunt, quia ultra quaelibet minima flagella non sentiuntur.
 
 
-[0789A] {#pl.210.0789a}
+[789A] {#pl.210.789a}
 Ferre proprie auferre, unde in Evangelio Maria Magdalena dixit: Tulerunt Dominum meum, id est abstulerunt. Dicitur conferre, unde Apostolus: Beatus vir cui Dominus accepto fert justitiam, id est confert. Notatur dicere, unde dicitur: Istud ferebatur inter eos, id est dicebatur. Notat cupere, unde Ovidius in primo libro Metamorphoseos: In nova fert animus mutatas dicere formas, id est cupiebat vel cupit. Notat sustinere, unde Jacob.: Beatus vir qui suffert tentationem.
 Ferrum, proprie. Dicitur bona consolatio; unde Salomon in Parabolis: Ferrum ferro exacuitur, quia, dum se invicem consolando fideles instruunt, ferrum ferro exacuitur. Dicitur ille qui non derelinquit malitiam suam, unde Isaias: Domus Israel versa est in scoriam; omnes hi quasi aes, ferrum, stannum et plumbum in medio fornacis. Aes quippe, dum percutitur, amplius caeteris metallis sonitum reddit; qui ergo in percussione positus erumpit ad sonitum murmurationis, in aes versus est in medio fornacis. Stannum vero, cum ex arte componitur, argenti speciem mentitur; qui ergo simulationis vitio non caret in tribulatione, stannum factus est in fornace. Ferro autem utitur qui vitae proximi insidiatur; itaque in fornace est, qui nocendi malitiam non amittit in tribulatione. Plumbum quoque caeteris metallis est gravius; in fornace ergo illius plumbum invenitur qui sic peccati sui pondere premitur, ut etiam in tribulatione positus a terrenis desideriis non levetur, etc. Ferrum dicuntur etiam praedicatores sive eloquium divinum, unde in Job: Reputabit ferrum quasi paleas et quasi lignum putridum aes, id est, diabolus decipiens homines per Antichristum, reputabit ferrum, id est praedicatores, quasi paleas et quasi lignum putridum aes, id est perseverantes. Dicitur etiam soliditas hominis conversi ad fidem, unde Job: Ferrum de terra tollitur, etc., scilicet quia infirmus et despectus prius fuerat per terrena negotia, fortis postmodum factus est ad coelestia praedicamenta. Dicitur mortale peccatum, unde Apostolus: Quidam super fundamentum fundant aurum, alii argentum, alii lapides pretiosos, alii ferrum et plumbum, id est mortale peccatum. Dicitur inflexibilitas mentis vel bonae intentionis, unde Ezechiel: Pone faciem tuam ferream et frontem tuam durissimam, id est bonam intentionem tuam inflexibilem.
 
 
-[0789D] {#pl.210.0789d}
+[789D] {#pl.210.789d}
 Fescenniae, cantus nutricum quibus invitant parvulos ad somnum, et dicuntur fescenniae a fascia, fascia enim dicitur ligamentum illud quo; ligatur puer in cunis. Dicuntur etiam illi cantus quos cantaverunt angeli in nativitate Christi, dicentes: Gloria in excelsis Deo, unde Hieronymus ait, quod angeli pro fescenniis cantaverunt.
 Feta proprie dicitur ovis. Dicitur etiam praedicator, qui alios parturit ad fidem sua praedicatione; unde dicitur: Fetas ipse portabit.
 
 
-[0790A] {#pl.210.0790a}
+[790A] {#pl.210.790a}
 Fetere proprie, unde de Lazaro dictum est Christo: Ecce jam fetet, quatriduanus est enim. Notat vilescere, unde in Exodo filii Israel ad Moysen: Judicet Dominus inter nos et vos, quia fetere nos fecisti, id est vilescere in conspectu Pharaonis. Dicitur manifestum esse, unde communiter peccatum quod est in consuetudine et manifestum dicitur fetere, etc.
 Ficus, proprie. Dicitur haereticus sive mali Christiani; unde in Jeremia: Quid tu vides, Jeremia? Ficus malas valde ego video. Dicitur humana natura, unde in Evangelio: Quidam plantavit arborem fici in vinea sua: haec arbor humanam naturam significat, quae plantata est sicut ficus; sed in culpa propria sponte lapsa fructum non servat operationis; ad peccatum ex voluntate corruendum, fructum obedientiae ferre noluit quae ad similitudinem Dei condita, dum in sua dignitate non perstitit, ad quod plantata fuerit servare contempsit. Dicitur mens humana, unde propheta: Posuit vineam in desertum, et ficum decorticavit; insidiantibus spiritibus Dei vinea in desertum ponitur, cum plena fructibus anima humanae laudis cupiditate dissipatur; ficum dirigens decorticavit, quia seductam mentem in favoris appetitum rapiens tegmen humilitatis tollit. Dicitur bona operatio, unde in Evangelio: Nunquid colligetis in spinis uvas aut de tribulis ficus? id est creditis bona opera in malis invenire, et econverso. Dicitur Synagoga, unde in Evangelio: Homo quidam plantavit ficum in vinea, nec fructum fecit; Synagoga sterilis fuit fructu bonorum operum, unde Christus maledixit ficui non habenti fructum. Dicitur primitiva Ecclesia, unde in Cant.: Ficus protulit grossos suos, id est Ecclesia primitiva apostolos.
 
 
-[0790C] {#pl.210.0790c}
+[790C] {#pl.210.790c}
 Fidelis dicitur verax in promissis, unde Apostolus: Fidelis Deus qui non permittit vos tentari. Dicitur etiam verax in commissis, unde in Evangelio: Quis, putas, est fidelis servus? Dicitur aliquis fidelis fide sacramenti, unde Christiani dicuntur esse fideles. Dicitur aliquis fidelis a sacramento fidei, ut puer baptizatus dicitur fidelis.
 Fides, proprie. Dicitur etiam virtus operans per dilectionem, unde Paulus: Tria sunt: Fides, spes et charitas. Dicitur gratia, unde in Habac.: Justus ex fide vivit, ex gratia Dei justificabitur, et sic aeternaliter vivet. Dicitur informis qualitas quam habent falsi Christiani, unde Apostolus: Si habuero omnem fidem ita ut montes transferam, charitatem autem non habuero, nihil sum. Dicitur motus fidei, unde Theologus: Fides est credere quod non vides. Dicitur subjectum fidei, unde Apostolus: Christus est fides nostra. Dicitur collectio articulorum fidei, unde Athanasius: Quicunque vult, etc., teneat catholicam fidem. Dicitur scientia, unde Cor.: Fides, id est scientia, non habet meritum cui humana ratio praebet experimentum. Dicitur fidelitas, unde: Sedecias fidem, id est fidelitatem, fregit Nabuchodonosor. Dicitur sponsio certi voti, unde in sacramentis parvulus baptizatur in fide paternorum, quia ipsi spondent pro eo quod ipse credet cum venerit ad annos discretionis, et paterni tenentur ipsum instruere. Dicitur certitudo, unde: Fac mihi fidem, id est certitudinem.
 
 
-[0791A] {#pl.210.0791a}
+[791A] {#pl.210.791a}
 Fieri dicitur aliud apud Deum ratione intelligentiae; unde in Gen.: Fiat firmamentum, id est in mente divina fuit praeordinatum ab aeterno de firmamento creando; et alibi: Fiat lux, id est Deus ab aeterno praeordinavit de luce futura. Dicitur fieri ratione materiae, in Gen.: Fiat firmamentum et factum est firmamentum. Dicitur fieri ratione essentiae, unde in Gen.: Et facta est lux, scilicet in essentia. Fieri etiam dicitur Deus dupliciter ratione humanae naturae, unde Paulus: Qui factus est ei ex semine David. Dicitur fieri ratione misericordiae, unde in Psalmo: Domine, refugium factus es; et tunc potius notatur aliud fieri in creatura quam in Creatore.
 
 
-[0791B] {#pl.210.0791b}
+[791B] {#pl.210.791b}
 Figulus proprie dicitur, ut in Jerem.: Vade in domum figuli. Dicitur etiam Christus, quia, sicut figulus suo labore facit ollam de limo, ita Christus sua passione nos redemit a peccato; unde in Psalmo: Reges eos in virga ferrea, tanquam vas figuli confringes eos; et alibi: Nunquid olla poterit conqueri adversus manum figuli? etc.
 Figura, proprie qualitas quae attenditur ex lineamentorum dispositione; unde in Daniele legitur quod reddita est figura Nabuchodonosor; non quod prius habuerit formam bovis, consequenter hominis, secundum ipsius opinionem. Hoc dictum est quia tempore suae mutationis credebat se esse bovem in parte leonem. Dicitur etiam signum, unde dicitur de filiis Israel, quod omnia in figura contingebant eis. Figura dicitur Filius Dei, unde Apostolus: Qui cum sit splendor gloriae et figura substantiae ejus.
 
 
-[0791C] {#pl.210.0791c}
+[791C] {#pl.210.791c}
 Filius, proprie. Dicitur etiam putationis vel opinionis, unde in Luca: Jesus erat incipiens quasi annorum triginta, et putabatur filius Joseph. Dicitur cognationis, unde in Evangelio: Invenimus Jesum filium Joseph a Nazareth, id est de cognatione. Dicitur legalis, unde in Evangelio Jacob est filius Mathan. Etiam dicitur filius legitimus, ut in Veteri Testamento Joseph, et dicitur legitimus quasi de legitimo matrimonio natus. Etiam dicitur adoptionis, unde in Evangelio Nathan filius dictus est David. Dicitur filius naturalis, unde in Gen. Phares et Zara dicuntur filii Judae. Dicitur filius educationis, ut Abraham qui dictus est filius Aram patris uxoris suae, quia eum educavit; unde in Gen. Abraham dixit: Soror mea et filia patris mei. Dicitur filius ratione pravae operationis, unde in Psalmo: Saturati sunt filiis suis, id est pravis operibus. Dicitur filius mutationis, unde Apostolus: Estote filii Dei, id est imitatores. Aliquis dicitur filius terrae, ut Adam qui de terra plasmatus est, etc. Etiam dicitur filius naturae, ut Christus, qui manet in una et in eadem natura cum Patre. Dicitur filius gratiae, unde in Psalmo: Ego dixi: Dii estis et filii excelsi. Dicitur filius irae, ut quilibet homo conceptus in peccato, unde Apostolus: Omnes sumus filii irae. Dicitur filius hominis, ut Christus dicitur esse filius hominis, id est virginis. Dicitur filius praedicationis, ut Antichristus specialiter, qui se et multos perditurus est.
 
 
-[0792A] {#pl.210.0792a}
+[792A] {#pl.210.792a}
 Filum, proprie. Dicitur subtilis sententia; unde Boetius, in lib. De consol., ait vestem Philosophiae contextam tenuissimis filis et indissolubili materia. Dicitur stabilitas, unde Ovidius: Omnia sunt hominum tenui pendentia filo.
 Fimbria proprie extrema pars vestimenti. Dicitur bonum opus finale, unde in Psalmo: Gloria ejus filiae regis ab intus, in fimbriis aureis, id est in bonis operibus quae perseverant usque in finem, etc.
 
 
-[0792B] {#pl.210.0792b}
+[792B] {#pl.210.792b}
 Fingere proprie facere, unde figulus dicitur fingere, id est facere ollam; et dicitur a fingo, is, ere. Dicitur etiam simulare, unde in Luca: Christus finxit se longius ire. Dicitur creare, unde in Psalmo: Qui finxit sigillatim corda eorum, id est creavit animas eorum. Significat fallere vel decipere, unde: Hypocrita fingit se esse justum, id est fallaciter ostendit.
 Finis dicitur loci, unde: Attingens a fine usque ad finem fortiter, id est a coelo usque ad terram, quae dicitur finis, quia ultima elementorum, similiter et coelum; unde in Psalmo: Avertit oculos suos ne videat in finem, id est in terrena. Dicitur finis temporis, unde Apostolus: Nos sumus in quos fines saeculorum devenerunt. Dicitur charitas quae dicitur finis consummationis, unde in Psalmo: Omnis consummationis vidi finem, id est charitatem. Dicitur etiam vita aeterna finis consummationis, unde in titulis psalmi: Titulus psalmi David dirigens nos in finem, id est in aeternam beatitudinem. Christus etiam dicitur finis consummationis, quia Christus consummavit quae de eo prophetae praedixerunt, ut hic secundum aliam expositionem: Titulus psalmi dirigens nos in finem, id est in Christum. Mors etiam dicitur finis consummationis, quia in morte omnia opera bona vel mala quae homo egit in vita sua consummantur. Dicitur etiam expletio operis unde: Hic est finis hujus vel hujus libri.
 
 
-[0792D] {#pl.210.0792d}
+[792D] {#pl.210.792d}
 Flamen proprie levis flatus venti. Dicitur Spiritus sanctus, unde canitur: Sanctoque flamini Necnon ab utroque fuso, scilicet a Patre et Filio. Dicitur Christus, unde apud gentiles antiquitus sacerdotes dicebantur flamines, a filo, in quorum capitibus erant pileoli, et in summitate cujuslibet pileoli virgula quaedam erat erecta, in cujus summitate erat modicum lanae alligatum filo mediante, ita ut arcerent aves a sacrificiis; habebant etiam archiflamines, id est archiepiscopos, et protoflamen, id est papam.
 Flamma, proprie, etiam dicitur donum Spiritus sancti; unde in Apoc.: Et oculi ejus flamma ignis. Dicitur aestus carnalium desideriorum, unde in Job: Ramos ejus arefaciet flamma. Rami sunt hi qui adhaerent malis. Ramos ergo iniqua arefacit flamma, quia exemplo ejus ei adhaerentes terrenis accenduntur desideriis. Dicitur poena, unde in Evangelio: Crucior in hac flamma. Dicitur angelus propter agilitatem, propter charitatis ardorem; unde in Psalmo: Qui facit angelos suos spiritus et ministros suos flammam ignis; dicitur autem flamma angelus, quia splendet subtilitate scientiae et naturae, et quia ardet divino amore, quia homines purgat et incendit charitate, quae charitas hominum peccata consumit.
 
 
-[0793A] {#pl.210.0793a}
+[793A] {#pl.210.793a}
 Flatus proprie ventus. Dicitur Spiritus sanctus, unde in Psalmo: Flabit spiritus ejus et fluent aquae. Dicitur anima, unde Isaias: Omnem flatum ego feci, id est omnem animam. Dicitur superbia, unde dicitur flatus superbiae, et de superbo dicitur in Isaia: Flatus in naribus ejus.
 
 
-[0793B] {#pl.210.0793b}
+[793B] {#pl.210.793b}
 Florere proprie. Florere virtutem habere vel fructum justitiae facere, unde: Florebit amygdalus, id est primitiva Ecclesia de Judaeis quae floruit in hieme infidelitatis gentium; impinguabitur locusta, id est gentilitas ad fidem conversa pinguedine charitatis; dissipabitur capparis, id est Synagoga permanens in infidelitate. Capparis enim herba est in cujus virtute lanugo oritur, quae vento dispergitur. Notat juventutis florem, unde in Psalmo: Mane floreat et transeat. Significat resurgere, unde in Psalmo de Christo dicitur: Et floruit caro mea, id est resurrexit. Notat rosam martyrii, unde in Cant.: Descendi in hortum nucum, etc., si floruissent vineae, id est martyres. Sicut enim mali punici granum habet in se ruborem et candorem, ita martyres habent in se rosam martyrii et candorem innocentiae.
 
 
-[0793C] {#pl.210.0793c}
+[793C] {#pl.210.793c}
 Flos, proprie. Dicitur Christus; unde in Cant.: Ego sum flos campi; et alibi in Isaia: Egredietur virga de radice Jesse et flos, etc. Per virgam virgo Maria, per florem Christus intelligitur. Dicitur etiam humana natura quae modo floret per juventutem, modo effloret per senectutem; vel modo floret per prosperitatem, modo effloret per adversitatem; unde in Job: Qui quasi flos egreditur et conteritur, et fugit velut umbra. Dicitur etiam gloria humanae vitae, unde: Exsiccatum est fenum et cecidit flos. Dicuntur exempla sanctorum Patrum, unde in Cantilena amicae: Fulcite me floribus, id est confortate me exemplis antiquorum Patrum; stipate me malis, id est exemplis modernorum. Dicuntur animae bonum inchoantes, unde in Cant. secundum aliam expositionem: Fulcite me floribus; anima fulcitur floribus quando requiescit in bono opere, quae adhuc contemplari non valet vultum Dei. Dicuntur primitivi fideles, unde in Cant.: Flores apparuerunt.
 
 
-[0793D] {#pl.210.0793d}
+[793D] {#pl.210.793d}
 Fluctus, tumultus tentationum; unde in Job Dominus dicit mari: Hucusque venies, hic confringes tumentes fluctus tuos; si per mare cor nostrum accipimus, bene per fluctus tentationes et vitiorum strepitus accipere possumus. Dicuntur pravae malorum cogitationes, unde in Job: Pedes meos subverterunt et obstruxerunt quasi fluctus semitas ejus. Dicitur etiam contradictio infidelium contra bonos, unde in Psalmo: Elevaverunt flumina fluctus suos. Dicitur prava suggestio vel tribulationes mundanae, unde in Psalmo: Omnia excelsa tua, et fluctus tui super me transierunt.
 
 
-[0794A] {#pl.210.0794a}
+[794A] {#pl.210.794a}
 Flumen proprie. Actio hujus saeculi, sicut menti reprobae sub Babylonis specie per prophetam Isaiam exprobrando dicitur: Denuda turpitudinem tuam, discooperi humerum, revela crura, transi flumina; in administratione quippe operis turpitudo nudatur, dum vilis mens in ostentatione pravae actionis cognoscitur, quae quieta prius magna putabatur; humerum discooperit, quando opus suum quod ignorabatur ostendit; crura revelat, quia quibus desideriorum pessimis mundi lucris inhiet, manifestat; flumina etiam transit quae actiones hujus saeculi, quae quotidie ad terminum defluunt, indesinenter appetit. Dicuntur sancti praedicatores, unde in Eccle.: Ad locum unde exeunt flumina revertuntur, ut iterum fluant, id est omnes actiones suas ad Deum dirigunt a quo omnis bona actio. Dicitur Spiritus sanctus, unde in Psalmo: Fluminis impetus laetificat civitatem Dei. Dicitur donum Spiritus sancti, unde in Evangelio: Qui in me credit, flumina de ventre ejus fluent. Dicitur sacra Scriptura, in Psalmo: Flumen Dei repletum est aquis. Dicuntur aliqui infideles contradicentes fidei catholicae, unde in Psalmo: Elevaverunt flumina, Domine, elevaverunt vocem suam. Quando apostoli praedicaverunt, flumina, id est gentiles, elevaverunt contra eos vocem suam. Dicuntur contradictiones gentilium seu infidelium, unde in Psalmo: Abierunt in sicco flumina, per praedicationem apostolorum. Dicitur fluxus mundanorum tribulationum, unde in Psalmo: Elevaverunt super flumina Babylonis. Dicitur mundus praesens, unde in Psalmo: In flumine pertransibunt pede, id est sancti pertransibunt in Deum sine iniquitate vel inquinamento, etc.
 
 
-[0794C] {#pl.210.0794c}
+[794C] {#pl.210.794c}
 Fluvius, proprie, ignis extremi judicii; unde in Daniele: Fluvius igneus egrediebatur a facie ejus. Dicitur Spiritus sanctus, unde de hypocrita dicitur: Non videat rivulos fluvii, id est Spiritus sancti. Dicitur infidelis populus, unde in Job Dominus loquens ad Job ait: Absorbebit fluvium et non mirabitur, id est Dominus veniens ad judicium, quosdam qui recte vivere negligunt rapiet, scilicet infideles. Dicuntur negligenter viventes in hoc saeculo, unde qui fidem veritatis agnoverunt, sed vivere fideliter negligunt, recte fluvius dici possunt, quia deorsum fluunt. Dicuntur dicta antiquorum Patrum, unde Job: Profunda fluviorum ipse scrutatur, id est antiquorum Patrum dicta et abscondita producit in lucem. Dicitur doctrina diaboli, unde in Psalmo: Tu siccasti fluvios Ethan, id est suggestiones diaboli destruxisti. Dicitur lapsus mortalitatis, unde Job: Fluvius subvertit fundamenta malorum, id est terrena diligentium; iniqui enim aeterna negligunt et praesentia fugivita esse non intuentur; mentem autem in amore praesentis vitae figunt et quasi fundamentum habitationis in ea sibi construunt, quando in ejus rebus per desiderium solidantur. Dicitur decursio generis humani, unde in Job: Absorbebit fluvium et non mirabitur, et habet fiduciam quod fluat Jordanis in os ejus; per fluvium humani generis decursus designatur, quod velut a fontis sui origine nascendo surgit, sed ad ima defluens moriendo pertransit; per Jordanem hi designantur qui imbuti sunt sacramento baptismi, quia Redemptor noster in hoc flumine baptizari dignatus est; hic omnes baptizati signantur, quia in flumine Jordanis baptismi sacramentum initium habuit. Dicitur praesens vita, unde Job: Quomodo si recedant aquae de mari et fluvius vacuefactus arescat: sic homo cum dormierit, non resurget; mare mens hominis, fluctus sunt cogitationes mentis quae aliae tumescunt per superbiam, aliae tranquillae sunt per gratiam. Sed cum homo moritur, aquae maris recedunt, arescit fluvius vacuefactus; quia, subducta anima, vacuum remanet corpus; et quia viventes modo quibusdam amaritudinibus afficimur, modo dulcedine tranquilli et mites invenimur, praesentis vitae decursus comparatione exprimitur maris et fluvii.
 
 
-[0795B] {#pl.210.0795b}
+[795B] {#pl.210.795b}
 Fodere, proprie, poenitere, unde in Psalmo de Christo: Foderunt manus meas, etc. Signat humiliare vel purgare, unde in Psalmo: Fodebam et scopebam spiritum meum; fodebam, id est humiliabam; vel scopebam, id est purgabam, id est ejiciebam a terrenitate spiritum meum. Significat peccato consentire, unde in Psalmo: Lacum aperuit et effodit eum, etc. Aperit per pravum consensum, effodit per pravam operationem, et incidit in foveam per perseverantiam. Notat conteri de peccato, unde in Psalmo: Incensa igni et suffossa. Notat terrenis indulgere vel curam impendere, unde in Luca: Fodere non valeo, id est terrenis indulgere non possum.
 
 
-[0795C] {#pl.210.0795c}
+[795C] {#pl.210.795c}
 Folium, proprie. Dicitur Christi praedicatio vel ejus verbum; unde: Et folium ejus non defluet. Et dicitur folium triplici ratione; sicut enim folium velat fructum, ita verbum Dei intellectum; et sicut major copia est foliorum quam fructuum, ita major abundantia verborum quam sententiarum; et sicut folium transit et cadit in irritum et putrescit, et fructus reponitur in apothecis, ita verbum Dei transit et cadit in irritum, sed sententiae, id est sensus verborum, ponuntur in apotheca mentis. Dicitur etiam humana natura quae transit ad similitudinem folii; quia, sicuti folium de facili movetur et cito transit, ita humana natura; unde Job: Contra folium quod a vento rapitur. Dicitur homo vel mentis levitas, unde Job secundum aliam expositionem: Contra folium, etc. Homo folium dicitur, quia ab arbore in paradiso cecidit, quia tentationis vento rapitur et desideriorum flatibus levatur; mens quippe humana quot tentationes patitur, tot ventorum flatibus movetur. Dicitur superficialis intelligentia sive littera Veteris Testamenti, quae significatur per ficum, in qua non erat fructus sed tantum folia, ita superficialis intelligentia habet multa folia, sed caret fructibus: unde Christus [nihil] invenit in ficu nisi folium, id est in Synagoga litteram.
 
 
-[0796A] {#pl.210.0796a}
+[796A] {#pl.210.796a}
 Fons, proprie. Dicitur donum gratiae spiritualis; unde in Psalmo: Qui emittis fontes in convallibus, id est confers spiritualia dona humilibus. Dicitur fluentum veritatis, unde in Psalmo: Tu dirupisti fontes, etc. Fontes et torrentes Dominus dirupit dum apostolorum suorum cordibus fluenta veritatis aperuit. Dicitur pseudopraedicator, unde Petrus in canonica Epistola: Hi sunt fortes sine aqua. Dicitur Christus, unde Isaias: Dereliquerunt fontem aquae vivae. Dicitur initium boni operis, unde in Psalmo: Quoniam apud te est fons vitae; vel Christus secundum aliam expositionem. Dicitur sacramentum baptismi sive trina beatitudo, unde in Psalmo: Quemadmodum desiderat cervus ad fontes aquarum, id est aliquis primum conversus ad fidem, ut catechumenus ad baptismum; vel aliquis perfectus ad vitam aeternam. Dicuntur Scripturae Veteris et Novi Testamenti, unde in Psalmo: Et apparuerunt fontes aquarum; quia Scripturae Veteris Testamenti, adveniente Christo, reseratae sunt. Dicuntur etiam fontes apostoli, unde in Psalmo: Hauries aquas in gaudio de fontibus Salvatoris. Dicitur etiam Ecclesia Dei, unde in laudibus sponsae: Fons hortorum, puteus aquarum viventium.
 
 
-[0796C] {#pl.210.0796c}
+[796C] {#pl.210.796c}
 Forma proprie idem est quod figura, scilicet illa proprietas quae consideratur secundum dispositionem lineamentorum. Dicitur humana natura, unde dictum est de Christo quod formam servi assumpsit, id est humanam naturam. Dicitur divina natura omnia formans et a nullo informata, unde Apostolus: Qui cum in forma Dei esset. Dicitur etiam plenitudo gratiarum, unde de Christo in Psalmo dicitur speciosus forma. Dicitur sapientia divina, illa scilicet praeordinatio sive praeconceptio quae fuit in mente divina ab aeterno de rebus creandis, unde Boetius: Non oportet nos deduci ad imaginarias formas, sed ad formas aeternas ex quibus aliae sunt. Dicitur similitudo, unde Dionysius in Hierarch.: Oportet sursum erigi ad anagogicas et symbolicas formas, id est figurativas, quae sine materia esse non possunt. Dicitur proprietas rei, unde Boetius: Considerat enim corporum formas, id est proprietates. Dicitur informatio, unde: Praelatus est forma gregis, id est subditos informare debet bono exemplo.
 
 
-[0796D] {#pl.210.0796d}
+[796D] {#pl.210.796d}
 Formare, aliquid facere, unde in Gen.: Formavit igitur Deus hominem. Notat aliquem virtutibus informare, unde Paulus: Donec formetur Christus in vobis, id est donec habeat suam formam in vobis quam debet habere per virtutes. Notat assimilare, unde Apostolus: Nolite conformari huic saeculo, id est similes fieri hominibus mundanis. Notat unionem corporis et animae, unde Jer.: Priusquam te formem, id est priusquam corpori . . . . .
 
 
-[0797A] {#pl.210.0797a}
+[797A] {#pl.210.797a}
 Fornax, dicitur etiam novissima tribulatio futura tempore Antichristi, unde in Apoc: Et ascendit fumus putei sicut fumus fornacis magnae.
 Fornicari, proprie, mortaliter videlicet animam peccare; unde in Psalmo: Perdidisti omnes qui fornicantur abs te, id est qui peccant contra te. Notat idololatrare, unde in Evangelio Joannis: Nos ex fornicatione nati non sumus.
 Forsitan quandoque notat irrisionem, unde in Evangelio: Si crederetis Moysi, crederetis forsitan mihi. Notat aliquando liberi arbitrii libertatem, unde in Evangelio: Forsitan verebuntur Filium meum. Alibi notat increpationem, unde Apostolus: Puto quod forsitan Spiritum Dei habeam in me, etc.
 
 
-[0797B] {#pl.210.0797b}
+[797B] {#pl.210.797b}
 Fossa, proprie. Dicitur humilitas, unde Isaias: Ingredere in petram, id est cordis tui duritiam, et abscondere in fossa humo a facie timoris Domini, id est humilitate. Petram ingredimur cum cordis nostri duritiam penetramus; a facie timoris Domini humo abscondimur, si terrenas cogitationes ab ira districti judicis in humilitate nostrae mentis celamus; ingredi in petram et fossa humo occultari praecipimur, ut, cordis nostri duritiam dirumpentes, iram invincibilem declinemus. Dicitur etiam patientia, unde in lege fossa dicitur esse ut in ea videlicet holocausta serventur; si in altari fossa non esset, omne quod in eo sacrificio reperiret, superveniens aura dispergeret per altare; significatur anima justi fossa, id est patientia, quae humiliat mentem justi ad tolerandas persecutiones. Et sicut fossa custodiebat holocausta ne dispergerentur ab aura, ita patientia custodit animam justi ne commoveatur vento impatientiae.
 
 
-[0797C] {#pl.210.0797c}
+[797C] {#pl.210.797c}
 Fovea, proprie. Dicitur terrenarum rerum oblectatio; unde in Job: Absconde eos in pulvere simul, et facies eorum demerge in foveam. Dicitur infernus, secundum aliam expositionem de superbis ait Job: Simul et facies eorum demerge in foveam. Recte facies eorum mergi perhibentur in foveam, quia, sequentes infirma mundi, ad inferni barathrum tendunt; justo enim judicio Dei agitur ut quos hic voluntaria aversio etiam caecat, illic ab intuitu veri luminis digna supplicii fovea abscondat. Dicitur deceptio, unde Jeremias: Foderunt foveam animae meae, id est paraverunt deceptionem. Dicitur peccati manifestatio, unde in Psalmo: Et incidit in foveam quam fecit. Dicitur latebrae defensionis, unde Job: Ibi habuit foveam ericius, id est latebralem defensionem. Dicitur meretrix, unde Salomon: Fovea profunda est meretrix quae insidiatur in via quasi latro.
 
 
-[0797D] {#pl.210.0797d}
+[797D] {#pl.210.797d}
 Fovere, proprie, sanare; unde Isaias: Vulnus, et livor, et plaga tumens, non est circumligata, nec curata medicamine, neque fota oleo, unde solet dici: Istius medicamine vulnera foventur. Signat materiae assistere vel astare, unde secundum unam translationem: Et spiritus Domini fovebat aquas, ut inde aliud faceret; quia, sicut gallina assistit ovis ut inde producantur pulli, ita Spiritus sanctus assistebat aquis, id est primordiali materiae, disponendo de rebus futuris; et alibi: Tu foturus es.
 
 
-[0798A] {#pl.210.0798a}
+[798A] {#pl.210.798a}
 Fragmen proprie dicitur portio alicujus rei, unde in libro Judicum: Ancilla projecit fragmen molae super cervicem Abimelech. Dicitur sanctus vel praedicator, unde in Cant.: Genae tuae sicut fragmen mali punici, quia ipsi sancti sunt genae Ecclesiae masticando cibum doctrinae, et sunt fragmen mali punici, id est rubri passione et candidi castitate; hoc est dicere: Praedicatores tui, qui debent habere candorem castitatis et ruborem martyrii, sunt sicuti mali fragmen punici et genae habent candorem et ruborem.
 Framea proprie gladius ex utraque parte acutus. Dicitur anima Christi, quia, sicut aliquis framea hostes expugnat, ita Deus Pater anima Christi hostem malignum expugnavit; unde in Psalmo: Erue frameam ab inimicis meis. Dicitur divina vindicta, unde David: Effunde frameam, et conclude adversus eos. Dicitur mors sive potestas daemonis, unde in Psalmo: Erue a framea, Deus, animam meam, id est a morte, ne detinear in ea.
 
 
-[0798B] {#pl.210.0798b}
+[798B] {#pl.210.798b}
 Frangere proprie dividere, unde in Psalmo: Frange esurienti panem tuum. Dicitur separare, unde Apostolus: Si naturales rami fracti sunt ab oliva, id est si Judaei separati sunt ab Ecclesia, quid de vobis, o gentiles, qui multo magis? Signat humiliare, unde Prudentius in Psychomachia: Frangit Deus omne superbum. Notat pactum non servare vel rumpere, unde: Sedechias, frange pactum Nabuchodonosor. Notat exponere, unde Psalmista: Parvuli petierunt panem, et non erat qui frangeret eis. Notat aperte, unde legitur de Maria Magdalena quod, fracto alabastro, aperte fudit unguentum super caput Jesu. Notat pacificare, unde: Fregit ille animum ipsius, id est pacificavit. Notat deflorare, unde dicitur: Mulier est fracta, id est deflorata.
 
 
-[0798C] {#pl.210.0798c}
+[798C] {#pl.210.798c}
 Frater proprie natura, ut Jacob et Esau. Dicitur frater gente, ut omnes Judaei dicuntur fratres; unde: Si emeris fratrem tuum, id est Judaeum. Dicitur frater cognatione, unde in Gen.: Abraham ad Lot filium fratris sui dixit: Non sit jurgium inter te et me; fratres enim sumus. Dicitur frater similitudine, unde Jacobus Alphaei dictus est frater Domini, quia similis ei erat. Dicitur frater morum conformitate vel consensu vel affectu, unde in Psalmo: Ecce quam bonum et quam jucundum habitare fratres in unum.
 
 
-[0798D] {#pl.210.0798d}
+[798D] {#pl.210.798d}
 Fremere proprie ferarum, est irrationabili irae motu moveri, unde in Psalmo: Quare fremuerunt gentes? id est irrationabili motu irae moti sunt in sanctos. Signat horrere, unde solet dici: Totus animus illius fremebat, id est horrebat vel timebat.
 Frendere proprie ferarum. Frendere etiam dicitur homo quando tanta ira movetur, quod non potest verbis exprimere quid habet in corde; unde in Psalmo: Frenduerunt super me dentibus suis, etc.
 Frenum, proprie. Dicitur etiam major tribulatio; unde in Psalmo: In camo et freno, etc.; id est in majori et minori tribulatione. Dicitur qualiscunque refrenatio qua quis hortatur, unde Isaias: Ponam frenum in maxillis eorum, id est eos a tyrannide sua et malitia refrenabo.
 
 
-[0799A] {#pl.210.0799a}
+[799A] {#pl.210.799a}
 Frons, proprie, conscientia; unde in Apocal.: Et nomen ejus in frontibus eorum, id est memoria nominis Dei scripta, id est firmiter fixa in frontibus, id est in conscientiis eorum. Dicitur etiam opus vel verbum doctorum, unde in Ezech.: Per singula gazophylacia ostium in frontibus portarum; gazophylacia, ut exponit Gregorius, sunt corda doctorum in quibus scientiae divitiae servantur. Per ostium intellectus figuratur; per frontes portarum verba atque opera doctorum intelligimus, in quibus eos foris agnoscimus quales apud se intrinsecus vivant.
 
 
-[0799B] {#pl.210.0799b}
+[799B] {#pl.210.799b}
 Fructus, proprie, opus sive bonum sive malum; unde in Evangelio: A fructibus eorum cognoscetis eos; et in Psalmo: Fructum eorum de terra perdes. Dicitur etiam filius, unde in Psalmo: De fructu ventris tui. Dicitur utilitas, unde Paulus: Quem fructum habuistis tunc in illis, in quibus nunc erubescitis. Dicitur virtus, unde Apostolus: Fructus autem fidei, spes, longanimitas. Dicitur vita aeterna, unde in Evangelio dicitur de fidelibus qui sunt in Ecclesia quod quidam faciunt fructum tricesimum, quidam sexagesimum, quidam centesimum. Dicitur bonum temporale, unde in Psalmo: A fructu frumenti vini et olei, etc.
 
 
-[0799C] {#pl.210.0799c}
+[799C] {#pl.210.799c}
 Frui proprie, ut dicit Augustinus, alicui rei adhaerere, propter se tantum uti Deo. Notat uti terrenis bonis; quandoque ponitur uti pro frui, et econverso. Dicitur etiam aliquis frui virtutibus propter usum earum, unde Ambrosius super Apostolum ait ideo dici fructus, quia fruimur eis. Notat hominem ex charitate diligere, unde Paulus: Fruor te in Domino.
 Frumentum, proprie, Christus qui nos spiritualiter reficit; unde in Joanne: Nisi granum frumenti. Dicitur temporale beneficium in victualibus, unde in Psalmo: A fructu frumenti. Dicitur sacra Scriptura, secundum quam expositionem potest exponi praedicta auctoritas. Dicitur verbum praedicationis, unde Salomon: Qui abscondit frumenta maledicetur in populis. Frumenta quippe abscondere est praedicationis sanctae verba apud se retinere, in populis autem talis maledicetur quando quisque solius culpa silentii pro multorum, quos corrigere potuit, poena damnabitur. Dicitur viriditas aeternae beatitudinis vel spirituale opus quod mentem respicit; unde enumeratis bonis quae fecerat, se maledictionis sententia feriendo si haec non fecerit, ait Job: Pro frumento oriatur mihi tribulus; ac si aperte dicat: Si injustum quid erga subditos gessi, si exegi debita, et ipse quid debui non impendi, sed exercitatione boni operis aliis invidi, pro bonis quae in aeternum reficiunt, tribuantur mihi in judicio mala quae pungunt. Dicitur anima justi, unde Job: Frumentum desiderat nubes, id est justi anima desiderat irrigationem coelestis doctrinae. Dicitur perfectio justitiae, unde in Evangelio: Ultra enim terra fructificat primum herbam, deinde spicas, deinde plenum frumentum; herba mentis devotio quae, quamvis sit viridis, tamen per infirmitatem tenera. Quasi in herba erat Petri devotio cum ad vocem ancillae inflexus a bona intentione; sed quasi in spica inventa est, quando persequentibus principibus Petrus resistebat, dicens: Obedire oportet Deo magis quam hominibus. Plenum vero frumentum inventum est quando in tritura persecutionis nequaquam palearum more inventus est.
 
 
-[0800A] {#pl.210.0800a}
+[800A] {#pl.210.800a}
 Fugere, proprie, unde in Psalmo: Ut fugiant a facie arcus; vel de die judicii potest intelligi haec auctoritas, scilicet ut fugiant a facie arcus. Nota secessum animi ab aliquo, unde in Psalmo: Elongavi, scilicet a curis temporalibus, fugiens et mansi in solitudine, id est in contemplatione. Notat vitare, unde Apostolus: Fornicationem fugite. Notat separationem malorum a bonis, unde in Psalmo: Fugiant qui oderunt eum a facie ejus.
 
 
-[0800B] {#pl.210.0800b}
+[800B] {#pl.210.800b}
 Fulgura, proprie, miraculum; unde Job: Nunquid mittes fulgura, et ibunt, et revertentia dicent tibi: Adsumus? Vadunt itaque fulgura cum praedicatores sancti mira opera ostendunt; sed revertendo dicunt adsumus, cum in eo quod faciunt ad potentiam Salvatoris recurrunt. Dicuntur comminatio, unde in Psalmo: Fulgura in pluviam fecit, id est terrorem et comminationem in pluviam coelestis gratiae convertit.
 
 
-[0800C] {#pl.210.0800c}
+[800C] {#pl.210.800c}
 Fulmen, proprie, tremenda sententia superni judicii; unde ad Job de diaboli tentatione Dominus loquens, ait: Mittet contra eum fulmina, et ad alium locum non ferentur. Sententiae supremi judicii sui eleganter fulmina dicuntur, quia nimirum quos feriunt in perpetuum incendunt.
 Fumus, proprie, oratio vel virtus orationis; quia, sicut fumus tendit in altum, ita oratio charitate inflammata ad Deum dirigitur; unde in Apoc.: Ascendit fumus aromatum, id est orationes justorum, in conspectu Domini. Dicitur poena aeterna, unde in Apoc.: Fumus tormentorum ejus ascendit in saecula saeculorum. Dicitur Ecclesia vel compunctio, unde in Cant.: Quae est ista quae ascendit sicut virgula fumi; quia, sicut fumus, quanto magis ascendit, tanto magis subtiliatur, ita aliquis contemplator quanto magis ad Deum per contemplationem tendit sursum, tanto magis castigat corpus suum. Dicitur etiam superbia, unde Salomon: Tria sunt quae ejiciunt hominem de domo: fumus, stillicidium et mala uxor; quia, sicut fumus turbat oculos corporis, ita superbia oculos mentis. Dicitur etiam poenitentia; quia, sicut fumus movet oculos ad lacrymas, ita poenitentia promovet corda hominum per compunctionem [ad] contemplandum Deum: unde in Psalmo: Tange montes et fumigabunt, id est superbos tangent per poenitentiam et fumigabunt per compunctionem. Signat etiam lapsum humanae naturae, unde in Job: Homo transit sicut fumus ex area. Dicitur obscuritas sacrae Scripturae, unde dicitur: Tota domus, id est tota Scriptura, plena est fumo, id est obscuritate. Dicitur caliginosa dubietas, unde in Job de Christo dicitur: De naribus ejus procedit fumus; fumus de naribus procedere dicitur, quia de miraculorum infidis ad momentum caliginosa dubietas etiam in electorum cordibus generatur.
 
 
-[0801A] {#pl.210.0801a}
+[801A] {#pl.210.801a}
 Funis, proprie; unde in lib. Judicum per funem dimissi sunt exploratores. Dicitur sors sive haereditas, unde in Psalmo: Funes ceciderunt mihi in praeclaris. Dicitur terrena voluptas, unde Isaias: Vae qui trahitis iniquitatem in funiculis veritatis. Dicitur peccatum, unde in Psalmo: Funes peccatorum circumplexi sunt me. Dicitur virtus, unde Salomon: Funiculus triplex difficile rumpitur, scilicet fides, spes et charitas.
 
 
-[0802A] {#pl.210.0802a}
+[802A] {#pl.210.802a}
 Fur proprie. Dicitur etiam dies judicii, unde in Apostolo: Dies Domini sicut fur in nocte, ita veniet. Dicitur etiam praelatus mercenarius qui per simoniam intravit honorem, unde in Joanne: Qui non intrat per ostium in ovile ovium, fur est. Dicitur haereticus, unde in Evangelio: Fur non venit nisi ut mactet; et alibi in Psalmo: Si videbas furem, currebas cum eo, etc. Dicitur Christus vel mors, unde in Evangelio: Si sciret paterfamilias qua hora fur veniret.
 Furor, proprie, est vindicta divina; unde in Psalmo: Domine, ne in furore tuo arguas me. Dicitur etiam malitia, unde ibidem: Furor illis secundum similitudinem serpentis.
 
 ### G
 
 
-[0802B] {#pl.210.0802b}
+[802B] {#pl.210.802b}
 G
 
 
-[0801] {#pl.210.0801}
+[801] {#pl.210.801}
 Gallus, proprie, sanctus praedicator; unde in Proverbiis: Tria sunt quae bene gradiuntur, et quartum quod incedit feliciter: leo, fortissimus bestiarum, ad nullius pavebit occursum; gallus succinctus lumbos. Gallus succinctus lumbos est Ecclesiae praelatus, inter hujus noctis tenebras verum mane nuntians; qui succinctus lumbos esse dicitur, quia a membris suis luxuriae fluxus restringit; in lumbis quippe luxuria dicitur esse, unde in Evangelio: Sint lumbi vestri praecincti; et in Job: Quis dedit gallo intelligentiam, nisi ego, ait Dominus, qui doctorum mentes ad intelligendum occulta instruxi.
 
 
-[0801C] {#pl.210.0801c}
+[801C] {#pl.210.801c}
 Gaudere proprie frui, unde in quadam antiph.: Gaudent in coelis. Signat placere, unde in Joanne: Gaudeo non propter me, sed propter vos. Dicitur diabolus gaudere, quando exsultat de peccatis nostris. Dicitur spiritualiter exsultare, unde in Apostolo: Gaudete in Domino semper.
 Gazophylacium proprie dicitur locus in quo ponuntur gazae, id est divitiae; unde dicitur de muliere quod misit duo minuta in gazophylacium, ut ponitur in Evangelio. Dicitur porticus illa in qua erat illa arca, unde in Evangelio: Erat Jesus in gazophylacio, subaudi secundi atrii, docens in templo. Dicuntur corda doctorum, unde Ezech.: Et eduxit me ad atrium exterius, et ecce gazophylacia; per gazophylacia corda doctorum sapientiae et scientiae divitiis plena designantur. Dicitur sacra Scriptura in qua reponuntur gazae coelestes, unde in sniis: Cupientes aliquid de penuria ac tenuitate nostra cum paupercula in gazophylacium Domini mittere.
 
 
-[0801D] {#pl.210.0801d}
+[801D] {#pl.210.801d}
 Genae, proprie, praelati Ecclesiae; unde in Cant.: Genae tuae sicut cortex mali punici, quia praelati affectu vel sanguinis effusione rubent.
 Generatio, proprie; unde Isaias: Generationem ejus quis enarrabit? Dicitur generatio geniti, unde in Psalmo: A generatione in generationem. Dicuntur homines regenerati per gratiam, unde in Psalmo: Laudabitur in generatione altera. Dicitur glorificatio corporis et animae, unde in Evangelio: In regeneratione, cum sederit Filius hominis.
 
 
-[0802B] {#pl.210.0802b}
+[802B] {#pl.210.802b.2}
 Genimen proprie propagines arborum vel vinearum. Dicuntur illi qui nascuntur ab aliis, unde: Genimina viperarum, quis ostendit vobis fugere a ventura ira? Dicuntur Judaei vel Synagoga, unde in passione Domini: Non bibam amodo de hoc genimine vitis donec, id est non incorporabo mihi aliquem de Judaeis, donec post resurrectionem aliquos eorum incorporem innovatos, et hoc in regno Patris mei, id est in statu immortalitatis; vel ad litteram: Non bibam donec in regno Patris mei, id est in statu immortalitatis post resurrectionem.
 
 
-[0802C] {#pl.210.0802c}
+[802C] {#pl.210.802c}
 Genua, proprie, fortes in Ecclesia Dei, ut apostoli; unde in Psalmo: Genua mea infirmata sunt. Dicuntur opera, unde Isaias: Israel manus erigite remissas et genua dissoluta. Dicitur peccandi consuetudo, unde Job: Exceptus genibus. Dicitur rei praesentia, unde in Gen.: Benjamin vidit filios usque in tertiam et quartam generationem, id est filios Achis nascentes in genibus.
 Genus proprie parentela, secundum quod dicitur: Iste est de genere Abrahae. Dicitur generatio, unde Petrus: Vos, genus electum, regale sacerdotium. Dicitur maneries, unde in Gen.: Producat terra herbam virentem et facientem fructum juxta genus suum. Dicitur principium generationis, unde Abraham potest dici genus Judaeorum. Dicitur majus substantiale, unde apud logicos aliqua quaestio dicitur esse de genere, unde haec qua quaeritur utrum Socrates sit homo dicitur esse de genere. Dicitur qualitas rei, unde: Filius Dei assumpsit carnem de excellentissimo genere humanae naturae. Dicitur etiam illud universale quod praedicatur de pluribus differentibus specie, in eo quod quid est dicitur genus. Augustinus ait (?) Dicitur divina natura, unde Hilarius: Esse non est accidens Christi, sed naturalis generis proprietas.
 
 
-[0803A] {#pl.210.0803a}
+[803A] {#pl.210.803a}
 Gerere proprie operari, unde: Reddet unicuique secundum quod gessit in corpore suo, id est secundum quod operatus est. Notat habere, unde: Gerebat crucem in pectore, id est in mente habebat memoriam crucis Christi.
 Germen, proprie, Filius Dei; unde in Isaia: Et erit germen Domini in magnificentia. Dicitur virtus, unde Osee: Israel germinabit sicut lilium. Dicitur filius, unde Isaias: Sic radix eorum quasi favilla erit et germen eorum ut pulvis. Dicitur prava operatio, ut in praedicta auctoritate per radicem potest intelligi intentio, per germen operatio.
 Germinare, proprie, coeleste germen proferre, unde Isaias: Germinet radix Jesse. Significat etiam bonum opus facere, unde Isaias: Israel germinabit et florebit sicut lilium.
 
 
-[0803B] {#pl.210.0803b}
+[803B] {#pl.210.803b}
 Gigas, proprie, Christus, unde in Psalmo: Exsultavit ut gigas ad currendam viam suam; quia, sicut gigas duplicis substantiae est propter magnitudinem, ita Christus duplex fuit in substantia divinae et humanae naturae. Et sicut gigas expugnat hostes magnitudine et fortitudine sua, ita Christus expugnat hostes visibiles et invisibiles. Dicuntur obstinati, unde Job: Gigantes gemunt sub aquis, id est in gremio. Dicitur aliquis potens, unde in Psalmo: Et gigas non salvabitur in multitudine virtutis suae.
 Gignere proprie. Notat aeternam generationem, unde in Psalmo: Ego hodie genui te. Notat regenerationem, unde Petrus in Epistola: Quasi modo geniti infantes. Significat docere vel instruere, unde Apostolus: Vos omnes genui in Christo.
 
 
-[0803C] {#pl.210.0803c}
+[803C] {#pl.210.803c}
 Gladius, proprie. Dicitur judiciaria potestas; unde in Evangelio: Qui gladio percutit, gladio peribit; qui abusus fuerit judiciaria potestate, ferietur, id est damnabitur; et alibi: Ecce gladii duo hic; hi duo gladii significant duos judices, scilicet judicem fore et judicem poli, id est regem et sacerdotem. Notat dissensionem, unde in Isaia: Conflabunt gladios suos in vomeres et lanceas suas in falces, id est dissensiones frangent vomere verbi Dei. Dicitur martyrium, unde in Simeon: Et tuam ipsius animam pertransibit gladius, id est, o gloriosa virgo Maria, animam ipsius Christi, quam tu judicas esse tuam, pertransibit gladius, id est martyrium. Item in Evangelio: Qui habet tunicam, vendat eam et emat gladium, id est justus, si opus fuerit, exponit carnem suam martyrio. Dicitur discordia vel divisio, unde in lib. Reg. Nathan ait ad David: Non recedat gladius de domo tua. Dicitur pestis, unde: Mittam gladium in terram Aegypti, id est pestilentiam. Dicitur Christianus, unde in Psalmo: Gladium suum vibravit. Dicitur propinqua tentatio, unde in Psalmo: Confringes arcum et gladium et scutum; per arcum, quo a longe pugnatur, remota tentatio, per gladium quo prope pugnatur propinqua, per scutum defensio intelligitur. Dicitur poena aeterna, unde propheta: Si multiplicati fuerint inimici ejus, in gladio erunt; et in Job: Eruens animam ejus de corruptione et vitam ejus ut non transeat in gladium; omnis enim peccator ex hac corruptione peccatorum vel vitiorum illuc ad gladium compellitur transire poenarum, ut unde hic inique delectatus est, inde juste crucietur. Etiam dicitur novacula, unde Ezech.: Sume gladium et rade capillos tuos et barbam. Dicitur ille ignis qui positus fuit ante portam paradisi; unde in Gen.: Posuit cherubin et flammeum gladium atque versatilem; cherubin ut arceret angelos, gladium ut arceret homines. Dicitur sermo divinus, unde Apostolus: Et gladium spiritus quod est verbum Dei; item: Vivus est sermo Dei et efficax et penetrabilior omni gladio ancipiti. Dicitur sententia futuri judicii, unde in Deut.: Gladius meus devorabit carnes; devorabit, quando in extremo judicio ejus sententia eos qui carnaliter sapiunt occidet. Dicitur ira vel tentatio daemonis, unde in Psalmo: A gladio maligno eripe me; et alibi: Qui liberasti David servum de gladio maligno; sanctae praedicationis gladius benignus est quo percutimur ut a culpa moriamur. Gladius diabolicae persuasionis est malignus quo male quisque percutitur ut a via rectitudinis exstinguatur, et alibi: Porro salvum faciet egenum de gladio oris eorum, et de manu violenta pauperem; gladius namque oris est iniquitas persuasionis, manus autem violenta est adversitas peccantis; pauper est qui apud semetipsum elevatus est.
 
 
-[0804B] {#pl.210.0804b}
+[804B] {#pl.210.804b}
 Gleba, proprie, uniri per charitatem, unde Job: Quando fundebatur pulvis in terram, et glebae compingebantur. Glebae in Ecclesia compinguntur quando sancti in collectione charitatis uniuntur per gratiam Spiritus sancti infusi, etc. Dicuntur diversi ordines sanctorum Veteris Testamenti, unde Job: Glebae illius aurum, id est diversi ordines sanctorum qui sunt tanquam aurum per excellentiam glebae, namque ex humore et pulvere constringuntur. Omnes ergo qui ratione gratiae infusi sunt, ex mortis debito se pulverem esse veraciter confessisunt; dum vitae virtute clarescerent, quasi aureae glebae in illa jacuerunt.
 
 
-[0804C] {#pl.210.0804c}
+[804C] {#pl.210.804c}
 Gloria, proprie laus, unde canitur: Gloria in excelsis Deo. Dicitur vana gloria, unde Apostolus: Quaerentes gloriam ab invicem. Dicuntur subditi, unde Apostolus: Vos estis gloria mea. Dicitur natura, unde: Sedet ad dexteram in gloria Dei Patris, id est in eadem natura. Dicitur vita aeterna, unde in Psalmo: Gratiam et gloriam dabit Dominus; et alibi: Exsultabunt sancti in gloria. Dicitur puritas conscientiae, unde Apostolus: Gloria mea est testimonium conscientiae meae. Dicitur justitia per quam Deus glorificatur in homine, unde Paulus: Omnes quidem peccaverunt, et egent gloria Dei, id est justitia, vel indulgentia, vel venia peccatorum. Dicitur splendor glorificatorum, unde Apostolus: His qui secundum patientiam boni operis, gloriam et honorem. Dicitur caro Christi, unde Psalmista: Exsurge, gloria mea. Dicitur filius, unde praefata auctoritas potest exponi de Filio, etc.
 
 
-[0804D] {#pl.210.0804d}
+[804D] {#pl.210.804d}
 Gloriari, proprie delectari; unde in Psalmo: Quid gloriaris in malitia? Notat superbire, unde Salomon in Proverbiis: Gloriantur cum malefecerint. Notat sperare, unde Apostolus: Mihi autem absit gloriari! id est nisi in cruce Domini. Signat jactare, unde in Apostolo: Qui gloriatur, in Domino glorietur.
 
 
-[0805A] {#pl.210.0805a}
+[805A] {#pl.210.805a}
 Gradi, proprie videre gradi; unde in Ezechiele: Recte gradiebantur quo spiritus ducebat eos. Notat ascendere, unde Isaias: Iste formosus in stola, gradiens in multitudine fortitudinis suae.
 Gradus, proprie, unde in lege: Dominus praecepit ne sacerdos ascenderet per gradum ad altare, ne praecipitaretur et pudenda ejus paterent. Dicitur status innocentiae, unde per hoc quod Dominus praecepit Jeremiae, ut absconderet lumbare suum in flumine, et sicut putridum lumbare ad pristinum nitorem redire non potuit; signatur quod homo qui lapsus fuerit in peccato mortali non potest reverti ad pristinum gradum innocentiae. Dicitur status consanguinitatis, unde dicitur: Isti sunt in tertio vel in quarto gradu. Dicitur status dignitatis, unde Boetius in lib. De consol. philos.: Qui cecidit, stabilis non erat ille gradus.
 
 
-[0805B] {#pl.210.0805b}
+[805B] {#pl.210.805b}
 Grando, proprie, durum et frigidum cor pravi hominis, unde in Job: Nunquid ingressus es thesauros nivis, aut thesauros grandinis aspexisti? id est dura et frigida corda pravorum hominum intellexisti. Dicitur communicatio divinae vindictae; unde in Psalmo: Nubes transierunt, grando . . . Dicitur praesens poena quam Deus infert homini, unde in Job: Post grandinem sequitur nix. Dicitur grando persecutio mali; quia, sicut grando cadens dissipatur et aliud destruit, sic mali dum bonos persequuntur se ipsos destruunt; unde in Apocalypsi: Et facta sunt fulgura, et voces, et terraemotus, et grando magna.
 
 
-[0805C] {#pl.210.0805c}
+[805C] {#pl.210.805c}
 Granum, proprie, Christus; unde in Evangelio: Nisi granum frumenti cadens in terram. Dicitur fides, unde in Evangelio: Si habueritis tantum fidei quantum est granum sinapis. Per granum sinapis significatur fides eleganti metaphora; quia, sicut sinapis granum quanto magis teritur, tanto magis acutum reddit saporem, ita fides quanto magis teritur per tribulationem, tanto magis subtiliatur et informatur. Dicitur etiam sanctus; unde Joannes: Et grana colligentur in horreis.
 
 
-[0805D] {#pl.210.0805d}
+[805D] {#pl.210.805d}
 Gratia, proprie id quod gratis datur; a Deo peccati remissio, unde Apostolus: Gratia et pax a Deo Patre, id est remissio peccati et mentis tranquillitas. Dicitur honor qui exhibetur Deo, unde Paulus: Gratias ago Deo meo. Dicitur gratuita Dei voluntas, unde Paulus: Gratia Dei sum id quod sum. Dicitur apostolatus collatus Apostolo, unde Paulus: Per gratiam Dei quae data est mihi; et alibi: Gratia ejus in me vacua non fuit. Dicitur vita aeterna vel virtus, unde: Gratia pro gratia, id est gloria glorificationis pro gratia justificationis. Dicitur Filius Dei, unde Paulus: Apparuit nobis gratia Dei. Dicitur causa, unde solet dici: Venio gratia tui, id est causa tui. Dicitur licentia, unde solet dici: Ego recedam cum gratia tui. Dicitur indulgentia, unde: Sanatus hoc facit hoc gratia, id est indulgentia.
 
 
-[0806A] {#pl.210.0806a}
+[806A] {#pl.210.806a}
 Gravare, proprie, aliquando notat mentis oppressionem, unde: Videte ne graventur corda vestra ira et ebrietate. Aliquando mentis obdurationem, unde: Cor eorum aggravatum est.
 Gravis proprie, ut cum dicitur: Justus gravis est ad videndum malum. Dicitur gravis gravitate peccati, unde Isaias: Vae genti peccatrici, populo gravi iniquitate! Dicitur gravis gravitate virtutis, unde in Psalmo: In populo gravi laudabo te.
 Gressus, proprie, opus; unde Job: Tu quidem gressus meos dinumerasti. Dicitur effectus mentis, unde in Psalmo: Pene effusi sunt gressus mei, id est in malum praecipitati. Dicitur incarnatio Christi, unde in Psalmo: Viderunt ingressus tuos, Deus.
 
 
-[0806B] {#pl.210.0806b}
+[806B] {#pl.210.806b}
 Grex, proprie, praedicator; unde in Cantico: Dentes tui sicut grex ovium. Significat Judaicum populum, unde in Psalmo: De gregibus ovium sustulit eum, de post fetantes accepit eum; quia Christus de Judaeis, qui erant steriles, ad gentes sublatus est, ad majorem populum. Dicitur conventus fidelium, unde Isaias: Sicut pastor gregem suum pascit. Dicitur exercitus angelorum, unde Michaeas propheta: Et tu turris gregis nebulosa, quia ibi apparuit grex angelorum pastoribus.
 
 
-[0806C] {#pl.210.0806c}
+[806C] {#pl.210.806c}
 Gula, proprie gulositas, secundum quod gula connumeratur inter septem vitia, quae sunt: superbia, invidia, ira, gula, etc.
 Gurges, proprie, impetus et persecutio malorum; unde Habacuc: Gurges aquarum transiit. Dicitur multiplex expositorum sacrae Scripturae praedicatio, unde Job: Qui aufert stellas pluviae [aliqua littera habet stillas pluviae], et effundit imbres ad instar gurgitum. Stellae, id est prophetae, qui in coelo, id est in Ecclesia positi, aliis lucebant per exemplum, et subditos irrigabant fluentis coelestium doctrinarum. Sed istae stellae subtractae sunt, dum peractis suis cursibus sanctorum animae in thesauris intimae dispensationis reconduntur. Sed, quia terra aresceret si coelestis doctrinae fluenta cessarent, recte sequitur: Et effundit imbres ad instar gurgitum. Nam cum prophetas abstulit eorum vice Dominus apostolos misit, qui in similitudine gurgitum pluerent, quia uberiores fuerunt praedicationes apostolorum quam prophetarum.
 
 
-[0806D] {#pl.210.0806d}
+[806D] {#pl.210.806d}
 Gurgustium, instrumentum vimineum quo capiuntur pisces. Dicitur Ecclesia, unde Job: Nunquid tu gurgustio capies pisces? id est, nunquid curiosos et peccatores incorporabis Ecclesiae?
 Gustare, proprie; unde in passione: Cum gustasset, noluit bibere. Notat experiri, unde in Psalmo: Gustate et videte quoniam suavis est Dominus.
 Gutta, proprie, peccatum veniens ex ignorantia; unde in Cant.: Cincinni mei pleni sunt rore, id est sancti, inquit Ecclesia, qui sunt mecum glutinati glutino charitatis, pleni sunt rore gratiae; et capilli mei guttis noctium pleni sunt, id est quidam eorum tenentur obnoxii peccatis ignorantiae. Dicitur humilitas, unde in Psalmo: Myrrha, et gutta, et casia a vestimentis tuis; myrrha, quae est amara species, vermes arcet; unde et per eam significatur carnis mortificatio; gutta autem, quae amonica dicitur, et omnes inflaturas et tumores expellit, haec est humilitas quae curat duritias cordium. Casia in aquosis locis nascitur et crescit; vestis autem Christi, a qua effluunt, Ecclesia est. Dicitur praedicatio Christi qua duritiam cordium sua praedicatione solvit, et secundum hoc per myrrham significatur mors Christi quae nobis profuit, per casiam redemptio per aquam baptismi facta; et hoc est: Myrrha, et gutta, et casia a vestimentis tuis stillabunt, id est a corpore Christi.
 
 
-[0807B] {#pl.210.0807b}
+[807B] {#pl.210.807b}
 Guttur, proprie, intentio; unde in Parabolis: Circumda eas, scilicet pacem et misericordiam et veritatem; gutturi tuo, et describe in tabulis cordis tui. Misericordia et veritas ab ore tuo nunquam absint; veritas dicendo, misericordia impendendo necessaria pro Christi gutture; organum vocis in tabulis cordis latitudinem insinuat cogitationis. Sic ergo virtus misericordiae et veritas radici mentis sit infixa, ut pronuntietur voce loquentis de occulto, inspectori placeant arcana intentionis et proximos juvent officia locutionis; bene autem decet virtutes circumdari gutture cum vox loquentis in gutture fieri solet, quia vox praedicationis potius de interius manat, sed extra circumdat. Dicitur praelatus cujus in praedicatione intelligentia spiritualis trajicitur in stomachum mentis, unde in Cant. amoris: Guttur illius suavissimum. Dicitur mens, unde in Psalmo: Exsultationes Dei in gutture eorum. Dicuntur verba maledicta et venenosa, unde in Psalmo: Sepulcrum patens est guttur eorum, id est comparabile sepulcro patenti; quia, sicut sepulcrum exterius pulchrum est, unde et sepulcrum dicitur, quia seorsum pulchrum et patens ad recipiendum cadavera et fetens propter contenta: sic maledici exterius proponunt pulchra verba et alios malitia trahunt, id est per pravam intentionem fetent. Dicitur veracitas, unde praedicta auctoritas de gulosis potest exponi, quorum gula comparabilis est sepulcro patenti, etc.
 
 
-[0808B] {#pl.210.0808b}
+[808B] {#pl.210.808b}
 Gyrus circumvolutio rerum, unde in Proverbiis: Gyrum coeli circuivi sola, id est mihi soli patet circumvolutio solis. Gyrans gyrat spiritus, id est spiritus solaris, id est motus solaris.
 
 ### H
 H
 
 
-[0807] {#pl.210.0807}
+[807] {#pl.210.807}
 Habere notat possessionem, unde in Evangelio: Anima mea, habes multa bona, id est possides, etc. Notat applicationem rei ad rem, unde in lib. Reg.: Habebat hastam in manu. Notat inhaerentiam rei, unde: Habe charitatem et fac quidquid vis; et alibi: Omni habenti dabitur et abundabit. Notat unionem rei ad rem, unde legitur quod corpus Christi habuit animam. Quandoque notat usum vel alienum modum habendi, unde dicitur: Iste habet uxorem, id est utitur ea. Nota quod quidam habent aliquid in se, sed non ad se, nec de se, ut dolium habet vinum et continet in se, sed non ad se, quia non per applicationem, nec de se, quia non est pars ejus. Quidam habent in se et ad se, sed non de se, quia non est pars eorum. Quidam habent in se et ad se et de se, ut Christus habuit corpus et animam in se, quia fuerunt ad se per applicationem; de se, quia fuerunt partes ejus. Quidam habent in se et de se, sed non ad se, ut homo habet humanitatem; habet, inquam, in se, quia in eo est, de se quia proprietas ejus, sed non ad se per applicationem; inde Augustinus dicit, quod notat essentiam rei nihil haberi potest quod ipse non sit, excepto quod relative dicitur.
 
 
-[0807D] {#pl.210.0807d}
+[807D] {#pl.210.807d}
 Habitare, proprie, habere; unde de Deo dicit Apostolus: Qui habitat lucem inaccessibilem, et habet lucem ad quam non potest humanus intellectus accedere. Notat esse, unde in Psalmo: Qui habitat in adjutorio Altissimi, id est, etc. Notat unionem divinae naturae ad humanam, unde Paulus: In quo habitat plenitudo Divinitatis corporaliter, id est vere et perfecte non tantum animae sed etiam corpori unita est divinitas; unde in Evangelio: Verbum caro factum est et habitavit in nobis. Notat infusionem gratiae, unde Paulus: Si sanctus Spiritus, qui suscitavit Jesum a mortuis habitat in vobis. Notat collationem gloriae, unde in Apoc.: Et habitabit cum eis per gloriam.
 
 
-[0808C] {#pl.210.0808c}
+[808C] {#pl.210.808c}
 Haedus, proprie, dicitur Christus propter sui simplicitatem, propter sui innocentiam, et quia de peccatoribus natus ut de Ruth, de Thamar, de David, de Salomone; et sicut in Veteri Testamento offerebatur haedus pro peccato, ita Christus pro peccatis nostris oblatus est; unde in Levit.: Non coques haedum in lacte matris suae, id est, o Judaee, non occides Christum in die conceptionis suae. Dies autem conceptionis vocatur lac matris, quia extunc paratur materia lactis in matre, quod minime observaverunt Judaei; quia quo die conceptus, revolutus triginta tribus annis eo die passus. Vel de Herode potest legi: O Herodes, non occides Christum in lacte matris suae, id est puerum adhuc ubera matris sugentem, quia tempore congruo pro peccatis est moriturus, juxta illud: Non capit Scriptura prophetam perire extra Jerusalem. Dicitur peccator, unde in Evangelio legitur quod Christus statuet agnos a dextris et haedos a sinistris. Dicitur justus, unde in Cant.: Si ignoras te, o pulchra inter mulieres, id est si ignoras qui sint tui, noli vagari juxta gregem sodalium tuorum, id est haereticorum, qui fingunt se sodales esse, sed pasce haedos meos, id est subditos, juxta tabernacula pastorum, id est juxta doctrinam apostolorum.
 
 
-[0809A] {#pl.210.0809a}
+[809A] {#pl.210.809a}
 Haereditas, proprie; unde in Psalmo: Dominus, pars haereditatis meae, id est pars haereditaria. Dicitur Ecclesia quae est haereditas Christi, unde David: Postula a me et dabo tibi gentes, haereditatem tuam. Dicitur vita aeterna, unde in Psalmo Ecclesia ad Dominum: Tu es qui restitues haereditatem meam mihi. Et quare vita aeterna dicitur haereditas Ecclesiae, quia dabatur sanctis qui sunt in Ecclesia Dei ratione primae creationis.
 Hamus, proprie. Dicitur etiam ficta simulatio; unde in Psalmo [Eccli.]: Nescit homo finem suum, sed sicut pisces capiuntur hamo. Dicitur Filius Dei humanitate vestitus, unde Job: In oculis ejus hamo capiet eum; ibi per Leviathan diabolus, per hamum Christus. Cum piscis capitur hamo, hamus velatur vermiculo; et dum piscis capit vermiculum, hamus capit pisciculum: sic Dei Filius vestivit se carne, ut ejus divinitas lateret daemonem; sed dum daemon persecutus est carnem, expertus est Deitatis virtutem.
 
 
-[0809B] {#pl.210.0809b}
+[809B] {#pl.210.809b}
 Hasta, proprie. Dicitur Filius Dei; unde in Habacuc: Ibunt in splendore fulgurantis hastae tuae. Eleganter Filius Dei dicitur hasta Patris; quia, sicut aliquis hasta impugnat inimicos, ita Deus Pater per Filium propulsat incredulos. Apostoli autem et apostolici viri iverunt per mundum in splendore fulgurantis hastae divinae, id est manifestatione divinae sapientiae. Dicitur aperta pravorum persecutio. Sicut de praedicatore sub equi nomine voce Dominica dicitur: Super ipsum sonabit pharetra, vibrabit hasta. Contra equum Dei pharetra sonat, quando pravorum consilia perstrepunt; hasta vibrat, quando aperta poena exquiritur. Etiam dicitur jaculum praedicationis, unde de Leviathan dicitur in Job: Cum apprehenderit eum gladius, subsistere non poterit neque hasta, neque thorax. Quid autem per hastam nisi praedicationis jaculum, quid per thoracem nisi fortitudo patientiae designatur?
 
 
-[0809C] {#pl.210.0809c}
+[809C] {#pl.210.809c}
 Herba, proprie, viror gloriae temporalis, unde: In primo mane sicut herba transeat. Mane sicut herba florere atque transire, est in prosperitate hujus saeculi temporalis gloriae decus velociter arescere. Dicitur sustentatio praedicatorum, unde David: Qui producit in montibus fenum et herbam, per quam significatur quod sublimes hujus saeculi ad fidem vocati sanctis praedicatoribus in hac vita transitoria alimenta largiuntur. Dicitur scientia vel doctrina aeternae veritatis, unde Jer.: Onagri steterunt in rupibus, defecerunt oculi eorum, quia non erat herba; hi sunt Judaei qui steterunt in rupibus, quia non in Deo, sed in suis potestatibus confisi sunt; defecerunt oculi eorum, quia spes eorum ab eo quod intendebant corruit; et non erat herba, quia eorum cordibus defuit aeternitatis scientia. Dicitur homo carnalis, unde propheta: Germinabunt inter herbas sicut salices juxta praeterfluentes aquas; per herbas carnales signantur, inter quos sancti sicut salices germinant, dum inter arescentem vitam carnalium perpetua mentis viriditate perdurant.
 
 
-[0810A] {#pl.210.0810a}
+[810A] {#pl.210.810a}
 Herodius, falco. Et dicitur herodius quasi heros avium, vel ad heroes pertinens, unde prohibetur comedi vel sacrificari. Dicitur sanctus, unde Job: Penna struthionis similis est pennae herodii vel accipitris; per herodium sive accipitrem intelliguntur sancti, quia herodius vel accipiter parvum habent corpus, tamen magnum videtur alarum amplitudine, ita sancti parum habent terrenitatis, magis vero sunt virtutum amplitudine; et multas habet alas, id est virtutes, quibus extolluntur supra ventum humani favoris. Per struthionem vero hypocritae designantur; quia, sicut struthio magnum habet corpus, et videtur habere alas quibus possit volare, cum semper ponderositate sua terrenis adhaereat, et non potest se extollere in altum: ita hypocritae terrenis adhaerentes, multa habentes vitia, videntur habere alas, id est virtutes, quibus mediantibus ad coelestia dirigantur; sed non possunt extolli in altum propter ponderositatem vitiorum, et ita hypocritae videntur esse similes sanctis. Dicuntur reprobi sive mali, unde in Psalmo: Herodii domus dux est eorum, id est Ecclesia ad quam confugiunt mali; et sicut herodius avis est intenta rapinis, ita mali. Dicitur etiam Christus, ut in praefato exemplo secundum aliam expositionem.
 
 
-[0810C] {#pl.210.0810c}
+[810C] {#pl.210.810c}
 Hiems, proprie. Dicitur tentatio sive gelicidium infidelitatis; unde in Cant.: Hiems transiit. Dicitur adversitas, unde in Evangelio: Cavete ne fuga vestra sit in hieme vel Sabbato. Dicitur dies judicii, qui dicitur hiems gratia damnatorum, et saluberrimum gratia salvandorum, nulli enim tunc fuga patebit. Dicitur vita praesens, unde in Job: Qui praecepit nivi ut descendat in terram, et hiemis pluviis, in qua nos etsi spes ad superna erigit, adhuc tamen mortalitatis nostrae frigidus torpor astringit; praecepit ergo pluviis hiemis ut descendant in terram, quia in praesenti vita necessaria est doctrina sanctorum; cum vero aeterni judicii aestus incanduerit, nullus verba praedicantium necessaria tunc habebit; sed nunc necessarium est ut pluviae hiemis in terram descendant, quod fit cum Dominus inspiratione sancti Spiritus, pro corrigendis peccatoribus sanctos ad ministerium praedicationis humiliat ( sic ).
 
 
-[0810D] {#pl.210.0810d}
+[810D] {#pl.210.810d}
 Hinnire, proprie, luxuriose moveri; unde in Jeremia legitur quod Judaei sui temporis erant quasi equi emissarii, hinnientes in feminas. Notat flere, unde Isaias: Hinni voce tua, filia Gallim.
 Hinnulus, fetus cervi, etc. Dicitur populus Judaicus vel gentilis qui se peccatorem intelligit, sed in charitate currens, omnia obstacula mundi transit, in saltibus contemplationum ad superna conscendit; unde Cant,: Duo ubera sicut duo hinnuli capreae. Dicitur Christus, qui in assumptione carnis comparatur capreae, in ostensione virtutum et miraculorum hinnulo; unde in Cant.: Similis est dilectus meus capreae, hinnuloque cervorum.
 
 
-[0811A] {#pl.210.0811a}
+[811A] {#pl.210.811a}
 Hircus, proprie, divinitas Christi; unde in prosa 16 : Hircus emissarius, Et passer effugiunt. Dicitur petulantia, unde in Psalmo: Offeram tibi boves cum hircis, id est mactabo in me petulantiam. Dicitur peccator qui de suis peccatis poenitet, unde: Offeram tibi boves, id est doctores qui in vinea Dei operantur; cum hircis, id est cum peccatoribus qui peccata sua eleemosynis redimunt.
 Hodie, proprie. Aliquando etiam signat tempus gratiae, unde in Psalmo: Hodie si vocem ejus audieritis. Aliquando notat vitae tempus, unde: Panem nostrum quotidianum da nobis hodie. Aliquando notat aeternitatem, unde David: Dixit Dominus ad me: Filius meus es tu, ego hodie genui te.
 
 
-[0811B] {#pl.210.0811b}
+[811B] {#pl.210.811b}
 Holocaustum dicitur hostia quae tota incendebatur Domino, unde David: Holocaustum et pro peccato. Dicitur Christus, qui se totum obtulit Deo Patri in ara crucis; unde Psalmista: Et holocaustum pingue fiat. Dicitur intentio secundum aliam expositionem: Et holocaustum tuum. Dicitur ille qui se totum offert Deo, omnia mundana relinquens et soli Deo serviens; unde in Psalmo: Tunc acceptabis sacrificium justitiae, oblationes et holocausta.
 Homo, proprie, et secundum hoc ponitur in plenitudine suae significationis, juxta illud Gen.: Faciamus hominem ad imaginem et similitudinem nostram. Aliquando ponitur in parte plenitudinis, et tunc aliquando in designatione dignioris partis, quando sumitur pro rationabili, secundum quod legitur: Secundum altitudinem tuam multiplicasti filios hominum, id est rationalium. Aliquando ponitur in designatione deterioris partis, quando ponitur pro infirmo, vel mortali, vel peccatore; juxta illud David: Quid est homo, quod memor es ejus? id est infirmus, mortalis, peccator; et alibi: Filii hominum, usquequo gravi corde? Aliquando aequipollent huic orationi corpus et anima, secundum quod dicitur Christus assumpsisse hominem, id est corpus et animam; unde Augustinus super illum locum Joannis: Potestatem habeo ponendi animam meam, dicit: Ex quo Filius Dei assumpsit hominem, id est corpus et animam, nunquam deposuit corpus et animam. Aliquando ponitur in designatione substantialis status qua homo est homo, id est humanitas, juxta quod dicitur: Homo est unitus Deo, id est humanitas divinitati in Christo; et alibi dicit, auctoritas: Qui negaverit Christum assumpsisse hominem, anathema sit, id est humanitatem; quia, quando mortuus est, desiit habere humanitatem et in resurrectione assumpsit eam. Aliquando significat corpus, aliquando significat animam; unde Apostolus distinguit inter interiorem hominem et exteriorem hominem, id est inter corpus et animam. Aliquando significat rationem, aliquando sensualitatem; unde Paulus, secundum unam expositionem, vocat interiorem hominem rationem, exteriorem sensualitatem. Dicitur culpa, unde Apostolus: Vetus homo crucifixus est cum Christo. Dicitur gratia hominem reparans, unde Paulus: Exuite veterem hominem cum actibus suis, et induite novum hominem, id est gratiae novitatem. Dicitur etiam caro, unde Job: Homo nascitur ad laborem, avis ad volandum; ad laborem quippe homo nascitur, quia nimirum is qui accepta praeditus est ratione, considerat quam valde sit sibi impossibile ut hic peregrinationis suae tempore sine labore evadat; avis ad volandum nascitur, quia inde mens ad summa evolat, unde caro in infirmis durius laborat. Dicitur etiam homo Deus Pater, unde legitur quod, homo quidam plantavit vineam, etc.; per hominem Deus Pater, per vineam Synagoga, per agricolas prophetae et alii praelati Ecclesiae, per haeredem Christus intelligitur. Aliquando ponitur pro diabolo, unde: Inimicus homo hoc fecit, id est diabolus.
 
 
-[0812B] {#pl.210.0812b}
+[812B] {#pl.210.812b}
 Honor, proprie; unde David: Homo cum in honore esset, non intellexit. Dicitur cultus Deo debitus qui Latria dicitur, unde Job: Honorem meum aliis non dabo. Dicitur gloria divina sive natura divina, unde Paulus: Cui honor et gloria. Dicitur fama, unde David: Gloria et honore coronasti eum, Domine. Dicitur aeterna beatitudo, unde Apostolus: Gloria autem, et honor, et pax.
 Hora, proprie. Dicitur etiam tempus gratiae; unde Paulus: Scientes quia hora est jam nos de somno surgere. Dicitur hora tempus praesentis vitae, quod comparatum aeternitati, quasi unius horae parvissimum est momentum; unde Joan.: Filioli, novissima hora est. Dicuntur finales justi secundum quod exponitur illud quod dicitur in Psalmo: Sicut unguentum in capite, quod descendit in oram vestimenti ejus. Dicitur officium horae deputatum, secundum quod soliti sumus dicere: Iste orat Horas suas. Dicitur etiam apostolus, unde Dominus: Nonne duodecim horae sunt diei et partes ejus? ita apostoli de Christo et membra Christi: et sicut horae addictae sunt diei, non dies horis, sic apostoli addicti Christo nec Christus eis. Et est sensus: Nonne duodecim horae sunt diei? id est vos debetis me sequi, non ego vos. Dicitur extremitas rei, unde David: Sicut unguentum, etc., in oram vestimenti. Dicitur plaga, unde solet dici: In ora orientis vidi eum.
 
 
-[0812D] {#pl.210.0812d}
+[812D] {#pl.210.812d}
 Hordeum, proprie, terrenarum rerum dispensatio; unde Job: Pro frumento oriatur mihi tribulus, et pro hordeo spina; quasi diceret Job: Egisse quidem bona magna et minima scio, sed si non ita est, pro bonis magnis mala minima et pro bonis minimis mihi respondeant mala majora.
 Hortus, proprie. Dicitur etiam Ecclesia; quia, sicut in horto variae species florum et herbarum sunt, sic in Ecclesia Dei est diversitas sanctorum et varietas virtutum; unde in Cant.: Surge, aquilo, et veni, auster, et perfla hortum meum; et alibi: Hortus conclusus, fons signatus. Dicitur sacra Scriptura; quia, sicut in horto sunt diversi flores, ita in sacra Scriptura sententiarum diversitates; unde in Cant.: Descendi in hortum nucum. Dicitur vita aeterna, unde in Cant.: Veni in hortum meum, etc. Invitat Christus Ecclesiam ad aeternam beatitudinem, dicens se messuisse myrrham, id est omnem amaritudinem passibilitatis et mortalitatis a se praecidisse per resurrectionem et immortalitatem.
 
 
-[0813A] {#pl.210.0813a}
+[813A] {#pl.210.813a}
 Hostia, proprie. Dicitur sanctus; unde Paulus: Obsecro vos per misericordiam Dei, ut ex corde vestro hostiam offeratis. Dicitur Christus, unde in hymno: O vere digna hostia!
 Humanitas, humana natura, unde Christus dicitur sumpsisse humanitatem, id est humanam naturam. Dicitur etiam misericordia Dei, unde Paulus: Apparuit benignitas, et humanitas Salvatoris Dei nostri, etc.
 
 
-[0813B] {#pl.210.0813b}
+[813B] {#pl.210.813b}
 Humanum proprie dicitur opus humanum, unde solet dici: Hoc est opus humanum, vel ratio humana. Dicitur modicum vel tolerabile, unde Apostolus: Humanum dico, propter infirmitatem vestram vel carnis vestrae. Dicitur excusatio, unde idem: Non apprehendat vos tentatio nisi humana.
 Humerus, proprie. Dicitur virtus divina, unde legitur in Evangelio de Pastore coelesti quod relictis nonaginta novem ovibus in deserto, abiit quaerere unam oviculam quae perierat, et reportavit in humeris suis ad caulas, id est hominem qui perierat, divina virtute reduxit. Dicitur etiam crux Christi quam gessit in humeris, unde Psalmista: Principatus super humeros ejus, id est principatum consecutus est per crucem quam gessit in humeris. Dicitur socialis vitae conjunctio, unde Job vitae suae celsitudinem narrans, maledicti sententiam sibi protinus subjicit si qua eorum quae praedixit opere non implevit, dicens: Humerus meus a junctura sua cadat, et brachium meum cum suis ossibus conteratur; liquet profecto quod brachium corpori per humerum jungitur. Si ergo per brachium operatio, ita per humerum socialis vitae designatur conjunctio; unde propheta Sophonias, quosque sanctos universalis Ecclesiae populos Deo concorditer servituros videns, ait: Et servient ei humero uno; in eo ergo quod Job dicit: Si levavi super pupillum manum meam, etiam cum viderem me in porta superiorem, miram virtutem patientiae servasse se asserit, qui gravari se minimis personis, nec contra hoc quod sibi juste competere poterat, declinavit. Quod si minime fecerit, adjungit: Humerus meus a junctura sua cadat, quia nimirum, qui patientiam servare contempserit, socialem vitam per impatientiam citius deserit. Dicitur etiam operatio, sicut menti reprobae sub Babylonis specie per prophetam exprobrando dicitur: Denuda turpitudinem tuam, discooperi humerum, revela crura, transi flumina: hoc expositum est supra ubi flumen.
 
 
-[0814A] {#pl.210.0814a}
+[814A] {#pl.210.814a}
 Humiliare proprie notat vilipendere, unde Dominus: Qui se humiliat exaltabitur. Notat affligere, unde David: Humiliabam in jejunio animam meam, id est affligebam. Notat dolere, unde David: Quasi lugens et contristatus, sic humiliabar, id est dolebam. Dicitur humiliter virtute praeeminere, unde Psalmista: Credidi, propter quod locutus sum nimis, etc. Notat inclinare, unde dicitur: In jejunio humiliate capita vestra Deo. Notat etiam deflorare, unde a lege praecipitur quod si aliquis humiliaverit a quo [ f. aliquem], non auferat ei pretium deflorationis.
 
 
-[0814B] {#pl.210.0814b}
+[814B] {#pl.210.814b}
 Humilis, dejectus, unde: Deposuit potentes de sede, et exaltavit humiles, id est dejectos. Dicitur virtuosus, unde David: Et humiles spiritu salvabit, id est virtuosos quosque spiritualiter.
 Humilitas proprie dicitur dejectio, unde in Psalmo: Vide humilitatem meam de inimicis meis, id est devotionem. Dicitur etiam humiliatio, unde: Quia respexit humilitatem ancillae suae. Dicitur virtus, unde Gregorius: Qui sine humilitate virtutes congregat, in ventum pulverem portat.
 Humor, proprie. Dicitur divina gratia, unde Job: Nunquid virere potest scirpus absque humore, id est sine gratia Dei.
 Humus, proprie. Dicitur mens electorum, unde propheta: Super humum populi mei. Quaere infra de Spina. Dicitur humana Christi natura, unde Isaias: Abscondere in fossa humo, id est per fidem absconde te in passione Christi. Vel humus fossa dicitur mens humana a peccatis mundata, unde: Abscondere in fossa humo; vel dicitur amor terrenorum secundum aliam expositionem.
 
 
-[0814C] {#pl.210.0814c}
+[814C] {#pl.210.814c}
 Hydria, proprie. Significat cor; unde in Evangelio sex hydriae significant corda hominum sex aetatum, quae aqua, id est historiali sensu replebuntur. Hydria quam reliquit Samaritana ad puteum significat concupiscentiam. Significat facundiam, unde in Gen.: Deposuit Rebecca ab humero suo hydriam, scilicet Spiritus sancti facundiae arrogantiam.
 Hymnus, laus Dei cum cantico. Dicitur mentalis laus, quia sancti in futuro laudabunt Deum; unde in Psalmo: Hymnus omnibus sanctis ejus.
 
 
-[0814D] {#pl.210.0814d}
+[814D] {#pl.210.814d}
 Hyssopus est humilis herba, et adhaeret petrae et purgat pectus. Dicitur humilitas Christi, unde in Psalmo: Asperges me, Domine, hyssopo; quia, sicut hyssopus purgat tumorem pectoris, ita humilitas elationem mentis; et sicut hyssopus petrae adhaeret, ita humilitas fuit in petra, scilicet in Christo.
 
 ### I
 I
 
 
-[0813] {#pl.210.0813}
+[813] {#pl.210.813}
 Ibis est ciconia Aegyptiaca, unde: Moyses detulit in vasis purpureis ibices. Dicitur etiam quoddam animal cornutum quod vulgo dictum est stempock; unde David: Ascendit ad munitissima loca Engaddi, pervia ibicibus.
 
 
-[0814D] {#pl.210.0814d}
+[814D] {#pl.210.814d.2}
 Idiota, proprie, simplex vel fatuus, quasi iduatus, id est divisus, a iota, vel quasi habens iduatas otas, id est divisas aures; ota enim auris dicitur, unde biotanatus, id est aures divisas habens. Dicitur pauper, unde in Gen. Joseph fratribus suis ait in Aegypto: Filii idiotae estis, quasi diceret: Non estis filii Jacob, sed alicujus pauperis.
 
 
-[0815A] {#pl.210.0815a}
+[815A] {#pl.210.815a}
 Idolum, proprie, et dicitur ab idos, id est forma; idos est exemplar ad cujus similitudinem aliquid fit lignum calceri (?), idolum vero est illud formatum ut calcerus. Dicitur doctrina haereticorum, unde: Ascendam super nubem levem, id est super humanam naturam, levem per innocentiam; et ingrediar Aegyptum, id est mundum; et corruent idola Aegypti, id est pravae doctrinae haereticorum. Dicuntur legales observantiae post evangelicam doctrinam, unde Apostolus: Quae conventio Christi ad Belial, lucis ad tenebras, legis Dei cum idolis? Dicitur tabernaculum factum contra legem, unde legitur: De idolo Michaeae, id est de tabernaculo. Dicitur forma idoli, unde in Evangelio: Omnia per ipsum facta sunt, et sine ipso factum est nihil, id est peccatum vel idolum.
 
 
-[0815B] {#pl.210.0815b}
+[815B] {#pl.210.815b}
 Ignis, proprie, charitas; unde in Evangelio: Ignem veni mittere in terram, et quid volo nisi ut ardeat, id est, charitatem veni mittere in terram, id est in homines, et quid volo nisi ut ardeat, id est peccata consumat. Dicitur malitia, unde in Job: Et nunc ignis adversarios consumit, quia cor pessimum ex sua malitia tabescit. Sicut ignis amoris mentem erigit, ita ignis malitiae involvit; quia Spiritus sanctus cor quod replet elevat, et ardor malitiae ad inferiora semper incurvat. Dicitur flamma invidiae, unde Job: Ignis Dei descendit de coelo et tactas oves puerosque consumpsit, id est a praepositorum cordibus flamma invidiae corruit, et quidquid boni in plebibus oriebatur incendit. Dicitur Spiritus sanctus, unde Apostolus: Deus noster ignis consumens est. Dicitur tribulatio, unde in Psalmo: Igne me examinasti. Dicitur poenitentia, unde in Evangelio: Et baptizabit vos in spiritu et igne. Dicitur poena gehennalis, unde in Evangelio: Ite, maledicti, in ignem aeternum. Dicitur etiam quaelibet gravis poena, unde rex Babylonis dicitur senes frixisse in igne, etc. Dicitur angelica natura, unde in Psalmo: Qui facit angelos suos, spiritus: et ministros suos, ignem urentem. Dicitur ardor cupiditatis, unde in Psalmo: Ignis et sulphur et spiritus procellarum. Dicitur ardor irae vel luxuriae, unde in Psalmo: Sicut fluit cera a facie ignis.
 
 
-[0815D] {#pl.210.0815d}
+[815D] {#pl.210.815d}
 Imago, proprie, natura divina; unde in Gen.: Faciamus hominem ad imaginem et similitudinem nostram, id est juxta naturam nostram divinam. Dicitur homo ibi secundum aliam expositionem: Faciamus hominem, etc., id est ut sit imago nostra. Dicitur Filius Dei, unde Apostolus: Qui est imago Dei. Dicitur similitudo sive umbra, unde in Psalmo: Verumtamen in imagine pertransit homo, in similitudine imaginis speculi vel umbrae, quae cito evanescit. Dicuntur naturalia, ut ibi secundum aliam expositionem; quia, quamvis admittat similitudinem, id est gratuita, tamen in imagine, id est in naturalibus pertransit. Dicitur ratio, unde: Reformatur imago Dei in nobis.
 
 
-[0816A] {#pl.210.0816a}
+[816A] {#pl.210.816a}
 Imber, proprie, tribulatio; unde in Cant: Imber abiit et recessit. Notat eloquium, unde Salomon: Mittet tanquam imbrem eloquia sua. Notat rorem coelestis gratiae, unde Isaias: Imbrem matutinum et serotinum dabo vobis. Dicitur Filius Dei, Isaias: Sicut imber et nix descendit de coelo, et infundit terram, et germinare facit eam, et dat semen serenti, et panem comedenti: sic erit verbum meum quod egredietur de ore meo, etc.
 Immittere proprie notat immissionem, unde David: Immittet angelus Domini in circuitu timentium eum, id est immissionem faciet in circuitu pure timentium eum, et eripiet eos. Notat etiam inspirare, unde in Psalmo: Et immisit in os meum canticum novum.
 
 
-[0816B] {#pl.210.0816b}
+[816B] {#pl.210.816b}
 Immolare, proprie, notat offerre; unde in Psalmo: Circuivi et immolavi in tabernaculo ejus hostiam vociferationis; et alibi: Immola Deo sacrificium laudis.
 Implere proprie complere, unde in Evangelio: Impletum est tempus ut pareret. Notat reficere, unde in Evangelio: Ut autem impleti sunt. Notat etiam supplere, unde in Psalmo: Judicabit in nationibus, implebit ruinas.
 Imponere proprie notat imposturam, id est deceptionem facere; unde in Gen. Abimelech, rex Gerarae, ad Isaac qui uxorem dicebat sororem suam esse: Quare imposuisti nobis? id est decepisti nos. Notat de aliquo malum suspicari, unde solet dici: Iste imposuit mihi tale aut tale crimen.
 
 
-[0816C] {#pl.210.0816c}
+[816C] {#pl.210.816c}
 In quando adjungitur accusativo, aliquando notat motum localem; unde in Matth.: Venit Jesus in partes Caesareae; quandoque temporalem, unde in Psalmo: De die in diem salutare ejus; quandoque sensualem, unde in Psalmo: Oculos suos statuerunt declinare in terram; quandoque mentalem, unde: Concupiscit et deficit anima mea in atria Domini. Notat etiam motum finalem, unde Apostolus: Omnia cooperantur in bonum. Notat adjunctum consequens, unde in Apostolo: Sumus quibusdam odor vitae in vitam, quibusdam odor mortis in mortem. Notat adjunctum comitans, unde in Symbolo: Ascendit in coelum, sedet ad dexteram Patris. Notat contrarietatem, unde in Psalmo: Insurrexerunt in me, id est contra me. Notat similitudinem vel ponitur pro juxta, unde in Apostolo: In similitudinem hominum factus est, id est juxta similitudinem. Notat rei permanentiam, in Cant. Moysi: Dominus regnabit in aeternum et ultra. Quando vero cum ablativo conjungitur, notat permanentiam in loco, unde: Vir erat in terra Hus, nomine Job. Notat motum temporalem, unde Isaias: In illa die stillabunt montes dulcedinem. Notat in loco mentali non materiali, unde David: In corde meo abscondi eloquia tua. Notat similitudinem rei, unde poeta: Atalanta insultat in Parthenopaeo. Notat naturae identitatem, unde in Evangelio: In principio erat Verbum. Notat inhaerentiam, unde in Evangelio: Dico tibi in veritate, id est in eo qui sum verax. Quando ablativo adjungitur, notat immensitatem, unde: Deus est in omni loco. Notat gratiae infusionem vel habitationem, unde in Psalmo: Dominus in templo sancto suo. Notat unionem, unde Apostolus: In quo habitat omnis plenitudo divinitatis corporaliter. Notat identitatem, unde Augustinus: Deitas est in Deo, et non ibi; notat diversitatem essendi, sed intelligendi. Quandoque etiam ponitur pro ante; tunc quandoque jungitur accusativo(?), unde in Matth.: Josias autem genuit Jechoniam et fratres ejus in transmigratione Babylonis, id est ante transmigrationem; vel ibi ponitur copulative, ut sit sensus: Et transmigraverunt. Quandoque ablativo, ut hic in Psalmo: Exsultabo nomen tuum, quoniam bonum est in conspectu sanctorum tuorum, id est ante conspectum; et hic: Intret in conspectu tuo oratio mea, id est ante conspectum; et hic: Hoc est mirabile in oculis nostris, id est ante oculos; et occidit filios eorum in oculis, id est ante oculos. Quandoque ponitur pro juxta, ut: Contendebant coram rege in hunc modum, id est juxta hunc modum. Quandoque ponitur pro super et cum accusativo, sic: Hieronymus in Matthaeum; et similiter cum ablativo, sic: Posuisti in capite ejus coronam, id est super caput ejus; et alibi: Jacta cogitatum tuum in Domino, id est super Dominum. Quandoque ponitur pro inter, sive locum sive personam significet, et jungitur ablativo, ut hic in Psalmo: Moyses et Aaron in sacerdotibus ejus, id est inter; et in Evangelio: Et benedicta tu in mulieribus, id est inter mulieres. Etiam cum accusativo, unde in Luca: Accepit eum in ulnas suas, id est inter. Quandoque ponitur pro intra et adjungitur ablativo, sic in Psalmo: Et oratio mea in sinu meo convertetur, id est intra sinum meum. Ponitur etiam pro per, et tunc jungitur accusativo, sic: Justificata in semetipsam. Et est ibi figura quae dicitur protheseos paraloge, praepositio pro praepositione, et quandoque adjungitur ablativo, sic in Apostolo: Loquens patribus in prophetis, id est per prophetas; et locutus est in Filio, id est per Filium. Ponitur etiam pro ad, et ablativo adjungitur, ut in Psalmo: Sicut oculi servorum in manibus, id est ad manus; et hic: Sicut oculi ancillae in manibus, quod in Hebraeo dicitur: Ad manus Dominus erit in latere tuo, id est ad latus tuum.
 
 
-[0817C] {#pl.210.0817c}
+[817C] {#pl.210.817c}
 Inane proprie vacuum. Dicitur infructuosum, unde in Gen.: Terra erit inanis. Dicitur victus, unde: Si reddidi retribuentibus, etc., inanis. Notat vana, unde Apostolus: Nolite seduci inanibus verbis. Dicitur aer, unde poeta: . . . Inania captant. Dicitur illud in quo, unde Mercurius in Asclepia. 17 .
 
 
-[0817D] {#pl.210.0817d}
+[817D] {#pl.210.817d}
 Incensum, proprie, oratio; unde in Psalmo: Dirigatur, Domine, oratio mea sicut incensum; et in Apoc.: Incensa multa data sunt ei. Dicitur peccatum incensum igne cupiditatis, unde in Psalmo: Incensa igni et suffossa.
 Inclinare, proprie, humiliare; unde in Psalmo: Inclinavit coelos et descendit, id est humiliavit se Verbum Dei cum carnem assumeret. Notat praesentare, unde David: Inclina ad me aurem tuam, id est offer mihi praesentiam clementiae tuae. Notat etiam transferre, unde David: Et inclinavit ex hoc in hoc.
 
 
-[0818A] {#pl.210.0818a}
+[818A] {#pl.210.818a}
 Infernus proprie est locus qui est circa centrum terrae, unde Greg. in Dialogo super illam auctoritatem: Neque in coelo, neque in terra, neque subtus terram, id est in inferno. Dicitur ora inferni, unde in Symbolo apostolorum: Descendit Christus ad inferna. Dicitur obstinatio, unde in Psalmo: In inferno autem quis confitebitur tibi? Dicitur internae cupiditatis vorago, unde in Psalmo: Descendunt ad infernum viventes, id est scienter peccantes. Dicuntur loca terrae inferiora, unde in Numeris descenderunt vivi in infernum Dathan et Abiron. Dicitur diabolus, unde: Libera animas de manu inferni, id est de potestate diaboli. Dicitur etiam damnatus, unde in Psalmo: Si ascendero in coelum, tu illic es; si descendero ad infernum, ades.
 
 
-[0818B] {#pl.210.0818b}
+[818B] {#pl.210.818b}
 Inferre proprie intro gerere; unde in Evangelio: Infer digitum tuum huc. Notat colligere, unde legitur quod signum irae Dei erat hoc, quod Judaei multum seminabant et parum inferebant, id est colligebant.
 Infirmus, proprie; unde Paulus: Cum infirmus sum, tunc fortior sum. Notat fragilitatem rei, unde Paulus: Quis infirmatur et ego non infirmor? et alibi: Qui infirmus est olus manducet, id est qui pronus est ad lapsum carnis, comedat tenues cibos et aridos. Notat peccatum, unde in Psalmo: Miserere mei, Deus, quoniam infirmus sum. Notat dejectionem, unde: Infirma mundi eligit Deus. Tenetur etiam negative, unde dicitur infirmus, id est non firmus; unde Gregorius dicit Adam ante peccatum fuisse infirmum, id est non firmum vel non firmatum.
 
 
-[0818C] {#pl.210.0818c}
+[818C] {#pl.210.818c}
 Infra aliquando notat statum temporis in Evangelio: A bimatu et infra. Notat unionem, ut cum dicitur: Anima clauditur infra corpus, id est unitur corpori. Aliquando ponitur pro supra, unde Joannes Chrysostomus exponit sic hanc auctoritatem a bimatu et infra, id est a bimatu et supra. Notat statum loci ut patet.
 Ingredi, proprie. Aliquando cognoscere, unde solet dici: Iste ingressus est ad illam. Dicitur apparere, unde in Evangelio: Ingressus angelus ad Mariam dixit: Ave gratia. Notat potestatem exercere, unde diabolus dicitur ingredi corpus humanum, id est potestatem vexandi habere in homine.
 
 
-[0818D] {#pl.210.0818d}
+[818D] {#pl.210.818d}
 Inimicus dicitur ille qui alicui injuriatur, unde in Matth.: Diligite inimicos vestros. Apud Judaeos dicitur inimicus omnis idololatra qui non est Judaeus, unde: Diliges amicum tuum, id est odio habebis inimicum tuum. Dicitur diabolus, unde in Matth.: Inimicus homo hoc fecit. Dicitur peccatum, unde in Psalmo: Inveteravi inter omnes inimicos meos. Dicitur caro tyrannis desaeviens in membris nostris, unde Salomon: Cave ab ea quae dormit in sinu tuo; et alibi: Nihil efficacius ad nocendum quam familiaris inimicus. Dicuntur etiam amici falsi, unde Michaeas propheta: Inimici hominis domestici ejus.
 
 
-[0819A] {#pl.210.0819a}
+[819A] {#pl.210.819a}
 Iniquitas, generaliter quodlibet peccatum, unde Apostolus: Sicut exhibuistis membra vestra servire immunditiae et iniquitati. Dicitur peccatum contra aequitatem et contra proximum, unde in Psalmo: Neque iniquitas mea, neque peccatum meum. Dicitur superfluitas, unde in Evangelio: Facite vobis amicos de mammona iniquitatis. Dicitur etiam iniquus emphatice: Aperuit super me iniquitas os suum. Dicitur infidelitas, unde Psalmista: Beati quorum remissae sunt iniquitates.
 Initium, rei principium. Causa rei, unde de sapientia dicitur: Initium sapientiae timor Domini. Dicitur Deus, unde: Deus est initium universorum. Dicitur aeternitas, unde Michaeas propheta: Et egressus ejus ab initio a diebus aeternitatis. Dicitur funiculus quo mediante linteum dependet, unde in Act. Petrus vidit linteum descendens de coelo cum quatuor initiis. Dicitur consecratio, unde in Psalmo: Initiati sunt Beelphegor. Initiae, initiarum sunt exempla ( sic ), dantur initio anni, unde initiari verbum deponentale.
 
 
-[0819B] {#pl.210.0819b}
+[819B] {#pl.210.819b}
 Instantia, proprie, propinquitas dicitur; unde dicitur: Dies natalis instat. Dicitur continuatio, unde dicitur: Iste impetravit hoc cum magna precum instantia. Dicitur angustia, unde Apostolus: Praeter haec sollicitudo, instantia mea quotidiana. Dicitur sollicitudo vel glorificatio, unde dicitur: Da mihi instantiam.
 Institor, proprie, sanctus praedicator; unde in Job: Non calcaverunt eum filii institorum. Institores dicuntur sancti praedicatores, qui bonis operibus instant; quia nec filii eorum, id est imitatores, Synagogam calcaverunt, quia ab ejus vocatione cessaverunt.
 
 
-[0819C] {#pl.210.0819c}
+[819C] {#pl.210.819c}
 Insula, proprie, Ecclesia Dei, quasi in salo mundano posita et fluctibus et tempestatibus exposita; unde in Psalmo: Laetentur insulae multae. Dicitur etiam gentilitas, unde in Psalmo: Reges Tharsis et insulae multae.
 Intellectus, potentia animae qua comprehendit invisibilia; unde Augustinus in libro qui inscribitur Perisichen, id est De anima: Quinque sunt digressiones animae: sensus, imaginatio, ratio, intellectus et intelligentia. Dicitur etiam intelligentia, unde in Psalmo: Intellectus bonus omnibus facientibus eum. Dicitur donum sancti Spiritus, unde Isaias: Et requiescet super eum spiritus sapientiae et intellectus. Dicitur divina Sapientia, unde in Psalmo: Qui fecit coelos in intellectu.
 
 
-[0819D] {#pl.210.0819d}
+[819D] {#pl.210.819d}
 Interitus dicitur mors. Castigatio carnis, unde Apostolus: Tradidi hujusmodi in interitum carnis, ut spiritus salvus sit in die Domini. Dicitur aeterna damnatio, vel mors, vel peccatum; unde Psalmista: Cadent in interitum quem fecerunt.
 Intra notat locum, unde Christus in Evangelio: Regnum Dei intra vos est, id est ego regnum Dei sum intra vos. Notat etiam mentis continentiam, unde in Evangelio: Agricolae dixerunt intra se: Ecce haeres. Item inter easdem significationes habet quas habet intra.
 
 
-[0820A] {#pl.210.0820a}
+[820A] {#pl.210.820a}
 Intrare, proprie, seducere; unde in Evangelio: Intravit Satan in cor Judae. Notat placere, unde in Psalmo: Intrat oratio mea in conspectu tuo. Notat incipere esse de Ecclesia per sacrorum susceptionem, unde in Evangelio: Amice, quomodo huc intrasti non habens vestem nuptialem?
 Introire, proprie, de unitate Ecclesiae per collationem incipere esse; unde in Psalmo: Ego autem in multitudine misericordiae tuae introibo in domum tuam. Notat in conscientia exsultare, unde David: Portas ejus in confessione aut exsultatione. Notat incipere ad misericordiam Dei intrare, unde David: Introite portas ejus in confessione, id est a confessione incipite ad Dei intrare misericordiam, etc.
 
 
-[0820B] {#pl.210.0820b}
+[820B] {#pl.210.820b}
 Introitus, proprie, adventus; unde in libro Reg.: Estne pacificus introitus tuus? etc. Dicitur etiam janua, unde in Gen.: Posuit Deus cherubin et flammeum gladium in introitu paradisi. Dicitur initium vitae, unde Psalmista: Dominus custodiat introitum.
 Invenire, proprie, approbare; unde in Psalmo: Inveni David servum meum. Notat doctrinam infundere, unde David: Invenimus eum in campis silvae. Notat cognoscere, unde: Inventus autem quaerentibus me. Notat consequi, unde Paulus: Velle adjacet mihi, perficere autem non invenio. Notat experiri, unde in Luc.: Quaerite et invenietis. Notat etiam gratiam inferre, unde in Evangelio: Perierat et inventus est.
 
 
-[0820C] {#pl.210.0820c}
+[820C] {#pl.210.820c}
 Iota idem quod i, etc. Dicitur etiam minimum praeceptum, unde in Evangelio: Amen dico vobis, donec transeat coelum et terra, iota unum aut unus apex non praeteribit a lege.
 Ira proprie dicitur subitaneus motus animi, unde Apostolus: Sol non occidat super iracundiam vestram. Dicitur zelus Dei, id est bona ira; unde in Psalmo: Irascimini contra vitia, et nolite peccare. Dicitur ignis purgatorius, unde in Psalmo: Domine, ne in furore tuo arguas me, id est non damnes; neque in ira tua corripias me, id est in igne purgatorio. Dicitur vindicta Dei, unde in Psalmo: Tunc loquetur ad eos in ira sua; et alibi: Thesaurizabit sibi iram in die judicii. Dicitur originale peccatum, unde in Apostolo homines vasa irae dicuntur, et alibi filii irae.
 
 
-[0820D] {#pl.210.0820d}
+[820D] {#pl.210.820d}
 Iris, arcus coelestis. Dicitur communicatio Dei, quam Deus, visis iniquitatibus nostris, quasi irim nobis ad terrendum ostendit; sed absque chorda quod est propitiationis. Ostendendo vero arcum monstrat nobis quam potens est destruere nos, sed absentia chordae suam ineffabilem misericordiam nobis ostendit; unde in Apoc.: Et iris erat in circuitu sedis, id est propitiatio divina erat in protectione Ecclesiae. Dicitur humana Christi natura, unde in apostolo: Vidi angelum descendentem de coelo, indutum nube et iris in capite ejus. Per angelum Christus intelligitur, per caput ejus divinitas, per iridem humanitas; quia, sicut iris opposita sibi varios colores recipit, sic humana natura unita divinitati varias recipit virtutes, etc.
 
 
-[0821A] {#pl.210.0821a}
+[821A] {#pl.210.821a}
 Israel. Hoc nomen fuit primo datum Jacob, ut in Gen. legitur. Dicitur Judaicus populus, unde in Exodo: Audi, Israel: Deus tuus. Dicitur gentilis populus ad fidem conversus, unde Isaias: Misit Dominus verbum in Jacob, et cecidit in Israel, id est primo propositum est Evangelium Judaeis, sed, eis respuentibus, cecidit in Israel, id est fructum fecit in gentibus. Dicitur Ecclesia triumphans specialiter quae videt Deum per speciem. Israel enim interpretatur vir videns Deum, unde in Psalmo: Exsultabit Jacob, et laetabitur Israel. Modo Ecclesia dicitur Jacob, quia luctatur cum vitiis; in futuro vero erit Israel, quoniam videbit Deum per speciem.
 
 
-[0822A] {#pl.210.0822a}
+[822A] {#pl.210.822a}
 Iter, proprie, opus bonum sive malum; unde in Psalmo: Novit Dominus viam justorum et iter impiorum peribit. Dicitur lex divina, unde in Psalmo: Juxta iter scandalum posuerunt mihi. Dicitur progressus, unde in lib. Sapientiae: Et nox in suo cursu iter haberet. Dicitur spatium, unde in Jona legitur quod Ninive erat civitas itinere trium dierum.
 
 ### J
 J
 
 
-[0821] {#pl.210.0821}
+[821] {#pl.210.821}
 Jacere, proprie, vilescere, unde poeta: . . . Pauper ubique jacet; et in Evangelio: Qui jacebat ante januam divitis. Notat morari vel permanere, unde: Vos estis qui jacetis in sepulcris, id est qui moramini in carnalibus concupiscentiis.
 
 
-[0821B] {#pl.210.0821b}
+[821B] {#pl.210.821b}
 Jacinthus lapis, color jacinthinus; unde in Exodo legitur quod velum tabernaculi erat compositum de bysso retorta et de jacintho, et purpura, et cocco bis tincto, id est de filis sericis jacinthini, et purpurei, et coccinei coloris; potest etiam filum jacinthini coloris jacinthus in hoc loco dici. Dicitur etiam vita coelestis, quia jacinthus habet calorem, unde Salomon: Manus tuae tornatiles aureae, plenae jacinthis; per manus Christi intelliguntur sancti qui parati sunt ad tolerandum omnia pro Christo, unde manus tornatiles et aureae dicuntur propter divinam sapientiam, plenae jacinthis propter vitam. Dicitur lapis qui mutat colorem suum cum facie solis; si enim coelum est clarum, lucet; si vero obscurum, fit obscurus: significat eos qui cum sapientibus sapienter et apte agunt et infirmis sensu condescendunt ut secundum modum auditorum se aptent, sicut Paulus ait: Sapientiam loquimur inter perfectos; ad eos qui paululum sapiebant, dicebat: Non potui vobis loqui quasi spiritualibus sed quasi carnalibus; lac potum vobis dedi, non escam. De hoc in Apoc.
 
 
-[0821C] {#pl.210.0821c}
+[821C] {#pl.210.821c}
 Jacob est proprium nomen viri. Signat etiam Judaicum populum qui descendit de Jacob, unde Psalmista: Comederunt Jacob, id est Judaicum populum destruxerunt. Dicitur Christianus populus qui loco Judaici populi successit in haereditatem, sicut Jacob primogenitus fratrem suum supplantavit, unde in Psalmo: Exsultabit Jacob et laetabitur Israel.
 
 
-[0821D] {#pl.210.0821d}
+[821D] {#pl.210.821d}
 Jactare dicitur aliquis de suis bonis operibus. Dicitur locare, unde in Psalmo: Jacta cogitatum tuum in Domino et ipse te enutriet.
 Jaculum, proprie, praedicatio; unde in Psalmo: Molliti sunt sermones, etc., et ipsi sunt jacula. Jacula Domini sunt verba sanctorum, quae corda peccantium feriunt, id est percutiunt usque ad concessionem.
 Janitor, proprie, praelatus per quem patet in ecclesia; unde: Et janitori praecepit ut vigilaret.
 
 
-[0822B] {#pl.210.0822b}
+[822B] {#pl.210.822b}
 Janua proprie introitus: unde legitur quod Christus aperuit januam paradisi; et in Evangelio etiam dicitur: Et clausa est janua. Dicitur Virgo Maria quae aperuit portam paradisi, unde in hymno: Tu Regis alta janua.
 Jaspis lapis est subobscurus, viriditatem interius habens; significat Filium Dei, qui subobscurus pro homine assumptus et pro hominibus redimendis martyrium passus, ex gratia habens tamen in se viriditatem et divinitatem Patris altissimi. Viror interni desiderii, unde Dominus per prophetam ad Ecclesiam ait: Ponam jaspidem propugnacula tua et portas tuas in lapides sculptas, etc.
 Jecur proprie epar, unde in Tobia legitur quod Tobias tulit secum jecur piscis et fel. Dicitur mens, unde Jer.: Effusum est in terra jecur meum.
 
 
-[0822C] {#pl.210.0822c}
+[822C] {#pl.210.822c}
 Jejunium est abstinentia a cibo et a potu, unde Psalmista de Christo: Humiliavi in jejunio animam meam. Dicitur abstinentia a temporalibus bonis. Dicitur etiam immunitas peccati, unde solet distingui inter jejunium moeroris et jejunium exsultationis.
 Jericho, nomen loci. Dicitur defectus mortalitatis, unde in Evangelio: Quidam homo descendebat a Jerusalem in Jericho, sicut supra scriptum est. Dicuntur sancti qui in praesenti sustinent humanos defectus, unde dicit Sapientia: Quia ipse est contemplatio in Jericho, quia ipse adest sanctis per gratiam.
 
 
-[0822D] {#pl.210.0822d}
+[822D] {#pl.210.822d}
 Jerusalem, proprium nomen civitatis. Dicitur populus Judaicus, unde in Matth.: Jerusalem, Jerusalem, quae occidis prophetas. Dicitur tribus Benjamin, unde Propheta: Judaea et Jerusalem, nolite timere, id est tribus Juda et tribus Benjamin. Dicitur status innocentiae in quo creatus fuit Adam, unde in Evangelio de homine qui descendebat a Jerusalem in Jericho, qui incidit in latrones, scilicet Adam qui a statu immortalitatis et innocentiae descendit in defectum mortalitatis et culpae. Dicitur Ecclesia militans, unde in Psalmo: Jerusalem, quae aedificatur ut civitas. Dicitur Ecclesia triumphans, unde de charitate ait propheta Isaias quod ipsa sit ignis in Sion, id est in praesenti Ecclesia; et caminus in Jerusalem, id est in coelesti patria. Dicitur aeterna beatitudo, unde in Psalmo: Stantes erant pedes nostri in atriis tuis, Jerusalem. Dicuntur etiam primitivi fideles de Judaeis, unde: De Sion exibit lex et verbum Domini de Jerusalem.
 
 
-[0823A] {#pl.210.0823a}
+[823A] {#pl.210.823a}
 Jordanis, proprie, electi; unde in Job: Behemoth habet fiduciam quod influat Jordanis in os ejus. Dicuntur etiam mali; quia, sicut Jordanis defluit in mare, ita carnales descendunt in magnum mare, id est in hujus saeculi amaricantem malitiam; unde in Psalmo: Mare vidit et fugit, Jordanis conversus est retrorsum. Carnales enim in adventu Domini retrorsum ad eum sunt conversi. Dicitur baptismus; Jordanis enim descensus interpretatur: oportet autem ut qui baptizatur per humilitatem descendat; unde in Psalmo: De terra Jordanis. Dicitur torrens quem transivit Jacob, revertens a Mesopotamia; qui ideo dicitur Jordanis, quia fluit in Jordanem et affinis est terrae promissionis; unde in Gen.: In baculo meo transivi Jordanem.
 
 
-[0823B] {#pl.210.0823b}
+[823B] {#pl.210.823b}
 Joseph est proprium nomen. Dicitur gentilis populus per gratiam auctus, unde in Psalmo: Qui regis Israel, id est Judaeos spiritualiter videntes; intende, id est lumen pietatis super nos infunde: qui deducis Joseph, id est fidelem populum de gentibus ad majora provehis. Dicitur populus Judaeorum, unde in Psalmo: Testimonium in Joseph posuit.
 Jubilus, proprie, dicitur vox imperfecta nullius intellectus interpretata, quae fit ad exprimendum ineffabile aeternae gratitudinis gaudium, ut est neuma. Dicitur gaudium apostolorum admirantium Christi ascensum; unde in Psalmo: Ascendit Deus in jubilatione.
 
 
-[0823C] {#pl.210.0823c}
+[823C] {#pl.210.823c}
 Judas, nomen personae. Dicitur etiam nomen tribus, unde in Gen.: Juda, te laudabunt fratres tui. Et alibi in Judic.: Cum filii Israel quaererent quis ascenderet ante eos in praelium, respondit Dominus: Juda, id est tribus Juda. Dicitur regnum duarum tribuum, unde in Evangelio: Exsurgens Maria, etc., in civitatem Juda, id est quae erat tunc de regno Judae.
 Judaea, tota terra promissionis; unde in Psalmo: Facta est Judaea sanctificatio ejus. Dicitur pars terrae promissionis montuosa, sed quae dividitur inter Judaeam et Galilaeam, unde in Matthaeo: Audiens Joseph quod Archelaus regnaret pro patre suo in Judaea. Et de Jesu legitur quod descendit a Judaea in Galilaeam. Dicitur una tribus, unde imperatur: Judaea et Jerusalem, id est tribus Judae et tribus Benjamin, nolite timere. Dicitur Synagoga, unde in quodam hymno: Judaea tunc incredula Vesana curvo spiritu.
 
 
-[0823D] {#pl.210.0823d}
+[823D] {#pl.210.823d}
 Judicium, proprie, reprobatio: unde in Joanne: Qui non credit jam judicatus est. Dicuntur sententiae latae, unde in Evangelio: Pater omne judicium dedit Filio. Dicitur comparatio, unde in Evangelio: Regina Austri consurget in judicio adversus generationem hanc pravam, id est, facta comparatione illius ad Synagogam, magis invenitur damnabilis Synagoga. Judicia etiam dicuntur ultiones, ut tangit Hieronymus ad Fabiolam de quadraginta duabus mansionibus, ubi, in prima mansione circa finem, inquit, Porro quod sequitur « in diis eorum fecit judicia, » sive ut Septuaginta transtulerunt, ultiones, illud Hebraei autumant quod nocte qua egressus est populus, omnia in Aegypto destructa sint templa sine motuterrae, sine tactu fulminum. Dicitur damnatio, unde in Joanne: Et in judicium non venit. Dicitur ascensus judicii, unde in Psalmo: Non resurgent impii in judicio, id est non assideant, vel non assentiant Christo judicanti. Dicitur coaequatio, unde in Genesi: Judicavit me et coaequavit me sorori meae. Dicitur purgatio, unde: Judicabitur quasi per ignem. Dicitur discretio, unde in Psalmo: Judica me, Domine, et discerne causam meam.
 
 
-[0824B] {#pl.210.0824b}
+[824B] {#pl.210.824b}
 Jugum, proprie, evangelica doctrina; unde in Evangelio: Jugum enim meum suave est. Dicitur potestas diaboli, unde in Isaia: Jugum enim oneris, id est potestas diaboli. Dicuntur terrena quae quinque sensibus sunt subjecta, unde in Evangelio: Juga boum emi quinque.
 Jumentum, proprie, dicitur mens dudum bruta; unde in Psalmo: Qui dat jumentis escam ipsorum et pullis. Jumenta quippe escam accipiunt dum sacrae Scripturae pabulo jam dudum mentes brutae satiantur. Dicitur tardior sensu, unde in Job: Interroga jumenta, et docebunt te; volatilia coeli, et indicabunt tibi. Per jumenta sensu tardiores, per coeli volatilia summa et sublimia sapientes intelligimus. Dicitur homo qui putrescit in peccato suo, unde in Psalmo: Homo cum in honore esset non intellexit: comparatus est jumentis; et in propheta: Jumentum computrescens in stercoribus suis. Dicitur humana Christi natura, unde in Evangelio de Samaritano, id est de Christo, qui vulneratum imponit jumento suo, quia per assumptam humanitatem curavit hominem. Dicitur etiam Christus, unde in Psalmo: Ut jumentum factus sum apud te. Dicitur simplex in Ecclesia, unde in Psalmo: Qui dat jumentis escam ipsorum, id est simplicibus in Ecclesia datur pabulum divini verbi.
 
 
-[0824C] {#pl.210.0824c}
+[824C] {#pl.210.824c}
 Juncus, proprie, dicitur intentio auditorum, unde in Job: Orietur viror calami et junci, id est Scripturae auditorum. Dicitur abundantia terrenorum, quia juncus in flumine abundare solet; unde Job: Calamus et juncus marcescet, id est abundantia terrenorum destruetur
 
 
-[0824D] {#pl.210.0824d}
+[824D] {#pl.210.824d}
 Jurare, proprie. Quandoque amicabiliter promittere, unde David: Juravit Dominus, et non poenitebit eum.
 Justitia, proprie, Deus; unde in Psalmo: In justitia tua libera me. Dicitur similitudo justitiae, unde Apostolus de Judaeis loquens, ait quod statuentes suam justitiam, justitiae Dei non sunt subjecti. Dicitur effectus justitiae, unde Paulus: Justitia enim Dei in eo revelatur ex fide in fidem, etc.
 Justus, proprie, excedens justitiam, unde Salomon in Proverbiis: Noli esse nimis justus. Dicitur Deus, unde in Psalmo: Justus Dominus et justitias dilexit, opus enim justum dicitur justus, etc.
 
 
-[0825A] {#pl.210.0825a}
+[825A] {#pl.210.825a}
 Juvenis, proprie, dicitur renovatus per gratiam, unde in Psalmo: Juvenes et virgines, etc.
 Juventus, proprie, innovatio virtutum vel aeterna glorificatio; unde in Psalmo: Renovabitur ut aquilae juventus tua. Dicitur initium Ecclesiae, unde in Psalmo: Saepe expugnaverunt me a juventute mea. Haec sunt verba Ecclesiae loquentis de persecutionibus suis in hunc modum. Saepe expugnaverunt me, hoc dicit pro frequentia passionum; et hoc a juventute mea, scilicet a primo tempore aetatis Abel, videlicet aliquando Ecclesia in solo Abel et expugnata est a fratre suo malo et perdito Cain, Dicitur status Ecclesiae, unde in Psalmo: Tu es, Domine, spes mea a juventute mea, id est, ex quo renovata sum per gratiam, dicit Ecclesia. Dicitur confidens et praeceps juvenis audacia quae solet esse in juvenibus; unde in Psalmo: Delicta juventutis meae, id est, ne serves ad vindictam perpetuam delicta quibus viam aequitatis dereliqui; juventutis meae, id est confidentis et praecipitis audaciae meae. Dicitur etiam status ante conversionem, unde sic potest exponi praefata auctoritas, delicta juventutis meae, id est quae feci adhuc vivens in domo patris mei, scilicet diaboli. Dicitur originale peccatum quod in parvulis, unde tunc sic potest exponi praefata auctoritas: Delicta juventutis meae, id est originale peccatum quod est in parvulis, ne memineris, id est, ne reserves ad aeternam ultionem.
 
 ### L
 
 
-[0826B] {#pl.210.0826b}
+[826B] {#pl.210.826b}
 L
 
 
-[0825] {#pl.210.0825}
+[825] {#pl.210.825}
 Labium, proprie, lavatorium; unde in Veteri Testamento de Salomone legitur quod labium fecit, id est lavatorium; et dicebatur labium, quia in introitu formam labii habet vel habere videatur. Dicitur idioma, quia est instrumentum loquelae; unde in Genesi legitur quod in aedificatione turris Babylonis omnes erant unius labii, id est unius idiomatis. Et in Theodolo: Confusio fit labiorum. Dicitur verbum, unde in Psalmo: Disperdat Dominus universa labia dolosa. Item: Labia nostra a nobis sunt; illi qui dolose loquuntur labia dicuntur. Et ibi labia dolosa, id est ipsi existentes dolosi, in corde et corde, id est duplici corde, locuti sunt. Dicuntur prophetae, unde in Psalmo: Et quae procedunt de labiis meis non faciam irrita. Dicitur populus, unde in Psalmo: Nec memor ero nominum eorum per labia mea, id est per apostolos per quos loquitur Deus. Vel labia dicuntur duo Testamenta quae in uno consonant, quibus voluntates eorum ostenduntur, sed nec apostoli nec Testamenta sanctis minantur judicium. Dicuntur praedicatores, unde in Cant.: Favus distillans labia tua, etc.
 
 
-[0825C] {#pl.210.0825c}
+[825C] {#pl.210.825c}
 Labor, proprie, tribulatio; unde in Psalmo: In labore hominum non sunt. Dicitur fructus laboris sive laboriosa operatio, unde in Psalmo: Labores manuum tuarum quia manducabis, etc. Dicitur iniquitas, unde David: Sub lingua ejus labor et dolor, id est iniquitas et pernicies. Dicitur cogitatio de labore sanctorum; unde, secundum aliam expositionem: Sub lingua ejus labor et dolor, id est, cogitationes ejus sunt de labore sanctorum. Dicitur contritio, unde David: Laboravi in gemitu, etc.
 
 
-[0825D] {#pl.210.0825d}
+[825D] {#pl.210.825d}
 Laborare, proprie, poenitere; unde in Evangelio: Venite ad me, omnes qui laboratis et onerati estis. Notat patientem esse, unde Dominus ait: Laboravi sustinens, id est fui patiens.
 Lac, proprie, dicitur minor doctrina quae minus intelligentibus proponitur; unde Apostolus: Tanquam parvulis in Christo lac dedi vobis potum, non escam; et alibi: Quasi modo geniti infantes, lac concupiscite. Dicitur Vetus Testamentum, quod Judaeis quasi parvulis est datum, unde in Cant.: Mel et lac sub lingua tua, id est, tu scientiam habes de Veteri Testamento per lac figurato, et de Novo per mel significato propter dulcedinem gratiae. Notat abundantiam temporalium in Exodo: Dabo vobis terram fluentem lac et mel, id est victualibus opulentam. Dicitur manifestatio apostolicae praedicationis, unde in Thren.: Candidiores nive, nitidiores lacte, rubicundiores ebore antiquo. Per candorem lactis manifestatio praedicationis insinuatur. Dicitur infantilis aetas, unde ad Herodem dicitur: Non coques haedum in lacte matris suae, id est non occides Christum per haedum significatum; in lacte matris suae, id est infantili aetate. Vel ibi per lac significatur peccatum quod a matre concupiscentia trahitur, unde sic potest exponi: Non coques haedum, id est, non fovebis peccatorem per adulationem in peccato suo. Vel Judaeis praecipitur ne occidant Christum in die conceptionis suae, et vocatur lac dies conceptionis Christi. Ex quo puer concipitur, lac in mamillis recipitur; est ergo sensus: O Judaee, non coques haedum, id est non occides Christum in die conceptionis suae.
 
 
-[0826D] {#pl.210.0826d}
+[826D] {#pl.210.826d}
 Lacryma, proprie. amaritudo poenitentiae; unde David: Lacrymis meis stratum meum rigabo. Dicitur poenitentia sive dolor de peccato, unde in Psalmo: Fuerunt mihi lacrymae meae panes, id est dolor pro peccatis fuit mihi spiritualis refectio. Dicitur tribulatio sive dolor vel miseria, quia lacrymas producit ab oculo; unde in Apostolo: Absterget Deus omnem lacrymam. Dicitur fletus, unde in lib. Reg.: Audivi lacrymam tuam, id est fletum tuum, et remisi tibi peccatum. Dicitur intelligentia, quia, sicut lacryma procedit ab oculo materiali, ita intelligentia ab animo; unde Sapientia: Punge oculum, et producet lacrymam, id est exerce animum et producet intelligentiam.
 Lactare, proprie, delicate nutrire, unde in Parabolis: Lacta filium, et paventem te faciet. Notat adulari, unde: Si te lactaverint peccatores, non eis acquiescas. Significat decipere vel prave docere, unde in Threnis: Lamiae nudaverunt mammam, lactaverunt catulos suos.
 
 
-[0827A] {#pl.210.0827a}
+[827A] {#pl.210.827a}
 Lactere, proprie, notat simplici doctrina instrui; unde David: Ex ore infantium et lactentium.
 Lactuca, proprie, dicitur amaritudo poenitentiae; unde in Exodo: Et edent nocte illa carnes assas igni, et panes azymos cum lactucis agrestibus; in nocte agnum comedimus, quia in sacramento Dominicum corpus accipimus quando adhuc invicem nostras conscientias non videmus. Carnes assas agni comedimus, quando ardorem passionis Christi in mente nostra excogitamus; panes sine fermento manducamus, quando recta opera sine corruptione vanae gloriae exercemus. Lactucae agrestes valde amarae sunt, et nos pro peccatis nostris affligi debemus, quatenus ipsa amaritudo poenitentiae abstergat a mentis stomacho humorem perversae vitae.
 
 
-[0827B] {#pl.210.0827b}
+[827B] {#pl.210.827b}
 Lacus proprie dicitur stagnum vel aqua immobilis. Dicitur fovea vel cavea, unde in Daniele legitur quod missus est in lacum leonum. Dicitur infernus propter sui profunditatem et tenebrositatem, unde Zacharias propheta ait: Qui eduxisti vinctos de lacu in quo non erat aqua. Infernus vero non immerito lacus dicitur, quia hos quos semel ceperit superfluctuantes et trepidos tormentis circumfluentibus absorbet. Dicitur profunditas carnalium concupiscentiarum, unde in Psalmo: Eduxisti nos de lacu miseriae et de luto faecis. Dicitur etiam peccatum, unde in Psalmo: Lacum aperuit, id est peccatum inchoavit.
 
 
-[0827C] {#pl.210.0827c}
+[827C] {#pl.210.827c}
 Laetari, proprie, dicitur gaudio spirituali exsultare, unde in Psalmo: Laetamini in Domino et exsultate justi.
 Laeva proprie significat sinistram. Dicitur reprobus, unde Isaias: Ad dexteram et ad laevam dilataberis; dum quosdam conversos de malignitate sua Ecclesia suscipit, tunc ad dexteram dicitur dilatari. Ad laevam quoque dilatatur, dum ad se quosdam etiam in iniquitate permansuros admittit. Dicitur terrenum bonum vel temporalis vita, sicut dextera bonum aeternum significat; unde in Cant.: Laeva ejus sub capite meo et dextera illius amplexabitur me, id est in praesenti vita sustentabor temporalibus bonis et in futuro fruar aeternis. Dicitur etiam adversitas, unde: Non declines ad dexteram vel ad laevam, id est ne [frangaris] adversis nec extollaris prosperis. Dicitur poena vel reprobatio, unde dicitur quod sancti erunt a dextera parte Christi, reprobi a laeva.
 
 
-[0827D] {#pl.210.0827d}
+[827D] {#pl.210.827d}
 Lagena proprie est vas, unde Gedeon in Judic., fractis lagenis, terruit hostes, scilicet Madianitas; signat corpus quod est frangendum jejunio, ut diabolus, qui per Madianitas significatur, exturbetur. Signat etiam legem legere, unde in passione: Occurret vobis homo lagenam aquae vel amphoram bajulans. Ibidem etiam significat fragiles homines ministros gratiae Dei.
 
 
-[0828A] {#pl.210.0828a}
+[828A] {#pl.210.828a}
 Lambere, proprie, imitari; unde Job: Pulli aquilae lambunt sanguinem. Aquila Christus, pulli martyres qui lambunt Christi sanguinem, id est imitantur ejus passionem. Notat etiam sumere, unde praedicta auctoritas potest sic exponi: Pulli aquilae, id est fideles, lambunt carnem et sanguinem, id est sumunt carnem et sanguinem in Ecclesia Dei, et hoc Christi Jesu. Notat tangere, secundum quod solemus dicere: Vestis lambit terram, id est tangit.
 Lamia proprie est monstrum virgineam habens faciem, id est aquinos 18 , quod carnibus vescitur humanis. Dicitur diabolus, secundum quod quidam dicunt daemones apparere in specie muliercularum ad suffocandum parvulos, et secundum quod dictum est, dicuntur lamiae, quasi laniae a laniando; unde Beda super illum locum Marci: Ne veniens sugillet me, dicit quod sugillo dicitur a sugo, sugis, vel sugillare, quasi sub gula manum imponere; et est tractum a lamiis quae sugendo enecant parvulos. Dicuntur falsi praedicatores vel haeretici, unde in Threnis Jer.: Lamiae nudaverunt mammam, lactaverunt, etc.
 
 
-[0828B] {#pl.210.0828b}
+[828B] {#pl.210.828b}
 Lampas, proprie, cor humanum habens oleum charitatis qua debet accendi; unde in Evangelio: Date nobis de oleo vestro, quia lampades nostrae exstinguuntur. Dicuntur sancti qui lucem boni exempli aliis proponunt, unde in Cant.: Lampades ejus, lampades ignis atque flammarum. Dicitur donum Spiritus sancti vel Spiritus septiformis, unde in Apoc.: Et septem lampades ardentes ante thronum qui sunt septem spiritus Dei. Per septem lampades intelligitur septiformis gratia Spiritus sancti, vel septem dona Spiritus sancti. Dicitur etiam Christus. In lampade sunt duo, scilicet vitrum et ignis, sic in Christo duo: natura humana quae fuit quasi vitrum fragilis, et divina natura accendens et illuminans tanquam ignis; et sicut lampas fragilis est in atria, ita humana natura multiplici fragilitate est obnoxia; et sicut lampas non habet ex se claritatem, sic humana natura non habet ex se gratiae splendorem; ex concursu olei et flammae lampas profundit lucem; ante Christi adventum humana natura erat lampas sine luce, lucerna sine lumine, sed lampas ista est accensa, quando humana natura est a Christo assumpta, et lampadi humanae naturae infusum est oleum divinae gratiae; unde dicitur quod Salvator ejus ut lampas accensus est, quando humanam naturam in se oleo divinae gratiae perfudit et flammam deitatis accendit, et sic in nocte hujus mundi viantibus lumen praebuit. Dicuntur etiam opera nostra, unde in Evangelio: Simile est regnum coelorum decem virginibus quae accipientes lampades: scilicet omnes lampades habent; sed omnes lampades oleum non habent, quia plerumque in se bona cum electis reprobi ostendunt. Veniente autem Sponso, omnes virgines surgunt, quia electi et reprobi a somno suae mortis excitantur; lampades ornant, quia secum opera sua numerant pro quibus aeternam beatitudinem recipere exspectant. Sed fatuarum lampades exstinguuntur, quia earum opera, quae clara hominibus apparuerunt, in adventu judicis intus obscurantur, et ideo retributionem non inveniunt, quia pro eis receperunt ab hominibus laudes quas amaverunt et in hoc mundo dilexerunt.
 
 
-[0829A] {#pl.210.0829a}
+[829A] {#pl.210.829a}
 Lana, proprie, dicitur virtus; quia, sicut ex lana fit corporis indumentum vel vestimentum, ita ex virtute fit animae indumentum; unde in Isaia: Et fuerint peccata vestra rubea quasi vermiculus, velut lana alba erunt; quasi diceret: Si ad me conversi fueritis, loco gravium peccatorum quae sunt in vobis erit virtutum dealbatio. Dicitur divina natura vel Christi innocentia, unde in Apoc.: Caput ejus velut lana album erat. Dicuntur fortiores qui sunt in Ecclesia, qui cedunt ornamentum et indumentum Ecclesiae; unde de Ecclesia dicitur in Salomone: Quaesivit lanam et linum. Per lanam, ut dictum est, intelliguntur in Ecclesia fortiores; per linum illi qui sunt poenitentes, qui per multam contritionem poenitentiae assumunt candorem justitiae.
 
 
-[0829B] {#pl.210.0829b}
+[829B] {#pl.210.829b}
 Lancea, proprie, tentationum jacula; unde Jer.: Circumdedit me lanceis suis. Ecclesia lanceis ab hoste suo circumdatur, quando in membris suis ab impugnatore callido tentationum jaculis impeditur. Bene autem circumdari lanceis dicitur, quia antiquus hostis tentationis suae vulnere nos impedit. Saepe enim gula restringitur ut libido subigatur. Si autem corpus abstinentiae afflictione non atteratur, contra mentem libidinis flamma se excitat. Saepe dum servare per simoniam nitimur, ad tenaciam labimur; et dum possessa effuse distribuimus, ad avaritiam ducimur, quia rursum colligere quaerimus quod tribueramus. Dum ergo antiqui hostis jacula ubique nos impediunt, nunc recte dicitur: Circumdedit me lanceis suis.
 
 
-[0829C] {#pl.210.0829c}
+[829C] {#pl.210.829c}
 Lapidare proprie, hoc est lapidibus obruere, unde in Act. apostolorum legitur quod increduli lapidabant Paulum, non quod eum lapidibus occiderint, sed quod eum lapidibus oppresserint. Significat etiam lapidibus occidere, unde in Act. apostolorum: Lapidaverunt Judaei Stephanum. Significat etiam condemnare, unde in lib. Eccli.: Piger lapidabitur stercore bovis, id est ille qui piger est ad implendum mandata divina, condemnabitur pro eo quod ipse amplectitur stercora, id est terrena; unde pro croceis amplexati sunt stercora quae refutat bos, id est qui fert jugum Dei; vel piger ad impletionem legis Judaicae vel Mosaicae lapidabitur stercore bovis, id est condemnabitur pro eo quod criminalia adimplet et non spiritualia quae data sunt Judaeo ad implendum; de quo bene dicit propheta: Cognovit bos possessorem suum.
 
 
-[0829D] {#pl.210.0829d}
+[829D] {#pl.210.829d}
 Lapis, proprie. Dicitur Christus; unde in Psalmo: Lapidem, quem reprobaverunt aedificantes. Item Dan.: Lapis praecisus de monte sine manibus. Dicitur autem Christus multiplici metaphora; quia, sicut lapis angularis duos diversos parietes ex adverso venientes conjungit in unum, sic Christus Judaeos et gentiles quasi diversos parietes ex adverso venientes, alterum ab idololatria, alterum a lege Mosaica, in unam fidem collegit; et sicut lapis praebet offendiculum incauto viatori, sic Christus occasionaliter praebuit offendiculum erroris Judaeo infideli. Dicitur angelus, unde Ezech.: Omnis lapis pretiosus indumentum tuum; hoc de Lucifero dicitur, cui si caeteri angeli comparentur, magis elucescit sua dignitas et natura gloriae; quia omnis angelus cedebat in decorem et ornatum Lucifero; quia minoribus junctis majoribus, et majora majora, et minora minora esse videbuntur. Dicitur autem angelus lapis pretiosus, et propter naturae stabilitatem et ejusdem dignitatem. Dicitur justus, unde in Apoc.: Vidi civitatem sanctam Jerusalem ex lapidibus pretiosis; hic Jerusalem significat Ecclesiam in cujus aedificium cedunt lapides pretiosi, id est sancti. Et alibi: Posuisti, Domine, super caput ejus coronam de lapide pretioso, id est sancti sunt corona Christi, qui positi sunt super caput Ecclesiae. Dicitur virtus, unde in Apoc. legitur de Jerusalem: Gemmata omni lapide pretioso; et Paulus: Quidam superaedificant aurum, quidam argentum, quidam lapides pretiosos. Aurum contemplatio Dei, argentum dilectio proximi, lapis pretiosus virtus vel bonum opus; ideo autem lapis pretiosus significat virtutem, quia, sicut lapis pretiosus cedit in ornatum corporis, sic virtus in ornamentum mentis. Dicitur etiam gentilis populus incredulus, unde Joannes Baptista ait: Potens est Dominus de lapidibus istis suscitare filios Abrahae, id est gentiles facere filios Abrahae per imitationem in fide. Qui gentiles lapides dicti sunt propter mentis duritiam et voluntatem in malo induratam. Dicitur lex vetus propter suam duritiam, unde David: Ne forte offendas ad lapidem pedem tuum. Dicitur peccatum, quia sui ponderositate trahit ad imum, unde: Ejicite lapides de plateis, id est peccata de cordibus vestris. Dicitur impetus tribulationis qui hominem opprimit velut lapis, unde in Antiph.: Lapides torrentis illi dulces fuerunt, id est tribulationes pro Christo toleratae. Dicitur odium contrarium charitati, unde in Luca: Quis ex vobis petit a patre suo panem, id est dilectionem, et porriget illi lapidem, id est odium? Dicitur cordis duritia, unde in Job: Et lapis calore solutus in aes vertitur, quia cogitatio dura igne charitatis soluta vertitur in laudem Dei, etc. Dicitur pompa saecularis, quam lapis significat propter sui dignitatem, unde in Psalmo: Desiderabilia super aurum et lapidem pretiosum multum. Dicitur dura consuetudo peccandi, unde Jer., loquens in persona Ecclesiae, ait: Et posuerunt lapidem super me, id est oppressi sunt dura consuetudine peccandi. Dicitur dura cogitatio, unde de Jerusalem in Evangelio: Et non relinquent in te lapidem qui non destruatur; per Jerusalem intelligitur anima, per lapides durae cogitationes intelliguntur. Cum enim perversa mens perversae cogitationi adhuc perversiorem adjicit, lapidem super lapidem ponit. Sed in destructa civitate lapis super lapidem non relinquitur, quia cum ad ultionem suam anima ducitur, omnis illa cogitationum suarum constructio dissipatur. Dicuntur verba sacrae Scripturae, unde Ezechiel: Quatuor autem mensae ad holocaustum, de lapidibus quadris sunt constructae; per mensas corda sanctorum doctorum accipimus, ex quorum doctrina auditorum mentes reficiuntur; holocaustum offerimus, quando omnibus quae hujus mundi sunt renuntiamus, et ad Deum opere et cogitatione convertimur. Per lapides quadros quadruplex sacrae Scripturae expositio intelligitur. Corda enim sanctorum mensae Dei ad holocaustum constructae sunt, quia dum super verba Dei cogitant, semetipsos Domino a carnali vita mactant.
 
 
-[0831B] {#pl.210.0831b}
+[831B] {#pl.210.831b}
 Laquearia proprie quae adhaerent tignis significant corporum infirmitates quae adhaeserunt corporibus Christi et Virginis; quae eleganter cupressinae dicuntur, quia cupressus adhibi corporibus solet quae comburuntur et mira ab eis fragrantia redditur. Sic et infirmitates ad mortem pertinent, et in Virgine et Christo per patientias quas in infirmitatibus habuerunt mirabiliter redolent in Cant.: Laquearia nostra cupressina. Dicuntur auditores qui per doctrinam majorum Deo et Ecclesiae Dei cohaerent, sicut laquearia tribulis, et decorem domus Dei complent. Quare ipsa laquearia cupressina dicuntur quod lignum imputribile et boni odoris est, quia ipsi auditores verbi Dei et factores sunt bonae fragrantiae. Et hoc est: Tigna domorum nostrarum, id est prophetae et apostoli et alii Ecclesiae doctores, sunt cedrina, id est inflexibiles et firmi; laquearia vero cupressina, id est eorum imitatores, viri scilicet apostolici sunt cupressini id est invincibiles et in bono opere indefessi.
 
 
-[0831C] {#pl.210.0831c}
+[831C] {#pl.210.831c}
 Laqueus, proprie. Dicitur dulcedo carnalis vitae, deceptio, quae hominem illaqueat; unde in Psalmo: Laqueus contritus est. Dicitur doctrina haereticorum illaqueans, per quam Deus permittit peccatores seduci meritis eorum exigentibus, unde in Psalmo: Pluit super eos, scilicet peccatores, laqueus. Dicitur consuetudo vel delectatio peccandi, ut in eodem exemplo secundum aliam expositionem. Dicitur fraus vel dolus quo peccatores justos illaqueare nituntur, unde Psalmista: Narraverunt ut absconderent laqueos, et alibi: In laqueo quem absconderunt comprehensus est pes eorum. Dicitur etiam affectus terrenorum vel amor, unde secundum aliam expositionem: In laqueo quem absconderunt. Dicitur obnoxietas moriendi, unde in Psalmo: Praeoccupaverunt me laquei mortis. Dicitur originale peccatum, quo primo illaqueamur, quo post pervenimus ad mortem, unde secundum aliam expositionem valet: Praeoccupaverunt me laquei mortis. Dicitur captivitas illaqueans, unde Psalmista: Veniat illi laqueus quem ignorat, etc.
 
 
-[0831D] {#pl.210.0831d}
+[831D] {#pl.210.831d}
 Later, proprie. Dicitur humana natura; unde Ezechiel: Fili hominis, sume tibi laterem, id est humanam naturam; tibi, id est ad honores tui, et scribe in eo civitatem Jerusalem, etc. Dicitur peccatum, unde Isaias: Venter meus ad Moab sicut cithara clamabat et ad murum decocti lateris. Murus dicitur peccator qui ponit se murum contra Deum, qui dicitur esse cocti lateris, id est coctus in peccato. Sicut enim later ex luto fit, et per ignem consolidatur, sic peccatum, ex lubrico infirmitatis natum, per pravam consuetudinem induratur. Dicitur etiam peccator, unde solet dici: Frustra lavo terram laterem, quia quanto plus later lavatur, tanto magis inficitur. Ita obstinatus quanto plus corrigitur, tanto magis scandalizatur et pejor efficitur. Lateres quos Judaei facere cogebantur in Aegypto significant opera cupiditatis quae in igne fiunt, et ignis dicitur cupiditas; unde in Psalmo: Incensa igni et suffossa.
 
 
-[0832B] {#pl.210.0832b}
+[832B] {#pl.210.832b}
 Latibulum, proprie, immensitas divinae naturae, quae est latibulum, quia in ipsa latet Deus ne cognoscatur; unde in Psalmo: Posuit tenebras latibulum suum. Dicitur obscuritas sacramentorum in qua latet divina gratia, unde sub forma panis eucharistiae, sub visibili forma baptismi invisibilis gratia, secundum quam acceptionem praedicta solet exponi auctoritas. Dicitur occulta spes in cordibus fidelium in qua latet Deus. Et hoc est quod vult David: Posuit tenebras latibulum suum, id est Deus per occultam spem latet in cordibus fidelium.
 Latitudo, proprie. Dicitur extensio charitatis ad inimicos; unde Paulus: Ut comprehendamus cum omnibus fidelibus quae sit longitudo, latitudo, sublimitas, et profundum; ut intelligamus quae sit latitudo charitatis, scilicet ejus extensio usque ad inimicum; quae longitudo, id est perseverantia usque in finem; quae sublimitas, id est erectio usque ad Deum; quae profunditas, id est unde charitas provenit. Dicitur mentis dilatio post angustias tribulationum, unde in Psalmo: Et eduxit me in latitudine salvum. Dicitur amplitudo aeterni praemii, unde David: De tribulatione invocavi Dominum, et exaudivit me in latitudine Dominus. Dicitur amplitudo scientiae, unde in Psalmo: Et ambulavi in latitudine, quia mandata tua exquisivi.
 
 
-[0832C] {#pl.210.0832c}
+[832C] {#pl.210.832c}
 Latro, proprie. Dicitur diabolus; unde in Evangelio: Homo quidam descendebat a Jerusalem in Jericho, et incidit in latrones, id est Adam descendens a statu innocentiae et pacis visione et Dei contemplatione incidit in potestatem daemonum per peccatum. Eleganter autem daemon dicitur latro, quia nobis furatur virtutes et bona opera. Dicitur haereticus vel pravus praelatus, quia pravo exemplo vel prava doctrina interficit; unde in Evangelio Joannis: Qui non intrat per ostium, etc., ille fur est et latro.
 
 
-[0832D] {#pl.210.0832d}
+[832D] {#pl.210.832d}
 Latum, proprie. Amplitudinem praecepti Decalogi signat; unde in Psalmo: Latum mandatum tuum nimis. Mandatum enim veteris legis angustum erat, quia uni populo datum erat et uni sexui, scilicet circumcisionis praeceptum. Mandatum vero evangelicum latum, quia nec populum, nec sexum, nec conditionem excludit. Signat pluralitatem rei, unde in Evangelio: Lata est via quae ducit ad mortem, id est plures sunt causae quare obliquis ( sic ) homo ducatur ad mortem aeternam.
 
 
-[0833A] {#pl.210.0833a}
+[833A] {#pl.210.833a}
 Latus, proprie, gentilis populus: Latera aquilonis civitas Regis magni; et propheta: Filii tui de longe venient, et filiae tuae de latere surgent. Dicitur familiaris alicujus principis, unde solet dici: Iste habet pessima latera, secundum quam acceptionem legitur in Daniele, quod principes quaerebant occasionem accusandi Danielem ex latere regis, id est ex uxore vel concubinis ejus, et ejus visu vel tactu vel colloquio possent accusare Danielem apud regem, quod familiaritatem vellet habere cum uxore vel concubinis ejus. Vel latera vocat quae pertinebant ad regem, et super hoc vellent eum accusare quod rebus vel possessionibus regis detraheret. Dicitur divina propitiatio, unde in Psalmo: Cadent a latere tuo. Dicitur etiam angulus, unde legitur quod liber Deuteronomii positus fuit in latere arcae, id est in angulo.
 
 
-[0833B] {#pl.210.0833b}
+[833B] {#pl.210.833b}
 Laudare, proprie; unde Apostolus: Laudabo vos, in hoc non laudo. Notat Deum glorificare, unde David: Laudate, pueri, Dominum. Notat materiam laudis divinae praebere, sed quod inanimata dicuntur laudare Deum, quia ex eis elicitur laus divina; unde in Psalmo: Laudate eum, sol et luna. Notat bene operari quod cedit in laudem divinam, unde in Psalmo: Lauda, anima mea, Dominum, laudabo Deum in vita mea.
 
 
-[0833C] {#pl.210.0833c}
+[833C] {#pl.210.833c}
 Laus proprie commendatio alicujus. Dicitur Dei glorificatio, unde Psalmista: Laus mea Deus in saeculum saeculi. Dicitur etiam Deus, unde David: Quoniam fortitudo mea et laus mea Dominus. Dicitur bona operatio, unde in Psalmo: Laudem meam ne tacueris. Dicitur laus vana sive inanis.
 Lavacrum, proprie, baptismus; unde Sedulius: Lavacrum puri gurgitis. Dicitur martyrium, unde in Cant.: Dentes tui sicut grex tonsarum quae ascenderunt de lavacro.
 Lavare, proprie, abstinere a mortali peccato, unde: Beatus vir qui lavat manus suas. Notat baptismo purgari, unde: Lavamini, mundi estote. Notat venialibus carere, unde in Cant.: Lavi pedes meos, quomodo inquinabo illos? Notat poenitere, unde David: Lavabo per singulas noctes lectum meum. Notat martyrium subire, unde in Apoc.: Laverunt stolas suas in sanguine Agni.
 
 
-[0833D] {#pl.210.0833d}
+[833D] {#pl.210.833d}
 Leaena, proprie, Ecclesia, pro eo quod contra adversa audax est; unde de Judaea reprobatione ait Job: Non calcaverunt eam filii institorum, nec transivit per eam leaena. Institores sancti dicuntur praedicatores qui bonis operibus instant; filii eorum, id est imitatores, Synagogam non calcaverunt, quia ab ejus vocatione cessaverunt; nec leaena, id est sancta Ecclesia, per eam transiit, quia collatione gentium edita minime Judaeis praedicavit. Dicitur terrena gloria, unde Job: Rugitus leonis et vox leaenae et dentes catulorum leonum contriti sunt; ac si dicat: Ecclesia virtutem antiqui hostis et cupiditatem terrenae gloriae, quae figuratur per leaenam et per suasiones reproborum, omnium meritis vitae superando calcavit. Dicitur mens humana propter superbiam, unde Job: Quasi leaenam capies me.
 
 
-[0834A] {#pl.210.0834a}
+[834A] {#pl.210.834a}
 Lectus, proprie, conscientia; quia, sicut in lecto aeger laborat, sanus quiescit: ita in conscientia laborat peccator, justus quiescit; unde David: Lavabo per singulas noctes lectum meum, etc. Dicitur vir contemplativus in quo quiescit Christus per gratiam, unde in Cant.: Lectus noster floridus est. Dicitur humana Christi natura, secundum quam expositionem potest exponi praedicta auctoritas. Dicitur beatitudo aeterna, juxta quod quidam rhythmicus 19 : Jam in lecto cum dilecto Quiescamus et psallamus: . . . . . . . . . . . . . Adsunt enim nuptiae. Dicitur sensualitas, unde in Psalmo: Dominus opem ferat illi super lectum. Dicitur caro ut in eadem auctoritate.
 
 
-[0834B] {#pl.210.0834b}
+[834B] {#pl.210.834b}
 Lecythus proprie est vas in quo deponitur oleum vel defertur, unde in libro Reg.: Mulier Sareptana dixit ad Eliseum: Non habeo nisi parum olei in lecytho quo ungar, id est quo reficiar. Dicitur cor humanum charitate refertum, unde in prosa 20 : Sine lignis fidei Nec lecythus olei Valet, nec farinula. Per ligna fides passionis Christi, per oleum charitas, per farinulam spes figuratur.
 
 
-[0834C] {#pl.210.0834c}
+[834C] {#pl.210.834c}
 Legatus, proprie, praedicator; unde in Psalmo: Venient legati ex Aegypto, id est sancti ex gentilitate ad fidem conversi erunt legati, id est nuntii Christi.
 Legere, proprie, furari; unde Apostolus 21 sacrilegus dicitur quasi legens, id est furans sacra de sacro, etc. Signat colligere, unde solet dici: Virgo legit flores. Notat navigare, unde quidam versificator ait: Fur aurum, virgo flores, mare nauta, libros Clericus: aequivoce singula quisque legit.
 
 
-[0834D] {#pl.210.0834d}
+[834D] {#pl.210.834d}
 Legio proprie collectio hominum continens sex millia sexcengentos et sexaginta sex, unde in Evangelio Dominus ad Petrum: Non possum rogare Patrem meum, et exhibebit mihi plus quam duodecim legiones angelorum? Dicitur pluralitas indeterminata, unde in Evangelio: Dominus interrogavit daemonium quod est nomen tuum? Respondit: Legio; quasi dicat: Male quaeris, quia plures sumus, non unus tantum.
 Leo, proprie. Dicitur Christus; quia, sicut leo est rex animalium, sic Christus est rex universorum; et sicut leo suscitat fetum, ita Pater suscitavit Filium; unde in Apoc.: Vicit leo de tribu Juda. Dicitur etiam tribus Juda, quae ideo dicitur leo, quia quoddam privilegium obtinuit inter alias tribus; quia primo mare Rubrum intravit, quando ante alias tribus in terra promissionis contra hostem pugnavit; de ea Christus descendit, ex ea Deus reges elegit; unde in benedictionibus Jacob: Catulus leonis Judas; ad praedam, fili mi, ascendisti, requiescens accubuisti ut leo. Dicitur potens vel dives, unde in Eccli.: Venatio leonis onager in eremo, quia pascua divitum sunt pauperes. Dicitur diabolus, quia sicut leo circuit quaerens quem devoret, ita diabolus; unde in Psalmo: Super aspidem et basiliscum ambulabis, et conculcabis leonem et draconem. Dicitur Antichristus propter sui saevitiam et potestatem, unde David: Oculi ejus in pauperem respiciunt; insidiatur in abscondito quasi leo in spelunca sua. Recte Antichristus leo dicitur, quia eos qui aperte iniqui erunt per saecularem potentiam ad se trahit, viros sanctos per sanctitatis simulationem et miraculorum operationem decipit: illis suadebit elationem magnitudinis, istos decipiet ostentatione sanctitatis. Dicitur justus ex fide vivens in via, unde dicit Salomon: Justus quasi leo confidens, absque terrore erit justus; leoni recte comparatur, quia sicut leo praevalere omnibus se non ignorat, ita justus contra quoslibet insurgentes ad mentis suae confidentiam redit, et scit quia cunctos adversantes Dei virtute superat. Dicitur quilibet raptor, unde Isaias: Vitulus, leo et ovis morabuntur simul; vitulus est qui se immolat Deo, leo qui alios depraedatur, ovis simplex; et omnes hi ad fidem conversi in unitate Ecclesiae morantur. Dicitur Judaeus ad fidem Christi conversus, unde: Melior est canis vivus leone mortuo. Gentilis populus dicitur canis propter spurcitiam idololatriae, et ideo vivus conversus ad fidem; Judaeus autem leo dicitur propter sui dignitatem quam contulit ei de praeteritis nationibus; mortuus, a fide alienus, etc. Dicitur justus existens in patria, unde praedicta auctoritas potest sic exponi. Justus existens in patria recte dicetur leo propter dignitatem praemii; sed mortuus dicitur quantum ad rationem merendi, quia in patria non potest mereri. Justus vero exiens in via canis dicitur propter miseriam poenae et culpae, quia justus cadit septies in die; qui vivus dicitur propter vitam gratiae; et melior leone mortuo, id est justo glorificato, quia potest proficere in merito; justus vero non glorificatus vero respectu dicitur melior, quia est in certiori statu et digniori; unde in Evangelio: Inter natos mulierum non surrexit major Joanne Baptista; sed qui minor est in regno coelorum, major est illo.
 
 
-[0835D] {#pl.210.0835d}
+[835D] {#pl.210.835d}
 Lepra, proprie; unde in lege de lepra praeceptum habetur. Dicitur Simoniaca haeresis, unde in lib. Reg.: Dixit Eliseus ad Giezi: Lepra Naaman erit super te et posteritatem tuam; simonia significata per lepram Naaman, manebit super te et tui imitatores. Dicitur macula in panno vel in pariete, unde praeceptum habetur in Levit. de lepra domus et vestis, etc.
 
 
-[0836A] {#pl.210.0836a}
+[836A] {#pl.210.836a}
 Levare, proprie, mentem erigere; unde Psalmista: Levavi oculos meos in montes. Notat complanare vel coaequare, unde Statius:
 Pars teretes levare manu, ac disponere mensas.
 Levis, proprie, delectabilis; unde in Evangelio: Et onus meum leve. Dicitur immunis a peccato, unde Isaias: Ascendam super nubem levem, id est assumam carnem a peccato immunem, et secundum hoc illud nomen leve contrarium est huic nomini grave in significatione, secundum quod aliquid dicitur grave a gravedine peccati, juxta illud Psalmistae: Filii hominum, usquequo gravi corde? Dicitur immunis a gravitate virtutum; dicitur enim aliquid grave virtutum pondere, juxta illud Psalmistae: In populo gravi laudabo te; et secundum hoc aliquis dicitur levis, qui levi flatu pravae doctrinae vel superbiae a statu rectae mentis movetur; et secundum hoc pulvi comparatur, unde aliquis dicitur levis esse animi, id est mobilis. Dicitur planus, unde in Gen.: Dominus ad Noe: Fac tibi arcam de lignis levigatis.
 
 
-[0836B] {#pl.210.0836b}
+[836B] {#pl.210.836b}
 Lex proprie jus scriptum, assistens honestum, prohibens contrarium, ut dicit Tullius. Dicuntur caerimonialia legis, unde Apostolus: Lex neminem duxit ad perfectum. Dicuntur moralia legis, unde Apostolus: Lex quidem sancta est et justa et bona. Significat Pentateuchum, unde in Evangelio: Sicut scriptum est in lege et prophetis et psalmis de me. Dicitur Psalterium, unde in Evangelio: Nonne in lege scriptum est? in Psalmo, Ego dixi: Dii estis et filii Excelsi omnes. Dicitur sacra Scriptura, unde lex dividitur in veterem legem et novam. Dicuntur decem praecepta Decalogi, unde: Lex scripta fuit in duabus tabulis. Dicitur unum solum praeceptum, unde: De lege leprae et zelotypiae. Dicitur fomes peccati, tyrannus saeviens in membris nostris. Dicitur ipsa ratio quae scripta est in cordibus nostris, unde Apostolus: Video aliam legem in membris meis, repugnantem legi mentis meae, id est rationi. Dicitur sanctificatio, unde in Psalmo: Sed in lege Domini voluntas ejus. Dicitur justus, unde Apostolus: Justi autem sibi sunt lex; sicut enim lex aliquem regit, ita justus se ipsum.
 
 
-[0836D] {#pl.210.0836d}
+[836D] {#pl.210.836d}
 Libanus proprie mons quidam. Dicitur templum Salomonis de lignis Libani factum, unde Isaias: Aperi portas tuas, Libane. Dicitur candor saeculi, id est dignitas saeculi; unde in Psalmo: Vox Domini confringentis cedros, et confringet Dominus cedros Libani, id est per poenitentiam conteret cedros Libani, id est elatos nitore terrenae nobilitatis; et alibi: Vidi impium super exaltatum et elevatum sicut cedros Libani. Dicitur candor immortalitatis, unde David: Justus ut palma florebit: sicut cedrus Libani multiplicabitur. Cedrus altior est caeteris arboribus, praesertim in Libano qui interpretatur candidatio, ita justus in praesenti est altus virtutibus et in futuro erit stola immortalitatis candidus. Dicitur etiam candor virtutum, unde Isaias: Data est ei gloria Libani, decor Carmeli et Saron; quia Ecclesiae datus est candor virtutum. Dicitur sanctus virtutibus candidatus, unde in Cant.: Veni de Libano, veni; loquitur Christus ad Ecclesiam, monens eam ut cum sanctis veniat ad sui contemplationem et fruitionem. Dicitur etiam thus, sumitur enim hoc nomen Libanus in designatione thuris, unde in Epithalamo Christi et Ecclesiae dicitur: Ibo ad montem myrrhae et ad collem Libani; alia translatio habet thuris.
 
 
-[0837A] {#pl.210.0837a}
+[837A] {#pl.210.837a}
 Liber, proprie, liberatus a peccato; unde Paulus: Jam non est servus, sed liber, et sic est adjectivum. Quandoque est substantivum et dicitur similitudo libri, unde legitur quod Dominus ostendit Ezechieli librum grandem in quo erant scripta carmina, lamentationes et vae, et similitudo libri. Dicitur memoria, unde in Apoc.: Scribe hoc in libro, id est commenda hoc memoriae. Dicitur divina praedestinatio, unde Moyses: Aut dele me de libro vitae, aut dimitte eis hanc noxam. Dicitur Christus, unde Joannes in Apoc. vidit librum signatum septem sigillis, quae nemo potuit solvere nisi Leo de tribu Juda; liber iste Christus in quo fuerunt septem beneficia, quae in alio esse non potuerunt. Primum fuit Christi incarnatio, secundum baptismus, tertium passio Christi, quartum inferni spoliatio, quintum resurrectio, sextum Spiritus sancti missio, septimum adventus ad judicium; et alibi in Psalmo: Et in libro tuo omnes scribentur. Dicitur conscientia, unde Dan.: Sedit plenus dierum et libri aperti sunt coram eo, quia in judicio singulorum conscientia patebit.
 
 
-[0837C] {#pl.210.0837c}
+[837C] {#pl.210.837c}
 Licere, proprie; unde Paulus: Omnia mihi licent, sed non omnia expediunt. Notat debere, unde in Evangelio: Licet censum dare Caesari an non? id est debemus dare, etc.
 Ligare, proprie, notat sententiae ecclesiasticae subjicere. Notat ligatum ostendere. Notat satisfactionem injungere, unde in Evangelio de triplici significato: Quodcunque ligaveris super terram, etc. Notat vivere, unde Boetius: Qui numeris elementa ligas, etc. Notat omni potestate privare, unde in Evangelio: Ligatis manibus et pedibus.
 
 
-[0837D] {#pl.210.0837d}
+[837D] {#pl.210.837d}
 Ligatus, proprie, dicitur etiam aliquis uxori astrictus; unde Apostolus: Ligatus es uxori, noli quaerere solutionem. Dicitur aliquis sententiae Ecclesiae subjectus, unde in Evangelio: Quodcunque ligaveris, etc. Dicitur aliquis usu libertatis arbitrii privatus, unde in Evangelio: Ligatis manibus et pedibus. Illi enim qui erunt in inferno manus habebunt ligatas et pedes, quia nec bonum nec malum facere poterunt, nec pravos effectus producere ad effectum.
 Lignum, proprie. Dicitur Christus, unde Psalmista: Et erit tanquam lignum. Eleganter Christus dicitur lignum, quia lignum in terra plantatur, pluvia irrigatur, viret, frondet, floret, fructum fert. Sic Christus in terra aliena plantatus, quando in Virgine Maria est incarnatus; pluvia coelestis gratiae irrigatus, viruit per virtutem, fronduit per sanctam praedicationem, floruit per odoriferam conversationem, fructum fecit per humani generis redemptionem. Dicitur crux Domini, unde in lege dicitur: Maledictus omnis qui pendet in ligno, et Mittamus lignum in panem ejus; lignum in panem mittere est Dominico corpori crucem adhibere. Dicitur Sapientia, unde in lib. Salomonis: Sapientia est lignum vitae amplexantibus eam. Dicitur justus, unde in Cant.: Ferculum fecit sibi Salomon de lignis Libani, id est Ecclesiam construxit Christus ex sanctis; et alibi, hoc est in Evangelio: Si in viridi ligno haec faciunt, in arido quid fiet? Dicitur veniale peccatum quod est gravius, unde Apostolus: Alii superaedificant lignum, fenum et stipulam; per lignum grave veniale, per fenum minus, per stipulam minimum designatur.
 
 
-[0838B] {#pl.210.0838b}
+[838B] {#pl.210.838b}
 Lilium, proprie, imago lilii, unde in Exodo legitur quod in candelabro erant sphaerulae et lilia, id est imagines liliorum. Dicitur virtus, unde in Cant.: Ubera tua sicut hinnuli capreae quae pascuntur in liliis, id est in virtutibus vel in operibus bonis. Dicitur Christus, unde in Cant.: Ego sum flos campi et lilium convallium. Dicitur Ecclesia, unde in Cant.: Sicut lilium inter spinas. Dicitur humilis, quia lilium in vallibus crescit; per lilium significantur humiles: Dilectus meus loquitur mihi qui pascitur inter lilia. Dicitur Israeliticus populus, unde Isaias: Et Israel florebit tanquam lilium.
 Limus, proprie, unde in Gen.: Et formavit Deus hominem de limo terrae. Dicitur etiam Judaica iniquitas, unde: Infixus sum in limo profundi et non est substantia.
 
 
-[0838C] {#pl.210.0838c}
+[838C] {#pl.210.838c}
 Lingua, proprie, falsa doctrina; unde Dominus ad Job de diabolo ait: Et fune ligabis linguam ejus; Christo enim veniente in carnem, firmitate fidei Christianae falsitas diabolicae doctrinae constricta est. Dicitur linguae similitudo, unde in Act. apostolorum legitur quod Spiritus sanctus apparuit in linguis igneis, quia quidam radioli splendoris apparuerunt super capita apostolorum in similitudine linguarum. Dicitur verbum, unde Psalmista: Disperdat Dominus universa labia dolosa, et linguam magniloquam. Dicitur idioma, unde in Evangelio et in Act.: Loquebantur variis linguis. Dicitur poena inflicta pro peccato linguae, unde legitur quod anima divitis loquebatur Lazaro: Intinge extremum digiti tui in aqua ut refrigeret linguam meam, id est poenam inflictam mihi pro peccato linguae.
 
 
-[0838D] {#pl.210.0838d}
+[838D] {#pl.210.838d}
 Linteum proprie dicitur imago lintei, unde legitur in Actibus apostolorum quod Petrus vidit linteum continens in se omnia genera animantium.
 Linum, proprie. Dicuntur gentiles naturalem legem habentes, unde Isaias: Linum fumigans non exstinguet, id est gentes suscitabit ad scintillam fidei. Dicuntur fideles qui multo labore consequuntur candorem virtutum, unde de Ecclesia dicitur in lib. Salomonis: Quaesivit lanam et linum; per linum intelliguntur illi qui sunt poenitentes, qui per multam contritionem poenitentiae assumunt candorem justitiae; per lanam fortiores in Ecclesia.
 
 
-[0839A] {#pl.210.0839a}
+[839A] {#pl.210.839a}
 Liquari [notat] resolvi, unde poeta: Ut cera liquatur. Notat infundi, et secundum hoc in vi passivi, unde poeta: Elementa liquavit, id est infundit. Notat similiter profluere, decurrere.
 Liquere notat manare. Notat resolvi, unde cera dicitur liquere. Significat innotescere, secundum quod dicitur: Istud liquet, id est manifestum est.
 Littera proprie charta vel epistola, unde legitur in lib. Reg. quod Urias tulit secum litteras mortis suae. Dicitur historia, secundum quod soliti sumus dicere: Istud exponitur ad litteram, id est historice. Dicitur litteralis intelligentia, unde Apostolus: Littera occidit, spiritus autem vivificat.
 
 
-[0839B] {#pl.210.0839b}
+[839B] {#pl.210.839b}
 Livere, proprie, invidere, unde et livor 22 . Dicitur etiam proprie inspirare, unde David: Audiam quid loquatur in me Dominus Deus, id est intelligentia quid mihi inspiret. Notat generare, unde David: Semel locutus est Deus, id est aeternaliter genuit Filium. Notat exercere, unde Isaias: Qui loquitur justitiam et propugnator est ad salvandum. Notat manifestare, unde David: Tunc loquetur ad eos in ira sua, id est tunc manifestabit eis iram suam. Notat cogitare, unde in Psalmo: Qui loquitur veritatem in corde suo.
 Livor, proprie, invidia; unde Lucanus: Livor edax tibi cuncta negat. Dicitur lividus color qui nascitur in cute ex verbere, unde in Gen. ait Lamech: Occidi virum in vulnus meum, et adolescentem in livorem; inducunt Judaei quod Lamech, cum caecus esset, intendebat venationi cum duceretur ab adolescente; adolescens Cain latentem infra tecto [videns], credidit esse feram; ad cujus insinuationem Lamech mittens sagittam interfecit Cain, quod agnoscens, ira motus, instanter percussit juvenem quod eum interfecit. Et hoc est quod dicit: Occidi virum. Dicitur passio Christi, unde Isaias: Cujus livore sanati sumus.
 
 
-[0839C] {#pl.210.0839c}
+[839C] {#pl.210.839c}
 Locus, proprie, mundus, qui dicitur locus malorum, quia in eo delectantur mali, unde de impio dicitur in Psalmo: Et non est inventus locus ejus; quia, sicut impii in futuro damnabuntur, ita et mundus dissolvetur. Dicitur sanctus, unde David: Deus in loco sancto suo, quia anima justi per gratiam dicitur locus Dei. Dicitur sacra Scriptura, unde in loco pascuae; eleganter dicitur locus pascuae, quia nos spiritualiter pascit. Dicitur Ecclesia, unde David: In loco ubi steterunt pedes ejus; hic locus dicitur Ecclesia, in quo pedes ejus, id est Christi, stant. Pes est inferior pars animalis, et per pedes Christi intelliguntur sancti qui in bono perseverantes usque ad finem sunt in Ecclesia Dei. Dicitur Christus, unde in praedicta auctoritate, per locum potest intelligi Christus, in quo per fidem et charitatem sunt pedes ejus, id est Ecclesiae. Pedes Ecclesiae dicuntur praedicatores, per quos et fides Ecclesiae dilatatur et ipsa diffunditur. Dicitur Ecclesia triumphans vel vita aeterna, unde David: Domine, dilexi decorem domus tuae et locum habitationis tuae. Dicitur occasio, unde Paulus: Nolite locum dare diabolo, id est occasionem possidendi vos. Dicitur peccator, unde praedicta auctoritas sic potest exponi: Nolite locum dare diabolo, id est nolite vos facere locum diaboli. Dicitur idololatria, unde in Deut.: Inveni eum in loco horroris et vastae solitudinis. Dicitur etiam vagina, unde Dominus ad Petrum ait: Converte gladium in locum suum.
 
 
-[0840A] {#pl.210.0840a}
+[840A] {#pl.210.840a}
 Locusta, proprie. Dicitur vana gloria vel superbia, unde propheta: Residuum bruchi comedit locusta; per bruchum significatur luxuria; quia, sicut bruchus, qui est fetus locustae, terrae insidens totam herbam corrodit, sic luxuria totum hominem corrumpit; per locustam, quae habet deciduum volatum, figuratur superbia vel vana gloria, quae cito decidit. Dicitur haereticus, unde in Apoc.: Obscuratus est sol et aer de fumo putei, et exierunt locustae de fumo putei et ceciderunt in terram. Sensus est: Per praedicationem haereticorum obtenebrabitur fides Christi, qui per solem significatur; per puteum intelligitur diabolus de cujus fumo, id est de cujus prava suggestione nascentur haeretici, qui in varias haereses propter appetitum temporalium et inanis gloriae decidunt.
 
 
-[0840B] {#pl.210.0840b}
+[840B] {#pl.210.840b}
 Loquela proprie idioma, unde David: Non sunt loquelae neque sermones. Dicitur etiam modus loquendi, unde in Evangelio: Nam et loquela tua manifestum te facit, id est modus loquendi.
 
 
-[0840C] {#pl.210.0840c}
+[840C] {#pl.210.840c}
 Lorica proprie dicitur munitio, unde in Apoc.: Et vidi equos in visione, et qui sedebant super eos habebant loricas igneas; daemones enim per tribulationes quas intulerunt sanctis, per idololatras munierunt se contra fideles. Dicitur justitia, unde Petrus: State ergo succincti lumbos et induti lorica justitiae.
 Lotus, proprie, sacramento baptismi ablutus; unde in Evangelio: Qui lotus est, non indiget. Dicitur humilis vel pro coelestibus compunctus, unde: Si lotus fuero aquis nivis. Hoc superius in Aqua expositum est.
 Lucere, proprie, offerre vel praesentare; unde in Evangelio: Et lux in tenebris lucet, et tenebrae eam non comprehenderunt; sensus est: Divina sapientia se offert omnibus, tam bonis quam malis, sed tenebrae, id est mali, interiori luce privati, lucem divinam non comprehendunt; sicut sol radios suos offert tam videnti quam caeco: videns comprehendit radios, sed caecus non.
 
 
-[0840D] {#pl.210.0840d}
+[840D] {#pl.210.840d}
 Lucerna, proprie. Dicitur anima vel vita; unde in lib. Sapientiae: Lux sanctorum laetificat; lucerna autem impiorum exstinguetur. Dicitur Joannes Baptista, unde in Psalmo: Paravi lucernam Christo meo. Dicuntur primitivi fideles de Judaeis, unde David: Quoniam illuminas lucernam, Domine Deus meus, illumina tenebras meas; orat Ecclesia ut sicut primitivi de Judaeis, ut apostoli et alii, conversi sunt ad fidem et fuerunt lumen Ecclesiae, ita tenebrae suae, id est Judaei qui modo obtenebrati sunt per infidelitatem, in reliquiis illuminentur ad fidem; et ita erit quod reliquiae Israel salvi fiant. Dicitur gaudium carnale, unde Job: Et lucerna quae super eum est, exstinguetur. Lucerna in testa est gaudium in carne; lucerna ergo quae super impium est, exstinguetur, quia in die judicii in malis gaudium carnale destruetur, cum malorum retributio eos sequetur. Dicitur Christus incarnatus, quia sicut lucerna est lux in testa, sic lux Divinitatis latuit in testa humanitatis; unde in Evangelio Lucae: Quae mulier habens drachmas, etc., accendit lucernam; mulier ista est Dei sapientia quae decem drachmas habuit, id est novem ordines angelorum et hominem ab ipsa creatum; sed unam drachmam amisit, quando homo peccavit; ipsa consequenter lucernam accendit, quando divinam naturam humanae univit, ut decimam drachmam recuperaret, id est humanam naturam redimeret. Dicitur praedicatio, unde in Evangelio: Nemo accendit lucernam et ponit eam sub modio, sed super candelabrum. Sensus est: Nemo debet cessare a praedicatione timore mortis, ut parcat carni propriae. Dicitur intentio, unde in Evangelio: Lucerna corporis tui est oculus tuus, id est si bona est intentio, bonum est opus, etc. Dicitur charitas in opere, unde in Evangelio: Sint lumbi vestri praecincti et lucernae ardentes; sensus est: Non sufficit castitas in corpore nisi charitas sit in opere. Dicitur verbum Dei, unde David: Lucerna pedibus meis verbum tuum. Quod eleganter significatur per lucernam; quia, sicut lucerna est lux in testa, ita verbum Dei continetur in corde hominis lubrico et fragili; unde Paulus: Habemus thesaurum istum in vasis fictilibus.
 
 
-[0841C] {#pl.210.0841c}
+[841C] {#pl.210.841c}
 Lucifer, proprie; unde: Cujus flammam Lucifer matutinus inveniat. Dicitur tempus, unde in Psalmo: Ante Luciferum genui te, id est ante tempus; quasi diceret aeternaliter. Dicitur Christus, unde Petrus: Donec oriatur Lucifer in cordibus vestris. Dicitur justus, unde Job: Cum te consumptum inveneris, orieris ut Lucifer. Dicitur etiam diabolus, unde propheta: Unde cecidisti, Lucifer?
 Lucta, proprie, controversia inter carnem et spiritum; unde Apostolus: Non est vobis colluctatio adversus carnem et sanguinem; et alibi: Ubi major lucta, major corona.
 
 
-[0841D] {#pl.210.0841d}
+[841D] {#pl.210.841d}
 Ludere, proprie, deludere; unde legitur in Gen. quod Sara vidit Ismaelem ludentem cum Isaac, id est eum deludentem et cogentem ut adoraret luteas imagines. Notat idololatrare, unde in Exodo: Sedit populus manducare et bibere, et surrexerunt ludere, id est vitulum adorare. Notat auguriari, unde Isaias: Vae qui in avibus coeli ludunt, id est garritu vel volatu avium auguriantur. Notat delectari, unde in Proverbiis: Ludens coram eo, id est congaudens.
 Lumen, proprie. Dicitur Christi praedicatio, et Patris et Spiritus sancti cognitio; unde: Quoniam apud te est fons vitae et in lumine tuo videbimus lumen. Sermo dirigitur ad Christum; et est sensus: Apud te est fons vitae, id est initium omnis boni; et in lumine tuo, id est per tui praedicationem, videbimus lumen, id est habebimus Patris et Spiritus sancti cognitionem. Dicitur fiducia veritatis, unde in Evangelio: Quod dico vobis in tenebris, dicite in lumine, id est, vos qui estis in timore, praedicate in lumine, id est cum fiducia; fiducia enim aufert timorem. Dicitur manifestatio, unde sic potest exponi praedicta auctoritas: Ea quae in abscondito dixi, in manifesto praedicate. Dicitur Christus, unde Joannes: Non erat ille lux, sed ut testimonium perhiberet de lumine. Dicitur sanctus, qui a Christo illuminatur, unde Jacobus: Omne datum optimum descendens a Patre luminum. Dicitur intelligentia, unde in Joanne: Modicum adhuc lumen in vobis est, id est modica intelligentia. Dicitur vita aeterna, unde in Joanne: Qui sequitur me, etc., sed habebit lumen vitae. Dicitur gratia, unde David: Signatum est super nos lumen vultus tui, id est ratio nostra, per quam sumus tibi similes, velut lumen est signata super nos, id est superiori parti animae impressa, id est rationi. Dicitur ratio humana, unde sic potest exponi praemissa auctoritas: Lumen vultus tui, id est ratio nostra per gratiam tuam illuminata, est signata super nos, id est superiori parti animae impressa. Dicitur crux Christi, unde in Psalmo: Signatum est super nos lumen, id est crux per quam nobis tuam expressisti voluntatem est signata super nos in fronte per impressionem, in mente per fidem.
 
 
-[0842C] {#pl.210.0842c}
+[842C] {#pl.210.842c}
 Luna proprie, unde David: Fecit lunam in tempora. Dicitur mutabilitas temporalitatis, unde in Apoc.: Mulier amicta sole, et luna sub pedibus ejus; in sole illustratio veritatis; in luna, quae menstruis deficit, mutabilitas temporalis accipitur. Sancta autem Ecclesia, quae superni luminis splendore protegitur, quasi sole vestitur; quia vero cuncta temporalia despicit, quasi lunam sub pedibus premit. Dicitur etiam stultus, ut Salomon: Sapiens ut sol permanet, stultus ut luna mutatur. Dicitur etiam Ecclesia, unde, secundum aliam expositionem, potest exponi praedicta auctoritas de Ecclesia, scilicet: Fecit lunam in tempora, quae aedificata est tempore per Christi passionem; et alibi: Quoniam videbo coelos tuos, etc., lunam et stellas. Eleganter autem per lunam figuratur Ecclesia; quia, sicut luna mendicat lumen a sole, ita Ecclesia lumen justitiae a vero sole, scilicet Christo. Dicitur virgo Maria, unde in Cant.: Pulchra ut luna. Dicitur fama boni operis, unde Job: Si vidi solem cum fulgeret et lunam incedentem clare; per solem fulgentem fulgor boni operis, per lunam vero opinio bonae operationis intelligitur. Dicuntur minores in Ecclesia, unde Habac.: Sol et luna steterunt in habitaculo suo, quia et sol, id est majores in Ecclesia; et luna, id est minores, tenent ordinem suum. Dicitur defectus mortalium; quia luna patitur detrimentum et incrementum, per eam significatur defectus mortalium; unde in Psalmo: Et permanebit cum sole, id est quandiu tempora volvuntur, quae per solem ideo accipiuntur, quia juxta cursum solis mutantur et distinguuntur tempora; et ante lunam, id est ante omnia tempora, quia omnia temporalia sua immortalitate praecedit. Dicitur mortalitas carnis, unde David: Orietur in diebus ejus justitia et abundantia pacis donec auferatur luna, id est pax erit, donec, morte destructa, jam non sit carnis mortalitas quae per lunam significatur. Dicitur humana Christi natura, unde in Psalmo: Per diem sol non uret te, neque luna per noctem; et est sensus: Si protexerit te Christus, sol non uret te per diem, id est non errabis in divinitate sive in sapientia Dei; neque luna uret te per noctem, id est non scandalizaberis in carne, id est non errabis in cognitione divinitatis, nec in cognitione humanitatis. Dicitur depressio quae aliquando ex adversis provenit; et est sensus: Sol non uret te per diem, id est non ureris elatione prosperitatis; neque luna per noctem, id est nec depressione adversitatis succumbes.
 
 
-[0843B] {#pl.210.0843b}
+[843B] {#pl.210.843b}
 Lupus, proprie. Dicitur diabolus; unde in Evangelio: Lupus rapit et dispersit oves, lupus venit et mercenarius fugit; quia, cum diabolus surgit, falsus pastor curam sollicitudinis non habet; et in Vita beati Martini legitur: Cur nos, Pater, deseris, aut cur nos desolatos relinquis? invadent enim gregem tuum lupi rapaces. Dicitur raptor, unde propheta: Habitabit lupus cum agno. Quid enim per lupum, nisi rapinis inhiantem, et quid per agnum, nisi mitem intelligere debemus; lupus autem cum agno habitat, quia per sanctae charitatis fidem in sancta Ecclesia hi qui in saeculo raptores fuerunt, cum mansuetis ac mitibus conquiescunt. Dicitur tyrannus persequens Ecclesiam Dei, unde in Evangelio: Mercenarius et qui non est pastor, videns lupum venientem, fugit. Dicitur persequens Christianum, unde in Evangelio: Ecce ego mitto vos, sicut oves in medio luporum. Dicitur hypocrita qui alios decipit falsa religione, unde in Evangelio: Attendite a falsis prophetis, etc., lupi rapaces. Dicitur Paulus apostolus, unde in benedictionibus Jacob: Benjamin lupus rapax, mane comedens praedam, vespere dividens spolia; Paulus enim, qui fuit de tribu Benjamin, in mane, id est in juventute, persecutus est Ecclesiam Dei, eam depraedando, sanctos in carcere cruciando; sed vespere, id est in senectute, ad fidem conversus spolia divisit, id est quos diabolus possidebat sua praedicatione ei abstulit.
 
 
-[0843D] {#pl.210.0843d}
+[843D] {#pl.210.843d}
 Lustrum, proprie spatium quinque annorum; unde in hymno: Lustra sex qui jam. Dicitur saltus nemorum, unde in auctoribus frequenter legitur de lustris ferarum, unde lustrabat lustra ferarum. Dicitur expiatio, unde Ovidius de gentibus quae faciebant lustra . . . .
 Luter proprie lavatorium, unde legitur in lib. Reg. quod Salomon fecit decem luteres. Dicitur animal quod habitat in aquis et utitur piscibus; unde ait Augustinus quod luter non fuit in arca Noe. Secundum quod significat lavatorium dicitur hic luter, hujus luteris; secundum vero quod significat animal, dicitur hic luter, hujus lutri.
 
 
-[0844A] {#pl.210.0844a}
+[844A] {#pl.210.844a}
 Lutum, proprie. Dicitur homo, quia de luto formatus aut plasmatus; unde Job: Memento, quaeso, Domine, quod sicut lutum feceris me. Dicitur luxuria, quia sicut lutum tenax, fetens, corrumpens: sic luxuria tenax est, quia, quem semel capit, vix deserit. Fetens est, quia fetet apud Deum, fetet apud angelum, fetet per infamiam apud proximum; corrumpens est, quia corrumpit corpus et animam; unde in Psalmo: Ut lutum platearum delebo eos. Dicitur profunditas peccati, unde David: Eduxisti me de lacu miseriae et de luto faecis. Dicitur appetitus terrenorum, unde Petrus: Tanquam sus in volutabro luti. Dicitur Judaea, unde in Job: Restituetur lutum signaculum, et stabit sicut vestimentum. Dominus plebem Israeliticam ut lutum reperit, quando eam idololatriae deditam invenit, quam cum tot miraculis ad terram promissionis duxit, quasi mysterii signaculum fecit. Dicitur terrenarum rerum multiplicitas, unde propheta: Vae ei qui multiplicat non sua, aggravat contra se densum lutum! Denso enim luto se aggravat, qui per avaritiam terrena multiplicat. Dicitur mens Spiritu sancto illustrata, unde: Memento, Domine, quod sicut lutum feceris me. Sicut lutum quippe homo noster interior existit, quia Spiritus sancti gratia terrenae menti infunditur, ut ad intellectum sui Conditoris erigatur. Dicitur doctrina sordidum sapiens, unde Propheta: Viam fecisti in mari equis tuis, in luto aquarum multarum, quasi dicat: Aperuisti iter praedicatoribus inter doctrinam sordidum sapientem. Dicitur etiam desiderii carnalis illecebra, unde David: Eripe me de luto. Luto inhaerere est sordidis desideriis inquinari.
 
 
-[0844C] {#pl.210.0844c}
+[844C] {#pl.210.844c}
 Lux, proprie, Christus; unde: Ego sum lux mundi. Dicuntur gentiles ad fidem conversi, unde Apostolus: Eratis aliquando tenebrae, nunc autem lux in Domino. Dicuntur praedicatores sancti, ut apostoli, unde in Evangelio: Vos estis lux hujus mundi. Dicitur nubes lucida, unde in Gen.: Fiat lux et facta est lux, id est nubes lucida quae vicem solis obtinuit. Dicitur divina natura, unde in Apoc. de Deo dicitur: Qui habitat lucem inaccessibilem. Dicitur vita aeterna, unde: Lux aeterna luceat eis. Dicitur angelus bonus, unde in Gen.: Divisit lucem a tenebris, id est bonos angelos a malis. Dicitur tempus operandi, unde in Evangelio: Ambulate, dum lucem habetis, ne tenebrae vos apprehendant. Dicitur fides, gratia; unde Isaias: Habitantibus in regione umbrae mortis, lux orta est eis. Dicitur scientia vel felicitas, unde Salomon: Lux justi semper erit, lux impiorum exstinguetur, id est scientia vel felicitas. Dicitur manifestatio, unde in Joanne: Qui me odit, Agni odit lucem. Dicitur claritas aeris, unde in catal.: Benedicite, lux et tenebrae, Domino. Dicitur gloria vel prosperitas praesentis vitae, unde: Nonne lux impii exstinguetur? quia fugitivae vitae prosperitas cum ipsa vita citius terminatur. Dicitur cognitio legis in Evangelio, nam auferetur ab impiis lux sua; quia Judaei credere veritati renuerunt, cognitionem legis amiserunt. Dicitur gaudium, unde Job: Lux obtenebrescet in tabernaculo ejus; quia in prava conscientia quam male inhabitat, gaudium quod habet de terrenis deficit. Dicitur justitia, unde: Indica mihi, si nosti omnia, in qua via lux habitet, id est in quibus habitet.
 
 ### M
 
 
-[0846A] {#pl.210.0846a}
+[846A] {#pl.210.846a}
 M
 
 
-[0845] {#pl.210.0845}
+[845] {#pl.210.845}
 Maceria, proprie; unde David: Non est ruina maceriae. Dicitur spirituale corpus Christi, id est Ecclesia; quia, sicut constat ex lapidibus diversis, ita Ecclesia ex sanctis; unde dicitur: In foraminibus petrae, in caverna maceriae. Petra Christus, foramina vulnera Christo impressa per clavos, caverna majus vulnus quo perforatum est latus: caverna ergo dicitur maceriae, id est Ecclesiae, quia et ejus fuit per compassionem, et in ejus cessit utilitatem. Dicitur secundina, id est pellicula illa in qua clauditur puer in utero matris, quae secundina dicitur, quia secundo post puerum nascitur; quae maceria dicitur, quia quodam modo puer ea munitur, ne aliquid ei noceat; unde obstetrix dixit ad Phares, quia primus natus est de Thamar: Nunquid propter te divisa est maceria? id est divisa secundina, ut prius nascereris quam Emron, qui primo manum suam emiserat, cujus brachio obstetrix alligaverat filum ad servandum quod primo nasciturus erat. Dicitur Christus qui constat ex diversis membris, sicut maceria ex diversis lapidibus; unde in Psalmo: Quousque irruitis in hominem? interficitis universi vos, subaudi incumbentes, tanquam parieti inclinato et maceriae depulsae? volentes Christum delere, ac si sit paries inclinatus et maceria depulsa, quasi possitis nomen ejus delere de terra, qui ait: Deus susceptor meus, non movebor amplius. Dicitur difficultas perfectionis, unde Dominus per prophetam Osee ait: Ecce ego sepiam viam tuam spinis, et sepiam eam maceria. Spinis electorum viae sepiuntur, dum idolorum punctiones inveniunt, et quasi interposita maceria viis eorum obviatur, quorum nimirum perfectionis difficultas impugnat. Dicitur munitio disciplinae, unde in Psalmo: Utquid destruxisti maceriam ejus? Et Salomon: Per agrum hominis pigri transivi et per vineam stulti viri; et ecce totum urticae operuerunt, et maceria lapidum destructa erat. Per agrum hominis pigri et per vineam viri stulti transire, est cujuslibet vitam negligentis inspicere, quam urticae vel spinae replent, quia in corde negligentis prurientia terrena desideria et compunctiones pullulant vitiorum; maceria autem lapidum destructa erat, id est disciplina Patrum ab ejus corde dissoluta. Dicitur obstaculum quod fuit inter Judaeos et gentiles ante Christi adventum; quia, nec gentiles ad Judaeos poterant accedere propter idololatriam, nec Judaei ad gentiles propter legem Mosaicam; unde legitur quod maceria quae erat inter Judeos et gentiles per Christi adventum lata est.
 
 
-[0845D] {#pl.210.0845d}
+[845D] {#pl.210.845d}
 Mactare, proprie. Notat peccata in homine destruere, unde Petro dictum est: Macta et manduca; ac si diceret: In hominibus vitia destrue, et sic incorpora Ecclesiae.
 
 
-[0846A] {#pl.210.0846a}
+[846A] {#pl.210.846a.2}
 Macula proprie laesura corporis, unde legitur in Levit. quod agnus offerebatur sine macula, non dico velleris, sed corporis, id est qui non habebat laesuram in corpore, id est nec luscus, nec caecus, nec claudus vel pede fractus. Dicitur criminalis culpa, unde in lib. Sapientiae: Beatus vir qui inventus est sine macula. Dicitur culpa, unde Christus dicitur esse sine macula, id est immunis a culpa.
 
 
-[0846B] {#pl.210.0846b}
+[846B] {#pl.210.846b}
 Magnificare significat magnum praedicare, unde David: Magnificate Dominum mecum. Notat magnum facere, unde Sap.: Magnificavit eum in laude sua.
 Magnificentia, proprie, potestas; unde David: Magnificentiam tuam narrabunt. Dicitur gloria vel fama, unde in Psalmo: Quoniam elevata est magnificentia tua super coelos. Dicitur Filius Dei, de quo etiam solet exponi praemissa auctoritas, quia Dei Patris magnificentia, id est Filius Patris magnificans elevatus est super coelos.
 
 
-[0846C] {#pl.210.0846c}
+[846C] {#pl.210.846c}
 Magnitudo, proprie, divina majestas; unde: Et magnitudinis ejus non est finis. Dicitur multitudo divinae misericordiae, unde in Psalmo: Et magnitudinem tuam narrabunt. Dicitur dignitas ejus cui paret multitudo, unde Statius: Magna cum majestate.
 Magnus, proprie immensus, unde David: Magnus Dominus et laudabilis nimis. Dicitur insuperabilis, ibidem: Et magna virtus ejus. Dicitur firmus vel fervens, unde in Evangelio: Mulier, magna est fides tua. Dicitur mirabilis, unde David: Magna opera Domini. Dicitur gravis, unde in Apoc.: Hi sunt qui venerunt de tribulatione magna. Dicitur abundans, unde in Evangelio: Homo quidam fecit coenam magnam; et alibi: Miserere mei, Deus, secundum magnam misericordiam tuam. Dicitur multus, unde in Apoc.: Vidi turbam magnam, id est multam. Dicitur mentis devotio, magnam rem significans vel ex magna re procedens, unde legitur in Dan. Susannam clamasse voce magna, non quantum ad vocis sonoritatem, sed quantum ad mentis devotionem. Dicitur incensus, unde in Evangelio: Gavisi sunt gaudio magno valde, id est incenso. Dicitur profundus, unde David: Hoc mare magnum. Dicitur occultus vel utilis, unde Isaias: Magni consilii Angelus. Dicitur etiam valde solemnis, unde in Evangelio: Erat enim magnus dies ille Sabbati. Dicitur etiam immeabilis vel intransgressibilis, unde in Evangelio: Magnum chaos firmatum est. Dicitur amplus vel spatiosus, unde domus dicitur magna, id est ampla vel spatiosa.
 
 
-[0847A] {#pl.210.0847a}
+[847A] {#pl.210.847a}
 Magus proprie, in arte magica peritus, ut magi Pharaonis. Dicitur aliquis sapiens magus, unde in Evangelio: Cum natus est Jesus, etc., ecce magi venerunt. Sic dicuntur magi, non a magica arte, sed a majoritate scientiae.
 Majestas, proprie. Dicitur etiam divina potestas; unde in Psalmo: Vox Domini super aquas multas, Deus majestatis intonuit; et: Inquisitor majestatis, opprimetur a gloria.
 Major, proprie. Dicitur major merito, unde in Evangelio: Inter natos mulierum non surrexit major Joanne Baptista, id est majoris meriti certitudine vel dignitate; unde sequitur in Evangelio: Sed qui minor est in regno coelorum, major est eo; quia minimus angelorum qui erat in patria, erat tunc major Joanne quantum ad certitudinem. Expedimento, unde virginalis status dicitur major conjugali, id est expeditior; quia expeditius servitur Deo in virginali statu quam in conjugali. Diuturnitate, unde Apostolus: Fides, spes, charitas: major autem horum charitas, id est diuturnior. Dicitur major signo, unde in Evangelio: Majorem charitatem nemo habet. Dicitur opere, unde dicitur quod officium praelati majus est officio contemplativi, quia fructuosius quantum ad operum multitudinem. Major etiam origine, unde peccatum superbiae majus dicitur aliis peccatis, quia origo est omnis peccati; unde David: Et emundabor a delicto maximo. Dicitur damno, unde peccatum Adae dicitur majus, id est damnosius. Dicitur communitate, unde peccatum luxuriae dicitur majus, quia communius. Dicitur contemptu, unde dicitur peccatum Judae majus peccato Adae, quia magis contempsit Judas quam Adam. Dicitur consuetudine, unde peccatum consuetudinis majus dicitur peccato operis.
 
 
-[0847C] {#pl.210.0847c}
+[847C] {#pl.210.847c}
 Maledicere, proprie. Notat vindictam exercere, unde Dominus ad Abraham: Maledicam maledicentibus tibi. Notat quid reprobare, unde Dominus per prophetam ait: Maledicam benedictionibus vestris. Notat finem rei optare, unde Job dicitur maledixisse diei nativitatis suae, id est finem mutabilitatis in qua natus est optasse. Notat malum praedicere, unde legitur quod Noe maledixit Cham filio suo, id est mala posteritatis ejus praedixit. Notat mala de aliquo dicere, unde: Maledicentes regnum Dei non possidebunt.
 
 
-[0847D] {#pl.210.0847d}
+[847D] {#pl.210.847d}
 Malleolus, parvus malleus. Dicitur etiam aeramentum quod praebet igni fomentum; unde propheta ait quod ministri regis succenderunt fornacem malleolis; alii dicunt quod aliud genus fomenti ignis est.
 Malleus, proprie, diabolus; unde Psalmista: Malleus universae terrae contritus est. Dicitur tentatio, unde dicitur quod modo sunt lapides, id est sancti, inter malleum et incudem, id est inter tentationes et tribulationes hujus mundi.
 
 
-[0848A] {#pl.210.0848a}
+[848A] {#pl.210.848a}
 Malum, peccatum; in Amos: Non est malum in civitate quod Deus non faciat, id est fieri non permittat. Dicitur subjectum malitiae, unde David: Ab homine malo. Dicitur poena, unde Isaias: Faciens tenebras et creans malum. Dicitur infirmitas, unde: Sit sermo vester: Est, est, Non, non; quod amplius, a malo est, id est ab infirmitate cogentis jurare.
 Malus, arbor. Dicitur etiam lignum quod erigitur in navi cui velum apponitur. Dicitur Christus, unde in Cant.: Sicut malus inter ligna silvarum, sic amicus meus inter filios. Dicitur crux Christi, unde: Sub arbore malo suscitavi te. Loquitur Christus ad Ecclesiam, quasi diceret: Per crucem meam suscitavi te ad fidem. Dicitur bonum opus, unde in Cantilena Ecclesiae: Fulcite me floribus et stipate me malis, id est bonis operibus.
 
 
-[0848B] {#pl.210.0848b}
+[848B] {#pl.210.848b}
 Mamma, proprie, spiritualis doctrina; unde in Cant. Ecclesiae: Quam pulchrae sunt mammae tuae, id est doctrina tua spiritualis. Dicitur doctor Ecclesiae, ad quam significationem potest referri praemissa auctoritas. Dicitur dogma haereticorum, unde in Threnis: Lamiae nudaverunt mammas, lactaverunt catulos suos, id est haeretici manifestaverunt dogmata sua, et deceperunt simplices.
 Mandragora, proprie herba medicinalis et odorifera, quae fert sui generis poma; quorum usus, ut dicunt multi, aufert sterilitatem. Augustinus enim dicit se diligenter investigasse effectum, tamen in eis talem non invenisse. Dicitur sanctus qui, dum exempla bonorum operum circumquaque per famam sanctam tribuit, quasi odorem, ut aegroti sanentur, spargit; unde in Cant.: Mandragorae dederunt odorem suum.
 
 
-[0848C] {#pl.210.0848c}
+[848C] {#pl.210.848c}
 Manducare, proprie. Notat incorporari unitati ecclesiasticae, unde Joannes: Si quis manducaverit ex hoc pane, etc.; et alibi: Nisi quis manducaverit carnem. Augustinus ait quod manducans non manducat, id est aliquis qui sacramentaliter sumit corpus Christi, non sumit spiritualiter, quia non est de unitate Ecclesiae. Notat frui, unde David: Labores manuum tuarum quia manducabis, beatus es, id est vita aeterna pro bonis operibus tuis frueris. Notat refici, unde David: Surgite postquam sederitis, qui manducatis panem doloris, id est quibus est poenitentia refectio spiritualis.
 
 
-[0848D] {#pl.210.0848d}
+[848D] {#pl.210.848d}
 Mane, proprie, prosperitas; unde Isaias: Veriet mane et nox decessit, id est appropinquat prosperitas, et recedet adversitas. Dicitur initium temporis gratiae, unde in Psalmo: Ad vesperum demorabitur fletus, et ad matutinum laetitia. Dicitur splendor sapientiae Luciferi qui praecellebat alios angelos, unde secundum aliam expositionem sic potest intelligi: Quomodo cecidisti, Lucifer, qui mane oriebaris? Dicitur initium diei, unde in Evangelio: Et valde mane, etc. Dicitur initium aetatis, unde in Psalmo: Mane sicut herba. Dicitur dies, unde Job: Ecce nunc in pulvere dormiam, et si mane me quaesieris, non subsistam. Dies judicii dicitur mane, quia tunc manifestabuntur opera hominum; est ergo sensus: In praesenti jam mortem carnis patior, et tamen adhuc de venturo judicio graviorem tuae discretionis sententiam pertimesco. Dicitur initium rei, unde Isaias: Quomodo cecidisti, Lucifer, qui mane oriebaris, id est initio. Dicitur gratia, unde in Psalmo: Quoniam ad te orabo, Domine, et mane exaudies vocem meam. Dicitur initium aeternae beatitudinis, unde in Psalmo: Mane astabo. Dicitur initium spiritualis intelligentiae, unde in Cant.: Mane surgamus ad vineas, id est ad spiritum a littera surgentes, ab ostio ad mysticum sensum. Accedamus ad sacras Scripturas, in quibus virent frondes historiae, redolent flores allegoriae, satiat fructus tropologiae; et hoc est mane, id est initium spiritualis intelligentiae. Dicitur initium temporis, unde in Evangelio: Simile est regnum coelorum . . . qui exiit primo mane, id est paterfamilias Christus, operarii fideles, vinea sancta Ecclesia; hic conduxit operarios in vineam suam tertia, sexta, nona et undecima hora; quia, a mundi hujus initio usque ad finem, ad erudiendum plebem fidelium praedicatores congregare non desistit; mane etenim mundi fuit ab Adam usque ad Noe; tertia, a Noe usque ad Abraham; sexta hora, ab Abraham usque ad Moysen; nona, a Moyse usque ad adventum Domini; undecima, ab adventu usque ad finem mundi: has etiam horarum diversitates ad quemlibet hominem per aetatum momenta possumus distinguere. Mane quippe intellectus nostri pueritia; per tertiam adolescentia intelligi potest, quia tunc sol in altum proficit, dum calor aetatis crescit; sexta vero juventus est, in qua velut in centro sol figitur, dum in ea plenitudo roboris solidatur; per nonam senectus, in qua sol velut ab alto descendit, quia ea aetas a calore juventutis deficit. Undecima hora est ea aetas quae decrepita vel veterana dicitur; quia vero ad vitam bonam alius in pueritia, alius in adolescentia, alius in juventute, alius in senectute, alius in decrepita aetate perducitur, quasi diversis horis in vineam operari vocantur.
 
 
-[0849C] {#pl.210.0849c}
+[849C] {#pl.210.849c}
 Manere, proprie. Notat adhaerere vel fructum facere, unde Joannes: Si manseritis in me, id est si mihi adhaeseritis; et verba mea in vobis manserint, id est in vobis fructum fecerint. Notat inhabitare per gratiam, unde Dominus in Evangelio: Qui manet in me et ego in eo.
 
 
-[0849D] {#pl.210.0849d}
+[849D] {#pl.210.849d}
 Manica, proprie, judicium divinum; unde in Psalmo: Et nobiles eorum in manicis ferreis; quia manicae stringunt; significant judicium, ut: Quod Deus conjunxit, homo non separet. Dicitur aeterna damnatio, ut in eadem auctoritate.
 Manna proprie cibus qui datus est filiis Israel in deserto. Et dicitur manna descendere, quam admirantes dixerunt: Manhu? id est quid est hoc. Dicitur sacra Scriptura. Dicitur corpus Christi, unde in Apoc.: Vincenti dabo manna absconditum.
 Mansio, proprie status essendi in praesenti, unde Apostolus: Non habemus hic certam mansionem. Dicitur status essendi quo Deus in aliquo est per gratiam, unde in Evangelio: Ad eum veniemus, et mansionem apud eum faciemus. Dicitur status praemii, unde in Joanne: In domo Patris mei mansiones multae sunt.
 
 
-[0850A] {#pl.210.0850a}
+[850A] {#pl.210.850a}
 Manus, proprie. Dicitur vindicta divina; unde propheta: Et adhuc manus tua extensa; et alibi: Quoniam tu laborem et dolorem consideras, ut tradas eos in manus tuas, id est in vindictam divinam. Dicitur potentia divina, unde Psalmista: Manus tuae, Domine, fecerunt me; Exsurge, Domine Deus, exaltetur manus tua; et alibi: In manus tuas, Domine, commendo spiritum meum. Dicitur Filius Dei, unde David: Emitte manum tuam de alto, qui ideo dicitur manus Patris, quia per eum Pater operatur. Dicitur munificentia Dei, unde David: Aperis tu manum tuam. Dicitur exercitus, unde Act. apost.: Misit Herodes rex manus. Dicitur praesentia rei vel opportunitatis, unde in libro Reg. legitur de David quod postulavit ab Abimelech victualia si haberet ad manum, id est in praesentia vel in promptu. Dicitur obumbratio, unde Dominus ait: Ponam manum ante faciem meam, id est nubis obumbrationem ante splendorem in quo apparebo. Dicitur etiam ille qui alium regit et sustentat, unde in Evangelio: Si manus tua vel pes tuus scandalizat te, etc., id est: Si aliquis qui tibi intrinsecus est, vult scandalizare in fide, potius recedas ab eo corporaliter, quam noceat tibi spiritualiter. Dicitur operatio, unde Job: Manum meam pono super os meum; in manu operatio, in ore locutio notatur; manum ergo super os ponere est virtute boni operis culpas tegere pravae locutionis. Dicitur fortitudo, unde Job: Nunc quoque in amaritudine sermo meus, et manus plagae meae aggravata est super gemitum meum; quasi diceret: Amici mei, qui deberent dolorem meum minuere, inordinata intentione consolationis magis eum multiplicaverunt. Dicitur propitiatio divina vel misericordia, unde David: Etenim illuc deducet me manus tua. Dicitur similitudo manus, unde in Dan. legitur quod Balthasar rex vidit manum scribentem in pariete, id est similitudinem manus. Dicuntur etiam fideles qui, quamvis non valeant in praedicatione, fortes tamen sunt in operatione et eleemosynarum largitione; unde in Cant.: Manus illius tornatiles.
 
 
-[0850D] {#pl.210.0850d}
+[850D] {#pl.210.850d}
 Mare proprie congregatio aquarum; in Hebraeo enim idiotice quaelibet congregatio aquarum dicitur mare, unde in Gen.: Congregationes quae appellantur maria. Dicitur lavatorium aeneum, in quo sacerdotes abluebant se; unde legitur quod Salomon fecit mare aeneum, id est lavatorium ex aere factum. Dicitur sacra Scriptura, unde in Apoc.: Et secundus effudit phialam suam in mare; per hoc figuratur sacra Scriptura, quae Judaeis conversa est in sanguinem, id est in intellectum carnalem. Dicitur praesens saeculum, unde David: Hoc mare magnum et spatiosum. Eleganter mare praesens saeculum significat; mare quippe est salsum, inquietum, tumet et fetet; sic praesens saeculum salsum est per amaritudinem, inquietum per curiositatem, tumet per superbiam, fetet per luxuriam. Navicula est Ecclesia. Sicut enim navicula ad optatam sine submersione pervenit regionem, ita si in fide Ecclesiae consistimus, ad simplicitatem primam salubriter pervenimus. Sed vento contrario mare turbatur, et navicula fluctibus operitur, dum, instigante maligno spiritu, praesens saeculum undique concutitur et agitatur, et contra sanctam Ecclesiam gravis et importuna ac turbulenta tentatio sive persecutio concitatur. Dicitur mare cor nostrum, unde in Job: Quis conclusit ostiis mare, quando erumpebat quasi de vulva procedens? Per mare cor nostrum furore turbidum, rixis amarum, elatione superbiae tumidum, fraude malitiae obscurum intelligimus. Dicitur etiam activa vita, quia, sicut in mari multiplex est tumultus, ita in activa vita multiplex actionum strepitus; unde David: Qui descendunt mare in navibus, id est a contemplativa vita ad activam. Dicitur gentilis populus, unde Isaias: Erubesce, Sidon, ait mare, id est gentilitas ad fidem conversa insultans Judaeae per Sidonem figuratae, ait: Quae a fide es aversa, me ad fidem conversa, quae potius deberes converti, quia tibi tradita sunt eloquia Dei, erubesce. Eleganter per Sidonem figuratur Judaea; Sidon enim interpretatur venatio, et Judaea tota mentis intentione venatur terrena. Per mare vero gentilitas, quae amaritudine idololatriae amara erat; mare enim dicitur ab amaritudine. Dicitur infernus, unde Job: Nunquid ingressus profundum maris? Dicitur baptismus, unde in Apoc.: Et vidi tanquam mare vitreum; vitreum dicitur propter puritatem fidei, quae manifestatur in baptismo. Mare hic baptismum significat, testante Apostolo, qui dicit: Patres nostri omnes sub nube fuerunt, et omnes mare transierunt, et omnes baptizati sunt in nube et mari; unde Psalmista: Mirabiles elationes maris.
 
 
-[0851C] {#pl.210.0851c}
+[851C] {#pl.210.851c}
 Marmor, proprie, firmitas; unde in Cant.: Crura illius columnae marmoreae, etc. Crura sponsi sunt praedicatores nominis Christi, ut sunt sancti praedicatores qui Christum portant per mundum et annuntiant regibus et principibus, qui fortes sunt et recti, et resistunt vitiis et concupiscentiis hujus vitae.
 
 
-[0851D] {#pl.210.0851d}
+[851D] {#pl.210.851d}
 Marsupium, proprie, possessio; unde in libro Sapientiae: Unum sit marsupium omnium nostrorum.
 Massa proprie, unde Apostolus ait quod de eadem massa facit figulus vasa in honorem et vasa in contumeliam. Dicitur Synagoga, unde idem ait: Si delibatio facta est, et massa, id est primitivi de Judaeis fideles, potest fieri ut reliqui sanctificentur. Dicitur etiam universitas operum, unde in Evangelio: Modicum fermentum totam massam corrumpit.
 Mater, proprie, Eva a qua descendimus; unde David: Pater meus et mater mea dereliquerunt me, id est Adam et Eva per peccatum suum exposuerunt me poenae et culpae. Dicitur concupiscentia, unde praedicta auctoritas sic potest exponi: Pater meus, scilicet diabolus; mater mea, scilicet concupiscentia, dereliquerunt me; sensus est: Ego dereliqui diabolum et pravam concupiscentiam. Dicitur corruptio, unde Job: Putredini dixi: Pater meus es et mater mea. Dicitur gratia benedictione, unde: In novam pariat gratia mater infantiam. Dicitur anima in qua oritur Christus per gratiam, unde in Evangelio: Qui fecerit voluntatem, etc., et mater est. Dicitur Ecclesia militans, unde in Cant. amoris: Egredimini, filiae Sion, et videte regem Salomonem in diademate quo coronavit eum mater sua. Hic diadema dicitur conventus sanctorum quo Ecclesia coronat Christum quasi diademate; unde in Psalmo: Posuisti in capite ejus coronam. Dicitur etiam triumphans, unde in Cant.: Tenui illum, nec dimittam donec introducam illum in domum matris meae, id est in empyreum coelum in quo regnat triumphans Ecclesia, quae dicitur mater militantis. Dicitur Synagoga quae Ecclesiam de gentibus instruxit ad fidem exemplo et instructione, unde in Cant.: Filii matris meae pugnaverunt contra me, id est Synagoga, scilicet Judaea quae dicitur fuisse mater Ecclesiae de gentibus, quia primitivi de Judaea, ut apostoli, gentes converterunt ad fidem. Dicitur terra, unde Adam dicitur filius terrae; a simili, terra dicitur mater Adae.
 
 
-[0852B] {#pl.210.0852b}
+[852B] {#pl.210.852b}
 Maxilla, proprie. Dicitur etiam bonum spirituale vel temporale; unde in Evangelio: Si percusserit te in maxillam dexteram, etc., id est si aliquis voluerit te in spiritualibus, potius te permittas laedi in temporalibus quam in spiritualibus. Dicitur potestas diaboli, unde legitur in Job maxillam serpentis perforatam esse, id est diaboli potestatem infirmatam fuisse per Christi adventum; quae eleganter dicitur maxilla, quia, sicut trajicitur cibus per maxillam ut incorporetur, ita diabolus potestate sua sibi malos incorporat; unde quidam rhythmicus ait 23 : Anguem forat in maxilla, Christus hamus et armilla; In cavernam reguli Manum mittit ablactatus, Et sic fugit exturbatus Vetus hospes saeculi. Christus dicitur hamus et armilla; hamus propter assumptam humanitatem, armilla propter virtutem divinitatis. Hunc hamum diabolus appetiit, cum vermiculum carnis in cruce deglutivit; sed hamo divinitatis, quae sub carne quasi sub vermiculo rubeo latebat, captus est. Armilla vero, id est virtus divinitatis, perforavit maxillam Leviathan, cum potestatem diaboli minuit, et infernum confregit, et per foramen electos extraxit, et carnem Christi mortificatam tertio die conduxit: hoc enim anima Christi sola sine divinitate minime potuisset, cum anima Christi creatura fuisset et non creatrix. Dicitur praelatus, quia per eum spiritualis cibus sacrae Scripturae atteritur, et in stomachum mentis trajicitur; per praelatos enim sancta mater Ecclesia iniquos a vitiis conterit, et quasi glutiens in sua membra convertit; unde in Jeremia legitur: Plorans ploravit in nocte, et lacrymae ejus in maxillis ejus. Praelati enim compatiuntur infirmis cum Apostolo, dicentes: Quis infirmatur et ego non infirmor? Dicuntur etiam victualia, quia per maxillas cibus atteritur; unde David: In hamo et freno maxillas eorum constringe, id est subtrahe eis victualia.
 
 
-[0853A] {#pl.210.0853a}
+[853A] {#pl.210.853a}
 Maximum, proprie de re maxima datum, unde praeceptum de dilectione Dei datum dicitur maximum; Christus enim in Evangelio loquens de hoc praecepto: Diliges Dominum, etc., ait, hoc est maximum et primum mandatum, id est de re maxima, id est de Deo vel ejus dilectione. Dicitur maximum origine, unde in Psalmo: Et emundabor a delicto maximo, id est superbia, quae est origo omnium malorum. Dicitur maximum effectu, unde in benedictione aquae dicitur: Maxima quoque sacramenta aquarum substantia conficiuntur. Baptismus dicitur maximum sacramentum effectu, quia culpam et poenam delet et confert gratiam.
 
 
-[0853B] {#pl.210.0853b}
+[853B] {#pl.210.853b}
 Medicus, proprie. Dicitur Christus; unde in Evangelio: Non est opus sanis medicus. Dicitur ille qui aliud dicit et aliud facit, unde in Evangelio: Medice, cura te ipsum. Dicitur etiam doctor vel praedicator, unde in Psalmo: Nunquid medici suscitabunt, et confitebuntur tibi?
 
 
-[0853C] {#pl.210.0853c}
+[853C] {#pl.210.853c}
 Medius, proprie, mediator; unde de Christo in Evangelio: Medius vestrum stat quem vos nescitis, id est Christus mediator vestri et Dei. Eleganter autem medius; quia, sicut quod medium est habet participium cum extremis, sic oportet mediatorem habere aliquam habitudinem cum illis quos ad concordiam vult reducere. Dicitur etiam praesens, quia quod medium est magis apparet quam extrema, quia se extremis praesentat; unde sic potest exponi: Medius vestrum, id est praesens inter vos. Dicitur communis; quia quod medium est communiter se habet ad extrema, medium sumitur pro communi, ut centrum a parte circumferentiae; unde sic potest exponi quod dictum est: Medius vestrum, id est communis vobiscum, id est communem naturam vobiscum habens. Dicitur vilis; quia sicut medium dicitur commune, ita vile, quia omne commune vile, et quanto communius, tanto vilius, sicut omne rarum pretiosum, et quanto rarius, tanto pretiosius; unde et Judaei vilia et immunda vocabant communia. Est ergo sensus: Medius vestrum, id est quem vos vilem reputatis, stat. Dicitur medium quod est oppositum medio, unde in Evangelio: Ambulabat Jesus per medios fines Decapoleos, id est per viam quae erat opposita mediis finibus illius regionis quae continebat in se decem civitates; decas enim decem, polis civitas dicitur. Dicitur concordia, unde Habac.: In medio duorum animalium cognosceris, id est in concordia duorum testimoniorum; et in Psalmo: Si dormiatis inter medios cleros. Dicitur etiam rectus, unde in lege Dominus praecepit ut media via incedamus, non declinantes ad dexteram vel ad sinistram.
 
 
-[0854A] {#pl.210.0854a}
+[854A] {#pl.210.854a}
 Mel, proprie, delectabile; unde David: Desiderabilia super aurum, etc., super mel et favum, id est super omne delectabile. Dicitur victuale, unde in Exod. Dominus: Dabo vobis terram fluentem lacte et melle; et in Isaia: Butyrum et mel comedet, ut superius expositum est. Dicitur carnalis delectatio, ad quam significationem potest referri quod dictum est in Isaia: Butyrum et mel comedit, id est primitivos motus et carnales delectationes in se destruet. Dicitur bona operatio, secundum quam significationem praedictam auctoritatem exponere debes, ut sit sensus: Reprobabit malum et eliget bonum. Dicitur spiritualis doctrina quae dulcior est, unde in Cant.: Mel et lac sub lingua tua, quia Ecclesiae doctores minorem doctrinam, quae per lac significatur, minoribus propinant et spiritualem majoribus. Dicitur divinitas, unde sic potest exponi mel et lac: mel divina natura, lac humana; mel de rore coeli venit, quia natura divina super omnia est; lac deorsum exprimitur, quia humanitas deorsum assumpta est: igitur nihil aliud est mel et lac sub lingua Ecclesiae esse quam Ecclesiam de divinitate et humanitate Christi recte cogitare. Dicitur Novum Testamentum. Sicut per favum, qui nil aliud est quam mel in cera, intelligimus Vetus Testamentum in quo erat veritas in umbra, nucleus in testa, sic per mel Novum Testamentum; unde in Cant.: Comedi favum meum cum melle meo, id est in mentes fidelium meorum transfudi intelligentiam Veteris et Novi Testamenti. Vel per mel figuratur anima Christi, quae per mortem separata fuit a carne, per resurrectionem iterum incorporata. Comedit ergo Christus favum cum melle, quando in resurrectione et corpus animae univit, et animam corpori; quia anima, quae prius quasi mel, facta favus, quando ad corpus rediit, corporis autem animatio et animae incorporatio et utriusque glorificatio fuerunt. Dicitur dulcedo sacrae Scripturae, unde in Apoc.: Et accepi librum de manu angeli, et devoravi eum, et erat in ore meo quasi mel dulce. Dicitur sapientia, unde dicitur: Fili, invenisti mel, sume ad sobrietatem, ne, si nimis, forte evomas illud; unde Paulus: Nolite plus sapere quam oportet sapere. Dicuntur blanditiae haereticorum mel, unde Salomon: Mel distillans labia meretricis. Dicitur dulcedo praedicationis Christi, unde Deut.: Suxerunt mel de petra, et oleum de saxo durissimo. Per petram significatur Christus a quo ante passionem discipuli ejus suxerunt mel, id est praedicationis ejus dulcedinem, vel miraculorum jocunditatem. Ab eodem post resurrectionem, cum jam esset factus saxum durissimum, id est immortalis, suxerunt oleum, id est receperunt gratiam Spiritus sancti, misso Spiritu sancto in discipulos.
 
 
-[0854D] {#pl.210.0854d}
+[854D] {#pl.210.854d}
 Melior, proprie. Dicitur major in corpore; unde legitur de Saule in Samuele quod non erat melior eo in terra, id est major in corpore. Non enim hoc de merito intelligendum est, cum multi meliores eo essent in terra, id est majoris meriti, ut Samuel et filii prophetarum. Dicitur delectabilior, unde in Cant.: Meliora sunt ubera tua vino, id est evangelica doctrina delectabilior est Mosaica, cujus austeritas per vinum figuratur. Dicitur fructuosior, unde Eccle.: Melior est canis vivus leone mortuo; quia, ille qui est in via, majorem potest facere fructum boni operis quam ille qui est in patria; unde Apostolus: Cupio dissolvi et esse cum Christo; manere autem in carne propter fratres multo melius. Dicitur securior vel gloriosior, unde Psalmista: Melior est dies una in atriis tuis. Dicitur utilior, unde David: Melius est modicum justo. Dicitur bonum aliquid, unde Apostolus: Melius est nubere quam uri, quasi diceret: Bonum est nubere, sed non uri. Dicitur minus malum, unde Dominus in Evangelio: Melius esset ei si non natus fuisset, id est minus malum esset inde, si non fuisset natus.
 
 
-[0855B] {#pl.210.0855b}
+[855B] {#pl.210.855b}
 Memor, proprie, adimplens promissum; unde David: Memor esto verbi tui servo tuo. Dicitur judicans vel damnans, unde Psalmista: Nec memor ero nominum eorum, id est non judicabo eos in die judicii, dicens: Ite, maledicti, in ignem aeternum. Dicitur aliquis gratiam conferens, unde David: Memor ero Raab et Babylonis, id est peccatoribus qui significantur per Raab et Babylonem conferens gratiam
 Memoria, proprie. Dicitur vita aeterna; unde in Psalmo: In memoria aeterna erunt justi. Dicitur fama vel gloria, unde David: Periit memoria eorum cum sonitu. Dicitur poena memorialis, unde David: Redeat in memoriam iniquitas patrum ejus, id est puniatur poena memoriali.
 
 
-[0855C] {#pl.210.0855c}
+[855C] {#pl.210.855c}
 Mendacium est falsa vocis significatio cum intentione fallendi, unde in Psalmo: Perdes omnes qui loquuntur mendacium. Dicitur idolum, quod ideo dicitur mendacium, quia non est quod esse fingitur; unde David: Utquid diligitis vanitatem et quaeritis mendacium. Dicitur temporale bonum quod non persolvit quod promittit, quia spondet beatitudinem, nec persolvit; unde secundum aliam expositionem: Utquid diligitis vanitatem. Dicitur etiam peccatum, unde in Apoc.: Nec intrabit in eam aliquid coinquinatum et faciens abominationem et mendacium.
 
 
-[0855D] {#pl.210.0855d}
+[855D] {#pl.210.855d}
 Mendax dicitur falsus, unde in Evangelio Christus ait de diabolo quod ipse mendax est et pater ejus, id est mendacii. Dicitur dolosus, unde in Psalmo quod mendaces sunt in stateris, id est dolosi in suis negationibus. Dicitur mutabilis, unde in Evangelio: Solus Deus verax, omnis homo mendax.
 Mens, anima; unde Apostolus: Mente servio legi Dei, carne autem legi peccati. Dicitur etiam ratio, unde Apostolus: Sentio aliam legem in membris meis repugnantem legi mentis meae. Dicitur intentio, unde aliquis dicitur mentiri, id est contra mentem ire. Dicitur memoria, unde in Apoc.: In mente ergo habe qualiter acceperis. Dicitur sapientia Dei sive Filius, unde Boetius: Pulchrum pulcherrimus ipse Mundum mente gerens.
 
 
-[0856A] {#pl.210.0856a}
+[856A] {#pl.210.856a}
 Mensa, proprie. Dicitur sacra Scriptura sicut et Judaei eam prave intelligentes; unde David: Fiat mensa eorum coram ipsis, etc. Dicitur eucharistia, unde David: Parasti in conspectu meo mensam. Dicitur vita aeterna, unde in Evangelio: Ut edatis et bibatis super mensam meam. Dicitur esus idololatricorum, id est eorum quae immolata sunt idolis, unde Apostolus: Non potestis communicare mensae Christi et mensae daemoniorum.
 Mensis, proprie. Dicitur pluralitas gratiarum, sicut mensis est pluralitas dierum; unde Job diabolum noctem vocans, qui et alios obtenebrat peccatis et obtenebratus est, eum dicit non computari in diebus anni, nec numerari in mensibus, quia diabolus et a pluralitate gratiarum et ab universitate semotus est et alienus; unde per menses intelliguntur Ecclesiarum diversitates, unde sic potest exponi praemissa auctoritas, quia diabolus non computabitur in diebus anni, nec numerabitur in mensibus, quia semper erit a consortio sanctorum alienus. Dicitur etiam Ecclesia; quia, sicut integritas mentis ex diversis diebus, sic Ecclesia ex diversis constat fidelibus: et ideo eleganter per mensem Ecclesia figuratur, unde propheta: Et erit mensis ex mense, et Sabbatum ex Sabbato, id est ex Ecclesia praesenti militanti componitur triumphans. Dicitur ordo angelicus; per menses enim possunt intelligi angelici ordines, in quibus non numerabitur qui ad dignitatem angelici ordinis non revertetur. Dicitur etiam actio humana, unde Job: Sicut cervus desiderat umbram, et sicut mercenarius praestolatur finem boni operis, sic et ego habui menses vacuos. Sancti enim cum Deo serviunt, plerumque rerum inopia coangustantur; qui enim per actiones suas praesentia non quaerunt, a mundi compendiis vacuos menses ducunt.
 
 
-[0856C] {#pl.210.0856c}
+[856C] {#pl.210.856c}
 Mensura, proprie. Dicitur etiam meritum; unde Lucas: Qua mensura mensi fueritis. Dicitur vita aeterna, unde in Evangelio: Mensuram bonam et confertam. Dicitur terminus rei, unde legitur quod Dominus omnia creavit in numero et pondere et mensura, id est distincte, et in suis propriis naturis secundum quas feruntur superius vel inferius et in propriis terminis et quaelibet res propriis finibus et terminis concluditur. Dicitur capacitas, unde legitur quod distributiva sunt dona et virtutes, juxta uniuscujusque mensuram. Dicitur doctrinae distinctio, unde in Evangelio: Quis, putas, est fidelis servus et prudens, etc.; tritici mensuram, ut majora majoribus et minora minoribus proponantur.
 
 
-[0856D] {#pl.210.0856d}
+[856D] {#pl.210.856d}
 Mercenarius dicitur negotiator, unde in Deut.: Non detinebis opus mercenarii usque mane. Dicitur pseudopraelatus, unde in Joanne: Mercenarius et qui non est pastor. Dicitur servus Dei, unde in Evangelio: Fac me sicut unum de mercenariis tuis.
 
 
-[0857A] {#pl.210.0857a}
+[857A] {#pl.210.857a}
 Merces, proprie; unde legitur de Juda in Act. apostolorum: Hic possedit agrum de mercede iniquitatis. Dicitur passio Christi, unde propheta: Ecce salvator et merces ejus cum eo, id est sustinebit passionem per quam mercabitur nobis aeternam beatitudinem. Dicitur vita aeterna, unde in Evangelio: Gaudete et exsultate, quoniam merces vestra. Dicitur vana gloria, unde Dominus de hypocritis in Evangelio ait: Receperunt mercedem suam. Dicitur poena, unde Petrus: Et peribunt recipientes mercedem suam.
 Mereri proprie. Notat exigere, unde Augustinus: Charitas habita meretur augeri ut aucta mereatur et perfici. Notat congruum esse, unde de beata Maria virgine dicitur quod meruit portare Salvatorem, non quod hoc exigerent ejus merita, sed quia ad hoc ratione innocentiae fuit congrua. Notat indigere, unde: Infelix culpa Evae, quae talem ac tantum meruit habere Redemptorem, id est indiguit tali ac tanto Redemptore, quia meritum et indigentia in hoc conveniunt quod tam meritum quam indigentia aliquid deposcit fieri; et ideo mereri quandoque pro indigere ponitur: et ideo tamen meritum dicitur congruentius.
 
 
-[0857B] {#pl.210.0857b}
+[857B] {#pl.210.857b}
 Meretrix, proprie, tabernaria; unde exploratores diverterunt ad domum Rahab meretricis quae vere meretrix non fuit; sed, quia res venales exponebat, a merendo meretrix dicta est. Dicitur doctrina haereticorum, unde: Favus distillans labia meretricis. Dicitur idololatria, unde in Apoc.: Veni et ostendam tibi damnationem meretricis magnae; hic vocatur idololatria vel conventus idololatrarum. Dicitur Judaea quae cum idolis meretricata est, unde a prophetis meretrix dicitur; unde in Isaia: Quomodo facta est meretrix civitas fidelis?
 
 
-[0857C] {#pl.210.0857c}
+[857C] {#pl.210.857c}
 Meridies, proprie. Dicitur res perpetua; quia, sicut sol existens in meridie non videtur moveri sursum vel deorsum, sic res perpetua non subjacet corruptioni; unde in Psalmo: Vespere, et mane, et meridie, etc., id est laudabo vespere pro praeteritis, mane pro futuris, meridie pro aeternis. Dicitur contemplativa vita, unde sic potest exponi haec clausula Canticorum: Indica mihi ubi cubes, ubi pascas in meridie, id est in cujus mente te pascas per bonam operationem, et in cujus mente quiescas per contemplationem. Dicitur fervor charitatis, unde legitur quod, post peccatum Adae, Dominus deambulabat per paradisum ad auram post meridiem, id est fervore charitatis jam in Adam deficiente. Quid enim est quod post peccatum hominis in paradiso Dominus non stat, sed deambulat, nisi quod, irruente culpa, se a corde hominis motum demonstrat. Quid est quod ad auram post meridiem, nisi quod lux ferventior veritatis abscesserat, et peccatricem animam culpae suae frigor constringebat. Increpavit ergo Adam deambulans, ut caecis mentibus nequitiam suam non solum sermonibus, sed etiam rebus aperiret, quatenus peccator homo, et per verba quod fecerat audiret, et per deambulationem, amisso aeternitatis statu, mutabilitatis suae inconstantiam cerneret; et per auram, fervore charitatis expulso, torporem suum animadverteret, et per declinationem solis cognosceret quod ad tenebras appropinquaret. Dicitur etiam ascensio, quia in meridie Christus in coelum ascendit, mane a mortuis surrexit, vespere mortuus fuit. Est ergo sensus: Vespere laudabo te pro tua passione, mane pro resurrectione, meridie pro ascensione. Dicitur dies judicii, quia tunc incandescet ira Dei, et manifestae erunt cogitationes hominum et opera; unde in libro Sapientiae: In meridiano exuret terram, et in conspectu ardoris ejus quis poterit sustinere? Dicitur tempus passionis Christi, unde in lib. Sapientiae: Indica mihi ubi pascas, ubi cubes in meridie, id est in cujus mente pascas per fidem; ubi cubes, id est in cujus animo requiescas per charitatem; et hoc in meridie, id est in passionis tempore. Eleganter per meridiem passionis status figuratur; quia, sicut in meridie magis sol fervescit, sic tempore passionis in fideli charitas amplius incandescit.
 
 
-[0858B] {#pl.210.0858b}
+[858B] {#pl.210.858b}
 Messis, proprie. Dicitur etiam finis saeculi; unde Dominus in Evangelio: Messis quidem consummatio saeculi. Dicitur etiam conversio ad fidem, unde Job: Levate capita vestra, etc., ad messem, id est corda hominum parata sunt ad fidei susceptionem. Dicitur ille qui convertitur, unde: Messis quidem multa, operarii vero pauci, id est multi sunt qui possunt meti per praedicationem, sed pauci sunt operarii quantum ad praedicationis exsecutionem. Dicitur vita aeterna, unde Job: Famelicus messem comedet, id est per divini verbi adimpletionem consequitur vitae aeternae beatitudinem. Famelicus ille dicitur qui esurit panem divini verbi, et secundum quod audit facit, et secundum hoc consequitur beatitudinis fructum. Dicitur sacra Scriptura, unde secundum aliam expositionem: Famelicus messem comedet, nimirum gentilis populus verba legis intelligendo agit ad quae plebs Judaica sine intellectu laboravit. Dicitur donum rectae intelligentiae; eadem auctoritas sic potest exponi: Famelicus, id est stultus, habet messem, quando donum rectae intelligentiae accipit et Scripturae sacrae sententiis docetur, bona loquitur, sed tamen nullo modo quod dicit operatur.
 
 
-[0858D] {#pl.210.0858d}
+[858D] {#pl.210.858d}
 Metere, proprie. Notat consequi, unde in Apostolo: Qui seminat in benedictionibus, de benedictionibus et metet, id est consequetur vitam aeternam. Dicitur remunerari vel praemiari, unde: Qui seminant in lacrymis, in exsultatione metent. Notat colligere, unde in Cant.: Messui myrrham meam. Notat complere, unde apostolus: Alius est qui seminat, alius est qui metet; prophetae seminaverunt, apostoli messuerunt, id est compleverunt. Notat exigere vel extorquere, unde in Evangelio: Sciebam quod homo austerus [durus] es, et metens quod non seminasti.
 Meliri proprie. Notat remunerare, unde: Qua mensura mensi fueritis. Notat circumspicere, unde: Metiri se quemque decet. Notat mundum certis terminis circumscribere, unde de Deo in Isaia dicitur quod mensus est terram pugillo.
 
 
-[0859A] {#pl.210.0859a}
+[859A] {#pl.210.859a}
 Miles, proprie. Dicitur apparitor sive lictor qui deputatus est officio puniendi homines; unde legitur quod milites crucifixerunt Jesum. Non enim credendum est aliquos cingulo militiae honoratos eum crucifixisse, sed potius ministros non sic honore militiae praeditos. Tamen gregarius miles solet dici, unde de Nabuchodonosor dicitur quod fuerat miles gregarius in palatio regis Assyriorum. Sunt tamen qui dicunt militem gregarium vocari illum qui est de familia alicujus principis cum aliis militibus. In legibus etiam habetur de milite caligato. Miles etiam dicitur sanctus, qui sub Deo in bonis operibus militat, unde in hymno: Deus tuorum militum.
 
 
-[0859B] {#pl.210.0859b}
+[859B] {#pl.210.859b}
 Militare, proprie. Notat contradicere, unde apostolus dicit vitia militare adversus animam. Servire, dicuntur daemones: Castra militantia Deo, id est servientia.
 Militia, proprie, vita humana; unde Job: Militia est vita hominis super terram. Dicitur exercitus daemonum, unde Isaias: Visitabo super militiam coeli. Dicitur conventus astrorum, unde legitur quod Judaei adoraverunt in Aegypto militiam coeli. Dicitur exercitus angelorum qui sub Deo militant, id est diversa mysteria sub eo exercent.
 Millia idem significat quod mille, unde: Et tu Bethlehem Ephratha, nequaquam minima es in millibus Judae, id est inter mille civitates Judae. Aliquando significat idem quod infinitum, unde in propheta: Millia millium ministrabant ei, id est infinita millia. Aliquando notat perfectionem, unde in Apoc.: Ex tribu Juda duodecim millia signati.
 
 
-[0859C] {#pl.210.0859c}
+[859C] {#pl.210.859c}
 Minimus corpore aut aetate, unde in Gen. Jacob de Benjamin ait: Minimus tenetur, id est vinculis. Dicitur minimus tempore, unde Paulus dicit se minimum apostolorum quia post alios a Domino vocatus. Dignitate temporali, unde in Evangelio: Quod fecistis uni ex minimis, mihi fecistis. Reputatione, unde in Evangelio: Qui scandalizaverit unum ex pusillis istis minimis. Acredine, unde dicit Augustinus quod minima est poena illorum qui originali peccato actuale non addiderunt. Facilitate ad implendum, unde Dominus iterum: Qui solverit unum de mandatis meis minimis. Maximum autem mandatum dicitur quod gravius est ad implendum, a simili minimum quod de facili potest impleri.
 
 
-[0859D] {#pl.210.0859d}
+[859D] {#pl.210.859d}
 Minister, proprie; unde Dominus in Evangelio: Ubi ego sum, illic et minister meus erit. Dicitur auctor, unde Apostolus: Scimus Jesum ministrum fuisse circumcisionis. Dicitur minor, unde in Evangelio: Qui voluerit major fieri, sit minister, id est minor.
 Minor, proprie, indignior; unde in Gen.: Evigilans autem Noe a vino, cum didicisset quae fecerat ei filius, ait: Servus minor erit fratribus suis. Cham enim non fuit minor aetate, sed dignitate. Dicitur aliquis minor merito, unde in Evangelio: Qui minor est in regno coelorum, major est eo.
 
 
-[0860A] {#pl.210.0860a}
+[860A] {#pl.210.860a}
 Minuere proprie notat inferiorem facere, unde in Psalmo: Minuisti eum paulo minus. Notat famae vel gloriae detrahere, unde in Evangelio: Me oportet minui. Notat privare, unde sic potest exponi praedicta auctoritas: Me oportet minui, id est capite privari; illum autem crescere, id est in cruce exaltari.
 Minus ponitur comparative, unde David: Minuisti eum paulo minus ab angelis. Ponitur exceptive, unde Paulus: Quinquies quadragenas una minus accepi, id est una plaga. Ponitur negative, unde Joannes: In domo Patris mei mansiones multae sunt, si quo minus, id est si in aliquo minus, id est non paratae, dixissem.
 Mirari, proprie; unde in Cant.: Nolite mirari quod fuscasum. Notat laudare, unde dicitur quod homines mirabantur opera Christi. Notat imitari, unde Lucanus: Haemorrhois aspera Tullo Magnanimo juveni, miratorique Catonis, id est imitatori
 
 
-[0860B] {#pl.210.0860b}
+[860B] {#pl.210.860b}
 Misericordia, proprie, divina natura; unde David: Misericordia mea et refugium meum. Dicitur effectus misericordiae, unde: Misericordias Domini in aeternum cantabo. Dicitur manifestatio misericordiae, unde Jacobus: Judicium fiet illi sine misericordia qui non fecit misericordiam, id est manifestationem suae misericordiae non exhibebit Deus damnatis; quia, quamvis non punientur quantum meruerunt, potius tamen apparebit in eis effectus justitiae quam misericordiae. Dicitur primus adventus, unde in Psalmo: Universae viae Domini misericordia et veritas, quia in principio vel in primo adventu exhibuit Deus misericordiam suam, in futuro vero justitiam exhibebit.
 
 
-[0860C] {#pl.210.0860c}
+[860C] {#pl.210.860c}
 Mitis idem est quod mansuetus, unde in Evangelio: Beati mites. Dicitur misericors, unde in Evangelio Dominus: Discite a me quia mitis sum. Dicitur remissus, unde dicitur quod una poena mitior est alia, et quod Deus mitius aget cum quibusdam quam cum aliis, id est remissius.
 Mittere, proprie. Notat visibilem facere vel incarnare, unde in Evangelio: Misit Deus Filium suum in mundum. Notat menti humanae infundere, unde et Filius temporali missione dicitur mitti a Patre, id est humanae menti per gratiam infundi. Notat spirare, unde Spiritus sanctus mitti dicitur a Patre, id est inspirari. Dicitur menti humanae Spiritum sanctum infundere, unde in Apostolo: Misit Spiritum sanctum in corda nostra. Notat facere, unde in Psalmo: Mittit crystallum suam, id est [fecit]. Notat subtrahere vel permittere, unde in Job: Mitte manum tuam, id est in defensionem tuam vel permitte ut ego tangam te; unde in Evangelio: Si Filius Dei es, mitte te deorsum.
 
 
-[0860D] {#pl.210.0860d}
+[860D] {#pl.210.860d}
 Modicum re, unde in Psalmo: Melius est modicum justo. Dicitur tempore, unde in Evangelio: Modicum, et non videbitis me. Modicum fide, unde in Evangelio: Modicae fidei, quare dubitasti?
 
 
-[0861A] {#pl.210.0861a}
+[861A] {#pl.210.861a}
 Modius proprie. Dicitur etiam lex Mosaica, unde in Evangelio: Nemo lucernam accendit et ponit eam sub modio; quia Christus est vera lucerna, non praedicat legalia. Dicitur terminus unius gentis, id est Christus lucernam suam non posuit sub modio, quia fidem suam in terminis unius gentis non conclusit. Dicitur temporale commodum quod continet annonam. Et lucerna non est ponenda sub modio, quia pro temporali commodo non est praedicandum; vel nemo debet abscondere lucernam sub modio, id est cessare a praedicatione timore poenae corporalis, ut per modium corpus figuretur quod in se continet animam.
 Modus, maneries; unde Apostolus: Multifarie multisque modis. Dicitur mediocritas sive mensura secundum quod soliti sumus dicere: Iste nescit tenere modum in factis suis vel verbis; unde auctor ait: Excessit medicina modum. Dicitur affectus secundum quod soliti sumus dicere: Modis omnibus deprecamur te, ut hoc facias, id est omni mentis affectu. Dicitur modulatio, juxta quod dicitur: Iste temperat citharam suam ad diversos modos canendi, unde in libro Sapientiae: Requirentes modos musicos et narrantes carmina scripturarum. Dicitur intentio, unde in Psalmo: Quo modo dicitis animae meae: Transmigra in montem? in qua intentione, ut sint duae dictiones quo modo.
 
 
-[0861B] {#pl.210.0861b}
+[861B] {#pl.210.861b}
 Moechari. Notat etiam aliquam illicite cognoscere, ut moechia dicatur omnis illicitus concubitus; unde: Non moechaberis. Notat concupiscere, unde: Qui viderit mulierem ad concupiscendum eam, jam moechatus est eam in corde suo. Notat verum intellectum Scripturae subtrahere et falsum inquirere, unde Apostolus: Qui doces non moechandum moecharis. Notat idololatrare, unde frequenter Juda dicitur moechari a prophetis.
 
 
-[0861C] {#pl.210.0861c}
+[861C] {#pl.210.861c}
 Mola, proprie. Dicitur quantalibet poena temporalis, unde in Evangelio: Si quis scandalizaverit, etc., suspendit mola. Dicitur dens molaris, unde David: Dentes molas leonum confringet Dominus. Mystice tamen hoc significat persecutionem tyrannorum vel pravam suggestionem daemonum. Dicitur conjugalis status, quia cum multiplici cura et labore est, unde in Evangelio: Duo in mola, unus assumetur et alter relinquetur; quia de conjugatis quidam salvabuntur, quidam damnabuntur. Dicitur spes vel timor, quia inter spem et timorem debet moli Christianus, unde in Deuter.: Non accipies alteram molam loco pignoris; quia spes sine timore praesumptio est, timor sine spe desperatio. Solet etiam apud auctores signare pulices, etc.
 
 
-[0861D] {#pl.210.0861d}
+[861D] {#pl.210.861d}
 Molle dicitur delicatum, unde verbum sacrae Scripturae dicitur molle per expositionem quod prius durum erat per obscuritatem; unde in Psalmo: Molliti sunt sermones ejus super oleum et ipsi sunt jacula.
 Mollire, proprie. Notat delectare, unde in Psalmo: Molliti sunt sermones. Notat demulcere, unde Salomon: Ut eruaris a muliere extranea, quae mollit sermones suos, id est sermonibus demulcet. Notat turbare, unde legitur quod Dominus mollivit cor ejus.
 
 
-[0862A] {#pl.210.0862a}
+[862A] {#pl.210.862a}
 Monile, proprie. Dicitur etiam praedicator vel doctor qui facto vel exemplo alios monet, unde: Collum tuum sicut monilia; collum Ecclesiae dicuntur doctores, quia sicut per collum trajicitur cibus in stomachum, sic praedicatores sacram Scripturam exponentes, trajiciunt cibum sacrae Scripturae in animam. Dicitur virtus, unde in Apoc.: Vidi civitatem sanctam Jerusalem, etc., ornatam monilibus suis.
 Mons, proprie. Dicitur haereticus propter superbiam, unde David: Quo modo dicitis animae meae: Transmigra in montem sicut passer; secundum aliam expositionem seu translationem nec hoc dicitur quantum ad rei veritatem, sed quantum ad haereticorum opinionem, haeretici enim fingunt se altos esse in virtutibus. Dicitur Christus propter eminentiam virtutis: Erit in novissimis diebus praeparatus mons in vertice montium; hoc Isaiae. Dicitur etiam diabolus propter eminentiam superbiae, unde in Evangelio: Si quis habuerit tantum fidei, etc., et dixerit huic monti. Dicitur sanctus, unde David: Montes excelsi cervis; et alibi: Fundamenta ejus in montibus sanctis. Dicitur superbus, unde David: Tange montes et fumigabunt, id est tange superbos per compunctionem et fumigabunt per lacrymarum effusionem, quia fumus lacrymam producit et fletum; et alibi: Fundamenta montium. Dicitur celsitudo virtutis, unde in propheta: Ascende in montem tu qui evangelizas Sion. Dicitur sacra Scriptura propter eminentiam doctrinae, unde Habacuc: Deus ab austro veniet et sanctus de monte Pharan, id est umbroso vel condenso. Sacra Scriptura, mons umbrosus vel condensus; propter difficultatem intelligentiae. Dicitur Ecclesia, unde Psalmista: Et deducet in montem sanctum tuum. Dicitur vita aeterna propter securitatem, stabilitatem et dignitatem; unde David: Quis requiescet in monte sancto tuo? Dicitur primitiva Ecclesia de Judaeis, quia prima cepit radios fidei; unde in Psalmista: Ego autem constitutus sum rex ab eo super Sion montem sanctum ejus. Dicitur Vetus vel Novum Testamentum, unde David: Per medium montium pertransibunt aquae, quia doctrina theologica consonare debet utrique Testamento. Dicitur Judaicus populus, unde Isaias de diabolo ait: Sedebo in monte Testamenti, in lateribus aquilonis. Malignus enim spiritus montem Testamenti tenuit, quando Judaicum populum qui legem acceperat sibi per infidelitatem subjunxit. Dicitur mons sancta, unde Job: Mons cadens defluit, cum in mente etiam justi hominis repraesentatio eventu agitur, quatenus sic subito tentetur et hunc inopinato proventu concutiat et prosternat. Dicitur etiam Apostolus, unde: Transferentur montes in cor maris, quod est factum cum praedicatores apostoli a Judaea repulsi ad gentes venerunt. Dicitur alta contemplatio, unde Job de onagro ait: Circumspicit montes pascuae suae. Sancti enim per onagrum signati quanto magis se exterius despiciendo dejiciunt, tanto amplius interius revelationum contemplatione pascuntur. Dicitur aliquis de antiquis Patribus, unde in Psalmo: Illuminans tu mirabiliter a montibus aeternis. Aeternis montibus nos Dominus illuminat, quia per vitam patrum praecedentium radio nos suae claritatis illustrat. Dicitur etiam tumor saecularium potestatum, unde Psalmista: Montes sicut cera fluxerunt a facie Domini. Multi qui prius a lata rigiditate tumuerunt, Deo in carne apparente, sunt magno timore per poenitentiam liquefacti. Et iterum: Ascendunt montes et descendunt campi. Plerumque enim persecutores Domini superbi contra eum veniunt, sed ab eo humiles revertuntur; quia montes ascendunt per tumorem potentiae, sed campi descendunt plani facti per cognitionem culpae vel miseriae.
 
 
-[0863B] {#pl.210.0863b}
+[863B] {#pl.210.863b}
 Monstrum dicitur res praeter cursum naturae, ut homo bicorpor, vel animal biceps vel triceps. Dicitur homo monstruosus, id est crudelis; unde de Moyse legitur in lib. Sapientiae quod in verbis suis monstra placavit, id est Pharaonem et complices ejus, qui quasi monstra erant per crudelitatem, humiliavit; vel monstrum vocatur vitulus conflatilis, qui monstruose ortus est, qui praecepto Moysi contritus est; vel monstra vocantur serpentes quos fecerunt magi de virgis, quos devoravit serpens Moysi, in quem mutata est virga per Moysi verbum; vel monstra dicuntur serpentes igniti, quorum malitiam placavit Moyses, filiis Israel praecipiendo serpentem aeneum aspicere. Dicuntur demonstrationes, unde Aristoteles in Porphyrionis analyticis ait: Gaudeant (?) genera et species monstra ei sunt. Dicitur miraculum, unde in lib. Sapientiae: Fecit ipsis monstra et consumpsit eos in flamma ignis. Monstra vocatur miraculosus terrae hiatus quo absorpti sunt Dathan et Abiron. Et sic potest exponi quod dictum est: In verbis suis monstra placavit, quia plagas quibus percussit Dominus Aegyptum verbis suis placavit.
 
 
-[0863C] {#pl.210.0863c}
+[863C] {#pl.210.863c}
 Morbus, infirmitas. Dicitur etiam culpa, unde in Apostolo legitur quod lex Mosaica morbum monstrabat, id est culpam.
 
 
-[0863D] {#pl.210.0863d}
+[863D] {#pl.210.863d}
 Mordere, proprie, detrahere, unde Apostolus: Ne mordentes vos invicem consumamini. Notat subtrahere, unde legitur Christus infernum momordisse, id est aliquos ex inferno extraxisse. Notat vexare, unde dicitur Leviathan momordisse vermiculum et captum esse per hamum; vermiculus Christi humanitas, hamus divinitas; diabolus persecutus est humanitatem Christi usque ad mortis articulum, et captus est per divinitatis aculeum.
 Mori, proprie. Notat etiam peccare, unde: Anima peccans moritur. Notat poenitere, unde aliquis dicitur mori peccato. Notat damnari, unde in propheta: Vita vivet et non morietur, id est non damnabitur. Et quot modis dicitur mors, tot modis dicitur mori.
 
 
-[0864A] {#pl.210.0864a}
+[864A] {#pl.210.864a}
 Mors, finis vitae, qua aliquis dicitur moriens; unde Apostolus: Christus factus est pro nobis obediens usque ad mortem. Dicitur separatio animae et corporis, qua aliquis dicitur mortuus; unde idem: Absorpta est mors in victoria. Dicitur timor mortis. Dicitur destructio mortis, unde propheta: O mors, ero mors tua, quasi dicat Christus: o timor mortis, ego ero destructio tua; quia antiqui patres qui fuerunt ante adventum Christi, magis timebant mortem quam moderni, sed post adventum Christi fideles, magis roborati exemplo Christi et gratia, minus timuerunt mortem; unde de multis legimus quod cucurrerunt spontanee ad passionem. Dicitur peccatum, quia est peccatum mortis; unde in Psalmo: Quoniam non est in morte qui memor sit tui, id est nullus permanens in mortali peccato memor est Dei ad veniam, et alibi in lib. Proverb.: Mors et vita in manibus linguae. Dicitur etiam poena aeterna, unde David: Mors depascet eos. Dicitur necessitas moriendi, unde legitur: Quacunque hora comederitis, morte moriemini, id est necessitati moriendi subjacebitis. Dicitur cupiditas, unde in Psalmo: Qui exaltas me de portis mortis. Dicitur diabolus qui fuit causa mortis, unde: Ab Adam usque ad Christum regnavit mors, id est diabolus, qui ante adventum Christi magis dominabatur in hominibus quam modo dominari potest; quaere verbo Naturale.
 
 
-[0864C] {#pl.210.0864c}
+[864C] {#pl.210.864c}
 Morsus, proprie. Dicitur diminutio vel exspoliatio, unde propheta: O mors, ero mors tua, morsus tuus ero, inferne, id est potestatem tuam diminuam et meos extraham. Eleganter diminutio potestatis vel abstractio sanctorum dicitur morsus; quia, qui mordet pomum partem abscidit et non omnino absorbet, sic Christus potestatem inferni diminuit et ab inferis suos liberavit. Dicitur etiam diaboli deceptio, unde homo legitur periisse morsu serpentis antiqui.
 Mortalis, potens mori; unde Adam dicitur fuisse mortalis ante peccatum; non ideo quod non posset non mori, sed quia poterat mori. Dicitur necessario moriturus, unde Apostolus: Homo per peccatum Adae factus est mortalis; ait enim Apostolus: Mortale hoc induet immortalitatem. Dicitur corruptibilis, unde Apostolus: Simul et mortalia corpora nostra. Dicitur etiam causa mortis, unde peccatum mortale dicitur.
 
 
-[0864D] {#pl.210.0864d}
+[864D] {#pl.210.864d}
 Mortuus, proprie. Dicitur etiam peccator; unde in Evangelio: Sinite mortuos sepelire mortuos suos. Dicitur justificatus qui peccato est mortuus, unde Apostolus: Mortui estis peccato semel. Dicitur damnatus, unde David: Non mortui laudabunt te, Domine. Dicitur mortuus proprii esse egressus, unde in Evangelio: Nisi granum frumenti cadens in terram mortuum fuerit, id est per putredinem esse desierit. Dicitur etiam qui non potest mereri, unde in Eccle.: Melior est canis vivus leone mortuo: hoc dictum est superius. Dicitur vilis et dejectus, unde David de Saul: Quid me persequeris canem mortuum et pulicem unum? Dicitur illud quod nihil in se continet vivum, vel permittit vivere; unde mare mortuum dicitur, quia nihil in se sustinet vivum. Dicitur arens, unde arbor dicitur mortua, id est arens.
 
 
-[0865A] {#pl.210.0865a}
+[865A] {#pl.210.865a}
 Motus, participium; aliquis qui labitur per venialem culpam, unde in Psalmo: Si dicebam: Motus est pes meus. Dicitur labens per culpam mortalem, unde David: Turbati sunt et moti sunt. Dicitur aliquis humilians se per poenitentiam, unde Psalmista: Fundamenta montium conturbata sunt et mota sunt.
 Moveri, proprie. Dicitur variari, unde Boetius: Stabilisque manens das cuncta moveri. Notat bono privari, unde Psalmista: Qui facit haec, non movebitur in aeternum. Notat ad iram excitari, unde solet dici: Iste movetur ad iram. Notat dubitare, unde aliquis dicitur moveri super quaestione, id est dubitare.
 
 
-[0865B] {#pl.210.0865b}
+[865B] {#pl.210.865b}
 Mulier est nomen sexus, unde in Evangelio: Quid mihi et tibi est, mulier? Dicitur corrupta, unde: Inter natos mulierum. Dicitur uxor, unde Apostolus: Quandiu vivit vir, alligata est mulier viro; si autem mortuus fuerit, absoluta est a lege viri. Dicitur Ecclesia, unde in Gen.: Ponam inimicitias inter te et mulierem, id est inter diabolum et Ecclesiam; et alibi: Mulierem fortem quis inveniet? Dicitur sapientia Dei, id est Filius; unde legitur in Evangelio de muliere quae amissa drachma accendit lucernam, quod superius expositum est. Dicitur sensualitas, unde Apostolus ait quod vir caput est mulieris, id est ratio sensualitatis. Et sicut vir debet regere mulierem, ita ratio sensualitatem. Dicitur haeresis, unde Salomon: Ut eruaris a muliere extranea et ab alienigena quae mollit sermones suos. Dicitur idololatria, unde in Apoc.: Vidi mulierem ebriam de sanguine sanctorum martyrum. Dicitur carnalis delectatio, unde Salomon: Speciem mulieris alienae admirati multi reprobi facti sunt. Dicitur infirma mens, unde Sapiens ait: Melior est iniquitas viri quam benefaciens mulier; quia nonnunquam culpa fortium occasio virtutis, sic etiam virtus infirmorum occasio peccati. Per virum fortis quilibet et discretus designatur, per mulierem mens infirma et indiscreta accipitur. Dicitur etiam vitium, unde Zach.: Levavi oculos meos, et vidi; et ecce duae mulieres egredientes, et spiritus in alis earum, et habebant alas quasi alas milvi, et levaverunt eas inter coelum et terram; per duas mulieres duo principalia vitia, superbiam et inanem gloriam, quae impietati absque ulla dubitatione conjuncta sunt, accipimus; quae in alis suis spiritum habere narrantur, quia in actibus suis Satanae volanti deserviunt. Et habebant alas quasi milvi. Milvus semper studet insidiari pullis; istae ergo mulieres alas habent quasi alas milvi, quia actiones earum procul dubio milvo sunt similes, quia insidiantur semper vitae parvulorum.
 
 
-[0865D] {#pl.210.0865d}
+[865D] {#pl.210.865d}
 Multus proprie magnus, unde Paulus: In multa patientia, in jejuniis multis. Dicitur etiam gravis, unde in Psalmo: Multae tribulationes justorum. Dicitur etiam omnis, unde: Multi sunt vocati, pauci electi, id est omnes. Item: Dimissa sunt ei peccata multa, id est omnia. Similiter: Ibi multa congregata quae in pulvere dormierunt; et in Luc.: Vocavit multos ad coenam, id est omnes.
 
 
-[0866A] {#pl.210.0866a}
+[866A] {#pl.210.866a}
 Mulus, proprie, fatuus vel furiosus, unde David: Nolite fieri sicut equus et mulus.
 Mundus, purus, et sic est adjectivum. Mundus substantivum dicitur ornamentum mulierum quo ornabant se ingressurae ad viros, unde legitur quod custos Esther acceleravit mundum muliebrem. Dicitur mundanorum amator, unde in Joan.: Et mundus eum non cognovit, id est mundi amatores; et alibi: Et princeps hujus mundi ejicietur foras. Non enim diabolus dicitur princeps hujus mundi quod potestatem habet in rebus mundanis, sed ideo quod in amatoribus mundanorum regnat per culpam. Dicitur sapientia Dei juxta quam mundus factus est, quae a prophetis dicitur archetypus mundus, quasi principalis mundi figura; unde Boetius: Pulchrum pulcherrimus ipse Mundum mente gerens. Dicuntur homines mundi, unde de Christo dicitur in Evangelio: Totus mundus abiit post eum, id est universi homines de mundo. Dicitur mundana conversatio, unde in Joanne: Sciens Jesus, etc., ut transeat ex hoc mundo ad Patrem. Dicitur superior pars rationis, quae a munditia dicitur, quia errat nec decipit; unde in Joanne: Qui illuminat omnem hominem venientem in hunc mundum, id est ascendentem ad superiorem rationis partem. Dicitur homo qui in multis similis est mundo: sicut in mundo majori firmamentum movetur ab oriente in occidentem et revertitur in orientem, sic ratio in homine movetur a contemplatione orientalium, id est coelestium, primo considerando Deum et divina, consequenter descendit ad occidentalia, id est ad considerationem terrenorum, ut per visibilia contempletur invisibilia, deinde revertitur ad orientem iterum considerando coelestia. Et sicut planetae moventur contra firmamentum et retardant ejus motum, sic, quinque sensus moventur contra rationem et impediunt ejus motum, ratio tamen eos fert secum et servire cogit. Et sicut in majori mundo Deus imperat in coelestibus; angeli vero, quasi ejus milites, discurrentes per mundum Deo subjecti homines regunt, et eis consulunt, homines vero in terra quasi in suburbio humanae civitatis habitant: sic sapientia in throno capitis locum habet, voluntas in corde, voluptas in renum suburbio. Et sicut mundus constat ex quatuor elementis, sic homo ex quatuor humoribus, elementorum proprietatibus consonis, id est melancolia quae gerit vicem terrae: flegmate quod gerit vicem aquae, sanguine qui gerit similitudinem ignis. Homo etiam habet similitudinem cum omni creatura, cum lapidibus in essendo, cum arboribus in vivendo, cum brutis animalibus in sentiendo, cum angelis in discernendo.
 
 
-[0867A] {#pl.210.0867a}
+[867A] {#pl.210.867a}
 Munus, proprie, Ecclesia; unde in Psalmo: Et filiae Tyri in muneribus. Dicitur bonum opus, unde Matth.: Si offers munus tuum ad altare et habes aliquid adversus fratrem tuum, etc., id est si vis aliquod opus bonum offerre Deo in fide, prius pete a proximo tuo ut tibi remittat injurias. Dicitur homo qui se offert Deo, unde David: Reges Tharsis et insulae munera offerent, id est se ipsos Deo. Dicitur remuneratio, unde Psalmista: Et munera super innocentem non accepit, id est remunerationes. Dicitur etiam officium, unde: Ordo angelicus illius rei censetur nomine quam plenius possidet in munere.
 Muraenula, parva muraena, id est lampreda; unde quidam ait: Suspectus muraena cibus. Dicitur scientia theologica, quae eleganter muraenula dicitur, quia, sicut muraenula est labilis, sic scientia theologica cito elabitur a mente humana; unde in Cant.: Muraenulas aureas faciemus tibi, id est in sacra Scriptura varias offeremus tibi sententias, aureas per sapientiam, vermiculatas argento, id est splendentes eloquentia.
 
 
-[0867B] {#pl.210.0867b}
+[867B] {#pl.210.867b}
 Murmurare proprie indignari, unde in Evangelio legitur de operariis qui prima hora operati sunt in vinea, quod ipsi murmuraverunt contra patremfamilias qui unum denarium dedit eis et his qui ultima hora operati sunt; qui ultima hora venerunt significant gentiles; eis autem dabitur idem denarius quantum ad Judaeorum opinionem, non quantum ad rei veritatem; videntes ergo Judaei gentiles remunerari denario aeternae beatitudinis, quem sibi deberi putabant, indignabuntur. Notat etiam dubitare, unde: Murmurabant autem Judaei ad invicem, dicentes. Notat admirari, unde secundum aliam expositionem illi qui prima hora operati sunt in vinea usque ad vesperam, significant illos qui omnibus diebus vitae suae servierunt Deo. Illi vero qui ultima hora, significant illos qui in fine vitae poenitent. In die autem judicii illi qui semper servierunt Deo, murmurabunt contra Deum de hoc quod tantum remunerabit alios quantum se, id est admirabuntur gratiam Dei et misericordiam exhibitam eis qui ultimo venerunt.
 
 
-[0867C] {#pl.210.0867c}
+[867C] {#pl.210.867c}
 Murus, proprie. Dicitur Christus; unde Isaias: Urbs fortitudinis nostrae Sion Salvator, ponetur in ea murus et antemurale; ipse enim nobis murus est qui nos undique custodiendo circumdat. Antemurale muri omnes prophetae fuerunt, qui prius quam Dominus appareret in carne, ad construendam fidem missi sunt. Dicitur Ecclesia, unde in Cant.: Ego sum murus et verba mea turris, id est praedicatores mei qui aliis propinant potum coelestis doctrinae, sed comparabiles turri qui alios defendunt sicut turris civitatem. Dicitur munimen fidei Christianae, unde Job de persecutoribus fidelium: Quasi rupto muro, et aperta janua, irruerunt super me; quasi murus rumpitur cum pravorum persuasionibus fides de Redemptore nostro in quorumdam cordibus dissipatur. Quasi rupto muro et aperta janua super bonos mali irruerunt cum accepta temporaliter potestate perversi ipsa quoque in quorumdam cordibus destruere munimina fidei conantur. Dicitur munitio, unde Jer.: Dominus dissipavit muros filiae Sion, id est munitiones; et alibi in Job: Quasi rupto muro hostis ingreditur cum vel malorum spirituum vel pravorum hominum persuasione callida disciplinae munimenta in corde dissipantur. Dicuntur sancti, unde Isaias: Super muros tuos, Jerusalem, constitui custodes, id est sanctis tuis, o Ecclesia, deputavi custodiam angelorum. Dicitur sacra Scriptura qua munitur Ecclesia Dei, cujus custodiae deputati sunt sancti, id est ejus scriptores vel expositores. Dicitur peccatum, unde in Psalmo: Et in Deo meo transgrediar murum, id est per gratiam Christi repellam a me peccatum, quod est obstaculum ne transeam ad Deum. Murus quippe est omne quod itineri nostro objicitur ne ad Deum, qui diligitur, transeatur; sed hunc murum transgredimur cum pro amore supernae patriae quaeque in hoc mundo fuerint subjecta calcamus. Dicitur defensio, unde: Non ascendisti ex adverso nec opposuisti te murum pro domo Israel. Dicuntur apostoli, unde propheta: Tradidi in manus impii muros tuos, id est apostolos qui sunt muri fidelium, quos Satan expetivit ut cribraret sicut triticum. Dicitur fides, unde Jer.: Luxit antemurale et murus pariter dissipatus est, id est fides. Dicitur divina potentia, unde Isaias: Clamavit cor eorum ad Dominum super muros filiae Sion, id est contra divinam potentiam.
 
 
-[0868C] {#pl.210.0868c}
+[868C] {#pl.210.868c}
 Mus proprie talpa, unde in lib. Reg. legitur quod mures ebulliebant de terra et corrodebant extales Philistinorum. Dicitur etiam similitudo muris, unde legitur quod Philisthaei arcam remiserunt cum muribus aureis.
 Mutire, proprie. Notat latrare, unde legitur quod, percussis primogenitis Aegypti ab angelo exterminatore, nec canis mutivit apud Hebraeos. Sed mutere dicitur tacere, unde in Evangelio: At ille obmutuit.
 Mutus, proprie. Dicitur faciens rem mutam, unde in Luca: Erat illic ejiciens daemonium, et illud erat mutum, id est hominem faciens mutum. Dicitur non volens loqui, unde in Isaia de pravis praelatis dicitur: Vae vobis, canes muti! Dicitur non valens nec debens loqui, unde idola dicuntur surda et muta. Dicitur reprehensus ne loquatur, unde Psalmista: Muta fiant labia dolosa.
 
 
-[0868D] {#pl.210.0868d}
+[868D] {#pl.210.868d}
 Myrrha, proprie, amaritudo; unde in Cant.: Fasciculus myrrhae dilectus meus mihi, quia Christi passio Ecclesiae summa fuit amaritudo. Dicitur carnis mortificatio, unde in eodem: Ibo ad montem myrrhae. Ecclesia dicitur mons myrrhae, quia multi multipliciter in Ecclesia suam carnem mortificant. Dicitur vitiorum destructio, unde in Cant.: Manus meae distillaverunt myrrham, id est per bona opera destruxi vitia. Dicitur passibilitas, unde ibidem: Messui myrrham meam; verba sunt Christi loquentis de se secundum statum immortalitatis; ac si dicat: Praecidi a me passibilitatem. Dicitur Sapientia Dei, unde in libro Sapientiae: Quasi myrrha electa. Dicitur poenitens, qui castigat carnem suam et in servitutem redigit, unde David: Myrrha, et gutta, et casia. Dicitur virtutum suavitas, unde secundum aliam expositionem: Myrrha, et gutta, et casia; Christus veniens, myrrha, et gutta, et casia in vestimento utitur, quia ex electis suis, quibus se misericorditer induit, myrrhae fragrantiam aspergit. Sanctae namque animae ab antiquis patribus editae Redemptorem suum in honorem ejus delectant; quia, ex eo quod bene agunt, suae laudi nihil vindicant.
 
 
-[0869A] {#pl.210.0869a}
+[869A] {#pl.210.869a}
 Myrtus, proprie, tranquilla mens; unde Isaias: Pro saliunca ascendet abies et pro urtica crescet myrtus; pro saliunca namque ascendet abies, dum in sanctorum corda pro abjectione terrenae cogitationis altitudo supernae contemplationis oritur; pro urtica myrtus crescet, cum justorum mentes a prurigine vitiorum et ardore ad castitatis temperiem tranquillitatemque proveniunt, quia tunc terrena non appetunt, dum flammas carnis desideriis coelestibus exstinguunt. Dicuntur myrtus illi qui tribulationes proximorum temperant, unde Isaias: Dabo in solitudine cedrum in spinam et lignum olivae. Per cedrum, quia magni odoris et imputribilis naturae, retributionem aeternae vitae accipimus; per spinam, quae pungit, poenitentia pro praeteritis peccatis injuncta accipitur; per myrtum illi signati sunt, qui afflictionibus proximorum compati sciunt, eorumque tribulationem per compassionem temperant.
 
 ### N
 
 
-[0870A] {#pl.210.0870a}
+[870A] {#pl.210.870a}
 N
 
 
-[0869] {#pl.210.0869}
+[869] {#pl.210.869}
 Nardus proprie arbor aromatica. Dicitur factum de spicis nardi, unde in Evangelio de Maria Magdalena quod attulit alabastrum nardi spicati. Dicitur etiam redolentia bonae famae vel bona fama, unde: Cum esset rex in accubitu suo, nardus dedit odorem suum, id est postquam Christus ascendit in coelum sedens ad dexteram Patris, fama Christi vel Ecclesiae dilatata est per universum orbem. Dicitur charitas, unde praedicta auctoritas sic potest exponi: Cum esset rex in accubitu suo, id est postquam Christus humiliatus est per incarnationem, nardus mea dedit odorem suum, id est charitas mea inflammata est, etiam usque ad inimicum extensa. Dicitur bona operatio aliis praebens exemplum bene operandi, unde in Carmine: Nardus et crocus et fistula.
 
 
-[0869C] {#pl.210.0869c}
+[869C] {#pl.210.869c}
 Naris, proprie. Dicitur fatuitas; unde Salomon: Circulus aureus in naribus suis, mulier pulchra et fatua. Circulus aureus, nitor eloquii haereticorum, qui est in naribus suis, id est qui procedit a fatuitate haereticorum. Dicitur prava suggestio diaboli, unde Job loquens de Behemoth, id est de diabolo, ait: De naribus ejus procedit fumus, quia a prava diaboli suggestione procedit obtenebratio mentis humanae. Dicitur praescientia: Quiescite ergo ab homine cujus spiritus in naribus ejus.
 
 
-[0869D] {#pl.210.0869d}
+[869D] {#pl.210.869d}
 Nasci, proprie. Notat aeterna generatione a Patre procedere, unde Origenes ait quod Filius semper nascitur, id est aeterna generatione a Patre procedit. Notat renasci per gratiam, unde Christus ad Nicodemum in Joanne: Oportet vos denuo nasci. Notat oriri vel incipere aperte, unde luna vel sol dicitur nasci ubi primo apparet. Fluvius etiam ibi nasci dicitur, ubi oritur. Notat incipere esse, unde Dominus in Evangelio: Bonum esset ei si natus non fuisset homo, id est nullum malum fuisset Judae, si non incoepisset esse.
 Nasus, proprie. Dicitur praelatus aliis praeeminens in virtutibus; unde in Cant.: Nasus tuus sicut turris Libani quae respicit contra Damascum. Dicitur discretio, sicut voce Dominica in laudibus Ecclesiae dicitur: Nasus tuus sicut turris quae est in Libano. Per nasum odores fetoresque discernimus, et ideo per nasum provida sanctorum discretio designatur. Turris in altum speculationis ponitur ut hostis veniens a longe videatur; et ideo nasus Ecclesiae turri similis dicitur, quia sanctorum provida discretio, dum circumquaque sollicite conspicit in altum posita, priusquam veniat culpa deprehendit.
 
 
-[0870C] {#pl.210.0870c}
+[870C] {#pl.210.870c}
 Natale dicitur nativitas, unde nativitas Christi solet dici natale. Dicitur mors sancti, quae eleganter dicitur natale, quia tunc primo anima vere incipit vivere quando egreditur statum nostrae miseriae; unde mors sancti Laurentii vel Martini dicitur natale. Solet etiam dici depositio, quia tunc de ponit carcerem carnis. Dicitur etiam obitus, quia tunc animae sancti veniunt obviam angeli. Nuncupatur etiam transitus, quia oportet animam sancti multa transire loca, antequam perveniat ad coelum empireum. Dicitur etiam dormitio; quia, sicut aliquis in dormiendo quiescit, ita anima post mortem refrigerium invenit; et sicut aliquis dormiens excitatur a somno, cum omnimoda membrorum integritate et incolumitate, ita sancti excitabuntur a somno mortis in die resurrectionis. Sola autem mors beatae Virginis Mariae assumptio dicitur, secundum illorum opinionem qui cum corpore eam assumptam in coelum opinantur. Vel dicitur assumptio, id est super choros angelorum exaltatio, unde in Antiph.: Exaltata est sancta Dei genitrix super choros angelorum ad coelestia regna.
 
 
-[0870D] {#pl.210.0870d}
+[870D] {#pl.210.870d}
 Natare, proprie. Notat profundum sacrae Scripturae non attingere, unde dicitur quod sacra Scriptura est fluvius in quo et agnus pedat et camelus natat, id est simplex sufficienter instruitur et sapiens profundum sacrae Scripturae attingit. Notat abundare, secundum quod soliti sumus dicere: Iste natat in divitiis. Sumitur etiam natare pro supereminere, unde Statius: Natat ignis in ore purpureus. Sumitur etiam pro movere, quia qui natat movetur; unde Statius: Oculos in mortem natantes.
 
 
-[0871A] {#pl.210.0871a}
+[871A] {#pl.210.871a}
 Natura aliquando ita large sumitur, quod omne illud, quid, quo modo potest intelligi, natura dicatur; unde Boetius: Natura est quidquid quid quo modo intelligi potest. Secundum hanc expositionem et hyle et Deus potest dici natura; quia, quamvis hyle proprie intellectum capi non possit, sed tantum per formae abnegationem, tamen quo modo intelligitur. Similiter divina forma, quamvis tantum intelligatur per materiae remotionem, tamen quo modo intellectu capitur. Aliquando sumitur in designatione substantiae tantum, unde Boetius: Natura est quidquid agere vel pati potest; et secundum hanc acceptionem, Deus potest dici natura, quia ipse est causa universorum efficiens. Restringitur tamen hoc nomen natura circa substantiam corpoream, unde Boetius: Natura est principium motus per se et non per accidens; hoc enim tantummodo pertinet ad substantiam corpoream ut sit principium motus per se, id est ut principaliter et per se moveatur; ipsa enim sola proprie movetur aut a centro ad circumferentiam, ut levia, scilicet ignis et aer; aut a circumferentia ad centrum, ut gravia, scilicet terra et aqua. Restringitur etiam circa substantialem differentiam et specificam quae adveniens generi facit speciem, ut hoc universale rationabile, unde Boetius: Natura est reformans specificam differentiam. Dicitur esse substantiale rei per quod res nascitur, id est suum esse ingreditur; unde dicitur Christus duarum naturarum, quia tam humanitas quam divinitas est esse Christi. Dicitur origo, unde dicitur quod angelus de natura habuit peccare, id est ab origine habuit libertatem arbitrii ad bene agendum vel male; unde Plato in Timaeo introducens Deum loquentem ad angelos ait: Dii deorum natura quidem indissolubiles. Dicitur etiam complexio, unde: Physica res diversas diversarum naturarum asserit, id est complexionum. Dicitur vitium inolitum pro natura, unde in jure consuetudo dicitur altera natura, et homo dicitur mori de natura, id est ex vitio inolito pro natura. Dicitur naturalis calor, unde physicus dicit esse pugnam inter morbum et naturam, id est naturalem calorem. Dicitur naturalis ratio, unde Apostolus ait quod gentes, quae legem non habent, naturaliter quae legis sunt faciunt, id est naturali instinctu rationis; et secundum hoc solet dici quod natura dictat homini ut non faciat aliis quod sibi non vult fieri, id est naturalis ratio. Dicitur potentia rebus naturalibus indita, ex similibus procreans similia, unde aliquis dicitur fieri secundum naturam; unde Hilarius ait quod Creator factus est creatura, non est naturae ratio, sed potestatis exceptio.
 
 
-[0871D] {#pl.210.0871d}
+[871D] {#pl.210.871d}
 Navigium, proprie, navis. Gubernaculum navis, unde in Joanne: Mitte in dexteram navigii rete. Dicitur etiam actus navigandi, unde alibi in Evangelio: Alii autem discipuli navigio venerunt.
 
 
-[0872A] {#pl.210.0872a}
+[872A] {#pl.210.872a}
 Navis proprie. Dicitur etiam Ecclesia; quia, sicut mediante nave, aliquis pertransit mare veniens ad portum, ita aliquis mediante Ecclesia quasi spirituali nave pertransiens hoc mare magnum et spatiosum, id est mundum, pervenit ad aeternae beatitudinis portum; unde de fidelibus in Ecclesiis constitutis legitur in Psalmo: Qui descendunt mare in navibus, id est qui a contemplativa vita descendunt in activam, existentes in Ecclesiis. Dicitur ille qui explorat terrenum gaudium vel per carnales voluptates, vel honores, vel divitias; unde David dicit: In spiritu vehementi conteres naves Tharsis, id est in Spiritu sancto vel amaritudine cordis convertes ad poenitentiam illos qui explorant terrena gaudia. Tharsis enim interpretatur exploratio gaudii. Vel per naves intelliguntur gentiles. Tharsis enim metropolis est Ciliciae, et per Tharsim intelligitur Cilicia, per Ciliciam gentilitas, ut a parte totum intelligatur. Est ergo sensus: In spiritu vehementi conteres naves Tharsis, id est gentiles convertes ad fidem. Dicitur ille qui fluctuat in profundo carnalium delectationum, unde propheta: Super omnem murum munitum et super omnes naves Tharsis. Dicitur negotiatio facta in mundo isto terrenis lucris inhians, unde Joannes: Vae, vae, civitas magna Babylon, in qua divites facti sunt omnes qui habent naves in mari.
 
 
-[0872C] {#pl.210.0872c}
+[872C] {#pl.210.872c}
 Ne ponitur interrogative aliquando, unde Job: Putasne mortuus rursum homo vivat. Consecutive, unde David: Domine Deus meus, etc., ne quando. Ponitur negative, unde: Vide ne facias. Assertive, unde Boetius in prologo libri De Trinitate: Sed ne, id est sed. Quandoque ponitur pro ut, unde in Theodolo de chatino dicitur: Ne patiatur, id est se simulat, esse draconem.
 Nebula proprie, unde Salomon ait: Dixit Dominus ut habitaret in nebula. Nunquam hoc legitur Dominus dixisse; sed, quia in monte Sina apparuit in nebula, et praecessit Israel in nube, et ante Moysen Dominus in caverna petrae pertransiit etiam in nebula, ideo Salomon ponit dictum pro opere, ut sit sensus: Dominus dixit, id est opere monstravit. Dicitur tribulatio, unde: Dies tenebrarum et caliginis, dies nebulae et turbinis, hoc potest intelligi de Babylonica captivitate vel de die judicii. Dicitur praedicator, unde Job: Nunquid elevabit ut nebula vocem suam. Dicitur ignorantia, unde: Nebulam sicut cinerem spargit, quia Christus ignorantiae obscuritatem provenientem ex caligine culpae tollit per poenitentiam et humilitatem, significatam per cinerem.
 
 
-[0872D] {#pl.210.0872d}
+[872D] {#pl.210.872d}
 Nec pro non et pro et, unde: Mulier, ubi sunt qui te accusabant, etc., nec ego te condemnabo. Aliquando ponitur negative, unde solet dici: Nec hoc nec illud est verum.
 Necessarium dicitur proprie inevitabile, et secundum hoc necessarium ponitur contra contingens; unde dicitur Deum esse necessarium. Dicitur etiam hoc quo aliquis indiget, et secundum hoc dicitur necessarium contra superfluum, unde Salomon: Divitias et paupertates ne dederis mihi, sed tantum victui meo tribue necessaria. Dicitur aliquando utile, unde Dominus in Evangelio: Porro unum est necessarium. Et quot modis ponitur necessarium, tot modis ponitur necesse.
 
 
-[0873A] {#pl.210.0873a}
+[873A] {#pl.210.873a}
 Necessitas dicitur indigentia, unde: In necessitate probatur amicus. Dicitur inevitabilitas, unde in Decretis: Necessitas frangit legem. Dicitur tribulatio vel adversitas, unde David: Tribulationes cordis mei multiplicatae sunt: de necessitatibus meis erue me; adversitates sive tribulationes recte dicuntur necessitates, quia necessarium est nos eas pati usque in finem vitae, vel quia juxta necem sitae sunt, necessitates dicuntur, quia et ad mortem sunt praeambulae et mortis significativae.
 
 
-[0873B] {#pl.210.0873b}
+[873B] {#pl.210.873b}
 Negare significat etiam praecepta divina non implere, unde in Apostolo de peccatoribus dicitur quod ore Deum confitentur, factis autem negant. Notat etiam non dare, unde solet dici: Terra negat fructum, id est non dat.
 Nequitia dicitur malitia qua quis vult malum aggredi illud quod perficere nequit. Vel dicitur illa malitia qua homo semper laborat proximo nocere, unde dicitur nequam, id est non aequus, quia contra aequitatem agit; unde dicit Apostolus: Repletos omni iniquitate, etc., nequitia.
 
 
-[0873C] {#pl.210.0873c}
+[873C] {#pl.210.873c}
 Nervus, proprie, unde Job: Ossibus et nervis compegisti me. Dicitur instrumentum in quo ponuntur damnati, unde legitur in lib. Reg. quod Aza rex Juda posuit prophetam in nervo, qui redarguerat eum. Dicitur praesens miseria, unde Job: Posuisti in nervo pedem meum. Dicitur habitudo quae est inter peccata, quando aliquis ita perplexus est quod videtur non posse effugere alterutrum peccatorum, unde Job: Nervi testiculorum Leviathan perplexi sunt. Dicitur sententia fortis discretionis, unde secundum aliam expositionem: Posuisti in nervo pedem meum. In nervo Deus pedem hominis posuit quando pravitatem illius forti sententia discretionis suae ligavit. Semitas investigavit, quia subtiliter singula ejus opera dijudicavit; vestigia pedum consideravit quando intentiones operum si recte ponantur examinavit.
 
 
-[0873D] {#pl.210.0873d}
+[873D] {#pl.210.873d}
 Nescire, proprie. Notat etiam reprobare, unde Matth.: Amen dico vobis, nescio vos, id est reprobo. Notat non facere, unde in Evangelio: De die autem illo nemo scit, neque angelus, neque Filius hominis, qui ideo dicitur nescire quia non facit nos scire; ipse tamen scit, sed nos non facit scire. Significat pravum finem ab opere removere, unde in Evangelio: Nesciat sinistra tua quid faciat dextera tua. Sensus est: si bonum facis, non facias intuitu sinistro, id est pro favore humano vel terreno emolimento.
 Nidus, proprie, cor sancti in quo Christus habitat per gratiam; unde Job: Nunquid ad praeceptum tuum elevabitur aquila, et in arduis ponet nidum suum. Dicitur temporalia, quia ex feno et luto solet fieri nidus; per nidum significantur temporalia quae sunt fenalia, id est transitoria et quasi lutea; unde David: Illic passeres nidificabunt, id est in divitibus pauperes temporalia invenient. Dicitur fides Christi, quia ex incarnatione Christi, quae per fenum figuratur, ampliata est fides Christi; unde Job: In nido meo moriar; et David dicit: Etenim passer invenit sibi domum et turtur nidum, etc., id est sensualitas invenit fidem in qua reponit bona opera, quia opera sine fide mortua sunt. Dicitur etiam honor vel delectatio terrena, unde Dominus ad principes terrae: Extraham vos de nido vestro. Dicitur aliquis in quo alius doctrinam suam collocat et in eo delectatur, unde in Evangelio: Vulpes foveas habent et volucres coeli nidos, etc., id est haeretici corda habent subditorum, in quibus collocant doctrinam suam, similiter et superbi qui significantur per aves, sed Christus non habet ubi caput suum reclinet, qui vix invenit aliquos in quibus doctrinam suam collocet qui eam servent.
 
 
-[0874B] {#pl.210.0874b}
+[874B] {#pl.210.874b}
 Niger, proprie. Dicitur offuscatus tribulatione, unde ait Ecclesia in Cant.: Nigra sum, sed formosa; nigra caligine tribulationum, sed formosa candore virtutum. Dicitur despicabilis, unde in Cant.: Comae tuae sicut elatae palmarum, nigrae sicut corvus. Sancti enim despicabiles erant sicut avis turpis et clamosa.
 Nihil ponitur pro non, unde in lib. Sapientiae: Nihil profuerunt vobis divitiae. Dicitur peccatum, unde Joannes: Et sine ipso factum est nihil, id est peccatum. Peccatum dicitur nihil vel quia a vero esse separat, vel quia humanam naturam infirmat, vel quia in eo quod est peccatum nihil est. Dicitur idolum, quia illud quod gentiles credebant esse idolum, scilicet quoddam constans ex imagine et divinitate, nihil est; vel illud idolum quod nullam habet similitudinem cum re naturali dicitur esse nihil, id est nullius rei naturalis gerens similitudinem; quod insinuat Glos. super illum locum Joannis: Et sine ipso factum est nihil, id est peccatum vel idolum.
 
 
-[0874C] {#pl.210.0874c}
+[874C] {#pl.210.874c}
 Nimis aliquando notat superabundantiam, unde David: Tribulationes invenerunt nos nimis. Notat perfectionem vel plenitudinem, unde in Psalmo: Nimis honorati sunt amici tui, Deus.
 
 
-[0874D] {#pl.210.0874d}
+[874D] {#pl.210.874d}
 Nitrum a Nitra provincia ubi nasci solet dicitur, nec multum a salis ammoniaci specie distat. Sicut enim hoc in littore maris fervor conficit solis durando in petras aquas maris, ita in Nitrea, ubi aestate pluviae prolixiores infundunt tellurem, ardor nimius aquas excoquit in petram sali vel glaciei simillimam. Hac utuntur indigenae ad lavandum, unde Psalmista: Si laveris te nitro. Dicitur mens quae induratur per correctionem, unde Salomon: Acetum in nitro qui cantat carmina perverso.
 Nolle sumitur pro non velle; sed quod Deus dicitur nolle aliquid, id est non velle, aliquando insinuat, ut ita loquar, veritatem, et sic insinuat aliquid fieri contra alicujus voluntatem; unde Dominus ad Jerusalem ait: Quoties volui congregare, etc., et noluisti.
 
 
-[0875A] {#pl.210.0875a}
+[875A] {#pl.210.875a}
 Nomen, proprie. Aliquando large sumitur, ut quaelibet dictio nomen dicatur; unde poeta: Foliisque notas et nomine mandas. Dicitur gloria vel fama, unde David: Domine Dominus noster, quam admirabile est nomen tuum! et in Cant.: Oleum effusum nomen tuum. Dicitur res nominis, unde in Evangelio: Quaecunque petieritis Patrem in nomine meo, etc., id est in re hujus nominis Jesus, id est pro salute aeterna, Jesus interpretatur salvator. Dicitur potestas, unde Apostolus: Dedit ei nomen, id est potestatem universorum; et alibi: Data est mihi omnis potestas. Dicitur virtus sive numen, unde dicitur: Baptizo te in nomine Patris, et Filii, et Spiritus sancti, id est in numine vel in virtute. Dicitur invocatio, unde Joannes legitur baptizasse in nomine venturi, id est in invocatione. Dicitur Filius, unde David: Et in nomine tuo videbimus lumen, id est in Filio tuo; quia nomine habetur notitia de re, et per Filium notificatus est Pater, nomen Patris dicitur Filius. Dicitur notitia rei, unde David: Qui numerat multitudinem stellarum, et omnibus eis nomina vocat, id est de singulis notitiam habens. Dicitur meritum, unde in Evangelio: Gaudete, quia nomina vestra scripta sunt in coelis. Dicitur sanctus cujus nomen scriptum est in libro vitae, unde in Apostolo: Sed habes pauca nomina in Sardis; per nomina ipsos homines intelligere debemus; ideo autem nomina ponit ut ostendat se non solum numerum, sed etiam nomina scire electorum suorum qui Moysem novit ex nomine.
 
 
-[0875C] {#pl.210.0875c}
+[875C] {#pl.210.875c}
 Noscere, proprie. Notat approbare, unde Psalmista: Quoniam novit Dominus viam justorum. Notat discernere, unde de Deo dicitur: Ipse novit et decipientem et eum qui decipitur, id est discernit inter istum et illum. Notat praedestinare, unde in Apostolo de Deo dicitur: Ipse novit qui sunt ejus. Notat facere rem esse, unde Orig.: Non enim: res sunt, ideo Deus novit eas, sed ideo sunt quia novit.
 Novacula, proprie. Dicitur etiam Nabuchodonosor qui in Isaia dicitur novacula empta. Dicitur Antichristus, unde in Psalmo: Sicut novacula acuta fecisti dolum. Dicitur autem Antichristus novacula quae promittit innovationem, et incidit, sic Antichristus dolosis suis promittet beatitudinem et occidet. Vel mali dicuntur novacula quae superfluos et inutiles pilos radit, ita mali sanctis capillos radunt, id est inutilia et superflua rapiunt.
 
 
-[0875D] {#pl.210.0875d}
+[875D] {#pl.210.875d}
 Novum, proprie. Dicitur etiam mirabile, unde propheta: Novum faciet Dominus in terra: femina circumdabit virum. Dicitur innovatum, unde Joan.: Vidi coelum novum et terram novam; et in Apostolo: Ecce nova facio omnia. Dicitur innovans, unde in Evangelio: Mandatum novum do vobis. Dicitur purgatum a vetustate culpae, unde legitur: Exue me, Domine, vestimento hoc, id est indue me novum. Dicitur firmum, unde Adam dicitur vetus homo, Christus homo novus; quia Adam fuit infirmus, Christus fuit firmus; quia ex vetustate infirmitas, ex novitate firmitas. Dicitur inauditum, unde in Act. apostolorum legitur quod Athenienses dixerunt ad Paulum et socios ejus praedicantes Christum: Qui sunt isti praedicatores novorum daemoniorum? Dicitur noviter apparens, unde luna dicitur nova, et apud Judaeos dicitur neomenia, id est nova luna.
 
 
-[0876A] {#pl.210.0876a}
+[876A] {#pl.210.876a}
 Nox, proprie. Dicitur etiam caecitas materialis, unde poeta: Longaque animam sub nocte tenebat. Dicitur ignorantia, unde Apostolus: Nox praecessit, dies, etc. Dicitur culpa, unde David: Lavabo per singulas noctes lectum meum, id est purgabo conscientiam meam per singula peccata. Dicitur adversitas, unde in Psalmo: Et in lege ejus meditabitur die ac nocte, id est in prosperis et in adversis. Dicitur tempus ante adventum Christi, unde in lib. Sapientiae: Dum medium silentium tenerent omnia et nox in suo cursu iter perageret. Dicitur Vetus Testamentum, juxta quod illud potest exponi: Nox praecessit. Dicitur mors temporalis, unde David: Et usque ad noctem increpuerunt me renes mei; id est Judaei de quibus natus sum, dicit Christus, persecuti sunt me ad mortem. Dicitur vita praesens, unde in Evangelio: Sero, an media nocte, an galli cantu, an mane. Quae eleganter dicitur nox, quia multis tenebris ignorantiae et culpae involvitur. Dicitur hora in qua Christus veniet ad judicium, quae ideo nox dicitur, quia qua hora venturus sit ignoratur; unde in Evangelio: Media autem nocte clamor factus est. Dicitur minor tentatio, unde David: Per diem sol non uret te, neque luna per noctem: hoc superius dictum est. Dicitur etiam miseria temporis, unde Job: Noctem illam tenebrosus turbo possideat. Dicitur diabolus, unde in Gen.: Vocavitque lucem diem et tenebras noctem, hoc solet exponi de apostatis angelis. Dicitur captivitas, unde Isaias: Ad me clamavit ex Seir: Custos, quid de nocte? custos, quid de nocte? ibi enim introducuntur Idumaei conquerentes de sua captivitate. Dicitur peccator, unde in Psalmo: Et nox ut dies illuminabitur, quia aliquando peccator convertitur sicut justus. Dicitur praedicator qui minoribus praedicat, unde David: Dies diei eructat verbum, et nox, etc., quia praedicatores majora majoribus et minora minoribus praedicant.
 
 
-[0876D] {#pl.210.0876d}
+[876D] {#pl.210.876d}
 Nubes, proprie. Dicitur humana Christi natura, unde Isaias: Ascendam super nubem levem, id est humanam naturam a gravitate peccati liberam; et ingrediar Aegyptum, id est veniam in mundum per assumptam humanitatem. Dicitur praedicator, unde Propheta: Qui sunt hi qui ut nubes volant? et alibi: Mandabo nubibus ne pluant. Eleganter praedicatores comparantur nubibus, quia coruscant miraculis, compluunt doctrinis, intonant minis. Dicitur sacra Scriptura, unde David: Tenebrosa aqua in nubibus aeris, id est obscura intelligentia in Scripturis sacris. Dicitur gratia Spiritus sancti, unde de antiquis patribus ait Apostolus: Et baptizati sunt in nube et mari, id est in baptismo per gratiam Spiritus sancti. Dicitur angelus, unde propheta: Rorate, coeli, desuper et nubes pluant justum, id est angeli annuntient Christi adventum. Dicitur aliquis mobilis, unde Salomon: Qui observat ventum non seminat, et qui considerat nubes non metet; hic peccator nubes dicitur quem diabolus huc illucque impellit tentationibus variis. Qui ergo observat ventum non seminat, et qui considerat nubes nunquam metet; quia is qui tentationes maligni spiritus metuens et malitiam iniquorum conspiciens de se desperat, neque nunc exercetur in boni operis semine, neque post reficietur justae retributionis munere. Dicitur soliditas mentis, unde Job: Subito aer colligitur in nubes. Aer tenuis solidatur, per aerem ergo saecularium mentes designantur, per nubem mentis soliditas figuratur. Dicitur temporale bonum, unde Job: Velut nubes pertransiit salus mea; nubes in alto eminet, sed ad cursum flatus impellitur, sic temporale bonum iniqui hominis in altum per honoris celsitudinem erigi videtur; sed quia ad cursum vitae quotidie quasi quibusdam mortalitatis suae flatibus impellitur, non ascendet. Nubes calore solis dissipatur, sic districto respectu superni judicis quasi solis calore superbia damnati in inferno liquefiet, et semel locis poenalibus tradita ad operationis usum ultra non redibit.
 
 
-[0877B] {#pl.210.0877b}
+[877B] {#pl.210.877b}
 Nudus, proprie, non habens proprium, unde dicit auctoritas quod nudi nudum Christum sequi debemus; et Greg. ait quod nudi debemus luctari cum diabolo. Dicitur etiam apertus, unde Apostolus: Omnia nuda et aperta sunt.
 
 
-[0877C] {#pl.210.0877c}
+[877C] {#pl.210.877c}
 Numerare, proprie, distinguere; unde David: Qui numerat multitudinem stellarum. Notat scire, unde in Evangelio: Nam et capilli capitis vestri omnes numerati sunt.
 Numerus aliquando sumitur pro numeratione vel pluralitate, unde Boetius in Arithmetica distinguit inter numerum numerantem et numeratum. Et vocat numerum numerantem iterationem, numerum numeratum veri nominis pluralitatem. Dicitur numerus rerum collectione, secundum quod solet dici: Iste est de numero hominum. Dicitur paucitate, unde Jeremias: Contrivit ad numerum dentes meos, id est conterendo duxit ad paucitatem. Dicitur discretione, unde Sap. dicit quod Deus creavit omnia in numero, id est discrete. Dicitur unitate, unde sic potest exponi praedicta auctoritas: Deus creavit omnia in numero, id est in unitate, quia quodlibet unitate unum est; unde Boetius: Quid est ideo est, quia unum numero est. Dicitur dignitate, unde David: Multiplicatae sunt super numerum, id est multiplicati sunt in peccato, quod omni caret dignitate. Dicitur vita aeterna, unde David: Et numerum dierum meorum, etc., hic est numerus sine numero, qui numerus est vere quia non transit; numerus vero dierum qui modo sunt non est vere transilienti, habenti autem esse videtur.
 
 
-[0878A] {#pl.210.0878a}
+[878A] {#pl.210.878a}
 Nunc significat tempus, unde dixit Petrus: Nunc scio vere quia misit, etc. Aliquando significat aeternitatem, unde cum dicitur: Deus nunc est. Aliquando notat tempus gratiae, unde David: Nunc exsurgam, dicit Dominus; et alibi: Ecce nunc tempus acceptabile, ecce nunc dies salutis.
 Nuptiae, proprie, unde in Evangelio: Nuptiae factae sunt in Cana Galilaeae. Dicitur unio duarum naturarum, unde in Evangelio: Simile est regnum coelorum homini regi qui fecit nuptias filio suo. Dicitur unio Christi et Ecclesiae in aeterna beatitudine, quando ei ineffabiliter Ecclesia unietur per gloriam, et quodammodo deificabitur; unde in Evangelio legitur: Et quae paratae erant intraverunt cum eo ad nuptias. Dicitur rationabilis unio aliquarum rerum, unde legitur de nuptiis Mercurii et Philologiae, id est sapientiae et eloquentiae. Dicitur carnale commercium, unde in Chronica Eusebii quod Nactanabus ascendens torum Olympiadis nuptias egit.
 
 
-[0878B] {#pl.210.0878b}
+[878B] {#pl.210.878b}
 Nux, proprie. Dicitur martyr, unde in Cant.: Descendi . . . nucum. Nux tria habet in se: putamen exterius, testam et nucleum; similiter martyr tria habet: defectus carnis quasi putamen, carnem quasi testam, animam quasi nucleum. In fractura autem nucis projicitur putamen, testa frangitur, nuclei dulcedo gustatur; sic per martyrium defectus desinunt esse in martyre, caro quasi testa quodammodo frangitur, et tunc in anima sanctus dulcedine aeternae beatitudinis delectatur. Nux etiam solet dici Christus, quia in Christo fuit corpus quasi putamen exterius, anima quasi testa, divinitas quasi nucleus. Quandiu Christus mansit in mundo, divinitas non apparuit in eo, sed in corpore separato ab anima post mortem quasi facta testa, homo sensit dulcedinem nuclei, quia liberatus per divinitatis potestatem.
 
 
-[0878C] {#pl.210.0878c}
+[878C] {#pl.210.878c}
 Nycticorax, avis quae de nocte volat, unde dicitur: Nycticorax quasi corvus anoctis, nyctui, quod est nox, et corax, quod est corvus. Dicitur fidelis vivens in medio pravae nationis, unde David: Factus sum sicut nycticorax in domicilio. Dicitur etiam Christus, qui venit in noctem nostrae miseriae et a Judaeis crucifixus est, qui deberent esse domicilium, sed facti sunt parietina, quia passi ruinam; et secundum hoc potest legi quod dictum est in Psalmo: Factus sum sicut nycticorax in domicilio, vel in parietinis.
 
 ### O
 
 
-[0878D] {#pl.210.0878d}
+[878D] {#pl.210.878d}
 O
 
 
-[0877] {#pl.210.0877}
+[877] {#pl.210.877}
 Obedire significat aliquid propter alium facere, ut quando aliquis servit Deo propter Deum; unde daemones dicuntur servire Deo, sed non obedire; quia quod faciunt propter Deum non faciunt, imo quantum in ipsis est contra Deum. Notat praecepta divina adimplere, unde Apostolus: Sed non omnes obediunt Evangelio, id est non adimplent Evangelium. Notat ad nutum et arbitrium Dei aliquid fieri, unde in Evangelio: Venti et mare obediunt ei.
 
 
-[0879A] {#pl.210.0879a}
+[879A] {#pl.210.879a}
 Obesum dicitur pingue, ut legitur quod Pharao in somnis vidit septem boves crassas obesis carnibus, id est plenis, quasi ab esu eductis.
 Obturare, proprie, silentium imponere; unde David: Obturatum est os loquentium iniqua. Notat evadere, unde Apostolus: Obturaverunt ora leonum, id est evaserunt ut Daniel.
 Obviare proprie, unde in Evangelio: Pueri Hebraeorum obviaverunt Domino. Notat associare vel concordare, unde David: Misericordia et veritas obviaverunt sibi. Notat contradicere, secundum quod solet dici: Iste obviat illi, id est contradicit verbis vel factis illius.
 
 
-[0879B] {#pl.210.0879b}
+[879B] {#pl.210.879b}
 Occasus, proprie; dicitur etiam mors, unde David: Qui ascendit super occasum, id est qui devicit mortem. Dicitur diabolus, de quo eadem auctoritas potest exponi: Qui ascendit super occasum.
 Occidere, secundum quod significat cadere media correpta, intransitive. Aliquando significat casum, aliquando significat gratiae subtractionem secundum quod dupliciter solet exponi haec auctoritas Apostoli: Sol non occidat super iracundiam vestram. Sensus est ad litteram: Si moveamini subito motu irae, motus ille non sit diurnus vel diuturnus, juxta illud Psalmi: Irascimini et nolite peccare, id est iracundia vestra non sit causa quod sol justitiae occidat in vobis, id est gratiam suam subtrahat vobis. Sed secundum quod hoc verbum occidere habet penultimam productam transitive aliquando, ponitur proprie. Aliquando significat delectionem peccati, juxta illud prophetae: Ego occidam et vivere faciam. Aliquando notat mortem animae, juxta illud: Qui occidit alium in corpore, prius occidit se in mente.
 
 
-[0879C] {#pl.210.0879c}
+[879C] {#pl.210.879c}
 Occurrere, proprie. Notat poenitere; qui enim poenitet Deo venienti ad se quodammodo occurrit, unde dicit auctoritas quod Deus occurrit occurrentibus sibi. Notat aequalem esse, unde David: Et occursus ejus usque ad summum ejus, quia Christus est aequalis Patri.
 Oculus, proprie. Dicitur etiam vita contemplativa, unde in Evangelio: Si oculus tuus dexter scandalizat te, etc., id est si ad contemplativam vitam idonea discretione non sufficis, solam securus activam tene. Dicitur pravus consiliarius, unde in Job de antiquo hoste dicitur: Oculi ejus ut palpebrae diluculi; per oculum, qui inhaerens capiti utilitati visionis deservit, intelligitur consiliarius Antichristi, qui dum perversis machinationibus quae agenda sunt praevidet, pravis hominibus quasi ostensum pedibus iter praebet. Dicitur etiam spes, unde Jer.: Onagri steterunt in rupibus, traxerunt ventos tanquam dracones; defecerunt oculi eorum. Per onagros nequissimi Judaei figurantur, qui steterunt in montibus confidentes in terrenis potestatibus, non in Deo, quorum oculi defecerunt, quia spes eorum ab eis quae intendebant, corruit. Dicitur superba elatio, unde Sapiens: Qui humiliatus fuerit, erit in gloria, et qui inclinaverit oculos suos, ipse salvabitur. Oculos inclinare est nullum respiciendo ad superbiam contemnere, sed se minorem atque imparem cunctis quos aspicit aestimare. Dicitur ratio, quia, sicut oculo perpenduntur visibilia, ita ratione invisibilia; unde David: Turbatus est a furore oculus meus. Dicitur intentio, unde Dominus in Evangelio: Lucerna corporis tui est oculus tuus. Dicitur rivus concupiscentiae, unde legitur quod oculi Adae et Evae aperti fuerunt post peccatum, quia coeperunt moveri et diffundi secundum membra genitalia. Dicitur intellectus, unde ad Ecclesiam dicitur in Cant.: Oculi tui columbarum, id est intellectus quos habes de divinis simplices sunt, non corrupti fermento Pharisaeorum. Dicitur respectus divinae misericordiae, unde David: Oculi Domini super justos. Dicitur donum Spiritus sancti, unde propheta: Oculi ejus velut flamma ignis. Oculi Domini dona Spiritus sancti significant. De quibus in alio loco legitur quod Joannes vidit agnum tanquam occisum, habentem cornua septem et oculos septem. Et in Zacharia quod septem oculi erant in lapide uno. Dicitur homo, unde Joannes: Et videbit eum omnis oculus; omnem oculum, usitato more locutionum pro omni homine positum hic accipiamus. Omnis itaque oculus, id est omnis homo cum resurrexerit, videbit Christum corporaliter, sive ad vitam, sive ad mortem. Dicitur pravus praelatus, unde David: Obscurentur oculi eorum ne videant, et dorsum eorum semper incurva. Oculi sunt qui in ipsa hominis facie in summo positi, providendi itineris officium susceperunt; obscurantur oculi et dorsum flectitur, cum lumen sapientiae perdunt et ad portandum onera peccatorum curvatur. Dicitur ille qui alii providet, unde in Evangelio: Si oculus tuus scandalizat te, erue eum, etc., id est, si aliquis providens voluerit te scandalizare in fide catholica vel in spiritualibus, potius recede ab ejus convictu quam scandalizeris in divino intellectu. Dicitur etiam praelatus Ecclesiae, qui alios verbo et exemplo illuminat, secundum quam significationem potest intelligi illud Canticorum: Oculi tui columbarum. Dicitur sacra Scriptura, quae dicitur oculus Dei, quia per palpebras hujus oculi, id est per aperta et obscura loca sacrae Scripturae probat Deus filios hominum, id est distinguit inter bonos et malos, unde David: Oculi ejus in pauperem respiciunt et palpebrae ejus inter filios hominum. Dicitur Christus, quia sicut in oculo plures tunicae, ita in Christo plures substantiae, corporis et animae et divinitatis; et in medio oculi est pupilla, quae dicitur pupilla, quasi pusilla, per quam egreditur radius visibilis ad discernendum lucem et tenebras: sic in Christo est humana natura, quasi pupilla quae respectu divinitatis minima, per quam Deus ad nos veniens distinguit inter lucem bonorum et tenebras reproborum, unde David: Custodi me ut pupillam oculi, id est sub pupillam oculi.
 
 
-[0881A] {#pl.210.0881a}
+[881A] {#pl.210.881a}
 Odire, proprie. Notat signum odii dare vel damnum inferre, unde David: Qui diligit iniquitatem, odit animam suam, id est damnum infert animae suae, quod est signum odii. Notat reprobare, unde David: Iniquos odio habui; et alibi: Odisti omnes qui operantur iniquitatem. Notat praecepta divina contemnere, unde Psalmista: Superbia eorum qui te oderunt, ascendit semper, etc. Notat rem in esse non conservare, unde legitur in libro Sapientiae: Nihil odisti eorum quae fecisti, id est ea quae fecisti in esse suo conservas. Notat gratiam non apponere, unde: Jacob dilexi et Esau odio habui. Notat carnales voluptates per voluntatem animae refrenare, unde in Evangelio: Qui odit animam in hoc mundo, id est qui voluptates carnis voluntate animae refrenat in vita.
 
 
-[0881B] {#pl.210.0881b}
+[881B] {#pl.210.881b}
 Odor, proprie. Dicitur etiam fama, unde in Cant.: Curremus in odorem unguentorum tuorum, id est bene operabimur ad exemplum et famam virtutum vel bonorum operum. Dicitur occasio, unde Paulus: Quibusdam sumus odor vitae in vitam, quibusdam odor mortis in mortem. Dicitur oratio, quia legitur quod sancti habebant phialas plenas odoramentis, quae sunt orationes sanctorum. Dicitur incendium, unde in Dan.: Non tetigit eos odor ignis, id est tres pueros non tetigit incendium ignis. Dicitur etiam devotio mentis, unde legitur quod Noe obtulit holocaustum Domino in odorem suavitatis.
 Oleaster, proprie silvestris oliva. Dicitur etiam gentilis. Nam cum esset Deo alienus, dicebatur oleaster; unde Apostolus: Tu autem cum oleaster esses.
 
 
-[0881C] {#pl.210.0881c}
+[881C] {#pl.210.881c}
 Oleum, proprie. Dicitur etiam fama vel gloria, in Cant.: Oleum effusum nomen tuum. Dicitur spiritualis gratia, unde David: Unxit te Deus, Deus tuus, oleo laetitiae. Dicitur charitas, unde in Psalmo: Impinguasti in oleo caput meum, id est mentem charitate impinguasti. Dicitur misericordia, unde legitur de Samaritano quod infudit oleum et vinum. Dicitur adulatio, unde David: Oleum peccatoris non impinguet caput meum. Dicitur abundantia temporalium, unde David: A fructu frumenti, vini et olei, etc.
 Oliva, proprie. Dicitur sapientia divina, unde in libro Sap: Quasi oliva speciosa. Dicitur justus, unde David: Quasi oliva fructifera. Dicitur Ecclesia, unde Apostolus loquens ad gentilem populum ait: Tu autem cum oleaster esses, insertus es in illis, factus es socius radicis, id est pinguedinis olivae.
 
 
-[0881D] {#pl.210.0881d}
+[881D] {#pl.210.881d}
 Olla, proprie. Dicitur etiam refectio, unde David: Moab olla spei. Ecclesia enim spirituali refectione reficitur, quando peccator, qui per Moab figuratur, ad fidem convertitur. Dicitur quodlibet carnale cor, unde propheta: Ollam succensam ab aquilone ego video. Olla succensa est cor humanarum saecularium curarum ardoribus insidiarumque anxietatibus fervens. Ab aquilonis vero facie cordis humani olla succenditur, cum per instigationem adversarii spiritus illicitis desideriis inflammatur. Dicitur similitudo ollae, secundum quod exponitur: Quid tu vides, Jeremia? Ollam succensam ab aquilone ego vidi, id est similitudinem ollae. Dicitur nigredo vel confusio, quia in olla fit diversorum commistio, unde propheta: Facies eorum convertetur in ollam.
 
 
-[0882A] {#pl.210.0882a}
+[882A] {#pl.210.882a}
 Olus, proprie. Dicitur cibus indifferens, unde Paulus: Qui infirmus est, olus manducet. Dicitur tenuis et aridus cibus, unde praedicta auctoritas sic potest exponi: Qui infirmus est, id est pronus ad lubricum carnis, olus manducet, id est tenui et arido cibo utatur ad carnis castigandum incentivum. Dicitur genus humanum, unde David: Quemadmodum olera herbarum cito decident. Potest etiam dici conjugalis status, quia est communis et levis cibus, ut ei qui contineri non potest dicatur: Qui infirmus est, olus manducet, id est uxorem ducat, etc.
 
 
-[0882B] {#pl.210.0882b}
+[882B] {#pl.210.882b}
 Onager, proprie. Dicitur etiam aliquis solitarius, unde Job: Quis dimisit onagrum liberum, et vincula ejus quis solvit? Onager, qui in solitudine moratur, recte eorum vitam significat qui, remoti a turbis saecularibus, in mentis solitudine conversantur. Dicitur is qui cuncta quae desiderat agit, unde de vano dicitur: Et quasi pullum onagri liberum se natum putat. Onager in libertate habet, et ire quo appetit, et quiescere cum lassatur. Ille ergo pullo onagri similis esse concupiscit quem disciplinae lora non coercet, sed vagus per silvam desideriorum currit. Dicitur ille qui in campo fidei positus nullius officii loris ligatur, unde: Nunquid rugiet onager cum habuerit herbam? Cum quis ex vita saeculari intuitivae visionis desiderio aestuat, cum refectionis intimae pabulum concupiscit, quasi herbam non inveniens onager rugit. Dicitur Judaeus, unde propheta: Onagri steterunt in rupibus, defecerunt oculi eorum quia non erat herba; hoc superius de Judaeis dictum est, quorum oculi defecerunt, quia a sua spe frustrati sunt; et ista eis evanuerunt, quia non erat herba, quia eorum cordibus defuit aeternitatis scientia, et nullo modo eos refecit pabulo viriditatis intimae doctrina. Dicitur haereticus, sicut scriptum est in Job: Alii quasi onagri egrediuntur in deserto ad opus suum. Sunt nonnulli haeretici qui populis admisceri refugiunt, sed secessum vitae secretioris appetunt; qui, plerumque eos quos inveniunt, eo amplius peste suae persuasionis inficiunt, quo quasi ex vitae meritis reverentiores videntur.
 
 
-[0882D] {#pl.210.0882d}
+[882D] {#pl.210.882d}
 Onocentaurus, proprie. Dicitur homo luxuriosus et superbus, unde Isaias: Erit cubile draconum et pascua struthionum et daemonia occurrent onocentauris; per dracones malitia, per struthiones hypocrisis designatur. In perversa igitur mente draco cubat et struthio pascitur, quia et latens malitia callide tegitur, et intuentium oculis simulatio bonitatis antefertur; per onocentaurum lubrici et elati designantur; onos enim Graece, Latine asinus dicitur. Et luxuria per asinum figuratur; tauri enim vocabulo cervix superbiae designatur; onocentauri ergo sunt qui subjecti luxuriae vitiis, inde cervicem erigunt unde humiliari debuerunt; onocentauris autem daemonia occurrent, quia maligni spiritus valde eis ad votum deserviunt, quos de his superbire conspiciunt quae flere debuerunt.
 
 
-[0883A] {#pl.210.0883a}
+[883A] {#pl.210.883a}
 Onus, proprie. Dicitur Novum Testamentum, unde Dominus in Evangelio: Jugum meum suave est, et onus meum leve. Dicitur Vetus Testamentum, unde Petrus in Act.: Hoc est onus quod neque nos neque patres nostri portare potuerunt. Dicitur ad portandum difficile, unde: Alter alterius onera portate. Dicitur peccatum, unde in Evangelio: Venite ad me, omnes qui laboratis et onerati estis. Dicitur adversitas sive tribulatio, unde David: Divertit ab oneribus dorsum ejus.
 Operari, proprie. Notat concupiscere, unde Apostolus: Non ego operor illud, secundum quod habitat in me peccatum. Notat causam praebere, unde Paulus: Cum enim essemus in carne, passiones peccatorum, quae per legem erant, operabantur in membris nostris, ut fructificarent morti. Notat gubernare, unde Dominus: Pater meus usque modo operatur et ego operor.
 
 
-[0883B] {#pl.210.0883b}
+[883B] {#pl.210.883b}
 Opportunitas est congruitas vel facilitas ad aliquid faciendum, unde de Juda legitur in Evangelio quod quaerebat opportunitatem quomodo Jesum traderet. Dicitur tribulatio, quae propter tria dicitur opportunitas; propter congruitatem, quia congruum est ut sancti tribulationem patiantur ad sui probationem, juxta illud quod dicitur de sanctis: Digni inventi sunt pro nomine Jesu contumeliam pati. Secundo propter utilitatem, quia utile est sanctis tribulationibus pulsari. Tertio propter necessitatem, quia oportet sanctos pati propter aeternam praedestinationem; unde legitur in Psalmo: Respicit in opportunitatibus. Dicitur necessitas, unde in Evangelio: Oportebat Christum pati et resurgere a mortuis.
 
 
-[0883C] {#pl.210.0883c}
+[883C] {#pl.210.883c}
 Opus proprie id quod provenit ex operatione, unde Job: Operi manuum tuarum porriges dexteram; secundum quod solet distingui inter opus operans et opus operatum. Opus operans Judaeorum, quo crucifixerunt Christum, fuit malum. Opus operatum, id est passio Christi, fuit bonum. Dicitur necessarium, unde in Evangelio: Dominus his opus habet. Dicitur genus operis, in Gen.: Requievit Deus ab omni opere quod patrarat, id est ab omni genere operum, quia post sextum diem novum genus non fecit.
 
 
-[0883D] {#pl.210.0883d}
+[883D] {#pl.210.883d}
 Orare, proprie. Notat etiam bene agere, juxta illud Apostoli: Sine intermissione orate, id est bene agite, secundum quod solet dici: Qui bene operatur, bene orat. Vel ad litteram intelligendum est hoc: Sine intermissione orate, id est horis determinatis et orationi deputatis. Notat humanitatem suam Deo Patri praesentare, unde Christus dicitur orare pro nobis, id est suam humanitatem repraesentare Patri in qua meruit humanum genus [salvare]. Notat mentis devotionem ad Deum dirigere, unde sancti dicuntur orare pro nobis.
 Orbis proprie. Dicitur septimana orbiculariter revoluta, unde in hymno: Orbis volutus septies, signat beata tempora. Dicitur mundus, unde in libro Sapientiae: Spiritus Domini replevit orbem terrarum, id est universa mundana conservat in esse. Dicitur terra, unde David: Et in fines orbis terrae. Dicitur Ecclesia, unde in Psalmo: Revelata sunt fundamenta orbis, etc., id est verba prophetarum manifestata quibus unitur Ecclesia.
 
 
-[0884A] {#pl.210.0884a}
+[884A] {#pl.210.884a}
 Ordo, proprie. Gradus ecclesiasticus, secundum quam acceptionem subdiaconatus, diaconatus dicitur ordo. Dicitur officium, unde David: Tu es sacerdos in aeternum secundum ordinem Melchisedech. Dicitur uniformis spirituum multitudo, ut uno speculandi Deum modo, secundum quam significationem distinguuntur novem ordines angelorum. Dicitur convenientia vel concordia, unde Job: Antequam vadam ad terram tenebrosam, etc., ubi nullus ordo.
 
 
-[0884B] {#pl.210.0884b}
+[884B] {#pl.210.884b}
 Organum idem est quod psalterium; nablum enim Hebraice, psalterium Graece, organum dicitur Latine. Dicitur instrumentum organicum quod constat ex diversis fistulis plumbeis quod in flantibus follibus sonum dat: hoc enim instrumentum vulgariter dicitur organum. Solet etiam poni pro quolibet instrumento organico. Dicitur concordia virtutum, unde David: Laudate eum in chordis et organo.
 Oriens, proprie; unde Dominus in Evangelio: Multi venient ab Oriente. Dicitur etiam Christus, unde in cantic. Zachariae: Visitavit nos Oriens ex alto.
 Orphanus, proprie. Dicitur etiam justus qui relinquit matrem concupiscentiam et patrem diabolum, unde David: Orphano tu eris adjutor.
 
 
-[0884C] {#pl.210.0884c}
+[884C] {#pl.210.884c}
 Os, oris, proprie. Dicitur cor sive mens, unde David: Os justi meditabitur sapientiam; mens enim eleganter dicitur os, quia ipsum os est instrumentum ejus; quia quod homo corde concipit, ore exprimit. Dicitur introitus, unde legitur in Josue: Volvite saxa ingentia ad os speluncae. Dicitur etiam verbum, quia verbum ore profertur, unde Dominus in Evangelio: Ex ore te judico. Et in Job: Manum meam ponam super os meum. Manum super os ponere est virtute boni operis culpas tegere incautae locutionis. Dicitur testimonium; unde Dominus: In ore duorum vel trium testium stat omne verbum. Dicitur vultus, unde Statius: . . . Natat ignis in ore Purpureus. Dicitur devoratio, unde David: De ore leonis libera me, Domine. Dicitur instantia, unde in Exod.: Interfecit eos in ore gladii, id est in instantia vel devoratione. Dicitur praesentia vel manifestatio, secundum quod solemus dicere: Locutus est ei ore ad os, id est manifeste vel praesentialiter. Dicitur etiam Deus Pater, quia ab eo procedit verbum, id est Filius, unde in ant.: O sapientia quae ex ore Altissimi prodiisti, id est ab ore altissimi Patris. Eleganter autem Deus Pater dicitur os, quia, sicut Verbum procedit ab ore sine oris aliqua mutatione, ita Filius a Patre sine Patris demutatione. Dicitur etiam Filius; quia, sicut aliquis ore loquitur, ita Pater per Filium; unde in Cant. Ecclesiae: Osculetur me osculo oris sui. Sensus est: Orat Ecclesia Patrem ut osculetur se, id est visitet, osculo oris sui, id est incarnatione Filii sui. Triplici ratione Filius dicitur os: Ore reficimur, ore osculamur, ore loquimur. Pater autem Filio quasi ore proprio se reficit, quia per eum propriam voluntatem perfecit aut implevit. Similiter eo quasi ore proprio humanae naturae osculum dedit cum eam Filio univit, similiter locutus est ei ore isto, per ipsum praedicando mundo. Dicitur justus per quem loquitur Dominus, unde: Os Domini locutum est. Eleganter homo justus os Domini nuncupatur, quia in eo Pater proloquitur, Filius eloquitur, Spiritus loquitur. Pater proloquitur in sancto, quando primum et principale verbum, id est Filius, mittitur in sanctum. Filius vero eloquitur quando spirituali et speciali modo sancto infunditur qui tunc extra consuetum modum loquendi loquitur. Spiritus sanctus in sancto loquitur quando ejus menti mirabiliter infunditur. Dicitur etiam suggestio daemonis, unde legitur: In medium oris ejus quis intrabit? In medium quippe oris ejus intrare est calliditatis ejus verba penetrare, ut nequaquam pensetur quid resonant nec quo intendant. Dicitur praedicator Antichristi, unde legitur in Job: De ore ejus lampades procedunt. Sicut hi qui provident oculi, sic qui praedicant os vocantur. Sed de hoc ore lampades exeunt, quia mentes audientium ad amorem fidei accendunt. Dicitur doctorum scientia, unde Joannes: Potestas equorum in ore et in caudis eorum erat. In nequissimis, inquam, praedicatoribus ubique carnali impulsu currentibus in ore et in caudis potestas, quia ipsi quidem perversa sua de Deo praedicant, sed temporalibus potestatibus fulti, per ea quae retro sunt exaltant.
 
 
-[0885C] {#pl.210.0885c}
+[885C] {#pl.210.885c}
 Os, ossis, proprie. Dicitur robustior in Ecclesia Dei, unde David: Ossa mea sicut cremium aruerunt. Dicitur robur vel virtus, unde David: Sana me, Domine, quoniam conturbata sunt omnia ossa mea. Dicitur apostolus, unde David: Foderunt, etc., dinumeraverunt omnia ossa mea. Dicitur ratio; quia, sicut os est durius carne, ita ratio sensualitate, juxta quam significationem potest exponi, Conturbata sunt omnia ossa mea. Dicitur Christus, sicut per Job in persona Domini dicitur: Pelli meae consumptis carnibus adhaesit os meum. In osse quippe fortitudo, in carne vero infirmitas corporis designatur. Quia ergo Christus et Ecclesia sunt una persona, quid per os, nisi ipse Dominus figuratur? Quid per carnem, nisi discipuli qui in passionis tempore infirma ejus sapuerunt. Per pellem vero, quae exterior carne manet in corpore, quid nisi illae sanctae feminae figurantur, quae ad praeparanda corporis subsidia exterioribus Domino ministeriis serviebant? Dicitur nequior in corpore Antichristi et callidior; unde Job: Ossa ejus velut fistulae aeris; habet Antichristus carnes, et hi sunt qui ab aliis in errore detinentur, ossa, qui alios in errore retinent. Dicitur fortitudo carnis, unde Job: Elegit suspendium anima mea, et mortem ossa mea. Quid per animam, nisi mentis intentio; quid per ossa, nisi carnis fortitudo designatur? Omne autem quod suspenditur procul dubio ab imis elevatur. Anima ergo suspendium elegit, ut ossa moriantur, quia, dum mentis intentio ad alta sublevatur, omnis in se fortitudo exterioris vitae necatur. Dicitur etiam fortitudo saecularis dignitatis, unde Job de superbo ait: Ossa ejus plena sunt adipe, quia ex dignitate saeculari superbia nascitur. Mulier etiam sumpta de latere viri dicta est os in Genesi. Adam dicebat: Hoc nunc os ex ossibus meis. Dicitur etiam illud os quod remanet ex olivis eliquato oleo, secundum quod vocamus reliquias olivarum ossa.
 
 
-[0886B] {#pl.210.0886b}
+[886B] {#pl.210.886b}
 Osculum, proprie. Dicitur incarnatio, unde in Cant.: Osculetur me osculo oris sui; quare incarnatio figuretur per osculum, superius expositum est. Dicitur evangelica doctrina, unde sic potest exponi praedicta auctoritas: Osculetur me osculo, id est praesentia evangelicae doctrinae. Dicitur verbum adulatorium, unde in lib. Sapientiae: Meliora sunt amici corrigentis verba quam oscula blandientis. Dicitur unio pacis, unde Apostolus: Salutate vos invicem osculo pacis, id est unione pacis.
 Ostium, proprie, unde in Evangelio: Qui non intrat per ostium. Dicitur Christus, unde ipse dicit: Ego sum ostium. Dicitur brachium Nili, unde septem dicuntur Nili ostia esse quae cataduplae vel cataractae dicuntur. Dicitur cor humanum, unde Joannes in Apoc.: Ecce pulso ad ostium. Christus ad ostium pulsat quando libertatem arbitrii ad bene operandum invitat. Et in Apostolo: Et ostium apertum est mihi in Domino, id est corda aperta ad recipiendum Evangelium. Dicitur desiderium carnalis concupiscentiae, unde in Evangelio: Cum oraveris intra cubiculum, et clauso ostio, etc. Ostia claudimus cum desideria illicita coercemus. Dicitur sanctus praedicator, unde Job: Quis conclusit ostiis mare? Mare, id est tumor persequentium conclusus quando sancti viri quasi quaedam ostia contra tumorem persequentium oppositi. Dicitur intellectus, unde in Propheta: Et per singula gazophylacia ostium in frontibus portarum. Gazophylacia sunt corda doctorum quae scientiae divitias servant; frontes portarum sunt verba atque opera doctorum in quibus eos foris cognoscimus quales apud se intrinsecus vivant. Est autem ostium per singula gazophylacia in frontibus portarum, quia unusquisque doctor in corde auditoris intellectum aperit in dictis et operibus antiquorum Patrum.
 
 
-[0886D] {#pl.210.0886d}
+[886D] {#pl.210.886d}
 Ovile, proprie. Dicitur etiam Ecclesia, unde Dominus in Evangelio: Qui non intrat per ostium in ovile ovium. Dicitur etiam vita aeterna, unde Dominus in Evangelio: Alias oves habeo quae non sunt ex hoc ovili.
 Ovis, proprie. Dicitur innocens, unde David: Omnia subjecisti sub pedibus ejus, oves et boves. Dicitur Christus, unde Isaias: Tanquam ovis ad occisionem ducetur. Qui dicitur ovis propter singularem simplicem innocentiam, propter suae carnis esum, propter suae passionis sacrificium, quia suis praebet lanam, id est virtutum vestituram. Dicitur angelus propter sui innocentiam, unde legitur in Evangelio de pastore quia, relictis nonaginta novem ovibus, id est multitudine angelorum in paradiso, abiit per assumptam humanitatem quaerere ovem quae perierat, id est hominem. Dicitur Christianus populus, unde David: Nos autem populus ejus et oves pascuae ejus. Dicitur gentilis populus, unde Dominus in Evangelio: Alias oves habeo. Dicitur Judaicus populus, unde David: Qui deducis velut ovem Joseph. Dicitur martyr, unde David: Reputati sumus velut oves occisionis. Dicuntur damnati, unde David: Sicut oves in inferno positi sunt.
 
 
-[0887B] {#pl.210.0887b}
+[887B] {#pl.210.887b}
 Ovum, proprie. Dicitur etiam spes; quia, sicut in ovo est spes animalis, ita in spe exspectatio aeternae beatitudinis, unde in Evangelio: Si quis petierit ovum. Dicitur consilium malignorum, unde de pravis dictum est per prophetam. Ova aspidum ruperunt, et telas araneae texuerunt: qui comederit de ovis eorum morietur, et quod confotum est, erumpet in regulum. Ova quippe aspidum hominibus pravis rumpere, est malignorum spirituum consilia, quae in eorum cordibus latent, perversis operibus aperire. Telas quoque araneae texere est pro hujus mundi concupiscentia quaelibet operari; quae de nulla stabilitate sunt, ea procul dubio ventus vitae mortalis rapit. Bene autem additur: Qui comederit de ovis eorum morietur, quia qui immundorum spirituum consilia recipit, vitam in se animae occidit. Et quod confotum est, erumpet in regulum; quia consilium maligni spiritus quod corde tegitur, ad plenam iniquitatem nutritur; regulus namque serpentum rex dicitur. Caput autem reproborum est Antichristus; quod ergo confotum est, erumpet in regulum, quia is qui in se nutrienda aspidis consilia recipit, et membrum iniquitatis factus in opus Antichristi accrescit.
 
 
-[0888B] {#pl.210.0888b}
+[888B] {#pl.210.888b}
 P
 
 
-[0887] {#pl.210.0887}
+[887] {#pl.210.887}
 Pactum, proprie votum vel praeceptum, unde Pactum meum irritum fecerunt. Dicitur sacrificium unde: Lege pactum salis; dicitur sacrificium, quia in omni sacrificio apponebatur sal. Dicitur etiam promissum, unde dicit Pater in Gen.: Pacti mei recordabor quod pepigi tecum.
 
 
-[0887C] {#pl.210.0887c}
+[887C] {#pl.210.887c}
 Palea proprie. Dicitur etiam malus, unde Dominus: Paleas autem comburet igni. Per paleam etiam intelligitur inanis gloria, scilicet superbia, quae ut palea a vento dispergitur et ventosa est. Dicitur sacra Scriptura, unde Isaias: Leo ut bos comedet paleas, id est superbi de gentibus ad fidem conversi reficientur intelligentia Scripturae sicut Judaeus ad fidem conversus. Dicitur litteralis intelligentia, unde sic potest exponi praedicta auctoritas: Leo, id est haereticus de suo ingenio superbus, ita adhaerebit litterali intelligentiae sicut bos, id est Judaeus. Dicitur vilis, unde Job loquens de Antichristo: Reputabit ferrum quasi paleas, id est praedicatores sui temporis vilipendet.
 Paliurus, proprie herba cardonis. Dicitur quilibet in malitia praepotens et alios in malo defendens, sicut propheta sub Babylonis specie pravorum turbam et quamlibet perversam mentem redarguit, dicens: Orientur in domibus ejus spinae, et urticae, et paliurus in munitionibus ejus.
 
 
-[0887D] {#pl.210.0887d}
+[887D] {#pl.210.887d}
 Pallium, proprie. Dicitur charitas quae mentem humanam exornat, unde Isaias: Pallium breve utrumque cooperire non potest, quia Judaea simul Deum et diabolum diligere non potest. Dicitur peccatum carnis, unde Dominus: Si quis vult tibi auferre tunicam, dimitte ei et pallium, id est si confessus es peccata mentis praelato tuo, confitere et peccata carnis ut et omnia tibi dimittantur. Quia pallium patet, per pallium figuratur peccatum carnis, quod magis est manifestum. Per tunicam, quae magis latet, figuratur peccatum interius quod non patet. Dicitur stola aeternae beatitudinis, unde: Dens putridus, et pes lassus qui sperat super infideli in die angustiae, et amittit pallium in die frigoris; Glos.: Quia maledictus est qui ponit spem suam in homine et in Deo spem suam ponere nescit, iste nec vitae potest suscipere verbum nec ad mansionem desideratae salutis potest pertingere, et amittit pallium in die frigoris, quia etsi in serenitate vitae praesentis habitu religionis videatur indutus, in die judicii nudus apparebit aut patebit. Dicitur etiam ornatus virtutum, unde Isaias: Et pallium laudis pro spiritu moeroris.
 
 
-[0888C] {#pl.210.0888c}
+[888C] {#pl.210.888c}
 Palma arbor proprie. Dicitur etiam manus extenta. Dicitur ictus palmae, unde de Christo dicitur: Alii autem palmas in faciem ejus dederunt. Dicitur crux Christi quae fuit de palma, unde in Cant.: Ascendam in palmam, id est in crucem. Palma dicitur crux triplici ratione: ratione substantiae, ratione circumstantiae, ratione efficientiae. Ratione substantiae, quia lignum transversale in cruce erat de palma. Ratione circumstantiae, quia legitur super Cant. amoris in Glos.: Quae inveniuntur in palma, resultant mystice in cruce Dominica. Palma horribilis est in radice, aspera in cortice, [firma in robore], erecta pro charitate, pulchra in culmine, dulcis in fructus suavitate; sic crux Dominica horribilis fuit in radice, quia primo detestabilis propter ignominiam tormenti; aspera in cortice propter poenam, firma in robore propter Christi patientiam, erecta pro charitate ratione finis, pulchra in culmine intuitu resurrectionis, dulcis in fructu intuitu nostrae redemptionis. Ratione efficientiae, quia sicut palma est praemium victorum, sic Christus per crucem consecutus est triumphum. Dicitur victoria vel dicuntur aeterna praemia, unde Joannes: Et palmae in manibus eorum. Dicitur justus, unde David: Justus ut palma florebit. Eleganti metaphora justus comparatur palmae; nam palma est arbor horribilis radice, aspera cortice, firma robore, sublimis culmine, delectabilis flore, suavis fructus dulcedine, erecta pro charitate, signum victoriae; sic vita sanctorum vel religiosorum horribilis in radice, scilicet ab initio intrantibus religionem, quia stultis infert horrorem; unde in libro Sapientiae: Nos insensati vitam illorum putabamus insaniam; aspera est in cortice, in victu scilicet, et cultu et vestitu; firma robore, constantia scilicet et patientia; sublimis virtutum et operum eminentia; delectabilis flore, quia in ea florent virtutes et bonae operationes; suavis est fructus dulcedine, quia pro labore percipit dulcem fructum vitae aeternae; erecta pro charitate, quia mentem erigit ad contemplandum coelestia; signum victoriae, quia propter luctam, scilicet qua vincit mundum, carnem et diabolum, merebitur coronam. Dicitur etiam Ecclesia propter praedictas rationes, unde Job in persona Ecclesiae ait: Et sicut palma multiplicabo dies; palma tarde proficit sed diu viriditate subsistit: sic Ecclesia cum multis difficultatibus ad statum fidei pervenit, et pro collectione plurimorum etiam ejusdem fidei gloriam diutius stare concupiscit.
 
 
-[0889B] {#pl.210.0889b}
+[889B] {#pl.210.889b}
 Palmes, proprie. Dicitur sanctus Christo adhaerens per gratiam, unde Dominus: Ego sum vitis, vos palmites. Dicitur aliquis conversus praedicatione apostolorum, unde auctoritas Hieronymi ait: Apostolica communicatio non lota extendit palmites suos usque ad mare, id est apostoli reputati viles et abjecti vel dejecti, multos de gentibus ad fidem Christi converterunt.
 
 
-[0889C] {#pl.210.0889c}
+[889C] {#pl.210.889c}
 Palpebrae, proprie. Dicuntur aperta et occulta loca Scripturarum per quae aperitur et clauditur sacra Scriptura, quae sunt quasi oculi Dei per quas interrogat et probat filios hominum, scilicet de veteribus innovatos per fidem; quia boni de obscuris Scripturis non fatigantur, sed exercentur, de cognitione non inflantur, sed confirmantur; unde David: Palpebrae ejus interrogant filios hominum. Mors et resurrectio Christi dicuntur palpebrae ejus. Per haec duo probavit filios hominum, id est discipulos suos, et hoc est quod dicit: Palpebrae ejus interrogant filios hominum. Dicuntur intentiones cordis per quas cor aperitur et clauditur, unde David: Si dedero somnum oculis meis et palpebris meis dormitationem, id est si delectationem carnalem, quae significatur per somnum, oculis meis, id est voluntatibus vel intentionibus meis, quae per oculos significantur, dedero; et, ut plus dicam: Si dedero dormitationem palpebris meis, quod minus est quam dormitio, quasi dicat: Non dabo. Qui dormit, firmiter adhaeret somno; qui vero non dormit, sed dormitat, modo a somno repellitur, modo ad somnum revertitur; a simili ille dormire dicitur qui omnino terrenis intendit; dormitare dicitur qui modo ab eis retrahitur, modo ad ea redit. Dicuntur praelati Ecclesiae, unde Job in persona Ecclesiae ait: Palpebrae meae caligaverunt. Recte palpebrae appellati sunt qui provide pedum itinerationi invigilant; sed cum multa Dei judicia non intelligunt, palpebrae sanctae Ecclesiae caligant. Dicuntur prudentes saeculi, perversis Antichristi consiliis inhaerentes, unde Job: Oculi ejus ut palpebrae diluculi; per palpebras diluculi extremas vias noctis accipimus, in quibus quasi nox oculos aperit, dum venturae lucis viam ostendit. Prudentes igitur saeculi malitiae Antichristi perversis consiliis inhaerentes, quasi palpebrae sunt diluculi; quia fidem quam in Christo inveniunt quasi erroris noctem asserunt, et venerationem Antichristi veram esse mane pollicentur.
 
 
-[0890B] {#pl.210.0890b}
+[890B] {#pl.210.890b}
 Panis proprie cibus quotidianus, unde David: Qui devorant plebem meam sicut escam panis. Dicitur necessaria vitae, unde Dominus: Panem nostrum quotidianum. Dicitur manna quod datum est filiis Israel, et signat panem angelorum, id est Christum. Dicitur charitas quae nos spiritualiter reficit, unde Lucas: Quis ex vobis patrem petit panem? Dicitur aliqua in Trinitate persona, unde in Evangelio: Accommoda mihi tres panes, id est fidem Trinitatis. Dicitur refectio, unde David: Fuerunt mihi lacrymae meae panes, etc. Dicitur sacra Scriptura, unde in Thren.: Parvuli petierunt panem et nemo, etc. Dicitur delectatio vitae aeternae, unde in Evangelio dicitur: Beatus qui manducat panem in regno coelorum. Dicitur forma panis sub qua latet corpus Christi, unde Dominus distinguit inter panem visibilem et invisibilem; et ait Apostolus: Et panis quem frangimus; unde et Christus per partes manducari dicitur, non quantum ad suum corpus, sed quantum ad formam panis. Dicitur etiam corpus Christi, unde Paulus: Probet autem se ipsum homo et sic de pane illo edat. Dicitur unitas ecclesiastica, unde Paulus: Multi sumus unus panis in Christo Domino nostro, etc.
 
 
-[0890C] {#pl.210.0890c}
+[890C] {#pl.210.890c}
 Pannus, proprie. Dicitur etiam altior et arctior doctrina, quae carnalibus proponi non debet; unde Dominus: Nemo mittit commissuram panni rudis in vestimentum vetus, id est nemo debet altiorem doctrinam carnalibus proponere. Dicitur immunditia, quia panno solet immunditia abstergi et ei immunditia adhaerere; unde Isaias: Omnes justificationes hominis, etc.
 
 
-[0890D] {#pl.210.0890d}
+[890D] {#pl.210.890d}
 Paradisus, proprie, unde in Gen.: Plantavit autem Dominus paradisum voluptatis ab initio. Dicitur praesens Ecclesia, unde in Apoc.: Vincenti dabo edere de ligno quod est in paradiso. Dicitur vita aeterna, juxta quod solet exponi praedicta auctoritas. Dicitur requies, unde in Evangelio: Hodie mecum eris in paradiso, quod non est intelligendum de terrena, unde expulsus est Adam; neque de angelica, quia ad illam ante Christum nemo ascendit, sed [de paradiso], id est in requie, quod est esse cum Jesu.
 
 
-[0891A] {#pl.210.0891a}
+[891A] {#pl.210.891a}
 Parare, proprie. Notat praeparare, unde David: Paravi lucernam Christo meo; et alibi in Evangelio: Parate viam Domini. Notat dare vel ordinare, unde Joannes: In domo Patris mei, etc., quoniam vado parare vobis locum. Notat ornare, secundum quod dicitur: Iste parat ecclesiam, id est ornat.
 Parcere, proprie. Notat etiam peccatum remittere, unde Job: Tu quidem gressus meos dinumerasti, sed parce peccatis meis. Signat pravas persuasiones pravorum hominum vel daemonum refrenare, non ut non sint, sed ne damnentur, unde David: Ab occultis meis munda me, et ab alienis parce servo tuo. Notat non expendere, juxta quod dicitur: Iste parcit pecuniae.
 Pardus, proprie. Dicitur etiam haereticus qui diversis fraudibus decipit, sicut pardus diversis coloribus est distinctus; unde in Cant.: De cubilibus leonum, de montibus pardorum. Per montes igitur pardorum intelliguntur magistri haereticorum qui, aliquando conversi ad fidem, cedunt in coronam Ecclesiae. Dicitur diabolus, unde praedicta auctoritas ad idem potest exponi: montes igitur pardorum dicuntur illi in quibus habitat diabolus; ex quibus coronatur Ecclesia, cum eorum ad fidem convertuntur corda. Dicitur peccator, unde Isaias de convertendis peccatoribus ait: Pardus cum haedo accubabit; per pardum peccator variis peccatis aspersus intelligitur; per haedum vero, ille qui se peccatorem humiliter cognoscit accipitur; pardus autem cum haedo accubat, cum is qui peccatorum maculis varius fuit, cum eo qui se despicit et esse peccatorem fatetur, humiliare consentit.
 
 
-[0891C] {#pl.210.0891c}
+[891C] {#pl.210.891c}
 Parere, proprie. Sumitur pro manifestare vel in actum producere, unde David: Ecce parturiit injustitiam et peperit iniquitatem, id est in actum produxit vel manifestavit. Notat creare vel per gratiam reformare; unde in Jeremia: Clamat perdix, congregavit ova quae non peperit; perdix significat diabolum, quia sicut perdix fovet aliena ova, ita diabolus frequenter eos quos Deus creavit, vel per gratiam regeneravit, seducendo in malo nutrit et fovet, et ad malum congregat; et hoc est: Clamat perdix, congregavit ova quae non peperit. Clamat diabolus per haereticos, clamat per terrae tyrannos, clamat per tribulationes, clamat per varias tentationes vel suggestiones. Notat renovare, unde in cerei benedictionibus: Ut novam pariat gratia mater infantiam. Notat praeordinare vindictam vel Filium aeternaliter gignere, unde Dominus per prophetam: Nunquid ego non paream, quasi dicat: Imo quia Filium aeternaliter genui vel poenam malis infligendam apud me praeordinavi.
 
 
-[0891D] {#pl.210.0891d}
+[891D] {#pl.210.891d}
 Paries, proprie. Dicitur humana Christi natura; unde in Cant.: En ille stat post parietem nostrum; Christus post parietem nostrum stetit quando humanam naturam assumpsit. Dicitur gentilis populus et Judaicus, unde legitur quod Christus est lapis angularis conjungens duos parietes in unum, id est duos populos in fidei unitatem. Aliquando dicitur humana vel angelica natura, unde legitur quod coelestis Jerusalem constabit ex duobus parietibus, id est ex angelis et hominibus. Dicitur Christus, unde David: Tanquam parieti inclinato maceriae depulsae, hoc supra expositum est. Significat peccati duritiam, sicut scriptum est: Ipse aedificavit parietem. Aedificare parietem est contra se quempiam obstacula construere. Dicitur etiam mortalitas quae impedit ne videamus divinam Christi naturam, id est intellectu comprehendamus; unde secundum aliam expositionem: Ecce ille stat post parietem nostrum; quia mortalitas quasi paries interponitur inter nos et Deum ne comprehendamus ipsum, post parietem Christus stetit cum mortalem carnem de virgine sumpsit; sub pariete nos pressi jacemus, quia naturaliter mortales sumus, ipse vero non substantialiter post parietem stetit, quia voluntate non natura mortalis exstitit, stetit post parietem ut eum impelleret. Greg.: Qui mortem nostram moriendo destruxit.
 
 
-[0892B] {#pl.210.0892b}
+[892B] {#pl.210.892b}
 Pars, proprie, Deus; unde David: Dominus pars haereditatis meae, id est pars haereditaria mea. Dicitur partitio, unde Salomon: Da partes septem necnon et octo, id est partire septenarium et octonarium dando septenarium Veteri Testamento et octonarium Novo, quia patres Veteris Testamenti observaverunt septimum diem, septimam septimanam, septimum mensem; patres vero Novi Testamenti observant diem octavam, scilicet diem Dominicam et Octavas sanctorum. Dicitur locus adjacens alicui regioni vel civitati, unde in Evangelio legitur quod Jesus secessit in partes Caesareae Philippi, id est in loca adjacentia illi civitati. Dicitur ratio: Quae nobis pars in David vel quae haereditas in filio Isai? quasi dicat: Quae est ratio ut ex una tribu eligatur qui regat alias. Dicitur status, secundum quod solet dici: Christus ex parte Patris est immortalis, ex parte matris fuit mortalis, id est secundum statum paternum vel maternum.
 
 
-[0892C] {#pl.210.0892c}
+[892C] {#pl.210.892c}
 Parturire, proprie. Dicitur malum cogitare; unde David: Ecce parturiit injustitiam. Notat instruendo vel informando subditos laborare, unde Apostolus: Filioli mei, quos iterum flens parturio, donec formetur Christus in vobis. Notat Deum Patrem Filium generare, unde Sapientia dicit se parturiri, id est a Patre generari.
 
 
-[0892D] {#pl.210.0892d}
+[892D] {#pl.210.892d}
 Parvulus, proprie. Dicuntur etiam primi motus; unde David: Beatus qui tenebit et allidet parvulos ad petram. Dicitur Christus qui parvulus dictus est et propter defectus humanos et propter innocentiam, unde Isaias: Parvulus enim natus est nobis. Dicitur humilis, unde David: Sapientiam praestans parvulis. Dicitur simplex et minus intelligens, unde Jer.: Parvuli petierunt panem, et non erat qui frangeret eis.
 Pascere, proprie. Notat etiam instruere vel informare, unde Dominus ad Petrum: Pasce oves meas. Notat ventum attrahere, unde in propheta Osee: Ephraim pascit ventum et sequitur aestum, id est decem tribus quae significantur per Ephraim trahentur in diversas partes mundi in captivitatem, a quibus diversi flant venti; et sicut pascent ventos, ita diversos attrahent ad spirandum. Notat perseverare, quia ex pastu perseverantia vitae, unde quidam: Pascitur in vivis livor, post fata quiescit.
 
 
-[0893A] {#pl.210.0893a}
+[893A] {#pl.210.893a}
 Pascha proprie dicitur transitus. Dicitur etiam hora vespertina in qua quarta decima luna ad vesperum immolabatur agnus, unde in Joanne legitur: Ante diem festum paschae, id est consecutivum horae vespertinae in qua immolabatur agnus. Dicitur agnus paschalis, unde in passione: Domine, ubi vis paremus tibi pascha? Dicitur Christus, unde Apostolus: Etenim pascha nostrum immolatus est Christus. Dicitur panis azymus, unde Joannes: Non introierunt in praetorium, ut non contaminarentur, sed ut manducarent pascha, id est panes azymos. Dicitur solemnitas paschalis, unde legitur quod Herodes posuit Petrum in carcerem, volens eum post pascha producere populo. Dicitur etiam Dominicae festum resurrectionis, quod manifestum est.
 
 
-[0893B] {#pl.210.0893b}
+[893B] {#pl.210.893b}
 Pascua, proprie. Dicitur etiam sacra Scriptura; unde David: In loco pascuae ibi me collocabit. Dicitur Ecclesia, unde Psalmista: Nos autem populus ejus et oves pascuae ejus. Dicitur etiam vita aeterna, unde Dominus: Qui per me introierit salvabitur, et pascua inveniet.
 Passer, proprie. Dicitur etiam levis vel instabilis; unde David: In Domino confido, etc., sicut passer. O haeretici, quomodo dicitis animae meae: Transmigra in montem, id est in Christum qui apud nos est, quia si hoc fecerim, ero sicut passer, id est levis et instabilis. Dicitur sanctus virtutibus pennatus, unde sic potest exponi praefata auctoritas: Transmigra ad nos qui sumus montes et sic eris sicut passer, pennis virtutum munitus. Dicitur Christus, unde David: Sicut passer solitarius in tecto; Christus in tecto fuit solitarius, quando resurgens a mortuis, solus in humana natura coelos ascendit; et alibi: Passer invenit sibi domum et turtur nidum, etc. Per passerem Redemptor noster, per turturem Ecclesia exprimitur; jam enim passer invenit sibi domum, quia aeternum sibi Redemptor noster intravit habitaculum; et turtur nidum invenit, quia sancta Ecclesia amore Conditoris affecta crebris gemitibus utitur et velut nidum sibi, id est pacatissimam fidei quietem, construit; in qua crescentes filios quasi plumescentes pullos quoadusque ad superiora evolent, charitatis gremio calefactos fovet. Dicitur ratio secundum aliam expositionem: Etenim passer invenit sibi domum. Dicuntur etiam pauperes, unde Psalmista: Illuc passeres nidificabunt, quia pauperes a divitibus necessaria vitae accipiunt.
 
 
-[0893D] {#pl.210.0893d}
+[893D] {#pl.210.893d}
 Passio, proprie, ignominiosum desiderium, unde Paulus: Propterea tradidit illos Deus in passiones ignominiae. Ignominiosa passio dicitur, quia et ad poenam gehennalem ducit, et vires animae enecat, corpus enervat, a Deo separat. Dicitur concupiscentia, unde Apostolus: Cum essemus in carne, passiones peccatorum, quae per legem erant, etc.
 
 
-[0894A] {#pl.210.0894a}
+[894A] {#pl.210.894a}
 Pastor, proprie. Dicitur etiam Christus, unde ipse ait: Ego sum pastor bonus. Dicitur praelatus, unde in Evangelio: Mercenarius et qui non est pastor; et in Cant.: Pasce haedos tuos juxta tabernacula pastorum; Pastor est dictus quidam liber apud Hebraeos quem nos non habemus.
 Pater, proprie, aliquis ratione educationis vel opinionis, ut Joseph; unde in Evangelio dicitur: Ego et pater tuus, etc. Pater ratione creationis vel recreationis, unde in Evangelio: Pater noster, qui es in coelis, etc. Pater aeternae generationis, unde Christus ait: Pater, si fieri potest. Dicitur pater ratione spiritualis conceptionis, secundum quod mens humana concipit per gratiam Christum, unde Christus ait: Quicunque fecerit voluntatem Patris mei. Pater ratione generis, unde Joannes: Patres vestri manducaverunt, etc., id est praedecessores vestri. Dicitur ratione antiquitatis, unde Abraham vocat patrem fratrem suum, juxta illud: Alias soror mea est filia patris mei, id est Aram fratris mei, antiquioris me. Dicitur pater traditione legis, secundum quam patres legales dicebantur; erat enim praeceptum in lege ut, fratre defuncto sine semine, superstes suscitaret semen fratris sui, et qui nascebatur dicebatur filius defuncti et non vivi; unde Heli dictus est pater Joseph, quia, Heli mortuo sine semine, Jacob frater ejus suscitavit ei semen et genuit Joseph; unde: Jesus, ut putabatur, filius Joseph, qui fuit Heli. Dicitur pater ratione adoptionis, unde David: Dictus est pater Nathan, quia adoptavit eum in filium, secundum quod Lucas ait: Qui fuit Nathan, qui fuit David. Dicitur pater ratione imitationis, unde in Evangelio: Vos ex patre diabolo estis. Dicitur pater ratione adinventionis, unde Christus de Lucifero ait: Ipse est mendax et pater ejus, id est adinventor mendacii. Dicitur etiam pater ratione instructionis et regiminis, unde Eliseus ad Eliam ait: Pater mi, pater mi, currus Israel.
 
 
-[0894C] {#pl.210.0894c}
+[894C] {#pl.210.894c}
 Patere, proprie. Notat etiam dilatari, unde Apostolus: Os meum patet ad vos, o Corinthii. Notat etiam manifestari, juxta illud quod dicitur: Scriptura ita patet, id est manifesta est.
 
 
-[0894D] {#pl.210.0894d}
+[894D] {#pl.210.894d}
 Pati aliquando sumitur a passione: Tanto magis meretur, quanto magis patiens est. Aliquando notat patientiam, unde: Quanto quis magis patitur, magis patiens est.
 Pauper, proprie. Dicitur etiam humilis; unde Dominus: Beati pauperes. Dicitur etiam Christus qui dictus est pauper quantum ad res saeculi et quantum ad defectus humanos, unde David: Unicus et pauper sum homo. Dicitur etiam peccator qui caret spiritualibus divitiis, unde a simili per contrarium dives dicitur ille qui spirituales habet divitias; unde Joannes: Scio tribulationem et paupertatem tuam, sed dives es, etc.
 Pavimentum, proprie. Dicitur humilitas auditorum; unde Ezech.: Et pavimentum lapide stratum in atrium per circuitum. Pavimentum recte stratum dicitur, quia in altitudinem charitatis vicissim sibi junctae sunt animae, quae et lapides appellantur propter fortitudinem fidei, et stratae sunt in pavimento in compage humilitatis. Dicitur terrenum bonum; quia, sicut pavimentum exterius caemento ornatur, ita temporale bonum extrinsecus quamdam praetendit delectationis dulcedinem; unde David: Adhaesit pavimento anima mea; vivifica me, etc.
 
 
-[0895A] {#pl.210.0895a}
+[895A] {#pl.210.895a}
 Pax aliquando notat pacem temporis, unde in Evangelio: Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis. Aliquando aeternitatis, unde Apostolus: Et pax Dei quae exsuperat etc.; et alibi: Pacem meam do vobis. Pax individuae Trinitatis, unde Paulus: Et pax Dei quae exsuperat. Pax rationis et sensualitatis, unde Apostolus: Gratia vobis et pax in Jesu Christo. Dicitur pax simulationis, unde Dominus in Evangelio: Non veni mittere pacem in terram, sed gladium. Dicitur pax charitatis, unde David: Fiat pax in virtute tua.
 
 
-[0895B] {#pl.210.0895b}
+[895B] {#pl.210.895b}
 Peccator, qui in peccatis est. Emphatice etiam peccator dicitur obstinatus, qui notorio crimine laborat et alios pravis operibus scandalizat; unde David: Peccatori autem dixit Deus. Similiter emphatice Antichristus dicitur peccator, unde Psalmista: Quoniam laudatur peccator. Similiter etiam peccator per depressionem dicitur peccator, juxta quam acceptionem potest illud legi: Contere brachium peccatoris, etiam de Antichristo.
 
 
-[0895C] {#pl.210.0895c}
+[895C] {#pl.210.895c}
 Peccatum, proprie. Dicitur poena quae infligitur pro peccato; unde Apostolus: Christus tulit peccata nostra super lignum, id est poenam pro peccatis nostris in ligno crucis. Dicitur fomes peccati sive concupiscentia, quia ex ipsa nascitur omne peccatum, unde Paulus: Sed peccatum, ut appareat peccatum, per bonum mihi operatum est mortem. Quia fomes sive concupiscentia, sumpta occasione ex lege, quia magis incanduit, exarsit, cum homo semper nitatur in vetitum cupiatque negata, operata est mortem, id est mortale peccatum, per bonum, id est per legis mandatum quod a bono datum est et ad bonum. Dicitur diabolus, quia a diabolo initium peccati est et nos invitat ad peccatum, unde Apostolus: De peccato destruxit peccatum in carne, id est infirmavit potestatem diaboli de peccato, id est pro peccato, secundum quam expositionem solet sic exponi praedicta auctoritas: Christus destruxit peccatum, id est delevit omne peccatum per ea quae sustinuit in carne sua, et hoc de peccato, id est pro eo quod ipse factus est peccatum, id est hostia pro peccato. Dicitur reatus sceleris, id est obnoxietas poenae qua aliquis tenetur pro peccato; juxta quod dicitur transacto homicidio, peccatum homicidii esse in aliquo, id est reatum. Dicitur infidelitas, unde Christus ait: Cum venerit Paracletus, ille arguet mundum de peccato. De peccato subaudi suo, id est de infidelitate, quia non crediderunt in me. De justitia, subaudi vestra, loquitur enim ad apostolos; quia non imitati sunt eam, quia justitia et spes erit in vobis quando non videbitis me, quia tunc majori charitate inflammati majori justitia eritis praediti. Et de judicio meo, quod non timuerunt, quia non crediderunt me venturum ad judicium, de quo tamen judicio jam patet quia princeps mundi jam judicatus est.
 
 
-[0896A] {#pl.210.0896a}
+[896A] {#pl.210.896a}
 Pectus, proprie. Dicitur etiam cogitatio luxuriae, unde in Gen. ad serpentem dictum est: Pectore et ventre repes. Repit [ventre], inquam, serpens, id est diabolus, quando per humana membra sibimet subdita usque ad expletionem operis luxuriam exercet. Repit pectore quando eos quos in opere luxuriae non valet polluere, polluit in cogitatione.
 Pecunia, proprie. Dicitur etiam doctrinae sanctae mysterium, unde in Job: Si fructus terrae meae comedi absque pecunia. Terra Ecclesia sancta; fructus ergo terrae absque pecunia comedere est ex Ecclesia sumptus accipere, sed eidem Ecclesiae praedicationis pretium non praebere.
 
 
-[0896B] {#pl.210.0896b}
+[896B] {#pl.210.896b}
 Pecus. Dicitur aliquis carnalibus voluptatibus deditus, unde David: Omnia subjecisti sub pedibus ejus, etc., insuper et pecora campi. Dicitur etiam gentilis populus pecudi propter spurcitias idololatriae comparatus, unde apud Isaiam vocatur pecus Cedar, aries Nabaioth.
 Pellis, proprie. Dicitur etiam bonum temporale, unde Job: Ait Satan: Pellem pro pelle dabit homo, id est homo magis vult sustinere damnum in pelle exteriori, id est in bono temporali, quam in pelle interiori, id est in carne; id est magis vult amittere temporale bonum quam in corpore sustinere supplicium. Dicitur justus, unde per pelles rubricatas quae cooperiebant tabernaculum significatur martyrium, unde in Epitalamio Sponsae, id est Ecclesiae: Nigra sum, sed formosa, etc., sicut pellis Salomonis; ibi pelle significat sanctos qui cedunt in ornamentum Salomonis templi, id est in ornamentum Ecclesiae Dei. Dicitur prava consuetudo, in qua peccator involvitur; unde propheta Jer.: Nunquid poterit Aethiops mutare pellem suam? id est peccator per pravam consuetudinem oppressus. Dicitur homo poenae subjectus, unde: Quid extenderis, pellis morticina? Dicitur sacra Scriptura, unde David: Extendens coelum sicut pellem. Dicitur stultus, unde Job de infidelium conversione ait: Nunquid implebit sagenam pelle ejus aut gurgustium piscium capite illius. Per sagenam vel gurgustium piscium, Ecclesiae fideles qui unam Ecclesiam catholicam faciunt, designantur; unde Dominus in Evangelio: Simile est regnum coelorum sagenae. Dicuntur sanctae mulieres, quae Domino adhaerentes exterioribus ministeriis, ad subsidia corporis serviebant; unde Job in persona Domini ait: Pelli meae consumptis carnibus adhaesit os meum, [quod] supra expositum est. Dicitur carnalis motus, unde Job: Pelle et carne vestisti me; pelle et carnibus interior homo vestitur, quia in eo quod ad superiora erigitur, carnalium motuum obsidione vallatur.
 
 
-[0897A] {#pl.210.0897a}
+[897A] {#pl.210.897a}
 Penna, proprie. Dicitur contemplativus, unde David: Pennae columbae deargentatae, quia vir contemplativus qui est de Ecclesia Dei, per columbam signata, per contemplationem evolat ad alta et fulget eloquentia. Dicitur virtus vel contemplatio, unde Psalmista: Quis dabit mihi pennas sicut columbae. Dicitur protectio, unde David: Scapulis suis obumbrabit tibi et sub pennis, etc.
 Per aliquando notat tempus, unde David: Per singulos dies benedicam tibi. Aliquando locum, unde in Evangelio: Per aliam viam reversi sunt. Notat ministerium, unde in Evangelio: Lex per Moysen data est. Notat occasionem: Per unum hominem mors intravit in mundum. Notat causam formalem, juxta quod solet dici: Hoc factum est per malitiam illius vel: Hoc fecit ille per sapientiam vel potentiam suam. Notat deprecationem, unde Apostolus: Obsecro vos per misericordiam Dei. Notat personalem distinctionem, unde Paulus: Filius est per se non a se, quia a Patre est, sed a Patre distinctus est. Notat comitantiam, unde Apostolus de Deo Patre loquens ait: Per quem fecit et saecula. Deus Pater dicitur omnia fecisse per Filium quia omnia operatus est cum eo. Altiori tamen consideratione, Pater dicitur operari per Filium, quia nomen sapientiae appropriatur Filio. Filius etiam dicitur manus Patris et Pater omnia operatur per sapientiam suam, et sicut per manum quis operatur, ita Pater per Filium dicitur operari. Et ne minor Patre esse videatur, potius Pater operari dicitur per Filium quam Filius per Patrem; unde ait Pater ad Filium: Tecum principium, non ait mecum principium ut a Filio minoritas excludatur.-- Per in compositione aliquando notat consummationem, unde in Gen.: Perfecti igitur sunt coeli et terra. Aliquando notat contrarietatem, ut cum dicitur: Iste est perjurus vel perfidus, id est agens contra suum juramentum vel fidem. Aliquando ponitur pro valde, ut cum dicitur: Iste est perpulcher, id est valde pulcher, quod ostendit Priscianus hoc inducens exemplum: Perpulchra bona haud tuis similia.
 
 
-[0897C] {#pl.210.0897c}
+[897C] {#pl.210.897c}
 Percutere, proprie. Significat interficere, unde Saul: Percussit mille et David decem millia. Notat occidi permittere, unde Deus Pater ait dextero ( sic): Percutiam pastorem et dispergentur, etc., id est Christum permittam occidi; alia littera habet percute, ut intelligatur propheta loqui ad Deum Patrem. Notat culpam in homine delere, unde in Deut.: Percutiam et ego sanabo.
 
 
-[0897D] {#pl.210.0897d}
+[897D] {#pl.210.897d}
 Perdere, proprie. Significat damnare, unde David: Perdes omnes qui loquuntur mendacium. Notat reprobare, unde: Perdam sapientiam sapientum. Notat etiam confingere, unde David: Factus sum tanquam vas perditum.
 Perdix, proprie. Dicitur diabolus, ut superius diximus, unde Jeremias: Clamat perdix, qui ideo perdix dicitur, quia multoties perdit eos quos obtinuerat in peccatis.
 
 
-[0898A] {#pl.210.0898a}
+[898A] {#pl.210.898a}
 Perfectus aliquando dicitur aliquis ratione operationis, unde in Gen.: Noe erat perfectus in generatione sua, id est respectu eorum qui erant de generatione sua. Aliquando dicitur ratione signi, unde in Evangelio: Si vis perfectus esse, id est si vis habere signa perfectionis, vade, vende omnia. Dicitur ratione voti, unde Augustinus: Quod non debent perfecti mentiri pro conservanda vita alicujus. Ratione plenitudinis, unde Apostolus: Occurremus in virum perfectum in mensuram. Dicitur aliquis perfectus ratione viae, unde in Evangelio: Estote perfecti, id est habete illam perfectionem quam debetis habere in via. Dicitur ille in quo nihil superfluum, nihil diminutum actu vel natura, ut Deus; unde in praedicta auctoritate legitur: Sicut Pater vester coelestis perfectus est. Dicitur ratione consummationis, secundum quam acceptionem illi dicuntur perfecti qui sunt in patria, unde Apostolus: Tunc evacuabitur quod imperfectum est. Dicitur ille qui habet perfectam charitatem, unde Joannes: Perfecta charitas foras mittit timorem, quia charitas imperfecta foras mittit timorem servilem, perfecta initialem.
 
 
-[0898B] {#pl.210.0898b}
+[898B] {#pl.210.898b}
 Perire, proprie. Notat etiam peccare, unde in Evangelio: Mortuus erat et revixit, perierat et inventus; hoc intelligitur de gentili populo per filium prodigum signato qui perierat per culpam, revixit per gratiam. Significat non resurgere, unde Apostolus disputans contra illos qui negabant resurrectionem mortuorum, ait: Ergo qui dormierunt perierunt. Notat hominem desinere esse impium, unde in Psalmo: Increpasti gentes et periit impius, id est impietas desiit esse in ipso. Notat reprobari, unde David: Quoniam novit Dominus, id est approbabit viam justorum, et iter impiorum peribit, id est reprobabitur. Notat damnari, unde in Psalmista: Infirmabuntur et peribunt a facie tua.
 
 
-[0898C] {#pl.210.0898c}
+[898C] {#pl.210.898c}
 Permittere significat indulgere, unde solet dici quod abbas permitit monachos comedere carnes, id est indulget. Notat non prohibere, unde in Glos. super illud Psalmistae: Irascimini et nolite peccare: Lex quod est necessitatis permittit, id est non prohibet. Notat non punire, unde legitur quod Moyses permisit Judaeos repudiare uxores suas, id est non punivit peccatum repudii. Notat non impedire, unde dicitur quod permittit mala fieri, id est non impedit quin fiant.
 
 
-[0898D] {#pl.210.0898d}
+[898D] {#pl.210.898d}
 Persona, proprie. Dicitur naturae rationalis individua substantia, id est substantia quae est ita naturae rationalis quod ab omni re est distincta, ut homo vel angelus vel Deus; quilibet istorum est naturae rationalis quae est substantia ab omni alia re distincta. Anima ergo non est persona, quia quamvis naturae rationalis, tamen non est substantia individua, quia non est ab omni alia re divisa; de homine enim est tanquam ejus pars nec ab eo divisa est; individuum enim dicitur quod ab omni alia re est valde divisum, unde Boetius in lib. De duplici natura et una persona Jesu Christi: Persona est naturae rationalis individua substantia. Aliquando substantia idem dicitur quod subsistens, unde: Pater et Filius et Spiritus sanctus tres sunt personae, id est tres subsistentes. Dicitur aliquis aliqua dignitate praeditus, unde in Evangelio: Rabbi, scimus quia verax es, et non accipis personam hominis. Dicitur etiam proprietas, unde: Pater differt a Filio a persona. Dicitur essentia, unde Augustinus: Non est aliud esse personam, aliud esse essentiam, omnino idem. Dicitur ille qui habet aliquod officium in Ecclesia, unde Apostolus eos vocat personas diversarum facierum. Apud rhetorem etiam persona dicitur qui propter suum factum vel dictum vel suas possessiones trahitur in causam, unde: Artis rhetoricae materia sunt persona et negotium. Etiam apud illos qui tractant comoedias vel tragoedias persona dicitur histrio, qui variis modis personando diversos status hominum repraesentat, et citur persona a personando, quae manifeste ostendit Boetius in lib. De duplici natura et una persona Jesu Christi. Apud grammaticos dicitur etiam persona res supposita locutioni, secundum quam acceptionem tres distinguuntur personae: prima, secunda, tertia.
 
 
-[0899B] {#pl.210.0899b}
+[899B] {#pl.210.899b}
 Pes, proprie. Dicitur divina Christi natura, secundum quod calceamentum, id est humana natura dicitur ei unita, unde in Evangelio: Non sum dignus solvere corrigiam calceamenti pedum ejus; et alibi: Nolite jurare per coelum quoniam thronus Dei est, neque per terram quoniam scabellum pedum ejus est. Dicitur humana Christi natura, quia sicut pes est inferior pars hominis, ita humanitas inferior natura Christi; unde David: Donec ponam inimicos tuos scabellum pedum tuorum, id est subjiciam tibi secundum humanitatem. Dicuntur praedicatores qui per orbem discurrunt, unde Isaias: Quam pulchri pedes evangelizantium, etc. Dicuntur finales justi qui persecutionem patientur tempore Antichristi, unde Joannes: Pedes ejus similes aurichalco. Dicuntur humani affectus qui fuerunt in Christo, unde dicitur: Cum vidissem eum, cecidi ad pedes ejus. Dicuntur humani affectus aliorum, unde in Evangelio: Qui lotus est non indiget nisi ut pedes lavet, id est mentis affectus a venialibus purget; et alibi David: In laqueo quem absconderunt comprehensus est pes eorum. Dicuntur infirmi in Ecclesia Dei, unde Job in persona Ecclesiae de infirmorum conversione conqueritur, dicens: Pedes meos subverterunt et oppresserunt quasi fluctibus semitis suis; isti dum ad opera terrena deserviunt tanto celerius ab adversariis falli possunt quanto sublimia non intelligunt. Hos itaque pedes adversarii subvertunt, quia scilicet infirmos in Ecclesia Dei ad sui dogmatis errorem trahunt. Subversi autem pedes viam tenere nequeunt, quia infirmi quique persecutorum suorum vel promissionibus persuasi, minis territi, vel cruciatibus fracti, ab itinere recto deviant; et cum infirmus quisque perversos florere conspicit, hunc in perversitatis pelagus misere unda imitationis mergit.
 
 
-[0899D] {#pl.210.0899d}
+[899D] {#pl.210.899d}
 Petra, proprie. Dicitur Christus, unde Apostolus: Petra autem erat Christus; et alibi: Suxerunt mel de petra, hoc superius expositum est. Dicitur fides Christi, unde in Psalmo: Beatus qui tenebit et allidet parvulos suos ad petram, id est qui detinebit primos motus ne surgant in consensum et actum, et allidet eos ad petram, id est refrenabit per fidem Christi. Dicitur sublimis coeli potestas, unde de sancto viro sub nomine aquilae ad Job Dominus loquens, ait: In petris manet. Per petras sublimes virtutum coelestium potestates intelliguntur; in his enim quemadmodum aquila manet, id est justus, dum illorum perennem gloriam praestolatur. Dicitur gentilis populus qui petrae comparabilis erat propter duritiam infidelitatis, unde in Isaia: Emitte agnum, Domine, dominatorem terrae, de petra deserti, id est mitte Christum in carne descendentem tam de gentibus quam de Judaeis. Dicitur obduratum cor gentilium, unde Job de Domino ait: In petris rivos excidit. Per petras dura corda gentilium accipimus, per rivos fluvios praedicationis intelligimus. In petris ergo Dominus rivos excidit, quia in duris gentilium cordibus fluvios praedicationis aperuit.
 
 
-[0900B] {#pl.210.0900b}
+[900B] {#pl.210.900b}
 Pharetra, proprie. Dicitur caro Christi, unde Isaias: In pharetra sua abscondit me, in carne humana. Dicitur occultum Dei judicium, quasi diceret Filius: Pater abscondit me in carne humana. Dicitur occultum Dei judicium vel sacra Scriptura, unde in Thren.: Misit in renibus meis filias pharetrae suae, id est sagittas, scilicet verba communicationis judicii vel sacrae Scripturae. Dicitur pravorum machinatio, unde David: Paraverunt sagittas suas in pharetra, id est haeretici verba sua velant occultis machinationibus. Dicitur occultum Dei consilium, unde Job in persona Ecclesiae ait: Pharetram suam aperuit et affixit me. Greg.: Sicut in pharetra sagittae; sic in occulto Dei consilio sententiae latent. Ex pharetra sagitta educitur quando ex occulto Dei consilio aperta sententia jaculatur. Et hoc est: Pharetram suam aperuit et affixit me, id est occultum suum consilium manifestavit et publica me percussione vulneravit.
 
 
-[0900C] {#pl.210.0900c}
+[900C] {#pl.210.900c}
 Phiala, vas vitreum, et dicitur a phialim Graece, quod Latine interpretatur vitrum, vel ab hio, as, quia in superiori parte vas illud amplissimum erat, inferiori vero strictum; unde in lege Deus praecepit Judaeis ut facerent phialas. Dicitur persecutio quam infert diabolus sanctis, unde in Apoc.: Quartus angelus effudit phialam suam in solem, id est diabolus persecutionem in sanctos qui lucent scientia sicut sol radiis. Dicitur praedicatio, unde in Apoc. de angelo legitur: Qui habuit septem phialas; per angelum ordo praedicatorum intelligitur, per septem phialas utilis praedicatio. Dicuntur corda sanctorum fidelium in quibus procedunt orationes devotae, unde in Apoc.: Habentes singuli citharas et phialas, id est habentes corda pura ad modum auri, et plena adornamentorum, id est orationum.
 
 
-[0900D] {#pl.210.0900d}
+[900D] {#pl.210.900d}
 Pietas est virtus qua aliquis misericordia movetur erga aliquem. Dicitur cultus Deo debitus qui latria dicitur, unde idololatria solet dici impietas, quia pietati contraria, unde Apostolus dicit iram Dei venturam super omnem impietatem.
 
 
-[0901A] {#pl.210.0901a}
+[901A] {#pl.210.901a}
 Piger, proprie. Dicitur etiam aliquis laborans accidia qui tepet in operatione sua, unde in Ecclesiastico: Piger lapidabitur stercore bovis, quod supra expositum est.
 Pilus, proprie. Dicitur superflua vitae veteris cogitatio, unde in Job: Cum spiritus, me praesente, transiret, horruerunt pili carnis meae. Sensus est: Cum humana mens contemplationis arce sublevatur, quasi vitae veteris cogitationes nascuntur, ita ut plenarie Deum non contempletur.
 Pinguedo, proprie. Dicitur terrenarum rerum abundantia, unde de impio in Job dicitur: Pingui cervice armatus est, pinguis cervix opulenta superbia, affluentibus scilicet rebus quasi multis carnibus fulta.
 
 
-[0901B] {#pl.210.0901b}
+[901B] {#pl.210.901b}
 Pinguis, proprie. Dicitur superbus, unde David: Tauri pingues obsederunt me, id est Judaei ex abundantia terrenorum superbi. Dicitur jocundus: Et holocaustum tuum pingue fiat, id est jocundum fiat Deo, id est crucem in qua totus oblatus est convertat in laetitiam resurrectionis; vel secundum aliam expositionem, pingue dicitur charitatis ardore incensum, ut: Holocaustum tuum pingue fiat, id est intentio tua impinguetur in oleo charitatis.
 Piscina dicitur lacus in quo non est piscis. Et dicitur piscina per antiphrasim. Dicitur lavatorium in quo antiquitus abluebantur membra hostiarum, unde Joannes: Erat autem Hierosolymis probatica piscina quinque porticus habens, unde probatica dicitur a probaton, quod est ovis vel pecus, quia in ea abluebantur membra pecudum. Dicuntur sancti qui fluenta doctrinae auditoribus suis praebere non cessant, unde in Cant.: Oculi tui sicut piscinae Mesebon, quod cingulum moeroris interpretatur et significat sanctos qui, neglectis caducis saeculi gaudiis, cingulo se constringunt et caste et sobrie vivunt.
 
 
-[0901C] {#pl.210.0901c}
+[901C] {#pl.210.901c}
 Piscis, proprie. Dicitur etiam aliquis curis saecularibus intentus, unde David: Volucres coeli et pisces maris. Dicitur Christus passus, unde: Piscis assus, Christus passus, in quadam prosa.
 Pisticum dicitur fidele, unde Maria Magdalena legitur quod attulit alabastrum nardi pistici, id est nulla aliena admistione corrupti; vel unguentum pisticum dictum est a loco. Vel pisticum dicitur commistum, id est variis speciebus aromaticis mistum; unde pisticum dicitur quasi pixicum quia in pixide clausum vel servatum.
 
 
-[0901D] {#pl.210.0901d}
+[901D] {#pl.210.901d}
 Pix, proprie. Dicitur tabes peccati, unde Salomon: Qui tangit picem coinquinabitur ab illa, id est qui imitatur peccata aliorum ab eis inficitur, quia corrumpunt mores bonos colloquia mala, et a convictu mores formantur.
 Planta, proprie. Dicitur etiam inferior in Ecclesia Dei, unde Isaias: A planta pedis usque ad verticem non est sanitas, quia tam minores quam majores in Ecclesia Dei laborant morbis vitiorum. Dicitur intentio, unde propheta: Planta pedis eorum quasi planta pedis vituli; vitulus plantam habet bifidam et intentio evangelistarum quam habuerunt in Scripturis bifida fuit, quia ad duo charitatis brachia invitavit, scil. ad dilectionem Dei et proximi. Dicitur finis vitae, unde de iniquo legitur: Tenebitur planta ejus laqueo, cujus enim usque in finem vita culpa constringitur, planta laqueo tenetur.
 
 
-[0902A] {#pl.210.0902a}
+[902A] {#pl.210.902a}
 Plantare, proprie. Notat incarnare, unde David: Et erit tanquam lignum quod plantatum, id est incarnatum est. Ubi alicujus rei fit plantatio, aliud est quod plantatur, aliud in quo plantatur, ita incarnatione alia humana natura quae unita est divinae, alia divina cui est unita humana natura. Planta pedis pro praedicatore accipitur, unde in Apoc. de quatuor animalibus: Planta pedis eorum planta vituli, quia sancti praedicatores boum nomine designantur. Notat ad fidem convertere, unde Paulus: Ego plantavi, Apollo rigavit. Plantare etiam per gratiam, unde David: Plantati in domo Domini, in atriis domus Dei nostri florebunt.
 
 
-[0902B] {#pl.210.0902b}
+[902B] {#pl.210.902b}
 Planum, proprie, facile ad intelligendum, secundum quod soliti sumus dicere: Littera plana est, quia caret scrupulo obscuritatis. Dicitur cor a scrupulis vitiorum expolitum, unde Isaias: Erunt invia in directa et aspera in vias planas.
 Platanus, proprie. Dicitur etiam Dei sapientia quae attingit a fine usque ad finem, unde in lib. Sapientiae: Et quasi platanus exaltata sum. Dicitur angelus, unde propheta Ezech.: Platani non fuerunt aequae frondibus suis. Lucifer dicitur esse factus in multis condensisque frondibus, quia praelatum caeteris legionibus tanta illum species pulchriorem reddidit quanta et supposita angelorum multitudo decoravit. Ita arbor in paradiso Dei tot quasi condensas frondes habuit quod sub se positas spirituum supernorum legiones tenuit.
 
 
-[0902C] {#pl.210.0902c}
+[902C] {#pl.210.902c}
 Platea, proprie, lata via quae ducit ad mortem; unde Sapientia dicit: Video parvulos et considero vecordem juvenem qui transit per plateas. Dicitur cor dilatatum charitate, unde dicitur: Quasi platanus exaltata sum juxta aquas in plateis, vel plateae ibi dicuntur sancti sapientia et charitate dilatati. Dicitur populi multitudo, unde dicitur: Sapientia clamitat in plateis; vel plateae ibi dicuntur doctores per quos clamitat sapientia. Dicitur libertas propriae voluntatis, sicut de quibusdam mirae abstinentiae et continentiae ad pravitatem reversis per Jeremiam dicitur: Non sunt cogniti in plateis. Qui per fiduciam sanctitatis, postposito meliorum judicio, se sequuntur, quasi per plateas pergunt. Sed non sunt cogniti in plateis quasi de vita sua aliquid ostenderent quando frangendo proprias voluntates in angusto calle se retinebant. Dicitur etiam communius praeceptum, sicut per vicum intelligitur arctius mandatum, unde in Cantilena sponsae: Per vicos et plateas quaeram quem diligit anima mea. Vel per vicos intelliguntur prophetae, per plateas apostoli; vel per vicos spirituales angustam vitam tenentes, per plateas saeculares qui per latiorem viam incedunt. Omnis igitur circuit qui sanctos omnes qui sunt vel fuerunt mente conspicit et imitatur in saecularibus. Aliquando invenit quid valeat ad inquisitionem sponsi.
 
 
-[0903A] {#pl.210.0903a}
+[903A] {#pl.210.903a}
 Plaustrum, proprie. Dominus etiam vocavit se plaustrum onustum feno. Dicitur etiam peccati obligatio, unde: Vae qui trahitis iniquitatem in funiculis vanitatis, et quasi vinculum plaustri peccatum vestrum, etc.
 Pleiades sunt stellae quaedam quae dicuntur Pleiades, vel quia plures, vel quia pluviales. Dicuntur sancti, unde Dominus ad Job loquens ait: Nunquid conjungere valebis micantes stellas Pleiades; Pleiades ita vicinae sibi et divisae sunt conditae ut et simul sint et tamen conjungi nequaquam possint. Hae significant sanctos qui inter praesentis vitae tenebras Spiritus septiformis gratiae nos lumine illustrant, et ab ipsa mundi origine usque ad ejus terminum diversis temporibus ad praedicandum missi, et juxta aliquid non conjuncti, quia et diversis temporibus apparentes quodammodo divisi fuerunt ratione temporis, sed conjuncti per intentionem mentis. Dicitur Novi Testamenti gratia, unde altero modo potest exponi haec auctoritas: ipsae quippe stellae Pleiades septem sunt, tanto ergo Novi Testamenti gratiam apertius indicant, quanto cuncta liquido cernimus quod per illud fideles suos septiformis Spiritus illustrat. Redemptor ergo noster in carne veniens Pleiades conjunxit, quia operationes septiformis Spiritus et junctas et micantes habuit; unde Isaias: Et requiescet super eum spiritus Domini, spiritus sapientiae et intellectus. Nullus vero hominum operationes Spiritus sancti simul omnes habuit: Alii vero prophetiam, alii scientiam, et sic de aliis. Est ergo sensus: Nunquid conjungere valebis micantes Pleiades, id est aliqui habere lumina quarumdam virtutum possunt, sed nunquid simul omnes exercere sufficiunt? quasi dicat: non.
 
 
-[0903C] {#pl.210.0903c}
+[903C] {#pl.210.903c}
 Plenitudo, proprie. Dicitur etiam universitas, unde Paulus ait quod caecitas expergefacta est in Israel donec plenitudo gentium intraret. Dicitur charitas, unde in Apostolo: Plenitudo legis est charitas. Dicitur abundantia, unde: De plenitudine ejus omnes accepimus. Dicitur tempus gratiae, unde Apostolus: At cum venit plenitudo temporis.
 Plenum, proprie. Dicitur etiam abundans, unde: Plenum gratia et veritate, id est abundantem gratia et veritate. Dicitur fastidiens vel reprobans, unde in Isaia Dominus loquens de sacrificiis Judaeorum ea reprobando ait: Plenus sum; quasi dicat: Fastidio vel reprobo sacrificia vestra, quia non fiunt eo modo quo fieri deberent. Notat aliquem in bono consummatum, unde in Veteri Testamento de Abraham et Isaac legitur quod mortui sunt pleni dierum, id est in bono consummati. Dicitur onustum, unde in Samuele legitur quod Jesse misit ad Saul asinum plenum panibus, id est onustum, etc.
 
 
-[0903D] {#pl.210.0903d}
+[903D] {#pl.210.903d}
 Pluere, proprie. Aliquando notat irrigare, unde Isaias. Mandabo nubibus ne pluant, id est praedicatoribus ne vos doctrina spirituali irrigent. Notat plenitudinem gratiarum abundare, unde Isaias: Rorate coeli desuper et nubes pluant justum, id est Spiritus sanctus gratiarum plenitudinem confert Christo. Notat aliquem cupiditate abundare, unde David: Pluit super peccatores laqueos.
 
 
-[0904A] {#pl.210.0904a}
+[904A] {#pl.210.904a}
 Plumarium opus acu factum, plumos enim interpretatur acus; unde legitur in Veteri Testamento, quod vestimenta summi sacerdotis erant facta ex opere plumario, id est acu contexto. Potest etiam dici opus plumarium a pluma, quia plumae avium diversis coloribus solent picturari.
 Plumbum, proprie. Dicitur etiam peccator, unde de malis dicitur in Psalmo: Submersi sunt quasi plumbum in aquis vehementibus. Dicitur peccatum, unde legitur iniquitas sedere super talentum plumbi; quia sicut plumbum trahit ad inferiora sua ponderositate, ita iniquitas. Dicitur Judaea, unde Job: Quis in hoc mihi tribuat, etc., vel plumbi lamina, etc. Quod in plumbo scribitur ipsa metalli mollitie citius deletur. In silice vero tardius quidem litterae valent imprimi, sed difficilius deleri. Non ergo immerito in plumbi lamina Judaea exprimitur quae praecepta Dei et sine labore percepit et suscepta servare noluit. Recte ergo per silicem gentilitas figuratur quae verba sacri eloquii vix custodienda suscipere potuit, sed fortiter suscepta servavit; per stylum vero ferreum fortis Dei scientia designatur.
 
 
-[0904B] {#pl.210.0904b}
+[904B] {#pl.210.904b}
 Plus proprie dicitur majus, unde Dominus: Multis passeribus pluris estis vos, pretii subaudi, et est sensus pluris pretii, id est majoris pretii. Aliquando ponitur positive, unde Apostolus: Multo magis gratia Dei et donum in gratia unius hominis, Jesu Christi in plures abundat, id est in multos, pro hac dictione multi.
 
 
-[0904C] {#pl.210.0904c}
+[904C] {#pl.210.904c}
 Pluvia, proprie. Dicitur divina gratia, unde: Descendit Dominus sicut pluvia in vellus, id est gratia Christi descendit prius in Judaeos, sicca terra totius gentilitatis, sed postea descendit super terram gentilitatis sicco vellere Judaeorum. Et fit allusio facto Gedeonis de quo legitur quod in signum victoriae primo pluvia descendit in vellus, sicca manente area, consequenter descendit in aream sicco vellere. Vel hoc intelligi potest de Christi incarnatione; quia, sicut pluvia sine strepitu descendit in vellus, vellere manente integro nullomodo corrupto, sic Christus descendit in uterum Virginis sine strepitu carnis, manente integritate virginitatis. Dicitur promissio aeternae beatitudinis, unde David: Fulgura in pluviam fecit. Praedicatores aliquando fulgurant comminando, aliquando pluunt consolando et aeterna promittendo. Dicitur prosperitas, quia sicut pluvia parit gaudium, unde: In protectionem et absconsionem a turbine et a pluvia, quia Christus Ecclesiam custodit, quae nec frangitur adversis nec elevatur in prosperis.
 
 
-[0904D] {#pl.210.0904d}
+[904D] {#pl.210.904d}
 Poculum, proprie. Dicitur verbum divinum; unde in Cant.: Umbilicus tuus crater tornatilis, nunquam indigens poculis; umbilicus Ecclesiae praedicator est qui considerans infirmitatem humanae naturae eam aliis praedicat; hic si perfectus est solam coelestem mercedem exspectat, et quasi volubilis prompta mente bene operatur. Hic crater nunquam indiget poculis, quia nunquam praedicatoribus deest verbum. Dicitur desiderium coelestis patriae pro dilectione, unde David: Et poculum meum cum fletu . . .
 
 
-[0905A] {#pl.210.0905a}
+[905A] {#pl.210.905a}
 Poena, proprie. Dicitur etiam probans, ut in Job; humilians, ut in Paulo; excrucians, ut in inferno, etc. Purgans, ut in Maria sorore Moysi quam Dominus lepra percussit ad correctionem, quia objurgaverat contra Moysen, et ejecta est extra castra per septem dies. Significans, ut in caeco nato qui nec peccavit, nec parentes ejus, sed ut virtus Dei manifestaretur in illo. Inicians, ut in Herode Ascalonita, in quo poena temporalis fuit in signum poenae aeternae. Meritum augens, ut in sanctis, quos Deus permittit tribulationes pati, ut sic humilientur et magis sic mereantur, quia virtus in infirmitate perficitur. Commaculans in peccato: haec non a Deo, omnes aliae sunt a Deo; unde auctoritas theologica dicit: Omnis poena a Deo est. Dicitur peccatum, quia sicut poena commaculat, et afficit et sequitur frequenter ex praecedenti peccato; unde Apostolus: Omne peccatum ab apostasia primi hominis usque ad ultimum peccatum, et peccatum est et poena peccati, juxta quod dicitur: Justum est ut qui in sordibus est, sordescat adhuc, id est quae sunt oblectamenta homini peccanti sunt instrumenta.
 
 
-[0905B] {#pl.210.0905b}
+[905B] {#pl.210.905b}
 Poenitentia dicitur exterior satisfactio, unde in Evangelio: Poenitentiam agite, appropinquabit, etc. Dicitur etiam interior cordis contritio, unde in Act. apostolorum: Poenitentiam agite et baptizetur unusquisque vestrum, quod de interiori poenitentia intelligendum est. Dicitur dolor, unde in Evangelio de Juda legitur quod poenitentia ductus, laqueo se suspendit. Dicitur permutatio, unde Apostolus: Sine poenitentia enim sunt dona et vocatio Dei, id est Deus vocat suos et confert eis dona spiritualia sine poenitentia, id est sine permutatione sui consilii et suae praeordinationis; sicut enim praeordinavit, ita facit. Dicitur baptismus, quia poenitentia debet comitari baptismum in discretis et in adultis; et sicut in baptismo remittuntur peccata, ita poenitentia; unde Apostolus loquens contra illos qui dicebant reiterari baptismum, ait: Impossibile est enim eos qui semel sunt illuminati, gustaverunt etiam donum coeleste et participes facti sunt Spiritus sancti, gustaverunt nihilominus bonum Dei verbum virtutesque saeculi venturi, et prolapsi sunt, renovari rursus ad poenitentiam, id est ad baptismum, id est per baptismum. Appropriate etiam solemnis poenitentia dicitur, de qua dicit Origenes quod poenitentia iterari non debet pro reverentia sacramenti et ne vilescat et contemptibilis fiat.
 
 
-[0905D] {#pl.210.0905d}
+[905D] {#pl.210.905d}
 Poenitere proprie peccata deflere. Notat opus mutare, unde Dominus ait: Poenitet me fecisse hominem, id est faciam ad similitudinem poenitentis mutando opus; delebo enim hominem quem creavi. Vel: Poenitet me, id est poena tenet me, quia feci hominem, quasi diceret: Pro homine quem feci ego patiar.
 
 
-[0906A] {#pl.210.0906a}
+[906A] {#pl.210.906a}
 Polluere. Notat destruere, unde Dominus comminatus est quod ipse pollueret sanctuarium suum, id est destrueret templum. Notat aliquem peccato se inquinare, unde David: Peccatori autem dixit Deus: Quare, etc., per os tuum pollutum. Notat etiam pollutum tangere, unde in Veteri Testamento aliquis dicebatur se polluere quando tangebat pollutum, nec erat illa pollutio mentis, sed carnis.
 Pomum, proprie. Dicitur sacra Scriptura, unde dicitur: Omnia poma nova et vetera servavi tibi, id est omnem Scripturam Novi et Veteris Testamenti. Dicitur odoriferus Domini adventus, vel intimus allegoricus sensus; unde Job ex persona antiquorum patrum Christum desiderantium vel totius generis humani ait: Dies mei velociores fuerunt cursore, pertransierunt quasi naves poma portantes. Dicitur sanctus, unde in Cant.: Emissiones tuae paradisus, etc., cum pomorum fructibus, quia incrementa fidei sunt paradisus malorum punicorum, id est sanctorum martyrum, qui bene mala punica dicuntur, quia per exteriorem passionem et sanguinis effusionem rubei; per poma intelliguntur confessores quorum opera sanctis martyribus placent.
 
 
-[0906B] {#pl.210.0906b}
+[906B] {#pl.210.906b}
 Ponere, proprie. Notat etiam supponere, unde David: Donec ponam inimicos tuos, id est supponam. Notat imponere, unde David: Pone, Domine, custodiam ori meo. Notat disponere, unde in Evangelio: Posui vos ut edatis. Notat parere vel proferre, unde solet dici: Gallina ponit ova. Notat poni permittere, unde Psalmista: Pone illos ut rotam, id est poni permitte.
 
 
-[0906C] {#pl.210.0906c}
+[906C] {#pl.210.906c}
 Populus, proprie, turba vitiorum; unde David: Audi, filia, et vide, et obliviscere populum tuum. Dicitur conventus angelorum, unde legitur de Abraham quod moriens congregatus est ad populum suum, id est adjunctus angelorum consortio tunc spe in futuro regno. Dicitur conventus Judaeorum, qui respectu gentium irrationales propter cultum unius Dei; populus enim dicitur a polis quod est civitas. ubi homines sub eodem jure vivendi reguntur; unde David: Quare fremuerunt gentes et populi. Dicitur conventus fidelium, qui magis rationalis est quam Synagoga, unde et Ecclesia solet dici respectu conventus Judaeorum qui Synagoga dicitur, quod interpretatur congregatio, quae etiam inanimatorum potest esse. Conventus vero fidelium dicitur Ecclesia, quasi convocatio, quae non solet nisi rationalium, unde David: In populo gravi laudabo te; et alibi: Salvum fac populum tuum.
 
 
-[0906D] {#pl.210.0906d}
+[906D] {#pl.210.906d}
 Porta, proprie. Dicitur etiam Christus, unde David: Tunc loquetur inimicis suis in porta; de justo fit sermo qui in porta, id est in Christo confidens; secure contra inimicos loquitur, qui Christus eleganter dicitur porta, quia per eum patet introitus ad Ecclesiam et ad vitam aeternam. Dicitur commune, unde in eodem exemplo alia potest fieri expositio in hunc modum: Tunc loquetur inimicis suis in porta, id est communiter et publice; quia porta quoddam commune est et omnibus patens, per portam commune intelligitur. Dicitur judicium, quia judices solebant sedere in portis; unde Salomon: Nobilis in portis vir ejus, id est Christus in judicio. Dicitur amor terrenorum vel timor amittendi terrena, unde ad daemones dirigitur sermo ad hunc modum: Attolite portas, principes, vestras, id est auferte timorem et amorem terrenorum per quos vobis patet introitus ad hominem. Dicitur mortale peccatum, unde secundum aliam expositionem: Attollite portas, id est, o vos haeresiarchae, auferte mortalia peccata a vobis per quae intrat mors. Dicitur dies judicii, unde et continentur in porta et non erit qui eripiat; quia amatores hujus saeculi in praesenti vita superbiunt, sed in ipso regni aditu aeterna animadversione ferientur. Dicitur bona actio, unde Job in persona Ecclesiae: Quando procedebam ad portam civitatis, in platea parabam cathedram mihi. Sancta enim Ecclesia ad civitatis portam procedit, id est sanctis se actionibus exercet ut aditum regni coelestis percipiat. Dicitur praedicator, unde legitur duodecim fuisse portas Jerusalem. Dicitur sensus corporis, unde David: Qui exaltas me de portis mortis, id est qui liberas me ab appetitu terrenorum circa quae vertuntur sensus corporei. Dicitur virtus, unde Palmista: Ut annuntiem omnes laudationes tuas in portis, etc., id est illis qui positi sunt in virtutibus, quae sunt portae filiae Sion, id est Ecclesiae. Dicitur sacramentum ecclesiasticum, unde praedicta auctoritas in hunc modum exponi potest: Ut annuntiem omnes laudationes tuas in portis, id est fidelibus in sacramentis ecclesiasticis constitutis. Dicitur potestas diaboli qua detinebat captivos in inferno, unde angeli praecedentes animam Christi ad inferos introducunt, dicentes: O vos principes tenebrarum, attollite vertas, principes, vestras, id est auferte a vobis potestatem detinendi captivos in inferno. Dicitur aditus paradisi, unde angeli praecedentes Christum descendentem de coelo, dixerunt: Et elevamini, portae aeternales, et introibit Rex gloriae, id est pateant aditus paradisi Christo descendenti. Dicitur etiam haereticus, unde: Portae inferni non praevalebunt adversus eam, id est Ecclesiam. Dicitur Virgo gloriosa, unde in Exodo: Haec porta clausa.
 
 
-[0907D] {#pl.210.0907d}
+[907D] {#pl.210.907d}
 Portare, proprie. Notat concipere, unde in Evangelio: Beatus venter qui te portavit. Notat compati, unde Apostolus: Alter alterius onera portate, id est alter alterius compatiamini infirmitatibus. Notat imitari, unde Apostolus praecipit illis quibus scribit, ut portent Christum in corpore suo, id est imitentur eum in afflictionibus corporis.
 Posse aliquando notat potentiam qua quis potest, unde de corpore Christi, id est de Ecclesia: Potuit transgredi et non est transgressus. Hoc enim dicitur de Christo gratia membrorum suorum. Aliquando notat facilitatem vel habilitatem, unde de illo qui privatus est pedibus, quamvis habeat naturalem potentiam gradiendi, dicitur: Iste non potest gradi, hic non removetur naturalis potentia, sed habilitas. Aliquando notat possibilitatem, ut cum dicitur: Iste potest damnari, istud enim posse potius referatur ad eventum rei quam ad rem, ut sit sensus: Possibile est illum damnari tali peccato, etc., quod non potest celebrare divina, id est non debet. Aliquando notat debitum, ut cum dicitur: Sacrifica te qui es minor 24 . Aliquando notat potius impotentiam quam potentiam, ut cum dicitur: Iste potest mori.
 
 
-[0908B] {#pl.210.0908b}
+[908B] {#pl.210.908b}
 Postulare, proprie. Notat mereri, unde David: Postula a me, id est sunt verba Patris altissimi; o Fili, carnem assumendo, patiendo, moriendo apud me, et dabo tibi gentes. Notat facere postulare, unde de Spiritu sancto ait Apostolus quod postulat pro nobis gemitibus inenarrabilibus, id est facit nos postulare. Notat humanam naturam Christi Deo Patri repraesentare, unde Christus dicitur pro nobis postulare apud Patrem, id est humanam naturam et ea quae gessit in humana natura Deo Patri repraesentare, ut nostri misereatur. Notat exigere, secundum quod solet dici: Merita istius postulant ut puniatur, id est exigunt.
 Potare, proprie. Notat doctrina reficere, unde in lib. Sapientiae: Cibavit, etc., et aqua sapientiae salutaris potabit illum. Notat amaritudinem pravae mentis alicui offerre, unde propheta in persona Christi: Dederunt in escam meam fel, et in siti mea potaverunt me aceto.
 
 
-[0908C] {#pl.210.0908c}
+[908C] {#pl.210.908c}
 Potestas, potens; unde Apostolus: Qui potestati resistit, Dei ordinationi resistit. Dicitur potentia, qua aliquis potest; unde in Evangelio: Nescis quia potestatem habeo dimittere te. Dicitur gratia quae informat potestatem hominis ad bene agendum, unde Joannes: Quotquot autem receperunt eum dedit eis potestatem. Dicitur potentia divina, unde in Evangelio: Data est mihi omnis potestas. Dicitur ordo angelicus, unde dicitur principatus et potestates. Dicitur diabolus, unde Apostolus: Non est vobis colluctatio tantum adversus carnem, id est potestates aeris hujus.
 
 
-[0908D] {#pl.210.0908d}
+[908D] {#pl.210.908d}
 Potus. Dicitur temporalis jocunditas, unde in David: Et potum meum cum fletu miscebam. Dicitur sacra Scriptura, unde secundum aliam expositionem haec auctoritas potest intelligi: Potum meum, id est sacram Scripturam, quae antiqua recolit, cum fletu miscebam, etc. Dicitur sanguis Christi materialis et spiritualis, unde in Evangelio: Caro mea vere est cibus, et sanguis potus. Dicitur minor doctrina, unde Apostolus: Lac vobis potum dedi, non escam.
 Prae aliquando ponitur comparative, unde Paulus de Christo loquens, ait: Differentius prae illis nomen haereditavit. Ponitur exclusive, unde in Psalmo: Quam magnus Dominus prae omnibus diis. Notat inhaerentiam, ut cum dicitur: Iste prae dolore mortuus est, id est dolore eum affligente vel ei inhaerente, unde in Evangelio: Prae timore autem exterriti sunt custodes. Notat praesentiam, unde solet dici hic: Habemus hoc prae omnibus vel prae oculis.--Prae in compositione notat anticipationem loci, unde in Evangelio: Currebant duo simul, etc., praecurrit citius Petro. Ponitur etiam pro valde, ut cum dicitur: Deus est praepotens, id est valde potens. Notat anticipationem temporis, unde David: Praeoccupemus faciem ejus.
 
 
-[0909A] {#pl.210.0909a}
+[909A] {#pl.210.909a}
 Praeco proprie, unde legitur quod, vulnerato Achab rege Israel, praeco personuit in universo exercitu dicens: Unusquisque revertatur in civitatem et in terram suam. Dicitur etiam praedicator, unde et Joannes dictus est praeco Christi, id est vox Verbi.
 
 
-[0909B] {#pl.210.0909b}
+[909B] {#pl.210.909b}
 Praedestinatio est gratiae praeparatio, id est illa aeterna praeordinatio qua Deus ab aeterno ordinavit suis electis gratiam justificationis esse in praesenti conferendam et in futuro gratiam glorificationis; unde praedestinatio est gratiae praeparatio. Dicitur praescientia futuri boni secundum superiores causas, non secundum inferiores, id est miraculose, non naturaliter; unde prophetia de re futura per miraculum dicitur prophetia praedestinationis; unde super Matth.: Fit distinctio inter prophetiam praedestinationis et comminationis, etc. Dicitur sola praeparatio solius gratiae justificationis quae datur alicui in praesenti, unde solet dici Judam fuisse praedestinatum quantum ad praesentem gratiam. Dicitur praescientia secundum quod praesciti dicuntur praedestinati ut large sumatur hoc vocabulum praedestinatio.
 
 
-[0909C] {#pl.210.0909c}
+[909C] {#pl.210.909c}
 Praelium, proprie. Dicitur controversia inter bonos et malos angelos, unde Joannes: Dum praeliaretur Michael, etc. Dicitur controversia inter Christum et diabolum, unde David: Dominus fortis et potens, etc., id est in controversia contra diabolum.
 Praeputium proprie quod amputabatur per circumcisionem a porta propaginis, unde legitur in Samuele, quod Saul promisit David filiam suam, si daret ei centum praeputia Philisthinorum, etc. Vel forsitan ibi vocantur praeputia praeputiati. Rogavit enim Saul David ut ducentorum praeputiatorum de Philisthaeis capita ei afferret, etc. Dicitur gentilis, unde Apostolus: Si igitur praeputium justitiam legis custodiat, praeputium illius in circumcisionem reputabitur, id est si gentilis populus observaverit legem. Dicitur ritus gentium, unde Apostolus: In praeputio aliquis vocatus est, id est in statu gentium, non circumcidatur, id est non cogatur ad Judaicos ritus. Dicitur immundum, unde secundum legem, fructus arborum vel vinearum primi vel secundi anni dicebantur praeputia, id est immunda.
 
 
-[0909D] {#pl.210.0909d}
+[909D] {#pl.210.909d}
 Praesepe, proprie. Dicitur etiam Ecclesia, unde Isaias: Cognovit bos possessorem suum, et asinus praesepe domini sui. Per asinum intelligitur gentilis populus jugo legis non subjectus, qui ad fidem Christi conversus Ecclesiam novit per fidem et charitatem, in qua Christus, qui erat angelorum frumentum, factus est fenum hominum. Vel praesepe cognovit, id est sacram Scripturam intellexit.
 
 
-[0910A] {#pl.210.0910a}
+[910A] {#pl.210.910a}
 Praeter aliquando ponitur pro juxta, etc. Aliquando ponitur exclusive, unde David: Quoniam non est alius praeter te. Ponitur etiam inclusive, unde legitur in Evangelio quod Deus quinque millia hominum satiavit praeter mulieres et parvulos.
 Pretiosum, quod magno pretio comparatur, unde David: Desiderabilia super aurum et lapidem pretiosum. Dicitur rarum, unde dicitur: Erat autem sermo Domini pretiosus, id est rarus. Dicitur meritorium, unde Psalmista: Pretiosa in conspectu Domini mors sanctorum ejus; et in libro Sapientiae: Non pretiosa mors omnis peccatoris. Dicitur charum, unde legitur in Evangelio, quod puer centurionis qui infirmabatur erat ei pretiosus, id est charus.
 
 
-[0910B] {#pl.210.0910b}
+[910B] {#pl.210.910b}
 Primitiae dicitur aliquota pars inter Quinquagesimam et Quadragesimam. Dicitur Christus, de quo dicit Apostolus quod ipse est primitiae dormientium. Dicuntur innocentes, unde in Apoc. dicuntur primitiae oblatae Deo et Agno.
 Primogenitus, proprie. Dicitur ille ante quem nullus et post quem nullus vel alius, unde David: Qui percussit primogenita Aegyptiorum. Ille etiam primogenitus dicitur, ante quem nullus, etsi post eum non sit alius; unde Christus dicitur etiam primogenitus secundum humanam naturam, quia ante ipsum et post ipsum de Virgine matre nullus genitus, sed quodam spirituali et principali modo de ea natus. Dicitur etiam primogenitus, qui primus surrexit a mortuis amplius non moriturus, et quia plenitudinem gratiae super omnem mensuram accepit; unde Apostolus vocat eum primogenitum in multis fratribus.
 
 
-[0910C] {#pl.210.0910c}
+[910C] {#pl.210.910c}
 Primus dicitur aliquis ratione aeternitatis, unde Christus ait: Ego sum primus et novissimus. Dicitur primus temporis, unde Dominus: Sic erunt novissimi primi. Dicitur primus loci, unde in Evangelio Christus de Pharisaeis ait quod ipsi appetebant primos accubitus in mensa. Dicitur primus dignitatis, unde: Prima omni creatura est sapientia, quod referendum est ad dignitatem, non ad temporis ordinem; angelica enim natura non est prius creata quam mundana machina.
 
 
-[0910D] {#pl.210.0910d}
+[910D] {#pl.210.910d}
 Princeps proprie. Dicitur aliquis qui magni consilii judicio suis cogitationibus principatur, unde Job de Domino ait: Effundit despectionem sicut princeps. Illi qui magni consilii judicio suis cogitationibus principantur, saepe in elationis fastum sublevantur, et sub eis vitiis corruunt, de quibus se victores fuisse gaudebant. Recte ergo dicitur: Effundit despectionem super principes. Sed quia nonnunquam qui in vitiis jacere videntur ad poenitentiae lamentum currunt, seque contra cs lpas quibus subjacebant erigunt, apte sequitur: Et eos qui oppressi fuerant relevat. Dicitur haereticae pravitatis auctor, unde Job in persona Ecclesiae: Principes cessabant loqui et digitum superponebant ori suo, quasi dicat: Cum praedicare mihi licuit voce publica, omnis qui meae veritati non fuit subjectus expavit. Dicitur Christus, unde legitur quod in porta clausa sedebat princeps comedens panem suum. Porta clausa beata Virgo Maria. Princeps sedens in porta Christus incarnatus ex ea; comedens panem suum, id est per assumptam humanitatem redimens genus humanum et Dei Patris adimplens consilium; unde ipse ait: Hic est meus cibus, ut faciam voluntatem Patris mei. Dicitur diabolus, unde in Evangelio: Venit enim princeps hujus mundi. Dicitur angelus providentiae ad custodiendum deputatus, unde in Dan. ait Gabriel ad Danielem: Venissem ad te, sed princeps Persarum resistit mihi. Gabriel deputatus Judaeis liberare in captivitate, angelus vero deputatus Persis volebat eos adhuc puniri sub rege Persarum, ut magis purgarentur. Dicitur apostolus vel vir apostolicus, unde David. Constitues principes, etc.
 
 
-[0911B] {#pl.210.0911b}
+[911B] {#pl.210.911b}
 Principatus honor vel dignitas, unde David: Nimis confortatus est principatus eorum. Dicitur ordo angelicus, unde Apostolus: Neque angeli neque principatus, etc. Dicitur crux Christi per quam Christus obtinuit principatum, unde Isaias: Principatus ejus super humerum ejus, quia suam crucem suis propriis humeris tulit.
 Principium idem est quod initium. Dicitur causa, unde in principio glossarum super Epistolam ad Romanos legitur: Principia rerum inquirenda, id est causa. Dicitur Deus Pater a quo omnia, unde in Evangelio: In principio erat Verbum, id est in Patre erat Filius. Dicitur Christus, unde Joannes: Ego sum principium qui et loquor vobis. Dicitur etiam tota Trinitas, unde est principium rerum. Dicitur spirans, unde Pater et Filius dicuntur unum principium Spiritus sancti.
 
 
-[0911C] {#pl.210.0911c}
+[911C] {#pl.210.911c}
 Pro notat locum, unde David: Pro patribus tuis nati sunt tibi filii, id est loco patrum. Notat causam finalem, unde Stephanus dixit: Caro mea lapidata est pro te, Deus meus. Ponitur etiam pro hac dictione secundum, unde legitur in oratione: Pro pietate tua miserere animae famulae tuae. Ponitur etiam pro de, unde in titulo hujus Psalmi: Deus meus legitur: In fine psalmi David: Pro susceptione vel assumptione matutina, id est de susceptione vel assumptione matutina.
 
 
-[0911D] {#pl.210.0911d}
+[911D] {#pl.210.911d}
 Probare idem est quod tentare vel experiri, unde David: Probaverunt et viderunt opera mea. Notat purgare, unde Sapientia: Tanquam aurum in fornace probavit eos Dominus. Notat approbare, unde David: Domine, approbasti me, etc. Notat manifestare, juxta quod dicitur: Proba hoc esse verum.
 Procedere aliquando notat processum loci, unde legitur de Petro et angelo quod processerunt vicum unum. Aliquando notat processum temporis, unde in Luca legitur de Zacharia et Elisabeth uxore ejus, quod processerunt in diebus suis. Notat ingredi, unde in Psalmo: Tanquam sponsus procedens, etc. Notat gigni, unde Christus: Processi a Patre, vel ibi ponitur pro assumere, ut sit sensus: Processi a Patre, id est humanam naturam assumpsi auctoritate ipsius. Notat spirari, unde in Evangelio: Spiritus qui a Patre procedit. Notat manifestari, unde in Psalmo: Intende, prospere procede.
 
 
-[0912A] {#pl.210.0912a}
+[912A] {#pl.210.912a}
 Profundum, proprie. Dicitur etiam latens et incomprehensibile, unde legitur: Profundum et inscrutabile cor hominis. Dicitur immensitas divina, unde: Comprehendamus cum omnibus sanctis quae sit latitudo, longitudo, sublimitas et profundum. Dicitur obstinatio, unde David: Dixit Dominus: Ex Basan convertam, convertam in profundum maris id est in profundum vitiorum contemnit. Dicitur Judaica iniquitas, unde de se ait Christus in Psalmo: Infixus sum in limo profundi, id est in limo Judaicae iniquitatis. Dicitur immensitas divinae Sapientiae, unde Apostolus: Spiritus omnia scrutatur, etiam profunda Dei. Dicitur infernus, unde propheta Isaias: Posuisti profundum maris viam ut transirent liberati.
 
 
-[0912B] {#pl.210.0912b}
+[912B] {#pl.210.912b}
 Prope. Aliquando notat propinquitatem temporis, unde propheta: Prope est dies Domini. Notat propinquitatem loci, ut cum dicitur: Iste est prope Senecam. Notat utilitatem, unde: Prope est verbum Domini, id est praedicatio utilis est Evangelii. Notat concordiam, unde praedicta auctoritas sic potest exponi: Prope est verbum Dei, id est rationi consonans. Notat propitiationem, unde David: Prope est Dominus omnibus invocantibus eum.
 
 
-[0912C] {#pl.210.0912c}
+[912C] {#pl.210.912c}
 Propheta, proprie ille qui divina inspiratione occultos rerum eventus denuntiat. Dicitur expositor sacrae Scripturae, unde Apostolus ait, quod Dominus in Ecclesia alios constituit apostolos, alios prophetas, id est sacrae Scripturae expositores. Dicitur sapiens a Deo instructus, unde Dominus ad Abimelech de Abraham ait: Nunc igitur redde viro suo uxorem, quia propheta est. Dicitur ille qui fingit se esse prophetam, unde pseudoprophetae aliquando prophetae dicti sunt.
 Prophetare, nihil aliud est quam divina inspiratione occultos rerum eventus immobili veritate denuntiare. Notat etiam propheticam orationem proferre, unde: Caiphas autem cum esset pontifex anni illius, prophetizavit, dicens: Expedit, etc. Non enim fuit propheta quantum ad ipsum, sed quantum ad nos; Caiphas enim non protulit hoc intentione prophetandi. Fidelis tamen in hac oratione intelligit prophetiam quantum ad Christi mortem factam pro redemptione generis humani. Notat sacram Scripturam exponere, unde Apostolus ait: Melius est prophetizare quam loqui linguis. Notat aliena loqui, unde legitur Saulem prophetasse, id est aliena locutum fuisse.
 
 
-[0912D] {#pl.210.0912d}
+[912D] {#pl.210.912d}
 Prophetissa; mulier prophetizans, unde in lege Maria, soror Moysi, dicta est prophetissa, vel Debbora. Fortasse Maria non est dicta prophetissa quia prophetizaverit, sed quia canticum Moysi protulit, in quo multa prophetice dicta sunt quae fortasse non intellexit. Dicitur Spiritus sanctus, unde: Accessi ad prophetissam, id est ad Spiritum sanctum, qui ideo dicitur prophetissa, quia per eum revelantur mysteria. Ideo autem femineo genere designatur, quia hoc nomen Ruha, quod aequipollet huic nomini spiritus, apud Hebraeos est seminini generis, vel quia in spiritualibus donis est secundus, prophetissa non propheta dictus est; prophetam autem ad Spiritum sanctum procedere vel accedere nihil aliud est quam ei arcana coelestia revelari.
 
 
-[0913A] {#pl.210.0913a}
+[913A] {#pl.210.913a}
 Proprium, suum; unde Joannes: In propria venit. Dicitur appropriatum, unde sic potest exponi praedicta auctoritas: In propria venit, id est in humana natura sibi appropriata et mundi, qualem decebat eum assumere, et haec dictio propria sit ablativi casus. Dicitur consubstantiale, unde Apostolus: Proprio Filio suo non pepercit Deus. Dicitur etiam illud quod alicui soli convenit, unde in oratione: Deus cui proprium est misereri, etc.
 
 
-[0913B] {#pl.210.0913b}
+[913B] {#pl.210.913b}
 Propter aliquando notat finem, unde David: Propter te mortificamur tota die. Notat utilitatem, unde: Qui propter nos homines, et propter nostram salutem. Notat causam finalem, unde Apostolus: Propter quod datum est ei nomen. Notat causam formalem vel impulsivam, unde in Cantico dicitur: Uniuscujusque ensis super femur suum propter timores nocturnos. Ponitur etiam pro secundum, unde David: Salvum me fac propter misericordiam tuam; pro ne etiam ponitur, unde Apostolus, praecipit mulieribus ut se velent propter angelos, id est ne angeli, id est sacerdotes, vidant eas, etc.
 
 
-[0913C] {#pl.210.0913c}
+[913C] {#pl.210.913c}
 Proximus. Dicitur aliquis proximus ratione loci, unde dicitur: Vocabis proximum tuum qui vicinus est domui tuae. Ratione temporis, unde in Evangelio: Erat autem proximum Pascha, et alibi: Quoniam tribulatio proxima est, id est passio proxima est tempore. Ratione conformitatis sive imitationis actione, unde boni dicuntur Deo similes, quia sunt ei in bonitate conformes, ut in Catone: Proximus ille Deo est qui scit ratione tacere. Ratione primitivae originis, secundum quam acceptionem quilibet est proximus, unde dicitur in lege: Diliges proximum tuum sicut te. Dicitur etiam ratione impensi beneficii, unde in Evangelio: Quis fuit proximus illi qui incidit in latrones? Ratione cognationis, unde dictum est Judaeis: Non fenerabis proximo tuo; et alibi: Elongasti a me amicum et proximum, id est cognatum.
 
 
-[0913D] {#pl.210.0913d}
+[913D] {#pl.210.913d}
 Pruina, proprie. Dicitur beneficium continentiae quo concupiscentia carnis tepet vel contrahitur, unde David: Quia factus sum sicut uter in pruina. Uter est caro nostra, pruina coeleste beneficium, quo quasi gelu concupiscentia carnis refrenatur. Dicitur malus, unde sic potest exponi praedicta auctoritas: Factus sum sicut uter in pruina, id est inter malos mihi commissa retinens. Dicitur carnale desiderium, unde alio modo potest exponi: Factus sum sicut uter in pruina, id est, sicut uter non sentit pruinam, ita in me exstinxi carnale desiderium. Dicitur temporalis tribulatio, unde Salomon Qui effugerit pruinam, cadet super eum nix, id est qui noluerit in praesenti pati tribulationem, aeternam incurret damnationem.
 
 
-[0914A] {#pl.210.0914a}
+[914A] {#pl.210.914a}
 Pruna, proprie. Dicitur mens terrena, concupiscentia ardens, sicut ad Job de diabolo voce Dominica dicitur: Halitus ejus prunas ardere facit. Per prunas succensas in terrenis concupiscentiis reproborum hominum mentes intelligimus. Tanto ergo malignus spiritus halitu in prunis flat, quanto per occultam suggestionem humanas mentes ad illicita inflammat. Dicitur charitas, unde Salomon: Et prunas congregabis super caput ejus, id est ad charitatem mutabis.
 
 
-[0914B] {#pl.210.0914b}
+[914B] {#pl.210.914b}
 Psalterium, instrumentum organicum, quod a superiori parte per manum tactum reddit sonitum. Dicitur etiam liber David qui decantatur ad sonum illius instrumenti. Dicitur mentis devotio, unde David: Psalterium jucundum cum cithara. Dicitur observatio Decalogi, unde David in Psalmo. Decachordo cum cithara. Dicitur etiam divina Christi natura, unde in Psalmo: Laudate eum in psalterio et cithara, id est secundum divinam naturam et humanam. Dicitur Christi caro secundum quam surrexit et ascendit in coelum, unde David: Exsurge, gloria mea; exsurge, psalterium et cithara. Psalmus dicitur modulatio praedicti instrumenti ad tactum manus facta. Dicitur etiam particula Psalterii juxta illam modulationem decantata, unde: In fine psalmi David. Dicitur laus divina, unde David: Laudate Dominum quoniam bonus est psalmus, id est quoniam bona est laus divina. Dicitur etiam bona operatio, unde in Psalmo: Sic psalmum dicam nomini tuo, id est bene operabor ad laudem tuam. Dicitur etiam sacra Scriptura, unde David: Confitebor tibi in vasis psalmi, id est in diversis partibus sacrae Scripturae, in quibus continentur spirituales intelligentiae tanquam in vasis pocula.
 
 
-[0914C] {#pl.210.0914c}
+[914C] {#pl.210.914c}
 Puer, proprie, et dicitur puer a pure, id est a custodia, quia sub custodia est. Dicitur fatuus, et tunc a puerilitate, unde Isaias: Maledictus puer centum annorum. Et Dominus post resurrectionem suam discipulos incredulos vocat pueros, dicens: Pueri, nunquid pulmentarium habetis? Christus propter sui innocentiam et humilitatem dicitur puer, unde Isaias: Puer natus est nobis. Dicitur servus, et dicitur a pure, id est custodia, quia, sicut puer est sub custodia, ita et servus; unde legitur quod audiens Herodes famam Jesu Christi, dixit pueris suis, id est servis suis. Dicitur purus vel justus, et tunc dicitur a puritate; unde Dominus ait in Luca: Pueri mei mecum sunt in cubili, id est sancti in aeterna beatitudine.
 
 
-[0914D] {#pl.210.0914d}
+[914D] {#pl.210.914d}
 Pugillus, proprie, est diminutivum hujus nominis, pugnus. Dicitur id quod continetur pugno, unde legitur in Exodo quod super mensam erant duodecim panes propositionis, et super singulos patenae aureae cum pugillo thuris. Dicitur divina potentia, unde Isaias: In pugillo terram ponis.
 
 
-[0915A] {#pl.210.0915a}
+[915A] {#pl.210.915a}
 Pugna, proprie, etiam controversia verborum, quando non jure est contradictio quae apud rhetorem antinomia dicitur; unde Apostolus ait: Nihil sciens, sed languens circa quaestiones et pugnas verborum, etc.
 Pulchritudo, proprie. Dicitur decor virtutum Ecclesiae, unde: Pulchritudo agri mecum est. Dicitur immutabilitas divina, unde in passione beatae Agnetis: Cujus pulchritudinem sol et luna mirantur. Dicitur plenitudo gratiarum Christi, unde David: Specie tua et pulchritudine tua. Dicitur munditia a peccatis, unde idem: Confessio et pulchritudo.
 Pulex, proprie. Aliquando notat utilitatem et dejectionem, unde David ait ad Saulem in libro Regum: Utquid persequeris canem mortuum et pulicem vivum?
 
 
-[0915B] {#pl.210.0915b}
+[915B] {#pl.210.915b}
 Pullus. Dicitur subditus pravi praelati, unde David: Et pullis corvorum invocantibus eum. Dicitur qui per passionem Christum imitatur, unde Job: Pulli aquilae lambunt sanguinem. Dicitur fidelis qui reficitur corpore et sanguine Christi, unde praedicta auctoritas de fideli potest exponi. Dicitur poenitens, unde Ezechias: Sicut pusillus hirundinis, sic clamabo. Hirundo tempore hiemis recedit, tempore caloris accedit; unde per hirundinem eleganter figuratur Deus, qui in gelicidio infidelitatis recedit ab homine, in fervore charitatis accedit ad hominem; unde per pullum hirundinis figuratur poenitens, qui per gratiae renovationem Dei filius fit, et est quasi hirundinis filius, et non clamat ad alium pro remissione peccatorum nisi ad Deum.
 Pulsare, proprie. Notat in oratione perseverare, unde Dominus: Pulsate, et aperietur vobis. Notat frequenter admonere, unde Joannes de Christo ait: Ecce pulso ad ostium, id est frequenter vos admoneo ut convertamini.
 Pulvis, proprie. Dicitur peccator, quia, sicut pulvis sterilis est, nec humore solidatur et levi flatu venti dispergitur, ita peccator sterilis est ab omnibus operibus, nec imbre coelestis gratiae irrigatur et levi flatu superbiae dispergitur; unde David: Non sic impii, non sic, sed tanquam pulvis. Dicitur veniale peccatum, unde Dominus in Evangelio: Excutite pulverem de pedibus vestris, id est venialia peccata ab affectibus mentis. Dicuntur discipuli Christi in passione a fide alieni, unde Job: Ecce nunc in pulvere dormiam. Dicitur conventus virtutum, unde in Cantico: Quae est ista quae ascendit, etc.; et universi pulveris? Aliquando notat dejectionem vel vilitatem, unde Abraham ait ad Dominum: Audiat me Dominus Deus, cum sim pulvis et cinis. Aliquando notat poenitentiam, unde Isaias: Sede in pulvere, filia Sion, id est humiliare per poenitentiam. Dicitur terrenum negotium vel desiderium; et sic de superbis ad Job a Domino dicitur: Absconde eos in pulvere simul, et facies eorum demerge in foveam. Superbos enim atque impios justo judicio Dominus in pulvere abscondit, quia eorum corda ipsis, quae, despecto Creatoris amore, eligunt, opprimi terrenis negotiis permittit. Dicitur caligo terrenae cogitationis. unde Job: Induta est caro mea putredine et sordibus pulveris, quasi dicat: Carnalem vitam quam patior aut tabes lubricae operationis polluit, aut ex vitiorum memoria caligo miserae cogitationis premit.
 
 
-[0916A] {#pl.210.0916a}
+[916A] {#pl.210.916a}
 Pungere, proprie. Notat transfigere, unde propheta de malis dicit: Viderunt in quem pupugerunt. Notat exercere, unde Salomon: Punge oculum et producet lacrymas, id est exerce animum et producet cum labore irriguum. Notat conterere, unde solet dici: Iste compunctus est ad poenitentiam.
 Pupilla, proprie. Dicitur etiam humana Christi natura quasi oculus Patris. Et sicut per pupillam dirigitur radius interior ad exteriora, ita Dei Sapientia venit ad nos mediante humana natura; unde David: Custodi nos ut pupillam oculi.
 
 
-[0916B] {#pl.210.0916b}
+[916B] {#pl.210.916b}
 Pupillus, proprie. Dicitur sanctus cui mortuus est pater mundus et mater concupiscentia, unde David: Judicare pupillo et humili, ut non apponat magnificare, etc.
 Purgare, proprie. Notat ventilare, unde de Christo ait Evangelista quod purgabit aream suam. Notat peccatum remittere, unde legitur in Malach. quod purgabit filios Levi, id est fidelibus remittet peccata.
 Pusillus, proprie. Dicitur etiam humilis, unde in Evangelio: Nolite timere, pusillus grex. Dicitur meticulosus, unde et pusillanimus dicitur, quasi habens pusillum animum.
@@ -3035,1010 +3034,1010 @@ Putatio dicitur opinio, quod derivatur a puto, tas, quod est opinari. Dicitur ab
 Puteus, proprie. Dicitur etiam Ecclesia; quia, sicut puteus propinat materialem potum, ita Ecclesia spiritualem, unde in Cant.: Fons hortorum, puteus aquarum viventium, etc. Dicitur haereticus, unde Joannes: Ascendit fumus putei, id est prava doctrina haereticorum. Dicitur profunditas peccati, unde David: Non claudat super me puteus os suum. Dicitur infernus, ut in eodem exemplo secundum aliam expositionem.
 
 
-[0916D] {#pl.210.0916d}
+[916D] {#pl.210.916d}
 Putredo, proprie. Dicitur etiam concupiscentia, unde Job: Putredini dixi: Pater meus es. Dicitur peccatum, unde Habac.: Introeat putredo in ossibus meis.
 Putrere, proprie. Notat corrumpi peccato, unde David: Putruerunt et corruptae sunt. Notat in peccato perseverare, unde propheta: Computruerunt jumenta in stercore suo.
 Putridum, proprie. Dicitur etiam haereticus, qui dicitur putridum membrum Ecclesiae, quia et se corrumpit et alios, de quibus putridis membris frequenter loquitur sacra Scriptura.
 
 
-[0917A] {#pl.210.0917a}
+[917A] {#pl.210.917a}
 Pyrgus dicitur punctus scacarii. Dicitur etiam articulus vitae, unde in carmine quodam quidam rhythmicus ait: In extremo vitae pyrgo Nos tuere, pia Virgo.
 
 ### Q
 
 
-[0918A] {#pl.210.0918a}
+[918A] {#pl.210.918a}
 Q
 
 
-[0917] {#pl.210.0917}
+[917] {#pl.210.917}
 Quadrans dicitur minimum pondus quod continet duo minuta, unde legitur quod mulier paupercula obtulit duo minuta, quod est quadrans. Dicitur etiam minimum peccatum, unde in Evangelio: Amen dico tibi: Non exies inde donec reddas novissimum quadrantem, id est luas etiam minimum peccatum, quod nunquam erit, etc. Vel quadrans novissimus dicitur terra, quia quatuor sunt elementa et inferior quadrans est terra et deterior, ignis significat charitatem, aer vitam aeternam, aqua baptismum, terra omnem corruptionem; et hoc est donec persolvat novissimum quadrantem, id est omnia peccata quae per terram designantur.
 
 
-[0917B] {#pl.210.0917b}
+[917B] {#pl.210.917b}
 Quadriga, proprie. Dicitur evangelica doctrina, quae quatuor rotis, id est quatuor evangelistis innititur; quae quadriga dicitur esse Aminadab, id est Christi; Aminadab enim interpretatur spontaneus, Christus autem spontanee se obtulit Deo Patri in ara crucis; unde in Cant.: Anima mea turbata est valde propter quadrigas Aminadab, hic autem quadriga ideo dicitur esse Christi, quia de Christo evangelica doctrina edita est et ad Deum tendit, et per eam fides Christi per universum orbem dilatata est. Dicitur conventus sanctorum, unde Habac.: Et quadrigae tuae salvatio.
 
 
-[0917C] {#pl.210.0917c}
+[917C] {#pl.210.917c}
 Quadruplex voce est singulare, significatione plurale, aequipollet enim huic nomini quatuor, ut sit sensus: Quadruplex est intelligentia sacrae Scripturae, id est quatuor sunt intelligentiae sacrae Scripturae. Aliquando non refertur ad pluralitatem rei sed modi, ut cum dicitur: Quadruplex est sacra Scriptura, id est quadruplex intelligitur. Aliquando etiam dicitur quadruplex, id est quater iteratum, unde Hieronymus in Prologo ait Jeremiam planxisse destructionem Jerusalem quadruplici alphabeto, id est alphabeto quater repetito, quia quater repetit litteras alphabeti secundum ordines earum apponendo initiis versuum.
 
 
-[0917D] {#pl.210.0917d}
+[917D] {#pl.210.917d}
 Quadrus vel quadratus lapis habens quatuor latera aequalia. Dicitur etiam sanctis virtutibus quadratus, unde legitur in Apoc. quod coelestis Jerusalem aedificata est ex lapidibus quadris, id est sanctis.
 Quaerere proprie. Signat etiam imitari, quia qui alium quaerit, ejus vestigia sequitur; unde Isaias: Quaerite Dominum dum inveniri potest, quaerite, et invenietis. Notat interrogare, unde Dominus per prophetam ait: Inventus sum a non quaerentibus me, id est a gentibus quae non interrogabant de me. Notat investigare, unde: Quaesivi et non inveni, id est investigavi in sacris Scripturis Jesum, sed eum non inveni per poenitentiam, id est per intelligentiam.
 
 
-[0918A] {#pl.210.0918a}
+[918A] {#pl.210.918a.2}
 Quaestio. Dicitur propositio in dubitatione adducta, ut si quaeratur utrum aliquis justus salvetur ex meritis. Dicitur etiam quaestio illud dubitabile de quo fit quaestio, secundum quod quaestio dividitur in quaestionem quaerentem et quaesitam. Dicitur etiam responsio quae extorquetur a reo per tormenta, unde legitur quaestionibus credere oportere, unde quaestionarii dicuntur carnifices qui a reis extorquent veritatem per tormenta.
 
 
-[0918B] {#pl.210.0918b}
+[918B] {#pl.210.918b}
 Qualis aliquando ponitur infinite, unde: Deus non est qualis, id est sine qualitate. Ponitur interrogative et significat qualitatem, unde dicitur in Cant.: Qualis est dilectus tuus. Ponitur relative et praedicat divinam naturam, ut cum dicitur: Qualis Pater, talis Filius. Et est sensus: Quocunque nomine qualitativo de Patre praedicatur divina natura, eo nomine praedicatur de Filio, ut, si Pater est justus, Filius est justus; si Pater est bonus, Filius est bonus. Eadem sunt etiam officia hujus nominis quantus in sacra Scriptura quae sunt hujus nominis qualis.
 
 
-[0918C] {#pl.210.0918c}
+[918C] {#pl.210.918c}
 Quam ponitur comparative, unde Cain: Major est iniquitas mea quam ut veniam merear, id est iniquitas mea non meretur veniam, vel iniquitati meae non debetur venia. Tenetur etiam elective sive negative, unde David: Bonum est sperare in Domino quam sperare in principibus. Tenetur admirative vel commendative, unde David: Ecce quam bonum et quam jocundum. Ponitur copulative, unde: Tam bonis quam malis reddet Deus secundum merita, id est bonis et malis. Tenetur aequiparative, unde Statius: Bonus est Deus quam justus, id est aeque bonus et justus. Et Seneca dicit: Aeque sit tibi laudari a turpibus quam laudari ob turpia.
 Quando notat aeternitatem, unde Boetius: Fuit quando fuit tempus. Notat tempus, et tunc quandoque interrogative tenetur, unde David: Quando veniam et apparebo. Ponitur infinite, unde David: Ne quando rapiat ut leo animam meam. Ponitur relative, unde Dominus ait Samaritanae: Erit tempus quando hic nec ibi adorabitur Deus, id est in quo tempore.
 
 
-[0918D] {#pl.210.0918d}
+[918D] {#pl.210.918d}
 Quartus. Aliquando notat ordinem in dignitate, ut si dicam: Iste tenet quartum locum in Ecclesia. Aliquando notat ordinem in mundo, unde in Dan.: Ecce video quatuor viros ambulantes in medio ignis, et species quarti similis est Filio Dei. Aliquando notat ordinem in tempore, unde legitur: Job fuit quartus in Esau. Aliquando notat ordinem in loco, juxta quod solet dici: Iste vel iste sedet quartus in mensa.
 Quasi, proprie. Notat rei veritatem, unde Joannes: Vidimus gloriam ejus quasi Unigeniti a Patre, id est revera Unigeniti. Ponitur dubitative pro circiter, unde Lucas: Erat illic incipiens quasi annorum triginta. Notat rei similitudinem, unde Job: Quasi flos egreditur et conteritur. Item: Quae est ista quae ascendit quasi aurora. Notat improprietatem, unde Dominus: Judicabit quasi potens crapulatus a vino.
 
 
-[0919A] {#pl.210.0919a}
+[919A] {#pl.210.919a}
 Quassatio. Dicitur proprie rei contritio. Dicitur etiam vindicta Dei, unde David: Et cessavit quassatio, id est vindictae exsecutio quam exercuit Deus in filiis Israel, etc.
 Que quandoque ponitur expletive, ut hic: Dixitque Deus. Ponitur copulative. Ponitur etiam similitudinarie, ut patet in diversis exemplis.
 
 
-[0919B] {#pl.210.0919b}
+[919B] {#pl.210.919b}
 Quercus proprie arbor. Dicitur aliquis sublimis in dignitate saeculari, unde propheta: Exaltabitur Dominus super quercus Basan. Dicitur fidelis: Et erit in ostensione sicut terebinthus, et sicut quercus quae projecit fructus suos, semen sanctum erit id quod steterit in ea.
 Questus proprie dicitur lucrum. Dicitur etiam pietas, unde Paulus: Est autem questus magnus pietas cum sufficientia.
 Quia ponitur expletive, ponitur causaliter quod patet. Ponitur pro quod, ut in Evangelio: Dixi vobis quia ego sum, id est quod ego sum. Notat facilitatem, unde Apostolus: Misericordiam consecutus sum, quia per ignorantiam persecutus sum Ecclesiam Dei, id est facilius misericordiam consecutus propter ignorantiam.
 
 
-[0919C] {#pl.210.0919c}
+[919C] {#pl.210.919c}
 Quidam quandoque notat partitionem, ut cum dico: Quidam homo currit; et alibi in Evangelio: Sunt quidam de stantibus. Quandoque notat proprietatem, unde Boetius: Caecitas est quaedam forma, quasi dicat: Non est proprie forma. Quandoque notat rei ignorantiam, unde Christus de semetipso ait: Quidam homo fecit coenam magnam. Notat ignobilitatem vel dejectionem, unde in passione Christi legitur: Angariaverunt quemdam Simonem Cyrenaeum, id est ignobilem et dejectum, et in Act. apost.: Quidam Simon, id est ignobilis.
 Quin est conjunctio adversativa. Aliquando ponitur adversative, unde dicimus: Non dimittam quin faciam illud. Ponitur elective, unde Lucas: Quinimo quin, id est cur non, et tunc imo non ponitur adversative, sed elective, vel quinimo est una dictio, et ponitur pro imo.
 
 
-[0920A] {#pl.210.0920a}
+[920A] {#pl.210.920a}
 Quis aliquando notat impossibilitatem, unde Isaias: Generationem ejus quis enarrabit? Notat charitatem, unde Psalmista: Quis est homo, quod memor es ejus? id est quam vilis est et quam fragilis. Notat quantitatem, unde David: Quis est homo qui vivet et non videbit mortem? id est quantus. Notat admirationem, unde Isaias: Quis est ille qui venit de Edom? Admirantur angeli ascensum Christi in coelum, et ideo quaerunt, dicentes: Quis est ille? Notat remotionem, unde David: Quis similis tui in diis, Domine? Notat similitudinem, unde Job: Quis potest facere mundum de immundo? Notat dubitationem, unde in Evangelio: Tu quis es, ut responsum demus his? Notat originem vel patriam, unde Adrastus, quaerens originem vel patriam Polynicis, ait: Quis Argos advenias? id est de qua gente vel patria. Et si quis communiter in sacra Scriptura quaerit vel proprietatem rei vel nomen vel originem, ut de assumptione beatae Virginis: Quae est ista quae ascendit sicut aurora consurgens, pulchra, etc? Vel secundo modo, quis quaerit de qualitate, id est substantia rei, qualis sit illa substantia, ut quis est hic, si quis quaereret de nocte de aliquo superveniente, nesciens an homo vel brutum, vir vel esset femina, quaerit de substantia rei in se.
 
 
-[0920B] {#pl.210.0920b}
+[920B] {#pl.210.920b}
 Quod ponitur determinative, unde Dominus ad Satan: Nunquid considerasti servum meum Job quod non sit ei similis in terra? Ponitur causaliter, unde Dominus: Eo quod non cognovisti tempus. Ponitur adjunctive pro ut, unde in Judic. Axa ad patrem: Volo quod des mihi irriguum inferius. Ponitur comitative, unde: Deus in eo quod est justus miseretur.
 
 
-[0920C] {#pl.210.0920c}
+[920C] {#pl.210.920c}
 Quoniam est conjunctio rationalis. Quandoque ponitur significative, unde in Evangelio: Remissa sunt ei peccata multa quoniam dilexit multum, id est remissio multorum peccatorum fuit signum multae dilectionis in Maria Magdalena. Quandoque notat causam ex praemissis, ut David: Salvum me fecit, quoniam voluit me. Quandoque notat causam ex subsequentibus, ut in Psalmo: Quoniam tu percussisti omnes adversantes mihi sine causa, dentes peccatorum contrivisti.
 
 ### R
 
 
-[0920D] {#pl.210.0920d}
+[920D] {#pl.210.920d}
 R
 
 
-[0919] {#pl.210.0919}
+[919] {#pl.210.919}
 Radix, proprie. Dicitur origo, unde in Epistola ad Tim.: Cupiditas est radix omnium malorum. Dicitur incarnatio Dominica, unde Job in persona Ecclesiae: Radix mea aperta est secus aquas. Per radicem Ecclesiae ipsam incarnationem Redemptoris intelligimus, quae juxta aquam aperta est dum Dominus invisibilis per assumptionem humanitatis suae patuit aspectibus visionis nostrae, unde David: Et erit tanquam lignum quod plantatum est secus decursus aquarum, qui sunt quotidiani transitus deficientium populorum. Dicitur sancta praedicatio, unde Job de justo sub appellatione ligni ait: Si senuerit in terra radix ejus, et in pulvere mortuus fuerit truncus illius. Ad odorem aquae germinabit et faciet comam quasi cum primum plantatum est. Per radicem justi sancta praedicatio, quia ab ipsa oritur et de ipsa subsistit. Terra vel pulvis peccator est cui Conditoris voce dicitur: Terra es et in terram ibis, pulvis es et in pulverem reverteris. Justi igitur radix in terra senescit, quia apud corda pravorum ejus praedicatio despicitur; et in pulvere truncus emoritur, quia inter persequentium manus corpus illius extenuatur. Dicitur firmamentum vel sustentamentum, unde de Antichristo dicitur: Evelles radicem tuam de terra viventium, id est illos quibus inniteris vel qui te sustentant. Dicitur Christus, unde Isaias: In die illa erit radix Jesse qui stat. Dicitur charitas, unde in Evangelio: Et hi radicem non habent. Dicitur intentio, unde in Evangelio: Et securis ad radicem arboris posita est, id est, Deus non judicat nisi secundum intentionem. Dicitur finis, unde sic potest exponi praedicta auctoritas: Jam securis ad radicem arboris posita est, id est Deus judicat finem hominis vel operis. Dicitur praedecessor, unde: Egredietur virga de radice Jesse; et Apostolus: Si radix sancta, et rami. Dicitur occulta cogitatio, unde per Job de divite iniquo dicitur: Non inhabitabitur, nec perseverabit substantia ejus nec mittet in terram radicem suam; ille virtutibus radicatur cujus mentem inhabitat Deus, sed quia superbi cogitatio sub auctoris sui gratia non inhabitatur, profecto virtutibus non radicatur, propter hoc quod interius est vacuus; dicitur non inhabitabitur; propter hoc vero quod transitorium recte sequitur: Nec perseverabit substantia ejus; unde et aperte subjungitur: Nec mittet in terram radicem suam, per terram aeterna beatitudo figuratur. Iniquus ergo in terram radicem suam non mittit, quia nunquam ad aeternae vitae desiderium cordis sui cogitationem plantat.
 
 
-[0921C] {#pl.210.0921c}
+[921C] {#pl.210.921c}
 Ramus, proprie. Aliquis ab aliquo descendens, qui metaphorice dicitur ramus; quia, sicuti rami procedunt ab arboribus, sic posteri ex praedecessoribus; unde Apostolus: Si radix sancta, et rami, id est posteri. Dicitur opus, unde per prophetam Veritas ait, antiquorum hostium malitiam signans: Posuit vineam desertam vel in desertum, ficum decorticavit, exspoliavit eam; alibi: Fracti sunt rami ejus; insidiantibus quippe malignis spiritibus Dei vinea in desertum ponitur, cum plena virtutibus anima humanae laudis cupiditate dissipatur. Ficum Dei gens ista decorticat, quia seductam mentem in favoris appetitum rapiens, quo hanc ad ostentationem pertrahat, tegmen ei humilitatis tollit. Eamque exspoliat, quoniam, subducto cortice, rami fici hujus arefiunt, ubi solerter intuendum est facta arrogantium humanis oculis ostensa; unde: Placere cupiunt, inde siccantur.
 
 
-[0921D] {#pl.210.0921d}
+[921D] {#pl.210.921d}
 Rana, proprie. Dicitur philosophus ranae comparabilis propter inundantiam sermonis, unde David: Et dedit terram eorum, quia philosophi et haeretici circa terrena versantur. Dicitur timor mundanus vel amor terrenus, unde dicitur quod rana in os canis projecta reddit canem mutum; quia frequenter praelatus a correctione vel ab Ecclesiae sententia ex elatione cessat 25 , tactus timore mundano vel amore terreno.
 
 
-[0922A] {#pl.210.0922a}
+[922A] {#pl.210.922a}
 Rapere, proprie, mereri; unde Christus: Quae rapui exsolvebam. Notat seducere, unde David: Ne quando rapiat ut leo animam meam.
 Rapina proprie dicitur usurpatio rei alienae, unde Paulus ait de Christo quod non arbitratus est rapinam esse se aequalem Deo, quia aequalis Patri secundum divinitatem, minor Patre secundum humanitatem.
 Ratio est potentia animae qua anima comprehendit inhaerentiam proprietatis in subjecto, secundum quam considerat quid res, quanta res, qualis res; unde Augustinus: Quinque sunt digressiones animae: sensus, imaginatio, ratio, intellectus, intelligentia. Boetius etiam ait in libro De Trinitate in naturalibus igitur rationabiliter, in mathematicis disciplinabiliter, in divinis intellectualiter versare oportere. Dicitur vis animae qua anima movetur ad contemplationem coelestium, juxta quam acceptionem solet fieri distinctio inter sensualitatem atque rationem. Dicitur ratio, concinnatio; unde Hieronymus dicitquod Christus Judaeos confudit ratione bifurca. Dicitur instructio, unde Apostolus ait quod fidelis tenetur reddere rationem omnipotenti Deo de fide. Dicitur causa, unde Greg.: Fides non habet meritum. cui humana ratio praebet experimentum, id est cognitio quae habetur de rebus per inferiores causas, id est per substantiales rerum naturas non est fides, sed scientia, juxta quam acceptionem solemus dicere: Quae est ratio dicti? Dicitur computatio, unde in Evangelio: Redde rationem villicationis tuae. Dicitur etiam dialectica, unde Boetius: Omnis ratio disserendi argumentum est; ratio rei dubiae fidem faciens. Dicitur firma connexio existentiae ad suum subjectum, unde Hilarius: Veritas est ratio substantiae rei, id est rata connexio substantialis proprietatis ad suum subjectum. Dicitur vindicta, unde in Evangelio: De omni verbo otioso reddes rationem, id est solves poenam rationabilem. Dicitur Filius Dei qui eadem ratione dicitur Verbum, non ratione verbi prolatilis, sed ratione verbi interioris, id est intellectus vel rationis; quia, sicut ratio vel intellectus procedit ab anima et est divisus ab ea, sic Filius procedit a Patre suo et est distinctus ab eo; unde et apud Graecos dicitur logos, id est ratio.
 
 
-[0922D] {#pl.210.0922d}
+[922D] {#pl.210.922d}
 Recedere, proprie. Auxilium differre, unde David: Utquid recessisti longe? Notat correctionem non adhibere, unde in propheta ait Dominus ad Synagogam: Zelus meus recessit a te. Notat gratiam non apponere, unde legitur in Samuele quod Spiritus Domini recessit a Saul rege.
 Recensere. Notat iterare, unde legitur in quadam oratione: Recensita necessitas et iterata nativitatis solemnitate. Notat connumerare, unde in Numeris, quod multa millia virorum Israel recensita sunt.
 
 
-[0923A] {#pl.210.0923a}
+[923A] {#pl.210.923a}
 Rectum, proprie. Dicitur justum, unde Psalmista: Dulcis et rectus Dominus. Dicitur aliquid distincto fine informatum, unde David: Laetamini in Domino, etc., omnes recti corde. Dicitur aliquid erectum, unde Psalmista: Rectos decet collaudatio, id est illos qui non incurvantur in amorem terrenorum, sed eriguntur ad amorem divinum.
 Reddere, idem est quod solvere, unde in Evangelio: Redde quod debes. Notat retribuere, unde legitur quod Deus reddet unicuique secundum opera sua. Notat etiam emittere, secundum quod soliti sumus dicere, ignem reddere malum calorem.
 Redimere proprie liberare, unde David: Redime a calumniis hominum. Notat aequivalens pretium pro re empta ponere; unde legitur Christum redemisse genus humanum proprio sanguine, quia cum homo a diabolo emptus esset per superbiam, aequivalens pretium dedit Christus pro liberatione hominis, imo majus, quia major fuit in Christo humilitas quam in Adam superbia.
 
 
-[0923B] {#pl.210.0923b}
+[923B] {#pl.210.923b}
 Referre. Dicitur stare, unde solet dici: Refert imperatori, id est pertinet ad imperatorem; et secundum hanc significationem hoc verbum est impersonale, et componitur ex res et hoc verbo fert et producitur prima. Aliquando ponitur ex inseparabili propositione re et fero, fers, et secundum hoc ponitur pro hoc verbo reporto, secundum quod dicitur filios Israel omnes quaestiones retulisse ad Samuelem. Notat narrare, secundum quod dicitur: Retulit mihi hoc, id est narravit.
 
 
-[0923C] {#pl.210.0923c}
+[923C] {#pl.210.923c}
 Regnare, proprie dominari, unde Apostolus: Regnavit mors ab Adam, et alibi: Non regnet peccatum in vestro mortali corpore, id est dominetur. Notat regere, unde Deus dicitur regnare in sanctis. Notat gloriari, unde dicitur de justis: Judicabunt nationes, id est regnabunt in aeternum.
 Regnum, proprie. Dicitur etiam evangelica doctrina, unde Dominus: Poenitentiam agite, appropinquabit enim regnum coelorum. Dicitur etiam Ecclesia militans, unde Dominus: Simile est regnum coelorum sagenae. Dicitur etiam Ecclesia triumphans, unde in Evangelio: Adveniat regnum tuum, id est regnum militans ad regnum triumphans. Dicitur etiam aeterna patria, unde David: Regnum tuum, regnum omnium saeculorum. Dicitur etiam conventus malorum, unde in Evangelio: Omne regnum in se divisum.
 
 
-[0923D] {#pl.210.0923d}
+[923D] {#pl.210.923d}
 Regula, proprie, regularis ordo vivendi, unde legitur beatum Benedictum scripsisse Regulam monachorum. Dicitur etiam instrumentum geometricum, id est virga mensoria. Dicitur evangelica doctrina, unde Apostolus eos quibus scribit, dicit cito cecidisse a regula, id est ab evangelica doctrina.
 Regulus proprie, unde Dominus: Erat quidam regulus. Dicitur diabolus, unde Isaias: Delectabitur infans ab ubere super foramine aspidis et in caverna reguli; corda malorum quae diabolus per malitiam inhabitavit. Manum suam Dominus in foramine reguli vel aspidis misit, quando iniquorum corda divina potestate tenuit, id est comprehensum exinde regulum, id est captivum diabolum traxit. Dicitur Antichristus, sicut de quibusdam pravis scriptum est in Isaia: Ova aspidum ruperunt, telas araneae texuerunt; qui comederit de ovis eorum, morietur, et quod confotum est, erumpet in regulum. Ova quippe aspidum hominibus pravis rumpere est malignorum spirituum consilia quae in eorum cordibus latent pravis operibus aperire. Telas quoque araneae texere est pro hujus mundi concupiscentia quaelibet operari; quae de nulla stabilitate solidata sunt, ea procul dubio ventus mortalis vitae rapit, quod autem dicitur: Qui comederit de ovis eorum morietur, quia, qui immundorum spirituum consilia recepit, vitam in se animae occidit. Et quod confotum est erumpet in regulum, quia consilium maligni spiritus quod corde tegitur, ad plenam iniquitatem nutritur et tandem in Antichristo complebitur, qui per regulum significatur, quia sicut regulus rex est serpentum, ita Antichristus erit princeps malignorum.
 
 
-[0924B] {#pl.210.0924b}
+[924B] {#pl.210.924b}
 Relinquere, proprie; gratiam subtrahere, unde in Evangelio: Non vos relinquam orphanos. Notat tribulationibus exponere, unde David: Deus, Deus meus, etc., quare dereliquisti. Notat amorem unius alii postponere, unde in Evangelio: Nisi quis reliquerit patrem, etc., propter me, id est nisi praeposuerit amorem divinum amori terrenorum, non est me dignus. Notat reservare, unde Dominus ad Eliam in lib. Reg.: Reliqui mihi septem millia virorum qui non curvaverunt genua ante Baal, id est reservavi mihi.
 
 
-[0924C] {#pl.210.0924c}
+[924C] {#pl.210.924c}
 Reliquiae, proprie. Dicuntur etiam ea quae quasi vilia relinquuntur et pauca, secundum quam acceptionem ea quae ex cibis relinquuntur in mensa dicuntur reliquiae. Dicuntur corpora sanctorum quae, respectu animarum, quae digniores sunt, et quia in terra relinquuntur ut in ipsam resolvantur, reliquiae nuncupantur. Dicitur cupiditas terrena, unde David: In reliquiis tuis praeparabis vultum eorum, id est in cupiditatibus terreni regni quas non amas, praeparabis ad passionem vultum, id est intentionem, eorum, scilicet Judaeorum, quia propter retinendi regni cupiditatem Christum occiderunt. Dicuntur gentiles quos sibi Christus reliquit ad convertendum, unde sic potest exponi praedicta auctoritas. In reliquiis tuis praeparabis vultum eorum, id est in his quos tibi relinquis de gentibus assumendos praeparabis vultum, id est cognitionem tui, vultum dico eorum, id est Judaeorum, quia illa cognitio eorum deberet esse quibus credita fuerant eloquia legis et prophetarum. Dicuntur bona aeterna, unde in Psalmo: Custodi innocentiam et vide aequitatem, quoniam sunt reliquiae homini pacifico. Dicitur passio et mors Christi, unde sic possunt praedicta verba exponi: vultum, id est malam intentionem, eorum praeparasti in reliquiis tuis, id est praeparasti ad passionem tuam et mortem, ut, cum putarent occidere, salus mundi fieret. Paravit ergo Christus intentionem eorum bona de ea disponendo. Dicuntur peccata, unde Psalmista: Dimiserunt reliquias suas parvulis suis, id est posterioribus suis reliquerunt peccata clamantes: Sanguis ejus super nos. Dicitur maledictio, unde praedicta auctoritas sic exponi potest: Et dimiserunt reliquias suas, scilicet maledictionis, parvulis suis, id est posterioribus suis. Dicuntur finales Judaei qui ad fidem convertentur, unde legitur quod reliquiae Israel salvae fient.
 
 
-[0925A] {#pl.210.0925a}
+[925A] {#pl.210.925a}
 Reminisci proprie factum, unde David: Reminiscere miserationum tuarum, Domine, id est exhibe nobis misericordiam sicut exhibuisti antiquis. Notat judicare, unde in Tob.: Ne reminiscaris, Domine, iniquitates nostras.
 
 
-[0925B] {#pl.210.0925b}
+[925B] {#pl.210.925b}
 Remittere, proprie, condonare, unde Dominus: Remittuntur tibi peccata tua. Notat etiam extenuare vel diminuere, unde calor dicitur remitti; et David: Remitte mihi ut refrigerer.
 Renes, proprie. Dicitur delectatio, unde David: Scrutans renes et corda, quia intendit Deus quid homo cogitet et quid eum delectet. Dicuntur Judaei de quibus descendit Christus secundum carnem, unde Psalmista: Usque ad noctem increpuerunt me renes mei, a quibus descendi secundum carnem, persecuti sunt me usque ad mortem. Dicitur humana Christi natura, unde potest exponi praedicta auctoritas: Increpuerunt, etc., id est secundum humanam naturam, perductus sum usque ad mortem.
 
 
-[0925C] {#pl.210.0925c}
+[925C] {#pl.210.925c}
 Replere, proprie in omnibus essentialiter esse, unde: Spiritus Domini replevit orbem terrarum, id est Spiritus sanctus est essentialiter in omnibus vel Spiritus Domini, qui est Dominus, ut transitive legatur. Notat plenitudinem gratiae conferre, unde potest sic exponi: Spiritus Domini replevit orbem terrarum, id est Spiritus sanctus contulit Ecclesiae plenitudinem gratiarum, quae Ecclesia dicitur orbis terrarum, quia de diversis partibus orbis collecta.
 Reptile. Dicitur piscis, unde in Gen.: Producant aquae reptile animae viventis. Pisces vocat Moyses reptilia, quia impetu quodam se rapiunt. Dicitur animal quod circa terram movetur, vel ore se trahens ut vermis vel serpens, vi castrorum ( sic ) se rapiens ut coluber, vel pedibus repens ut lacerta vel botrata, unde: Producat terra animam viventem in genere suo jumenta et reptilia. Dicitur homo curis terrenorum intendens quasi circa terrena repens, unde David: Hoc mare magnum, etc., illic reptilia.
 
 
-[0925D] {#pl.210.0925d}
+[925D] {#pl.210.925d}
 Res aliquando ita large sumitur quod tres personae in Trinitate dicuntur res, unde Augustinus: Rerum aliae sunt fruentium, aliae quibus utendum. Restringitur aliquando Ecclesia in corpore, unde Donatus ait quod nomina sunt significativa aut rerum aut corporum. Aliquando sola incorporea dicuntur res, quia de his potest haberi vera notitia, unde quia ea corpora rerum dicuntur res, unde et ratio quae comprehendit corporalia, ratio dicitur, unde rebus ex materia formaque constantibus solus humanus animus exstitit, qui prout voluit nomina rebus impressit. Dicitur veritas quia solet dici: Non est in re, vel ut, ita habet se res. Dicitur carnale commercium, juxta quod dicitur: Iste habuit rem cum illa. Dicitur utilitas, unde Apostolus prohibet his quibus scribit ne in eis sit scurilitas quae ad rem non pertinet, id est inutilis est. Dicitur propositum, unde solet dici: Nihil ad rem. Dicitur possessio juxta quod dicitur: Iste abstulit mihi res meas. Dicitur persona, unde Gregorius: Res quae culpa caret in damnum vocari non convenit, etc.
 
 
-[0926A] {#pl.210.0926a}
+[926A] {#pl.210.926a}
 Respicere, proprie, misericordiam exhibere, unde David: Respice in me et miserere mei. Notat approbare, unde legitur in Gen. quod Dominus respexit ad Abel et ad munera ejus, id est Abel approbavit. Notat intendere, unde Dominus: Nemo mittens manum ad aratrum et respiciens retro, id est terrenis intendens, aptus est regno Dei. Notat convertere, unde David: Respice inimicos meos, id est converte. Notat pertinere, secundum quod solet dici: Hoc rescipit illud, id est pertinet ad illud.
 
 
-[0926B] {#pl.210.0926b}
+[926B] {#pl.210.926b}
 Responsum, proprie, aequipollens alicui vel aequivalens aliud, unde Apostolus dicit se habuisse responsum mortis, id est sustinuisse passionem aequipollentem morti. Dicitur inspiratio divina, unde legitur de Simeone quod accepit responsum a Domino non viro. Dicitur instructio, unde legitur de magis in Evangelio quod responso accepto in somnis. Dicitur consilium prudentis editum ad consolationem alicujus, unde in legibus legitur de responsis prudentum.
 
 
-[0926C] {#pl.210.0926c}
+[926C] {#pl.210.926c}
 Rete, proprie. Dicitur etiam praedicatio, unde dicitur retia Petri modo laxantur in capturam, modo complicantur, quia non omne tempus habile doctrinae; quia, sicut pisces retinentur reti, ita homines praedicatione, unde Dominus: Laxate retia vestra in capturam. Dicitur diaboli deceptio, unde David: Cadent in retiaculum ejus peccatores. Dicitur haeretici persuasio, unde Salomon: Frustra jacitur rete ante oculos pennatorum, quia sancti, qui sunt pennati virtutibus, non decipiuntur haereticorum persuasionibus.
 
 
-[0926D] {#pl.210.0926d}
+[926D] {#pl.210.926d}
 Retro notat posteritatem temporis vel loci, quod patet. Notat subjectionem, unde Christus ait ad Petrum: Vade retro, Satanas, ac si diceret: Noli mihi adversari, sed subjiciaris mihi. Notat dejectionem, unde Dominus: Nemo mittens manum in aratrum et respiciens retro, id est ad terrena quae vilia sunt et dejecta. Notat praeteritionem, unde legitur quod Ezechiel viderit animalia, plena oculis ante et retro: animalia ista sunt evangelistae qui habent oculos ante et retro, id est intellectum praeteritorum et futurorum. Notat semiplenam cognitionem, unde Joannes dicit se audisse vocem retro, ad significandum quia plena scientia de divinis non potest haberi in praesenti.
 Reverti, proprie. Ad Deum per gratiam accedere. Unde in Cant.: Revertere, revertere, Sunamitis. Notat recordari, unde in Act. apostolorum: Petrus autem ad se reversus, ait, id est recordatus eorum quae viderat. Notat beneficium conferre, unde in Gen. angelus ad Abraham: Juxta condictum revertar ad te hoc eodem tempore, vita comite, id est eodem die, revoluto anno, faciam ut habeas filium: Et hoc est quod dicitur: Et habebit Sara filium.
 
 
-[0927A] {#pl.210.0927a}
+[927A] {#pl.210.927a}
 Rex, proprie. Dicitur sanctus qui se et alios regit, unde David: Et nunc, reges, intelligite. Dicitur angelus, unde Job: Nunc dormiens silerem et somno meo quiescerem coram regibus et consulibus terrae. Dicitur Christus qui nos regit, unde Psalmista: Ego autem constitutus sum rex. Dicitur diabolus, unde in Apoc. de malis dicitur quod habent super se regem angelum abyssi. Dicitur Deus aeternitatis qui est Rex regum et Dominus dominantium.
 
 
-[0927B] {#pl.210.0927b}
+[927B] {#pl.210.927b}
 Rhamnus, proprie. Dicitur peccatum, unde David: Priusquam produceret spinas vestras rhamnus. Rhamnus producit spinas, id est tormenta. Rhamnus frutex est primo mollis, cum est adulta spinas emittit, sic peccatum primo delectat, postea pungit. Dicitur gehenna, et secundum hoc alia reperitur littera in Psalmo: hoc scilicet: Priusquam producerent spinae rhamnum, id est peccata gehennam.
 Rhinoceros idem est quod unicornis et dicitur rhinoceros a rinos quod est naris, et ceros, quod est cornu, quia unicum cornu habet in nare. Dicitur potens in hoc saeculo, unde voce Dominica ad Job dicitur: Nunquid vellet rhinoceros servire tibi? quasi dicat: Nunquid hi qui fatua elatione superbiunt, sine meis adjutoriis tuae praedicationi subduntur. Dicitur diabolus, unde in Job: Nunquid alligabis rhinocerotem ad arandum loco tuo? Solus enim Christus diabolum alligavit et potestatem ejus infirmavit.
 
 
-[0927C] {#pl.210.0927c}
+[927C] {#pl.210.927c}
 Rivus, proprie. Dicitur principatus, unde Isaias ait quod Dominus percutiet flumen Aegypti in septem rivos, id est principatum Aegypti dividit in septem principatus, quod factum est tempore Augusti Caesaris qui sibi subjugata Aegypto, ut regni Aegypti minueret potestatem, in Aegypto constituit principatus septem. Dicitur mortale peccatum, unde dicitur Dominus percussisse flumen Aegypti in septem rivulos, quia cum Christus venit in carne, concupiscentiam destruxit in septem capitalibus vitiis. Dicitur motus concupiscentiae, unde legitur in Pentateuco quod oculi primorum parentum aperti sunt per peccatum, id est rivuli concupiscentiarum. Dicuntur sententiae sacrae Scripturae, unde legitur in Cant.: Vidi speciosam sicut columbam descendentem desuper rivos aquarum. Dicitur praedicator, unde David: Rivos ejus inebrians, quia primitivi doctores donis sancti Spiritus primo inebriati sunt. Cum autem inebriantur, generationes Ecclesiae multiplicantur, quia, cum uberiorem gratiam Spiritus praedicatores accipiunt, fidelium numerus augetur. Et tunc sancta Ecclesia in suis stillicidiis laetatur. Per stillicidium quod de tecto cadit in terram significatur gratia Spiritus sancti quae de coelo venit in fidelium cordibus. Dicuntur libri evangelistarum, unde sub typo Ecclesiae Job loquitur, dicens: Et petra fundebat mihi olei rivos. Petra est Christus, qui sicut petra olei rivos fudit, quia de eo diversi libri sacrae Scripturae exierunt: liber Matthaei, Lucae, Marci et Joannis. Dicuntur explanationes expositorum sanctae Scripturae, unde Isaias: Locus fluviorum rivi latissimi et potentes. Dicitur fluentum praedicationis, unde Job de Domino ait: In petris rivos excidit. Per petras dura corda fidelium accipimus, per rivos fluvios praedicationum intelligimus In petris ergo Dominus rivos excidit, quia in duris gentilium cordibus fluvios praedicationis aperuit.
 
 
-[0928B] {#pl.210.0928b}
+[928B] {#pl.210.928b}
 Rubrum, proprie. Dicitur cruentatum, unde in Isaia introducuntur angeli loquentes ad Christum, admirantes ejus adventum, in hunc modum: Quare rubrum est vestimentum tuum, id est vestimentum humanitatis cruentatum sanguine passionis. Dicitur malitia deformatum, unde Isaias: Si fuerint peccata vestra rubra sicut vermiculus, velut lana alba erunt.
 Rufus, proprie. Dicitur rubicundus, unde legitur in Reg. quod David erat rufus, id est rubicundus. Dicitur sanguine peccati rubricatus, unde legitur de dracone magno et rufo, id est de diabolo, qui in Isaia dicitur vestimentum contextum sanguine; et alibi legitur de equo rufo per quem intelligitur conventus malorum.
 
 
-[0928C] {#pl.210.0928c}
+[928C] {#pl.210.928c}
 Ruina, proprie. Dicitur lapsus angelorum, unde David: Judicabit in nationibus, implebit ruinas; Christus enim genus humanum sublevando in coelum, implevit ruinas angelorum. Dicitur causa ruinae, unde in Evangelio dicitur: Hoc erit in ruinam et resurrectionem multorum in Israel. Dicitur destructio, unde David: Non est ruina maceriae. Maceria dicitur doctrina Pharisaerum, quae destrui non potuit nisi per Christum Dei omnipotentis Filium.
 Rupes, proprie. Dicitur etiam Christus, unde David: Qui convertit petram in stagna aquarum et rupem in fontes aquarum. Christus ante resurrectionem et passionem fuit quasi petra et rupes, quia non fuit intellectus in Scripturis donec ipsis apertis velut fons influeret atque inundaret in omnes credentes, dicens: Qui sitit veniat ad me et bibat. Dicitur potestas mundana, unde in Thren.: Onagri steterunt in rupibus, quia in potestatibus hujus mundi confisi sunt. Dicitur gentilis populus qui prius consolidatus fuit in malitia, consequenter ad fidem conversus emisit doctrinae fluenta, et hoc est: Qui convertit petram in stagnum aquarum, id est dura corda Judaeorum ad aquam, id est baptismum; et rupem, id est gentiles, in fontes aquarum, ut et ipsi emanent irriguos fontes praedicationis.
 
 ### S
 
 
-[0928D] {#pl.210.0928d}
+[928D] {#pl.210.928d}
 S
 
 
-[0929] {#pl.210.0929}
+[929] {#pl.210.929}
 Sabbatum dicitur septima dies septimanae, unde in Evangelio: Erat dies magnus ille Sabbati. Dicitur Sabbatum septimana a dignitate Sabbati, unde in Evangelio: Jejuno bis in Sabbato. Dicitur solemnitas, unde in Thren.: Viderunt eam hostes et deriserunt Sabbata ejus. Dicitur requies, unde dicitur: Si quis evaserat gladium, ductus in Babylonem servivit regi et filiis ejus, donec intraret rex Persarum, ut compleretur sermo Jeremiae et cribrarent in terra Sabbata sua. Dicitur totum tempus praesentis vitae, unde in Evangelio: Memento observare diem Sabbati, id est septenarium praesentis vitae feriando ab omni opere servili et a peccato. Dicitur puritas mentis et status aeternae beatitudinis, unde in Isaia: Erit Sabbatum ex Sabbato, id est Sabbatum aeternitatis sequitur post Sabbatum peccatoris.
 
 
-[0929B] {#pl.210.0929b}
+[929B] {#pl.210.929b}
 Saccus, proprie. Dicitur humana Christi natura quae sacco comparatur propter asperitatem poenae quam assumpsit, et sicut saccus continet frumentum, sic humanitatis natura velavit naturam divinitatis; unde David: Concidisti saccum meum, hoc factum est in Christi morte quando anima separata est a corpore; et sequitur: Et circumcidisti me laetitia; hoc factum est in resurrectione. Dicitur mortalitas quae propter sui asperitatem sacco comparatur, unde sic potest exponi praedicta auctoritas: Concidisti saccum meum, id est liberasti me a mortalitate et sic circumcidisti me laetitia. Dicitur cilicium, unde legitur quod Achab rex Israel indutus erat sacco, id est cilicio. Dicitur propheta, quia sicut in sacco continetur frumentum, sic in prophetis medulla intelligentiae spiritualis, unde apostoli dicuntur filii excussorum, id est prophetarum, quos quasi saccos excusserunt quando prophetias eorum aperuerunt.
 
 
-[0929C] {#pl.210.0929c}
+[929C] {#pl.210.929c}
 Sacerdos, proprie. Dicitur Christus, unde David: Tu es sacerdos in aeternum. Dicitur sanctus, unde David: Sacerdotes tui induantur justitia; sacerdos dicitur primas, unde in Exodo legitur quod Jetro fuit sacerdos Madian, id est princeps Madianitarum. Dicitur offerens sacrificium pro populo et pro aliis orans, unde Melchisedech dictus est sacerdos Dei altissimi.
 Sacerdotium proprie dicitur conventus sanctorum se offerens Deo in sacrificium, unde Petrus in canon. Epistola: Vos estis genus electum, regale sacerdotium, id est reges et sacerdotes; reges, quia vos regitis; sacerdotes, quia oleo spirituali inuncti estis et vero Deo sacrificium offertis. Dicitur sanctitas, unde in Eccli.: Et dedit illi sacerdotium magnum.
 
 
-[0929D] {#pl.210.0929d}
+[929D] {#pl.210.929d}
 Sacramentum, dicitur sacrae rei signum, unde Augustinus: Sacramentum est invisibilis gratiae visibilis forma. Dicitur sacramentum signatum vel sacrum secretum, unde Paulus de incarnatione loquens ait quod illud abscunditum fuit a saeculis. Dicitur uramentum per sacra firmatum, unde solet dici: Ille firmat hoc sacramento.
 
 
-[0930A] {#pl.210.0930a}
+[930A] {#pl.210.930a}
 Sacrarium, proprie locus ubi sacerdos lavat manus post communionem. Dicitur etiam locus quem intrant tantum presbyteri, unde dicitur in concilio Laodicensi: Non oportet diacones legitimam habere intrandi sacrarium. Dicitur locus in quo sacra vasa recipiuntur, unde in eodem concilio: Presbyteri non petant nisi per semetipsos aut per illum qui sacrarium tenet. Dicitur Ecclesia, unde Prosper ex dictis Augustini: Qui in sacrario operantur, quae de sacrario sunt edant.
 Sacrificare, proprie offerre, unde David: Sacrificabo tibi hostiam laudis. Notat etiam bene operari, unde David: Sacrificate sacrificium justitiae.
 Sacrificium, proprie. Dicitur spiritus contribulatus. unde David: Sacrificium Deo spiritus contribulatus. Dicitur bona operatio, unde Psalmista: Sacrificate sacrificium justitiae. Dicitur laus divina quae erit in futuro, unde David: Sacrificium laudis honorificat me. Dicuntur injuriae et contumeliae quas Christus pro nobis tulit, unde Psalmista: Memor sit omnis sacrificii tui, id est facias nos memores omnium injuriarum et contumeliarum quas pro nobis tulisti. Dicitur sacramentum eucharistiae, unde sic potest exponi praedicta auctoritas: O Ecclesia, Deus sit memor omnis sacrificii tui ad remunerandum te; sacrificium Ecclesiae praevidebat propheta per spiritum, quae offert non sacrificium pecudum sed corporis et sanguinis Domini.
 
 
-[0930B] {#pl.210.0930b}
+[930B] {#pl.210.930b}
 Sacrum, idem quod sanctum, unde ordo dicitur sacer, id est sanctus. Dicitur consecratum, unde chrisma dicitur sacrum vel altare dicitur sacrum. Dicitur sanctificans, unde verba quae dicuntur in missa sacra dicuntur, id est santificantia. Notat Deo sacrificium oblatum, unde hostiae in Veteri Testamento dicebantur sacrae. Dicitur exsecrabile, unde in Vita sancti Nicolai: Ad quid non mortalia pectora cogit Auri sacra fames!
 
 
-[0930C] {#pl.210.0930c}
+[930C] {#pl.210.930c}
 Sagena idem quod rete. Dicitur Ecclesia Dei, unde Matth.: Simile est regnum coelorum sagenae missae in mare, quia in sagena continentur boni et mali pisces, id est in Ecclesia boni et mali colliguntur. Dicitur sacra Scriptura, juxta quam significationem potest exponi praedicta auctoritas, quia a sanctis Patribus sacra Scriptura hominibus diversarum partium et proposita et exposita est, et per eam diversi in unitate Ecclesiae colliguntur, quorum alii boni, alii mali.
 
 
-[0930D] {#pl.210.0930d}
+[930D] {#pl.210.930d}
 Sagitta, proprie. Dicitur arundo quam mittit puer ad similitudinem sagittae, unde: Sagittae parvulorum factae sunt plagae eorum, id est persecutiones Judaeorum quibus persecuti sunt Christum comparabiles fuerunt sagittis parvulorum, id est efficaces sic, [quod] nec Christo nec membris ejus nocuerunt. Dicuntur verba praedicationis, unde secundum aliam expositionem: Sagittae parvulorum factae sunt plagae eorum, quia verba humilium penetraverunt corda sublimium; recte verba praedicationis sagittis comparantur, quia in eo quod vitiosa fuerunt malorum corda transfigunt. Dicuntur dogmata haereticorum, unde Psalmista: Paraverunt sagittas suas in pharetra, id est haeretici excogitaverunt prava dogmata ut deciperent simplices, unde sequitur: Ut sagittent in obscuro rectos corde, quae eleganter dicuntur sagittae, quia, sicut materialis sagitta vulnerat usque ad mortem corporis, ita illa dogmata etiam vulnerant. Dicitur sacrae Scripturae sententia, unde David: Sagittas suas ardentibus effecit, id est Deus sententias sacrae Scripturae infidelibus charitate ardentibus efficaces fecit. Quae eleganter dicuntur sagittae, quia vulnerant hominem usque ad compunctionem cordis. Dicitur praedicator, unde David: Sagittae potentis acutae; et alibi: Sicut sagittae in manu potentis. Dicitur vindicta, unde legitur: Inebriabo sagittas meas sanguine, id est gravissimam vindictam inferam malis pro peccatis eorum. Dicitur diabolus, quia sicut sagitta aliquis punitur, ita per daemones malos punit Deus; unde et ipse in propheta ait: Virga furoris mei Assur, juxta quem sermonem praedicta solet exponi auctoritas: Inebriabo sagittas meas sanguine, id est daemones gravissima poena puniam, ut per sanguinem poena figuretur, per inebriationem gravitas poenae. Dicitur levis et aperta tentatio, unde in Psalmo: A sagitta volante in die; quia sagitta in die missa apparet et de facili caveri potest, per eam signatur levis et aperta tentatio. Dicuntur etiam doli pravorum, unde secundum aliam expositionem: Paraverunt sagittas suas in pharetra. Iniqui enim cum dolos excogitant et secretis machinationibus bonis occultant, quasi in pharetra sagittas parant, et in hac praesentis vitae caligine, velut in obscuro, rectos corde feriunt, quia malitiosa eorum jacula et sentiri possunt et tamen venientia apprehendi non possunt.
 
 
-[0931C] {#pl.210.0931c}
+[931C] {#pl.210.931c}
 Sal, proprie. Dicitur sapientia, unde in Evangelio: Sit ergo sal sapientiae in vobis, id est sapientia; et: Si sal infatuatum fuerit, in quo salietur, id est, si praelatus erraverit, a quo corrigetur praelatus. Vel sapientia eleganter dicitur sal, quia, sicut sal terram sterilem reddit, condit cibos, arcet vermes, liberat a putredine carnis: sic praelatus sua sapientia debet carnem suam a pravis operibus sterilem facere, cibos spirituales sapientia condire, vermes pravarum cogitationum arcere, carnem a putredine peccati alienare. Dicitur cibus conditus, unde in Esdra legitur quod memores essent salis quod comederent in palatio. Dicitur reprehensio vel detractio, unde venerabilis Seneca [ ed Sene]. dicit: Dentes tui sine sale sint, id est non habeas verba.
 
 
-[0931D] {#pl.210.0931d}
+[931D] {#pl.210.931d}
 Saliunca, proprie; infructuosus, qui est sterilis in bonis; unde Josias 26 : Ac leve nonnunquam rosa vertitur in saliuncam; et in Isaia: Pro saliunca ascendit abies, id est pro vitiosis ascendent virtutibus exaltati.
 
 
-[0932A] {#pl.210.0932a}
+[932A] {#pl.210.932a}
 Saliva, proprie; discretio sive sapientia; unde Job: Ut glutiam salivam meam, id est ut plene utar discretione vel sapientia. Saliva ex capite descendit in os, ab ore vero delabitur, a ventre conglutitur; caput divinitas, venter mens; saliva supernae claritatis plena cognitio, os humana cogitatio; saliva ergo a capite ad os descendit, quia divinitatis cognitio auctoritate Dei sensum nostrum tangit, sed plene mentem non reficit. Salivam itaque glutire non possumus, quia in praesenti claritatis bono satiari non permittimur.
 Salix, proprie. Dicitur gentilis populus, quia salix de facili credit et ad fidem venit 27 . Dicitur justus ratione viriditatis, quia salix tantae viriditatis est, ut arescere, nisi abscissa radicitus et projecta vix possit; unde Propheta: Germinabunt inter herbas sicut salices juxta praeterfluentes aquas. Dicitur malus qui in bono sterilis est, unde David: In salicibus in medio ejus, suspendimus organa nostra; in illis, inquam, malis qui sunt in medio Babylonis, id est in profundo concupiscentiae positis, suspendimus organa nostra, id est discubuimus et subtraximus sacras Scripturas et promissa Dei; ab iis enim tanquam porcis et canibus Scripturas avertimus; non eis alligamus, sed differendo suspendimus et ab ipsis alienamus.
 
 
-[0932C] {#pl.210.0932c}
+[932C] {#pl.210.932c}
 Salus, proprie. Dicitur sanitas corporis, unde David: Et fallax equus ad salutem, id est temporalis potentia non potest homini conferre sanitatem vel conservare. Dicitur puritas mentis, unde David: Domine Deus salutis meae. Dicitur vita aeterna, unde Psalmista: Salus autem justorum a Domino; ipse etiam Deus dicitur salus, quia est causa salutis; unde David: Dominus illuminatio mea et salus mea, quem timebo?
 Salutare proprie Christus per quem salus; unde Jacob: Salutare tuum exspectabo. Et Simeon: Viderunt oculi mei Salutare tuum. Dicitur Deus Trinitas, unde David: Salutare vultus mei Deus meus. Et alibi: Adjutor meus esto, ne derelinquas me, neque despicias me, Deus salutaris meus. Dicitur salus, unde Sapientia: Quis dabit ex Sion salutare Israel? id est quis ex Judaeis conferet salutem populo fideli, nisi Christus? Dicitur vita aeterna, unde David: Defecit in salutare tuum anima mea.
 
 
-[0932D] {#pl.210.0932d}
+[932D] {#pl.210.932d}
 Salvare notat a periculo liberare, unde in Evangelio: Salva nos, Domine, perimus. Notat justificare, unde item in Jerem.: Salvum me fac, et salvus ero. Notat glorificare, unde: Salva nos, Christe salvator, per virtutem.
 Sanare, proprie. Notat peccatum remittere vel justificare, unde Psalmista: Sana animam meam, quia peccavi tibi. Notat etiam glorificare, unde Propheta: Sana me, Domine, et sanabor.
 
 
-[0933A] {#pl.210.0933a}
+[933A] {#pl.210.933a}
 Sanctificare notat sanctum facere, unde in Joanne de Christo legitur quod Pater sanctificavit et misit in mundum. Notat confirmare, unde in Matth.: Sanctificetur nomen tuum, id est confirmetur nomen filiationis in nobis. Notat sanctum ostendere, unde Apostolus: Sanctificans Evangelium, id est sanctum esse ostendens. Notat solemnem et celebrem habere, unde in Exod.: Memento sanctificare diem Sabbati.
 Sanctus. Dicitur sanctificans, unde Deus dicitur sanctus, id est sanctificans. Dicitur sanctificatus, unde: Exsultant sancti in gloria. Dicitur proficuus, unde David: Timor Domini sanctus est. Per hoc excluditur servilis timor, vel mundanus. Dicitur firmus, unde sic potest exponi praedicta auctoritas: Timor Domini sanctus, id est immutabilis; servilis enim timor mundanus mutabilis est, quia facit hominem mutari de temporalibus habitis vel amissis. Timor autem Domini sine omni perturbatione est. Dicitur coeleste, unde Psalmista: Adorabo ad templum sanctum tuum. Dicitur a sancto datum, unde praeceptum dicitur sanctum, quia a sancto datum; unde David: Currus Dei decem millibus multiplex, etc., in sancto. Currus dicuntur sancti, per quos Deus, id est fides ipsius, per universum mundum divulgatur. Et ille currus est multiplex decem millibus, id est ex innumeris populis compactus, qui sancti sunt millia laetantium, quia spe gaudent donec producantur in finem; et cur laetantur, quia Dominus in eis; et hoc in Sina sancto; vel sancto, id est implendo mandatum, quod factum est; quid ei prodest mandatum nisi Dominus ibi sit qui dat velle et operari? Notat sanctam rem sanctificare, unde beata virgo Maria: Quia fecit mihi magna, etc., et sanctum nomen ejus. Dicitur etiam anterior pars templi, quae in Veteri Testamento dicebatur sancta, posterior pars templi Sanctum sanctorum, id est prosecutivum post sancta. Dicitur nostrae sanctitatis occasio vel causa, vel quia sanctum tangens; unde dicitur crux sancta.
 
 
-[0933C] {#pl.210.0933c}
+[933C] {#pl.210.933c}
 Sanguis, proprie. Dicitur cruentae mentis malitia, unde Propheta: Sanguis ejus in medio ejus, super petram limpidissimam effudit illum. Non effudit illum super terram ut possit operiri pulvere. Per terram et pulverem peccatores, per petram limpidissimam justum signans, qui gravibus peccatorum contagiis non exasperatur. Sanguis vero supra limpidissimam petram effunditur quando malitia cruentae mentis in afflictione animae justae grassatur. Dicitur peccatum, quia abundantia sanguinis multoties est causa peccati luxuriae, irae, superbiae. Nomine sanguinis figuratur peccatum, unde Isaias: Sanguis sanguinem tetigit, id est peccatum additum est peccato; et alibi: Beatus qui lavat manus suas in sanguine peccatoris. Dicitur poena inflicta pro effusione sanguinis, unde: Sanguis ejus super nos et super filios nostros, id est poena infligenda pro effusione sanguinis Christi maneat super nos et super posteritatem nostram. Dicitur vindicta quae exerceri solet sanguinis effusione, unde Deut.: Inebriabo sagittas meas sanguine, id est daemones puniam gravissima poena. Dicitur effusio sanguinis, unde David: Quae tilitas in sanguine meo, id est in sanguinis effusione. Dicitur passio sive mors quae per effusionem sanguinis solet fieri, unde Job: Pulli aquilae lambent sanguinem. Dicitur parentela, unde Virgilius dicit: . . . Alto de sanguine Teucri. Dicitur vinum, quia colorem sanguinis habet, vel quia operatur ad multiplicationem sanguinis, unde legitur in Deut. de Judaeis quod biberunt sanguinem amarissimum, id est vinum, uvae. Dicitur Ecclesiae unio ex diversis sanctis, unde Dominus: Nisi manducaveritis carnem Filii hominis, et biberitis ejus sanguinem. Dicitur res acquisita periculo sanguinis, unde legitur quod David ait se non bibiturum sanguinem eorum qui ei sub periculo sanguinis attulerant aquam de cisterna Bethlehem, id est aquam ei allatam sub periculo mortis. Dicitur carnalis scientia quae ex calore sedem habet; in sanguine viget ingenium ex quo scientia; unde Dominus. Beatus es, Simon Barjona, quia caro et sanguis non revelavit tibi, id est carnalis scientia. Dicitur corruptio, quia de facili corrumpitur sanguis; unde Apostolus: Caro et sanguis regnum . . . , id est corruptio carnis et sanguinis. Dicitur carnalis observantia legalium, quia frequenter materialia sacrificia legis fiebant in effusione sanguinis; unde Apostolus ait se conversum ad fidem non acquievisse carni et sanguini, id est carnalibus observantiis.
 
 
-[0934C] {#pl.210.0934c}
+[934C] {#pl.210.934c}
 Sanitas, proprie. Dicitur status justitiae, unde Isaias: A planta pedis usque ad verticem non est sanitas, id est a majori usque ad minorem nullus invenitur sanctus. Notat potentiam resistendi peccato, unde David: Non est sanitas in carne mea.
 Sapere, proprie. Notat intelligere vel comprehendere, unde Paulus: Cum essem parvulus, sapiebam ut parvulus. Notat investigare, unde idem: Non plus sapere quam oportet sapere.
 Sapientia aliquando large sumitur, ut quaelibet scientia sapientia vocetur; unde dicitur in lib. Sapientiae vel in Jesu filio Sirach, vel in Ecclesiastico: Omnis sapientia a Domino Deo est. Aliquando restringitur circa scientiam quadruvii, quae mathematica vel disciplinalis dicitur, unde Boetius in suo prologo super arithmeticam ait: Sapientia est speculatio earum rerum quae sui mutabilem sortiuntur substantiam. Aliquando sapientia dicitur versutia vel calliditas quam habet quis circa terrena, unde Apostolus: Sapientia hujus mundi stultitia est apud Deum. Notat scientiam de divinis, unde Paulus: Sapientiam loquimur inter perfectos. Notat divinam naturam, unde Paulus: O altitudo divitiarum sapientiae! Dicitur etiam Filius Dei, unde Salomon: Sapientia aedificavit sibi domum. Dicitur donum Spiritus sancti, unde Isaias: Et requiescet super eum Spiritus sapientiae, id est donum sapientiae collatum a Spiritu. Dicitur angelica natura, unde in lib. Sapientiae: Prior omnium creata est sapientia.
 
 
-[0935A] {#pl.210.0935a}
+[935A] {#pl.210.935a}
 Sapphirus proprie lapis. Dicitur sanctus qui coelestibus inhiat, quia sapphirus coeli retinet colorem; unde in Apoc. coelestis Jerusalem dicitur aedificata ex sapphiris. Notat contemplationem coelestium, unde in Cant.: Venter ejus eburneus, distinctus sapphiris. Notat angelicam naturam, unde Job de pretio sapientiae ait: Non confertur lapidi sardonico pretiosissimo vel sapphiro; per sardonicum, qui terrae rubeae similitudinem habet, homines signantur; per sapphirum, qui similitudinem aeris habet, angeli; sapientiae Dei, id est Christo, nec in terra primi homines nec in coelo angeli comparantur.
 Sardius, lapis speciem terrae rubeae habens. Dicitur martyr rubeatus sanguine passionis, de quo etiam legitur in Apoc.
 
 
-[0935B] {#pl.210.0935b}
+[935B] {#pl.210.935b}
 Sardonix, proprie lapis subtus, niger, medio rubicundus, supra candidus. Dicitur etiam sanctus niger contentu, rubeus passione, candidus mente, de quo similiter in Apoc.
 Sarmentum, proprie. Dicitur infidelis ab unitate Ecclesiae excisus, soli aeterno igni reservatus, de quo sarmento frequenter loquuntur prophetae et maxime Ezechiel.
 Satiare, proprie. Notat spiritualiter reficere, unde David: Satiabor cum apparuerit gloria tua.
 Satum idem quod natum, unde apud auctores hoc nomen satus sumitur pro natus. Dicitur seminatum, unde et seges solet dici sata a sero, seris, sevi, unde legitur quod apostoli ibant per sata et confricabant spicas. Dicitur mensura quae recipit satum, unde legitur quod mulier commiscuit fermentum tribus satis farinae, id est tribus mensuris.
 
 
-[0935C] {#pl.210.0935c}
+[935C] {#pl.210.935c}
 Saturare, proprie, notat replere, unde Psalmista: Saturati sunt filii, id est repleti operibus pravis.
 Saxum, proprie. Dicitur Christus post resurrectionem suam immortalis factus, unde in Deut. legitur: Suxerunt mel de petra oleumque de saxo durissimo; hoc supra expositum est.
 Scabellum, proprie. Dicitur corpus Christi, unde in Psalmo: Adorate scabellum pedum ejus, id est corpus Christi quod est scabellum divinitatis; per pedes enim indefecta deitatis stabilitas accipitur. Dicitur terrena dignitas, unde Isaias: Coelum mihi sedes est, terra autem scabellum pedum meorum, coelestia quia digniora sunt, sedes Dei dicuntur; terrena vero, quia indigniora, scabellum pedum ejus. Dicitur homo subjectus homini Christo, unde in Psalmo: Donec ponam inimicos tuos scabellum pedum tuorum, id est subjectos tibi homini.
 
 
-[0935D] {#pl.210.0935d}
+[935D] {#pl.210.935d}
 Scala, proprie. Dicitur similitudo scalae, unde in Genesi: Vidit Jacob scalam, id est similitudinem scalae. Dicitur crux Christi, unde in prosa: Haec est scala peccatorum.
 Scama, proprie, vel squama. Dicitur annulus loricae, quia annuli loricae contexuntur ad similitudinem scamarum, in qua significatione saepe reperitur apud auctores. Dicitur peccator quo se munit diabolus, unde in Job dicitur: Corpus ejus compactum squamis se prementibus, quia una uni conjungitur. Dicitur tegumentum, unde Jer. [Iere, ed. ] dicit se non curare Atlanticum squama in tegumentum, quod dicitur fabula quae dicit Atlantem propriis humeris sustinuisse sidera, per quod significatur ipsum fuisse astronomum et astronomiam viguisse per ipsum.
 
 
-[0936A] {#pl.210.0936a}
+[936A] {#pl.210.936a}
 Scandalum dicitur a scandalan Graece, quod Latine interpretatur lapis, quia latens in via, viatori praebet offendiculum. Scandalum dicitur error alicujus occasionem sumens ex facto vel verbo alterius, unde Dominus: Necesse est ut veniant scandala, id est ut aliqui scandalizentur. Dicitur contristatio alicujus, unde Paulus: Hoc magnum judicate ne ponamus offendiculum fratri vel scandalum, id est ne fratrem contristemus, unde consequenter Apostolus ait: Si per escam frater tuus tristatur, jam non secundum charitatem ambulas scandalizans. Scandalizans dicitur ille qui alium offendit, unde legitur quod Christus tollet omnia scandala de regno suo, id est omnes scandalizantes. Dicitur etiam occasio scandali, unde David: Juxta iter scandalum posuerunt mihi.
 
 
-[0936B] {#pl.210.0936b}
+[936B] {#pl.210.936b}
 Scapula, proprie. Dicitur operatio mirabilium, unde David: Scapulis suis obumbrabit tibi. Speranti fideli gratia Dei promittitur. Scapulae enim sunt mirabilium operationes quibus ut humeris virtus Dei ostenditur. Pennae sunt monita prophetarum quae in coelos vehent. Et est sensus: Scapulis suis obumbrabit tibi, id est operationibus mirabilium te instruet: et sub pennis ejus, id est in monitis prophetarum quae est protectio, sperabis
 
 
-[0936C] {#pl.210.0936c}
+[936C] {#pl.210.936c}
 Schema, materia, unde in legenda beati Michaelis legitur quod oratorium ejus factum erat de vili schemate. Dicitur figura secundum quod a grammaticis distinguitur inter schema lexeos et schema dianeos.
 Scientia proprie. Dicitur doctrina de motibus, unde David: Dies diei eructat verbum et nox nocti indicat scientiam. Dicitur cogitatio terrenorum, unde Paulus: O altitudo divitiarum sapientiae et scientiae Dei, Dicitur donum Spiritus sancti, unde Isaias: Et requiescet spiritus scientiae super eum.
 Scintilla proprie. Dicitur musca quae lucet ad noctem, unde et noctiluca dicitur; unde Salomon: Fulgebunt justi, etc., et tanquam scintillae, etc.; insinuantur quatuor proprietates glorificati corporis: splendor et incorruptio, cum dicitur sicut sol; agilitas et subtilitas, cum dicitur: Et tanquam scintillae in arundineto discurrent. Sunt tamen qui hoc legunt de materiali scintilla. Dicitur etiam unicus filius matris, unde legitur in lib. Reg. quod vidua loquens ad David sub quodam paradigmate, id est similitudine, volens ad Salomonem David reconciliare, ait: Quaerunt exstinguere scintillam quae est relicta mihi. Dicitur etiam opus transitorium, etiam inutile, unde propheta: Opus nostrum quasi scintilla.
 
 
-[0936D] {#pl.210.0936d}
+[936D] {#pl.210.936d}
 Scire proprie. Notat respectum habere, unde Apostolus: Cui credidi et certus sum. Notat facere scire, unde Apostolus ait: Die autem illo nemo scit neque angelus Dei neque Filius hominis, qui ideo dicitur nescire, quia non facit nos scire. Notat experiri, unde Paulus: Scio quod neque mors, etc.
 
 
-[0937A] {#pl.210.0937a}
+[937A] {#pl.210.937a}
 Scirpus, proprie. Hypocrita; unde in Job: Nunquid virere potest scirpus sine humore? Scirpi ergo nomine hypocrita significatur, qui speciem viriditatis habet, sed ad humanos usus fructus utilitatem non habet.
 Scopa, dicitur instrumentum quo purgatur area, quod fit de myricis. Dicitur caerimonialium observantia, unde Dominus: Cum immundus spiritus exierit ab homine, vadit per loca arida, et non inveniens requiem, ait: Revertar in domum meam, unde exivi, etc., et invenit eam scopis mundatam et ornatam. Domus diaboli fuit Synagoga, ante legis traditionem idololatriae dedita, a qua ejectus fuit per cultum unius Dei; et tunc ivit per loca arida, quia tunc in gentibus ab humore coelestis gratiae aridis locum invenit. Sed consequenter gentilitate conversa, et Judaea per mortem Christi a fide aversa, diabolus rediit ad Synagogam, et assumptis secum septem spiritibus nequioribus se, quia Judaea obstinata gravius septem mortalibus peccatis est obnixa quam fuit ante legis traditionem; et tunc invenit eam scopis mundatam, id est caerimonialia observantem, quae purgant exteriora non interiora, id est corpus non animam, sicut scopa purgat exterius non interius. Dicitur poenitentia quae purgat animam, unde David: Et scopebam spiritum meum, id est animam mundabam per poenitentiam.
 
 
-[0937C] {#pl.210.0937c}
+[937C] {#pl.210.937c}
 Scoria dicitur faex metalli. Dicitur peccatum, unde: Decoquam ad purum scoriam tuam.
 Scorpio proprie. Dicitur genus flagelli, unde in lib. Reg. dicitur quod Roboam ait filiis Israel: Pater meus cecidit vos virgis, ego caedam vos scorpionibus. Dicitur genus bellici instrumenti, de quo agitur in lib. Mach. ubi fit mentio de balistis et scorpionibus. Dicitur nomen signi, juxta quod dicitur in zodiaco: Sol est in scorpione. Dicitur haereticus, unde in Apoc.: Data est ei potestas sicut habent scorpiones terrae. Dicitur desperatio, unde in Luca: Aut si petierit ovum, nunquid porriget ei scorpionem? Ovum, quod est spes animalis, sed non animal, spem designat; contra ovum, id est spem, scorpionem ponit, id est desperationem, quae retro pungit sicut scorpio. Cum enim spes in anteriora se extendit, desperatio retro afficit.
 
 
-[0937D] {#pl.210.0937d}
+[937D] {#pl.210.937d}
 Scriba idem quod consiliarius, unde in Evangelio: Missi a summis sacerdotibus et scribis, et senioribus, etc. Dicitur aliquis qui dat doctrinam de moribus, unde Apostolus: Ubi sapiens, ubi scriba? Dicitur etiam Judaeus, secundum quam significationem potest exponi praedicta auctoritas: Ubi sapiens, id est gentilis; ubi scriba, id est Judaeus.
 Scribere proprie. Notat memoriae commendare, unde Joannes: Scribe: Beati mortui qui, etc. Notat praeordinare, unde in Exodo ait Moyses ad Dominum: Aut dimitte eis hanc noxam, aut dele me de libro in quo me scripsisti. Notat inferre, unde Job: Scribis enim contra me amaritudines, etc.
 
 
-[0938A] {#pl.210.0938a}
+[938A] {#pl.210.938a}
 Scrupulus dicitur pondus. Dicitur aliquid quod supereminet plano. Dicitur instrumentum quo ebur planatum fit lucidum, unde in Glos., super illud Psalmistae: A domibus eburneis, dicitur quod ebur prius est obscurum, et ferris, id est scrupulis, fit lucidum; alii dicunt scrupulis. Dicitur obscuritas, unde solet dici: Quomodo ista sine scrupulo est, unde etiam dicitur quod invenire obscuritatem in manifesto, hoc est invenire nodum in scirpo, scrupulum in plano, angulum in circulo.
 Scrutari proprie. Notat comprehendere, unde in lib. Philonis: Spiritus omnia scrutatur, id est comprehendit. Notat dolose agere, unde David: Defecerunt scrutantes scrutinio.
 
 
-[0938B] {#pl.210.0938b}
+[938B] {#pl.210.938b}
 Scrutinium proprie probatio, unde scrutinium dicitur quando aliquis utrum dignus sit susceptione ordinum scientia vel vita probatur. Dicitur fraus, unde de Judaeis legitur, qui fraudulenter in mortem Christi machinati sunt, in Psalmista: Defecerunt scrutantes scrutinium.
 Scutum, proprie. Dicitur gratuita Dei voluntas vel protectio divina, unde David: Domine, scuto bonae voluntatis tuae coronasti nos; loquitur secundum terrae Palaestinae modum, ubi olim utebantur rotundis scutis quibus aliquando muniebant pectus, aliquando caput. Est ergo sensus: Domine ut scuto, etc., id est gratuita voluntate in praesenti nos munis contra vitia, in futuro coronabis in gloria. Dicitur defensio peccati sive repugnatio humana, unde dicit propheta: Confregit arcum, gladium et scutum; in arcu invidia longe ferientium, in scuto obstinata duritia defensionum, in gladio victima percussa, in bello mentis motio contra Dominum designatur; haec enim tota in sancta Ecclesia confringitur, dum mentes Deo resistentium supposito jugo humilitatis edomantur. Dicitur fides, unde Paulus: Sumentes scutum fidei. Dicitur corpus malorum, unde de Behemoth dicitur, id est de diabolo: Corpus illius quasi scuta fusilia, quia per malos quasi per scutum defendit se diabolus contra bonos. Dicitur anima Christi, unde Psalmista: Apprehende arma et scutum, id est animam Christi sic rege et defende, et per eam adversarios debelles. Dicitur constantia, ut sic potest exponi praedicta auctoritas, et legatur in persona Christi dicentis ad Patrem: O Pater apprehende arma, id est fac habere doctrinam et miracula, et scutum, id est constantiam.
 
 
-[0938D] {#pl.210.0938d}
+[938D] {#pl.210.938d}
 Scyphus, proprie, dicitur junctura duorum qui conjungebantur in candelabro, unde legitur in Exod.: In candelabro erant scyphi, lilia et sphaerulae.
 Secundum aliquando notat efficientem causam, unde dicitur: Initium sancti Evangelii secundum Joannem. Notat causam formalem, unde David: Reddet unicuique secundum opera. Notat quasi formalem causam, unde David: Miserere mei, Deus, secundum magnam misericordiam tuam. Notat materialem causam, unde legitur quod Christus secundum humanam naturam est passus. Aliquando attestationem, unde: Et resurrexit tertia die secundum Scripturas. Notat tempus, unde: Hodie si vocem ejus audieritis, etc., secundum diem tentationis. Notat similitudinem, unde David: Tu es Sacerdos in aeternum secundum ordinem Melchisedech. Ponitur pro ut, unde Dominus: Nolite judicare secundum faciem, id est ut exteriora demonstrant.
 
 
-[0939A] {#pl.210.0939a}
+[939A] {#pl.210.939a}
 Securis, proprie. Dicitur judiciaria potestas vel exsecutio judicii, secundum quam significationem potest exponi haec auctoritas: Jam securis ad radicem arboris posita est. Dicitur Christus, unde secundum aliam expositionem: Jam securis ad radicem arboris posita est, id est Christus ad intentiones hominum eradicandas. Arbor hujus mundi est genus humanum, securis Christus, qui velut ex manubrio et ferro tenetur ex humanitate, sed incidit ex divinitate. Securis ad radicem arboris posita est; quia etsi per patientiam exspectat, videt tamen quod factura sit, quia unusquisque perversus paratam citius gehennae concremationem invenit, qui hic fructum bonae operationis facere contemnit. Dicitur donum intellectus, unde in lib. Reg., cum filii prophetarum in Jordane lignum caederent, uni eorum securis ex manubrio in profundo lapsu disparuit. Ferrum in manubrio est donum intellectus in corde, lignum vero per hoc caedere est prave agentes increpare, quod nonnunquam, dum fluxa egitur, lapsus vanae gloriae vitatur in accepta scientia; ferrum, inquam, perditur, quia ex dissoluto opere intelligentia infatuatur. Dicitur potestas quae sub alia constituta est potestate, unde Isaias: Nunquid gloriabitur securis adversus eum qui tenet eam?
 
 
-[0939C] {#pl.210.0939c}
+[939C] {#pl.210.939c}
 Sedere proprie. Notat judicare, unde in Evangelio: In regeneratione cum sederit Filius hominis. Notat frui potioribus bonis, unde Christus secundum humanam naturam dicitur sedere ad dexteram Patris omnipotentis. Notat aequalem esse, unde David: Dixit Dominus Domino meo: Sede a dextris meis, id est Deus Pater genuit Filium sibi aequalem. Notat humiliari vel dejici, unde in Thren.: Quomodo sedet sola civitas? et alibi: Sede in pulvere, filia Sion. Notat etiam consentire, unde David: Odivi ecclesiam malignantium et cum injustis non sedebo.
 Sedes proprie. Dicitur Ecclesia Dei, unde Joannes: Et ecce sedes posita erat in coelo, quia Ecclesia est sedes Dei. Per gratiam licet adhuc versetur hic in carne, tamen coelum inhabitat mente; unde Apostolus: Nostra conversatio est in coelis. Dicitur judiciaria potestas, unde David: Sedes tua, Deus, in saeculum saeculi; et alibi. Parata sedes tua extunc. Dicitur divina majestas, unde in lib. Sapientiae: Dum medium silentium, etc., a regalibus sedibus venit, id est a divina majestate dicuntur coelestia, unde Isaias: Coelum mihi sedes est.
 
 
-[0939D] {#pl.210.0939d}
+[939D] {#pl.210.939d}
 Semel proprie, immutabiliter; unde David: Semel juravi in sancto meo; homo frequenter jurat, Deus autem semel, quia non variatur. Notat aeternaliter, unde David: Semel locutus est Dominus, id est aeternaliter, id est disposuit omnia, inter quae omnia haec audivi, quia potestas Dei est.
 
 
-[0940A] {#pl.210.0940a}
+[940A] {#pl.210.940a}
 Semen, proprie. Dicitur posteritas alicujus, unde in Joanne: Semen Abrahae sumus et nemini servivimus. Dicitur Christus, unde in Gen.: In semine tuo benedicentur omnes gentes. Dicitur opus bonum per quod sequitur fructus aeternae beatitudinis, unde David: Euntes ibant et flebant mittentes semina sua. Dicitur imitator alicujus, unde Psalmista: Christo suo David, et semini ejus usque in saeculum. Dicitur etiam verbum Dei, unde in Evangelio: Semen est verbum Dei, et nota quod semen est proprie animalium, sementis arborum et frugum, seminium uniuscujusque rei initium.
 Seminare, proprie. Notat bene operari, unde David: Qui seminant in lacrymis. Notat praedicare, unde Dominus: Ecce exiit qui seminat. Notat largiri eleemosynam, unde Paulus: Qui seminat in benedictionibus, de benedictionibus et metet.
 
 
-[0940B] {#pl.210.0940b}
+[940B] {#pl.210.940b}
 Semis, semissis, idem est quod dimidium, unde in Exodo legitur quod arca habebat in longitudine duos cubitos et semissem. Dicitur genus mensurae, unde legitur in rhetorica inventionum quod quidam ferebat legem angariam ex semissibus et trientibus. Semis etiam indeclinabile idem est quod dimidium et est omnis generis, unde legitur quod vocalis habet unum tempus et semis, unde quidam versificator erravit in nominis declinatione, qui ait: Vos tribus et semi Solidis prodigus emi.
 Semita proprie. Dicitur consilium vel altius praeceptum, unde Isaias: Parate viam Domino, rectas facite semitas ejus. Dicitur incarnatio, unde Job de diabolo dicitur: Semitam ignoravit avis, id est Christi. Dicitur opus, unde Job: Considerate semitas Themam. Dicitur subtilis sancti doctoris praedicatio, unde Dominus ad Job. Nunquid nosti semitas nubium? Nubes praedicatores, semitae subtilissimae sanctae praedicationis viae. Dicitur cogitatio, unde Job ad Dominum ait: Posuisti in nervo pedem meum et semitas meas considerasti.
 
 
-[0940C] {#pl.210.0940c}
+[940C] {#pl.210.940c}
 Senectus vel senecta, proprie. Dicitur finale tempus Ecclesiae, unde Psalmista: Adhuc multiplicabuntur in senecta uberi. Ecclesia magis incipit esse uberrima cum ad saeculi finem erit producta. Tunc enim passionibus electorum cito implebitur in ea numerus. Dicitur finis Ecclesiae quando animae aeterna remunerabuntur beatitudine, unde David: Et senectus mea in misericordia uberi, novissima enim dicuntur senectus Ecclesiae quae in laetitia erunt. Dicitur infirmitas, unde David: Ne projicias me in tempore senectutis meae, cum defecerit virtus mea, id est cum patientia pulsata mollescet, Deus, ne derelinquas me, quia tunc plus indigebit juvari. Dicitur tempus ultimum, quando refrigescet charitas multorum; unde David: Deus, docuisti me a juventute mea et usque nunc et usque in senectam et senium. Nota quod hic distinguuntur quatuor aetates Ecclesiae; juventus enim Ecclesiae fuit tempus martyrum quando fortes erant, per nunc significatur progrediens tempus quod modo est cum per ecclesias fides proficit; per senectam, in quo incipiet refrigescere charitas cum tempora mundi decrescent; per senium, finis mundi quando abundavit iniquitas et refrigescet charitas multorum. Est ergo sensus: Deus, docuisti me a juventute mea, id est tempore martyrum, et usque nunc, id est ad progrediens tempus; et usque in senectam, id est quando incipiet charitas refrigescere; et usque in senium, id est usque in finem mundi; Deus ne derelinquas. Dicitur etiam finis vitae humanae, ut sit sensus hujus quod dictum est: Deus docuisti me a juventute mea, id est ab initio fidei quam innovasti; et usque nunc, id est etiam post fidem; et ideo non ingratus pronuntiabo mirabilia tua, et, Domine, sicut tum incoepisti ita perfice; et hoc est et usque in senectam et senium, id est usque in finem vitae; ne derelinquas me, quia nisi usque ad ultimum finem meum gratia mecum sit, nihil ero.
 
 
-[0941B] {#pl.210.0941b}
+[941B] {#pl.210.941b}
 Senex proprie. Dicitur etiam fatuus, unde dicitur: Maledictus eleemosynarius senex. Dicitur sapiens, unde David: Senes cum junioribus, unde et apud Graecos presbyteri seniores dicuntur.
 Sensus proprie dicitur intellectus, unde Luc.: Aperuit illis sensus ut intelligerent Scripturas. Dicitur etiam sapientia, unde in lib. Sapientiae: Cani autem sunt sensus hominis. Dicitur significatio orationis; secundum quod oratio dicitur habere multiplicem sensum, id est multiplicem significationem, dicere solemus: Hic est sensus istorum verborum.
 
 
-[0941C] {#pl.210.0941c}
+[941C] {#pl.210.941c}
 Sepelire proprie. Notat in peccato fovere, unde Dominus in Evangelio: Sine mortuos sepelire mortus suos, id est peccatores fovere alios in peccatis.
 Sepes proprie. Dicitur custodia angelica vel bonus rector Ecclesiae, unde David: Destruxisti omnes sepes ejus. Et in Evangelio: Sepe circumdedit eam. Dicitur fides quae contexta est multis articulis, unde in Eccle.: Qui dissipabit sepem, mordebit eum coluber. Dicitur amor terrenus quo aliquis circumvallatur, unde Dominus: Ite in vias et sepes, et quoscunque inveneritis compellite intrare; quia per praedicatores illi qui discurrunt per latam viam quae ducit ad mortem et qui circumvallantur amoris terrenorum sepe, convertuntur ad fidem et fiunt de unitate Ecclesiae.
 Septuplum perfecte dicitur, unde David: Eloquia Domini eloquia casta, etc., purgatum septuplum, id est perfecte; septenarius namque perfectionem et universitatem significat. Notat septempliciter, ut sit sensus: purgatum septuplum, id est septem dona Spiritus sancti. Sancti enim qui praedicant eloquia divina, parati subire mortem pro testimonio divini eloquii, probantur habere septem dona Spiritus sancti. Notat septiformem Spiritum, ut sit sensus: purgatum septuplum, id est per septiformem Spiritum, unde: Qui occiderit Cain septuplum punietur; Gravius enim punitus est Lamech qui interfecit Cain quam Cain qui interfecit fratrem suum Abel, etc.
 
 
-[0941D] {#pl.210.0941d}
+[941D] {#pl.210.941d}
 Sepulcrum proprie. Dicitur palatium principum, unde David: Et sepulcra eorum domus illorum in aeternum; quia palatia aedificaverunt in aeternum hujus saeculi, quasi in sepulcris manent, non in palatiis quae exstruxerunt. Dicuntur verba hypocritarum vel haereticorum; quia, sicut sepulcrum exterius pulchrum est et patet ad recipiendum cadavera, interius autem fetet, sic verba haereticorum exterius blanda sunt, et patent ad alios corrumpendum, interius autem fetent per pravum sensum; unde David: Sepulcrum patens est guttur eorum. Dicitur gulositas, quia patet ad multa devorandum, secundum quam significationem potest exponi praedicta auctoritas. Dicitur carnalis concupiscentia in qua homo quasi sepultus putrescit, unde dicitur: Vos qui jacetis in sepulcris, exite obviam Salvatori; et alibi David: Qui habitant in sepulcris. Dicitur infernus, unde in Evangelio: Purpuratus legitur sepultus in inferno.
 
 
-[0942B] {#pl.210.0942b}
+[942B] {#pl.210.942b}
 Sequi, proprie; imitari, unde Dominus: Qui sequitur me non ambulat in tenebris. Notat remunerare, unde in Apoc.: Opera enim illorum sequuntur illos.
 Sera, proprie; impossibilitas intrandi paradisum post diem judicii, admissis prudentibus virginibus et exclusis fatuis; unde David: Quoniam confortavit seras portarum tuarum.
 Sermo proprie. Dicitur doctrina, unde Dominus: Sermo meus non capit in vobis. Dicitur Filius Dei, unde in lib. Sapientiae: Dum medium silentium tenerent omnia et nox in suo cursu, etc., sermo tuus, Domine, quia in illo silentio quo prophetae siluerunt, quod fuit quasi medium inter Novum et Vetus Testamentum, Filius Dei descendit de sinu Patris in uterum Virginis intactae Mariae.
 
 
-[0942C] {#pl.210.0942c}
+[942C] {#pl.210.942c}
 Sero proprie, unde in Evangelio: Cum sero esset die illa. Dicitur etiam vespera mundi, unde in Evangelio dicitur: Sero an media nocte, an galli cantu, an mane? etc.
 Serpens proprie. Dicitur diabolus, unde Isaias: Super Leviathan serpentem vectem; et super Leviathan serpentem tortuosum. Dicitur imago serpentis, unde legitur quod Moyses exaltavit serpentem in deserto, etc. Dicitur Christus, unde Joannes: Sicut exaltavit Moyses serpentem in deserto, ita exaltari oportet Filium hominis, pro salute hominum.
 Serra instrumentum ferreum quo scinditur lignum. Dicitur etiam potestas subdita Deo, unde propheta: Nunquid gloriabitur securis adversus eum qui tenet eam, et serra adversus eum qui scindit in ea lignum.
 
 
-[0942D] {#pl.210.0942d}
+[942D] {#pl.210.942d}
 Servus proprie famulus, unde in Exod.: Si quis emerit servum Hebraeum, id est famulum. Dicitur ille qui servat mandata divina, unde David: Et servus tuus custodit ea. Dicitur irretitus peccato, unde Joannes: Qui facit peccatum servus est peccati. Dicitur qui serviliter timet, unde Dominus jam non dicam vos servos, etc. Dicitur puer quandiu est sub custodia, unde Paulus: Parvulus quandiu est sub custodia nihil differt a servo.
 Si, conjunctio, aliquando ponitur conditionaliter, unde Dominus: Si non venissem et locutus. Aliquando ponitur causaliter cum negatione, unde in Psalmo: Si David mentiar, id est, quia David non mentiar.
 Sibilare, proprie. Notat inspirare, unde propheta: Et elevabit Dominus signum in nationibus, et sibilabit ad eum de finibus terrae.
 
 
-[0943A] {#pl.210.0943a}
+[943A] {#pl.210.943a}
 Sic ponitur demonstrative, unde in Evangelio: Fili, quid fecisti nobis sic? et alibi: Sic eum volo manere donec veniam. Ponitur localiter, unde dicitur: Sic hoc praedicavi Evangelium, id est in eo loco ubi nominatus non est Christus. Ponitur similitudinarie, unde Psalmista: Non sic impii, non sic.
 Sicut aliquando copulative tenetur, unde Dominus: Estote perfecti sicut Pater, id est: Estote perfecti sicut et Pater vester perfectus est. Aliquando expressivum veritatis, unde in Luca: Et descendit Spiritus sanctus sicut columba in ipsum, id est in vera columba. Aliquando notat similitudinem, unde Dominus: Sicut Pater misit me, ita ego mitto vos. Aliquando notat identitatem, unde in Evangelio: Sicut Pater habet vitam in semetipso, ita, etc. Aliquando notat alienam similitudinem non expressam, unde: Videbimus eum facie ad faciem sicut est. Sicut est, inquit, non sicutissime, quia sic non expresse sicut est.
 
 
-[0943B] {#pl.210.0943b}
+[943B] {#pl.210.943b}
 Signaculum dicitur proprie instrumentum quo aliquid clauditur vel signatur. Dicitur secretum, unde legitur quod Joannes vidit librum septem signaculis signatum; hic signacula dicuntur quaedam secreta quae in Christo et a Christo sunt impleta; primum Christi conceptio, secundum baptismus Christi, sanctificans aquas; tertium mors Christi vincens mortem, quartum inferni spoliatio, quintum Christi resurrectio, sextum ad coelos ascensio, septimum secundus adventus in quo remunerabit suos. Dicitur etiam sigillum, unde in Cant.: Pone me sicut signaculum super cor tuum, id est dilectione mei sigilles cor tuum, ne diabolus habeat ad te accessum. Dicitur similitudo, unde Apostolus ad Rom.: Abraham accepit signum circumcisionis in signaculum fidei, id est similitudine justitiae fidei. Et propheta ad Luciferum loquens, ait: Tu signaculum similitudinis Dei es.
 
 
-[0943C] {#pl.210.0943c}
+[943C] {#pl.210.943c}
 Signatum dicitur impressum, unde David: Signatum est super nos lumen vultus, id est gratia vultum tuum illuminans, id est rationem nostram, per quam tu comprehenderis; est signatum, id est impressum super nos, id est superiori parte nostra, id est anima. Dicitur clausum, unde dicitur quod liber quem vidit Joannes fuit signatus septem signaculis, id est clausus. Dicitur insignitum, unde in Apoc.: Ex tribu Juda duodecim millia signati, id est insigniti. Dicitur distinctum, secundum quod exponi potest: Duodecim millia signati, id est distincti.
 
 
-[0943D] {#pl.210.0943d}
+[943D] {#pl.210.943d}
 Signum, proprie. Dicitur miraculum, unde legitur de sancto Stephano: Stephanus plenus gratia signa magna in populo faciebat. Dicitur similitudo, unde canitur: Hoc signum crucis erit in coelo. Dicitur significatio, unde in Evangelio: Erunt signa in sole, etc., id est significationes. Dicitur crux vel fides Christi, unde in Evangelio: Hic erit in ruinam et signum, cui contradicetur.
 Silentium, proprie. Dicitur prophetarum cessatio, unde Sapientia: Dum medium silentium tenerent omnia, etc. Dicitur tranquillitas mentis, unde Joannes: Factum est silentium in coelis.
 
 
-[0944A] {#pl.210.0944a}
+[944A] {#pl.210.944a}
 Silere proprie. Notat verbum Dei Patris ab humana separari natura, illa enim separatio metaphorice dicitur silentium. Qui loquitur ad aliquem, quodammodo ad eum mittit verbum suum, Pater ergo quodammodo ad Filium locutus est quando ad eum verbum suum misit, id est ei univit. A simili silere diceretur si verbum ab homine separaretur, unde David: Ad te, Domine, clamabo, Deus meus, ne sileas a me. Notat quiescere, unde legitur: Siluit, id est quievit, omnis terra. Notat cessare a praeliis, unde in Scholastica historia: Et siluit terra Juda duobus annis. Notat vita carere, unde Job: Nunc enim dormiens silerem. Notat dissimulare, unde idem: Nonne silui? id est dissimulavi.
 
 
-[0944B] {#pl.210.0944b}
+[944B] {#pl.210.944b}
 Silica vel siliqua, secundum quosdam est radix in terra latens, quem effodientes porci comedunt. Alii dicunt silicam esse follicum a quadam arbore procedens, a fructu vacuum. Dicitur etiam tunica leguminis, ut fabae vel pisae, ut legitur in lib. Georgicorum Virgilii. Metaphorice etiam silica dicitur carnalis concupiscentia per quam diabolus sibi incorporat hominem; unde legitur de filio prodigo quod cupiebat satiari siliquis quas porci comedebant, id est gentilis populus qui ante conversionem delectabatur in carnalibus concupiscentiis, quod erat gratum daemonibus.
 Silva, proprie. Dicitur multitudo, unde Hieronymus in Prologo suo super Josue, multitudinem nominum Hebraicorum vocat silvam. Dicitur rudis et silvestris, unde super illum locum Psalmistae: Benedictus Dominus qui mirificavit misericordiam suam, etc., dicit Glos. quod Christus igne sancti Spiritus incendit totam silvam, id est silvestres et rudes. Dicitur primordialis materia, quae apud Graecos dicitur yle, Latine silva, quam etiam Plato silvam vocat; quia, sicut silva materiam praebet aedificiis, sic primordialis materia corporibus universis. Dicitur gentilitas, unde David. Invenimus eam in campis silvae. Dicuntur sancti, unde in Cant.: Sicut malus inter ligna silvarum. Dicitur materia operum, unde Jacobus in Epist. can.: Ecce quantus ignis quam magnam silvam incendit, ita et lingua ignis est universae iniquitatis, quia per eam cuncta facinora fiunt.
 
 
-[0944D] {#pl.210.0944d}
+[944D] {#pl.210.944d}
 Similiter. Aliquando notat similitudinem, unde legitur in Evangelio: Similiter de piscibus quantum volebant. Ponitur copulative, unde introducitur Abraham loquens ad animam divitis: Fili, recepisti bona in vita tua, Lazarus similiter mala.
 Similitudo, proprie. Dicitur divina natura, unde dicitur: Faciamus hominem ad imaginem et similitudinem nostram. Dicitur homo, secundum quam significationem solet exponi praedicta auctoritas, ut sit sensus: Faciamus hominem, etc., id est ut homo sit imago et similitudo. Dicitur Filius, unde Augustinus ait quod Filius est prima similitudo Patris. Dicitur causa similitudinis, unde Boetius ait quod spiritus est similitudo plurium diversarum specierum, id est causa similitudinis.
 
 
-[0945A] {#pl.210.0945a}
+[945A] {#pl.210.945a}
 Simplex dicitur quod caret partibus, unde anima dicitur simplex quia partes non habet. Dicitur aliquis carens plica, id est fraude duplicata; unde Christus ait: Estote prudentes sicut serpentes et simplices sicut columbae. Dicitur aliquis carens pluralitate, unde Boetius: Solus Deus dicitur simplex quia in eo nulla est pluralitas; unde Boetius, in libro De summo bono: Omne simplex esse suum, et id quod est unum habet; in Deo, qui vere simplex est, aliud esse nisi quod est: non enim aliud praedicatur cum dico: Deus est; aliud cum dico: Deus justus vel bonus est.
 Simpliciter. Notat immutabilitatem, unde Boetius ait: Deus praeordinavit simpliciter omnia, id est immutabiliter; et apud logicum dicitur propositio mutari simpliciter, id est immutabiliter, quando nec qualitas nec quantitas propositionis mutatur, ut cum dicitur: Quidam homo est animal, quoddam animal est homo. Aliquando notat innocentiam vel intentionem rectam, unde Sapientia: Qui ambulat simpliciter, ambulat confidenter.
 
 
-[0945B] {#pl.210.0945b}
+[945B] {#pl.210.945b}
 Simul, aliquando notat concomitantiam loci vel concomitantiam temporis, ut cum dicitur: Isti simul nati sunt. Notat etiam unionem duarum naturarum in Christo, unde David: Simul in unum dives et pauper. Pauper humana natura, dives divina, quae simul unitae fuerunt in Christo. Notat unitatem fidei, unde secundum aliam expositionem: Simul in unum dives et pauper, id est in una fide. Notat unitatem malitiae, unde David: Dum convenirent simul adversum me. Notat identitatem divinae naturae, ut cum dicitur: Simul operantur Pater et Filius et Spiritus sanctus; vel coaeternitatem notat, ut in praedicta auctoritate.
 
 
-[0945C] {#pl.210.0945c}
+[945C] {#pl.210.945c}
 Sinapis, proprie. Dicitur Christus, unde in Evangelio: Simile est regnum coelorum grano sinapis quod acceptum homo misit in hortum suum, et crevit, et factum est in arborem magnam, et volucres coeli requieverunt in ramis ejus. Istud granum est Christus qui in horti sepultura plantatus arbor magna surrexit. Granum namque fuit cum mortuus fuit, arbor cum surrexit. Granum per humilitatem carnis, arbor per potentiam majestatis; hujus arboris rami sunt praedicatores sancti; in istis ramis volucres coeli requiescunt, quia sanctae animae, quae quasi quibusdam virtutum pennis superna cogitatione se sublevant, eorum consolationibus ab hujus vitae fatigatione respirant. Dicitur fidelis viri fortitudo, unde in Evangelio: Si habueritis fidem sicut granum sinapis et dixeritis, etc. Granum sinapis, nisi conteratur, nequaquam vis virtutis agnoscitur: non contritum lene est; si vero conteritur, inardescit, et quod in se acerrimum latebat ostendit; sic unusquisque vir sanctus non pulsatus despicabilis ac levis aspicitur, si qua vero tritura illum persecutionis opprimit, mox omne quod calidum sapit, ostendit, et in fervorem virtutis vertitur quidquid in illo despicabile infirmumque videbatur; et quod in se per tranquillitatis tempora libens operuerat, exagitatus tribulationibus coactus innotescit.
 
 
-[0946A] {#pl.210.0946a}
+[946A] {#pl.210.946a}
 Sinceris illud quod purum est, unde Virgilius: Succedit sincere et pura farina, Descendit inferius 28 . Dicitur innocens, unde Paulus: Estote sinceres.
 Sinceritas idem quod puritas. Dicitur innocentia, unde Paulus: Sed azymis sinceritatis et veritatis, id est innocentiae et justitiae.
 Sindon dicitur pannus lineus ex bysso factus, unde in Evangelio legitur de Joseph quod involvit corpus Jesu in sindone munda. Dicitur fides, quae constat ex diversis articulis sicut sindon ex diversis filis, unde de Ecclesia Salomon ait: Sindonem fecit.
 
 
-[0946B] {#pl.210.0946b}
+[946B] {#pl.210.946b}
 Sine, praepositio, aliquando notat remotionem, sed aliquando removet rei auctoritatem; unde in Evangelio: Sine me nihil potestis facere. Aliquando removet unionem, ut cum dicitur: Corpus istius sine anima est, vel: Corpus Christi in triduo fuit sine anima, id est non fuit unitum animae. Aliquando inhaerentiam, unde in lib. Sapientiae: Beatus vir qui inventus est sine macula. Aliquando essentiam, ut cum dicitur: Carnale commercium inter maritum et uxorem potest celebrari sine peccato, id est quod ipsa actio non erit peccatum. Aliquando concomitantiam, unde David: Vendidisti populum tuum sine pretio. Aliquando praesentiam, unde David: Sine adjutorio, inter, etc.
 
 
-[0946C] {#pl.210.0946c}
+[946C] {#pl.210.946c}
 Sinistra, proprie; gloria praesentis vitae, unde Dominus: Cum facis eleemosynam nesciat sinistra tua quid faciat dextera tua, id est piae dispensationi nequaquam gloria praesentis vitae se admisceat, sed opus rectitudinis appetitio ignoret favoris. Dicitur miseria praesentis vitae. Dicitur miseria gehennae.
 Sinus, proprie, unde in Exodo: Mitte manum tuam in sinum tuum. Dicitur portus, unde dicitur quod iste navis est in sinu maris, id est in portu. Dicitur hora ( sic ) inferni in qua erant sancti ante adventum Christi beata spe consolati, unde in oratione: Collocare digneris animam famuli tui in sinu Abrahae. Illa autem hora inferni ideo dicebatur sinus; quia sicut in sinu maris est major tranquillitas quam in mari, ita in hora inferni requies ut in profundo abyssi. Dicitur reflectio, unde dicitur quod mare facit multos sinus, id est multas reflectiones. Dicitur cogitatio, unde David: De quo non implevit manum suam qui metit, et sinum suum qui manipulos colligit, quia angeli messores de hominibus malis non adimplebunt manum vel sinum, id est non colligent ex eis bonam operationem vel bonam cogitationem. Dicitur secretum, unde Job: Reposita est spes mea in sinu meo, id est a concupiscentia quae locum habet in carne. Dicitur conscientia, unde David: Et oratio mea in sinu meo convertetur, id est purgabit conscientiam.
 
 
-[0946D] {#pl.210.0946d}
+[946D] {#pl.210.946d}
 Sion est nomen loci. Dicitur primitiva Ecclesia de Judaeis, unde propheta: De Sion exibit lex. Dicitur generalis Ecclesia, unde David: Ego autem constitutus sum rex ab eo super Sion montem sanctum ejus. Dicitur Synagoga, unde David: Nunquid Sion dicet: Homo et homo natus est in ea; quasi dicat: Homo natus est in ea Deus; sed nunquid dicet homo, id est nunquid poterit homo persuadere Sion, id est Synagogae illud quod dicam, scilicet quod homo natus est. Dicitur Ecclesia triumphans, unde David dicit quod: videbitur Deus deorum in Sion.
 
 
-[0947A] {#pl.210.0947a}
+[947A] {#pl.210.947a}
 Sitire proprie. Notat desiderare, unde propheta: Sitientes, venite ad aquas. Notat cupere, unde Dominus: Qui biberit ex aqua hac, sitiet iterum, id est de carnali delectatione. Notat charitate fervere, unde Psalmista: Sitivit in te anima mea. Notat arescere, unde apud hymnum dicitur: Terra sitiens, id est arescens.
 
 
-[0947B] {#pl.210.0947b}
+[947B] {#pl.210.947b}
 Sitis proprie. Dicitur desiderium, unde propheta in persona Christi: Dederunt in escam meam fel, et in siti, etc.; Christus enim desideravit conversionem Judaeorum, et ipsi propinaverunt ei malitiae acetum. Dicitur carentia spiritualis intelligentiae, unde David: Potabunt omnes bestiae agri, exspectabunt onagri in siti sua; [onagri] autem sunt Judaei superbi, et est sensus: Exspectabunt onagri, id est Judaei, in siti sua bibere has aquas, id est intelligentiam sacrae Scripturae different usque ad ultimum tempus.
 Situla dicitur vas aquaticum, et dicitur situla, quia sitim aufert, unde Isaias: Omnes gentes quasi stilla situlae. Dicitur serpens cujus venenum aufert sitim, de quo legitur in Lucano.
 
 
-[0947C] {#pl.210.0947c}
+[947C] {#pl.210.947c}
 Smaragdus lapis est tantae viriditatis, ut omnes herbas et omnia folia arborum et cunctas gemmas sua viriditate vincat; oculorum faciem suam viriditate recreat, et nascitur in Scythia terra, inhabitabili prae nimio frigore. Signat sanctos qui sunt viridiores in fide caeteris et superant in fideles virore fidei qui sunt frigidi in castitate, et illuminant eos qui caeci sunt ignorantiae labe, de quo etiam legitur in Apoc.
 Sol proprie. Dicitur Christus, unde Joannes: Vidi mulierem amictam sole, id est Ecclesiam illuminatam gratia, id est virginem Mariam gloriosam. Dicitur sanctus, unde in lib. Sapientiae: Fulgebunt justi sicut sol. Dicitur Ecclesia, unde in Cant.: Electa ut sol. Dicitur claritas boni operis, unde Job: Si vidi solem cum fulgeret; sol quippe in fulgore est bonum opus in manifesto. Dicitur lumen veritatis, unde legitur quod impii in die judicii, cognita sua damnatione, dicturi sunt: Erravimus a via veritatis, et lumen justitiae non luxit nobis, et sol non ortus est nobis, etc. Dicitur praedicatorum claritas, unde Job: Qui praecipit soli, et non oritur, et stellas claudit quasi sub signaculo; quid enim solis nomine nisi praedicatorum claritas accipitur? et per Joannem dicitur: Factus est sol sicut saccus cilicinus. Dicitur tribulatio; quia sicut sol urit ratione ustionis, per solem figuratur tribulatio; unde in Cant.: Nolite mirari quod fusca sim et denigrata, quoniam decoloravit me sol, id est tribulatio, non peccatum. Dicitur tempus, quia secundum motum solis distinguuntur tempora; per solem figuratur tempus; unde David: Ante solem permanet nomen ejus, id est ante tempus, quia ab aeterno. Dicitur manifestatio, unde: In sole posuit tabernaculum suum, quia hominibus manifestavit se Christus secundum humanam naturam, quae dicitur tabernaculum; quia sol illuminando manifestat, recte nomen solis manifestationem significat. Dicitur donum sapientiae, quod caeteris excellentius est, unde David: Solem in potestatem diei, lunam et stellas in potestatem noctis, id est donum Spiritus sancti dat spiritibus et superioribus qui significantur per diem, minora dona inferioribus qui significantur per noctem. Dicitur divina Christi natura, quae illuminat humanam Christi naturam, sicut sol lunam; unde David: Per diem sol non uret te, neque luna per noctem, id est non tentaberis de divina Christi natura vel humana. Dicitur tentatio: secundum quam significationem praedicta potest exponi auctoritas in hunc modum: Sol non uret te per diem, neque luna per noctem, id est tentatio non apprehendet te in prosperis, quae significantur per diem, nec in adversis quae significantur per noctem. Dicitur Antichristus qui finget se esse Christum, unde in Apoc. legitur quod angelus fudit phialam in solem; per angelum praedicator, ut Elias et Enoch praedicabunt Antichristo et complicibus suis.
 
 
-[0948B] {#pl.210.0948b}
+[948B] {#pl.210.948b}
 Solitudo, proprie, unde Apostolus: In solitudinibus errantes. Dicitur separatio ab Ecclesia, unde Job de haereticis ait: Qui rodebant in solitudine squalentes calamitate et miseria; haeretici ab Ecclesia separati Scripturam non comedunt, quia non intelligunt; sed quodammodo rodunt, quia eam sua virtute comprehendere praesumunt. Dicitur absentia terrenarum cogitationum, unde David: Ecce elongavi fugiens et mansi in solitudine, non eremi sed animi, etc. Dicitur gentilitas olim a Deo deserta, unde Isaias: Exsultabit solitudo laetabunda et laudans.
 
 
-[0948C] {#pl.210.0948c}
+[948C] {#pl.210.948c}
 Solium proprie. Dicitur potestas sive dignitas, unde Isaias in persona Luciferi ait: In coelum conscendam, super astra Dei exaltabo solium meum. Dicitur sedes, unde Isaias: Omnes principes terrae surrexerunt de soliis suis. Dicitur angelica natura in qua Deus residet per gratiam, unde Isaias: Vidi Dominum sedentem super solium excelsum et elevatum; solium excelsum angelica natura, solium elevatum dicitur humana natura quae per Christum ab inferiori statu ad superiorem statum est elevata. Dicitur divinitas sive aeternitas, secundum quod Deus omnia praecellit et sibi subjicit, secundum quam significationem exponi potest quod dicitur: Vidi Dominum sedentem super solium excelsum et elevatum; ut solium excelsum intelligatur divina Christi natura vel aeternitas, elevatum humana Dei natura.
 
 
-[0948D] {#pl.210.0948d}
+[948D] {#pl.210.948d}
 Solvere proprie. Notat peccatum remittere, unde dicitur quod Deus solvit peccata, id est dimittit. Notat solutum ostendere vel poenam remittere, unde Dominus: Quodcunque solveris super terram, erit, etc. Notat destruere, unde in quodam hymno: Solutis jam gemitibus Et inferni doloribus.
 
 
-[0949A] {#pl.210.0949a}
+[949A] {#pl.210.949a}
 Somnus proprie. Dicitur etiam mors Christi, unde David: Ego dormivi et somnum cepi. Dicitur amor terrenorum, unde Psalmista: Si dedero somnum oculis meis. Dicitur torpor ignaviae ad faciendum bona, unde Paulus: Scientes quia hora est jam nos de somno surgere. Dicitur exstasis mentis in qua aliquid revelatur homini per angelum a Deo, unde legitur in Gen. quod Jacob audiens quod filius suus Joseph viveret, quasi de gravi somno evigilans non credebat eis, id est filiis suis.
 Sonare proprie. Notat inspirare, unde in Cant.: Sonet vox tua in auribus meis, id est inspiratio tua infundatur menti meae, etc. Notat contradicere fidei Christi, unde David: Sonuerunt et turbatae, etc.
 
 
-[0949B] {#pl.210.0949b}
+[949B] {#pl.210.949b}
 Sonus proprie. Dicitur laus qua sancti laudant Deum in aeterna beatitudine, unde Psalmista: In voce exsultationis et confessionis sonus epulantis, id est laus sanctorum in aeterna beatitudine spiritualiter epulantium. Dicitur etiam inspiratio divina quae, mediante homine, pugnat contra diabolum, peccatum et mundum; unde David: Laudate eum in sono tubae, id est in eo quod, divina inspiratione mediante, sancti vincunt diabolum, id est vitia; tuba enim invitamur ad bellum, etc. Dicitur praedicatio, unde Psalmista: In omnem terram exivit sonus eorum.
 Sopor dicitur exstasis, quia anima recipitur ad contemplationem coelestium, unde in Gen.: Misit Dominus soporem in Adam, id est exstasim, quia raptus fuit ad coelestem curiam et multa sunt ei de futuris revelata. Dicitur mors, unde Psalmista: Ego dormivi et soporatus sum et exsurrexi, quia sicut unus de facili surgit a sopore et cum membrorum integritate, ita Christus de facili a morte cum humanae naturae perfectione resurrexit. Dicitur ignorantia, unde Isaias: Quoniam miscuit vobis Dominus spiritum soporis, claudet oculos.
 
 
-[0949C] {#pl.210.0949c}
+[949C] {#pl.210.949c}
 Soror proprie. Dicitur cognata, unde Abraham ad Abimelech ait: Alias soror mea est filia patris mei, et est sensus: Sara est cognata mea filia patris sui, mei, subaudi fratris. Aran enim fuit pater Sarae et frater Abrahae. Ecclesia etiam dicitur soror Christi ratione naturae et ratione gratiae, quia conformis in natura et in gratia, unde in Cant.: Soror mea adhuc parvula est et ubera non habet; verba sunt Christi de Ecclesia. Dicitur socia, unde Job: Putredini dixi: Pater, etc., et soror mea vermibus. Dicitur fidelis vel anima dicitur soror Christi, unde in Evangelie: Qui facit voluntatem Patris.
 
 
-[0949D] {#pl.210.0949d}
+[949D] {#pl.210.949d}
 Sors proprie non est aliquod malum, sed in dubitatione humana divinum exprimit judicium; sortibus enim usi sunt apostoli. Dicitur divina electio sive praedestinatio sors, quia divinam voluntatem exprimit, merita non attendit; quare potius super unum quam super alium cadat nemo scit. Sic praedestinatio a divina voluntate procedit, merita non attendit, quare istum potius quam illum eligat, nullus homo scit; unde David: In manibus tuis sortes meae, id est mea gratuita electio est in tua potestate. Dicitur possessio, quia Israel in terra promissionis distributae fuerunt possessiones a Josue; igitur sors possessio nuncupatur. Nam legitur in Josue quod Israel fuit in sorte Benjamin. Dicitur capitale, unde dicitur: Quidquid accipitur supra sortem, usura est.
 
 
-[0950A] {#pl.210.0950a}
+[950A] {#pl.210.950a}
 Species, proprie. Dicitur decor mentis; unde David: Specie tua et pulchritudine tua; species etiam apud logicum dicitur universale. Augustinus ait quod de hoc termino Deus non praedicatur genus vel species. Dicitur sanctus, unde David: Rex virtutum dilecti dilecti, et speciei domus dividere spolia. Deus Pater est rex virtutum dilecti, id est angelicarum virtutum, quae sunt et ipsius Christi qui eis imperat, deinde repetit dilecti ad commendationem Filii dilecti. Dico non solum ad alia, id est etiam ad dividenda spolia et ereptos a diabolo quos dividit, alios apostolos, alios prophetas, faciendo spolia; dico speciei domus, id est sanctorum qui domum, id est Ecclesiam, faciunt speciosam. Dicitur haereditas aeterna, unde David: Elegit nobis haereditatem suam speciem Jacob, quasi dicat, id est vitam aeternam, quam dicit haereditatem et speciem et pulchritudinem Jacob, id est posterioris populi, quam pulchritudinem vel quem Jacob dilexit. Coelestis haereditas pulchritudo est Christiani populi, in qua speciosus erit fulgens sicut sol. Dicitur similitudo rei, secundum quam expositionem potest exponi praedicta auctoritas in persona apostolorum, sic elegit nobis dare haereditatem multorum populorum, ut colamus eum, gladio praedicationis corda eorum ferientes et malitiam destruentes; quam dicit speciem Jacob, id est similes Jacob, vel significatos per Jacob qui terrena dant pro coelestibus, ut Jacob fecit qui dedit edulium lentis pro primogenitis Esau.
 
 
-[0950C] {#pl.210.0950c}
+[950C] {#pl.210.950c}
 Specula dicitur locus excelsus in quo locatur aliquis ad speculandum hostes, unde in Isaia: Pone mensam, contemplare in specula. Dicitur Ecclesia, unde Isaias: Super speculam Domini ego sum sanctus. Dicitur speculatio, unde: Statue tibi speculam, id est dirige cor tuum in viam directam.
 Speculum dicitur superbia vel delectatio mundana, unde Isaias: In die illa auferet Dominus acus et speculum. Dicitur etiam sacra Scriptura, unde Apostolus: Si quis auditor est verbi, et non factor, hujusmodi comparabitur, etc., id est in speculo. Aliquis enim considerat in Scripturis, quasi in speculo, vultum nativitatis suae, qualiter sit homo natus, quam fragilis et quid futurus, in quantis miseriis positus; et inde magnam compunctionem contrahit, et statim, aliqua tentatione ingruente, obliviscitur, et a poenitentia recedit. Dicitur Filius Dei, quia in Filio resultat Patris imago, ut in libro Sapientiae qui Ecclesiasticus dicitur. Dicitur aenigmatica cognitio, unde Apostolus: Nunc videmus per speculum in aenigmate; videre per speculum et in aenigmate est per visibilia quasi per quasdam imagines comprehendere Deum.
 
 
-[0950D] {#pl.210.0950d}
+[950D] {#pl.210.950d}
 Spelunca proprie. Dicitur Ecclesia, unde in Evangelio: Domus mea domus orationis vocabitur, etc., speluncam latronum. Dicitur fides passionis Christi, unde Isaias: Et elevabitur Dominus in die illa, et idola penitus conterentur et introibunt in speluncas petrarum. Dicitur spes terrenorum, unde sic potest exponi praedicta auctoritas: Et introibunt in speluncas petrarum et in voragines terrae, id est abscondent se a cognitione Dei in amore terrenorum, vel ponent spem in meritis sanctorum.
 
 
-[0951A] {#pl.210.0951a}
+[951A] {#pl.210.951a}
 Spes proprie quod speratur, unde Paulus: Spes autem non confundit. Dicitur Deus, unde David: Spes mea ab uberibus matris meae. Dicitur certitudo, unde Psalmista: Caro mea requiescet in spe, etc.
 Sphaera, proprie. Dicitur Jerusalem secundum quod in circuitu circumdata fuit hostibus; unde Isaias: Et circumdabo quasi sphaeram in circuitu tuo.
 
 
-[0951B] {#pl.210.0951b}
+[951B] {#pl.210.951b}
 Spica proprie. Dicitur modicum, unde Isaias: Et brachium ejus spicas leget. Dicitur profectus boni operis, unde in Evangelio: Sic est regnum Dei quemadmodum si jaciat homo semen in terram, et dormiat et exsurgat nocte ac die, et semen germinet et increscat, dum nescit ille; ultro enim terra fructificat, primum herbam, deinde spicam, deinde plenum frumentum in spica. Semen enim homo jactat in terram, cum cordi suo bonam intentionem inserit; et postquam semen jactaverit, dormit, quia in spe boni operis quiescit; nocte vero assurgit ac die, quia inter adversa et prospera proficit; et semen germinat et crescit dum nescit ille, quia adhuc metiri sua incrementa non valet; sed concepta ad profectum producitur, et ultro terra fructificat, quia, praeveniente gratia, mens hominis spontanee ad profectum boni operis assurgit; secundum hoc eadem terra primo fructificat herbam, deinde spicam, deinde plenum frumentum producit in spica; herbam producere est inchoationis bonae adhuc certitudinem habere; in spica vero herba pervenit cum se virtus animo concepta ad profectum boni operis pertrahit; plenum vero frumentum in spica fructificat quando jam in tantum virtus proficit ut esse robusti et perfecti operis possit. Aliquando spica dicitur sancti Spiritus sententia, sicut de haereticis per Job dicitur: Nudis et incedentibus absque vestitu et esurientibus tulerunt spicas; tollunt, quia sive quidam otiosi sint et in nullis se bonis exerceant, sive per iter imprudentiae absque velamine boni operis pergant, etiamsi quando jam ad poenitentiam redire cupiunt et verbi pabulum concupiscunt, eis esurientibus spicas tollunt, quia in eorum mente perniciosis persuasionibus Patrum sententias destruunt.
 
 
-[0951D] {#pl.210.0951d}
+[951D] {#pl.210.951d}
 Spina proprie. Dicitur etiam punctio ultionis, unde Job: Pro frumento oriatur mihi tribulus et pro hordeo spina, require supra de frumento. Dicuntur divitiae quae pungunt per sollicitudinem, unde Dominus: Aliud cecidit inter spinas et suffocatum est. Dicitur peccator, unde in Cant.: Sicut lilium inter spinas, sic amica mea inter filias, etc., quia sicut 29 quanto magis spina pungit lilium, tanto majorem emittit odorem; sic etiam quanto magis vexatur a malis, tanto majorem virtutum emittit odorem. Dicitur etiam peccatum, unde David: Conversus sum in aerumna mea, dum configitur spina, id est quia peccatum configitur, id est usque ad consensum et opus et consuetudinem ducunt. Dicitur ratio, unde secundum aliam litteram; Dominus configitur spina, id est ratio fracta ad terrena curvatur, quae sursum erigi debet sicut spina dorsi hominem erigit. Dicitur superbia, unde sic exponi potest praedicta auctoritas: Dum configitur spina, id est superbia quae fracta est, non erigit ad interitum sed ad salutem. Dicitur conscientia, unde sic potest exponi: Dum configitur spina, id est compuncta est conscientia. Tunc enim sensi dolorem et inveni meam infirmitatem. Dicitur poena aeterna, unde: Priusquam produceret spinas ramus, id est voluptas tormenta. Dicitur tentationis aculeus, unde propheta: Si super humum populi mei spinae et vepres ascendent; humus populi Dei mens sanctorum dicitur, super quam aliquando ascendunt spinae et vepres, quia aliquando et eam vitia opprimunt.
 
 
-[0952B] {#pl.210.0952b}
+[952B] {#pl.210.952b}
 Spiraculum dicitur instrumentum inspirandi. Dicitur etiam anima, unde in Genes.: Et inspiarvit in faciem spiritum vitae. Dicitur Spiritus sanctus, unde secundum quosdam in praedicta auctoritate sumitur spiraculum in designationem Spiritus sancti. Dicitur cessatio persecutionis diaboli, qui per se vel per suos homines persequitur; unde Job: Corpus illius quasi scuta fusilia et compactum squamis se prementibus, una uni conjungitur; et ne spiraculum quidem incedit per eas; corpus diaboli sunt mali, quae dicuntur fusilia scuta, quia eos ad malum instruit et per eos a bonis factis se defendit; et dicuntur compactae squamae, quia omnes consentiunt in malo et sibi invicem copulantur diaboli persecutione, ita quod nunquam cessat ejus persecutio, vel prava suggestio. Et hoc est quod dicit Job: Nec spiraculum incedit per eas.
 
 
-[0952C] {#pl.210.0952c}
+[952C] {#pl.210.952c}
 Spirare proprie. Dicitur etiam inspirare, unde Job: Spiritus ubi vult spirat et vocem ejus audis.
 Spiritus, ille animalis spiritus qui tam bruti animalis corpus quam hominis vegetat; unde sanctus Gregorius distinguit inter duos spiritus hominis: animalem qui cum corpore desinit esse, et rationalem qui post corporis dissolutionem superstes est et immortalis; unde in Evangelio de Christo dicitur quod, inclinato capite, emisit spiritum. Dicitur angelus etiam in eadem significatione. Spiritus dicitur etiam vita, quia spiritus est causa vitae, unde Job: Spiritus meus attenuabitur, dies mei breviabuntur. Et in Isaia: Cavete ab homine cujus spiritus in naribus ejus. Dicitur ratio, unde Apostolus: Caro pugnat adversus spiritum. Dicitur spiritualis intelligentia, unde in Evangelio: Spiritus est qui vivificat, caro non prodest quidquam, id est spiritualis intelligentia, et in Apostolo: Littera occidit, spiritus autem vivificat. Dicitur aliquis spiritualis, unde ab Apostolo evangelica lex dicitur spiritus, id est spiritualis; et in Psalmo: Qui facit angelos suos spiritus, quia Christus facit praedicatores suos spiritus, id est spirituales. Dicitur divina inspiratio, unde dicitur de Simeone in Luca quod ierat in spiritu in templum, id est divina inspiratione ductus. Dicitur spiritualis intentio, unde Joannes: Venit hora et nunc est quando viri adoratores adorabunt Patrem in spiritu et veritate, id est spirituali intentione et pro veris et aeternis. Dicitur homo, unde propheta David ait quod homo est spiritus vadens et non rediens. Dicitur Deus, unde Joannes: Spiritus est Deus. Dicitur ira, unde David: In spiritu vehementi conteres naves Tharsis; hoc exponitur in Herode qui rediens a Roma et inveniens naves in Tharsis per quas transierant magi in vehementi ira combussit eas. Dicitur superbia, unde in Evangelio: Beati pauperes spiritu et beati qui immunes sunt a superbia, id est humiles. Dicitur ventus, unde in Genes.: Recordatus est Deus Noe, etc., adduxit spiritum super terram et diminutae sunt aquae. Dicitur quaestio rationalis, quae oritur ex ratione hominis; unde legitur quod regina Saba, cui Salomon solvit omnes quaestiones, non habebat ultra spiritum, id est quaestionem quam posset ei proponere. Dicitur Spiritus sanctus, unde in Evangelio: Ductus est Jesus in desertum a spiritu. Dicitur donum collatum a Spiritu sancto; unde Isaias: Et requiescet super eum spiritus sapientiae, id est donum sapientiae collatum a Spiritu. Dicitur mortale peccatum a spiritu maligno suggestum; unde in Evangelio legitur de diabolo quod assumit septem alios, id est septem mortalia peccata.
 
 
-[0953C] {#pl.210.0953c}
+[953C] {#pl.210.953c}
 Spoliare proprie. Notat liberare, unde in Canticis: Spoliaverunt me tunica mea. Tunica dicuntur temporalia, seu amor temporalium a quo sancti praedicatores liberant fidelem populum. Notat impedire ne aliquis habeat id ad quod habendum paratus est, unde legitur in Evangelio quod latrones, id est daemones, hominem descendentem ab Jerusalem in Jericho, quasi Adam a statu innocentiae in statum culpae, spoliaverunt gratuitis, id est impedierunt per peccatum ne haberet gratuita ad quae habenda paratus erat.
 Spolium proprie. Dicitur conventus fidelium per Christum a potestate daemonis liberatus; unde David: Speciei domus dividere spolia, unde in benedictionibus Jacob, gratia Pauli, qui descendit de Benjamin lupus rapax, mane comedens praedam, et vespere dividens spolia, quia per praedicationem Pauli multis spoliatus est diabolus, dicuntur illi quibus diabolus spoliavit Ecclesiam; unde dicitur: Vae Assur, virga furoris mei . . , ad gentem fallacem mittam eum, et contra populum furoris mei mandabo illi, ut auferat spolia, et diripiat praedam. Dicitur sacra Scriptura quae Judaeis a Christianis est sublata, unde David: Laetabor ego super eloquia tua, sicut qui invenit spolia multa.
 
 
-[0953D] {#pl.210.0953d}
+[953D] {#pl.210.953d}
 Sponsa idem est quod uxor. Dicitur Ecclesia, unde in Cant.: Soror mea sponsa. Et alibi: Tanquam sponsa ornavit. Fidelis anima etiam in sacra Scriptura dicitur frequenter sponsa Christi.
 
 
-[0954A] {#pl.210.0954a}
+[954A] {#pl.210.954a}
 Sporta dicitur vas quod contexitur ex palma et junco, unde in Evangelio quod discipuli sustulerunt septem sportas. Dicitur bursa, unde in lib. Regum ait Saul: Panis deficit in sitarciis nostris et sportulam non habemus, id est aliquid in sportula vel in bursa.
 Spurius dicitur filius meretricis propter immunditiam generationis, unde solet fieri distinctio in spurium, hybridam, manserem et nothum. Hybrida dicitur qui nascitur ex ignobili matre. Nothus qui de adulterio nascitur, de quo ignoratur cujus filius sit sicut dicitur notha fabri vel nomen nothum. Dicitur surculus a radice inferiori post incisionem, qui quodammodo adulteri nullius est et praeter rationem surculi natus, unde legitur in libro Sapientiae: Spuria vitulamina non dabunt altas radices. Ramus praedictus vitulamen dicitur propter novam propaginem, et spurium, quia natus praeter rationabilem vel artificialem trunci vel surculi conjunctionem. Prava etiam cogitatio et adulterina spurium vitulamen dicitur, unde praedicta auctoritas sic potest exponi: Spuria vitulamina, id est pravae cogitationes non facient fructus utiles.
 
 
-[0954B] {#pl.210.0954b}
+[954B] {#pl.210.954b}
 Stabulum proprie. Dicitur Ecclesia, ubi reficiuntur animalia Christi, id est fideles; unde in Evangelio: Et imponens vulneratum in jumentum duxit in stabulum, quia hominem duxit Christus in Ecclesiam, et stabulario, id est praelato, commisit. Dicitur mundus, in quo sunt voluptates velut fimus, unde Cassiodorus doctor: Miscet amara Deus, ne in via amemus stabulum pro domo.
 
 
-[0954C] {#pl.210.0954c}
+[954C] {#pl.210.954c}
 Stadium proprie dicitur spatium illud in quo aliqui currunt, ut consequantur bravium, id est cursus praemium. Dicitur status vitae praesentis in quo ita debemus per bonam operationem currere, ut comprehendamus bravium aeternae beatitudinis, unde Paulus: In stadio quidem currunt, sed unus accipit bravium, etc.
 Stagnum proprie dicitur metallum. Dicitur lacus aquae, scilicet immobilis. Dicitur aqua baptismi, unde David: Qui convertit petram in stagna aquarum, id est dura corda Judaeorum ad aquam baptismi. Dicitur fluentum doctrinae, unde sic potest exponi praedicta auctoritas: Christus fuit quasi petra et rupes antequam fidelibus aperiret sacram Scripturam, sed postquam aperuit discipulis suis sensum, ut intelligerent Scripturas, versus est in stagna aquarum. Dicitur simulator sanctitatis, secundum quod stagnum dicitur metallum, unde in Ezechiele Dominus exprobrat Israelitico populo, dicens: Versa est mihi Israel in scoriam, aes et stagnum, ferrum et plumbum in medio fornacis, quasi dicat: Purgare illos per ignem tribulationis volui, et argentum vel aurum illos fieri volui aut quaesivi; sed in fornace mihi in aes, stagnum, ferrum et plumbum sunt versi, quia non ad virtutem, sed ad vitia in tribulatione prorumpunt. Aes dum percutitur amplius caeteris metallis sonitum reddit. Qui ergo in persecutione positus erumpit ad sonitum murmurationis, in aes versus in medio fornacis. Stagnum vero cum ex arte componitur argenti speciem mentitur. Qui ergo simulationis vitio non caret in tribulatione, stagnum factus est in fornace.
 
 
-[0955A] {#pl.210.0955a}
+[955A] {#pl.210.955a}
 Stare proprie. Notat ad coelestia erigi, unde Paulus: Qui stat videat ne cadat. Notat auxilium ferre, unde Stephanus: Video coelos apertos et Jesum stantem. Notat ulterius non crescere vel abundare, unde legitur in lib. Regum: Stetique oleum; constantem esse, unde in lib. Sapientiae: Stabunt justi in magna constantia.
 Statera, instrumentum in quo librantur pondera. Dicitur prava persuasio diaboli, unde Joannes: Et qui sedebat super eum habebat stateram in manu sua. Statera itaque diaboli est prava persuasio ejus quae promittit terrena ut auferat coelestia. Dicitur crux Christi in qua ponderatum est pretium nostrae redemptionis, id est corpus Christi, unde in hymno, statera facta est corporis. Dicitur judicium quo merita ponderantur sicut in statera librantur pondera, unde Job: Utinam appenderentur peccata et calamitas quam patior in statera. Dicitur etiam justitia, unde David: Mendaces filii hominum in stateris, id est in libra justitiae.
 
 
-[0955B] {#pl.210.0955b}
+[955B] {#pl.210.955b}
 Statura proprie, unde Dominus: Quis autem vestrum cogitans potest adjicere in staturam suam cubitum unum? Dicitur status Ecclesiae, unde: Statura tua assimilata est palmae, quia Ecclesia ad superiora per spem erigitur, virtutibus sublimatur, profert dulcedinem bonorum operum, assequitur de multiplici hoste triumphum.
 
 
-[0955C] {#pl.210.0955c}
+[955C] {#pl.210.955c}
 Stella, proprie. Dicitur Christus, unde Joannes: Et dabo eis stellam matutinam. Et alibi, propheta Balaam: Orietur stella ex Jacob. Proprie Lucifer dicitur stella matutina, quae est nuntia lucis et tenebras repellit. Translative vero Christus dicitur stella matutina, quia repellit infidelitatis nubila. Dicitur virgo Maria gloriosa, unde Hebraice dicitur Maria, quasi stella maris, unde in hymno:
 Ave, maris stella.
 Dicitur donum Spiritus sancti, unde in Apoc.: Qui habet septem spiritus Dei et septem stellas, et Christus qui habet Spiritum sanctum et septem dona Spiritus sancti. Dicitur sanctus, quia sicut stella differt a stella in claritate, ita sanctus a sancto in praemii dignitate; unde David: Videbo coelos tuos, opera digitorum tuorum, lunam et stellas. Per lunam Ecclesia, per stellas sancti figurantur. Et alibi David: Qui numerat multitudinem stellarum. Et alibi Job: Obscurentur stellae caligine ejus. Dicitur hypocrita qui fingit se justum, unde Joannes: Ceciderunt stellae coeli in terram, id est hypocritae qui putantur esse justi et fingunt se esse justos, deciderunt in amorem terrenorum. Et alibi Joannes: Draco, id est diabolus, cauda sua, id est mediante Antichristo, trahet secum tertiam partem stellarum, quia per Antichristum multi qui videbuntur sancti labentur in peccatum. Dicitur apostolus: Vidi amictam sole et luna sub pedibus ejus et in manu ejus stellae duodecim. Dicitur diabolus qui primo dictus est Lucifer, quoniam in bono statu creatus fuit; et tunc similiter stella dici potuit, sed per superbiam cecidit et factus est diabolus, unde in Apoc.: Et cecidit tertius angelus et cecidit de coelo stella magna ardens quasi facula.
 
 
-[0956A] {#pl.210.0956a}
+[956A] {#pl.210.956a}
 Stercus proprie. Dicuntur cerimonialia legis quae projicienda sunt tanquam stercora; unde Salomon: Piger lapidabitur stercore bovis, hoc superius expositum est. Dicitur carnalis voluptas, unde David: Suscitans a terra inopem et de stercore erigens pauperem. Dicitur bonum temporale, unde Jer.: Qui amplexantur stercora pro croceis. Dicitur doctrina auditoris fecundans mentem, unde in Evangelio dicitur de patrefamilias qui praecepit ficum succidi; et dictum est ei: Sine et hoc anno ut fodiam eam et apponam stercora; hic per ficum Synagoga figuratur quae fossa est per praedicatores et a carnalibus observantiis separata et spiritualibus doctrinis instructa. Dicitur fetor luxuriae, unde propheta: Computruerunt jumenta in stercore suo. Jumenta quippe in stercore suo computrescere est carnales quosque in fetore luxuriae vitam finire. Dicitur domuncula in qua habitat custos vineae vel horti et hujusmodi.
 
 
-[0956B] {#pl.210.0956b}
+[956B] {#pl.210.956b}
 Sterilis dicitur infecunda. Dicitur aliqua a bono opere aliena, unde Isaias: Laetare, sterilis quae non paris, id est, gentilitas quae modo sterilis es a bono opere, quoniam non paris spirituales filios, laetare, quia tempore eo plures erunt spirituales filii desertae, id est gentilitatis prius a Deo derelictae quam ejus quae habet virum, id est Synagogae quae observabat unius Dei cultum. Dicitur a pravo opere aliena, unde David: Qui habitare facit sterilem in domo.
 
 
-[0956C] {#pl.210.0956c}
+[956C] {#pl.210.956c}
 Stertire proprie stramentum equo imponere vel asino, unde: Abraham stravit asinum suum.
 Stillicidium proprie. Dicitur luxuria, unde Salomon: Tria sunt quae ejiciunt hominem de domo: fumus, stillicidium, luxuria, mala uxor, mala caro nostra. Dicitur praedicatio; unde: Descendit sicut pluvia in vellus, et sicut stillicidia stillantia super terram; tunc stillicidia stillant super terram quando divina praedicatio fecundat terrenorum corda ad gratiam.
 
 
-[0956D] {#pl.210.0956d}
+[956D] {#pl.210.956d}
 Stipula, proprie. Dicitur aridus ab humore gratiae qui circumfertur omni vento doctrinae, unde Job dicit: Contra folium quod vento rapitur, etc., stipulam sic persequeris. Dicitur minimum veniale peccatum, unde Apostolus ait quod quidam super fundamentum aedificant lignum, fenum, stipulam; lignum significat majus veniale, fenum minus, stipula minimum. Dicitur spica quae remanet post messem in qua significatione hoc nomen reperitur in legibus. Dicitur etiam sanctus qui vilipenditur a diabolo, unde de Behemoth dicitur quod reputabit malleum quasi stipulam.
 Stirps proprie. Dicitur etiam Nabuchodonosor, unde Isaias: Tu projectus es de sepulcro tuo quasi stirps inutilis. Tradunt Hebraei quod, mortuo Nabuchodonosor, Evulmeradach filius suus timens ne resurgeret qui prius redierat in pristinum statum, ad consilium Joachi corpus patris sui extraxit de terra et dividens in trecentas partes dedit vulturibus. Dicitur ille qui est origo generis, unde legitur quod beata virgo Maria descendit ex stirpe David, juxta illud stirps Jesse, etc.
 
 
-[0957A] {#pl.210.0957a}
+[957A] {#pl.210.957a}
 Stola est vestis talaris dicta a telon quod est longum, unde in Gen. legitur quod Joseph dedit Benjamini fratri suo uterino quinque stolas. Dicitur status innocentiae quem recipit baptizatus per gratiam baptismi, unde puer baptizatus induitur chrismali stola facta ex panno lineo et candido, consuta filo rubeo; per vestem candidam figuratur candor innocentiae, per filum rubeum insinuatur quod baptismus efficaciam habet exponi passione; vel per hoc innuitur quod baptizatus debet esse paratus ad effundendum sanguinem pro Christo, unde in Evangelio quod paterfamilias congaudens filio prodigo revertenti ad se, ait: Proferte stolam primam; per patremfamiliam intelligitur Deus Pater; per filium prodigum gentilis populus, qui abiit in regionem dissimilitudinis per peccatum, consequenter per fidem rediit ad Deum, et ei per baptismum data est prima stola, id est innocentiae status. Dicitur corpus quod est quasi animae vestimentum, unde legitur de martyribus quod laverunt stolas suas in sanguine Agni, id est mundaverunt corpora sua per martyrium imitando Christum. Dicitur glorificatio animae post mortem; unde legitur in lib. Sapientiae de secundo judicio quod stola gloriae induit eum Dominus. Dicitur glorificatio corporis, unde legitur quod in resurrectione sancti induentur duplici stola, id est glorificatione corporis et animae, ad quam stolam corporis significandam angelus in resurrectione Christi apparuit in stola candida.
 
 
-[0957C] {#pl.210.0957c}
+[957C] {#pl.210.957c}
 Stragulum est vestis vario colore distincta vel vestis dupliciter, unde legitur in lib. Regum quod Asahel tulit stragulum, infudit aquam et expandit super faciem Benadad aegrotantis, etc. Dicitur bonum opus Ecclesiae charitate firmatum, unde legitur in Proverbiis: Stragulatam vestem sibi fecit, id est bonis operibus se ornavit.
 
 
-[0957D] {#pl.210.0957d}
+[957D] {#pl.210.957d}
 Stratum proprie. Dicitur lectus cui apponitur vestium cumulus. Dicitur sensualitas, unde David: Lacrymis meis stratum meum rigabo, id est amaritudine poenitentiae sensualitatem irrigabo, id est fertilem faciam quae prius erat arida a bonis operibus. Dicitur cumulus peccatorum, quia in strata solet exponi vestimentorum cumulus; per stratum figuratur multitudo peccatorum, unde sic exponi potest praedicta auctoritas: Lacrymis meis stratum meum rigabo, id est lacrymis dissolvam cumulum peccatorum. Dicitur caro propria, unde David Si ascendero in lectum strati mei, id est si acquievero carni, quasi dicat: Non acquiescam; ideo dicit ascendere, quia res privata superbos facit. Dicitur dextera Dei Patris, unde sic potest exponi praefata auctoritas ut sint verba Christi qui dicat: Intravit David, id est Christus dicens: Si introiero in tabernaculum domus meae, scilicet coelestis habitationis; tabernaculum enim est coelestis habitatio, et si ascendero in lectum strati mei, id es ad dexteram Patris ubi est requies, id est finis laborum donec Ecclesia sancta praedicatione fulta sit; aposioposis est, quasi dicat: Non amplius non credatur mihi. Dicitur humana natura, unde David: Universum stratum ejus versasti in infirmitate ejus, id est totam humanam naturam exposuisti miseriae. Dicitur mundana felicitas, unde sic exponi potest praedicta auctoritas: Universum stratum ejus versasti in infirmitate ejus, id est hominis mundanam felicitatem provide convertisti in angustias ejus. Dicitur etiam aliquid terrenum bonum quod infirmus tenet, bonus sibi eligit in quo pauset, unde uxor bona cum laborem mentis in Deum non posset tollere 30 ; sed Deus volens nos non habere amorem nisi aeternae vitae, delectationibus miscet amara et vertit in infirmitatem nostram.
 
 
-[0958B] {#pl.210.0958b}
+[958B] {#pl.210.958b}
 Strophaea dicitur conversio, inde dicuntur insulae quae natant et convertuntur. Dicitur nova intentio, unde in hymno sancti Nicolai: O nova Jacob strophaea, contra diabolum, contra luxuriam dedit filiabus tria poma aurea, quarum pater eas prae inopia volebat exponere meretricio.
 
 
-[0958C] {#pl.210.0958c}
+[958C] {#pl.210.958c}
 Struthio proprie. Dicitur hypocrita, unde Job: Penna struthionis est similis pennae herodii et accipitris, hoc superius expositum est. Dicitur Ecclesia a fidelibus deserta, unde dicitur quod Ecclesia est quasi struthio in deserto. Dicitur Synagoga, quae alas legis habet, sed corde in infimis repens nunquam se ad alta sublevat. Per herodium vero et accipitrem antiqui Patres exprimuntur, quia ad ea quae intelligenda erant prospicere valuerunt. Penna vero struthionis est similis pennae herodii et accipitris, quia Synagogae vox priorum doctrinam loquendo tenuit, sed vivendo nescivit; unde ad hanc expositionem potest referri praedicta auctoritas. Dicitur gentilitas, unde Dominus ait per prophetam: Glorificavit me bestia, agri dracones et struthiones: Bestiae namque agri, dracones et struthiones Deum glorificant, cum gentiles per fidem Deum exaltant, quos et propter malitiam draconum exprobrat et propter hypocrisim vocabulo struthionum notat. Dicitur ipsa hypocrisis, unde Isaias: Erit cubile draconum et pascua struthionum, per dracones malitia, et per struthiones hypocrisis designatur; struthio speciem volandi habet, sed non usum, quia hypocrisis cunctis intuentibus imaginem de se sanctitatis insinuat, sed tenere vitam sanctitatis ignorat. In perversa mente draco cubat et struthio pascitur, quia et latens malitia callide tegitur, et intuentium oculis simulatio sanctitatis antefertur.
 
 
-[0959A] {#pl.210.0959a}
+[959A] {#pl.210.959a}
 Stylus, proprie. Dicitur modus loquendi, unde secundum auctores distinguuntur tres styli, scilicet humilis, mediocris et altilogus. Dicitur ordinatio sive dispositio, unde Job: Quis mihi det ut exarentur in libro stylo ferreo, id est dispositione immutabili; et alibi legitur quod peccatum Judae scriptum est stylo ferreo. Et in Martiano legitur quod patriarchae scribebant stylo adamantino.
 Sub praepositio aliquando adjungitur accusativo, aliquando ablativo quando actio adjungitur. Notat locum. Notat etiam protectionem, unde Dominus: Jerusalem, Jerusalem, quoties volui congregare, etc., sub alas et noluisti. Quandoque adjungitur ablativo et similiter notat locum, unde dicitur omnia quae sub ipso erant replebant templum; similiter notat protectionem, unde David: Sub umbra alarum tuarum. Aliquando subjectionem, unde Psalmista: Omnia subjecisti. Eisdem modis sumitur subtus vel subter.
 
 
-[0959B] {#pl.210.0959b}
+[959B] {#pl.210.959b}
 Subducere notat supponere, unde: Et nos quandoque manum ferulae subduximus. Notat trahere vel ducere, unde in Evangelio: Subductis ad terram navibus.
 Subire, proprie. Notat supponere, unde legitur in Mach.: Et Eleazarus subiit elephantem, id est sub elephante se supposuit. Notat in mentem venire, unde solet dici: Subiit hoc animum meum. Notat sustinere, unde solet dici: Iste subiit hoc magnum opus.
 
 
-[0959C] {#pl.210.0959c}
+[959C] {#pl.210.959c}
 Subjicere notat supponere, unde David: Omnia subjecisti sub pedibus ejus. Notat respondere, unde: Subjicit Phebia Mancho. Pronomen est apud dialecticos etiam res de qua fit sermo in locutione. Dicitur subjici locutioni vel praedicato, unde et subjectum dicitur.
 Sublime dicitur superbum, unde in Proverbiis: Sublimium colla propria virtute calcavi, et in lib. Reg.: Nolite multiplicare loqui sublimia, gloriantes. Dicitur celsitudo aeternae beatitudinis, unde in Canone missae legitur: Jube haec perferri per manus sancti angeli tui in sublime altare tuum.
 Subsannare notat deridere. Notat Judaeos per mundum dispergere, unde in Psalmo: Qui habitat in coelis irridebit eos, Dominus subsannabit eos. Irrisit Christus Judaeos quando, positis custodibus, surrexit. Subsannavit quando per mundum sunt dispersi. Solet autem fieri irrisio bucca quasi sinna. Subsannamus naso, rugando nasum, quia sanna ruga dicitur, et minus irrisio quam subsannatio.
 
 
-[0959D] {#pl.210.0959d}
+[959D] {#pl.210.959d}
 Subsellia dicuntur sedes, unde Juvenalis de Statio loquens, ad cujus libri recitationem multi Romani convenerant, ita ut sedes videretur frangi ait: . . . . . Fregit subsellia versu quasi dicat: Tot conveniunt ad audiendum versus Statii quod sedes in quibus sedebant Romani frangebantur vel frangi videbantur. Dicitur ordo angelicus qui dicitur throni, unde in sequentia: Ad celebres rex coelice dominantia numina divinaque subsellia.
 
 
-[0960A] {#pl.210.0960a}
+[960A] {#pl.210.960a}
 Substantia, proprie, dicitur res existens ab aliis rebus propria qualitate distincta, unde in lib. Praedicamentorum: Prima substantia est quae proprie et principaliter dicitur substantia, et secundum hunc sermonem aequipollet huic nomini hypostasis, et secundum hoc transfertur cum divina, ut aliqua persona in divinis dicatur substantia vel hypostasis, secundum quod Hieronymus tres personas vocat tres hypostases sive tres substantias. Transumitur ad substantialem proprietatem sive substantialem naturam, unde Boetius ait quod hominem ingredi substantiam est ipsum ingredi speciem specialissimam. Idem etiam ait. Speciem esse substantiam suorum individuorum, et secundum hanc significationem aequipollet huic nomini usiosis, unde substantiales differentias reponendas esse inter usiones, id est inter substantiales proprietates. Transumitur hoc nomen substantia ad significandum hoc genus generalissimum praedicamenti, unde Porphyrius: Substantia est quiddam et ipsa est genus, et secundum hoc aequipollet huic nomini usia, propter quod transfertur ad significandum communem naturam trium personarum ut divinitas dicitur usia sive substantia; unde Christus dicitur gigas geminae substantiae et tres personae dicuntur esse unius substantiae homousion et non homohypostasion, id est unius substantiae, non unius personae. Dicitur possessio, unde in Evangelio introducitur filius prodigus loquens ad patrem in hunc modum: Da mihi portionem substantiae quae mihi contingit, id est possessionem vel haereditatem. Dicitur fides, unde Apostolus: Fides est substantia sperandarum rerum, argumentum non apparentium, id est illud per quod speranda subsistunt in nobis. Dicitur virtus evadendi passionem, unde Christus: Infixus sum in limo profundi, id est profunda infirmitas humanae naturae, et non est substantia, id est in me non est virtus carnis ad evadendum passionem. Dicitur stabilitas, unde sic potest exponi praedicta auctoritas: Non est mihi substantia, id est stabilitas vitae.
 
 
-[0960C] {#pl.210.0960c}
+[960C] {#pl.210.960c}
 Sudarium, proprie. Dicitur intelligentia vel amor terrenorum, unde in Evangelio legitur de nequam servo qui abscondit pecuniam domini sui in sudario. Ille pecuniam domini sui abscondit in sudario qui negligenter praedicat verbum Dei vel amore terrenorum tacet. Dicitur etiam pannus, quo mediante, sudor faciei abstergitur.
 
 
-[0960D] {#pl.210.0960d}
+[960D] {#pl.210.960d}
 Sudor, proprie. Dicitur labor quia ex labore provenit sudor, unde in Gen.: In sudore vultus, id est vesceris pane, id est dixit Deus Pater ad Adam.
 Sufferre notat pati, unde Jac.: Beatus vir qui suffert tentationem. Notat auferre, unde Maria Magdalena Christum putans hortulanum ait: Domine, si sustulisti eum, dicito mihi. Notat implere, unde legitur quod discipuli Christi de fragmentis quae remanserant sustulerunt duodecim cophinos; potest tamen ibi poni sufferre pro deferre.
 Suggilare notat strangulare et dicitur ex sub et gula, quasi sub gula manum ponere. Beda tamen dicit quod hoc verbum suggilare descendit ab hoc verbo sugo, gis, et est tractum a lamiis quae sugendo necant parvulos. Dicitur manifestare, unde iniquus judex ait de vidua: Ne veniens suggilet me, id est infestet.
 
 
-[0961A] {#pl.210.0961a}
+[961A] {#pl.210.961a}
 Sulcus, proprie. Dicitur aliquis bene excultus vomere linguae, unde Job: Si adversum me terra clamat et cum ea sulci ejus deflent. Terra nullis operibus exculta plerumque ad usum hominum aliquod alimentum profert, exarata vero fruges ad satietatem parit. Ita sunt nonnulli qui, nullo exhortationis vomere proscissi, quaedam dona, quamvis minima, tamen ex semetipsis proferunt quasi terra nondum arata. Sunt vero nonnulli qui ad audiendum sanctam praedicationem semper intenti sunt, a priori mentis duritia quasi quodam linguae vomere scissi, semina exhortationis accipiunt et fruges boni operis, per sulcos voluntariae afflictionis reddunt. Contingit autem ut hi qui praesunt aliquando subjectis noceant qui prodesse debuerant, quod cum rudes quique conspiciunt, commoti contra rectorem murmurant, nec inde proximis varie compatiendo dolent. Cum vero hi qui jam locutionis aratro attriti sunt, et ad fruges boni operis exculti, gravari vel in minimis innocentes aspiciunt, per compassionem protinus ad lamenta vertuntur. Omnis ergo qui praeest, si perversa in subditis exerceat, contra hunc et terra clamat, et sulci deflent, quia contra ejus injustitiam rudes in murmurationis vocem prorumpunt; sed perfecti pro pravo ejus opere sese in fletibus affligunt.
 
 
-[0961C] {#pl.210.0961c}
+[961C] {#pl.210.961c}
 Sulphur, proprie. Dicitur fetor pravorum operum, unde David: Pluit super peccatores laqueus ignis et sulphur. Dicitur infernalis fetor, unde in Daniele legitur quod de fornace egrediebatur ignis et sulphur.
 Sum proprie significat rei essentiam, unde et verbum substantivum dicitur, quia institutum est ad servandum substantialem rei naturam, unde dicitur inpracticon, id est sine motu, quia substantialem significat naturam quae in motu non est. Aliquando significat divinam naturam, unde in Exod.: Qui est misit me ad vos. Aliquando immutabilitatem rei, unde Boetius in secundo prologo in Arithmetica: Sapientia est eorum quae sunt suique immutabilem substantiam sortiuntur, comprehensio veritatis, id est proprietates quas in se habet sunt immutabiles; quae enim mutantur a subjectis habent. Aliquando notat aeternam Dei praecognitionem, unde in Evangelio: Quod factum est in ipso erat. Aliquando causam materialem, secundum quod dicitur quod omnes sumus in Adam. Aliquando Deo adhaerere per gratiam, unde Apostolus: Qui vocat ea quae non sunt, id est peccatores qui Deo non adhaerent per gratiam, tanquam ea quae sunt, id est tanquam eos qui adhaerent. Notat videri esse, unde sic potest exponi praedicta auctoritas apostoli: Qui vocat ea quae non sunt, id est gentiles qui nihil esse reputabantur, tanquam ea quae sunt, id est tanquam Judaeos qui aliquid videbantur esse. Aliquando notat eventum, unde Boetius: Fuit quando non fuit tempus. Aliquando esse sumitur pro pertinere, unde dicitur: Tuum est hoc facere, id est ad te pertinet.
 
 
-[0962A] {#pl.210.0962a}
+[962A] {#pl.210.962a}
 Super vel supra multipliciter sumitur. Aliquando notat locum, unde in Evangelio: Statuit eum super pinnaeulum templi. Aliquando notat praeeminentiam, unde David: Desiderabilia super aurum et lapidem pretiosum. Aliquando ponitur pro juxta, unde Psalmista: Super flumina Babylonis. Aliquando ponitur pro praeter, ut si dicamus: Super praedictos, et alius fecit hoc, id est praeter praedictos. Aliquando ponitur pro pro, unde in Evangelio: Filiae Israel, nolite flere super me, sed super filios vestros, id est pro vobis. Aliquando pro apud, unde Psalmista: Super inimicos meos factus sum opprobrium et vicinis meis valde. Aliquando notat oppressionem, unde David: Pluit super peccatores laqueos, etc., id est in eorum onus vel oppressionem; et alibi: Sanguis ejus super nos et super filios nostros. Aliquando notat materiam, juxta quod solet dici: Augustinus super Joannem, Hieronymus super Matthaeum, id est Matthaeus est materia Hieronymi et Joannes est materia tractatus Augustini. Aliquando adjungitur ablativo et tunc ponitur pro de vel pro pro, unde David: Super misericordia tua et veritate tua, id est de misericordia tua qua impios vertis, id est peccantibus parcis; et de veritate tua qua non venientes judicas et bonis promissa praemia restituis. Aliquando haec dictio super vel supra ponitur adverbialiter et ponitur pro valde, unde poeta: O mihi sola mei super Astyanactis imago! id est valde imago; Priscianus tamen dicit ibi esse antecisionem et subtractionem dictionis a composita dictione, ut super ponatur pro superest. Aliquando ponitur pro aliter, unde in Apostolo legitur: Ne quis infletur prae aliquo supra quam scriptum est, id est aliter quam scriptum est, et sic ponitur ibi supra pro aliter. Aliquando notat locum, unde in Evangelio: Erat autem supra piscina quinque porticus habens, id est in superiori loco; vel ponitur ibi super pro praeter, ut sit sensus: Erat autem supra probatica piscina, id est praeter alia lavatoria. Erat ibi piscina in qua abluebantur hostiarum membra, unde probatica dicebatur a probaton quod ovis vel pecus interpretatur.
 
 
-[0962D] {#pl.210.0962d}
+[962D] {#pl.210.962d}
 Superare proprie super esse, unde Dominus ait. Colligite quae superaverunt fragmenta ne pereant.
 Superbia, proprie; unde David: Superbia eorum qui te oderunt. Dicuntur divitiae, unde in Epistola canon.: Nunc autem exsultatis in superbiis vestris, id est divitiis.
 Supercilium, proprie. Dicitur etiam superbia, quia elevatio supercilii solet significare superbiam, unde Sedulius: Pone supercilium si te cognoscis amicum, alibi legitur quod multa sunt apud Judaeos de supercilio Pharisaeorum. Dicitur summitas rei, unde est summitas montium solet dici supercilium; quia, sicut supercilium est in superiori parte corporis, ita sublimitas montis in superiori parte, juxta quod dici solet: Ista civitas sita.
 
 
-[0963A] {#pl.210.0963a}
+[963A] {#pl.210.963a}
 Superliminare proprie. Dicitur mentis intentio, unde per Moysen de comestione agni dicitur: Sument de sanguine agni et ponent super utrumque postem, et in superliminaribus domorum, in quibus comedent illum. Sanguis quippe ponitur super utrumque postem, quia non solum ore corporis sed etiam ore cordis sanguis Christi hauritur. In utroque poste est positus, quando sacramentum passionis illius cum ore ad redemptionem sumitur, ad imitationem quoque intenta mente cogitatur. Per domos mentes nostras accipimus in quibus per cogitationem inhabitamus; cujuslibet domus superliminare est ipsa intentio quae praevia actioni. Qui igitur intentionem cogitationis suae ad imitationem passionis dirigit, in superliminari domus Agni passionem ponit. Vel domus nostrae sunt ipsa corpora, in quibus, dum vivimus, habitamus; et in superliminari domus agni sanguinem ponimus, quia crucem passionis ejus in fronte portamus.
 
 
-[0963B] {#pl.210.0963b}
+[963B] {#pl.210.963b}
 Supplantare est pedem ponendo super planta alterius eum ad terram dejicere. Notat impedire, unde David: Qui cogitant supplantare gressus meos, etc. Notat decipere, unde in Gen. Esau ait de Jacob: Supplantavit enim me in altera vice, id est decepit.
 Supponere proprie notat unam rem pro alia ponere, unde in Gen. legitur quod Jacob Laban supposuit Liam, id est loco Rachel posuit. Apud grammaticos est rem de qua est sermo aliae supponi.
 
 
-[0963C] {#pl.210.0963c}
+[963C] {#pl.210.963c}
 Surdus, proprie; non intelligens, unde Isaias: Et audient in die illa surdi verba libri, id est prius non intelligentes intelligent sacram Scripturam. Dicitur impediens ne audiat, unde David: Tanquam aspidis surdae et obturantis aures suas. Dicitur fingens se non audire, unde David: Ego tanquam surdus non audi.
 Surgere notat a somno peccati excitari, unde Paulus: Scientes quia hora est jam nos de somno surgere. Notat a mortuis excitari, unde ait Aug. [Evang.] de Christo: Surrexit, non est hic. Notat insurgere, unde in Evangelio: Tunc surrexerunt duo falsi testes, id est insurrexerunt.
 
 
-[0963D] {#pl.210.0963d}
+[963D] {#pl.210.963d}
 Sus, proprie. Dicitur haereticus; unde Sapientia dicit: Circulus aureus in naribus suis, mulier pulchra et fatua. Dicitur peccator, unde in Epist. canon. Petri legitur quod peccator est quasi sus in volutabro luti; quia, sicut sus mundam areae planitiem, campum floridum, prata virentia deserit, luto gaudet, sterquilinio studet, limo deliciatur, paludibus amicatur; sic homo peccator, paradisum aeternae beatitudinis deserens, in lutum luxuriae se dejicit, in volutabrum gulositatis se dimittit; et sicut sus paludibus amicatur, sic homo peccator limpidissimum fontem charitatis praeterit, in terreno affectu dimittitur, mundanarum divitiarum stercora amplexatur.
 
 
-[0964A] {#pl.210.0964a}
+[964A] {#pl.210.964a}
 Suscipere. Notat sibi unire, unde Psalmista: Tu autem susceptor meus es; verba sunt humanae Christi naturae quam Filius Dei sibi univit. Notat a mortuis suscitare, unde Christus ait ad Patrem: Quoniam suscepisti me, id est a mortuis suscitasti. Notat ad se capere, unde Stephanus dixit: Domine, suscipe spiritum meum. Notat glorificare, unde David: Exsurrexi, quoniam Dominus suscepit me, etc.
 Suscitare proprie. Notat exaltare, unde Psalmista: Suscitans a terra inopem. Notat inspirare, unde Dominus in Dan.: Suscitavit spiritum pueri junioris, cui nomen Daniel: Notat etiam a mortuis excitare, unde Deus Pater dicitur Filium suscitasse a mortuis.
 
 
-[0964B] {#pl.210.0964b}
+[964B] {#pl.210.964b}
 Sustinere, proprie; exspectare; unde in Psalmista: Sustinui te tota die; et alibi: Sustine te paululum. Notat in necessariis providere, juxta quod solet dici: Iste sustinet illum.
 Susurrium dicitur murmur. Dicitur detractio, unde in Paulo susurrones dicuntur detractores. Dicitur occulta Dei inspiratio, unde propheta: Suscepit auris mea venas susurri ejus.
 Sycomorus est arbor similis ficui, unde sycomorus quasi ficus fatua, quia similis est ficui non in fructibus sed in foliis, unde legitur de Zachaeo quod ascendit arborem sycomorum. Dicitur etiam fragilis, unde Isaias: Sycomoros succiderunt, sed cedros immutabimus.
 
 
-[0964C] {#pl.210.0964c}
+[964C] {#pl.210.964c}
 Symbolum, signum, unde Dionysius in Hierarchia, similitudines quae transferuntur a terrenis ad coelestia vocat symbolicas. Dicitur sacramentum, unde Augustinus super illum locum: Nisi quis renatus fuerit ex aqua et Spiritu sancto, vocat symbolum. Dicitur collatio in qua simul plures portiones ad convivandum ponuntur, et dicitur symbolum a sin quod est simul, et bolus, boli, quod est portio, quoniam unusquisque ponit ibi portionem suam. Dicitur sermo in quo continentur diversi fidei articuli, unde dicitur: Nicaenum symbolum vel apostolicum.
 
 
-[0964D] {#pl.210.0964d}
+[964D] {#pl.210.964d}
 Synodus dicitur conventus fidelium ad aliud novum statuendum vel innovandum vel derogandum vel abrogandum, unde Nicaena synodus dicitur. Dicitur conjunctio aliarum rerum, unde: Luna directe supposita soli, sol et luna in eadem synodo conjuncti.
 
 ### T
 T
 
 
-[0963] {#pl.210.0963}
+[963] {#pl.210.963}
 Tabernaculum, proprie; praesens Ecclesia, unde in Psalmista: Quis habitat in tabernaculo tuo? Tabernaculum fit ad tempus non ad permanendum; tabernaculum militantium; vel peregrinantium est tabernaculum variis turbinibus exponitur et procellis; unde eleganter tabernaculum Ecclesia militans figuratur, quae non habet hic manentem civitatem, quae contra visibiles et invisibiles hostes militat, quae variis procellis tentationum et tribulationum exponitur. Dicitur Ecclesia triumphans vel beatitudo aeterna, unde Dominus: Facite vobis amicos de mammona, etc., recipiant vos in aeterna tabernacula. Dicitur humana Christi natura, quae eisdem rationibus dicitur tabernaculum quibus et praesens Ecclesia, unde David: In sole posuit tabernaculum suum. Dicitur conventus malorum, unde in Cant.: Nigra sum, sicut tabernacula Cedar. Dicitur corpus humanum, unde: Certum sum quod volox est depositio tabernaculi mei. Dicitur Synagoga, unde David: Diligit Deus portas Sion super omnia tabernacula Jacob, id est Ecclesiam super Synagogam. Dicitur habitaculum mentis, unde Job in persona Ecclesiae: Quis mihi tribuat ut sim sicut fui in diebus adolescentiae meae, quando secreto Deus erat in tabernaculo meo. Parvula fuit Ecclesia tempore Abel, adulta vero tempore gratiae, quando multos generavit in fide; ut ergo Ecclesia demonstret quantum intus proficeret tempore gratiae, ait: Quando secreto Deus erat in tabernaculo meo, id est in mentis meae habitaculo. Dicitur cognitio, unde: Ignis consumit tabernacula eorum qui munera libenter accipiunt. Sicut enim corpus in tabernaculo, sic mens habitat in cogitatione; sed ignis tabernacula devorat, cum aestus avaritiae cogitationes devastat. Dicitur aedificatio terrenae felicitatis, unde Job: Tabernaculum impiorum non subsistet. Tabernaculum construitur ut ab aestu corpus et frigore defendatur. Tabernaculum enim terrenae felicitatis aedificationem significat, ad quam multiplicandam reprobi laborant, ut se a praesentis vitae necessitatibus quasi ab aestu et imbribus defendant, sed talis aedificatio peribit.
 
 
-[0965C] {#pl.210.0965c}
+[965C] {#pl.210.965c}
 Tabes proprie. Dicitur peccatum, unde legitur quod Adam tabe peccati totum genus humanum infecit, etc.
 Tabescere notat putrescere. Notat condolere, unde in Psalmo: Tabescere me fecit zelus meus. Notat etiam siccari ab humore virtutum et cognitionis divinae, unde Psalmista: Tabescere fecisti sicut araneam.
 Tabula proprie. Dicitur etiam cor humanum, unde dicitur quod Vetus Testamentum scriptum fuit in tabulis lapideis, Novum in tabulis cordis. Dicitur poenitentia, de qua dicitur quod est secunda tabula post naufragium; per naufragium intelligitur peccatum primum, ergo naufragium originale peccatum, in quo naufragatur parvulus, post quod quasi prima tabula occurrit baptismus. Et hoc est dictum per quamdam similitudinem. Frequenter naufragus, fracta nave, adhaeret tabulae navis et sic evadit; sic homo per baptismum originalis peccati naufragium [evadens], sequitur aliud naufragium per actuale peccatum, in quo locum habet quasi secunda tabula poenitentiae. Alii dicunt quod naufragi solebant alligare collo tabulam in qua descriptus erat naufragii status, ut videntes moverent ad misericordiam; et sic prima tabula post naufragium est baptismus: omnis enim discretus et adultus antequam suscipiat baptismum tenetur confiteri peccatum suum et sic describere naufragium suum. Similiter postquam passus est recidivum, occurrit poenitentia per quam debet confiteri peccata sua.
 
 
-[0966A] {#pl.210.0966a}
+[966A] {#pl.210.966a}
 Taedere, proprie, unde Paulus: Ita gravati sumus ut taedeat nos vivere. Notat etiam dolere, unde Marcus: Coepit Jesus pavere et taedere.
 Talentum genus est ponderis. Dicitur poena aeterna, unde Joannes: Et grando magna sicut talentum descendit de coelo in terram. Eleganter poena aeterna dicitur talentum, quia unicuique reproborum reddetur secundum meritum, etc. Dicitur sensus hominis vel intellectus, unde legitur de patrefamilias qui dedit uni suorum quinque talenta, alii vero duo, alii unum; per quinque talenta intelliguntur quinque sensus corporis qui homini data sunt ad hoc, ut eis homo bene utatur. Similiter per duo talenta ratio et intellectus qui homini dantur, ut eis bene regatur; per unum talentum tantummodo intellectus designatur.
 
 
-[0966B] {#pl.210.0966b}
+[966B] {#pl.210.966b}
 Talis aliquando ponitur demonstrative, aliquando relative et significat qualitatem rei Aliquando significat divinam naturam; unde Athanasius: Qualis Pater, talis Filius.
 Tantus aliquando ponitur relative, aliquando demonstrative et significat continuam quantitatem. Significat etiam discretam quantitatem; unde in Evangelio: Sed haec quid inter tantos? id est inter tot. Aliquando significat naturam divinam, ut si dicam: Quantus Pater, tantus Filius.
 Taurus proprie. Dicitur grex Sichimitarum qui, propter superbiam, vel principatum, vel luxuriam dictus est taurus; unde in Gen.: Simeon et Levi, in consilium vestrum non veniat anima mea. Sequitur: Suffoderunt murum; alia littera habet: Enervaverunt taurum, quod intelligendum est de rege Sichen quem interfecerunt Simeon et Levi. Dicitur Christus qui pro nobis est immolatus; unde praemissa auctoritas sic potest exponi: Simeon et Levi enervaverunt taurum, quia de Simeon et Levi qui machinati sunt in mortem Christi. Dicitur Judaeus propter pinguedimem carnalis sensus vel superbiae, quae tauro comparatur; unde David: Tauri pingues obsederunt me. Dicitur haereticus, qui similis est tauro in superbia; unde Psalmista: Congregatio taurorum in vaccis populorum, quia ad hoc conveniunt haeretici ut decipiant simplices, qui per vaccas significantur. Dicitur sanctus, qui Christo immolatur spiritualiter sicut taurus antiquitus Deo immolabatur; unde in Evangelio: Tauri mei et altilia occisa sunt, quasi dicat: Patrum praecedentium mortes aspicite et remedia vitae vestrae cogitate; per tauros sancti intelliguntur qui pro Christo Domino passi sunt.
 
 
-[0966D] {#pl.210.0966d}
+[966D] {#pl.210.966d}
 Taxus dicitur arbor de qua, et apud Ovidium et apud Virgilium fit sermo, quae habet acuta folia et pungitiva et viret in hieme. Etiam dicitur animal quod alio nomine dicitur melos vel melota.
 Tectum, proprie; coelum empireum; unde de Christo dicitur in David: Tanquam passer solitarius in tecto; quia solus Christus cum suis ascendit in empireum coelum. Dicitur mundus, unde Psalmista: Fiat sicut fenum tectorum; fenum enim tecti gloriam mundi significat. Dicitur animus qui est in homine quasi tectum superius in domo; unde Dominus: Qui sunt in tecto non descendant aliquid tollere de domo, id est qui excedunt carnis actus non redeant ad illos. Dicitur mortalitas, unde dicitur quod in spirituali aedificio historia fundamentum jacit, allegoria aedificat parietes, tropologia tectum consummat.
 
 
-[0967A] {#pl.210.0967a}
+[967A] {#pl.210.967a}
 Tegmen, proprie. Dicitur protectio, unde David: Filii autem hominum in tegmine alarum sperabunt.
 Tela, proprie. Dicitur vita praesens, unde Job: Dies mei velocius transierunt quam a texente tela succiditur, et consumpti sunt absque ulla spe. Dicitur series peccatorum, unde propheta: Ordiremini telam et non per spiritum meum, ut adderetis peccatum super peccatum. Dicitur aeterna damnatio, unde Isaias: Et telam quam orditus sum super omnes gentes.
 
 
-[0967B] {#pl.210.0967b}
+[967B] {#pl.210.967b}
 Telonium est locus in quo vectigal recipitur. Est etiam officium recipiendi vectigalia, unde legitur quod Christus vidit Matthaeum sedentem in telonio, in tali loco vel tali deputatum officio.
 Temperantia est rerum concordia. Dicitur virtus qua quis resistit illecebris, secundum quam significationem assignantur quatuor virtutes cardinales, scilicet prudentia, fortitudo, temperantia, justitia.
 Tempestas, proprie. Dicitur seditio, unde Psalmista: Exspectabam eum qui salvum, etc., et tempestate, id est seditione. Dicitur judicatio vel sententia aequitatis, vel tempestas a simili, quia improvisa veniet in die judicii et subito rapiet, unde David: Et in circuitu ejus tempestas valida, id est in sanctis et angelis ejus; circuitus enim sunt angeli et sancti qui cum ipso Christo sedentes judicabunt.
 
 
-[0967C] {#pl.210.0967c}
+[967C] {#pl.210.967c}
 Templum, proprie. Dicitur Ecclesia militans, unde Apostolus: Templum Dei sanctum est quod estis vos. Dicitur anima justi, unde David: Dominus in templo sancto suo. Dicitur Christus, unde David: Exaudivit de templo sancto suo vocem meam. Dicitur mundus, unde Isaias: Et ea quae sub ipso erant replebant templum, id est opera ejus replebant mundum. Dicitur humana Christi natura, unde Dominus: Solvite templum hoc. Dicitur vita aeterna, unde David: Adorabo ad templum sanctum tuum in timore tuo.
 
 
-[0967D] {#pl.210.0967d}
+[967D] {#pl.210.967d}
 Tempus, proprie. Dicitur distinctio temporis, unde dicitur de stellis quod erunt in signa serenitatis et tempestatis et tempora, id est distinctiones temporum. Dicitur varietas rerum, unde de damnatis in Psalmo dicitur: Erit tempus eorum in saecula; unde in Job: Qui transibunt de calore ignium ad algorem nivium; et in Apoc. legitur angelus jurasse quod amodo non erit tempus apud salvatos, id est rerum varietas; amodo perfecta uniformitas. Dicitur temporis opportunitas, unde Tullius dicit argumentum trahi a tempore, id est a temporis opportunitate. Dicitur aer, quia secundum qualitates aeris distinguntur tempora anni; unde dicitur tempus esse serenum vel nubilum. Aliquando restringitur ut tantum sumatur in designatione anni, unde legitur quod Antichristus regnabit per tempus et tempora et dimidium temporis, id est per unum annum et duos cum dimidio, id est per tres annos et dimidium.
 
 
-[0968A] {#pl.210.0968a}
+[968A] {#pl.210.968a}
 Tendere, proprie. Notat inflectere, unde David: Arcum suum tetendit et paravit illum.
 Tenebrae, aliquando tenentur negative, unde in Gen.: Tenebrae erant super faciem abyssi, id est nondum erat lux. Dicitur lamentum poenitentiae, unde Job: Dies illa vertatur in tenebras; in tenebras diem vertimus, cum, nosmetipsos districte punientes, ipsa delectationis pravae blandimenta per strictae poenitentiae lamenta cruciamus. Dicitur adversitas, unde de haereticis: Perfodunt in tenebras domus. Domus conscientia in qua quodammodo habitat anima in tenebris; ergo domus perfodunt haeretici, quia bonorum mentes ex ipsa eorum corrumpere adversitate moliuntur. Dicitur vita praesens, unde in Job: Et sic in tenebris quasi in luce ambulant. Recte vita praesens dicitur tenebrae in qua alienae conscientiae non videntur. Lux vero aeterna patria est in qua cordium manifestabuntur abscondita. Impii ergo sic in tenebris quasi in luce ambulant; quia sic in praesenti caecitate laeti sunt ac si jam aeternae patriae luce perfruantur. Dicitur qualitas aeris, unde in catalogo creaturarum: Benedicite lux et tenebrae Domino. Dicitur caligo ignorantiae, unde Isaias: Populus qui sedebat in tenebris. Dicitur tenebratio peccatorum, unde Isaias: Et tenebrae operient terram. Dicitur carentia summi boni, unde in Evangelio: Projicite eum in tenebras exteriores. Dicuntur daemones per peccatum obtenebrati, unde in Gen.: Vocavitque lucem diem et tenebras noctem. Dicitur incomprehensibilitas, unde David: Posuit tenebras latibulum suum. Dicuntur peccatores, unde in Psalmo: Tu es qui illuminas lucernam meam, Deus meus, illumina tenebras meas. Dicitur horribilitas inferni, unde Job: Vadam ad terram tenebrosam et opertam mortis caligine; et alibi: In tenebris stravi lectum meum.
 
 
-[0968D] {#pl.210.0968d}
+[968D] {#pl.210.968d}
 Tenere, proprie. Notat observare vel custodire, unde Joannes: Tene quod habes. Notat amplecti per gratiam, unde in Cant.: Tenui eum nec dimittam. Notat valere, unde solet dici: Sententia haec non tenet, id est non valet, vel nullius est roboris vel vigoris.
 Tenerum, proprie. Dicitur etiam novellum, unde Virgilius:
 Nescio quis teneros oculus mihi fascinat agnos. Dicitur humile, unde legitur de David quod fuit tenerrimus ligni vermiculus.
 Tentare idem est quod probare, unde in Gen.: Tentavit Deus Abraham. Dicitur malum suggerere, unde diabolus dicitur tentare hominem. Notat allicere, unde in Apostolo caro nostra dicitur nos tentare; et alibi: Tentatio vos non apprehendat nisi humana. Notat etiam insidiari, unde David: Ubi tentaverunt me patres vestri, unde solet dici quod Deus tentat ut probet, diabolus ut decipiat, caro ut alliciat, homo ut cognoscat.
 
 
-[0969A] {#pl.210.0969a}
+[969A] {#pl.210.969a}
 Tentorium, proprie. Dicitur conventus malorum, unde propheta: Pro iniquitate vidi tentoria Aethiopiae, id est secreta malorum. Tenuis dicitur etiam vilis, unde poeta In tenui rara est facundia panno. Dicitur etiam subtilis, unde solet dici quod pinguis venter non generat tenuem sensum.
 Tepidus, proprie. Dicitur ille qui recedit a fide, unde Joannes: Utinam calidus esses aut frigidus; sed quia tepidus es, evomam te ab ore meo; frigidus est qui nunquam fuit in fide, calidus qui mansit in fide et bono opere, tepidus qui recedit a fide.
 
 
-[0969B] {#pl.210.0969b}
+[969B] {#pl.210.969b}
 Terminus proprie dicitur finis rei, et est terminus extra sumptus, et terminus intra sumptus. Terminus extra sumptus dicitur illud quod distinguit agrum ab agro vel terminat, ut lapis vel stipes. Sed terminus intra sumptus est extrema pars agri, unde propheta arguit eos qui adjungunt agrum agro usque ad terminum loci vel loci. Dicitur finis vitae, unde David: Terminum posuisti quem non transgredientur. Dicitur distinctio, unde legitur quod constituit terminos populorum juxta numerum filiorum Israel.
 Terra proprie mundana machina, unde Moyses: In principio creavit Deus coelum et terram, id est empireum coelum et mundanam machinam. Dicitur corporea substantia, unde Isaias: Coelum mihi sedes, terra autem scabellum pedum meorum; quia incorporea digniora sunt corporeis. Coelum quod significat incorporea dicitur esse sedes Dei; terra vero corporalia quae indigniora sunt dicitur scabellum pedum ejus. Dicitur subjecta plebs vel familia, unde: Si adversum me terra mea clamabat. Omnis qui Dominicam familiam regit et pro communi utilitate fidelibus plebibus praeest, in hoc jura regiminis in commissis sibi fidelibus possidebit, nihil aliud quam terram incolendam tenet. Dicitur terrena actio, unde ad iniquam mentem sub nomine filiae Babylonis per prophetam dicitur: Descende, sede in pulvere, filia Babylonis, sede in terra; per pulverem cogitationes accipimus, per terram terrenam actionem intelligimus. Reproborum enim mens prius ad prava cogitanda ducitur, postmodum ad facienda. Dicitur homo de terra plasmatus, unde dicitur: Terra es et in terram ibis. Dicitur aliquis terrenis intentus, unde in Gen. ad diabolum dicitur: Terram comedes omnibus diebus vitae tuae, id est terrenos tibi incorporabis. Dicitur caro humana, unde Job: Terra data est in manus impii. Dicitur sensualitas, unde in Gen.: Terra pariet tibi spinas et tribulos, id est sensualitas peccatorum punctiones et delictorum angustias. Dicitur sacra Scriptura, et secundum illam expositionem exponi potest praedicta auctoritas, scilicet: Terra pariet tibi, quia homo multis angustiis et doloribus acquirit sacrae Scripturae intellectum. Dicitur Synagoga, unde David: Propterea non timebimus dum turbabitur terra. Dicitur gentilis populus, unde Isaias: Sicut imber et nix descendit de coelo, et infundit terram, et germinare facit eam, etc., sic erit verbum. Dicitur virgo Maria, unde David: Veritas de terra orta, id est Christus de Virgine; et alibi: Aperiatur terra et germinet Salvatorem. Dicitur praesens Ecclesia, unde Psalmista: Benedixisti, Domine, terram tuam, haec est terra bona quae facit centesimum et sexagesimum et tricesimum fructum; et alibi: Misericordia Domini plena est terra. Dicitur praesens saeculum, unde David: In terra deserta et invia. Dicitur vita aeterna quae propter sui stabilitatem dicitur terra, unde Psalmista: Non sic impii, etc., a facie terrae. Dicitur infernus, unde Job: Vadam ad terram tenebrosam et opertam mortis caligine, etc.
 
 
-[0970B] {#pl.210.0970b}
+[970B] {#pl.210.970b}
 Terribilis idem est quod horribilis, unde Jac.: Quam terribilis est locus ille! Dicitur aliquis terrorem ostendens, unde David: Tu terribilis es et quis resistet, etc. Dicitur admirabilis, unde Psalmista: Quam terribilia sunt opera tua, Domine.
 Tersum dicitur purgatum. Dicitur purum, unde Plato speculum purius vocat tersius.
 Testa, proprie. Dicitur humana Christi natura, unde David: Aruit tanquam testa virtus mea, id est virtus humanae naturae meae roborata est passionis igne, sicut testa solidatur ignis calore. Dicitur utilitas, unde sic potest exponi praemissa auctoritas: Virtus mea aruit, id est viluit quantum ad hominum opinionem: tanquam testa; testa enim dicitur fragmen ollae quae ad nullos usus utilis est. Dicitur Vetus Testamentum, unde dicitur quod Novum Testamentum latebat in Veteri velut in testa.
 
 
-[0970C] {#pl.210.0970c}
+[970C] {#pl.210.970c}
 Testamentum. Dicitur promissio, unde in Luca: Ad faciendam misericordiam, etc., testamenti sui sancti. Dicitur passio Christi, unde David: Requirentibus testamentum ejus, id est qui requirunt passionem ejus per fidem et imitationem ejus. Quae eleganter dicitur testamentum, quia per eam confirmata est nobis aeterna haereditas. Dicitur lex evangelica, unde: Hic est sanguis Novi Testamenti, id est confirmator novae legis. Dicitur lex Mosaica, unde solet distingui inter Novum et Vetus Testamentum.
 
 
-[0970D] {#pl.210.0970d}
+[970D] {#pl.210.970d}
 Testimonium, unde in lege praeceptum fuit leprosis ut sanati se offerrent sacerdotibus in testimonium illis, id est in attestationem. Dicitur Spiritus sanctus, unde David: Testimonium Deo fidele. Spiritus sanctus dicitur testimonium Domini, quia per Spiritum sanctum Deus Pater sanctos testificatur esse suos, quia jam acceperunt per eum Spiritum sanctum. Dicitur divina promissio, unde secundum aliam expositionem: Testimonium Domini fidele, id est quia quidquid promittit persolvit; et alibi: Testimonia tua credibilia facta sunt nimis, Dicitur etiam creatura Dei quae perhibet Deo testimonium bonitatis et magnitudinis, unde David: Mirabilia testimonia.
 
 
-[0971A] {#pl.210.0971a}
+[971A] {#pl.210.971a}
 Testitudo (sic) est animal quoddam in testa, unde Avianus dicit: Pennatis avibus quondam testudo locuta est. Dicitur etiam tectum arcuatum, quod patet in Lucano.
 Tetragrammaton potest dici quaelibet dictio constans ex quatuor litteris, unde Theodolus: Tetragrammaton animo fari; antonomastice vero restringitur circa nomen ineffabile quod constat ex litteris joth, vau, he, et thet.
 Thalamus, proprie. Dicitur etiam uterus virginalis: in thalamo celebratur commercium, floribus ornatur, in eo secreta tractantur. Similiter in utero gloriosae virginis Mariae celebrata est unio duarum naturarum; ipsa enim ornata virtutibus, in ea completa mysteria; unde David: Tanquam sponsus procedens de thalamo suo. Dicitur Ecclesia; secundum significationem hanc exponi potest praedicta auctoritas. Tunc enim Christus tanquam sponsus processit de thalamo suo, quando praedicatores misit in mundum. Dicitur unio Christi et Ecclesiae, unde liber Canticorum dicitur epithalamium, id est canticum editum de thalamo Christi et Ecclesiae, id est de conjunctione. Dicitur mens humana, unde dicitur: Adorna thalamum tuum, Sion, id est, o homo, adorna virtutibus mentem tuam; in thalamo sponsus et sponsa foederantur sibique in amore junguntur, et ideo recte Ecclesia thalamus dicitur seu perfecta anima; quia ita per amorem sponso invisibili jungitur, ut ejus desiderio ardeat et nulla quae jam in mundo sunt concupiscat. Mens ergo quae jam talis est, nullam praesentis saeculi consolationem recipit, sed ad illam quam diligit medullitus suspirat, fervet, properat, anxiatur.
 
 
-[0971C] {#pl.210.0971c}
+[971C] {#pl.210.971c}
 Theophania dicitur Dominica apparitio, id est quam habent angeli et sancti de Deo in patria; unde et Joannes Scotus ait quod Deus in futuro videbitur per quasdam theophanias; quia, sicut sol videtur in aere mediante radio aeri commisto, sic divina natura per quamdam illuminationem qua mens hominis illuminabitur. Dicitur etiam illa Spiritus sancti Patris apparitio per vocem, per columbae speciem facta super Christum baptizandum.
 
 
-[0971D] {#pl.210.0971d}
+[971D] {#pl.210.971d}
 Thesaurizare, proprie. Notat accumulare, unde Apostolus: Qui thesaurizat sibi iram in die irae. Notat etiam mereri, unde in Evangelio: Thesaurizate vobis thesaurum in coelo.
 Thesaurus, proprie. Dicitur Christus, unde in Evangelio: Simile est regnum coelorum thesauro abscondito in agro. Ager sacra Scriptura, thesaurus Christus latens in ea. Dicitur Sapientia, unde Apostolus: Apud quem sunt thesauri sapientiae et scientiae absconditi; et alibi Paulus: Habemus thesaurum istum in vasis fictilibus. Dicitur vita aeterna, unde Dominus: Thesaurizate thesauros in coelo. Dicitur occulta causa, unde Psalmista: Qui producit ventos de thesauris suis, id est de occultis causis. Dicitur sacra Scriptura, unde David: Ponens in thesauris abyssos, id est de abyssis, obstinatis videlicet, eos convertendo ad fidem, facis thesauros tuos. Dicitur divina praeordinatio, unde David: Qui producit ventos de thesauris suis, id est de Ecclesia praedicatores mittit secundum divinam praeordinationem. Dicitur Ecclesia, unde secundum aliam expositionem: Qui producit ventos de thesauris suis, id est de Ecclesia praedicatores. Dicitur cor hominis, unde Dominus: Bonus homo de thesauro bono cordis sui profert bona sua. Dicitur desiderium coeleste, unde secundum aliam expositionem: Simile est regnum coelorum thesauro abscondito in agro. Ager in quo thesaurus absconditur est disciplina studii coelestis, quem profecto agrum venditis omnibus comparat, qui voluptatibus carnis renuntians, cuncta terrena desideria per disciplinae coelestis custodiam calcat. Sed opus est ut thesaurus inventus absconditus servetur quia studium coelestis desiderii a malignis spiritibus custodire non sufficit qui hoc ab humanis laudibus non abscondit. In praesenti vita, quasi in via sumus qua ad patriam pergimus. Maligni autem spiritus iter nostrum quasi quidam latrunculi obsident. Depraedari ergo desiderat qui thesaurum publice in via portat. Sic ergo sit opus in publico ut intentio maneat in occulto, ut de bono opere proximis praebeamus exemplum, ut tum per intentionem qua soli Deo placere quaerimus, semper optemus secretum.
 
 
-[0972B] {#pl.210.0972b}
+[972B] {#pl.210.972b}
 Thorax idem est quod lorica. Dicitur fides sive justitia, unde in lib. Sapientiae: Induent pro thorace justitiam. Dicitur etiam fortitudo spiritualis, unde in Job de potestate diaboli legitur: Cum apprehenderit eum gladius ejus, subsistere non poterit nec hasta neque thorax; per gladium malitia diaboli vel fraus ejus, per hastam jacula praecipitationis, per thoracem fortitudo patientiae, designatur: hasta adversarium percutimus, thorace ab adversario munimur ne vulneremur. Et hoc est: Cum apprehenderit eum gladius ejus, id est fraus vel malitia diaboli non poterit subsistere, praedicatio neque defensio, etc.
 
 
-[0972C] {#pl.210.0972c}
+[972C] {#pl.210.972c}
 Thronus proprie sedes. Dicitur ordo angelicus, unde canitur: Throni et dominationes. Dicitur anima Christi, unde David: Sedisti super thronum qui judicas. Dicitur aequalitas, unde sic potest exponi quod dicitur: Sedisti super thronum, id est ad dexteram Patris, id est aequalis Patri. Dicuntur coelestia, unde: Nolite jurare per coelum quia thronus Dei est. Dicitur judiciaria potestas, quia thronus judicium est; unde Christus ait ad apostolos: Sedebitis super sedes duodecim; unde David: Thronus tuus, Deus, in saeculum saeculi. Dicitur Ecclesia, unde Joannes: Sub throno Dei audivi voces occisorum. Et in alio loco ibidem: Salus Deo nostro qui sedet super thronum et Agno. Dicitur etiam fidelis anima, unde legitur quod anima justi est thronus Dei.
 
 
-[0972D] {#pl.210.0972d}
+[972D] {#pl.210.972d}
 Thuribulum dicitur vas in quo thus incenditur. Dicitur humana Christi natura, unde in Apoc.: Stetit angelus juxta aram thuribuli habens thuribulum aureum, unde dicitur Christus; ara Ecclesia, thuribulum humana Christi natura; vel thuribulum est caro Christi, ignis est anima ipsius Spiritus sanctus. Dicitur mens pia, unde quidam versificator ait: Mystica sunt: vas, thus ignis; nam vase notatur Mens pia, thure preces, igne supernus amor.
 
 
-[0973A] {#pl.210.0973a}
+[973A] {#pl.210.973a}
 Thus, proprie. Dicitur devotio cordis, unde in Cant.: Quae est ista quae ascendit sicut virgula fumi ex aromatibus myrrhae et thuris, etc. Per myrrham carnis mortificatio significatur, per thus devotio cordis. Dicitur sanctus qui odore bonae opinionis alios reficit unde: Ibo ad montem myrrhae et thuris.
 Thymiama est confectio facta ex diversis speciebus, unde et altare thymiamatis dicebatur in quo aromaticae species incendebantur. Dicitur mentis devotio, unde canitur et post festa Michaelis: Inclyta, etc., super aram thymiamata, id est in ara crucis offeramus Deo devotionem cordis.
 
 
-[0973B] {#pl.210.0973b}
+[973B] {#pl.210.973b}
 Tibia, proprie. Dicitur etiam incessus incompositus, unde David: Non in fortitudine equi, neque in tibiis viri, id est in incomposito incessu praesumptuosi et audacis. Dicitur instrumentum organicum, unde propheta: Cithara et lyra, et tympanum et tibia in conviviis vestris. Dicitur musa poetica, unde Virgilius: Incipe Menalios mecum, mea tibia, versus.
 Tignum idem est quod trabes. Dicitur etiam major in Ecclesia Dei, unde in Cant.: Tigna domorum nostrarum cedrina, laquearia cypressina. Tigna dicuntur majores qui sunt in Ecclesia Dei, qui scientia et virtutibus praeeminent; laquearia minores qui majoribus adhaerent.
 
 
-[0973C] {#pl.210.0973c}
+[973C] {#pl.210.973c}
 Tigris, proprie. Dicitur fluvius, unde in Gen.: Nomen vero fluminis tertii, Tigris. Dicitur diabolus vel haereticus, qui cum non invenit quem decipiat, in se quodammodo deficit, unde in Job.: Tigris perit eo quod non, etc.
 Tilia, arbor. Dicitur mundus, propter sui infecunditatem tiliae comparabilis; quia, sicut tilia profert foliorum amoenitatem, nullam tamen affert fructus dulcedinem, sic mundus falsam profert delectationem, sed nullam confert utilitatem; unde in Theodolo legitur in Pseusti quod contulerat capellas sub amoena tiliae; per Pseustin intelligitur gentilitas et gentilium philosophi qui mundanis sunt delicati.
 
 
-[0973D] {#pl.210.0973d}
+[973D] {#pl.210.973d}
 Timor est horror quo aliquis naturaliter timet poenam, unde David: Timor et tremor venerunt super me, et hic dicitur timor naturalis. Dicitur motus quo aliquis timet malum facere, etsi non timet velle, unde Paulus: Non accepistis spiritum servitutis iterum in timore, et iste dicitur timor servilis. Dicitur motus quo quis timet facere bonum spirituale, ne amittat bonum temporale, ut Petrus qui timuit confiteri Christum, ne amitteret vitam temporalem; et hic timor dicitur mundanus. Dicitur motus quo aliquis timet facere malum, vel velle facere, partim timore poenae et partim timore justitiae, unde in Psalmo: Initium sapientiae timor Domini, et hic dicitur initialis timor. Dicitur etiam motus quo aliquis timet peccare ne separetur a Deo, unde David: Venite, filii, audite me, timorem enim Domini docebo vos. Dicitur reverentia, unde David: Timor Domini sanctus permanens in saeculum saeculi. Dicitur etiam Deus timor; Theos enim Graece secundum quosdam dicitur timor Latine, quia specialiter timendus; Hieronymus: Emphatice Theos sive timor dicitur; unde Ecclesiastes: Deum time et mandata ejus observa. Quot modis ponitur timor, tot modis ponitur timere, etc.
 
 
-[0974A] {#pl.210.0974a}
+[974A] {#pl.210.974a}
 Tinea est vermis. Dicitur poena infernalis, unde Isaias de Nabuchodonosor dicit quod sternetur tinea sub eo. Dicitur corruptio, unde Job: Et quasi vestimentum quod comeditur a tinea. Vestimentum est corpus humanum, tinea corruptio quae consumit. Dicitur spirituale peccatum, unde Dominus: Ubi nec aerugo nec tinea demolitur; aerugo offuscat et comedit, et videtur; tinea vero comedit et non videtur. Aerugo ergo significat carnalia peccata, quae videntur, tinea vero spiritualia quae non videntur, sicut est ira et invidia. Dicitur carnis tentatio, unde in Job in persona tentati hominis: Qui quasi putredo consumendus sum et quasi vestimentum quod comeditur a tinea, quia immunda cogitatio non aliunde, sed de ipso homine nascens, in ore tineae carnem quasi vestem de qua exit consumit. Dicitur haeretica pravitas, unde Job de haeretico ait: Aedificavit sicut tinea domum suam. Tinea corrumpendo domum sibi aedificat, sic haereticus locum suae perfidiae nonnisi in mentibus quas corrumpit facit.
 
 
-[0974B] {#pl.210.0974b}
+[974B] {#pl.210.974b}
 Tinum [thyinum] dicitur arbor imputribilis. Dicitur etiam obstinatio mentis obumbrata durabili constantia, unde Joannes: Omne lignum tinum et omnia vasa eboris; hoc dicitur de malis qui permanent in obstinatione mentis.
 
 
-[0974C] {#pl.210.0974c}
+[974C] {#pl.210.974c}
 Titio idem est quod tirsus, stipes scilicet in parte combustus. Dicitur etiam potestas decidens, unde Dominus ad Achab ait: Noli timere a caudis duorum titionum fumigantium.
 Titulus est brevis adnotatio sequentis operis. Solet autem dici titulus memoriale epigramma sive epitaphium quod superscribitur tumulis mortuorum. Dicitur titulus praeconialis qui antiquitus scribebatur in arcu triumphali ob memoriam triumphi. Alius qui scribebatur in liminibus civitatum vel domorum in ipsius conditoris signum. Dicitur etiam Patrum regula, unde secundum titulos antiquorum Patrum, Spiritu sancto suggerente, conscriptos, clerici in adulterio deprehensi ad honorem redire non possunt. Dicitur etiam guiffa vel subhastatio, unde rectores patrimonii Ecclesiae urbana vel rusticana praedia, ubi illius competere suspicantur, fistuli in ore titulos imprimant. Item guiffa est signum alienae rei impositum gratia adipiscendae possessionis. Dicitur beneficium, unde papa Urbanus: Sanctorum Patrum consona sanctione statutis decrevimus, ut sine titulo facta ordinatio irrita habeatur. Dicitur ratio, unde sanctus Augustinus in lib. De civitate Dei: His duobus titulis subtilitatem fallaciae suae prodidit improbus vel immundus Satanas. Dicitur principium vel causa ut quo titulo possides vulgo dicitur. Dicitur laus, unde in passione sancti Vincentii: Probabile satis est ad gloriam Vincentii martyris quod de scriptis ipsius gestis titulum invidit inimicus. Dicitur etiam signum, unde legitur: Tulit itaque Jacob lapidem, et erexit eum in titulum. Dicitur exemplum, unde Augustinus dicit quod minores informantur titulis, id est exemplis. Dicitur fides, unde frequenter legitur quod gentiles objecerunt Christianis titulum Christianitatis.
 
 
-[0975A] {#pl.210.0975a}
+[975A] {#pl.210.975a}
 Toga dicitur genus vestis quo utebantur Romani tempore pacis. Dicitur etiam pax, unde Lucanus: Degenerem patiere togam, vel ibi dicitur toga in prohibitione vel ipse togatus, id est Pompeius.
 
 
-[0975B] {#pl.210.0975b}
+[975B] {#pl.210.975b}
 Tollere, proprie. Notat recipere, unde in Evangelio: Tolle quod tuum est, et vade. Notat auferre, unde in Evangelio: Tolle, tolle, crucifige eum, id est aufer eum de medio. Notat etiam abscidere, unde: Pueri Hebraeorum tollentes ramos.
 Tonare proprie. Notat comminari, unde David: Intonuit Dominus de coelo. Et alibi: Intonuit Dominus super aquas multas. Et Isaias: Tonabit Deus voce sua, id est comminabitur hominibus
 Tonitrus. Dicitur etiam comminatio divina, unde dicitur: Quis poterit audire vocem tonitrus ejus? vel dicitur patiens fortitudo, et hoc erit tempore Antichristi.
 Tonitruum proprie. Dicitur comminatio divina, unde David: Vox tonitrui tui, Deus, in rota, id est vox comminationis tuae quae per praedicatores facta est fuit in rota totius mundi. Rota enim est orbis terrae, unde et brevis rotella circulus dicitur, quod postea exponit, cum ait orbi terrae. Dicitur vindicta, unde Isaias: A Domino exercituum visitabitur in tonitruo. Dicitur manifesta praedicatio, unde legitur in Apoc. quod Joannis audivit vocem tonitrui.
 
 
-[0975C] {#pl.210.0975c}
+[975C] {#pl.210.975c}
 Tonus, proportio musicalis, quae est vocis ad vocem, unde et dicitur dividi tonus in majus et minus semitonum. Dicitur cantus diversitas, unde: In musica assignantur octo toni, etc.
 Topazion est lapis pretiosus qui invenitur in insula Aegypti quae dicitur Topanozi. Hic habet duos colores, unum purissimum sicut aurum, et alterum quasi coelum; est enim serenus et excedit claritatem omnium gemmarum, et nulla res est pulchrior ad videndum; et si politus fuerit, fit obscurus; et si aliquis ibi vult videre imaginem suam sicut in speculo fieri solet, semper imago speculantis videtur inversa, etsi respiciat coelestia, etc. Significat etiam sanctum diversis virtutibus exornatum, qui, purgatis sordibus hujus saeculi, est purum aurum et semper coelestibus intendit; et qui hanc virtutem habet est clarior et mirabilior omnibus sanctis; unde Joannes loquens de fundamentis coelestis Jerusalem, ait: Nonus topasius. Dicuntur etiam terrenae divitiae vel honor terrenus, unde Psalmista: Super aurum et topasion, etc.
 
 
-[0976A] {#pl.210.0976a}
+[976A] {#pl.210.976a}
 Torcular, proprie. Dicitur passio Christi, unde propheta: Torcular calcavi solus. Dicitur martyrium, unde quidam psalmi inscribuntur Pro torcularibus, quia in eis agitur de martyribus. Eleganter martyrium comparatur torculari, quia sicut vinum separatur a vinaciis in torculari, vinacium projicitur in terra, vinum in cellarium recipitur; sic per martyrium corpus ab anima separatur, corpus in terram redigitur, anima in apothecam aeternae beatitudinis recipitur. Dicitur Ecclesia, quia in Ecclesia fit separatio bonorum a malis, unde ipsa et areae et torculari comparatur. Dicitur separatio spiritualis intellectus a littera, ut ibi in Salomone: Vino torcularia redundabunt, id est expositiones in quibus separatur sensus a littera redundabunt mystico intellectu. Dicitur lex Mosaica, quae premebat populum, unde in Evangelio: Paterfamilias plantavit vineam et fodit in ea torcular, quia Judaeis dedit legem Domini.
 
 
-[0976B] {#pl.210.0976b}
+[976B] {#pl.210.976b}
 Tormentum, proprie. Dicitur etiam instrumentum tormenti, unde in oratione de Christo quia non est dedignatus manibus tradi nocentium et crucis subire tormentum. Et alibi: Quos tormento vis servire, id est cruci, fac tormenta non sentire.
 Tornatile proprie; id quod nihil nocivae superfluitatis retinet, unde in Cant.: Umbilicus tuus crater tornatilis, hoc est sanctus aliquis aliis doctrinam propinans et nihil in se malignitatis retinens. Dicitur etiam irreprehensibile, unde legitur. Manus ejus tornatiles, hi sunt sancti quorum officium est tam bene operari ut in nullo sint reprehensibiles.
 
 
-[0976C] {#pl.210.0976c}
+[976C] {#pl.210.976c}
 Torques dicitur ornamentum colli, unde in Isaia: In die illa aufert Dominus ornamentum calceamentorum et lumilas et torques. Dicitur victor vel ornatus sapientiae, unde Salomon: Torques collo tuo, id est ornatus sermonis sapientiae sale conditi.
 Torrens, proprie. Dicitur etiam vindicta divina, unde propheta: Flatus Domini sicut torrens sulphuris. Dicitur passio, unde David: De torrente in via bibet. Et alibi: Torrentem pertransivit anima nostra. Dicitur humanum genus sub diabolo captivatum, quod ad Deum conversum est per gratiam Spiritus sancti: Sicut torrens convertitur in austro, id est austro flante, qui est calidus ventus quo solvuntur torrentesut currant, per quae figuratur Spiritus sanctus quo homines congelati gelicidio infidelitatis solvuntur a peccatis et currunt ad Deum, unde David: Converte, Domine, captivitatem nostram sicut torrens. Dicitur abundantia aeternae beatitudinis, unde David; De torrente voluptatis tuae potabis eos. Dicitur iniquitas abundans, unde Psalmista: Et torrentes iniquitatis conturbaverunt me, id est iniquitates abundantes et rapidae ut torrentes. Dicitur turba iniqua ad tempus mota, sed cito desitura, sicut pluvialia flumina, secundum quem sermonem potest exponi praemissa auctoritas de Christo, ut sit sensus: Torrentes iniquitatis conturbaverunt me, id est iniquae turbae Judaeorum egerunt ut conturbarer. Dicitur sententia rapida et subito fluens ad malum, vel qui ad tempus credit, id est in tempore tentationis recedit, sicut torrens cito siccatur, unde David: Dirupisti fontes et torrentes. Dicitur mundus qui in vario fluxu est, unde in Job: Circumdederunt me salices torrentis, quia homines infructuosi a bonis operibus, mundanis inhaerentes circumdederunt diabolum, suggestionibus ejus obedientes. Dicitur ignis gehennalis, unde Job: Lapidem caliginis et umbram mortis dividit torrens a populo peregrinante; et eos quos oblitus est pes egentis hominis. Egens dicitur Christus, qui propter nos factus egenus; pes sancti praedicatores, quibus mediantibus fama Christi perambulavit universum orbem. Lapis caliginis et umbra mortis sunt Judaei, qui in mentis duritia et caligine ignorantiae permanentes, a populo sanctorum sunt divisi, qui dum respuerunt verbum Dei, apostoli ad gentes sunt missi. Hos Judaeos torrens, id est gehennalis poena dividit a beatis. Dicitur inundatio Spiritus sancti, unde Job de hypocrita ait: Non videat rivulos torrentis mellis et butyri; id est non experietur gratia Spiritus sancti. Dicitur aliquis diligens transitoria; unde Job: Fratres mei praeterierunt sicut torrens. Dicitur fluentum sacrae Scripturae, unde Salomon: Qui subsannat patrem suum et despicit partum matris suae, effodiant eum corvi de torrentibus. Perversi quippe dum divina judicia reprehendunt, subsannant patrem, et dum sanctae Ecclesiae fecunditatemque illius deridendo corrumpunt, quasi partum matris despiciunt. Sed corvi de torrentibus veniunt, cum praedicatores sanctae Ecclesiae a sacra Scriptura sanctae doctrinae fluenta producunt. Qui recte corvi dicuntur, quia per humilitatis gratiam peccatorum in se nigredinem confitentur. Qui scilicet subsannantis oculum effodiunt, quia pravorum hominum intentionem vincunt. Dicitur haereticus, unde Job de haeriticorum sequacibus loquens, ait: In desertis habitant torrentium. Torrentes dicimus rivos qui ab aquis hiemalibus colliguntur, qui et certis temporibus arescunt; jure itaque inventores pravorum dogmatum torrentes vocantur, quia a calore charitatis frigidi, quasi in torpore temporis hiemalis excrescunt. Hi ergo qui illorum sequuntur errorem, in desertis habitant torrentium, id est in eorum praedicatione confidunt, quorum eloquia catholicorum ratione siccata sunt. Dicitur praedicator, qui, dum in praesenti divinis eloquiis nobis influit, multitudinem aquarum quasi hieme inundat; qui et aestivo sole adveniente se subtrahit, quia, cum aeterna patriae lux emicuit, praedicare cessavit. Hujus torrentis deserta sunt vitae temporalis commoda, ea namque justi deserunt et ad lucra se coelestia convertunt adipiscenda. Sed pravi ea hac vita adipisci appetunt quae despicientes justi derelinquunt, et ideo in desertis torrentium habitare dicuntur, et secundum hoc exponi potest haec auctoritas: In desertis habitant torrentium.
 
 
-[0977D] {#pl.210.0977d}
+[977D] {#pl.210.977d}
 Torrere notat urere. Notat corda hominum flamma incendere peccatorum, unde in Theodo.: Aethiopum terras jam fervida torruit aestas, et fervor peccatorum incendit corda hominum.
 
 
-[0978A] {#pl.210.0978a}
+[978A] {#pl.210.978a}
 Tortor idem est quod apparitor vel carnifex qui reos pro malefactis punit. Dicitur diabolus, unde in Evangelio: Iratus dominus tradidit eum tortoribus, quoadusque, etc.
 Torus, proprie. Dicitur etiam unio Christi et Ecclesiae, unde Ecclesia torus immaculatus dicitur. Dicitur etiam paleare pendens a collo tauri
 Totus quandoque colligit partes integrales, unde legitur quod Christus totum hominem sanum fecit in Sabbato. Aliquando non notat partes, sed integritatem totius, unde dicitur quod totus Christus sumitur in altari, id est integer, secundum quam significationem solet dici: Tota cappa valet viginti solidos. Notat personam, non naturam, unde auctoritas dicit quod in triduo Christus fuit totus in inferno, non totum; totus, inquam, in persona, sed non totum in utraque substantia. Ponitur negative, unde auctoritas dicit quod Pater transmisit totam substantiam in Filium, et hoc dicit contra corporalem generationem; in corporali igitur generatione per decisionem substantia Patris transmittitur ad Filium; non enim tota substantia est Filii, sed particula. In aeterna vero generatione, sic Pater genuit Filium, quia tota substantia Patris est substantia Filii, non per decisionem, sed per plenitudinem. Notat duas personas Filium et Spiritum sanctum, unde auctoritas dicit quod Pater est principium totius divinitatis, id est Filii et Spiritus sancti, in quibus consistit tota divinitas.
 
 
-[0978C] {#pl.210.0978c}
+[978C] {#pl.210.978c}
 Trabea dicitur vestis qua utebantur nobiles Romanorum. Dicitur caro Christi a peccato munda. Leo papa dicit Filium indutum trabea carnis.
 Trabes. Proprie dicitur grave peccatum, unde Dominus: Ejice prius trabem de oculo tuo, et postea ejice festucam de oculo fratris tui, id est prius purga te a majori peccato quam corripias alium hominem.
 Tradere, proprie. Notat prodere, unde legitur in Evangelio de Juda quod quaerebat opportunitatem ut traderet Jesum sine turbis. Notat permittere tradi, unde: Propter quod tradidit illos Deus in reprobum sensum. Notat exponere, unde de martyribus canitur: Tradiderunt corpora sua.
 
 
-[0978D] {#pl.210.0978d}
+[978D] {#pl.210.978d}
 Tradux, proprie virga quae producitur ab arbore. Dicitur [caro] ex qua alia caro producitur, unde in Scholast hist. legitur quod corpus humanum est ex traduce, id est ex alio traducitur.
 Trahere, proprie. Notat etiam gratiam infundere, unde Dominus: Nemo venit ad me nisi Pater meus traxerit eum. Notat continuare, unde Isaias: Vae qui trahitis iniquitatem in funiculis iniquitatis. Notat unire, unde Dominus: Ego, si exaltatus fuero a terra, omnia traham ad me, id est aliquos de omni genere hominum uniam mihi per gratiam.
 Transfigurare, alterius formam vel similitudinem assumere, unde legitur in Apost. quod angelus Satanae transfigurat se in angelum lucis.
 
 
-[0979A] {#pl.210.0979a}
+[979A] {#pl.210.979a}
 Transire proprie. Notat recedere, unde Christus in Evangelio: Pater, si fieri potest, transeat a me calix iste. Notat experiri, unde David: Transivimus per ignem et aquam, id est experti sumus.
 Transitus, proprie. Dicitur mors sancti qui multa loca transit antequam veniat ad locum empirei coeli; unde depositio beati Martini dicitur transitus. Dicitur illa hora qua filii Israel parati fuerunt ad exeundum de Aegypto, quando exterminator angelus transiit domus Israelitarum. Primo transitu veniam ad vos, id est transeunter.
 Tremere est idem quod moveri, unde terra dicitur tremere, id est moveri, quando fit terraemotus. Notat timere, unde Psalmista ait: Terra tremuit et quievit cum resurgeret.
 
 
-[0979B] {#pl.210.0979b}
+[979B] {#pl.210.979b}
 Tribuere, auctoritate Dominica aliquid conferre, unde Psalmista: Vitam petiit a te, et tribuisti ei.
 Tribulatio dicitur adversitas, unde David: In tribulatione dilatasti mihi. Dicitur mors, unde Christus: Quoniam tribulatio proxima est.
 Tribulus proprie species cardinis, unde poeta: Tribulisque trabeque. Est etiam instrumentum quo excluditur granum a palea quod alio nomine dicitur flagellum. Dicuntur haeretici, unde in Evangelio: Nunquid colligunt de spinis uvas aut de tribulis ficus? Dicitur punctio doloris, unde in enumeratis bonis suis si hoc non fecerit maledictione se astringens Job ait: Pro frumento oriatur mihi tribulatio, et pro hordeo spina, id est consequar aeternae damnationis punctionem. Dicitur labor, unde: Terra pariet tibi spinas et tribulos, id est sacra Scriptura multiplicem intelligentiae laborem.
 
 
-[0979C] {#pl.210.0979c}
+[979C] {#pl.210.979c}
 Tribunal est sedes judicum. Dicitur judicium Dei, unde in Apoc.: Omnes astabimus ante tribunal Dei, id est omnes praesentabimur judicio Dei. Dicitur excellentia sive celsitudo, unde canitur in quodam hymno: Scandens tribunal dexterae Patris potestas omnium.
 Tribus proprie significat conventum illorum qui sunt de eadem generatione, unde in Apoc.: Ex tribu Juda duodecim millia signati. Dicitur etiam natio, unde in Evangelio: Sedebitis, etc., tribus Israel, id est universas nationes.
 
 
-[0979D] {#pl.210.0979d}
+[979D] {#pl.210.979d}
 Tributum, proprie, unde Apost.: Cui tributum, tributum. Dicitur etiam debitum, secundum quod solemus dicere: Iste solvit tributum, id est debitum naturae.
 Triclinium, domus in qua est triplex ordo lectorum, unde in Evangelio, de nuptiis quibus interfuit Christus, mentio fit de architriclinio, id est principe triclinii. Dicitur conventus mulierum, unde legitur in Esther quod de triclinio feminarum ad regis cubiculum transiebant regis amplexibus copulandae; potest autem dici triclinium vel triplex ordo discumbentium vel triplex ordo mensarum, ut solet fieri in refectoriis monachorum. Dicitur beata virgo Maria apud quam divina sapientia hospitata est per humanitatem assumptam, et tota Trinitas per gratiam. Discubuit enim Pater in thalamo virginali operatione, Spiritus sanctus obumbratione, Filius incarnatione; unde quidam rhythmicus ait: Salve, Mater pietatis Et totius Trinitatis Nobile triclinium.
 
 
-[0980A] {#pl.210.0980a}
+[980A] {#pl.210.980a}
 Trieris dicitur navis habens tres ordines remorum, unde propheta: Venient in trieribus de Italia. Dicitur etiam deceptio quae fit tripliciter: consensu, opere, consuetudine; unde Dominus in Isaia de triumphante Ecclesia ait: Per eam non transibit trieries magna.
 
 
-[0980B] {#pl.210.0980b}
+[980B] {#pl.210.980b}
 Trinitas. Hoc nomen et apud naturalem philosophiam posset aequipollere huic nomini ternarius. Tamen aequipollenter transumitur ad theologicam facultatem et fit nomen trium personarum. Et aequipollet huic orationi, secundum quosdam trium unitas, secundum alios huic orationi trina unitas, secundum alios tres unum.
 Tristitia, proprie. Dicitur acedia; acedia est animi torpor quo quis aut bona negligit inchoare, aut fastidit perficere
 Triticum, proprie. Dicitur sanctus, unde Joannes in Apoc.: Bilibris tritici denario uno, hoc superius expositum est; et alibi de sanctis in Evangelio legitur quod Christus ventilabit aream suam, et paleas comburet igni inexstinguibili, triticum autem reponet in area sua. Dicitur sermo divinus, unde Dominus: Quis putas est fidelis dispensator, ut det illis in tempore tritici mensuram?
 
 
-[0980C] {#pl.210.0980c}
+[980C] {#pl.210.980c}
 Tritura, proprie. Dicitur judicium divinum quod separabit grana a paleis. Dicitur Jerusalem cui Dominus comminans ait: Tritura areae.
 Triturare, proprie. Notat destruere, unde Dominus ad Israel ait: Ponam te quasi plaustrum, triturabis montes et comminues, etc. Notat etiam praedicare, unde scriptum est in lege: Non alligabis os bovis triturantis, id est non negabis necessaria.
 Triumphare, proprie. Notat tentationes vincere, unde de Christo dicitur quod hostem triumphavit et mortem superavit. Notat vitam aeternam consequi, unde fit distinctio inter Ecclesiam triumphantem et Ecclesiam militantem.
 
 
-[0980D] {#pl.210.0980d}
+[980D] {#pl.210.980d}
 Trivium est locus in quo tres viae conveniunt. Dicitur complexum trium artium liberalium, quae quasi complexis manibus incedunt; unde solet fieri distinctio inter trivium et quadrivium.
 Troja, proprie. Dicitur conflictus militaris quem instituerunt Trojani, unde
 Trojaque nunc pueri, Trojanum dicitur agmen ut dicit Virgilius.
 Tropaeum est aliquid victoria acquisitum, unde Lucanus: Cumque superba toret Babylon spolianda tropaeis Ausoniis. Dicitur victoria, unde canitur in hymno: Crux fidelis, etc. Et: Super crucis tropaeo Dic triumphum nobilem.
 
 
-[0981A] {#pl.210.0981a}
+[981A] {#pl.210.981a}
 Tropologia dicitur particularis allegoria, quando per aliquos vel aliquorum facta non intelligitur generalis Ecclesia militantium vel malignantium, sed de Ecclesia militante, vel perfecti, vel imperfecti; vel de Ecclesia malignante, ut haeretici. Dicitur etiam, quando per aliquod factum intelligitur quod a nobis sit faciendum; unde et tropologia dicitur quasi sermo conversus ad nos, ut per hoc quod Christus habuit manus affixas cruci significatur quod manus debemus cohibere a reatu peccati.
 Tropus dicitur conversio. Est etiam figura quando dictio a propria significatione convertitur, unde locutio dicitur tropica, id est figurativa.
 
 
-[0981B] {#pl.210.0981b}
+[981B] {#pl.210.981b}
 Trulla est instrumentum caementarii quo linit parietem caemento, unde Amos propheta: Qui viderit hominem stantem super murum tenentem trullam caementarii in manu.
 Truncus, proprie, unde poeta: Trunco non frondibus efficit umbram. Dicitur corpus humanum capite privatum, unde Virgilius: Jacet ingens littore truncus, et etiam in Judith legitur. Dicitur etiam homo inutilis, unde solet dici: Iste est quasi truncus. Dicitur stirps vel origo cognationis, unde dicitur: Ille descendit ab hoc trunco.
 
 
-[0981C] {#pl.210.0981c}
+[981C] {#pl.210.981c}
 Trutinare, proprie. Notat etiam inquirere, unde quidam ait: Summus Aristoteles trutinando cacumina rerum, In duo divisit quidquid in orbe fuit.
 Tuba, proprie. Dicitur etiam manifestum signum in quo mortui resurgent, unde Apostolus: In momento, in ictu oculi, in novissima tuba, etc. Dicitur manifesta praedicatio, unde Joannes: Et alius angelus tuba cecinit, etc. Dicitur praedicator qui varia tribulatione productus est in amplitudinem charitatis, unde David: In tubis ductilibus et voce, etc. Antonomastice etiam David dicitur tuba Spiritus sancti, qui tubae comparatur multiplici de causa. Nam utimur tubis in conviviis, in festis, in bellis. Ipse enim tanquam tuba in bellis praecinens, ait: Benedictus Dominus Deus meus qui docet manus meas ad praelium. Ad convivium etiam laetitiam intonat, dicens: In voce exsultationis et confessionis: sonus epulantis. In signum etiam nostrae solemnitatis, ait: Buccinate in Neomenia tuba in die solemnitatis vestrae; et ideo Glos. super Psalterium vocat eum tuba Spiritus sancti. Dicitur comminatio, unde propheta: Canite tuba Sion. Dicitur manifestatio, unde in Evangelio: Cum facis eleemosynam, noli tuba canere ante te.
 
 
-[0981D] {#pl.210.0981d}
+[981D] {#pl.210.981d}
 Tugurium est parva domus quae solet fieri in hortis vel in vineis. Dicitur Jerusalem desolata, unde Isaias: Et erit sicut tugurium in cucumerario.
 Tumere, proprie. Signat superbire. Notat mundare, unde dicitur: Homo vel mare tumet
 
 
-[0982A] {#pl.210.0982a}
+[982A] {#pl.210.982a}
 Tumor est inflatio. Dicitur superbia secundum quod soliti sumus dicere: Hic facit hoc tumore superbiae, et tumor infusa repellit. Maris inundatio etiam dicitur tumor.
 Tumulus est supereminentia terrae. Dicitur etiam sepulcrum, unde Augustinus ait quod divites moriuntur in lectis eburneis et cum magna pompa deferuntur ad tumulum; in hymno: Cum surgit Christus tumulo. Dicitur acervus lapidum, unde in Gen. legitur quod Jacob et Laban congregantes lapides fecerunt tumulum.
 Tunc aliquando notat tempus, unde David: Tunc acceptabis sacrificium justitiae. Aliquando notat aeternitatem, unde Psalmista: Parata sedes tua, Deus, extunc, id est ab aeterno.
 
 
-[0982B] {#pl.210.0982b}
+[982B] {#pl.210.982b}
 Tunica proprie est vestis sub pallio et significat interiora peccata, unde Dominus: Qui vult tunicam tuam tollere, dimitte ei et pallium, id est si doctor a te quaerit tollere interiora peccata, ut invidiam, confitere ei et exteriora ut fornicationem. Tunica etiam, quae adhaeret corpori, significat curam saeculi, unde Dominus: Qui in agro est non revertatur tollere tunicam suam; et iterum: Exspoliavi me tunica mea. Sumitur etiam pro indumento, unde Dominus: Qui habet duas tunicas, det non habenti. Signat etiam corpus humanum; unde Dominus: Qui habet tunicam, vendat eam et emat gladium, id est si necessitas exergerit, fidelis corpus suum exponat martyrio; hic enim per gladium significatur martyrium.
 
 
-[0982C] {#pl.210.0982c}
+[982C] {#pl.210.982c}
 Turba, proprie. Dicitur multitudo turbata, unde Augustinus: Quid est turba nisi multitudo turbata, et in Evangelio legitur quod Jesum sequebantur turbae multae. Turbae dicebantur propter diversas intentiones sequendi Christum; quidam enim sequebantur eum ut sanarentur a languoribus suis, alii ut reficerentur corporaliter, alii ut viderent eum miracula facientem, alii ut caperent eum in sermone, alii zelo justitiae ut eum sequerentur.
 Turbari, proprie. Notat variis cogitationibus distrahi, unde Dominus: Martha, Martha, sollicita es et turbaris erga plurima. Notat fluctibus impelli, unde mare dicitur turbari, id est agitari vel impelli. Notat infirmari, unde David: Quoniam conturbata sunt omnia ossa mea, id est infirmata. Notat irasci, unde David: Conturbata sunt et commota sunt. Notat poenitere, unde Habacuc: Turbabuntur pelles terrae Madian, etc.
 
 
-[0982D] {#pl.210.0982d}
+[982D] {#pl.210.982d}
 Turbo dicitur procella. Dicitur tribulatio, unde propheta: Absconsionem a turbine et a pluvia. Dicitur etiam malitia vel persecutio vel damnatio daemonis, unde Job: Diem illam tenebrosus turbo possideat.
 Turpe, proprie. Dicitur etiam inhonestum, unde: In turpi voto muta decretum. Dicitur reprehensibile, unde dicitur in Ethica Catonis: Turpe est doctori. Dicitur horribile, unde Dionysius: . . . animi in turpibus imaginibus suum materiale cogentes quiescere.
 
 
-[0983A] {#pl.210.0983a}
+[983A] {#pl.210.983a}
 Turris, proprie. Dicitur superbus, unde Isaias: In die interfectionis multorum cum ceciderint turres. Dicitur praedicator, qui comparatur turri propter fortitudinem et propter excelsam coelestium gaudiorum contemplationem, unde in Cant.: Collum tuum sicut turris David. Dicuntur excelsiores in Ecclesia Dei, unde David: Fiat pax in virtute tua, abundantia in turribus tuis. Dicitur Christus, unde Isaias: Aedificavit turrim in medio ejus. Turris quae aedificata est in vinea quae significat Judaicum populum, est Christus humanatus, carnem assumens de gente Judaica, vel templum a Salomone constructum. Dicitur circumspectio, unde in Cant.: Nasus tuus sicut turris Libani; per nasum odores fetoresque discernimus, et ideo per eum provida sanctorum discretio designatur. Turris vero in altum ponitur, ut hostis eminens a longe videatur. Recte ergo nasus Ecclesiae turri comparatur, quia sanctorum provida discretio dum sollicite circumquaque conspicit in altum posita, priusquam veniat culpa comprehendit. Dicitur altitudo, unde Jeremias: Aedificabitur civitas a Domino, a turre Hananeel usque ad portam anguli. Civitas sancta est Ecclesia, Hananeel interpretatur gratia Dei. In angulo autem duplex paries jungitur. Civitas ergo Domini a turre Hananeel usque ad portam anguli aedificari perhibetur, quia sancta Ecclesia a celsitudine supernae gratiae inchoans usque ad ingressum 31 susceptionem quod duorum populorum, Judaici videlicet atque gentilis, constituitur.
 
 
-[0984A] {#pl.210.0984a}
+[984A] {#pl.210.984a}
 Turtur, proprie. Dicitur sensualitas, unde in Psalmo: Passer invenit sibi domum et turtur nidum. Dicitur praedicatio apostolorum, unde in Cant.: Vox turturis audita est in terra
 Tutor est ille qui alium defendit. Dicitur etiam ille qui custodiae pueri deputatur, unde Apostolus ait: Quanto tempore haeres parvulus est, etc., sed sub tutoribus, etc.
 Tympanum dicitur instrumentum organicum quod fit ex corio extenso in ligno. Dicitur etiam carnis mortificatio, unde David: Laudate eum in tympano et choro.
 
 
-[0984B] {#pl.210.0984b}
+[984B] {#pl.210.984b}
 Tympanistria dicitur mulier quae canit in tympano. Dicitur etiam homo fidelis carnem suam castigans et in servitutem redigens, unde David: In medio juvencularum tympanistriarum
 Typus proprie dicitur figura. Dicitur mysterium; unde in Apostolo quod praecepta Veteris Testamenti data sunt in typo, id est in mysterio. Potest tamen typus ibi dici figura; unde in Historiis legitur quod David dimisit Ammonitas in typolaterum.
 
@@ -4046,227 +4045,227 @@ Typus proprie dicitur figura. Dicitur mysterium; unde in Apostolo quod praecepta
 U
 
 
-[0983] {#pl.210.0983}
+[983] {#pl.210.983}
 Ubera, proprie. Dicitur doctrina et refectio Christi praesentiae, unde in Cant.: Meliora sunt ubera tua vino, id est doctrina et refectio tuae praesentiae legis fervore vel quibuslibet institutis. Dicuntur majores in Ecclesia Dei qui lactant rudes, unde in Cant.: Duo ubera tua sicut duo hinnuli capreae. Dicuntur dona spiritualia, unde ibidem: Exsultabimus et laetabimur in te memores uberum tuorum super vinum, id est donorum tuorum spiritualium. Dicitur Judaeus et gentilis, unde sic potest exponi praedicta auctoritas: Duo ubera tua, id est duo populi ex Judaea et gentilitate venientes in corpus sanctae Ecclesiae per intentionem sapientiae arcano cordi sunt affixi. Dicuntur verba sacra eloquii, unde Salomon: Qui fortiter premit ubera ad eliciendum lac, exprimit butyrum; et qui vehementer emungit, elicit sanguinem. Ubera fortiter premimus cum verba sacri eloquii subtili intellectu pensamus, qua pressione dum lac quaerimus, butyrum invenimus; quia, dum nutriri vel tenui intellectu quaerimus, ubertate internae pinguedinis inungimur, quod tamen nec nimie nec semper agendum est, ne dum quaeritur ab uberibus lac, sanguis sequatur. Plerumque enim qui dum verba sacri eloquii plus quam debent discutiunt, in carnalem sensum cadunt. Dicuntur augmenta cassae spei sive fiduciae, vel fomenta desperationis miserae, unde ex persona humani generis vel cujuslibet poenitentis Job ait: Quare non in vulva mortuus sum, egressus ex utero non statim perii? cur exceptus genibus, cur lactatus uberibus? Vulva peccantis hominis est culpa latens; exit homo ab utero cum peccator quae in occulto commisit, in aperto committere non erubescit; genibus excipitur, cum jam de sua iniquitate non confunditur; uberibus lactatur, cum vel falsa spe Dominicae misericordiae pascitur, vel aperta miseria desperationis.
 
 
-[0984C] {#pl.210.0984c}
+[984C] {#pl.210.984c}
 Ulmus, proprie. Dicitur saecularis mens, unde propheta: Ponam in deserto abietem et ulmum; ulmus saecularis mens, quae dum terrenis inservit, nullum spiritualem fructum gerit
 
 
-[0984D] {#pl.210.0984d}
+[984D] {#pl.210.984d}
 Ulnae dicuntur brachia. Dicuntur etiam mensurae, unde pannus dicitur esse sex ulnarum vel plurium. Dicuntur etiam opera vel praedicationes, unde Isaias: Et afferent filios suos in ulnis, id est praedicatores de gentibus, o Ecclesia, afferent tibi filios suos praedicationibus per fidem.
 Ultra quandoque ponitur in vi praepositionis et aliquando notat excessum in tempore. Aliquando excessum in loco et in multis aliis, quod in diversis patet adjunctis. Quandoque ponitur etiam in vi adverbii, aliquando notat excessum in verbo, ut si dicam: Iste est sapiens ultra quam dici potest. Aliquando excessum in fide: unde: Expavit Isaac stupore vehementi ultra quam credi potest. Aliquando in intellectu, unde in Psalmo: Dominus regnabit in aeternum et ultra, id est quam intelligi potest. Aliquando notat excessum temporis, id est aeternitatem, unde sic potest exponi praemissa auctoritas: Dominus regnabit in aeternum et ultra; in aeternum, id est quandiu creaturae erunt, et creaturae possunt desinere esse natura, quia quidquid initium habet, habet et suae existentiae terminum; et ultra, quia non poterit desinere esse actu vel natura.
 
 
-[0985A] {#pl.210.0985a}
+[985A] {#pl.210.985a}
 Ululare proprie. Notat etiam flere, unde Isaias: Ululate, naves Tharsis. Notat etiam compati vel condolere, unde propheta: Idcirco ululabit Moab ad Moab
 
 
-[0985B] {#pl.210.0985b}
+[985B] {#pl.210.985b}
 Ululatus, proprie est luporum vel canum. Dicitur clamor horribilis, unde: Vox in Rama audita est, ploratus et ululatus magnus. Dicitur clamor pugnantium, unde apud Isa. ululatus exercitus dicitur.
 Umbilicus, proprie. Dicitur luxuria, unde in Job: Fortitudo ejus in lumbis ejus et virtus illius in umbilico ventris. Seminaria quippe coitus viris lumbis inesse, feminis autem in umbilico esse perhibetur, quia potestati diaboli utriusque generis sexus valde ex luxuriae infirmitate substernitur, et fortitudo ejus contra masculos in lumbis, et virtus illius contra feminas [in umbilico] esse perhibetur. Dicuntur imperfecti in Ecclesia Dei, quia si mundo licite adhaerent, Christum tamen bene annuntiant; unde in Cant.: Umbilicus tuus sicut crater tornatilis, nunquam indigens poculis. Etiam Jerusalem dicitur umbilicus.
 
 
-[0985C] {#pl.210.0985c}
+[985C] {#pl.210.985c}
 Umbra, proprie. Dicitur protectio, unde David: Sub umbra alarum tuarum protege me. Dicitur peccatum quod ducit ad mortem aeternam et habet quamdam similitudinem cum morte; quia, sicut mors separat animam a corpore, ita peccatum separat animam a Deo; unde Isaias: Sedentibus in tenebris et in umbra mortis. Dicitur homo, qui comparatur umbrae propter sui transitum, quia nunquam in eodem statu permanet, unde Job: Homo natus de muliere brevi vivens tempore, etc., et fugit velut umbra. Dicitur gratia Spiritus sancti, unde in Luca: Et virtus Altissimi obumbrabit tibi. Dicitur oblivio, unde: Illuminare his, qui in tenebris et in umbra moris sedent. In umbra mortis sedere est a divini amoris notitia in oblivione latescere. Dicitur ignorantia vel error praesentis vitae, unde: Donec aspiret dies et inclinentur umbrae. Dicitur finis saeculi, unde: Donec aspiret dies et inclinentur umbrae, id est usque ad finem saeculi. Dicitur mors, unde, Virgilius: Vitaque cum gemitu fugit indignata sub umbras. Dicitur anima, unde Lucanus: Dumque superba foret Babylon spolianda tropaeis Ausoniis, umbraque erraret Crassus inulta. Dicuntur figurae Veteris Testamenti, unde solet dici quod adveniente Veritate, cessare debet umbra. Dicitur obscuritas legis, unde Habac.: Operuit montes umbra ejus, id est obscuritas prophetarum involvit magistros. Dicitur cura vel sollicitudo, unde secundum aliam expositionem umbra, id est sollicitudo ejus operuit montes. Dicitur virtus, unde in Cant.: Sub umbra illius quem aesiderabam sedi, id est virtutibus, quae sunt umbra divinae majestatis. Dicitur requies vel refrigerium, unde Job: Servi desiderant umbram. Dicitur torpor mentis sicut de peccante homine scriptum est: Qui assecutus est umbram; calorem enim charitatis fugiens veritatis solem homo deserit et in umbram frigoris terrae se abscondit. Dicitur quies aeterni refrigerii, unde in Job: Sicut servus desiderat umbram, et sicut mercenarius praestolatur finem operis sui, sic ego habui menses vacuos, et noctes laboriosas enumeravi mihi; umbram servo desiderare est post tentationis aestum sudoremque operis refrigerii aeterni quietem quaerere; bene autem qui desiderat umbram servus vocatur, quia electus quisque quousque infirmitatis conditione constringitur, sub dominantis jugo quasi sub aestus anxietate tenetur; qui nimirum cum corruptione exutus fuerit, tunc sibimet liber et tranquillus innotescit. Dicitur ignorans Dominum, unde David: Si ambulavero in medio umbrae mortis, quia et caligo mortis est obscura et ad mortem ducit. Dicitur praesens vita, unde: Si ambulavero in medio umbrae mortis, id est praesentis vitae. Dicitur haereticus, vel schismaticus qui est umbra mortis, unde sic potest exponi praedicta auctoritas: Si ambulavero in medio umbrae mortis, id est inter haereticos et schismaticos
 
 
-[0986C] {#pl.210.0986c}
+[986C] {#pl.210.986c}
 Ungere, proprie. Notat divina gratia reficere, unde: Propterea unxit te Deus tuus oleo laetitiae, id est divina gratia, etc.
 Unguentum, proprie. Dicitur donum Spiritus sancti, unde in Cant.: quia Dulciora sunt ubera tua vino, fragrantia unguentis optimis. Dicitur gratia Dei, unde David: Sicut unguentum in capite quod descendit, etc.: hic enim unguentum significat plenitudinem gratiae quae fuit in Christo. Dicitur virtus, unde in Cant.: Curremus in odorem unguentorum tuorum, id est in opinionem tuarum virtutum. Dicitur etiam miraculum, ut in praefato exemplo: Curremus in odorem unguentorum tuorum, id est in famam nominis tui. Dicitur fides aeternorum bonorum, quae unguentis sunt comparabilia, unde iterum: Curremus in odorem unguentorum tuorum.
 
 
-[0986D] {#pl.210.0986d}
+[986D] {#pl.210.986d}
 Unguis proprie. Dicitur planum, unde solet dici: Istud factum est ad unguem, id est plene et plane. Dicitur finis rei, unde per prophetam dicitur: Peccatum Judae scriptum stylo ferreo in ungue adamantino, hoc superius dictum est. Culpa Judaeorum per fortem Dei sententiam in fine punienda servatur.
 Ungula, proprie. Dicitur persecutio vel suggestio diaboli, unde in Job: Terram ungula fodit, id est diaboli suggestio ad corda terrenorum pervenit. Dicitur virtutum perfectio, unde de praedicatore Job ait: Terram ungula fodit, quia praedicator audientium virtutum perfectione terrenas cogitationes ejicit et alienat.
 
 
-[0987A] {#pl.210.0987a}
+[987A] {#pl.210.987a}
 Unicornis est animal habens unum cornu in nare, unde et Graece rhinoceros dicitur. Dicitur Christus, unde David: Et aedificavit sicut unicornis sanctificium suum. Dicitur Judaeus in uno cornu confidens, id est in lege Mosaica, unde David: Libera me de ore leonis et a cornibus unicornium. Etiam dicitur singularis potestas, unde Psalmista: Et exaltabitur sicut unicornis cornu meum, id est fortitudo mea, quae consistit in unitate fidelium quae est sicut unicornis singularis potestas, exaltabitur destructis haeresibus. Dicitur diabolus, unde Job: Nunquid alligabis rhinocerota ad arandum loro tuo? Rhinoceros enim interpretatur unicornis.
 Unicum dicitur singulare. Dicitur unum, unde David: Unicus et pauper sum ego. Dicitur humana Christi natura, quae singulariter dicitur unica, quia singulariter concepta, singulariter nata; unde David: Erue a framea, Deus, animam meam et de manu canis unicam meam.
 
 
-[0987B] {#pl.210.0987b}
+[987B] {#pl.210.987b}
 Unum aliquando notat unitatem, unde Boetius in lib. De sancta Trinitate: Quidquid est ideo est quia unum numero est. Notat simplicitatem divinae naturae, unde in Evangelio Christus: Ego et Pater unum sumus. Notat immutabilitatem aeternae beatitudinis, unde David: Unam petii a Domino, hanc requiram. Notat integritatem, unde dicitur in Symbolo: Sicut anima rationalis et caro unus est homo, ita Deus et homo unus est Christus. Dicitur consensus, unde in Act. apostolorum: Erat eis cor unum et anima una. Signat unionem, unde omnes dicuntur una Ecclesia; et David: Ecce quam bonum et quam jucundum habitare fratres in unum, et Philosophus ait: Participatione speciei plures homines unus. Notat adjuvationem, unde: Plures lapides sunt unus acervus. Notat similitudinem, unde Apostolus: Qui adhaeret Deo unus spiritus est cum eo. Notat discretionem, unde dicitur: Smaragdus est unus lapis, id est ab alio discretus. Notat pluralitatis exclusionem, unde Dominus in Exodo: Audi, fili Israel: Dominus Deus tuus unus est.
 
 
-[0987C] {#pl.210.0987c}
+[987C] {#pl.210.987c}
 Urbs, proprie. Dicitur mens, unde Salomon: Sicut urbs patens et absque murorum ambitu, ita vir qui non potest in loquendo cohibere spiritum suum. Si enim homo murum silentii non habet, patet inimici jaculis civitas mentis. Dicitur Ecclesia, unde propheta: Urbs fortitudinis nostrae Sion, id est Ecclesia.
 
 
-[0987D] {#pl.210.0987d}
+[987D] {#pl.210.987d}
 Urere, proprie. Notat etiam purgare, unde David: Ure renes meos. Notat luxuria hominem inflammare, unde Apostolus: Melius est nubere quam uri. Notat desiccari, unde hiems dicitur urere herbas. Poeta enim: Urit enim campum lini seges, urit avena.
 Urgere notat cogere. Notat instare, unde dicitur in historiis: Urgebat enim necessitas, id est instabat, et in hymno: Solemnis urgebat dies. Notat etiam claudere, unde David: Neque urgeat per me puteus os suum.
 
 
-[0988A] {#pl.210.0988a}
+[988A] {#pl.210.988a}
 Ursus, proprie. Dicitur tyrannus vel infidelis, unde: Vitulus et ursus pascuntur simul
 Urtica, proprie. Dicitur homo injustus qui alios pravo verbo et exemplo pungit, unde Isaias: Pro urtica ascendet abies, id est locum malorum occupabunt boni. Dicitur pravae cogitationis prurigo, unde Dominus per prophetam sub specie Babylonis mentem confusam redarguit, dicens: Orientur in domibus ejus urticae et spinae. Per urticas cogitationum prurigines, per spinas vitiorum punctiones figurantur. In domibus ergo Babylonis urticae et spinae pullulant, quia in confusione mentis reprobae et desideria cogitationum surgunt, quae exasperant, et operum peccata quae pungunt
 
 
-[0988B] {#pl.210.0988b}
+[988B] {#pl.210.988b}
 Usia proprie aliquod compositum ex materia et forma. Dicitur etiam divina natura, unde: Pater et Filius et Spiritus sanctus una usia.
 Usiosis est res subsistens sua substantiali proprietate, unde homo et asinus dicuntur usioses. Dicitur etiam substantialis proprietas; unde, ut supra dictum est, dicit Augustinus substantiales differentias recipiendas esse inter usioses
 Usque, praepositio. Aliquando notat locum, aliquando tempus et multa alia, sicut in diversis Scripturae locis invenitur, aliquando notat principium inclusive, ut ibi: A planta pedis usque ad verticem, id est nec est in vertice. Aliquando exclusive, ut ibi: Omnes declinaverunt, etc., non est usque ad unum, id est propter solum Christum videlicet, etc.-- Usque adverbium notat circumvolutionem. Aliquando notat tempus, aliquando locum; tempus, ut ibi: Sed tu, Domine, usquequo? Locum, ut cum dicitur: Usquequo ibimus?
 
 
-[0988C] {#pl.210.0988c}
+[988C] {#pl.210.988c}
 Usura, proprie. Dicitur peccatum, quia plus redditur in poenis quam commissum sit in culpis. Dicitur rapina, unde dicit auctoritas quod ab illis licet usuras exigere quibus licet bella ingerere. Dicitur multiplicatio talenti Domini, id est doctrinae quam debet doctor multiplicare in auditorum animis, unde legitur in Evangelio quod paterfamilias a servis exigit usuram: hic paterfamilias est Christus qui multiplicationem a servis suis, id est doctoribus, exigit.
 
 
-[0988D] {#pl.210.0988d}
+[988D] {#pl.210.988d}
 Ut aliquando ponitur pro postquam, unde in Luca: Ut cognovit quod Jesu accubuisset, id est postquam. Aliquando pro quamvis, et hoc patet. Aliquando pro ne, unde in Psalmo: Quoniam dolose egit in conspectu ejus, ut inveniatur iniquitas ejus ad odium, id est ne iniquitatem suam agnoscat et odio habeat, secundum quem modum soliti sumus dicere: Cave ut facias, id est ne facias. Aliquando notat consecutionem, unde Apostolus: Lex subintravit ut abundaret delictum, id est hoc secutum est. Aliquando occasionem, ut in eodem exemplo potest intelligi, ut sit sensus: Lex subintravit, id est lex fuit occasio abundantiae delicti. Aliquando veritatem, unde Paulus: Habitu inventus ut homo. Aliquando similitudinem, unde idem: Ut sapiens architectus fundamentum ponit. Aliquando notat efficientem causam, unde Christus ait: Ad hoc veni in mundum ut qui non vident videant.
 
 
-[0989A] {#pl.210.0989a}
+[989A] {#pl.210.989a}
 Uter, proprie. Dicitur homo retinens mandata Dei, sicut uter retinet liquorem, unde David: Factus sum sicut uter in pruina, id est mandata Dei retinens inter peccatores. Dicitur aliquis in quo exstincta est concupiscentia, quia uter fit de pellibus mortui animalis, unde secundum aliam expositionem: Factus sum sicut uter in pruina, id est mortuus concupiscentiae. Dicitur homo carnalis, unde Dominus: Neque mittunt vinum novum in utres veteres, sed vinum novum in utres novos, quia spiritualia praecepta non sunt mittenda carnalibus, sed spiritualibus Dicitur timor mortis, unde David: Congregans sicut in utrem aquas maris, quia infideles, qui per aquas maris signantur, non audent mutire timentes pelli suae, et ita intus tenent mala quae non audent foras emittere. Dicitur etiam Ecclesia, unde David: Sicut in utrem aquas maris Deus congregat, id est consolidat fluctuantes populos in unitatem Ecclesiae, quae Ecclesia mortificat carnem suam. Dicitur confessio mortificati peccati, unde: Congregans sicut in utrem aquas maris, id est populos saeculi in confessione mortificati peccati ne libere defluant.
 
 
-[0989B] {#pl.210.0989b}
+[989B] {#pl.210.989b}
 Uterus, proprie. Dicitur occulta Dei substantia, unde David: Ex utero ante Luciferum genui te. Dicitur primus motus conscientiae, unde Job: Fuissem quasi non essem de utero translatus ad tumulum, id est de primo motu conscientiae. Dicitur etiam carnalis observantia Judaeorum, unde Christus ad Patrem ait: In te projectus sum ex utero, id est carnalibus observantiis legis. Dicitur mens, unde de hypocrita dicitur in Job: Concepit dolorem et peperit iniquitatem, et uterus ejus praeparat dolos; mens hypocritae dolos concipit cum perversa cogitat, iniquitatem parit cum explere coepit quod cogitavit. Dicitur cogitatio, unde Psalmista: Erraverunt ab utero, et locuti sunt falsa. Dicitur divina praeordinatio, unde in Job: De cujus utero egressa est glacies? et gelu de coelo quis genuit? id est de cujus providentia processit gratia quae refrigerat vitiorum incentiva. Dicitur legalis observantia, unde Apostolus: Cum autem placuit ei, me segregavit de utero matris meae, id est de legali observantia, etc.
 
 
-[0990A] {#pl.210.0990a}
+[990A] {#pl.210.990a}
 Uti, proprie. Notat in usu habere temporalia propter Deum, unde Augustinus: Uti est rem quam quis habet in usum referre ad id obtinendum quod est frui, Deum videlicet. Aliquando etiam sumitur pro frui; aliquando sumitur pro habitu, sed improprie.
 Uva, proprie. Dicitur saecularis mens, unde propheta: Exspectavi ut faceret uvas et fecit labruscas, etc. Dicitur caro Christi, unde in Genesi: Lavabit stolam suam in sanguine uvae, id est Christus lavabit carnem suam in proprio sanguine. Dicitur opus malum, unde: De uva eorum uva fellis, id est opus eorum pravum. Dicitur fervor dilectionis, unde de hypocritis dicitur: Nunquid colligunt de spinis uvas; spinae, id est tribuli, sunt haeretici qui lacerant et pungunt mentes hominum; uva est fervor dilectionis; ficus dulcedo conversationis. Sicut ergo de spinis non nascuntur uvae, neque de tribulis ficus, sic nec haeretici fervent dilectione, nec student bona operatione; dicitur peccatum, unde Ezechiel: Patres vestri comederunt uvam acervam, dentes autem filiorum obstupescunt; quasi dicat: Posteri puniuntur pro peccatis praedecessorum.
 
 
-[0990B] {#pl.210.0990b}
+[990B] {#pl.210.990b}
 Uxor, proprie. Dicitur Ecclesia. Quamobrem relinquet homo patrem et matrem suam, et adhaerebit uxori suae, id est Ecclesiae, et erunt duo in carne una, id est in consimili natura. Dicitur concupiscentia, unde in Evangelio: Uxorem duxi. Ille uxorem ducit qui adhaeret concupiscentiae, et inde prava opera generat tanquam filios. Dicitur sensualitas, unde Gregorius: Tria sunt quae cogunt hominem a domo exire: fumus, stillicidium et mala uxor; et in Psalmo: Uxor tua sicut vitis abundans.
 
 ### V
 
 
-[0990C] {#pl.210.0990c}
+[990C] {#pl.210.990c}
 V
 
 
-[0989] {#pl.210.0989}
+[989] {#pl.210.989}
 Vacare, proprie. Notat intendere, unde Apostolus: Nolite fraudare invicem, nisi forte ex consensu, ut vacetis orationi. Notat alienum esse vel cessare, unde solet dici: Hoc non vacat a mysterio, et Judaei vacabant in Sabbato a servili opere. Notat officium non habere, unde legitur quod Dominica vacat, id est non habet officium. Notat relinqui, unde poeta: Quanquam inclyta multum Cantu . . . sed plura vacat. Notat licere vel delectari, unde Ovidius Non vacat admisso subdere calcar equo.
 
 
-[0989D] {#pl.210.0989d}
+[989D] {#pl.210.989d}
 Vacca, proprie. Dicitur etiam fatuus vel indiscretus, unde Psalmista: Congregatio taurorum in vaccis populorum, vel, secundum aliam litteram: In vaccis bubalorum. Tauri dicuntur haeretici propter superbiam vel petulantiam. Vaccae, simplices qui ab haereticis decipiuntur propter simplicitatem.
 
 
-[0990D] {#pl.210.0990d}
+[990D] {#pl.210.990d}
 Vacillare, proprie. Notat infirmari, unde: Vacillantes confirmaverunt sermones vestri. Notat etiam dubitare, unde aliquis dicitur vacillare in fide.
 Vadere, proprie. Notat aspectibus humanis subtrahi, unde Dominus: Vado et venio ad vos. Notat obedire vel mentis motu moveri, unde in Evangelio: Vade, et tu fac similiter. Item: Vade, et amplius noli peccare.
 Vae aliquando insinuat miseriam temporalem, aliquando notat aeternam damnationem; unde in Evangelio: Vae tibi, Corozain, vae tibi, Bethsaida! et alibi: Vae vobis, hypocritae!
 Vagina, proprie. Dicitur humanitas Christi qui tectus fuit in primo adventu, unde: Gladius Dei est Christus, qui in primo adventu vagina tectus fuit humanitatis. Dicitur occulta et prava cogitatio, unde Job: Egrediens de vagina sua et fulgurans in amaritudine sua, id est revelabit malitiam suam, id est pravam cogitationem. Dicitur infirmitas, in qua significatione frequenter reperitur in physica (?).
 
 
-[0991A] {#pl.210.0991a}
+[991A] {#pl.210.991a}
 Valitudo. Dicitur fortitudo; unde et homo dicitur validus, id est fortis. Dicitur etiam infirmitas et validus infirmus, etc.
 Vallis, proprie. Dicitur Jerusalem, quae propter peccatorum dejectionem dicitur vallis, unde Isaias: Onus vallis visionis. Dicitur mundus, unde David: In valle lacrymarum, in loco quem posuit. Dicitur poenitens, unde: Omnis vallis implebitur. Dicitur humilitas, unde in Canticis: Descendi in hortum nucum, ut viderem poma convallium, id est fructus humilitatis. Dicitur humilis, unde David: Valles abundabunt frumento.
 
 
-[0991B] {#pl.210.0991b}
+[991B] {#pl.210.991b}
 Vanitas, proprie. Dicitur aliquid terrenum, unde: Vanitas vanitatum, et omnia vanitas. Dicitur mutabilitas, unde Apostolus: Omnis creatura vanitati subjecta est, id est mutabilitati. Dicitur idolum, quod non est quod esse videtur, unde David: Utquid diligitis vanitatem et quaeritis mendacium?
 Vanum dicitur falsum sive mendacium, unde Psalmista: Vana locuti sunt unusquisque. Dicitur transitorium, unde omnia transitoria dicuntur vana; et David: Qui non accepit in vano animam suam, id est cujus anima non adhaesit terrenis. Dicitur etiam inutile sive superfluum, unde verba alicujus dicuntur vana, id est otiosa vel superflua.
 
 
-[0991C] {#pl.210.0991c}
+[991C] {#pl.210.991c}
 Vapor dicitur fumus. Dicitur homo nunquam in eodem statu permanens, unde homo dicitur vapor ad modicum parens. Dicitur Filius Dei, unde de Filio Dei dicitur in Sapientia, qui est liber Philonis: Vapor est causa virtutis Dei; quia, sicut vapor procedit a re et est ejusdem naturae cum re a qua procedit; per vaporem enim habetur notitia quodammodo de ipsa re vel aliquid tamen est vapor alia vel aliud res a qua procedit: sic Filius procedit a Patre manens in eadem natura cum Patre. Est enim alius Filius, alius Pater, per Filium autem habetur notitia de Patre.
 
 
-[0991D] {#pl.210.0991d}
+[991D] {#pl.210.991d}
 Vas, proprie. Dicitur etiam sacerdotale vestimentum virtutis significativum, unde in lib. Sapientiae de Aaron dicitur: Et coronabit illum in vasis virtutis. Dicuntur arma, unde in Isaia vasa belli dicuntur arma. Dicitur instrumentum organicum, unde Jer.: A vasis cithararum usque ad omne vas musicum. Dicitur cor vel conscientia, unde legitur in Evangelio quod acceperunt oleum in vasis suis, id est in cordibus vel in conscientiis. Dicitur Scriptura, in qua continetur cibus animae, unde David: Confitebor tibi in vasis psalmi. Dicitur haereticus qui propinat aliis mortis poculum, unde David: Et in eo paravit vasa mortis, id est haereticos; vel obscura loca sacrae Scripturae dicuntur vasa mortis, quia quibusdam sunt occasio mortis. Sancti etiam praedicatores occasionaliter dicuntur vasa mortis, unde Apostolus: Aliis sumus odor vitae in vitam, aliis mortis in mortem. Dicitur auditor qui recipit doctrinam, unde Isaias: Fraudulenti vasa pessima sunt. fraudulenti auditores doctoris. Dicitur uxor, unde Apostolus: Ut sciat unusquisque vestrum vas suum possidere in sanctificatione; uxor enim est quasi vas quo utitur homo, et ipsa caste regenda est. Dicitur Ecclesia vel Christus, unde David: Factus sum tanquam vas perditum. Dicitur aeterna beatitudo, unde Dominus: Elegerunt bonos in vasa sua, id est in aeternam beatitudinem; etiam Paulus antonomastice dicitur vas electionis. Boni etiam dicuntur vasa in honorem facta, mali vero vasa contumeliae. Apud Isaiam etiam vas dicitur navis, dicitur vas papyreum, unde ipse Isaias naves vocat vasa papyrea.
 
 
-[0992B] {#pl.210.0992b}
+[992B] {#pl.210.992b}
 Vastitas idem quod magnitudo. Dicitur destructio vel desolatio, unde Isaias: Sicut in vastitate hostili.
 Vectis dicitur lignum vel ferrum quod ex transverso ponitur in pariete, ut firmior sit paries; unde legitur de vectibus qui adhaerent parieti. Dicitur lignum, quo mediante aliquid defertur, unde legitur quod vectes immittebantur annulis, quando deferebatur arca. Dicitur diabolus, unde Isaias: Super Leviathan serpentem vectem, per hoc diabolum etiam durum insinuat et mollem. Serpentem eum vocat, quia mollis est per blanditias; vectem vocat, quia durus est per malitiam. Dicitur fortitudo, unde Isaias: Cor meum ad Moab clamabit, vectes ejus usque ad Segor vitulam consternantem, id est fortitudo ejus. Segor civitas dicta est vitula propter luxuriam inhabitantium, et dicta est consternans, quia tertio terraemotu funditus eversa est. Dicitur munitio, unde per Isaiam de Chaldaeis Dominus dicit: Et detraxit vectes universos. Dicitur clavus, unde legitur quod transfixus vecte per caput Amos in terram suam delatus est et mortuus. Dicitur status ille in quo animae in inferno ita detinebantur ante adventum Christi, quod exire non poterant; unde de Christo legitur quod portas aereas et vectes ferreos confregit, id est quosdam ex inferno liberavit. Status etiam beatorum dicitur vectis eo quod privari paradiso non potuerunt, nec aliquis de malis post diem judicii ipsum ingredi potest; unde David: Quoniam confortavit seras portarum tuarum, vel vectes secundum aliam litteram. Dicitur littus maris, unde Dominus ad Job ait: Circumdedi illud terminis meis et posui vectem et ostia
 
 
-[0992D] {#pl.210.0992d}
+[992D] {#pl.210.992d}
 Vehemens idem est quod vesanus, quia fertur extra mentem. Dicitur Spiritus sanctus vel quia est vae aeternum demens, id est aeternam damnationem, vel quia est mentem nostram ad superiora vehens
 Vel aliquando ponitur disjunctive, ut si dicam: Hoc animal est sanum vel aegrum. Aliquando subjunctive vel elective, ut cum dicitur: Accipe hoc vel illud. Aliquando pro saltem, ut cum dicitur: Non vis illud facere, vel illud fac, id est saltem. Aliquando notat disjunctionem inter partes temporis, ut cum dicitur: Iste tota die orat vel legit, id est, in una parte orat et in alia legit. Aliquando tamen distinguit inter vocabula, ut si dicam: Matthaeus vel Levi.
 
 
-[0993A] {#pl.210.0993a}
+[993A] {#pl.210.993a}
 Velamen, proprie. Dicitur etiam verecundia, unde Abimelech ait Sarae: Ecce mille argenteos dedi fratri tuo, hoc erit tibi in velamen oculorum, id est in verecundiam, quia immunda deprehensa es. Dicitur obscuritas legis, unde Apostolus ait quia adhuc velamen positum est super faciem Moysi; per Moysen lex, per faciem intelligentia, per velamen obscuritas designatur.
 Velamentum proprie. Dicitur protectio, unde David: In velamento alarum tuarum. Dicitur etiam figura, unde dicitur quod Evangelia latebant sub velamento legis.
 
 
-[0993B] {#pl.210.0993b}
+[993B] {#pl.210.993b}
 Velle proprie notat ratione moveri, unde in Apostolo: Velle mihi adjacet, perficere autem non invenio; et alibi in eodem: Non enim quod volo bonum hoc ago. Notat ad effectum producere, unde de Deo dicitur: Omnia quaecunque voluit fecit. Notat consulere, unde de Deo dicitur quod vult omnes homines salvos fieri. Notat signa voluntatis exhibere, unde in Evangelio: Jerusalem, quoties volui congregare. Notat approbare, unde dicitur quod Deus vult malos damnari.
 Vellus, proprie. Dicitur Judaicus populus qui primo pluvia divinae gratiae est irrigatus, qui tamen ab Ecclesia quasi ovis suo vellere erat spoliandus. Dicitur Synagoga excaecata, unde in Psalmo: Descendet quasi pluvia in vellus, quia prius gratia Dei descenderat in Judaeos, de quibus elegit apostolos. Dicitur Maria virgo gloriosa, unde sic potest exponi praedicta auctoritas: Descendet sicut pluvia in vellus, quia Christus, sine omni strepitu carnis, descendet in uterum virginis. Et congrua similitudo: vellus enim accipiendo vel reddendo aquam, integrum manet, sicut in Virgine integritas ante partum, post partum, in partu permansit.
 
 
-[0993C] {#pl.210.0993c}
+[993C] {#pl.210.993c}
 Vena, proprie. Dicitur initium divinae inspirationis, unde Job: Suscepit auris mea venas susurri. Dicitur origo fontis. Dicitur etiam lingua, unde Salom.: Vena corrupta et justus cadens coram impio. Evenit enim saepe, ut qui majori scientia praediti fulgebant, ad ultimum plus volentes sapere quam fragilitati concessum est humanae, insipientiae foveam decidant. Dicitur vis ingenii, unde solet dici: Hoc processit ex vena ingenii mei. Dicitur maneries terrae, unde Job: Habet argentum venarum suarum principia.
 
 
-[0993D] {#pl.210.0993d}
+[993D] {#pl.210.993d}
 Vendere, proprie. Notat etiam praedicare; sancti enim praedicatores praedicationem praerogant et fidem apostolis reportant, unde Joannes in Apoc.: Ne quis possit vendere vel emere nisi quis habuerit characterem aut nomen bestiae; quia ipsi Antichristum non poterunt praedicare sanctum, illos solum praedicabunt qui Antichristum imitabuntur. Notat etiam subjici alterius dominio, unde legitur quod Adam vendidit se diabolo pomi edulio. Notat etiam exponere, unde David: Vendidisti populum tuum sine peccato.
 
 
-[0994A] {#pl.210.0994a}
+[994A] {#pl.210.994a}
 Venenum, proprie. Dicitur deceptio, unde David: Venenum aspidum sub labiis eorum. Dicitur ars magica, unde veneficos vocat illos qui magicis utuntur artibus. Eosdem etiam sanctus Joannes in Apoc. vocat veneficos.
 Venire idem est quod ire. Notat etiam gratiam infundi, unde Christus ait ad Nicodemum de Spiritu sancto: Nescis unde veniat, et quo vadat, id est cui se per gratiam infundat.
 Venter, proprie. Dicitur etiam memoria, quia sicut venter continet escas, ita et memoria sententias, unde: De absconditis tuis adimpletus est venter eorum. Dicitur doctrina legalis, unde Christus ait ad Patrem: De ventre matris meae, Deus meus es tu, id est ex quo suscepisti doctrinam legalem quae fuit matris, id est Synagogae. Dicitur cor, unde in Cant.: Dilectus meus misit mianum suam per foramen et ad tactum ejus venter meus contremuit, id est ad inspirationem divinam contremuit cor meum. Dicuntur infirmiores qui sunt in Ecclesia Dei, unde David: Factum est cor meum tanquam cera liquescens in medio ventris mei; et alibi: Venter tuus sicut crater tornatilis. Venter, qui est mollior pars corporis, infirmos in Ecclesia Dei significat, quibus etiam manifesta est sapientia Christi et voluntas, cujus manifestatio figuratur per liquefactionem cordis Christi. Dicitur sensualitas, unde in Psalmo: Conglutinatus est in terra venter noster. Dicitur compassio, unde Isaias: Venter meus ad Moab ut cithara clamabit; id est affectus meae compassionis consonabunt miseriae Moab sicut chordae consonant in cithara. Dicitur conscientia, unde Jer: Ventrem meum doleo. Dicitur paradisus, unde Job: Cur non conclusit ostia ventris qui portavit me, nec abstulit mala ab oculis meis. Ex paradiso namque humanum genus velut de ventre prodiit, ubi conceptio nostra inchoavit, ubi origo hominum homo primus habitavit, sed hujus ventris ostia serpens aperuit, quando prava persuasione hominem a paradiso ejecit. Dicitur caro, unde in Psalmo: Conturbatus est in ira oculus meus, anima mea et venter meus. Dicitur avaritia, unde de iniquo dicitur in Job: Confringens nudavit pauperis domum, rapuit et non aedificavit eam, nec est satiatus venter ejus. In Moralibus, Domum pauperis confringit et nudat, qui eum quem per potentiam nudat et conterit, exspoliare quoque per avaritiam non erubescit. Rapit et non aedificat eam quia non solum de suo nihil tribuit, sed etiam quod erat alienum tulit. Bene ergo subditur: « Nec satiatus est venter ejus. » Venter quippe iniqui avaritia est, quia in ipsa colligitur quidquid perverso desiderio glutitur. Liquet vero quia avaritia desiderati rebus non minuitur, sed augetur. Dicitur luxuria sicut Dominica voce serpenti dicitur: Pectore e ventre repes, id est per superbiam et luxuriam terrenos decipies
 
 
-[0995A] {#pl.210.0995a}
+[995A] {#pl.210.995a}
 Ventilabrum est proprie instrumentum quod discernit grana a paleis. Dicitur etiam judicium, unde in Evangelio: Ventilabrum in manu ejus.
 Ventilare proprie. Notat purgare, unde in Evangelio dicitur quod Dominus ventilabit aream suam. Notat agitare, unde Theodolus: Ventilat aestro . . . decoratam cornibus Io. Notat propulsare, unde auctoritas quod ideo praedicatores assimilantur arietibus quia cornibus, id est duorum Testamentorum auctoritatibus, ventilant inimicos. Notat moveri, unde in Job quod justus non ventilatur omni vento, id est non movetur omni tentatione.
 
 
-[0995B] {#pl.210.0995b}
+[995B] {#pl.210.995b}
 Ventus, proprie. Dicitur fluxus vitae humanae, unde Job: Vita mea tanquam ventus urens, id est fluxus humanae vitae. Dicitur divina vindicta, unde Job: Tollet eum ventus urens, id est divina vindicta. Dicitur etiam malignus spiritus, unde secundum aliam expositionem: Quis enim hoc loco ventus urens vocatur nisi malignus spiritus, qui desideriorum flammas in corde excitat, ut ad aeternum supplicium trahat. Dicitur transitoria prosperitatis, unde in Job legitur: Elevasti me, quasi super ventum ponens, elisisti me valide; per ventum transitoriae vitae prosperitas designatur, et quia praesentis vitae gloria quasi in alto cernitur et nulla stabilitate solidatur, elevatus velut super ventum ponitur qui prosperitate transitoria laetatur; sed valide eliditur, quando ab illa gloria in profundum adversitatis dejicitur. Dicitur etiam res transitoria, unde in persona infirmorum ait Job: Sicut ventus abstulisti desiderium meum; venti nomine res transitoria accipitur, ventus ergo desiderium tollit, cum res transitoria aeternitatis appetitum tollit. Dicitur concussio extremi judicii, unde propheta: Vidi et ecce ventus turbinis veniebat ab aquilone; per ventum pertubatio ultimi judicii, per aquilonem peccatorum frigiditas designatur; ventus ergo turbinis ab aquilone venit, quia nimirum causa peccatorum exigunt ut districti judicii concussio omnia simul elementa conturbet. Dicitur superbia, unde David: Non sic impii, non sic; sed tanquam pulvis quem projicit ventus a facie terrae. Dicitur gravis tentatio, unde Psalmista: Fiant tanquam pulvis ante faciem venti, id est cedant minori tentationi ante instantiam majoris. Dicitur fertilitas doctrinae, unde de levibus et instabilibus dicitur quod cedunt omni vento doctrinae. Dicitur pars mundi, unde legitur quod electi colliguntur in quatuor ventis, id est plagis. Dicitur praedicator, unde David: Qui producit ventos de thesauris suis, id est praedicatores mittit secundum quod praeordinavit. Dicitur anima, unde David: Et volavit super pennas ventorum, quia cum comprehensibilitas ejus superat virtutes animarum, quibus se pennis a terrenis timoribus liberat, in auras sustollunt. Dicitur inutilitas vel mendacium, unde: Vos profertis verba in ventum, id est otiosa vel falsa.
 
 
-[0996A] {#pl.210.0996a}
+[996A] {#pl.210.996a}
 Venundare idem est quod vendere, unde: Venundatus est Joseph. Notat peccato subjici, unde Job in persona generis humani ait: Venundatus sum sub peccato.
 Vepres proprie dicuntur peccata, unde in Isaia de Synagoga legitur quod ascendent super eam vepres. Dicitur Deus qui aeterna poena punit malos, unde Isaias: Quis dabit me spinam et veprem? Dicitur malus, unde Isaias: Succensa est quasi ignis impietas, veprem et spinam vorabit.
 Verax dicitur aliquis ratione immutabilitatis. Dicitur aliquis ratione promissionis qua solvit quod promittit, unde: Solus Deus verax: quia solvit quod promittit et solvere potest. Dicitur aliquis ratione enuntiationis, quia verum annuntiat, unde: Solus Deus dicitur verax, quia falsum dicere non potest.
 
 
-[0996B] {#pl.210.0996b}
+[996B] {#pl.210.996b}
 Verber, proprie. Dicitur correctio, unde: Meliora sunt verbera corrigentis amici quam oscula blandientis inimici, quia ille punit zelo justitiae, etc.
 Verbum, proprie. Significat intellectum et dicitur verbum a verbere, id est passione animae. Intellectus enim animae passio dicitur, unde Aristoteles: Ea quae sunt in voce sunt notae earum passionum quae sunt in anima, id est intellectuum. Dicitur vox exterior significans intellectum, unde: Verba mea auribus percipe, Domine. Dei Filius etiam dicitur Verbum, quia sicut intellectus procedit a mente et est coaevus menti, alius tamen a mente, sic Filius procedit a Patre, Patri coaeternus, alius tamen a Patre; unde et vox materialis verbum dicitur, vel quia significat verbum mentis, id est intellectum; vel a verbere aeris, quia plectro linguae formatur, unde et Plato vocem vocat plagam aeris. Quod autem Dei Filius Verbum dicatur, Joannes evangelista insinuat, dicens: In principio erat Verbum. Et Augustinus affirmat super eumdem locum. Dicitur etiam res digna verbo. Legitur in lib. Regum: Non fuit in domo Domini quod non ostenderet eis Ezechias, id est res digna verbo. Est etiam verbum res inutilis, unde ait David ad Eliab fratrem suum: Nunquid non verbum est? id est res inutilis, vel nunquid non habeo in mente quod dico in ore? Dicitur falsum et otiosum, unde solet dici: Verba sunt haec, id est falsa vel otiosa.
 
 
-[0996D] {#pl.210.0996d}
+[996D] {#pl.210.996d}
 Verecundia dicitur pudor, unde Apostolus: Ad verecundiam vestram dico. Dicitur timor, unde Psalmista: Induantur confusione et verecundia.
 Veritas, proprie. Dicitur Deus, unde in Evangelio: Ad hoc veni in mundum, ut testimonium perhibeam veritati, etc. Etiam Christus ipse de se ipso dicit: Ego sum via, veritas et vita. Dicitur bonum aeternum, unde in Evangelio: Deus spiritus est et qui adorant eum in spiritu et veritate, id est in bona intentione et pro aeternis. Dicitur virtus qua homo solvit quod promittit, unde Tullius veritatem ponit inter speciem virtutis. Dicitur bona operatio, unde Apostolus: Sed in azymis sinceritatis et veritatis, id est puritate innocentiae id est bona operatione. Dicitur confessio veritatis, unde David: Veritas de terra orta est, id est confessio de homine peccatore nata est ut se accuset. Dicitur adimpletio promissionis, unde David: In veritate disperde illos, et sicut promisisti; et alibi secundum aliam expositionem: Misericordia et veritas obviaverunt sibi. Dicitur justitia, unde: Misericordia et veritas obviaverunt sibi, id est in Christo convenerunt misericordia et justitia. Dicitur effectus justitiae, unde David: Universae viae Domini misericordia et veritas, id est in omni opere Dei est effectus misericordiae et justitiae. Dicitur manifestatio effectus justitiae divinae, unde secundum aliam expositionem: Universae viae Domini, id est viae Domini dicuntur duo adventus Domini. Primus quando venit in carne ut judicaretur, secundus quando veniet ad judicium ut mundus judicetur ab eo. In primo manifestatus est effectus misericordiae, in secundo manifestabitur eftectus justitiae, quando omnes generationes judicabuntur ab eo.
 
 
-[0997B] {#pl.210.0997b}
+[997B] {#pl.210.997b}
 Vermiculus, proprie. Dicitur etiam David vermiculus propter sui humilitatem et fortitudinem, unde legitur in lib. Reg. de eo: Ipse est tenerrimus ligni vermiculus. Dicitur color rubeus, unde: Fuerint peccata vestra rubea quasi vermiculus, velut lana alba erunt. Dicitur distinctio vel varietas, unde in Cant. dicitur: Murenulas aureas faciemus tibi vermiculatas, id est distinctas vel variatas.
 Vermis, proprie. Dicitur Christus, unde David: Ego sum vermis et non homo. Vermis de terra nascitur sine semine, sine strepitu; graditur, conculcatur, vilipenditur. Sic Christus natus est de Virgine sine virili semine, inter homines humiliter vixit; de quo dicit propheta, quod non aperuit os suum, id est tanquam agnus coram tondente se obmutescit, a Judaeis contemptus et conculcatus, occisus fuit. Dicitur peccatum, unde in Job: Putredini dixi: Pater meus es, mater mea et soror mea vermibus; propter hoc quod dixi: Pater meus es, insinuavit quod omnis homo ab origine vitiata descendit; unde et addit: Mater mea et soror mea vermibus, quia scilicet et ab ipsa putredine, et cum ipsa in hunc mundum venimus: quantum ad materiam quippe corruptibilis carnis mater mea et soror mea vermes sunt, quia de putredine processimus, et cum putredine venimus quam portamus. Dicitur amaritudo conscientiae, unde: Vermes non morientur. Dicitur homo, unde legitur: Et si filius hominis vermis. Dicitur carnalis delectatio, unde in Job de luxurioso: Dulcedo illius vermis, quia is qui in desiderio carnalis corruptionis exaestuat, ad fetorem putredinis anhelat. Dicitur etiam cura carnalis, unde de iniquo divite ait Job: Iste moritur robustus et sanus, dives et felix; viscera ejus plena sunt adipe et medullis ossa irrigantur. Alius vero moritur in amaritudine animae suae, absque ullis opibus; et tamen simul in pulvere devenient et eos vermes operient, quia vel istum ut cupita habeat, vel illum ne habita amittat, carnales cogitationes premunt.
 
 
-[0997D] {#pl.210.0997d}
+[997D] {#pl.210.997d}
 Vernaculus vel verna servus natus in domo domini sui. Dicitur etiam famulus, unde legitur in Genesi quod Abraham duxit secum trecentos vernaculos.
 
 
-[0998A] {#pl.210.0998a}
+[998A] {#pl.210.998a}
 Versus est metrica oratio; versus etiam propositio est secundum quod dicitur: Ille respondet versus illam partem. Dicitur etiam clausula, unde et clausulae psalmi versus dicuntur. Similiter in lectionibus aliquis etiam homo dicitur versus ad hoc factum vel ad illud negotium.
 Vertere proprie. Notat etiam convertere; unde David: Verte impios, et non erunt.
 Vertex dicitur summitas rei, unde et vertex montis dicitur; caput etiam omnis vertex dicitur. Arcticus etiam polus qui semper nobis apparet et super nos videtur elevari vocatur vertex, unde ait poeta: Hic vertex nobis semper sublimi. Dicitur etiam fides, unde de Juda ait Jeremias: Filii quoque Mempheos et Thanis constupraverunt te usque ad verticem. Per verticem fidei sublimitas intelligitur; usque ad verticem stuprari est post malae operationis usum etiam usque ad ipsam fidei sublimitatem corrumpi. Dicitur major in Ecclesia, unde Isaias: A planta pedis usque ad verticem non est in eo sanitas, id est a majori usque ad maximum, unde et Petrus dictus est vertex apostolorum. Dicitur ratio, unde David: Convertetur dolor ejus in caput ejus et in verticem.
 
 
-[0998B] {#pl.210.0998b}
+[998B] {#pl.210.998b}
 Vertigo dicitur volutio. Dicitur etiam infirmitas, ut legitur in physica. Dicitur etiam stupor, vel timor, unde Isaias: Dominus miscuit in medio spiritum vertiginis.
 
 
-[0998C] {#pl.210.0998c}
+[998C] {#pl.210.998c}
 Verus est proprietas qua aliquis dicitur verus, quia enuntiat verum, unde David: Non est in ore eorum veritas. Et est ratio, qua aliquis intendit dicere verum, unde Paulus: Veritatem dico vobis, et non mentior. Dicitur aliquis verus ratione essentiae, unde Deus dicitur esse verus, quia immutabilis est, vel immutabiliter est, unde in Symbolo: Deum verum de Deo vero. Dicitur etiam Deus verus contra falsos deos, qui non sunt veri dii. Homo etiam dicitur verus, quia enuntiat verum verbum; etiam dicitur verum, quia verum est quod dicitur; propositio dicitur vera, quia verum significat. Intellectus dicitur verus, quia verum conspicit. Juramen tum etiam dicitur verum, quando, habet tres comites, judicium, justitiam et veritatem: judicium quoque dicitur verum, id est rectum. Doctrina dicitur vera, quia verum docet, unde auctoritas: Omne verum a Deo est, id est omnis doctrina vera.
 
 
-[0998D] {#pl.210.0998d}
+[998D] {#pl.210.998d}
 Vespa est proprie species muscae. Dicitur terror, unde Dominus in lege promittens filiis Israel quod praemittat vespas ante eos, id est in adventu eorum immittet terrores spiritus habitantibus in terra promissionis.
 Vespere. Hoc nomen vesper vel hoc nomen vespere ejusdem sunt significationis, et notant aliquando vesperam diei vel temporis, unde in Gen.: Et factum est vespere et mane dies unus. Aliquando notat vesperam gratiae, id est defectum gratiae, unde in Psalmo: Ad vesperam demorabitur fletus, id est miseria incipiens a vespera, id est a defectu gratiae in Adam et in multis, demorabitur et secundum multas calamitates. Aliquando notat vesperam vitae, unde in Psalmo: Exibit homo ad opus suum usque ad vesperam. Aliquando notat finem mundi, unde dicitur quod Christus natus est in vespera mundi. Aliquando notat adversitatem, unde Isaias: De mane usque ad vesperam finies me. Aliquando notat noctem, unde Matthaeus: Vespere autem Sabbati, id est nocte, ut aperte intelligatur; et ne intelligeres noctem antecedentem Sabbatum et non subsequentem, adjicitur: Quae lucescit in prima Sabbati, id est in cujus fine lucescit prima dies Sabbati, id est dies Dominica. Aliquando notat torporem otii, unde in Job: Si dormiero, dicam: Quando surgam? et rursum exspectabo vesperam. Somnus torporem, surrectio excitationem actionis, vespera torporem otii significat. Sancta vero mater Ecclesia, usquequo vita corruptionis ducitur, flere mutabilitatis suae damna non desinit. Quasi dicat: Et quietus exercitium actionis appeto et exercitatus otium quietis.
 
 
-[0999B] {#pl.210.0999b}
+[999B] {#pl.210.999b}
 Vestigium, proprie. Dicitur pes, unde in hymno: Confixa clavis viscera Tendens manus vestigia, id est extendens manus et pedes in cruce. Dicitur opus, unde sancti dicuntur imitari Christi vestigia, id est opera. Dicitur sanctus imitans opera Christi, unde David: Ut non moveantur vestigia mea, id est apostoli et alii sancti non movebuntur a bonis operibus. Dicitur doctrina Christi, unde secundum aliam expositionem: Ut non moveantur vestigia mea, id est doctrinae meae. Dicitur etiam ratio operum Dei, unde dicitur: Forsitan vestigia Dei comprehendens, id est rationes operum ejus. Dicitur signum quod reliquit Christus suis ad imitandum, unde David: Dilatasti gressus meos et non sunt infirmata vestigia mea, quia virtutes quas reliquit suis ad imitandum, non sunt infirmatae in se vel in suis. Dicitur pravum opus, unde in Cant.: Egredere et abi post vestigia gregum, id est post varios actus errantium sequere. Non praecipit, sed permittit, et quid sit eventurum praedicit. Dicitur interior affectus, unde Job: Et vestigia pedum eorum considerasti, id est affectus.
 
 
-[0999D] {#pl.210.0999d}
+[999D] {#pl.210.999d}
 Vestimentum, proprie. Dicitur humana Christi natura, unde propheta: Quare ergo rubrum est indumentum tuum et vestimenta? Dicuntur sancti qui induunt vel induuntur a Christo, unde David: Sicut myrrha et gutta et casia a vestimentis tuis, et alibi: Sicut unguentum in capite, quod descendit in barbam, barbam Aaron, quod descendit in oram vestimenti ejus. Dicitur status innocentiae et immortalitatis, unde in Apoc.: Beatus qui vigilat et custodit vestimenta sua. Ille servat vestimenta sua qui gravioribus peccatis se non maculat. Sacrae Scripturae vel sacramenta Ecclesiae dicuntur esse etiam vestimenta Christi, unde David: Diviserunt sibi vestimenta mea. Per illos qui vestimenta diviserunt perversores Scripturarum intelliguntur. Sicut enim illi actualiter vestimenta diviserunt, sic qui non intendunt ad unitatem spiritualia sacramenta et sacras Scripturas corrumpunt per haereses et pravam expositionem. Dicitur opus, unde Salomon: Vestimenta tua semper sint candida. Dicitur divinitas quae ambit hominem sicut vestimentum, unde David: Amictus lumine sicut vestimento, quia Christus in divinitate invisibilis est. Dicitur homo, unde homo dicitur quasi vestimentum quod comeditur a tinea. Dicitur conventus malorum qui ambit diabolum, unde apud Jeremiam dicitur vestimentum concretum sanguine. Dicuntur coeli qui permutabuntur in die judicii, unde David: Ipsi peribunt, tu autem permanes, et omnes sicut vestimentum veterascent. Dicitur etiam corpus humanum, unde de sanctis potest praedicta auctoritas exponi, quia sicut vestimenta veterascent, id est corpus consumitur.
 
 
@@ -4458,9 +4457,9 @@ Unde etiam Apostolus: Expurgate vetus fermentum.
 Expliciunt Distinctiones dictionum theologicalium a magistro Alano editae.
 
 
-[0685A] {#pl.210.0685a}
+[685A] {#pl.210.685a.2}
 Coenobio S. Aegidii praefuit Hermengaldus ab anno circiter 1179 ad annum usque 1195. Hinc corrigendus de la Serna Santander qui in libro cui titulus: Dictionnaire bibliographique choisi du XVe siècle (Bruxelles, 1806), parte II, pag. 27 et 28, post recensitam Alani Distinctionum editionem Argentinensem ( leg. Daventriensem; nunquam enim Argentinae prodierunt), haec addit: « Hujus operis auctor ab Alano Magno de Insulis distinguendus, anno 1203 defuncto. De quo hic igitur magnus Alanus saeculo uno fere et dimidio senior habendus; Hermengardus enim, abbas S. Aegidii, cui Distinctiones nuncupantur, juxta D. Mabillonium ante annum 1060 obiit: Tunc (anno 1050) Andaonensi monasterio (Saint-André de Villeneuve, près d' Avignon) praeerat Hermengaldus abbas, factus postmodum abbas apud S. Aegidium, ubi post annos septem fato functus est (Annal. SS. ord. S. Bened., t. IV, p. 522) ; quod confirmatur testimonio auctorum Galliae Christianae, t. I, col. 873, ubi de abbatibus Andaonensibus agentes haec scribunt: IV. Hermengaldus, quo sedente Rostagnus I episcopus Avenionensis dedit ecclesiam de Juncariis an. 1050. Hinc patet magistri Alani opus ante annum 1038 absolutum, quo obiit, cui inscriptum est, Hermengaldus. »
 
 
-[0686B] {#pl.210.0686b}
+[686B] {#pl.210.686b}
 Haec erudite, sed inconsiderate Santander. Coenobio quidem S. Aegidii circa annum 1050 praefuit Hermengaldus quidam: « X. Hermengaldus Andaonensis abbas, inquiunt auctores Galliae Christianae (t. VI, col. 483) , circa 1050, deinde S. Aegidii, post annos 7 isthic obiisse dicitur a Mabillonio t. IV Annalium, p. 722, de quo nihil aliunde rescire licuit. » Sed si abbatum San-Aegidianorum seriem evolvere Santander pergisset, mox (ibid., col. 489-90) illi occurrisset Hermengaldus alter, abbas S. Aegidii decimus nonus, qui ante annum 1179, ut diximus, ad annum usque 1195 praefuit. Hermengaldus ille est cui Distinctiones suas Alanus inscripsit.[EDIT. PATR.] Hunc locum restituimus ope codicis ms. sub n. 73 in bibliotheca publica Divionensi asservati. Legitur in editione Daventriensi: Quoniam . . . ignava operum pondera praesentare minime volui, rebus cognatos quibus facinus nihil instructius causa habendi sitis incanduit, etc., corrupte. Videtur legendum secundum quam hoc obtulerunt, etc. Deest aliquid. Dialogus, Asclepius dictus, de Deo, hominibus et rerum universitate, cujus Latina tantum interpretatio exstat, quae a nonnullis Apuleio tribuitur, Mercurii Trismegisti esse vulgo creditur Adam. a S. Victore, seq. V De resurrect. Domini, Patrol. CXCVI. Verbum cadere a cedere non distinguit, utroque in veteri scriptura diphthongo carente. Adam. a S. Victore, seq. V De resurrect. Domini, Patrol., t. CXCVI. Locus corruptus. Videtur deesse aliquid, ut mox post verba Cur interius sensibus, etc. Deest aliquid. De nuptiis Philologiae et Mercurii, ed. Ultr. Frid. Kopp., Francof., 1836, 4o, p. 27. Hujus capituli pars secunda, quae paucis mutatis eadem cum prima est, in vetusta editione seorsim ponitur. Locus corruptus. An secundum aliam intelligentiam, ut saepe alibi? Adam. a S. Victore, seq. V De resurrect. Dom., Patrol. t. CXCVI. Deest aliquid. Sic. Forte legendum, et artus anguinos. Adam. a S. Victore, seq. XIII In dedicatione ecclesiae, Patrol. t. CXCVI. Id., seq. XX In inventione S. Crucis, ib. Apols, apostolus semper. Quae sequuntur spectant ad verbum Loqui, quod reipsa suo loco deest infra, et reponenda sunt post vocem Loquela. Adam. a. S. Victore, seq. V De resurrectione Domini, Patrol. t. CXCVI. Quid sibi velint verba haec, et quomodo ad vocem posse spectent, non videmus. Forte rectius legeretur, a correctione vel ab ecclesiasticae sententiae latione cessat. Edit., a correctione vel ab ecclesiasticae sententiae Ecclesiae latione cessat, corrupte. , ed. Quaedam supplenda videntur, ut sic legatur: quia, ut salix de facili crescit, sic gentilis populus de facili credidit, etc. Sic editio vetus, corrupte. Deest hic aliquid, nam quae sequuntur ad peccatorem referri non possunt. Locus corruptus. Deest aliquid. Deest aliquid.

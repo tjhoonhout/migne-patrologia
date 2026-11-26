@@ -1,17 +1,17 @@
 ---
-id: pl.157.8375
-sigla: pl.157.life-of-geoffrey
+id: pl.157.8375.la
+work: pl.157.8375
 title: "Life of Geoffrey"
-work: "Life of Geoffrey"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8375.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Life of Geoffrey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Vita Goffridi
 GOFFRIDI VITA.

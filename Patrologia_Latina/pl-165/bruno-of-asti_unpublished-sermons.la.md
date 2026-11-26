@@ -1,71 +1,64 @@
 ---
-id: pl.165.3384
-sigla: pl.165.unpublished-sermons
+id: pl.165.3384.la
+work: pl.165.3384
 title: "Unpublished Sermons"
-work: "Unpublished Sermons"
 creator: "Bruno of Asti"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 165"
-columns: "165–0866D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 165"
+columns: "165–866D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3384.xml)"
 status: current
-anchors: "sigla.reference — {#pl.165.colN}"
+anchors: "migne-column — {#pl.165.colN}"
 ---
 
 # Unpublished Sermons
 
 **Author**: Bruno of Asti  
 **Series**: PL 165  
-**Columns**: 165–0866D  
-
+**Columns**: 165–866D  
 [165] {#pl.165.165}
 Sermones inediti
 S. BRUNONIS ASTENSIS EPISCOPI SIGNIENSIS SERMONES TRES INEDITI.
 
 
-[0863] {#pl.165.0863}
+[863] {#pl.165.863}
 464
 SERMO PRIMUS. DE EPIPHANIA DOMINI.
 
 
-[0863B] {#pl.165.0863b}
+[863B] {#pl.165.863b}
 
 ### ADMONITIO.
-
-### ADMONITION.
 ADMONITIO.--Hunc sermonem ex cod. Biblioth. Florentinae S. Marci Membr. in 4. saec. XIII eruimus, cum nulla adhuc in editione Opp. S. Brunonis excusus fuerit. Styli ejus similitudo, et nomen S. episcopi, quo inscribitur, satis conjecturae porrigunt eidem auctori adjudicandum.
 Ad aedificationem fidelium spectat, fratres charissimi, extremus evangelicae lectionis versiculus, qui modo vestris insonuit auribus, quod magi, stella duce, ab oriente Bethlehem venientes, ingressi domum in qua B. mater et virgo manebat cum puero, apertis thesauris suis tria obtulerunt Domino munera, aurum videlicet, thus et myrrham, quibus verum Dominum, et verum hominem, ac regem confessi sunt. Haec siquidem munera Domino Salvatori suo quotidie S. Ecclesia offerre non cessat. Thus enim offert, dum illum verum Dominum, creatorem omnium confitetur et credit; myrrham, dum nostrae carnis substantiam, in qua pro nostra salute pati et mori voluit, asserit assumpsisse; aurum, dum perenniter ipsum cum Patre et Spiritu sancto regnare non dubitat, juxta illud prophetae: Multiplicabitur ei imperium, et regni non erit finis. Horum quoque munerum oblatio mystice intelligi aliter potest. Per aurum designatur coelestis sapientia, juxta illud Salomonis: « Thesaurus desiderabilis requiescit in ore sapientis (Prov. XXI, 20) : » et alibi: « Os justi meditabitur sapientiam (Psal. XXXVI, 20) . » Per thus, munda oratio; unde Psalmista: « Dirigatur, Domine, oratio mea, sicut incensum in conspectu tuo (Psal. CXL, 2) ; » puriorem namque odorem reddit Domino nostra munda oratio, quam fumus incensi; et sicut fumus ille tendit in altum, ita nostra oratio dirigitur ad Dominum. Per myrrham carnis nostrae mortificatio; unde in Canticis canticorum S. Ecclesia de suis fidelibus, usque ad mortem pro Christo certantibus, dicit: « Manus meae distillaverunt myrrham (Cant. V, 5) . » Tunc igitur Domino aurum offerimus, cum coelestis sapientiae luce in conspectu ejus resplendemus; de quibus Psalmista dicit: « Initium sapientiae timor Domini (Eccli. I, 16) . » Timere siquidem Dominum, est, nulla, quae facienda sunt, bona praeterire; hinc etiam alibi dicit: Timentibus Deum nihil deest. Thus, cum mundam orationem ante eum dirigimus; myrrham, cum per abstinentiam carnem nostram cum vitiis et concupiscentiis mortificantes, crucem post Jesum portamus. Unde idem Dominus in Evangelio ait: « Si quis vult post me venire, abneget semetipsum, tollat crucem suam quotidie, et sequatur me (Luc. IX, 13) . » Crucem ergo propter Christum Jesum portare est carnem nostram affligendo pro ejus amore mortificare. Nec vacat a mysterio, quod magi per aliam viam reversi sunt ad patriam suam. Patria quippe nostra coelestis Jerusalem civitas sancta est, a qua ob primi hominis culpam, id est superbiendo, inobediendo, cibum vetitum comedendo, in extremis finibus longe discessimus, juxta illud Psalmistae dicentis: « Multum incola facta est anima mea (Psal. CXIX, 6) » in terra aliena. Hac igitur patria nihil invenitur praestantius, cujus gloria nihil securius, cujus beatitudine nihil felicius, cujus amore nihil suavius, cujus labore nihil fertilius: centuplum enim novit reddere fructum. Quis unquam exsul ad patriam remeare non appe
 
 
-[0864D] {#pl.165.0864d}
+[864D] {#pl.165.864d}
 Quis amissam haereditatem summopere sibi restitui non laborat? Quis unquam amissae patriae oblivisci poterit? Si ergo ad coelestem patriam accepturi haereditatem remeare cupimus, necesse est ut per aliam viam revertamur, hoc est, viribus totis nosmetipsos Domino humiliando: cor enim contritum et humiliatum Deus non spernit: per multas namque tribulationes oportet nos ingredi regnum Dei, praeceptis divinis per omnia obtemperando, visibilia et carnalia desideria calcando. Hac igitur via reversi ad patriam, perpetuae vitae gaudiis in coelis fruemur cum angelis, adjuvante nos Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto regnat in saecula saeculorum. Amen.
 
 
-[0865A] {#pl.165.0865a}
+[865A] {#pl.165.865a}
 465
 SERMO II. IN PURIFICATIONE B. M. V.
 
 
-[0865B] {#pl.165.0865b}
+[865B] {#pl.165.865b}
 
 ### ADMONITIO.
-
-### ADMONITION.
 ADMONITIO.--Eodem ex codice sermonem alterum pariter ineditum publicamus, in quo elegantia non minus emicat quam doctrina, suoque auctore dignus omnino videtur.
 Humani generis conditor et redemptor Dominus, qui pro salute totius populi de coelis venit ad terras, nec voluit legem solvere, imo et adimplere, secundum legis edictum, a parentibus hodie, cum nostrae carnis substantia in templo est praesentatus. Et quanquam ejus intemerata genitrix B. V. M., quae non ex accepto semine conceperat, nullis legalibus institutis astricta teneretur; attamen, ut se Deum hominem peperisse ostenderet, observato humilitatis praecepto: Quanto major es, humilia te in omnibus; acceptis muneribus, cum puero, juxta legis ritum; limina templi petivit hodie; et quia paupercula erat, nec magnis pretiosisque poterat uti muneribus, quae potuit pro filio, turtures obtulit et columbas. Nec sine causa Dominus talia pro se offerri voluit animalia, quod et fellis carerent amaritudine, et propriis contenta viris, castitatis naturalem indolem observarent. Intueamur ergo diligentissime horum animalium oblatis quid mystice nobis insinuatur. Sed primo de templo videamus. Lapides illi, ex quibus Salomonicum templum aedificatum est, alibi caesi, quidam expoliti, ibique deportati ab aedificantibus, apti in aedificio inveniuntur; ita quod nullo mallei sono aut securis in tanto opere sit auditus, sanctorum significant animas, de quibus Isaias: « Lapides vivi volvuntur super terram. » Et Apostolus: Vos tanquam lapides vivi superaedificamini domos spirituales, qui alibi caeduntur, et sic in aedificatione apti ponuntur; quia sanctae animae in praesenti vita per poenitentiam et cordis conpunctionem atque proximorum compassionem praeparantur, et ita politae ac mundae in aedificio templi congrue collocantur. Templum itaque illud mirificum a Salomone aedificatum civitatem sanctam Jerusalem significat, cum verus Salomon Christus videlicet rex pacificus ex vivis lapidibus, hoc est ex fidelium animis aedificare non cessat quotidie; unde illud Psalmistae: « Jerusalem, quae aedificatur ut civitas (Psal. CXXI, 3) . » Per columbas vero, quae fellis amaritudinem non gestant, beatorum simplicia corda significantur, qui saevis irarum stimulis liberatem semper habentes, semper coelestia meditantur. Ira siquidem venenorum contagiis infecta, offuscata ratione, ne verum cernere valeat, interiorem perturbat oculum; de qua Psalmista: « Conturbatus est prae ira oculus meus (Psal. XXX, 10) ; » unde Apostolus: « Ira, inquit, justitiam Dei non operatur (Jac. I, 20) . » Per turtures autem, quae propriis contentae viris alienum non appetunt amatorem, utique hominis exterioris scilicet et interioris castitas denotatur; unde Augustinus in lib De civit. Dei: « Virginitas, inquit, carnis corpus intactum, virginitas animae mens incorrupta. » De exteriori castitate voce etiam Dominica dicitur: « Sint lumbi vestri praecincti (Luc. XII, 35) ; » et per Moysen filiis Israel praecipit: « Renes vestros accingetis (Ezech. XII, 11) . » Lumbos seu renes praecingere, est omnia luxuriae inquinamenta et carnalia desideria exstirpata firmis castitatis nexibus vincire, juxta illud Apostoli: « Mortificate corpora vestra, quae sunt secundum iram (Coloss. III, 5) . » Absit ut alienum, hoc est diabolum, amatorem appetamus! postquam enim ad Christum venimus, nequaquam ad eum redire debemus. Dicamus ergo cum Apostolo. « Castigo corpus meum, et in servitutem redigo (I Cor. IX, 27) ; » castigo illicitos motus corporis calcando; licitis vero parce utendo, et in servitutem redigo. Domino enim servire tuta libertas est; et pro ejus nomine mori, novae aeternaeque vitae initium; unde idem Apostolus: « Cupio, inquit, dissolvi, et esse cum Christo (Philip. I, 23) ; » et David: « Pretiosa in conspectu Domini mors sanctorum ejus (Psal. CXV, 5) ; » itemque alibi: « Beati mortui qui in Domino moriuntur (Apoc. XIV, 13) . » Interioris quippe hominis castitas est, mentem ab omni labe peccatorum immaculatam custodire; unde per egregium praedicatorem unicuique fideli animae dicitur: « Despondi vos uni viro virginem castam exhibere Christo (II Cor. XI, 12) ; » et per Prophetam: « Circumcidite corda vestra, et non corpora vestra (Jerem. IV, 4) . » Quod ipse Dominus noster vobis praestare dignetur, etc.
 
 
-[0866C] {#pl.165.0866c}
+[866C] {#pl.165.866c}
 466
 SERMO III. IN NATALI UNIUS MARTYRIS.
 
 ### ADMONITIO.
-
-### ADMONITION.
 ADMONITIO.--Si hoc tertio inedito sermone editionem nostram S. Brunonis exornamus, fatemur hunc nos debere summae diligentiae ac laboris reverendissimi hodierni praesulis monast. Montis Casini P. D. Thomae Capomatii. Illum quidem ex cod. 194 Casin. archivi deprompsit, a quo plura alia, ut diximus, liberaliter communicavit. Aliqua desunt in principio, sed reliqua integra et perfecta videntur.
 
 
-[0866D] {#pl.165.0866d}
+[866D] {#pl.165.866d}
 Insuper et ipse Dominus in eis erat, qui eorum semini incrementum dabat. Nam, ut Apostolus ait: « Neque qui plantat est aliquid, neque qui rigat, sed qui incrementum dat, Deus (I Cor. III, 7) . » Unde et subditur: « Quia sine me nihil potestis facere. Et si quis in me non manserit, mittetur foras sicut palmes, et arescet, et colligent eum, et in ignem mittent, et ardet (Joan. XV, 6) . » Qui enim in Christi fide non manet, de Ecclesia et sanctorum collegio foras ejicitur, arescit et moritur; a malignis spiritibus rapitur, in ignem aeternum, inexstinguibilem mittitur, et ibi sine fine cruciabitur et ardet. « Si manseritis in me, et verba mea in vobis manserint, quodcunque volueritis, petetis, et fiet vobis (I Cor. III, 7) . » Illi enim manent in Christo, qui neque amore, neque timore, qui neque ruinis, neque blanditiis, qui ab ejus dilectione, ab ejus fide et amplexibus nulla ratione separari valeant. Taliter quidem Apostolus in Christo manebat, qui de seipso scribens, ait: « Certus sum enim quia neque mors, neque vita, neque angeli, neque principatus, neque virtutes, neque instantia, neque futura, neque fortitudo, neque altitudo, neque profundum, neque creatura alia, poterit nos separare a charitate Dei, quae est in Christo Jesu Domino nostro (Rom. VIII, 38) . » Manent autem in eis verba Christi, qui praecepta ejus mente tenent, corde credunt, et nunquam eorum obliviscuntur. Praeceptum namque Domini est: « Nolite timere eos qui occidunt corpus, animam autem non possunt occidere. Sed potius eum timete, qui et animam et corpus potest perdere in gehennam (Luc. XII, 5) . » Praeceptum Domini est: « Si quis vult venire post me, abneget semetipsum, tollat crucem suam, et sequatur me (Luc. IX, 13) . » Praeceptum Domini est: « Si quis venit ad me, et non odit patrem et matrem, fratres et sorores, etc., non potest meus esse discipulus (Matth. XIV, 26) . » Haec igitur, et similia sunt illa verba, de quibus modo Dominus dixit: « Si manseritis in me, et verba mea in vobis manserint, quodcunque volueritis, petetis, et fiet vobis (Joan. XV, 7) . » Magna promissio, magnum et incomprehensibile donum. Qui manent in Christo, et in quibus manent verba Christi, petant quodcunque volunt, et fiet eis. Si enim male voluerint, et male petierint, jam nec ipsi manent in Christo, nec in ipsis manent verba Christi. Recordentur igitur verborum Christi; imo non recordentur, sed firmiter teneant; in memoria habeant, et sic petant, sicut verba Christi petere docent: « Quaerite igitur primum regnum Dei et justitiam ejus, et haec omnia adjicientur vobis (Luc. XI, 25) . » Petant in fide et nihil haesitantes, et ea petant quae ad salutem pertinent, et quae dispositioni et evangelicis verbis non sint contraria. Sed haec specialiter dicuntur apostolis, quorum sanctas petitiones semper et ubique Dominus exaudivit. Rogavit enim Apostolus Dominum, et ter rogavit, seque a Domino bene exauditum intellexit, postquam se contra seipsum petiisse cognovit. Exauditur homo, si fiat quod vult. Factum est autem quod Apostolus voluit, quia, postquam suam petitionem contra seipsum esse cognovit, exaudiri noluit. Unde et ait: « Libenter gloriabor in infirmitatibus meis, ut inhabitet in me virtus Christi (II Cor. XII, 9) . » Nam neque hic simpliciter dicitur: « Quodcunque petetis, sed quodcunque volueritis et petetis, fiet vobis. In hoc clarificatus est Pater meus, ut fructum plurimum afferatis, et efficiamini mei discipuli. In hoc, et propter hoc, me revelante et docente, Pater meus manifestatus et clarificatus est vobis, ut vos quoque eum ubique praedicando et clarificando, fructum plurimum afferatis, et multas gentes ad eum convertatis, et efficiamini mei discipuli, me imitando, non solum vita et doctrina, verum etiam in miraculorum operatione. Vere enim discipuli illi sunt, qui magistrum per omnia imitantur; unde et Dominus alibi ait: Qui credunt in me, opera quae ego facio, et ipsi facient, et horum quidem non solum minora, verum etiam quae majora sunt, facient. Sic enim se habet ordo et intelligentia. Sequitur: « Sicut dilexit me Pater, et ego dilexi vos; manete in dilectione mea (Joan. XV, 9) . » Si praecepta mea servaveritis, manebitis in dilectione mea; sicut et ego praecepta Patris mei servavi, et maneo in ejus dilectione. Haec locutus sum vobis ut gaudium meum in vobis sit, et gaudium vestrum impleatur. In illis est gaudium Christi, qui tale gaudium habent, quale habet Christus; sive etiam de quorum sancta conversatione gaudet Christus. Plenum igitur gaudium habent: siquidem in tali gaudio moeror et tristitia esse non potest.

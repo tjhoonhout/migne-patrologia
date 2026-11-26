@@ -1,17 +1,17 @@
 ---
-id: pl.148.3107
-sigla: pl.148.on-the-sacraments-of-the-excommunicated
+id: pl.148.3107.la
+work: pl.148.3107
 title: "On the Sacraments of the Excommunicated"
-work: "On the Sacraments of the Excommunicated"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3107.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On the Sacraments of the Excommunicated
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 De sacramentis excommunicatorum
 BERNALDI PRESBYTERI TRACTATUS DE SACRAMENTIS EXCOMMUNICATORUM JUXTA ASSERTIONEM SANCTORUM PATRUM Nunc primum editus ex bibliotheca admodum reverendi ac nobilis capituli ecclesiae cathedralis Ratisbonensis.
@@ -87,5 +86,5 @@ Hinc sanctus Gregorius papa I 8 in Regesto suo (cap. vel can. 249) partis secund
 Caveant quoque et ipsi Catholici ne aliquando sacramenta a damnatis percipiant, ne se sub excommunicationem sanctorum Patrum ponant. Praecipue autem de sacramentis excommunicatorum caveant, quod per haec, juxta attestationem sanctorum Patrum, non salutem, sed damnationem et exsecrationem quilibet participantes accipiunt, quibus non dico in sacramentis, sed si in osculo communicaverint, canonicam excommunicationem subterfugere non poterunt.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Quia monasticum ordinem Corbeiae amplexus fuerat. Bernaldus discipulus Bernardi Constantiensium scholarum magistri, postea monachi Corbeiensis. S. Gregorius Magn. lib. III, epist. 20, ubi sic verba praesentantur: Quam rem nos consecrationem dicere nullo modo possumus, quae ab excommunicatis hominibus est celebrata. Verba ei autem obfuit supplevit editio Romana. Non exstat in edit. Rom. Wido, seu Guido Aretinus, qui scripsit libros de musica. Vide Baron., tom. II, ann. 1022. Liber historicus. Lib. IV, epist. V, ad Gregorium Venantium episcopum Lunensem. Vide etiam d. 50 c. 10 Accedins.

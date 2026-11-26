@@ -1,17 +1,17 @@
 ---
-id: pl.180.5425
-sigla: pl.180.letter-to-the-brothers-of-mont-dieu
+id: pl.180.5425.la
+work: pl.180.5425
 title: "Letter to the brothers of Mont-Dieu"
-work: "Letter to the brothers of Mont-Dieu"
 creator: "Abbot William"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5425.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Letter to the brothers of Mont-Dieu
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Abbot William  
 **Series**: PL 180  
 **Columns**: 180  
-
 [180] {#pl.180.180}
 Epistola ad fratres de Monte Dei
 EPISTOLA AD FRATRES DE MONTE DEI DE VITA SOLITARIA.

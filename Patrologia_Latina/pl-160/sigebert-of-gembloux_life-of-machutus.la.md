@@ -1,17 +1,17 @@
 ---
-id: pl.160.8320
-sigla: pl.160.life-of-machutus
+id: pl.160.8320.la
+work: pl.160.8320
 title: "Life of Machutus"
-work: "Life of Machutus"
 creator: "Sigebert of Gembloux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8320.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Life of Machutus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Sigebert of Gembloux  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Vita Maclovii
 VITA S. MACLOVII SIVE MACHUTII EPISCOPI ET CONFESSORIS AUCTORE SIGEBERTO GEMBLACENSI(Apud Surium, Acta Sanctorum, Nov. die XV.)
@@ -28,185 +27,185 @@ VITA S. MACLOVII SIVE MACHUTII EPISCOPI ET CONFESSORIS AUCTORE SIGEBERTO GEMBLAC
 EPISTOLA AUCTORIS.
 
 
-[0729D] {#pl.160.0729d}
+[729D] {#pl.160.729d}
 AD THIETMARUM ABBATEM GEMBLACENSEM.
 Vita piissimi confessoris Christi Maclovii, qui etiam Machutes dictus est, diligenter, quantum ad veritatem historiae, antiquorum stylo erat exarata: sed quia minus ordinate digesta, minus composite descripta, ad haec barbarismis et soloecismis nimis erat confusa, longo oblivionis et negligentiae situ adeo latebat obducta, ut quasi nullius auribus digna, jam ab hominum recesserit memoria. Sed, considerato quia non omnino perdit aestimationem pretii pretiosum metallum, quamvis jaceat rudere terrae infossum, vel scabredine rubigenis decoloratum: placuit, venerabilis Pater Tietmare, tuae paternitati, ut juberes meae pusillitati, ut, inspecto historiae textu, et pro posse eraso vitiorum contractu, meliorarem illam quantulocunque sermonis cultu. Ego qui jussioni contravenire non debui, opus injunctum exsecutus sum, non quidem ut volui, sed quomodo pro ingenii tenuitate valui. More enim rusticani fabri opus injunctum aggressus sum: qui follibus sufflando, et malleis tundendo, elicit scoriam de rudi massa pretiosi metalli, ut paratior reddatur operosi artificis manui, ostendendo aliis splendorem materiei: ut, si quis velit exercere vim sui artificii, inveniat materiam paratam suo usui. Ergo quod facile factu videtur, faciam, nimirum ut superflua demam, vitiosa corrigam, confusa ordini reddam: a veritate tamen historiae nullo modo recedam, ut nihile novi fecisse videar, cum vetus tantum limando et fricando renovasse videar.
 
 ### PROLOGUS.
 
 
-[0731A] {#pl.160.0731a}
+[731A] {#pl.160.731a}
 PROLOGUS.
 Praeconia sanctorum, quae valde sunt in ocutis Domini pretiosa, nullatenus sunt reticenda, verum omni memoriae tradenda. Nihilominus credendum est, omnipotentis Dei virtute facta esse sanctorum miracula pro felici eorum vita, prius cordibus eorum coelesti munificentia indita. Ergo primum indaganda est amicorum Christi vita, ut, dum eam studemus imitari, proficiat nobis virtutes eorum mirari. Siquidem nihil nos juvat stupere miracula, sine felicis vitae imitatione proficua. Jam nunc beati viri vita ad medium deducatur, ut, dum ejus merita recolendo ad ejus imitationem animamur, intercessionis gratiam in opportunitatibus habere mereamur.
 
 ### CAPUT PRIMUM
 
 
-[0731B] {#pl.160.0731b}
+[731B] {#pl.160.731b}
 CAPUT PRIMUM
 Sanctus igitur Maclovius nobilitate parentum apud homines saeculi inter suos non mediocriter inclytus, citra oram Britannici maris fuit editus. Pater ejus, Guent nomine, comes fuit, qui urbis Gimicastrum vocatae, conditor exstitit. Matrem ipsius Darual appellatam accepimus. Et quia in omni rerum eventu nunquam abest Dei dispensatio, patuit etiam in hujus sancti viri nativitatis exordio. Natus est enim in die sancto, quo omnis mundus Paschalis solemnitatis celebrabat gaudia: ut in die, quam fecit Dominus ut exsultemus et laetemur in ea, etiam hoc gaudii mortalibus adderet divinae pietatis gratia. In hujus quippe articulo diei nati sunt in ipsa vicinia etiam alii triginta tres pueri. Quod quia creditum est dispensativa Dei ordinatione factum, placuit parentibus omnium, ut qui nascendo sortiti fuerant unius contemporalitatis exordium, unum in Christo tenerent vivendi contubernium. Nam omnes simul cum S. Maclovio scholaribus studiis eruditi, omnes simul divinae servituti sunt mancipati.
 
 ### CAPUT II.
 
 
-[0731D] {#pl.160.0731d}
+[731D] {#pl.160.731d}
 CAPUT II.
 Bonae itaque indolis puero electo a Deo ab beatitudinis opera exsequenda, jam tunc divinitus inspirabatur, quod ait sancta Scriptura: « Ex studiis suis cognoscitur puer, si munda sint opera ejus (Prov. XX) ; » et: « Beatus qui portaverit jugum ab adolescentia sua (Thren. III) . » Ab ipsis enim infantiae annis occupationi saecularis vanitatis abrenuntiavit, et libertati divinae servitutis se sociavit. Qui, ut plenius haberet scientiam doctrinae et cognitionem Dei, arctius se addixit sanctarum Scriptuarum eruditioni: in cujus rei intentione otiositas, quae inimica est animae, reprimitur: in cujus meditatione Deus agnoscitur, in cujus exsecutione vita aeterna acquiritur. Appetebat scientiam quae per charitatis humilitatem aedificat: refugiebat illam quae per vanitatis elationem inflat. Incipiens etiam corpus suum castigare, et illud in servitutem spiritus redigere (I Cor. VIII) , assuescebat simplici victu et vestitu contentus esse, vilipendens corporis frigora, indignum ducens distendi ciborum copia, ne aliquo modo dominaretur animae suae per indulgentiam corporalis necessitatis carnis petulantia. Ideo, exceptis his quae expetebat simplex necessitas naturae, reliqua omnia expendebat in opera eleemosynae.
 
 ### CAPUT III.
 
 
-[0732A] {#pl.160.0732a}
+[732A] {#pl.160.732a}
 CAPUT III.
 Deus ergo, qui servos et prophetas suos aliquando etiam in ipso matris utero novit sanctificare (Jer. I) , non distulit servum suum in primaeva aetatula sua virtutibus et signis mirificare (Luc. I) , qui jam in ipsa infantilis aetatis simplicitate non destitit per bonam intentionem seipsum ad serviendum Deo praeparare. Dum quodam die cum coaevis sibi pueris ludendi gratia processisset ad littus maris, aliis in otioso ludendi negotio intentis, hic humi reclinato capite, somno coepit indulgere. Cum subito inundando redeuntis maris aestu adveniente, quod secundum lunae cursum in mari Britanniae fieri est solemne, reliqui pueri fuga consulunt vitae suae, illum dormientem in tanto periculo non occurrentes excitare. Sed puero ad salutem multorum nato, non longe abfuit [ abstitit ] Dei protectio, procurata magno rerum miraculo. Nam, cum undique aquae circumfluerent, et undae undis supervenientes cum fervore tumendo circumstreperent, et tamen circumducto undique circulo, locum in quo puer jacebat attingere non auderent, omnipotentia Dei fecit illic insulam excrescere, quae usque ad summum aequoris porrecta sui altitudine, futurum Christi antistitem eruit a mortis discrimine. Tam vero inopinato in oculis omnium apparente miraculo, opera parentum suorum citius procurato navigio, eductus est placitus Deo puer de maris periculo. Ne autem unquam a memoria excideret hujus facti novitas, et ut per hoc magis claresceret beati viri sanctitas, eamdem insulam usque in hodiernum diem permanere fecit Divinitas, et, ut credimus, usque in finem hanc pro testimonio habebit posteritas.
 
 ### CAPUT IV.
 
 
-[0732D] {#pl.160.0732d}
+[732D] {#pl.160.732d}
 CAPUT IV.
 Post, sanctus Maclovius de adulta infantia transiens in pueritiam, quanto ampliorem divinae inspirationis cum cremento aetatis hauriebat gratiam, tanto avidius atque instantius cor suum praeparabat ad appetendam angelicae vitae sanctimoniam. Sciensque ex ore Domini, beatitudinem videndi Deum promissam esse mundis corde (Matth. V) , ab ipsis pueritiae rudimentis se devovit operibus munditiae. Volens enim placere Deo corpore et spiritu, eligit omnem aetatem suam agere in virginitatis coelibatu. Sicut enim testa recens, quo semel est imbuta, diu servat odorem: ita et ei utile visum est, rude vas corporis sui aptare quamprimum ad sanctificationem et honorem, ne corrumperetur per carnalis desiderii passionem. Quod ut liberius et perfectius posset exsequi, per parentum devotionem et propriam voluntatem assumpsit habitum ordinis monastici. Ubi positus sub regularis disciplinae custodia, quam strenuum et promptum se exhibuerit prae caeteris in obedientia, saltem ex hoc probari poterit, quod invidia coaequalium suorum carere non potuit: quae semper ex aliorum profectu et gloria nascens, in seipsa contabescit. Patiebatur enim inter coaevos suos, quod Joseph olim passus est inter fratres suos. Joseph polymita tunica a patre donatus (Gen. XXXVII) , et ab eo plus cunctis fratribus amatus, quia fratrum vitia carpebat, invidiam sibi conflaverat. Hic etiam, quia talarem perfectionis tunicam, et virtutum colore variatam a Deo meruit, aequalium suorum invidiam effugere non potuit. Mos est ordinis illius, pueros ferre hebdomadatim lucernam cum luce ante paedagogum suum, quando nocturno tempore intrant vel exeunt oratorium. Adveniente ergo hebdomada felicis pueri, compares ejus exstinxerunt ignem, quo debebat lucerna accendi: optantes, ut saltem pro hac offensa sufferret verbera magistri. Quid ageret simplicitas pueri? Ad officinam, ubi ex annonis aqua infusis atque decoctis conficiebatur cerevisia, cucurrit, et ignem sibi dari a ministro petiit. Sed nec in crudo rustici pectore diabolicae invidiae malitia defuit. Aspernatus enim supplicis pueri humilitatem, negavit porrigere ignis fomitem. Ille angustiatus prae timore magistri, prunas a camino ardentes imposuit vesti, et ad lucernam accendendam recurrebat gressu celeri. Sed inveniens eam jam accensam divinitus, prunas excussit vestibus, quae tamen illaesae omnibus apparuerunt. Paedagogus geminato miraculo stupefactus, alumni se provoluit genibus. Et deinceps debitae venerationi habitus, cum omnes anteiret gloria, tamen charus erat omnibus.
 
 ### CAPUT V.
 
 
-[0733C] {#pl.160.0733c}
+[733C] {#pl.160.733c}
 CAPUT V.
 Vir sanctus, quia Christi sacerdos erat futurus, et caput et caudam hostiae in sacrificium Dei offerri debere sciebat, de die in diem de virtute in virtutem proficiebat, et per scalam bonorum operum gradatim ad summum perfectionis scandere laborabat. Quidquid enim in tenera aetate Deo fideliter vovit, id opportuno tempore sinceriter solvit. Ante omnia castitatis puritati operam dedit, sciens quia nisi sincerum vas fuerit, quodcunque infunditur, accessit. Habens ergo praecinctos lumbos hac virtute castitatis, etiam lucernam ardentem tenebat in manibus suis, cum per bona opera lucis exempla monstrabat proximis. Ita fideliter et prudenter geminans a Deo sibi credita talenta intellectus et operationis (Luc. XII) , quoscunque potuit verbo et exemplo allicere ad propositum sanctae conversationis, participes et socios sibi conscivit ad scandendum iter perfectionis. Jam vero quam ei frugalitas amica fuerit, quam ei parcimonia placuerit, quomodo utrinque reducto fune temperantiae, semper mediam virtutum viam in omnibus tenuerit, satis ex hoc patuit, quia ad summum sanctimoniae culmen feliciter pervenit. Cujus vitae rectitudine omnis populus ad meliorationem morum non parum directus, et miraculorum ejus gloria nimis jucundatus, promoveri eum fecit ad ordinem episcopatus, ut uberius sanctificari ejus benedictionibus mererentur.
 
 ### CAPUT VI.
 
 
-[0734A] {#pl.160.0734a}
+[734A] {#pl.160.734a}
 CAPUT VI.
 Fama, quae facta et infecta solet loqui, referebat esse quamdam insulam in mari, quae, praeter caetera felicitatis suae commoda, quibus prae caeteris terris et insulis celebratur abundare, hoc miraculo dignum dicebatur habere insigne, quod coeli cives in ea ferebantur habitare. Super hoc si rei consideretur veritas, ex eo illis insulanis haec vivendi imputabatur felicitas, qui apud eos in nullo exorbitabat moralis rectitudinis probitas, imo in omnibus potenter regnabat naturalis legis sanctitas. Delectatus ergo vir beatus tam favorabili nuntio, totus ad requirendam tam laudabilem insulam animo ferebatur. Quia enim ejus conversatio jam in coelis erat, et eum inter mundi scandala commorantem, injustitiae humanae multiciplitas offendebat, saltem illic vitam desiderabat agere, ubi justitiae vestigia remansisse audiebat. Ad hoc eum etiam magistri sui et abbatis Brandani exemplum animabat, cujus tota intentio ad felicem insulam quaerendam non minus flagrabat: quippe qui hujus novae peregrinationis incentor existebat et auctor, ut scriptura vitae ejus demonstrat. Quam si quis desiderat legere, quid de ea aestimare debeat, sapientium ediscat judicio. Posthabentes igitur dulcem patriae amorem, assumunt incertum optatae peregrinationis laborem. Hanc viam insistere, utrum persuaserit sola quaerendae felicis habitationis voluntas, an aliqua ex parte subrepserit animis eorum humanae curiositatis voluptas, non habet discutere nostra temeritas. Hanc tamen viam Deo non displicuisse, per hoc satis intelligimus, quia etiam hoc peregrinationis tempore hunc servum suum non destitit miris decorare miraculis.
 
 ### CAPUT VII.
 
 
-[0734C] {#pl.160.0734c}
+[734C] {#pl.160.734c}
 CAPUT VII.
 Paschalis solemnitatis mundus agebat laetitiam, quando solet sancta Ecclesia celebrius recolere nostrae redemptionis memoriam, quae his diebus completa est per passionem et resurrectionem Dominicam. Cum caeteri inde se agerent festivius, S. Maclovius se agebat devotius, vacans psalmis, hymnis et orationibus, utpote qui debebat Deum interpellare non solum pro suis, sed etiam pro populi excessibus. Volens ergo celebrare solemnia missarum, cum non haberet locum ad id idoneum (quippe qui circumferens visum, quantum permittebat horizon nihil videbat, nisi superius coelum, et inferius liquorem aquarum) toto corde conversus ad Deum, orabat obnixius ab eo offerri sibi locum aptum. Exaudibilis auris Dei omnipotentis affluit praesto orationi utilia petentis: et qui olim periclitanti Jonae certum ad salvationem ejus praeparavit (Jonae II) , hic etiam modo balaenam praesto adesse fecit. Cui tanta corporis vastitas erat, ut rupes esse ab hominibus putaretur: porro eam tanta substraverat immobilitas, ut insula stabilis esse crederetur. Sacramentorum ergo ordine a sacerdote solemniter celebrato, et viatico Dominicae Eucharistiae omnibus devote distributo, quo unico inter omnes utriusque hominis adversitates munirentur subsidio, soluto alacriter navis retinaculo, reddunt se suscepto navigandi proposito. Porro in comitatu illo erant homines numero ferme centum octoginta. Cum ergo jam altum tenerent, velificante fide securi, tunc demum reducto visu, intellexere de quanto periculo eos eruerit misericors potentia Domini, qui balaenam pro insula paraverat eis in medio mari, et eam substraverat immobilitate tam stabili, ut nihil eis periculi incuteret. Cui tum posset esse dubium, quod inevitabile omnes incurrissent mortis periculum, si bellua immanissima dedisset corporis sui motum? Unde omnes laetum cantantes celeuma, voces gratiarum actionis unanimiter jactabant ad sidera.
 
 ### CAPUT VIII.
 
 
-[0735B] {#pl.160.0735b}
+[735B] {#pl.160.735b}
 CAPUT VIII.
 Magnis majora miracula succedunt, et novitate sui, devotionem fidelium ad laudanda Dei magnalia vehementius accedunt. Cum tantopere pro quaerenda illa laudabilis famae insula laborarent, factum est ut ad aliam insulam, disponente Deo, applicarent: et potiti optata arena, dum pro relevando taedio navigationis perlustrarent singula, offendunt tumulum sepulti hominis, quem fuisse giganteae molis et proceritatis, prodebat inspecta qualitas corporeae magnitudinis. Motus ergo vir pius miseratione humanae compassionis, et insuper animatus vigore supernae inspirationis, cum fidei magnanimitate et lacrymosa contritione cordis, nomen et virtutem invocat sanctae Trinitatis, et aperto loculo tumuli, suscitavit eum a mortuis. Qui postquam est redditus pleno vitae officio, compellat eum sacerdos pio alloquio, sciscitans eum quis esset, unde illuc venisset, ubi modo fuisset, si aliquando Christo credidisset. Respondit ille, se a parentibus suis occisum, ibi tumuli accepisse locum. Porro se infernalibus claustris deputatum, dirum et interminabilem tulisse cruciatum. Et addidit homo Dei: Vobis ergo, quos incredulitas deputavit poenalis inferni ergastulo, est aliqua fide confessio, est aliqua sanctae et individuae Trinitatis cognitio? Et ille: Plane, inquit, nobis sanctae Trinitatis cognitio est, sed modo eam nosse aut confiteri nihil nobis prodest: imo quia in vita eam nosse noluimus, mortaliter obest. Ideo precor, ut saltem modo merear renasci baptismo salutari: ut qui hactenus damnatus fui morte aeternali, jam nunc possim erui ab interitu infernali. Sanctus Dei, his auditis, ingreditur viam apostolicae praedicationis, et eum initiatum et catechizatum catholicae fidei rudimentis, consecravit et regeneravit baptismi sacramentis, et munivit viatico Dominici corporis et sanguinis. Supervixit autem quindecim diebus, et a morte animae erutus, morti corporali est redditus, et in eodem tumulo repositus, in generali omnium regeneratione resurrecturus cum Christo felicius. Haec sunt, bone Jesu, mirifica tuae divinitatis opera: haec sunt magnifica tuae promissionis munera, quibus fideliter in te credentes consolatur tua clementia. « Qui credit, inquit, in me, opera quae ego facio, et ipse faciet, et majora horum faciet (Joan. XIV) . » Quae quidem posse fieri per hominem, vix apud homines obtineret fidem, nisi promissum fuisset per Dominicum hominem 1 , haec facienda esse per fidelem hominem.
 
 ### CAPUT IX.
 
 
-[0736A] {#pl.160.0736a}
+[736A] {#pl.160.736a}
 CAPUT IX.
 Exhausto incassum navigationis labore diutino, postquam nulla spes desideratam insulam inveniendi aspirabat pio eorum desiderio, retractato invicem consilio, deliberaverunt finem facere tam longo postliminio. Jam enim septennium in hac peregrinatione expleverant, et septem Paschalis celebritatis recursus solemnizaverant, et per certum laborem nihil adhuc certi in animo habebant. Reversus ergo vir sanctus ad avitam patriam, reddidit parentibus suis desideratam diutissime sui praesentiam: et quia in terris nequivit invenire optatae felicitatis insulam, jugem noctu diuque dabat operam, ut in coelis perpetuae beatitudinis mereretur habere patriam. Deus, qui hominem gratia sua praevenit, ut bonum velit: et subsequitur, ut implere possit, eum voti sui compotem fecit. Cum enim in hoc totus esset, ut jam jamque perfectionis iter arriperet, cum de more interesset Ecclesiastici officii mysterio, audivit evangelium pronuntiari a diacono: « Si quis venit ad me, et non odit patrem et matrem, et uxorem et filios, et fratres et sorores, adhuc autem et animam suam, non potest meus esse discipulus (Luc. XIV) ; » et: « Qui non renuntiat omnibus quae possidet, non potest meus esse discipulus (ibid.) . » Et rapiens vocem ex ore diaconi, credens hoc consilium sibi in tempore mandatum esse ex ore ipsius Domini, ex ipsa lectionis opportunitate patrem suum convenit, legationem Dominici mandati per diaconum sibi missam ei objecit, et licentiam abrenuntiandi sibi suisque omnibus, ab eo humiliter petiit, seque trans mare peregrinationem pro Christo velle suscipere praedixit. Pater diligens filium nimis carnali affectione, quem gaudebat rediisse de tam longinqua peregrinatione, voluit bonae ejus voluntati contraire. Et, praecurrens ad maris littus, amotis usquequaque navibus, interdixit potenter nautis omnibus, ne quis eorum filio suo facultatem transfretandi praestaret aliquatenus. Sed vir apostolicae vitae, sciens Dominum praecepisse: « Si dextera manus, vel pes, vel oculus scandalizat te, erue eum, et projice abs te (Matth. XVIII) : » maluit solus ad vitam ingredi, quam cum parentibus suis perniciose dilectis, in Augustinus se dixisse dolet. Vide Retractat. lib. I, gehenna mitti. Omnem ergo carnalis necessitudinis affectionem postponens Christi amori, abrenuntiavit patri, abrenuntiavit paternae facultati, abrenuntiavit etenim sibi, ut nudus et expeditus sequeretur discipulus vestigia magistri.
 
 ### CAPUT X.
 
 
-[0737A] {#pl.160.0737a}
+[737A] {#pl.160.737a}
 CAPUT X.
 Ascitis itaque omnibus, qui secum tenebant propositum monastici ordinis, allegato quoque magistro suo Brendano abbate, socio prioris peregrinationis, venit ad littus maris. Ubi amotis navibus et nautis omnibus, juxta interdictum patris sui, cum nulla suppeteret via transfretandi, recolebat illud Psalmistae: « Bonum est confidere in Domino, quam confidere in homine (Psal. CXVII) . » Cumque cor ad Deum solum suspenderet, ecce navim vacuam hominibus praesto adesse videt, quam Christus ipse regebat: vir tamen sanctus puerum eum esse credebat. Qui puer mox illum ad navigandum invitavit, et quorsum iter vellet dirigere, eum interrogavit. Respondit ille, quo voluntas Domini iter suum vellet dirigere, eo se libenter sequi velle. Adjecit puer: In sinu hujus sali est quaedam insula, quam habitat vir satis probatus in monastica vita. Hic Aaron vocatur: a quo etiam locus insula Aaronis cognominatur. Ad hunc te dirigam, et te ab eo officiosissime excipi, et humane tractari faciam. Hac vice sermonum intellexit tandem vir Dei, puerum cui colloquebatur, illum esse, quem invocaverat, Deum. Cumque acceleraret provolvi loquentis genibus, dicto citius evanuit ex oculis ipsius.
 
 ### CAPUT XI.
 
 
-[0737B] {#pl.160.0737b}
+[737B] {#pl.160.737b}
 CAPUT XI.
 
 
-[0737C] {#pl.160.0737c}
+[737C] {#pl.160.737c}
 Igitur felicioris navigationis viam aggressus, prosperis ventis et recto tenore cursus ad insulam Aaronis est directus, et juxta promissum Domini, officiosa humanitate a famulo Dei est exceptus. Ibi cum sancto sancte vivebat, et cum innocente innocenter agebat, et factus alter alterius speculum, si quid in semetipsis videbant esse corrigendum, aut adjiciendum, charitativa aemulatione melionabat alter per alterum. Ibi ergo mundi hujus peregrinus permansit aliquantulum temporis, donec placuit divinae omnipotentiae, etiam in hoc saeculo, ei reddere mercedem laboris, in futuro servans ei plenitudinem remunerationis.
 
 ### CAPUT XII.
 CAPUT XII.
 
 
-[0737D] {#pl.160.0737d}
+[737D] {#pl.160.737d}
 Jam fama nomen ejus celebre fecerat ubique, jam omni populo erat in ore, quod peregrinus ille miraculorum polleret potestate, et supra homines doctrinae afflueret ubertate. Jam omnis populus in ejus declinaverat amorem, eo quod videret in eo esse et pii patris affectionem, et facundi doctoris auctoritatem. Quocirca cooperante sibi divina gratia, fecerunt eum inthronizari in episcopali cathedra, in urbe quae vocatur Aletha, quae non longe aberat ab Aaronis insula. Hanc urbem fluvius, nomine Rinctus, ex uno latere, ex altero alluebat mare. Illis in partibus adhuc daemonum squalebat spurcitia, et jam passim Evangelii regnante gratia, ibi restiterant idololatriae vestigia. Accinctus itaque vir Dei gladio verbi Dei ostendit quam fidelis esset suo regi pro ejus amore aggressus debellare regnum diaboli: nec ante destitit, quam infidelium corda, virtutum mirificentia, et doctrinae affluentia ad credendum inflexit, et a regno diaboli abactos Christi jugo subjecit. In hac vicinia sanctus Samson manebat, qui beati Maclovii consanguineus erat. Hic in territorio urbis, in qua episcopatum administrabat, non mediocriter laborem impendebat, ut de regno Domini sui exturbaret paganismum, et ad laudem Dei ampliaret Christianismum. Sic in regione illa per fortes milites Christi, diminuta est adversae partis potentia, et dilatata est longe lateque Christianitatis magnificentia.
 
 ### CAPUT XIII.
 
 
-[0738A] {#pl.160.0738a}
+[738A] {#pl.160.738a}
 CAPUT XIII.
 Vigiliam Paschae Christianus populus celebrabat, et in celebrandis missae mysteriis sacerdos intentus erat. Et ecce tristes defuncti exhibentur exsequiae, et animos audientium ad compatiendum movent plangentium lacrymae. Plus cunctis movetur et ipse sacerdos, qui totus erat in misericordia, et praestolari jubet, dum finiatur missa. Circumstante frequentia populi, monet omnes appellare clementiam Domini: ut, qui dominatur morti et vitae, dignaretur per membra rigentia vitalem animae calorem refundere. Nec longum fuit; et qui dixit: « Omnia possibilia sunt credenti (Marc. IX) , » devotioni fidelium adfuit: resurgit mortuus, et horrorem incutit omnibus, et palam fecit omnino Deum favere fideliter petentibus. Ut vivus astitit, poculum vini sibi porrigi petiit. Quid sanctus vir faceret? Vinum quod sitienti porrigeret, non habebat: aquae poculum, quod porrigebat, tangere sitiens nolebat. Iterum confortatus in fide, recurrit ad fontem misericordiae, petens, ut qui orationi fidelium impenderat majus, dignaretur impendere et id, quod erat minus. Mox habens ad manum vas marmoreum, levata manu illud benedicens, vertit in vas vitreum: et infundens vasi aquam per virtutem sanctae benedictionis mutavit et illam in vini naturam. Sicque in vase vitreo porrigens homini redivivo novi vini poculum, non minimum divinae pietatis ostendit omnibus miraculum. O vere pium et magnificum cultorem sanctae Trinitatis, quem secundum fidem cordis sui in una die divina virtus tribus illustravit miraculis, dum in nomine et virtute sanctae Trinitatis suscitavit mortuum, et ex marmore vitrum, et ex aqua fecit vinum. Itaque quem alienis manibus carruca ad sepeliendum illuc advexit, ipse eam laetus domum reduxit, et quoad vixit, idoneus suae resurrectionis testis exstitit.
 
 ### CAPUT XIV.
 
 
-[0738D] {#pl.160.0738d}
+[738D] {#pl.160.738d}
 CAPUT XIV.
 Vir saepe nominatus, in quo fides per bona vivebat opera, in parvis quidem rebus non parva dedit miracula, ut per eum in omnibus Christi cresceret gloria. Dum aliquando Britannicam circuiret regionem, ut in agro Dominicae culturae semen divini verbi sereret, offendit subulcum in agro, quem torquebat magna tristitiae amaritudo. Custodiens enim gregem porcorum, suem avide et importune vastantem segetes, dum nititur arcere a damno vicinorum, occiderat eam per incautum lapidis ictum. Pro hac offensa dominum suum timebat, cujus iram ob hoc maxime exasperari credebat, quod septem nati oberrantes, solito circa ubera defunctae matris lac elicere volebant, sed nullam vitae alimoniam in praemortuo corpore invenire poterant. Maclovius, quem sibi totum vindicaverat pietas, non potuit sine lacrymis videre subulci lacrymas: et fusa oratione ad Deum, auri defunctae suis imposuit baculum suum: et resuscitata ea ad solum tactum, moerenti reddidit gaudium. Subulcus rem ad dominum retulit, et praeconia servi Dei per ora omnium diffudit. Dominus ascenso equo, ore ad os gratias egit sancto viro, et villam unam contulit ecclesiae, ad usus servorum Dei sub eo.
 
 ### CAPUT XV.
 
 
-[0739B] {#pl.160.0739b}
+[739B] {#pl.160.739b}
 CAPUT XV.
 Gessit et aliud quiddam simile, vel pro solo pietatis intuitu satis praedicabile. Imitatus Paulum apostolum (Act. XX) , cui manus suae operando supplebant, si quid sibi deerat: et ipsi labore manuum suarum intendebat, quando ab evangelizandi officio vacabat. Cum quadam die in putanda vinea laboraret cum fratribus, depositam cappam reposuit in abdito, ut operari posset expeditius. Finito opere, cum cappam vellet recipere, aviculam quam vulgo bitrionem vocant, invenit super eam ovum posuisse. Qui sciens nec aviculis deesse Dei providentiam, quippe quarum nulla sine Patre Deo cadit super terram (Matth. X) , dimisit ibidem cappam donec fotis ovibus, pullos tempore excluderet avicula. In qua re et illud mirabile fuit, quod quanto tempore illic cappa jacuit, nulla pluvia illam violavit. Quod quicunque audierunt, in Deo virtutem cum gratiarum actione magnificaverunt, in homine Dei pietatem laudaverunt.
 
 ### CAPUT XVI.
 
 
-[0739C] {#pl.160.0739c}
+[739C] {#pl.160.739c}
 CAPUT XVI.
 In pago urbis Alethae, in qua antistabat Maclovius venerabilis, filiam habebat vir quidam praenobilis, quam miserabiliter vexabat diabolicae infestationis passio intolerabilis. Omnes enim se contingentes attrectabat morsibus, nec ipsis parcebat parentibus. Nec comprimi aut sedari poterat hujus malae valetudinis vehementia, nisi ferreis catenis arctaretur tam immanis insania. Pater, cujus animo, filia aegrotante, nihil poterat esse jucundum, ad medendum filiae suae felicem invitat Maclovium, quem olim audierat in curationum efficacia esse gloriosum. Nec differt ille misericordiam, sed credens quia facile est Deo praestare fideliter petenti medelam, pergit ad puellam: et volens diabolicae malitiae comprimere dolum, sudarium suum projecit in furentis puellae collum. Tunc vero potuisses audire horribiles voces daemonum, servo Dei in haec verba exprobrantium: « O transmarine incola, non potuit te sustinere patria tua, qui venisti huc quaerere aliena, et nos expellere de regione nostra. » Discipulus Christi, vilipendens haec inimici improperia, et gaudens cum magistro et Domino suo sibi esse communia, cui subdola confessione acclamabant daemonia: « Quid nobis et tibi, Jesu, Fili Dei vivi? venisti ante tempus perdere nos? » (Matth. VIII) exemplo Dominicae increpationis, comprimebat falsitatis vaniloquia. Sciensque hoc daemonium esse de illo genere, de quo dicitur a Domino: « Hoc genus non potest ejici, nisi in oratione et jejunio (Matth. XVII) ; » fusa super aquam exorcismi oratione, et addita episcopali benedictione potum, dedit puellae. Per aquae benedictae poculum, infusa virtute benedictionis per membra puellae, diabolica immissione diu contrita, cecidit in terram puella, quasi mortua. Paulo post resumpto spiritu, surrexit sana et laeta, effugato pessimi pervasoris impetu, et laetificavit alios pro integro restauratae incolumitatis statu. Pater videns satisfactum desideriis suis, pro gratiarum actione ditavit sanctam Ecclesiam Dei praediis et xeniis pretiosis. Quia gloria aut raro, aut nunquam caret invidia, non pertulit diu tantam Maclovii gloriam antiqui hostis versutia: sed ne in regno Christi invalesceret amplius boni militis gratia, suscitavit contra eum hostes armatos dolo injustitia, insuper fultos non mediocriter saeculari potentia.
 
 ### CAPUT XVII.
 
 
-[0740B] {#pl.160.0740b}
+[740B] {#pl.160.740b}
 CAPUT XVII.
 Hailoch quidam, qui potenter principabatur toti Britanniae, stimulatus instinctu diabolicae malitiae, coepit basilicam destruere, quam beatus Maclovius fundaverat in praedio suae parochiae. Vir Dei apud aures principis agebat lacrymis et precibus, ut dignaretur desistere a destructione ecclesiasticae domus. Sed ille efferatus per conceptam iniquitatis insolentiam, non poterat mitigari vel refrenari per aliquam piae admonitionis gratiam. Contra hujusmodi saecularis dominationis potentiam, ad munimen et firmamentum sui, solam Maclovius assumpsit patientiam. Sed qui ad suos fideles loquitur per prophetas: « Qui tangit vos, tangit oculi mei pupillam (Zach. II) ; » et: « Mihi vindictam, et ego retribuam (Deut. XXXII) ; » non dimisit inultam pauperum suorum injuriam: et sicut Saulum recalcitrantem percussit triduana caecitate (Act. IX) , ut postea totum mundum illuminaret aeterna claritate: percussit et hunc temporali caecitate, ut per tenebras transitorias liberaretur a peccatorum obscuritate. Extemplo ad cor reversus, et poenitudine praecordiali compunctus, ad satisfaciendum episcopum cucurrit quantocius, se reum esse protestans amaris fletibus, se merito excaecatum esse confitens lacrymosis questibus. Ille, qui didicerat a magistro summae bonitatis, etiam inimicis esse benefaciendum, et pro persequentibus et calumniantibus nos esse orandum (Matth. V) , cito et misericorditer indulsit poenitenti reatum. Et, providens ei utriusque hominis salutem, aqua benedicta eum perfudit, et oleo sacro oculos ejus perunxit, et ita ei pristinum visum restituit. pro admissa tamen temeritate congruum poenitendi modum indixit. Dux, videns et animae et corpori utilem esse suam satisfactionem, ecclesiae Dei non parvam delegavit terrarum haereditatem, et copiosam in re mancipi contulit benedictionem. Deinde quoad vixit, servum Dei uti patrem filius unico amore dilexit, eique suisque tutor et adjutor opportunus fuit in omnibus.
 
 ### CAPUT XVIII.
 
 
-[0741A] {#pl.160.0741a}
+[741A] {#pl.160.741a}
 CAPUT XVIII.
 Sic antiquus hostis hoc primo congressu victus discessit, sed non defatigatus cessit. Sicut enim olim ipsi Domino congressus (Matth. IV) , non recessit prima tentatione victus, sed secundo et tertio arma restaurare est ausus: in prima quoque Maclovii victoria non destitit a suis conatibus dux Hailoch, qui se totum humiliter inclinaverat ad Maclovii obsequelam, et pro ejus gratia se totum potenter erexerat ad Ecclesiae Dei tutelam, postquam ingressus est universae carnis viam, morte sua locum fecit iniquis opprimendi Ecclesiam. Surrexit enim post eum impia generatio, quae aversa facie a Deo, descivit penitus a rectitudinis consilio. Hinc nactus opportunitatem diabolus, et talibus utens officialibus, in virum Dei mille insurrexit artibus. Filii itaque Belial Maclovium infestantes exsecrabili odio, invehebantur in eum hujusmodi convicio: Quis, inquiunt, hic regno nostro improbus successit advena, qui usquequaque nobis concitat scandala? Quis est iste pellax sycophanta, qui blanditiis suis humana a se alienat pectora? Quis iste est cupidus haeredipeta, qui ex nostris incommodis sua hic comparat commoda? Cum apostolis et apostolorum successoribus nihil in terra sit possidendum, hic sub obtentu paupertatis, velat cupiditatis vitium: et sub praetextu eleemosynarum, avaritiae exercet emolumentum: sub obtentu longae orationis, exspoliat domos viduarum. Qui omnia se pro Christo reliquisse mentitur, et omnia se in Christo habere gloriatur, nos et filios nostros exhaeredat, et haereditates nostras sibi avide captat. Qui sua se non curare simulat, cur aliena dispensat? Nihil ergo nobis magis utile, quam jam jamque nostris fessis rebus consulere et hunc longe a regno nostro exturbare, et haereditates injuste ecclesiis mancipatas iterum occupare. Siquidem nobis et filiis nostris nihil reliqui fecit, qui sibi omnia nostra usurpavit. Solam spem futurorum nobis pretio omnium rerum nostrarum vendit, quarum usumfructum ipse in praesentiarum capit. Saepe lacessentes sanctum virum tam injuriosis invectionibus, omni genere persecutionis eum exasperant, et homines ejus saevis verberibus tormentant: omni rerum direptione omnino Ecclesiam Dei devastant.
 
 ### CAPUT XIX.
 
 
-[0741D] {#pl.160.0741d}
+[741D] {#pl.160.741d}
 CAPUT XIX.
 Quam gravis et intolerabilis haec persecutio fuerit, ex uno adverti poterit. Pistorem ejus, vocabulo Riman, injuste comprehensum, indigne caesum, vimineis vinculis quadrupedem constrictum, ut nullo posset juvari officio membrorum, super ripas maris reliquerunt solum, ut, superveniente aestu maris, absorberetur in profundum. Abstulerunt etiam equos suos sancto viro, ne illi posset adesse subsidio. Solam episcopo reliquerunt equam, aestimantes se per hoc ei facere injuriam, si vilem ascenderet equam. Sacerdos, quod solum potuit, periclitanti famulo orando adfuit: Omnipotens oranti episcopo non abfuit: cujus fide et oratione ille, qui in articulo mortis jacebat, mirabiliter evasit. Nutu enim ejus, cui omnis natura servit, undique milliario uno longe a jacente pistore aestum maris retinuit, et puerum innocenter morti oppositum contingere timuit. Praesul ergo pro sui odio vexatum sine mora adiens pistorem, invenit eum incolumem, secumque reduxit alacrem.
 
 ### CAPUT XX.
 
 
-[0742A] {#pl.160.0742a}
+[742A] {#pl.160.742a}
 CAPUT XX.
 Pontifex Maclovius, qui ante Deum et homines sine querela justitiam tenere volebat, pusillos Christi adeo ab impiis scandalizari gravius quam dici possit ferebat. Pro illis etiam sacrilegis, tam acuto avaritiae stimulo instigatis, nimis dolebat, quos apud Deum nulla ignorantiae excusatio absolvebat, quos videntes et volentes cupiditas in praeceps trahebat. Inde enim nequam et lividum invidia oculum habebant, unde patres eorum boni fuerant. Patres quippe eorum peccata sua, eleemosynas faciendo, redemerant: isti, eleemosynis derogando, peccata sua cumulaverant. Ille doctus in patientia sua possidere animam suam: « Si, inquit, Dominus meus Jesus fugiendo declinavit Judaeorum perfidiam, cur ego homunculus non devitem cedendo istorum malitiam? Ecce quia isti ut vulpes foveas dolositatis, et ut volucres habent nidos vanitatis, et nos cum Filio hominis non habemus, ubi caput reclinemus in illis (Joan, VIII et XII) ; » cedamus, et occasionem peccandi in nos, saltem fugiendo tollamus. Excutiendus est pulvis de pedibus nostris in testimonium illis. Et, quia non sunt hic filii pacis, apud quos pax Christi requiescat, pax nostra ad nos redeat (Matth. X) . Quando dixit Dominus noster Jesus: « Cum persecuti vos fuerint in civitate ista, fugite in aliam (ibid.) ; » praevidit profecto hanc fugiendi occasionem quandoque nobis incutiendam. Agamus itaque, fratres, instanter; cedamus, quaeso, patienter. Ita vir pius exsecratus illam pessimam generationem, intulit illis meritam maledictionem, quia elongaverant a se benedictionem. Sic Moyses ille mitissimus super omnes homines qui morabantur in terra (Num. CXXI) ; sic Isaias, sic Jeremias, offensi cervicosa ingrati populi duritia, obligaverunt eos devotatione pessima, scilicet imprecantes propter eorum impoenitentiam, ne attenderet Deus eorum vota vel sacrificia. Eliseus quippe insultantes sibi pueros maledixit, et maledictionis poenae eos addixit (IV Reg. II) . Quid de dominorum Domino dicam, qui in ficulnea propter infecunditatem ejus a se maledicta, et arefacta (Matth. XXI) , devotationi subjecit dignam maledictione Judaeorum perfidiam? Hoc exemplo beatus Maclovius maledixit suis, ut traditi satanae in interitum carnis, animabus tamen eorum reservata spe salutis, desisterent ab opere iniquitatis; et qui propter duritiam cordis sui thesaurizaverant sibi Dei iram, tandem, emolliti per poenitentiam, reconciliarent sibi Dei misericordiam.
 
 ### CAPUT XXI.
 
 
-[0743A] {#pl.160.0743a}
+[743A] {#pl.160.743a}
 CAPUT XXI.
 Ergo per scandala impiorum expulsus a suo episcopatu, apparato omnis profectionis commeatu, collecto quoque fideli monachorum discipulatu, longo navigationis exacto cursu, tandem potitus Aquitaniae regionis portu, et deveniens ad partes Santonicae urbis, primo omnium interrogandum esse putavit, si illis in locis vigeret ritus Christianitatis. Responsum est ei id, quo nihil potuit audire gratius, passim ibi fervere religionem Christiani cultus. Perrexit quaerere qui ibi episcopali praesideret cathedrae, et laeta audivit aure Leontium 2 ecclesiasticae provisioni superintendere, virum divinae sapientiae et humanae scientiae praeditum dignitate. Ipse exsultans, quod arriderent sibi prima optatae prosperitatis auspicia, spem concipit ex rerum convenientia, quod de caetero omnia sibi cedere debeant ex sententia. Electos itaque ex suis legatos fidenter ad episcopum dirigit, causam suae peregrinationis ex ordine digerit, locum sibi ad habitandum ab eo concedi humiliter expetit. Plenus ille spiritu prophetico, gaudebat animo se divinitus visitari, procurato fraternae societatis solatio. Exertaque hilariter manu liberalitatis suae, tribuit ei locum habitationis congruae, secundum Apostoli praeceptum (II Cor. VIII) , paratus ex sua copia illius inopiam supplere. Populares quoque delectati odore ejus bonae conversationis, ei suisque adminiculabantur multis donariis, volentes etiam ipsi participari fructibus alieni laboris
 
 ### CAPUT XXII.
 
 
-[0743C] {#pl.160.0743c}
+[743C] {#pl.160.743c}
 CAPUT XXII.
 Agebatur namque non casu fortuito, sed dispensativo Divinitatis consilio, ut quo latius diversis in locis diffamabatur tanti viri peregrinatio, eo diffusius magnificaretur nominis ejus cognitio. Filia comitis, qui pago Santonico principabatur, per patris sui viridarium cum pedissequis suis exercebatur: ubi dum incaute incedit, venenoso occulti serpentis ictu vulnerata ingemuit, et magnam cunctis ejulandi occasionem dedit. Pater inconsolabiliter lugebat, mater materno dolori temperare nesciebat, quae vitam filiae inter spem et metum fluctuare videbat. Omnis familia lamentabatur, tota civitas ferali justitio afficiebatur. Tandem hoc solum dolor admisit consilium, ut quia nihil humanum poterat valere auxilium, a beato Maclovio divinum quaereretur solatium. Uti consultum est, ita et factum est. Ad pedes Maclovii ventum est, et votum fideliter petentium frustratum non est. Episcopus ad orationis subsidium confugit, aquam exorcizatam benedixit: ex ea folium hederae perfudit, folium loco vulneris superposuit. Contra vim sacrae benedictionis non potuit subsistere vis venenosae pestis. Videres ex imis visceribus pestiferum virus elici, et ad locum folio hederae obductum contrahi. Quod stillando in terram guttatim, corpus puellae reddidit illaesum. Ita meritis Maclovii redintegrata est puellae sospitas, aucta est parentibus jucunditas, cunctos videntes et audientes confortavit in fide Christi miraculi novitas. Pater non ingratus beneficio, villam suae proprietatis delegavit Dei famulo, ut haberet unde tribueret necessitatem patientibus pro Christo.
 
 ### CAPUT XXIII.
 
 
-[0744A] {#pl.160.0744a}
+[744A] {#pl.160.744a}
 CAPUT XXIII.
 Venerabilis Leontius videns beatum Maclovium meritis et virtutibus glorificari, coepit animo secum non modice laetari, quod divina pietas eum tanto et tali hospite voluerit consolari. Unde suam dioecesim lustraturus, eum ut secum pergeret, obnixis coegit precibus. Venerunt itaque ad villam, quam antiquitas appelavit Bream, geminis ecclesiis in honorem Dei nobiliter insignatam. Leontius, ut Maclovium arctius applicaret sibi, unam earum attribuit ejus habitationi, alteram retinuit suo juri. Quod quantum Deo placuerit, ex eo satis apparuit, quod praesenti miraculo ibidem eos Dominus laetificavit. Illucescente die cum lavari vellet episcopus, puer familiaris ad hauriendam aquam cucurrit ocius. Qui dum incaute haurit, elapso pede, in puteum corruit, et aquarum mole oppressus interiit. Exortus est subito clamor et gemitus, fit undique frequens populi concursus. Accurrit pater lugubris, non moratur adesse mater miserabilis, inculta facie et nudato corpore, sparsisque capillis compassionem incutiens universis Movet cunctos, et maxime parentes, flos aetatis delectabilis: erat quippe puer jam duodenis. Auget tumultum concurrentium frequentia innumerabilis: erat enim puer parentelae nobilis. Leontius corde premens dolorem, et in Domino retinens spem et bonam fidem, jussit deferri glebam defuncti in templum, quod destinaverat ad sancti Maclovii partem. Usque ad auroram sequentis diei, parentes circa corpus excubias celebrarunt ritu solemni. At servi Dei pernoctantes in oratione non diffidebant de ejus bonitate. Mane facto, sanctus Maclovius omnes eliminat a templo, duos tantum monachos retinens secum, cum quibus familiarius interpellaret Dominum. Cum his ergo septies flexis genibus, oravit ad Deum quam potuit affectuosius donec sensit animam innocentis pueri refundi membris rigentibus. Assurgente puero, et astante ad testimonium miraculi, quid alacritatis habuerint episcopi, quid stuporis passi sint astantes populi, quas grates omnes una voce reddiderint Omnipotenti, superfluum est inculcare sermone multiplici. Miraculum enim quod, pro commendanda famuli sui sanctitate monstraverat Divinitas, latius diffamabat ressuscitati pueri nobilitas, et gratius accipiebat affectuosa parentum charitas. O virum praedicabilem per omnia! O sanctum sanctis conferendum in miraculorum magnificentia! qui et ipse exemplo Jesu Domini sui tres suscitavit mortuos, in Trinitatis invocatione efficacissima.
 
 ### CAPUT XXIV.
 
 
-[0745A] {#pl.160.0745a}
+[745A] {#pl.160.745a}
 CAPUT XXIV.
 Nec illud subtraham de tantarum virtutum catalogo, quod adhuc gestum est in pago Santonico. Mulier quaedam, nomine Bona, quae vitam suam laudabiliter agebat in viduitatis continentia, annis quatuordecim fuerat caecitate obruta. Quae obtutibus sancti viri fideliter praesentata, luci pristinae est reddita.
 
@@ -217,17 +216,17 @@ Porro homines illi, qui in Britannia virum Dei exacerbaverunt, et improbitate ob
 ### CAPUT XXVI.
 
 
-[0746B] {#pl.160.0746b}
+[746B] {#pl.160.746b}
 CAPUT XXVI.
 Igitur Santonas regressus, et noctu et interdiu ob sui custodiam eo laborabat vigilantius, quo Dominum in proximo esse didicerat certius, ut, quacunque hora veniret, vigilans et paratus pulsanti aperiret. Qui enim tam longo aetatis tempore bonum certamen certaverat, et tandem cursum consummaverat, de religione coronam justitiae reposcebat, quam sibi justus judex reposuerat. Reddidit ergo terrae quod erat suum: coeli cum tripudio sanctorum ejus exceperunt spiritum. Recepturus mercedem laborum, deductus est in via mirabili manibus angelorum. Qui enim in terris angelicam vitam duxerat, modo in coelis eis convivendo aeternaliter exsultat. Vixit centum triginta annis, obiit XVII Kalendas Septembris.
 
 ### CAPUT XXVII.
 
 
-[0746C] {#pl.160.0746c}
+[746C] {#pl.160.746c}
 CAPUT XXVII.
 Leontius episcopus gaudens super thesauro sibi coelitus destinato, et posteris suis aeternaliter profuturo, decrevit eum glorificare honorifico sepeliendi officio: constructaque nova ecclesia, corpus ejus, ut Spiritus sancti organum, in illa sepelivit cum decenti reverentia. Nec potuit abscondi in terris, cui meriti modo esset in coelis. Eodem enim die quo in mausoleo positus est, duobus caecis visus redditus est, energumenus a daemonis infestatione liberatus est. Die post humationem tertia, contracto cuidam restituta est medela, muto loquela. Postmodum vero meritis sancti Maclovii tanta Dominus gessit ibidem miracula, quanta nec narrare lingua, nec continere valet membrana. Multiplicibus ac frequentibus sancti hujus intercessionibus subveniat nobis omnipotens Deus, cunctisque ejus praeconia celebrantibus: qui vivit et regnat per aeterna saeculorum saecula. Amen.
 
 
-[160] {#pl.160.160}
+[160] {#pl.160.160.2}
 Dominicum hominem, Christum dicit, quod Augustinus se dixisse dolet. Vide Retractat. lib. I, cap. 19. Leontius, Burdegalensis episcopus. De hoc Venant. Fortunat. carm., lib. I et IV novae edit.

@@ -1,17 +1,17 @@
 ---
-id: pl.186.1302
-sigla: pl.186.index-to-robert-pullen
+id: pl.186.1302.la
+work: pl.186.1302
 title: "Index to Robert Pullen"
-work: "Index to Robert Pullen"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1302.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Index to Robert Pullen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Uncertain author  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Index in Robertum Pullum
 INDEX IN ROBERTUM PULLUM.
@@ -72,5 +71,5 @@ U
 V se patiuntur et quomodo? 134. Timoris spiritus quo erat repletus Christus D. erat reverentia erga Deum, 134, 336. Transfiguratio Christi, exemplar nostrae resurrectionis, 273. Transsubstantiationis dogma explicatur, 258. Trinitas quomodo Incarnationem est operata, et solus Filius est incarnatus? 109. In Trinitate non solum nomina, sed et nominum proprietates confitemur, 35. Uldaricus (S.) S. Hugonis Cluniacensis Monachus, illius monasterii Consuetudinum scriptor, 366, 418. Uxorum multiplicitas, etiam successive, non fuisset in statu innocent, 242. Cur erat apud Judaeos? 242. Uxores plures, aut etiam concubinas an patriarchis habere licitum fuerit 242, 243, 410. Veritas in qua non stetit angelus, est ipsa Dei cognitio, 65. Vitae activae et contemplativae comparatio cum Lia et Rachele, 235. Et cum Maria et Martha, 235. Vita haec ad promerendum, futura ad accipiendum, 51. Vocati multi, pauci electi, quomodo? 54 et 55. Voluntas Dei, 47. Voluntas Dei nunquam est inefficax, 48. Voluntas Dei non est alia, et actio alia, 53. Voluntas transiens hujus vitae, causa est voluntatis manentis in altera vita, 51. Voluntas Dei dum latet, id velimus quod fratrum consonet charitati, 54. Voti conditiones quae? 245. Votum continentiae, 245. Illud in professione non exprimunt Benedictini et plures alii, 390. Votorum monasticorum excellentia, 286. Vult Deus plura et nunc et prius sine mutatione, 47. Vult Deus omnes homines salvos fieri et neminem perire. Quomodo haec intelligi debeant docet Pullus, 54, 300, 301.
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 This index applies only to the works of Robertus Pullus found between columns 639 and 1010. The numeric citation refer to the boldfaced numbers inserted in the text

@@ -1,17 +1,17 @@
 ---
-id: pl.172.7146
-sigla: pl.172.charter
+id: pl.172.7146.la
+work: pl.172.7146
 title: "Charter"
-work: "Charter"
 creator: "Odo of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7146.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Charter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Odo of Reims  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Charta
 DOMNI ODDONIS ABBATIS S. REMIGII CHARTA DE FUNDATIONE CARTHUSIAE MONTIS DEI In dioecesi Remensi.(MABILLON., Annal. Bened., VI, append. p. 664.)
@@ -44,5 +43,5 @@ De militibus, Petrus et frater ejus Tomas. De laicis, Tomas villicus, Simon deca
 Actum Remis anno incarnati Verbi 1137, indictione XIII 2 , regnante Ludovico Francorum rege anno XXX, archiepiscopatus autem domni Rainaldi anno XII ordinationis vero nostrae anno octavo decimo.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Cum propagarentur in dioecesis Remensis partibus religiosae congregationes, Molismensium, Cisterciensium et Praemonstratensium, quorum institutor sanctus Norbertus anno 1134 mortuus est, una deerat sacri ordinis Carthusiensis familia, quae in solo Burgundiae seu Provinciae, ut tum vocabant, regno radices egisse videbatur. In has vero partes demum ramos extendit, auctore primum venerabili Oddone, S. Remigii abbate, quod hoc modo factum tradunt. Hic aliquando Romam profectus, cum ad propria rediret, forte divertit ad Majorem Carthusiam, ubi explorata piorum illorum solitariorum admirabili conversatione, consilio beati Hugonis, Gratianopolitani episcopi, domum ejusdem instituti in dioecesi Remensi aedificare statuit, assensu venerabilis Guigonis Carthusiae prioris, qui primos sacrae istius institutionis proseminatores Oddoni concessit. Hoc proinde consilium iniit Oddo ante obitum sancti Hugonis episcopi, qui anno 1132 accidit, Kalendis Aprilis: sed vix ante hunc annum 1134 exsecutioni demandatum est, cum scilicet Oddo abbas e Pisano concilio reversus esset. Novae domus exstruendae assignatus est monasterii sui fundus in finibus Remorum duabus ab urbe Mosomo leucis, ad amnem Barum, tunc dictus Mons Bosonis, qui postmodum Mons Dei appellatus est. Reponenda indictio XV.

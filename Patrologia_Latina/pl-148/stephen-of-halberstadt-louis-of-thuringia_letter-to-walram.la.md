@@ -1,17 +1,17 @@
 ---
-id: pl.148.8406
-sigla: pl.148.letter-to-walram
+id: pl.148.8406.la
+work: pl.148.8406
 title: "Letter to Walram"
-work: "Letter to Walram"
 creator: "Stephen of Halberstadt; Louis of Thuringia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148–1448C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8406.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Letter to Walram
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Stephen of Halberstadt; Louis of Thuringia  
 **Series**: PL 148  
 **Columns**: 148–1448C  
-
 [148] {#pl.148.148}
 Epistola ad Walramum
 EPISTOLA LUDOVICI COMITIS VEL STEPHANI HALBERSTADENSIS EPISCOPI.

@@ -1,17 +1,17 @@
 ---
-id: pl.096.1396
-sigla: pl.96.inscription-of-the-codex
+id: pl.096.1396.la
+work: pl.096.1396
 title: "Inscription of the Codex"
-work: "Inscription of the Codex"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1396.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Inscription of the Codex
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Inscriptio codicis
 INSCRIPTIO CODICIS CONTINENTIS CANONES CONCILIORUM ET DECRETA PONTIFICUM, QUEM CODICEM SCRIBI JUSSIT RACHIO EPISCOPUS ARGENTINENSIS ANNO 788.Ex Grandidier, Hist. de l' église de Strasbourg.

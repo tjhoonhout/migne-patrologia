@@ -1,17 +1,17 @@
 ---
-id: pl.166.1120
-sigla: pl.166.ancient-epitaphs
+id: pl.166.1120.la
+work: pl.166.1120
 title: "Ancient epitaphs"
-work: "Ancient epitaphs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1048D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1120.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Ancient epitaphs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166–1048D  
-
 [166] {#pl.166.166}
 Epitaphia antiqua
 EPITAPHIA ANTIQUA a Jacobo Mejero ex mss. edita.

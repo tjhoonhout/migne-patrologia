@@ -1,17 +1,17 @@
 ---
-id: pl.195.5260
-sigla: pl.195.index-to-wolberos-commentary-on-the-song-of-songs
+id: pl.195.5260.la
+work: pl.195.5260
 title: "Index to Wolbero's Commentary on the Song of Songs"
-work: "Index to Wolbero's Commentary on the Song of Songs"
 creator: "Henricus Gravius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 195"
+authority-type: father
+edition: "PL 195"
 columns: "195–1288"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5260.xml)"
 status: current
-anchors: "sigla.reference — {#pl.195.colN}"
+anchors: "migne-column — {#pl.195.colN}"
 ---
 
 # Index to Wolbero's Commentary on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.195.colN}"
 **Author**: Henricus Gravius  
 **Series**: PL 195  
 **Columns**: 195–1288  
-
 [195] {#pl.195.195}
 Index ad Wolberonis Commentarium in Cantica
 INDEX RERUM, VERBORUM ET SENTENTIARUM MEMORABILIUM AD WOLBERONIS COMMENTARIUM IN CANTICA.

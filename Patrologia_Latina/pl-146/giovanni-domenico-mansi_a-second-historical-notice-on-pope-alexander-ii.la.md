@@ -1,17 +1,17 @@
 ---
-id: pl.146.6696
-sigla: pl.146.a-second-historical-notice-on-pope-alexander-ii
+id: pl.146.6696.la
+work: pl.146.6696
 title: "A second historical notice on Pope Alexander II"
-work: "A second historical notice on Pope Alexander II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1277A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6696.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # A second historical notice on Pope Alexander II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 146  
 **Columns**: 146–1277A  
-
 [146] {#pl.146.146}
 Notitia historica altera
 NOTITIA HISTORICA ALTERA.(MANSI, Concilia generalia, tom. XIX, pag. 939.)

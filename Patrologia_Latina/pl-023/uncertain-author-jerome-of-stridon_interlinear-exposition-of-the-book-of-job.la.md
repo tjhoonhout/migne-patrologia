@@ -1,17 +1,17 @@
 ---
-id: pl.023.2280
-sigla: pl.23.interlinear-exposition-of-the-book-of-job
+id: pl.023.2280.la
+work: pl.023.2280
 title: "Interlinear Exposition of the Book of Job"
-work: "Interlinear Exposition of the Book of Job"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2280.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Interlinear Exposition of the Book of Job
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Expositio interlinearis libri Job
 EXPOSITIO INTERLINEARIS LIBRI JOB.
@@ -47,18 +46,18 @@ Allegorice, Job, dolens interpretatur Jesus Christus, qui dolores nostros portav
 Desinit his: 2
 
 
-[1405] {#pl.23.1405}
+[1405] {#pl.23.1405.2}
 Numquid conjungere valebis micantes stellas. Constat, hoc nullum hominem posse; sed cum Job de his interrogatur, ut humilis ad eum refugiat, qui solus posset hoc ostenditur.
 Numquid conjungere valebis micantes stellas Pleiadas aut gyrum Arcturi poteris dissipare? Numquid produces Luciferum in tempore suo, et vesperum super filios terrae consurgere facies? Numquid nosti ordinem coeli et pones rationem ejus in terra? Numquid elevabis in nebula vocem tuam.
 Scilicet ego. Moraliter. Quotidie elucet Lucifer bonis, et reprobis vesperum, quod sermo Domini testatur, etc. In nebula implevit domum Domini, id est, Prophetas, et Sacerdotes, etc.
 Numquid conjungere valebis, etc. A pluralitate vocatae sunt, quod et sibi vicinae, et divisae sunt. Sanctos omnes denuntiat, qui inter praesentis vitae tenebras Spiritus septiformis gratiae eos lumine illustrat, qui a mundi origine, usque ad ejus terminum, diversis temporibus missi, qui disjuncti sunt, et conjuncti per intentionem mentis Dominum unum praedicant, etc. Numquid elevabis in nebula.
 
 
-[1406] {#pl.23.1406}
+[1406] {#pl.23.1406.2}
 Verum ex universo opere Excerpta post Interlinearem Expositionem exhibemus, eaque supra Lipsiensem editionem nonnihil auctiora; nunc quando haec ipsa glossemata ex Philippi Commentariis primitus derivari constituimus, quisnam vero omni ex parte genuinus ejus Auctoris fetus habendus sit, dicere non est expeditum, pauca quaedam subnectemus fragmenta ejus operis, quae ex antiquissima Catena in Genesim in Ambrosiano ms. saeculi circiter septimi, F littera et num. 60 praenotato, expressimus, ut periculo faciendo inserviant.
 
 
-[1405] {#pl.23.1405}
+[1405] {#pl.23.1405.3}
 Et dixit Deus, fiat lux. PHILIPPUS.
 Deus hic loquitur cum efficientiae ejus res intelligitur, quemadmodum ad Sanctum Job ipse Dominus dixit: Aut putas me aliter tibi locutum, nisi ut appareres justus. Locutum se dixit pro illa tribulatione, qua fecit ut tentaretur.
 Nihil in terra sine causa fit, et de humo non oritur dolor (Job. V, 6) .
@@ -192,7 +191,7 @@ Ut illi in corde adulari debeatis. Commotio Dei dicitur judicii ejus justa distr
 ### CAPUT XIV.
 
 
-[1426B] {#pl.23.1426b}
+[1426B] {#pl.23.1426b.2}
 CAPUT XIV.
 Homo natus de muliere, brevi vivens tempore, replebitur multis miseriis. Quasi flos egredietur et conteritur, et fugit velut umbra, et numquam in eodem statu permanet. Et dignum ducis super hujusmodi aperire oculos tuos, et adducere eum tecum in judicium. Quis potest facere mundum de immundo conceptum semine? nonne tu qui solus es? Breves dies hominis sunt, numerus mensium ejus apud te est. Constituisti terminos ejus qui praeteriri non poterunt. Recede paululum ab eo, ut requiescat, donec optata veniat sicut mercenarii dies ejus. Lignum habet spem, et si praecisum fuerit, rursum virescit, et rami ejus pullulant. Si senuerit in terra radix ejus, et in pulvere emortuus fuerit truncus ejus, ad odorem aquae germinabit, et faciet comam, quasi cum primum plantatum est. Homo vero cum mortuus fuerit, et nudatus atque consumptus, ubi, quaeso, est? Quomodo, si recedant aquae de mari, et fluvius vacuefactus arescat: sic homo cum dormierit, non resurget. Donec atteratur coelum, non evigilabit nec consurget de somno suo. Quis mihi hoc tribuat ut inferno protegas me, et abscondas me, donec transeat furor tuus, et constituas mihi tempus in quo recorderis mei? Putasne mortuus homo rursum vivat? Cunctis diebus quibus nunc milito, exspecto donec veniat immutatio mea. Vocabis me, et ego respondebo tibi; operi manuum tuarum porriges dexteram: tu quidem gressus meos dinumerasti, sed parcis peccatis meis. Signasti quasi in sacculo delicta mea; sed curasti iniquitatem meam. Mons cadet defluens [ Vulg. cadens destruit], et saxum transferetur de loco suo. Lapides excavant aquae, et alluvione paulatim terra consumitur. Et hominem ergo similiter perdes. Roborasti eum paululum, ut in perpetuum pertransiret. Immutabis faciem ejus, et [ In Vulg. abest ] non emittes eum. Sive nobiles fuerint filii ejus, sive ignobiles, non intelliget. Attamen caro ejus, dum vivit, dolebit; et anima illius super semetipso lugebit.
 
@@ -266,7 +265,7 @@ Ut perfectus non movetur injuriis, sed tranquille eos deprecatur ut audientiam p
 CAPUT. XXII.
 
 
-[1437C] {#pl.23.1437c}
+[1437C] {#pl.23.1437c.2}
 Respondens autem Eliphaz Themanites dixit: Numquid Deo comparari potest homo, etiamsi perfectae fuerit scientiae? Quid prodest si justus fueris? aut quid ei confers si immaculata fuerit vita tua? Numquid timens te arguet, et veniet tecum in judicium? et non propter malitiam tuam plurimam, et infinitas iniquitates tuas? Abstulisti enim pignus fratrum tuorum sine causa, et nudos spoliasti vestibus. Aquam lasso non dedisti, et esurienti subtraxisti panem. In fortitudine brachii tui possidebas terram, et potentissimus obtinebas eam. Viduas dimisisti vacuas, et lacertos pupillorum commovisti [ Vulg. comminuisti]. Propterea circumdatus es laqueis, et conturbat te formido subita. Et putabas te tenebras non visurum, et impetu aquarum inundantium non oppressum iri. An cogitas quod Deus excelsior est coelo, et super stellarum vertices sublimetur? et dicis: Quid enim novit Deus? et quasi per caliginem judicat. Nubes latibulum ejus, nec nostra considerat, et circa cardines coeli perambulat. Numquid semitam saeculorum custodire cupis, quam calcaverunt viri iniqui? Qui sublati sunt ante tempus suum, et fluvius subvertit fundamenta eorum. Qui dicebat Deo: Recede a nobis: et quasi nihil posset facere omnipotens, aestimabant eum. Cum ille implesset domos illorum bonis. Quorum sententia procul sit a me. Videbunt justi et laetabuntur, et innocens subsannabit eos. Nonne succisa est erectio eorum, et reliquias eorum devoravit ignis? Acquiesce igitur, et habeto pacem, et semper habebis fructus optimos. Suscipe ex ore illius legem, et pone sermones ejus in corde tuo. Si reversus fueris ad omnipotentem, aedificaberis; et longe facies iniquitatem a tabernaculo tuo. Dabit pro terra silicem; et pro silice torrentes aureos. Erit omnipotens contra hostes tuos, et argentum coacervabitur tibi. Tunc super omnipotentem deliciis afflues, et levabis ad Deum faciem tuam. Rogabis eum, et exaudiet te, et vota tua reddes. Decernes rem, et veniet tibi, et in viis tuis splendebit lumen. Qui enim humiliatus fuerit, exaltabitur in gloria; et qui inclinaverit oculos, ipse salvabitur. Innocens enim salvabitur: salvabitur autem munditia manuum suarum.
 
 
@@ -446,5 +445,5 @@ CONCLUSIO. Gloria tibi Pater, gloria Unigenito, cum sancto Spiritu, in sempitern
 Beatus vero Job ex suis verbis et passionibus, Christi expressit imaginem. Conjux vero ejus carnalium typum designat, qui intra Ecclesiam positi, vitam spiritualium moribus suis scandalizant. Amici ejus figuram haereticorum designant. Eliu vero gentilitatis habuit imaginem. Sed nunc exstincta gentilitate atque abolita, haeretici ad Christum a Deo praemittuntur, et per mediatorem Deo reconciliantur. In holocausto vero septem taurorum et arietum, orationum atque eleemosynarum satisfactione poenitentia demonstratur. Quod autem ait: Dominus suscepit faciem Job, et reliqua; ut Joannes ait: Ipse est propitiatio apud Patrem. Sic itaque facies Salvatoris a Patre suscipitur, dum et ipse exaudit et exauditur pro nobis. Et adjecit Dominus, et reliqua. Illa igitur addita sunt Christo Domino, cum populo Judaeorum, Gentium multitudo additur. Omnes fratres et sorores. Omnis cognatio populi Judaeorum, de quorum familia Christus natus est. Sive generaliter omnium Gentium multitudinem intelligere possumus. Qui prius noverant eum. Omnes Sancti et Prophetae qui eumdem videbant in Spiritu, quem etiam in carne venturum annuntiabant. Comederunt cum eo. Nunc in domo Ecclesiae Salvatoris, omnes Fideles Scripturarum exhortationibus reficiuntur. Et moverunt super cum caput. Omnes Sancti exsultantes quod spiritalis et sacri Christi convivii effecti sunt participes. Et consolati sunt eum. Salvatorem nostrum non mediocriter consolatur, quod per ejus passionem mundus redemptus est. Intulisse autem dicit Filio suo Deum Patrem malum passionis et mortis, ut ait Apostolus: Qui proprio Filio suo non pepercit. Et dederunt ei unusquisque ovem unam. Unusquisque per fidem ad Christum venientium offeret ei innocentiam suam, mentisque obedientiam. Dominus autem novissimis Job benedixit magis quam principio ejus. Principia Christi Dei et Domini nostri, legis Moysi exordia esse significat, novissima vero ejus Evangelium esse monstrat, et melior est manifestatio veritatis in Evangelio, quam allegoriarum umbra in veteri Testamento. Quam vero significationem animalium vocabula in se contineant, in principio hujus operis dixisse me memini. Septem filii septiformem gratiam Spiritus sancti; et tres filiae Legem, prophetas, et Evangelium significant. Nomina filiarum ejus, Dies, Cassia, Cornustibia. Dies ergo lex Dei est, quae ad agnitionem veritatis, noctem humanae ignorantiae illuminat. Cassia sanctae unctionis donum est. Cornustibia competentissime Evangelicis copiis coaptatur. Cornu vero ad dignitatem Ecclesiae pertinet. Quemadmodum vero beatus Job post damnum ditatus est in filiis; ita et Salvator post amissionem infidelium Judaeorum, ditatus est in Gentibus. Non sunt autem inventae mulieres speciosae, quia electorum animae omne quod in terra conversatur, suae pulchritudinis decore transcendunt. Deditque eis pater suus, et reliqua. Sorores cum fratribus ad haereditatem veniunt, quia infirmi in regnum Dei cum fortibus admittuntur. Et vidit filios suos. Sancta Ecclesia videt filios suos, cum primam fidelium sobolem conspicit: videt filios filiorum, cum ab eisdem fidelibus alios gignit fideles. Et plena dierum moritur, quia per haec transeuntia tempora, operatur quod transire non poterit, quia fideles Ecclesiae et opera bona cum Christo in aeternum perseverant.
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 In Migne, the following four paragraphs are printed in parallel. The two central paragraphs contain interlinear text. In Migne, the following four paragraphs are printed in parallel. The two central paragraphs contain interlinear text. In Migne, in each Caput, the Expositio is printed between the lines of the biblical text. Huc veri Hieronymi in Quaestionibus Hebraicis in Genes. cap. XXII, 20, referenda sententia est: Secundus, inquit, natus est de Melcha Buz, quem Septuaginta Bauz transferre voluerunt. Et ex hujus genere est Balaam ille divinus, ut Hebraei tradunt, qui in libro Job dicitur Eliu: primum vir sanctus, et prophetes Dei, postea per inobedientiam et desiderium munerum, dum Israel maledicere cupit, divini vocabulo nuncupatur: diciturque in eodem libro: Et iratus Eliu filius Barachiel Buzites, de hujus videlicet Buzi radice descendens. Vide quae in eum locum annotamus col. 339, not. d.

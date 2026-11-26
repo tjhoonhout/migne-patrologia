@@ -1,32 +1,31 @@
 ---
-id: pl.052.883
-sigla: pl.52.censure-of-the-sermons
+id: pl.052.883.la
+work: pl.052.883
 title: "Censure of the sermons"
-work: "Censure of the sermons"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
-columns: "52–0183"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 52"
+columns: "52–183"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/883.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Censure of the sermons
 
 **Author**: Uncertain author  
 **Series**: PL 52  
-**Columns**: 52–0183  
-
+**Columns**: 52–183  
 [52] {#pl.52.52}
 Censura sermonum
 CENSURA SERMONUM.
 Sermon XII a principio usque ad finem tribuitur S. Augustino, et habetur inter eloguia Milleloquii ipsius Augustini, compilati primum ab Urbinati Episcopo Bartholomaeo, inde ab Joanne Collerio impressi Parisiis anno 1649, column. 1, littera D; ibidemque citatur D. Augustinus serm. 13 in Quadrag. Cum autem hujus sanctissimi doctoris obitus per decem supra septem annos praecesserit mortem Chrysologi, suspicari quis poterit sermonem hunc ab collectore quodam ex D. Augustino mutuatum fuisse. At nullibi in ejus Operibus invenitur. Sermo tantum de tempore numero 172 huic in principio assimilatur, sed neutiquam in decursu: et in eo nec verbum quidem de tentationibus Christi.
 
 
-[0181] {#pl.52.0181}
+[181] {#pl.52.181}
 Sermonem L nonnulli Chrysostomo, alii Hieronymo ascribunt: uni Ecclesiae Graecae, alteri Latinae amplissimo doctori; ac si inter prodigia non debuisset referri, duos diversarum linguarum scriptores eisdem verbis eumdem sermonem pronuntiare potuisse. Ecclesia Romana in Breviario ad Dominicam XVIII post Pentecostem eumdem legit in secundo Nocturno, et Chrysologo tribuit. S. Thomas in Catena hujusmodi sermonem citat nomine Joannis episcopi: qua loquendi formula citatum frequenter Chrysostomum advertitur in antiquioribus Catenis. Explicatior oratio, nec sic incisa, ut Chrysologi mos est, eum potius quam illi, aut Hieronymo, Chrysostomo deberi alicui poterit suadere. Nostro auctori vindicant mss. Caesenae et Urbini.
 Sermo LIII habetur in appendice Sermonum S. Augustini sub numero 61, tom. V pag. 75, olim de Tempore 169, sed passim interpolatus, seu multis auctior sententiis, quae appositis utrinque ansulis includuntur. Ex eo nonnulla transcribit Alcuinus in lib. de Virtutib. et Vitiis cap. 6. Rectius ascribitur Barbatiano presbytero, de quo S. Petrus Damianus tom. XI pag. 306 edition. Lugdun., serm. LXV, habito in ejus natali die. Vivebat hic Ravennae, regnante Placidia Augusta ann. circ. 449; Surius die 31 Decemb.; Petrus de Natalib. lib. XI cap. 21, pag. 183; Rubeus Histor. Ravenn. ann. 433. Precibus Chrysologi fortasse ductus, Ravennates inter se dissidentes, corripuit, et ad mutuam pacem, humilemque suo pastori obedientiam hortatus est. Utut sit, styli diversitas hunc auctori nostro abjudicat.
 Sermo LXXIV. Frater Antonius Ghislandus in lib. qui inscribitur: Opus aureum in Evangelia: super Evangelium Sabb. S. Paschae dub. 17 et 23 et alibi, laudans hujusmodi serm. eum, divo Severiano seu Severino ascribit, sicuti et serm. infra LXXVI; id quod forte ab divo Thoma in Comment. mutuatus est, ut innuere videtur Maldonatus Matthaei XXVIII, numero 9. At et stylus non absimilis, et diversarum phrasium eadem repetentium coacervatio, et doctorum virorum consensus, et manuscriptorum, quotquot exstant, auctoritas, Chrysologo vindicant. Franciscus Combefisius in opusc. Recensiti Auctores, etc., Parisiis 1662, pag. 135, suspicabatur, an in Catena D. Thomae, ubi sermo hic et sequentes de Christi Resurrectione laudantur, sub hoc contracto nomine Sever. legendum sit Severus Malacitanus: cujus temporibus convenit, quem Auctor perstringit, non suscitandae verae carnis error. At nulli Severo Malacitano tribuuntur sermones, potuitque Chrysologus antiquiorem Origenis errorem respicere.
@@ -41,7 +40,7 @@ Sermo CXLIII. Nonnulla in eo habentur quae occurrunt in sermone de Annuntiatione
 Sermo CXLIX. Divo Severiano Gabulorum episcopo dubio procul ascribendus, sub cujus nomine occurrit inter opera sancti Joannis Chrysostomi tom. III pag. 140 recent. editionis Parisiensis, curante domino de Montfaucon, qui haec eadem praefatur: « Severianus, Gabulorum episcopus, qui Constantinopoli tunc degebat, et simulatis officiis sancti praesulis amicitiam sibi conciliaverat, ac frequenter ad populum conciones habebat, absentis, ac in Asiam profecti Chrysostomi, occasione captata, Populum sibi devincire, ejusque ut putatur studia ab Chrysostomo avertere satagebat. Qua de re monitus ab Serapione Chrysostomus, cum ex Asia rediit, ut vidit populum sibi gratulantem, laetitiaque plenum, rem non multum curasse videtur. Sed cum inde Severianus in Serapionem indignatus, impietate plena verba protulisset, tumultuante populo, et in iram concitato, Constantinopoli pulsus est. Deinde curante Eudoxia Augusta, ipsoque imperatore revocatus, et ab Chrysostomo aegre licet admissus est. Sed quia indignatus populus, nonnisi pastoris sui monitis, conceptam in Severianum iram sedare poterat, hac oratiuncula (exstat ibi pag. 412) Chrysostomus exasperatos animos mitigavit, et ad Severianum admittendum deduxit. » Haec doctissimus editor in Monitis ad praefatam homiliam. In sequenti vero die, Severianus ipse ad populum habuit oratiunculam, ubi de conciliata pace gratulatur: quam ille pacem partam communi Patre curante, summis laudibus commendat. Hujusmodi autem oratiuncula Severiani, inter sermones Chrysologi irrepsit, et centesimum quadragesimum nonum in ordine confecit. Formulam autem illam: communis Pater, praesentem Chrysostomum significare nullus dubito: uti observatur in aliis homiliis, et praesertim in illa quam presbyter quidam Antiochenus habuit coram Flaviano illius civitatis antistite, inter opera spuria Chrysostomi tom. VI pag. 555 laudatae nuper editionis. Quod autem Baronius ab Martyrologio Romano Severianum hunc expunxerit, tamquam acerrimum Chrysostomi hostem, falso asseritur: dicamque hanc ei ab Rosweido immerito inustam clar. Georgius in Notis ad Martyrologium Adonis extersit tom. I pag. 63. In nonnullis editionibus sermoni huic praefigitur titulus: quem quidam Severiani putant, sed falso: illud tamen non temere factum, notat Latinius, nam nil, inquit, habet Chrvsologi.
 
 
-[0183] {#pl.52.0183}
+[183] {#pl.52.183}
 Sermo CLII Latine legitur inter alias Patrum homilias ab Alcuino collectas: nec desunt qui eum sermonibus D. Severiani annectendum esse opinantur. Irascitur autem Mita in notis; et invidentiam, ut ait, illorum, qui sermonem hunc Chrysologo auferre conati sunt, comparat ipsius Herodis in vitam Innocentium invidentiae, aversoque in eos animo: subditque numquam aptius Chrysologi cognomen convenisse, nisi hujusmodi sermonis causa. « Siquidem in hoc vere aureum eloquentiae flumen effudit, et summam professus est eruditionem. Stylo et doctrina ab eminentioribus ejus homiliis haud discrepat, nec aliquis prudens hanc esse divi Severiani compositionem dixerit: cum tota phrasi et doctrina ab ejus sermone, hic in ordine 149 relato, discrepet. Fuit insuper Severianus natione Graecus, Graeceque scripsit. At praedictus sermo tota origine Latinus, nulla ex parte graecismum redolet: neque ab exemplari Graeco in Latinum idioma traductum, quispiam linguarum peritus usque modo judicavit. » Haec Mita, plurimis aliis in hujusmodi sermonis laudes abundantius excurrens. Revera cum Chrysologiana phrasi ita convenit ut ovum ovo similius esse non dixeris.
 Denique huic editioni appendicem addidi, paucos quosdam in ea referens Chrysologi sermones, qui huc usque alieno nomine circumferebantur. Primas tenent sermones quinque de Oratione Dominicali, quos ab Dacherio Spicileg. tom. VII pag. 120 mutuatus sum. Hos olim ex fide codicis Corbeiani retulerat ad Petrum Damiani, postea admonente Stephano de Marces, comperit, esse Chrysologi. Sermones 73 et 97 in appendice divi Augustini tom. V pag. 92 et 120, de quibus jure merito Lovanienses dubitarunt, ab doctissimis nuperis editoribus Monachis S. Mauri, auctori nostro adjudicantur. Tantorum virorum testimonio succenturiatus et id ego praestiti.
 Sunt qui nonnullorum codicum fide freti, sermonem quoque 120 ipsius appendicis genuinum Chrysologi fetum asserunt. At hoc asserere non patitur stylus sermonis tumens propemodum, nec ita, ut nostri Auctoris mos est, brevior et incisus, quique Petavio lib. de Incarnatione XVI, nimis conturnatus videbatur. P. Labbe, Biblioth. pag. 783, alium sub suo nomine laudat de B. Virginis nativitate: sed, ut alias observatum est, sermonum intitulationes corruptae sunt: nec temporibus Chrysologi hujusmodi festum adhuc celebratum scimus. Aerem verberant, et in nubibus fabricant, qui sermones LXVII, LXVIII, LXX, LXXI, in ordinem redigunt, et Petro Damiano ascribunt: nam cum prostent in prima collectione S. Felicis episcopi Ravennatis, quod sub initium saeculi VIII evenisse scimus, et longe posterior vixerit Damianus; jam patet quam inanibus fulcris eorum opinio innitatur.

@@ -1,36 +1,35 @@
 ---
-id: pl.028.5685
-sigla: pl.28.synopsis-of-the-divine-library
+id: pl.028.5685.la
+work: pl.028.5685
 title: "Synopsis of the Divine Library"
-work: "Synopsis of the Divine Library"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
-columns: "28–0145"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 28"
+columns: "28–145"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5685.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Synopsis of the Divine Library
 
 **Author**: Jerome  
 **Series**: PL 28  
-**Columns**: 28–0145  
-
+**Columns**: 28–145  
 [28] {#pl.28.28}
 Synopsis Bibliothecae divinae
 SYNOPSIS DIVINAE BIBLIOTHECAE EX EPISTOLA HIERONYMI PAULINO DESUMPTA.
 Videlicet manifestissima est GENESIS, in qua de creatura mundi, de exordio generis humani, de divisione, terrae, de confusione linguarum et gentium, usque ad exitum scribitur Hebraeorum.
 
 
-[0141] {#pl.28.0141}
+[141] {#pl.28.141}
 Patet EXODUS cum decem plagis, cum decalogo, cum mysticis divinisque praeceptis.
 
 
-[0143] {#pl.28.0143}
+[143] {#pl.28.143}
 In promptu est LEVITICUS liber, in quo singula sacrificia, immo singulae pene syllabae, et vestes Aaron, et totus ordo Leviticus spirant coelestia sacramenta.
 NUMERI vero, nonne totius arithmeticae, et prophetiae Balaam, et quadraginta duarum per eremum mansionum mysteria continent?
 DEUTERONOMIUM quoque secunda lex et Evangelicae legis praefiguratio, nonne sic ea habet quae priora sunt, ut tamen nova sint omnia de veteribus. Hucusque Moyses, hucusque Pentateuchus: quibus quinque verbis loqui se velle Apostolus in Ecclesia gloriatur.
@@ -57,7 +56,7 @@ ISAIAM, JEREMIAM, EZECHIELEM et DANIELEM quis potest vel intelligere, vel expone
 DAVID, Simonides noster, Pindarus, et Alcaeus, Flaccus quoque, Catullus, atque Serenus, Christum lyra personat, et in decachordo psalterio, ab inferis excitat resurgentem.
 
 
-[0145] {#pl.28.0145}
+[145] {#pl.28.145}
 SALOMON, pacificus et amabilis Domini, mores corrigit, naturam docet, Ecclesiam jungit et Christum, sanctarumque nuptiarum dulce canit epithalamium.
 ESTHER, in Ecclesiae typo, populum liberat de periculo: et interfecto Aman, qui interpretatur iniquitas, partes convivii et diem celebrem mittit in posteros.
 PARALIPOMENON liber, id est, instrumenti veteris ἐπιτομὴ, tantus, talis est, ut absque illo si quis scientiam Scripturarum sibi voluerit arrogare, seipsum irrideat. Per singula quippe nomina juncturasque verborum et praetermissae in Regum libris tanguntur historiae, et innumerabiles explicantur Evangelii quaestiones.

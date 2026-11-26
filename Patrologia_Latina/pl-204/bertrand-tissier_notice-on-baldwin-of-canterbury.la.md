@@ -1,25 +1,24 @@
 ---
-id: pl.204.8595
-sigla: pl.204.notice-on-baldwin-of-canterbury
+id: pl.204.8595.la
+work: pl.204.8595
 title: "Notice on Baldwin of Canterbury"
-work: "Notice on Baldwin of Canterbury"
 creator: "Bertrand Tissier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
-columns: "204–0403"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 204"
+columns: "204–403"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8595.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Notice on Baldwin of Canterbury
 
 **Author**: Bertrand Tissier  
 **Series**: PL 204  
-**Columns**: 204–0403  
-
+**Columns**: 204–403  
 [204] {#pl.204.204}
 Notitia
 NOTITIAD. Bertr. TISSIER, Biblioth. Patrum Cisterc., Bonofonte, 1662, fol. V, p. 1.
@@ -29,6 +28,6 @@ De corpore et sanguine Domini, librum unum. Magnum, et profundum novi verique. M
 De sacramento altaris; vel De inaestimabili sacramento veteris, et novi Testamenti, manuscript. etiam Lovanil in collegio Societatis Jesu. De sacramentis Ecclesiae, librum unum: Reverenda nomina Magistri. De commendatione fidei, librum unum: Omnia foedera societatis humanae. De orthodoxis dogmatibus, librum unum: Doctrina sanctorum conciliorum. De sectis haereticorum, libros duos: Mysterium fidei Christianae. De unitate charitatis, librum unum: Institutio vitae communis. De amore, librum unum: Fortis est, ut mors, dilectio. De sacerdotio Joannis Hircani, librum unum: Genus magni Herodis. De eruditione Giraldi, librum unum: Opus tuum, archidiacone, quod. Sermonum triginta trium, librum unum: Candidiores nive, nitidiores. Super historiis Regum, libros quatuor. Contra Henricum Wintoniensem, librum unum. De commendatione virginitatis, librum unum. De angeli nuntio, librum unum. De cruce, librum unum. De mythologia, librum unum. Carmen devotionis, librum unum. Epistolarum librum unum. Et alia multa.
 
 
-[0403] {#pl.204.0403}
+[403] {#pl.204.403}
 Hactenus scripta, quae sola Balduinum insignem virum, vel si cuncta alia defecissent, facile nobis probant.
 Praecipua sunt quae primo loco referuntur, et quae nunc in lucem edimus: scilicet Sermones, seu potius tractatus diversi, quorum primus hoc habet initium, Sacramentum Dominici corporis et sanguinis. Sequitur liber De commendatione fidei; demum opus De corpore et sanguine Domini, quod Bartholomaeo Oxoniensi Mecaenati suo nuncupavit. Falluntur autem qui quasi diversorum opusculorum principia ponunt verba, Magnum et profundum, etc., et ista Reverenda nomina, etc., cum haec sint verba praefationis, illa autem initium libri seu tractatus praefationem sequentis. Habentur autem haec opuscula in Claravallensi bibliotheca, excepto illo quod est De commendatione fidei, quod in Longi-pontana cum aliis habetur, eleganti charactere exaratum.

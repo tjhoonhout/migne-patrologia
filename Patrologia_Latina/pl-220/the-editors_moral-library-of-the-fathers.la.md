@@ -1,25 +1,24 @@
 ---
-id: pl.220.3908
-sigla: pl.220.moral-library-of-the-fathers
+id: pl.220.3908.la
+work: pl.220.3908
 title: "Moral Library of the Fathers"
-work: "Moral Library of the Fathers"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0316"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–316"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3908.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Moral Library of the Fathers
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0316  
-
+**Columns**: 220–316  
 [220] {#pl.220.220}
 Bibliotheca moralis patrum
 CXXXVI. BIBLIOTHECA PATRUM MORALIS. SIVE UNIVERSA VETERUM PATRUM ECCLESIAE LATINAE DE ETHICA CHRISTIANA OPERA VEL ETIAM OPUSCULA, ORDINE AUCTORUM ALPHABETICO DIGESTA.
@@ -29,13 +28,13 @@ ALANUS de Insulis.--De planctu naturae liber; ubi contra vitia plurima acriter i
 AMBROSIUS (S.), episc. Mediolan. eccles.--De paradiso liber; in quo ostendit quid, qualis, ubi fuerit; quid egerint in eo primi parentes; qua fraude, quo ordine, qua arte a diabolo tentati in peccatum tandem lapsi sint. In eo bene multa exstant ad informandos Christianorum mores, XIV, 375 .--De Noe et arca liber; hic Noe vitam, mores, gesta et mentis altitudinem describit, et hunc justum omnium imitationi proponit, ibid. 361 .--De Abraham libri duo; in priore vitam et virtutes Abrahae exponit et moralem sensum; in posteriore vero ad allegoriam transit, et quemadmodum animae praecipiatur ut exeat de terra sua et de cognatione sua, necnon a quibus ad perfectam purgationem recedendum sit, explicat, ibid., 419 .--De Jacob et vita beata libri duo; hic de historia patriarchae Jacob, et de rebus ad beatam vitam pertinentibus agit. Docet passiones coercendas esse, virtutesque ex exemplis Jacob et aliorum colendas, ut beatitudo quam in una summi boni, scilicet Dei possessione constituit, acquiratur, ibid., 595 .--De Joseph patriarcha liber; docet Josephum nobis propom tanquam speculum castitatis, cum ea virtus simul et quidam castimoniae comes nitor gratiae in ejus moribus factisque omnibus perfectissime refulgeat; ibid., 641 .--De Nabuthe Israelita ubi crudelitatem avari divitis et pauperis extrema omnia perpetientis calamitatem ob oculos ponit, ac deinceps ad eleemosynam divites hortatur, ibid., 731 .--De Tobia liber; hic in usuram invehitur auctor; probat malum esse, et exsecrandum, id quidem, utpote divina lege prohibitum, neque idolotria neque homicidio levius. Describit atque reprehendit sceleratas feneratorum technas, quibus illi egenos homines ad pecuniam suam cum solvendi fenoris conditione accipiendam cogunt, ibid., 759 .--De virginibus libri tres; in primo virginitatis dignitatem expendit; in secundo virginum instituere mores aggressus, id a se negat commodius praestari posse quam exemplis, quorum primum ac praecipuum a Dei Matre virginum omnium antesignana mutuatur; in tertio quid sequi, quidve fugere virgines oporteat, praescribit; XVI 187 .--De viduis liber; viduitatis professionem proxime ad virginitatem accedere, necnon matrimonio longe praecellere asseverat. Hujus rei argumentum profert non modo apostolicum testimonium, verum etiam exempla Veteris Testamenti; tandem viduas ad perseverandum in vita caelibe cujus sanctitatem, munera, propriasque virtutes ibi describit quanta verborum valet efficacia, compellit, ibid., 233 .--De virginitate liber; ubi virginalis instituti defensionem aggressus factum quidem suum potissimum tuetur exemplo Praecursoris: virgineam vero conditionem attollit inde quod Christus virgines quibus redivivus appareret, elegit: Deinde ad objectas difficultates pulchre respondet, ibid., 365 .--Ds poenitentia liber; officia et merita poenitentiae narrat, XVII, 971 , in Append.--De vitiorum virtutumque conflictu liber, ad Simplicianum. Ibi auctor hostis nostri fortia castra, quibus pie viventes in Christo non desinit impugnare, breviter demonstrat, ibid., 1057 , in Append. Haec omnia S. Ambrosii opuscula morum informationi praesertim utilia, magnam redolent pietatem. Plurima sunt adhuc alia quae in ascetica bibliotheca reperiet lector benevolus.
 
 
-[0310] {#pl.220.0310}
+[310] {#pl.220.310}
 ANONYMUS.--Explanatio Orationis Dominicae, CCXIII, 719.--Explanatio Symboli apostolici, Athanasii, ibid., 723 , 735 ,--Liber de diversis ordinibus et professionibus quae sunt in ecclesia, ibid., 807 .--Dialogus de conflictu amoris. Dei et linguae dolosae, ibid., 851 .--Liber de poenitentia et tentationibus religiosorum, ibid., 865 .--Libellus de conscientia, ibid., 903 .--Liber de stabilitate animae, ibid., 911 .
 ATTO episc. Vercellens.--Capitulare, scilicet monita ad presbyteros, CXXXIV, 27 .
 AUCTORES VARII.--Vitae SS. Patrum, ubi multa reperire est moralia, praesertim de colendis virtutibus et vitiis vitandis. Qui has SS. Patrum vitas legerint, multum ad mores informandos referent fructum, LXXIII, LXXIV, passim.
 
 
-[0311] {#pl.220.0311}
+[311] {#pl.220.311}
 AUGUSTINUS (S), episc. Hippon. eccles. doct.--De vita beata liber, ubi probatur beatam vitam nonnisi in perfecta Dei cognitione consistere, XXXII, 959 .--De bono conjugali liber; in quo docet nuptias multe hominibus esse honorabiles, et non tantum in fornicationis comparatione, sed ex proprio genere bonas ac de se ab omni peccato immunes; continentiam vero longe esse praestantiorem, XL, 373.--De bono viduitatis liber; viduas hic docet et exhortatur, sanctae viduitatis professionem nuptiis anteponendam; nuptias tamen secundas, imo et tertias et quotaslibet esse licitas, nec unquam malas docendo probat, ibid., 429.--De conjugiis adulterinis libri duo; ubi probatur: 1 mulieres a viris non posse recedere nisi fornicationis causa; 2 conjuges fideles in relinquendis infidelibus permissa licentia non uti debere, ibid., 451 .--De cura pro mortuis gerenda liber; in quo probatur: 1 sepulturam corporibus defunctorum omnino denegatam nihil mortuis ipsis obesse; 2 locum sepulturae non per se prodesse quidquam, sed per occasionem duntaxat; 3 curam sepulturae, cum ad felicitatem aut miseriam nihil intersit, a sanctis merito contemptam fuisse; 4 loquitur de mortuis qui narrantur viventibus apparuisse, ut suis corporibus sepultura praeberetur; 5 an mortui curis intersint ac rebus humanis, ibid., 591 .--De amicitia liber; ubi disseritur de triplici amicitia, scilicet carnali, mundiali, et spiritali, ibid., 831 .--De vitiorum et virtutum conflictu liber; hic vicissim virtus et virttium contrarium alterna voce alloquitur christianum ut ad sua castra transeat, ibid., 1091 , in Append.--De civitate Dei libri viginti duo; in quibus multa reperire est moralia simul ac dogmatica, XLI, 13.--De peccatorum meritis et remissione, et de baptismo parvulorum libri tres; hic disserit: 1 de peccato originali et ejus propagatione; 2 probat nullum unquam fuisse, nec esse, nec fore, excepto Mediatore, ab omni peccato immunem; 3 agit de parvulorum baptismo, XLIV, 109 .--De perfectione justitiae hominis liber; in quo docet perfectionem plenitudinemque justitiae illam, qua homo sine ullo prorsus peccato sit, nec sine gratia possibilem per vires naturae, praesertim vitiatae, nec umquam esse praesentis hujus vitae, ibid., 291 .--De nuptiis et concupiscentia libri duo; nuptiarum propria et naturalia bona exponit; et in illis bonis non computandam carnis concupiscentiam probat, ibid., 413.--De dono perseverantiae liber; in quo probat perseverantiam illam, qua in Christo perseveratur usque in finem, esse donum Dei, hoc enim a Deo irrisorie peti, si a Deo dari non credatur, XLV, 993.--Quoad alia opera vel opuscula S. Augustini moralia, vide Bibliothecam asceticam.
 BACHIARIUS monachus.--De reparatione lapsi liber; vel de lapsis recipiendis, in quo docet peccatores summa cum charitate ad poenitentiam recipiendos, XX, 1037.
 BALDUINUS, archiepisc. Cantuar.--De corruptis moribus cleri et populi tractatus, CCIV, 415 .--De duplici resurrectione, quae per obedientiae perseverantiam obtinetur, ibid., 429 .--De requie quam sibi et nobis Christus quaesivit et paravit tractatus, ibid., 441 .--Plura alia scripsit auctor quae in bibliothecam asceticam reperientur.
@@ -45,7 +44,7 @@ BURCHARDUS, episc. Wormaciens.--Decretorum libri viginti; in quibus auctor totum
 CAESARIUS (S.), episc. Arelat.--De viduitate servanda opusculum, LXVII, 1094 .--De charitate tenenda vel custodienda exhortatio, ibid., 1151 .--Epistola ad quosdam germanos; ubi praesertim disserit de castitate, et obiter de aliis virtutibus ad virginitatem spectantibus, ibid., 1154 .--De decem virginibus exhortatio; ubi de castitate, ibid., 1160 .--Quoad alia, vide bibliothecam asceticam.
 
 
-[0312] {#pl.220.0312}
+[312] {#pl.220.312}
 CASSIODORUS senator, abb. Vivariens.--De anima liber; hoc opusculum, inter dogmatica referendum, hic memoratur, quia multa ex eo defluunt moralia, praesertim de virtutibus et qualitate animae disseritur, LXX, 1279 .
 CHROMATIUS (S.), episc.--De octo beatitudinibus tractatus singularis, ubi de nundina spirituali et de variis virtutibus acquirendis, XX, 323 .
 COLUMBANUS (S.), abbas et confess.--De poenitentiarum mensura taxanda liber, in quo juxta culparum magnitudinem longitudo poenitentiarum statuitur, LXXX, 223 .
@@ -63,7 +62,7 @@ GREGORIUS MAGNUS (S.), Eccles. doct.--Moralium libri XXV, in quibus historico, a
 GUNTHERUS CISTERCIENSIS.--De oratione, jejunio et eleemosyna libri tredecim, CCXII, 97 .--De cognitione sui opusculum, ibid., 721 .--De bono regimine principis; docet quid a rege sit faciendum, quidque vitandum ut Dei regnum obtineat, ibid., 735 .--De reparatione lapsi, scilicet exhortatio ad poenitentiam, in qua docet modos resurgendi ad gratiam, ibid., 745 .
 
 
-[0313] {#pl.220.0313}
+[313] {#pl.220.313}
 HERBERTUS DE BOSEHAM.--Melorum liber, ubi 1. de consonantia visibilis pugnae militis, id est S. Thomae ad visibilem pugnam imperatoris, id est Christi; 2. de consonantia visibilis palmae militis ad visibilem palmam imperatoris; 3. de consonantia invisibilis palmae militis ad invisibilem palmam imperatoris, CXC, 1293 .
 HIERONYMUS (S.), presbyt. Eccles. doct.--Epistolae, inter quas plurimae exhibent ad informandos mores utilissima, vide Bibliothecam asceticam, necnon et indicem materiarum ad calcem tomi XXII.--Breviarium in Psalmos, ubi multa reperire est moralia, scilicet quae ad virtutes praesertim et vitia spectant, XXVI, 823 .
 HILARIUS (S.), episc. Pictav. Eccles. doct.--Epistola ad Abram filiam suam; illam hortatur ut modestis utatur vestibus, et promittit ei vestem et margaritam inaestimabilis pretii, X, 549.
@@ -78,7 +77,7 @@ JONAS, episc. Aurelian.--De institutione regia opusculum; in quo auctor ad regem
 LACTANTIUS FIRM.--Institutionum divinarum libri septem; ubi: 1. De falsa religione; 2. De origine erroris; 3. De falsa sapientia philosophorum; 4. De vera sapientia; 5. De justitia; 6. De vero cultu; 7. De vita beata. Hic auctor multa inter dogmatica, plurima recenset ad mores Christianorum informandos utilia, ideoque hoc opus locum obtinuit inter moralia et cum fructu legetur, VI, 110 .
 
 
-[0314] {#pl.220.0314}
+[314] {#pl.220.314}
 LAURENTIUS (S.), episc. Novariens.--De poenitentia, de eleemosyna et de muliere Chananaea, ubi de orationis perseverantia et effectu, et plura alia ad mores informandos, LXVI, 89 , 105 , 116 .
 LIBERIUS papa.--Oratio ad Marcellinam S. Ambrosii sororem, dato virginitatis velo, in qua de virginitate, de silentio et de vita religiosa, VIII, 1345 .
 LUCIFERUS episc. Caralitanus.--Moriendum esse pro Dei Filio, liber ad Constantium imperatorem; auctor imperatori crudelitatem exprobrat, illi minatur poenam aeternam, et Christianis patientibus regnum incorruptibile promittit, XIII, 1007.
@@ -98,7 +97,7 @@ REGINO, abb. Prumiens.--De ecclesiasticis disciplinis et religione Christiana li
 RODULFUS, episc. Bituricens.--Capitula; opus ex SS. Patrum canonumque sententiis excerptum, et ad sacerdotum mores informandos maxime aptum, CXIX, 703 .
 
 
-[0315] {#pl.220.0315}
+[315] {#pl.220.315}
 RUFINUS, presbyt. Aquileiens.--Historia monachorum, seu de vitis Patrum liber; ubi ostendit mirabilia magna ad posteritatis memoriam profutura, ita ut opera eorum discentes vitamque perfectam lectionis indicio colligentes, ad imitationem sancti operis invitentur, et perfectae sapientiae palmam vel patientiae requirant, XXI, 391 .
 RUPERTUS, abb. Tuitiens.--De laesione virginitatis, et an possit consecrari corrupta, CLXX, 545 . Quoad alia Ruperti moralia, vide Bibliothecam asceticam.
 SALVIANUS (S.), presbyt. Massil.--De gubernatione Dei libri duo; quibus praeclare divina in omnibus et super omnia adstruitur Providentia, LIII, 25 .--Adversus avaritiam libri quatuor; in quibus auctor contra hanc idololatriae servitutem invehitur, et probat bonum Christianorum speciale misericordiam esse et largitatem, ibid., 173.
@@ -109,7 +108,7 @@ TAIO, episc. Caesaraugustan.--Sententiarum libri quinque; hic auctor sumens exor
 TERTULLIANUS presbyt.--Ad uxorem libri duo; hortatur uxorem ut a secundis nuptiis abstineat, vel si nubere velit, cum viro Christiano tantum conjungatur, I, 1273.--De cultu feminarum libri duo; ubi de auri, gemmarum et vestium vanitate, necnon et de fucis et pigmentis vitandis, ibid., 1303.--De virginibus velandis liber; velandas esse virgines ex Scriptura, ex disciplina Ecclesiae, sanctorum exemplis et ipsismet virginum non ve atarum periculis probat, II, 887.--De exhortatione castitatis; fratrem quemdam viduum a secundis dehortatur nuptiis, quas modo diserte permittit, nec a S. Paulo prohibitas asserit; modo damnat et tanquam adulterium traducit. Hic tractatus a Tertulliano Montanista exaratus est, ibid., 913 .--De monogamia liber; mediam se viam asserit tenere inter eos qui negant nuptias et alios qui plures repetitas inducunt, ideoque monogamiam tuetur, docetque novam non esse hanc disciplinam, sed veterem et propriam Christianorum. Hoc opus jure ab Ecclesia reprehensum damnatumque est, ibid., 929 .--De pudicitia liber; hic auctor, praemissa pudicitiae laude, errorem Montani prosecutus, de non recipiendis poenitentibus, saltem moechis et fornicatoribus, agit, ibid., 979 .
 
 
-[0316] {#pl.220.0316}
+[316] {#pl.220.316}
 THEODORUS, archiepisc. Cantuar.--Poenitentiale, ubi reperire est velut exemplar totius doctrinae Christianae et disciplinae ecclesiasticae praestantissimum ad morum informationem, XCIX, 901 .
 THEODULFUS, episc. Aurelian.--Capitula ad presbyteros Ecclesiae suae; quorum lectione eos hortatur mores componere, vitam emendare, ut cum subditis populis ad coelestia regna pergere certent, CV, 191 .--Capitulare ejusdem ad eosdem, hic sacerdotibus modum agendi in ministerio prudentem praescribit., Ibid., 207.
 VALERIUS (S.), abbas.--De vana saeculi sapientia; hic auctor breviter religionis Christianae revolvens historiam, et illius praelia simul et triumphos, quantula sit prae illa saeculi sapientia demonstrat, LXXXVII, 425 .

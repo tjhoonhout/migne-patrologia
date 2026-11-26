@@ -1,17 +1,17 @@
 ---
-id: pl.132.8433
-sigla: pl.132.letters-and-privileges
+id: pl.132.8433.la
+work: pl.132.8433
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Stephanus VIII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132–1092B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8433.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Stephanus VIII  
 **Series**: PL 132  
 **Columns**: 132–1092B  
-
 [132] {#pl.132.132}
 Epistolae et privilegia
 STEPHANI PAPAE VIII EPISTOLAE ET PRIVILEGIA.

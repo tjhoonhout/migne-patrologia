@@ -1,17 +1,17 @@
 ---
-id: pl.012.4214
-sigla: pl.12.admonition-on-the-appendix-to-eusebius-of-vercelli
+id: pl.012.4214.la
+work: pl.012.4214
 title: "Admonition on the Appendix to Eusebius of Vercelli"
-work: "Admonition on the Appendix to Eusebius of Vercelli"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4214.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Admonition on the Appendix to Eusebius of Vercelli
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: The Editors  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Monitum
 MONITUM EDITORIS.

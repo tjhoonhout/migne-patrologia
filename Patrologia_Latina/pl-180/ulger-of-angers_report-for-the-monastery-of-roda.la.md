@@ -1,17 +1,17 @@
 ---
-id: pl.180.8643
-sigla: pl.180.report-for-the-monastery-of-roda
+id: pl.180.8643.la
+work: pl.180.8643
 title: "Report for the Monastery of Roda"
-work: "Report for the Monastery of Roda"
 creator: "Ulger of Angers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180–1654C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8643.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Report for the Monastery of Roda
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Ulger of Angers  
 **Series**: PL 180  
 **Columns**: 180–1654C  
-
 [180] {#pl.180.180}
 Relatio pro monasterio Rotensi
 ULGERII EPISCOPI ANDEGAVENSIS AD INNOCENTIUM II PAPAM RELATIO PRO MONASTERIO ROTENSI Adversus monachos Vindocinenses. (BALUZ. Miscell. edit. in-fol., t. III, p. 15, ex chartario ecclesiae S. Licinii Andegavensis.)

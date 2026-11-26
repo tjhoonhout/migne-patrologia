@@ -1,17 +1,17 @@
 ---
-id: pl.035.2114
-sigla: pl.35.other-questions-on-the-old-and-new-testament
+id: pl.035.2114.la
+work: pl.035.2114
 title: "Other Questions on the Old and New Testament"
-work: "Other Questions on the Old and New Testament"
 creator: "Ambrosiaster"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 35"
+authority-type: father
+edition: "PL 35"
 columns: "35"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2114.xml)"
 status: current
-anchors: "sigla.reference — {#pl.35.colN}"
+anchors: "migne-column — {#pl.35.colN}"
 ---
 
 # Other Questions on the Old and New Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.35.colN}"
 **Author**: Ambrosiaster  
 **Series**: PL 35  
 **Columns**: 35  
-
 [35] {#pl.35.35}
 Quaestiones aliae Veteris et Novi Testamenti
 QUAESTIONES.
@@ -89,7 +88,7 @@ Deum simul confusas substantias creasse, Scripturarum sensus declarat, permixtis
 QUAESTIONUM EX NOVO TESTAMENTO PARS SECUNDA.
 
 
-[2391] {#pl.35.2391}
+[2391] {#pl.35.2391.2}
 QUAESTIO PRIMA 23 .--Cur facta et dicta dominica quatuor voluminibus a quatuor scriptoribus sunt in scripturam digesta?
 Congruum fuit annum Domini acceptabilem, sicut dicit propheta (Isai. LXI, 2) , a quatuor voluminibus veluti quatuor vicibus contineri. Sicut enim annus quatuor temporibus evolvitur, ita ut invicem sui egeant; ita et gesta et dicta Domini quatuor libris definita sunt, ita ut alter alterius indigeat: simul autem plenitudine perfecta sunt. Ut autem a quatuor scriptoribus ordinarentur, haec fuit causa, ut quia temporum diversa sunt nomina, Evangeliorum quoque essent diversa vocabula. Et si qua videntur in verbis contraria, sensu tamen non discrepant, per interpretationem aptam causae: sicut tempora cum videantur utique diversa nomine, aere, et cursu siderum, in effectu tamen eorum quae gignuntur non discrepant.
 II 24 .--Quoniam constat quatuor libros rite conscriptos gestorum et dictorum Domini, sciendum quis ordo eorum sit.
@@ -98,7 +97,7 @@ III 25 .--Quare Matthaeus Evangelium Christi describens dicit, Liber generationi
 Propterea sic coepit, ut prius de ipso diceret a promissione incarnationis ejus genealogiam describens, sicut dicit Apostolus, Quorum patres et ex quibus Christus secundum carnem (Rom. IX, 5) . Ideo dixit, Liber generationis; quia ex multis et diversis incarnatio Christi consistit, ut quia ex uno diversi esse coeperunt, de omnibus corpulentiam traheret. De Judaeis et Gentibus et de dignis et indignis: quia Ruth Moabitida fuit, et Bersabee ex moecha facta uxor est; ut omnium carnem ad se trahens, ad unitatem illos genuinam revocaret. Idcirco, Jesu Christi filii, ait, David, cum prior sit Abraham; quia specialiter Christus dicitur filius David, propter regnum: ut sicut Deus de Deo, ita et rex de rege ortum caperet juxta carnem. Sic enim dictum est ad David: De fructu ventris tui ponam super sedem tuam (Psal. CXXXI, 11) .
 
 
-[2392] {#pl.35.2392}
+[2392] {#pl.35.2392.2}
 IV 26 .--Quid est, ut generationes omnes in tres partes divideret supradictus Matthaeus apostolus (Matth. I, 17) .
 Causae faciunt divisiones et tempora. Idcirco ab Abraham usque ad David distinxit. Prima enim pars causae ab Abraham usque ad David est; quia Abraham pater fidei est, et David pater regni. Saül enim indignus effectus, seipsum regno privavit. A David vero usque ad transmigrationem alia pars causae, in qua regnum amiserunt facti reprobi Judaei. Post transmigrationem autem Babylonis usque ad Christum tertia pars lamentationis et miseriae, captivitatis et dispersionis illorum: quia quamvis post transmigrationem Babylonis et septuaginta annorum tempus, quando a Cyro dimissi reversi sunt ad sua, nunquam tamen causam 27 vel requiem habuerunt. Neque enim postea Judaea regnare potuit, sed solliciti semper et pervagantes fuerunt. Nam utique tempore nativitatis Christi captivi fuerunt, dicentes: Nos, non habemus regem nisi Caesarem (Joan. XIX, 15) . Hac ergo causa Matthaeus tres gradus fecit generationis, ut etiam meritorum et causarum mutationes ostenderet a promissione facta usque ad Christum, anni autem tempora usque ad finem in unam gratiam permanere.
 V 28 .--Quare cum quadraginta et una sint generationes, Evangelista quadraginta duas numerasse videtur (Matth. I, 17) ? Ter enim quatuordecim, qui faciunt, nisi quadraginta duo?
@@ -287,7 +286,7 @@ Frequenter, qui compendium quaerit, solet errare. Quid est ut non omnia ad causa
 QUAESTIONUM EX UTROQUE MIXTIM PARS SECUNDA.
 
 
-[2411] {#pl.35.2411}
+[2411] {#pl.35.2411.2}
 QUAESTIO PRIMA 104 .--Quid sit ad imaginem et similitudinem Dei fecisse hominem: et an mulier imago Dei sit.
 Hoc est ad imaginem Dei factum esse hominem, quia unus unum fecit, etc.
 II 105 .--Evangelium testatur quia nemo vidit Deum (Joan. I, 18, VI, 46, et I Tim. VI, 16) : contra Jacob et Moyses et Isaias asserunt Deum se vidisse (Gen. XXXII, 30, et Isai. VI, 1) . Sed dicit quis, Patrem nemo vidit. Quid ad rem? Si Filius visus est, visus et Pater est: quippe cum Pater et Filius uterque sit unus Deus, et in substantia, et in imagine, quia duorum una imago est, et sicut ipse dicit, Qui me videt, videt et Patrem (Joan. XIV, 9) . Quomodo ergo nemo vidit Patrem Deum, cum Filius dicat videri Patrem cum ipse videtur? Quia neque alter Deus. Si ergo alter non est, ipse idem quia unus est, visus est Deus.
@@ -296,7 +295,7 @@ III 106 .--Vetus Lex Deum jurasse allegat: sic enim dicit, Per memetipsum juravi
 Antequam notitia Dei esset in terris, non aliter oportuit provocare homines ad spem inauditam, quam jurejurando promissio illis fieret, ab eo utique quem non, ut dignum erat, sciebant. At ubi autem coepit sciri, non utique jurare oportuit, quem mentiri fas non esset arbitrari. Ideo ergo Dominus nec servos jam jurare praecepit, sed tales se instituere, ut sermonibus illorum fides habeatur. Sacramentum enim jurisjurandi aut perfidia exegit, aut fallacia inconstantis; ut quia fallere homines solent, timore forte Dei revereantur: aut certe satis erit, et qui fallitur, quia ex hoc offensam acquirit.
 
 
-[2412] {#pl.35.2412}
+[2412] {#pl.35.2412.2}
 IV 107 .--Quid est quod in cruce positus Salvator ait, Pater, ignosce illis; non enim sciunt quid faciunt? Si nesciunt, quid est quod ignoscitur, maxime cum dicat Abimelech ad Deum, Numquid ignorantes perdes?
 Non omnis ignorans immunis a poena est. Hic enim qui potuit discere, et non dedit operam, etc.
 V 108 .--Si in Lege nemo justificatur apud Deum, quare scriptum est, Maledictus omnis qui non permanserit in omnibus quae scripta sunt in libro Legis, ut faciat ea (Deut. XXVII, 26) ? si ex fide justificantur homines, et non per Legem (Galat. II, 16) , utquid maledictus est qui non implevit Legem, cum non proficiat ad justitiam?
@@ -329,5 +328,5 @@ XII 120 .--Quid est quia occisis filiis Liae, qui sunt ex tribu Juda, Rachel fil
 Rachel filii, quantum ad historiam pertinet, olim pro malefico suo opere Sodomitarum, et spurcitia quam in concubinam hominis levitae operati sunt, exstincti fuerunt et erasi sunt a reliquis tribubus, etc.
 
 
-[35] {#pl.35.35}
+[35] {#pl.35.35.2}
 Deest in Mss. primi generis. Editi, vanitatum; et paulo post, Dei jussus auctoritate. At Mss., vanitantium; et, divini sensus auctoritate. Habetur supra inter primo vulgatas, juxta quaest. 41. Idem argumentum tractatur in Mss. primi generis, quaest. 123, sed alia prorsus ratione. Deest in Mss. primi generis. Deest in iisdem Mss. Mss., deleam. Deest in iisdem Mss. Habetur supra inter primo vulgatas, juxta quaest. 42. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 87. Deest in Mss. primi generis. Deest in Mss. primi generis. Deest in iisdem Mss. Habetur inter primo vulgatas, juxta quaest. 37. Habetur supra inter primo vulgatas, juxta quaest. 36. Ibid., quaest. 40. Ibid., quaest. 38. Deest in Mss. primi generis. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 39. Deest in Mss. primi generis. Deest in Mss. primi generis. Deest in iisdem Mss. Deest in iisdem Mss. Deest in Mss. primi generis. Morel affirmat legendum, pausam, Vid. Element. Critic., pag. 321. [M.] Deest in iisdem Mss. Eadem est cum ea quae inter prima vulgatas numeratur quaest. 56. Deest in Mss. primi generis. Deest in iisdem Mss Deest in iisdem Mss Deest in Mss. primi generis. Deest in iisdem Mss. Habetur supra inter primo vulgatas, juxta quaest. 68. Ibid., quaest. 69. Deest in Mss. primi generis. Deest in iisdem Mss. Habetur supra inter primo vulgatas, juxta quaest. 59. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 64. Deest in Mss. primi generis. Ms. Germanensis, fugere sabbato non potes. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 65. Ibid., quaest. 50. Ibid., quaest. 61. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 77. Deest. in Mss. primi generis. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 60. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 76. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 79. Deest in Mss. primi generis. Deest in Mss. primi generis. Deest in iisdem Mss. Deest in iisdem Mss. Deest in Mss. primi generis. Morel affirmat legendum, ipse. Vid. Element. Critic., pag. 156. [M.] Habetur supra inter primo vulgatas, juxta quaest. 51. Ibid., quaest. 63. Ibid., quaest. 74. Ibid., quaest. 80. Habetur supra inter primo vulgatas, juxta quaest. 93. Ibid., quaest. 97. Deest in Mss. primi generis. Ms. Germanensis, factum dixit quia ingenitum. Habetur supra inter primo vulgatas, juxta quaest. 54 Deest in Mss. primi generis. Forte legendum, duodecim. Sic Theologi Lov. In B. desunt verba, haec quam naturalem dixi, et illa quae factorum lex. [M.] Germanensis Ms., deponit peccata. Deest in Mss. primi generis. Indicat quaestionem quae infra est 61. Habetur supra inter primo vulgatas, juxta quaest. 66. Deest in Mss. primi generis. Editi, ducit. At Ms. Germanensis, docet. Deest in Mss. primi generis Ms. Germanensis, Ecclesiam membra et corpus Christi appellat. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 99. Deest in Mss. primi generis. Deest in iisdem Mss. Deest in iisdem Mss. Ms. Germanensis, timore Judaeorum. Morel affirmat legendum, quem constat sic circumcidisse Timotheum. Vid. Element. Critic., pagg. 264, 265. [M.] Habetur supra inter primo vulgatas, juxta quaest. 81. Deest in Mss. primi generis. Habetur supra inter primo vulgatas, juxta quaest. 83. Ibid., quaest. 82. Deest in Mss. primi generis. Germanensis Ms., Quis illorum poterat imitari Apostolum? Deest in Mss. primi generis. Juxta Lov.: Numquid caro blasphemiam cogit aut idololatriam? [M.] Morel affirmat legendum: Et utique adhuc in corpore sunt. Vid. Element. Critic., pag. 168. [M.] Deest in iisdem Mss. Ms. Germanensis, illum credat. Deest in Mss. primi generis. Deest in Mss. primi generis. Habetur sup inter primo vulgatas, juxta quaest. 72. Eadem cum ea quae inter primo vulgatas est quaest. 21. Deest in Mss. primi generis. Deest in iisdem Mss. Habetur supra inter primo vulgatas, juxta quaest. 67. Deest in Mss. primi generis. Deest in Mss. primi generis. Sic Ms. Germanensis. At editi, utinam. Deest in iisdem Mss. Deest in iisdem Mss. Deest in iisdem Mss. Sic Ms. Germanensis. At editi, thesauri hoc monstrare potuerunt. Ms. Germanensis, elementorum distantia in coetum sui generis specie coalescunt. Ms. Germanensis, a se superiore generaverit. Deest in Mss. primi generis. Haec verba, ac provocati erant, id est, gratiae non legis factorum, absunt a Germanensi codice. Deest in Mss. primi generis. Eadem cum ea quae inter primo vulgatas est quaest. 62.

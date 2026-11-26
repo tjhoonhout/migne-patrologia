@@ -1,17 +1,17 @@
 ---
-id: pl.052.1395
-sigla: pl.52.alphabetical-index-of-the-sermons-of-chrysologus
+id: pl.052.1395.la
+work: pl.052.1395
 title: "Alphabetical index of the sermons of Chrysologus"
-work: "Alphabetical index of the sermons of Chrysologus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52–1140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1395.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Alphabetical index of the sermons of Chrysologus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Uncertain author  
 **Series**: PL 52  
 **Columns**: 52–1140  
-
 [52] {#pl.52.52}
 Indiculus alphabeticus sermonum Chrysologi
 INDICULUS ALPHABETICUS SERMONUM S. PETRI CHRYSOLOGI

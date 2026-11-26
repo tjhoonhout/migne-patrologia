@@ -1,17 +1,17 @@
 ---
-id: pl.088.1256
-sigla: pl.88.second-index
+id: pl.088.1256.la
+work: pl.088.1256
 title: "Second index"
-work: "Second index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88–1342"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1256.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Second index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Uncertain author  
 **Series**: PL 88  
 **Columns**: 88–1342  
-
 [88] {#pl.88.88}
 Index alter
 INDEX ALTER Quo canonum conciliorum, atque Ferrandi et Cresconii capitulorum consonantia demonstratur.

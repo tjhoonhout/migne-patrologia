@@ -1,42 +1,41 @@
 ---
-id: pl.189.8220
-sigla: pl.189.historical-notice-on-peter-the-venerable
+id: pl.189.8220.la
+work: pl.189.8220
 title: "Historical notice on Peter the Venerable"
-work: "Historical notice on Peter the Venerable"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
-columns: "189–0012C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 189"
+columns: "189–12C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8220.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Historical notice on Peter the Venerable
 
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 189  
-**Columns**: 189–0012C  
-
+**Columns**: 189–12C  
 [189] {#pl.189.189}
 Notitia historica
 NOTITIA HISTORICA( Gallia Christiana nova, t. IV, col. 1137)
 Petrus I Mauricii de Montboissier, cognomento Venerabilis ob eximiam divinarum et humanarum scientiarum cognitionem cum insigni vitae probitate conjunctam, inter coenobiarchas Cluniacenses summo praeconio celebrandus venit, qui vetusta aeque ac nobili de Monte Buxerio prosapia in Arvernis editus erat, septimus filius Mauricii domini de Montboissier et Raingardis, postea Marcigniaci sanctimonialis, cujus mortem an. 1134 cum ipse rediret a consilio Pisano, sibi nuntiatam docet epist. 17 lib. II. Pii conjuges pie ac religiose filios instituerunt, quorum alter Heraclius fuit archiepiscopus Lugdunensis, Pontius Vezeliacensis et Jordanus Casae-Dei abbates, Armannus prior Cluniaci, indeque abbas Magnilocensis, et hic Petrus, qui sub B. Hugone religionis magna laude tirocinium posuit, tum prior Vezeliacensis, ac tandem Hugone II defuncto 9 Julii 1122, assumitur in abbatem aetatis anno ferme 30, in octavis Assumptionis B. M. Virginis, die 22 Augusti et a Bisonticensi praesule benedicitur, uti probant ipsius electionis acta ex codice Celsiniacensi, tom. IV ms. Fragmentorum historic., fol. 31, a nostro D. Claud. Estiennot inserta.
 
 
-[0009B] {#pl.189.0009b}
+[9B] {#pl.189.9b}
 Exinde vero Petrus nunquam non se ministrum dignissimum praebuit. An. 1125, IV Nonas Aprilis, Honorius II papa sui pontificatus anno primo, indict. III, insigne privilegium ei concessit, editum tom. X Concil. pag. 910. Ac vicissim hujus sancti abbatis fides ac studium erga sanctam sedem enituit anno 1130, quando Innocentio papae II in Galliam adventanti misit obviam sexaginta equos aut mulos stratos, quibus papa, cardinales, et qui erant in ejus comitatu libere uterentur, quamvis hujus pontificis aemulus Anacletus fuisset Cluniacensis monachus, et alias electionem suam ad S. Petri cathedram non usquequaque spernendis rationibus tutaretur. Tunc papa per dies undecim Cluniaci mansit, ubi basilicam, quae adhuc exstat, sub titulo S. Petri consecravit die 25 Octobr., eo ipso quo jam pridem Urbanus II majus altare consecraverat. Anno 1132 habuit capitulum generale, in quo numerati sunt ducenti priores, cum quibus decreta quaedam promulgavit ad regularem disciplinam jam collabentem muniendam. Insequenti sui regiminis anno XII, ratam habuit permutationem ecclesiae Montis Martyrum cum ecclesia S. Dionysii in carcere: quo etiam anno, VI Nonas Martii, Innocentius papa II, sui pontificatus tertio, indict. XI, ei diploma protectionis indulsit. Sub eodem pontifice interfuit concilio Romano seu Lateranensi secundo an. 1138, ab ipso subinde pluribus epistolis cohonestatus, 28, 29, 31, 33, etc. Carus etiam fuit successoribus ejus, Coelestino II, qui de sua ipsum electione certum fecit, Lucio II, Eugenio III et Adriano IV, qui ad eumdem scripsere. An. 1144, Idibus Maii, Romae astitit Lucio II bullam danti pro subjectione Dolensis Ecclesiae erga Turonensem. Idem post biennium omnia statuta numero 76 a se facta per annos 24 in unum corpus collegit, et observari praecepit. Nec dubium est quin ipse sit abbas Cluniacensis, designatus per litteram P. qui cum Brocardo priore Silviniacensi quingentas marchas argenti Aymonis filio Jerosolymam cum Ludovico Francorum rege ituro commodavit, quas Archimbaldus et uxor ejus Agnes comitissa juraverunt super altare S. Maioli, multis praesentibus, se reddituros, an. 1147, ex tabul. Silviniacensi. Petrus quoque non mediocrem a discipulis mutuatur laudem, gloria patris filius est sapiens. Duos ex multis appellabo. Algerum canonicum Leodiensem, multis scriptis celeberrimum, ac inprimis tractatu eximio De sacramento corporis et sanguinis Domini adversus Berengarium, qui eo ferme tempore, quo Petrus electus est abbas, in eodem coenobio monasticam vitam amplexus est, ac post decem annos in magna vitae innocentia et humilitate transactos, obiit an. 1130 vel 1131. Alter est Petrus Abaelardus tandiu jactatus, quem tandem Cluniaci monachum a Petro abbate susceptum, salutis portum ac tranquillitatis reperisse palam est; quo tempore, inquiunt Samarthani, in coenobio degebart 460 monachi, cum tamen ipse Petrus asserat trecentos tantum exstitisse, cum ad regimen accessit, adeoque floruit sub ejus regimine ordo Cluniacensis toto orbe Christiano propagatus, ut etiam in valle Josaphat et in monte Thabor monasteria possideret. An 1153, ind. I, tertio Idus Junii eidem abbati ad ipsius preces Fridericus, Romanorum, rex diploma concessit, quo tum donatio Balmensis coenobii, tum aliarum possessionum Cluniacensi Ecclesiae facta roboratur. Ipse vero Petrus abbas anno seq. ecclesiis Cluniacensibus in Italia constitutis indulgentiam praebuit, teste subscripto Arnaldo Aureliacensi abbate.
 
 
-[0011A] {#pl.189.0011a}
+[11A] {#pl.189.11a}
 Porro non solum moribus et doctrina clarissimus fuit, sed et suis aliorumque scriptis notissimus, uti manifeste declaratur tot elogiis eruditorum, inter quae illud Petri Pictaviensis ejus notarii retulisse consentaneum est, ait enim ad ipsum scribens: « Quis unquam Plato subtilius, quis Aristoteles argumentosius, quis Cicero pulchrius aut copiosius aliquando quidquam disseruit! Quis grammaticus instructior, quis rhetoricus ornatior, quis dialecticus fortior, quis arithmeticus numerosior, quis geometricus regularior, quis musicus cantilenosior, quis astronomus perspicacior exstitit! sed et si de sanctis patribus aliquid dicere audeamus, vos ab unoquoque quatuor fluminum paradisi, quae post sanctos evangelistas totum orbem irrigant, aliquid simile reportastis: quia cum Hieronymo velox, cum Augustino profusus, cum Ambrosio profundus, cum Gregorio clarus inceditis. » Vitam Petri abbatis, elogia scriptaque habes collecta, tom. XXII biblioth. Patrum Lugd., pag. 812 et seqq. Quod autem inter praecipuos saeculi sui doctores emicuerit, testes sunt ejus libri contra Judaeos, Mahumetanos, Petrobusianos, pro asserenda Christi divinitate, sex libri epistolarum, quibus praeter vulgatas adde tres alias magni momenti, quarum meminit vir clarissimus D. Fleury in Hist. ecclesiast. tom. XV. At forte nonnullis mirum videbitur inter illa opera inveniri Alcorani versionem, quam fieri a pluribus doctis viris procuravit, cum in Hispania lustrandis et visitandis ordinis sui monasteriis moraretur. Verum non alio consilio illam publicavit, quam ut pseudoprophetae Mahumedis deliramenta et somnia refutaret, quod et praestitit. Vide Chronicon Alberici ad an. 1143, pag. 301.
 
 
-[0012A] {#pl.189.0012a}
+[12A] {#pl.189.12a}
 Denique functus abbatis praefectura annis 35, mensibus quatuor et quatuor diebus, Cluniaci 1158 beato fine ad superos transfertur Kalendis Januarii ex Roberto de Monte, seu potius prima die anni ex chronico Cluniacensi, apud Miraeum in Originibus ordin. S. Bened. pag. 93. Sed annum incoepisse a die Natali Domini illinc patet, quod ibidem, pag. 96 obiisse dicitur ipso die Natalis Domini, sive VIII Kal. Januarii, quo die inter sanctos reponitur in Martyrologio monastico Benedictino. Conditur ibidem ab Henrico Vintoniensi episcopo, fratre Stephani regis Anglorum, juxta altare SS. Jacobi et Philippi, sive, inquit Miraeus loco citato, in capite majoris et novae basilicae; qui quidem Petrus, ut ibidem notatur pag. 94, ecclesiam Cluniacensem gravi aeris alieni pondere oppressam, prudentia et expensis suis, omni fere debitorum allevavit onere; ita ut tam in persolutione debiti, quam etiam in reparandis possessionibus, necessariis etiam rei familiaris comparandis, sicut ex ore ejus audivimus, plus quam septem millia marcharum argenti expenderit. Tale ipsius epitaphium legitur in Bibliotheca Cluniacensi. Patet in hac urna quod non sit vita diurna, Qualescunque sumus, morte coaequat humus. Dum Petrus moritur pius abbas, jus sepelitur, Pax cadit, ordo jacet, flere morique placet. Ille salus patriae, mundi decus, arca Sophiae, Nescius invidiae, vena fuit veniae. In Natale Dei solemnis mane diei, Mortuus obtinuit plurima quae meruit.
 
 
-[0012C] {#pl.189.0012c}
+[12C] {#pl.189.12c}
 Praeter monachum Pictaviensem, Petri abbatis meminere etiam S. Bernardus Claraevallensis, Sugerius S. Dionysii et Petrus Cellensis abbates, quorum ad eum et hujus vicissim ad ipsos epistolae plurimae exstant, Robertus de Monte, Matthaeus Paris, Baronius in Annalibus, caeterique virorum illustrium scriptores ecclesiastici, qui fusissime proferuntur in notis ad Biblioth. Cluniacensem ab Andrea Duchesne editis.

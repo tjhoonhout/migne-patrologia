@@ -1,17 +1,17 @@
 ---
-id: pl.188.5176
-sigla: pl.188.treatise
+id: pl.188.5176.la
+work: pl.188.5176
 title: "Treatise"
-work: "Treatise"
 creator: "Gillebertus de Hoilandia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5176.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Treatise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Gillebertus de Hoilandia  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Tractatus
 EJUSDEM Tractatus quinque De contemplatione rerum coelestium; sermo De semine verbi Dei Epistolae quaedam.

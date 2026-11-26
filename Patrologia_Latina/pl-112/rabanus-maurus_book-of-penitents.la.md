@@ -1,17 +1,17 @@
 ---
-id: pl.112.7838
-sigla: pl.112.book-of-penitents
+id: pl.112.7838.la
+work: pl.112.7838
 title: "Book of Penitents"
-work: "Book of Penitents"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112–1424C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7838.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Book of Penitents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112–1424C  
-
 [112] {#pl.112.112}
 Liber poenitentium
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI POENITENTIUM LIBER AD OTGARIUM.

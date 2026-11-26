@@ -1,17 +1,17 @@
 ---
-id: pl.048.5042
-sigla: pl.48.admonition-on-the-excerpts-from-theodore-of-mopsuestia
+id: pl.048.5042.la
+work: pl.048.5042
 title: "Admonition on the Excerpts from Theodore of Mopsuestia"
-work: "Admonition on the Excerpts from Theodore of Mopsuestia"
 creator: "Joannes Garnier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48–1041"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5042.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Admonition on the Excerpts from Theodore of Mopsuestia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Joannes Garnier  
 **Series**: PL 48  
 **Columns**: 48–1041  
-
 [48] {#pl.48.48}
 Admonitio
 ADMONITIO.

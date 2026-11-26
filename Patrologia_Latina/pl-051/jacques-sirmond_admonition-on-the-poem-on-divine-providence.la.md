@@ -1,25 +1,24 @@
 ---
-id: pl.051.8352
-sigla: pl.51.admonition-on-the-poem-on-divine-providence
+id: pl.051.8352.la
+work: pl.051.8352
 title: "Admonition on the Poem on Divine Providence"
-work: "Admonition on the Poem on Divine Providence"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0617"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–617"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8352.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on the Poem on Divine Providence
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0617  
-
+**Columns**: 51–617  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN CARMEN DE PROVIDENTIA DIVINA.
@@ -30,6 +29,6 @@ Hinc factum est ut alius a Prospero auctor huic operi a nonnullis quareretur. Qu
 Ad investigandum porro carminis hujus auctorem quod attinet, nihil ultra ex Gennadio scriptorum sui temporis recensitore pro Hilario suspicari datur. Quippe qui postquam de eodem in Catalogo cap. 69 ait, Absque personarum acceptationibus omnibus castigationem ingessit, ut praefert ms. codex Biblioth. Benedictinae Sancti Germani Pratensis ante annos mille in membrana exaratus; cum alii tam editi quam mss. habeant, Sine personarum exceptione et acceptione omnibus castigatum opus praedicationis ingessit; quae sensum adeo clarum non reddunt, et minus consequentibus cohaerent; post ista, inquam, relata, non nisi aliqua et parva tantum Hilarium edidisse refert Massiliensis presbyter, ex quibus, quae illi praecipua est, sancti Honorati Arelatensis Vita dumtaxat recensetur. Quod vero alter Honoratus, Massiliensis scilicet, in Hilarii Vita, praeter multa praeclara copioseque relicta ingenii monimenta, composuisse testatur etiam versus fontis ardentis, hoc praeconium illis de Providentia versibus congruenter aptari posse censet supradictus Antelmius; et si forsan (subdit ille) divinare tam obvium non esset cur Gennadius illorum mentionem non fecisset, si tam eorum sensa quam auctorem semipelagianum aperte cognovisset. Idem tamen doctissimus censor monet, haec carmina in nonnullis caute esse legenda, viro tamen pio ac erudito, et Hilario haud impari non esse indigna; cum, his paucis demptis, sentiat ut Prosper anonymus iste, in quo sensus et verba Prospero familiaria, elocutionesque Prosperianis similes observat, Quo factum est ut Labbeus libro de Scriptoribus Ecclesiasticis, licet a Joan. Hessels et Joan. Olivario, quos ipse non improbat, idcirco annexum fuerit, ut jam observatum est, opusculo huic poema de Ingratis, non quod istud initio Prosperi existimatum sit, sed ut remedium praesens veneno pararetur; ille tamen in hoc propendeat ut credat ex Prosperianis lineamentis quae in hoc opere agnovisse se existimat, primum deceptos librarios hoc opus indubitanter Aquitano nostro affinxisse; ea pene indiligentia, qua tractatus alios istius stylo magis repugnantes eidem ascribere non dubitarunt; etsi illud ipsum ab Hincmaro ut Prosperianum recognitum esse legatur, quod quidem sententiam antiquiorem probat. Huic autem opinioni occasio nasci potuit quod scriptor ille aevo Prosperi floruit, carptimque suo in carmine Vandalorum Getarumque seu Gothorum in solum nostrum irruptiones attigerit, quorum sanctus Prosper et testis et narrator fuit in Chronicis.
 
 
-[0617] {#pl.51.0617}
+[617] {#pl.51.617}
 Quae omnia attentius considerans supradictus Censor, nec ullum hac tempestate in Galliis, ubi haec praecipue contigerunt, scriptorem alicujus nominis huic elucubrando carmini idoneum animadvertens, facile tribueret hoc opus Prospero nostro, nisi aliunde dissimulare sibi nequiret quantum differat carmen istud a castigatissimis sensibus sancti Prosperi. Unde quousque ex doctiorum criticorum examine et judicio lux major affulgeat, a judicio hac in re ferendo abstinendum sibi putavit. Cui nos quoque hac in parte subscribimus.
 Cum autem per decem annos integros hic descriptis calamitatibus oppressae ingemuerint Galliae nostrae, in quas sub anni 406 finem irruperant Barbari; quo tempore Auctor antea scribendis carminibus venam exercere assuetus, publicarum miseriarum partem non modicam ferens, a scribendo retardatus fuerat; tandem anno, ut videtur, 416, iterum se ad opus tamdiu intermissum accinxit. Unde operis aetatem facile agnoscas.

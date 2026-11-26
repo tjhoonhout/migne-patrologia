@@ -1,17 +1,17 @@
 ---
-id: pl.203.7667
-sigla: pl.203.various-poems
+id: pl.203.7667.la
+work: pl.203.7667
 title: "Various Poems"
-work: "Various Poems"
 creator: "Philippus de Harveng"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203–1398A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7667.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Various Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Philippus de Harveng  
 **Series**: PL 203  
 **Columns**: 203–1398A  
-
 [203] {#pl.203.203}
 Carmina varia
 CARMINA VARIA.

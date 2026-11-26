@@ -1,17 +1,17 @@
 ---
-id: pl.134.4751
-sigla: pl.134.historical-notice-on-saint-bruno-of-cologne
+id: pl.134.4751.la
+work: pl.134.4751
 title: "Historical notice on Saint Bruno of Cologne"
-work: "Historical notice on Saint Bruno of Cologne"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4751.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Historical notice on Saint Bruno of Cologne
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 134  
 **Columns**: 134  
-
 [134] {#pl.134.134}
 Notitia historica
 NOTITIA HISTORICA IN SANCTUM BRUNONEM.(Apud Fabric. Bibl. med. et inf. Lat.)

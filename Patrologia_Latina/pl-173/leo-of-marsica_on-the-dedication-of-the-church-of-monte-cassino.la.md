@@ -1,17 +1,17 @@
 ---
-id: pl.173.6374
-sigla: pl.173.on-the-dedication-of-the-church-of-monte-cassino
+id: pl.173.6374.la
+work: pl.173.6374
 title: "On the Dedication of the Church of Monte Cassino"
-work: "On the Dedication of the Church of Monte Cassino"
 creator: "Leo of Marsica"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173–1002A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6374.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # On the Dedication of the Church of Monte Cassino
@@ -19,26 +19,25 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Leo of Marsica  
 **Series**: PL 173  
 **Columns**: 173–1002A  
-
 [173] {#pl.173.173}
 De ecclesiae Casinensis dedicatione
 NARRATIO DE CONSECRATIONE ET DEDICATIONE ECCLESIAE CASINENSIS, AUCTORE LEONE MARSICANO.(MURATORI, Script. Ital., t. V, p. 76.)
 Operae pretium mihi videtur, ad laudem et gloriam omnipotentis Dei, qualiter hujus sancti et venerabilis coenobii nova ecclesia, quove tempore vel a quibus personis funditus renovata, constructa et dedicata sit, ad posterorum memoriam litteris utcunque mandare. Sicut enim detestandi sunt qui ea quae noverunt celanda, revelant, ita nihilominus ingrati sunt qui ea quae multorum aedificationi profutura praeviderint, celant. Et quamvis non sicut decebit id enarrare me posse confidam, melius tamen hac mea imperitia aliquo modo puto scribendum, quam ad non parvum nostrum dedecus scribendi negligentia reticendum.
 
 
-[0997B] {#pl.173.0997b}
+[997B] {#pl.173.997b}
 Cum igitur sanctissimi et eximii Patris nostri Benedicti in hoc ejus venerabili monasterio Casinensi, quod ipse quondam strenue, Deo duce et fautore, primum construxerat, venerandae memoriae domnus Desiderius, septimus et tricesimus successor, divina dispositione ordinatus esset, omnipotenti Deo adeo charus exstitit ac devotus, ut quod suo fideli famulo Benedicto olim promiserat, videlicet quod locus hic, quem tunc gentibus vastandum diripiendumque tradere censuerat, in majorem quam tunc erat statum, famam et gloriam venturus esset, constat ab hoc inchoari et perfici voluisse, cui tantam suae pietatis gratiam meritis Patris Benedicti concessit, ut inter ferocissimas Northmannorum gentes, quae non ante multos annos finitimas quasque et contiguas terras occupaverant, tam pacifice tamque quiete consisteret, ut non solum mediocres viri, verum etiam ipsi eorum principes ac duces libenter ei obedire, ejusque voluntati non aliter quam sui patris ac domini in omnibus parere studerent, nullusque circumquaque manentium esset qui non ejus gratiam et benevolentiam desideraret. In tali igitur pace ac tranquillitate divinitus constitutus, post nonnullas hujus sancti coenobii a se nobiliter aedificatas officinas atque constructas, tandem aliquando ad renovandum a fundamentis ecclesiam, quae revera et crescenti in dies fratrum numero, parva et pretiosissimo beati Patris Benedicti corporis thesauro indecens erat, non sine divino instinctu animum adjecit, quae videlicet, ut compendio loquar, anno ab Incarnatione Domini millesimo sexagesimo sexto omni nisu et studio aedificari coepta cum atrio et porticibus suis, in quinque annorum spatio omni est gloria et decore perfecta. Cujus quidem columnas omnes universosque pavimenti lapides ab urbe Roma magno labore et non parvo pretio convexit, ipsamque ecclesiam mirificis operibus et pene temporibus istis incognitis, artificibus ex diversis orbis partibus et ab ipsa quoque regia urbe Constantinopoli maximo aere conductis, decentissime decoravit.
 
 
-[0998B] {#pl.173.0998b}
+[998B] {#pl.173.998b}
 Parietibus autem in circuitu pulchra colorum varietate depictis, absidam, et arcum majorem, et atrium musivo pretiosissimo adornavit. Pavimentum vero totius ecclesiae tanta tamque mirifica et pene imeffabili caesorum lapidum diversitate distinxit, ut non lapidibus, sed floribus solum vernare putes. Quae omnia videri quidem et admirari, ut dignum tamen est, comprehendi vix ab aliquo possunt. Quantitatem autem ipsius ecclesiae, et qualitatem, seu ornamenta, quoniam non fuit mei propositi ex integro in hoc sermone describere, et alio loco cum reliquis operibus praedicti domni abbatis latius, Deo volente, comite vita, pandentur, id tantum quanta gloria quantaque frequentia sit consecrata, pro posse narrabo.
 
 
-[0998C] {#pl.173.0998c}
+[998C] {#pl.173.998c}
 Venerandae memoriae domnus Alexander II papa eo tempore sanctam Romanam Ecclesiam sapientissime et religiosissime gubernabat. Hunc ergo domnus abbas, ut decebat, devotissimus adiit, eumque ut ad tantae ecclesiae consecrationem accedere dignaretur, oravit. Quo velociter, utpote prae cunctis ei familiarior, impetrato, Ildebrandum quoque archidiaconum, ac reliquos Romanos episcopos et cardinales officiosissime invitavit. Optimum autem mihi et non contemnendum videtur, nomina et numerum episcoporum et magnatium aliquot qui adfuere (cum universos non sit facile reminisci) memoriae tradere, quatenus eorum numerositate, innumera etiam populi multitudine, qui tunc undique terrarum confluxit, ipsius dedicationis gloria innotescat. Sunt autem hi: Joannes episcopus Portuensis. Joannes episcopus Tusculanensis. Ubaldus episcopus Sabinensis. Alphanus archiepiscopus Salernitanus. Ildebrandus archiepiscopus Capuanus. Joannes archiepiscopus Neapolitanus Joannes archiepiscopus Surrentinus. Girardus archiepiscopus Sipontinus. Bisantius archiepiscopus Tranensis. Drogo archiepiscopus Tarentinus. Erasmus episcopus Signinus. Petrus episcopus Anagninus. Honestus episcopus Verolensis. Ambrosius episcopus Tarracinensis. Leo episcopus Cajetanus. Pandulphus episcopus Marsicanus. Palumbus episcopus Soranus. Martinus episcopus Aquinensis. Guilelmus episcopus Theanensis. Joannes episcopus Calenus, sive Foriclaudiensis, ut est in bulla Alexandri II. Petrus episcopus Venafranus. Goffridus episcopus Aversanus. Joannes episcopus Picaenus. Maraldus episcopus Pestanus. Albertus episcopus Bojanensis. Rogerius episcopus Civitatensis. Campo episcopus Draconariensis. Stephanus episcopus Trojanus. Balduinus episcopus Melfitensis. Joannes episcopus Cannensis. Robertus episcopus Florentinensis. Nicolaus episcopus Termulensis. Guilelmus episcopus Larinensis. Petrus episcopus Guardiensis. Joannes episcopus Vigiliensis. Innacius episcopus Monorbinensis. Guilelmus sive Guibertus episcopus Rubbes Datto episcopus Ostunensis. Petrus episcopus Monopolitanus. Joannes episcopus Juvenatiensis. Maynardus episcopus Arianensis. Arnaldus episcopus Acherontinus. Constans episcopus Venusinus. Ugo episcopus Hydruntinus. Goffridus episcopus Perusinus. Theobaldus electus Castellanus, qui videlicet altero post dedicationem die episcopus consecratus est.
 
 
-[0999D] {#pl.173.0999d}
+[999D] {#pl.173.999d}
 At ex originali diplomate Alexandri II, quod est in archivo Casinensi, habentur praeterea hi praelati ecclesiastici interfuisse huic ecclesiae Casinensis consecrationi, videlicet: Idebrandus archidiaconus S. R. E. Petrus Dam. Ost. episcopus
 Et post episcopos omnes ni cardinales subscribunt jam dicto diplomati. Ego Firminus card. S. R. E. Leo card. . . . . . Stephanus card. presbyter. Landulphus card. presbyter. Leo card. presbyter, pro omnibus presbyteris cardinalibus, diaconibus et clericis S. R. E.
 

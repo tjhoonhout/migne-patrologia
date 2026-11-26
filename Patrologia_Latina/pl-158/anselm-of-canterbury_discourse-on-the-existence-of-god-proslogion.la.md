@@ -1,17 +1,17 @@
 ---
-id: pl.158.459
-sigla: pl.158.discourse-on-the-existence-of-god-proslogion
+id: pl.158.459.la
+work: pl.158.459
 title: "Discourse on the Existence of God (Proslogion)"
-work: "Discourse on the Existence of God (Proslogion)"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/459.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Discourse on the Existence of God (Proslogion)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Proslogion
 SANCTI ANSELMI PROSLOGION SEU ALLOQUIUM DE DEI EXISTENTIA.
@@ -31,18 +30,18 @@ Postquam opusculum quoddam ( Monologion ), velut exemplum meditandi de ratione f
 ### CAPUT PRIMUM.
 
 
-[0225A] {#pl.158.0225a}
+[225A] {#pl.158.225a}
 CAPUT PRIMUM.
 Excitatio mentis ad contemplandum Deum.--Abjicit curas et omnia praeter Deum excludit ut Deum quaerat. Homo ad videndum Deum factus est. Homo peccans perdidit beatitudinem ad quam factus est; et invenit miseriam propter quam factus non est. Bonum non custodivit, cum facile posset. Sine Deo male est nobis. Labores et conatus nostri sunt irriti sine Deo. Deum homo quaerere non potest, nisi ipse doceat; nec invenire, nisi ipse se ostendat. Deus hominem creavit ad imaginem suam, ut sui memor sit, ipsum cogitet et ipsum amet. Homo fidelis non quaerit intelligere ut credat; sed credit, ut intelligat: quia, nisi crediderit, non intelliget .
 
 
-[0225B] {#pl.158.0225b}
+[225B] {#pl.158.225b}
 Eia nunc homuncio, fuge paululum occupationes tuas, absconde te modicum a tumultuosis cogitationibus tuis. Abjice nunc onerosas curas, et 17 postpone laboriosas distensiones 18 tuas. Vaca aliquantulum Deo, et requiesce aliquantulum in eo. Intra in cubiculum mentis tuae; exclude omnia praeter Deum, et quae te juvent 19 ad quaerendum eum, et, clauso ostio, quaere eum. Dic nunc, totum cor meum, dic nunc Deo: Quaero vultum tuum; vultum tuum, Domine, requiro (Psal. XXVI, 8) . Eia nunc ergo, tu, Domine Deus meus, doce cor meum ubi et quomodo te quaerat, ubi et quomodo te inveniat. Domine, si non es hic, ubi te quaeram absentem? Si autem ubique 20 es, cur non video te praesentem 21 ? Sed certe habitas lucem inaccessibilem. Et ubi est lux inaccessibilis, aut quomodo accedam ad lucem inaccessibilem? Aut quis me ducet, et inducet 22 in illam; ut videam te in illa? Deinde, quibus 23 signis, qua facie te quaeram? Nunquam te vidi, Domine Deus meus; 30 non novi faciem tuam. Quid faciet, altissime Domine, quid faciet iste tuus 24 longinquus exsul? Quid faciet servus tuus anxius amore tui, et longe projectus a facie tua? Anhelat videre te et nimis abest illi facies tua. Accedere ad te desiderat, et inaccessibilis est habitatio tua. Invenire te cupit, et nescit locum tuum. Quaerere te affectat, et ignorat vultum tuum. Domine, Deus meus es, et Dominus meus es; et nunquam 25 te vidi. Te me fecisti et refecisti, et omnia mea bona tu mihi contulisti, et nondum novi te. Denique ad te videndum factus sum; et nondum feci propter quod factus sum. O misera sors hominis, cum hoc perdidit, ad quod factus est. O durus, et dirus casus ille! Heu! quid perdidit, et quid invenit? quid abscessit, et quid remansit? Perdidit beatitudinem ad quam factus est, et invenit miseriam propter quam factus non est: abscessit, sine quo nihil felix est 26 , et remansit, quod per se nonnisi miserum est. Manducabat tunc homo panem angelorum, quem nunc esurit; manducat nunc panem dolorum, quem tunc nesciebat. Heu! publicus luctus hominum, universalis planctus filiorum Adae! Ille ructabat saturitate, nos suspiramus esurie. Ille abundabat, nos mendicamus. Ille feliciter tenebat, et misere deseruit; nos infeliciter egemus, et miserabiliter desideramus; et heu! vacui remanemus! Cur non nobis custodivit, cum facile posset, quo tam graviter careremus? 27 Quare sic nobis obseravit lucem, et obduxit nos tenebris? Ut quid abstulit nobis vitam, et inflixit mortem? Aerumnosi, unde sumus expulsi, quo sumus impulsi? Unde praecipitati? Quo obruti? A patria in exsilium, a visione Dei in caecitatem nostram, a jucunditate immortalitatis in amaritudinem et horrorem mortis. Misera mutatio de quanto bono in quantum malum! Grave damnum, gravis dolor, grave totum. Sed heu me miserum, unum de aliis miseris filiis Evae, elongatis a Deo! Quid incoepi? Quid effeci? Quo tendebam? Quo deveni? Ad quid aspirabam? In quibus suspiro? Quaesivi bona, et ecce turbatio. Tendebam in Deum, et offendi in meipsum. Requiem quaerebam in secreto meo, et tribulationem 28 et dolorem inveni in intimis meis. Volebam ridere a gaudio mentis meae, et cogor rugire a gemitu cordis mei. Sperabatur laetitia, et ecce unde densentur suspiria. Et o tu, Domine, usquequo? Usquequo, Domine, oblivisceris nos, usquequo avertis faciem tuam a nobis? Quando respicies et exaudies nos? Quando illuminabis oculos nostros, et ostendes nobis faciem tuam? Quando restitues te nobis? Respice, Domine; exaudi, illumina nos, ostende nobis teipsum. Restitue te nobis ut bene sit nobis; sine quo tam male est nobis. Miserare labores 29 et conatus nostros ad te, qui nihil valemus sine te. Invitas nos 30 ; adjuva nos. Obsecro, Domine, ne desperem suspirando; sed respirem sperando. Obsecro, Domine, amaricatum est cor meum sua desolatione; indulca 31 illud tua consolatione. Obsecro, Domine, esuriens incoepi quaerere te, ne desinam jejunus de te: famelicus accessi, ne recedam impastus. Pauper veni ad divitem, miser ad misericordem, ne redeam vacuus et contemptus. Et si antequam comedam suspiro, da, vel post suspiria, quod comedam. Domine, incurvatus non possum nisi deorsum aspicere; erige me ut possim sursum intendere. Iniquitates meae supergressae 32 caput meum, obvolvunt me; et sicut onus grave, gravant me. Evolve me, exonera me ne urgeat puteus earum os suum super me: liceat mihi suspicere lucem 33 tuam, vel de longe, vel de profundo. Doce me quaerere te, et ostende te quaerenti; quia nec quaerere te possum, nisi tu doceas, nec invenire, nisi te ostendas. Quaeram te desiderando, desiderem quaerendo, inveniam amando, amem inveniendo. Fateor, Domine, et gratias ago, quia creasti in me hanc imaginem tuam, ut tui memor sim, te cogitem, te amem: sed sic est abolita attritione vitiorum, sic est offuscata fumo peccatorum, ut non possit facere ad quod facta est, nisi tu renoves et reformes eam. Non tento, Domine, penetrare altitudinem tuam; quia nullatenus comparo illi intellectum meum, sed desidero aliquatenus intelligere veritatem tuam, quam credit et amat cor meum. Neque enim 34 quaero intelligere, ut credam; sed credo, ut intelligam. Nam et hoc credo quia nisi credidero, non intelligam.
 
 ### CAPUT II.
 
 
-[0227C] {#pl.158.0227c}
+[227C] {#pl.158.227c}
 CAPUT II.
 Quod vere sit Deus, etsi insipiens dixit in corde suo: Non est Deus.
 Ergo, Domine, qui das fidei intellectum, da mihi, ut, quantum scis expedire, intelligam quia es, sicut credimus; et hoc es, quod credimus. Et quidem credimus te esse aliquid, quo nihil majus cogitari possit. An ergo non est aliqua talis natura, quia dixit insipiens in corde suo: Non est Deus? (Psal. XIII, 1.) Sed certe idem ipse insipiens 35 , cum audit hoc ipsum quod dico, aliquid quo majus nihil cogitari potest; intelligit quod audit, et quod intelligit in intellectu ejus est; etiamsi non intelligat illud esse. Aliud est enim 36 rem esse in intellectu; aliud intelligere rem esse. Nam cum pictor praecogitat quae facturus est, habet quidem in intellectu; sed nondum esse intelligit quod nondum fecit. Cum vero jam pinxit, et habet in intellectu, et intelligit esse 37 quod jam fecit. Convincitur ergo etiam insipiens 38 esse vel in intellectu aliquid, quo nihil majus cogitari potest; quia hoc cum audit, intelligit; et quidquid intelligitur, in intellectu est. Et certe id, quo 39 majus cogitari nequit, non potest esse in intellectu solo. Si enim vel in 40 solo intellectu est, potest cogitari esse et in 41 re: quod majus est. Si ergo id, quo majus 42 cogitari non potest, est in solo intellectu, idipsum, quo majus cogitari non potest, est quo majus cogitari potest: sed certe hoc esse non potest. Existit ergo procul dubio aliquid, quo majus cogitari non valet, et in intellectu, et in re.
@@ -50,7 +49,7 @@ Ergo, Domine, qui das fidei intellectum, da mihi, ut, quantum scis expedire, int
 ### CAPUT III
 
 
-[0228B] {#pl.158.0228b}
+[228B] {#pl.158.228b}
 CAPUT III
 Quod Deus non possit cogitari non esse.--Deus est id quo majus cogitari non potest. Id quod potest cogitari non esse, non est Deus .
 Quod utique sic vere est, ut nec cogitari possit non esse. Nam potest cogitari esse aliquid quod non possit cogitari non esse; quod majus est, quam quod non esse cogitari potest. Quare si id, quo majus 43 nequit cogitari, potest cogitari non esse: idipsum quo majus cogitari nequit, non est id quo majus cogitari nequit: quod 44 convenire non potest. Sic ergo vere est aliquid quo majus cogitari non potest, ut nec cogitari possit non esse: et hoc es tu, Domine Deus noster. Sic ergo vere es, Domine, Deus meus, ut nec cogitari possis non esse; et merito. Si enim aliqua mens posset cogitare aliquid melius te, ascenderet creatura super Creatorem, et judicaret de Creatore: quod valde est absurdum. Et quidem quidquid est aliud praeter solum te, potest cogitari non esse. Solus igitur verissime omnium, et ideo maxime omnium habes esse; quia quidquid aliud est, non sic vere est, et idcirco 45 minus habet esse. Curitaque dixit insipiens in corde suo: Non est Deus? (Psal. XIII, 1) cum tam in 46 promptu sit rationali menti, te maxime omnium esse. Cur, nisi quia stultus et insipiens?
@@ -58,18 +57,18 @@ Quod utique sic vere est, ut nec cogitari possit non esse. Nam potest cogitari e
 ### CAPUT IV.
 
 
-[0228C] {#pl.158.0228c}
+[228C] {#pl.158.228c}
 CAPUT IV.
 Quomodo insipiens dixit in 47 corde suo, quod cogitari non potest.--Duobus modis res cogitatur . 1. Cum vox eam significans cogitatur . 2. cum ipsa res intelligitur. Secundum vocem, Deus potest cogitari non esse; secundum rem, non potest .
 
 
-[0228D] {#pl.158.0228d}
+[228D] {#pl.158.228d}
 Verum quomodo dixit insipiens in corde suo 48 quod cogitare non potuit; aut quomodo cogitare 31 non potuit, quod dixit in corde? cum idem sit dicere in corde, et cogitare. Quod si vere, imo quia vere et cogitavit 49 , quia dixit in corde; et non dixit in corde, quia cogitare non potuit; non uno tantum modo dicitur aliquid in corde vel cogitatur 50 . Aliter enim cogitatur res, cum vox eam significans cogitatur; aliter cum idipsum, quod res est, intelligitur. Illo itaque modo potest cogitari Deus non esse; isto vero, minime. Nullus quippe intelligens id quod 51 sunt ignis et aqua, potest cogitare ignem esse aquam secundum rem; licet hoc possit, secundum voces. Ita igitur nemo intelligens id quod Deus est, potest cogitare quia Deus non est; licet haec verba dicat in corde, aut sine ulla, aut cum aliqua extranea significatione. Deus enim est id quo majus cogitari non potest. Quod qui bene intelligit, utique intelligit idipsum sic esse, ut nec cogitatione queat non esse. Qui ergo intelligit sic esse Deum, nequit eum non esse cogitare. Gratias tibi, bone Domine, gratias tibi; quia quod prius credidi, te donante, jam sic intelligo, te illuminante; ut si te esse nolim credere, non possim non intelligere.
 
 ### CAPUT V.
 
 
-[0229B] {#pl.158.0229b}
+[229B] {#pl.158.229b}
 CAPUT V.
 Quod Deus sit quidquid melius est esse, quam non esse; et solus existens per se, omnia 52 faciat de nihilo .
 Quid igitur 53 es, Domine Deus, quo nihil majus valet cogitari? Sed quid es, nisi id quod 54 summum omnium solum existens per seipsum, omnia alia fecit de nihilo? Quidquid enim hoc non est, minus est quam quod cogitari 55 possit; sed hoc de te cogitari non potest. Quod ergo bonum deest summo bono, per quod est omne bonum? Tu es itaque justus, verax, beatus, et quidquid melius est esse quam non esse: melius namque est esse justum, quam non justum; beatum, quam non beatum.
@@ -77,7 +76,7 @@ Quid igitur 53 es, Domine Deus, quo nihil majus valet cogitari? Sed quid es, nis
 ### CAPUT VI.
 
 
-[0229C] {#pl.158.0229c}
+[229C] {#pl.158.229c}
 CAPUT VI.
 Quomodo Deus sit 56 sensibilis, cum non sit corpus.--Deus est sensibilis, omnipotens, misericors, impassibilis: quia melius est haec esse quam non esse. Non inepte dicitur aliquo modo sentire qui aliquo modo cognoscit .
 Verum cum melius sit te esse sensibilem 57 , omnipotentem, misericordem, impassibilem, quam non esse; quomodo es sensibilis, si non es corpus; aut omnipotens, si non omnia potes 58 aut misericors simul et impassibilis? Nam si sola corporea 59 sunt sensibilia; quoniam sensus circa corpus, et in corpore sunt; quomodo es sensibilis, cum non sis corpus; sed summus Spiritus, qui corpore melior est. Sed si sentire non est nisi cognoscere, aut nonnisi ad cognoscendum; qui enim sentit, cognoscit secundum sensuum proprietatem, ut per visum colores, per gustum sapores: non inconvenienter dicitur aliquo modo sentire, quidquid aliquo modo cognoscit. Ergo, Domine, quamvis non sis corpus; vere tamen eo modo summe sensibilis es, quo summe omnia cognoscis; non quo animal corporeo sensu cognoscit.
@@ -85,18 +84,18 @@ Verum cum melius sit te esse sensibilem 57 , omnipotentem, misericordem, impassi
 ### CAPUT VII.
 
 
-[0230A] {#pl.158.0230a}
+[230A] {#pl.158.230a}
 CAPUT VII.
 Quomodo sit omnipotens, cum multa non possit.--Corrumpi aut mentiri posse, non potentia est, sed impotentia. Deus potest nihil per impotentiam, et nihil potest contra ipsum .
 
 
-[0230B] {#pl.158.0230b}
+[230B] {#pl.158.230b}
 Sed et omnipotens quomodo es, si non omnia potes? Aut si non potes corrumpi, nec mentiri, nec facere verum esse falsum: ut, quod factum est, non esse factum, et plura 60 similiter: quomodo potes omnia? aut haec posse 61 , non est potentia; sed impotentia. Nam qui haec potest, quod sibi non expedit, et quod non debet, potest; quae quanto magis potest, tanto magis adversitas et perversitas possunt in illum, et ipse minus contra illas. Qui ergo sic potest, non potentia potest, sed impotentia. Non enim ideo dicitur 62 posse, quia ipse possit; sed quia sua impotentia facit aliud in se posse, sive aliquo 63 genere loquendi, sicut multa improprie dicuntur, ut cum ponimus esse pro non esse , et facere pro eo quod est non facere , aut pro nihil facere . Nam saepe dicimus ei, qui rem aliquam esse negat: Sic est, quemadmodum dicis esse: cum magis proprie videatur dici: Sic non est, quemadmodum dicis non esse . Item dicimus: Iste sedet, sicut ille facit : aut, iste quiescit sicut ille facit: cum sedere sit quiddam non facere, et quiescere sit nihil facere. Sic itaque cum quis dicitur habere potentiam faciendi aut patiendi quod sibi non expedit, aut quod non debet; impotentia intelligitur per potentiam; quia quo plus habet hanc potentiam, eo adversitas et perversitas in illum sunt potentiores, et ille contra eas impotentior. Ergo, Domine Deus, inde verius es omnipotens, quia potes nihil per 64 impotentiam, et nihil potest contra 65 te
 
 ### CAPUT VIII.
 
 
-[0231A] {#pl.158.0231a}
+[231A] {#pl.158.231a}
 CAPUT VIII.
 Quomodo sit misericors et impassibilis.--Deus est misericors secundum nos, qui sentimus misericordis effectum. Deus non est misericors secundum se; qui non sentit compassionis affectum .
 Sed et misericors simul et impassibilis quomodo es? Nam si es impassibilis, non compateris; si non compateris, non est tibi miserum cor ex compassione miseri; quod est esse misericordem. At si non es misericors, unde miseris est 66 tanta consolatio? Quomodo ergo es, et non es misericors, Domine, nisi quia es misericors secundum nos, et non es secundum te? Es quippe secundum sensum nostrum, et non es secundum tuum. Etenim cum tu respicis nos miseros, nos sentimus misericordis effectum 67 ; tu non sentis affectum. Et misericors es igitur, quia miseros salvas, et peccatoribus tuis parcis; et misericors non es, quia nulla miseriae compassione afficeris 68 .
@@ -104,7 +103,7 @@ Sed et misericors simul et impassibilis quomodo es? Nam si es impassibilis, non 
 ### CAPUT IX
 
 
-[0231B] {#pl.158.0231b}
+[231B] {#pl.158.231b}
 CAPUT IX
 Quomodo totus justus, et summe justus 69 parcat malis, et quod juste misereatur malis.--Melior est qui bonis et malis bonus est, quam qui bonis tantum. Cum Deus sit summe justus, latet unde sit misericors. Deus ideo est summe misericors, quia summe justus est. Justos salvat, justitia comitante: peccatores liberat, justitia dominante. Deus parcit malis ex justitia: quia justum est ut Deus, quo nemo melior aut potentior, etiam malis bonus sit, et de malis bonos faciat. Si Deus non debet misereri, injuste miseretur: quod dicere nefas est. Ergo Deus juste miseretur .
 Verum malis quomodo parcis; si es totus justus, et summe justus 70 . Quomodo enim totus justus et summe justus 71 facis aliquid 72 non justum? Aut quae justitia est, merenti mortem aeternam dare vitam sempiternam? Unde ergo, bone Deus, bone bonis et malis, unde tibi salvare malos; si hoc non est justum, et tu non facis aliquid non justum 73 ? An quia bonitas tua est incomprehensibilis, latet hoc in luce inaccessibili quam inhabitas? Vere in altissimo et secretissimo bonitatis tuae latet fons unde manat fluvius misericordiae tuae. Nam cum totus et summe justus sis, tamen idcirco etiam malis benignus es, quia totus summe bonus es. Minus namque bonus esses, si nulli malo esses 74 benignus. Melior enim est qui et bonis et malis bonus est, quam qui bonis tantum est bonus; et melior est, qui malis et puniendo et parcendo est bonus, quam qui puniendo tantum. Ideo ergo misericors es, quia totus et summe bonus es. Et cum forsitan videatur cur bonis bona, et malis mala retribuas: illud certe penitus est mirandum, cur tu totus et summe justus 75 , et nullo egens, malis et reis tuis bona tribuas. O altitudo bonitatis tuae, Deus, et videtur unde sis misericors, et non pervidetur! Cernitur unde flumen manat, et non perspicitur 76 fons unde nascatur 77 . Nam et de plenitudine bonitatis est, quia peccatoribus tuis pius es; et in altitudine bonitatis 78 tuae latet, qua ratione hoc es. Etenim licet bonis bona, et malis mala, ex bonitate retribuas; ratio tamen justitiae hoc postulare videtur. Cum vero malis bona tribuis, et scitur quia summe bonus hoc facere voluit, et mirum est cur summe justus hoc velle potuit. O misericordia, de quam 79 opulenta dulcedine, et dulci opulentia nobis profluis! 32 O immensitas bonitatis Dei, quo affectu amanda es peccatoribus! Justos enim salvas, justitia comitante; istos vero liberas, justitia dominante 80 . Illos, meritis adjuvantibus; istos, meritis repugnantibus. Illos, bona quae dedisti cognoscendo; istos, mala 81 quae odisti ignoscendo. O immensa bonitas, quae sic omnem intellectum excedis, veniat super me misericordia illa, quae de tanta opulentia tui procedit! Influat in me, quae profluit 82 de te. Parce per clementiam, ne ulciscaris 83 per justitiam. Nam etsi difficile sit intelligere quomodo misericordia tua non absit a tua justitia; necessarium tamen est credere quia nequaquam adversatur justitiae, quod exundat ex bonitate, quae nulla est sine justitia, imo vere concordat justitiae. Nempe si misericors non es, nisi quia es 84 summe bonus; et summe bonus non es, nisi quia es summe justus: vere idcirco es misericors, quia summe justus es. Adjuva me, juste 85 et misericors Deus, cujus lucem quaero; adjuva me, ut intelligam quod dico. Vere ergo ideo misericors es, quia justus. Ergone misericordia tua nascitur ex justitia tua? Ergone parcis malis ex justitia? Si sic est, Domine, si sic est, doce me quomodo est. An quia justum est te sic esse bonum, ut nequeas intelligi melior; et sic potenter operari, ut non possis cogitari potentior? Quid enim hoc justius? Hoc utique 86 non fieret; si esses bonus, tantum retribuendo, et non parcendo; et si faceres 87 de non bonis tantum bonos, et non etiam de malis. Hoc itaque modo justum est ut parcas malis, et ut facias bonos de malis. Denique, quod non juste fit, non debet fieri; et quod non debet fieri, injuste fit. Si ergo non juste malis misereris, non debes misereri. Et si non debes misereri, injuste misereris. Quod si nefas est dicere, fas est credere te juste misereri malis.
@@ -112,7 +111,7 @@ Verum malis quomodo parcis; si es totus justus, et summe justus 70 . Quomodo eni
 ### CAPUT X
 
 
-[0233A] {#pl.158.0233a}
+[233A] {#pl.158.233a}
 CAPUT X
 Quomodo juste puniat, et juste parcat malis.--Deus parcendo malis justus est secundum se, quia facit quod convenit suae bonitati: sed non est justus secundum nos, quia non reddit debitum supplicium .
 Sed et justum est ut malos punias: quid namque justius quam ut boni bona, et mali mala recipiant? Quomodo ergo et justum est ut malos punias, et justum est ut malis parcas? An alio modo juste punis malos, et alio modo juste parcis malis? Cum enim punis malos, justum est, quia illorum meritis convenit; cum vero parcis malis, justum est; non quia illorum meritis, sed quia bonitatis tuae condecens est. Nam parcendo malis ita justus 88 es secundum te, et non secundum nos; sicut misericors es secundum nos, et non secundum te; quoniam salvando nos, quos juste perderes, sicut misericors es, non quia tu sentias affectum, sed quia nos sentimus effectum; ita justus es, non quia nobis reddas debitum, sed quia facis quod decet te summe bonum. Sic itaque sine repugnantia juste punis, et juste parcis.
@@ -120,18 +119,18 @@ Sed et justum est ut malos punias: quid namque justius quam ut boni bona, et mal
 ### CAPUT XI.
 
 
-[0233B] {#pl.158.0233b}
+[233B] {#pl.158.233b}
 CAPUT XI.
 Quomodo universae viae Domini misericordia et veritas; et tamen justus Dominus in omnibus viis suis.--Capi nullatenus potest cur de malis, hos magis salvet quam illos, per summam bonitatem: et illos magis damnet quam istos, per summam justitiam .
 
 
-[0233C] {#pl.158.0233c}
+[233C] {#pl.158.233c}
 Sed nunquid etiam non est justum secundum te, Domine, ut malos punias? Justum quippe est, te sic esse justum, ut justior nequeas cogitari 89 : quod nequaquam esses, si tantum bonis bona, et non malis 90 mala redderes. Justior enim est qui et bonis et malis, quam qui bonis tantum merita retribuit. Justum igitur est secundum te, juste et benigne Deus, et cum punis, et cum parcis. Vere igitur universae viae Domini misericordia et veritas (Psal. XXIV, 10) ; et tamen justus Dominus in omnibus viis suis (Psal. CXLIV, 17) . Et utique sine repugnantia; quia quos vis punire, non est justum salvari; et quibus vis parcere, non est justum damnari. Nam id solum justum est, quod vis; et non justum, quod non vis. Sic ergo nascitur de justitia tua misericordia tua; quia justum est te sic esse bonum, ut et parcendo sis bonus: et hoc forsitan est, cur summe justus potest velle bona malis? Sed si utcunque capi 91 potest cur malos potes velle salvare: illud certe nulla ratione comprehendi potest, cur de similibus malis hos magis salves, quam illos, per summam bonitatem; et illos magis damnes, quam istos, per summam justitiam? Sic ergo vere es sensibilis, omnipotens, misericors et impassibilis; quemadmodum vivens. sapiens, bonus, beatus, aeternus; et quidquid melius est esse quam non esse.
 
 ### CAPUT XII.
 
 
-[0234A] {#pl.158.0234a}
+[234A] {#pl.158.234a}
 CAPUT XII.
 Quod Deus sit ipsa vita qua vivit; et sic de similibus .
 Sed certe quidquid es, non per aliud es quam per teipsum. Tu es igitur ipsa vita, qua vivis; et sapientia, qua sapis; et bonitas ipsa, qua bonis et malis bonus es: et ita de similibus.
@@ -141,24 +140,24 @@ CAPUT XIII.
 Quomodo solus sit incircumscriptus et aeternus; cum alii spiritus sint incircumscripti, et aeterni.--Nullus locus et tempus Deum cohibent. Sed ipse ubique et semper est. Solus sicut non desinit, ita non incipit esse .
 
 
-[0234B] {#pl.158.0234b}
+[234B] {#pl.158.234b}
 Sed omne quod clauditur aliquatenus loco aut tempore, minus est quam quod nulla lex loci aut temporis coercet 92 . Quoniam ergo majus te nihil est, nullus locus aut tempus te cohibet, sed ubique et semper es: quod quia de te solo dici potest: Tu solus incircumscriptus es et aeternus. Quomodo igitur dicuntur et alii spiritus incircumscripti et aeterni? Et quidem solus es aeternus; quia solus omnium sicut non desinis, sic non incipis esse. Sed quomodo solus es incircumscriptus? An creatus spiritus ad te collatus, est 93 circumscriptus; ad corpus vero, incircumscriptus. Nempe omnino circumscriptum est, quod cum alicubi totum est, non potest simul esse alibi: quod de solis corporeis cernitur. Incircumscriptum, vero, quod simul est ubique totum: quod de te solo intelligitur. Circumscriptum autem simul et incircumscriptum est, quod cum alicubi sit totum, potest simul esse totum alibi, non tamen ubique: quod de creatis spiritibus cognoscitur. Si enim non esset anima tota in singulis membris sui corporis, non sentiret tota in singulis. Tu ergo, Domine, singulariter es incircumscriptus et aeternus; et tamen et alii 94 spiritus sunt incircumscripti et aeterni.
 
 ### CAPUT XIV.
 
 
-[0234C] {#pl.158.0234c}
+[234C] {#pl.158.234c}
 CAPUT XIV.
 Quomodo, et cur videtur, et non videtur Deus a quaerentibus eum .
 
 
-[0234D] {#pl.158.0234d}
+[234D] {#pl.158.234d}
 An invenisti, anima mea, quod quaerebas? Quaerebas Deum, invenisti eum esse quiddam summum omnium, quo nihil melius cogitari potest; et hoc esse vitam ipsam, lucem, sapientiam, bonitatem, aeternam beatitudinem et beatam aeternitatem; et hoc esse ubique et semper. Nam si non invenisti Deum tuum, quomodo est ille hoc, quod invenisti, et quod illum tam certa veritate et vera certitudine intellexisti? Si vero invenisti, quid est quod non sentis quod invenisti? Cur non te sentit, Domine Deus, anima mea, si invenit te? An non invenit, quem invenit esse lucem 95 et veritatem? Quomodo namque intellexit hoc, nisi videndo lucem et veritatem? Aut potuit omnino aliquid intelligere de te, nisi per lucem tuam et veritatem tuam? Si ergo vidit lucem et veritatem, vidit te: si non vidit te, non vidit lucem nec veritatem. An et veritas et lux est, quod vidit; et tamen nondum te vidit, quia vidit te aliquatenus 96 ; sed non vidit 97 te, sicuti es? Domine Deus meus, formator et reformator meus, die desideranti 33 animae meae, quid aliud es quam quod vidit, ut pure videat quod desiderat. Intendit se, ut plus videat; et nihil videt ultra hoc quod vidit, nisi tenebras. Imo non videt 98 tenebras, quae nullae sunt in te; sed videt se non plus posse videre, propter tenebras suas. Cur hoc, Domine, cur hoc? Tenebratur oculus ejus 99 infirmitate sua, aut reverberatur fulgore tuo? Sed certe et tenebratur in se, et reverberatur a te. Utique et obscuratur sua brevitate, et obruitur tua immensitate. Vere et contrahitur angustia sua, et vincitur amplitudine tua. Quanta namque est lux illa, de qua micat omne verum, quod rationali menti lucet 100 ? Quam ampla est illa veritas, in qua est 101 omne quod verum est; et extra quam nonnisi nihil et falsum est? Quam immensa est, quae uno intuitu videt quaecunque facta sunt, et a quo, et per quem, et quomodo de nihilo facta sunt? Quid puritatis, quid simplicitatis, quid certitudinis, et splendoris ubi est? Certe plus quam a creatura valeat intelligi.
 
 ### CAPUT XV
 
 
-[0235C] {#pl.158.0235c}
+[235C] {#pl.158.235c}
 CAPUT XV
 Quod major sit, quam cogitari possit .
 Ergo, Domine, non solum es quo majus cogitari nequit; sed es quiddam majus quam cogitari possit. Quoniam namque valet cogitari esse aliquid hujusmodi; si tu non es hoc ipsum, potest cogitari aliquid majus te: quod fieri nequit.
@@ -171,7 +170,7 @@ Vere, Domine, haec est lux inaccessibilis, in qua habitas; vere enim non est ali
 ### CAPUT XVII.
 
 
-[0236A] {#pl.158.0236a}
+[236A] {#pl.158.236a}
 CAPUT XVII.
 Quod in Deo sit harmonia, odor, sapor, levitas 104 , pulchritudo, suo ineffabili modo .
 Adhuc lates, Domine, animam meam in luce et beatitudine tua; et idcirco versatur illa adhuc in tenebris, et miseria sua. Circumspicit enim et non videt pulchritudinem tuam. Auscultat, et non audit harmoniam tuam. Olfacit, et non percipit odorem tuum. Gustat, et non cognoscit saporem tuum. Palpat, et non sentit levitatem tuam. Habes enim 105 haec, Domine Deus, in te, tuo ineffabili modo, qui ea dedisti rebus a te creatis, suo sensibili modo; sed obriguerunt, sed obstupuerunt, sed obstructi sunt sensus animae meae vetusto languore peccati.
@@ -179,18 +178,18 @@ Adhuc lates, Domine, animam meam in luce et beatitudine tua; et idcirco versatur
 ### CAPUT XVIII.
 
 
-[0236B] {#pl.158.0236b}
+[236B] {#pl.158.236b}
 CAPUT XVIII.
 106 Quod Deus sit vita, sapientia, aeternitas, et omne verum bonum.--Quidquid est partibus junctum, non est omnino unum; actu vel intellectu dissolvi potest. Sapientia, aeternitas , etc., non sunt in Deo partes, sed unum, et ipsum totum quod est Deus seu ipsa unitas, ne quidem intellectu divisibilis .
 
 
-[0236C] {#pl.158.0236c}
+[236C] {#pl.158.236c}
 Et iterum ecce turbatio; ecce iterum obviat moeror, et luctus quaerenti gaudium et laetitiam. Sperabat jam anima mea satietatem, et ecce iterum obruitur egestate. Affectabam jam comedere, et ecce magis esurio 107 . Conabar assurgere ad lucem Dei, et recidi in tenebras meas. Imo non modo cecidi in eas, sed sentio me involutum in eis. Ante cecidi quam conciperet me mater mea. Certe 108 in illis conceptus sum, et cum earum obvolutione natus sum. Certe 109 in illo omnes cecidimus, in quo omnes peccavimus. In illo omnes perdidimus, qui facile tenebat, et male sibi et nobis perdidit, quod cum volumus quaerere, nescimus; cum quaerimus, non invenimus; cum invenimus, non est quod quaerimus. Adjuva me, tu, propter bonitatem tuam; Domine, quaesivi vultum tuum; vultum tuum, Domine, requiram 110 , ne avertas faciem tuam a me (Psal. XXVI, 8) . Revela me de me 111 ad te. Munda, sana, acue, illumina oculum mentis meae ut intueatur te. Recolligat vires suas anima mea, et toto intellectu iterum intendat 112 in te, Domine. Quid es, Domine, quid es, quid te intelliget cor meum? Certe vita es, sapientia es, veritas es, bonitas es, beatitudo es, aeternitas es, et omne verum bonum es. Multa sunt haec: non potest angustus intellectus meus tot uno 113 simul intuitu videre, ut omnibus simul delectetur. Quomodo ergo, Domine, es omnia haec? An sunt partes tui, an potius 114 unumquodque horum totum est quod es? Nam quidquid est partibus junctum, non est omnino unum, sed quodammodo plura, et diversum a seipso; et vel actu, vel intellectu dissolvi potest: quae aliena sunt a te, quo nihil melius cogitari potest. Nullae igitur partes in te sunt, Domine, nec es plura; sed sic es unum quoddam, et idem tibi ipsi; ut in nullo tibi ipsi sis dissimilis: imo tu es ipsa unitas, nullo intellectu divisibilis. Ergo vita, et sapientia, et reliqua, non sunt partes tui, sed omnia sunt unum; et unumquodque horum est totum quod es 115 , et quod sunt reliqua omnia. Quomodo ergo nec 116 tu habes partes; nec tua aeternitas, quae tu es, nusquam et nunquam est pars tua aut aeternitatis tuae: sed ubique totus es, et aeternitas tua tota est semper.
 
 ### CAPUT XIX.
 
 
-[0237B] {#pl.158.0237b}
+[237B] {#pl.158.237b}
 CAPUT XIX.
 Quod non sit in loco aut tempore, sed omnia sint in illo .
 Sed si per aeternitatem tuam fuisti, et es, et eris; et fuisse, non est futurum esse; et esse, non est fuisse vel futurum esse: quomodo aeternitas tua tota est semper? An de aeternitate tua nihil praeterit, ut jam non sit; nec aliquid futurum est, quasi nondum sit? Non ergo fuisti heri, aut eris cras; sed heri, et hodie, et cras es: imo nec heri 117 , nec hodie, nec cras es; sed 118 simpliciter es extra omne tempus. Nam nihil aliud est heri, et hodie, et cras, quam in tempore; tu autem, licet nihil sit sine te, non es tamen in loco aut tempore, sed omnia sunt in te: nihil enim te continet, sed tu contines omnia.
@@ -198,29 +197,29 @@ Sed si per aeternitatem tuam fuisti, et es, et eris; et fuisse, non est futurum 
 ### CAPUT XX.
 
 
-[0237C] {#pl.158.0237c}
+[237C] {#pl.158.237c}
 CAPUT XX.
 Quod sit ante et ultra omnia etiam aeterna.--Dei aeternitas est ipsi tota praesens: caetera de sua aeternitate nondum habent quod futurum est, et jam non habent quod est praeteritum ,
 
 
-[0237D] {#pl.158.0237d}
+[237D] {#pl.158.237d}
 Tu ergo imples et complecteris omnia; tu es ante et ultra omnia. Et quidem ante omnia es; quia, antequam fierent, tu es. Ultra omnia vero quomodo es? Qualiter enim 119 es ultra es quae finem non habebunt? An quia illa sine te nullatenus esse possunt; tu 34 autem nullo modo minus es; etiamsi illa redeant in nihilum? Sic enim 120 quodammodo es ultra illa. An etiam quia illa cogitari possunt habere finem; tu vero nequaquam? Nam sic illa quidem 121 habent finem quodammodo; tu vero nullo modo. Et certe quod nullo modo habet finem, ultra illud est, quod aliquo modo finitur. An hoc quoque modo transis omnia etiam aeterna, quia tua et illorum aeternitas tota tibi praesens est; cum illa nondum habeant de sua aeternitate quod venturum est, sicut jam non habent quod praeteritum est? Sic quippe semper es ultra illa; cum semper ibi sis praesens, seu cum illud semper sit tibi praesens, ad quod illa nondum pervenerunt.
 
 ### CAPUT XXI.
 
 
-[0238A] {#pl.158.0238a}
+[238A] {#pl.158.238a}
 CAPUT XXI.
 An hoc sit saeculum saeculi, sive saecula saeculorum.--Dei aeternitas continet ipsa saecula temporum: et dici potest saeculum saeculi, sive saecula saeculorum .
 
 
-[0238B] {#pl.158.0238b}
+[238B] {#pl.158.238b}
 An ergo hoc est saeculum saeculi, sive saecula saeculorum? Sicut enim saeculum temporum continet omnia temporalia; sic tua aeternitas continet etiam ipsa saecula temporum. Quae saeculum 122 quidem est, propter indivisibilem unitatem; saecula vero, propter interminabilem immensitatem. Et quamvis ita sis magnus, Domine, ut omnia sint te plena, et sint in te; sic tamen es sine omni spatio, ut nec medium, nec dimidium, nec ulla pars sit in te.
 
 ### CAPUT XXII.
 
 
-[0238C] {#pl.158.0238c}
+[238C] {#pl.158.238c}
 CAPUT XXII.
 Quod solus sit quod est, et qui est.--Omnia Deo indigent ut sint, et ut bene sint .
 Tu solus ergo, Domine, es quod es; et tu es qui es. Nam quod aliud est in toto, et aliud in partibus; et in quo aliquid est mutabile, non omnino est quod est. Et quod incoepit 123 a non esse, et potest cogitari non esse; et nisi per aliud subsistat, redit in non esse: et quod habet fuisse, quod jam non est; et futurum esse, quod nondum est, id non est proprie et absolute. Tu vero es quod es, quia quidquid aliquando, aut aliquo modo es hoc totus et semper es. Et tu es qui proprie et simpliciter es; quia nec habes fuisse, aut futurum esse; sed tantum praesens esse, nec potes cogitari 124 aliquando non esse. Sed et vita 125 es, et lux, et sapientia 126 , et beatitudo, et aeternitas, et multa hujusmodi bona; et tamen non es nisi unum et summum bonum, tu tibi omnino sufficiens, et nullo 127 indigens; quo omnia indigent ut sint, et ut bene sint.
@@ -228,7 +227,7 @@ Tu solus ergo, Domine, es quod es; et tu es qui es. Nam quod aliud est in toto, 
 ### CAPUT XXIII.
 
 
-[0239A] {#pl.158.0239a}
+[239A] {#pl.158.239a}
 CAPUT XXIII.
 Quod hoc bonum sit pariter Pater, et Filius, et Spiritus sanctus; et hoc sit unum necessarium quod est 128 omne, et totum, et solum bonum.--Verbum cum sit verax et ipsa veritas, nihil est in Patre dicente quod non fit in Verbo quo seipsum dicit. Nec amor a Patre et a Filio procedens, est impar Patri aut Filio, quia tantum Pater et Filius amant se, quantum bonum sunt Pater et Filius. Ex summa simplicitate non potest nasci aut procedere, quam quod est hoc de quo nascitur aut procedit .
 Hoc bonum es, tu 129 Deus Pater; hoc est Verbum tuum, id est, Filius tuus. Etenim non potest aliud, quam quod es, aut aliquid majus vel minus te, esse in Verbo, quo 130 teipsum dicis; quoniam Verbum tuum sic est verum, quomodo tu es verax 131 . Et idcirco est ipsa veritas sicut tu; non alia quam 132 tu; et sic es tu simplex, ut de te non possit nasci aliud quam quod tu es. Hoc ipsum est amor unus et communis tibi et Filio tuo 133 , id est, sanctus Spiritus, ab utroque procedens. Nam idem amor non est impar tibi, aut Filio tuo; quia tantum amas te et illum, et ille te et seipsum; quantus es tu, et ille; nec est aliud a te et ab illo quod dispar non sit tibi 134 et illi; nec de summa simplicitate potest procedere aliud quam quod est hoc de quo 135 procedit. Quod autem est singulus quisque, hoc est tota Trinitas simul, Pater, et Filius, et Spiritus sanctus; quoniam singulus quisque non est aliud quam summe simplex unitas, et summe una simplicitas; quae nec multiplicari, nec aliud et aliud esse potest. Porro unum est necessarium. Porro hoc est illud unum necessarium, in quo est omne 136 bonum; imo quod est omne, et unum totum 137 , et solum bonum.
@@ -236,7 +235,7 @@ Hoc bonum es, tu 129 Deus Pater; hoc est Verbum tuum, id est, Filius tuus. Eteni
 ### CAPUT XXIV.
 
 
-[0239C] {#pl.158.0239c}
+[239C] {#pl.158.239c}
 CAPUT XXIV.
 Conjectatio quale et quantum sit hoc bonum 138 .--Si bona est vita creata, quam bona est vita creatrix
 Excita nunc, anima mea, et erige totum intellectum tuum, et cogita quantum potes quale et quantum sit illud bonum. Si enim singula bona delectabilia sunt, cogita intente quam delectabile sit illud bonum, quod continet jucunditatem omnium bonorum; et non qualem in rebus creatis sumus experti, sed tanto differentem quanto differt Creator a creatura. Si enim bona est vita creata, quam bona est vita creatrix! Si jucunda est salus facta, quam jucunda est salus quae fecit omnem 139 salutem! Si amabilis est sapientia in cognitione rerum conditarum, quam amabilis est sapientia, quae omnia condidit ex nihilo! Denique, si multae et magnae delectationes sunt in rebus delectabilibus, qualis et quanta delectatio est in illo qui fecit ipsa delectabilia!
@@ -244,7 +243,7 @@ Excita nunc, anima mea, et erige totum intellectum tuum, et cogita quantum potes
 ### CAPUT XXV.
 
 
-[0240A] {#pl.158.0240a}
+[240A] {#pl.158.240a}
 CAPUT XXV 140 .
 Quae et quanta bona sint fruentibus eo.--Gaudium in beatis multiplicabitur ex beatitudine et gaudio aliorum .
 O qui hoc bono 141 fructur! Et quid illi 142 erit, et quid illi non erit? Certe, quidquid volet, erit; et quod nolet, non erit. Ibi quippe erunt bona corporis et animae, qualia nec oculus vidit, nec auris audivit, nec cor hominis (Isa. LXIV, 4; I Cor. II, 9) cogitavit. Cur ergo per multa vagaris, homuncio, quaerendo bona animae tuae et corporis tui? Ama unum bonum in quo sunt omnia bona, et sufficit. Desidera simplex bonum quod est omne bonum, et satis est. Quid enim amas, caro mea; quid desideras, anima mea? Ibi est, ibi est quidquid amatis, quidquid desideratis. Si delectat pulchritudo, fulgebunt justi sicut sol (Matth. XIII, 43) . Si velocitas, aut fortitudo, aut libertas corporis, cui nihil obsistere possit, erunt similes angelis Dei , quia seminatur corpus animale, et surget corpus spiritale (I Cor. XV, 44) , potestate utique, non natura. Si longa et salubris vita, ibi sana est aeternitas, et aeterna sanitas; quia justi in perpetuum vivent (Sapient. V, 16) , et, salus justorum a Domino (Psal. XXXVI, 39) . Si satietas, satiabuntur cum apparuerit gloria Dei 143 (Psal. XVI, 15) . Si ebrietas, inebriabuntur ab ubertate domus Dei (Psal. XXXV, 9) . Si melodia, ibi angelorum chori concinunt sine fine Deo. Si quaelibet non immunda sed munda voluptas, torrente voluptatis suae potabis 144 eos, Deus (Ibid) . Si sapientia, ipsa Dei sapientia ostendet eis seipsam. Si amicitia, diligent Deum plus quam seipsos, et invicem tanquam seipsos; et Deus illos, plusquam illi seipsos; quia illi illum, et se, et invicem per illum; et ille se, et illos per seipsum. Si concordia, omnibus illis erit una voluntas, quia nulla illis erit, nisi sola Dei voluntas. Si potestas, omnipotentes erunt suae voluntatis, ut Deus suae. Nam, sicut poterit Deus, quod volet, per seipsum; ita poterunt illi, quod volent, per illum; quia, sicut illi non aliud volent, quam quod ille; ita ille volet quidquid illi volent; et quod ille volet, non poterit non esse. Si honor et divitiae, Deus servos suos bonos et fideles supra multa constituet (Luc. XIII, 42) ; imo filii Dei, et dii vocabuntur; et ubi 145 erit Filius ejus, ibi erunt et illi, haeredes 146 quidem Dei, cohaeredes autem Christi (Rom. VIII, 17) . Si vera securitas, certe ita certi erunt nunquam et nullatenus ista, vel potius istud bonum sibi defuturum: sicut certi erunt se non sua sponte illud amissuros, nec dilectorem Deum illud dilcctoribus suis invitis ablaturum, nec aliquid Deo potentius invitos Deum et illos separaturum. Gaudium vero quale, aut quantum est, ubi tale ac 147 tantum bonum est! Cor humanum, cor indigens, cor expertum aerumnas, imo obrutum aerumnis, quantum 35 gauderes, si his omnibus abundares! Interroga intima tua si capere possint gaudium suum de tanta beatitudine sua. Sed certe si quis alius, quem omnino sicut teipsum diligeres, eamdem beatitudinem haberet, duplicaretur gaudium tuum, quia non minus gauderes pro eo quam pro teipso. Si vero duo vel tres vel multo plures idipsum haberent, tantumdem pro singulis, quantum pro teipso gauderes; si singulos, sicut teipsum, amares. Ergo in illa perfecta charitate innumerabilium angelorum beatorum, et hominum, ubi nullus minus diliget alium quam seipsum, non aliter gaudebit quisque pro singulis aliis, quam pro seipso. Si ergo cor hominis de tanto suo bono vix capiet gaudium suum, quomodo capax erit tot et tantorum gaudiorum? Et utique, quoniam quantum quisque diligit aliquem, tantum de bono ejus gaudet: sicut in illa perfecta felicitate unusquisque plus amabit sine comparatione Deum quam se et omnes alios secum; ita plus gaudebit absque aestimatione de felicitate Dei quam de sua et omnium aliorum secum. Sed si Deum sic diligent toto corde, tota mente, tota anima; tu tamen totum cor, tota mens, tota anima non sufficiat dignitati dilectionis; profecto sic gaudebunt toto corde, tota mente, tota anima ; ut totum cor, tota mens, tota anima, non sufficiat plenitudini gaudii.
@@ -252,11 +251,11 @@ O qui hoc bono 141 fructur! Et quid illi 142 erit, et quid illi non erit? Certe,
 ### CAPUT XXVI.
 
 
-[0241C] {#pl.158.0241c}
+[241C] {#pl.158.241c}
 CAPUT XXVI. 148
 An hoc fit gaudium plenum quod promittit Dominus. 149 --Beati tantum gaudebunt quantum amabunt: tantum amabunt, quantum cognoscent .
 Deus meus, et Dominus meus, spes mea, et gaudium cordis mei, dic animae meae, si hoc est gaudium, de quo nobis dicis per Filium tuum: Petite, et accipietis, ut gaudium vestrum sit plenum (Joan. XVI, 24) . Inveni namque gaudium quoddam plenum, et plusquam plenum. Plenum quippe corde, plena mente, plena anima, pleno toto homine gaudio illo, adhuc supra modum supererit gaudium. Non ergo totum illud gaudium intrabit in gaudentes; sed toti gaudentes intrabunt in gaudium. Dic, Domine, dic servo tuo intus in corde suo, si hoc est gaudium, in quod intrabunt servi tui, qui intrabunt in gaudium Domini sui. Sed gaudium illud certe, quod gaudebunt electi tui, nec oculus vidit, nec auris audivit, nec in cor hominis ascendit (Isa. LXIV, 4; I Cor. II, 9) . Nondum ergo dixi, aut cogitavi, Domine, quantum gaudebunt illi beati tui. Utique tantum gaudebunt, quantum amabunt; tantum amabunt, quantum cognoscent. Quantum te cognoscent, Domine, tunc; et quantum te amabunt! Certe nec oculus vidit, nec auris audivit, nec in cor hominis ascendit in hac vita, quantum te cognoscent et amabunt in 150 illa vita. Oro, Deus, cognoscam te, amem te ut gaudeam de te. Et si non possum in hac vita ad plenum, vel proficiam 151 in dies, usque dum veniat illud ad plenum; proficiat hic in me notitia tui 152 et ibi fiat plena; crescat amor tuus, et ibi sit plenus ut hic gaudium meum sit in spe magnum et ibi sit in re plenum. Domine, per Filium tuum jubes, imo consulis, petere; et promittis accipere ut gaudium nostrum sit plenum. Peto, Domine, quod consulis per admirabilem consiliarium nostrum; accipiam quod promittis per veritatem tuam, ut gaudium meum plenum sit. Deus verax, peto; accipiam ut gaudium meum plenum sit. Meditetur interim inde mens 153 mea; loquatur inde lingua mea. Amet illud cor meum; sermocinetur os meum. Esuriat illud anima mea, sitiat caro mea, desideret tota substantia mea, donec intrem in gaudium Domini, qui es trinus et unus Deus, benedictus in saecula 154 . Amen 155 .
 
 
-[158] {#pl.158.158}
+[158] {#pl.158.158.2}
 Collatus est liber Proslogion cum mss. Gemmeticensibus, Beccensibus, tribus Victorinis RR 3, EE 13, CC 9, Corbeiensi 307, quatuor Thuanis , 90, 391, 451 et 633, uno Cisterciensi, et uno monasterii Michaelis in periculo maris.--Ms. Cist . Incipit Prologus in Proslogion Anselmi Cantuariensis archiepiscopi ms. Gem . Incipit Prooemium in Proslogion librum Anselmi archiepiscopi. ms. Vict . 3. Incipit Prooemium in Proslogion librum Anselmi. ms. Thua . 391 Incipit Praefatio in Prosologion libri Anselmi Cantuariensis archiepiscopi ms. Thu . 633. Incipit Proslogion, id est, alloquium, liber Anselmi ms. S. Mich . Incipit Prooemium in Proslogion librum Anselmi archiepiscopi Cantuariensis Investigandis mss. Bec. Gem . investigantis Ut sint bene mss. Thu. Cister . ut sint et ut bene Cogitationes converterem mss . cogitationem converterem Proficere possent mss. Gem. Bec. Vict . 13 et Cister . proficere possem Magis volenti mss. Thu . magis nolenti Et quibusdam ms. S. Mich . et de quibusdam Exigere mentem mss . erigere mentem Cui amoris mss . cui auctoris Tamen sine mss . tamen eadem sine Unicuique dedi mss . unicuique suum dedi Et sequens ms. S. Mich . et frequens Et his tituiis mss . cum his titulis Transsumptum mss . transcriptum Apostolica, praecepit mss . Apostolica. Qui mihi hoc ex apostolica praecepit auctoritate Mss . Explicit Prooemium. PROSOLOGION, etc. mss . Incipit Proslogion liber Anselmi, Cantuariensis archiepiscopi. Onerosas et mss . onerosas curas et Dissentiones mss. Vict. Thu. et S. Mich . distentiones ms. Vict . 9 intentiones Quae in te juvent mss. omitt . in si ergo ubique mss . si autem ubique Video te praesentem mss. Thu. Vict. et Cister. omitt . te Aut inducet mss . et inducet Deinde quibus ms. Cister . Denique quibus Quid iste tuus mss . quid faciet iste tuus Locum tuum. Dominus meus es et Deus meus et nunquam mss . locum tuum: quaerere te affectat, et ignorat vultum tuum, Domine, Deus meus es, et Dominus meus es; et nunquam Quo infoelix est mss . quo nihil foelix est Caremus. mss . careremus Meo, tribulationem mss. Thu. et Vict . meo, et tribulationem Miserere labores mss. Thu. et Vict. Gem. Bec. Cister . miserare labores Invita nos mss . Invitas nos Indulcora mss . indulca Supergressae sunt mss. Gem. Bec. omitt . sunt. Suscipere lucem mss. Vict. et Gem. et Bec . suspicere lucem Neque enim ms. Vict . 3 omit . enim Sed certe idem ipse insipiens, etc. ms. Thu . 451 sed certe ipsi deest: insipiens, etc . Aliud est etiam mss. Thu. Vict. et S. Mich . Aliud est enim Esse intelligit mss . intelligit esse Convincitur ergo insipiens mss. Gem. Bec. Thuan . Convincitur etiam insipiens mss. Vict. S. Mich. Thuan . 451. et Cister . Convincitur ergo etiam Certe id quo ms. Cister . certe id quod Si enim vel in mss. Thu . Quicquid enim in Esse, et in mss . esse et in re Id, quo majus mss. S. Mich. Cister . id quo majus Si id quo majus ms. S. Mich. et Edit. Col . 1612 si id quod majus Cogitari nequit, non est id quod majus cogitari nequit quod, etc. ms. Thuan . 451 cogitari nequit, majus seipso est; quod, etc. ms. Cister . cogitari nequit, non est id quo majus quid cogitari nequit: etc . Vere est, idcirco ms. S. Mich . vere et idcirco Cum causa in mss . cum tam in Dixit insipiens in mss. Thuan. et Vict. Cister. omitt . insipiens Corde suo ms. Cister. omit . suo Vere, et cogitavit ms. Thu . 451 et vere cogitavit Aliquid in corde vel cogitatur ms. Thu . 451 Aliquid in corde dicere et cogitare Intelligens id quod Deus est, etc. ms. Thu . 391 intelligens id quod sunt ignis et aqua, potest cogitare ignem non esse et aquam secundum rem; licet id possit secundum voces. Ita igitur nemo intelligens id quod Deus est etc. ms. Thu . 451 intelligens id quod sunt ignis et aqua potest cogitare ignem esse aquam secundum res; licet hoc possit secundum voces. Ita agitur nemo intelligens id quod Deus est etc . Omnia alia facit mss. Vict. Bec. Gem. S. Mich. omitt . alia Qui igitur mss. Thu. Vict. Cister . quid igitur Quis es nisi quod mss . quid es, nisi id quod Minus est quam cogitari ms. Thu . 451 minus est quam quod cogitari Quomodo sit mss . quomodo Deus sit Sit esse sensibilem mss. Thu . sit te esse sensibilem Si omnia non potes ms. Thuan . 451 si non potes omnia Sola corpora mss . sola corporea Veram esse falsum: ut quod factum est, non esse factum, et plura ms. Thu . 451 verum falsum, et plura An haec posse ms. Vict . 3 ad haec posse ms. Vict . 13 aut haec posse A. Non enim dicitur mss . non enim ideo dicitur Sine aliquo mss. Thu. et Vict . sive aliquo Potes nihil per mss. Vict . nihil potes per Nihil potes contra mss. S. Mich. Vict . nihil potest contra Unde miseris est ms. Cister . unde miseris es Sentis affectum mss. Vict . 3. et 13 sentis compassionis affectum Nulla miseriae compassionis afficeris ms. Thu . 451 nulla miseria ex compassione afficeris mss. S. Mich. Cister . nulla miseriae compassione afficeris Totus justus et summe justus ms. Thu . 90 totus ac summe justus Es totus justus et summe justus ms. Thu . 451. es totus et summe justus Enim totus et summe justus mss. Thu. Vict . enim totus justus et summe justus Facis aliquod mss . facit aliquid Aliquod non justum mss. Thu. Vict . aliquid injustum Malo esse mss. Thu. et Vict. S. Mich . malo esses Cum totus et summe justus mss. Thu . 451 et S. Mich . cum totus justus Perspicitur mss. Bec. Gem. S. Mich . percipitur Nascitur mss. Thu. et Edit. Goth . nascatur Bonitatis mss. Thu . bonitatis tuae Misericordia Dei, de qua mss. Thu. et Vict. Bec. Gem. Cister . misericordia, de quam A. Damnante mss. Thu . dominante Ipsis mala mss. Thu. et Vict . istos, mala Profluit de ms. S. Mich . defluit de Ne ulciscaris ms. Cister . nec ulciscaris Si misericors es, quia es mss. Thu . 451. si misericors non es, nisi quia es Juste et summe mss. Thu. et Vict. omitt . et summe Hoc utique ms. Cister . hoc itaque Et si faceres de mss. Thu . et si non faceres de Malis ita justus ms. Cister . malis justus Nequeas cogitari ms. Thu . 451. nequeat cogitari Et non malis ms. Thu . 451. et malis A. Utrumque capi mss . utcumque capi Quod nulla lex loci aut temporis coercet ms. Thu . 451. quod lex loci aut temporis non coercet Collatus, sit mss. Thu. et Vict . collatus, est Et tamen et alii ms. Cister . et tamen alii. An non invenit esse lucem mss . an non invenit quem invenit esse lucem Aliquatenus mss. Vict. et Thu . 451. aliquantulum Et non vidit mss . sed non vidit A. Imo non vidit mss . Imo non videt Oculus ejus in mss. Thu. et Vict. omitt . in Mente lucet mss. Thu. et Vict . menti lucet In qua etiam est mss. Thu. et Vict. Omitt . etiam Hanc penetret mss. Thu . hanc lucem penetret Ubique tota mss. Vict . ubique es tota Lenitas ms. Vict . 3. levitas Habes enim ms. Cister. recte omit . enim ms. Thu . 90. Quod Deus sit omnia, et quomodo Esurio mss. Thu. Vict. Cist . esurire. ms . 451. esurio te Olim. certe ms . 451. omit . olim Olim. certe ms . 451. omit . olim Tum requiram mss. Vict. Cister . tuum, Domine, requiram Revela de me mss . releva me de me Iterum intendat mss. Thu. omitt . iterum Totus Uno mss. Thu . 451. Vict. et Mich. Bec. Gem . tot uno Tui aut potius mss. Thua . tui, an potius Totum est quod ms. Cister . totum es quod Quomodo nec mss. Thu et Vict. et S. Mich. Gem. Bec . quomodo ergo nec ms. Cister . Quoniam ergo nec Imo non heri mss. Thu. et Vict . immo nec heri Nec cras: sed mss. Vict. Gem. Bec . nec cras es: sed Qualiter enim mss. Vict . 3 et 13. quomodo enim Si enim mss. Gem. Bec. Cister . sic enim Sic illa quidem ms. Cister. omit . quidem Quod saeculum mss . Quae saeculum Et quod incepit ms. Vict . 3. sed quod incepit Nec potest cogitari ms. Thu . 451. nec potes cogitari Sed vita mss . sed et vita Et lux et sapientia et ms. Thu . 451. et lux es, et sapientia es, et Sufficiens et nullo mss. Thu. et Vict. omitt . et Quod est ms. Thu . 90. qui est Hoc bonum es tu ms. Cister . hoc bonum ens tu In Verbo, quo mss. Bec. Gem . in verbo tuo, quo Tu verax mss . 451. et Cister . tu es verax Non alia, quam ms. Thu . 451. non aliud quam Filio tuo est, sanctus mss . filio tuo, id est, sanctus Non est tibi mss. Thu . non sit tibi Quod est, de quo mss. Thu . quod est hoc, de quo In quo omne mss . in quo est omne Et Unum totum mss. S. Mich. Bec. Gem . et unum et totum ms . 451. bonum, imo quod est et totum Conjectatio quale et quantum sit hoc bonum. mss. Beccens . Quae et quanta bono sint fruentibus eo. Facit omnem mss. Thu . fecit omnem In ms. Bec. cum praecedenti unum est . Qui hoc bono mss. Gem. Bec. Thu . O qui hoc bono Quid illi mss. Thu . et quid illi Gloria Dei ms. Cister . gloria Domini Tuae potabis mss. Gem. Bec. Thu. Cister . suae potabit vocabuntur et ubi mss . vocabuntur et erunt et ubi Illi, et haeredes mss. Thu. Vict . illi, haeredes Tale aut mss. Vict. S. Mich . tale ac CAP. 26. est 25. in Bec. ms . ms. Thu . 90. An hoc gaudium, quod promittat Deus. Amabunt in mss . et amabunt in Ut proficiam mss . vel proficiam Notitia tua mss. Thu . notitia tui interim mens mss . interim inde mens Saecula. Amen. mss. Thuan . saecula saeculorum. Amen Mss. Explicit Proslogion liber Anselmi Cantuariensis archiepiscopi

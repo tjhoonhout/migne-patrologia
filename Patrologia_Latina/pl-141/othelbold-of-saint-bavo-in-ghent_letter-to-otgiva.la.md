@@ -1,17 +1,17 @@
 ---
-id: pl.141.7235
-sigla: pl.141.letter-to-otgiva
+id: pl.141.7235.la
+work: pl.141.7235
 title: "Letter to Otgiva"
-work: "Letter to Otgiva"
 creator: "Othelbold of Saint Bavo in Ghent"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7235.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letter to Otgiva
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Othelbold of Saint Bavo in Ghent  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epistola ad Otgivam
 OTHELBOLDI ABBATIS EPISTOLA AD OTGIVAM FLANDRIAE COMITISSAM (Circa an. 1030.) Recenset sanctos ac possessiones monasterii S. Bavonis. (Edidit MIRAEUS, Donat. Belg., p. 348.)
@@ -96,5 +95,5 @@ Haec ergo omnia cum exactoribus nostris diligentissime perscrutantes, vix M. CC 
 Ecce, domina nostra clementissima, patefecimus vobis omnia quae prius apud nos fuerunt, et quae postmodum, et quae nunc. Amodo locum nostrum respicite, et nostri misereamini; ut dominum nostrum Balduinum, et liberos vestros, et regnum vestrum omnipotens Dominus noster, interventu omnium sanctorum suorum precibusque nostris exiguis respiciat et gubernet. Detque vobis quietam et tranquillam vitam in praesenti, et regnum et requiem sempiternam in futuro. Amen.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 De SS. Bavone et Landoaldo et aliis, quorum corpora olim in Bavonensi monasterio quieverunt, vide Fastos nostros Belgicos. De SS. Bavone et Landoaldo et aliis, quorum corpora olim in Bavonensi monasterio quieverunt, vide Fastos nostros Belgicos. Ut ipsi vidimus. Nota aetatem scriptoris Athelbaldi abbatis. Obiit autem Macarius anno 1012. Meldrada, vulgo Meldert, vicus dioecesis Mechliniensis sub decanatu Thenensi prope Hougardiam. Celebris hic est cultus S. Ermelindis virginis, de qua vide Molanum in Natalibus SS. Belgii, et Fastos nostros ad diem 29 Octobris. Renerus, seu Raginerius, Hannoniae comes. Rodenborch, hodie Ardenbourg, munitum Flandriae oppidum, quod nunc est in potestate a catholica Hollandorum. Fuit illic olim capitulum canonicorum B. Mariae et S. Bavoni sacrum. Litteras habes fundationis in supplemento Diplomatum Miraei. Sualmis, hodie Municx-Swolmen, pagus in comitatu Alostano ac dioecesi Mechliniensi, sub decanatu Rothnacensi. Ejus patronatus hodieque spectat ad episcopum Gandavensem, velut successorem abbatis Bavoniani. Decima vero pertinet ad capitulum cathedrale Gandevense, quod facta saecularisatione ex abbatia S. Bavonis anno 1536 exortum est. Papenghem, hodie Papinghem. Vicus sub parochia de Ulierzcele, in comitatu Alostano, dioecesis Mechliniensis, et decanatu Oirdegemiensi, ubi patronatum itidem gerit episcopus Gandensis. Gisensela, hodie Gyseele. Parochia sub eodem decanatu Oirdegemiensi, et eodem patronatu. Waterlos. Patrimonium S. Bavonis, parochia Gallo-Flandriae in episcopatu Tornacensi ac decanatu Helciniensi. Ejus patronatus hodieque spectat ad episcopum Gandavensem. Buchoult, hodie Bouchout. Parochia dioecesis Antuerpiensis, haud procul Antuerpia, olim dicta Bacwalde, (cujus mentio facta est in testamento S. Willebrodi cod. donat. Piar., cap. 8) , hinc sub patronatu abbatis S. Bavonis Gandav., hodie vero episcopi Gandavensis. Selleca, hodie Zellich, parochia dioecesis Mechliniensis, Bruxellas inter et Alostum: ejusdem patronatus ut supra.

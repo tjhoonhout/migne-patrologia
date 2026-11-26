@@ -1,17 +1,17 @@
 ---
-id: pl.118.427
-sigla: pl.118.life-of-willehad
+id: pl.118.427.la
+work: pl.118.427
 title: "Life of Willehad"
-work: "Life of Willehad"
 creator: "Ansgar of Hamburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 118"
+authority-type: father
+edition: "PL 118"
 columns: "118"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/427.xml)"
 status: current
-anchors: "sigla.reference — {#pl.118.colN}"
+anchors: "migne-column — {#pl.118.colN}"
 ---
 
 # Life of Willehad
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.118.colN}"
 **Author**: Ansgar of Hamburg  
 **Series**: PL 118  
 **Columns**: 118  
-
 [118] {#pl.118.118}
 Vita Willehadi
 VITA SANCTI WILLEHADI EPISCOPI BREMENSIS PRIMI, Auctore sancto Anschario. (Mabill. Annal. Bened. tome IV.)
@@ -254,5 +253,5 @@ Fuerunt praetera multi causa recuperandae salutis ad eumdem locum properantes, m
 Verum nos, ne prolixior narratio onerosa fiat legentibus, haec et alia multa intermisimus, quae tamen plurimorum ore vulgata in populis habentur. Corpus autem ipsius sancti, quod jam tunc a loco requietionis suae in alteram translatum fuerat basilicam, nos cum maxima fidelium turma ac cleri innumerabilis conventu exinde sublatum feretroque impositum, magis populorum vocibus in laudem Dei ac beati viri concrepantibus, die depositionis illius in nova quam tunc dedicavimus, collocavimus basilica: ubi honorifice compositum, magnifice postmodum atque innumeris claruit virtutum indiciis, et de die in diem meritis beati viri multiplicia inibi crescunt miraculorum signa. Agitur autem dies depositionis ejus simul et translationis corporis VI Idus Novembris, ad laudem et gloriam nominis Domini Jesu Christi, qui cum Patre et Spiritu sancto unus et verus Deus vivit et dominatur per immortalia saecula saeculorum. Amen.
 
 
-[118] {#pl.118.118}
+[118] {#pl.118.118.2}
 Philippus Caesar hinc numerat caput primum, eamdemque capitulorum seriem producit usque ad finem libri de Miraculis. Rectius quam apud Joannem a Leidis Alachart, apud Surium corrupte Alachintum. Is apud Turgotum in lib. II de Ecclesia Dunelmensi, cap. 4, et apud Simeonem Dunelmensem, de Regibus Anglorum, Alchred Moloni anno 865 in regnum Northanumbrorum successisse memoratur: nono autem anno regni, fraude suorum primatum, exsilio imperium mutavisse. Hinc tempus quo Willehadus in Frisiam trajecit expendendum. De oppido Docken ad Burdinem amnem, dictum in Vita S. Bonifacii ad annum 754. Paulo ultra Burdinem visitur fluvius Lavica, de quo infra. Exordium praedicationis S. Willehadi in Frisia desumit Adamus ab anno martyrii S. Bonifacii, id est ab anno 754: siquidem Willehadum tam in Frisia quam in Saxonia per annos triginta quinque hoc munus obiisse affirmat. Verum serius in Germaniam profectus est Willehadus, ut patet ex Alchredi principatus initio, cujus assensu e patria discessit. Surius edidit fluvium Lavinca. Liudgerus episcopus dicitur a Carolo Magno doctor constitutus in gente Fresonum ab orientale parte fluminis Labeki, super pagos quinque, quorum haec sunt vocabula Hugmerchi, etc.; qui pagus non alius videtur quam Humarcha hic. Fluvium Lavicam seu Laubacum, vernacule Lawers nunc vocant, etiam Joannes a Leidis in Chronici Belgici lib. IV, cap. 7, ubi de S. Willehado: qui et Humarcham Hucmerk interpretatur. Sortium usum Germanis maxime familiarem fuisse docet Tacitus de Germanis, quod Adamus ad Saxones praecipue trahit. Lege Acta S. Willibrordi et S. Wilframni episcoporum. Joannes a Leidis: Posthaec venit in Trentoniam, id est Drenterlant: qui locus hodie quoque Drente dicitur, teste Philippo Caesare. Phylacteria vocant antiqui reliquiarium e collo dependens. Quanquam etiam capsa et chrismarium eodem sensu leguntur in Vita S. Wilfridi episcopi, ad annum 709. Philippus putat esse tractum illum trans Visurgim Saxonicum, qui jam Verdensem et Bremensem episcopatus habet. Confer diploma Caroli Magni supra. (Vide Patrologiae tom. XCVII.) Anno 780 id refert Eginhardus, qui omnium orientalium partium Saxones ait Carolo Magno occurrisse ad Obacrum fluvium, ubi maxima eorum multitudo in loco qui Horheim appellatur, solita simulatione baptizata dicitur: non quod omnes, sed quod ex iis multi baptismum ficte susceperint. Exstat hujus argumenti epistola Adriani papae ad Carolum Magnum ordine 80 in codice Carolino (Vide ibid.) . Id est in monasterium Asternacense, recentioribus Epternacense. Adamus: « Ipse Willehadus cum Liudgero Romam venit, ubi sanctissimi papae Adriani consolatione relevati, Liudgerus in montem Casinum recessit ad confessionem sancti Benedicti; Willehadus in Galliam ad sepulcrum sancti repedavit Willebrordi. Itaque biennio uterque reclusi, contemplativae vitae operam dabant. » Legesis Acta sancti Willibrordi et sancti Liudgeri. Eresburg, Saxoniae oppidum ad Wiseram fluvium, Carolo Magno frequentatum. Nimirum anno 785, testante Eginhardo, qui Witikendum in Attimaco villa Campaniae Rhemensis baptizatum fuisse tradit. Adamus regni Caroli annum 18 recte notat. Lege ea de re epistolam Adriani papae ad Carolum Magnum in tomo III Hist. Franc., quae est ordine 91 inter pontificias. Eumdem signat diem Carolus Magnus in diplomate superius adducto. Annum vero 787 statuer necesse est, tum quia Willehadus ordinatus est episcopus post annos septem, quam in Saxoniam directus est a Carolo, ex auctoris sententia infra, directus est autem ineunte anno 780, supra cap. 5, tum quia exacto praelaturae biennio mortuus est anno 789. Certe hanc ordinationem Chronicon Moisacense reponit anno 787, his verbis: « Beatus Wlradus (legendum Wilhadus) ordinatus est episcopus in Idibus Julii super Wimoda, et super Kiusleri, et Asterga, et Cara, vel Sordedi, et Wangia: et ibi docuit verbum Dei, et baptizavit eos in primis. » Rustri, Frisiae orientalis seu comitatus Embdeni populi, medio sinu Jada appellato dividuntur in partes duas, e quibus qui eis Jadam Rustri et Rustringi; qui trans Jadam Buljadae, id est trans-Jadani, Stadlandi, Stedingii cognominantur. Asterga vero comitatui Embdano inclusa, Ostringa vulgo dicitur. Lege Ubbonis Emmii librum II Rerum Frisicarum. En Willehadus ante episcopalem consecrationem dictus est episcopus, nimirum ob episcopalia munia, praedicationem scilicet, baptismi collationem, presbyterorum variis in locis institutionem, et alia id genus. Hinc argumentum sume cur sancti complures, praecipue in Belgio, episcopi dicantur, qui tamen nusquam consecrati sunt episcopi. Anno proinde 789, qui littera Dominicali D praeditus erat. In textu Plecateshem. Adamo in villa Pleccazzem quae sita est in Rustris. Surius edidit Bleckensee, nunc loco haeret nomen Plexem. Et est ibi in Visurgi infra Bremam et novum eorum portum Fegesack secura navium statio, inquit Philippus Caesar. Anno eodem 789, post octo dies quam Bremensem ecclesiam dedicaverat, supra cap. 9. Confer caput 1 libri de Miraculis. Et tamen in ms. Choronico Saxonico ejus obitus reponitur anno 790. Corpus ejus, inquit Adamus, Bremam deportatum, in basilica S. Petri quam ipse aedificavit, sepultum est. In Chronico Saxonico eam ecclesiam VI Idus Novembris, die Dominico dedicasse memoratur. Huc spectant Adami haec verba ex lib. I, cap. 19: « Villericus tres Bremae erexit ecclesias, quarum primam, scilicet domum S. Petri, de ligno lapideam fecit, et corpus S. Villehadi exinde translatum, in orientali quod fecit oratorio recondidit. Narrantque posteri hoc factum pro timore piratarum, qui propter virtutem miraculorum confessoris nostri corpus auferre maluerunt. » Unwanus archiepiscopus capellam S. Willehadi combustam reparasse dicitur. Eumdem calculum praefert Adamus, hoc addito: « Praedicavitque tam Fresis quam Saxonibus post martyrium S. Bonifacii omnes annos triginta quinque. Obiit autem senex et plenus dierum in Fresia, in villa Plecazze, quae sita est in Rustris. » Variant editi in verbis. Hic desinit codex Corbeiensis.

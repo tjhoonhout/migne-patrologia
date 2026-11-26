@@ -1,17 +1,17 @@
 ---
-id: pl.002.2391
-sigla: pl.2.on-the-execrable-gods-of-the-gentiles
+id: pl.002.2391.la
+work: pl.002.2391
 title: "On the Execrable Gods of the Gentiles"
-work: "On the Execrable Gods of the Gentiles"
 creator: "Uncertain author (Tertullian?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2391.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # On the Execrable Gods of the Gentiles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Uncertain author (Tertullian?)  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 De execrandis diis gentium
 EX LIBRIS TERTULLIANI DE EXECRANDIS GENTIUM DIIS FRAGMENTUM ERUTUM E BIBLIOTHECA VATICANA, A JOSEPHO MARIA SUARESIO AVENIONENSI.

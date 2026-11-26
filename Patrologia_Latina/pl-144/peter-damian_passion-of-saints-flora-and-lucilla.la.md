@@ -1,17 +1,17 @@
 ---
-id: pl.144.7595
-sigla: pl.144.passion-of-saints-flora-and-lucilla
+id: pl.144.7595.la
+work: pl.144.7595
 title: "Passion of Saints Flora and Lucilla"
-work: "Passion of Saints Flora and Lucilla"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 144"
+authority-type: father
+edition: "PL 144"
 columns: "144"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7595.xml)"
 status: current
-anchors: "sigla.reference — {#pl.144.colN}"
+anchors: "migne-column — {#pl.144.colN}"
 ---
 
 # Passion of Saints Flora and Lucilla
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.144.colN}"
 **Author**: Peter Damian  
 **Series**: PL 144  
 **Columns**: 144  
-
 [144] {#pl.144.144}
 Passio SS. Florae et Lucillae
 PASSIO SANCTARUM VIRGINUM FLORAE ET LUCILLAE. (29 Julii.) Cum adnotationibus Guillelmi Cuperi S. J.
@@ -81,5 +80,5 @@ Ab oppido igitur sanctae Florae et religiosis comitibus abeuntes iter prosequeba
 11 Monasterium vero anno Domini millesimo centesimo nonagesimo tertio per factiones Aretinorum Ghelfas et Ghibellinas dirutum est. Qua 507 desolatione peracta, cum sanctis reliquiis translatum est in urbem Aretii, ubi usque hodie virgines sanctae magna populi veneratione coluntur. Castrum vero postea, anno Domini millesimo centesimo nonagesimo sexto, propter easdem factiones, dirutum est regnante Domino nostro Jesu Christo, qui vivit et regnat in saecula saeculorum. Amen.
 
 
-[144] {#pl.144.144}
+[144] {#pl.144.144.2}
 Exstant in t. VII Julii Bollandiani. Hinc colligo hanc narrationem in annua harum virginum festivitate institutam esse 2 . Non exprimitur utrum haec historia tunc fuerit scripta, vel traditione duntaxat accepta. Vide quae de simili Petri Damiani textu in commentario praevio num. 30 dixi. Antoninus Pius ab anno Christi 138 usque ad 161 Romanum imperium tenuit, ut in commentario praevio n. 7 dictum est. Patria hujus reguli in tribus manuscriptis actorum apographis siletur, ut in commentario praevio observavimus. Depopulatio ea facile intelligi potest juxta ea quae in commentario praevio num. 48 vel 62 notavimus. Hic ditio istius dynastae vocatur regnum, etsi Dinus ex actis Aretinis ob eam vocem omissam argumentetur, et nomen regis mitiget, ut in commentario praevio n. 42, videri potest. Similia divinae gratiae miracula in sacra Scriptura et historia ecclesiastica adhuc occurrunt. Ne his imperatoribus, quorum nomina hic luxata aut transportata sunt, vide Tillemontium, tom. II Hist. imperat., pag. 562 et sequentibus. Ubique occurrit ille urbis praefectus Helius, quamvis martyrium harum virginum tempore multum diverso a quibusdam collocetur. Addita haec prorsus sunt de ruina monasterii et castri sanctae Florae.

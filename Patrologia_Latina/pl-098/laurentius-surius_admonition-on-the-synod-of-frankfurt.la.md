@@ -1,17 +1,17 @@
 ---
-id: pl.098.8463
-sigla: pl.98.admonition-on-the-synod-of-frankfurt
+id: pl.098.8463.la
+work: pl.098.8463
 title: "Admonition on the Synod of Frankfurt"
-work: "Admonition on the Synod of Frankfurt"
 creator: "Laurentius Surius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8463.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Admonition on the Synod of Frankfurt
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Laurentius Surius  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Admonitio
 DE SYNODO FRANCOFORDIENSI FRANCISCI LAURENTII SURII AD LECTOREM ADMONITIO.(Ex Mansi, ampl. Coll. conc.)

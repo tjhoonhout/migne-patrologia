@@ -1,17 +1,17 @@
 ---
-id: pl.162.6200
-sigla: pl.162.notice-on-john-the-deacon-of-saint-ouen
+id: pl.162.6200.la
+work: pl.162.6200
 title: "Notice on John the Deacon of Saint-Ouen"
-work: "Notice on John the Deacon of Saint-Ouen"
 creator: "John the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6200.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Notice on John the Deacon of Saint-Ouen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: John the Deacon  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Notitia
 NOTITIA HISTORICA ET LITTERARIA( Hist. litt. de la France, X, 262)
@@ -33,5 +32,5 @@ Si le moine Jean est auteur du troisième de ces discours, comme le P. Pommeraye
 Il ne faut point séparer du moine Jean, Ambroise, religieux de la même abbaye, qui employa sa plume a célébrer en prose et en vers I' illustre sainte Agnès, vierge et martyre. Cette vie se trouve dans le même manuscrit qui contient les ouvrages du moine Jean, et est écrite du même caractère; ce qui donne lieu de croire que ces deux auteurs ont vécu dans le même temps. Le P. Pommeraye le conjecturs ainsi 4 .
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Conc. t. X, p. 872; Ord. Vit. Hist. l. XII, p. 863. Thes. anecd. III, p. 1669 et seq. Boll. 24 Aug., p. 820, 824. Pomm. Hist. de saint Ouen, p. 539.

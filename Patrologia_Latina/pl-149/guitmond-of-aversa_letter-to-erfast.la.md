@@ -1,17 +1,17 @@
 ---
-id: pl.149.5435
-sigla: pl.149.letter-to-erfast
+id: pl.149.5435.la
+work: pl.149.5435
 title: "Letter to Erfast"
-work: "Letter to Erfast"
 creator: "Guitmond of Aversa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5435.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Letter to Erfast
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Guitmond of Aversa  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Epistola ad Erfastum
 GUITMUNDI EPISTOLA AD ERFASTUM.(GALLAND., Veterum Patrum Bibliotheca, XIV, 240.)
@@ -90,5 +89,5 @@ XIV. Quisquis sane haec fidei processibus actus prout desuper datur, Deo jam nun
 XV. Porro si quis aeternitatis malit violentus esse discussor, nec facile Deum aut sine numero trinum, aut in personis sine interpositione, vel admistione alicujus rei distinctum, aut sine extensione credat aeternum, vel sine loco et situ totum ubique praesentem, vel omnino sine quantitate magnum, sine qualitate bonum, sine motu omnia facientem, sine passione omnia sustinentem, sine complexu omnia continentem, audiat iste quod scriptum est: Ne quaesieris quae ultra te sunt; et ea quae facta sunt potius admiretur, respondeatque sibi qua potentia haec omnia de nihilo prodierunt. Non enim sua, quae nulla erat. Si ergo Dei quomodo ea quae nihil omnino erant, Dei praecipientis ut fierent imperium persenserunt? Aut certe cum non esse et esse simul non potuerunt, quo medio de altero ad alterum transierunt? Aut si forsitan de mundi principio agere renuit, quia necdum erat, de singulis quae quotidie in promptu fiunt, quaerat ortus, crementa, variationes, defectusque eorum, quomodo aut cur hoc vel illo potius modo eveniant, alta mente consideret. Quod si forte in minimis subtiliter pervestigando succumbit, cognovitque experimento veram esse sapientissimi Salomonis sententiam, dicentis: Cunctae res difficiles quae in terris sunt, et quae in prospectu sunt, invenimus cum labore; quae in coelis sunt quis scit, nisi tu dederis sapientiam, et miseris sanctum Spiritum tuum de altissimis? desinat gigantea protervia coelum petere, et credendo humiliter quod . . . . . . . .
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 Ex Patris porro. Ediderat Acherius: nulla pars est: nam primum pr. inc. est: nec . . . . . ipse composuit. Item nec . . . . . et in Patre est ex Patris. Porro unitate, etc. Operator sint. Forte, ut unus operatur sunt, ita et in operationis effectu non differunt. Propter. Lego praeter.

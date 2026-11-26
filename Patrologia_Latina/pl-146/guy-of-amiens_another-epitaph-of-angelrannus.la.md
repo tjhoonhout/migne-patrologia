@@ -1,17 +1,17 @@
 ---
-id: pl.146.5370
-sigla: pl.146.another-epitaph-of-angelrannus
+id: pl.146.5370.la
+work: pl.146.5370
 title: "Another epitaph of Angelrannus"
-work: "Another epitaph of Angelrannus"
 creator: "Guy of Amiens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5370.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Another epitaph of Angelrannus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Guy of Amiens  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Alterum epitaphium Angelranni
 EJUSDEM GUIDONIS VERSUS DE EODEM.

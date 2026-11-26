@@ -1,17 +1,17 @@
 ---
-id: pl.106.8295
-sigla: pl.106.epistle
+id: pl.106.8295.la
+work: pl.106.8295
 title: "Epistle"
-work: "Epistle"
 creator: "Sergius II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 106"
+authority-type: father
+edition: "PL 106"
 columns: "106"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8295.xml)"
 status: current
-anchors: "sigla.reference — {#pl.106.colN}"
+anchors: "migne-column — {#pl.106.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.106.colN}"
 **Author**: Sergius II  
 **Series**: PL 106  
 **Columns**: 106  
-
 [106] {#pl.106.106}
 Epistola
 EPISTOLA SERGII PAPAE II AD EPISCOPOS TRANSALPINOS De praelatione Drogonis vicarii sedis apostolicae.

@@ -1,17 +1,17 @@
 ---
-id: pl.075.6983
-sigla: pl.75.preface
+id: pl.075.6983.la
+work: pl.075.6983
 title: "Preface"
-work: "Preface"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 75"
+authority-type: father
+edition: "PL 75"
 columns: "75"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6983.xml)"
 status: current
-anchors: "sigla.reference — {#pl.75.colN}"
+anchors: "migne-column — {#pl.75.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.75.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 75  
 **Columns**: 75  
-
 [75] {#pl.75.75}
 Praefatio
 DE TRIPLICI VITA SEU HISTORIA S. GREGORII MAGNI HIC EXHIBITA, PRAEFATIO.
@@ -30,7 +29,7 @@ III. Mirum sane tot in Codicibus desiderari nomen Pauli Diaconi, germani scilice
 Verum etsi Pauli nomen in omnibus Codicibus dissimularetur et subticeretur, nihilominus aliunde constaret certissime non alium fetus hujus parentem esse quam Paulum Diaconum. Sane meminit ipse in lib. III de gestis Langobardorum, cap. 25 Vitae sancti Gregorii a se descriptae, his verbis: Ideo de beato Gregorio plura dicere omittimus, quia jam ante aliquot annos ejus Vitam, Deo auxiliante, texuimus. Porro hanc eamdem esse quam prae manibus habemus, dubitare non licebit ipsam conferenti cum alia quae, nemine diffitente, Joannis est Diaconi. Hic cum esset monasterii Casinensis, in quo Paulus quoque militarat, alumnus et monachus, ac ipso tantum octoginta circiter annis junior, non potuit ignorare quae et qualia de sancto Gregorio a Paulo elucubrata fuerant. At lib. IV, cap. 99, laudat Pauli opus, commemorato prius honorificentissime ipsius nomine, allatisque ipsissimis ejus verbis quae num. 30, leguntur. En luculentum Joannis testimonium: Cujus nimirum venerabile meritum quousque mundi hujus orbita volvitur, ut cum Paulo viro disertissimo fatear, semper accipiet incrementum, quia ipsius sine dubio gratiae ascribitur, vel quod Anglorum Ecclesia nova semper sobole fecundatur, vel quod illius doctrinis per orbem universum multi per peccatum elongati ad Christi clementiam revertuntur; vel quod boni quique ipsius suasionibus inflammati, coelestem patriam desideranter inquirunt. Haec si attentius legissent doctissimi viri, non praemisissent huic Vitae: Auctore anonymo, sed synchrono.
 
 
-[0039] {#pl.75.0039}
+[39] {#pl.75.39}
 IV. At, inquies, quicunque sit hujus Vitae scriptor, quaedam de sancto Gregorio profert, quae asseverat sibi narrata ab ejusdem sanctissimi Patris familiarissimo, haud dubie a Petro Diacono ipsius Notario: Denique, inquit num. 28, a fideli et religioso viro, et huic nostro Patri . . . . valde familiarissimo, fideliter post obitum ejus nobis narratum didicimus, etc. Proindeque vixit saltem ineunte saeculo VII, superatque ad minimum integro saeculo cum dimidio Paulum hunc Diaconum. Non dissimulandum his in verbis explicandis nonnihil difficultatis occurrere. At cum plurima, eaque invictissima suppetant aliunde quae contrarium probent argumenta, dicendum videtur Paulum Diaconum hic uti modo loquendi non insolenti, quando Scriptoris alicujus testimonium in medium adducimus; ut cum dicitur: Ab Augustino didici, nobis narrat Chrysostomus, aut quid simile. Praeterea in Cod. Belvacensi, et in vetustiori Gemeticensi non legitur: nobis narratum, sed simpliciter, narratum; cujus voculae nobis rejectione difficultas omnis tollitur. At de his consule Mabillonium, tom. I Analect., pag. 319, ubi in hoc argumentum latius excurrit. Nunc de Paulo Diacono, quandoquidem ipsum hujus Vitae scriptorem esse constat, operae pretium est pauca hoc loco addere.
 V. Is gente Langobardus, patria Forojuliensis 2 fuit, Aquileiensis Ecclesiae Diaconus, et Desiderii ultimi Langobardorum regis notarius aut Cancellarius. Genus suum ipse describit lib. IV de Gestis Langobardorum, c. 39. Patrem habuit Warnefridum, a quo Paulus Warnefridi cognominatus est. Victo rege Desiderio, Paulus inter nobiles captivos a Carolo magno Francorum rege abductus fuit, apud quem (ut erat litteratorum omnium cultor Carolus) propter singularem prudentiam et eruditionem, magno aliquandiu in honore fuit. Verum cum arctioris amoris et fidei erga Desiderium suspectior esset, in Diomedeam insulam est deportatus, unde ad Arichim Beneventanum principem Desiderii regis generum profugit; quo mortuo, monachum in Casinensi monasterio induit. Scripsit de Gestis Langobardorum libros sex, in quibus non raro sancti Gregorii meminit, sed praesertim lib. III, cap. 25, testatur ipsius Vitam a se jam contextam et elucubratam. Edidit praeterea historiae Miscellae libros viginti quatuor, ex quibus, inquit Vossius, lib. II de Hist. Lat., c. 30, primi undecim libri iidem sunt ac decem Eutropii; aliqua subinde de suo addidit Paulus, ut Adalbergae Desiderii filiae et Arichisi ducis uxori morem gereret. Exinde Eutropium continuat Paulus, cujus sunt quinque qui sequuntur libri; residui octo a Landulpho Sagace additi creduntur, ex Theophane praesertim, vel potius ex Anastasio Bibliothecario Theophanis interprete. Caetera opera Pauli, sive quae exstant, sive deperdita commemorat Guillelmus Cave in scriptorum Eccles. historiae litterariae saeculo VIII, ubi tamen labitur vir doctus, assignans quatuor libros de Vita sancti Gregorii papae, quos dicit in lucem editos a Joanne Mabillonio, saeculo I Bened.
 VI. Floruit Paulus saeculo VIII labente. Quo praesertim tempore Vitae sancti Gregorii scribendae operam navarit vix assignari potest; ipsum Romae tunc habitasse, inde manifestum est, quod semper de Roma loquens praemittat pronomen demonstrativum haec, hanc. Sic orditur suam historiam: Gregorius hac urbe Romana. Et paulo post, num. 2: Ut quamvis hic eo tempore potissimum florerent studia litterarum, nulli in urbe hac putaretur esse secundus. Num. 4, septimum (monasterium) intra urbis hujus muros instituit. Et sic deinceps constanter usque ad voluminis umbilicum loquitur. Has quidem particulas expunxit Gussanvillaeus, sed vitiose, cum in omnibus Mss. tum a Bollando et Mabillonio, tum a nobis post ipsos perlectis, qui sane sunt plurimi, reperiantur.
@@ -43,7 +42,7 @@ XII. Quod spectat ad sancti Gregorii Vitam, de qua sola hic agendum, ipsam contu
 XIII. Praeter Pauli et Joannis Diaconorum lucubrationes adjicienda duximus quaedam selecta veterum testimonia de sancto Gregorio. Nullas autem alias Vitas ex integro scriptas inter antiqua monumenta reperire potuimus. Inter opera Venerabilis Bedae ἀνέκδοτα recenset quidem Guillelmus Cave Vitam sancti Gregorii quam ait manuscriptam exstare in bibliotheca collegii Mertonensis. Ejus porro visendae desiderio accensi, rogavimus nostrum Mabillonium ut a viro doctissimo Th. Gals amico suo in litteratos omnes benefico impetraret consuli laudatum Codicem, et cum Pauli opusculo de sancti Gregorii Vita conferri. Non solum id praestitit vir officiosissimus, sed etiam ad nos misit excerpta quaedam tum ex primis Ms. periodis: Gregorius hac urbe Romana Patre Gordiano, matre vero Silvia, etc., usque nulli in hac urbe putaretur secundus; tum ex fine totius operis ab his verbis: haec breviter de vita beati Gregorii dicta sunt, etc., usque sepultus vero est in ecclesia beati Petri apostoli ante secretarium, die IV Iduum Martiarum. Praestante Domino nostro Jesu Christo qui cum Patre, etc. Et ex his clare intelleximus quod prius subodorabamur, hunc bibliothecae Mertonensis Codicem nihil aliud quam Pauli lucubrationem exhibere. Hoc loco integram optimi viri Thomae Gals epistolam subjicere operae pretium duximus, quae benefici ejus in nos animi insigne est argumentum.
 
 
-[0041] {#pl.75.0041}
+[41] {#pl.75.41}
 Viro optimo pientissimoque D. D. Joanni Mabillonio Th. Gals S. P.
 Tuas per Gannovium jucundissimas et expectatissimas accepi. Continuo ad Oxonienses de Vita sancti Gregorii scripsi. Longa interposita mora haec de Vita illa recepi. Moneo, quod tamen te monuisse non opus erit, haec ad Paulum Diaconum videri referenda; is πατὴρ τοῦ λογοῦ, uti ex Surio colligo. Totum opusculum in Ms. Oxon. coll. Mertonensis decem explicatur foliis. Si tibi ejus aliquid desiderium subeat, curabo eo fruaris. Sane decet me memorem semper esse tuorum multorum in me meritorum, et libentissime pro viribus et facultatibus tibi tuisque inservirem. Quare rem mihi gratissimam feceris, si quem e tuis amicis huc aliquando tendentem ad me destines, ut saltem de tua valetudine et vita prospera subinde audiam, qua quidem re nihil mihi laetius contingere potest. Vale.
 Nobilis adolescens Spencerus Compton, qui jam cum legato nostro apud vos agit, te brevi meo nomine salutabit.
@@ -53,5 +52,5 @@ Initio capitum fere semper duo annotantur anni, v. g., an 590 et 591, quia nimir
 Caeterum de utilitate elucubrati a nobis operis praefari superfluum foret; cum in Vita maximi hujus Ecclesiae doctoris omnia fere quae ad historiam illorum temporum sive sacram sive profanam spectant exponantur, summa evangelicae doctrinae capita confirmentur, contineatur omnis ecclesiastica disciplina, vitae Christianae praecepta, imo certissimae sublimioris perfectionis regulae tradantur, ex quibus profectum sumere possunt non solum oves gregis Christi, sed etiam Pastores. Haec, studiose Christiane, lege in otio, sed non otiose; et tibi apponentibus improbi laboris fructus optimos bene precare.
 
 
-[75] {#pl.75.75}
+[75] {#pl.75.75.2}
 Erravit calamus Paulum pro Petro scribens. Omissum etiam incaute supra nobis ante narratum, conjicimus, quia loco assignato, scilicet n. 26, legitur, nobis narratum. Vide monumenta veteris Antii, ubi agitur de Colonia Forojuliensi, auctore Philippo a Turre Romae, 1700.

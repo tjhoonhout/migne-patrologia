@@ -1,17 +1,17 @@
 ---
-id: pg.020.306
-sigla: pg.20.ecclesiastical-history-prefaces-preface-by-valesius-petrus-d
+id: pg.020.306.grc
+work: pg.020.306
 title: "Ecclesiastical History — Prefaces (Preface by Valesius; Petrus de Marca)"
-work: "Ecclesiastical History — Prefaces (Preface by Valesius; Petrus de Marca)"
 creator: "Eusebius of Caesarea"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 20"
+authority-type: father
+edition: "PG 20"
 columns: "7–43"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/306.xml)"
 status: current
-anchors: "sigla.reference — {#pg.20.colN}"
+anchors: "migne-column — {#pg.20.colN}"
 ---
 
 # Ecclesiastical History — Prefaces (Preface by Valesius; Petrus de Marca)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.20.colN}"
 **Author**: Eusebius of Caesarea  
 **Series**: PG 20  
 **Columns**: 7–43  
-
 [7] {#pg.20.7}
 
 

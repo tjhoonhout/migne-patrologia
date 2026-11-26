@@ -1,17 +1,17 @@
 ---
-id: pl.008.6758
-sigla: pl.8.on-the-generation-of-the-divine-word
+id: pl.008.6758.la
+work: pl.008.6758
 title: "On the Generation of the Divine Word"
-work: "On the Generation of the Divine Word"
 creator: "Marius Victorinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8–1036C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6758.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # On the Generation of the Divine Word
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Marius Victorinus  
 **Series**: PL 8  
 **Columns**: 8–1036C  
-
 [8] {#pl.8.8}
 De generatione Divini Verbi
 VICTORINI LIBER DE GENERATIONE DIVINI VERBI, AD CANDIDUM ARIANUM.
@@ -159,7 +158,7 @@ II.-- Omnipotens. Mabill., omnipotens potentia.
 Et praestat per ineff. gener. Haec Mabill. pag. 22, quae desunt in Orthodox. pag. 462.
 
 
-[1021C] {#pl.8.1021c}
+[1021C] {#pl.8.1021c.2}
 Totum. Hanc vocem addimus ex Mabill. Et mox ex eodem, Jesus autem ipsum hoc totum ὀν.
 Omnimodis. Sic Mabillon. At Orthodox. omnibus, minus recte. Mox pro τέλεον sive τέλειον habet Mabill. perfectum. Et paulo post, hic est filius, hic omnis λόγος, praecedentibus omissis.
 Vere. Mabill. vera.
@@ -175,7 +174,7 @@ Eorum, etc. Mabill., eorum quia sunt causa ὂν appellare. Rectius quidem, ut v
 Supremum, etc. Sic Mabill. quem sequi maluimus. Orthodox. vero ita: Super ὂν igitur Deus est; et juxta ea super quae omnia est μὴ ὂν Deus dicitur: non per privationem ejus universi quod sit, sed ut aliud ὂν ipsum quod est μὴ ὂν, juxta τοῦ μὴ ὄντος, τὰ μὴ ὄντα, καὶ μὴ ὄντα, καὶ μὴ ἀληθῶς μὴ ὄντα.
 
 
-[1022C] {#pl.8.1022c}
+[1022C] {#pl.8.1022c.2}
 V.-- Verum est igit. Heic in Orthodox. sub finem pag. 462, plura occurrunt perperam transposita, quae spectare noscuntur ad § 9, ut ad eum locum monebimus. Recte vero procedunt omnia in edit. Mabill. ubi quae hoc loci leguntur, extant pag. 22; in Orthodox. autem pag. 463, circa medium.
 
 
@@ -187,7 +186,7 @@ Effectionem. Hanc Mabill. lectionem alteri Orthodox. effectorem praetulimus.
 Alia quae non vere non sunt. Ita edit. Mabill. μὴ ἀληθῶς μὴ ὄντα, ut infra ipsemet auctor. Orthodox. alia quae non vere sunt. Mox Mabill. minus recte: Ad illa--non recepit esse.--Juxta enim quod est esse, et aliquo modo esse plenitudo.
 
 
-[1023C] {#pl.8.1023c}
+[1023C] {#pl.8.1023c.2}
 Τῆ μόνη ἐμφάσει existente. Mabill., sola emphasi existentiae.
 Subjectionem. Orthodox., subjectio. An subjectum?
 
@@ -228,7 +227,7 @@ X.-- Conversibilem. Hanc vocem omittunt Orthodox.
 Quae. Forte quod scripsisset alius quam Victorinus. Paulo post Mabill. Et sunt primae qualitates, ignis, aer, aqua, terra, ipsa secundum se sine commixtione.
 
 
-[1026C] {#pl.8.1026c}
+[1026C] {#pl.8.1026c.2}
 Unione. Sic ex Mabillon. pro unius Orthodox.
 Non potest enim esse qualitas. Ista quae habet Mabillon. desunt in Orthodox. fortasse ob repetitum qualitas.
 Eadem sit substantia--et ὕλη. Mabillon. heic deserimus, apud quem sic: eadem ipsa sit substantia et animae et ὕλη, fortasse ὕλης.
@@ -258,7 +257,7 @@ A nullo? sed quomodo? Mabillon. A nullo igitur. Et quomodo Deo? Paulo post, τ�
 Quod enim, etc. Mabillon. Quid enim supra ὂν primo (sic) est? absconditum ὂν est. Mox in generatione est.
 
 
-[1028C] {#pl.8.1028c}
+[1028C] {#pl.8.1028c.2}
 Causa est et τοῦ ὄντος, etc. Heic Mabillon. lectionem expressimus. Orthodox. omissis causa est, sic: et τοῦ ὄντος. In generatione quippe: cum super τὸ ὂν sit, vicinus, cum sit τῶ ὄντι, et pater ejus et genitor.
 
 

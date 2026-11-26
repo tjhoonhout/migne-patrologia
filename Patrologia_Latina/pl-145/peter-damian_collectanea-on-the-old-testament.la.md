@@ -1,17 +1,17 @@
 ---
-id: pl.145.7532
-sigla: pl.145.collectanea-on-the-old-testament
+id: pl.145.7532.la
+work: pl.145.7532
 title: "Collectanea on the Old Testament"
-work: "Collectanea on the Old Testament"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
+authority-type: father
+edition: "PL 145"
 columns: "145"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7532.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # Collectanea on the Old Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.145.colN}"
 **Author**: Peter Damian  
 **Series**: PL 145  
 **Columns**: 145  
-
 [145] {#pl.145.145}
 Collectanea in Vetus Testamentum
 COLLECTANEA IN VETUS TESTAMENTUM EX OPUSCULIS B. PETRI DAMIANI AB ANONYMO ILLIUS DISCIPULO EXCERPTA CURA ET STUDIO DOMNI CONSTANTINI CAJETANIEX MS. CODICE SUAE BIBLIOTHECAE ANICIANAE PRIMUM EVULGATA.
@@ -30,35 +29,35 @@ CAJETANI PRAEFATIO.
 Habent hoc, lector optime, catholicorum Patrum scripta praecipuum, quod in iis, tanquam in amoenissimis hortis, sacrarum flores passim redolent Scripturarum: in quibus postea colligendis, et in ordinem redigendis, posterorum non sine laude exercentur ingenia. Sic ex Augustino doctore gravissimo ac sanctissimo, Beda noster, vir etiam non minus religione quam doctrina insignis ac sanctitate clarus, Epistolas Pauli interpretatus, quae ille sparsim multis in locis dixerat, miro ordine in unum volumen congessit. Non aliter S. Paterius, episcopus Brixiensis, et Alulphus etiam monachus, ambo Benedictini, quae ex Magni Gregorii scriptis quae ad sacrarum litterarum explicationem pertinebant, selegerant, in posterorum gratiam promulgarunt. Taceo reliquos, qui pari cura et non dissimili industria idem ex aliorum operibus praestiterunt. Horum igitur exemplum secutus quidem S. Petri Damiani discipulus, et in ejus scriptis multum, ut apparet, versatus, ex iis quemdam quasi centonem locorum sacrae Scripturae contexuit et elaboravit. Hoc autem opus, ut ex inscriptione liquet, Damiano abbati, ipsius sanctissimi cardinalis episcopi Damiani ex sorore nepoti, ad quem duae exstant ejusdem beatissimi avunculi epistolae, direxit. Hic est ille Damianus abbas cujus, ut opinor, S. Brunus, ex abbate coenobii Casinensis episcopus Signinus (initio suorum in Apocalypsim Commentariorum, quae ante aliquot annos in vetustissimo codice Langobardis litteris scripto, apud Horatium de Valle J. C. ac de me deque Romana antiquitate optime meritum, vidisse me scio) honorifice meminit, ejusque rogatu se Commentaria scripsisse in Isaiam prophetam commemorat; alteri tamen monasterio, quam Fontis Avellani, ipsum praefuisse necesse est, quandoquidem qui illius caput erat, et, ut ita dicam, caenobiarcha, non abbatis sed prioris nomine vocabatur; eumque morem non solum vivente S. Petro Damiano servatum fuisse ex ejus scriptis apparet, sed etiam apud posteros perdurasse, auctor Vitae S. Ubaldi episcopi Eugubini, Theobaldus ejus successor, ejusdem monasterii prior, patenter ostendit. Praeterquam quod ex scriptis monumentis coenobii Nonantulani, in agro Mutinensi exstructi, Damianum hunc nostrum ejusdem monasterii fuisse abbatem, animadvertimus, atque etiam S. R. E. cardinalem; 71-72 ut Rangerius, scriptor Vitae S. Anselmi episcopi Lucensis, ejusque in spiritualibus filius, dum ejusdem obitus parentalia describit, testatur: « Aderat, inquiens, Magalonensis episcopus, nomine Godefredus, et Benedictus Mutinensis episcopus, atque Aribertus Regensis episcopus, et ejusdem civitatis episcopus, scilicet Mantuanus, Ubaldus vocatus: sed et Damianus cardinalis Romanae Ecclesiae, qui et abbas Nonantulanensis coenobii. Hi omnes ad audiendam ejus sapientiam, ad capiendum ipsius consilium, sicut saepe ipsi ac caeteri catholici consueverant, advenerunt. » Haec Rangerius: qui cum id accidisse testetur anno Christi millesimo octogesimo, ac mensibus novem post felicissimum Gregorii papae VII transitum, haud quidem dubium erit Damianum abbatem istum S. R. E. cardinalem creatum fuisse ab eodem Gregorio summo pontifice; atque et in primis ob eximiam, qua sanctissimum illius avunculum prosequebatur, benevolentiam, gratissimam memoriam, apostolicas virtutes atque ingentia in Romanam Ecclesiam merita. Haec breviter dixisse volui, ut quis iste Damianus abbas fuerit, aliquo modo innotesceret.
 
 
-[0988A] {#pl.145.0988a}
+[988A] {#pl.145.988a}
 Sed enim scriptoris hujus, qui opus istud ex S. Petri Damiani libris deprompsit, nomen etsi codices non exprimant, nihilominus maximam habere hunc illius laboris utilitatem, ex eo praesertim patet quod dum ex singulis quibusque sanctissimi cardinalis opusculis testimonia in medium affert, ejusdem utpote discipulus, tanquam testis oculatus, ea ipsa opuscula de quibus forsan dubitare posset, tantum doctorem conscripsisse, constanti fide nobis aperiret. Verum et hoc quod in praesentia damus in lucem, et alia quae, Deo auspice, edenda paramus, tuis, lector, studiis non inutilia nec ingrata fore speramus. Vale, et me Christo Domino tuis precibus commenda.
 
 ### IN NOMINE SANCTAE ET INDIVIDUAE TRINITATIS. INCIPIT LIBER TESTIMONIORUM VETERIS AC NOVI TESTAMENTI. quae de Speculis reverendi Petri Damiani quidam suus discipulus excerpere studiose curavit.
 
 
-[0988B] {#pl.145.0988b}
+[988B] {#pl.145.988b}
 IN NOMINE SANCTAE ET INDIVIDUAE TRINITATIS. INCIPIT LIBER TESTIMONIORUM VETERIS AC NOVI TESTAMENTI. quae de Speculis reverendi Petri Damiani quidam suus discipulus excerpere studiose curavit.
 
 ### 70-74 INCIPIT PROLOGUS.
 
 
-[0987] {#pl.145.0987}
+[987] {#pl.145.987}
 70-74
 INCIPIT PROLOGUS.
 Domino suo et Patri, domno DAMIANO, reverendo abbati, ultimus monachorum servus, sincerae devotionis obsequium.
 
 
-[0987C] {#pl.145.0987c}
+[987C] {#pl.145.987c}
 Dum vestra nuper industria beatae recordationis Patris nostri, Petri episcopi, avunculi vestri acta, velut quibusdam nectareis epulis oblectata, crebra meditatione percurrerem, insigne in eis reperi, quod utilitate quam maxima redundare persensi. Dum itaque vir illustris arrogantem illorum eloquentiam temnendam duceret, qui singulis ingenii famam captantes, quidquid fingunt multiplici gestiunt opacitate densare, modo videlicet sententiarum perplexione, modo dictionibus inusitatis summopere nitentes obstruere, ne quilibet, quae dicunt, intellectus capere, vel absque improbi laboris conatu illorum sufficientia intima penetrare queat: ipse vero contra, cunctis viam legentibus pandere ac enucleare cupiens, altiora quaeque complanare, seu obscuriora non modo rationibus, verum etiam Scripturarum exemplis dilucidare instantissime satagebat. Porro autem si quid tulisset, quod minus forte peritis nutabundum foret, earumdem testimoniis Scripturarum velut jactis anchoris fortiter ambiens, ne cuilibet ultra fluctuare valeret, immobili stabilitate figebat, atque adversus omnes impugnantium impetus insuperabiliter muniens, omnem insidiandi aditum obturabat, ut nulli prorsus jaculo pervius patere posset accessus. Quam denique Scripturarum fulturam adeo in suis tenere consueverat actis, ut verbis etiam, quae prolatis jam rationibus clausa undique et inconcussa consisterent, eam nonnunquam adhibendam decerneret. Ut sicuti urbs quaelibet post vallorum ambitum, post impenetrabile fortium murorum munimentum, sublimium distinguitur adhuc constructionibus moenium, non tam videlicet ob necessariae munitionis fortitudinem quam ob inhiandae pulchritudinis decorem: ita quoque is pleraque Scripturarum solius ornatus gratia suis saepe gestis inseruisse videatur; seu forte, quod non absurde aestimari potest, ut, occasione super eis disserendi taliter admissa, ejus sermocinatione claresceret, quia existerent introrsus fecunda quae forinsecus patebant inania. Nemo sane qui Scripturarum limina terit, ambigere permittitur, quod haec, tam frequenter illius actis adhibita, plurimum saepe mystici sacrique intellectus occultarent, quae, nisi reserata fuissent, ea magis obruere quam illustrare valerent. Quorum itaque interiora lucifluae dissertionis manu penetrando discutiens, atque abdita quaeque suis e penetralibus funditus eruens, clariora luce patefacta reddebat. Quibus dum sola plerumque rationis verba non viderentur satisfacere, alia rursus testimonia deducebantur in medium, quae cum sui quoque intellectum sive sub allegoriarum typo, sive sub cujuslibet mysterii saepe tegerent arcano, in suam iterum declarationem eumdem laborare cogebant; sicque divina provisione gestum est ut plura sacrae paginae abstrusa, illius opera evidentissime reserata, perspicuae nobis intelligentiae nitore resplendeant. Dum solers itaque vir diligentia memorata Scripturae sacrae testimonia tam eleganti considerasset enodatione disserta, dignum fore valdeque perutile censui, quatenus ex codicibus illis excerpta in singulare proprii voluminis corpus redigerentur, ne inter tot scilicet voluminosa condensa laterent detrimenta incognita. Qua plane consideratione quanquam non parum universis in quorum manus olim haec ventura erant praestiterit, illis tamen praecipue consuluisse cernitur quibus plura legere non conceditur; ut, dum ad capessendam operis totius plenitudinem hi tales nequeunt consurgere, his saltem modicis intenti nequaquam valeant illustri tanti viri doctrina prorsus esurire jejuni: et qui minus sufficiunt de vasti gurgitis alveo fertilem capaci sagena praedam educere, non eos pigeat vel tenuis hami seta ex parvo isto sinu seorsum, tanquam in suo alveo reducto, facilem capturam suspendere, qua suae refectionis mensuram sufficientibus possint dapibus infarcire. Hujus ergo rei negotium vestra mihi sanctitas injungere dignata est; non sane quod mei sensus eam lateret inopia, sed ideo forte magis quoniam idipsum, quod juxta propriam me capacitatem valere putavi, fideliter prosecuturum fore speravi; quippe nec immerito, quae dudum me functum agnoverat quadam dilectionis ejusdem Patris praerogativa sola ipsius pietate gratuita. Unde et egomet, licet ariditatis meae 75 non immemor idoneum me fore nequaquam ad istud adverterem, oneri tamen huic obedientiae humerum nulla subducere excusatione tentavi; non equidem quia temerarie de propriae facultatis praesumerem viribus, sed quando et obedientiae, qua gestiebam vestrae parere jussioni, ac saepedicti Patris meritis, cujus nimirum praeconio deesse non poterat quidquid in hoc mihi opere proveniret, obnixe me suffragandum sperabam. Huc accedit quod idem ipsum opus, cujus esset difficultatis, nondum clarebat, dum eo solum videlicet ordine praefata suaderet excipere testimonia, quo ita suis reperirentur in schedulis. At vero postquam, jam parte sic decursa, consulto advertissem quod coepto tenore magis operis ordo confunderetur quam clarefieret, quique lectorem magis ad soporem quam ad meditandum excipere posset, ratus sum longe satius fructuosum me quantaelibet difficultatis laborem arripere, quam infructuosam illam amplectendo facilitatem sectari. Relicta igitur coepti tenoris prosecutione, qua vetera novis, agiographa, seu regum acta commiscebantur prophet is, ea sic denuo ordinare aggressus sum, ut unaquaeque testimonia per suos libros componendo distinguerem, quatenus quisquis ea studiosius requirere velit, eodem valeat ordine singula reperire, quo suis sunt sita codicibus; istiusque diligentiae nec ipsis quoque praelibatis incidentibus abnegans, simplicem modo eorum textum caeteris interserui, ne si ea cum suis ibi expositionibus ponerem, mihimet laborem geminarem, et lectori fastidium incuterem, cum eadem repeteret quae jam se superius legisse cognosceret. Praeterea sic eadem praetitulare studui, ut quae singula schedarum suarum loca teneant, nominatim expresserim. Ast tamen caveat lector ne, dum in cujuspiam titulo legerit in epistola ad personam illam, sive in sermonem illius sancti, et in una epistola, unove sermone minime forsan requisita repererit, prope me mendacii redarguendum censeat, cum et ad unam personam illius plures sint epistolae, et in unius sancti praeconio plures nihilominus elimati sermones. Quocirca quae inveniuntur in his, reperienda non dubitetur in aliis; quanquam et super hoc plerumque valeat in ipsis praetitulationibus edocere. Hoc quoque attendendum quia, dum nonnulla diversis 76 locis sita repererim, atque alibi latius, alibi compendiosius exposita, vel etiam styli permutatione, seu ordinis, licet sub eodem intellectu, tamen aliquatenus disparata; aliquoties, quae competere videantur, altrinsecus elegi, et in unius sententiae formam deducta composui. Aliquoties vero utramque expositionem, cum res videlicet exposceret, sicut ibi comperi, ita nihilominus hic integram sigillatim apposui. Porro nec istud praetereundum quoniam quibusdam sententiis tam congruentia illic proposita reperi, quae suis in praefationibus hic minime deberent mutari; quibusdam vero non modo ex aliquanto longius praefatis, verum etiam ex subsequentibus, quae forent aptanda, sumere necesse habui; aliis denique noviter solum edita coaptare cogebar. Nec tamen quis super hoc mirandum ducat, dum istarum praecedentia sententiarum nequaquam passim ad ipsas tanquam necessario subsecuturas spectaverint, licet rationem eas introducendi praestiterint. Unde non necessarium fuisse perpenditur ut quaelibet his ubique sententiis haererent, quae suis hic aptari praelocutionibus possent. Sed jam cum extremis propinquo, mea ad te, Pater, verba converto, ut, cui militant prima, jure quoque famulentur ultima. In primis itaque veniam super erratis, quibus in hoc forsitan videor deliquisse negotio, submisse coram vestrae sanctitatis magnitudine imploro; quam simul quoque mihi cum hoc foenore largiri deposco, quatenus quae corrigenda sunt nullatenus incorrecta relinquat; ne quid extra de caetero manus inveniat quod mei cum insultatione decerpat. Nequaquam enim reor sic me cucurrisse ut per omnia irreprehensibilis usquequaque reperiar. In quibus ergo quandoque redarguendus appareo, propriae, ipsemet confitens, imperitiae deputare quam procaciter defendere malo. Si quid vero, quod forte placeat, gesserim, obedientiae vestrae sanctitati exhibitae, ejusdemque saepe recolendi patris meritis, post Deum, cui principaliter cuncta, quae ipse distribuit, dona reddenda sunt, devotus attribuo. Apud cujus, quaeso, majestatis clementiam, vestra me pietas suis dignis orationibus commendare dignetur. Quod sane mercedis a cunctis quoque quibus hoc meum forte studium olim profuerit, humili supplicatione deposco.
 
 
-[0992A] {#pl.145.0992a}
+[992A] {#pl.145.992a}
 Explicit Prologus.
 
 ### 77-78 INCIPIUNT CAPITULA LIBRI GENESIS.
 
 
-[0991] {#pl.145.0991}
+[991] {#pl.145.991}
 77-78
 INCIPIUNT CAPITULA LIBRI GENESIS. 1. Dixit Deus: Fiat lux, die prima. 2. Quod secunda die fecit firmamentum et divisiones aquarum. 3. Congregentur aquae quae sub coelo sunt in locum unum, et appareat arida. 4. Quod quarto die facta sunt luminaria in firmamento coeli. 5. Quod quinto die pisces et volucres sint creati 6. Quod sexto die creatus est homo. 7. Quod Sabbato Dominus, consummatis omnibus, requievit et hominem requiescere praecepit. 8. Immisit Dominus soporem in Adam; cumque obdormisset, tulit unam de costis ejus, etc. 9. Quod deambulante Domino in paradiso, Adam, quia nudus esset, se abscondit. 10. Quod de Cain septuplum ultio dabitur; de Lamech autem septuagies septies. 11. Fac tibi arcam de lignis laevigatis, et bitumine linies intrinsecus et extrinsecus. 12. De mensura arcae diluvii. 13. Quindecim cubitis altior fuit aqua super omnes montes, quos operuerat. 14. Quod diluvium post centum quinquaginta dies coepit imminui. 15. Requievit arca mense septimo, XXVII die mensis, super montes Armeniae. 16. De corvo et columba ex arca dimissis. 17. Exspectatis autem septem diebus aliis, rursum dimisit Noe columbam ex arca. 18. Venite, faciamus nobis civitatem, et turrim cujus culmen pertingat ad coelum. 19. De quinque regibus, Sodomae scilicet et Gomorrhae et caeterarum subversarum urbium, qui a quatuor sunt regibus superati. 20. Quod Abraham, cum Domino sacrificium offerret, pecora per medium divisit, aves vero non divisit. 21. Quod Abraham volucres super sacrificium descendentes abigebat. 22. Cumque sol occumberet, sopor irrupit super Abraham, et horror magnus et tenebrosus invasit eum. 23. Descendam, et videbo utrum clamorem, qui venit ad me, opere compleverint, an non est ita, ut sciam. 24. Quod Sodomitae, dum conarentur ad angelos violenter irrumpere, caecitate percussi sunt. 25. Quod Abraham unicum sibi filium sacrificandum Deo obtulit 26. De Lia et Rachel, uxoribus Jacob. 27. De Bala et Zelpha ancillis. 28. Quod Rachel nomen filii sui Benoni vocavit; pater vero appellavit eum Benjamin. 29. Iste est Ana, qui invenit aquas calidas in solitudine, dum pasceret asinos Sebeon patris sui. 30. Descendit Judas in Thamna ad tondendas oves, cum Hira opilione gregis sui Odolamitae. 31. Jussit Joseph ministris ut implerent saccos fratrum tritico, et reponerent pecuniam singulorum in saccis suis; in Benjamin vero sacco scyphum quoque cum pecunia includerent.
 Finiunt capitula.
@@ -70,32 +69,32 @@ INCIPIUNT TESTIMONIA LIBRI GENESIS.
 CAPUT PRIMUM. In epistola ad Hildebrandum et Stephanum cardinales in qua docet qualiter rationalis anima ad perfectionem veniat.
 
 
-[0991B] {#pl.145.0991b}
+[991B] {#pl.145.991b}
 Qualiter homo valeat consummari, quomodo debeat perfici, libet succincte perstringere, prout in ipso mundanae creationis datur ordine reperiri. Nam quia homo microcosmus, hoc est, minor mundus asseritur, necesse est ut, ad suae plenitudinis incrementa contendens, ipsam mundanae conditionis speciem imitetur, ut, sicut visibilis atque corporeus hic mundus per suarum molem ac multitudinem consummatus est partium, sic et homo noster interior paulatim ad sui plenitudinem veniat per augmenta virtutum. De qua nimirum plenitudine speciali dicit Apostolus: « Donec occurramus omnes in virum perfectum, in mensuram aetatis plenitudinis Christi (Ephes. IV) . » Age igitur, dixit Deus: « Fiat Lux (Gen. I) . » Tunc autem in homine dicitur ut lux fiat, cum datur ut illumiaatio sibi credulitatis infulgeat. Prima quippe mentis lux, fides est. Unde jam fidelibus dicit Apostolus: « Fuistis aliquando tenebrae, nunc autem lux in Domino (Ephes. V) . » Et hoc est primum in lege praeceptum: « Audi, Israel Dominus Deus tuus Deus unus est (Deut. VI) . » Tunc itaque in homine prima dies fit, cum novus ad fidem venit.
 
 ### CAPUT II. In eadem epistola.
 
 
-[0992B] {#pl.145.0992b}
+[992B] {#pl.145.992b}
 CAPUT II. In eadem epistola.
 Secundo die fecit Deus firmamentum, quod est coelum, fecitque divisiones aquarum, ut aliae per inferiora defluerent, aliae in superioribus remanerent. Quid autem firmamentum, nisi robur est Scripturarum? Unde legitur: « Quia coelum in die judicii plicabitur sicut liber (Isa. XXXIV) . » Quid autem aquae inferiores, nisi multitudines hominum? quid superiores, nisi chori sunt angelorum? Angeli enim Scripturarum 79 coelum non habent super se, sed sub se; quia non egent ut verbum Dei legentes audiant, quia ipsum Dominum praesentem manifesto conspiciunt, et in ejus semper amore flammescunt. Cum igitur homo per firmamentum, hoc est, per coelestis eloquii documentum, jam incipit inferiores aquas superioresque videre, id est, carnalia a spiritualibus, terrena a coelestibus separare, tum in eo secundus fit dies: quia non modo fidei lucem, sed et rerum incipit habere discretionem.
 
 ### CAPUT III. In eadem epistola.
 
 
-[0993A] {#pl.145.0993a}
+[993A] {#pl.145.993a}
 CAPUT III. In eadem epistola.
 Deinde dixit Deus: « Congregentur aquae quae sub coelo sunt, in unum locum, et appareat arida (Gen. I.) » Facta igitur divisione inter terrena, sicut dictum est, atque coelestia, necesse est ut humana mens haec eadem terrena adhuc inter se minutius dividat, et sic reprobos homines, hujus terrenae sapientiae salsugine prurientes, a justis, fontem fidei sitientibus, tanquam ab arida mare, discernat. Infideles enim, sive carnales, quilibet amaris tentationum fluctibus quatiuntur, et tanquam procellosis cupiditatum vel arrogantiae tempestatibus intumescunt. Sancti vero quique ac justi, velut arida, Dominum sitiunt, et tanquam ferax terra virentes bonorum operum fructus germinare contendunt. Ideoque praecepit Deus ut eodem die germinaret terra herbam virentem, facientem semen, et lignum pomiferum, faciens fructum (Gen. I) . Quisquis ergo hoc solerter exsequitur, quisquis hoc subtiliter meditatur, huic procul dubio tertius jam dies exoritur. Unusquisque ergo se ab amara carnaliter sapientium salsugine dividat; fontem vitae Dominum, factus arida, medullitus sitiat; bonorum fructuum germina proferat, ut sibi dies tertius illucescat.
 
 ### CAPUT IV. In eadem epistola.
 
 
-[0993C] {#pl.145.0993c}
+[993C] {#pl.145.993c}
 CAPUT IV. In eadem epistola.
 His enim ita compositis et salubriter ordinatis, anima hominis, quasi dimotis atque sopitis tenebris vitiorum, incipit radiare nitore virtutum. Atque ideo dicitur quia quarto die facta sunt luminaria in firmamento coeli (Gen. I) . Quid est enim quia prius germinat terra et protinus luminaria sunt creata, nisi quod, prodeunte germine boni operis, lux in anima copiosior oritur, ut imitari valeat sui vestigia Redemptoris? Acceleret ergo terra mentis humanae spiritualium segetum germinare proventum, ut rutilantibus intimae lucis radiis illustretur, quatenus, dum quarti diei luce perfruitur, etiam ad contemplanda coelestia more spiritualium volucrum rapiatur.
 
 
-[0993D] {#pl.145.0993d}
+[993D] {#pl.145.993d}
 80
 CAPUT V. In eadem epistola
 Unde est quod in quinta die creati sunt pisces, per quos designantur hi qui baptismatis sacramenta suscipiunt; volucres etiam, quae significant eos qui virtutum pennis ad coelestia se contemplanda suspendunt. Quintum ergo diem cum volucribus habet quisquis, saeculi hujus amore contempto, quasi dedignatur coenum calcare terrenum, ac per contemplationis gratiam ad coelestis gloriae se provehit appetitum. Hic itaque jam non in terra graditur, sed per aerem volat, quia, terrena quaeque despiciens, ad coelestia sitibundus anhelat: « Sitivit, inquiens, anima mea ad Deum vivum; quando veniam, et apparebo ante faciem Dei (Psal. XLI) ? » Hic ergo quasi vir perfectus ad Conditoris merito formatur imaginem; nimirum qui tantam spiritualium charismatum possidet dignitatem, ut non jam solummodo quorumlibet normam praecipiatur tenere sanctorum, sed et ipsum, in quantum fas est, imitari conetur exemplum; sicut dicit Apostolus: « Estote imitatores Dei, sicut filii charissimi, et ambulate in dilectione, sicut et Christus dilexit nos (Ephes. V) . » Differentia quippe erat inter Paulum, qui imitabatur Christum, et eos quos vocabat ad imitandum seipsum: « Imitatores, inquit, mei estote, sicut et ego Christi (I Cor. XI) . »
@@ -103,71 +102,71 @@ Unde est quod in quinta die creati sunt pisces, per quos designantur hi qui bapt
 ### CAPUT VI. In eadem epistola
 
 
-[0994B] {#pl.145.0994b}
+[994B] {#pl.145.994b}
 CAPUT VI. In eadem epistola
 Unde sexta die creatus est homo ad sui similitudinem Creatoris. Quod utique sicut tunc factum est per humanae conditionis exordium, ita nunc agitur per restaurationis intimae sacramentum. Hic praeterea inter omnia terrae, aquae, similiter et aeris animantia quasi monarchiam accipit, et quemdam sublimioris excellentiae principatum; quia vir quisque perfectus, ac virtutibus consummatus, novit de singulis rectum proferre judicium, sicut Apostolus ait: « Spiritualis autem judicat omnia, ipse autem a nemine judicatur (I Cor. II) . » Hunc itaque Deus omnipotens perfectum virum, mundo scilicet mortuum sibique viventem, suum constituit thronum, ac per eum saepe justitiae suae promulgat edictum. Hinc est et quod ordo ille angelicus, per quem frequentius judicia sua decernit omnipotens Deus, Thronus vocatur; quia in eis summus arbiter praesidet, cum judicia per eos aequitatis exercet. Perfectum itaque virum Deus suum constituit solium, ut in eo suaviter requiescat. Unde per Prophetam: « Super quem, inquit, requiescit Spiritus meus, nisi super humilem, et mansuetum, et trementem sermones meos? » (Isa LXVI.) Et notandum quod per unumquemque diem dicitur: « Factum est vespere, et mane. » Vespere scilicet, ipsa boni operis est perfectio; mane vero lux mentis. Nam cum bonum opus pervenit ad perfectionem, tunc in 81 operantis mente lux gratiae spiritualis exoritur; ut, dum lucidum opus foris exsequitur, intrinsecus ipsa gratia Spiritus illustretur.
 
 ### CAPUT VII. In eadem epistola.
 
 
-[0994D] {#pl.145.0994d}
+[994D] {#pl.145.994d}
 CAPUT VII. In eadem epistola.
 Sic itaque pervenitur ad Sabbatum, in quo Deus et ipse consummatis omnibus requiescit, et hominem requiescere praecipit. Hoc itaque modo et homo fit Sabbatum Dei, et Deus Sabbatum hominis, cura et ipse in Deo, et Deus requiescit in eo. « Manete, inquit, in me, et ego in vobis (Joan. XIV) . » Ipse quippe nobis et intemporale tempus, et illocalis est locus. Illocalis scilicet quia non circumscribitur; intemporalis, quia nunquam finitur. Tempus itaque nobis est, dum dicit: « Nonne duodecim horae sunt diei? » (Joan. XI) Se scilicet diem; duodecim autem horas, totidem dicit apostolos. Locus vero illic indubitanter exprimitur, ubi Propheta, cum praemisisset: « Tu autem idem ipse es, et anni tui non deficient, » protinus addidit: « Filii servorum tuorum habitabunt (Psal. CI) ; » ibi haud dubium, quando in te. Fecit itaque Deus coelum et terram; et requievisse non dicitur. Fecit omnia quae pascuntur in terris, et quae moventur in aquis; et in omnibus his nunquam legitur requievisse: sed, plasmato ad imaginem suam homine, Sabbatum protinus quietis illuxit, et sic universitatis Conditor requievit. Et cum ipse per prophetam dicat: « Coelum mihi sedes est, terra autem scabellum pedum meorum (Isa. XLIX) , » quod in illorum conditione non dicitur, in sola hominis conditione quievisse perhibetur. Et ut magis ac magis insignem hujus diei stupeas dignitatem, dicit Scriptura: « Quia benedixit Deus diei septimo, et sanctificavit illum, quia ipse cessaverat ab universo opere suo (Gen. II) ; » quod in caeteris diebus fecisse nullo modo reperitur. Quid est enim Deo Sabbatum sanctificare, nisi templum sibimet in sancti atque perfecti viri mente construere? Sicut et Apostolus: « Templum, ait, Dei sanctum est, quod estis vos, et Spiritus sanctus habitat in vobis (I Cor. III) . » Porro autem, sicut de Sabbato diximus, ita quoque ratio exigit ut de templo dicamus quia et Deus templum hominis, et homo est templum Dei; sicut in Apocalypsi Joannes ait: « Templum non vidi in ea: Deus enim omnipotens templum illius est et Agnus (Apoc. XXI) . » Templum itaque hominis Deus; templum Dei fit homo. Hoc hominis templum, spiritualis est paradisus: mens scilicet sancta, mens perfecta, mens munda, atque ad sui Conditoris imaginem signanter expressa. Haec, inquam, mens, sive rationalis anima, jure dicitur paradisus, quae et coelestium charismatum est fluentis irrigua, et tanquam fertilium arborum vel herbarum, sic virentibus sanctarum virtutum vernat germinibus adornata. Fons enim ille sive fluvius, qui illic dicitur egredi de loco voluptatis ad irrigandum paradisum, quique dividitur in quatuor capita, ratio mentis est, ex qua velut originali fonte quatuor virtutes, justitia videlicet, fortitudo prudentia, similiter 82 et temperantia, quasi totidem salutiferi gurgites profluunt, qui terram nostri cordis fertilem reddunt. Lignum vero vitae, ipsa bonorum mater est sapientia; de qua et Salomon ait: « Lignum vitae est his qui apprehenderint eam, et qui tenuerit eam, beatus (Prov. I) . » Lignum vero scientiae boni et mali, transgressio est legis indictae experimentumque miseriae. Sed quia nobis propositum non est exponere cuncta per ordinem, sufficiat hic succincte quae huic negotio competunt praelibasse.
 
 ### CAPUT VIII. In sermone de S. Columba.
 
 
-[0995D] {#pl.145.0995d}
+[995D] {#pl.145.995d}
 CAPUT VIII. In sermone de S. Columba.
 Ad hoc Dei virtus exinanita est, ut infirma nostra firmaret; ad hoc sublimitas inclinata est, ut dejectos erigeret; ad hoc vita mori dignata est, ut mortis imperium destruens ad vitam mortuos revocaret. Quod nimirum etiam in ipso generis humani declaratur exordio. Scriptum est enim: « Quia misit Dominus soporem in Adam; cumque obdormisset, tulit unam de costis ejus, et replevit carnem pro ea; et aedificavit Dominus Deus costam, quam tulerat de Adam, in mulierem (Gen. II) . » Super quo cum loqueretur Apostolus, dicens: « Relinquet homo patrem, et matrem suam, et adhaerebit uxori suae, et erunt duo in carne una, » praesto subjunxit: « Sacramentum hoc magnum est; ego autem dico in Christo et in Ecclesia (Ephes. V) . » Et vere magnae virtutis indicium, mirandae profunditatis est sacramentum. Per Adam siquidem Christus, per Evam designatur Ecclesia. Quid est autem quod prius Adam Dominus soporavit, deinde costam ex ejus latere, unde mulier formaretur, eduxit, nisi quia prius Redemptor noster in morte dormivit, sicque de latere ejus in Ecclesiae sacramentum sanguis et aqua profluxit? Translata est Eva de viri latere dormientis, exivit Ecclesia de latere Christi in cruce pendentis. Sed quid est quod omnipotens Conditor, cum mulierem de viro, id est, fragilem sexum de fortiore propagare disponeret, non viri carnem, sed os potius ad faciendam feminam sibi voluit materiam exhibere? Potuit enim Deus homini carnem detrahere, unde femina formaretur, et hoc certe congruentius videretur; fiebat enim sexus debilior, qui nimirum consequentius de carnis infirmitate quam ex ossis procederet fortitudine: et, ut magis stupeas divini operis sacramentum, non pro osse os redditur, sed carne potius, quod in viri corpore vacabat, implevit. Unde Scriptura, cum dicit: « Tulit unam de costis ejus, » mox addit: « et replevit carnem pro ea (Gen. II) . » Poterat nempe ad mulierem plasmandam carnem viro detrahere, poterat osse ossis dispendium immutilato corpore restaurare; sed os tulit, et carnem reddidit, sicque fragilem de virtute formavit. Debilis itaque factus est Adam, ut fortis fieret Eva: infirmatus est Christus, ut roboraretur Ecclesia; illius enim infirmitas, nostra est fortitudo, et ad hoc ille nostram pertulit infirmitatem, ut ad suam nos statueret fortitudinem. « Quod 83 infirmum est Dei, ait Apostolus, fortius est hominibus (I Cor. I) » Et alibi: « Nam si crucifixus est Christus ex infirmitate, sed vivit ex virtute Dei. » Nam et si nos infirmi sumus in illo, sed vivimus in eo ex virtute Dei (II Cor. XIII) . » Enimvero saeculi hujus homines, qui bellorum ambiunt virtute clarescere, qui per ora vulgi suas optant victorias celebrari, cum ingressuri sunt praelium, in corpore suo quod infirmum est et molle, subjiciunt; quod durum est atque ad penetrandum difficile, superponunt: loricis quippe se ferreis induunt, et carnem, quae facile cedit ictui, custodire contendunt; ut illud durum ac forte, quod foris est, defendat molle, quod intus est. Redemptor autem noster cum hujusmodi campum pugnaturus ingreditur, cum ad debellandas aeris hujus nequitias fortis praeliator armatur, quia novum debebat instituere praelium, novum induit genus armorum: videlicet ut quod infirmum est superponeret, et quod robustum est occultaret. Loricam siquidem imbecillae carnis induit, et insuperabilem divinitatis fortitudinem occultavit. Sic, sic per carnem diabolus a secundo homine perdidit, qui per carnem dudum primum hominem superavit; eademque sibi nunc ruinae facta est causa, quae victoriae fuerat de primo parente materia.
 
 ### CAPUT IX. In epistola ad Ariprandum, in qua hortatur ut, Dei servus, saecularibus non studeat litteris.
 
 
-[0997A] {#pl.145.0997a}
+[997A] {#pl.145.997a}
 CAPUT IX. In epistola ad Ariprandum, in qua hortatur ut, Dei servus, saecularibus non studeat litteris.
 Frigus conceptum pectore vocem intercipere consuevit. Hoc denique frigus jam tunc ille conceperat, qui deambulanti Domino ad auram paradisi post meridiem raucis quodammodo vocibus respondebat: « Audivi, inquit, vocem tuam, et timui, eo quod nudus essem, et abscondi me (Gen. III) . » Porro, quia meridianus ab illo jam fervor abierat, aura, quae frigoris est alumna, huc accedebat; quia et illum jam innocentia sublata nudaverat. Haec omnia quid aliud innuunt quam quod illius viscera exstincti amoris algor obstrinxerat, atque idcirco vox illius in auribus Domini raucum sonabat? Ab hoc plane frigore Abraham alienus exstiterat, de quo Scriptura pronuntiat: « Quoniam apparuit ei Dominus in ipso fervore diei (Gen. XVIII) ; » et Sponsus ille coelestis, sicut in Canticis legitur: « Pascit et cubat in meridie (Cant. I) . »
 
 ### CAPUT X. In sermone S. Lucae.
 
 
-[0997C] {#pl.145.0997c}
+[997C] {#pl.145.997c}
 CAPUT X. In sermone S. Lucae.
 Et beatus Lucas, ut expiari nos a nostris sceleribus per adventum nostri Salvatoris ostendat, non ab evangelicae narrationis exordio, sed a baptismo duntaxat Christi cognationis ordinem inchoat; quem per LXXVII cognationum gradus ascendendo describit. Quod etiam in libro Geneseos evidenter ostenditur, ubi Lamech uxoribus suis dixisse narratur: « Septuplum ultio dabitur de Cain (Gen. IV) ; » de Lamech 84 vero septuagies septies danda dicitur, quia LXXVII hominis de femoribus ejus perhibentur egressi, ac postmodum diluvio vorante referuntur absorpti. Sed quia Lamech percutiens sive percussus exprimitur, quid per hoc, nisi primus parens humani generis figuratur? qui nimirum peccati telum, quo primus ipse percussus interiit, universo quoque generi successurae posteritatis inflixit. De hoc ergo Lamech septuagies septies ultio data est, quia peccatum, quod primus homo contraxit, per LXXVII generationes in humano genere viguit usque ad Christum, siquidem peccatum originale permansit, quod ipse per baptismi sui, unde Lucas incipit, sacramenta delevit: ubi videlicet de illo dicitur: « Ecce Agnus Dei, ecce qui tollit peccata mundi (Joan. I) . »
 
 ### CAPUT XI. In libro de perfectione monachorum.
 
 
-[0997D] {#pl.145.0997d}
+[997D] {#pl.145.997d}
 CAPUT XI. In libro de perfectione monachorum.
 
 
-[0998A] {#pl.145.0998a}
+[998A] {#pl.145.998a}
 Arcam, quae octo animas inter cataclysmi fluenta continuit, intrinsecus et extrinsecus liniri bitumine vox divina praecepit. Sancta scilicet Ecclesia, quae ad resurrectionis gloriam tendit, sic intra et extra bitumine linitur, ut et foris blandiatur in fraterna dulcedine, et intus cohaereat in dilectionis mutuae veritate. Quisquis enim intus amat, sed foris a fratribus morum inconsona asperitate discordat, intrinsecus quidem bitumen habet, sed extrinsecus non habet. Quisquis vero se specie tenus affabilem praebet, amicitiam simulat, sed in cordis occulto veritatem amicitiae non conservat, damnabiliter intus hiat, cum forinsecus superducti bituminis simulatione cohaereat. Quorum videlicet a diluviali naufragio neuter eripitur, quia duplici charitatis bitumine, ut divinitus praeceptum est, non munitur. Qui autem et se foris praebet amabilem et intus conservat amorem, foris cum ramis verbi fructus exhibet beneficii, intus altam radicem figit, quia medullitus diligit; hic profecto et intus et extra bitumine linitur, quia duplici charitatis glutino cum proximis foederatur. Porro autem quia de lignis laevigatis prius fieri arca praecipitur, et sic deinceps ut bitumine liniatur, per hoc aperte nobis innuitur ut ligna nostra, duri videlicet mores et inculti, prius debeant poliri per spiritualis exercitii disciplinam, ut compactae dehinc fabricae bitumen accedat. Enimvero quandiu mores hominum asperi sunt et inculti, inaniter eis charitatis gluten apponitur, quoniam ab invicem cito dissiliunt, dum in eis politae mortalitatis aequata confoederatio non tenetur.
 
 ### CAPUT XII. In sermone de exaltatione sanctae crucis.
 
 
-[0998C] {#pl.145.0998c}
+[998C] {#pl.145.998c}
 CAPUT XII. In sermone de exaltatione sanctae crucis.
 Crucis mysterium illa in se diluvii arca continuit, cujus longitudinem trecentorum fuisse cubitorum Scriptura definit. Qui videlicet numerus in Thau littera, quae crucis exprimit speciem, continetur. Porro sicut Noe cum suis per aquam lignumque salvatur, 85 sic et Christi familia aqua salvatur et ligno, dum et baptismo salutis abluitur, et vivificae crucis impressione signatur. Quae videlicet arca, ut in sacramento Christi humani corporis videatur aequiparare mensuram, trecentos habuisse cubitos in longitudine, quinquaginta in latitudine, triginta vero in altitudine perhibetur. Trecenti namque quinquagenarium numerum sexies, et tricenarium in se decies includunt; et humani corporis longitudo, a vertice videlicet usque ad pedes, sexies tantum habet, quam latitudo quae est ad dexteram usque ad sinistram, et decies tantum quam altitudo quae est ante et retro. Sic nimirum arca et in trecentenario longitudinis suae numero speciem crucis, et in totius suae dimensionis habitudine figuram tenet Dominici corporis; et, sicut septem animae donantur Noe, ut per lignum salventur in undis, sic septem Ecclesiae septiformi Spiritu repletae salvantur in Christo per lignum crucis et aquam baptismatis. Per lignum nempe nos servituti princeps superbiae subdidit; per lignum hoc humilitatis Auctor in libertatis titulos revocavit.
 
 ### CAPUT XIII. In sermone de sancto P.
 
 
-[0999A] {#pl.145.0999a}
+[999A] {#pl.145.999a}
 CAPUT XIII. In sermone de sancto P.
 « Quindecim cubitis altior fuit aqua super omnes montes, quos operuerat (Gen. VII) . » Quindenarius plane numerus, quia ex septem constat et octo, mysterium in se continet beatae quietis et futurae resurrectionis, quoniam omnipotens Deus et octavo die cum mundum conderet, requievit, et octavo cum redimeret, resurrexit; virtusque hujus numeri sacramentum continet specialiter in baptismo, ubi scilicet et novi de vetustate resurgimus, et deinceps quiescere a mundani strepitus perturbatione jubemur. Hoc denique septimae quietis et octavae resurrectionis mysterium non intelligunt qui vel gloriae mundanae jactantia, vel terrenae sapientiae vanitatibus intumescunt. Unde aperte hic dicitur quia « quindecim cubitis altior fuit aqua super omnes montes, quos operuerat; » montes scilicet, superbos significant et elatos. Altum ergo atque profundum resurrectionis et quietis intimae sacramentum omnem transcendit intellectum sapientium superborum.
 
 ### CAPUT XIV In eodem sermone.
 
 
-[0999B] {#pl.145.0999b}
+[999B] {#pl.145.999b}
 CAPUT XIV In eodem sermone.
 « Reversae sunt aquae super terram euntes et redeuntes, et coeperunt minui post centum quinquaginta dies (Gen. VIII) . » Quoniam in generationis nostrae mysterio septima requies cum octava resurrectionis conjungitur, bene in Genesis libro dicitur quia reversae fuerunt aquae de terra, et coeperunt minui post centum quinquaginta dies. Septuaginta namque, quia septem, et octoginta, qui ab octo dinumerantur, simul juncti, centum quinquaginta faciunt.
 
 
-[0999C] {#pl.145.0999c}
+[999C] {#pl.145.999c}
 86
 CAPUT XV. In eodem sermone.
 « Requievit arca, mense septimo, vicesima septima die mensis, super montes Armeniae (Gen. VIII) , » quia nimirum septenarii requies bene in baptismo commendatur. Quod videlicet per diluvium illud figuratum esse dignoscitur, in quo, novi de vetustate resurgentes, deinceps quiescere a mundani strepitus perturbatione jubemur.
@@ -175,7 +174,7 @@ CAPUT XV. In eodem sermone.
 ### CAPUT XVI. In libro de perfectione monachorum.
 
 
-[0999D] {#pl.145.0999d}
+[999D] {#pl.145.999d}
 CAPUT XVI. In libro de perfectione monachorum.
 In hujus quippe mundi salo justi laborant, ubi suam reprobi possident requiem. Quam videlicet diversitatem bene corvus ex arca dimissus, et columba significant. « Corvus » quippe « cadaveribus insidens ad arcae claustra non rediit; columba autem reversa est, quia ubi pes ejus requiesceret non invenit (Gen. VIII) . » Hic enim ubi pravi quique carnalibus se voluptatibus satiant, sancti viri reperire nequeunt ubi ad quiescendum desiderii sui pedem ponant.
 
@@ -1803,7 +1802,7 @@ INCIPIUNT CAPITULA DE LIBRO PSALMORUM.
 1. De impio exaltato et depresso. 2. De impiis positis sicut oves in inferno. 3. Deus meus, ostende mihi bona super inimicos meos; ne occidas eos, ne obliviscantur legis tuae. 4. De holocaustis medullatis. 5. Non me demergat tempestas aquae, etc. 6. De reproborum exaltatione. 7. Filii Ephrem intendentes arcum. 8. Montes excelsi cervis, petra refugium herinaciis. 9. De eo quod dicitur: Ego dixi in excessu mentis meae: Omnis homo mendax. 10. De eo quod dicitur: Fiat manus tua, ut salvum me faciat. 11. Sicut unguentum in capite quod descendit, etc. 12. Non declines cor meum in verbum malum.
 
 
-[1129] {#pl.145.1129}
+[1129] {#pl.145.1129.2}
 Expliciunt capitula.
 
 ### 221 222 INCIPIUNT TESTIMONIA LIBRI PSALMORUM.
@@ -2267,7 +2266,7 @@ Expliciunt testimonia de libro Ecclesiastici.
 ### INCIPIUNT CAPITULA LIBRI ISAIAE PROPHETAE.
 
 
-[1155] {#pl.145.1155}
+[1155] {#pl.145.1155.2}
 INCIPIUNT CAPITULA LIBRI ISAIAE PROPHETAE.
 1. De eo quod dicitur: Et conflabunt gladios suos in vomeres et lanceas suas in falces. 2. Quod dies Domini sit super omne superbum. 3. Quod Seraphim, senas alas habentes, volabant ante faciem Dei. 4. Lateres ceciderunt, sed quadris lapidimus aedificabimus. 5. Ponam super his, qui fuerunt de Moab, Leonem. Emitte Agnum, Domine, Dominatorem terrae, de petra deserti ad montem filiae Sion. 6. Quod visio omnium erit, sicut verba libri signati. 7. Glorificabit me bestia agri, dracones et struthiones, quia dedi in deserto aquas. 8. Propter scelus populi mei percussi eum, et dabit impium pro sepultura et divitem pro morte sua. 9. Quis est iste qui venit de Edom tinctis vestibus de Bosra? 10. Nunquid ego, qui alios parere facio, ipse non pariam, dicit Dominus?
 
@@ -2452,7 +2451,7 @@ Expliciunt testimonia ex Jeremia.
 INCIPIUNT CAPITULA DE LIBRIS PROPHETARUM. 1. Quod domus Israel versa est mihi in scoriam. 2. Ibi Assur, et sepulcra ejus. 3. Quod terra usque ad fenestras, et fenestrae clausae. 4. Quod judicium sedit, et libri aperti sunt, 5. Quod odio habuerunt in porta corripientem. 6. Adhuc quadraginta dies, et Ninive subvertetur. 7. Quod Domini sunt cardines terrae. 8. Quod Jesus indutus erat sordidis vestibus. 9. De lapide qui habet septem oculos. 10. De quadrigis evangelistarum.
 
 
-[1169B] {#pl.145.1169b}
+[1169B] {#pl.145.1169b.2}
 Expliciunt capitula.
 
 ### INCIPIUNT TESTIMONIA DE LIBRIS PROPHETARUM.
@@ -2461,7 +2460,7 @@ INCIPIUNT TESTIMONIA DE LIBRIS PROPHETARUM.
 ### CAPUT PRIMUM. In epistola ad V. episcopum.
 
 
-[1169] {#pl.145.1169}
+[1169] {#pl.145.1169.2}
 CAPUT PRIMUM. In epistola ad V. episcopum.
 
 
@@ -2630,7 +2629,7 @@ Nullatenus debuit immutari quod Papa concessit, quod decreto constituit (PET. DA
 Ubi Deus promisit bonum aliquod, et non implevit? Recordare, quia dixit Dominus ad Josiam regem Juda: « Pro eo, inquit, quod vidisti verba voluminis, et perterritum est cor tuum, et humiliatus es coram Domino, auditis sermonibus contra locum istum et habitatores ejus; et scidisti vestimenta tua, et flevisti coram me, idcirco colligam te ad patres tuos, et colligeris ad sepulcrum tuum in pace; » et tamen paulo post Scriptura dicit: « In diebus ejus ascendit Pharao Nechao rex Aegypti contra regem Assyriorum ad flumen Euphratem, et abiit Josias in occursum ejus, et occisus est in Mageddo, cum vidisset eum (IV Reg. XXIII) . » Ad Sedechiam quoque regem Juda per Jeremiam dicitur: Audi verbum Domini, Sedechia rex Juda: Haec dicit Dominus ad te: « Non morieris in gladio, sed in pace morieris, sed secundum combustiones patrum tuorum, regum priorum, qui fuerunt ante te, sic comburent te; quia verbum noc ego locutus sum, dicit Dominus (Jer. XXXIV) . » Quod nimirum quomodo potuerit fieri, qui seriem scrutatur historiae nunquam poterit invenire. Nam postquam a rege Babylonis semel est captus, Babyloriamque translatus, ulterius nunquam legitur ab ejus vinculis absolutus. Justo ergo judicio subtraxit Deus homini nonnunquam bona quae promisit, cum rebellis homo illius servare mandata contempsit.
 
 
-[1180A] {#pl.145.1180a}
+[1180A] {#pl.145.1180a.2}
 Prosequere etiam, quomodo Deus quod minatus est non infligit?
 Nemo qui limen Ecclesiae terit ignorat quia Jonas ad Niniven a Domino missus exclamavit, dicens: « Adhuc quadraginta dies, et Ninive subvertetur (Jon. III) . » Sed quia civitas illa ad Dominum toto est corde conversa, nequaquam juxta minacem Domini sententiam excidii est eversione deleta. Cum ergo Deus omnipotens non modo verax, sed et ipsa sit veritas, inviolato consilii sui manente proposito, exterioris judicii sui saepe variat ordinem juxta humani, sive probi, sive improbi meriti qualitatem; quatenus et a pravitate correctus, quod Deus juste minatur, evadat: et prolapsus in culpam, nullatenus quae pollicetur bona percipiat. Hinc est quod per Jeremiam dicit: « Bonas facite vias vestras et studia vestra, et audite vocem Domini Dei vestri, et poenitebit Dominum mali, quod locutus est adversum vos (Jer. XVII) . » Hinc est quod ad Heli quoque per virum Dei Dominus ait: « Loquens locutus sum, ut domus tua, et domus patris tui ministraret in conspectu meo usque in sempiternum: nunc autem dicit Dominus: Absit hoc a me, sed quicunque 274 glorificaverit me, glorificabo eum: qui autem contemnunt me, erunt ignobiles (I Reg. II) . »
 
@@ -2668,5 +2667,5 @@ Lectori suo domnus CONSTANTINUS abbas Cajetanus.
 Admonendum te putamus, lector optime, hujusmodi collectanea ex Operibus S. Petri Damiani excerpta, magna cum diligentia a nobis fuisse conquisita. Sed tamen in Vetus duntaxat Testamentum, eaque imperfecta, ut apparet, quae nunc in lucem damus, fuisse inventa. Nam expositiones Novi Testamenti, quas etiam (ut vetus inscriptio indicat) idem auctor, sancti doctoris discipulus, compilavit, reperiri minime potuerunt 1 . Vale.
 
 
-[145] {#pl.145.145}
+[145] {#pl.145.145.2}
 Haec nuper ab eminentissimo cardinale Maio edita recudimus supra, ad calcem tomi seu partis III Operum S. Petri Damiani cum duobus aliis opusculis quibus carebat editio Cajetani. [EDITOR PATROLOGIAE.]

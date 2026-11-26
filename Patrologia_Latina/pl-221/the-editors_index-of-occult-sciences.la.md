@@ -1,25 +1,24 @@
 ---
-id: pl.221.4190
-sigla: pl.221.index-of-occult-sciences
+id: pl.221.4190.la
+work: pl.221.4190
 title: "Index of occult sciences"
-work: "Index of occult sciences"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0456"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–456"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4190.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of occult sciences
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0456  
-
+**Columns**: 221–456  
 [221] {#pl.221.221}
 Index scientiarum occultarum
 CCIX. INDEX SCIENTIARUM OCCULTARUM ORDINE RERUM ALPHABETICO REFERENS QUIDQUID SCRIPSERE PATRES DE SCIENTIIS QUAS PROHIBET CATHOLICA RELIGIO.
@@ -29,7 +28,7 @@ SECTIO PRIMA. Magia, ventrioloquia, engastrimismus, theurgia, bascania, utesetur
 Potentia magna daemonum, quantumvis magna sit, majori scilicet Christi subjecta, Tertull., I, 410.--Magi assistente sibi daemonum potestate per capras et mensas divinare consueverunt, ibid, 411.--Quos daemones ad deorum cultum violentia adducere nequibant, illos dolis malisque artibus subornare moliebantur, ibid., 874.--Quomodo daemones moliti sunt divinationem subripere, ibid., 877.--Mensae rotantes per quas Magi divinant, et per capras, ibid., 879.--Vampirismus aliquo modo, genus apparitionis mortuorum cum morsu sanguineo, quod locum habuit in octavo decimo saeculo, magorum praestigia quibus infamantur defunctorum animae, ibid. --Evidentissime demonstrat Tertullianus, oracula et alia quae pagani supra vires humanas a diis suis acta esse venditabant, ab ipsis daemonibus esse facta, ibid., 882.--Qui aris inhalantes a Tertulliano vocantur, hi procul dubio sunt arioli de quibus Donatus in suis ad Terentium observationibus, etc., ibid., 854.--Arte magica promittit nomine Asclepion, omnium morborum remedia Aesculapius, ibid., 886.--De iis qui a daemone actos magica arte curare frustra nitebantur, loquitur Tertullianus, ibid., 887.--Ipsi daemones non poterant audientibus ipsismet ethnicis suae saltem ignominiae et damnationis notam refutare seu tegere, diluere, inficiari, ibid. --De impiis et fraudulentis daemonum ac fallacium spirituum artibus (Augustinus ex epistola Porphyrii ad Anebontem lib. X, De civit., cap. II, pag. 247, et seqq.) ibid., 888.--Quam praepostere gentiles Simonem Magum sicut alios deos suos statua dei sancti inauguraverint, ostendit, ibid., 1435.--Simon Magus haereticus, id., II, 61 .--Non ab inferis animae ex imperio daemonum per magicam (cujus species aliquot Tertullianus recenset) aut ex arbitrio huc redeunt, ibid., 748.--Refutatio contra Marcionem qui docuit homines idola vana sequi, turbam fingere divum, auguria, sortes, nomina falsa stellarum videre posse inspiciis extorum resque futuras exspectare mirarique artem magicam, ibid., 1055 .--Magia nihil est quam fallacia, ibid., 749.--Magia secunda idololatria, multiformis lues mentis humanae, totius erroris artifex, salutis animaeque vastatrix, ibid., 648 .--Magia duplex, id., I, 672 .--Magiae species est astrologia, ibid., 673.--Aegyptiorum magia adversus Moysen aemulata, patientiam Dei traxit usque ad Evangelium, ibid., 672 .--Magi sciebant esse daemones, ibid., 405.--Pueros in eloquium oraculi elidunt, ibid., 411.--Phantasmata edunt, ibid., 410.--Somnia immittunt, ibid., 411.--Infamant defunctorum animas, ibid. --Quaedam supra naturae ordinem facere videntur quae daemonum praestigiis faciunt, ibid, 407- 412 .--Eorum consultationes ab angelis desertoribus inventae, ibid., 459.--De Caesarum capite magi consulti, ibid. --Magi Persarum, id., II, 260 .--Magos reges fere habuit Oriens, ibid., 339, 619.--Magi et astrologi primi Christum natum annuntiarunt et muneraverunt, id., I, 672 .
 
 
-[0445] {#pl.221.0445}
+[445] {#pl.221.445}
 Daemones artis magicae praestigia ad circumscribendos oculos repererunt, Lactantius, VI, 1036 .--Ars magica a daemonibus inventa, ibid., 336 .--Magicae artes Maxeutii, id., VIII, 25 .--Magicae artes Licinii, ibid., 39 .--Magi erant principes, S. Hilarius, X, 124.--Magicae arti dediti, ibid. --Professiones longe a scientia divina cognitionis aversae, ibid., 672 .
 Magi a Balaam genus ducebant et magicis artibus erant dediti, S. Ambrosius, XV, 1550 .
 Magia olim erat astrologia, C. V. Aquil., Juvencus, XIX, 95 .
@@ -42,7 +41,7 @@ Magia, Dracontius, LX, 247 seq. --Magus prima producta, 317 .
 Daemonum facilitas in operandis praestigiis, Eugyppius abbas, LXII, 869 .--Daemonum in fallendo sagacitas, ibid., 865 .--Magi Pharaonis in quo Moysi inferiores, ibid., 863 .--Magi quando per magicam artem aliquid possint, ibid. --Magorum Aegypti virgae, ibid., 998 seq. --Magica penitus non exploranda, ibid., 865 .--Magicae fallacim Aegyptii magi et Dei virtutem agnovere ibid., 865 .--Magicae fallaciae, ibid., 867 seq. --Magica ars superstitio, ibid., 947 , 948 .--Magicae observationes quare valeant apud nonnullos, ibid., 949 .--Magus Simon baptismo vero an baptizatus, ibid., 872 .--Magorum miracula qualia, ibid., 1064.--Magicarum observationum pestis, ibid., 949 .--De miraculis quae magicis artibus fiunt, ibid., 585 .--De facilitate ludificationum quibus homines immundi spiritus fallunt, ibid., 591 .--De falsis et deceptoriis purgationibus, ibid., 592 .--De locutione serpentis ad Evam, et de incantationibus Marsorum, ibid., 607 .--Quod absorbuit virga Aaron virgas magorum, ibid., 717 .--Unde potuerunt incantatores aquam in sanguinem vertere, si jam utique factum erat, ibid., 718 .--De magis Pharaonis, ibid., 1064.
 
 
-[0446] {#pl.221.0446}
+[446] {#pl.221.446}
 Magos Pharaonis Jamnem et Mambrem Apostolus vocat, S. Fulgentius, episc. Rusp., LXV, 597 .
 Magi Persarum sacerdotes, et qui fuerint, Cassiodorus LXIX, 944 .--In magiae artes insimulatos animadvertitur, ibid., 624 .--Versari non licet in magicis artibus temporibus Christianis, ibid., 623 .--Theodoricus rex narrat se ab eo accepisse Basilium atque Praetextatum magicarum artium fuisse accusatos, et decrevit ut quinque senatoribus secum assumptis, adhibito quoque Arigerno comite, hanc causam juris ordine custodito examinent, et si reos compererint, legum dictrictione plectant, ibid., 624 .--Theodoricus rex praecipit Arigerno comiti ut Basilium et Praetextatum magicae artis insimulatos et fuga elapsos quaerat, et repertos ad judicium quinquevirale ducat, quo causam curet discuti et finiri, ibid., 625 .--Quae magiae post mortem Juliani inventae sint, ibid., 1062 .
 Magica ars, S. Gregorius Trounens., LXXI, 164 .--Praestigiae daemonis detectae, ibid., 1053.--Maleficae Parisiis puniuntur, ibid., 402 .--Maleficia deteguntur, ibid., 485.
@@ -60,7 +59,7 @@ Magi Chaldaei qui fuerint et quod illorum studium, B. Alcuinus, CI, 464 .--Malef
 Sortes legere de paginis evangelicis tolerabilius quam ad daemonia consulenda concurrere, S. Agobardus, episc. Lugdun., CIV, 220 , 221 .
 
 
-[0447] {#pl.221.0447}
+[447] {#pl.221.447}
 Magi Persarum secundo regi Cambysi: eorum Darius audaciam redarguit, eorumdemque dolos detexit, Freculphus Lexoviensis episc., CVI, 994 .
 De maleficiis cunctis prohibendis, Rabanus Maurus, CVIII, 906 .--De his qui magicam artem divinatione et augurio observant, id., CX, 491 .--De magorum praestigiis falsisque divinationibus, ibid., 1096.--De magis, id., CXI, 422 .--Magi quid figurarint, et quid muneribus suis invenerint, ibid., 75 .--Primus magiae auctor rex Zoroastes, ibid. --Dudum magiae consopitae suscitator Democritus, ibid. --Magorum differentiae, id., CVIII, 926 .--Magorum ars cur prohibita, id., CXIII, 726 .--Magorum ars fugienda, ibid., 459 .--Magi quales sint, id, CX, 1098.--Magorum vis, ibid. --Magorum varia genera, ibid. --Unde et a quibus artes magicae inventae, ibid. --Quomodo magi vera praedicant et aegros sanant, ibid., 1099.--Magi celeritas, ibid. --Varii magiae effectus, ibid. --Magiae gravitas variis sanctae Scripturae locis comprobatur, id., CXI, 22.--Variae species magiae et effectus, ibid.
 De Simone Mago, Haymo, CXVIII, 828 .--Vanitas magicarum artium, Hincmarus, Rhem. archiepisc., CXXV, 718 .--Maleficiorum potentia et vis, ibid. --Magi sunt, qui vulgo malefici ob facinorum magnitudinem nuncupantur, ibid.
@@ -76,7 +75,7 @@ De sagis, sortilegis, etc., ejiciendis, Monum. diplom; Canutus I, rex Angl., CLI
 Inventores magicae artis, D. Ivo Carnot., CLXI, 760 .--Incantatores et caeteri hujusmodi nihil conferunt ad salutem hominum, sed potius veluti laquei sunt, quibus multos decipit diabolus, ibid., 759 .--De qualitate poenitentiae injungendae iis qui clamores et maleficia exercent cum luna obscuratur, ibid., 758 .--Qui utuntur praecantationibus, ibid., 772 --Clerici ne sint incantatores, ibid., 747 .--Quid agendum de sortilegis, ibid. --De damnatione ejus qui aliquem maleficio interfecerit, ibid., 748 .--Ariolos aut magos si quis episcopus aut clericus consuluerit, honore privetur, ibid., 1317 .--Magi vel incantatores non fiant sacris officiis dediti, ibid --Quae magorum praestigiis fiunt, non vera, sed phantastica esse probantur, ibid., 1318 .--Sortilegam et magicam artem episcopi omnibus modis eliminare studeant, ibid., 1323 .--Mulier malefica scopis correcta, ex parochia projiciatur, ibid., 1324 .--Quid est sors, ibid., 1325 .--Christiana et vera pietas planetarios expellit et damnat, ibid., 1326 .--Sortilegus Paschalis ab archidiaconatu deponitur propter incantationes et luculos quos colebat, ibid. --Clericos vel sacris officiis deditos, non oportet magos aut incantatores exsistere, aut phylacteria facere quae animarum suarum vincula comprobantur, ibid., 1392 .--Histrionibus et magis in vitio perseverantibus Eucharistia non est communicanda, vel magis et iisdem sacra non committantur mysteria, quod idem est, ibid., 1080 .--Incantatores dicti sunt qui artem verbis peragunt, ibid., 1402 .--Maleficiis impeditis ne coire possint, orationibus, eleemosynis et jejuniis subveniendum est, et non malefica arte, ibid., 1275 .--Magi sunt qui vulgo malefici ob facinorum magnitudinem nuncupantur, ibid., 1318 ,--Permissu Dei, elementa concutiunt, turbant mentes hominum minus confidentium in Deo, ac sine ullo veneni haustu, violentia tantum carminis interimunt, ibid. --Daemonibus accitis audent ventilare ut quoscunque suos perimant malis artibus inimicos, ibid. --Sanguine utuntur, et victimis saepe contingunt corpora mortuorum, ibid. --Magorum portentis per daemonum fallaciam illuditur curiositas humana, quando id imprudenter appetunt scire quod nulla ratione eis competit investigare, ibid. --Datur potestas immundis spiritibus ut perversos sibi captent, hoc est, pravos homines seducant, illos qui spernunt veritatem et credunt mendacio, ibid. --Stryges mulieres nocturnis illusionibus putantes et profitentes se equitare, et multa noctu terrarum spatia pertransire, damnantur et exsecrantur, ibid., 1324 .--Falsa opinio de his mulieribus et earum nocturnis equitationibus, quae innumeram multitudinem decipit, ibid. --Sacerdotes debent praedicare haec omnia esse falsa, ibid. --Pythonissae a Pythonio Apolline dictae, quod is auctor divinandi fuerit, ibid., 1319 .--Praestigium Mercurius primus dicitur invenisse, et dicitur praestigium, eo quod praestringat aciem oculorum, ibid., 1319 , 1320 .--Sortes omnino damnantur, nec inter Christianos debent nominari, ibid., 1323 .--Non statim debemus sub exemplo Jonae sortibus cedere, ibid., 1317 .--Sors non aliquid mali est, sed res in dubitatione humana divinam indicans voluntatem, ibid., 1325 .--Non est Deus consulendus, sed exemplo apostolorum in collatione fratrum fletu et precibus ad Deum fusis est agendum, ibid. --Sortes quia tractat Paschalis, et incantationes exercebat, et colebat luculos, ab archidiaconatu merito deponitur, ibid., 1326 .
 
 
-[0448] {#pl.221.0448}
+[448] {#pl.221.448}
 De signis Aaron et magorum coram Pharaone, Rupertus, abbas Tuitiensis, CLXVII, 598 .--Quod Saul spiritum Pythonis consuluit, et quod non tam Samuel, quam spiritus malignus apparuisse credendus sit, ibid., 1118 .--Magi seu aruspices populum Dei seducendo, illum acquisierunt, qualibus maxime Babylonii et Persae abundaverunt, id., CLXIX, 1006.--Magi non vera faciebant miracula, sed in visu apparentia, ibid., 105.--Magorum praestigia tempore Antichristi, ibid., 1073.--Magi ranis similes, ibid., 1126 .--Ars magica de ore bestiae exiit, ibid. --Magica ars bestia est, ibid, 1073.--Diabolus per ora impiorum magicae arti ascripsit, quae in baptismo geruntur, id., CLXX, 181 .
 Magus qui solus regem sequitur, Hildebertus, Cenoman. episc., CLXXI, 1363 .
 Magicae artis origo, Honorius Augustodunensis, CLXXII, 125 .
@@ -93,7 +92,7 @@ Contra dantes histrionibus, Petrus Cantor, Verbum abbreviat., CCV, 153 .
 ### SECTIO SECUNDA. Superstitio, Chimia, Chiromantia.
 
 
-[0449] {#pl.221.0449}
+[449] {#pl.221.449}
 SECTIO SECUNDA. Superstitio, Chimia, Chiromantia.
 Superstitiones monstruosae superinductae inter gentes in communi religione, Tertull, I, 578.--Omnis superstitio non jam philosophorum nec poetarum, nec populorum a quibus tradita est, sed dominantium Romanorum quibus occupata est, auctoritatem sibi exstruxit, ibid., 598.--Licet falsorum deorum inania atque conficta sint nomina, tamen in superstitionem deducuntur, et ad se rapiunt daemonia et omnis spiritus immundus per consecrationis obligamentum, ibid., 684.--Daemonia nullum habent nomen singulatim, sed ibi nomen inveniunt ubi et pignus, ibid. --Superstitiosi Caecilii actum indigne ferens Octavius, Tertullianus, Marcus, Minucius Felix, Octavius, III, 238 .--Calumnia paganorum de vana et demente superstitione Christianorum, de cultu asini capitis, genitalium antistitis, ac sacerdotis et quasi de adoratione sui parentis naturae, ibid., 260 .--Octavius ostendit a Caecilio perperam jacitari Romanos qui totius orbis imperio potiti fuerint superstitionibus rite observatis, ibid., 315 , 516 .--Non sectandae majorum impiae ac superstitiosae traditiones, quales erant de Scylla, Chimaera, hydra et Centauris, ibid., 552 .--De superstitiosis et absurdis gentilium ritibus, quibus vulneribus viriliumque excisione supplicabant, ibid., 638 .--De sacris adytis et de alectryomantica, ibid., 635 .
 Mimi ac pantomimi exsistentes apud ethnicos, Arnobius, V, 556.--De stupidorum capitibus rasis, atque Salepitarum sonitu, et fascinorum rubore, ibid., 559.--Res quaelibet quae in sacrificiis ethnicorum adhibebantur, ut farcimen, apexabo, hirciae, silicericium, longaeno, taedae, taeniae, polimina, plasea, siligo, fitilla, frumen, africia, gratilla, catumeum, conspilium, cubula, libum, caro strebula, pulpamenta, salsamina, quadrimis copulata frugibus, far pium, feudicae, rurucae seu aerumnae, gurgulio, ruminatoria saecula, augmentum, magmentum, velamen sanguinum, praeciciae, sunt totidem res superstitiosae, ibid., 612.--Tharis, seu panchaicae resinulae usus superstitiosus, ibid., 651.--Non minus fuit superstitiosus in ethnicorum sacris libandi mos thuris socius, et exponitur quid sit bria, simpuvium, musaei venerabiles, et mactus inferio vino esto, ibid., 654.
@@ -111,7 +110,7 @@ Superstitio populi clamantis strepitusque edentis in defectione lunae reprobatur
 Superstitio bestia, D. Eugyppius Thesaurus, LXII, 1010.--Superstitio de quo a veritate commoneatur, ibid., 876 .--Superstitio in cibis, ibid. --Superstitiosum quid, ibid., 947 .--De signis superstitiosis quibus perniciose daemonum societas comparatur, ibid., 949 .
 
 
-[0450] {#pl.221.0450}
+[450] {#pl.221.450}
 Superstitiones diabolicae Romae in Kalendis Januariis, B. Alcuinus, CI, 1178 .
 Superstitio plebeculae in vindicandis falsis reliquiis, S. Bernardus, abbas Anianensis, CIII, 747.
 Mulierculae superstitiosae notantur, S. Agobardus, episc. Lugdunensis, CIV, 221 .--Superstitiosi unde dicti, ibid., 219 .--De Judaicis superstitionibus, ibid., 77 .
@@ -125,7 +124,7 @@ Superstitionem Judaeorum magna vi compescuit Dominus, extrudens eos de loco regn
 De gentilium superstitionibus abolendis, (LI, sax. 5 monument. diplom.), Canutus I, rex Angl., CLI, 1178 .
 
 
-[0451] {#pl.221.0451}
+[451] {#pl.221.451}
 Superstitio quid, S. Bruno, Carthusianor. institutor, CLIII, 389 .
 Vanae observationes circa herbas et fontes vitaudae, P. Ivo, Carnot. episc., CLXI, 756 , 757 , 758 .--Nihil potandum aut manducandum ad subvertendum Dei judicium, ibid., 757 .--De exsecrabilibus quibusdam remediis quae medici suis in praecantationibus faciunt, ibid., 762 .--Quod constitutiones hominum partim sint superstitiosae, partim non, ibid., 748 .--Superstitiones et vanae observationes fugiendae, ibid., 368 .--Superstitiosa in lanificiis observatio vitanda, ibid., 655 .--Superstitiosa plurima hominum instituta, ibid., 748 .--De observatione dierum et mensium, ibid., 1325 .--Grave peccatum est dies observare, menses et annos, ibid. --Dies observare et menses aut annos ita ut certis diebus seu mensibus vel nolint inchoare, grave peccatum est, ibid.
 Superstitiones Judaeorum quibus se protegunt contra evangelicam praedicationem, significantur per delubra et urbes munitas, Rupertus, abbas Tuitiensis, CLXVIII. 134 .--Superstitio Judaeorum in cibis, id., CLXIX, 354.
@@ -151,7 +150,7 @@ Astrologiam divinantem nunquam est sectatus Gregorius, S. Gregorius Magnus, LXXV
 Carmen astrologicum libro Isidori de rerum natura ad regem Sisebutum additum, S. Isidorus Hispalensis, LXXXI, 516.--Astrologia, id., LXXXIII, 94 .--Astrologus, id., LXXXII, 372 .--Differentia astronomiae ab astrologia, ibid., 143 seq. --Astrologia et astronomia differentiarum, id., LXXXIII, 94 .
 
 
-[0452] {#pl.221.0452}
+[452] {#pl.221.452}
 Astrologi quinam, B. Alcuinus, CI, 464 .--Astrologia quid est, ibid., 332 .--Astrologica praedictio Christianis olim prohibita, ibid., 464 .
 Quo tempore Atlas astrologus insignis, Freculphus, Lexoviensis episc., CVI, 947 .
 Astrologi dicti sunt eo quod in astris augurantur, D. Ivo, Carnot. episc., CLXI, 1319 .
@@ -179,7 +178,7 @@ SECTIO SEXTA. Auspicia et auguria, palmoscopia.
 Auspicta et auguria Romana poenitenter omissa observata feliciter, Tertullianus, Minucius Felix, Octavius, III, 253 .--Ex avium auspiciis atque auguriis vibratum leviter a Caecilio telum, contra ipsum, Octavius Reguli Mancini, Pauli atque Caesaris exemplo retorquet, ibid., 320 --Daemones sub statuis et imaginibus delitescentes, extorum fibras animant, avium volatus gubernant, fortes regunt, oracula fundunt, falsis involuta responsis, ibid., 323 .--Auspicia, auguria, somnia et alia ejusmodi nunquam deos exsistere probare potuerunt, ut contendebat Caecilius, ibid., 604 .--Argumentum falsum Caecilii quo probare nititur ob auspicia et auguria a Sulpitio, Claudio, Junio, Flaminio et Crasso contempta Romanos, diis vindicantibus, caesos ac profligatos, ibid., 610 .--Caecilium refutat Minucius Reguli Mancini, Pauli ac Julii Caesaris exemplis ubi de solistenio, tripudio, ibid., 612 .--Auspicia, auguria, somnia, et alia apud ethnicos facta, daemonum ex fraudibus ac praestigiis profecta, ibid., 615 .--Quomodo daemonum artibus ac praestigiis, quae apud ethnicos supra consuetas naturae vires effecta videbantur, facta erant; ibi plura de somniis, variis sortibus et vatum furore, ibid., 618 .--Daemones extraordinariorum apud ethnicos effectuum se fuisse auctores declaraverunt; atque ii refelluntur qui haec solis sacerdotum artificiis et fraudibus edita fuisse garriunt, ibid., 622 .
 
 
-[0453] {#pl.221.0453}
+[453] {#pl.221.453}
 Auguria vetita, S. Cyprianus, IX, 325 .--Romani imperii potentia non est imputanda auspiciis auguriisve; haec omnia esse daemonum praestigias constat, ibid., 572 .
 Ethnici patrios et avitos ritus commutaverant in servatis de coelo signis, ex arce, clarigatione, acuminibus auspicatis, Arnobius, V, 420.--De tauris candidis in Albano monte mactatis, apud ethnicos, de extis percoctis aut semicrudis projiciendis, etc., ibid., 427.--Aruspicina post Tagem, initium habuit, ibid., 431.--Aruspicum, ariolorum et vatum ethnicorum eos impulit ad ridiculas criminationes adversus Christianos, avaritia, ibid., 735, 736.
 Aruspices trepidabant, Lactantius, VII, 672 .--Ab auguribus prorsus differebant aruspices, ibid., 673 .
@@ -199,7 +198,7 @@ De vindicta in Madianitas et Balaam ariolum, Rabanus Maurus, CVIII, 794 .--De so
 Aruspices qui, Hincmarus Remens., CXXV, 718 .--Augures qui, ibid. --Arioli sunt, qui circa aras idolorum nefarias preces emittunt, et funesta sacrificia offerunt, hisque celebritatibus daemonum responsa accipiunt, ibid. --Incantatores sunt qui artem sortilegam verbis peragunt, ibid. --Pythonissae et ventriloquae quae, ibid. --Augures sunt, qui volatus avium et voces attendunt, ibid. --Malefici investigandi et puniendi, ibid., 726 .--Maleficiorum inter conjuges varia genera et exempla, ibid., 716 .--Maleficio liberata puella per S. Basilium, ibid., 721 .--Sunt et alii qui divinant ex ossibus mortuorum, cineribus carbonibusque exstinctis, de capillis, de pilis locorum genitalium virorum ac feminarum, cum filulis colorum multiplicium, ex herbis variis, et cochleolis et serpentium particulis, ibid., 717 .
 
 
-[0454] {#pl.221.0454}
+[454] {#pl.221.454}
 Augures et pantomimi artibus suis tenuntiantes possunt ad fidem recipi, Isidorus Mercator, CXXX, 419 .--Auguria et caetera id genus deliramenta omnino vitanda sunt, ibid., 1176 .--Auguriis et divinationibus vacans excommunicatur, ibid., 405 .
 De incantatoribus, maleficis et sortilegis, Regino, Prum. abbas, CXXXII, 349 - 350 .--Auguria vetta, ibid., 350 .
 Ut clerici auguria non credant, nec divinationes exquirant, Atto, Vercell. episc., CXXXIV, 37 .
@@ -220,7 +219,7 @@ Qui sint incantatores, arioli, aruspices, physici, vultivoli, imaginarii, conjec
 SECTIO SEPTIMA. Necromantia, sciamantia, phycomantia.
 
 
-[0455] {#pl.221.0455}
+[455] {#pl.221.455}
 Pagani defunctos desiderant in imaginibus videre, gestiunt eorum memorias in statuis retinere, Tertullianus, Minucius Felix, III, 299 .
 Historia ethnicorum absurda qua Numa Pompilius a Jove, Fauni et Pici artibus evocato, fulminis procurationem didicisse jactitabatur, Arnobius, V, 590.
 Daemones necromantias, ipsi sortes et oracula invenerunt, ut mentes hominum per ambiguos exitus mentita divinatione deludant, Lactantius, VI, 1036 .
@@ -244,7 +243,7 @@ De divinatione mortis et vitae, Beda Ven., XC, 963 .
 De his qui divinationes expetunt, Halitgarius, Cameracensis episc., CV, 685 . ( Vide supra Crisconium Afric., LXXXVIII, 876 .)--Quod non licet Christianis observationes diversas attendere, ibid., 685 .
 
 
-[0456] {#pl.221.0456}
+[456] {#pl.221.456}
 De illis qui divinationes requirunt, Burchardus, CXL, 834 .--De natura daemonum, ibid., 834 .--De divinatione daemonum, ibid., 845 .
 Daemonum scientia stultitia est, S. Bruno, Herbipolensis episc., CXLII, 351 .--Diabolus maxime iniquus et dolosus, ibid., 180 .--Diabolus aspis, basilicus, leo et draco dicitur, ibid., 340 .
 Natura daemonum, D. Ivo, Carnot. episc., CLXI, 765 .--De divinatione daemonum, ibid. --De illis qui immolant daemoniis aut daemones invocant, ibid., 755 , 757 , 758 .--Nihil de area aut de torculari daemoniis sacrificandum, ibid., 777 .--Varia divinationum genera, ibid., 761 .--Causae divinationum, ibid., 762 .--Poenitentia quae, iis qui divinationes expetunt, ibid., 746 .--De multiplici genere divinationum, ibid., 1318 .--Quot modis daemones futura praenoscunt, ibid., 1322 .--Sors nihil est aliud quam divinatio, et maleficium esse dicitur, ibid., 1323 .--Vaticinatorum poenae, ibid. --Exemplo Jonae et Matthiae non est sortibus indifferenter credendum, ibid. --Divinationis scientiam, augura aut sortes qui profitentur, consulunt, vel docent, ab ecclesia habeantur extranei, ibid., 1394 .--Vaticinatores qui se futura denuntiant scire, caesi de civitate jactentur, ibid., 1323 .

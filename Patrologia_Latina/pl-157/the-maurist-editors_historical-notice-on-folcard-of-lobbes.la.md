@@ -1,17 +1,17 @@
 ---
-id: pl.157.6954
-sigla: pl.157.historical-notice-on-folcard-of-lobbes
+id: pl.157.6954.la
+work: pl.157.6954
 title: "Historical notice on Folcard of Lobbes"
-work: "Historical notice on Folcard of Lobbes"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6954.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Historical notice on Folcard of Lobbes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Notitia historica
 NOTITIA HISTORICA IN FOLCARDUM( Hist. litt. de la France, IX, 348)

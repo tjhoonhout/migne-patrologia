@@ -1,17 +1,17 @@
 ---
-id: pl.141.6588
-sigla: pl.141.preliminary-observations
+id: pl.141.6588.la
+work: pl.141.6588
 title: "Preliminary Observations"
-work: "Preliminary Observations"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1161"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6588.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Preliminary Observations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 141  
 **Columns**: 141–1161  
-
 [141] {#pl.141.141}
 Observationes praeviae
 OBSERVATIONES PRAEVIAE.

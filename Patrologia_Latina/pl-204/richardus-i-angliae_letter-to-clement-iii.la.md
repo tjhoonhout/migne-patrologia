@@ -1,17 +1,17 @@
 ---
-id: pl.204.7956
-sigla: pl.204.letter-to-clement-iii
+id: pl.204.7956.la
+work: pl.204.7956
 title: "Letter to Clement III"
-work: "Letter to Clement III"
 creator: "Richardus I Angliae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204–1506C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7956.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Letter to Clement III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Richardus I Angliae  
 **Series**: PL 204  
 **Columns**: 204–1506C  
-
 [204] {#pl.204.204}
 Epistola ad Clementem III
 EPISTOLA RICHARDI ANGLORUM REGIS AD CLEMENTEM III PONTIFICEM ROMANUM De pace facta inter ipsum et Tancredum regem. (RYMER, Faedera, Conventiones, Litterae inter reges Angliae et alios. Londini 1816, in-fol.; tom. I, pag. 68.)

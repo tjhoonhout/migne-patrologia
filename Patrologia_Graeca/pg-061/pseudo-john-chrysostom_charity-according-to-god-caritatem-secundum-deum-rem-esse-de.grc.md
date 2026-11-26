@@ -1,17 +1,17 @@
 ---
-id: pg.061.3363
-sigla: pg.61.charity-according-to-god-caritatem-secundum-deum-rem-esse-de
+id: pg.061.3363.grc
+work: pg.061.3363
 title: "Charity According to God (Caritatem secundum deum rem esse deo dignam)"
-work: "Charity According to God (Caritatem secundum deum rem esse deo dignam)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 61"
+authority-type: father
+edition: "PG 61"
 columns: "681–683"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3363.xml)"
 status: current
-anchors: "sigla.reference — {#pg.61.colN}"
+anchors: "migne-column — {#pg.61.colN}"
 ---
 
 # Charity According to God (Caritatem secundum deum rem esse deo dignam)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.61.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 61  
 **Columns**: 681–683  
-
 [681] {#pg.61.681}
 
 ### IN SEQUENTIA SUPPOSITITIA OPUSCULA

@@ -1,80 +1,79 @@
 ---
-id: pl.088.8700
-sigla: pl.88.life-of-saint-medard
+id: pl.088.8700.la
+work: pl.088.8700
 title: "Life of Saint Medard"
-work: "Life of Saint Medard"
 creator: "Venantius Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
-columns: "88–0540C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 88"
+columns: "88–540C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8700.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Life of Saint Medard
 
 **Author**: Venantius Fortunatus  
 **Series**: PL 88  
-**Columns**: 88–0540C  
-
+**Columns**: 88–540C  
 [88] {#pl.88.88}
 Vita S. Medardi
 VITA SANCTI MEDARDI EPISCOPI NOVIOMENSIS ET TORNACENSIS.
 1. 1 Beatissimi Medardi antistitis Vitam, quae per universum orbem virtutum propalatur insignibus, nequivimus silentio praeterire, quamvis non valeamus 2 gestorum cuncta perstringere. Et quia solemnitatis ejus diem, veneratione perspicuum, omnium populorum catervas quotannis expetere, depositionis suae commemoratio principalis invitat; crescat in universorum pectoribus pro fidei 3 ardore devotio, dum sanctorum panditur magnitudo, ut si in hac rarus sit qui existat imitator operis, cunctos tamen faciat ejus intercessio potiores. Hujus ergo originem propterea primum suggestio nostri sermonis insinuat, ut nullus forsitan desperationis obstaculo magis culpandus 4 offendat, quoniam Deum integro amore diligere, non facit gentium divisa discretio, sed unita 5 fidei plenitudo, 6 ne divina gratia, quae volentibus cunctis generalis ostenditur, 7 specialis esse judicio fallente credatur.
 
 
-[0535B] {#pl.88.0535b}
+[535B] {#pl.88.535b}
 2. Pater igitur hujus, nomine 8 Nectardus, de forte Francorum genere, non fuit infimus libertate. Mater vero Romana, nomine Protagia, absolutis claruit servitute natalibus: quae in Christi tabernaculis (ut censemus) pretioso fecunda partu plus placuit, quam si integritate servata nequaquam se vinculis virilibus tradidisset; quorum in Viromandensi territorio et habitatio fuisse dignoscitur, et origo. In qua urbe cum adolescens ad scholam recurreret, 9 casululam, quam ei sua genitrix fecerat, per ipsum ad artificem componendam direxit: quam in itinere caeco a se invento mox praebuit. Similiter quidquid ad escam accipere deberet, dum suorum parentum gregem 10 pasceret, si pauperem vidisset, cibum egenti porrigebat, ipse ferens inopiam, diei ducens jejunia. Nec illud est reticendum rei gestae mysterium. Dum adhuc esset in scholis vir sanctus, parvus et innocens, dicit ad 11 Eleutherium quemdam puerum, quod publica in actione 12 comitivam assumeret, et cum triginta annorum vitae spatium caperet, ipsum dixit futurum summum Dei pontificem, qui in Tornaco civitate pastor est datus Ecclesiae. Ita sanctus quod praedixit quasi propheta divino spiritu jam probavit.
 
 
-[0536A] {#pl.88.0536a}
+[536A] {#pl.88.536a}
 3. Deinde cum crebrius ad templorum oracula 13 fidei monitu promulgante discurreret, et tenerositatis annos, libratis patientia moribus, temperaret propriae voluntatis arbitrio, dum mundi illecebras vitando despiceret, officium sacerdotis excepit, pariter et animo conversus et habitu. Morum claritate praecellens, confestim claruit, apud urbis pontificem conversatione praecipuus, apud cunctos mentis 14 puritate sincerus. Nunquam se laetitiae ubertate plus extulit, nunquam moeroris acerbitate turbavit. Fuit semper tolerans in adversis, mitis in prosperis, cunctos sibi obedientiae sedulitate praeferens, egentibus larga miseratione succurrens, et ex omnibus calcato vitiorum fomite, angusti callis tramitem, sanctae conversationis gressu surgente, conscendens, quidquid adversum est horruit, quidquid pretiosum elegit. Quid plura? Ut hospes cerneretur in saeculo, et jam possessor esset in coelo, tunc crescentibus muniis per 15 singulos sacerdotii honores, interjecta discretione temporum, ecclesiastici moris tenorem percurrens, presbyterii officium electus excepit, probatus obtinuit; et ita se deinceps sanctis coepit publicare virtutibus, ut Christi merito putaretur alumnus.
 
 
-[0536B] {#pl.88.0536b}
+[536B] {#pl.88.536b}
 4. Contigit ergo ut, autumni tempore, fructus 16 mitescente botri succo, varicantem vindemiam ubertas ostenderet, per quam latronis temeritas ejus gratiam publicaret. Intempesta igitur nocte, cum potius in humanis corporibus, curarum diversitate seclusa, dominante silentio, blandi soporis onus incumbit, vineam suam, 17 cupiditate fraudis impulsus, latro capiendus expetiit, tenendus irrupit. Tunc praedam gladio secante corripiens, ipse magis praedatus, intra patentia septa constringitur; et quod effringere violentus voluit, nequaquam evasit. In posterum, suo crimine captivatus, gustum habere de fructu non meruit, et redeundi aditum ebrius non invenit; nec mittere poterat quod praesumpserat, nec auferre fas habuit quod ambiebat; sed cum inibi primo diluculo, rei praescius, vineae dominator occurreret, furem reperit, quem sua jam praeda praevinxerat, et uterque alium mutato jure servabat. Tunc usque adeo sancti ultio rei saevit in crimine, ut uvas propria manu discerpens, augmentum magis illi profusa oblatione tribueret, et delictum objurgatione castigans, remeandi aditum indulgeret.
 
 
-[0537A] {#pl.88.0537a}
+[537A] {#pl.88.537a}
 5. Pari igitur meruit poena percelli, vel perdurante insidia coerceri, qui vasa ejus, domum nocturna obreptione praeveniens, distenta melle, furatus fuerat. Custodes deceptione callida fallere potuit, pecus quod rapuerat temerarius non evasit. Castrorum habitacula sublatae apes cum indignatione linquebant; ubique furem non casto ditantes opere, sed aculeorum saevitia persequentes, quousque latronis detecta confusio, sancto quod fraudaverat reddidit, et veniam prostratus invenit; sed nec immerito pia sacerdotis indulgentia reum non damnabat ex crimine, quem ipsa ultrix praeda torquebat.
 
 
-[0537B] {#pl.88.0537b}
+[537B] {#pl.88.537b}
 6. Accidit etiam simile sub hac proditione mysterium. Dum viator quidam juxta domum ejus agendi itineris copia praeteriret, capiens illius callida fraude juvencum, furti scelere tintinnabulum collo praeripuit; atque hiatum ipsius impressi graminis fraude condemnans, nullius contemplatione deprehensus abscessit; et cum jam se censuit vel criminis evasisse periculum, vel sortitum compendia fuisse per furtum, obstaculo nullo 18 serata, ipsa dedit praeda tinnitum, cupiens domini redire praesidio: quae quamlibet abditis penetralibus studio diligenti locata vel ferrata claustrorum obsecratione retrusa maneret, tinniente ambitu scelus nullo modulante vulgabat, hiatu ingenti vomens, auctorem criminis querela geminante confudit. Tunc latro praeterita memorans, confusa mente perculsus, revexit domino territus quod abstulerat, 19 quod etiam pietatis studio non servabat. Ita demum reddita juri naturae, coepit species se non animata celare, nec sonitu se nisi pulsa detegere. Sanctus igitur athleta Christi, absque reatu proprio, pro delicto confunditur alieno; atque ideo mercedem reo pro culpa tribuit, ne inani ambitione tristior remearet 20 .
 
 
-[0538A] {#pl.88.0538a}
+[538A] {#pl.88.538a}
 7. 21 Quadam vice praecelsus Clotarius rex in procinctu, Francorum movens exercitum, cum transisset fluvium, cujus est 22 Sumina vocabulum, omnia quae inveniebant loca praedantes et pecora, pervenientes inter 23 castellum quod fertur Noviomagum, et Isaram fluvium, quidquid fuit 24 vehiculorum, carra, vel 25 summas trahentium, pedes affigentes, de loco nullatenus moverunt per triduum. Ad villam sancti Menardi, quae 26 Sellentiacum dicitur, occurrunt viro sanctissimo; et data oratione 27 discaricantes quae tulerant, laxati pergunt itinera.
 
 
-[0538B] {#pl.88.0538b}
+[538B] {#pl.88.538b}
 8. Nec illud omittendum est, quod per miraculum factum est. Cum porcarii sui in glandem porcos deducerent, et ab iniquis hominibus furto subducti fuissent, divina mox virtute soli, de longa regione, nullo homine sequente, ad sanctum virum reducti sunt. Nec hoc inter reliqua miranda signa praetereat. Quidam, Tosio nomine, daemonis graviter oppressus infestatione, curari meruit expresso viri Dei signaculo.
 9. Sed cum jam multimodis virtutum fulgeret studiis, famaque ejus per diversa orbis spatia gratia crescente praecelleret, defuncto Viromandensium urbis pontifice, 28 in ejus locum consecratur episcopus. Ubi conversatione coelesti ter quinis annorum circulis in sanctimonia ipsius officii sacerdos exstitit pretiosus; et nisi quod percussor corporis defuit, martyrium confessor implevit. Sustinuit jugiter diabolo praeliante calumniam, sed pervenit victor meritis ad coronam. Tunc pontifex beatissimus, membrorum compage, protenta longaevitate defessus, 29 spiritum requiem deprecatus emisit, et convexa coeli athleta triumphalis ascendit. Inter reliquos, etiam asseverante (ut vidit) 30 Willacario presbytero, quando sanctus Medardus accepit corporis transitum, ipsius horae momento coeli prorsus aperti sunt et ante sancti corpusculum fere per tres horas divina luminaria cunctis videntibus astiterunt; moxque in terra grande fluxit diluvium, ita ut plueret multum calida aqua de nubilo.
 
 
-[0539A] {#pl.88.0539a}
+[539A] {#pl.88.539a}
 10. Cujus corporis solemne pignus, praecellentissimi 31 Clotarii principis Francorum vel devotione vel tempore, Suessionensium urbs, tanti muneris praemio ditata, promeruit. Sed cum omnium populorum fides solemni ambitione, gravissimo feretro, tradenda sepulturae membra conveheret, et unanimitate vel amore gestandi onus leve sentiret, tunc obviam sanctum habuit, damnatis aurium dudum aditibus, surdus quidam occurrens; et pretiosi velaminis peplum osculans, psallentium illico stupens melos audivit, et fraudati sensus usum recipere mundatus fide promeruit.
 
 
-[0539B] {#pl.88.0539b}
+[539B] {#pl.88.539b}
 11. Postquam igitur, devotione fidelium maximo decore praefulta ejus tumuli urna exornata surrexit, prolixum est enarrare quantis se virtutibus quantisque pro debilium clamor attollat emundatione tropaeis; a quo quidquid fusis precibus expetitur, incunctanter effectibus obtinetur. Hujus igitur templi pro foribus paralyticus quidam depositus et ejectus, 32 quem omnium membrorum debilitas diverso jure discreta damnaverat, pristinae incolumitatis meruit augmenta suscipere, et salutis gloriam obtinere, ut singulis vigor artubus redditus confestim, suffragante remedio, astaret illaesus, et cujus prius communis usum sermonis adnexa palato lingua confuderat, virtutem sancti antistitis resoluta oris compage laudabat.
 
 
-[0540A] {#pl.88.0540a}
+[540A] {#pl.88.540a}
 12. Protinus scilicet saepe palam triumphante mysterio, quos iniqua ferri ponderis retentacula gressibus negatis astrinxerant, ad templi oraculum summus antistes veniendi praestitit facultatem; et robustam metalli naturam exsuperans, vasta compedum vincla confregit. Multos igitur promiscui sexus, quos membrorum debilitas miseranda contraxerat, usibus restitutis, virtus medica indiscrete solvebat. Crebrius etiam oculorum captis lumine, purgatis tenebris, praesidium contemplationis indulsit, et redivivae lucis compendia desertis habitaculis restauravit. Multa quoque et innumera virtutum suarum insignia, quae diebus singulis ex more concrescunt, relatio nostra praeteriit, ut nec lateret silentio magnitudo operis, nec diei consumeret spatium tanta prolixitas dictionis.
 
 
-[0540B] {#pl.88.0540b}
+[540B] {#pl.88.540b}
 13. Hujus ergo piam Majestatem fusis indesinenter precibus exoremus, ut [clementissimi Theodeberti, regis nostri, felicitatem, crebris successibus dilatatam, et in externis gentibus justo dominandi jure procul extensam, pro sua pietate longaevet, et clementissimi Sigiberti quondam regis animae sempiternam requiem praestare dignetur, qui 33 templi ejus spatia devotus extendens, ad excelsa fastigii tegmina sumptuoso decore perduxit, quatenus eodem intercedente, servato culmine regii diadematis, protendantur sceptra regiae potestatis, ac perinde medelam populis, pacemque tribuat universis;] conferat etiam petitum pro delictorum indulgentia cunctis generale praesidium, qui speciale solemnitatis suae hodie mundo praestitit ornamentum 34 .
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 De sancto Medardo episcopo Noviomensi, plura diximus in notis ad carmen 20 lib. II Oper. Fortunquae legesis. Mss. Audumaropolitanum et Velseri addunt: Ejus insignia cuncta. [BOLLAND.] Mss. Belfortii, amore. [BOLL.] Acher., ostendat. Noviomense, unitatis plenitudo. [IDEM.] Advertat lector Fortunatum ibi loqui de gratia sanctitatis, quae nullius gentis aut familiae, vel Fortunae, propria ac singularis est, cum nemo sanctificetur, nisi in Christo Jesu, apud quem non est Judaeus, neque Graecus, non est servus, neque liber, etc., sed ipsa volentibus cunctis generalis ostenditur; ita tamen ut voluntas praeparetur a Domino. Ipse est enim, ut ait Apostolus, qui operatur in nobis et velle et perficere pro bona voluntate. Lege ipsum Fortunatum, in expositione Orationis Dominicae, ad illa verba: Fiat voluntas tua. (Secundae curae nota. ) Id est, propria gentium aliquarum. Auctor Vitae sancti Medardi, quae exstat apud Surium, ait Medardum patre Nectardo et matre Protagia genitum, apud Salentiacum, haereditariam praedecessorum suorum possessionem, natum atque altum fuisse. Est autem, ut subdit, praedium illud Salentiacum in episcopatu situm Viromandensi, in regione autem Noviomensi. Casula proprie vestis sacerdotalis, quasi parva casa dicta, quod totum corpus tegat et amiciat. Vel laicis tamen id genus vestis commune fuisse constat ex Procopio, lib. II Belli Vand., c. 26, asserens eam servo ac privato convenire, non imperatori, iis verbis: Ἀρεσβίνδος οὐδέν τι μελήσας, αὐτῶ ἕπετο ιμάτιον ἀμπεχόμενος, οὔτε ἄλλω στρατευομένω ἀνδρὶ ἔπιτηδείως ἔχον, ἀλλὰ δούλω, ἢ ἰδιώτη παντάπασι πρέπον. Κασοῦλαν αὐτὸ τῆ Λατίνων φωνῆ καλοῦσι Ῥωμαίοι. Tria Mss. addunt porcorum; verosimilius Radbodus, equorum; hoc enim ingenuo puero convenientius.[BOLL.] Ac sane, quod a Medardo adhuc puero factum narrat Radbodus, scilicet, quod cum famuli forte domo abessent, nec esset qui fessos equos pastum duceret, et pater id muneris Medardo injunxisset, is praetereunti homini, cui equus perierat, misericordia commotus, de paternis equis unum dedit, declarat quo in sensu accipienda sint verba Fortunati. Colitur sanctus Eleutherius die 20 Februarii, ad quem diem vide Acta ejus apud Bolland., in quibus et hoc de illo vaticinium sancti Medardi narratur. Comitiva hic sumitur pro dignitate comitis. Videsis quae diximus in notis ad carmen 16 libri VII. Plura Mss., fidei monita promulgando. [BOLL.] Ms. Maximini, sinceritate purus. [IBID.] Acherius, singulis sacerdotii honoribus, id est inferiores gradus, ad sacerdotium certo ordine ferentes, percurrendo. Alia Mss.: mitescentibus botris, succo varicante vindemiae. [BOLL.] Boscius: Fructus capiendi impulsus latro expetiit et irrupit. [IBID.] Alia, servata, vel servato. [IDEM.] Alia: Quo actus pietatis studio non errabat; alia: Quo veniam pietatis studio non orabat. [BOLLAND.] Confer haec cum poemate de eodem sancto Medardo scripto a Fortunato, l. II, c. 20. Vita a Boscio relata in Biblioth. Floriacensi hic desinit. Haec num. 7 relata deerant in Mss. Maximini. [BOLL.] Alii, Somma, vulgo la Somme, antiquioribus Somona. [BOLL.] An forte Nigella, vulgo Nelle oppidum medium inter utrumque flumen? Vita tertia: inter Isaram fluvium, et urbem Noviomagum, quasi hanc jam transisset exercitus, quod minus probo. Radbodus inter Noviomum et Isaram rem actam ait. [BOLL.] Vehicula, id est, equi, Gallice voitures. [BOLL.] Ms. Velseri, saumas, alii sagmas, et sagmata; apud Radbodum plaustra scribuntur; apud Monachum Suess., carpenta. [BOLL.] Ms. Noviom., Sacenliacum, vulgo Sallency, prope Noviomum. [BOLL.] Discaricare est onus de plaustro, aut equo deponere. Vide Dufr., in Gloss. Cointius, ad an. 530, num. 14, ait Medardum successisse hoc anno Alomero in sede Viromandensi. Is postea sedem suam Noviomum transtulit, ac paulo post sancto Eleutherio episcopo Tornacensi, vita functo, Tornacensis ipse episcopus creatus est, summa cleri ac populi totius consensione et acclamatione, nec non regum favore, ac sic unanimi, pontificali videlicet ac regali, auctoritate, duas illas Ecclesiam unam fecit, ut ait Radbod. in Vita sancti Medardi, num. 19. Idem tradit causam ob quam is sedem episcopalem a Viromandis Noviomum transtulerit. Illa scilicet urbs frequentibus Barbarorum excursionibus cum devastata fuisset, ac nova timeretur incursio, Noviomum, ceu tutiorem in locum, cum arte, tum ipsa natura satis minutum ac vallatum, sedem duxit transferendam. Est scilicet ea regio (ut ibidem Radbodus, num. 16, describit) silvis circumdata, et paludibus, et sua ipsius habilitate contra hostiles non parum munita excursus. Ipse quoque inter geminos rivulos constitutus est Noviomus, ab Oriente Galliola, ab Occidente Margareta circumfluitur, quos ambos tertius quidam suscipit, qui Versa nominatur; et sic pariter confluentes non longe a moenibus illis in Isaram, qui magni est nominis, dilabuntur. . . Est etiam locus ipse ab Oriente et Occidente adeo rupibus vallatus et rivulis, montibus quoque et vallium cuniculis, quod contra plurimam hostium incursionem a paucis commodissime possit defendi. Cointius refert obitum sancti Medardi ad an. 545, ostendens nec post an. 530 creatum episcopum Viromandensem, nec post 545 vita esse functum. Nam res, inquit, ab eo gestae, antequam Tornacensis episcopus crearetur, breviori temporis spatio quam biennio circumscribi non possunt. At sanctus Eleutherius, cui Medardus in sede Tornacensi successit, obiit an. 532. Non is igitur post an. 530 Viromandensis episcopus creatus fuisse dicendus est. Neque rursus dici potest ante an. 530 Viromandensem sedem conscendisse, cum non ante annum 544 beata Radegundis a beato Medardo, Noviom. episcopo, velum acceperit, ut in ejus Vita narratur. Quamobrem cum is sederit episcopus quindecim annis, consequitur ut nec ante annum 530 creatus fuisse episcopus existimandus sit, nec post 545 obiisse. Hujusce chronologiae ratio videtur cum eo consentire quod narrat Radbodus, sanctum Medardum, Tornacensem episcopum creatum sub sanctissimo Remigio Rhemorum archiepiscopo, siquidem Remigius, ut vult Cointius, obiit an. 533. Aliis mss. Willicharius et Walcharius. Scilicet, ut in ejus Vita narrat Radbodus, cum ad eum, jam ad extrema redactum, visendum Clotarius accessisset, et ipse mandasset ut sua in ecclesia sepeliretur, rex enixe ab eodem petiit et impetravit ut Suessionis se humari pateretur, asserens se super corpus ejus basilicam decenter exaedificaturum, et ad laudem et gloriam divinae Majestatis coenobialem servorum Dei regulam ordinaturum.
 
 
-[0540C] {#pl.88.0540c}
+[540C] {#pl.88.540c}
 In tertia Vita, cap. 24, ejus infirmitas hisce verbis explicatur: Utroque pede in posteriora reflexo, ad vitam quodammodo semivivens tenebatur imago, quia et manus nugaciter vacabant ab opere, nec ad aliquid agiles exeri, nec dissipatae saltem ori habiles erant applicari.
 Hic desinit ms. Caesaris insulae. Chiffletius etiam quaedam mss. habuit, in quibus deerant vota pro regibus mox nominandis. [BOLLAND.] De sancti Medardi basilica, et in ea perficienda studio Sigiberti et opera, legesis quae adnotavimus ad c. 20 lib. II Op. Fort. Haec conclusio apud Acher. ex Mss. Corbeiensi et Resbacensi paulo prolixior, et aptior annuo in Ecclesiis usui legitur hoc modo: Hujus ergo piam Majestatem fusis indesinenter precibus exoremus, ut conferat pro delictorum indulgentia cunctis generale praesidium, qui speciale solemnitatis suae hodie mundo praestitit ornamentum. Quae cuncta praeconia sunt non modo ejus qui accepit ut dignus pro nobis suffragator assistat, sed potius sanctae et inseparabilis Trinitatis, cui honor et potestas, virtus et imperium, laus et jubilatio, in omni gente, loco et tempore, et per infinito saeculorum saecula.

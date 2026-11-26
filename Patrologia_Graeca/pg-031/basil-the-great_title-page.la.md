@@ -1,0 +1,25 @@
+---
+id: pg.031.393.la
+work: pg.031.393
+title: "Title Page"
+creator: "Basil the Great"
+language: la
+original-language: no
+translation-of: pg.031.393.grc
+authority-type: father
+edition: "PG 31"
+columns: "6"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/393.xml)"
+status: current
+anchors: "migne-column — {#pg.31.colN}"
+---
+
+# Title Page
+
+**Author**: Basil the Great  
+**Series**: PG 31  
+**Columns**: 6  
+[6] {#pg.31.6}
+
+### S. P. N. BASILII, CÆSAREÆ CAPPADOCIÆ ARCHIEPISCOPI, OPERA OMNIA QUÆ EXSTANT, VEL QUÆ SUB EJUS NOMINE CIRCUMFERUNTUR, AD MSS. CODICES GALLICANOS, VATICANOS, FLORENTINOS ET ANGLICOS, NECNON AD ANTIQUIORES EDITIONES CASTIGATA, MULTIS AUCTA : NOVA INTERPRETATIONE, CRITICIS PRÆFATIONIBUS, NOTIS, VARIIS LECTIONIBUS ILLUSTRATA, NOVA SANCTI DOCTORIS VITA ET COPIOSISSIMIS INDICIBUS LOCUPLETATA, OPERA ET STUDIO Monachorum ordinis sancti Benedicti e congregatione S. Mauri. ACCURANTE ET RECOGNOSCENTE J.-P. MIGNE, BIBLIOTHECÆ CLERI UNIVERSÆ, SIVE CURSUUM COMPLETORUM IN SINGULOS SCIENTIÆ ECCLESIASTICÆ RAMOS EDITORE TOMUS TERTIUS PARISIIS APUD GARNIER FRATRES, EDITORES ET J.-P. MIGNE SUCCESSORES, IN VIA DICTA : AVENUE DU MAINE, 189, OLIM CHAUSSÉE DU MAINE, 127. 1885

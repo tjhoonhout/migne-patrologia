@@ -1,17 +1,17 @@
 ---
-id: pl.114.5682
-sigla: pl.114.prologue-to-the-seven-canonical-epistles
+id: pl.114.5682.la
+work: pl.114.5682
 title: "Prologue to the seven canonical epistles"
-work: "Prologue to the seven canonical epistles"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5682.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Prologue to the seven canonical epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Jerome  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Prologus in septem epistolas canonicas
 PROLOGUS S. HIERONYMI IN SEPTEM EPISTOLAS CANONICAS.

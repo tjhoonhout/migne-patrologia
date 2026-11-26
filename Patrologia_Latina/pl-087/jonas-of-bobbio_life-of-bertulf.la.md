@@ -1,17 +1,17 @@
 ---
-id: pl.087.6213
-sigla: pl.87.life-of-bertulf
+id: pl.087.6213.la
+work: pl.087.6213
 title: "Life of Bertulf"
-work: "Life of Bertulf"
 creator: "Jonas of Bobbio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6213.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Life of Bertulf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Jonas of Bobbio  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Vita Bertulfi
 VITA S. BERTULFI ABBATIS BOBIENSIS TERTII.(Ex Mabill., Acta ordinis S. Benedicti.)
@@ -146,5 +145,5 @@ DE LEOPARDO MONACHO.
 24. At nos fortassis rodet quispiam et carpet, quod haec inserere hoc loco voluimus; sed nos tamen quae ad Dei gloriam faciunt silere nequivimus. Ille vero dijudicet recipiendane sint vel rejicienda haec Dei dona, qui talia non abnuit nec abjicienda sentit quae fidei canon admittit.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Arnuifus nondum in solitudinem secesserat cum ipsi junctus est Bertulfus, sed adhuc in episcopatu degebat. Eustasius siquidem ad quem postea Bertulfus relicto Arnulfo se recepit, decessit anno 635, quo anno sanctus Arnulfus « Mettensium praesul, » inquit Frodoardus in lib. I Hist. Rhem., synodo Rhemensi sub Sonnatio celebratae « invenitur interfuisse. » Surio Procum Cleronensis urbis pontificem, insigni menda, cum scribendum sit Dertonensis. Est autem Dertona, seu Tortona, urbs Liguriae episcopalis sub metropoli Mediolanensi, media inter Genuam et Placentiam. Codex Compendiensis distincte habet Prowm nomine Dertonensis urbis pontificem, nec aliter praetulisse videtur Codex quo usus est Surius, quamvis incertum sit num vitiatum non sit episcopi nomen, qui in Italiae sacrae tomo IV Penus sive Pinus et Proculus dicitur. In tomo IV Italiae sacrae, ubi de abbatibus Bobiens., in Bertulfo, exstat Honorii privilegium de immunitate coenobii Bobiensis, datum III Idus Januarii, imperii Heraclii Augusti anno 8, indict. 1, quae notae anno Christi 628 conveniunt. Caetera sancti Bertulfi gesta silentio pressit Jonas, nec ea quidem pauca, siquidem ea quae in itinere Romano facta hactenus descripsit, initio praelaturae sancti Bertulfi contigisse ex citato Honorii privilegio colligitur. Et tamen Jonas post ipsius Bertulfi obitum haec scribebat, cum ei annos regiminis tredecim, supra num. 3, tribuat, et lucubrationes has Boboleno Bertulfi successori in prologo Vitae sancti Columbani praemisso inscribat. Porro sancti Bertulfi memoria, quae in antiquis Martyrologiis desideratur, in Benedictino celebratur XIV Kalend. Septemb., quo die sanctus Bertulfus obiit, postquam coenobium Bobiense post beatum Attalam annos tredecim rexerat. Surius scribit Yrae. Iria fluvius est Liguriae ex Apennino monte apud Antilam, Dertonam et Castrum-Novum fluens postea in Padum influens, aliis Scripia, vulgo la Scrivia dictus, inquit Philippus Ferrarius in Lexino. SS. Theodaldi et Baudacharii, duorumque superiorum, Merovei et Agibodi, necnon Leobardi (de quo postea) Translatio in Martyrol. Bened. celebratur prid. Kalend. Septemb., ubi, pro Leobardi, corrupte Leompardi legitur.

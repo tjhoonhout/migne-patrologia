@@ -1,17 +1,17 @@
 ---
-id: pl.194.5140
-sigla: pl.194.exposition-on-the-canticle-of-hezekiah
+id: pl.194.5140.la
+work: pl.194.5140
 title: "Exposition on the Canticle of Hezekiah"
-work: "Exposition on the Canticle of Hezekiah"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1008C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5140.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Exposition on the Canticle of Hezekiah
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194–1008C  
-
 [194] {#pl.194.194}
 Expositio in canticum Ezechiae
 EXPOSITIO IN CANTICUM EZECHIAE, ISAIAE XXXVIII.

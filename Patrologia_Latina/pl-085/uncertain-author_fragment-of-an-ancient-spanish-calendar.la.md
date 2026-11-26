@@ -1,17 +1,17 @@
 ---
-id: pl.085.1191
-sigla: pl.85.fragment-of-an-ancient-spanish-calendar
+id: pl.085.1191.la
+work: pl.085.1191
 title: "Fragment of an ancient Spanish calendar"
-work: "Fragment of an ancient Spanish calendar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1191.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Fragment of an ancient Spanish calendar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: Uncertain author  
 **Series**: PL 85  
 **Columns**: 85  
-
 [85] {#pl.85.85}
 Fragmentum vetusti kalendarii Hispani
 APPENDIX SECUNDA.

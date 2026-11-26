@@ -1,17 +1,17 @@
 ---
-id: pl.074.7875
-sigla: pl.74.editors-admonition-on-the-chronicle-of-idacius
+id: pl.074.7875.la
+work: pl.074.7875
 title: "Editor's Admonition on the Chronicle of Idacius"
-work: "Editor's Admonition on the Chronicle of Idacius"
 creator: "Peter Ramus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7875.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Editor's Admonition on the Chronicle of Idacius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Peter Ramus  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Monitum
 Monitum editoris.
@@ -33,7 +32,7 @@ Post tres illas male breviati Chronici publicationes, prodiit tandem integrum Ch
 Romanam Editionem, eodem aut sequenti anno quo prodiit, repetiit Prudentius Sandovalius Benedictinus, Pampilonensis episcopus. Sirmondiana vero Editio saepius novis typis reddita est, in primis ab ipso Sirmondo 15 , deinde ab Andrea Duchesnio 16 , ab Alexandro Moro 17 , ab Editoribus Bibliothecae Patrum 18 et Conciliorum Hispaniae 19 , a Bouquetio 20 , a Floresio 21 , a Roncallio 22 et a Roeslero 23 .
 
 
-[0677] {#pl.74.0677}
+[677] {#pl.74.677}
 Librariorum incuria evenit ut pluribus in locis Idatiana chronologia vitiata fuerit. Praeterea ex uno exemplari et ms. Codice omnes fluxerunt Editiones; itaque ex Codicum mss. comparatione Idatii textus plane emendari nondum potuit 24 .
 In illustrando Idatio nemo diligentior fuit Floresio, qui Hispanico idiomate prolegomena et notas conscripsit 25 . Pagius in Critica Baronii saepe et multum usus est Idatio, atque etiam Petavius in Doctrina temporum. Horum prior Chronici locis quam plurimis interpretatione, emendatione et notis succurrit. Sed Pagius, quemadmodum alii chronici Editores, saepissime lapsus est, ita ut Matthaeus Aimerichius jure observaverit Garzonium in pluribus Pagium emendasse et sexaginta eoque amplius Pagii errores circa Hispanorum praesertim res adnotasse in annis nonaginta Chronici Idatiani 26 .
 Nostrum illum Garzonium Aimerichius praecipuis aetatis suae chronologis adnumerat, hocque de eo et de opere quod typis excudimus, testimonium tulit: Chronicon, inquit 27 , a Sirmondo inventum, correctionibus, notis et dissertationibus illustravit sodulis olim et amicus meus Joan. Matthaeus Garzon Hisp., chronologus doctissimus. Hoc opus posthumum, quod jussa cl. J. Santanderii reg. bibliothecarii, nuper defuncti, in regia bibliotheca asservatur Madriti, typis editum jam esset cum nostra Historia naturali et Oeconomica Cataloniae, me curante utriusque editionis correctionem, ni Fortuna, ludum insolentem ludere pertinax, repentino excitato turbine, totum negotium disturbasset. Eo enim tempore quo nova illa Idatiani Chronici Edito typis excudenda erat 28 , in Hispania societas Jesu suppressa fuit, ejusque alumni iniquo multati sunt exsilio.
@@ -43,5 +42,5 @@ Lovanii, die 16 mensis Maii 1845.
 P. F. X. DE RAM.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 Vid. pag. 9 et seqq. Sig. bertus Gemblacensis, ad annum 490, ait: Idatius Chronica hucusque perduxit. Vossius recte observat errasse Sigebertum, quod in aliquem incidisset Codicem, ubi Idatiano textui aliquot anni ab alio adjecti fuissent. Cfr. Nicolai Antonii Hispalensis Bibliotheca Hispana vetus. Madriti, 1788, in-fol., tom. I, p. 259. Cfr. Idatii praefat., p. 50. Chronica medii aevi argumento generaliora, auctoritate celebriora, usu communiora, post Eusebium atque Hieronymum res saec. IV, V et VI exponentia. Tubingae, 1798, in-8o, p. 90. Hist. calamit. Galliae, p. 97. Cfr., infra, p. 16 et 74. In praefat. ad Idatii Chronicon. España sagrada, tom. IV, p. 321. Roesler, op. cit., p. 92, et Bahr, Die christlichen Dichter und Geschichtschreiber Roms. Carlsruhe, 1856, in-8o. Lectionum antiq. tom. II Ingolstad., 1602. Cfr. ejusd. op. Edit. Amstelod., 1725, tom. II, part. I, p. 165. Thesaurus temporum. Genevae, 1609, in fol. Hispania illustrata, seu rerum urbiumque Hispaniae, Lusitaniae, Aethiopiae et Indiae Scriptores varii. Francof., 1603-1608, 4 vol. in-fol. Bibl. librorum mss., p. 2. Hist. calamitat. Galliae, p. 98. Anno 1629. Cfr. Sirmondi op. Venetiis, 1729, tom. II, p. 228. Hist. Franciae script. Paris. 1636. Scaligeri, Thesaurus temp., nov. Editio Amstelod., 1658, in-fol., p. 17. Bibl. Patr. max. Lugduni, 1677, tom. VII, pag. 1231, et Gallandii Bibl. Patrum, tom. X, p. 323. Collectio max. Concil. Hispaniae, tom. II, p. 168. Recueil des historiens des Gaules et de la France, tom. I, p. 612. España sagrada, tom. IV, p. 239-415. Vetust. Latt. Script. Chronic., ad mss. Codices emendata. Patavii, 1787, in 4o, part. 2. Op. cit., p. 84 et 131. Cfr. Roncallius ex praefat. op. cit., p. 24. Idacio illustrado con notas, correcciones, y distribucion mas exacta que en las Ediciones anterio es. Añadidos dos Chronicones ineditos: Fastos Idacianos, y tablas de olympiadas, consulados, y años de la fundacion de Roma, reducidos a los de Christo. Todo con nuevas observaciones. O. cit., tom. IV. Specimen veteris Romanae litteraturae deperditae vel adhuc latentis. Ferrariae, 178, in-4o, pa t. I, p. 14. Op. cit., p. 173. Ut ty, is excuderetur, die 30 Septembris 1763, facultatem concesserat Petrus Navarro, societatis Jesu praepositus provincialis in provincia Aragoniae. Eamdem facultatem censores regii dederant.

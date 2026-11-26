@@ -1,17 +1,17 @@
 ---
-id: pg.060.1444
-sigla: pg.60.savile-on-chrysostom-savilii-in-chrysostomum
+id: pg.060.1444.grc
+work: pg.060.1444
 title: "Savile on Chrysostom (Savilii in Chrysostomum)"
-work: "Savile on Chrysostom (Savilii in Chrysostomum)"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 60"
+authority-type: father
+edition: "PG 60"
 columns: "9–13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1444.xml)"
 status: current
-anchors: "sigla.reference — {#pg.60.colN}"
+anchors: "migne-column — {#pg.60.colN}"
 ---
 
 # Savile on Chrysostom (Savilii in Chrysostomum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.60.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 60  
 **Columns**: 9–13  
-
 [9] {#pg.60.9}
 
 

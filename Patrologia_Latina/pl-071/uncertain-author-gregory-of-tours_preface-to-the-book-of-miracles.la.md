@@ -1,17 +1,17 @@
 ---
-id: pl.071.2256
-sigla: pl.71.preface-to-the-book-of-miracles
+id: pl.071.2256.la
+work: pl.071.2256
 title: "Preface to the book of miracles"
-work: "Preface to the book of miracles"
 creator: "Uncertain author (Gregory of Tours?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2256.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Preface to the book of miracles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Uncertain author (Gregory of Tours?)  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Praefatio in librum miraculorum
 SANCTI GREGORII EPISCOPI TURONENSIS PRAEFATIO IN LIBRUM MIRACULORUM BEATI ANDREAE APOSTOLI.( Ex Cod. ms. Sancti Germani a Pratis. )
@@ -114,5 +113,5 @@ Haec sunt tamen quae de virtutibus beati Apostoli praesumpsi, indignus ore, serm
 Finit Gregorii Turonensis episcopi liber de Virtutibus et Miraculis beati Andreae apostoli.
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Abdias vulgatus narrat passionem sancti Andreae ex Actis vulgatis, eaque librum suum concludit.

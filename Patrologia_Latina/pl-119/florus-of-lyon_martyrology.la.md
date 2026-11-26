@@ -1,17 +1,17 @@
 ---
-id: pl.119.4873
-sigla: pl.119.martyrology
+id: pl.119.4873.la
+work: pl.119.4873
 title: "Martyrology"
-work: "Martyrology"
 creator: "Florus of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 119"
+authority-type: father
+edition: "PL 119"
 columns: "119"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4873.xml)"
 status: current
-anchors: "sigla.reference — {#pl.119.colN}"
+anchors: "migne-column — {#pl.119.colN}"
 ---
 
 # Martyrology
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.119.colN}"
 **Author**: Florus of Lyon  
 **Series**: PL 119  
 **Columns**: 119  
-
 [119] {#pl.119.119}
 Martyrologium
 FLORI DIACONI MARTYROLOGIUM.

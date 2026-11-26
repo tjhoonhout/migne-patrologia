@@ -1,17 +1,17 @@
 ---
-id: pl.110.7841
-sigla: pl.110.minor-works
+id: pl.110.7841.la
+work: pl.110.7841
 title: "Minor Works"
-work: "Minor Works"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 110"
+authority-type: father
+edition: "PL 110"
 columns: "110"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7841.xml)"
 status: current
-anchors: "sigla.reference — {#pl.110.colN}"
+anchors: "migne-column — {#pl.110.colN}"
 ---
 
 # Minor Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.110.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 110  
 **Columns**: 110  
-
 [110] {#pl.110.110}
 Opuscula
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI OPUSCULA DUO.Apud Labbe, Concil., append. ad tom. VIII.
@@ -158,5 +157,5 @@ Si autem secundum hujusmodi doctrinam conformemus nos exemplis obedientiae, humi
 Igitur quia ordo praeteritae narrationis vestrae, et responsionis parvitatis nostrae, hoc exigebat, ut contra tam ineptum conflictum sacerdotum, atque scandalum plebis, aliqua de scripturis sacris, atque orthodoxorum patrum sententiis excerperemus, quae ostenderent ac declarando manifestarent, quia servos Christi non oportet litigare, sed mansuetos esse ad omnes, docibiles et patientes: fecimus quod agendum esse censuimus, et in brevi libello haec comprehendentes, sanctitati vestrae dirigere curavimus: petentes ut, si dignum ducatis haec legere, ea quae recte ibi posita sint, vestra auctoritate confirmetis: si qua autem reprehensione ibi digna videantur, ignorantem vestra prudentia instruatis, quatenus per omnia labor noster non inanis fiat, et studium doctrinae vestrae multiplici mercede ab omnium bonorum datore remuneretur.
 
 
-[110] {#pl.110.110}
+[110] {#pl.110.110.2}
 Parenthesis est Rabani.

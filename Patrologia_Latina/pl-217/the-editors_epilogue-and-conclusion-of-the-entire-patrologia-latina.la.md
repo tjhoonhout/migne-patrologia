@@ -1,17 +1,17 @@
 ---
-id: pl.217.3921
-sigla: pl.217.epilogue-and-conclusion-of-the-entire-patrologia-latina
+id: pl.217.3921.la
+work: pl.217.3921
 title: "Epilogue and conclusion of the entire Patrologia Latina"
-work: "Epilogue and conclusion of the entire Patrologia Latina"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3921.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Epilogue and conclusion of the entire Patrologia Latina
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: The Editors  
 **Series**: PL 217  
 **Columns**: 217  
-
 [217] {#pl.217.217}
 Epilogus ac conclusio totius Patrologiae Latinae
 EPILOGUS AD OPTIMUM LECTOREM CATHOLICUM AC TOTIUS PATROLOGIAE LATINAE CONCLUSIO.

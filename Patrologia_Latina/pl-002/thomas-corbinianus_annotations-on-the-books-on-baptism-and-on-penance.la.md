@@ -1,17 +1,17 @@
 ---
-id: pl.002.3722
-sigla: pl.2.annotations-on-the-books-on-baptism-and-on-penance
+id: pl.002.3722.la
+work: pl.002.3722
 title: "Annotations on the books On Baptism and On Penance"
-work: "Annotations on the books On Baptism and On Penance"
 creator: "Thomas Corbinianus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3722.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Annotations on the books On Baptism and On Penance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Thomas Corbinianus  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 Adnotationes ad libros De baptismo et De poenitentia
 IN LIBROS TERTULLIANI DE BAPTISMO ET DE POENITENTIA, ADNOTATIONES R. P. D. CORBINIANI THOMAE, MONACHI BENEDICTINI, E CONGREGATIONE S. SPIRITUS IN BAVARIA.
@@ -1409,5 +1408,5 @@ Apertum est vobis. Matth. VII, 10 et seqq. Tandemque ibi Christus subjicit: Si e
 Peccatoris. Insigne humilitatis specimen! Quam autem alius a se ipso Tertullianus, deinceps Montani sui spiritu (non afflante utique, sed inflante ) tumens!
 
 
-[2] {#pl.2.2}
+[2] {#pl.2.2.2}
 Praefat. ad lib. de Bapt. et Poenit. Duodecim annis. Error est commentatoris facile emendandus, confundentis martyrium S. Iraenei, quo coronatus est an. C. 202, cum martyrio praedecessoris ejus S. Pothini, quod revera ad an. 178 refertur. [EDD.]

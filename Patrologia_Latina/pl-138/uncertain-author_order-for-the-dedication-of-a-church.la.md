@@ -1,17 +1,17 @@
 ---
-id: pl.138.1712
-sigla: pl.138.order-for-the-dedication-of-a-church
+id: pl.138.1712.la
+work: pl.138.1712
 title: "Order for the Dedication of a Church"
-work: "Order for the Dedication of a Church"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1028D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1712.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Order for the Dedication of a Church
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1028D  
-
 [138] {#pl.138.138}
 Ordo de dedicatione ecclesiae
 ORDO QUOMODO ECCLESIA DEBEAT DEDICARI.( Ex cod. Turicensi saec. IX. circ. )
@@ -492,7 +491,7 @@ BENEDICTIO SUPER MUNUS, QUOD QUIS ECCLESIAE OFFERT HONORI. [ 48 Ex eodem. ]
 Deus cujus verbo et potentia facta sunt omnia cujus dono percepimus, quae ad vitae remedium possidemus, te supplices obnixis precibus exoramus, ut de sede majestatis tuae huic oblationi fidelium sanctificator accedas, suscipe de manu famulorum tuorum munus oblatum, quod a tua clementia benedictum in usum hujus sanctuarii maneat consecratum. Sint haec in conspectu tuo libenter accepta, sicut quondam Abel alumni tui, vel Melchisedech munera tibi placuerunt oblata, et quia ad honorem tui amoris ecclesiam tuam summis nituntur decorare obsequiis, tu eis Domine magna pro parvis recompensa, ut devotionem eorum accipiens, fide eos repleas, indulgentia foveas, misericordia protegas, adversa destruas, prospera concedas, habeant in hoc saeculo bonae actionis documentum, caritatis studium, sancti amoris effectum, et in futuro cum sanctis angelis adipiscantur perpetuum regnum. Amen.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Id est alphabetum, ut apud Mart. (t. II De antiq. Eccles. rit., l. II, c. 13, p. m. 726) , ubi integrum exhibetur, antiquis litteris Graecis exaratum, quarum quaelibet in vertice gerit ascriptam quantitatem numericam I, II, III, et sic deinceps. conf. pontif. R. de Dedicat. Eccl. ubi in formam crucis Graecum simul ac Latinum alphabetum scribi praecipitur. In Ord. IX, apud Marten. l. c. p. 751. leg. Et spiritali placatus incenso precanti familiae suae promptus exauditor assistat. In Pontificali Romano initium variat: etiam sequens Praefatio lintean. Marten. l. c. sub invocatione tui nominis indigni consecramus. Mart. l. c. Benedictio. Ibid., Quemadmodum vestimenta pontificalia, sacerdotalia, et levitica, ornamentaque, etc. Ib. Ita sancti+ficare, benedicere, etc. Sequentes orationes etiam in Pontificali Rom. leguntur. Mart. l. c. ministerii. Ib., sacratum cal. P. R. sanctificatum. Caeterum calices etiam vitreos usitatos fuisse ostendunt Aringhus et Bosius Roma subterr. lib. IV, c. 28; Bonarotius in observationibus ad vasa vitrea p. 57; Anonymus de vetustate et forma monogrammatis SS. Nominis Jesu Romae 1747. Praefat. p. 12. In Ord. III, apud Mart. l. c. p. 703. Benedictio eucharistialis vasculi. Oremus, dilectissimi et fratres charissimi, ut Deus omnipotens hoc mysteriale corporis filii sui Domini nostri Jesu Christi gerulum benedictione sanctificationis, tutamine defensionis, et dominatione (l., donatione ) salutis implere dignetur orantibus nobis. Per. In Ord. IX, Mart. l. c. p. 754: Quod praefigurante. Sed melius in Ord. II, p. 694: Cujus praefiguratione. . . et portae coeli desuper aperiretur oraculum, etc. Ord. ut metalli hujus expolitam materiam supernis sacrificiis imbuendam ipse suae sanctificationis ubertate percipiat, qui quondam lapideis legem scripsit in tabulis. Per. At in Ord. II, ut metalli hujus exposita materies supernis sacrificiis imbuendo, ipse tuae dotari sanctificationis ubertate praecipias, qui quondam lapideis legem scripsisti in tabulis. Ib., Artifex, qui inter creaturas formam lapidis et metalli ad obsequium tui sacrificii condidisti, ut legislatori tuum pararetur altare . . . conf. P. R. ubi clarius. Ib., quod hic oblatum fuerit. l. sacratumve fuerit, ut habetur in pluribus ordinibus apud Mart. P. R. Spei innitatur, fidei sit honori. Ord. I, Mart. Quod non tam igne probatur. l. sed infusa, etc. . . , gratia, etc. l. c. haereat. In Ord. I, Pietas exorata, ut lapidis, etc. l. Qui penetralis . . . es l. Illapsu. l. c. Et inhaereas placitus majestas aeternalis obtutu. fort. legendum: . . . placito majestatis aeternalis obtutu. l. per manus nostras. Sequentes benedict. etiam in P. R. leguntur. Quae sequuntur in P. R. variant. In Ord. VIII, Mart. p. 745. Et ut in humanam, etc. l. perfundere. In Ord. IV, p. 715. Et quod arte vel metallo effici non potest altaribus tuis dignum, fiat tua benedictione dignum atque sanctificatum. Per. Post ritum dedicationis et altarium, sequitur immediate in cod. Vindob. theol. 359, uti alias etiam benedictio linteaminum vestium ac vasorum sacrorum. Testatur Sozomenus lib. II Hist. eccl. 25, in dedicatione templi Hierosolymitani a Constantino M. exstructi, benedicta fuisse ab episcopis varia munera, a fidelibus oblata. Idque postea solemne fuisse, ut in ipsa statim Ecclesiarum dedicatione a ministris offerrentur ornamenta, vasa et linteamina sacra ex Remigii Altisiodorensis tract. de dedic. Eccl. c. 7 constat.
 
 
@@ -500,7 +499,7 @@ Id est alphabetum, ut apud Mart. (t. II De antiq. Eccles. rit., l. II, c. 13, p.
 Ex mcs. theol., n. 277. solo. Alia. Domine Deus, qui jam sanctificare dignatus es hoc genus specierum, quando eo dignatus es involvi corpus Domini nostri Jesu Christi unigenti tui in beata passione, concede quaesumus per eumdem Dominum nobis quanquam indignis famulis tuis, ut praesens linteum coelesti benedictione sanctum et aptum fiat Dominico sepulcro, altari videlicet tuo, ut placabiliter possit in eo imponi corpus et sanguis ejusdem Domini nostri Jesu Christi, qui est vita omnium fideliter sumentium, vivit et regnat per omnia saec. saec. Amen. Alia. Clementissime Domine, cujus inenarrabilis virtus, cujus mysteria arcanis mirabilibus celebrantur, tribue, quaesumus, ut hoc linteamen tuae propitationis benedictione sanctificetur ad consecrandum super illud corpus et sanguinem Dei et Domini nostri Jesu Christi. Qui tecum.
 
 
-[1028C] {#pl.138.1028c}
+[1028C] {#pl.138.1028c.2}
 Ex cod. theol. 27. Alia oratio. Deus qui digne tibi servientium desideras famulatum, respice propitius ad humilitatis nostrae servitutem, et haec linteamina tuae servitutis usibus praeparata, coelestis virtutis benedictione sanctifica, et consecra, quatenus super ea Spiritus sanctus tuus descendat, qui et populi tui oblationem benedicat, et corda sive corpora sumentium benignus reficiat. Per.
 
 

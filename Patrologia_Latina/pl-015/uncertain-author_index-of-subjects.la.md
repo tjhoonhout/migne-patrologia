@@ -1,17 +1,17 @@
 ---
-id: pl.015.1321
-sigla: pl.15.index-of-subjects
+id: pl.015.1321.la
+work: pl.015.1321
 title: "Index of subjects"
-work: "Index of subjects"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15–2304"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1321.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Index of subjects
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: Uncertain author  
 **Series**: PL 15  
 **Columns**: 15–2304  
-
 [15] {#pl.15.15}
 Index materiarum
 INDEX MATERIARUM QUAE IN HAC PRIMI TOMI PARTE CONTINENTUR.

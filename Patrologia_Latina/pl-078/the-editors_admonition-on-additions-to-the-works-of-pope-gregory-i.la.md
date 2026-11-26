@@ -1,17 +1,17 @@
 ---
-id: pl.078.4218
-sigla: pl.78.admonition-on-additions-to-the-works-of-pope-gregory-i
+id: pl.078.4218.la
+work: pl.078.4218
 title: "Admonition on Additions to the Works of Pope Gregory I"
-work: "Admonition on Additions to the Works of Pope Gregory I"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4218.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Admonition on Additions to the Works of Pope Gregory I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: The Editors  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Monitum
 EDITORIS PATROLOGIAE MONITUM.

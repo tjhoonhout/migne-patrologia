@@ -1,17 +1,17 @@
 ---
-id: pl.185.5520
-sigla: pl.185.on-the-antiquity-and-authority-of-the-exordium
+id: pl.185.5520.la
+work: pl.185.5520
 title: "On the Antiquity and Authority of the Exordium"
-work: "On the Antiquity and Authority of the Exordium"
 creator: "Chrysostomus Henriquez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5520.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # On the Antiquity and Authority of the Exordium
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Chrysostomus Henriquez  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 De antiquitate et auctoritate Exordii
 De antiquitate et maxima hujus libri auctoritate haec F. Chrysostomus HENRIQUEZ in Menologio ordinis Cisterciensis, Apparat. c. IV:

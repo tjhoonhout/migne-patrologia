@@ -1,17 +1,17 @@
 ---
-id: pl.139.5538
-sigla: pl.139.life-of-saint-berlindis
+id: pl.139.5538.la
+work: pl.139.5538
 title: "Life of Saint Berlindis"
-work: "Life of Saint Berlindis"
 creator: "Hereger of Lobbes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5538.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Life of Saint Berlindis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Hereger of Lobbes  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Vita S. Berlendis
 VITA SANCTAE BERLENDIS VIRGINIS MERBECCAE IN BELGIO, Auctore (ut videtur ) HERIGERO abbate Lobiensi. (Apud MABILL. Acta SS. ordinis S. Bened., Saec. III, part. I, pag. 16, ex ms. cod. et Februario Bollandiano. )
@@ -42,7 +41,7 @@ PROLOGUS AUCTORIS.
 INCIPIT VITA.
 
 
-[1103] {#pl.139.1103}
+[1103] {#pl.139.1103.2}
 2. Cum ubique fideles Christicolae nationum omnium, confisi atque protecti patrociniis sanctorum omnium, eos venerantes intercessionibus eorum de coelo postulent auxilium, et eorum sanctorum quorum in suis locis pignora habentur reverentiam majoris dilectionis venerentur affectu, non incongruum arbitror hujus virginis, cujus patrociniis possumus apud Deum protegi, memoriam pro modulo styli humilis, verbisque licet impolitis retexere, ad exemplar vitae utriusque audientium animis commendare. Haec igitur virgo, Bellendis nomine, licet secundum saeculi dignitatem non infimis, sed totius regni nobilioribus orta parentibus memoria exstiterit, excellentiori tamen reverentia a nobis colenda est, quae apud Christum veneranda refulget meritis, et gloriosa castimonia sanctitatis. Nam et coelesti sponso jucundum in sua virginitate aedificavit habitaculum, et domus aeternae sibi, sacris insudans actibus, in coelo locavit fundamentum. Non enim immerito haec virgo ab illis debet honorari quibus et ipsa in hac vita consanguinitate vel familiaritate conjuncta fuit, vel qui, ex ejus parentela genealogiam ducunt, vel qui, ejus atque majorum illius famulatui obnoxii, obsequiis ejus deservierunt. Indigena namque istius 1 loci atque domina fuit, et ideo ejus orationibus divini adjutorii rore irrigatus semper floruit et florebit.
 
 
@@ -103,5 +102,5 @@ INCIPIT VITA.
 17. Migravit autem sancta Bellendis ex hac vita feliciter in Domino 10 , tertio Nonas Februarii; et exsultat cum sanctis perenniter regnans cum Christo, qui regnat ubique sine termino.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Nempe Merbeccensis, quod in textum irrepsit apud Bollandum. De hoc infra. Inauditum erat tum Lotharingorum eorumve ducis nomen. Auctor sui temporis usum secutus est. Wigerus dux Amalbergae maritus et sanctae Gudilae virginis pater fuisse dicitur. Nota insignem ritum traditionis. Idem refertur in miraculis sanctae Gertrudis abbatissae Nivialensis. de qua Saeculo II, ad ann. 658. Morsella, Morselle, vicus est prope Teneramundam oppidum ad Scaldim. Ex hoc loco patet Morsellense coenobium a Carolo Magno non primum conditum, sed amplificatum aut restitutum fuisse. Nimirum sancta Gudila, isthuc secedens, coenobio occasionem aut originem dedit. Merbecca, Merbeke, vicus Brabantiae in dioecesi Mechliniensi, haud procul a Nivonia Flandriae oppido, inquit Miraeus in Fastis Belgicis. In divisione regni Lotharii anno 870 facta, inter Belgii monasteria nominatur Merrebecchi, nunc parochialis et collegiata septem sacellanorum ecclesia. Fortean a Fresonibus, qui vicinas sibi regiones saepius infestarunt. Nam Hunnorum nomine veniunt nonnunquam aliae barbarae nationes. Mendum, ut recte adnotavit Bollandus. Autbertus enim, qui hoc loco designari videtur, ante Bellendem vivere desierat; nec ullus Tornacensium episcopus nomine Norbertus Florbertusve reperitur. Ergo tum erant monachi in cathedrali ecclesia Tullensi, S. Stephano sacra. Est hujusce nominis locus in pago Regitestensi, le Rethelois, dictus Tin le Monstier, haud ita procul a Carolopoli, ad Tinum amnem cognominem situs. Monasterium quondam a Stephano comite et Freduide conjuge ibi aedificatum est in honorem B. Mariae, postea abbatiae Mozomensi unitum ab Adalberone Remorum antistite, ut legitur in Chronico Mozomensi tomo VII Spicilegii Acheriani; modo prioratus eidem abbatiae subjectus, in cujus ecclesia S. Bellendis patrona colitur. Nimirum circiter annum 702, ut conjicimus. Superfuit patri annis septemdecim; pater vero S. Gertrudi Nivialensi, cui jam ad superos receptae res suas tradidit. Porro Gertrudis anno 658, ut statuimus, aut certe, ut alii volunt, anno 664 in coelum dimigravit. S. Bellendis corpus Morsellae in sacra ipsius aede asservatur. Legesis alia S. Bellendis miracula apud Bollandum.

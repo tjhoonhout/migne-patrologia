@@ -1,17 +1,17 @@
 ---
-id: pl.084.4222
-sigla: pl.84.admonition-on-the-collection-of-canons-appended-to-isidore
+id: pl.084.4222.la
+work: pl.084.4222
 title: "Admonition on the Collection of Canons Appended to Isidore"
-work: "Admonition on the Collection of Canons Appended to Isidore"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 84"
+authority-type: father
+edition: "PL 84"
 columns: "84"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4222.xml)"
 status: current
-anchors: "sigla.reference — {#pl.84.colN}"
+anchors: "migne-column — {#pl.84.colN}"
 ---
 
 # Admonition on the Collection of Canons Appended to Isidore
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.84.colN}"
 **Author**: The Editors  
 **Series**: PL 84  
 **Columns**: 84  
-
 [84] {#pl.84.84}
 Monitum
 EDITORIS PATROLOGIAE MONITUM.

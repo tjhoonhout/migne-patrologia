@@ -1,17 +1,17 @@
 ---
-id: pl.016.1388
-sigla: pl.16.index-of-words-sentences-etc
+id: pl.016.1388.la
+work: pl.016.1388
 title: "Index of words, sentences, etc."
-work: "Index of words, sentences, etc."
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1388.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Index of words, sentences, etc.
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Uncertain author  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 Index verborum, sententiarum, etc.
 INDEX VERBORUM, SENTENTIARUM, DOGMATUM DIFFICILIORUM, RITUUM VETERUM, ETC. QUAE IN NOTIS EXPLICANTUR.

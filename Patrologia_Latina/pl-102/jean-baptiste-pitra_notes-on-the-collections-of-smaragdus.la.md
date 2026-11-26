@@ -1,17 +1,17 @@
 ---
-id: pl.102.7703
-sigla: pl.102.notes-on-the-collections-of-smaragdus
+id: pl.102.7703.la
+work: pl.102.7703
 title: "Notes on the collections of Smaragdus"
-work: "Notes on the collections of Smaragdus"
 creator: "Jean-Baptiste Pitra"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102–1122D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7703.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Notes on the collections of Smaragdus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Jean-Baptiste Pitra  
 **Series**: PL 102  
 **Columns**: 102–1122D  
-
 [102] {#pl.102.102}
 Notanda in Smaragdi collectiones
 NOTANDA QUAEDAM IN SMARAGDI ABBATIS COLLECTIONES IN EPISTOLAS ET EVANGELIA Quae per circuitum anni leguntur .
@@ -427,7 +426,7 @@ Non littera, sed spiritu . Id est, non carnalis legis, sed spiritualium praecept
 Annotabam Parisiis, kal. Sept. ann. R. S. MDCCCLI. Fr. J.-B. PITRA, mon. Bened. Ex abbatia Solesmensi.
 
 
-[102] {#pl.102.102}
+[102] {#pl.102.102.2}
 Eadem habet Hrabanus Maur. t. V, p. 170. Eadem habet Hrabanus Maur. t. V, p. 170. In editis haec Origeni ascribuntur, et quidem merito jure; textus enim editus qui incipit: De Paulo jam diximus , luculenter nostra requirit. Cf. t. IV, p. 461. In codicibus Ulrichii additur: ex Augustino , qui infra diserte adducitur; sed variis ex auctoribus sua Frigulus desumpsit In edit., Ex Eucherio praefigitur. Ibid., Ex Hieronymo . Codex noster rursus Frigulum designat in margine; Ulrichius reposuit ex Fulgentio . Iterum editi haec Fulgentio ascribunt. Paulo infra codex noster inseruit Friguli nomen, ubi alii; quod quum praecedentia videtur requirere, totum quem ponimus locum, putem a Frigulo collectum tam ex Victore quam ex Hieronymo, Juvenco Gregorio. Cod., demonstrando . Cs. Juvenc. Hist. Ev . Idem versus paulo aliter in edit., et sane notanda lectionis varietas:
 
 

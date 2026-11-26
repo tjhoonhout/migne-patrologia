@@ -1,38 +1,37 @@
 ---
-id: pl.183.3143
-sigla: pl.183.formula-for-private-confession
+id: pl.183.3143.la
+work: pl.183.3143
 title: "Formula for Private Confession"
-work: "Formula for Private Confession"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 183"
-columns: "183–0774B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 183"
+columns: "183–774B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3143.xml)"
 status: current
-anchors: "sigla.reference — {#pl.183.colN}"
+anchors: "migne-column — {#pl.183.colN}"
 ---
 
 # Formula for Private Confession
 
 **Author**: Bernard of Clairvaux  
 **Series**: PL 183  
-**Columns**: 183–0774B  
-
+**Columns**: 183–774B  
 [183] {#pl.183.183}
 Formula confessionis privatae
 CONFESSIONIS PRIVATAE FORMULA Seu oratio poenitentis ad Christum devotissima, quae B. Bernardo non male ascribitur.
 1. In unione acerbissimi doloris tui, qui causam doloris mei assumpsisti, et emendationem pro peccatis meis suscepisti, Domine Jesu Christe, cum universitate dolentium, vere poenitentium, et te in veritate quaerentium, confiteor tibi omnia peccata mea, mala commissa, et bona omissa, vel non pure aut negligenter facta, sicut tu ea melius nosti in numero, pondere et mensura; et dies perditos vitae meae, in quibus te offendi, et laudem tuam minui, et a te summo bono cecidi, et proximum in casum traxi. Suscipe ergo, Domine, de mea misera vita residuum annorum meorum; pro his vero quos male vivendo perdidi, quibus perdite vixi, cor contritum et humiliatum, Deus, ne despicias. Dies mei declinaverunt et perierunt sine fructu. Impossibile est ut eos revocem; sed placeat tibi, ut recogitem illos in amaritudine animae meae. Domine, abyssus profundissima miseriae meae abyssum invocat altissimae misericordiae tuae. Ne contineas in ira miserationes tuas, et fontem inexhaustum misericordiae tuae circa me exsiccari ne permittas propter peccata mea, qui misereris omnium, et nihil odisti eorum quae fecisti, dissimulans peccata hominum propter poenitentiam. Tuum est, Domine, remittere peccata; miserere mei, dum tempus est gratiae et miserationis; et dum tempus est emendationis, da mereri gloriam benedictionis, ne in die consummationis me feriat verbum maledictionis.
 
 
-[0773B] {#pl.183.0773b}
+[773B] {#pl.183.773b}
 2. Fac me, quaeso, Domine, assueta mala relinquere et quae tibi placent peragere; et studium, quod huc usque in peccatis exercui, te adjuvante, deinceps in tua voluntate da ut exerceam, ut ubi abundavit delictum tua gratia reabundet. Rogo te propter temetipsum, et per amorem piissimae matris tuae gloriosae Virginis Mariae, et per intercessionem omnium sanctorum tuorum atque electorum tuorum, ignosce omnibus peccatis, negligentiis et ignorantiis meis, et ne perdas me cum omnibus iniquitatibus meis, neque in finem iratus reserves mala mea. Recordare, Domine Jesu, quia tuum non est perdere quidquam eorum quae Pater tuus dedit tibi; quin tibi proprium est misereri semper et parcere, neminem perdere, sed salvare. Nam Pater tuus misit te in mundum, non ut judices mundum, sed ut vitam habeamus per te; ut sis propitiatio nostra, et advocatus noster, non contra nos. Quod enim nos debuimus, tu solvisti; quod nos peccavimus, tu luisti; quod nos negleximus, tu supplesti.
 
 
-[0774A] {#pl.183.0774a}
+[774A] {#pl.183.774a}
 3. Proficiat ergo nunc, Domine, et in extremis meis, plenaria, imo superflua satisfactio, amarissima mors tua, et pretium inaestimabile fusi sanguinis tui, commemoratio satisfactionis tuae, venerabile mysterium corporis et sanguinis tui, quod tibi quotidie offertur in Ecclesia pro salute fidelium servorum tuorum: in quo es tu ipse sacerdos et sacrificium; ille qui offert pariter et cui offertur, et hoc ipsum quod offertur, ad promerendam in praesenti gratiam, quam non mereor; ad obtinendam in futurum requiem et gloriam, quam tua amarissima mors impetravit. Imperfectum meum, Domine Jesu, oculi tui viderunt; sed tu, pie, misericors et praestabilis super malitia, ne, quaeso, imputes mihi ad aeternum supplicium, qui omnia ad summum et 1257 perfectum bonum optime, et perfectissime, et sapientissime praeordinasti; et ne permittas me deleri de libro vitae; sed offer mihi portionem, quae me contingit, in subsidium tuae videlicet pretiosae passionis, pro qua voluisti hominem habere tibi cohaeredem in terra viventium.
 
 
-[0774B] {#pl.183.0774b}
+[774B] {#pl.183.774b}
 4. Te igitur, Domine, moveat et inclinet ad misericordiam humanae fragilitatis consideratio, qui nosti quae sit hominis substantia, et quod non vane constitueris hominem super terram; et conserva me opus tuae pietatis, ne incassum circa ipsum laboraveris, neve infructuosa sit in me immaculati cruoris tui effusio. Tu, qui es purificationem faciens peccatorum, praesta, ut emundatis per te peccatorum sordibus, illustrataque mentis facie cognoscam te, teque agnoscens in directione jugiter ad te tendam, ut felici tandem exitu ad te merear pervenire, Jesu Christe, Deus meus et Dominus meus, qui cum Patre et Spiritu sancto vivis, etc.

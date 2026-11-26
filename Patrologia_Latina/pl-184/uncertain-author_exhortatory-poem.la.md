@@ -1,17 +1,17 @@
 ---
-id: pl.184.849
-sigla: pl.184.exhortatory-poem
+id: pl.184.849.la
+work: pl.184.849
 title: "Exhortatory Poem"
-work: "Exhortatory Poem"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1314B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/849.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Exhortatory Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1314B  
-
 [184] {#pl.184.184}
 Carmen paraeneticum
 CARMEN PARAENETICUM AD RAINALDUM.

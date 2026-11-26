@@ -1,17 +1,17 @@
 ---
-id: pl.204.8748
-sigla: pl.204.admonition-on-the-deeds-of-the-bishops-and-abbots-of-verdun
+id: pl.204.8748.la
+work: pl.204.8748
 title: "Admonition on the Deeds of the Bishops and Abbots of Verdun"
-work: "Admonition on the Deeds of the Bishops and Abbots of Verdun"
 creator: "Georg Waitz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8748.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Admonition on the Deeds of the Bishops and Abbots of Verdun
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Georg Waitz  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Monitum
 MONITUM.
@@ -28,7 +27,7 @@ Cum saeculo XII plurimae Lotharingiae Ecclesiae libris gauderent de gestis episc
 Librum Alberoni episcopo inscripsit epistola praemissa, qua ea retulit quae a Bertario omissa de historia Virdunensi undecunque colligere poterat, eaque partim falso gloriae patriae studio huc relata, partim vero ex genuinis monumentis sumpta. Ipsa historia inde ab a. 1018 (rectius 1047) ad. 1144 usque deducta, ex quibus fontibus hausta sit, Laurentius nusquam indicavit, sed vero se studuisse palam professus est 4 , « quicunque melius insinuaverit, meliorem sententiam in omnibus sequi paratus; » neque perperam gesta tacere voluit, cum « historiam necessaria veritate sequi oportuerit, » id tamen cavens ne ullius « crimen verbis exaggeraret. » Et sane cauta opus erat prudentia, cum de lite illa inter papas et imperatores acta, in qua episcopi Virdunenses et abbates Sancti Vitoni contrarias partes tenuerant, ipsi esset agendum. Qua illo tempore feliciter sopita, partium studio se abripi minime passus est, etsi animum Ecclesiae propensiorem celare noluerit. Caeterum res quas narravit plerasque bene habuit compertas, ab Hugone illo 5 aliisque fortasse monasterii fratribus edoctus. Quamvis enim primis annis in rebus publicis Lotharingiae tradendis Laurentius nonnunquam errores commiserit, per majorem libri partem istorum argui nequit. Usque ad finem saec. XII cum Hugone Flaviniacensi, qui easdem fere res tetigit, cujus liber vero non longe propagatus Laurentio haud innotuit, hic comparari potest. Postea aliis historiae Virdunensis monumentis plane destituti, certo quidem fundamento caremus, quo innisi fidem ipsius pensare possimus. Sed de his potissimum temporibus testes rerum gnaros Laurentius Virduni reperisse censendus est, quorum ope ita usus est ut Ecclesiae historiam satis accuratam et plenam componeret. Quam etiam sermo locuples et nonnunquam ornatior lectoribus commendat. Praeterea de Laurentii vita nihil constat, neque de mortis tempore quidquam compertum habemus. Fortasse tamen historiam a 1144 scriptam postea secundis curis pertractavit, fortasse etiam longius illam continuandam suscepit. Quamvis enim a. 1144, Alberonis episcopi anno 14, se in libro scribendo occupatum fuisse et calamum deposuisse apertis verbis dicat 6 , semel tamen ille 15 annis sedere refertur 7 . Praeterea continuatio exstat longe quidem ultra Laurentii tempora deducta, sed non uni scriptori, ut videtur, tribuenda, cujus prima verba ita ad Laurentii librum se referunt 8 , ut hunc ipsum, neque alienum scriptorem, te audire putes. Hac vero parte S. Vitoni patroni elevatio a. 1147 ab Eugenio papa celebrata narratur, res fausta et monasterio honorificentissima, quam ut posteris traderet, et versibus quamvis rudibus et impolitis, celebraret, et ipse Laurentius adduci poterat. Albericus tamen, qui solus inter medii aevi scriptores, quod sciam, Laurentium exscripsit, nonnisi primam eamque potiorem libri partem noverat 9 .
 
 
-[0917] {#pl.204.0917}
+[917] {#pl.204.917}
 Postea Gesta episcoporum et abbatum Virdunensium duo, ut videtur scriptores longius continuarunt, alter ab a. 1156-1187, alter ad a. usque 1250. Haec pariter atque annorum 1144-1147 historiam eidem s. XIII scriptori alii tribuerunt; quibus quo minus assentiamur praesertim eo impedimur, quod narrationem bis plane abruptam videmus 10 . Quare tres continuationis partes distinximus, primam ipsi Laurentio, ut opinamur, ascribendam, alias duas a monachis S. Vitoni scriptas, qui illum neque rerum cognitione neque sermonis elegantia aequarunt.
 Hoc opus jam a Dacherio (Spicilegium XII, p. 274 sqq., ad. 2. II, p. 241 sqq.) , Calmeto (Hist. Lotharingiae I, Probb. p. 206 sqq., ed. 2. II, p. XVIII sqq.) et frustatim a Bouqueti continuatoribus (XI, p. 249-251. XIII, p. 628-640. XV, p. 208) editum, cum nobis recudendum esset, codices adivimus in bibliotheca publica Virdunensi etiamnum exstantes eosdem quos in Bertarii editione curanda secuti sumus.
 1 Codex, nunc N. 3 notatus, qui duabus partibus constat (cf. SS. IV, p. 39) , f. 248 sqq. Laurentii librum continet manu s. XIII scriptum, quem plerumque sequi potuimus, quamvis in singulis verbis exprimendis saepius a more saeculi XII medii recedat; ponit enim librarius ubique e pro ae et oe, saepius y pro i (epytaphyum, antystes, archydiac., Sophya, Phylippus, Ytalia ) et quae sunt ejusmodi; nonnunquam etiam errores commisit, semel vel bis Laurentii verba omisit 11 . Continuatio eadem ut videtur manu, sed alio atramento addita est.
@@ -40,5 +39,5 @@ Subsequuntur Annales S. Vitoni in codice bibliothecae Virdunensis n. 3. (cf. Vol
 G. WAITZ.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Cf. Raineri librum De claris scriptoribus monasterii sui, ap. Pez, Thes. anecd. IV, 3, p. 20 sqq. Hist. litter. de France, X, p. 99. Codices qui exstant auctoris nomen haud satis aperte exprimunt. Qui infra 1. nominatur inscriptione plane caret, et praefationis textu vero L litteram ponit; alter 2. dictus hoc loco L in I mutasse videtur et epistolae ad Alberonem episcopum scriptae hanc praemisit rubram: Epistola Joannis monachi ad domnum Alberonem episcopum. Sed haec non magna digna esse fide inde apparet quod verba: de Leodiensi coenobio Beati Laurentii plane omissa sunt. Saeculo XVI tum apographum Ambianense (Archiv. VIII, p. 397) , tum Wassebourg, rerum Virdunensium scriptor egregius, Laurentii nomen indicarunt, quod jure retinere possumus. C. 34; cf. Epistola: Ante hunc annum ad urbem vestri regiminis adductus. Ideo non a. 1140, ut Hist. litter. auctor scripsit XII, p. 222, sed a. 1143 vel 1142 Laurentius Virdunum venit. Epilogus: Petimus ut de hoc opusculo nemo nobis calumpniam struat, quia, cum sola vera nos scripsisse putemus, etc. C. 32: Hugo--cujus hortatu et relatu hoc totum opusculum confecimus. Epilogus; cf. c. 32: Ante hoc biennium, qui fuit a. d. i. 1142. C. 32; cf. quae de hoc loco annotavi. C. 1: Pii et venerabilis Patris nostri Segardi praeconiis, a quo non longe superius digressi sumus. V. hac de re Wilmans, Archiv. X, p. 225. Anno quoque 1131 paucis additis Albericus Laurentium sequi videtur; de translatione vero S. Vitoni et Eugenii papae itinere Virdunensi nihil tradit. Neque continuationem posteriorem novisse videtur. Nam quae a. 1181 de Arnulphi episcopi morte narrantur aliunde haurire poterat. C. 7. prior narratio verbis finita erat: Henrico vero succedit Albertus, vir admodum strenuus. Quae sequuntur: Altercatione tamen orta, etc., aperte alium scriptorem arguunt, qui Albertum cum Roberto de episcopatu dimicasse novit, praeterea vero de ipsius historia usque ad a. 1208 nihil compertum habuit. C. 34: Illa autem domus desolata remanet usque nunc, etc., quae fortasse tempori, quo codex scriptus est, haud satis convenire videbantur. Verum librarius etiam haec in exemplari suo invenit, quippe qui prima vocabula scripserit sed mox eraserit. Alium locum c. 33, qui nunc deest, signo apposito in margine supplere voluisse videtur. Alium codicem Leodii fuisse Miraeus testatur de SS. ecclesiasticis c. 362, p. 63. Idem: Nos, inquit, eorum exemplar ms. olim dono dedimus Joanni Cordesio canonico Lemovicensi, cum Lutetiae ageremus. Le premier (le second) volume des Antiquitez de la Gaule Belgicque. 1549. fol. Librum in Germania rariorem bibliotheca regia Hannoverana mihi suppeditavit. Histoire ecclésiastique et civile de Verdun . . . , par un chanoine de la même ville, Paris 1745. 4.

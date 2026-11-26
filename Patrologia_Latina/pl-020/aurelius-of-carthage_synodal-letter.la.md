@@ -1,17 +1,17 @@
 ---
-id: pl.020.2870
-sigla: pl.20.synodal-letter
+id: pl.020.2870.la
+work: pl.020.2870
 title: "Synodal letter"
-work: "Synodal letter"
 creator: "Aurelius of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2870.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Synodal letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Aurelius of Carthage  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Synodica
 SYNODICA AURELII CARTHAGINENSIS EPISCOPI.Ex libello synodico, apud Labb. Concil. tom. II, col. 1184.
@@ -31,5 +30,5 @@ SYNODICA AURELII CARTHAGINENSIS EPISCOPI.Ex libello synodico, apud Labb. Concil.
 Theodosio igitur et Nectario ad coelestia translatis, in illius quidem imperium filius Arcadius successit, ut in Gratiani Honorius, Arcadii frater. Quo tempore Carthagine Synodus provincialis et sacra congregata fuit, patrum centum viginti et septem conventum prae se ferens, quae contra idololatras Donatistas, et aliam quamcumque haeresin, et alia illorum locorum errata, actiones instituit: cui praefuit Aurelius Carthaginensis episcopus. Canones sacri et divini, quos illa edidit, ad Theodosii usque minoris tempora obtinuerunt. 2
 
 
-[20] {#pl.20.20}
+[20] {#pl.20.20.2}
 The Latin and Greek versions of the following document are printed in parallel in Migne. Ad nos pervenerunt quoque multa dicta S. Episcopi in Collatione Carthaginensi contra Donatistas: quam adisis inter monumenta ad horum haereticorum historiam spectantia Patrol. tom XI, col. 1223 seqq.

@@ -1,17 +1,17 @@
 ---
-id: pl.143.7914
-sigla: pl.143.life-of-saint-anno
+id: pl.143.7914.la
+work: pl.143.7914
 title: "Life of Saint Anno"
-work: "Life of Saint Anno"
 creator: "Reginhard of Siegburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7914.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Life of Saint Anno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Reginhard of Siegburg  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Vita S. Annonis
 VITA SANCTI ANNONIS Scripta graviter jussu Reginhardi, Sigebergensis coenobii abbatis, a quodam, qui tamen nomen suppressit suum: satis autem indicat se Sigebergensis coenobii monachum fuisse.(SURIUS, Acta sanctorum, 4 decemb.).
@@ -391,5 +390,5 @@ XXIII. Festum Assumptionis S. Mariae toto orbe celebre. Puer contractus curatur.
 In pedo seu baculo pastorali S. Annonis ligneo, qui adhuc in monasterio Sigebergensi religiose asservatur, in superiori parte in cupro, incisi sunt versus sequentes: Tityre coge pecus, caecus ne ducito caecos. Moribus esto gravis, rector fore disce suavis. Astu serpentis, volucris tege simpla gementis.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 In hoc capite quaedam ad verbum accepta sunt ex Lamberto Schafnaburgensi. Bar., Marian. Scotus et Sigeb. hoc anno. Lamb. Schaf. et Herm. Contract. anno 1056. Hujusmodi piam imperatoris consuetudinem cum improbarit quidam, pro ea scripsit Petr. Damiani epistolam apologeticam. Observa lector: hic pontifex summus, pro archiepiscopo dicitur. Non sunt haec accipienda de sacramentali confessione quae fit sacerdoti, sed quod non fuerit ausa extra hanc confessionem cuiquam aperire crimen suum. Temperantiam hic dicit quam alii discretionem vocant. Capitolium dicit domum capitularem ut vocant vulgo. Ingressus est, nos addidimus: videtur enim in exemplari deesse. Haec ex Schafnaburgensi pene ad verbum. Habes hic aetatem auctoris hujus historiae. Sigeberg, Latine Victorius vel Victoriae mons. Vide Baron. Anno 1070. Baron. ibid. Haec pie accipienda sunt. Non enim licet vendere sacras reliquias. Hoc caput fere ad verbum descriptum est ex Chronico Lamberti Schafnaburgensis. Ironia est. Hucusque fere ex Lamberto Schafnaburgensi. In hoc quoque capite multa ad verbum fere descripta sunt ex Schafnaburgensi. Hic quoque multa sunt Schafnaburgensis. Superius vocatur consobrinus. Haec vere ad verbum ex Schafnaburgensi. Ab hoc capite usque ad finem libri F. Laur. Surius suo stilo pleraque contraxit ob vitandam nimiam prolixitatem. Is postea factus est abbas.

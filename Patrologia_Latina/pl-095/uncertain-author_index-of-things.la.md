@@ -1,17 +1,17 @@
 ---
-id: pl.095.1340
-sigla: pl.95.index-of-things
+id: pl.095.1340.la
+work: pl.095.1340
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1340.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Index rerum
 INDEX RERUM. IN HISTORIAM ECCLESIASTICAM BEDAE.
@@ -98,5 +97,5 @@ W
 Y Vespasianus imp. Vectam insulam subjugavit, I, 3. Vestimenta, quae Gregorius Magnus in Angliam misit, 314. Vetadun, mon. quo Johannes episc. virginem de phlebotomia moribundam sanavit, V, 3. Victbert, quis In Fresia frustra praedicat, V, 9. Virgilius, episc. Arelat. Cui Greg. epist. mittit, de Augustino in societatem disciplinae suscipiendo, I, 28. Vitalianus, pont. Rom. Ejus epistola ad regem Osuiu, de episc. pro Uighardo mittendo, III, 29 . Theodorum mittit, IV, 1. Vitra, Avus Hengist et Horsa, I, 15 . Vortigernus, rex Britt., I, 14. Wood (Antonius) in suis Antiq. Oxon. scholam Sigberctinam grammaticalem tantum falso affirmat, 341 . Perperam negat Theodorum Cantuariae scholam aperuisse, 343 . Ingratus erga Aluredum qui ab Oxoniensibus istius Academiae fundator dicitur, 345 . Linguam Saxonicam vel non omnino vel pessime intellexit, ibid. Infeliciter negat pueros, imo et infantes, in Alurediana schola studuisse, 346 . Omnia quae scribit de Aluredianis professoribus, Oxoniis artes et theologiam praelegentibus refutantur, 349 , 352 . Werfrithi episc. Wigorn. charta, 376 . Yffi, filius Osfridi, filii Aeduini de Quoenburga, a Paulino bap, II, 14 . Cantiam cum matre redit, II, 20. Ythancaestir, civitas Orient. Angl. Ejus situs. Ecclesiae a Cedd in ea constitutae, III, 22 .
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Recusa est initio hujusce voluminis.

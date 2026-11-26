@@ -1,17 +1,17 @@
 ---
-id: pl.171.5746
-sigla: pl.171.passion-of-st-agnes
+id: pl.171.5746.la
+work: pl.171.5746
 title: "Passion of St. Agnes"
-work: "Passion of St. Agnes"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5746.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Passion of St. Agnes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Passio S. Agnetis
 INCIPIT PASSIO SANCTAE AGNETIS VIRGINIS ET MARTYRIS.(Ex praefato manuscripto Sancti Mariani Antissiodorensis.)
@@ -99,5 +98,5 @@ CAPUT XI.
 Turbam conturbat nova signi gratia; signum Vidit et invidit plebs, fremitumque dedit. In scelus Aspasium plebs urget: ut ergo cruorem Innocuum gladius ebibat, ille jubet. Maturat facinus tortoris dextera; poenam Esuriens, armat cuspis acuta manum. Virgo cruore suo lictoris inebriat ensem; Sanguinis effusi purpura pingit humum. Agnetis meritum triplex insigne venustat; Munda caro, rosea passio, certa fides. Agnum, qui mundi peccatum sustulit, istis Virtutum titulis vindicat Agna sibi.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 In editione Barthii hoc poema dividitur in duodecim capita.--Varias lectiones Barthianae editionis ab hac nostra e Marianensi codice desumpta, hic notandas duximus. Ejus Decium male. Quae cum de studiis. Pulvere fuscata lux rationis hebet. Tangit amor. Praedia promittit, jactat formam et genus. Praedia. in digna. speras? quid stulte seris? praeponet. astra. gemmis sertis caput. Pappiris. honor. voveo et sponsalia. fraus agit, urit. furentis. aure. collaudat amorem. Junxit et arridet; virgo vocatur, adest. perdit. Reddidit haec virgo. spes et lux et. Qui croceo. Ut brevibus hunc depingam. penna. virum. tamen. Funditus emergit. stola. cantus arte. cantus arte. advolat hunc. dolor fusa. o, o si sortibus. Mentis non. exclusit ultio digna scelus. refert: Post haec meritis. Omnes . . . solum. unda. Nullus inde tamen abit hinc. Aspinum legum rore. Impendo sceleri sacri . . . accingitur. Suscitat ad stipulas arida ligna rogo invasit. Quae sequuntur supplentur ex editone Barthii, de qua meminimus in hujus poematis summario, et ex editione Duaciana anni 1630 supra memorata.

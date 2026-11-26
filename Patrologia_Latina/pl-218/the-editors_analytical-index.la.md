@@ -1,25 +1,24 @@
 ---
-id: pl.218.3938
-sigla: pl.218.analytical-index
+id: pl.218.3938.la
+work: pl.218.3938
 title: "Analytical index"
-work: "Analytical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
-columns: "218–0656"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 218"
+columns: "218–656"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3938.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Analytical index
 
 **Author**: The Editors  
 **Series**: PL 218  
-**Columns**: 218–0656  
-
+**Columns**: 218–656  
 [218] {#pl.218.218}
 Index analyticus
 XIII. INDEX ANALYTICUS ORDINE DIGESTUS ALPHABETICO AUCTORUM OMNIUM QUORUM SCRIPTIS PROSTAT PATROLOGIAE LATINAE CURSUS. (Numerus romanus tomum, arabicus columnam designat.)
@@ -34,7 +33,7 @@ INDEX ANALYTICUS.
 ### A
 
 
-[0547] {#pl.218.0547}
+[547] {#pl.218.547}
 A
 ABAELARDUS (P.), abbas Ruyensis, an. 1142. 1. Apologia seu confessio fidei P. Abaelardi. 2. Epistolae XII ad Meloissam, ad amicum, ad Bernardum Claraev., ad G. Paris. episc., etc. 3. Sermones XXXIV; Ad Virgines Paraclitenses in oratorio ejus constitutas; De praecipuis festis anni; De nonnullis sanctis; De dedicatione ecclesiae; De eleemosyna. 4 Expositio orationis Dominicae. 5. Expositio symboli Apostolorum. 6. Expositio fidei in symbolum Athanasii. 7. Ethica seu liber dictus Scito te ipsum, tractans de peccato, de poenitentia, de confessione. 8. Problemata XLII Heloissae cum P. Abaelardi solutionibus, de nonnullis verbis Evangeliorum, Epistolarum sancti Pauli, etc. 9. Expositio in Hexaemeron 10. Expositio in epistolam sancti Pauli ad Romanos, libri V. 11. Introductio ad Theologiam in libros III divisa, fides catholica, spes, charitas, Sacramenta, Trinitas, testimonia prophetarum, philosophorum, de Trinitate, etc., Dei perfectiones. 12. Theologia christiana, libri v. Distinctio trium personarum in Deo, adversus calumnias infidelium, de admistione philosophorum testimoniorum, invectiones in dialecticos et eos qui Deum quoque humanis comprehendi rationibus volunt. Solutiones adversus objecta, et generationem Verbi ex Patre, et processionem Spiritus, de ratione credendi unum Deum. 13. Sic et non, vel quaestiones CLVIII de Deo, de Trinitate, de angelis, de primis parentibus, de Filio Dei incarnato, de baptismo, de eucharistia, de matrimonio, etc., etc. 14. Dialogus inter philosophum, Judaeum et Christianum. 15. Epitome Theologiae Christianae. 16. Hymni et sequentiae per totum anni circulum ad usum virginum monasterii Paraclit. 17. Planctus varii, CLXXVIII, 9 seq.
 ABBAUDUS, abbas, an. 1130. Tractatus de fractione corporis Christi, CLXVI, 1340.
@@ -45,7 +44,7 @@ ABBO (S.), Floriac. monachus, an 1004. 1. Epistolae XIII ad Gregorium V papam, a
 ABEDOC, abbas Hibernus, anno incert. Capitula selecta ex antiqua canonum collectione facta in Hibernia, saeculo circiter VIII, XCVI, 1280.
 
 
-[0548] {#pl.218.0548}
+[548] {#pl.218.548}
 ABSALON, arch. Lundens., saec. XII. Testamentum Absalonis Lundensis archiepiscopi, CCIX, 756 .
 ABSALON, abbas Sprinckirsb., an. 1203. Sermones LI, de praecipuis anni festis, ab adventu Domini ad festivitatem omnium sanctorum, CCXI, 12 seq.
 ACHARDUS, abbas, postmodum Abrincens. episc., an. 1155. Epistolae II: una ad Henricum II Anglorum regem, altera ad A. episcopum Luxoviens. CXCVI, 1381 .
@@ -65,7 +64,7 @@ ADAMANUS (S.), Benedictinus abbas Hyensis, anno saeculi VIII inc. 1. De vita san
 ADAMUS, canonicus Bremensis, circa an. 1073-1076. 1. Gesta Hammaburgensis Ecclesiae pontificum--Descriptio insularum Aquilonis. 2. Epilogus Adami ad Liemarum episcopum, CXLVI, 458, 620, 660.
 
 
-[0549] {#pl.218.0549}
+[549] {#pl.218.549}
 ADAMUS a sancto Victore, Parisiensis canon, an. 1173. Sequentiae XXXVI, de nonnullis festis, aliae de sanctis, CXCVI, 1424 .
 ADAMUS SCOTUS, canonicus Regularis ordinis Praemonstrat., an. 1180. 1. Sermones XLVII, de adventu Domini, de die Natalis Domini, de die sancti Stephani, de die sancti Joannis evangelistae, de die SS. Innocentium, de Epiphania Domini. 2. Liber De ordine, habitu et professione canonicorum ordinis Praemonstratensis, in sermones XIV distributus. 3. De tripartito tabernaculo, seu de tabernaculo Moysis in sensu litterali, de tabernaculo Christi quod est in fide, de tabernaculo animi quod est in interna cogitatione. 4. De triplici genere contemplationis, consideratur Deus in seipso incomprehensibilis, consideratur quam Deus sit terribilis in reprobis, consideratur quam amabilis et suavis sit Dominus in electis. 5. Soliloquiorum de instructione animae libri II, CXCVIII, 98 seq.
 ADAMUS, Perseniae abbas, ordinis Cisterciensis in episcopatu Cenoman, an 1203. 1. Epistolae XXX ad Osmundum monachum, ad Odonem Parisiensem episcopum, ad comitissam Perticensem, ad Guillelmum Heliensem episc., ad comitissam Carnotensem, ad Blancam comitissam Campaniae, ad quosdam adolescentulos, ad quasdam Virgines. 2. Mariale, sermones V de B. Maria Virgine. 3. Mariana VII fragmenta, CCXI, 584 seq.
@@ -87,7 +86,7 @@ ADOLPHUS, Coloniens. archiep. saec. XII. Epistola ad Innocentium III, CCXVI, 100
 ADREVALDUS, Floriacensis monachus an. 878. 1. Historia translationis sancti Benedicti. 2. Miracula sancti Benedicti patrata in Gallia post translationem ad medium usque saec. IX. 3. De corpore et sanguine Christi contra ineptias Joannis Scoti. 4. Vita sancti Aigulfi abbatis Lerinensis et martyris, CXXIV, 500 seq.
 
 
-[0550] {#pl.218.0550}
+[550] {#pl.218.550}
 ADRIANUS, papa I an. 797. 1. Epistolae LVIII, ad Pippinum regem, ad Carolum regem, ad Tilpinum archiep. Rhemensem; ad Constantinum et Irenem, ad Tarasium patriarcham (hae duae posteriores Graece scriptae). 2. Bulla Adriani qua confirmat partitionem Argentinensis dioecesis in septem archidiaconatus, divisionem reddituum episcopi a redditibus capituli, etc., XCVI, 1168 ; XCVIII, 261 .
 ADRIANUS, papa II, an. 872. Epistolae et decreta XLI, ad reges Franciae Lotharium et Carolum Calvum, ad Basilium imperatorem, ad Ludovicum regem Germaniae, ad archiepiscopos Viennens, Rhemens., Constantinop., ad synodum Tricassinam, etc., CXXII, 1260; CXXIX, 1015 .
 ADRIANUS, papa III an. 885. 1. Privilegium Adriani III pro monasterio Placentino. 2. Epistola Adriani III, ad Sigibodum Narbonensem archiepiscopum, CXXVI, 972 ,
@@ -109,7 +108,7 @@ AGAPETUS, papa I, an. 546. Epistolae VII, ad Justinianum, ejus fidei libellum co
 AGAPETUS, papa II, an. 956. Epistolae et privilegia XXII, ad varia monasteria, CXXXIII, 890 .
 
 
-[0551] {#pl.218.0551}
+[551] {#pl.218.551}
 AGATHO (S.), papa, an. 679. Epistolae III, ad imperatores Augustos quibus exponit fidem Ecclesiae catholicae, ad regem Merciorum Aethelredum, ad imperatores Augustos de synodo sexta celebranda, LXXXVII, 1162 .
 AGERADUS, Carnotensis episcopus, an. 696. Privilegium concessum cuidam monasterio S. Mariae dicato, super fluvium Ligerim, LXXXVIII, 1228 .
 AGILULFUS, rex Longobardorum, saec. XXII. Privilegium de territorio Bobiensi, LXX, 321 .
@@ -129,7 +128,7 @@ AIMO, abbas S. Petri Divensis, an. 1150. Epistola Aimonis ad fratres Totesberiae
 AIMOINUS, Floriacensis monachus, an. 1088. 1. Historia Francorum, libri quatuor, a primo rege Francorum ad Dagobertum. 2. Translatio patris Benedicti edita heroico metro. 3. De miraculis sancti Benedicti, libri II. 4. Sermo de Sancto Benedicto, CXXXIX, 628 . 5. Epistola Aimoini ad Herveum S. Martini thesaurarium de vita et martyrio sancti Abbonis abbatis Floriaci coenobii, CXXXIX, 388 .
 
 
-[0552] {#pl.218.0552}
+[552] {#pl.218.552}
 AIMOINUS, Sangerman. monachus, an. 888. 1. Historia translationis S. Vincentii levitae et martyris, ex Hispania in Castrense Galliae monasterium. 2. De miraculis sancti Germani libri II. 3. Acta translationis S. Savini martyris. 4. De translatione SS. martyrum Georgii monachi, Aurelii et Nathaliae ex urbe Corduba Parisios, CXXVI, 1009; CXV, 939 .
 AISTULPHUS, Langobardorum rex, an. 752. Donatio Lopecino Mutinensi episcopo, etc., LXXXVII, 1384 , 1411 .
 AIVALDUS, presbyter, saec. VIII, donatio monasterio Pistoriensi, LXXXVII, 1430 .
@@ -148,7 +147,7 @@ ALBOINUS sacerdos, circ. an. 1080. Responsiones II Alboini ad Bernaldum presbyte
 ALBUINUS, eremita, circ. an. 999. Epistola ad Heribertum Colon. archiep., CXXXVIII, 185 .
 
 
-[0553] {#pl.218.0553}
+[553] {#pl.218.553}
 ALCHERUS, Claraev. monachus, an 1169. 1. Liber de spiritu et anima. 2. Liber de diligendo Deo, CXCIV, 1896 , 1683.
 ALCUINUS (B.), abbas, Caroli Magni regis ac imperatoris magister., an. 804. Epistolae CCXXXII, ad Aetelredum regem, ad Carolum Magnum, ad Offam regem Merciorum, ad Coenulvum regem Merciorum, ad Gislam filiam Caroli Magni, ad Adrianum I papam, ad Leonem III papam, ad Paulinum patriarcham, ad Arnonem (Aquilam) Salisburg. archiep., etc., etc. Opuscula exegetica. 1. Interrogationes et responsiones in Genesin. 2. Enchiridion seu expositio pia ac brevis in psalmos poenitentiales, in psalmum CXVIII et graduales. 3. Compendium in Canticum Canticorum. 4. Commentaria super Ecclesiasten. 5. Interpretationes nominum Hebraicorum progenitorum Domini nostri Jesu Christi. 6. Commentaria in sancti Joannis Evangelium. 7. Tractatus super III sancti Pauli ad Titum, ad Philemonem et ad Hebraeos Epistolas. 8. Commentatio brevis in quasdam S. Pauli sententias. 9. Commentariorum in Apocalypsin libri V.-- Opuscula dogmatica. 1. De fide sanctae et individuae Trinitatis ad gloriosum imperatorem Carolum Magnum Deo devotum libri tres. 2. Libellus de processione Spiritus sancti, ad Carolum Magnum. 3. Libellus Alcuini adversus Felicis Urgellitani haeresin ad abbates et monachos Gothiae missus, contra eumdem Felicem libri VII. 4. Contra Epistolam sibi ab Elipando Toletano directam libri IV.-- Opuscula Liturgica et moralia. 1. Liber Sacramentorum. 2. De Psalmorum usu liber cum variis formulis ad res quotidianas accommodatis. 3. Officia per ferias, seu Psalmi secundum dies hebdomadae singulos quibus in Ecclesia cantantur, dispositi, cum orationibus, hymnis, confessionibus et litaniis. 4. De Baptismi caeremoniis. 5 De virtutibus et vitiis liber ad Widonem comitem. 6. Liber de animae ratione ad Eulaliam Virginem. 7. De confessione peccatorum ad pueros sancti Martini.-- Opuscula hagiograph. 1. Scriptum de Vita S. Martini Turonensis. 2. Vita sancti Vedasti episcopi Atrebatensis. 3. Vita B. Richarii presbyteri. 4. De vita sancti Willibrordi Trajectensis episcopi libri II.-- Carmina. 1. Preces nocturnae. 2. Inscriptiones variae. 3. Versus ad varios. 4. Epigrammata et Aenigmata. 5. Poema de pontificibus et sanctis Ecclesiae Eboracensis.-- Opuscula didascalica. 1. Grammatica. 2. De orthographia 3. Dialogus de rhetorica et virtutibus. 4. De dialectica. 5. Pippini regalis et nobilissimi juvenis disputatio cum Albino scholastico. 6. De cursu et saltu lunae ac bissexto.-- Opuscula dubia. Confessio fidei Albini. Disputatio puerorum per interrogationes et responsiones, propositiones Alcuini ad acuendos juvenes, de divinis officiis, homiliae quatuor Alcuino suppositae, tom. C, CI.
 ALDBERTUS, diaconus, an. 756. Epistola ad Lullum Mogunt., XCVI, 835 .
@@ -162,7 +161,7 @@ ALEXANDER papa III, an. 1181. Epistolae et privilegia MDXXI, ab anno 1159 ad an.
 ALEXANDER, Leodiensis canonicus, saec. XI. Vita Vasonis Leodiensis episc., CXLII, 725 .
 
 
-[0554] {#pl.218.0554}
+[554] {#pl.218.554}
 ALEXANDER, monachus ac postea abbas monasterii S. Augustini Cantuar., an. 1200. Vita sancti Hugonis episcopi Lincolniensis in Anglia ordinis Carthusiensis, libris quinque conscripta, CLIII, 937.
 ALEXANDER de Monte Acuto, Lingon. donator. saec. XIII, CLXXXV, 1429 , 1431 , 1432 .
 ALEXANDER, Gemmeticensis abbas, circa an. 1200. Epistola de Filio hominis, CCV, 920.
@@ -192,7 +191,7 @@ AMALARIUS, Symphosius presbyter Metensis. Vide SYMPHOSIUS.
 AMALASUINTHA, regina Gothorum. an. 552. Epistolae IV, ad Justinianum imperatorem, senatui urbis Romae, Theodorae Augustae, LXIX, 975 , 797 , 803 , 804 .
 
 
-[0555] {#pl.218.0555}
+[555] {#pl.218.555}
 AMALFRIDUS, an. 685. Charta qua monasterio Sithiensi concedit monasterium Hunulfocurtis, LXXXVIII, 1209 ; CXXXVI, 1193 .
 AMALRICUS, prior S. Sepulcri, postea Hieros. patriarcha, an. 1184. Privilegia quaedam, CLV, 1178, 1208, 1221 , 1210 , 1244, 1266 , 1276 .
 AMANDUS (S.), Traject. episc. an. 679. Chartae II S. Amandi, pro abbate Andrea cui villam Barisiacum donat ad monasterium aedificandum, Codicillus de sepultura sui corporis, LXXXVII, 1268 .
@@ -211,7 +210,7 @@ AMMONIUS, Alexandrinus. an. inc. Evangelicae harmoniae, LXVIII, 255 .
 AMPHILOCHIUS (S.), Iconiens. circ. an. 378. Vita sancti Basilii Caesareae Cappadociae archiepiscopi, LXXIII, 293.
 
 
-[0556] {#pl.218.0556}
+[556] {#pl.218.556}
 AMULO, Lugdun. episc., an. 853. 1. Epistolae II ad Theobaldum Lingonens. episc., ad Gothescalcum de praedestinatione divina et libero arbitrio. 3. Sententiae B. Augustini de praedestinatione et gratia Dei, et de libero hominis arbitrio, colligente Amulone Lugdunensi episc. 4. Epistola, seu liber contra Judaeos ad Carolum regem, CXVI, 77 .
 ANACLETUS, papa, an. Christi, 104. 1. Decreta de oppressione episcoporum, et de accusatione episcoporum, et de ordinatione archiepisc., et de primatibus et de patriarchis eorumque ministris. 2. Epistolae de ordinatione archiepisc. et reliquorum episcop. atque sacerdotum. De fide, caeterisque causis, CXXX, 59 .
 ANACLETUS, antipapa, an. 1130-1137. Epistolae et privilegia LI, CLXXIX, 690 .
@@ -239,7 +238,7 @@ ANGELRAMNUS, Metensis episc., an. 791. 1. Collectio canonum Adriano summo pontif
 ANGELRANNUS, abbas monasterii S. Richarii Centulensis an. 1045. Vita sancti Richarii abbatis Centulensis primi metrice descripta, CXLI, 1421.
 
 
-[0557] {#pl.218.0557}
+[557] {#pl.218.557}
 ANGILBERTUS (S.), Centulensis abbas, an. 814. De restauratione monasterii Centulensis. 2. Statuta quaedam rubrica. 3. Carmina 100 circ. carmen inscriptum deintus turris cujusdam, carmen ad Pippinum, epitaphia II, XCIX, 842 seq.
 ANGILBERTUS, Corbeiensis abbas, an. 890. Versus ad Ludovicum regem Francorum Carolomanni fratrem in librum sancti Augustini de doctrina christiana eidem regi dono missum, CXXIX, 784 .
 ANGILBERTUS PUSTERLA, Mediolan. archiep., an. 860. 1. Rescriptum consultationis seu exhortationis episcoporum ad dominum Hludouvicum imperatorem. 2. Privilegium pro basilica Ambrosiana, CLI, 1260 seq.
@@ -263,7 +262,7 @@ ANSELMUS GEMBLACENSIS, an. 1112. Chronicon, Continuatio Chronici Sigeberti Gembl
 ANSELMUS (S.), Cantuar. archiepisc., an. 1109. Opera dogmatica: 1 De divinitatis essentia monologium. 2. Proslogion seu alloquium de Dei existentia 3. Liber apologeticus contra Gaunilonem. 4. Liber de fide Trinitatis et de Incarnatione Verbi contra blasphemias Ruzelini sive Roscelini. 5. De processione Spiritus sancti contra Graecos liber. 6. Dialogus de casu diaboli. 7. Libri II cur Deus homo. 8. Liber de conceptu Virginali et Originali peccato. 9. Dialogus de veritate. 10. Liber de voluntate. 11. Dialogus de libero arbitrio. 12. Tractatus de concordia praescientiae et praedestinationis nec non gratiae Dei cum libero arbitrio. 13. De tribus Waleranni quaestionibus ac praesertim de azymo et fermentato. 14. De sacramentorum diversitate ad Walerannum episcopum. 15. De presbyteris concubinariis seu offendiculum sacerdotum. 16 De nuptiis consanguineorum. 17. Dialogus de Grammatico. 18. Liber de voluntate Dei-- Opera ascetica et Paraenetica: 1. Homiliae XVI in Evang. sancti Matthaei, sancti Lucae, sancti Joannis, etc., sermo de passione Domini, exhortatio ad contemptum temporalium et desiderium aeternorum. 2. Admonitio morienti et de peccatis suis nimium formidanti. 3. Carmen de contemptu mundi, 1000 vers. circ. 4. Liber meditationum et orationum. 5. Tractatus de pace et concordia. 6. Hymni et psalterium de S. Virgine Maria. 7. Versus de praecessore suo Lanfranco.-- Epistolae: quatuor libri Epistolarum, in primo LXXVII Epistolae, in secundo LIII, in tertio CLXXXVIII, in quarto CXXIX, CLVIII, CLIX.
 
 
-[0558] {#pl.218.0558}
+[558] {#pl.218.558}
 ANSELMUS, scholasticus et Laudunensis canon., an. 1117. 1. Enarrationes in Cantica canticorum. 2. Enarrationes in Evangelium Matthaei. 3. Enarrationes in Apocalypsin. 4. Epistola ad H. abbatem S. Laurentii Leodiensis, CLXII, 1169 .
 ANSELMUS, Havelbergensis episcopus, an. 1154. 1. Liber de ordine canonicorum regularium. 2. Epistola apologetica pro ordine canonicorum regularium. 3. Dialogi, libri III, de unitate fidei et multiformitate vivendi ab Abel justo usque ad novissimum electum, De processione Spiritus sancti contra Graecos. De diverso Eucharistiae ritu Graecorum et Latinorum, videlicet azymi et fermentati et de auctoritate Romanae Ecclesiae, CLXXXVIII, 1087; CLXXXIX, 1243 .
 ANSELMUS, Mediolanensis archiep., an. 1000. Privilegia II, CLV, 1655 .
@@ -294,7 +293,7 @@ ARNALDUS, prior S. Sepulcri. saec. XII, privilegium, LV, 1219 .
 ARNALDUS, abbas S. Petri Vivi Senon, an. 1124. Epistolae III, ad Josceranum Lingonensem episc., ad Bernardum abbatem S. Joannis Reomensis, ad Ludovicum regem, CLXIII, 1473 .
 
 
-[0559] {#pl.218.0559}
+[559] {#pl.218.559}
 ARNALDUS, Cisterciensis abbas, saec. XII. Epistola ad Innocentium III papam, de victoria habita contra haereticos, CCXVI, 137 .
 ARNO, praepositus Reicherspergensis, an. 1175. 1. Scutum canonicorum. 2. Fragmentum ex libro contra Folmarum, CXCIV, 1490 .
 ARNOBIUS, Afer, circa an. Dom. 304. Disputationum adversus gentes libri VII, V, 714.
@@ -325,12 +324,12 @@ AUDOENUS (S.), Rothomag. episc., an. 659. Vita sancti Eligii Noviomensis episcop
 AUDOMARUS, Tarwannensis episc., an. 662. Charta Audomari basilicae S. Mariae, a se constitutae, ab omni episcopali subjectione eximit eam, LXXXVIII, 1174 .
 
 
-[0560] {#pl.218.0560}
+[560] {#pl.218.560}
 AUDRADUS, Senonensis chorepisc., an. 854. 1. Epistola Audradi ad Hincmarum, metrice scripta. 2. Liber de fonte vitae metrice scriptus, 250 versus circ. 3. Excerpta libri revelationum, CXV, 15 seq.
 AUGUSTINUS (S.), Hipponensis episc., an. Dom. 387-430, 1 Retractationum libri II. 2. Confessionum libri XIII. 3. Soliloquiorum libri II. 4. Contra Academicos libri III. 5. De beata vita liber I. 6. De ordine libri II. 7. De immortalitate animae liber I. 8. De quantitate animae liber I. 9 . De musica libri VI. 10 . De magistro liber I. 11 . De libero arbitrio libri III. 12 . De moribus Ecclesiae catholicae, et de moribus Manichaeorum libri II. 13 Regula ad servos Dei, XXXII, 584 seq. 14. Epistolae CCLXX, XXXIII, 62 seq 15 . De doctrina christiana libri IV. 16. De vera religione liber I. 17 . De Genesi contra Manichaeum libri II. 18 . De Genesi ad litteram libri XII. 19 . Scripturae sacrae Locutionum libri VII. 20 . Quaestionum in Pentateuchum libri VII. 21 . Annotationum in Job liber I. 22 . De Scriptura sacra speculum. 23 . De consensu Evangelistarum libri V. 24 . De Sermone Domini in monte, secundum Matthaeum libri II, XXXIV, 15 seq. 25 . Quaestionum Evangeliorum libri II. 26 . Quaestionum septemdecim in Evangelium secundum Matthaeum liber I. 27 . In Joannis Evangelium tractatus XXIV. 28 . In Epistolam Joannis ad Parthos tractatus X. 29 . Expositio quarumdam propositionum ex Epistola ad Romanos liber I. 30 . Epistolae ad Romanos inchoata expositio. 31 . Expositio ad Galatas liber I, XXXV, 1322 seq. 32. Enarrationes in psalmos, XXXVI-XXXVII. 33. Sermones CCCXCVI, Fragmenta sermonum, XXXVIII-XXXIX. 34. De diversis quaestionibus octoginta tribus liber I. 35. De diversis quaestionibus, ad Simplicianum libri II. 36 . De octo Dulcitii quaestionibus liber I. 37 . De fide rerum quae non videntur liber I. 38 . De fide et symbolo liber I. 39 . De fide et operibus liber I. 40 . Enchiridion de fide, spe et charitate liber I. 41 . De Agone Christiano liber I. 42 . De catechizandis rudibus liber I. 43 . De continentia liber I. 44 . De bono conjugali liber I. 45 . De sancta Virginitate liber I. 46 . De bono viduitatis liber I. 47 . De conjugiis adulterinis libri II. 48 . De mendacio liber I. 49 . De opere monachorum liber I. 50 . De divinatione daemonum liber I. 51 . De cura pro mortuis gerenda liber I. 52 . De patientia liber I. 53 . De symbolo ad catechumenos tractatus IV. 54. De disciplina christiana tractatus I. 55 . De cantico novo tractatus I. 56. De quarta feria tractatus I. 57 . De cataclysmo tractatus I 58. De tempore barbarico tractatus I. 59 . De unitate jejunii tractatus I. 60. De urbis excidio tractatus I. XL, 12 seq. 61. De civitate Dei contra paganos libri XXII, XLI, 13 seq. 63 . De haeresibus ad Quodvuldeum liber I. 63 . Tractatus adversus Judaeos. 64 . De utilitate credendi ad Honoratum liber I 65 . De duabus animabus contra Manichaeos liber I. 66 . Acta seu disputatio contra Fortunatum Manichaeum liber I. 67 . Contra Adimantum Manichaei discipulum liber I. 68 . Contra Epistolam Manichaei quam vocant Fundamenti liber I. 69 . Contra Faustum Manichaeum libri XXXIII. 70 . De actis cum Felice Manichaeo libri II. 71 . De natura boni contra Manichaeos liber I. 72 . Contra Secundinum Manichaeum liber I. 73 . Contra Adversarium legis et prophetarum libri II. 74. Ad Orosium contra Priscillianistas et Origenistas liber I. 75 . Contra sermonem Arianorum liber I. 76 . Collatio cum Maximino Arianorum episcopo. 77 . Contra eumdem Maximinum Arianum libri II. 78 . De Trinitate libri XV, XLII, 22 seq. 79 . Psalmus contra partem Donati. 80 . Contra Epistolam Parmeniani libri III 81 . De baptismo contra Donatistas libri VII. 82 . Contra litteras Petiliani libri III. 83 . Epistola ad catholicos contra Donatistas, vulgo de unitate Ecclesiae liber I. 84 . Contra Cresconium grammaticum donatistam libri IV. 85 . De unico baptismo contra Petilianum. 86 . Breviculus collationis cum Donatistis. 87 . Post collationem ad Donatistas liber I, 88 . Sermo ad Caesareensis Ecclesiae plebem. 89 . De gestis cum Emerita liber I. 90 . Contra Gaudentium Donatistarum episcopum libri II. 91 . Sermo de Rusticiano subdiacono, XLIII, 24 seq. 92 . De peccatorum meritis et remissione libri III. 93 . De spiritu et littera liber I. 94 . De natura et gratia liber I. 95 . De perfectione justitiae hominis liber I. 96 . De gestis Pelagii liber I. 97 . De gratia Christi et de peccato originali libri II. 98. De nuptiis et concupiscentia libri II. 99. De anima et ejus origine libri IV. 100 . Contra duas Epistolas Pelagianorum, ad Bonifacium libri IV. 101 . Contra Julianum libri IV. 102 . De gratia et libero arbitrio liber I. 103 . De correptione et gratia liber I. 104 . De praedestinatione Sanctorum, XLIV, 109 seq. 105 . De dono perseverantiae liber I. 106 Contra secundam Juliani responsionem imperfectum opus, sex libros complectens, XLV, 994. 107. Sermones inediti, XLVI, 818 seq.
 
 
-[0561] {#pl.218.0561}
+[561] {#pl.218.561}
 AUGUSTINUS (S), Anglorum apostolus, an. 604. 1. Epistolae, LXXX, 93. 2. Privilegium abbatiae Cantuariensi a sancto Augustino datum, LXXX, 96 .
 AUNARIUS (S.), Antissiodorensis episc. anno Domini 578. 1. Synodus ab Aunario celebrata. 2. Epistola ad Stephanum abbatem, hunc hortatur ut vitam sancti Amatoris conscribat, LXXII, 760.
 AURELIANUS (S.), Arelatens. episc, an. 545. 1. Regula ad monachos. 2. Regula ad Virgines. 3. Excerpta ex epistola Aureliani ad Theodebertum regem electum, LXVIII, 386 .
@@ -360,7 +359,7 @@ BALDUINUS, Cantuariensis archiepiscop., an. 1188. 1. Tractatus diversi de sancti
 BALDUINUS, comes Flandriae, an. 1112. Epistola ad Pontium abb. Cluniac., CLXVI, 845.
 
 
-[0562] {#pl.218.0562}
+[562] {#pl.218.562}
 BALDUINUS, Flandriae comes, imperator Constantin. an. 1197. Epistolae et diplomata XI, CCIX, 914 .
 BALDUINUS, Noviomensis episc., an. 1150. Epistolae, CLXXX, 1628; CLXXXVI, 1417 , 1423 , 1425 , 1435 ; CC, 1418 .
 BALDUINUS, Valentiniensis, saec. XII, dialogus contra Judaeos, CCIX, 423.
@@ -381,7 +380,7 @@ BELETHUS (J.), Parisiensis theologus, an. 1182-1190. Rationale divinorum officio
 BENEDICTUS (S.), monachorum omnium Occidentalium caput et sospitator, an. 543. 1. Regula sancti Benedicti, cum commentariis, capita LXXIII. 2. Sermo S P. Benedicti habitus in discessu S. Mauri et sociorum. 3. Epistola sancti Benedicti ad sanctum Maurum missa. 4. Scripta supposita.--Epistola ad sanctum Remigium Rhemorum antistitem.--Sermo in mortem sancti Placidi.--Ordo monasticus, qualiter fratribus in monasterio religiose ac studiose conversari, ac Domino militare oportet, LXVI, 125 seq., 936 .
 
 
-[0563] {#pl.218.0563}
+[563] {#pl.218.563}
 BENEDICTUS I papa, an. 573-577. 1. Fragmentum Epistolae ad Gradensem patriarcham de sponsalibus. 2. Epistola ad David episcopum, probat ex sacris litteris summam Trinitatem unitatem esse, LXXII, 684.
 BENEDICTUS (S.) CRISPUS, Mediolanensis episc., an. 725. 1. Querimonia in synodo de Constantino papa. 2. Poematium medicum in diaconatu suo scriptum. 3. Epitaphium Ceadual Regis Anglo-Saxonum. 4. Epistola Bonifacio Mogunt. LXXXIX, 362, 776 .
 BENEDICTUS II papa, an. 684. Epistolae duae ad Petrum notarium Regionarium, ad Ervigium regem, XCVI, 421.
@@ -403,7 +402,7 @@ BERENGARIUS haeresiarcha Andegav., an. 1088, professio fidei, CXLVIII, 1455 .
 BERENGARIUS Scholasticus Abaelardi discipulus, an. 1150. 1. Apologeticus contra beatum Bernardum Claraevallensem abbatem et alios qui condemnaverunt Petrum Abaelardum. 2. Epistolae ad episcopum Mimatensem, contra Carthusienses, CLXXVIII, 1857 seq.
 
 
-[0564] {#pl.218.0564}
+[564] {#pl.218.564}
 BERENGAUDUS, an. 890. Expositio super septem visiones libri Apocalypsis, CXXIX, 785 ; XVII, 763.
 BERENGOSUS, abbas S. Maximini Trevirensis, an 1112. 1. De laude et inventione S. Crucis, libri 3. 2. De mysterio ligni Dominici et de luce visibili et invisibili per quam antiqui Patres olim meruerunt illustrari. 3. Sermones V, in natali martyrum, de martyribus, de uno confessore, de dedicatione Ecclesiae deque reliquiarum veneratione, CLX, 936.
 BERNALDUS, presbyter, an. 1085. Tractatus de sacramentis excommunicatorum juxta assertionem. SS. Patrum. 2. Apologeticus super excommunicationem Gregorii VII, CXLVIII, 1062 , 1067 . 3. Apologeticus pro decretis Gregorii VII adversus Simoniacos, 1105 . 4. De vitanda excommunicatorum communione, ibid. 1181 . 5. Apologeticae rationes contra schismaticorum objectiones, 1220 , etc., etc.
@@ -423,7 +422,7 @@ BERNARDUS Carthusiae Portarum primus prior., an. 1151. Epistolae III, ad Aymonem
 BERNARDUS (S.), Claraevall. abbas, an. 1155. Epistolae CCCCLXXXII, ad Robertum nepotem suum, ad Arnoldum abbatem Morimundi, ad Adam monachum, ad Brunonem Coloniensem archiep., ad Honorium papam, ad Haimericum cancellarium, ad Humbaldum Lugdunensem archiepisc., ad Attonem Trecensem episcopum, ad Hugonem Rothomagensem archiepisc., ad Stephanum Metensem episc., ad Hugonem comitem Campaniae, ad Theobaldum comitem Campaniae, ad Ludovicum regem Francorum, ad Gaufridum Carnotensem episc., ad Guilencum Lingonensem episcopum, ad monachos Flaviacences, ad Sugerium abbatem Sancti Dionysii, ad Sanctimoniales quasdam, ad Innocentium papam, ad Henricum regem Anglorum, ad Lotharium imperatorem, etc. 2. De consideratione libri V ad Eugenium III. 3. De moribus et officio episcoporum tractatus seu Epistola XLII ad Henricum archiep. Senonensem. 4. De conversione ad clericos sermo seu liber. 5. De praecepto et dispensatione liber. 6. Apologia ad Guillelmum Sancti Theoderici abbatem. 7. De laude novae militiae ad milites Templi liber. 8. Tractatus de gradibus humilitatis et superbiae. 9 . De diligendo Deo liber seu tractatus ad Haimericum S. R. E. cardinalem et Cancellarium. 10 . De gratia et libero arbitrio tractatus, ad Guillelmum abbatem S. Theoderici. 11 . Ad Hugonem de sancto Victore Epistola seu tractatus, de baptismo aliisque quaestionibus ab ipso propositis. 12 . Contra quaedam capitula errorum Abaelardi Epistolae CXC seu tractatus ad Innocentium II pontificem. 13 . Liber de vita et rebus gestis S. Malachiae Hiberniae episcopi. 14 . Tractatus de cantu seu correctione Antiphonarii. 15 Sermones de tempore LXXX, de Sanctis XXXIX, de diversis CXXV. 16 . Sententiae. 17 . Parabolae sancto Bernardo vulgo ascriptae. 18 . Confessionis privatae formula. 19 . Officium de sancto Victore confessore. 20 . Sermones LXXXVI in Cantica canticorum. Opera dubia, CLXXXII, CLXXXV . . . .
 
 
-[0565] {#pl.218.0565}
+[565] {#pl.218.565}
 BERNARDUS cardinalis, an. 1153. Epistolae II, ad Eugenium III papam, ad Halberstadensem episc., CLXXX, 1640; CLXXXIX, 1426 .
 BERNARDUS Nivernensis episc., an. 1180. Epistola ad Alexandrum III. precatur ut in causa sancti Thomae Cantuariensis regi Anglorum nonnihil indulgeat, CC, 1417 .
 BERNARDUS, Portuens. episc., an. 1164. Epistola ad Thomam Cantuariensem, CXC, 985 .
@@ -455,7 +454,7 @@ BLIDEGISILLUS diaconus, an 640. Charta pro monasterio Fossatensi, LXXXVIII, 1157
 BOEMUNDUS, Antiochiae princeps, an. 1111. Epistolae II, ad Urbanum papam de obsidione Antiochiae, ad universos Christi fideles de victoriis Christian. in Turcos, CLV, 390 .
 
 
-[0566] {#pl.218.0566}
+[566] {#pl.218.566}
 BODOLUS, an. 748. Charta qua dona confert monasterio Hohenaugiensi. LXXXVIII, 1318 .
 BOETIUS, senator Romanus, an. 475-525. 1. De consolatione philosophiae libri V 2. De unitate et uno. 3. De arithmetica libri II. 4. De musica libri V. 5. Interpretatio Euclidis geometriae. 6. Commentaria in Porphyrium. 7. Commentaria in Aristotelem. 8. Commentaria in Ciceronem. 9 . De rhetoricae cognitione. 10 . Locorum rhetoricorum distinctio. 11 . De disciplina scholarium. 12 . De duabus naturis et una persona. 13 . De unitate Dei. 14 . An Pater, Filius, Spiritus sanctus, de Deo affirmari possint? 15. An bonum sit omne quod est, sive de hebdomadibus. 16 . Brevis complexio fidei, LXIII-LXIV.
 BONACURSUS, ex haeretico catholicus, an. 1190. Libellus contra Catharos, CCIV, 776 .
@@ -476,7 +475,7 @@ BREGWINUS abbas, circa an. 761. Epistola S. Lullo Moguntino episcopo, XCVI, 843 
 BRIDFERTUS, Ramesiensis monachus, an. 1008. 1. Vita sancti Dunstani. 2. Commentarium in librum Bedae de rerum natura. 3. Commentarium in librum de loquela per gestum, CXXXIX, 1423 .
 
 
-[0567] {#pl.218.0567}
+[567] {#pl.218.567}
 BRUNO (S.), Coloniensis archiepisc., an. 965. Diploma, confirmat commutationem factam inter Werinfridum abbatem et Warnerum comitem, CXXXIV, 988.
 BRUNO, Lingonensis episcopus, an. 1016. 1. Epistolae II, ad Heldricum abbatem S. Germani Antissiodorensis, ad clericos Lingonenses de assidua peccatorum confessione. 2. Charta, nonnulla Besuensi coenobio confert, CXXXIX, 1533 .
 BRUNO (S.), Herbipolensis episc., an. 1045. 1. Expositio in Psalmos. 2. Commentarius in Cantica. 3. Commentarius in Orationem Dominicam, Symbolum Apostolorum et fidem Athanasii, CXLII, 9 seq.
@@ -502,7 +501,7 @@ CAESARIUS patricius, an. 621. Epistolae III, ad Sisebutum regem, LXXX, 366 , 368
 CAIUS (S.), papa, an. 295. 1. De decreto unico quod Caio ascribitur, circa ordinandos. 2. Epistola Caii papae ad Felicem episcopum, de episcopis accusatis, de fide in Christum ad vitam aeternam, etc. V, 180.
 
 
-[0568] {#pl.218.0568}
+[568] {#pl.218.568}
 CALDONIUS, confessor Afric., an. 250. Epistola ad Cyprianum, de lapsis, IV, 271 . Alia epistola de Felicissimo excommunicato, IV, 331 .
 CALIXTUS (S.) papa, an. 217. 1. Decreta de jejunio quatuor temporum, et reliquis causis. 2 Epistola ad omnes Galliae episcopos de conspirationibus et reliquis causis illicitis ne fiant, CXXX, 130 seq.
 CALIXTUS II papa, an. 1124. Epistolae et privilegia CCLXXXI, ad Adalbertum Moguntinum archiepisc., ad Didacum Compostellanum episcopum, ad Bernardum Ausciensem archiep., ad Fridericum Coloniensem archiep., ad Franconem Trenorciensem abbatem, Privilegia et bullae pro variis monasteriis, CLXIII, 1093 .
@@ -530,7 +529,7 @@ CARTHUITUS, episcopus, an. inc. Vita S. Stephani Hungarorum regis primi, CLI, 12
 CASSIANUS (J.), abbas Massiliensis, an 430. 1. De coenobitarum institutis libri XII, de vestimentis monachorum, de nocturnis orationibus, de diurnis orationibus, de institutis renuntiantium, de spiritu gastrimargiae, de spiritu fornicationis, de spiritu philargyriae, de spiritu irae, de spiritu acediae, de spiritu cenodoxiae, de spiritu superbiae. 2. Collationes XXIV, de monachi intentione ac fine, de discretione, de tribus abrenuntiationibus, de concupiscentia carnis et spiritus, de octo principalibus vitiis, de nece sanctorum, de animae mobilitate et spiritalibus nequitiis, de principatibus seu potestatibus, de oratione, de perfectione, de castitate, de protectione Dei, de spiritali scientia, de charismatibus divinis, de amicitia, de definiendo, de tribus generibus monachorum, de fine coenobitae et eremitae, de poenitentiae fine, de remissione Quinquagesimae, de nocturnis illusionibus, de velle bonum et agere malum, de mortificatione. 3. De Incarnatione Christi contra Nestorium haereticum libri VII, XLIX,-L.
 
 
-[0569] {#pl.218.0569}
+[569] {#pl.218.569}
 CASSIODORUS Aurelius Senator, abbas Vivariensis, an. 560. 1. Variarum libri XII, in quibus multae epistolae Theodorici regis, Athalarici regis, Theodahadi regis, etc. 2. Historia ecclesiastica vocata tripartita ex tribus Graecis auctoribus, Sozomeno, Socrate et Theodoreto libri XII. 3. Chronicon ad Theodoricum regem. 4. Computus Paschalis. 5. Expositio in Psalterium. 6. Expositio in Cantica canticorum. 7. De institutione divinarum Litterarum. 8. De artibus ac disciplinis liberalium litterarum. 9. De oratione et de octo partibus orationis. 10. De orthographia. 11 . De anima. 12 . Complexiones in Epistolas apostolorum. 13. Complexiones in Actus apostolorum. 14 Complexiones in Apocalypsin, LXIX, LXX; LXVI. 13 .
 CATULFUS, an. inc. Instructio Epistolaris ad B. Carolum regem, XCVI, 1364.
 CATWALLONUS, Rothonensis abbas, an. 1038. Epistolae II, ad Hildegardem Andeca orum duciss., Fulconis Nerae conjugem; ad Letgardem abbatissam S. Mariae, de charitate, CXLI, 1281 .
@@ -555,7 +554,7 @@ CHROMATIUS (S.), Aquileiensis episc. an. 407. 1. Tractatus qui supersunt, in Eva
 CICERO, orator Romanus, an. 43 ante Christ. Topica Ciceronis, LXIV, 1039 Sententiae ex Cicerone collectae, XC, 1053 .
 
 
-[0570] {#pl.218.0570}
+[570] {#pl.218.570}
 CLAUDIUS, Taurinensis episc. an. 8 0. 1. In libros informationum litterae et spiritus super Levit cum ad Theodemirum abbatem. 2. Quaestiones XXX, super libros Regum. 3. Enarratio. In epistolam D. Pauli ad Galatas. 4. Expositio epistolae ad Philemonem. 5. Brevis chronica, CIV, 610 .
 CLEMENS (S.) I, papa, an. 93. 1. Canones apostolorum per Clementem papam prolati. 2. Epistolae V, ad Jacobum fratrem Domini, ad eumdem de sacratis vestibus et vasis, de officio sacerdotii et clericorum, discipulis suis qui malorum hominum persuasionibus aliquatenus deviarant, et gentibus inter quas habitant; de communi vita, CXXX, 16 seq.
 CLEMENS II. papa, an. 1047. Epistolae et privilegia VIII, pro ecclesia Fuldensi, pro monasterio Fuldensi, ad omnes ecclesiae filios, pro ecclesia Hamburgensi, ad Goffredum Andegavorum comitem et Agnetem comitissam conjugem ejus, pro monasterio Tharisiensi, ad Joannem Salernitanum archiepisc., pro Ecclesia Bambergensi, CXLII, 574 .
@@ -578,7 +577,7 @@ COGITOSUS, an. 591. Vita sanctae Brigidae virginis a Cogitoso adornata, LXXII, 7
 COLUMBANUS (S.), abbas et confessor, Hibernus, an. 615. 1. Regula coenobialis. 2. De poenitentiarum mensura taxanda liber. 3. Instructiones variae vulgo dictae sermones XVII, de uno Deo et trino, de mortificatione vitiorum, de sectando mundi contemptu, de labore in praesenti vita, de praesente vita . . . De extremo judicio, de dilectione Dei et proximi, de fervore serviendi Deo, etc. 4. Epistolae VI ad diversos, ad sanctum Gregorium papam, ad Patres synodi cujusdam Gallicanae super quaestione Paschae, ad Bonifacium IV, etc. 5. Carmina, Epistola ad Hunaldum, Monosticha, ad Fedolium Epistola, in mulieres, de vanitate et miseria vitae mortatis, LXXX, 202 , 210 seq. 6. Chartula de monasterio Bobiensi, LXXX, 322 .
 
 
-[0571] {#pl.218.0571}
+[571] {#pl.218.571}
 COLUMBANUS, abbas S. Trudonis, an. 850. Carmen lugubre de obitu regis Caroli Magni, CVI, 1258.
 COMMODIANUS GAZAEUS, Africanus, an. inc., saec. IV. Instructiones adversus gentium deos pro christiana disciplina: per litteras versuum primas, V, 202 seq.
 CONANUS, comes dux Britanniae, an. 1118. Chartula Conani comitis de redditione et confirmatione Bellae Insulae, CLXXII, 1327 .
@@ -606,7 +605,7 @@ COSMAS, Pragensis decanus, an. 1125. Chronica Bohemorum, libri III, ab origine g
 COTTO (J.), circa finem saec. XI Tractatus de musica, CL, 1392 .
 
 
-[0572] {#pl.218.0572}
+[572] {#pl.218.572}
 COXIDA (Elias de), monasterii de Dunis, ordinis Cisterc. abbas VII, an. 1203. Sermones II, ad rectorem, de charitate Dei, CCIX, 992 seq.
 CRISCONIUS, Africanus episc., saec. VIII, an. inc. Breviatium canonicum, seu concordia canonum conciliorum infra scriptorum, et praesulum Romanorum, id est, canonum apostolorum, Nicaenorum, Ancyranorum, Novaecaesariensium, Gangrensium, Antiochensium, Laodicensium, Chalcedonensium, etc, item praesulum Siricii, Innocentii, Zozimi, Coelestini, Leonis et Gelasii, LXXXVIII, 829 .
 CUMMIANUS (S.), abbas Hibernus, an. 661. 1. Epistola ad Segienum Huensem abbatem, de controversia Paschali. 2. Liber de mensura poenitentiarum, LXXXVII, 969 .
@@ -629,7 +628,7 @@ DAGOBERTUS I, rex Francorum, an. 638. Praeceptiones ecclesiasticae seu diplomata
 DAGOBERTUS II (S.), Francorum rex, an. 675 Praeceptiones ecclesiasticae seu diplomata IV, pro monasterio Weissemburgensi, de fundatione monasterii Horreensis, pro monasterio ecclesiae Argentinensis, pro monasteriis Stabulensi et Malmundariensi, LXXXVII, 1301 seq.
 
 
-[0573] {#pl.218.0573}
+[573] {#pl.218.573}
 DAGOBERTUS III. rex Francorum, an. 712 Diplomata IV, pro monasterio Anisolensi, pro ecclesia Cenomanensi et monasteriis huic Ecclesiae subjectis, praesertim pro monasterio Anisolensi, etc, LXXXVIII, 1111 seq.
 DAGULFUS, Sandionysianus abbas, an. 809. Dagulfi octodecastichon, Carolo Magno psalterium suum aureis litteris exaratum nuncupat, XCIX, 825
 DAIMBERTUS, Pisanus archiep., an. 1100. Litterae encyclicae Daimberti, Godefridi Bullonii et Raimundi comitis S. Aegidii ad Paschalem papam de victoriis ab exercitu Christiano in terra sancta reportatis, CLXIII, 448 .
@@ -652,7 +651,7 @@ DIONYSIUS (S.), papa et martyr, an. 269. Epistola I seu operis Dionysii papae ad
 DIONYSIUS, Alexandrinus episc., an. 248. Epistolae Dionysii Alexandrini episcopi ad Stephanum papam fragmentum, III, 1102 . Epistolae I Dionysii ad Sixtum papam fragmenta, V, 89. Epistolae II Dionysii ad Philemonem Sixti presbyterum fragmenta, V, 92 . Epistolae III Dionysii ad Dionysium tum Xysti presbyterum ac postea ejus successorem fragmentum, V, 93 . Epistolae IV Dionysii ad Sixtum II papam fragmentum. Epistolae II Dionysii Alexandrini ad Dionysium Romanum fragmenta, V, 117 .
 
 
-[0574] {#pl.218.0574}
+[574] {#pl.218.574}
 DIONYSIUS (S.), Areopagita, translatus, an. 95. 1. Coelestis hierarchia, CXXII, 1038. 2. Ecclesiastica hierarchia, ibid., 1070. 3 . De divinis nominibus, ibid., 1214 . 4 . Epistolae, ibid., 1178.
 DIONYSIUS EXIGUUS, monachus Romanus. an. 540. 1. Epistola sancti Cyrilli et concilii Alexandrini contra Nestorium a Dionysio Exiguo Latine translata. 2. Epistolae II de ratione Paschae. 3. Codex canonum Ecclesiae universae. 4. Codex canonum vetus Ecclesiae Romanae. 5. Collectio decretorum pontificum Romanorum. 6. De creatione hominis liber, supplementum hexaemeron Basilii Magni, interprete Dionysio Exiguo. 7. Interpretatio epistolae sancti Procli Constantinopolitani ad Armenios, cum praefatione. 8. Historia inventionis capitis sancti Joannis Baptistae, a Dionysio Latine translata. 9. Cyclus Paschalis, praecedente ipsius historia, LXVII, 9 seq. 10 . Vita sancti Pachomii abbatis Tabennensis, interprete Dionysio Exiguo, LXXIII, 228.
 DIOSCORUS, diaconus, cir. an. 520. Epistolae III, ad Hormisdam papam, ei nuntiat quae Thessalonicae et Constantinopoli acta fuerant, etc., LXIII, 446 , 471 , 478 .
@@ -678,7 +677,7 @@ DUNGALUS RECLUSUS, monachus, an. 826. 1. Epistola de duplici solis eclipsi an. 8
 DUNSTANUS (S.), Cantuariensis archiepisc., an. 988. 1. Epistola ad Wulsinum Schireburnensem episc. 2. Regularis concordia Anglicae nationis monachorum sanctimonialiumque, CXXXVII, 408, 473 seq.
 
 
-[0575] {#pl.218.0575}
+[575] {#pl.218.575}
 DURANDUS, D. Troarnensis abbas, an. 1088. 1. Liber de corpore et sanguine Christi contra Berengarium et ejus sectatores. 2 Carmina, epitaphium Ainardi abbatis Divensis, epitaphium Mabiliae comitissae, Rogerii de Montegomerico uxoris, CXLIX, 1373 seq.
 DURANDUS, Claromont. episc., an. 1095. Epistola ad Rodulfum Turonensem archiep., CXXIX, 1397 . Epistola ad Anselmum Cantuariensem, CL, 1488 ; CLVLI, 1132.
 DYNAMIUS, patricius. an. 601. 1. Epistolae II. 2. Vita sancti Marii. 3. Vita sancti Maximi, LXXX, 24 seq.
@@ -704,7 +703,7 @@ EDMUNDUS, Anglorum rex, an. 944. Leges ecclesiasticae, CXXXVIII, 479 .
 EDUARDUS senior, Anglorum rex, an. 906. Leges ecclesiasticae, CXXXVIII, 459 .
 
 
-[0576] {#pl.218.0576}
+[576] {#pl.218.576}
 EDWARDUS (S.) III, rex Anglorum, confessor, an. 1041-1066. 1. Leges ecclesiasticae e saecularibus suis depromptae. 2. Aliae leges Edwardi regis Northmannico idiomate conscriptae, CLI, 1190 .
 EDWARDUS Grim., monachus, an. 1164. Vita sancti Thomae Cant. archiep. et martyris, CXC, 2 seq.
 EGBERTUS (S.), Eboracensis archiep. an. 729. 1. Excerptiones e dictis et canonibus SS. Patrum. 2. Poenitentiale S Egberti, libri IV. 3. Dialogus de institutione catholica. 4. Canones de remediis peccatorum, LXXXIX, 378 ,
@@ -729,7 +728,7 @@ EMMA, regina Anglorum, an. 1045. Epistola ad filios suos Edwardum et Alfridum, C
 EMMO, Senonensis episc, an. 659. 1. Praeceptum de subjectione monachorum sanctae Columbae abbati suo, de abbatis electione, et de ejus potestate in monachos et bona monasterii. 2. Charta pro monasterio S. Petri Senonensis, LXXXVIII, 1168 seq.
 
 
-[0577] {#pl.218.0577}
+[577] {#pl.218.577}
 ENCHERIADES, an. inc. Monochordum, CLI, 693 .
 ENGELBERTUS, prior de Valle S. Petri, an. 1181. Epistolae II, de sancto Thoma Cantuar. archiep. ad Alexandrum III papam, CC, 1436 seq.
 ENGELMODUS, episc., an. inc. Versus ad Radbertum abbatem, CXX, 25.
@@ -751,7 +750,7 @@ ERMENOARA, monialis Divion an. 715. Charta pro monasterio S. Benigni Divionensi,
 ERMINETHRUDIS, matrona illustris, an. 700. Fragmentum testamenti ejus quo legata plurima ecclesiis et personis scribit, LXXXVIII, 1243 .
 
 
-[0578] {#pl.218.0578}
+[578] {#pl.218.578}
 ERMOLDUS NIGELLUS, an. 826. Carmen elegiacum de rebus gestis Ludovici Pii, ab anno 781 usque ad annum 826, libri IV, Versus 2500 circiter, CV, 570.
 ERNALDUS, abbas Bonaevallis in dioecesi Carnotensi, an. 1156. 1. De operibus sex dierum. 2. Commentarius in psalmum CXXXII. 3. Libellus de donis Spiritus sancti. 4. Liber de cardinalibus operibus Christi usque ad ascensum ejus ad Patrem, ad Adrianum IV pontificem Maximum, CLXXXIX, 1509 . 5. De septem verbis Domini in cruce. 6. Libellus de laudibus B. Mariae Virginis. 7. Meditationes. 8. De vita sancti Bernardi, CLXXXIX, 1514 seq.
 ERNISIUS, abbas et R. Prior S. Victoris Paris. an. 1164. Epistolae, ad Robertum Herefordiensem, CXC, 687 ; CXCVI, 1225 .
@@ -776,7 +775,7 @@ EUPHEMIA, Augusta, an. 520. Epistola ad Hormisdam papam, LXIII, 487.
 EUPHRONIUS (S.), Aeduensis episc., an. 479. Epistola ad Talasium episcopum Andegavensem de solemnitatibus, et de bigamis clericis, et iis qui conjugati assumuntur, LVIII. 66 .
 
 
-[0579] {#pl.218.0579}
+[579] {#pl.218.579}
 EUREMARUS, patriarcha Hierosolymitanus, an. 1115-1117. Epistola ad Lamberium Atrebatensem episc., CLXII, 677 .
 EUSEBIUS (S.) papa. saec. IV. Epistolae III, ad omnes Galliae episcopos, ad Aegyptios, ad episcopos Tusciae et Campaniae, VII, 1101 seq.
 EUSEBIUS, Pamphilus Caesariens. episc., an. 338. De vita B. imperatoris Constantini, VIII, 9 seq.
@@ -810,7 +809,7 @@ FALCO, Lugdun. archiep., an. 1140. Donat domum Portarum Carthusiae monachis, CLI
 FALCO Beneventanus, an. 1139. Chronicon. ab anno 1103 ad annum 1140, CLXXIII, 1149.
 
 
-[0580] {#pl.218.0580}
+[580] {#pl.218.580}
 FALTONIA PROBA, femina clarissima, an. 400 Centones Virgiliani, ad testimonium Veteris et Novi Testamenti, 700 versus circiter, XIX, 801.
 FARDULFUS, Sandionysianus abbas, an. 809. Carmina III, versus sancti Dionysii aedibus inscripti, alii Fardulfi versus, XCIX, 824 .
 FARICIUS, an. inc. Vita sancti Aldhelmi Schireburnensis episcopi, LXXXIX, 64.
@@ -838,7 +837,7 @@ FELIX, presbyter, an. 745. Chartae II pro monasterio Sithiensi, LXXXVIII, 1304 .
 FERMUS, Pistoriensis cleric., saec. VIII. Donatio, LXXXVIII, 1437.
 
 
-[0581] {#pl.218.0581}
+[581] {#pl.218.581}
 FERNANDUS, rex Hispaniarum, an. 1172. Privilegia II, pro Ecclesia Romana, CC, 1369 .
 FERRANDUS FULGENTIUS, Carthaginensis ecclesiae diaconus, an. 547. 1. Epistolae VII, Fulgentio episcopo de salute Aethiopis catechumeni. Ad Anatolium diaconum urbis Romae de duabus in Christo naturis, ad Eugyppium presbyterum de essentia Trinitatis, et de duabus Christi naturis, ad Severum scholasticum Constantinopolitanum quod Christus sit unus de sancta ac individua Trinitate, ad Pelagium et Anatolium diaconos urbis Romae adversus Acephalos, ad Reginum comitem qualis esse debeat dux religiosus in actibus militaribus, seu de septem regulis innocentiae. 2. Breviatio canonum. 3. Vita sancti Fulgentii, Ruspensis episcopi, LXVII,, 878; LXV, 378 , 392 ; LXXXVIII, 818 .
 FERREOLUS (S.), Uceticensis episc., circa 558. Regula ad monachos, LXVI, 960 .
@@ -862,7 +861,7 @@ FOLQUINUS, Sanbertinianus, monachus, an. 975. Chartularium, CXXXVI, 1181.
 FORMOSUS papa, an. 896. Epistolae et privilegia VIII, ad monachos S. Theuderii, ad Stylinnum Neocaesareae Euphratesiae provinciae episcopum, ad Herimannum Coloniensem archiep, bulla pro ecclesia Gerundensi, ad Adalgarium archiep. Hammaburg, ad Herimannum Coloniensem archiep., etc., CXXIX, 821.
 
 
-[0582] {#pl.218.0582}
+[582] {#pl.218.582}
 FORTUNATUS Venantius, Pictaviensis episc., an. 700. 1. Miscellanea libri XI, ad Vitalem Ravennensem episc.; de basilica Sancti Martini; de basilica Sancti Vincentii apud Garumnam; de basilica domni Dionysii; hymnus de Leontio episcopo; de Praemiaco, villa Burdegalensi, in honorem sanctae crucis; ad clerum Parisiacum; de sancto Hilario, de sancto Medardo; ad Euphronium Turonensem episc., ad Felicem episcopum, ad Villicum Metensem episcopum; Epitaphia varia, ad cives Turonicos de Gregorio Turonensi episcopo; in natalitio Gregorii episcopi; de nuptiis Sigeberti regis, Brunichildis reginae; de Theodechilde regina; de Gelesuintha; de horto Ultrogothonis reginae; ad Gogonem; de Bodegisilo duce; Hymni de Nativitate Domini; de sancta Maria, etc., etc., 7200 versus circiter. 2. De vita sancti Martini libri IV, 2900 versus circiter. 3. Libelli singulares de excidio Thuringiae ex persona Radegundis. 4. Vita sancti Hilarii Pictaviensis episcopi. 5. Vita sancti Germani urbis Parisiacae episcopi. 6. Vita sancti Albini Andegavensis episcopi. 7. Vita sancti Paterni episcopi Abrincensis. 8. Vita sanctae Radegundis reginae, 9. Vita sancti Amantii Ruthenensis episcopi. 10. Vita sancti Remigii Rhemensis episcopi. 11 . Vita sancti Medardi episcopi Noviomensis et Tornacensis. 12. Vita sancti Marcelli Parisiensis episcopi. 13 . Vita sancti Leobini episcopi Carnotensis. 14. Vita sancti Mauritii episcopi Andegavensis. 14. Passio SS. MM. Dionysii, Rustici et Eleutherii. 16. Expositio fidei catholicae Fortunati. 17 . Versus praeviis editoribus ignoti, ad Radegundem et Agnetem, epigramma de Teudichilde, LXXXVIII, 64 seq.
 FRANCISCUS CARREUS, Beccensis coenob., an. inc. Additio ad chronicon Beccense, CL, 691 .
 FRANCISCUS A PUTEO, Carthusiae Majoris prior, an. inc. Vita sancti Brunonis Carthusianorum institutoris, CLII, 491 .
@@ -879,7 +878,7 @@ FRIDERICUS, Coloniensis archiepisc., an. 1131. Epistolae et diplomata VI, ad cle
 FRIDERICUS I, imperator, an. 1153. Epistolae X, pactum cum Eugenio III papa, ad Eugenium de electione et coronatione sua pontificem certiorem facit, CLXXX, 1636. Friderici rescriptum ad episcopos Germaniae, CLXXXVIII, 1641 . Ad Adrianum papam pro confirmatione electi Ravennatensis, ibid., 1642. Charta super Balmensi monasterio, CLXXXIX, 1070 . Epistola ad Wibaldum abbatem, ipsius injurias se promittit ulturum, ibid., 1409 , ad Corbeienses monachos; ad cives Huxerienses, ibid, 1410 . Epistola ad Henricum regem, CXC. 1058 . Epistola ad Hildegardem, CXCVII, 186 .
 
 
-[0583] {#pl.218.0583}
+[583] {#pl.218.583}
 FRIDERICUS II imp., an. 1212 Epistolae III ad Innocentium III papam, cessio comitatus Fundani Innocentio III, promissio Innocentio III papae, promissio de corona Siciliae ab imperio separanda, CCXVII, 301 , 305 .
 FROLLANDUS, Sylvanectensis episc., an. 1065. Epistola ad Berengarium, CXLIII, 1369 .
 FROTHARIUS, Tullensis episc., an. 844. Epistolae XXIV, ad Hilduinum, ad Gerungum summum sacri Palatii ostiarium, ad Ludovicum imperatorem, ad Judith imperatricem, ad Drogonem Metensem episcopum, ad Eginhardum, etc, CVI, 864 .
@@ -898,7 +897,7 @@ FULCOIUS, Ecclesiae Meldensis subdiaconus, an. 1098. 1. Epistola ad Hugonem abba
 FULGENTIUS (S.), Ruspensis episc., an. 533. 1. Ad Monimum libri III, de duplice praedestinatione Dei, una bonorum ad gloriam, altera malorum ad poenam, de sacrificii oblatione, de Spiritus sancti missione, de supererogatione B. Pauli, de vera expositione illius dicti evangelici: et Verbum erat apud Deum. 2. Contra Arianos liber I. 3. Ad Trasimundum regem Vandalorum libri III, de mysterio Mediatoris Christi duas naturas in una persona retinentis, de immensitate divinitatis Filii Dei, de sacramento Dominicae passionis. 4. Epistolae XIII, de conjugali debito et voto continentiae a conjugibus emisso, ad Gallam viduam de consolatione super morte mariti et de statu viduarum, ad Probam de Virginitate atque humilitate, ad Probam de oratione ad Deum et compunctione cordis, ad Eugyppium abbatem de charitate, ad Theodorum senatorem de conversione a saeculo, ad Venantiam de recta poenitentia et futura retributione, ad Donatum de fide orthodoxa et diversis erroribus haereticorum, Ferrando de salute Aethiopis moribundi, etc. 5. De Trinitate liber I ad Felicem notarium. 6. Contra sermonem Fastidiosi Ariani, ad Victorem, liber I. 7. De remissione peccatorum, ad Euthymium libri II. 8. De incarnatione Filii Dei et vilium animalium auctore, ad Scarilum, liber I. 9 . De veritate praedestinationis et gratiae Dei, ad Joannem et Venerium. 10 . De fide, seu de regula verae fidei, ad Petrum, liber I. 11 . Pro fide catholica, adversus Pintam episcopum Arianum, liber I. 12 . Sermones X, de dispensationibus Domini, de duplici Nativitate Christi, de sancto Stephano protomartyre, de Epiphania, de charitate Dei ac proximi, de sancto Cypriano martyre, de latrone crucifixo cum Christo, de sancto die Pentecostes, etc. 13 . Contra Fabianum fragmenta XXXIX. 14. Duo sermones hactenus inediti, in Circumcisione Domini, in Purificatione B. Virginis Mariae, LXV, 104 seq.
 
 
-[0584] {#pl.218.0584}
+[584] {#pl.218.584}
 FULGENTIUS, Affligemensis abbas, an. 1125. Epistola ad Franconem monachum, CLXVI, 717 .
 
 ### G
@@ -925,7 +924,7 @@ GARNERIUS de Fontanis, an. 1210. Donationes, CLXXXV, 1424 seq.
 GARNERUS, canonicus regularis sancti Victoris Parisiensis, an. 1166. Gregorianum, libri XVI; hoc est allegoricae omnium pene rerum in Bibliis contentarum explanationes depromptae ex universis D. Gregorii papae scriptis, CXCIII, 9 seq.
 
 
-[0585] {#pl.218.0585}
+[585] {#pl.218.585}
 GASTO de Bearno, an. 1212. Professio Gastonis de Bearno, CCXVI, 848 .
 GAUCHERIUS, monach., saec. XII. Epistola ad quemdam militem Templi de amicitia spirituali, CXCVI, 1616 .
 GAUDENTIUS (S.), Brixiae episcopus, an. 420. 1. Sermones vel tractatus XXI; de Exodi lectione VII; de Evangelii lectione et diversis Capitulis XIV. 2. Ad laudem B. Philastrii episcopi carmen Sapphicum pentametrum, XX, 792 , 828.
@@ -945,7 +944,7 @@ GAUSLINUS, Bituricensis Ecclesiae archiep., an. 1027. 1. Gauslini epistolae II a
 GAUSSELMUS, abbas S. Victoris Massiliensis, an. 1130. Epistola ad A. priorem S. Victoris Massiliensis; arguit Massilienses fratres quod mortuum extumulaverint, queriturque quod debitam sibi non impendant reverentiam, CLXVI, 1335 .
 
 
-[0586] {#pl.218.0586}
+[586] {#pl.218.586}
 GAUTERIUS, Augustodun. episc., an. 1191. Testimonium, CLXXXV, 1472
 GEBHARDUS (S.), Salisburgensis archiep., an. 1085. Epistola ad Hermannum episcopum Metensem pro Gregorio VII pontifice Maximo contra ejusdem temporis schismaticos, CXLVIII, 848.
 GEBUINUS, Lugdunensis archiep., an. 1082. Epistola ad Rodulphum Turonensem, ut consulatur electioni abbatis monasterii Sabiniacensis, CXLVII, 1209 .
@@ -967,7 +966,7 @@ GERARDUS, Engolismensis episc., an. 1136. 1. Consilium Lausdunense de statu Eccl
 GERARDUS ITHERII, Grandimontensis prior VII, circa annum 1188. Vita sancti Stephani de Mureto, CCIV 1180.
 
 
-[0587] {#pl.218.0587}
+[587] {#pl.218.587}
 GERBERTUS. Vide SYLVESTER II, papa.
 GERHOHUS (Ven.), praepositus Reicherspergensis, an. 1169.--1. Epistolae XIV, ad magistrum A. cui mittit et commendat opus suum contra Graecorum errores, ad Henricum S. R. E. Cardinalem cui offert et commendat suam expositionem psalmi sexagesimi quarti, ad Othonem episcopum Frisingensem de expositione sua in Psalmos . . . ad Adamum abbatem Eberacensem adversus errores Folmari praepositi Truff., ad abbatem Windbergensem, controversa sententia de Christi gloria et honore; ad Alexandrum III papam, nuncupat ei expositionem suam psalmi CXXXI, denuntiat Petrum Lombardum, et reformationem Ecclesiae commendat, etc. CXCIII, 489 . 2. Commentarium in Psalmos, CXCIII, 462 , seq. 3. Expositio in Canticum Isaiae, CXCIV, 998 . 4. Expositio in Canticum Ezechiae, ibid., 1001 . 5. Expositio in Canticum Annae, ibid., 1009 . 6. Expositio in Canticum Moysis I, 1017 . 7. Expositio in Canticum Habacuc, 1027 . 8. Expositio in Canticum Moysis II, 1045 . 9 . Epistola ad Eberhardum Babenbergensem episcopum de Filio hominis, 1065. 10 . Expositio in psalmum LXIV sive liber de corrupto Ecclesiae statu, 1074 . 11 . Opusculum de gloria et honore Filii hominis, ibid. 12 . Liber contra duas haereses, 1162 . 13 . Liber de aedificio Dei, seu de studio et cura disciplinae ecclesiasticae, 1188 . 14 . Tractatus adversus Simoniacos, 1335 . 15. Liber epistolaris seu dialogus ad Innocentium II Pont. Max. de clericis saecularibus et regularibus, 1376 . 16 . Vitae BB. abbatum Formbacensium Berengeri et Wirntonis ordinis S. Benedicti, 1425. 17 . Syntagma de statu Ecclesiae sub Henricis IV et V impp. et Gregorio VII nonnullisque consequentibus pontificibus, 1444. 18 . Praefatio in librum de investigatione Antichristi, 1480, CXCIII, CXCIV.
 GERMANUS (S.), Parisiensis episcopus, an 576. 1. Epistola ad Brunichildem reginam, de bello Sigeberti cum fratre suo. 2. Charta Parisiensis basilicae S. Crucis et S. Vincentii. 3. Expositio brevis antiquae liturgiae gallicanae in duas epistolas digesta, LXXII, 77 seq.
@@ -985,7 +984,7 @@ GILDUINUS, abbas S. Victoris Parisiensis, an. 1155. Epistola ad episcopum Belvac
 GILLEBERTUS, monachus Elnonensis, an. 1090. Historia miraculorum sancti Amandi corpore per Franciam deportato, CL, 1434.
 
 
-[0588] {#pl.218.0588}
+[588] {#pl.218.588}
 GILO Parisiensis, Tusculanus episc., an. 1142. 1. Epistola de vita B. Hugonis Cluniacensis abbatis. 2. Epitome vitae sancti Hugonis Cluniac. 3. Historia de via Hierosolymitana. 4. Acerrima disputatio adversus Antiochenum patriarcham quod nolit papae Romano concedere primatum, contemnat litteras papae, ignominia afficiat papales legatos, etc., CLXXIII, 1385; CLIX, 909 ; CLV, 941.
 GIRARDUS, familiaris Didaci Compostell. episc. in Hisp. saec. XII. Ex historia ecclesiae S. Jacobi de Compostella, CLI, 267.
 GIRARDUS PUCELLE, saec. XII. Juramentum magistri Girardi et aliorum a schismate redeuntium, CXC, 392 .
@@ -1010,7 +1009,7 @@ GODEFRIDUS abbas, auctor inc. 1. Vita S. Hildegardis abbatissae, CXCVII, 92 . 2.
 GODEFRIDUS, Trajectensium episcopus, an. 1178. Epistola ad Hildegardem cui suum affectum declarat, CXCVII, 176 .
 
 
-[0589] {#pl.218.0589}
+[589] {#pl.218.589}
 GODEFRIDUS, Viterbiensis presbyter, an. 1190. Pantheon sive memoria saeculorum ab origine mundi ad annum 1186, CXCVIII, 872 seq.
 GODEFRIDUS monachus Claraevallis, an. 1256. Relatio visitationis ejus in abbatia civitatis Portuensis, CLXXXV, 1769 .
 GODEFRIDUS, abbas S. Eucharii, an. 1208. Epistola ad Guibertum abbatem Gemblacensem, promittit ei sicut pro uno ex suis suffragiorum vota, CCXI, 1305 .
@@ -1032,7 +1031,7 @@ GOYLA donatrix, an. 734. Charta qua basilicae S. Benigni Divionensis dona confer
 GOZECHINUS scholasticus, circa an. 1059. Epistola ad Valcherium itidem Scholasticum, suum olim discipulum. Praemissa apologia, quod relicto Laodicensis cathedrae magisterio, Moguntiam secesserit, mala sui temporis deplorat, ex Berengarii maxime perversa doctrina consecuta, CXLIII, 885.
 
 
-[0590] {#pl.218.0590}
+[590] {#pl.218.590}
 GOZPERTUS, abbas Tegernseensis, an. 995. Epistolae XVI, ad Romualdum abbatem S. Emmerammi, ad Arnoldum comitem de obitu Adelheidis imperatricis, ad eumdem de pueris quos discendi causa hactenus in monasterio enutrivit, ad Meginhelmum comitem: petit sibi suisque husones mitti, ad Gehhardum episcopum Augustanum cujus pietatem laudat et spondet se ad eum brevi accessurum, etc., CXXXIX, 365 .
 GRADONICUS, Aquileiens. patriarch, an. 1029. Pastoralis pedi donatio Capitulo Utinensi. XCIX, 682 .
 GRATIANUS, monachus S. Felicis Bononiensis, an. 1151. 1. Concordia discordantium canonum, ac primum de jure divinae et humanae constitutionis. 2. Decreti pars secunda, causae XXXIII. 3. Decreti pars tertia de consecratione, CLXXXVII, 28, 477 , 1704 .
@@ -1047,7 +1046,7 @@ GREGORIUS V papa, an. 999. Epistolae et privilegia XXII, ad Winigonem abbatem; p
 GREGORIUS VI papa, an. 1046. Epistolae et privilegia IV, bulla pro Farfensi coenobio ejusque abbate Almerico, epistola ad omnes Christianos; ad Rolandum ecclesiae Florentinae praepositum, bulla pro monasterio S. Quintini de Monte in concilio Romano lata, CXLII, 573 .
 
 
-[0591] {#pl.218.0591}
+[591] {#pl.218.591}
 GREGORIUS (S.) VII papa, an. 1085. 1. Registrum, libri XI, Epistolae CCCXXX circiter. 2. Epistolae LXXX, extra registrum vagantes. 3. Concilia Romana X, pro reformando Ecclesiae statu, adversus Henricum regem Germaniae, adversus Berengarium, adversus Guibertum antipapam et haeresiarcham. 4. Commentarius in VII Psalmos poenitentiales. 5. Fragmentum expositionis in Matthaeum, CXLVIII, 9 , 284 seq.
 GREGORIUS VIII papa, an. 1187. Epistolae et privilegia XXVII, Germano clero quem hortatur ad expeditionem pro recuperanda Palaestina, animum ut adhibeant; ad omnes Christi fideles de clade Hierosolymitana; pro monasterio Lucellensi; pro monasterio de Charitate Fuliensi; pro ordine Calatravae cujus possessiones confirmat; ad Fridericum imperatorem, etc., CCII, 1535
 GREGORIUS IX papa, an. 1238. Epistola de canonizatione sancti Brunonis, CXLII, 34 .
@@ -1074,7 +1073,7 @@ GUDINUS Luxoviensis, an. inc. Planctus Rhythmicus super morte Constantii monachi
 GUERRICUS. Trevirensis scholasticus, an. 1054. Epistola sub ficto Ulrici nomine ad Nicolaum II papam de continentia sacerdotum, CXLIII, 1361 .
 
 
-[0592] {#pl.218.0592}
+[592] {#pl.218.592}
 GUERRICUS, abbas Igniacensis discipulus sancti Bernardi, an. 1153. Sermones per annum, 50 circiter. De adventu Domini, de Nativitate Domini, in Epiphania, de Purificatione B. Mariae, in Quadragesima, in festo sancti Benedicti, de Annuntiatione Domini, in Dominica Palmarum, de Resurrectione Domini, etc., usque ad festum B. Mariae Magdalenae, CLXXXV, 9 .
 GUIBERTUS, ord. Minorum. an. inc., vita sancti Eleutherii Tornacensis episcopi, LXV, 59 .
 GUIBERTUS, ven. abbas S. Mariae de Novigento, an. 1104. 1. Liber quo ordine sermo fieri debeat. 2. Moralia in Genesim, libri X. 3. Tropologiae in Osee, Amos et Jeremiam. 4. Tractatus de Incarnatione contra Judaeos. 5. Epistola de buccella Judae data et de veritate Dominici corporis. 6. Liber de laude S. Mariae. 7. Opusculum de virginitate. 8. Epistola nuncupatoria de pignoribus sanctorum. 9. Gesta Dei per Francos sive Historia Hierosolymitana, libri VIII. 10 . De vita sua sive Monodiarum libri III, CLVI, 9 seq.
@@ -1099,7 +1098,7 @@ GUILLELMUS, Cabillonensis monachus, an. 966. De fulmine quo percussum est sancti
 GUILLELMUS V, dux Aquitaniae, an. 1030. 1 Epistolae VI, ad Maginfredum marchionem et ejus uxorem, ad Leonem Vercellensem episcopum, ad Guillelmum ducem, ad Fulbertum Carnotensem episcopum, ad Aribertum abbatem, ad Hildegarium. 2. Diploma quo villam sancti Macharii concedit ecclesiae S. Crucis Burdigalensis, CXLI, 832 .
 
 
-[0593] {#pl.218.0593}
+[593] {#pl.218.593}
 GUILLELMUS (B.) I, abbas S. Germani a Pratis, an. 1031. Epistolae seu charta ad fratres monasterii S. Germani a Pratis, CXLI, 834 .
 GUILLELMUS (S.), abbas S. Benigni Divionensis, an. 1031. Epistola II ad Joannem papam XIX. Epistola ad Odilonem Cluniacensem abbatem de obitu Willelmi Burgundiae comitis, de morte Richardi Normannorum comitis, et de rebus maxime ad Vizeliacense coenobium pertinentibus. Privilegium pro monasterio Fructuariensi, CXLI, 836 seq.
 GUILLELMUS Apulus, ante an. 1099. Historicum poema de rebus Normannorum in Sicilia, Apulia et Calabria gestis usque ad mortem Roberti Guiscardi ducis, scriptum ad filium Rogerium, 2800 versus hexametri circiter, CXLIX, 1020.
@@ -1121,7 +1120,7 @@ GUITMUNDUS, archiepiscopus Aversanus, an. 1089. 1. De corporis et sanguinis Chri
 GUMPOLDUS, episcopus Mantuanus, intra 967-985. Vita Vincezlavi ducis Bohemiae, CXXXV, 920 .
 
 
-[0594] {#pl.218.0594}
+[594] {#pl.218.594}
 GUNDECHARUS. Eichstetensis episc., circa annum 1073. Liber pontificalis Eichstetensis, CXLVI, 985.
 GUNDOBADUS rex, circa an. 500. Epistola ad Avitum Viennensem, quem consulit de nonnullis verbis Isaiae LIX, 236 .
 GUNDULFUS, Roffensis episcopus, an. 1108. Epistolae II, ad monachos Beccenses ut non tristentur de erepto sibi abbate Anselmo, ad Anselmum Lugduni degentem ut ecclesiam Cantuariensem multimodis tribulationibus afflictam praesentia sua relevet, CLIX, 836 .
@@ -1152,7 +1151,7 @@ HAYMO de Asireyo, Divion., an. 1237. Testimonium, CLXXXV, 1456 .
 HEBERNUS, archiepiscopus Turonensis, an. 855. Miracula B. Martini, CXXIX, 1036 .
 
 
-[0595] {#pl.218.0595}
+[595] {#pl.218.595}
 HEDDO, episcopus Stradburgensis, an. 748. Charta pro monasterio Arnulfi, LXXXVIII, 1314 .
 HEDENUS, vir illustris, an. 704. Charta qua Willibrordo episcopo dona confert, LXXXIX, 535 .
 HEDILO, episcopus Noviomensis an. 868. Epistola ad Didonem Laudunensem pro Arnegiso presbyt. ut in ejus parochiam migrare ipsique subjici liceat, CXXIX, 1394 .
@@ -1182,7 +1181,7 @@ HENRICUS rex, junior, an. 1150. Epistolae II, ad Emmanuelem imperatorem cui nunt
 HENRICUS, dux Saxoniae, an. Dom. 1148. Epistola ad Eugenium III papam de Wibaldo abbate Stabulensi cujus merita praedicat, CLXXX, 1621. Epistola ad Wibaldum abbatem rogat ut in curia Ratisbonensi adsit sibi coram rege, CLXXXIX, 1362 . Epistola ad imperatorem Fredericum de gratia Widikindo de Sualemberg indulta et poenitentia imposita, ibid., 1449 .
 
 
-[0596] {#pl.218.0596}
+[596] {#pl.218.596}
 HENRICUS, Salteriensis circa an. 1150. Tractatus de purgatorio S. Patricii Hibernorum apostoli, CLXXX, 972 .
 HENRICUS, Moguntinus archiepiscopus, an. 1149. Epistola ad Wibaldum abbatem Stabulensem, rationem eorum reddit quae egerat in concilio Erfordensi, CLXXXIX, 1214 . Epistola ad Hildegardem de quadam moniali abbatissa electa, CXCVII, 156 .
 HENRICUS, Mindensis episcopus, an. 1149. Epistola ad Wibaldum abbatem de lite inter episcopos Paterbornensem et Monasteriensem, CLXXXIX, 1219 . Epistola ad Wibaldum qua se purgat ab objectis sibi supra a Wibaldo, CLXXXIX, 1328 . Epistola ad Bernardum episcopum Paterbornensem, de causa quae ipsum inter et abbatem Corbeiensem vertebatur, CLXXXIX, 1330 . Epistola ad Wibaldum abbatem de Godeboldo cujus innocentiam excusat, ibid., 1343 .
@@ -1204,7 +1203,7 @@ HENRICUS de Castro Marsiaco, Claraevallensis abbas, postmodum S. R. E. cardinali
 HENRICUS II, Anglorum rex, an. 1189. 1. Confirmatio de Labdecombe, CLXXXIX, 1063 . 2. Revocatio articulorum quos rex Henricus II voluit Ecclesiam Anglicanam observare, CXC, 405 . 3 . Epistolae ad Reginaldum schismaticum Coloniensem de S. Thoma Cantuariensi, CXC, 1046 . Ad episcopos Angliae de eodem, 1045 ; ad Willelmum Senonensem de eodem, etc. seq. 4 . Chartae Henrici, pro abbatia de Volo in Normannia, pro abbatia de Baugeseio, vulgo de Baugerais, ordinis Cisterciensis; donatio ecclesiae Fontis Ebraldi de Ponte Sacii; confirmatio fundationis abbatiae Savigniani, etc., CCVII, 1160 seq.
 
 
-[0597] {#pl.218.0597}
+[597] {#pl.218.597}
 HENRICUS, Septimellensis, an. 1191. Elegia de diversitate fortunae et philosophiae consolatione, libri IV, CCIV, 841.
 HENRICUS, Aeduensis episc., saec. XII. Testimonia II, CLXXXV, 1467 , 1469 .
 HENRICUS, Hungariae rex, an. 1204. Epistola ad Innocentium III, contra quosdam qui constitutiones ab apostolicae sedis legato promulgatas non admiserant, CCXVII, 289 .
@@ -1227,7 +1226,7 @@ HERMANNUS, ex Judaeo Christianus, an. 1134. Opusculum de sua conversione CLXX, 8
 HERMANNUS, abbas S. Martini Tornacensis, an. 1147. 1. Tractatus de Incarnatione Domini nostri Jesu Christi. 2. De miraculis sanctae Mariae Laudunensis et de gestis Butholomaei episcopi et sancti Norberti libri III. 3. Narratio restaurationis abbatiae sancti Martini Tornacensis, CLXXX, 9 seq.
 
 
-[0598] {#pl.218.0598}
+[598] {#pl.218.598}
 HERMANNUS, Constantiensis episc., an. 1150. Epistola ad Wibaldum abbatem ut Henricum consanguineum a Welfone detentum imperatoris auctoritate libertate donari procuret, CLXXXIX, 1281 .
 HERRADIS, Hohenburgensis abbatissa, an. 1169. Dithyrambi, ad virgines, CXCIV, 1537.
 HERTUVIGUS, Bremensis archiepisc., saec. XII. Epistola ad Hildegardem, obitum sororis suae Richardis abbatissae nuntiat, CXCVII, 161 .
@@ -1243,7 +1242,7 @@ HEYMO, monachus Hirsaugiensis, an. 1091. Vita B. Wilhelmi Hirsaugiensis abbatis,
 HIERONYMUS (S.), Stridonensis presbyter, an. 420. 1. Epistolae CL, in quatuor classes distributae secundum ordinem temporum, XXII, 9 seq. 2. Vita sancti Pauli primi eremitae. 3. Vita sancti Hilarionis eremitae. 4. Vita Malchi monachi captivi. 5. Translatio latina Regulae sancti Pachomii. 6 . Interpretatio libri Didymi de Spiritu sancto. 7 . Dialogus contra Luciferianos. 8 . De perpetua Virginitate B. Mariae adversus Helvidium. 9. Libri II adversus Jovinianum. 10 . Liber contra Vigilantium. 11. Liber contra Joannem Hierosolymitanum ad Pammachium. 12 . Apologia adversus libros Rufini, missa ad Pammachium et Marcellam. 13 . Dialogus adversus Pelagianos, libri III. 13 *. Fragmenta Theodori Mopsuesteni episcop. 14 . De viris illustribus liber ad Dextrum praetorio praefectum, adjuncta antiqua versione Graeca, quam sub Sophronii nomine Erasmus in lucem edidit. 15 . De vitis apostolorum. 16 . Epistola de duodecim doctoribus ad Desiderium. 17 . Liber de nominibus Hebraicis. 18 . Liber de situ et nominibus locorum Hebraicorum, 19 . Liber Hebraicarum quaestionum in Genesim. 20 . Commentarius in Ecclesiasten, 21 . Intrepretatio homiliarum duarum Origenis in Canticum canticorum. 22 . Fragmenta Graeca, Libri nominum Hebraicorum. 23 . Liber nominum Graecorum ex actis. 24 . De benedictionibus Jacob patriarchae. 25 . De decem tentationibus populi Israel in deserto. 26 . Commentarius in canticum Deborae. 27 Quaestiones Hebraicae in libros Regum et Paralipomenon. 28 . Expositio interlinearis in librum Job, XXIII, 171 seq. 29 . Commentariorum in Isaiam libri XVIII. 30. Commentariorum in Jeremiam libri VI. 31 . Translatio homiliarum novem Origenis in visiones Isaiae 32 . Abbreviatio in Isaiam, XXIV, 18 seq. 33 . Commentaria in Ezechielem 34 . Commentaria in Danielem 35 . Translatio homiliarum Origenis in Jeremiam et Ezechielem. 36 . In lamentationes Jeremiae tractatus. 37 . Commentaria in Osee. 38 . Commentaria in Joelem. 39 . Commentaria in Amos 40 . Commentaria in Abdiam. 41 . Commentaria in Jonam. 42 . Commentaria in Michaeam. 43 . Commentaria in Nahum. 44 . Commentaria in Habacuc. 45 . Commentaria in Sophoniam. 46 . Commentaria in Aggaeum. 47 . Commentaria in Zachariam. 48 . Commentaria in Malachiam, XXV, 15 seq. 49 . Commentaria in Evangelium Matthaei. 50 . Translatio homiliarum Origenis in Lucam. 51 Commentaria in epistolam ad Galatas. 52 . Commentaria in epistolam ad Ephesios 53 . Commentaria in epistolam ad Titum. 54 . Commentaria in librum Job. 55 . Breviarium in Psalmos, XXVI, 9 seq. 56 . Interpretatio Chronicae Eusebii Pamphili. 57 . Chronicon sancti Hieronymi, XXVII. 34 seq. 58. Divina Bibliotheca, seu libri Veteris et Novi Testamenti, XXVIII, 163 seq; XXIX, 25 seq. Opera supposititia. 1. Epistolae LIII, ad Demetriadem, de contemnenda haereditate, ad Marcellam ut adversa toleret, ad Virginem in exsilium missam; ad amicum aegrotum, de divina lege, de assumptione B. Mariae, de VII ordinibus Ecclesiae, Virginitatis laus, etc., etc. 2. Regula Monacharum. 3. Canones poenitentiales. 4. Martyrologium. 5. Liber comitis sive Lectionarius per circulum anni. 6. Commentarii in Evangelia necnon et in Epistolas B. Pauli, XXX, 14 seq.
 
 
-[0599] {#pl.218.0599}
+[599] {#pl.218.599}
 HILARIANUS J., an. 397. 1. Chronologia sive libellus de mundi duratione. 2. Expositum de die Paschae et mensis, XIII, 1094 seq.
 HILARIUS (S.), Pictaviensis episc. an. 368. 1. Tractatus super Psalmos. 2. Commentarius in Evangelium Matthaei. 3. De Trinitate libri XII 4. Liber de Synodis seu de fide Orientalium. 5 Apologetica ad reprehensores libri de Synodis responsa. 6. Epistola ad Abram filiam suam. 7. Hymnus filiae suae Abrae missus. 8. Ad Constantium Augustum libri III. 9 . Contra Constantium imperatorem liber I. 10 . Contra Arianos vel Auxentium Mediolanensem, liber I. 11 . Fragmenta ex opere Historico. 12 . Fragmenta ex aliis sancti Hilarii operibus. 13 . Epistola seu libellus sancti Hilarii. 13 . Sermo de dedicatione Ecclesiae. 14 . Liber de Patris et Filii unitate. 15 . Liber de essentia Patris et Filii, IX-X, 232 seq.
 HILARIUS, diaconus, an. 398, 1. Commentarius in XII epistolas B. Pauli Hilario ascriptus. 2. Quaestiones Veteris et Novi Testamenti Hilario attributae XVIII, 65 seq.
@@ -1256,7 +1255,7 @@ HILDEFONSUS (S.), Toletanus episc., an. 669. 1. Liber de Virginitate perpetua S.
 HILDEGARDIS (S.), abbatissa an. 1178. 1. Epistolae CXLV, ad Summos Pontifices, Eugenium, Anastasium, Adrianum, Alexandrum; ad archiepiscopos Moguntinensem, Bremensem, Coloniensem, Trevirensem; ad episcopos Bambergensem, Spirensem, Wormatiensem, Constantiensem, Virdunensem, Leodiensem, Trajectensem, Pragensem; ad imperatores Conradum, Fredericum; ad abbates multos, ad abbatissas multas, 2 Libri tres visionum ac revelationum. 3. Liber divinorum operum simplicis hominis. 4. Solutiones quaestionum XXXVIII, de creatione, de primis parentibus, de corporibus Angelorum, de arca, de Christo post resurrectionem, de B. Paulo usque in tertium coelum rapto, de scientia sanctorum in coelo et impiorum in inferno, etc, etc. 5. Explanatio Regulae S. Benedicti. 6. Explanatio Symboli S. Athanasii ad congregationem sororum suarum. 7. Vita sancti Ruperti ducis Bingae in dioecesi Moguntina. 8. Vita sancti Disibodi episcopi et confessoris in Dysemberg, territorii Moguntini in Germania. 9. Physica, de plantis, de elementis, de arboribus, de lapidibus, de piscibus, de avibus, de animalibus, de reptilibus, de metallis, CXCVII, 145 seq.
 
 
-[0600] {#pl.218.0600}
+[600] {#pl.218.600}
 HILDEGARIUS, vir clarus, saec. XI, Epistolae IV, ad S. Fulbertum Carnotensem, CXLI, 211 266 seq.
 HILDEMARUS, monachus, an. 843. Epistola ad Ursum Beneventanum episcopum de recta legendi ratione, CVI, 393 .
 HILDEPRANDUS, rex Langobardorum, an. 768. Praeceptum pro ecclesia Placentina, LXXXVII, 1398 .
@@ -1268,7 +1267,7 @@ HINCMARUS. Laudunensis episc., an. 878. Opuscula et epistolae X. Epistola ad Rhe
 HINCMARUS, Rhemensis archiepisc., an. 882. 1. Epistola ad Carolum regem priori contra Praedestinatianos dissertationi (deperditae) praefixa. 2. De praedestinatione Dei et libero arbitrio posterior dissertatio adversus Gothescalcum et caeteros Praedestinatianos. 3. Ex sanctis Scripturis et orthodoxorum dictis collectio, de una et non trina Deitate, sanctae videlicet et inseparabilis Trinitatis unitate, ad repellendas Gothescalci blasphemias ejusque naenias refutandas. 4. De divortio Lotharii regis et Tetbergae reginae. 5. Capitula synodica. 6. Coronationes regiae, Caroli Calvi, Ludovici II, Judith Caroli filiae, Hermintrudis reginae. 7. Explanatio in Ferculum Salomonis. 8. De regis persona et regio ministerio ad Carolum Calvum regem. 9. De cavendis vitiis et virtutibus exercendis, ad Carolum Calvum regem. 10. De diversa et multiplici animae ratione ad Carolum Calvum regem. 11. De coercendis militum rapinis, ad Carolum Calvum regem. 12. De verbis Psalmi: Herodii domus dux est eorum. 13. Ad episcopos et proceres provinciae Rhemensis de fide Carolo regi servanda. 14. Ad Ludovicum Balbum regem, novi regis instructio ad rectam regni administrationem 15. Ad Carolum III imperatorem, ut Ludovici Balbi sobrini sui filiis regibus idoneos educatores et consiliarios constituat. 16. Ad proceres regni, pro institutione Carolomanni regis, et de ordine palatii. 17. Ad episcopos regni admonitio altera pro Carolomanno rege apud Sparnacum facta. 18. Communi episcoporum nomine ad regem, de coercendo et exstirpando raptu viduarum, puellarum ac sanctimonialium. 19. Pro Ecclesiae libertatum defensione. 20. Capitula synodalia 21. De officiis episcoporum. 22. De presbyteris criminosis. 23. De causa Teutfridi presbyteri. 24. De visione Bernoldi presbyteri. 25. Consilium de poenitentia Pippini regis. 26. De villa Noviliaco. 27. Juramentum Hincmari apud Pontigonem. 28. Vita S. Remigii Rhemorum archiepiscopi. 29. Encomium ejusdem S. Remigii. 30. Responsio ad quorumdam quaestiones cur in quodam suae humilitatis scripto posuerit mysticam Nicaenam synodum. 31. Professio fidei ad Pontificem Romanum missa. 32. Carmina VIII. 33 . Annales Hincmaro dubitanter ascripti ab anno 861 usque ad annum 882 , CXXV, 50 seq. 34 . Epistolae LV. Opuscula et epistolae quae spectant ad causam Hincmari Laudunensis, CXXVI, 9 seq., 280 seq.
 
 
-[0601] {#pl.218.0601}
+[601] {#pl.218.601}
 HLVDWINUS, donator, an. 798. Traditio ad Werethinas, XCIX, 797 .
 HOELI DHA, rex totius Walliae, an. 940. Leges ecclesiasticae, CXXXVIII, 472 .
 HONESTIS (Petrus de). Vide PETRUS.
@@ -1282,7 +1281,7 @@ HORMISDA, papa, an. 514. Epistolae et decreta LXXXI. Ad sanctum Remigium Rhemens
 HROTSUITHA, virgo et monialis Gandersheimensis in Germania, ordinis S. Benedicti, an. 999. 1. Comoediae sex, Gallicanus, Dulcitius, Callimachus, Abraham, Paphnutius, Sapientia. 2. Historia metrice scripta Nativitatis laudabilisque conversationis intactae Dei Genitricis. 3. Historia Ascensionis Domini metrice scripta. 4. Passio sancti Gangolphi martyris. 5. Passio sancti Pelagii pretiosissimi martyris. 6. Lapsus et conversio Theophili Vicedomini. 7. Historia de conversione Proterii. 8. Historia passionis sancti Dionysii egregii martyris. 9. Historia passionis sanctae Agnetis virginis et martyris. 10. Carmen de primordiis coenobii Gandersheimensis. 11. Carmen de gestis Oddonis I imperatoris, CXXXVII, 940 , 976 seq.
 
 
-[0602] {#pl.218.0602}
+[602] {#pl.218.602}
 HUBERTUS, Cant. archiep., an. 1200. Epistola ad Decanum et Capitulum Sarisberiense de canonico quodam quem docet eximi posse a lege residentiae, CCVII, 403 .
 HUCBALDUS, monachus S. Amandi, an. 930. 1. Epistola de sancto Theoderico. 2. Hymnus de sancto Theoderico. 3. Vita sanctae Rictrudis abbatissae Marcianensis. 4. Passio SS. Quirici et Julithae martyrum. 5. Vita sanctae Aldegundis virginis. 6. Vita sancti Lebwini presbyteri et confessoris. 7. De sancto Jonato confessore abbate I Marchianensi in Belgio commentarius Historicus, Miscellanea. 8. Liber de harmonica institutione. 9. Musica Eucheriadis. 10. Commemoratio brevis de tonis et psalmis modulandis. 11. Ecloga de laudibus Calvitii. 12. Epistola metrica ad Carolum Calvum imperatorem. Mittit ei Milonis magistri sui carmina de laude parcitatis. 13. Epitaphium Milonis monachi S. Amandi, CXXXII, 816 .
 HUGO, sacerdos Metensis, Drogonis filius, 715. Charta qua dona confert Metensi SS. Apostolorum basilicae, LXXXVIII, 1262 .
@@ -1303,7 +1302,7 @@ HUGO, Lugdunensis archiepisc., an. 1106. Epistolae et privilegia XXXI, ad Rodulf
 HUGO (S.), abbas Cluniacensis, an. 1109, 1. Epistolae VIII, ad Willelmum I, Anglorum regem; ad Moisiacenses fratres; ad Anastasium eremitam ut ad monasterium redeat; ad Urbanum II papam, adversus Robertum abbatem S. Remigii; ad Philippum regem ut abdicato regno monasticam vitam arripiat. 2. Statuta sancti Hugonis pro Alphonso rege Hispaniarum, pro receptione Lamberti abbatis S. Bertini veluti proprii Cluniaci monachi. 3. Exhortatio ad Sanctimoniales apud Marciniacum Deo servientes. 4. Commonitorium ad successores suos pro sanctimonialibus Marciniacensibus. 5. Imprecatio B. Hugonis abbatis. 6. Quid B. Hugo narraverit in Capitulo Vigilia Natalis Domini, CLIX, 845 , 928, 946 seq.
 
 
-[0603] {#pl.218.0603}
+[603] {#pl.218.603}
 HUGO de S. Maria, Floriacensis monachus, an. 1119. 1. Historia ecclesiastica, libris IV digesta, editio altera libris VI digesta, ab origine mundi ad Carolum Magnum. 2. Historia Francorum regionis Senonensis 3. Fragmenta historiae Fossatensis. 4. Actus regum Francorum. 5. Tractatus de regia potestate et sacerdotali dignitate 6. Epistola ad Ivonem Carnotensem episcopum. 7. Vita sancti Sacerdotis episcopi Lemovicensis, CLXIII, 792 , 821 seq.
 HUGO de Cleriis, miles Andegavensis, an. 1130. Commentarius de Majoratu et Senescalcia Franciae Andegavorum olim comitibus haereditaria, CLXIII, 1034.
 HUGO, Suessionensis episcop., saec. XII. Epistolae V, ad Lambertum Atrebatensem episcopum, CLXII, 657 , 659 , 671 .
@@ -1321,7 +1320,7 @@ HUGO DE BAUCIO, an. 1153. Epistola ad Wibaldum abbatem, CLXXXIX, 1430 .
 HUGO, Ambianensis, Rotomagensis archiep., an. 1164. 1. Epistolae XV, ad Ludovicum Francorum regem de mercato constituendo apud Gozengres, pro libertate ecclesiae S. Martini de Pontisara, ad Sugerium abbatem S. Dionysii, ad Innocentium II papam, de morte Henrici I Anglorum regis; ad Eugenium III de Vizeliacensi coenobio, ad universos fideles de cappa inconsutiti. 2. Quaestionum theologicarum seu dialogorum libri VII. 3. Tractatus in Hexaemeron. 4. Contra haereticos sui temporis sive de ecclesia et ejus ministris libri III. 5. Tractatus de memoria. 6. De fide catholica et oratione Dominica. 7. Vita sancti Adjutoris monachi Tironensis, CXCII, 1112 seq.; CLXXXVI, 1399 , 1430 seq.; CLXXIX, 970 .
 
 
-[0604] {#pl.218.0604}
+[604] {#pl.218.604}
 HUGO DE FOLIETO, an. 1174. 1. De claustro animae libri IV. 2. De medicina animae, CLXXVI, 1018, 1184 . 3. De bestiis et aliis rebus libri II, CLXXVII, 9 seq.; CXCVI, 1553.
 HUGO Pictavinus, notarius Guillelmi abbatis Vizelia censis, an. 1167. Historia Vizeliacensis monasterii, libri IV, CXCIV, 1560 .
 HUGO, clericus S. Thomae Cantuar., 1175. Epistola ad Thomam Cantuar., CXC, 698 .
@@ -1353,7 +1352,7 @@ IDATIUS. Aquaeflaviensis episc., an. 460. 1. Chronicon breve a Theodosio ad suum
 IGINIUS, papa, an. 164. 1. Decreta de fide et reliquis causis 2. Epistola ad Athenienses, CXXX, 108 seq.
 
 
-[0605] {#pl.218.0605}
+[605] {#pl.218.605}
 IMBERTUS, Grandimont. monach., an. 1174. Epistola de translatione reliquiarum sanctarum septem virginum sociarum S. Ursulae e dioecesi Coloniensi in Ecclesiam Grandimontis, CCIV, 1222 .
 INGEBURGIS regina Francorum, an. 1196. Epistola ad Coelestinum, quod ipsa neglecta, filiae ducis de Merania rex adhaeserit, CCVI, 1277 .
 INGOARA, monialis Senonensis, an. 711. Charta pro monasterio Senonensi S. Petri, LXXXVIII, 1258 .
@@ -1372,7 +1371,7 @@ ISIDORUS, Pacensis, saec. VIII. Epitome imperatorum, vel Arabum Ephemerides, atq
 ISIDORUS MERCATOR. saec. IX. Collectio decretalium, seu Regulae ecclesiasticae a SS. Patribus constitutae, CXXX, 2 seq.
 
 
-[0606] {#pl.218.0606}
+[606] {#pl.218.606}
 ISO, Sangallensis monachus, an. 771. 1. De miraculis S. Othmari libri II. 2. Formulae Isonis, CXXI, 780 .
 IVO (S.), Carnotensis episcopus, an. 1115. 1. Decretum in XVII partes divisum de fide et baptismate, etc., de corpore et sanguine Domini, etc., de Ecclesia, etc., de festivitatibus et jejuniis etc., de primatu Romanae Ecclesiae, etc., de clericis, de monachis, de conjugiis, de homicidiis, etc. 2. Panormia, libri VIII, de fide, de diversis haeresibus, de baptismate, etc., de constitutione Ecclesiarum et oblatione fidelium, de summi Pontificis electione, de primatu Romanae Ecclesiae, et de jure metropolitanorum atque episcoporum, etc., de clericis sola infamia absque testibus accusatis, de nuptiis et matrimoniis, etc. 3. Epistolae CCLXXXVIII. 4. Sermones XXV, de ecclesiasticis sacramentis et officiis ac praecipuis per annum festis. Dubia. Sermones VI ad populum. Micrologus de ecclesiasticis observationibus. Chronicon de regibus Francorum, CLXI-CLXII.
 
@@ -1401,7 +1400,7 @@ JOANNES, Spalensis, an. 869. Epistola ad Alvarum Cordubensem, CXXI, 420 .
 JOANNES, archiep. Constantinop., an. 715. Epistola ad Constantinum papam, LXXXIX, 341 .
 
 
-[0607] {#pl.218.0607}
+[607] {#pl.218.607}
 JOANNES SCOTUS. Vide SCOTUS.
 JOANNES, papa VIII, an. 883. Epistolae et decreta CCCLXXXII, CXXVI, 648 .
 JOANNES, papa IX, an. 905. Epistolae IV, ad Herveum Rhemensem archiep. Ad Styllianum episcopum Neocaesareensem, ad clerum et populum Lingonensem, ad Carolum Simplicem regem Francorum. 2. Canon de electione papae. 3. Praelocutio in concilio Ravennate, CXXXI, 28 seq.
@@ -1424,7 +1423,7 @@ JOANNES, Fiscamnensis abbas, an. 1079. 1. Libellus precum de Scripturis et verbi
 JOANNES SMERA Polovecius. Vide SMERA.
 
 
-[0608] {#pl.218.0608}
+[608] {#pl.218.608}
 JOANNES, Wirzburgensis presbyter, an. inc. Descriptio terrae sanctae, CLV, 1054 .
 JOANNES, Carthusiae Portarum monachus, an. 1140. Epistolae V ad Stephanum fratrem carne et spiritu, de fuga saeculi; ad Letoldum, de modo orandi; ad Hugonem, de modo orandi, ac praesertim de gratiarum actione; ad Berardum, de custodia cordis; ad Bernardum nepotem suum, qui de Carthusiensi ad alium ordinem transire cogitabat, de constantia in proposito, CLIII, 900 .
 JOANNES, Acchonensis episc., an. 1138. Privilegium de concessione ecclesiae aedificandae in urbe Acchon et de dono ecclesiae, quae est in territorio Casalis, CLV, 1170.
@@ -1457,7 +1456,7 @@ JOANNES, Cameracensis episcopus, circa an. 1203. Epistola ad dominum Tornacensem
 JOANNES WILLELMUS, an 1208. Epistola ad Guibertum abbatem Gemblacensem, CCXI, 1302 .
 
 
-[0609] {#pl.218.0609}
+[609] {#pl.218.609}
 JOANNES, humilis Armenorum catholicus, an. 1205. Epistola ad Innocentium III papam, CCXV, 692 .
 JOANNES, rex Angliae, an. 1213. Litterae III, approbat conditiones absolutionis, CCXVI, 876 . Epistolae II ad Innocentium III, de conventione inter regem ipsum et reginam Berengariam quondam uxorem Ricardi regis; quae sit baronum contumacia narrat necnon quod propter hanc causam iter in terram sanctam suscipere nequit, CCXVII, 303 , 306 .
 JOBIANUS, subdiaconus, an. 767. Litterae ad Anselpergam abbatissam monasterii S. Salvatoris Brixiani, in quibus eidem donat piscarias positas in territorio Feronianensi, LXXXVII, 1389 .
@@ -1482,7 +1481,7 @@ JUNILIUS, episc. Afric., an. 550. De partibus divinae legis libri II, LXVIII, 15
 JUSTINIANUS vir illustris, an. 565. Epistolae VIII, ad Hormisdam papam, pro pace et unitate Orientalis Ecclesiae, LXIII, 430 , 450 . ad eumdem de dissensionibus a monachis Scythis excitatis et ab eo compescendis, LXIII, 475 seq. Acacio damnato Constantinopoli pacem vigere. De sanctissima Trinitate, ibid., 496. Ut pro Ecclesiarum unione laboret, LXIII, 507. Christum Dominum recte unum in Trinitate dici, secus unum ex Trinitate, LXIII, 508, etc.
 
 
-[0610] {#pl.218.0610}
+[610] {#pl.218.610}
 JUSTINIANUS imperator, an. 565. 1. Novel ae ad religionem pertinentes, LXXII, 922 . 2. Epistolae, ad Joannem papam II, cui fidei suae professionem edit; ad Agapetum papam I, cui recens electo more majorum suorum edit fidei suae professionem. Prima fidei confessio Justiniani ad Agapetum papam, secunda fidei confessio ejusdem ad Agapetum, LXVI, 14 , 35 , 41 , 42 . Epistola ad B. Joannem metropolitanum episcopum, LXIX, 119 , ad Cosmam episcopum Mopsuestiae, LXIX, 119 . Decretum Justiniani imperatoris, ibid., 30 . 3. Liber adversus Origenem, Graece scriptus, LXIX, 178 . 4. Epistola adversus nonnullos impium Theodorum atque iniqua ejus dogmata, et epistolam Ibae dictam, necnon Theodori libros contra Catholicam fidem, scriptis propugnantes, LXIX, 274.
 JUSTINIANUS II imperator, an. 686. Exemplar divinae jussionis directae ad Joannem papam urbis Romae, in confirmationem sextae synodi Constantinopolitanae, XCVI, 425.
 JUSTINUS imperator, an. 527. Epistolae VII ad Hormisdam papam. De pace Ecclesiae Orientali reddenda, de Acacio, de Dioscoro, etc., LXIII, 426 , 427 , 448 , 479 , 486, 499, 501, 521.
@@ -1511,7 +1510,7 @@ LAMBERTUS a Legia, circ. ann. 1150. Ex inventione et miraculis S. Matthiae, CLIV
 LANDERICUS (S.), Parisiensis episc., an. 651. Charta pro monasterio S. Dionysii, LXXXVII, 298.
 
 
-[0611] {#pl.218.0611}
+[611] {#pl.218.611}
 LANDULPHUS SAGAX, an. inc. Additamentum ad historiam Miscellam, XCV, 1143 .
 LANDULPHUS senior, clericus Mediolanensis, an. 1100. Historia Mediolanensis, libri III, CXLVII, 804.
 LANDULPHUS junior sive de S. Paulo an. 1137. Historia Mediolanensis, CLXXIII, 1430 .
@@ -1536,7 +1535,7 @@ LEO papa VI, an. 939. Epistola ad episcopos Dalmatiae. CXXXII, 813 .
 LEO papa VII, an. 939. Epistolae et privilegia XV, pro monasterio Fuldensi, pro coenobio Sublacensi, pro monasterio Cluniacensi, ad Gerhardum Laureacensem archiepiscopum, ad Hugonem Francorum regem et monasterii S. Martini Turonensis abbatem, pro monasterio Cluniacensi, pro monasterio S. Benedicti Floriacensis, ad Guidonem Lugdunensem, ad Gallos et Germanos, etc., CXXXII, 1065 .
 
 
-[0612] {#pl.218.0612}
+[612] {#pl.218.612}
 LEO VIII antipapa, an. 965. Privilegia et constitutiones IV. Epistola ad Rodoaldum patriarcham Aquileiensem, Privilegium de investituris, pro monasterio S. Petri Montis Majoris, cessio donationum Romanae Ecclesiae, CXXXIV 990.
 LEO IX (S.) papa, an. 1054. 1. De conflictu vitiorum atque virtutum libellus. 2. Oratio ad Adelbertum comitem de restitutione monasterii Hirsaugiensis. 3. Diplomata CXI data cum adhuc episcopus Tullensis ageret, CXLIII, 458 .
 LEO, Atinensis episcopus, an. 1062. 1. De inventione corporis B. Marci martyris et pontificis. 2. Donatio solemnis facta canonicis clericisque Atinensis Ecclesiae. 3. Sermo de passione B. Marci. Sermo in octava S. Marci episcopi et martyris, CXLIII, 1416 seq.
@@ -1562,7 +1561,7 @@ LICINIA Eudoxia augusta, an. 450. Epistola ad Tneodosium de Ecclesiae catholicae
 LICINIANUS, Carthaginensis episc, an. 584. Epistolae III, ad Gregorium papam, de ejus libro Regularum quem legisse dicit, alios ejus libros morales ab eo postulat; ad Epiphanium diaconum epistola in qua ostenditur angelos et animas rationales esse spiritus; ad Vincentium episcopum Ebositanae insulae, contra eos qui credebant epistolas de coelo cecidisse in memoriam S. Petri Romae, LXXII, 688.
 
 
-[0613] {#pl.218.0613}
+[613] {#pl.218.613}
 LIETBERTUS (S.), Cameracensis episc., an. 1076. Charta Lietberti de canonicis regularibus constituendis in ecclesia S. Autberti Cameracensi, CXLVI, 1448 .
 LIETBERTUS, abbas S. Ruffi, an. 1110. Epistolae II, ad Ogerium praepositum congregationis Ferranicae cui commendat ordinem canonicum; ad amicum; dehortatur clericos a frequenti ad feminas accessu, CLVII, 708.
 LIETHARDUS, Suessionensis episc., an. 1119. Epistolae ad Lambertum, CLXII, 692 .
@@ -1591,7 +1590,7 @@ LUDGERUS (S.), Mimigardefordensis episcopus, an. 809. 1. Vita sancti Gregorii ab
 LUDOVICUS I, imp., an. 840. Capitularia, XCVII, 371 Pactum Ludovici I imperatoris cum Paschali papa, XCVII, 679 . Privilegium Ludovici imperatoris de regalibus confirmandis papae Paschali, XCVIII, 579. Chartae pro monasterio S. Michaelis, CII, 975 seq. Praecepta pro monasterio Anianensi, CIII, 1421 seq. Diplomata ecclesiastica Ludovici et filiorum ejus usque ad divisionem imperii, an. 840 . Epistolae XV, CIV, 928 seq.
 
 
-[0614] {#pl.218.0614}
+[614] {#pl.218.614}
 LUDOVICUS II, imperator, an 842. Pactum Argentoratense, CXXXVIII, 528 . Ludovici II, Italiae regis Capitulum, CXXXVIII, 545 . Conventus Ticinensis II, ibid., 610 . Conventus Ticinensis III, ibid., 618 ; constitutiones, 622 ; Capitula ecclesiastica, 624 ; constitutio Ludovici II imperatoris de exercitu Beneventum promovendo, 726 seq.
 LUDOVICUS IV, rex Franc., an. 954. Praeceptum Ludovici Francorum regis de Salustriaco, Chaviniis, piscatura osae, Camberiaco, Savigniaco et Amberta, CXXXIII, 840.
 LUDOVICUS VI, rex Francorum, an. 1121. Epistola ad Calixtum, CLXIII, 1339 . Epistolae XVIII ad Sugerium abbatem, 1348 seq. Privilegia S. Dionysio concessa, CLXXXVI, 1461 . Chartae II, CLXXXIX, 1060 seq.
@@ -1621,7 +1620,7 @@ MANASSES, Aurelianensis episc., an. 1148. Epistola ad Sugerium, CLXXXVI, 1352 .
 MANEGALDUS, presbyter, an 1100 1. Opusculum contra Wolfelmum Coloniensem, CLV, 148. 2. Epistola ad Wibaldum abbatem de scientia liberalium artium, CLXXXIX, 1248 .
 
 
-[0615] {#pl.218.0615}
+[615] {#pl.218.615}
 MANIGUNDIS, Langobarda femina, an 768. Testamentum Manigundis pro erectione puellaris monasterii Cairati, LXXXVII, 1397 .
 MANSUETUS (S.), Mediolanensis, episc., an. 680. Epistola ad Constantinum imperatorem, LXXXVII, 1276.
 MANTIO, Catalaunensis episc., an. 902. Epistola ad Fulconem Rhemensem episcopum, CXXXI, 24 .
@@ -1649,7 +1648,7 @@ MARINUS, papa I, an. 884. Privilegia II, pro monasterio Solemniacensi, pro monas
 MARINUS, papa II, an. 946. Epistolae et privilegia VII, pro monasterio Vizeliacensi, pro monasterio S. Bonifacii Fuldensi, pro ecclesia Beneventana, pro monasterio Cassinensi, pro monasterio S. Vincentii Vulturnensi, pro ecclesia Sabinensi, etc., CXXXIII, 864.
 
 
-[0616] {#pl.218.0616}
+[616] {#pl.218.616}
 MARIUS VICTORINUS, rhetor Afer, an. 372. 1. Liber ad Justinum Manichaeum contra duo principia Manichaeorum et de vera carne Christi. 2. De verbis Scripturae: Factum est vespere et mane dies unus. 3. Liber de generatione divini Verbi ad Candidum Arianum. 4. Adversus Arium, libri IV. 5. Hymni de Trinitate. 6. In Epistolas Pauli, ad Galatas, ad Philippenses, ad Ephesios. 7. Liber de Physicis, VIII, 994, 1000 seq.
 MARIUS VICTOR sive VICTORINUS. Vide VICTOR.
 MARIUS, Aventicensis episc., an. 795. Chronicon, ab anno 455 ad annum 580 circiter, consules, non anni, designantur, LXXII, 792 .
@@ -1673,7 +1672,7 @@ MATTHAEUS, Vindocinensis, an. 1200. 1. In librum Tobiae paraphrasis metrica, 230
 MAURICIUS de SULLIACO, Parisiensis episc., an. 1196. 1. Epistolae ad Alexandrum III papam in causa S. Thomae Cantuariensis, CCV, 898 ; CC, 1419 . 2. Diplomata XV, pro decima de Campellis, de his quae vendidit Ledemallus miles apud villam S. Clodoaldi, de his quae vendidit Willelmus de Maciaco apud Victoricium, de fundatione Herivallis, de variis venditionibus, etc., CCV, 888.
 
 
-[0617] {#pl.218.0617}
+[617] {#pl.218.617}
 MAURILIUS B., archiepisc. Rothomag., an. 1067. 1. Epistola ad episcopum Ebroicensem quod inconsulto abbate monachum ob infractam treviam multaverit. 2. Professio fidei de sacramento corporis et sanguinis Christi. 3. Epitaphia Rollonis et Guillelmi Longae Spathae Northmanniae ducum, CXLIII, 1376 seq.
 MAURUS, Ravennatensis archiep., an. 648. Epistola unica ad Martinum pontificem Romanum adversus Monothelitarum haeresim, LXXXVII, 104 .
 MAURUS, abbas templi Domini, saec. XII. De obedientia quam fecit ecclesiae S. Sepulcri, CLV, 1113 .
@@ -1692,7 +1691,7 @@ MEROBAUDES, scholasticus, an. 427. Carmen de Christo, LXI, 971 .
 MERCATOR (Marius), an. 456. 1. Scripta ad Pelagianam haeresim seu potius Coelestianam pertinentia, commonitorium super nomine Coelestii, liber subnotationum in verba Juliani, translationes variorum opusculorum quae Graece scripta sunt in causa Pelagianorum 2. Scripta ad haeresim Nestorianam spectantia, praefatio Marii Mercatoris in varios sermones impii Nestorii de incarnatione Domini nostri Jesu Christi, sermonum XIII Nestorii translatio, collectiones IV excerptorum Nestorii interprete Mario Mercatore, blasphemiarum Nestorii capitula XII cum contradictionibus Marii Mercatoris, S. Cyrilli Alexandrini episcopi apologeficus pro duodecim capitibus adversus Orientales episcopos interprete Mario Mercatore, apologeticus S Cyrilli episcopi Alexandriae adversus Theodoretum interprete Mario Mercatore, translatio scholiorum S. Cyrilli episcopi Alexandriae de incarnatione Unigeniti, excerpta a Mario Mercatore ex libris Theodori Mopsuesteni, Theodoreti Cyrensis et Eutherii Tyanensis episcoporum Nestorianae partis, XLVIII, 62 seq.
 
 
-[0618] {#pl.218.0618}
+[618] {#pl.218.618}
 MESSIANUS, presbyter Arelat., an. 545. De vita sancti Caesarii episcopi Arelatensis, LXVII, 1025 .
 MICHAEL, Parisiensis decanus, an. 1191. Authenticum capituli Parisiensis super procuratione episcopi in ecclesia S. Exuperii de Corboilo, CCV, 913 .
 MILISINDIS, Hierosolymae regina, an. 1152. Privilegium de commutatione Joannis Patricii, CLV, 1137.
@@ -1724,7 +1723,7 @@ NICETIUS (S.), Trevirensis episc., an. 551. 1. Opusculum de vigiliis servorum De
 NICOLAUS, papa I, an. 867. Epistolae et decreta CLIX, ordine chronologico digesta, ad Michaelem imperatorem, ad Photium, ad Carolum regem, ad Lotharium regem, ad Ludovicum II imperatorem, ad episcopus Galliae et Germaniae pro ecclesia Bellovacensi, ad Hincmarum arch. Rhem., ad omnes episcopos et principes Galliae, ad Hermentrudem reginam, ad episcopos vel archiepiscopos Senonensem. Metensem, Bituricensem, Tungrensem, Rhemensem, etc., CXIX, 753 .
 
 
-[0619] {#pl.218.0619}
+[619] {#pl.218.619}
 NICOLAUS, papa II, an. 1061. Epistolae et diplomata XL, pro monasterio S. Petri Perusini, pro monasterio S. Vincentii ad Vulturnum, pro monasterio Casinensi, pro erectione Capituli B. Mariae Virg. ad Gradus Coloniae Agrippinae, ad episcopos Galliae, Aquitaniae, Vasconiae, ad Cervasium Rhemensem archiepisc., ad Lanfrancum, pro monasterio S. Dionysii, etc., CXLIII, 1300 .
 NICOLAUS, prior monasterii Wigorniensis, an. 1120. Epistola ad Eadmerum de primatu sedis Eboracensis in Scotia, CLIX, 810 .
 NICOLAUS, Leodiensis canonicus, an. 1140. Elogium Algeri scholastici Leodiensis, CLXXX, 737 .
@@ -1756,7 +1755,7 @@ ODALRICUS, praepositus Rhemensis, circ. an. 1100. Testamentum Odalrici, CL, 1546
 ODDO, abbas S. Remigii Rhemensis, an. 1136. 1. Epistola ad Thomam comitem de quodam miraculo S. Thomae apostoli. 2. Charta de fundatione Carthusiae montis Dei in dioecesi Rhemensi, CLXXII, 1332 .
 
 
-[0620] {#pl.218.0620}
+[620] {#pl.218.620}
 ODDO, Astensis monachus Benedictinus, an. 1125. In psalmos expositio per contemplationem exarata ad Brunonem episcopum Signinum, CLXV, 1141 .
 ODILO, monachus S. Medardi Suessionensis, an. 920. 1. Liber de translatione reliquiarum S. Sebastiani martyris et Gregorii papae in Suessionense sancti Medardi monasterium. 2. Epistola ad Hucbaldum monachum S. Amandi. 3. Sermones III, de sancto Medardo, CXXXII, 576.
 ODILO (S.), abbas Cluniacensis V, an. 1049. 1. Epistolae IV, ad Fulbertum Carnotensem episcopum, ad Paternum abbatem, ad domnum Garseam, ad matronam B. 2. De vita B. Maioli abbatis libellus. 3. Hymni IV in vigilia B. Maioli. 4. Epitaphium Adalheidae imperatricis. 5. Sermones XIV, de Nativitate Domini, de Epiphania, de Purificatione B. Mariae, de Resurrectione Domini, de Ascensione Domini de die Pentecostes, etc. 6. Credulitas sancti Odilonis 7. Carmina sacra et preces. 8. Statutum sancti Odilonis de defunctis, CXLII, 832 .
@@ -1780,7 +1779,7 @@ ODO, Campaniensis, an 1202. Donatio Bisuntinae ecclesiae S. Stephani, CLXXXV, 14
 ODO, dux Burgundiae, an. 1206. Epistola ad Lucium III papam de Henrico rege Angliae juniore qui sepulturam elegit in ecclesia Rothomagensi, CCI, 1378 .
 
 
-[0621] {#pl.218.0621}
+[621] {#pl.218.621}
 ODO DE SOLIACO, Parisiensis episcopus, an 1208. 1. Synodicae constitutiones. 2. Statuta et donationes piae XXVI, pro ecclesia S. Victoris Parisiensis, pro abolendo festo Fatuorum, pro solemnitate circumcisionis Domini et S. Stephani, super compositione limitum episcopatuum Belvacensis et Parisiensis, pro institutione festi S. Bernardi in ecclesia Parisiensi, etc. 3. Relatio insignis miraculi, tempore Odonis Parisiensis episcopi meritis beatae Genovefae patrati super exundatione Sequanae, urbi Parisiorum excidium minitantis, CCXII, 48 seq.
 ODORANNUS, monachus S. Petri vivi Senonensis, an. 1048. 1. Chronicon ab anno Domini 675 ad annum 1032. 2. Historia translationis SS. Saviniani, Potentiani sociorumque martyrum in Senonense S. Petri coenobium. 3. Opuscula XIII. 4. Hymnus in S. Savinianum sociosque ejus. 5. Epitaphia Senonensia ab Odoranno collecta, CXLII, 766 .
 OFFA, Anglo-Saxonum rex, an. 709. Donatio de terris in quibus B. Maria apparuisse dicitur Egwino episcopo, LXXXIX, 536.
@@ -1799,7 +1798,7 @@ ORSIESIUS (S.), abbas Tabennensis, an. 365. Doctrina de institutione monachorum,
 OSBERNUS, Cantuariensis Ecclesiae monachus et praecentor, an. 1085. 1. Vita S. Dunstani archiepiscopi Cantuariensis. 2. Vita S. Elphegi archiepiscopi Cantuariensis et martyris. 3. Translatio ejusdem sancti Elphegi, CXLIX, 368 . 4. Vita S. Odonis archiep. Cantuar., CXXXIII, 932 .
 
 
-[0622] {#pl.218.0622}
+[622] {#pl.218.622}
 OSIUS, Cordubensis episcopus, an. 357. 1. Canones Osii et SS. Patrum qui Sardicae synodo convenerunt. 2. Epistola ad Constantium Augustum, VIII, 1310 .
 OSMUNDUS, Astoricensis episcopus. an. 1057. Epistola ad B. Idam comitissam Boloniae, regis Godefridi matrem, CLV, 460 .
 OTHELBOLDUS, abbas monasterii S. Bavonis Gandensis, an. 1040. Epistola ad Otgivam Flandriae comitissam, recenset sanctos ac possessiones monasterii S. Bavonis, CXLI, 1338 .
@@ -1827,7 +1826,7 @@ PASCENTIUS, an. 400. Epistola ad S Augustinum, XXXIII, 1051 .
 PASCHALIS papa I. Epistolae VII, de inventione reliquiarum sanctae Caeciliae, ad Barnardum Viennensem archiepiscopum, ad Ludovicum imperatorem, ad Petronacium archiepiscopum Ravennatem, ad Mediolanenses, CII, 1076 ; CVI, 831 . Bulla pro monasterio Farfensi, CXXIX, 977 . . . bulla pro monasterio S. Vincentii ad Vulturnum . . . Epistola ad omnes Christianos ad partes Aquilonis . . . ad Stephanum Cadurcensem episcopum, CXXIX, 984 .
 
 
-[0623] {#pl.218.0623}
+[623] {#pl.218.623}
 PASCHALIS II papa, an. 1118. Epistolae et privilegia DXXXVIII, CLXIII, 32 .
 PASCHASINUS, Lilybaetanus episcopus, an. 450. Epistola ad Leonem papam de Paschate anni 444, L, 1294; LIV, 606 .
 PASCHASIUS, diaconus, an. 512. 1. De Spiritu sancto libri II. 2. Epistola ad Eugyppium, de vita B. Severini, ab Eugyppio scripta, ejus labori nihil adjiciendum putat, LXII, 9 seq.
@@ -1848,7 +1847,7 @@ PAULUS, diaconus S. Neapoleos Ecclesiae. an. inc. Translatio vitae S. Mariae Aeg
 PAULUS, Constantinop. episcop., an. 647. Epistola ad S. Theodorum Romanum pontificem, fidei suae expositio, LXXXVII, 92 .
 
 
-[0624] {#pl.218.0624}
+[624] {#pl.218.624}
 PAULUS (S.), Virodunensis episcopus, an. 650 . . Epistolae II, ad S. Desiderium Cadurcensem episcopum, LXXXVII, 214, 260 seq.
 PAULUS Perfidus, rex Orientalis, an. 699. Epistola ad Wambanum principem Magnum Toletanum, XCVI, 762 .
 PAULUS (S.) I, papa, an. 767. Epistolae XXXIII, ad Pippinum regem, ad Carolum et Carolomannum reges filios Pippini regis, ad Francos universos, etc., LXXXIX, 1136.
@@ -1870,7 +1869,7 @@ PETRUINUS, Vasionensis episcopus. Vide AREDIUS.
 PETRUS (S.) Chrysologus, archiep. Ravenn. an. 450. 1. Sermones CLXXXV, de duobus filiis, prodigo et frugi . . . de hypocrisi et eleemosyna . . . de jejunio et eleemosyna . . de infidelibus ad baptismum ducendis . . . de jejunio et tentationibus Christi . . . de fructibus eleemosynae . . . de duobus daemoniacis . . . de sedata maris tempestate . . . de servo vigili et felicitate regni Dei . . . de fideli dispensatore . . . de scandalo tollendo . . . de Christo cum publicanis manducante . . . de eo qui habebat manum aridam . . . de variis miraculis in Evangelio relatis, etc., in Symbolum Apostolorum . . . in Orationem Dominicam . . . de resurrectione Christi . . . de annuntiatione et conceptione D. Joannis Baptistae . . . de conversione Magdalenae . . de variis parabolis . . de sanctis aliquot, etc., LII, 184. 2. Epistola ad Eutychem presbyterum, ut Romani Pontificis scriptis obedienter attendat, LIV, 740 .
 
 
-[0625] {#pl.218.0625}
+[625] {#pl.218.625}
 PETRUS, diaconus, an. 513. Liber de incarnatione et gratia D. N. J. C. ad Fulgentium et alios episcopos Africae, LXII, 84 ; LXV, 442 .
 PETRUS, Bibliothecarius, an. 892. Historia Francorum abbreviata, CLI, 1280 .
 PETRUS, archidiaconus, an. inc. Quaestiones in Danielem Prophetam, XCVI, 1348 .
@@ -1886,7 +1885,7 @@ PETRUS de Honestis, clericus Ravennas, an. 1119. 1. Regula clericorum, libri III
 PETRUS BERNARDI alias de Corilo, Grandimontensis prior V, an. 1172. Epistolae VI Petri Bernardi et aliorum ad ipsum, ad Henricum regem Anglorum cui significat suam electionem; ad Guillelmum priorem Grandimontensem cui annuntiat necem sancti Thomae, Cantuariensis archiepiscopi; ad Henricum II, Anglorum regem, de nece sancti Thomae, Cantuariensis archiepiscopi, CCIV, 1464 .
 
 
-[0626] {#pl.218.0626}
+[626] {#pl.218.626}
 PETRUS, Burgensis episcopus, an. 1120. Donatio Cluniaco cui concedit et confirmat ecclesiam de Carandigna, CLXVI, 845.
 PETRUS LEONIS, an. 1125. Epistolae II, ad Angelrannum episcopum Ambianensem ut curet sancto Vedasto Atrebatensi restitui altare de Campaniolis; ad A. Aquicinctensem abbatem, de hospitibus a relicta Balduini ecclesiae B. Mariae concessis, CLXVI, 852 .
 PETRUS, diaconus monachus Casinensis, an. 1138. 1. Chronicon monasterii Casinensis. 2. Opusculum de viris illustribus Casinensibus. 3. Liber de ortu et obitu justorum coenobii Casinensis. 4. Liber de locis sanctis. 5. Prologus in Regestum Casinense ad Seniorectum abbatem. 6. Disciplina Casinensis. 7. Epistolae III, ad Richizam Romanorum imperatricem, de morte Lotharii imperatoris et Henrici ducis Bavariae ejus generi; ad Conradum imperatorem II ut christiane Romanum regat imperium, atque Casinense monasterium protegat. 8 Rhythmus de novissimis diebus, CLXXIII, 440, 763, 1004 seq.
@@ -1903,7 +1902,7 @@ PETRUS S. R. E. cardinalis tituli sancti Chrysogoni, circa an. 1182. Epistolae I
 PETRUS Pisanus, ecclesiae B. Aniani Aurelianensis decanus, an. 1162. Epistola ad Alexandrum III papam, CC, 1365 .
 
 
-[0627] {#pl.218.0627}
+[627] {#pl.218.627}
 PETRUS B. Claraevallis abbas VIII, an. 1186. Epistolae XIX, ad Alexandrum III papam, ad Moguntinum archiepisc., ad abbatem Cisterciensem, ad Conventum trium Fontium, ad Simonem Montis Acuti, ad Vintoniensem episcopum, ad abbatem de Vallibus, ad reginam Tarasiam, ad regem Portugaliae, ad religiosos in Germania constitutos, etc., CCI, 1392; CC, 1381 .
 PETRUS Cellensis, deinde abbas S. Remigii apud Remos, demum Carnotensis episcopus, an. 1187. 1. Epistolarum libri II; in primo libro sunt Epistolae quas scripsit cum abbas Cellensis ageret, numero LXXVI; in secundo libro sunt Epistolae quas scripsit Petrus post susceptam S. Remigii Rhemensis abbatialem curam, numero C. 2. Sermones XCV, in adventu Domini, in nativitate Domini, in Purificatione sanctae Mariae, in Dominica quadragesima, in festo sancti Benedicti abbatis, in annuntiatione Dominica, in Passione Domini, in coena Domini, de resurrectione Domini, de ascensione Domini, de Pentecoste, in nativitate sancti Joannis Baptistae, in festo sanctae Mariae Magdalenae, de transfiguratione Domini, de assumptione B. Mariae Virginis, de sancto Bernardo abbate Claravallis, sermones synodales. 3. Liber de panibus. 4. Mosaici tabernaculi mystica et moralis expositio. 5. Liber de conscientia ad Alcherum monachum Claraevallensem. 6. Tractatus de disciplina Claustrali ad Henricum I Campaniae comitem, CCII, 397, 405 , seq.
 PETRUS, cantor Ecclesiae Paris., an. 1197. Verbum abbreviatum, opus morale omnibus theologis, pastoribus, confessariis, concionatoribus, jurisconsultis et cujuscunque conditionis hominibus utilissimum, CCV, 21.
@@ -1921,7 +1920,7 @@ PHILIPPUS I, Francorum rex, an. 1108. 1. Epistolae III, ad Bernardum Majoris Mon
 PHILIPPUS, Catalaunensis episcopus, circa an. 1118. Epistolae II ad Lambertum Atrebatensem episcopum, CLXII, 665 , 667 .
 
 
-[0628] {#pl.218.0628}
+[628] {#pl.218.628}
 PHILIPPUS de Clara Valle, an. 1161. Liber miraculorum sancti Bernardi, CLXXXV, 370.
 PHILIPPUS, Coloniensis archiep., saec. XII. Epistola ad Hildegardem, CXCVII, 183 .
 PHILIPPUS, comes Flandriae, saec. VII, Epistola ad Hildegardem, CXCVII, 187 . Epistola ad Alexandrum papam pro Thoma Cantuariensi, CC, 1392 .
@@ -1940,7 +1939,7 @@ PIPINUS senior, an. 691. Chartae III, pro Laubiensi monasterio, pro ecclesia S. 
 PIPINUS, rex Francorum, an. 755. 1. Epistolae II ad Bonifacium Moguntinum archiep. ad Lullum Moguntinum episcopum, LXXXIX, 788 ; XCVI, 824 . 2. Diplomata XXXI, Capitulare Suessionense an. 744 , Capitulare Vermeriense an. 753 , Capitulare Vernense duplex, Capitulare Compendiense, Capitulare Aquitanicum, de rebus ecclesiae S. Martini, pro Morbacensi monasterio, pro nundinis S. Dionysii, pro monasterio S. Dionysii, pro monasterio Nantuacensi, pro monasterio Honaugiensi, pro abbatia Murbacensi, pro abbatia Prumiensi, etc., XCVI, 1501 seq.
 
 
-[0629] {#pl.218.0629}
+[629] {#pl.218.629}
 PIRMINIUS (S.), abbas, 757. De singulis libris canonicis Scarapsus, LXXXIX, 1030.
 PIUS I (S.), papa, an. 147. 1. Decreta ut die dominico Pascha celebretur. 2. Epistola Italicis directa, CXXX, 112 , seq.
 PLACIDIA Galla Theodosii filia, an. 450. Epistolae II ad Theodosium, de fide catholica servanda, ad Pulcheriam Augustam, de concilio Ephesino II, LIV, 860 , 864 .
@@ -1970,7 +1969,7 @@ PROSPER Afric. circ. an. 429. Epistola ad Augustinum de Pelagiana haeresi, XXXII
 PROSPER (S.) Aquitanus, an. 450. 1. Epistolae II, ad Augustinum, de reliquiis Pelagianae haereseos in Gallia subolescentibus, deque hujusmodi hominum querelis adversus Praedestinationis et gratiae doctrinam. Epistola ad Rufinum de gratia et libero arbitrio. 2. Carmen de ingratis, seu de Pelagianis, 1000 versus circiter. 3. Epigrammata, in obtrectatorem Augustini. Epigramma in eumdem aut alium quempiam Augustini obtrectatorem. 4. Epitaphium Nestorianae et Pelagianae haereseon. 5. Responsiones ad capitula objectionum Gallorum calumniantium. 6. Responsiones ad capitula objectionum Vincentianarum. 7. Responsiones ad excerpta Genuensium. 8. Liber cui Titulus, Praeteritorum sedis Apostolicae episcoporum auctoritates, de gratia Dei et libero voluntatis arbitrio. 9. Liber contra Collatorem, id est, pro defensione S. Augustini. Hipponensis episcopi, contra Cassiani presbyteri librum qui titulo de protectione Dei praenotatur. 10. Expositio Psalmorum a centesimo usque ad CL. 11 . Liber Sententiarum ex operibus S. Augustini delibatarum. 12 . Epigrammatum ex sententiis S. Augustini liber unus. 13 . Chronicon integrum in duas partes distributum, prima ab ortu rerum ad mortem Valentis cum annotatione consulum a morte Christi, secunda pars a morte Valentis imperatoris usque ad obitum Valentiniani III et Romam a Vandalis captam. 14 . Confessio. 15 . Poema conjugis ad uxorem quam hortatur ut totam se Deo dedicet. 16 . Carmen de Providentia divina. 17 . Libri II de vocatione omnium gentium. 18 . Liber de promissionibus et praedictionibus Dei, LI, 64 seq.
 
 
-[0630] {#pl.218.0630}
+[630] {#pl.218.630}
 PROSPER ex Manichaeo conversus, an. 530. Professio fidei Catholicae, LXV, 24 .
 PROTADIUS (S.), Vesuntinus archiepisc., an. 624. 1. Laudes seu acclamationes ex antiquo Epistolarum libro exscriptae. 2. Martyrologium per anni circulum, LXXX, 412.
 PROTERIUS (S.), Alexandrinus episc., an. 454. Epistola ad S. Leonem de ratione Paschatis, LIV, 1084 .
@@ -1993,7 +1992,7 @@ R
 RABANUS MAURUS, an. 856. 1. De laudibus S. Crucis libri II. 2. De clericorum institutione libri III. 3. Liber de oblatione puerorum. 4. Commentariorum in Genesim libri IV. 5. Liber de computo. 6. Commentariorum in Matthaeum libri VIII. 7. Commentariorum in Exodum libri IV. 8. Expositionum in Leviticum libri VII. 9 . Enarrationum in librum Numerorum libri IV. 10. Enarrationis super Deuteronomium libri IV. 11 . Commentariorum in librum Josue libri III. 12 . Commentariorum in librum Judicum libri II. 13 . Commentarium in librum Ruth. 14 . Commentaria in libros IV Regum. 15. Commentaria in libros II Paralipomenon. 16 . Expositio in librum Judith. 17 . Expositio in librum Esther. 18 . Commentariorum in librum Sapientiae libri III. 19 . Commentariorum in Ecclesiasticum libri X. 20 . Commentaria in libros Machabaeorum. 21 . Homiliae, homiliae de festis praecipuis, item de virtutibus LXX, homiliae in Evangelia et Epistolas CLXIII. 22 . Poenitentiale. 23 . Commentaria in Ezechielem libri XX. 24 . Quota generatione licitum sit connubium, Epistola. 25 . De consanguineorum nuptiis et de Magorum praestigiis falsisque divinationibus tractatus. 26 . Tractatus de anima. 27 . Martyrologium. 28 . Responsa canonica super quibusdam interrogationibus Reginbaldi chorepiscopi. 29 . De chorepiscopis. 30 . De universo libri XXII. 31 . Excerptio de arte grammatica Prisciani. 32 . Expositio in Proverbia Salomonis. 33 . Commentaria in Jeremiam. 34 . Enarrationes in Epistolas B. Pauli. 35 . Allegoriae in sanctam Scripturam. 36 . Commentaria in Cantica quaedam. 37 . Liber de sacris ordinibus, sacramentis divinis et vestimentis sacerdotalibus. 38 . De ecclesiastica disciplina, libri III. 39 . De non videndo Deum, de puritate cordis et modo poenitentiae libri III. 40 . De vitiis et virtutibus et peccatorum satisfactione, libri III. 41 . Poenitentium liber ad Otgarium. 42 . Opusculum de passione Domini. 43 . De vita B. Mariae Magdalenae et sororis ejus sanctae Marthae. 44 . Commentaria in regulam sancti Benedicti. 45 . Epistolae VIII, ad Reginbaldum chorepiscopum Moguntinum, ad Heribaldum episcopum Antissiodorensem, ad Egilem Prumiensem abbatem de corpore et sanguine Domini adversus Ratpertum, ad Hincmarum Rhemensem, ad Notingum cum libro de Praedestinatione Dei, ad Heberardum comitem, ad Ludovicum Germaniae regem, ad Hincmarum Rhemensem de Gothescalco. 46 . Glossae Latino-Barbaricae de partibus humani corporis. 47 . De inventione linguarum. 48 . Fragmentum Glossarii Latino-Theodisci. 49 . Carmina de diversis, Hymni, Epitaphia, CVII, CVIII, CIX, CX, CXI, CXII.
 
 
-[0631] {#pl.218.0631}
+[631] {#pl.218.631}
 RACHIO, Argentinensis episcopus, an. 788. Inscriptio codicis continentis canones conciliorum et decreta Pontificum, XCVI, 1030 .
 RACHISIUS, Langobardorum rex, an. 747. Decretum per quod fines decernit aliquot praediorum ad monasterium Bobiense spectantium, LXXXVII, 1376 ; Privilegium Rachisii pro ecclesia Placentina; Privilegium pro coenobio Ammiatino, LXXXVII, 1376 , 1406 , 1408 .
 RADBODUS (S.), Trajectensis episcopus, an. 918. 1. Breve Chronicon. 2. Sermones III, de sancto Switberto, de vita sanctae Virginis Christi Amelbergae, de sancto Lebwino. 3. Carmina IV, ad sanctum Martinum. de viatico Christi, pro sancto Swiberto, pro sancto Lebwino, CXXXII, 538 .
@@ -2014,7 +2013,7 @@ RAIMBALDUS, Arelatensis ecclesiae archiepiscop., an. 1007. Diplomata V, pro mona
 RAINALDUS I, Rhemensis archiep., an. 1093. Epistolae XI, ad clerum Atrebatensem de consecratione Lamberti, ad Lambertum electum Atrebatensem episcopum de ejus electione, ad Urbanum II papam de electione Lamberti, ad comitem Flandriae de confirmatione electionis Lamberti, ad Lambertum episc. Atrebat. de absolutione quorumdam clericorum, ad eumdem ut ad synodum ab Urbano in Italia congregatam accedat, ad eumdem ut concilio Claromontano intersit, ad Baldericum de Chronico Cameracensi, etc., CL, 1381.
 
 
-[0632] {#pl.218.0632}
+[632] {#pl.218.632}
 RAINALDUS, Lugdun. episc., an. 1213. Origo castri Majorevi in valle de Meria, CLIII, 936 .
 RAINALDUS II, Rhemensis archiep., an. 1137. 1. Epistolae II, ad Robertum archidiaconum Tornacensem, ut in ecclesia Petingensi monachos substituat; ad clerum Atrebatensem, de electione episcopi. 2. Diplomata XI, Confirmatio fundationis S. Judoci de Nemore, Charta fundationis monasterii Igniacensis, de excommunicatione et absolutione Guiterii comitis Regitestensis, canonici regulares instituti in abbatia S. Martini Sparnacensis, pro monasterio Silincurtis, etc., CLXXII, 1340; CLXII, 648 ; CLXXXIX, 1058 .
 RAINALDUS de Salmanche, saec. XII. Charta de donatione loci Ralaii, CLXII, 1106 .
@@ -2031,7 +2030,7 @@ RAURACUS, Nivernensis episc., an. 650 Epistola ad S. Desiderium Cadurc. episc., 
 RAVENNIUS, episc. Gallus, circa an. 454. Epistola synodica Ravennii aliorumque episcoporum Gallorum ad S. Leonem papam, de ejus epistola ad Flavianum, quae in Gallia ut fidei symbolum fuit recepta, LIV, 966 .
 
 
-[0633] {#pl.218.0633}
+[633] {#pl.218.633}
 RAYMUNDUS, Tolosanus comes, saec. IX. Charta pro fundatione abbatiae Vabrensis, LXXXII, 785 .
 RAYMUNDUS, Arnalli monachus S. Victoris, saec. XI Epistola ad B. abbatem suum, excusat se quod nondum redierit ex Italia, oratque ut studio legum operam dare sibi liceat, CLI, 640.
 RAYMUNDUS de Curamonta, an. 1096. Charta qua Hierosolymam proficiscens praedia quaedam monachis Tutelensibus impignorat, CLV, 484 .
@@ -2056,7 +2055,7 @@ REMIGIUS, Argentinensis episcopus, an. 778. Testamentum seu charta donationis mo
 REMIGIUS, Curiensis episcopus, an. 820. Canones pro sua dioecesi, CII, 1094 .
 
 
-[0634] {#pl.218.0634}
+[634] {#pl.218.634}
 REMIGIUS (S.), Lugdunensis episcopus, an. 865. 1. Liber de tribus epistolis venerabilium episcoporum, quid de earum sensu et assertionibus juxta catholicae veritatis regulam sentiendum sit. 2. De generali per Adam damnatione et speciali per Christum ex eadem ereptione electorum. 3. Libellus de tenenda immobiliter Scripturae veritate et SS. Orthodoxorum Patrum auctoritate fideliter sectanda, CXXI, 985 .
 REMIGIUS, monachus S. Germani Antissiodorensis, ordinis S. Benedicti, an. 908. 1. Commentarius in Genesim. 2. Enarrationes in psalmos. 3. Commentarius in Canticum canticorum. 4. Commentarius in XII prophetas minores. 5. Commentarius in epistolas S. Pauli. 6. Expositio de celebratione missae. 7. Tractatus de dedicatione ecclesiae. 8. Homiliae XII in quaedam verba ex Evangelio Matthaei excerpta. 9. Musica, CXXXI, 48 seq.
 RENALLUS, magister sedis Barcinonensis, circa an. 1080 Versus excerpti de libro Renalli magistri Barchinonensis Gerundensis de corpore Christi, CXLVII, 600 .
@@ -2077,7 +2076,7 @@ RICHARDUS, Pictaviensis archidiaconus. saec. XII. Epistola de morte S. Thomae Ca
 RICHARDUS a S. Victore, Paris. can. Reg., an. 1173. 1. De praeparatione animi ad contemplationem liber dictus Benjamin minor. 2. De gratia contemplationis, libri V, occasione accepta ab arca Moysis et ob eam rem hactenus dictum Benjamin Major. 3. Tractatus de meditandis plagis quae circa finem mundi evenient. 4. Expositio difficultatum suborientium in expositione tabernaculi foederis. 5. Declarationes nonnullarum difficultatum Scripturae ad B. Bernardum Claraevallensem abbatem. 6. Mysticae adnotationes in psalmos. 7. Expositio Cantici Habacuc. 8. Explicatio in Cantica canticorum. 9. Quomodo Christus ponitur in signum populorum. 10 In visionem Ezechielis. 11. De Emmanuele, libri II. 12 . Explicatio aliquorum passuum difficilium Apostoli. 13 . In Apocalypsin Joannis, libri VII. 14 . De Trinitate, libri VI. 15 . De tribus appropriatis personis in Trinitate ad Divum Bernardum abbatem Claraevall. 16 . Liber de Verbo Incarnato. 17 . Quomodo Spiritus sanctus est amor Patris et Filii 18 . De superexcellenti baptismo Christi. 19 . De missione Spiritus sancti. 20. De comparatione Christi ad florem et Mariae ad virgam. 21 . De sacrificio David prophetae. 22 . De differentia sacrificii Abrahae a sacrificio B. Mariae Virginis. 23. De gemino Paschate. 24 . De exterminatione mali et promotione boni. 25 . De statu interioris hominis. 26 . De potestate ligandi et solvendi. 27 . De judiciaria potestate in finali et universali judicio. 28 . De Spiritu blasphemiae. 29 . De gradibus charitatis. 30 . De quatuor gradibus violentae charitatis. 31 . Epistolae XI Richardi a S. Victore et aliorum ad ipsum. 32 . De eruditione interioris hominis, libri III, occasione accepta ex somnio Nabuchodonosor apud Danielem. 33. Tractatus exceptionum qui continet originem et discretionem artium, situmque terrarum, et summam historiarum, CXCVI, 2 seq.
 
 
-[0635] {#pl.218.0635}
+[635] {#pl.218.635}
 RICHARDUS, abbas Bristoliensis, saec. XII. Epistola ad Ervisium abbatem S. Victoris, de monasterio S. Victoris, CXCVI, 1386 .
 RICHARDUS, abbas Sprinchersbai., saec. XII. Epistola ad Hildegardem, CXCVII, 296 .
 RICHARDUS, Cantuar. archiep., saec. XII. Epistola ad Alexandrum III papam de abbate Malmesburiensi quod se ab obedientia sui episcopi subtraxerit, etc., CC, 1456 . Epistola Cisterciensibus monachis quorum orationibus se commendat occasione evectionis suae ad archiepiscopatum Cantuariensem, CCVII, 302 .
@@ -2102,7 +2101,7 @@ ROBERTUS PULLUS, cardinalis et cancellarius, an. 1153. Sententiarum libri VII. d
 ROBERTUS, decanus Carnotensis, saec. XII. Epistola ad Sugerium de Hugone de Bretiniaco et Ebrardo vicecomite, CLXXXVI, 1401 .
 
 
-[0636] {#pl.218.0636}
+[636] {#pl.218.636}
 ROBERTUS, Retenensis, an. 1157. Praefatio in libro Legis Saracenorum, quam Alcoran vocant, a se translato, ad D. Petrum abbatem Cluniacensem, CLXXXIX, 658, 1073.
 ROBERTUS, Peronensis, saec. XII. Epistola ad Lambertum Atrebatensem episcopum, CLXII, 653 .
 ROBERTUS de Blodo, saec. XII. Donum de consuetudinibus suis, CLXII, 1116 .
@@ -2131,7 +2130,7 @@ ROGERUS, Fossatensis abbas, an. 1175. Diploma de quitatione Garnerii de Domibus 
 ROGERUS, Eboracensis archiepiscopus, an. 1180. Epistola ad Alexandrum III papam, de Gilberto Londinensi episcopo, CC, 1398 .
 
 
-[0637] {#pl.218.0637}
+[637] {#pl.218.637}
 ROGERUS, abbas S. Evurtii Aurelianensis, circ. an. 1180. Revelatio quam transmittit Rogerus ad monachos S. Audoeni Rothomagi de inventione ejusdem sanctissimi pontificis Evurtii, CXCIX, 1125 .
 ROHINGUS, et uxor ejus Bebelina, an. 726. Charta qua Wiliibrordo episcopo donant ecclesiam SS. Petri et Pauli in Antiverpo, LXXXIX, 553 .
 ROLANDUS, R. E. subdiaconus, an. 1182. Epistola ad Lucium III papam, de Negotio episcopatus S. Andreae in Scotia, CCI. 1379 .
@@ -2155,7 +2154,7 @@ RUPERTUS, Tuitiensis abbas, an. 1135. 1. Commentariorum de operibus S. Trinitati
 RURICIUS, Lemovicensis episc., an. 480. Epistolae LXIV, ad Faustum episcopum, ad Hesperium, ad Nepotianum presbyterum, ad Bassulum episcopum, ad Sidonium episcopum, ad Eonium episcopum, ad Pomerium abbatem, ad Cronopium episcopum, ad Eufrasium episcopum, ad Caesarium episcopum, ad Apollinarem, etc., LVIII, 68 .
 
 
-[0638] {#pl.218.0638}
+[638] {#pl.218.638}
 RUSTICUS HELPIDIUS, Exquaestor illustris, an. 520. 1. In historiam Testamenti Veteris et Novi carmina. 2. De Christi Jesu beneficiis carmen, LXII, 543 .
 RUSTICUS, diaconus S. Rom. Ecclesiae, an. 549. Disputatio contra Acephalos, LXVII, 1166 .
 
@@ -2180,7 +2179,7 @@ SEDULIUS COELIUS, poeta, an. 392. 1. Carmen paschale in quinque libris distribut
 SEDULIUS SCOTUS, an. 820. 1. Collectanea in omnes B. Pauli Epistolas. 2. Explanatiuncula, de Breviariorum et capitulorum canonumque differentia. 3. Argumentum in Matthaeum. Expositiuncula in argumentum secundum Matthaeum. 4. Argumentum in Marcum, Explanatiuncula in argumentum secundum Marcum. 5. Argumentum in Lucam. Expositiuncula in argumentum secundum Lucam. 6. Liber de Rectoribus Christianis et convenientibus regulis quibus est res publica rite gubernanda. 7. Explanationes in praefationes S. Hieronymi ad Evangelia, CIII, 9 seq.
 
 
-[0639] {#pl.218.0639}
+[639] {#pl.218.639}
 SEHERUS, abbas Calmosiacensis, an. 1118. De primordiis Calmosiacensis monasterii ordinis S. Augustini in dioecesi Tullensi libri II, CLXII, 1120 .
 SEIFRIDUS, abbas monasterii Tegernseensis, an. 1048. Epistolae VI, ad episcopum N. duos e suis fratribus mittit, et suum adventum pollicetur; Ad W. episcopum, excusat longiorem moram suorum incertorum codicum perscriptione; ad Fuldensem abbatem Wideradum, deplorat miserum Fuldensis Ecclesiae statum; ad Henricum imperatorem de monasterio Tegernseensi; ad Sigefridum archiepiscopum Moguntinum cui gratulatur reditum ab exsilio, etc., CXLII, 720 .
 SERAPION, Aegyptius monachus, saec. IV. Regula ad monachos apud S. Benedictum abbatem Anianensem, CIII, 433 .
@@ -2204,7 +2203,7 @@ SIDONIUS confessor, an. 251. Epistola ad Cyprianum, III, 675 .
 SIDONIUS Apollinaris, Arvernorum episcopus, an. 482. 1. Epistolae CXLVII libri IX, ad Constantium. ad Agricolam, ad Philimatium, ad Gaudentium, ad Heronium, ad Eutropium, ad Vincentium, ad Domitium, ad Syagrium, ad Petronium, ad Avitum, ad Apollinarem, ad Felicem, ad Evodium, ad Sapaudum, ad episc. Lupum, ad episc. Leontium, ad papam Eleutherium, ad Mamertum episcop., etc. 2. Carmina XXIV, Praefatio in Panegyricum dictum Anthemio Augusto bis consuli, Panegyricus quem Romae Sidonius dixit Anthemio Augusto bis consuli, Panegyrici editio ad Petrum, Praefatio Panegyrici dicti Majoriano Aug., Panegyricus Julio Valerio Majoriano Augusto dictus, Praefatio Panegyrici quem dixit Avito Augusto socero suo Romae, panegyricus Avitio Augusto socero dictus, excusatorium ad V. C. Felicem, Epithalamium Ruricio et Iberiae dictum, Epigramma quo ab imperatore Majoriano trium capitum remedium postulavit, Epithalamium Polemio et Araneolae dictum, Eucharisticum ad Faustum Reiensem episcopum, etc., 3900 versus circiter, LVIII, 435.
 
 
-[0640] {#pl.218.0640}
+[640] {#pl.218.640}
 SIGEBALDUS, Saxonum rex, an. 732, Epistola Bonifacio Moguntino episcopo, LXXXIX, 723 .
 SIGEBERTUS (S.), rex Francorum, an. 656. 1. Epistolae II, ad S. Desiderium Cadurcensem episcopum. 2. Diplomata IV, de monasterio Casagonguidinensi, de monasteriis Stabulensi et Malmundariensi, pro ecclesia Trevirensi S. Petri, pro ecclesia Spirensi, LXXX, 302 , 260, 264 .
 SIGEBERTUS, Gemblacensis monachus, an. 1112. 1. Chronica cum omnibus auctariis. 2. Liber de scriptoribus ecclesiasticis. 3. Gesta abbatum Gemblacensium. 4. Vita S. Wieberti ex laico monachi, fundatoris Gemmelacensis coenobii. 5. Vita Deoderici episcopi Mettensis. 6. Vita S. Sigeberti regis. 7. Vita S. Maclovii sive Machutii episcopi et confessoris. 8. Vita S. Theodardi episcopi Trajectensis martyris. 9. Vita duplex S. Lamberti episcopi Trajectensis et martyris Leodii in Belgio. 10. Sermo de S. Lucia. 11. Epistola de differentia quatuor temporum Trevirensibus clericis, sub nomine Leodiensium, scripta. 12. Epistola ad Leodienses. 13 De presbyteris conjugatis. 14. Responsio ad epistolam Hildebrandi quam scripsit ad Herimannum Metensem in potestatis regiae calumniam. 15. Fragmentum rhythmi de S. Lucia. 16. Fragmentum de S. Lullo. CLX, 9 seq.; LXXXVIII, 304 .
@@ -2222,7 +2221,7 @@ SIMPERTUS, (S.), abbas Murbacensis, an. 809. 1. Regularia statuta monasterii Mur
 SIMPLICIUS, papa, an. 467. Epistolae XIX Simplicii papae et aliorum ad ipsum, ad Zenonem Spalensem episcopum quem constituit sedis apostolicae vicarium, ad Joannem Ravennatem episcopum quem reprehendit quod Gregorium adhibita vi episcopum ordinasset, ad Florentium Equitium et Severum episcopos de ordinum Gaudentio Aufiniensi episcopo ob illicitas ordinationes factas, ad Acacium episcopum Constantinopolitanum, ut omni conatu obsistat Timotheo ne concilium universale quod ille apud imperatorem agebat habeatur, ad eumdem de statutis Chalcedonensis concilii observandis, ad presbyteros et archimandritas Constantinopolitanos de Timotheo quem ad communionem non admiserint, ad Zenonem imperatorem cui gratulatur de recuperato imperio, quemque hortatur ut Alexandrinum episcopum sedi suae restituat, etc., LVIII, 32 .
 
 
-[0641] {#pl.218.0641}
+[641] {#pl.218.641}
 SIRICIUS (S.), papa, an. 398. Epistolae et decreta VI, ad Himerium Tarraconensem episcopum, de Arianis non rebaptizandis. Baptismi percipiendi tempora et ritus. De apostatis ab Ecclesia separandis. De matrimonio. Poenitentium leges. De monachis et virginibus propositum non servantibus. Clericorum incontinentia. Ordinandorum aetas, etc. Ad Anysium Thessalonicensem episcopum, ut nullus in Illyrico episcopum sine Anysii consensu ordinet. Ad episcopos Africae de qualitatibus ordinandorum. Ad diversos episcopos de qualitatibus episcoporum et sacerdotum ordinandorum; ad diversos episcopos adversus Jovinianum haereticum ejusque socios ab Ecclesiae unitate removendos, etc., XIII, 1116 .
 SISEBUTHUS, Gothorum rex, an. 621. 1. Epistolae VIII Sisebuthi et aliorum ad ipsum, ad Caecilium Mentesanum episcopum dum se reclusisset in monasterio, ad Caesarium patricium. ad Theudilanem dum ex laico habitu ad monasterium convertisset, ad Advalvaldum regem Longobardorum et Tecdolindam eorum reginam, pro fide Christi. 2. Vita et passio S. Desiderii, LXXX, 364 .
 SIVIARDUS, abbas Anisolensis V, an. inc. Vita S. Carileti sacerdotis et monachi Anisolensis abbatis primi, LXXIV, 1248 .
@@ -2246,7 +2245,7 @@ STEPHANUS II, papa, an. 752. Epistolae et decreta XIII, ad Pippinum regem Franco
 STEPHANUS III, papa, an. 771. Epistolae V, ad Bertradam reginam. Deo sacratam de Itherio misso regio qui in Beneventano ducatu strenuam pro Ecclesiae utilitatibus operam navavit, ad Bertradam reginam et Carolum regem de Christophoro et Sergio filio ejus, qui cum Dodone et caeteris Francis Stephanum papam interficere conati sunt; ad Carolum et Carolomannum reges quibus gratulatur quod ad fraternam concordiam reconciliati sint petit eorum auxilium adversus Longobardos; ad eosdem, ne alter ipsorum Desiderii filiam uxorem ducat, etc.; ad Carolomannum regem, ut fiat ejus compater spiritalis, LXXXIX, 1236; XCVIII, 245 .
 
 
-[0642] {#pl.218.0642}
+[642] {#pl.218.642}
 STEPHANUS IV, papa, an. 817. Bulla pro monasterio Farfensi, CXXIX, 973 ; CII, 1072 .
 STEPHANUS V, papa, an. 891. Epistolae, diplomata et privilegia XXXII, epistola ad Basilium imperatorem quem ob defensionem Photii redarguit, ad Guidonem comitem, diploma pro manasterio Corbeiensi, epistola ad episcopos Orientales de ordinatione Stephani patriarchae Constantinopolitani, ad Leutbertum Moguntinum episcopum, ad Dominicum Ravennatem archiepiscopum, ad clerum et populum Placentinum, ad episcopos provinciae Coloniensis, privilegium pro Ecclesia Placentina, privilegium pro monasterio S. Liudgeri, etc., CXXIX, 786.
 STEPHANUS VI, papa, an. 897. Epistolae et privilegia III, epistola ad Arnustum archiepiscopum Narbonensem de archiepiscopatu Narbonensi, ad Aribertum Narbonensem archiepiscopum de Judaeis qui potestatem allodia possidendi obtinuerunt, privilegium pro monasterio Vizeliacensi, CXXIX, 854 .
@@ -2264,7 +2263,7 @@ STEPHANUS DE BALGIACO, Augustodun. episc., an. 1136. 1. Tractatus de sacramento 
 STEPHANUS, Parisiensis episcopus, an. 1142. 1. Epistolae XII Stephani Parisiensis et aliorum ad ipsum, ad Henricum archiepiscopum Senonensem, ad archipresbyteros dioecesis Parisiensis, sententia excommunicationis contra occisores Thomae prioris S. Victoris, et fautores eorum, ad Gaufridum Carnotensem episcopum, de impia caede Thomae prioris. Epistola ad pontificem Romanum, etc. 2. Diplomata et donationes VI, charta pro canonicis S. Mariae Parisiensis, charta pro canonicis regularibus S. Victoris Parisiensis, charta de ecclesia S. Dionysii de Carcere, charta de ecclesia Fossatensi, charta fundationis abbatiae Mederensis, CLXXIII, 1400 ; CLXXIX, 665 ; CCVII, 1177 .
 
 
-[0643] {#pl.218.0643}
+[643] {#pl.218.643}
 STEPHANUS, episcopus Metensis, an. 1151. Epistolae IV, ad Wibaldum abbatem Stabulensem de monachis Hasteriensibus, ad Theodericum abbatem Walciodorensem de accusato de dilapidatione quem citat ad synodum Metensem, ad Wibaldum abbatem, CLXXXIX, 1346 , 1347 , 1397 , 1431 .
 STEPHANUS (S.) DE MURETO ordinis Grandimontensis institutor et fundator an. 1192. 1. Liber sententiarum seu rationum. 2. Regula S. Stephani. CCIV, 998.
 STEPHANUS de LISIACO, Grandimontensis prior IV, an. 1161. Dicta et facta S. Stephani de Mureto, CCIV, 1164.
@@ -2284,7 +2283,7 @@ SYLVESTER (Gerbertus), papa II an. 1003. 1. Libellus de numerorum divisione. 2. 
 SYLVIUS ANNAEUS POMPEIUS. Vide ANNAEUS.
 
 
-[0644] {#pl.218.0644}
+[644] {#pl.218.644}
 SYMMACHUS AURELIUS, Praefectus urbis, an. 384. Epistolarum libri X, XVIII, 141.
 SYMMACHUS, papa, an. 514. Epistolae et decreta XII, ad Aeonium Arelatensem episcopum, de controversia cum episcopo Viennensi, ad Liberium patricium de electo episcopo Aquileiensi, ad Avitum Viennensem episcopum de causa ejus non audita nec judicata, ad Maximinum Patavinum, virtutes ejus describuntur, ad Caesarium Arelatensem episcopum ejus consultationibus respondet, ad Orientales, qui ab eo petunt ut Orientalibus Ecclesiis schismate laborantibus opem ferat, seque in communione recipiat: iis respondet. Ad episcopos Galliae, de Ecclesiis Viennensi et Arelatensi. Apologetica adversus Anastasii imperatoris libellum famosum, quod pontificem ob latam in se excommunicationis sententiam proscindebat. Ad episcopos confessores in Sardiniam et alias insulas deportatos. Ad Theodorum Laureacensem cui pallii concedit usum. Exemplar constituti de abroganda lege Odoacris regis repugnante libertati ecclesiasticae in electione pontificis, et de rebus Ecclesiae conservandis. Decretum de violatore filiae spiritualis et poenitentialis, LXII, 40 , 80,
 SYMPERTUS (S.), Vide SIMPERTUS.
@@ -2310,7 +2309,7 @@ THEGANUS, Trevirensis Ecclesiae chorepiscopus, an. 843. Vita Ludovici imperatori
 THEOBALDUS, Cabilonensis comes, circa an. 960. Charta qua donationem monasterii S. Marcelli Cabilonensis Maiolo Cluniacensi abbati factam confirmavit, CXXXVII, 780 .
 
 
-[0645] {#pl.218.0645}
+[645] {#pl.218.645}
 THEOBALDUS, comes Campaniae, saec. XI. Theobaldus comes offert filium ut aquis salutaribus B. Hugo abluat., CLIX, 943 .
 THEOBALDUS, Stampensis, an. 1119. Epistolae V, ad episcopum Lincolniensem de quibusdam in divina pagina titubantibus, ad Pharitium Habendonensem abbatem de pueris sine baptismo mortuis, ad Margaritam reginam cui se offert, ad Philippum amicum quem solatur, ad Roscelinum Compendiensem clericum quem arguit quod filios sacerdotum ad sacros ordines non esse admittendos asserebat, CLXIII, 759.
 THEOBALDUS, comes Blesensis, an. 1145. 1. Auctoramentum Theobaldi de donis Joberti de Firmitate, CLXXXV, 986 . 2. Epistolae IV ad Sugerium, CLXXXVI, 1352 , 1365 , 1403 , 1405 . 3. Epistola ad Alexandrum III papam de martyrio S. Thomae, CC, 1447 .
@@ -2337,7 +2336,7 @@ THEODORICUS, abbas S. Huberti Andaginensis, circa an. 1107. Epistola ad Leodiens
 THEODORICUS, Lotharingiae dux, an. 1115. Epistola ad Paschalem papam II de cella Castiniacensi, CLXIII, 468 .
 
 
-[0646] {#pl.218.0646}
+[646] {#pl.218.646}
 THEODORICUS, monachus, an. inc. Vita sanctae Hildegardis abbatissae, CXCVII, 92 .
 THEODORITUS, episcopus Lignidensis, saec. VI. Epistola ad Hormisdam papam cui gratulatur de unione Ecclesiarum, LXIII, 452 .
 THEODORUS MOPSUESTENUS, an. 458. Excerpta Theodori Mopsuesteni, XLVIII, 1052 .
@@ -2364,7 +2363,7 @@ THIOFRIDUS, abbas Efternacensis, an. 1108. 1. Flores epitaphii sanctorum, libri 
 THOMAS, Eboracensis episc., an. 1100. 1. Epitaphium Guillelmi regis. 2. Epistola II ad Lanfrancum Cantuar. archiep. 3. Epistola ad archiepiscopos et episcopos per Angliam constitutos de sanitate sibi coelitus restituta, CLV, 1625 ; CXLIX, 1271; CL, 518 .
 
 
-[0647] {#pl.218.0647}
+[647] {#pl.218.647}
 THOMAS (S.), Cantuariensis archiepisc. et martyr., an. 1170. Epistolae CXCVII, ad Alexandrum papam XXVIII, ad cardinales XLIV, ad Cantuarienses XXI, ad Rogerium Eboracensem archiepiscopum epistolae II, ad Conradum Moguntinum archiepiscopum epistolae VI, ad episcopos varios et clericos epistolae LXXIV, ad reges et laicos epistolae XXI, CXC, 436 .
 THOMAS, Cisterciensis abbas, an. 1200. Commentarium in Cantica canticorum, libri XII, CCVI, 9 .
 THOMAS, monachus de Radolio, an. 1200. Vita Petri abbatis Claraevallis, CCIX, 1008.
@@ -2397,7 +2396,7 @@ UNALDUS, abbas Moisiacensis, an. 1073. Testamentum Unaldi de decimationibus a va
 UNIBERTUS, Lugdunensis archiep., saec. XII. Epistola ad Sugerium de colloquio Carnoti ad subveniendum Orientali Ecclesiae indicto, CLXXXVI, 1411 .
 
 
-[0648] {#pl.218.0648}
+[648] {#pl.218.648}
 URANIUS, presbyter, an. 432. Epistola ad Pacatum de obitu S. Paulini Nolani, LIII, 859.
 URBANUS I (S.), papa et martyr, an. 222. Decreta de communi vita et oblatione fidelium, CXXX, 138 .
 URBANUS II, papa, an. 1099. 1. Epistolae et privilegia CCCIV. 2. Sermones III, sermo post consecrationem ecclesiae Cluniacensis, oratio ad Yvonem consecratum, orationes in concilio Claromontano habitae de expeditione Hierosolymitana. 3. Epitaphium Simonis comitis Crespeiensis scriptum in pyramide ejusdem, CLI, 284 .
@@ -2426,7 +2425,7 @@ VASO, Leodiensis episcopus, an. 1048. 1. Epistolae IV ad Joannem praepositum Leo
 VENANTIUS FORTUNATUS. Vide FORTUNATUS.
 
 
-[0649] {#pl.218.0649}
+[649] {#pl.218.649}
 VERANUS, episcopus Gallus, an. 453. Epistola ad S. Leonem papam pro accepta ejus ad Flavianum epistola, LIV, 887 .
 VERANUS (S.), Lugdunensis episcopus, an. 586. Sententia de castitate sacerdotum, LXXII, 700 .
 VERUS, episc. Ruthenensis, an. 656. Epistolae II ad S. Desiderium Cadurcensem episcopum, LXXXVII, 474 , 263 , 265 ; LXXX, 445 .
@@ -2452,7 +2451,7 @@ VIGILIUS, diaconus, an. 430. Regula monachorum quae vulgo dicitur Regula Orienta
 VIGILIUS, Tapsensis episcopus, an. 518. 1. Contra Eutychetem libri V. 2. Contra Arianos dialogus Athanasio, Ario et Probo judice interlocutoribus. 3. Contra Arianos, Sabellianos dialogus, etc. Athanasio, Ario, Sabellio, Photino et Probo judice interlocutoribus. 4. De Trinitate libri XII, quos edidit sub nomine S. Athanasii, episcopi Alexandrini. 5. Contra Marivadum Arianum diaconum sub nomine Idacii Clari contra Varimadum. 6. Contra Palladium Arianum libri II. 7. Tractatus de fide Nicaena adversus Arianos, LXII, 94 .
 
 
-[0650] {#pl.218.0650}
+[650] {#pl.218.650}
 VIGILIUS, papa, an. 555. 1. Epistolae XVI, ad Eutherium cujus consultationibus respondet, ad Caesarium Arelatensem de incestuosis nuptiis Theodeberti regis, ad Justinianum de Anthimo ejusque collegis haereticis anathematis sententia percussis, ad Mennam quem gratulatur haereticis damnatis sanctas quatuor universales synodos amplecti, ad Auxanium Arelatensem cui differt usum pallii quem postulabat, ad eumdem de cognoscenda causa Praetextati episcopi, ad episcopos Galliae de Auxanio Arelatensi vicario sedis apostolicae constituto, ad Aurelianum Arelatensem cui post obitum Auxanii vices suas in Gallia delegat, ad universam ecclesiam, exponit causas secessus sui ad S. Euphemiam, etc., LXIX, 9 seq. 2. Constitutum de tribus capitulis, ibid., 67 . 3. Decretalis Epistola pro confirmatione quintae synodi oecumenicae, ibid., 121 . 4. Constitutum pro damnatione trium Capitulorum, LXIX, 144 .
 VIGILIUS, Autissiodorensis episcopus, an. 670. Charta pro monasterio B. Mariae extra muros Autissiodori condito, LXXXVIII, 1193 .
 VINCENTIUS (S.), Lirinensis, an. 440. Commonitoria II pro catholicae fidei antiquitate et universitate adversus profanas omnium haereticorum novitates, L. 637.
@@ -2474,7 +2473,7 @@ W
 WALAFRIDUS STRABUS, Fuldensis monachus, an. 849. 1. Glossa ordinaria in libros Veteris Testamenti. 2. Glossa ordinaria in libros Novi Testamenti. 3. Expositio in viginti primos psalmos. 4. Epitome commentariorum Rabani in Leviticum. 5. Homilia in initium Evangelii S. Matthaei. 6. Expositio in Evangelia Marci, Lucae, Joannis. 7. Picturae historiarum Novi Testamenti. 8. De ecclesiasticarum rerum exordiis et incrementis liber unus, ad Regnibertum episcopum. 9. De subversione Jerusalem. 10. Vita S. Galii abbatis in Alamannia. 11. Vita S. Athmari abbatis San-Gallensis. 12. Vita S. Blaitmaici abbatis Hiiensis et martyris. 13. Vita metrica S. Mammae monachi. 14. De visionibus Wettini, 1000 versus circiter. 15. Versus de singulis festivitatibus anni. 16. Hymnus de Natali Domini. 17. Hymnus de Agaunensibus martyribus. 18. De Maria Virgine. 19. Versus in Aquisgrani palatio editi, 20. Poemata de diversis. 21. Hortulus ad Grimaldum, monasterii S. Galli abbatem. 22. Vita metrica S. Leodegarii episcopi et martyris Walafrido Strabo a nonnullis adscripta, CXIII-CXIV.
 
 
-[0651] {#pl.218.0651}
+[651] {#pl.218.651}
 WALBERTUS, abbas de Esrom in Dania circ., an. 1178. Diploma pro monachis de Paraclito, CCIX, 752 .
 WALDRAMMUS, Argentinensis episcopus, an. 920. Carmina Waldrammi ad Salomonem episcopum, CXXXII, 572 , 573; LXXXVII, 44 .
 WALPRANDUS, Lucensis episcopus, an. 739. Testamentum Walprandi, LXXXVII, 1405 .
@@ -2500,7 +2499,7 @@ WIBOLDUS, Cameracensis episcopus, an. 965. Ludus clericalis, CXXXIV, 1008 .
 WICARDUS, abbas, Indensis prope Aquisgranum, saec. IX. Epistola ad Frotharium Tullensem episcopum, CVI, 872 .
 
 
-[0652] {#pl.218.0652}
+[652] {#pl.218.652}
 WICBERTUS, abbas, an. 756. Epistolae II, ad Lullum Mogunt. episc., XCVI, 836 , 842 .
 WICBODUS, auctor inc., 790. Liber quaestionum super librum Genesis ex dictis SS. Patrum Augustini, Gregorii, Hieronymi, Ambrosii, Hilarii, Isidori, Eucherii et Junilii, XCVI, 1102.
 WICMANNUS, archiepisc. Magdeburg., an. 1156. Epistolae IV, ad Philippum Osnabrugensem episcopum de objectis Wibaldi abbatis, ad Wibaldum abbatem de Philippo Osnabrugensi episcopo, ad Adrianum papam de episcopo Osnabrugensi et abbate Corbeiensi, CLXXXIX, 1441 , 1442 , 1446 .
@@ -2530,7 +2529,7 @@ WILLELMUS de Buris. saec. XII. Privilegium de dono duorum Casalium, Gebub et Hel
 WILLELMUS, Malmesburiensis monachus, an. 1143. 1. Gesta regum Anglorum 2. Historiae Novellae, libri III. 3. De gestis Pontificum Anglorum, libri V. 4. Liber de antiquitate Glastoniensis ecclesiae. 5. De vita sancti Wulstani episcopi Wigorniensis, libri III. 6. Epistola ad Petrum monachum de vita et scriptis Joannis Scoti (Erigenae). 7. Excerpta ex abbreviatione Amalarii, CLXXIX, 940.
 
 
-[0653] {#pl.218.0653}
+[653] {#pl.218.653}
 WILLELMUS, comes Nivernensis, saec. XII. Epistolae III ad Sugerium, CLXXXVI, 1382 , 1406 , 1407 .
 WILLELMUS, Petragoric. episc., an. 1121, donatio ecclesiae S. Theodori de Recaboucort Cluniaco et Pontio abbati, CLXVI, 851 .
 WILLELMUS, prior S. Sepulcri, patriarcha Jerusal., saec. XII, Litterae et privilegia, CLV, 1111 , 1117 , 1130.
@@ -2560,7 +2559,7 @@ WITGERUS, presbyter, saec. XI. Genealogia comitum Flandriae, CCIX, 928 .
 WLFAIUS, monachus, saec. IX. Additamentum metricum ad vitam sancti Amandi, CXXI, 966 .
 
 
-[0654] {#pl.218.0654}
+[654] {#pl.218.654}
 WOLBERO, abbas S. Pantaleonis Coloniensis ordinis S. Benedicti, an. 1167. Commentaria vetustissima et profundissima super Canticum canticorum Salomonis in IV libros distributa, CXCV, 1001, 1018 . Epistola ad Sugerium, CLXXXVI, 1401 .
 WOLFHARDUS, presbyter Hasenrietanus, an. 898. 1. De vita sanctae Walpurgis abbatissae Heidenheimensis in Germania, libri IV. 2. Praefationes in libros suos duodecim de actis sanctorum ad Erchanpoldum episcopum Eistettensem. 3. Carmen de sancta Walpurge, CXXIX, 866 .
 WOLFEO, Constantiensis episcopus, an. 817. Epistola ad Bernaltum Argentariensem, pro Annone clerico, ut in parochia manere et ad sacros ordines promoveri possit, CXXIX, 1389 .
@@ -2589,7 +2588,7 @@ ZOSIMUS, papa, an. 417. Epistolae et decreta XVI, ad episcopos Galliae de privil
 ### AUCTORES ANONYMI.
 
 
-[0655] {#pl.218.0655}
+[655] {#pl.218.655}
 AUCTORES ANONYMI.
 Saec. III. Auctor incertus de Marcionis antithesibus, II, 1077 . De judicio Domini, ibid., 1089 . Genesis, ib., 1097 . 1101 , de Jona et Ninive, ib., 1107 . De ligno vitae, ib., 1113.
 Anonymi liber de rebaptismate, III, 1183 .
@@ -2625,7 +2624,7 @@ Anonymus auctor, Expositio Missae Romanae, XCVI, 1481
 Monachi Sangallensis liber de gestis Caroli Magni, XCVIII, 1371 .
 
 
-[0656] {#pl.218.0656}
+[656] {#pl.218.656}
 Genealogia Caroli Magni auctore anonymo, XCVIII, 1409 .
 Incerti auctoris carmen de Carolo Magno et Leonis papae adventu ad eumdem Carolum, XCVIII, 1433 .
 Poetae Saxonis annalium de gestis B. Caroli Magni, libri V, XCIX, 683.

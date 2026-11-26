@@ -1,17 +1,17 @@
 ---
-id: pl.134.6531
-sigla: pl.134.inquiry
+id: pl.134.6531.la
+work: pl.134.6531
 title: "Inquiry"
-work: "Inquiry"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134–1002C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6531.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Inquiry
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 134  
 **Columns**: 134–1002C  
-
 [134] {#pl.134.134}
 Disquisitio
 DE S. ARBOGASTO MABILLONII DISQUISITIO BREVIS.

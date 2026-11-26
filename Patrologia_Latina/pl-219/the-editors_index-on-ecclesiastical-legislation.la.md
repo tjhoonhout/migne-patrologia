@@ -1,17 +1,17 @@
 ---
-id: pl.219.4029
-sigla: pl.219.index-on-ecclesiastical-legislation
+id: pl.219.4029.la
+work: pl.219.4029
 title: "Index on ecclesiastical legislation"
-work: "Index on ecclesiastical legislation"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4029.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on ecclesiastical legislation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index de legislatione ecclesiastica
 CXIV. INDEX DE LEGISLATIONE ECCLESIASTICA ET MONASTICA, ORDINE RERUM ALPHABETICO REFERENS OMNES LEGES, DECRETA ET DECISIONES QUAE AD RELIGIONEM ET AD VITAM ECCLESIASTICAM SPECTANT.

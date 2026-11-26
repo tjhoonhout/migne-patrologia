@@ -1,17 +1,17 @@
 ---
-id: pl.167.5112
-sigla: pl.167.apology
+id: pl.167.5112.la
+work: pl.167.5112
 title: "Apology"
-work: "Apology"
 creator: "Gabriel Gerberon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 167"
+authority-type: father
+edition: "PL 167"
 columns: "167"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5112.xml)"
 status: current
-anchors: "sigla.reference — {#pl.167.colN}"
+anchors: "migne-column — {#pl.167.colN}"
 ---
 
 # Apology
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.167.colN}"
 **Author**: Gabriel Gerberon  
 **Series**: PL 167  
 **Columns**: 167  
-
 [167] {#pl.167.167}
 Apologia
 APOLOGIA PRO R. D. D. RUPERTO ABBATE TUITIENSI In qua de eucharistica veritate eum catholice sensisse et scripsisse demonstrat vindex FR. GABRIEL GERBERON ASCETA BENEDICTINUS IN CONGREGATIONE SANCTI MAURI. Mendaces ostendit qui maculaverunt illum ( Sap. X.)
@@ -27,232 +26,232 @@ APOLOGIA PRO R. D. D. RUPERTO ABBATE TUITIENSI In qua de eucharistica veritate e
 ### PROLOQUIUM.
 
 
-[0023] {#pl.167.0023}
+[23] {#pl.167.23}
 PROLOQUIUM.
 Scriptorum sors illa est censurae legentium subjici, quorum quamplurimi ex affectu judicantes vim auctoribus inferunt, ut illorum verba in suos sensus pertrahant; plures legunt ut dente invido proscindant; alii nequidem intelligere sufficientes quae perlegunt, non tamen sine censura dimittunt auctorem.
 
 
-[0023C] {#pl.167.0023c}
+[23C] {#pl.167.23c}
 Sors illa sane dura est; sed durior haec quae doctorem catholicum saepius traducit, ut qui nihil nisi catholicum sapit, haereticus audiat; et qui veritati semper studuit, erroris doctor habeatur.
 Durissima haec sors qua quis vel invitus ad partes haereticorum distrahitur, ut haereticis favisse credatur, aut in eorum iisse sententias; et quasi a suis defecisset, transiissetque ad alienos, a suis deseritur, ut nec apud fratres patronum inveniat aut vindicem.
 Haec sors durissima Ruperti est, qui nec dum viveret invidiam fugere potuit; quae quod laudem habet, acrius insequitur; multas ipse in epistola ad Cunonem abbatem S. Michaelis Syngebergensis conqueritur, sui esse nominis invidos qui non solum dictis, ut ait, sed et factis in eis fremuissent; nisi omni alio praesidio deficiente, Christus ipsi adfuisset, et per Berengarium abbatem Sancti Laurentii in publico monte Leodii ipsum Cunonis abbatis commisisset fidei, tanquam pupillum tutori.
 
 
-[0024C] {#pl.167.0024c}
+[24C] {#pl.167.24c}
 Plerique enim, ut ipse ad eumdem jam episcopum in prologo ad librum De gloria Filii hominis scribit, ipsius opera sic legebant, ut ei insidiarentur.
 Quae tandem Ruperto et a doctoribus et ab indoctis exprobrata fuerint, nosse vis? ex ipso disce, qui ut se suaque scripta ab istorum vindicaret calumniis, eorum mendacia et haereses redarguens scripsit Apologeticum, qui liber primus est ex quatuor quos in aliquot Regulae S. Benedicti capita composuit. Isto enim in libro qui fuerint adversarii, et quas ei struxerunt insidias, sic exponit:
 « Floriani, a Florino nominati, dixerunt Deum creasse mala, et ipsa quae virtuti sunt contraria. Magistri autem magni ac praeceptores nominati, praeclara totius Franciae lumina, quorum ad auditum ex cunctis fere provinciis examina discipulorum festinabant, sententiam illam de voluntate Dei emisisse, atque constanter defendere ferebantur; et idcirco quidquid dixerim ego, non solum non audiebatur, verum etiam tanquam stultum contemnebatur. Ita erant adversarii vel esse videbantur sibi auctoritate illorum freti, ut putabant, irrefragabili, ac si angelus de coelo locutus fuisset eis. Et quidem sapientiores utcunque tolerabiles in dicendo fuerint, sed de indocto scholarum popello favente adversariis veluti clericis contra monachum, veluti magistris contra indoctum, quid dicam? in eorum canticum versus sum, et factus sum eis in proverbium. Ego autem omne canticum eorum omnemque despectum dura fronte contemnens, fui in Francia solus vili asello residens, uno tantum puero comitatus, ad conflictum contra tales quibus adesse os et ingenium, et magnam tam officii quam magisterii dignitatem noveram, nec defuturum, quod et factum est, ut magistrorum pariter et discipulorum coetus non parvus conveniret exercitus ad me audiendum, ad me convincendum. Iliud autem mirum videtur, quod me ingrediente civitatem, jam dictorum alter et praecipuus magistrorum ultimum trahens spiritum, statim post ingressum meum vitam finivit; alter, quocum acerbum habui conflictum, nescio an integrum annum supervixerit. Ex tunc cessavit illius disceptationis virus; sed illi, contra quos primum certamen habui, diu pristinum quod in me conceperant, tenuerunt odium, ut veraciter dicere possim, oderant eum, nec poterant ei quidquam pacifice loqui, » etc.
 
 
-[0025B] {#pl.167.0025b}
+[25B] {#pl.167.25b}
 Ista Ruperti satis sint, ut quos in prioribus studiis sustinuerit adversarios noverint singuli. Quam mala autem fide, quanta vel invidia, vel inscitia, Ruperti adhuc viventis scripta evolventes in sensus alienos detorserint, et non intellecta damnaverint, ex tribus accipe, quae in Ruperti doctrina arguere multa sui sensus temeritate ausi sunt.
 
 
-[0025C] {#pl.167.0025c}
+[25C] {#pl.167.25c}
 Primum Rupertus in suo Apologetico sic profert: « Unus vir bonae conscientiae, sed novae conversionis, magni nominis, sed dubiae opinionis; jam praelatus et praedicator, sed fere nunquam subditus, sive auditor, familiariter a me, quasi pro studio legendi, praestari sibi rogavit aliquid de meis opusculis, et praestiti illi opusculum (De divinis officiis). Accepit, abiit, legit quantum et quandiu voluit, et post multos dies librum remisit, nihil dicens aut rogans boni sive mali. Cum ecce post dies complures audio, et a multis mihi nuntiatur, et ab exteris quoque civitatibus fratres eruditi mittuntur ad me interrogandum, utrum verum esset, an non, quod de me fama longe lateque disperserat, scilicet me dixisse, me scripsisse Spiritum sanctum de Maria Virgine esse incarnatum. Exhorrui, fateor, tantumque conscientiae munitus clypeo, quaerebam diligenter quisnam hujusce rumoris existeret auctor. Quid multa? diu quaesitum, tandemque per quosdam consortes nostros mihi compertum est auctorem criminis, imo falsae criminationis hujus illum esse quem dixi, et ex lectione libri quem commodaveram illi, male occupatum fuisse istud de verbis hujusmodi in officio quartae Dominicae adventus Domini: « Investigare enim quis potest quomodo corporatur Verbum, quomodo summus, et vivificator Spiritus intra uterum Matris animatur, quomodo is qui initium non habet, et exstitit, et concipitur? Sed quid a facie Verbi hujus ille parturivit? Quomodo pauperem ostendisse credidit? quomodo subvertere voluit? Librum proclamavit haereticum, flammis exurendum; et hoc in medio imperitorum, qui sequebantur et audiebant illum; et ut solent hujusmodi homines, in divinis ac profanis rebus, majorem pene quam litterati ostendere animum, libro nimium infensi, eum et rapere festinabant ad comburendum. »
 
 
-[0026A] {#pl.167.0026a}
+[26A] {#pl.167.26a}
 Ad haec quis non exclamaverit, O caeca invidia, o invida caecitas, quae non Rupertum, sed in Ruperto Gregorium Magnum proclamat haereticum, quae verba haec reputans ipsius, cum tamen Gregorii sint, ut haeretica damnat! Qui Verbum Spiritum summum et vivificatorem animari scribit, et stupet, quid quaeso, haereticum aut scribit aut docet? Qui Verbum adorat tanquam Spiritum summum, quid sentit nisi catholicum? Sed vero qui legens Verbum Spiritum summum et vivificatorem animari, et dicit scriptum se legisse tertiam summae Trinitatis personam incarnari, quid nisi calumniam dixit, et suam vel inscitiam prodidit vel invidiam?
 
 
-[0026B] {#pl.167.0026b}
+[26B] {#pl.167.26b}
 Alterum, quo tanquam haeretica labe Rupertum inficere voluerunt, illud est, quod dixerit de tenebris creatos esse angelos; quod tamen Rupertus ut canonicis Scripturis, et sancti Augustini libro secundo (De civitate) consonum intrepidus defendit. Tertio Rupertum carpere audaciori praesumpserunt animo, quod novo, ut ipsis videbatur, sensu scripserit Christum in Coena corpus suum non porrexisse Judae, qui ante hujusce sacramenti consecrationem exierat. Et quidem Christum Judae proditori corpus suum dedisse, eis ex beati Augustini auctoritate in promptu erat asserere.
 
 
-[0026C] {#pl.167.0026c}
+[26C] {#pl.167.26c}
 Cujus argumenti necessitas Rupertum adegit ut diceret non esse per omnia Augustino confitendum sicut libris canonicis, ita ut, ubi sancti doctores, qui utique in fide concordes sunt, in aliqua sententia discrepant, non liceat illi tanquam magistro aurem praebere consentientem, cujus cognoverit sententiam magis Scripturae canonicae testimonio roboratam. Atque illi, ut habet circa finem Apologetici sui, ipsum ex hoc diffamare coeperunt tanquam haereticum. At quem sancti Augustini judicium compressisse videbatur, erexit sancti Hilarii auctoritas, cujus est illa Ruperti sententia; quamvis dum ista scriberet, se cum sancto Hilario in his sentire nesciret.
 
 
-[0026D] {#pl.167.0026d}
+[26D] {#pl.167.26d}
 Ex tribus his satis superque, ut arbitror, habes demonstratum quanta invidia infensi Ruperto quidquid ipsis non saperet, in scriptis ipsius temere damnarunt, adeo ut sensum illius, vel etiam apertum, et aperte catholicum traducere, et haereticum judicare non dubitarint.
 Haec Rupertus sustinuit, nec tamen his cessit. Duriora vero post mortem patitur, dum ab haereticis Sacramentariis in eorum partes violenter distractus, non solum a suis non vindicatur, sed quasi haereticas partes tenuisset, damnatur iniquius.
 At ego infimus licet omnium, ubi doctrina magistrum, professione Patrem, durissima haec injuste ferentem et inultum sensi, quidquid in me virium est, in ipsius defensionem omnium justissimam exerere firmus statui
 
 
-[0027A] {#pl.167.0027a}
+[27A] {#pl.167.27a}
 Nec Deus huic causae deerit, ad quam suscipiendam dat stimulos charitas, ad quam defendendam arma dat veritas, et justitia spondet praesidium. Deo ergo dante animos, qui charitas est; favente Christo, qui est veritas; et ipso praeside qui justitia est, Rupertum multae doctrinae, altae humilitatis summaeque pietatis magistrum, Germaniae decus, ordinis Benedictini gloriam, et prae caeteris veritatis eucharisticae patronum ab iis erroribus, quos adversus eucharistiam Wiclefistis, Lutheranis et Calvinistis praecinisse a nonnullis dicitur, pro viribus conabor asserere.
 
 
-[0027B] {#pl.167.0027b}
+[27B] {#pl.167.27b}
 Equidem scio quamplurimos, qui errores defendi putant dum eos quibus imponuntur audiunt vindicari, genus hoc dissertationis iniquiori animo ferre, quasi non tam in scriptoris quam in erroris cedat patrocinium.
 Verum quam injusta sit ista expostulatio judicet quisquis non sero sapiens mature novit catholici alicujus scriptoris ab errore vindicias summam esse erroris exsecrationem; et proinde errorem non asseri, sed maxime damnari, dum scriptor catholicus ab errore vindicandus suscipitur.
 Sed et qui prudens intelligit eum de calumnia teneri, qui dum audit crimen inferri gloriae fratris, quem novit insontem, ignavus silet, is iniquam prorsus reputabit istam, zelum forte, sed non scientiam habentis, expostulationem: et qui humanioris esse officii didicit injuriam ab altero propulsare, inofficiosam omnino hujusmodi ducet obmurmurantium querelam. Ipsam non solum aequitatem laedit, et offendit officium, sed et veritatem premit, suos ei patronos proripiens; vel saltem fidei scindit unitatem, catholicos Patres ab Ecclesiae sensu et proinde sinu divelli non prohibens.
 
 
-[0027C] {#pl.167.0027c}
+[27C] {#pl.167.27c}
 Nonne purior Christianorum innocentia sorduisset, infidelium labefactata dicteriis, ni Justini, Minutii, Tertulliani et aliorum Apologeticis vindicata fuisset? Nonne Dionysius Alexandrinus pro fide catholica adversus Sabellianorum haereses pugnans in partes Arii trahebatur, nisi Athanasius sedem ipsius et fidem tenens ipsum a fide catholica nusquam devium strenuus defendisset? Nonne et Gregorius Thaumaturgus Arianae perfidiae famam habuisset, ni Basilius suis pro eo vindiciis falsum istud nomen delevisset? Nonne et Cyrilli Alexandrini fides cum Eutychianis dogmatibus damnata fuisset, nisi ipsum asseruissent qui Nestorii commenta damnarunt? Nonne et ipse Augustinus praedestinatianam haeresim condere, et Christi gratiam statuendo hominum avertere libertatem, a viris alioquin piis et eruditis ferebatur, ni Prosper huic sancto doctori a Semipelagianis objecta dissolvisset, ipse sui magistri patronus? Adeo veritas, non secus ac virtus, sicut sine adversario aut latet aut marcescit, sic sine patrono deficit, qui saepius et ipse alterius indiget patrocinio, ut qui pro veritate stetit, non contra veritatem pugnasse credatur.
 
 
-[0028A] {#pl.167.0028a}
+[28A] {#pl.167.28a}
 Spreta igitur ista minus vero studentium expostulatione, eo veritatis studio, ea officii ratione, et ea aequitatis lege, qua Prosper Augustinum, plurimi Cyrillum, Basilius Gregorium, Athanasius Dionysium, Tertullianus, Minutius et Justinus mores fidelium vindicarunt, ego Ruperti Tuitiensis abbatis fidem de corpore et sanguine Christi in altaris sacramento, cujus acerrimus propugnator exstitit, defensurus accedo. Et ne temere et sine ordine procedam, in prima parte proferam opera quae a Ruperto composita sunt, quo spiritu Rupertus ea conscripsit, et quo Scripturam sacram interpretatus est. In altera parte exponam quatuor qui ipsi ascribuntur errores; figurativae scilicet duntaxat praesentiae corporis et sanguinis Christi in sacramento, quam Wiclefistae docuerunt: manducationis per fidem, quam in aliquo sensu docent Calvinistae; impanationis, quam tenent Lutherani, et unionis hypostaticae panis et vini cum Verbo, cui vix ullus suffragatus est. Dehinc Rupertum a primo ex illis erroribus vindicabo, tum a secundo errore asseram; postea a tertio defendam; postremo a quarto Rupertum prorsus alienum demonstrabo.
 
 
-[0028C] {#pl.167.0028c}
+[28C] {#pl.167.28c}
 Si cui autem historicae quam dogmaticae concertationes minus placent, et ei gravis aut minus opportuna videtur inducta Ruperti Operum crisis, quam tamen ex celebri inter ipsos theologos contentione de auctore librorum De divinis officiis, quorum maxime testimonio causa Ruperti agitur, hic duximus praemittendam, eam facilis dimittat.
 Lectorem hic etiam monitum velim me non mea, sed ordinis totius vel magis Ecclesiae voce Rupertum titulo sanctitatis insignitum nonnunquam eo in opere pronuntiare, quippe quem sanctitatis merito miraculorumque virtute fulgentem in sanctorum catalogis auctores probati scribunt 1 . Itaque absit a nomine invidia.
 
 ### SYNOPSIS APOLOGIAE PRO RUPERTO ABBATE TUITIENSI.
 
 
-[0028D] {#pl.167.0028d}
+[28D] {#pl.167.28d}
 SYNOPSIS APOLOGIAE PRO RUPERTO ABBATE TUITIENSI.
 
 
-[0029] {#pl.167.0029}
+[29] {#pl.167.29}
 Rupertus is seu Robertus, cujus Apologiam scribo, in coenobio S. Laurentii in publico Monte Leodii, seu, ut aliis placet, Leodici, sub Berengario abbate S. P. N. B. Regulae sese mancipavit. Ibi cum religiose pietatis exercitiis et sacrae doctrinae studiis totum se daret, in abbatem monasterii Tuitiensis, seu Divitensis ad Rhenum e regione Coloniae Agrippinae assumptus est. Floruit ad annum reparatae salutis millesimum centesimum tricesimum quintum, quo plenus meritis aeternos beatae vitae fructus apprehendit. Sancti illius abbatis Apologiam duas in partes sic distribuo.
 
 
-[0029A] {#pl.167.0029a}
+[29A] {#pl.167.29a}
 Pars prima crisim habet Ruperti Operum. Pars altera ipsum ab imputatis erroribus vindicat.
 In parte I quos libros, quo ordine et qua aetate Rupertus scripserit studiosis ostendo; et perfectum lucubrationum illius elenchum exhibeo.
 
 
-[0029B] {#pl.167.0029b}
+[29B] {#pl.167.29b}
 Ex quo deinde diversi sancti illius doctoris Operum a pluribus, et ab ipsomet editi catalogi emendantur: tres videlicet, quos ipse Rupertus conscripsit; unus quem Trithemius dedit; unus quem Reynerus composuit; unus quem Sixtus Senensis construxit; unus quem Bellarminus adduxit; unus quem Centuriatores posuerunt, et unus quem in editione ultima Parisiensi legimus: quibus adjungi possunt a Possevino in Apparatu, a Valerio Andrea in Bibliothaeca Belgica, a P. Labbe in lib. De script. eccles. et ab aliis Ruperti librorum editi census ex accuratissimo, quem ibi damus, pariter corrigendi.
 Ibi etiam aliquos venerabilis Ruperti libros in excusis desiderari lugemus, nempe libellum De diversis Scripturarum sententiis, libellum solutae Orationis, De statu coenobii S. Laurentii in Monte Leodii, etc. Carmen Saphicum de eodem. Vitam S. Augustini. Vitam S. Odilae virginis. Cantus de SS. Theobaldo martyre, Goare et Severo confessoribus. In libros Regum, de rege David. Annulum, seu Dialogum Christiani et Judaei. Epistolam Meditatus, ex editione Coloniensii, in qua Commentariis in Joannis Evangelium praefigitur, aliis editionibus esse restituendam ibidem monemus.
 
 
-[0029C] {#pl.167.0029c}
+[29C] {#pl.167.29c}
 Sed et ibi quod minus vere Bellarminus dixerit Ruperti Opera quadringentis circiter annis sine honore et luce jacuisse in tenebris oblivionis, et ejus errores in causa fuisse cur per id temporis latuerint, paucis sed certis demonstro
 
 
-[0029D] {#pl.167.0029d}
+[29D] {#pl.167.29d}
 Post haec celebrem de auctore librorum De divinis officiis controversiam agito. Valeramnum, sive Attembergensem sive Numburgensem, cui Waldensis, Alanus, Vasques et aliqui alii opus istud adjudicarunt, ab omni jure dejicio; et uni Ruperto Tuitiensi abbati pluribus titulis certum assero.
 
 
-[0030A] {#pl.167.0030a}
+[30A] {#pl.167.30a}
 Nec enim epistolam, « Lego et relego, » etc., ab Anselmo scriptam esse probatum ducimus a Joanne Picardo et a Theophilo Raynaldo, sed magis a Guillelmo S. Theodorici missam habemus; non ad aliquem ex pluribus Valeramnis quos induximus circa Anselmi et Ruperti tempora, sed ad Rupertum Sancti Laurentii Leodicensis ea aetate coenobitam. Nec Joannes Parisiensis ord. Praed, qui circa annum 1304 de modo quo Christi corpus est in sacramento scripsit determinationem, quam de integro legi, ullam habet Valeramni alicujus mentionem, ut Vasques finxit; sed duntaxat praedictam epistolam Anselmi nomine sibi proponit.
 
 
-[0030B] {#pl.167.0030b}
+[30B] {#pl.167.30b}
 Primam hanc Apologiae partem claudimus divinis illustrationibus, quibus desuper infusam Scripturae sacrae intelligentiam. Rupertus obtinuit. Non quod tamen obtusioris fuisset ingenii; id enim nullius fidei commentum esse eorum qui minus accurate de Ruperto scripserunt, indicamus.
 Alteram Apologiae partem exordior ab errorum enumeratione quos critici ex heterodoxis M. Claudius, Albertinus, etc., et ex Catholicis Bellarminus, Vasquez et alii Ruperto Tuitiensi iniquius affixere: umbraticam scilicet seu figurativam duntaxat corporis et sanguinis Christi in altaris sacramento praesentiam. Veram corporis Christi in mensa Dominica manducationem solummodo per fidem corporis Christi impanationem, et tandem panis et vini hypostaticam cum Verbo Patris unionem.
 
 
-[0030C] {#pl.167.0030c}
+[30C] {#pl.167.30c}
 His expositis nostrum Tuitiensem ab omni generatim contra eucharistiae veritates errore liberum probo; tum ex illustrium scriptorum testimoniis, quibus Ruperti fidem et eruditionem, omni remota cujuscunque erroris suspicione, celebrarunt; et prae omnibus Joannis Coclaei, qui Lutheranorum impugnator acerrimus, ea Ruperti opera hisce temporibus, quibus in eucharistiae mysterium vehementius invehebantur, non misisset in publicum nec laudasset, quae Lutheranorum aut Calvinianorum praedocuissent errores.
 Tum ex eo quod in Rupertum frementes aemuli qui ejus scripta legebant, ut eum in sermone caperent, nullius ex istis erroribus eum uspiam insimularunt: ea licet tempestate de eucharistiae sacramento ardentiores et curiosiores moverentur disputationes; quae vel levissimam erroris umbram, si quae in Ruperti scriptis deprehensa fuisset, diligenter excussissent.
 
 
-[0031A] {#pl.167.0031a}
+[31A] {#pl.167.31a}
 Postea explicitius ab unoqueque hujusmodi errorum Rupertum vindico. Unde in sequenti dissertatione,
 Rupertum nusquam sensisse aut docuisse in eucharistia non esse corporis et sanguinis Christi nisi figuram; imo hunc errorem impugnasse et realem corporis et sanguinis Christi existentiam sub panis et vini speciebus adversus Berengarianos propugnasse, invictissime demonstro.
 Primo ex ipsis Ruperti operibus, nempe ex libris De divinis officiis, in quibus hunc errorem deprehendere sibi ipsi videntur. Eo enim in opere exponens illud ferebatur in manibus suis, Rupertus astruit corporis et sanguinis veritatem in altaris sacramento; quod multa pietate ibi vocat testimonium humilitatis et charitatis.
 
 
-[0031B] {#pl.167.0031b}
+[31B] {#pl.167.31b}
 Ibi etiam a prioris Testamenti figuris tanquam a signo rei veritatem discernens Tuitiensis expressissime ponit quod Christus in Veteri Testamento promissus et praesignatus hic praesentialiter exhibeatur NON IN UMBRA, SED IN VERITATE, NON IN FIGURA, SED IN RE; ibi et eos objurgat qui adversus corporis et sanguinis Christi in altari veritatem obmurmurantes dicebant: Quomodo est?
 Ibi docet quod Christus eo Testamento consignat suis haeredibus thesaurum corporis et sanguinis sui, etc.
 Quod sacerdos cum dicit: Pax Domini, etc., hostiae particulam sacro sanguine demersam immergit. Quod cruce salutata duo presbyteri deferunt ad altare corpus Dominicum, corpus Domini. Quod sanguis ille quem sumimus, ad Deum de ore nostro clamat. Quod per cibum corporis et potum sanguinis sui Christus procurat vitam et incolumitatem animabus filiorum. Quae profecto nec Berengariani, nec Wiclefistae, nec Calviniani dicerent.
 
 
-[0031C] {#pl.167.0031c}
+[31C] {#pl.167.31c}
 Secundo ex aliis Ruperti libris catholicam de corporis et sanguinis Christi veritate sub panis et vini speciebus, illius fidem vindico.
 Ex libro sexto in caput VI Joannis, ubi Rupertus Umbraticorum exponit errorem, quo panem et vinum Christi corpus et sanguinem in altari non magis esse profitebantur quam fuit manna quod comedit populus Judaeorum, et aquam quam de petra eductam non solus populus sed et jumenta biberunt.
 
 
-[0031D] {#pl.167.0031d}
+[31D] {#pl.167.31d}
 Ubi Tuitiensis explicat illud Apostoli: Omnes eamdem escam spiritalem manducaverunt, et omnes eumdem potum spiritalem biberunt; et haec omnia in figuris contigisse declarat, simulque decernit quod figura nusquam valet, idem quod ipsa res quam figurat, sicut umbra non est idem quod ipsa rei vel corporis substantia.
 Ubi illud Augustini dicentis haec Christi verba: Nisi manducaveritis carnem Filii hominis, etc., esse figuratam locutionem; sic intelligendum Rupertus ostendit, ut carnis et sanguinis Christi veritati in eucharistiae sacramento nihil omnino detrahatur.
 Ubi realem hanc et veram corporis et sanguinis Christi sub exteriori panis et vini specie existentiam firmiter constituit ex verbis Christi qui signanter dicit: « Hoc est corpus meum quod pro vobis tradetur. Et tu audes dicere aliud esse quam Christi corpus? Si non est hoc corpus quod pro vobis traditur, Veritas mentita est sibi. »
 
 
-[0032A] {#pl.167.0032a}
+[32A] {#pl.167.32a}
 Ibidem noster Tuitiensis ponit quod homo carnalis et animalis carnem Christi et sanguinem percipere non potest, eo quod nihil de exteriori panis et vini specie mutetur. Quod jocose infringit a similitudine Mauri alicujus qui baptismi virtute de filio diaboli fit Dei filius, nihil mutata exteriori corporis nigredine. Et inter haec dicit Rupertus quod massa perditorum est corpus diaboli, et Ecclesia corpus Christi; non illud tamen quod conficitur in altari.
 Iterum eo loci apostolicum illud, omnes eamdem escam manducant, quo Umbratici suum niti errorem putabant, Tuitiensis exponit sensu a Berengarianis, Wiclefistis et Calvinianis penitus diverso; hoc est juxta catholicam corporis Christi in altari veritatem.
 
 
-[0032B] {#pl.167.0032b}
+[32B] {#pl.167.32b}
 Iisdem ibi opponit B. Ambrosium docentem quod illud, quod conficimus, corpus ex Virgine est, etc., quod vera caro est quam accipimus. Opponit et B. Augustinum haec Psalmistae verba, ferebatur in manibus suis, de ipso Christi corpore, quod in coena Christus dedit discipulis, interpretatum.
 Tandemque his Christi verbis, Hoc est corpus meum, hic est sanguis meus, Rupertus nihil addendum, nihil detrahendum judicat.
 Et licet ea Christi verba: Ego sum vitis, per similitudinem dicta intelligantur, ista tamen: Hoc est corpus meum, hic est sanguis meus, per proprietatem S. doctor ostendit esse intelligenda. Et juxta haec sincere et catholice profitetur quod panis et vinum, postquam Pater ea signaverit per manus Ecclesiae, corpus et sanguis Christi sunt.
 
 
-[0032C] {#pl.167.0032c}
+[32C] {#pl.167.32c}
 Modum etiam, quo panis corpus Christi fit quod in cruce pependit, et vinum sanguis ille fit quem Christus de latere suo fudit, ex divini Verbi in carne mysterio elucidat Rupertus; et post multa dicit quod unitas Verbi unum efficit corpus Christi, ut illud quod tunc in cruce pependit, et istud quod Ecclesiae fides ore sacro conficit, unum corpus sit, una, inquam, caro, et unus sanguis sit.
 Illud autem quod ex Augustini sententiis est, videlicet quod manducare carnem et bibere Christi sanguinem sit in fidei unitate manere, Rupertus sic admisit, ut tamen realem corporis illius manducationem nullatenus excludi sustineat; imo firmius asserat quod panis semel consecratus nunquam postea Christi caro esse desinit; et quod ut viventibus, a quibus manducatur, vitam det aeternam, panem in carnem suam transmutat.
 
 
-[0032D] {#pl.167.0032d}
+[32D] {#pl.167.32d}
 Denique ex adjunctis ab ipsomet Christo dicente: Hoc est corpus meum, quod pro vobis tradetur; hic est sanguis meus qui pro multis effundetur, eo in libro indubitanter fatetur non corpus quodlibet, non corpus Christi quod est Ecclesia, sed illud corpus Domini, quod pro nobis traditum est, nos manducare; et illum sanguinem qui pro nobis fusus est, nos bibere.
 
 
-[0033A] {#pl.167.0033a}
+[33A] {#pl.167.33a}
 In subsequenti libello eosdem obmurmurantes et dicentes: Si non figurate, sed re vera panis iste Christus est, quotidie Christus patitur, et toties moritur, quoties panis iste in commemorationem frangitur, Rupertus comprimit exemplo Abrahae immolantis Isaac in ariete, dato tamen figurae et veritatis discrimine.
 Porro haec quae Umbratici objiciebant Apostoli verba, caro non prodest quidquam, spiritus est qui vivificat, Tuitiensis sic interpretatur ut Christi caro non sola, seu mortua, more carnis brutorum, sed cum spiritu suo manducetur, nec exanimem carnem aut sanguinem reputemus in pane aut calice.
 Disjectis hisce Umbraticorum objectis Rupertus intrepidus ait, quod in altari verum Christi corpus immolatur, frangitur et manducatur. Et hunc librum, quem in eucharisticae veritatis adversus haereticos defensione susceperat, ista confessione concludit: « Quantum potuimus adjuvante Deo, verum et vivum Agnum Dei esse suomet ex balatu, id est ex ipsiusmet Christi verbis, comprobare curavimus. »
 
 
-[0033B] {#pl.167.0033b}
+[33B] {#pl.167.33b}
 Ista Ruperti ex libris in Joannem postquam adduxi, quibus liquido constat quam catholice tenuerit ipse et docuerit corporis et sanguinis Christi in eucharistiae sacramento veritatem, protuli ejusdem epistolam quae incipit, Meditatus, et in editione Coloniensi legitur.
 In ea Berengarianorum haeresim eam fuisse declarat quae in altaris mysterio figuram duntaxat vel signum aut imaginem corporis et sanguinis Christi esse crederet. Declarat quod sua aetate hunc errorem fere nemo palam profiteri aut defendere auderet.
 
 
-[0033C] {#pl.167.0033c}
+[33C] {#pl.167.33c}
 Declarat quod universa sciret Ecclesia in hoc sacramento verum corpus et verum Christi sanguinem esse; et quod pro ista veritate libris suis in Joannem, quibus haec epistola praemitti solet, totus decertaverit.
 In ea expresse docet quod eucharisticum illud sacramentum tribus modis Christi corpus et sanguis est, nomine videlicet, re atque effectu; quarto autem, specie scilicet exteriori, differt.
 Ex libro De operibus Spiritus sancti eamdem omnino distinctionem attuli, qua falsi convinco commentum M. Claudii, ex Ruperto corporis et sanguinis Christi nomen tantum et effectum seu virtutem in eucharistiae sacramento a sanctis Patribus intelligi, nulla fide arguentis. Praeterea noster Tuitiensis fallacibus diaboli pollicitis, si comederitis, eritis sicut dii, ea Christi promissa: Qui manducat hunc panem, vivet in aeternum, opponit, et cibum illum vocat cibum vitae, cibum et potum veraciter communicandae divinitatis, effectivam carnem et sanguinem Christi.
 
 
-[0033D] {#pl.167.0033d}
+[33D] {#pl.167.33d}
 Scribit insuper munus hoc quod offertur esse sacrificium verum, sanctum et immaculatum, corpus vivificum, et sanguinem verum fratris cui reconciliatus es.
 Scribit et quod cum Judas exierit priusquam Novi Testamenti coenam Christus instituisset, non ei corpus suum, sed intinctam panis buccellam Christus porrexit.
 
 
-[0034A] {#pl.167.0034a}
+[34A] {#pl.167.34a}
 Quod eucharistiae mysterium magna est fidei tentatio.
 Quod ut fidem probaret Deus, exterior panis et vini species remanet.
 Quod Christus non qualecunque suum, sed suam carnem et suum sanguinem dat.
 Quod Christus in Coena panem communem accepit, sed benedicendo longe in aliud quam fuerat transmutavit, ut veraciter diceret: Hoc est corpus meum, quod pro vobis tradetur. Item vini substantiam accepit, sed ibidem gratias agendo vel benedicendo (idem gratias agere ac benedicere), sic in aliud vertit ut diceret Veritas quae non mentitur: Hic est sanguis meus qui pro multis effundetur.
 
 
-[0034B] {#pl.167.0034b}
+[34B] {#pl.167.34b}
 Quod denique nostrae saluti sufficit, ad usum nostrum confenit Christi carnem et sanguinem in altaris sacramento non videri oculis carnis, nec sentiri gustu oris.
 Ubi et docet quod Christus praeteritis omnibus electis remissionem peccatorum et vitam aeternam in cruce operatus est; et in altaris sacramento etiam omnibus electis, qui post eamdem passionem ad fidem ejus veniunt, remissionem peccatorum et vitam aeternam conferre non dubium est.
 Alio autem in capite ejusdem libri Rupertus explicat quid sit sacramentum et quid res sacramenti, et quem intellectum habere debeat haec Augustini distinctio,
 Et ibi rursum verbis diaboli nequiter aequivocantis, verba Christi veraciter promittentis objicit.
 
 
-[0034C] {#pl.167.0034c}
+[34C] {#pl.167.34c}
 Credatur itaque huic sacramento, ut Rupertus ait, inesse quod non videtur, videlicet veritas carnis et sanguinis valens efficere nos concorporales unigenito Filio Dei
 Hanc Ruperti fidem tribus obsignamus miraculis corporis Christi, quae ex ipso enarramus. Et sic ab Umbraticorum figuris Ruperti doctrinam defendimus.
 Secundus error, manducationis nempe corporis Christi per fidem, a venerabili Ruperto depellitur.
 E limine declaramus qui erroris istius nostrum Tuitiensem arguerint.
 
 
-[0034D] {#pl.167.0034d}
+[34D] {#pl.167.34d}
 Et quadruplicem corporis Christi manducationem per fidem distinguimus. Primam et quartam Ecclesia probat; secundam et tertiam damnat, tum in eorum sensu qui dicebant Christi corpus non esse in sacramento, nisi dum actu suspicitur; tum eorum, qui tenebant totum quidem panem in Christi corpus prece mystica transmutari; sed ab illius speciebus recedere, cum ab indignis sacramentum percipitur; tum eorum, qui eam panis partem, quam Deus praenovit, sacrilegis distribuendam fore, non converti in Christi corpus impie docuerunt.
 Hos errores a venerabili Ruperto ut propulsemus, manifestum facimus quod sanctus hic doctor vere sensit et catholice docuit Christi corpus etiam ab indignis manducari.
 
 
-[0035A] {#pl.167.0035a}
+[35A] {#pl.167.35a}
 In catholicae istius fidei abbatis Tuitiensis invictissimum argumentum expressissima adduco catholici hujusce scriptoris verba.
 Rupertus enim distinctissime expressit « quod nemo indigne manducare potest, sed nemo indigne manducare debet.
 « Quod panis semel consecratus nunquam postea virtutem sanctificationis amittit, aut Christi caro esse desinit: sed non prodest quidquam indigno.
 « Quod homo cujus fides sine operibus mortua est, Spiritum qui vivificat non habet quo ore percipiat; sed terra terram comedit, hoc est Christi carnem quae de terra nostra est, sine Divinitatis spiritu vivificante.
 
 
-[0035B] {#pl.167.0035b}
+[35B] {#pl.167.35b}
 « Quod Christi corpus ab indignis ita suscipitur, ut tamen non sit obnoxium secessui, contra stercoristas.
 « Quod plus habet dignus ab indigno, quod huic ad salutem, illi proficit ad judicium, et illum propter peccata sua divinae virtutis adeps refugit. »
 Sed et Augustini discernentis sacramentum a re sacramenti sententiam Rupertus sic exponit, ut non solum a dignis, sed etiam ab indignis vera Christi caro ore quantumvis sacrilego vere percipiatur, juxta illud Apostoli: Reus erit corporis et sanguinis Domini.
 « Neque enim, ut ait Rupertus, indignitas ejus dignitatem tantae consecrationis evacuare potuit. Sed quia mente, et fide per dilectionem operante (hic quis non contremiscat), passionem Christi non respicit; idcirco non effectum consequitur ejusdem sacramenti. »
 
 
-[0035C] {#pl.167.0035c}
+[35C] {#pl.167.35c}
 His Ruperti fide inconcusse stabilita, unum quod a Bellarmino objicitur, solvendo diluimus.
 Noster Tuitiensis dixit quidem quod « in illum in quo fides non est, praeter visibiles species panis et vini nihil de sacrificio pervenit, » etc.
 At Rupertum eadem loqui ostendo quae Augustinus, ubi ait quod qui discordat a Christo, non manducat carnem ejus nec bibit sanguinem, etsi tantae rei sacramentum ad judicium suae perditionis quotidie accipit.
 Adeo ut manifestus Augustini et Ruperti sensus sit quod ille qui discordat a Christo, seu in quo fides non est, nullum carnis Christi fructum percipiat, seu ex Christi carne non reficiatur.
 
 
-[0035D] {#pl.167.0035d}
+[35D] {#pl.167.35d}
 Et quidem eo loci sanctus doctor Tuitiensis multa fidei pietate docet, quod fidem non habenti quae per dilectionem operatur, Christi corpus in sacramento neque sanctificatio, nec veritas, nec pax est, sed mors, perditio, damnatio et judicium.
 Eadem fide eademque pietate ex Ruperto dictum posui quod qui panem invisibilem a corde suo non credendo repellit, Christum occidit, quia vitam a vivificatione sejungit. Et dentibus mortuum utpote sine spiritu vivificante laniat corpus sacrificii. Is macrum, hoc est, sine virtutis adipe, Christi corpus dentibus terit, et hinc fit reus corporis et sanguinis Domini.
 
 
-[0036A] {#pl.167.0036a}
+[36A] {#pl.167.36a}
 Alterum insuper hujusmodi verborum Ruperti intellectum, nimirum quod qui Christi corpus in sacramento non credit, illi profecto non aliud nisi panis et vinum est, in mensa Domini; et non nisi panem, et vinum ea in fide, seu potius eo in errore, ille sumit de altari.
 Et sic Rupertus a manducationis per fidem errore liber exeat.
 Ego vero anam Apologiae dissertationem aggredior in qua
@@ -260,7 +259,7 @@ Ab impanationis errore
 Rupertum Tuitiensem vindico; et eum demonstro sensisse et docuisse veram panis et vini in corpus et sanguinem Christi conversionem, quam modo transsubstantiationem vocamus. Catholicam hanc Ruperti doctrinam ex tribus arguo.
 
 
-[0036B] {#pl.167.0036b}
+[36B] {#pl.167.36b}
 1. Ex explicatissimis Ruperti verbis et sententiis, quibus eam exprimit.
 2. Ex perfecta Ruperti cum ecclesiasticis scriptoribus consonantia.
 3. Ex genuina, clara et catholica expositione locorum quae in Ruperto subobscura videntur.
@@ -268,298 +267,298 @@ Ad primum ut procedam: ipsamet et quidem expressissima Tuitiensis abbatis verba,
 Tum ex epistola nuncupatoria librorum in Joannis Evangelium, quos adversus Berengarianos in eucharisticae veritatis defensionem se scripsisse testatur. Ubi sic habet: « Credamus fideli Salvatori Deo in eo quod non videmus, scilicet panem et vinum in veram corporis et sanguinis transiisse substantiam. »
 
 
-[0036C] {#pl.167.0036c}
+[36C] {#pl.167.36c}
 Tum ex ipsomet sexto libro in Joan., ubi figurationem rejiciens dicit quod panis in veram corporis Christi substantiam divina virtute convertitur. Quod panis iste visibilis et vinum, quamvis nihil specie exteriori mutatum sit, in alium transierint et in illum cibum potumque conversa sint, qui angelorum victus est.
 Quod panis [fit] Christi caro illa quae cruci affixa est; et vinum fit ille Christi sanguis qui pro multis effusus est. Quod panem terrenum in carnem suam Verbum transmutat.
 
 
-[0036D] {#pl.167.0036d}
+[36D] {#pl.167.36d}
 Tum ex Ruperti Commentariis in Exodum ubi pluribus in locis iterum docet panem et vinum fieri, exteriori specie non mutata, tranferri in veram corporis et sanguinis Christi substantiam.
 Et tandem ibi docet quod substantiarum ac specierum creator Deus non superficietenus inducit, sed efficaciter haec, panem et vinum, in carnem et sanguinem Christi convertit, permanente licet specie exteriori.
 Tum ex catholici illius scriptoris libris (De operibus Spiritus sancti). Ibi enim aperte declarat quod Christus panem communem accepit; sed benedicendo longe in aliud quam fuerat transmutavit; ut veraciter diceret: Hoc est corpus meum, quod pro vobis tradetur. Quod panis ille caro Christi factus sit, quod vinum illud in sanguinem versum sit. De quo qui dubitat, Judaicae infidelitatis arguitur.
 
 
-[0037A] {#pl.167.0037a}
+[37A] {#pl.167.37a}
 Ex quibus confutamus M. Claudii commentum dicentis nullum proferri posse illius auctoris testimonium, quo transsubstantiationem docuisse necessario intelligatur; quasi aliud sit transsubstantiatio quam substantiae panis et vini in corporis et sanguinis Christi substantiam transmutatio; quae quot locis a nostro Tuitiensi distinctissime sit expressa, judicabit lector aequi amans et veri.
 Alterum, quo sanctum hunc doctorem ab impanationis errore asserimus, est perfecta illius cum eucharistica veritate consonantia.
 De ista enim panis et vini in Christi corpus et sanguinem conversione, quam ex ecclesiastica traditione credimus, Rupertum ostendo eadem prorsus esse locutum quae Tertul., Orig., Greg. Niss., Ambros., Cyril. Alex., Hesychius, Euthym., Isidor., Beda et alii disseruerunt; imo et eadem quae, post exortas de eucharistica ista transmutatione contentiones, Paschasius, Lantfrancus, Guitmundus, Algerus et caeteri veritatis illius defensores elocuti sunt.
 
 
-[0037B] {#pl.167.0037b}
+[37B] {#pl.167.37b}
 Tertio tandem praemitto hanc Christianae justitiae regulam, qua Scripturas et scriptores alioquin catholicos quisquis debet interpretari.
 Quae duriora videntur, mitioribus sun emperanda; et quae obscura, ex evidentibus explicanda sunt.
 
 
-[0037C] {#pl.167.0037c}
+[37C] {#pl.167.37c}
 Ad hanc catholicae veritatis regulam, ea Ruperti verba, quae si durius vel obscurius accipiantur, impanationis errorem habere nonnullis visa sunt, clara et catholica expositione illustro.
 1. Quam recto sensu noster Tuitiensis dixerit quod in hocce mysterio Verbum est in pane, ex his ostendo, nimirum quia eucharistiae sacramentum, ut ex Apostolo et ipso Christo discimus, nomen panis retinet sicut et speciem exteriorem; et quia ex pane fit. Sic mulier, ex osse formata, in Scripturis dicitur os; voces enim seu nomina in sensu distracto nonnunquam supponere vel rudiores dialectici norunt.
 2. Quam sano intellectu sanctus abbas scripserit, quod Verbum panem cum sua carne, vinum jungit cum suo sanguine: quod pani, ac vino medium interveniens unum efficit sacrificium interjecta expositione planum facio.
 
 
-[0037D] {#pl.167.0037d}
+[37D] {#pl.167.37d}
 Ibi enim fit patentissimum quod Rupertus, isto et aliis pluribus locis, nihil aliud docuerit quam quod Verbum panem et vinum jungit cum ea carne et eo sanguine quae assumpsit ex utero Virginis; ipsa videlicet transmutando in eam carnem et eum sanquinem, quae cum ista carne et isto sanguine, quibus se in Virginis sinu hypostatice univit, una caro et unus sanguis sunt. Et ex divini Verbi unitate quod panem et vinum in altari sic assumit, ut ea convertat in carnis et sanguinis substantiam, demonstrat evidenter unitatem carnis et sanguinis, quae ex pane et vino Spiritus sancti operatio conficit; cum ea carne et illo sanguine, quae Spiritu sancto obumbrante de purissimis beatae Mariae sanguinibus idem Verbum Patris sibi efformavit. Cum divini illius Verbi non nisi una caro et non nisi unus sanguis sit.
 
 
-[0038A] {#pl.167.0038a}
+[38A] {#pl.167.38a}
 Unde et eo sensu dicit quod Verbum pani ac vino, in carnem videlicet et sanguinem transmutandis, medium interveniens unum efficit sacrificium, hoc est, ut alibi pluries se explicat, unitas verbi unitatem facit sacrificii, faciendo scilicet ut caro, quae in altari offertur, et illa quae in altari consecratur, et illa quae in cruce immolata est, divini Verbi caro sit, cujus una tantum caro est.
 Hunc Ruperti sensum qui assequitur, nullum in tota illius doctrina deprehendit impanationis vestigium.
 
 
-[0038B] {#pl.167.0038b}
+[38B] {#pl.167.38b}
 Verum et eo loci Rupertum nequaquam sensisse panis substantiam in sacramento manere ex illis ejus verbis ostendo, quibus ibi ipse declarat quod praeter visibiles panis species nihil de sacrificio pervenit in illum qui ore sacrilego sacramentum percipit.
 3. Rupertus catholice dixisse probatur, post consecrationem quinarium crucis signaculum panis et vini imprimi substantiae; nimirum, ut ipse loquitur, Christo sedenti ad dextram Patris concorporatae, hoc est, transmutatae in eam Christi carnem quae est una caro cum illa Christi carne quae sedet a dextris Dei.
 4. Noster Tuitiensis, qui tot in paginis scripsit panem et vinum verti, converti, transmutari, mutari, in illam Christi carnem quae in cruce appensa est, et in illum Christi sanguinem qui pro nobis est effusus, remanente tamen exteriori panis et vini specie; recto et catholico sensu intelligendus est dixisse quod panis et vini substantia, non quidem secundum se, sed, ut seipse explicat, secundum exteriorem speciem quinque sensibus subactam, non mutatur aut destruitur.
 
 
-[0038C] {#pl.167.0038c}
+[38C] {#pl.167.38c}
 Hac insuper sancti illius doctoris sententia mutationem duntaxat destructivam, non vero perfectivam negari, ex ipsa voce aut destruitur, prudenter colligimus.
 Unde falsi arguimus M. Claudium ubi dixit a Ruperto eversum esse transsubstantiationis mysterium.
 
 
-[0038D] {#pl.167.0038d}
+[38D] {#pl.167.38d}
 Post haec Gregorii a Valentia profero judicium, quo abbatem Tuitiensem in philosophiae et non in theologiae aut fidei principia peccasse pronuntiat.
 Singulare istud Gregorii judicium ut emendem, Rupertum altiora scientiae naturalis arcana scrutatum et consecutum ostendo. Ubi quid de prima causa, quid de primo subjecto, quid de primis rerum principiis, quid de transmutationibus, quid de accidentalibus et substantialibus proprietatibus, quid de figurationibus, modis, etc., doctissimus abbas noverit, paucis explico.
 Quandoquidem vera ea quae in Ruperti vindictam verba protulimus, et quibus sanctus hic doctor sincere professus est panem et vinum vere fieri et esse Christi corpus et sanguinem in carnem et sanguinem Christi, violenter critici detorquent ad sensum hypostaticae unionis panis et vini cum verbo Patris, et pravum hunc sensum Ruperto ascribunt; idcirco in ultima hujusce Apologiae dissertatione.
 
 
-[0039A] {#pl.167.0039a}
+[39A] {#pl.167.39a}
 Ab errore hypostaticae unionis panis et vini cum Verbo divino in sacramento altaris Rupertum defendo.
 In hujusce dissertationis praeludiis duo haec propono, in quibus stat nostrae summa fidei erga venerabile corporis et sanguinis Christi sacramentum.
 1. Corporis et sanguinis Domini non figuram duntaxat, sed ipsam rem vere esse sub panis et vini exteriori specie.
 2. Pacis et vini substantiam in Christi carnem et sanguinem converti et transmutari.
 
 
-[0039B] {#pl.167.0039b}
+[39B] {#pl.167.39b}
 Deinde erroris illius, hypostaticae videlicet impanationis, sensum aperio, aetatem, originem et seriem.
 Uti Albertini et aliorum qui ad anteriora saecula hunc revocant, fabulam falsi manifeste convinco: et cum non nisi vel undecimo abeunte, vel duodecimo ineunte saeculo natam esse hujus erroris impietatem, ex evidentissimis Guitmundi et Algeri testimoniis probem; Anastasium Sinaitam, Germanum Constantinop., Nicephorum, et alios prioris aetatis ab hypostaticae impanationis calumnia contra Albertini et aliorum ejusdem furfuris commenta ex occasione vindico. Post haec praeludia, Rupertum nostrum Tuitiensem ab istius pravitatis absurda novitate liberum facio multiplici argumentorum vi.
 
 
-[0039C] {#pl.167.0039c}
+[39C] {#pl.167.39c}
 Quod affero integre fidei Ruperti argumentum illud est. Quod catholicorum nemo ex antiquioribus ad posteriora usque saecula Ruperti fidem isto errore denotaverit, licet a Ruperti temporibus, et ipsa etiam sancti illius doctoris aetate multi catholicas de eucharistia veritates contra quascunque errorum novitates defenderint.
 Hic ab Algero, novam hanc, ut ipse loquitur, et absurdam hypostaticae companationis haeresim insectante, non Rupertum, sed alios erroris istius auctores describi patenter adversus Bellarmini observationem demonstro. Tum quia nihil habet Bellarminus unde ecclesiasticum scriptorem ab Algero designari prudenter indicet.
 
 
-[0039D] {#pl.167.0039d}
+[39D] {#pl.167.39d}
 Tum maxime quia sententiae quibus hanc impietatem a novatoribus explicari et defendi scribit Algerus, in nullo Ruperti opere positae leguntur; et nullam adducit Algerus ex iis quas in Ruperti libris legimus, et quas modo critici notant.
 Hic etiam falsum attendere est, quod Vasquez ex Valdensi tradit hunc Ruperti errorem a Joanne Parisiensi, ord. Praedic. theologo, fuisse confutatum. Nam licet Joannes Parisiensis defendere conetur communem Ecclesiae sententiam, qua creditur panis et vini substantia sic transire et converti in Christi carnem et sanguinem, ut panis et vini substantia non remaneat; non cadere sub fidem: sed alium modum, quo nempe panis sic uniatur corpori Christi, et eo corpore mediante, Dei verbo; ut Christi corpus dicatur, veluti probabilem astruat; nusquam tamen Ruperti meminit, nec ullibi confutat hypostaticam divini Verbi cum panis et vini substantia nullo medio, unionem, quasi quae Ruperti fuerint. Imo etsi eos omnes qui transmutationis modum per assumptionem aut unionem Verbi expresserunt, in suum sensum pertrahat. Joannes ille Parisiensis, nullibi tamen Ruperti verba aut sententias adducit. Haec advertat lector, et judicet quo jure noster Tuitiensis erroris istius a Vasquesio et aliis insimuletur, sed et damnetur.
 
 
-[0040A] {#pl.167.0040a}
+[40A] {#pl.167.40a}
 Sed nec est quod ex Joannis Parisiensis in theologia magistri determinatione M. Claudius deducere possit, ipso etiam saeculo decimo quarto, anno videlicet a salute reparata millesimo trecentesimo quarto, quo illius determinatio scripta aut saltem evulgata notatur a continuatore Nangiaci, nondum de fide tenuisse doctores panis et vini substantiam in sacramento manere.
 
 
-[0040B] {#pl.167.0040b}
+[40B] {#pl.167.40b}
 Haec enim ipsa Joannis Parisiensis determinatio M. Claudium omnino jugulat. Cum realem et veram carnis Christi existentiam in eucharistia de fide teneat et defendat, et in titulo expresse declaret se inducere modum quo Christi corpus exstitit in sacramento altaris (alium ab eo quem tenet Ecclesia); quae rubrica, ut cum canonistis loquar, est conformis textui.
 Nec M. Claudium juvat quod hujusce determinationis modum tanquam probabilem magistri in theologia probasse dicantur. Cum Nangiaci continuator, cujus Historiam prae manibus habeo, quam eodem anno scribebat, expresse tradat caeteros, praeter Joannem Parisiensem, theologiae doctores contrarium, astruisse primum, quem Ecclesia tenet, modum tanquam ab Ecclesia determinatum, praesertim per decretalem extra. De summa Trinitate et fid. cath., c. Firmiter credimus, necessario esse tenendum definivisse; alterum vero, quem introducebat Joannes, tanquam veritati fidei dissonum merito reprobasse. Adeo ut, cum ea quae dixerat fr. Joannes retractare nollet, sed magis videretur pertinaciter sustinere, a Guillelmo Parisiensi episcopo, de consilio fratris Aegidii Bituricensis episcopi, provecti theologi, ac magistri Bertrandi de S. Dionysio, praecellentum doctorum, et Aurelianensis episcopi, ac Guillelmi Albianensis episcopi, nec non doctorum in jure canonico, pariter et dominorum ad haec specialiter vocatorum, perpetuum silentium dicto fratri sub poena excommunicationis impositum sit, et ipse a lectura praedicatione privatus.
 
 
-[0040D] {#pl.167.0040d}
+[40D] {#pl.167.40d}
 Haec in synopsi posui, ne dimitterem quae, quia in mss. nondum legeram, in Apologia omisi. Ad ejus argumenta redeo.
 Alterum, quo ab hypostatica impanatione Ruperti doctrinam validissime assero, illud est, quod ardentes aemuli qui ejus scripta studiose legebant, ut quidquid erroris alicujus vel umbram praeberet, iniquiori censura proclamarent haereticum, ne levissimam quidem unionis hypostaticae panis et vini cum Verbo suspicionem ex Ruperti Operibus concepere.
 
 
-[0041A] {#pl.167.0041a}
+[41A] {#pl.167.41a}
 Hujus argumenti pondus sentiunt, qui cui parcat invidia norunt, et quis fuerit Ruperti aemulorum zelus ea tempestate qua de Eucharistiae sacramento quaestiones movebantur, ex nostro proloquio didicerunt.
 Tertium, quo ab hypostaticae companationis blasphemia Ruperti doctrinam vindicandam suspicio, illud est: quod abbas Tuitiensis episcopo Ratisponensi, archiepiscopo Coloniensi, sed et sanctae sedis apostolicae legato, et ipsi Romano pontifici gratulantibus sua omnia nuncupaverit opera, quod qua fronte vel imprudentissimus praestitisset, si novam hanc et absurdam hypostaticae impanationis haeresim tot in locis, quos critici carpunt ea aetate praedocuisse, qua majori sollicitudine eradicandis adversus eucharisticas veritates erroribus, novitatibusque comprimendis, sedes apostolica invigilabat. Tales blasphemias Ecclesia nunquam suscipit; sed omnem novitatem, mox ut exorta est, refutat, ut ex Facundo observamus.
 
 
-[0041B] {#pl.167.0041b}
+[41B] {#pl.167.41b}
 Quarta Ruperti ab ista pravitate defensio est, quod illa Tuitiensis verba, quibus panem et vinum prece mystica fieri et esse nomine, re et effectu Christi carnem et sanguinem; panem et vinum in corporis et sanguinis Christi substantiam, non dicit personam vel suppositum, verti, converti, mutari, transmutari edixit, in sensu hypostaticae unionis seu communicationis idiomatum, intelligi prohibeat sensus Ecclesiae perpetuus, ne tota corruat traditio, cum iisdem verbis, quibus Scriptura et tractatores catholici, illud semper expresserit sacramentum prohibeat ipsius grammatices regula; prohibeant e dialecticae leges, ut manifeste demonstro.
 
 
-[0041C] {#pl.167.0041c}
+[41C] {#pl.167.41c}
 Quinta erroris istius a Ruperto depulsio est, quod iis omnibus in locis ex quibus Tuitiensem hypostaticae illius companationis liberius damnant, eam nusquam exprimat, imo eucharisticam veritatem iisdem omnino verbis, sententiis et comparationibus illustret et explicet, quibus sancti Patres eam evidenter exposuerunt et constanter asseruerunt.
 Et ne imponere videar, ea omnia Ruperti loca ex integro et fide sincera profero.
 
 
-[0041D] {#pl.167.0041d}
+[41D] {#pl.167.41d}
 Et ad ipsorum explanationem, quae nonnullis ardua sunt, duo potissima nobis a SS. Patribus ad sacramenti illius veritatem stabiliendam tradita hic pono. 1. Christi carnem et sanguinem, quae per Ecclesiae consecrationem in altari ex pane et vino conficiuntur, esse illam ipsam carnem quae cruci affixa est, et illum Christi sanguinem qui in ara crucis pro multis fusus est: adeo ut una sit Christi caro et unus sanguis sit, et individuae illius unitatis ratio ipsa sit unitas Verbi. Id Greg. Nyss., Chrysost., Cyril., Alex., Damasc., Remigius et Alcuinus tradunt.
 Unde istorum verba et mentem secutum ostendo Tuitiensem, qui productis in eum locis ex divini Verbi unitate non praecisam arguit corporis Christi in altaris sacramento existentiam; sed expressius probat illam carnem, quae ex pane et vino conficitur et illam quam ex Virgine Verbum assumpsit, unam esse Christi carnem. Quod qui attendit, planissimum habet omnium Ruperti locorum intellectum.
 
 
-[0042A] {#pl.167.0042a}
+[42A] {#pl.167.42a}
 Ibidem adverto diversa catholicorum Patrum de Christi corpore in sacramento enuntiationes, unum tamen fidei sensum.
 Ab aliis dictum observo Christi corpus in altari differre, secundum speciem, ab eo quod sedet in gloria: ab aliis, ipsum esse quod de Virginis sanguinibus formatum, et tamen non ipsum, secundum speciem et nonnullas qualitates; ab aliis, istud esse illius typum, similitudinem, imaginem et figuram, in memoriam videlicet cruenti sacrificii; ab aliis, corpus hoc visibile et videri, palpabile et palpari, frangi et dentibus atteri; ab aliis vero, unum esse idem Christi corpus, non aliud et aliud. Et hoc corpus quod est in sacramento, invisibile esse, intelligibile et spirituale, pro modo existendi sub mysticis speciebus; haec autem in sono vocis licet diversa, in uno unius fidei intellectu paucis concilio.
 
 
-[0042B] {#pl.167.0042b}
+[42B] {#pl.167.42b}
 Alterum quod ex SS. PP. ad pleniorem clarioremque Ruperti intelligentiam pono, illud est. Incruentum altaris sacrificium tremendumque sacramentum cum ineffabili et adorando Incarnationis mysterio a SS. DD. in multis comparari discerno; et in eo maxime, quod sicut unitas Verbi unitatem constituit Christi, qui ex duabus naturis divina mistura est; ita unitas Verbi unitatem facit sacrificii, ut unum sit illud corpus quod in ligno transfixum est, et illud quod in altari quotidie immolatur.
 
 
-[0042C] {#pl.167.0042c}
+[42C] {#pl.167.42c}
 Hoc autem prae caeteris nostrum Tuitiensem in adductis adversus ejus fidem testimoniis, sensisse cum catholicis scriptoribus, et docuisse vel invitis aperio.
 Et quidem in primo ex locis objectis, qui sumitur ex l. II De divinis officiis, c. 2, Rupertum ad SS. PP. mentem tria docuisse significo. 1. Quod Verbum Dei eadem virtute divina panem et vinum in corpus et sanguinem suum transferenda suscipit, qua nostram de Virgine carnem assumpsit. 2. Quod unum Christi corpus est, quod singuli sacerdotes sive diverso sive eodem tempore conficiunt: et una est Christi caro quae in altari offertur, et quae cruci appensa est. 3. Quod individuae illius unitatis ratio carnis Christi ipsa est divini Verbi unitas, cum unius divini Verbi non nisi unum corpus seu una caro sit.
 
 
-[0042D] {#pl.167.0042d}
+[42D] {#pl.167.42d}
 In secundo pariter, tertio et quarto loco Rupertus nihil aliud intellexisse demonstratur, quam divini Verbi unitatem efficere ut unum sit sacrificium. Et huic Tuitiensis interpretationi verba haec, conjungitur, jungitur, unitur, quae de corpore quod est in altari nonnunquam a Ruperto dicuntur, nullatenus officere ex aliis Patribus manifestum fit.
 Ibi etiam quod haec Ruperti et aliorum SS. PP. verba, panis fit et est corpus Christi, panis in Christi carnem transmutatur, et alia hujusmodi ferre non possint hypostaticae unionis sensum, et dialecticae regulis vel pertinacem convinco.
 
 
-[0043A] {#pl.167.0043a}
+[43A] {#pl.167.43a}
 Deinde quintum Ruperti locum sic explico, ut nemo non videat eo loci Tuitiensem corporis Christi in Eucharistia veritatem propugnare, et modum explicare quo Christi corpus in altari sic frangitur, ut nihil tamen patiatur, nec moriatur. Quod duplici sensu, utroque tamen catholico, a Tuitiensi dictum posse intelligi agnosco.
 Ibi etiam voces istas, Christi corpus in altari frangitur, ex Chrysostomi doctrina et ex ipsiusmet Berengarii catholica confessione, nihil a fide alienum proferre sustineo.
 
 
-[0043B] {#pl.167.0043b}
+[43B] {#pl.167.43b}
 Tandem quod in sexto loco panis et vini substantiam non secundum se, sed secundum exteriorem speciem quinque sensibus subactam in sacramento manere immutatam Rupertus senserit, hic iterum declaramus: et quod mutationem duntaxat destructivam, non vero perfectivam Spiritus sancti operationi denegaverit noster Tuitiensis.
 Cur autem adeo frequenter Rupertus doceat et probet Christi corpus unum esse illud quod Ecclesiae fides ore sacro conficit, et illud quod pro nobis est morti traditum, seu panem et vinum converti in illam ipsam carnem quae cruci affixa est, ex duobus colligo. 1. Ex eo quod Ruperti aetate nonnulli panem et vinum mutari dicerent in corpus quidem Filii hominis, justi cujuslibet et sancti, sed non Christi, Nestorii dogma utcunque renovantes. 2. Ex eo quod ex catholicis, etiam doctoribus aliqui, ut jam observatum est, corpus illud quod in altari prece mystica consecratur non illud ipsum esse secundum aliquas rationes quod in cruce pependit aliquando enuntiassent. Quas voces, ut Eucharistiae veritati minus consonas, Rupertus audire non potuit.
 
 
-[0044A] {#pl.167.0044a}
+[44A] {#pl.167.44a}
 Sic venerabilem Rupertum ab omni contra catholicas sacramenti eucharistici veritates, erroris nota, videlicet ab Umbraticorum figura, a Calvinianorum manducatione per fidem, a Lutheranorum impanatione, et a Joannis Parisiensis, qui solus ex nomine scitur eam ut catholicae fidei minime adversam defendisse, hypostatica panis et vini mediata vel immediata unione, vindicatum exhibeo, Mendaces ostendens eos qui maculaverunt illum (Sap. X) .
 
 ### APOLOGIAE PRO RUPERTO ABBATE TUITIENSI CUJUS OPERA RECENSET VINDEX. PRIMA PARS.
 
 
-[0044B] {#pl.167.0044b}
+[44B] {#pl.167.44b}
 APOLOGIAE PRO RUPERTO ABBATE TUITIENSI CUJUS OPERA RECENSET VINDEX. PRIMA PARS.
 Rupertus, monachus ordinis Sancti Benedicti, in monasterio Sancti Laurentii in publico monte Leodii, non tam suo natus, quam reipublicae Christianae bono, plurima scripsit, quae fidem erudiunt, spem promovent, et accendunt charitatem. Rupertus nondum presbyter, sed junior, scripsit libellum hymnorum in laudem Spiritus sancti, quorum primus est Saphicus et incipit: Flumini magno, quem integrum ipse describit in libro duodecimo in Matthaeum, De gloria Filii hominis; alter vero lambicus est, et totus legitur ad calcem libri XIII, in Matthaeum De gloria Filii hominis; initium ejus est: Deus meus et Dominus tu es, o sancte Spiritus. Utrum autem alios libellus iste hymnos continuerit, nec scio, nec scire potui. Unum scio, hujusmodi libellum esse primam vocem quam Rupertus emisit post inundationem, sed nondum plenam fluminis Spiritu sancti; plenam enim non obtinuit, nisi cum sacerdotii gratiam accepit. Haec de se ipse habet in libro duodecimo citato.
 
 
-[0043D] {#pl.167.0043d}
+[43D] {#pl.167.43d}
 Scripsit eadem aetate librum De diversis Scripturarum sententiis, quem non nisi diversas Scripturae sacrae sententias simul collectas puto, quandoquidem sacrae Scripturae expositioni non dedit animum nisi, postquam factus Christi sacerdos, de cujus ore sapientia requiritur ipse ad tractandas ecclesiastico more Scripturas sacras legitimam accepit oris apertionem. Haec in libro duodecimo citato in Matthaeum: quibus consentit Reinerus libro De viris illustribus monasterii D. Laurentii Vitam et Opera Ruperti prosecutus.
 
 
-[0044C] {#pl.167.0044c}
+[44C] {#pl.167.44c}
 Huic libello Rupertus adjunxit carmen heroicum De incarnatione Domini, ut Reinerus loco citato scribit. Unde et ego carmen istud a Ruperto editum crediderim, cum junior cingere se volens, hujus nominis opus aggredi proposuerat, coelesti voce invitatus, ut ipse in Prologo ad libros suos in Cantica canticorum enarrat. « Non nova, inquit, haec voluntas, » scribendi de Incarnatione Domini, « nunc incidit. Ante annos aliquot cum essem junior, me cingere volebam, et hujus nominis opus aggredi, scilicet de Incarnatione Domini, per occasionem hujusmodi: Coram Regina coelorum loquor, a conservo meo quolibet irrideri non debeo, dicente, Ecce somniator. Sedebam quasi solitarius per visum nocte, et ecce quasi sibilus aurae tenuis per utramque aurem transcurrens velocius quam dici posset, istos in me versiculos deposuit.
 
 
-[0044D] {#pl.167.0044d}
+[44D] {#pl.167.44d}
 Femina mente Deum concepit corpore Christum. Integra fudit eum, nil operante viro.
 
 
-[0045A] {#pl.167.0045a}
+[45A] {#pl.167.45a}
 « Cum, reversus ad memet, versiculos taliter acceptos mente pertractarem, et nonnullis unde vel qualiter acceperim secretius non sine admiratione denarrarem; atque ad multorum notitiam versiculi pervenissent, qui tamen nescirent unde accepissem; ex multis, ex diversis quae audiebam, occasio praebuit ut scribere aliquid cuperem de Incarnatione Domini, versaturus grande onus invalidis humeris. » Haec Rupertus in Prologo libri in Cantica.
 Ex ista igitur occasione cum Ruperto mens fuerit de Incarnatione Domini scribere, ex eadem ab ipso compositum istud carmen heroicum, non abs re est existimare: maxime cum nulla alia aetate, nec ulla alia occasione commodius scriptum possit reputari. Dum in istis junior Rupertus luderet, statum sui monasterii Sancti Laurentii ab Heracli Leodiensium episcopi sede ad Ogbertum uno libello descripsit. Scripsit et Vitam S. Augustini; necnon Vitam sanctae Odiliae virg. Quae omnia cum non exstent modo, et de his nihil in Ruperto reperiatur, in solius Reineri fide ista protuli.
 
 
-[0045B] {#pl.167.0045b}
+[45B] {#pl.167.45b}
 Inter haec Rupertus, sciens quod in domo Dei nemo sibi sumit honorem, nisi qui vocatur a Deo, ad sacrum presbyteratus ordinem accedere non ausus est, sed cum propter sacerdotii reverentiam, tum propter gravem schismatis discordiam, nempe inter Paschalem Romanum pontificem et Guibertum antipapam, cui nonnulli Germaniae episcopi, et ipse Henricus III imperator favebant, ab eo humilis et pacificus recessit, donec tandem diutina ista, quae Christi Ecclesiam vexabat discordia, mortuis ejus auctoribus (nimirum Guiberto antipapa, qui pontificatu simul et vita cessit anno millesimo centesimo, et Henrico III imperatore, qui anno millesimo centesimo sexto sceptrum et animam posuit) paululum conquievisset. Tunc enim nocte quadam Ruperto dies aeternos cogitanti, Christus crucifixus intimo ori suo osculo amorem sacerdotalis officii ita infudit, ut mox die facto Rupertus Patri suo spirituali diceret se non velle amplius reniti, imo velle, cum primum juberet, suscipere jugum Domini, tacita tamen visione quae acciderat. Sicque, ut primum adfuit tempus ordinationis, Rupertus sacrum hunc ordinem suscepit. Vix autem ab ordine suscepto triginta effluxerant dies, cum ecce tanta vis inundans divini amoris subito in Ruperti mentem illapsa est, ut extunc aperuit os suum, et cessare quando scriberet, ac etiam si velit, tacere non potuerit. Ista omnia Rupertus, adjuratus a Cunone episcopo Ratisponensi, de se ipse loquitur libro duodecimo De gloria Filii hominis.
 
 
-[0045D] {#pl.167.0045d}
+[45D] {#pl.167.45d}
 Primum verbum quod Ruperti cor divino Spiritu plenum eructavit, et os ejus, quod Dominus aperuerat, elocutum est, Divina officia exposuit, et cantus de sanctis emisit. De divinis enim officiis 2 sub Berengario abbate, anno reparatae salutis millesimo centesimo undecimo 3 , quo Henricus IV Romam pacifice ingressus est, libros duodecim edidit, quos ipse vocat 4 , primitias frugum terrae suae, cui benedixit Dominus.
 
 
-[0046A] {#pl.167.0046a}
+[46A] {#pl.167.46a}
 Gravis hic controversia, quae de auctore hujusmodi librorum, De divinis officiis, a multis nominis scriptoribus movetur, esset hic dirimenda; verum ne series Operum Ruperti ista contentione turbetur, aptius hac de re post recensita Ruperti Opera, proferam sententiam, quae ex jam positis pro Ruperto praejudicata facile intelligitur.
 Quid liti cum Ruperti cantibus, quos quidem a nullo audio, et quos solus, quem sciam, Reinerus audivit? Ipse enim scribit a Ruperto jam uncto in sacerdotem Domini cantus compositos de S. Theobaldo martyre et de SS. Goare, et Severo confessoribus. Hos tamen nec despicio nec respuo.
 
 
-[0046B] {#pl.167.0046b}
+[46B] {#pl.167.46b}
 Post haec Rupertus Commentariolum 5 librorum decem in Job abbreviatum ex abundantia sensuum atque verborum S. Gregorii concinnavit; et istud non aliud puto quam ipsummet Ruperti Commentarium in duo et quadraginta capita Job, qui per duo et quadraginta pariter capita distributus modo in editis habetur; adeo ut solam arbitrer hujusce Commentarii distributionem esse commutatam ab exscriptoribus, qui istorum capita librorum singulis libri Job aptare capitibus commodius censuerunt, librorum distinctione dimissa. Ut ita de hujusmodi libris censeam, moveor primo ex eo quod nulli alii vel in editis, vel in catalogis Operum Ruperti, exstant Commentarii in Job. Secundo et maxime ex eo quod iste Commentarius duobus et quadraginta capitibus modo distinctus, breviarium aptissime dici potest sensuum atque dictorum S. Gregorii: hunc enim ex S. Gregorii verbis et sententiis conflatum comperiet quisquis opus istud Ruperti cum S. Gregorii Moralibus in Job contulerit.
 
 
-[0046C] {#pl.167.0046c}
+[46C] {#pl.167.46c}
 Commentarium autem istud post libros De divinis officiis digestum censeo. Cum enim ex nullo discere aut deducere potuerim illius ordinem, primam a libris De divinis officiis sedem, quam inter sua Opera 6 Rupertus ei concessit, non potui juste denegare. Si cui alteri locus iste debetur, lubens cedo. Caetera prosequamur.
 
 
-[0046D] {#pl.167.0046d}
+[46D] {#pl.167.46d}
 Rupertus sub abbate Berengario adhuc positus, nec dum Cunonis, seu Cononis abbatis monasterii S. Michaelis Sigebergensis commissus fidei, sed nec ab eo cognitus, libris De sancta Trinitate et ejus operibus sese addidit circa annum millesimum centesimum decimum quartum. Quandoquidem vero non nisi triennio elapso id operis perficit, infra de illo dicam. Hic advertisse sufficiat ipsos inchoatos fuisse sub abbate Berengario, et quidem circa annum millesimum centesimum decimum quartum. Primum ex eo conjicio, quod Rupertus ipse asserat opus istud a se susceptum priusquam notus fuerit Cunoni, cujus tutelae se a Berengario e vivis excedente commissum scribit in epistola ad Cunonem abbatem; quae incipit: Cuicunque fideli animae, et praemittitur ante libros De Trinitate. Alterum ex eo quod in illis triennium insumpserit, et anno millesimo centesimo decimo septimo perfectos Cunoni abbati Sigebergensi obtulerit, jam sub Heribrandi abbatis, qui Berengario successit, obedientia, ut idem in eadem epistola testatur.
 
 
-[0047A] {#pl.167.0047a}
+[47A] {#pl.167.47a}
 Opus istud Ruperti De sancta Trinitate et operibus ejus, ad triennium productum aestimo, eo quod diversis fuerit interturbatum quaestionibus, quae Ruperti studia alio distraxerunt.
 
 
-[0047B] {#pl.167.0047b}
+[47B] {#pl.167.47b}
 Imprimis enim cum Rupertus suorum quemdam audivisset profitentem se a scholis Guillelmi Catalaunensis episcopi, et Anselmi Laudunensis decani, qui tum in Gallia florebant, accepisse Deum ita velle malum quod opponitur virtuti, ut Adami praevaricatio ex divina fuerit voluntate; ille, fidei succensus zelo, ad Guillelmum Catalaunensem et ad Anselmum Laudunensem scripsit libellum De voluntate Dei, in quo, distinctione divinae voluntatis in permittentem et approbantem acutissime exposita, Deum non velle malum, quod virtuti contrarium est, sapientissime demonstrat. Non tamen isto libello Rupertus animos opposita sentientes continuit, sed eorum in se adeo concitavit invidiam, ut in Rupertum frementes quasi Dei omnipotentiae detrahentem, eum tanquam sibi nimium sapientem, sed et a sanctorum Patrum, maxime S. Augustini, placitis recedentem, liberius judicaverint, insolentius arguerint, et iniquius damnarint. Hanc igitur calumniam ut a se propulset Rupertus, alterum De voluntate et omnipotentia Dei libellum scribit ad G. et A., in quo pluribus probat Deum non velle quod malum est, et ita plurima fieri quae Deus non vult, nullo tamen omnipotentiae Dei dispendio. Ista ex prologis ad hujusmodi libros discere est: ex quibus insuper constat primo hosce libros De voluntate et omnipotentia Dei a Ruperto editos non fuisse ante annum millesimum centesimum decimum tertium; nam Guillelmus Catalaunensis, ad quem primum scripsit, non fuit creatus episcopus ante hunc annum millesimum centesimum decimum tertium, quo praedecessor ejus decessit. Secundo non esse emissos nisi post annum millesimum centesimum decimum quartum; et post incoeptum opus De sancta Trinitate. Nam sub Heribrando abbate saltem librum alterum, qui est De omnipotentia, editum esse, fidem facit prologus ad istum librum De omnipotentia; Heribrandus autem successit Berengario, ut ipse Rupertus tradit in epistola ad Cunonem abbatem, quae inc.: Cuicunque fideli. Berengarius vero non excessit, nisi post susceptum opus De S. Trinitate et anno millesimo centesimo decimo quarto abeunte; nam ut supra jam notavi, tribus annis ante annum millesimum centesimum decimum septimum, quo libros De S. Trinitate perfecit, et quidem sub Berengario abbate, antequam scilicet in Cunonis notitiam Rupertus ex Berengarii commendatione veniret, huic operi De S. Trinitate Rupertus se accinxerat. Tertio denique exiisse hujusmodi libros ante Ruperti Commentarium in Joannem expresse declarat Rupertus in epistola nuncupatoria hujusce Commentarii ad Cunonem, quae incipit Meditatus, et in editione Coloniensi reperitur, in editione vero Parisiensi desideratur. In ea dicit jam se scripsisse libros apologeticos De voluntate et omnipotentia Dei.
 
 
-[0048A] {#pl.167.0048a}
+[48A] {#pl.167.48a}
 Per id temporis, post editos libros De voluntate et omnipotentia Dei, sed antequam opus De S. Trinitate complevisset, et proinde ante annum millesimum centesimum decimum septimum, Rupertus elucubravit Commentariorum in Joannem libros quatuordecim, maxime ut corporis et sanguinis Christi veritatem in altaris sacramento defenderet adversus eos qui, Berengarii errores secuti, contendebant corporis et sanguinis Domini sacramentum figuram duntaxat esse rei sacrae, verba S. Augustini malo sensu diripientes, ut habet epistola citata, quae inc.: Meditatus, quae Rupertum jam scripsisse libros apologeticos De voluntate et omnipotentia Dei, expresse declarans, hujusmodi Commentaria in Joannem libris istis esse posteriora aperte significat. Ipsa autem anteriora esse libris duobus et quadraginta completis De S. Trinitate et ejus operibus certum habeas tum ex catalogis ipsiusmet Ruperti in libro primo in Regulam S. Benedicti, et in epistola ad Cunonem episcopum ( Primitias ), et Reineri libro supra citato, et Bellarmini libro De scriptoribus ecclesiasticis in Ruperto; tum maxime ex Ruperti libro tertio De operibus Spiritus sancti, qui duorum et quadraginta librorum De S. Trinitate tricesimus sextus est, capite vicesimo quinto in fine; ubi cum Rupertus haec verba serpentis primos parentes decipientis, non moriemini, sed eritis sicut dii cum istis Christi promissis. Qui manducat hunc panem vivet in aeternum, contulisset, ait: « Sed et de his alio in opere plenius diximus, idcirco nunc plura dicere supersedemus. » His enim verbis alio in opere librum sextum Commentariorum in Joannem indicat manifeste, cum in nullo alio quam in hujusmodi sexto libro, Rupertus illa serpentis, et ista Christi promissa, de corpore Christi et ejus manducatione fusius exposuerit, ut ex attenta et repetita Ruperti lectione facile quivis deprehendere potest: sed et tres essentiae modos secundum quos Rupertus in capite vicesimo primo ejus libri tertii De operibus Spiritus sancti asserit, altaris sacramentum vere esse corpus et sanguinem Christi, nomine nempe, re et effectu, qui diserte expositos ibidem adverterit, pergratam et perutilem esse judicabit repetitionem eorumdem quae scripsit in epistola nuncupatoria hujusmodi Commentariorum. In libro primo et in libro quarto In Cantica canticorum ista quidem vera Christi promissa cum fallacibus illis serpentis Rupertus diffusa satis oratione contulit, et ea corporis Christi manducationi aptavit. At libros istos in Cantica nondum exiisse, cum tertium hunc tibrum De operibus Spiritus sancti composuit, infra dicturi sumus.
 
 
-[0049A] {#pl.167.0049a}
+[49A] {#pl.167.49a}
 Expletis itaque his in Joannem Commentariis Rupertus anno salutis millesimo centesimo decimo septimo, indictione septima, opus De S. Trinitate, a tribus annis incoeptum, libris duobus et quadraginta perfecit, et ad auditum publicum perducens, Cunoni abbati Sigebergensi dicat et offert per epistolam, Cuicunque, a qua et nos ista accepimus. Et sic tribus nis annis Rupertus duos De voluntate et omnipotentia Dei apologeticos libellos; Commentariorum in Joannis Evangelium libros quatuordecim; et De S. Triniate ac operibus ejus duos et quadraginta libros, in quibus omnes sapientiae et scientiae thesauri reconditi sunt, divina prorsus sacrae Scripturae intelligentia composuit.
 
 
-[0049B] {#pl.167.0049b}
+[49B] {#pl.167.49b}
 Eodem hoc anno millesimo centesimo decimo septimo, dum magis in Gallia de voluntate et omnipotentia Dei ferverent disputationes, Rupertus vili, ut ipse narrat libro primo in Regulam sancti Benedicti, insidens asello, uno puero comitatus, ivit in Franciam, ut adversus nominatissimos sacrae theologiae magistros (quorum alter erat magister simul et episcopus Guillelmus Catalaunensis, alter vero quovis episcopo famosior, quamvis non esset episcopus, Anselmus Laudunensis) praelium disputationis committeret. Venit itaque Rupertus; et ut venit, vicit; extunc enim exstincta aut oppressa siluit disputatio, satisque cesserunt magistri, unus scilicet hoc eodem anno millesimo centesimo decimo septimo, statim atque Rupertus accessit; et alter, quocum acerbum Rupertus habuit conflictum, vix integrum annum suPervixit. Rupertum in asino sedentem, ut doctores subigeret cum puero in civitatem ingressum, ut sapientes et in lege peritos confunderet, stupent omnes, et eo qui veritati debetur plausu triumphantem cuncti proclamant. Hujus autem triumphi decus prosequi non vindicis est, sed historici partes agentis. Observasse satis sit ista hoc anno contigisse. Cum Guillelmus Catalaunensis episcopus (quem procul dubio magistri et episcopi titulo insignitum Rupertus loco citato in Regulam S. Benedicti denotat) isto anno 7 millesimo centesimo decimo septimo viam universae carnis fuerit ingressus; et Anselmus Laudunensis (quem Rupertus ibidem non episcopum, sed quolibet episcopo famosiorem dicit) anno millesimo centesimo decimo nono, uno scilicet, ut 8 Rupertus habet, anno post conflictum, vita functus narretur ab ipsis Galliae Christianae scriptoribus, qui proinde sine ulla dubitationis disjunctione mortem illius anno millesimo centesimo decimo nono scribere debuerat.
 
 
-[0049D] {#pl.167.0049d}
+[49D] {#pl.167.49d}
 Post haec Frederico, qui juxta Chronicum magnum anno millesimo nonagesimo nono Coloniensis archiepiscopus creatus est, et huic Ecclesiae praefuit annis tribus et triginta, Rupertus innotuit, Cunonis abbatis Sigebergensis industria, qui, Frederico audiente, quaedam Apocalypseos capitula Ruperto proponebat; ut ex prompta Ruperti expositione ipsi compertum fieret Rupertum ultra id quod antiquiores Patres hunc librum exponendo senserunt, et dixerunt, utiliter posse aliquid supererogare. Insuper, ut Rupertus hujus libri expositionem aggrederetur, Cuno vehementer institit, nec persuadendo destitit, donec tandem Ruperti reluctantem animum sollicitis urgens precibus eo illum adegit, ut in Apocalypsim duodecim libros scriberet, quos Frederico Coloniensium archipraesuli dicavit. Ista Rupertus in prologo ad hujusmodi libros, et in prologo ad librum secundum enarrat, multa tamen suiipsius demissione, et erga Cunonem, « altiore de ipso, inquit, sentientem animi gratitudine. » Nec minus celebre de his Ruperti libris Joannes Coclaeus profert judicium, qui in epistola ad Henricum abbatem Tuitiensem anno millesimo quingentesimo vicesimo sexto, cum Ruperti opera istis celebrasset: « Talis, inquit, ac tantus est auctor iste, ut lectorem non modo erudiat scientia, verum etiam accendat ad pietatem, ad sanctitatem vitae praeparet, decus Germanicum, doctor vere solidus, qui cum veteribus quibusque cum Graecis, tum Latinis, in sacrarum litterarum enucleatione haud immerito comparari possit; » prae caeteris illum ex Apocalypseos expositione commendat: « Quis enim, subdit Coclaeus, ex omnibus aut diligentius aut luculentius uberiusque scripsit in Evangelium Apocalypsimque Joannis? quis sic omnia verba expendit; quis sic omnia Scripturis declarat et munit? » Tandemque explanationis istius commendationem paucis concludit: « In Apocalypsim omnes omnium commentarios longe superavit. »
 
 
-[0050C] {#pl.167.0050c}
+[50C] {#pl.167.50c}
 Rupertus his peractis jam pene dormitans excitatur a Cunone Patre coenobii Sigebergensis, qui opportune, importune insistere coepit, ut de Incarnatione Domini Cantica canticorum explanaret. Ad haec autem instantis Cunonis vota. Ruperti animo succurrit propositum scribendi de Incarnatione Domini, quod junior conceperat ex occasione qua compositum ab eo fuisse supra diximus carmen heroicum De Incarnatione Domini. Et ex alia quae circa tempus idem accedit, nimirum quod frater quidam innocentis et mundae et simplicis intelligentiae ipsi retulit se vidisse Filium Dei Dominum nostrum Jesum Christum sedentem super altare suum; et circa illum collegium sanctorum, Rupertumque assistentem cum quiete, et tenentem Cantica canticorum. Quibus omnibus erectus Ruperti animus tantae molis suscepit negotium, quod septem libris feliciter explevit. Haec omnia me docuit Ruperti prologus ad hujusmodi libros.
 
 
-[0050D] {#pl.167.0050d}
+[50D] {#pl.167.50d}
 Verum quo tempore libri isti conscripti fuerint nullibi reperio, a nullo audio, ex nullo infero, unde nec illud definire audens, meas duntaxat conjecturas ex quibusdam certis proferam. Primo hujusmodi libros a Ruperto compositos post libros. De Sancta Trinitate ac operibus ejus suadet, quod in prologo ad illos, et maxime in libri quarti initio Rupertus fatetur beatam Virginem secum de gloria Trinitatis collocutam. Quod contigisse verosimile est, dum gloriam S. Trinitatis et ejus opera in hujusmodi viginti quatuor libris descripsit. Secundo Rupertum in Cantica scripsisse priusquam manum ultimam daret libris in Matthaeum De gloria Filii hominis, extra omne dubium est, tum ex libro duodecimo De gloria Filii hominis, circa finem, ubi librorum in Cantica meminit; tum ex epistola Ruperti ad Cunonem episcopum, quae incipit, Primitias, ubi suis, quae ei dicat, operibus accenset libros in Cantica; et tamen ibi profitetur se ad librum octavum duntaxat perduxisse incoeptum opus De gloria Filii hominis, quod postea in decimo tertio complevit. Tum quia dum Cantica explanavit, nondum suum de dono coelesti secretum prodiderat, nisi privatim Cunoni; et tamen adjuratus a Cunone palam illud aperit in isto libro duodecimo De gloria Filii hominis. Tertio hujusmodi libros In Cantica canticorum a Ruperto editos priusquam libris in Matthaeum De gloria Filii hominis vel primam admovisset manum, nemo inficias ierit, cum in prologo in Cantica canticorum. Cuno, quo instante istud opus susceptum est, non nisi Patris coenobii Sigebergensis nomine insignitus legatur ( Cuno Pater caenobii Sigebergensis ). In prologo vero ad primos etiam libros in Matthaeum, Cuno iste praefulgeat Venerabilis quondam abbas coenobii Sigebergensis; nunc autem praesul Ecclesiae Ratisponensis ). Ex his enim patentissimum est Cantica canticorum, Cunone adhuc abbate, a Ruperto fuisse explanata; Matthaeum vero pro gloria Filii hominis, ipso jam episcopo, et proinde post annum millesimum centesimum vicesimum sextum, quo juxta Dodechinum in appendice ad Matianum Scotum, Ecclesiae Ratisponensis praefectus est, incoeptum completumque fuisse.
 
 
-[0051C] {#pl.167.0051c}
+[51C] {#pl.167.51c}
 Neque te moveat quod Rupertus libro octavo in Matthaeum scribit quod Cuno paterfamilias coenobii Sigebergensis primus quidem suaserit opus istud De gloria Filii hominis. Hoc enim quid aliud arguit, quam quod Cuno dum Sigebergensi coenobio praeerat, jam Rupertum induxisset ut de gloria Filii hominis scriberet, quod non est aggressus nisi Cunone episcopo, ut prologus ad hujusmodi libros aperte testatur. Non est igitur unde proferre dubitem libros De Incarnatione Domini, in Cantica canticorum esse libris De gloria Filii hominis in Matthaeum aetate majores, quippe qui prodierint istorum ne quidem concepto proposito. Iis addere juvat, quod si jam incoeptum opus De gloria Filii hominis in Matthaeum abrupissent libri in Cantica, Rupertus hoc non siluisset in libri octavi capite, ubi rationes quibus Cunonis impulsu inchoatum opus in septimo libro dimiserat, proferre studet; nec tamen ullam hujusmodi librorum habet mentionem. Denique a Cunone adhuc abbate inductum fuisse Rupertum ut de Incarnatione in Cantica ageret; et a Ruperto compositum hoc opus antequam libros De gloria Filii hominis exordiretur, constat vel ex eo quod ipse Rupertus in libro octavo De gloria Filii hominis non obscure indicet se hactenus, nempe dum septem hosce libros elucubravit, et donec Fridericus ipsum compulerit ad scribendam historiam David ex libris Regum, uni solummodo intentum esse operi, et debiti unius tantum debitorem. Quod sane minus vere dictum putaretur, si eodem illo tempore Cuno opus illud in Cantica a Ruperto importune et minus opportune exegisset. Illud ergo debitum, exhibendi scilicet hominum naturam castis amoris osculis Verbo Dei Filio in sinu Virginis desponsatam, Rupertus jam solverat, cum gloriam ipsiusmet Filii hominis exponere est aggressus.
 
 
-[0052A] {#pl.167.0052a}
+[52A] {#pl.167.52a}
 Rupertus quidem libro primo in Regulam sancti Benedicti, sua, quae hactenus emiserat, opera enumerans, hujusmodi libros in Cantica non recensuit et tamen ibidem tradit opus De gloria Filii hominis, nunc novissime a se Cunonis rogatu incoeptum; in quo cum totus esset, ab eodem interpellatus est unde et isto opere quasi laborum suorum meta catalogum istum definit: ex quo deducere promptum est inter Opera Ruperti, quae ante hujusmodi libros in Regulam exierant, et proinde ante incoeptos libros in Matthaeum, quae ibi numerantur, opus De Incarnatione in Cantica non esse computandum.
 
 
-[0052B] {#pl.167.0052b}
+[52B] {#pl.167.52b}
 Haec advertens, fateor, haesi suspensus; at perpendens argumentum istud negativum gravioribus tot supra positis non praeponderare, sed levioris prae illis esse momenti; maxime cum nullus exstet Ruperti librorum elenchus etiam a Ruperto editus, qui aliquod ex ipsius operibus non omiserit, ut patet attendenti. Hinc opus in Canctica duxi praetermissum in hocce catalogo sicut et opus in Job, et libros De voluntate et omnipotentia Dei, quos tamen a Ruperto juniore ante indicem istum compositos habeo. Quod si in postrema, quam ad Romanum pontificem direxit, enumeratione hos, et insuper Annulum tribus constantem libris, et libros in Regulam jam editos siluit, omissio ista non nisi humilitatis argumentum est, qua Rupertus in suis recensendis parcissimus fuit et indiligens. Nulla ergo jam subesse potest ratio libros istos de Incarnatione in Cantica canticorum trajiciendi post opus De gloria Filii hominis, aut alia quae istud subsecuta sunt. At non ita certo constat hujusmodi libris Ruperti Commentarios in duodecim prophetas esse posteriores. Hoc tamen conjicere mihi est ex prologo ad sex ultimos prophetas, qui innuit Rupertum eo ardentius in sex priores scripsisse, quo ferventiorem in Verbum incarnatum amorem sentiebat, quem haud dubie scribens in Cantica canticorum de Incarnatione Domini conceperat. Locum igitur inter Apocalypseos expositionem et Commentarios in duodecim prophetas obtineat opus istud Ruperti De Incarnatione Domini in Cantica canticorum, septem libris digestum.
 
 
-[0052D] {#pl.167.0052d}
+[52D] {#pl.167.52d}
 Expleto hoc opere Fridericus archiepiscopus Coloniensis, et Cuno abbas Sigebergensis, Ruperto stimulos, ut ipse loquitur 9 , apponunt, ut duodecim prophetarum interpretetur vaticinia, quod et ipse non tam his incitatus quam amore Filii quem Deus promiserat per prophetas suos, fervens et promptus suscipit. At uti per biennium sex priorum expandit areana, et finem Micheae, qui in isto ordine sextus est, attigit, imperfecto opere resedit, studio refrigescente, eo quod Nahum, qui septimus sequitur, vix aliquid de Christi in carnem adventu loqueretur 10 .
 
 
-[0053A] {#pl.167.0053a}
+[53A] {#pl.167.53a}
 Interim Cuno, existimans hoc opus a Ruperto perfectum, cum ipso hospitatus in ejus monasterio, quasi per otium egit de sanctorum prioris etiam Testamenti certaminibus et triumphis; Ruperto autem pronuntiante in eis vicisse Verbum Dei 11 ; Cuno adhuc abbas, necdum episcopus, isto Ruperti effato adeo delectatus est, ut repente in istam vocem erumpens: Scribe mihi librum de victoria Verbi Dei, et ipse saepius repetens non destiterit, donec Rupertus ejus votis annuens, opusculum De victoria Verbi susceperit, quod tredecim libris consummavit ut ipse declarat in prologo ad sex posteriores prophetas. Sapientibus admirationi fuit et amori opusculum istud, quod propterea multo studio evolvebat ut ipse refert in libro duodecimo De gloria Filii hominis; uti quidem De victoria Verbi libri duodecim tantum numerantur. At errorem esse scriptorum infra ostendemus.
 
 
-[0053B] {#pl.167.0053b}
+[53B] {#pl.167.53b}
 Huic operi finem Rupertus vix posuerat 12 , et ecce Ekkembertus venerabilis abbas Corbeiensis ipsum impellit ut eodem studio, quo sex prophetas anteriores tractaverat, tractaret et posteriores. Nec solus instat; simul enim Eginhardus prior Busensis coenobii per duos fratres epistolam ad Rupertum dirigit, qua inter caetera ipsum sic alloquitur: « Debes adhuc amori, debes honori et obsequio, dilecte Christi, per ipsum autem et propter ipsum nostro desiderio et verba oris ejus, sicut coepisti usque ad finem aperias, ne, si propter difficultatem eorum (qui Rupertum aemulabantur) tepidius forte secuti non fortiter cucurrerimus in odorem unguentorum ejus, tibi imputetur, qui introductus in cellario regis occultasti divitias sponsi quas ibi conspexisti, explanationem dico duodecim prophetarum, cujus partem dudum tanta perscripsi aviditate, ut viderer nunc primum tali me studio mancipasse. Quanto magis autem in parte delector, tanto vehementius in exspectationem totius exaestuo. » Haec ille ad Rupertum, qui istius hortatui cedens vel magis jussui Cunonis adhuc abbatis his verbis praecipientis « imperio Spiritus sancti praecipio tibi » humiliter obtemperans huic operi perficiendo sese assiduus tradit, quod triginta duobus libris absolvit.
 
 
-[0053D] {#pl.167.0053d}
+[53D] {#pl.167.53d}
 Hos autem ubi complevit duos et triginta libros in duodecim prophetas minores, et tredecim libros edidit De victoria Verbi.
 
 
-[0054A] {#pl.167.0054a}
+[54A] {#pl.167.54a}
 Cuno abbas Sigebergensis a Ruperto jam coenobii Tuitiensis abbate exigit ut scribat De gloria Filii hominis. At Cunonem hoc exigentem Rupertus impatiens audivit, eo quod, ut ipse tradit, « jam ipsum angustaret cura domus Domini, quae credita est ei, et scripta sua sic legerent plerique ut ei insidiarentur 13 . »
 Haec Cunone necdum episcopo, et ita ante annum millesimum centesimum vicesimum sextum contigisse perspicuum fit ex libro octavo De gloria Filii hominis; ibi enim circa initium scribit, quod Cuno paterfamilias coenobii Sigebergensis suaserat ipsi ut hoc opus aggrederetur 14 . Inter haec vero Cunonis vota pro gloria Filii hominis, qui benedicentes se benedicit, et se confitentes confitetur, non solum coram Patre suo, sed et coram hominibus, ipse Filius hominis Cunonem in Ecclesiae Ratisponensis pontificem elegit et assumpsit anno millesimo centesimo vicesimo sexto, ipso suae glorificationis tempore. Anno enim salutis millesimo centesimo vigesimo sexto, si fides sit Dodechino in appendice ad Marianum Scotum; cum clerus et populus, ut Rupertus habet 15 , in partes pro eligendo sibi pastore divideretur, fieretque periculosa partium contentio; aliis hunc, aliis illum clamantibus, jamque prope esset ut, seditione invalescente, ad arma concurreretur, unus sapientior caeteris, cujus Deus tetigit cor, repente Cunonis nomen in medium protulit. Sicque omnium, sed magis Patris aeterni voce electus Cuno ipsis Rogationum diebus, ad gloriosae scilicet Ascensionis Domini festivitatem in sede Ratisponensis Ecclesiae ingenti totius cleri et populi plausu constitutus est. Illius igitur gloriae ne quid deesset, et ne Rupertus episcopo denegaret obsequium quod caeteri certatim vel spondere, vel praestare gestiebant, opus istud De gloria Filii hominis, quo vota Cunonis quondam abbatis Sigebergensis, modo Ecclesiae Ratisponensis antistitis, sedulus impleret, in spe supernae consolationis conatu non irrito 16 suscepit.
 
 
-[0054C] {#pl.167.0054c}
+[54C] {#pl.167.54c}
 Verum expleto septimo istius operis libro, antequam ad octavum transtulisset animum, manum et calamum, Fridericus opus alterum a Ruperto instantius deposcit 17 , ut scilicet in libros Regum sua studia convertens, Regum historiam, sed maxime Davidis, conscriberet. Et ita Rupertus inter Cunonis, qui nondum episcopus, ei dixerat: Scribe mihi de gloria Filii hominis et Friderici archiepiscopi Coloniensis imperia, quasi inter angustias anxius; cujus, an tutoris, an Ecclesiae principis, jussa teneret et exsequeretur dimidium cordis sui, ut ipse libro octavo, uni praebens et dimidium alteri gloriam Filii hominis perficere et Regum historias scribere, sicque utriusque vota et jussa complere, apud se statuit.
 
 
-[0055A] {#pl.167.0055a}
+[55A] {#pl.167.55a}
 Sed vero eo tempore de quibusdam Regulae S. Benedicti capitulis 18 quaestiones non contemnendas moverunt quidam servorum Dei viri religiosi monasticae professionis; de quibus ut rationes Rupertus proferret, ipsum ab incoepto De gloria Filii hominis opere Cuno jam episcopus dimovit, et ei per totum fere annum renitenti adeo institit, ut Rupertus tandem concedens, quatuor libros in Regulam Sancti Benedicti scripserit. Ipsorum primus est Ruperti brevis apologeticus, in quo et se a Cunone interpellatum conqueritur, et suorum aemulorum calumnias eluit, suaque Opera enumerat. Secundus vigiliae Dominicae noctis seriem explicat. Tertius est de altaris officio, ubi et durius increpat monachos, qui « sacris licet ordinibus insigniti, et sacris proinde altaribus dicati sint toti nihilominus in operibus manuum, sacrosanta altaris dimittunt officia, de quotidiana terribilium celebratione mysteriorum et jugi coelestium contemplatione sacramentorum nihil aut parum solliciti, quasi solo labore manuum ea, quae inimica est animae, vitari possit otiositas. Cum tamen in coenobiis bene ordinatis vix sufficiant ad cursum ordinis complendum dies aestivi, maxime si congregatio major vel numerosior fuerit; et si quando moliantur aliquid de opere manuum, communiter exeuntes ad operandum, quod propter brevitatem impensae horae, non tam opus dixerim, quam operis simulacrum, totum fere quotidianum spiritualis operis exercitium redditur insipidum, impeditum, et nonnulla sui particula mutilatum. » Quod dictum vult Rupertus non in otiositatis excusationem vel paupertatis injuriam, sed in eorum qui sacris vacant divinarum rerum otiis justam defensionem.
 
 
-[0055C] {#pl.167.0055c}
+[55C] {#pl.167.55c}
 Postea Rupertus agit de utilitate et colore vestium, et tandem de usu femoralium re agitata, explicit hic liber tertius. Quartus vero contentionem clericorum, qui dicentes, Ego sum Augustini, monachos ab ordinibus excludebant, et monachorum qui dicentes, ego sum Benedicti, clericis claustra praecludebant, multa sapientia comprimit et clericis claustra aperiens, et monachos ab ordinibus non prohibens.
 Rupertus his intentus ad librum octavum De gloria Filii hominis non est progressus, et tamen ex reverentia majori Friderico scilicet archiepiscopo, debita ad librum undecimum De glorioso rege David, processit: In quo etiam gradum paululum stitit 19 ut Cunoni jam episcopo sua omnia opera sisteret, ea tanquam fruges terrae cui benedicit Dominus quasi in cartallo positas, illi humiliter offerens. Haec ubi obtulit; mox ad opus De gloria Filii hominis, et ad Davidis regis Historiam ex libris Regum, sua studia revocat. Hanc enim epistolam, qua Rupertus sua opera Cunoni episcopo dicat, scriptam esse, dum in istis libris adhuc teneretur, procul est ab omni dubio; siquidem in ea tradit expresse se in altero opere, id est De gloria Filii hominis, usque ad octavum, et in altero, nempe De rege David, usque ad undecimum processisse, et se in illis nunc, cum hanc scribit epistolam, teneri. Insuper haec epistola declarat quod Cuno suae in Rupertum dilectioni et ipsiusmet Ruperti gloriae, ac etiam reipublicae Christianae bono non satis esse existimans, quod Rupertus privata simplicitate a triennio jam ipsi aperuisset quomodo coelestis intelligentiae donum a Christo et ejus Matre obtinuisset, eum sub tremendo adorandae Trinitatis nomine adjuraverit, ut quod privatim enarraverat, scriptis commendaret. Cunoni tamen sub tam adorando nomine adjuranti Rupertus necdum parere ausus fuerat. « Cui, inquit 20 , adjuramento cur obedire necdum ausus sim, Deus scit, et tu mihi conscius ex parte nosti. » Donec tandem divini hujus nominis sacro terrori humilis cedens in libro duodecimo De gloria Filii hominis secretum suum publicum fecit. Denique in haece epistola spondet Rupertus se cum vita comite perfecturum haec opera, ut dimittat et ista per manum Cunonis in conspectu Domini. Et quidem his omnibus distractus tandem haec opera De gloria Filii hominis tredecim libellis, et De rege David quindecim feliciter complevit. Quem hujusmodi librorum numerum ipse scribit in epistola qua paulo post Romano pontifici sua omnia Opera dicavit.
 
 
-[0056B] {#pl.167.0056b}
+[56B] {#pl.167.56b}
 His omnibus Cunonis sitim, qui aquas salientes in vitam aeternam quo magis epotabat, eo magis sitiebat, Rupertus nequaquam exstinxit, sed adeo excitavit, ut a Ruperto explicari fidei sacramenta sub Dialogo Judaei et Christiani enixius expeteret. Quibus annuens Rupertus opusculum quod, pro re vel qualitate suimet, Annulum placuit appellari, tribus edidit libellis ut ipse Rupertus Cunoni proloquitur ad libros De glorificatione S. Trinitatis et processione Spiritus sancti. Unde certo deducere est opusculum istud exiisse ante hujusmodi libros. Cum autem Rupertus et istud apposuit, Cuno « quasi irritato palato ex gustu boni saporis, » ait Rupertus in isto prologo, instanter ab eo petiit ut adjiceret loqui contra perfidiam Judaicam, primo de tribus personis unius summae Divinitatis et demonstraret Judaeo, quantumvis invito, Trinitatis gloriam testificatam esse ex lege et prophetis, quorum Scripturas legit et recipit. Deinde cur vel quomodo magis ad personam Filii pertinuerit carnis susceptio. Ultimo demonstrare quod tempus illud quo natus est Jesus Christus, quem confitemur et scimus Messiam, ipsum esse quem exspectabant Patres sancti proximum sibi, a veritate non discrepat, imo valde concrepat prophetiae quam patriarcha Jacob praelocutus est: Non auferetur sceptrum de Juda, et dux de femoribus ejus, donec veniat qui mittendus est.
 
 
-[0056D] {#pl.167.0056d}
+[56D] {#pl.167.56d}
 Cumque tractatum hunc De glorificatione sanctae Trinitatis aggredi Rupertus proponeret recordatus est quod olim legatus sedis apostolicae dominus Guillelmus, Praenestinus episcopus a Cunone, ipsi quaedam Ruperti opera exhibente, et ejus in sex priores prophetas explanationis exemplar tradente, sciscitatus fuerat an aliquid operis Rupertus edidisset de processione Spiritus sancti; ad quod cum indoluisset Cuno Rupertum nihi habere quod ad vestigia sedis apostolicae deferretur Ruperto visum est nonnihil utilitatis huic operi accessurum, si in illius decursus dulcedine, ut ipse loquitur in citato prologo, aliquid sermonis de processione Spiritus sancti permisceret. His itaque motus non solum de S. Trinitatis glorificatione, sed et simul de processione Spiritus sancti novem libros composuit.
 
 
-[0057A] {#pl.167.0057a}
+[57A] {#pl.167.57a}
 Vix finem dederat huic operi 21 , cum oppidum Tuitium anno a Virginis partu millesimo centesimo vicesimo octavo, incendio consumitur, e cujus flammis opus illud quod nuperrime conscripserat, et cujus nullum aliud exemplar ipsi supererat, illaesum eripuit; « de ipso fere ita sollicitus, » inquit ipse 22 , « sicut negotiator qui caeteris omnibus amissis et de omnibus desperans, saltem unam, quam forte nuper emerat, reservare cuperet margaritam. »
 
 
-[0057B] {#pl.167.0057b}
+[57B] {#pl.167.57b}
 Hoc eodem anno istud incendium descripsit in libro per viginti tria capita distributo, cui titulus est: De incendio oppidi Tuitii. Horrenda ista conflagratio sacris nequidem parcens; desolationemque omnium extremam perferens, occasio Ruperto fuit conscribendi duos alios libros, quos Meditationem mortis voluit nuncupari 23 .
 
 
-[0057C] {#pl.167.0057c}
+[57C] {#pl.167.57c}
 E flammis autem ereptum hoc opus De S. Trinitatis glorificatione et processione Spiritus sancti Romano pontifici obtulit cum aliis suis operibus, quae in epistola ad ipsum enumerat.
 Denique circa finem vitae, sed non ita mihi certo tempore, Rupertus scripsit in Ecclesiasten quinque libros, praeeunte epistola ad Gregorium, haud dubie monachum, utpote quem fratrem charissimum vocat; cujus annos qui habet, et istius operis aetatem facilius internoscere poterit.
 Ultimo, si fides sit editis, Rupertus conscripsit Vitam sancti Heriberti archiepiscopi Coloniensis, cum prologo ad Macuwardum e monasterio Sigebergensi ad illius sancti Ecclesiam assumptum. Conscripsit et B. Eliphii martyris passionem, praemisso prologo ad Albanum abbatem Sancti Martini. Posuit et Altercationem clerici et monachi, pro quo contendit licitum esse monacho praedicare. Scripsit et Epistolam ad Evehardum coenobii Brunwilarensis abbatem, in qua fratres ecclesiis praeficere licitum demonstrat. Habetur etiam Ruperti ad quemdam, qui ad eum scripserat, prolixa responsio De virginitatis laesione, et quod corrupta possit consecrari. Aliqua etiam scripsisse dicitur a Reinero 24 adversus quosdam religiosos, quorum unus presbyter, Imo concubinarius, presbyteros concubinis libere uti posse mendaciter astruxerat. Qua autem aetate ista scripta sint utcunque discere potes, si tibi praesto sint hujusmodi abbatum catalogi; quibus mihi deficientibus ne tibi in omnibus desim, ipsorum nomina indicasse sufficiat.
 
 
-[0058A] {#pl.167.0058a}
+[58A] {#pl.167.58a}
 Data hac brevi et per ordinem accurate digesta serie Ruperti elucubrationum, brevissimus jam iste sit, sed accuratissimus omnium Ruperti Operum elenchus, qui uni oculo omnia Ruperti Opera in promptu subjiciat.
 
 ### RUPERTI JUNIORIS ADHUC ET NONDUM PRESBYTERI OPERA HAEC SUNT.
@@ -579,5 +578,5 @@ Hymnus Saphicus de Spiritu sancto. Libellus solutae orationis de statu coenobii 
 ### V.
 
 
-[167] {#pl.167.167}
+[167] {#pl.167.167.2}
 Molanus in Catal. SS. Belgii, et Surius die 3 Martii, Mem. Martyr. Bened. cum Menard. Observ. cad. die 3 Martii. Item Menolog. Bened., ubi sic legitur: Eodem die natalis S. Ruperti abbatis Tui., etc., ad diem 3 Martii; et Arnaldus Won. l. V Ligni vitae. Vide lib. VIII De divin. offic., c. 4. Baron ad hunc ann. L. I. in Regul et in. epist. ad Cunon. episc., quae incipit, Primitias. Rup. episc. citata Primitias. Vide epist. laudat. Gallia Christiana. Lib. cit. in Regul. In Prolog. ad libros XII proph. Rup. in prolog. ad sex posteriores prophet. Rup. in prolog. in Nahum. et in prol. ad libros de vict. Verb. Rup. in prol. ad sex poster. prophetas. Rup. in prol. ad lib. De gloria Fil. hominis. L. X De gloria Filii hominis. L. XII De gloria Fil. hominis. Rup. in prolog. ad libros De glor. Fil. hom Rup. l. VIII De gloria Fil. hom. Rup. l. I in Regul. Vide epist. quae inc. Primitias. Epist. cit. Rup., cap. 19. De incendio oppidi Tuitii. Ibid. Vide lib. I, c. 2. Lib. cit. Non exstat. Desideratur. Non exstat. Exstat in 12 capita distributus. Non exstat. Horum primus est apologeticus. Lib. in Reg. S. Bened. Epist. ad Cun. episc. Rup. epist. ad. Rom. pont. L. I in Regul, in epist. ad Cunon episcop. L. Meditat. mortis, c. 2. Ut colligitur ex epist. Dedicat. Pio V, an 1566 Qui an. 1612, ab ipsomet recognitus, expolitus et auctus fuit, ut ipse praefatur ad lectorem in edit. Colon. an. 1613. Lib. De script. eccl. et lib. III, c. 11, De sacram. eucharis. Prof. in lib. De process. Spiritus sancti ad Cunonem episcopum. Ait Valdensis l. De sacram. c. 47, 67 et 93. Lib. de Scrip. eccl. et l. III, c. 11, De sacram Eucharist. Possevino in Apparatu, Raynerio in Syntaxi I p. opusc. S. Ansel. In 3, disp. 180, c. 1, n. 5 seqq. Loc. cit. In Germana appendice ad Sigeber. ad an. 1109 (Patrol. t. CLX) . Haec omnia testatur R. P. Bertrandus Tissier in tom. III Biblioth. Cisterc. in praefat. ad Opera B. Guillelmi S. Theodorici; et ad finem epistolae istius. Adnot. 3 ad primum caput illius tractatus. Tom. IV Chronic. ord. S. Bened., ad an. Christ. 852, in Catalogo abbatum mon. S. Vitoni, et ad calcem operum Lanfranci, quae R. P. D. Lucae d' Achery studio prodierunt (Patrol. CL) . Lib. De scrip. ecc. et in Catal. illustrium virorum. Centur. XI. c. 10, pag. 605. Adnot. ad hanc epist. et ad lib. De sacram. corp. et sang. Domini. In syntaxi primae partis Opusc. S. Anselmi. In Biblioth. Cistere. Lib. I in Reg. Lib. II De divin. offic., c. 21 et 22. Lib. III De divin. offic., c. 10. Lib. VII, n. 806 et 812, et ad an. Christi 1124-1145. Assert. quinta ad prop. tertiam, tit. 2. In vindiciis censur. Sorbon., pag. 41, et I parte orthodoxi adversus Jacobi Sirmondi Antirrhet II, pag. 561, et in partem secundam Antirrhet., pag 619 et 620. Lib. I in Reg. L. I in Regul. cent. cit. Loc. cit. Hugone Menardo loc. cit., Bucel. in Menologio, et Lanne Benedict. En la Vie du vénérable Rupertus. in Catal. illust. viror. et in lib. De scrip. eccl. et in Chron. Hirsaug. Verba sunt Ruperti in l. XII, cap. 26, De gloria Filii hominis, t. III, p. 680. Ut refert lib. XII c. 26, De gloria Filii hominis. lb. VII De gloria Filii hominis. Lib. XII, c. 26, De gloria Filii hominis. Contra quos scripsit lib. De voluntate et omnip. Dei et Apologeticum, qui est primus liber in Regul. S. Bened. Ut refert in lib. I in Regul S. P. nostri Bened. sub finem. Lib. XII De gloria Filii hominis. La Reponse au Ier Traite de la perpétuité de la oy de l' Euchar., pag. 28 et 29. Hanc Bellarmini censuram minus provide secuti sunt Valerus Andraeas in sua Bibliotheca Belgica ad Rupertum; Possevinus in Apparatu Theoph. Rayn. in Syntaxi primae partis opuscul. S. Anselmi et alii recentiores. Lib. cit. et infra en la Reponse au IIe Tr., pag. 284. In magno Chronico. Rup. in l. De laesione virginitatis. Ep. ad Cun. episc. et in Apolog. Verba Ruperti in Apologetico. Ut Rupertus conqueritur in Apologetico. Concio in psal. LXIII. AUG., concio 2, 3, in eumdem psal. In Catechesi. Universa Ecclesia catholica tenet, quod in Euch. verum corpus et verus sanguis Christi est. Tribus modis Christi corpus et sanguis sunt in altari, nomine, re, et effectu. Sola specie exteriori differt corpus quod in cruce pependit ab eo quod est in sacramento. Hanc vel unam fidei Ruperti explicatissimam professionem, qua non solum effectu, sed etiam re panis dicitur esse caro Christi et vinum esse sanguis ipsius, Claudius minister si audisset, haud dubie Rupertum tot in locis (pag. 104, 125, 198) non produxisset quasi effectu duntaxat, et non re panem dici et esse Christi corpus, et vinum ejus dici et esse sanguinem incunctanter docuisset. Art. 36 confessionis fidei Calvinistarum. Lib. I et III De euch. In prol. ad lib. De sacram. corporis et sang. Domini. Sess. 13, c. 7, et can. 4 et 8. Lib. VI in Joan. Lib. sent. Pros., in quo ista modo non legitur. Lib. Sent. Pros., sent 339, et leg. in c. Qui discordat De consec., d. 2. Serm. 2, De verb. Apost., et legitur in c. Qui manducat., De consec., d. 2. Loc. cit. August. tract. 26. in Joan. et legit. in c. Credere, De consecrat.--2, et in c. Ut qui., d. ead. 1. Aug., ser. de ver. Dom., et refertur in c. Quid est, De cons. d. 2 et ser. in ter. 2 Paschae, ut refertur in c. Quia passus, De consecr., ead. d. La réponse au Ier Ttraité De la perpétuité de la foi De l' euch. pag. 29. Floruit ab anno 1104 ad an. 1130. Lib. De sacr. alt. c. 14, Lib. adv. haer. Valent., pag. 34. Tertullianus lib. IV contra Marcion. Origenes l. VIII contra Celsum. Greg. Nyss. serm. Catech. De divin. Sacram. Ambrosius lib. de iis qui myst. init. c. 9, et lib. IV De sacram. c. 4 et 5. Hesychius lib. VI in Levit. c. 22. Chrysostomus hom. 83 in Matth. Cyrill. Alexand. epist. ad Calos. Euthimius in Matth. Isidorus lib. I De off. eccles. 18. Beda, homilia in illud Joannis, « Vidit Joannes Jesum venientem ad se. » Lib. De corp. et sang. Dom., passim. Floruit ad an. 1080. Ad an. 1130 floruit. Ubi supra, p. 29. Circa ann. 635. Circa ann. 720. Circa ann. 740. Circa ann. 787. 806 Has Ruperti vindicias auctor emiserat priusquam a firmissimo catholicae fidei defensore, sapientissimoque doct. D. Arnaldo liber ultimus prodiisset. Lib. III De corpor. et sang. Christi in euch. veritate. In tract. quem eo inscripsit tit.: Determinatio Fr. Joan. de Parisiis Praedicat. de modo existendi corp. Chr. in sacr. alt. alio quam sit ille quem tenet Eccl., ut egomet in ms. cod. legi; in quo epistolam Lego et relego, etc., de qua superius plura notavimus, agnoscit esse Anselmi, sed ad Valranium nullo modo dicit fuisse directam, ex Valdensi Vasquez inscite posuit. Lib. de scrip. eccl. ad Rup., obs. prima. Huic argumento accedat quod Joan. Paris, ord. Praed. in cit. Determin. eas scriptorum ecclesiasticorum sententias colligens quibus utcunque probari possit modus existendi corporis Christi in altaris sacramento per unionem hypostaticam panis et vini cum Verbo, mediante Christi corpore, nihil de Ruperti sententia; nullaque ex ipsius operibus verba protulit, quae sane non siluisset si hypostaticam hujusmodi unionem panis cum Verbo in ipsis aperte doceri intellexisset. In anch. Lib. De corp. et sang. Domini, c. 18. Apolog. II, sub finem. Hom. 24, in. I ad Cor. Hom. 3 in Epist. ad Ephes. Lib. De iis qui init., c. 9. Lib. VI, in Lev. c. XXII. Orat. 237, t. III. Lib. IV, cap. 2, maxime vers. 54, 55, 56, 57, 58, 59, 62, 63, 64, etc. Remigius, sive Remensis, ut contendit Villalpandus, sive Lugdunensis episcopus, ut inscribunt alii; sive Altissiodorensis monachus, ut Albertinus et alii sanius judicaverunt, haec scripsit in cap. X, l. ad Corinth. Similia scribit in cap. XI, ejusdem Epistolae. Lib. IV orthod. fidei, c. 14. Lib. Dominus vobisc., c. 8. Lib. De div. off. In tractatu De celebratione missae. Lib. cit., c. 5. Lib. cit., c. 6. In Apolog. II. Serm. cit. De div. sacram. Lib. De iis qui initiantur, c. 9; et lib. IV, De sacr., c. 9. In I ad Cor., c. X. Réponse au traité De la Perp., p. 28. Homil. 42 in I ad Cor. C. Ego Berengarius, d. 2, De consecr. In prologo. Haec facund. l. IX et ult. L. I De divin. offic., c. 17; et epist. ad Cunonem, quae inc. Meditatus, et alibi. Epist. nuncup. ad Cun., cujus initium Meditatus, et l. III in Exod. c. X. Lib. De transsubstantiatione, pag. 184, 185, 197. Pag. 316, 318. Pag. 225. Pag. 247. Pag. 317 et 318. Pag. 320. Pag. 319. Pag. 385. Pag. 319. Pag. 320. Pag. 342. Pag. 345. Pag. 383. Pag. 394, 395. Pag. 184. Ibid. Pag. 395.

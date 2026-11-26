@@ -1,17 +1,17 @@
 ---
-id: pl.139.218
-sigla: pl.139.charter
+id: pl.139.218.la
+work: pl.139.218
 title: "Charter"
-work: "Charter"
 creator: "Albert of Micy"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/218.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Charter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Albert of Micy  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Charta
 ALBERTI CHARTA QUA Praedia quaedam coenobio Gemeticensi, in quo monachum inducrat, confirmat.

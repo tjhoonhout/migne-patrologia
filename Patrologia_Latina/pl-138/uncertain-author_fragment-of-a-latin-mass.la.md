@@ -1,17 +1,17 @@
 ---
-id: pl.138.1184
-sigla: pl.138.fragment-of-a-latin-mass
+id: pl.138.1184.la
+work: pl.138.1184
 title: "Fragment of a Latin Mass"
-work: "Fragment of a Latin Mass"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1184.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Fragment of a Latin Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Fragmentum Missae Latinae
 FRAGMENTUM MISSAE Ab initio usque ad Evangelium, ad instar superioris variis precationibus interpolatae.
@@ -149,5 +148,5 @@ Impellit me ministrandi officium hostiam salutarem offerre pro populi delicto, s
 Caetera desunt.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Ex loco citato verba cardinalis Bonae hic sistimus: « Illud autem hoc loco non est praetermittendum, quod cum omnes Introitus ex psalmorum versibus ut plurimum compositi sint, Gregorius eorum auctor non eam Psalterii versionem secutus est, qua hodie omnes Ecclesiae in divinis officiis utuntur, sed veterem quae ante S. Hieronymum in usu erat, et a sanctis Patribus Itala et Vulgata dicebatur: atque idem in Responsoriis, Tractibus, Offertoriis, et Communionibus exactissime observavit. Quae res cum nonnihil habeat caliginis, breviter elucidanda est; plerique enim ignorant quae fuerit ista versio, et ex quibus fontibus emanarit. Id vero ut clarius explicetur, paulo altius ejus initium repetendum est. Notum est omnibus vel mediocriter eruditis quantae olim auctoritatis fuit ante et post Christi adventum septuaginta duorum Interpretum Graeca ex Hebraico sermone translatio. Illa enim Judaei in synagogis utebantur, teste Tertulliano, qui de ea disserens cap. 18 Apologetici in fine ait, sed et Judaei palam lectitant. Eadem usi sunt Hebraeorum doctissimi Philo et Josephus, ut ex libris ipsorum liquet. Sed et apostoli ac fideles in exordio nascentis Ecclesiae eam publice in ecclesiasticis conventibus legebant, ut Cyrillus Hierosolymitanus docet Catech. 4, in qua disserens de his interpretibus eorumque auctoritate: Hos, inquit, solos studiose meditare, quos et in Ecclesia secure tutoque recitamus. Multo prudentiores te erant apostoli, veteresque illi episcopi Ecclesiae antistites, qui hos tradiderunt. Idem asserit Iraeneus lib. III, cap. 25, dicens, postquam enarravit ipsorum Interpretum historiam: Apostoli consonant praedictae interpretationi, et interpretatio consonat apostolorum traditioni. Etenim Petrus et Joannes et Matthaeus et Paulus et reliqui deinceps, et horum sectatores prophetica omnia ita annuntiaverunt, quemadmodum Seniorum interpretatio continet. Qua de causa apud Christianos in magna semper veneratione fuit. Sed cum postea scriptorum vitio corrupta fuerit, ut sancti Patres Justinus martyr in Dial. cum Triphone, Augustinus De civit. Dei lib. XV, cap. 13, et Hieronymus ep. 108, conqueruntur, eam primum Origenes, deinde Lucianus martyr, postmodum Hesychius, ac denique Hieronymus a mendis expurgarunt. An vero Origenes prototypon viderit, quod Tertullianus loco citato Apologetici credidit suo tempore integrum Alexandriae exstitisse; et quando illud interierit, incertum est; nec mei instituti aut otii est in hujus rei disquisitione immorari. Cum igitur Graeca ista translatio tantae apud omnes auctoritatis fuerit, omnes Latinae versiones, quae post Christi Domini in coelum ascensionem ac deinceps primis illis temporibus ante sanctum Hieronymum factae sunt, non ex Hebraeis fontibus immediate, sed ex Graeco textu LXX expressae sunt. Erant autem eae versiones innumerabiles, quia ut scribit S. Augustinus lib. II, De doctr. Christ. cap. 11, quicunque sibi videbatur aliquantulum facultatis utriusque linguae Graecae et Latinae habere, ausus est novam cudere interpretationem. Verum inter omnes illa praestantissima, et communiter ac ubique recepta fuit, quae Itala dicebatur, teste ipso Augustino qui libro citato cap. 15 ait: In ipsis interpretationibus Itala caeteris praeferatur, nam est verborum tenacior cum perspicuitate sententiae. Cum autem Vulgatae et Veteris nomine tempore S. Hieronymi haec insignita fuerit, consequens est eam caeteris antiquiorem fuisse, majoremque inter alias auctoritatem habuisse. Dicta est etiam Romana, quia illam ab initio recepit Romana Ecclesia. Et fortassis haec prima fuit ex Graeco textu translatio ab aliquo apostolorum discipulo facta, et a primis Ecclesiae fundatoribus visa et approbata, atque ab his ad successores simul cum deposito fidei tradita, qua non solum sedes apostolica, quae Latina versione nullo unquam tempore caruit; sed et reliquae Occidentales Ecclesiae utebantur: quamvis in eam aliquot mutationes irrepserint vel scriptorum audacia sive oscitantia, vel episcoporum licentia, qui quaedam verba vel sententias ad suae regionis idiotismos accommodarunt. Porro hujus versionis integrum corpus nullibi exstat, solumque Psalterium remansit cum canticis, quae in divinis officiis recitantur. Sunt et aliquot ejus particulae in expositionibus sanctorum Patrum. Cum enim versio S. Hieronymi, ut Isidorus scribit lib. VI Orig., cap. 3, caeteris melior et Hebraicae veritatis magis consona aestimaretur, ac ideo coeperit in ecclesiis legi, in conciliis citari, in commentariis exponi, vetus illa, quasi jam minime necessaria esset, paulatim negligi coepit, donec tandem omnino interiit, ac perpetua oblivione sepulta est. Suspicor autem id contigisse ducentis et amplius annis post Hieronymum; nam tempore Gregorii Magni utraque in usu erat, et vetus et nova, ut ipse in fine epistolae dedicatoriae expositionis in Job ad S. Leandrum episcopum indicat, ubi novam versionem, Hieronymi scilicet, se exponere dicit, et quando causa comprobationis exigit nunc novam, nunc veterem assumere: Ut quia, inquit, sedes apostolica, cui auctore Deo praesideo, utraque utitur, mei quoque labor studii ex utraque fulciatur. Solum autem Psalterium antiquissimae illius versionis, quae fidem Ecclesiae nascentis in Occidentalibus regionibus nutriverat, deplorabile naufragium evasit, quia cum illo in decantandis divinis officiis uterentur fideles, ipsumque longo usu memoriae mandassent, non potuit ab illis obtineri, ut novam translationem ediscerent, ac veterem, cui assueti erant, dimitterent. Hoc est illud Psalterium, cujus occasione ad ista digressus sum, ex quo Gregorius Introitus et reliqua excerpsit quae in suo Antiphonario continentur. »

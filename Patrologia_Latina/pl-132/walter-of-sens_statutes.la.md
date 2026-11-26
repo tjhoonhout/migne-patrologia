@@ -1,25 +1,24 @@
 ---
-id: pl.132.8848
-sigla: pl.132.statutes
+id: pl.132.8848.la
+work: pl.132.8848
 title: "Statutes"
-work: "Statutes"
 creator: "Walter of Sens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
-columns: "132–0720C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 132"
+columns: "132–720C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8848.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Statutes
 
 **Author**: Walter of Sens  
 **Series**: PL 132  
-**Columns**: 132–0720C  
-
+**Columns**: 132–720C  
 [132] {#pl.132.132}
 Statuta
 WALTERII STATUTA.(Apud Labb. Concil., tom. IX, col. 577).
@@ -28,7 +27,7 @@ WALTERII STATUTA.(Apud Labb. Concil., tom. IX, col. 577).
 I.
 
 
-[0717D] {#pl.132.0717d}
+[717D] {#pl.132.717d}
 Statuimus, ut abbates et priores conventuales, qui nec venerint [ videtur deesse ad synodum], nec se excusaverint, praetendendo canonicum impedimentum, per octo dies ab ingressu ecclesiae suspendantur, et poena, quantum ad hoc conciliis statuta est, sub comminatione majoris poenae, si aliis annis supra his culpabiles inveniantur [ videtur deesse, multentur].
 
 ### II.
@@ -38,7 +37,7 @@ Propter scandala gravia quae ex monialium conversatione proveniunt, statuimus de
 ### III.
 
 
-[0718D] {#pl.132.0718d}
+[718D] {#pl.132.718d}
 III.
 Item communiter omnes in refectorio comedant et in dormitorio dormiant, nisi ex causa justa e necessaria, de licentia speciali abbatissae aliter fier permittatur.
 
@@ -46,7 +45,7 @@ Item communiter omnes in refectorio comedant et in dormitorio dormiant, nisi ex 
 IV.
 
 
-[0719A] {#pl.132.0719a}
+[719A] {#pl.132.719a}
 Item camerae monialium omnes destruantur, nisi aliqua quae in susceptione episcopi necessario retineatur, vel ad infirmariam faciendam, vel alia de causa, quae episcopo justa et necessaria videatur.
 
 ### V.
@@ -60,7 +59,7 @@ Ostia suspecta et superflua obstruantur. Circa hoc autem episcopi diligentiam ad
 ### VII.
 
 
-[0719B] {#pl.132.0719b}
+[719B] {#pl.132.719b}
 VII.
 Statuimus, ut omnes judices, tam ordinarii quam delegati, temperent se et refrenent a generalibus excommunicationibus: nec in generali participantes excommunicent, nisi valde gravis et enormis excessus contingat.
 
@@ -71,11 +70,11 @@ Moneantur capitula saecularium personarum, maxime cathedralia, ut ipsi convenian
 ### IX.
 
 
-[0719C] {#pl.132.0719c}
+[719C] {#pl.132.719c}
 IX.
 
 
-[0720A] {#pl.132.0720a}
+[720A] {#pl.132.720a}
 Moneantur etiam canonici et clerici saeculares, quod ipsi, in habitu suo et aliis, praecepta tradita in generali concilio fideliter et obedienter observent.
 
 ### X.
@@ -93,7 +92,7 @@ Monemus abbates et priores conventuales, quod tot servitores in abbatiis et prio
 ### XIII.
 
 
-[0720B] {#pl.132.0720b}
+[720B] {#pl.132.720b}
 XIII.
 Statuimus quod clerici ribaldi, maxime qui vulgo dicuntur de familia Goliae, per episcopos, archidiaconos, officiales, et decanos Christianitatis, tonderi praecipiantur, vel etiam radi, ita quod eis non remaneat tonsura clericalis: ita tamen quod sine periculo et scandalo ista fiant.
 
@@ -101,5 +100,5 @@ Statuimus quod clerici ribaldi, maxime qui vulgo dicuntur de familia Goliae, per
 XIV.
 
 
-[0720C] {#pl.132.0720c}
+[720C] {#pl.132.720c}
 Item antiquum statutum concilii provincialis rursus renovantes praecipimus, quod quando aliqua terra, propter delictum domini terrae vel ballivorum, supposita fuit interdicto, nullatenus relaxetur, donec ad arbitrium et moderamen relaxantis, presbyteris parochialibus de damnis et de perditis interdicti occasione illatis plane fuerit satisfactum, vel de satisfaciendo cautum.

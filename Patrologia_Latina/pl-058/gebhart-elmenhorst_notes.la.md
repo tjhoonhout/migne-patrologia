@@ -1,17 +1,17 @@
 ---
-id: pl.058.4510
-sigla: pl.58.notes
+id: pl.058.4510.la
+work: pl.058.4510
 title: "Notes"
-work: "Notes"
 creator: "Gebhart Elmenhorst"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58–1054A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4510.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Notes
@@ -19,14 +19,13 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Gebhart Elmenhorst  
 **Series**: PL 58  
 **Columns**: 58–1054A  
-
 [58] {#pl.58.58}
 Notae
 ELMENHORSTII NOTAE AD LIBRUM DE DOGMATIBUS ECCLESIASTICIS.
 97 [ Gennadius ] Ita rectissime libelli hujus auctorem indigitant Walafridus Strabo, Algerus, Petrus Lombardus, Thomas de Aquino, Platina et ms. codex Florentinus, uti hujus rei oculatus testis, Fridericus Lindenbrogius, vir doctissimus, nobis indicium fecit.
 
 
-[0999C] {#pl.58.0999c}
+[999C] {#pl.58.999c}
 [ De ecclesiasticis dogmatibus ] Id est, de ecclesiasticis placitis. Augustin. tom. IV, lib. I Quaest. Evangel., quaest. 11: Dogmata sunt placita sectarum. Diog. Laertius lib. III in Platone, pag. 217: Δόγμα δὲ ἑκατέρως καλεῖται, τό τε δοξαζόμενον καὶ ἡ δόξα αὐτή· τούτων δὲ τὸ μὲν δοξαζόμενον, πρότασις ἐστὶν, ἡ δὲ δόξα, ὑπόληψις. Scripserunt autem et ante Gennadium de dogmatib. ecclesiast. Musanus et Didymus Alexandrinus, quorum lucubratiunculae cum ipsis perierunt. Hieronym. de Viris illustribus.
 
 ### CAPUT PRIMUM.

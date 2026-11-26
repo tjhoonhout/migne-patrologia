@@ -1,17 +1,17 @@
 ---
-id: pl.150.5262
-sigla: pl.150.prefaces-to-the-farfa-cartulary
+id: pl.150.5262.la
+work: pl.150.5262
 title: "Prefaces to the Farfa Cartulary"
-work: "Prefaces to the Farfa Cartulary"
 creator: "Gregory of Catino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5262.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Prefaces to the Farfa Cartulary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Gregory of Catino  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Praefationes ad Chartarium Farfense
 GREGORII MONACHI PRAEFATIONES AD CHARTARIUM FARFENSE (Partim primus edidit, partim edita recognovit bonae recordationis domnus OZANAM, in libro cui titulus: Documents pour servir à l' histoire littéraire de l' Italie, etc.)
@@ -72,5 +71,5 @@ Domino sancto ac ter beatissimo, toto orbi praedicabili, et nobis in Christo Pat
 Credimus sanctae paternitati vestre non latere qualiter propter Dei amorem, vel reverentiam sancte Marie semper virginis Genitricis Domini nostri Jesu Christi, monasterium in territorio nostro Sabinensi consistens, per aliquas donationes nostras in cespitibus, vel servis, vel colonis locum ipsum per Thomam abbatem, et commenditum nostrum restauravimus, et ibi per praecepti nostri firmitatem locum ipsum venerabilem stabilivimus. Unde utile praevidimus, presentem nostram epistolam ad vestra per eumdem Thomam dirigere vestigia, propter quod rogantes, ac si praesentialiter, obsecramus, ut pro futuris temporibus vestra beatitudo pro perpetua firmitate, privilegium in scriptis eidem loco facere praecipiat, sub ea scilicet ratione, ut quae nos devotissima voluntate sancte Marie monasterio contulimus, vel pro consolatione peregrinorum, vel utilitate ibidem deservientium, concessimus, inspectas ipsas preceptiones, tali privilegio vestra paternitas sancta firmare jubeat, ut nullus alio tempore presumat aliquas insolentias, aut concussiones facere, aut ipsas res de ipso sancto loco, aut de donatione ipsorum servorum Dei auferre; et qui hec presumpserit, sub anathematis vinculo vestra almitas eum alligare jubeat. Salutantes, et commendantes nos sanctitati vestre, petimus ut pro nobis orare dignemini. Post autem relecta epistola, petimus ut eorum monasterio reddatur 1 pro perpetua securitate.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Suspicionem aliquam confictae serius epistolae haec mihi movent. Ut quid enim petere, ut Romanus pontifex Farfensibus epistolam hanc reddat, quam ipsi ab eodem Faroaldo duce brevius impetrare poterant? Posteriora tempora exemplum hujus rei suppeditare possunt. Nescio an et illa saecula quid simile ostendere possint.

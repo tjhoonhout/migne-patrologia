@@ -1,17 +1,17 @@
 ---
-id: pl.147.8526
-sigla: pl.147.notice-on-renallus-of-barcelona
+id: pl.147.8526.la
+work: pl.147.8526
 title: "Notice on Renallus of Barcelona"
-work: "Notice on Renallus of Barcelona"
 creator: "Augustin Theiner"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8526.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Notice on Renallus of Barcelona
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Augustin Theiner  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Notitia
 NOTITIA. (Augustinus THEINERUS, Disquisitiones criticae, pag. 357.)

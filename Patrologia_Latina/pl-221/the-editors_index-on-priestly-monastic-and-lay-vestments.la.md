@@ -1,25 +1,24 @@
 ---
-id: pl.221.4076
-sigla: pl.221.index-on-priestly-monastic-and-lay-vestments
+id: pl.221.4076.la
+work: pl.221.4076
 title: "Index on priestly, monastic, and lay vestments"
-work: "Index on priestly, monastic, and lay vestments"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0608"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–608"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4076.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index on priestly, monastic, and lay vestments
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0608  
-
+**Columns**: 221–608  
 [221] {#pl.221.221}
 Index de vestibus sacerdotalibus, monasticis et laicalibus
 CCXXVII. INDEX DE VESTIBUS SACERDOTALIBUS, MONASTICIS ET LAICALIBUS, QUORUM FIT MENTIO IN PATROLOGIA, EXPONENS MYSTICAM ILLORUM SIGNIFICATIONEM.
@@ -35,7 +34,7 @@ Octo sunt vestimenta sacerdotalia Veteris Testamenti.--1. Podaris, vestis linea 
 Apud Ven. Bedam eximia exstat descriptio atque mystica interpretatio Vestium sacrarum antiquae legis. Istae autem sunt: rationale, pectoris habitus; superhumerale, humeros cooperiens; tunica interior, linea vel byssina; tiara byssina, seu cidaris, lamina aurea in fronte posita; balteus, seu cingulum, femoralia. Ex his octo vestimentis, quatuor sacerdotibus minoris ordinis concedebantur; femoralia videlicet, linea stricta vestis, balteus et cidaria. Cuncta autem fiebant de auro, pretiosis lapidibus eximiisque coloribus, quia nihil vile aut sordidum, in sacerdotis ore, vel opere debet apparere, sed cuncta quae agit, universa quae loquitur, omnia quae cogitat et coram hominibus praeclara, et in conspectu interni arbitrii oportet, esse gloriosa, Ven. Beda, XCI, 464
 
 
-[0596] {#pl.221.0596}
+[596] {#pl.221.596}
 Erant autem octo species vestium sacerdotalium in Veteri Testamento, scilicet: tunica linea, tunica hyacinthina, superhumerale, rationale, cidaris, balteus, seu cingulum, lamina aurea in fronte Pontificis et feminalia minoris vero ordinis sacerdotibus, quatuor tantum licebat uti: tunica linea stricta, cidari, balteo, et femoralibus. (Vide fusius apud auctorem ipsum.) Alcuinus, CI, 1238 seq.
 Rabanus Maurus recenset indumenta pontificis ac sacerdotum Veteris legis, jam a nobis supra pluries exposita, CXI, 568 .--Exponit quoque variarum aliarum vestium nomina et origines de quibus dicemus infra ad Isidorum Hispalensem, LXXXII, 693 .
 Descriptio et mystica significatio sacrarum vestium in Veteri et Novo Testamento, Ivo Carnot., CLXII, 524 . seq.
@@ -54,7 +53,7 @@ Femoralia byssina terram figurabant quia byssus de terra gignitur balteus, seu c
 ### Moralis earumdum vestium significatio.
 
 
-[0597] {#pl.221.0597}
+[597] {#pl.221.597}
 Moralis earumdum vestium significatio.
 Femoralia, castitatem indicabant. Linea vestis, innocentiam;--zona, resecationem concupiscentiae;--vestis talaris, perseverantiam in bonis operibus;--tintinnabula praedicationem veritatis et malagranata, bona opera;--ephod, patientiam ac obedientiam;--duae orae ephod, arma justitiae a dextris et a sinistris;--duo onychini, veritatem et sinceritatem;--duodecim nomina, conjunctionem bonorum desideriorum cum bonis operibus;--duae catenulae, duplicem charitatis affectum, erga Deum et proximum;--rationale, discretionem inter lucem et tenebras;--quadratura rationalis, discretionem veri et falsi, boni et mali;--quatuor lapidum ordines, quatuor virtutes, justitiam, scilicet, fortitudinem, prudentiam et temperantiam;--duodecim lapides, varias virtutes quas pontifex habere debet;--cidaris seu tiara, supereminentem pontificis dignitatem;--lamina aurea, sapientiam;--nomen Dei tetragrammaton, Deum ipsum omnium principium et finem;--varietas operis, varias virtutes;--quatuor colores, purpura scilicet, potestatem; coccus bis tinctus, pontificalem doctrinam quae ut ignis lucere debet et ardere;--byssus, praeclaritatem famae;--hyacinthus, conscientiae serenitatem, S. Innocentius III, papa, CCXVII, 786 seq.
 
@@ -74,7 +73,7 @@ Sacram supellectilem veteres, uno vocabulo, ministerium Ecclesiae appellabant:
 1. Calix, erat vas aureum, argenteum, vel vitreum, aut crystallinum ad sacrum conficiendum.--2. Patena.--3. Turres, seu tribuna in quibus calix reponebatur.--4. Urceus, seu urceoli ad vinum et aquam ministrandum.--5. Palla corporalis, linea.--6. Coopertorium sericum, seu holosericum.--7. Velum.--8. Thuribulum.--9. Flabelium quo diaconus muscas a sacris et a sacerdote abigebat.--Sacerdos itinerans calicem cum patena secum auferre consueverat, ut semper paratus esset ad sacra facienda cum illud necessitas postularet, ibid.
 
 
-[0598] {#pl.221.0598}
+[598] {#pl.221.598}
 Lacerna, erat indumentum clericale usque ad talos fluens.--Camelanchium, quoddam caputium, aliquoties vero, pileus similis tiarae.--Camisia, indusium lineum, in quo dormiens erat.--Poderis, tunica sacerdotalis linea, corpori astricta usque ad pedes descendens.--Caracalla, vestis sacerdotalis quae super indumentum ponebatur, et sine cucullo erat.--Quidam Romanus imperator, ab hoc vestimento, Caracalla cognominatus est quod illud populo dederat.--Colobium, vel libiton, erat linea vestis, cucullo ac manicis carens; in dalmaticam mutata est quae auro et purpura contexebatur, Vitae Patrum, LXXIV, 413 - 424 .
 
 ### Varia Romanorum pontificum et cleri ejusdem Ecclesiae ornamenta, ex Ordine Romano, jussu Gregorii X edita desumpta.
@@ -93,7 +92,7 @@ Ordo offerendarum atque induendarum summo pontifici celebraturo vestium.
 1. Subdiaconus calciet eum caligis et sandaliis.--2. Calciatus pontifex cappam deponit, et remanet in camisia linea quam semper habere debet supra laneas vestes quando ad celebrandum vadit.--3. Amictus.--4. Alba.--5. Cingulum cum succinctorio. 6. Crux pectoralis.--7. Stola.--8. Tunicella.--9. Dalmatica.--10. Chirotheca.--11. Planeta.--12. Pallium.--13. Manipulum.--14.--Mitra.--15. Annulus, S. Gregorius papa, LXXVIII, 958 , 1156 .
 
 
-[0599] {#pl.221.0599}
+[599] {#pl.221.599}
 Nota. --Perutiliter consulatur totus hic ordo ab iis qui fusius discere volunt antiquiores S. R. Ecc. liturgicos ritus.
 Sacrae vestes a S. Gregorio ad Angliam missae, hae sunt: Una mappa oloserica saphirei sivi azurei coloris, cum aureis circumferentiis et lapidibus in parte anteriori ornata; duae cappae olosericae purpurei coloris, aureis circumferentiis adornatae; tres cappae olosericae purpurei coloris, opere polymito, aurei et lactei coloris ex omni parte contextae et una casula haloserica purpurei coloris, aurea textura et lapidibus adornata, Vener. Beda, XCV, 314 seq.
 Enumeratio sacrorum ornamentorum tempore B. Alcuini usitata.--1. Sandalia, seu soleae.--2. Superhumerale quod fit ex lino purissimo.--3. Alba seu poderis usque ad talos descendens.--4. Cingulum.--5. Orarium seu stola; dicitur orarium quod praedicatoribus conceditur. 6.--Dalmatica, a beato Sylvestro papa instituta.--7. Mappula, qua nasus et sudor deterguntur.--8. Casula quae super omnia indumenta ponitur.--9. Pallium archiepiscoporum, Alcuinus, CI, 1242 seq.
@@ -115,7 +114,7 @@ Sacrarum vestium pontificum ac sacerdotum novae legis mystica ac moralis interpr
 1. Amictus significat justitiam, castitatem, humilitatem et spem coelestium, occultationem divinitatis in Christo et bonorum operum fortitudinem.
 
 
-[0600] {#pl.221.0600}
+[600] {#pl.221.600}
 2. Alba, Innocentiam, munditiem, vitam angelicam, candorem ac novitatem vitae quam habuit Christus, nobisque in baptismo tribuit ac justificationes sanctorum.
 3. Stola, seu orarium, jugum Domini quod sibi imponit sacerdos, patientiam ac obedientiam.
 4. Cingulum, mentis custodiam, castitatem ac carnalium desideriorum repressionem, justitiam quoque et fidem secundum Prophetam: Et erit justitia cingulum limborum ejus et fides cinctorium renum ejus.
@@ -150,7 +149,7 @@ Colobium quod dicebatur quoque libitonarium, vel levitonarium, seu lebeton, vel 
 5. Mafors, sive mavors, alias maforte, vel moverte, et in plurali mafortes, erant angustum palliolum collum atque humeros tegens. Vilis erat pretii et humilitatem indicabat. Stolam illud Graeci vocabant, Latini vero ricinium, alii etiam humerale nuncupabant.
 
 
-[0601] {#pl.221.0601}
+[601] {#pl.221.601}
 6. Planeta seu planica quae in vestibus sacris alio nomine casula dicitur, quasi parva casa, quia totum hominem instar casae antiquitus tegebat. Exstant etiam nunc in quibusdam monasteriis planetae ex omni parte rotundae totum hominem circumdantes.
 7. Birrus seu byrrus censetur fuisse pallioli genus, ecclesiasticis et monachis olim usitatum. Nunc lineum, nunc vero sericum, et pretiosum erat.
 Talis fuit antiquus episcoporum habitus: primo, vesti communi superinduebant lineam, seu lineum indumentum quod rochetum vocabant, dein vero solutam tunicam manicatam, alio nomine dalmaticam ac denique palliolum breve humeros tantum et brachia tegens.
@@ -168,7 +167,7 @@ Monachorum vestimenta, non nimis curta vel brevia erant, nec longiora, sed mensu
 Quaedam alia monachorum indumenta vocabantur: sotularis, pellicia gemella, et nocturnalis. Alia quotannis dabantur, alia autem, singulis duobus annis, alia de triennio in triennium.
 
 
-[0602] {#pl.221.0602}
+[602] {#pl.221.602}
 Monachorum capitis tegumentum vocabatur aliquando biretum.
 Juxta quosdam, monachorum calcei crepidae appellabantur, et in aliis regionibus viltronae. Wantos, seu chirothecas ferebant in via. Benedictus monachus, LXVI, 72 seq.
 
@@ -190,7 +189,7 @@ Monachorum vestimenta e Concordia Regularum, S. Benedicti Anianensis abbatis, de
 Vestimenta monachorum Fontis Ebrardi:--1. Vela linea.--2. Gimpae albae.--3. Tunicae et mantelli de vilioribus pannis intonsis, nativi coloris.--4. Manicae, duos pedes latae et usque ad genua longae;--5. Pellicia agnina pro lectorum coopertoriis.--6. Balamia, vestis species fimbriata.--7. Superpelliceae albae.--8. Zonae laneae.--9. Capillos ter in anno radere debent.--10. Manicae pellicearum strictae, ad summitatem digitorum longae et dimidii pedis latae.
 
 
-[0603] {#pl.221.0603}
+[603] {#pl.221.603}
 Monachi regulares habere non debent mantellos nec camisias nigri coloris, habere autem debent zonas et lumbaria lanea; pelliceos de agnis.--Cappae eorum et tunicae ac caligae, sint intonsae, unius coloris et vilis pretii, Robertus de Arbrisello, CLXXII, 1079 seq.
 Singuli fratres habeant singulas pelles agninas, et singulas cappas, unum diploidem et duo paludamenta, duas interulas, duo paria femoralium, duo caligarum, duo pedalium, unum subtalarium; habeant quoque in lectis culcitram, capitale, linteolum, cultram et coopertorium ovinum, seu laneum, duas cottas lineas et singulas ovinas, seu agninas pelliceas. Petrus de Honestis, CLXXIII, 726.
 
@@ -211,14 +210,14 @@ Variarum gentium vestes: 1. Colobium, longa vestis, sine manicis quae etiam lebi
 Variae gentes sunt habitu, sicut et lingua discordes. Persae brachia et crura linamentis, et caput tiara tegunt. Eminent apicibus fastigiatis Alani; sagati sunt Alemanni; Indi linteati; gemmati Persae, sericati Seres, pharetrati Armeni. Nonnullae etiam gentes non solum vestibus, sed etiam corpore, aliqua sibi propria insignia vindicant; sic videmus cirros Germanorum, graecos et cinnabar Gotthorum, stigmata Britonum; circumcidunt Judaei praeputia; pertundunt Arabes aures; flavent capitibus intectis Getae, nitent Albani albentibus crinibus; Mauros habet tetra nox corporum, Gallos candida cutis; sine equis inermes sunt Alani, Picti sibi acu corpora pingunt. S. Isidorus, LXXXII, 689 seq.
 
 
-[0604] {#pl.221.0604}
+[604] {#pl.221.604}
 Virorum pallia;--1. Pallium de pellibus de quibus primum conficiebatur, et ex eo quod scapulas tegit.--2. Chlamys, quae ex una parte induitur, nec consuitur, sed fibula astringitur.--3. Toga, quod corpus operiat; pallium autem est forma rotunda effusiore, et quasi inundante sinu, sub dextro veniens, supra humerum sinistrum ponitur. Toga palmata ferebatur a triumphatoribus, ea Romae, in pace utebantur, paludamento autem, tempore belii. Mensura togae erat sex ulnarum. Toga candida, eademque Cretata quam ferebant candidati.--4. Trabea erat togae species ex cocco et purpura; erat regum et magistratuum atque augurum proprium ornamentum. Sic vocabatur quod quasi beatos eam gestantes faceret.--5. Paludamentum erat insigne pallium bellicum imperatorum, purpura auroque distinctum.--6. Diplois, pallium duplex.--7. Sagum, nomen Gallicum, vestis Gallis propria.--8. Penula, pallium cum fimbriis longis.--9. Lacerna, pallium fimbriatum quo olim soli milites utebantur; ita dictum quod fimbriae breviores erant.--10. Mantum; Hispani sic illud vocant, quod manus tegat tantum; est autem breve amictum.--11. Praetexta, puerile pallium quousque ad sexdecim annos utebantur Romae pueri nobiles; sic dicta quod ei longior purpura texebatur.--12. Casula, est vestis cucullata, sic dicta quod quasi casa totum hominem tegit.--13. Planeta, quoddam pallii genus, sic dicta quod oris errantibus evagatur.--14. Birrus, capitis tegumenti species.--15. Melotes, monachorum vestis e pelle caprina vel ovina confecta.--16. Fimbriae, vel orae, aut ora, vestium fines seu terminus. S. Isidorus, LXXXII, 689 seq.
 Feminarum pallia: 1. Regillum, praelantum reginarum amiculum.--2. Peplum, matronale pallium e purpura signatum, cujus fimbriae aureae sunt.--3. Palla, quadrum pallium muliebre usque ad pedes deductum, affixis in ordinem gemmis.--4. Stola, matronale operimentum quod cooperto capite et scapula a dextro latere in laevum humerum mittitur; eadem et ricinium appellatur.--5. Amiculum, est meretricum pallium lineum.--6. Theristrum, palliolum quod gestabatur in aestate.--7. Anabolodium, amictorium lineum quo humeri operiuntur; Graeci et Latini illud sindonem vocant, S. Isidorus, LXXXII, 689 seq.
 Sequuntur varia ornamenta imperatorum, antistitum, magistratuum, virorum ac mulierum.--Ornamenta sic dicta sunt quod ora vultumque ornant.
 1. Corona, quod est insigne regum et victoriae. Romani reges atque imperatores coronas gestabant; Persae tiaram quae inventa est a Semiramide; Athenienses cicadas aureas, partim in vertice, partim in fronte. Gentilium vates, infula, apice, pileo, sive galero, seu galerio, aut galeario ornabantur.--2. Infula est fasciola sacerdotalis, alba in modum diadematis, e qua vittae ab utraque parte dependent quae infulam vinciunt. Est tortilis de albo et cocco.--3. Apex est pileum subtile quo sacerdotes gentium utebantur; appellatur ab apiendo, id est, aligando. Virgula quae in pileo erat, connectebatur filo facto e lana hostiae.--4. Pileus, dictus a pelle e qua fiebat.--5. Diadema, capitis ornamentum ex auro et gemmis contextum.--6. Galerus, pilei quaedam species.--7. Nimbus, fasciola transversa ex auro assuta in linteo, in fronte mulierum posito. Lumen quod circa caput angelorum pingitur, nimbus vocatur.--8. Capitulum, quod et capitulare dicitur, est capitis ornamentum.--9. Mitra est pileus Phrygius caput ornans; pileus in viris dicitur, in mulieribus autem, mitra.--10. Redimicula, sunt fasciolae quibus mitra alligatur.--11. Ricula est mitra virginalis.--12. Vittae, fluentes capillos religant; vittae a vinciendo dictae sunt.--13. Tenia, vittarum extremitas dependens.--14. Retiolum, comas colligit.--15. Discriminalia, caput auro discernunt. Idem est quod discerniculum.--16. Antiae, sunt cincinni prope auriculas dependentes.--17. Acus, crinium compaginem retinent.--18. Inaures, ab auribus nuncupatae; has in Graecia puellae in utraque aure, pueri vero in dextra tantum gerebant.--19. Torques, circuli sunt aurei a collo ad pectus dependentes; torques et bullae a viris geruntur, a feminis, monilia et catellae. Sic dicti quod torquentur.--20. Monile, ornamentum ex gemmis e munere dictum; plerumque per monile omnia mulieris ornamenta significantur.--21. Murena, ac munerula, colli ornamentum aureum flexuosum, ad serpentis formam.--22. Catellae, aut catenulae sunt quoque colli ornamentum.--23. Dextra, dextralia, dextracheria, communia viris ac mulieribus brachiorum ornamenta.--24. Armillae, collatae praecipue viris ob armorum virtutem; eaedem viriolae ac viriae appellatae sunt.--25. Fibulae, pectus feminarum ornant, vel pallium aut cingulum virorum astringunt in humeris, aut in lumbis.--26. Lunulae sunt ornamenta in similitudinem lunae, bullulae quaedam aureae dependentes.--27. Specula, in quibus feminae vultum intuentur.--28. Periscelides, crurum mulierum ornamenta.--29. Olfactoria, vascula quibus odoramenta gestantur. S. Isidorus, LXXXII, 689 seq.
 
 
-[0605] {#pl.221.0605}
+[605] {#pl.221.605}
 Annulos primum homines gestare coeperunt quarto a pollice digito, quod in eo vena quaedam usque ad cor pertingat, quam notandam ornandamque aliquo insigni veteres putaverunt. Apud Romanos, soli liberi aureum annulum gestabant, libertini, argenteum, servi, ferreum.
 Annuli vario nomine dicebantur:--1. Ungulus, est gemmatus, quod sicut carni ungula, ita gemma auro annuli incrustatur.--2. Samothracius, aureus quidem, sed capitulo ferreo, a loco ita vocatus.--Thynnius, purus, primum in Bithynia fabricatus. S. Isidorus, LXXXII, 702 .
 De cingulis: 1. Semicinctum, aut succinctorium, et utrisque minus est cingulum.--2. Balteus, cingulum militare.--3. Zona, sic a Graecis vocata.--4. Strophium, cingulum aureum cum gemmis,--5. Limus quam habebant publici servi; sic dicta quod transversas habet purpuras seu limas.--6. Catulus quosdam vinculi genus quod interdum canis appellatur.--7. Filbula, vox Graeca, sic dicta quod ligat.--8. Suffibulum, quod et subligaculum dicitur.--Redimiculum quod succinctorium sive brachile aut brachiale, quia sub brachiis astringitur.--10. Fascia qua tegitur pectus et papillae comprimuntur.--12. Vitta quod pectus vincit.--13. Limbus, idem ac ornatura.--14. Fasciola, quae ambit vestium extremas partes, sive auro, sive ex filo contexta. S. Isidorus, LXXXII, 704 .
@@ -227,7 +226,7 @@ Haec sunt varia genera calceamentorum: 1. Crepidae sic dictae, quod in ambulando
 Lectorum stramenta et alia quaedam quae in usu habebantur: 1. Stragulum, sic dictum quod in strato et in amictu aptum sit.--2. Ludicra, a ludis, et theatris dicta quod ea juvenes e theatro exeuntes, suam faciem velabant quando ad lupanar ibant.--3. Galnapes, quoddam straguli genus.--4. Fulcra, ornamenta lectorum.--5. Cercivalia quae sub cervice ponuntur.--6. Pulvillus, idem quod pulvinar, divitum culcitra.--7. Culcitra quod pluma et tomento farciantur.--8. Tapeta quod pedibus sternuntur.--9. Sipla, tapeta ex una parte villosa.--10.--Amphitepa, tapeta ex utraque parte villosa.--11.--Mantilia, lintea pro operiendis mensis atque manibus tergendis.--12. Mappae, mampa, mapellae, mensae operimentum.--13. Toralia, longa mappa.--14. Sabanum, mappae genus.--15. Facitergium, manitergium, ad tergendum aciem vel manus.--16. Aulaxa, vela longa et picta.--17.--Cortinae, vela de pellibus.--18. Cilicia, pilis caprarum contexta.--19. Tomentum, quo aut in filo, aut in tela tumeat.--20. Byssus, genus lini candidissimum et mollissimum.--21. Fibrinum, lana animalium quae fibros vocant, ut castores.--22. Sericum, quia id primum Seres miserunt.--23. Placium, quaedam stupa est, aut serici crassedo.
 
 
-[0606] {#pl.221.0606}
+[606] {#pl.221.606}
 Sic enumerantur variae vestium colores: 1. Cocceus apud Graecos, apud Latinos rubeus, seu vermiculus dicitur; est enim vermiculus in silvestribus frondibus.--2. Conchylium, quod ex conchyliis elicitur; idem et ostrum vocatur. Conchylia incisa colorem purpureum emittunt.--3. Ostrum, pro colore purpureo temperatur.--4. Purpura, color rubeus e puritate lucis dictus.--5. Ferrugo, color purpurae subnigrae.--6. Glaucus, color subniger, vel aequoreus.--7. Elbidum ab albo colore vocatum.--8. Luteus, color rubicundus, quod est croccus.--9. Menum, vel melon, color niger.--10. Masticinum, masticis color.--11. Blateum, blavum, masticium.--12. Osticium, quia ex usto est; fit ex dependenti fuligine assiduis ignibus producta; flammeus est. S. Isidorus, LXXXII, 693 .
 Varia mulierum et virorum ornamenta enumerat Tertullianus.
 Age nunc, si ab initio rerum, et Milesi oves tonderent, et Seres arbores nerent, et Tyrii tinguerent, et Phryges insuerent, et Babylonii intexerent, et margaritae canderent, et ceraunia coruscarent; si ipsum aurum jam de terra cum cupiditate prodiisset, si jam et speculum tantum mentiri liceret. Tertullianus, I, 1305.
@@ -242,12 +241,12 @@ Nimirum enim Deus demonstravit succis herbarum et concharum salivis incoquere la
 Sequuntur varia virorum a mulierum vestimenta et ornamenta a Tertulliano memorata: 1. Penula, quoddam pallii genus: Et positis penulis orationem fecere, I, 1172, 2. Sarabra, integumentum femorum: Tres sanctos infornace orantes cum sarabris et tiaris exaudivit Deus. ibid., 1171.--3 Pileus et rudis: Et gladiatori rudem et pileum confert in libertatis signum, ibid., 653.--4. Cothurnus: Sic et tragaedos cothurnis extulit, ibid., 655.--5. Flammeum, velum quoddam erat.--6. Apex, pileus sutilis quo flamines caput operiebant, id., II, 1259 .--7. Baxa, genus calceamenti deaurati quo utebantur mulieres, ibid. --8. Beryllus, gemma ex virentibus lucidisque, nascens apud Indos, ibid., 1263 .-- 9 . Birculum, ferrum ad ungues resecandos, ibid. -- 10 . Botronates, comae strues corymbiata, ibid. -- 11 . Byssum linus Indicus, ibid. -- 12 . Graciles aurium cutes Calendarium expendunt ibid. 1266 .-- 13 . Caliga, militare calceamentum, I, 1266 .-- 14 . Calliblepharium, purpurissum feminarum venustatem acuens, ibid. --Catactistis, vestis pretiosior, ibid., 1268 .-- 16 . Cerannia, gemna rutilans, ibid,, 1270 .-- 17 . Crobylus fuit virilis cinni species; corymbus vocabatur in mulieribus, et in pueris scorpius, apud Athenienses, cicada, ibid. -- 18 . Cinerarius, structor comae, ibid. -- 19 . Ciria, pellis leonina nondum subacta atque inhorrescens, ibid. --20. Cirrus, intortus capillorum flexus, ibid. -- 21 . Crepitulum, capitis ornamentum quod in motu capitis crepitum facit, ibid., 1282 .-- 22 Dracontium, corona ex herba dracontia: Quid caput strophiolo et dracontario damnas? 1293 .-- 23 . Endromis, vestis hirsuta et longior, quae post cursum et certamen induebatur, ibid., 1296 .-- 24 . Infula, ornamentum sacerdotale, ibid., 1318 .-- 25 . Interula, tunica quae sub pallio gestabatur, ibid., 1321 .-- 26 Mitra, capitis ornatus muliebris, tenia subtilis, ibid., 1332 .-- 27 . Perones, calcei rustici, ex corio crudo, et praealti, ibid,, 1316 .-- 22 . Scrobulum, stropus, stroppus, stroppius, strophilus, strophiola, stropuli, capitis ornamentum, velut corona, II, 1368 .-- 29 . Sipara, velum puellare, et theatrale ac mimicum. 1366 .-- 30 . Spathalium, muliebris ornatus ex variis, rebus flexibilibus concinnatus, ibid., 1368 .-- 31 . Synthesis, muliebris vestis elegantior, mollis et pellucida, ibid., 1374 .-- 32 . Syrma, tragoedorum vestis laxa et soluta, ibid. -- 33 . Purpura et aurum, apud plerosque populos dignitatis insignia, sicut apud Romanos, praetextatae ac palmatae, et coronae aureae sacerdotum provincialium. Purpurati reges vocabantur a purpura, sicut candidati a toga candida. Laticlavi appellabantur magistratus et sacerdotes, quia illorum togis affixi erant clavi aurei, ibid. --34. Stola, puellaris vestis, id., II, 188 .-- 35 . Tunicae apud Poenos, insignes erant, eximio colorum temperamento et decenti mensura, ita ut nec longiores, nec breviores essent. ibid. -- 36 . Pallium apud eosdem erat quadrangulatum et fibulae morsu, humeris acquiescebat, ibid. -- 37 . Patagium, quaedam, ibid., 1030 seqq. --Vestis muliebris, clavis aureis ornata, ibid. -- 38 . Multiciae, vestes mulierum, delicatae et pellucidae, ibid. 1042.--Cataphractis, quaedam triumphalis vestis, ibid., 1040 .-- 40 Caliendrum, capitis tegumentum, ibid. -- 41 . Supparum, velum lineum, ibid., 1044.-- 42 . Mullei, calcei magistratum; milites fulmentatos gestabant; caeteri autem perones et calceos, ibid. -- 43 . Crepida, quoddam Graeci calcei genus, ibid., -- 44 . Peplum, quoddam pallium, ibid. -- 45 . Suggestus, sacerdotale ornamentum, ibid. -- 46 . Pallio, induebantur philosophi ac plerumque primi Christiani, hinc ait Tertullianus Grande pallii beneficium quod ejus recogitatu improbi mores erubescant, ibid., 1050.
 
 
-[0607] {#pl.221.0607}
+[607] {#pl.221.607}
 Cinculli et lunulae, quoddam capillorum ornamentum: discriminalia, armiilas, botronatum, dextralia, annulos, inaures, serica contexta cum auro, hyacintho procingulo recti cingeris. S. Cyprianus, IV, 451 .
 Stragula vestis, in Asia inventa qua luxuriosi utebantur.--Mitra, fascia qua coma religabatur, cujus usus erat frequentior barbaris quam Graecis. Apud Romanos erat ornamentum vetularum, meretricum, virorumque non nunquam effeminatorum.--Strophium, fasciola qua papillas feminae coercebant et pectora succingebant.--Fasciae, seu fasciolae, ornamenta pedum, brachiorum, cujus primus usus fuit aegrotis, inde Honoratus poeta: Porras insignia morbi, fasciolas, cubital, focalia. --Muccinium, emunctorium.--Loena, toga crassior supra caetera indumenta ponebatur.--Subucula, tunica inferior corpori insidens, suppara, puellare indumentum lineum; supra sabuculum positum, atque humeris fibula constrictum.--Sacernula, vestis militaris penulae similis.--Trabea, vestis senatorum, equitum et consulum, purpura intexta erat.--Calantica, tegmen capitis muliebre, mastruca, vestis pellibus contexta.--Trilices tunicae, id est tribus liciis confectae.--Soccus, solea, calceus. Calcei tegebant totum pedem; soleae tantum pedis plantam, soccus, laxior et humilior gestabatur a feminis, virisque mollioribus.--Mantile, mantele. mantilia, villosum linteum ad tergendum, Arnobius, V, 838-965.
 
 
-[0608] {#pl.221.0608}
+[608] {#pl.221.608}
 Forsan abs re non erit hic exponere vestimenta beati Gregorii Magni, ac Gordiani et Sylviae ejus parentum ex imaginibus jussu Cregorii ipsius depictis.
 Haec sunt beati Gregorii vestimenta: planeta super dalmaticum castanea, Evangelium in sinistra, modus crucis in dextra, pallio mediocri a dextro humero sub pectore, super stomachum circulatim deducto; deinde sursum per sinistrum humerum post tergum deposito, cujus pars altera super eumdem humerum veniens, propria rectitudine pendet; circa verticem vero, tabulae similitudinem, quod viventis insigne est, praeferens, non coronam. Infra hujusmodi distichon dictavit ipse Gregorius. Christe potens, Domine, nostri largitor honoris, Indultum officium solita pietate guberna.
 Gordiani, B. Gregorii patris habitus, castanei coloris, planeta est, sub planeta dalmatica, in pedibus caligae, statura longa, barba modica, vultus gravis.

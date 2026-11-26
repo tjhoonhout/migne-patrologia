@@ -1,17 +1,17 @@
 ---
-id: pl.114.2399
-sigla: pl.114.life-of-st-leodegar
+id: pl.114.2399.la
+work: pl.114.2399
 title: "Life of St. Leodegar"
-work: "Life of St. Leodegar"
 creator: "Uncertain author (Walahfrid Strabo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2399.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Life of St. Leodegar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Uncertain author (Walahfrid Strabo?)  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Vita S. Leodegarii
 VITA METRICA S. LEODEGARII EPISCOPI ET MARTYRIS, Walafrido Strabo a nonnullis adscripta .
@@ -315,5 +314,5 @@ Vers. 1249. Est puer ereptus quem vexat daemonis ardor; Femina hic etiam simili 
 Vers. 1287.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Vide prosaicam ejusdem Leodegarii Vitam Patrologiae, tomo XCVI, col. 336. Quam hic sistimus, ex libro R. P. D. Pitra, cui titulus: Histoire de saint Léger, évêque d' Autun, notis auctam et denuo ab ipso recensitam mutuati sumus. Hanc Vitam suspicatur D. Pitra eamdem esse quam Vossius Walafrido nostro ascribit. Quibus haec conjectura innititur, in uno ex tomis Spicilegii Solesmensis proxime edendis, in medium adducet argumenta vir doctissimus. [EDIT. PATROL.] Auctor ille, nullo fere indicio, sive aetatem, sive patriam, conditionemve suam prodidit. Duo tantum, nec nisi dubia, conjicere licet, primum nempe, vixisse eum in prima saeculi noni parte, cum S. martyris ossa adhuc in cella S. Maxentii integra quiescere canit; neque enim ullibi Normannicarum meminit praedationum, quibus circa ann. 886 in Pictavorum territorio ingruentibus, S. Leodegarii reliquiae per Gallias disjectae fuerunt; deinde scripsisse haud procul a Jurensi aut Vosegi tractu; immo eum invisisse putem Luxovii coenobium, quippe cui sedulo et quasi graphice describendo totus sit; floruisse demum eumdem inter Sangallenses innuit unicus qui hactenus repertus fuerit codex Sangallensis saec. circiter IX. Cf. Mabill. Vet. Anal. IV, 639. His et praecedentibus alludit auctor tum Evangelicae historiae Juvenci, tum Paschali carmini Sedulii, tum metricis apostolorum Actibus Aratoris, tum demum variis Prudentii, Paulini, et Fortunati in sanctorum gesta carminibus. Eo loci et quoties deficit textus vel inhiat, pro modulo nostro, haud semper incolumi latinitate, metrove aut Minerva, supplevimus. Insuavidam, forte his avidam. Annali pro annuali. Redeunte die, nempe vo idus octobris Scansia Cangio deest. Vicibus, ob annuam S. Leodegarii circa Idus Octobris festivitatem. Caedunt cod. Turbinibus abest in apographo nostro. Imus cod. Culmen apostolicum, festum nempe SS. apostolorum Petri et Pauli, imo forsan ejusdem S. Petri cathedram in toto Occidente, aestivo tempore, iis scilicet diebus cum clariori ac diuturniori solis luce mundus illustratur, celebratam. Reboet, lege reboent, ac subintellige guttura; aut si linguam mavis, nihil adde. Guttura aselli. Solemnis est prope modum ac priscis agiographis frequens hujusmodi humillima assimilatio e Balaam asello desumpta. Cf. saec. II Bened. Prolog., passim. Via recta, cod. Lichinus, lege Lychnus, invito metro. Mersat, barbara vox, pro mergit, evertit. Hic intervertitur, ni fallor, rectus versuum ordo, ac legendum: Nec minus interea regis defertur ad aures Jura dabat populis celsus qui tempore in illo, Rumor dulcifluus, etc. Virgil., Aeneid., lib. I. Celebrarier, pro celebrari, ex more priscorum poetarum frequentissimo. Cf. infra v. 249, 305, 336. Vester, forsan legendum Neuster vel Auster, quibus designetur regnum Francorum. Tuetur cod. Suscepto, imo, metri gratia, lege: accepto. Imitarier, Cf. v. 186. Volutans, necesse visum est hunc versum ferme ex integro refingere. Quem enim non taederet codicis haec insulsa referentis: Daemonia dudum pavitantia corda volutatis Absolvier, Cf. v. 186, 249. Ut modo Virgilium, ita nunc auctor Lucretium imitatur. Quis, cod. Cf. v. 186, 249, 305. Actu. Forsan legendum luctu? Ac si dixisset noster aut dicere voluisset, urbem a suo luctu quievisse, cum Leodegarius fuisset in sedem suam restitutus, iis amotis qui, dum exsularet, vicem suam gerebant. Quidni melius legendum aestu, ut v. 398? More, an legendum morte Actu, forsan aestu? Wegemarus, alibi, Waimerus, Vaimirus, Vagemar. Cf. v. 609. Jactata, forsan Jactate? Laudibus, cod. Insistere. Mendose scripserat notarius, insiste. Finis Vix inconcinnum hunc textum restitues, quin saepe in solaecismos impingas. Scripserat eo loci notarius, sine ullo sensu: Est opus ista brevis currens vehit omam finis; utcumque resarcire textum, haud salva latinitate, ausi sumus. Quo jussus, forsan jussu, aut qui jussus? Fruteta, mendose scriptum frutecta. Spernebant. Codex eo loci multis vitiis depravatur: nonnulla, nec jam omnia correxi: Illum per multi spernebant acta sinistra Ad melioris opem vitae se reddere gaudent. Militibus. Notarius scripserat milibus, ut esset metro utcumque satisfactum. Perditor, cod. Concilium. Ad lucem qualemcunque his intricatis verbis afferendam, consulenda sunt quae eodem fere loco scripsit Ursinus, alterius Vitae S. Leodegarii auctor: « Tunc et ipsum ad eamdem synodum accersierunt, non tamen intra concilium confirmatur fuisse, sed seorsum rex et Ebroinus cum eodem conlationem fecisse dicitur. In qua eis multa praedixisse futura et evenisse manifestum esse conficitur. » No 19. Altum, lege agrum. Direxit cod., claudicante tum sensu, tum metro; forsan legendum direxti, per synderesin nam direxisti metro repugnat. Caedunt fincmenta cod. Octoribus pro octobris mensis die secunda, sancto martyri dicata. Reputatur, lege repetatur. Queiscum, quem tenuit reverenter, calceus unus . . . disjecta sane ac prope modum absona verba, nisi haec forsan accipias: martyris calceus unus quem clericus tenuit reverenter, ex his aedibus fertur ablatus fuisse. Haspe acerram, seu domum janua vel ostii cardine nudatam. Cf. Cang. Haec eorum sententiae favent qui S. Leodegarium Pictavii natum, vel de gente Pict. oriundum autumant. Nunc ita legendas esse duximus tres illas notarii litteras snc, quarum prior mendo irrepsisse videtur. Per venias, an forte Per venas? Scopulis. Medicam manum desiderabat textus incomtus ac mutilus: cernitis, inquit, personat e speculis. Almifici. Hanc vocem conferre juvat cum insolito, quo tumulo S. Leodegarii inscribitur, vocabulo almiflui. Clarum, solis nempe, reminiscitur orbem, Cf. v. 1242. Duobus adde, ut reor, ad sensum et ad metrum viris, Hilario nempe et Ario, aliterque versum effinge: Lis fuerat cum tanta viris. Hos versus prae caeteris inconditos sic forsan nonnulli excipient, ut ipsis noster evadat Pictaviensis poeta, indeque velint auctoris patriam dispicari. Capiat. Notarius absque sensu scripserat: Aut parit cora capiat. Ore, cod., nec molestius versum imperfectum attende. Fuit mortem: legendum, si conjicere libet ac metrum negligere: fugit. Cf. v. 810. Post haec . . . cum singulas basilicae partes hic auctor noster recenseat, haec verba ad absidem videntur referenda; hinc putem eo loci esse legendum: Post haec arce manet, immo lubentius: Post haec arcu manet. . . fabricata decoro.

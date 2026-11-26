@@ -1,17 +1,17 @@
 ---
-id: pl.142.7659
-sigla: pl.142.second-literary-notice-on-berno-of-reichenau
+id: pl.142.7659.la
+work: pl.142.7659
 title: "Second literary notice on Berno of Reichenau"
-work: "Second literary notice on Berno of Reichenau"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1056A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7659.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Second literary notice on Berno of Reichenau
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 142  
 **Columns**: 142–1056A  
-
 [142] {#pl.142.142}
 Notitia litteraria altera
 NOTITIA LITTERARIA ALTERA.(Bernardus Pezius, Thesaurus Anecd., tom. IV, Praef. p. VII.)

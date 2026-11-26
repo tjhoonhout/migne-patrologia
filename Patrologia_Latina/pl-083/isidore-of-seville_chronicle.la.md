@@ -1,17 +1,17 @@
 ---
-id: pl.083.6028
-sigla: pl.83.chronicle
+id: pl.083.6028.la
+work: pl.083.6028
 title: "Chronicle"
-work: "Chronicle"
 creator: "Isidore of Seville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1056C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6028.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Isidore of Seville  
 **Series**: PL 83  
 **Columns**: 83–1056C  
-
 [83] {#pl.83.83}
 Chronicon
 SANCTI ISIDORI HISPALENSIS EPISCOPI CHRONICON.
@@ -409,7 +408,7 @@ Sexta aetas saeculi.
 122. Residuum saeculi tempus humanae investigationi incertum est; omnem enim de hac re quaestionem Dominus noster Jesus Christus abstulit, dicens: Non est vestrum scire tempora, vel momenta, quae Pater posuit in sua potestate. Et alibi: De die autem, inquit, illa et hora, nemo scit, neque angeli coelorum, nisi Pater solus. Unusquisque ergo de suo cogitet transitu, sicut sacra Scriptura ait: In omnibus operibus memorare novissima. Quando enim unusquisque de saeculo migrat, tunc illi consummatio saeculi est.
 
 
-[83] {#pl.83.83}
+[83] {#pl.83.83.2}
 LOAISAE referendae sunt notae quibus nullum affixum est nomen. [EDITA.]
 
 
@@ -425,7 +424,7 @@ Ibid. In Isidorianis duo sunt capita de Chronico Isidori, primum cap. 77, hoc ti
 2. Tunnensis. Recte hoc pacto; perperam alias, Turonensis; fuit enim Victor Tunnensis Ecclesiae in Africa episcopus, ut ex Isidoro, libro de Viris illustribus, constat. Corrige etiam hanc vocem in principio Chronici Adonis Viennensis.
 
 
-[1019B] {#pl.83.1019b}
+[1019B] {#pl.83.1019b.2}
 Ibid. Al., Minoris explicuit., pro Junioris explicuit.
 Ibid. Heraclii et Sisebuti. Libro vero Etymolog. V, Heraclii imperatoris et Suinthilanis. Sub his enim principibus Isidorus claruit, ut patet ex divo Ildefonso in additione Virorum illustrium ad Isidorum, et ex Braulione Caesaraugustano, de quo relatius in hujus libri nota ultima.
 Ibid. Possevinus, tom. II Biblioth. select., pag. 356, lib. XVI, cap. 13, intelligit, ut puto, hunc Victorem, cum inter scriptores Hispanos de rebus Hispaniae recenset Victorem episcopum Toletanum. [AREV.]
@@ -441,7 +440,7 @@ Ibid. Post verba hominem Adam, Cod. Regiovatic. 1852 multa interserit, Adam cogn
 Ibid. Enos. Gen. V; et Joseph., Antiq. Jud. lib. I, cap. 3. Et Cedrenus, statim in initio. Eadem Ado Vienn. ex Isidoro, ut pleraque omnia.
 
 
-[1020B] {#pl.83.1020b}
+[1020B] {#pl.83.1020b.2}
 Ibid. Al., quod est interpretatum filiorum Dei. Mellitus, quod est stips filiorum Dei, ex quo Florezius conjicit stirpes, vel stipes, sed potius legendum stirps, qui est nominandi casus in singulari, et ita legitur in Codice Florentino sancti Marci, qui, ut ali nostri, magna ex parte cum Chronico congruit, quod Melliti dicitur. In Cod. Mutinensi stirpes. [AREV.]
 3. Judas apostolus testimonium ex libro Enoch sumit: Prophetavit, inquit, de his, septimus ab Adam, Enoch dicens: Ecce venit Dominus, etc. Rejicitur tamen liber ille a Canone. Et Augustinus, lib. XVIII de Civitate Dei, cap. 38, affirmat non fuisse ab Enoch scriptum; quem Hieronymus inter apocryphos connumerandum censet, lib. Virorum illustrium, de Juda apostolo agens. Contra Tertullianus, libro de Habitu mulierum, fuisse ab Enoch scriptum asserit, neque in armarium Judaicum admitti, a Christianis tamen non esse rejiciendum; unde ipse integras sectiones citat, praesertim lib. de Idololatria, de Pudicitia, de Cultu Virginum. Idem facit Origenes, homilia 28, et in Anacephaleosi lib. IV de Principiis. De Enoch, et libro ab eo scripto, eruditissime disserit in Epistolam Judae, loco vigesimo de Prophetia, Petrus Martinez, insignis doctor Hispaniae nostrae.
 
@@ -488,7 +487,7 @@ Ibid. In plerisque Mss., Samaritae, vel Indi. [AREV.]
 Ibid. Quatuor millia. Locus hic in quibusdam mutilus, sed facile ex divo Hieronymo, unde ad verbum desumitur, in integrum restitutus. Is enim super Isaiam, c. 14, ad illud: « Perdam Babylonis nomen » : Arx, inquit, id est, Capitolium illius urbis, est turris, quae, aedificata post diluvium, in altitudine quatuor millia dicitur tenere passuum, paulatim de lato in angustias coarctata, ut pondus imminens facilius a latioribus sustentetur. Describunt ibi templa marmorea, aureas statuas, plateas lapidibus auroque fulgentes, et multa alia, quae videantur incredibilia. Josephus, lib. I Antiq., cap. 9, hujus turris altitudinem et latitudinem admirandam esse ait. Situm urbis Strabo commemorat. lib. XVI Geographiae, murorum circuitum refert Herodotus quadringentorum octoginta stadiorum fuisse. Multa de hac re ab aliis traduntur, qui Graecas Latinasque scripserunt historias.
 
 
-[1023B] {#pl.83.1023b}
+[1023B] {#pl.83.1023b.2}
 Ibid. Nembrot. Josephus, lib. I Antiquit., cap. 9, ait Nembrod fuisse nepotem Noe, ex filio Cham, turrimque eam Babylonis nomine vocatam a confusione. Caeterum Genes. X dicitur Cham genuisse Chus, Chus porro Nembrod, idque etiam habes I Paralipomen., cap. I. Nota obiter quod de eo scribitur Genes. X: Et erat robustus venator coram Domino; ab Augustino, de Civitat. Dei, lib. XVI, cap. 4, legi contra Dominum. Sic, inquit, intelligendus est gigas ille venator contra Dominum. Quid autem significatur hoc nomine, quod est venator, nisi animalium terrigenarum deceptor, oppressor, exstinctor? Alii volunt illud, coram Domino, hyperbolem esse, quod non fuerit sub coelo quisquam ei aequalis potentia; unde vertitur, potens venatione coram Domino.
 
 
@@ -504,7 +503,7 @@ Ibid. Loes. Mincus dictus, auctore Herodoto, et Josepho, lib. VIII Antiq., cap. 
 11. LXXIX. Sic Nicaephorus, at Genes. XI, secundum Heb. veritatem, XXIX; secundum Septuag., CLXXIX.
 
 
-[1024B] {#pl.83.1024b}
+[1024B] {#pl.83.1024b.2}
 Ibid. Belus. Ita Eusebius, in Chronico: Tharae, inquit, anno vigesimo octavo Assyriorum rex primus, Belus mortuus est, quem Assyrii Deum nominaverunt, et alii dicunt Saturnum; atque filio suo regnum tradiderunt: vocabatur autem Ninus. Et idem principio regni Assyriorum: Primus omnium Asiae, exceptis Indis, Ninus Beli filius regnavit annis LII. Quem locum ita legi deprehendi in vetusto Ms. Eusebii Codice: Primus omnis Asiae, exceptis Indis, Ninus, Beli filius, regnavit. Eamque lectionem amplector, ex Augustino, lib. XVII de Civitate Dei. Et ex ipso Eusebio, lib. X de Praeparatione.
 Ibid. Saturnum. Cicero, lib. I de Natura deorum physicam rationem, non inelegantem, inclusam in fabula Saturni ait, dicique Saturnum quod annis saturetur.
 
@@ -521,7 +520,7 @@ Ibid. Alii, genuit Abraham, sub quo Zoroastes magicae artis inventor a Nino rege
 Ibid. Inachus. Eusebius, in Chronico: Castor chronographus de Argivorum regno quod loquitur consequenter persequemur: reges Argivi ab Inacho, usque in Sthelenum, filium Crotopi. Quem locum ex veteri. Ms. ita corrige: Castor de Argivorum regno ita loquitur: persequemur consequenter reges Argivorum ab Inacho, usque in Sthenelatum, etc. Pausanias etiam, lib. II Corinthiac. Sthenelam filium Crotopi facit. De hoc August., lib. XVIII, cap. 8, Civitat.: Phorohas, inquit, rex Argivorum sextus fuit, et septimi regis Triopae filius Jasus, et rex nonus Sthenelas, sive Stheneleus, sive Sthenelus, varie quippe in diversis auctoribus invenitur. Haec August.
 
 
-[1025B] {#pl.83.1025b}
+[1025B] {#pl.83.1025b.2}
 15. In alio Ms.: Erat Jacob annorum LX, verum mendose, ut ex sacris litteris manifesta computatione colligitur. Nam Joseph de carcere eductus, ut Pharaoni regis omnium interpretaretur, annorum erat triginta, princeps totius Aegypti constitutus, Genes. cap. 41. Idem, dum per fratres patrem accersiri jubet, annorum triginta novem. Nam septem ab exposito somnio sterilitatis elapsi fuerant, et secundo abundantia jam fere exacto Jacob in Aegyptum venit, Genes. XLV, et coram Pharaone respondit se in centesimo trigesimo aetatis anno constitutum, Genes. XLVII. Si itaque subducamus XXXIX annos, a centum triginta, remanebunt utique nonaginta et unus anni, quos agebat Jacob, dum Joseph in senectute genuit.
 
 
@@ -546,7 +545,7 @@ Ibid. His temporibus Prometheus, etc. Vide Raderum, ad Martialem, pag. 38. [AREV
 Ibid. Mellitus, et alii Mss.: Delphis construitur, Lacedaemon creditur, vitis, etc. [AREV.]
 
 
-[1027B] {#pl.83.1027b}
+[1027B] {#pl.83.1027b.2}
 18. Virgil., Georg. 3: Primus Erichthonius, currus, et quatuor ausus Jungere equos.
 19. Othoniel. De eo Judicum tertio. Judae autem judicium Isidorus praetermittit, vel quia parum rexit populum, vel quia non fuit judex, sed dux belli tantum, ut est Judicum I. A Josepho, lib. V, cap. 7, Othoniel Cenes vocatur.
 
@@ -564,7 +563,7 @@ Ibid. Sorore. In quodam Ms. additur: Quod ariete vecti per aera volaverint.
 Ibid. Per idem tempus Apollo. Confer Raderum, p. 40, ad Martialem. Pro aptatis, alii coaptatis. [AREV.]
 
 
-[1028B] {#pl.83.1028b}
+[1028B] {#pl.83.1028b.2}
 22. Post Debboram, alienigenae Hebraeum populum septem annis sibi subjecerunt, qui conjunguntur temporibus Gedeonis, ex Judaeorum traditionibus ut refert Euseb. Chron.
 Ibid. Tyria. In oraculo Ezechielis de ea fit crebra mentio, et apud Melam, lib. I, cap. 12.
 
@@ -584,7 +583,7 @@ Ibid. Carmentis, Evandri mater, qui Romae templum Panis, quod Lupercal appellatu
 Ibid. Abdon. Refert Judicum historia, cap. XII, post Abesan, qui septem annis judicavit Israel, successisse Ajalon, sive Elon, qui judicavit Israel decem annis. Post quem judicavit Abdon annis octo. Verum Eusebius, in Chronico secutus Septuaginta, annos Ajalonis reticuit, ut ipse testatur. Post Hesebon, inquit, in libro Hebraeorum fertur Judex Ajalon, rexisse populum annos X, qui non habetur apud LXX Interpretes. Idem Josephus lib. V, cap. 12, Vocaturque ab eo Elon, de tribu Zabulon. Sic Clemens I Strom., a quo appellatur Eglon.
 
 
-[1029B] {#pl.83.1029b}
+[1029B] {#pl.83.1029b.2}
 27. Livius ab situ porrectae in dorsum urbis, Longam Albam appellatam scribit lib. I.
 
 
@@ -600,7 +599,7 @@ Ibid. Domerus. Clemens Alexand. l. I Strom. scribit Cratetem Grammaticum dixisse
 Ibid. Carthago. Eusebius anno mundi 3980 ex sententia Philostrati scribit, a Zaro et Carthagine Tyriis Carthaginem fuisse conditam. Idem tamen anno 4154: Carthago, inquit, condita est, ut quidam volunt a Carchedone Tyrio, ut vero aliia Didone filia, post Trojanum excidium annis 133.
 
 
-[1030B] {#pl.83.1030b}
+[1030B] {#pl.83.1030b.2}
 Ibid. Gath. Sic Eusebius Chronico. II Paralip. dicitur quod Asaphat constituitur princeps laudantium nomen Domini, et cap. XXIX, quod hymnos composuit.
 Ibid. Prophetantibus, etc. De aetate qua prophetae singuli prophetarunt, agit Isidorus in Prooemiis ad Vetus Testamentum, et Mariana in notis. [AREV.]
 30. Salomon. Sic III Regum cap. XI, et II Paralip. cap. IX. Clemens Alex. I Strom. Josephus autem lib. VIII, cap. 7, Antiq. ait eum regnasse annis octoginta, vixisse quatuor et nonaginta.
@@ -621,7 +620,7 @@ Ibid. Abdias. Hieronymus in prologo ejus prophetiae, ex Hebraeorum scriptis coll
 Ibid. Eliae Tesbitis, sacerdotis magni, insignia septem miracula haec sunt: 1. Triennii siccitate coelum clausit. 2. Oravit rursum, et coelum dedit imbrem. 3. Mortuum mulieris filium ad vitam revocavit. 4. Ejus virtute hydria farinae non defecit, vas olei perpetuo fonte manavit. 5. Ejus verbo ignis de coelo super sacrificium descendit. 6. Duos quinquagenarios cum militibus coelesti igne combussit. 7. Jordanem transiens tactu melotis abrupit. Isidorus lib. de Vita et Morte sanctorum.
 
 
-[1031B] {#pl.83.1031b}
+[1031B] {#pl.83.1031b.2}
 33. Attalia. Clemens Alex. lib. I Strom. Gottholia regnat octo annis; erat ex genere Achab.
 
 
@@ -637,7 +636,7 @@ Ibid. Apud Clement. Alexand. I Strom. corrupte legi existimo: Amasias ejus filiu
 34. Azarias. In alio Ms. erat Ozias, quomodo et apud Nicephorum, et in Chronico Graeco, quod apud me est; recte, sic enim etiam appellatur lib. II Paralip., cap. 26, et a Clemente Alex. I Strom. Ozias, inquit, sedecim annorum erat, cum regnare coepisset, et LII annis regnavit super Jerusalem, fuitque leprosus. Idem annotavit Procopius Gazeus, in Commentariis super Isaiam, ad titulum prophetiae. Hujus autem tempore regnum Assyriorum ad Medos translatum fuisse, tradunt Eusebius, Beda, Ado, Tudensis, alii.
 
 
-[1032B] {#pl.83.1032b}
+[1032B] {#pl.83.1032b.2}
 Ibid. De tempore quo prima Olympias fuerit constituta, a plerisque dubitatum est. Eusebius Chronico, ex Africani Sententia, scribit eam tempore Joathan regis Hebraeorum, primum numerari coeptam. Idem lib. X Praeparat. eam ad Isaiae tempora trahit. Clemens Alex. I Strom. in XXXIV anno Nicandri primam olympiadem cum aliis ponit. Chronicon nostrum Graecum, omnium clarissime: Ν Α ἔτει Ὀζίου καὶ Ἀζαρίου βασιλεως Ἰουδα, πρώτη ὀλυμπιἀς ἐτέθη ὐπ Ἰφίτου: καθ ῆν προεφήτευον Ἡσαίας ὑιὸς Ἁμῶς, Ὀσηὲ ὅ τοῦ Βεηερὶ, Ἰοωἢλ, τοῦ Βαθουὴλ, καὶ Μιχαίας ὀ Μορασθίτης. Quinquagesimo primo, inquit, anno Oziae regis Juda, qui etiam Azarias appellatur, prima olympias instituta est sub Iphito: quo tempore prophetabat Isaias, filius Amos, Oseae filius Beeri, Joel filius Bathuel, Oded, et Michaeas Morasthites. Et mox: ἥ πρώτκ ὀλυμπιὰς ἢρχθη παρὰ τοῖς Ἕλλησιν, ἢ τις ἐστὶν τετραέτερις. Prima olympias apud Graecos, incepit, quae quatuor est annorum.
 
 
@@ -655,7 +654,7 @@ Ibid. Qui ob aetatem. Div., Vict., Dionys.
 37. Sic Eusebius in Chronic.: Duos menses anno addidit, Januarium et Februarium, cum ante hunc tantum decem menses apud Romanos fuissent, adeo ut ultimus December diceretur. Capitolium quoque a fundamentis aedificavit, et congiarium dedit axes (lege asses) ligneos, et scorteos.
 
 
-[1033B] {#pl.83.1033b}
+[1033B] {#pl.83.1033b.2}
 38. Reg. IV, cap. XXI: Viginti duorum annorum erat, cum regnare coepisset, duobus quoque annis regnavit in Jerusalem; interfectus a servis suis occubuit. Idem Clemens Alex. I Strom. et Josephus lib. X, cap. 4, Antiq. qui eum vixisse quatuor et viginti annos, et in regno egisse duos ait. Nicephorus tamen, ut Isidorus, duodecim ejus regni annos enumerat. Idem facit Eusebius LXX supputationem secutus, cum ipse testetur Hebraeos tantum duos annos regni illius agnoscere. Verum hae discrepantes sententiae facile conciliari poterunt, si decem annos quibus Ammon cum Patre regnavit duobus jungas quibus solus.
 
 
@@ -670,7 +669,7 @@ Ibid. Anno, etc. Eusebius 442 annos hic ponit ex sententia Clementis Alex. I Str
 42. Ita est apud Jeremiam, cap. XXV: Servient omnes gentes istae regi Babylonis septuaginta annis; et cap. XXIX: Cum coeperint impleri in Babylone septuaginta anni, visitabo vos. Paralipom. etiam II, cap. XXXVI, dicitur Cyrus dimisisse populum captivum anno regni sui primo, ad explendum sermonem Domini, quem locutus fuerat per os Jeremiae. Idem Esdrae lib. I, cap. I et II. Idem Daniel cap. IX, Josephus lib. XI, cap. 1. Nicephor. Chronolog., Clemens Strom. I fuisse ait hanc captivitatem septuaginta annorum.
 
 
-[1034B] {#pl.83.1034b}
+[1034B] {#pl.83.1034b.2}
 Ibid. Stobaeus, in epistolis, pag. 222, ad Joannem Dackerium S. J. scribens, de aetate qua Judith floruit, fuse disserit, et scriptores cum Isidoro consentientes clarissimos recenset. [AREV.]
 
 
@@ -686,7 +685,7 @@ Ibid. Secundo. Ita Eusebius et Clemens Alexand. I Strom., Josephus lib. XI, cap.
 Ibid. Mellitus, qui et Nochus, ann. 18. [AREV.]
 
 
-[1035B] {#pl.83.1035b}
+[1035B] {#pl.83.1035b.2}
 47. Eusebius, Nicephorus, Tertull. adversus Judaeos, Beda, et alii. Hic ab Hebraeis Assuerus, dicitur, a LXX Interpretibus Artaxerxes cognomento Mnemon non Memnon, ut in Eusebio et aliis.
 48. Eusebius, Beda et Chronicon Graec. Nicephor. XXII habet. Tertullianus adversus Judaeos XXIV. Clemens Alex. III, qui hunc eumdem cum Arse facit.
 
@@ -702,7 +701,7 @@ Ibid. Mellitus, qui et Nochus, ann. 18. [AREV.]
 53. De hac re, an LXX Interpretes fuerint spiritu Dei afflati, necne, est quaestio inter Augustinum et Hieronymum. Vide August. lib. XVIII, cap. 42 et 43, Civit., et Hieronym. in prooemio Paralip. et in epist. ad August. Consule etiam Justin. in Apologetico, Tertull. adversus gentes, Joseph. lib. XII, cap. 2, Philonem denique Judaeum in Vita Moysis.
 
 
-[1036B] {#pl.83.1036b}
+[1036B] {#pl.83.1036b.2}
 Ibid. Cuduntur. Euseb. Chron., Argenteus nummus primum in Urbe figuratus, ubi lego, signatus.
 
 
@@ -722,7 +721,7 @@ Ibid. Alii, per consulem Brutum, quod Chronico Etymologiarum congruit: Brutus Hi
 59. XVII. Ita Euseb., XVI et menses sex Niceph., XV Epiph.
 
 
-[1037B] {#pl.83.1037b}
+[1037B] {#pl.83.1037b.2}
 60. X. Epiph., XII.
 61. Plotius. De hoc Eusebius in Chron.: Plotius, inquit, Gallus primus Romae Latinam rhetoricam docuit, de quo Cicero sic refert: Memoria teneo primum Latine docere coepisse Plotium quemdam. In Ms. est amplius, Memoria teneo pueris nobis primum, etc.
 62. XXX. Epiphan., XXXI.
@@ -739,7 +738,7 @@ Ibid. Mellitus: Cleopatra ann. II. Hujus tertio anno Julius Caesar imperium sumi
 66. Augusti nomen inde sumptum ait Suetonius in Augusto, quod loca religiosa, et in quibus augurato quid consecratur, augusta dicantur, ab actu, vel ab avium gestu gustuve. Dio etiam in Monarchia, Augustum dictum ait, quasi qui hominum naturam excederet, propterea quod ea quae sacrosancta et in maximo honore sunt augusta esse dicuntur: quamobrem, inquit, eum Graeci σεβαστον nominabant, scilicet, cultu et honore dignissimum. Cujus nominis appellatio, quemadmodum imperatoris, ad caeteros qui eum subsecuti sunt pertinuit propter summum et amplissimum eorum imperium.
 
 
-[1038B] {#pl.83.1038b}
+[1038B] {#pl.83.1038b.2}
 Ibid. Annis. LVI. Sic Eusebius, Victor et alii. Nicephorus et Cassiodorus menses sex adjiciunt. Clemens I Strom., an. XLVI, menses 4, diem 1. Dion, Mortuus est, inquit, XIV Calend. Septembris, quo die primum consul factus fuerat, vixitque annos septuaginta quinque menses decem dies 26. Erat enim nono Calendas Octobris natus. Regnavit, postquam victoria potitus est apud Actium, quatuor et quadraginta annos, diebus tredecim exceptis. Verum Eusebius et Isidorus ejus imperium numerant a morte Julii Caesaris.
 
 
@@ -748,7 +747,7 @@ Ibid. Septuaginta hebdomadae. Al., Septuaginta novem. Vid. Dan., cap. IX.
 Ibid. Locus est insignis Danielis IX, quem Tertull. adversus Judaeos multo aliter interpretatur quam caeteri chronographi; sic enim inquit: A primo anno Darii debemus computare quando hanc visionem vidit Daniel. Videamus igitur anni quomodo impleantur usque ad adventum Christi. Darius enim regnavit ann. XIX. Artaxerxes regnavit ann. XL. Deinde rex Ochus, qui et Cyrus, regnavit an. XXIV. Argus anno uno. Alius Darius, qui et Melas nominatus est, an. XXII. Alexander Macedo ann. XII. Deinde, post Alexandrum, qui et Medis et Persis regnarat, quos revicerat, et in Alexandria regnum suum firmaverat, quando et nomine suo eam appellavit. Post eum regnavit illic in Alexandria Soler annis XXXV. Cui succedens Philadelphus regnavit annis XXXVIII. Huic succedit Evergetes annis XXV. Deinde Philopator annis XVII. Post hunc Epiphanes ann. XXIV. Item alius Evergetes ann. XXIX. Soler ann. XXXVIII. Ptolemaeus ann. XXXVIII. Cleopatra annis XX mensibus VI. Item adhuc Cleopatra conregnavit sub Augusto an. XIII. Post Cleopatram Augustus aliis an. XLIII. Nam omnes anni Imperii Augusti fuerunt anni LVI. Videmus autem quoniam quadragesimo et primo anno imperii Augusti, quo post mortem Cleopatrae imperavit, nascitur Christus. Et supervixit idem Augustus, ex quo nascitur Christus, annis XV. Et erunt reliqua tempora annorum in diem nativitatis Christi, et in annum Augusti XLI post mortem Cleopatrae anni CDXXXVII menses VI. Unde adimplentur LXII hebdomadae et dimidia quae efficiunt annos CDXXXVII menses VI in diem nativitatis Christi. Et manifestata est justitia aeterna, et unctus est Sanctus sanctorum, id est Christus, et signata est visio, et prophetes, et dimissa sunt peccata, quae per fidem nominis Christi omnibus in eum credentibus remittuntur.
 
 
-[1039A] {#pl.83.1039a}
+[1039A] {#pl.83.1039a.2}
 Et infra: Itaque ostendentes et numerum annorum, et tempus LX duarum et dimidiae hebdomadarum adimpletarum, tunc venisse Christum, id est, natum, videamus quid aliae VII et dimidiae hebdomades quae sunt subdivisae in abscissione priorum hebdomadarum, in quo actu sint adimpletae. Post enim Augustum, qui supervixit post navitatem Christi, anni XV efficiuntur, cui successit Tiberius Caesar, et imperium habuit annis XXII, mensibus septem, diebus viginti: hujus quintodecimo anno imperii passus est Christus, annos habens quasi XXX cum pateretur. Item Caius Caesar, qui et Caligula, annis III, mensibus VIII, diebus XIII. Nero Caesar, annis IX, mensibus IX, diebus XIII. Galba mensibus VII, diebus VI. Otho mensibus III, diebus V. Vitellius mensibus VIII, diebus X. Vespasianus anno primo imperii sui debellavit Judaeos, et fiunt anni XLII, menses VI. Nam imperavit annis IX, atque ita in diem expugnationis suae Judaei impleverunt hebdomadas LXX praedictas a Daniele. Igitur expletis his quoque temporibus, et debellatis Judaeis, postea cessaverunt illic libamina et sacrificia, quae exinde illic celebrari non potuerunt. Nam et unctio illic exterminata est post passionem Christi. Erat enim praedictum exterminari illic unctionem, sicut est in Psalmis prophetarum: Exterminaverunt manus meas, et pedes. Quae passio hujus exterminii intra tempora LXX hebdomadarum perfecta est sub Tiberio Caesare, coss. Rubellio Gemino et Rufio Gemino, mense Martio, temporibus Paschae, die VIII Calendarum Aprilium, die prima azymorum, quo agnum ut occiderent ad vesperam a Moyse fuerat praeceptum. Itaque omnis synagoga filiorum Israel eum interfecit, dicentes ad Pilatum, cum vellet eum dimittere: Sanguis hujus super nos et super filios nostros, et si hunc dimiseris, non es amicus Caesaris; ut adimpleri possent omnia quae de eo fuerant scripta.
 
 
@@ -761,7 +760,7 @@ Ibid. Fabricius, pag. 262 Bibliograph. antiq., Sigebertum et, ex Ricciolii fide,
 67. Filius. Adoptione intellige. Erat enim filius Liviae uxoris ipsius, et Caii Drusi Neronis.
 
 
-[1040A] {#pl.83.1040a}
+[1040A] {#pl.83.1040a.2}
 Ibid. Annis XXII. Sic Eusebius, vel XXI (inquit) ut aiunt nonnulli. Nicephorus, Orosius, Victor, Cedrenus, Tertull. adversus Judaeos ei tantum annos XXII tribuit, menses 7, dies 20. Dion Nicaeus an. XXII, mens. 7, dies 20. Sic Zonaras, nisi quod dies VII habet.
 
 
@@ -800,7 +799,7 @@ Ibid. Post Neronem et ante Vespasianum, in nonnullis Mss. inseritur: « Post Ner
 72. Annis II. Suetonio et Dioni regnavit annis II, mensibus totidem, diebus XX. Eusebio annis II, mens. VIII. Eutrop. ann. II, mens. VIII, diebus XX. Nicephoro, Cassiodoro, Bedae et aliis, annis II, mens. II. Epiphan. ann. II, mens. II, diebus II, cum Isidore Orosius facit lib. VII. Zonaras ponit annos duos sex diebus minus. Cedrenus ann. III.
 
 
-[1042B] {#pl.83.1042b}
+[1042B] {#pl.83.1042b.2}
 Ibid. duodecim. Dion in hujus Vita: Titus, inquit, non modo senatorem, quandiu principatum tenuit, nullum interfici jussit, sed nec alius quisquam sub ejus imperio morte affectus est. De crimine impietatis nunquam cognovit, neque permisit aliis ut cognoscerent: Nemo enim, inquit, injuria me afficere aut insequi contumelia potest, propterea quod nihil ago quod reprehendi mereatur. Ea vero quae falso de me dicuntur prorsus negligo.
 
 
@@ -827,7 +826,7 @@ Ibid. Babyloniam. In alio Ms. erat: Asiam, Babyloniam et Arabiam cepit. Eusebius
 Ibid. Institui. Postquam (inquit Dion) Romam venit, multa fecit ad emendandum corrigendumque statum Reip. atque in gratiam bonorum, quorum in primis curam gessit; nam civitatibus Italiae multa largitus est ad educationem liberorum, in quos magna beneficia contulit. Et mox: Trajanus, inquit, nulli invidebat, perdebatque neminem: bonos omnes ornabat honoribus, et dignitatibus augebat; ex quo fiebat ut neque timeret quemquam, nec haberet odio. Nullam fidem habebat calumniatoribus, nulla ira tenebatur, abstinebat ab aliena pecunia, non minus quam ab iniquis caedibus; magnos sumptus fecit, belli pacisque temporibus multa eaque apprime necessaria aedificavit. Lege apud eumdem plura quae hujus viri mores vitamque commendant.
 
 
-[1044B] {#pl.83.1044b}
+[1044B] {#pl.83.1044b.2}
 76. De hoc ita Spartianus: Origo imperatoris Adriani vetustior a Picentibus, posterior ab Hispaniensibus. Siquidem Adria ortos majores suos, apud Italicam Scipionum temporibus resedisse, in libris vitae suae Adrianus ipse commemorat. Adriano pater Aelius Adrianus, cognomento Afer, fuit consobrinus Trajani imperatoris, mater Domitia Paulina Gadibus orta. Dion, quod erat municeps Trajani dicit.
 Ibid. annis XXI. Sic Eusebius, Orosius, Nicephorus, alii. Dion et Zonares ann. XX, mens. IX. Eutropius ann. XXI, mens: X, dieb. XX, et ita Cassiodorus, nisi quod diem aufert. Libellus de Vitis Imperatorum ann. XXI, mens II, ut Spartianus. Cedrenus an. XXIV.
 
@@ -845,7 +844,7 @@ Ibid. Encratitarum. De hac haeresi vide Eusebium lib. IV, cap. 27, Histor. Eccle
 79. Annis XIII. Sic Eusebius, Orosius, Herodianus, Beda, Nicephorus, alii, Eutropius vero ann. XII, mens. 8. Dion, ann. XII. mens. 9, dieb. XIV, ut Clemens et Zonaras. Cedrenus. XIV dies omittit.
 
 
-[1045B] {#pl.83.1045b}
+[1045B] {#pl.83.1045b.2}
 80. Anno I. Eusebius, Epiphanius, Nicephorus et alii VI tantum menses ponunt, Eutropius LXXXI dies. Dion LVII, ut etiam Zonaras et Cedrenus.
 Ibid. Hic, supplicante, etc. Ita Eusebius, sed aliter Capitolinus: Pertinax, inquit, neque uxoris Augustae appellationem recepit, et de filio dixit: Cum meruerit.
 81. Ante Severum Pertinacem ponendus erat Didius Salvius Julianus, qui, ut tradit Dion, imperavit dies LXVI, seu, ut Eutropius et Orosius, mens. VII.
@@ -866,7 +865,7 @@ Ibid. Mellitus, regnat anno I. Romae amphitheatrum incensum. Abgarus vir sanctus
 84. Annis VI. Ita Eusebius, Nicephorus, Orosius, alii. Eutropius ann. II, meas. VIII. Dion. ann. III, mens. IX, dieb. IV. Herodian. ann. VI. Zonaras et Cedren., ann. III, mens. IX, dieb. IV.
 
 
-[1046B] {#pl.83.1046b}
+[1046B] {#pl.83.1046b.2}
 Ibid. Eusebius in Chronico: Antoninus Romae occiditur tumultu militari cum matre Semasyra. Semiamira, Lampridius; Soenida, Herodianus; Semea, Eutropius.
 85. Annis XIII. Sic plerique omnes: unus Herodianus annos XIV. Eutropius ann. XIII, dies VIII, Cedrenus ann. XIII, mens. VIII, Zonaras, X tantum annos habet.
 Ibid. Euseb. in Chron. Alexand. Xerxem regem Persarum gloriosissime vicit, ubi, ex Lampridio et Herodiano, Artaxerxem videtur legendum, sicut et in Orosio et Cassiodoro.
@@ -887,7 +886,7 @@ Ibid. Multi Mss. sic referunt: Hujus temporibus Flavianus (Legendum, Fabianus) t
 89. Anno I. Sic Chronicon Graecum ms. Eusebius vero, Nicephorus, Ado et alii annum unum ponunt et III menses. Eutropius ipsum cum filio imperasse tradit biennio, Orosius triennio, Cassiodorus biennio, mensibus IV.
 
 
-[1047B] {#pl.83.1047b}
+[1047B] {#pl.83.1047b.2}
 Ibid. Mellitus, exortus. Romae amphitheatrum incensum. Alia omittit. [AREV.]
 90. Annis II. Beda ac caeteri fere omnes IV menses adjiciunt. Nam quod in Nicephoro legitur imperasse uno duntaxat anno et mensibus IV sine mendo non puto, ut liquet ex enumeratione consulum, apud Cassiodorum.
 
@@ -1005,7 +1004,7 @@ Ibid. Narse. Narses Eunuchus, cubicularius Justiniani, exarchus Italiae factus. 
 Ibid. Tempore Justini, sub Vigilio papa congregatum est concilium Constantinopolitanum; verum non intelligitur, nisi de prima synodo Constantinopolitana CL Patrum sub Theodosio seniore celebrata, in qua symboli forma data est, quam tota Graecorum et Latinorum praedicat confessio in Ecclesiis. Vide de hac re Valafridium, de Rebus Eccles., cap. 22, et concil. Toletan. IV.
 
 
-[1055B] {#pl.83.1055b}
+[1055B] {#pl.83.1055b.2}
 117. Annis VII. Convenit Beda, Ado et ipse in Etymologiis, Cedrenus, et Annales Graeci, ann. IV; Zonaras, ann. IV, mens. X, dies VIII; Niceph., ann. V; Sigebert. et Tudens., ann. VI. De varietate annorum Tiberii, Contius in notis ad Niceph. Chronologiam disserit.
 
 

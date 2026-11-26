@@ -1,17 +1,17 @@
 ---
-id: pl.079.1480
-sigla: pl.79.admonition-on-the-concordance-of-testimonies-of-holy-scriptu
+id: pl.079.1480.la
+work: pl.079.1480
 title: "Admonition on the Concordance of Testimonies of Holy Scripture"
-work: "Admonition on the Concordance of Testimonies of Holy Scripture"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 79"
+authority-type: father
+edition: "PL 79"
 columns: "79"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1480.xml)"
 status: current
-anchors: "sigla.reference — {#pl.79.colN}"
+anchors: "migne-column — {#pl.79.colN}"
 ---
 
 # Admonition on the Concordance of Testimonies of Holy Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.79.colN}"
 **Author**: Uncertain author  
 **Series**: PL 79  
 **Columns**: 79  
-
 [79] {#pl.79.79}
 Monitum
 DE SEQUENTI OPUSCULO MONITUM.

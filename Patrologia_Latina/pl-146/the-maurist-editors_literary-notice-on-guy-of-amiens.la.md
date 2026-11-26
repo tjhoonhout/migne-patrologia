@@ -1,17 +1,17 @@
 ---
-id: pl.146.6967
-sigla: pl.146.literary-notice-on-guy-of-amiens
+id: pl.146.6967.la
+work: pl.146.6967
 title: "Literary notice on Guy of Amiens"
-work: "Literary notice on Guy of Amiens"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1506D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6967.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Literary notice on Guy of Amiens
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 146  
 **Columns**: 146–1506D  
-
 [146] {#pl.146.146}
 Notitia litteraria
 NOTITIA LITTERARIA( Histoire littéraire de la France, tom. VIII pag. 31.)

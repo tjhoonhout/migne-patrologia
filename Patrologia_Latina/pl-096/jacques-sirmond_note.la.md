@@ -1,17 +1,17 @@
 ---
-id: pl.096.8367
-sigla: pl.96.note
+id: pl.096.8367.la
+work: pl.096.8367
 title: "Note"
-work: "Note"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1068C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8367.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Note
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 96  
 **Columns**: 96–1068C  
-
 [96] {#pl.96.96}
 Nota
 NOTA JACOBI SIRMONDI S. J.

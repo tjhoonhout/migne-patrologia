@@ -1,17 +1,17 @@
 ---
-id: pl.080.3924
-sigla: pl.80.letters
+id: pl.080.3924.la
+work: pl.080.3924
 title: "Letters"
-work: "Letters"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3924.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: The Editors  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Epistolae
 EPISTOLAE.

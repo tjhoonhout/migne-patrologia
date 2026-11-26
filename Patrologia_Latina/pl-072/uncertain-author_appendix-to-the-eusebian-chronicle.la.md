@@ -1,17 +1,17 @@
 ---
-id: pl.072.783
-sigla: pl.72.appendix-to-the-eusebian-chronicle
+id: pl.072.783.la
+work: pl.072.783
 title: "Appendix to the Eusebian Chronicle"
-work: "Appendix to the Eusebian Chronicle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/783.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Appendix to the Eusebian Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Uncertain author  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Appendix ad Eusebianum chronicon
 ANONYMI AD EUSEBIANUM CHRONICON APPENDIX.

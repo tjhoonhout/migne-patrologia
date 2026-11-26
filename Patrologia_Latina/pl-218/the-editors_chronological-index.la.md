@@ -1,25 +1,24 @@
 ---
-id: pl.218.3974
-sigla: pl.218.chronological-index
+id: pl.218.3974.la
+work: pl.218.3974
 title: "Chronological index"
-work: "Chronological index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
-columns: "218–0226"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 218"
+columns: "218–226"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3974.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Chronological index
 
 **Author**: The Editors  
 **Series**: PL 218  
-**Columns**: 218–0226  
-
+**Columns**: 218–226  
 [218] {#pl.218.218}
 Index chronologicus
 IV. INDEX CHRONOLOGICUS OMNIUM OCCIDENTALIS ECCLESIAE DOCTORUM, PATRUM SCRIPTORUMVE ECCLESIASTICORUM. QUORUM OPERA SCRIPTAQUE VEL MINIMA IN PATROLOGIAE LATINAE CURSU REPERIUNTUR.
@@ -39,14 +38,14 @@ Tertullianus, presbyter Afric., an. 245.
 ### TOM. III.
 
 
-[0173] {#pl.218.0173}
+[173] {#pl.218.173}
 TOM. III.
 SS. Perpetua, Felicitas, Saturus, etc. martyrr., 203--9. Anonymus auctor fragmenti de canone Scripturarum, an. inc.--170. Minucius Felix, causidicus et apologeta christianus, an. inc.--193. Anonymus auctor chronici, circa 236--651. Celerinus, Lucianus, Caldonius, Moyses, Maximus, Nicostratus, Rufinus confessores Afric., 250--274, 673; IV, 271 , 290 , 331 , 342 . Maximus, Urbanus, Sidonius et Macharius Ecclesiae Romanae confessores, 251 -- 675 ; IV, 223 , 303 . S. Cornelius papa et mart., 251 -- 675 , 712, 716. Novatianus presb. Romanus haereticus, 270 -- 862 . S. Lucius I, papa et mart., 253 --970. S. Stephanus I, papa et mart., 257 -- 983 . Patres conciliorum Carthagg. de haereticorum baptism., saec. III, 1009 . Ubi dantur uniuscujusque nomen, provincia seu urbs et verba Zonaras (Joannes) Graecus auctor de conciliis Carthagg, saec. XII, 1079 , 1083 . S. Dionysius, Alexand. episc. et mart., 265 -- 1102 ; V, 89 , 117 . Firmilianus, Caesareae Cappadociae episc. an. inc.--1153, 358 . Anonymus auctor libri de baptismate, an. inc.-- 1178 . Anonymus adversus Novatianum, an. inc.-- 1203 . Pontius, diaconus Carthag., circa 257--1478.
 
 ### TOM. IV.
 
 
-[0174] {#pl.218.0174}
+[174] {#pl.218.174}
 TOM. IV.
 S. Cyprianus, Carthagin. episc. Ecclesiae doctor et mart., 258--9; vide insuper III, 699 et passim, 937, et V,-- 9 . Nemesianus, Dativus, Felix, et Victor confessores Afr., S. Cypriano coaevi,-- 420 , 423 . Lucius, episc. African., 258 -- 422 . Felix, Jader, Polianus confessores ad Cyprian. -- 423 . Anonymus de Aleatoribus,-- 827 . --lib. de singularitate clericorum,-- 835 . --Tractatus de duodecim abusionibus,-- 870 . --lib. de duplici martyrio ad Fortunatum,-- 881 . S. Cyprianus Antiochenus mart. an. inc.,--177, 905 . Anonymus liber de montibus Sina et Sion advers. Judaeos,-- 909 . --Tractatus adv. Judaeos,-- 919 . --lib. de coena Domini,-- 925 . --lib. de revelatione capitis S. Joannis Baptistae,--933. --Carmen de resurrectione mortuorum,-- 1023 .
 
@@ -57,7 +56,7 @@ S. Sixtus II pap. et mart., 258--79. S. Dionysius pap., 269--99. Patres concilio
 ### TOM. VI.
 
 
-[0175] {#pl.218.0175}
+[175] {#pl.218.175}
 TOM. VI.
 S. Marcellinus pap., 304--9; VII, 1085 . S. Marcellus pap., 310 -- 21 ; VII, 1091. S. Eusebius pap., 310 -- 25 ; VII, 1101 . S. Melchiades pap., 314 -- 29 ; VII, 1115 . Rheticius, Aeduens. episc., saec. IV ineunte.-- 45 . Anonymus poeta saec. IV-- 45 . Celsus, an. inc.-- 49 .
 
@@ -76,7 +75,7 @@ S. Hilarius, Pictaviens. episc. et Ecclesiae doctor, 368. Auxentius haereticus a
 ### TOM. XI.
 
 
-[0176] {#pl.218.0176}
+[176] {#pl.218.176}
 TOM. XI.
 Ven. Coronatus notarius in Vita S. Zenonis, auctor. saec. VIII--199. Anonymus, Rhythmus de S. Zenone, saec. IX--204. S. Zeno, Veronensis episc., circa an. 381--9. Anonymus de translatione S. Zenonis, saec. IX--207. S. Optatus, Milevitanus episc., 374--759. Julianus imperat. in gratiam Donatistarum, 362--1179. Valentinianus I imperat., 373--1180; XIII, 575 , 593 . Gratianus imperat., 377 -- 1181 ; XIII, 583 ; XVI, 875 . Patres concilii Hippon., 393 -- 1185 . Patres concilii Cabarsussitani, 393 -- 1185 . Patres conc. Bagaiensis, 394 -- 1189 . Peregrinus, presb. Ecclesiae Mustitanae in Africa, 595 -- 1191 . Patres Carthagg., 397 -- 1192 . Theodosius Magnus August., 398 -- 1192 ; XIII, 107 , 472 ; XX, 769 , 770 . Honorius Augustus, 398--1192, 1194, 1204, 1206, 1208, 1212, 1216, 1420; XVIII, 398 401 , 402 , 415 ; XX, 767 , 779 . Patres Carthag., 401--1195, 1197. Patres Milevitani, 402 --1199. Patres Carthag., 403 --1200, 1202. Marcellus Memorialis, circa 411 --1231. Episcopi qui interfuerunt collationi Carthag., 411 --1227, 1257. Flavius Marcellinus tribunus et collationis notarius, 411 --1418.
 
@@ -99,7 +98,7 @@ S. Martinus, Turon. episc., 399--9. Tichonius Afer. 399--13. Hilarius diaconus, 
 ### TOM. XIX.
 
 
-[0177] {#pl.218.0177}
+[177] {#pl.218.177}
 TOM. XIX.
 Aquilinus Juvencus, presb. Hispanus poeta, 329--9. P. Optatianus Porphyrius poeta Constantino regnante,--387. Coelius Sedulius poeta, 392--435. Turcius Rufus Asterius poeta, an. inc.--486, 779. Belisarius, an. inc.--503, 782. Liberius sive Libertus poeta, an. inc.--784. Severus rhetor poeta, an. inc.--795. Valeria Faltonia Proba, Adelfii proconsulis uxor, poeta, 400--801. Decius Ausonius, Burdigalensis poeta, 393--817.
 
@@ -130,7 +129,7 @@ Nebridius Augustino familiaris, 640--67. Nectarius vir illustris, ad Augustin, 4
 ### TOM. XLVIII.
 
 
-[0178] {#pl.218.0178}
+[178] {#pl.218.178}
 TOM. XLVIII.
 Marius Mercator, 450--9. Nestorius haeresiarcha, 439--757; 898; L, 438, 442, 499 S. Cyrillus Alexand. episc. et patriarc. E Graeco, Latine translatus a Mario Mercat., 450--945; vide. L, 447, 801, 831. Theodorus Mopsuest. episc. haereticus, 428--258, 416, 585, 1041. Theodoretus Cyrensis episc., 458--1063; LIV, 845 ; LXXIV, 9 . Eutherius Thyanens. haeretic., circa 458 -- 1085 ; L, 593 . Rufinus, Coelesti magister, vide supra XXI, 1123 .
 
@@ -157,7 +156,7 @@ S. Salvianus, Massiliensis presb. 496. Arnobius Junior, 460--237 Anonymus de pra
 ### TOM. LIV-LV
 
 
-[0179] {#pl.218.0179}
+[179] {#pl.218.179}
 TOM. LIV-LV
 S. Leo Magnus papa, Ecclesiae doctor, 461.
 
@@ -192,7 +191,7 @@ S. Paulinus, episc. Nolan. poeta, 431--9; XXXIII, 98 , 101 , 347 , 462 . Claudiu
 ### TOM. LXII.
 
 
-[0180] {#pl.218.0180}
+[180] {#pl.218.180}
 TOM. LXII.
 Paschasius diaconus, 512--9. Symmachus papa, 514--39. Petrus diaconus, 513--79; LXIV, 442 . Vigilius Tapsensis episc., 518 --93. Rusticus Helpidius, exquaestor illustris, 520 -- 513 Eugyppius, abbas Afric. a. inc. 549 .
 
@@ -215,7 +214,7 @@ Joannes II pap., 535--9. Episcopi Africani ad Joan. pp. 25. Agapetus I pap. 536-
 ### TOM. LXVII.
 
 
-[0181] {#pl.218.0181}
+[181] {#pl.218.181}
 TOM. LXVII.
 Dionysius Exiguus, monachus, 540--9; LXXIII, 227 Facundus, episc. Hermianensis, 547 -- 521 . Fulgentius Ferrandus diaconus, 547 -- 877 . S. Justus episc. Urgellensis, 540 -- 961 . Viventiolus, Lugdunensis episc., 540 -- 993 ; LIX, 272 . Trojanus, episc. Santonensis, 540-- 995 . Pontianus, episc. Afric., 540-- 995 . S. Caesarius Arelatensis episc, 542-- 997 . Cyprianus Tolonensis, Firminus Uceticensis, et Viventius incertae sedis episcopi, 545 -- 997 , 1253. Messianus presb. et Stephanus diaconus Arelatensis, 545 -- 1025 , 1253. Rusticus diaconus, 549 --1165.
 
@@ -238,7 +237,7 @@ Joannes III papa, 572-- S. Martinus Dumiensis episc. Bracarensis, 572--17; LXXIV
 ### TOM. LXXIII, VITAE PATRUM I.
 
 
-[0182] {#pl.218.0182}
+[182] {#pl.218.182}
 TOM. LXXIII, VITAE PATRUM I.
 S. Antonius, Aegyptius abbas in Thebaide, 356--115. Vide CIII, 423 . Evagrius interpres Vitae S. Antonii ab Athanas. Alexand. scriptae, 273 -- 124 , 125 ; CIII, 423 . S. Pachomius, Tabennae abbas in Aegypto, IV saec.-- 221 , 227; CIII, 451 . Anonymus auctor Vitae S. Pachomii--227. S. Paphnutius abbas IV saec.-- 211 . S. Ephrem, diaconus Syrus, 379-- 281 , 651 . S. Amphilochius, Iconiensis episc., circa, 378 -- 293 , 311 . Ursus subdiaconus et cardinalis, 860 -- 293 , 312 . Anonymus auctor Vitae S. Ephrem, an. incert.-- 321 . Antonius, Simeonis Stylitae discipulus, 385 -- 325 . Leontius, Neapoleos Cyprorum episc., 620 -- 337 . Anonymus auctor Vitae S. Epicteti an. inc.-- 393 . Theophilus, an. inc.-- 415 . Sergius an. inc.-- 415 . Hyginus, an. inc.-- 416 . Anonymus, de Vita S. Posthumii, an. inc.-- 429 . --De Vita S. Frontonis, an. inc.-- 437 . S. Joannes Damascenus, 760 -- 443 . Anonymus auctor Vitae S. Eugeniae, an. inc.-- 605 . --auctor Vitae S. Euphrasiae-- 623 . Jacobus diaconus, an. incert.--663. Eustochius interpres, an. inc.--663 Sophronius Hierosolymae episc., 636 -- 671 . Paulus, diaconus Neapolit. an. inc.-- 671 . Anonymus De Vita S. Marinae an. inc.-- 691 . --auctor Graecus De Verbis seniorum, an. inc.--851. Pelagius diaconus interpres libri praecedentis, an. inc.--851. Anonymus Graecus De verbis seniorum, an. inc.-- 991 . Joannes Ecclesiae Romanae subdiaconus ejusdem libri interpres, an. inc.-- 991 . Palladius, Helenopolit. episc., 417 -- 1065 .
 
@@ -257,7 +256,7 @@ S. Eutropius abbas et episc., 600--9. Tarra monachus, 600--19. Dinothus, abbas B
 ### TOM. LXXXI-LXXXIV.
 
 
-[0183] {#pl.218.0183}
+[183] {#pl.218.183}
 TOM. LXXXI-LXXXIV.
 S. Isidorus Hispalens. episcopus, 636. Vide insuper LXXX apud S. Braulion. et CIII, 553 ap. S. Benedictum Anian. Patres antiquorum concill. Graecorum, LXXXIV, 93 et seqq. Patres concilior. Afric., LXXXIV, 179 . Patres concilior. Gallic.-- 237 . Patres concilior. Hispaniae-- 301 . Varii papae decretalium auctores, 627 .
 
@@ -272,28 +271,28 @@ S. Gallus abbas et confessor, 646--9. Anonymus monach. S. Galli an. inc.--33. --
 ### TOM. LXXXVIII.
 
 
-[0184] {#pl.218.0184}
+[184] {#pl.218.184}
 TOM. LXXXVIII.
 Venantius Hon. Clem. Fortunatus, Pictav. episc. poeta, 609--9; vide LXXII, 55, 657 . Defensor monachus Locociacensis (Ligugé près Poitiers), viri saec. ineunte-- 595 . Evantius monasterii Troclarensis abbas, VIII saec.--721 S. Arculfus episc. Gallus, an. inc. VIII saec.--721. S. Adamanus Benedictinus abbas in insula Hyensi Scotiae vicina, an. 704--721. Crisconius, episc. Africanus, an. incerto-- 815 . Anonymus, cognomine Magister, De regula Magistri, VII saec.-- 943 . Anonymus De regula ad virgines, an. inc.-- 1051 . --De decem virginibus, an. inc.-- 1079 Clodoveus III, Francorum rex, 692 -- 1079 Childebertus III, Franc. rex, 710 -- 1089 . Dagobertus III, Franc. rex, 715 -- 1111 . Chilpericus II, rex Francorum, 718--1116. Theodoricus IV, rex Francorum, 730 -- 1130 . Childericus III, rex Francorum, 744 --1147. Adroaldus donator, 648 --1155; CXXXI, 1185 . Blidegisillus diaconus, 640-- 1157 . Widericus comes, 626-- 1159 . Aldegundis regina, 661-- 1160 , 1162 . Adalsinda abbatissa, 657 -- 1166 . Sichelmus dux, 663-- 1167 . Emmo, Senonensis episc., 659-- 1168 , 1171 . S. Audomarus, Tarwannensis episc., 662-- 1174 ; CXXXVI, 1189 , 1270 . Berthefredus, Ambianensis episc., 662 -- 1178 . Nivardus, Remensis episc., 662 --1181. Drauscius, Suessionensis episc., 666 -- 1183 . Leodebodus, S. Aniani abbas, 667-- 1186 . Numerianus archiep., 667-- 1191 . Vigilius Antissiod. episc., 670 -- 1193 . Huntbertus, Maricolensis abbas, 671 -- 1197 . Hunaldus, nobilis vir et Deodata uxor ejus, 667-- 1198 . Vindicianus episc., 680 -- 1200 . Nizezius et uxor ejus Ermintrudis, 680 -- 1202 . Aloinus donator, 680 -- 1204 . Aredius, Vasion. episc., 683 -- 1204 . Ermulfridus donator, 685 -- 1209 ; CXXXVI, 1193 . Reolus, Remensis episc., 686 -- 1212 . Pipinus dux, et uxor ejus Plectrudis donatores, 687 -- 1215 , 1219 , 1246 ; LXXXIX, 539 , 547 . Vandemiris et uxor ejus Ercamberta, 690 -- 1216 . Drogo, Burgundiae et Aquit. dux, 691 -- 1221 . Godefridus dux, 691 -- 1222 . Pipinus senior, 691 -- 1223 , 1224 , 1238 . Bertoendus, Catalaun. episc., 692 -- 1225 . Aiglibertus, Cenoman. episc, 692 -- 1228 , 1240 Ageradus, Carnot. episc., 696-- 1228 . Ansebertus episc., 696-- 1231 . Ephibius abbas ad Ecclesiam Viennensem, 696-- 1234 . Rufina Ephibii abbatis soror paulo ante,-- 1234 . Gammo, vir nobilis et uxor ejus Adalgudis, 697--1235. Erminethrudis, matrona illustris, 700 -- 1243 . Lodebertus, Rumeliaci civis, 704-- 1248 . Arnulfus, Burgundionum dux, 706-- 1249 ; LXXXIX, 549 . Darmundus Erlifrido abbat. venditor, Noviomi, 708-- 1251 . Sigibaudus, Metensis episc., 708--1252. Wolfaudus, comes Metensis, 708--1252. Godefridus, Alemanniae dux circa, 708--1255. Ingoara, monialis Senon., 711 -- 1258 . Ermenoara, monialis Divion., 715-- 1259 . Ado, abbas Remens., 715-- 1261 . Hugo, sacerdos Metensis Drogonis filius, 715-- 1262 . Ibbo, Turon. episc., 720 -- 1264 . Erfoinus donator, 720 -- 1268 . Wideradus, abbas Burgundus, 721 -- 1268 . Bertrada, matrona illustris, 721 -- 1274 . Odilus, notarius et civis de pago Arduno apud Cenomannos, 721 -- 1276 . Ebroinus comes, 721 -- 1277 . Rigobertus venditor, 723 -- 1279 . Widegernus, Stradburg. episc., 728-- 1281 . Theodo venditor, 730-- 1285 . Adela, abbatissa Palatioli juxta Treviros, 732 -- 1286 . Goyla, matrona Divion. donatrix, 734 -- 1287 . Bilehitt., illustris femina, 739 -- 1289 . Abbo donator, 739 -- 1290 . Carolus, majordomus Parisiis, 741 -- 1302 . Pipinus majordomus, Matiscon., 743 -- 1303 , 1308 . Felix presb., 745 -- 1304 -- 1305 . Carlomannus Karoli Martelli filius, 755 -- 1307 , 1310 . Bodalus donator, 747 -- 1311 , 1318 . Boronus donator, 748 -- 1312 . Hugo donator, 748 -- 1313 , 1318 . Heddo, episc. Stradburgensis, 748 -- 1314 .
 
 ### TOM. LXXXIX.
 
 
-[0185] {#pl.218.0185}
+[185] {#pl.218.185}
 TOM. LXXXIX.
 Sergius I, papa, 700--9 Joannes VI, papa, 705--35. Joannes VII, papa, 707--53. S. Aldhelmus, Schireburnensis episc. et poeta, 709--63. Faricius an. incerto,--63. Anonymus quidam Scotus ad Aldhelmum, an. inc.--96. Ethelwaldus ad Aldhelmum, an. inc.,--97. Cellanus quidam ad Aldhelmum an. inc.--99. Anonymus auctor Antiquitatum Meldunensis coenobii, an. inc.--309. Eleutherius Winthoniensis episc., 675-680--309 Aethelredus Anglor. rex, 681--311, 312. Ceadwalla rex, 682--312, 375. Berthwaldus de Sumerford, 686--313. Constantinus papa, 715--315. Kenredus Anglor. rex, 709--336. Offa Anglo-Saxon. rex, 709--336. Joannes Constantinopolit. archiep. ad Constantin. circa 713--33 not. et 311. Ceolfridus presb. Anglo-Saxo, 709--347. Felix Ravennat. episc., 717--357. S. Benedictus Crispus Mediolan. episc., 725--361, 776 et seq. S. Egbertus Eboracensis archiepisc., 729--377. S. Gregorius II pap., 731--453, 689. S. Willibrordus Ultrajectinus episc., 739--535. Hedenus, vir illustris et donator, 704--535. Imina abbatissa donatrix, 704--537. Aengilbaldus donator, 704--538, 542, 546. Bertilindis monialis, 710--543. Ansbaldus monachus et donator, 711--544, 545. Carolus Pipini filius, 717--550. Carolus majordomus, 722--551, 552, 699; LXXXVIII, 1302 . Rohingus et Rebelina uxor sua, 726 -- 553 . S. Gregorius III papa, 741 -- 557 ; XCVIII, 64 . S. Bonifacius Moguntin. episc. et martyr., 757 -- 597 . Willibaldus, Bonifacii discipulus et biographus, eod. temp.-- 603 . Daniel episc. Angliae, 718 -- 687 , 703 , 707 . Bugga sive Eadburga abbatissa, 720 -- 690 , not. 732 . Anonymus diaconus, 725 -- 710 . Leobgitha abbatissa, 725 -- 720 . Sigebaldus, Saxon. rex, 732 -- 723 . Torthelmus episc., 733 -- 724 . Enwaidus, Estanglorum rex, 733 -- 725 , Cangitha abbatissa, 733 -- 726 . Cena vel Cene monialis, 733 -- 733 ; XCVI, 841 . Den. Lultus ad Kanebudum abbatiss., 733 -- 734 Gemmulus diac. Roman. Eccles., 744 -- 753 , 754 Wetberthus presb., 747 -- 773 , 800 . Theophilacias archidiac. S. Sedis, 752 -- 782 , 783 . Pipinus rex Francorum, 755 -- 788 ; XCVI, 824 , praesertim vide 1501 , 1504 , etc. Anonymi, an. incert.-- 792 et seqq. Berthwaldus, an. incert.-- 799 . Anonymi, an. incert.-- 801 et seqq. Elfleda abbatissa ad Adolenam abbat, an. incert.-- 803 . Patres conciliorum sub Bonifacio habitorum,-- 805 . S. Zacharias papa, 752 -- 891 ; CXVIII, 69 . Stephanus II pap., 752 -- 759 , XCVIII, 91 . S. Pirminius abbas, 757 -- 1029 . Cyprianus, Cassinensis monachus, 760 -- 1049 . S. Chrodegangus, Metensis. episc., 766-- 1053 . S. Paulus I, papa, 757 --1125; XCVIII, 133 . Alanus abbas, 770 -- 1197 . S. Ambrosius Cadurcensis episc., 770 -- 1197 . Stephanus III, papa, 771 --1235; XCVIII, 239 . S. Sturmius Fuldensis abbas, 776 -- 1257 . S. Ambrosius Autpertus, Beneventanus abbas, 778 -- 1265 . Anonymus de Vita Ambrosii Autperti XI, saec.-- 1265 .
 
 ### TOM. XC-XCV.
 
 
-[0186] {#pl.218.0186}
+[186] {#pl.218.186}
 TOM. XC-XCV.
 Ven. Beda presb. Anglo-Saxo, et monachus, 730, XC-XCV. Cuthbertus, Bedae discipulus et biographus, XC, 35 ; XCVI, 828 , 838 , 841 . Anonymus, Bedae biographus, saec. XI-- 35 Anonymus de Vita Ven. Bedae, an. inc.-- 53 Turgotus, prior Dunelmensis Ven. Bedae biographus, circa 1100 -- 53 , 59 . Anonymi Hisperica famina, an. inc.-- 1185 . Anonymus Chronici auctor, an. inc. XCIV, 1161 . Paulus Winfridus, diaconus Forojuliensis, 784 , XCV, 413 . Landulphus Sagax, an. inc.-- 1143 , apud Paul. diac. Sextus Pompeius Festus, auctor antiquus, saec. IX,-- 1606 , ap. Paul. diac.
 
 ### TOM. XCVI.
 
 
-[0187] {#pl.218.0187}
+[187] {#pl.218.187}
 TOM. XCVI.
 Cyricius sive Quiricus, Barcinonensis episc., 662--9, 193, 194; LXXX, 729 , apud Taionem. S. Hildefonsus, Toletanus episc., 669 --9. S. Leodegarius, Augustodun. episc., 678 -- 329 . Leo II, papa, 683 --383. Benedictus II, papa, 684 -- 421 . Joannes V, papa, 686 -- 425 . Justinianus II, Orient. imp., ad Joann. pp., 711 -- 425 . S. Julianus Tolet. episc., 690 -- 427 . Idalius, Barcinon. episc., 690 -- 427 , 815 . Felix, Tolet. episc. post Julian. circa, 700 -- 427 . Paulus, dux Galliae, sub titulo Orientis regis ad Wambam Gothorum regem perfide scribit, exeunte saec. VII,-- 761 . Anonymus Pseudo-Julianus-- 809 . S. Lullus, Moguntin. episc., 787 --819. Alredus, rex Anglor., 755 -- 823 . Osgiva regina Alredi reg. uxor, 755 -- 823 . Magingoz episc. ad Lullum, 755 -- 824 et passim ap. Lullum. Cynehardus Vintonensis episc., 756 --831, 837. Eardulfus Hrofensis episc., 756 --833. Milredus episc., 756 -- 834 . Aldbertus Trecea diacon., 756 -- 835 . Botwinus abbas, 756 , XCVI, 836 . Wicbertus presb. et abbas, 756 -- 836 , 842 . Doto abbas S. Petri, 756 -- 837 . Anonymus ad Lullum, 756 -- 838 . Eanvult monachus, 758 -- 839 . Bregwinus abbas, 761 -- 843 . Cynewulfus, Occident. Saxonum rex, 772-- 846 . Amalardus monachus S. Petri Orbacensis, 774 -- 847 . Wido monach., 774 -- 847 . Elipandus, episc. Tolet. 790 -- 847 . Felix Urgellens. episc., 790 -- 847 , 881 . Heterius Uxamens. episc., 790 -- 847 , 893 . S. Beatus presb., 790 -- 847 , 887 . Anonymus de Vit. S. Beati, an. inc.-- 887 . Rachio, Argentinensis episc., 788 -- 1029 . Angelramnus, Metensis episc., 791 --1031. Wicbodus, 790 --1101. Adrianus I, papa, 797 -- 1167 , et supra 1055; XCVIII, 261 . Isidorus Pacensis, an. inc. saec. VIII--1245. Abedoc Hibernus abbas, an. inc.-- 1279 . Ethelwolfus Hibernus abbas, an. inc.-- 1279 . Marcus Idrontinus episc. an. inc.-- 1345 . Petrus archidiaconus, an. inc.-- 1347 . Catulfus, an. inc.-- 1363 . Constans sacerdos, an. inc.--1367. Garnerius abbas, an. inc. 1369 . Anonymus Ad Pippinum regem, saec. VIII-- 1373 . -- Monachus ad abbatem, saec. VIII-- 1373 . --Auctor commonitorii episcopi ad sacerdotes, saec. VIII-- 1375 . --De exitu animae e corpore, saec. VIII-- 1379 . --De Ceromate quid sit, saec. VIII-- 1385 . --De apparitione S. Michaelis in monte Tumba in Gallia, saec. VIII-- 1387 . --De gestis D. Dagoberti regis, saec. VIII-- 1395 . --De gestis regum Francorum, saec. VIII-- 1421 . --De Chronico episcoporum Metensium, saec. VIII--1465. --Expositio Missae Romanae auctor, saec. VIII--1481. Carolomannus, Francorum rex, Pipini filius, 771 --1501, 1572, etc. Remigius Argentinensis episcopus, 778 --1582.
 
@@ -308,14 +307,14 @@ Eginhardus sive Einhardus, 840, XCVII, 9 et CIV, 351 . Ludovicus I imper., 840--
 ### TOM. XCIX.
 
 
-[0188] {#pl.218.0188}
+[188] {#pl.218.188}
 TOM. XCIX.
 S. Paulinus Aquileiensis patriarcha, 804--9. Patres Forojul. concilii sub S. Paulino, 796--283. Anonymus De Veteribus Litianiis e libro precum Caroli Calvi excerptis--623. Anonymi Missa de S. Paulino Aquil.--625. Erfo et Zaneto fratres, donatores erga monaster. Majoris Civitatensis, 762--629. Anonymus De sponsione vel juramento episcoporum Aquileiens. in sua consecratione,--635. Berengarius I, imperator, 921--638, 639; CLI, 1283 . Auctores incerti formularum juramenti fidelitatis episcopis Aquil. ab an. 1015 ad 1027 --640. Cancellinus comes donator, 1072 -- 641 . Azo et uxor ejus Mathilda donatores, 1129 -- 643 . Peregrinus I, patriarcha Aquil., 1134 -- 644 . Voldaricus, patr. Aquil., 1180 --645. Bertholdus patriarc. Aquil., 1242 --647. Gregorius de Monte Longo, patriarc. Aquil., 1263 --647. Raimundus, patriarc. Aquil., 1278 --649, 652. Jacobus custos ecclesiae Utinensis, 1289--650 Stephanus Patavinus, 1296-- 651 . Paganus Aquileiensis patriarcha, fundator ecclesiae S. Nicolai, 1328--653. Bertrandus Aquil. patr., 1334 -- 655 . Jacobus patr. Aquil., 1351--658. Auctores incerti quorumdam instrumentorum, an. 1351 ad 1358 -- 660 et seq. 668 . Urbanus V papa, Marquardo Aquil. patr., 1367 -- 664 . Carolus rex Hierusalem et Siciliae, 1382 -- 669 . Elisabet Hungariae regina, 1383 --670. Cives Florentini, 1384 --670. Benedictus generalis Camaldularum ordinis, 1423 -- 671 . Cives Austrienses inter et Jacobum architect. conventio, 1441 -- 673 . Colla et Thomas, De cessione juris, 1461 -- 676 . Capitulum Aquileiense, 1494 -- 677 , 679 . Hieronymus de Nordis decanus et alii quidam, 1494 -- 677 . Franciscus Stayner notarius, de adventu primo patriarchae ad sedem Utin., 1524-- 678 . Augustinus Gradonicus, Aquil. patr., 1629-- 682 . Anonymus poeta Saxo De gestis Caroli Magni, saec. IX-- 683 . S. Sympertus, Murbacensis abbas, 809 -- 737 . S. Lugderus, Mimigardefordensis episc., 809 -- 745 . Altfridus, Monasteriensis episc., an. inc.-- 769 . Anonymus auctor fragmenti Litaniarum Werthinens.,-- 795 . Folebertus Widburgensis et Lugderus, 793 -- 795 , 818 . Hludwinus donator, 793 -- 797 . Oodhelmus donator, 793 -- 798 , 815 . Imma pia donatrix, 820 -- 799 . Folchardus donator, 805 -- 800 . Reginaldus donator, 805 -- 800 . Gerhardus donator, 805 -- 800 . Hrodolfus donator, 806 --801. Hirpingus venditor, 803 --801. Eforwinus et cohaeredes donatores, 805 -- 802 Amalricus donator, 799 -- 802 , 811 . Theganbaldus donator, 801-- 803 . Hildo et conjux sua Madalgarda donatores, 812 -- 803 . Wolfus et cohaeredes donatores, 834 -- 804 . Fridericus, Hildibertus, et Altperctus donatores, 819 -- 804 . Friduricus venditor, 818 -- 805 . Hrosteinus comes donator, 815 -- 805 . Abbo donator, 835 -- 805 . Folcrada donatrix, an. inc.-- 806 . Erwinus donator, 847 -- 806 . Erpo donator, 821 -- 806 . Hildiradus donator, 807 -- 807 . Sidghardus donator, 820 -- 807 . Gerfridus, Frithuardus concambiatores, 835 -- 807 . Helmbrathus donator, Ludov. I imperante, 808, 812 . Oddag donator, 837 -- 809 . Meginhardus et Wolfus, 845 -- 809 , 811 . Gunduinus et Adelbodus venditores, 784 -- 810 . Erpa et Helmfridus venditores, an. inc.-- 810 . Theodoldus et Thrudgerus donatores, 837 -- 810 . Gunthardus et praedictus Meginhurius donatores circa, 840 -- 811 . Ericus et Ermenfridus venditores, 817 -- 812 , 816 . Erp donator, 838 , XCIX, 812 . Athilvinus cum Gunthardo venditores, 848 -- 813 . Huntio donator, 821 -- 813 . Flodoinus et Regimbrat, donatores, an. inc.-- 813 . Sincuburga, donatrix, 839 -- 814 . Widrad venditor, 818 -- 814 . Ludgerus donator, 797 -- 814 . Wracharius donator, 799 -- 815 . Gisluinus donator, an. 8, indictione, 9-- 816 . Bado donator, 821 -- 816 . Meinhardus et Thiadungus inter se commutantes, 843 ,-- 817 . Helmbaldus et Ludgerus abbas, 806 -- 817 . Radaldus donator, an. inc.-- 818 . Theodgrimus diaconus et donator, 821 -- 819 . Betto venditor, 806 -- 819 . Willeburg venditrix, Carolo Magno imper.-- 820 . Plurimi sequuntur donatores quorum nomina videsis,-- 820 . Josephus Alcuini discipulus, 804 -- 821 , 777 . Fardulfus Sandionysianus abbas, 809 --823. Dagulfus abb. Sandion., 809 -- 825 . S. Angilbertus, Centulensis abbas, 814 -- 825 . Leidradus, Lugdun. episc., 816 -- 853 . Amalarius, Trevirensis archiep., 815 --885; CI, 1287. Theodorus, Cantuar. archiep. exeunte saec VIII,-- 901 . Anonymus collectionis canonum auctor, an. inc.-- 989 . Ascaricus, an. inc.-- 1231 . Tusaredus, an. inc.-- 1231 .
 
 ### TOM. C-CI.
 
 
-[0189] {#pl.218.0189}
+[189] {#pl.218.189}
 TOM. C-CI.
 B. Flaccus Albinus seu Alcuinus abbas et Caroli Magni magister, an. 804.-- Anonymus Alcuino coaevus, de ipsius Vita, C. 89
 
@@ -334,7 +333,7 @@ Sedulius Scotus, 820--9. S. Benedictus Ananiensis abbas, 821--351. Ardo idem ac 
 ### TOM. CIV.
 
 
-[0190] {#pl.218.0190}
+[190] {#pl.218.190}
 TOM. CIV.
 S. Agobardus Lugdun. episc., 840--9. S. Bernardus Viennensis episc., 833--77. Eaof vel Faof Cabillon. episc., 833--77. Anonymus auctor Annalium Laurissensium, 829--355. Boma forte Emma Eginhardi uxor, an. inc.--514, 601. Theodadra abbatissa S. Mariae Argentogilensis, 824--604. Claudius Taurinens. episc., 840--609; CV, 459. Anonymus, De vita Ludovici I, Pii dicti et imperat. circa Ludovici tempora,-- 827 .
 
@@ -353,7 +352,7 @@ Rabanus Maurus, archiep. Mogunt., antea Fuldensis abbas, 856. Rudolphus scholast
 ### TOM. CXIII-CXIV.
 
 
-[0191] {#pl.218.0191}
+[191] {#pl.218.191}
 TOM. CXIII-CXIV.
 Walafridus Strabus, Fuldensis monachus, 849.
 
@@ -388,7 +387,7 @@ Ratramnus, Corbeiensis monachus, an. 868--9, 1153. Gotteschalcus, Orbacensis mon
 ### TOM. CXXII.
 
 
-[0192] {#pl.218.0192}
+[192] {#pl.218.192}
 TOM. CXXII.
 Joannes Scotus Erigena dictus, theologiae et philosophiae magister, 873--9. S. Dionysius, Areopagita dictus Graecus auctor ab Erigena translatus, 95--1023. S. Maximus Constantinopol. abbas, e Graeco Latine translatus ab Erigena, 662--1193; et apud Anastasium, CXXIX, 567 , 574, 585 , 604 . Adrianus II papa, 872 -- 1245 ; CXXIX, 1015 .
 
@@ -427,7 +426,7 @@ Patres concilii octavi generalis apud Constantinop. adv. Photium, sedente Adrian
 ### TOM. CXXX.
 
 
-[0194] {#pl.218.0194}
+[194] {#pl.218.194}
 TOM. CXXX.
 Isidorus Mercator sive Peccator, de cujus origine et aetate controvertitur, sed jam ubique citatus, 863--9. S. Clemens I papa et mart., 100--15. S. Anacletus papa et mart., 79--59. S. Evaristus papa et mart., 109--81. S. Alexander papa et mart., 119--89. S. Sixtus I papa et mart., 127--99. S. Telesphorus papa et mart., 139--103. S. Iginius papa et mart., 142--107. S Pius I papa et mart., 150--111. S. Anicetus papa et mart., 168--115. S. Soter papa et mart., 177--117. S. Eleutherius papa et mart., 192--119. S. Victor I papa et mart., 202--121. S. Zephirinus papa et mart., 218--125. S. Calixtus papa et mart., 222--129. S. Urbanus I papa et mart., 230--137. S. Pontianus papa et mart., 230--141. S. Anterus pap. et mart., 239--145. S. Fabianus papa et mart., 242--151. S. Cornelius, et alios posteriores vide apud Mercatorem, et insuper in tomis supra citatis, unumquemque in suo loco juxta ordinem chronologiae. Flavius Reccesvinthus, Gothorum rex, in Tolet. concil., 651--499, 518. Flavius Eringius, Gothorum rex in XII conc. Tolet., 687--549, 563. Lucretius episc. in conc. Bracar., 531--568. S. Martinus, Bracarensis episc., 610--571, 575. M. Valerius Probus, Berrytius grammaticus V saeculi auctor,--1177. Anonymi auctores quorumdam carminum, Caroli Magni aevo,--1195. Anonymus auctor rhythmi Teutonici, circa an. 883--1215.
 
@@ -438,7 +437,7 @@ Fulco archiep. Rhem., 900--9. Riculfus, Suessionensis episc., 902--13. Mantio, C
 ### TOM. CXXXII.
 
 
-[0195] {#pl.218.0195}
+[195] {#pl.218.195}
 TOM. CXXXII.
 Regino, Prumiensis abbas, 915--9, 483. Anonymus Reginonis Historiae continuator, circa 967--151. Riculfus, Helenensis episc., 915--468. Lambertus, Cenoman. episc., an. inc.--467. Rainardus, de manumissione cujusdam vernaculae Constantiae nomine, an. inc.--469. Ademarus vicecomes Scalarum et Tutelensis abbas, an. inc.--469. Rodhmundus Augustodun. episc., regnante Lothario rege--472. Raimundus, Aureliac. abbas, an. inc.--472. Bernardus, Tutelensis abbas, an. inc.--472. Seguinus, Senonensis archiepisc. de Ragenardi comitis excommunicatione, 976--473 not. Leothericus, Senonens. archiep. et Leguini success., 999--473, not. Ricbardus, Bituricensis archiep. Philippo regnante--475, 478. Agano Augustod. episc. adversus Raginardum. Humbaldus vir illustris Bituricensis, donator, an. inc.--479. Monachi S. Bertini in Sittiu, an. inc.--482. Bertharius, Virdunensis sacerdos S. Vitoni monachus, 915--501. Anonymus S. Vitoni monachus, 915--501. Robertus, Metensis episc., 916--527. S. Radbodus, Trajectensis episc., 918--537. Anonymus De vita Radbodi, cui coaevus erat,--537. Salomon, Constantiensis episc., 920--561. Waldrammus, Argentinens. episc., 920--573, LXXXVI, 44 . Odilo S. Medardi Suessionensis monachus, 920 -- 575 . Stephanus, Leodiensis episc., 920 -- 641 . Hervaeus, Remensis archiepisc., 923 -- 659 . Episcopi ab Hervaeo Remensi in concilium adunati, 900 , 909 et 921 --673, 675 , 715 . Walterius, Senonensis episcopus, 923 -- 717 . Radbodus, Dolensis praepositus, 923 -- 719 . Abbo, Sangerman. monachus et poeta, 923 -- 721 . Dado, Virdunensis episc., 923 -- 777 . Agio, Narbonens. archiep., 927 -- 779 . Raymundus Tolosanus comes, Carolo regnante,-- 785 . Cyprianus, Cordubensis archipresb., 928 -- 787 ; CXXI, 567 . Joannes X papa, 928 -- 797 . Leo VI papa, 929 -- 813 . Huchaldus, S. Amandi monachus, 930 -- 815 . Anonymus auctor cum Hucbaldo de vita S. Jonati abbatis et confessoris, an. inc.-- 803 . Stephanus VII papa, 930 -- 1049 . Joannes XI papa, 936 -- 1055 . Seulfus, Remensis archiepisc., 928 -- 1063 . Leo VII papa, 939 -- 1065 . Stephanus VIII papa, 942 -- 1087 .
 
@@ -449,7 +448,7 @@ S. Odo abbas Cluniacensis, 942--9. Joannes Italus monachus, S. Odonis discipulus
 ### TOM. CXXXIV.
 
 
-[0196] {#pl.218.0196}
+[196] {#pl.218.196}
 TOM. CXXXIV.
 Atto, Vercellensis episc., 960--9. Ambrosius, presb. Mediolanensis ad Attonem, an. inc.--112. Adalgerus, incertae sedis, forsan Augustanae episc. 964,--915. S. Bruno, Coloniens. archiepisc., 965--937. Ruotgerus, clericus Coloniensis, an. inc.--937. Anonymus, De vita S. Brunon. Colon., an. inc.--977. Leo VIII antipapa, 965--989. Utho, Argentinensis episc., 965--1001. Wiboldus, Cameracensis episc., 965--1007. Guillelmus, Cabillonensis monach., 966--1017.
 
@@ -468,7 +467,7 @@ Wigo, decanus Phyuhtwangensis monasterii, 980--9. Helpericus monachus S. Galli, 
 ### TOM. CXXXVIII.
 
 
-[0197] {#pl.218.0197}
+[197] {#pl.218.197}
 TOM. CXXXVIII.
 Richerus, monachus Remensis Extra muros, 999--9. Gerardus, S. Medardi Suessionensis decanus, saec. X--171. Albuinus eremita, circa an. 999--185. Teraldus ad Guidonem. an. inc.--185. Amblardus, Sollemniacensis abbas, ad Hervaeum Turon. an. inc.--187. Anonymus, De fundatione S. Arnulfi Metens.--189. --De S. Clodoaldo, an. inc.--195. --De S. Hidulfi successoribus in Vosago, an. inc.--203. --De gestis episcoporum Antissiodorensium, anc. inc.--219. --De monasterio Gemmeticensi carmen, an. inc.--293. --De prisca canonum collectione, an. inc.--297. --Epistola canonica 443. Alfredus Magnus, Anglorum rex. 900--447. Guthurnus, Anglo-Danorum rex, 906--455, 459. Eduardus senior Anglorum rex, 906--459. Aethelstanus, Anglorum rex, 928--461. Hoeli Dha, totius Walliae rex, 940--471. Edmundus, Anglorum rex, 944--479. Edgarus, rex Anglorum, 974--485. Presbyteri Northumbrienses, an. inc.--521. Carolus II, Calvus dictus, rex Francorum, 887--527, 539, 589 et seqq. Vid. CXXIV, 861 . Ludovicus II Italiae rex, postea imperator, 865 -- 527 , 545 , 609 et seqq. Ludovicus II Junior dictus, rex German. 878-- 785 . Boso Arelatensis rex, 879,-- 787 . Karlomannus Ludovici Balbi filius, 884 -- 791 . Odo rex, 888-- 797 . Wido rex, 889 -- 797 . Ludovicus, Arelatensis rex, 890-- 803 . Arnulfus rex et postea imperator, 896 -- 805 . Lambertus imperator, 898 -- 809 . Carolus III, Francorum rex,-- 813 . Henricus I Germaniae imperator, 936 -- 817 . Otto III, imperator, 1002 -- 853 ; CXLII, 1039 . Anonymi, De variis liturgicis precibus, an. inc.-- 863 , 883 , 885 , 890 , 898 , 901 , 903 , 907 , 927 , 929 , 949 , 959 , 999 , 1003 , etc. --Poenitentiale Gerundense, an. inc.-- 903 . --Necrologium Gerundense,-- 907 . --Kalendariorum veterum auctores,-- 1185 , 1257. --De martyrologio Antissiodorensi,-- 1209 . --De missa Latina, an. inc.-- 1301 . --De quibusdam monumentis monasticis, temp. incerti, 1345 .
 
@@ -479,7 +478,7 @@ Benedictus, monachus S. Andreae, 1001--9. Anonymus, De imperatoria potestate,--4
 ### TOM. CXL.
 
 
-[0198] {#pl.218.0198}
+[198] {#pl.218.198}
 TOM. CXL.
 S. Henricus II, imperator German., 1024--9. Thangmarus, presb. Hildesheimensis, 1025--385. Alpertus, S. Symphoriani Metensis monachus, 1024--443. Burchardus, Wormatiensis episcop., 1026--491. Aribo, Moguntinus archiep. in concilio Salegunstat., an. 1023-1031--1057; CXLI, 1109. Adelboldus, Trajectensis episc., 1027 --1085. S. Romualdus, ordinis Calmadulensis institutor, 1027 -- 1119 .
 
@@ -490,7 +489,7 @@ Ademarus S. Cibardi Engolismensis monachus, 1029--9. Bernardus, Scholasticus And
 ### TOM. CXLII.
 
 
-[0199] {#pl.218.0199}
+[199] {#pl.218.199}
 TOM. CXLII.
 S. Bruno, Herbipolensis episc., 1045--9. Henricus III, Germaniae rex, et postea imperator, 1056--33; CLI, 1081 ; CLIX, 931 . Gregorius IX papa, 1238--34. Innocentius IV papa, 1246--34. Anonymus, De miraculis S. Brunonis Herbipol., 1202--35. Anonymus II, De miraculis S. Brunonis Herbipol., circa 1237--37. Gregorius VI papa, 1046-- 569 . Clemens II papa, 1047-- 577 . Oliva, Ausonensis sive Vicensis episc., 1047-- 589 . Wifredus, Narbonensis archiepisc. et coepiscopi in concilio sub Oliva adunati, an. inc.-- 607 . Rodulphus Glaber, monachus Cluniacensis, 1048-- 609 . Seifridus, abbas monasterii Tegernseensis, 1048-- 719 . Vaso, Leodiensis episc., 1048-- 725 . Alexander, Leodiensis canonicus, an. inc.-- 725 . Odorannus, monachus S. Petri Vivi, 1048-- 765 . S. Odilo, Cluniacensis abbas quintus, 1049-- 831 , 943 . Jotsaldus monach. Cluniac., 1050-- 897 , 1043 . Rodolfus III, Burgundiae rex, 997 -- 1039 , 1041 ; CLI, 1021 . Amedeus comes et Adalegida uxor ejus, 1025 -- 1042 . Rogerius, Bituricensis archiep., 1345 -- 1047 . Berno, abbas Augiae Divitis, 1048 -- 1047 . Anonymus, De Annalibus Augiens., an. inc.-- 1209 , 1213 . Wippo presbyt., Conradi et Heinrici III sacellanus, 1051 -- 1213 . Helgaudus Floriac. monachus, 1048 , CXLII, 1263 . Gerardus I, Cameracensis episc., 1051 -- 1267 . Hugo, Lingon. episc., 1051 -- 1321 . Halinardus, archiepisc. Lugdun., 1052-- 1333 ; CXL, 1157. Anonymus Halinardi discipulus de ipsius vita,--1337. Jordanus, Lemovicensis episc., 1052 --1347. Patres concilii Lemovicensis II, 1031-- 1353 . Guido de Castellione, archiepisc. Rem., 1053 --1401. Anselmus S. Remigii Remensis monachus, 1057 --1409. Clerus Gallicanus, De festivitate S. Remigii, 1657--1439.
 
@@ -501,7 +500,7 @@ Hermannus Contractus, monachus Augiae Divitis, 1054--9. Bertholdus Hermanni disc
 ### TOM. CXLIV-CXLV.
 
 
-[0200] {#pl.218.0200}
+[200] {#pl.218.200}
 TOM. CXLIV-CXLV.
 S. Petrus Damianus S. R. E. cardinalis, episc. Ostiensis, 1072--9. Joannes discipulus S. Petri Damiani monachus,--113. Franciscus Petrarca, poeta et orator de Petro Damiani testimonium reddit, 1370--183. S. Antoninus, archiepiscop. Florentinus, de S. Petro Damiano, 1450--184; CXLVIII, 215 . Anonymus Benedictinus de S. Petro Damiano, 1125 -- 203 .
 
@@ -516,7 +515,7 @@ Joannes, Abrincensis episcopus, postea archiepisc. Rothomag., 1079--9. Anonymus 
 ### TOM. CXLVIII.
 
 
-[0201] {#pl.218.0201}
+[201] {#pl.218.201}
 TOM. CXLVIII.
 S. Gregorius VII, papa, 1084--9. Paulus Bernriedensis canonic. reg., XI exeunte saec.--39. Cencius, camerarius, postea Honorius III papa, 1227--113. Anonymus, De vitis pontific., an. inc.--129. Anonymus De gestis Gregorii VII, an. inc.--147. Panvinius Onuphrius, monachus ord. Eremitarum S. Augustini, 1568--149. Dodechinus Mariani continuator, 1090--207; 1441. Stephanus Halberstattensis episc., 1090--207. Patres conciliorum Romanorum sub Gregorio VII, ab 1074 ad 1084--750. Wibertus antipapa, sub nomine Clementis III, 1084 -- 827 . S. Gebhardus, Salisburgensis archiepisc., 1088 -- 847 , 1441 . Mathildis, comitissa celeberrima Italiae in arce Canusina, 1115 -- 949 , 1035 ; CXLIX, 629 ; CLXIII, 438 . Donizo presbyter et comitissae Mathildis capellanus, 1120 --949. Anonymus auctor Vitae comitissae Mathildis, saec. XII-- 1039 . Bernaldus sive Bernoldus et probabilius idem ac Bertholdus, presbyter et S. Blasii monachus jam citatus (CXLVII, 339); siquidem Constantiae presbyter aeque dicitur et Gregorii VII partium defensor acerrimus, 1080-- 1057 , 1079 , etc., 1217 . Adalbertus presb. et monachus, et postea Nemetensis praepositus, 1079 -- 1059 , 1141 , 1166 , 1217 , 1229 . Alboinus sacerdos, conjugii sacerdotum defensor, cui respondit Bernoldus, 1080-- 1059 , 1079 , 1103 . Reccho schismaticorum assecla, Bernaldo coaevus-- 1231 . Paulinus, Metensis canonicus ad Bernaldum scripserat de Simonia-- 1235 . Berengarius seu Beringarius, Andegavensis, haeresiarcha, 1083-- 1088 --1449.
 
@@ -527,7 +526,7 @@ Anonymus B. Mariae Cameracensis canonicus et Gerardo I episcopo familiaris, De g
 ### TOM. CL.
 
 
-[0202] {#pl.218.0202}
+[202] {#pl.218.202}
 TOM. CL.
 B. Lanfrancus Cantuar. archiepisc. 1089--9. CLVIII, 1087 . Milo Crispinus Beccensis monachus et cantor, Lanfranco coaevus-- 19 , 713 . Clerus et populus Dublinensis ad Lanfrancum, an. inc.-- 534 . Richardus II Northmannorum dux et donator, 1027 -- 579 . Achadeus comes, de oblatione filii, 880 -- 601 , not. Hildegrinus, de oblatione nepotis, 868 -- 601 , not. Anonymus auctor Chronici Beccensis abbatiae,--639. Franciscus Carreus Beccensis coenobita, an. inc. saec. XVI--691. Bonizo, Sutriensis primum, postea Placentinus episc. 1089 -- 781 . Guillelmus, abbas S. Arnulfi Metensis, 1090 -- 871 . S. Wilhelmus, abbas Hirsaugiensis, 1091 --889; 1639. Herimannus, Metensis episc., 1090 --1177. Theodoricus, S. Audoeni monachus, 1090 -- 1187 . Guido abbas Farfensis, 1090 -- 1191 . Gregorius Sabinensis, monachus Farfensis, 1092 --1299; CXXVII, 333 . Faroaldus, Spoletanus dux, sedente Joanne VI papa-- 1306 . Aribo, Scholasticus Frisengensis, 1090 -- 1307 . Henricus, clericus Pomposianus, 1092 -- 1345 , Robertus de Tumbalena, S. Vigoris abbas, 1092 -- 1359 . Gerardus II, Cameracensis episc. 1092 -- 1379 . Raynaldus I archiepiscop. Remens., 1093 -- 1381 . Clerus Atrebatensis ad Raynaldum Rem. 1093 -- 1383 . Joannes Cotto, circa finem saec. XI-- 1391 . Fulco Corbiensis abbas, 1090 -- 1431 . Rogerius, monachus Beccens, 1090 -- 1431 . et CLVIII. Gillebertus, monachus Elnonensis, 1090 -- 1433 . Willelmus, Clusiensis coenobii monachus, 1090 -- 1447 . Durandus, Claromontanus episc., 1095 -- 1487 ; CLVIII; 1132 ; CXXIX, 1397 . Hemmingus, monachus et presb. Wigorniensis, 1095 --1489. Radbobus II, Tornacensis et Noviomensis episc. 1098 --1493; CLXII, 656 . Agano, Augustodunensis episc. 1098 -- 1539 . Odalricus, Remensis praepositus, 1100 -- 1545 . Bernardus, episc. Lutevensis, 1098 -- 1549 . Fulcoius Meldensis subdiac. 1098 -- 1551 . Constantinus Africanus, Casinensis monachus, 1098 -- 1559 . Deusdedit, S. R. E. cardinalis presb. 1099 -- 1565 . Willelmus Pictaviensis, Luxoviensis archidiac. 1099 -- 1573 . Joannes de Garlandia, poeta-- 1575 . Rufinus episc. post medium saec. XI-- 1591 .
 
@@ -538,14 +537,14 @@ Boamundus, Raymundus, Godefridus, Robertus Normannus B. Urbanus II papa, 1099--9
 ### TOM. CLII-CLIII
 
 
-[0203] {#pl.218.0203}
+[203] {#pl.218.203}
 TOM. CLII-CLIII
 S. Bruno ordinis Carthusianorum institutor, 1101. Anonymus, De vita S. Brunonis et Chronicon primorum quinque priorum Carthusiae, an. inc. Franciscus a Puteo Carthusiae Majoris prior, 1515--191. Primi Carthusiani S. Brunonis discipuli Epistolam scribunt Encyclicam de S. Brunonis obitu, 1101--553. Rangerius Brunonis discipulus de ejusdem titulo funebri, 1102--556. Lambertus. Pultariensis abbas, de Brunonis titulo funebri, 1102--568. Lambertus abbas S. Nicolai Andegavensis de obitu S. Brunonis, 1102--590, 600. Congregationes et variae Ecclesiae quae titulos funebres S. Brunoni indixerunt 1102--555-606.
 
 ### TOM. CLIII
 
 
-[0204] {#pl.218.0204}
+[204] {#pl.218.204}
 TOM. CLIII
 Zacharias Benedictus, Carthusianus Vicentinus, an. inc.--571. Guigo I, Carthusiae Maj. prior quintus, 1137--581; CLXXIX, 658 ; CLXXXV, 219 . Guigo II, Carthus. Maj. prior, 1188 -- 785 . Bernardus Carthusiae Portarum primus prior, 1151 -- 885 ; CLXXXI, 1723; CLXXXIV, 307 , 475 . Joannes Carthusiae Portarum monachus, 1140 -- 899 . Stephanus de Chalmeto Carthusiae Portarum monachus, an. inc.-- 931 . Rainaldus, reclusus S. Ragniberti, 1134 -- 933 . Nanthelmus, qui vulgo Anthelmus, Bellicensis episc, antea Carthusiae prior, 1164 -- 935 . Rainaldus Lugdunensis episc., 1213 -- 936 ; CLIX, 893 , 905 . S. Hugo Carthusianus, Lincolniensis episc. in Anglia, 1200-- 937 . Alexander monachus et abbas sancti Augustini Cantuar. an. inc.-- 937 . Soffordus Carthusiae Excubiarum prior, an. inc. 1125. Falco Lugdun. episc. circa, 1140 --1125. Magist. Lambertus Carthusiae Squillacensis prior an. 1125-- 1149 .
 
@@ -560,7 +559,7 @@ Goscelinus Cantuar. monac. 1100--9. Lupus Protospatharius, chronolog., 1100--119
 ### TOM. CLVI.
 
 
-[0206] {#pl.218.0206}
+[206] {#pl.218.206}
 TOM. CLVI.
 Ven. Guibertus, abbas S. Mariae de Novigento, 1104--9. Hermannus monach., an. inc.--961. Anonymus perantiquus, De Vita S. Geremari abbatis, an. inc.--1203. Anonymus, De vita B. Salabergae virg. cui fuit coaevus, an. inc.--1223.
 
@@ -583,14 +582,14 @@ Monachi Beccenses ad Anselmum --19. Vulstanus Wigorniensis episc. ad Anselmum --
 ### TOM. CLX.
 
 
-[0207] {#pl.218.0207}
+[207] {#pl.218.207}
 TOM. CLX.
 Sigebertus, Gemblacensis monachus, chronolog., 1112--9, 547; LXXXVII, 303 . Anselmus, Gemblacensis abbas, Sigeberti Chronici continuator, circa 1135-- 239 . Anonymus alter Sigeberti continuator Chronici, 1148 -- 257 . --De Auctario Sigeberti Chronici, an. inc.-- 265 . --Aquicinensis, De alio Sigeberti Auctario, an. inc.-- 269 . --Affligemensis, De Auctario Sigeberti, an. inc.-- 279 . --Aquicinctinus, Sigeberti continuator, an. inc.-- 293 . --Bergensis, Sigeberti continuator, an. inc-- 347 . --Hasnoniensis, de Auctario Chronici Sigeberti, an inc.-- 353 . --Sithiensis, De Auctario Sigeberti-- 355 . --Judoci, De auctario Sigeberti-- 355 . --Atrebatensis, continuator Chronici Sigeberti, an. inc.-- 355 . --Tornacensis, continuat. Chron. Sigeberti. an. inc.-- 357 . --Laudun., De Auctario Sigeberti.-- 359 . --Corbeiensis, De Auctario Sigeberti.-- 361 . --Praemonstratensis, Chronici Sigeb. continuat.-- 363 . --Burgensis continuat. Chron. Sigeb.--379. --Vallicellens. continuat. Chron. Sigeb.-- 383 . --Monachus Bellovacensis, De Auctario Sigeberti, 1138- 1147 --387. --Monachus Mortui Maris (Mortemar), De Auctario Sigeberti, 1155-- 389 . Nicolaus Ambianensis, De Auctario Sigeberti, a. 1203-- 409 . Robertus de Torinneio, abbas in Monte S. Michaelis, 1184-- 411 , 423; CCII, 1303 . Godeschalcus, continuator Sigeberti De gestis abb. Gemblac. an. inc.-- 627 . Anonymus, de elevatione corporis B. Wiberti sive Guiberti Gemblac. abb. an. inc.-- 677 . --De miraculis S. Guiberti Gemblac. abb., an. inc.-- 681 . --De Chronico Polonorum, circa an. 1112 -- 833 . Berengosus, S. Maximi Trevirensis abbas, 1112 -- 935 . Joannes Marsicanus, Tusculanus episc., 1112 -- 1035 . B. Odo, Camerac. episc. 1113 -- 1039 . Walterius, Cabilonensis episc. 1121 -- 1159 ; CLIII, 418 . Radulfus Tortarius, Floriac. monachus, 1115 --1171.
 
 ### TOM. CLXI-CLXII.
 
 
-[0208] {#pl.218.0208}
+[208] {#pl.218.208}
 TOM. CLXI-CLXII.
 B. Ivo Carnot. episc., antea B. Quintini Belvac. presb. 1115.
 
@@ -601,14 +600,14 @@ Lambertus Atrebat. episc., 1119--615; CLXIII, 451 et seqq. Gualterus, Insulanus 
 ### TOM. CLXIII
 
 
-[0209] {#pl.218.0209}
+[209] {#pl.218.209}
 TOM. CLXIII
 Paschalis II, papa, 1118--9. Petrus Pisanus cardinalis diaconus, an. incert.--13, 1079. Milo, monachus S. Albini Andegav. et cardinalis, an. incert.--27. Daimbertus, archiepisc. Pisanus, 1100--418. Odo, Lesatensis abbas, 1104--456. Reinhardus Halberstatensis episc., 1107--459, 460. Petrus Peccator, clericus Ravennat. circa 1108--461 Conventus Cantuar. ad Paschal. II pp., 1109--462. Argentinensis Ecclesia ad Paschal. II pp., 1092--464. Patres concilii Viennensis in Germania, ad Paschal. II pp., 1112--465. Henricus V, imperat, 1125--467. Theodoricus, Lotharingiae dux, 1115--468 Patres conciliorum sub papa Paschali adversus investituras, 1106-1112--469. Gelasius II, papa, 1119--473. Pandulfus Aletrinus, 1124--473. Laurentius, Veronensis, diaconus Pisanus, 1119--513. Anonymi auctores, De gestis episcopp. Metens., 1119--575, 599, 605, 611. Placidus coenobii Nonantulani prior, postea episcop. factus, 1119--615. Petrus de Honestis, clericus Ravennat., 1119--689. Gregorius, presb. Romanus, 1119--747. Theobaldus Stampensis, 1119--759. Theogerus, Metensis episc., 1119--769. Hugo de S. Maria Floriac. monachus, 1119--791. Anonymus S. Dionysii monachus de Francorum regibus, an. inc.--911. Lambertus Audomarensis, 1120--1004; CCIX, 938 , 939 . Hugo de Cleriis, Andegav. miles, 1120-- 1033 . Fulco V, Andegav. comes, 1120-- 1033 . Guillelmus de Campellis, episc. Catalaun., 1121-- 1037 . Calixtus II, papa, 1124--1073. Hesso scholasticus, circa 1124--1081. Haeretici quidam ad Calixtum, 1119--1337. Urbanus, Landavensis episc., 1119--1338. Ludovicus VI, Francor. rex, 1131--1339; CLXXXVI, 1233 , 1461 , 1463 ; CLXXXIX, 1060 . Patres conc. Lateran. sub Calixto II, 1123 -- 1361 . Anonymi libri Calixto suppositi.-- 1369 . Radulfus, Cantuariensis archiepisc., 1122 -- 1341 . Radulfus, Remensis archiepisc, 1124 --1415; CLXII, 692 . Richerius. Rem. canonicus et cantor ad Radulfum, 1107 -- 1417 . Bruno, Trevirensis archiepisc., 1115 -- 1419 , 1420 . Goscelinus, Belvacensis decanus, 1120 -- 1421 . Conon, Praenestinus episc. et cardinalis, 1124 -- 1431 . Ernulfus Roffensis episc., 1124 -- 1441 . Arnaldus S. Petri-Vivi Senonensis abbas, 1124 -- 1473 . Pontius, abbas S. Rufi, 1124 -- 1477 . Joannes Constantiensis ad Gaufridum Vindoc. et Richard. abb. Savigniacens., 1127 -- 1479 .
 
 ### TOM. CLXIV-CLXV.
 
 
-[0210] {#pl.218.0210}
+[210] {#pl.218.210}
 TOM. CLXIV-CLXV.
 S. Bruno Astensis abbas et postea Signiensis episc.--1125.
 
@@ -623,7 +622,7 @@ Cosmas Pragensis decanus, chronologus, 1125--9. Anonymus, canonicus Wissegrad., 
 ### TOM. CLXVII-CLXX.
 
 
-[0211] {#pl.218.0211}
+[211] {#pl.218.211}
 TOM. CLXVII-CLXX.
 B. Rupertus, S. Heriberti Tuitiensis abbas, 1135. Joannes, Spanheimensis abbas, de laude Ruperti, an. inc., CLXVII, 11 . Mathias Agricius Withlichius, de Ruperti operibus, an. incert.-- 15 .
 
@@ -646,7 +645,7 @@ Rodulfus, abbas S. Trudonis, 1138--9, 434; CXLVI, 1449 . Anonymus primus Rodulfi
 ### TOM. CLXXIV.
 
 
-[0212] {#pl.218.0212}
+[212] {#pl.218.212}
 TOM. CLXXIV.
 V. Godefridus, abbas Admontensis, 1142--9. Hariulfus, abbas Aldenburgensis, 1142--1214. Anonymus, de Brevi Chronico Aldenburgens.--1459. Anonymus, de Majori Chronico Aldenburg.,--1505. Petrus, Aragonum rex, 1282--1560. Carolus, Siciliae rex, 1282--1560. Martinus IV, papa, 1283--1561. ( Sequuntur hic diplomata quorum auctores alibi jam sunt citati. ) Lisiardus Turon. clericus, circa 1150--1500.
 
@@ -673,7 +672,7 @@ Hermannus, abbas S. Martini Tornac., 1147--9. Teulfus, Mauriniac. monach. chroni
 ### TOM. CLXXXI.
 
 
-[0213] {#pl.218.0213}
+[213] {#pl.218.213}
 TOM. CLXXXI.
 Ven. Hervaeus, Burgidol. monach., 1150--9. Hildebrandus Junior, magister dictus, 1150--1691. Aimo, abbas S. Petri Divensis, 1150--1703. Petrus monachus, 1150--1703, 1709. Guido, Cariloci abbas, 1150--1719. Heribertus monachus, 1150--1719. Bartholomaeus, episc. Catalaunensis, 1151--1721; CLXXXII, 696 ; CLXXXVI, 1408 . S. Rainardus, abbas Cisterc., 1151 --1723. Hugo, Matisconensis, abbas Pontiniaci, postea episc. Antissiod., 1151 --1739; CLXXXVI, 1393 , 1406 .
 
@@ -692,21 +691,21 @@ Gilbertus de Hoilandia, Cisterciens. monach., continuator Sermonum S. Bernardi i
 ### TOM. CLXXXV.
 
 
-[0214] {#pl.218.0214}
+[214] {#pl.218.214}
 TOM. CLXXXV.
 B. Guerricus, abbas Igniacensis, 1157--9. Herbertus, coenobii Morensis abbas, postea Turrium in Sardinia archiepisc., 1180--369, 453, 1271. Philippus, Claraevallensis monachus, 1161--371. Volmarus Constantiensis episc., Bernardi discipulus, et varii ejusdem temp.--385. Theodoricus, abbas Campensis, eod. temp.--390. Hervinus, abbas Steinveldensis, eod. temp.--390. Gerardus, Claraevall. monachus, eod. temp.--390. Alanus Claraevall., quondam Antissiodor. episc., 1186--469; CCI, 1381. Joannes eremita, 1181 -- 467 , 531 , 1253 . Philotheus monachus, De Vita Bernardi carmen, an. inc.--551. Nicolaus Hacqueville sacri senatus Paris. praeses-- 561 . Baptista Mantuanus, De Bernardo Carmen -- 567 . Anonymus de descriptione monasterii Claraevall.-- 569 . Tromundus, Claraevall. monachus, circa 1163 -- 626 . Henricus, Claraevall. abbas, 1163 -- 627 ; idem CLXXXVI, 1374 . Jacobus de Vitriaco, Tusculan. episc. et cardinal. De S. Bernardo, 1244 --628. S. Bonaventura, ordin. S. Francisci generalis et Ecclesiae doctor De S. Bernardo, 1274-- 629 . S. Thomas Aquinas, Ordin. S. Dominici monachus et Ecclesiae doctor, De S. Bernardo, 1276-- 629 . Guillelmus, Parisiensis episc., De S. Bernardo, 1249 -- 631 . Joan. Francisc. Picus Mirandolae comes, De S. Bernardo, 1460 -- 632 . Henricus de Hassia doctor Parisiens., postea Carthusian. contra Bernardi detractores, auctor aevi recentioris-- 633 . Joan. Gerson. doctor et cancell. Paris., De S. Bernardo, 1428 -- 634 . Carolus Saci doct. theol. Paris. De S. Bern., 1684-- 635 . S. Gertrudis Elpedani abbatissa, de eod. 1334 - 638 . Martinus Lutherus, haeresiarcha, de S. Bernardo quid senserit, 1546-- 638 . Michael Neander, Lutheri assecla, de S. Bernardo quid senserit, 1595-- 638 . Joan. Calvinus, haeresiarcha, de S. Bernardo, 1564-- 639 . Horstius, Coloniae presbyter, de S. Bernardo paraenesis, 1644-- 639 . Jocerannus, Lingonensis episc. donator, 1121 -- 979 , 1451 ; Confer cum Joceranno Lugdun. supracitato, CLXXII, 1326 . Guido, abbas Molismensis donator, 1131 -- 979 . Theobaudus, Campaniae comes, 1135 -- 980 . Sancia. Portugaliae regina, donatrix, 1134 -- 982 . Theodoricus Flandriae comes, donat., 1142 -- 983 , 1824, 1826; CLXXXVI, 1383 . Mirolaus, Bohemiae primas, donator, 1143 -- 984 . Hatto, Trecensis episc., donat., 1145 -- 985 , 1919; CLXXXIX, 271 , 303 . Theobaldus, comes Blesensis, 1145 --986; CLXXXVI, 1352 , 1365 ; 1403 , 1405 , CC, 1447 . Sequuntur donatores Fredericus Salvator, Drogo Crassus, Hugo de Villa, Guiardus de Juvencurt, Ricardus et Paganus de Villa, Maria de Molenvilla, Josbertus de Firmitate, Clarembaudus de Capis, Walterius et Henricus Pinctus, Adelina Coquilla, Guillelmus Guarescous de Covlenz, Erbertus de Barro, Stephan, Racrius, Aimo Bocardus, Marca de Vigniaco, Rolandus de Petrocinio, Hugo Bouez de Jovencurt, Odo et Petrus Debois, Simon de Chameon, Rogerius de Esclantia, Gilo de Villa, Gaufridus Felenia, Godefridus Lingon. episc., 1147 -- 987 seqq. Anonymus sive potius Anonymi auctores De Exordio Magno Cisterciens. ord.-- 991 . Cardinales et multi episcopi de consecratione Catalaun. Ecclesiae et de hujus anni et diei eclipsi solis, 1147 -- 1215 . Anonymus Claraevall. monachus, Chronicus Claraevall. ab an. 1147 ad 1192 -- 247 . Beatus Petrus, prior puellarum Juliac. monast. et monachus Molismensis, 1141 -- 1255 . Hugo II, Burgundiae dux, 4104-- 1400 , 1401 . Henricus, Burgundiae dux, et Roberti filius donat., 1093 --1402. Guillelmus Flameng., De vita S. Bernardi Gallico sermone scripta, an. inc.--1403. Milo, Barri comes, donator, 1145 -- 1408 . Godefridus, Lingonens. episc., circa 1158 -- 1409 , 1476 , 1511 . Matthaeus, Lotharingiae dux, donator, 1142 -- 1411 . Fredericus, Tullens. comes, donator, 1142 -- 1412 . Guido, Claraeval. abbas, postea Praenestinus episc. cardinalis, et tandem archiepisc. Rem., donator, 1202 -- 1415 ; CLXXXIX, 1447 . Anonymus, De vita S. Ambrosiniani, episc. et mart., 1171 -- 1414 . Guido de Sumbernone comes, donator, 1149 -- 1419 . Bartholomaeus de Sumbernone, de Fontanis dictus, donator, 1154 -- 1420 . Gautherius de Sumbernone et ejus frater Garnerius, 1188 -- 1421 , 1422. Odo, Burgundiae dux, donator, 1206 --1422; CCI, 1378 . Garnerius de Fontanis, donator, 1210 -- 1423 , 1424 et seqq. 1478. Herveius et Galterius junior de Sombernone, donator, 1217 -- 1423 , 1424 , 1427 , 1433 . Robertus, Capellae dux, de donatione Kalonis et Othenini fratrum, 1232 -- 1425 . Blancha, domina de Sumbernone, Herveii uxor, donatrix, 1242 -- 1428 , 1475. Guillermus de Monte Acuto et Jacqueta ejus uxor, 1259 -- 1428 . Alexander de Monte Acuto, dominus de Maalein, 1265 -- 1429 , 1431 , 1432 . Calo de Saus, dominus de Fontanis, 1267 -- 1430 . Herveus, Saffrarum dominus, donator, 1233-- 1433 . Gilla, vidua Hervei domini Saffrarum, donatrix, 1249 -- 1433 . Evilo, comes de Salz et uxor ejus Regina, 1135 -- 1433 , 1434 . Fratres Vallia Salvatoris sese dantes fratribus Albae ripae, an. inc.-- 1434 . Hugo III, Burgundiae dux, donator, 1179 --1435, 1453, 1465, 1475. Galterus, Lingonensis episc., confirmat donata, 1170 --1436. Guido de Sauz fundator, 1197 -- 1437 , 1438 . Jacobus de Sauz donator, 1248 -- 1438 . Maria de Monte S. Joannis, domina Salionis donatrix, 1249 -- 1439 . Guillelmus, dominus de Sauz, domicellus, 1284 -- 1439 (Sequuntur excerpta quarumdam donationum.) Guilencus, Lingon. episc., 1114 -- 1441 . Humbertus, Lingon. episc., de donis Rainerii, 1148 -- 1443 . Rainerius et ejus frater Gerardus sine terra dictus, donatt., 1148 -- 1443 . Hugo, Campaniae comes, donator, 1104 --1444, et seq., 1460. Hugo Trecensis comes, primus fundator abbatiae Claraevallis, circa 1097 -- 1447 , et seq., 1459, 1460, 1477, 1535. Joannes, Caecilia et Guillameta venditores, 1282--1452. Hugoninus de Fluriaco, domicellus venditor, 1276 --1453. Guido, Cabalonensis episc. de venditione, 1265 --1454. Bernardus de Marcy, donator, 1462-1463--1454. Haymo de Asyreyo major communiae Divionens., 1237 --1456. Humbertus, Bizontinens. archiep., 1155 --1456 Odo, nepos Guillelmi comitis Matiscon., 1155 --1457. Margarita Burgundiae comitissa, donat., 1200 --1458. Odo, Campaniensis donator, 1202 --1459, 1478. Rainardus, Montisbarri dominus, donator, an. inc.--1461. Huldreus de Lucennaco, donator,--1462. Haimo de Marmania monachus fit, et donator, an. inc.--1462, 1479. Girbertus de Montebarro, donator--1462. (Sequuntur excerpta ex prima charta Fontenet.) Stephanus, Aeduensis episc., 1136 --1463. Theobaudus de Saliva, donator, an. inc.--1464. Nariodus de Montebarro, donator, an. inc.--1465. Godefridus de Castellione, donator,--1465. Girardus de Castellione, donator,--1465, Andreas, dominus Montisbarri, donator,--1466, 1467, 1510. Henricus Aeduensis episc., an. non dato--1467, 1469. Episcopi Aeduensis, Lingon. et Antissiod. de compositione quadam, 1213 --1468. Hugo, Lingon. episc., de dono Guidonis canonici, 1220 --1469. Mathildis, comitissa Grinionis, donat., 1196 --1470, 1471. Gauterius, Aeduensis episc. de dono Oliverii de Grinione, 1191 --1472. (Sequuntur excerpta e tabulis Fontenet.) Joannes, miles de Montebarro, Beatricis filius, donat., 1239 --1474. Guillelmus, Flaviniac., abbas, 1271 --1475. Joannes Fontanarum, donat., 1220 --1478, 1502. Richardus de Grandi Silva, Cisterc. monachus, 1160 --1563. Galerannus, Mellenti comes et dominus castri quod Gornai dicitur, donator, 1157 --1753. Carolus Temerarius dictus, Burgundiae dux, 1472--1754. Robertus de Brus, dominus Val is Anandi, an. inc.--1759. Theobaldus, Campaniae comes, et Briae Palatinus, donator, 1222 --1761. Petrus, prior S. Petri, et alii quidam donator, 1215 --1762 Godefridus, Claraev. mon., 1256 --1769. Petrus, S. Georgii ad Velum cardinalis, 1227 --1771. Stephanus, Basilicae duodecim Apostolorum presbyt., 1227 --1771. Eginus, comes de Vra, donator, 1228 --1772. Alvisus, Atrebat episcop., donator, 1146 --1823. Radulfus, Brugensis Castellanus, donator, 1146 --1825. Philippus IV Pulcher, Francorum rex, de decimis Claraev., 1322 --1838. Capitulum Cisterciense de tributis a Philippo IV rege impositis, 1294 --1840, 1842, 1844. Bonifacius VIII papa, 1303 --1849, 1907. Capitulum Tornacense de Bonifacio papa, 1297 . Joannes Sancius, abbas Claraevall, 1299 --1851. Guido de Dampetra, Flandriae comes, 1297 --1853, 1844, 1861. Adolfus, Romanorum rex, 1297 --1856. Michael as Clokett, comitis Flandriae capellanus, ad eumdem comitem, 1297 --1857, 1859. Jacobus Beck, clericus ad comitem Flandriae Guidon., 1297 --1857. 1859. Robertus, Philippus et Joannes, Guidonis Fland. filii, 1298 --1867 et seqq.
 
 ### TOM. CLXXXVI.
 
 
-[0216] {#pl.218.0216}
+[216] {#pl.218.216}
 TOM. CLXXXVI.
 Zacharias Chrysopolitanus ordinis Praemonst. canon. et forte episcopus, 1152--9. Zacharias ignotae sedis episc, an inc.--619. Robertus Pullus cardinalis et cancellarius, 1153--625. Sugerius, S. Dionysii abbas, 1152--1151; CLXXXII, 675 . Guillelmus. S. Dionysii monachus 1152 -- 1193 , 1467. Conventus Sandionysianus de morte Sugerii, 1152 --1207. Gaufridus, dux Norman. et Andegav. comes, ad Sugerium --1351, 1364, 1427. Radulfus, Viromandensis comes, ad Suger., circa 1147 --1352, 1355, 1369, 1391, 1403 Hugo de Lusiniaco, comes, 1147 --1351. Manasses, Aurelian. episc, circa 1148--1352. Robertus decanus Carnot. ad Suger., an. inc.--1356. Guillelmus de Mausiaco, regis senescalcus et Sugerio familiaris, 1152 --1357. Gaufredus, Burdigal. archiepisc., circa 1148--1359, 1369, 1392, 1412, 1421. Theodoricus, Ambian. episc., 1148--1359, 1362. Albero, Trevir. archiep, 1147 --1361. (Forte idem ac Albero Virdun. CLXXXIX, 672 .) Conventus coenobii S. Richarii de Pontivo, 1147 -- 1353 , 1362 . Gaufridus, major communiae S. Richarii, circa 1147 -- 1363 . Joscelinus, Saresberiensis episcop. in Anglia, 1148 -- 1363 ; CXC, 1038 . Henricus, Ludovici regis frater, Claraevall. monachus, postea Remensis archiep. 1175 -- 1374 ; CXCVI, 1379 et seq. CC, 1169 . Willelmus, Nivernensis comes ad Suger., 1147 -- 1382 , 1406 , 1407 . Gaufredus de Rancona ad Suger., circa 1150 -- 1384 , 1387 . Henricus, Theobaldi comitis Blesensis filius ad Suger. -- 1385 . Communia Belvacensis ad Suger. -- 1387 . Petrus, Bituricens. archiep., 1149 -- 1389 , 1390 , 1391 , 1395, 1402, 1429 . Hugo, Antissiodor. episc., 1152 -- 1393 , 1406 ; CLXXXI, 1739 . Cadurcus, turris Bituric. custos, et cancellarius, an. inc.-- 1396 , 1404 . Odo, Belvac. episc, 1139 -- 1397 , 1398 . Goslinus, Carnot. episc. ad Suger. --1400. Robertus, capituli Carnot. decanus, ad Suger. -- 1401 . Rainoldus de Montefalcone ad Suger., 1148-- 1405 . Joannes, Ferrariensis abbas, circa 1147-- 1407 . Alanus, Redonensis episc. ad Suger. -- 1409 . Unibertus, Lugdun. archiepisc. ad Suger., 1149 -- 1411 . Guido, Pontiniac. abbas, 1150-- 1413 . Joannes, Cardin. S. Mariae Novae, an. inc.--1414, CLXXXIX, 1163 . Rogerius II, rex Siciliae ad Suger., 1154 --1415. Nicolaus, Corbeiensis abbas, ad Suger. -- 1416 . Pontius, Vizeliacensis abbas, ad Suger. -- 1418 . Henricus Vintoniensis episc. ad Suger. -- 1432 , 1434 . Stephanus, rex Angliae, ad Suger., 1154 -- 1434 ; CLXXXIX, 1060 . Goslenus, sive Joslenus, Suession. episc., ad Suger., 1152 -- 1437 , 1438 , 1475. Ludovicus VII, Francorum rex, 1180 -- 1465 , et seq.
 
 ### TOM. CLXXXVII.
 
 
-[0217] {#pl.218.0217}
+[217] {#pl.218.217}
 TOM. CLXXXVII.
 Gratianus de Clusio monachus S. Felicis Bononiensis, 1152--9.
 
@@ -721,14 +720,14 @@ Petrus Venerabilis, Cluniac. abbas nonus, 1158--9. Rodulfus Cluniac. monach. et 
 ### TOM. CXC.
 
 
-[0219] {#pl.218.0219}
+[219] {#pl.218.219}
 TOM. CXC.
 S. Thomas, Cantuar. archiep., 1170--9. Edwardus Grim., monachus et fidelis B. Thomae assecla--1175; praef. XI, 1. Rogerius de Pontiniaco, monachus, Thomae coaevus-- 1175 ; praef. XI, 53 . Willelmus, Stephani filius, S. Thomae coaevus-- 1175 praef. XI, 103. Alanus de Tewkesberia, S. Thomae coaevus-- 1175 ; praef. XI, 207 , 1475 . Willelmus Cantuarien. an. inc.-- 233 . Elias de Evesham, 1221-- 253 . Henricus Croylandiae abbas, an. inc., praef. XI, 257. Rogerius Croylandiae monachus, an. inc., praef. XI, 257. Anonymus de Vita S. Thomae Cant., an. inc., praef. XIII, 263 . Benedictus, Petriburg. abbas, caedis Thomae testis oculatus, praef. XIII, 267 . Anonymus Lambethensis, an. inc.-- 277 . --De passione S. Thomae arch.-- 317 . --De vita S. Thomae Cantuar., an. inc.--351. --De vita S. Thomae Cant, an. inc.-- 361 . Magister Girardus Pucelle, in concilio Turon. abjurat haeresim,--391-- 392 . Stephanus Langton. Cantuar archiepisc., 1221-- 407 . Anonymus De promissione B. Thomae martyr., an. inc.-- 425 . Rotrodus, Rothomag. archiep., an. inc.-- 671 , 1007 et seqq.; 1400, 1424; CCVII, 96 . Wilhelmus, Senon. archiep., an. inc.--674; CC, 1425 et seqq. Simon prior de Monte Dei, XII saec.-- 678 ; CC, 1436 . Nicolaus de Monte Dei Rothomag. ad Thom., 679 . Henricus Stratfordiens. abbas, ad Alex. pp. -- 686 ; CC, 1441 . Ervisius abbas S. Victoris Paris. Roberto Hereford., 1173 -- 687 ; CXCVI, 1225 , 1373 . Willelmus Radingens. abbas, Hugoni Dunelm.--688, 692 ; CC, 1444 . Magister Vivianus, Thomae, C, 690 ; CC, 1448 . Herveus Clericus Thomae -- 694 . Hugo clericus Thomae nuntius-- 698 et seqq. Anonymi S. Thomae amici--714 et seqq. Cantuarienses coexsules B. Thomae ad Albert. cardin.-- 728 . Albertus Cardinalis ad S. Thomam -- 980 . Bernardus Portuensis episcop. et cardinalis-- 985 ; CXCVI, 1393 . Gratianus, Romanus subdiaconus et papae notarius-- 985 . Humbaldus, Ostiensis episc.-- 986 . Hyacinthus, cardinalis--987; CXCIII, 586 . Joannes Neapolit. SS. Petri et Pauli cardinal.-- 988 ; CXCVI, 1394 . Otto, cardinalis diaconus S. Nicolai de carcere Tulliano-- 990 ; CC, 1392 , 1393 . Willelmus Papiensis cardinal.--993, CC, 1391 . Theobaldus, Cantuar. archiep.-- 997 et seqq. Odo, prior Cantuar.-- 1003 ; CC, 1396 , 1464 . Willelmus prior Cantuar.-- 1005 ; CC, 1464 . Rogerius Eborac. archiep.-- 1006 ; CC, 1398 . Ecclesia Anglicana ad Thomam-- 1010 , 1015 . Quidam Clerici Angliae-- 1013 . Walterus, Albanensis episc.-- 1017 . Bangorensis archid. ad Thomam -- 1017 . Bituricensis V. archidiaconus ad Thomam -- 1018 . Robertus, Oxoniensis archid., postmodum Hereford. episc.-- 1019 . Willelmus, Norwicensis episc.-- 1021 . Petrus, Papiensis episc.-- 1021 . Joannes, Pictav. episc.-- 1022 et seqq. Ricardus, Pictav. archidiac.-- 1036 . Rogerius, Wigorn. episc.-- 1040 . Henricus, Winton. episc.-- 1041 . Carthusienses ad Henric. Angl. reg.-- 1042 . Philippus, abbas de Eleemosyna, ad S. Thom -- 1045 ; CC, 1559. Mathildis, imperatrix, ad Thom. Cant. -- 1054 . Owenus, Walliarum rex ad Thom. Cant. -- 1055 . Ludovicus VII, Franc. rex. ad Thom. Cant.-- 1056 ; CXCIX, 374 ; CC, 1376 . Rex Siciliae, ut videtur, Guillelmus II, ad req. Ang. -- 1062 . Ranulfus de Turre, episc.-- 1063 . Herbertus de Boseham, S. Thomae notarius circa 1180 -- 1069 . Joannes, prior S. Swithini Vinthon.-- 1483 .
 
 ### TOM. CXCI-CXCII.
 
 
-[0220] {#pl.218.0220}
+[220] {#pl.218.220}
 TOM. CXCI-CXCII.
 Petrus Lombardus Parisiensis episc. 1164;--vid. CXC, 1439 ; CC, 1445 .
 
@@ -759,7 +758,7 @@ S. Hildegardis, abbatissa Montis S. Ruperti, 1178--9. Godefridus, monachus, de V
 ### TOM. CXCVIII.
 
 
-[0221] {#pl.218.0221}
+[221] {#pl.218.221}
 TOM. CXCVIII.
 Adamus Scotus, canonicus reg. ordinis Praemonstrat., 1180--9. Theobaldus archiepisc. Cantuar.--1100; CXCIX, 30 , 36 . Godefridus Viterbiensis, 1190 -- 871 . Petrus Comestor, canonicus ac decanus B. Mariae Trecensis, 1179-- 1045 .
 
@@ -778,7 +777,7 @@ Arnulfus, Lexoviensis episc., antea S. Victoris Paris. canon., 1184--9. Guillelm
 ### TOM. CCII.
 
 
-[0222] {#pl.218.0222}
+[222] {#pl.218.222}
 TOM. CCII.
 Joannes Belethus, theologus Parisiensis, 1190--9. Hugo Eterianus, Tuscus, 1180--166. Petrus Cellensis, Carnotensis episc., 1187--397. Nicolaus, S. Albani monachus, ad Petr Cellens --622. Gilbertus Foliot, Lond. episc., 1187--1145; CLXXXVII, 13 ; CXC, 739, 1187 . Robertus de Torinneio, abbas S. Michaelis in periculo Maris, 1186 -- 1303 ; CLX, 411 , 423 . Anonymi S. Michaelis Chronica, etc.--1321, 1323, 1325. Urbanus III, papa, 1187 --1329. Gregorius VIII, papa, 1187 , 1535. Guido, Senonensis archiepisc. Gregorio pp. VIII 1187 --1565; CCVII, 460 .
 
@@ -797,7 +796,7 @@ Petrus, cantor Ecclesiae Paris., 1197--9. Garnerius, Lingonensis episc., 1198--5
 ### TOM. CCVI.
 
 
-[0223] {#pl.218.0223}
+[223] {#pl.218.223}
 TOM. CCVI.
 Thomas, Cisterciensis monachus, et episc. Claromontanus, 1189--9. Joan. Algrinus, S. R. E. Cardinalis, Sabinensis episc., 1237--9. Coelestinus III, pap, 1198--873. Petrus Latro, Coelestini pap. nepos, 1193--1272. Constantia et Sibylla sorores, 1195--1275. Hyacinthus Petrus Deusvossalvet, Nicolaus et Octavianus fratres, 1195--1275. Ingeburgis, Francorum regina, 1196--1277. philippus Belvacensis episc., 1196--1278; CCVII, 1178 .
 
@@ -824,7 +823,7 @@ Absalon, Sprinckirsbacensis abbas, 1203--9. Stephanus, S. Genovef. Paris. abbas,
 ### TOM. CCXII.
 
 
-[0224] {#pl.218.0224}
+[224] {#pl.218.224}
 TOM. CCXII.
 Petrus de Riga, canonicus et cantor S. Mariae Rem., circa 1208--9. Aegidius, Paris. diaconus et grammaticae magister, circa 1200--15, 41. Odo de Soliaco, Parisiensis episc., 1208--47; CCXIV, 1187 , 1189 , 1194 . Henricus, S. Dionysii abbas, 1207-- 88 . Hugo, decanus S. Mariae Paris., 1208-- 90 Petrus de Nemore, Paris. episc., Odonis successor, 1212--91. Guntherus, Cisterc. monachus, poeta, 1212--95. Helinandus, Frigidi Montis monachus, 1212-- 477
 
@@ -851,6 +850,6 @@ Varii episcopi orientales ad Innoc. III, circa 1109--118. Magist. Milo de Albige
 ### TOM. CCXVII ET ULTIMUS.
 
 
-[0226] {#pl.218.0226}
+[226] {#pl.218.226}
 TOM. CCXVII ET ULTIMUS.
 Gallicani episcopi ad Innoc. III, 1198--283. Joannes de Ceccano, nobilis vir, 1201--286. Andreas de Calviniaco nobilis vir, 1202--286. Henricus, Hungariae rex, 1204--289. Philippus et Bartholomaeus filii Lombardi, donatt., 1204--290. Henricus frater imperat. Cp., 1205--292, 294. Fridericus II, Siciliae rex, ad Innoc. III, 1212--301, 305. B. Cyrillus, generalis praeceptor ordinis equitum S. Spiritus de Saxia,--1155.

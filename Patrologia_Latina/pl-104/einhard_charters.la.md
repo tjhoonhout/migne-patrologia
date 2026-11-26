@@ -1,17 +1,17 @@
 ---
-id: pl.104.4488
-sigla: pl.104.charters
+id: pl.104.4488.la
+work: pl.104.4488
 title: "Charters"
-work: "Charters"
 creator: "Einhard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
+authority-type: father
+edition: "PL 104"
 columns: "104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4488.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.104.colN}"
 **Author**: Einhard  
 **Series**: PL 104  
 **Columns**: 104  
-
 [104] {#pl.104.104}
 Chartae
 EGINHARDI CHARTAE.
@@ -27,16 +26,16 @@ EGINHARDI CHARTAE.
 ### I. Charta qua Eginhardus, annuente Imma uxore sua, cellam Michelstadt cum appenditiis, retento ejusdem usufructu, monasterio Laureshamensi concedit. (Ann. 819, 12 Septembr.) (Helvich, Antiquitates Laureshamenses, p. 41.)
 
 
-[0601A] {#pl.104.0601a}
+[601A] {#pl.104.601a}
 I. Charta qua Eginhardus, annuente Imma uxore sua, cellam Michelstadt cum appenditiis, retento ejusdem usufructu, monasterio Laureshamensi concedit. (Ann. 819, 12 Septembr.) (Helvich, Antiquitates Laureshamenses, p. 41.)
 Dominus ac Redemptor noster corporaliter in terris conversatus, homines, variis sordibus peccatorum inquinatos, admonere dignatus est, dicens: Date eleemosynam, et ecce omnia munda sunt vobis; et iterum: Facite vobis amicos de mammona iniquitatis, qui vos recipiant in aeterna tabernacula. Idcirco nos, in ipsius Dei omnipotentis et ista jubentis nomine, Eginhardus et Imma, simul de salute animarum nostrarum cogitantes, et de abolendis peccatis nostris, beataeque ac perpetuae vitae praemiis consequendis pari devotione tractantes, hoc testamentum facere decrevimus. Per quod spontanea et integra voluntate donamus, quod ab hodierna die donatum esse volumus, id est, cellam nostri juris vocabulo Michlenstat, sitam in pago Plumgowe, in silva quae dicitur Odenewalt super fluvium Mimilingum, quam nobis gloriosissimus princeps domnus Hludowicus imperator largissima liberalitate concessit, et de jure suo in nostrum jus solemni donatione transtulit, ac praecepti sui auctoritate in proprietatem nobis confirmavit. Hanc, ut diximus, cellam sub integritate cum omnibus appendiciis et terminis suis, et cum omnibus ad se pertinentibus, id est, basilicis, domibus, caeterisque aedificiis, terris, pratis, silvis, campis, pascuis, aquis, aquarumve decursibus, cultis locis et incultis, mobilibus rebus et immobilibus, ac seipsas moventibus, mancipiis diversi sexus et aetatis, numero centum, donamus et tradimus ad basilicam sive monasterium venerandi martyris Christi Nazarii, quod vocatur Lauresham, et est constructum in pago Rhenense, in ripa fluminis quod dicitur Wisgoz, ubi tempore praesenti vir venerabilis Adalungus abba Deo deservientis congregationis pastor et rector esse cognoscitur. Ea videlicet ratione memoratam donationem atque traditionem facientes, ut, quamdiu in hac mortalitate divina jussione vixerimus, habeamus praedictam cellam in nostra potestate, et sub nostra ordinatione, absque ullius personae aut potestatis contradictione vel impedimento, tam simul, quam singillatim per successionem, si, uno superstite, alter e nobis ante decesserit. Filios quoque si nos habere contigerit, unus ex eis in eadem possessione nobis jure precario succedat. Post obitum vero nostrum, memorata cella cum omni integritate ad praenominatum venerabile monasterium absque ullius contradictione recipiatur, et in ejus potestate atque dominio perpetuo permaneat. Et si aliquis contra hoc nostrae donationis testamentum resultare voluerit, aut illud convellere atque evacuare temptaverit, primitus Christum et sanctum martyrem ejus Nazarium nefandis ausibus suis contrarium sentiat, et insuper, fisco distringente, mulctam de rebus propriis parti praedicti venerabilis monasterii coactus exsolvat, auri videlicet libram unam, argenti pondo XII. Et hoc testamentum, atque haec donatio nostra firma et inviolata permaneat. Et si, quocunque tempore, a quolibet homine aliud instrumentum in nostro nomine prolatum fuerit, quod huic nostro testamento contrarium sit, indicium datorum anterius vel posterius habens, etiamsi manu nostra videatur vel dicatur esse firmatum, vacuum et inane remaneat, et nullum effectum obtineat; sed, ut praediximus, haec donatio nostra perenni stabilitate firma et inviolabilis perseveret, stipulatione subnixa. Et ut hoc testamentum, juxta legis consuetudinem, integram firmitatem accipiat, propriae manus subscriptione illud firmare decrevimus, et idoneorum testium, qui ipsam donationem viderunt, signaculis roborari fecimus.--Facta donatio in Laureshamo monasterio, II Idus Septembris, anno VI regni domini nostri Hludowici gloriosissimi imperatoris in Dei nomine feliciter.
 
 
-[0602B] {#pl.104.0602b}
+[602B] {#pl.104.602b}
 Ego Eginhardus peccator et donator recognovi et manu propria subscripsi. Ego Imma consensi et subscripsi. +Signum Rabangarii. +Signum Warbotonis. +Signum Wolfberti et aliorum.
 
 
-[0602C] {#pl.104.0602c}
+[602C] {#pl.104.602c}
 Ego Hirmimarus diaconus et notarius imperialis, rogante Eginhardo, hoc testamentum scripsi et subscripsi.
 
 ### II. Descriptio locorum terminorumque villae Michelstadt ab ipso Eginhardo facta. (Helvich, ibid.)
@@ -46,22 +45,22 @@ Quoniam sunt quidam qui, fastu saeculari turgentes et semetipsos amantes, a Chri
 ### III. Charta Eginhardi, monasterii S. Servatii confessoris abbatis, qua Meginfridum ejusdem monasterii servum, ad sacros ordines electum, solemniter manumittit. (Ann. 819 vel 821.) (Dom. Bouquet, Recueil des Hist., tom. VI.)
 
 
-[0603B] {#pl.104.0603b}
+[603B] {#pl.104.603b}
 III. Charta Eginhardi, monasterii S. Servatii confessoris abbatis, qua Meginfridum ejusdem monasterii servum, ad sacros ordines electum, solemniter manumittit. (Ann. 819 vel 821.) (Dom. Bouquet, Recueil des Hist., tom. VI.)
 
 
-[0603C] {#pl.104.0603c}
+[603C] {#pl.104.603c}
 Auctoritas ecclesiastica patenter admonet; insuper et majestas regia canonicis decretis religione constantissima concordat, ut quemcunque sacros ad ordines, ex familia propria, promovendum ecclesia quaeque delegerit, hunc in praesentia sacerdotum, caeterorumque clericorum canonice degentium, simulque et nobilium laicorum, is, qui tunc temporis ejusdem ecclesiae rector fuerit, manumissione solemni a jugo servitutis absolvat, ejusque libertatem datam illi, coram testibus, ingenuitatis charta confirmet. Idcirco ego in Dei nomine Eginhardus abbas venerabilis monasterii sancti Servacii confessoris Christi, hunc famulum ecclesiae nostrae, nomine Meginfridum, ad sacrum ordinem ab unanimitate venerandae congregationis nostrae concorditer electum, ad altaris cornu, in praesentia sacerdotum et nobilium virorum, per ecclesiastici atque imperialis decreti, sicut superius conscriptum est, auctoritatem, civem romanum statuo; et per hujus paginae, quae ob confirmandam ejus ingenuitatem a me conscripta est, traditionem, a vinculo servitutis absolvo: ita ut ab hodierno die vel tempore bene ingenuus, atque ab omni servitutis vinculo securus permaneat, tanquam si ab ingenuis fuisset parentibus procreatus vel natus. Eam denique pergat partem, quam ei canonicae liberationis honor concesserit, habens ad hoc portas apertas, sicut caeteri cives romani. Ita ut deinceps neque nobis, neque successoribus nostris ullum debeat noxiae, vel servilis conditionis servitium, neque aliquod libertinitatis obsequium; sed omnibus diebus vitae suae sub certa plenissimaque ingenuitate, sicut alii cives romani, per hunc manumissionis atque ingenuitatis titulum, semper bene ingenuus atque securus existat; et de peculiare quod habet, aut quod abhinc assequi potuerit, faciat secundum canonum auctoritatem libere quidquid voluerit. Et ut haec manumissionis et libertatis auctoritas inconvulsam atque inviolabilem obtineat firmitatem, manu propria subter firmavi, sacerdotes quoque et clerum ecclesiae nostrae, necnon et laicos nobiles, qui huic absolutioni praesentes fuerunt, similiter subter firmare rogavi. Actum Trajecto citra Hrenum in monasterio sancti Servasii, anno, Christo propitio, imperii domni [ Hludowici ] VI, indictione XIIII.--Ego Eginhardus abbas, manu propria subscribendo firmavi.
 
 ### IV Commutatio mancipiorum inter Eginhardum abbatem et Theodradam monasterii S. Mariae Argentogilensis abbatissam. (An. 824.)(Mabillon., de Re diplomatica.)
 
 
-[0604C] {#pl.104.0604c}
+[604C] {#pl.104.604c}
 IV 1 Commutatio mancipiorum inter Eginhardum abbatem et Theodradam monasterii S. Mariae Argentogilensis abbatissam. (An. 824.)(Mabillon., de Re diplomatica.)
 Oppitulante Domino Jesu Christo, placuit atque convenit inter Theodredane nobilissima abbatissa de monasterio sanctae Mariae Argentogilense, nec non et inter venerabilem Eginhardum abbatem, una cum consensu et voluntate ancillas Dei ibidem consistentium, et bonis hominibus consentientes, ut mancipia inter se commutare vel excamiare deberent. Quod ita et fecerunt. Dedit igitur praecellentissima Theodrada abbatissa de ratione sanctae Mariae partibus Eginhardi abbatis, homine aliquo, nomine Gulfoco presbytero 2 . Similiter pro hujus rei compensatione dedit econtra domnus Eginhardus venerabilis abbas partibus sanctae Mariae mancipia duo his nominibus, Imboldo et Vulframno, ita ut ab hodierna die quidquid de hoc quod unusquisque ex nobis accepit, pro oportunitate sua facere elegerit, liberum in omnibus perfruatur arbitrio. Et illud pro firmitatis studium inter nos successoribusque nostris inserere pactum, ut duas epistolas de hac re uno tenore conscriptas facere seu conscribere deberemus. Quod ita et fecimus. Nec nobis, neque successoribus nostris, contra pare suo de hoc quod accepit a pare suo ullo unquam tempore calumniam aliquam vel repetitione generare praesumat. Quod qui fecerit, rem quam accepit amittat, et insuper pari suo, cogente fisco, auri libra una, argenti pondua sex coactus exsolvat, et repetitio sua nullum obtineat effectum, sed praesentes commutationes has firmas et stabiles valeant perdurare.--Actum Argentogelo ante basilica sanctae Mariae, anno undecimo regnante domino Hludowico piissimo imperatore.
 
 
-[0605B] {#pl.104.0605b}
+[605B] {#pl.104.605b}
 +Signum Egishario vicedomino. +Signum Theotboldo. +Signum Derulfo. +Signum Berhario. +Signum Aneloni. +Signum Anseluco.
 
 ### V. Charta Eginhardi S. Blandinii Gandensis abbatis qua Nordberto praestarie concedit quasdam res ad monasterium Blandiniense ab eodem delegatas. (An. 830, 21 Jan.)(Teulet, Opp. Eginhardi.)
@@ -69,20 +68,20 @@ V. Charta Eginhardi S. Blandinii Gandensis abbatis qua Nordberto praestarie conc
 Venerabile in Christo Eginhardus abbas. Dum non est incognitum qualiter res tuas quod tu comparasti et ad monasterium nostrum tradidisti et ad opus fratrum nostrorum delegasti atque firmasti, sed postea tua fuit petitio, et nostra non denegavit voluntas, ut ipsam rem et illa terra, quod Thiodsumda habuit, per beneficium nostrum tibi Nordberto hoc prestitissemus. Quod ita et fecimus; et ad onorem tuum quando aliquantis temporibus ad monasterium nostrum venires, tibi provendam dare faciamus, et pro usu fructuario de ipsas res nobis censum levasti ut annis singulis, ad festivitatem sancti Martini, dare debeas denarios II, et ipsum censum debent fratres accipere. Et sic nobis conplacuit atque convenit ut ipsas res nec venderis, nec donaris, nec alienaris, nec concambiaris, nec in ullo naufragio mittere licentiam non habeas; nisi tantum, dum diu advixeris, usitare et emeliorare facias. Et, post obitum tuum, quod tu comparasti et in beneficio nostro habuisti, et illa alode quod antea tradidisti, ab illo die has res fratres hoc habere debeant ad mensam et ad opus eorum. Et Odbertus liceat percensire hoc clero vel d. II, et ipsum censum debent fratres accipere, qui infra monasterio sunt, in anniversaria tui pro anima tua. Facta prestaria in monasterio Blandinio publico sub die XII kal. Febr. anno XVI regnante domno nostro Hludowico gloriosissimo imperatore.
 
 
-[0606A] {#pl.104.0606a}
+[606A] {#pl.104.606a}
 +Ego Eginhardus abbas recognovi et subscripsi.--Sign. Egeshario vicedomino.--Sign. Badurico custus ( sic ) presbytero.--Sign. Wincgario decano presbytero.--Sign. Fletuualdo presbytero.--Sign. Ermenlando presbytero.--Sign. Regenmundo presbytero.--Sign. Thegenlando presbytero.--Sign. Hrodgario diacono.--Sign. Johannus ( sic ) subdiacono.--Sign. Odric subdiacono.--Sign. Teutmundo clerico.--Sign. Folcuuinzo clerico.--Sign. Sigeberto clerico.--Sign. Brunhardo clerico.--Sign. Adalgario diacono.--Sign. Egelmundo presbytero. --Sign. Erchenmaro presbytero.--Ego Rinhadus presbyt. scripsi.
 
 ### VI. Charta ejusdem argumenti pro Engelhardo. (Ann. 830 vel 839, 7 Sept.)
 
 
-[0606B] {#pl.104.0606b}
+[606B] {#pl.104.606b}
 VI. Charta ejusdem argumenti pro Engelhardo. (Ann. 830 vel 839, 7 Sept.)
 Venerabile in Christo Eginhardo abbate de monasterio Blandinio, dilecto amico nostro Engelhardo. Dum non est incognitum, qualiter aliquam alodem tuum ad monasterium nostrum tradidisti atque firmasti, hoc est in pago Rodaninse 3 in loco qui vocatur Facum, prope fluviola Absentia, id est ibidem casa cum curtile, tum aliis tectis et watriscapud 4 , et de terra arabile et in Vacheria accrum et ad seminandum mod. XV et ibi e pratello ad fenum colligendum carrad. IIII et in Wielingahem 5 prato ad fenum collegendum carrad. XII. Hec omnia, quicquid ad ipsa casa aspicit, ad monasterium nostrum tradidisti atque firmasti; sed postea tua fuit petitio, et nostra non denegavit voluntas, ut ipsam alodem per beneficium nostrum tibi Engelhardum et uxorem tuam Heletradanem prestitissimus. Quod ita et fecimus et Heletradanem et filiis vestris laxavimus, securi [ que sitis abs ] que servitio et censum et econtra hereditatem tuam per beneficium nostrum illam rem, quam Engelramnus ad monasterium Blandinio donavit et firmavit, hoc est in ipso pago Rodininse, et in ipsa villa qui vocatur Facum prope fluviola Absencia, id est ibidem casa cum curtile, cum aliis tectis, et in agro qui vocatur Facheria accrum, ubi potest mod. sem. XI, et pratello ad segandum fenum carrad. III et in Wielingahem ad fenum colligendum, carrad. XII. Haec omnia, quicquid ad ipsa casa aspicit, vobis Engelhardus et Heletradane praestamus ad husitandam et per ambas res censum levastis ut annis singulis ad festivitatem sancti Martini dare debetis denarios IIII; et qui pare suo supervixerit ambas res licet habere et ipsum censum donare; et post obitos eorum, filii res licent hoc percensire cum denariis VI; et post obitum filiorum eorum, proximi eorum licent hoc percensire.--Facta praestaria sub die VII Idibus Septembris, anno XXVII regnante domino nostro Hludowico gloriosissimo imper.
 
 
-[0607A] {#pl.104.0607a}
+[607A] {#pl.104.607a}
 +Ego Eginhardus, abbas recognovi et subscripsi. . . . . . . hardus [ notarius ] vocatus [ scripsi ].
 
 
-[104] {#pl.104.104}
+[104] {#pl.104.104.2}
 Hanc permutationis chartam primus ex originali edidit D. Mabillonius, de Re diplom., lib. VI, p. 515. Non autem ut abbas Fontanellensis (jam enim Ansegisum in locum suum suffecerat) hanc commutationem fecit Eginhardus, sed potius ut Bandiniensis; chartae enim nostrae primus subscribit vicedominus Bandiniensis, qui iterum diplomati immediate sequenti, in quo Eginhardus abbas S. Bandinii Gandensis dicitur, subscripsit. D. Mabillonius hunc locum insignem dicit quod ibi inter servos permutatos legatur nomen Gulfoci presbyteri, cum semper ante ordinationem servi manumitterentur, ut constat ex canonibus et verbis praecedentis chartae. Ducangius, qui verbo Presbyter hunc locum citat, servos contendit characterem sacerdotalem indutos fuisse aliquando haud immutata conditione servili. Hoc enim non omnino inauditum et ex ipsis canonibus contra ordinationes hujusmodi latis constat. At parum verosimile est haec circa regiam tolerata. Notandum vero Gulfocum in charta presbyterum non servum dici. Hinc conjicere licet illum antequam sacerdotium indueret manumissum, at invita, cujus erat, abbatissa Argentogilensi, quae compensationis gratia duos Gulfoci loco servos accipit. Quod quidem lege Salica emendata (tit. XXVIII, sect; 2) cautum est: « Si quis servum alienum dimiserit . . . . . solidos triginta quinque culpabilis judicetur, et capitale in locum restituat, et res servi ipsius proprius dominus recipiat. » Hic loco capitalis datur servus alter, sed de rebus nihil, ideo, verisimiliter, quod liberto nullae. Postea marchionatus Rhodensis. Kilian Dufflaens in suo Etymologico Teutonicae linguae waeter-schapp interpretatur aquagium aquaeductus; Hasselt vero nonnulla ex Consuetudinibus Belgii affert quibus haec interpretatio amplius nonnihil extendenda videtur, quandoquidem in locis allatis agitur de colonis in waeter-schapp de Sparendam degentibus. Watriscapud ergo accipi potest canalis seu cursus aquae una cum praediis in utraque ripa adjacentibus; vel haerediolum undequaque aquis conclusum et molibus protectum, ut istiusmodi multa videre est in Belgio. Adi Glossarium Ducangii, verbo Aquagium. Hodie Wieleghem seu Wyleghem, prope Audenarde.

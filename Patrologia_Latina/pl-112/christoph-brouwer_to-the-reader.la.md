@@ -1,17 +1,17 @@
 ---
-id: pl.112.3367
-sigla: pl.112.to-the-reader
+id: pl.112.3367.la
+work: pl.112.3367
 title: "To the reader"
-work: "To the reader"
 creator: "Christoph Brouwer"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3367.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Christoph Brouwer  
 **Series**: PL 112  
 **Columns**: 112  
-
 [112] {#pl.112.112}
 Ad lectorem
 CHRISTOPHORUS BROWERUS LECTORI.

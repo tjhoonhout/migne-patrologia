@@ -1,17 +1,17 @@
 ---
-id: pl.172.5842
-sigla: pl.172.lesser-ladder-of-heaven
+id: pl.172.5842.la
+work: pl.172.5842
 title: "Lesser Ladder of Heaven"
-work: "Lesser Ladder of Heaven"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1242A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5842.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Lesser Ladder of Heaven
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1242A  
-
 [172] {#pl.172.172}
 Scala coeli minor
 SCALA COELI MINOR SEU DE GRADIBUS CHARITATIS OPUSCULUM.(Ex codice ms. inclytae carthusiae Gemnicensis in Austria in lucem asseruit venerabilis D. P. Leopoldus Wydemann; edidit R. P. Bern. PEZIUS, Thes. Anecdot. t. II, p. I, col. 171.)

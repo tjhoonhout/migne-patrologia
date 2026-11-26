@@ -1,17 +1,17 @@
 ---
-id: pl.061.383
-sigla: pl.61.enchiridion-of-the-old-and-new-testament
+id: pl.061.383.la
+work: pl.061.383
 title: "Enchiridion of the Old and New Testament"
-work: "Enchiridion of the Old and New Testament"
 creator: "Amoenus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1080A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/383.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Enchiridion of the Old and New Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Amoenus  
 **Series**: PL 61  
 **Columns**: 61–1080A  
-
 [61] {#pl.61.61}
 Enchiridion Veteris et Novi Testamenti
 ENCHIRIDION VETERIS ET NOVI TESTAMENTI.

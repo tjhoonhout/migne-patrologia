@@ -1,17 +1,17 @@
 ---
-id: pl.188.378
-sigla: pl.188.letter-to-the-children-of-the-church-of-lausanne
+id: pl.188.378.la
+work: pl.188.378
 title: "Letter to the children of the Church of Lausanne"
-work: "Letter to the children of the Church of Lausanne"
 creator: "Amadeus of Lausanne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1299A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/378.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Letter to the children of the Church of Lausanne
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Amadeus of Lausanne  
 **Series**: PL 188  
 **Columns**: 188–1299A  
-
 [188] {#pl.188.188}
 Epistola ad filios ecclesiae Lausannensis
 BEATI AMEDEI EPISTOLA AD FILIOS SUOS ECCLESIAE LAUSANNENSIS.(Hanc epistolam ex pervetusto codice ms. coenobii Altaeripae primus nuper edidit D. J. GREMAUD, in Collectione cui titulus: Mémorial de Fribourg, première année, Fribourg, 1854, avril, p. 182.--Insunt praeterea laudato codici B. Amedei et Henrici Altaecristae abbatis Homiliae.)

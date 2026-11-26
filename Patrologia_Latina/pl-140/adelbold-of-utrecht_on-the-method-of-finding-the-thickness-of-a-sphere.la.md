@@ -1,17 +1,17 @@
 ---
-id: pl.140.66
-sigla: pl.140.on-the-method-of-finding-the-thickness-of-a-sphere
+id: pl.140.66.la
+work: pl.140.66
 title: "On the Method of Finding the Thickness of a Sphere"
-work: "On the Method of Finding the Thickness of a Sphere"
 creator: "Adelbold of Utrecht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140–1108B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/66.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # On the Method of Finding the Thickness of a Sphere
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Adelbold of Utrecht  
 **Series**: PL 140  
 **Columns**: 140–1108B  
-
 [140] {#pl.140.140}
 De ratione inveniendi crassitudinem sphaerae
 ADELBOLDI PISCOPI TRAJECTENSIS. ORDINIS S. BENEDICTI LIBELLUS DE RATIONE INVENIENDI CRASSITUDINEM SPHAERAE. AD SILVESTRUM II P. M. Prodit nunc primum in lucem ex codd. mss. inclytorum monasteriorum Tegernseensis et Sanct-Petrensis Salisb., opera adm. R. D. P. Alphonsi Hueber, ascetae Tegernseensis. (Apud R. P. Bernardum Pezium, Thesaur. Anecdot. noviss., tom. III, parte II, col. 85.)

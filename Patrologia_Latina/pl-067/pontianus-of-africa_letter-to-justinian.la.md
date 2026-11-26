@@ -1,17 +1,17 @@
 ---
-id: pl.067.7712
-sigla: pl.67.letter-to-justinian
+id: pl.067.7712.la
+work: pl.067.7712
 title: "Letter to Justinian"
-work: "Letter to Justinian"
 creator: "Pontianus of Africa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7712.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Letter to Justinian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Pontianus of Africa  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Epistola ad Justinianum
 EPISTOLA PONTIANI EPISCOPI AD JUSTINIANUM IMPERATOREM. De tribus capitulis.

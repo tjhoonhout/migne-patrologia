@@ -1,17 +1,17 @@
 ---
-id: pl.141.4938
-sigla: pl.141.proclamation
+id: pl.141.4938.la
+work: pl.141.4938
 title: "Proclamation"
-work: "Proclamation"
 creator: "Fulbert of Chartres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4938.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Proclamation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Fulbert of Chartres  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Proclamatio
 PROCLAMATIO ANTEQUAM DICANT PAX DOMINI Composita a domino FULBERTO pro adversariis Ecclesiae. (Dunod, Histoire de Besançon I, Preuves, p. VIII.)

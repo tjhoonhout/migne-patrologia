@@ -1,17 +1,17 @@
 ---
-id: pl.192.5922
-sigla: pl.192.letters
+id: pl.192.5922.la
+work: pl.192.5922
 title: "Letters"
-work: "Letters"
 creator: "Hugh of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5922.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Hugh of Rouen  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Epistolae
 HUGONIS ROTHOMAGENSIS ARCHIEPISCOPI EPISTOLAE.
@@ -136,5 +135,5 @@ Ad omnium volumus notitiam pervenire quod nos supernae pietatis instinctu apud A
 Actum est anno Verbi incarnati 1156, felicis memoriae Adriano papa IV feliciter.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 De hac epistola vide Notitiam litterariam in Hugonem, supra col. 1123. Ex Roberto de Monte, De mutatione ordin. monachor. cap. 1.

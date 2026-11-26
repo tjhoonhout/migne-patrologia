@@ -1,17 +1,17 @@
 ---
-id: pl.158.439
-sigla: pl.158.on-peace-and-concord
+id: pl.158.439.la
+work: pl.158.439
 title: "On Peace and Concord"
-work: "On Peace and Concord"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158–1019A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/439.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # On Peace and Concord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158–1019A  
-
 [158] {#pl.158.158}
 De pace et concordia
 SANCTI ANSELMI TRACTATUS DE PACE ET CONCORDIA.( Ex manuscripto codice Lovaniensi .)

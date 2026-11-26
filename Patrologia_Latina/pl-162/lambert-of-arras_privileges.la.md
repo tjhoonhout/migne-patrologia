@@ -1,25 +1,24 @@
 ---
-id: pl.162.6295
-sigla: pl.162.privileges
+id: pl.162.6295.la
+work: pl.162.6295
 title: "Privileges"
-work: "Privileges"
 creator: "Lambert of Arras"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
-columns: "162–0716C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 162"
+columns: "162–716C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6295.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Privileges
 
 **Author**: Lambert of Arras  
 **Series**: PL 162  
-**Columns**: 162–0716C  
-
+**Columns**: 162–716C  
 [162] {#pl.162.162}
 Privilegia
 III. PRIVILEGIA CONCESSA A LAMBERTO.BALUZ. Miscell. ed. Luc. II, 158.
@@ -28,28 +27,28 @@ III. PRIVILEGIA CONCESSA A LAMBERTO.BALUZ. Miscell. ed. Luc. II, 158.
 I. Pro monasterio S. Dionysii Remensis. (Anno 1097.)
 
 
-[0701B] {#pl.162.0701b}
+[701B] {#pl.162.701b}
 In nomine sanctae et individuae Trinitatis, Patris et Filii, et Spiritus sancti. Amen.
 Ego Lambertus Dei miseratione Atrebatensis episcopus.
 Dulcissimis petitionibus tuis et Ecclesiae cui praeesse dignosceris satisfaciens, dilectissime frater et fili Hugo abba venerabilis congregationis invictissimi martyris beati Dionysii Remensis, pro peccatorum nostrorum redemptione tibi tuisque successoribus in eo quo es loco et ordine sub regula sancti Augustini militantibus sine aliqua turpis lucri exactione altare de Aix non solum concedimus, verum etiam qua praesidemus auctoritate liberaliter in perpetuum confirmamus. Salvo in omnibus Atrebatensis episcopi jure et redditibus ejus, et archidiaconi ministrorumque ejus. Si quis autem post hanc nostram definitionem manu sacrilega ab Ecclesia cui Deo disponente annuimus auferre attentaverit, vel ingeniosis machinamentis contra ea ire praesumpserit, cum Simone Mago anathema sit. Praedictus vero domnus Hugo abbas et omnis ejusdem loci successor ejus abbas, si ad synodum Atrebatensis episcopi fuerit invitatus, adveniet. Et si talibus negotiis detentus et intentus fuerit pro quibus advenire non potuerit, per quemdam canonicorum suorum, nisi annuente episcopo remanserit, causas synodalis excusationis transmittet. Hanc etiam affinitatem inter Atrebatensem et Remensem gloriosissimi videlicet martyris beati Dionysii ecclesiam inconvulsa stabilitate concedimus quatenus Remenses, audito episcopi obitu, exsequias illius fraterne celebrare non differant, necnon anniversarium ejus perenniter custodiant, et Atrebatenses de abbate Sancti Dionysii similiter faciant. Nos siquidem hujus paginae auctoritatem ratam et inconvulsam permanere volentes, in praesentia subscriptorum testium eam consignavimus. S. domni Joannis archidiaconi Atrebatensis. S. domni Clareboldi Obstrevandensis archidiaconi. S. domni Aloldi abbatis de Sancto Vedasto. S. domni Joannis de Monte Sancti Eligii abbatis. S. domni Odonis praepositi Sanctae Mariae. S. domni Guiberti decani. S. Anastasii cantoris Sancti Roberti Magistri. S. Gualteri custodis. SS. canonicorum Beatae Mariae Herberti, Balduini, Algisi, Hugonis, alterius Hugonis, Roberti, alterius Roberti, alterius Balduini, Gerardi, Arnoldi, Radulfi, Bertulfi, Algisi, Andreae, Petri. S. domni Cononis de Sancta Trinitate. S. Mascelini archipresbyteri. S. Drogonis Albiniacensis praepositi. Ego Lambertus Dei miseratione Atrebatensis episcopus hoc libertatis donativum relegi et subscripsi, et in nomine Patris et Filii et Spiritus sancti + propria manu confirmavi.
 
 
-[0702B] {#pl.162.0702b}
+[702B] {#pl.162.702b}
 Actum Atrebati in synodo anno Dei Christi 1037, indictione V, Nonis Februarii, anno autem pontificatus domni Lamberti Atrebatensis episcopi quarto.
 
 ### II. Pro monasterio Elnonensi. (Anno 1097.)
 II. Pro monasterio Elnonensi. (Anno 1097.)
 
 
-[0702C] {#pl.162.0702c}
+[702C] {#pl.162.702c}
 In nomine Patris, et Filii, et Spiritus sancti. Amen. Ego Lambertus Dei miseratione Atrebatensis episcopus desideranti animo cupiens eradicare omnem Simoniacam haeresim a nostra dioecesi, satisfaciens precibus domni Hugonis venerabilis abbatis Elnonensis coenobii de titulo Beati Stephani protomartyris et gloriosi Sancti Amandi caeterorumque fratrum ejusdem Ecclesiae, haec altaria, scilicet de Scaldino, de Lurcio, et de Ruoth, et de Bulciniolo, et de Dieraco, quae hactenus personaliter tenuerant, pro peccatorum nostrorum remissione successorumque nostrorum episcoporum praenominatae congregationi liberaliter possidenda, remota omni simoniaca exactione, in perpetuum confirmamus; ea tamen conditione ut, defunctis presbyteris locorum illorum, idonei ab abbate ad episcopum deducantur, eisque cura animarum al episcopo gratis impendatur. Salvo in omnibus jure Atrebatensis episcopi et redditibus ejus, et consuetudinibus archidiaconi sui et ministrorum ejus. Si qui vero post hanc nostram definitionem praedictam haeresim eradicatam replantare praesumpserit, vel pro tali negotio pecuniam exegerit, dator et acceptor cum Simone haeretico anathema sit. Praedictus autem domnus Hugo abbas, sed et omnis Elnonensis coenobii successor ejus abbas, si ad synodum ab Atrebatensi episcopo fuerit invitatus, adveniet. Et si talibus negotiis detentus et intentus fuerit pro quibus advenire non potuerit, per quemdam monachorum suorum, nisi annuente episcopo remanserit, causas et canonicale et synodalis excusationis transmittet. Obedientiarius vero altarium supradictorum monachus synodis semper intererit. Hanc etiam affinitatem inter Atrebatensem et Elnonensem Ecclesiam inconvulsa stabilitate concedimus quatenus Elnonenses, audito episcopi obitu, exsequias illius fraterne celebrare non differant, et Atrebatenses similiter de abbate sancti Amandi faciant. Nos vero istius paginae auctoritatem ratam et inconvulsam permanere volentes, eam in praesentia subscriptorum testium consignavimus. S. domni Clarembaldi Obstrevandensis archidiaconi. S. domni Joannis archidiaconi Atrebatensis. S. domni Odonis Sanctae Mariae praepositi. S. domni Gasberti decani. S. domni Anastasii cantoris. S. domni Gualteri custodis. S. domni Roberti magistri. S. Mascelini Atrebatensis archipresbyteri. S. Amalrici decani de Masten. S. Joannis de Duaco decani. S. domni Aloldi venerabilis Sancti Vedasti abbatis. S. domni Joannis de Monte Sancti Eligii abbatis. S. domni Alberti Hasnoniensis abbatis. S. domni Richardi Marcianensis abbatis. S. domni Hamerici Aquicinensis abbatis. S. domni Raineri Cameracensis abbatis de Sancto Sepulcro. S. domni Goiffridi abbatis Sancti Andreae de Novo Castello Cameracensi. S. domni Geroldi Hamensis abbatis de territorio Tarvanensi.
 
 
-[0703B] {#pl.162.0703b}
+[703B] {#pl.162.703b}
 Ego Lambertus Dei miseratione Atrebatensis episcopus hoc libertatis donativum relegi, subscripsi + et in nomine Patris, et Filii et Spiritus sancti confirmavi.
 
 
-[0703C] {#pl.162.0703c}
+[703C] {#pl.162.703c}
 Actum Atrebati in synodo in basilica Beatae Mariae semper virginis Dominae nostrae, anno videlicet Dei Christi 1097, indictione V, XII Kal. Novembris, anno autem pontificatus domni Lamberti Atrebatensis episcopi quarto.
 
 ### III. Pro ecclesia apostolorum Petri et Pauli in monte S. Eligii. (Anno 1097.)
@@ -58,15 +57,15 @@ In nomine Patris, et Filii, et Spiritus sancti unius veri et summi Dei. Amen.
 Lambertus Dei miseratione Atrebatensis episcopus suis successoribus praesentis vitae laetitiam et futurae gloriam.
 
 
-[0703D] {#pl.162.0703d}
+[703D] {#pl.162.703d}
 Legimus in gestis pontificum Atrebatensis Cameracensisque Ecclesiae domnum Fulbertum earumdem urbium episcopum corpus beati Vindiciani de terra elevasse, eoque in loco, qui mons videlicet Sancti Eligii dicitur, ecclesiam, priore destructa, reaedificasse de titulo apostolorum Petri et Pauli, ubi clericos octo et stipendia unde viverent constituit, et eos hac libertate donavit, ut nullius potestati subjacerent nisi solius episcopi. Post mortem vero ejus coeperunt dietim a servitute Dei tepere, ecclesiaque usque ad tempus domni Lietberti episcopi declinare. Quam destructionem ipse vir misericordiae aegre ferens, ut ita dicam, alter Samaritanus, ejus miseriae condoluit, ac secum tractare quomodo id in melius repararetur coepit. Cui consilium tali negotio congruum ille ministravit qui hoc velle cordi ejus infundit. Nam ibi clericos regulares de communi viventes suorum consilio fidelium ordinavit, eisque abbatem suae professionis praefecit. Unde facto privilegio suos precatus est successores ut eos proveherent et fierent adjutores. Libertatem quoque ecclesiae ac possessionum suarum denuo confirmavit, et altare de Hucin ea conditione ibi dedit ut singulis annis in festivitate sancti Remigii XII denarios solvat, et deinceps ab omni redemptione liberum fiat. Altare quoque de Hodricourt ita dedit ut sine persona permaneat. Domnus quoque Gerardus praedecessor meus successorque suus in Novilla et Mediana villa sine personis dedit altaria, salvo jure episcopi et redditibus ejus et consuetudinibus archidiaconi ejus. Haec omnia ego Lambertus Dei miseratione Atrebatensis episcopus tibi, reverendissime frater et fili Joannes abba, omnibusque in eo quo es loco et ordine propter religionem tuam successoribus tuis religiose et communiter victuris, sicut superius determinatum est, firma et inconvulsa permanere concedo. Concedimus etiam suo in tempore, cum opus fuerit inibi canonicis religiose et absque proprietate viventibus, cum consilio et auctoritate Atrebatensis episcopi, licentiam eligendi juxta timorem Dei et sacros canones magistrum et abbatem. Quod si hujusmodi officii idonea persona ibi inventa non fuerit, assensu episcopi sui et consensu eligent de alio monasterio virum religiosum ordinis et professionis suae in magistrum et abbatem sibi praeficiendum. Post haec vero deducatur ad episcopum, et suscipiat de manu ejus temporale beneficium loci et curam animarum et abbatis benedictionem. Hisque beneficiis altare de Rebroniis precatu domni Clareboldi militis adjungo, ita ut duos tantum solidos in coena Domini ad servitium episcopi persolvat, de caetero totum redigatur sub abbatis dominio.
 
 
-[0704C] {#pl.162.0704c}
+[704C] {#pl.162.704c}
 Hujus rei testes domnus Johannes archidiaconus, domnus Clareboldus Archidiaconus, Odo praepositus, Wibertus decanus, fratresque caeteri totius congregationis Sanctae Mariae semper virginis. Domnus igitur Clareboldus hujus rei hortator nullum alium penitus haeredem facere volens quam Ecclesiam Rebroniensem, totam quam in vicinio habebat haereditatem ibi dedit, ita ut ipse supradictus abbas ad honorem Dei et sanctae Mariae semper virginis ipsum locum per clericos suos detineret, et prout res exterior augeretur, servitium Dei intus cresceret. Dedit videlicet in Baraflo integrum molendinum et unius carrucae terram et quinque hospites, et in Dahellicurt quartam partem et silvam ibi attinentem. Hujus rei testes duo iterum archidiaconi, Johannes videlicet et Clareboldus, et totus Ecclesiae Atrebatensis conventus, domnus quoque Aloldus abbas Sancti Vedasti, Philippus frater comitis Roberti, Clementia comitissa Flandrensis, Robertus advocatus, Baldricus de Colhem, Frumoldus de Jusula. Hoc igitur datum et si quis aliud legitime dederit, qui usurpare praesumpserit et in pravos usus redigere attentaverit, canonicae excommunicationi subjaceat.
 
 
-[0705A] {#pl.162.0705a}
+[705A] {#pl.162.705a}
 Ego Lambertus Dei miseratione Atrebatensis episcopus hoc libertatis donativum relegi et subscripsi, et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 Actum Atrebati in synodo in basilica Beatae Mariae semper virginis Dominae nostrae, anno videlicet Dei Christi 1097, indictione V, XII Kal. Novembris, anno autem pontificatus domni Lamberti Atrebatensis episcopi quarto.
 
@@ -74,12 +73,12 @@ Actum Atrebati in synodo in basilica Beatae Mariae semper virginis Dominae nostr
 IV. Privilegium Cononi presbytero concessum. (Anno 1097.)
 
 
-[0705B] {#pl.162.0705b}
+[705B] {#pl.162.705b}
 In nomine Patris, et Filii, et Spiritus sancti unius veri et summi Dei. Amen.
 Ego Lambertus Dei miseratione Atrebatensis episcopus gaudens de religiosa conversatione tua, reverentissime frater et compresbyter Cono, desiderio desideramus paci et quieti tuae tam praesentibus temporibus quam et futuris providere. In adventu enim tuo et bonae memoriae domni Heldemari magistri et consacerdotis tui in Arida Gamantia in parochia nostra quae dicitur Rochennias locum vobis ad serviendum Deo elegistis, qui, sicut aliquando fugiendus velut spelunca latronum fuit, nunc per Dei visitationem et tuam et fratrum tecum habitantium factus est refugium et solatium ibi transeuntium. Unde et te in eo quo es loco et ordine et successores tuos religiose et canonice inibi victuros hac donamus libertate ut tantum episcopo respondeatis et in manu ejus in libertate spiritus permaneatis. Contradimus etiam tibi et per te legitimis successoribus tuis cum fratribus inibi religiose et absque proprietate viventibus atque victuris in augmentum pacis et quietis loci tui praedictam parochiam de Rochennies sub respectu XII denariorum in coena Domini ad servitium episcopi. Si autem aliquando, quod absit, antiquo hoste instigante, et praedicto loco vel parochiae tale quid acciderit pro quo reconciliatio necessaria fuerit, tibi legitimisque successoribus tuis vice nostra, accepta aqua sanctificationis et reconciliationis, ut ea reconcilies religioni vestrae annuimus. Si autem praedictus locus largiente Domino ad tantam copiam rerum et servorum Dei ibi commorantium excreverit ut praelatum eligere debeant, liberam habeant potestatem, cum consilio et auctoritate Atrebatensis episcopi eligendi sibi magistrum et dominum juxta timorem Dei et instituta sanctorum canonum. Postmodum vero deducatur ante episcopum, et accipiat temporale beneficium loci et curam animarum et praelationis benedictionem. Rogamus ergo in Domino tam praesentes fratres nostros quam et successores episcopos nostros et sanctorum canonum auctoritate interdicimus et nostra ne quis hoc donativum libertatis violare aut corrumpere praesumat. Si quis scienter hujus nostrae institutionis privilegium infregerit, excommunicationi subjaceat quoadusque resipuerit et Ecclesiae Dei satisfecerit. Fiat, fiat. Ut autem perenni tempore hoc decretum firmum et stabile maneat, testes fideles adnotare curavimus. S. domni Joannis Atrebatensis archidiaconi. S. domni Clarebaldi Obstrevandensis archidiaconi. S. domni Aloldi Sancti Vedasti abbatis. S. domni Hamerici Aquicinensis abbatis. S. domni Alberti Hasnoniensis abbatis. S. domni Richardi Marciniensis abbatis. S. domni Joannis sancti Vindiciani abbatis. S. Odonis praepositi Sanctae Mariae semper virginis. S. domni Wiberti decani. S. Roberti magistri. S. Anastasii cantoris. S. domni Gualteri custodis. S. Mascelini archipresbyteri. S. Johannis de Duaco decani. S. Balduini decani. S. Adsonis decani de Bethunia. S. Johannis decani de Castello. S. Joannis decani de Dangevilla.
 
 
-[0706B] {#pl.162.0706b}
+[706B] {#pl.162.706b}
 Ego Lambertus Dei miseratione Atrebatensis episcopus hoc libertatis donativum relegi + et subscripsi, et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 Actum Atrebati in synodo in basilica Beatae Mariae semper virginis Dominae nostrae, anno videlicet Dei Christi 1097, indictione V, XII Kal. Novembris, anno autem pontificatus domni Lamberti Atrebatensis episcopi quarto.
 
@@ -87,29 +86,29 @@ Actum Atrebati in synodo in basilica Beatae Mariae semper virginis Dominae nostr
 V. Pro monasterio S. Vedasti. (Anno 1097.)
 
 
-[0706C] {#pl.162.0706c}
+[706C] {#pl.162.706c}
 In nomine Patris, et Filii, et Spiritus sancti unius veri ac summi Dei. Amen.
 Cum inter caetera praeceptorum Christianae religionis summopere commendetur ramus uterque charitatis, Dei videlicet amor et proximi, nisi proximum erigamus, jumento salutis circumferamus ad exemplum illius Samaritani, non promerebimur gratiam hujus sanctae dilectionis. Merito siquidem caritas debet amplecti quam divina providentia tantopere commendare studuit. Haec namque per legem, per prophetas mundo prius innotuit, quam ut altius Dei Filius commendaret, in tempore gratiae visibilis apparens in sole tabernaculum suum posuit. Et quoniam charitas loquitur, Omni petenti te da, et viscera charitatis semper carent inopia, nos oportet elaborare petentibus hilariter administrare prout ratio dictabit et aequitas. Quare ego Lambertus Dei miseratione Atrebatensis episcopus saepe et multum imploratus, satisfacere volui dulcissimis precibus domni Aloldi venerabilis abbatis Atrebatensis coenobii de titulo gloriosi confessoris Christi Vedasti caeterorumque fratrum ejusdem ecclesiae, ut altaria quae personaliter tenuerant firmaremus liberaliter possidenda praedictae congregationi. Unde cum fidelibus nostris communicato consilio, tibi, reverentissime frater et fili abba Alolde, tuisque legitimis successoribus pro peccatorum nostrorum redemptione, sine aliqua turpis lucri exactione, ipsa altaria non solum concedimus, verum etiam qua praesidemus auctoritate liberaliter in perpetuum ea confirmamus; ea tamen conditione ut defunctis presbyteris illorum locorum, alii idonei ab abbate ad episcopum deducantur, eisque cura animarum ab episcopo gratis impendatur. Salvo in omnibus jure Atrebatensis episcopi et redditibus ejus et archidiaconi ministrorumque ejus. Praeterea promittente nobis et profitente abbate sicut primogenito filio nostro in privatis et publicis negotiis Ecclesiae nostrae et in capitulo et extra fideliter et obedienter se deserviturum, si vocetur ab ecclesia. Haec autem sunt nominatim altaria, Salgi, Florbacs, Laventies, Felcy, Vi, Contehan, Remchendencourt, Afceel, Hadas, Mons, Novilelle, Pabule, Basiliere, Bomvillers, Guarluse, Fiscau, Bairy, Fontenellis, Ateias, Gaurerle, Fuscariis, Bertricurt, Bigartu, Hambleng, Frasne, Noveville, Iser, Tenluz, Moflanes, Ymercurt. Si quis autem post hanc nostram definitionem manu sacrilega cui Deo disponente annuimus auferre vel pecuniam exigere praesumpserit, dator et acceptor cum Simone haeretico anathema sit. Cujus rei gratia pignus hoc charitatis nobis recompensandum reduci volumus ad memoriam, quatenus audito obitu nostro, exequias et tricesimum nostrum et anniversarium tam praesentes fratres et abbates eorum perpetualiter celebrare procurent. Et quoniam sancta et salubris est cogitatio pro defunctis exorare, ut a peccatis solvantur, rogamus te, dilectissime fili et venerabilis abba, et omnes successores tuos in eo quos es loco et ordine futuros abbates quatenus in charitate Spiritus sancti, in quo est remissio omnium peccatorum, quod nobis statuimus fieri, hoc idem fiat successoribus nostris in Atrebatensi sede futuris episcopis. Sane quoniam in deterius defluunt tempora, nec actiones humanae possunt memorari nisi per litteras, hoc libertatis donativum consignari libuit praesente pagina. Quod ut inconvulsum et sine refragatione permaneat, in augmentum firmitatis testium subscripsimus nomina. S. domni Claremboldi Atrebatensis archidiaconi. S. domni Joannis abbatis de Monte Sancti Eligii. S. domni Alberti abbatis Hasnoniensis. S. domni Aemerici abbatis Aquicinensis. S. domni Rayneri abbatis de Cameraco. S. domni Gaufridi abbatis de Novo Castello. S. domni Adam abbatis de Sancto Auberto. S. domni Odonis Sanctae Mariae praepositi. S. domni Guiberti decani. S. Anastasii cantoris. S. Roberti magistri. S. Gualteri custodis. S. Mascelini archipresbyteri S. Joannis decani d' Aginville. S. Radulfi decani. S. Asconis decani de Bethunia. S. Guarneri decani. S. Balduini decani de Bapalmis. S. Guagonis decani. S. Joannis de Duaco. S. Gualteri decani PP. S. Arnulfi de Lens PP. S. Bernardi. S. domni Cononis de Arida Gamantia de titulo Sanctae Trinitatis. S. domni Achardi. S. domni Drogonis.
 
 
-[0707D] {#pl.162.0707d}
+[707D] {#pl.162.707d}
 Ego Lambertus Dei miseratione Atrebatensis episcopus hoc libertatis donativum relegi, subscripsi + et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 Actum Atrebati in synodo in basilica beatae Mariae semper virginis Dominae nostrae anno Dei Christi 1097, indictione VI, III. Idus Octobris, anno autem pontificatus domni Lamberti Atrebatensis episcopi quinto.
 
 ### VI. Odoni presbytero et Balduino decano ecclesiam Aiulcurtis confirmat. (Anno 1101.)
 
 
-[0708A] {#pl.162.0708a}
+[708A] {#pl.162.708a}
 VI. Odoni presbytero et Balduino decano ecclesiam Aiulcurtis confirmat. (Anno 1101.)
 In nomine Patris, et Filii, et Spiritus sancti. Amen.
 Ego Lambertus Dei miseratione Atrebatensis episcopus gaudens de religiosa conversatione et eremitica vita tua, reverentissime frater et compresbyter Odo, desiderio desideramus paci et quieti tuae tam praesentibus temporibus quam et futuris providere. Unde justas petitiones tuas et Balduini decani nostri pio affectu prosequentes, et te et successores tuos religiose et canonice inibi victuros hac donamus libertate ut tantummodo episcopo respondeatis et in manu ejus in libertate spiritus permaneatis. Ecclesiam itaque illam quam devotio tua aedificavit in loco solitudinis qui dicitur Aiulcurtis tibi et successoribus tuis in proposito religionis perseverantibus libere possidendam contradimus, et curam animarum confratrum tuorum eremitarum tibi committimus, et decimam agri eidem ecclesiae circumjacentis, quem fratres tui eremitae excolunt. annuimus. Rogamus ergo in Domino tam praesentes fratres nostros quam et successores nostros episcopos et sanctorum canonum auctoritate interdicimus et nostra ne quis hoc donativum libertatis violare aut corrumpere praesumat. Si quis scienter hujus nostrae institutionis privilegium infregerit, excommunicationi subjaceat quoadusque resipuerit et Ecclesiae Dei satisfecerit. Fiat, fiat. Ut autem perenni tempore hoc decretum firmum et stabile maneat, testes fideles adnotare curavimus. S. domni Claremboldi Atrebatensis archidiaconi. S. domni Roberti Obstrevandensis archidiaconi. S. domni Aloldi Sancti Vedasti abbatis. S. domni Alberti Hasnoniensis abbatis. S. domni Hamerici Aquicinensis abbatis. S. domni Richardi Marcinensis abbatis. S. domni Roberti Molismensis abbatis. S. domni Sigeri Sancti Petri de Gant abbatis. S. domni Joannis de Monte Sancti Eligii abbatis. S. domni Adam de Sancto Auberto Cameracensis abbatis. S. domni Raineri de Sancto Sepulcro abbatis. S. domni Cononis de Arida Gamantia. S. domni Odonis praepositi. S. Anastasii cantoris. SS. canonicorum Gualteri, Algisi Roberti, Balduini, Rogeri, Gerardi, Andreae, Guimari, Petri, Anselli. SS. decanorum Mascelini, Arsonis, Joannis, Gerardi, Guarneri, Guagonis, Balduini, Radulfi, alterius Joannis. SS. Arnulfi praepositi de Lens et Lictardi et Guagonis canonicorum. SS. Herberti decani, Durandi, Amandi, Gualteri, Odechini canonicorum Duacensium. S. Flotberi sacerdotis et personae altaris de Flers.
 
 
-[0708D] {#pl.162.0708d}
+[708D] {#pl.162.708d}
 Actum Atrebati in synodo in ecclesia Beatae Mariae semper virginis anno Dei Christi 1101, indictione IX, XVII Kal. Novembris, anno autem pontificatus domni Lamberti Atrebatensis episcopi octavo.
 
 
-[0709A] {#pl.162.0709a}
+[709A] {#pl.162.709a}
 Ego Lambertus Atrebatensis episcopus hoc libertatis donativum relegi, signavi, subscripsi + et in nomine Patris, et Filii, et Spiritus sancti complevi.
 
 ### VII. Privilegium pro ecclesia Linnensi. (Anno 1106.)
@@ -118,20 +117,20 @@ In nomine Patris, et Filii, et Spiritus sancti unius veri ac summi Dei. Amen.
 Ego Lambertus Dei miserationi Atrebatensis episcopus justis et honestis petitionibus honorabilis comitis Eustachii et nobilis ejus uxoris Mariae comitissae, necnon et matris praedicti comitis Idae religiosae comitissae acquiescens, quod a ministerio nostro exigunt, scire volumus tam praesentibus quam futuris filiis et fratribus nostris quod in libertate spiritus Lensensi Ecclesiae et canonicis ejusdem Ecclesiae ex petitione praedictarum personarum ratum et stabile perenni tempore per nostrae auctoritatis privilegium confirmasse. Unde omnia illa quae in possessionem praedictae Ecclesiae sive a principibus, ut in eorum praeceptis et scriptis continetur, sive a caeteris Dei fidelibus jam praedictae Ecclesiae, quae cognoscitur ad titulum Beatae Mariae semper virginis dominae nostrae et Beati Wlganii confessoris a principio fundata, juste donata et canonice possessa sunt, sive in posterum concedenda, pondere nostrae auctoritatis a canonicis et eorum praelatis disponenda auctorizamus. Praeterea ecclesias Sanctorum Leodegarii atque Laurentii martyrum et eorum episcopales redditus, sicut praedecessor noster venerabilis et religiosus episcopus Lietbertus ad usus canonicorum donavit et concessit, nos quoque consequenter annuimus et concedimus; ita tamen ut presbyteri qui eis ecclesiis in populo praeficiendi sunt per manum canonicorum sive eorum praelatorum Atrebatensi episcopo semper offerantur, et sicut canonicum est de honestate vitae suo episcopo professionem faciant, et obedientiam promittant, et sic curam populi suscipiant et gerant. De decano autem juxta timorem Dei et auctoritatem sanctorum canonum eligendo liberam canonicis concedimus facultatem. De advocato quoque in causis suis, sicut ex rogatu et permissu comitis cognovimus, quem voluerint et quandiu voluerint et non ulterius, canonici hunc talem habeant advocatum. Ne autem aliqua dubietas aut ignorantia possessionum jam saepedictae ecclesiae renascatur, rerum mobilium et immobilium dona subternotari praecipimus. Teloneum in eadem villa liberum, et ab ipsis solummodo canonicis dari vel auferri debeat, et nihil amplius inde ipsi comiti accipere liceat quam carrucam vini XVIII modiorum tantummodo. Cambam quoque et furnum, et apud Becherel molendinum, et apud Guerchin bodium, ecclesiam quoque de Bethay et Durgi Lensenses canonici cum persona habeant, et episcopo ejusque ministris quae episcopalia sunt persolvant; mortuaque persona, aliquis Lensensium canonicorum in loco ejus ab episcopo sine omni redemptione restituatur. In villa Guendini terram ad duas carrucas et sex hospites et camba et furnum, apud Guistregumgles carrucam terrae et caetera quae in charta comitis continentur. Si quis autem in crastinum hujus nostrae constitutionis paginam noscens hujus privilegii dignitatem infringere, minuere, aut temerare quolibet pravo usu praesumpserit, a liminibus et a sinu sanctae matris Ecclesiae sequestramus; et si secundo tertiove rationaliter commonitus quod male fecit emendare neglexerit, hunc talem praesumptorem et Christianae disciplinae contemptorem vinculo canonicae excommunicationis subjicimus.
 
 
-[0710B] {#pl.162.0710b}
+[710B] {#pl.162.710b}
 Actum Atrebati anno Dei Christi 1106, indictione XIV, VII Idus Junii, anno autem pontificatus domni Lamberti Atrebatensis episcopi XII, regnante Philippo rege in Francia, Roberto juniore in Flandria, Eustachio comite Bononiensium et Lesensium.
 In festivitate sancti Dionysii persolvant praedicti canonici episcopo quinque solidos de Bethay et de Durgis. Nos siquidem hujus paginae auctoritatem ratam et inconvulsam permanere volentes in praesentia subscriptorum testium eam consignavimus. S. domni Claremboldi archidiaconi. S. domni Roberti archidiaconi. S. domni Odonis praepositi. S. domni Anastasii cantoris, Balduini presbyterorum, Arnoldi, Petri, Rogeri diaconorum, Drogonis, Girardi, Anselli subdiaconorum. S. domni Gualteri et Sasgualonis. Ego Lambertus Dei miseratione Atrebatensis episcopus hoc libertatis donativum relegi, subscripsi + et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 
 ### VIII. Privilegium abbatissae Guisendi de Melbodio concessum. (Anno 1106.)
 
 
-[0710C] {#pl.162.0710c}
+[710C] {#pl.162.710c}
 VIII. Privilegium abbatissae Guisendi de Melbodio concessum. (Anno 1106.)
 In nomine Patris, et Filii, et Spiritus sancti unius veri et summi Dei. Amen.
 Ego Lambertus Dei miseratione Atrebatensis episcopus venerabilium fratrum nostrorum petitione et consilio fretus concedimus tibi, honorabilis in Christo mihi soror abbatissa Guisendis de Melbodio, et per te succedentibus in eo quo nunc es loco ordine abbatissis regulariter electis et canonice promovendis altare de Herem, hac interposita conditione, quatenus ad synodum Atrebatensem advenias, ita succedentes tibi abbatissae, nisi cum licentia episcopi remanseritis, aut canonica et synodali excusatione. Adjicimus etiam paci et libertati vestrae quatenus abbatissa Melbodiensis idoneum presbyterum ante praesentiam Atebatensis episcopi deducat, qui de honestate vitae suae professionem faciat, et canonicam obedientiam promittat, et sic de manu episcopi curam in populo Dei gerendam gratis suscipiat. Ut autem nostrae paginae scriptum perenni tempore inconvulsum et stabile permaneat. testes fideles in quorum praesentia altare praedictum Herem absque personatu a nobis concessum est, salvo in omnibus jure Atrebatensis episcopi, et redditibus et consuetudinibus ejus, necnon archidiaconi, et ministrorum ejus, subnotari praecipimus. S. Claremboldi Atrebatensis archidiaconi. S. Roberti Obstrevandensis archidiaconi. S. Joannis de Monte Sancti Eligii abbatis. S. domni Gerardi. S. Cononis de Arida Gamantia. S. Richardi de Rebroniis. S. Gualteri Atrebatensis canonici, quondam Duacensis castellani. SS. Joannis, Mascelini, Roberti decanorum. SS. Everardi et Rogeri et Guarimundi de Duaco. S. Henrici abbatis de Sancto Vedasto, S. Raineri de Sancto Sepulcro Cameracensis civitatis. Si quis autem hujus nostrae paginae et constitutionis scriptum sciens, contra illud venire, temerare, minuere, aut quolibet ingenii modo infringere praesumpserit, si secundo tertiove commonitus non resipuerit et Ecclesiae Dei satisfecerit, hunc talem praesumptorem et sacrorum canonum contemptorem canonicae excommunicationis severitati ligatum subjicimus.
 
 
-[0711B] {#pl.162.0711b}
+[711B] {#pl.162.711b}
 Ego Lambertus Dei miseratione Atrebatensis episcopus hujus libertatis donativum relegi, subscripsi + et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 Actum anno Dei Christi 1106, indictione XIV, VIII Idus Novembris, anno autem pontificatus domni Lamberti XII.
 
@@ -141,7 +140,7 @@ In nomine unius veri ac summi Dei Patris, et Filii, et Spiritus sancti. Amen.
 Ego Lambertus Dei miseratione Atrebetensis episcopus pro benignitatis tuae dilectione et venerabilium Corbeiensis monasterii fratrum, honorabilis in Christo abba Nicolae, salvo in omnibus jure Atrebatensis episcopi et ministrorum ejus, contradimus tibi et pro te et per te omnibus in quo nunc loco et ordine praeesse dignosceris futuris per Dei ordinatinem abbatibus altare de Monciaco sine personatu et ejus appendiciam capellam de Berla absque omni venalitate seu cujuslibet turpis lucri exactione in libertate spiritus possidendum. Adjicimus etiam ut et vestra vestrorumque succedentium abbatum providentia idoneum presbyterum Atrebatensi episcopo praesentet, cui professionem de honestate vitae suae et castimonia, sicut canonicum est, faciat, atque obedientiam promittat, ac deinde curam de manu episcopi in Mociacensi Ecclesia in populo Dei gerendam gratis accipiat. Idem autem presbyter Atrebatensi semper synodo intersit, et redditus synodales et cathedraticas consuetudines benigne et hilariter persolvere studeat. Ut autem hujus nostrae constitutionis scriptum stabile et inconvulsum permaneat, fideles testes fratres nostros annotare procuravimus. Claremboldus Atrebatensis archidiaconus, Odo praepositus, Anastasius cantor, Robertus Obstrevandensis archidiaconus. Rogerus presbyter, Wido subdiaconus, Drogo episcopi oeconomus, Lavulfus decanus, Mauringus, Robertus filius Ermenfridi, Balduinus, Petrus acolythus.
 
 
-[0712A] {#pl.162.0712a}
+[712A] {#pl.162.712a}
 Testes Corbeienses: Lambertus presbyter de Sancto Petro, Robertus presbyter de Sancto Joanne, Lambertus Corbeiensis diaconus, Robertus acolythus.
 Ego Lambertus Dei miseratione Atrebatensis episcopus hoc donativum libertatis relegi, subscripsi + et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 Datum Corbeiae XIX Kal. Februar., indictione prima, anno Dei Christi 1108.
@@ -150,17 +149,17 @@ Recitatum est autem Atrebati in secretario majoris ecclesiae Beatae Mariae sempe
 ### X. Privilegium pro monasterio S. Petri Baldiniensis (Anno 1110.)
 
 
-[0712B] {#pl.162.0712b}
+[712B] {#pl.162.712b}
 X. Privilegium pro monasterio S. Petri Baldiniensis (Anno 1110.)
 In nomine unius veri ac summi Dei Patris, et Filii, et Spiritus sancti. Amen.
 Ego Lambertus Dei miseratione Atrebatensis episcopus, pro humilitatis tuae petitione et Baldiniensis monasterii fratrum dilectione, honorabilis in Christo abba Ansbolde, salvo in omnibus jure Atrebatensis episcopi et redditibus ejus, contradimus tibi et per te et pro te omnibus in quo nunc loco et ordine praeesse dignosceris futuris per Dei ordinationem abbatibus altare de Harnes et ejus appenditiam capellam nomine Alnay absque omni venalitate seu cujuslibet turpis lucri exactione deinceps in libertate spiritus possidendum. Adjicimus etiam ut et vestra vestrorumque succedentium abbatum providentia idoneum presbyterum Atrebatensi episcopo praesentet, cui professionem de honestate vitae suae et castimonia, sicut canonicum est, faciat, atque obedientiam promittat, ac deinde curam de manu episcopi in praedicta ecclesia de Harnes in populo Dei gerendam gratis accipiat. Abbas autem de Sancto Petro Baldiniensis coenobii, vos videlicet, reverende in Christo frater Ansbolde, et successores vestri abbates, Atrebatensi synodo interesse non negligant, nisi cum licentia episcopi relaxati fuerint aut archidiaconi ejus, si vices pontificis exsequendo synodum tenuerit. Ut autem hujus nostrae constitutionis scriptum stabile et inconvulsum permaneat, fideles testes fratres nostros annotare procuravimus. Claremboldus Atrebatensis archidiaconus, Herbertus Moriensis archidiaconus, Alboldus abbas de Formosella, Odo praepositus, Robertus praepositus de Insula, Rogerus diaconus, Lambertus Tornanensis diaconus, Guido subdiaconus, Robertus magister, Robertus filius Hermenfridi, Petrus acolythus, Hubardus lector, Balduinus decanus de Batpalmis, Simon frater ejus.
 
 
-[0712D] {#pl.162.0712d}
+[712D] {#pl.162.712d}
 Ego Lambertus Dei miseratione Atrebatensis episcopus hoc libertatis donativum relegi, subscripsi + et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 
 
-[0713A] {#pl.162.0713a}
+[713A] {#pl.162.713a}
 Actum anno Dominicae Incarnationis 1110, VIII Idus Aprilis, indictione III, anno vero pontificatus domni Lamberti episcopi XV.
 
 ### XI. Privilegium Guarino priori de Abbatisvilla concessum. (Anno 1110.)
@@ -169,23 +168,23 @@ In nomine Patris, et Filii, et Spiritus sancti, unius veri ac summi Dei. Amen.
 Ego Lambertus Dei miseratione Atrebatensis episcopus pro disciplina et religione Cluniacensis monasterii, unde educatus et monachus esse dignosceris, reverende mi frater Guarine prior de Abbatisvilla, concedimus tibi et successoribus tuis de Abbatisvilla prioribus locum nostrum in Bethuniensi territorio situm de titulo Sancti Praejecti martyris sub timore Dei et Regula beati Benedicti gubernandum corporaliter et spiritualiter educandum. Adjicimus etiam praedicto loco parochiam nostram nomine Fuscherias, salvo in omnibus jure Atrebatensis episcopi et reddituum ejus et consuetudinibus ministrorum ejus. Scripto etiam nostro confirmamus ut tu et successores tui priores de Abbatisvilla mihi successoribusque meis, sicut in Claromontensi concilio renovatum et constitutum est, dignam exhibeatis obedientiam. Presbyterum autem de parochia Fuscherias Atrebatensi episcopo idoneum adducetis qui professionem faciat, et obedientiam promittat, et sic curam populi Dei de manu episcopi gratis accipiat. Ut autem hujus nostrae constitutionis pagina stabilis et inconvulsa permaneat, fratres nostros fideles et idoneos testes annotare procuravimus. S. domni Claremboldi archidiaconi Atrebatensis. S. domni Roberti Obstrevandensis archidiaconi. S. domni Odonis praepositi. S. domni Anastasii cantoris. S. Balduini presbyteri. S. Rogeri presbyteri. S. Rogeri diaconi. S. Petri diaconi. S. Drogonis, Anselli, M. Renni subdiaconorum. S. Sasgualonis et Lamberti acolythorum, et Hubardi lectoris. S. Azonis et Mascelini decanorum. SS. parochialium presbyterorum de Atrebato Alberti, Rogeri, Ebrulfi, Isembardi.
 
 
-[0713C] {#pl.162.0713c}
+[713C] {#pl.162.713c}
 Actum Atrebati anno Dei Christi 1110, indictione III, VIII Kal. Augusti, pontificatus autem domni Lamberti Atrebatensis episcopi anno XV.
 
 ### XII. Privilegium pro ecclesia S. Petri de Insula. (Anno 1111.)
 
 
-[0713D] {#pl.162.0713d}
+[713D] {#pl.162.713d}
 XII. Privilegium pro ecclesia S. Petri de Insula. (Anno 1111.)
 In nomine Patris, et Filii, et Spiritus sancti, unius veri ac summi Dei. Amen.
 Ego Lambertus Dei miseratione Atrebatensis episcopus pro semper reverenda mihi Ecclesiae Beati Petri apostoli de Insula dilectione, pro renovenda quoque et confirmanda fraterna dilectione et mutua societate precum et orationum instantia, pro tua etiam, dilecte in Christo frater Lamberte de Cumines, et quorumdam fratrum nostrorum interventione, concedo ecclesiae Beati Petri de Insula altare de Moncels, salvo in omnibus jure Atrebatensis episcopi et ecclesiasticis consuetudinibus, ministrorumque ejus, liberum ab omni turpis lucri exactione; hac interposita conditione, quatenus pro ecclesia Beati Petri vos, dilecte frater Lamberte, qui nunc obedientiarius estis de Moncels, et futuri successores vestri personarum absque omni emptione et venalitate gratis de manu episcopi suscipiatis, et synodali tempore cathedraticos et synodales redditus archidiacono et decano et ministro episcopi hilariter praeparare et solvere studeatis, et ad synodum venire non negligatis. Adjicimus etiam ut ecclesia Beati Petri per vos presbyterum idoneum episcopo Atrebatensi praesentet, qui ei obedientiam promittat, et de vitae suae honestate, sicut canonicum est, professionem faciat, ac deinde curam in populo de Moncels gerendam gratis suscipiat. Ut ergo hujus nostrae paginae scriptum inconvulsum et stabile permaneat, ad hoc corroborandum fideles et idoneos testes subnotare procuravimus. S. Claremboldi Atrebatensis archidiaconi. S. Roberti Obstrevandensis archidiaconi. S. Odonis praepositi. S. Drogonis decani. S. Anastasii cantoris. S. Roberti scholastici. SS. canonicorum Rogeri et Alulfi. SS. decanorum Warneri et Gerardi. SS. Hilvini et Arnulfi de Lens. SS. Petri et Roberti acolythorum.
 
 
-[0714B] {#pl.162.0714b}
+[714B] {#pl.162.714b}
 Ego Lambertus Dei miseratione Atrebatensis episcopus hujus nostrae paginae scriptum relegi, subscripsi, et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi. +
 
 
-[0714C] {#pl.162.0714c}
+[714C] {#pl.162.714c}
 Actum Atrebati anno Dei Christi 1111, indictione IV, pontificatus autem domni Lamberti Atrebatensis episcopi XVII.
 
 ### XIII. Gualtero abbati ecclesiam Ambrisne concedit. (Anno 1111.)
@@ -194,19 +193,19 @@ In nomine Patris, et Filii, et Spiritus sancti, unius veri ac summi Dei.
 Ego Lambertus Dei miseratione Atrebatensis episcopus, honorande in Christo abba Gualtere, concedimus tibi ecclesiam nostrae dioecesis nomine Ambrisne, salvo in omnibus jure Atrebatensis episcopi et redditibus ejus, et consuetudinibus archidiaconi ministrorumque ejus. Provocamur enim pro vestra et loci vestri honesta conversatione, tunc etiam quorumdam fratrum nostrorum interventione, dare vobis altare et praedictam ecclesiam nostram et per vos omnibus qui in eo quo nunc loco et ordine praeesse noscimini, successoribusque vestris abbatibus per gratiam Dei ordinandis et constituendis concedimus. Et, quia de metropoli alienae provinciae, scilicet Rothomagensi, et vos et monasterium vestrum estis, constituendo constituimus, sicut in Chalcedonensi concilio legitur confirmatum, et in Claromontensi concilio a dignae memoriae venerabili papa Urbano II est renovatum, quatenus monachus ille quem apud Ambrisnam priorem esse volueritis, mihi futurisque Ecclesiae Atrebatensis pontificibus quantum ad nostram dioecesim pertinet, obedientiam canonicam et promittat et exhibeat. Adjicimus etiam ut providentia vestra et prioris Ambrisnensis idoneum presbyterum Atrebatensi episcopo in populo Ambrisnensi constituendum praesentet, qui et praedicto episcopo de honestate vitae et castimonia sua professionem faciat, et obedientiam, sicut canonicum est, promittat, et sic curam populi Dei gerendam de manu episcopi gratis accipiat. Praeterea, quia personam vestram synodo nostrae interesse gravaret, prior Ambrisnensis synodo Atrebatensi interesse non negligat, et cathedraticos et synodales redditus episcopo ministrisque ejus sicut de matrice ecclesia hilariter solvere procuret. Ut ergo hujus nostrae paginae scriptum inconvulsum et stabile permaneat, ad hoc corroborandum fideles et idoneos testes fratres nostros subnotare procuravimus. S. Claremboldi Atrebatensis archidiaconi. S. Roberti Obstrevandensis archidiaconi. S. Drogonis decani. S. Odonis praepositi. S. Anastasii cantoris. S. Roberti magistri. SS. canonicorum Rogeri, Balduini presbyterorum, Rogeri, Petri diaconorum, Hilvini subdiaconi, Sasgualonis et Lamberti acolytorum. SS. plebalium decanorum Mascelini, Radulfi, Gerardi, et presbyterorum Alberti, Ebrulfi, Guenemari, Joannis, Tetboldi.
 
 
-[0715B] {#pl.162.0715b}
+[715B] {#pl.162.715b}
 Ego Lambertus, Dei miseratione Atrebatensis episcopus, hujus nostrae paginae scriptum relegi, subscripsi, et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi.
 Actum Atrebati anno Dei Christi 1111, indictione IV, VIII Kalend. Novembris, pontificatus autem domni Lamberti Atrebatensis episcopi anno XVII.
 
 ### XIV. Privilegium pro coenobio S. Amandi (Anno 1112.)
 
 
-[0715C] {#pl.162.0715c}
+[715C] {#pl.162.715c}
 XIV. Privilegium pro coenobio S. Amandi (Anno 1112.)
 In nomine Patris, et Filii, et Spiritus sancti, unius veri ac summi Dei. Amen.
 Ego Lambertus, Dei miseratione Atrebatensis episcopus, pro humili et diutina petitione vestra, nec non et pro vobis commissae congregationis Sancti Amandi fratrum dilectione concedo vobis, reverende abba Bovo, altaria et ecclesias cum dotibus suis, videlicet de Bulceng et Masteng et de Helemiis, salvo in omnibus cathedraticis redditibus episcopi et consuetudinibus archidiaconi et ministrorum ejus. Presbytero vero de quolibet loco praedicto defuncto sive rationabiliter remoto, provideat abbas Sancti Amandi et procuret alium idoneum presbyterum Atrebatensi episcopo praesentare, cui professionem faciat et obedientiam promittat, et sic in populo Dei curam gerendam de manu episcopi gratis accipiat. Vos autem, reverende frater et abba Bovo, omnesque futuri per gratiam Dei abbates in eo quo nunc es loco et ordine praeesse dignoscimini, Atrebatensi synodo interesse non negligatis, nisi forte alicui vestrum cum benevolentia episcopi relaxatum fuerit. Ut autem nostrae paginae scriptum inconvulsum et stabile permaneat, fideles et idoneos testes fratres nostros subnotare procuravimus. S. domni Claremboldi Atrebatensis archidiaconi. S. domni Roberti Obstrevandensis archidiaconi. S. domni Odonis Ecclesiae nostrae praepositi. S. Evrardi sacerdotis, Rogeri diaconi, Guidonis subdiaconi canonicorum. S. domni Richardi abbatis de Monte S. Eligii. SS. decanorum Amalrici, Mascelini, Gerardi. SS. sacerdotum Ebroini, Balduini, Helgoti. SS. Sasgualonis, Petri canonicorum Atrebatensium. S. Rogeri sacerdotis, et Guiberti diaconi.
 
 
-[0716C] {#pl.162.0716c}
+[716C] {#pl.162.716c}
 Ego Lambertus, Dei miseratione Atrebatensis episcopus, hujus nostrae paginae scriptum relegi, subscripsi, et in nomine Patris, et Filii, et Spiritus sancti propria manu confirmavi. +
 Actum Atrebati anno Dei Christi 1112, III Idus Aprilis, indictione V, pontificatus autem domni Lamberti Atrebatensis episcopi anno XVIII.

@@ -1,17 +1,17 @@
 ---
-id: pl.160.6556
-sigla: pl.160.a-second-notice-on-odo-of-tournai
+id: pl.160.6556.la
+work: pl.160.6556
 title: "A second notice on Odo of Tournai"
-work: "A second notice on Odo of Tournai"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1043A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6556.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # A second notice on Odo of Tournai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 160  
 **Columns**: 160–1043A  
-
 [160] {#pl.160.160}
 Notitia altera
 NOTITIA ALTERA(MABILL. Annal. Bened., tom. V, pag. 299.)

@@ -1,17 +1,17 @@
 ---
-id: pl.194.4665
-sigla: pl.194.notice-on-hugh-of-poitiers
+id: pl.194.4665.la
+work: pl.194.4665
 title: "Notice on Hugh of Poitiers"
-work: "Notice on Hugh of Poitiers"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4665.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Notice on Hugh of Poitiers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Notitia
 NOTITIA(FABRIC., Biblioth. med. et inf. Lat. III, 297)

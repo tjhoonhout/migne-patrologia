@@ -1,17 +1,17 @@
 ---
-id: pl.138.6620
-sigla: pl.138.admonition-on-an-ancient-collection-of-canons
+id: pl.138.6620.la
+work: pl.138.6620
 title: "Admonition on an Ancient Collection of Canons"
-work: "Admonition on an Ancient Collection of Canons"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6620.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Admonition on an Ancient Collection of Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Monitum
 DE SEQUENTE COLLECTIONE CANONICA MAII MONITUM.( Spicilegium Romanum, tom. VI, pag. 397.)

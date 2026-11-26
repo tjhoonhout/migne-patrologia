@@ -1,25 +1,24 @@
 ---
-id: pl.219.4066
-sigla: pl.219.index-on-the-sacraments-in-general
+id: pl.219.4066.la
+work: pl.219.4066
 title: "Index on the sacraments in general"
-work: "Index on the sacraments in general"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0838"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–838"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4066.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the sacraments in general
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0838  
-
+**Columns**: 219–838  
 [219] {#pl.219.219}
 Index de sacramentis in genere
 XCV. INDEX DE SACRAMENTIS IN GENERE. IN QUO VICISSIM AGITUR DE NOTIONE SACRAMENTORUM TUM VETERIS TUM NOVAE LEGIS, DE ILLORUM INSTUTIONE ET NUMERO, MATERIA ET FORMA, VIRTUTE, MINISTRO ET SUBJECTO, ETC. PRAETEREA ENUMERANTUR LIBRI DE SACRAMENTIS TRACTANTES.
@@ -35,11 +34,11 @@ Quidam ex Judaeis fideles contendebant eos, qui credebant in Christum, sine vete
 ### III.-- Sacramenta novae legis.--De eorum praestantia, differentia, etc.
 
 
-[0836] {#pl.219.0836}
+[836] {#pl.219.836}
 III.-- Sacramenta novae legis.--De eorum praestantia, differentia, etc.
 
 
-[0837] {#pl.219.0837}
+[837] {#pl.219.837}
 Sacramenta Christianorum diviniora et priora esse quam Judaeorum, S. Ambros., XVI, 420 Sacramentorum novae legis praestantia, S. August., XXXII, 200 . Discrimen inter sacramenta veteris et novi Testamenti, id, XXXVI, 931; XLIII, 289 . Sacramenta nova virtute majora, utilitate meliora, actu faciliora, numero pauciora sunt quam antiqua, id., XLII, 355 . Inter sacramenta veteris legis et novae, quae differentia, Hervaeus Burgid., CLXXI, 1597. Quomodo differant sacramenta veteris et novae Legis, Magister Bandinus, CXCII, 1091 . Petrus Pictav., CCXI, 1229 . Quod tria genera sunt sacramentorum, Hugo de S. Victore, CLXXVI, 327 .
 
 ### IV.-- Sacramentorum novae legis institutio, numerus, etc.
@@ -57,7 +56,7 @@ Sacramenta nova virtute majora, utilitate meliora, S. August., XLII, 355 . Sacra
 ### VII.-- De ministro sacramentorum.
 
 
-[0838] {#pl.219.0838}
+[838] {#pl.219.838}
 VII.-- De ministro sacramentorum.
 Sacramenta gratiae dat Deus etiam per malos, gratiam vero ipsam non nisi per se ipsum vel per sanctos suos, S. August., XLIII, 191 . Sacramentorum vi peccata dimittuntur, non meritis ministrorum, ibid., 156 . Sacramenta apud haereticos, id., XXXVIII, 463 ; XLIII, 179 . De sacramentis per improbos administratis, S. Petrus Damian., CXLV, 523 ; S Anselm. Lucens., CXLIX, 521, 522. Sacramentorum quorum, qui ministri, S. Bruno Carthus., CLIII, 128 . Merita ministrorum nihil conferunt sacramentorum validitati, Radulph. Ardens, CLV, 1682 . Quod improbitas ministri non impedit veritatem sacramenti, Marbodus Redonens., CLXXI, 1472 . Licet sacramenta mali ministrent, remissionem peccatorum non praestant, Gratian., CLXXXVII, 499 . Quod presbyterum quemque sacramenta Dominica scire oporteat, Petrus Blesens., CCVII, 1150 . Qui sacramentorum Ecclesiae nescius est, ipsius administratione dignus non est, Gilbertus abbas S. Mariae, CLVI, 901 .
 

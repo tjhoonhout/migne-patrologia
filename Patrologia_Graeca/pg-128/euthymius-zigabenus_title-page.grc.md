@@ -1,17 +1,17 @@
 ---
-id: pg.128.2437
-sigla: pg.128.title-page
+id: pg.128.2437.grc
+work: pg.128.2437
 title: "Title Page"
-work: "Title Page"
 creator: "Euthymius Zigabenus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 128"
+authority-type: father
+edition: "PG 128"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2437.xml)"
 status: current
-anchors: "sigla.reference — {#pg.128.colN}"
+anchors: "migne-column — {#pg.128.colN}"
 ---
 
 # Title Page
@@ -19,12 +19,9 @@ anchors: "sigla.reference — {#pg.128.colN}"
 **Author**: Euthymius Zigabenus  
 **Series**: PG 128  
 **Columns**: 5–7  
-
 [5] {#pg.128.5}
 
-### ΕΥΘΥΜΙΟΥ
-ΤΟΥ ΖΙΓΑΒΗΝΟΥ
-ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
+### ΕΥΘΥΜΙΟΥ ΤΟΥ ΖΙΓΑΒΗΝΟΥ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
 
 
 [7] {#pg.128.7}

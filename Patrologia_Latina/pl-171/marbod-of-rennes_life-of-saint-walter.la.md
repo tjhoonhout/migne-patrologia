@@ -1,17 +1,17 @@
 ---
-id: pl.171.6728
-sigla: pl.171.life-of-saint-walter
+id: pl.171.6728.la
+work: pl.171.6728
 title: "Life of Saint Walter"
-work: "Life of Saint Walter"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6728.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Life of Saint Walter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Vita S. Gualterii
 VITA SANCTI GUALTERII SEU GAUTERII ABBATIS ET CANONICI STIRPENSIS IN DIOECESI GALLIARUM LEMOVICENSI. AUCTORE MARBODO Andegavensi archidiacono, postea episcopo Redonensi in Britannia Armorica.( Acta Sanctorum Bolland., Maii tom. II, die 11, pag. 701.)
@@ -120,5 +119,5 @@ CAPUT III. Stirpensis rectoratus et reliqua gesta cum pia morte.
 17. Nunc ad ejus transitum veniamus. Jam bonus miles in tabernaculo Domini usque ad senectutem habitaverat, ingressusque sine macula, et operatus justitiam, dignus erat accipere missionem, et requiescere in monte sancto ejus. Correptus ergo febribus exoptatis, sensit Domini eum pulsantis adventum; convocatisque discipulis, imminentem eis sui obitus diem laetus praedixit. Consolatusque moerentes et ad meliora cohortans, ut et moriendi ordinem demonstraret, quibus vivendi formam tradiderat, induci primum presbyteros ad sacram sibi unctionem fieri postulavit. Deinde percepta cum summa cordis et corporis humilitate eucharistia, exutus linea, cilicium, quo semper ad carnem utebatur, aperuit; cujus facti ratio, cum a circumstantibus quaereretur: « Nudus, inquit, cum nudo debet luctari, ne habeat unde possit teneri. » Sic in ecclesiam a fratribus deportatus, et ante altare matris Domini depositus, exitum suum in cinere et cilicio, erectis ad Dominum mentis oculis, expectabat. Flebant cum silentio qui aderant, et orabant, et in auribus ejus, ut jusserat, sacra lectio resonabat. Cumque lector ad extremam libri clausulam pervenisset, qua dicitur: « Finem loquendi omnes pariter audiamus, Dominum time et mandata ejus observa, hoc est enim omnis homo (Eccle. XII, 13) , » congruo satis eventu, cum fine loquendi, vir sanctus finem fecit vivendi: perrexitque 10 ad Dominum, quem vere timuerat, cujusque mandata observaverat, ad quod procul dubio omnem hominem constat esse creatum. Sed quanto putamus lectionis et orationis studio vivens inhaeserat, a quo nec moriens potuit abstinere? aut quando a praedicatione cessavit, qui et in exitu aedificatorias sententias proferebat? Corpus ejus cum magna populorum frequentia in eadem ecclesia honorifice sepultum est, ubi usque hodie requiescit: ad cujus sepulcrum multa fiunt miracula, multa fideliter petentes accipiunt beneficia, praestante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat per omnia saecula saeculorum.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Taurio fluviolus in Lemovicibus ortus, Vigennae ibidem aeque adhuc tenui, sesquileuca supra ipsam urbem Lemovicensem jungitur. Hunc quatuor pontibus instratum tabulae exhibent; videant autem regionis periti, qua parte sic stagnet ut longissimo ponte opus habeat, qualis hic describitur. Hic videtur esse Hervaeus Thesaurarius S. Martini, qui ecclesiam S. Martini, quam S. Perpetuus aedificaverat, anno 903 combustam reaedificavit, uti diximus ad Vitam S. Perpetui episcopi Turonensis 8 Aprilis, num. 4. Videtur Doratensis Ecclesia dici in supra allegata Vita B. Israelis, cujus ibi dicitur discipulus fuisse et canonicus Doratensis. Notatur in Mappis geographicis, locus Dorat, haud procul a dextra ripa Vartampae, ubi hic Sevam amnem suscipit. Fortasse antiquitatis affectatione quadam, exoletum pridem nomen, nescio unde, assumpsit auctor. Scilicet a successore aliquo dicti B. Israelis. Habetur accuratissima regiminis Aurelianensis tabula: ubi ad rivi cujusdam confluxum in Vigennam notatur Confoulens vulgo dictus locus, ex Latino Confluentii nomine, una duntaxat leuca remotus a Stirpensi abbatia ad occasum. Anno 1038, ut ex obitu et annis regiminis constat. Hic est Victor secundus, qui sedit ab anno 1054 usque ad an. 1057. Haec potestas excommunicatos absolvendi aut pertinaces excommunicandi videtur extraordinaria ac plane personalis fuisse: non solum autem haec non transivit ad posteros; sed etiam pro ordinaria ipsis mota est quaestio, cujus meminit Ivo Carnotensis epistola 60 inscripta: Galterio, Stirpensis Ecclesiae praeposito: qui graviter ferebat, quod Lemovicensis episcopus interdixerit omnibus regularibus clericis et regimen parochiarum et confessionem poenitentium. Scripsit ista Ivo jam episcopus Carnotensis, consecratus ab Urbano anno 1091, id est 21 annis post mortem S. Gualterii, qui occasione dicti Galterii, perperam Galterus et Galterius scribitur. Verzelliacum, alias Vezeliacum in Burgundia: quomodo autem Eudo primus loci abbas illuc dicatur ab Aquensi territorio attulisse corpus sanctae, pio furto sublatum, anno 849 dicetur ad ejus diem 22 Julii. Anno 1070, 11 Maii, ut supra probatum.

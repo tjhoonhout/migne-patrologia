@@ -1,17 +1,17 @@
 ---
-id: pl.089.6626
-sigla: pl.89.preliminary-observations
+id: pl.089.6626.la
+work: pl.089.6626
 title: "Preliminary Observations"
-work: "Preliminary Observations"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6626.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Preliminary Observations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Observationes praeviae
 MAII OBSERVATIONES PRAEVIAE IN SUBSEQUENTIA POEMATA.

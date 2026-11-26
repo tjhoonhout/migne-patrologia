@@ -1,17 +1,17 @@
 ---
-id: pl.015.1096
-sigla: pl.15.catalogue-of-manuscript-and-printed-codices
+id: pl.015.1096.la
+work: pl.015.1096
 title: "Catalogue of Manuscript and Printed Codices"
-work: "Catalogue of Manuscript and Printed Codices"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15–2227"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1096.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Catalogue of Manuscript and Printed Codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: Uncertain author  
 **Series**: PL 15  
 **Columns**: 15–2227  
-
 [15] {#pl.15.15}
 Elenchus manuscriptorum necnon editorum codicum
 ELENCHUS MANUSCRIPTORUM NECNON EDITORUM CODICUM AD QUOS EXACTA ET CASTIGATA SUNT EA SANCTI AMBROSII OPERA QUAE IN HOC PRIMO TOMO COMPREHENDUNTUR.

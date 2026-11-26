@@ -1,17 +1,17 @@
 ---
-id: pl.114.5698
-sigla: pl.114.prophecy-of-ezekiel
+id: pl.114.5698.la
+work: pl.114.5698
 title: "Prophecy of Ezekiel"
-work: "Prophecy of Ezekiel"
 creator: "Jerome; Pope Gregory IV"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5698.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Prophecy of Ezekiel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Jerome; Pope Gregory IV  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Prophetia Ezechielis
 PROPHETIA EZECHIELIS.

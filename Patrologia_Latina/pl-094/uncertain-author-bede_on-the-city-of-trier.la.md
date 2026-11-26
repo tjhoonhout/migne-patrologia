@@ -1,17 +1,17 @@
 ---
-id: pl.094.2172
-sigla: pl.94.on-the-city-of-trier
+id: pl.094.2172.la
+work: pl.094.2172
 title: "On the City of Trier"
-work: "On the City of Trier"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2172.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # On the City of Trier
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 94  
 **Columns**: 94  
-
 [94] {#pl.94.94}
 De urbe Treverensium
 DE TREVERENSIUM URBE.

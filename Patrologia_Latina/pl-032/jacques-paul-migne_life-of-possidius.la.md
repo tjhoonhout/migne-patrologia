@@ -1,17 +1,17 @@
 ---
-id: pl.032.7036
-sigla: pl.32.life-of-possidius
+id: pl.032.7036.la
+work: pl.032.7036
 title: "Life of Possidius"
-work: "Life of Possidius"
 creator: "Jacques-Paul Migne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7036.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Life of Possidius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Jacques-Paul Migne  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Vita Possidii
 VITA POSSIDII.

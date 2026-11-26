@@ -1,17 +1,17 @@
 ---
-id: pl.147.3532
-sigla: pl.147.historical-notice-on-folcard-of-saint-bertin
+id: pl.147.3532.la
+work: pl.147.3532
 title: "Historical notice on Folcard of Saint-Bertin"
-work: "Historical notice on Folcard of Saint-Bertin"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3532.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Historical notice on Folcard of Saint-Bertin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: William Cave  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Notitia historica
 NOTITIA HISTORICA.(CAVE, Scriptorum ecclesiasticorum Historia litteraria, pag. 531.)

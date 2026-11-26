@@ -1,17 +1,17 @@
 ---
-id: pg.017.272
-sigla: pg.17.huets-origeniana-p-danielis-huetii-origeniana
+id: pg.017.272.grc
+work: pg.017.272
 title: "Huet's Origeniana (P. Danielis Huetii Origeniana)"
-work: "Huet's Origeniana (P. Danielis Huetii Origeniana)"
 creator: "Pierre-Daniel Huet"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 17"
+authority-type: father
+edition: "PG 17"
 columns: "633–1339"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/272.xml)"
 status: current
-anchors: "sigla.reference — {#pg.17.colN}"
+anchors: "migne-column — {#pg.17.colN}"
 ---
 
 # Huet's Origeniana (P. Danielis Huetii Origeniana)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.17.colN}"
 **Author**: Pierre-Daniel Huet  
 **Series**: PG 17  
 **Columns**: 633–1339  
-
 [633] {#pg.17.633}
 
 
@@ -195,7 +194,7 @@ tio, ubi vel de rerum creatione, vel de æterna Verbi generatione agitur? (88) A
 
 
 [747] {#pg.17.747}
-Σωτὴρ δὲ, ὡς ἔστιν εἰκὼν τοῦ Θεοῦ τοῦ ἀοράτου, οὕτως καὶ ἀγαθότητος αὐτοῦ εἰκών. Καὶ παντὸς δὲ τοῦ ὑποδεεστέρου ᾧ ἐφαρμόζεται ἡ Ἀγαθὸν, φωνὴ, ἄλλο σημαινόμενον ἔχει τὸ ἐπʼ αὐτοῦ λεγόμενον. Εἴπερ ὡς μὲν πρὸς τὸν Πατέρα εἰκών ἐστιν ἀγαθότητος · ὡς δὲ πρὸς τὰ λοιπὰ, ὅπερ ἡ τοῦ Πατρὸς ἀγαθότης εἰς αὐτόν · ἦ καὶ μᾶλλόν ἐστί τινα ἀναλογίαν προσεχῆ ἰδεῖν ἐπὶ ἀγαθότητος τοῦ Θεοῦ πρὸς τὸν Σωτῆρα ὄντα εἰκόνα τῆς ἀγαθότητος αὐτοῦ, ἤπερ ἐπὶ τοῦ Σωτῆρος πρὸς ἀγαθὸν ἄνθρωπον, καὶ ἀγαθὸν ἔργον, καὶ ἀγαθὸν δένδρον. Πλείων γὰρ ἡ ὑπεροχὴ  πρὸς τὰ ὑποδεέστερα ἀγαθὰ ἐν τῷ Σωτῆρι, καθό ἐστιν εἰκὼν τῆς ἀγαθότητος αὐτοῦ τοῦ Θεοῦ ὄντος ἀγαθοῦ πρὸς τὸν εἰπόντα Σωτῆρα · «Ὁ Πατὴρ ὁ πέμψας με μείζων μού ἐστιν. »
+Σωτὴρ δὲ, ὡς ἔστιν εἰκὼν τοῦ Θεοῦ τοῦ ἀοράτου, οὕτως καὶ ἀγαθότητος αὐτοῦ εἰκών. Καὶ παντὸς δὲ τοῦ ὑποδεεστέρου ᾧ ἐφαρμόζεται ἡ Ἀγαθὸν, φωνὴ, ἄλλο σημαινόμενον ἔχει τὸ ἐπʼ αὐτοῦ λεγόμενον. Εἴπερ ὡς μὲν πρὸς τὸν Πατέρα εἰκών ἐστιν ἀγαθότητος · ὡς δὲ πρὸς τὰ λοιπὰ, ὅπερ ἡ τοῦ Πατρὸς ἀγαθότης εἰς αὐτόν · ἦ καὶ μᾶλλόν ἐστί τινα ἀναλογίαν προσεχῆ ἰδεῖν ἐπὶ ἀγαθότητος τοῦ Θεοῦ πρὸς τὸν Σωτῆρα ὄντα εἰκόνα τῆς ἀγαθότητος αὐτοῦ, ἤπερ ἐπὶ τοῦ Σωτῆρος πρὸς ἀγαθὸν ἄνθρωπον, καὶ ἀγαθὸν ἔργον, καὶ ἀγαθὸν δένδρον. Πλείων γὰρ ἡ ὑπεροχὴ πρὸς τὰ ὑποδεέστερα ἀγαθὰ ἐν τῷ Σωτῆρι, καθό ἐστιν εἰκὼν τῆς ἀγαθότητος αὐτοῦ τοῦ Θεοῦ ὄντος ἀγαθοῦ πρὸς τὸν εἰπόντα Σωτῆρα · «Ὁ Πατὴρ ὁ πέμψας με μείζων μού ἐστιν. »
 
 
 [749] {#pg.17.749}

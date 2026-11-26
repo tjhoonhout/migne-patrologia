@@ -1,17 +1,17 @@
 ---
-id: pl.173.7633
-sigla: pl.173.rhythm-on-the-last-days
+id: pl.173.7633.la
+work: pl.173.7633
 title: "Rhythm on the Last Days"
-work: "Rhythm on the Last Days"
 creator: "Peter the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7633.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Rhythm on the Last Days
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Peter the Deacon  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Rythmus de novissimis diebus
 RHYTHMUS PETRI DIACONI DE NOVISSIMIS DIEBUS .(D. Luigi TOSTI Storia della Badia di Monte Cassino, t. II, p. 119, ex codice ms. 361.)
@@ -56,5 +55,5 @@ Protege, libera Petrum Ab Averni principe, Quem laxatum, quem solutum Johannes p
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Con questi versi il monaco acutamente ritrae le tristizie del suo tempo, ed a quanto pare, potrebbe conghietturarsi, questi versi essere stati scritti mentre la Chiesa ero tribolata dallo scisma di Anacleto, e forse dopo la riconciliazione de' monaci scismatici, tra i quali Pietro, con papa Innocenzo.

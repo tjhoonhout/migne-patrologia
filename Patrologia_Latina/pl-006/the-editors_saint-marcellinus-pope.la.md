@@ -1,25 +1,24 @@
 ---
-id: pl.006.4459
-sigla: pl.6.saint-marcellinus-pope
+id: pl.006.4459.la
+work: pl.006.4459
 title: "Saint Marcellinus, Pope"
-work: "Saint Marcellinus, Pope"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
-columns: "6–0019B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 6"
+columns: "6–19B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4459.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Saint Marcellinus, Pope
 
 **Author**: The Editors  
 **Series**: PL 6  
-**Columns**: 6–0019B  
-
+**Columns**: 6–19B  
 [6] {#pl.6.6}
 Sanctus Marcellinus Papa
 SANCTUS MARCELLINUS PAPA.
@@ -31,11 +30,11 @@ Eusebius hunc papam annis novem Ecclesiam gubernasse tradit, atque ejus mortem i
 1. Marcellinum idolis thus obtulisse ac sacros libros tradidisse, jam ab Augustini aevo fama erat. Ejus auctores suspicatur is sanctus Doctor recentiores Donatistas. Ac primo quidem figmenti hujus falsitatem, lib. de unico Baptismo, contra Petilianum, cap. 16, n. 27, inde probat, quia nullo teste, nulla monimenti cujusquam firmitate fulciatur. « Quid ergo, inquit, opus est ut episcoporum romanae Ecclesiae, quos incredibilibus calumniis insectatus est (Petilianus), objecta ab eo crimina diluamus? Marcellinus et presbyteri ejus Melchiades, Marcellus et Silvester traditionis codicum divinorum et thurificationis ab eo crimine arguuntur: sed numquid in eo etiam convincuntur, aut convicti aliqua documentorum firmitate monstrantur? Ipse sceleratos et sacrilegos fuisse dicit: ego innocentes fuisse respondeo. Quid laborem probare defensionem meam, cum ille nec tenuiter probare conatus sit accusationem suam? » Ex quibus Augustini verbis cuique exploratum est, idem crimen non in Marcellinum solum, sed etiam in presbyteros ejus Marcellum, Melchiadem et Silvestrum, qui ipsi postea successerunt, fuisse intentum. Si ergo illi omnino insontes atque hujus sceleris puri; neque magis reus videri debet Marcellinus. Et hoc quidem nobis indubitatum erit, ubi calumniae hujus causam et originem perspectam habuerimus.
 
 
-[0010A] {#pl.6.0010a}
+[10A] {#pl.6.10a}
 2. Hanc prodit subinde Augustinus, cum fabulam illam ideo a recentioribus Donatistis excogitatam fuisse innuit, ut judicii, quo a Melchiade damnat fuerant, invidiam declinarent. Sed quid opus erat eis una cum Melchiade Marcellinum pontificem, necnon Marcellum et Silvestrum presbyteros infamare? Nimirum ut probabilior fieret ipsorum calumnia. Quocirca excogitandum eis fuit tempus quo thuris oblatio et sacrorum codicum traditio in Urbe exigebatur, simulque fingendum eos, qui in clero romano tum eminebant, in eamdem impietatem fuisse abductos. Nam si de uno Melchiade hoc pervulgassent, quis crederet tantum crimen inultum relinqui potuisse? At credibilior fit haec impunitas, cum et ipse, cujus erat punire, et qui proxime post ipsum praesunt, ejusdem sceleris conscii fiunt. Augustinus vero loco citato novos Donatistas mendacii firma illa ratione convincit, quod majores illorum, seu ante, seu post Melchiadis judicium, de illo crimine ne cogitarint quidem. « De quo, inquit, judicio cum majores istorum importunissima pervicacia memorato imperatori (Constantino) quererentur, quod non plene nec recte fuerit examinatum atque depromptum, nihil de Melchiadis traditione vel thurificatione dixerunt. Ad cujus audientiam neo venire utique debuerunt, hoc potius ante suggerentes imperatori, aut ut suggereretur instantes, quod apud traditorem codicum divinorum et idolorum sacrificiis inquinatum causam suam agere non deberent. Cum hoc ergo nec ante suggesserint, nec postea quam contra eos pro Caeciliano judicatum est, saltem victi et irati objiciendum putarint; quid nunc inanes tam sero connectunt calumnias: » Quis etiam sibi persuadeat tam publicum crimen ad Petiliani usque tempora ignotum atque sepultum permansisse, aut si non latuerit, tres presbyteros tanti criminis reos in primam Ecclesiae sedem, nullo reclamante, assumi, et christianissimi principis fidem ac benevolentiam conciliare sibi potuisse? Fide dignior est Theodoretus, qui, lib. I Hist. Eccl., c. 3, « Marcellinum in persecutione inclaruisse » testatur: « Μαρκελλῖνον τὸν ἐν τῶ διωγμῶ διαπρέψαντα; » quod ita interpretari licet, ut is persecutionis tempore digne et laudabiliter se gesserit, vel etiam ut ipse persecutionem fortiter perpessus, magnam sui nominis existimationem reliquerit.
 
 
-[0011B] {#pl.6.0011b}
+[11B] {#pl.6.11b}
 3. Hinc funditus ruunt Sinuessani concilii acta, quibus, praeter rudem eorum et impolitam locutionem, multa absurda, quaedam secum pugnantia, alia cum dictis Petiliani, qui Marcellum, Melchiadem et Silvestrum thurificasse objectabat, non consentientia, necnon putidum atque iteratum summi pontificis, qui et mox martyrio coronandus ponitur, mendacium, et alia hujusmodi quam plura omnem adimunt auctoritatem. Hujus tamen concilii acta, quae cum supposititiis Silvestri et Xysti gestis in uno eodemque perantiquo codice Colbertino Langobardicis litteris exarato exhibentur, et, ut ex cognatione atque consensione styli judicare licet, eumdem habere videntur parentem, ad veterum exemplarium fidem, quae in novissimis conciliorum editionibus minime servata est, infra recudemus, necnon et duas epistolas, quas Isidorus Mercator Marcellino supposuit.
 
 ### III.-- Vulgatae synodi Suessanae seu Sinuessanae de Marcellino papa gesta.
@@ -43,101 +42,101 @@ Eusebius hunc papam annis novem Ecclesiam gubernasse tradit, atque ejus mortem i
 I. Urbani et Marcellini altercatio. --1. Diocletiano et Maximiano Augustis, cum multi in vita sua mentis suae aspersu vacillitate mentiebantur origine dicentes, quod deorum superstitio vanitatis super sex sentirent, et ad sacrificandum eodem tempore multi inducerentur per pecuniam, ut thurificarent diis: Marcellino itaque urbis Romae episcopo venit quidam nomine Urbanus, qui erat pontifex Capitolii, et repletus multitudine malitiae coepit cum eo habere altercationem de thurificando diis; et dicens ad Marcellinum urbis Romae episcopum: « Si Christus vester, quem dicitis natum de virgine Maria, quid apud semetipsum prima luce missi Magi ab Herode obtulerunt ei munera? quae? aurum, thus et myrrham, id ut scirent sacerdotes, per quid placarent hunc, quem dicitis resurrexisse et sedere super. » Dicit ei Marcellinus episcopus: « Non obtulerunt ei, ut sacrificarent vanitati; sed ideo, ut Deum ac Dominum altissimum eum, quem negabant, ostenderent. » Urbanus ad eadem respondit, dicens: « Una nocte simul adstemus ante domnos imperatores invictissimos Diocletianum et Maximianum atque clementissimos principes, et dabo tibi quaestionem de thurificando. »
 
 
-[0012B] {#pl.6.0012b}
+[12B] {#pl.6.12b}
 2. Venientes autem die, quod dicunt Vulcanibus, dicit ei Urbanus: « Faciamus hinc et inde duas chartulas, quasi incrementa petitionum, et afferamus clementissimis principibus. » Fecerunt ambo simul, sicut dixerat Urbanus, et venientes ad sacratissimos principes offerebant eis. Marcellinus itaque, urbis Romae episcopus, fidem servans, Christum praedicans, dicit ad principes: « Quid mihi et vobis, principes terribiles universo mundo, quoniam vana est superstitio thurificandi? » Dicit autem Urbanus: « Loquere ad nos ac contra pontifices clementissimi atque invictissimi (clementissimos atque invictissimos) principes, quoniam deum Jovem et invictum Herculem corporei fabricantur, et Jovem quem dicimus coelum, terram mareque simul cum Saturno menstruantem? Quare ergo hoc Marcellinus pontifex sicut et ego non thurificat majestatibus? » Dicit itaque Diocletianus: « Non exsecrare hominem hunc, quoniam nostrae clementiae non difficultat, exhibet inflammari; sed ejus consilium accipiamus utrumque (uterque), quoniam non probavimus nostrae serenitati esse obscurum, nec contra deos immortales dare sententiam. » Romanus itaque et Alexander secreto dixerunt Diocletiano: « Si hunc, domine atque invictissime princeps, consilio tenueris blandimentis, omnem urbanam plebem habebis in unitate conservare, et gentes per sacrificia fidelissima objurgare. »
 
 
-[0012C] {#pl.6.0012c}
+[12C] {#pl.6.12c}
 2 II. De thurificatione Marcellini. --3. Dicit autem Diocletianus ad Marcellinum, episcopum urbis Romae: « Video prudentiam tuam, quoniam magna est, ut nostra sit amicitia, quae diis et universo mundo sit ( forte fuit) inimica. Veni itaque, et loquentiam tuam nostro facias incrementum favori. » Veniens autem ad templum Vestianum et ad Isidem, introduxit episcopum. Qui dum introissent, erant cum eo duo diaconi Gaius et Innocentius, et tres presbyteri Urbanus, Castorius et Juvenalis. Dum vidissent eum introeuntem, non tamen mittentem et thurificantem, fugerunt hi omnes ad compresbyteros, et invenerunt eos in Vaticano palatii Neroniani, et dixerunt rem quam gestam vidissent. Euntes autem multi Christiani penus veritatis exemplum abierunt, et viderunt eum mittentem et thurificantem, et factum amicum principum. Qui abierunt ab eo, ut testimonium veritatis exhiberent, isti sunt: Bonosus, Maximus, Carpilio, Cyprianus, Olympius, Priscus, Hercules, Androphemus, Benenatus, Epiphanius, Crispinus, Victor, Theodolus, Alexander, Romanus, Bajulus, Quiriacus, Theodolus, Caritosus, Omitazio, Honoratus, Crescentio, Maximus, Probinus, Urbicus, Concordius, Neapolus, Refrigerius, Sebastianus, Calpurnius, Julianus, Epiphorus, Crispianus, Habetdeum, Crescens, Rapula, Cyprianus, Abeulius, Exquiro, Orphitus, Venerius, Carpulianus, Constantius, Ursus, Valentinianus, Priscus, Severus, Probius, Faustus, Antonius, Quirillus, Albulus, Pulsanor, Homobonus, Caritto, Tespias, Marinus, Fabius, Crispinianus, Herculentius, Petrus, Nonnosus, Honestulus, Auriclianus, Impeditus, Furinus, Domitianus, Agapitus, Himulus, Capillatus, Nepotianus, Concordius, Bonifacius, Reparatus, Jugundinus, Auxentius, Cyprius, Bonushomo, Corporalis, Sallustius, Origanus, Venerosus, Abundius, Tinulus, Major. Hi omnes electi sunt viri libra occidua, qui testimonium perhibent videntes eum Marcellinum thurificasse.
 
 
-[0013C] {#pl.6.0013c}
+[13C] {#pl.6.13c}
 3 III. De synodo in qua Marcellinus thurificasse se negat. --4. Factus itaque synodus, non tamen collecti sunt in integro sacerdotes, quia curriculus urgebatur persecutionis. Veniens autem episcopus Marcellinus, negabat se thurificasse. Nam dixit et hoc, sententiam proposuit, quia dimiserunt eum qui cum eo esse videbantur in eodem loco presbyteri Urbanus, Castorius et Juvenalis, et diacones Gaius et Innocentius. Synodus autem universus hoc dixerunt cuncto judicio: « Tu enim eris judex; ex te enim damnaberis, et ex te justificaberis: tamen nostrae praesentiae. Illud vero dum veneris ad judicium tuum, ex te damnaberis, et ex te justificaberis; tu enim judex, tu reus. Presbyteri autem vel diacones, quoniam pontificem qui eos creavit in ordine presbyterii vel diaconatus honore, et dimiserunt aream, et evacuaverunt horreum, ad probandum, amisso ordine, intrent examen, quoniam evacuaverunt horreum. Debuit enim pontifex mori cum quinque ( supple , potius) quam vivat suo judicio condemnatus. » Introivit autem universus synodus in crypta Cleopatriense in civitate Sessuana ( ms. Sensuana), et quia non multitudo referebatur in crypta, synodi quinquageni introibant.
 
 
-[0014A] {#pl.6.0014a}
+[14A] {#pl.6.14a}
 4 IV. Damnantur Urbanus, Castorius ac socii. --5. Prima autem die synodi introierunt hi damnantes Urbanum, Castorium et Juvenalem presbyteros, et diaconos Gaium et Innocentium. Hi sunt qui introierunt episcopi, audientes, non tamen judicantes pontificem, Petrus, Castorius, Habetdeum, Castinus, Victor, Felicianus, Parterius, Majorinus, Castalius, Laurentius, Paulus, Bonosus, Felix, Firminus, Spesindeo, Tranquillinus, Anastasius, Castinus, Victor, Beneservandus, Joannes, Epiphanius, Castus, Yacinthus, Herculanus, Sabinus, Orfitus, Gaudiosus, Reparatus, Amplexus, Cyprus, Fortunatus, Quadratianus, Sebastianus, Cyprianus, Pascasius, Innocens, Valerius, Servulus, Cerasianus, Constantius, Quintilianus, Montanus, Catellus, Polycarpus, Athanasius, Hermias, Nepotianus, Petrus, Aristonicius. Hi introeuntes in crypta propter metum augustorum, uno ore quasi triceni, uno die ejus consilio judicantes, et damnaverunt Urbanum, Castorium et Juvenalem presbyteros, et diaconos Gaium et Innocentium, qui evacuaverunt horreum, et dimiserunt aream apertam, ut introiret immundus, et comederet triticum. Ipsos etiam damnaverunt.
 
 
-[0014C] {#pl.6.0014c}
+[14C] {#pl.6.14c}
 6. Et judicabant, non tamen judicabant pontificem: quia hoc ex uno ore erant conroborati, ut intra hos LXXII testimonia ipse judex, ipse reus, ipse semetipsum ea ( f. in) praesentia eorum innocentem se servaret, et infidelem se damnaret; quoniam in LXXII libra occidua reparationem resurgit annus. Hanc itaque gesta miraculum, ut introiret de testimonia talis unius uxoris, filios habens, sicut et hic qui habet uxorem et filios, adulteravit super uxorem, et dedit uxori repudium. Et introierunt alii decem et alii tres dicentes: « Nos te vidimus mittentem et thurificantem Herculi, Jovi et Patusino. » Dicit autem Marcellinus: « Quo die? » Respondit unus corum, et dixit: « Quo die excidisti (exuisti) purpuram, et induisti coccum, et gaudebat super te Diocletianus, eo quod satis paulo ante negabas, et ante ejus tribunal thurificabas. » Athanasius episcopus dixit: « Ita sunt quae testantur isti? » Et respondit Petrus episcopus, et dixit: « Loquere et pontifex ( f. tu pontifex), et judica causam tuam. » Et subscripserunt quinquaginta episcopi qui supradicti sunt in quatuordecim viros, qui ex uno ore loquebantur de duo et septuaginta, et firmabant judicium.
 
 
-[0015B] {#pl.6.0015b}
+[15B] {#pl.6.15b}
 V. Presbyteri Rom. damnationem Castorii et sociorum ratam habent. Marcellini causam discutiunt alii quinquaginta episcopi. --7. Alia autem die venerunt tres et viginti presbyteri urbis Romae, et in eorum judicio Urbani, Castorii et Juvenalis presbyterorum, et Gaii et Innocentii diaconorum damnationem integram perspexerunt, ipsi de suo ordine justitiam tenuerunt dicentes: « Amisso ordine negent se esse horumque socii Ecclesiae. »
 8. Venientes autem post secundum diem post damnationem presbyterorum Urbani, Castorii et Juvenalis, Gaii et Innocentii diaconorum, venerunt alii quinquaginta episcopi, et introierunt in crypta, ut tertia pars synodi compleretur. Et dum ingressi fuissent in crypta propter tempestatem temporis, introivit et Marcellinus urbis episcopus, cum adhuc itaque nomen tenens episcopatus, nondum enim fuerat damnatus, nisi numerus secundum ordinem synodi librae ( Colb. ms. libra) probaret exemplum. Introivit autem Castinus, Bonus, Quiriacus, Dominicus, Alexander, Venerosus, Felix, Joannes, Crispus, Deusdedit, Honestatus, Majorianus, Vita, Carpurianus, Anastasius, Petrus, Crescentio, Domninus, Ursus, Agatho, Honestatus, Marcus, Urbanus, Valentinus, Sallustius, Crescens, Firminus, Spectator, Sebastianus, Ultius, Benenatus, Tristator, Servus, Marcus, Montanus, Asterius, Anthimus, Placentianus, Ambrosius, Quirillus, Andreas, Philippus, Magnus, Exsuperantius, Adrianus, Petrus, Gorgonius, Simplex, Victor, Venerosus. Introibant autem in crypta.
 
 
-[0016A] {#pl.6.0016a}
+[16A] {#pl.6.16a}
 5 VI. Suo eum judicio permittunt, et quinque clericorum damnationem approbant. --9. Respondit Anastasius et Anthimus episcopi, et dixerunt: « Tuo ore judica causam, non nostro judicio; solve conditionem. » Respondens autem Sebastianus episcopus dixit: « Noli in nostro judicio, sed collige in sinu tuo causam tuam, et introduc testes, ut testificentur veritatem: quoniam ex te justificaberis, et ex ore tuo condemnaberis; quoniam recte anticipantes nostri et coepiscopi damnaverunt, sicut et nostro ore petimus uno consorti judicio damnari, Urbanum, Castorium et Juvenalem presbyteros, Gaium et Innocentium diaconos: quia heri ex spelunca fregerunt (fugerunt), et tepefactum hi dimiserunt, amisso ordine, intrent examen: quoniam omnes tegulae, dicit Petrus episcopus, dum tultae fuerunt de fornace, jam coctae iterum coquuntur sole, et pluviae in eodem probantur, ut sint super habitaculis hominum.
 
 
-[0016C] {#pl.6.0016c}
+[16C] {#pl.6.16c}
 6 VII. Marcellinum thurificasse probatur. Superinducuntur quatuor et quadraginta novi Testes. Ipse se damnat Marcellinus. --10. Mora autem non faciente ( f. patiente), ut in damnationem eorum interdictorum subscriberent hi quinquaginta episcopi, ut, amisso ordine, introirent in synodum, ecce introierunt et quatuordecim testes, qui dicebant se Marcellinum vidisse thurificantem. Respondit unus episcopus nomine Sallustius: « Dicite coram veritatem. » Respondit Petrus, et dixit ad Marcellinum episcopum: « Jam audi, pontifex, et judica causam tuam: quoniam ex ore tuo justificaberis, et ex ore tuo condemnaberis: quoniam omnia membra sana esse non possunt, si caput maestavit. » Respondit Marcellinus, et dixit voce clara: « Non diis sacrificavi, sed tantum grana levatis manibus pruna combussi. » Levaverunt se omnes quinquaginta praesules episcopi, dicentes ad quatuordecim testimonia: « Quid vidistis hunc facientem? quod ex ore suo testatur quasi uno ore dicentes. » Et subscripserunt omnes quinquaginta in quinque testimonia quatuordecim virorum: ita ut octo et viginti complerentur cum anticipatis. Unus autem de episcopis, nomine Quirinus, dixit: « Infudisti cor tuum, pontifex, malitia, quod decem et octo annis sic caveras castitate; praesul vulnerasti universa membra tua: propterea ego non recedam de omni introitu synodi: omne purpureum cor tuum. »
 
 
-[0017B] {#pl.6.0017b}
+[17B] {#pl.6.17b}
 11. Alia autem die constituerunt hi ducenti episcopi, ut quasi et ipsi introirent quinquageni in synodum. Et facta collocutione in uno cum hos anticipantes centum sederunt in eadem civitate omnes ex uno examen trecenti, et alligaverunt et damnaverunt hos, Urbanum, Castorium et Juvenalem presbyteros, Gaium et Innocentium diaconos. Respondit Sebastianus episcopus: « Hoc tribunal nostro sermone, nostro chirographo, nostro eloquio, nostro auxilio, nostra constantia et veritate fixa et praeclara dispositione auditionis exhibemus legamen. Non enim nostro ore justificaberis, aut nostro ore condemnaberis, quoniam sue tunicam tuam in te, quam paulo non induebas sutam, modo excisam sue ex corde tuo et ex manibus tuis, involvere in peccato tuo, Marcelline, expontifex Romae. » Respondit Urbanus episcopus ad Sebastianum episcopum et dixit: « Introducantur testes viri viriliter numero quatuor et quadraginta ut libra occidua compleatur a multis, quod a multis fabricatum est. » Et introierunt testes Tranquillinus, Priscus, Bonus, Servulus, Cyprianus, Petrus, Quadratianus, Aresto, Tespius, Quadrus, Epiphorus, Maximus, Gordianus, Gaudiosus, Saturninus, Urbanus, Reparatus, Priscus, Venerosus, Romanus, Exsuperius, Crispianus, Barbarus, Leo, Forianus, Bacauda, Ambrosius, Terula, Johannes, Jubentius, Proculus, Octavianus, Romanus, Valerius, Iacinthus, Mellicianus, Petrus, Claudius, Exper, Probus, Nicorus, Probatianus, Ursinus, Urbatianus.
 
 
-[0018A] {#pl.6.0018a}
+[18A] {#pl.6.18a}
 12. Singulis autem adstantibus in gremio trecentorum episcoporum et triginta presbyterorum Romanorum, et viginti octo supradicti testes, ut libra compleretur: quoniam duodecim unciae in libra probabitur sensus, et in septuaginta duobus comparatus damnabitur praesul. Respondit Quiriacus episcopus, et dixit ad Marcellinum: « Non cognoscis universum velamen cordis tui (Vid. acta de purgatione, Xyst. III, n. 4) : judica enim causam tuam, et lacera, macera macerationem tuam. Non ex nobis judicaberis: tuo enim pontificio condemnaberis, et nostro testimonio explicaveris metas: quoniam nos in condemnationem nihil opponimus causale, nihil defendimus: sed damnamus hos, qui evacuaverunt templum, et dimiserunt fabricam manu de super constructam, ut introirent lupi, et facerent speluncas, et comederent agnos immaculatos, et eos qui ex vetere ad novum venerant, inveterarent. Te enim non condemnamus, quoniam ex ore [tuo justificaberis, et ex ore tuo condemnaberis. » Marcellinus autem in conspectu synodi] cecidit in terra. Ibi autem jacens, et ibi eo mora faciente, damnaverunt. Synodus autem et presbyteri triginta 7 voce clara chirographum firmaverunt super Urbanum, Castorium et Juvenalem presbyteros hi: Humanus, Capuanus, Castorius, Innocentius, Audax, Homobonus, Petrus, Quiriacus, Herculanus, Serenus, Johannes, Nepotianus, Cyprianus, Corporanus, Eusebius, Castinus, Victor, Matthaeus, Spesindeo, Virus, Vincomalus, Collecticius, Valentinus, Priscillianus, Julianus, Lucianus, Castorius; et diacones isti: Hermes, Xystus, Petrus. Subscripserunt autem in damnationem horum quinque Urbani, Castorii et Juvenalis presbyterorum, et Gaii et Innocentii diaconorum.
 
 
-[0019A] {#pl.6.0019a}
+[19A] {#pl.6.19a}
 13. In sinu autem trecentorum episcoporum caput cinere convolutus Marcellinus episcopus Urbis voce clara clamans dicebat: Peccavi coram vobis, et non possum in ordine esse sacerdotum: quoniam avarus me corrupit (corrupi) auro. Subscripserunt autem in ejus damnationem, et damnaverunt eum extra civitatem. Sacerdos nomine Helciadis episcopus subscripsit primus in ejus damnationem, non tantum tempore quod exigebat ordo, sed etiam futuri temporis. Quod etiam et ipse voce clara dicebat: « Juste ore suo condemnatus est, et ore suo anathema suscepit maranata: quoniam ore suo condemnatus est. Nemo enim umquam judicavit pontificem, nec praesul sacerdotem suum: quoniam prima sedes non judicabitur a quoquam. » Hoc autem audito, Diocletianus, dum esset in bello Persarum, audivit quod trecenti episcopi et triginta presbyteri et tres diacones in condemnationem convenirent. Dum subscripsissent omnes, ipse omnium primus manu sua propria Marcellinus conclusit in suum anathema, anathemati subscribens. Iratus autem Diocletianus in eamdem civitatem misit, et multos episcopos ad martyrii coronam traxit. Factum est autem nihil aliud, dum primo damnati fuissent tres presbyteri et duo diacones damnati. Damnatus autem et Marcellinus episcopus suo judicio X Kalendas Septembris Diocletiano VIII et Maximiano VII.
 
 
-[6] {#pl.6.6}
+[6] {#pl.6.6.2}
 Col. 142, lin. 27, lamie, lege Lamiae. Col. 148, lin. 31, Appolinis, lege Apollinis. Col. 154, lin. 29, Isae, lege Isaac. Col. 184, lin. 7, tranferunt, lege transferunt. Col. 326, lin. 49, Brasiehii, lege Brasichelli. Col. 344, lin. 8, simulacrum, lege simulacrorum. Col. 574, lin. 53, ather, lege aether. Col. 900, lin. 8, ubique, lege ibique. Appendixes to these documents may be found in PL 7.
 
 
-[0011D] {#pl.6.0011d}
+[11D] {#pl.6.11d}
 [Annotationes to text block I] I.-- Super sex sentirent. Unus e mss., Adspersi mentis suae vacillitate mentiebantur, origine dicentes, quod deorum superstitio vanitatis super se sentirent. Horum autem gestorum corrector hunc locum sic emendare conatus est: Mentis suae facilitate aspersi, deorum mentiebantur originem, dicentes quod de eorum superstitione vanissima sentirent. Nonne legi posset . . . . . dicentes quod deorum superstitionem vanitatis expertem esse sentirent?
 
 
-[0012D] {#pl.6.0012d}
+[12D] {#pl.6.12d}
 Adstemus. Notandum illud, quo altercationis Urbanum inter et Marcellinum initae arbitri deliguntur Diocletianus et Maximianus.
 Difficultat. Hoc est, non resistit, dedecet excandescere: horum autem corrector sic restituit: quoniam nullam nobis difficultatem exhibet qua offendamur: ex quo quanta sibi in verbis ac sententiis mutandis permiserit, perspicere est.
 
 
-[0013D] {#pl.6.0013d}
+[13D] {#pl.6.13d}
 [Annotationes to text block II] II.-- Vestianum et ad Isidem. Ita mss. Colb. non autem Vestae et Isidis.
 Penus. Sic ms. Colb. Alii vero penes vel per. Mallemus specturi ceu spectaturi veritatis exemplum. Horum loco substituit corrector, propter veritatem ad templum.
 [Annotationes to text block III] III.-- Factus itaque synodus. Contra hanc synodum objectari solet, quomodo, persecutione saevissima flagrante, trecenti episcopi congregari potuerint, ac modicum oppidum, in quo fieri non poterat, ut tot externi laterent, delegerint? Quaeri et illud potest, quis tot episcopos vocarit, cujus jussu Marcellinus Sinuessam adductus sit, quis huic synodo praefuerit? Sane episcopis, qui anno 502 Romae in causa Symmachi papae convenerunt, ignotam fuisse hujusmodi synodum, ex iis quae tum dicta gestaque sunt, manifestum est.
 Amisso ordine. Quid est quod presbyteri illi, prius quam subeant examen, amisso ordine, dicuntur honore destituti? Quodnam eorum crimen, ut hac poena plectantur? Nihil aliud eis objectatur, nisi quod, Marcellino dimisso, a thure diis offerendo se continuerint. Sed horum gestorum artifex, qui clerico eum, a quo ordinatus est, accusare minime licere voluit, ut in aliis actis ex ejus officina prolatis videbimus, hac forte poena eos dignos censuit, quia Marcellini creatoris sui accusandi occasionem praebuerant.
 
 
-[0014D] {#pl.6.0014d}
+[14D] {#pl.6.14d}
 [Annotationes to text block IV] IV.-- Libra occidua. Additur hic occidua ad discrimen orientalis, quae 74 solidis constabat. De libra 72 solidos continente fit mentio cod. Th., l. XII, tit. VI, leg. 15.
 Reparationem . . . . dedit. Haec ita emendare nisus est corrector: In reparationem (forte legendum reparatione sublato in) resurgit annus. Hoc quoque factum est novi, ut introiret unus de testibus, qui cum et uxorem haberet et filios ex ea, ipse tamen illi spretae adulteram superinduxit, et dedit. Hujusmodi lectionem a veterum codicum littera sic abhorrentem quis accipiat? quis ferat? Neque a littera solum, sed et ab auctoris mente eam procul abesse prope indubitatum est. Non enim is fuit horum gestorum artifex, qui in gravissima causa, ad quam duos et septuaginta testes desideret, eum primum proferret quem cum saeculi, tum Ecclesiae, leges a testimonio dicendo arcent. Anianus, codicis Theod. interpres, in legem 12, tit. I, l. IX, edicit: Periculosa est, et admitti non debet rei adversus quemcumque professio; et in legem 19: Jure et legibus constitutum est, ut spontanea professione reus reum non faciat, neque illi de altero credatur, qui se criminosum esse confessus est. Praedicat et Augustinus in psal. XXXVI, conc. II, n. 22: Reus reum non facit. Africani quoque canones Cod. eccl. Afr., c. 129, praecipiunt: Ad accusationem non admittantur omnes quos ad accusanda publica crimina leges publicae non admittunt; et cap. 8, sanciunt: Ut is qui aliquibus sceleribus irretitus est, vocem adversus majorem natu non habeat accusandi; et c. 19, volunt: Ut si fuerit accusatoris persona culpabilis, ad arguendum non admittatur. Ne quis tamen dicat haec de accusatoribus, non de testibus constitui, memorandum est quod ejusdem codicis capite 131, decernitur: Testes autem ad testimonium non admittendos, qui nec ad accusationem admitti praecepti sunt. Nos vero ad commendationem potius testimonii dictum putamus, quod primus ille testis et unius uxoris fuerit, et filios habuerit: maxime cum ab eodem auctore in constituto Silvestri, n. 6, audituri simus: Non condemnabitur subdiaconus, acolytus, exorcista, lector, nisi in septem testimonia filios et uxores habentes, et omnino Christum praedicantes. Igitur priora textus nostri verba resarcire rectius ad mentem auctoris sic liceret: Haec itaque gesta miraculo (seu non sine miraculo), ut introiret de testimoniis (seu de testibus) talis unius uxoris, adeoque aptus ad eum pudore afficiendum, qui se spiritali adulterio commaculasse dicitur.
 
 
-[0016D] {#pl.6.0016d}
+[16D] {#pl.6.16d}
 Herculi etc. Cum superioribus, ubi Marcellinus in Vestae et Isidis templum inductus praedicatur, hoc pugnare Baronius observat; cum in templis deorum iis tantum diis, quibus dicata essent, sacrificare mos esset. Quocirca Marcellinus Isidi et Vestae, non Herculi, Jovi et Patusino sacrum fecisse dicendus erat.
 [Annotationes to text block VI] VI.-- Tultae. Emendator substituit cultae. Retinendum tultae a verbo tollo, tuli, tultum: nec desunt apud sequioris aevi scriptores hujusce usus exempla. Sed neque placet quod idem corrector paulo ante maluit saepefatum, loco tepefactum, cum hoc verbum tegulis, quae iterum coquuntur, magis congruat.
 
 
-[0017C] {#pl.6.0017c}
+[17C] {#pl.6.17c}
 [Annotationes to text block VII] VII.-- Non sacrificavi . . . combussi. Pontificem dedecet fatua haec et insulsa negandi ratio, quasi ei ignorare fas fuisset, eum censeri diis sacrificasse, qui coram idolis thuris grana prunis combussisset.
 Quinquaginta in quinque. Editi in tribus columnis, quinquaginta quinque, vel quinquaginta et quinque. Rectius ms. Colb. quinquaginta, scil. episcopi, in quinque testimonia, quia scilicet in actione prima primo unus solus, tum decem, postea tres semel, in hac autem altera alii quatuordecim testimonium bis interrogati dixerunt: ex quo quinque fiunt testimonia.
 
 
-[0017D] {#pl.6.0017d}
+[17D] {#pl.6.17d}
 Cum anticipatis. Unus ms. anticipantes, alter anticipantibus. Horum corrector participantibus. Ex ms. Colb. in quo anticipantis, restituimus anticipatis, hoc est, prius memoratis.
 Cum hos anticipantes. Unus e mss. cum his anticipantibus. Corrector, cum his praescriptis; et mox, omnesque uno examine.
 Quam paulo. Supple, ante. Subjicit auctor noster, non induebas sutam: quod de tempore dictum, quo Marcellinus scissuram tunicae nesciebat. Ab ejus autem mente aberrat corrector hunc locum sic exhibens: Quapropter consue tunicam tuam, et quam paulo ante induebas sutam, conscissam consue.
 Ex-pontifex Romae. Ita ms. Colb. cum altero in vulgatis notato. Ex quo manifesta est in his actis pugna, utpote in quibus episcopi non suo ore Marcellinum, sed ipsiusmet judicio damnandum recantant, et tamen hic ex-pontifex, antequam se ipse damnaverit, vocatur. Quamquam unus codex simpliciter pontifex prae se ferre notatur.
 
 
-[0018D] {#pl.6.0018d}
+[18D] {#pl.6.18d}
 Viginti octo . . . testes. Corrector, et viginti octo testium supradictorum. Mallemus et viginti octo testibus supradictis, scil. adstantibus. Unde tandem sublatum est incommodum, quo episcopi primo, ne simul in unum convenirent, prohibebantur: adeo ut sic trecenti episcopi, presbyteri triginta et testes quatuordecim uno in loco simul essent?
 Unciae in libra . . . sensus. Minus displicet illud correctoris, unciis librae probabitur census.
 Et lacera . . . quoniam. Longius et hic ab archetypis recedit corrector in hunc modum: Et disjectam a te maceriem tuam ipse scrutare. Non enim nostro, sed tuo ipsius judicio condemnaberis, nostro autem testimonio excusaberis. Nihil time: quoniam. Certe in totis gestis nihil est, quo Marcellinum excusatum velint.
 In conspectu . . . in terra. Colb. ms. cum altero, ex ore synodi cecidit in terra. Alius, exhorres synodum, cecidisti in terram.
 
 
-[0019B] {#pl.6.0019b}
+[19B] {#pl.6.19b}
 [Annotationes to text block] Chirographum firmaverunt. Duo mss. chirographum firmum: deinde ex iis unus, Urbanum, Castorium, Juvenalem presbyterorum horum, alter, Urbani, Castorii, etc.
 Futuri temporis. Addidit corrector, in exemplum: quod satis arridet. Observat vir eruditus, saltem postquam se ipse Marcellinus damnasset, synodi muneris fuisse, ut Romanae ecclesiae, ne diutius sacerdote destitueretur, prospiceret. Nihil tamen de alio in locum Marcellini subrogando actum: ac nullum ei subrogatum esse constat.
 In condemnationem. Unus ms. in eamdem damnationem. Alter, in ejus damnationem. Colb. in eo damnationem: unde restituendum duximus in condemnationem. Superiora autem verba, dum esset in bello Persarum, notat Baronius falsa esse, cum hoc anno XX imperii sui Diocletianus se imperio abdicarit, atque ante biennium de Persis superatis Romae una cum Maximiano collega suo triumphum egisset. Putat igitur haec et quae sequuntur non esse ex actis concilii, sed eis postmodum in morem appendicis esse adjecta. Verum omnes codices, qui superiora exhibent, exhibent et ista. Neque mirum est auctorem, qui in tot aliis cespitat, etiam hac in re labi.

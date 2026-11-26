@@ -1,42 +1,41 @@
 ---
-id: pl.146.7247
-sigla: pl.146.sermon-on-the-feast-of-the-apostles
+id: pl.146.7247.la
+work: pl.146.7247
 title: "Sermon on the feast of the Apostles"
-work: "Sermon on the feast of the Apostles"
 creator: "Othloh of Saint Emmeram in Regensburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
-columns: "146–0340B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 146"
+columns: "146–340B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7247.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Sermon on the feast of the Apostles
 
 **Author**: Othloh of Saint Emmeram in Regensburg  
 **Series**: PL 146  
-**Columns**: 146–0340B  
-
+**Columns**: 146–340B  
 [146] {#pl.146.146}
 Sermo in natali Apostolorum
 EJUSDEM OTHLONI SERMO IN NATALI APOSTOLORUM. Erutus ex cod. autographo inclyti monasterii Sanct-Emmerammensis Ratisbonae ab adm. R. D. P. Casparo Altlechner, Benedictino Mellicensi. (Apud R. P. Bernardum Pezium, Thesaurus Anecd. noviss, tomi III parte II, pag. 537.)
 Cum igitur omnes sanctorum martyrum et confessorum chori in toto sint orbe terrarum jure venerandi, veneratione tamen majore dignos esse apostolos credimus, qui, a Domino nostro Jesu Christo primum electi, corporali ipsius praesentia meruerunt potiri. Ipsi etenim non solum ideo principes Ecclesiarum creduntur quia eas primitus Domini praecepta docendo et scribendo quasi fundatores in hoc mundo instituerunt, sed etiam ex hoc quoniam in die judicii judices primi erunt, sicut ipse Dominus testatur ad eos dicens: Amen amen dico vobis quod vos qui secuti estis me, in regeneratione cum sederit Filius hominis in sede majestatis suae, sedebitis et vos super sedes duodecim judicantes duodecim tribus Israel (Matth. XIX, 28) . Item alio loco loquitur ad illos, dicens: Ego dispono vobis, sicut disposuit mihi Pater meus regnum, ut edatis et bibatis super mensam meam et sedeatis super thronos judicantes duodecim tribus Israel (Luc. XXII, 29, 30) . Sed et pro hoc veneratione maxima sunt amplectendi, quod ligandi solvendique peccata hominum potestas, quae licet aliis sanctis partim concessa credatur, ipsis tamen apostolis supra omnes specialius attributa videtur, ita Domino dicente: Amen dico vobis, quaecunque alligaveritis super terram, erunt ligata et in coelis, et quaecunque solveritis super terram erunt soluta et in coelis (Matth. XVIII, 18) . Praeter haec ergo, quae jam diximus universis duodecim Christi discipulis communiter dicta, quaedam non solum in Evangelio, verum etiam in Actibus apostolorum et in ecclesiasticis sparsim historiis scripta valent reperiri, quae singulis quibusque eorum personis conveniunt, per quae omnia probatur gratiam specialem virtutum apostolos habuisse et in eis quam maxime impletum esse quod Salvator noster ad illos legitur dixisse: Amen dico vobis, qui credit in me, opera, quae ego facio, et ipse faciet, et majora horum faciet (Joan. XIV, 12) . Nam ut caetera beati Petri, principis apostolorum, miracula taceamus, hoc unum sufficiat proferre quod in plateis ponebantur infirmi, ut adveniente ipso saltem per umbram illius obumbrarentur, et ab infirmitatibus suis liberarentur (Act. V, 15) . Quod quia de Domino nostro nunquam legitur factum, juxta ejus promissum, in se veraciter credens beatus scilicet Petrus, fecit majus quam Christus miraculum. Cui, rogo, tale aliquid nisi discipulo reseravit?
 
 
-[0338B] {#pl.146.0338b}
+[338B] {#pl.146.338b}
 Idem vero quod de uno apostolo diximus, de caeteris, etsi non omnia eorum facta legerimus, in aliquo esse miraculo credimus. Quamvis enim cunctis in sese credentibus multa dona dederit, specialia tamen apostolis, quos ipse corporaliter instruxerat, concessit. Idcirco autem quia minime de omnibus discipulis virtutes speciales replicare poterimus, aliqua eorum gesta memoriae nostrae tradita in eorumdem solemnia et laudes, quas prae caeteris celebrari debere arbitramur, proferimus. Post Petrum Paulus merito primum replicandus qui, licet in duodecim apostolorum a Jesu Christo corporaliter electorum numero non sit deputatus, aequali tamen merito per supernam vocationem et doctrinam mirabilem inter apostolica consortia et vocabula constat assumptus. Et hoc maxime propterea probari videtur, quia eodem tempore quo beatus Petrus praedicare coepit, et ipse praedicator factus, diem unum et eumdem locum passionis cum illo habere merebatur. In tantum autem idem beatus Paulus virtutum sublimitate specialium supergressus est homines pene universos, ut ex abundantia et sapientia praedicationis Doctor et Magister plurimarum appellaretur gentium (I Tim. II, 7) , nec non propter vitae puritatem in carne adhuc positus usque ad tertium raperetur coelum (II Cor. XII, 2) . Exin ad Andream speciali laude migremus, qui et germanus Petri et una cum illo a Salvatore nostro meruit ita vocari: Venite post me, faciam vos fieri piscatores hominum (Matth. IV, 19) . Quam scilicet piscationem tanto valentior et prudentior postmodum explevit, quanto ad hanc a Magistro omnium praedestinatus exstitit. Nam, sicut Historiae produnt fideles, maximam populi multitudinem in Achaia provincia Domino praedicationis suae retibus acquisivit et in hoc ipse ad ultimum moriendo crucis patibulum sustinuit. Quod tamen ideo subjunximus, ut in illo aliquod gratiae privilegium ostenderemus; magnum namque fuit quod Christo per crucis mortem coaequari meruit.
 
 
-[0339A] {#pl.146.0339a}
+[339A] {#pl.146.339a}
 Inde prior Jacobus est laude colendus, Joannis scilicet Evangelistae germanus, utrique vero de Zebedeo patre geniti et a Domino post beatum Petrum Andreamque fratrem ejus primum pariter electi. Praeterea sicut in Evangelio refertur, postquam mater eorumdem ad Jesum veniens postulavit ut unus ad dexteram et alius ad sinistram illius sederet eisque a Domino respondebatur: Nescitis quid petatis; subjunxit interrogans ambos: Potestis bibere calicem quem ego bibiturus sum? Cumque responderent: Possumus, audierunt protinus: Calicem meum bibetis (Matth. XX, 21-23) . In quo calicis poculo, quod passionis Dominicae intelligitur imitatio, istum de quo loquimur Jacobum credimus ingens habuisse meriti privilegium, quia ipse primus apostolorum consummavit martyrii triumphum. Post hunc ex numero, sed non meritis minor ullo frater ipsius Joannes, virgo Dei electus et evangelista maximus, nobis est laudandus, quem tanta charismata virtutum specialiter reddunt redimitum ut humanae rationis facultatem arbitremur nil posse promere eo dignum. Verumtamen, quia de speciali virtutum suarum privilegio digne loqui nequimus, non ideo miracula ejus prorsus tacenda existimamus; ipse enim noster defectus forsitan laudis ejus exstat magnitudo. O quam venerandum erit quod a Domino specialiter est dilectus, quodque Dominus in cruce jam moriturus huic virgini Matrem suam, Virginem scilicet perpetuam, commendaverit. Quis etiam venerari non decernat in illo quod, cum in Pathmos insulam esset relegatus, secreta coeli et visu penetrare, et per litteras mundo meruit reserare? Accedit quoque huic non impar privilegium, quod ab Asiae Patribus sanctis olim efflagitatus per divini verbi Evangelium, erumpentes sub tempore illo dolos omnes repressit haereticorum. Hic ergo consummato vitae praesentis tempore vivens introisse dicitur tumulum, et in eo non moriendo, sed quasi dormiendo positus diem clausisse ultimum. Si cuiquam placeat, haec secum singula volvat et tunc discipulis cognoscet praestita solis.
 
 
-[0339D] {#pl.146.0339d}
+[339D] {#pl.146.339d}
 Continet et Thomas speciales forte coronas, quia cum manibus propriis carnem veram et vulnera Domini nostri post resurrectionem suam tangens a fidelibus cunctis expulit morbos infidelitatis (Joan. XX, 27, 28) . Alter adhuc Jacobus pariter constat venerandus, ille videlicet quem sacra Scriptura et justum propter vitae puritatem et Domini fratrem (Gal. I, 19) nominat ob carnis propinquitatem. Filius ergo dicitur sororis sanctae Mariae Virginis. Hic igitur, praeter supradictam Salvatoris nostri consanguinitatem, in qua satis magnum et speciale decus possedit, in tanta meritorum excellentia a matris utero excrevit, ut neque vinum et siceram biberet, nec animalium carnes solitas comederet, et oleo non ungeretur nec balneis uteretur. Sed neque Matthaeus de teloneo revocatus donis virtutum caret specialibus, quia ipsum etiam vocantem Dominum mox in domus suae hospitio pascere meruit, nec non, dum ex publicano factus est evangelista, spem conversionis maximam credentibus cunctis praebuit. Lucas et Marcus ipsi quoque sunt opulenti et insignes descriptione Evangelii, quamvis extra duodenos referantur esse discipulos; verumtamen eo plus venerandi quo per Dei providentiam veritatis testes agnoscuntur deputati. Et tu sorte pia quaesitus, sancte Matthia, quoniam scilicet magnum sanctitatis contines privilegium, a cunctis merito mortalibus es venerandus.
 
 
-[0340B] {#pl.146.0340b}
+[340B] {#pl.146.340b}
 De quatuor reliquis, qui constant ex duodenis apostolis, Philippo videlicet, cujus in Evangelio memoria agitur, cujusque solemnitas cum Jacobo inferiore colitur, nec non de Bartholomaeo, qui in Indiam missus dicitur ulteriorem, sed et de Simone et Juda, qui cognominatus est Thadaeus proxime supradicti dicti Jacobi frater, quorum festa quoque celebramus pariter, de his, inquam, licet indigni simus, aliqua virtutum suarum miracula cognoscere praeter ipsorum passiones cum sanctis caeteris aliquatenus communes, veneratione tamen speciali omnes non solum duodecim discipulos, sed et alios septuaginta duos ideo laudare simul et venerari debemus, quia eosdem electione ac doctrina sua Salvator noster prae cunctis hominibus illustrare est dignatus. Quanto enim minus decenter ipsum venerari possumus, qui supra omnes et in omnibus est totus, tanto magis in sanctorum illius et praecipue apostolorum laudibus ac solemniis vigilanter insistamus, ut per eorum intercessionem peccatorum mereamur consequi et a diversis, quae jam instant, periculis animae corporisque liberari. Nam cum modo majores quam temporibus praecedentibus insidias nobis immittat hostis nequissimus, quod remedium econtra sufficiens invenire valemus, nisi ut etiam nos praecipuorum subsidia intercessorum quaeramus et invocemus? Hostis enim magnus valida fit caede subactus. Quapropter, fratres et patres charissimi, celebrantes natalitia quorumcunque Christi apostolorum, imitemur aliquatenus doctrinam, nec non virtutes eorum, ut et ipsi nos a praesentis vitae periculis defendant et in futuro tremendoque examine, ubi judices fient, a malis segregatos in bonorum partem collocari decernant, praestante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto regnat in extremum sine casu temporis aevum.

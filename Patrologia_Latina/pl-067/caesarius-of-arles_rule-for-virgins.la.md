@@ -1,17 +1,17 @@
 ---
-id: pl.067.3415
-sigla: pl.67.rule-for-virgins
+id: pl.067.3415.la
+work: pl.067.3415
 title: "Rule for Virgins"
-work: "Rule for Virgins"
 creator: "Caesarius of Arles"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3415.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Rule for Virgins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Caesarius of Arles  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Regula ad virgines
 S. CAESARII REGULA AD VIRGINES.
@@ -68,7 +67,7 @@ De S. Caesario Arelatensi episcopo, ejusque ad monachos Regula, jam in antecessu
 PROLOGUS S. CAESARII AD VIRGINES.
 
 
-[1105] {#pl.67.1105}
+[1105] {#pl.67.1105.2}
 Sanctis et plurimum in Christo venerandis sororibus in monasterio quod Deo inspirante et juvante condidimus, constitutis Caesarius episcopus.
 
 
@@ -287,5 +286,5 @@ XX. Cellaria monasterii eligatur de congregatione, sapiens, maturis moribus, sob
 XXI. Ad portam monasterii ponatur soror senex, sapiens, quae sciat responsum accipere et reddere, cujus maturitas non sinat eam vagari. Quae portanaria cellam debet habere juxta portam, ut venientes semper praesentem inveniant, a qua responsum accipiant, et mox ut a aliquis pulsaverit, aut pauper clamaverit, Deo gratias respondeat, et benedicat cum omni mansuetudine timoris, reddens responsum festinanter cum festinatione et fervore charitatis. Quae portanaria, si indiget solatio, juniorem sororem accipiat. Amen.
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Hanc item Regulam monialium S. Caesarii notis illustrat laudatus Cointius, l. c. p. 472 seqq. Ad opus Dei ] Opus Dei significat horas canonicas seu divinum officium; idque per excellentiam opus Dei vocatur, ut a caeteris distinguatur operibus quae simpliciter opera vocantur. COINT., ibid., p. 475. Vel a mensa, secundum qualit. culp. ] Hae voces, secundum qualitatem culpae, aperte confirmant particulam vel sumi disjunctive, docentque distinguendam esse duplicem excommunicationem, unam ab oratione, alteram a mensa. ID., ibid. Meri ] Merus est vasculum vini; et in hac significatione saepius usurpatur in Regula Magistri, cap. 27. Apud Stellartium (qui eamdem Regulam in lucem emisit Duaci anno 1626) mendose merito pro meri. ID., ibid. Litteras discant ] Id est legere discant. ID. ibid., pag. 477. Posticiarias ] Hoc vocabulo monasterii januae praepositas indicari putamus, COINT., ibid., p. 478.-- Vide infra, § XXVIII, ubi posticium occurrit. Ad quem locum consule sis Cangium in Glossario Lat. verb. POSTICIUM, et POSTICIARIA. Quae habitu ] Forte, quae DE habitu. De arcellis vel pressoriolis ] Ab arca dicitur arcula et arcella. Per arcellas igitur intellige capsulas, armariola et similia repositoria, ubi cibaria, libri, vestes aliaque hujuscemodi reconduntur. ID., l. c. p. 479.-- Pressoriolum vero penum significat ubi cibaria servantur, où on resserre les viandes. Unde forte etymon: nam serrer, est etiam premere. [CANGIUS], l. cit., v. PRESSORIOLUM. Registoria ] Bollandus, die 12 Januarii, p. 732, n. 28, Regestoraria; fortasse rectius. Hunc locum illustrat Cangius, l. cit., v. REGISTORIA. « Est autem, inquit, officium apud sanctimoniales, cui regesti. seu thesauri monastici cura commissa est. » Aut viri ] Hae voces importunae videntur. Et revera desunt apud Bollandum, l. c., p. 733, num. 37. Laia vel lactina ] Laium seu lactinum, Bollando lactenum, quod lactei coloris est, opponitur lucido: lac enim est album; album autem pallori, lucidum seu candidum splendori conjunctum est. COINT., l. c., pag. 482. Opere sarsurio ] Opus sarsurium ita nuncupatur a sarsura, et vox sarsura, quae usurpatur a Varrone de Re rust. lib. III, cap. 9, descendit a sarcio: veteres enim sartum et sarsum dicebant. Lege Turnebum in Adversariis, lib. XXIV, cap. 22. Opus igitur sarsurium est opus simplex, nihil habens praeter manum sartoris. ID., ibid., pag. 483. In mappulis et facitergiis ] Mappula, parvula mappa qua nasum tergimus. [CANGIUS], in Glossar. v.[MAPPULA] .--A mappulis distinguuntur facitergia quibus nomen est a facie tergenda. Facitergium enim et manutergium, vel a tergendo faciem vel manus vocatum, ait auctor Glossarum Arabicolatinarum. COINT., l. cit., pag. 483.

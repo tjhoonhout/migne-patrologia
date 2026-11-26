@@ -1,17 +1,17 @@
 ---
-id: pl.199.6154
-sigla: pl.199.life-of-saint-anselm-of-canterbury
+id: pl.199.6154.la
+work: pl.199.6154
 title: "Life of Saint Anselm of Canterbury"
-work: "Life of Saint Anselm of Canterbury"
 creator: "John of Salisbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199–1040C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6154.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Life of Saint Anselm of Canterbury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: John of Salisbury  
 **Series**: PL 199  
 **Columns**: 199–1040C  
-
 [199] {#pl.199.199}
 Vita S. Anselmi Cantuariensis
 VITA SANCTI ANSELMI ARCHIEPISCOPI CANTUARIENSIS, AUCTORE JOANNE SARESBERIENSI.

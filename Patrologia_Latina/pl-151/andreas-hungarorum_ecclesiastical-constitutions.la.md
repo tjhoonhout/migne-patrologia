@@ -1,17 +1,17 @@
 ---
-id: pl.151.408
-sigla: pl.151.ecclesiastical-constitutions
+id: pl.151.408.la
+work: pl.151.408
 title: "Ecclesiastical constitutions"
-work: "Ecclesiastical constitutions"
 creator: "Andreas Hungarorum"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1258A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/408.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Ecclesiastical constitutions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Andreas Hungarorum  
 **Series**: PL 151  
 **Columns**: 151–1258A  
-
 [151] {#pl.151.151}
 Constitutiones ecclesiasticae
 ANNO MXLVIII ANDREAE HUNGARIAE REGIS CONSTITUTIONES ECCLESIASTICAE(MANSI, Concil. XIX, col. 631.)

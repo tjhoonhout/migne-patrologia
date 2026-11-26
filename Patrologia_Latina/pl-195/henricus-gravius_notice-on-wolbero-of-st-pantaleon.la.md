@@ -1,17 +1,17 @@
 ---
-id: pl.195.5261
-sigla: pl.195.notice-on-wolbero-of-st-pantaleon
+id: pl.195.5261.la
+work: pl.195.5261
 title: "Notice on Wolbero of St. Pantaleon"
-work: "Notice on Wolbero of St. Pantaleon"
 creator: "Henricus Gravius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 195"
+authority-type: father
+edition: "PL 195"
 columns: "195"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5261.xml)"
 status: current
-anchors: "sigla.reference — {#pl.195.colN}"
+anchors: "migne-column — {#pl.195.colN}"
 ---
 
 # Notice on Wolbero of St. Pantaleon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.195.colN}"
 **Author**: Henricus Gravius  
 **Series**: PL 195  
 **Columns**: 195  
-
 [195] {#pl.195.195}
 Notitia
 NOTITIA(R. P. Henr. GRAVIUS, Proleg. ad Wolberonem, ex antiquissima labula quae asservatur manuscripta in coenobio D. Pantaleonis intra Coloniam.)

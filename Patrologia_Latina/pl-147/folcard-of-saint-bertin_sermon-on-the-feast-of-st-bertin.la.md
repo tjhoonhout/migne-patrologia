@@ -1,17 +1,17 @@
 ---
-id: pl.147.4879
-sigla: pl.147.sermon-on-the-feast-of-st-bertin
+id: pl.147.4879.la
+work: pl.147.4879
 title: "Sermon on the feast of St. Bertin"
-work: "Sermon on the feast of St. Bertin"
 creator: "Folcard of Saint-Bertin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4879.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Sermon on the feast of St. Bertin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Folcard of Saint-Bertin  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Sermo in festo S. Bertini
 SERMO IN FESTO EJUSDEM SANCTI. (Fragmentum.)

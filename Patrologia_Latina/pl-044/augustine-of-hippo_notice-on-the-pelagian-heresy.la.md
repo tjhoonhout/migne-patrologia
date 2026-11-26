@@ -1,17 +1,17 @@
 ---
-id: pl.044.2827
-sigla: pl.44.notice-on-the-pelagian-heresy
+id: pl.044.2827.la
+work: pl.044.2827
 title: "Notice on the Pelagian Heresy"
-work: "Notice on the Pelagian Heresy"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2827.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Notice on the Pelagian Heresy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 Notitia
 EX AUGUSTINI LIBRO DE HAERESIBUS AD QUODVULTDEUM, HAERESIS 88.

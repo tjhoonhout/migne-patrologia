@@ -1,17 +1,17 @@
 ---
-id: pl.050.4575
-sigla: pl.50.passion-of-the-martyrs-of-agaunum
+id: pl.050.4575.la
+work: pl.050.4575
 title: "Passion of the Martyrs of Agaunum"
-work: "Passion of the Martyrs of Agaunum"
 creator: "Eucherius of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4575.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Passion of the Martyrs of Agaunum
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Eucherius of Lyon  
 **Series**: PL 50  
 **Columns**: 50  
-
 [50] {#pl.50.50}
 Passio Agaunensium martyrum
 SANCTI EUCHERII LUGDUNENSIS EPISCOPI PASSIO AGAUNENSIUM MARTYRUM, SS. MAURICII AC SOCIORUM EJUS.(Ex Theod. Ruinartii Actis Martyrum.)
@@ -32,45 +31,45 @@ Domino beatissimo in Christo 1 SALVIO episcopo EUCHERIUS
 ### PASSIO AGAUNENSIUM MARTYRUM.
 
 
-[0828A] {#pl.50.0828a}
+[828A] {#pl.50.828a}
 PASSIO AGAUNENSIUM MARTYRUM.
 
 
-[0827] {#pl.50.0827}
+[827] {#pl.50.827}
 I. Sanctorum passionem martyrum qui Acaunum glorioso sanguine illustrant, pro honore gestorum stylo explicamus, ea utique fide, qua ad nos martyrii ordo pervenit. Nam per succedentium relationem, rei gestae memoriam nondum intercepit oblivio: etsi pro martyribus singulis loca singula, quae eos possident, vel singulae urbes insignes habentur, nec immerito, quia pro Deo summo 5 pretiosas animas fuderunt; quanta reverentia excolendus est sacer ille Acaunensium locus, in quo tot pro Christo martyrum millia ferro caesa referuntur? Nunc jam ipsam beatissimae passionis causam loquamur.
 
 
-[0827B] {#pl.50.0827b}
+[827B] {#pl.50.827b}
 II. Sub Maximiano, qui Romanae reipublicae cum Diocletiano collega imperium tenuit, per diversas fere provincias laniati, aut interfecti sunt martyrum populi. Idem namque Maximianus, sicut avaritia, libidine, crudelitate, caeterisque vitiis obsessus furebat; ita etiam exsecrandis gentilium ritibus deditus, et erga Deum coeli profanus, impietatem suam ad exstinguendum Christianitatis nomen armaverat. Si qui tunc Dei veri cultum profiteri audebant, sparsis usquequaque militum turmis, vel ad supplicia, vel ad necem rapiebantur: ac velut vacatione barbaris gentibus data, prorsus in religionem arma commoverat. Erat eodem tempore in exercitu legio militum, qui Thebaei appellabantur. Legio autem vocabatur, quae tunc sex millia ac sexcentos viros 6 in armis habebat. Hi in auxilium Maximiano ab Orientis partibus acciti venerant, viri in rebus bellicis strenui, et virtute nobiles, sed nobiliores fide, erga imperatorem fortitudine, erga Christum devotione certabant. Evangelici praecepti etiam sub armis non immemores, reddebant quae Dei erant Deo, et quae Caesaris Caesari restituebant. Itaque cum hi, sicut et caeteri militum, ad 7 pertrahendam Christianorum multitudinem destinarentur; soli 8 crudelitatis ministerium detrectare ausi sunt, atque hujusmodi praeceptis se obtemperaturos negant. Maximianus non longe aberat; 9 nam se circa Octodorum itinere fessus tenebat: ubi cum ei per nuntios delatum esset legionem hanc adversus mandata regia rebellem in Acaunensibus angustiis substitisse, in 10 furorem instinctu indignationis exarsit. Sed mihi priusquam reliqua commemorem, situs loci ejus relationi inserendus videtur.
 
 
-[0829A] {#pl.50.0829a}
+[829A] {#pl.50.829a}
 III. Acaunus sexaginta ferme millibus a Genavensi urbe abest, quatuordecim vero millibus distat a capite Lemanni lacus, quem influit Rhodanus. Locus ipse jam inter Alpina juga in valle situs est: ad quem pergentibus difficili transitu asperum atque arctum iter panditur. Infestus namque Rhodanus saxosi montis radicibus vix pervium viantibus 11 aggerem relinquit. Evictis transmissisque angustiarum faucibus, subito nec exiguus inter montium rupes campus aperitur. In hoc legio sancta consederat. Igitur, sicut supra diximus, cognito Maximianus Thebaeorum responso, praecipiti ira fervidus, ob neglecta imperia, decimum quemque ex eadem legione 12 gladio feriri jubet, quo facilius caeteri regiis praeceptis territi metu cederent: redintegratisque mandatis, edicit ut reliqui in persecutionem Christianorum cogantur. Ubi vero ad Thebaeos denuntiatio iterata pervenit, cognitumque ab eis est injungi sibi rursum exsecutiones profanas, vociferatio passim ac tumultus in castris exoritur affirmantium numquam se ulli in haec tam sacrilega ministeria cessuros; idolorum profana semper detestaturos, sacrae et divinae religionis cultui instituros; unum se aeternitatis Deum colere; extrema experiri satius esse quam adversus Christianam fidem venire. His deinde compertis, Maximianus omni bellua cruentior, rursus ad ingenii sui saevitiam redit, atque imperat ut iterum decimus eorum morti detur, et caeteri nihilominus ad haec quae spreverant compellerentur. Quibus jussis denuo in castra perlatis, segregatus est atque percussus qui decimus sorte obvenerat; reliqua vero se militum multitudo mutuo sermone instigabat ut in tam praeclaro opere persisterent.
 
 
-[0829C] {#pl.50.0829c}
+[829C] {#pl.50.829c}
 IV. Incitamentum tamen maximum fidei in illo tempore penes sanctum Mauricium fuit, 13 primicerium tunc, sicut traditur, legionis ejus, qui cum Exsuperio, ut in exercitu appellant, campiductore, et 14 Candido senatore militum, accendebat, exhortando singulos et monendo fidem; commilitonum etiam martyrum exempla ingerens, pro sacramento Christi, pro divinis legibus, si ita necessitas ferret, omnibus moriendum suadebat, sequendosque admonebat socios illos et contubernales suos qui jam in coelum praecesserant. Flagrabat enim jam tunc in beatissimis viris martyrii gloriosus ardor. His itaque primoribus suis atque auctoribus 15 animati, Maximiano insania adhuc aestuanti mandata mittunt, sicut pia, ita et fortia, quae feruntur fuisse in hunc modum.
 
 
-[0830A] {#pl.50.0830a}
+[830A] {#pl.50.830a}
 Milites sumus, imperator, tui; sed tamen servi, quod libere confitemur, Dei. Tibi militiam debemus, illi innocentiam; a te stipendium laboris accepimus, ab illo vitae exordium sumpsimus. Sequi te imperatorem in hoc nequaquam possumus, ut auctorem negemus Deum, utique auctorem nostrum, Dominum, auctorem, velis nolis, et tuum. Si non ad tam funesta compellimur, ut hunc offendamus, tibi, ut fecimus hactenus, adhuc parebimus; sin aliter, illi parebimus potius quam tibi. Offerimus nostras in quemlibet hostem manus; quas sanguine innocentium cruentare nefas ducimus. Dexterae istae pugnare adversum impios atque inimicos sciunt; laniare pios et cives nesciunt. Meminimus, nos pro civibus potius quam adversus cives arma sumpsisse. Pugnavimus semper pro justitia 16 , pro pietate, pro innocentium salute: haec fuerunt hactenus nobis 17 pretia periculorum. Pugnavimus pro fide, quam quo pacto conservabimus tibi, si hanc Deo nostro non exhibemus? Juravimus primum in sacramenta divina; juravimus deinde in sacramenta regia: nihil nobis de secundis credas necesse est, si prima perrumpimus. Christianos ad poenam per nos requiri jubes. Jam tibi ex hoc alii requirendi non sunt: habes hic nos confitentes Deum Patrem auctorem omnium, et Filium ejus 18 JESUM CHRISTUM DEUM credimus. Vidimus laborum, periculorumque nostrorum socios, nobis quoque eorum sanguine aspersis, trucidari ferro; et tamen sanctissimorum commilitonum mortes, et fratrum funera non flevimus, non doluimus; sed potius laudavimus, et gaudio prosecuti sumus, quia digni habiti essent pati pro Domino Deo eorum. Et nunc non nos vel haec ultima vitae necessitas in rebellionem coegit: non nos adversum te, imperator, armavit ipsa saltem, quae fortissima est in periculis, desperatio. Tenemus ecce arma, et non resistimus: quia mori quam occidere satis malumus, et innocentes interire quam noxii vivere peroptamus. Si quid in nos ultra statueris, si quid adhuc jusseris, si quid admoveris; ignes, tormenta, ferrum subire parati sumus. Christianos nos fatemur, persequi Christianos non possumus.
 
 
-[0830C] {#pl.50.0830c}
+[830C] {#pl.50.830c}
 V. Cum haec talia Maximianus audisset, obstinatosque in fide Christi cerneret animos eorum, desperans gloriosam eorum constantiam posse revocari, una sententia interfici omnes decrevit; et rem confici circumfusis militum agminibus jubet. Qui cum missi ad beatissimam legionem venissent, stringunt in sanctos 19 impii ferrum, mori non recusantes vitae amore. Caedebantur itaque passim gladiis, non reclamantes saltem aut repugnantes; sed depositis armis cervices persecutoribus praebentes, et jugulum persecutoribus vel intectum corpus offerentes. Non vel ipsa suorum multitudine, non armorum munitione elati sunt, ut ferro conarentur asserere justitiae causam; sed hoc solum reminiscentes, se illum confiteri, qui nec reclamando ad occisionem ductus est, et tamquam agnus non aperuit os suum: ipsi quoque tamquam grex 20 Dominicarum ovium, laniari se tamquam ab irruentibus lupis passi sunt. Operta est terra illic procumbentibus in mortem corporibus piorum, fluxeruntque pretiosi sanguinis rivi. Quae umquam rabies absque bello tantam humanorum corporum stragem dedit? quae feritas ex sententia sua tot simul perire vel reos jussit? Ne justi punirentur, multitudo non obtinuit, cum inultum esse soleat, quod multitudo delinquit. Hac igitur crudelitate immanissimi tyranni confectus est ille sanctorum populus, qui contempsit rem praesentium ob spem futurorum. Sic interfecta est illa plane angelica legio, quae, ut credimus, cum illis angelorum legionibus jam conlaudat semper in coelis Dominum Deum Sabaoth.
 
 
-[0831B] {#pl.50.0831b}
+[831B] {#pl.50.831b}
 VI. Victor autem martyr nec legionis ejusdem fuit, neque miles; sed emeritae jam militiae veteranus. Hic cum iter agens subito incidisset in hos qui passim epulabantur laeti martyrum spoliis, atque ab his ad convescendum invitatus, prolatam ab exsultantibus per ordinem causam cognovisset, ac detestatus convivas, detestatusque convivium, refugiebat; requirentibusque ne et ipse forsitan Christianus esset, Christianum se esse, et semper futurum esse respondit; ac statim ab irruentibus interfectus; caeterisque martyribus in eodem loco, sicut morte, ita etiam honore conjunctus est. Haec nobis tantum de numero illo martyrum comperta sunt nomina: id est beatissimorum Mauricii, Exsuperii, Candidi atque Victoris; caetera vero nobis quidem incognita; sed in libro vitae scripta sunt. Ex hac eadem legione fuisse dicuntur etiam illi martyres 21 Ursus et Victor, quos Salodoro passos fama confirmat. 22 Salodorum vero castrum est supra Arulam flumen, neque longe a Rheno positum.
 
 
-[0832A] {#pl.50.0832a}
+[832A] {#pl.50.832a}
 VII. Operae pretium est etiam illud indicare qui deinde Maximianum trucem tyrannum exitus consecutus est. Cum dispositis insidiis genero suo Constantino tunc regnum tenenti mortem moliretur, deprehenso dolo ejus, apud Massiliam captus, nec multo post strangulatus, teterrimoque hoc supplicio affectus, impiam vitam 23 digna morte finivit. At vero beatissimorum Acaunensium martyrum corpora, post multos passionis annos, sancto Theodoro ejusdem loci episcopo revelata traduntur; in quorum honorem cum exstrueretur basilica, quae vastae adjuncta rupi, non tantum latere acclinis jacet, quid miraculi tunc apparuerit nequaquam tacendum putavi. Accidit ut inter reliquos artifices, qui invitati convenisse ad illud opus videbantur, quidam adesset faber, quem adhuc gentilem esse constaret. Hic cum Dominico die, quo caeteri ad exspectanda diei illius festa abscesserant, in fabrica solus substitisset, in illo secreto se subito clara luce manifestantibus sanctis hic idem faber rapitur, atque ad poenam vel ad supplicia distenditur; et visibiliter turbam martyrum cernens, verberatus etiam et increpatus, quod vel die Dominico ecclesiae solus deesset, vel illud fabricae opus sanctum suscipere gentilis auderet. Quod adeo misericorditer a sanctis factum constitit, ut faber ille consternatus et territus, salutare sibi nomen poposcerit, statimque Christianus effectus sit.
 
 
-[0832B] {#pl.50.0832b}
+[832B] {#pl.50.832b}
 VIII. Neque illud in sanctorum miraculis praetermittam, quod perinde clarum atque omnibus notum est. Materfamilias Quincii, egregii atque honorati viri, cum ita paralysi fuisset obstricta, ut ei etiam pedum usus negaretur, a viro suo, ut Acaunum per multum itineris spatium deferretur, poposcit. Quo cum pervenisset sanctorum martyrum basilicae famulantium manibus illata, pedibus ad diversorium rediit; ac sanitati de praemortuis restituta membris, nunc miraculum suum ipsa circumfert. Haec duo tantum mira passioni sanctorum inserenda credidi. Caeterum satis multa sunt quae vel in purgatione daemonum, vel in reliquis curationibus illic per sanctos suos Domini virtus operatur.
 
 
-[50] {#pl.50.50}
+[50] {#pl.50.50.2}
 In codd. mss. Remig. S. Theoderici et aliis, Silvio. In cod. Silvae majoris habetur alia Eucherii epistola ad omnes fideles, sed quae antiquitatem non sapit. In codice monasterii Jurensis ann. plus quam 900 habetur haec epistola: Eucherius Verano filio in Christo salutem. Formulas spiritalis intelligentiae commonendas, tibique mittendas pro studio paternae erga te sollicitudinis, etc. Ibid. et in edit., Misi . . . scriptam nostrorum, etc. Nudum ejus nomen inter episcopos Genevenses exhibent Sammarthani, Galliae Christ. tom. II. Theodorus episcopus Octodorensis sive Sedunensis, in cujus dioecesi Agaunum situm est, subscripsit concilio Aquileiensi anno 381. Sic cod. Floriac. Alii, pretiosas sancti animas refundunt. Vegetius lib. II de Re militari cap. 2: Romani legiones habent, in quibus singulis sena millia, interdum amplius militare consueverunt. Certe ex variis Titi Livii et aliorum auctorum locis videtur colligi posse militum numerum non definitum fuisse, qui aliquando plures, aliquando pauciores in legione erant. Vide Florentinii notas in Martyrologium Hieronymianum. Codd. Sorbon. et Germ., dilaniandam. Idem, a crudelitatis ministerio se detrahere. Mendose Germ., Nam se octo dierum itinere fessum tenebat. Est autem Octodurum, vulgo Martinach vel Martigni, oppidum Valesiae in Helvetiis, non longe a Seduno et Agauno dissitum. Cod. Germ., furore instinctus indignatione exarsit. Germ., iter. Supplicium apud Romanos usitatum. Exempla aliquot refert Baronius in notis ad Martyrologium die 22 Septembris. Cangius in Glossario, Primicerius, inquit, dignitas militaris, tribuni dignitati proxima. Apud Hieronymum ad Pammachium: Sed ante primicerius, deinde senator, ducenarius, biarchus, cirmicitor, eques, deinde tiro. De his dignitatibus passim apud auctores. Codd. Regius et Germ., Candido senatore militum accedebat ad exhortandum singulos et monendum, fideliumque commilitonum, etc. Eadem in Fossat.; sed pro exhortandum, etc., habet exhortando . . . . . et monendo. Sorb., animantibus. Sorb., provincia. Reg., praecipua. In edit. Chifflet., Jesum Christum et Spiritum sanctum. In cod. autem German. nec habentur haec verba, et in Spiritum sanctum, nec ista, Deum credimus. Cod. Fossat. et Chifflet., cum Sorbonic., impium. Sic cod. Sorb. Alii, Dominicus. De his vide Surium ad diem 30 Septemb. Ursi vero translationem ab Oeconio episcopo Mauriennensi anno 602 factam describit Fredegarius in Chronico cap. 22. Solodorum hodieque superest, unius Helvetiorum pagi catholici caput; Gallis, le canton de Soleure, incolis vero Solothurn. Hunc, cum adversus Constantinum insidias moliri deprehensus fuisset, foedissimo mortis genere interiisse refert Euseb. lib. VIII Hist. Eccles. cap. 13, et lib. I de Vita Constantini cap. 47. Paulus Orosius lib. VII cap. 28, id Massiliae contigisse, ut noster Eucherius, refert. Rem vero fusius exponit Lactantius in insigni libello de Morte persecutorum, num. 29 et 30. Occisum non fuisse ante annum 311 probat vir doctiss. Antonius Pagi ad an. 307 et 310.

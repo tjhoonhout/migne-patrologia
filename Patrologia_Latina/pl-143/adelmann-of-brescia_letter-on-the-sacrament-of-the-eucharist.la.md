@@ -1,17 +1,17 @@
 ---
-id: pl.143.72
-sigla: pl.143.letter-on-the-sacrament-of-the-eucharist
+id: pl.143.72.la
+work: pl.143.72
 title: "Letter on the Sacrament of the Eucharist"
-work: "Letter on the Sacrament of the Eucharist"
 creator: "Adelmann of Brescia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/72.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Letter on the Sacrament of the Eucharist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Adelmann of Brescia  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Epistola de Eucharistae sacramento
 ADELMANNI EX SCHOLASTICO LEODIENSI EPISCOPI BRIXIENSIS DE EUCHARISTIAE SACRAMENTO AD BERENGARIUM EPISTOLA.( Bibliotheca Patrum, XVIII, 438.)
@@ -42,5 +41,5 @@ Sunt apud illos plura aeque monstruosa, quae prosequi longum est et nugatorium? 
 Videntur multa deesse.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 De Fulberto Carnotensi episcopo eum loqui apparet, ex eo quod paulo infra: « Per suavissimam memoriam Fulberti, inquit, pacem catholicam diligas, » etc. Creat rite intellige, id est conficit, nam habet aliquid simile creationi transsubstantiatio. Vide S. Thom. III p., q. 85, art. 8. Quod ad essentiam gratiae justificantis duntaxat attinet non quo ad alias excellentis ejus felicis status qualitates.

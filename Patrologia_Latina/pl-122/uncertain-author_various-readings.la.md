@@ -1,17 +1,17 @@
 ---
-id: pl.122.1968
-sigla: pl.122.various-readings
+id: pl.122.1968.la
+work: pl.122.1968
 title: "Various readings"
-work: "Various readings"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 122"
+authority-type: father
+edition: "PL 122"
 columns: "122–1244A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1968.xml)"
 status: current
-anchors: "sigla.reference — {#pl.122.colN}"
+anchors: "migne-column — {#pl.122.colN}"
 ---
 
 # Various readings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.122.colN}"
 **Author**: Uncertain author  
 **Series**: PL 122  
 **Columns**: 122–1244A  
-
 [122] {#pl.122.122}
 Variae lectiones
 VARIAE LECTIONES IN JOANNIS SCOTI COMMENTARIUM IN S. EVANGELIUM SECUNDUM JOANNEM.Ad fidem codicis ms. 81 bibl. Laudunensis.

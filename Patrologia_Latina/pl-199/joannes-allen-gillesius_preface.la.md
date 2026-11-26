@@ -1,17 +1,17 @@
 ---
-id: pl.199.5189
-sigla: pl.199.preface
+id: pl.199.5189.la
+work: pl.199.5189
 title: "Preface"
-work: "Preface"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5189.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Praefatio
 J. A. GILES PRAEFATIO.(Joannis Saresberiensis, postea episcopi Carnotensis, Opera omnia, nunc primum in unum collegit et cum codicibus mss. contulit J. A. GILES, Jur. civ. Doctor et collegii Corporis Christi Oxon. olim socius.--Oxonii et Londini, 1848, in-8o, 5 vol.)
@@ -61,5 +60,5 @@ Liber quoque de ecclesiastica disciplina sub titulo: Summa poenitentiae, auctori
 Vide Alexandri III epist. 169, Patr. t. CC.
 
 
-[199] {#pl.199.199}
+[199] {#pl.199.199.2}
 Vide Polycratici lib. II, cap. 10, initio. Epist. 202, initio: « Sed quantum est hoc quod me totum, id est hominem Parvum nomine, facultate minorem, minimum merito, » etc. Vide epistolam 85. In codice ms. coll. S. Joannis Baptistae Oxon., n. 126 qui scriptus fuisse statim post mortem Joannis Saresberiensis videtur, et excerpta tantum continet, occurrit titulus qui sequitur rubricatus: Incipit compendiosa defloratio ex libro epistolarum magistri Joannis Saresberiensis qui postmodum fuit episcopus Carnotensis, super causa beati Thomae martyris, a Guidone priore Suwicense diligenter excerpta. Quae studiose dictare volentibus tum pro modo scribendi, tum pro sententiarum elegantia, tum pro causa praescripti martyris declaranda, non erit inutilis. Praedictus autem liber epistolarum a praescripto magistro Joanne post praefati martyris passionem in unum corpus diligenter et breviter est collectus et in quatuor volumina luculenter ac studiose divisus. Porro in ejusdem libri collectione et divisione, ac emendatione jam dictus prior, tunc canonicus Meritoni, memorato magistro Joanni comes individuus ac familiaris adhaesit. « MCLVI. Joannes Saresberiensis scripsit Polycraticum suum. » Chron. Angliae Petriburgense, ed. J. A. G, Lond. et Oxon. 1844, in-8o. Hujus editionis exemplar asservatur in bibliotheca S. Genovefae Parisiensis. Ex epistola Alexandri papae libro Joannis De vita Anselmi subjecta * constat Thomam papae in concilio Turonensi anno 1163 obtulisse librum De Vita et miraculis Anselmi, eo usum consilio, ut Anselmum sanctorum albo inscribi obtineret. Librum Thoma jubente Joannes conscripsit; qui fere integrum ex Eadmeri libris De Vita Anselmi et de miraculis ejusdem consarcinavit, iisdem etiam verbis plerumque usus. Joannis librum dedit codex Lambethanus, qui notam hanc in ejusdem calce appositam habet: Scriptum per me fratrem et commonachum ecclesiae Christi Cant. domnum Ricardum Stone; anno 1507, perfecit hoc opus die 12 Decembris. Orto brevi post concilium Turonense inter regem et Thomam dissidio, Anselmi canonizatio in medio relicta est. Eam demum perfecit Alexander VI papa, bulla ad Joannem archiepiscopum Cant. anno 1494 data, quae in Conciliorum Anglic. tomo II, p. 721, et exinde Concil. Lab., tom. XIII, p. 1476, reperitur [WARTON.] Vide Patrologiae tom. CXC.

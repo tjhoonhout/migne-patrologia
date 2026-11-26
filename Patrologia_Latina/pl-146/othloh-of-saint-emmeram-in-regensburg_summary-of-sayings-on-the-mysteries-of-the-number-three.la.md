@@ -1,57 +1,56 @@
 ---
-id: pl.146.7248
-sigla: pl.146.summary-of-sayings-on-the-mysteries-of-the-number-three
+id: pl.146.7248.la
+work: pl.146.7248
 title: "Summary of sayings on the mysteries of the number three"
-work: "Summary of sayings on the mysteries of the number three"
 creator: "Othloh of Saint Emmeram in Regensburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
-columns: "146–0136B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 146"
+columns: "146–136B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7248.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Summary of sayings on the mysteries of the number three
 
 **Author**: Othloh of Saint Emmeram in Regensburg  
 **Series**: PL 146  
-**Columns**: 146–0136B  
-
+**Columns**: 146–136B  
 [146] {#pl.146.146}
 Summa dictorum de mysteriis numeri ternarii
 OTHLONI SUMMA DICTORUM DE MYSTERIIS NUMERI TERNARII. Quanta bona in trinitate consistant?
 Agnoscens omne bonum in trinitate consistere, studui explanare, quo modo tantum bonum agnosci possit. Sed imprimis dicendum quod etiam primum est, et summum cunctisque fidelibus maxime attendendum. In tribus namque personis, Patris, et Filii, et Spiritus sancti, Trinitas summa consistit; et exinde omne bonum incipit. Deinde vero alia cupio proferre, in quibus trinitas aliqua simul invenitur. In ternario quippe numero ad imaginem Dei reformamur, qui per primi parentis peccatum lapsi sumus in binarium; in quo tam diu inhaeremus quandiu ad Christum minime conversi fuerimus. Tres quoque diversitates in omni creatura consistunt. Aut enim est rationalis, ut angeli et homo; vel animalis, ut omnia quae flatu vitali sine ratione potiuntur; aut neutrum habens, ut lapides et arbores.
 
 
-[0134D] {#pl.146.0134d}
+[134D] {#pl.146.134d}
 Item tres sunt gradus sanctitatis. Primus quidem, qui et maximus, constans in vita virginali; secundus, in viduali; tertius, in conjugali.
 Item tres sunt qualitates hominum quae per numerum distinguuntur. Quarum prima consistit in eo numero qui dividitur solummodo in ternarium ut novem, quique tam angelos quam homines angelicam vitam sequentes significat; alia in senario, qui quoque et dualitatem et trinitatem recipit, in vitiis diu jacentes, sed tandem conversos; tertia binario aliisque numeris dualitatem tantum recipientibus, per quos in malo perseverantes significantur.
 
 
-[0135A] {#pl.146.0135a}
+[135A] {#pl.146.135a}
 Sunt etiam tria genera oppositorum, in quibus quanta misericordia Domini sit in homines valet satis agnosci. Quorum scilicet unum in diabolo sociisque ejus semel peccantibus et tamen semper damnatis consistit; aliud vero in hominibus quibus aut nulla salutis aeternae cognitio data est, vel qui scientes non ita a Domino corriguntur ut veniam mereantur; tertium est in jumentis quibus nulla rationalis scientia data est sicut nobis. Si igitur haec tria opponimus nobis, qui licet quotidie peccemus, venia tamen nobis est promissa; si poenitentiam agamus, tunc merito dicemus quoniam misericordia Domini plena est terra (Psal. XXXII) .
 
 
-[0135B] {#pl.146.0135b}
+[135B] {#pl.146.135b}
 Item tria argumenta inveniuntur, in quibus cuncta Dei flagella, in hoc saeculo facta, bona et pia esse probantur. Unum quidem est in his qui mittuntur ad scholam vel ad quamlibet artem discendam, quam nemo sine flagellis discere valet; aliud est in his quibus pro infirmitate superanda amaritudo medicinae exhibetur magna; tertium vero est in his qui ad tantam stultitiam prorumpunt, ut nequeant aliter ad debita jura subdi nisi variis modis fuerint afflicti. Hujusmodi igitur flagella cum fuerint ab hominibus gesta, nemo peritorum culpare solet illa. Unde et divina flagella tanto minus sunt culpanda, quanto magis Deus est bonus; quia sicut scriptum est: Nemo bonus, nisi solus Deus.
 
 
-[0135C] {#pl.146.0135c}
+[135C] {#pl.146.135c}
 Sunt et tria tempora, id est praeteritum, praesens et futurum: in quibus omne quod fuit, et est, quodque fiet, retinetur quasi collectum.
 Tribus quoque modis Deus ad nos loquitur in Scriptura sacra, pronuntiando videlicet, et admonendo, atque increpando. Ibi enim pronuntiatur omnibus, quae bona vel mala sint, et quae gloria bonorum vel poena malorum reposita sit in futuro saeculo. Ut in Evangelio: Qui crediderit, et baptizatus fuerit, salvus erit; qui autem non crediderit, condemnabitur. Et in psalmo: Custodit Dominus omnes diligentes se, et omnes peccatores disperdet. Ibi etiam omnes admonentur ut fugiant a malo, faciantque bonum. Ut in Evangelio: Vigilate omni tempore, ut digni habeamini fugere quae ventura sunt. Et in propheta: Quaerite Dominum, dum inveniri potest, etc. Eodem modo increpantur ibi omnes peccatores cur in mandatis Domini sint nimis negligentes. Cujus nimirum increpationis verba proferuntur ita: Ut quid diligitis vanitatem, et quaeritis mendacium? Et iterum: Usque judicatis iniquitatem, et facies peccatorum sumitis? Talibus autem verborum modis ideo nunc utitur Deus, ut post hanc vitam nemo possit habere excusationem aliquam ignorantiae.
 
 
-[0135D] {#pl.146.0135d}
+[135D] {#pl.146.135d}
 Sunt etiam tres virtutes, id est fides, spes, charitas: in quibus omnis spiritualis vita et incipit, et maxime ad perfectionem tendit. Per charitatem enim omne bonum perficitur.
 
 
-[0136A] {#pl.146.0136a}
+[136A] {#pl.146.136a}
 Haec igitur ac his similia spiritualis intelligentiae dicta, quae in libris meis inveniri possunt scripta, et investigare et scribere studui, cum multos prudentiae saecularis amatores cernerem occupatos in spherae et horologii et astrolabii labore, nec non in varia stellarum contemplatione. Quae scilicet quamvis et ego dicere possem, pro eo tamen quod in illis laborantes inspexi deficere in via Dei, id est in dilectione Dei et proximi, in humilitate aliisque virtutibus, animum meum ab eis averti.
 Et ut hoc melius credatur quod de prudentiae saecularis amatoribus jam dixi, exemplum referam de quodam homine prae multis prudentiam saecularem sequente, mihique notissimo. Hunc namque licet per multos annos docuerim bene scribere, recte juxta grammaticam legere, rite juxta Boetii monochordum psallere, saepissimeque eum monuerim praecavere ne a prudentia saeculari deciperetur, licet etiam tanta sibi beneficia exhibuerim, ut nequeant facile enarrari; inveni tamen in eo quoddam genus sapientiae quod et dictu et auditu constat miserabile. Ideo autem hoc genus sapientiae appello, quia ipse pro sapientia fecit et adhuc facit, ut scilicet mihi malum pro bono reddat.
 
 
-[0136B] {#pl.146.0136b}
+[136B] {#pl.146.136b}
 Postquam igitur illum instruxi, sicut superius dixi, tunc ipse, juxta ritum prudentiae saecularis elatus, non solum ea quae ego illi de communi regula monochordi dixeram, sed etiam hoc quod quidam Patres scribendo proferunt contempsit, et potenter in carminibus antiquis, aliter quam mihi rectum videretur emendavit. Tunc ego putans eum aliquid reminisci quantam benignitatem sibimet exhibui, saepius illum admonui tam scriptis quam dictis ut attendere dignaretur quia non conveniret tam insolita et imperita emendatio. At ille, admonitionis meae verba pro nihilo deputans, in sententia sua permansit. Cumque super hac re quererer, sibique querela mea a quibusdam suis atque meis amicis denuntiata fuisset, loquebatur ita de me quasi nesciret quis essem, vel quid vellem. Tantam igitur negligentiam a prudentissimo amico meo mihi factam ideo hic patefeci, ut, juxta hoc quod Dominus in Evangelio admonet, dicens: Si peccaverit in te frater tuus, vade et corripe eum inter teipsum solum; usque si Ecclesiam non audierit, sit tibi sicut ethnicus et publicanus, ego etiam Ecclesiae dicerem quid erga me fecisset frater meus, ipsaque judicaret quid inter nos agendum foret. Nam quod de secreta admonitione faciendum praeceptum est a Domino, satis me fecisse spero. Praemia fer digna scriptoris, virgo benigna; Airammum cognosce tuum, veniam sibi posce.

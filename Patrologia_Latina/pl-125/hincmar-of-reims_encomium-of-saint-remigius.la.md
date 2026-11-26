@@ -1,17 +1,17 @@
 ---
-id: pl.125.5802
-sigla: pl.125.encomium-of-saint-remigius
+id: pl.125.5802.la
+work: pl.125.5802
 title: "Encomium of Saint Remigius"
-work: "Encomium of Saint Remigius"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1196C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5802.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Encomium of Saint Remigius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1196C  
-
 [125] {#pl.125.125}
 Encomium S. Remigii
 XXII. ENCOMIUM EJUSDEM SANCTI REMIGII, ER HINCMARUM ARCHIEPISCOPUM RHEMENSEM.(Apud Surium, ibid.)

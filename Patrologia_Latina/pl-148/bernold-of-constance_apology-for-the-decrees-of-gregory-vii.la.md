@@ -1,17 +1,17 @@
 ---
-id: pl.148.3100
-sigla: pl.148.apology-for-the-decrees-of-gregory-vii
+id: pl.148.3100.la
+work: pl.148.3100
 title: "Apology for the decrees of Gregory VII"
-work: "Apology for the decrees of Gregory VII"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3100.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Apology for the decrees of Gregory VII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Apologeticus pro decretis Gregorii VII
 APOLOGETICUS BERNALDI PRESBYTERI PRO DECRETIS GREGORII VII PONTIFICIS MAXIMI EDITIS IN SYNODO ROMANA Adversus Simoniacos et incontinentes altaris ministros Nunc primum in lucem editus, ex duobus manuscriptis codd. altero Ratisbonensi, altero Weingartensi.
@@ -391,5 +390,5 @@ Quicunque igitur suo legitimo pastori debitam obedientiam tribuerit; etiam princ
 Has igitur et hujusmodi rationes quicunque saltem e rudibus fideliter inspicere dignabitur, nullatenus praedicta nostri apostolici statuta proscribere conabitur, praesertim cum videat evidentissime eadem ex SS. Patrum sententiis, imo ex divinis Scripturis emanasse. Poteram vero quam plures alias rationes superioribus adnectere, et innumerabilia SS. Patrum exempla praefatis statutis assignare, sed ea hic consideratione praetermisi, ne gravis essem idiotis, quibus hic specialiter satisfacere proposui, quibus pauca ex multis tam indubitatae veritatis sufficere possunt, si indagandae potius veritati quam infructuosae contentioni operam dare volunt. Finis.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 JULIUS I, in rescripto ad Orientales; Rom. editio, pag. 208. Nec ullam Synodum ratam esse legitimus, quae ejus non fuerit. In C. R. desideratur. Exstat haec epitome canonum ab Adriano confecta et Carolo Magno tradita. Vide c. 1, q. I, c. 8. Haec periodus in C. R. desideratur in contextu; sed tamen est ad marginem. De hoc dicto S. Hier. lege Bellarmin., lib. de Clericis, cap. 15. Hic liber non censetur S. Cypriani. De Timotheo Aeluro lege Baronium tom. VI, anno Christ. 457, num. 12 et seqq., et anno 460 et 475, 476, 477. Haec, quae hic citat Bernald, non sunt Patrum concilii Chalcedonensis, sed episcoporum quorumdam in epistola ad Leonem imp. quae cum aliis epistolis ab illustribus personis pro concilio Chalcedonensi scriptis habetur ad calcem concil. Chalcedonens., tom. II Concil., novae edit. Colon fol. 161 columna 2. Locus sancti Leonis in eadem epistola sic habet: Ad meum tendit reatum, si paternarum regulae sanctionum, quae in synodo Nicaena ad totius Ecclesiae regimen, Spiritu Dei instruente, sunt conditae, me (quod absit!) connivente, violentur; et major sit apud me unius fratris voluntas, quam universae domus Domini communis utilitas. C. R., quos synodus iniqua damnaverat, et damnandi nulla existente synodo.

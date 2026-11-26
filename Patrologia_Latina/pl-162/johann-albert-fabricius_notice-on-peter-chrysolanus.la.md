@@ -1,17 +1,17 @@
 ---
-id: pl.162.4639
-sigla: pl.162.notice-on-peter-chrysolanus
+id: pl.162.4639.la
+work: pl.162.4639
 title: "Notice on Peter Chrysolanus"
-work: "Notice on Peter Chrysolanus"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4639.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Notice on Peter Chrysolanus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Notitia
 NOTITIA HISTORICA IN PETRUM CHRYSOLANUM(FABRIC., Biblioth. med. et inf. Lat., I, 436)

@@ -1,17 +1,17 @@
 ---
-id: pl.137.1245
-sigla: pl.137.index-of-latinity-in-the-works-of-hrotsvit
+id: pl.137.1245.la
+work: pl.137.1245
 title: "Index of Latinity in the Works of Hrotsvit"
-work: "Index of Latinity in the Works of Hrotsvit"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1245.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Index of Latinity in the Works of Hrotsvit
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Uncertain author  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Index Latinitatis in opera Hrotsuithae
 INDEX LATINITATIS. IN HROTSUITHAE OPERA. Revocatur Lector ad ciffras crassiores textui insertas.
@@ -73,5 +72,5 @@ U
 V 33. Utitur etiam Cicero ap. Nonium hoc vocabulo, e. g. alta despectio. Tempusculum, pro breve tempus, 46. Tenebricolarum rex, pro Diabolus, vel hostis generis humani, 47. Tenere stirpem, pro habere, 77. Teneritudo, pro tenero corpore, etiam ap. Varronem, 54. Teneritudo aetatulae, pro tenera aetate, 61. Tentamentum, pro tentatio, etiam legitur apud Virgilium, Aen. VIII, 144 , 134 . Tentatrix dextra, i. e. palpans dextra, 89 . Terratenus, pro in terram vel humi, 10 . Tinnitas responsi, pro sonus responsionis, 36 . Tis, antiquus genitivus, pro tui, sic Plautus Mil. A. IV, sc. II, v. 42 , 142 , 159 . Triduanae induciae, pro trium dierum induciae. Triduanus legitur ap. Apuleium et Hieronymum, 62 . Turpi udinis locus, pro lupanari, 77 . Undiquessecus, pro undique, vel circumcirca, omni ex parte, 57 . Universale vitiorum, pro universa vitia, 71 . Usia, pro οὐσία, essentia, sive substantia, etiam apud JC. Ulpianum in l. 9 , D. De contrah. empt., 43 , 74 . Usque, pro donec, 87 . Usque solum stratus, pro usque ad solum vel in solum, sive terram stratus, prostratus, 108. Usurpasse servituti tuae castella, pro usurpare, i. e. vindicare usibus tuis castella, 14 , 24 . Ut, causalis, cum indicativo modo, e. g. ut non solum gaudent, sed etiam fulgent, pro gaudeant, fulgeant, 17 , 34 . Ut dedignantur, pro ut dedignentur, 57 . Ut sentit, pro ut sentiat, 117 . Utquid, pro quo vel quorsum, 50 . Vacare in aliqua re, pro alicui rei, 13 . Vacua spes, pro inanis spes, 25 . Valere praesens, ut Graecum, εὗτυγχάνειν positum, 13 . Vanitati deservire, pro rebus caducis, inanibus servire, se dedere, 35 . Velle et posse, pro voluntas, 28 . Velle, pro voluntas, e. g. juxta sui velle i. e. juxta voluntatem suam. Velle tuum, i. e. voluntas tua, 32 . Velle pravum moliri, i. e. moliri pravum vel scelus, 27 . Velle nostrum, pro voluntate nostra, est Graecismus, 66 . Venerationem inferre metallis, pro venerari metalla, vel veneratione prosequi, 61 . Veneratur, deponentis forma, pro veneratione afficitur, 83 . Veniat mea petitio, pro locum mea petitio habeat, 68 . Verbula, pro verba, 113 . Vereor quod non, pro vereor ut, 66 . Vesci de fructu, pro vesci fructu, 94 . Veternus, adjective, pro veterno laborans, veternosus, 30 . Vicem amori impendere, pro respondere amori, vel in amore, 24 . Viceni anni, pro viginti anni, distributivum pro cardinali, 32 . Videmur Augustos, pro Augusti, 14 . Virgo vetula, pro Eva, matre viventium, 72 . Visceratenus concussa, pro tota mente perculsa, 48 . Visceratenus conturbor, pro ex animo conturbor, tota mente conturbor, 35 , 41 . Visceratenus amplexari, pro ex animo complecti, 26 . Viscerum latibula, pro viscerum recessus, 28 . Voces in altum ejulando dare, pro vocem ejulando attollere, 34 . Volitant totae renae, pro venae prae gaudiis quasi exultant, 106 . Volutare, pro, volutari, e. g. ut in terrae volutes intimis, pro voluteris, 33 . Volvere annum, pro agere annum. Item, Olympiades, it. lustra, 59 .
 
 
-[137] {#pl.137.137}
+[137] {#pl.137.137.2}
 This index refers only to the works of Hrothsuita found between columns 0971 and 1196. The citations are to the boldface numbers inserted into the text and not to Migne' s column numbers.

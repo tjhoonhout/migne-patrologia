@@ -1,17 +1,17 @@
 ---
-id: pg.158.2741
-sigla: pg.158.preface-to-the-psalms
+id: pg.158.2741.grc
+work: pg.158.2741
 title: "Preface to the Psalms"
-work: "Preface to the Psalms"
 creator: "Job the Monk"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 158"
+authority-type: father
+edition: "PG 158"
 columns: "1053–1056"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2741.xml)"
 status: current
-anchors: "sigla.reference — {#pg.158.colN}"
+anchors: "migne-column — {#pg.158.colN}"
 ---
 
 # Preface to the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.158.colN}"
 **Author**: Job the Monk  
 **Series**: PG 158  
 **Columns**: 1053–1056  
-
 [1053] {#pg.158.1053}
 JOBI MONACHI PROŒMIUM IN PSALMOS.
 JOSEPHI PATRIARCHÆ EPITAPHIUM. (Acta conc. Florent. ab Horatio Justiniano collecta. Romæ 1658, fol., p. 281.)
@@ -34,12 +33,6 @@ JOB MONACHUS
 MONITUM.
 A Junctaque Romanæ est me duce Graia fides. Nec mora; decubui, nunc me Florentia servat, Qua nunc concilium floruit urbe sacrum. Felix, qui tanto donarer munere vivens, Qui morerer voti compos et ipse mei.
 Scopus est nobis sponte hic Davidicas voces rursum atterere, tanquam aromaticam quamdam thyniamatum fragrantiam investigantibus, unde animus, mens, omnisque sensus exhilaratur : non utique, quod antiqui Ecclesiæ magistri, atque theologi imperfecte illas post alios exposuerint, aut quomodocunque negligenter consideraverint, atque inspexerint, nobisque dilucidandos post se reliquerint. Non sane : absit hoc eorum sapientiæ simul et gratiæ prorsus injurium : plene enim, absolute, et apto modo, quo non melior alter, omnia ab ipsis dicuntur describunturque. Et imperfecta, secundum permissionem a Domino factam, ab ipsis virtute, ac dono sancti Spiritus completa sunt. Sed cum nihil sit aliud præter canonicæs Scripturas, quod vehementi desiderio persequi, nec non eloqui, ac mente volvere, omnique vitæ cursu investigare constituerim, nihilque utilius
-JOB THE MONK’S PREFACE TO THE PSALMS.
-JOB THE MONK
-NOTICE.
-JOB THE SINNER’S PREFACE TO HIS COMMENTARY ON THE PSALMS.
-Our purpose in venturing to unfold the sacred utterances of David, as though stirring up some aromatic fragrance of incense and delighting soul, mind, and every sense, is not to suggest that the divine teachers and theologians of the Church of old, in expounding these utterances along with the other Scriptures, examined and contemplated them inadequately or with any negligence, and so handed them down to us who came after them. Certainly not: such a thing is far removed from their wisdom and grace alike. For they have said and recorded everything fully and perfectly, and in a manner that could not be bettered; and whatever was lacking has been supplied by them through the power and grace of the Holy Spirit, in accordance with this promise of the Lord. Rather, having chosen, next to the canonical Scriptures, to breathe and speak these utterances above all, to turn them over in my mind, to dwell upon them throughout my life, and to have nothing else
-at the threshold now, at such a time and in such a condition, save by offering these words alone as a prayer. May the same be granted equally to all who bear the name of Christ. Henceforth relying on the utterances of the blessed Fathers and teachers, which, after the first and true light, “which enlightens every person coming into the world,” and his words and commandments of eternal life, suffice to enlighten anyone whatsoever, I too, emboldened by their prayers, have launched the frail little boat of my understanding upon the open sea of their spiritual knowledge, to sail safely alongside their sound, richly laden merchantmen and cargo ships and accompany them on their course. Someone might say that some will perhaps find our work rather more elegant, since its manner is also somewhat novel. I have placed my trust in the same wise helmsman and Master, God the Word, and in the same fellow workers, equipment, and instruments—the champions of the word and guardians of our souls—and in the same assistance of favorable winds, the help and grace of the all-holy Spirit. By his power and their supplications I have been brought into the harbor of the divine will, in words as well as in deeds. Hence perhaps no one would readily condemn us if we have ventured so far in boldness and have not ourselves, along with the many excellent men who came after them, rested content with the lengthy, varied, and beneficial discourses of the divine Fathers.
 
 
 [1055] {#pg.158.1055}

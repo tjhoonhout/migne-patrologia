@@ -1,17 +1,17 @@
 ---
-id: pl.196.7978
-sigla: pl.196.on-the-superexcellent-baptism-of-christ
+id: pl.196.7978.la
+work: pl.196.7978
 title: "On the Superexcellent Baptism of Christ"
-work: "On the Superexcellent Baptism of Christ"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1016D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7978.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Superexcellent Baptism of Christ
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1016D  
-
 [196] {#pl.196.196}
 De superexcellenti baptismo Christi
 DE SUPEREXCELLENTI BAPTISMO CHRISTI.

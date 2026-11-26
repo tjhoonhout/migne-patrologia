@@ -1,83 +1,82 @@
 ---
-id: pl.058.2986
-sigla: pl.58.critical-observations
+id: pl.058.2986.la
+work: pl.058.2986
 title: "Critical Observations"
-work: "Critical Observations"
 creator: "Jacques Basnage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
-columns: "58–0784C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 58"
+columns: "58–784C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2986.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Critical Observations
 
 **Author**: Jacques Basnage  
 **Series**: PL 58  
-**Columns**: 58–0784C  
-
+**Columns**: 58–784C  
 [58] {#pl.58.58}
 Animadversiones criticae
 JACOBI BASNAGII ANIMADVERSIONES CRITICAE DE S. FAUSTO RHEGIENSI, AN FUERIT SEMIPELAGIANUS ET ANIMAS MATERIALES DOCUERIT; AN VERSIPELLIS, EPISTOLAS LUCIDO ET BINIS CONCILIIS SUPPOSUERIT, ETC.
 I. Diversa gaudet et laborat fama Faustus Rhegiensis, quippe qui a plurimis inter divos recenseatur, suffragante Ecclesia cujus fuit episcopus. Nam in ejus honorem diem festum hactenus celebrat. Nutaverat olim Baronius, qui illum versipellem vulpeculam appellabat. Sed Ecclesiae Rhegiensis precibus, cujus auctoritati multum detrahebat annalista celeberrimus, impulsus, pristinam mutavit sententiam, ut legitur in praefatione Canisiana, quam hic descripsimus integram (Vide superius in hac ipsa pag.). In varia abeunt tum veteres tum recentiores. Illum laudare videtur Sidonius Apollinaris, in litteris ad ipsum scriptis; sed an jocari voluerit, et nimium Fausti studium circa philosophiam eteloquentiam, quam sectari conabatur, ridere, aut laudare, dicere nolim. Occurrunt saltem plurima quae interpretatione benigna prorsus indigent. Reformidabat Sidonius acerrimum Fausti ingenium, qui ab eo litteras exspectabat, et receptas censurae subjiciebat: « Idque votivum mihi granditer fuit ac peroptatum, ut epistola injuncta nec denegaretur scripta amicitiae, nec subderetur lecta censurae. » Quid sonent illa verba, viderint interpretes. « Quin potius animam male sibi consciam et per horas ad poenalis vitae debita contremiscentem frequentissimis tuis illis et valentissimis orationum numerare suffragiis, precum peritus insulanarum, quas de palaestra congregationis eremitidis, et de senatu Lirinensium cellulariorum in urbem quoque, cujus ecclesiae sacra superinspicis, transtulisti, nihil mutatus abbate. » Videtur Sidonius ridere tum senatum cellulariorum, tum disciplinam monasticam, quam tumido nimis animo Faustus ad dignitatem episcopalem promotus, et inde sacra superinspiciens observabat, ut plebi caeterisque facilius imponeret, abstinentissimam vitam professus, et non secretam crucem, sed publicam vanitatem jactantia ventosi tumoris exaggerans, quantum potuit venenatam disputationem, velut indeclinabilis virtutum servator, induxit, inquiebat Avitus ep. 4. Hanc firmat conjecturam controversia, quanquam levissima, inter Sidonium et Faustum nata. Miserat Faustus Riochatum monachum et antistitem ad Britannos, Contribules suos, et ei Libellos duos, in Aquitania celandos, Britannis solum legendos, commiserat. Remansit apud Sidonium Riochatus per bimestre, propter motus tunc temporis in Gallia concitatos; et qui de Fausto saepius loquebatur, de Scriptis ipsi commissis tacuit penitus. Sed in itinere postmodum Riochatum, inquit Sidonius, cito profectum, cum quipiam de viatoribus prodidissent, mysticae gazae clausis involueris clam ferre thesauros, pernicibus equis insecutus abeuntem, qui facile possent itineris pridiani spatia praevertere, capti hospitis genua complector, jumenta sisto, frena ligo, sarcinas solvo, quaesitum volumen invenio, produco, lectito, magna ex magnis capita defrustans. Inde Sidonii amarissimae fluxerunt querelae ad Faustum ipsum, an supercilium tanquam rigidi plosoris extimescebas? an ideo me fastidiendum negligendumque curasti, quia contemneres juniorem? quod parum credo; an quia indoctum? quod magis fero, etc. Haec strictissimam non sapiunt amicitiam. Intra muros peccatur et extra. Non debuit amicum celare, si Faustus fuit amicissimus, scripta quae mittebat in Angliam; nec Sidonius festinantis monachi vestigia sequi, ut ea scripta sibi vindicaret. Autumant plerique haec scripta fuisse duos de Gratia et Libero Arbitrio libros; sed Mauguinus praeses non potuit sibi Sirmundum tanquam suffragantem indicare; quippe qui in notis haec opera Fausti periisse tuetur, ea potissimum ratione, quod Sidonius, qui hoc opus operosissimum legerat, bipartitum sub dialogi schemate, sub causarum themate quadripartitum fuisse affirmet; quae libris de Gratia non conveniunt.
 
 
-[0779C] {#pl.58.0779c}
+[779C] {#pl.58.779c}
 Inter veteres Fausto refragantes recenseri debent Avitus, Viennensis praesul, et Ado (Chronicon ad an. 492) , ejusdem urbis episcopus, qui scribit, dum Pelagianum dogma destruere conaretur, in errorem esse lapsum, et ideo liberum arbitrium docuisse, ut illuminatio ejus et salus non sit a Christo, sed a natura. Eum denique virum profundae calliditatis appellat Isidorus Hispalensis.
 
 
-[0779D] {#pl.58.0779d}
+[779D] {#pl.58.779d}
 II. In diversa plane abeunt recentiores, prout partium studio abripiuntur. « Quis aequo animo ferat Faustum vexari passim a multis, traducique tanquam haereticum? » inquit Sirmundus. Culpam criminis rejicit in Maxentium, Scytham monachum, qui longas habuit lites circa gratiam, de quibus alibi. Deinde inducit viros, eo tempore celeberrimos, Hilarium Arelatensem, Gennadium, Maximum, et Hilarium pontificem. Nec diffitetur tamen ab Avito Viennensi et Fulgentio plura in scriptis Fausti notata, et naturae nostrae ad fidei initium et alia plus aliquanto tribuere visus est quam par erat (Sirmundi Historiae praedest. cap. 8) . Sed hujus sententiae vindices appellat Patres Graecos, imo ipsum Augustinum, antequam mentem mutasset, ut caetera omittam.
 
 
-[0780A] {#pl.58.0780a}
+[780A] {#pl.58.780a}
 Stat ab altera parte Mauguinus praeses, vir doctissimus, Praedestinatianae fabulae confutator, qui non modo Faustum deprimit, sed in eum invehitur ut versipellem vulpeculam et impostorem, qui Lucidi epistolam, et subscriptiones conciliorum finxit, ut aliis facilius illuderet.
 III. Mediam tenemus beatorum viam. Peccat Sirmundus, quantumvis eruditissimus, cum Fausti patronos, Hilarium, Gennadium, etc., Semipelagianos, laudat. Deinde Fulgentii et Aviti Viennensis objectiones frivola ratione conatur eludcre. Peccat Mauguinus, qui multa velut fictitia Fausto tribuat. Miramur tamen Faustum inter catholicos et sanctos recenseri.
 
 
-[0780B] {#pl.58.0780b}
+[780B] {#pl.58.780b}
 Primo binos de Libero Arbitrio et Gratia libros Faustus edidit, quos laudavit Fulgentius, et damnavit Gelasius pontifex. Initium ducebat a Pelagianis, quos ab exordio confutare videbatur, sed postmodum, tacito Augustini nomine, gratiae praevenientis et praedestinationis gratuitae assertores vehementius exagitavit. Latebat haeresis, secundum Baronium, ut latet anguis sub prominentibus floribus. Et revera haec habet ipse Faustus: « Sicut omni homini manum oculumque donavit Deus, ita similiter omni homini voluntatem, ut eam versaret, indulsit justitia. Ergo in homine non personale, sed generale et publicum munus est. Aditus capessendae salutis, quasi fons quidam in medium hujus mundi expositus, et in commune concessus ad hauriendum universis patet, ut largiori merito reus sit, qui haurire neglexerit. » Attamen nec plus aequo naturae tribuisse negat Sirmundus.
 
 
-[0780C] {#pl.58.0780c}
+[780C] {#pl.58.780c}
 Altera de materialitate animarum sententia legitur in epistola 16, quam publici juris fecit Canisius. Probat scilicet Faustus nihil praeter Deum infinitum, esse spirituale, et animam esse corporalem, cum sit localis. « Licet enim, inquit, non pronuntiemus nonnullas esse spirituales substantias, ut angeli, archangeli, caeteraeque virtutes, ipsa quoque anima nostra, vel certe aer iste subtilis, tamen incorporeae nullatenus aestimandae sunt; habent enim secundum se corpus, licet multo incomparabiliter tenuius quam nostra sunt corpora. » Haec extenuare poterunt Origenis caeterorumque Patrum, qui talia docuerunt auctoritate, quicunque voluerint. Legatur tamen hic epistola 17, in qua locales et materiales tum animas tum angelos esse vehementer contendit. Nos igitur uni litantes veritati, genuinam Scriptoris mentem elucidamus, et sequimur Mamertum Viennensem, qui, tacito Fausti nomine, sententiam ejus de animabus, scripto mox edito confutavit, eadem methodo usus, cujus inventor tamen dicitur Cartesius.
 
 
-[0780D] {#pl.58.0780d}
+[780D] {#pl.58.780d}
 IV. Fuit igitur Faustus Semipelagianismi defensor acerrimus, et animas materiales docuit, et lites vehementiores habuit cum Forojuliensi episcopo, cujus abbas jura sibi vindicabat, et ea ratione damnatus est ab Arelatensi concilio, ut patebit inferius. Eamdem habuit patriam, Britanniam scilicet, quam Pelagius, et ex ea apud Gallos uterque transfretavit. Philosophicis multum incubuerat studiis, quippe philosophiam ejus pedissequam et lateri comitem inseparabilem appellabat Sidonius Apollinaris. Deinde forenses agitavit causas; nam, ipso Sidonio teste, palaestris exercebatur urbanis; postmodum monasticam professus vitam, Lirinensis monasterii, tunc famosissimi, creatus est abbas, anno 433. Non enim Baronii sequenda hic sunt vestigia, qui circa Fausti tempora plurimum peccavit. Honorato abbati, qui ad sedem Arelatensem promotus est successit Maximus, anno 426. Rexit abbatiam Maximus per annos septem, quibus peractis, ad sedem Rhegiensem translatus est anno 433. Superest igitur ut Faustus, qui Maximo successit, abbas creatus fuerit eodem anno 433. Viginti duo aut circiter annorum spatio, abbatiam Lirinensem gessit, et eo tempore in locum Maximi defuncti episcopus Rhegiensis suffectus est. Ad annum 472 ejus episcopatum refert Baronius; sed errat, ex calculo superius indicato. Debuit enim episcopus ordinari anno 455, quippe cum lites de jurisdictione agitarentur inter Leontium Arelatensem, et Mamertum Viennensem an. 463, Hilarius pontifex, Faustum et Auxanium, coepiscopos et fratres nostros, judices et concilii praesides delegavit. Lataque ab iis sententia, idem papa eodem anno ab episcopis definita roboravit; inde concluditur multo prius quam Baronius conjecit, episcopum fuisse Faustum. Sed calculus noster ex eo confirmari debet, quod Maximus adfuerit Arelatensi concilio, in quo maxima controversia inter Faustum, abbatem Lirinensem, et Theodorum, episcopum Forojuliensem, fuit dijudicata. Oraverunt Patres praesulem ut ad recipienda satisfactionum remedia festinaret, et Faustum abbatem, indulta culpae venia, in pristina pace, toto caritatis affectu reciperet, et ad insulam ac congregationem ipsi, Deo dispensante, commissam, cum sua gratia et caritate remitteret. Adfuerunt igitur concilio Arelatensi III, tum Maximus, tum Faustus, qui jura Forojuliensis episcopi usurpare conabatur, et ideo a societate ipsi commissa segregatus. Dubitant eruditi quo tempore congregatum fuerit illud concilium; sed biennio tantum distant Binius, qui an. 453, et Pagi, qui anno 455 habitum fuisse conjiciunt. Sed potuit anno sequenti diem suum obiisse, et deinde, elapsis aliquot mensibus, Faustus ejus obire vices. Quidquid sit, pugnant omnes adversus Baronium, qui nec audiendus ubi Prosperum Aquitanum, qui nunquam fuit episcopus, Maximi, Faustum vero Prosperi successorem facit. Per triginta quinque annos et ultra sedem episcopalem tenuisse conjici potest, non modo ea ratione quod mirarentur omnes quod Faustus nec senesceret nec obiret, sed quia Gennadius, qui scripsit anno 490 viventem adhuc Faustum referebat, « Viva voce, inquit ille, doctor egregius Faustus creditur et probatur. » Et revera ad hunc usque diem vitam protraxisse patet, quia conciliis Arelatensi et Lugdunensi adfuit, aut saltem eorum jussu, eorum canones et decreta scriptis adhuc vindicavit, ut probaturi sumus adversus Gaulminum, ea concilia tanquam a Fausto supposita rejicientem.
 
 
-[0782A] {#pl.58.0782a}
+[782A] {#pl.58.782a}
 V. Epistolas Fausti et Lucidi, tanquam hominis personati, et subscriptiones duodecim episcoporum, quas epistolae suae ad Lucidum apposuit Faustus, quinimo Arelatense et Lugdunense concilium, quorum sententiam interpretari jussus erat, fictitia, et ab homine haeretico, aut, ut loquitur Baronius, versipelle vulpecula supposita, magnis conatibus contendit vir celeberrimus, et Mauguinus praeses autumat, hac ratione posse vindicari facilius causam quam tuetur, Augustinianam, si nullatenus ejurata fuit a Lucido, nec damnata suffragiis episcoporum Gallicanorum. Pendeant quantum voluerint alii, et fidem pendere faciant ab hominum auctoritate, fidem historicam violare non patimur, ut fucum faciamus posteritati et praesentibus. Nec inde patitur aliquod detrimentum fides quae ab auctoritate divina pendet.
 
 
-[0782B] {#pl.58.0782b}
+[782B] {#pl.58.782b}
 VI. Haec sunt praecipua Mauguini argumenta: 1o Gennadius ipse, Semipelagianus, nec Avitus, errori infensus, nec ullus, praeter Faustum, de personati Lucidi ejuratione binisque conciliis mentionem fecit. 2o Verisimile non est tot Ecclesiae Gallicanae praesules celeberrimos Augustini dogmata damnasse, Semipelagianismumque calculo suo probasse. 3o Ex codice ms. quem descripserat Canisius patet illas subscriptiones additas epistolae Fausti ad Lucidum, et variant saepius nomina praesulum subscribentium. 4o Quinimo Leontii nomen, qui praeesse debuit Arelatensi concilio, abest in codice Hincmari, apud quem Leucadius subjicitur. Denique verum non est Lucidum epistolam, quae protruditur, exarasse. Argumenta plurimi minus probantia silentio premimus, ne librum animadversionis loco conficiamus.
 
 
-[0782C] {#pl.58.0782c}
+[782C] {#pl.58.782c}
 VII. Nos Faustum ut tantae fraudis reum damnare non possumus. Vir profundae calliditatis, ab. Isidoro, et vulpecula a Baronio appellari potuit, et Semipelagianismum summa cum calliditate propugnare. Sed quid opus erat illi Lucidum, privatum hominem, ab errore revocatum, in scenam inducere, aut nova concilia fingere? 1o Habetur epistola Fausti, et abnegatio Lucidi, nec ullo possunt argumento rejici. Probabiturne talis conjectura simplici suspicione calliditatis? Quis enim credat episcopum celeberrimum, jam senio provectum, hanc fraudem incassum finxisse? 2o Episcoporum sigilla non fuerunt primum epistolae Fausti apposita, solus enim subscripsit; sed potuerunt ab eo tempore praesules rogati eam subsignare, ut tunc temporis saepius factum est. Hoc verum est, omnes episcopos qui hic memorantur ea aetate vixisse, et fuisse notissimos. Variare possunt nomina in variis codicibus; sed et hoc alibi saepius evenit incuria vel oscitantia apographorum. 3o Major occurrit difficultas circa bina concilia quae indicantur; ob silentium tum Gennadii, tum Aviti. Sed nec omnia notantur ab historicis, et argumenta adversantia causae quam tu batur Avitus, potuit silere praesul Viennensis, binos scilicet coetus paucorum episcoporum, a quibus vulnerata fuit veritas. Quidquid sit, habetur epistola Fausti ad Leontium, Arelatensis concilii praesidem. Quis credat ausum fuisse talia scribere, vivente Leontio? viventibus aliis episcopis, a quibus fraudi et mendacii nota tam facile ipsi potuisset inuri? Haec autem leguntur in epistola Fausti ad Leontium Arelatensem:
 
 
-[0783A] {#pl.58.0783a}
+[783A] {#pl.58.783a}
 « Quod pro sollicitudine pastorali, beate Pater Leonti, in condemnando praedestinationis errore, concilium summorum antistitum congregastis, universis Galliarum episcopis consuluistis; quod vero ad ordinanda quae collatione publica doctissime protulistis, operam infirmis humeris curamque mandastis, parum sanctae existimationi consuluistis, et judicio caritatis vos periculo electionis onerastis. » Et his verbis epistola clauditur: « In quo quidem opusculo, post Arelatensis concilii subscriptionem, novis erroribus deprehensis, aliqua subjici synodus Lugdunensis exegit. » Sic Faustus Leontio, testi oculato, Arelatensis concilii praesidi, et Lugdunensis conscio. Nollem ego tali scripto denegare fidem, nec verisimile fit hunc episcopum, eo tempore philosophicis studiis, aetate et doctrina, quantumvis erronea, celeberrimum, scripsisse tanta cum fiducia, et coaetaneo sibi Leontio dixisse, « illum concilium summorum antistitum congregasse ut damnaretur error praedestinationis. » Haec enim fuit origo controversiarum, quippe qui praedestinationem, quanquam gratuitam, necessitatem actionibus et humanae voluntati imponere contenderent Semipelagiani. Nec mirum est episcopos Ecclesiae Gallicanae eam amplexos sententiam, quam plerique tuentur hodierno die.
 
 
-[0783B] {#pl.58.0783b}
+[783B] {#pl.58.783b}
 VIII. Hactenus de conciliis habitis dum nonagenarium ageret annum Faustus. Nunc de Lucido, quem fidem pristinam abnegasse contendunt plurimi, negant alii.
 
 
-[0783C] {#pl.58.0783c}
+[783C] {#pl.58.783c}
 Haec nobis verisimilia saltem videntur: 1o Tunc in Aquitania praesules qui e monasterio Lirinensi eliciebantur, in Semipelagianismum propendere. Unde non mirum videtur concilia non equidem aecumenica, sed provincialia Ecclesiae Gallicanae huic errori auctoritatem conciliasse, Faustumque, qui tot annos vixit, ea qua pollebat subtilitate, conciliorum decreta non modo suffragio, sed et argumentis suis probasse, ut patet ex epistola ad Leontium, quae negari non potest. Quisquis synodorum genio indulserit, hanc veritatem exemplis plurimis probaturus est. 2o Lucidus presbyter, qui partes Augustini tuebatur, maxima suspicione laborabat, tum apud Faustum versipellem, tum apud caeteros his partibus addictos, ut fieri solet. Ideo timore perculsus, et epistola Fausti impulsus, dum mens territa remaneret dubia, quam partem amplecteretur, Fausto obsequi et anathematismis ipsi oblatis subscribere coactus est. De libertate vel coactione sibi imposita judicium nobis ferre non licet. Hoc unum conjicimus, dejerationem cui subscripsit Lucidus, Fausti manu scriptam fuisse, ut fieri solet ab iis qui triumphos agere volunt adversus fidei pristinae defensores. 3o Hincmarus erravit, qui haec concilia anno 431 ascripsit; sed debent in posteriores annos rejici. Sunt qui ad an. 475; Pagi vero ad 490 annum assignavit.
 
 
-[0784B] {#pl.58.0784b}
+[784B] {#pl.58.784b}
 Haec sunt nomina praesulum qui subscribere debuerunt: Leontius Arelatensis, sed alii legunt Auxanius; Faustus, Paulus, Eutropius, Pragmatius, Patiens, Megetius, Claudius, Leucadius, Julianus, qui omnes se relegisse dicunt, excepto Eufranio, qui addit: Et admiratus sum plenitudinem sanctam. Lucidus vero tanquam abnegator subsignavit. Subjicitur mox epistola Fausti ad Lucidum, quam omiserat Canisius et ex Sirmundo reponitur (Vid. infra col. 837) , ut totam rei seriem percipiant lectores. Sed admonitio Fausti his praemittenda (Illam nos inter sermones edidimus infra col. 887).
 
 
-[0784C] {#pl.58.0784c}
+[784C] {#pl.58.784c}
 Confer si placet, caput 8 Historiae praedestinatianae, Patrologiae nostrae tom. LIII, col. 685.)

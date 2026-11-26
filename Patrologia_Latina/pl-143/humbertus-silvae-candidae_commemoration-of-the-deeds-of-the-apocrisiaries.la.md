@@ -1,17 +1,17 @@
 ---
-id: pl.143.5980
-sigla: pl.143.commemoration-of-the-deeds-of-the-apocrisiaries
+id: pl.143.5980.la
+work: pl.143.5980
 title: "Commemoration of the deeds of the apocrisiaries"
-work: "Commemoration of the deeds of the apocrisiaries"
 creator: "Humbertus Silvae Candidae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5980.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Commemoration of the deeds of the apocrisiaries
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Humbertus Silvae Candidae  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Commemoratio eorum quae gesserunt apocrisarii
 INCIPIT BREVIS ET SUCCINCTA COMMEMORATIO EORUM Quae gesserunt apocrisarii sanctae Romanae et apostolicae sedis in regia urbe, et qualiter anathematizati sunt Michael cum sequacibus suis.
@@ -48,5 +47,5 @@ Item alia excommunicatio ibidem facta in praesentia imperatoris et optimatum eju
 « Quicunque fidei sanctae Romanae et apostolicae sedis ejusque sacrificio pertinaciter contradixerit, sit anathema, Maranatha, nec habeatur Christianus catholicus, sed prozymita 2 haereticus, Fiat, fiat, fiat. »
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Narrat contraria Michael; asserit enim legatos semper renuisse concilium et imperatoris jussu fuisse excommunicatos. Vide Michaelis epistolam apud Coteler. Monum. Ecclesiae Gr. tom. II. Qui azymis in sacrificio uti respuunt.

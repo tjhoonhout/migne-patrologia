@@ -1,42 +1,41 @@
 ---
-id: pl.080.6559
-sigla: pl.80.historical-notice-on-saint-hadoind
+id: pl.080.6559.la
+work: pl.080.6559
 title: "Historical notice on Saint Hadoind"
-work: "Historical notice on Saint Hadoind"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
-columns: "80–0568A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 80"
+columns: "80–568A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6559.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Historical notice on Saint Hadoind
 
 **Author**: Jean Mabillon  
 **Series**: PL 80  
-**Columns**: 80–0568A  
-
+**Columns**: 80–568A  
 [80] {#pl.80.80}
 Notitia historica
 NOTITIA HISTORICA IN S. HADOINDUM.(Mabill., vetera Analect.)
 Domnus Hadoindus Cenomanicae urbis episcopus, et successor beati Bertichramni, natione Francus vel Gallus, nobili ex progenie ortus. Hic restauravit atque renovavit multa monasteria in parochia Cenomanica, atque eadem monasteria regulariter degere instituit. Ipsius quoque tempore quidam vir Alanus nomine, qui habebat res suae proprietatis multas, et habebat unicum filium, quem ita diligebat ut animam suam. Quadam vero die praedictus Alani filius venationem exercens in villa proprii patris sui, cujus vocabulum est Doliacus (nam propter dolorem quem ibi habuerunt, sic deinceps nominata est, antea vero alio nomine utebatur) qui dum in brogilo praedicti patris in jam dicto Doliaco cervam minabat, equus ejus expavescens, cecidit mortuus de equo expavescente praedictus filius Alani. Hoc autem videns suprascriptus Alanus de solario quo instabat, valde dolore repletus est: consolando tamen nuntiavit uxori suae matrique ejus praedicti juvenis mortem, considerans quippe quod sine causa eveniret. Tunc devotissime Deum coeli exorans, deprecatus est ut taliter res suas ei disponere concederet, qualiter sua esset beneplacita voluntas, et qualiter ex eis regnum mereretur aeternum. Coepit ergo tunc pedes una cum uxore sua ire per monasteria et loca sancta, ac corpora sanctorum quaerere, deprecans die ac nocte intentissime Deum, ut porro inspiraret ei ad quam ecclesiam, secundum Creatoris sui voluntatem tam pro praedicto filio suo suas Domino offerendo res quam et remedio animae suae traderet. Tali vero devotione surgendo, et orando eleemosynasque faciendo, visitabat limina et corpora atque ecclesias sanctorum multorum, ut Dominus, ceu dictum est, ei inspiraret ubi suum traderet proprium, quoniam magnam hereditatem habebat, et nullum habebat filium vel filiam heredem.
 
 
-[0565C] {#pl.80.0565c}
+[565C] {#pl.80.565c}
 Dum autem supradicto praetextu a monasterio sancti Martini Turonensis revertebatur, et licet multi servi Dei eum orati essent ut ad loca sanctorum quibus insistebant suas res traderet, et si vellet ab eis pretium acciperet, et utrumque haberet, et eleemosynam ex eis et munera. Haec suadebat ei abbas de monasterio Turonensi, in quo sanctus Martinus corpore requiescit; similiter et abbas qui dicitur Duo-Gemelensis monasterii, sive alii praepositi et abbates, et servi Dei multi; tamen ad nullum de praedictis locis ejus intentio se submisit, neque ejus devotio se inclinavit, quia forte Dominus nolebat, et propterea forte non ei hoc agere inspirabat, quia devotissime in hoc Domini voluntatem quaerebat. Dum enim haec agebantur, et, de monasterio sancti Martini Turonensis revertens, ad Cenomanicam praedictus vir properabat civitatem, visitaturus videlicet sanctam matrem et civitatis ecclesiam sanctae Dei genitricis Mariae, et sanctorum Martyrum Gervasii et Protasii, in qua multas eorum meritis operabatur Dominus virtutes. Cum vero taliter properando Pontileuvalensem synodochium milliario a praedicta urbe distante iter ageret, venerunt servi Dei ipsius Pontileuvalensis synodochii, et Hadoindi episcopi obviam, et suscipientes eum cum silentio, et per orationes eum deducentes, omnia necessaria ei voluntarie et diligenter ministrabant, et cum magno honore ei serviebant, quia ad hoc opus praedictus domnus Bertichramnus ejusdem urbis episcopus ipsum synodochium in Pontileuva in honore sancti Martini fecerat, ut omnes adventantes, tam divites quam et pauperes, ibi receptiones haberent; et alimenta et caetera necessaria abundanter inibi acciperent.
 
 
-[0566B] {#pl.80.0566b}
+[566B] {#pl.80.566b}
 Crastina autem die, a praedicto synodochio jam dictus Alanus surgens, ad memoratam matrem ecclesiam oraturus devotissime nudis plantis properabat, quoniam praedicta nocte, dum in praefato synodochio Pontileuva orationi devotissime insistebat, instinctu Dei accensum est cor ejus, ut ad memoratam matrem et civitatis ecclesiam, quae est constructa et sacrata in honore sanctae Dei genitricis Mariae, et sancti Petri apostoli, et sanctorum martyrum Gervasii et Protasii, ad quam et ipse oraturus properabat, omnes traderet res proprietati suae, quod et nutu Dei factum esse nulli dubium est. Haec quoque peragere, ut ei inspiratum erat, cogitans, mandavit domno Hadoindo praescripto episcopo, ut obviam ei veniret, et cum eo considerare valeret, qualiter de suis rebus agere deberet, quia notus ei erat et fidus amicus domnus Hadoindus. Fecit enim domnus Hadoindus ut ei jam dictus Alanus mandaverat, et venit obviam ei, et benigne eum suscipiens per orationes ecclesiarum jam dictae civitatis cum summo honore et magna reverentia deduxit.
 
 
-[0566C] {#pl.80.0566c}
+[566C] {#pl.80.566c}
 Dum autem ad praedictam matrem ecclesiam usque devotissime pervenerunt in eamque intrantes, et pariter orantes coeperunt flere Alanus et uxor ejus, et cum lacrymis voluntatem eorum publiciter patefecerunt; et de eadem ecclesia sanctae Mariae et sancti Petri atque sanctorum martyrum Gervasii et Protasii exire non potuerunt, antequam omnes res proprietatis suae praedicto domno Hadoindo et suis consacerdotibus et ministris atque praefatae matri ecclesiae legaliter per strumenta cartarum sub stipulatione subnixa firmiter tradiderunt. Hoc autem facto, tam hilari animo et laetitia repleti, levesque corpore sunt effecti, atque ad juventutem priorem, virtute Dei et intercessione praedictorum sanctorum sunt reversi, ut omnes hoc videntes stupescerent, nec vidisse, nec audisse cum lacrymis profiterentur, quod nutu et virtute Dei factum esse non dubium est. Tali enim conditione instinctu Dei tradidit memoratus vir Deo devotus Alanus jam dicto episcopo praefatae matri ecclesiae duodecim villas optimas, cum eorum appendiciis, id est, Juliacum, Lucdunum, Ruliacum, Ruppiacum, Sabololium, Quilselidas, Vernum et Vericium, Tanidam, et praedictum Doliacum, in qua praefixus suus filius mortuus fuerat, et Camariacum; et postea per translatas manus, asinarias et caeteras villulas, quarum nomina propter fastidium et taedium legentium hic non inseruimus. In pollegiticis [ Leg. polyptychis] tamen et plenariis sanctae matris praedictae urbis ecclesiae hactenus pleniter reperiuntur insertae. Insuper semetipsum et suam uxorem tradidit praescriptus Alanus memorato episcopo domno Hadoindo, et servis Dei in praedicta ecclesia Domino famulantibus, ut de animabus eorum et corporibus suis magnam haberent curam, et corpora eorum alerent, et animas suas Domino lucrarent. Providebat quoque eos domnus Hadoindus diligenter, et ministrabat eis sufficienter, et ita eis serviebat, sicut servus domino. Memoratus ergo Alanus et sua uxor sub potestate praedicti episcopi studiosissime et devotissime Domino die noctuque militabant, et pro supradictis devotionibus, sicut credimus, regnum Dei adquisierunt, et vitam aeternam, Domino annuente, perceperunt. Vivunt enim cum Christo et sanctis ejus in beata goria, cum quibus in ea et nos eorum fulti orationibus Domino tribuente perpetualiter vivere mereamur. Amen.
 
 
-[0568A] {#pl.80.0568a}
+[568A] {#pl.80.568a}
 Praedicti siquidem domni Hadoindi tempore venit quidam vir sanctus, Domino ducente, sub habitu monastico, nomine Lonegisilus, quaerendo loca ubi aliquam cellulam ad lucrandas animas facere posset. Audiens autem famam praedicti Hadoindi, venit ad eum, deprecans ei vicum suum canonicum, nomine Buxidum, situm videlicet in pago Cenomanico, in condita Sagonense. Erat enim notus ei ipse vicus, quia frequenter ad eumdem locum convenire solebat, quia aptus ei propter frequentiam populi ad lucrandas animas videbatur, et bonos et Deum timentes viros in circuitu ejus habebat, qui eum bene recipiebant; et omnia necessaria ei ministrabant; et insuper monasterium inibi facere suadebant, quod et de eorum rebus augmentari volebant, in quo et animas suas Domino lucrari, ipso docente, mererentur. Haec autem audiens domnus Hadoindus, gavisus est valde, et libenti animo dedit ei praedictum vicum ad jam dictum opus perficiendum, et ad praefatum monasteriolum ad lucrandas Deo animas construendum, suadens ei etiam, ut quod animo, Domino inspirante, habebat opere viriliter perficeret. Et insuper dedit ei praedictus domnus Hadoindus alias reicolas et villulas, in circuitu praefati vici Buxidi sitas, quas praedictus domnus Lonegiselus nominatim eum deprecabatur. Dedit etiam ei memoratus domnus Hadoindus in adjutorium ad jam dictum opus Dei perficiendum totam decimam partem villae suae sedis ecclesiae, cujus vocabulum est Lugdunus; unde Dei servi et ipse in praefato vico et in eodem monasteriolo haberent plenius victualia eorum et vestimenta. Postea vero tam ejus tempore, quam et successorum suorum, multae res ad praefatum monasteriolum a nobilibus et liberis hominibus sunt legaliter traditae. Ipsum namque monasteriolum cum praedictis rebus et omnibus ad se pertinentibus suae sedis ecclesiae subjugatum, et suis successoribus jure ecclesiastico possidendum et canonice gubernandum ejus reliquit temporibus.

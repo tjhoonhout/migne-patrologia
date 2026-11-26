@@ -1,17 +1,17 @@
 ---
-id: pl.148.2005
-sigla: pl.148.life-of-matilda
+id: pl.148.2005.la
+work: pl.148.2005
 title: "Life of Matilda"
-work: "Life of Matilda"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2005.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Life of Matilda
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Vita Mathildis
 VITA COMITISSAE MATHILDIS Oratione soluta ab auctore anonymo scripta et ex ms. Francici Mariae Florentini a Guilielmo Godefrido Leibnitio primum edita.
@@ -170,5 +169,5 @@ Explicit Historia memorandae comitissae Mathildis.
 Anno Dom. 1445, die 9 mensis Augusti, qui est vigilia S. Laurentii post vesperas, translatum olim corpus magnae et nobilissimae comitissae Mathildis, imperialis generis, quae fuit praecipua et singularis dotatrix hujus monasterii S. Benedicti de Padolirone, post patrem suum Bonifacium marchionem, et post avum suum Thedaldum marchionem et fundatorem hujus monasterii, quod prius steterat super octo columnas in ingressu ecclesiae inter primam et columnam secundam, a sinistris ipsius ecclesiae, quoniam jam pro magna (mole) ipsae columnae octo fractae erant: et collocatum fuit ulterius in sinistris juxta parietem ecclesiae ex latere tumbae S. Simeonis; aperto prius tumulo ad certificationem veritatis coram reverendo domino Guidone de Gonzaga reaedificatore ipsius monasterii, et domino Eusebio abbate ipsius monasterii, ac conventu ejusdem monasterii et multis aliis; et comperto eodem corpore integro, unico, ac femineo, et coram eis clauso: et est juxta altare S. Justinae.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Ferrariam. Guilliam. Id est sapientes. An potius legendum sanctos? Scribe. Sacros. [MUR.] Forte omissum veniunt, vel properant. Bardonis. Bondeni. Ceperanum.

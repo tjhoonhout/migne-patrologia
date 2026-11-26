@@ -1,17 +1,17 @@
 ---
-id: pl.175.1857
-sigla: pl.175.prefaces-to-the-1648-edition
+id: pl.175.1857.la
+work: pl.175.1857
 title: "Prefaces to the 1648 edition"
-work: "Prefaces to the 1648 edition"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 175"
+authority-type: father
+edition: "PL 175"
 columns: "175"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1857.xml)"
 status: current
-anchors: "sigla.reference — {#pl.175.colN}"
+anchors: "migne-column — {#pl.175.colN}"
 ---
 
 # Prefaces to the 1648 edition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.175.colN}"
 **Author**: Uncertain author  
 **Series**: PL 175  
 **Columns**: 175  
-
 [175] {#pl.175.175}
 Prooemia editionis 1648
 PROOEMIA EDITIONIS ANNI MDCXLVIII. VITA HUGONIS VICTORINI In qua inseritur epistola Osberti de morbo et obitu Hugonis.
@@ -35,5 +34,5 @@ Omnibus Christi fidelibus Joannes Aquila humilis Christi servus aeternam in Domi
 Hoc autem miraculum, quo testatissimam esse Hugonis sanctimoniam voluit Deus, in causa fuit, cur postea corpus illius e claustro pone majus altare transferretur, ubi hodieque in eminenti tumulo conditum visitatur cum elogio, quod abbas Guillelmus a Sancto Laudo composuit. Ex quo tempore coepit hic tumulus paulo religiosius haberi. In quibusdam enim festis diaconus qui majori missae inservit, altare Beati Dionysii et tumulum Reginaldi Parisiensis episcopi et Hugonis nostri incenso thure suffitum vadit. Caeterum, celebre tanti doctoris nomen forsitan effecit ut cononici regulares S. Joannis in Laterano suum esse Hugonem venditarint, sed id tam imperite tentatum est a Garzonio Lateranensi canonico, ut sua sponte rei falsitas dissiliat. In Hugonis enim operibus quae anno 1588 Venetiis imprimi curavit Garzonius, hanc magistri Hugonis de Sancto Victore canonici regularis Lateranensis epigraphen singulis tractatibus et libris praefixit, quo nihil falsius est, aut a prisca traditione aliemus. Longe aliter se, habet Parisiensis editio, quae anno 1526 accurata est; in hac enim sicut et in manuscriptis exemplaribus, unde prodiit Lateranensis nomen nec legitur nec legi debet, quod et Necrologia Sancti Victoris et plures antiqui scriptores confirmant, a quibus Hugo non Lateranensis canonicus, sed Parisiensis de Sancto Victore nuncupatur.
 
 
-[175] {#pl.175.175}
+[175] {#pl.175.175.2}
 Speculi hist. lib. XXVII, c. 18. In Rationali divin. officii lib. IV, c. 41. In suo Memoriali historiarum, ad annum 1139.

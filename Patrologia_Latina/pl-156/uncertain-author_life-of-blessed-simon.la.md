@@ -1,17 +1,17 @@
 ---
-id: pl.156.1988
-sigla: pl.156.life-of-blessed-simon
+id: pl.156.1988.la
+work: pl.156.1988
 title: "Life of Blessed Simon"
-work: "Life of Blessed Simon"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156–1224A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1988.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Life of Blessed Simon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Uncertain author  
 **Series**: PL 156  
 **Columns**: 156–1224A  
-
 [156] {#pl.156.156}
 Vita B. Simonis
 VITA BEATI SIMONIS COMITIS CRESPEIENSIS AUCTORE SYNCHRONO. Hujus festum est II Kalendas Octobris.

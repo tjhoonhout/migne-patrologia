@@ -1,17 +1,17 @@
 ---
-id: pl.148.6828
-sigla: pl.148.small-charter
+id: pl.148.6828.la
+work: pl.148.6828
 title: "Small Charter"
-work: "Small Charter"
 creator: "Mathilda comitissa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6828.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Small Charter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Mathilda comitissa  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Chartula
 CHARTULA COMITISSAE MATHILDIS Super concessione bonorum suorum facta Romanae Ecclesiae.
@@ -33,5 +32,5 @@ Signum manu Attonis de monte Barranzonis et Bonvicini de Canusia, rogati testes.
 Ego Guido, notarius palatii, scriptor hujus chartulae offertionis post traditam complevi, et dedi, etc.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Vulgaris eorum temporum formula est qualiter supra legitur; atque ita hic scribendum. [MUR.] In ejusmodi chartis habendum usitata est notariorum formula. [MUR.] Guantonem, id est chirothecam. [LEIB.] Gwascionem lego, gwasionem, id est cespitem.[LEIB.] Supple: tradidi, vel tale aliquid. [LEIB.] Guarpivi, id est ejeci. [LEIB.] Habenda. [LEIB.] Ad faciendum exinde pars ipsius Ecclesiae, barbarum est, pro: ut faciat exinde pars ipsius Ecclesiae quidquid voluerit. Vox dederit videtur redundare.[LEIB.] Etiam. [LEIB.] Scribe aut eam; ita enim in aliis ejusmodi chartis. [MUR.] Quod. [LEIB.] Paginam Guidoni notario. [LEIB.]

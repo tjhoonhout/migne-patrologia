@@ -1,17 +1,17 @@
 ---
-id: pl.188.468
-sigla: pl.188.dialogues
+id: pl.188.468.la
+work: pl.188.468
 title: "Dialogues"
-work: "Dialogues"
 creator: "Anselm of Havelberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/468.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Dialogues
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Anselm of Havelberg  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Dialogi
 ANSELMI HAVELBERGENSIS EPISCOPI DIALOGI.(Dom D' ACHERY, Spicil., tom. I, p. 161.)
@@ -1037,5 +1036,5 @@ Nechites archiepiscopus Nicomediae dixit: Si fides nostra et ritus nostri, quos 
 Anselmus Havelbergensis episcopus dixit: Haereticorum est angulos et latebras quaerere; sed tu qui generale concilium desideras, videtur quod id quod catholicum est, intendas: ideoque et ego concilium universale futurum exopto, ubi tua sapientia, tua eloquentia, tua sanctitas, tua maturitas, tua discretio, tua mansuetudo, tua modestia, tua religio, tua constantia, tua pietas, tua perfectio, in facie totius Ecclesiae ad salutem et doctrinam omnium possit elucescere. Hoc mea humilitas, mea mediocritas, mea parvitas, mea devotio, meus affectus, meum desiderium semper optare non cessabit. Universi clamantes dixerunt: Doxa soi, o Theos, Doxa soi, o Theos, Doxa soi, o Theos, quod est, Gloria sit Deo, Gloria sit Deo, Gloria sit Deo.--Calos dialogos, quod est, bonus dualis sermo. Holographi, holographi, quod est, totum scribatur, totum scribatur. Hic finit. Deo gratias.
 
 
-[188] {#pl.188.188}
+[188] {#pl.188.188.2}
 Codex: Incipit prologus Anselmi Havelbergensis episcopi in Ἀντικείμενον contrapositorum sub dialogo conscriptum, ad venerabilem papam Eugenium III, anno 1145, tempore S. Bernardi. Et a ritu ejus. Sic emendavit Baluzius; antea legebatur, et exitu ejus. In hoc prologo nonnullas voces quae omnino necessariae erant, intra uncos adjecimus. Unius malum. Ita edere libuit; in priori editione minus malum. Sequenti capite et intra nobiscum, edidimus ubi erat, et inter nobiscum. De voculis quas adjecimus, hoc semel lectorem monuisse sufficiet, eas a caeteris certa quadam ratione distingui, quod uncis inclusae sint. Per singulos. Magis placeret propter singulos, et mox ad placandum Deum ubi legitur ad praedicandum Deum. Religiosissimus N. Arberium indicat, de quo vide tom. IV Galliae Christ. pag. 802. Nomine Joannes. De Romualdo loquitur, hoc nomine notissimo. Qui vita vivunt, An communi vita vivunt? Mihi quidem ita videtur. haec varietas. Ita profecto Anselmus scripsit, non ut Acherius ediderat, haec veritas. Quanquam haud improbabile sit Graeca vocabula ab Anselmo ipso Latinis litteris esse descripta, placuit eas Graecis describere, ne quem fallerent ut Acherium fefellere. Nihil uni deesset. Sic emendare libuit; nam prioris editionis lectio nihil unde esset, omnino inepta est. Filius autem. In priori editione hoc tantum legebatur lumen, aut licet sit, mutile sane; nec dubium quin Anselmus scripserit ita ut edidimus. Et cum dicitur. Ex hoc loco ejecimus verbum patet quod sententiae turbandae additum erat ab imperito quodam amanuensi post voculam, et. Aut si neget. Quod uncis inclusum est addidimus; certi ita scriptum esse ab Anselmo, qui forte etiam pro suo more adjecit qui in Patre est. Aug. I, Divers. quaest. Orosii, quaest. 69 et quaest. 22. Hilarius, lib. XII De Trinitate, sub fine. Hieronymus in commentariis in Psalmos, et explanatione in hunc versum psalmi quinquagesimi: Spiritu principali confirma me. Hieron. in epist. 17, in explan. Symboli ad Damasum. August. et Hieron. ibid. et ad Cyrillum epist. in explan. Symb. Dicunt προβολεύς, verissima lectio, cujus in locum Acherius ediderat ubique provolvens, nullo sensu. Sicut enim intutum est. Haud dubium quin ita legi debeat; saltem inepta erat prioris editionis lectio sicut enim in tantum est. Apostolus tamen Haec uncis includere idcirco libuit, quod Anselmi esse non videantur. quippe quae contextum orationis interrumpant. Hom. de sancto et adorando Spiritu. Idem ibid. Idem ibid. Hieron. In explanatione fidei ad Cyrillum, initio epist. et sub finem. Hilarius, lib. XII De Trinit., sub finem. Ejusdem fidei. Ita emendavimus, cum editum esset ejusdem fieri. Relicta haereticorum. Legendum profecto Berytensium, ut norunt ii qui in Historia ecclesiastica versati sunt. Quid verbum veritatis sit. Vera et idonea lectio, quam edidimus in ejus locum quae priorem editionem insederat qui . . . . fit. Anologio. Hoc est e suggestu. De istis dicit. Quod uncinis inclusum est, videtur huic loco assutum ab imperito juxta et inepto amanuensi; nam cum superioribus non cohaerent: ac postremum comma e libro II, cap. 21, huc advectum est. In sede sua. Ita emendavit Baluzius, cum legeretur in fide sua. Infra ubi legitur quod appellatur Boezanas, idem Baluzius monuit edendum esse ex Anastasio Boetianum. Anselmus. Totum hoc caput in priori editione Nechitae tribuebatur, nos Anselmo reddidimus quod ejus esse nemo negaverit. Ἄρτον dicit. Sic profecto legendum non ut in priori editione arton, id est panem. Divinitus conjuncta. Acherius ediderat diu conjuncta, quod cum ineptum esset, ita reposuimus ut vides. Historia ecclesiastica. De gestis Silvestri papae cogitavit, quae circumferebantur sub Eusebii Caesariensis nomine, ut cum aliunde, tum e Ratramni libro IV oppositorum adversus Graecos dicimus. Quae quidem gesta etiamnum in Bibliotheca S. Germani a Pratis servantur. Quod si faex. Ita emendavit Baluzius: Acherius ediderat sex, et conjecerat legendum secta.

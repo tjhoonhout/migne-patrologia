@@ -1,17 +1,17 @@
 ---
-id: pl.153.8937
-sigla: pl.153.on-the-origin-of-the-sacred-carthusian-order
+id: pl.153.8937.la
+work: pl.153.8937
 title: "On the Origin of the Sacred Carthusian Order"
-work: "On the Origin of the Sacred Carthusian Order"
 creator: "Zacharias Benedictus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8937.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # On the Origin of the Sacred Carthusian Order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Zacharias Benedictus  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 De origine sacri ordinis Carthusiensis
 APPENDIX AD S. BRUNONEM DE ORIGINE SACRI CARTHUSIENSIS ORDINIS AUCTORE ZACHARIA BENEDICTO, VICENTINO, CARTHUSIANO.

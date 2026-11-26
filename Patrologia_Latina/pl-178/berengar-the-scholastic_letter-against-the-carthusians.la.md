@@ -1,17 +1,17 @@
 ---
-id: pl.178.3094
-sigla: pl.178.letter-against-the-carthusians
+id: pl.178.3094.la
+work: pl.178.3094
 title: "Letter against the Carthusians"
-work: "Letter against the Carthusians"
 creator: "Berengar the Scholastic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3094.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Letter against the Carthusians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Berengar the Scholastic  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Epistola contra Carthusienses
 EPISTOLA EJUSDEM BERENGARII, CONTRA CARTHUSIENSES.
@@ -60,5 +59,5 @@ P. Et hoc quoque libenter accipimus quod et veritas habet, et nostrae fidei prof
 A B. Certe nil verius ac magis rationi consentaneum quam ut optimis tam scientiae quam eloquentiae munirentur armis, quorum praedicatio ad universum acquirendum mundum a Domino destinabatur, ut cum fiducia verbum omnibus praedicarent, quos et ipse cum mittit, confortat, dicens: Cum steteritis ante reges et praesides, nolite cogitare quomodo aut quid loquamini. Dabitur enim vobis in illa hora quid loquamini (Matth. X) .
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Videtur hic alterius esse auctoris dialogus, et forte, Abaelardi; nec ad epistolam Berengarii quidquam attinet.

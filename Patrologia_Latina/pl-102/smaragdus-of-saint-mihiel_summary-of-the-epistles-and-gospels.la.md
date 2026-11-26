@@ -1,25 +1,24 @@
 ---
-id: pl.102.8387
-sigla: pl.102.summary-of-the-epistles-and-gospels
+id: pl.102.8387.la
+work: pl.102.8387
 title: "Summary of the Epistles and Gospels"
-work: "Summary of the Epistles and Gospels"
 creator: "Smaragdus of Saint-Mihiel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
-columns: "102–0594A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 102"
+columns: "102–594A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8387.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Summary of the Epistles and Gospels
 
 **Author**: Smaragdus of Saint-Mihiel  
 **Series**: PL 102  
-**Columns**: 102–0594A  
-
+**Columns**: 102–594A  
 [102] {#pl.102.102}
 Summarium in epistolas et evangelia
 SUMMARIUM IN EPISTOLAS ET EVANGELIA QUAE LEGUNTUR IN TEMPLIS PER CIRCUITUM ANNI, Totius doctrinae pietatis medullam et nucleum, ceu cornucopiae, citra cujuspiam morsum, in se complectens, in usum ministrorum Ecclesiae conscriptum, et Smaragdo additum .
@@ -27,7 +26,7 @@ SUMMARIUM IN EPISTOLAS ET EVANGELIA QUAE LEGUNTUR IN TEMPLIS PER CIRCUITUM ANNI,
 ### IN VIGILIA NATALIS CHRISTI.
 
 
-[0553A] {#pl.102.0553a}
+[553A] {#pl.102.553a}
 IN VIGILIA NATALIS CHRISTI.
 
 ### EPISTOLA AD ROMANOS, CAP. I:
@@ -42,7 +41,7 @@ LECTIO ISAIAE, CAP. LXII:
 Propter Sion non tacebo , ETC.
 
 
-[0553B] {#pl.102.0553b}
+[553B] {#pl.102.553b}
 1. Aviditas adventus Christi, in veteribus, ut qui nostra est justitia et salus, per quem defendimur ab injuria omnium creaturarum, et salvamur tanquam per clementissimum amicum.
 2. Non tantum optat adfore, sed manifestum Deum in carne exclamat, quod est mysterium pietatis, citra controversiam magnum. II Tim. III.
 3. Ecclesiae Christi encomia, victoriae et triumphi, ut ultra non vocetur derelicta, ut voluntas Domini in ea, ut complacitum sit Domino in ea, quae cum Ecclesia malignantium titulis δίς διαπασῶν pugnant.
@@ -54,7 +53,7 @@ Christi autem generatio sic erat .
 2. Angeli administratorii spiritus sunt, qui in ministerium emittuntur propter eos qui haeredes sunt salutis. Hebr. I. Hic serviunt Mariae et Josepho.
 
 
-[0553C] {#pl.102.0553c}
+[553C] {#pl.102.553c}
 3. Summa Evangelii in nomine Jesu, ut angelus explicat, Ieschua enim Hebraeis salutem significat, et hic est salus, vita, et resurrectio nostra, per quem salvati, et liberati sumus.
 
 ### IN NOCTE NATALIS.
@@ -72,11 +71,11 @@ EVANGELIUM IN NOCTE NATALIS, LUCAE, CAP. II:
 Exiit edictum .
 
 
-[0553D] {#pl.102.0553d}
+[553D] {#pl.102.553d}
 1. Christus Dominus noster (Anno ab initio creationis mundanae ter millesimo nonagentesimo sexagesimo secundo, secundum Hebraeorum veritatem, secundum septuaginta quinquies millesimo ducentesimo primo.
 
 
-[0554A] {#pl.102.0554a}
+[554A] {#pl.102.554a}
 A diluvio bis millesimo trecentesimo sexto.
 Ab Abrahae nativitate bis millesimo XIV.
 A Mose et egressu filiorum Israel de Aegypto, 1059.
@@ -90,7 +89,7 @@ Quando firmissimam pacem ordinatione Dei Caesar Augustus composuit, nascitur in 
 ### IN DIE NATALIS.
 
 
-[0554B] {#pl.102.0554b}
+[554B] {#pl.102.554b}
 IN DIE NATALIS.
 
 ### EPISTOLA AD HEBRAEOS, CAP. I:
@@ -103,7 +102,7 @@ Multifariam multisque modis .
 ### EVANGELIUM IN DIE NATALIS, JOAN. CAP. I:
 
 
-[0554C] {#pl.102.0554c}
+[554C] {#pl.102.554c}
 EVANGELIUM IN DIE NATALIS, JOAN. CAP. I:
 In principio erat Verbum , ETC.
 1. Summa de Christo est credere, quod sit verus Deus et homo, qui crearit omnia, qui datus sit hominibus in vitam et lucem, tametsi pauci sunt qui recipiunt, sic Joannes proponit, sic Paulus, et omnis Scriptura.
@@ -113,7 +112,7 @@ In principio erat Verbum , ETC.
 ### IN NATALI SANCTI STEPHANI.
 
 
-[0555A] {#pl.102.0555a}
+[555A] {#pl.102.555a}
 IN NATALI SANCTI STEPHANI.
 
 ### EPISTOLA ACT., CAP. VII:
@@ -123,7 +122,7 @@ Stephanus plenus gratia , ETC.
 2. Typus impiorum veritatem impugnantium, quod veritate non possunt, sycophantiis et calumniis tentant. Et haec semper fortuna fuit Christianorum, ut gravarentur mendaciis, hinc tot apologetici, Tertulliani, Justini, Quadrati, Miltiadis; hinc calumniae horum temporum, blasphemia in Deum, divorum contemptus, sacramentorum proculcatio, bonorum operum proscriptio.
 
 
-[0555B] {#pl.102.0555b}
+[555B] {#pl.102.555b}
 3. Fortior est quem Deus defendit, quam quem mundus persequitur. Mira consolatio oppetentium mortem pro veritate, videntium stantem, et auxiliantem Christum.
 
 ### EVANGELIUM MATTHAEI, CAP. XXIII:
@@ -136,7 +135,7 @@ Ecce ego mitto ad vos .
 ### IN NATALI JOANNIS EVANGELISTAE.
 
 
-[0555C] {#pl.102.0555c}
+[555C] {#pl.102.555c}
 IN NATALI JOANNIS EVANGELISTAE.
 
 ### EPISTOLA AD EPHESIOS, CAP. I:
@@ -152,14 +151,14 @@ Dixit Jesus Petro: Sequere me .
 1. De voluntate nostra frangenda in Dei voluntatem, saepe enim non voce de coelo, non per prophetam, non per revelationem, vel somnium vel excessum mentis, sed rebus ipsis accidentibus, aut ad aliud quam statueramus vocantibus, cogimur agnoscere Dei voluntatem aliam quam erat nostra, Augustinus epistola 65 ad Paulinum et Therasiam.
 
 
-[0555D] {#pl.102.0555d}
+[555D] {#pl.102.555d}
 2. Exemplum respicientium alienam vocationem, et aliena opera, cum intrepide oporteat sequi vocantem Christum: Melior est enim obedientia quam victima .
 3. Auctoritas Joannis evangelistae et testis dignitas, qui recubuit super pectus Jesu, qui scripsit, cujus testimonium verum est, qui totus huc spectat, ut credamus in nomine unigeniti filii Dei, et ut credentes vitam habeamus per nomen ejus.
 
 ### IN NATALI INNOCENTIUM.
 
 
-[0555A] {#pl.102.0555a}
+[555A] {#pl.102.555a.2}
 IN NATALI INNOCENTIUM.
 
 ### APOCALYPSIS, CAP. XIV:
@@ -168,7 +167,7 @@ Vidi supra montem Sion .
 1. Christus agnus est, qui tollit peccata mundi, Ecclesiam suam, hoc est numerum populi Dei, contra bestiam protegens.
 
 
-[0556A] {#pl.102.0556a}
+[556A] {#pl.102.556a}
 2. Ecclesia agno stanti psallit canticum novum, hoc est, laude et imitatione, confessione fidei et recta vita Deum concelebrat.
 3. Innocentia verorum Christianorum, virgines sunt, casti et pudici, sine macula, et immaculati in via. Psal. CXIX
 
@@ -182,7 +181,7 @@ Ecce angelus Domini .
 ### IN OCTAVA NATIVITATIS.
 
 
-[0556B] {#pl.102.0556b}
+[556B] {#pl.102.556b}
 IN OCTAVA NATIVITATIS.
 
 ### AD TITUM, CAP. II:
@@ -198,7 +197,7 @@ Postquam consummati sunt dies octo .
 1. Christus circumciditur, ut nos spiritualiter circumcideremur, sistitur Domino, ut doceat praesentare nos ipsos Deo, figuras legis custodit, conditor legis.
 
 
-[0556C] {#pl.102.0556c}
+[556C] {#pl.102.556c}
 2. Exemplum Christiani hominis in sermone, qui pius ac justus, et in quo Spiritus sanctus erat.
 3. Cum pace recedit ex hoc mundo, qui intelligit, quod Deus erat in Christo, mundum sibi reconcilians. II Cor. V.
 
@@ -212,7 +211,7 @@ Quanto tempore haeres parvulus est .
 2. Plenitudo temporis, est annus Domini acceptus et dies salutis, cum Deus manifestatur in carne, et Dei filius fit virginis filius.
 
 
-[0556D] {#pl.102.0556d}
+[556D] {#pl.102.556d}
 3. Dignitas credentium, filii sunt et haeredes per Deum, non per meritum nec naturam, sed per gratiae Spiritum qui clamat in cordibus nostris, Abba pater.
 
 ### EVANGELIUM LUCAE, CAP. II:
@@ -225,7 +224,7 @@ Erat Joseph et Maria mirantes .
 ### IN DIE THEOPHANIAE.
 
 
-[0557A] {#pl.102.0557a}
+[557A] {#pl.102.557a}
 IN DIE THEOPHANIAE.
 
 ### LECTIO ISAIAE, CAP. LX:
@@ -238,7 +237,7 @@ Surge illuminare Hierusalem .
 ### EVANGELIUM MATTHAEI, CAP. II:
 
 
-[0557B] {#pl.102.0557b}
+[557B] {#pl.102.557b}
 EVANGELIUM MATTHAEI, CAP. II:
 Cum natus esset Jesus .
 1. Specimen vocationis gentium in obedientiam fidei.
@@ -254,7 +253,7 @@ Obsecro vos .
 1. Rationalis cultus, et qui per animam, et spiritum fieri debet, hoc est, vera religio in Christianismo est, ut nos ipsos Deo hostiam viventem, sanctam, acceptam Deo praebeamus.
 
 
-[0557C] {#pl.102.0557c}
+[557C] {#pl.102.557c}
 2. Christiani mundo se non conforment, qui totus in malo positus est, relicta voluntate gentium, quae est in lasciviis, concupiscentiis, vinolentiis, comessationibus, compotationibus, totos se dedant in voluntatem Dei.
 3. Mira et pulcherrima similitudo de societate membrorum in uno corpore inter se (qua et Cicero in Officiis lib. III, utitur) hac nos in mutuam corporis Christi aedificationem conglutinat, ut nobis inter nos prosimus.
 
@@ -265,13 +264,13 @@ Cum esset Jesus annorum duodecim .
 2. Appositissimum hic habetur exemplum, chariorem nobis esse debere gloriam Dei et salutem animarum, quam ullum parentum affectum; Deus enim parentibus et rebus omnibus praeferendus est.
 
 
-[0557D] {#pl.102.0557d}
+[557D] {#pl.102.557d}
 3. Forma formandae juventutis Christianae, Christus parentibus est subditus, proficit sapientia et aetate, gratia apud Deum et homines ad hanc Lesbiam regulam formemus pueros nostros, matrimonii stipendia, et felices erunt respublicae Christianae habentes talem sementem.
 
 ### DOMINICA II POST THEOPHANIAM.
 
 
-[0557A] {#pl.102.0557a}
+[557A] {#pl.102.557a.2}
 DOMINICA II POST THEOPHANIAM.
 
 ### EPISTOLA AD ROM., CAP. XII:
@@ -281,7 +280,7 @@ Habentes donationes secundum gratiam quae data est nobis , ETC.
 2. Sed hic similiter videamus, quae vocationes Deo placeant, ne quis sibi placeat, et non proximo in aedificationem.
 
 
-[0558A] {#pl.102.0558a}
+[558A] {#pl.102.558a}
 3. Optima hic habetur regula discernendorum spirituum analogia fidei, hinc monachi anabaptistae, et qui revelationes jactant, cum cohorte spirituum erroris ejiciuntur.
 
 ### EVANGELIUM JOAN., CAP. XI:
@@ -294,7 +293,7 @@ Nuptiae factae sunt in Cana Galilaeae .
 ### DOMINICA III POST THEOPHANIAM.
 
 
-[0558B] {#pl.102.0558b}
+[558B] {#pl.102.558b}
 DOMINICA III POST THEOPHANIAM.
 
 ### EPISTOLA AD ROM., CAP.XII:
@@ -307,7 +306,7 @@ Nolite esse prudentes .
 ### EVANGELIUM MATTHAEI, CAP. VIII:
 
 
-[0558C] {#pl.102.0558c}
+[558C] {#pl.102.558c}
 EVANGELIUM MATTHAEI, CAP. VIII:
 Cum descendisset Jesus de monte .
 1. Vera fides se totam frangit in voluntatem Dei, ut homo hac praeditus, sanus, insanus, mortuus, vivus, Dei esse velit.
@@ -323,7 +322,7 @@ Nemini quidquam debeatis .
 1. Joannes cum in Epheso moraretur usque ad ultimam senectutem, et vix inter discipulorum manus ad Ecclesiam deferretur, nec posset multa loqui, nihil aliud per singulas collectas solebat proferre, nisi hoc, filioli, diligite alterutrum, tandem taedio affecti dixerunt magistro, quare semper hoc loqueris? Respondit, quia praeceptum Domini est et si solum fiat sufficit. Hieronymus in Epistolam ad Galatas. Eadem perpulchre hic Paulus ex eodem spiritu loquitur.
 
 
-[0558D] {#pl.102.0558d}
+[558D] {#pl.102.558d}
 2. Praecepta Decalogi secundae tabulae hic clara brevitate, in compendium de dilectione, Paulus complectitur, quae finis legis est. I Timoth. I.
 3. Ama, et fac quodlibet, nec peccabis.
 
@@ -333,7 +332,7 @@ Ascendente Jesu in naviculam .
 1. Figura futurarum tentationum Ecclesiae, qua exerciti sunt apostoli, ut qui cum nec claudi nec caeci essent, nec alia aegrotatione laborantes, quibus liberari quamplurimos in dies videbant, ut omnipotentiam ejus aspicerent, cui venti et mare obediunt, et firmam beneficiorum ejus memoriam haberent, in tempestatem hanc inducantur.
 
 
-[0559A] {#pl.102.0559a}
+[559A] {#pl.102.559a}
 2. Consolatio est omnibus Christi fidelibus, qui cum suis adsit usque in consummationem saeculi, nec relinquat orphanos, ut in mediis periculis minime desperent.
 3. Συλλήβδην clamemus universi et singuli, principes, monachi, episcopi, spiritales, profani in hac tempestate Ecclesiae, in his rebus, tam misere afflictis, Domine, salva nos, perimus, nec dubitemus, nos Dominum excitaturos ut misereatur nostri.
 
@@ -346,7 +345,7 @@ Nescitis quod ii qui in stadio currunt .
 1. Vita Christiana, minime mollis est et delicata, sed laboriosa et sudore plena, sed quam agenotheta Deus remunerare velit, id pulchris similitudinibus, ob oculos ponitur.
 
 
-[0559B] {#pl.102.0559b}
+[559B] {#pl.102.559b}
 2. Certaturi saltu, ut est apud Philostratum in libello de Athletis, abstinebant coitu et aliis deliciis, jam turpe est, si nos pro bravio vitae aeternae segnius nos geramus, quam vulgus hominum pro vili praemio.
 3. Exemplum, cum Pauli, quod sermone, vita benefactis nobis imitabile proponitur, tum veterum patrum, qui baptismi mysterio et spiritali esca potuque, non titulo tenus, sed reipsa, communicarunt.
 
@@ -357,13 +356,13 @@ Simile est regnum coelorum homini patrifamilias .
 2. Locus de praedestinatione admodum difficilis. Cur non omnes statim conducat, unum hac hora, alium altera vocet: nam ex praedestinatione Dei fluit, ut quis credat vel non credat, a peccato liberetur, vel non, ut sciamus salutem nostram, non in viribus nostris, sed solum in potentia Dei sitam, et hinc spem habemus contra peccatum et Satanam.
 
 
-[0559C] {#pl.102.0559c}
+[559C] {#pl.102.559c}
 3. Quia novissimi primi, et primi novissimi, et multi vocati, pauci vero electi, ut meta ponatur temerariis, et sublimibus spiritibus, qui volunt consilia Dei inscrutabilia perscrutari. An sint praedestinati necne, etc. Qui velit esse prudens et fidelis dispensator, servet Pauli ordinem, quem habet in Christianismi compendiaria Epistola ad Romanos, et ante omnia inquirat de Christo in Evangelio: ut homo sua peccata et Christi gratiam agnoscat, cum peccato pugnet, et jam ubi inceperit sub cruce et passione esse, hoc ipsum recte docebit praedestinationem. Hujus enim musti, non omnes utres capaces sunt.
 
 ### DOMINICA IN SEXAGESIMA.
 
 
-[0559D] {#pl.102.0559d}
+[559D] {#pl.102.559d}
 DOMINICA IN SEXAGESIMA.
 
 ### EPISTOLA AD COR. SECUNDA, CAP. XI:
@@ -373,7 +372,7 @@ Libenter suffertis insipientes .
 2. Necessitas Paulo incumbens, ut quod quatuordecim annis celaverat, postmodum prodere cogeretur. Tot erant pericula religioni Christianae a falsis apostolis, a philosophia mundana, a Judaica superstitione. Ut ni Paulus omni quod aiunt pede contra stetisset, et quotidianam curam omnium Ecclesiarum habuisset, gravissime periclitata fuisset doctrina evangelica. Haec ignaviam episcoporum et ministrorum Ecclesiae merito damnant, et calcaria nobis addere debent ut ministerium nostrum ad plenum probatum reddamus.
 
 
-[0560A] {#pl.102.0560a}
+[560A] {#pl.102.560a}
 3. Plutarchus scribit de utilitate ab inimicis capienda. Hic sane habemus stimulum carnis, hoc est insectationem malorum hominum, Paulo utilem fuisse. Sic enim et inimici nonnunquam prosunt, docentes nos sobrietatem et modestiam, et hic imbecillitas perficit virtutem et infirmitas absolvit potentiam.
 
 ### EVANGELIUM LUCAE, CAP. VIII:
@@ -383,7 +382,7 @@ Cum turba plurima convenirent, et e singulis civitatibus properarent .
 2. Hinc exclamatione (Qui habet aures audiendi audiat) auditorem exsuscitat, non cessandum a doctrina sana, etiam si non semper fructificet apud omnes, tantum quarta pars seminis, hic fructum perfectum et absolutum profert.
 
 
-[0560B] {#pl.102.0560b}
+[560B] {#pl.102.560b}
 3. Optimus interpres sermonis sui Christus, qui hic est seminator. Cor hominis terra sive solum, semen, sermo evangelicus.
 
 ### DOMINICA IN QUINQUAGESIMA.
@@ -396,7 +395,7 @@ Si linguis hominum loquar, et angelorum, charitatem autem non habeam , ETC.
 2. Charitatis usus latissime patet, hinc perpetuum donum est, ac per omnem Christianorum vitam diffusum et habet pulcherrimas dotes, patiens est, benigna est: charitas non invidet, charitas non est procax, non inflatur, non est fastidiosa, non quaerit quae sua sunt, non irritatur, non cogitat malum, non gaudet de injustitia, sed congaudet veritati, omnia suffert, omnia credit, omnia sperat, omnia sustinet, charitas nunquam excidit.
 
 
-[0560C] {#pl.102.0560c}
+[560C] {#pl.102.560c}
 3. Christianismus habet rudimenta, auctus et fastigium, suas aetates, et aetatum accessus, hinc demus operam ut perveniamus omnes in unitatem fidei et agnitionem filii Dei in virum perfectum, in mensuram aetatis plene adultae Christi.
 
 ### EVANGELIUM LUCAE, CAP. XVIII:
@@ -405,14 +404,14 @@ Assumpsit Jesus duodecim discipulos .
 1. Frequens mentio passionis et resurrectionis Dominicae, hoc est enim Evangelium quod accepimus, in quo stare oportet, per quod salutem consequimur. Christus mortuus est propter delicta nostra, et resurrexit propter justificationem nostram. I Cor. XV.
 
 
-[0560D] {#pl.102.0560d}
+[560D] {#pl.102.560d}
 2. Ruditas apostolorum, qui nihil horum intellexerunt, et verbum istud absconditum ab eis. Hinc opus spiritu doctore et suggestore, Joan. XIV, ut quae obscuritatis causa vel intellectus tarditate commendare memoriae nequiverant, post hac plene intelligerint, magistri orbis futuri.
 3. Imbecillitati apostolorum medetur caeco visum restituens, tunc aperientur oculi caecorum Esa. XXXV, testimonium erat Messiae.
 
 ### DOMINICA INVOCAVIT IN QUADRAGESIMA.
 
 
-[0560B] {#pl.102.0560b}
+[560B] {#pl.102.560b.2}
 DOMINICA INVOCAVIT IN QUADRAGESIMA.
 
 ### EPISTOLA PAULI AD COR. SECUNDA, CAP. VI:
@@ -421,7 +420,7 @@ Hortamur vos ne in vacuum gratiam Dei receperitis , ETC.
 1. Tempus gratiae Dei in Christo exhibitae, tempus est acceptum et dies salutis, de quibus concorditer prophetae praedixerunt. Evangelium enim promissum fuit in scripturis sanctis de filio suo. Rom. I. Et vere tempus gratiae et dies salutis, nam ineffabilia bona per Christum contigerunt. Maledictio nostra in illum rejecta, et benedictio ejus tota ab illo in nos manavit.
 
 
-[0561A] {#pl.102.0561a}
+[561A] {#pl.102.561a}
 2. Christiana vita mira hic brevitate describitur, ne ullam demus offensionem, ne reprehendatur ministerium nostrum.
 3. Apostoli veri seductores scilicet, qui docent hominem despicere quod habet, et sperare quod non habet, spectare quae non videntur et aeterna, relinquere quae videntur et temporaria.
 
@@ -431,7 +430,7 @@ Ductus est Jesus in desertum a spiritu, ut tentaretur a diabolo .
 1. Christus mox a baptismo tentatur a diabolo, ductus a spiritu in desertum, ut sciamus et adversitates opus esse divinae voluntatis et baptismum anchoram tentationum, quare in tentationibus non despondeamus animum, sed viriliter agamus, in fide stemus. I Corin. XV, scientes Christi baptismate nos fortiores factos.
 
 
-[0561B] {#pl.102.0561b}
+[561B] {#pl.102.561b}
 2. Diabolus Proteus est, et Vertumnus, qui variis machinis oppugnat, sed per tolerantiam superandus, et nunquam illi credendum, etiamsi aliquid utile jubeat, aut scripturam adducat, quod facit improbe.
 3. Angeli applaudunt nobis et ministrant, si tentatorem vincamus.
 
@@ -445,7 +444,7 @@ Rogamus vos et obsecramus in Domino .
 2. Verbum abbreviatum de Dei voluntate, cui qui obtemperare velit, facile de quavis doctrina cognoscet, Joan. VII, Voluntas Dei, sanctificatio vestra .
 
 
-[0561C] {#pl.102.0561c}
+[561C] {#pl.102.561c}
 3. Hortatur ab impuritate vitae timore poenae, ultor Dominus de his omnibus, sic I Cor. VI. An nescitis quod injusti regni Dei haereditatem non consequentur?
 
 ### EVANGELIUM MATTHAEI, CAP. XV:
@@ -455,13 +454,13 @@ Egressus Jesus, secessit in partes Tyri et Sidonis. Et ecce mulier , ETC.
 2. Quantum efficiat jugis et fervens oratio. Non destitit mulier quamvis repulsa et indigne excepta. Sequitur a tergo, vociferatur lamentabili voce: Miserere mei, Domine, fili David .
 
 
-[0561D] {#pl.102.0561d}
+[561D] {#pl.102.561d}
 3. Patientia et fides feminae alienigenae.
 
 ### DOMINICA TRICESIMA, Aut si mavis DOMINICA OCULI .
 
 
-[0561B] {#pl.102.0561b}
+[561B] {#pl.102.561b.2}
 DOMINICA TRICESIMA, Aut si mavis DOMINICA OCULI .
 
 ### EPISTOLA AD EPHES., CAP. V:
@@ -470,7 +469,7 @@ Estote imitatores Dei tanquam filii dilecti, et ambuletis in dilectione .
 1. Christiani templa sunt Spiritus sancti, qui in eis est, teste Paulo, I Corinth. VI, An nescitis , inquit, quod corpora vestra membra sunt Christi? Et statim subjungit: An nescitis, quod corpus vestrum templum est habitantis in vobis Spiritus sancti, quem habetis a Deo , et non estis ipsi vestri juris? Nam empti estis pretio. Glorificate jam Deum in corpore vestro . Et II Corinth. VI, idem dicit: Quid convenit templo Dei, cum simulacris! Nam vos templum estis Dei viventis, quemadmodum dixit Deus: Inhabitabo in illis, et inambulabo, et ero illorum Deus, et ipsi erunt mihi populus . etc. Sunt etiam adoptione filii Dei, ut Eph. I de Christianis loquitur Paulus: Praedestinavit , inquit, nos in adoptionem filiorum . Rom. VIII, Non accepistis spiritum servitutis iterum ad timorem, sed accepistis spiritum adoptionis, per quem clamamus Abba pater . Igitur et sancti sunt, sicut Deus sanctus est.
 
 
-[0562A] {#pl.102.0562a}
+[562A] {#pl.102.562a}
 2. Dei et Christi immensa charitas erga nos, ut et gratis condonarit peccatum, et filium suum dederit hostiam pro peccatis nostris.
 3. Sic amantem redamemus, ab omni turpitudinis et vitiorum genere abhorrentes, qui secus faciunt et sunt inobedientes, hos manet ultio Dei.
 
@@ -480,7 +479,7 @@ Erat Jesus ejiciens daemonium, et illud erat mutum, cumque ejecisset , ETC.
 1. Miracula Christi benefacta sunt, calamitosum hominem liberat a daemonio, quod κοφόν erat, hoc est surdum et mutum, sic a signis et doctrina, inducit ad cognoscendam suam omnipotentiam.
 
 
-[0562B] {#pl.102.0562b}
+[562B] {#pl.102.562b}
 2. Quia in malitia perseverabant Judaei, respondet illis, non quidem per Scripturam quam negabant, sed ab iis quae communiter fieri solent, simul clementer respondet, docens nos, ut mites simus erga inimicos nobis maledicentes.
 3. Bellum perpetuum Christo cum Satana, et quod beati factores non auditores verbi.
 
@@ -494,7 +493,7 @@ Jesus autem fatigatus ex itinere .
 2. Aqua quam dat Christus, Spiritus sanctus est, in eo clamamus, Abba pater, per hunc evadimus veri adoratores, qui spiritu et veritate adoremus.
 
 
-[0562C] {#pl.102.0562c}
+[562C] {#pl.102.562c}
 3. Quia et gentibus promissa salus, docet Christus similitudine messis, satorum et messorum, instare tempus praedicandi Evangelii in toto orbe.
 
 ### SABBATO POST DOMINICAM OCULI.
@@ -510,7 +509,7 @@ Perrexit Jesus in montem Oliveti .
 ### DOMINICA IN VICESIMA, Hoc est DOMINICA LAETARE .
 
 
-[0562D] {#pl.102.0562d}
+[562D] {#pl.102.562d}
 DOMINICA IN VICESIMA, Hoc est DOMINICA LAETARE .
 
 ### EPISTOLA AD GALAT., CAP. IV:
@@ -526,7 +525,7 @@ Abiit Jesus trans mare Galilaeae .
 1. Hic duo miracula, vel miraculum in miraculo. Quia quinque millia hominum paucis panibus saturat, et quod Domini providentia superfuerunt non minus quam duodecim cophini. Argumenta ineffabilis potentiae Dei.
 
 
-[0563A] {#pl.102.0563a}
+[563A] {#pl.102.563a}
 2. Observa cum Christus paralyticum sanat, mortuos suscitat, maris tempestates sedat, non agit gratias, sed ante cibum agit gratias, ut doceat quoties edimus vel bibimus, ut cum gratiarum actione fiat.
 3. Deliciis dediti perpendant abstinentiam veterum, quorum mensa hordeaceos et viles panes, et obsonia parvo constantia, paucos pisciculos habent.
 
@@ -539,7 +538,7 @@ Prope erat Pascha Judaeorum
 1. Bis ejecit ementes et vendentes, semel in operum suorum initio, de quo Joannes, secundo, passionis tempore appropinquante, ubi et vehementiori castigatione usus, speluncam latronum vocat, de quo Matth. XX.
 
 
-[0563B] {#pl.102.0563b}
+[563B] {#pl.102.563b}
 2. Hoc facto Christus ostendere voluit avaritiam capitalem pestem Ecclesiae suae futuram, nec sincerum ac sanctum esse posse quidquam, ubi regnat pecuniae studium.
 3. Zelus Christi, quod pro domo Dei, quo adactus in medium vulgi et sacerdotum furorem se conjecit. Vide Augustinum, ut quilibet Christianus in membris Christi, zelo domus Dei comedatur.
 
@@ -552,7 +551,7 @@ Praeteriens Jesus vidit hominem caecum a nativitate .
 1. Ut Joannes evangelista declaret quam caeci Judaei fuerint, et quod animus invidus omnia transversum agit, hoc miraculum tam diligenter et fuse describit.
 
 
-[0563C] {#pl.102.0563c}
+[563C] {#pl.102.563c}
 2. Parrysia caeci, Christum apud vulgus, sacerdotes furentes et insanos confitentis, nos docens ut nemini parcamus qui adversus Christum loquitur.
 3. Qui pio affectu quaerunt Christum, his se aperit, aliis se celat. Exemplum hic in caeco et Pharisaeis alibi in Magis et Herode, et passim in turbis et Pharisaeis, cujus rei etiam figura fuit in Saule, Davide, et Jonatha.
 
@@ -569,7 +568,7 @@ Erat quidam languens Lazarus .
 ### DOMINICA V IN QUADRAGESIMA, Quae est DOMINICA JUDICA .
 
 
-[0563A] {#pl.102.0563a}
+[563A] {#pl.102.563a.2}
 DOMINICA V IN QUADRAGESIMA, Quae est DOMINICA JUDICA .
 
 ### EPISTOLA AD HEBRAEOS, CAP. IX:
@@ -579,7 +578,7 @@ Christus assistens pontifex , ETC.
 2. Christus sola et unica oblatio pro peccatis nostris, qui per sanguinem suum aeternam redemptionem (pro iis qui crediderunt, credunt et credent) invenit.
 
 
-[0564A] {#pl.102.0564a}
+[564A] {#pl.102.564a}
 3. Anathema sit qui aliud statuerit, qui unum multiplicarit, qui Christum non vult Salvatorem agnoscere, et mediatorem Novi Testamenti, sapientiam a Deo, justitiam, sanctificationem et redemptionem factum. I Cor. I.
 
 ### EVANGELIUM JOANNIS, CAP. VIII:
@@ -597,7 +596,7 @@ EPISTOLA PAULI AD PHILIPPENSES, CAP. II:
 Hoc sentite in vobis .
 
 
-[0564B] {#pl.102.0564b}
+[564B] {#pl.102.564b}
 1. Christus Jesus nobis datus est in donum et exemplum, donum qui factus fuit nobis sapientia a Deo, justitia, sanctificatio et redemptio. I Cor. I. Exemplum, ut a se discamus esse mites et humiles corde, Matth. XI.
 2. Ineffabile consilium Dei. Quia oportuit pati Christum et ita intrare in gloriam suam, et dari illi nomen, quod est super omne nomen, haec est stultitia praedicationis per quam salvos facit credentes. I Cor. I.
 3. Christianus qui veram et aeternam gloriam quaerit hac via, qua Christus ingressus est, non alia, contendat ingredi. Si commorimur, convivemus; si compatimur, conregnabimus. II Tim. III.
@@ -606,7 +605,7 @@ Hoc sentite in vobis .
 INCIPIT PASSIO DOMINI NOSTRI JESU, SECUNDUM MATTHAEUM, MARCUM, LUCAM, JOANNEM.
 
 
-[0564C] {#pl.102.0564c}
+[564C] {#pl.102.564c}
 1. Fundamentum passionis Dominicae sunt articuli fidei, et illud Joan. III. Sic Deus dilexit mundum ut filium suum unigenitum daret ut omnis qui credit in eum, non pereat, sed habeat vitam aeternam .
 2. Veteres circa passionem Domini soliti fuerunt tria serio apud sese perpendere. Primum opus, ut evangelistae describunt magna concordia. Secundum modum operis, habentem pertinacissimam patientiam, atque adeo omnium virtutum chorum. Tertium passionis Christi causam, ut quisque cogitaret apud se, Tu, tu es causa, quasi pro se solo sit passus Christus. Igitur quidquid legeris, quidquid audieris, cogita, quasi Christus dicat: Haec feci tui causa; sequere vestigia mea, humilia te, patiens sis, tolle crucem tuam et sequere me. Non est servus major domino suo .
 3. Mire consolatorium Christiano homini, qui cum Augustino et veteribus dicere potest. Tota spes mea in morte Domini mei: mors ejus meritum meum et refugium meum, salus vita et resurrectio mea, meritum meum miseratio Domini. Non sum meriti inops, quandiu ille miserationum Dominus non defuerit. Etsi misericordiae Domini multae, multus ego sum in meritis, quanto ille potentior est ad salvandum, tanto ego sum securior.
@@ -614,7 +613,7 @@ INCIPIT PASSIO DOMINI NOSTRI JESU, SECUNDUM MATTHAEUM, MARCUM, LUCAM, JOANNEM.
 ### SUMMARIUM SERMONIS DOMINI, A CAPITE XIII JOANNIS USQUE AD CAP. XVIII.
 
 
-[0564D] {#pl.102.0564d}
+[564D] {#pl.102.564d}
 SUMMARIUM SERMONIS DOMINI, A CAPITE XIII [JOANNIS] USQUE AD CAP. XVIII.
 
 ### Cap . XIII.
@@ -623,7 +622,7 @@ Cap . XIII.
 2. Pater omnia dedit Christo in manum, peccatum, mortem, suos hostes, proditorem ipsum, quem perdere poterat ut ficum, aut scindere ut petram, sed voluntarie sustinet passionem et mortem Christus.
 
 
-[0565A] {#pl.102.0565a}
+[565A] {#pl.102.565a}
 3. Evangelista locuturus de tanta Christi humilitate prius celsitudinem commendare voluit quod a Deo exisset, et ad Deum iret.
 4. Contemplare Christum in hac forma humilitatis, suis discipulis lavantem pedes, et antidotum erit contra pestem ambitionis, quem enim non pudeat cervicem erigere, qui haec videat? Hinc dicit, Exemplum dedi vobis, nec satis est scire ista, sed beati sunt qui fecerint ea.
 5. Consolatio pro discipulis, Qui recipit quemcunque misero me recipit. Qui autem me recipit, recipit eum, qui me misit .
@@ -631,7 +630,7 @@ Cap . XIII.
 7. Jusjurandum illud ingens Salem et mensam ne transgrediaris solvit Judas, qui unus e numero duodecim prodidit Christum.
 
 
-[0565B] {#pl.102.0565b}
+[565B] {#pl.102.565b}
 8. Judicium Dei, quo Deus excaecat induratos, post offulam ingreditur in eum Satanas, Psal. LXVIII, effunde super eos iram tuam.
 9. Passionem suam glorificationem vocat, ut sciamus salutares esse formas crucis, ut si Christianus aliquis affligitur ne pudefiat, imo glorificet Deum in parte hac. I Pet. III.
 10. Praeceptum Christi novum de charitate qua vult cognosci suos. Fides facit discipulos, charitas testatur qui sint.
@@ -643,7 +642,7 @@ Cap . XIV.
 2. Abit paraturus locum et assumpturus eos ad seipsum. In domo patris sui mansiones esse multas.
 
 
-[0565C] {#pl.102.0565c}
+[565C] {#pl.102.565c}
 3. Ipse est via veritas et vita.
 4. Si quaeritur quid ante adventum Christi egerint tot saeculorum homines, cum Christus sit via, veritas et vita, responsio, Salus religionis nulli defuit, qui dignus fuit; cui defuit, dignus non fuit.
 5. Qui ubi ad patrem ierit, discipuli sui sint majora factura miracula quam ipse.
@@ -654,7 +653,7 @@ Cap . XIV.
 10. Duplicem resurrectionem eleganter et breviter pollicetur, et suam mox futuram et nostram in saeculi fine venturam. Cum dicit: Quia ego vivo, et vos vivetis .
 
 
-[0565D] {#pl.102.0565d}
+[565D] {#pl.102.565d}
 11. Frequens dilectionis repetitio, qua tristitiam excutit, quasi dicat, sic non oportet contristari de morte mea, ut et vos oporteat crucifigi, si vere me diligitis.
 12. Judae Lebbaeo interroganti, non aperte respondet, ut ad spiritualem Domini copiam se praeparent, velit enim se non exhibere mundo, ut pote Christum non diligenti, sed ad suos venire. Deus Trinitas, Pater, Filius et Spiritus sanctus.
 13. Recessus Christi, causa multorum et magnorum bonorum.
@@ -663,7 +662,7 @@ Cap . XIV.
 16. Mundi pax non vera, fugit crucem. Pacis quam Christus dat approbatio crux est, gloriamur enim in afflictionibus. Rom. V.
 
 
-[0566A] {#pl.102.0566a}
+[566A] {#pl.102.566a}
 17. Diabolus hujus mundi princeps dicitur, et rector tenebrarum harum, hoc est impiorum hominum, non quod coelo aut terrae imperet.
 18. Satan in Christo nihil habet, qui Deus venitἀναμάρτητος , et ejus carnem non de peccati propagine virgo peperit.
 
@@ -677,7 +676,7 @@ Cap . XV.
 6. Dei dilectio tanquam catena quaedam nostrae dilectioni connexa est, idcirco nunc duo nunc unum mandatum dicit, nemo enim primum sine altero assequi posset. Nunc dicit: In hoc leges et prophetae pendent . Nunc, Quaecunque vultis, ut faciant vobis homines , etc.
 
 
-[0566B] {#pl.102.0566b}
+[566B] {#pl.102.566b}
 7. Argumentum maximi amoris, quod arcana patris cum eis communicarit. Omnia audivi a Patre, quod secundum spem futurorum Augustinus intelligit.
 8. Consolatur adversus externas persecutiones, ut credant bona Dei voluntate eas fieri.
 9. Nulla Judaeis erit excusatio, ob doctrinam et opera Christi. Oderunt Christum gratis. Malitia et stultitia, eorum incredulitatis causa fuit.
@@ -687,7 +686,7 @@ Cap . XV.
 Cap . XVI.
 
 
-[0566C] {#pl.102.0566c}
+[566C] {#pl.102.566c}
 1. Fortuna Evangelii et hoc profitentium, ut sint orbi peripsema.
 2. Sermone Christi armemur contra scandalum crucis.
 3. In tentationibus cogita quod pateris a malis et propter Christum et virtutem.
@@ -697,7 +696,7 @@ Cap . XVI.
 7. Exemplum ignorantiae et incredulitatis apostolorum multa non intelligentium nec credentium. Simile exemplum sollicitudinis Christi pro suis, qui quales quales fert. Hinc debemus et nos qui potentes sumus infirmitates impotentium portare nec placere nobis sed proximo in aedificationem. Rom. XV.
 
 
-[0566D] {#pl.102.0566d}
+[566D] {#pl.102.566d}
 8. Christiana professio minime delicata est ad tempus, sed moeror in gaudium vertitur, et momentanea levitas afflictionum aeternum gloriae pondus parit. Parabola partus prophetae usi in calamitatibus.
 9. Non indigemus advocato praeter Christum, imo Christus aequat sibi fratres et cohaeredes, Non dico vobis quod ego rogaturus sim Patrem, ipse Pater amat vos .
 10. Ingens consolatio, Confidite ego vici mundum, quod dicit is qui veritas est, neque enim fieri potest ut mundus dicat, Ego vici Christum.
@@ -707,7 +706,7 @@ Cap . XVII.
 1. In tentationibus ad Deum confugiamus et exemplo Christi magistri qui re et verbis docet, tentati, in orationibus simus attenti.
 
 
-[0567A] {#pl.102.0567a}
+[567A] {#pl.102.567a}
 2. Christo data potestas omnis carnis, ut non solum Judaeorum sed et gentium Deus sit, dives in omnes qui se invocant.
 3. Vita aeterna est credere quod Deus nostri misertus sit propter Christum, qui mediator est Dei et hominum
 4. Christi gloria apud Patrem priusquam mundus esset, ergo Deus est.
@@ -718,7 +717,7 @@ Cap . XVII.
 9. In mundo pressuram habent sancti, sed in tentationibus gratia Christi non succumbunt.
 
 
-[0567B] {#pl.102.0567b}
+[567B] {#pl.102.567b}
 10. Christianismus, Ecclesia, credituri unum sint et consummati in unum, contra opinionum dissensiones.
 
 ### SABBATO PASCHAE.
@@ -737,7 +736,7 @@ Vespere autem sabbati .
 1. Articulus resurrectionis fidei nostrae basis est. Hinc Evangelistae circa hanc sunt tam diligentes.
 
 
-[0567C] {#pl.102.0567c}
+[567C] {#pl.102.567c}
 2. Constantia mulierum Christo usque ad pericula ministrantium.
 3. Sexus qui maxime fuit condemnatus, primus bonorum contemplatione perfruitur.
 
@@ -754,7 +753,7 @@ Expurgate vetus fermentum .
 ### EVANGELIUM MARCI, CAP. ULT.:
 
 
-[0567D] {#pl.102.0567d}
+[567D] {#pl.102.567d}
 EVANGELIUM MARCI, CAP. ULT.:
 Maria Magdalene et Maria Jacobi .
 1. Vox vere Evangelica imo angelica, nolite timere, nam quia Christus resurrexit a mortuis hinc spem vivam habemus et fugit omnis metus. Mors enim non est mors. et Christus per gratiam Dei pro omni gustavit mortem. Hebr. II.
@@ -765,7 +764,7 @@ Maria Magdalene et Maria Jacobi .
 ### FERIA II PASCHAE.
 
 
-[0568A] {#pl.102.0568a}
+[568A] {#pl.102.568a}
 FERIA II PASCHAE.
 
 ### EPISTOLA ACT., CAP. X:
@@ -781,7 +780,7 @@ Exeuntes duo discipuli .
 1. Loquentibus de se duobus discipulis Cleopha et Ammaonte, teste Ambrosio, apparet Christus, juxta illud, bi Uduo vel tres congregati, ibi in medio eorum sum, et aperit mentes, qui est clavis David, ut intelligerent scripturas.
 
 
-[0568B] {#pl.102.0568b}
+[568B] {#pl.102.568b}
 2. Oportet non tantum particulariter, sed etiam universaliter prophetis et scripturis credere, quae sunt de Christo; oportuit enim pati Christum et resurgere a mortuis tertia die, et praedicari sub nomine ejus poenitentiam et remissionem peccatorum.
 3. Mos peculiaris Christo ante cibum agere gratias patri, deinde fractum panem suis partiri. Theophilactus fractionem panis de Domini carne intelligit, et dicit, Magnam vim habet Domini caro, aperiuntur oculi sumentibus hanc.
 
@@ -794,7 +793,7 @@ Surgens Paulus et manu , ETC.
 1. Salus per Christum defertur omnibus, sed primum illis confertur ad quos proditae sunt prophetiae, et ex quorum genere prodiit Christus.
 
 
-[0568C] {#pl.102.0568c}
+[568C] {#pl.102.568c}
 2. Jesum, quem volente Deo hominum malitia neci dedit, Dei potentia juxta prophetarum oracula suscitavit a mortuis tertia die.
 3. Hujus resurrectionis verissima sunt testimonia edita. Visus, auditus, contrectatus est per dies quadraginta suis loquens de regno Dei.
 
@@ -808,7 +807,7 @@ Stetit Jesus in medio discipulorum .
 ### FERIA IV PASCHAE.
 
 
-[0568D] {#pl.102.0568d}
+[568D] {#pl.102.568d}
 FERIA IV PASCHAE.
 
 ### LECTIO ACT. APOST., CAP. III:
@@ -824,7 +823,7 @@ Manifestavit se Jesus iterum .
 1. Apostoli post resurrectionem ad artem redierunt piscatoriam, sic laborantibus Dominus apparet et more horum loquitur, ac si empturus esset ab eis.
 
 
-[0569A] {#pl.102.0569a}
+[569A] {#pl.102.569a}
 2. Verbi natura et piscatio hominum hic ostenditur, nihil capitur nisi Christi verbo.
 3. Inopia apostolorum, facile tolerare pauperiem, de justis laboribus vivere. Contra otium.
 
@@ -841,7 +840,7 @@ Angelus Domini locutus est ad Philippum .
 ### EVANGELIUM JOANNIS, CAP. XX:
 
 
-[0569B] {#pl.102.0569b}
+[569B] {#pl.102.569b}
 EVANGELIUM JOANNIS, CAP. XX:
 Maria stabat ad monumentum .
 1. Christus vili et communi specie, hoc est, hortulani, apparet Mariae ad monumentum flenti.
@@ -857,7 +856,7 @@ Christus semel pro peccatis nostris .
 1. Christus mortuus est justus pro injustis et impiis, hinc commendat charitatem suam erga nos Deus, quod cum adhuc peccatores essemus Christus pro nobis mortuus est, Rom. V. Igitur amemus et grati simus.
 
 
-[0569C] {#pl.102.0569c}
+[569C] {#pl.102.569c}
 2. Mortis Christi in Christianis fructus, mortificatio carnis, vivificatio spiritus; quare neglecta gentium voluntate, in Dei voluntate vivendum nobis est.
 3. Christus post ascensionem spiritibus, qui in carcere sunt et inobedientes praedicat, externe per apostolos et apostolicos viros, interne suo afflatu, ne filium Dei conculcent, sanguinem testamenti profanum habeant, et spiritum gratiae contemnant.
 
@@ -868,7 +867,7 @@ Undecim discipuli bierunt .
 2. Compendium doctrinae pietatis et sacramenti baptismi, ut doceant quae ipse praecepit et baptizent in nomine Patris, Filii et Spiritus sancti, ut agnoscatur Pater coelestis, conditor, moderator, et instaurator omnium rerum, Filius redemptor generis humani, et sanctus Spiritus doctor justitiae omnis veritatis, patronus et consolator omnium Deo per Christum fidentium.
 
 
-[0569D] {#pl.102.0569d}
+[569D] {#pl.102.569d}
 3. Christus qui habet potestatem omnis carnis, qui vicit mundum, qui salus est, vita et resurrectio nostra, praesentia majestatis, vobiscum est usque in consummationem saeculi.
 
 ### SABBATO IN OCTAVA PASCHAE.
@@ -881,7 +880,7 @@ Deponentes omnem malitiam .
 2. Christianorum dignitas, ut sint domus spiritalis, sacerdotium sanctum, regale, populus qui in lucrum accessit.
 
 
-[0570A] {#pl.102.0570a}
+[570A] {#pl.102.570a}
 3. Grati simus benigno Domino, et lapidi vivo Christo, virtutesque praedicemus illius qui e tenebris nos vocavit in admirabilem suam lucem.
 
 ### EVANGELIUM JOANNIS, CAP. XX:
@@ -900,7 +899,7 @@ Omne quod natum est ex Deo .
 1. Mundus habet paupertatem, exsilium, infamiam, carceres, flagra, mortem, haec omnia vincit fides quae credit quod Jesus est Filius Dei.
 
 
-[0570B] {#pl.102.0570b}
+[570B] {#pl.102.570b}
 2. Christus tribus indiciis testatus fuit se esse servatorem orbis, aqua, sanguine, spiritu.
 3. Ineffabilis est Patris philanthropia tam multifariam testantis de filio suo nostro redemptore.
 
@@ -919,7 +918,7 @@ EPISTOLA I PETRI, CAP. II:
 Christus passus est pro nobis .
 
 
-[0570C] {#pl.102.0570c}
+[570C] {#pl.102.570c}
 1. Qui gaudet, quia mortuus est pro se Christus, ille attendat ei quod sequitur: Relinquens nobis exemplum, ut sequamini vestigia ejus .
 2. Doctrina pro tota Ecclesia, quid pro illius liberatione auctor Ecclesiae Christus pertulerit.
 3. Christus pastor, curator, et visitator, et episcopus animarum nostrarum est.
@@ -939,7 +938,7 @@ EPISTOLA I PETRI, CAP. II:
 Obsecro vos tanquam advenas .
 
 
-[0570D] {#pl.102.0570d}
+[570D] {#pl.102.570d}
 1. Apostolicus spiritus obsecrat, hortatur, invitat ad veram innocentiam vitae, peregrinos nos et veluti hospites coelo renatos.
 2. Ordo mundi, religionis occasione, quatenus id licet incolumi Christi gloria, turbandus non est, ne quis libertatem in occasionem carnis vertat, quod, proh dolor! multi faciunt.
 3. Magistratus functio orbi necessaria est, in laudem recte agentium et in vindictam nocentium, Rom. XIII. I Petr. II.
@@ -951,7 +950,7 @@ Modicum et non videbitis me , ETC.
 2. Sollicitudo Christi pro nobis, qui haesitantibus occurrit et antequam interrogemus respondet.
 
 
-[0571A] {#pl.102.0571a}
+[571A] {#pl.102.571a}
 3. Praedicit afflictiones et unde exspectanda consolatio exemplo parturientis.
 
 ### DOMINICA TERTIA POST OCTAVAS PASCHAE.
@@ -969,7 +968,7 @@ Vado ad eum qui misit me .
 1. Utilitas abitus Christi ad Patrem, qui ascendens in altum captivam ducet captivitatem, dabit dona hominibus, implebit omnia, dabit apostolos, prophetas, evangelistas, pastores, doctores in aedificationem corporis Christi. Eph. IV.
 
 
-[0571B] {#pl.102.0571b}
+[571B] {#pl.102.571b}
 2. Evangelii solida praedicatio non erit, nisi et sermo cohortationis vitia arguat. Arguit enim spiritus veritatis mundum de peccato, de justitia, de judicio, et Paulus Thimotheum suum hortatur: Argue, obsecra, increpa, cum omni lenitate et doctrina .
 3. Spiritus veritatis ducet in omnem veritatem, ne frustra exspectemus novas doctrinas spiritus, contra spiritus erroneos et impostores.
 
@@ -986,7 +985,7 @@ Estote factores verbi , ETC.
 ### EVANGELIUM JOANNIS, CAP. XVI:
 
 
-[0571C] {#pl.102.0571c}
+[571C] {#pl.102.571c}
 EVANGELIUM JOANNIS, CAP. XVI:
 Amen dico vobis, si quid petieritis .
 1. Promissio de sacerdotio et intercessione Christi, qua conscientias reddit quam certissimas exaudiri in orationibus.
@@ -1002,7 +1001,7 @@ Confitemini alterutrum peccata vestra .
 1. Christum flecti precibus posse, si nos nobis mutuo condonemus.
 
 
-[0571D] {#pl.102.0571d}
+[571D] {#pl.102.571d}
 2. Multum valere justi precationem assiduam probatur exemplo Eliae.
 3. Gratissimus Deo cultus est, peccatorem ab errore convertere, non enim vult mortem peccatoris.
 
@@ -1016,7 +1015,7 @@ Quis vestrum habebit amicum .
 ### IN ASCENSIONE DOMINI.
 
 
-[0572A] {#pl.102.0572a}
+[572A] {#pl.102.572a}
 IN ASCENSIONE DOMINI.
 
 ### LECTIO ACT. APOST., CAP. I:
@@ -1032,7 +1031,7 @@ Recumbentibus undecim discipulis .
 1. Incredulitas et cordis durities in apostolis usque ad ascensionem Domini, longanimis autem Dominus erga hos.
 
 
-[0572B] {#pl.102.0572b}
+[572B] {#pl.102.572b}
 2. Commissio docendi Evangelii in toto mundo, et omni creaturae, hoc est Ecclesiae.
 3. Confirmatio evangelicae praedicationis per sequentia signa, et miraculorum vis si res miraculum poscat.
 
@@ -1051,7 +1050,7 @@ EVANGELIUM JOANNIS, CAP. XV ET XVI:
 Cum autem venerit .
 
 
-[0572C] {#pl.102.0572c}
+[572C] {#pl.102.572c}
 1. Discipuli ante adventum Spiritus sancti, nec capaces mysteriorum regni nec fortes ad toleranda adversa fuerunt, accepto Spiritu facti prorsus alii.
 2. Apostolorum est testari de Christo, et ingens est testimonium sanguinis.
 3. Nullis periculis nec morte ipsa oportet deterreri a professione veritatis evangelicae, reposita est enim corona justitiae quam reddet Dominus in illa die.
@@ -1066,7 +1065,7 @@ Factum est cum Apollo esset .
 2. Qui non malitia sed simpliciter errant, ingenue fatentur errorem, exemplum in imperfectis discipulis quos Paulus in Epheso reperit.
 
 
-[0572D] {#pl.102.0572d}
+[572D] {#pl.102.572d}
 3. Baptizari oportet credentes non in nomen Joannis, ut sint Joannitae, sed in nomen Christi, aut Patris, Filii et Spiritus sancti ut sint Christiani.
 
 ### EVANGELIUM JOANNIS, CAP. XIV:
@@ -1079,7 +1078,7 @@ Si diligitis me mandata mea , ETC.
 ### DOMINICA PENTECOSTES.
 
 
-[0573A] {#pl.102.0573a}
+[573A] {#pl.102.573a}
 DOMINICA PENTECOSTES.
 
 ### LECTIO ACT. APOST., CAP. II:
@@ -1099,7 +1098,7 @@ Si quis diligit me .
 2. Promittitur Spiritus sanctus paracletus, qui docebit omnia et suggeret omnia.
 
 
-[0573B] {#pl.102.0573b}
+[573B] {#pl.102.573b}
 3. Vera pax, quae omnem sensum superat, promittitur Christi discipulis, quam mundus dare non potest.
 
 ### DOMINICA OCTAVA PENTECOSTES.
@@ -1115,7 +1114,7 @@ Vidi ostium apertum in coelo .
 ### EVANGELIUM JOANNIS, CAP. III:
 
 
-[0573C] {#pl.102.0573c}
+[573C] {#pl.102.573c}
 EVANGELIUM JOANNIS, CAP. III:
 Erat homo ex Pharisaeis .
 1. Doctrina pro infirmis in fide suspiciendis, qualis erat Nicodemus (et hodie multi sunt), ubi videmus clementissimum Deum Christum nostrum in Nicodemo non repellere frigidum affectum, nec objurgare, nec sua doctrina indignum ducere, sed multum cum mansuetudine alloqui, et rationem justificationis illi aperire.
@@ -1125,7 +1124,7 @@ Erat homo ex Pharisaeis .
 ### DOMINICA II POST PENTECOSTEN.
 
 
-[0573D] {#pl.102.0573d}
+[573D] {#pl.102.573d}
 DOMINICA II POST PENTECOSTEN.
 
 ### EPISTOLA I JOAN., CAP. IV:
@@ -1135,7 +1134,7 @@ Deus charitas est .
 2. Commoda benedictio mensae, ut charitatis non simus immemores, sic omnia in aedificationem instituemus, sive ederimus sive biberimus, contra vulgatissimum oblocutionis scelus a quo Christianus abhorreat, et dicat Christus noster cibus sit et fides noster potus sit, laeti bibamus sobriam ebrietatem spiritus.
 
 
-[0574A] {#pl.102.0574a}
+[574A] {#pl.102.574a}
 3. Paraenesis necessaria. Sic nos geramus ut fiduciam habeamus in die judicii, nec pudefiamus ab eo in adventu ejus. Nam quis sustinebit haec tonitrua! Discedite a me, operarii iniquitatis, non novi vos. Ite, maledicti, in ignem aeternum ?
 
 ### EVANGELIUM LUCAE, CAP. XVI.
@@ -1145,7 +1144,7 @@ Homo quidam erat dives , ETC.
 2. Doctrina adversus animalia ventris epicureos Christianos, qui volunt hic implere ventrem et alibi mentem, et a deliciis transire ad delicias. Nemo erret, Deus non irridetur . Hinc Lucas, VI cap.: Vae vobis divitibus qui hic habetis consolationem vestram. Vae qui saturati estis, quia esurietis. Vae qui ridetis nunc, quia lugebitis et flebitis .
 
 
-[0574B] {#pl.102.0574b}
+[574B] {#pl.102.574b}
 3. Vana est veritatis exspectatio a mortuis, et de statu defunctorum certificatio, Mosen et prophetas audire convenit, et Christum perfectionem legis et prophetarum, qui non audierit exterminetur e populo. Act. III cap.
 
 ### DOMINICA III POST PENTECOSTEN.
@@ -1157,7 +1156,7 @@ Nolite mirari si odit vos mundus .
 1. Mundi nomine saepe universa Ecclesia intelligitur, ut Joan. cap. III. Non venit Filius hominis ut judicet mundum, sed ut servetur mundus per eum. Item. II Cor. VI: Deus erat in Christo mundum reconcilians sibi . Interdum, ut in praesenti loco, pro hominibus voluptati et impietati deditis, qui mundus odit Christi discipulos.
 
 
-[0574C] {#pl.102.0574c}
+[574C] {#pl.102.574c}
 2. Encomium dilectionis fraternae, quae transfert de morte ad vitam. Et qui non diligit fratrem manet in morte .
 3. Doctrina de diligendo proximo, non verbo nec lingua, sed opere et veritate. In distribuenda mundi substantia in egentes. Quare in damnoso statu sunt usurarii inhospitales, immisericordes, avari homines.
 
@@ -1168,7 +1167,7 @@ Homo quidam fecit coenam magnam .
 2. Remorae et impedimenta non venientium ad coenam paratam, lucrum terrenae possessionis, concupiscentia carnis, oculorum, superbia vitae. Hinc pusillus grex est, cui arridet innocentia, veritas, justitia, sed placitum est patri dare illis pusillis regnum. Luc. XII.
 
 
-[0574D] {#pl.102.0574d}
+[574D] {#pl.102.574d}
 3. Horrendum judicium quod minatur incredulis Judaeis, nemo virorum qui vocati sunt gustabit coenam meam, iis afficietur suppliciis, qui Filium Dei conculcarit, sanguinem testamenti seu rem profanam habuerit, et spiritum gratiae contumelia affecerit. Heb. cap. X.
 
 ### DOMINICA IV POST PENTECOSTEN.
@@ -1181,7 +1180,7 @@ Humiliamini sub potenti manu Dei .
 2. Mira consolatio, Deo nos curae esse, qui potentem manum habet. Quare cogitatum nostrum, et, ut Hebraea vox explicatius loquitur psalm., Onus nostrum, id est, quidquid nos gravat, in eum jaciamus.
 
 
-[0575A] {#pl.102.0575a}
+[575A] {#pl.102.575a}
 3. Fide, sobrietate, vigilantia, et omni quod dicitur pede oportet contra diabolum fraudulenter obambulantem hostem, stare. Haec donat Deus omnis gratiae suis, qui et instaurat, fulcit, roborat, stabilit suos, ut qui gloriatur, in Domino glorietur.
 
 ### EVANGELIUM LUCAE, CAP. XV:
@@ -1194,7 +1193,7 @@ Erant appropinquantes .
 ### DOMINICA V POST PENTECOSTEN.
 
 
-[0575B] {#pl.102.0575b}
+[575B] {#pl.102.575b}
 DOMINICA V POST PENTECOSTEN.
 
 ### EPISTOLA PAULI AD ROM., CAP. VIII:
@@ -1207,7 +1206,7 @@ Existimo enim quod non sint , ETC.
 ### EVANGELIUM LUCAE, CAP. VI:
 
 
-[0575C] {#pl.102.0575c}
+[575C] {#pl.102.575c}
 EVANGELIUM LUCAE, CAP. VI:
 Estote misericordes .
 1. Dei bonitas filiis Dei imitanda proponitur, ut simus erga gratos et ingratos benefici et misericordes. Energia Christianismi, posse benefacere invitis ingratis, non intelligentibus.
@@ -1223,7 +1222,7 @@ Omnes unanimes estote .
 1. Epitome totius doctrinae pietatis mira brevitate apostolicus Petri spiritus complectitur, qua praeceptum charitatis explicatur, ut omnes simus unanimes, similiter affecti, fraterna praediti charitate, etc.
 
 
-[0575D] {#pl.102.0575d}
+[575D] {#pl.102.575d}
 2. Regula vivendi, ut dies bonos et vitam habeamus, linguam pusillum hoc membrum, unde incoercibilia mala, moderari, declinare a malo, facere bonum.
 3. Beatitudo est Christianis, quod mundo apparet calamitas esse, adversa, inquam, propter justitiam pati. Beati enim qui persecutionem patiuntur propter justitiam. Matth. V.
 
@@ -1234,7 +1233,7 @@ Cum turbae irruerent in Jesum .
 2. In narratione rei gestae juxta carnem nascentis et exuberantis Ecclesiae imago proponitur, hoc mysterium habens, ut homines innatantes caducis rebus et procellis hujus vitae capiat Christus et hujus ministri apostoli et praedicatores.
 
 
-[0576A] {#pl.102.0576a}
+[576A] {#pl.102.576a}
 3. Observa diligenter quod Christus, Petro, ter amorem professo, oves committens, hic dicit:ζωγρῶν ἀνθρώπους , hoc est, eris capiens homines vivos, contra crudelitatem, qua quidam malunt Judaeos, Turcas et infideles occidere et Orco mittere, quam vivos Deo lacrifacere.
 
 ### IN VIGILIA JOANNIS BAPTISTAE.
@@ -1247,7 +1246,7 @@ Priusquam te formarem in utero .
 2. Similitudo utriusque in hoc est, uterque puer coepit prophetare, uterque de genere sacerdotum, uterque ad poenitentiam populum provocat, malens salvare conversos quam perdere delinquentes.
 
 
-[0576B] {#pl.102.0576b}
+[576B] {#pl.102.576b}
 3. Eminentia verbi Dei, et ministrorum quorum ora Dominus tetigit, qui sunt Dei aedificatio, Dei agricultura, et verbum annuntiant, quod est super gentes et regna, hic humiliet se omnis caro sub potenti manu Dei.
 
 ### EVANGELIUM LUCAE, CAP. I:
@@ -1257,7 +1256,7 @@ Fuit in diebus Herodis regis .
 2. Sterilitas non semper propter peccatum, nam patriarcharum conjuges steriles, Sara, Rebecca, Rachel, hic Elizabeth. Liberi stipendia sunt matrimonii, quae si dat Deus, consecrentur ei qui dedit, Deo.
 
 
-[0576C] {#pl.102.0576c}
+[576C] {#pl.102.576c}
 3. Catalogus laudum Joannis, et sui officii, magnus coram Domino, Spiritu sancto replebitur ab utero matris. Elias erit spiritu et virtute. Et hic habes scopum officii praedicationis, convertere homines ad Dominum Deum. et parare Domino plebem perfectam.
 
 ### IN NATALI JOANNIS BAPTISTAE.
@@ -1270,7 +1269,7 @@ Audite insulae, et attendite populi de longe .
 2. Ecclesia persecutorum insidiis, quasi maris fluctibus patet, et ex omni parte saeviente naufragio tunditur, sed non submergitur, habens protectorem Christum Deum.
 
 
-[0576D] {#pl.102.0576d}
+[576D] {#pl.102.576d}
 3. Christus datus est in lucem gentium, ut sit salus ad extremum terrae, ita illuminat universum mundum, praedicatione Joannis Baptistae et apostolorum, ut et reges et principes quorum cor in manu Dei est, eum adorent
 
 ### IN DIE JOANNIS BAPTISTAE.
@@ -1283,7 +1282,7 @@ Elizabeth impletum est tempus .
 2. Impositio nominum apud veteres celeberrima fuit et maxime seria, hinc et Plinius et Plutarchus meminerunt, gentiles a rebus gestis, a fortuna, forma, virtute, corporis habitudine, Soteres, Eudemones, Physchones, Evergetes, Philadelphos, etc., nuncupasse, et veterum germanica nomina, Friderich, Gothart, Gotlieb, etc. Joannes nomen non generis, sed gratiae est, et conveniebat praeconem novae legis (quae veterum traditiones abrogaret, et carnalem cultum in gratiam spiritus verteret) Joannem vocari.
 
 
-[0577A] {#pl.102.0577a}
+[577A] {#pl.102.577a}
 3. Auspicia concionatoriae functionis, manus Domini erat cum Joanne praecursore veritatis. Et summa doctrinae pietatis, per impletum Spiritu sancto Zachariam, paucissimis exposita, visitavit Deus plebem suam, quasi longa infirmitate tabescentem et quasi venditam sub peccato, unici Filii sui sanguine redimens.
 
 ### IN VIGILIA PETRI APOSTOLI.
@@ -1295,7 +1294,7 @@ Petrus et Joannes ascenderunt .
 1. Amor conventus et congregationis in Ecclesiam, exemplo apostolorum hic proponitur, ut oremus et legem Dei audiamus. Multi psalmi testantur Davidis desiderium et aliorum sanctorum fuisse, esse in coetu et cum credentibus festum celebrare. Psal. XLII: Quemadmodum cervus desiderat ad fontes aquarum , etc.
 
 
-[0577B] {#pl.102.0577b}
+[577B] {#pl.102.577b}
 2. Humilitas et tenuitas apostolorum, sine pompa aut satellitio templum ingredientium, nec aurum nec argentum possidentium, contra eos qui cum titulum mentiuntur apostolicum Sardanapali sunt et Croesi.
 3. Caecus sanatus specimen praebet gratitudinis, nam cum apostolis intravit templum inambulans saliens et laudans Deum, usus templorum in laudem Dei, contra eos, qui et haec templa exstructa (ut in illis doceatur populus, unanimiter Deus invocetur, laudetur, sacramentorum sit usus) ironicis caeremoniis et mercatibus profanant.
 
@@ -1305,7 +1304,7 @@ Simon Joannis, diligis me , ETC.?
 1. Christus pastor bonus, qui animam suam pro ovibus ponit, imo princeps pastorum, quanti oves suas faciat ex ista triplici interrogatione dilectionis, abunde intelligimus.
 
 
-[0577C] {#pl.102.0577c}
+[577C] {#pl.102.577c}
 2. Christus Petro ter amorem professo suas oves commisit, ut sciamus neminem idoneum esse sacerdotio, nisi qui neglectis omnibus nihil habet, quam Christum, hoc est, veritatem, innocentiam, pietatem.
 3. Exemplum respicientium alienam vocationem et aliena opera, ibi oportet voluntatem nostram in voluntatem Dei frangere, et audire dicentem Dominum: Tu me sequere , vide Augustini Epistolam LXV ad Paulinum et Therasiam.
 
@@ -1318,14 +1317,14 @@ Notum enim vobis facio Evangelium , ETC.
 1. Evangelium, quo annuntiatur nobis, poenarum interitus, venia peccatorum, sanctificatio, justitia, adoptio filiorum Dei, coelorum haereditas, cum Filio Dei fraternitas, non est per hominem, nec ab hominibus, sed per revelationem Jesu Christi, ut conscientiae nostrae certae sint, et sciant cui credant, qui potens est servare.
 
 
-[0577D] {#pl.102.0577d}
+[577D] {#pl.102.577d}
 2. Secretum divinae providentiae in Paulo, qui ex blasphemo persecutore et violento fit electum Dei organum, portans nomen Christi coram gentibus, regibus ac filiis Israel. Act. IX, 22, I Timoth. I.
 3. Munus apostolicum totum est coeleste nec admittit affectus humanos, proinde non confert Paulus cum carne et sanguine, margaritas non projicit ante porcos, nec dat sanctum canibus.
 
 ### IN NATALI SANCTI PAULI.
 
 
-[0577C] {#pl.102.0577c}
+[577C] {#pl.102.577c.2}
 IN NATALI SANCTI PAULI.
 
 ### LECTIO ACT. APOST., CAP. IX:
@@ -1334,7 +1333,7 @@ Saulus autem adhuc spirans .
 1. Vocatio ad munus apostolicum non est virium nostrarum aut liberi arbitrii, sed solius Dei misericordiae, hinc scriptura sancti Pauli vocationem (ut alias magnorum virorum vocationes Mosis, Samuelis, Isaiae, Jeremiae) tam diligenter describit, ut et Domini misericordiam intelligamus, et fortitudinem lupum vertentis in ovem, sic percutientis, ut sanet, sic dejicientis, ut erigat, sic exoculantis, ut illuminet.
 
 
-[0578A] {#pl.102.0578a}
+[578A] {#pl.102.578a}
 2. Magna consolatio, quoniam persecutiones quas credentes sustinent, Christus suas facit. Vivit enim Christus in eis, et quemadmodum Christi omnia nostra sunt, ita vicissim nostra illius sunt. Quare dicit: Cur me persequeris , non meos, et terret numinis potentia.
 3. Exempla vere obedientium, in Anania, qui dicit: Ecce ego, Domine . Et in Paulo, qui ait: Domine, quid me vis facere? Item constantem praedicationem habes, Christum esse Filium Dei.
 
@@ -1344,7 +1343,7 @@ Ecce nos reliquimus omnia .
 1. Apostolorum est atque omnium Christianorum, relinquere omnia, hoc est, voluntatem habendi deserere, et omnia contemptim amare, ut fructuarii probi solent uti rebus, non ut plane domini et possessores. I Cor. VII. Praeterit habitus mundi hujus, qui utuntur mundo hoc, sint tanquam non utantur.
 
 
-[0578B] {#pl.102.0578b}
+[578B] {#pl.102.578b}
 2. Hic discimus quod cum suis discipulis una Jesus judicaturus est. Matth. XII, Ipsi judices vestri erunt . I Cor. VI, Sancti mundum judicabunt.
 3. Magna consolatio et promissio, qui propter Evangelium Christi carnalia reliquerit, spiritualia bona recipiet, quae sunt ut centenarius numerus, exiguo numero collatus. Oculus non vidit, nec auris audivit, quae praeparavit Deus diligentibus se . Rom. VIII. Et momentanea levitas afflictionis nostrae supra modum pondus gloriae parit. II Cor. IV.
 
@@ -1357,7 +1356,7 @@ Quicunque baptizati sumus in Christo Jesu .
 1. Baptismus sacramentum est poenitentiae, et principium christianismi, ut quia propter nos Christus mortuus et sepultus est, et resurrexit, nos quoque ad passionis suae similitudinem, voluntates et cupiditates nostras crucifigamus, et in baptismate mysterium mortis, sepulturae et resurrectionis ejus, imitemur.
 
 
-[0578C] {#pl.102.0578c}
+[578C] {#pl.102.578c}
 2. Praecipuum opus fidei est pugna spiritus cum carne, ne quis putet christianam vitam mollem esse, et delicatam, destruere corpus peccati, et ultra non servire peccato, hoc opus, hic labor est.
 3. Concio de Christo paraenetica ut a vitiis abstineant, contra quae efficacissimum remedium est ut homo se cogitet moriturum, et consolatoria, ut per hunc de aeternitate vitae securi simus.
 
@@ -1367,7 +1366,7 @@ Amen, Amen dico vobis .
 1. Observanda probe Christi philosophia ab initio capitis quinti, de beatitudinibus, et consequenter ubi divinam legem explicat, non obtrectans antiquae legi, sed veterem comparatione novae imperfectam ostendens.
 
 
-[0578D] {#pl.102.0578d}
+[578D] {#pl.102.578d}
 2. Discrimen inter justitiam Pharisaeorum quae tantum in externis versatur, et Christianorum a quibus cor requiritur.
 3. De reconciliatione et ignoscentia, de tempore irae, opportuno, importuno, et quanta mala ex ira, necessarii loci, ubi videmus charitatis praecipuam curam Christo esse, et acceptissimum Deo sacrificium, quod et laici juxta Chrysostomum offerre debent.
 
@@ -1381,7 +1380,7 @@ Humanum dico propter infirmitatem .
 2. Pudorem quemdam intulit Apostolus, teste Origene, ut saltem dependant hoc justitiae et sanctificationi quod prius immunditiae et iniquitati detulerunt.
 
 
-[0579A] {#pl.102.0579a}
+[579A] {#pl.102.579a}
 3. Fructus fructibus comparat, quia stipendium laboris fructus est. Stipendium peccati mors, donum autem Dei vita aeterna. Ubi merita et justitiae nostrae excluduntur et fides in Christum Jesum commendatur.
 
 ### EVANGELIUM MARCI, CAP. VIII:
@@ -1394,7 +1393,7 @@ Cum turba multa esset cum Jesu .
 ### DOMINICA IX.
 
 
-[0579B] {#pl.102.0579b}
+[579B] {#pl.102.579b}
 DOMINICA IX.
 
 ### EPISTOLA PAULI AD ROM., CAP. VIII:
@@ -1404,7 +1403,7 @@ Debitores sumus non carni .
 2. Hanc adhortationem confirmat a poenis et a praemiis. Si secundum carnem vixeritis, moriemini. Si autem spiritu facta carnis mortificaveritis, vivetis.
 
 
-[0579C] {#pl.102.0579c}
+[579C] {#pl.102.579c}
 3. Dignitas credentium, per Spiritum sanctum agnoscentium et invocantium Deum, quod in hoc clamatur Abba pater, quod filii sunt et haeredes, haeredes Dei, cohaeredes Christi. Haec mire consolantur territas conscientias.
 
 ### EVANGELIUM MATTHAEI, CAP. VII:
@@ -1417,7 +1416,7 @@ Attendite a falsis prophetis .
 ### DOMINICA X POST PENTECOSTEN.
 
 
-[0579D] {#pl.102.0579d}
+[579D] {#pl.102.579d}
 DOMINICA X POST PENTECOSTEN.
 
 ### EPISTOLA PAULI AD COR. I, CAP. X:
@@ -1430,7 +1429,7 @@ Non simus concupiscentes malorum .
 ### EVANGELIUM LUCAE, CAP. XVI: Homo quidam erat dives qui habebat villicum .
 
 
-[0580A] {#pl.102.0580a}
+[580A] {#pl.102.580a}
 EVANGELIUM LUCAE, CAP. XVI: Homo quidam erat dives qui habebat villicum .
 1. Christus opinionem hanc eximit quam habent plerique mortalium: Nos non esse dominos rerum quas possidemus, sed curatores et dispensatores.
 2. Et docet Christianum debere per omnem occasionem studere, ut proximo benefaciat, ut proximum sublevet, consoletur, exhortetur, doceat, haec benignitas non peribit, sed reservabitur in vitam futuram.
@@ -1439,7 +1438,7 @@ EVANGELIUM LUCAE, CAP. XVI: Homo quidam erat dives qui habebat villicum .
 ### DOMINICA XI POST PENTECOSTEN.
 
 
-[0580] {#pl.102.0580}
+[580] {#pl.102.580}
 DOMINICA XI POST PENTECOSTEN.
 
 ### EPISTOLA PAULI AD COR. I, CAP. XII:
@@ -1455,7 +1454,7 @@ Cum appropinquaret Jesus .
 1. Christus flet Judaeos caecitate mira tempus adventantis gratiae non intellexisse, imo post adventum inter eos versantem gratiam non agnovisse.
 
 
-[0580C] {#pl.102.0580c}
+[580C] {#pl.102.580c}
 2. Hierusalem, quae obstinate sprevit Dei visitantis misericordiam, tempus vindictae omnium gravissime sensit, Josephus, in lib. de Bello Judaico; captivorum omnium qui toto comprehensi sunt bello, nonaginta septem millia mortuorum, per omne tempus obsidionis undecies centena millia. De muliere quae per famem filium coxerat lib. VII, cap. 81.
 3. Ingressus templum Christus ejicit ementes et vendentes, ostendere volens avaritiam et quaestum fore capitales pestes Ecclesiae suae, quam templum illud figurabat.
 
@@ -1468,7 +1467,7 @@ Mulierem fortem quis inveniet .
 1. Metaphorica locutione, Ecclesia catholica mulier fortis describitur, quam Joannes in Apocalypsi amictam cum sole, id est Christo, vidisse perhibetur.
 
 
-[0580D] {#pl.102.0580d}
+[580D] {#pl.102.580d}
 2. Vir hujus mulieris, Christus, caput Ecclesiae, et Ecclesia subdita est Christo, Eph. V.
 3. Variae conditiones sponsi et sponsae, in quibus virtutum chorus cernitur, nam Christus dilexit Ecclesiam et exposuit semetipsum pro ea, ut illam sanctificaret mundatam lavacro aquae per verbum, ut exhiberet eam sibi ipsi gloriosam Ecclesiam, non habentem maculam aut rugam.
 
@@ -1479,7 +1478,7 @@ Ecce mater tua et fratres tui .
 2. Importunitas matris et fratrum ostenditur, debuerant intrasse et cum turbis similiter audire, aut foris exspectare finem sermonis, verum (Chrysostomo teste) ambitione ac ostentatione commoti foras evocant, ut videantur Christo imperare.
 
 
-[0581A] {#pl.102.0581a}
+[581A] {#pl.102.581a}
 3. Communis omnium ingenue Christianorum cum Christo nobilitas, voluntatem Dei facere. Hic simus strenui.
 
 ### DOMINICA XII POST PENTECOSTEN.
@@ -1495,7 +1494,7 @@ Notum vobis facio Evangelium .
 ### EVANGELIUM LUCAE, CAP. XVIII:
 
 
-[0581B] {#pl.102.0581b}
+[581B] {#pl.102.581b}
 EVANGELIUM LUCAE, CAP. XVIII:
 Duo homines ascenderunt in templum .
 1. Parabola est de humilitate contra superbiam. Superbia Dei contemptus est, contra hanc saepe loquitur, nam haec passio in primis vexat homines.
@@ -1505,7 +1504,7 @@ Duo homines ascenderunt in templum .
 ### IN NATALI S. LAURENTII.
 
 
-[0581C] {#pl.102.0581c}
+[581C] {#pl.102.581c}
 IN NATALI S. LAURENTII.
 
 ### EPISTOLA PAULI AD COR. II, CAP. IX:
@@ -1518,7 +1517,7 @@ Qui parce seminat .
 ### EVANGELIUM JOANNIS, CAP. XII:
 
 
-[0581D] {#pl.102.0581d}
+[581D] {#pl.102.581d}
 EVANGELIUM JOANNIS, CAP. XII:
 Nisi granum frumenti cadens in terram .
 1. Parabola grani projecti in terram, ostendit Christus utilitatem et multum fructum mortis et passionis suae. Mors enim Christi meritum nostrum, refugium nostrum, salus, vita, et resurrectio nostra.
@@ -1528,7 +1527,7 @@ Nisi granum frumenti cadens in terram .
 ### DOMINICA XIII POST PENTECOSTEN.
 
 
-[0582] {#pl.102.0582}
+[582] {#pl.102.582}
 DOMINICA XIII POST PENTECOSTEN.
 
 ### EPISTOLA PAULI AD COR. II, CAP. III:
@@ -1541,7 +1540,7 @@ Fiduciam talem habemus .
 ### EVANGELIUM MARCI, CAP. VII:
 
 
-[0582B] {#pl.102.0582b}
+[582B] {#pl.102.582b}
 EVANGELIUM MARCI, CAP. VII:
 Exiens Jesus de finibus Tyri .
 1. Miraculum, quo Dominus sanat hominem surdum et mutum, vel μογιλάλον, testatur adesse Messiam, de quo Isaias praedixit, Tunc aperiuntur oculi caecorum et aures surdorum patebunt, Isa. XXXV.
@@ -1556,7 +1555,7 @@ EPISTOLA PAULI AD GAL., CAP. III:
 Abrahae dictae sunt promissiones .
 
 
-[0582C] {#pl.102.0582c}
+[582C] {#pl.102.582c}
 1. Repromissiones ad Abraham ante quadringentos triginta annos datae sunt, quod in semine suo, quod est Christus universae nationes benedicerentur. Et Jesus Christus, minister fuit circumcisionis pro veritate Dei ad confirmandas promissiones patrum.
 2. Lex propter transgressiones posita est, ut acciperet homo praecepta, superbe de viribus suis fidens, in quibus deficiens, et factus etiam praevaricator, liberatorem salvatoremque requireret.
 3. Lex data est ut gratia quaereretur. Gratia data ut lex impleretur, nisi lex esset, conscientia non esset, peccatum non cognosceretur, non humiliaremur, atque ita gratiam non desideraremus. Conclusit ergo haec omnia sub peccato, ut promissio ex fide Jesu Christi detur credentibus.
@@ -1567,7 +1566,7 @@ Beati oculi qui vident .
 1. Beatitudo discipulorum Christi, quibus se et patrem filius Dei revelavit, et mysteria regni coelorum, sapientibus et prudentibus abscondita, aperuit.
 
 
-[0582D] {#pl.102.0582d}
+[582D] {#pl.102.582d}
 2. Duo praecepta de diligendo Deo et proximo complectentia quid sit optimum, atqui non cognitio sed observatio vitam dat.
 3. Quis sit proximus? Judaei proximi nomen de suae gentis hominibus interpretabantur, putantes sibi fas esse odisse non proximos. Declarat Christus, quemquam, sive gentilis sive Judaeus, qui opera mea indiget, cui exhibendum est opus misericordiae, mihi proximum esse.
 
@@ -1580,7 +1579,7 @@ Spiritu ambulate .
 1. Praecipuum fidei opus pugna spiritus cum carne, ne quis putet Christianam vitam esse mollem et otiosam; peccata semper oppugnant: hi sunt Moabitae, Ammonitae, hostes nostri, cum quibus nullas inducias habere, sed semper in conflictu esse oportet.
 
 
-[0583A] {#pl.102.0583a}
+[583A] {#pl.102.583a}
 2. Opera carnis adulterium, scortatio, etc. Qui talia agunt regni Dei haeredes non erunt.
 3. Fructus spiritus, charitas, gaudium, pax, etc. adversus hujusmodi non est lex; qui Christi sunt, carnem crucifixerunt cum affectibus, et concupiscentiis.
 
@@ -1591,7 +1590,7 @@ Dum intraret Jesus in Hierusalem .
 2. Christus legalia observavit, quod patet ex titulo vitae Christi, ex circumcisione, oblatione in templo, immolatione agni paschalis. Ideo et ex praecepto legis, Levit. XIV cap., ut emundati a lepra sacerdotibus se offerrent, praecepit ostendere se sacerdotibus.
 
 
-[0583B] {#pl.102.0583b}
+[583B] {#pl.102.583b}
 3. Promptiores ad fidem alienigenae, quam Israel. Hinc primi facti sunt novissimi, et novissimi primi: et alienigenae dicitur, Fides tua te servavit. Et Judaeis: Auferetur a vobis regnum Dei, et dabitur genti facienti fructus ejus . Matth. XXI.
 
 ### DOMINICA XVI POST PENTECOSTEN.
@@ -1607,14 +1606,14 @@ Si vivimus spiritu et ambulemus , ETC.
 ### EVANGELIUM MATTHAEI, CAP. VI:
 
 
-[0583C] {#pl.102.0583c}
+[583C] {#pl.102.583c}
 EVANGELIUM MATTHAEI, CAP. VI:
 Nemo potest duobus dominis servire .
 1. Philosophia Christi, quae aeternam beatitudinem pollicetur, totum requirit hominem, claudicantes in utramque partem expuit. Nam consortium non est justitiae cum injustitia, nec communio luci cum tenebris, aut Christo cum Belial concordia, nec pars fideli cum infideli. II Cor. VI.
 2. Sollicitudinem rerum temporalium, Christus exemplo avium, liliorum et graminis agri nobis eximit, imo dulcissima promissione, cum inquit, Novit pater vester coelestis quod opus habeatis his omnibus, ne corda nostra graventur curis hujus vitae. Lucae XXI. Et ut mores ab avaritia alienos habeamus, contenti his quae adsunt, Hebr. XIII, scientes Dominum dicere: Non te desero nec derelinquo.
 
 
-[0583D] {#pl.102.0583d}
+[583D] {#pl.102.583d}
 3. Docet primum regnum Dei quaerendum esse, (hoc est fidem in Jesum Christum) et justitiam ejus, hoc est fidem per dilectionem operantem. Regnum enim Dei non est in sermone sed in virtute, sicπροστεθήσεταί ὑμιν ταῦτα πάντα , non dabunt dixit, sed adjicientur, ut discamus horum quae in praesenti dantur nihil esse omnino magnum, si futurorum magnitudini comparentur.
 
 ### DOMINICA XVII POST PENTECOSTEN.
@@ -1626,7 +1625,7 @@ Obsecro vos ne deficiatis .
 1. Christi crux et apostolorum ac apostolicorum virorum compedes, quas ob Evangelii sinceram professionem gestant, decori sunt Christianis non probro. Gloria est apud Deum, si quis ut Christianus affligitur, nec pudefiat, imo glorificet Deum in parte hac, I Petr. IV. Vide August. ad Bonif., Epistola 50.
 
 
-[0584A] {#pl.102.0584a}
+[584A] {#pl.102.584a}
 2. Arma militiae nostrae potentia Deo ad demolitionem munitionum, sunt orationes, qua flexis genibus ex intimo mentis affectu, deprecamur Deum Patrem nostrum et Patrem Domini nostri Jesu Christi.
 3. Scopus orationum nostrarum, ut impleamur in omnem plenitudinem Dei, et ut cognoscamus praeeminentem cognitionis dilectionem Christi, ut assequamur cum omnibus sanctis quae sit latitudo et longitudo, etc. Charitas manifestat fidem veram esse, haec fides comprehendit, quod nihil tam altum, infimum, longum, latum, ubi Christus non habet potestatem et juvare potest, nec timet a morte vel inferno.
 
@@ -1636,7 +1635,7 @@ Ibat Jesus in civitatem quae vocatur Naim .
 1. Historia, de unico filio mulieris viduae mortuo, quem Dominus suscitavit in vitam, ostendit Christum esse Dominum vitae et mortis, quare in media morte sanctis non est ponenda spes.
 
 
-[0584B] {#pl.102.0584b}
+[584B] {#pl.102.584b}
 2. Consolatur Christus verbis, et re opitulatur, qui pater est orphanorum et judex viduarum, verbis, Noli flere; re, quia dicit: Adolescens, tibi dico surge , et vivum tradit matri suae.
 3. Haec juxta historiam gesta, significationem doctrinae spiritalis habent. Vidua enim mater, Ecclesiae gerit imaginem, cujus filius mortuus residet, cum interna compunctione reviviscit peccator; vide Bedam, et paraphrasim Erasmi.
 
@@ -1649,14 +1648,14 @@ Obsecro vos ego vinctus in Domino .
 1. Exhortatio evidens Pauli, ut tota vitae nostrae consuetudo prae se ferat veram animi modestiam mansuetudinem ac lenitatem, quae est Christiana vita, Matth. XI, Discite a me mites esse et humiles corde.
 
 
-[0584C] {#pl.102.0584c}
+[584C] {#pl.102.584c}
 2. Unitas maximopere commendatur servanda per vinculum pacis. Unum enim corpus, unus spiritus cum Deo, unus spiritus cum fratribus. Hic pudeat nos Christianos sectarum schismatum et singularium opinionum, I Corinth. I. Paulus obsecrat per nomen Domini nostri Jesu Christi, ut idem loquamur omnes, nec sint inter nos dissidia, sed integrum corpus, eadem mente, et eadem sententia simus. Jam ut unitas constare possit, sedatioribus animis opus stomachisque non ita crudis ab omni parte.
 3. Unus Dominus, una fides, unum baptisma, unus Deus et pater omnium, etc. Et haec ad unitatem ecclesiasticam, et ad mutuam charitatem nos accendant, ne propter sublimitatem dogmatum turbentur Ecclesiae, cum oporteat citius martyrium sustinere quam unitatem scindere. Vide Eusebium.
 
 ### EVANGELIUM LUCAE, CAP. XIV:
 
 
-[0584D] {#pl.102.0584d}
+[584D] {#pl.102.584d}
 EVANGELIUM LUCAE, CAP. XIV:
 Cum intraret Jesus in domum cujusdam principis .
 1. Christus die sabbati hydropicum, in praesentia legis peritorum et Pharisaeorum curat, docens, cum magna resultat utilitas, non curandum si mali se scandalizent, et praeposteram esse religionem eorum, qui in salute hominis offenduntur.
@@ -1672,7 +1671,7 @@ Gratias ago Deo meo semper pro vobis .
 1. Qui ad fidem Christi accedunt, omni gratia, hoc est omnibus virtutibus, sapientia et scientia, quae prophetas et amicos Dei constituit, ditantur.
 
 
-[0585A] {#pl.102.0585a}
+[585A] {#pl.102.585a}
 2. Gaudium sanctorum et congratulatio, cum vident homines in cognitione evangelica proficere.
 3. Potentissima consolatio electis est, exspectare revelationem Domini nostri Jesu Christi in die judicii, quae beatos facit in spe.
 
@@ -1683,7 +1682,7 @@ Accesserunt ad Jesum Sadducaei .
 2. Hebraei dicunt summum gradum colendi creatorem esse, ut servias ei ex dilectione, et non propterea ut mercedem aut praemium suscipias, ex toto corde, quod nimirum cor solum opus tuum bonum vel malum facit, ex tota anima, ut etiam si causa requirat non trepides pro eo exponere animam, id est, corporalem vitam, ex tota virtute, ut potius omnium rerum tuarum dispendium incurrere velis, quam ab amore Dei deflectere.
 
 
-[0585B] {#pl.102.0585b}
+[585B] {#pl.102.585b}
 3. Quaestionem quaestione ceu clavum clavo pellit ex psal. CIX de divinitate filii, quae quaestio et interrogatio Hieronymo teste usque hodie nobis proficit contra Judaeos.
 
 ### IN NATALI S. MICHAELIS ARCHANGELI.
@@ -1695,7 +1694,7 @@ Significavit Deus quae oportet .
 1. Quomodo Ecclesia apostolorum praedicatione fundata, latius propaganda fuit, ut praedicatores veritatis, hujus cognitionis fiducia freti indubitanter functionem suam aggrederentur, pauci multos, inermes armatos, humiles superbos, infirmi nobiles, vivi spiritaliter mortuos.
 
 
-[0585C] {#pl.102.0585c}
+[585C] {#pl.102.585c}
 2. Tituli insignes salvatoris Jesu, qui est, qui erat, qui venturus est, testis fidelis, primogenitus et princeps regum terrae. Hinc fiducia augetur in cordibus credentium.
 3. Ineffabilis Christi charitas, qui dilexit nos et lavit nos a peccatis nostris in sanguine suo et fecit nos regnum et sacerdotes Deo et Patri suo; hunc sic amantem redamemus.
 
@@ -1706,7 +1705,7 @@ Accesserunt ad Jesum discipuli ejus dicentes: Quis putas , etc.
 2. Neque nobis ipsis, neque aliis simus offendiculo properantibus ad regnum coelorum, docet exemplo pedis, manus, oculorum, affectus omnes amputandos qui avocant a cura salutis aeternae.
 
 
-[0585D] {#pl.102.0585d}
+[585D] {#pl.102.585d}
 3. Pusillorum et abjectorum coram mundo, apud Deum tam jugis ratio est, ut et angeli eorum sint paedagogi ac custodes.
 
 ### DOMINICA XX.
@@ -1725,7 +1724,7 @@ Et ingressus navem trajecit et venit in suam civitatem .
 1. Exemplum ardentis fidei in ipso paralytico qui sic demitti se jussit vel passus est, simul et in illis qui portarunt aegrotum.
 
 
-[0586A] {#pl.102.0586a}
+[586A] {#pl.102.586a}
 2. Christo filio hominis esse aeque proclive morbum dicto tollere et peccata condonare, probatur curatione paralytici.
 3. Virtutem suam Christus ostendit, et per amicos et inimicos sapientiae suae pelagus patefacit, idem ipse et Deus et filius hominis, quare non blasphemat.
 
@@ -1739,7 +1738,7 @@ Videte itaque quomodo caute ambuletis .
 2. Ebrietas, voluptas, hilaritas, comessatio digna Christianis haec est, Christus noster cibus, fides noster potus, laeti bibamus sobriam ebrietatem spiritus.
 
 
-[0586B] {#pl.102.0586b}
+[586B] {#pl.102.586b}
 3. In omni tempore et pro omnibus quae nobis accidunt Deo gratias referamus non tantum pro iis quae bona putamus, sed etiam quae nos coarctant, et contra nostram voluntatem veniunt, Christianorum enim propria virtus, in adversis referre gratias creatori. Atqui hoc opus, hic labor est.
 
 ### EVANGELIUM MATTHAEI, CAP. XXII:
@@ -1749,7 +1748,7 @@ Loquebatur Jesus cum discipulis suis in parabolis, dicens: Simile est regnum coe
 2. Quomodo vero invitat non ad labores, afflictiones et sudores, sed ad nuptias, ad delicias (Tauri enim mei, inquit, et altilia occisa sunt), ipsi vero negligentes non venerunt, quare sunt inexcusabiles.
 
 
-[0586C] {#pl.102.0586c}
+[586C] {#pl.102.586c}
 3. Docet autem parabola, nihil tam necessarium esse posse, quin spiritalia sint praeferenda.
 
 ### DOMINICA XXII POST PENTECOSTEN.
@@ -1777,7 +1776,7 @@ Confidimus in Domino Jesu, quia qui coepit , etc.
 1. Quia Christianismus habet rudimenta, auctus et fastigium, charitatis est (quae omnia sperat) de iis qui incoeperunt esse Christiani, persuasum habere quod perstituri sint.
 
 
-[0587A] {#pl.102.0587a}
+[587A] {#pl.102.587a}
 2. Deus pietatis exordia donat, is quod coepit in electis peracit usque ad illum diem, quo adventurus est Jesus Christus, praemium aeternum repensurus recte factis, ne quis in se aut suis viribus, sed in Domino glorietur.
 3. Exemplum Christi proponit, qui non solum malitiam non habet, sed etiam bonitate redundat, ut et nos non solum sinceri simus ab omni corruptione, sed etiam justitiae fructu abundemus.
 
@@ -1787,7 +1786,7 @@ Simile est regnum coelorum homini regi .
 1. Parabola regis qui confert rationem cum servis suis, quid sibi velit, Christus ipse exponit formidolosa sententia, dicens: Sic faciet vobis Pater meus, si non dimiseritis unusquisque fratri suo de corde vestro peccata ipsorum .
 
 
-[0587B] {#pl.102.0587b}
+[587B] {#pl.102.587b}
 2. Non dicit Pater vester, sed Pater meus, ut ostendat istos indignos esse quorum Pater Deus vocetur, cum ita nequam sint, ut homines odio prosequantur nec velint ignoscere.
 3. Summa haec parabola duo complectitur, ut agnoscamus nos peccatores, et aliorum peccata dimittamus, postremum facilius est propter primum. Hinc verissima haec sententia veterum. Nemo laeditur, nisi a seipso, vide Chrysostomum.
 
@@ -1800,7 +1799,7 @@ Imitatores mei estote, et observate eos .
 1. Hortatur Apostolus, ut se exemplar electum Dei organum imitentur Philippenses, non falsos apostolos, qui spem passionis Christi, per quem peccata dimissa, auferentes, in legis caeremoniis collocabant, quod et istos hodie arguit, qui neglecta vera pietate, fiduciam habent in frigidas hominum caeremonias planeque ironicas.
 
 
-[0587C] {#pl.102.0587c}
+[587C] {#pl.102.587c}
 2. Descriptio falsorum apostolorum, inimici crucis Christi, qui terrestria curant, quorum Deus venter est , gloria in dedecore, quorum finis perditio.
 3. Conversatio nostra in coelis est ex quo salvatorem exspectamus Dominum Jesum, qui transformabit corpus nostrum humile . Hinc credentes et habent scopum Evangelicum et miram consolationem in formis crucis salutaribus, scientes quod corruptibile induet incorruptionem et mortale immortalitatem.
 
@@ -1810,7 +1809,7 @@ EVANGELIUM MATTHAEI, CAP. XXII: Abeuntes Pharisaei consilium , etc.
 2. Tributum solvebant Judaei cum res eorum ad Romanorum manus venisset, et viderant Theudam et Judam hac de causa quasi seditiosos punitos. Hac ergo interrogatione Christum in similem suspicionem conantur injicere, et tanquam factiosum praesidi tradere, sed non est consilium contra Dominum.
 
 
-[0587D] {#pl.102.0587d}
+[587D] {#pl.102.587d}
 3. Cum audis, reddite Caesari quae sunt Caesaris , illa solum dici non dubita, quae pietati et religioni non officiunt, nam quod virtuti et fidei obest, non Caesaris sed diaboli trinutum et vectigal est. Tertullianus in Apologetico: Non Deum dicam imperatorem, vel quia mentiri nescio, vel quia illum deridere non audeo, vel quia nec ipse se Deum volet dici, si homo sit. Eadem Theodoretus, libro V, cap. 20.
 
 ### DOMINICA XXV.
@@ -1822,7 +1821,7 @@ Non cessamus pro vobis orantes .
 1. Oratio Apostoli perpetua pro Collossensibus, quorum fidem in Christum et charitatem erga sanctos audierat.
 
 
-[0588A] {#pl.102.0588a}
+[588A] {#pl.102.588a}
 2. Quia credidisse Evangelio, rudimentum est salutis, absolvitur autem ac perficitur piis actionibus. Orat Paulus, et pascit ut impleantur agnitione voluntatis Dei in omni sapientia et prudentia spiritali.
 3. Maxime seria res est Christianismus, nec fert torporem et ignaviam. Digne Deo ambulare, per omnia illi placere, in omni opere bono fructificare et crescere in agnitione Dei, omni virtute roborari. Procul hinc Sardanapali et de grege porci, cum populo Asatorum.
 
@@ -1832,7 +1831,7 @@ Haec illo loquente ad eos, ecce princeps unus accessit .
 1. Jesus expositus ad benefaciendum omnibus qui cum simplici fiducia postulabant aliquid, sive pauperes essent, sive divites, sive Judaei, sive exteri. Jairi praefecti synagogae filiam mortuam in vitam revocat, et mulierem Hemorrhoissam in itinere profluvio sanguinis liberat, ubique Jesus, ubique benefactor.
 
 
-[0588B] {#pl.102.0588b}
+[588B] {#pl.102.588b}
 2. Signum verae carnis in Christo, quod tangitur, hinc in Luca dicit, Tetigit me aliquis.
 3. Feminam in medium producit, non ostentationis causa, sed ut fidem mulieris aperiret, hinc et filiam appellavit, et certe fides ejus filiam eam Christi effecit.
 
@@ -1845,7 +1844,7 @@ Corde creditur ad justitiam .
 1. Ratio justificationis et regenerationis hic exponitur, quae a fide, non a caeremoniis, dependet, cum spiritus Dei homini conceditur, ut suam carnem mortificet, desistit a prava consuetudine, displicent ei ea quae Deo adversantur, nam illa mortificatione nascitur desiderium, ut vivamus juxta voluntatem Dei. Corde credimus ad justitiam, ore confitemur ad salutem aliorum.
 
 
-[0588C] {#pl.102.0588c}
+[588C] {#pl.102.588c}
 2. Communis ordo Dei est, ut fides sit ex auditu, auditus per verbum Dei, suscipientes ergo verbum et spiritum in nobis fidem operantem, ita ut vitam cupiamus emendare, signum est novae regenerationis.
 3. Decori sunt pedes evangelizantium pacem, evangelizantium bona, et tamen raritas est credentium Evangelio. Angusta porta, et stricta via quae adducit ad vitam, et pauci sunt qui inveniunt illam , Matth. VII. Hinc horrendum judicium manet mundum, qui spiritum veritatis non vult capere.
 
@@ -1861,7 +1860,7 @@ Scientes quia hora est .
 1. A temporis ratione Paulus hortatur, ut a pristinae vitae somno et tenebris resipiscentes expergiscamur. Et summam legum omnium charitatem amplectamur.
 
 
-[0588D] {#pl.102.0588d}
+[588D] {#pl.102.588d}
 2. Tria genera vitiorum sunt de quibus exsurgit seges innumerabilium malorum, primum comessationes et ebrietates, secundum, cubilia et lasciviae, tertium, contentiones, aemulationes, hoc tertium inquit Augustinus epistola 64, ad Aurelium, in nostro ordine gravius.
 3. Christum sapientiam esse, justitiam, et sanctificationem, et veritatem, sobrietatem, castitatem, pacem, charitatem, et omnes virtutes, quas qui assumpserit, Christum induisse dicitur.
 
@@ -1871,7 +1870,7 @@ Cum appropinquassent Hierosolymis et venissent Bethphage .
 1. Tres evangelistae qui Graeco sermone scripserunt pullum tantum commemorant. Matthaeus vero, solus qui pro Hebraeis Hebraice scripsit, asinam quoque solutam et Domino adductam refert, ut ejusdem gentis Hebraeae, si poenituerit, non desperandam monstrat esse salutem. Hieron.
 
 
-[0589A] {#pl.102.0589a}
+[589A] {#pl.102.589a}
 2. Sepe Hierusalem ascendit, nunquam tam clare, quia crux in januis erat. Duplicem prophetiam alteram opere, alteram verbis implet. Opere, quia scriptum est a Zacharia, quod in asina sicut rex sedebit. Secunda, immundarum vocationem gentium significat, quia in ipsis requiescet, venient enim et adorabunt eum.
 3. Summa Evangelii mira brevitate in verbis Zachariae nobis proponitur. Ecce rex tuus venit tibi, mansuetus , etc. In omnibus verbis emphasim habes, tantum clamemus Hosanna filio David, benedictus qui venit in nomine Domini , et tempus visitationis agnoscamus.
 
@@ -1884,7 +1883,7 @@ Quaecunque scripta sunt, ad nostram doctrinam scripta sunt .
 1. Utilitas litterarum sacrarum eruditum reddit ad salutem per fidem, quae est in Christo Jesu; in nostram doctrinam scripta sunt quae scripta sunt, ut per patientiam et consolationem scripturarum spem habeamus. Omnia autem scripta fidem et charitatem et ut omnibus in bonum placeamus continent.
 
 
-[0589B] {#pl.102.0589b}
+[589B] {#pl.102.589b}
 2. Summa professionis nostrae pax est et unanimitas, itaque precatur Deum auctorem patientiae, ut ad exemplum Jesu Christi nos faciat consummatos in unum.
 3. Christus dives Dominus in omnes qui se invocant Judaeos et gentes, circumcisis promissus, gentes ex merissima liberalitate habent, qui quondam erant non populus, nunc populus Dei, qui quondam non consecuti misericordiam, nunc sunt consecuti. I Petr. II.
 
@@ -1894,7 +1893,7 @@ Erunt signa in sole et luna .
 1. Varia sed certissima signa instantis supremi diei Christus enumerat, hic in Luca, alibi in Matthaeo. Chrysostomus tantus vir horrore invaditur haec legens, et ex profundo corde ingemiscit: O negligentiam nostram, ut nos componimus ad horribilem illum diem ut fugiamus a ventura ira?
 
 
-[0589C] {#pl.102.0589c}
+[589C] {#pl.102.589c}
 2. Secundus Christi adventus praedicitur cum virtute et majestate magna, ubi omnes ab Adam usque in adventum Christi operum rationes reddent, ministrabunt angeli, coeli fores a saeculo clausae patebunt.
 3. Pulcherrima similitudine ficus, arborum, aestatis, regnum Dei et redemptionem, hoc est, perfectam liberationem corporis et animae praedicit electis, ideoque vult, his fieri incipientibus, levari capita et inconcusso animo esse, juramento asseverans verba sua non transitura.
 
@@ -1906,7 +1905,7 @@ EPISTOLA PAULI AD COR. I. CAP. IV:
 Sic nos existimet homo .
 
 
-[0589D] {#pl.102.0589d}
+[589D] {#pl.102.589d}
 1. Ne apostoli quidem (ut interim taceam de pseudoapostolis) nimia laude honorandi sunt. Ideo alibi dicit, Nunquid Paulus crucifixus est? Ministri Christi, et dispensatores mysteriorum Dei haberi debent. De laudibus ministrorum Ecclesiae acceptandis, ut nec totum nec nihil accipiatur, vide Augustinum, epistola 84, ad Aurelium.
 2. Inter conditiones ministri, requiritur ut sit fidelis, alibi adjicitur in Luca, prudens; fidelitas in hoc est, ut nihil consiliorum Dei celet, prudentia, ut omnia suo tempore et ordine in aedificationem corporis Christi simplici prudentia et prudenti simplicitate dispenset.
 3. Quoniam Dei oculis perspicua sunt omnia, cui omne judicium de occultis deferri debet, cavendum nobis est, ne servi sententiam Domini anticipemus. Nam solus is laudabilis quem Deus laudaverit qui omnia occulta et non visa cognoscit.
@@ -1914,7 +1913,7 @@ Sic nos existimet homo .
 ### EVANGELIUM MATTHAEI, CAP. XI:
 
 
-[0590A] {#pl.102.0590a}
+[590A] {#pl.102.590a}
 EVANGELIUM MATTHAEI, CAP. XI:
 Cum audisset Joannes in vinculis opera Christi , etc.
 1. Legatio discipulorum Joannis ad Christum instituta, non quod Joannes dubitaret Christum Messiam esse, neque carcere territus mutavit confessionem suam, sed quia ejus discipuli humanum quiddam de Christo patiebantur, ne perniciosae materiam opinionis et Joannitas pro Christianis relinqueret, ablegavit suos.
@@ -1927,7 +1926,7 @@ DOMINICA IV ADVENTUS.
 ### EPISTOLA AD PHILIPPENSES, CAP. IV:
 
 
-[0590B] {#pl.102.0590b}
+[590B] {#pl.102.590b}
 EPISTOLA AD PHILIPPENSES, CAP. IV:
 Gaudete in Domino semper, et iterum dico gaudete , ETC.
 1. Christianorum est semper gaudere in Domino, etiam in mediis afflictionibus, scientium quod afflictio patientiam pariat, patientia probationem, probatio spem, porro spes non pudefacit. Et Dominus prope est.
@@ -1940,7 +1939,7 @@ Miserunt Judaei ab Hierosolymis, sacerdotes et levitas .
 1. Joannis testimonium quid non sit (nempe non sit Christus, nec Elias, nec propheta) et quid sit, nimirum vox clamantis in deserto.
 
 
-[0590C] {#pl.102.0590c}
+[590C] {#pl.102.590c}
 2. Quia Christus obscuro genere natus, et conversatio Christi communis, tanquam unus enim ex multitudine versabatur, et vestimenta Christi nihil a vulgo differentia, e contra Joannis natales celeberrimae, vita asperrima, indumentum e pilis camelorum, cibus locustae, etc., maluissent Judaei Joannem quam Christum magistrum habere, et ideo mittunt praestantissimos legatos, sacerdotes et Levitas ab ipsis Hierosolymis, si Joannem adulatione huc pertrahant, ut se Christum dicat.
 3. Differentia Joannis et Christi, et utriusque baptismatis, cum testimonio Joannis, quod argumentum est divinitatis. Cujus ego non sum dignus ut solvam corrigiam, etc.
 ( Sequuntur summaria Epistolarum et Evangeliorum in natalibus apostolorum, martyrum, confessorum, virginum, eo ordine, quem Smaragdus servavit .)
@@ -1948,7 +1947,7 @@ Miserunt Judaei ab Hierosolymis, sacerdotes et levitas .
 ### IN NATALI APOSTOLORUM.
 
 
-[0590] {#pl.102.0590}
+[590] {#pl.102.590}
 IN NATALI APOSTOLORUM.
 
 ### EPISTOLA PAULI AD ROM. CAP. VIII:
@@ -1961,7 +1960,7 @@ Scimus quoniam diligentibus Deum .
 ### EVANGELIUM JOANNIS, CAP. XV:
 
 
-[0591A] {#pl.102.0591a}
+[591A] {#pl.102.591a}
 EVANGELIUM JOANNIS, CAP. XV:
 Hoc est praeceptum meum, ut diligatis vos invicem, sicut dilexi vos .
 1. Praeceptum Christi est, ut credamus nomini filii ejus Jesu Christi, et diligamus nos mutuo sicut dedit praeceptum. Hoc si solum fiat sufficit (I Joan. III) . Vide quae Hieronymus in Epistolam ad Galatas scribit.
@@ -1974,7 +1973,7 @@ IN NATALI UNIUS CONFESSORIS.
 ### EPISTOLA PAULI AD COR. II, CAP. I:
 
 
-[0591B] {#pl.102.0591b}
+[591B] {#pl.102.591b}
 EPISTOLA PAULI AD COR. II, CAP. I:
 Benedictus Deus et pater Domini nostri Jesu Christi .
 1. Paulus Deum et Patrem Domini nostri Jesu Christi, novo titulo vocat patrem misericordiarum et Deum omnis consolationis, ut doceat confidere, et omnem curam nostram, omneque onus nostrum in illum conjicere.
@@ -1987,7 +1986,7 @@ Si quis venit ad me, nec odit , ETC.
 1. Nemo supra Christum amet parentes, fratres, uxorem, liberos. In hac re crudelem esse, pietatis genus est, nam Qui non renuntiaverit omnibus quae possidet, non potest meus esse discipulus, dicit Christus. Vide Hieronymum ad Heliodorum, et Augustinum, epistola 39.
 
 
-[0591C] {#pl.102.0591c}
+[591C] {#pl.102.591c}
 2. Aries iste pietatis quo fides quatitur Evangelii retundendus est muro. Mater mea et fratres mei, hi sunt qui faciunt voluntatem Patris mei, qui in coelis est .
 3. Similitudinibus duabus, altera aedificantis turrim, et computantis sumptus, altera bellaturi cum rege, ostendit Christus providentia opus esse in sequendo Christo, roburque animi expendendum esse, antequam te fatearis Christi sectatorem.
 
@@ -2000,7 +1999,7 @@ Benedictus Deus et Pater Domini .
 1. Spes viva Christianis est, per hoc quod resurrexit Jesus Christus ex mortuis in haereditatem immortalem, incontaminabilem et immarcescibilem conservatam in coelis.
 
 
-[0591D] {#pl.102.0591d}
+[591D] {#pl.102.591d}
 2. Per multas tribulationes oportet intrare in regnum Dei, si compatimur et conregnabimus, si commorimur et convivemus .
 3. Christus nobis datus est in donum, ut sit sapientia, justitia, sanctificatio, et redemptio nostra, et in exemplum, ut passo in carne Christo nos eadem cogitatione armemur.
 
@@ -2011,7 +2010,7 @@ Sint lumbi vestri praecincti et lucernae ardentes .
 2. Optimus Christus voluit suos esse in hac sententia, ut extremum illum judicii diem semper exspectarent parati, ceu mox venturum. Et in hac sententia fuisse Petrum, Paulum, Hieronymum, et innumerabiles alios constat.
 
 
-[0592A] {#pl.102.0592a}
+[592A] {#pl.102.592a}
 3. Hilarius fure diabolum intelligit secutus Origenem, alii extremum diem, et per patremfamilias unumquemque nostrum, dictum est autem omnibus: Vigilate , Mar. XIII. Nescitur dies nec hora. Mors est certa, incerta dies, incertior hora, consulat ergo animae, qui sapit ille, suae.
 
 ### ITEM EVANGELIUM LUCAE, CAP. XIX:
@@ -2020,7 +2019,7 @@ Homo quidam nobilis abiit in regionem longinquam .
 1. Parabola de homine claro, de regno Christi agit, hoc est, de regno evangelico, in quod sermone praedicationis, publicani, meretrices, milites, Graeci, Romani, Scythae, Galli, Gothi, Sarmatae, Germani, ac omnes sunt attrahendi. Hinc et Agarenicae et Arabicae studendum nobis esset (ne quid dicam de tribus celebribus linguis Hebraea, Graeca, Latina) ut Turcas et Agarenos aliquando in obedientiam fidei attrahere possemus. Fides enim per auditum fit, cui inseruit lingua, et pudor est ingens cum duodecim apostoli (ceu fermentum in tria sata farinae positum) totum orbem fermentarent, quod nos Christiani innumerabiles adeo parum aut sane nihil fructificamus.
 
 
-[0592B] {#pl.102.0592b}
+[592B] {#pl.102.592b}
 2. Regio longinqua Ecclesia gentium est. Praeclarus ille homo Christus abiit, ut plenitudo gentium intraret, revertetur, ut omnis Israel salvus fiat.
 3. Doctrina pro ministris verbi, ut in negotio praedicationis evangelicae simus quam maxime fideles et industrii et multos lucrifaciamus Christo, sic reportaturi immarcescibilem coronam, cum princeps pastorum redierit Christus Jesus verus ille homo nobilis et clarus. Alioqui Dei munus amittit qui habens non habet, id est, eo non utitur, et eo augetur, qui habens habet, id est, bene utitur.
 
@@ -2032,7 +2031,7 @@ EPISTOLA PAULI AD HEBR., CAP. XI:
 Sancti per fidem vicerunt regna .
 
 
-[0592C] {#pl.102.0592c}
+[592C] {#pl.102.592c}
 1. Quantam vim fides habeat, quae substantia est earum rerum quae sperantur, argumentum eorum quae non videntur.
 2. Exempla Veteris et Novi Testamenti adducuntur eximia, quibus majestas et potentia fidei ostenditur. Expugnaverunt regna Josue, David, operatus est justitiam Samuel, assecuti promissiones rursus Josue, David. Occluserunt ora leonum David, Sampson, exstinxerunt vim ignis Aaron, pueri in Daniele, effugerunt aciem gladii Elias et alii, incursiones averterunt exterorum Jonathas, Asa, Josaphat. Alii distenti. Vide Jeremiae XX, Jud. XVI, Tob. II, Job. XIX. Vide Chron. Eusebii, et lib. V Theodori, cap. 39, de variis generibus suppliciorum et exquisitionibus poenarum, quibus pii excruciati fuerunt.
 3. Quae apostolus hic fidei tribuit, Chrysostomus cruci Christi tribuit, vide Homilia 55, in Matthaeum, quod signum et symbolum vocat salutis nostrae, nam passio Domini nostrae beatitudinis caput et origo est. Quando ergo te cruce signas (inquit) universam tecum crucis causam versa, et irae et reliquarum passionum incendia exstingue. Hoc signum priscis et nostris temporibus clausas januas reseravit, hoc venenorum vires exstinxit, hoc feroces bestias repressit, hoc lethales serpentium morsus curavit. Non simpliciter digito in corpore, sed magna fide in mente servare oportet, haec ille.
@@ -2040,14 +2039,14 @@ Sancti per fidem vicerunt regna .
 ### EVANGELIUM MATTHAEI, CAP. V:
 
 
-[0592D] {#pl.102.0592d}
+[592D] {#pl.102.592d}
 EVANGELIUM MATTHAEI, CAP. V:
 Videns Jesus turbas .
 1. Christus Jesus, coelestis doctor et orator summam coelestis philosophiae, hoc est explicationem divinae legis clara brevitate et blandissimis invitamentis et promissionibus exponit.
 2. Oratorum alii sunt, grandes, graves, copiosi, tenues, subtiles, breves, interjecti, medii, Christus omnia est, et optimus, qui dicendo animos audientium docet, delectat, permovet, promittens regnum coelorum, consolationem, haereditatem terrae, misericordiam, visionem Dei, adoptionem filiorum Dei, mercedem multam in coelis.
 
 
-[0593A] {#pl.102.0593a}
+[593A] {#pl.102.593a}
 3. Paupertas spiritus radix est omnis boni, ut superbia mentis, et μεγαφρονεῖν, radix omnis mali, hinc mala maxima, et quae fere perniciem toti orbi intulerunt.
 
 ### IN NATALI VIRGINUM.
@@ -2063,7 +2062,7 @@ Simile est regnum coelorum thesauro abscondito in agro .
 ### EVANGELIUM MATTHAEI, CAP. XXV:
 
 
-[0594A] {#pl.102.0594a}
+[594A] {#pl.102.594a}
 EVANGELIUM MATTHAEI, CAP. XXV:
 Simile est regnum coelorum decem virginibus .
 1. Virginitas propter excellentiam suam praecepta non est, res sublimis quae etiam apud veteres a priscis illis sanctisque viris coli non potuit. Haec tamen ut sublimis virtus non sufficiet, nisi adsit opus fidei et labor charitatis.

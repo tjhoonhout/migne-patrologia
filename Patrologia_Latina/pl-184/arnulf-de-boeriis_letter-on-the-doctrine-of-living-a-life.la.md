@@ -1,17 +1,17 @@
 ---
-id: pl.184.573
-sigla: pl.184.letter-on-the-doctrine-of-living-a-life
+id: pl.184.573.la
+work: pl.184.573
 title: "Letter on the Doctrine of Living a Life"
-work: "Letter on the Doctrine of Living a Life"
 creator: "Arnulf de Boeriis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/573.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Letter on the Doctrine of Living a Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Arnulf de Boeriis  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 Epistola de doctrina vitae agendae
 EPISTOLA CUJUSDAM DE DOCTRINA VITAE AGENDAE Seu de Regimine cordis, oris et operis.
@@ -42,5 +41,5 @@ EPISTOLA CUJUSDAM DE DOCTRINA VITAE AGENDAE Seu de Regimine cordis, oris et oper
 5. Honestae autem hominum actiones non aliter quam ab honesto corde adjuvante divina gratia, et per legem Christi procedunt; ut est omnium sensuum sincera custodia, ne quid per eos improbum ad animam illabatur: et mores compositi, ne notabiles fiant ex singularitate vivendi, tales sint, quales decet servum Christi, superna non terrena captare volentem. Non conversatio importuna, sed rara pro necessitate propria vel communi. Non onerosa, non signata hypocritalibus notis, omnem duplicitatem et obliquitatem excludens, subjecta proximo in omnibus, praeterquam in vitio. Delectare in teipso: ne te in aliquo magnipendas; humilis et suavis sub pondere paupertatis; a qua expugnari quotidie, proprie servorum est Christi. Capta ex laboribus et sudoribus vitam tuam. Ubi autem est infirmitas, et impossibilitas denegat, ne erubescas humilem quaestum facere. Nam ex quaestus in humilitate subvenitur indigenti, et superna merita conquiruntur, et formatio fit ad sanctos. Saepe abluaris salutaribus Sacramentis, et his atque divinis verbis tuam animam refocilla. Talis studeas vivere, qualis affectas in extremo judicio inveniri: Non tibi plura scribo. In his paucis exerce animam tuam. Curiosa, et non expedientia tibi, nec a me, nec ab aliis amplius quaeras. Quod tibi novi utile, scripsi: et si aliud a me petisti, utiliter denegavi, nolens in magnis, sed in parvis et paucis involvere animam tuam. Tuos natos, ut potes, in Deo nutrias, et ora pro me. Patientia tibi expediens semper tecum sit. Amen 1 .
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Tribuitur etiam S. Bernardo alia epistola similis argumenti, « De cura et modo rei familiaris, » quae sic incipit: « Gratioso et felici militi Raymundo, domino Castri Ambasii, Bernardus in senium deductus, salutem. Doceri petis a nobis de cura et modo rei familiaris, » etc., ut apud Joannem Picardum. Sed haec epistola tam indigna est nova luce, quam Bernardo auctore. An autem sit Bernardi Silvestris, cujus est opus metricum non editum, quod « Megacosmus et Microcosmus » inscribitur, « Gerrico doctori famosissimo » nuncupatum, alii viderint.

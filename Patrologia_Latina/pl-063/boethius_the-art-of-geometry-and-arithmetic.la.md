@@ -1,17 +1,17 @@
 ---
-id: pl.063.3272
-sigla: pl.63.the-art-of-geometry-and-arithmetic
+id: pl.063.3272.la
+work: pl.063.3272
 title: "The Art of Geometry and Arithmetic"
-work: "The Art of Geometry and Arithmetic"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63–1364D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3272.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # The Art of Geometry and Arithmetic
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Boethius  
 **Series**: PL 63  
 **Columns**: 63–1364D  
-
 [63] {#pl.63.63}
 Ars geometriae et arithmeticae
 BOETHII LIBER DE GEOMETRIA.

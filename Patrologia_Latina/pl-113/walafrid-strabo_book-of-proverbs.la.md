@@ -1,17 +1,17 @@
 ---
-id: pl.113.8825
-sigla: pl.113.book-of-proverbs
+id: pl.113.8825.la
+work: pl.113.8825
 title: "Book of Proverbs"
-work: "Book of Proverbs"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8825.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Book of Proverbs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 113  
 **Columns**: 113  
-
 [113] {#pl.113.113}
 Liber Proverbiorum
 LIBER PROVERBIORUM Quem Hebraei MISLE appellant.
@@ -1131,5 +1130,5 @@ VERS. 30.-- Fallax gratia et vana est pulchritudo. Fallax est gloria laudis, etc
 VERS. 31.-- Date ei de fructu manuum suarum. Hoc vir ille, de quo supra dictum est, etc., usque ad et probante ac remunerante Deo, cui est honor et gloria.
 
 
-[113] {#pl.113.113}
+[113] {#pl.113.113.2}
 Quorum usque ad finem libri principium et finem tantum damus, loca Rabano ascribas.

@@ -1,17 +1,17 @@
 ---
-id: pg.052.1178
-sigla: pg.52.on-the-adoration-of-the-precious-cross-de-adoratione-pretios
+id: pg.052.1178.grc
+work: pg.052.1178
 title: "On the Adoration of the Precious Cross (De adoratione pretiosae crucis)"
-work: "On the Adoration of the Precious Cross (De adoratione pretiosae crucis)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 52"
+authority-type: father
+edition: "PG 52"
 columns: "835–839"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1178.xml)"
 status: current
-anchors: "sigla.reference — {#pg.52.colN}"
+anchors: "migne-column — {#pg.52.colN}"
 ---
 
 # On the Adoration of the Precious Cross (De adoratione pretiosae crucis)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.52.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 52  
 **Columns**: 835–839  
-
 [835] {#pg.52.835}
 
 ### Εἰς τὴν προσκύνησιν τοῦ τιμίου καὶ ζωοποιοῦ σταυροῦ, τῇ μέσῃ ἑβδομάδι τῶν νηστειῶν.

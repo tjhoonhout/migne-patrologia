@@ -1,17 +1,17 @@
 ---
-id: pl.017.999
-sigla: pl.17.on-the-customs-of-the-brahmans
+id: pl.017.999.la
+work: pl.017.999
 title: "On the Customs of the Brahmans"
-work: "On the Customs of the Brahmans"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1146D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/999.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # On the Customs of the Brahmans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17–1146D  
-
 [17] {#pl.17.17}
 De moribus Brachmanorum
 DE MORIBUS BRACHMANORUM.

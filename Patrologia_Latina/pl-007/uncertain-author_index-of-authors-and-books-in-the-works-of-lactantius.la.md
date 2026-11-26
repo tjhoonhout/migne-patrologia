@@ -1,17 +1,17 @@
 ---
-id: pl.007.1272
-sigla: pl.7.index-of-authors-and-books-in-the-works-of-lactantius
+id: pl.007.1272.la
+work: pl.007.1272
 title: "Index of Authors and Books in the Works of Lactantius"
-work: "Index of Authors and Books in the Works of Lactantius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
+authority-type: father
+edition: "PL 7"
 columns: "7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1272.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Index of Authors and Books in the Works of Lactantius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.7.colN}"
 **Author**: Uncertain author  
 **Series**: PL 7  
 **Columns**: 7  
-
 [7] {#pl.7.7}
 Index auctorum librorumque in operibus Lactantii
 INDEX AUCTORUM LIBRORUMQUE QUAE IN OPERIBUS LACTANTII, ADJECTISQUE ANIMADVERSIONIBUS, CITANTUR, LAUDANTUR ET EMENDANTUR. NUMERUS ROMANUS TOMUM, ARABICUS PAGINAM INDICAT.
@@ -92,5 +91,5 @@ X
 Z 173, 189, 193, 194, 200, 206, 207, 213, 214, 215, 218, 233, 234, 235, 240, 250, 278, 281, 334, 414, 454, 460, 787, 788, 803. II, 69 , 94 , 108 , 204 , 247, 263, 390, 401 , 406 , 408, 431, 479, 494 , 495, 499, 602 , 604, 656 , 660, 714, 722, 779 , 790 , 796 , 798 , 808 , 830 . Usserius, II, 443, 460 . Usuardus, II, 417. Walchius, I, 113 , 116, 143, 156 , 167 , 190 , 201 , 202 , 243 , 253 , 255 , 287 , 351 , 353 , 363 , 371, 397, 452 , 606, 645 , 674 , 675, 677 , 681, 683, 696 , 701, 755 , 815. II, 33 , 47 , 89 , 93 , 95 . Walfridus, I, 912. Weitsius (Joannes), 222 , 598 . Wheler (Georgius), II, 513. Vuilichius, II, 51 . Wilthemius, II, 506, 516 . Wisembachius, II, 393. Witichindus, II, 519 , Vulcanius, II, 480 . Wouwer (Joannes), I, 121 , 152, 181, 600. Xenocrates, II, 66 . Xenophon, I, 264 , 325 , 332, 361 , 369 , 414, 896, 934 , 941, 947 , 951 , 995. II, 112 , 406 , 478, 480 , 519 . Xiphilinus, II, 305 , 329 , 338, 409 , 641 . Xistus, I, 140, 326 , 330. Zacharias Propheta, I, 488 . Zarlinus, I, 968 . Zeno Imperator, II, 645 . Zeno Philosophus, I, 124, 135 , 368 , 469. II, 68, 113 . Zeno Veronensis, I, 970. Zephirus (Franciscus), II, 305 . Zieglerus (Gaspardus, II, 503 . Zozimus, II, 234 , 236 , 237 , 260 , 262 , 263, 265 , 267 , 299 , 306 , 326 , 328, 331 , 338, 340 , 345 , 346, 347 , 348, 350 , 351 , 354, 361 , 366 , 367, 368 , 370, 371, 372 , 397, 426, 445 , 462 , 476, 477, 492, 505 , 510 , 524 , 526 , 527 , 528, 535 , 539, 541, 544, 558, 561 , 562, 468 , 641 , 642 , 645 , 647, 652 , 657 , 744, 753 , 755 , 756 , 757, 768, 769 , 809, 811 .
 
 
-[7] {#pl.7.7}
+[7] {#pl.7.7.2}
 In this index, Roman numerals I and II refer to PL 6 and 7. Arabic numbers refer to Migne' s columns.

@@ -1,17 +1,17 @@
 ---
-id: pl.148.2048
-sigla: pl.148.life-of-thiemo
+id: pl.148.2048.la
+work: pl.148.2048
 title: "Life of Thiemo"
-work: "Life of Thiemo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2048.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Life of Thiemo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Vita Tiemonis
 VITA BEATI TIEMONIS ARCHIEPISCOPI SALISBURGENSIS Qui a schismaticis sub Gregorio VII et Urbano II romanis pontificibus plurima perpessus, et tandem martyrii corona redimitus est. Nunc ex antiquis membranis in publicum deprompta.
@@ -29,7 +28,7 @@ LECTORI.
 Vitam Tiemonis evulgavit tomo quarto antiquae Lectionis D. HENRICUS CANISIUS. Verum quia in alio quodam membranaceo, eoque pervetusto codice, paulo aliter conscriptam reperimus, eam huic volumini inserere operae pretium duximus; nam Gebhardus, Altmannus et Tiemo conjunctissimi, et tam in prosperis quam in adversis individui comites, et pontificum Romanorum adversus schismaticorum factiones invicti propugnatores fuere. Eosdem ergo jungat charta, quos olim arctissime copulavit charitas et concordia sancta. De Tiemone Bertholdus in Chronico anno 1091: « In Bojoariam venit Salzburgensis episcopus Dimo, qui Pataviensi Ecclesiae jam dudum viduatae, ordinavit episcopum nomine Udalricum, » etc.
 
 
-[0895] {#pl.148.0895}
+[895] {#pl.148.895}
 Nodos quosdam circa hanc historiam occurrentes, illum praesertim de idolis et idololatris dissolvit D. Henricus Canisius in praeambulis ad Vitam et martyrium Tiemonis tom. I Antiq. Lect.
 
 ### INCIPIT PASSIO S. TIEMONIS EPISCOPI.
@@ -37,103 +36,103 @@ INCIPIT PASSIO S. TIEMONIS EPISCOPI.
 Insignem egregii pontificis ac praeclari martyris Tyemonis triumphum, ejus meritis suffragantibus, litterarum memoriae tradimus, ut incompertum antea passionis modum noverit omnis successio Catholicorum; sciatque singularem hujus athletae praecipui victoriam, si condigne recolatur, apud Deum uberiorem praestare posse gratiam. Revera magnum, perspicuumque lumen in novissimis diebus accendit in illo misericordia Domini periculosae temporum (II Tim. III) caligini: de quo, tanquam ex viva et perlucida sui imagine, lux vera clarius queat enitescere. Ne ergo tanti lucerna fulgoris sub modio (Luc. XI) tegatur oblivionis, cudatur ei, licet vilis et aenei candelabrum eloquii; quatenus, in domo Domini valeat publice visenda proponi. Cernatur ejus in lumine formosa, tametsi nigra (Cant. I) , facies Ecclesiae; qui ambulat in medio septem candelabrorum aureorum, podere vestitus, circa mamillas zona aurea praecinctus videatur (Apoc. I) : atque, sicut est pollicitus, cum suis Christus, eorumque rectoribus, innocentia candidis, sapientia splendidis, usque in finem saeculi manere sentiatur.
 
 
-[0895B] {#pl.148.0895b}
+[895B] {#pl.148.895b}
 Complevit, et in aeternum complere non desinit huic beatus Redemptor noster jucundae illius sponsionis elogium: Qui vicerit, faciam illum columnam in templo meo (Apoc. III) . Vicit enim serpentis antiqui suggestiones in se ipso: et ideo fortis columna effectus est in periclitante Dei domus aedificio. Vicit terrores, et persecutorum impetus, ac proinde spectaculum condidit omnibus exemplum magnanimitatis et perseverantiae decus. Ferculum veri pacifici tanquam argentea columna suffulsit veritatis sonora confessione, et constantiae robore immobili, reclinatorium aureum in se fidenter innitenti fuit Ecclesiae. Cui purpureum deinde praebuit ascensum, proprio sanguine rubricatam sternens viam ad coelum. Memoriam possedit aeternam in compositione odoris optimi factam coelestis opere pigmentarii (Eccli. XLIX) . Nam gubernavit cor suum ad Deum, et in diebus peccatorum corroboravit pietatem.
 
 
-[0895C] {#pl.148.0895c}
+[895C] {#pl.148.895c}
 Hic itaque electione Dei dignissimus, alto genere Bavariorum exstitit oriundus. Qui a primaeva aetate in monasterio, quod dicitur Altaha monasticae vitae diligens jucunditatem, ibique diatim ( dietim ) proficiens ascendit de virtute in virtutem. In Juvavensi ergo episcopatu cujusdam monasterii Pater adeo invalidus exstitit, ut nequaquam juxta Apostoli verba, ad arguendum, obsecrandum, increpandum cum patientia et doctrina (II Tim. IV) , esset idoneus. Qui audiens episcopum inibi ordinatum, scilicet venerabilem virum sanctae recordationis Gebhardum, suae imbecillitatis pandens modum, ut absolveretur ab hujusmodi pondere, coepit obnixe obnixiusque deprecari. Quod et promeruit. Nam ut est canonice ac misericorditer absolutus, in ejus locum electus est venerabilis Tiemo jam dicti monasterii alumnus, moribus durus, vita austerus, omni tamen monastica disciplina instructus. Qui statim digna emendatione corrigebat cum omni imperio, delinquentes arguebat, mites vero et obedientes, ut in melius proficerent, obsecrando pie admonebat, vineam Domini inibi ditissima fertilitate sationis evangelicae affatim excolere non cessabat.
 
 
-[0896B] {#pl.148.0896b}
+[896B] {#pl.148.896b}
 Ea igitur tempestate, coepit undecunque navis Ecclesiae mediis persecutionum fluctibus aliquandiu fatigari. Ac fidelissimus, praepotens archiater Dominici gregis provisor Gebehardus a fautoribus Heinrici jam non semel ab apostolico excommunicati, expellitur 1 , aliusque vere Simonis discipulus rege jam dicto intromittitur, ordinatur, consecratur, imo exsecratur, et quantocius inthronizatur. Tunc venerabilis abbas Tiemo novum invasorem atque haereticum fugiens, vere illud apostolicum sequi cupiens: Haereticum hominem post primam et secundam correptionem devita; quia, qui ejusmodi est, subversus est, et proprio judicio condemnatus; adiit spiritualia gymnasia monachorum Schafhusensium ac Hirsaugiensium: quorum utrumque tunc temporis perfectis pollebat coenobitis, quasi pratum odoriferum, plenum undique areolis aromatum: ac cuncti advenientes theoreticam vitam diligentes jugum Domini suave, et onus ejus leve (Luc. XI) portare cupientes, utroque loco invenerunt inexpugnabile asylum.
 
 
-[0896C] {#pl.148.0896c}
+[896C] {#pl.148.896c}
 Tunc evangelicis documentis instructus omnia relinquens, in Hirsaugiensi claustro optimam partem eligens, ad pedes Domini cum Maria sedens verbum illius audiens (Luc. X) , ad amplexus Rachel quandoque pervenire cupiens (Gen. XXIX) , cum illis, quibus erat cor unum, et anima una (Act. III) ; qui nihil habebant, et omnia possidebant, communem vitam aliquot annos transegit: sicque demum in spirituali disciplina adauctus, honorifice repatriavit. Quem invasor Ecclesiae Juvavensis suscepit benignissime, sperans eum abbatiam suam velle recipere, ac suum errorem in omnibus adjuvare. Sed vir Dei non immemor consilii Petri apostoli: Melius esse viam veritatis non cognoscere, quam post agnitionem retrorsum converti (II Petr. II) ; sciens etiam cum hujusmodi nec cibum sumere, noluit jugum ducere cum haereticis; sed maluit abjectus esse in domo Domini, quam habitare in tabernaculis peccatorum (Psal. LXXXIII) ; et secessit ad servos Dei, pauperes Christi, vicinam in eremum. Ubi susceptus est inibi a fratribus degentibus cum omni charitate. Et cum Joanne apostolo coeperunt singuli haec verba dicere: Nos debemus hujusmodi suscipere (Joan. III) , ut cooperatores simus Domini nostri Jesu Christi. Ipse vero saepissime coepit Christo psallere Psalmographi voce: Ecce elongavi fugiens, et mansi in solitudine (Psal. LIV) .
 
 
-[0897B] {#pl.148.0897b}
+[897B] {#pl.148.897b}
 Non multo post tempore venerabilis archiater Gebehardus, Pater Christi ovium dignissimus, huic vitae finem dedit, et in gaudium Domini sui, talento bene duplicato (Matth. XXV) , XVII Kalendas Julii, ut credimus, honorifice intravit, oves suas non pastori, sed mercenario superposito, heu! dimisit lacerandas. Quod Catholici videntes, non mediocriter doluere mortem pii doctoris et magistri. Consilio autem inito, satagebant dignum doctorem, dignum pastorem Christi sponsae associare, ne lupus gregem Domini tam potestative et tam luctuose ulterius posset dispergere vel perturbare. Convenientes vero boni et justi non in dubium, sed in unum, alii autem non in unum, sed in dubium. Spiritales spiritalia sectantes, elegerunt spiritalem virum, videlicet dominum Tyemonem; cui merito tunc in tempore erat comparandum illud oraculum quod priscis temporibus Deus solebat loqui ad quemdam suum amicum; Novi te ex nomine (Exod. XXXIII) . Saeculares, quae sunt hujus mundi tractantes, laudaverunt quemdam non spiritualem, sed genere et saeculi dignitate admodum clarum et potentem; cui merito illud Psalmistae coaptatur quod de reprobis dicitur: Dejecisti eos, dum allevarentur (Psal. LXXII) . Quorum pactioni, quasi majori potestati assensum praebebant cuncti non corde, sed voce.
 
 
-[0897C] {#pl.148.0897c}
+[897C] {#pl.148.897c}
 Caeterum dispositor cunctorum Deus ostendit cunctis inspicientibus talem electionem suis non placere conspectibus. Cum igitur ad colloquii locum Pataviensis episcopus Altmannus apostolicae sedis legatus, clerus, dux Welfo, comites, utriusque sexus multus convenisset populus, illo naviculae ductu, alveum transire cupiente, qui non Domini, non spiritalium personarum, sed paucorum saeculari dignitate pollentium, electus erat judicio, partium utrarumque suspensa fuit exspectatio. Quid plura? Cognitor occultorum provisorque futurorum Deus, qui alienum ignem offerentes non mirabili, sed miserabili morte interire voluit (Num. III) , hanc infructuosam arborem (Jud., XII) , palmitem non ferentem fructum abscidit (Joan. XV) ; ac cunctis inspicientibus cunctisque admirantibus, medio amne cum Pharaone immergit; talique Dei judicio illorum electio finem sortitur. Quod videntes universi, concitati sunt in laudem veri pastoris Christi, dicendo illud Psalmographi: Deus judex justus (Psal. VII) ; et illud Apostoli: Quam incomprehensibilia sunt judicia ejus (Rom. XI) . Statimque Dei, ut cunctis claruit, electus, ad cathedram episcopalem non solum est evectus, sed etiam maximo cum honore a Catholicis est susceptus. Ab omnibus laudatur et honoratur. Postea vero opportuno tempore Dei sacerdos secundum ordinem Melchisedech electus (Psal. CIX) , unguento, quod descendit in barbam, barbam Aaron (Psal. CXXXII) , et oleo laetitiae unctus (Psal. XLIV) consecratur, ad archisterium hymnidicis odis inthronizatur.
 
 
-[0898A] {#pl.148.0898a}
+[898A] {#pl.148.898a}
 Exin verus Christi miles ex sexaginta fortissimis Israelitis lectum veri Salomonis ambientibus (Cant. III) , electum gladium tenens sancti Spiritus, die noctuque pace belloque armatus, justitiae indutus lorica, fidei galea, salutis armatura, nequissimi tela ignea (Ephes. VI) in corpore exstinxit; gregemque sibi commissum de inimici faucibus quotidianis documentis eripere studuit. Sed antiquus hostis, qui genus humanum de paradisi amoenitate per semetipsum expulerat in primo parente; hunc Dei symmysten per membra sua de sede episcopali, imo de finibus illis nititur proturbare. At vero vir Dei edoctus evangelicis dictis: Cum persequentur vos in civitate ista, fugite in aliam (Matth. X) ; inde declinare tentans, venit in Alamanniam, ibique cum venerabili viro Gebehardo Constantiensi episcopo aliquandiu degebat, et circa, venerabilia loca humillime et charitative visitabat.
 
 
-[0898C] {#pl.148.0898c}
+[898C] {#pl.148.898c}
 Illo igitur in tempore multi sunt conati Hierosolymam pergere, sancta loca a gentium dominio cum Dei adminiculo eruere. Et sicut olim per regiam viam Israeliticus populus bellicose ad terram repromissionis ingressus est (Num. XXI) , ita et isti, illius exemplo confortati, bellum pro pace elegerunt. Ac multi in sanguine Agni rubricati, animas pro Christo perdiderunt, ut in aeterna vita custodirent illas, et ethnico bello occubuerunt. Pauci tandem liberati, ad desiderata loca pervenerunt. Venerabilis vero, de quo nobis sermo est, Metropolitanae Juvavensis hierarcha, cupiens evangelicam sequi perfectionem, volens dicere cum Petro: Ecce nos reliquimus omnia et secuti sumus te (Matth. XVI) ; jam dudum expulsus, cum Welfone duce iter ingressus est peregrinationis Hierosolymitanae. Sed omnes, qui volunt pie vivere in Christo Jesu, persecutiones patiuntur (II Tim. III) . Persecutiones etenim nonnullas vir Dei fortiter ac patienter sustinuit; et voce Psalmographi jucundanter in die illa cecinit: Circumdederunt me dolores mortis, pericula inferni invenerunt me. Tribulationem et dolorem inveni, et nomen Domini invocavi (Psal. CXIV) . Et illud apostolicum: Si Deus pro nobis, quis contra nos? Quis nos separabit a charitate Christi? tribulatio, an fames, an nuditas, an periculum, et caetera usque qui dilexit nos (Rom. VIII) .
 
 
-[0898D] {#pl.148.0898d}
+[898D] {#pl.148.898d}
 In civitate etenim Corozain, a Domino maledicta, ubi sedes est Satanae, quae illis in partibus est gentium famosissima, habitabant tres potentissimi germani. Qui contra peregrinos Christianos, collecta multitudine innumerabili, partim occisos, partim vulneratos obtriverunt. Et sicut olim Israeliticus populus in Babyloniam ductus est captivus, ita et Christianus iste populus maxima ex parte captivus ductus est ab his regibus. Israeliticus autem populus in Babylonica captivitate super flumina Babylonis, dum recordatus est Sion, sedebat et flebat dicens: Quomodo cantabimus canticum Domini in terra aliena (Psal. CXXXVI) ; hic vero, psallebat corde et ore dignum canticum Domino in haec verba: Te decet hymnus Deus in Sion, et tibi reddatur votum in Hierusalem (Psal. LXIV) . Et alibi: Dedisti nos tanquam oves escarum, et in gentibus dispersisti nos, quoniam propter te mortificamur tota die: aestimati sumus sicut oves occisionis (Psal. XLIII; Rom. VIII) . Igitur electus de tanta multitudine, quem Deus noverat ex nomine, scilicet venerandus heros, cui stylus noster famulatur, capitur, trahitur, ac Deo tandem per martyrium singulariter sibi reservatum digna hostia efficitur.
 
 
-[0899B] {#pl.148.0899b}
+[899B] {#pl.148.899b}
 Cum ergo inter se dividerent spolia rerum et hominum, venerabilem archipraesulem suae parti potentissimus trium regum susceperat adunatum. Quem, victimarum more ad vendendum cum aliis, quasi servum tradidit emptitium; cupiens de pretio illo adaugere suum aerarium. Cumque omnes damnati Christiani, illum, ut Patrem, specialiter, prae cunctis, pio affectu venerarentur, unde esset, vel quis in terra sua fuisset ab ethnicis studiose perquiritur. Qui comperientes eum episcopum fuisse, regi suo non differunt nuntiare. Rex autem celeriter beatum virum suis obtutibus fecit astare. Qui interrogatus quis esset, vel, quam artem sciret, illud poeticum animo tractans vir Dei: Est animus tibi, sunt mores et lingua fidesque: Si recte facies, hic murus aheneus esto; (HOR., epist. I.) tali affamine dedit responsum. Scio quidem diversas artes, sed praecipue, ut sapiens architectus fundamentum scio ponere firmum. Super hoc, si quis aedificat aurum, argentum, lapides pretiosos (I Cor. III) , non tempestas, non ventus, nec ullus hominum destruere poterit, quia illud pono supra firmam petram, quae est Christus.
 
 
-[0899D] {#pl.148.0899d}
+[899D] {#pl.148.899d}
 Non interrogo te, inquit rex, de structura talis fundamenti, sed a te quaero artem aurariam, vel aliam nostrae utilitati necessariam. Praesul venerandus ad haec: Si artificem me, inquit, cupis scire, optime vetusta scio renovare. Iratus autem rex non intelligens verba Dei paranymphi, usus est talibus verbis Horatii: Omne supervacuum pleno de pectore manat. (HOR. in Arte.) Sanctus episcopus dixit: Vere, ut dixi, vetusta scio renovare, quia legem veterem in novam, Christo Domino meo auctore scio transferre, et insuper materiales artes, ut desideras, videlicet aurariam, sive pictoriam scio plenarie. Tunc rex laetus cum gaudio magno dixit: Gratias ago Deo meo, quia servum tradidit nobis talibus imbutum artificiis. Noli, bone artifex, noli diutius tardare, Deum meum detruncatum manibus renovare, vel, si poteris, ipsas loco suo restituere, ut propitietur nobis omnibus diebus vitae nostrae. Adducite illum, inquit, ad me. Et ecce deducitur monstrum diaboli, ut dictum est, detruncatum manibus; quod cunctus populus paganorum venerabatur ut Deum maximum. Allatus est magnus, ut jusserat, malleus. Quem tenens manu aggressus est fanum, in quo latitabat diabolus, scilicet universae terrae gravis malleus. Adjuro te, inquit, diabole, serpens venenose, et antique seductor animarum, qui in isto fano ad decipiendas hominum animas lates, adjuro te per Patrem, et Filium, et Spiritum sanctum, ut des mihi ad omnia quaecunque interrogavero responsum. Qui statim interroganti dedit responsum. Cumque diu fabularentur pariter, daemon nequissimus blasphemiam quamdam in Christum protulit; contra quam zelus domus Domini fortiter episcopum comedit (Psal. LXVIII; Joan. II) , statimque illud fanum solo pedibus postravit, et malleo, quem manu tenebat, particulatim, quasi vas fictile, quia fortis erat viribus, cunctis coram positis ac cernentibus, velut in momento, dissolvit atque confregit. Pagani concurrentes, virum Dei, ut sacrilegum, conati sunt interficere, volentes Deum suum vindicare in illius sanguine.
 
 
-[0900C] {#pl.148.0900c}
+[900C] {#pl.148.900c}
 Tum rex furibundus advenit, plenus ira et amaritudine, juxta illud poeticum: Vultum verba decent iratum plena minarum. (HOR. in Arte.)
 Nolo ait, nolo eum tali, et tam levi morte finiri; sed flagellatum, vinctum catenis, interim studiosissime custodite. Athleta vero Dei deductus ad carcerem, psallebat Davidicum illud dicens: Eripe me de inimicis meis, Deus meus, et ab insurgentibus in me libera me. De viris sanguinum salva me, quia ecce ceperunt animam meam, irruerunt in me fortes (Psal. LVIII) . Rex autem, ut vidit Deum suum omnino jam dissolutum, ad aliud vicinum misit idolum; super hac re quaerens consilium, quid sibi esset faciendum. Sed ut Scriptura dicit: Non est sapientia, non est prudentia, non est consilium contra Dominum (Prov. XXI) .
 
 
-[0900D] {#pl.148.0900d}
+[900D] {#pl.148.900d}
 Quomodo, vel quali martyrio summus arbiter electum suum civibus aetheriis voluisset adunare, non poterat etiam spiritus malus silentio tegere: imo, ut credimus, jussu divino, malus angelus, malis hominibus ad perficiendum Deo placitum hujus rei exitum incitandis, sua debuit responsa ministrare. Daemon etenim ex illo fano, cum magno tremore dedit responsa ministris regis: Heu me! quid agam? collegam perdidi, timore perterritus vix vires recepi loquendi. Ite citius, domino vestro verba mea renuntiate, et absque mora consilium meum opere studeat implere. Destructorem dei vestri in magnum campum deducite, spectaculum Christianis, incolis et peregrinis facite, ac ibidem cunctis inspicientibus, diversis et atrocissimis poenis illum interficite, si nolit deos vestros maximos adorare. Ad hoc ergo spectaculum omnes Christianos, sive captivos, sive incolas adducite, ut aperte discant deos immortales honorare, dominis suis in omnibus obedire. Rex vero de consilio, imo de praecepto diaboli, efficitur laetus; ac cuncta per ordinem complevit, ut subsequens relatio probat.
 
 
-[0901A] {#pl.148.0901a}
+[901A] {#pl.148.901a}
 Adducitur venerabilis episcopus in medium campum ferro ligatus; talique affamine Deum suum est allocutus: O Christe, Deus de Deo, lumen de lumine, Rex regum, et Dominus dominantium; qui pro totius mundi salute es passus et crucifixus; te laudo, te adoro teque glorifico; qui peccatum non fecisti, nec inventus est dolus in ore tuo (I Petr. II) , conforta me tua protectione, ut te libera voce possim laudare, sequendo vestigia tua, offerens tibi peccata mea. Cumque ad locum certaminis Christi agonotheta pervenisset, nefandissimus ac Deo abominabilis rex jussit omnes Christianos captivos vinctos huic spectaculo interesse, quos in modum circuli virum Dei fecit circumstare, ut perfectius potuissent illum crudeliter cruciandum inspicere, ut visu et auditu didicissent deos honorare, dominis suis obedire et servire; sin autem, simili se scirent poena finiendos fore.
 
 
-[0901C] {#pl.148.0901c}
+[901C] {#pl.148.901c}
 Paratur regi tribunal in medio totius multitudinis, quae convenerat ad spectaculum de civitate illa, et de proximis castellis. Et sedens pro tribunali, jussit Dei famulum ante conspectum suum adduci. Ut vidit verum Christi militem audacter et sine ullo tremore accedentem: Tune es, inquit, ille profanus qui deum meum confregisti, qui nec deos immortales adorare, nec regis custodire decreta voluisti? Respondit episcopus: Quomodo potest Deus dici qui nec subvenire potuit sibi ipsi? Decreta autem regis mei custodire, ipso adjuvante, cupio. Et ideo veridicum illud Psalmographi quotidie decantabo: Paratus sum et non sum turbatus, ut custodiam mandata tua. Funes peccatorum circumplexi sunt me, et legem tuam non sum oblitus (Psal. CXVIII) . Iniquissimus rex dixit: Unde tibi audacia ista maxima? Invitus Christi miles respondit: De conscientia bona et fide non ficta (I Tim. I) . Audacia opus est. Audacia enim pro muro habetur. Nam his in praelio est maximum periculum, qui maxime timent. Nolite, inquit Dominus, timere eos qui occidunt corpus, animam autem non possunt occidere; sed potius timete eum qui potest et animam et corpus perdere in gehennam (Matth. X) . Nefandissimus rex dixit: Depone jam audaciam tuam, et adora deos potentissimos, deumque meum quem confregisti restaura; quia Dominus tuus, quem colis, non valet te liberare de tormentis, quae tibi sunt praeparata. Christi vero martyr non dedit ei responsum, revolvens secum illud evangelicum: Nolite margaritas vestras ante porcos projicere (Matth. VII) .
 
 
-[0902A] {#pl.148.0902a}
+[902A] {#pl.148.902a}
 Tunc rex jussit militibus: Abscidite, inquiens, illi membratim summitates digitorum utriusque manus; qui statim jussa implentes absciderunt illi singulorum digitorum summitates. Iniquus autem rex ad Christi militem sic locutus est: Sunt verba et voces, quibus hunc lenire dolorem Possis, et magnam morbi deponere partem. (HORAT. ep. 1.)
 Tantummodo sacrifica diis, qui nobis semper ostendunt suam divinitatem. At ille: Unusquisque, ait, Commisisse cavet quod permutare laboret. (HORAT., De arte.) Tunc rex ad milites: Iterum sigillatim sequenti digitorum membra illi abscidite. Volo enim longo eum cruciatu laborare. Quo dicto, singula illi membra absciderunt, manus, brachia. Et ita detruncatum ante regem statuerunt. Tunc omnes Christiani, qui ad spectaculum sunt adducti, flendo et ejulando potuerunt dicere lamentationes Jeremiae: Defecerunt prae lacrymis oculi nostri; conturbata sunt viscera nostra (Thren. II) . Convertens se martyr invictus ad eos, patria voce sic locutus est: Nolite, filii mei, nolite me flere, nolite tristes esse, sed potius gaudete, gratias agentes Deo Patri, qui dignos nos fecit in parte sortis sanctorum; qui transtulit in regnum Filii dilectionis suae (Col. I) . Gaudete, inquam, et gratias agite Deo, quod in vestro tempore talem sibi hostiam dignatus est eligere, et orate divinam pietatem, ut opus in me initiatum dignetur perficere. Ipse enim ait: State in fide, viriliter agite (I Cor. XVI) ; omnia vestra in charitate fiant (I Cor. XIV) , quae est Christus Jesus. Cum vos considero Christi milites, et cum facta vestra aestimo, magna me spes victoriae tenet. Animus, aetas, virtus vestra me cohortantur.
 
 
-[0902C] {#pl.148.0902c}
+[902C] {#pl.148.902c}
 Haec ubi dixit, rex iniquus membratim pedes et crura, ut prius manus et brachia, fecit abscindi. Quis furor, o cives, quae tanta unquam dementia ferri potuit? Quis potuit claris luminibus in homine tam maximum facinus inspicere? quid dirum relatu? quid horribile auditu? quis siccis oculis intueri potuit, audire potuerit tam funestum opus, tam crudele scelus? Sed Christi miles imperterritus adhuc majora, ac sibi soli praedestinata, et a Domino reservata exspectabat tormenta, quae iste nequissimus excogitabat post omnes Romanorum caeterarumque provinciarum persecutores. Jussit enim detruncato martyri umbilicum incidi, et intestina paulatim detracta circa lignum ad hoc factum congregari. Quae, cum diu extraherentur, verus Christi miles oculos ad coelum erexit, Deo gratias egit, eique Spiritum suum, ultimumque flatum his verbis commendavit: In manus tuas commendo spiritum meum (Luc. XXIII) .
 
 
-[0902D] {#pl.148.0902d}
+[902D] {#pl.148.902d}
 Post haec verba mox de ergastulo carnis solutus, inter angelorum manus visibiliter, ut testati sunt qui aderant, exceptus, condignis laudibus a sanctis martyribus in coelo est susceptus. Igitur invictus Christi martyr, aliquantulum mutata facie, IV Kalend. Octob. debitum solvit mortis amarae, victurus in aeternum haeres quidem Dei, cohaeres autem Christi (Rom. VIII) , talentum sibi creditum cum lucro passionis digne reportavit. Igitur dignus hac melliflua, et jucundula veridicaque vocatione fuit, quia in te complacuit animae meae, ingredere locum exsultationis et laetitiae, ut videas bona Hierusalem omnibus diebus vitae tuae (Psal. CXXVII) . Quis unquam valeat digne prosequi stylo tam mirificum opus martyrii, in tali martyre Christi? Revera paradisi gaudia jucundanter absque publico intrasset martyrio, quia implere studuit in se ipso, quae audivit ab Apostolo: Mortificate membra vestra, quae sunt super terram, fornicationem, immunditiam, etc. (Ephes. V.) Nam evangelicum consilium contemnendi saeculum, illi acceptabile erat et jucundum, quia non solum, quae habuit, sed etiam, quod maximum et charissimum Deo fuit, semetipsum Deo obtulit, et fortissima arma obedientiae arripuit; quibus in monasterio diu perfecte et honorifice militavit. Fuit quippe sanctus iste pontifex, ut Joiada; qui in vita sua corroboravit templum, et quasi flos in diebus vernis demonstratus, rubore passionis in fine perornatur (Eccli. L) . Cujus labia custodiebant scientiam, et multi requirebant legem ex ore ejus; quia angelus Domini exercituum erat (Mal. II) , annuntians verbum vitae, per angustam portam studens oves sibi creditas quotidianis documentis introducere. Fuit etiam animal ante et retro oculatum (Ezech. I) , circumquaque prospiciens insidias nequissimi hostis, ethicam virtutibus omnibus plenam capere nitens, aratrum Dominicum fortiter tenens, non tortuosum sulcum faciebat; sed caste vivendo exemplum bonum subditis praebendo, scalam Jacob (Gen. XXVIII) de diversis profectuum gradibus consertam tripudianter ascendebat.
 
 
-[0903C] {#pl.148.0903c}
+[903C] {#pl.148.903c}
 Quid ultra moramur? Conditor orbis, cui digne militavit iste beatus, aperte monstravit suis, scilicet Christianis, nec non et inimicis reprobis paganis, qua gloria, qua laude spiritus ejus martyribus sanctis adjunctus, in coelesti sede sit collocatus. Nam membra Christi martyris detruncata gentiles disposuerunt sordidissimo loco, equorum inculcari pedibus, juxta illud: Memoria illius pereat de terra (Job XVIII) ; ne Christiani eum sibi martyrem possint habere. Sed, Dominus omnium, cui nihil est impossibile, subjecit illi omnes hostes, ut conderet ecclesiam in ejus nomine; in qua fieret ipse hostia viva in sacrificium laudis perpetuae.
 
 
-[0903D] {#pl.148.0903d}
+[903D] {#pl.148.903d}
 Ut autem conati sunt sancti martyris membra levare de terra, Deus ponderavit illa quasi maxima montium fundamenta; et nec minimum digitorum membrum ullo poterat artificio levare gentilis turma. Nec mirum, si Deus adhuc viventem per manus illorum diversis cruciatibus permisit purgari, corpus occidi, post mortem vero in animo et corpore ipse Dominus dominantium voluit dominari. Dicit enim ipse in Evangelio: Nolite timere eos qui occidunt corpus post haec non habent amplius quid faciant (Matth. X, Luc. XII) . Et alibi promisit suis fidelibus: Et capillus de capite vestro non peribit (Luc. XXI.)
 
 
-[0904A] {#pl.148.0904a}
+[904A] {#pl.148.904a}
 Ut autem rex audivit hoc factum miraculum, perterritus est cum suis quod tam inauditum perpetrasset homicidium. Et concilio inito, misit iterum ad suum consiliarium, nefandissimum idolum, Machmit nominatum. Quae gesta sunt, nuntiavit; quae adhuc facienda essent, inquisivit. Cui statim idolum tale fertur dedisse responsum: Magnus et potens est Deus Christianorum. Nam suis testibus post mortem dat vivere in regno coelorum. Ecce manifestum est, quem occidistis, suum esse familiarissimum, et ideo potestatem habere non potestis in illis membris. Ergo, quia vos non potestis, date licentiam Christianis, quatenus illum honorifice, ut maximum Patrem, studeant sepelire, et quem episcopum meruere viventem, post mortem, dignum patronum se habere gaudeant. Et reversi nuntii quae audierant regi suo detulere responsa.
 
 
-[0904B] {#pl.148.0904b}
+[904B] {#pl.148.904b}
 Qui statim sub celeritate fecit Christianos in unum convenire locum, ut digna praepararent obsequia, cum summa veneratione, suo archimandritae. Quale gaudium? qualis laetitia Christianorum tunc possederat corda? Quis stylo posset exarare? quis hominum valeret proferre lingua? Insonuit terra horum gaudio; alta coelorum responsa potuerunt dare horum tripudio. Quantae lacrymae laetitia plenae genas suffuderunt Christianorum? quae copia posset enarrare verborum? Post mare Rubrum siccis pedibus transvadatum, post immersionem inimicorum, Hebraeorum populus canebat Domino laudes cum magna laetitia, eorumque filii post captivitatem Babylonicam, visa Hierusalem, magno exsultantes tripudio. Sed vix aequiparari potest horum gaudio canentium et psallentium Domino, in sancti martyris Christi patronique sui obsequio. Quae laus, vel quae jubilatio potuit antiquo populo major esse quam moderno huic fuit in tali martyre? Forte videres alterum Jacob a filiis sepeliri, conditum aromatibus (Gen. L) , pariter ab omnibus, quasi ipsum Christum a Joseph et Nicodemo tumulari (Joan. XIV) .
 
 
-[0904D] {#pl.148.0904d}
+[904D] {#pl.148.904d}
 Igitur cum convenisset populus Christianus, cum maxima veneratione levantes membra martyris Christi Tiemonis, portantes in ecclesiam, tribus diebus et tribus noctibus vigilias celebrantes, ac demum digno honore sepelierunt cum hymnis et laudibus. Ipso depositionis die et deinceps ad sepulcrum illius fiebant crebra miracula non solum in Christianis, sed etiam in paganis ipsis, qui eum ex tunc venerantur quotidie 2 . Passus est autem beatus martyr Christi Tiemo IV Kal Octob., regnante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat Deus, per omnia saecula saeculorum. Amen.
 
 
-[0906A] {#pl.148.0906a}
+[906A] {#pl.148.906a}
 Finis Vitae B. Tiemonis.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Bertoldus. Vide metropolim Hundii in catalogo episc. Salisburg. tit. 3. Iniit Tiemo peregrinationem anno 1100, teste Othone Frising., lib. VII. Anno sequenti captum et occisum esse, testatur Chronicon Reicherspergense nuper a G. V. D. Christophoro Gewoldo, consiliario Bavarico publicatum.

@@ -1,17 +1,17 @@
 ---
-id: pl.143.2261
-sigla: pl.143.letter-to-nicholas-ii
+id: pl.143.2261.la
+work: pl.143.2261
 title: "Letter to Nicholas II"
-work: "Letter to Nicholas II"
 creator: "Uncertain author (Guenricus of Trier?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2261.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Letter to Nicholas II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Uncertain author (Guenricus of Trier?)  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Epistola ad Nicolaum II
 EPISTOLA SUB FICTO ULRICI NOMINE AD NICOLAUM II PAPAM.(D. MARTENE, Amplissima Collect., I, 449.)
@@ -43,5 +42,5 @@ Ex quibus omnibus veraciter colligitur quod episcopus et diaconus reprehensibile
 Significatum etiam nobis est de quibusdam eorum quod tanta intumescant apud se elatione, ut gregem Domini pro quo boni pastores animas non dubitarent ponere, isti etiam verberibus absque ratione presumant laniare, quorum saevitiam S. Gregorius nimium deplorans, « Quid fiet, inquit, de ovibus, quando pastores lupi fiunt? » Sed quis vincitur? nonne qui saevit? quis persecutores judicabit, nisi qui dorsum suum ad flagella pariter ministrarit? Quid . . . . . est autem. Audiant . . . . . fructu tantum Ecclesiae scandalum inducatur, tantum clerus despectum vel ab ipsis episcopis, vel ab eorum infidelibus patiatur. Nec enim infideles dicere dubitaverim, de quibus apostolus Paulus dixit ad Timotheum: Quia in novissimis diebus discedent quidam a fide; attendentes spiritibus erroris et doctrinis daemoniorum in hypocrisi loquentium mendacium, et cauteriatam habentium conscientiam, prohibentium nubere. Hic autem est, si diligenter inspicitis, totius eorum manipulus zizaniae, totiusque virentus zizaniae, ut dum clerici licita unius uxoris consortia, Pharisaico devicti, quod absit! furore, relinquere cogantur, fornicatores et adulteri, et aliarum pravitatum turpissimi ministri cum ipsis efficiantur, qui hanc in Ecclesiam Dei haeresim, sicut caeci duces caece machinantur, ut videlicet illud impleatur quod Psalmista eis, utpote eorum praescius erroris. taliter imprecatur: Obscurentur oculi eorum, ne videant; et: Dorsum eorum semper incurva. Quia ergo nemo ignorat quod si per tui decreti sententiam tanquam futuram pestilentiam sollicitae discretionis claritate perspexisses, nunquam quorumlibet pravis suggestionibus consensisses. Debitae tibi subjectionis fidelitate consulimus, ut vel nunc ad tanti scandali ab Ecclesia propulsionem evigiles, et postquam nostri discretionis disciplinam, Pharisaicam ab Ecclesia exstirpes doctrinam, ne scilicet unica Domini . . . . . adulterinis diutius abusa maritis, gentem sanctam, regale sacerdotium per irrecuperabile a sponso suo Christo videlicet avellatur divortium, dum nemo sine castimonia, non tantum in virginali flore, sed etiam in conjugali habitu conjunctione visurus sit Dominum nostrum regnantem per omnia saecula saeculorum. Amen.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Decretum istud exstat in concilio Romano centum tredecim episcoporum sub Nicolao II pontifice celebrato anno 1039, cap. 3, renovatque simile statutum a Leone papa IX editum. Fabula.

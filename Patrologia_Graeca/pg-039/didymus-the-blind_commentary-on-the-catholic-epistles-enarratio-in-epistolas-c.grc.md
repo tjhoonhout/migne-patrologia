@@ -1,17 +1,17 @@
 ---
-id: pg.039.498
-sigla: pg.39.commentary-on-the-catholic-epistles-enarratio-in-epistolas-c
+id: pg.039.498.grc
+work: pg.039.498
 title: "Commentary on the Catholic Epistles (Enarratio in Epistolas catholicas)"
-work: "Commentary on the Catholic Epistles (Enarratio in Epistolas catholicas)"
 creator: "Didymus the Blind"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 39"
+authority-type: father
+edition: "PG 39"
 columns: "1747–1771"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/498.xml)"
 status: current
-anchors: "sigla.reference — {#pg.39.colN}"
+anchors: "migne-column — {#pg.39.colN}"
 ---
 
 # Commentary on the Catholic Epistles (Enarratio in Epistolas catholicas)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.39.colN}"
 **Author**: Didymus the Blind  
 **Series**: PG 39  
 **Columns**: 1747–1771  
-
 [1747] {#pg.39.1747}
 
 
@@ -27,7 +26,7 @@ anchors: "sigla.reference — {#pg.39.colN}"
 Εἰς τελειοτάτην ἀνδρείαν καὶ καρτερίαν (34) προτρέπων, ἀκολούθως ἀδελφοὺς ὀνομάζει, ἀλλ' οὐ τέκνα, οὔτε υἱούς.
 
 ### CAP. I, VERS. 1. «Jacobus, Dei et Domini nostri Jesu Christi servus, duodecim tribubus, quæ sunt in dispersione, salutem.»
-μακάριον εἶναι λέγει, τὸν πειρασμὸν ὑπομένοντα. Γενήσεται γὰρ, φησὶν, ὁ οὕτως ἀθλητικῶς ἀγαγὼν τὸν ἀγῶνα δόκιμος  ἀνὴρ, διὰ πάντων γεγυ-
+μακάριον εἶναι λέγει, τὸν πειρασμὸν ὑπομένοντα. Γενήσεται γὰρ, φησὶν, ὁ οὕτως ἀθλητικῶς ἀγαγὼν τὸν ἀγῶνα δόκιμος ἀνὴρ, διὰ πάντων γεγυ-
 
 ### VERS. 2, 3. «Omne gaudium existimate, fratres mei, cum in tentationes varias incideritis, scientes quod probatio fidei vestræ patientiam operatur: patientia autem opus perfectum habet, ut sitis perfecti et integri, in nullo deficientes.»
 
@@ -68,7 +67,7 @@ Patrem luminum intelligibilium, hoc est, illuminatorum rationalium Deum dicit, a
 
 [1759] {#pg.39.1759}
 gatur, non, « in quem (57). » Et sic exponitur: « Εἰ δέ τις ἐκλάβοι τὴν ζητουμένην ὑπὸ τῶν προφητῶν σωτηρίαν κατὰ τὸ τέλος εἶναι, ὅ ἐπὶ πᾶσι καὶ ἔσχατον ὀρεκτὸν (ὀρεκτικὸν) τυγχάνει, οὐκ ἀπεμφαίνει περὶ τῶν ἁγίων ἀγγέλων, καὶ ἁπλῶς πάντων μακαρίων λογικῶν τὸ προκείμενον ἐκλαβεῖν, πάντων ὄρεξιν ἐχόντων παρακύψαι εἰς τὰ κατὰ τὸ τέλος πράγματα. »
-Ὁ Πατήρ ἐστιν ὁ σημαινόμενος, πῶς κριτὴς οὗτος, κρίνων κατὰ τὸ ἑκάστου ἔργον; Ὁ γὰρ Πατὴρ κρίνει οὐδένα, ἀλλὰ πᾶσαν κρίσιν δέδωκε τῷ Υἱῷ. Εἰ δὲ ὁ Υἱὸς κρίνει, πᾶσαν τὴν κρίσιν λαβὼν, πῶς Πατὴρ τυγχάνει; Πρὸς ὃ λεκτέον, εἰ Πατρὸς καὶ Υἱοῦ μία θεότης, κρίνοντος τοῦ Υἱοῦ,  ὁ Πατήρ ἐστιν ὁ κρίνων, ἀλλὰ καὶ ὁ Υἱὸς δύναται πατὴρ εἶναι τῶν γεννητῶν, γεννήσας αὐτοὺς μετουσίᾳ ἁγιότητος. Πολλάκις γὰρ τεκνία ἑαυτοῦ καὶ τοὺς μαθητὰς ἐκάλεσεν.
+Ὁ Πατήρ ἐστιν ὁ σημαινόμενος, πῶς κριτὴς οὗτος, κρίνων κατὰ τὸ ἑκάστου ἔργον; Ὁ γὰρ Πατὴρ κρίνει οὐδένα, ἀλλὰ πᾶσαν κρίσιν δέδωκε τῷ Υἱῷ. Εἰ δὲ ὁ Υἱὸς κρίνει, πᾶσαν τὴν κρίσιν λαβὼν, πῶς Πατὴρ τυγχάνει; Πρὸς ὃ λεκτέον, εἰ Πατρὸς καὶ Υἱοῦ μία θεότης, κρίνοντος τοῦ Υἱοῦ, ὁ Πατήρ ἐστιν ὁ κρίνων, ἀλλὰ καὶ ὁ Υἱὸς δύναται πατὴρ εἶναι τῶν γεννητῶν, γεννήσας αὐτοὺς μετουσίᾳ ἁγιότητος. Πολλάκις γὰρ τεκνία ἑαυτοῦ καὶ τοὺς μαθητὰς ἐκάλεσεν.
 Et alii dixit: « Fili, remittuntur tibi peccata tua²⁴; »
 
 ### Vers. 17. « Et si Patrem invocatis eum, qui sine discrimine personarum judicat, secundum uniuscujusque opus, » etc.
@@ -104,4 +103,4 @@ Et alii dixit: « Fili, remittuntur tibi peccata tua²⁴; »
 quis finis eorum, qui non credunt Dei Evangelio? et si justus quidem vix salvus sit, peccator et impius ubi parebit? »
 Ὅτι ὁ καιρὸς τοῦ ἄρξασθαι (τὸ κρῖμα ἀπὸ τοῦ Θεοῦ), τουτέστιν ἐνστάντος τοῦ καιροῦ, τοῦ λαβεῖν ἀρχὴν τὸ « τοῦ Θεοῦ κρῖμα, ἀπὸ τοῦ Θεοῦ » διαβαίνειν ἄρχεται, τουτέστιν ἀπὸ τῶν μειζόνων εἰς τοὺς ὑποδεεστέρους, ἤτοι ἀπὸ τῶν πιστῶν καὶ συμπληρούντων τὴν τοῦ Θεοῦ Ἐκκλησίαν. Διὸ καὶ ἐπιφέρει, εἰ πρῶτον ἀφ' ἡμῶν, ὄντων Θεοῦ οἴκου, (ἡ) ἐξέτασις τῶν βεβιωμένων γίνεται, τί χρὴ νομίζειν τέλος τοῖς ἀπειθήσασι τοῦ Εὐαγγελίου (τῷ Εὐαγγελίῳ) τοῦ Θεοῦ; —— Φάσκων οὖν ἄφευκτον ἀπαντήσεσθαι τοῖς τοιούτοις κόλασιν, ἣν τέλος αὐτῶν ὠνόμασε, περιγράφων ἣν εἶχον ἀπείθειαν, διεγείρει τούτους εἰς φόβον, τουτέστι τοὺς ἀπειθοῦντας τῇ θείᾳ διδασκαλίᾳ.
 Μόλις γὰρ τοῦ δικαίου σωζομένου, τουτέστι καμάτῳ καὶ θλίψει πολλῇ ἀγωνιῶντος, πῶς τὸ κατ' αὐτῶν ἐξελεύσεται κρῖμα, ἕως ὁ κριτὴς αὐτοὺς δικαιώσῃ;
-Ἔστι δὲ δίκαιος, ὁ ἐν πράξει Θεοῦ καθήκων· ἀσεβὴς δὲ πάντη ὁ ἔξω Θεοῦ τυγχάνων, ἁμαρτωλὸς δὲ ὁ περιεχόμενος μὲν Θεοῦ, ἄλλως δὲ καταφρονῶν καὶ παραβαίνων  αὐτοῦ τοὺς νόμους. Εἰ δὲ ἀσεβὴς καὶ ἁμαρτωλὸς ὁ αὐτὸς λέγοιτο, τὴν διαφορὰν κατ' ἐπίνοιαν ἕξει· δυνατὸν γὰρ τὸν ἁμαρτάνοντα εὐθέως καὶ ἀσεβῆ εἶναι, τὸ διὰ καταφρονήσεως ἀσεβεῖν εἰς Θεόν.
+Ἔστι δὲ δίκαιος, ὁ ἐν πράξει Θεοῦ καθήκων· ἀσεβὴς δὲ πάντη ὁ ἔξω Θεοῦ τυγχάνων, ἁμαρτωλὸς δὲ ὁ περιεχόμενος μὲν Θεοῦ, ἄλλως δὲ καταφρονῶν καὶ παραβαίνων αὐτοῦ τοὺς νόμους. Εἰ δὲ ἀσεβὴς καὶ ἁμαρτωλὸς ὁ αὐτὸς λέγοιτο, τὴν διαφορὰν κατ' ἐπίνοιαν ἕξει· δυνατὸν γὰρ τὸν ἁμαρτάνοντα εὐθέως καὶ ἀσεβῆ εἶναι, τὸ διὰ καταφρονήσεως ἀσεβεῖν εἰς Θεόν.

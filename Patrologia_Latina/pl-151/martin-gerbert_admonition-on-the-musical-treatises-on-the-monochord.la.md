@@ -1,17 +1,17 @@
 ---
-id: pl.151.5129
-sigla: pl.151.admonition-on-the-musical-treatises-on-the-monochord
+id: pl.151.5129.la
+work: pl.151.5129
 title: "Admonition on the musical treatises on the monochord"
-work: "Admonition on the musical treatises on the monochord"
 creator: "Martin Gerbert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5129.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Admonition on the musical treatises on the monochord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Martin Gerbert  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Monitum
 DE MUSICIS OPUSCULIS SEQUENTIBUS MONITUM.(Dom GERBERT, Scriptores ecclesiastici de musica, t. I, Praefat.)

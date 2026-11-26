@@ -1,17 +1,17 @@
 ---
-id: pl.187.5314
-sigla: pl.187.epistle
+id: pl.187.5314.la
+work: pl.187.5314
 title: "Epistle"
-work: "Epistle"
 creator: "Gregory XIII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 187"
+authority-type: father
+edition: "PL 187"
 columns: "187"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5314.xml)"
 status: current
-anchors: "sigla.reference — {#pl.187.colN}"
+anchors: "migne-column — {#pl.187.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.187.colN}"
 **Author**: Gregory XIII  
 **Series**: PL 187  
 **Columns**: 187  
-
 [187] {#pl.187.187}
 Epistola
 GREGORIUS PAPA XIII UNIVERSIS CHRISTI FIDELIBUS PRAESENTES LITERAS INSPECTURIS SALUTEM ET APOSTOLICAM BENEDICTIONEM.

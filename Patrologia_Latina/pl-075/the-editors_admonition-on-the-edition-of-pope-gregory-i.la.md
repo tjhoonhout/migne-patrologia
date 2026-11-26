@@ -1,17 +1,17 @@
 ---
-id: pl.075.4217
-sigla: pl.75.admonition-on-the-edition-of-pope-gregory-i
+id: pl.075.4217.la
+work: pl.075.4217
 title: "Admonition on the Edition of Pope Gregory I"
-work: "Admonition on the Edition of Pope Gregory I"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 75"
+authority-type: father
+edition: "PL 75"
 columns: "75"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4217.xml)"
 status: current
-anchors: "sigla.reference — {#pl.75.colN}"
+anchors: "migne-column — {#pl.75.colN}"
 ---
 
 # Admonition on the Edition of Pope Gregory I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.75.colN}"
 **Author**: The Editors  
 **Series**: PL 75  
 **Columns**: 75  
-
 [75] {#pl.75.75}
 Monitum
 PATROLOGIAE EDITORIS MONITUM.

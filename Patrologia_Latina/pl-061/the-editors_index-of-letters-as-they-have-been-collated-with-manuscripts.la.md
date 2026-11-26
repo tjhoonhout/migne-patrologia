@@ -1,17 +1,17 @@
 ---
-id: pl.061.4098
-sigla: pl.61.index-of-letters-as-they-have-been-collated-with-manuscripts
+id: pl.061.4098.la
+work: pl.061.4098
 title: "Index of letters as they have been collated with manuscripts and published codices"
-work: "Index of letters as they have been collated with manuscripts and published codices"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4098.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Index of letters as they have been collated with manuscripts and published codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: The Editors  
 **Series**: PL 61  
 **Columns**: 61–1104  
-
 [61] {#pl.61.61}
 Index epistolarum prout collatae sunt ad MSS. et editos codices
 INDEX EPISTOLARUM PROUT COLLATAE SUNT AD MSS. ET EDITOS CODICES.

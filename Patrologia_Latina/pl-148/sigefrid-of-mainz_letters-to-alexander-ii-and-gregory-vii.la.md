@@ -1,17 +1,17 @@
 ---
-id: pl.148.8328
-sigla: pl.148.letters-to-alexander-ii-and-gregory-vii
+id: pl.148.8328.la
+work: pl.148.8328
 title: "Letters to Alexander II and Gregory VII"
-work: "Letters to Alexander II and Gregory VII"
 creator: "Sigefrid of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8328.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Letters to Alexander II and Gregory VII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Sigefrid of Mainz  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Epistolae ad Alexandrum II et Gregorium VII
 EPISTOLAE SIGEFRIDI EPISCOPI MOGUNTINI AD ALEXANDRUM II ET GREGORIUM VII PONTIFICES MAXIMOS.

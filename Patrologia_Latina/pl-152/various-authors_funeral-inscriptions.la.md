@@ -1,17 +1,17 @@
 ---
-id: pl.152.2690
-sigla: pl.152.funeral-inscriptions
+id: pl.152.2690.la
+work: pl.152.2690
 title: "Funeral Inscriptions"
-work: "Funeral Inscriptions"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 152"
+authority-type: father
+edition: "PL 152"
 columns: "152"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2690.xml)"
 status: current
-anchors: "sigla.reference — {#pl.152.colN}"
+anchors: "migne-column — {#pl.152.colN}"
 ---
 
 # Funeral Inscriptions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.152.colN}"
 **Author**: Various authors  
 **Series**: PL 152  
 **Columns**: 152  
-
 [152] {#pl.152.152}
 Tituli funebres
 TITULI FUNEBRES Seu diversae ad epistolam praecedentem responsoriae
@@ -30,7 +29,7 @@ SECTIO I.
 ### Titulus fratrum montis Amati .
 
 
-[0555A] {#pl.152.0555a}
+[555A] {#pl.152.555a}
 Titulus fratrum montis Amati 2 .
 1. Notum autem facimus sanctitati vestrae, nos frares de vivo, humiles habitatores montis Amati, una cum domino nostro priore Hyeronimo in communi statuisse, pro reverendissimo charissimoque Brunone, vestrae Congregationis patre, septem diebus pro ejus venerabili transitu Vigilias 3 et Missas celebrare, in matricula 4 conscribere, anniversarium diem agere. Oramus et obnixe petimus ut nostri in omnibus bonis vestris memores sitis. Valete.
 
@@ -41,14 +40,14 @@ Fratrum Fisciclensis coenobii 5 .
 ### Rangerii Brunonis discipuli.
 
 
-[0556A] {#pl.152.0556a}
+[556A] {#pl.152.556a}
 Rangerii Brunonis discipuli.
 3. Ego Rangerius, viri venerabilis Brunonis quondam discipulus 7 , precum supplicationes offerre desidero Deo omnipotenti, ut, qui illum tanta honestavit gratia, tanta pietate decoravit, secundum suae fidei meritum conferat et coronam. Specialiter autem et pro debito speciali et amoris privilegio anniversariam ejus memoriam exhibebo pro opportunitate rerum et temporis.
 
 ### S. Frigiani Lucensis ecclesiae.
 
 
-[0557A] {#pl.152.0557a}
+[557A] {#pl.152.557a}
 S. Frigiani Lucensis ecclesiae.
 4. Nos, humiles Sancti Frigiani 8 Lucensis ecclesiae fratres, pro tanto viro et tam glorioso voluntarie officium commemorationis impendimus 9 , credentes nos apud Deum ejus sanctis commendari meritis.
 
@@ -60,7 +59,7 @@ Ecclesiae Placentinae.
 Monasterii Sancti Sepulcri 12 .
 
 
-[0557B] {#pl.152.0557b}
+[557B] {#pl.152.557b}
 6. Monasterii Sancti Sepulcri congregatio voluntarie adimplebit quod petitis 13 .
 
 ### Ecclesiae S. Martini de Petra.
@@ -74,42 +73,42 @@ Clusini coenobii 15 .
 ### Segusiensis ecclesiae .
 
 
-[0558A] {#pl.152.0558a}
+[558A] {#pl.152.558a}
 Segusiensis ecclesiae 18 .
 9. Auctoritas sanxit divina, nec non apostolica habet sententia invicem fratres portare onera; hujus ergo auctoritatis dogmate fulcita Segusiensis ecclesia nostra humilis et exigua, fundendo preces, Dei exorat clementiam, ut tanti religiosi viri anima, videlicet Brunonis functi, delictorum veniam consequatur, perenni Dei gratia 19 .
 
 ### Praepositurae Ulciensis.
 
 
-[0558B] {#pl.152.0558b}
+[558B] {#pl.152.558b}
 Praepositurae Ulciensis.
 10. Nos humiles fratres Sancti Laurentii Ulciensis ecclesiae, quae alio nomine Plebs martyrum vocatur 20 , pro tanto viro, tamque religioso, pro quo etiam totus orbis terrarum preces incessanter fundere debet, officium cum tricenario 21 , et deinceps anniversarium ejus, divina subministrante gratia, persolvemus.
 
 ### Ecclesiae Gratianopolitanae.
 
 
-[0559A] {#pl.152.0559a}
+[559A] {#pl.152.559a}
 Ecclesiae Gratianopolitanae.
 11. Gratianopolitana ecclesia, quam dominus Bruno monachus atque eremita sibi eremum facere, habitationemque prius destinavit 22 , quanto tunc gavisa est in ejus praesentia, eam nimirum existimans perpetuam habere, tanto nunc magis dolet prae caeteris super tanti tamque incomparabilis viri absentia. Quocirca officium ejus commemorationis assiduum usque tricesimum 23 libenter persolvit. Panem quoque et vinum cum caeteris ferculis, quae fratres ejusdem Congregationis interim sumpsere, eadem pro ejusdem viri anima pauperibus largita sunt. Diem vero migrationis suae, quo animam suam, memoratu dignam, Deo reddidit, in catalogo summorum illustrium virorum ponens, anniversariam et celebrem se habere indesinenter repromisit. Nos itaque humili prece vos precamur ut nostri sitis memores, quatenus orationum precumque vestrarum possimus fieri participes.
 
 ### Eremi Carthusiae prope Gratianopolim.
 
 
-[0559B] {#pl.152.0559b}
+[559B] {#pl.152.559b}
 Eremi Carthusiae prope Gratianopolim.
 12. Nos quoque Carthusiae fratres piissimi Patris nostri Brunonis, viri valde clarissimi, solatio miserabiliter prae omnibus destituti, quid pro ejus dilecta anima et sancta faciamus definire nequimus. Vincunt enim merita beneficiorum ejus erga nos, quidquid possumus, et valemus. Itaque sicut pro unico patre ac domino nostro nunc et sine fine orabimus, et qualiscunque missarum, caeterique spiritualis exercitii consuetudo circa defunctos apud nos tenetur, pro illius anima omni tempore tanquam filii persolvemus 24 .
 
 ### Fratrum Casae-Dei subtus Curnillionem prope Gratianopolim.
 
 
-[0559C] {#pl.152.0559c}
+[559C] {#pl.152.559c}
 Fratrum Casae-Dei subtus Curnillionem prope Gratianopolim.
 13. Nos fratres et servi servorum Casae-Dei habitantes in cellula Beatae Mariae, quae alio nomine dicitur Cornelio 25 , et est vicina eremo Carthusiae pro sanctitate tanti viri, cujus doctrina, et exemplo stirps tanta in Christo fructificavit, septem diebus celebrabimus officium et missas, et dabimus panem et vinum cum caeteris ferculis pauperibus, sicut uni ex fratribus nostris, et memoriam anniversariam ejus in catalogo nostro scribemus.
 
 ### Fratrum S. Ruffi in costa S. Andreae.
 
 
-[0560A] {#pl.152.0560a}
+[560A] {#pl.152.560a}
 Fratrum S. Ruffi in costa S. Andreae.
 14. Nos fratres ex canonicis Sancti Ruffi, commorantes in quadam cellula Sancti Andreae, quae vulgo Costa vocatur 26 , pro piissimi anima Brunonis, per septem dies continuatos Matutinas et missas celebrabimus 27 , et sicuti uni ex nobis pro ejus animae solatio praebendam 28 dabimus, et in catalogo fratrum nostrorum nomen ejus scriptum habebimus.
 
@@ -117,7 +116,7 @@ Fratrum S. Ruffi in costa S. Andreae.
 Athanacensis coenobii Lugduni 29 .
 
 
-[0560B] {#pl.152.0560b}
+[560B] {#pl.152.560b}
 15. Athanacensis vero coetus divino oraculo praemonitus, pro anima religiosi Deoque dilecti Brunonis generale officium 30 , simulque preces et orationes persolvit, et conscriptis cum eo fratribus obsequia commendationis exhibuit.
 
 ### Majoris ecclesiae Lugdunensis.
@@ -127,7 +126,7 @@ Majoris ecclesiae Lugdunensis.
 ### S. Mariae Blesensis .
 
 
-[0560C] {#pl.152.0560c}
+[560C] {#pl.152.560c}
 S. Mariae Blesensis 31 .
 17. Non est deflendum, nec patris morte dolendum. Non obiit Bruno, qui partem fixit in uno 32 . Hunc Deus excepit, comitem pia turba recepit.
 
@@ -138,7 +137,7 @@ S. Petri Climiacensis coenobii 33 .
 ### S. Romani de ecclesia Lugdunensi archidiaconi .
 
 
-[0561A] {#pl.152.0561a}
+[561A] {#pl.152.561a}
 S. Romani de ecclesia Lugdunensi archidiaconi 35 .
 19. Domne tibi Bruno, qui semper rege sub uno Sacram servasti legem, nec eam violasti, Finis adest vitae, tristantur ob hoc eremitae. Sunt tibi post fatum summae data gaudia vitae. Non ergo pro te gemitus edant eremitae. Nam mundo vivens loca deserta subiisti. Nunc coelos nactus laetaris in agmine Christi.
 
@@ -149,7 +148,7 @@ S. Vincentii Cabillonensis ecclesiae 36 .
 ### S. Mariae Belvensis ecclesiae .
 
 
-[0561B] {#pl.152.0561b}
+[561B] {#pl.152.561b}
 S. Mariae Belvensis ecclesiae 37 .
 21. Ivit ab hac vita Bruno simplex eremita; Tollitur arce poli, terris super astra relictis, Et sic cum Christo mundo requiescit ab isto, Orans pro cunctis viventibus, et modo functis 38 .
 
@@ -160,7 +159,7 @@ S. Anthonii Conteiensis 39 .
 ### Ejusdem.
 
 
-[0562B] {#pl.152.0562b}
+[562B] {#pl.152.562b}
 Ejusdem.
 23. Bruno Dei cultor, vitiorum nobilis ultor, Ante Dei faciem possideas requiem. Lector securus quia nunc sospes subiturus, Huic completa tamen debita dicat: Amen.
 
@@ -171,21 +170,21 @@ S. Petri Carnotensis 40 .
 ### S. Dionysii prope Parisios.
 
 
-[0562C] {#pl.152.0562c}
+[562C] {#pl.152.562c}
 S. Dionysii prope Parisios.
 25. Si prosa, vel versus possent conferre salutem, Nec prosa, nec versus tollent tibi, Bruno, salutem, Nam prosa vel versus de te volat ore dicaci, Quae tibi sic prosunt: Serpentis ab ore minaci Si tormentari prohiberent, atque vorari, Sic prosa, vel versus possunt conferre salutem. Cum strepitu vocis sonet ergo melodia cordis, Ut prosa, vel versus, quod continet, id meditemur, Quodque sonat, fieri Dominum de corde precemur. Bruno digne pater, ut eo salveris ab igne, Qui non justorum, sed semper erit reproborum. Et si quid minus est, quod non perfectio donet, Id tibi donari defectibus et superaddi Nostra tuis possit devotio, si Deus audit. Sed Deus audiet, et faciet, quia justa rogamus. Audiat ergo Deus, et det quae justa rogamus, Ut tibi fine carens coelestis lux tribuatur Et tecum nostris, et cunctis hic titulatis.
 
 ### S. Germani Parisiensis ep. .
 
 
-[0563A] {#pl.152.0563a}
+[563A] {#pl.152.563a}
 S. Germani Parisiensis ep. 41 .
 26. Mentibus in nostris deberet semper haberi Lux, in qua reprobi mala tollent, seu bona justi. Hanc timuit Bruno, sophiae qui verus amator, Exuit hic veterem mortali carne parentem. Ipsum de terra Christus devexit ad astra. Serve Dei Bruno, te suscipiat tuus auctor. Perpetua possis uti requie paradisi. Hanc habeant omnes nostri cunctique fideles.
 
 ### S. Maglorii Parisiensis .
 
 
-[0563B] {#pl.152.0563b}
+[563B] {#pl.152.563b}
 S. Maglorii Parisiensis 42 .
 27. Occiduis Morbis resolutis, cur dolet orbis? Consumpta poena, si pace fruuntur amoena, Non opus est flendi, quia gaudent luce perenni. Est homo laudandus: tamen est hac vos juvandus, Parce Redemptor ei terrenae materiei.
 
@@ -196,14 +195,14 @@ S. Petri Fossatensis 43 .
 ### S. Crucis Sanctique Faronis Meldensis .
 
 
-[0563C] {#pl.152.0563c}
+[563C] {#pl.152.563c}
 S. Crucis Sanctique Faronis Meldensis 44 .
 29. Cognitus iste satis doctrina erat atque beatis Moribus et vita Bruno sapiens eremita, Principiis primis, summis, fulgebat et imis. Post monachus factus, jam coelica gaudia nactus. Ecce jacet Bruno tumulo conclusus in uno. Nam sic tolluntur sapientes, dum moriuntur, In domni castra, pollentia desuper astra. Nullus miretur, si Bruno sanctus habetur: Hoc meruit vita dici simplex eremita. At si peccavit quod necdum forte piavit, Hoc sibi condonet Dominus, coeloque coronet.
 
 ### S. Petri Casiacensis coenobii .
 
 
-[0564A] {#pl.152.0564a}
+[564A] {#pl.152.564a}
 S. Petri Casiacensis coenobii 45 .
 30. Qui pro salute hominum dignatus est fieri Homo, dignetur concedere veniam vestro patrono.
 
@@ -213,7 +212,7 @@ SECTIO II.
 ### Titulus ecclesiae S. Mariae Carnotensis .
 
 
-[0564B] {#pl.152.0564b}
+[564B] {#pl.152.564b}
 Titulus ecclesiae S. Mariae Carnotensis 46 .
 31. Ecclesiae murus Bruno fuit haud ruiturus: Nam bonus, atque piae mentis fuit, atque sophiae. Doctor erat verus: fleat ipsum plebs bona clerus. Justus, sincerus, morum gravitate severus Mortuus est Bruno, pugnando rege sub uno. Qui sic pugnavit, Ducis hostes quod superavit, Cujus miles erat, quapropter proemia quaerat A duce Sanctorum laetissima regna polorum. Et nos mille modis, Psalmis oremus, et odis, Ut det Christus ei lucem summae requiei. Nam si promeruit hanc mercedem quis habere, Nullus Brunonem putet haec mercede carere.
 
@@ -224,21 +223,21 @@ Versus scholares 47 .
 ### S. Margaritae coenobii .
 
 
-[0565B] {#pl.152.0565b}
+[565B] {#pl.152.565b}
 S. Margaritae coenobii 49 .
 33. Cum Patre sit Nato laus et cum Flamine sacro, Mundum sustentat, coelum ditione gubernat. Angeli cum seraphim, pariterque beata cherubim Cum caeteris sanctis, justis, simul atque beatis. Occurrant illi simul exsultantes, et laeti. Et tamen cum ipsis, astantibus undique turmis, Virtutum thronis, et potestatibus justis Vere beatificent Dominum, regem quoque laudent, Inclyti Brunonis adsint animaeque parati. Abraham mox, Isaac, et Jacob, Job et Helias, Isaias, Daniel, David, sanctissimus Johel, Abacuc, Abdias, Sophonias et Hieremias Cum vatum caeteris sistent obtutibus Christi. Supplices, et laeti deposcant dono ditari, Et nos cum ipsis demus pia cantica laudis Quamvis indigni, mereatur luce beari; Exsultat coelum, terra gemit, nunc, et resultat.
 
 ### S. Mariae Novi Monasterii .
 
 
-[0565C] {#pl.152.0565c}
+[565C] {#pl.152.565c}
 S. Mariae Novi Monasterii 50 .
 34. Nos fratres Novi Monasterii, sicut postulastis pro Patre vestro, sanctae recordationis viro domino Brunone, clementia Domini prompto animo exorabimus.
 
 ### S. Benigni Divionensis .
 
 
-[0566A] {#pl.152.0566a}
+[566A] {#pl.152.566a}
 S. Benigni Divionensis 51 .
 35. Est quia surgendum, non est de morte dolendum. Parcere mors nescit, justus bene morte quiescit. Mutua vota damus nostris eademque rogamus.
 
@@ -249,7 +248,7 @@ S. Stephani Divionensis 52 .
 ### S. Petri Besuensis .
 
 
-[0566B] {#pl.152.0566b}
+[566B] {#pl.152.566b}
 S. Petri Besuensis 53 .
 37. Transit ab hac vita Bruno summus eremita, Quem deflent cuncti sapientes atque periti. Hic sapiens vixit, sapiens et alta migravit. Jam coelum teneat, jam Christo sedulus astet, Pro sibi devotis securus fratribus orans.
 
@@ -260,14 +259,14 @@ S. Mariae Castellionensis 54 .
 ### Lingonensis ecclesiae episcopi .
 
 
-[0566C] {#pl.152.0566c}
+[566C] {#pl.152.566c}
 Lingonensis ecclesiae episcopi 55 .
 39. Robertus, Lingonensis ecclesiae servus, rogabat ejusdem ecclesiae canonicos et sacerdotes, monachos, eremitas, in episcopatu Lingonensi Domino servientes, ut orent pro anima charissimi magistri sui Brunonis, et eleemosyinas pauperibus largiantur memoriamque obitus sui, in quibus poterit, ecclesiis, scriptam observari faciet.
 
 ### S. Mariae Molismensis .
 
 
-[0567A] {#pl.152.0567a}
+[567A] {#pl.152.567a}
 S. Mariae Molismensis 56 .
 40. Tempore dispositio migrat de corpore Bruno, Cujus, dum vixit, vita Deo placuit. Subveniant illi, quibus est permissa potestas, Ut sit ei requies et sine fine dies.
 Nostris versiculis, qui habitamus Molernium, addendes vobis, qui estis Turri, innotescimus, quod pro domino Brunone, patrono vestro, nostro autem familiarissimo 57 , Missarum solemnia diebus triginta celebravimus, ejus etiam obitus anniversarium diem in catalogo fratrum nostrorum conscripsimus.
@@ -275,7 +274,7 @@ Nostris versiculis, qui habitamus Molernium, addendes vobis, qui estis Turri, in
 ### S. Michaelis Tornodrensis coenobii .
 
 
-[0567B] {#pl.152.0567b}
+[567B] {#pl.152.567b}
 S. Michaelis Tornodrensis coenobii 58 .
 41. Mors pia justorum, fruitur quia regna polorum, Morte sua sacro sociatus in agmine Bruno Vivat et in requie potiatur dona sophiae: Gaudeat hic felix, videat faciem quoque Patris, Cernere quam Christus faciet sine fine beatos.
 
@@ -290,19 +289,19 @@ S. Stephani Antissiodorensis 60 .
 ### S. Mariae et S. Joannis Reomensis coenobii .
 
 
-[0567C] {#pl.152.0567c}
+[567C] {#pl.152.567c}
 S. Mariae et S. Joannis Reomensis coenobii 61 .
 44. Dans bona, Christe, poli famulo da regna Brunoni, Mutanti florem mundi cunctumque decorem Deserto vili, quod regno charius illi Hac fuit in vita. Jam cessant plurima scripta: Debita doctori reddantur vota Brunoni, Atque suis cunctis nostris quoque reddite functis, Christi veraces famuli justique sequaces, Qui charam fortis ererum colitis modo Turris; Quae vos, ut vestrum, perducet ad astra Magistrum.
 
 
-[0568A] {#pl.152.0568a}
+[568A] {#pl.152.568a}
 Notum sit vobis, charissimi, nos Reomenses fratres vestri memoriam Patroni in missis et orationibus triginta egisse diebus, ipsiusque nomen cum nostrorum nominibus fratrum, sicut decet, scripsisse.
 
 ### Lamberti abbatis Pultariensis .
 Lamberti abbatis Pultariensis 62 .
 
 
-[0568B] {#pl.152.0568b}
+[568B] {#pl.152.568b}
 45. Ego frater Lambertus, Pultariensis monasterii ex necessitate apostolicae obedientiae servus et procurator exiguus, hujus eximii magistri Brunonis in litteralis doctrinae scientia a primordio meae conversationis de saeculo in eruditione catholicae conversationis et verae religionis discipulus, ejusdem piissimi Patris nostri et informatoris memoriam in septenariis et tricenariis officiis et anniversaria die sui obitus, cum canticis spiritualibus, et pauperum refocillatione quotannis recolenda, cum commissis mihi filiis et fratribus procurare et devote prosequi non fatigabimur, et quos poterimus, ad orandum pro eo excitabimus 63 .
 
 ### S. Petri Aremarensis coenobii .
@@ -312,21 +311,21 @@ S. Petri Aremarensis coenobii 64 .
 ### S. Petri Trecorum .
 
 
-[0568C] {#pl.152.0568c}
+[568C] {#pl.152.568c}
 S. Petri Trecorum 65 .
 47. Ut titulus dicit, mundi tentamina vicit Bruno vir sapiens, jussa Dei faciens. Sprevit opes multas, sibi nec fuit ulla facultas, Sed quidquid potuit, fratris exhibuit. Fugit ab hac vita, monachus fit et hinc eremita; Dum sic abstinuit, regna poli meruit. Sed quia jure pari decet hoc pro fratre precari, Poscimus ut requies sit tibi quaeque dies.
 
 ### S. Petri insulae Germanicae .
 
 
-[0569A] {#pl.152.0569a}
+[569A] {#pl.152.569a}
 S. Petri insulae Germanicae 66 .
 48. Mortua, mors, utinam ve carcere clausa fuisses, Nec tantum mundo Doctorem subripuisses, Pro quo nos petimus Christum, fontem bonitatis, Ut det Brunoni munus solitae pietatis. Christe, Patris Verbum, regnum concede supernum Brunoni famulo, qui se tibi pectore puro Vivens conjunxit mundanaque gaudia sprevit. Vos igitur, fratres, eremitica claustra colentes, Quod nos pro vestris facimus, nunc reddito nostris, Subtracti leto potiantur quo paradiso.
 
 ### S. Stephani Catalmiensis ecclesiae .
 
 
-[0569B] {#pl.152.0569b}
+[569B] {#pl.152.569b}
 S. Stephani Catalmiensis ecclesiae 67 .
 49. Commisit protoplastus homo, cur postera proles Patris facta luens tendat in interitum? Omnes intereunt, sed non omnes cruciantur. Mors venit injustis, vita salusque bonis. Hic igitur Bruno, vir sanctae religionis, Mundum contemnens, coelica promeruit. Nos ergo Dominum devota mente precamur, Ut qui justus erat justificetur adhuc.
 
@@ -337,7 +336,7 @@ S. Petri coenobii de Monte 68 .
 ### S. Basoli .
 
 
-[0569C] {#pl.152.0569c}
+[569C] {#pl.152.569c}
 S. Basoli 69 .
 51. Bruno polum subeat, quem strenua vita venustat, Quod merito fidei gloria crescat ei.
 
@@ -348,28 +347,28 @@ S. Mariae Remensis metropolis.
 ### Alius ejusdem ecclesiae.
 
 
-[0570A] {#pl.152.0570a}
+[570A] {#pl.152.570a}
 Alius ejusdem ecclesiae.
 53. Ut servire Joseph dominae contempsit amori, Et fugit amplexus incestos mente virili, Sic contempta jacet, Bruno, tibi gloria mundi. Amplecti dum te cuperet tibi brachia tendens Multas mundus opes multos obtendit amores; Tuque fuga lapsus, pompali veste rejecta, Amplectens eremum vestiris sorte beata. Hunc tantum talem coelestibus esse sodalem Credimus, hunc rogitat fratrum devotio tota, Ut Domino pro se dignetur fundere vota: Pars tamen interior si traxerit ab exteriore Quid sordis, Deus, hoc pietatis dilue rore.
 
 ### Item alius ejusdem.
 
 
-[0570B] {#pl.152.0570b}
+[570B] {#pl.152.570b}
 Item alius ejusdem.
 54. Judicis examen venturi Bruno pavescens Mundanas contempsit opes eremumque petivit 71 Atque suavis ibi fructus emisit odoris, Ad Christum revocans quos gloria vana fefellit. Nocte dieque Dei praeceptis invigilabat Omnibus exemplar, eremi quos vita decorat. O quam felici meriti mercede fruuntur, Qui socii turmis coelestibus efficiuntur, Lucis et inveniunt loca, quae sunt nescia pestis, In quibus aeternis celebrantur gaudia festis, Ad quae suspirans hic dissolvi cupiebat, Posset ut in Christo sic conregnare beatis! Denique finito certamine carne solutus Optatisque fruens conscendit ad aethera liber. Verum si quid ei terrenae sortis [sordis] adhaesit, Quatenus ad tumulum [cumulum] mercedis nil sibi desit, Pulsemus Dominum precibus, quem cuncta verentur, Nulla quod inferni tormenta sibi dominentur.
 
 ### Alius iterum ejusdem.
 
 
-[0571A] {#pl.152.0571a}
+[571A] {#pl.152.571a}
 Alius iterum ejusdem.
 55. Iste vir Eliae par Baptistaeque Johanni, Hic eremi cultor fuit et bonitatis amator, Hic Abrahae similis pius exstitit atque fidelis; Iste velut Petrus Domini mandata secutus Omnia contempsit et Christo pauper adhaesit; Maluit hic Christo pauper, quam vivere mundo Dives, sicque Dei plene praecepta peregit. Sed quia, quae mundi sunt, mors rapit omnia secum, Mundo sublatum junxit coelestibus istum. Nos vero Domini deposcamus pietatem, Ut tanto Patri mundani si quid adhaesit Pulveris, abstergat Deus illud fons pietatis.
 
 ### Adhuc alius ejusdem.
 
 
-[0571B] {#pl.152.0571b}
+[571B] {#pl.152.571b}
 Adhuc alius ejusdem.
 56. Quem tenerum docuit mater Remensis alumnum 72 , Propositi tenuisse fidem laetata Brunonem, Migrantem ad Dominum lacrymis precibusque salutat.
 
@@ -384,14 +383,14 @@ S. Petri coenobii puellarum 74 .
 ### S. Symphoriani martyris in urbe Remensi .
 
 
-[0571C] {#pl.152.0571c}
+[571C] {#pl.152.571c}
 S. Symphoriani martyris in urbe Remensi 75 .
 59. Si quid lugere de morte juvetque dolere, Tunc nos tristemur, super hoc quoque Patre fleamus; Sed quia nec luctus nec clamor ad aethera ductus Quemquam de morte valet ad vitam revocare, Oremus Christum, pro nobis in cruce fixum, Coelesti vita potiatur ut hic eremita. Scribimus haec vobis et idem, petimus, date nobis.
 
 ### Ecclesiae SS. Trinitatis .
 
 
-[0572A] {#pl.152.0572a}
+[572A] {#pl.152.572a}
 Ecclesiae SS. Trinitatis 76 .
 60. Ut petitis, fratres, a nobis, sic faciemus; Sed Bruno cum Christo regnat, sicut reputamus, Quem cruce praelata sectatus hic est eremita, Illecebris mundi constanti mente repulsis.
 
@@ -402,14 +401,14 @@ S. Dionysii Remensis 77 .
 ### S. Remigii Francorum apostoli.
 
 
-[0572B] {#pl.152.0572b}
+[572B] {#pl.152.572b}
 S. Remigii Francorum apostoli. 79
 62 Ne doleatis, oves, Pastoris funere flentes; Nam non est flendus, fuerat cui vivere Christus Atque mori lucrum superando daemonis astum, Hic Pater eximius, nobis merito venerandus; Nec solum nobis, sed quos sol flammeus urit. Quem fovet ipse Deus, quem jam retinet paradisus In requie pacis, cur talem, quaeso, doletis? Raptus enim mundo donatur vivere coelo, Et vivit vere, studuit quia vivere juste. Conregnare tibi, Deus, annue, quaesumus, illi Aeterna requie dans tecum perpetuari.
 
 ### S. Nicasii Remorum archiepiscopi .
 
 
-[0572C] {#pl.152.0572c}
+[572C] {#pl.152.572c}
 S. Nicasii Remorum archiepiscopi 80 .
 63. Deus, fidelium lumen et animarum, animam hujus viri catholici ab omni solvat vinculo delictorum.
 
@@ -420,14 +419,14 @@ SS. Martyrum Timothei et Apollinaris 81 .
 ### S. Bartholomaei apostoli in monte Or .
 
 
-[0573A] {#pl.152.0573a}
+[573A] {#pl.152.573a}
 S. Bartholomaei apostoli in monte Or 82 .
 65. Orbis amarescens claudescit pondere mortis, Et trahit ad speciem humanae per devia sortis, Mergit et exsilio propriorum quaeque tabescens. Unde tumescis, homo miser, hac aetate senescens? Fonte Caribdineo mergeris ad ultima finis, Ac cinis in cineres solveris, ut umbra lucernis. Est labor ejus amor et inextricabilis error, Defectu cujus animam complectitur horror, Postquam nudata fuerit de carcere carnis Vel Satanae ducibus, heu! circumsepta catervis. Quod metuens animosus in hoc discrimine Bruno Servitio penetrat eremum certaminis uno; Linquit opes mundique decus, ne gloria poena Fiat in interitum, sed currens nectare vena Dulcescat fluctus animi cordisque tenorem In se constringens scelerum constringat amorem Per cursus varios operum virtute bonorum, Mortificando caput mortis cum jure malorum. Quapropter meruit consortia Coelicolarum Liber ab hoste stygis aut rerum tartarearum, Et sociatur ei per quem reparabitur orbis, Quam longus meta tam purus denique morbis, Quo requiescat amen misera de morte resurgens Nec laedat serpens foeda prurigine turgens.
 
 ### SECTIO III.
 
 
-[0573C] {#pl.152.0573c}
+[573C] {#pl.152.573c}
 SECTIO III.
 
 ### Titulus S. Mariae Laudunensis .
@@ -437,7 +436,7 @@ Titulus S. Mariae Laudunensis 83 .
 ### Alius ejusdem.
 
 
-[0574A] {#pl.152.0574a}
+[574A] {#pl.152.574a}
 Alius ejusdem.
 67. Gaudens doctorem; quem Francia, Bruno, recepit, Clauderis in terra Calabrinus nunc eremita; Quod clamant omnes, ut tibi sit requies.
 
@@ -448,14 +447,14 @@ Monialium S. Joannis Baptistae 85 .
 ### S. Nicolai de Saltu Vedocii .
 
 
-[0574B] {#pl.152.0574b}
+[574B] {#pl.152.574b}
 S. Nicolai de Saltu Vedocii 86 .
 69. Haud doleat quisquam, morti succumbere quemquam, Cum vivat potius. Qui corporis enecat aestus, Hic in perpetuum jus mortis vitat acerbum; Et tibi det jugem cum Sanctis, Bruno, quietem.
 
 ### B. Mariae Noniandi .
 
 
-[0574C] {#pl.152.0574c}
+[574C] {#pl.152.574c}
 B. Mariae Noniandi 87 .
 70. Egregius Bruno non est laudandus in uno, Qui docuit clerum, pater exstitit et monachorum, Atque Deo charus per claros splenduit actus, Omnibus hic nobis sit semper commemorandus, Ipsius ut statum capiat Deus immaculatum, Missis et psalmis societur civibus almis.
 
@@ -466,28 +465,28 @@ Alius ejusdem.
 ### Ecclesiae Suessionensis.
 
 
-[0575A] {#pl.152.0575a}
+[575A] {#pl.152.575a}
 Ecclesiae Suessionensis.
 72. Suessorum mater ecclesia 88 fratribus dilectissimis, et Deo charis consistentibus in eremo, quae dicitur Turris, conversationem supernam habere semper per Christum. Piissimi ac Deo dilecti Patris, vere venerabilis Brunonis, cognito sancto ac glorioso decessu, dulciter super tali, tantoque viro commoti fuimus; Officium autem ejus felici animae fidelium more impendimus, et ad ejus beatam memoriam anniversarie recolendam diem quo carnis carcere egressus est, quomodo a vobis denuntiatam accepimus sanctam ejus resolutionem, in nostra matricula scripsimus, orantes, et deprecantes, ut ejus sanctissimis vestrisque precibus adjuvemur tam vivi quam defuncti. Amen.
 
 ### SS. Medardi et Sebastiani Suessione .
 
 
-[0575B] {#pl.152.0575b}
+[575B] {#pl.152.575b}
 SS. Medardi et Sebastiani Suessione 89 .
 73. Plebs pia Medardi, regalis et inclyta Sancti, Flentibus et moestis solamina grata salutis. Qui gemitis functum, functi deponite luctum, Nil juvat exstinctum deflere, dolere sepultum. Sed potius voto prosint libamina sancta. Haec tribuantur ei, quicunque pericula mortis Pertimet, horrescit, pereuntibus omnibus orbis Continuis precibus succurrat, et auxilietur. Dum petit et rogitat, pro se quoque quisque laborat. Cum Moyses orat, superat plebs Israelita, Dum cessat votis, cadit illico, vincit et hostis. Nos simul oremus, nec cesset spiritus ullus. Vota juvant hominem, dum vivit et exit ad horam. Quae perimit vitam, tulit improba mors eremitam, Quae nocet et laedit justum, satis impia laedit. Haec tam crudelis necat insatiata Caribdis, Quos vovet omniparens nullum miserata dolores, Salvet ab hac hominem, qui pertulit in cruce mortem, Et vitam tribuat, quam non Proserpina rumpat.
 
 ### S. Mariae Blesensis .
 
 
-[0575C] {#pl.152.0575c}
+[575C] {#pl.152.575c}
 S. Mariae Blesensis 90 .
 74. Bruno, vir egregiae probitatis, gemma sophiae, Cujus honestatis sit praesens chartula testis. Pacis habet fidem coeli translatus ad aedem. Ergo laudemus Dominum, veneremur, amemus, Per quem servorum decoratur vita suorum.
 
 ### Alius ejusdem.
 
 
-[0576A] {#pl.152.0576a}
+[576A] {#pl.152.576a}
 Alius ejusdem.
 75. Usus eras eremo liquisti terrea, Bruno, Nec mors morte tua annuit penitus tua jura. Solvitur in cineres corpis, fit coelicus haeres.
 
@@ -502,12 +501,12 @@ S. Mariae Bernaci 92 .
 ### S. Crucis Aurelianensis .
 
 
-[0576B] {#pl.152.0576b}
+[576B] {#pl.152.576b}
 S. Crucis Aurelianensis 93 .
 78. Summum Bruno decus et gloria temporis hujus, Carne jaces, sed parte manes meliore superstes, Et justi recipis nunc praemia grata laboris, Praeclaris merito doctoribus associatus. Vivens in Christo nostri, vir sancte, memento Doctrinaeque tuae, quae toto fulget in orbe, Christo funde preces, mereamur ut esse sequaces, Quique Deum pro te fraterno more rogamus, Bruno, tuis semper precibus, vir sancte, juvemur.
 
 
-[0576C] {#pl.152.0576c}
+[576C] {#pl.152.576c}
 Vos quoque, sanctissimi fratres, qui tantum ac talem patronum ad coelos praemisistis, omni humanae compassionis dolore postposito, gaudete et exsultate in Domino, dignosque tanto Patre vos fuisse moribus ostendite, ut, ipso pro nobis intercedente, dignetur vobis Dominus, si non scientia parem, honesta saltem vita consimilem Patrem providere. Valete.
 
 ### Abbatis S. Joannis Suessionensis coenobii .
@@ -517,28 +516,28 @@ Abbatis S. Joannis Suessionensis coenobii 94 .
 ### S. Symphoriani martyris Belvacensis .
 
 
-[0577B] {#pl.152.0577b}
+[577B] {#pl.152.577b}
 S. Symphoriani martyris Belvacensis 95 .
 80. Abbatem sanctum narrant hunc scripta fuisse, Commissumque gregem virtutis iter docuisse; Ergo si vixit rotulus 96 testatur ut iste, Te sibi perpetuam requiem petimus dare, Christe.
 
 ### S. Quintini Belvacensis .
 
 
-[0577C] {#pl.152.0577c}
+[577C] {#pl.152.577c}
 S. Quintini Belvacensis 97 .
 81. Humilis congregatio sancti Quintini Belvacensis, sperans, patrocinio reverendi Patris sui Brunonis apud Deum se adjuvari, obedienter ei tricesimum 98 ascribit et cum fratribus suis memoriam ipsius vestrumque omnium amodo tenebit. Raptus ab hac vita Christum sitiens eremita, Ne mala mutarent sanctam praesentia vitam, Quidquid proposuit vivens, moriendo probavit, Proderit Ecclesiae fidei vestigia nosse. Quidam frater de praefata Ecclesia, Gauherius nomine, sanctae recordationis viro, quem multum diligebat et solum nostris temporibus mundo renuntiasse, praedicabat, tricesimum faciet et quandiu vixerit, inter familiares suos in memoria diligenter habebit.
 
 ### S. Luciani Belvagorum apostoli .
 
 
-[0578A] {#pl.152.0578a}
+[578A] {#pl.152.578a}
 S. Luciani Belvagorum apostoli 99 .
 82. Dux eremitarum, lux corruit ecclesiarum, Hunc eremus plorat, quem quisque fidelis honorat. Est etenim dignus, quoniam fuit ipse benignus. Nam mundum sprevit mundanaque cuncta reliquit, Exercens vitam de se faciens eremitam. Verus in aethereis eremita sit ipse choreis, Vivens cum nostris hic fratribus attitulatis 100 .
 
 ### S. Fusciani de Sylva .
 
 
-[0578B] {#pl.152.0578b}
+[578B] {#pl.152.578b}
 S. Fusciani de Sylva 101 .
 83. Bruno, vir excellens, probus et vitiosa repellens. Discipulus Christi, vita testante, fuisti, Vita, quies, sine nocte dies, reparatio mira, Ipso dante tibi, pateant ad gaudia vera.
 
@@ -549,7 +548,7 @@ S. Petri Corbeiae 102 .
 ### S. Quintini Vermandensis .
 
 
-[0578C] {#pl.152.0578c}
+[578C] {#pl.152.578c}
 S. Quintini Vermandensis 103 .
 85. Dum moritur Bruno, moritur, quod traxit ab uno, Stat meritum cujus, quia vivit spiritus ejus. Vita beatorum, spes atque corona piorum, Ipsum sydereis societ super astra choreis.
 
@@ -560,14 +559,14 @@ S. Petri Lehunensis ecclesiae 104 .
 ### S. Fursei Peronae .
 
 
-[0579A] {#pl.152.0579a}
+[579A] {#pl.152.579a}
 S. Fursei Peronae 105 .
 87. Hic vir virtutis, virtutibus inde secutis, Per meriti florem capiat sine fine decorem. Ipse Deus, quo quaeque reguntur et omnia constant, Bruno, tuo donet gaudia spiritui, Terra licet tua membra tegat carnalia vilis, Spiritus in coeli transeat alta tuus. Bruno pius pastor, vitam ducens eremitae, Attribuente Deo, mereatur gaudia vitae.
 
 ### B. Mariae Alrenensis ecclesiae .
 
 
-[0579B] {#pl.152.0579b}
+[579B] {#pl.152.579b}
 B. Mariae Alrenensis ecclesiae 106 .
 88. Sancte Bruno, venerande Pater, veneranda propago, Coelica jussa tenens, vivas coelestis imago.
 
@@ -579,14 +578,14 @@ Notificamus igitur vobis, fratres charissimi, prout flagitastis, nos huic Eccles
 ### S. Salvatoris Aquiciensis coenobii .
 
 
-[0579C] {#pl.152.0579c}
+[579C] {#pl.152.579c}
 S. Salvatoris Aquiciensis coenobii 109 .
 90. Ego Aimericus, hujus praetitulati coenobii abbas, animae inclyti et famosi magistri Brunonis precibus, licet exiguis, aeternam ab aeterno et pio Salvatore requiem imploro et diem obitus ipsius Brunonis in Calendario notavi.
 
 ### Coenobii Marcemensis .
 
 
-[0580A] {#pl.152.0580a}
+[580A] {#pl.152.580a}
 Coenobii Marcemensis 110 .
 91. Excessit tandem, defuncto corpore pridem, Excedens animo famosus carmine Bruno, Qui tulit exilium vivens in corpore mundum. Hinc se submovit, eremita bonus latitavit; Sed bene sic latitat, operum dum luce coruscat. Delectatur ibi cernendae spe Deitatis, Qua nunc perpetuo coelis fruitur penetratis.
 
@@ -597,14 +596,14 @@ S. Amandi Elnonensis ecclesiae 111 .
 ### S. Petri Islensis ecclesiae .
 
 
-[0580B] {#pl.152.0580b}
+[580B] {#pl.152.580b}
 S. Petri Islensis ecclesiae 112 .
 93. Vera fides Christi laxat peccamina mundi, Cujus facta caro ligno crucis hostia Patri. Quod qui corde bono credens votis imitatur, Ipsius vitae consortia laeta meretur; Cujus Bruno Pater concivis ut efficiatur, Judicis ad thronum devotio digna feratur; Prosit defunctis oratio mutua nostris.
 
 ### S. Mariae Mecinensis ecclesiae .
 
 
-[0580C] {#pl.152.0580c}
+[580C] {#pl.152.580c}
 S. Mariae Mecinensis ecclesiae 113 .
 94. Commemorande Pater Bruno, Christi pia Mater Dignetur Natum pro nobis in cruce passum Poscere, coelestis donet tibi proemia regni; Quo tecum fratres nostri sint atque sorores.
 
@@ -615,21 +614,21 @@ S. Mariae Formosellensis ecclesiae 114 .
 ### S. Donatiani Brugensis ecclesiae .
 
 
-[0581A] {#pl.152.0581a}
+[581A] {#pl.152.581a}
 S. Donatiani Brugensis ecclesiae 115 .
 96. Hic cultor veri, dum vixit, gloria cleri, Carne resolutus habeat nunc gaudia tutus. Quae petitis vestris, fratres, impendite nostris Et qui lector ades, dic Sit ei requies.
 
 ### S. Nicolai Meltensis ecclesiae .
 
 
-[0581B] {#pl.152.0581b}
+[581B] {#pl.152.581b}
 S. Nicolai Meltensis ecclesiae 116 .
 97. Mors breve nomen habet, sed nomine dura sub ipso Sors latet, et sors, quae non breve jus habeat. Calcat opes et sceptra quatit, cathedrasque supinat, Nemoque novit ubi, quando vel unde venit. Sensus, honor, meritum, species, vis, res, genus, aetas, Omnia vanescunt mortis in articulo. Haec cum cuncta forent tibi, Bruno 117 , pridie Nonas Octobris tamen es mortuus ipse modo. Magne Pater, qui cuncta potes, cui competit uni Interiora viri cernere funditus, et Parcere peccatis, dare post obitum medicinam, Parce viro tanti, sisque medela sibi.
 
 ### SECTIO IV.
 
 
-[0581C] {#pl.152.0581c}
+[581C] {#pl.152.581c}
 SECTIO IV.
 
 ### Titulus S. Petri Pictavis .
@@ -639,14 +638,14 @@ Titulus S. Petri Pictavis 118 .
 ### B. Mariae Pictavis .
 
 
-[0582A] {#pl.152.0582a}
+[582A] {#pl.152.582a}
 B. Mariae Pictavis 120 .
 99. Vivis et in coelis gaudes, eremita fidelis, Quem felix esse sequitur, fugit omne necesse. O Patrem sanctum, pro quo scelus est dare planctum, Cujus gaudere nequit ulla lues abolere; Vivere cui Deus est, cui lux, cui vera salus est! Euge, Dei verna frueris mercede superna. Accipis inventum modico sudore talentum, Quod prudens Domino solvisti foenore bino. Pro meritis tantis tibi clamant verba Tonantis Utere, serve bone, mecum summa regione.
 
 ### S. Hilarii Pictavis .
 
 
-[0582B] {#pl.152.0582b}
+[582B] {#pl.152.582b}
 S. Hilarii Pictavis 121 .
 100. Brunonis vitae seriem spectent eremitae, Mundum florentem, mundanos decipientem Qui dum conspiceret, sed mundi labe careret, Dum sibi vilescit, dum foetida gaudia nescit, Inhaerens Christo seclo discessit ab isto. Hac caruit vita Bruno, felix eremita, Est Dominum nactus, cum dictis consonet actus. Non igitur flemus quem sic migrasse videmus.
 
@@ -657,14 +656,14 @@ Alius ejusdem.
 ### S. Radegundis Pictavis .
 
 
-[0582C] {#pl.152.0582c}
+[582C] {#pl.152.582c}
 S. Radegundis Pictavis 122 .
 102. Rex immense Deus, qui verbo cuncta creasti, Qui sanctis requiem coelestia regna parasti, Quique tuos ducis ad coelica gaudia lucis, Fac hunc gaudere cum sanctis sede polorum, Qua gaudet vere coetus sine fine bonorum.
 
 ### B. Mariae ac S. Cypriani martyris .
 
 
-[0583A] {#pl.152.0583a}
+[583A] {#pl.152.583a}
 B. Mariae ac S. Cypriani martyris 123 .
 103. Omnis imago boni sis clemens, Christe, Brunoni; Hic eremita fuit, unde tibi placuit. Quae post oblitus cupiens hoc visere littus, Te non per speciem, sed videt ad faciem.
 
@@ -675,7 +674,7 @@ S. Joannis evangelistae Pictavis 124 .
 ### S. Petri Virsionensis coenobii .
 
 
-[0583B] {#pl.152.0583b}
+[583B] {#pl.152.583b}
 S. Petri Virsionensis coenobii 125 .
 105. Turrinis monachis sit pax per saecula cunctis. Dum Phoebus radios, per cosmum tendere fulvos Inciperet, bajulus vester, pro funere Patris Deflens, huc venit, quem mors inimica peremit, Cujus non pro anima celebravimus ordine vota, Ut mos Ecclesiae sanctae cognoscitur esse, Ipsiusque animam Christo commisimus almam. Nam donec vixit, Domino servire cupivit, Moribus instructus, divino lumine fultus, Fratribus atque Deo mansit dilectus in aevo.
 
@@ -686,14 +685,14 @@ S. Martini pleni pedis 126 .
 ### S. Maximini Miciacensis coenobii .
 
 
-[0583C] {#pl.152.0583c}
+[583C] {#pl.152.583c}
 S. Maximini Miciacensis coenobii 127 .
 107. Doctus psalmista, clarissimus atque sophista, i. e. philosophus. Gallia quem mire sua deberet sepelire, Ut fertur Calabris nunc Bruno sepultus in agris, Hac functus vita, sub temporibus stabilita, Transeat ad vitam sine temporibus stabilitam.
 
 ### Alius ejusdem.
 
 
-[0584A] {#pl.152.0584a}
+[584A] {#pl.152.584a}
 Alius ejusdem.
 108. Bruno consurgat Regi, cui crimina purgat, Sanctorum Christo, eui mundo vixit in isto. Excessit vita monachus, sapiens eremita, Hinc clerus tristis moneatur versibus istis Proemia donantem Dominum rogitare tonantem, Ut det ei requiem, plebs pia dicat Amen.
 
@@ -704,7 +703,7 @@ S. Mariae Parisiorur 128
 ### S. Petri Resbacensis .
 
 
-[0584C] {#pl.152.0584c}
+[584C] {#pl.152.584c}
 S. Petri Resbacensis 129 .
 110. Temporibus nostris, finis dum proximat orbis, Exstitit in mundo proximus iste Deo; Nam dives fuerat, mores sapienter agebat, Contempsit cuncta, post pauper et est eremita Factus pro Domino, qui solus regnat in alto. Iste viam carnis tenuit: per saecula felix Sit pietate Dei, qui saecula morte redemit.
 
@@ -715,21 +714,21 @@ S. Petri Latunacensis 130 .
 ### S. Petri Neocastrensis .
 
 
-[0585B] {#pl.152.0585b}
+[585B] {#pl.152.585b}
 S. Petri Neocastrensis 131 .
 112. Hac vixit vita dum felix hic eremita, Dictus Bruno bonus, noster per cuncta patronus, Quo vixit pago, vivens permansit imago Verae justitiae, doctrinae, philosophiae, Exemplum cunctis qui dans ratione potitis Struxit structuram, quam novit non ruituram Aetheream sedem, per saecula cuncta manentem In summis coelis, ubi gaudet Bruno fidelis, Cujus mirantes vitam; mores imitantes Omnes oremus prece, qualicunque valemus, Hic ut tam dignus, tam verax tamque benignus Pro nobis toto fundens oracula voto, Quo gaudet laetus, coelesti culmine fretus Nos congaudere faciat secumque manere
 
 ### S. Trinitatis Falesiae .
 
 
-[0585C] {#pl.152.0585c}
+[585C] {#pl.152.585c}
 S. Trinitatis Falesiae 132 .
 113. Tanti doctoris fuerat de morte dolendum, Omnibus atque bonis noctesque diesque gemendum, Si possent luctus hominem revocare sepultum, Et lacrymae fructus facerent, non plangere stultum. Sed quia missarum lacrymis suffragia praestant Atque preces hominem justae super aethera gestant Hymnis et Psalmis, praecibus grex ergo fidelis Christi poscat opem, missis omnino querelis, Ut faciat coelis animam residere Brunonis, Ne populetur ovem, conservet ab ore praedonis.
 
 ### S. Gervasii ejusdem loci .
 
 
-[0586A] {#pl.152.0586a}
+[586A] {#pl.152.586a}
 S. Gervasii ejusdem loci 133 .
 114. Gallia multorum mater, nutrixque virorum, Isti quando pares es habitura mares? Iste tuus quondam doctrinae praebuit undam Gentibus et cleris: heu bona fama peris! Francigenae gentis nil confert littera, sentis, Hoc obeunte quidem, nunc habes inde fidem. Istius fossa Calaber tumulus tegit ossa. Vivere praestet ei gratia magna Dei.
 
@@ -740,14 +739,14 @@ S. Mariae Tornacensis 134 .
 ### S. Petri Blandinensis coenobii .
 
 
-[0586B] {#pl.152.0586b}
+[586B] {#pl.152.586b}
 S. Petri Blandinensis coenobii 136 .
 116. Est commune mori, mors nulli parcit honori. Mors est vita piis, poena diurna malis. Ibimus absque mora, sed qua nescimus in hora, Est quia vita brevis, fluxa, caduca, levis. Ecce, satis scimus, quod non evadere quimus, Et quis erit finis, vernis et inde cinis. Dum vixit, vita nituit satis hic Eremita, Mortuus ipse tamen pace quiescat: amen.
 
 ### S. Leodegarii martyris .
 
 
-[0586C] {#pl.152.0586c}
+[586C] {#pl.152.586c}
 S. Leodegarii martyris 137 .
 117. Poscitis auxilium, praebeat quod Christus in aevum. Brunoni petimus migranti corpore Summus Quatenus optati concedat munera regni.
 
@@ -758,7 +757,7 @@ S. Bavonis in Gandavo 138 .
 ### S. Mariae Connatrensis in Anglia .
 
 
-[0587A] {#pl.152.0587a}
+[587A] {#pl.152.587a}
 S. Mariae Connatrensis in Anglia 139 .
 119. Hunc pietate sua rex Christus in arce polorum Collocet, atque frui requie concedat eorum.
 
@@ -771,13 +770,13 @@ S. Pauli apost. Lundoniensis 141 .
 121. Tanti fama viri diffusa sub ultima mundi Excitat ardentes in digna precamina mentes, Et, licet, ut quimus, complere petita velimus, Vota probatorum passim promissa virorum Nos pro posse monent, Dominum memorare Brunonem, Decessumque sui missis celebrare quotannis.
 
 
-[0587B] {#pl.152.0587b}
+[587B] {#pl.152.587b}
 Archidiaconi Rengerius, Walterus, Quintilianus, Robertus, Durandusque scholasticus, Theobaldus, Arturus, caeterique omnes canonici ecclesiae sancti Pauli Lundoniensis salutamus fraternaque dilectione impertimus eremitas ecclesiae sanctae Dei genitricis Mariae Turris Calabriae, concedimusque ut petiistis, anniversarium fieri singulis annis reverendo magistro domino Brunoni servo Dei cunctisque fratribus coenobii vestri pridie Nonas Octobris; id concessimus publico consensu fratrum nostrorum nomenque ejus nominibus fratrum nostrorum ascripsimus in memoriam praedictae commemorationis.
 
 ### S. Petri Cassellensis ecclesiae .
 
 
-[0587C] {#pl.152.0587c}
+[587C] {#pl.152.587c}
 S. Petri Cassellensis ecclesiae 142 .
 122. Brunonis vermes carnem pascuntur inermes, Proh dolor! immensi vas sensus et bonitatis. Non tamen est inde, quod defleo; nam mihi constat, Illum sanctorum concivem, sed quia coetus Ipsius moeret privatus Patre benigno.
 
@@ -788,7 +787,7 @@ S. Mariae Atrebatensis sedis 143 .
 ### Alius ejusdem.
 
 
-[0588A] {#pl.152.0588a}
+[588A] {#pl.152.588a}
 Alius ejusdem.
 124. Rectae, Bruno, viae dux et fons philosophiae Non aliter docuit, vivere quam studuit. Dum bene vivendo fecit, quodcunque loquendo Vir bonus ostendit, coelitus emicuit. Unde sibi merces donetur gloria perpes Ac diuturna quies et sine nocte dies.
 
@@ -799,7 +798,7 @@ S. Vedasti Nobiliaci coenobii scholae 144 .
 ### Alius ejusdem.
 
 
-[0589A] {#pl.152.0589a}
+[589A] {#pl.152.589a}
 Alius ejusdem.
 126. Lumen et ordo viae ducentis ad alta sophiae Occidit, hinc cedens naturae Bruno recedens. Par pecudis brutae. Tibi, Bruno, magister acute, Viluit hic flore mundus, sterilique decore. Flos fuit in feno, viguit sub sole sereno, Dum tua cantaret, studio dum musa vacaret, Dum modo lactaret Remos, modo pane cibaret 145 . Hinc tamen, abjectis opibus studiisque rejectis, Clausus in obscuro frueris labamine duro, Nilque sequens Bruno varium, fundatus in uno, Sic Pater, o Bruno, capis unum captus ab uno 146 .
 
@@ -813,7 +812,7 @@ Titulus S. Mariae Morlivensis ecclesiae 147 .
 ### SS. Petri et Augustini Anglorum apostoli .
 
 
-[0589B] {#pl.152.0589b}
+[589B] {#pl.152.589b}
 SS. Petri et Augustini Anglorum apostoli 148 .
 128. Bruno pia vita coelo vivas eremita. Reddidimus vestris, reddantur debita nostris.
 
@@ -828,12 +827,12 @@ Alius ejusdem.
 ### S. Mariae Spalingae ecclesiae S. Nicolai Andegavensis .
 
 
-[0589C] {#pl.152.0589c}
+[589C] {#pl.152.589c}
 S. Mariae Spalingae ecclesiae S. Nicolai Andegavensis 150 .
 131. In mundo rutilat solis jubar et rutilando Transit et excedit sidera clara poli; Sic et Brunonis sapientia tanta refulsit, Inter Francorum sidera solus ut hic Esset cunctorum flos et fons philosophorum. Flos speciosus erat, fonsque profundus erat. Ex hoc manavit sapientia tanta per orbem, Ut quos imbueret, philosophos faceret. Splendor sermonis fuit et lux relligionis, Ejus relligio scitur ubique satis; Ejus doctrina sunt facti tot sapientes, Quos mea mens nescit et mea penna tacet; Ejus in exemplo sunt multi relligiosi Et sectatores discipulique crucis. Ipse crucem Christi tulit et sua cuncta reliquit, Seque negando sibi profuit ipse sibi. Dives, famosus, facundus et generosus In mundo nituit, sed sibi displicuit. Mundus et ipsius res et mundana potestas Non sibi chara fuit, omnibus abstinuit. Nullus amor vel honor nocuere Deum sitienti; Sed quaerendo Deum fuit [fugit] in exilium. Exsul erat patriae, loca praesidiumque Mariae Obtinuit, cujus filius ipse fuit. Felix exsul erat, quem virgo Maria recepit. Haec sibi refugium praestet et auxilium Fiat ei portus, cujus fuit integer ortus Filius aeternus, sit tibi certa salus.
 
 
-[0590B] {#pl.152.0590b}
+[590B] {#pl.152.590b}
 Religiosis fratribus in loco, qui Turris appellatur, Deo devote famulantibus Lambertus abbas et tota congregatio Sancti Nicolai salutem et dilectionem. Dolori vestro et desolationi charitatis visceribus compatientes dominoque Brunoni ex hoc mundo ad Patrem, ut credimus, transeunti congaudentes et triumphalis funeris debitum exsolventes justis petitionibus vestris et desideriis satis facimus, annuentes, ut illius depositio in Martyrologio nominibus fratrum nostrorum interscribatur et perpetua memoria recolatur.
 
 ### S. Mariae ecclesiae Lincolniensis .
@@ -843,14 +842,14 @@ S. Mariae ecclesiae Lincolniensis 151 .
 ### S. Mariae Eboracensis .
 
 
-[0591A] {#pl.152.0591a}
+[591A] {#pl.152.591a}
 S. Mariae Eboracensis 152 .
 133. Filius ecclesiae mortali carne solutus, Bruno vir sapiens, quod sua facta probant, Non est plorandus, quia nunquam jam ruiturus, Spes, amor atque fides, quod meruere, tenet.
 
 ### Alius ejusdem.
 
 
-[0591B] {#pl.152.0591b}
+[591B] {#pl.152.591b}
 Alius ejusdem.
 134. O si voce rei divini pompa trophaei Posset laudari, vel plene notificari! Sed quia deficeret, nisi se mea vox cohiberet Quod mihi velle datur, perfecte posse negatur. Sed tamen absque mora surgat mea per mare prora, Ut, si fas detur, Christum laudando precetur. Laus tibi, summe Pater, cui subditur inferus ater Laus tibi, laus, Christe, cui mundus subjacet iste Coelestis doni da praemia, quaeso, Brunoni Ut tibi, qui vixit, qui mundo se crucifixit, Vivat in aeternum nec mortis tangat avernum. Quod petitis vobis, impendite mutuo nobis.
 
@@ -861,14 +860,14 @@ S. Petri Eboracensis Angliae metropolis 153 .
 ### Alius ejusdem.
 
 
-[0591C] {#pl.152.0591c}
+[591C] {#pl.152.591c}
 Alius ejusdem.
 136. Fama prius nobis retulit, quam littera vestra, Non de morte quidem, sed bonitate viri. Gemma domus Domini Bruno fuit atque columna, Et fidei verus cultor apostolicae. Vera fides ejus, virtutibus aedificata, Aethereas aedes aedificavit ei. Gloria, divitiae, persona, scientia rerum Illi clara satis, sed pede pressit ea. Sunt quae dant homini post mortem vivere posse, Nec tamen haec possunt morte carere dare. Mors premit omne caput; quae si cui parcere posset, Certe Brunoni parcere debuerat Mors bona, mors felix, si mors est illa vocanda, Quam sequitur requies vitaque perpetua. Si quid ei terrena dedit contagio sordis (Nam sine peccato vivere nemo potest) Abluat illa Deus, qui trinus vivit et unus Et det ei requiem, dicat et omnis: Amen. Quod petitis vestris jam fecimus et faciemus, Et petimus, nostris ut faciatis idem.
 
 ### S. Joannis archiepiscopi Beverlacensis ecclesiae
 
 
-[0592A] {#pl.152.0592a}
+[592A] {#pl.152.592a}
 S. Joannis archiepiscopi Beverlacensis ecclesiae 154
 137. Bruno, quod sprevit vivens, in morte reliquit Nam mundum fugit mundanaque vilia dixit. Christo servivit, quare coelum penetravit. Ipsius tales transmittere sed quia fratres Chartam fecerunt, nostri domini voluerunt Pro famulo tanto postremo tempore functo Officium servis gratum persolvere cunctis.
 
@@ -879,7 +878,7 @@ Ricardi 155 .
 ### Alberti.
 
 
-[0592B] {#pl.152.0592b}
+[592B] {#pl.152.592b}
 Alberti.
 139. Det pietas Christi tibi, Bruno, quod meruisti Factus in hac vita monachus prius, hinc eremita 156 .
 
@@ -890,47 +889,47 @@ Turstani.
 ### Richardi.
 
 
-[0592C] {#pl.152.0592c}
+[592C] {#pl.152.592c}
 Richardi.
 141. Aeternam sedem nobis invidit et aedem Aeternae sedis factus prior exsul et aedis, Arboris illicitae dum gustum suggerit Evae Gustat, fit gustans mortalibus addita fatis, Porrexitque viro, casu simili ruituro. Immortalis erat, sicut Deitatis imago, Immortalis erat, costis educta virago; Sed mox post gustum mortales efficiuntur Dejectuque gravi paradiso dejiciuntur. Intravit mundum mors effera, subdidit illum Legibus illa suis, moritur, qui nascitur, omnis. Parcere non novit, sed nec tibi, Bruno, pepercit. Apposuit patribus, jam sit tibi vivere Christus Et raptum mundo te restituat paradiso.
 
 ### Wilhelmi.
 
 
-[0592D] {#pl.152.0592d}
+[592D] {#pl.152.592d}
 Wilhelmi.
 142. Carmina si possent tanto prodesse Patrono, Jam prodesset ei musa canora mei. Carmina cantasset titulo fruitura perenni, Mille modis tanto psalleret illa viro, Psalleret illa viro, studiosa mente manuque Linguaque magnificum magnificaret eum. Sed quia defuncto nil prosunt carmina laudis, Virtus summa Dei propitietur ei. Torruerat phoebus bis sex octoque diebus Libram, cum vita discessit ab hac eremita 157
 
 ### S. Petri Castrensis ecclesiae .
 
 
-[0593A] {#pl.152.0593a}
+[593A] {#pl.152.593a}
 S. Petri Castrensis ecclesiae 158 .
 143. Gloria justorum, solatia sola reorum Bruno fuit vivens parque dolor moriens. Totius cleri decus, exemplar quoque veri, Mors dolor! eripuit, dum Pater occubuit. Effectus monachus prius, hinc eremitaque rectus, Gratia summa Dei propitietur ei. Huc tendunt vota, quo propitiatio tota Sit fragili vitae sub brevitate sitae. Huic fuit Octobris immanibus edita probris Finis sexta dies, sit sibi jam requies.
 
 ### Alius ejusdem.
 
 
-[0593B] {#pl.152.0593b}
+[593B] {#pl.152.593b}
 Alius ejusdem.
 144. Personae titulus sub nomine praetitulatus Virginis et Matris, quam post Dominum colit o bis, Diversos luctus mundus sonat undique totus Ad multas mortes secum ducendo cohortes. Prosternit cunctos sacro baptismate lotos, Sicut demonstrat Brunonis clara lucerna. Is cum multorum laudetur voce virorum, Sit meritis morum spectabilis eximiorum, Lege tamen mortis sors hunc tulit impia portis. Flemus vobiscum, sed opus quid ad haec nisi Christum Poscere, quod requies sibi sit post funera perpes. Ut vestris functis dedimus, sic vos date nostris.
 
 ### S. Mariae et S. Aldelmi Malmesbenensis ecclesiae .
 
 
-[0593C] {#pl.152.0593c}
+[593C] {#pl.152.593c}
 S. Mariae et S. Aldelmi Malmesbenensis ecclesiae 159 .
 145. Hic bonus athleta, cujus celeberrima vita Istic narratur, laudabilis esse probatur. Nam si sic vixit, praesens ut chartula dixit, Et si munificus fuit et pius atque pudicus, Si sibimet parcus fuit, indiguis quoque largus, Si calcator opum, si spretor deliciarum, Si verbis cultus fuit et bene morigeratus, Est quid opus verbo, quid dicere plura laboro? Jam nunc tantorum coelum tenet arte bonorum, Nam sibi pro meritis est redditus astriger axis. Nunc igitur Bruno laetatur et haeret in uno, Unum suscepit Bruno, qui multa reliquit. Est tamen hoc solum cunctis praestantius unum. Si quam sit magnum, juvat hoc addiscere lucrum, Sat dicam breviter, paucisque docebo patenter. Suscepit Christum solamen dulce laborum, Quid prodest igitur, quod nos sibi versificamur? Sed puto, proficere, si dico: Deus, miserere. Ast quoniam nemo peccaminis est sine naevo, Si quod habet facinus, tu bone terge Deus.
 
 ### S. Mariae Rothomagensis ecclesiae .
 
 
-[0594A] {#pl.152.0594a}
+[594A] {#pl.152.594a}
 S. Mariae Rothomagensis ecclesiae 160 .
 146. Ecclesiae sanctae totius lugeat ordo, Humani generis flens irreparabile damnum Mundo decessit mundani victor honoris Bruno pater, sanctae fundator Relligionis, Cujus tanta piam vitam commendat honestas, Ut sit eum cuiquam non aequiparare potestas. Ipse fuit sapiens, vir nobilis, indole fulgens, Imbutus fonte totius philosophiae; In quo cum virtus probitatis viva niteret, Glorificos fasces, qua promeruisse valeret, Proculcator opum, cunctorum spretor honorum, Et mundi stultam pede contudit ambitionem Et studio sanctam fundavit Relligionem. Mundum declinans, mundi sublimia vitans Elegit potius privata degere vita. Sed quamvis humilis clarus meritis eremita, Cujus magnificae quoniam seriem pietatis Nemo referre valet, actusve piae bonitatis, His praetermissis, precibus nos invigilemus, Atque Patrem summum devota mente rogemus, Ut Pater eximius vitali luce fruatur Justus et agminibus justorum consocietur.
 
 
-[0594C] {#pl.152.0594c}
+[594C] {#pl.152.594c}
 Nos Rothomagenses metropolis ecclesiae canonici singulis annis venerabilis viri Brunonis anniversarium faciemus.
 
 ### S. Trinitatis Rothomagi .
@@ -944,14 +943,14 @@ S. Leodegarii 162 .
 ### S. Mariae Potileviensis .
 
 
-[0595A] {#pl.152.0595a}
+[595A] {#pl.152.595a}
 S. Mariae Potileviensis 164 .
 149. Exiit e mundo Vir, mundi spretor, ad illum, Qui mundum fecit quem sine fine videt; Et licet hic, tanquam tenebrosus, Bruno vocetur 165 , Est tamen et fama lucidus et meritis. Luce Dei fruitur, quia lucem respuit istam, Et pro deserto coelica regna colit. Vos igitur, fratres, pro laeto ne doleatis, Esse suos laetos laetus et ipse cupit. Si quid ei minus est, Deus illi compleat illud Et nostras vestris jungat ei precibus.
 
 ### SECTIO VI.
 
 
-[0595B] {#pl.152.0595b}
+[595B] {#pl.152.595b}
 SECTIO VI.
 
 ### Titulus S. Mariae Bajocensis ecclesiae
@@ -961,7 +960,7 @@ Titulus S. Mariae Bajocensis ecclesiae 166
 ### Versus scholares ejusdem urbis .
 
 
-[0596A] {#pl.152.0596a}
+[596A] {#pl.152.596a}
 Versus scholares ejusdem urbis 167 .
 151. Hic dolor, o Bruno, plus quam processit ab uno, Unde dolet, plangit, quam mors tua funditus angit! Non lacrymando parum communis turba scholarum Atque genu prono tali viduata Patrono Pro merito dando diffundit vota precando, Et Regem poscit, qui cuncta latentia noscit, Ut tibi det vitam, te suscipiens eremitam.
 
@@ -972,28 +971,28 @@ S. Georgii ejusdem urbis 168 .
 ### S. Stephani .
 
 
-[0596B] {#pl.152.0596b}
+[596B] {#pl.152.596b}
 S. Stephani 169 .
 153. Si vel per gemitum vel per lacrymas dare vitam Hic mundus posset, mundus utrumque daret, Ut sibi sublatum semel eliceret redivivum Brunonem, miseris spem, decus, auxilium; Qui sectans eremum, propriamque crucem bajulando Actu complevit, ore quod edocuit, Remigiumque tenens fidei spem fixit in astris, Et rate felici jam mare transiliit: Et quia non per se valet ullus posse beari, Hunc immensa Dei gratia justificet.
 
 ### S. Vigoris Cerasiaci coenobii .
 
 
-[0596C] {#pl.152.0596c}
+[596C] {#pl.152.596c}
 S. Vigoris Cerasiaci coenobii 170 .
 154. Humilis grex coenobii Cerasiensis beati Vigoris, praemonitus oraculo divino, pro anima religiosi ac Deo dilecti Brunonis generale officium 171 persolvit, orans ut ei parcat summa Dei pietas.
 
 ### S. Mariae Constantiensis ecclesiae .
 
 
-[0597A] {#pl.152.0597a}
+[597A] {#pl.152.597a}
 S. Mariae Constantiensis ecclesiae 172 .
 155. Christus doctorum doctor, fons atque bonorum, Donet Brunoni, quod meruere boni. Esse Deum verum sequitur non esse severum, Huic igitur placidus sit sine fine Deus. Nam genus humanum, confectum crimine vanum, Iste Pater docuit quam melius potuit, Christi mandatum pandens, dare munus amatum Servanti vitam dat quia perpetuam. Nec solum verbis, ut durus doctor, acerbis Perdocet, ast factis persequitur propriis. Perpetua vita cur non caret hic eremita, Est quoniam verus solus in orbe Deus. Quod petitis vestris, hoc Christus det quoque nostris, Insimul ut socii sint sine fine Dei.
 
 ### Versus scholares ejusdem .
 
 
-[0597B] {#pl.152.0597b}
+[597B] {#pl.152.597b}
 Versus scholares ejusdem 173 .
 156. Bruno multorum praeceptor grammaticorum Cunctis corporeum nuntiat interitum. Grammaticus, rhetor, dialecticus astrologusque Effugerent mortem, si fugienda foret. Sed quia mors nulla nequit auferri medicina, Semper quisque suum cogitet interitum.
 
@@ -1004,11 +1003,11 @@ S. Michaelis de periculo maris 174 .
 ### S. Petri Casalis .
 
 
-[0597C] {#pl.152.0597c}
+[597C] {#pl.152.597c}
 S. Petri Casalis 175 .
 
 
-[0598A] {#pl.152.0598a}
+[598A] {#pl.152.598a}
 158. Vita Brunonis, fides et opera si talis exstitit, ut dicit littera. Non est lugendus, cum sit Superis sociatus; Sed si, dum fragilis toleramus pondera carnis, Nullus compareat, qui sic sine crimine vivat, Ut caveat factis aut non delinquere verbis;
 Idcirco Christum deprecamur, ut, si in aliquo offendit iste Pater, dignetur indulgere.
 
@@ -1023,28 +1022,28 @@ S. Juliani Cenomanensis 178 .
 ### Alius ejusdem.
 
 
-[0598B] {#pl.152.0598b}
+[598B] {#pl.152.598b}
 Alius ejusdem.
 161. Vixit in Ecclesia firmissima Bruno columna, Occidit, unde decus Ecclesiae titubat. Mundalis luget, coelestis curia gaudet. Haec perdit, tantum suscipit illa Virum. Debita naturae solvit meliora secutus, Cui pro morte brevi vita perennis erit.
 
 ### Alius item ejusdem.
 
 
-[0598C] {#pl.152.0598c}
+[598C] {#pl.152.598c}
 Alius item ejusdem.
 162. Ad Superos Superum cultor sociusque recessit. Commendans terrae Bruno, quod ejus erat, Sarcinulasque leves et agentem Prothea mundum Despicit, aeternas pauper adeptus opes. Depositum interea cineri miscetur, idemque Sperat et exspectat proemia sorte pari. Suspicor, angelicas huic exsultare cohortes, Et coeli cives plaudere cive novo. Sexta dies Octobris erat, cum Bruno, secutus Naturam, Superos exoneratus adit.
 
 ### Alius adhuc ejusdem.
 
 
-[0599A] {#pl.152.0599a}
+[599A] {#pl.152.599a}
 Alius adhuc ejusdem.
 163. Iste superna petens sincera relligione, Regnat cum sanctis in coelesti regione. Iste laboravit, felix labor, unde vocavit Gloria sanctorum, merces miranda laborum Te, tibi se, Bruno, dans regnum Rege sub uno: Rege sub hoc dico, majestas cujus olympo Fulget et est Sanctis lux, gloria, vita perennis. Istius ergo decet nos commendare laborem Muneris aeterni decet et laudare datorem. Impetret et nobis nostrae devotio laudis, Munere divino regnemus Rege sub illo
 
 ### S. Vincentii Cenomanensis .
 
 
-[0599B] {#pl.152.0599b}
+[599B] {#pl.152.599b}
 S. Vincentii Cenomanensis 179 .
 164. Si posset lacrymis et planctu vita reduci, Cum gemitu magno et lacrymis planctuque protervo Totius florem mundi clerique decorem Tristis Brunonem lacrymarer luce carentem.
 
@@ -1055,42 +1054,42 @@ B. Juliani de prato 180 .
 ### S. Mauricii sedis Andegavensis .
 
 
-[0599C] {#pl.152.0599c}
+[599C] {#pl.152.599c}
 S. Mauricii sedis Andegavensis 181 .
 166. Gallia tristatur, Calaber populus lacrymatur. Doctoremque bonum gemit ista, flet illa patronum. Vitae praesentis haec laudat eum documentis, Ejus et eximia celebratur ubique sophia. Plusquam Maronis laudatur lingua Brunonis, Gloria Platonis vilescit laude Brunonis. Hic praecellebat doctoribus, hic faciebat Summos doctores, non instituendo minores. Doctor doctorum fuit hic, non clericulorum. Nam nec honestates verborum, nec gravitates Sumpsit Brunonis, nisi vir magnae rationis. Rectio prudentis superabat acumina mentis, Ut documentorum doctor satis exstitit horum. His plus perfectam voluit praeponere sectam, Nuntiat egregiam divina docendo sophiam, Primaque destruxit et tanquam frivola duxit, Dux prius erroris monstravit iter melioris Postea doctrinae 182 , quae gaudia dat sine fine. Sed nil mundana sapientia dat nisi vana. Haec facit elatos pompa, facit illa beatos. Factis complebat operando, quod ore docebat. Multos sermones faciebat per regiones Urbem transivit Romam, Calabrosque petivit. Hic abbas factus est tandem coelica nactus, Hinc gens illa gemit, quia patrem casus ademit, Cumque virum talem plorat tam spiritualem, Non mors pastoris, sed damnum causa doloris.
 
 ### S. Florentii Glamuensis coenobii .
 
 
-[0600B] {#pl.152.0600b}
+[600B] {#pl.152.600b}
 S. Florentii Glamuensis coenobii 183 .
 167. In variis membris corpus distinguitur illud, Cui caput est Christus, regnator catholicorum; In quo nos monachi, mediocria membra, locati Credimus excelsos in eo veros eremitas, De quorum numero te, Bruno magne, fatentes, Spretus honor mundi quod nobis testificatur, Et sanctae vitae finis bonus astipulatur, Cum tibi descriptas laudes omnino probemus Nosque tuis meritis fulciri posse putemus, Ut tamen orantum fratrum precibus faveamus, Effudisse preces pro te nos notificamus, Unde vicem nobis reddendam non dubitamus.
 
 ### S. Nicolai ejusdem urbis .
 
 
-[0600C] {#pl.152.0600c}
+[600C] {#pl.152.600c}
 S. Nicolai ejusdem urbis 184 .
 168. Necdum vester nostros lares rolliger 185 attigerat, cum Lambertus abbas noster jam eum susceperat et de tanto Patre dignos jam versus ascripserat, illud autem, quod promisit, libenter concedimus et augere jam promissis iterum promittimus 186 pro Brunone, quem jam cum Deo regnare credimus. Bruno fuit fons doctrinae, norma veri dogmatis, Aristotelis profunda superans et Socratis, Supergrediens Platonem sacri dono chrismatis. Vixit homo, plus quam homo pressus mole carnea, Vivens tamen pressit carnem, tendens ad aetherea, Spernens mundum moribundum ob regna coelestia. Vivat Bruno felix coelis cum supernis coetibus, Cernat Regem, cujus legem conservavit actibus; Vosque patres et confratres orate pro fratribus.
 
 ### S. Mariae Dolensis coenobii .
 
 
-[0601A] {#pl.152.0601a}
+[601A] {#pl.152.601a}
 S. Mariae Dolensis coenobii 187 .
 69. Prout vestra dignatur expetere sanctitas, et nos Dolensis coenobii fratres, fraternitatis vestrae desolationi compassi, pro beati Patris nostri ac magistri Brunonis 188 anima devotissimarum orationum suffragia mox, ut ejus audivimus obitum, omnipotenti Domino persolvere curavimus, ac praeter caetera missarum tricennalium 189 , necnon eleemosynarum suffragia annuae sibi missae beneficium, quod quotidie et, annuente Domino, persolvitur, paternae devovimus dilectionis affectu. Insuper et ejus memoriam nostrae scripto matriculae 190 commendamus, ut quotannis fraternae devotionis affectus ad commendandum eum omnipotenti Domino, ejus lecto nomine, excitetur.
 
 ### S. Michaelis eremi .
 
 
-[0601B] {#pl.152.0601b}
+[601B] {#pl.152.601b}
 S. Michaelis eremi 191 .
 170. Mors hominum saeva, quam nobis attulit Eva. Omnibus illa nocet, ut liber iste docet. Omnes illa terit, regnum super omnia quaerit. Justus Bruno fuit, ut liber hic docuit. Bruno fuit justus, simplex, humilisque, venustus, Mors tamen ut voluit, vivere non potuit; Et quia membra jacent, gemitus pro funere cessent, Pro gemitu quoniam nullus habet veniam. Nos ergo instemus Dominumque Deum rogitemus, Ante suam faciem, quod sibi det requiem.
 
 ### S. Mariae Lucionensis .
 
 
-[0602A] {#pl.152.0602a}
+[602A] {#pl.152.602a}
 S. Mariae Lucionensis 192 .
 171. Fratres, qui estis in vallem, quae dicitur Turris, notum sit omnibus vobis, quod pro domino Brunone agamus charitative septem vigilias 193 et septem missas, et panem et vinum, domino Reginaldo abbate 194 imperante.
 
@@ -1105,38 +1104,38 @@ S. Vincentii coenobii Noliensis 196 .
 ### Schola ejusdem .
 
 
-[0603A] {#pl.152.0603a}
+[603A] {#pl.152.603a}
 Schola ejusdem 199 .
 174. Lumen erat Bruno, dum vixit, Francigenarum, Lux cleri, fruitur nunc lumine coelicolarum. Est etenim tali condignus honore potiri, Qui vitam vita coelestem duxit in ista. Delirat plane, cor habet rationis inane, Quisquis testatur secus, aut aliud meditatur, Ut narrat, chartam nobis qui detulit istam. Si de terrena sibi quidquam faece cohaesit, Illud ab hoc tergat, qui mundi crimina purgat.
 
 ### Alius ejusdem.
 
 
-[0603B] {#pl.152.0603b}
+[603B] {#pl.152.603b}
 Alius ejusdem.
 175. Lux fuerat, mundo Bruno dum vixit in isto, Sed modo relucet, quia coeli sede relucet. Novit Psalterium 200 , sed nunc canit organa sursum. Edocuit multos, nunc cernit in aethera sanctos, Doctor doctorum nunc unus coelicolarum. In terris doctor, nunc Christo plaudet in alto Funde preces ergo pro nobis, inclyte Bruno, Et nos econtra nitemur reddere vota. Nam cupimus tecum cum Christo vivere sursum, Et decimo cuncti flagitamus in ordine poni.
 
 ### S. Pauli apostoli Cormaricensis .
 
 
-[0603C] {#pl.152.0603c}
+[603C] {#pl.152.603c}
 S. Pauli apostoli Cormaricensis 201 .
 176. Dominis et fratribus meis, Deo omnipotenti in monasterio Sanctae Mariae de eremo, quae Turris dicitur, servientibus, Mainardus uti mundo, frui Deo. Anno ab Incarnatione Domini nostri Jesu Christi millesimo centesimo secundo Kalendis Novembris suscepi rotulum istum 202 . Legi in eo, beatam, ut puto, animam suavissimi magistri mei Brunonis saeculi hujus vaporem transitorium perseverando in vera charitate efflavisse, pennisque virtutum coelestia regna subiisse. Gavisus utique super tanti viri glorioso fine, sed quia intentio indefessa mihi inerat ad eum in brevi pergere, eumque videre et audire, omnesque animi mei aestus in illum refundere, et vobiscum sub ejus ducatu sanctissimae Trinitati obedire, ultra quam dicere possim, de inopinato transitu ejus conturbatus sum, nec retinere potui habenas ultro profluentium lacrymarum. Mainardus, inquam, ego in Cormariensi monasterio monachorum plurimorum nomine, non opere, Prior 203 , Remorum civitatis oriundus fui, domini hujus Brunonis aliquot annis doctrinam audivi, Deoque volente, admodum profeci, profectusque mei grates domino Brunoni et si in hac vita reddere non potui, nunc saltem animae illius exhibere statui. Habebo itaque illum omnesque in Christo dilectores ejus in memoriali meo, quandiu spirare potero, universosque convictores meos, filios ac fratres spirituales ad idem opus pro posse meo provocabo, excitabo, promovebo, preces, oblationes, eleemosynas pro eo non aliter, nec minus, quam pro meipso offeram Deo, Trinitati, quandiu fuerit spiritus in naribus meis.
 
 ### S. Salvatoris mundi sanctique Gildasii conf. Dolensis .
 
 
-[0604B] {#pl.152.0604b}
+[604B] {#pl.152.604b}
 S. Salvatoris mundi sanctique Gildasii conf. Dolensis 204 .
 177. Quoniam pro omnibus, hominibus, quos sancta virgo mater Ecclesia per aquam et Spiritum sanctum per universa mundi climata ab omni errore et primo originali peccato emundans per dies regenerat, debet fideliter ad Dominum oratio fundi, maxime pro illis precum instantia orationumque perpes memoria debet ab omni catholico adhiberi, quorum adjutorio et beneficio credimus posse adjuvari. Quocirca, hujus excellentissimi viri Brunonis audita a Domino vocatione, tria officia in conventu pleniora statuimus peragere. Anima ejus requiescat in pace.
 
 ### S. Mariae Tropeiensis Ecclesiae .
 
 
-[0604C] {#pl.152.0604c}
+[604C] {#pl.152.604c}
 S. Mariae Tropeiensis Ecclesiae 205 .
 178. Unde Deo gratus fuit Bruno, inde beatus. Quem si laudarem, non hunc pro laude bearem. Reddo Deo grates, quod habebat tot bonitates, Quot possunt dici lingua sapientis amici. Inde cutis colli teritur prae pondere rolli, Rolligeri collum nequit ultra tollere rollum 206 , Quo tot cum tantis scribuntur et aula Tonantis. Et sol cum luna, stellarum cursus et una Lux, polus, aer, humus, mare, tartara, sulphura, fumus. Lividus, obscoenus foetensque putredine plenus; Quae plaga Plutonis procul est a sorte Brunonis. Ampla fuit charta, nunc parva videtur et arcta; Qua sors, qua fatum, qua scribitur omne creatum, Atque creatoris sine tempore tempus honoris. Cujus in hac vita vitae fuit hic eremita, Quam pius et mitis, simplex, sine agmine litis. Dicere si nossem, non est, quo scribere possem. Intus et a tergo jam pellis scribitur ergo. Ultra quid dicam? Jam nescio dicere quidquam. Sed tamen, ut crescat benedictio, dico quiescat. Pace dico datus, cum sit super astra locatus; Si tamen in fossa fiat caro pulvis et ossa, Non obiit, vivit, patriam redeundo petivit. Vivere, quae Bruno vivit, possimus in uno 207 .
 
 
-[152] {#pl.152.152}
+[152] {#pl.152.152.2}
 De modo quo, rationeque ob quam Titulos funebres seu datas ad epistolam encyclicam, qua S. Brunonis obitum quaquaversum nuntiarunt ejus discipuli, responsorias etiam hic edere visum sit, Consule commentarium praevium num. 24 et seq., ubi etiam invenies unde quid de hisce generatim sentiendum sit statuas. Lubinus in Brevi abbatiarum Italiae Notitia pag. 226 recenset ordinis S. Benedicti abbatiam, Titulo S. Salvatoris Montis Amiati insignitam atque in territorio et dioecesi Clusina Veteris Etruriae sitam, quam anno circiter 743, uti in Episcopis Clusinis tom. III Italiae sacrae Ughellus et post hunc Mabillonius tom. II Annalium Benedictinorum lib. XXII, num. 24 docet, Rachis seu Ratchisus, Longobardorum rex, fundavit; fuisse autem ex hac abbatia fratres, quorum nomine funebris hic Sancti Titulus signatur, mihi vix non indubitatum apparet, licet interim monasterium, cujus illi fuerunt, non Mons Amiatus, sed unius litterulae suppressione Mons Amatus hic appelletur. Id est officium, pro defunctis cani solitum, prout id hodieque vocatur. Vox haec catalogum hic significat, cui defunctos, pro quibus specialiter orare statuerant, monasteria ecclesiaeve solebant inscribere. Abbatia est Lucanae seu Lucensis in Italia dioecesis, Titulo S. Salvatoris nobilis saeculoque X fundata. Adi in abbatiarum Italiae Brevi Notitia pag. 134 Lubinum, qui tamen abbatiam illam seu monasterium, non Fisciclense, sed vel Fisceclense, vel Ficiscli, aut etiam Ficoclense appellari, ibidem docet. In epistola encyclica, obitus S. Brunonis nuntia, jam supra Titulis funebribus praemissa, petunt Calabrini ejus discipuli, ut, qui, hac accepta, universarium defuncti Patris sui diem essent acturi, ii, non rotulo, praefatam epistolam complectenti, sed chartae separatae sese seu suas ad eamdem responsorias inscribant: quare, cum facile factum esse queat, ut e duobus monasteriis, Fisciclensi nimirum et Montis Amati, utpote haud procul admodum invicem distantibus, unum proxime post alterum, qui epistolam encyclicam, obitus S. Brunonis nuntiam, circumtulit, adierit, anniversariumque Brunonis diem sese celebratura, eadem duo monasteria in suis ad hanc responsoriis seu Titulis funebribus promittant, puto hosce eo ordine, quo hic ponuntur, eidem chartae separatae fuisse inscriptos; quod etiam existimo quantum ad nonnullos alios, inter titulum proxime sequentem et Titulum quintum decimum interjectos, quibus expresse anniversariae Sancti lucis celebratio promittitur; qui enim dictam epistolam encyclicam circumtulit, ex Etruria, duo praefata monasteria, Fisciclense nimirum et Montis Amati, complectente, Lugdunum petiit; quare cum loca sacra, quorum Tituli isti sunt, haud multum a via quae ex Etruria Lugdunum ducit abducant, tunc ea omnia, idque eo ordine quo iidem hic subduntur, verosimillime adiit. Sunt qui velint Rangerium, cujus hic Titulus nomine insignitur, eum ipsum esse Rangerium qui, postquam Sanctus noster Rhegiensem, ad quem anno 1090 electus fuerat, archiepiscopatum recusasset, ad cathedram hanc, uti apud Ughellum tom. IX Italiae sacrae in archiepiscopis Rhegiensibus videre licet, fuit promotus; verum ms. de S. Brunone Tractatus, quem Carthusiani hujates mecum communicavere, auctor anonymus censet Rangerium, qui Titulum hunc scripsit, seque in hoc S. Brunonis discipulum vocat; esse potius illum Rangerium, qui, quemadmodum Ughellus tom. I Italiae sacrae in Episcopis Lucensibus docet, anno 1098 Lucensem cathedram occupabat, annoque 1112 excessit e vivis. Et vero cum inter duos Titulos, eidem chartae separatae (adi dicta ad not. praeced.) inscriptos, quorum altero a S. Fisciclensi dioecesis Lucensis monasterio, altero a S. Frigiani coenobio, in ipsa ex dicendis civitate Lucensi sito, anniversaria sancti commemoratio fuit promissa, Titulus Rangerii nomine notatus, quo factum pariter id fuit, medius hic ponatur, fuerit verosimiliter et hic eidem chartae separatae inscriptus; quod cum ita sit, Rangerius, qui eum scripsit, aut in dicta civitate Lucensi aut ab ea haud procul, cum id fecit, verosimiliter exstiterit, satque proinde probabilis laudati auctoris anonymi opinio potest videri, licet interim nullo modo pro certa queat haberi, quod nec ex ipso, de quo hic, Titulo, nec ex inscriptione, quam hic praefert, Rangerium, quem habet auctorem, episcopum exstitisse constet. Intra civitatis Lucensis muros, quemadmodum Lubinus in Abbatiarum Italiae brevi notitia pag. 192 docet, monasterium, saeculo sexto fundatum, concluditur, quod S. Frigidiani seu Frigiani appellatur: quin adeo hujus ipsius sit praesens funebris Sancti Titulus, dubitandum non apparet. Nescio an qui hunc Titulum scripserunt, anniversariam Sancti lucem sese acturos hac loquendi formula non promiserint. Ut ut sit, promissum equidem id fuisse videtur tam hoc, quam duobus adhuc aliis, rem pariter diserte non exprimentibus, funebribus Titulis, sexto nempe et nono, quorum alter monasterii S. Sepulcri, alter ecclesiae Segusiensis est; cum enim omnes tres pluribus Titulis, qui chartae separatae (vide dicta ad notam 258) fuere inscripti, interserantur, fuisse eos eidem chartae separatae pariter inscriptos, verosimile apparet; hoc ipso autem, quod chartae separatae fuerint inscripti, sese illi, qui eos scripserunt, anniversarium Sancti diem celebraturos, promisisse videnter ex iis quae in not. 258 dicta sunt. Id est, ecclesiae cathedralis. Adi Cangium in Glossario mediae et infimae Latinitatis ad vocabula Ecclesia Matrix. Adi notam 256. Cum ecclesiae cathedralis Placentinae Titulo proxime subdatur hic Titulus, monasterium S. Sepulcri, cujus nomen praefert, aliud indubie quemadmodum ex modo dictis ad litt. notas 258 et 271 facile colliges, non est, quam quae nomine illo insignitur, Placentina ordinis S. Benedicti abbatia, anno 1056 fundata, ut Lubinus in Abbatiarum Italia brevi Notitiae pag. 300 docet. Vide notam 261. Monasterii hujus notitiam nuspiam invenire quivi; id tamen inter Placentiam et Clusinum dioecesis Taurinensis coenobium, cujus Titulus proxime hic subjungitur, situm fuisse existimo ob ea quae supra dixi in not. 258. Lubinus in Abbatiarum Italiae brevi Notitia duas ordinis Benedictini abbatias, a Clusa nomen habentes, quarum altera S. Victori, altera S. Michaeli sacra est, pag. 104 recenset; quin autem harum posterior sit Clusinum hic memoratum monasterium, dubitandum non est, tum quod ea sola Sancto sit antiquior, tum quod Titulus subjectus hunc includat versiculum: Ut sibi det requiem, Michaele precante, perennem. Id est, quotidie. Id est, Officium triginta missarum, diebus totidem pro defunctis absolvendum. Adi Cangium in Glossario mediae et infimae Latinitatis ad vocabulum Tricenarium. Segusium, incolis Susa, urbs Italiae est in Pedemontio ad radices Alpium Cottiarum, quibus in Sabaudiam et Galliam est transitus. Cum urbs illa eo tempore quo Sanctus noster obiit, seu saeculi XII initio, praeter S. Justi abbatiae ecclesiam plures adhuc alias, quarum tamen nulla erat cathedralis, fuerit complexa, an et quaenam harum in particulari, et an non omnes potius simul hic designentur, definire non possum. Anne forsan abbatiae S. Justi ecclesia, quod illius abbas, ut in S. R. E. cardinalium, archiepiscoporum et Pedemontanae regionis chronologica Historia cap. 22 Franciscus Augustinus ab Ecclesia docet, episcopalia jura non pauca Segusii exerceret, Segusiensis ecclesia per excellentiam nominatur? Adi iterum notam 261. In geographica Delphinatus vicinarumque regionum tabula, historicis, quae anno 1711 Parisiis prodiere, monumentis praefixa, Segusio haud procul Lugdunum versus occurrit Ulcium pagus haud dubie, qui, in aliis Delphinatus geographicis tabulis eodem situ positus, nomine Gallico Oulx distinguitur. Fratres adeo, qui pagi illius ecclesiam, S. Laurentio sacram, administrabant, seu praeposituram incolebant, Titulum hunc (adi dicta ad notam 258) verosimillime scripserunt. Id est, ni fallar, Officium de defunctis, quod Vigilias vocant, una cum triginta missis. Vide not. 269. Carthusiae eremus scilicet, quam Sanctus, priusquam in Calabriam secesserit, inhabitavit, in dioecesi Gratianopolitana sita est. Diem nempe. Adi Cangium in Glossario mediae et infimae Latinitatis ad Vocabulum Trigesimum. Anniversarium sancti Patris sui diem sese acturos, sat aperte etiam hic promittunt religiosi eremi Carthusiae incolae. Cellula haec seu prioratus, a celeberrima Ordinis et Benedicti in Alvernia Casae-Dei abbatia dependens, Gratianopolitanae urbis parti, Lugdunum respicienti, ad dexteram Isarae fluvii ripam adjacet, quemadmodum disco e laudata ad lit. u Delphinatus Tabula geographica. In eadem Tabula geographica Gratianopolim inter et Lugdunum locus occurrit, Costa S. Andreae vocatus, qui proinde aut ipsa est, quae hic memoratur, cellula seu prioratus, a S. Rufi monasterio, prope Valentiam modo sito dependens, aut hunc certe, si adhuc subsistat, complectitur. Officium, quod olim Septenarium vocabant, quodque per septem dies continuos pro mortuis agebatur, hic promittitur. Adi Cangium in Glossario ad vocabulum Septenarius. Praebenda, ni fallar, hic significat eleemosynam, portione monachica, seu monasterii constantem; ut fratres, quorum hic Titulus est, per septem sese dies tantum cibi ac potus quantum interea ipsorum communitas esset sumptura, pauperibus esse daturos, etiam promisisse videantur. Adi Titulum XI. Olim extra Lugduni muros erat, modo ipsis inclusum est hoc ordinis Benedictini monasterium, ad confluentes Araris et Rhodani saeculo VI aut etiam citius exstructum. Consule Galliam Christianam auctam tom. IV, col. 233. Id est, Officium solemniori, quo potest, ritu pro defunctis celebratum. Adi in Glossarii Cangiani Supplemento Carpentierum ad vocabula Officium generale. In civitate Blesensi, quemadmodum Galliae Christianae auctae scriptores tom. VIII, col. 1388 docent, conspicitur canonicorum regularium, cui saeculo IX canonici saeculares serviere, abbatia, beata Maria Blesensis aut etiam Burgus-Medius appellata. Isthaec haud dubie per S. Mariam Blesensem hic designatur. Alludi videtur ad illud Lucae X, 42: Porro unum est necessarium. Maria optimam partem elegit. Cum monasterium, quod Climiacense vocetur, nuspiam inveniam, in modum quo scriptum est hoc nomen mendum irrepsisse puto, proque Climiacensis legendum Cluniacensis; ut hoc anno 910 conditum monasterium hic designetur. Id est, magistri, domini aut etiam prioris. Quid haec Tituli subjecti sibi velit inscriptio, haud satis intelligo. Cabilonensis seu Cabillonensis cathedralis ecclesia jam inde ab anno 541 S. Vincentii martyris, priori, quod habuerat, S. Stephani relicto, nomen accepit; ut alia haud dubie quam haec in isthac inscriptione non designetur. In civitate Belvensi, seu, ut modo communius scribitur, Bellovacensi, praeter ecclesiam cathedralem, S. Petro apostolorum principi sacram, sex sunt ecclesiae collegiatae, quarum una sanctissimae Dei genitrici Mariae dedicata est; ut ad hanc, ni forte hic Belvensis pro Belnensis perperam scriptum sit, urbisque adeo Belnae, quae in Burgundia a civitate Cabilonensi haud admodum procul sita est, ecclesia SS. Dei Genitrici sacra designetur, subjectus Titulus verosimillime spectet. In coelum receptum esse S. Brunonem, orareque ibi pro viventibus, haud obscure in hoc Titulo indicatur. Idem etiam fere fit in quatuor Titulis proxime praegressis, infraque in multis aliis, quod sane eum proxime etiam post suum obitum pro Sancto a non paucis habitum fuisse, argumento est. Consule etiam Comment. praevium num. 749 et Sancti Vitam a Surio scriptam num. 45. Anne hic forte curata, quae in generali dioecesis Ambianensis beneficiorum Catalogo, anno 1648 Parisiis excuso, pag. 22 recensetur, Conteiensis seu Contiacensis S. Antonii in Picardia ecclesia designatur? Jam ante saeculum X, uti in Gallia Christiana aucta tom. VIII, col. 1213, videre licet, ad radices montis, cui urbs Carnotensis superimposita est, exstitit ordinis Benedictini monasterium, quod Sanctus Petrus in Valle appellatur. Hoc ipsum haud dubie per S. Petrum Carnotensem hic designatur. Aliud Parisiis S. Germani, Parisiensis episcopi, seu templum, seu monasterium non est, quam quod S. Germanus a Pratis dicitur; quare hoc, quod jam inde a saeculo sexto fuit fundamentum, in hac subjecti Tituli inscriptione designari puto. Exstinctum modo est hoc, quod diu ante S. Brunonis aetatem fundatum fuerat, Parisiense monasterium. Adi Galliam Christianam auctam, col. 306 et tribus seqq. Additur in Basileensi horum titulorum editione: Quo loco sanctus Maurus beati Benedicti discipulus corpore quiescit; ut adeo monasterium, quod hac inscriptione designatur, aliud non sit quam Fossatense S. Mauri, quod saeculo nono, uti Galliae Christianae auctae scriptores tom. VII, coll. 282 et 284 docent, fuit exstructum modoque est abolitum. Amplam hujus monasterii, quod S. Brunone multo est antiquius, notitiam subministrant Galliae Christianae auctae Scriptores tom. VIII, col. 1688 et binis seqq. Hoc monasterium, quod ad laevam Matronae ripam duabus leucis infra Castrum-Theodorici in dioecesi Suessionensi situm est, saeculo nono, imo octavo, creditur antiquius. Adi Galliae Christianae auctae Scriptores tom. IX, col. 427 et seqq. Ecclesia cathedralis Carnotensis beatam Mariam in coelos assumptam, uti Gallia Christiana aucta tom. VIII, col. 1091, me docet, veneratur patronam; quare non aliam hic quam istam designari puto ecclesiam. Porro cum inter hujus Carnotensis ecclesiae Titulum hic subjectum, Titulumque vigesimum quartum, qui monasterii S. Petri, in Carnotensi civitate siti, est, nonnulli alii Tituli, videlicet S. Dionysii prope Parisios, S. Germani a Pratis, Maglorii Parisiensis, S. Petri Fossatensis, S. Faronis Meldensis et S. Petri Casiacensis, in dioecesi Suessionensi siti, interjiciantur, nec ullo modo verosimile appareat, eremi Turritanae fratrem, qui epistolam encyclicam, obitus S. Brunonis nuntiam, circumtulit, in itinere, quod hunc in finem confecit, Carnotum iterum, postquam ex hac urbe Parisios, Meldasque deinde et Casiacum, dioecesis Suessionensis coenobium, se contulisset, fuisse reversum, certum apparet, Titulos funebres omnes, qui chartae separatae, in Adnotatis, sectioni praecedenti subnexis, notam 258 memoratae, non fuere inscripti, non accurate eo ordine, quo in Rotulum seu Rollum (adi Comment. praevii num. 24) fuere conjecti, in Basileensi, quam sequor, editione recenseri: ii autem, qui hanc curarunt, ordinem illum maxime, ut apparet, interrupere Titulorum nonnullorum interpositione, qui chartis separatis, quod iis anniversariae Sanctis lucis celebratio promitteretur, erant inscripti. Res ex iis quae infra suis locis annotabuntur magis patescet. Cuilibet olim cathedrali ecclesiae sua erat schola, in qua, qui volebant, politiori litteratura aliisque scientiis imbuebantur. Titulus itaque, qui huic inscriptioni subditur, eorum est qui ecclesiae cathedralis Carnotensis scholam frequentabant. Ne hinc inferas, S. Brunonem natione Gallum fuisse. Adi Commentarium praevium num. 42. Additur in editione Basileensi: Quod situm est in eremo. Verum nec coenobium, nec ecclesiam inveni, cui haec inscriptio conveniat. Nec coenobium istud asseverare ausim aut in dioecesi Carnotensi aut prope illam situm fuisse. Neutrum enim ex eo, quod Titulus ejus hic Titulo ecclesiae cathedralis Carnotensis subjungatur, potest concludi, cum Tituli funebres, chartae separatae, de qua in Annotatis, sectioni praecedenti subnexis, notam 258, non inscripti, eo ordine, quo in Rotulo funebri, epistolam encyclicam, mortis S. Brunonis nuntiam, complectente, positi fuere, non semper recenseantur, quemadmodum ad notam 253 jam docui. Nisi ad Novigentinam dioecesis Laudunensis abbatiam, sanctissimae Dei genitricis nomine insignitam, annoque ut Galliae Christianae auctae Scriptores tom. IX, col. 603, docent, 1076 fundatam, spectet Titulus subjectus, definire pariter nequeo quodnam hic monasterium designetur, aut quonam circiter loco, quod hic Novi S. Mariae monasterii titulo insignitur, situm fuerit. Causa quantum ad hoc postremum liquet ex iis quae ad not. praeced. dicta sunt. Monasterium, S. Benigni nomine insignitum, cujus haec est inscriptio Titulusque subjectus, in dioecesi Lingonensi situm est. Adi Galliae Christianae auctae scriptores tom. IV, col. 668, qui id anno circiter 500 fundatum fuisse, ibidem docent. Vetus saecularis S. Stephani Divionensis in dioecesi Lingonensi ecclesia, quae, anno 1113 S. Augustini regulam amplexa, anno 1611 a statu regulari ad saecularem est reversa, sua proprie nescit exordia, ut Galliae Christianae auctae Scriptores, qui haec interim ab ineunte saeculo nono duntaxat repetunt, tom. IV, col. 752, docent. Ordinis S. Benedicti monasterium hoc est, in dioecesi Lingonensi quatuor ab urbe Divione leucis situm, quod saeculo septimo fuit exstructum. Adi Galliam Christianam auctam tom. IV, col. 703. In suburbana (adi Galliam Christianam auctam tom. IV, col. 770) civitatis Castellionensis ecclesia, quae S. Mariae nomine decorabatur, canonici primo a Brunone episcopo Lingonensi (in dioecesi enim Lingonensi civitas illa sita est) sub saeculi decimi finem fuere instituti, indeque parochia ac tandem abbatia exstitit. Illa haud dubie hic designatur. De hoc Lingonensi episcopo, cujus subjectus titulus est, videsis Commentarium praevium num. 96 et seq. Celebre omni dubio procul hic designatur ordinis S. Benedicti monasterium, quod Molismi aut etiam Molernii nomine distinguitur, quodque a S. Roberto, primo illius abbate, saeculo undecimo, quemadmodum ad XXIX Aprilis, quo apud nos de hoc Sancto actum jam est, docuimus, multum jam provecto in finibus Lingonum Montembarrum inter et Mussiacum in sanctissimae Virginis Mariae honorem fuit exstructum. Hinc confirmatur opinio quae, S. Brunonem, Carthusianorum institutorem, antequam in Carthusiae eremum secederet, in Siccae-Fontanae solitudine aliquandiu esse commoratum, astruit. Consule Comment, praevium num. 417. Hoc ordinis S. Benedicti monasterium, quod in dioecesi Lingonensi in monte Voluto, urbi Tornodorensi imminente, situme est, anno 980 a Milone, Tornodorensi comite, cooperante Widrico dioecesano, instauratum fuit. Adi Galliam Christianam auctam tom. IV, col. 712. Antiquissimum hoc ordinis S. Benedicti monasterium in ipsa Antissiodorensi urbe situm est, fuitque diutissime ante S. Brunonis aetatem constructum, ut videre licet ex iis quae de eo Sammarthani fratres in Gallia Christiana antiqua tom. IV, pag. 477, suppeditant. Cathedralis Antissiodori seu Antissiodori ecclesia S. Stephano sacra est. Hujus adeo esse puto subjectum Titulum; neque enim video cujus alterius seu ecclesiae seu monasterii esse queat. Dubitandum non est quin hic designetur Reomaense seu Reomense dioecesis Lingonensis monasterium, quod, cum primitus sanctissimae Virgini Mariae fuisset dicatum, postea etiam a S. Joanne, primo suo abbate, qui id anno circiter 440 fundavit, appellatum fuit. Adi iterum Galliam Christianam auctam tom. IV, col. 658. De Lamberto abbate, cujus est Titulus subjectus, monasterioque Pultariensi, cui ille praefuit, videsis Commentarium praevium num. 97 et seq., uti etiam Galliam Christianam auctam tom. IV, col. 724 et seq. Egregie enimvero sese gratum erga S. Brunonem, magistrum olim suum, hic praebet Lambertus, Pultariensis abbas; ut autem videas quid per septenaria et tricenaria officia hic promittat, consule not. 269 et 279. Hoc ordinis S. Benedicti coenobium, quod in dioecesi Trecensi quatuor ab urbe Trecassina leucis situm est, anno 837 fuit fundatum, quemadmodum videre est apud Sammarthanos fratres in Gallia Christiana antiqua tom. IV, pag. 78. Cum nullus Trecis, qui S. Petri nomine insignitus sit, locus sacer praeter cathedralem ecclesiam existat, haec haud dubie hic designatur. Loci hujus notitiam nuspiam invenire quivi. Catalmiensis pro Catalaunensis mendose hic scriptum puto civitatisque adeo Catalaunensis cathedralem, quae S. Stephanum protomartyrem, ut Galliae Christianae auctae Scriptores tom. IX, col. 858 et 859 docent, agnoscit patronum, ecclesiam designari. Situm est hoc monasterium in dioecesi Catalaunensi, eratque jam inde saeculo undecimo exstructum. Adi Galliae Christianae auctae Scriptores tom. IX, col. 927. Hoc monasterium, quod in dioecesi Remensi situm est, a S. Nivardo, Remensi archiepiscopo, anno circiter 673, quemadmodum ad primum Septembris diem, quo de illo apud nos actum, ostendimus, e vivis sublato, exstructum fuisse docent Galliae Christianae auctae Scriptores tom. IX, col. 196. Hinc collige, Brunonem, cum in eremum secessit, non Parisiis, sed Remis, summos inter fortunae secundae favores fuisse versatum. Adi commentarium praevium num. 154 et binis seqq. Ad Parisiense defuncti, qui suam ipsemet damnationem denuntiarit, prodigium hic alludi conjicit anonymus Tractatus de S. Brunone, a Carthusianis hujatibus mecum communicati, auctor. Verum conjecturae isti pro astruenda ferali historia multum roboris non inesse ipsemet fatetur is scriptor. Consule Commentarium praevium § 21. Hinc colligimus, S. Brunonem, adhuc admodum juvenem, litteris operam in civitate Remensi dedisse. Adi Comment. praevium num. 54. Monasterium horum sanctorum martyrum nomine insignitum, quod in civitatis episcopalis Andegavensis suburbio situm est, saeculo octavo fuisse constructum, aiunt religiosi illius incolae. Adi in Gallia Christiana veteri tom. IV, pag. 820, Sammarthanos fratres. Duo olim in urbe Remensi S. Petri nomine distincta exstitere sacrarum virginum monasteria, quorum alterum Superius, alterum Inferius nominabatur. Postremum ex his (vide Galliae Christianae auctae Scriptores tom. IX, col. 178) , verosimillime aetate S. Brunonis jam erat abolitum; primum adeo, quod sub finem saeculi sexti, uti apud dictos Scriptores tomo eodem, col. 270, est videre, fuit exstructum, quodque modo adhuc superstes est, hic designari conjicio, ne forte quod tamen non puto, pro puellari, quod alibi situm sit, coenobio pronuntiandum potius sit. Saeculo undecimo condita fuit haec ordinis S. Benedicti abbatia. Adi Galliae Christianae auctae Scriptores tom. IX, col. 807. Quisnam hic locus sacer designetur, pro certo determinare non possum. Remense hoc monasterium diu ante S. Brunonis aetatem fuit conditum, uti liquet ex iis quae de illo Galliae Christianae auctae Scriptores tom. IX, col. 288, memoriae produnt. Brunonem exemplo suo effecisse ut nonnulli, quos antea scientias seu sacras seu profanas docuerat, in eremum sese poenitentiae agendae ergo receperint, non omnino inepte ex hoc funebri ejus Titulo conjeceris. In urbe Remensi situm est insigne hoc monasterium, nec paucorum annorum cursu S. Brunonis aetatem praecessit. Adi Galliae Christianae auctae scriptores tom. IX, col. 219 et seqq. Est et hoc monasterium in urbe Remensi situm, ac S. Brunonis aetate longe antiquius. Adi iterum Galliae Christianae auctae scriptores tom. IX, col. 204 et seqq. Remis existit collegiata ecclesia, quae S. Timothei dicitur. Haec, ni fallar, hic designatur. Cum S. Bartholomaei nomine, quemadmodum Galliae Christ. auctae scriptores tom. IX, col. 181, docent, S. Theodorici monasterium, in monte, veteribus Gallis Or nuncupato, tribus ab urbe Remensi milliaribus situm, annoque circiter 500 exstructum, olim etiam venerit, dubitandum non apparet quin hic illud designetur. Laudonensis seu potius Laudunensis cathedralis ecclesia sanctissimae Dei Genitrici sacra est; ut vel hinc; spectare ad hanc subjectum Titulum, dubitandum non appareat. Gallos scilicet, aut, si mavis, archidioecesis Remensis, cujus Laudunensis episcopatus suffraganeus est, incolas. Intra urbis Laudunensis ambitum (adi Galliam Christianam auctam tom. IX, col. 587 et seq.) . S. Salaberga virgo saeculo VII aedificavit parthenonem, S. Joannis Baptistae nomine per longissimum temporis spatium postea vocatum, in quo sacrae virgines perseverarunt ad annum usque 1128, quo sanctimonialibus monachos substituere in coacta Atrebati provinciae Remensis synodo fuit decretum. Hujus itaque parthenonis indubie est Titulus subjectus, qui, quod etiam hic notandum, per hunc, quem includit, versiculum sequentem, Clericus ipse fuit, fit monachus, hinc eremita, opinioni eorum, qui S. Brunonem, cum mundo valedixit, non recta in Carthusiam secessisse astruunt, suffragatur, quemadmodum Commentarii praevii num. 416 docui. Hoc coenobium, quod tribus circiter leucis ab urbe Lauduno in silva Vedogia, seu Voegia, Saltus Vedocii nomine hic distincta, situm est, anno circiter 1080 natales videtur fuisse sortitum. Adi Galliam Christ. auct. tom IX, col. 610 et seq. Locus sacer, qui hoc nomine hodie appelletur, olimve fuerit appellatus, nuspiam a me fuit inventus. Id est ecclesia cathedralis. Quam porro vocabulum Matricula, in hoc Titulo occurrens, significationem in eo habeat, in Adnotato, quod sectioni primae ad notam 256 subnexui, expositum invenies. Dubitandum non est quin hic insigne designetur S. Medardi coenobium, in urbe Suessionensi saeculo VII fundatum, de quo Galliae Christianae auctae Scriptores tom. IX, col. 405 et seqq. Eamdem hanc inscriptionem praefert Titulus decimus septimus; quare existimo Blesensem hanc (vide notam 283) canonicorum regularium S. Augustini abbatiam S. Brunoni parentasse tribus Titulis diversis, nimirum praefato XVII et duobus hic subjectis, quos ambos posteriores sequentemque ab isto priori disjunxerint, qui Titulos Sancti funebres edendos curarunt: adeo, quod supra monui, verum est, id hosce eo ordine non fecisse, quo Tituli isti rotulo funebri, epistolam encyclicam, mortis S. Brunonis nuntiam, complectenti fuere inscripti. In generali beneficiorum dioecesis Carnotensis Catalogo, Parisiis anno 1648 excuso, pag. 87, recensetur prope Blesas, quae urbs, antequam ei anno 1697 episcopalis cathedra concederetur, in dioecesi Carnotensi sita erat, insignitus S. Carilefi seu Krileffi nomine Prioratus; hunc adeo hic designari conjicio. Galliae Christianae auctae Scriptores tom. XI, col. 830, inter ecclesiae Lexoviensis monasteria recensent unum, quod saeculo XI in honorem sanctissimae Dei Genitricis fuisse exstructum docent, quodque cum Bernaicum vocent,. ipsum indubie est, quod unius duntaxat litterulae mutatione Bernacum hic appellatur. Cathedralis Aurelianensis ecclesia, uti e Gallia Christiana aucta tom. VIII, col. 1409, intelligo, S. Cruci est dicata: ut isthaec indubie hic designetur. Indubie hic designatur monasterium, in monte seu colle, urbi Suessionensi contiguo, situm, quod modo S. Joannes in vineis nuncupatur, quodque saeculo XI fuit fundatum. Adi Galliae Christianae auctae Scriptores tom. IX, col. 456; de Petro autem, monasterii illius abbate, cujus subjectus Titulus est, videsis Commentarium praevium num. 97 et binis seqq. Notandum porro ex subnexis sectioni secundae Adnotatis ad notam 298, nec hunc Titulum, duos proxime antecedentes et 73 eo ordine, quo hic ponuntur, rotulo funebri fuisse inscriptos. Hoc monasterium in colle, urbi Bellovacensi imminente, saeculo XI initium accepit, ut Galliae Christianae auctae Scriptores tom. IX, col. 807, docent. Pro vocis hujus significatione adi Commentarium praevium num. 24. Hoc monasterium in sancti martyris Quintini honorem et memoriam haud longe a moenibus Bellovaci anno 1067 fuit exstructum. Ita Gallia Christiana aucta tom. IX, col. 818. Vocabuli hujus significationem in Adnotatis, sectioni primae subnexis, ad notam 269 suppeditavi. Saeculo sexto fuit hoc monasterium trecentis a Bellovaco passibus exstructum. Adi iterum Galliam Christianam auctam tom. IX, col. 778. Hinc colligendum puto Titulo huic fuisse ascriptos nonnullos vita functos, pro quibus a religiosis Turritanae eremi incolis orari postularint monasterii S. Luciani monachi. Hic indubie designatur dioecesis Ambianensis monasterium, quod a Galliae Christianae auctae Scriptoribus tom. X, col. 1302, S. Fuscianus in nemore vocatur, quodque uti ex iis, quae ibidem in litteras mittunt, manifestum est S. Brunonis aetate longe est antiquius. De hoc monasterio, quod saeculo septimo quatuor ab urbe Ambianensi leucis; praecipua ejus basilica SS. Petro et Paulo dedicata, fuit exstructum. Videsis denuo Galliam Christianam auctam tom. X, col. 1263. Hoc monasterium, quod etiam S. Quintinus de Monte nuncupatur, primo ab urbe Perona lapide in pago Veromanduensi dioecesique Noviomensi situm est, stetitque, quemadmodum ex iis, quae de eo Galliae Christianae auctae Scriptores tom. IX, col. 1097 et quinque seqq. memorant, statuendum apparet ante saeculum undecimum. Cellae Lehunensis meminerunt Galliae Christianae auctae Scriptores tom. III, col. 411, credibileque est ex iis, quae ibidem scribunt, eam jam inde ante S. Brunonis aetatem exstitisse. Erchinoaldus, Clodovei II major-domus, S. Furseo, patria Scoto, monachisque ejus saeculo VII juxta castrum suum Peronense exstruxit monasterium, monachisque in hoc jam inde a saeculo nono canonicorum collegium hodieque superstes, quod proinde hac inscriptione designari puto, successit. Adi Galliam Christianam auctam tom. IX, col. 1035 et seq. Nec locum sacrum, hoc nomine insignitum, invenire uspiam quivi, ut mendose expressum id hic esse putem. In dioecesi Cameracensi (adi Galliae Christianae auctae Scriptores tom. III, col. 112) ad Scaldim fluvium haud procul ab oppido S. Quintini situm est monasterium, quod in divisione monasteriorum regni Lotharii, anno 870 inter Ludovicum et Carolum Francorum reges facta, memoratur, quodque ab aliis quidem Hunnocurtum, ab aliis vero aliter, magna tamen in hoc nomine mutatione haud facta, appellatur. Non aliud, quam hoc monasterium, in hac Tituli subjecti inscriptione designari puto. Sanctus scilicet sexta Octobris die seu eo tempore quo sol Zodiaci signum, Librae nomine distinctum, motu proprio percurrit, ad superos migravit. Dubitandum non apparet, quin monasterium, ad quod subjectus Titulus spectat, illud ipsum sit, quod apud Galliae Christianae auctae Scriptores tom. III, col. 408 Aquicentinum seu Aquicinctense aut etiam Aquicinense S. Salvatoris monasterium nominatur, quodque saeculo undecimo exstructum, ad Scarpim fluvium secundo ab urbe Duaco milliari situm est. Designari hic autumo ordinis S. Benedicti monasterium, quod a Galliae Christianae auctae scriptoribus tom. III, col. 393, Marchianense appellatur, saeculoque septimo fuit exstructum. Tribus circiter ab urbe Tornaco leucis ad Elnonem fluvium situm est hoc ordinis S. Benedicti monasterium, ab ipsomet S. Amando saeculo septimo exstructum. Consule Galliae Christianae auctae Scriptores tom. III, col. 254. Cum Insulensis in Flandria civitas Islae etiam nuncupata reperiatur, habeatque insignem collegiatam ecclesiam, S. Petro sacram, eam hic designari indubitatum apparet. Haud dubie hic designatur ordinis S. Benedicti nobilium virginum abbatia, quae ab aliis Messinensis, ab aliis Misseniacensis vocatur, saeculoque undecimo secundo ab urbe Iprensi lapide fuit exstructa. Adi Galliam Christianam auctam tom. V, col. 341. Hoc monasterium, quod non prope Furnas, ut Galliae Christianae auctae Scriptores tom. V, col. 351, tradunt, sed prope Ipras situm est, anno 1068 fuit fundatum, ut iidem ibidem docent. Haec ecclesia, quae cathedralis modo est, S. Brunonis aetate collegiata duntaxat erat. Cum nec templum, nec monasterium, quod Meltense vocetur sanctoque Nicolao dedicatum sit, inveniam, quisnam hic designetur locus sacer, definire non possum. Dignitatibus, opibus ac genere praestitisse Bruno non obscure hic traditur; quare tam hinc, quam ex iis, quae Commentarii praevii § 2 in medium adduxi, nobili eum stemmate ortum esse, pro certo debet haberi. Cum S. Petro apostolo nuncupata sit, quae saeculo quarto S. Hilarium habuit episcopum, cathedralis Pictavensis ecclesia, huic indubie attribuendus est Titulus subjectus. Rotulum scilicet funebrem, qui et epistolam encyclicam, obitus S. Brunonis nuntiam, et Titulos plures funebres seu datas ad hanc responsorias, in quibus non pauca de Sancto memorantur, complectitur. Plures sunt in urbe Pictavensi ecclesiae, sanctissimae Dei Genitricis nominae insignitae, quarum una, quae collegiata est, et jam inde a saeculo decimo exstitit, S. Maria Major appellatur; hanc autem hic per S. Mariam, solitarie positam antonomasticeque acceptam, designari autumo. Cum duae sint, quemadmodum apud nos ad diem 13 Januarii, quo de S. Hilario, Pictavensi episcopo, egimus, videre licet, in urbe Pictavensi ecclesiae, S. Brunone antiquiores, quarum altera S. Hilarius de Cella seu Minor, altera S. Hilarius Major seu Magnus nuncupatur, dubitari non immerito posse videtur, utrius sit Titulus subjectus. Attamen, cum per S. Hilarium, solitarie seu absque addito, uti hic fit, positum, per antonomasiam, non Minor, sed Major S. Hilarii ecclesia intelligenda videatur, pro hac potius quam pro illa pronuntiare velim. Sancta Radegundis regina, de qua apud nos ad 13 Augusti diem actum, post factum cum Clotario, Francorum rege, marito suo, divortium, sese Pictavium recepit, hacque in urbe, uti ibidem docuimus, duas ecclesias, alteram vitis, alteram sacris virginibus, condidit. Posterior una cum adjuncto parthenone S. Crucis nomine hodieque decoratur; prior vero, cui S. Mariae nomen inditum initio fuit, postea S. Reginae seu S. Radegundis Basilica, uti e Galliae Christianae auctae scriptorum tom. II, col. 1299, disco, fuit nuncupata; ut isthaec proinde ecclesia, quae collegiata est, verosimillime, ne dicam, indubie hic designetur. Certum apparet hic designari veterem ac nobilem S. Cypriani abbatiam, a Pippino, Aquitaniae rege, anno 828 (adi Galliae Christianae auctae scriptores tom. II, col. 1230) in suburbio Pictavensi exstructam, quae varias passa est, non tantum vicissitudines, sed et nominis mutationes. Hoc monasterium, quod ordinis S. Benedicti est, in urbe Pictavensi sub titulo S. Johannis evangelistae saeculo XI fuit exstructum. Adi iterum Galliae Christianae auctae scriptores tom. II, col. 1263 et seq. In dioecesi Bituricensi situm est hoc coenobium diuque ante S. Brunonis aetatem fuit exstructum, uti liquet ex iis quae de illo Galliae Christianae auctae scriptores tom. II, col. 133, et tribus seqq. memoriae produnt. Haec ordinis S. Augustini abbatia, quae in dioecesi Bituricensi duabus ab Avarico leucis sita est, anno circiter 1080 fuit fundata. Ita Galliae Christianae auctae scriptores tom. II, col. 186. Hoc dioecesis Aurelianensis coenobium, quod partim a Miciano agro, in quo fuit exstructum, partim a S. Maximino, secundo suo abbate, ad diem 15 Decembris, quo colitur, in opus nostrum inferendo, ita vocatur, saeculo sexto ineunte initium accepit. Adi Galliam Christianam auctam tom. VIII, col. 1526 et seq. Sub nomine beatissimae Virginis Mariae dedicata est cathedralis Parisiensis ecclesia; quare hanc, quae jam inde a primis regum Franciae temporibus initium accepit, hic designari verosimillimum arbitror. Hujus monasterii, a S. Audoeno, Rothomagensi archiepsicopo, in dioecesi Meldensi saeculo septimo exstructi, notitiam invenies apud Galliae Christianae auctae scriptores tom. VIII, col. 1679 et seq., uti etiam apud nos tom. IV Augusti, quo de S. Audoeno actum, pag. 812 ad lit. m in Adnotatis. Pro Latunacensis his substituendum puto Latiniacensis; ut designetur Latiniacense dioecesis Parisiensis monasterium, in pago Briegio ad fluminis Matronae ripam positum, quod S. Furseus, nobilis Hibernus, uti ad 16 Januarii diem, quo de illo apud nos actum, docuimus, saeculo VII exstruxit, quodque, cum deinde a Northmannis ruinam passum fuisset, saeculo XI instaurandum curavit Herbertus III comes. Herberti II Veromanduorum comitis filius. Cum non pauca, quae Novi-castri seu Neo-castri, Gallice Neufchatel, nomine distinguuntur, loca inveniantur, nec ullum, cujus ecclesiam S. Petro nuncupatam esse sciam, reperire potuerim, quisnam hic locus sacer designetur, pro certo determinare haud queo. Falesia, Gallice Falaise, Northmanniae Inferioris civitas, castrum, in rupe situm, sibi habet adjunctum, binasque, ut Martiniereus in Dictionario Geographico docet, complectitur parochiales ecclesias, quarum altera SS. Trinitatis, altera S. Gervasii appellatur; dubitandum itaque non apparet, quin ad priorem ex his spectet Titulus subjectus. In editione Basileensi additur Castri; ut posterior e duabus ad not. praeced. memoratis ecclesiis, quae Falesiense castrum complectatur, verosimille hic designetur. Cathedralis Tornacensis ecclesia sanctissimae Dei Genitrici sacra est; ut huic proinde ascribendus sit Titulus subjectus. Quid ex hoc discamus versiculo, videsis commentarii praevii num. 42. Nobilissimum hoc Gandense monasterium solo hodie S. Petri, sub cujus et S. Pauli patrocinio fuit exstructum, nomine venire solet, licet primitus a monte Blandinio, urbi Gandavensi vicino, in quo a S. Amando saeculo VII fuit exstructum, Blandinium fuerit vocatum. Adi de S. Amando operis nostri tom. I Februarii, pag. 822, uti etiam Galliae Christ. auctae, scriptores tom. V, col. 184. Cum varia sint, uti ad secundam Octobris diem in commentario, Actis S. Leodegarii praevio, docuimus, loca sacra, Sancti hujus nomine insignita, nec Tituli funebres eo ordine, quo rotulo fuere inscripti, recenseantur, quodnam hic seu templum seu monasterium designetur, definire haud queo. Insigne monasterium, quod S. Bavonis nomen postea accepit, in castro Ganda ad Scaldis et Legiae seu Lisae confluentes saeculo VII a S. Amando conditum fuit; post varias autem vicissitudines saeculo tandem XVI a statu regulari (monachorum enim Benedictinorum erat) ad statum canonicorum saecularium transiit, cumque deinde in arcem convertendum esset, hi ad S. Johannis basilicam tunc parochialem, nunc vero cathedralem, S. Bavonis, nomine Johannis deposito, appellatam, commigrarunt, cathedrale deinceps in hac episcopatus Gandensis, recens tunc erecti, canonicorum collegium constituturi. Adi Operis nostri tom. I Octobris Gloriam posthumam S. Bavonis § 5, uti etiam Sanderum Rerum Gandens. lib. IV, cap. 3 et Galliae Christ. auct. scriptores tom. V, col. 171 et tribus seqq. Cum locum sacrum, qui ita nominetur, neque in Monastico Anglicano, neque alibi inveniam, puto, in illius scriptionem mendum hic irrepsisse, proque Connatrensis legendum Conventrensis; ita ut hic designetur cathedralis hujus nominis in Anglia ecclesia, quae, sanctissimae Dei Genitrici nuncupata, S. Brunonis aetate est antiquior. Adi Mabillonium tom. IV Annal. Bened. lib. LVIII, num. 69, et Monasticon Anglicanum tom. II, pag. 428. Puto, hic designari monachorum coenobium, operis nostri tomo praecedenti in commentario ad Vitam S. Gerardi, Brononiensis abbatis, praevio num. 245 memoratum, quod jam inde a saeculo nono canonicorum saecularium factum fuisse, ibidem docuimus. Cathedralis Londinensis in Anglia ecclesia S. Paulo sacra est; quare ad hanc puto spectare Titulum subjectum. Casletum, Flandriae occidentalis oppidum, quod Gallice et Flandrice Cassel appellatur, hincque ab iis, qui subjectum Titulum scripsere, Cassella seu Cassellum Latine dici potuit, duas habet collegiatas ecclesias, quarum altera S. Petri, altera S. Mariae nuncupatur; ut proinde priorem ex his hic designari, fas sit conjicere. Atrebatensis cathedralis ecclesia, sanctissimae Dei Genitrici sacra, indubie hic designatur. Atrebatense S. Vedasti monasterium, quod prius Nobiliacum dictum fuit, saeculo septimo fuit constructum. Dubitandum itaque non apparet, quin a schola, quam pro more, saeculo duodecimo ineunte usitato, monasterium illud instituebat, Titulus subjectus processerit. Sanctum Remis poesim docuisse, hinc concludendum apparet. Adi comm. praev. num. 77. Alludi videtur et hic ad illud Lucae X, 42: « Porro unum est necessarium. Maria optimam partem elegit. » Cum locum, qui seu Morlivum seu Morliva vocitetur, nuspiam inveniam, occurrat autem in Britannia Minori civitas, quae Morlaeum, Gallice Morlais seu Morlaix, nominatur, ecclesiamque sanctissimae Dei Genitrici sacram, habet, spectare ad hanc Titulum subjectum, verosimile apparet perperamque adeo Morlivensis pro Morlaeensis hic exarari. Insigne hic puto designari Cantuariense monasterium, quod S. Augustinus, Cantuariensis in Anglia episcopus, Anglorum Apostolus nominatus, de quo apud nos ad diem 26 Maii actum, in honorem S. Petri apostoli Cantuariae saeculo septimo exstruxit. Adi tom. I Monastici Anglicani pag. 23, uti etiam operis nostri tom. VI Maii, pag. 440. Vide de hoc monasterio Monastici Anglicani tom. I, pag. 284 et binis seqq., ubi ea traduntur, ex quibus palam est, diu illud fuisse ante S. Brunonis aetatem constructum. Andegavense ordinis S. Benedicti monasterium, qui a S. Nicolao nomen est inditum, saeculo undecimo, quemadmodum in Gallia Christiana veteri Sammarthani fratres tom. IV. pag. 688 docent, fuit fundatum; atque hoc quidem hic per Andegavensem S. Nicolai Ecclesiam designari autumo; per aliud autem, quod huic praemittitur, S. Mariae Spalingae nomen unam ex ecclesiis, quas de more (plures enim olim majoribus coenobiis erant ecclesiae) monasterium illud habebat. Lincolniensis cathedralis in Anglia ecclesia sanctissimae Dei Genitrici Mariae, uti tom. III Monastici Angl. pagg. 257 et 259 videre licet, sacra est; quare dubitandum non apparet, quin ad hanc referendus sit Titulus subjectus. Hoc monasterium, S. Mariae nomine insignitum, diu pariter ante S. Brunonis aetatem fuerat exstructum. Adi Monast. Anglic. tom. I, pag. 384, et Mabil. in Annal. Bened. lib. VII, num. 69. Dubium non est, quin hic designetur cathedralis, quae S. Petro sacra est, Eboracensis Ecclesia. Haec ecclesia, quae collegiata est atque in agro Beverlacensi sita, diu ante S. Brunonis aetatem exstitit, uti videre est tum ex iis, quae de S. Joanne Beverlacensi, archiepiscopo Eboracensi, ad 7 Maii diem, quo de hoc apud nos actum, docuimus, tum etiam ex iis, quae tom. III Monastici Anglicani in Collegiatis Angliae Ecclesiis pag. 1 in litteras missa sunt. Hic, qui Titulo subjecto, aliique, qui quatuor Titulis proxime sequentibus Sancto nominatim parentarunt, collegiatae Beverlacensis ecclesiae canonici indubie fuerunt. Singulorum porro nomini in editione Basileensi additur Ad eumdem; quo quid verosimiliter significetur, ex Adnotatis, sectioni sextae ad not. 421 subdendis, collige. Opinioni eorum, qui Sanctum, cum mundo valedixit, non recta in Carthusiam secessisse statuunt, suffragatur hic Titulus. Adi Commentarium praevium num. 415 et seqq Anno nimirum 1101, quo S. Bruno obiit, nondumque Gregoriana Calendarii correctio facta erat, signum Librae sol fuit ingressus die 17 Septembris, a quo ad diem 6 Octobris, Sancto emortualem, dies viginti, computato utroque extremo, effluxerunt. Hic fortassis collegiata Angliae Ecclesia de Cestre, quae S. Petro sacra sit, designatur. Malmesburiense, de quo tom. I Monastici Anglicani pag. 49 et seqq. agitur, monasterium, in agro Wiltoniensi situm, verosimiliter hic designatur, perperamque proinde Malmesbenensis pro Malmesburiensis scribitur. Cum ecclesia cathedralis Rotomagensis sanctissimae Dei Genitrici sacra sit, illam hic designari, indubitatum apparet. Hoc monasterium, quod in monte prope Rotomagum situm erat, saeculo XI fuit exstructum, et ad annum usque 1597, quo mensa abbatialis Carthusiae Gallionensi attributa est, sub abbatibus perseveravit, ut Galliae Christianae auctae Scriptores tom. XI, col. 124 et seq. docent. Pratellense S. Leodegarii coenobium, quod in dioecesi Lexoviensi situm est, saeculoque XI, ut Galliae Christianae auctae Scriptores tom. XI, col. 853 docent, fuit exstructum, verosimillime hic designatur. Adi notam 352. Hoc coenobium, quod sanctissimae Virgini Mariae sacrum est, quodque ab aliis Pontilevium vocatur, in dioecesi Blesensi situm est, saeculoque undecimo, ut Galliae Christianae auctae Scriptores tom. VIII, col. 1379 docent, fuit exstructum. Alluditur ad nomen Brunonis, quod a nomine Teutonico Braun, Flandrico Bruyn et Gallico Brun, idem, quod Latine Fuscum seu Subnigrum significante, deductum videri potest. Sanctissimae Dei Genitrici sacra est, quemadmodum Galliae Christianae auctae scriptores t. XI col. 346 docent, cathedralis Bajocensis ecclesia; quare ad hanc referendum puto Titulum subjectum. In Adnotatis sectioni secundae subnexis docui singulis fere cathedralibus suas olim fuisse scholas, in quibus, qui volebant, litteras docebantur: verum, cum praeter scholas hasce, quae episcopales vocabantur, monasticasque, quae monasteriis instituebantur, essent etiam in urbibus nonnullis scholae, quae a magistris, ab episcopo approbatis, extra cathedrales ecclesias monasteriaque instituebantur, nesciamque, qui res in urbe Bajocensi S. Brunonis aetate habuerit, spectetne ad episcopalem, an ad aliam Bajocensem scholam Titulus subjectus, pro certo nequeo edicere, potestque is profectus esse ab omnibus simul civitatis Bajocensis scholis, si plures forte ibidem fuerint. In generali beneficiorum dioecesis Bajocensis elencho, anno 1648 typis Parisiensibus excuso, pag. 23 curatis civitatis Bajocensis ecclesiis accensetur ecclesia, S. Georgii dicta; quare cum locum sacrum alium, vel abolitum, vel modo adhuc existentem, cui in civitate Bajocensi vel sit, vel olim fuerit a S. Georgio nomen, haud reperiam, ecclesiam illam hic designari conjicio. In editione Basileensi habetur S. Stephani ad eumdem, id est, ni fallar, ad eumdem Titulum; hujusmodi autem inscriptio, cum vocem Titulus subinde etiam ad epistolam encyclicam, obitus cujuspiam nunciam, significandam S. Brunonis aetate fuisse usurpatam, ex ipsa proxime ante funebres hosce Titulos descripta epistola encyclica, mortis S. Brunonis nuncia, manifestum sit, aequivalet huic sequenti: Responsio S. Stephani ad eamdem epistolam encyclicam, mortis S. Brunonis nuntiam. Jam vero, cum dioecesis Bajocensis situm in urbe Cadomensi, quod S. Stephani nomine distinguitur saeculoque undecimo fuit exstructum, monasterium complectatur, processisse ab hoc Titulum funebrem, seu subjectam ad encyclicam, qua mors S. Brunonis quaquaversum nuntiata fuit, epistolam responsionem, verosimile apparet. Hoc dioecesis Bajocensis monasterium, Cerasium etiam appellatum, quod a Northmannis adhuc ethnicis Neustriamque infestantibus, fuerat destructum, ab iisdem, factis Christianis, saeculo undecimo fuit instauratum, consule Galliam Christianam auctam tom. XI, col. 408 et seqq. Adi notam 282. In inferiori Northmannia sita est urbs episcopali sede nobilis Constantia; hujus autem cathedralis ecclesia, quemadmodum Galliae Christianae auctae scriptores tom. XI, col. 863 docent, sanctissimae Dei Genitrici Mariae nuncupata est; quare locum sacrum ab Ecclesia illa distinctum, hic designari non puto In editione Basileensi additur Urbis Vide notam. 419. De hoc dioecesis Abrincensis monasterio, quod ab aliis S. Michael in periculo maris appellatur, sanctique Brunonis aetatem longo temporis spatio praecessit, adi operis nostri tom. VIII, Septembris pag. 80 et 3 seqq, uti etiam Galliae Christianae auctae scriptores to XI, col. 510 et tribus seqq. Locum sacrum, qui hoc nomine distinguatur, dicique aliqua veri specie is, qui hic designatur, possit, nuspiam invenio. Monasterium, in dioecesi Cenomanensi situm, quod Lonleyum vocatur, saeculo undecimo fuit exstructum. Liquet id ex ipso, utpote cui Sigefridus, saeculo undecimo non multum provecto, ut Galliae Christianae auctae scriptores tom. XI, col. 680 docent, Sagiensis episcopus, subscripsit, suppeditato a Sammarthanis fratribus tom. IV, pag. 579 et seq. fundationis instrumento. Istud porro monasterium, quod, quemadmodum ab iisdem Sammarthanis fratribus ibidem traditur, in sanctissimae Virginis Mariae honorem fuit conditum, esse puto illud ipsum, quod hac in inscriptione, litterulae unius facta mutatione, Louleii coenobii nomine distinguitur. Mirum interim accidit, in Titulo subjecto exponi, non quid hoc, sed quid Cenomanensis mater, seu cathedralis, Ecclesia pro S. Brunone praestiterit, sequentique etiam tempore sit praestitura. Adi notam 269. Cum cathedralis Cenomanensis Ecclesia S. Juliano, primo Cenomanensium episcopo, nuncupata sit, nec ab hac distinctus, cui a S. Juliano nomen fuerit, convenireque posse Titulus subjectus videatur, locus sacer ullus in Cenomanensi seu civitate seu dioecesi saeculo duodecimo, cujus anno primo Sanctus noster obiit, exstitisse inveniatur, cathedralem illam ecclesiam hac in inscriptione designari, existimo; quod si autem vera sit haec mea opinio, Claudium Robertum et post hunc Sammarthanos fratres, qui, cathedralem Cenomanensem ecclesiam, cum primo B. Mariae ac deinde S. Gervasio consecrata fuisset, anno demum 1201 S. Juliano, translato in illam sacro hujus corpore, dedicatam fuisse, in concinnatis a se Galliis Christianis scribunt, a veritate aberrare necesse est, nisi forte, quod tamen non puto, isthaec Tituli subjecti inscriptio ab iis solummodo, qui funebres Sancti Titulos saeculo 16 edendos curarunt, fuerit profecta. Haec ordinis S. Benedicti abbatia, quae in uno civitatis Cenomanensis suburbio sita est, saeculo sexto fuit aedificata a S. Domnolo, Cenomanensi episcopo. Ita docet in Annalibus Benedictinis lib. VI, num. 43, Mabillonius. Situm est in dioecesi Cenomanensi hoc sanctimonialium Benedictinarum monasterium, diuque ante S. Brunonis aetatem exstitit, uti liquet ex iis, quae de eo lib. I et II Annalium Benedictinorum memorat Mabillonius. Dicata est S. Mauritio cathedralis Andegavensis ecclesia; quare dubitandum non est, quin haec per sedis seu cathedrae Andegavensis S. Mauritium hic designetur. Ne hinc putes, S. Brunonem a fidei orthodoxae veritate devium aliquando exstitisse. Adi commentarium praevium num. 69 et seq. De S. Florentio, presbytero confessore, ad vigesimum secundum Septembris diem, quo in martyrologio Romano aliisque fastis sacris memoratur, vitamque, saeculo quinto circiter ineunte, cum morte commutavit, actum apud nos jam est, ibique in commentario, actis ejus praevio, expositum, qui monasterium, in hodierni ducatus Andegavensis monte Glonna, aliis Glomea aut etiam Glomna situm, quod a Sancto illo nomen habet, quodque modo, ut a novo S. Florentii monasterio, prope Salmurum serius exstructo, distinguatur, S. Florentius vetus appellatur, saeculo decimo post duplicem eversionem, quam primo a Britonibus, ac deinde a Northmannis acceperat, instauratum denuo fuerit. Sacrum illud asceterium, de quo etiam in Gallia Christiana antiqua tom. IV pag. 388 Sammarthani fratres, illud ipsum omni dubio procul est, quod hic S. Florentii Glamuensis, litterulae unius, verosimillime per errorem, facta in hoc vocabulo mutatione, coenobii nomine distinguitur. Id est, ni fallar, Andegavensis; ut hic Andegavense, de quo in Adnotatis, sectioni praecedenti subnexis, quaepiam jam ad not. 402 memoravi, S. Nicolai monasterium iterum designetur. Adi pro hujus vocabuli significatione Commentarium praevium num. 24. Titulum hunc ab Andegavensis S. Nicolai monasterii monachis, aliumque ordine 131 supra datum abs abbate illorum Lamberto fuisse conscriptum, hinc liquet. Nota etiam, cum nonnullorum aliorum locorum Tituli interjecti hunc inter et illum sint, fuisse binos hosce vel chartae separatae (adi notam 290) seorsum inscriptos, vel certe, si res secus habeat, non eo, quo in rotulo funebri communi fuere exarati, ordine editos. Cum nec Dolae in Brittania Minori, nec Dolae in Comitatu Burgundiae coenobium existat sanctissimae Dei Genitrici sacrum, indubitatum apparet, hic designari Dolense monasterium, quod in ejusdem sanctissimae Dei Genitricis honorem in Biturigibus, uti apud Mabillonium tom. III Annalium Benedictinorum lib. XLII, num. 12 videre licet, ab Ebbone, toparcha Dolensi, saeculo decimo fuit exstructum monachis Benedictinis, quibus tandem, ut Galliae Christianae auctae Scriptores tom. II, col. 148 docent, canonici saeculares anno 1623 fuere substituti. Quid hinc concludendum appareat, videsis Commentarii praevii num. 166. Id est, ni fallar, per triginta dies, aut etiam forte annos, celebrandarum. Vocabuli hujus significationem in nota 256 assignavi. Perantiquum hoc ordinis S. Benedicti monasterium, quod S. Michael in eremo communiter modo vocatur, in dioecesi Lucionensi situm est fuitque anno circiter 680 ab Ansoaldo, Pictavensi episcopo, fundatum. Adi Galliam Christianam auctam tom. II, col. 1418. Haec abbatialis olim ecclesia, sanctissimae Dei Genitrici sacra, quam in cathedralem Joannes XXII Papa anno 1317 evexit, saeculo octavo est antiquior, uti liquet ex iis, quae de ea memorant Galliae Christianae auctae Scriptores tom. II, col. 1404 et seq. Pro vocis hujus significatione adi notam 255. Hic abbas inter Goffridi, Lucionensis abbatis, qui anno 1091 obiit, successores primus recensetur in Chronico Malleacensi. Adi Galliae Christianae auctae Scriptores loco proxime citato. Celeberrima hic indubie designatur Malleacensis seu Malliacensis jam a saeculo decimo exstructa sanctoque Petro sacrata abbatia, quae in episcopatu Picta vensi sita olim fuit postque ipsamet a Joanne XXII Papa episcopalis facta est. Adi iterum Galliam Christianam auctam tom. II, col. 1362 et binis seqq. Hoc ordinis S. Augustini coenobium, quod olim Malleacensis, nunc Rupellensis dioecesis est in Chronico Malleacensi ms., uti Galliae Christianae auctae Scriptores tom. II, Col. 1395 docent, anno 1068, al. 1069 aedificari coeptum fuisse legitur Ad Commentarium, quo Sanctus omnes Davidis Psalmos dilucide exposuit, hic alludi videtur. Adi Commentarium praevium num. 694. Qui Titulum hunc scripsere, non sat novisse videntur, quo loco Turritana, in quam tandem Sanctus, Gallia relicta, sese abdidit, eremus sita sit; neque enim haec, uti hic innuunt, in transmarinis partibus ratione Galliarum sita est. Sed forte per errorem, a librariis profectum, transmarinis pro transalpinis hic scribitur. Monasterii nempe Noliensis seu potius, ut Galliae Christianae auctae Scriptoribus loco proxime citato exaratur, Nioliensis; ut ad scholam, quam isthoc monasterium pro more tunc usitato instituebat, spectent indubie bini Tituli proxime hic subjecti. Alludi iterum hic videtur ad concinnatum a Sancto in omnes Davidis Psalmos Commentarium, aut certe ad eximiam plane, qua enituit, horum intelligentiam. Hoc ordinis S. Benedicti monasterium, quod in dioecesi Turonensi situm est, saeculo octavo in S. Pauli apostoli honorem fuit exstructum, uti in Gallia Christiana antiqua tom. IV, pag. 299 docent Sammarthani fratres. Qui ergo epistolam encyclicam, mortis S. Brunonis nunciam, circumtulit, Cormaricense monasterium non adiit, nisi cum jam annus a S. Brunonis obitu aliquandiu esset elapsus; quare existimo. illum Angliae loca sacra, quorum supra exstant funebres de S. Brunone Tituli, prius adiisse, actum demum trajecisse in Northmanniam, e qua deinde ad Cormaricense coenobium aliaque loca sacra vicina sese contulerit. De hoc S. Brunonis piissimo discipulo videsis Commentarium praevium num. 97, 99 et seq. Hoc olim ordinis S. Benedicti monasterium quod sedecim leucis ab Avarico Biturigum ad In drum fluvium in dioecesi Bituricensi situm est, al Ebbone, castri Dolensis principe memoratique ad not. 439 coenobii cognominis auctore, pro abbate et monachis Ruvensis S. Gildasii monasterii, Northmannorum, Aremoricam, in qua hoc situm erat, saeculo nono et decimo incipiente foede vastantium, furorem fugientibus, fuit fundatum; qui autem id factum fuerit; Galliae Christianae auctae Scriptores tom. II, col. 153 et binis seqq. exponunt, uti etiam qui tandem monachis canonici saeculares anno 1623 fuerint ibidem substituti. Tropeia, episcopalis Calabriae ulterioris civitas, cathedrali gaudet Ecclesia sanctissimae Dei Genitrici, ut Ughellus tom. IX Italiae sacrae col. 449 docet, sacrata. Hunc adeo, maxime quod locus sacer alius, cui competere queat Titulus subjectus, non occurrat, esse puto ipsam, quae hac inscriptione designatur, Tropeiensem S. Mariae ecclesiam, licet interim hanc, qui epistolam encyclicam, mortis S. Brunonis nunciam, circumtulit, post reliqua duntaxat, quorum Tituli funebres praecedentes sunt, loca sacra adiisse e diversis, quibus Titulus subjectus concipitur, versiculis videatur, mirumque videri queat, tam sero eum, et non nisi, cum jamjam domum esset reversurus, adiisse ecclesiam, a Turritana eremo haud multum remotam. Rolli et Rolligeri significationem in commentario praevio num. 24 suppeditavi. Futilia sane et vana, quemadmodum in Glossario mediae et infimae Latinitatis ad vocabulum Titulus Cangius affirmat, in Titulis funebribus, quibus olim parentari Vita functis contigit, scripta subinde fuisse, palam est vel ex nonnullis, quae tum in hoc, tum in aliis nonnullis supra datis de S. Brunone Titulis funebribus occurrunt; licet interim iidem fere simul complectantur, quae ad Brunonis tum doctrinae, tum sanctitatis, qua statim ab obitu inclaruit, famam manifestandam conducunt.

@@ -1,17 +1,17 @@
 ---
-id: pl.008.2329
-sigla: pl.8.amœbean-letters
+id: pl.008.2329.la
+work: pl.008.2329
 title: "Amœbean letters"
-work: "Amœbean letters"
 creator: "Uncertain author (Pope Liberius?); Uncertain author (Athanasius?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2329.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Amœbean letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Uncertain author (Pope Liberius?); Uncertain author (Athanasius?)  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 Epistolae amoebeae
 EPISTOLAE AMOEBEAE.
@@ -120,5 +119,5 @@ EJUSDEM CAPITE DUODECIMO. Si evenerit fames aut inaequalitas aeris, quid agendum
 Si evenerit fames, inaequalitas aeris, pestilentia, vel talis qualiscumque tribulatio, statim jejuniis eleemosynis et obsecrationibus, Domini misericordia deprecetur.
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 The Latin and Greek versions of the following letter are printed in parallel in Migne. (1) Quia nimirum Deus hominem conditurus ait, Faciamus hominem ad imaginem (non ad imagines) et similitudinem nostram. The Latin and Greek versions of the following letter are printed in parallel in Migne. (2) Istud ex sententia dictum est veterum Patrum, qui satis magno consensu docuerunt, Filium ab exordio mundi sese variis modis spectabilem praebuisse. Eosdem secutus Leo, epist. 30, ad Pulcheriam scripsit: Potuerat quippe omnipotentia Filii Dei ad docendos justificandosque homines apparere, quomodo et Patriarchis et Prophetis in specie carnis apparuit, cum luctamen iniit, aut sermonem conseruit, cum vel officia hospitalitatis non abnuit, etc. Nimirum Angelorum, qui Patriarchis et Prophetis visi sunt, nomine Filium Dei intelligendum esse censuerunt. Et aliter quidem intelligentibus concilium Sirmiense anno 451 contra Photinum congregatum, can. 13, anathema dixit. (1) Vocabulum ille (sicut ego et tu ) proprie personam sonat. Personae autem Verbi Dei non tantum quod propriae illus naturae, sed etiam quod naturae ab ipso assumptae congruit, tribuitur; adeoque accurata hic non est locutio, qua ille suspensus, passus ac sepultus negatur. Vere enim suspensus, passus ac sepultus creditur Filius Dei, scilicet secundum carnem. At epistolae hujus scriptor vocabulo ille, non personam sed naturam dumtaxat Verbi intellexit. (2) Hoc est, non ex similitudine, ut volebant Homoeusiani seu Semiariani, sed ex unitate: cui voci dum proxima una in prius vulgatis copulatur atque conjungitur, subinde cum orationis integritate deficit et sensus. Hic repetitur quod in epistola superiori praemissum fuerit, ubi Trinitas substantia unum, deitate unum, potestate unum, regno unum, glorificatione unum, imagine unum, asseritur. (1) Hanc cum sequenti falsatis annumerandam censent non eruditi modo, sed etiam proletarii quique scriptores. (2) Compone cum hisce laciniis Victoris Carthaginensis ep. ad Theodorum papam, quae extat cons. 2 concilii Lateranensis sub sancto Martino. (3) Symbolum nicaenum interprete Rufino. (1) Consules huic epistolae superadditi, eam de fide suspectam arguunt: nusquam enim eorum nomina fastis alibi adscripta invenire potui. Ultimo loco hanc epistolam unicam in tomis conciliorum prioris editionis extantem huc retuli: quia anteriores omnes secundum ordinem temporum collocavi. Haec si a Liberio scripta est, eam vel sub Juliano vel sub Valente scriptam fuisse oportuit. Est enim responsoria ad epistolam Athanasii, qua scribit, se ab Arianis ad mortem quotidie quaeri. Sitne utraque Athanasii ad Liberium, et contra Liberii ad Athanasium, suspectae fidei, doctiores judicent. [SEVER. BINIUS.]

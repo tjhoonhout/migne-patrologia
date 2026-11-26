@@ -1,25 +1,24 @@
 ---
-id: pl.137.4482
-sigla: pl.137.historical-notice-on-pope-benedict-vii
+id: pl.137.4482.la
+work: pl.137.4482
 title: "Historical notice on Pope Benedict VII"
-work: "Historical notice on Pope Benedict VII"
 creator: "Georg Joseph Eggsius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
-columns: "137–0315"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 137"
+columns: "137–315"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4482.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Historical notice on Pope Benedict VII
 
 **Author**: Georg Joseph Eggsius  
 **Series**: PL 137  
-**Columns**: 137–0315  
-
+**Columns**: 137–315  
 [137] {#pl.137.137}
 Notitia historica
 NOTITIA HISTORICA.(Apud Eggs, Pontificium doctum, pag. 281.)
@@ -31,5 +30,5 @@ Anno Christi 983, Otho II imperator decimo imperii sui anno, octavo Idus Novembr
 Regnante eodem Benedicto, e vivis pariter quinquennio ante Othonem II sublatus est imperator Graecorum Tzimisces, vir militari gloria, multisque victoriis clarus, qui primus omnium nummos imagine Christi signari hac inscriptione jussit Jesus Christus Rex regum: placuit exemplum posteris, Christique regnum in reges assertum, cujus nutu ponuntur imperia et evertuntur. Periit autum Tzimisces veneno tabifico, quod Basilius eunuchus praebuerat, veritus ne administratione quarumdam urbium dejiceretur. Successerunt in imperio Basilius II, Constantinus IX; imperarunt una annos 49, menses 4.
 
 
-[0315] {#pl.137.0315}
+[315] {#pl.137.315}
 Anno vero 984, quarto Idus Julii moritur et ipse Benedictus, postquam Ecclesiae clavum annis novem, mensibus duobus gubernasset, piis operibus plenus. Ejus corpus ad sanctam Crucem in Hierusalem translatum, ibidem honorifice tumulatum est, cum epitaphio, quod recitat Victorellus in additionibus ad Ciaconium.

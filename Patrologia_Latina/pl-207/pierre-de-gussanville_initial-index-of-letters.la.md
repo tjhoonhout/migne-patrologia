@@ -1,17 +1,17 @@
 ---
-id: pl.207.5449
-sigla: pl.207.initial-index-of-letters
+id: pl.207.5449.la
+work: pl.207.5449
 title: "Initial index of letters"
-work: "Initial index of letters"
 creator: "Pierre de Gussanville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207–1186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5449.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Initial index of letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Pierre de Gussanville  
 **Series**: PL 207  
 **Columns**: 207–1186  
-
 [207] {#pl.207.207}
 Index initialis epistolarum
 INDEX INITIALIS EPISTOLARUM PETRI BLESENSIS SECUNDUM ORDINEM ALPHABETICUM.

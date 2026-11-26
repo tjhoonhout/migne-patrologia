@@ -1,17 +1,17 @@
 ---
-id: pl.174.1079
-sigla: pl.174.dissertation-on-the-ravages-of-attila-in-flanders
+id: pl.174.1079.la
+work: pl.174.1079
 title: "Dissertation on the Ravages of Attila in Flanders"
-work: "Dissertation on the Ravages of Attila in Flanders"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1079.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Dissertation on the Ravages of Attila in Flanders
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Uncertain author  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Dissertation sur les ravages d'Atthila en Flandre
 DISSERTATION SUR LES RAVAGES D' ATTHILA EN FLANDRE
@@ -107,5 +106,5 @@ Une dernière conjecture de Vredius, que De Bast se décide à copier, mérite �
 Nous croyons en avoir dit assez pour prouver qu' il n' y a aucune raison solide de s' écarter du récit de nos vieilles chroniques, pour ce qui touche les ravages d' Atthila dans la Flandre, et qu' en particulier la chronique d' Oudenburg conserve toute son autorité. On lui oppose le récit incomplet de l' itinéraire de ce roi conquérant, et l' usage du pays de ne point habiter des villes; mais le premier argument ne prouve rien, et le second est démenti par un témoin qui a vu les restes de cette ancienne ville, Le défi porté par De Bast tombe par le même démenti, car si on ne trouve plus de nos jours les vestiges des ravages d' Atthila en Flandre, il n' est pas permis pour cela d' affirmer et de prétendre qu' il n' en existait pas au XIe siècle, époque à laquelle notre auteur a pu les reconnaître. Tenons-nous en donc au récit de nos anciens monumens, lorsque des monuments plus certains et plus respectables ne leur sont pas contraires. En s' écartant de cette règle si conforme aux prescriptions de la saine critique, on se jette dans les hypothèses et les conjectures, qui ne sont bonnes qu' à ébranler les faits les plus constants et à jeter des ténèbres sur les histoires les mieux avérées.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Ea tempestate vix ulla per Gallias civitas Hunnicam subterfugit rabiem. In hac nostra Belgica, Tornacum et Taruannam et Aldenburgum excisa lego . . . Tum Colonia Agrippina . . . Tungrorum oppidum, etc. Annales Flandriae, ad an 453. Haec civitas quondam ab Athalo rege diu obsessa et tandem devicta, decorem et fortitudinem, atque urbanam frequentiam, hostili gladio intercepta amisit, et de sibi relictis vix parvum opidum restauravit. p. 34. Page 87 et seq. Recueil d' antiquités Romaines et Gauloises tom. I et II, in-4o, Gand, 1808. Recueil d' antiquités Romaines et Gauloises. tome I, page 324. Cum transito Rheno, saevissimos ejus impetus multae gallicanae urbes experirentur, cito et nostris et Gothis placuit, ut furori superborum hostium, consociatis exercitibus repugnaretur. Pag. 405, opp. edit. Venet. 1782 . . Cecidit cito secta bipenni Hercinia in lintres et Rhenum texuit alno Et jam terrificis diffuderat Attila turmis In campos se, Belga, tuos . . . . Carm. VII, V. 331, page 96, edit. Paris., 1609. Attila . . . cum multas Galliarum civitates opprimeret, Aureliam aggreditur. Hist. Franc. lib. II, cap. 7. Hunni per omnem Galliam diffusi, partim simulatae pacis arte tentabant urbes, partim vi expugnabant. Vita S. Lupi, apud Buchertum, Belgii Romani, lib. XVII, cap 3, n. 1, page 512. Et primo per totas Gallias, per eos (Hunnos) tanta efferbuit Dei indignatio, ut nullam omnino civitatem, castellum vel oppidum aliqua a furore eorum potuerit tutari munitio. Chron. ad an. 453. Ut tanta hominum colluvies simul incedere non potuit, ita nec unum Rheni trajectum tenere, Belgii Romani loc. cit. At verum id non apparet tum ex itinere Atthilae, superius demonstrato, tum ex eo quod Aldenburgum situm sit in prima Francia, ubi non in urbibus sed pagatim habitabatur. Flandria Ethnica, page 87 His temporibus Chronica nostratia volunt eversum ab Hunnis Aldenburgum, vetus oppidum tertio ab urbe Brugensi lapide. At verum id non apparet tum ex itinere Atthilae, etc. Fland. Eth., page 87. Et nemo credat Aldenburgum urbem adeo antiquam fuisse; secus enim attestatur aperte Vita S. Ursmari, ubi Aldenburgum dicitur cujusdam Toparchae cui nomen erat Aldo sive Aldus, vicus fuisse. Molanus ex archivis Lobiensibus: Ipse etiam provinciae dominus Aldo donavit, a suo vocabulo dictum Aldenburg, vicum in quo in honorem B. Petri ecclesiam constravit, quatenus B. Apostolus Flandrensibus et Menapibus patrocinaretur. Fland. Eth. loc. cit. Vid. Acta SS. Belgii, Tome VI, page 237. Page 252. Acta SS. Belgii, tome V, page 253. Origo hujus fabulae videtur profluxisse ex nuncupatione pagi vicini, qui Ettelghem cum dicatur, Atthilae domum, sive templum videtur sonare. Op. Cit. page 88.

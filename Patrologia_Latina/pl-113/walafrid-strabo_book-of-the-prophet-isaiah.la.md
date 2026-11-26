@@ -1,17 +1,17 @@
 ---
-id: pl.113.8815
-sigla: pl.113.book-of-the-prophet-isaiah
+id: pl.113.8815.la
+work: pl.113.8815
 title: "Book of the Prophet Isaiah"
-work: "Book of the Prophet Isaiah"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113–1316B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8815.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Book of the Prophet Isaiah
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 113  
 **Columns**: 113–1316B  
-
 [113] {#pl.113.113}
 Liber Isaiae prophetae
 LIBER ISAIAE PROPHETAE.
@@ -1948,7 +1947,7 @@ VERS. 6.-- Coeli sicut fumus. (ID.) De sanctis scriptum est, etc., usque ad quid
 VERS. 9.-- Consurge. Vox prophetae et fidelis populi adventum Christi deprecantis, in quo promissum erat auxilium.
 
 
-[1240D] {#pl.113.1240d}
+[1240D] {#pl.113.1240d.2}
 VERS. 12.-- Quis tu ut timeas ab homine, etc., usque ad ut erubescant et poenitentiam agant.
 VERS. 17.-- Elevare, elevare. (ID.) Eos hortatur ad poenitentiam qui in passione negaverunt; vel in infidelitate perstiterunt, clamantes, Crucifige, crucifige (Joan. XIX) , etc.
 Calicem irae. (ID.) Solent medici amarissimum antidotum,etc., usque ad unde non patet quod de ultima captivitate hoc dicitur.
@@ -2020,7 +2019,7 @@ CAPUT LIV.
 VERS. 1.-- Lauda, sterilis. (HIER.) Hactenus de nativitate, passione, resurrectione, etc., usque ad tam de Judaeis quam de gentilibus congregatam.
 
 
-[1296D] {#pl.113.1296d}
+[1296D] {#pl.113.1296d.2}
 Lauda, sterilis. Apostolus, juxta LXX: Laetare, sterilis, quae non paris, erumpe et clama quae non parturis, quia multi filii desertae (Gal. IV) , etc. Nos autem fratres secundum Isaac, repromissionis filii sumus.
 VERS. 3.-- Ad dexteram enim: ad omnia loca mundi. Vel, nec elata prosperis, nec fracta adversis. Vel, ad bona futurae et praesentis.
 VERS. 4.-- Noli timere. (ID.) Cum turris Babel aedificaretur, etc., usque ad qui funiculu.

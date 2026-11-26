@@ -1,17 +1,17 @@
 ---
-id: pl.016.355
-sigla: pl.16.on-the-fall-of-a-consecrated-virgin
+id: pl.016.355.la
+work: pl.016.355
 title: "On the Fall of a Consecrated Virgin"
-work: "On the Fall of a Consecrated Virgin"
 creator: "Ambrose of Milan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/355.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # On the Fall of a Consecrated Virgin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: Ambrose of Milan  
 **Series**: PL 16  
 **Columns**: 16  
-
 [16] {#pl.16.16}
 De lapsu virginis consecratae
 SANCTI AMBROSII MEDIOLANENSIS EPISCOPI DE LAPSU VIRGINIS CONSECRATAE LIBER UNUS.
@@ -27,17 +26,17 @@ SANCTI AMBROSII MEDIOLANENSIS EPISCOPI DE LAPSU VIRGINIS CONSECRATAE LIBER UNUS.
 CAPUT PRIMUM.
 
 
-[0367A] {#pl.16.0367a}
+[367A] {#pl.16.367a}
 Silentium abrumpit Auctor, et omnes ut Ecclesiae propter sacrae virginis corruptionem lugenti condoleant, excitat: propositaque indignitate flagitii suum hac de re promit moerorem.
 1. Quid 1 taces, anima; quid cogitationibus aestuas; quid non erumpis in vocem, et mentis tuae exponis ardorem, ut aliquod solatium capias? Hoc plane, hoc erit quasi remedium aegritudinis tuae, si aperto ore conceptum digeras scelus. Nam et ulcus 2 quamvis tumidum, cum fuerit apertum, evaporans praestat refrigerium passionis.
 2. Audite me nunc qui prope estis, et qui longe, et qui timetis Dominum, et Ecclesiae ejus gaudio congaudetis, et tristitiae conlugetis; sicut scriptum est: Gaudere cum gaudentibus, et flere cum flentibus (Rom. XII, 15) . Vos, inquam, appello qui charitatem Christi verissimam retinetis, et super iniquitate non gaudetis, sed potius ingemiscitis. 3 Advertite verba oris mei, et quae ex justo dolore procedunt, judicate; et detecti sceleris qualitatem mecum pariter perhorrete.
 
 
-[0367B] {#pl.16.0367b}
+[367B] {#pl.16.367b}
 3. Virgo nobilis, dicata Christo, sapiens, erudita, ruit in foveam turpitudinis, concepit dolorem, et peperit iniquitatem: se perdidit, et Ecclesiam maculavit. Hinc omnis anima Christiana grave vulnus excepit; quia sanctum datum est canibus, et margaritae missae sunt ante porcos (Matth. VII, 6) : a rabidis enim hominibus nomen laceratum est sanctitatis, et ab immundis et luteis pretiosum 306 conculcatum est propositum castitatis.
 
 
-[0368A] {#pl.16.0368a}
+[368A] {#pl.16.368a}
 4. Hinc aestus animo meo, hinc 4 insanabilis dolor; quia unum malum bona plurima secum trahit: et unius nubecula peccatricis totam pene lucem obscuravit Ecclesiae. Assumam ergo vocem propheticam, et flebiliter dicam: Audite me, omnes populi, et videte dolorem meum (Thren. I, 12) : virgines meae, et juvenes mei abierunt in captivitatem. Vere haec est captivitas, ubi animae a peccato captivae ducuntur ad mortem, et a diabolica dominatione possidentur.
 
 ### CAPUT II.
@@ -45,213 +44,213 @@ CAPUT II.
 Corruptam alloquitur: et qualis quamque beata fuerit ante crimen admissum, in quam vero postea deciderit calamitatem ac turpitudinem, ejus oculis subjicit.
 
 
-[0368B] {#pl.16.0368b}
+[368B] {#pl.16.368b}
 5. Ad te ergo nunc mihi sermo sit, quae caput horum et causa malorum es, quae multipliciter misera cum gloria virginitatis nomen etiam perdidisti; nefas est enim Susannam vocari non castam, 5 non licet lilium nominari quod non es. Unde incipiam? quid primum, quid ultimum dicam? Bona commemorem, quae perdidisti; an mala defleam, quae invenisti?
 6. Eras virgo in paradiso Dei, utique inter flores Ecclesiae: eras sponsa Christi, eras templum Dei, eras habitaculum Spiritus sancti. 6 Et cum dico toties eras, necesse est toties ingemiscas; quia non es quod fuisti. Incedebas in Ecclesia tanquam columba illa, de qua scriptum est: Pennae columbae deargentatae, et posteriora dorsi ejus 7 in specie auri (Psal. LXVII, 14) . Splendebas ut argentum, fulgebas 307 ut aurum, quando cum sincera conscientia procedebas. Eras tamquam stella radians in manu Domini, nullum ventum, nullas belli nebulas pertimescebas.
 
 
-[0369A] {#pl.16.0369a}
+[369A] {#pl.16.369a}
 7. Quae ista subitanea conversio? Quae ista repentina mutatio? De Dei virgine facta es corruptio Satanae, de sponsa Christi scortum exsecrabile, de templo Dei fanum immunditiae, de habitaculo Spiritus sancti tugurium diaboli. Quae incedebas cum fiducia ut columba, nunc lates in tenebris sicut stellio. Quae fulgebas ut aurum propter 8 virginitatis honorem, nunc vilior facta es luto platearum; ut etiam indignorum pedibus conculceris. Quae fueras stella radians in manu Domini, veluti de alto ruens coelo, lumen tuum exstinctum est, et conversa es in carbonem.
 
 ### CAPUT III.
 
 
-[0369B] {#pl.16.0369b}
+[369B] {#pl.16.369b}
 CAPUT III.
 Quam sit misera quae jam apud Deum accessum non habeat; immo vero neque apud ipsos homines: unde confusionis quam aliquando coram sanctis atque angelis passura est, magnitudo intelligitur.
 8. Vae tibi, misera, et iterum vae, quae tanta bona propter parvi temporis luxuriam perdidisti! Quam tibi spem apud Christum Dominum reliquisti, cujus membra tollens fecisti membra meretricis (I Cor. VI, 15) ? Quid te Spiritus sanctus visitabit, cum eum re pudiaveris, qui se a cogitationibus quoque sordidis longe facit?
 
 
-[0369C] {#pl.16.0369c}
+[369C] {#pl.16.369c}
 9. Sed veniamus ad humana, ut per illa divina noscantur. Aspice quis sanctorum, aut quae sanctarum tibi approximare non horreat: aperi oculos tuos, si potes; erige frontem, si audes: aliquem sanctorum fiducialiter intuere. 9 Nonne tuam faciem conscientia commissi tamquam plumbum inclinat et premit? Nonne tenebrae ante oculos tuos et dira caligo versabitur? Nonne timor et tremor animam tuam et membra quassabit?
 10. Si ergo homines in carne constitutos, et alicujus delicti obnoxios non potes intueri, tam gravi confusione sepulta; quid facies coram castis apostolis? Quid facies coram Elia, Daniele, et tantorum exercitu prophetarum? Quid facies coram Joanne? Quid facies coram Maria, Thecla et Agne, 10 et immaculato choro puritatis? Quid denique coram angelis sanctis? Nonne splendore et claritate immaculatorum quasi fulminibus percussa combureris?
 
 ### CAPUT IV.
 
 
-[0369D] {#pl.16.0369d}
+[369D] {#pl.16.369d}
 CAPUT IV.
 
 
-[0370A] {#pl.16.0370a}
+[370A] {#pl.16.370a}
 Confutatis, quas corruptae excusationes solent praetexere, ad crimen rediens, parentum ejus ac totius familiae vicem miseratur: docetque ipsis optabilius futurum fuisse ut prius moreretur: nec illis superesse aliud solatium, quam quod ei virginitatis professionem eligenti sola spe divinae remunerationis consenserint: ipsam vero eorum exspectationem delusisse.
 11. Sed 11 dictura es forsitan: Non potui sustinere; quia carnem fragilem circumferebam. 308 Respondebit tibi beata Thecla cum suis innumerabilibus sociis: Et nos eadem carne amictae fuimus, nec tamen plenum propositum castitatis nostrae, aut fragilitas carnis 12 potuit mutilare, aut saevitia tyrannorum potuit per varia tormenta dejicere. Revera (32, q. 5, c. Revera) non potest caro corrumpi, nisi mens fuerit ante corrupta. Remanebit ergo in crimine anima, quae carnem praecedit in voluptate.
 
 
-[0370B] {#pl.16.0370b}
+[370B] {#pl.16.370b}
 12. Sed dices: Nolui hoc malum, violentiam passa sum. Respondebit tibi fortissima illa Susanna, cujus tu nomen fallaciter bajulas: Ego inter duos presbyteros posita, inter duos utique judices populi, sola inter silvas paradisi constituta (Dan. XIII, 20 et seq.) vinci non potui; quia nec volui. Tu ab uno ineptissimo adolescente, et in media civitate, quomodo vim potuisti perferre, nisi quia ultro 13 vitiari voluisti? Quis denique tuas voces audivit? Quis obluctationes sensit? Ut autem haec omittam, certe post illatam violentiam prodere scelus si non aliis, vel parentibus, vel tuis sororibus debuisti; esset enim excusatio infelicitatis, esset conscientiae plena purgatio, si hostem pudicitiae tuae deduxisses in publicum.
 
 
-[0370C] {#pl.16.0370c}
+[370C] {#pl.16.370c}
 13. Sed erubuisti forsitan, ne te violatam multi cognoscerent. Et quid timuisti ubi non erat timor, nisi ut tacendo crimen cum adultero saepius sociareris? 14 Esto autem, pudor prohibuit confiteri; quid de secunda commixtione dicis, quid de tertia, quid de frequenti commercio foeditatis? Cesset, cesset jam violentiae figmentum, cesset ruboris argumentum; ubi toties membra illa dicata Christo, scelestissimo moecho suis visceribus polluenda praebuisti.
 14. Horret, horret animus, mens tabescit, cum ad aditum sceleris pervenitur. Nam et medicus quamvis fortis sit animo, cum altius tamen secat vulnus, puto ex parte aliqua sustinebit horrorem. Heu perdita, jamne intelligis omnes tibi vias excusationis omnimodis clausas? Jamne sentis quantum tibi mali et in carne, et in anima nefaria libido contulerit?
 
 
-[0370D] {#pl.16.0370d}
+[370D] {#pl.16.370d}
 15. Non istam de te confusionem tuus exspectaverat pater, qui te sibi singularem gloriam computabat. Non hunc luctum, et has lacrymas ex te sibi nasci tua crededirat mater, 15 quae partus sui gemitum per tuam virginitatem consolabatur. Non fratres tui, non sorores hoc ex te dedecus exspectabant, quos omnes quasi uno gladio tui sceleris graviter sauciasti.
 
 
-[0371A] {#pl.16.0371a}
+[371A] {#pl.16.371a}
 16. Si fuisses communi sorte defuncta, deflessent te modicum propter desiderium parentes: sed exsultassent granditer, quia immaculatam praemisissent virginem, hostiam vivam Domino, propitiatricem videlicet delictorum. At nunc plangunt mortuam, et non mortuam: lugent vivam, et non vivam: mortuam utique gloria virginitatis, vivam dedecore turpitudinis.
 17. Iratus est pater suis visceribus, de quibus seminata es: maledicit suo utero mater, ex quo in hanc lucem infeliciter processisti. Nec tamen modum sui doloris reperiunt, nisi hoc solum 309 plane videntur habere solatium, quia te nec pater compulit, nec mater coegit ut virginitatem profitereris, quam ultro et propria voluntate professa es. Nam scio, cum multas tibi difficultates tuus proponeret genitor, cum arduum esse iter servandae virginitatis ingereret; non solum pertinaciter restitisti, 16 sed et revelationes tibi datas dixisti terribiles.
 
 
-[0371B] {#pl.16.0371b}
+[371B] {#pl.16.371b}
 18. In quantum ergo sibi mercedem sperabant ex eo quod tuo proposito non restiterunt, in tantum tibi intellige, misera, pondus judicii crescere; quia non servasti quod ultro promisisti. Quibus te spiris serpens ille nequissimus obligavit? Quibus te venenis infecit ille, qui Evam decepit; ut tanta te caecitate percuteret, tantam animae tuae faceret oblivionem?
 
 ### CAPUT V.
 
 
-[0371C] {#pl.16.0371c}
+[371C] {#pl.16.371c}
 CAPUT V.
 In memoriam ei revocat, quo die, quo ritu, quove populi concursu sacrata fuerit, addens sanguinem ei potius profundendum, quam violandam fidem: quod saecularium nuptiarum comparatione amplificat. Deinde objectionem ex Apostoli verbis petitam solvit.
 
 
-[0372A] {#pl.16.0372a}
+[372A] {#pl.16.372a}
 19. Non es memorata 17 diei sanctae Dominicae resurrectionis in quo divino altari te obtulisti velandam? In tanto, tamque solemni conventu Ecclesiae Dei, inter lumina neophytorum splendida, inter candidatos regni coelestis quasi Regi nuptura processeras. Non es memorata qualis ad te die illo facta est allocutio: Aspice, filia, intuere, virgo, et obliviscere populum tuum, et domum patris tui, et concupiscet Rex decorem tuum; quia ipse est Dominus Deus tuus (Psal. XLIV, 11, 12) ? Reminiscere ergo quantus ad Sponsi tui 18 et Domini nuptias convenerit populus. Servare te oportuit fidem, quam sub tantis testibus pollicita es, semper cogitare cui virginitatem spoponderis. Facilius te oportuit sanguinem cum spiritu fundere, quam perdere castitatem tuam.
 
 
-[0372B] {#pl.16.0372b}
+[372B] {#pl.16.372b}
 20. His tunc in illo die consecrationis tuae dictis, et multis super castitate tua praeconiis, sacro velamine tecta es; ubi omnis populus dotem tuam subscribens, non atramento, sed spiritu, pariter clamavit, Amen. Vincor lacrymis, 310 cum haec recordor: compungor stimulis, 19 cum haec humana exempla considero. Nam si inter 20 decem testes confectis sponsaliis, nuptiis consummatis, quaevis femina viro conjuncta mortali, non sine magno periculo perpetrat adulterium; quid quod inter innumerabiles testes Ecclesiae, coram angelis et exercitibus coeli facta copula spiritalis per adulterium solvitur? Nescio an possit ei condigna mors aut poena cogitari.
 
 
-[0372C] {#pl.16.0372c}
+[372C] {#pl.16.372c}
 21. Dicet aliquis: 21 Melius est nubere quam uri (I Cor. VII, 9) . Hoc dictum ad non pollicitam pertinet, ad nondum velatam. Caeterum quae se spopondit Christo, et sanctum velamen accepit, jam nupsit, jam immortali juncta est viro. Et jam si voluerit nubere communi lege conjugii, adulterium perpetrat, ancilla mortis efficitur. Si hoc ita est, quid de illa dicendum est quae occulta et furtiva turpitudine constupratur, et fingit se esse quod non est? 22 Habitu virgo, facto non virgo: bis adultera, et in actu, et in aspectu.
 
 ### CAPUT VI.
 
 
-[0373A] {#pl.16.0373a}
+[373A] {#pl.16.373a}
 CAPUT VI.
 Pergit ea commemorare, quibus illam a turpitudine deterreri oportuerat. Cum autem eadem jam ante triennium sinistra laborasset opinione, ipsius amentiam miratur, quod inimicos, amicos, ac Deum ipsum perinde spernens, nullum obicem non perfregerit.
 
 
-[0373B] {#pl.16.0373b}
+[373B] {#pl.16.373b}
 22. Sed ad te iterum redeo, quae oblivionem tantorum passa bonorum, 23 receptaculum tantorum malorum facta es. Quomodo tibi in actu illo ignominioso non veniebat in mentem habitus virginalis, processus in Ecclesiam inter virgineos choros? Quomodo oculos tuos non perstringebat lux vigiliarum: aures tuas non penetrabat hymnorum spiritalium cantus: mentem tuam non ventilabat lectionum coelestium virtus; hinc vel maxime ad te clamante Apostolo: Fugite fornicationem; quia omne peccatum quodcumque fecerit homo, extra corpus est: qui autem fornicatur, in corpus suum peccat (I Cor. VI, 17) ? Et cum dicit: In corpus suum; tamen in Christum eum peccare demonstrat. Nam subjungit: 24 An nescitis quoniam membra vestra templum est Spiritus sancti, quae habetis a Domino, et non estis 311 vestri; empti enim estis pretio magno, 25 glorificate, et portate Deum in corpore vestro (Ibid., 20) . Et iterum dicit: Fornicatio autem et omnis immunditia nec nominetur inter vos, sicut decet sanctos (Ephes. V, 3) . Et seposita omni adulatione, sententiam figit Apostolus: Hoc, inquit, scitote intelligentes quia omnis fornicator, aut immundus, aut avarus non erit haeres in regno Christi et Dei (Ibid., 5) .
 
 
-[0373C] {#pl.16.0373c}
+[373C] {#pl.16.373c}
 23. Haec tanta, et tam terribilia non tibi veniebant in mentem, cum ad illud opus nefarium tua membra peterentur? Sed mortifera te oblivio tamquam in gurgitem altissimum demergebat, et quasi captivam exsecrabilis libido ducebat.
 
 
-[0374A] {#pl.16.0374a}
+[374A] {#pl.16.374a}
 24. Nonne vel illum locum tabulis separatum, in quo in Ecclesia stabas, recordari debuisti, ad quem religiosae matronae et nobiles certatim currebant, tua oscula petentes, 26 quae sanctiores et digniores te erant? Nonne vel illa praecepta quae oculis tuis 27 ipse scriptus paries ingerebat, recordari debuisti: Divisa est mulier et virgo: quae non est nupta, cogitat quae Domini sunt, quomodo sit sancta corpore et spiritu (I Cor. VII, 34) . Tu autem in contrarium vertisti dictum, ita cogitans, ita agens ut nec corpore esses sancta, nec spiritu: corpore quidem, fornicando; spiritu autem, virginitatem mentiendo.
 25. Proh nefas! 28 solet fama subsequi factum, tua autem malum fama praevenit. Nam cum ante triennium rumor quidam et sussurratio de te fuisset, tu sinceritatem praetendebas, et vindictam de maledicis in Ecclesia postulabas publice. Quos aestus ego sustinui! Quos pater tuus pro tua sustinuit opinione labores, requirentes singulos, singulos astringentes; ut ad auctorem infamiae veniremus! Grave enim erat nobis et omnibus bonis intolerabile de Dei virgine vel turpe aliquid dici, vel credi.
 
 
-[0374B] {#pl.16.0374b}
+[374B] {#pl.16.374b}
 26. Nec hoc verita es, nec ante oculos habuisti; ne venires inimicis tuis in gaudium, et eos haberes infensos qui pro tua opinione laborabant. Multum audax, multum temeraria; ut te conscientia tua non terreret: sed simulata virginitate, putares te etiam Deum posse decipere. Sed ille qui dixit: Nihil occultum quod non revelabitur (Matth. X, 28) ; et vos, inquit, fecistis in occulto: ego autem in manifesto faciam (II Reg. X, 12) . Ille qui non mentitur, furtivum scelus deduxit in publicum, et in conspectu solis hujus tenebrarum vestrarum opera denudavit.
 
 
-[0374C] {#pl.16.0374c}
+[374C] {#pl.16.374c}
 27. 29 O quidquid praetendit sermo, crudeliora 312 occurrunt: et cupiens moderari, non invenit modum. Oblita es propositum, oblita parentes, oblita es Ecclesiam totam, oblita gloriam virginitatis, oblita honorem dignitatis, etiam oblita promissionem regni, oblita judicium terribile: amplexa es corruptionem, protulisti fructum confusionis; finem vero 30 mortem saevissimam, et interitum sempiternum.
 
 ### CAPUT VII.
 CAPUT VII.
 
 
-[0375A] {#pl.16.0375a}
+[375A] {#pl.16.375a}
 Omnem episcopalis officii curam illi a se praestitam fuisse asseverat: sed ipsam non solum inde nihil profecisse, verum etiam aliis objecisse grave scandalum, quod ostenditur in Evangelio severissima poena damnari.
 28. Et certe non habes quod de nostra negligentia conqueraris; quodcumque enim ad officium pastoris pertinet, et tibi et omnibus non negatum est. 31 Dilectio spiritalis adhibita, commonitio sancta non defuit. Oblita domum patris tui, ut scriptum est (Psal. XLIV, 11) , ad monasterium virginale transisti. Inter tot posita non solum dico tuta esse debueras, si voluisses; sed etiam tutelam aliis praestare potuisses. Sed frustra haec et alia provisa sunt.
 
 
-[0375B] {#pl.16.0375b}
+[375B] {#pl.16.375b}
 29. Frustra 32 hymnum virginitatis exposui; quo et gloriam propositi, et observantiam pariter decantares. Seminavi secus viam, seminavi in spinis, seminavi in petrosa; aut enim ex corde tuo verba mea volucres (Luc. VIII, 5 et seq.) , id est, daemones rapuerunt: aut malis tuis cogitationibus suffocata sunt, aut aruerunt nimio aestu libidinis. Heu me, quia ubi putabam aedificare aurum, argentum, lapides pretiosos, inventus sum lignum, fenum, stipulam, arsuras materias laborasse (I Cor. III, 12) ! Dicam et ego secundum prophetam: Heu me, quia factus sum sicut qui colligit 33 stipulam in messe (Michae. VII, 1) !
 30. Et quidem si tibi soli damnum fecisses, erat quidem tristitia, sed forsitan tolerabilis. Nunc vero quantas animas tuo scelere sauciasti, quantas animas propter te de proposito suo poenitere fecisti! Quanta labia etiam fidelium inquinata sunt, viam Domini blasphemando! Aperuit in nos gentilitas os suum: adversus sanctam Ecclesiam Synagoga Judaeorum 34 per tuum dedecus exsultavit.
 
 
-[0375C] {#pl.16.0375c}
+[375C] {#pl.16.375c}
 31. Quod si is qui unum scandalizaverit, mola circumligatus jactari debet in mare (Matth. XVIII, 6) ; quid de te pronuntias, per cujus scelus omnis anima sauciata est, et nomen Domini in gentibus blasphematum 313 est? Nonne quoties dicitur: O virgines, toties tibi cumulus iniquitatis augetur? Jaces ecce vulnerata, jaces ecce prostrata.
 
 ### CAPUT VIII.
 CAPUT VIII.
 
 
-[0376A] {#pl.16.0376a}
+[376A] {#pl.16.376a}
 Quaenam sit remedii quod adhibere cupit, difficultas atque ratio: suadere se ut ad poenitentiam non qualemcumque illa confugiat, sed congruam; cujus actus interior, nec non exteriora signa hic memorantur. Porro ejusdem beneficio fore, ut illa aeternae poenae immunitatem obtineat; si tamen eo in se fuerit severior, quo peccatum minus libere sit confessa. Ad quod etiam futuri judicii atrocitate ipsam accendit.
 32. Cupio prodesse, sed subvenire non possum; quia totum caput in dolore, et totum cor in moestitia: a pedibus usque ad caput, sicut ait Esaias, non est malagma imponere (Esai. I, 5, 6) . Infirmitas tua omne humanae medicinae exclusit auxilium. Et licet tam boni quam mali justa indignatione permoti, te omni 35 depopulatione dignam, te omni tormentorum genere discruciandam judicent, morte mulctandam, aut ignibus exurendam: ego tamen qui scio graviora facinorosis servari tormenta, et sine fine impias animas cruciatus manere, non temporales utique, sed aeternos; aliis te volo cruciatibus affici, profuturis utique, non animam perdituris.
 
 
-[0376B] {#pl.16.0376b}
+[376B] {#pl.16.376b}
 33. Ergo secundum divinam sententiam dabo consilium; solum enim et unicum 36 tentandum est remedium illud, quod divina vox per Ezechielem miseris porrigit: Nolo, inquit, mortem peccatoris, quantum ut convertatur, et vivat (Ezech. XXXIII, 11) . Et iterum post haec inquit Dominus, dixi: Convertere ad me. Numquid resina non est in Galaad, aut medicus non est ibi? Quare non ascendit sanitas filiae populi mei (Jerem. VIII, 22) ? Haec utique dicta poenitentiam sapiunt, hae sententiae Dei vocant ad poenitentiam 37 peccatores: poenitudo enim lapsis necessaria est, sicut vulneratis sunt necessaria medicamina.
 
 
-[0376C] {#pl.16.0376c}
+[376C] {#pl.16.376c}
 314 34. Sed quanta putas, et qualis necessaria poenitentia? Quae aut aequet crimina, aut certe excedat. Vide ergo si simplex hoc peccatum adulterii est, an duplex sit pro illa nece quae facta dicitur in occulto: et secundum conscientiae molem exhibenda est poenitentiae magnitudo. Poenitentia ergo non verbis agenda est, sed et facto. Haec autem sic agitur, si tibi ante oculos ponas de quanta gloria rueris, et de quo libro vitae nomen tuum deletum sit; et si te jam credas prope ipsas positam tenebras exteriores, ubi erit fletus oculorum, et stridor dentium sine fine. Cum haec certa fide, sicut est, animo conceperis, quia necesse est praevaricatricem animam tartareis poenis, et gehennae ignibus tradi, nec aliud remedium constitutum esse post unum baptismum quam poenitentiae solatium; quantamvis afflictionem, quantumvis laborem subire, esto contenta, dummodo ab aeternalibus poenis libereris.
 
 
-[0377A] {#pl.16.0377a}
+[377A] {#pl.16.377a}
 35. Ergo haec tu tecum cogitans, et mente retractans, facti tui ipsa judex esto crudelior. In primis omnis cura vitae hujus 38 interimenda tibi est, et quasi mortuam te existimans, sicut et es, quomodo possis reviviscere, cogita. Deinde lugubris tibi accipienda est vestis, et mens ac membra singula digna castigatione punienda. Amputentur crines, qui per vanam gloriam occasionem luxuriae praestiterunt. Defluant oculi lacrymis, qui masculum non simpliciter aspexerunt. Pallescat facies, quae quondam 39 irrubuit impudice. Denique totum corpus injuriis et jejuniis maceretur, cinere aspersum et opertum cilicio perhorrescat; quod male sibi de pulchritudine placuit. Cor vero sit liquescens tamquam cera, jejuniis inquietans seipsum, et cogitationibus ventilans, quare sit ab inimico subversum. Sensus etiam crucietur; quia in membra corporis cum haberet dominationem, malo cessit imperio.
 
 
-[0378A] {#pl.16.0378a}
+[378A] {#pl.16.378a}
 36. Talis vita, talis actio poenitentiae, si fuerit perseverans, audebit sperare, 40 etsi non gloriam, 315 certe poenae vacationem; dicit enim Deus: Convertimini ad me, et convertar ad vos. Convertimini ex toto corde vestro, in jejunio, et in fletu, et in planctu; dirumpite corda vestra, et non vestimentum; quoniam pius 41 et misericors est (Joel II, 22, 23) . Sic conversus magnus ille David justificatus est; sic Ninive peccatrix illa civitas incumbentem sibi evasit interitum (II Reg. XII, 13) . Peccator ergo si sibi ipsi non pepercerit, a Deo illi parcetur (Joan. III, 5 et seq.) . Et si futuras poenas gehennae perpetuas in hoc parvo vitae spatio compensaverit, seipsum ab aeterno judicio liberabit.
 
 
-[0378B] {#pl.16.0378b}
+[378B] {#pl.16.378b}
 37. Grandi plagae alta et prolixa opus est medicina: grande scelus grandem habet necessariam satisfactionem. 42 Nam non est dubium levius esse crimen, ubi peccatum suum ultro homo confitetur, et poenitet: at ubi celat mala sua, invitus detegitur, et nolens publicatur; illud gravius scelus est. Quod tibi utique provenisse negare non poteris. Et ideo fortius dolendum; quia peccatum est fortius.
 
 
-[0379A] {#pl.16.0379a}
+[379A] {#pl.16.379a}
 38. Si mente cernerent 43 homines peccatores quale judicium emittet Deus in mundo, et sensus humanus non dispergeretur vanitate saeculari, non infidelitate gravaretur: quantumvis et qualemvis cruciatum ad praesens libentissime sufferrent, etiamsi esset longior vita; dummodo in illas poenas aeterni ignis non incurrerent. Sed tu quae jam ingressa es agonem poenitentiae, insiste, misera: fortiter inhaere 44 tanquam in naufragiis tabulae, sperans per ipsam te de profundo criminum liberari. Inhaere poenitentiae usque ad extremum vitae, nec tibi praesumas ab humana die veniam dari; quia decipit te qui hoc tibi polliceri voluerit. Quae enim proprie in Dominum peccasti, 45 ab ipso solo te convenit in die judicii exspectare remedium.
 
 ### CAPUT IX.
 
 
-[0379B] {#pl.16.0379b}
+[379B] {#pl.16.379b}
 CAPUT IX.
 Objurgat virginis corruptorem; eumque Balthasaris exemplo terret. Quem deinde ut non contentus interno cruciatu, legitimam poenitentiam amplectatur, monet: postremo ne sibi de peccantium multitudine blandiatur, ipsi Sodomae et aliarum urbium incendium suggerens, ad confringendos inimici laqueos urget.
 39. De te autem quid dicam, filio serpentis, ministro diaboli, violatore templi Dei: qui in uno scelere duo crimina perpetrasti, adulterium utique et sacrilegium? Sacrilegium plane, ubi vas Christo oblatum, Domino dedicatum, dementi temeritate polluisti. Balthasar 316 rex ille Persarum, qui in vasis Domini, quae et a templo Hierosolymis fuerant a patre ejus ablata, bibere cum suis amicis et concubinis usurpavit; ipsa nocte angeli manu percussus crudeli morte punitus est (Dan. V, 30) : quid de te arbitraris, perdite pariter et perditor, qui vas rationabile consecratum Christo, 46 sanctificatum Spiritui sancto, impie temerasti, polluisti sacrilege, et tui propositi immemor, et judicii divini contempior? Melius fuerat omnino te non fuisse natum, 47 quam sic natum, ut te sibi gehenna proprium filium vindicaret.
 
 
-[0380A] {#pl.16.0380a}
+[380A] {#pl.16.380a}
 40. Et licet te ipsa conscientia sceleris agat per diversa praecipitem ( fugit enim impius (Prov. XXVIII, 1) , nemine persequente se ), licet te dirae imagines peccati dormientem quoque perterreant, non solum vigilantem; tamen ne quid a pastore ovi morbidae, vel moriturae medicaminis denegatum sit, do consilium. Petas ultro 48 carcerem poenitentiae, obstringas catenis viscera, animam tuam gemitibus jejuniisque crucies; sanctorum petas auxilium, jaceas sub pedibus electorum; ut non tibi cor impoenitens thesaurizet iram in die irae et justi judicii Dei, qui reddet unicuique secundum opera sua (Rom. II, 5, 6) . Nec te in eorum numerum constituas, quos luget Paulus: Qui ante peccaverunt, et non egerunt poenitentiam super immunditia et fornicatione et libidinibus quas gesserunt (II Cor. XII, 21) .
 
 
-[0380B] {#pl.16.0380b}
+[380B] {#pl.16.380b}
 41. Nec tibi de multitudine peccantium similium blandiaris, et dicas: Non solus hoc ego egi, multos habeo socios: sed recogita, quia multitudo sociorum impunitatem non facit criminum. Nam in Sodoma et Gomorrha et in totis quinque civitatibus innumerabiles utique habitabant populi, et omnes pariter qui libidinose corpora sua tractaverunt, igneis imbribus conflagrarunt (Gen. XIX, 25) : solus autem Loth de illo inevitabili incendio evasit (Ibid., 29) ; quia ab illa turpitudine se alienum praestiterat.
 42. Exclude ergo vel nunc, infelix, de corde tuo blandimenta serpentis, et luctu, et fletibus continuis, dum in corpore tuo immundo anima illa tenebrosa versatur, 49 remedium tibi in die necessitatis acquire, semper ante oculos tuos habens Apostoli sententiam: Quia omnes nos oportet manifestari ante tribunal Christi, ut referat unusquisque propria corporis sui secundum quod gessit, sive bonum, sive malum (II Cor. V, 10) .
 
 
-[0380C] {#pl.16.0380c}
+[380C] {#pl.16.380c}
 317
 CAPUT X.
 Ad virginem lapsam demum rediens, illi concitatas quasdam precationes et varios poenitentiae affectus e Scripturis hinc inde lectos suppeditat.
 
 
-[0381A] {#pl.16.0381a}
+[381A] {#pl.16.381a}
 43. Quis consoletur te, virgo filia Sion; quia magna facta est sicut mare contritio tua. Effunde sicut aquam cor tuum ante faciem Domini (Thren. II. 13, 19) : extolle ad eum manus tuas 50 pro remedio peccatorum tuorum. Accipe igitur lamentum. Et primum quidem nullo die quinquagesimus psalmus intermittatur; quia in tali negotio cantatus est: et usque ad versiculum illum: Cor contritum et humiliatum Deus non spernit (Psal. L, 19) , cum lacrymis gemituque percurre.
 44. Insuper etiam hanc lamentationem non sine compunctione cordis in conspectu Dei judicis funde: Quis dabit capiti meo aquam, et oculis meis fontem lacrymarum (Jerem. IX, 1) , ut defleam vulnera animae meae? Conversi sunt dies festi mei in luctum, et cantica in lamentationem (Amos VIII, 10) : recessit sonus hymnorum, et laetitia psalmorum, et successit stridor dentium et fletus oculorum. Obmutui et humiliata sum et silui a bonis, et dolor meus renovatus est. Concaluit cor meum intra me, et in meditatione mea exardescet ignis. Timor et tremor venerunt super me, et contexerunt me tenebrae (Psal. XXXVIII, 3, 4) . Abyssus circumdedit me, postremo demersit caput meum 51 in scissuras montium (Jonae II, 6) .
 
 
-[0381B] {#pl.16.0381b}
+[381B] {#pl.16.381b}
 45. Heu me, quia facta sum sicut Sodoma, et combusta sicut Gomorrha (Gen. XIX, 24) , quis miserabitur cineres meos? Durius offendi quam Sodoma; quia illa legem nesciens deliquerat, ego autem, accepta gratia, peccavi Domino. 52 Si homo peccet in hominem, erit qui interveniat: ego peccavi in Dominum, quem propitiatorem inveniam (I Reg. II, 25) ? Concepi dolorem, et peperi iniquitatem: lacum aperui et effodi eum, et incidi in foveam quam operata sum. Ideo conversus est dolor meus in caput meum, et in verticem meum iniquitas mea descendit. Immunditia mea ante pedes meos: non fui memor novissimorum, et cecidi miserabiliter (Psal. VII, 15 et seq.) .
 
 
-[0381C] {#pl.16.0381c}
+[381C] {#pl.16.381c}
 46. Non est qui consoletur me. O quam acerbus fructus luxuriae! Amarior felle, crudelior gladio. Quomodo facta sum in desolationem? Subito defeci, perii propter iniquitatem meam 53 velut e somno exsurgens; ideo in civitate Domini nullificata est imago mea (Psal. LXXII, 19, 20) . Deletum est de libro vitae nomen meum, facta sum sicut nectua in domicilio, sicut passer unicus in aedificio: non est qui consoletur me. Considero a 318 dextris, et video quia non est qui agnoscat me (Psal. CI, 7 et seq.) Periit fuga a me, et non est qui requirat animam meam (Psal. CXLI, 5) . Facta sum sicut vas perditum, audivi vituperationem omnium circa me habitantium. Vae diei illi in quo me 54 infelix genuit mater, et lux ista crudelis excepit! Oportuerat me non fuisse natam, quam sic in gentibus fabula fierem (Psal. XXX, 13, 14) . Propter me confusio facta est omnibus famulis Domini, et eum digne colentibus (Job. III, 3) .
 
 
-[0382A] {#pl.16.0382a}
+[382A] {#pl.16.382a}
 47. Lugete me, montes et colles; lugete me, fontes et flumina; quia fletus filia ego sum. Lugete me, bestiae silvarum, reptilia terrae, et volucres coeli, et omnis anima quae vita frueris. Nam vos beatae, ferae et volucres, quibus nullus metus de inferis, neque post mortem reddenda est ratio: in nos manet poena crudelis tartari, quia habentes sensum, delinquimus; ideo non est pax peccatoribus.
 
 
-[0382B] {#pl.16.0382b}
+[382B] {#pl.16.382b}
 48. 55 Meum peccatum, mea iniquitas, non sunt similia offensis hominum; quia impietas est. Carnem pollicita servare virginem, et castitatem professa publice, mentita sum Domino; ideo non est mihi fiducia invocandi Dominum altissimum, quia obstructum est 56 os delinquentium. Nam meum malum Propheta cecinit, quod qui elongant se a Deo, peribunt: disperdit omnem fornicantem a se (Ps. LXXII, 27) . Et iterum: Adhaesit lingua mea faucibus meis, et in pulverem mortis deductus sum (Psal. XXI, 16) .
 
 
-[0382C] {#pl.16.0382c}
+[382C] {#pl.16.382c}
 49. Verumtamen clamabo ad Dominum, cum adhuc tempus est, dum datur spatium; quia in morte non est memoria, et in inferno non est confessio: Domine, ne in ira tua arguas me, neque in furore tuo corripias me. Quoniam sagittae tuae infixae sunt mihi, nec est sanitas in carne mea a vultu irae tuae: non est pax ossibus meis a facie peccatorum meorum. Quoniam iniquitates meae 57 superposuerunt caput meum, et sicut onus grave gravatae sunt super me. Computruerunt et deterioraverunt cicatrices meae, a facie insipientiae meae. Miseriis afflicta sum, et curvata usque in finem, rugio a gemitu cordis mei (Psal. XXXVII, 1, 9) . Cor meum turbatum est intra me, dereliquit me virtus mea, et lumen oculorum meorum non est mecum (Psal. XXXVII, 1-9) . Deus, repulisti me et destruxisti me, ostendisti mihi dura, potasti me vino compunctionis (Psal. LIX. 4, 5) : expulsa sum ab oculis tuis, jam non adjiciam 58 ut resurgam ad templum sanctum tuum, et facta sum in exterminio.
 
 
-[0383A] {#pl.16.0383a}
+[383A] {#pl.16.383a}
 50. Quae utilitas in sanguine tuo, dum descendi in corruptionem (Psal. XXIX, 10) ? Numquid mortuis facies mirabilia, aut medici suscitabunt (Psal. LXXXVII, 11) ? Tuus sermo est, tuapromissio est: Nolo mortem peccatoris, 59 sed conversionem et vivat (Ezech. XXXIII, 11) : ad te, Deus meus, mea conversio; 319 quia solus potes renovare omnia, et ab inferis animas revocas. Tu solvis compeditos: tu, Deus, allisos erigis, caecos illuminas, mortuos suscitas.
 51. Erravi sicut ovis perdita (Psal. CXVIII, 176) : require famulam tuam, ne lupus crudelis glutiat me. Multi dicunt animae meae: Non est salus illi in Deo ejus (Psal. III, 3) . Sed tuum consilium tecum est. (Psal. CVIII, 84) . Quot sunt dies famulae tuae, quando facies mecum judicium? Sed ne intres in judicium cum famula tua (Psal. CXLII, 2) . Defecit in salutari tuo anima mea, defecerunt in lacrymas oculi mei, effusa est in terram gloria mea (Psal. CXVIII, 81) . Quando respiciens restitues animam meam (Psal. XXXIV, 17) ? Propter iniquitatem meam corripuisti me, et tabescere fecisti sicut araneam animam meam (Psal. XXXVIII, 12) . Memento, Domine, quod pulvis sum: vide humilitatem meam, 320 et laborem meum, et remitte omnia peccata mea (Psal. XXIV, 18) . Remitte mihi ut refrigerer, priusquam abeam, et amplius non ero, 60 nec in inferno erit confessio (Psal. XXXVIII, 14) .
 
 
-[0384A] {#pl.16.0384a}
+[384A] {#pl.16.384a}
 52. Potens es, Domine, conscindere saccum et praecingere me laetitia (Psal. XXIX, 12) : dirumpere vincula mea, quibus ligata sum atque constricta, qui Rahab sordidam non aspernatus es (Josue VI, 17) . Iram tuam, Domine, aufer a me, quia peccavi tibi crudeliter, donec justifices causam meam, et educas me in lumine. Deus virtutum, 61 da poenitentiae effectum, confessioni perseverantiam; ne me induret deceptor animae. Hoc mihi donum, hanc mihi gratiam de tuo fonte praestari cupio, Deus; ut in aeternum tibi confitear: qui vivis et regnas in Trinitate in saecula saeculorum. Amen.
 
 
-[16] {#pl.16.16}
+[16] {#pl.16.16.2}
 Haec omnia usque ad sequentem numerum, quae in superioribus ed. desiderabantur, nostrae ex mss. Floriacensi ac Regio-montano accesserunt. Eadem quoque in Pseudohieronymi exstat epistola: sed illis praemittuntur ibidem ista verba: Puto levius esse crimen, ubi homo peccatum suum ultro confitetur, quam ubi celans mala, invitus detegitur, et nolens publicatur. Nemo autem non videt eadem illa pugnare cum mente auctoris; hic enim non suum, sed alienum crimen detegit. Nam quod infra dicitur comceptum scelus, hoc quidem nihil aliud signat, nisi cognitum scelus et silentio hactenus pressum. Huc etiam accedit quod eadem verba sine ulla fere mutatione reperiuntur cap. 8, num. 36, unde ab imperito quopiam in hunc locum translata fuisse oppido credibile est. Pseudohieronymus, cum fuerit tumidum, quamvis suppuratum, evaporans, etc. Minus concinne. Mss. nonnulli, A veritate verba oris mei, etc. Edit. et pauci mss., . . . . et an ex justo dolore procedant. Aliquot mss., insanus dolor, unus insatiabilis dolor. Lectio minus elegans, at prior minime displicet. Omnes edit. ac mss. non pauci cum Pseudohier., Non licet nominari quod est; alii aliquot, non lilium nominari, quod non est; at manifestum est ad perfectam sententiam ex aliis et edit. verbum accersendum esse. Lilii porro hic mentio fit, quod Susannae vocabulo flos ille, non secus ac rosa significentur. Edit., Et quoties dico. Eaedem edit., in pallore auri. Edit. ac mss. aliquot, virginitatis decorem. Ita mss. non pauci ac Pseudohier.: alii vero et omnes edit., Nonne tuae faciem conscientiae commissa . . . inclinant et premunt. Infra autem ubi omnes edit. ac mss. quatuor, alicujus forsitan delicti, alii mss. maximo numero omittunt forsitan. Amerb. Gill. ac Rom. edit. cum mss. aliquot, et immaculato thoro: Erasm. et plures mss. et immaculato choro, nonnulli . . . clero. Mss. aliquot, redditura est forsitan. Haud incommode. Non pauci mss. potuit maculare. Edit. ac pauci mss., voluisti violari. Mss. nonnulli, Istud autem pudor prohibuit. Habentur non multum absimilia in Exhortatione Virginitatis cap. 4, num. 26. Revelationes eo saeculo raras non fuisse, tum ex ipsiusmet Ambrosii Vita, tum ex aliis cooevis auctoribus cognoscere est. Quod autem nonnullas tamquam frivolas aut superstitiosas rejiciunt heterodoxi, hoc minime officit veritati sanctarum ac divinarum. Cujusmodi si revera quae hic referuntur, exstiterunt, eo graviori flagitio Susanna illa sese polluit. Rom. edit ex Pseudohier. sola, diem sanctum, diem Dominicae resurrectionis. Et post pauca cum vet. edit. et mss. plerisque, inter lumina illa splendida regni coelestis; nos autem ex eodem Pseudohieronymo, et cod. Flav. et Regiom. locum restituimus; licet in Regiom. post vocem neophytorum, subjungatur luminaria angelorum, quod in contextus seriem recipiendum esse non putavimus. Caeterum hoc loco bene multa occurrunt, quae ad veterem Ecclesiae pertinent disciplinam. Primo enim discimus in more fuisse, ut recens baptizati cereos accensos manu gestarent: deinde quod jam in Exhort. Virgin. cap. 7, num. 42, docuerat, velandis virginibus festum paschatis olim destinatum, sicut et Dominicam nativitatis, ut supra lib. III de Virgin., cap. I, n. 1, idem tradiderat; quibus praeterea natales Apostolorum adjunxit Gelasius Pontifex Rom.; tum ad ejusmodi consecrationem populi concursum fieri; ac demum ad virginem sermonem haberi consuevisse. Qua de re adisis lib. III de Virg. supra citatum. Mss. aliquot, et Domini sponsalia. Edit. ac pauci mss., cum haec exempla . . . . Quid putas fore, si inter, etc. Forte numerus definitus pro indefinito, vel etiam major pro minore. Attamen Fran. Hotmannus lib. de Sponsalibus, cap. 3, ita hunc locum interpretatur, ut ex eo totidem testes ad sponsalium validitatem olim necessarios fuisse asserat. Et hunc etiam numerum quondam ad legitimos actus fuisse necessarium Arcadii Constit. in L. D. de Test. et Legis Mamil. cap. 5, notisque scripta ex Val. Probo edicti praetorii particula citatis, ostendit Brissonius Select. ex Jure Civ. antiquit. lib. II. Quod autem paulo post subjungitur de periculo adulterorum, longo quidem tempore his nulla capitis poena constituta fuit apud Romanos, ut August. auctor est lib. de Civit. Dei, cap. 5. Et hoc adeo verum existimant jurisconsulti, ut sicubi poenam capitalem aut sanguinis in adulteros a primis imperatoribus latam reperiant, de civili morte, puta deportatione, condemnatione ad metalla, vel de simplici exilio dictum accipiant. At Constantinus Magnus ut religionis ita et castitatis vindex, legem de adulteris ultimo supplicio afficiendis primus tulit. Auxit etiam hanc poenam Constans ejus filius lege, quam Baronius ad an. 339 refert, ut in hujusmodi reos tamquam in parricidas culeo vel igni animadverteretur imperans. Verum legem hanc non diu ad apices observatam esse intelligimus ex Amm. Marcellini lib. XXVIII, cap. 1. Multa insuper privatim in adulteros deprehensos permittebantur, ut spoliatio, verberatio, rhaphanismus, mutilatio, immo etiam, uti a nobis libro de Virginitate, cap. 7, num. 35, observatum est, caedes. Mss. nonnulli, Melius volo nubere. Hanc autem objectionem sibi jam alibi propositam eodem plane modo expedierat Ambrosius. Edit. ac mss., habitus virginitatis. Quatuor mss., et spectaculum tantorum, etc. Iterum autem ubi nos ex potiori parte mss. ad te clamante Apostolo; alii legunt, adtende clamantem Apostolum: edit. vero hinc, Rom. hoc, vel maxime clamante, etc. Solus codex Regiom. habet, An nescitis, usque ad non estis vestri: sed cum haec optime cum serie orationis quadrent, neque rarum sit Scripturae locos in mss. occurrere haud parum decurtatos; eadem in textum recipere non dubitavimus. Mss. aliquot, glorificate Dominum in corpore vestro. Et infra, in regno Dei. Rom. edit., quasi sanctioris et dignioris; vet. autem, ac mss. hoc tantum dissident, quod horum non pauci pro, te erant, scriptorum lapsu habent, steterant. Porro non sunt obeunda perfunctorie, quae hoc in capite continentur ad antiquam disciplinam pertinentia. Nimirum statim ab ejus initio docet vestem suam peculiarem fuisse virginibus, easque non singulas, sed multas simul ad Ecclesiam e monasterio processisse: hoc autem loco illis attributam in Ecclesia sedem non a viris solum, sed etiam ab aliis feminis separatam, nec non honoris causa matronas nobiles pacis osculum ab illis petere consuevisse; ac demum inscriptas fuisse parieti Scripturae sententias, quibus eaedem virgines officii sui commonerentur. Nonnulli mss., ipsa scriptura ingerebat. Quidam mss., Dolet famam subsequi factum, tua autem ad malum fama pervenit . . . et subsannatio de te fuisset. Rom. edit. et Pseudohier.: O, inquit, qui praetendit sermonem, crudeliora occurrit; Pseudohier., incurrit: melius; Paris. edit., crudelior occurrit; nec incommode id quidem; sed tamen in aliarum edit. ac mss. lectione nihil mutandum. Mortem saevissimam, hoc est, angore animi ac desperatione nisi dignos poenitentiae fructus faciat, plenam. Nec enim unquam apud christianos virgines votifragae violenta morte affectae, quemadmodum apud ethnicos vestales in terra vivae defodiebantur. Codex Regiom., Lectio spiritalis; et continuo post Pseudohieronymus, communio sancta. Licet autem haec ingressa dicatur in monasterium, cum tamen eo tempore parthenonum aditus invisentibus viris concederetur, mirum utique non est si perditorum hominum temeritate hunc etiam in locum irrepere culpa potuerit. Hymnum quandoque sumi pro omni Scriptura, sed maxime pro psalmis Davidicis jam a nobis annotatum est lib. de Fuga saeculi, cap. 4, num. 20. Et hinc forte non injuria dici possit hymnum Virginitatis hoc loco nihil aliud esse, nisi aut inscriptae illae parieti sententiae, de quibus supra: aut quod probabilius est, ultimam psalmi 44 partem; ea quippe scilicet a versiculo 10, usque ad ultimum, multa quae ad gloriam et observantiam virginalis propositi pertinent, continentur; id est, sponsarum Christi dignitas, et quibus easdem ornari convenit, dotes ac virtutes. Si quis vero de hymno aliquo ad eum usum composito malit intelligi, non pertinacius obluctabimur; supra enim, cap. 5, ubi n. 18 quaedam ex eo psalmo memoravit fuisse recitata, paulo post subdit, His . . . dictis et multis supra castitate tua praeconiis; quae quidem verba non nimium coacte ad hujusmodi hymnum referri possunt. Pauci mss., spinam in messe? Et quidem si te solam, etc. Plurimi codd. perpetuo dedecore exsultabit; nonnulli, exsultavit. Floriac. codex et Pseudohier., depopulatione dedecoratam. Mss. nonnulli, tentandum est auxilium illud. Post vocem peccatores, Rom. edit. e Pseudohier. in textum transtulerat revocant ab errore, quae in ant. edit. ac mss. nostris desiderantur. Ita omnes edit. cum mss. multo pluribus: Pseudohier. autem cum mss. duobus, intermittenda tibi est. Minus concinne. Hic porro summatim poenitentiae exercitia proponuntur, tam interiora quam exteriora. In quibus lugubrem vestem et capillorum resecationem numerari si quis mirabitur, adeat Morinum de Administ. Poenit. lib. IV, cap. 17, num. 7 et seq. ubi eadem illa tunc temporis poenitentibus imperata esse reperiet. Verum cum agatur hoc loco de virgine Deo consecrata, alia difficultas ex usu praesenti quo solet sacris virginibus coma tonderi, oboritur. Atqui certum est olim hac in re variam pro varietate locorum fuisse disciplinam. Etenim praeter synodi Gangr. anno, ut volunt, 324, celebratae can. 17, velatis virginibus, ut non levibus rationibus contra Baronium a quo idem canon de mulierculis quibusdam haereticis in Notis ad Martyrol. Rom. XII kal. Oct. intelligitur, defendit Gothofredus, ergo praeter hunc can. tonsura sub anathemate virginibus interdicentem, exstat, ipso quoque fatente Baronio, Theodosii lex 27, de Episc. et Cleric., qua illud ipsum eisdem virginibus prohibetur. Data fuit ea lex an. 390, et de consensu quidem episcoporum; cum eadem quoque anathematis poena imposita sit. Puellas sacras crinem aluisse ac sponsarum instar sparsum gessisse auctor est Optatus Milevitanus. Ambrosius etiam lib. de Instit. Virg. cap. 17 et Augustinus epist. 109 satis declarant, apud populares suos ut virgines comam deponerent, morem non fuisse. Neque vero illud idem parum aperte indicat Hieronymus epist. 48, ad Sabinianum, quando quidem eum capillos amoris obsides accepisse docet ab ea moniali, quam corruperat in monasterio Bethlehemitico, in quod illa cum Romae velum accepisset, se receperat. Contra vero idem Hieronymus citata epist. tradit obtinuisse in Aegypti et Syriae monasteriis, ut tam Virgo quam vidua, quae se Deo voverint . . . crinem monasteriorum matribus offerrent desecandum. Huc adde Palladium in Lausiacis, cap. 41, ubi virginum hujusmodi fuisse habitum scribit, ut essent tonsae et cucullatae. Citatur praeterea can. 66 Nicaen. Alph. Pisani; nec non etiam Athanasii de Vera virgin. pro eodem usu, qui tandem solus invaluit, cum feminae sanctimoniales poenitentiae insignibus sese non minus quam monachos gloriari pia aemulatione testatum vellent. Sed de his praeter memoratos auctores luculenter egerunt Spencaeus lib. V de Voti Redempt., cap. 3; Menardus noster in Sacram. Gregor. pag. 212; Heeften Disquis. Monast. lib. V, disq. 7, et Thomassin Discipl. Eccles., part. I, lib. I, cap. 50. Omnes edit. ac mss. aliquot, viruit impudice. Minime male; viruit enim sumi eleganter potest pro viguit, quo sensu Tullius viriditatem habere, et Horatius virere genua dixerunt: alii tamen mss. plures ac potiores, irrubuit impudice. Neque hoc ipsum magis inscite; nam praeterquam quod inter pallescat et irrubuit concinnius est antitheton, rubor in facie ut bonae valetudinis, ita etiam vehementis affectus indicium est. Iterum pro injuriis et jejuniis, mss. nonnulli, incuria et jejuniis. Non absurde quidem, sed tamen non mutanda vox injuriis; idem enim est ac rigida et aspera castigatione, ut lib. II de Abraham, cap. 8, num. 51, vitula dicitur domari injuriis. Postremo ubi omnes edit. ac mss. excepto Flor.. de pulchritudine placuit; idem Flor. habet, de turpitudine placuit. Codex Regiom., etsi non coronam, tamen veniam, et certam poenae evacuationem: reliqui autem et edit. nihil differunt, nisi quod ubi edit. ac pauci mss. praeferunt, vacuationem aut evacuationem; alii mss. magno numero legunt, vacationem. Non desunt porro qui cum ex his verbis tum ex aliis epist. 2 ad Horont. Ambrosium accedere Veterum quorumdam opinioni, qua feruntur inter beatorum gloriam ac damnatorum poenas medium quemdam statum admisisse, de quo dicetur ad eamdem epist. Hoc autem loco tantum monemus tangi quidem ab Auctore difficultatem, sed inexaminatam praetermitti. Hic enim oratoria concessio est, quasi diceret, et si gloriam adipisci non contingeret, de quo non disputo; saltem poenarum obtinebis immunitatem. Si quis tamen exsortem gloriae futuram illam virginem ab Auctore affirmari contendat, dummodo non gloriam omnem intelligat, sed singularem illam quae virginibus pactam coelesti sponso fidem servantibus destinata est, manus dabimus. Edit et quidam mss., et misericors sum. Sequenti sententiae quam apud Pseudohier. ipso statim hujus libri initio exstare diximus, proprium hunc locum esse negabit nemo. Eadem autem discere est illam priscorum temporum fuisse disciplinam, ut qui occultorum criminum ab aliis insimulabantur apud episcopum, sedulo peracta inquisitione, gravioribus poenis condemnarentur, quam si seipsos ultro accusassent. Qua de re consulat, cui libuerit, Morinum, de Administ. Poenit. lib. I, cap. 10, et lib. II, cap. 6. Omnes edit. ac mss. aliquot, homines peccatores (edit. Rom. cum Pseudohier. delevit peccatores) judicium imminet mundo, sensus humanus . . . . . si non infidelitate gravaretur, Rom. edit. et Pseudohier. gravarentur; caeteri mss. magis apposite ut in contextu. Edit. omnes, et quidam mss. cum Pseudohier., tanquam naufragus tabulae, sperans per ipsam; reliqui mss., tanquam in naufragiis, etc., nisi quod omittitur in Floriac., per ipsam. Infra vero ubi edit. eaedem cum paucis mss. ab humano die posse veniam dari, et rursus, ab illo solo quaere remedium; alii mss. numerosiores nobiscum faciunt, excepto quod in ultima parte multi exhibent, ab ipso quaere remedium: Flor. autem ac Regiom., ab illo solo te convenit, etc. Quos quia scriptoribus breviare, quam producere magis consuetum, hic praeferimus. Caeterum qui e postremis hisce periodis huic auctori novatianorum haeresim attribuunt, eos nulla certa niti ratione in Admonitione demonstratum est. Mss. magno numero, ab ipso quaere in die judicii remedium. Cod. Flor. et Regiom., sanctificatum a Spiritu sancto; Pseudohier., sanctificatum Spiritu sancto: Regiom. solus consequenter, temerario et impio polluisti sacrilegio. Ita ms. Flor.; alii autem et edit., quam te sibi gehenna proprium filium vindicaret; in plerisque mss. voces proprium filium non leguntur. Non pauci mss., turrem poenitentiae. Minime male; poenitentia enim propugnaculi cujusdam instar ab ira divina tutos nos praestat. Sed potest etiam eo referri, quod Ambrosio familiare est Adamum post expulsionem suam e paradiso in castello religatum dicere: forte quia mos erat in loco munito asservari noxios, quod cum aliorum mss. atque edit. omnium lectione sensu convenit. Plures mss. et Pseudohier., remedium tibi necessitatis. Omnes edit., pro remedio animae tuae et peccatorum, etc. Omnes mss. cum Pseudohier. ut in contextu. Mss. aliquot, fissuras montium; Regiom. cum Pseudohier., in fossuras (Pseud., in scissura) inferni. Et infra idem ms. solus, miserebitur sceleribus meis. Si homo . . . . in Dominum, desunt istaec propemodum in mss.; in nonnullis tamen, et cunctis edit. nec non apud Pseudohier. inveniuntur. Ita mss. omnes: edit. vero, et Pseudoh., velut somnium surgentis. Et sequenti versu pro vilificata est, quod erat in omnibus edit. et mss. aliquot, alii mss. exhibent, nullificata sum, partim ut in contextu. Omnes edit. cum mss. aliquot, et Pseudohier., me infelix (Rom. et Pseud.., infelicem) uterus genuit; alii magno numero ut in textu. Vet. edit. Meum est peccatum, mea est iniquitas. Non sunt similia offensa hominum; quia horribilis haec impietas est, carne pollicita servare virginem, et castitatem professa publice mentita sum Deo. Rom. edit., . . . carne polluere virginitatem, et castitatem professam publice, etc. Mss. vero in lectionem nostram consentiunt nisi quod pro carnem pollicita, duo praeferunt, carnem pollutam, unus, carne polluta, alius denique, carnem pollicitam: quae scriptoribus imputanda esse non videt nemo. Iterum expressam publice professae virginitatis mentionem observes licet. Codex Regiom., os loquentium iniqua. Rursus vero ubi omnes edit. Adhaesit anima faucibus meis; omnes mss. exhibent. Adhaesit lingua mea, etc.; quam quidem lectionem Scripturae textus, omnesque ipsius versiones confirmant. Tres mss. cum Pseudohier., supergressae sunt. Omnes edit., ut respiciam; omnes mss. partim ut surgam, partim ut resurgam. Ita mss. duobus exceptis, ubi pro sed conversionem, legimus sed ut convertatur; vet. edit., sed conversionem ut possit vivere. Ad te, Deus meus, conversio, quia solus; Rom. sed conversionem et vivam ut possim vivere, ad te, Deus, me converto, qui solus; Pseudohier., sed conversionem. Ut possim vivere, ad te Deus conversio mea; quia solus, etc. Hic desinit tractatus apud Hieronymum: at Rom. edit. solum resciderat, nec in inferno erit confessio, quod mendose restituerant Paris. edit. hoc modo, nec inferior erit confessio. Consequenter autem post voces Potens es, Domine, aberant e cunctis edit. conscindere saccum meum, et praecingere me laetitia, quod in hanc nostram ex mss. fere omnibus proposito neutiquam incongruum reposuimus. Tres mss., Da patientiae effectum. Infra vero ubi omnes edit. et quidam mss., praestare cupio, Deus; ut in aeternum, etc.; mss. multo plures locum ita contrahunt, praestari cupio, Deus qui regnas in trinitate (tres, in aeternitate) in saecula, etc.

@@ -1,17 +1,17 @@
 ---
-id: pg.060.3362
-sigla: pg.60.on-charity-de-caritate
+id: pg.060.3362.grc
+work: pg.060.3362
 title: "On Charity (De caritate)"
-work: "On Charity (De caritate)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 60"
+authority-type: father
+edition: "PG 60"
 columns: "773–775"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3362.xml)"
 status: current
-anchors: "sigla.reference — {#pg.60.colN}"
+anchors: "migne-column — {#pg.60.colN}"
 ---
 
 # On Charity (De caritate)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.60.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 60  
 **Columns**: 773–775  
-
 [773] {#pg.60.773}
 
 ### [861] Περὶ ἀγάπης.

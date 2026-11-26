@@ -1,17 +1,17 @@
 ---
-id: pl.189.4558
-sigla: pl.189.meditations
+id: pl.189.4558.la
+work: pl.189.4558
 title: "Meditations"
-work: "Meditations"
 creator: "Arnald of Bonneval"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4558.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Meditations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Arnald of Bonneval  
 **Series**: PL 189  
 **Columns**: 189  
-
 [189] {#pl.189.189}
 Meditationes
 ERNALDI ABBATIS MEDITATIONES.Opp. S. Cypriani ed. Joannis Felli Oxoniensis episcopi; Oxon. et Paris. 1700, fol.
@@ -330,5 +329,5 @@ Vae autem his qui amiserunt sustinentiam, hoc est, clypeum fortium; et maledictu
 Nam etsi sint aquilis velociores, ut contemplativos velocitate intellectus supervolent: et si leonibus fortiores, ut in fortitudine operis veros praedicatores superent: tamen si de se praesumentes clypeum salutis abjiciant, erunt corruentes coram inimicis suis. Qui autem confidit in Domino sicut mons Sion, non commovebitur in aeternum. Sed maluit Saul incumbere super hastam suam quam inniti super Dominum: idcirco baculus Aegypti arundineus perforavit manum ejus. Sua eum hasta, et suus auriga, qui currum insolentiae ejus agitabat, interfecit. Sciebam, inquit, quod vivere non posset. Nescit enim humiliari arrogantis obstinatio, ut vivere possit. Jube, rex justissime David, puero tuo, hoc est spiritui purae discretionis, ut interficiat in me Amalecitam hunc armigerum Saulis, qui ausus est etiam nunc quotidie manum mittere in me.
 
 
-[189] {#pl.189.189}
+[189] {#pl.189.189.2}
 Noli timere, filia. Opus hoc in vetusto codice Laudensi, qui auctori ipse videtur coaevus, repertum, reliquis ejus scriptis addendum duximus, licet tractatus istiusmodi in vulgatis catalogis nulla mentio habeatur.

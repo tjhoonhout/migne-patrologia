@@ -1,17 +1,17 @@
 ---
-id: pl.127.876
-sigla: pl.127.catalogue-of-the-supreme-pontiffs
+id: pl.127.876.la
+work: pl.127.876
 title: "Catalogue of the Supreme Pontiffs"
-work: "Catalogue of the Supreme Pontiffs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/876.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Catalogue of the Supreme Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Uncertain author  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Catalogus summorum pontificorum
 CATALOGUS SUMMORUM PONTIFICUM Ex eodem Chronico Farfensi, scripto circa finem saeculi undecimi, sed ex vetustiori cocide (ut videtur) excerptus, cum a S. Petro pertingat ad Benedictum ejus nominis VII, nempe ad Christi annum 984. Hoc in Catalogo exprimuntur non modo anni, menses ac dies, quibus pontifices singuli sederunt, sed etiam anni. menses ac dies interpontificii seu vacationis sedis usque ad Benedictum III.

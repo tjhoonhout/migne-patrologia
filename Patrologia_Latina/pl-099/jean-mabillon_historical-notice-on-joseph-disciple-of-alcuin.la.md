@@ -1,17 +1,17 @@
 ---
-id: pl.099.6562
-sigla: pl.99.historical-notice-on-joseph-disciple-of-alcuin
+id: pl.099.6562.la
+work: pl.099.6562
 title: "Historical notice on Joseph, Disciple of Alcuin"
-work: "Historical notice on Joseph, Disciple of Alcuin"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6562.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Historical notice on Joseph, Disciple of Alcuin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Notitia historica
 NOTITIA HISTORICA IN JOSEPHUM.(Ex Mabillonio, Act. SS. Ord. S. Ben.)

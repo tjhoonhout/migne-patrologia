@@ -1,17 +1,17 @@
 ---
-id: pl.102.3490
-sigla: pl.102.epistle-of-charlemagne-to-pope-leo
+id: pl.102.3490.la
+work: pl.102.3490
 title: "Epistle of Charlemagne to Pope Leo"
-work: "Epistle of Charlemagne to Pope Leo"
 creator: "Charlemagne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3490.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Epistle of Charlemagne to Pope Leo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Charlemagne  
 **Series**: PL 102  
 **Columns**: 102  
-
 [102] {#pl.102.102}
 Epistola Caroli Magni ad Leonem Papam
 EPISTOLA CAROLI MAGNI AD LEONEM PAPAM De processione Spiritus sancti, quam edidit Smaragdus abbas.

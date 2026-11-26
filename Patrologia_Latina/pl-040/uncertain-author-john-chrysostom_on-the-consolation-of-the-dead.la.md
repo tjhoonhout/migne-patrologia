@@ -1,17 +1,17 @@
 ---
-id: pl.040.2318
-sigla: pl.40.on-the-consolation-of-the-dead
+id: pl.040.2318.la
+work: pl.040.2318
 title: "On the Consolation of the Dead"
-work: "On the Consolation of the Dead"
 creator: "Uncertain author (John Chrysostom?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2318.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Consolation of the Dead
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (John Chrysostom?)  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De consolatione mortuorum
 DE CONSOLATIONE MORTUORUM
@@ -107,5 +106,5 @@ Terge igitur lacrymas, intermitte suspiria, compesce gemitus, o fidelis; et pro 
 Ostensa igitur, fratres, mortis communis 45 , ostensa lacrymarum interdictione, monstrata veterum adhuc fragilitate et non Christianitatis virtute, monstrato Domini sacramento et Apostolorum de resurrectione documento, commemoratis Apostolorum actibus, et martyrum passionibus, ostenso praeterea David exemplo, et gentilis hominis insuper facto, ad ultimum exposita et noxia et utili tristitia, illa quae nocet, ista quae per poenitentiam salvat: his omnibus sic ostensis, quid nos facere jam aliud oportet, fratres, quam gratias agentes Deo Patri dicere, Fiat voluntas tua sicut in coelo et in terra (Matth. VI, 10) : tu dedisti vitam, tu constituisti mortem; tu inducis in saeculum, tu educis de saeculo, et cum eduxeris servas; nihil enim deperit tuorum, qui nec capillum capitis eorum perire dixisti (Luc. XXI, 18) . Auferes enim spiritum eorum, et deficient, et in terram suam revertentur; sed emittes spiritum tuum et creabuntur, et renovabis faciem terrae (Psal. CIII, 29, 30) ? Haec verba, fratres, digna fidelibus, haec medicina salutaris: hac spongia consolationis detersus oculus, hoc infusus collyrio rationis, non modo caecitatem ex desperatione non sentiet, sed nec lippes aliquas tristitiae sustinebit; quin potius oculis cordis lucida cuncta respiciens, dicet secundum patientissimum illum Job, Dominus dedit, Dominus abstulit; sicut Domino visum est, ita factum est: sit nomen Domini benedictum (Job I, 21) in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Editi hic addunt, et horretur. Editi addunt, spiritualibus debemus armari praesidiis. Illud ergo primo, etc. Alias, et qui tibi hanc intulit necessitatem, sufficiens est per aliam occasionem supplere. Forte, interdum. Ms. Corbeiensis, more. Ms. Corbeiensis, Christi adhuc (forte, adventu) pendente. Mss., totius. Editi, uno sermone ut utramque doctrinam. Ms., induetur. Sic Ms. Corbeiensis. At editi, multo enim magis melius. Ms. Corbeiensis, et adventare Domino. Ms. non habet, a corporalibus. Ms., errorum casus saeculi praeparati. Ms., conregnaturos. Sic Ms. Corbeiensis. At editi, mortuorum. Editi addunt, inspirata. Editi, videri non potest. Editi, contradictio. Editi hic addunt, ipsum te non poterit suscitare propter se. In editis, cineres, pro, semel. Ms. a secunda manu, quam. Ms., illo certo veri. Non habet Ms., et mox steterunt. Editi, sic rore sancti Spiritus ossa fidelium visitata cum suo corpore in aeternam gloriam germinabunt. Ms., consparsum. Haec et alia mox inclusa omittit Ms. Ms., susceperit. Forte, susciperet. Ms. Quid loquar pueros, quid feminas, quid puellas? Ms., gladio pene jugulavit, nec tanto amori pepercit. Editi, necessitas avocavit; tristitiam patitur: et mox, lacrymis perpetibus fluunt. Ms., nominare. Ms., solitus. Ms., filii ipsius pater. Editi, conversionem. Non habet Ms., vitae Editi, superavit. Ms., et vana. Certe legendum est, tumulum. [M.] Non habet Ms., si pepercerint vestimento. Editi, dirigere; et in verbo, publicare, tractatum claudunt Horatius. Vid. Tit. Liv. lib. 2. Plutarchus Apophtegm. Lacon. simile dictum a Laconico refert. Forte, defunctus esset. In Ms. scribitur, consilio. Ms., et. Forte addendum: sorte, vel, conditione.

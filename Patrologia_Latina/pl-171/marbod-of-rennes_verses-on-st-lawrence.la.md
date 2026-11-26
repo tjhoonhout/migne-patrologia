@@ -1,17 +1,17 @@
 ---
-id: pl.171.6726
-sigla: pl.171.verses-on-st-lawrence
+id: pl.171.6726.la
+work: pl.171.6726
 title: "Verses on St. Lawrence"
-work: "Verses on St. Lawrence"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6726.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Verses on St. Lawrence
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Versus de S. Laurentio
 VERSUS DE SANCTO LAURENTIO.

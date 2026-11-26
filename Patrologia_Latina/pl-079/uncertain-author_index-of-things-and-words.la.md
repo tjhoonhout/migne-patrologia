@@ -1,17 +1,17 @@
 ---
-id: pl.079.1360
-sigla: pl.79.index-of-things-and-words
+id: pl.079.1360.la
+work: pl.079.1360
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 79"
+authority-type: father
+edition: "PL 79"
 columns: "79"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1360.xml)"
 status: current
-anchors: "sigla.reference — {#pl.79.colN}"
+anchors: "migne-column — {#pl.79.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.79.colN}"
 **Author**: Uncertain author  
 **Series**: PL 79  
 **Columns**: 79  
-
 [79] {#pl.79.79}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM QUAE IN PRIMA PARTE TOMI CONTINENTUR. Numeri respondent his crassiori typo insignibus qui reperientur in textu a col. 9 usque ad 678.
@@ -101,5 +100,5 @@ V Veniae spes non amittenda, 275. De accepta venia sic laetemur, ut de culpa sem
 Z Vitia quae ex avaritia propagantur, 191. Vitiorum innumera multitudo militat sub diabolo duce, 282. Ad vitia superanda quid necessarium? 268. Vitiis carnis qui bellum indicunt, fortitudine praestent et doctrina, 346. Vitiis singulis propriae curationes adhibendae, 302. Vivere diu iniquos cur sinat Deus, 492. Non vivunt qui innocentiae et humilitatis jacturam fecerunt, 278. Vivificari. Aliud vivificari in aequitate, aliud vivificari aequitati, 556. Juste peccata ulciscitur solus Deus, 496. Vocant alios ad poenitentiam peccatores conversi, 503. Vocationis divinae signa, 230. Vocationis suae signa quae Paulus quaesivit, 231. Quae Joannis discipuli, ibid. Quae explorare debeat quilibet praedicator, ibid. Vocat Deus cum per vim majoris gratiae excitat, 99. Ter vocatus Samuel quid significet, 116. Cur a Deo vocatus, non ab Heli, ibid. Vocantem (animae) se Deum audientis amor et laetitia, 104. Quae verbis explicari non possunt, ibid. Voluntatem propriam majorum jussis praeponentes feriuntur, 360. Pro voluntate cor sumitur, 290. Voluptatis affectum vitare nequeunt conjuges, sed sub honestatis vinculo cohibent, 348. Vulnera Christi, petrae foramina, 420. Vulnerari sponsam a custodibus et spoliari, quid? 439. Graviter vulnerato similis peccator, 494. Vulpeculae, haeretici; maxime qui humilitatem simulant, 421. Ex illorum afflatu periclitantur infirmi, 421. Non ita perfecti, 421. Zelus animarum gratissimum Deo sacrificium, 504. Quibus convenit, 504.
 
 
-[79] {#pl.79.79}
+[79] {#pl.79.79.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type between Migne' s columns 9 and 678.

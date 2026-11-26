@@ -1,17 +1,17 @@
 ---
-id: pl.147.6546
-sigla: pl.147.admonition-on-the-acts-of-the-archbishops-of-rouen
+id: pl.147.6546.la
+work: pl.147.6546
 title: "Admonition on the Acts of the Archbishops of Rouen"
-work: "Admonition on the Acts of the Archbishops of Rouen"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6546.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Admonition on the Acts of the Archbishops of Rouen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Monitum
 MONITUM IN OPUSCULUM SUBSEQUENS.(Apud Mabill. Analect. vet. edit., pag. 222.)

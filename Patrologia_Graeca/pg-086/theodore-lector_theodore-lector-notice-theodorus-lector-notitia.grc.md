@@ -1,17 +1,17 @@
 ---
-id: pg.086.2921
-sigla: pg.86.theodore-lector-notice-theodorus-lector-notitia
+id: pg.086.2921.grc
+work: pg.086.2921
 title: "Theodore Lector (Notice) — Theodorus Lector, Notitia"
-work: "Theodore Lector (Notice) — Theodorus Lector, Notitia"
 creator: "Theodore Lector"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "157–165"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2921.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Theodore Lector (Notice) — Theodorus Lector, Notitia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: Theodore Lector  
 **Series**: PG 86  
 **Columns**: 157–165  
-
 [157] {#pg.86.157}
 
 

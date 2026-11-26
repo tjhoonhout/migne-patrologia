@@ -1,25 +1,24 @@
 ---
-id: pl.157.7693
-sigla: pl.157.diplomas
+id: pl.157.7693.la
+work: pl.157.7693
 title: "Diplomas"
-work: "Diplomas"
 creator: "Pibo of Toul"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
-columns: "157–0444D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 157"
+columns: "157–444D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7693.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Diplomas
 
 **Author**: Pibo of Toul  
 **Series**: PL 157  
-**Columns**: 157–0444D  
-
+**Columns**: 157–444D  
 [157] {#pl.157.157}
 Diplomata
 DIPLOMATA PIBONIS.
@@ -28,26 +27,26 @@ DIPLOMATA PIBONIS.
 I. Privilegium pro monasterio S. Apri. (Anno 1072.)[Dom CALMET, Hist. de Lorraine, t. IV, Preuves, p. 472.]
 
 
-[0419A] {#pl.157.0419a}
+[419A] {#pl.157.419a}
 In nomine sanctae et individuae Trinitatis, omnium quae subsistunt aeternaliter creatricis atque moderatricis, PIBO sanctae Tullensis Ecclesiae humilis praesul divinae dispositionis gratia.
 Agitur quotiescunque animus uniuscujusque, ad bonum velle inspiratur, maxime ille qui plus caeteris in hoc mundo aliquid habere cernitur, cum invigilat ut ex rebus terrenae dominationis Dei clementia sibi propitietur. Nobis tamen pastoribus Ecclesiae pia sollicitudo indicitur, ut grex Dominicus in ea constitutus, nostra providentia pascatur, et gemina vitae substantia sub temporali administratione fulciatur. Idcirco universis Ecclesiae nostrae, cui Deo auctore praesidemus, tam praesentibus fidelibus quam etiam post longe sequentibus, certa ratione manifestum esse volumus quod, ad locum Sancti Apri devenientes et victualem monachorum administrationem pie considerantes, nobis in futuri districtione judicii non modice profuturum esse credimus, si ea quae ad alimenta fratrum illic Deo servientium pertinent, augeremus, ut per hoc et memoriale nostrum in eo loco certius consisteret, et servorum Dei pro adeptione salutis nostrae perpetualiter oratio non cessaret.
 
 
-[0419B] {#pl.157.0419b}
+[419B] {#pl.157.419b}
 Hujus itaque rei gratia ducti nostrorumque praedecessorum provocati exemplo, qui de rebus ad se pertinentibus quaedam eidem loco pro suarum remedio animarum contulerunt, consilio nostrorum fidelium, eis donatione firma concessimus duo altaria pro nostrae remedio animae, nostrorumque antecessorum et successorum hujus sedis pontificum, scilicet altare de Bladenaco super Mosellam ex integro, cujus medietatem hactenus ab antiquo retinebant, sicut etiam adhuc medietatem retinent ecclesiae ejusdem villae, et altare ecclesiae de Fain ultra Mosellam juxta Barum castrum, ea videlicet lege qua caetera altaria totius abbatiae antiquitus tenuerant, id est ut decedentibus vicariis quibus tantummodo curam animarum per eorum electionem committimus, ipsi eadem altaria redimere nequaquam compellantur, sed solummodo, ut dictum est, succiduos vicarios exhibeant, qui de manu nostra curam animarum suscipiant. Nostro etiam pontificali dono tradimus loco et fratribus Sancti Apri, cum laude nostrorum fidelium, quamdam mulierem, nomine Peilam, cum duobus filiis ad nostram potestatem dudum pertinentem Gavalonem, ac de nostro jure ad eorum jus perpetualiter retinendas transfundimus, ut pro nostrae remedio animae, nostrorumque antecessorum atque successorum, omnis eorum posteritas in fratrum praedicti loci servitio permaneat.
 
 
-[0420A] {#pl.157.0420a}
+[420A] {#pl.157.420a}
 Confirmamus quoque eidem loco cuncta quae in privilegiis nostrorum antecessorum, videlicet Gauzlini, Gerardi ac beatae memoriae Brunonis in ejusdem loci armario continentur, et quae adhuc Dei gratia solide retinere videntur, nec non etiam confirmamus ea quae temporibus praedicti venerabilis Brunonis idem coenobium acquisivit, id est cellam de Danguiliaco, cum omnibus suis appenditiis, sicut in chirographo felicis memoriae Walteri comitis, qui ejusdem cellae domum Sancto Apro ob suae remedium animae contulit.
 Quin etiam confirmamus ea quae temporibus nostri antecessoris Udonis apud Baini-Villam ab Holdierde et filio ejus Odelrico, sicut in eorum chirographo continetur, praedictum coenobium acquisivit.
 
 
-[0420B] {#pl.157.0420b}
+[420B] {#pl.157.420b}
 Haec ergo omnia praesenti cartha nostra pontificali auctoritate praelibato monasterio perpetualiter possidenda corroboramus, quatenus ex hac pietate fratres praesentialiter in memoriam reducant quantum pro bona voluntate omnipotenti Deo pro nobis instanter supplicare debeant.
 Petimus denique et obsecrantes deprecamur successorum nostrorum paternam benevolentiam, ut haec nostrae largitatis oblatio firma habeat et rata, sicuti et ipsi quoque sua decreta constituturi sunt, servari perenniter illibata; scientes proculdubio se ita pro bona voluntate remunerandos, sicut pro temeritate ea quae pro animarum remedio instituta sunt, ab auctore mundi gravius puniendos. Ut autem haec nostrae traditionis concessio in futuris temporibus firmior habeatur, et perpetualiter illaesa conservetur, manu omnium fidelium nostrorum ea corroborari fecimus, et auctoritatis nostrae gratia durare per succedentia tempora decrevimus. Ego Pibo gratia Dei Leucorum episcopus signavi. Sign. Hugonis primicerii. Sign. Milonis Virdunensis primicerii, et hujus sedis archid. Sign. Lamberti majoris archid. Sign. Rudolphi archid. Sign. Hugonis majoris archid. Sign. Lamberti junioris archid. Sign. Albrici archid. Sign. Luitulfi archid. Sign. Hugonis junioris archid. Sign. Theodorici archid. Sign. Friderici hujus urbis comitis. Sign. Haimonis comitis, et filii ejus Odelrici. Sign. Everardi comitis, et filiorum ejus Gilberti et Henrici. Sign. Milonis et fratris ejus Walteri. Sign. Hugonis et fratris ejus Warneri. Sign. Henrici advocati. Sign. Domini Widonis abbatis coenobii S. Apri. Sign. Domini Vinbaldi abbatis coenobii S. Mansueti.
 
 
-[0421A] {#pl.157.0421a}
+[421A] {#pl.157.421a}
 Data IV Idus Octobris in plenaria synodo, anno ab Incarnatione Domini 1072, indictione decima, regnante Henrico IV Romanorum rege, anno regni ejusdem XVII, duce Theodorico.
 Ego Walterus cancellarius decanus, et archid. recognovi et subscripsi, atque signavi.
 
@@ -55,16 +54,16 @@ Ego Walterus cancellarius decanus, et archid. recognovi et subscripsi, atque sig
 II. Controversiam Valonem inter abbatem S. Arnulfi et abbatissam Buxeriensem de ponte quodam exortam compescit. (Anno 1073.)[D. CALMET, ibid. p. 474, ex authentico Buxeriensi.]
 
 
-[0421B] {#pl.157.0421b}
+[421B] {#pl.157.421b}
 In nomine sanctae et individuae Trinitatis, Patris, et Filii, et Spiritus sancti, PIBO gratia Dei Leucorum praesul.
 Quoniam divina gratia dignata est nos, non nostris meritis, ad pastorale officium promovere, oportet ut res nostrae ecclesiae solerter studeamus tam in minimis quam etiam in maximis providere. Quapropter noverit omnium posteritas, tam praesentium quam futurorum, quod fuerit exorta contentio inter duas abbatias, scilicet Buxeriensem nostrae ecclesiae, et Sancti Arnulphi Metensis ecclesiae, de quodam ponte quem noviter construxerat abbatissa Buxeriensis super suum proprium fundum, sed tamen in banno et cursu aquae, nomine Murth, pertinente ad abbatiam Sancti Arnulfi; pro qua contentione amicabiliter diffinienda convenimus ego et confrater noster Metensis Ecclesiae venerabilis praesul Herimannus, cum duce Theodorico, atque venerando abbate Walone coenobii Sancti Arnulfi, ubi disposuimus, fraterna charitate mediante, quatenus praedictus abbas concederet ibi fieri pontem, eo tenore ut annuatim sibi persolveretur census XII denariorum publice, festo sancti Remigii, et ad hunc censum recipiendum esset praesens eo die supra pontem legatus abbatis Sancti Arnulfi, ab hora prima, usque ad sextam; qua transacta legatus recederet.
 
 
-[0421D] {#pl.157.0421d}
+[421D] {#pl.157.421d}
 Si vero usque ad vesperam legatus abbatissae Buxeriensis persolveret praedictum censum apud cellam Laium, susciperetur sine justitia. Si autem ultra noctem negligeret persolvere, in crastino redderet cum justitia. Quod si pons per incuriam, aut imminente impetu aquae, fuerit destructus, et noluerint restituere, abbas Sancti Arnulfi redeat ad pristinam banni sui consuetudinem, et abbatissa ad suarum navium transmeantium antiquitatem; et eradicet statuas ipsius pontis, ne sint impedimento piscaturae, vel navibus abbatis Sancti Arnulfi. Ut vero haec nostra communis diffinitio rata et stabibilis perpetualiter maneat, statuimus hoc chirographum conscribi, quatenus utraque abbatia istius chirographi partem habeat, ad confirmandum hujus nostrae diffinitionis perpetuale testimonium. Ego PIBO, Tullensis Ecclesiae praesul, signavi. Sign. primicerii Hugonis. Sign. Lamberti archidiaconi. Sign. Hugonis archid. Sign. Odelrici archid. Item sign. Odelrici archid Sign. Friderici comitis. Sign. Odelrici advocati de Nanceio. Sign. Alberti. Sign. Henrici advocati. Sign. Hugonis villici. Sign. Berengeri advocati. Ego gratia Dei Herimannus Metensis Ecclesiae. episcopus, consilio nostrorum fidelium laudavi. Sign. Alberonis primicer. Sign. Richeri decani et archidiaconi. Sign. Walonis abbatis Sancti Arnulfi. Sign. Gervaldi archidiaconi. Sign. Johannis aerarii. Sign. Folmari comitis. Sign. Menzonis advocati. Sign. Chunonis de Tincherei. Sign. Haimonis. Sign. Everardi de Asmantia. Sign. Alberici. Sign. Ottonis. Sign. Lamberti. Sign. Dodonis. Sign. Gerardi.
 
 
-[0422C] {#pl.157.0422c}
+[422C] {#pl.157.422c}
 Actum Tulli publice anno Dominicae Incarnationis 1073, indictione XI, III Kalend. Maii, regnante Henrico juvene Romanorum rege, ducamen regni Theoderico duce regente.
 Data per manus cancellarii et archidiaconi Walteri, astipulantibus idoneis suprascriptis testibus.
 
@@ -73,11 +72,11 @@ III. Confirmatio privilegiorum prioratus de Asmantia. (Anno 1076.)[Dom CALMET, i
 In nomine Patris, et Filii, et Spiritus sancti. Utile summopere et necessarium est rectoribus ecclesiarum gestarum rerum dispositiones ad notitiam posterorum litterarum memoriae firmissime commendare. Innotescat igitur universis sanctae matris Ecclesiae filiis et fratribus quoniam ego Pibo gratia Dei Tullensis episcopus, precibus et gratia comitissae Sophiae dilectae filiae nostrae, quamdam ecclesiam in honore beatae Mariae, quam ipsa a fundamento construxerat, consecravi. Sed quia parochiani Asmantiae priscis temporibus subjecti ad Domnum-Martinum fuerant, sicut et aliarum circumjacentium villarum, scilicet de Layo, de Oemunt [ alias, de Eumont], de Blanzeyo, et de Sechamp, et nunc et illi de Asmentia et de praedictis villis omnes certis ex causis a tali subjectione remoti erant, consilio nobilium suorum rogavit nos praedicta comitissa Sophia ut quid juris, qui ecclesiae Beatae Mariae deservirent, habuissent, vel habituri essent, vel quibus ex causis parochiani de Asmantia a subjectione Domni Martini remoti essent, ne aliqua contentio vel controversia in posterum oriretur, scripto mandaremus.
 
 
-[0423A] {#pl.157.0423a}
+[423A] {#pl.157.423a}
 Noverit igitur omnis ecclesiam beatae Mariae cum sua capella de castro ita liberam a dominis et principibus castri taliter constitutam fuisse, quod nec censum, nec respectum aliquem Ecclesiae Tullensi debeat. Ita ut tamen quod clericus a comitissa vel successoribus ejus de praebenda beatae Mariae investitus Tullum veniet, et a sede nostra curam animarum suscipiet, et pro Christianitate conservanda fidelitatem faciet. Quibus enim ex causis parochiani de Asmantia a subjectione Domni-Martini remoti sint, sicut ab ipsa comitissa vel fidelibus ejus didicimus, fideliter scribimus. Theodericus dux, comitissae avus, qui jure haereditario comiti Folmaro in Asmantia successit, mediam partem decimarum ecclesiae Domni-Martini hoc pacto dedit et concessit, ut presbyter de Domno-Martino in Sabbato sanctae Paschae oleum et chrisma capellano Beatae Mariae daret, et in omnibus synodis et conciliis per omnia et pro ipsa decima ipsum capellanum excusatum haberet. Praedecessor etenim meus bonae memoriae Bertholdus episcopus, ad memoriam pristinae subjectionis duas oblationes ad Domnum-Martiuum quoquo anno ferendas instituit, et quia illi de Asmantia duri et feroces semper exstiterant, ita ut archidiaconus vel decanus aliquis oppidum eorum tam causa minime auderet intrare, hoc similiter idem episcopus constituit, ut ad Domnum-Martinum ad synodum vocarentur et irent. Praeterea muneribus et precibus ipsius Theoderici ducis interpellatus, laude et assensu Berengarii illius castri archidiaconi, et concessione sui capituli, in plena synodo constituit, et in posterum tenendum censuit ut nullam subjectionem, vel redibitionem, vel exactionem aliquam ecclesia Domini-Martini ab ecclesia Beatae Mariae, vel a parochianis ejus exquireret vel haberet amplius. Igitur comitissa Sophia ecclesiam Beatae Mariae, a nobis, ut praediximus, dedicatam, quam ipsa novam de veteri reddiderat, satis plenarie diligens, duos mansos inibi a prisco tempore datos pro eleemosyna ut ecclesia possideret, libenter concessit, et in augmento eleemosynae item alios duos mansos, cum duabus ancillis, et uno servo, eo tenore quo ipsa tenebat laude filii sui comitis Theoderici, dedit ad altare Beatae Mariae; dedit et omnes decimas grossas et minutas de castro et oppido, scilicet de omnibus dominicaturis, de censalibus, de arigalibus, de styrpalibus. Nos itaque pro honore Dei Genitricis Mariae tale donum laudamus et confirmamus, libertatem et ecclesiae in praesentia nostra testimonio multorum nobilium et ignobilium recognitam et laudatam recognoscimus et laudamus, et impressione sigilli nostri in perpetuum conservandam anathemate confirmamus. Signum Pibonis episcopi. Sign. Alberici abb. Sancti Mansueti. Sign. Richardi abb. Sancti Apri. Sign. Hugonis primicerii. Sign. Riquini archidiaconi. Sign. Stephani archidiaconi. Sign. Dodonis decani. Sign. Theoderici archidiaconi et cancellarii. Sign. Ibini scabinii. Sign. Theoderici comitis. Sign. Rainardi comitis. Sign. Wirici de Belrain. Sign. Wirici de Danubre. Sign. Walterii et Arnulfi fratrum.
 
 
-[0424B] {#pl.157.0424b}
+[424B] {#pl.157.424b}
 Acta sunt haec Tulli in majori ecclesia, anno ab Incarnatione 1076 indic. XIV, ordinationis vero nostrae X, imperante Henrico III, regnante per saecula Domino Jesu Christo feliciter. Amen.
 
 ### IV. Charta pro ecclesia Sancti Deodati (Anno 1076.) Gall. Christ. XIII, Pr. 472.
@@ -88,169 +87,169 @@ Amor futurae patriae, qui in filiorum Dei cordibus plurimum exaestuat de praesen
 ### V. Litterae de ecclesia de Munz. (Anno 1079.)BALUZ. Capitul., t. II, p. 1555, ex archivo S. Mansueti Tullensis.
 
 
-[0425A] {#pl.157.0425a}
+[425A] {#pl.157.425a}
 V. Litterae de ecclesia de Munz. (Anno 1079.)[BALUZ. Capitul., t. II, p. 1555, ex archivo S. Mansueti Tullensis.]
 In nomine sanctae et individuae Trinitatis Patris et Filii et Spiritus Sancti. PIBO, Dei gratia, Leuchorum episcopus, omnibus sanctae Ecclesiae filiis, salutem in perpetuum.
 Quoniam tempora, quae semper defluunt et nunquam in eodem statu permanent, ex longitudine dierum oblivionem pariunt, et per oblivionem contentiones saepe oriuntur, eapropter ad cautelam actiones temporum scripturae commendantur, et per scripturam posteris mandantur. Facile enim retinetur quod scripturae commendatur. Notum sit igitur praesentibus et futuri temporis hominibus ecclesiam de Munz antiquitus capellam de Blano exstitisse, hominesque apud eamdem villam de Munz commorantes ter in anno, videlicet in Pascha, Pentecosten, et Natale Domini, ex consuetudine apud matrem suam ecclesiam de Blano convenire et debitas oblationes presbytero de Blano ibidem persolvere. Verum quoniam huic antiquae consuetudini homines ejusdem villae de Munz tempore nostro obviare conati sunt, per duos annos nostra pastorali justitia et judicio sanctae Tullensis Ecclesiae praedictis hominibus divina sunt interdicta, donec praesumptionem suam condigna satisfactione emendarent. Hac necessitate homines de Munz compulsi, dominum suum ducem Theodericum, in cujus manu praedicta villa tunc erat, convenerunt, obnixe precantes ut per eum ab hujusmodi sententia absolverentur. Mediante igitur domino duce Theoderico, praedictis hominibus de Munz ibidem baptisterium et liberam sepulturam concessimus, et ut deinceps in tribus jam dictis solemnitatibus ad Blano ire non cogerentur statuimus. Cujus rei compositio cum ad aures domni Theomari, qui tunc temporis praeerat Ecclesiae beatissimi Mansueti, pervenisset, consilio sapientum, quos consiliis suis asciverat, huic facto rationabilibus modis contradixit pro eo ne si forte praefata capella licentia diaconi et archidiaconi mater Ecclesia fieret, baptisterium et liberam sepulturam haberet, homines de parochia successores ipsius aliquando ac tectum ecclesiae cooperiendum provocarent et inquietarent. Eapropter dominus dux, praeviso in posterum damno Ecclesiae Sancti Mansueti, et praenotata rusticorum quae fieri poterat inquietatione, communi assensu et rogatu Albrici villici et aliorum hominum de Munz, praesente venerabili abbate Theomaro et laudante, statuit ut homines de Munz tectum praefatae ecclesiae, si quando destrueretur, cum caeteris utensilibus interioribus, videlicet indumentis, calice, missali, scarsali repararent. Sic igitur memoratus abbas Theomarus, rogante et instante supradicto duce caeterisque qui multi ad eum rogandum super hoc convenerant, eorum petitioni assensum praebuit, et quae sui juris erant in oblationibus trium festivitatum ad cooperiendum ecclesiae tectum in auxilium concessit, exceptis panibus oblationum earumdem festivitatum. Et ne tam nostra quam praedicti abbatis institutio aliqua posterorum calumnia vel oblatrantium improbitate valeat quandoque ullo modo transmutari, hanc chartam conscribi jussimus in signum monimenti, quam etiam sub interminatione anathematis impressione propriae imaginis, signis quoque et testimoniis nostrorum censuimus fidelium roborari. S. Pibonis episcopi. S. Theomari abbatis. S. Theodorici ducis. S. Widrici abbatis. S. Apri. S. Riguini primicerii. S. Brunonis archidiaconi et praepositi. S. Gengulfi. S. Alberonis cancellarii. S. Ogeri sacerdotis ejusdem capellae de Munz. S. Albrici villici ejusdem villae. S. Bencelini militis subadvocati de castro Castanaii. S. Humberti militis ejusdem castri. S. Milonis de Gundricort.
 
 
-[0426B] {#pl.157.0426b}
+[426B] {#pl.157.426b}
 Acta sunt haec anno ab Incarnatione Domni 1079, anno ordinationis nostrae XI, imperante Henrico III, duce Lotharingorum Theoderico, comite Tullensi Raynardo, regnante per saecula Domino Jesu Christo feliciter. Amen.
 
 ### VI. Litterae de cella Asmantiae. (Anno 1085.)BALUZ., Miscell. III, 58, edit. Mansi.
 
 
-[0426C] {#pl.157.0426c}
+[426C] {#pl.157.426c}
 VI. Litterae de cella Asmantiae. (Anno 1085.)[BALUZ., Miscell. III, 58, edit. Mansi.]
 Quoniam de incertis certa requirenda sunt, utile et necessarium est posteris ea litteris commendare. Ego igitur Pibo Tullensis episcopus notum facio meis successoribus quoniam inter Sophiam comitissam et Hodiernam Sanctae Clodesindis abbatissam controversia diu fuerat ne capella sub Asmantia sacraretur, ideo quod in territorio Domni-Martini constructa erat. Sophia autem multoties nos adiit, ut consilium nostrum in hoc poneremus. Denique convocato Hermanno Metensi episcopo, consilio et auxilio ejus apud abbatissam obtinuimus ut si censuales redditus quos habebat comitissa Sophia apud Layez ei tribueret, et Aremfridum, Badinum, et Lampizonem cum quartariis et foresta de Eingiviler et benigne concederet laude sua et capituli Sanctae Glodesindis capella sacraretur. Huic consilio interfuit abbas Sancti Mansueti Albricus, Evrardus Sancti Apri, Hugo noster primicerius. Post haec, praesente Hermanno Metensi episcopo et abbatissa Hodierna donum cellae, donum capellae castri in manu abbatis Sancti Michaelis, Sophia comitissa posuit cum decimis arengalium et stirpalium et indominicatuum et decimas omnium decimas quae acquirere posset ex proprio aere. Chartam itaque fieri sibi expetiit de libertate cellae, quam liberam feceram laude capituli nostri ab omni exactione, vicarium liberum qui utrique deserviret et cellae et capellae castri, qui etiam vicarius fidelitatem faceret abbati Sancti Michaelis de his quae essent sui juris, fidelitatem etiam abbatissae de his quae ad eam pertinerent, conductum vicarii abbati Sancti Michaelis benigne annuens, et in perpetuum scripto astipulans. Cujus petitioni libenter annuimus, imposito sigillo nostro et banno. Ut autem certius teneatur et sciatur, praesens chirographum conscribi rogavimus cum signis illorum qui interfuerunt. Hocque pactum firmatum est illo anno quo Jerosolymam iturus eram, anno ab Incarnatione Domini 1805, indictione VIII, epacta XXII, concurrente II, papante Gregorio VII, regnante Henrico III. Signum Pibonis Tullensis episcopi. S. Hermanni Metensis episcopi. S. Albrici abbatis S. Mansueti. S. Evrardi abbatis S. Apri. S. Hugonis primicerii.
 
 
-[0427B] {#pl.157.0427b}
+[427B] {#pl.157.427b}
 Hi autem sunt testes de familia, Maimboldus; Bovonius, Emyco, Enzelinus, per quorum manus XXX librae Metensis monetae Hodiernae abbatissae traditae sunt.
 Praeterea antecessores praedictae comitissae Sophiae mansum infra suburbium civitatis juxta portam quae dicitur Eckeardi Sancto Stephano protomartyri dederant in Raimbaldi angulo, sed per longa tempora oblivioni traditum fuerat. Renovatum est ergo donum per manum nostram, et praesenti scripto confirmatum, ut memoria antecessorum ejus in nostra charta firmius habeatur, maxime pro libertate cellae Asmantiae, quam liberam feceram ab omni exactione.
 
 ### VII. Fundatio monasterii S. Leonis Tullensis. (Anno 1091.)Dom CALMET, Histoire de Lorraine, IV, Pr. 489.
 
 
-[0427C] {#pl.157.0427c}
+[427C] {#pl.157.427c}
 VII. Fundatio monasterii S. Leonis Tullensis. (Anno 1091.)[Dom CALMET, Histoire de Lorraine, IV, Pr. 489.]
 In nomine sanctae et individuae Trinitatis. De Scripturis evangelicis et apostolicis praemoniti, pii reges, religiosi pontifices, caeterique Christiani principes, quorum cor dilatatum est in charitatis latitudine, et rerum suarum multimoda possessione, ipsi quidem solent ecclesias aedificare, congregationes Sanctorum adunare, stipendia necessaria suppeditare omnique sufficientia locupletare.
 
 
-[0427D] {#pl.157.0427d}
+[427D] {#pl.157.427d}
 Ego autem Luctulfus humilis clericus, Tullensis ecclesiae claustri decanus, quamvis nulla rerum possessione subnixus, animatus sum tamen aemulari tam grande propositum, quadam magnanimitate bonae spei quotidie interpellante adversus pusillanimitatem meam, et incessanter sugillante timidum animum meum. Qua in re prudens hujus mundi taxans sumptus operis et rationis, nequaquam commiretur vel contemnat pusillanimitatem meam, quia Dei munificentia semper fidus comes bonae voluntatis, in quo omnia possibilia credenti, incoeptum meum conducit et perducit ad bonam efficientiam. Si quidem ego positus inter spem et curas, Hugoni comiti filio comitis Henrici, sicut eram ei notissimus, hanc voluntatem meam et sollicitudinem exposui. Vir autem Domini fidelis, Spiritu Dei intrinsecus corde tactus, in haec mihi verba respondit, sese curarum mearum futurum socium, et suscepti laboris indefessum cooperatorem, imo principem, si in honorem beati Leonis papae, Tullensis episcopi, inibi coenobium dedicarem, et circa illud xenodochia pauperum aedificarem, ut, quoad viverent ipse et uxor sua, pro incolumitate et prosperitate eorum fieret ibi quotidiana oratio; cum appositi essent ad patres suos, tunc quoque impensius deberetur animabus suis et patrum suorum ecclesiastica memoria, et prodesset pauperum benigne subministrata refectio. Quod quidem ego Luctulfus gratanter assensi.
 
 
-[0428B] {#pl.157.0428b}
+[428B] {#pl.157.428b}
 Igitur ipse comes et sua comitissa, et ego communicato consilio adivimus episcopum Tullensem, virum piae memoriae venerabilem Pibonem, ecclesiarum Dei amatorem, omni bono incoepto congratulantem et cooperantem. Sanctus itaque sacerdos, audito consilio pie admiratus saecularis viri devotionem, sacerdotali admonitione excitat, et confirmat bene compunctam mentem, et ipse eidem operi multum se promisit auxiliaturum, quamvis tunc temporis sibi esset in manibus opus grande, quia aedificabat turrim ante Protomartyris principem oratorium. Habebat autem idem piissimus comes Hugo magnum et antiquum beneficium de eodem venerabili episcopo; ex hoc beneficio quamdam villam, quam dicunt Martini-montem avulsam, uterque comes et comitissa de manu sua emisit, et exclusa haereditaria postulatione omnium successorum, in manum dominicam episcopi reposuit. Item Gerardus de Brescio filius Walfridi, capita hominum utriusque sexus, quotquot in eadem villa habuit commanentes, quos de episcopo in beneficio tenebat, in dominicam manum episcopi reposuit. Ipse similiter egregius pontifex quos homines in eadem villa commanentes ad mensam suam pertinentes habebat, ad integritatem doni de victu suo emisit. Quae villa cum redintegrata membris suis et indominica fuisset, venerabilis episcopus Pibo, consilio et assensu eorumdem comitum, super altare sancti Stephani quieta et solida traditione eam imposuit, divinum et humanum contestatus auxilium, ut eadem villa, id est Martini-mons, cum ecclesia et suis appenditiis, altari sancti Stephani appenderet, et cum aedificatum esset coenobium, et aliquot coenobitae adunati, usibus eorum deserviret.
 
 
-[0428D] {#pl.157.0428d}
+[428D] {#pl.157.428d}
 Addidit etiam mansos in civitate, qui appendebant ad beneficium ejusdem villae, censos duobus solidis. Acquisivi praeterea ego Luctulfus ecclesiam de Wandelini-villa, cum omni integritate dotis ejusdem ecclesiae, de comitissa Recheza, quae etiam dedit unum hominem, cum duabus quartis unius mansi, eo pacto ut censum suae terrae quem debebat ad bannum, solveret ad altare nostri coenobii, et sic maneret quiete in banno villae.
 
 
-[0429A] {#pl.157.0429a}
+[429A] {#pl.157.429a}
 His itaque dispositis, deerat adhuc mansus in quo ecclesia et xenodochia, et illis appenditia receptacula possent construi, quem piissimus antistes ipse, sua charitate admonitus, statim contulit, quod longum et latum non solum ad aedificia, sed etiam ad altera largissime suppeditanda sufficit. Ecclesia igitur aedificata congruisque receptaculis, ego Luctulfus visitationem Dei et auxilium ejus eidem loco praesidere indubitanter percepi, ideoque fiducialiter praesumens de benevolentia Omnipotentis, quosdam sanctos qui venditis patrimoniis, et in pauperes erogatis, in monte Rumberch religiose degebant; multis precibus ambitos sollicitavi, et episcopali auctoritate invitatos demum ad me traxi, ut apostolicam vitam, scilicet primitias Christianae religionis, sicut prius in monte, ita quoque in nostro coenobio ducerent, sub regula et conscriptione sancti Augustini; salutare namque et congruum symbolum videbatur, ut una civitas tria perfectiora membra Christianae religionis contineret, videlicet canonicos suas proprias possessiones obtinentes, et monachos sub regula sancti Benedicti cuneis nigrantes, et candidos Nazaraeos apostolicam vitam ducentes, ut quisquis converti vellet ad Dominum, in hac una civitate appositum haberet quidquid arctioris religionis eum delectaret. Igitur hi sancti viri perfecte viventes in tranquilla sinceritate sui propositi, delectabili odore sanctae conversationis suae multos saecularium utriusque sexus converti ad sequendum pauperem Christum allexerunt, et illectos quosdam ad contubernium suum attraxerunt.
 
 
-[0429C] {#pl.157.0429c}
+[429C] {#pl.157.429c}
 De quibus Petrus filius Dodoni seipsum et vineam suam contulit, item Walterus filius Bereri juvenis clericus, sicut et Petrus seipsum cum vineis et manso uno contulit. Item Varnuldis virgo Christi seipsam eorum praebendae et disciplinae contradidit, et aliquot jugera arvi et vineam apud Scrupulas contulit, quam ego vel emendo vel cum fratre suo commutando postea augmentavi; item vineam in Barromonte de clerico Trelino emi; item allodium apud Focaucart a quadam matrona, nomine Aia, sicut habebat haereditario jure ab antecessoribus suis per integritatem, mea pecunia comparavi. Officia puella, soror Hugonis, vineas et duo jugera terrae contulit; quidam etiam timentes Dominum, gratuita benevolentia aliquanta jugera passim contulerunt, quae per singulos donatores, et per singula loca enumerare, ne fatigarem synodales aures, odiosum putavi.
 
 
-[0429D] {#pl.157.0429d}
+[429D] {#pl.157.429d}
 Post haec ego Luctulfus videns multiplicata et multiplicanda bona sanctorum, et reputans quoniam apud improbos mores non est satis tuta per se propter innocentiam suam probitas justorum sine patrocinio magnorum, boni consului donata superius conscripta, et in posterum donanda, ne quis temerator audeat aliquid eorum avellere, synodali auctoritate sub anathemate confirmare, et immunitatem in qua vivat nostra congregatio secundum regulam sancti Augustini, breviter describere, videlicet ut nostri canonici sicut sunt suae et ab aliis dissimilis regulae, ita liceat illis absque censura aliorum, vel canonicorum vel monachorum, sub episcopali obedientia suo privato jure vivere. Priorem suum ipsi sibi eligant, ipsi sibi praeficiant; curam animarum ab episcopo suo priori expostulent et accipiant, delicta illorum, quae divina virtus prohibeat, nullus primicerius, nullus decanus, nullus abbas judicare praesumat, nisi prior ipsorum vel episcopus, seu inobedientia vel necessitas illum invitat. In festivitatibus majoris ecclesiae, sive aliarum ecclesiarum, ad stationes vel ad sepulturas magnorum extra atrium suum nullus eos appellet vel cogat, sed vita eorum, sicut est singularis, secreta tranquillitate se contineat.
 
 
-[0430B] {#pl.157.0430b}
+[430B] {#pl.157.430b}
 Ego Pibo Tullensis Ecclesiae antistes, in plena synodo residens, quaesivi in synodali corona si immunitatem canonicorum sancti Augustini, quae superius descripta est, qui canonici degunt in coenobio quod aedificavit frater Luctulfus extra muros civitatis, si illam laudaret et firmari postularet, aut si aliquid donorum quispiam infringeret, proclamaret. Quae superius promulgata, cum omnes favorabiliter excepissent et firmari postularent, ego quoque spontanea commonitus voluntate, addidi ex meo dono perpetualiter illos habere hoc juris, quod habet episcopus super altare de Wandelini-villa, et super altare de Martini-monte, excepto quod censum debeant persolvere. Item donavi eis licentiam et auctoritatem, ut in suo atrio possent sepulturam constituere, in qua sive plebeios sive nobiles, quicunque postulabunt, sepeliri ab eis concessionem meam habeant eos suscipere, et in suscipiendis nullus abbas, nullus presbyter pro conterminio suo audeat eos conturbare vel contristare. Haec omnia superius descripta et donata et fidelium devotione in posterum donanda, ego Pibo Tullensis episcopus et volo, et jubeo manere rata, et inconvulsa, et episcopali auctoritate sub anathemate synodali judicio confirmo observanda. Haec faciat Dominus et haec addat (II Reg. III, 9) , respondit universa corona. Signum Pibonis episcopi. Sign. Hugonis primicerii. Sign. Requini archidiaconi. Sign. Alberonis archidiaconi. Sign. Stephani archidiaconi. Sign. Hugonis cantoris et Stephani Rufi. Sign. Theoderici. Sign. Angeheri. Sign. Deodati.
 
 
-[0430D] {#pl.157.0430d}
+[430D] {#pl.157.430d}
 Anno ab Incarnatione Domini millesimo non agesimo primo, indictione XV, VI Idus Octob., confirmata est et signata hujus privilegii charta a domino Pibone venerabili episcopo praesidente in synodo plenaria.
 
 ### VIII. Privilegium pro abbatia S. Leonis Tullensis. (Anno 1091.)Dom CALMET ubi supra.
 VIII. Privilegium pro abbatia S. Leonis Tullensis. (Anno 1091.)[Dom CALMET ubi supra. ]
 
 
-[0431A] {#pl.157.0431a}
+[431A] {#pl.157.431a}
 In nomine Patris, et Filii, et Spiritus sancti, PIBO Dei gratia Leucorum humilis episcopus, fidelibus Christi universis tam praesentibus quam posteris, gratiam Spiritus sancti.
 Officii nostri est fidelibus Christi maxime nobis commissis, non solum spiritualia, sed etiam temporalia bona providere; et filiis pacis, ut tranquillam vitam agant, quae ad pacem sunt procurare. Igitur devotioni et studio filii nostri Luctulfi Ecclesiae nostrae decani, quo in aedificanda memoria beati Leonis noni papae desudat congaudentes, et ipsius manui manum nostram in adjuvando conjungere volentes, studuimus diligenter exarare qualiter ipse et ecclesia quam aedificat, villam Martinimontis acquisierit, Dei munificentia adminiculante. Siquidem strenuus comes Hugo de Dasborc, venerabilis Henrici filius, intrinsecus Dei tactus inspiratione, et nobilis prosapiae beati Leonis, de qua descenderat, ductus dulcedine, praedictam villam, assensu conjugis suae et haeredum suorum, a quodam magno beneficio, quod a nobis tenebat, avulsam, de manu sua emisit, et exclusa omni haereditaria postulatione, in nostram dominicam manum reposuit, nihilque donationis vel advocatiae, nihil omnino juris alicujus in manu sua retinuit. Gerardus quoque de Briceio, filius Valfridi, capita hominum utriusque sexus, quotquot in eadem villa commanentes, quod a nobis in beneficio tenebat, in dominicam manum nostram reposuit.
 
 
-[0431C] {#pl.157.0431c}
+[431C] {#pl.157.431c}
 Horum igitur devotioni congratulantes, nos etiam quotquot homines in eadem villa commanentes ad nostram mensam pertinentes habebamus, ad integritatem dominicam de victu nostro emisimus. Hanc ergo villam, cum redintegrata membris suis et indominicata fuisset, consilio et assensu supradictorum virorum, super altare beati Leonis libere reposuimus, et ad praebendam fratrum inibi Domino servientium ipsi ecclesiae in perpetuo possidendam sub anathemate confirmavimus. Reposuimus etiam super ipsum altare beati Leonis, in banno et potestate Maseriarum, croadam quamdam desuper ipsam villam inter vineas et prata jacentem, omni decimatione et censu liberam, et pratum inter publicam stratam et pratum nostrum jacentem, pro quo custodibus banni solvuntur quatuor nummi. Denique praesentibus et futuris volumus notum fieri Maseriarum et Martinimontis fines, pascuas, silvas, omnino ita esse communes ut injuria et injustitia sit, si alii alios ab his omnibus excludere praesumpserint; ipsis enim et animalibus suis, sine damno his communiter uti licebit. Quod si forte damnum fieri contigerit, per fidelitatem hominum restituatur, et pro justitia banni nostri remittantur duo nummi, et non amplius persolvantur. Quod jus in omnibus villis et curiis nostris concessimus et confirmavimus ecclesiae Beati Leonis habendum. Praeterea matrimoniorum et desponsationum usus et consuetudo talis ibidem habetur, ut, si quis Maseriarum aliquam de feminis Martinimontis ducere voluerit, sine contradictione liceat; hoc etiam Martinimontis homines, in curia Maseriarum jus obtinent.
 
 
-[0432A] {#pl.157.0432a}
+[432A] {#pl.157.432a}
 Si vero desponsata ex sulcis Martinimontis fuerit dotata, vel die desponsationis ejus in ipsa villa primum fuerit pernoctata, ubicunque postea moretur praeter Maserias, ad Martinummontem censualis erit, et cum omni progenie sua, ibi placita prosequetur. Hoc idem fiet de feminis Martinimontis in banno Maseriarum ductis. Concessimus igitur, et praesenti privilegio confirmavimus, ut in villis et curiis nostri juris, ecclesia Beati Leonis et collata pace possideat, et conferenda devotione fidelium libere accipiat. In quibus omnibus pro salute animae nostrae omnia jura nostra ipsi ecclesiae remittere voluimus, et ut nullus advocatus, nec aliquis ministrorum nostrorum, super hoc ei molestiam inferat, vel calumniam cupidine moveat, auctoritate Dei et nostra praecipiendo sub anathemate interdicimus; nihil enim juris nisi a nobis, nihil potestatis nisi per nos, in his omnibus habeat aliquis eorum. Quod si cupiditate ductus, inde molestiam ecclesiae intulerit, anathematis nostri vinculo ligatus, divinae justitiae reus erit. Deinde cum eadem ecclesia Dei dono crevisset, et abbatem adepta fuisset, ipse abbas, Scherus nomine, vita et moribus honestus, et consilio providus, considerans malitiam in dies subcrescere hominum, et praecavens in posterum, et attendens sine providentia alicujus principis eamdem villam ab infestationibus malefactorum securam nullo modo per se existere, nostro et religiosorum virorum bono usus consilio, cum pro quodam negotio ego et dux Theodericus, et Simon puer ejus filius, et frater ducis Gerardus comes, et Renardus comes Tullensis, et alii quamplurimi nobilium, tam clericorum quam laicorum, ad Chantenoi in unum convenissemus, in manu ipsius ducis et custodiam praedictae villae, et non advocatiam, nobis omnibus videntibus et audientibus, abbas reposuit, et pro custodia singulis annis septem modios vini et dimidium in ipsa villa duci recipere concessit; quod si vini minus fuerit, aut omnino defuerit, pro modio sexdecim denarios recipere terminavit.
 
 
-[0432D] {#pl.157.0432d}
+[432D] {#pl.157.432d}
 Dux vero, sicut erat pius et benignus in salute animae suae, custodiam villae recepit. Consideratione autem paupertatis villae, constitutum inibi fuit ut quemcunque dux pro ipso dirigere vellet, illic, cum tribus aut quatuor sociis, in eadem villa duo servitia per annum haberet, nec amplius aliquid exigeret, in placito non resideret, nec ad placitum aliquem cogeret, nisi forte abbas vel praepositus ejus, ad reprimendum aliquem sibi rebellem, id ab eo fieri postulasset. Quam utique constitutionem dux clementer annuens, in fidelitate sua obtestatus est, et custodiam villae se diligenter procuraturum, et constitutionem praescriptam fideliter servaturum. Quod si forte ex eadem villa aliquis inopia vel aliqua necessitate recesserit, et ad aliam transierit, quocunque declinet, nullus, nisi abbas, in eo aliquid habet.
 
 
-[0433A] {#pl.157.0433a}
+[433A] {#pl.157.433a}
 Ne vero super his omnibus in posterum ab aliquo ecclesia Beati Leonis aliquam molestiam sustineat, vel aliqua controversia emergat, praesenti scripto his omnibus testimonium perhibemus, quod sigillo nominis nostri signari voluimus, et auctoritate pontificali confirmavimus. Quod si aliquis superbia vel cupiditate ductus, his contrarius exstiterit, et amplius quam quod constitutum est exigere praesumpserit, eum excommunicatum divina auctoritate et nostra esse censemus, et anathematis vinculo subjicimus. Subscribi etiam voluimus in testimonium horum, nomina virorum legitimorum, qui his interfuerunt. Signum Pibonis episcopi. Sign. Theoderici ducis. Sign. Gerardi comitis. Sign. Reinardi comitis Tullensis. Sign. Hugonis primicerii. Sign. Luctulfi decani. Sign. Riquini archidiaconi. Sign. Widerici militis de castro de Noviler. Sign. Karlonis de Fonteniaco. Sign. Hodivat militis Deprées, et aliorum plurimorum.
 
 
-[0433B] {#pl.157.0433b}
+[433B] {#pl.157.433b}
 Anno ab Incarnatione Domini millesimo nonagesimo primo, indictione XV, VI Idus Octobris, confirmata est et signata hujus privilegii charta a domno Pibone venerabili episcopo.
 
 ### IX. Fundatio prioratus S. Theobaldi. (Anno 1094.)Dom CALMET, Hist. de Lorraine IV, Pr., 498.
 
 
-[0433C] {#pl.157.0433c}
+[433C] {#pl.157.433c}
 IX. Fundatio prioratus S. Theobaldi. (Anno 1094.)[Dom CALMET, Hist. de Lorraine IV, Pr., 498.]
 PIBO Dei gratia Ecclesiae Tullensis indignus episcopus, universis tam futuris quam praesentibus temporalem salutem et aeternis ditari muneribus.
 Quia non omnium hominum ad patriam redeundi eadem est possibilitas vel voluntas, sed sicut dicit Apostolus, unusquisque proprium donum habet a Deo, alius sic, alius autem sic; alii, Dei misericordia operante, terrenorum possessione vel etiam appetitu nudati, cum adversario vias hominum obsidente, audaces luctamen ineunt. Nonnulli eorum quae perdere timent sarcina praegravati, quamvis timidi, ad certamen veniunt, et quod ex propriae imbecillitatis conscientia desperant, eorum qui jam cum Deo regnant, orationibus, et eorum qui hic spiritualiter vivunt fulcimento, ne succumbant, vel si ceciderint ne collidantur, expetunt. Justissima recompensatione ex his quae vel tandem relinquere habent necessarium, eorum usibus largientes, felici commercio pro perituris aeterna commutant: inter quos Hugo et frater ejus Haymo in sylva de Amerellivilla, quamdam partem certis confiniis a toto corpore disjunctam, beato Mansueto et fratribus in ejusdem coenobio commorantibus communiter tradiderunt. Nam quidquid est inter viam mercatoriam, et viam veterem, quae est desuper vallem, usque ad ripam fluminis, et usque ad sylvulam de Flaviniaco, eorum devotio, haeredibus suis assentientibus, praedicto coenobio contulit. Et ut ibidem cella constructa monachi statuerentur, qui pro eorum et reliquorum excessibus Domino jugiter supplicarent, ab abbate qui tunc erat, obtinuit.
 
 
-[0434A] {#pl.157.0434a}
+[434A] {#pl.157.434a}
 Ad quorum sumptus necessarios junior frater Haymo gravi languore decubans, quidquid in eadem Amerelli-villa habebat, et apud Asmancium, et in villa quae dicitur Saphez, et alodium de Sendruviler, cum conductu ecclesiae in mancipiis, in cultis et in incultis supradicto confessori concessit, et in eodem coenobio abjurato saeculo monachi habitum suscepit. Postmodum vero frater senior Hugo partem suam in praedictis villis omnino sicuti possidebat, eidem cellulae dedit; necnon consilio et instinctu suae uxoris, alia quaedam addidit in eadem Amerelli villa, duos quartarios, et manentes, et uxores eorum, et filios, cum dimidio banni villae, et districto, et cum omni debito. Totam terram de Mizon cultam et incultam, et in aqua piscatorem unum, redecimationem portae et piscium. Apud monasteriolum duos quartarios, cum manentibus, et eorum uxoribus, et filiis, in omni usu de dominico labore totam decimationem; panis et vini decimationem; dimidium de Crusillis. Similiter apud Helegiam duos quartarios, et habitatores cum omni jure debito. Totum alodium de Senungis, in sylvis, in agris, in pratis, in cunctis usuariis.
 
 
-[0434C] {#pl.157.0434c}
+[434C] {#pl.157.434c}
 Huic dono interfuerunt liberi homines, et ad testificandum idonei, Drogo junior de Bosanivilla, Widricus de Straena. Paulinus. Odelricus de Ferreris. Hugo de Buxeris. Hugo de Claromonte.
 Et ne temporalium stipendiorum inopia fratres in hac cellula conversantes divino servitio minus intentos faceret, vel a proposito penitus revocaret, supradicti coenobii abbas, fidelium et fratrum suorum consilio, nonnulla subscripta hac conditione adjunxit: ut si aliquo divinae dispositionis nutu destructioni subjacuerit, omnia ibidem deputata beato Mansueto capitaliter restituantur. Apud Haleium VIIII quartarios. Apud Avios II quartarios. Apud Chalmontem II quartarios. Apud Novumvillare II quartarios cum manentibus. Apud Petraevillam II quartarios. Apud Huldeni Montem I quartarium et dimidium. Apud Hulciolivillam I quartarium et dimidium. Apud Domnumbasolum quidquid Drogo de Estraines dedit sancto Mansueto in eadem villa, pro anima sua et antecessorum suorum, et pro praebenda filii sui: domum videlicet lapideam, contiguam parieti ecclesiae, et homines ad ipsum alodium pertinentes. Albertum et quidquid possidebat in terris, pratis, sylvis, molendinis, et in cunctis usuariis. Herimannus de S. Christophoro dedit B. Mansueto apud Novumcastrum quartarium I in mansis, mansionilibus, in terris cultis et incultis, servis et ancillis.
 
 
-[0435A] {#pl.157.0435a}
+[435A] {#pl.157.435a}
 Quia vero gradus altior a ruina non defendit, sed interdum gravius praecipitat, nos qui nulla meritorum praerogativa suffragante, sancti Mansueti vices indigne tenemus; ut eodem porrigente manum de lacu miseriae et de luto faecis possimus resurgere, et eo protegente quaeque periculose imminentia devitare, visum est nobis non incongruum, cleri nostri consilio et hortamine, de nostro jure huic cellulae profuturum aliquid recidere. Denique ad domni abbatis Temari petitionem, totum illum locum certis limitibus terminatum, cum cella, annuente archidiacono et decano, assentientibus etiam canonicis sancti Gengulfi, cum praeposito, in quorum parochiali est territorio, ab omni subjectione illius matris ecclesiae liberum reddimus. Omnem decimationem cujuscunque rei intra descriptos terminos cellae concedimus. Omnes advenas, nisi sint de ipsa parochia, qui in jam dicto loco mansionem acceperint, a jugo antiquioris ecclesiae absolutos esse omnino decernimus. Et ut contra haec statuta nulla aliquando exsurgere audeat violenta improbitas, omnes qui de his donatis aliquid substraxerint, vinculo anathematis innodamus; ut decursione temporum ab humana memoria nihil horum possit excidere vel augeri, hac scriptura firmamus. Ut confundatur et obmutescat omnis invida et repens judicialis calumnia, tam nostrae imaginis notissima assignatione, quam talium virorum, quibus non credere nefas est, subnexa testificatione roboramus. Signum Pibonis episcopi. Sign. Themari abbatis sancti Mansueti. Sign. Seheri abbatis sancti Leonis. Sign. Hugonis primicerii. Sign. Luctulfi decani. Sign. Riquini archidiaconi. Sign. Brunonis archidiaconi et praepositi. Sign. Adelberonis archidiaconi. Sign. Stephani archidiaconi. Sign. Hugonis archidiaconi. Sign. Tecelini archidiaconi. Sign. Adelberonis cancellarii
 
 
-[0435C] {#pl.157.0435c}
+[435C] {#pl.157.435c}
 Ista quidem peracta sunt in Tullensi sede, in ecclesia majore VIII Kalendas Martii, in capite jejuniorum, audiente clero, et innumera plebis multitudine, anno ab Incarnatione Domini 1093, ordinationis vero nostrae anno XXIV, indictione II, feria IV, concurrente V, lunae III, epacta I.
 
 ### X. Privilegium pro ecclesia S. Mariae. (Anno 1096.)Dom CALMET, ibid., p. 502.
 
 
-[0435D] {#pl.157.0435d}
+[435D] {#pl.157.435d}
 X. Privilegium pro ecclesia S. Mariae. (Anno 1096.)[Dom CALMET, ibid., p. 502.]
 In nomine Domini summi et veri Dei. Quoniam, ut quidam sapiens ait, pulchrum est bene facere mundanae reipublicae, constat summe pulchrum et salubre esse id fieri spirituali et divinae curiae. Quapropter volumus notum esse omnibus nostrae dioecesis fidelibus, tam posteris quam praesentibus, quod ego Pibo Dei gratia Tullensis sedis praesul, dedi ecclesiae Sanctae Mariae, que est in Molehme (l' abbaye de Molesme) altare, quod situm est in Commarceio ad utilitatem monachorum inibi Deo famulantium. Quia vero coenobium illud ad nostram aut ecclesiae nostrae non attinet subjectionem, statuimus ut supra censum debitum, nostrae solvant sedi assidue cum ipso censu, sex denarios. Ne quis autem amodo hoc donum aut statutum vel non ita factum esse intendat, aut id violare praesumat, curavimus illud corroborare, et praesentis privilegii conscriptione, et nostri sigilli impressione, et eorum qui subscripti sunt, tam clericorum quam laicorum idonea attestatione. Testes doni prioris. Sig. Riquini archidiaconi. Sign. Gerardi comitis. Sign. Reinardi comitis. Sign. Odelrici comitis de Brisseio. Sign. Godberti de Aspero-monte. Testes doni renovati. Item sign. Riquini archid. Sign. Tasselini archid. Sign. Stephani archid. Sign. Ramboldi cancellarii. Sign. Joannis decani. Sign. Bernardi sacerdotis. Sign. Edelrici de Rinnel. Sign. Henrici advocati Tullens. Sign. Sigiffridi et Hugonis villici et Godberti camerarii.
 
 
-[0436B] {#pl.157.0436b}
+[436B] {#pl.157.436b}
 Donum renovatum actum est anno ab Incarnatione Domini 1096, indictione IV, epacta XXIV, occurrente II, Urbano papa, Pibone episcopo, regnante Henrico IV, imperatore, duce Theodorico, comite Reinardo, ubique regnante Domino nostro Jesu Christo, cui sit honor, laus et gloria per omnia saecula saeculorum. Amen.
 
 ### XI. Fundatio prioratus S. Jacobi in Castello Novo pro abbatia S. Mansueti Tullensis. (Anno 1097.)Dom CALMET ubi supra, p. 509.
 
 
-[0436C] {#pl.157.0436c}
+[436C] {#pl.157.436c}
 XI. Fundatio prioratus S. Jacobi in Castello Novo pro abbatia S. Mansueti Tullensis. (Anno 1097.)[Dom CALMET ubi supra, p. 509.]
 Universis Christianae religionis cultoribus, PIBO Tullensis Ecclesiae Dei gratia dispensator, salutem, et simplicis veritatis integram dilectionem.
 
 
-[0436D] {#pl.157.0436d}
+[436D] {#pl.157.436d}
 Pietatis et bonae actionis officia tanto magis appetere et amplecti debet omnium fidelium devota affectio, quanto magis non aspernabilem honestae opinionis odorem longe et late diffundunt, et desiderabilem animarum vivificationem, et postmodum corporum reparationem efficaciter operantur. Unde nos quos summus ille pater familias, utinam non ad judicium, in domo sua speculatores posuit, eo propensius in hujus stadii cursu legitime certando convenit reliquos anteire, quo non solum de nobis, verum etiam de omnibus quos regendos et corrigendos suscepimus, si desidiosi apparuerimus, tandem ille qui commisit, iratus exiget rationem.
 Audito itaque et accepto apostolicae praedicationis praeconio, quod non est apud Deum personarum acceptio, cujusdam pauperis et exsulis preces cum alacritate suscepimus, et ad ejus petitionem, interveniente Grimbaldo abbate, in cujus tutela se et sua omnino commendaverat, ecclesiam quam ipse in monte Sion aedificaverat, cleri nostri consilio dedicavimus. Hic etenim pauper Ursus, natione Beneventanus, multorum locorum opportunitatibus exploratis, praedictum montem proposito suo congruum remotae conversationi suae praeelegit, reliquias sancti Jacobi apostoli quas secum habere credebat, ibidem deposuit, ab illis, qui eum temporaliter quasi beneficium possidebant, licentiam incolendi obtinuit; sed cum pro reliquiarum reverentia, et novitate loci, innumerabilis populorum turba illuc conflueret, divino munere idem pauper sublevatur, et frequentissima circummanentium visitatione et impulsu confortatur, ecclesiam, qualem potuit, illic construxit, locum illum, sicut olim, inhabitatum esse putatur, et adhuc aggere lapidum quasi muro clauditur, apud illos in quorum potestate erat, ut ecclesiae et in ea Domino servientibus dedicationis tempore, nostro assensu traderetur effecit, quam beato Mansueto sicut in ea monachi stabilirentur perpetuo possidendam per manum nostram tradidit.
 
 
-[0437B] {#pl.157.0437b}
+[437B] {#pl.157.437b}
 Cum vero fratres et loci incolae prae ejus ariditate infra proprios terminos aquam necessariam non haberent, aditum ad fontem qui in descensu montis, illorum vesania in quorum alodio erat, humanitate postposita per violentiam interclusit. Qui pro ea inspiratione divina correcti, Aidricus scilicet de Syonna, cum uxore et filiis, Odelricus et Ahelinus terram in qua fons est, et in qua vinea postea facta est, et quidquid habebant in monte, eidem cellulae concesserunt.
 
 
-[0437C] {#pl.157.0437c}
+[437C] {#pl.157.437c}
 Dedit etiam huic ecclesiae Albricus de Haynolvilla pro animabus patris sui Framberti, et matris suae Dadae, et fratris sui Theoderici, qui ibidem sepulti sunt, medietatem totius fundi quem pater ejus habuit in villa Rossoil, cum IV mansis, mansionilibus, et dimidium molendinum, cum duobus hominibus Herberto, Seyardo, et femina Wigerda, et fere duas partes silvae quae est in australi parte ejusdem montis. Walterus de Monh dedit quartarium terrae, et quinque curtos mansos, in quibus sunt II fontes usui villae valde necessarii. Et Tebaldum cum uxore et filiis, cum fundo proprio, usque ad LX jugera. Frater ejus Haymo addidit huic dono I quartarium, et Richardum cum allodio.
 
 
-[0437D] {#pl.157.0437d}
+[437D] {#pl.157.437d}
 Praeterea contulit huic loco domnus Albricus abbas quidquid comes Haymo Beato Mansueto in eadem villa dederat, videlicet medietatem decimarum et Drogonem cum fundo, uxorem autem ejus et filios. Conjugem Bernardi filii ejus dedit comes Humbertus de Claromonte.
 Gerardus de Corcelles dedit beato Jacobo in villa Syonna curtum mansum, in quo est molendinum quod vocatur Atalenum, et quidquid allodii habebat in eadem villa, in qua Hatto et uxor ejus dederunt dimidium mansum, et pratum dimidium, quod portat IV carratas feni, et quidquid allodii habebant in monte. Hugo quondam . . . . . . . . . . . . . . . . . . . . . . Camerarius dedit in eadem villa VII curtos mansos, et mancipia, Erundum, Benhelinum, Bernardum, cum uxoribus et filiis, et reliquis utriusque sexus, et mansum in quo est molendinum, et terras, et prata integre huic manso appendentia, consentientibus nepotibus suis, duobus fratibus, Alberico milite, et Hugone sacerdote, accepto a Thiemaro abbate centum solidorum pretio, et a jam dicto Hugone recepto servo et ancilla, cum infantibus, et duobus curtis mansis hac conditione retentis. Presbyter tota vita, singulis annis denarium inde persolvet, quod eo defuncto reliquo allodio redintegrabit, similiter et de milite, si sine haerede legitimo morietur.
 
 
-[0438B] {#pl.157.0438b}
+[438B] {#pl.157.438b}
 Widricus et Albricus de Paterniaco, annuento eodem Hugone, dederunt funditus in villa eadem quidquid possidebant, et in Paterniaco servum Hardenum. Rodulfus de Sorceio et uxor ejus dederunt XII jugera. Drogo, Rainerus, Henricus fratres in villa Syonna dederunt unum quartarium. Apud Munli in Estraes ad praesens totius fundi sui hoc pacto medietatem, ut si absque legitimis filiis de hac vita decesserint, pars reliqua priorem sequatur. In eadem villa Henricus presbyter vineam unam et Malbertus quidquid in hac villa habebat. Addita fuit etiam ad usus fratrum dispensante domino abbate Tiemaro, ecclesia de Bu, quam dedit Walfridus. Allodium de Buris, quod dedit Angilbertus. Allodium de Lizeivilla, quod dedit Sancto Mansueto Morundus de Aquaso, et Rodulphus de Germineio. Allodium de Allinivilla, cum mancipiis utriusque sexus, quod dedit Widricus de Deusluwart. Allodium de Lifou, quod dedit Baldowinus. Allodium de Sulz, quod dedit Walterus. Allodium de Seroltmunt, quod dedit Robertus, et uxor ejus pro se et animabus fratrum suorum. Apud Marceium quarta pars allodii Widrici, quam dedit ipse in omni usu; addidit insuper servum et ancillam, cum filiis et fundo. Allodium quod dedit Odelricus de Munh et uxor ejus, apud Bunnecourt.
 
 
-[0438C] {#pl.157.0438c}
+[438C] {#pl.157.438c}
 Nos vero de temporali hujus ecclesiae cremento, et maxime de spirituali multorum provectu gratulantes, libertati fratrum et quieti in posterum prospicientes, ut omnem sollicitudinem eis penitus abscideremus, altare sancti Germani de Syonna, consentiente et laudante Riquino archidiacono, et Hugone presbytero, qui tunc altare habebat, hac conditione concessimus ut, quandiu presbyter viveret, VI denarios inde persolveret; post ejus mortem per manum abbatis disponendum sine controversia ecclesiam possideret.
 
 
-[0438D] {#pl.157.0438d}
+[438D] {#pl.157.438d}
 Dedimus etiam Warinum et uxorem ejus receptam a Joffrido, de cujus erat beneficiis. Ut autem haec nulla vetustate abolita, in praesentiam revocata, si opus fuerit, humana possit invocari memoria . . . . . . scripto mandavimus, ut omnium oblatrantium nostra auctoritate temeraria obtundatur improbitas propriae imaginis impressione signamus. Si quis de his quae jam acquisivit, vel quae adhuc ecclesia ista juste acquisierit, imminuere tentaverit, ab omni congregatione Christiana remotum esse praecipimus; usque ad dignam satisfactionem, anathematis vinculo innexum esse eo quo possumus et debemus rigore decernimus; nostro et probabilium virorum qui affuerunt, testimonio subscripto roboramus.Sign. Desini presbyteri, qui etiam huic ecclesiae II Signum Pibonis episcopi. Sign. Riquini archidiaconi. Sig. Alberonis cancellarii. Sign. Herberti decani. Sign. Hugonis presbyteri. Sign. Bosonis presbyteri. prata contulit. Sign. Milonis, de cujus beneficio erat mons supradictus Sign. Odelrici de Briseio. Sign. Walteri et Haymonis fratrum. Sign. Cuononis. Sign. Albrici. Sign. Hugonis. Sign. Drogonis. Sign. domni Tiemari abbatis Sancti Mansueti. Sign. Widrici abbatis Sancti Apri. Sign. Hugonis primicerii. Sign. Liutulphi decani. Sign. Alberonis. Sign. Stephani. Sign. Hugonis. Sign. Thiebaldi monachi.
 
 
-[0439C] {#pl.157.0439c}
+[439C] {#pl.157.439c}
 Anno ab Incarnatione Domini 1097, indictione V, epacta IV, concurrente III, luna XI, IV Idus Aprilis, peracta sunt haec in Tullensi sede, in ecclesia majore, audiente et vidente Clero cum universa multitudine plebis, feliciter. Amen.
 
 ### XII. Fundatio prioratus de Landecourt. (Circa annum 1100.)Dom CALMET, ibid., col. 513.
@@ -261,15 +260,15 @@ Omnibus in domo Dei pastorale officium administrantibus, in construendis basilic
 ### XIII. Charta Pibonis episcopi Tullensis de consecratione ecclesiae de Porto. (Anno 1101.) Gall. Christ. XIII, 481.
 
 
-[0440C] {#pl.157.0440c}
+[440C] {#pl.157.440c}
 XIII. Charta Pibonis episcopi Tullensis de consecratione ecclesiae de Porto. (Anno 1101.)[ Gall. Christ. XIII, 481.]
 
 
-[0440D] {#pl.157.0440d}
+[440D] {#pl.157.440d}
 In nomine sanctae et individuae Trinitatis, Patris et Filii, et Spiritus sancti, omnibus Christianae fidei cultoribus, PIBO gratia Dei Tullensis Ecclesiae episcopus, in vinculo pacis uniri, ut possint Christo incorporari. Supernorum civium societas, quot quibusque commoditatibus exuberet humani ingenii facultas evolvere gestiens succumbit, cum scriptum fit: In cor hominis non ascendit quae praeparavit Deus diligentibus se, ad quam variarum gradibus virtutum devotioni fidelium facilis patet progressus, veritate attestante quae ait: Jugum enim meum suave est et onus meum leve; sed charitatis virtus, cujus opus in proximi dilectione perpenditur, velut quodam privilegio specialem introducendi obtinet dignitatem. Spe igitur illius desiderabilis societatis et fraternae dilectionis amore, homines de Porto toties raptorum saevitia et fere omnibus casibus expositos, non sine grandi dolore recolentes intervallo quippe et frequenti intercurrentis fluvii magnitudine a monasterio divisi, nec prout erat dignum sacris pasci mysteriis, nec necessitatis tempore in atrio poterant habere refugium, ecclesiam quam piae memoriae abbas Henricus eis aedificare concesserat, in eadem libertate quam antiquitus et nostri temporis obtinet mater ecclesia Warengensi villae, scilicet a censu et omni exactione immunem cleri nostri consilio consecravimus homines ejusdem villae; praepositus tali dispensatione juramento astrinxit ne propter vicinam ecclesiam a servitio fratrum liberiores se crederent, ne decimas vel caeteros redditus minuerent, sed licet in atrio habitarent, quidquid antiqua consuetudine soliti erant, absque refragatione persolverent; si alicujus necessitatis causa ibidem missam audire vellent, vicarium monasterii familiaritas vel obsequium interpellaret. Sin autem ad monasterium sicut prius convenirent, et praepositus qualiter ibi divinum obsequium ageretur ordinaret; si quidem ad locum illum de pastorali cura nihil attinet, sed velut quodlibet altare monasterii hoc fratrum dispositioni concessimus. Praepositus ibidem custodem deputabit, qui si quid fidelium devotio Deo sanctoque Nicolao praesentaverit, in usus fratrum fideliter servet, nisi quod vicario monasterii oblationis quae quidem in missa ad manum offeretur mediam partem tribuet. Videtur etiam idoneum vestrae insinuare dilectioni, quod praefata ecclesia Warengisvillae antiquitus possidet mediam partem decimarum de novem quartariis Delherimontis quicunque eos colat. Possidet etiam in parochiis circumjacentibus de omnibus corvadis suis omnem decimationem, de Ancingis mediam partem: apud villam autem et apud Mannonis curtem, et apud Bellois de Crovadis et Ancingis suis omnem decimationem, et de aliis terris ad eamdem ecclesiam pertinentibus mediam partem: haec ne vetustatis situ aboleret oblivio scripto memoriae commendare curavimus; quod autem misericordia quidem cooperante charitatis affectu impendimus, ne quis successorum immutare praesumat, pontificali auctoritate sub anathematis vinculo cum sigilli nostri impressione confirmare decrevimus, addito etiam probabilium virorum testimonio, quorum nomina subnotantur. Signum domni Pibonis episcopi. Signum Riquini primicerii. Signum Brunonis cardinalis archidiaconi. Signum Stephani ejusdem archidiaconi. S. Raimbaldi archidiaconi. S. Hugonis archidiaconi. S. Thizelini archidiaconi S. Alberonis cancellarii. S. Albrici capellani. S. Vidrici abbatis. S. Apri. S. Temari abbatis. S. Mansueti. S. Scheri abbatis. S. Leonis. S. Odelrici abbatis. S. Michaelis. S. Hubini decani. S. Theoderici ducis. S. Gerardi fratris ejus. S. comitis Reinardi. S. Odelrici de Brissei. S. Petri filii ejus. S. Morundi de Altirei. S. Theoderici de Hancei.
 
 
-[0442B] {#pl.157.0442b}
+[442B] {#pl.157.442b}
 Acta Tulli in majori ecclesia, in plena synodo, V Idus Octobris, anno ab Incarnatione Domini 1101, indictione IX, anno ordinationis nostrae XXXII, interveniente domno Adelone ejusdem loci praeposito.
 
 ### XIV. Privilegium pro ecclesia S. Gengulfi. (Anno 1105.)Dom CALMET, Hist. de Lorraine, IV, Pr. p. 513.
@@ -278,17 +277,17 @@ In nomine sanctae et individuae Trinitatis, Patris, et Filii, et Spiritus sancti
 Universorum fidelium, et maxime pontificum, ea debet esse sollicitudo praecipua, ut ecclesiae quarum patrocinium episcopi susceperunt, temporibus suis incommutatae vigeant, et, si fieri possit, sic debent eas in diebus suis stabilire, ut nulla subsequentis temporis adversitas possit eas a statu suae integritatis avellere, quia enim Veritas ait: Ubi sum ego, et minister meus erit (Matth. XII, 26) , qui in regendis ecclesiis ministros Dei se esse recognoscunt, recte debent super hoc vigilare, atque inspectum beatae promissionis ministerium sibi creditum fideliter ministrare. Ego igitur Tullensis Ecclesiae provisor magnus, me ministrum Christi recognoscens, et jam beatae spei particeps esse desiderans, commissae mihi Ecclesiae, quod potui et quantum potui invigilavi, et de incolumitate meae sedis, et earum quae ei subjectae sunt Ecclesiarum, sollicite pertractavi. Ecclesiam itaque Sancti Gengulphi, infra moenia nostrae urbis constitutam, quam praedecessores mei S. Gerardus, et piae memoriae Udo episcopi fundaverunt, quam possessionibus donisque quamplurimis locupletaverunt, quam per congregationem fratrum aeterno Regi inibi militantium celebrem reddiderunt, hanc ego quoque paterno amplexus sum animo, hanc semper in eo quo potui tutatus sum patrocinio, et quoniam eidem ecclesiae meis quoque temporibus multa, et a me ipso aliqua accesserunt, venerabilium consilio virorum decrevi, possessiones ejus atque privilegia in praesenti charta adnotavi, et ea omnia mea auctoritate, et assensu totius cleri et populi in evidentia generalis synodi confirmavi.
 
 
-[0443A] {#pl.157.0443a}
+[443A] {#pl.157.443a}
 Notum igitur sit omnibus, tam praesentibus quam futuri saeculi fidelibus, ecclesiam Sancti Gengulphi certo jure et absque ulla contradictione haec quae scripta sunt possidere: Omnem terram quae est in villa Bosonis montis, cum appenditiis, et cum ecclesia integra Sancti Georgii; ecclesiam Travillonis, ecclesiam Marbagii, ecclesiam Senoensem, cum capella de Cheulaio; ecclesiam Menovilli villae, LXVI mansos et dimidium, excepta terra indominicata, apud Pomponium vineas duas; apud Medium vicum, quatuor sessos, et tantum terrae indominicatae quae sufficit arationi trium aratorum, cum septem quartariis, et banno in prato indominicato, cum reliquis pratis et aliis appenditiis; apud Fagum, in Lersivalle vineas quatuor, et viginti jornales terrae, et duos mansos mansionales; apud Wandini-villam, quatuor mansos, excepta terra indominicata; apud Hermoteseim, vineas quas dedit B. ejusdem loci praepositus, et frater ejus comes Albertus; apud Ameralli-villam, septem mansos et dimidium, cum ecclesia et omni integritate sua; apud Banniolum, septem mansos, et tres quartarios, exceptis indominicatis, et partem quam ibidem habebant fratres de Calmesiaco, data enim per commutationem ecclesia de Domno-Martino, et dato eo quod apud Hundinivillam habere videbantur; Praedium de Cruceliis, cum ecclesia, et quatuor molendinis, et praedium quod dicitur Sancti Aniani, juxta portam hujus urbis situm, eum ecclesia et molendino, et cuncta ad utraque praedia pertinentia, cum integro banno, et mancipiis utriusque sexus, silvis, pratis, vineis, terris cultis et incultis, aquarumque decursibus, exitibus et reditibus; et intra hujus civitatis moenia mansum, in quo sedet domus et cellarium quae dedit Ascelinus pro remedio animae suae, cum omni haereditate sua, scilicet in Varneri plantiditio duos ordines, et dimidium vineae, et omnem haereditatem quam Duorardus pro filio suo dedit. Mansum vineae juxta Sanctum Amantium, et in Barro vineam unam, quam dedit Romanus pro filio suo; supra Mosellam juxta Caldeniacum, molendinum unum cum sesso et vinea, quam dedit Renaldus illic canonicus; furnum cum manso, apud fontem Sancti Mansueti, cum una vinea in Mardeau; in Barro monte, vineas duas; in Carravalle, quatuor ordines vinearum; in Hattonis valle, sex ordines; in summo Barro, vineam unam; in Calvomonte, ordines octo; in prato Amantii, ordines undecim; in intervallis vinearum, unum; in Gula, vineam unam; in Calcatoriis, vineam unam, quinque ordines, viginti et unum emptos a Maria, et alios duos.
 
 
-[0443D] {#pl.157.0443d}
+[443D] {#pl.157.443d}
 His igitur possessionibus praedecessores mei praedictam locupletantes ecclesiam, eidem tradiderunt, ut scilicet soli episcopo subjecta esset, ut nulli unquam in beneficium cederet, et praepositum quem communis electio, et certe sanioris partis exposceret, illum susciperet, et ut ipse praepositus in beneficium ipsius praepositurae cardinalem archidiaconatum obtineret, tali namque tenore praepositum Oldericum et secundum Brunonem in eadem basilica fuisse cognovimus, et Richuinum tertium eis succedere decrevimus, non quidem jure haereditario, ut ad ejus primiceriatum lege beneficii seu aliqua alia ratione respiceret seu respiciat, aut ut aliquis alius primicerius super hoc successionem aliquam requirat, sed pro eo tantum quia fratres ejusdem ecclesiae eum elegerunt, utpote in cujus sapientia satis consilii, in cujus honestate multum praesidii sibi adesse cognoverunt. Constituit etiam praefatus antecessor meus Udo episcopus, ut congregatio ejusdem coenobii diebus infra nominatis ad divinum officium celebrandum praeparatam sedem nostram adeat, scilicet in festo sancti Stephani post Nativitatem Domini, ad publicam missam, in die Inventionis ejus, ad vesperas, et in diebus quibus praesul sedis hujus plenarium ordinem habuerit, videlicet in Coena Domini, in Pascha, in Pentecoste, de eadem congregatione assumentur ad ordinem diaconi, subdiaconi, prout opportunitas contulerit.
 
 
-[0444B] {#pl.157.0444b}
+[444B] {#pl.157.444b}
 Hanc ergo sacratissimam tantorum institutionem ego Pibo benigna mente suscepi, et praedictas possessiones, et ea omnia quae in praedicto sunt privilegio legitima auctoritate confirmavi, omnes illos anathematis maledictione feriens, quicunque in praedictis aliud pervertere aut derogare praesumerent. Ut autem haec omnia firmiora et perpetuo inconvulsa permaneant, consilio totius cleri, sigilli mei impressione firmavi, et idoneorum testium subscriptione roboravi. Ego Pibo gratia Dei Leuchorum episcopus subscriptus faveo, et annulo nostrae Ecclesiae signo. Signum Riquini primicerii, et ejusdem ecclesiae praepositi, sancti Stephani archidiaconi. Sign. Thiercelini archidiaconi. Sign. Hugonis archid. Sign. Elberici archid. Sign. Rambaldi archid. Sign. Hugonis junioris archid. Sign. Goberti archid. et exinde canonici. Sign. domni Widrici abbatis Sancti Apri. Sign. domni Thiemari abbatis Sancti Mansueti. Sign. domni Seheri abbatis Sancti Leonis. Sign. Humbaldi ejusdem loci decani, et aliorum canonicorum Theodorici, Gilberti. Sign. comitis Renardi, et Warini filii ejus. Sign. Valteri de Cominatu. Sign. Sigifridi advocati. Sign. Henrici de Sancto Vedasto, et Theodorici filii ejus. Sign. Renaldi dapiferi. Sign. Vileri. Sign. Wolfandi. Sign. Bereti. Sign. Promidi, etc.
 
 
-[0444D] {#pl.157.0444d}
+[444D] {#pl.157.444d}
 Data et recitata in majori ecclesia, in plena synodo, octavo Idus Junii, anno ab Incarnatione Domini 1105, indict. XIV, ordinationis vero nostrae anno XXXV.

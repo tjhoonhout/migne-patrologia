@@ -1,17 +1,17 @@
 ---
-id: pl.192.2974
-sigla: pl.192.on-ecclesiastical-sacraments
+id: pl.192.2974.la
+work: pl.192.2974
 title: "On Ecclesiastical Sacraments"
-work: "On Ecclesiastical Sacraments"
 creator: "Bandinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2974.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # On Ecclesiastical Sacraments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Bandinus  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 De ecclesiasticis Sacramentis
 MAGISTRI BANDINI LIBER DE ECCLESIASTICIS SACRAMENTIS, QUI EST SENTENTIARUM QUARTUS.
@@ -355,5 +354,5 @@ DIST. XLII. De visione bonorum et malorum. --Postremo sciendum, quod sancti trad
 Finis quarti Sententiarum Bandini.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 (398-399) Super evangelium Luc. Et postquam impleti. In IV Moralium, cap. 2. In epist. de unius uxoris viro ad Oceanum. Aug. super Joan. tract. 80. In lib. I De Spiritu sancto, cap 2 Epistola 41, lib. I Registri, ad Leandrum episcopum. In lib. De baptismo parvulorum, cap. 2. Super Ezech. 16. In lib. De poenitentiae medicina, cap. 2. In lib. I De baptismo parv. contra Donatistas, cap. 12. In eodem lib. Ibidem. Homil. 74 super Joan. De unico baptismate lib. IV, cap. 22. Lib. De obitu Valentiniani, paulo ante medium. Aug. in ecclesiasticis dogmatibus, cap. 74. Haec Magister dist. 6. Lib. II De symb. ad Catech., cap. 1, 2, et lib. IV, cap. 10. In lib. I De symb. ad Catech. cap. 10. Epistola 59 ad Paulinum. Homil. 26 super Joan. VI, et de verbis Domini serm. 11. Ibidem homil. super Joannem quoad sensum. Tractatu 50 super Joan. Item epist. ad Dardanum 57. In lib. Sententiarum Prosperi. De consec. dist. 2, c. Ego Bereng. De cons., dist. 2, c. Triformae. Lib. IV contra duas epist. Pelag. c. 10, et De verbis Domini serm. 28. Non tenetur hic sicut nec Lombar. In sermone De corpore Christi. Amb. lib. II De unica poenitentia. Id., ibid. Greg., super Ezech. lib. I, hom. 10. De poen. dist. 5, c. Fratres nostros. Ad Seleucianum epistola 108. Li. citato De vera et falsa poen. cap. 11. Super psal. XXXI. Exponens illum locum psal. XXXI, Quorum tecta sunt peccata. Non tenetur hic Bandinus. In lib. De vera et falsa poen. cap. 10. Super Matth. XVI: Dabo claves. Quo ad sensum homil. 1 super Matth. In lib. Quaest. Veteris et Novi Test., q. 11. Lib. V Hypognosticon. In lib. De vera et falsa poen. c. 17. In lib. L Homil., hom. 41. Super psal. CII. Isidorus, lib. VII. In lib. II contra epist. ad Parmenianum. In lib. De virginibus, c. 16. In lib. Etymologiarum, c. 8. Deest aliquid. Leo, epist. 90. Lib. I De nuptiis et concup. cap. 1. Super Gen. ad litteram. lib. IX, cap. 7. In lib. De bono conjugali. Super psal. CXVIII. In lib. De civitate Dei, lib. XXII, cap. 14. Super Joan. De Trinit. lib. I, c. 16 et 17 sententialiter. Super Lucam c. 16.

@@ -1,17 +1,17 @@
 ---
-id: pl.087.2533
-sigla: pl.87.epigrams
+id: pl.087.2533.la
+work: pl.087.2533
 title: "Epigrams"
-work: "Epigrams"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2533.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Epigrams
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Various authors  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Epigrammata
 EPIGRAMMATA SEU HYMNI SACRI.
@@ -28,20 +27,20 @@ EPIGRAMMATA SEU HYMNI SACRI.
 Versus 1 HARTMANNI monachi Sancti Galli. Ante Evangelium canendi.
 
 
-[0029C] {#pl.87.0029c}
+[29C] {#pl.87.29c}
 Sacrata libri dogmata Portantur evangelici, Cunctis stupenda gentibus, Et praeferenda laudibus. Sacrata, etc.
 Mundemus omnes corpora, Sensusque cordis simplici Purgantes conscientia, Verba pensemus mystica.
 Vultu declini pariter, Clausa tenentes stomata [ B., ora] Stemus intentis auribus, Ut decet ante Dominum. Sacrata, etc.
 Nec sat videtur sonitus Auditu solo corpore, Ni cor purgatum teneat Factisque jussa compleat. Cunctis, etc.
 
 
-[0030C] {#pl.87.0030c}
+[30C] {#pl.87.30c}
 Sic mandat ipse maximus Magister, Summi Filius, Sensus nostrorum pectorum Arvis diversis comparans.
 Sunt, ait, rura plurima Queis semen frugis spargitur: Censu sed multum dispari Reddunt accepta fenora. Sacrata etc.
 Quaedam saxorum stramine Replentur nimis pessimo: Frugemque necat maximus Ardor solaris luminis. Cunctis, etc.
 
 
-[0031A] {#pl.87.0031a}
+[31A] {#pl.87.31a}
 Quaedam siccato germine Replentur spinis horridis. Viarum strata plurimis Officiunt seminibus. Sacrata, etc.
 Ast qui felices fertili Glebas fecundat germine, Illum laetantem cumulat Fructus laboris centuplex. Cunctis, etc.
 Sic voluntatis integrae Perfecta nitent opera, Terraque cordis optimi Centenum refert numerum. Sacrata, etc.
@@ -53,26 +52,26 @@ Salve, lacteolo decoratum sanguine festum, Salvete, innocua corpora fusa neci. C
 ### Ejusdem HARTMANNI de eadem festivitate.
 
 
-[0031C] {#pl.87.0031c}
+[31C] {#pl.87.31c}
 Ejusdem HARTMANNI de eadem festivitate.
 Cum natus esset Dominus, Turbatur rex incredulus; Magi tulerunt munera, Quos stella duxit praevia.
 Herodes rex interrogat, Quo Christus nasci debeat, Locumque dici flagitat, Ut hunc necare valeat.
 
 
-[0031D] {#pl.87.0031d}
+[31D] {#pl.87.31d}
 Adorant magi Dominum, Viamque carpunt aliam, Nec saevi regis impiam Ultra vident praesentiam.
 Tunc rex Herodes fervida Succenditur insania, Mandatque sterni millia Lactentium innumera.
 Completur saeva jussio, Mactatur omnis pusio, Aetatis bimae parvuli, Vel infra subduntur neci.
 
 
-[0032A] {#pl.87.0032a}
+[32A] {#pl.87.32a}
 Mas omnis infans occidit, Quem novus partus protulit: Scrutatur, ah! cunabula, Ac ipsa matrum ubera.
 Quid furis, crudelissime, O carnifex et pessime? Hic solus qui requiritur, Impune Christus tollitur.
 Pectus tenellum rumpitur, Matrum sinus perfunditur; Sed lactis plus quam sanguinis De loco stillat vulneris.
 Salve, lactens exercitus, Flores sanctorum martyrum, Ad aram summi Numinis, Qui laeti semper luditis.
 
 
-[0032B] {#pl.87.0032b}
+[32B] {#pl.87.32b}
 Nos vos laudantes pueros Semper juvate precibus, Vobiscum uti jugiter Possimus laeti psallere.
 
 ### Ejusdem HARTMANNI Litaniae , ad processionem, diebus Dominicis.
@@ -82,27 +81,27 @@ Humili prece et sincera devotione Ad te clamantes semper exaudi nos. Summus et o
 ### Carmen Sapphicum cujusdam monachi Sancti Galli anonymi.
 
 
-[0033D] {#pl.87.0033d}
+[33D] {#pl.87.33d}
 Carmen Sapphicum cujusdam monachi Sancti Galli anonymi.
 Christus ad nostras veniat camoenas, Christus et vocem tribuat salubrem, Christus et vitam vehat ad perennem Se modulantes.
 Audiat nosmet chorus angelorum, Protegat nos plebs et apostolorum, Patriarchae Dei, simul et prophetae Vice perenni.
 Martyrum turbas petimus serenas, Sanguinis palma, pretioque claras, Vocis ut nostrae modulis receptis Gaudia praestent.
 
 
-[0034A] {#pl.87.0034a}
+[34A] {#pl.87.34a}
 Nunc sacerdotes, monachosque claros Ad preces nostras cupidi vocamus, Nosmet ut semper foveant, et nostra Pace suavi
 Virginum dulces, nitidosque flores Semper in nostro petimus favore Esse praesentes simul et fugantes Noxia quaeque.
 Omnium sane rutilus piorum Coetus ad nostram vigilet salutem, Invidum pellens rabidumque furem, Munere Christi.
 
 
-[0034B] {#pl.87.0034b}
+[34B] {#pl.87.34b}
 Christe, nos servos miserare fidos, Ob precem sanctae nitidaeque plebis, Inter hos Magni meritum recordans, Maxime Judex.
 Per crucem sanctam, moderare nostram Conditor vitam, tribuens quietem Perditis culpa veniam rependens Luminis auctor.
 Pacis augmentum tribuas rogamus, Utque salvemur pariter precamur, Ac remittendi decus exhiberi Te miserante.
 Aetheris blandos facilesque motus, Frugis et largos remeare quaestus, Regibus vitam, populisque pacem Da, Pater orbis.
 
 
-[0034C] {#pl.87.0034c}
+[34C] {#pl.87.34c}
 Praesuli nostro dominans faveto, Huicque coelestem tribuens honorem Posthumum Petri facito perenni Laude beari.
 Agne, qui tollis facinus reorum, Conditor lucis, miserere nobis, Christe, nos audi; Patris alme Fili, Kyrie, eleison.
 
@@ -113,7 +112,7 @@ Auxilium nostrum, XRS Vincit. Fortitudo nostra, XRS Vincit. Prudentia et tempera
 ### LITANIA.
 
 
-[0034D] {#pl.87.0034d}
+[34D] {#pl.87.34d}
 LITANIA.
 
 ### Item etiam anonymi alia.
@@ -123,18 +122,18 @@ Hunc diem.R\.Multos annos. Hunc diem.R\.Multos annos. Hunc diem.R\.Multos annos.
 ### Versus RATPERTI de festivitate sancti Galli.
 
 
-[0035A] {#pl.87.0035a}
+[35A] {#pl.87.35a}
 Versus 3 RATPERTI de festivitate sancti Galli.
 Annua, sancte Dei, celebremus festa diei, Qua pater e terris sidera, Galle, petis. Ecce dies populis micat haec sanctissima nostris, Quorum tu princeps auctor ad astra meas, Finibus Occiduis abiens, succedis Eois, Dans lucem plebis dogmatis igne tui. Quae tenebrosa fuit fidei nec luce refulsit, Per te coelestem coepit habere diem Hic ubi nocticolae tenuere cubilia larvae, Ad laudem Christi psallit ubique chorus. Hic fuit ecce feris statio gratissima saevis; Nunc sedes sanctis te resonante manet. Tu pater huc veniens, fers tecum pacis honores; Hinc totum pellens quidquid adesse nocet. Expuleras nocuum, complens dulcedine totum, Quo corpus linquens, spiritus astra petit. En hodie meritum tu post certamina palmam Sumpsisti, Galli, protege nos hodie. Jam super astra nitens famulorum suscipe laudes, Qui tibi devoto nunc jubilant modulo. Aspice propitius venerantes nobile pignus, Corpus praeclarum, Galle beate, tuum. Aspice quae canimus, expugna corda benignus, In rebus cunctis rector adesto tuis. Hinc Domino trino laeti pangamus et uno, Qui nos nunc talem fecit habere patrem. Amen.
 
 ### Notker Lantberto fratri salutem.
 
 
-[0036B] {#pl.87.0036b}
+[36B] {#pl.87.36b}
 Notker Lantberto fratri salutem.
 
 
-[0037A] {#pl.87.0037a}
+[37A] {#pl.87.37a}
 Quid singulae 4 litterae in superscriptione significent Cantilenae, pro ut potui juxta tuam petitionem explanare curavi.
 A. Ut altius elevetur admonet.
 B. Secundum litteras quibus adjungitur, ut bene multum extollatur, vel gravetur, sive teneatur, belgicat.
@@ -146,7 +145,7 @@ G. Ut in gutture gradatim garruletur genuine gratulatur.
 H. Ut tantum in scriptura aspirat, ita et in nota idipsum habitat.
 
 
-[0037B] {#pl.87.0037b}
+[37B] {#pl.87.37b}
 I. Jussum vel inferius insinuat, gratitudinemque pro g interdum indicat.
 K. Licet apud Latinos nihil valeat, apud nos tamen Alemannos pro κ, graeca positum chlencge, clange, clamitat.
 L. Levare, laetatur.
@@ -155,7 +154,7 @@ N. Notare, hoc est, noscitare, notificat.
 O. Figuram sui in ore cantantis ordinat.
 
 
-[0038A] {#pl.87.0038a}
+[38A] {#pl.87.38a}
 P. Pressionem, vel prensionem, praedicat.
 Q. In significationibus notarum cur quaeratur? cum etiam in verbis ad nihil aliud scribatur, nisi ut sequens v vim suam amittere quaeritur.
 R. Rectitudinem vel rasuram non abolitionis, sed crispationis rogitat.
@@ -167,22 +166,22 @@ Y. Apud Latinos nihil hymnizat.
 Z. Vero licet et ipsa mere Graeca, et ob id haud necessaria Romanis, propter praedictam tamen r litterae occupationem ad alia requirere. In sua lingua zitise require.
 
 
-[0038B] {#pl.87.0038b}
+[38B] {#pl.87.38b}
 Ubicunque autem duae, vel tres, aut plures litterae ponuntur in uno loco, ex superiore interpretatione, maximeque illa, quam de b dixi, quid sibi velint facile poterit adverti. Salutant te Ellinici fratres, monentes te fieri de ratione embolismi triennis, ut absque errore gnarus esse valcas biennis contempto pretio divitiarum Xerxis.
 
 ### NOTA CANISII.
 NOTA CANISII.
 
 
-[0037] {#pl.87.0037}
+[37] {#pl.87.37}
 Ut intelligas quis hic Notkerus, et quae sint hae musicae litterae, subjungam quae habet Jodocus Metzlerus: Notkerus vocatus Balbulus, Magni Ottonis nepos, natus in castro Heiligow, abbati Grimaldo oblatus est juvenculus, voce balbulus, corpore gracilis, ad repentina timidulus, solis daemonibus exceptis, quibus se audacter occulte et manifeste infestantibus opponebat. Auditor studiosus fuit Isonis et Marcelli. In orando, legendo, dictando creber, et, ut verbo dicam, vere sancti Spiritus fuit vasculum, fuit etiam prophetiae spiritu plenum. Nescias an magis mireris genus, an doctrinam, an virtutem. Primus adinvenit jubilos seu sequentias modulatas, quas ipse ad distinctionem Metensium appellabat Frigdorae aut Occidentanae, quas et inter sanctissima mysteria toties Ecclesia repetit. Dilucidavit etiam amico cuidam litteras alphabeti, quas quibusdam notulis antiphonarum affinxerat Romanus quidam, qui ab Adriano papa ad instantiam Caroli Magni cantor Ecclesias Galliarum in cantu ad primaevum modum Gregorianum reducebat aberrantes. Qui Romanus postea in monasterio morbo primum detentus, omnino etiam jubente Carolo ibi haesit. Praeter illa quae hic edita sunt, scripsit de expositionibus sacrae Scripturae lib. I: Cum prudens. De musica et symphonia lib. I; epistolarum ad diversos lib. I; de Vita sancti Fridolini abb. lib. I; de Vita sancti Galli, lib. III, Martyrologium, et alia nonnulla. Ex Graeco vertit libros perihermenias Aristotelis. Per litteras sciscitanti abbati Augiensi qualis esset in hac regione terra, respondit: Dura viris, et dura fide, durissima gleba.
 
 
-[0038D] {#pl.87.0038d}
+[38D] {#pl.87.38d}
 Cum super quibusdam causis imperator nuntium et litteras quadam vice ad eum dedisset, ille, quasi nihil illud reputans, nuntio abituro noluit regi respondere scripto, sed tantum jussit dicere ut quod se videbat nuntius facere, idipsum etiam imperator faceret. Laborabat autem in horto, et radicum alias inserebat, alias evellebat. Post multa cum carne, mundo et diabolo, qui eum plerumque visibiliter appetebat, patrata certamina, senio, et, ut creditur, litterarum, et lacrymarum studio caecus effectus, multa sanctitate obiit in monasterio sancti Galli, sepultus in Ecclesia sancti Petri ad sinistrum altaris cornu, uti adhuc videre est. Ubi sicut etiam ante obitum suum, innumeris propemodum claruit miraculis, maxime in variis languoribus et doloribus tollendis. Floruit anno 850, et est canonizatus intra monasterii septa et ejus totam ditionem subjectasque Ecclesias omnes, jussu variorum pontificum, maxime vero Leonis X, ab episcopo Constantiensi, imperante Maximiliano Augusto, et abbate sancti Galli Francisco, anno 1514. Cujus festivitas translata est ad Dominicam Jubilate, quotannis solemniter celebranda, licet ipse obdormierit 7 Aprilis anno 912. De Notkero Contractus, Eckerardus Junior, in Casibus monasterii et lib. Benedictionum; Trithemius, Stumphius, Vadianus, Bruschius. Codex noster ante annos DCCC descriptus, Stephanus Durantes, de Missa.
 
 
-[0040A] {#pl.87.0040a}
+[40A] {#pl.87.40a}
 Vitam sancti Fridolini scripsit Balterus Seckingensis, eamque sancto Notkero dedicavit, cujus hoc est initium: Notkero doctrinae sophia famosissimo, meritorumque sanctitate beatissimo Balterus infimus servorum Dei servulus. Fatetur auctor se in monasterio (utar verbis ejus) sancti Galli, juxta pedes Notkeri et caeterorum magistrorum scholasticae disciplinae vacasse. Forte haec una est Vita sancti Fridolini, et non ab ipso Notkero, sed ad Notkerum scripta. Sed veteres et recentiores omnes a Notkero scriptam asserunt, ex quibus etiam Petrus Canisius prologo in eamdem Vitam. Haec Jodocus Metzlerus.
 
 ### Litania Ratperti ad processionem diebus Dominicis ex Ms.
@@ -190,7 +189,7 @@ Vitam sancti Fridolini scripsit Balterus Seckingensis, eamque sancto Notkero ded
 Ardua spes mundi, solidator et inclyte coeli, Christe, exaudi nos propitius famulos. Virgo Dei Genitrix rutilans in honore perennis, Ora pro famulis, sancta Maria, tuis.
 
 
-[0039B] {#pl.87.0039b}
+[39B] {#pl.87.39b}
 XRE. Angele summe Dei Michael, miserescito nostri, Adjuvet et Gabriel, atque pius Raphael.
 Ardua. Aspice nos omnes, clemens Baptista Joannes; Petreque, cum Paulo no rege doctiloquo.
 X. Coetus apostolicus sit nobis fautor, et omnis, Ac patriarcharum, propheticusque chorus,
@@ -198,7 +197,7 @@ A. Poscere nunc Stephanum studeamus carmine summum. Ut cum martyribus nos juvet 
 X. Inclyte Laurenti qui flammas exuperasti, Victor ab aethereo nos miserate choro.
 
 
-[0039C] {#pl.87.0039c}
+[39C] {#pl.87.39c}
 A. Splendide Silvester, Gregori ac sancte Magister, Nos quoque cum sociis ferte juvenda polis.
 X. O Benedicte pater monachorum, Galleque frater Cum reliquis sociis nos refovete polis.
 X. Maxime de Suevis, superis conjuncte catervis, Sancte Othmare, tuum laetifica populum.
@@ -207,13 +206,13 @@ A. Virgineos flores, Agnes Agathesque ferentes Auxilio vestris addite nos sociis
 X. Innocuos pueros resonemus laude peractos, Qui modo nos pueros dant resonare melos. Omnes o sancti, nostrae succurrite vitae, Perque crucem sanctam salva nos, Christe redemptor. Ira deque tua clemens nos eripe, Christe, Nos peccatores audi, te Christe, rogamus.
 
 
-[0039D] {#pl.87.0039d}
+[39D] {#pl.87.39d}
 X. Ut pacem nobis dones, te Christe, rogamus. Crimen ut omne tuis solvas, te Christe, rogamus. Aurae ut temperiem dones, te Christe, rogamus. Ut fruges terrae dones, te Christe, rogamus. Ut populum cunctum salves, te Christe, rogamus. Ecclesiamque tuam firmes, te Christe, rogamus, Fili celsithroni, nos audi te te rogamus. Agne Dei Patris, nobis miserere pusillis. Christe, exaudi nos, o Kyrieleyson Ε λευσον.
 
 ### Ejusdem Ratperti ad Eucharistiam sumendam.
 
 
-[0040B] {#pl.87.0040b}
+[40B] {#pl.87.40b}
 Ejusdem Ratperti ad Eucharistiam sumendam.
 Laudes, omnipotens, ferimus tibi, dona colentes Corporis immensi, sanguinis atque tui. Tangimus ecce tuam, rector sanctissime, mensam Tu licet indignis propitiare tuis.
 Laud. Propitiare pius, peccata absolve benignus, Possit ut invictis appropiare sacris.
@@ -223,7 +222,7 @@ C. Quod colimus fragiles Salvator, respice clemens, Summeque pascentes, protege,
 L. Protege quas recreas, hostis ne proterat illas, Consolidans dono nos sine fine tuo.
 
 
-[0040C] {#pl.87.0040c}
+[40C] {#pl.87.40c}
 C. Nam sumus indigni, quos omnes munere tali Tu pietate tua, rex, rege castra tua.
 L. Hoc, Pater omnipotens, cum Christo perfice clemens, Spiritus atque potens, trinus et unus apex.
 C.
@@ -239,7 +238,7 @@ Salve. Salve, proles regum invictissimorum.
 ### Item de Veteri Testamento.
 
 
-[0040D] {#pl.87.0040d}
+[40D] {#pl.87.40d}
 Item de Veteri Testamento.
 Benedictus eris ingrediens, et benedictus egrediens; Benedictus in civitate, et benedictus in agro: Benedictus fructus ventris tui, et fructus terrae tuae. Benedicta horrea, et benedicta cellaria tua. Dabit Dominus hostes tuos corruentes in conspectu tuo. Faciat te Dominus excelsiorem cunctis gentibus.
 
@@ -248,7 +247,7 @@ Notkeri Magistri.
 Ave, beati germinis Invicte rex et inclyte. Omnis tibi militia Occurrat ovans coelitum.
 
 
-[0041A] {#pl.87.0041a}
+[41A] {#pl.87.41a}
 Intacta Christi genitrix Mater honora virginum, Chorum pudicum socians, Tibi procedat obviam.
 Agonothetae apostoli, Victoriosi martyres, Omnesque sancti ordines, Semper vocent te laudibus
 Nos pro statu parvi loci, Reique modo pauperis, Laetantes pio Domino Occurrimus in omnibus.
@@ -257,7 +256,7 @@ Haec ipsa gaudent tempora, Floreque verno germinant Adventus omni gaudio, Quando
 ### Ratperti ad reginam suscipiendam.
 
 
-[0041B] {#pl.87.0041b}
+[41B] {#pl.87.41b}
 Ratperti ad reginam suscipiendam.
 Aurea lux terrae, dominatrix inclyta, salve, Quae domibus nostris nunc benedicta venis. Larga maneto tuis semper clarissima servis, Qui tibi mente canunt, carmen et ore ferunt.
 A. Plus hodie solito radiat sol clarus in alto, Cumque serena venis nubila cuncta teris.
@@ -266,7 +265,7 @@ A. Gloria magnificae rutilans celsissima Romae, Atque italos radiis comis amoena
 Q. At tibi se famulam praebet Germania fidam, Saepius et facie te cupit aspicere.
 
 
-[0041C] {#pl.87.0041c}
+[41C] {#pl.87.41c}
 A. Caesaris ipsa decus, populorum corrigis actus, Pluribus et validis imperitans populis.
 Q. Nunc sine fine vale, miserans et nostra tuere, Sit tibi magna salus, laus, honor, atque decus.
 
@@ -277,14 +276,14 @@ Ora primum tu pro nobis Virgo mater germinis; Et minister Patris summi, Ordines 
 Supplicate Christo Regi, Coetus apostolici; Supplicetque per magnorum Sanguis fusus martyrum
 
 
-[0041D] {#pl.87.0041d}
+[41D] {#pl.87.41d}
 Sancte Galle, Pater alme, Tuo fac oramine, Quo dignetur his festivis Interesse gaudiis.
 Implorate, confessores, Consonaeque virgines, Quod donetur magnae nobis Tempus indulgentiae.
 Omnes sancti atque justi Vos precamur cernui, Ut purgetur crimen omne Vestro sublevamine.
 Hujus, Christe rector alme, Plebis vota suscipe, Qui plasmasti protoplastum Ut genus gignentium.
 
 
-[0042A] {#pl.87.0042a}
+[42A] {#pl.87.42a}
 Fac in terra fontis hujus Sacratum mysterium, Qui profluxit cum cruore Sacra Christi corpore.
 Mitte sanctum nunc amborum Spiritum paraclitum In hanc plebem, quam recentem Fons baptismi parturit.
 Praesta, Patris atque Nati Compar, sancte Spiritus, Ut te solum semper omni Diligamus tempore. Rex sanctorum angelorum Totum mundum adjuva.
@@ -292,7 +291,7 @@ Praesta, Patris atque Nati Compar, sancte Spiritus, Ut te solum semper omni Dili
 ### Notkeri Magistri cognomento Balbuli litania rhythmica.
 
 
-[0042B] {#pl.87.0042b}
+[42B] {#pl.87.42b}
 Notkeri Magistri cognomento Balbuli litania rhythmica.
 Votis supplicibus voces super astra feramus, Trinus ut et simplex nos regat omnipotens.
 Ky. Sancte Pater, adjuva nos. Sancte Fili, adjuva nos. Compar his et Spiritus, ungue nos intrinsecus.
@@ -300,7 +299,7 @@ Vot. Sancta Virgo virginum, Stella maris, Maria, Tu pro nobis Dominum Ora Christ
 Tr. Summae sedis minister, Quis ut Deus Michael? Cum supernis civibus, sit nobis propitius K. L
 
 
-[0042C] {#pl.87.0042c}
+[42C] {#pl.87.42c}
 Tr Praeco Christi Joannes, Agni Dei ostensor, Redemptoris Baptista, Tu nos Deo commenda.
 Vo. Sancte Petre, et Paule, cunctique apostoli, Vos orate pro vestris Christianis populis.
 Trinus. Juncti sancto Stephano, universi martyres, Estote auxilio populo catholico. V. L. K. Sancte Galle, succurre; sancte Othmare, subveni, Nos, cum confessoribus, Adjuvando precibus.
@@ -310,7 +309,7 @@ Trinus. Ut nobis remissio peccatorum donetur, Aeris temperies, Terraeque fertili
 K. Pacem nobis imploret vestra intercessio, Sanitatem corporum, Et perenne gaudium.
 
 
-[0042D] {#pl.87.0042d}
+[42D] {#pl.87.42d}
 K. Ut famem et morbi vim, Amovere dignetur Omnipotens Dominus, obtinete precibus.
 Votis. Ut saeviens gladius, Et paganus populus, Depellatur a nobis, Te rogamus, Domine.
 Trinus. Ut pastorem tueri. Nostrum velis et clerum, Omnes simul oramus, Jesu CHRE, audi nos.
@@ -320,7 +319,7 @@ Tr. Animas catholicas, In aeterna requie Confoveri jubeas, Oramus Christe, audi 
 K. Omnes tibi canimus. Universi clamantes, Vocibus et cordibus, Oramus Christe, audi nos.
 
 
-[0043A] {#pl.87.0043a}
+[43A] {#pl.87.43a}
 Tr. Oramus Christe, audi nos, Christe, Christe, audi nos. Kyrieleyson canimus, Christe eleyson psallimus.
 Votis.
 
@@ -330,14 +329,14 @@ Nostri solemnis saeculi Refulget dies inclyta, Quo sacer coelos Columba Ascendit
 Sed priusquam eum mater In auras lucis ederet, E sinu solem prospexit Terris lumen diffundere,
 
 
-[0043B] {#pl.87.0043b}
+[43B] {#pl.87.43b}
 Qui post altus Hybernia, Sacro edoctus dogmate, Gallica arva adiens Plebi salutem tribuit.
 Aegri sanantur ocius, Nautis [ Ms., acutis] producit latices, Piscis [ Ms., priscis] in usum praebetur, Cedit imber a segete.
 Prolem capit sterilis, Ales rapinam reddidit, Fanis horrea augentur. Abscissa caro sospes est.
 Tactus vidit, nec cernitur, Sentit damna ergastulum, Fugit pestis ab homine, Quam daemon saevus miserat,
 
 
-[0043C] {#pl.87.0043c}
+[43C] {#pl.87.43c}
 Ligeri scapham retinet, Ablato furto prodeunt, Coecusque lumen recipit, Praebendo cibus augetur.
 In esca salis veniunt, Fere jussis obediunt, Fides patrari conscia. Novit quod possit omnia.
 Deo Patri sit gloria Ejusque soli Filio, Cum Spiritu paraclyto Et nunc et in perpetuum. Amen.
@@ -345,21 +344,21 @@ Deo Patri sit gloria Ejusque soli Filio, Cum Spiritu paraclyto Et nunc et in per
 ### Versus Hartmanni ad suscipiendum regem.
 
 
-[0043D] {#pl.87.0043d}
+[43D] {#pl.87.43d}
 Versus Hartmanni ad suscipiendum regem.
 Suscipe clementem, plebs devotissima, regem, Ducque canens Galli tecta sub alta pii. Jam benedicte veni, rector dignissime mundi, Dextera te Christi, protegat arce poli, Actibus in cunctis tibi prospera cuncta superne Proveniant, votis et sine fine piis. Hoc nos instanter rogitamus pectore fido, Hoc petimus omnes, nocte dieque simul. Te nobis blandum dederat dilectio Christi, Qui nosmet tanta sedulitate foves. Insita te nobis bonitas et sancta voluntas Ante dedit charum quam quoque visus eras. Cernere nunc faciem liceat virtute nitentem, Optio quod nostra saepe cupita fuit. Rex Dominus regum factor, rectorque potentum Qui de terreno praetulit imperio. Hic te confortet semper, virtute polorum, Et secum regno laetificet supero.
 
 ### Waldrammi, decani.
 
 
-[0044A] {#pl.87.0044a}
+[44A] {#pl.87.44a}
 Waldrammi, decani.
 Rex benedicte, veni, visens habitacula Galli Othmari tectis accipienda sacris. Istud sanctorum concludit millia templum, Quam subiens aedem, experiaris opem. Jugiter ista suis se servet turba sub alis, Cujus relliquias haec tenet aula pias. Francia te Suevis, o rex, direxit alendis, Jam pecuare tuum pasce diu viduum. Noricus, et Sclavus, Bemanus, Saxo, Toringus, Corde manent alacri te dominante sui. Occiduae gentes, Hispania, Gallia triplex, Se studeant propere sub tua sceptra dare. Italiae populus diverso sanguine mistus Ad te pigmentis palliolisque ruat. Ebrus, Thermoodon, Thrax, Nuchul, Bosphorus, Ufens, Sumant maxillis jam tua frena suis. Hos inter populos nostri miserere, monarcha. Commonitus fido a Salomone tuo. Fias placatus nobis, maneasque misertus, Quos stirps Scottorum suasit in hanc eremum.
 
 ### Item, de quo supra .
 
 
-[0044C] {#pl.87.0044c}
+[44C] {#pl.87.44c}
 Item, de quo supra 6 .
 Imperatorum genimen potentum, Macte regnorum novitate mira, Semper antiquis famulis, benigne Rex, miserere.
 Franciae regis miscuere, patres Fulgidi regis Karoli, per orbem Nec minus matres Alemanna tellus Misit honoras.
@@ -367,7 +366,7 @@ Hic domus, hac est patria creatus Fautor Othmarus, Benedictus abba, Gallus e Sco
 Barbaros terrens, proprios foveto, Cum quibus omnes Orientis artes Immo quadrati superabis arvi Summa vel ima.
 
 
-[0044D] {#pl.87.0044d}
+[44D] {#pl.87.44d}
 Juris et pacis moderator aequus, Temperas, fortis vigeas per omne Tempus, hic degens, super astra coeli Hinc abiturus,
 
 ### Versus Ratperti de sancto Magno .
@@ -375,20 +374,20 @@ Versus Ratperti de sancto Magno 7 .
 Mire cunctorum Deus et creator, Mitis et fortis, solidator orbis, Vota servorum tibi subditorum Aspice clemens.
 
 
-[0045A] {#pl.87.0045a}
+[45A] {#pl.87.45a}
 Pangimus clarum cupidi triumphum Mente gaudentes, simul et precantes, Sanctus ut praesens super astra gaudens Nos benedicat.
 Ille dum vita fruitur caduca, Lucis aeternae radios videre, Visibus cordis studuit sub imis Fretus ab altis.
 Nomen hic Magni reserando plebi Viribus magnis, colitur celebris, Auctus a Gallo superis amando Dogmate largo.
 Hostis immitem domuit furorem, Pacis auctorem comitando suavem. Omnibus sanctae placidaeque vitae Normula factus.
 
 
-[0045B] {#pl.87.0045b}
+[45B] {#pl.87.45b}
 Ille post clarum remanens magistrum, Ejus exemplis inhians beatis, Turbidum mundi reprobans honorem, Terrea sprevit.
 Spiritu pauper fuit hic minister, Hinc et in regno micat ille dexter, Mitis exstabat, tenet atque terram Viva gerentem.
 Pervido planctu simul hic dolebat Inde solatum Dominus coronat, Tristibus spretis, lacrymisque tersis Perpete regno.
 
 
-[0045C] {#pl.87.0045c}
+[45C] {#pl.87.45c}
 Mire.
 Famis en justae, pariter sitisque Damna perpessus, fuit hic beatus, Unde divinis dapibus repletus Gaudet in astris.
 Mire.
@@ -399,7 +398,7 @@ Mire.
 Persecutorem toleravit iste, Justa dum vovit, Dominoque reddit, Inde coelestem merito decorem Possidet ipse.
 
 
-[0045D] {#pl.87.0045d}
+[45D] {#pl.87.45d}
 Mire.
 Bis quater summis speciebus ecce Praeditus splendet Pater hic beatus, Omnibus nobis veniam benignus Conferat idem.
 Mire.
@@ -411,14 +410,14 @@ Mire.
 Versus ad solemnem per campos et montes processionem de reliquiis sancti Galli, ibi tum praesentibus, ex eodem.
 
 
-[0046A] {#pl.87.0046a}
+[46A] {#pl.87.46a}
 Jam fidelis turba fratrum voce dulci sonet, Hymnum dicat, et serena partiatur dragmata, Dulce pondus et beatum in lectica deferens.
 Scandens et descendens inter montium confinia, Silvarum scrutando loca, valliumque concava, Nullus expers ut locus sit istius solaminis.
 Jamque coelum, jamque terra, jamque pontus laudibus Plaudat, atque circumquaque vox emissa plebibus, Auctorem patremque tanti clari luminis.
 Hinc exultent astra coeli, lacteusque circulus, Signa tum bissena saltent, et corona nobilis Ornatusque totus soli Conditori cognitus.
 
 
-[0046B] {#pl.87.0046b}
+[46B] {#pl.87.46b}
 Nos istorum semper clara secuti munia Sanctitati tantae cantu personemus bombico, Exaudire quod delectet cuncti plasten saeculi.
 His inceptis adsit alma Felix et Theotocus. Adsit Petrus, hunc sequatur omnis atque apostolus. Martyr et confessor atque turba sancta virginum.
 Nunc Redemptor et Creator, auctor veri gaudii Largiatur aptam vobis virtutis fiduciam, Ut sibi volendo digna, captemus perennia.
@@ -428,14 +427,14 @@ Item de quo supra, anonymi, etc.
 O rector invictissime, Regumque sator inclyte, Nostras preces cum carmine Intende nunc piissime.
 
 
-[0046C] {#pl.87.0046c}
+[46C] {#pl.87.46c}
 Timenda res est denique, Praesumimus quam tangere, Artus est horum pangere Quos tu beasti in aethere.
 Absterge nostra, quaesumus, Peccata, que commisimus. Ut sancta membra tangere Non poena sit, sed praemium
 Adest fides promptissima, Spondens per ista munia Nos adjuvari certius, Discedat hinc jam perfidus:
 Nam Spiritus ex sidere Haec creditur revisere, Gaudens honorem provehi Quandoque reddendum sibi.
 
 
-[0046D] {#pl.87.0046d}
+[46D] {#pl.87.46d}
 Nunc Magnus iste nomine, Majorque Christi munere. Defendat alma gratia, Plebis viantis pectora.
 Portamus ecce cernui Pignus decoris splendidi, Nunc plane nunc per ardua Ad sedis apta culmina.
 Hic civium coelestium Lux clara splendet obvia, Ac compares fidissimi Junguntur ore nobili.
@@ -444,26 +443,26 @@ Illinc Parentis gloriam Summique Nati gratiam Cum claritate Spiritus, Laetis can
 ### De sancto Magno.
 
 
-[0047A] {#pl.87.0047a}
+[47A] {#pl.87.47a}
 8 De sancto Magno.
 Carmina nunc festis psallamus rite choreis, Obvia laetantes pectora qui ferimus. Aurea jam resonent redimitis carmina bombis, Quae variis mistim vocibus aura ferat. Nil sic perspicuum poterit vox clara referre, Ut decet in tali nunc patris obsequio. Sic devota tamen pandamus ora, canentes, Pectore de puro hos referendo sonos. Istuc jam properans Domini delecte propinqua, Quo tibi condigna corporis aula nitet. Hic tibi perpetuis resonent concentibus aedes Ossibus et sacris semper habetur honos. Dum laeti famuli celebrant hic festa benigni Laudibus instantes nocte, dieque tuis. Laetus ob hoc nostros blandusque invisito fines, Atque pius servis auxiliare tuis. Jam nunc servitiis famulum consuesce tuorum Prosper et hunc vultum flecte serene tuum. Dirige corda pius, et tempora dirige nostra, Atque dies laetos ducere da famulos. Ut semper valeant tibimet cantare quieti, Te quoque coelesti cernere luce poli. Sternere supplicibus isthaec modo patria notis, Et venerans tanti suscipe membra viri. Ipsas omnigeno decorans cum flore plateas Lumina perpulchris obvia lampadibus. Adveniunt pariter, nec non comitantur eumdem Perspicui fratres, angelici proceres. Qui sancti feretrum circumvolitando beatum Alarum expansu undique membra tegunt. Inde Columbanus noster Pater atque magister Alpibus excursis acriisque viis. Hic aderit praesens, alacrisque ad gaudia tanta Agmina conjungit consociata simul. Conjunguntur ei celeres, gressusque fatigant, Tres quoque Francorum Scotigenae pariter. Quos volitans fama asciscens ad gaudia tanta, Unitos tulerit dulcibus obsequiis. Obvius hinc proprios Gallus producit alumnos, Longius occursu approperans rapido. Hunc circum medium numerosis coetibus auctus Densatur nitidus coelicolum populus. Omnes qui pariter sancta de voce salutat, Et proprios Lares Magne subire rogat, Ut quos aetherei retinet communio templi, Hic quoque consortis jungat honoris amor. Interea Othmari praestabit cura beati, Mansio constructa quoque parata fiat. Ut nihil displiceat venietis hospitis ori, Omnia splendenti sed niteant facie.
 
 ### Invitatio sancti Magni, anonymi.
 
 
-[0047D] {#pl.87.0047d}
+[47D] {#pl.87.47d}
 Invitatio sancti Magni, anonymi.
 Miles ad castrum properes novellum, Pridem et notos repetas locellos, Posside terram tibi praeparatam Jam comes Galli, sociare illi.
 
 
-[0048A] {#pl.87.0048a}
+[48A] {#pl.87.48a}
 Nos sua, Magne, Pignera Gallus Miserat ad te Teque venire Oppido poscit. Miles.
 Nunc studet ille Rus laquearque Te veniente Comere laute, Nil remoreris. Miles.
 Sexus uterque, Vir mulierque, Turba pedestris, Coetus equestris, Vociferantur. Miles.
 Te, Pater, aetas Expetit omnis, Ut veniendo Cuncta mederis; Et modulantur. Miles.
 
 
-[0048B] {#pl.87.0048b}
+[48B] {#pl.87.48b}
 Quando parata Ingrediaris Tecta, Patrone, Nos famulantes Ipse tuere. Miles.
 Ad tua quisquis Limina stralus Te sibi poscat Sancte favere, Esto misertus. Miles.
 Igne nocivo, Grandine, morbo, Daemonis astu, Marte, fameque Protege cives. Miles.
@@ -474,7 +473,7 @@ Notkeri physici, seu zabionis, hymnus de una virgine.
 Hymnum beatae virgini Die turma voce supplici, Laude Deum per omnia, Ejus canens miracula.
 
 
-[0048C] {#pl.87.0048c}
+[48C] {#pl.87.48c}
 Infirma mundi eligit, Et magna spernens projicit, Infirmat idem fortia, Confortat autem vilia.
 Quod nunc in alma virgine, Palam valemus cernere, Sexum domans quae labilem, Vitam gerebat caelibem.
 Pomposa mundi gaudia Contempsit ut ludibria, Soli Deo se subdidit Illique totam tradidit. Deo Patri sit gloria, etc.
@@ -482,7 +481,7 @@ Pomposa mundi gaudia Contempsit ut ludibria, Soli Deo se subdidit Illique totam 
 ### Eckerardi decani hymnus de simplici confessore.
 
 
-[0048D] {#pl.87.0048d}
+[48D] {#pl.87.48d}
 Eckerardi decani hymnus de simplici confessore.
 Confessor aeterni Patris, Invicte miles Filii, Athleta fortis Spiritus, Nobis fave poscentibus.
 Crucem Christi tu bajulas, Christoque confixus cruci Jucunda spernens saeculi Gaudes modo in regno Dei.
@@ -491,20 +490,20 @@ Nunc ergo nobis, quaesumus, Praesens adesto cominus. Omne impetrando commodum. A
 ### De eodem sancto Gallo anonymi hymnus, quotannis in ejus solemne cantari solitus.
 
 
-[0049A] {#pl.87.0049a}
+[49A] {#pl.87.49a}
 De eodem sancto Gallo anonymi hymnus, quotannis in ejus solemne cantari solitus.
 Vita sanctorum, via, spes, salusque, Christe, largitor probitatis, atque Conditor pacis, tibi voce, sensu Pangimus hymnum.
 Cujus est virtus manifesta, totum Quod pii possunt, quod habent, quod ore, Corde vel factis cupiunt amoris Igne flagrantes.
 
 
-[0049B] {#pl.87.0049b}
+[49B] {#pl.87.49b}
 Qui tua sanctum pietate Gallum Indicem lucis superae dedisti Ejus ut docti monitis tenebras Mente fugemus.
 Hic ad exemplum volucris canorae Actibus sese prius excitavit, Ut quod ingessit vigor instruentis Vita probaret.
 Qui potens verbo, venerandus actu, Semper aeternis inhians lucellis, Plura virtutis meruit supernae Signa patrare.
 Quaesumus, mundi sator et Redemptor, Ut sacris ejus meritis tueri, Hanc velis plebem, tribuens quod optat Corde benigno.
 
 
-[0049C] {#pl.87.0049c}
+[49C] {#pl.87.49c}
 Temporum pacem, fidei tenorem Languidis curam, veniamque lapsis, Omnibus praesta pariter beatae Munera vitae.
 Ne quibus tanti dederas patroni Prima provisor documenta clemens, Illius sacram patiaris unquam Defore curam.
 Hujus obtentu licet actitari, Iste ne laudem tibi summe rerum Rector acceptam, locus expedire Cesset in aevum,
@@ -513,20 +512,20 @@ Hoc Patris proles, Pater hoc benigne. Spiritus praesens, hoc uterque compar, Nun
 ### Notkeri medici doctoris (ut eum antiquissimus Defunctorum Liber appellat) excellentissimi hymnus de sancto Othmaro usitatus etiam.
 
 
-[0049D] {#pl.87.0049d}
+[49D] {#pl.87.49d}
 Notkeri medici doctoris (ut eum antiquissimus Defunctorum Liber appellat) excellentissimi hymnus de sancto Othmaro usitatus etiam.
 Rector aeterni metuende saecli, Auctor et summae bonitatis ipse, Quas tibi laudes ferimus canentes, Accipe clemens.
 Festa quae sanctis colimus trophaeis, Nomen Othmari resonant beati, Cujus optandis meritis, Creator, Illa dicasti.
 Qui patrum normas imitando sacras, Victor in duro validus duello, Hostis atrocis rabiem subegit Belliger audax.
 
 
-[0050A] {#pl.87.0050a}
+[50A] {#pl.87.50a}
 Principum saevas doluit rapinas, Inde raptorum studiis gravatus, Martyris palma meruit superna Scandere regna.
 Ejus ad sanctum tumulum patescit Quanta splendoris teneat perennis Dona, cum semper capiant ibidem Lassa vigorem.
 Cassus auditu, vacuus loquela, Captus gressu, capiunt salutis Munus optatum, relevante sancto Languida quaeque.
 
 
-[0050B] {#pl.87.0050b}
+[50B] {#pl.87.50b}
 Quaesumus nobis, Dominator orbis, Hujus obtentu veniam misertus Confer indignis, tribuens manentis Gaudia lucis.
 Hoc Pater summus, Patris atque Natus, Praestet et clemens utriusque Flatus. Trinitas simplex, et ubique Princeps Omne per aevum.
 
@@ -537,19 +536,19 @@ Pars, Luitwarde, prior finitur calte sub arcto, Commotam cane post terram, miser
 ### De Spiritu sancto, anonymi. (Ex vetustissimi codice.)
 
 
-[0050C] {#pl.87.0050c}
+[50C] {#pl.87.50c}
 De Spiritu sancto, anonymi. (Ex vetustissimi codice.)
 Pneumatis aeterni, Deus, adsit gratia nobis, Et tibi devotos sanctificet famulos. Purgator idem sordium, Discretor et ornatuum Cunctis in se fidentibus Adsit protector sedulus.
 
 
-[0050D] {#pl.87.0050d}
+[50D] {#pl.87.50d}
 Sanctorum cogitatuum Suasor et meditatuum, Unguento tuo, quaesumus, Unge nos, sancte Spiritus.
 Spirando suave sensibus Infunde lumen coelitus Possint ut mere splendidum Contemplari principium.
 Ex priscis quondam vatibus, Diversis aenigmatibus, Clausurum matris uterum Promisisti Dei Filium.
 Electi gregis principes, Et bellatores milites, Donasti forti pectore Nescio poenis cedere.
 
 
-[0051A] {#pl.87.0051a}
+[51A] {#pl.87.51a}
 Intende votis supplicum Tibi nunc spirantium, Per quem devoti gemitus Parantur Dei auribus.
 Dignatus idem hodie Terrestria invisere, Formasti mores hominum Exemplar ad coelestium.
 Splendor, virtus, laus tibi sit, Cum Patre par et Filio Sacrato sancte Spiritus Per saeculorum saecula. Amen.
@@ -561,7 +560,7 @@ Primus init Stephanus mercedem sanguinis imbre Afflictus lapidum, Christum tamen
 ### Agite. Jam sequitur cantus soluta oratione. Fragmentum carminis sancti Tutelonis.
 
 
-[0051B] {#pl.87.0051b}
+[51B] {#pl.87.51b}
 Agite. Jam sequitur cantus soluta oratione. Fragmentum carminis sancti Tutelonis.
 Rex pie, Rex regum, regnans, o Christe, per aevum Qui mare, qui terras, coeli qui sceptra gubernas, Noxia depellens, culparum debita solvens, Qui super astra sedes, Patri deitate cohaeres, Es quoque sermo Patris summi, reparator et orbis, Lux, via, vita, salus, spes, pax, sapientia, virtus, Hic tibi laus resonet, chorus hic in laude resultet.
 
@@ -569,7 +568,7 @@ Rex pie, Rex regum, regnans, o Christe, per aevum Qui mare, qui terras, coeli qu
 10 De Epiphania.
 
 
-[0051C] {#pl.87.0051c}
+[51C] {#pl.87.51c}
 Tribus signis Deo dignis Dies ista colitur, Tria signa laude digna Coetus hic persequitur, Stella magos duxit vagos Ad praesepe Domini.
 Congaudentes omnes gentes Ejus psallant nomini, Novum mirum, aqua vinum Factum est ad nuptias, Mundus credit, Christus dedit Signorum primitias.
 A Joanne in Jordane Christus baptizatus est, Unde lotus mundus totus Et purificatus est; Lector, lege. A summo rege Tibi benedictio Sit; in coelis plebs fidelis Psallat cum tripudio. Amen.
@@ -577,7 +576,7 @@ A Joanne in Jordane Christus baptizatus est, Unde lotus mundus totus Et purifica
 ### Fragmentum de Nativitate, anonymi.
 
 
-[0051D] {#pl.87.0051d}
+[51D] {#pl.87.51d}
 Fragmentum de Nativitate, anonymi.
 Laudemus omnes Dominum, Qui Virginis per uterum Parvus in mundum venerat Mundum regens quem fecerat.
 
@@ -588,7 +587,7 @@ Inclyta virgo Dei sancto conjuncta pudori Agnes accensa studet obvia lampade Chr
 ### Item tropus alius de Resurrectione Domini.
 
 
-[0052A] {#pl.87.0052a}
+[52A] {#pl.87.52a}
 Item tropus alius de Resurrectione Domini.
 Exsurge, Rector gentium, Nec moriturus amplius, Orbemque totum posside Tuo redemptum sanguine.
 
@@ -597,7 +596,7 @@ Item versus alii vetustissimi de sancto Notkero.
 Optans misceri Notkerus in aethere plebi, Cujus dulcisonis nox nunquam cessat ab hymnis, Gaudia dum licuit crucis hoc in carmine lusit Quod Domino laudi, Galloque studebat honori.
 
 
-[0052B] {#pl.87.0052b}
+[52B] {#pl.87.52b}
 Et Plurima falsidicis indulsit flens inimicis. Pluraque pandebat fore quae ventura videbat.
 
 ### De sancto Joanne evangelista.
@@ -607,22 +606,22 @@ Ad Laudem Regis gloriae Vox intonet Ecclesiae, Propter Joannis merita Haec recit
 ### Anonymi, de Epiphania exponens lectionem Isaia Surge illum.
 
 
-[0053A] {#pl.87.0053a}
+[53A] {#pl.87.53a}
 Anonymi, de Epiphania exponens lectionem Isaia Surge illum.
 Praesentis festi gaudia, Aeterna luce splendida, Ita pandit Ecclesia, Sub Jerusalem specie, Quae jacebat in tenebris Per primi culpam hominis.
 
 
-[0053B] {#pl.87.0053b}
+[53B] {#pl.87.53b}
 Surge, etc., gloria Domini super te orta est De virginali utero, Obumbrante Paraclito, Teste vatum praeconio.
 Quia ecce tenebrae operient, etc. Judaea enim perfida, Peccatis obscurissima, Contempsit haec praesentia, Coelestis regni lumina.
 Super te autem orietur Deus. Cujus ortu tripudians Angelorum symphonia, Sub noctis canticinio Dulci deprompsit organo.
 
 
-[0053C] {#pl.87.0053c}
+[53C] {#pl.87.53c}
 Et ambulante, etc. Stella ducente praevia Ad pueri cunabula, Ubi lactat puerpera Ipsum qui regit saecula.
 
 
-[0054A] {#pl.87.0054a}
+[54A] {#pl.87.54a}
 Leva, etc., venerunt tibi. Ut fidei per gratiam Provehantur ad gloriam.
 Filii tui de longe, etc Supremi Regis gratia, Qui praeconum instantia Ex quadro mundi latere Intra sinum Ecclesiae Multos in fide colligit, Et coeli cives efficit.
 Tunc videbis, etc., omnes de Saba venient. Cum myrrha imputribili Ad sepulcrum Domini, Cum Deus et rex gloriae Adoratur in homine.
@@ -630,7 +629,7 @@ Tunc videbis, etc., omnes de Saba venient. Cum myrrha imputribili Ad sepulcrum D
 ### Tropus de Nativitate.
 
 
-[0054B] {#pl.87.0054b}
+[54B] {#pl.87.54b}
 Tropus de Nativitate.
 Laudemus omnes Dominum, Qui Virginis per uterum Parvus in mundum venerat Mundum regens quem fecerat.
 
@@ -645,19 +644,19 @@ Forma speciosissimus, Manuque potentissimus, Ex Davidis origine Natus Maria virg
 ### NOTA CANISII.
 
 
-[0054C] {#pl.87.0054c}
+[54C] {#pl.87.54c}
 NOTA CANISII.
 
 
-[0053] {#pl.87.0053}
+[53] {#pl.87.53}
 Quia hos, ut appellant, tropos, Jodocus Metzlerus putat a sancto Tutelone conscriptos, volui, ut sciatur quis Tutelo sit, subjungere quae Metzlerus habet lib. de illustr. Viris sancti Galli. Beatus Tutelo (qui olim vulgo sancti GUTLI), magnorum et nobilium parentum filius, monachum in sancto Gallo professus, pictor, poeta, orator, musicus et egregius ἀναγλύπτης, in utraque lingua potens, promptus natura, serio et joco festivus, voce clarus, caelatura elegans. Pingebat aliquando in Metensium urbe imaginem D. Virginis, et ecce duo angeli ad ipsum in habitu peregrinorum accedentes eleemosynam petunt, qua accepta ad quemdam clericum sese convertunt, et aiunt illi: Domina illa, quae illi radios ita ad manum dat, nunquid illius soror est? Stupens clericus (quia ibi consistens nihil simile viderat) appropinquat, et quod antea latuit, etiam illi fit palam. Unde se cohibere non valens, ait illi: Benedictus tu, Domine pater, qui tali magistra uteris ad opera? Qui cum ipsos quid dicerent nescire assereret, vehementer in illos invectus, ne cui tale quid dicerent interminatus est. Statim peregrini transeuntes disparuerunt. In crastinum autem cum gloriam talem de se plures audiret dictitare, occulte sese subtrahens, cessit e medio, neque jam ultra in urbe illa operari volebat. In planitie autem ipsa aurea cum reliquisset circulum vacuum, nescio cujus arte tales caelati sunt apices: Hoc panthema pia caelaverat ipsa Maria.
 
 
-[0054D] {#pl.87.0054d}
+[54D] {#pl.87.54d}
 Et imaginem quidem quasi sedentem cunctis aspicientibus mire venerandam tanquam vivam reliquit. In reditu autem ad monasterium (dicebant Patres) cum signum ad missam daretur, in villa quadam per invocationem sancti Galli daemonium eum ejecisse ex quodam in templo illo tunc debacchante. Erat in publico laetus, in angulis lacrymosus, in choro strenuus, honoris Dei zelator mirus. Et cum egregie doctus esset, edidit non pauca ingenii et devotionis suae monumenta, ex quibus sunt multi tropi et melodiae, quarum etiam in sancta missa usus est. Cujus universa dictata singularis et agnoscibilis melodiae sunt, quia per psalterium, seu per rotam ( textus habet rotham); qua potentior ipse erat, neumata inventa dulciora sunt, ut apparet in Hodie cantandus est et Omnium virtutum gemmis, quos quidem tropos Carolo regi ad offerendum, quem ipse rex fecerat, obtulit canendos. Qui rex etiam, Viri Galilaei cum dictasset, Tuteloni versus addere injunxit, ut aiunt: Quoniam Dominus Jesus cum esset, Omnipotens genitor, fons, et origo, cum sequentibus, etc., hos enim solos libuit adferre, ut, si musicus sis, quam dispar ejus melodia sit videas. Mortuus est opinione omnium sanctus, et sepultus in monasterio in sacello sanctae Catharinae (quod sicut et coemeterium illi contiguum sancti Tutelonis vocatur) ad dextrum altaris cornu, hoc epitaphio: Virginis almificae pictor egregius Tutelo Excellens meritis et pietate potens. Nemo tristis abit, qui te colit et veneratur, Fers cunctis placidam quippe salutis opem.
 
 
-[0056A] {#pl.87.0056a}
+[56A] {#pl.87.56a}
 Floruit tempore sancti Notkeri, sub Bernardo abbate, circa an. 883. De eo Eckerhardus in libris Casuum et Benedictionum, et Codex ante DCCC annos scriptus, Bruschius, etc. Haec Metzlerus, qui diligentissime ex antiquis monumentis collegit.
 
 ### Versus in Nativitate Domini canendi in processionibus .
@@ -667,38 +666,38 @@ Salve mirificum semper Deus in Patre Verbum, Mirifico partu jam caro carne satum
 ### In Epiphania.
 
 
-[0055B] {#pl.87.0055b}
+[55B] {#pl.87.55b}
 In Epiphania.
 Salve mirificum semper Deus in Patre Verbum, Mirifico partu jam caro carne satum. Hoc fecundata, et coelesti ex rore rigata Florueras, Virgo tu benedicta Deo, Natum lactasti, gremioque fovendo locasti, Qui tuus est Auctor, Filius et Dominus. Ingratus noxae timor omnis abesto veternae. Jam novitas regnat, totus et orbis ovat. En Jesse virgam decorat bene flosculus illam, Vatis ut exorsa praecinuere sacra. Excrescens lapis, absque manu de monte revulsus Mole sui mundum obtinuit stupidum. En nunc implevit quod ea per enigmata clausit, Pandit et obscura gratia luce nova. Testatur fidis gregis angelus ipse magistris, Ejus in exortu luce micans rutilus. Hoc festum tanti canit haec pia vota diei, Stella recens clamat, aucta dies jubilat. Semper cum Patre cui virtus, etc., ut supra.
 
 ### In festivitate sancti Othmari, Versus ad processionem.
 
 
-[0055D] {#pl.87.0055d}
+[55D] {#pl.87.55d}
 In festivitate sancti Othmari, Versus ad processionem.
 Festum sacratum psallimus, Christo canentes laudibus, Qui dat coronam testibus, Nobis det indulgentiam.
 Othmarus abbas vocibus Orandus est concordibus, Quem Factor ipse coelitus Donavit hic virtutibus.
 Hunc esse patrem patriae Laetetur omnis Suevia, His natus, hos nunc confovet, Placando Christum plebibus.
 
 
-[0056A] {#pl.87.0056a}
+[56A] {#pl.87.56a.2}
 Hic dona sancti Spiritus, Accepit annis parvulus, Ipsum Datorem munerum Spargens in oras exteras.
 
 
-[0056B] {#pl.87.0056b}
+[56B] {#pl.87.56b}
 Omnes gradus hic presbyter Orant beatis moribus, Patri preces coelestium Votis litando munerum.
 Communis hic vitae sator Seu magnus exstat conditor, Praelatus abbas incolis Hujus loci praenobilis.
 Fit pauper hic pro paupere, Cunctos egentes confovens, Dum quod dat eis parvulis, Christum respectat fratribus.
 Nunc gaudet in regno Dei Functus corona praemii, Quam Christus illi reddidit, Pro quo labores sustulit.
 
 
-[0056C] {#pl.87.0056c}
+[56C] {#pl.87.56c}
 Gallo Patri laudabili Othmarus abbas jungitur, Istum locum qui jugiter Tutentur, et nos supplices.
 Virtute semet vivere Demonstrat hic credentibus, Certum fide quod quaerimus, Praebet Pater sanctissimus.
 Effunde voces, plebs Dei, Commissa defle noxia, Astat rogator gratiae, Reddens aequum quod suscipit.
 
 
-[0056D] {#pl.87.0056d}
+[56D] {#pl.87.56d}
 Absolve, clementissime, Nexu ligatos criminis, Delens malum quod respuis, Addens bonum quod respicis.
 Laus sempiterno sit Patri Nec non perenni Filio, Sanctoque sit Spiramini, Per saeculorum saecula.
 
@@ -709,31 +708,31 @@ Salve, festa dies, laudabilis, atque beata, Qua Deus in servum vidit ab arce suu
 ### D. P. N. Notkeri Balbuli hymnus de omnibus sanctis cantari solitus.
 
 
-[0057A] {#pl.87.0057a}
+[57A] {#pl.87.57a}
 D. P. N. Notkeri Balbuli hymnus de omnibus sanctis cantari solitus.
 
 
-[0057B] {#pl.87.0057b}
+[57B] {#pl.87.57b}
 Omnes superni ordines, Quibus dicatur hic dies, Mille milleni millies, Vestros audite supplices.
 Primum virtutes igneae Mox repletae scientiae Exin juvate nos prece Sessiones Dominicae.
 Dum nos coelestes Domini, Et principes praevalidi, Potentiaque praediti Estote nobis placidi.
 Hinc ditati virtutibus, Vosque tremendi nutibus Et fulgurosi vultibus, Christi favete plebibus.
 
 
-[0057C] {#pl.87.0057c}
+[57C] {#pl.87.57c}
 Omnes quos Dei gratia Ab hac exemit patria, Bona donate coelestia, Nostra laxate crimina.
 Tu pater adsis Abraham, Claram regens prosapiam, Cum ipsis necessariam Nobis precando veniam.
 Tandem David hymnidicis Hinc inde stipatus choris, Pulcher coronis regiis, Cunctis succurre miseris.
 
 
-[0057D] {#pl.87.0057d}
+[57D] {#pl.87.57d}
 Sacer adesto flagitans Coetus futura praedicans, Nobis Christum concilians, In coelo jam tripudians.
 Omnes, dum carnem induit, Quos Christus praesens docuit, Quosque absentes imbuit Erigite, qui corruit.
 Nostros, supreme claviger Et novae pacis legifer, Omnisque Christi crucifer, Actus mundate pariter.
 Nunc omne sacerdotium, Primus ordo pontificum, Clerum ducendo subditum, Fletum tergite supplicum.
 
 
-[0058A] {#pl.87.0058a}
+[58A] {#pl.87.58a}
 Nunc posce nobis, Genitrix Omnisque carnis domitrix, Ut cesset culpa perditrix, Et plebs salvatur debitrix.
 Istud concede, Trinitas, Et indivisa unitas, Domus regens pacificas Aetates per interminas. Amen.
 
@@ -742,7 +741,7 @@ NOTA.
 Sequentis lamentationis prosam fecit sanctus Notkerus, cum in Martinsdobel pons in loco praecipiti et periculosissimo aedificaretur. Quis autem versus adjecerit, nescio. Descripsi ex vetustissimo Codice, ubi cum modernis etiam notis est:
 
 
-[0058B] {#pl.87.0058b}
+[58B] {#pl.87.58b}
 « Media vita in morte sumus, quem quaerimus adjutorem, nisi te, Domine, qui pro peccatis nostris juste irasceris. »
 
 ### LAMENTATIO.
@@ -753,7 +752,7 @@ Vae.
 Calamitas inediae, Vermis fremit invidiae, Dum audit flentem animam Mortalis essem utinam! Nec Christi fortis gladius, Transiret, et non alius, Sancte fortis.
 
 
-[0058C] {#pl.87.0058c}
+[58C] {#pl.87.58c}
 Heu.
 Nil valet nobilitas, Neque sedis sublimitas, Nil generis potentia, Nil rerum affluentia, Plus pura conscientia Valet mundi scientia.
 Sancte et misericors Salvator, amarae morti ne tradas nos.
@@ -761,7 +760,7 @@ Sancte et misericors Salvator, amarae morti ne tradas nos.
 ### Ejusdem sancti Notkeri ad Ruodbertum episcopum Met. hymni IV, de vita et miraculis proto-martyris Stephani.
 
 
-[0058D] {#pl.87.0058d}
+[58D] {#pl.87.58d}
 Ejusdem sancti Notkeri ad Ruodbertum 13 episcopum Met. hymni IV, de vita et miraculis proto-martyris Stephani.
 
 ### Hymnus primus de passione sancti Stephani.
@@ -771,20 +770,20 @@ Qui, brevi verbo replicans priora, Persecutores docuit piorum Esse Judaeos, prob
 Nec novum quid, quod Dominum furore Impio ad poenam crucis impulerunt, Cum prophetas vel patriarchas ante Saepe necarent.
 
 
-[0059A] {#pl.87.0059a}
+[59A] {#pl.87.59a}
 Hisce praedictis, licet angelorum Ille fugeret facie decorus, Ceu profanum moenibus urbis altae Ejiciebant.
 Saulis et curae induvia calentes, Ne piger forsan furor impeditus Tardius sanctum lacerare posset, Deposuerunt.
 Tum volant crebri lapides per auras, Instar ingentis pluviae, vel imbris, Vineae tandem sterili negandi Atque nocivae.
 
 
-[0059B] {#pl.87.0059b}
+[59B] {#pl.87.59b}
 Sed tamen sanctus pietate plenus, Persecutori veniam precatur, Atque pro crudis lapidum pruinis Pronus adorat.
 Huic ad exemplum Deus ipse magnum Praestitit sese conspiciendum omni Saeculo, quod profuerit caput ceu Martyriorum.
 Nam quis audebit dubitare sese Quod Deus servet pius in futurum? Quando in praesenti Stephano vivendum Praebuit ipse.
 Ut fides jam conspicue vireret, Visibus nostris propiante coelo, Vel Patri summi renitente Nato Aethere aperto.
 
 
-[0059C] {#pl.87.0059c}
+[59C] {#pl.87.59c}
 Spiritu vel se manifeste in ipso Esse prodente Stephano benigno, Talibus signis, pia Trinitatis Queis bona fulgent.
 
 ### Hymnus secundus de Revelatione corporis sancti Stephani.
@@ -794,33 +793,33 @@ Cum sanctus Stephanus necis petrinae Multatus misera jacere sort Compertus fueri
 ### Hymnus tertius de miraculis ipsius in Africa ostensis.
 
 
-[0060A] {#pl.87.0060a}
+[60A] {#pl.87.60a}
 Hymnus tertius de miraculis ipsius in Africa ostensis.
 Ut revelatus Stephanus micabat, Ossa sunt ejus celeri meatu Africanorum steriles per agros Sparsa serendo.
 Flore de quorum mulier medelam, Dante praejecto, meruit, patrono, Quos tenebratis oculis propinquans Vidit aperte.
 Messe de quorum medicina dulcis Devehenti pontifici fidelis Venit, ut nec fistula parva morbo Jam superesset.
 
 
-[0060B] {#pl.87.0060b}
+[60B] {#pl.87.60b}
 Calculi morbus nimius, vetusque, Quo laborans Eucherius periret, Temperamento Stephani salubri Est superatus.
 Mortis et saevum Stephanus periclum, Veste signata ac citius remissa, Sic repressit, presbyter ut salutis Munera ferret.
 Martialis tu, Stephani gemella Sospitans cura, Dominum potentem Mortis et vitae celebrare Christum Saepe solebas.
 Stephanus quondam podagram removit Caelitus latis precibus benignis, Vel revelato medicantis usu Blandus iatri.
 
 
-[0060C] {#pl.87.0060c}
+[60C] {#pl.87.60c}
 Cum puer, sueto pueris jocandi More, inter boves tereret terendus; Stephano, exstinctus, medicante . . . . . . Est revocatus.
 Nonna desperans reditum de arcta Fauce mortis, mox tunicam beato Stephano misit, moritur, reducta Qua reviviscit.
 Bassus et Natam simili medela Mortuam vitae revocavit, horis Stephanum multis lacrymis misertum Mollificando.
 
 
-[0060D] {#pl.87.0060d}
+[60D] {#pl.87.60d}
 Filius parvus, patris omne charum, Spiritus jam jam vacuus calore, Stephani tactus oleo revixit, Morte remota.
 Haec Eleusinus Stephanum patrare Audiens, natum exanimem ferebat, Martyrum Christi manibus medendum, Estque ita factum.
 Aemulans Petronia quem misella Stephanum pernix medicum requirit, Fascino spreto, celerique gaudet Munere sancti.
 
 
-[0061A] {#pl.87.0061a}
+[61A] {#pl.87.61a}
 Paulus autem, Palladia sorore Se per orbem comitante latum, Stephani nutu caruit tremore, Ac soror ipsa.
 Haec mihi doctor retulit peritus, Nomen Augusti merito retentans, Quae tibi, praesul venerande Ruodbreckt, Pango tenenda.
 
@@ -829,27 +828,27 @@ Hymnus quartus de miraculis ejusdem in Cismarinis partibus.
 Ordinis sacri Stephanus honore Partibus pollens Asiae calentis Finibus tandem occiduis rosarum Sparsit odores.
 
 
-[0061B] {#pl.87.0061b}
+[61B] {#pl.87.61b}
 Quos volens plantare beatus ille Verna Martini, vigilans in omni, De sera accepit sine clave, clausit Et sine clave.
 Qui precabatur veniam imperitis Ipse protervum Stephanus repressit, Innocentes eripiens, reumque Fune retentans.
 In mari navis propior periclis, Per manum sancti Stephani retracta, Aut canes Scyllae, aut rabiem Charybdis Salva refugit.
 Est Domus Mettis Stephani cruore Sacra, quae tantum superesse diris Posset Hunnorum gladiis, rogisque, Sanguine tuta.
 
 
-[0061C] {#pl.87.0061c}
+[61C] {#pl.87.61c}
 Quae ducis natam, medicante Gallo Liberatam daemonio furentem, Regis abstraxit thalamis, amore Integritatis.
 Fontis Hispani, Stephano patrante, Munus aeternum memorare dignum Qui lavandis profluit, atque lotis Conditur alte;
 Sed cum hoc baptisterium caballis Improbus quidam stabulum pararet, Febre correptus, Dominum praeibat Ad Phlegethonta,
 Hoc loco, cultrum socio retraxit Impudens quidam, vacua sed urna Mente praecepta, Stephano jubente, Reddidit ipsum.
 
 
-[0061D] {#pl.87.0061d}
+[61D] {#pl.87.61d}
 Aeger et 16 balbus, vitiisque plenus, Ore polluto Stephani triumphos Notker indignus cecini, volente Praesule sancto,
 Flore Ruodbertus juvenale qui nunc Cor senum gestans, senium beatus, Ac piis plenus meritis, videre Promereatur.
 Pacis optata potiens quiete, Hostis et diros superans mucrones, Quem furens misit Boreas fugandum Vel perimendum.
 
 
-[0062A] {#pl.87.0062a}
+[62A] {#pl.87.62a}
 Ut Trinitatis benedicta virtus Aedibus cunctis, domibusque cunctis Per preces magni Stephani, canatur Tempore longo. Amen.
 
 ### NOTA.
@@ -860,7 +859,7 @@ Hos duos versus Notkerus Balbulus fratribus Augiensibus misit cum fungo quem mor
 ### Fragmentum Carminis sancti Notkeri de psalmodia.
 
 
-[0062C] {#pl.87.0062c}
+[62C] {#pl.87.62c}
 Fragmentum Carminis sancti Notkeri de psalmodia.
 Si quod voce sonat, fido mens pectore promat, Nec clamor Domini tantum sublimis ad aures, Quantum vox humilis placido de corde propinquat.
 
@@ -870,7 +869,7 @@ Memoriale Reverendissimi D. Bernardi abbatis Secundi, quod dedit cuidam fratri m
 2. Cognitionem Domini Creatoris, Redemptoris ac Servatoris tui ferventissimo animi desiderio appetas; adque eam pervenire, quantum fieri potest, contendas.
 
 
-[0062D] {#pl.87.0062d}
+[62D] {#pl.87.62d}
 3. Te ipsum, atque defectus tuos, et malas consuetudines, diligenter inspicias, et cognoscas, emendareque omni conatu studeas.
 4. Habitum virtutis fac acquiras.
 5. Difficultates occurrentes viriliter vincas.
@@ -881,14 +880,14 @@ Memoriale Reverendissimi D. Bernardi abbatis Secundi, quod dedit cuidam fratri m
 10. Omni obedientia patribus ac magistris tibi propositis te subjicias.
 
 
-[0063A] {#pl.87.0063a}
+[63A] {#pl.87.63a}
 11. Inobedientium ac irreligiosorum consuetudinem devites.
 12. Tempus bene colloces, ac cum fenore redeas.
 
 
-[0064A] {#pl.87.0064a}
+[64A] {#pl.87.64a}
 Ora pro me. F. Bernardus abbas sancti Galli.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Quis fuerit Hartmannus, quem alii Hartmundum vocant, patet ex Trithemio, qui de luminaribus, sive illustribus viris, Germaniae habet: Hartmundus monachus ejusdem monasterii Sancti Galli ordinis beati patris nostri Benedicti, Rabani Mauri quondam auditor atque discipulus (ad quem Otfridus Wissenburgensis monachus multis epistolis exercitavit ingenium), vir undeque doctus, ingenio subtilis, eloquio disertus, vita et conversatione devotus, Graecae, Latinae, et Hebraicae peritus, adde et Arabicae non ignarus, scripsit tam metro quam prosa multa praeclara opuscula, sed nihil eorum ad notitiam nostrae lectionis memini pervenisse. Feruntur autem super quibusdam Bibliorum libris commentarii ejus non abjiciendi, item epistolarum ad diversos lib. I, sermones quoque, cantus, hymni, et varii in Scripturis sanctis tractatus, quos studiosus quisque inquirat. Claruit temporibus Lotharii et Ludovici filii ejus imperatorum, anno Domini 870. Haec Trithemius. Ex libro Epistolarum abbatis Caspari, quem Metzlerus ms. legit, item ex Vita sancti Galli quam sanctus Notkerus carmine scripsit, patet Hartmannum fuisse discipulum sancti Notkeri, qui ibidem Hartmannum interlocutorem introducit. Meminit item Hartmanni Eckerhardus Junior monachus Sancti Galli ms. Testatur autem Metzlerus se hunc Hartmanni, caeterosque XXIII hymnos transcripsisse ex vetustissimo codice ms. qui fuerit scriptus sub Conrado I, II, vel III, non autem sub quarto. Quoniam jam multis saeculis ante illum (circa annum nimirum 1012) Guido abbas Aretinus. excogitaverat illas quibus hodie utimur notas musicas, quas et Ecclesia ubique receperat: quas tamen ms. Codex noster nondum habet, inquit Metzlerus. De inventis autem notis illis musicis vide Trithemium, de Viris illustribus. Ord. sancti Benedicti, lib. II, cap. 74.[CANIS.] Has litanias canonizavit etiam Nicolaus III Pont. Max., et nostri in Rogationum diebus publice canunt, inquit Metzlerus. Placet hic verba Metzleri ascribere, quae de Raperto et sancto Gallo observavit: Rapertus vir undequaque doctissimus, gravis et prudens, scholae proluit in multos annos, adeo diligenter, ut nonnunquam missas et cursum negligeret, dicens: Bonas missas facimus, si eas docemus facere. Doctor planus et benevolus, disciplinis asperior. Corrigendi facultatem tenuit in capitulo. Disciplinae et regularis vitae tenax. Tantae stabilitatis et solitudinis, ut toto anno non nisi unum par calceorum tereret. Excursus mortem, labem maximam claustri impunitatem vocitans. Raro et praeter fratres nunquam claustrum est egressus. Edidit litaniam carmine: Ardua spes mundi, quam papa Nicolaus III canonizavit, et nostri patres solemniter in diebus Rogationum non sine affectu cantare consueverunt. Fecit etiam versus ad processiones, quorum aliquos vidi in bibliotheca. Hymnos de sancto Gallo: Annue sancte; de sancto Othmaro: Festum sacratum. Laudes, Omnipotens, ferimus. Dictavit etiam varia ad suscipiendos reges, et alia multa. Scripsit et Chronicon monasterii graviter et erudite, quod a sancto Gallo usque ad Bernardum I, qui praefuit an. 88, sua videlicet tempora perduxit, quod ms. adhuc in bibliotheca quater servatur minimum. Composuit etiam rithmice lingua Germanica Vitam sancti Galli, quam dedit populo publice in Ecclesia cantandam, quae per Eckerhardum Juniorem translata Latine exstat in vetusto ms. Codice, et a nobis nuper translata est in iambos. His igitur et similibus doctrinae et virtutum studiis invigilans, tandem et ipse sanctus circa claustrum sancti Galli cum languidus iret, nec tamen docere desineret, XL discipulis quondam suis canonicis, tunc quidem presbyteris, loco propter festum advenientibus, animam suam singulis commisit: quorum quisque triginta missas obituro promisit. Sicque ille laetissimus Deum ut se diutius morbo coqueret rogans, panis nitidus factus, inter discipulorum manus in paradisum, ut credimus, transiit, anno, ut ego conjicio, 883; eo enim usque scripsit, pro quo Notkerus, cui cognatus fuit, et Tutelo, plus aliis dolentes, multa fecerunt. Eckerhardus utrobique, Bruschius, Stumphius. Hunc Rapertum Thuregiensem appellant quidam. Fuit alius item hic Rapertus nepos hujus, sancti Notkeri discipulus, et in dialogo de Vita sancti Galli post Hartmannum mortuum ejus interlocutor. Haec Jodocus Metzlerus, qui de sancto Gallo etiam haec habet: Sanctus Gallus electus et dilectus Dei famulus, primus terrae hujus et loci incola, multorum sanctorum monachorum pater hic exstitit. Qui adolescens sub obedientia et regula sancti Columbani, in Scotia [In margine haec etiam ascripsit Metzlerus: Didici hoc ex nostrorum hominum traditione, et ex quodam viri non illiterato, qui se id audivisse ait, et legisse (Sicut et parentis utriusque nomen) ex illustri et religiosa domina comitissa Montis sancti, Friderici moderni matre. Et tradit cum Walafrido communis opinio ], spretis nobilibus parentibus, mundique pompis, vitam pauperum elegit, et ut ipse fatetur, humilitati et obedientiae, perfectaeque subjectioni indefesse semper studuit. Venit tandem cum magistro suo et undecim aliis fratribus per Britanniam et Galliam in Germaniam, et aliquandiu sub eodem abbate degens, tandem, abeunte illo in Italiam, febre correptus ipse cum duobus sociis in Germania relinquitur: ex qua ut convaluit, in hunc locum, tunc desertum penitus, Deo liberius vacaturus, secessit, quem ubi triduano jejunio, et multis orationibus consecravit, exstructis cellulis et parvo oratorio et olerum horto excitato, coepit vivere farinula, panibus, oleribus et pisciculis, in magna quidem paupertate, sed multa patientia, et spiritus jucunditate, in jugi orationis et vigiliarum instantia, corpus castigans non modo inedia, aestu et frigore, sed et cilicio et ferro. Ambitionem et vanam gloriam adeo caute declinans et fugiens, ut usque ad obitum ejus nullus discipulorum de cilicio et catena, quibus se affligebat etiam usque ad sanguinem, aliquid cognosceret. Servabat enim ea in capsella ex corio facta, quam quocunque iret, in humero ferebat, clavem ad zonam suam suspendens. Auctor primus Vitae ejus, qui scripsit eam ex ore sanctorum Magni et Theodori, seu, ut ipse ait, Theodeodori. Cum ad principem vocaretur aliquando, clam ad tempus, longius a sua cellula diffugiens, Quid mihi, ait, cum principibus hujus secli? Et quia in grammaticis, poeticis, et Scripturis sanctis canonibusque bene instructus fuit, multa cum sapientia et auctoritate oblatum sibi episcopatus Constantiensis honorem, quin et abbatiae Luxoviensis dignitatem ex suis humeris excussit sancti Columbani, cujus animam coelum petentem vidit super montem sancti Notkeri ubi rivus Steinaha per rupis concava descendit, ut ait Ecker. lib. Benedictionum, et Rapertus in carmine. Aliquando a principe multo argento et auro donatus, totum quod accepit, antequam ad cellam rediret, in pauperes distribuit. Cumque aliquando non nisi dimidium sextarium farinae in promptuario haberet, et sex fratres de Luxovio advenissent, ait cellario quidnam esset ipsis in cibum. Et ut omnem substantiam, quae praefata tantum farina fuit, indicavit, ait illi ut inde panem coqueret, potens est enim Deus parare mensam in deserto. Et abiens ad gurgitem ad Australem plagam monasterii, cepit piscem in fluviolo XII pedes longum I et IV latum, superveniensque homo quidam devotionis causa obtulit duos cados vini, etc. Latine, Scotice, et Germanice loqui satis doctus. Unde etiam scripsit orationem et gubernandae Ecclesiae formam. Cum Arbonae in festo sancti Michaelis post sacrum, ut ait Eck., ubi supra, concionem habuisset, febre ibidem corripitur, quae etiam eum per dies XIV magis ingravescens, plenum sanctitate, innumeris clarum miraculis, inter discipulorum manus in parochiali domo exstinxit, anno suae aetatis 95, Christi vero 640, incolatus eremi 10, adventus sui in Germaniam 26, vel, quod magis credo, 13 aut 14. Nec enim lego eum diu haesisse vel Tuconiae, vel Arbonae; Brigantiae vero per triennium etc. Habes de eo gravissimum, meo judicio, sermonem super Evang. Ecce nos reliquimus omnia, qui et homiliae loco legitur in festivitate ejus sub nomine Bedae; quod tamen vix videtur admittendum, nisi dicas eum mutuatum, mutatis mutandis. Beda tamen nequaquam indignus est sermo. Scribunt de eo Hermannus Contractus, sanctus Notkerus III libros; Walafridus Strabo, Augiae abbas, qui est apud Surium, tom. V; Marcellinus, in Vita Swiberti auctor Vitae sancti Burchardi; Jonas, in sancto Columbano; Beda, noster Pater Theodorus, in sancto Magno; Rapertus item Pater noster et Ekerhardus Junior, lib. Benedictionum, et alibi; Trithemius, Baronius, Joannes Leslaeus, lib. IV, in Chenneto rege. Martyrologia pene omnia. Quem merito Alemanni suum apostolum vocant. Haec Jodocus Metzlerus. Quae sint illae litterae Cantilenae, non capio ego, fideliter tamen descripta sunt, quaecunque sequebantur, praecedit autem, litania Auxilium. [CAN.] Si opinari liceret, crederem esse Ratperti Junioris interlocutoris et discipuli I. Notkeri, non autem senioris propter stylum. Et hanc litaniam a Nicolao III esse canonizatam ait Metzlerus. Ejusdem forte, immediate enim in Ms. sequitur. Habemus Vitam sancti Magni ex Ms. monasterii sancti Magni in pede pontis Ratisp., scriptam a Theodoro socio sancti Galli et sancti Magni, quam Theodorus in sepulcro sancti Magni ad caput deposuit.[CAN.] Incerti auctoris, monachi tamen sancti Galli, atque ut videtur, Hartmanni, propter quosdam ejus versus quos habet etiam in Litania Humili prece. [CAN.] Hactenus ex ms. Codice qui fuit sub Conrado Caesare exaratus. [CAN.] Metzlerus putat esse Hartmanni, nam in Ms. erant annexi versibus Hartmanni. [CAN.] Hujusmodi, ut appellant, tropos plures dictavit sanctus Tutelo, quos ubique sequuntur gravissimae antiphonae. Utrum vero etiam hos fecerit, mihi incompertum, sed valde credibile est. [METZL.] Habentur, sicut et tres sequentes hymni in vetustissimo Ms. ebore, argento, gemmis auro olim vestito. Ipse Notkerus, in Vita sancti Galli refert hosce versus ad Ruopertum episcopum Metensem scripsisse. De hac revelatione vide sanctum Augustinum, t. VII Editionis Benedictinorum; ibi epistola Aviti et narratio Luciani, quam in Historiae Judaicae l. VI subjecimus examini. [BASN.] Male omnino; nam circa Decembris finem contigit illa revelatio, si vera fuit. [BASN.] Hinc patet cur dictus sit Notkerus Balbulus. [Hic Canisius habet carmen ad Fedolium quod dedimus inter S. Columbani carmina, ubi videris tom. LXXX, col. 291.]

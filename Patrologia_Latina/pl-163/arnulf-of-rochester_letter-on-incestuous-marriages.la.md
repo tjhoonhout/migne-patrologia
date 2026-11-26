@@ -1,17 +1,17 @@
 ---
-id: pl.163.4561
-sigla: pl.163.letter-on-incestuous-marriages
+id: pl.163.4561.la
+work: pl.163.4561
 title: "Letter on Incestuous Marriages"
-work: "Letter on Incestuous Marriages"
 creator: "Arnulf of Rochester"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4561.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Letter on Incestuous Marriages
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Arnulf of Rochester  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Epistola de incestis conjugiis
 INCIPIT TOMELLUS SIVE EPISTOLA ERNULFI EPISCOPI ROFFENSIS DE INCESTIS CONJUGIIS. (Anno 1115.)(Dom Luc. D' ACHERY Spicileg. ed. de la Barre. tom. III. pag. 464.)
@@ -110,5 +109,5 @@ De praeceptis Dei et apostolicis permissis magnus ac reverenter nominandus Augus
 Ad exaggerandam probationum contra positionem, adjicitis etiam dominum gloriosae memoriae Lanfrancum archipraesulem, de divortio casti et incestae quod dicitis sensisse, quod sentitis celebrasse. Celebriter enim memoratur simile negotium inter matrem et filiam pro filiae marito invicem contendentes, coram eodem praesule nonnullis confidentibus episcopis exstitisse, matri quem sibi usurparat maritum filiae episcoporum judicio ablatum fuisse, filiae redditum fuisse. Et quidem, venerande Pater, idem venerandus antistes fecit quod debuit, sed non perfecit quod decuit. Quia enim questa erat filia de rapina matris, de fraude viri, dictante justitia, merito et raptrix rapina privanda erat, et quod suum erat, videlicet fraudulentus ei, quae fraudem passa fuerat, restituendum erat. Quae dum jure debito reparavit, fecit quod debuit. Quia vero quantitatem patrati facinoris per poenitentiam non indicavit, nec qualitatem futurae cautelae per doctrinam insinuavit, non perfecit quod decuit. Decuerat enim eum propter excellentem peritiam, ne posteritati dubietatem relinqueret, ea terminasse, sed, querela terminata, maluit ea interminata relinquere, ne jura episcopi, cujus id intererat, videretur usurpare. Noverit gloriosa beatitudo vestra nos de hac sententia cum domno archiepiscopo nonnunquam sermonem habuisse, et pro amanda ejus humilitate, pro veneranda patientia, de eadem quia familiares ei assistebamus familiariter cum eo contulisse, et quod nobis objicitis quia sic eo tempore intelligebamus ei objecisse, quod vobis respondemus eum nobis respondisse.
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Consonantes. Lege consonaret. Lib. I, cap. 25, prope fin. Concil. Mogunt. I, ann. 847, c. 19, Variat hic in nonnullis. Epistol. ad Gord. Hispal. episcop. Variat lectio in editis. August. lib. II De adult. conjug. cap. 10, med. August. De adulter. conjug. lib. I, c. 24. Hieronym., tom. III, epist. 148, sub med. Ibid, paulo ante fin. August., lib. I, cap. 21, sub med. Ibid., cap. 22, init. Ibid. in fine, cap. 24, et init., c. 25. Gregor., Concil. Roman. IV, c. 4.

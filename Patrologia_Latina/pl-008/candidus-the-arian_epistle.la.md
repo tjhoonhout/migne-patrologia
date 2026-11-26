@@ -1,17 +1,17 @@
 ---
-id: pl.008.3439
-sigla: pl.8.epistle
+id: pl.008.3439.la
+work: pl.008.3439
 title: "Epistle"
-work: "Epistle"
 creator: "Candidus the Arian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8–1040B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3439.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Candidus the Arian  
 **Series**: PL 8  
 **Columns**: 8–1040B  
-
 [8] {#pl.8.8}
 Epistola
 CANDIDI ARIANI EPISTOLA AD MARIUM VICTORINUM RHETOREM.
@@ -34,7 +33,7 @@ Arii ad Eusebium: « Domino desideratissimo, homini Dei fideli, recta opinanti. 
 II. Et de his Eusebius juxta istum modum talia ad Paulinum: « Quoniam enim neque duo ingenita audivimus, neque unum in duo divisum, neque corporale aliquid quod patiatur, dicimus aut credidimus, domine: sed unum quidem ingenitum, unum autem quod ab ipso vere, et non ex ejus substantia factum, universale naturae ejus quae sit ingenita, neque participans, vel non ex ejus substantia: sed factum omnino alterum natura et potentia, ad perfectam similitudinem et affectionis et potentiae ejus qui efficit quod factum est. Cujus principium non solum sermone inenarrabile, sed et excogitatione; nec hominum solum, sed et eorum qui super homines sunt omnino esse incomprehensibile credidimus. Et haec non legimus nobis substituentes, sed a sancta scriptura didicimus. Dicimus conditum eum esse, et fundatum, et factum substantia; et immutabili et ineffabili natura et similitudine ea quae sit ad facientem didicimus: Sicut ipse Dominus dicit (Prov. VIII. 22, 23) : Deus condidit me principium viarum suarum, et ante aeonem fundavit me, ante omnes colles genuit me. Si autem ex ipso, hoc est, ab ipso erat sicuti pars ejus aut ex effluentia substantiae, non conditum jam, neque fundatum esse dictum, nec tu ignoras, domine. 3 Vere id enim quod ab ingenito existens est, conditum amplius ab altero, vel a seipso, aut fundatum non fuisse, a principio ingenitum quod fuisset. Si autem natum illud dicere, substantiam quamdam praestare est, veluti ex substantia paterna ipsum fuisset, et habere ex ipso identitatem naturae, cognoscimus quod non de ipso solo natum esse dixerit scriptura, sed, et in dissimilibus ipsi in omnibus naturaliter. Etenim et in hominibus dicit (Isa. I, 2) Filios genui et exaltavi, ipsi autem me respuerunt. Et: (Deut. XXXII, 18) : Deum qui te genuit, dereliquisti. Et alibi (Job. XXXVIII, 28) : Quis, inquit, est qui peperit glebas roris? Non naturam ex natura exponens, sed naturae unicujusque eorum quae generata sunt, ex ejus voluntate generationem: nihil est enim de substantia ejus: cuncta autem voluntate ejus facta, unumquodque ut et effectum est. Et ille quidem Deus: quaedam autem ad similitudinem ejus per ipsum λόγω similia futura: quaedam autem juxta participationem substantiae facta, omnia autem per ipsum a Deo facta, omnia autem ex Deo. Quae accipiens et destruens secundum quae adest tibi divinitus gratia, scribere domino meo Alexandro cura. Credidi enim quia si scripseris ipsi, pudorem illi facias. Saluta omnes qui sunt in Domino. Salvum te, et pro nobis orantem divina gratia custodiat, domine. »
 
 
-[1035D] {#pl.8.1035d}
+[1035D] {#pl.8.1035d.2}
 Epistolas.--Arii. Scripsit hanc epistolam Arius ad Eusebium Nicomediensem: eamque recitant Epiphanius, Haeret. LXIX, § 6, Theodoritus, Hist. eccl. lib. I, cap. 5. et Nicephorus, Hist. eccl. lib. VIII, cap. 9. Extat eadem latine in Tripartita, lib. I. cap. 15.
 Communem. Legendum videtur Commonitam. Graece, ὁμοῦ τε ὑπομνῆσαι τὴν ἔμφυτόν σου ἀγάπην.
 

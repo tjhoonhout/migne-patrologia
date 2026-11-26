@@ -1,25 +1,24 @@
 ---
-id: pl.096.6384
-sigla: pl.96.testament
+id: pl.096.6384.la
+work: pl.096.6384
 title: "Testament"
-work: "Testament"
 creator: "Leodegar of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
-columns: "96–0381D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 96"
+columns: "96–381D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6384.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Testament
 
 **Author**: Leodegar of Autun  
 **Series**: PL 96  
-**Columns**: 96–0381D  
-
+**Columns**: 96–381D  
 [96] {#pl.96.96}
 Testamentum
 TESTAMENTUM SANCTI LEODEGARII.(Ex D. Pitra, Hist. de S. Léger. Pérard, Monum. hist. Burgund., p. 3. Miraeus, Opp. diplom.) (Interpretatio vetus saeculi XVI.--Ex Historia ms. episcoporum Aeduensium.)
@@ -28,36 +27,36 @@ TESTAMENTUM SANCTI LEODEGARII.(Ex D. Pitra, Hist. de S. Léger. Pérard, Monum. 
 TESTAMENTUM.
 
 
-[0379B] {#pl.96.0379b}
+[379B] {#pl.96.379b}
 [ Anno incarnationis Dominicae Dei et Salvatoris Domini nostri Jesu Christi DC quinquagesimo tertio, Indictione decima, regnante Theodorico filio Clotharii, gloriosi regis, majore vero domus Leodegiso, filio Herchinoaldi 3 :] ego Leodegarius, etsi indignus episcopus Aeduorum, septimo 4 episcopatus mei anno, considerans varias rerum immutationes, sed et inevitabilem mortis terminum, ac formidabilem judicii et cunctis tremendam districtionem judicis horam, simul pro his hujuscemodi ad illam disciplinam recurrens quae praecipit: Date et dabitur vobis, et facite vobis amicos de mammona iniquitatis, qui vos recipiant in coelis (Luc. XVI, 9) , et illud recordans Sapientiae monentis: Redemptio animae viri divitiae ejus, et sicut aqua ignem exstinguit, ita eleemosyna exstinguit peccatum (Prov. XIII, 8) : pro amore Divinitatis, pro remissione peccatorum, pro pia quoque recordatione domini Clotharii et Valdechildis reginae, pro statu necne regis Theodorici et regni ac cunctorum procerum ejus, praecipue pro his qui in dicendis rebus conquirendis adjutores et collaboratores nobis exstiterunt, dono, trado, transfundo et haeredem statuo ecclesiam beati Nazarii, titulum mei praesulatus, de rebus meis.
 
 
-[0381B] {#pl.96.0381b}
+[381B] {#pl.96.381b}
 Hoc est, de Mariniaco villa, quae jacet super 5 Stantiam [ Mir., Sconem] fluvium, quam michi jam dicta regina de proprio suo in proprium meum delegavit et per regale instrumentum chartae habere concessit: nec minus de 6 Tiliniaco villa, quae de jure materno ab avis et proavis michi competit, et est super fluvium 7 Sagonam; 8 necnon et de Olgea at de 9 Cananis villa, quam de Bodilone et Sigrada, Deo devota, conquisivi, cujus terra sita est tam infra Divionem castrum quam circa. Quas villas cum 10 catallis suis, servis utriusque sexus, vineis, pratis, aquis, stagnis, cursibus, recursibus, sylvis, pascuis majoris peculii vel minoris, de statu nostro proprio in statum matriculae nostrae, quam [ Add. ad] ostium ecclesiae sancti Nazarii fabricavimus, cum omnibus suis appendiciis delegamus, secernimus, transfundimus, ea ratione ut tam a 11 praeposito, ejusdem matriculae rectario, quam a successoribus ejus, quos nostri successores pontifices ordinaverint, quadraginta fratres quotidiana diaria et stipendia omni tempore accipiant, ut liberius pro salute regni et principum ac totius orbis dominici [ Mir., Deum] deprecari possint.
 
 
-[0382B] {#pl.96.0382b}
+[382B] {#pl.96.382b}
 Si vero ullus majorum heredum vel alicujus personae homo hanc nostram et communem eleemosynam, et hujus instrumenti chartam violare praesumpserit, ut reus majestatis noverit se coram majore palatii vel capite vel centum libris auri mulctandum. Episcopis autem successoribus nostris haec ita observare [ Mir., deservire] volumus, sicut et plura in partem illorum contulimus et sicut haec coram Deo digno consideraverint. Si vero deinceps alicujus obstinatio contra haec se erexerit, noverit se etiam quinquaginta quatuor coepiscoporum, 12 qui a principibus nostris 13 Christiaco congregati sunt, quibus praesentibus, vel quorum consilio hanc donationem ecclesiae matriculae, quam nostrae celebravimus, et nostra, quamvis ad extrema, auctoritate excommunicatum et invocatione sanctae Trinitatis, potestate beati Petri apostolorum principis, cum Juda traditore Domini, qui loculos habebat, et qui res Domini furabatur et pauperum, aeternaliter damnandum cum Dathan et Abiron, quos vivos terra absorbuit inconsueta et desperabili morte, in omnium viventium terrore, nisi digna satisfactione resipuerit, profligatum, in perpetuum puniendum. Amen. Amen. Acta Christiaco, publice, tertio anno regni Theodorici regis. Ego 14 episcopus Leodegarius huic donationi factae sub anathemate subscribo, et manu propria firmo.
 
 ### TESTAMENTUM.
 
 
-[0384B] {#pl.96.0384b}
+[384B] {#pl.96.384b}
 TESTAMENTUM.
 
 
-[0379B] {#pl.96.0379b}
+[379B] {#pl.96.379b.2}
 [ L' An de l' incarnation de nostre Sauveur Jésus-Christ, 653, en l' indiction deux, regnant Théodoric fils du roi Clautaire, estant maire du Palais Landegesme, fils de Herchion. ]--Je, Léger, encor que indigne évèque d' Autun et en la septiesme année de mon épiscopat,--considérant les variables mutations des choses et inévitable terme de la mort, et espouvantable heure du jugement de Dieu,--semblablement, et pour ces choses et autres semblables, retournant à cette discipline qui dit et commande: Donnez, et il vous sera donné, et faictes vous des amis d' iniquités, qui vous recepvront aux cieux, --et me ressouvenant de ce qu' est escript: le rachapt de l' âme de l' homme sont ses richesses et comme l' eau estaing le feu, aussy faict l' aumosne laquelle estaing le pesché, --pour l' amour de la divine bonté,--pour la remission des peschés de dom Clautaire et de Zelchedine reyne--pour l' estat du roi Théodoric, et du royaume et de tous ses princes et seigneurs, principalement de sa race, qui nous ont esté coadjuteurs, conlaborateurs et donateurs ès dits biens--donne et transporte et fais héritière l' église Saint-Nazare, titre de mon évêché, de tous mes biens, sçavoir:
 
 
-[0381B] {#pl.96.0381b}
+[381B] {#pl.96.381b.2}
 De Marignac sur la rivière de Sicanan, après dit Rouche, que la dite reyne m' avait donné du sien en propriété, signé par le cachet royal;--comme aussi du village de Telma, qui m' appartient du côté de ma mère et de mes grands-aïeux, estant iceluy sis sur la rivière de Saône--et du village de Canabis, dist après Chenôve, que j' ai acquis de Baudillon et Sigrate, devers laquelle terre, est assise tant au-dessous de Dijon-le-Chasteau (qu' à l' entour):--tous lesquels villages et chapelles avec leurs hommes de quelque sexe qu' ils soient, terre, vigne, pays, deux estangs, cours, bois, pasquiers, petitz et grandz, transportons de nostre propre matriculle que nous avons baptis à la porte dudit Saint-Nazare avec toutes dépendances.--A telle condition que, tant du prévost de ladite église, Bercaire, que de ses successeurs, qu' aussy nos successeurs évesques auront mis et eslevé en la place de ce bien, parcevront quarante frères par chacun tour un chacun sa dire et gage en tout temps pour plus celèbrement prier Dieu pour l' estat du royaume, des princes, et de tout le monde.--Que si quelqu' un de mes plus proches héritiers ou descendants d' iceux ou bien qui ce soit, présume de rompre et violer ceste nostre aumosne et codicille testament, qu' il sache qu' il sera puny comme astaint et convaincu de lèze ou de la vie ou amandable de cent livres d' or envers le maire du palais.--Voulons aussi que nos successeurs évesques soient assujettis à tout ceci, comme aussi en faveur d' eux. avons faict plusieurs donations sans considérer icelle estre digne devant Dieu.--Que si quelqu' un d' eux se dresse et lève contre cette mienne volonté de courage obstiné, qu' ils sachent aussi qu' ils sont excommuniés de l' autorité de cinquantequatre évêques congrégés par nos princes à Christiac, par l' advis du conseil desquels nous avons faict cette donation à nostre dite église et matriculle;--comme aussi de notre dite auctorité, encore que dernier d' iceux nous les excommunions de la part de saint Pierre, praince des apôtres, à estre perpétuellement damnés avec le proditeur Judas qui portait la bour se et bien de Nostre Seigneur, desrobant les biens des pauvres,--et avec Datham et Abiron que la terre agloutit tout vifz d' une mort inacoutumière et désespérable, à la terreur et épouvantement de tout le monde;--s' ils ne se retournent à résipiscence et satisfaction entière.--Faict aud. Christiac, publiquement, le troisiesme an de Theodoric roi. Je, Léger, evesque, cy soubsigne cette donation de ma propre main et sur peyne d' excommunication.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Vulgatum a Perardo (Monumenta histor. Burgund. p. 3) cujus lectionem sequimur, et a Miraeo ( Opp. diplomatica ) cum discrepantiis quas margini apposuimus. Illud examinandum susceperunt Cointius et Mabillonius, Cointius (Annal., t. III, p. 581) , post Perardum, hoc esse neoterici opus pronuntiavit. Mabillonius (Annal. t. I, p. 418) corruptos characteres chronologicos fatetur, sed legitimam esse testamenti substantiam contendit ex posterioribus instrumentis. Legitur praeterea inter ejus opera posthuma (t. I, p. 530) epistola qua ipsos chronologicos characteres tuetur, non omnes quidem; nec enim hujus aetatis mos fuit annos ab incarnatione repetendi, nec annus Christi 653 cum regno Theodorici III occurrit; nec indictio 10 nec Leodegisi majoris domus tempora facile cum his conciliari queunt, sed has notas expungendas censet. Huic favet Miraeus, apud quem ex notis chronicis nulla prorsus apparet, praeter septimum episcopatus Leodegarii annum et regni Theodorici annum tertium. Haec autem duo non consonant; annus enim episcopatus Leodegarii 7 concurrit cum anno Chr. 665 (Gall. Christ., t. IV, p. 350) . Mabillonius quidem annum episcopatus 17 legere jubet pro septimo et conjicit notam decussatam per amanuensium in apographis omissam fuisse; regis autem Theodorici annum 3 recte illigat cum anno Christi 676, sub quo testamentum Leodegarii collocandum arbitratur. Verum id consistere non potest, cum jam ab anno 674, ab Ebroino comprehensus Leodegarius et in carcerem conjectus foret, donec avulsis oculis interemptus est.[BREQUIGNY.] --In his tantorum virorum dubiis, vix ausi sumus novam tentare viam ad reducendas in unum ac forsan in verum varias hinc inde dilapsas sententias. Nobis enim utcunque ratum aut saltem probabile visum est tres distinguendas esse in hoc instrumento temporis notas. 1o Aliae ad ejus creationem referuntur, nempe insignis illa LIV episcoporum confirmatio sub finem laudata ac forsan septimus episcopatus Leodegarii annus, ad mentem eorum, inter quos Mabillon in Acta sanctor. O. S. B. tom. II, praefatio, qui initium episcopatus anno 659, et concilium sub sancto Leodegario anno 665 ascribunt. 2o Aliae notae ad ultimam hujusce codicilli confirmationem faciunt, nempe tertius annus regni Theodorici, ac synodus Christiacensis, quae in fine tantum ac veluti secunda manu reposita fuere. 3o Aliae demum notae initio praefixae haud incunctanter supposititiae ab altera interpolatoris manu, ac, ni fallor, a notario qui saeculo X hoc instrumentum in tabulario ecclesiae Aeduensis rescripsit, ac plura ejusdem apographa edidit, cum dilitigantibus acriter hinc episcopis, illinc comitibus Aeduensibus, res ad Joannem VIII S. Pontificem dirimenda delata est. His positis, cum hoc instrumentum publice confirmaverit praefatus Joannes papa VIII, ac de ejus auctoritate perpetua traditio in Ecclesia Aeduensi, multis licet impetita litibus, firma tamen permanserit, imo cum per multa tempora viguerit matricula a sancto Leodegario instituta, ac saeculo usque decimo quarto Denarii S. Leodegarii nomine insignita duraverit, nihil jam obstat quin vel criticus asperior totus abeat in celebr. Mabilloni sententiam, peccare nempe hoc instrumentum quibusdam temporum notis, quoad vero substantiam, bonum habendum esse ac genuinum. The Latin and French versions of the following text are printed in parallel in Migne. Haec omnia uncinis inclusa, ut praepostere subdititia, omnino omisit Miraeus ac Italico charactere signanda censuit. Mabillon. addit decimo. Stantiam fluvium, hodie vulgo dicta la Canche. Tiliniacum vulgo Tillenay. Sagonam vulgo la Saône. Nec non et de Olgea desunt in Miraeo.-- Olgea mihi hactenus ignotum. Canapis villa quam de Bodisona, Miraeus.-- Cananis vel Canapis, hodie Chenôve. Et capellas cum servis suis. Miraeus ac vet. interpres.-- Cum catallis. Catallum idem quod capitale, bona omnia quae in pecudibus sunt. Ex capitale enim formata vox Captale, et ex Captala, Catallum; ut ex Chaptel Gallico Chatel et catel. [CANGIUS.] Ejusdem generis et originis est vox Gallica ad eadem praediorum bona referenda nempe: Cheptel. Notare pretium est veterem interpretem legisse, ut Miraeus, capellas cum servis.
 
 
-[0381D] {#pl.96.0381d}
+[381D] {#pl.96.381d}
 Praeposito ejusdem ecclesiae Bercario, Miraeus ac vetus interpres.
 II est certain qu' outre l' établissement central de charité établi à Saint-Andoche et la matricule de Saint-Nazaire, il y avait quatre petits établissements hospitaliers ou diaconies, situés aux quatre portes principales de la ville.--C' est dans la diaconie de la porte Saint-André, un peu au dehors de la ville, près du champ des exécutions à mort, que fut enterré saint Racho.--Cette diaconie fut donnée, au moyen âge, à la Charité-sur-Loire; elle faisait partie des établissements hospitaliers de Besançon, de Nevers, et jusqu' en Angleterre, qui firent le fond de la dotation de la Charité-sur-Loire, comme on peut le vérifier dans la liste des prieurés de Cluny. (Biblioth. Cluniacensi, p. 1717-1719.) --Près du temple de Janus, autre lieu d' exécution et de justice, se trouvait un établissement de charité, existant encore aux XIIe et XIIIe siècles, comme l' attestent plusieurs titres de cette époque. Quand cet établissement eut complétement disparu, les droits et les devoirs qu' il représentait furent transférés à une maison située à l' entrée du cloître, vers la porte des Bancs. Le droit le plus particulier du propriétaire de la maison dite de la Genetage était de laver les pieds de l' évêque quand ce prélat prenait possession de son siége. --Cette action de laver les pieds était chez les anciens le symbole le plus expressif de l' hospitalité exercée, et un des soins les plus recommandés aux diacres placés dans les diaconies. --La troisième diaconie était placée au lieu où est aujourd' hui le cimetière de l' hôpital, au-dessous de la porte de Rome. Au XIIe siècle, on transporta l' établissement au lieu dit le Mal-Dieu ou de Saint-Laurent. --La quatrième était près de Saint-Andoche, du côte de Fleury ou Parpas. --Nous devons cette note et plusieurs renseignements de ce genre à l' obligeante amitié de M. l' abbé Devoucoux, chanoine d' Autun, qui a fait une étude spéciale des antiquités éduennes. Ex his verbis, iisdem quae supra, pro salute regni et principum, recte licet concludere magnam inter reges Francorum pacem floruisse, dum haec scriberentur, ac proinde scripta fuisse, quoad summam, initio episcopatus Leodegarii, regnantibus cum fraterna pace Clotario in Neustria et Hilderico in Austrasia. Cressiaco, Mabillon. Deest in Miraeo. Episcopus deest in Miraeo.

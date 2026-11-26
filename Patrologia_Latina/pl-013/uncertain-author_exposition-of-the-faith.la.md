@@ -1,17 +1,17 @@
 ---
-id: pl.013.1159
-sigla: pl.13.exposition-of-the-faith
+id: pl.013.1159.la
+work: pl.013.1159
 title: "Exposition of the faith"
-work: "Exposition of the faith"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1159.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Exposition of the faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Expositio fidei
 EXPOSITIO FIDEI.

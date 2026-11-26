@@ -1,17 +1,17 @@
 ---
-id: pl.171.2027
-sigla: pl.171.life-of-st-magnobodus
+id: pl.171.2027.la
+work: pl.171.2027
 title: "Life of St. Magnobodus"
-work: "Life of St. Magnobodus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1547A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2027.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Life of St. Magnobodus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171–1547A  
-
 [171] {#pl.171.171}
 Vita S. Magnobodi
 VITA SANCTI MAGNOBODI CONFESSORIS AUCTORE ANONYMO.

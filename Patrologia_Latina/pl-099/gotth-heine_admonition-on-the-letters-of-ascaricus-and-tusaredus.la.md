@@ -1,17 +1,17 @@
 ---
-id: pl.099.5486
-sigla: pl.99.admonition-on-the-letters-of-ascaricus-and-tusaredus
+id: pl.099.5486.la
+work: pl.099.5486
 title: "Admonition on the Letters of Ascaricus and Tusaredus"
-work: "Admonition on the Letters of Ascaricus and Tusaredus"
 creator: "Gotth. Heine"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99–1231"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5486.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Admonition on the Letters of Ascaricus and Tusaredus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Gotth. Heine  
 **Series**: PL 99  
 **Columns**: 99–1231  
-
 [99] {#pl.99.99}
 Monitum
 MONITUM IN SEQUENTES ASCARICI ET TUSAREDI EPISTOLAS

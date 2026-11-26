@@ -1,17 +1,17 @@
 ---
-id: pl.080.2712
-sigla: pl.80.privilege-of-canterbury-abbey
+id: pl.080.2712.la
+work: pl.080.2712
 title: "Privilege of Canterbury Abbey"
-work: "Privilege of Canterbury Abbey"
 creator: "Augustine of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2712.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Privilege of Canterbury Abbey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Augustine of Canterbury  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Privilegium abbatiae Cantuariensis
 PRIVILEGIUM ABBATIAE CANTUARIENSI A S. AUGUSTINO DATUM (Monasticon Anglicanum.)

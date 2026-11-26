@@ -1,47 +1,46 @@
 ---
-id: pl.136.7082
-sigla: pl.136.preface
+id: pl.136.7082.la
+work: pl.136.7082
 title: "Preface"
-work: "Preface"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
-columns: "136–0788B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 136"
+columns: "136–788B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7082.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Preface
 
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 136  
-**Columns**: 136–0788B  
-
+**Columns**: 136–788B  
 [136] {#pl.136.136}
 Praefatio
 LUDOVICI ANTONII MURATORII PRAEFATIO IN SUAM OPERUM LIUTPRANDI EDITIONEM.( Rerum Italic. tom. II.)
 Si quod saeculum vitiis et barbaris moribus in Italia squalluit, certe decimum a Christo nato reliquis in ejusmodi infelicitate palmam praeripuit. Deformata plane tunc temporis ipsius quoque Romanae Ecclesiae facies, bella per Italiam horrida, conculcatae leges, et potissimum abjecta bonarum litterarum conditio. Itaque summopere commendandus nobis Liutprandus historicus, qui ferreo illo saeculo supra caeterorum ignorantiam se adeo erexit, ut vel nostris temporibus, quanquam stylo aspero et inurbani aevi sui indolem satis referente, usus fuerit, adhuc tamen lectorem ad sua libentissime legenda alliciat; quippe ingenio fuit ille vivido et acri, et quae scripsit, rara vivacitate ac libertate exposuit. Liutprandum plerique eruditorum recentium nominare illum consueverunt; sed Liutprandus seu Liutbrandus fuit apud veteres illius nomen: qua de re certos nos faciunt marmora publica, chartae in archivis, et antiqui codices msti, in quibus ego semper Liutprandi nomen, nunquam vero Luitprandum, scriptum fuisse adnimadverti. Nam quod eum Litobrandum atque etiam Eutrandum nonnulli appellent, id procul dubio ex librariorum supino errore processit. « Natione Italum, et ex Papia civitate oriundum, » uti Trithemius scripsit, cum veteres tum recentiores censuerunt. Verum Guillielmo Caveo in Script. Ecclesiast. Hist. litter. monente, « Franciscus Bivarius in censura Liutprandi Operibus praemissa, conjecturis non penitus contemnendis contendit gente fuisse Hispanum, domo Cordubensem, saltem Baeticum, et una cum parentibus a Saracenis fugatum in Italia consedisse. » Et haec quidem Caveus, qui tamen egregie intellexit, anilibus fabulis, et fraude omnimoda abundare Chronicon quoddam Liutprando nostro suppositum in Hispania, et Matriti primum a Tamayo, tum a Ramirezio, et a Hieronymo de la Higuera Antuerpiae editum cum notis anno 1640, a quo praecipue nugivenduli ansam ceperunt inserendi in Hispanicam gentem Liutprandi Itali.
 
 
-[0785B] {#pl.136.0785b}
+[785B] {#pl.136.785b}
 At laude sua minime fraudandus Nicolaus Antonius, Hispalensis jurisconsultus, qui non eruditione minus quam amore veritatis, proxime elapso saeculo inter Hispanos magnum sibi nomen quaesivit. Is enim in Bibliotheca Veteri Hispana, lib. VI, cap. 16, exquisito critices usu ad fabulas totum illud Chronicon, atque Adversaria Liutprando eidem inscripta, amandavit, et censorias notas falsariis suae gentis inussit; Italicam vero gentem Liutprandi possessione minime privandam censet. Quod solum justam aliquam hac de re dubitationem ingerere posse videbatur, dissimulandum non est. Scilicet in germano suo Chronico Liutprandus lib. V, cap. 1, ad Raymundum Illiberitanum in Hispania episcopum de quadam solis eclipsi ita scribit: « Qua etiam die Abdaram rex noster a Radamiro rege Christianissimo Galliciae in bello superatus est. » Verum levi correctione hic utendum Nicolaus Antonius monet, nempe scribendum rex vester. Et sane fieri non potest ut Liutprandus Italiam a tot saltem annis incolens, et Ecclesiae Ticinensis clero ascriptus, regem suum appellarit regem Saracenum, quo cum nulla amplius ei res erat, imo nunquam fuerat.
 
 
-[0786A] {#pl.136.0786a}
+[786A] {#pl.136.786a}
 Restat igitur, dum alia contra non militent argumenta, Liutprandum in Italia natum fuisse, et, ut verisimile est, Ticini, quae et Papia, e gente Langobarda editum: quod et nomen ejus Langobardicum innuere satis videtur, ejusque munus, nam se levitam, hoc est diaconum, Ticinensem appellat. Libro etiam tertio cap. 1, his versibus Papiae conflagrationem describit: Utritur infelix olim formosa Papia, Vul canusque suos attollens flatibus artu Templa Dei, patriamque simul conscendit in omnem
 Quibus verbis Papiam patriam suam is manifeste, ni fallor, nominat. Ejus autem pater ab Hugone Italiae rege ad Romanum imperatorem Graecorum legatus est missus circiter annum Christi 927, ut et hinc videas ejus parentem in Italia egisse. Tunc parvulus erat Liutprandus. Post aliquot autem annos inter honorarios aulae pueros cooptatus, regis Hugonis gratiam vocis sibi dulcedine acquirebat, ut ipsemet testatur lib. IV, cap. 1. Hugone subinde et Lothario Italiae regibus dejectis, Berengarius II sceptrum arripuit, qui Liutprandum « secretorum conscium et epistolarum signatorem » constituit. Imo cum ejus solertiam probe nosset, ipsum legatum anno Christi 946 ad Constantinum Porphyrogenitum Constantinopolitanum imperatorem misit. Berengarium multa vitia deturpabant, atque exosum bonis brevi effecere; ac propterea et ipse Liutprandus post longum famulatum tandem in ejus odium ita incurrit, ut facultatibus spoliatus, sibique pejora timens, in Germaniam ad regem Ottonem se recipere coactus fuerit. In eo exsilio, circiter annum Christi 958, Historiam suam sex libris comprehensam, et Francofurti ad Moenum coeptam, absolvit. Anno 961 Otto Magnus, Germaniae rex, a Romano pontifice et a plerisque Italiae proceribus iterum invitatus contra Berengarii tyrannidem, Langobardico regno potitus est, et anno sequenti Romanorum etiam imperator creatus. Tam felici conversione rerum in Italiam remigravit Liutprandus, cumque is Ottoni charus inter paucos esset, ejus studio ad episcopatum Cremonensem provectus fuit.
 
 
-[0786C] {#pl.136.0786c}
+[786C] {#pl.136.786c}
 Nova hac atque illustri dignitate auctum Liutprandum anno 963 censet Ughellus. Certe eo anno ipse jam episcopus Romam ad Joannem papam a laudato Augusto est missus, ibique synodo seu conciliabulo adversus ipsum pontificem instituto interfuit. Tum anno 968 alteram legationem obivit, missus ab Ottone Magno Constantinopolim, ut a Nicephoro Graecorum imperatore Theophaniam Romani junioris filiam Ottoni filio, in consortium imperii Romani ascito, uxorem peteret. Quo autem anno Liutprandus e vivis abierit, non constat. Attamen apud Ughellum Ital. Sacr. tom. IV, in episc. Cremon. habemus descriptam translationem corporis sancti Himerii episcopi ad civitatem Cremonensem, cura ipsius Liutprandi factam, in qua is appellatur « Cremonensis episcopus bonae memoriae Luizo ( seu Liuzo) intimus summista regius, in consilio providus, et amore divinitatis repletus, quem imperator in secundo regni culmine dicavit ( lego locavit) frequenter ingrediens, et exiens a facie regia. » Quibus ex verbis intelligimus, Liutprando fuisse quoque nomen Liuzo, quod tamen suspicari possumus, idem sonasse seu fuisse ac Liutprandus apud illorum temporum vulgus. Simulque hinc manifestius elucet quanta auctoritate polleret quantoque in honore et gratia apud Ottonem Augustum foret idem Liutprandus. Additur in eadem narratione: « Laudabilis autem praefatus pontifex animadvertebat qualiter sancti conderet sacrum » (nempe corpus Cremonam advectum). « Sed tamen non fuit hoc illi datum, quia imperiali servitio coactus, Constantinopolim directus, illuc amplius haud est reversus. » Ex his verbis suspicio ingeritur legenti, non diu post legationem peractam superfuisse Liutprandum. Et sane eum quidem in Italia egisse anno 970 ac interfuisse synodo in civitate Ferrariensi coactae, testantur Acta a Rubeo laudata Hist. Ravenn. lib. V. Ibi quoque Liuzius episcopus Cremonensis inscribitur, uti et a Continuatore Reginonis et Chronographo Saxone ad annum 965 Liuzio dicitur. Nulla post annum illum monumenta, quae supersint, viventem exhibent Liutprandum. Unus Julianus Toletanus, historicus, si superis placet, vetustus, auctor est, anno 973 Liutprandum venisse Toletum, nec multo post mortuum ibi atque sepultum. Sed, uti jam sole clarius apud eruditos constat, Chronicon Juliani illius, et Dextri, et Hauberti, aliorumque hujus farinae historicorum, mera commenta sunt, ab impudentissimis hominibus fabricata, a nimium credulis et bonis evulgata, et ab ipsis Hispanis emunctioris naris nunc improbata, atque despecta. Ac proinde fabulis accensenda quae de peregrinatione Liutprandi nostri in Hispaniam ejusque ibi morte ab impostoribus illis referuntur.
 
 
-[0787B] {#pl.136.0787b}
+[787B] {#pl.136.787b}
 Fuit autem Liutprandus supra infelicissimi illius saeculi modulum litteris excultus; nam non Latino tantum, sed etiam Graeco sermone valuit; imo Saxonicam, sive Germanicam linguam tenuit, cujus peritiae specimen luculentum Romae dedit in synodo, ubi quae Otto Magnus Augustus patria lingua efferebat, Cremonensis episcopus interpres Latine reddebat ad concilii Patres. Neque prosa solum, sed etiam metro suum ingenium exercuit. Sunt qui illum nimiae licentiae incusent, quod sui temporis, principumque etiam virorum, ac mulierum vitia ac foeditates graphice exprimat, ac fortassis etiam amplificet. Hujus loci non est accusationem ejusmodi ad trutinam revocare. Ad nos quod attinet, Liutprando nostro tribuitur Chronicon de Hispanicis rebus; tribuuntur et Adversaria quaedam, in quorum laudem Franciscus Bivarius multa congessit. Ea quoque Laurentius Ramiresius et Hieronymus de la Higuera notis illustrarunt, Matriti et Antuerpiae edita. Jam diximus haec fabulis Romanensibus esse accensenda, utpote omnino supposititia, et mendaciis ad saturitatem referta. Moguntiae quoque anno 1602 liber de Romanorum pontificum gestis a S. Petro usque ad Formosum papam prodiit Liutprando eidem tributus. Sed et hoc opus ab ipso prorsus abjudicandum contendunt eruditi, quippe ab ejus stylo nimis dissonum, et a maleferiato aliquo Germano, fortassis etiam recentiorum temporum, verisimilius profectum.
 
 
-[0788B] {#pl.136.0788b}
+[788B] {#pl.136.788b}
 Quae igitur germana sunt Liutprandi scripta nunc iterum in lucem efferimus. Ea sunt Historia rerum in Europa suo tempore gestarum libri VI, quae Basileae anno 1532 impressa est, ac subinde a Justo Reubero in tomo Veterum Scriptorum Hanoviae anno 1619 edito rursus exhibita. Sex posteriora libri sexti capita, ubi de damnatione Joannis XII papae agitur, inter Baronium, Vossium, Caveum, Dupinium aliosque disceptatum est, num Liutprandum auctorem habeant, an alium quemquam continuatorem ejusdem historiae, qui tamen iis aut proximis temporibus vixerit. Adhuc sub judice lis est. Equidem puto integram ad nos non pervenisse Liutprandi historiam; neque enim in ea legimus propiora tempori, quo ipse scripsit, ac potissimum Berengarii II facinora, quae ipsum acrius torquebant, atque ad scribendum incitabant. Alterum Liutprandi opus est Legatio ad Nicephorum imperatorem Constantinopolitanum, ab ipso peracta simul atque descripta. Libellum hunc e Trevirensi codice ms. eductum, mutilum tamen, Christophorus Browerus e soc. Jesu ad Marcum Velserum misit; hic autem Henrico Canisio commendavit, cujus cura typis excusus est anno 1600 Ingolstadii. Ipsum deinde in Annales suos cardinalis Baronius intulit ad annum Christi 968. Utrumque hoc opus, Italicae Historiae cum primis utile hic Lector conjunctum habebit.

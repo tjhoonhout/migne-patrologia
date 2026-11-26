@@ -1,17 +1,17 @@
 ---
-id: pg.022.321
-sigla: pg.22.apologetic-works-apologetica
+id: pg.022.321.grc
+work: pg.022.321
 title: "Apologetic Works (Apologetica)"
-work: "Apologetic Works (Apologetica)"
 creator: "Eusebius of Caesarea"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 22"
+authority-type: father
+edition: "PG 22"
 columns: "7–11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/321.xml)"
 status: current
-anchors: "sigla.reference — {#pg.22.colN}"
+anchors: "migne-column — {#pg.22.colN}"
 ---
 
 # Apologetic Works (Apologetica)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.22.colN}"
 **Author**: Eusebius of Caesarea  
 **Series**: PG 22  
 **Columns**: 7–11  
-
 [7] {#pg.22.7}
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.149.3884
-sigla: pl.149.chronicle-of-watten
+id: pl.149.3884.la
+work: pl.149.3884
 title: "Chronicle of Watten"
-work: "Chronicle of Watten"
 creator: "Ebrard of Watten"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3884.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Chronicle of Watten
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Ebrard of Watten  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Chronicon Watinense
 CHRONICON WATINENSE(Edidit Dom MARTENE, Thesaurus Anecdot., tom. III, col. 797, ex ms. Dunensi.)
@@ -244,5 +243,5 @@ Interea coelicus ille conventus solvitur, et relicto qui cum eo venerat seniore,
 Cumque jam, consummata vespertinali synaxi, nox imminere coepisset (erat enim quae proxima Dominicas vigilias antecedebat), ecclesiam adiit, ibique aliquandiu moratus, dum orationum vota persolvit, tam subita concussione viribus deficit, ut, dum redire pararet, per se nullo modo praevaleret. Ex quodam enim horrore superinfuso ut ante sanctum hic. . . . . aestus latens per ima viscerum statim cucurrit, ac deinde ad exteriora pervagatus, singula membra sensim carpere coepit; unde totum corpus simul copiosissima sudoris inundantia permanavit: quod etiam post sanitatem receptam multis diebus in recuperato latere siccari non potuerit. Tortus autem aliquandiu, dum accrescentem defectionem non sufferret, ministrorum manibus ad lectulum ab ecclesia reportatus est. Videres tunc hominem diversis a fratribus angustiari, occultis quibusdam fatigabiliter suggestionibus huc illucque versari, nihil stabile, nihil certum agere, nunc aptius jacere, nunc sedere commodius; sed nec locus ad quietem, nec lectus ad requiem tentationibus tot fatigata membra commodabat, ita ut nec excruciatum doloribus, ne furiose ageret, custodes aliquandiu formidarent. Nec tamen ad tam varios motus quibus humana compages in se reformabatur victi cedere, imo nunc fomenta caloribus adhibere, nunc ad refocillandum vix dum anhelanti frigora ministrare, interdum ad aliena conantem strenue cohibere, inter omnia mirari tantam valetudinem in non valente. Tum interim latus illud quandiu stolidum jacuerat, paulatim rigore soluto calere, crebris momentis subrepente vigore titillare, nervorum connexiones ad usus pristinos reparari, manus cum lacerto cum pede saepius tentatis reflexionibus crus ab inguine redire, donec sensim repens, undique sanitas quasi post medicantis tactum a summo usque deorsum hominem redintegravit, atque inter sibi considentes veloci saltu in pedes erexit. Moeror in gaudium, luctus in exsultationem continuo permutatur, et qui paulo ante compatiendo tristes constiterant, jam congratulando undique confluebant. Tentant, contingunt, et an ita se habeat, ut factum est, prae nimia signi admiratione aliqui adhuc ambigentes multiplici experimento, alii videre audita, alii non semel audire visa, quasi novum semper amica stupentes curiositate concertant. Stat medius, et argumenta fidei circumferens, quibusque obviantibus gaudenter exponit, atque in his quae videbant monstratis indiciis certiores reddit. Tunc omnes unusquisque videlicet impensi famulatus fructum per ipsum offerre Deo cupientes, iter ad ecclesiam cum eo accelerant. Sed velut apostolicus Aeneas novus gressibus fidens, non ille auxilium, non ille lumen quaesivit: imo per difficilia et angulosa loca solus omnes alios antevenit, subsequuntur curiosi, qui ad ministerium praecedere debuissent, et quod nulla impactione se laeserit nocte ac periculoso in transitu, cum intactum reperissent, Deum glorificantes plus mirantur. Ut autem adhuc major fidei firmitas appareret, ipse a superiori basilicae solario ubi intraverat, nemine regente, ante altare, quod majus appellant, per cocleam celerrime descendit, filum argenteum, sicut injunctum erat, in ipso ad sancti corpus obtulit, atque in eodem loco multis veniis quas nisi sanus facere non potuisset, brevi spatio se in oratione afflixit. Hujusmodi probationibus ne momentaneum impulsu aliquo contigisse crederent, spectantibus qui aderant satisfecit. Die facta, nihilominus in choro continue sanus apparuit, portatoribus suis ipse saliens dapifer eadem die ad mensam ministravit, et omni ambiguitate detersa secunda nocte Dominicas vigilias cum pleno conventu celebravit. Die autem ipsa Natalis Domini praelatus ecclesiae publica statione, eodem fratre attestante, de omnibus quae acciderant in sermone ad populum credibiliter peroravit. Erat annus Incarnationis Domini 1088, indictio XI. Cum in ecclesia S. Donatiani Patris nostri hoc praeclarum miraculum consummatum est, atque ante corpus ejusdem sancti magno cleri plebisque tripudio fideliter recitatum, ad laudem et gloriam Dei Patris et Filii ejus Jesu Christi Domini nostri, qui cum eo et Spiritu sancto vivit et regnat in saecula saeculorum. Amen.
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 L., aperit. Cumbae vocabulum diversimode a scriptoribus midiae aetatis accipitur; aliquando pro telonio, nonnunquam pro cymba seu navi, aliquoties vero pro loco declivi; quae acceptio huic loco videtur magis accommoda.--Ni legatur tumbis, i. e. tumulis. Hinc colliges Watinense monasterium primum illis in regionibus fuisse ordinis canonicorum regularium S. Augustini, qui non ita pridem in Galliis originem habuerat. Unde et paulo post infra inauditam ordinis canonici novitatem appellat. Hinc colliges primorum canonicorum regularium victum omnino tenuem exstitisse, eosque abstinentiam a carnibus observasse, quod certe aliunde satis constat. Adde consolator. F., innuente. F., initiatum. Id est, ambierat. Is Richardus esse videtur canonicus Morinensis, qui jam dederat altare de Ledringehem. Adde, donaret, vel quid simile. Monasterii patronis. Nam prima Watinensis Ecclesia S. Richario consecrata fuit, cui constructo coenobio, et antiqua restaurata ecclesia, S. Nicolaus patronus alter accessit. L., tactibus. In serie abbatum Bergensium nullus est, cujus nomen ita incipiat, sed Ermengero subjicitur Manasses, de quo in Necrologio S. Agirici: obiit V cal. Maii Manasses abbas coenobii Bergensis. Quem etiam Ermengero abbati suffectum fuisse auctoritate comitis, cujus erat consanguineus, scribit Joannes Iperius supra. Itaque aut memoria lapsus est auctor sive amanuensis, aut Manasses duo habuit nomina. Obiit autem Olfridus Gandavi, sepultus in Blandinensi S. Petri monasterio, ut discimus ex Hariulfi libro De miraculis S. Richarii cap. 1, ubi dicitur vir sanctissimus, referturque de illius gloria revelatio. Successorem vero habuit Bernoldum praepositum, qui anno 1087 interfuit exsequiis sancti Arnulfi Suessionensis episcopi, quemque eumdem esse opinor cum Bernardo praeposito Watinensi, qui anno 1092 interfuit concilio Remensi, ubi mendose dicitur praepositus Waranensis, de quo Joannes Iperius in Chronico S. Bertini cap. 39 et cum Bernoldo praeposito Watinensis, qui anno 1114 subscripsit chartae Clarembaldi de possessionibus de Leustinghen monasterio S. Bertini concessis, tom . . . . . nostrorum Anecd., pag. 134.

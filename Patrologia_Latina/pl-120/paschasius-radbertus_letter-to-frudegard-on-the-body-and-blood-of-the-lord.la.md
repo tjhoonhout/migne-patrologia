@@ -1,17 +1,17 @@
 ---
-id: pl.120.7339
-sigla: pl.120.letter-to-frudegard-on-the-body-and-blood-of-the-lord
+id: pl.120.7339.la
+work: pl.120.7339
 title: "Letter to Frudegard on the Body and Blood of the Lord"
-work: "Letter to Frudegard on the Body and Blood of the Lord"
 creator: "Paschasius Radbertus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 120"
+authority-type: father
+edition: "PL 120"
 columns: "120–1364C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7339.xml)"
 status: current
-anchors: "sigla.reference — {#pl.120.colN}"
+anchors: "migne-column — {#pl.120.colN}"
 ---
 
 # Letter to Frudegard on the Body and Blood of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.120.colN}"
 **Author**: Paschasius Radbertus  
 **Series**: PL 120  
 **Columns**: 120–1364C  
-
 [120] {#pl.120.120}
 Epistola de corpore et sanguine Domini ad Frudegardum
 S. PASCHASII RADBERTI ABBATIS CORBEIENSIS EPISTOLA DE CORPORE ET SANGUINE DOMINI. AD FRUDEGARDUM.(Juxta editionem Jacobi Sirmondi, pag. 1619.)

@@ -1,17 +1,17 @@
 ---
-id: pl.150.4949
-sigla: pl.150.epitaph-of-otger-and-benedict
+id: pl.150.4949.la
+work: pl.150.4949
 title: "Epitaph of Otger and Benedict"
-work: "Epitaph of Otger and Benedict"
 creator: "Fulcoius of Meaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4949.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Epitaph of Otger and Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Fulcoius of Meaux  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Epitaphium Otgeri et Benedicti
 EPITAPHIUM OTGERI ET BENEDICTI MILITUM Qui tempore Caroli Magni in coenobio S. Faronis monachalem susceperunt habitum, AUCTORE FULCOIO.(MABILL. Acta SS. ord. S. Bened. Saec. IV, p. 657.)

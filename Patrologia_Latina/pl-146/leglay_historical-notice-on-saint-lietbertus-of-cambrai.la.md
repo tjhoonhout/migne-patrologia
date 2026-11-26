@@ -1,17 +1,17 @@
 ---
-id: pl.146.6336
-sigla: pl.146.historical-notice-on-saint-lietbertus-of-cambrai
+id: pl.146.6336.la
+work: pl.146.6336
 title: "Historical notice on Saint Lietbertus of Cambrai"
-work: "Historical notice on Saint Lietbertus of Cambrai"
 creator: "Leglay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6336.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Historical notice on Saint Lietbertus of Cambrai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Leglay  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Notitia historica
 NOTITIA HISTORICA IN LIETBERTUM.(D. LEGLAY, Cameracum Christianum, pag. 24.)
@@ -36,5 +35,5 @@ An. 1066, amotis canonicis saecularibus, regulares substituit in Cameracensi S. 
 Collegio canonicorum Lensensium multa concessit privilegia, de quibus Miraeus, cap. 38 et 39, diplom. Belg. Bruxellensem ecclesiam in qua Lambertus comes canonicos posuerat libertate donavit anno episcopatus 23, qui respondet an. 1072, vel 1073. Plura de similibus pietatis operibus erga monasteria referre supersedeo. Adfuit coronationi Philippi regis factae Remis an. 1059, die Pentecostes, coram Henrico patre. Obiit S. Lietbertus an. 1076, IV Kal. Octobris 2 , ex ipsius Historia seu Vita quae habetur tomo IX Spicilegii, cujus auctor fuit Rodulfus monachus, deinde abbas S. Trudonis, ut autumat Mabill. tom. II Analect. p. 534 3 . Obiit vero Rodulfus anno 1138. De his consulendi hagiographi, maxime socii Bollandiani. Depositus est in monasterio S. Sepulcri ab ipso condito, ubi quotannis habet in die obitus vigilias solemnes mortuorum, inquit Raissius in Belgica Christ., p. III. Huic episcopo Ursio abbas Altismotensis nuncupavit historiam de S. Marcello, quae legitur apud Bollandum ad diem 16 Januarii.
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 La charte de fondation de l' abbaye du Saint-Sépulcre se trouve dans Aub. Le Mire, édit. Foppens, I, 155. Liébert avait entrepris le voyage de Jérusalem, mais il ne put aller au delà de Laodicée en Syrie, parce que le roi de Babylone, qui occupait les lieux saints, ne permettait plus aux chrétiens d' y pénétrer. Le pieux évêque, ne pouvant accomplir son voeu, tâcha d' y suppléer par la fondation d' un monastère en l' honneur du Sépulcre de N. S. Suivant d' autres, il mourut le 22 juin. L' Eglise de Cambrai ne solennise pas la fête de ce saint, mais le 23 juin, jour de sa sépulture, et le 28 septembre, anniversaire de sa première translation, on chantait une messe votive de la sainte Trinité. Paquot estime que Mabillon s' est trompé en ne faisant qu' un seul personnage, de Raoul, auteur de la Vie de saint Liébert, et de Raoul, abbé de Saint-Trond. V. Mém. pour servir à l' hist. litt. des Pays Bas. XII 42-43.

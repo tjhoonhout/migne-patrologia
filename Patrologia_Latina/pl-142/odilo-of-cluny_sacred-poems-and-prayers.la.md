@@ -1,17 +1,17 @@
 ---
-id: pl.142.7152
-sigla: pl.142.sacred-poems-and-prayers
+id: pl.142.7152.la
+work: pl.142.7152
 title: "Sacred Poems and Prayers"
-work: "Sacred Poems and Prayers"
 creator: "Odilo of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1037A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7152.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Sacred Poems and Prayers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Odilo of Cluny  
 **Series**: PL 142  
 **Columns**: 142–1037A  
-
 [142] {#pl.142.142}
 Carmina sacra et preces
 SANCTI ODILONIS CARMINA SACRA ET PRECES.( Bibliotheca Cluniac., p. 406.)

@@ -1,25 +1,24 @@
 ---
-id: pl.221.4120
-sigla: pl.221.index-of-homilies-for-the-liturgical-seasons
+id: pl.221.4120.la
+work: pl.221.4120
 title: "Index of homilies for the liturgical seasons"
-work: "Index of homilies for the liturgical seasons"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0046"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–46"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4120.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of homilies for the liturgical seasons
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0046  
-
+**Columns**: 221–46  
 [221] {#pl.221.221}
 Index homiliarum de tempore
 CXCI. INDEX OMNIUM HOMILIARUM DE TEMPORE, JUXTA ANNI ECCLESIASTICI CURRICULUM ORDINATUS, ID EST A PRIMA ADVENTUS AD ULTIMAM POST PENTECOSTEN.
@@ -29,13 +28,13 @@ In Dominica II Adventus. --S. Augustinus, XLVII, 1133. Beda, XCIV, 320 . S. Brun
 In Dominica III Adventus. --Beda, XCIV, 322 . S. Bruno, CLXV, 752 . Godefridus, CLXXIV, 51 , 55 , 60 . Haymo, CXVIII, 25 . Innocentius III, CCXVII, 327 , 341 . Paulus Winfridus, CXV, 1161 . Radulphus Ardens, CLV, 1681 , 1684 .
 
 
-[0042] {#pl.221.0042}
+[42] {#pl.221.42}
 In Dominica IV Adventus. --Beda, XCIV, 332 . S Bruno, CLXV, 753 . Godefridus, CLXXIV, 82 . Haymo, CXVIII, 41 . Paulus Winfridus, XCV, 1162 . Radulphus Ardens, CLV, 1588 , 1691 .
 In Vigilia Nativitatis Domini. --Beda, XCIV, 31 . S. Bruno, CLXV, 755 . Godefridus, CLXXIV, 609 , 642 , 645 , 648 , 651 . Haymo, CXVIII, 47 . S Maximus, LVII, 221 , 225 , 227 , 233 , 235 . Paulus Winfridus, XCV, 1162 . S. Petrus Damianus, CXLIV, 563 . Rabanus Maurus, CX, 10 , 12 .
 In Nativitate Domini. --Alcuinus, CI, 1300 . Amedaeus, CLXXXVIII, 1319 . Beda, XCIV, 34 , 38 , 332 , 498 . S. Bruno, CLXV, 756 . S. Eligius, LXXXVII, 593 . Godefridus, CLXXIV, 655 , 656 , 659 , 663 . Haymo, CXVIII, 54 . Honorius, CLXXII, 815 . Ivo, CLXXII, 568 . S. Maximus, LVIII, 237, 239 , 241 , 247, 249 , 261 , 253 . Paulus Winfridus, XCV, 1167 , 1168 , 1169 . S. Petrus Damianus, CXLIV, 846 . Rabanus Maurus, CX, 14 , 16 . Radulphus Ardens, CLV, 1696 , 1699 , 1701 , 1707 .
 
 
-[0043] {#pl.221.0043}
+[43] {#pl.221.43}
 In Dominica intra Octavam Nativitatis Domini. --Beda, XCIV, 339 . Godefridus, CLXXIV, 89 . Haymo, CXVIII, 83 . Honorius, CLXXII, 839 . Paulus Winfridus, XCV, 1179 . Radulphus Ardens, CLV, 1719 , 1721 .
 In Circumcisione Domini, sive, in Octava Nativitatis, seu Kalendis Januarii. --S. Augustinus, XLVII, 1135. Beda, XCIV, 53 . S. Bruno, CLXV, 765 . Godefridus, CLXXIV, 673 Haymo, CXVIII, 90 . Ivo, CLXII, 571 . S. Maximus, LVII, 255 , 491 . Paulus Winfridus, XCV, 1185 , 1186 . Rabanus Maurus, CX, 17 , 19 . Radulphus Ardens, CLV, 1725 .
 In Epiphania Domini. --Alcuinus, CI, 1300 . Beda, XCIV, 58 . S. Bruno, CLXV, 766 . Godefridus, CLXXIV, 677 , 683 , 689 . Haymo, CXVIII, 107 . Honorius CLXXII, 843 . Paulus Winfridus, XCV, 1180, 1188 . Rabanus Maurus CX, 18 . Radulphus Ardens, CLV, 1727 , 1751 . S. Sedatus, LXXII, 771 .
@@ -54,7 +53,7 @@ In Dominica III Quadragesimae, et in hebdomade. --Beda, XCIV, 106 , 380 , 383 , 
 In Dominica IV Quadragesimae et in hebdomade. --Beda, XCIV, 110 , 114 . S. Bruno, CLXV, 792 . Godefridus, CLXXIV, 235 . Haymo, CXVIII, 282 , 284 , 294 , 299 , 305 , 309 , 316 , 322 . Paulus Winfridus, XCV, 1282 , 1287 , 1293 , 1299 1317 . Rabanus Maurus, CX 25 . Radulphus Ardens, CLV, 1811 , 1815 .
 
 
-[0044] {#pl.221.0044}
+[44] {#pl.221.44}
 In Dominica Passionis et in hebdomade. --S. Anselmus, CLVIII, 675 . S. Bruno, CLXV, 802 , 803 , 804 . S. Faustinus, LIX, 407. Godefridus, CLXXIV, 244 , 252 , 258 . Haymo, CXVIII, 327 , 336 , 339 , 342 , 346 , 347 , 348 . Paulus Winfridus, XCV, 1311 , 1314 , 1317 , 1322 , 1324 . Rabanus Maurus, CX, 27 . Radulphus Ardens, CLV, 1820 , 1823 .
 In Dominica Palmarum. --Alanus de Insulis, CCX, 200 . Beda, XCIV, 120 , 507 . S. Bruno, CLXV, 805 . Godefridus, CLXXIV, 258 , 269 , 127 , 275 , 288 , 292 . Haymo, CXVIII, 348 , 358 , 381 . Ivo, CLXII, 586 . S. Maximus, LVII, 327 . Paulus Winfridus, XCV, 1325 . Rabanus Maurus, CX, 29 . Radulphus Ardens, CLV, 1827 , 1830 .
 In feriis II, III et IV Majoris Hebdomadis. --Beda, XCIV, 125 , 389 . S. Bruno, CLXV, 305. 306. S. Maximus, LVII, 331 , 333 , 335 , 339 , 341 , 343 , 347 , 349 , 350 . Paulus Winfridus, XCV, 1325 .
@@ -74,7 +73,7 @@ In die Pentecostes. --S. Bruno, CLXV, 818 . Godefridus, CLXXIV, 891 , 897 . Haym
 In Dominica I post Pentecosten seu in festo SS. Trinitatis. --Beda, XCIV, 197 , 267 , 272 , 274 , 276 , 278 , 280 , 283 , 284 , 286 , 289 , 290 , 293 , 296 , 298 , 299 , 300 , 302 , 304 , 308 , 507 , 510 , 512 , 513 . S. Bruno, CLXV, 818 . Godefridus, CLXXIV, 379 , 587 , 401 . Haymo, CXVIII, 578 . Rabanus Maurus, CX, 379 , 282 , 290 . Radulphus Ardens, CLV, 1945 , 1949 , 1953 .
 
 
-[0045] {#pl.221.0045}
+[45] {#pl.221.45}
 In Dominica II post Pentecosten. --S. Bruno, CLXV, 820 . Godefridus, CLXXIV, 415 , 425 . Haymo, CXVIII, 584 , 589 . Paulus Winfridus, XCV, 1358 , 1362 . Rabanus Maurus, CX, 292 , 294 , 301 . Radulphus Ardens, CLV, 1966 .
 In Dominica III post Pentecosten. --S. Bruno, CLXV, 831 . Godefridus, CLXXIV, 433 . Haymo, CXVIII, 599 , 601 . Paulus Winfridus, XCV, 1363 . Rabanus Maurus, CX, 303 , 305 , 307 , 309 , 311 , 312 , 313 , 315 , 316 , 318 . 319 , 322 , 323 , 439 , 441 , 442 . Radulphus Ardens, CLV, 1969 .
 In Dominica IV post Pentecosten. --S. Bruno, CLXV, 821 . Godefridus, CLXXIV, 440 , 449 . Haymo, CXVIII, 608 , 606 . Paulus Winfridus, XCV, 1363 . Rabanus Maurus, CX, 324 , 325 , 330 . Radulphus Ardens, CLV, 1972 , 1976 .
@@ -89,7 +88,7 @@ In Dominica XII post Pentecosten. --Beda, XCIV, 234 . S. Bruno, CLXV, 827 . Gode
 In Dominica XIII post Pentecosten. --S. Bruno, CLXV, 827 . Godefridus, CLXXIV, 564 , 570 . Haymo, CXVIII, 661 . Paulus Winfridus, XCV, 436 , 438. Radulphus Ardens, CLV, 2033 , 2036 .
 
 
-[0046] {#pl.221.0046}
+[46] {#pl.221.46}
 In Dominica XIV post Pentecosten. --S. Bruno, CLXV, 828 . Godefridus, CLXXIV, 575 . Haymo, CXVIII, 669 . Paulus Winfridus, XCV, 1380 . 1383 . Rabanus Maurus, CX, 446 , 448 , 451 , 455 , 456 . Radulphus Ardens, CLV, 2039 , 2043 .
 In Dominica XV post Pentecosten. --S. Bruno, CLXV, 828 . Godefridus, CLXXIV, 580 . Haymo, CXVIII, 675 . Paulus Winfridus, XCV, 1394 , 1396 . Radulphus Ardens, CLV, 2048 , 2052 .
 In Dominica XVI post Pentecosten. --S. Bruno, CLXV, 828 . Godefridus, CLXXIV, 585 . Haymo, CXVIII, 680 . Paulus Winfridus, XCV, 1403 , 1407 . Radulphus Ardens, CLV, 2063 .

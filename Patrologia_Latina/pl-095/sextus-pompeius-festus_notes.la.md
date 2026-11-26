@@ -1,17 +1,17 @@
 ---
-id: pl.095.8303
-sigla: pl.95.notes
+id: pl.095.8303.la
+work: pl.095.8303
 title: "Notes"
-work: "Notes"
 creator: "Sextus Pompeius Festus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8303.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Sextus Pompeius Festus  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Schedae
 SCHEDAE QUAE FESTI FRAGMENTO DETRACTAE, APUD POMPONIUM LAETUM EXSTABANT. Ex bibliotheca Fulvi Ursini.
@@ -207,5 +206,5 @@ Pag. 196.
 laevo brachio ostendo ungulum. ¶ Unciaria lex appellari coepta est, quam L. Sulla et Pompeius Rufus tulerunt, qua sanctum est, ut debitores decimam partem . . . . . [¶ Venenum . . dicebant antiqui, cujus color inficiendo mutatur, ut Ennius cum ait: Cum illud, quo jam semel est imbuta veneno. ¶ Ventabant dixisse antiquos verisimile est, cum et propositione adjecta . . . . . . adventabant. U.ntupum est, vel . . . . . . . . quod Graeci ὕειν dicunt. ¶ Venditiones dicebantur oli Censoru locationes, quod velut fructus publicorum locoru venibat. ¶ Viminalis et porta et collis appellantur, quob ibi viminu fuisse videtur silva, ubi est et ara Jovi Viminio consecrata. ¶ Vindex ab eo quod vindicat, quominus is, qui prensus est, ab alio teneatur. ¶ Vineae, ut Verrius praecipit, quod vino feraces sint; etiam militares quaedam machinationes a similitudine appellantur. ¶ Vivatus et vividus a poetis dicuntur a vi magna. ¶ Vindiciae appellantur res eae, de quibus controversia; quod potius dicitur jus, quia fit inter eos, qui contendunt 181 . Cato in ea, quam scribit L. Furio de Aqua: . . . . . . . . s. Praetores secundum populum vindicias dicunt. . . Lucilius: Nemo hic vindicias, neque sacra, neq. numen veretur. De quo verbo Cincius sic ait: Vindiciae olim dicebantur illae, quae ex fundo sumptae in jus adlatae erant. At Ser. Sulpicius . . . . . jam singulariter formato vindiciam esse ait, qua de re controversia est, ab eo quod vindicatur. . . . . . . . . . et in XII: Si vindiciam falsam tulit, si velit is 182 , [prae] tor arbitros tres dato, eorum arbitrio . . . fructus duplione damnum decedito 183 .
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 quaedam. fuit. al. ore. manticulam. dicta. ipso mense. praedicium. ¶ Monitores. libri dicuntur. al. verruntur, al. vertuntur. et Aelius. loca. facit. Quin. id omne. validam. al. Ser. filius. quasdam. alutacinatos, vel, lunatos. Setina. Aegerius agrum. panis. Manii. al. per. Sticho. al. fungar. Saliaribus. Metelli. metellique. superposita. ea. posteriore. Popillium et Mathonem. (Haec cum fine pag. 32. conjungenda sunt.) al. in conviviis solus. scilicet. item. al. exorditae. Virdumaro. bove. Pompeli regis. Jano. necne. fuant al. sacratae obscae, al. obscitae. publici populi. is, qui. aliquot. Sicinio. universorum. eum. qui deo, qui deae. al. videre. al. cupitus. al. trudendo. gingivam. al. hic laetaster. Uti. al. opib. al. profectis. obstipo lumine. al. C. Licinius Imbrex. tunicula. al. inter mare, et. al. Lucilius. efferantur. al. ei. al. per sex eos. f. scilicet eos. Al. candens. alites. picus autem. amabo. Volusinae. populi. post. al. data. is. al. lucenti. al. obibo. objacent. testatum. ne legi Orchiae derogaretur. XXX bob. vicessis. al. colligebatur. al. nullam. al. causam. al. olivitatem eam. al. ineptias. Urgum. is. al. Olvatium. al. populo. al. Poesnis. al. Poenis. al. Plusima al. perstringas. al. promorion. al. medio. al. ut. privicloes. al. pedicus. petrisque. Laevius. al. quae Jovis. al. expletura est. a rupibus. is. al. humeris. al. pectus. al. sulliae. al. volucria. risu. ea de re rettulerit, et ineptos satis, et nullius auctoris. L. Acilio. impunitas. quod is solitus eo uti. al. est lenonum. al. imprecatores dicunt imprecatores. al. a pisendo propolitum. Pinasii, Papisii. qua. aliquot. Nam. noxiae. cum facto. quod. al. eae. per cunctas res it. sua. Granius. aut. omina. quae sequi debent, habes supra p. 33. al. conjectus. Cornificius. citroque. tagendo. manu perscabere. tagacem. septem. M. M. M. M. Opilius. Thaliae. esse. Choetilus. al. Qui. tamen ecastor. al. Lucretius. qua. al. e taeniis. al. Lavinii. al. Tatiani. rapsit, al. rapit. al. etiam. congere. deditione. quadrans. dicitur. al. temulentiamq. al. Titinnire. al. aliud. populus. al. potuit. al. Primo. capulo. habentur. celeriter. al. fecilitram. ob. squale, scabre atq. sibi. Vapulare ego. malefice, vacerra. fracta. Opilius. al. verua. aut potius dicuntur vindiciae inter eos qui contendunt. rei sive litis. Fragmenti principium fuit vox Manubiae, usque ad Malo cruce. Haec habentur in Schedis, p. 167-172. Post Malo cruce sequebatur Mutum, etc., quod in pag. 1 Fragmenti positum est usque Ordinarium hominem, p. 32. Post Ordinarium sequuntur ea quae in Schedis habentur p. 172-182. Reliqua integra sunt in Fragmento usque ad Tablinum, p. 164. Post Tablinum sequuntur quae habentur a verbo Tabem, p. 187, usque ad vocem Vindiciae quae finis Fragmenti fuit.[URSINUS.] --[ Fragmenti finis, recte inquit vir doctus, non Codicis Farnesiani, quem et in fine mutilum esse testantur, praeter ultima verba glossae Vindiciae, voces Vehere et Veredos infra notandae; clarius etiam significat Epitomae Pauli extrema pars glossis Vindicius et Vindicia auctior in eximio codice Parisino, n. 7662, quem editorum nemo hactenus videtur consuluisse, Lindemannus sane tam ignorat, quam caeteros Pauli codices in Regia nostra bibliotheca asservatos. Sed de his alias. E. E.]

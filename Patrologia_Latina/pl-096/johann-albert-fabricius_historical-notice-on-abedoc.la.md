@@ -1,17 +1,17 @@
 ---
-id: pl.096.4791
-sigla: pl.96.historical-notice-on-abedoc
+id: pl.096.4791.la
+work: pl.096.4791
 title: "Historical notice on Abedoc"
-work: "Historical notice on Abedoc"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4791.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Historical notice on Abedoc
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Notitia historica in Abedoc
 NOTITIA HISTORICA IN ABEDOC.(Ex Fabricano Biblioth. mediae et inf. Latinitatis.)

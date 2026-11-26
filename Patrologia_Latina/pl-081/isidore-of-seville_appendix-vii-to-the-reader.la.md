@@ -1,17 +1,17 @@
 ---
-id: pl.081.6026
-sigla: pl.81.appendix-vii-to-the-reader
+id: pl.081.6026.la
+work: pl.081.6026
 title: "Appendix VII: To the Reader"
-work: "Appendix VII: To the Reader"
 creator: "Isidore of Seville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 81"
+authority-type: father
+edition: "PL 81"
 columns: "81"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6026.xml)"
 status: current
-anchors: "sigla.reference — {#pl.81.colN}"
+anchors: "migne-column — {#pl.81.colN}"
 ---
 
 # Appendix VII: To the Reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.81.colN}"
 **Author**: Isidore of Seville  
 **Series**: PL 81  
 **Columns**: 81  
-
 [81] {#pl.81.81}
 Appendix VII: Ad lectorem
 APPENDIX VII.(Ex Maii Coll. vet. script., tom. III.) In maximae molis Vaticano praedicto codice biblia universa continente, legebam p. 260 hunc quoque prologum, quem quia in cl. Arevali editione operum Isidori non reperiebam, edendum judicavi. ISIDORUS LECTORI SALUTEM.

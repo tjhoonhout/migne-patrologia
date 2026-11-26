@@ -1,17 +1,17 @@
 ---
-id: pl.122.6275
-sigla: pl.122.historical-notice-on-pope-adrian-ii
+id: pl.122.6275.la
+work: pl.122.6275
 title: "Historical notice on Pope Adrian II"
-work: "Historical notice on Pope Adrian II"
 creator: "Philippe Labbe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 122"
+authority-type: father
+edition: "PL 122"
 columns: "122"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6275.xml)"
 status: current
-anchors: "sigla.reference — {#pl.122.colN}"
+anchors: "migne-column — {#pl.122.colN}"
 ---
 
 # Historical notice on Pope Adrian II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.122.colN}"
 **Author**: Philippe Labbe  
 **Series**: PL 122  
 **Columns**: 122  
-
 [122] {#pl.122.122}
 Notitia historica
 NOTITIA HISTORICA IN ADRIANUM II.(Apud Labb. Conc. tom. VIII, pag. 882.)
@@ -130,5 +129,5 @@ Superiore tempore Formosus Portuensis et Paulus Populoniensis venerabiles episco
 ( Videntur aliqua deesse sub finem. )
 
 
-[122] {#pl.122.122}
+[122] {#pl.122.122.2}
 Adrianus. Cum ab obitu Nicolai papae menstruo spatio sedes pontificia pastore destituta fuisset, decimo nono Kalendas Januarias Adrianus erga pauperes munificentissimus, dandisque eleemosynis miraculose illustratus, in thronum apostolicum, quantumvis reluctaretur, evectus fuit communi totius cleri ac populi consensu. Ludovicus imperator electionem Adriani legatis imperialibus absentibus factam, ea intentione, ne consuetudo exspectandi legatos imperatoris electioni apostolicae praejudicium pareret, non tantum non improbavit, sed legitime factam commendavit, et deinceps ita fieri et usurpari per litteras demandavit. Postquam volumen Photii contra Nicolaum papam confictum accepisset, illudque viris doctis et peritis examinandum tradidisset, convocato concilio Romano, de quo infra, Photium ter anathemate perculit, ejusque volumen igni adjudicavit. Ejusdem auctoritate ad petitionem orthodoxorum Orientalium indicta est octava synodus oecumenica, de qua, praeter ea quae in Vita Adriani supra recensentur, plura dicemus infra in notis ejusdem concilii. Lotharius rex Galliae Adrianum per epistolam rogat, ut quod a Nicolao obtinere non poterat, ipse benigne concedat: nimirum, ut pro sui expurgatione ad Urbem venire liceat. Sed cum aliquoties illud petenti papa denegasset, permisit tandem; non sine ingenti Orientalium Romae degentium offensione, quasi ex professo acta sancti Nicolai papae praedecessoris sui rescinderet omnia, eo ipso, quod quem ille Urbis accessu indignum prohibuerat, hic admiserit: quosque ille cum Gunthario Coloniensi relegaverat, aliisve poenis addixerat, hic ab exsilio revocaverit, et a poenis absolverit. Qua ratione autem ab hac suspicione se liberaverit, refertur in Vita Adriani papae supra. Actardum Nannetensis Ecclesiae episcopum litteris duarum synodorum Trecensis et Suessionensis commendatum a Northmannis sua ecclesia spoliatum, et a Britannis eadem pessumdata multa perpessum, virum pietate et doctrina insignem, cum Romam venisset, digne excepit, eumque, ut haberet unde viveret providit, atque etiam pallio exornavit. Haec ex epistolis Adriani pro Actardo ad diversos scriptis. Lothario rege defuncto, Carolus Calvus regnum, quod Ludovico fratri illius jure haereditario debebatur, per tyrannidem invasit. Quod cum pontifex intellexisset, eas quas infra cusas invenies epistolas ad Carolum regem ejusque regni optimates et episcopos scriptas per legatos transmisit: verum pontificis reprehensionem a Carolo bene acceptam, reque infecta legatos dimissos fuisse, cum filium ejus, quem in vinculis detinebat, Carlomannum liberassent, testatur Aimoinus, libro quinto, capite vigesimo septimo. Ludovicus imperator coronatur Romae ab Adriano rex Francorum, et successor fratris germani in illo regno, cujus regem Carolum Calvum jam ante coronaverat Hincmarus Rhemensis episcopus. Quae res cum Basilio in Oriente innotuisset, ille ad eum legatum misit cum litteris quibus increpabat usurpantem nomen imperatoris, quod ille e litteris Adriani papae per legatos Constantinopolim allatis abradi jusserat, quantumvis legati sedis apostolicae reclamarent. Quibus acceptis, Ludovicus ad eumdem Basilium Autprandum legatum decrevit; cui ad eumdem imperatorem gravem et satis acrem apologeticam dedit epistolam, quae exstat apud Baronium anno 871, num. 51. Tempore Adriani papae Ecclesia Anglicana dignum exemplum regis maximi, pii, fideique constantis exhibet: De quo Matthaeus Westmonasteriensis ista scribit: Erat rex Aethelredus in tentorio missam audiens, ubi cum saepe a suis invitaretur ad certamen, constanter affirmavit se non recessurum priusquam presbyter missam complevisset. Quae fides Christiani regis multum sibi profuit die illa; victo scilicet adversario hoste potentissimo. Haec Matthaeus. Post haec cum Adrianus papa sedisset annos quatuor, menses decem, et dies septemdecim, mortuus est anno Redemptoris nostri octingentesimo septuagesimo secundo, ipsis Kalendis Novembris: testatur illud Aimoinus hujus temporis scriptor libro V, cap. 29, in fine. Is enim qui post Anastasium Vitam Adriani secundi et Stephani sexti descripsit, collector potius, auctore Baronio, quam scriptor Vitarum pontificum praeteritorum est affirmandus. [SEV. BIN.]

@@ -1,17 +1,17 @@
 ---
-id: pl.010.1293
-sigla: pl.10.index-of-glosses
+id: pl.010.1293.la
+work: pl.010.1293
 title: "Index of glosses"
-work: "Index of glosses"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 10"
+authority-type: father
+edition: "PL 10"
 columns: "10"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1293.xml)"
 status: current
-anchors: "sigla.reference — {#pl.10.colN}"
+anchors: "migne-column — {#pl.10.colN}"
 ---
 
 # Index of glosses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.10.colN}"
 **Author**: Uncertain author  
 **Series**: PL 10  
 **Columns**: 10  
-
 [10] {#pl.10.10}
 Index glossarum
 INDEX GLOSSARUM.
@@ -75,5 +74,5 @@ U
 V I, 717. V. 791. Substantiam aeternitatis Ecclesia ex Adae sui aeternitate mutuatur, 103. Substantia aeternitatis, 691. Substantia vivendi, 692. Vitalis, 693. Substantia animarum corporea, 680. Substantia utendi, quasi, quae utatur, 728. Substantiam dandae salutis non habere, 728. Substantiam permanendi habet sol. 266 Substantibus, II, 252 . Non substantivus Deus. II, 334 Substituere, pro subsistentem efficere, II, 256. Res ex re substituta, 285 . Substitui pro creari, 7. Substitutus, 145. Substitutio ininitiabilis, 325 . Substitutionis suae Deum nativitas confitetur, 382. Substitutio quasi res creata, 66 . Substitutiones elementorum, 282 . Substitutio pro successione. I, 43 Summa dispensationis, II, 286. Idem est quod sacramentum totius dispensationis. 287 Superbibunt. I, 446, not. Super quam. I, 84 Supersapere. II, 359 Susceptionis sacramentum in natura indemutabili. II, 310 Suppurata impietas, II, 498. Suppurata consilia. 540 Tamquam et ut vim diversam habent. II, 340 Temperato spiritu virtutis suae in usum ac naturam animantium Deus omnia replet, I, 545 . Temperationis suae spiritu in omnia transfusus. 545 Tempus cognitionis. II, 35 Terrenum opponetur coelesti ac divino, II, 137. Terrena natura, pro humana. I, 244 Terriculi. I, 202 Teste presbyterium. II, 681 Theoteta communis Patris et Filii, I, 792 . Theotetam. 792 Totidem numerus. I, 748 Thronum. I, 105, not., 529 , not. Totus Deus, II, 399. Unum est, 306 . Totus Pater, 305 . Filius neque Patri ademit quod totum est, neque hoc totum non tenuit, 251 . Totus ac totum respectu Christi quid, I, 46 , not. Totus Christus non aliquid quam Deus, II, 246 . Totus Filius, homo scilicet et Deus, 286. Totum Deus Verbum est, totum homo Christus est, 358 . Totus hominis filius totus Dei filius est, 335 . Christus totus in forma servi, I, 615. Totum se praestare quod Deus est, II, 401 . Homo et Deus (in Christo) jam Deus totum est, 400. Totus homo totus Deus Christus post hominem in Deo, 262 . Totus homo, id est, universi homines. I, 675 Transire idigentem, id est, opem ei denegare. I, 446 Τρίβοσ. I, 308 , 567 Tribulata via. I, 302 , 608 Tyrannis Dei, II, 570. Tyrannus non humanorum, sed divinorum. 566 Unicus pro singulari II, 247 Unigenita majestas. II, 18 Unimores. I, 218 , 220 Unio, masculini generis, II, 240, not. Qua ratione ab antiquis intellecta sit haec vox, 102 , not. Unionis haeresis, 476. Unio Sabellii, 139, 178, 781 , 196 , 240. Unio in Deo detestanda, 698 . Ita ut non unio divinitatis, sed unitas sit, 699 . Unionem detestantes, unitatem tenemus, 140. Unio non habet nativitatem, 473. Unionem alius non permittit, 105. Unionem dividit Sabellius, 80 , 134. Unionis a Sabellio divisae crimen, 139. Unio nominis. 484, 489 Unus pro solo et singulari, II, 201 , 217 . Unum non unus confitendus est Pater et Filius. 201 Unita caro in gloriam Verbi, II, 287 . Unitati paternae naturae totum Filium inesse, 286. Unitatis offensionem intulerat novitas dispensationis, 287 . Unitas gloriae suae per obedientiam dispensationis excesserat, 288 . Verbum carnem factum in naturae paternae etiam secundum hominem redire. 287 Universitas, quasi universa, II, 306 . Universitas pro mundo, I, 96; II, 431; I, 433. Universitas, II, 306 . Opponitur portioni, I, 61 , 98; II, 306 , 315 . Universitas sermonis, 389. Universitatis nostrae naturam Christus in se continet, 384. Universitatis nostrae caro factus. I, 121 Usia, II, 73 , 75 , 546 , 691, 692, 698 , 699 , 699 . Utenda beatitudo ac bonitas Dei, I, 39 . Utendarum voluptatum ratio. 691 Utiles olei mercatrices, I, 362. Utilis oneri. 268 Utilitas pro his quae ab hominibus existimantur utilia. I, 311 Vacuitatis dispensatio. II, 290 Virtus Valentini, quasi Valentiniani, II, 28 . Valentina haeresis. 137 Vector passive. I, 702 , 772 Veneo active, quasi vendo, I, 716 , 773 . Venire conscientiam boni operis. 794 Veritas pro vera natura, II, 17 . Veritas opponitur speciei. 113 Viaticum aeternitatis. I, 77 Vilitate ethnici negligi. I, 759 Vinculati. I, 388 Vincunt esse irreligiosi adversus eos qui religiosi sunt. II, 215 Virtus Christi, pro divinitate Christi, I, 45 , 613, 615. 777 , not., 709 . Virtus aeterna, 429, 603. Virtus aeternitatis, 646 . Virtus indefessa, 505 , 506. Virtus innascibilis, II, 97 . Virtus una innascibilis, 82 . Virtus substantiae Christi, divinitas ipsius, I, 37 . Virtus Dei Deo a dextera consedit. 156 Virtus naturae, ad significandum Verbum, I, 37 ; II, 178, 402, 308 , 345 . Virtute naturae suae res naturae nostrae Christus peregit, I, 262 . Virtute naturae suae passus, ut et virtute naturae suae natus est, 354. Virtute naturae suae excepit unigenitus Deus infirmitates nostras, 120. substantiae eodem sensu, 37 . Virtus corporis, II, 337 , 235 , 354. V. 709 . Virtus originis, 330. Virtutem naturae, quae in homine operata est, Deum esse non ambigit Sabellius, 178. Virtutes naturales passionum, I, 114 . Virtus propriae naturae nulla, id est, nulla res sibi propriam naturam dedit. 645 Virtutum numquam otiosarum constitutio, I, 269 . Virtutes coelorum, 97 . Virtutes in coelo plures sunt, et efficientes et aeternae, II, 64. Virtutes coelestes, Angeli, I, 375. Virtutes throno Dei adsistentes, 552 . Virtutum coelestium in nos officia, 679. Virtutes Christi in apostolis, aut etiam ipsi sunt apostoli, 222 . Virtutes evangelizantes, 222 . Virtutes, id est exercitus, 160. Virtutes originariae saeculi. 534 Vitas revertentes, II, 158. In vitam vitae coelestis animari. I, 299 Vivit ignis per materiam. II, 199 Ad velle. II, 321 Voluntas morientis et potestas non diu mori, II, 328, not. Voluntatis lex, I, 402. Voluntatis sapientia, II, 214 . Voluntatis ignoratio, id est voluntaria, I, 405. Voluntatis vitium. 760
 
 
-[10] {#pl.10.10}
+[10] {#pl.10.10.2}
 In this index, Roman numerals I and II refer to PL 9 and 10. Arabic numbers refer to column numbers printed in the text in bold type.

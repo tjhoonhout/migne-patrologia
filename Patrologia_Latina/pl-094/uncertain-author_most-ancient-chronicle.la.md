@@ -1,17 +1,17 @@
 ---
-id: pl.094.896
-sigla: pl.94.most-ancient-chronicle
+id: pl.094.896.la
+work: pl.094.896
 title: "Most Ancient Chronicle"
-work: "Most Ancient Chronicle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/896.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Most Ancient Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Uncertain author  
 **Series**: PL 94  
 **Columns**: 94  
-
 [94] {#pl.94.94}
 Chronicon antiquissimum
 CHRONICON ANTIQUISSIMUM EX PALATINIS MEMBRANIS EDUCTUM.(Maii Spicilegium Romanum.)
@@ -223,5 +222,5 @@ Justinus regnavit annos VIIII.
 EXPLICIT CHRONICA. DEO GRATIAS. AMEN 47 .
 
 
-[94] {#pl.94.94}
+[94] {#pl.94.94.2}
 Haec ipsissima Graece dicuntur apud Joan. Malalam, Chronogr. part. I, ed. Ven., p. 96, cujus hoc loco noster putus interpres est. Porro de auctoritatibus citatis a Malala ex Clemente, Theophilo, Timotheo atque Eusebio, legantur Hodii prolegomena n. XXII, XXIII, XXIV, quibuscum tamen conferre oportet contradictiones G. Cavaei art. de Malala. Codex habet superius pro Eusebius. Euseb., Hist. eccl. I, 5. Utitur noster appellationibus mensium Macedonicis. Malalas, vel historici apud eumdem, p. 95, Quinti et Longini. Sic etiam consentiunt de procuratore Vitellio. Malalas προαχθέντος νεωστὶ, nuper promoti. Noster vero intellexit juvenis. Hoc item aiunt historici apud Malalam, p. 96. Omnino totum hunc et partim etiam sequentem tractum ex Malala p. 96-97, vel excitatis ab ipso historicis desumptum esse apparet. Confer Eusebii Chronicon editionis Romanae lib. I, cap. 18. pag. 92. Ita cod. sed num pariter? Rursus noster ex Malala sumit multa in sequentibus. Ex Malala ad litteram: οἵτινες μάγοι γνωσθέντες, συνεσχέθησαν καὶ εἰσηνέχθησαν τῶ Ἡρώδη Βασιλεῖ. Sic in aliis codicibus vidi interdum offertum, offerta. Cuncta prorsus ex Malala p. 97. Apud Malalam. p. 93, Valerii. Malalas, p. 97. Malalas, loc. cit. Lamiae et Serelliani. Imo vero secundum Macedonas. Timotheus apud Malalam pag. 98, non meminit nisi arae ab Augusto erectae. Plura itaque noster apud Timotheum, quem citat, legebat. Sic apud Malalam, p. 98. Malalas, p. 99, Albani et Nervae. Haec quoque sunt apud Malalam, p. 100. Rursus ex Malala, p. 101. Malalas, XXIV. Cod., mendose, lux. Σώλα habet Malalas, p. 101; noster Solatii; uterque mendose pro Syllae. Malalas, vicesima quinta. Malalas, XIV. Hactenus noster Chronographus plerumque Malalam secutus est. Locus valde notabilis ob aestimandam hujus Chronici antiquitatem. Etenim auctor vetus epistolae de ordinibus ecclesiae (S. Hieron. Opp., tom. ult., p. 115) , primus, inquit, in clericis fossariorum ordo est, quem noster tamen ponit secundum. Animadvertit autem Aringius Rom. subt. T. I, p. 60, fossarios hos ecclesiae ministros, dici κοπῶντας a S. Ignatio epist. ad Antioch., et κοπιατὰς a S. Epiphanio in exp. fid. Boldettus in Coemeteriis lib. I, 15, de his Christianis fossariis seu fossoribus docte disserit, exhibetque imaginem in cryptis sacris repertam cum inscriptione DIOGENES. FOSSOR. IN PACE. DEPOSITUS, etc. Porro de varietate ac multitudine minorum ordinum apud varias Ecclesias, legere proderit quae scribit in dissertatione de rebus eccles. copt. Josephus Assemanus Script. Vet. tom. V, part. II, pag. 187. Recole dicta a nobis in praevio monito. Id est, ultra sextum milliarum annorum. A Malala, p. 109, dicitur Lucius Otho. Utrobique mendose pro Salvius Grandem hunc errorem sumit noster ab historicis quos sequitur Malalas, pag. 110. Dele igitur annos, retine menses. Gravis error de imperio Lucii Veri, qui annis IX cum Marco regnavit, illique est praemortuus. Malalas quoque hic multum hallucinatur. Sic et Malalas, quem jam castigavit Chilmealdus, suadens XII pro XXII. Crassissimus error, in quem ipsum labitur Malalas, p. 126. Imo an. XIV. Id est Maximinus. Somnium est. Hic quoque Marcus confingitur. Malalas, Ἀπολλιανός. Intelligatur Licinius. Hoc quoque portentum est. Corrige II, ut est apud Malalam. Sic etiam Malalas. Haec est Chronici clausula, ne forte aliquis mutilum in codice opus existimet. Cessat ergo in Justini junioris anno nono, quem tredecim regnasse scimus. Ergo noster Chronographus Justino adhuc imperante scriptum suum absolvebat.

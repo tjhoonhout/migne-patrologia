@@ -1,17 +1,17 @@
 ---
-id: pl.196.7981
-sigla: pl.196.letters-and-miscellanea
+id: pl.196.7981.la
+work: pl.196.7981
 title: "Letters and miscellanea"
-work: "Letters and miscellanea"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7981.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters and miscellanea
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Epistolae et miscellanea
 EPISTOLAE ET MISCELLANEA.
@@ -119,5 +118,5 @@ Venerabili amico, et merito honorabili Ric. priori de Sancto Victore, G. prior e
 Quia petitiones meas jam pridem curae vestrae delegatas diligenter prosequi studuistis, praesentem caeteris securus adnecto. Precibus igitur meis, ut mos vester permittit, inflectimini, et latorem praesentium fratrem meum M. suscipiat dilectio vestra meo intuitu commendatum, et in quo necesse habuerit ei vestrum astipuletur consilium, ut vobis habeam multipliciores gratiarum actiones. Munusculum, quod vobis ex parte mea porrigendum transmisi, dignanter vestra dilectio suscipiat, et potius mittentis affectum quam missi attendite parvitatem. Valete.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Ursicampus, insigne monasterium ordinis Cisterciensis, anno 1129 fundatum. Guillelmus, ut opinor, canonicus S. Genovefae.

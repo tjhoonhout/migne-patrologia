@@ -1,17 +1,17 @@
 ---
-id: pl.163.2220
-sigla: pl.163.sermons-on-st-james
+id: pl.163.2220.la
+work: pl.163.2220
 title: "Sermons on St. James"
-work: "Sermons on St. James"
 creator: "Uncertain author (Callixtus II?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2220.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Sermons on St. James
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Uncertain author (Callixtus II?)  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Sermones de S. Jacobo
 SERMONES QUATUOR DE SANCTO JACOBO APOSTOLO IN GALLAECIA HABITI.(Editi primum a P. Joanne Mariana S. J., recusi postmodum in Bibliotheca Patrum Lugdunensi, tom. XX, pag. 1278.)
@@ -142,5 +141,5 @@ Et conservavit illi homines misericordiae, invenientes gratiam in oculis omnis c
 Dilectus a Deo et hominibus, cujus memoria in benedictione est. In Moysi persona versiculus iste describitur. Moyses, qui aquosus interpretatur, quia in aqua invenitur, quique a Deo et hominibus diligitur, Christum Dei Filium innuit, qui aquosus fuit, cum per aquam baptismatis et sanguinem suae passionis regnum coelorum fidelibus dedit; quique in aqua invenitur, cum poenitentibus per lacrymarum dulcia flumina gratiam suam largitur. Sic enim per prophetam ipse ait: Quaerite Dominum dum inveniri potest (Isa. LV, 6) . In ipso a mor Dei Patris et hominum habetur. Si Christus a Deo et hominibus diligitur, ergo in ipso per dilectionem homo Deo adunatur, et humana coelestibus conjunguntur. O quam pretiosum est, fratres, atque gloriosum diligere Redemptorem nostrum, quem Deus Pater diligit! Sicut sponsus sponsae in thalamo amore conjungitur, sic amor noster Patris amori in Christo copulatur. Cum enim Christum digno amore diligimus, Deo adunamur. Per peccatum primi hominis a Deo alienati fuimus, sed per dilectionem in Christo ei adunati sumus. Quandiu amor noster est in Christo, tandiu Deus Pater est nobiscum, et nos cum ipso. Providere ergo debemus, juxta Apostolum, bona non solum coram Deo, sed etiam coram omnibus hominibus (Rom. XII, 17) , ut per dilectionem Dei et proximi apud Deum et homines amari mereamur. Jacobus almus a Deo diligitur, quia illum quem Dominus secus mare Galilaeae hodierna die elegit, in polorum sedibus digne pro meritis coronavit. Ab hominibus in hoc mundo etiam ipse diligitur, quia per quatuor mundi climata a cunctis fidelibus amatur, invocatur, colitur et honoratur, et insuper in Gallaecia petitur. Igitur ille piissimus Christi apostolus Jacobus, cujus electionis ac translationis solemnia colimus, in omnibus necessitatibus nostris adjuvare et ad coeleste regnum nos perducere dignetur, praestante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat Deus per infinita saecula saeculorum. Amen.
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Vide Baron. in Martyrol. Rom. Forte ad illam remunerationem se accessurum sperare dicitur, etc. [EDIT]. Id est mendaces. Forte per quatuor climata. Hispanismus; varones, viri fortes. In Vita B. Andreae. Fistula dulce canit, volucrem dum decipit auceps. Forte, Haeresis in ramis, ex l. V Fortunati, Carm. I sequentis; at superiores versus non sunt editi, ne in Moguntina quidem ultima Christ. Broweri Soc. Jesu editione; sed hos B. Martino Dumiensi attribuit. Et distichon prius lib. I, Car. 9, legitur. Chr. Brow. emendat: non perit uva lacu. Virgilianum illud respexit 2 Georg.: Jam canit extremos effectus vinitor antes. Ubi Servius: « Antes, extremi vinearum ordines, aut maceriae, quibus vineta clauduntur. » Al., Hosti. Al., leg.: Vocem evangelicam exspectans. In vulgata: in terram alienigenarum gentium vertransiet. Tertio Kal. Januarii electionis et translationis S. Jacobi Zebedaei festum celebratur.

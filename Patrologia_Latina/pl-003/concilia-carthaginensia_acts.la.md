@@ -1,17 +1,17 @@
 ---
-id: pl.003.3674
-sigla: pl.3.acts
+id: pl.003.3674.la
+work: pl.003.3674
 title: "Acts"
-work: "Acts"
 creator: "Concilia Carthaginensia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1078A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3674.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Concilia Carthaginensia  
 **Series**: PL 3  
 **Columns**: 3–1078A  
-
 [3] {#pl.3.3}
 Acta
 CONCILIA CARTHAGINENSIA.
@@ -1006,11 +1005,11 @@ Quamvis persuasum omnino habeam S. Hieronymum lapsum fuisse quum scripsit eosdem
 Huic Hieronymi opinioni multa repugnare videntur. Primum enim, constat auctoritate concilii Arelatensis, viguisse per multa tempora post Cyprianum doctrinam de rebaptizatione apud Afros. Deinde, istud ipsum probatur etiam ex concilio Carthagine habito apud Gratum episcopum; quod licet constiterit ex episcopis quorum animus abhorrens erat a rebaptizatione, evincit tamen eam doctrinam nondum abolitam fuisse apud Afros, tametsi plerique contra sentirent. Praeterea, concilium Cypriani adhuc aevo Vincentii Lirinensis in auctoritate fuisse constat, probat exemplum Donatistarum, qui, ut ait idem Vincentius, et constat ex gestis collationis Carthaginensis et ex pluribus Augustini locis, illius auctoritate concilii rebaptizare se jactitabant. Denique, nullum novi istius decreti testimonium alibi exstat in tota antiquitate. Quod tamen si fuisset, haud dubie eo usi frequenter essent adversarii Donatistarum. Contra, Augustinus in Epistola XLVIII annotat non inveniri Cyprianum sententiam de rebaptizandis haereticis suam correxisse; quod etiam colligi abunde potest ex cap. VIII, lib. II, contra Gaudentium. Itaque fieri potest ut Hieronymus, cum videret rebaptizationem a Catholicis Afris rejici, fortassis odio adversus Donatistas, putaverit Afros ad antiquam consuetudinem revolutos esse statim post concilium habitum sub Cypriano, quemadmodum Augustinus in lib. III de Baptismo, cap. 2, ait illos ad pristinam consuetudinem rediisse post Agrippinum. [STEPH. BALUZIUS.] ( Nova Collectio. )
 
 
-[3] {#pl.3.3}
+[3] {#pl.3.3.2}
 Etsi quae eo loci colligimus concilia Carthaginensia non eamdem rebaptismatis quaestionem agitaverint, cuncta tamen quasi in unum corpus edenda esse autumavimus, ut pote iisdem fere temporibus, sub eodem summo Pontifice, ab eodem Cypriano, ex iisdem propemodum episcopis habita. [EDD.] Est hoc concilium Carthaginense VII sub Cypriano ut admonet Harduinus, celebratum anno Christi CCLIII; fictitium autem illud putat Pagius ad ann. Chr. 254, n. 5; quem consule.
 
 
-[1013B] {#pl.3.1013b}
+[1013B] {#pl.3.1013b.2}
 Synodica haec Epistola. Hujus epistolae mentio extat apud sanctum Augustinum in libro de Gestis Pelagii, cap. 11, et in libro quarto contra duas Epistolas Pelagianorum, cap. 8, et in sermone 294 novae editionis. Meminit ejusdem etiam Hieronymus in Calce Dialogorum adversus Pelagianos. Vide librum Georgii Cassandri adversus Anabaptistas. [BALUZ.]
 Numero LXVI. Videsis quod ante annotatum est ad Concil. II, p. 109. [ROUTH.]
 Fido. Pamelius ait non potuissese reperire quo in loco Fidus fuerit episcopus, verisimile tamen esse fuisse vicinum Therapii, qui in synodo sancti Cypriani cognominatur a Bulla. (Vid. supra Concill. VII. p. 103) Morellius putavit fuisse tantum presbyterum. [BALUZ.]--Ait Pearsonius in Annal.: « Dum illi in concilio erant. allatae sunt a Fido episcopo, ut videtur, scriptae litterae, » ad an. 253, sect. IX. [ROUTH.]
@@ -1032,7 +1031,7 @@ Nulla infirmitate urgente ac necessitate cogente. Significari hoc loco Anglicus 
 Baptizari non oportere. De Baptismo infantium vide Josephum Vicecomitem, lib. II, cap. 1, de antiquis Baptismi Ritibus, et scripta Anglicana Buceri pag. 655, 667, 781. Vide etiam tractatum Florentii Conrii de Statu parvulorum sine Baptismo decedentium. [BALUZ.] Sic Lam. Bod. 1, 2. Ebor. NC. 1, 2. Ver. Benev. Victore quodam Impr. nup. Consilio objurgare Therapium collegam nostrum decrevimus NC. 2.
 
 
-[1015B] {#pl.3.1015b}
+[1015B] {#pl.3.1015b.2}
 II.-- Quantum vero ad causam infantium pertinet. Locus insignis de Baptismo parvulorum contra Anabaptis tas. cujus meminit etiam tom II, lib. de Lapsis. Eumdem agnoscunt D. Cyrillus Hierosolymitanus Catechesi mistag. I. Greg Naz. Orat. II, in sanctum Lavacrum: Chrys. hom. ad Neophytos, hom. IX, in Gen. et in Psal. XIV, ac Ambros. in Lucam. Eumdem D. Aug. ab universa Ecclesia observatum fuisse testatur frequenter, praesertim autem Ep. 28, jam dicta et lib. III, de peccat. Merit. et remiss., c. 6, 7, 8, 9, ubi totam fere hanc citat epistolam, quomodo etiam lib. IV, contra duas epistolas Pelag., c. 8. et lib. II, contra Julian, c. 3. Confirmat eumdem Baptismum hac sententia Cypriani et Collegarum D. Hieron., sub finem lib. III, dialog. contra Pelagianos. Immo Concil. Milevit. can. 2, anathemate eum damnat, qui negat baptizandos parvulos recentes ab uteris matrum. Ante vero D. Cyprianum ejusdem mentionem disertis verbis reperire est, apud Originem in Levit. hom. 8, in Luc. et in Epist. ad Rom., cap. 6; Tertullianum lib. de Anima, Irenaeum contra Haer. lib. II, cap. 39; Justinum mart. quaest. 56. Clementem Romanum lib. VI, Constitut. Apost., cap. 11, et Dionys. Areop. ult. cap. Eccles. Hierarchiae. Qui Dion. ad traditionem Apostolorum eum refert, ad quam eumdem etiam refert Orig. in Epist. ad Rom. et D. Aug. lib. X, de Gen. ad litt., c. 23; et lib. IX, de Bapt. contra Donat. c. 24.[PAMEL.]
 
 
@@ -1344,7 +1343,7 @@ Libertatis et potestatis suae arbitrium proprium. Hoc est, ut ait Marshallus, qu
 Caecilius a Bilta. Hunc eumdem esse atque Caecilium illum, ad quem mittit Tractatum suum de Coena Domini Cyprianus, judicat Ceillier. in Histoire générale des Auteurs sacrés et ecclés., vol. III, c. 31, § 7, p. 570. [ROUTH.]
 
 
-[1055B] {#pl.3.1055b}
+[1055B] {#pl.3.1055b.2}
 Exorcizat. In codd. Veronensi et Fox. exorcidiat, quod ex vitiosa pronuntiatione venit, cizat ut cidjat, unde alii, cidiat. [RIGALTIUS.]--Ita in Commodiani Instruct., numero 37 ad p. 230, ed. Davis, titulus est, Qui judaeidiant fanatici pro judaizant, ubi hic Cypriani locus cum Commodiano confertur. [ROUTH.]
 
 
@@ -1445,7 +1444,7 @@ Libosus a Vaga. In Veronensi Confess. et Mart. in novis areis positus Libosus a 
 Lucius a Thebeste. In Ver. Confess. et Mart. in Fausti positus Leucius a Theueste. [RIGALT.]
 
 
-[1065C] {#pl.3.1065c}
+[1065C] {#pl.3.1065c.2}
 Ab Amaccora. Nescio quomodo accidit, ut ita scriberem ( ab Amaccora) ut patet ex iis quae a me annotata sunt in notis ad collationem Carthaginensem inter Catholicos et Donatistas, pag. 236. Cum autem propterea editionem meam istius collationis consulerem, forte evenit ut inciderem in paginam 122, ubi monui virum summe doctum et mihi numquam sine laude nominandum Jacobum Sirmondum erravisse cum scripsit illam factam esse altero anno post consulatum Varanis, eo in primis argumento quod ex Augustino colligatur peractum esse jejunium Pentecostes, paulo ante collationem. Cum haec mea observatio certa sit et nihil ad eam destruendam afferri possit, miror R. P. Joannem Harduinum virum multae lectionis et eruditionis, insinuare voluisse in tomo primo editionis suae Conciliorum, pag. 1048, standum esse opinioni Sirmondi. Quod ideo istic annoto, ne quis deinceps in hoc fallatur. Utinam Harduinus voluisset sequi editionem meam gestorum, quae certe, absit verbo invidia, multo melior est ea quam ille dedit. [BALUZ.]
 
 
@@ -1454,7 +1453,7 @@ Et ego ipse secutus. Addidit Baluzius pronomen ego, forsitan ex scriptis suis, e
 Privatus fons noster est. Notanda est, ait Anglicus interpres, vetustissima accommodatio libri Canticorum ad Christum et Ecclesiam. [ROUTH.]
 
 
-[1066C] {#pl.3.1066c}
+[1066C] {#pl.3.1066c.2}
 Leptiminus. Λέπτις μικρά Ptolem. Urbs Bysacenae, cum Leptis Magna ad Tripolitanam pertineat. A Carthagine secundum Antoninum 106. M. P. distat. De hac mentio habetur in collat. Carthagin. et Notit. Afric. [FELL.]
 Non unum. Non duo Augustinus habet. [ROUTH.]
 Pejores quam ethnicos. Confer Suffrag. Saturnini a Thucca, seu LII. ad pag. 102. [ROUTH.]
@@ -1478,7 +1477,7 @@ Jader. Editionem Erasmianam, in qua primum omnium Acta hujus synodi comparuerant
 Paulus. Vox Confessor nomini huic, et duobus, quae proxime sequuntur, praemissa est in editionibus ante Baluzium. [ROUTH.]
 
 
-[1068C] {#pl.3.1068c}
+[1068C] {#pl.3.1068c.2}
 Ab Obba. Bobba. Urbs Mauritaniae. Obba dicta in Not. Afric. et collat. Carthag., sed codices plurimi habent Bobba, cui nomenclaturae favet Plinius, qui in Mauritania a Lixa 40 M. P. in Mediterraneo Augusti coloniam Bobbam collocat. [FELL.]
 Et ipsum tenemus et exercemus. Antea legebatur tenemus et exercemus. Sed tenemus et non exstat in codice Seguieriano neque in aliis veteribus. Anonymus in libro de Rebaptismate, p. 354, baptismate quod interim exercebat. [BALUZIUS.]--Cum Baluzius sine idonea, opinor, causa, hoc eliminasset, revocandum esse censui, quod in editis et in Augustini quoque nonnullis editionibus retentum esset. [ROUTH.]
 
@@ -1491,7 +1490,7 @@ Zama. Urbs Numidiae. Azama Ptolem. A Strabone, Plinio, aliisque memorata. Hic lo
 Irenaeus. Is in libris quos memoravi, confessor audit.[ROUTH.]
 
 
-[1069C] {#pl.3.1069c}
+[1069C] {#pl.3.1069c.2}
 Haeresis major est. Hoc est, major quam Ecclesia. Augustinus: Respondetur. Hoc modo dici potest, si ideo avarum Ecclesia non baptizat, quod dicatur jam baptizatus esse, avaritia major est. Hoc autem falsum est: ita ergo et illud. Lib. VII contra Donatist. ubi supra. An vero allato argumento satisfaciat, hoc responsum, viderit vir sanctus. [ROUTH.]
 Faustus. Is quoque confessor appellatur in editt. ante Benedictinam secutis Erasmum qui primus haec Acta addidit. [ROUTH.]
 Therapius. Hic et pater alter post eum confessores in iisdem edd. vocantur. [ROUTH.]
@@ -1505,7 +1504,7 @@ Ecclesia non est. Ut in superiori suffragio. Quapropter voculam una post Ecclesi
 Verulus. Martyr de schismaticis Verulus (sic Felli aliorumque edd.). Eo, ut videtur, loquendi genere positum, quo dicitur Ep. XLII, Repostus de extorribus; Verulus scil. martyrio nobilis, licet olim schismaticus, supra annotatum elogia haec omnia in plerisque exemplaribus omitti. [FELLUS.]--At potest fieri ut verba de schismaticis non nisi suffragii index marginalis fuerit. [ROUTH.]
 
 
-[1070C] {#pl.3.1070c}
+[1070C] {#pl.3.1070c.2}
 Multo magis schismaticus, etc. Ita respondet Augustinus: Jam ostendimus eos habere, quia non amittunt cum recedunt; non enim recipiunt cum redeunt. Probatio est ex ipsorum Africanorum praxi, dum non rebaptizabant redeuntes ab haeresi, qui in Ecclesia fuissent prius baptizati. [ROUTH.]
 
 
@@ -1553,9 +1552,9 @@ Caeterum cl. Marshallus, Cypriani interpres, qui de septimo hoc Cyprianico conci
 Epistola quae ad Jubaianum. Graeci pro epistola ad Jubaianum, illam ad Januarium supposuere, et tamquam canonem concilii hujus, eam totam inserebant suis codicibus. Ita dicunt, synodum hanc πασῶν τῶν συνόδων προγενεστέραν, et celebratam ἐπὶ Δεκίου βασιλέως, porro Novatum presbyterum Romanum, Novatianae haeresi originem atque nomen dedisse. Ita errorem errori cumulant, inter alios, Balsamon et Zonaras; et solemne est Orientalibus fere universis, in rebus Occidentalium perpetuo hallucinari. [FELL.]--De nomine quidem haeresiarchae Romani, nam Novatum presbyterum Carthaginensem Graeci haud cogitabant, utrum fuerit Novatus, an potius Novatianus, dictum supra est ad S. Cornelii epistolas, p. 19. Caeterum epistola illa ad Januarium ad Concil V Carthaginiense pertinet, quae, cum nomine concilii scripta fuerit, a me supra allata est. [ROUTH.]
 
 
-[1077B] {#pl.3.1077b}
+[1077B] {#pl.3.1077b.2}
 Adversarios Christi. Addidit particulam et atque adversarios ex suis fortasse sumptam codicibus Baluzius, sed caeteras editiones, Augustinum, Graecamque Interpretationem, hic quidem magis sequendas esse duxi. [ROUTH.]
 
 
-[1078A] {#pl.3.1078a}
+[1078A] {#pl.3.1078a.2}
 Christiani. Zonarae Scholium ad Graecam Concilii Interpretationem: Αὗται μὲν οὖν αἱ γνῶμαι τῶν ἐν τῆ συνόδω ταύτη συνελθόντων πατέρων τῶ μεγάλω Κυπριανῶ· ἀλλ οὔτε ἐπὶ τοῖς αἱρετικοῖς ἐκράτησαν πᾶσιν, οὔτε ἐπὶ τοῖς σχισματικοῖς. ἡ γὰρ δευτέρα οἰκουμενικὴ σύνοδος, (Augustini plenarium illud, ut videtur, totius orbis concilium. ) ὡς ἤδη εἴρηται, ὑπεξεῖλε τινας τῶν αἱρετικῶν, καὶ ἄνευ βαπτίσματος δέχεσθαι τούτους θεσπίσασα, χριομένους μόνον τῶ θείω μύρω, καὶ ἀναθεματίζοντας τὴν οἰκείαν αἵρεσιν ἕκαστον, καὶ πάσας ἁπλῶς. καὶ διὰ τοῦτο οὐδὲ ἐξηγήθησαν αἱ γνῶμαι αὗται, ὡς μὴ ἀναγκαῖαι, οἷα μηδὲν ἐνεργοῦσαι, ἀλλὰ κατὰ σύνοψιν ἐγράφησαν. The Latin and Greek versions of the following text are printed in parallel in Migne. Ex editione GL. Parisiensi in-fol. an. 1618, curante Frontone Ducaeo S. J. Errat hic Zonaras. Novatianus. The Latin and Greek versions of the following letter are printed in parallel in Migne. Jubaianum. At in edit. Pamel. et Rig. inscribitur ad Januarium et caeteros episcopos Numidas de baptizandis haereticis. [LABBE.] Ethtnicos. Absunt haec et nonnulla alia a graeco contextu ad quem exacta fuit Latina versio a Gentiano Herveto.[LABBE.] Schismaticos. Non. Forte Νουβάτος. Lege Ἐπεὶ πᾶσαι. Lege Ἀπὸ Κίρτης. Lege Τῶν ἐν τῆ. Forte pro Σεγερμέων. In graeco lege Μακομάδων. Al. προκαθηδρασθημεν. Lege Καρπῶν. Ex Ms. Reg. et ex Beveregii editione hunc titulum supplevimus, qui deerat. Et Ε ἰ αἱρετικοὶ. Lege Οὐτικῆς. Lege Οββας. Al. Θουνέσης. Lege Αὐμνιος. Sic etiam mss. et Bevereg. sed interrogandi nota addenda est, aut legendum οὐ δύναται. Lege Νατάλιος.

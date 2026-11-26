@@ -1,17 +1,17 @@
 ---
-id: pl.188.297
-sigla: pl.188.institution-of-the-cistercian-order-of-saint-michael-in-port
+id: pl.188.297.la
+work: pl.188.297
 title: "Institution of the Cistercian Order of Saint Michael in Portugal"
-work: "Institution of the Cistercian Order of Saint Michael in Portugal"
 creator: "Alphonsus I Portugaliae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/297.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Institution of the Cistercian Order of Saint Michael in Portugal
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Alphonsus I Portugaliae  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Institutio ordinis Cisterciensis S. Michaelis in Lusitania
 APPENDIX AD JOANNEM CIRITAM.
@@ -70,5 +69,5 @@ II Privilegium Alphonsi Lusitaniae regis monasterio S. Joannis concessum post fu
 In nomine sanctae et individuae Trinitatis, Patris, Filii et Spiritus sancti. Ego Alphonsus, Portugallensium princeps victoriosissimus, comitis Henrici et reginae Theresiae filius, magni quoque Alphonsi imperatoris Hispaniarum nepos, notum facio praesentibus et futuris, quod rex Albucazan, rex de Badalhonce 1 , venit cum sua gente destruere nostras terras et circumdedit Trancosum, et multa alia castella de mea terra depopulavit, et levavit captivos 2 homines, mulieres, parvulos, jumenta et multos ganatos 3 , et fecit multum roxum 4 , et reliquit destructam totam terram, per ubi 5 ego congregavi meos homines et fui per ubi erant fratres Sancti Joannis de Barosa, et inveni eos quod vivebant in multa sanctitate, et quia cognovi Dominum cum illis, levavi 6 de ibi priorem Aldebertum ut rogaret pro me et pro mea hoste 7 , et diceret missas, et ipse adjuvavit me in praelio sic bene, quod cum oraret, ego vincebam. Et uno die reliqui mea hoste et fui sine illo rixare cum Mauris, in qua rixi perdidi unam crucem quam levavi 8 de monasterio et multos milites propter 9 qui rixavi sine oratione boni viri. Ergo igitur praedictus princeps, cum intellexi, virtutem et bonum socorsum 10 , quod mihi dederunt suae orationes: pro servitio Dei et remedio animae meae et parentum meorum de monasterio Sancti Joannis et fratribus, qui in eo Deo servierint, Casalia Reguenga, quae habeo apres 11 Trancosum, ut sit illis in victua et vestitum, cum omnibus suis pertinentiis, ingressibus et regressibus. Si vero aliquis tam de nostris quam de extraneis hoc pactum irrumpere tentaverit, in primis sit maledictus et cum Juda traditore in inferno damnatus. Facta charta mense Junio, aera 1160. Ego praefatus princeps hanc chartam quam fieri jussi, propriis manibus roboro et mea auctoritate confirmo.
 
 
-[188] {#pl.188.188}
+[188] {#pl.188.188.2}
 Pax Julia, Hispanice Badajoz. Redegit in captivitatem. Pecora. Damnum intulit. Qua de causa. Duxi mecum. Exercitu Tuli. Eo quod. Auxilium. Prope.

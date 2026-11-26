@@ -1,17 +1,17 @@
 ---
-id: pl.188.2540
-sigla: pl.188.letters-to-adrian-iv
+id: pl.188.2540.la
+work: pl.188.2540
 title: "Letters to Adrian IV"
-work: "Letters to Adrian IV"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1644A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2540.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Letters to Adrian IV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Various authors  
 **Series**: PL 188  
 **Columns**: 188–1644A  
-
 [188] {#pl.188.188}
 Epistolae ad Adrianum IV
 VARIORUM AD ADRIANUM IV EPISTOLAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.131.4339
-sigla: pl.131.order-of-things
+id: pl.131.4339.la
+work: pl.131.4339
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131–1188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4339.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: The Editors  
 **Series**: PL 131  
 **Columns**: 131–1188  
-
 [131] {#pl.131.131}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

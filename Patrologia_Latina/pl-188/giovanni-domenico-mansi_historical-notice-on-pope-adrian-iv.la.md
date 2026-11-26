@@ -1,17 +1,17 @@
 ---
-id: pl.188.6691
-sigla: pl.188.historical-notice-on-pope-adrian-iv
+id: pl.188.6691.la
+work: pl.188.6691
 title: "Historical notice on Pope Adrian IV"
-work: "Historical notice on Pope Adrian IV"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1350C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6691.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Historical notice on Pope Adrian IV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 188  
 **Columns**: 188–1350C  
-
 [188] {#pl.188.188}
 Notitia historica
 NOTITIA HISTORICA(MANSI, Concil., XXI, 785)

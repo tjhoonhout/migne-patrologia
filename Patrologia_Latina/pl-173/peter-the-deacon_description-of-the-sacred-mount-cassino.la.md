@@ -1,17 +1,17 @@
 ---
-id: pl.173.7629
-sigla: pl.173.description-of-the-sacred-mount-cassino
+id: pl.173.7629.la
+work: pl.173.7629
 title: "Description of the Sacred Mount Cassino"
-work: "Description of the Sacred Mount Cassino"
 creator: "Peter the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7629.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Description of the Sacred Mount Cassino
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Peter the Deacon  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Descriptio sacri Casini montis
 DESCRIPTIO SACRI CASINI MONTIS.(MABILL. Annal. Bened., t. II.)

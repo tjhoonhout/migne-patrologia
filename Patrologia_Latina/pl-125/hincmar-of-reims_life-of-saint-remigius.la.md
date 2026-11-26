@@ -1,17 +1,17 @@
 ---
-id: pl.125.5813
-sigla: pl.125.life-of-saint-remigius
+id: pl.125.5813.la
+work: pl.125.5813
 title: "Life of Saint Remigius"
-work: "Life of Saint Remigius"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5813.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Life of Saint Remigius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Vita S. Remigii
 XXI. VITA SANCTI REMIGII RHEMORUM ARCHIEPISCOPI, Scripta ab HINCMARO, aeque Rhemensi archiepiscopo. (Apud Surium, Acta Sanctorum, 13 Januarii.)
@@ -383,5 +382,5 @@ LXXXVII. In ecclesia quoque beatae Dei Genitricis, ubi venerabile Patris hujus s
 LXXXVIII. Fuit autem Rhemis in praefata Dei Genitricis ecclesia corpus illud sacratissimum beatissimi patroni nostri Remigii, dum praememoratus antistes dominus Fulco praesulatus fungitur officio, scilicet usque ad episcopatum venerabilis Herivei archiepiscopi, qui cessante. Normannorum persecutione, per solam Dei clementiam pace recuperata, munus idem supernum propria sepulturae ipsius referre decrevit intra moenia: quod dum convocatis quibusdam regni proceribus agere maturaret, accumulare dominus ejus non distulit clarificationem suorum repetentis ossium sedem. Contigit enim, dum magna populi confluentis stiparetur caterva postquam sunt urbe egressi, quidam claudus et ariditate nervorum poplitumque contractus, Abraham nomine, qui scabellulis haerens per terram se tantummodo trahebat, ut poterat, ubi secus urbem veniens iter ad sancti basilicam inchoasset intendere, divina tactus potentia, compagum duritia resoluta, coepit ad salutis extendi remedia. Quem sospitate recepta pluribus vidimus annis incolumen erectum, gradientem, collataque sibi prosperitate gaudentem. In eo vero loco, ubi hoc salutis accidit donum, posita deinceps exstat columna, cruce praefixa glorificationis hujus continens monimenta. Sed et tam prius creberrime, quam postea, clarissimis saepe multiplicibusque miraculis ejus sepulcri decoratur ecclesia, quae nequaquam litteris habentur comprehensa: sunt namque multimoda.
 
 
-[125] {#pl.125.125}
+[125] {#pl.125.125.2}
 Carolum Martellum dicit. Vide Flodoard. cap. 10, lib. I, histor. Rhemens. Vide Flodoard, ibid. Quod ad aetatem pertinet S. Remigii accidisse interdum cognoscitur, ut ob eminentissimam virtutem atque scientiam alicujus (quemadmodum in S. Joanne Chrysostomo accidisse videmus, qui nisi fuga sibi consulere potuit, ne ejusdem aetatis episcopus ordinaretur) de minori aetate minime ratio haberetur. Ita legendum videtur: nam dictio erat obliterata. Erroris hic Hincmarus a Baron. tom. VI Annal. arguitur, quod pro Benedicto puellae patre homine praedivite in provincia, hanc de S. Bened. historia contexuerit, probatque id ex testam. S. Remig. quod apud Briss. habetur, et apud Flod. in hist. Rhem. lib. V, c. 18: vide Bar. an. 507. Vide lib. I Pauli Aemilii de Gestis Francorum. Flod. lib. I, c. 13, hist. Rhemens. Vide Aimon. de Reb. gest. Franc. lib. I, c. 13; Gregor. Turon. de Gest. Franc. lib. II, c. 28, 29. Anno 499. Vid. Greg. Tur. de Gest. Franc. lib. II. c. 30. Flodoard. ibid. Moritur quo autem anno et quanto tempore sederit, vide Baron. an. 511 ubi erroris arguit Hincmarum, quod septuaginta quatuor annos episcopatus S. Remigii constituat, eumque convincit ex Actis concilii Arvernensis, quod celebratum est anno 541, ubi nono loco subscriptus recensetur Flavius Rhemensis episcopus, quem adhuc antecessit Romanus primus sancti Remigii successor. Vide Greg. Turon. de Glor. confess., c. 79; Bar., an. 565. Contigisse hoc tempore Hincmari praesulis Vitae hujus scriptoris refert. Flod. loc. cit.

@@ -1,17 +1,17 @@
 ---
-id: pl.162.472
-sigla: pl.162.epistle
+id: pl.162.472.la
+work: pl.162.472
 title: "Epistle"
-work: "Epistle"
 creator: "Anselm of Laon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/472.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Anselm of Laon  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Epistola
 ANSELMI LAUDUNENSIS EPISTOLA AD H. ABBATEM S. LAURENTII LEODIENSIS.(Opp. Guiberti de Novigento, edit. d' Achery, p. 642.)
@@ -91,5 +90,5 @@ AUGUSTINUS 3 . « Isaias propheta apertius Mariam sanctam designat dicens: Exiet
 Jugum enim meum suave est, et onus meum leve (Matth. XI, 20) . Est onus quod portantem portat, et levigat, id est onus leve Evangelium, et jugum Christi suave conversis ad Christum. Qui prius non poterat portare praecepta legis, postea levia habet praecepta Evangelii per cooperantem gratiam. Qui primum non poterat implere non occides, postea leve habet pro fratribus animam ponere; et sic de reliquis. Sic cum jumento imponitur onus grave, et refugit quasi importabile, adducitur quadriga volubilis, id est Evangelium discurrens per totum mundum, et onus quod quasi grave refugiebat primum, postea sine labore trahit duplicatum. Sic avicula quae implumis, et sine alis seipsam non potest portare, pondere plumarum et alarum addito, avolat sine labore. Sic et panis durus, qui per se non potest transire, adjectione lactis, vel alterius liquoris, colabilis sit, in gutture.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Heribrandum. Vide notitiam in Anselmum, supra, col. 1183. Lib. De liber arb. et grat., c. 21. Serm. 3 de temp. sub fin.

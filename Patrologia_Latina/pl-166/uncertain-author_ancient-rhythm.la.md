@@ -1,17 +1,17 @@
 ---
-id: pl.166.1887
-sigla: pl.166.ancient-rhythm
+id: pl.166.1887.la
+work: pl.166.1887
 title: "Ancient rhythm"
-work: "Ancient rhythm"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1047A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1887.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Ancient rhythm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166–1047A  
-
 [166] {#pl.166.166}
 Rhythmus antiquus
 RHYTHMUS ANTIQUUS Ex ms. Jacobi Sirmundi Soc. Jesu

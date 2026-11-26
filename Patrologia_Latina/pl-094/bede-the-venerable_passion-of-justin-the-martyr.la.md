@@ -1,17 +1,17 @@
 ---
-id: pl.094.3042
-sigla: pl.94.passion-of-justin-the-martyr
+id: pl.094.3042.la
+work: pl.094.3042
 title: "Passion of Justin the Martyr"
-work: "Passion of Justin the Martyr"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3042.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Passion of Justin the Martyr
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 94  
 **Columns**: 94  
-
 [94] {#pl.94.94}
 Passio Justini martyris
 PASSIO SANCTI JUSTINI MARTYRIS.

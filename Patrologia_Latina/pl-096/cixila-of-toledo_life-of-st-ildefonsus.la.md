@@ -1,17 +1,17 @@
 ---
-id: pl.096.3606
-sigla: pl.96.life-of-st-ildefonsus
+id: pl.096.3606.la
+work: pl.096.3606
 title: "Life of St. Ildefonsus"
-work: "Life of St. Ildefonsus"
 creator: "Cixila of Toledo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3606.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Life of St. Ildefonsus
@@ -19,37 +19,36 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Cixila of Toledo  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Vita S. Hildefonsi
 INCIPIT VITA S. HILDEFONSI TOLETANAE SEDIS METROPOLITANI EPISCOPI A Cixilano ejusdem urbis episcopo edita.
 1. Ecce dapes 2 melliflui illius domini Hildefonsi, quas de paradiso Dei rapiens, et per totam Hesperiam dispergens, inediam nostram ingenti satiavit eloquio. Non impar meritis sanctissimi illius domini Isidori, de cujus fonte adhuc clientulus purissimos latices bibit; nam directus a sancto ac venerabili papa Eugenio, Toletanae sedis metropolitano episcopo ad supradictum doctorem Spalensem metropolitanum episcopum, cum sibi jam sciolus videbatur, adeo ab eo tentus, et 3 elimatus est, et, ut ferunt, temporali ferro 4 constrictus, ut si quid scientiae deerat, plenius instructus ad poedagogum suum domnum Eugenium remeans, non post multos dies adhuc diaconii officium peragens, in ecclesia sanctorum Cosmae et Damiani, quae sita est in suburbio Toletano, abba praeficeretur. Ubi statim in officio clarens, duas missas in laudem ipsorum 5 dominorum suorum, quas in festivitate sua psallerent, miro modulationis modo perfecit, quas missas, 6 infra 7 annotatas invenietis.
 
 
-[0044C] {#pl.96.0044c}
+[44C] {#pl.96.44c}
 2. Deinde post multum tempus decedente domno Eugenio in sede sua episcopus praeficitur: cujus statim virtus enucleata 8 clarens in sede 9 Romulea refulsit, et veluti facula ardens, omnem suam Spaniam perlustravit; cujus doctrina usque hodie fulget 10 Ecclesia 11 ut sol et luna; 12 cujus memoria in benedictione odoris et in compositione incensi habetur. Qui ab ipsis cunabulis, et ab ineunte aetate eunuchus permanens, magnum in se Domino habitaculum praeparavit; qui non 13 manubrio materiali, sed divino secatus est gladio; nec ingenio ferramentorum resecavit libidinem, sed munere coelesti 14 in se promeruit sanctitatem. Qui subito, dono superno 15 afflatus, his tantis talibusque praedecessoribus suis aequiter 16 clarens, quod illis clausum fuerat, isti reseratum est.
 
 
-[0045A] {#pl.96.0045a}
+[45A] {#pl.96.45a}
 3. Sic enim habitator suus Spiritus sanctus egit, ut quod iste celabat intus, ille patefaceret foris 17 , ut utrobique apparatus adjutor fortissimus occurreret, ut isti ordinaret 18 quid in laudes virginum panderet 19 , illi revelaret quid aliquid mirum in athletam ostenderet, 20 unde fidei ejus meritum coram hominibus declararet, et laborantem in agone spirituali 21 de donariis suis non evacuaret. Sic enim egit, ut quod per tot annos populis desiderantibus necdum ostensum fuerat illis 22 , isti patefaceret primum, et reliquias sanctae ac Deo dicatae virginis et 23 confessoris suae Leocadiae, 24 adveniente in sede regia, sua festivitate omnibus astantibus praesentasset, et ante sepulcrum ejus genibus provolutus, 25 tumulus in quo 26 sanctum ejus corpusculum usque hodie humatum est, 27 exsiliret, et operculum quod vix triginta juvenes movere possunt, non humanis manibus, sed angelicis elevatum, velum quod sanctae 28 virginis membra tegebat, 29 vivens foris submitteret, et veluti manibus hominum extensum conspectui ejus virgo pulcherrima obsequens adventaret, clamantibus episcopis, principibus, presbyteris ac diaconibus, clero, atque omni populo: Deo gratias in coelo, Deo gratias in terra, nemine tacente. 30 Ipsa vero manibus statim complexans et astringens talia fertur depromere vota, vociferans cum omni populo, et clamans: Deo gratias, vivit domina mea per vitam Hildefonsi, et ipsum 31 retexens clerus vehementer psallebat 32 alleluia, et canticum quod ipse dominus Hildefonsus 33 nuper fecerat: Speciosa facta est, alleluia 34 ; et odor tuus velut balsamum non mistum, et alia quae in ipsa missa quae subter est adnotata, in laude ejus deprompserat.
 
 
-[0046A] {#pl.96.0046a}
+[46A] {#pl.96.46a}
 4. Clamabat inter voces populi velut mugiens, ut aliquod incisorium deferrent, unde quod manibus tenebat praecideret, et nemo illi 35 accurrebat, quia populus vastis 36 ictibus rictibusque frendebat. Nam et sancta virgo quod voluntate submiserat 37 , ut desideria crescerent, 38 violenta retrahebat. Sed princeps quondam Reccesvinthus, qui ejus tempore erat, gloria et 39 ferocitate terrena deposita ( 40 qui eum ob iniquitates suas increpatas superbo oculo intuebatur), cultrum modicum, quem in theca tenebat cum lacrymis offerebat, et collo submisso 41 , supplicibus manibus a throno suo extentis, ut eum illi deferrent 42 instantius deprecabatur, postulans ut indignum non judicaret sua cum lacrymis offerentem. Quem ille apprehendens, quod manu laeva jam modicum tenebat, dextra praecidit, et cultrum ipsum una cum eisdem Reliquiis in 43 thecis argenteis collocavit; indignum judicans, ut qui sancta praeciderat, polluta 44 ultra tangeret, sed coram requirenti munus, quantum valebat 45 , vicario jure praecepit impendi. His peractis, quia longum est ista omnia enodari, cuncta quae 46 usui pertinebant sanctae catholicae Ecclesiae, in Dei laudibus usquequaque completa sunt.
 
 
-[0046B] {#pl.96.0046b}
+[46B] {#pl.96.46b}
 5. His 47 excursis, alia adhuc miracula Spiritus sanctus per eum in ipso Dominico adventu non post multos dies peregit. Sed quia omnia longa sunt recenseri, quae ejus temporibus in Toletana urbe domnus Urbanus et domnus Evantius per eum facta narrabant, vel ex multis pauca progrediamur 48 , quia qui mecum hoc audierunt, cum haec legerint, dolebunt praetermisisse me tam multa et magna, quae utique mecum sciunt.
 6. Superveniente vero 49 die sanctae et semper virginis Mariae 50 , ante tres dies litanias peregit, et missam superscriptam, quae in ejus laude decantaretur, perfecit, quae est septima. At ubi ventum est in ejus sanctam solemnitatem, supradictus rex minus de timore Dei sollicitus, et de suis iniquitatibus male conscius, ad audienda solemnia regati de more paratus accessit. Nam 51 servus Dei Hildefonsus majori adhuc munere fretus, 52 dum diem Dominae suae, cui Deo praesule serviebat, ovans susciperet, et in laudem Genitricis Dei hoc quod supra praenotavimus summo cum cordis affectu narmoniae modulatione composita 53 musica appareret, et libellum Virginitatis more Synonymiae testimoniis Veteris ac Novi Testamenti plenum compte ederet, et 54 digna facundia magnificentiam jam praefatae Dominae suae 55 exornaret, dum ante horas matutinas solito more ad obsequia 56 Dei peragenda consurgeret, 57 ut vigilias suas Domino consecraret, diaconus vel subdiaconus, atque clerus, ante eum cum 58 faculis praecedentes, subito ostia atrii aperientes, et ecclesiam intrantes, atque in 59 splendore coelesti oculos defigentes, lumen quod ferre non valuerunt cum tremore 60 fugientes, lampades quas manibus tenebant reliquerunt, et sua vestigia per quae venerant adeuntes, prope mortui reversi sunt ad sodales. Sollicite omnis congregatio requirens 61 quid Dei servus ageret, cum angelicis choris 62 viderunt: quod tam subito 63 expaverunt custodes, ut terga ab ostio ecclesiae dantes, reverterentur ad proprias sedes.
 
 
-[0047A] {#pl.96.0047a}
+[47A] {#pl.96.47a}
 7. At ille sibi bene conscius ante altare sanctae Virginis procidens reperit in cathedra 64 eburnea ipsam Dominam sedentem, ubi solitus erat episcopus 65 sedere et populum salutare (quam cathedram nullus episcopus adire tentavit, nisi postea domnus Sisibertus, qui statim sedem 66 ipsam perdens, exsilio relegatus est). Et elevatis oculis suis suspexit in circuitu ejus, et vidit omnem absidem ecclesiae repletam Virginum turmis de 67 canticis David admodulata suavitate aliquid decantantes. Aspiciensque in eam (ut ipse sibi bene 68 conciis et bene charissimis referebat) sic eum allocuta est voce: « Propera in occursum, serve Dei 69 charissime, accipe munusculum de manu mea, quod de thesauro Filii mei tibi attuli; sic enim tibi opus est, ut benedictione tegminis quae tibi 70 delata est, 71 in meo tantum die utaris; et quia 72 oculis fidei fixis in meo semper servitio permansisti, et 73 in laudem meam diffusa in labiis tuis gratia tam dulciter in 74 cordibus fidelium depinxisti, et vestimentis 75 gloriae jam in hac vita orneris, et in futuro in promptuariis meis cum aliis servis Filii mei 76 laeteris. »
 
 
-[0048A] {#pl.96.0048a}
+[48A] {#pl.96.48a}
 8. Et haec dicens ab oculis ejus una cum virginibus et luce qua venerat remeavit. Remansit Dei servus in tantum 77 sollicitus de adipiscenda gloria, quantum 78 perspicuus 79 de sibi donata palma victoriae 80 .
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 [Nos secuti sumus Editionem Florezii ab ipso collatam cum plurimis Editionibus, et Codicibus ms. quos ita citabimus, ut A. denotet Editionem Aguirrianam; Ae. Codicem Aemilianensem, medio saeculo XI conscriptum, atque ex monasterio sancti Aemiliani de la Cogulla ad Scurialense translatum; S. Surianam Editionem; T. Toletanum Codicem: Ta. Tamaii lectionem apud Bollandianos.] Ae., mellifluae. Deest et in A. A., tempore aliquo. A. et Ta., divorum. Deest infra in A. A., notatas habemus. T., Ta. et Mabillonius, cluens; A., lucens. Romuleam vocat sedem Toletanam eo quod esset in urbe regia Toleto. In A. deest Ecclesia. Ta. legunt ut sole luna. Ita Ta. Ae. habet, cujus benedictione. T. vero, cujus memoriae benedictione. Ae., manubrio manuum. Ta., manubio, vel manu. A., manubrio materiali manus. Deest in se in A. et Ta. Ae., afflatis. A., aequaliter. A., et utrobique adoperatus. Haec tota periodus non legitur in Ta. A., quod in laudes. Ae., laudis. A. et T., illis revelaret quod. A., unum. Deest in A. de. T., iste. Deest in A. confessoris. A., Adveniente rege in sede regia sepulcrum, etc. Mab., forte, tumulo. A., sanctissimum. A., ut exiliret. A., martyris. Ta., virens. A., consurrexit, tanquam illud ipsa vivens foras submitteret, et veluti manibus hominum extensum elevaretur, atque conspectui, etc. Ita legit A., et Cerrat. in Vita sancti Hildef. similiter scribit ipsa. Alii Ms. habent ipse, sed prior lectio omni jure retinenda est. A., repetens. Ae., alleluiaticum. A., graviter. Haec ultima verba et odor, etc., desiderantur in A. Ae., occurrebat. T., vocibus. Et haec verba, ut desideria crescerent, desunt in A. T., violenter. A., felicitate. Ita Ta. Ae., ab eo ob iniquitates suas increpabatur. T., qui cum ob iniquitates suas increpato. A., increpitus. A., supplices manus . . . . . extendens. A., instanter. A., tectis. Ae., non tangeret. A., tangeret. Requirentis manus, etc. Ae., vicario praecepit. Ita T. Ae., visui. A. et Ta., excussis. Ita Ae. A. et Ta., aggrediamur. A. et T., die Assumptionis, quod non habet Ae. A. et Ta., ante tres dies tribus diebus. A., rebus. Ta., dum celebritatem Dominae suae . . . . . . orans susciperet. Ae., Mystica. Ta., musicae appeteret. A., harmonica modulatione composita carmina appararet. Ita in T. Ae. habet dignae facundiae ad magnificentiam ac fautae, etc. A., digna facundia ac magnificentia. S., festum exornasset. T., Deo. Ae., et vigilias. A., vasculis. A., splendori coelesti aciem defigentes. A. et Ta., effugientes, lampadas, etc. A. et Ta., quid de Dei servo ageretur. Viderunt deest in plerisque omnibus Codicibus, sed habet Aguir. et quidem opportune. Ae., expavebant . . . . . revertebantur. Eburnea non legitur in A. et Ta. A. et Ta., residere. Ae., ipsam lapsam, quod non habet Ta. Ita T. Ae., canticulis. A., conscius bene charissimis. Ae., rectissime. A., data. Ta., danda. A., in meo tantum servitio. A. et Ta., oculos fixos in meo semper servitio tenens permansisti. A. et Ta., et laudem. Ita T. Alii aliter. A. et Ta., Ecclesiae. A. et Ta., laetaberis. Mabil., lactaberis. Ita Ae. T., securus. T., praescius. S., de promissa sibi victoriae palma. Hic finis Vitae in Codice Aemil. Tolet. vero prosequitur: Praestante D. N. Jesu Christo, qui cum Patre et Spiritu sancto vivit, et cuncta regit per infinita semper saecula saeculorum. Amen.

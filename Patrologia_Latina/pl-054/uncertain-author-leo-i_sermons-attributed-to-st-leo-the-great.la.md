@@ -1,17 +1,17 @@
 ---
-id: pl.054.2327
-sigla: pl.54.sermons-attributed-to-st-leo-the-great
+id: pl.054.2327.la
+work: pl.054.2327
 title: "Sermons attributed to St. Leo the Great"
-work: "Sermons attributed to St. Leo the Great"
 creator: "Uncertain author (Leo I?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2327.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # Sermons attributed to St. Leo the Great
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: Uncertain author (Leo I?)  
 **Series**: PL 54  
 **Columns**: 54  
-
 [54] {#pl.54.54}
 Sermones S. Leoni Magno attributi
 SERMONES S. LEONI MAGNO ATTRIBUTI.
@@ -32,105 +31,81 @@ Quesnellus hunc tractatum veluti certo spurium in appendicem rejiciendum credidi
 SERMO I. Seu Tractatus adversus errores Eutychetis et aliorum haereticorum.
 
 
-[0477A] {#pl.54.0477a}
+[477A] {#pl.54.477a}
 
 ### CAP. I.
-
-### CHAP. I.
 1 Ad Ecclesiae filios instruendos addendum est nostri Sermonis obsequium. Non enim timemus ne spiritales et eruditi nota fastidiant, ad quorum fructum pertinet aliis 2 insinuare quod ipsi cum magna sui utilitate didicerunt. Fiat ergo per corda omnium, dispensatio munerum divinorum, et 3 servitutem oris nostri docti indoctique non spernant. Adsit etiam nostrae fidei ipsius largitas de cujus majestate loqui 4 tentamus, ut ad profectum totius Ecclesiae suae et vos capaces et nos faciat abundantes. Cum igitur ad intelligendam dignitatem Spiritus sancti oculos mentis intendimus, nihil diversum ab excellentia Patris et Filii cogitemus: quia in nullo ab unitate sua discrepat 5 divinae Trinitatis essentia. Sempiternum est Patri, coaeterni sibi Filii esse genitorem. Sempiternum est Filio, intemporaliter a Patre esse progenitum. Sempiternum quoque est Spiritu sancto, Spiritum esse Patris et Filii: ut numquam sine Filio Pater, numquam Filius sine Patre, numquam Pater et Filius sine Spiritu sancto fuerint; et omnibus existentiae gradibus exclusis, nulla ibi persona sit 6 anterior, nulla posterior. Hujus enim beatae Trinitatis 7 incommutabilis Divinitas una est in substantia, indivisa in opere, consors in voluntate, par in omnipotentia, aequalis in gloria. De qua cum Scriptura sancta sic 8 loquitur ut aut in factis aut in verbis aliquid 9 designet, quid singulis videatur convenire personis, non perturbatur fides catholica, sed docetur: ut per proprietatem aut vocis aut operis insinuetur nobis veritas Trinitatis, et non dividat intellectus quod distinguit auditus. Ob hoc enim quaedam sive sub Patris, sive sub Filii, sive sub Spiritus sancti appellatione promuntur, ut confessio 10 fidelium in Trinitate non erret. Quae cum sit inseparabilis, numquam intelligeretur Trinitas esse, si semper 11 inseparabiliter diceretur. Bene ergo ipsa difficultas loquendi cor nostrum 396 ad intelligentiam trahit, et per infirmitatem nostram coelestis doctrina nos adjuvat: ut quia in deitate Patris, Filii et Spiritus sancti nec singularitas est nec diversitas cogitanda, vera unitas et vera Trinitas possit quidem mente simul sentiri, sed non possit simul ore proferri. Fundata igitur, dilectissimi, in cordibus nostris hac fide, 12 salubriter credimus quod tota simul Trinitas una virtus est, una majestas, una substantia, 13 indiscreta operatio, inseparabilis dilectio, indifferens potestas, simul implens omnia, simul continens universa. Quod enim est Pater, hoc est et Filius, hoc est et Spiritus sanctus; et vera Deitas 14 in nullo esse aut minor aut major potest. Quae sic in tribus est confitenda personis, ut et solitudinem non recipiat Trinitas, et unitatem servet aequalitas.
 
 
-[0479A] {#pl.54.0479a}
+[479A] {#pl.54.479a}
 
 ### CAP. II.
-
-### CHAP. II.
 15 Numquam enim ab omnipotentia Patris, et Filii, Spiritus sancti est discreta majestas. Et quidquid in dispositione omnium rerum agit divina moderatio ex totius venit providentia Trinitatis. Una est ibi benignitas misericordiae, una censura justitiae; nec aliquid est in actione divisum, ubi nihil est in voluntate diversum. Quae ergo illuminat Pater, illuminat Filius, illuminat Spiritus sanctus. Cumque alia sit persona missi, alia mittentis, alia promittentis, simul nobis et unitas manifestatur et Trinitas; ut essentia habens aequalitatem, et non recipiens solitudinem, et ejusdem substantiae et non ejusdem intelligatur esse personae. Quod ergo salva cooperatione inseparabilis Deitatis, quaedam Pater, quaedam Filius, quaedam proprie Spiritus sanctus exsequitur, nostrae redemptionis dispositio, nostrae salutis est ratio. Si enim homo ad imaginem et similitudinem Dei factus (Gen. II) , in suae naturae honore mansisset, nec diabolica fraude deceptus, a lege sibi posita per concupiscentiam deviasset, creator mundi creatura non fieret: neque aut sempiternus temporalitatem subiret, aut aequalis Deo Patri Filius Deus formam servi, et similitudinem carnis peccati assumeret. Sed quia invidia diaboli mors intravit in orbem 16 terrae (Sap. II) , et aliter solvi captivitas humana non potuit, nisi causam nostram ille susciperet 17 sine majestatis suae damno, et 397 verus homo fieret, et solus peccati contagium non haberet: divisit sibi opus nostrae reparationis misericordia Trinitatis, ut Pater propitiaretur, Filius propitiaret, Spiritus sanctus igniret. Si igitur duce gratia, dilectissimi, fideliter sapienterque noscamus, quid Patri, quid Filio, quid Spiritui sancto in reparatione nostra proprium, quidve commune sit; ea quae pro nobis humiliter 18 et corporaliter gesta sunt, ita proculdubio suscipiemus, ut nihil indignum de una atque eadem Trinitatis gloria sentiamus. Quamvis enim nulla mens ad cogitandum de Deo, nulla ad loquendum lingua sufficiat, tamen quantumcumque illud est quod humano intellectu de essentia paternae Deitatis attingitur, nisi unum atque idem est, 19 cum vel de Unigenito ejus, vel de Spiritu sancto cogitatur, non pie sapitur, sed nimis carnaliter caligatur, et ipsum quod de Patre congruenter sentiri videbatur, amittitur: quia de tota Trinitate receditur, si in ea unitas non tenetur. Nulla autem ratione vere est unum, quod aliqua est inaequalitate diversum. Cum ergo ad confitendum Patrem, et Filium, et Spiritum sanctum aciem mentis intendimus, procul ab animo formas visibilium rerum, et aetates temporalium naturarum, procul corpora locorum, et loca corporum repellamus. Discedat a corde, quod spatio extenditur, quod fine concluditur, et quidquid nec semper ubique, nec totum est. Cogitatio de Deitate Trinitatis concepta, nihil per distantiam intelligat, nihil per gradus quaerat; 20 aut si quid dignum Deo senserit, nulli hoc ibi audeat negare personae.
 
 
-[0480A] {#pl.54.0480a}
+[480A] {#pl.54.480a}
 
 ### CAP. III.
-
-### CHAP. III.
 21 Hanc autem fidem non terrena sapientia reperit, nec opinio humana persuasit; sed ipse unigenitus Filius docuit, ipse Spiritus sanctus instituit: de quo nihil est aliter, quam de Patre et de Filio sentiendum: quia licet non sit Pater, non sit Filius, non tamen est a Patre, Filioque divisus. Et sicut propriam habet in Trinitate personam, ita unam habet in Patris, et Filii Deitate substantiam, omnia implentem, omnia continentem, et cum Patre, et Filio universa moderantem in saecula. Quid enim tam adversatur prophetis, tam repugnat Evangeliis, tam denique est apostolicis rebelle doctrinis, quam in Domino Jesu Christo ex Maria virgine genito, et sempiterno Patri intemporaliter coaeterno, unam ac singularem praedicare naturam? Quia si hominis tantum intelligenda est, ubi est quae salvat Deitas? si tantummodo 398 Dei, ubi est quae salvatur humanitas? Fides autem catholica, quae omnibus resistit erroribus, etiam istas simul impietates refutat, damnans Nestorium divina ab homine dividentem, detestans Eutychen in divinis humana vacuantem: quoniam veri Dei Filius, Deus verus, unitatem et aequalitatem habens cum Patre, et cum Spiritu sancto, idem verus homo esse dignatus est, nec conceptu virginis matris sejunctus a carne, nec partu: sic humanitatem sibi uniens, ut Deus incommutabiliter permaneret: sic Deitatem homini impertiens, ut eum glorificatione non consumeret, sed augeret. Qui enim factus est in forma servi, in forma Dei esse non destitit; nec alter in altero, sed unus in utroque est. Nullis dispensationum varietatibus fides nostra turbetur, sed sive in miraculis virtutum, sive in contumeliis passionum et Deum qui homo est, et hominem credamus esse qui Deus est. Verus itaque Deus et verus homo unus est Christus, dives in suis, pauper in nostris; dona accipiens, et dona diffundens; particeps mortalium, et vivificatio mortuorum: ut in nomine Jesu Christi omne genu flectatur.
 
 
-[0480C] {#pl.54.0480c}
+[480C] {#pl.54.480c}
 
 ### CAP. IV.
-
-### CHAP. IV.
 22 Nesciens igitur Eutyches quid deberet de Verbi Dei incarnatione sentire, neque volens in sanctarum Scripturarum latitudine laborare, illam saltem communem confessionem sollicito recepisset auditu, qua fidelium universitas profitetur, credere se in Deum Patrem omnipotentem, et in Jesum Christum Filium ejus unicum Dominum nostrum, qui conceptus est de Spiritu sancto 23 et Maria virgine. Quibus tribus sententiis, omnium fere haereticorum machinae destruuntur. 24 Cum enim Deus et omnipotens Pater creditur, sempiternus eidem Filius demonstratur, in nullo a Patre differens: quia de Deo Deus, de omnipotente omnipotens, de aeterno natus est coaeternus: non posterior tempore, non inferior potestate, non dissimilis gloria, non divisus essentia. Idem vero sempiterni genitoris unigenitus sempiternus, natus est de Spiritu sancto, ex Maria virgine. Quae nativitas temporalis, illi nativitati divinae et sempiternae nihil minuit, nihil contulit; sed totam se reparando homini, qui erat deceptus, impendit, 25 et ut mortem vinceret, et diabolum qui habebat mortis imperium, sua virtute destrueret.
 
 
-[0481A] {#pl.54.0481a}
+[481A] {#pl.54.481a}
 
 ### CAP. V.
-
-### CHAP. V.
 26 In quo etiam conflictu pro nobis inito, magno et mirabili aequitatis jure certatum est, dum omnipotens Deus cum saevissimo hoste non in sua majestate, sed in 399 nostra humilitate congreditur, objiciens 27 ei eamdem formam eamdemque naturam, mortalitatis quidem nostrae participem, sed peccati totius expertem. 28 Non enim superare nos possemus peccati et mortis auctorem, nisi naturam nostram ille susciperet et suam faceret, quem nec peccatum contaminare, nec mors potuit detinere. Conceptus quippe est de Spiritu sancto, intra uterum Virginis matris, quae illum ita salva virginitate edidit, quemadmodum salva virginitate concepit. 29 An forte ideo putavit haereticus ille Dominum nostrum Jesum Christum non nostrae esse naturae, quia missus angelus ad Virginem ait: Et virtus Altissimi obumbrabit tibi; ideoque et quod nascetur ex te sanctum, vocabitur Filius Dei (Luc. II) : ut quia conceptus Virginis divini fuit operis, non de natura concipientis fuerit caro concepti? Sed non ita intelligenda est illa generatio singulariter mirabilis et mirabiliter singularis, ut per novitatem creationis proprietas remota sit generis. Fecunditatem enim Virgini Spiritus sanctus dedit, veritas autem corporis de corpore sumpta est, et aedificante sibi sapientia domum (Prov. IX) , Verbum caro factum est, et habitavit in nobis (Joan. I) , hoc est in ea carne quam sumpsit ex homine, et quam spiritus vitae rationalis animavit. 30 Verbum igitur Dei Deus, Filius Dei, qui in principio erat apud Deum, per quem facta sunt omnia, sine quo factum est nihil, propter liberandum hominem ab aeterna morte factus 31 est homo, ita se ad susceptionem humilitatis nostrae sine diminutione majestatis suae inclinans, ut manens quod erat, assumensque quod non erat, veram servi formam ei formae in qua Deo Patri est aequalis uniret, et tanto foedere naturam utramque consereret, ut nec inferiorem consumeret glorificatio, nec superiorem minueret assumptio.
 
 
-[0481C] {#pl.54.0481c}
+[481C] {#pl.54.481c}
 
 ### CAP. VI.
-
-### CHAP. VI.
 32 Salva igitur proprietate utriusque naturae, et in unam coeunte personam, suscepta est a majestate humilitas, a virtute infirmitas, ab aeternitate mortalitas; et ad resolvendum conditionis nostrae debitum natura inviolabilis naturae est unita passibili, ut quod nostris remediis congruebat, unus atque idem mediator Dei et hominum homo Christus Jesus, et mori posset ex uno, et mori non posset ex altero. 33 Integra ergo perfectione veri hominis, perfectaque natura, verus natus Deus est, 400 totus in suis et totus in nostris. Nostra autem dicimus, quae in nobis ad initio Creator condidit, et quae reparanda suscepit. Nam illa quae deceptor intulit et homo deceptus 34 admisit nullum habuerunt in Salvatore vestigium. Nec quia communionem humanarum subiit infirmitatum, ideo nostrorum fuit particeps delictorum. Assumpsit formam servi sine sorde peccati, humana augens, divina non minuens, quia exinanitio illa qua se invis bilis visibilem praebuit, et Creator ac Dominus 35 omnium unus voluit esse mortalium, inclinatio fuit miserationis, non defectio potestatis. Proinde qui manens in forma Dei fecit hominem, idem in forma servi factus est homo. Tenet enim sine defectu proprietatem suam utraque natura. 36 Et sicut forma servi Dei formam non adimit, ita forma Dei formam servi non minuit. Nam quia gloriabatur diabolus hominem, sua fraude deceptum, divinis caruisse muneribus, et immortalitatis dote nudatum, duram mortis subiisse sententiam, seque in malis suis quoddam de 37 praevaricatoris consortio invenisse solatium, Deum quoque, justitiae exigente ratione, erga hominem, quem in tanto honore condiderat, propriam mutasse sententiam: opus fuit secreti dispensatione consilii, ut incommutabilis Deus (cujus voluntas non potest sua benignitate privari) primam erga nos pietatis suae dispensationem sacramento occultiore compleret, et homo diabolicae iniquitatis versutia actus in culpam contra Dei propositum non periret.
 
 
-[0482B] {#pl.54.0482b}
+[482B] {#pl.54.482b}
 
 ### CAP. VII.
-
-### CHAPTER VII.
 38 Ingreditur 39 ergo haec mundi infirma Filius Dei, de coelesti sede descendens, et a paterna gloria non recedens, novo ordine, nova nativitate generatus. Novo ordine, quia invisibilis in suis, visibilis est factus in nostris. Incomprehensibilis, voluit comprehendi. Ante tempora manens, coepit esse ex tempore. Universitatis Dominus servilem formam obumbrata majestatis suae immensitate, suscepit. Impassibilis Deus, non dedignatus est homo esse passibilis et immortalis, mortis legibus subjacere. Nova autem nativitate generatus, quia inviolata virginitas concupiscentiam nescivit, carnis materiam ministravit. 40 Assumpta est de matre Domini, natura, non culpa; nec in Domino Jesu Christo, ex utero Virginis genito, quia nativitas est mirabilis, ideo 41 nostrae naturae 401 est dissimilis. Qui enim verus est Deus, idem verus est homo. Et nullum in hac unitate est mendacium, dum invicem sunt et humilitas hominis et altitudo Deitatis. Sicut enim Deus non mutatur miseratione, ita homo non consumitur dignitate: agit enim utraque forma cum alterius communione quod proprium est, Verbo scilicet operante quod Verbi est, et carne exsequente quod carnis est. Unum horum coruscat miraculis, aliud succumbit injuriis. Et sicut Verbum ab aequalitate paternae gloriae 42 non recedit, ita caro naturam nostri generis non reliquit. Unus enim idemque est, quod saepe dicendum est, vere Dei Filius, et vere hominis Filius. Deus per id quod in principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum; homo per id quod Verbum caro factum est, et habitavit in nobis (Joan. I) . 43 Quem utique sicut hominem diabolica tentat astutia, eidem, sicut Deo angelica famulantur obsequia. Esurire, sitire, lassescere, atque dormire, evidenter humanum est. 44 Sed quinque panibus quinque millia hominum saturare. largiri Samaritanae aquam vivam, cujus haustus bibenti praestat ne ultra jam sitiat, et supra dorsum maris plantis non subsidentibus ambulare, et elationes fluctuum increpata tempestate consternere, sine ambiguitate divinum est. Sicut ergo (ut multa praeteream) non ejusdem naturae est, flere miserationis affectu Lazarum amicum mortuum, et eumdem remoto quatriduanae aggere sepulturae, ad vocis imperium excitare redivivum, aut 45 in cruce pendere et in noctem luce conversa omnia elementa tremefacere, aut clavis transfixum esse, et paradisi 46 portam fidei latronis aperire; ita non ejusdem naturae est, dicere: Ego et Pater unum sumus (Joan. X) ; et dicere: Pater major me est (Ibid. XIV) . Quamvis enim in Domino Jesu Christo Dei, et hominis una persona sit, aliud tamen est unde in utroque communis est contumelia, aliud unde communis est gloria. De nostro enim illi est minor Patre humanitas, de Patre illi est aequalis cum Patre Divinitas.
 
 
-[0483B] {#pl.54.0483b}
+[483B] {#pl.54.483b}
 
 ### CAP. VIII.
-
-### CHAPTER VIII.
 47 Propter hanc ergo unitatem personae in utraque natura intelligendam, et Filius hominis legitur descendisse de coelo, cum Filius Dei carnem de ea Virgine de qua est natus assumpserit. Et rursus Filius Dei crucifixus dicitur ac sepultus, cum haec non in Divinitate ipsa, qua Unigenitus, consempiternus et consubstantialis est Patri, sed in naturae humanae sit infirmitate perpessus. Unde unigenitum Filium Dei, crucifixum, 402 et sepultum, omnes etiam in Symbolo confitemur, secundum illud Apostoli dictum: Si enim cognovissent, numquam Dominum majestatis crucifixissent (I Cor. II) : quia Ecclesia catholica hac fide vivit, hac proficit, ut in Domino Jesu Christo, nec sine vera Divinitate humanitas, nec sine vera humanitate credatur Divinitas. 48 Cum autem in Concilio Eutyches profiteretur ex duabus naturis fuisse Dominum nostrum ante adunationem, post adunationem vero unam naturam confiteretur; miror tam absurdam, tamque perversam ejus professionem nulla judicantium increpatione reprehensam; et sermonem nimis insipientem, nimisque blasphemum, ita omissum, quasi nihil quod offenderet, esset auditum: cum tam impie duarum naturarum ante incarnationem Unigenitus Dei Filius fuisse dicatur, quam nefarie postquam Verbum caro factum est, natura in eo singularis asseritur. Quod 49 non Eutyches ideo vel recte vel tolerabiliter aestimet dictum, quia 50 nulla est sententia confutatum. 51 Tunc 52 enim fructuosissime vera fides defenditur, cum etiam a sectatoribus suis opinio falsa damnatur.
 
 
-[0483C] {#pl.54.0483c}
+[483C] {#pl.54.483c}
 
 ### CAP. IX.
-
-### CHAPTER IX.
 53 Inter haec ergo quantum Nestorius a veritate deviavit, Deitatem Verbi ab assumpti hominis substantia separando, tantum a recto tramite etiam iste discessit, qui unigenitum Dei Filium sic de utero beatae Virginis praedicat natum, ut humani quidem corporis speciem gesserit, sed humanae carnis veritas Verbo unita non fuerit. De quo prodigio falsitatis, quis non videat quae opinionum monstra nascantur? Negator enim mediatoris Dei et hominum, hominis Jesu Christi, necesse est ut multis impietatibus impleatur, eumque aut Apollinaris sibi vindicet, aut Valentinus usurpet, aut Manichaeus obtineat, quorum nullus in Christo Jesu humanae carnis credidit veritatem. Qua utique non recepta, non solum quod secundum carnem atque animam rationalem, qui erat in forma Dei, manens idem in forma servi, homo natus denegatur, sed etiam quod crucifixus est, et mortuus, ac sepultus, quodque die tertia a mortuis resurrexit, et quod ad dexteram Dei Patris sedens, ad judicandos vivos et mortuos in eo corpore sit venturus, in quo est judicatus, abnuitur: quia haec redemptionis nostrae sacramenta vacuantur, si Christus veram veri hominis, totamque naturam suscepisse non creditur. An quia manifesta erant signa divina, falsa dicentur documenta corporea? et testimonia utriusque naturae valebunt, ut creator 403 intelligatur, non valebunt ut creatura salvetur? Quod Deitatis est caro non minuit, quod carnis est Deitas non peremit. Idem enim et sempiternus ex Patre, et temporalis ex matre: in sua virtute inviolabilis, in nostra infirmitate passibilis; in Deitate Trinitatis cum Patre et cum Spiritu sancto unius ejusdemque naturae; in susceptione autem hominis, non unius substantiae, sed unius ejusdemque personae: ut idem esset dives in paupertate, omnipotens in abjectione, impassibilis in supplicio, immortalis in morte. Nec enim Verbum aut in carnem aut in animam aliqua sui parte conversum est, cum simplex et incommutabilis natura Deitatis tota in sua sit semper essentia, nec damnum sui recipiens nec augmentum; et sic assumptam naturam beatificans, ut glorificata in glorificante permaneat. Cur autem inconveniens aut impossibile videatur ut Verbum et caro atque anima unus Jesus Christus et unus Dei hominisque sit Filius, si caro et anima quae dissimilium naturarum sunt, unam faciunt etiam sine Verbi incarnatione personam, cum multo facilius sit ut hanc unitatem sui atque hominis Deitatis praestet potestas, quam ut eam in substantiis suis obtineat solius humanitatis infirmitas? Nec Verbum igitur in carnem, nec in Verbum caro mutata est, sed utrumque in uno manet, et unus in utroque est, non diversitate divisus, nec permixtione confusus. Nec alter ex Patre, alter ex matre, sed idem aliter ex Patre ante omne principium, aliter de matre in fine saeculorum: ut esset mediator Dei et hominum homo Christus Jesus (I Tim. II) , in quo inhabitaret plenitudo Divinitatis corporaliter (Coloss. II) : quia assumpti non assumentis provectio est, quod Deus illum exaltavit, et donavit illi nomen quod est super omne nomen (Philip. II) .
 
 
-[0484C] {#pl.54.0484c}
+[484C] {#pl.54.484c}
 
 ### CAP. X.
-
-### CHAPTER X.
 54 Nativitas enim Domini secundum carnem, quamvis habeat quaedam propria quibus humanae conditionis initia trascendat, sive quod solus ab inviolata Virgine sine concupiscentia carnis est conceptus et natus, sive quod ita e visceribus matris est editus, ut fecunditas pareret et virginitas permaneret, non alterius tamen naturae erat ejus caro, quam 55 nostrae, nec alio illi quam caeteris hominibus anima est inspirata principio, quae excelleret, non diversitate generis, sed sublimitate virtutis. Nihil enim carni suae habebat adversum, nec discordia desideriorum gignebat compugnantiam 56 voluntatum. Sensus corporei vigebant sine lege peccati, et veritas affectionum sub moderamine Deitatis et mentis, nec tentabatur illecebris, nec cedebat 404 injuriis. Verus homo vero unitus est Deo; nec secundum existentem prius animam deductus est e coelo, nec secundum carnem creatus ex nihilo, eamdem gerens in Verbi Deitate personam, et tenens communem nobiscum in corpore animaque naturam. Non enim esset Dei hominumque mediator, nisi idem Deus idemque homo 57 in utroque et unus esset et verus. 58 Deinde non Deum tantum dicimus Christum, sicut haeretici Manichaei, nec hominem tantum sicut haeretici Photiniani; nec ita hominem, ut aliquid ei desit quod ad humanam certum est pertinere naturam, sive animam, sive mentem rationabilem, sive carnem, quae non de femina sumpta sit, sed facta de Verbo, in carnem converso atque mutato: quae tria falsa et vana Apollinaristarum haereticorum 59 tres varias protulerunt partes. Nec dicimus quod beata Virgo Maria hominem sine Deitate conceperit, qui creatus a Spiritu sancto, postea sit susceptus a Verbo, quod Nestorium praedicantem merito justeque damnavimus; sed dicimus Christum Dei Filium, Deum verum, natum de Deo Patre, sine ullo initio temporis, eumdemque hominem verum natum de matre homine, certa plenitudine temporis; nec ejus humanitatem, 60 qua major est Pater, minuere aliquid 61 ei naturae qua aequalis est Patri. Hoc autem utrumque unus est Christus, qui verissime dixit et secundum Deum: Ego et Pater unum sumus (Joan. X) ; et secundum hominem: Pater major me est (Joan. XIV) .
 
 
-[0485B] {#pl.54.0485b}
+[485B] {#pl.54.485b}
 
 ### CAP. XI.
-
-### CHAPTER XI.
 62 Quamvis ergo in uno Domino nostro Jesu Christo, vero Dei atque hominis Filio, Verbi et carnis una persona sit, et utraque essentia communes habeat actiones, intelligendae tamen sunt ipsorum operum qualitates, et sincerae fidei contemplatione cernendum est ad quae provehatur humilitas infirmitatis, et ad quae inclinetur altitudo virtutis: quid sit quod caro sine Verbo non agit, et quid sit quod Verbum sine carne non efficit. Sine Verbi enim potentia non conciperet virgo nec pareret, et sine veritate carnis obvoluta pannis infantia non jaceret. Sine Verbi potentia non fieret redintegratio debilium et vivificatio mortuorum, et sine veritate carnis nec cibus jejuno nec somnus esset necessarius fatigato. Postremo sine Verbi potentia non se Dominus Patri profiteretur aequalem, et sine veritate carnis non idem diceret Patrem 63 esse majorem, cum catholica fides utrumque suscipiat, utrumque defendat, quae secundum proprietatem divinae humanaeque substantiae unum Dei Filium et hominem credit et Verbum. 405 Quamvis ergo ab illo initio, quo in utero virginis Verbum caro factum est (Joan. I) , nihil umquam inter divinam humanamque substantiam divisionis exstiterit, et per omnia incrementa corporea unius personae fuerint totius temporis actiones, ea ipsa tamen quae inseparabiliter facta sunt nulla permixtione confundimus, sed quid cujusque formae sit ex operum qualitate sentimus. Nec divina enim humanis praejudicant, nec humana divinis: cum ita in idipsum utraque concurrant, ut in eis nec proprietas absumatur, nec persona geminetur. 64 Quamvis ergo unus sit Dominus Jesus Christus, et verae Deitatis veraeque humanitatis in ipso una prorsus eademque persona sit, neque hujus unitionis soliditas ulla possit divisione sejungi; exaltationem tamen, qua illum exaltavit Deus, et donavit illi nomen, quod est super omne nomen, ad eam intelligimus pertinere formam, quae ditanda erat tantae glorificationis augmento. In forma quippe Dei, aequalis erat Filius Patri, et inter genitorem atque unigenitum nulla erat in essentia discretio, nulla in majestate diversitas, nec per incarnationis mysterium aliquid decesserat Verbo, 65 quod Dei Patris munere redderetur. Forma autem servi, per quam impassibilis Deitas, sacramentum magnae pietatis implevit, humana humilitas est, quae 66 gloria divinae potestatis evecta est in tantam unitatem, ab ipso conceptu virginis Deitate et humanitate connexa, ut nec sine homine divina, nec sine Deo agerentur humana. Propter quod sicut Dominus majestatis dicitur crucifixus, ita qui ex sempiternitate aequalis est Deo, dicitur exaltatus. Nec interest ex qua Christus substantia nominetur; cum inseparabiliter manente unitate personae, idem sit et totus hominis filius propter carnem, et totus Dei Filius propter unam cum Patre Deitatem. Quidquid ergo in tempore accepit Christus, secundum hominem accepit, cui quae non habuit, conferuntur. Nam secundum potentiam Verbi, indifferenter omnia quae habet Pater, etiam Filius habet: et quae in forma servi a Patre accepit, eadem in forma Patris etiam ipse donavit.
 
 
-[0486B] {#pl.54.0486b}
+[486B] {#pl.54.486b}
 
 ### CAP. XII.
-
-### CHAPTER XII.
 67 Eam fidem, cum plurimi haereticorum impugnarent, Nestorius, et Eutyches, diversa quidem assertione, sed simili impietate conati sunt irrumpere. Anathematizetur ergo Nestorius, qui beatam Virginem 406 hominis tantummodo credidit genitricem, ut aliam personam carnis, aliam faceret Deitatis: cum ita intra virginea viscera Verbum caro sit factum, ut per ineffabile sacramentum uno conceptu unoque partu secundum veritatem atque unionem utriusque naturae, eadem virgo et ancilla Domini esset, et mater. 68 Percellatur quoque Eutyches eodem anathemate, qui negata humanae carnis atque animae veritate, totum Dominum nostrum Jesum Christum unius asseruit esse naturae, tamquam Verbi Deitas ipsa se in carnem animamque converterit. Quae 69 mendacia tam sacrilega, per totum mundum, sanctorum Patrum damnata sunt sententiis. Fides autem catholica singularis atque vera, justificans impium, et creans justum, ad humanitatis suae tracta participem, in illo acquirit salutem in quo solo homo 70 invenerit innocentem. 71 Eam fidem secundum propheticam, evangelicam, apostolicam, et salutaris symboli doctrinam, Nicaena Synodus instituit, examen Chalcedonense confirmavit, orbis terrarum celebrat atque veneratur. Eamdem, dilectissimi, pio et laudabili amore defendite, immo fideliter firmiterque retinete, 72 ac constanter asserite. Quoniam, sicut ait B. apostolus Paulus, magnum est pietatis sacramentum, quod manifestatum est in carne, justificatum est in spiritu, apparuit angelis, praedicatum est gentibus, creditum est in hoc mundo, assumptum est in gloria (I Tim. III, 16) .
 
 ### SERMO II. In Nativitate Domini.
 
 
-[0487A] {#pl.54.0487a}
+[487A] {#pl.54.487a}
 SERMO II. In Nativitate Domini.
 Editus in Quesnelli appendice ex codice S. Petri Corbeiensis, in quo S. Leoni tribuitur.
 
@@ -141,42 +116,42 @@ Salvator noster, dilectissimi, hodie natus est, gaudeamus: neque enim locum opor
 ### CAP. II.
 
 
-[0487B] {#pl.54.0487b}
+[487B] {#pl.54.487b}
 CAP. II.
 Christus ergo Salvator noster, dilectissimi, homo et Deus creditur: Deus ex Patre, homo de matre; Deus ex deitate, corporeus ex carne; et ideo Deus ante saecula, homo post saecula; Deus ante initia, homo inter extrema, qui in principio creavit per majestatem, hodie venit salvare per carnem. Creatio hominum, prima potentia fuit; salvatio, secunda pietas. Benignitatis motus affectu Dominus voluit ut nobis redderet misericordia quidquid abstulerat offensa. Descendit ergo ille ut nos ascenderemus, coelestia submisit ut terrestria sublevaret; fecit se hominis participem ut hominem faceret Dei esse consortem; factus, sicut per Apostolum audistis, ex muliere, factus sub lege (Galat. IV, 4) . Sed nemo cum mulierem audit matrem Domini, de nominis offensione moveatur. Virgo concepit ex Spiritu sancto, sed mulier nominatur ex sexu. Et ideo evangelista, qui lectus est, virginem; apostolus autem mulierem nuncupavit: ut omnes in partu Virginis omnipotentiam agnoscerent Divinitatis; in appellatione autem mulieris, nomen conditionis audirent.
 
 ### CAP. III.
 
 
-[0487C] {#pl.54.0487c}
+[487C] {#pl.54.487c}
 CAP. III.
 Natus est ergo Dominus noster ex carne quidem, sed non ex corruptione carnali; natus ut homo, sed non genitus ut homo. Ita suscepit carnem, ut servaret majestatis honorem. Et sic segregando puritatem nativitatis suae a concretione colluvionis humanae, peregit quidem in ortu suo plenam hominis dispensationem, sed Dei tamen non descruit dignitatem. Ideoque in mundo isto talis qualis nativitate, puritatem ortus sui etiam in vitae sinceritate servavit. Solus enim ille est in cujus ore, sicut scriptum est, dolus non fuit: utique ut qui colluvionem humanam in creatione nescierat, etiam in conversatione nesciret. Cum enim, inquit Apostolus, in forma Dei esset, formam servi accepit, etc. Omnes homines, dilectissimi, servi peccatorum fuerunt, et ideo bene ait Apostolus formam tamtummodo servi assumpsisse, quia homo quidem verus, sed humanis vitiis non coinquinatus, formam tantum habuit servi, non conscientiam: quia licet habuerit speciem 408 hominis, non tamen habuerat conscientiam peccatoris: quia, sicut Apostolus dicit, Cum in forma Dei esset, formam servi accepit, et habitu inventus est ut homo (Philip. II, 6) . Habitu homo, sed potentia Deus, quasi servus in forma, sed Dominus in natura: foris ostendens matris infirmitatem, intus possidens Patris majestatem; foris humilis corpore, intus pollens Divinitate.
 
 ### CAP. IV.
 
 
-[0488A] {#pl.54.0488a}
+[488A] {#pl.54.488a}
 CAP. IV.
 Denique et ipsa ejus inter homines conversatio simul utrumque monstravit, in passionibus hominem, in virtutibus Deum. Esurivit enim, sed esurientes multiplicatis per benedictionem panibus pavit. Quod esurivit, caro fuit; quod pavit, Deus. Ex homine fuit quod lacrymavit; ex Divinitate quod praestitit. Hominem indicavit, quod precem fudit, oravit, exauditus est. Omnibus ergo rebus duplicem in se naturam monstravit, et ideo substantiae utriusque mediator est: quia dum submisit coelestia, exaltavit humana: fecit summam ex diversitate concordiam, ut in eo una utraque fieret, qui in se utrumque retinet Dominus noster Jesus Christus, qui vivit et regnat cum Patre et sancto Spiritu in saecula saeculorum. Amen.
 
 ### SERMO III. De Quadragesima I.
 
 
-[0488B] {#pl.54.0488b}
+[488B] {#pl.54.488b}
 SERMO III. De Quadragesima I.
 Nunc primum editus ex tribus codicibus, Veneto S. Marci 153. Patavino PP. Eremitanorum 113, et Veronensi 214, in quibus S. Leoni papae attribuitur; sed ex characteribus in praefatione propositis num. 4 alius ignotus antiquus auctor proditur. Aeneas Parisiensis, qui hujus sermonis non exiguam partem recitat in libro adversus Graecos tom. I Spicileg. Acher. ipsum S. Faustino episcopo adjudicat, cui alios quoque sermones in quibusdam mss. ascribi Patres Benedictini in append. tom. V Operum S. Augustini notarunt. In cod. Patav. inscribitur, Dominica initium Quadragesimae; et prima quidem Dominica Quadragesimae hunc sermonem habitum ex initio cap. 1 et 3 manifestum est.
 
 ### CAP. I.
 
 
-[0488C] {#pl.54.0488c}
+[488C] {#pl.54.488c}
 CAP. I.
 Permotos esse vos credo, fratres dilectissimi, cur a superiore Dominica Quadragesimam 73 percurremus, et cum haec dies sit ejus exordium, cur festivitatem ejus ante unam hebdomadam celebrare coeperimus. Reprehendi non potest observatio ista: peroptimae enim devotionis indicium est prius legem exsequi quam legis statuta cognoscas, et ante obedire praeceptis quam obedientiam praecepta compellant. Illud enim amoris est, hoc timoris. Hoc imperative exigitur, illud religiose defertur. Hic debitum solvitur, ibi donum muneris exhibetur. Unde et nos religiosum munus exhibuimus Deo, dum amplius jejunavimus. Reprehendi enim non potest festinata festivitas. Semper enim in 409 gaudiis solemnitatis vota praeveniunt, et futuram laetitiam devotio, dum exoptat, anticipat. Non solum igitur non reprehensibiliter, sed et caute factum est. Semper enim in rebus ambiguis oportet addere aliquid amplius 74 ad cautelam, quia quod est amplius recidi potest, quod minus est non potest prolongari, sicut in hac 75 observatione factum est. Nam quod propter Quadragesimam plus jejunavimus, non minuimus Quadragesimam: integra enim nobis manet. Quod si minus jejunassemus a numero, redintegrare 76 non poteramus ad numerum.
 
 ### CAP. II.
 
 
-[0489A] {#pl.54.0489a}
+[489A] {#pl.54.489a}
 CAP. II.
 Sed fortasse 77 illud in causa est, quod jejunium quo jejunavimus non proficiat nobis ad Quadragesimam. Proficit plane nobis, quia etsi non proficit ad Quadragesimam, proficit ad salutem. Si non proficit ad numerum, proficit ad meritum. Cui enim umquam non profuit orare, legere, jejunare? Cui non profuit castitas, sobrietas, mansuetudo? Nisi quod illos magis reprehendendos puto, qui cum parati fuerint jejunare, posteaquam 78 audierunt solemnitates ambiguas, neglexerunt jejunare. Demostraverunt utique non se volentes religiose vivere, sed coactos. Veriti sunt, credo, ne 79 quinque dierum jejuniis prolongatis, caro eis corpusque deficeret, et exiles ac tenues Quadragesimae abstinentiam tolerare non possent.
 
@@ -187,49 +162,49 @@ Audiant igitur refecti pariter ac robusti, tenues atque pallentes, quia hodie es
 ### SERMO IV. De Quadragesima II.
 
 
-[0490A] {#pl.54.0490a}
+[490A] {#pl.54.490a}
 SERMO IV. De Quadragesima II.
 Editus a P. abb. Joanne Chrysostomo Trombellio inter veterum Patrum Latinorum Opuscula tom. II, part. I, pag. 291, qui eum Leonis esse existimat, uti eidem sane ascriptum vidimus etiam in nostris codicibus collect. 1 et 2, nec non in Lectionariis Veneto 153 et Vat. 6452. Sed in Lectionariis 105 et 107 basilicae S. Petri, quae sinceris Leonis Sermonibus hujus nomen inscribunt, sine Leonis nomine post hujus sermones de Quadragesima subjicitur una cum alio sermone incipiente, Jejunii tempora, quem ex Isidoro Hispalensi sumptum in praefatione animadvertimus num. 11. Anonymus pariter legitur in Lectionario Vat. 1268. Similitudo doctrinae, quae etiam in Augustino aliisque Patribus invenietur, 411 nihil probat; idemque est de simili interpretatione textus ecclesiastici. Stylus certe pressior, et brevioribus sententiis restrictus, a Leonino maxime differt.
 
 ### CAP. I.
 
 
-[0490B] {#pl.54.0490b}
+[490B] {#pl.54.490b}
 CAP. I.
 Dilectissimi nobis, fides vestra nos admonet religionis promere documenta. Hortamur namque jejunium, quod est recte viventibus devotionis 88 augmentum, murus fidei, expugnatio pravitatis. Suademus etiam non solum a cibis esse, sed ab omnibus semper vitiis abstinendum. Nolite esse in comessationibus prodigi, vel in ebrietatibus arrogantes: quoniam scriptum est in Salomone: Corpus quod corrumpitur, aggravat animam (Sap. IX, 15) ; nec non et Apostolus ait: Carnis curam ne feceritis in desideriis vestris (Rom. XIII, 14) . Abstinete vos ergo his diebus a saecularibus curis desideriisque carnalibus. Castigetur corpus, ut anima 89 sanetur. Roboratur enim spes, attenuata parcimoniis carne, et deliciarum 90 victu vita praesens alitur, non futura: quoniam abundantiam rerum luxuria comitatur. Auferte a vobis 91 invidiae simultatem, maliloquia contemnentes et omnia semina peccatorum. Dissolvite violentarum laqueos actionum; et 92 dolosa calumniarum argumenta cessent. Praebete egentibus et domesticis fidei mansionem. Chirographa iniqua disrumpite, ut non solum corpore, sed etiam spiritu placita Deo jejunia celebretis.
 
 ### CAP. II.
 
 
-[0490C] {#pl.54.0490c}
+[490C] {#pl.54.490c}
 CAP. II.
 Oportet quoque eleemosynarum semine fructus nos proprii 93 sperare jejunii. Scriptum est enim; Sicut aqua exstinguit ignem, sic eleemosyna exstinguit peccatum (Eccli. III, 33) . Agendum est etiam ut non avaritiae studio, sed misericordiae cura vincamur. Ab opulentis apparatibus abstinere debemus. Demus temporalia pauperibus, ut perpetua nobis eorum orationibus munera praebeantur. Nam exigui panis aerisque commercio peccatorum nobis confertur impunitas. Sciendum est etiam quia sicut 94 divites multos, ita pauperes Dominus fecit: quatenus sit Dominum rogandi necessitas, ut qui nihil horum passus est, timeas ne forte patiaris. Pasce ergo qui sanus es debilem tamquam in carne calamitatis exemplum. Pasce igitur pauperem, dives, cujus forsitan portionem a Domino Deo nostro, ut eum pasceres, accepisti. Pasce jejunum, ut pars ejus tibi sublata detur alii largienti. Pasce fame morientem: quisquis enim pascendo servare hominem 95 poteris, si non paveris, occidisti. Anticipentur etiam tacentium desideria mendicorum; quoniam legimus: Beatus qui intelligit super egenum et pauperem, in die mala liberabit eum Dominus (Ps. XL, 2) . Demus itaque eleemosynam egentibus, antequam petant, ne prae nimia necessitate 412 clamando cunctantes nos exigere videantur. Praebeamus eis collatorum nobis coelestium munerum vel aliquam portionem, ne poenales ob segnitiem feneratori nostro reddamus usuras (Luc. XVI, 2) . Cogitemus illum divitem qui propter micas panis [Supp. pauperi denegatas] guttam aquae petiit, nec accepit. Recolamus viduam illam quae in gazophylacium duo aera mittendo (Luc. XXI, 2) , totum quem habuit Domino obtulit victum. Et nos fratribus vel quod nobis superat demus. Nec sane tristes, ut hypocritae, divina debemus exercere mandata; sed agamus Deo gratias nostrae largitatis auctori, 96 et orantes assidue praebeamus egentibus substantiam vitae temporalis, ut vitam consequamur aeternam; praestante Domino nostro Jesu Christo, qui vivit et regnat in saecula saeculorum. Amen.
 
 ### SERMO V. De Passione Domini I.
 
 
-[0491B] {#pl.54.0491b}
+[491B] {#pl.54.491b}
 SERMO V. De Passione Domini I.
 Ex ms. Lectionario Bergomensi S. Alexandri in Columna, ubi S. Leoni tribuitur; sed auctor posterior est, qui initio sermonis nonnulla excerpsit ex Leonis serm. 52, de Pass. 1, c. 1.
 
 ### CAP. I.
 
 
-[0491C] {#pl.54.0491c}
+[491C] {#pl.54.491c}
 CAP. I.
 Post illam humanae praevaricationis primam et universalem ruinam, ex qua per unum hominem peccatum intravit in hunc mundum, et per peccatum mors (Rom. V, 12) ; nemo jam diaboli dominationem, nemo vincula dirae captivitatis evaderet; nec cuiquam reconciliatio ad veniam, aut reditus pateret ad vitam; nisi coaeternus et 97 coaequalis per omnia Deus Patris Filius, etiam hominis esse filius dignaretur, et pro omni humana redemptione et salute carnaliter in cruce penderetur [Leg. appenderetur, seu penderet] . Totius enim humani generis hoc fuit causa redemptionis et salutis, quod ipse Deus in homine vere passus, vereque mortuus est, vereque resurrexit a mortuis, ut vere hominibus credentibus sibi, et in voluntate ejus morientibus [ Forte manentibus] regni coelestis januas aperiret, atque nos ab aeterna nocte et punitione redimeret. Multas enim atque diversas pro nobis sustinuit injurias, non suis exigentibus culpis, qui nullum umquam peccatum fecit, sed nostra tantum necessitate, qui tam duris fuimus vinculis catenati, et in tam profundum mortis barathrum devoluti, ut nisi per ejus immensam clementiam, per ejusque humanam passionem et mortem non possemus absolvi, nisi ipse morte sua aeternam a nobis auferret, nisi ipse diaboli vires frangeret, atque ad coelestia secum regna perduceret, et nobis omnibus iter suave 413 ac leve, volentibus in sua voluntate permanere, ad coelestia regna donaret.
 
 ### CAP. II.
 
 
-[0491D] {#pl.54.0491d}
+[491D] {#pl.54.491d}
 CAP. II.
 Quapropter, fratres charissimi, quid nobis pro tantis beneficiis Dei agendum est, nisi ut moriamur mundo et concupiscentiis ejus? Mortificantes in nobis carnalia desideria in vigiliis, in jejuniis, in castitate, in tolerantia adversitatis, in perseverantia bonitatis, in orationibus nosmetipsos. Deo jugiter commendemus poenitendo. deflendo atque confitendo peccata nostra, eleemosynisque nos ab aeternis suppliciis redimentes, ut ita divina ope suffulii, illic quo nos sua morte reduxit Dominus Deus noster, in aeterna mereamur beatitudine permanere: praestante Domino nostro Jesu Christo, cui est honor et gloria in saecula saeculorum. Amen.
 
 ### SERMO VI. De Passione Domini II.
 
 
-[0492A] {#pl.54.0492a}
+[492A] {#pl.54.492a}
 SERMO VI. De Passione Domini II.
 Ex eodem Lectionario Bergomate Leoni inscriptus. Ejusdem auctoris esse videtur ac praecedens sermo; nonnulla enim similiter excerpta sunt ex Leonis serm. 56, de Pass. Domini 5, c. 1.
 
@@ -237,27 +212,27 @@ Ex eodem Lectionario Bergomate Leoni inscriptus. Ejusdem auctoris esse videtur a
 CAP. I.
 
 
-[0492B] {#pl.54.0492b}
+[492B] {#pl.54.492b}
 Christianae spei, dilectissimi, vera ratio et principalis causa crux Christi est: quae, licet Judaeis sit scandalum, gentibus autem stultitia (I Cor. XI, 23) , quod indignum eis videbatur Dei Filium tantas pro salute mundi pati injurias, nobis tamen Dei virtus est, qua nos credimus liberatos, et Dei sapientia, qua nos credimus et intelligimus, immo cognoscimus a Deo manentes [ Forte deest esse] in opere mandatorum ejus. Unde summum hoc et potissimum divinae misericordiae sacramentum semper quidem est in cordibus nostris cum omni dignitate retinendum, sed maxime cum recursus passionis Domini celebratur. Nobisque nihil, quod pro nobis humiliter atque sublimiter gestum est in Dei Filio, aut secundum hominem impossibile, aut secundum se videbatur indignam. Totum hoc veraciter credamus et veneremur, nec cum impiis Judaeis pro scandalo, nec cum gentilibus incredulis pro stultitia condemnemus. Justus enim et misericors Deus, qui nos condidit ac redemit, cum nos mortui eramus per peccatum, voluit ad redemptionem nostram, suam exercere Divinitatis potentiam. Sed etiam humana hoc fieri passione voluit cum potentia dignitatis, ut homo perditus per hominem liberaretur.
 
 ### CAP. II.
 
 
-[0492C] {#pl.54.0492c}
+[492C] {#pl.54.492c}
 CAP. II.
 Sic ergo medicina aegris, reconciliatio reis, sic redemptio est impensa captivis, ut condemnationis humanae justa sententia justo liberationis opere solveretur. Nam si pro peccatoribus sola se opponeret Deitas, non tam ratione diabolum vinceret quam 414 potestate. Admisit ergo Filius Dei impias manus ad interficiendum se corpore, ut mortem aeternam perimeret in omni humano genere, et ad aeternam immortalitatem et beatitudinem atque angelorum consortium gloriose produceret ipsum genus humanum. In omnibus autem quae illi Judaeorum insania contumeliose et procaciter interebat, nostra diluebantur peccata, nostrae expiabantur offensae: quia natura humana, quae rea per peccatum fuerat atque captiva, in Christo innocens patiebatur, et libera ab omni culpa, ut peccata tolleret, et omnibus in se credentibus veniam delictorum per poenitentiam tribueret et confessionem.
 
 ### CAP. III.
 
 
-[0492D] {#pl.54.0492d}
+[492D] {#pl.54.492d}
 CAP. III.
 Proinde, fratres, recordemur jugiter quam glorioso pretio redempti simus, et de quam dura damnatione diaboli liberati. Studeamus, quantum possumus, Domino largiente, tam gloriosam redemptionem nostram bonis operibus imitari, et quae his diebus segnius ac tardius de nostra correctione vel emendatione fecimus, saltem his paucis diebus nostram studiosissime operemur salutem. Sini jejunia nostra fructuosa, ut quae corpori nostro subtrahitur, indigentis proximi caro reparetur. Accipiat indulgentiam delinquens in nobis, ut nos a Deo mereamur indulgentiam peccatorum. Sit nostra pura confessio, sit poenitentia dura, oratio lacrymosa, assiduae vigiliae cum operibus misericordiae. Mortificetur carnis concupiscentia, ut animae nostrae crescat aeterna salus et gloria. Per Dominum nostrum Jesum Christum, cui est honor et gloria per omnia saecula saeculorum. Amen.
 
 ### SERMO VII. In Dominica Palmarum.
 
 
-[0493A] {#pl.54.0493a}
+[493A] {#pl.54.493a}
 SERMO VII. In Dominica Palmarum.
 Nunc primum editur ex quatuor Lectionariis Vat. 1276 basilicae S. Petri 106, Patavino Eremitanorum 112, et alio capituli Veronensis, in quibus, etsi Leoni tribuitur, stylus tamen Leonem non sapit.
 
@@ -268,72 +243,66 @@ Scripturam quidem Hebraici exitus, et verba mysterii, fratres charissimi, audist
 ### CAP. II.
 
 
-[0493C] {#pl.54.0493c}
+[493C] {#pl.54.493c}
 CAP. II.
 Multa quidem et alia plura a prophetis praedicta sunt in paschale mysterium Jesu Christi. Ipse enim adductus est ut agnus, occisus ut ovis, velut ab Aegypto nos a mundi cultura redemit, et salvavit nos de manu diaboli quasi de manu Pharaonis; et consignavit animas nostras proprio spiritu, et membra corporis nostri suo sanguine pretioso. Hic est qui 99 in confusionem mortem induxit, et diabolum in planctu constituit. Hic est qui iniquitatem percussit, et injustitiam, sicut Moyses Aegyptum sterilitate damnavit. Hic est qui nos eripuit de servitute ad libertatem, de tenebris ad lucem, de morte ad vitam, a tyrannide in regnum perpetuum. Hic est qui in multis multa sustinuit. Hic est qui in Abel occisus est, et in Isaac pedibus colligatus est, et in Jacob peregrinatus est, et in Joseph venumdatus est, et in Moyse obvolutus est, et in amnem a matre expositus, et in agno jugulatus, et in Davide persecutus, et in prophetis exhonoratus. Hic est qui in terra sepultus est, et resurgens a mortuis ad coelorum excelsa conscendit. Hic est agnus sine voce, hic est qui de grege assumptus est, ac victimam vespere immolatus est, qui in nocte sepultus est. 100 Hic est Jesus Christus Dominus noster, qui surrexit a mortuis, et de inferiori sepulcro hominem resuscitavit ad vitam.
 
 ### CAP. III.
 
 
-[0493D] {#pl.54.0493d}
+[493D] {#pl.54.493d}
 CAP. III.
 Hic itaque in medio Jerusalem interfectus est. A quibus? Ab Israel. Quam ob causam? Quia claudos eorum curavit, et leprosos mundavit, coecos illuminavit, et mortuos resuscitavit. Quid fecisti, o Israel, tam novam injustitiam? Ignobilitasti eum qui te nobilem fecerat. Ignominiasti eum qui te glorificaverat. Renuisti eum qui te praedicaverat. Occidisti eum qui te vivificaverat. Nonne scriptum est, Non effundas sanguinem innocentem (Deut. XIX, 10) , ne pessime moriaris? Ego, inquit Israel, hoc feci, quia pati eum oportuit. Erras, o Israel, cum taliter sapis. Pati eum oportuit, sed non per te, oportuerat eum crucis suspendi patibulo, sed minime per tuam dexteram debuit fieri. Hac, o Israel, voce ad Dominum clamare debueras: O Domine, si voluntas tua ita decrevit, ut Filius tuus patiatur, 416 sed minime per me patiatur. Plane ab alienigenis dijudicetur, ab incircumcisis, a quolibet tyranno clavis configatur. Absit ut per me haec impia perpetrentur. Hac, o Israel, voce proclamare minime voluisti, nec inferre in Dominum tuam manus proprias pepercisti. Non es inter opera ejus. Nullam tibi incussit verecundiam, cum manus arida proprio corpori restituta esset incolumis? neque cum obturati oculi patefacti fuissent? neque cum dissoluta membra per ejus consolidata sunt vocem? Sed neque recens illud erubuisti miraculum, quo jam quadriduanus mortuus ad vocis ejus imperium de sepulcro surrexit? O Israel, tanta mirabilia Christi vidisti, et semper in infidelitate permansisti? Tu quidem universa haec praetervolans ad necem Dominum praeparasti. Parasti enim acutissimos clavos, testes mendaces, fel quoque, et gladium, ut homicidae latroni. Intulisti etiam verbera ejus corpusculo, et in capite ejus coronam spineam posuisti, et manus ejus illas bonas, quae te de humo plasmaverant, vinculi colligasti, et bonum illud os ejus, per quod tu cibatus es vita, e contrario felle cibasti. In magna diei festivitate tuum Dominum peremisti. Et tu quidem epulis fruebaris, ille autem famis patiebatur esuriem. Tu bibebas vinum, et panem edebas; ille autem acetum et fel. Tu eras splendidus corpore, et ille confectus moeroribus. Tu exsultabas, et ille tribulabatur. Tu psallebas, et ille judicabatur. Tu choros ducebas, et ille in tumulo condebatur. Tu quidem in mollitiei strato jacebas, ille autem in sepulcro et loculo. O impiissime Israel, qui hanc novam injustitiam perpetrasti, novis tuum Dominum subjiciens passionibus, peremisti Dominatorem tuum et Factorem tuum, qui te honoravit, qui tibi Israel nomen imposuit. Tu autem Israel nequaquam inventus es.
 
 ### CAP. IV.
 
 
-[0494C] {#pl.54.0494c}
+[494C] {#pl.54.494c}
 CAP. IV.
 Non vidisti Dominum, nec Deum intelligere voluisti. Nesciebas, o Israel, quoniam hic est Primogenitus Dei, qui ante luciferum genitus est (Ps. CIX, 3) ? Hic fuit qui te in Aegyptum perduxit, atque ibi te conservans alimentum exhibuit. Hic est qui ad te transmissus est, qui parentes tuos curavit, qui mortuos suscitavit. Hic est in quem inique gessisti, quem trucidasti. Hic est quem vendidisti. Idcirco, o Israel, quia supra Dominum non contremuisti, impugnatus ab hostibus contremuisti; super Dominum non formidasti, super Dominum non ejulasti, super mortuos filios ejulasti. Quia dereliquisti Dominum, nec invenieris ab eo. Allisisti Dominum, et tu quoque ad terram allideris. Et tu quidem jaces in terra; ille autem surgens a mortuis transvectus est ad altitudinem coeli. Nunc ergo venite, universae familiae hominum, qui 417 estis commixti delictis, et remissionem accipite peccatorum. Ego enim sum vestra remissio, ego Pascha salutis, ego Agnus qui pro vobis sum jugulatus, ego vestra redemptio, ego vita, ego vestra sum salus, ego vestra sum resurrectio, ego vester sum Rex. Ego vos resuscitabo per dexteram meam. 418 Hic est Dominus noster, qui fecit coelum et terram, qui in ligno suspensus est, qui in terra sepultus, qui surrexit a mortuis, ascendit ad excelsa coelorum; qui vivit et regnat cum Patre et Spiritu sancto in saecula saeculorum. Amen.
 
 ### ADMONITIO IN SEQUENTEM SERMONEM.
 
 
-[0494D] {#pl.54.0494d}
+[494D] {#pl.54.494d}
 ADMONITIO IN SEQUENTEM SERMONEM.
 
 
-[0495] {#pl.54.0495}
+[495] {#pl.54.495}
 In editionibus Latinis S. Joannis Chrysostomi hom. 7 de Resurrectione editus est, et nunc quoque in Breviario monachorum congregationis Casinensis Chrysostomi nomine inscriptus legitur. Cum vero non Graeci, sed Latini antiqui auctoris manifeste sit, sicut et alii earumdem editionum sermones Chrysostomo perperam attributi, hinc in Graecis hujus doctoris editionibus desideratur. Porro in manuscriptis collect. 1 et 2 ac in duobus recentioribus Lectionariis Vat. 6451 et 6452 Leoni inscriptum reperimus; eumque P. Joannes Chrysostomus Trombellius, qui editiones Latinas Chrysostomi non consuluit, ex ms. Bononiensi collect. 2 veluti ineditum Leonis nomine impressit inter veterum Patrum Opuscula tom. II. part. I, pag. 231, ubi tamen eumdem Leoni suppositum censuit Stylus a Leonino non multum discrepat: intercalaris vero formula Dilectissimi, quarter repetita, Leonem nostrum praeferre posse videtur. Auctor certe Latinus est, et alicujus quidem Occidentalis Ecclesiae episcopus, in qua ritus vigebat legendi capitulum Evangelii S. Joannis, In principio erat Verbum, ipso Paschatis die, seu in vigiliis Paschae, ut illa indicant: Evangelista qui lectus est, Et lux, inquit, quae in tenebris lucet, etc., nec non quae ante finem subjiciuntur: Audistis evangelistam dicentem hodie quia quicumque in Deum credunt, hi filii Dei sunt. Dedit enim potestatem filios Dei fieri his qui credunt in nomine ejus, qui non ex sanguinibus, neque ex voluntate carnis, neque ex voluntate viri, sed ex Deo nati sunt. Quae verba dicta neophytis in paschali nocte baptizatis, rationem ejus capituli legendi probe insinuant, ut scilicet illi ex ea lectione intelligerent divinum donum, quo Dei Filius natus filius hominis, ipsos homines per baptisma regeneratos ad dignitatem evexit filiorum Dei. Cum vero nulla Romanae Ecclesiae documenta a Cassandro, Hitorpio, Mabillonio, Frontone, cardinali Thomasio atque Martene edita hunc ritum praeferant, licet Leonis aevo posteriora sint, impediunt tamen ne quis Leonem hujus sermonis auctorem affirmet.
 Hic autem ritus erat in Africa celebris, uti discimus ex Augustini serm. 119 et 120, in quibus idem Evangelii capitalum explicatur: quos quidem sermones PP. Maurini not. 1 in Sermonem 119, non in die Paschae, sed in nocte sabbati sancti habitos putant. Hinc alicui Africano hic sermo adjudicandus videtur. Ut vero nihil dubitationis supersit, duo Lectionaria Vaticana 1270 et vetustissimum 3835 eum Augustino inscribunt; cui pariter eumdem convenire confirmat interpretatio antiqua versiculorum psal. 117 et 125, quam apud Augustinum iisdem verbis expressam reperimus. Hunc unum sermonem, licet in Chrysostomo olim editum, appendici inseruimus, quia omnium maxime Leone dignus, ex nostris codicibus emendari aliquot in locis potuit.
 419
 SERMO VIII. De Resurrectione Domini I.
 
 
-[0495A] {#pl.54.0495a}
+[495A] {#pl.54.495a}
 
 ### CAP. I.
-
-### CHAPTER I.
 Licet omnes solemnitates, dilectissimi, quae in Ecclesiis pro Dei honore celebrantur, sanctae sint atque venerabiles, tamen hodierna Dominicae resurrectionis dies peculiarem festivitatem habet. Ideo utique quia omnes alii dies viventium in se tantum continent gaudium, haec etiam laetitiam defunctorum. Communis est ergo 101 infernis simul et supernis ista festivitas: quia resurgens a mortuis Dominus et illic festivitatem dedit ubi mortem vicit, et isthic ubi victor 102 a morte remeavit; et ideo 103 Psalmista bene de hac peculiariter die dicit: Haec est dies quam fecit Dominus, exsultemus et laetemur in ea (Ps. CXVII, 24) . 104 Annuntians enim Dominicam resurrectionem, non supernis tantum, sed etiam infernis diem salutiferae exsultationis 105 indixit: quia descendente in tenebrosam inferorum caliginem Domino, etiam tunc illic absque dubio dies splendidissimus fuit, ubi Salvator illuxit. Unde pulchre evangelista qui 106 lectus est, Et lux, inquit, in tenebris lucet, et tenebrae eam non comprehenderunt (Joan. I, 5) : quia licet in tenebras Dominus descenderit, tenebrarum tamen obscura non sensit. Tenuit in illo noctis horrore inviolabilem majestatis suae splendorem 107 lux sempiternae naturae; ac sic non lux a nocte, sed nox a luce superata est.
 
 
-[0495B] {#pl.54.0495b}
+[495B] {#pl.54.495b}
 
 ### CAP. II.
 
-### CHAPTER II.
 
-
-[0496A] {#pl.54.0496a}
+[496A] {#pl.54.496a}
 Laetemur ergo, dilectissimi, et exsultemus in Domino. Hodie enim nobis a Domino data est lux salutis, secundum illud quod 108 idem psalmista in consequentibus ait: Deus Dominus et illuxit nobis (Ps. CXVII, 27) . 109 Et quod adhuc additur: Constituite diem solemnem in confrequentationibus usque ad cornu 420 altaris; 110 completum etiam hodie in Ecclesia Dei video. Nam cum usque ad cornu altaris religiosis conventibus 111 plena sit, ipsam Scripturam sanctae Ecclesiae plenitudo complevit. Dies ergo 112 hic, dilectissimi, dies est resurrectionis et vitae. 113 Reddit eum per Quadragesimam gratiorem delectabilior fidei gratulatio: quia ad tristitiam reorum 114 juncti sunt dies remissionum, ut patientiam utique statim remuneratio consequatur, secundum illud: Qui seminant in lacrymis, in gaudio metent (Ps. CXXV, 5) . Quicumque ergo seminastis in lacrymis, capite praemia exsultationis. 115 Sciat se unusquisque, quo majora seminavit semina fletuum, majores fructus capere gaudiorum. Species ergo futurarum beatitudinum jam 116 in praesentibus continetur. 117 Sicut enim nunc est relaxatio post districtionem, sic in futuro erit requies post laborem.
 
 
-[0496B] {#pl.54.0496b}
+[496B] {#pl.54.496b}
 
 ### CAP. III.
-
-### CHAPTER III.
 Unde obsecro, dilectissimi, cum universa Ecclesia praecipue vos qui in novam salutem regenerati candida indumenta sumpsistis, ut munus quod accepistis purum immaculatumque teneatis, ut 118 nitorem vestri habitus etiam in conversatione servetis, et tam candida sint corda vestra quam vestimenta vestra. Audistis evangelistam dicentem hodie quia quicumque in Deum credunt hi filii Dei sunt. 119 Dedit enim potestatem filios Dei fieri his qui credunt in nomine ejus, qui non ex sanguinibus, neque ex voluntate carnis, neque exvoluntate viri, sed ex Deo nati sunt (Joan. I, 12) . Ergo et vos non estis nunc ex carnis conceptu editi, sed ex Deo Patre generati. Superest ut conservetis 120 per sanctam vitam et conversationem sanctae originis dignitatem. Et vere juxta id quod Apostolus ait: Sicut modo geniti infantes rationales sine dolo lac concupiscite, ut in eo crescatis in salutem (I Petri II, 2) . Et pax Dei, quae exsuperat 421 omnem sensum, custodiat corda 121 vestra. Per Dominum nostrum Jesum Christum, 122 cui est honor et gloria per omnia saecula saeculorum. Amen.
 
 ### SERMO IX. De Resurrectione Domini II.
 
 
-[0497A] {#pl.54.0497a}
+[497A] {#pl.54.497a}
 SERMO IX. De Resurrectione Domini II.
 
 
-[0497B] {#pl.54.0497b}
+[497B] {#pl.54.497b}
 Nunc editus ex Lectionario Patavino S. Antonii, ubi perperam Leonis papae nomen praefert.
 
 ### CAP. I.
@@ -343,28 +312,28 @@ In ista die sancta, fratres charissimi, in ista die inclyta atque egregia, in is
 ### CAP. II.
 
 
-[0497C] {#pl.54.0497c}
+[497C] {#pl.54.497c}
 CAP. II.
 Sed jam corde caeca Judaeorum turba, qui legem habebant, et non intelligebant, psalmum tertium cantabant, sed Trinitatem Domini non agnoscebant. Psalmus enim tertius habet: Ego dormivi, et somnum cepi, et resurrexi, quoniam Dominus suscepit me (Psal. III, 6) : dum scilicet intenti et parati ad confusionem discipulorum, meruerunt invenire confusionem animarum suarum. Dicunt enim Pilato, quia seductor ille dixit, quod tertia die resurget, ponantur, inquiunt, milites, ne veniant ejus discipuli, et furentur eum (Matth. XXVII, 63) . Si clausus erat tumulus discipulis, numquid claudi potuit sanctis angelis? An forte non poterat de 422 signato sepulcro resurgere, qui potuit de Virgine signata procedere? Signata fuit Virgo vera, et signata est sepultura vera. Generavit sine viro Virgo vera, et janua facta est in sepulcro signatura vera. Dum enim adsunt isti custodes, non jam custodes, sed testes, illi poterant custodire, sed Deus disposuerat Filium suum resuscitare: angelus enim Domini descenderat de coelo: videntes custodes expavescunt. Non potuerunt videre illum sublimem angelum, qui pleni erant falsitate Judaeorum. Permittuntur mulieres videre angelum, quia venerant flentes ad monumentum. Quibus dixit gaudium magnum: Scio quod Jesum quaeritis crucifixum: non est hic, sed surrexit, sicut dixit: venite et videte locum ubi positus erat Dominus (Matth. XXVIII, 5) . O gaudium non solum illis multeribus, sed omnium fidelium atque credentium renatorum! Surrexit, inquit.
 
 ### CAP. III.
 
 
-[0498A] {#pl.54.0498a}
+[498A] {#pl.54.498a}
 CAP. III.
 Sed ut breviter dicam quod olim fuerat praefatum; David ille rex plenus Spiritu sancto veraciter cecinit in psalmo: Resurrexit Dominus tamquam dormiens (Ps. LXXVII, 65) . Quid plurima dicam per longum? Sufficiat jam fidei, quod explicare non praevalet sermo. Quis noctis praeteritae gravem laborem, quis diei hujus comprehendere potest splendorem? Dies iste omnibus Christianis immensa gaudia propinavit, dum eum nobis Christus caeteris diebus meliorem fecit. Exsultemus ergo, charissimi, et laetemur in eo, quia haec est dies quam fecit Dominus. Puto enim, fratres, quod iste dies solus magnus dicendus est, et dies in quo verus nobis resuscitatus est dies. Iste enim dies lucet in tenebris, et tenebrae eum non comprehenderunt. Tenebras dico Judaeos, qui dum diem Christum negaverunt, lumen quod acceperant perdiderunt: dum enim clamant, Crucifige, crucifige, factae sunt tenebrae medio die. Ergo quia Judaei Christum per noctem comprehendere voluerunt, inde in tenebris remanserunt. Gentes autem, et incolae nationes, quae a tenebris idolorum discesserunt, dies perfici meruerunt, dicente Apostolo: Qui eruit nos de potestate tenebrarum, et transtulit in regnum majestatis suae (Col. I, 13) : unde et alio dicit in loco: Filii lucis, inquit, sumus, et filii diei (I Thess. V, 5) , non sumus noctis nec tenebrarum: sicut in die honeste ambulemus (Rom. XIII, 13) . Exsultemus ergo, charissimi, omnes cum omnibus, quia haec est dies quam fecit Dominus.
 
 ### CAP. IV.
 
 
-[0498C] {#pl.54.0498c}
+[498C] {#pl.54.498c}
 CAP. IV.
 Quid tibi profuit, inquam, serpens, iniquitas tua, aut quid valuit de crudelitate persecutio tua? Ecce surrexit de sepulcro quem vos Judaei fixistis in ligno. Hodie visus est vivus qui putabatur occisus. Muni diligenter, Judaee, crudelitatis sepulcrum, adjice custodias militum, manda vigilias nocturnorum secretorum, ut probes mortuum quem noluisti cognoscere vivum. 423 Dedisti Judae discipulo argenti pretium, ut occisum Christum poneres in sepulcrum: da tantumdem custodibus argentum, ut falsum audias a discipulis furatum. Erogate, erogate argentum in facinus vestrum. In vanum dumtaxat vigilatis ad sepulcrum nocturnum. Jam surrexit, jam coelos ascendit, jam glorificatus est propter nos, qui se humiliavit propter nos. Quid enim estis acturi, facti ex amicis acerrimi inimici? Quem tanto zelo fixistis in ligno, ipse sedet ad dexteram Patris in coelo, ipse est qui venit in nomine Domini, Deus Dominus, et illuxit nobis. Nobis illuxit, et vos subjecit sub pedibus nostris. Pater enim nobis complevit quod suo Filio promisit. Quid enim nobis complevit, et quid Filio promisit? Psalmus dicit. Dixit, inquit, Dominus Domino meo: Sede a dextris meis, donec ponam inimicos tuos scabellum pedum tuorum (Ps. CIX, 1) . Ecce enim Christus ad dexteram Patris sedet in coelo, et vos Judaeos nostris pedibus subjecit in terris. Cum Judaea ferox quem occideres comparasti, servares tibi quod emeras, non perderes quod habebas. Ecce argentum perdidisti, et quem comparasti non possedisti.
 
 ### SERMO X. De Resurrectione Domini III.
 
 
-[0499A] {#pl.54.0499a}
+[499A] {#pl.54.499a}
 SERMO X. De Resurrectione Domini III.
 Ex eodem codice Patavino S. Antonii, in quo Leoni pariter tribuitur.
 
@@ -375,14 +344,14 @@ Evangelium Christi maxime declaratur, quoniam ejus resurrectio praedicatur. Habe
 ### CAP. II.
 
 
-[0499B] {#pl.54.0499b}
+[499B] {#pl.54.499b}
 CAP. II.
 Nunc toleremus praesentia, amemus futura: blandimentis saeculi non delectemur, terroribus saeculi non frangamur. Deus cum nobis blanditur, vitam aeternam pollicetur; et cum nos terret, de gehenna minatur. Quantumvis blanditur mundus, habe delectationem illam de qua psalmus ait: Delectationes 424 in dextera tua usque in finem (Ps. XV, 11) . Ibi jam Christus sedens, in dextera sua protegit. Inde se ostendit caput esse nostrum. Videt laborantia membra sua, videt in magnis tentationibus vexari corpus suum; et putatis quod caput suum curam non gerat de corpore suo? Si possunt oculi tui, ne offendas, non curare; aut aures tuae recusare audire remedia unde saneris; aut lingua tua loqui nolit pro vulnere tuo, aut manus tuae possunt labores recusare, ne succurrant alicui laboranti membro tuo; potest et Dominus noster Jesus Christus non curare quid agamus, vel quomodo laboremus. Quid opus est nobis dicere? Ipsum clamantem audite: Saule, Saule, quid me persequeris (Act. IX, 4) ? Cui pro membris suis ita dicebat, membrum suum facere volebat. Dignetur Dominus Jesus Christus et de nobis facere membra utilia, cui est gloria in saecula saeculorum. Amen.
 
 ### SERMO XI. In Ascensione Domini.
 
 
-[0499C] {#pl.54.0499c}
+[499C] {#pl.54.499c}
 SERMO XI. In Ascensione Domini.
 Editus a Quesnello ex codice S. Petri Corbeiensis, in quo S. Leoni tribuitur.
 
@@ -390,178 +359,150 @@ Editus a Quesnello ex codice S. Petri Corbeiensis, in quo S. Leoni tribuitur.
 CAP. I.
 
 
-[0499D] {#pl.54.0499d}
+[499D] {#pl.54.499d}
 Hodie, fratres, victoria Christi completa est, hodie triumphalia vexilla ejus eriguntur. De spoliatione sua dolet cum principe suo tartarus; de restauratione damni sui gaudet coelestis exercitus. Hodie caro illa, quae de terris sublevata est, ad dexteram Patris collocata est, quia omnes ei naturae prostratae sunt, et omnis principatus et potestas ante eam incurvata est. Hodie via nova, de qua dicit Apostolus (Heb. X, 20) , nobis initiata est: quia per carnem Christi aditus coeli, per quem nulla prius caro transierat, reseratus est: quam adhuc viventem idem Apostolus dicit, quia haec membris Christi suo tempore per eamdem intraturis praeparata est. Hodie apertio libri perfecta est, quem nemo potuit aperire, nisi agnus qui occisus est: quoniam sacramenta ejus revelata sunt, cum ea quae in lege et prophetis inveniuntur, consummata dispensatione humanitatis ejus hodie completa sunt. Descendit primo Christus, ut nostrae particeps fieret naturae: postremo ascendit, ut suae nos participes faceret gloriae. Descendens temporali conversatione visibilibus miraculis quasi lactavit infantos; ascendens dedit dona hominibus, quibus cruditi [Al. enutriti] et quasi in virile rubur educati jam temporalem ejus visionem non appeterent, sed quo eos praecesserat, toto jam desiderio sequi studerent.
 
 ### CAP. II.
 
 
-[0500A] {#pl.54.0500a}
+[500A] {#pl.54.500a}
 CAP. II.
 Quia ergo temporali ejus praesentia viduati sumus, ad aeternam ejus vi ionem tota intentione festinemus. Dicamus ei ex voce Psalmistae: Tibi dixit cor meum: Quaesivi vultum tuum, vultum tuum, Domine. 425 requiram: ne avertas faciem tuam a me (Ps. XXVI, 14) . Tota enim dispensatio humanitatis Christi nihil aliud intendit, nihil aliud fecit, nisi ut intentionem nostram ad superna dirigeret, et expleto tempore nostrae mortalitatis, ad manifestam visionem sui perduceret, perductos aeterna vultus sui gloria satiaret. Quia, testante Apostolo, Videbimus eum sicuti est (I Joan. III, 2) . Unde Psalmista: Satiabor, cum manifestabitur gloria tua (Ps. XVI, 15) . Haec sunt bona, Jerusalem, quae oculus non vidit, nec auris audivit, nec in cor hominis ascendit: quae praeparavit Deus diligentibus se (I Cor. II, 9) . Haec bona quantum poterat in aenigmate contuebatur Psalmista cum diceret: Quid enim mihi est in coelo, et a te quid volui super terram (Ps. LXXI, 25) ? Admirando dicebat: Quid mihi est in coelo, etc.? quia coelestis gloriae magnitudinem, nec dicendo explicare, nec cogitando sufficiebat comprehendere.
 
 ### CAP. III.
 
 
-[0500B] {#pl.54.0500b}
+[500B] {#pl.54.500b}
 CAP. III.
 Haec ergo esuriamus, haec sitiamus, quoniam ad hoc Pontifex summus pro nobis praecursor in vera sancta sanctorum, ad dexteram scilicet Patris, ascendit, ut spem membrorum suorum confirmaret, eo secuturam gregis humilitatem, quo suum credit praecessisse pastorem. Sic enim ipse Dominus promittit discipulis: Ubi fuerit corpus, ibi congregabuntur et aquilae (Luc. XVII, 37) . Aquilas vocat sanctos qui cupiunt dissolvi et esse cum Christo (Philip. I, 23) . Fertur enim natura esse aquilarum ultra mare odoratu suo cadavera sentire, et eo celeri volatu suo ad saturandam esurtem suam festinare. Haec ergo esuries aquilarum desiderium sanctarum significat animarum, quae caput suum extra mundi turbines in summa quiete locatum fidei naribus sitientes [An. sentientes] , spei volatu praesentiae Conditoris vellent assistere, et satietate vultus ejus sine fine gaudere. Haec quippe hujus solemnitatis est ratio, ut Christum ad dexteram Patris jam regnare credamus, et interim eum quasi geminis virtutum alis, charitatis scilicet et spei, subsequamur; ut cum tradiderit regnum Deo et Patri (I Cor. XV, 24) , cum eo sine fine regnemus.
 
 ### CAP. IV.
 
 
-[0500C] {#pl.54.0500c}
+[500C] {#pl.54.500c}
 CAP. IV.
 Igitur secundum quod hortatur Psalmista, quia Dominus regnavit, exsultet terra (Ps. XCVI, 1) , id est Ecclesia; exsultet in fide, quoniam tu Dominus altissimus super omnem terram, nimis exaltatus es super omnes deos (Ibid., 9) . Exsultet in spe, quoniam replebimur in bonis domus tuae. Exclamemus ex medullis cordis cum Apostolo: Quis nos separabit a charitate Christi? tribulatio, an angustia? an fames. an nuditas, an gladius (Rom. VIII, 35) ? Cum enim de spe perduxerit nos ad speciem, erit Deus omnia in omnibus (I Cor. XV, 28) . Ipse cibus et potus, ipse vestitus, et omnia quae honeste cogitari et desiderari possunt ab omnibus. Hoc donativum Christi milites concupiscant, et militiam suam non deserant, donec haereditatem immarcescibilem ab imperatore suo completo agone percipiant.
 
 
-[0500D] {#pl.54.0500d}
+[500D] {#pl.54.500d}
 426
 SERMO XII. De sanctissima Trinitate.
 Nunc primum in lucem emissus ex Lectionario capituli Veronensis, in quo inscribitur: Homilia S. Leonis papae super cap. XV Evangelii S. Joannis, vers. 26.
 Ex multis S. Evangelii locis invenimus quia discipuli ante adventum Spiritus sancti minus capaces erant ad intelligenda arcana divinae sublimitatis, minus fortes ad toleranda adversa humanae pravitatis. Sed eis adveniente Spiritu sancto cum augmento divinae agnitionis data est constantia incendi adversi mundi hujus. Unde nunc illis Dominica promissione dicitur: Cum venerit Paracletus, quem ego mittam vobis a Patre, Spiritum veritatis qui a Patre procedit, ille testimonium perhibebit de me, et vos testimonium perhibebitis, quia ab ini io mecum estis (Joan. XV, 26) . Notandum autem in primis quod Dominus Spiritum veritatis et a se mittendum esse testatur, et eumdem mox a Patre procedere subjungit; non quod idem Spiritus aliter a Patre procedit quam a Filio mittitur, sed ideo eum Filius et a se micti et a Patre dicit procedere, ut aliam Patris, aliam esse suam personam designet, ac in eadem distinctione personarum unam esse operationem ac voluntatem suam cum voluntate Patris et operatione denuntiet. Cum enim ejusdem Spiritus gratia datur hominibus, mittitur profecto Spiritus a Patre, mittitur a Filio; procedit a Patre, procedit et a Filio, quia ejus missio ipsa processio est qua ex Patre procedit et Filio. Ve it ex sua spontanea voluntate, qui sicut coaequalis est Patri et Filio, ita eamdem habet voluntatem cum Patre et Filio, Spiritus enim ubi vult spirat (Joan. III, 8) ; et sicut Apostolus enumeratis donis coelestibus ait: Haec omnia operatur unus atque idem Spiritus, dividens singulis prout vult (I Cor. XII, 11) . Adveniens autem Spiritus sanctus testimonium de Domino perhibuit: quia discipulorum cordibus aspirans omnis quae de illo erant sentienda mortalibus clara illis luce revelavit, quod videlicet aequalis et consubstantialis Patri erat ante saecula, quod consubstantialis tactus est nobis in fine saeculorum, quod de Virgine natus sine peccato vixit in mundo.
 
 
-[0501B] {#pl.54.0501b}
+[501B] {#pl.54.501b}
 Finis deesse videtur.
 427
 SERMO XIII. In Natali S. Vincentii martyris.
 
 
-[0501C] {#pl.54.0501c}
+[501C] {#pl.54.501c}
 Leoni ascriptum invenimus in ms. Vallicellano XV, unde in aliquibus editionibus post Leonis Sermones subjectus est. A Quesnello primum in appendicem rejectus, et cum duobus mss, ab eodem recognitus hic exhibetur, qui et Hispanum esse auctorem in monito nostrae praefationi inserto non improbabiliter conjecit. Hoc Quesnelli judicium approbant PP. Maurini, qui hunc sermonem in plerisque codicibus Augustino tributum recuderunt in append. Augustini tom. V, serm. 188.
 
 ### CAP. I.
-
-### CHAP. I.
 Cunctorum licet, dilectissimi, gloriosas martyrum passiones, 123 quos distincta regionibus loca meruerunt, una fides faciat omnibus indiscreto honore venerabiles, propriam tamen sibi in hoc venerationis obsequio illi vindicant dignitatem, qui Ecclesiam Dei et documentis prae caeteris erexerunt, et patrociniis adjuverunt. Inter quos juste beatum levitam Vincentium, cujus confessione et morte Christum incredulis praedicatum incunctanter agnoscimus, catholicis studiis 124 celebramus. Qui ut fidelium devotionem Deo studiosius commendaret, altiori charitatis 125 flammescens affectu, morti sese tandem fideliter obtulit, quo videlicet robur fidei in solidissima petra Christo fundatum sequacibus imitandum daretur; necnon et semen apostolicae praedicationis per cum pluribus disseminatum, ope suae intercessionis tutum, ac perfectae consummationis fruge refertum in coelestibus demum horreis conderetur. Hunc ergo amelius propria venerentur, quem etiam peregrina mirantur: quatenus eis se largiorem exhibeat in beneficiis, quibus se amabiliorem cognoscit in gaudiis, fiatque in ejus solemnitate uberior laetitiae ambitus, de quo fidei crevit effectus.
 
 
-[0502A] {#pl.54.0502a}
+[502A] {#pl.54.502a}
 
 ### CAP. II.
-
-### CHAP. II.
 126 Hujus denique spiritus tanto virtutum munere claruit, ut sacri mini terii fultus officio, qui Filium Dei Dominum nostrum secuturus esset in passione, ejusdem Christi calicem credentibus prius ministraret in salutem. Cujus haustu feliciter mente ebriatus, rabidi hostis atque in Christum saevientis insaniam interritus adiit, modestus sustinuit, securus irrisit, sciens paratus esse 428 ut resisteret, nesciens elatus esse 127 quo vinceret: quia cujus amore spiritalibus armis praemunitus resistebat. ejus adjutorio quidquid poenarum in illum furentis ira excogitabat, insuperabilis fortiter patiendo vincebat. Ideo hunc non laminae ignitae sartaginis, non equulei, non ungulae ferreaeque manus, non vires pavendae caedentium. nec dolor scissorum membrorum, non foci fragor et strepentis in patentibus visceribus salis injectio, Daciani quiverunt aliquatenus subdere jussioni. Sed dum in tantum ejus vecordiae tumor excresceret, ut tantis passionum subactum doloribus aut vicisse aut interemisse se laetabundus extolleret, suscepta spe frustratus, unde victor visus est apparere, inde victus compulsus est erubescere: quoniam quo Dei martyr duriori urgebatur poena, eo ampliori confessionis exsultabat constantia. 128 Unde ipsius passionis vel ultima pervidere, seu memorari, fratres, evidentius placet; quatenus animadvertat sanctitas vestra quo diabolus 129 suum perduxerit dolis ministrum, vel quomodo Christus suum in finem usque servaverit famulum.
 
 
-[0502B] {#pl.54.0502b}
+[502B] {#pl.54.502b}
 
 ### CAP. III.
-
-### CHAP. III.
 Ex quo illud sane erat mirabile, quia quantum iste extrinsecus multiplici poenarum genere contritus arctabatur, tantum intrinsecus exsultante interiori homine dilatabatur; quantumque ille exterius jactantia temporalis potentiae 130 inflabatur, tantum interius despici se perpendens, interiori vexatus homine praefocabatur. Contemni se videns saeviebat, nec in quem jam vindictam inferret inveniebat. Videbat namque desaevientium manus carnificum plus in eo in venire vulneris quam corporis, solumque vigentem 131 spiritum eo stultitiam exprobrare suam, quo provocabat veritatis norma. Quapropter credens quod causam confusionis averteret, si personam quae se spreverat abstentaret, minusque Dacianus erubesceret si Vincentium populus non videret, jussit eum a publico removeri. Sed ne sic quidem careret supplicio, 132 contusa qua jacebat testa substernitur: ut vis acuminis concisam molem superjecti corporis plus discinderet, atque reddita tormentis membra quae se carent obvia susciperent 133 fragmenta.
 
 
-[0502C] {#pl.54.0502c}
+[502C] {#pl.54.502c}
 
 ### CAP. IV.
-
-### CHAP. IV.
 Fallitur tamen vincendi opinione caeca crudelitas. Nam divina bonitas dilectum suum amplius in confessione comitata infert novam tenebris lucem, et tabernaculum 429 splendidum obscurum reddit ergastulum. Fovebat laceros arius medica Dei manus, et venustiori pristinae sanitatis augmento fossi lateris damna supplebat. Inselita igitur hujus luminis claritate perculsi, obstepuere custodes, quin et vocem, angelis hymnum Deo concinentibus, mens pallidi janitoris expavit. 134 Currit exanimis minister ad praesidem, quem gravius relatio nuntii quam ictus erat percussura gladii: et cum non posset ex magnitudine rei tacere quod viderat, tremor judicem occupat, dolor lacerat, furor inflammat; et ne in poenis vincens Vincentius gloriam obtineret martyrii, Citius, inquit Dacianus, pro lucatur e carcere, ne dum insistimus rebellem punire, videamur eum potius victoria coronare. Profertur itaque ex illo tetri carceris barathro, coelesti quidem gratia pulchrior, et si adhuc esset passurus, robustior. Sed ubi desiderium ad regni vocationem tendentis nullo poenarum vel mortis genere frangendum intelligit, jubet invida mens lenioris strati fulcra substitui, ac blandiori eum requie confoveri: scilicet, ut si amoto paululum carnifice, animam quietus exhalaret, diceretur non esse occisus, sed mortuus: quasi non eum poena peremerit, cum quo et poena simul perierit.
 
 
-[0503A] {#pl.54.0503a}
+[503A] {#pl.54.503a}
 
 ### CAP. V.
-
-### CHAP. V.
 Interea beatum Vincentium coelestis aula suscipit, ac beatae felicitatis munere donat. Ad cujus ingressum angelici laetantur spiritus, omnesque simul concives gratulantur sancti. Nosque tibi gratias agimus, Domine Jesu, quod anima tuo digna consortio, quae pertinax tulit supplicium, mendax fugit obsequium; et quae fuit contenta persecutor quod fureret, sit dedignata quod parceret. Cognito igitur sancto ejus abscessu judex insanus, et quia Christus vicisset in Vincentio 135 nesciens Dacianus, illius sibi promittit cadaveris expositione vindictam, cujus gemit ex virtute victoriam. Feris namque et canibus decepta furoris superbia absumendum projici mandat lictoribus: ut tali pastu eorum impleret ventrem quorum ipse gerebat mentem. Sed ut divinis excrescentibus beneficiis majoris victoriae Vincentio gratia 136 conferretur, mittitur corvus, avis amica cadaveribus, expositas corporis dapes servatura jejuna.
 
 
-[0503B] {#pl.54.0503b}
+[503B] {#pl.54.503b}
 
 ### CAP. VI.
-
-### CHAP. VI.
 Hinc, fratres dilectissimi, hinc advertite distincta meritorum obsequia. Etias quondam impias Achab vel Jezabelis manus caute declinans (III Reg. XVII) , in deserto corvis ministrantibus 430 pascitur; assertor autem veritatis Vincentius Daciani rabie peremptus, feris exponitur consumendus; sed corvo famulante servatur illaesus. Obtinuit ergo Elias divino nutu, corvis praestantibus, quo aleretur: praestitum est Vincentio, obsequente quoque corvo, ne comederetur. Qui ut coelitus se custodem designatum ostenderet, adventantes reliquas aves eminus non segni impetu perturbabat: inter quas immanem quoque lupum propius accedentem, veluti qui commissum thesaurum sacrilega audacia attaminare praesumeret, pennis et alis diverberans procul abegit. Sed ille quod non tam ad inferendam venisset injuriam, quam ad augendam miraculi pompam, quadam sui habitudine stupidus indicabat. O impudens furor et stulta vesania! Corvus obsequitur, lupus veneratur, Dacianus persequitur, nec erubescit velle se adhuc lerox perdere, quem mansuefacta bestialis feritas satagebat protegere.
 
 
-[0504A] {#pl.54.0504a}
+[504A] {#pl.54.504a}
 
 ### CAP. VII.
-
-### CHAP. VII.
 Unde ad occulendam martyris laudem, non jam secretum, sed profundum elegit: credens sibi ad delitescendam ejus gloriam non claustra fidem servatura, sed maria: quasi non idem elementi dominus esset, per quem dudum ei carceris abdita coelesti fulgare radiata micuissent. Datur nantis mergendum corpus in fluctibus, ut ad auxilium saltem aequora proficerent, cui ad vincendum Christi militem terra defecisset. Enavigatis itaque magna ex parte freti gurgitibus, projectum inter sorbentes undas praepotens est Dei dextera consecuta, et quae spiritum intulerat in coelum, corpus mox retulit ad sepulcrum. Sic praedicator veritatis, charissimi, nec tormentorum vincitur poenis, nec tenebrosi carceris superatur angustiis. 137 Non a bestiis dilaniatur, non profundo celatur, sed littori redditur, praeconio diffamatur, ut qui vere confessus fuerat nomen Deitatis, veritate sibi adesse experiretur divinae suffragia bonitatis. Cujus gloriosam virtute vitam ita pretiosae mortis gratia decoravit, ut quod vivendo docuit, moriendo constanter 138 astrueret: eratque consequens quatenus ad ejus visionem per mortem attingeret, quem probabilis vitae conversatione semper attestatus fuisset; sciens quod de contemptu praesentis vitae gloria surgit beatitudinis aeternae: praestante Domino nostro Jesu Christo, qui vivit et regnat 139 in saecula saeculorum. Amen.
 
 ### ADMONITIO IN SEQUENTEM SERMONEM.
 
 
-[0504C] {#pl.54.0504c}
+[504C] {#pl.54.504c}
 ADMONITIO IN SEQUENTEM SERMONEM.
 
 
-[0503] {#pl.54.0503}
+[503] {#pl.54.503}
 Sequentem sermonem Leoni inscriptum Quesnellus e Parisiensi codice mutilum seu fine expertem edidit. Nos integrum e mss. Vat. 1271 et 6454 proferimus, aliquot scilicet capitibus additis, quae cum antecedentibus et stylo et rebus ipsis cohaerent, ac sermonem perficiunt.
 Idem Quesnelius huic sermoni monitum praemisit, quo S. Leoni eumdem asserere visus est: « Subsequentem, inquit, de S. Petri Cathedra sermonem, quem publico damus, suppeditavit nobis vetus codex ms. bibliothecae Regiae numero 341 notatus, ex quo a nobis descriptus est. Leonis nomen praefixum habet in codice hoc modo: In Cathedra S. Petri apostoli sermo S. Leonis papae; nec dubium quin nostri, quantum ex stylo deprehendi potest, qui Leonino concinere mihi omnino videtur; nec quidquam occurrit unde ille pontifici nostro abjudicari debeat. Hoc sane extra dubium dictum esse Romae et a Romano aliquo pontifice istum sermonem, ut ex pluribus locis argui potest, et plures phrases vocesque Leoni familiares hic inveniri. Petrus, inquit iste, populo Dei praelatus est; quae vox, in eo significatu rara, legitur in epist. 12 (nunc 14) , c. 11: Qui ergo scit se quibusdam esse praepositum, non moleste ferat aliquem sibi esse praelatum. Ignitos coelestium spirituum coetus hic laudat: Paulum ignitum, cor igniri, Spiritum sanctum ignire, scribit Leo locis in dissert. 2 notatis: Gratiae divinae largitas, sinister haedorum numerus, cauta provisio, incauta districtio, frementium bestiarum insidiae, ex ore veritatis, et plures alii loquendi modi Leonem repraesentant in certis scriptis similiter loquentem. Quae in isto sermone de cantu ecclesiatico deque ornatu templorum habentur, nemo, opinor, recentioris aetatis indicium esse suggeret: de cantu enim saepe meminit S. Leo, ornatum vero templorum in festivis diebus usurpatum vel solus 40 (nunc 41) sermo S. Leonis, qui est de Quadragesima tertius, statim ab initio probat a Leonis aetate non esse alienum. Festivitatis Cathedrae antiquitas asseritur, tum ex laterculo perantiquo apud Aegidium Bucherium, in quo ita habetur: VIII kal. Februarii Natale Petri de Cathedra; tum, et certius quidem, ex canone 22 concilii Turonensis II. Si enim tunc temporis, hoc est anno Christi 566, agebatur in Gathis, jampridem dubio procul in Ecclesia Romana celebrari debuerat. Immo etiam in Gallicana antiquam jam tum fuisse probat idem canon. Superstitiones enim propter quas resecandas sancitus est, non nisi post longa ab illius festi institutione temporum spatia irrepere coepisse probabile est. Adde quod haec primis Ecclesiae temporibus viguit consuetudo, ut eorum episcoporum, qui celebriores fuerant, consecrationis dies quotannis celebraretur, quemadmodum ex SS. Gregorii Magni, Ambrosii, Basilii et aliorum exemplo manifestum est. Quam potiori vero jure pontificatus principis apostolorum Ecclesiaeque primatis, annua debuit festivitate recoli, saltem in Ecclesia Romana, ubi sedem fixerat. Cum porro duplex modo constituta sit Cathedrae S. Petri commemoratio ex Pauli IV Romani pontificis decreto anni 1557, una XVIII kal. Februarii pro Romana, altera VIII kal. Martii pro Antiochena, constat unicam olim fuisse in Ecclesia solemnitatem VIII kal. Martias, qua utriusque memoria, vel potius generaliter assumptio S. Petri ad episcopatum honore debito celebrabatur. Perseveravitque in Romana Ecclesia usque ad Pauli IV decretum, quod a Gallicanis Ecclesiis sero admodum usu receptum est, ut ex Breviariis et missalibus patet; sed nec hodie ab aliquibus recipitur. Caeterum, cum sermo de Cathedra S. Petri, qui sub S Augustini nomine circumfertur, jampridem a viris eruditis, tamquam spurius fetus in appendices relegatus sit. nullum est illius festivitatis monimentum quod ad hujus antiquitatem accedat. Ex quo etiam laterculus Sylvii a Joanne Bollando jam ex parte editus, vel suppositionis arguitur, vel saltem depravationis eo loci ubi pro festo Cathedrae VIII kal. Martii, depositionem utriusque apostoli notatam habet. Plura de hoc festo videre est apud emin. card. Baronium, tum in Annal. tom. I, tum in Notis ad Martyrologium: necnon et apud doctissimum nostrum Carolum Le Cointe Annalium Ecclesiasticorum Franciae conditorem, tom. II, ad an. Chr. 566, n. 18 et seqq. » Haec cum ille suo loco in prima editione statuisset, re maturius expensa in praefatione generali, quam postremo impressit, sermonem Leoni tribuisse poenituit. At in praefatione secundae editionis. num. 3: Re iterum examinata, inquit, styloque perpenso, ad primam mentem redimus, hunc sermonem Leoni abjudicare non ausi.
 
 
-[0505] {#pl.54.0505}
+[505] {#pl.54.505}
 Mirum vero maxime accidit, homini in Leonis lectione versato videri potuisse sequentis sermonis stylum cum Leonino concinere. Primo enim formula c. 1: Dilectissimi fratres, et illa c. 3 bis repetita: Fratres charissimi, a Leonis Sermonibus omnino alienae sunt. Dein adjectivum barbarum discordabile c. 2 et (ut de tota syntaxi manifeste dissimili taceamus) illa, quibus cap. 3 S. Petrum consulentem nobis coelestis curiae consulem vocat, a Leonis Latinitate atque ratione nimium abhorrent; adeo ut nihil conferant voces ignitos, gratiae largitor. aliaeque ejusmodi, quae non tam in Leone quam in aliis scriptoribus similiter reperientur, uti legimus in Vita S. Honorati ab Hilario scripta num. 3, largitorem gratiae Deum, num. 32, ignito sermoni suo, etc. Ejusdem generis sunt capita quae adjecimus. Nam, ut omittamus allegoricas voces, senatores mundi, in coelesti curia, regna siderea, ea praesertim cap. 5, ut ad vos, fratres mei, qui in Christo vivitis, linguae nostrae passibus redeamus, a Leonis nostri stylo alienissima sunt. Praeterea quod de multitudine simoniacorum in luxuria viventium eodem capite traditur, sequiori saeculo convenit. Hinc pluribus mss. conspirantibus in solius Leonis nomine praeferendo, forte alicujus Leonis Romani pontificis hic fetus est, qui posteriori et corruptiori aevo floruerit. Quod porro Quesnellus animadvertit de notata depositione apostolorum Petri et Pauli VIII kal. Martii in Calendario Sylvii, conferendum est cum iis quae de hujus Calendario statuemus in observationibus ad sermonem 82, num. 4.
 433
 SERMO XIV [ Al. inter Leoninos XCVI]. In Cathedra S. Petri.
 
 
-[0505A] {#pl.54.0505a}
+[505A] {#pl.54.505a}
 Ex cod. ms. Bibliothecae Regiae a Quesnello editus, et ex Vaticanis suppletus.
 
 ### CAP. I.
-
-### CHAPTER I.
 Adest, dilectissimi fratres, beati apostolorum principis gloriosa solemnitas, quam tota debemus animi alacritate suscipere, tota mentis devotione celebrare. Cum enim dies martyrii ejus merito habeatur in toto orbe clarissima, haec non impari est totius Ecclesiae sanctae gaudio celebranda. In illa siquidem alternantibus hymnidicis angelorum choris est ineffabiliter coronatus; in ista vero exsultantibus undique fidelium turmis pontificali cathedra cum magna gloria est sublimatus. In illa ad suam beatitudinem coeli conscendit thronum; in hac vero ad nostram salutem sanctae Ecclesiae adeptus est principatum. In illa ignitis beatorum spirituum coetibus 434 est aggregatus, ut praemia aeterna ipse susciperet; in ista vero populo Dei praelatus est, ut nos omnes ad praemia aeterna vocaret. Illa ergo festivitas praecipue est angelorum; ista autem specialiter est fidelium populorum. Sed per gratiam illius qui interfecit inimicitias in semetipso in uno novo homine faciens pacem (Ephes. II, 16) , quae poterat esse propria singulorum, 140 communis facta est omnium, hominum scilicet et angelorum.
 
 
-[0505B] {#pl.54.0505b}
+[505B] {#pl.54.505b}
 
 ### CAP. II.
-
-### CHAPTER II.
 Hanc itaque solemnitatem nostram, ut ita dixerim, dilectissimi, duplici, ut dignum est, jucunditate colamus; et non modo exterius, sed etiam interius pleno animi desiderio celebremus. Hinc ergo suaviter modulantium symphoniae resonent; illinc concordes animorum motus 141 alternent. Adornetur luminaribus ecclesia; resplendeat virtutibus conscientia. Mundetur sordibus basilicae pavimentum, purgetur vitiis interioris hominis templum, dicente Paulo: Templum Dei sanctum est, quod estis vos, et 435 Spiritus Dei habitat in vobis (I Cor. III, 17) . Nihil dissonum 142 deprehendatur in vocibus, nihil discordabile reperiatur in moribus. Habet enim sancta dies dignitatem suam; habet et mens nostra solemnitatem suam. Illa videlicet, ut a laboriosis hujus mundi negotiis vacetur, ista vero, ut ab aestu terrenae concupiscentiae, et ab omnium vitiorum illecebris abstineatur. Illa ut ornamentis visibilibus splendeat, ista ut virtutibus enitescat. Sed 143 qui tam egregium pastorem hodierna die ex divinae gratiae largitate suscepimus, qua temeritate ad loquendum vobis ex nostra parte os aperire tentamus? Intueamur ergo oculis fidei beatissimum pontificem nostrum episcopali subsellio sublimatum, sacerdotalibus infulis redimitum, populo suo per semetipsum loquentem, et in conventu sanctae Ecclesiae more solito concionantem. Ipse, ipse per semetipsum dicat quod et vobis et nobis agendum esse decernat. Ecce, o beatissime pastor noster, nos tuae oves simul adsumus, et ut nobis doctrinae tuae alimenta tribuas, humiliter obsecramus. Sed nec etiam oves ex nobis esse possumus, nisi ipse nos instruas qualiter vellus innocentiae induere debeamus. Ais enim: Quasi modo geniti infantes rationabile sine dolo lac concupiscite, ut in eo crescatis in salutem (I Petr. II, 2) .
 
 
-[0506B] {#pl.54.0506b}
+[506B] {#pl.54.506b}
 
 ### CAP. III.
-
-### CHAPTER III.
 Jam 144 vero quia qualiter oves fieri debeamus audivimus, restat ut nobis insinuet qualiter etiam sinistrum lascivientium haedorum numerum effugere valeamus. Obsecro, inquit, vos tamquam advenas et peregrinos, abstinere vos a carnalibus desideriis, quae militant adversus animam (I Petr. II, 11) ; et ut hanc mortificationem carnis, quam docet verbo, praecipuo confirmet exemplo, Christus, inquit, passus est pro nobis, vobis relinquens exemplum, ut sequamini vestigia ejus (Ibid., 21) . Solent autem custodes pecudum a noxiis herbis gregem suum studiose compescere, et in longinquos saltus sincera pascua indagando migrare; et cum ab aliis, interitum cavendo, prohibent, alia vitam refovendo praebent. Alibi enim noxia subtrahunt, alibi profutura permittunt: ne dum a venenatis pabulis cauta provisione jejunant, a salutiferis quoque vacuae, incauta districtione deficiant. Quia igitur pastor noster a mortiferis carnalium desideriorum pascuis nos prohibendo coercet, ad salutaria jam vireti spei nostrae ora 145 relaxat. Ait enim: Per resurrectionem Jesu Christi ex mortuis, qua vocavit nos in spem vivam, in haereditatem incontaminatam et immarcescibilem conservatam in coelis (I Petr. I, 3) . Voces ergo custodis nostri beati Petri apostoli, fratres charissimi, erectis cord um auribus intendamus, et rectam vestigiorum 436 ejus tineam tenentes, a pascuis ad quae vocat nusquam exorbitemus. Si enim consilium ejus libenter admittimus, frementium bestiorum insidias non timebimus. Numquid enim custos noster super gregem suum studiose non vigilat, et ferarum incursus ut caveri debeat sollicitis vocibus non clamat? Diabolus enim, inquit, tamquam leo rugiens, circuit quaerens quem devoret: cui resistite fortes in fide (I Petr. V, 8) . Expedit ergo, fratres 146 charissimi, ut consulentem nobis coelestis curiae consulem intentis cordibus audiamus, et certissimum salutis nostrae consilium parvipendere formidemus. Hic est enim qui ex ore veritatis audivit: Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam, et portae inferi non praevalebunt adversus eam; et tibi dabo claves regni coelorum. Hic est qui audivit: Quodcumque ligaveris super terram, erit ligatum et in coelis, et quodcumque solveris super terram, erit solutum et in coelis (Matth. XVI, 18, 19) .
 
 
-[0507B] {#pl.54.0507b}
+[507B] {#pl.54.507b}
 
 ### CAP. IV.
-
-### CHAPTER IV.
 Non ergo debet ab homine in sua praedicatione contemni, qui a Creatore et Redemptore hominum tantae dignitatis privilegio meruit honorari. Terribile est ejus consilium negligenter despici, cujus et coelum et terra subjecta sunt potestati. Qui coelum claudit et aperit, terrena pro suo arbitrio ligat et solvit. Sic namque ecclesiastici primatus cathedra divinitus sibi est tradita, ut perpetua sit soliditate fundata. Ab exordio quippe mundi multas cathedras non solum bonas, sed etiam malas fuisse cognoscimus in populo Dei 147 (sed in cathedra Petri Christus et malas funditus evertit, et bonas aeterna stabilitate firmavit). De bonis namque dicitur: Exaltent eum in ecclesia plebis; et in cathedra seniorum laudent 148 Dominum (Psal. CVI, 32) , qui praecepta doctorum sanctae Ecclesiae operibus servant. Cathedram Israelitico populo Moyses tenuit, de qua per se Veritas 149 dixit: Super cathedram Moysi sederunt Scribae et Pharisaei (Matth. XXIII, 1) . At contra 150 de reprobatorum cathedra per Psalmistam dicitur: Beatus vir qui non abiit in consilio impiorum, et in via peccatorum non stetit, et in cathedra pestilentiae non sedit (Psal. I, 1) . In cathedra enim pestilentiae residet qui errorum pestes populum docet.
 
 
-[0507C] {#pl.54.0507c}
+[507C] {#pl.54.507c}
 
 ### CAP. V.
-
-### CHAPTER V.
 Hujusmodi cathedras Dominus mystice subruit, cum vendentes de templo pariter et ementes ejecit. Scriptum quippe est: Nummulariorum effundit aes, et cathedras vendentium columbas evertit (Joan. II, 11) . Hanc pestilentiae cathedram Simon ille magus acquirere voluit, cum Spiritus sancti gratiam emere concupivit. Sed hanc manus apostolicae linguae, antequam aedificaretur, evertit, 437 et nascentem pestiferam haeresim in ipsa radice succidit, dicens: In felle enim amaritudinis et obligatione peccati video te esse. Non est tibi pars, neque sors in sermone isto (Act. VIII, 23) . Hoc apostolicae sententiae gladio effossi sunt omnes qui ecclesiasticos honores vel emere inhiant, vel vendere non formidant. Quorum miserabilis multitudo hodieque in sancta Ecclesia cernitur, qui donum Dei contra Dominum possidere ad suam libidinem non verentur; qui nempe etsi exterius videantur vivi, jam fetent in perpetua damnationis morte sepulti. Qui lucrum animarum quaerere pro nihilo ducunt, et miserrimam carnem in deliciis et in fetore luxuriae nutriunt. Contra quos melius puto tacere quam pauca dicere. Non enim ad dilacerandum et corripiendum eorum mortale periculum pauca verba sufficiunt contra quos coelum et terra et omnia elementa damnationis testimonium proferunt. Nunc ergo contra ossa arida loqui desistimus, ut advos, fratres mei, qui in Christo vivitis, linguae nostrae passibus redeamus.
 
 
-[0508A] {#pl.54.0508a}
+[508A] {#pl.54.508a}
 
 ### CAP. VI.
-
-### CHAPTER VI.
 Fundemus itaque, dilectissimi, in beati Petri apostoli fide nostrae mentis habitaculum, ut ab omni adversitatis impetu manere possit illaesum. Exemplo scilicet viri prudentis, de quo Dominus in Evangelio dicit: Qui aedificavit domum suam supra petram: venerunt flumina, flaverunt venti, et impegerunt in domum illam, et non cecidit, 151 fundata enim erat supra petram (Matth. VII, 24 et 25) . Reducamus ad mentem quod per Paulum dicitur: Non possumus hic gaudere cum saeculo, et illic regnare cum Domino: et iterum: Per multas tribulationes oportet nos intrare in regnum Dei (Act. XIV, 21) . Ecce hic beatus apostolus Petrus, cujus hodie festivitatem colimus, qui Domino nostro Jesu Christo tam charus et familiaris exstitit, qui tantam potestatem non solum in terra, sed etiam in coelo, ipso tribuente, suscepit, per crucis tamen martyrium regna siderea penetravit.
 
 
-[0508B] {#pl.54.0508b}
+[508B] {#pl.54.508b}
 
 ### CAP. VII.
-
-### CHAPTER VII.
 Carnem ergo nostram, dilectissimi, cum vitiis et concupiscentiis assidue mortificantes, apostolica praecepta studiosissime observemus: quia ipsis judicibus de nostris actibus reddituri rationem sumus. Ipsis enim dictum est: Amen dico vobis quod vos qui secuti estis me, in regeneratione, cum sederit Filius hominis in sede majesta is suae, sedebitis et vos super sedes duodecim judicantes duodecim tribus Israel (Matth. XIX, 23) . Ipsi sunt senatores mundi, de quibus scriptum est: Nobilis in portis vir ejus, cum sederit cum senatoribus terrae (Prov. XXXI, 23) . In eorum ergo fide fundati, eorum doctrinis instituti, sic studeamus cum divino adjutorio hanc mortatem vitam temporaliter ducere, ut cum eis in 438 coelesti curia sine finegaudere mereamur: praedicante [ Forte praestante] Domino nostro Jesu Christo, cui est honor et gloria in saecula saeculorum. Amen.
 
 ### SERMO XV. In Annuntiatione beatissimae Dei Genitricis et Virginis Mariae.
 
 
-[0508C] {#pl.54.0508c}
+[508C] {#pl.54.508c}
 SERMO XV. In Annuntiatione beatissimae Dei Genitricis et Virginis Mariae.
 Hic sermo perperam Leoni papae inscribitur in duobus Lectionariis S. Benedicti Padilironensibus; et subjicitur in uno ms alii sermoni ejusdem festivitatis Leoni pariter attributo, cujus mentionem fecimus in praefatione hujus appendicis num. 30. Sicut autem ibidem probavimus eum esse antiquam versionem sermonis S. Procli episcopi Constantinopolitani, ita et hunc ex simili sententiarum ac scribendi ratione ineditam interpretationem esse alterius sermonis ejusdem auctoris non improbabiliter credimus, cum praesertim plures ipsius orationes desiderari compertum sit.
 
@@ -569,34 +510,34 @@ Hic sermo perperam Leoni papae inscribitur in duobus Lectionariis S. Benedicti P
 CAP. I.
 
 
-[0508D] {#pl.54.0508d}
+[508D] {#pl.54.508d}
 Adventum Domini et Salvatoris nostri, quo hominum genus indutus, dignatus est nos visitare, per totum hocce saeculum universalis frequentat Ecclesia, et aniversario reditu efficitur valde jucunda. Quod enim semel pro redemptione salutis propriae factum credens, mundus accepit, colendum in aeternas progenies posteris consecravit; fecitque tunc ut ex veteri vita in novitate mentis laetitia nasceretur. Nunc ergo transacti temporis miraculum ante oculos praesentatur, dum ea quae dudum gesta sunt divinae lectiones praeferunt solemniter, et annuis vicibus devotissime celebrantur. Ecce audivimus, cum sanctum Evangelium legeretur, missum a Domino de regalibus thronis Gabrielem archangelum promittentem Mariae Virgini filium (Luc. I, 26) . Ingressus namque ad eam, quae hominibus verecunda secreto latebat in abscondito, sermonis auspicio taliter salutavit: Ave, Maria. inquit, 152 ave, gratia plena, Dominus tecum. O annuntiatio mirifica! O salutatio peregrina, plenitudinis copiam portans, et virgineum pectus illustrans! Descendit igitur angelus flammigeto volatu micans, et Mariae domicilium simul et mentem suae claritatis fulgore collustrans. Praeveniens judicem praeco, tam praeclarus et mitis, tam festinus et properans, ut in praetorio virginitatis, quae secreta manebat in terris, suscipi potuisset Dominus majestatis. Ave, inquit, Maria; ave, gratia plena, Dominus tecum (Ibid., 28) . Qui te creavit jam te praeelegit: 439 quem paritura es, jam te replevit.
 
 ### CAP. II.
 
 
-[0509A] {#pl.54.0509a}
+[509A] {#pl.54.509a}
 CAP. II.
 Turbata itaque illa in introitu ejus, erat cogitans quis sic benedixerit ei; quae modestum apud se retinens propositi sancti silentium, et incognitum habens virile alloquium, turbatur angelo salutante, stupetque sibi taliter benedicentem: non tamen ausa est praevenire loquentem. Mirans enim apud se diutius 153 cum timore animo conferebat quid sic benediceretur. Quae cum prolixius cogitans haesitaret, et angeli praesentiam fortius notaret (simul enim fulgorem praesentiae cum benedictione pertractans facite haesitavit), aspexit in eam Gabriel illustris archangelus, Trinitatis sacrosanctae legatus, coelestiumque conscius secretorum, et ait: Ne timeas, Maria: invenisti enim gratiam apud Deum. Ecce concipies in utero, et paries filium, et vocabis nomen ejus Jesum; hic erit magnus, et Filius Altissimi vocabitur; et dabit illi Dominus Deus sedem David patris 154 ejus, et regnabit in domo Jacob in aeternum, et regni ejus non erit finis (Luc. I, 30-33) . Tunc Maria haec angelica verba ponderata examinatione auscultans, et mentis statera prudentissima virgo perpendens ait: Quomodo fiet istud quod dicis, quoniam virum non cognosco (Ibid., 34) ? Habebo filium, quae nescio virum? Portabo fetum, quae maternum non habeo succum? Mamillis aridis unde praebebo labiis infantis sugere postulantis; quando 155 torum mei cubiculi nec ingenitus amor possederit juvenilis, nec amplexus aliquando concesserit maritalis? Et angelus: Non ita, inquit, Maria, non ita. Noli expavescere: noli 156 de tuae sanctitatis integritate sollicitudinem gerere. Intacta manebis, et de prole gaudebis, de filio. Sine conjunctione mortalis viri efficieris nurus Altissimi, quia Filium generatura es Dei. Joseph vero ille vir castus et justitiae nomine decoratus, non maritus, sed custos tuus, non accedet ad te; sed Spiritus sanctus superveniet in te; nec ardebis 157 carnali libidine, nec sponsus adhaerebit, sed virtus Altissimi obumbrabit tibi: propterea quod nascetur ex te sanctum, vocabitur Filius Dei (Ibid., 35) . O domicilium Deo dignum! Priusquam angelus luculentissima testificatione sibimet approbaret, quod de palatii aula paterni delatum, et quale illud est, propriis auribus susciperet; nullum verbum protulit ore pudico, 158 nullum responsionis assensum. At ubi Maria illaesam virginitatem audivit veridica astipulatione firmatam, respondit continuo, in sanctissimo pectore perornate componens affuturum cubiculare secretum: Ecce, inquit, ancilla Domini; contingat mihi secundum verbum tuum (Ibid., 38) . Tamquam diceret: 440 Paratum cor meum, quia intactus permanet uterus meus. Contingat mihi, Gabriel archangele, secundum verbum tuum. Veniat ad habitaculum suum, qui in sole posuit tabernaculum suum. Oriatur mihi virgini permanenti Sol justitiae, in cujus pennis aeterna permanet sanitas; qui perpetua castitate florescens, 159 in ea perdurare decrevit integritas. Egrediatur sicut splendor justus, et salvator quasi facula accendatur. Solis facula totum illustrat, et quae forsitan obstare videntur radiis suis 160 peculiaria interius penetrat, et nihil penitus dissipat. Procedat jam ad oculos hominum speclosus forma prae filiis hominum; procedat sponsus de thalamo suo, quia secura facta sum de proposito meo.
 
 ### CAP. III.
 
 
-[0510A] {#pl.54.0510a}
+[510A] {#pl.54.510a}
 CAP. III.
 Quis istam generationem, fratres mei, poterit sermone narrare? Quis linqua vel facundia valeat explicare? Intemeritas servatur virginitatis . . . . naturae, et infans intrinsecus coalescit in virgine. Dum vero impletum est tempus ut pareret, expositus est partus sacer, 161 cujus conceptionis modum homo non noverat pater. Haec est ineffabilis conjunctio nuptialis Verbi et carnis, Dei et hominis. Ita namque factus est inter Deum et hominem mediator Dei et hominum homo Christus Jesus (I Tim. II, 5) ; et ideo pretiosissimus conjugii thalamus electus est virginis uterus, ut quia ex peccatis sordentibus squalidus effectus fuerat mundus, veniens Creator mundi sine opere mundi, ex mundis visceribus effusus 162 in mundum, et novo miraculo, natus in mundo, mundum redderet mundum. Venit namque filius hominis, sicut ait ipse Filius Dei et hominis, non ut judicet mundum, sed ut salvum faciat mundum (Joan. III, 17) . Dic mihi jam, quaeso, sancta sanctorum mater, quae matutini floris odorem et niveum lilium convallium sine sulco humanae propaginis et sine imbre carnalis seminis in sinu Ecclesiae germinasti: dic, quaeso, mihi, unica mater, quibus manibus vel quo Divinitatis articulo in utero tuo formavit filium cujus Deus solus est pater. Dic, obsecro te per Deum, qui talem fecit te, ut ipse fieret in te; dic, inquam, mihi, quid boni gessisti; quantum premium obtulisti; per quas potestates ambisti; quos etiam patronos habuisti; quae suffragia promisisti; quo sensu vel qua cogitatione ad haec, ut acciperes, pervenisti, ut virtus et sapientia Patris, quae attingit usque ad finem fortiter, et disponit omnia suaviter (Sap. VIII, 1) , totus ubique manens, et sine ulla sui mutabilitate in utero tuo veniens, ita catum castellum tui ventris incoleret, ut ingrediens non laederet, 441 et exiens incolumen custodiret? Dic ergo mihi quomodo ad haec pervenisti? Et illa: Quaeris a me quid obtulerim muneris ut mei matere ficerer Salvatoris? Oblatio mea virginitas est; promissio mea, non a me mihi data, sed ab ipso mihi auctore omnis boni concessa. Omne enim datum optimum, et omne donum perfectum desursum est, discendens a Patre luminum (Jac. I, 17) . Ambitio mea est humilitas mea; et ideo magnificat anima mea Dominum, et exsultavit spiritus meus in Deo salutari meo, quia respexit, non auro clavatam tunicam, non pompas radiantes occulto auro ad ornamentum cervicis meae, aut pretiosarum lapides margaritarum dependentium aspexit in auribus meis, aut genarum ruborem attendit fuco mendacii coloratum; sed respexit humilitatem ancillae suae (Luc. I, 46-48) . Venit enim ad humilem mansuetus, sicut fuerat vaticinio prophetae ante promissum, et ait: Noli timere, filia Sion: ecce Rex tuus venit tibi mansuetus et mitis, sedens super nebulam (Zach. IX, 9; Matth. XXI, 5) : super Mariam scilicet virginem, quam sibi ipse exhibuit sine compari sidere genitricem.
 
 ### CAP. IV.
 
 
-[0510D] {#pl.54.0510d}
+[510D] {#pl.54.510d}
 CAP. IV.
 Venit itaque mansuetus requiescens super maternum spiritum humilem et quietum et trementem verba sua. Venit igitur mansuetus, implens coelos, transiens per humiles ad superbos, et coelos non dereliquit. Inflatos tumore superbiae, apposito humilitatis emplastro, ut mitis medicus, ipse curavit. O profunda humilitas! O excellentior altitudo divitiarum sapientiae et scientiae Dei! quam inscrutabilia sunt judicia ejus, et investigabiles viae ipsius (Rom. XI, 33) ! Angelorum panis lactatur uberibus matris. Fons aquae salientis in vitam aeternam (Joan. IV, 14) ; Samaritanae, praeformans Ecclesiam, bibere postulat (Ibid., 7) . Convivare cum peccatoribus non recusat, cui familiae coelestium dignita tum cum tremore ministrant. Reguli filium Rex regum reddidit sanum (Ibid., 50) , non adhibens diversis pigmentis epithimam, sed lingua bajulans medicinam. Exstinctum febribus curat servum Centurionis, cujus laudabilis inventa est fides (Matth. VIII, 10; Luc. VII, 9) : quia ita Centurio de Dominica virtute fieri credidit quantum ipse suis militibus sibi subditis imperans. Ita 163 praesumpsit passiones paralytici (Matth. IX. 2; Luc. V, 20) . ut Dominus mise ricorditer visitando sanavit mulieris longi temporis plagam (Matth. IX, 22) , in qua humor morbi sentina, tabida fecerat membra. Ipse Salvator tacitam sentiens fidem, exeuntem de servitute siccavit importuni sanguinis fontem. Et quando [ Forte quomodo] cuncta percurram? Narrando deficit tempus, quam magnifica potestate et profunda bonitate cuncta perfecit, qui, magnus ad parvos, humilis ad superbos, plenus pietate descendit. Nova fecit a saeculo, qui novus venit ad saeculum. In cujus mirabilem formam suas evangelistae demonstrant figuras; homo, leo, vitulus, aquila. Homo de virgine matre sine homine, ut leo fortis procubuit in mortem; 442 et potestate propria est exaltatus in cruce, tamquam novellus vitulus pro peccatis populi voluntarie mactatus in passione; et sicut aquila vehemens, recepto corpore de tumulo surgens 164 stricto secans aerem, omnium lapsus calcavit, et super Cherubin ascendit et volavit; qui ambulat super pennas ventorum, ascendit in coelum: cui est honor et gloria in saecula saeculorum. Amen.
 
 ### SERMO XVI. In Natali SS. apostolorum Petri et Pauli.
 
 
-[0511C] {#pl.54.0511c}
+[511C] {#pl.54.511c}
 SERMO XVI. In Natali SS. apostolorum Petri et Pauli.
 Licet hic sermo spectet ad appendicem collect. 2, cujus sermones ascititios ostendimus in praefatione Sermonibus praemissa num. 19, unde etiam in ms. Casanatensi ejusdem collectionis omissi fuere, cum tamen ex ms., ut videtur, basilicae S. Petri, veluti Leonis allegetur ex testimonio Petri Mallii, quod in eadem praefatione eodemque numero recitavimus, hinc ne quis forte de sermone genuino suspicaretur, qui a nobis inventus non fuerit, eum appendici inserendum putavimus. Auctor aliquis Romanus pontifex videtur.
 
@@ -607,33 +548,33 @@ Duorum sanctorum apostolorum Petri et Pauli, fratres charissimi, hodie celebramu
 ### CAP. II.
 
 
-[0512A] {#pl.54.0512a}
+[512A] {#pl.54.512a}
 CAP. II.
 Unus erat piscator et alius persecutor. Quantum metuerunt persecutores et piscatores, ut fierent praed catores? Primus in ordine apostolorum electus est Petrus; novissimus in ordine apostolorum est 443 Paulus, sicut ipse de se testatur dicens: Ego enim sum minimus omnium apostolurum (Rom. XV, 9) . Qui elegit primum, ipse elegit et novissimum, ut simul pateretur primus et novissimus. Bona passio, quae nunc cohaeret laudi. Bonum certamen, quod perfecit martyrium. Sciebant apostoli ad quam praetendebant coronam, quam acceperunt Petrus et Paulus in urbe Roma. Dixerat enim Dominus in Evangelio: Qui reliquerit patrem aut matrem, uxorem vel filios, et omnia quae possidet, centuplum accipiet, et vitam aeternam possidebit (Matth. XIX, 29) ; aut qui perdiderit animam suam propter me in hoc mundo, in vitam aeternam custodiet eam (Matth. X, 39) .
 
 ### CAP. III.
 
 
-[0512B] {#pl.54.0512b}
+[512B] {#pl.54.512b}
 CAP. III.
 Oportet ergo, fratres, ut propter vitam non diligamus vitam: propter vitam aeternam temporalis est contemnenda. Boni discipuli, qui veram doctrinam tenuerunt magistri, cursum consummaverunt, fidem conservaverunt, promissa dilexerunt, temporalia contempserunt, et vitam aeternam possederunt. Unus ex rustico insertus; alius ex lupo factus est agnus. De Paulo apostolo dictum est: Lupus rapax, mane rapiet, et ad vesperas dividet escas (Gen. XLIX, 27) . Fuit persecutor Saulus; sed mutatus est, ut fieret praedicator Paulus: fuit antea persecutor, postea vero factus est magnificus praedicator. Christum quem aliquando blasphemabat postea publice praedicabat; ipse enim de se testatur dicens: Qui prius fui blasphemus, et persecutor; sed ideo misericordiam merui, quia ignorans feci in incredulitate, ut in me revelaret Deus Filium suum (I Tim. I, 13; Gal. I, 16) . Hoc praestitit mihi persecutori. Quid autem praestitit piscatori, nisi claves regni coelorum? Claves enim regni coelorum fides meruit Petri: quia prior agnovit Filium Dei. O gloriosum meritum apostolorum! Non uno die electi ad gloriam, sed uno die meruerunt palmam. Non uno die electi ad apostolatum; sed uno die meruerunt accipere martyrium consecratum. Transcenderunt coelum; et coronaverunt [Leg. cucurrerunt] ad Dominum Deum.
 
 ### SERMO XVII. In Natali B. Pauli apostoli.
 
 
-[0512C] {#pl.54.0512c}
+[512C] {#pl.54.512c}
 SERMO XVII. 165 In Natali B. Pauli apostoli.
 Ex cod. collect. 2 nuper editus est ab abb. Trombellio. Praeter mss. coll. 2 eum invenimus in cod. Casin. coll. 1, nec non in duobus Lectionariis Vallicell. VII, et A, 6, ubique Leonis papae nomen praeferentem. In duobus autem Vat. 1272 et 3835, sine certo ullius auctoris nomine haec inscriptio legitur: Item ejusdem in Natali B. Pauli apostoli; quae eumdem hujus 444 et praecedentis sermonis auctorem significare solet: praecedit autem in utroque cod. sermo S. Joanni Chrysostomo inscriptus. Cum vero hujus sermonis auctor sit certe Romanus, hic manifesta detegitur alicujus librarii oscitantia ejus generis, cujus in praefatione meminimus num. 9, ut scilicet hunc sermonem descripserit cum eadem epigraphe ex antiquiori Lectionario, tametsi praecedentem sermonem, cui veri auctoris nomen in eodem erat praefixum, nequaquam excerpserit. Auctor autem Romanus magno Gregorio posterior est: siquidem hujus temporibus, Micrologo teste de Ecclesiast. Observat. cap. 42, S. Pauli festivitas altera die post festum SS. Petri et Pauli celebrari coepit. In Sacramentariis quidem Gregoriano antiquioribus, nimirum Leonino, uti vocant, et Gelasiano, utriusque apostoli natale eadem die designatur, nec sequenti die describitur alia missa S. Pauli propria, ut in Gregoriano primum deprehenditur. Hunc sermonem in plerisque mss. exemplaribus mutilum, in solo antiquissimo Vat. 3835 integrum invenire potuimus.
 
 ### CAP. I.
 
 
-[0513A] {#pl.54.0513a}
+[513A] {#pl.54.513a}
 CAP. I.
 Gemina hodiernae festivitatis, fratres charissimi, renovantur gaudia, dum annua doctoris mundi percolimus natalitia. Unde exsultantes in Domino, et immensas ejus ineffabili majestati referentes laudes, ingenti laetitia gratulemur. Et nimirum affluentissima jucunditate laetari oportet: quia quoties sanctorum memoria celebratur, 166 nimio fidelium mentes gaudio replentur, et spiritualibus admodum profectibus illustrantur in id quod eorum praesentia adesse non ambigitur. Convenientibus ergo nobis, charissimi, huic 167 sanctissimae aulae, eumdem in medio nostrum egregium praedicatorem assistere, et spirituali atque invisibili quodam modo pariter nobiscum in hac ejus celeberrima solemnitate credimus gratulari. Et ideo nulla debet, dilectissimi, quemquam Christianorum ad occurrendum huic venerandae Ecclesiae, ubi sanctum ejus quiescit corpus, desidia irretire 168 corporis. Praecipue autem cunctos Romanae urbis et finitimis commorantes regionibus, quantocius accelerare prae omnibus congruit. Quoniam si universi de extremis mundi partibus neque austeritatem acerrimi itineris, neque prolixitatis terrae spatia metuentes, eo quo valent tempore apostolorum devote se praesentari inhiant ad limina, quid Romani cives excusationis 169 proferre possunt in eo quod praesentialiter assistentes dissimulant saltem eorum occurrere festivitati, dum se eorumdem apostolorum precibus, defensione tueri noscuntur et ope?
 
 
-[0513B] {#pl.54.0513b}
+[513B] {#pl.54.513b}
 445
 CAP. II.
 Hesterno quippe 170 die quo ipsi apostolorum principes martyrio sunt 171 coronati, devotissimo affectu in ecclesiam B. apostoli Petri properantes, ejus celebravimus solemnitatem. Etenim oportebat ut ejus qui principatum meruit adipisci apostolatus, prius celebraretur festivitas. Hodie vero doctoris gentium et mundi totius illuminatoris natalitia colimus. Nam licet pariter ambo martyrii bravium sumpserint, propter confluentis tamen populi frequentiam in alium diem 172 B. apostoli Pauli inerat ratio solemnitatis transferendae, ut sicut in B. Petri aula universa convenit multitudo, ita in ejus 173 coapostoli ecclesia eadem pariter annexa conflueret populi congregatio, aequalisque omnibus inesset laetandi devotio. Sed ecce plures aut 174 desidiis aut saecularibus dediti curis, ad hanc distulerunt praestantissimi B. Pauli apostoli advenire aulam. Quapropter, fratres charissimi, abjicienda est omnis mundanae cogitationis 175 cura, et temporalis lucri desideria respuenda, eoque omnes quo valemus annisu ad celebrandam sanctorum memoriam, maxime beatorum Petri et Pauli apostolorum principum natalitia concurrentes, in amborum ecclesias devote pariter congregati conveniamus, ut sicut pares eos 176 honorum infulis divina illustravit dignatio, ita 177 similes humana habeat in solemnitatinus devotio.
@@ -641,53 +582,49 @@ Hesterno quippe 170 die quo ipsi apostolorum principes martyrio sunt 171 coronat
 ### CAP. III.
 
 
-[0513D] {#pl.54.0513d}
+[513D] {#pl.54.513d}
 CAP. III.
 Hic enim beatissimus prius quidem Saulus, et postmodum Paulus, prius, inquam, persecutor, postmodum praedicator, Judaicae credulitatis infectus saevitia, nimia ferocitatis adversus Christianos exardescebat insania. Nam, sicut in Actibus apostolorum continetur (Act. IX, 2) , accepta a principibus sacerdotum potestate ut si quos eorumdem Christianae religionis invenire potuisset, vinctos in Jerusalem deduceret, ibat tremens magna arreptus furia, et subito coelestis radii splendore illustratus ac perterritus audivit vocem de coelo dicentem sibi: Saule, Saule, quid me persequeris? Durum est tibi contra stimulum calcitrare (Ibid., 4) . Et protinus cadens in terram, oculorum lumen amisit. O magna pietatis omnipotentis Dei nostri benignitas! O inaestimabilis longanimitatis misericordia! Modicum 178 eum perterruit, ut multipliciter consolaretur. 179 Paulum enim percussit, ut superflue mederetur. Illico enim Ananiae Dominus praecepit regenerationis gratiam baptismi tribui, et amissum lumen oculorum impertiri. Praeceptum est enim ovi ut lupum ad caulas 446 deduceret, et similem sibi ovem efficeret. Anania enim Ovis interpretatur. Timet ovis lupo se propinquari, sed praecepto Domini fultus fiducialiter ad lupum accessit, eumque divina conspiciens correptione in mansuetudinem conversum, extemplo collato ei baptismatis munere, Christique adhibito vexillo, eum Dominico collocavit ovili. O admirandae operationis virtus! Ovis lupum ovem fecit, quia boni pastoris fortitudinem accepit, et quem prius habuit saevissimum expugnatorem, postmodum suscepit mitissimum concertatorem. Hunc Dominus praedestinatum habens ante omnia saecula, vas electionis affirmat, suumque nomen in gentibus deportaturum pronuntiat.
 
 ### CAP. IV.
 
 
-[0514B] {#pl.54.0514b}
+[514B] {#pl.54.514b}
 CAP. IV.
 O beate Paule, praedicator egregie, quam gloriosus et laudabilis inter apostolos omnesque refulges martyres! quia licet novissimus in consortio apostolorum advenisse videris, plus tamen omnibus in Evangelio Christi elaborasse demonstraris. En tua lucidissima in toto enitet mundo doctrina. Quibus te laudibus digne glorificari, elegantissime apostolorum princeps et veritatis opinatissime praedicator, humana poterit lingua, quem misericorditer Redemptor ex aethere vocans, dignum sibi cultorem, et vas elegantissimum athletamque strenuissimum constituit? Unde legitime bonum certamen certans, cursumque ministerii consummans (II Tim. IV, 7) , tertium usque ob hoc raptus coelum, arcana meruisti audire verba; de reliquo repositam tibi coronam justitiae, atque laborum tuorum dignam a justo judice Domino nostro suscipiens remunerationem, merito cum angelis in coelestibus perenniter triumphas regnis. Pro quo venerantes hanc sacratissimam solemnitatem tuam, gloriose apostolorum princeps et doctor gentium, assiduis nos apud Creatorem nostrum, pro cujus vera nominis confessione martyrii adeptus es palmam, commendare non desistas intercessionibus. Quatenus tuis circumfulti praecipuis interventionum suffragiis, continuaque protectione muniti, ab universis istius fluentis mundi erui mereamur adversitatibus, et mentis sinceritate, secura devotissimae tuae festivitatis exsequentes gaudia, ad aeterna pertingere valeamus regna, per Jesum Christum Dominum nostrum, cui est honor, et gloria per omnia saecula saeculorum. Amen.
 
 
-[0514D] {#pl.54.0514d}
+[514D] {#pl.54.514d}
 447
 SERMO XVIII. De sancto Petro. Quomodo de carcere eductus est.
 
 
-[0515A] {#pl.54.0515a}
+[515A] {#pl.54.515a}
 Nunc primum editus ex ms. Casinensi.
 
 ### CAP. I.
-
-### CHAP. I.
 Quemadmodum sanctus Petrus in carcere sit ligatus duabus catenis et traditus quatuor quaternionibus milatum, quemadmodum etiam inde liberatus sit per angelum Domini (Act. XII) , audivit per ordinem dilectio vestra. Missus ergo in carcerem est sanctus Petrus, causa nominis Christi, sed poenam carceris horrere non poterat, quia ipse in carcere templum Dei erat. Ligatus erat duabus catenis, sed catenas criminum in ipso carcere a credentibus extrahebat. Custodiebatur a quatuor quaternionibus militum, sed sub ipsa custodia quatuor Evangelia ad fidem venientibus insinuabat. Nec mirum sane, si ille humanam custodiam timere non poterat, qui divina custodia servabatur. Cum ergo diligenter Petrus custodiretur in carcere a quatuor quaternionibus militum, ligatus a duabus catenis, venit angelus Domini ad eum, ut audivit dilectio vestra, et aperuit januas carceris, et dixit ei: Surge, et tolle vestimentum tuum et operi te, et calcea te calceamentum tuum, et veni, sequere me (Ibid.) . At ille surgens sequebatur eum, et cum venisset ad portam ferream cum angelo, statim a se eadem porta aperta est eis. Nec mirum sane si sancto Petro porta ferrea sponte aperta est, qui portas inferorum jam in potestatem acceperat, dicente Domino ad eum: Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam; et portae inferi non praevalebunt adversus eam. Et quaecumque ligaveris super terram, 448 erunt ligata et in coelo (Matth. XVI, 18) . Ille ergo sancto Petro portam ferream aperuit, qui portas inferni patefecit. Ille de morte Petrum eripuit, qui mortem ipsam destruxit.
 
 
-[0516A] {#pl.54.0516a}
+[516A] {#pl.54.516a}
 
 ### CAP. II.
-
-### CHAP. II.
 Sed quod tunc sancto Petro secundum litteram gestum est, circa nos quoque mystice geri agnoscimus, si fidem Petri sequamur. Sumus enim et nos in hoc mundo velut in carcere constituti. Si ergo a Domino visitari mereamur, mittitur ad nos angelus Dei, et dicit ad unumquemque nostrum: Praecinge te, et calcea te calceamenta tua, et operi te vestimentum tuum, et sequere me. Praecingimus nos, si lumbos corporis nostri pudicitiae circulo [ Forte cingulo] circumdemus, dicente 180 Apostolo: Sint lumbi vestri praecincti (Luc. XII, 35) in castitate. Calceamus et pedes nostros, si gressus vitae nostrae praeceptis evangelicae fidei muniamus, ut securi spinas peccati et iniquitatis tribulos conculcemus. Operimus nos et vestimento, si vestem illam nuptialem, id est baptismi gratiam, conservemus in nobis. Haec itaque fideliter impleamus: statim cadent catenae de manibus nostris, id est catenae peccatorum, quibus constricti et colligati secundum animam tenebamur. Sed nec aliter de carcere, id est de mundi hujus errore, evadere possumus, nisi a Domino per angelum visitemur. Aperitur nobis et porta ferrea, id est et porta mortis, et poena, quam Filius Dei passionis suae virtute comminuit; et tunc veniemus ad domum Mariae, id est ad Ecclesiam Christi, ubi Maria mater Domini habitat, et illic occurret nobis puella nomine Rhode. Conveniens autem hujusmodi nomen Rhode salutis nostrae mysterium est. Rhode enim secundum litteram graecam rosa nuncupatur. Venientibus ergo nobis ad domum Mariae, puella nomine Rhode occurrit, id est congregatio sanctorum, quae sanguine martyrii glorioso velut rosa refulget.
 
 ### ADMONITIO IN SERMONEM SEQUENTEM.
 
 
-[0516B] {#pl.54.0516b}
+[516B] {#pl.54.516b}
 ADMONITIO IN SERMONEM SEQUENTEM.
 
 
-[0515] {#pl.54.0515}
+[515] {#pl.54.515}
 Prolixum Quesnelli monitum ex instituto nostro, quo omnia illius huic editioni insertum iri polliciti sumus, proferre cogimur. « Sermo iste, inquit, utrum habitus sit in festo septem fratrum martyrum Machabaeorum, an vero in festo septem fratrum filiorum S. Felicitatis martyris, id est Januarii, Felicis, Philippi, Sylvani, Alexandri, Vitalis, et Martialis, qui tempore Antonini imperatoris martyrio coronati sunt, erit fortasse qui dubitet, si oculos a titulo paulisper averterit, cujus fidem, ut et aliorum hujusmodi, in suspicionem adducere nefas non est apud eruditos. Etsi vero horum celebris Romae memoria ex antiquo fuerit, quoniam ipsam Urbem suo agone nobilitaverant, priorum tamen, id est Machabaeorum, triumpho consecratum fuisse hunc sermonem existimamus, tum quia ex sacris Scripturis recitatam commemorat martyrii illorum historiam: Causam, inquit, solemnitatis hodiernae, dilectissimi, plenissime sacrae historiae lectione didicistis; tum quia non imperatoris vel praefecti Romani crudelitati tribuit tale martyrium, sed saevissimi regis impietali, nempe Antiochi.
 Porro huic martyrum solemnitati aliud festum subjunctum fuisse indicat S. Leo, Natalem scilicet, ut ait, seu dedicationem ecclesiae, cujus consecratione antiquam festivitatem geminatam esse inferius asserit. Sed cujus ecclesiae natalis, et cujus consecrationis solemnitas ista esset, nec ipse aperit, nec quisquam post ipsum inquirere sategit: quod videlicet, ut opinor, pro certo habuerint omnes de dedicatione basilicae S. Petri ad Vincula istud esse intelligendum, cum etiamnum hodie una sit dedicationis istius et martyrii Machabaeorum festivitas kalendis Augustis affixa.
 Huic autem sententiae accedere nequaquam possumus. Nam basilica S. Petri ad Vincula ab Eudoxia Valentiniani Augusti uxore aedificata est in monte Exquilino, unde et titulus Eudoxiae dictus est, quod minime concinit his quae de loco isto a Leone dicuntur. Siquidem manifestum est non a femina, sed ab homine exstructam esse basilicam, cujus consecrationis memoria tunc agebatur. Magnificus, inquit, structor parietum, etc. Deinde in cum qui basilicam de qua inquirimus erexit, ea omnia convenire debent, quae Leo edisserit, ut scilicet, 1o ipse suis sumptibus et munificentia aedem aedificari jusserit: Magnificus structor parietum, etc., habitando quod condidit. 2o Et eam ipse consecraverit seu dedicaverit ecclesiam: Qui hoc die antiquam festivitatem hujus loci consecratione geminavit. 3o Ut animarum idem curam habuerit: Sed magnificentior aedificator animarum; immo et docendi munere in urbe Roma, ac proinde episcopi, perfunctus fuerit; faciendo quod docuit. 4o Ut is fuerit, cujus memoriam justo honore venerari possent Romani, et martyrum solemnitati subjungere. Non solum, inquit, martyres ac martyrum matrem, sed etiam illius memoriam justo honore veneramini, qui hoc die antiquam festivitatem hujus loci consecratione geminavit. 5o Denique, ut Leoni coaevus fuerit, et in oculis eorum quos alloquebatur pietatis opera ediderit, ex quorum memoria, non minus quam ex templi quod cernebant conspectu, ad virtutis profectum accendi possent; sensus est enim horum verborum: Omnia ergo, dilectissimi, quae oculis cernitis, et mente meministis, ad profectum vestrae aedificationis assumite etc. Haec autem omnia in Eudoxiam cadere non possunt: necesse est porro in aliquem ex pontificibus Romanis, ad quos unice pertinebat ecclesias in Urbe dedicare, animarumque in ea doctores atque aedificatores agere. Facile quidem de Coelestino papa ista dici queunt, qui nimirum sanctitate conspicuus fuit, et basilicam Julii fecisse legitur. Verum pronior sum ut illa ad Sixtum III Leonis nostri ultimum decessorem referam. Primum enim manifestum est ecclesiam cujus dedicationis festus tunc dies agebatur, unam aliquam fuisse e praecipuis Romanae urbis basilicis; cujus encaenia ab universa plebe Romana tanta celebritate, tanta festivitatis magnificentia, tam conspiranti studio et devoto animo, tanto populi concursu recolebantur: talis erat procul dubio basilica S. Mariae Majoris, quae et S. Mariae ad Nives, et ad Praesepe, et Liberii basilica dicitur. Hanc autem a Sixto papa III denuo exstructam fuisse et consecratam, testatur liber de Romanis pontificibus, et Adrianus papa in epistola ad Carolum Magnum. Hic fecit basilicam S. Mariae matris Domini, quae ab antiquis Liberii cognominabatur, inquit liber ille in Sixto III. De quo ita Adrianus: Sixtus papa, Coelestini successor, fecit basilicam sanctae Dei genitricis Mariae, cognomento Majorem, quae et apud Praesepe dicitur. De qua basilica mira sunt quae referuntur a Petro Cluniacensi, Beda, et iis auctoribus qui de septem Urbis ecclesiis scripserunt. Deinde facile credi potest Leo in Sixti laudes erupisse ex occasione solemnitatis quoniam ab illo fuerat educatus, ei semper adhaeserat ut ejus diaconus, eidem proxime successerat, ut cui in administrandis rebus ecclesiasticis egregiam navarat operam, cujus etiam recentior omnium erat memoria. Denique et ipse tamquam sanctitatis laude praeclarus inter vindicatos coelites ecclesiasticis tabulis inscriptus reperitur 28 die Martii, ut merito iltius memoriam justo honore venerandam dixerit sanctus pontifex.
 
 
-[0517] {#pl.54.0517}
+[517] {#pl.54.517}
 Unum est quod objici possit, nempe dedicationis S. Mariae solemnitatem alio die peragi, nempe nonis Augusti, nullamque e contra kalendis Augusti ascriptam esse solemnitatem dedicationis in hodierno Martyrologio Romano, nisi S. Petri ad Vincula. Sed quid mirum, si per tot annorum decursum multa immutata esse reperiantur in ecclesiasticis hujusmodi tabulis, quarum etiam fides non usquequaque certa est et indubitata? Caeterum cum antiquissima illa basilica saepius propter vetustatem de novo suscitari, ac denuo consecrari indiguerit, sicut consuetudo poscebat ut ultimae ejus consecrationis dies inter festa haberetur, ita par erat ut primae constructionis et consecrationis illius memoria non periret, quae plurimis videlicet insignibusque miraculis toto orbe celebris evaserat. Ob eam, ut opinor, rationem illius dedicationis solemnitas, quae a Sixto peracta fuerat, a primo die Augusti ad quintum translata est, ut gemina solemnitas in unam coalesceret, nec festorum dierum numerus cum publicae rei incommodo excresceret. Praesertumque id decuit fieri ob aliam S. Petri ad Vincula dedicationem, cujus solemnitas eadem prima die Augusti celebranda occurrit. »
 Haec in hypothesi qua sermo de Machabaeis Leonis esse credebatur, necessaria fuerunt. Supervacanea vero et inutilia in rem praesentem cognoscentur, si eumdem sermonem Leonis non esse demonstravimus. In vetustissimo enim Lectionario ms. Vaticano 3836, quod procul dubio Romanum fuit ad usum basilicae SS. Philippi et Jacobi, ubi alii genuini Leonis sermones ejus nomine inscribuntur, hic pagina 1, non Leoni, sed Augustino tribuitur hoc titulo: Incipit sermo S. Augustini de SS. Machabaeorum kal. Aug.: Quis Leoni Romano pontifici asserere audeat sermonem quem ipsa Romana Ecclesia hoc antiquissimo testimonio ab eodem abjudicat? Posteriorum itaque temporum errore factum est ut in collectionibus 2, 3 et 4, quae sequioris aetatis sunt, Leoni ascriberetur. Hoc unum documentum nobis evidentissimum est.
 Adde quod hic sermo solemnitatem Machabaeorum in ea urbe in qua habitus fuit celebrem indicat. In Africa quidem celebris fuisse cognoscitur tum ex Carthaginensi, veteri Kalendario, quod Mabillonius in Analectis vulgavit, tum ex Augustini serm. 300 et 301, de eodem festo editis, qui hujus quoque sermonis eum auctorem confirmare queunt. At Romae Leonis aetate nullum de Machabaeis festum celebratum fuisse, ex eo colligitur, quod nulla ejus festi Missa notetur kal. Augusti non solum in antiquissimo Sacramentario Leoni attributo, quod secundo tomo recudetur, verum etiam in priori Sacramentario Gregoriano, quod ex duobus mss. Ludovicus Muratorius typis impressit Liturgiae Rom. veter. tomo II. Quod si in vulgato Gelasiano istud festum astruitur, hoc non esse purum Sacramentarium Gelasianum, et nonnulla posteriora additamenta recepisse certum est, inter quae recensendam esse Missam de Machabaeis, ex ipso Missae hujus defectu in posteriori Sacramentario Gregoriano quisque intelliget. Additio autem haec induci potuit ex aliqua Ecclesia ubi Machabaeorum festum peragebatur, uti Leonis quoque tempore peragebatur in Gallia; unde eorum festum signatur in Kalendario Polemii Silvii, quem Gallum scriptorem fuisse et scripsisse in Gallia probabimus in observationibus ad serm. 83, num 4.
@@ -696,36 +633,28 @@ Acredit inscriptio a pluribus edita et novissime recusa a P. abb. Monsacrato in 
 SERMO XIX [ Al. inter Leoninos serm. LXXXII ]. In Natali sanctorum septem fratrum martyrum Machabaeorum 181 .
 
 
-[0517A] {#pl.54.0517a}
+[517A] {#pl.54.517a}
 In appendice nunc primum collocatus, quia non Leonis, sed Augustini est. 182
 
 ### CAP. I.
-
-### CHAPTER I.
 Gratias, dilectissimi, 183 Domino Deo nostro, quod quanta sit hujus diei solemnitas, etiam si ego taceam, conventus vester ostendit. Tam conspiranti enim studio et devoto animo convenistis, ut 184 festivitatis magnificentiam, etsi sermo non indicet, congregatio tamen ipsa testetur. Et recte: duplex enim causa laetitiae est: in qua et 185 natalem ecclesiae colimus, et martyrum passione gaudemus; nec immerito digne Ecclesia horum exsultat martyrio, quorum ornatur exemplo. Causam ergo solemnitatis hodiernae, dilectissimi, 454 plenissime sacrae historiae lectione didicistis, nec latere vos potuit quem in tanto rerum gestarum ordine exceperitis auditum, cum gloriosam septem martyrum matrem exsultanti et non tacito honoraretis affectu, in singulis quidem filiis passam, sed in omnibus coronatam. Subsecuta est enim felici exitu, 186 quos invicto praemisit hortatu. Beata genitrix, beata progenies, memorabilis praecedentium fortitudo. Nam cum in illo ordine 187 mortium, et in illa dispositione poenarum, id saevissimi regis excogitasset impietas, ut victoriam sibi et de primis promitteret, quos sine tolerantiae cruciaret exemplo, et de postremis, quos in supplicio torqueret alieno, multiplicatae sunt martyrum palmae, et dum singuli in omnibus vincunt, praeter coronas proprias, omnes acquisivere septenas.
 
 
-[0519A] {#pl.54.0519a}
+[519A] {#pl.54.519a}
 
 ### CAP. II.
-
-### CHAPTER II.
 Sed haec 188 ad fructuosam recolenda sunt aurium voluptatem. Inflat scientia (I Cor. VIII, 1) , nisi aedificet obedientia. gravant audita, nisi suscipiantur imitanda. Nec enim quia cessavit persecutor et tortor, quia 189 omnes jam Deo militant potestates, desunt Christianis, 455 quas superent, passiones. Fili, inquit, accedens ad servitutem Dei, sta in justitia et timore, et praepara animam tuam ad tentationem (Eccli. II, 1) ; et Apostolus dicit: Quicumque in Christo pie volunt vivere, persecutionem patiuntur propter justitiam (II Tim. III, 12) . Qui ergo putas quievisse persecutionem, et nullum tibi cum hostibus esse conflictum, intimum cordis tui scrutare secretum, et omnes 190 recessus animae tuae diligens explorator ingredere; et vide si nulla te impugnat adversitas, si nullus tyrannus vult in mentis tuae arce dominari. Noli cum avaritia pacem firmare, et iniquorum quaestuum incrementa contemne. Superbiae concordiam nega, et magis time in gloriam suscipi quam in humilitate calcari. 191 Dissociare ab ira, nec dolorem inflammet invidiae cupido vindictae. Renuntia voluptati, avertere ab immunditia, pelle luxuriam, fuge in quitatem, 192 obnitere falsitati; et cum videris te multiplicem habere pugnam, tu quoque, imitator martyrum numerosam, quaere victoriam. Toties enim peccatis morimur, quoties in nobis peccata moriuntur; et pretiosa in conspectu Domini etiam ista mors sanctorum ejus (Ps. CXV, 15) , ubi homo occiditur mundo, 193 non interitu sensuum, sed fine vitiorum.
 
 
-[0519C] {#pl.54.0519c}
+[519C] {#pl.54.519c}
 
 ### CAP. III.
-
-### CHAPTER III.
 Si ergo, charissimi, non ducitis cum infidelibus jugum (II Cor. VI, 14) , si peccatores esse desistitis, et nullis carnalium cupiditatum tentationibus 194 ceditis, solemnem hanc diem legitime celebratis; et non solum martyres ac martyrum matrem, sed etiam 195 illius memoriam justo honore veneramini, qui hoc die antiquam festivitatem hujus loci consecratione geminavit: magnificus quidem structor parietum, sed magnificentior aedificator animarum, ultra aevi sui terminos opera pietatis extendens, ut 196 utilitatibus institutionum ejus etiam in ipso frueretur devota posteritas, et habitando quod condidit, et faciendo quod docuit.
 
 
-[0520A] {#pl.54.0520a}
+[520A] {#pl.54.520a}
 
 ### CAP. IV.
-
-### CHAPTER IV.
 Omnia ergo, dilectissimi, quae oculis cernitis, mente meministis, 197 ad profectum vestrae aedificationis assumite, et ita unusquisque vestrum praeparato a majoribus 456 utatur habitaculo, ut in seipso meminerit templum Dei esse fundatum. Nihil structurae suae pravum, nihil 198 supponat infirmum; sed vivis et electis lapidibus congruendo, per indissolubilem connexionem crescat in Dominici corporis unitatem: auxiliante y 199 ipso angulari lapide Deo et Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat in saecula saeculorum. Amen.
 
 ### SERMO XX. De Transfiguratione Domini.
@@ -735,31 +664,31 @@ Nunc primum editus ex ms. Patavino S. Antonii, Leoni perperam tributus.
 ### CAP. I.
 
 
-[0520B] {#pl.54.0520b}
+[520B] {#pl.54.520b}
 CAP. I.
 Hodie, fratres charissimi, solemniter colimus, diem illius scilicet qui cum Patre omnia gubernans, condidit omnem diem; Verbum, inquam, quod in principio dixit: Fiat lux, et facta est lux (Gen. I, 3) . Ipsius caro hodie in monte clarificata est, utpote textus narrat evangelicus. In monte ante duos vates tresque discipulos transfiguratus est Dominus; scilicet ut nobis spem suae Divinitatis donaret, suam prae nive faciem candidam eis voluit demonstrare. Si quis vero hos noscere voluerit vates, currat ad evangelistarum sublimissimas voces. Verum si cuilibet Lucas a duobus superioribus dissentire videtur, propter quod non post dies sex, sed post dies octo hanc Domini claritatem ostensam fuisse perhibet (Luc. IX, 28) , grammaticorum currat ad tropum. Est nempe apud eos tropus, qui syllepsis dicitur, ubi pro uno multi, et pro multis unus comprehenditur, atque totum pro parte, et pars pro toto accipitur; sciatque Lucam nihilominus tropice descripsisse diem quando promissum est; atque illum quando completum est, in suo Evangelio comprehendisse. 457 Videlicet quando Dominus hoc promiserat, vespere erat; et cum transfiguratus est, mane nihilominus apparebat. Matthaeus vero et Marcus praetermittentes dies promissionis et transfigurationis, solummodo integros sex medios maluerunt tradere recordationi perpetuae.
 
 ### CAP. II.
 
 
-[0520C] {#pl.54.0520c}
+[520C] {#pl.54.520c}
 CAP. II.
 Verumtamen si aliquis dicat cur ante duos vates et tres discipulos voluit transfigurari, reminiscatur ipsius luculenti primi sermonis Domini; ipse inquit Judaeis: In lege vestra scriptum est quia duorum hominum sit verum testimonium (Joan. VIII, 17) . Ut autem seipsum ostenderet esse qui dixit Moysi: Ego sum qui sum, et haec dices filiis Israel: Qui est misit me ad vos (Exod. III, 14) : quique eumdem Moysem ob liberationem filiorum Israel ad Pharaonem miserat, et ei in monte Sina legem dederat, atque prophetam Eliam igneo curru in aereum coelum devexerat, hos testes ad suae claritatis transfigurationem divina potestate cum discipulis contemplandam perduxerat; nimirum unum eorum revocans a limine mortis, alterum a translatione paradisi. Nullus enim scire poterat sepulcrum Moysi, nisi qui jussit et ad se cum perduxit; et nemo quo esset Elias translatus cognoverat, nisi qui eum ad se vocaverat. Hic est enim Unigenitus Patris, qui propter humani generis redemptionem effici voluit primogenitus matris. In hac namque hodierna transfiguratione coadunare voluit utriusque paginae concordationem. Ut enim ostenderet se esse legis Dominum et prophetam, hos voluit perducere ad testimonium evangelistarum. In hac siquidem transfiguratione placuit ei, dispensatori Patris ostendere Filii dispensatorem, scilicet Petrum Moysi, et castum veterem casto novo demonstrare voluit, Eliam Joanni. Duos soles in monte cernebant hodie discipuli, unum, qui ab eis omnibus contemplabatur in firmamento, et alterum, qui splendidius eo fulgens a vatibus et discipulis cernebatur, facies Jesu. Hic vero Sol, qui in monte rutilabat, illum qui in firmamento est sua potentia illustrabat. Iste namque Sol justitiae ardens et lucens; ardendo enim in se accendit fideles, lucendo illuminat omnes. De isto namque Sole ait Joannes: Erat lux vera quae illuminat omnem hominem venientem in hunc mundum (Joan. I, 9) .
 
 ### CAP. III.
 
 
-[0521B] {#pl.54.0521b}
+[521B] {#pl.54.521b}
 CAP. III.
 Verum ut claritas illius nobis certo certius insinuaretur, postquam in aliam speciem vultus ejus transfiguratus est, et a nube lucida cum apostolis obumbratus, a Patre veraciter est clarificatus: Hic est, inquit, Filius meus charissimus, ipsum audite (Luc. IX, 35) . Discipuli vero tantam vocem non ferentes, ceciderunt in faciem, recedentibusque Moyse et Elia, remansit sola soboles divina, quae erigens eos inquit: Nolite timere, quod est dicere: Timeant illi, qui non credunt, timeant quos phantasmata illudunt. Vos, qui Patris Filio obeditis, ejusque arcanis secretis interestis, quam ob rem timidi estis? Attamen sancti discipuli 458 respicientes, neminem viderunt, nisi solum Jesum; ut liquido demonstraretur quia vox quae missa fuerat, non Moysi, non Eliae, sed unigenito Filio solummodo congruerat. De hac quippe visione quidam facundissimus poeta admiratur atque collaudat meritum horum trium apostolorum dicens (Sedulius, l. III, v. 284 seqq.) : O meritum sublime trium, quibus illa videre Contigit in mundo quae non sunt credita mundo! Quid? quod et Eliam, et clarum virtute Moysem Ignotos oculis viderunt lumine cordis. Ut major sit nostra fides, hunc esse per orbem Principium ac finem, hunc Alpha videlicet et ω Quem medium tales circumfulsere prophetae. Alter adhuc vivens, alter stans lumine vitae: Sidereoque sono, Meus hic est Filius, aiens, Ostendit verbo genitum vox Patria Christum. Hinc namque Moysi deprecanti atque dicenti, Ostende mihi gloriam tuam, ait Dominus: Non poteris videre faciem meam; non enim videbit me homo, et vivet. Ecce, inquit, est locus apud me, et stabis supra petram; cumque transibit gloria mea, ponam te in foramine petrae, et protegam te dextera mea, donec pertranseam, tollamque manum meam, et videbis posteriora mea, faciem autem meam videre non poteris (Exod. XXXIII, 18, 20 seqq.) . Quidnam, dilectissimi, est hoc? quidnam est hoc? Numquidnam Dominum nemo vidit umquam? Numquidnam mentitus est unus horum, qui dixit: Deum nemo vidit umquam, nisi Unigenitus, qui est in sinu Patris, ipse enarravit (Joan. I, 18) ? Numquidnam omnipotens Pater incapibilis et immensus, atque invisibilis corporeus esse creditur, aut membra illi ascribuntur corporalia, ut referatur eum habere posteriora? Magnum est hoc, profundum est hoc; et tantillis tam profundum rimari non est facile. Sed illi soli est aperiendum, qui cum vult, brutis animalibus aperit os ad loquendum. O sancte Spiritus nobis resera hoc summum Patris eloquium. Attendite diligentius, attendite, dilectissimi, cautius, et una mecum hic vestrum parate animum.
 
 ### CAP. IV.
 
 
-[0522B] {#pl.54.0522b}
+[522B] {#pl.54.522b}
 CAP. IV.
 Cum pertransiero, inquit Dominus, videbis posteriora mea, faciem meam videre non poteris (Exod. XXXIII, 23) . Facies namque Domini incomprehensibilis Deitas; posteriora vero ejus Filii credenda est assumpta humanitas. Profecto per faciem, quae prima pars est corporis, Divinitas insinuatur ante omnia saecula; posteriora vero Christi humanitas est, quae in ultima ad nos per inviolatam venit Mariam tempora. In hac siquidem die, quod suo famulo promisit Moysi, fideliter per Filium Pater complevit. De hac quidem solemnitate hujus diei David ait: Confessionem 459 et decorem induisti, amictus lumine sicut vestimento (Ps. CIII, 1) . Confessionem et decorem indutus est Christus, cum gloria paternae vocis glorificatus est: amictus est lumine sicut vestimento, cum solis splendore suum discipulis coruscantem ostendit vultum. De hac quoque solemnitate Habacuc propheta mirabatur, cum ab ipso decantabatur: Domine, audivi auditum tuum et timui, consideravi opera tua et expavi. (Hab. III, 1) . Numquid fabricam mundi iste miratus expavit? Non. Sed quid miratus expavit? Audi quid sequitur: In medio, inquit, duorum animalium cognosceris. O charissimi, quid est in medio duorum animalium cognosceris? Nisi aut in medio duorum testamentorum, aut in medio Moysis et Eliae cum eo hodie in monte sermocinantium. Hic namque est lapis angularis, in quo 460 uterque paries meruit copulari, scilicet vetus Testamentum, et novum. Vetus significatum est per Moysem et Eliam, per quos lex et prophetae designantur. Novum vero per Petrum et Jacobum et Joannem, per quos sanctum et venerandum designatur Evangelium. Sive per Moysem et Eliam prior ille Judaicus populus, per Petrum, Jacobum et Joannem populus designatus est gentilis. Hic vero est populus ambulans in tenebris, qui vidit lucem magnam; ad quam lucem nos Unigenitus Patris perducat contemplandam in illa patria, in qua justi fulgebunt sicut sol, et ipse Deus erit omnia in omnibus, qui cum Deo Patre et Spiritu sancto vivit et regnat, et glorificatur Deus per numquam finienda saecula saeculorum. Amen.
 
 
-[54] {#pl.54.54}
+[54] {#pl.54.54.2}
 Ex serm. 2 de Pentec., cap. 1, 2 et 3 fere integro transcriptum, verbum e verbo. Ita duo nostri codices et editi ante Quesnellum, apud quem, insinuari, ut in serm. 2 de Pentecoste, cap. 1. Sic ex iisdem mss., quibus concinit lectio ejusdem sermonis. Vulg., sermonem. Al., gestimus. [VOSSIUS]. Al., Divinitatis essentia. [VOSSIUS]. Cod. Vat. Reg., prior, et delet verbum sit. Al., et incommutabilis Deitatis una est substantia. [VOSSIUS] . Ms. Vat. Reg., loquatur. Al., assignet quod singulis videatur convenisse personis. [VOSSIUS]. Idem Vossius. Alias, credentium. Duo nostri codd., inseparabilis. Editi et codex Vat. addunt, qua, uti etiam legitur in laudato serm. 2 de Pent., c. 3. Sed abest a ms. Vat. Regio, et melius. Secus enim sententia contextus maneret suspensa, quod in sermone non accidit; ubi potius ex his quae subjiciuntur illud relativum necessarium est. Al., indiscreta opere, inseparabilis dilectione, indifferens potestate, etc. [VOSSIUS]. Al., in nullo sese aut minor, aut major est. [VOSSIUS]. --Exinde caeterae editiones hanc lectionem, licet sit in utrisque nostris codd., rejiciunt in marginem, cum prava sit; et substituerunt lectionem sermonis laudati, quae optima est. Ex serm. 3 de Pentec., c. 1, 2, 3 et 4. Al., terrarum. [VOSSIUS]. Idem Voss. Alias, qui sine majestatis, etc. In utroque nostro codice desunt voces et corporaliter, quas ex serm. 3 de Pentecoste Vossius supplevit. Ita ex nostris codd., quibus concinit lectio Sermonis laudati. Vossius autem et caeterae editiones in textu cum id de Unigenito ejus, et de Spiritu sancto cogitatur: nostram autem lectionem in margine exhibent. Al., at si quid de Deo dignum senserit. [VOSSIUS]. Ex serm. 3 de Pentec., cap. 6, et serm. 6 de Jejunio septimi mensis, cap. 2 et 3. Epist. 28, ad Flavian., cap. 2. Vossius. Al., ex Maria. Al., Cum enim Deus et omnipotens et aeternus creditur, consempiternus eidem Filius demonstratur. [VOSS.] Al., ut et mortem. [VOSSIUS]. Ex serm. 1 de Nativit. Dom., cap. 1. Supplevimus ei ex nostris mss. et e sermone 1 de Nativitate, c. 1. Ex. cap. 2 epist. 28, ad Flavianum. Ex fine ejusdem capitis. Ex serm. 1 de Nativ., cap. 2. Supplevimus verbum est necessarium ex eodem serm. 1 de Nativit. c. 2. Ex epist. 28, ad Flavianum, cap. 3. Al., In integra ergo veri hominis perfectaque natura. [VOSSIUS] . Ita emendandum fuit ex epistola 28, ad Flavianum. Al., amisit. Al., omnium rerum. [VOSSIUS]. Al., Et sicut formam servi Dei forma non adimit, ita formam Dei servi forma non minuit. Sic Vossius ex vulgato epistolae 28, ad Flavianum, cap. 3, et ex serm. 3 de Nativ., c. 2, qui tamen sermo in duobus Vat. basilicae codd. in uno Vat. et alio Bon. textus lectionem praefert. Al., praevaricationis. [VOSSIUS]. Ex epist. 28, ad Flavianum, cap. 4. Particulam ergo a Quesnello omissam ex nostris mss. adjecimus. Mox, pro infirma, editi in margine. Al., infima. Al., Assumpta est igitur de matre. [VOSSIUS]. Al., nostra est natura dissimilis. [VOSSIUS]. Al., non recessit. [VOSSIUS]. Ex epist. 28, ad Flavianum, cap. 4, paucis omissis. Al., Sed et de quinque. Al., in ligno. [VOSS.] Al., portas. [VOSS.] Ex epist. 28, ad Flavianum, cap. 5. Ex epist. 28, ad Flavianum, cap. 6. Al., ne Eutyches. [VOSS.] Editi addunt vestra, uti in epistola 28, ad Flavianum, c. 6, legitur. Sed codices hanc vocem omittunt; et hic quidem omittenda est, quippe non perinde Auctor hoc loco Flavianum alloquitur, ut in epistola accidit. Eadem de causa in antecedentibus illa epistolae verba: Cum autem ad interrogationem examinis vestri Eutyches responderit dicens: Confiteor ex duabus naturis, etc., aliter elata fuerunt sic: Cum autem in concilio Eutyches profiteretur ex duabus naturis, etc. Ex epist. 28, ad Flavianum, cap. 6, multis omissis. Haec ratio cum antecedentibus non congruit, uti congruit in laudata epistola ad Flavianum cum iis quae hic praetermissa sunt. Ex epist. 35, ad Julianum episc. Coens., cap. 1 et 2. Ex epist. 35, ad Julianum, episc. Coens., cap. 3. Sic ex duobus nostris codd. vulg., nostra. Ita Quesnellus et nostri codices. Al., voluptatum. Sic iidem codices et epist. 35, ad Julianum, c. ult. Editi perperam, in utraque. Ex epist. 59, ad clerum et pleb. Constantinop. Al., tres partes varie protulerunt. [VOSS.] Al., qua minor est Patre. [VOSS.] Al., ejus naturae. [VOSS.] Ex serm. 13, cap. 4, de Pass.; epist. 124, ad Palaest., cap. 5; et epist. 165, ad Leon. Aug., c. 6. Vulgati hic inserunt se, refragantibus utrisque nostris mss. Ex laudata epist. 124, ad Palaest., cap. 8. Al., quod ei Patris. [VOSS.] Vulgati in margine notant, in gloriam, ex lectione epistolae 124, ad Palaestinos, c. 7. Cod. Vat. Reg., gloriam divinae potestatis adepta est in tanta unitate, ab ipso concepta, etc. Cod. Vaticanus, gloria divinae potestatis invecta est in tanta unitate, etc. Ex epist. 124, ad Palaest., cap. 1 Ex eadem epist., cap. 3. Al., impietatis mendacia. [VOSS.] Al., se invenit innocentem. [VOSS.] Convenit hic sensus cum ep. 165, cap. ult., sed alia ratione effertur, hicque potior locus est, in quo centonis auctor aliquid adjecit. Verba, ac constanter asserite, in utrisque mss. desunt; cumque a Vossio ex Leonis ep. 165 sumi nequiverint, eo quod aliis verbis epistola efferatur, ut notatione praecedenti observavimus, palam fit cod. Vaticanum, ex quo ille hunc tractatum exscripsit, alium fuisse ab illis duobus quibuscum hunc tractatum contulimus. Nostri codd., percurremus. Praetulimus lectionem Aeneae Parisiensis. Melius videretur praecurrimus. S. Maximus, hom. inscripta: In die Cinerum, testatur suo tempore nonnullorum fuisse consuetudinem, advenientes Quadragesimae dies devotiore jejunio praevenire. Ex hoc autem sermone discimus una hebdomada, a Dominica scilicet Quinquagesimae, jejunium coeptum fuisse; immo etiam ab episcopo aliquatenus fuisse indictum; ita ut quidam idcirco permoti fuerint, alii vero, postquam intellexerunt solemnitatem ambiguam, seu non praeceptam, sed liberam, jejunare neglexerint. Sic codices Venetus et Veron. Codex Patav., caute. Observatio, sicut et observantia apud Leonem pro jejunio accipitur. Codex Veronensis addit eum; legendum eam, id est Quadragesimam. Cod. Venetus, cum. Secuti sumus lectionem mss. Patav. et Veron. Cod. Venetus, aliud in causa est cur. Mox ms. Veron. utroque loco, proficiet. Al., audierint, et dein, neglexerint. Codex Patavinus, quatuor. Praetulimus codicis Veneti et Aeneae Parisiensis lectionem, quinque, quae etiam colligitur ex lectione erronea ms. Veronensis, nequaquam; nam duplex qq in voce quinque, non autem in quatuor reperitur. Intelliguntur autem quinque dies a Dominica Quinquagesimae ad feriam quintam inclusive, alias liberi a jejunio et abstinentia. Duo codd. Ven. et Veron. habent in aream. Sed retinendum cum ms. Patav. et Aenea Parisiensi, in arcam, cum in sequentibus ex arca Noe exemplum petatur. Codd. Venet. et Patav., Qui arcam Domini in periculis per jejunium sustentare non praevalet. Cod. Veron. similiter, deleta tantum negativa particula. Veram lectionem suppeditavit exemplum Aeneae Parisiensis. Nimirum, ut videtur, in sermone habito Dominica Sexagesimae, in qua legebatur ex Genesi historia Noe, unde auctor exemplum sumpserat, et ad jejunium una hebdomada praeveniendum excitaverat. Ita ex cod. Ven. In Patav., silebat voce, aspectu sonabat. Veronensis non absimiliter, sed habet, personabat. Veron. ms., adhaereret. Codd. Patav. et Ver., non averterit. Cod. Veron., Ipso ergo. Licet in ms. Veronensi habeatur clausula, Amen; et in Veneto, Qui vivit et regnat cum Patre et Spiritu sancto per omnia saecula saeculorum, Amen; finis tamen deesse videtur. Vat. unus, argumentum. Aliqui codd., satietur. Mox cod. Barber. coll. 2, alia interpunctione: Nam deliciarum. Victus hic pro vivendi ratione accipitur. Sic Vat. 1268. Al., invidias, simultates. Ita ex laudato Vat. Alii, nodosa. Cod. coll. 2, spectare. Quidam codd. habent, debiles. Forte, poteras. Quidam codd., ut orantes . . . et vitam consequamur. In Leone sic: Coaequalis Patri Deo, Filius Dei, etiam filius hominis esse dignaretur. Quidam codd. addunt non, sed perperam, ut ex sensu liquet. Alias, confusione mortem induit. Hic quidam codd. desinunt. Al., inferius simul ac superius. Quidam codices omittunt, a morte. In editione Latina Chrysostomi: Bene Psalmista loquitur de hac peculiariter die, dicens. Cod. Barber., peculiari. Editiones Chrysostomi: Praenuntians enim Dominicam resurrectionem. Mox quidam codd., non superius tantum, sed etiam inferius, ubi nonnulli mss. ommittunt etiam; editi autem Chrys. habent et pro etiam. Al., induxit. Mox pro inferorum, quae vox in Barber. omittitur, cod. Casanat. habet inferiorum. Edit. Chrysostomi addunt modo. In edit. Chrys.: Luxit sempiternae naturae splendore. Al., ibidem. Ita ex cod. Casanatensi, melius quam alias: Et quod adhuc loquitur: Constituite, inquit, etc. Edit. Chrys.: Et quid adhuc addidit: Constituite, inquit. Ita cod. Barber. Ms. Casanat.: Completum est hodie. Editiones Chrys.: Completum etiam hoc hodie. Sic ex codice Casanatensi; et refertur ad Ecclesiam. Alias, plena sint, et idcirco P. Trombellius addidit omnia, quae vox legitur in editionibus Chrysostomi ante religiosis. Addidimus hic ex editionibus Chrysostomi. Codices: Fecit enim Quadragesimam gratiorem. Praetulimus editiones Chrysostomi, ex quibus reorum scripsimus pro eorum, quod in iisdem mss. legitur. Cod. Bonon., victi, pro quo P. Trombellius posuit, adjecti. Sed nostri codices cum edition. Chrys. habent juncti. Editio Trombellii, sciatque. Praepositionem in ex editis Chrysostomi adjecimus. In ms. Casanat. hic habet sic, et dein, pro sic habet sicut. Mss. codd. Leonini, victorem. Trombellius emendavit, candorem. Nos nitorem ex edit. Chrys. et duobus Vat. reposuimus. Edit. Chrys.: Dedit enim, inquit, filios Dei fieri iis qui. Dein ex cod. Casanat. addidimus verba: Qui credunt in nomine ejus. Ita cod. Casanat. et alii duo Vat., uti optime emendavit Trombellius, cum alii codd. habeant, per sanctam vitam, conversationem, et sanctae originis dignitatem, vel per sanctam vitae conversationem, et sanctae, etc. Edit. Chrys., per sanctae vitae conversationem, sanctae regenerationis dignitatem. Editiones Chrys. et codd. Vat. addunt et corpora. Eaedem editiones: qui cum Patre et Spiritu sancto vivit et regnat in saecula saeculorum. Amen. Vocem quos desiderat Lectionarium Ecclesiae Lugdunensis in Thuanea bibliotheca. [QUESN.] Cod. Vallicel. XV, celebremus. Ita codd. Lugdun., Corbeiens. et Vallic. cum Quesn. et edit. append. Aug. Alias, flavescens. Cod. Vallic.: Igitur B. Vincentii spiritus; et mox cod. Corb., mysterii, pro ministerii. Idem cod. et Corb. cum append. Aug., quod. Nunc B. Vincentii passionis in ms. Vallic. Idem cod., sui perduxerit doli ministrum. Mss. Corbeiens. et Lugdunen., inflammabatur. Iidem codd. cum Vallic. sic. Alias, spiritum ei stultitiam exprobrare suam, quod provocabat veritatis normam. Cod. Corb., cunctus in quo jacebat locus, testa. Vallic. et app. Aug., contusa quo. Codd. duo Quesn. et noster Vallic. ac app. Aug., fragmina. Cod. Vallic., Cucurrit. Sic ex app. Aug. Al., nescius. App. Aug., conferatur. Paulo post, inimica cadaveribus. In eadem append., Non bestiis projectus dilaniatur. Al., astruxerit. App. Aug. addit, Deus. Addidimus communis ex nostris codd. Vat. Quesnellus, concordent. Idem Quesn., comprehendatur. Vat. mss., quia. Supplevimus vero ex nostris codd. Quesn., relaxet. Alias, fratres mei. Uncis inclusa leguntur in cod. Vat. 1271. Al., eum. Al., dicit. Al., de reproborum. Quinque voces seqq. praebuit laudatus cod. Vat. 1271. Unus codex omittit hoc secundum Ave. Unus cod., cum amore; alius, quam amore. Exigente contextu emendavimus, cum timore; unde Gabriel dixit: Ne timeas. Al., sui. Mss., thronum. Unus cod., de tua. Al., carnis. Supplendam credimus vocem nullum. Forte, in me . . . integritatem. Forte, penetralia. Unus cod., cujus parientem non cognoverat patrem. Sex voces sequentes in uno ms. desiderantur. Luxatus valde hic locus est. Forte, recta, vel aliquid supplendum, ex gr., volatu. Ita ex cod. Vallicell. et duobus Vat. Al., De S. Paulo, seu, De Festivitate S. Pauli. Cod. Vat. 3835, nimis fidelium mentes gaudio relevantur. Al., sacratissimae. Al., torporis. Sic Vat. cod. Al., proferent in eo: et post nonnulla, defensionis tueri noscuntur ope. In quibusdam codd. deest die; male. Al., consecrati. Ms. Barb.: B. apostoli Pauli ratio inerat ratio transferendae. Vallicell. cod.: B. apostoli Pauli celebritatis erat ratio transferendae. Secuti sumus cod. Vat. Al., apostoli. Al., desideriis. Vocem cura, quae in aliis codicibus desideratur, suggessit optimus cod. Vat., ex quo mox desideria scripsimus, pro desidia, ut alia exemplaria praeferunt. Id est, apostolatus honore. Al., similiter. Cod. Vat., coaequales. Sic idem Vat. Alias male, enim. Sequentia in solo antiquissimo Vat. codice leguntur; ubi mox, pro superflue, legendum videtur superne. Non Apostolus, sed Christus ipse haec verba profert in Evangelio Lucae, XII, 35. [EDIT.] Quesnellus adjecit, et dedicatione Ecclesiae, eo quod in sermone etiam de Ecclesiae dedicatione agatur. Sed in nullis mss. haec additio invenitur. Haec ergo Eudoxia, quae hoc templum civili bello destructum renovavit post Xystum. quaeque ibidem dicitur ab Hierusalem Romam detulisse vincula Petri, non est Eudoxia Valentiniam III uxor, ut Quesnellus putavit. Vulgati posteriores prima editione inserunt verbum agamus, quod delendum putavimus auctoritate primae editionis et nostrorum codicum collectionum 2, 3 et 4. Cod. Barb. collect. 2, solemnitatis. Ecclesiae natalis pro die dedicationis accipitur. Ms. Casanat., quos munitos praemisit; sed cum cod. Barb., pro hortatu habet ornatu. Solus cod. Casanat., morientium. Mss. Casanat. et Barb. collect. 2, ad infructuosam. Addidimus omnes ex mss. collect. 2 et 4. Editi ante Quesnellum, recursus, perperam. Ms. Barb., Dissocia te ab ira. Sic ex prima editione ac mss. collect. 2 et 3. Vulg., omitte falsitatem. Editi, non terminatione sensuum. Correximus ex duobus mss. collect. 2. Ita emendavit Quesnellus, ut etiam in nostris codicibus legitur. Al., creditis. Mox adverbium legitime sententiae maxime congruum adjecimus ex laudatis mss. collect. 2. Cum hic sermo a Leone habitus crederetur in ecclesia S. Petri in Vinculis, Sixtum III hujus ecclesiae consecratorem hoc loco designari omnes hactenus existimarunt; unde etiam Quesnellus postillam huic textui affixit Sixti III elogium. Sed cum hujus sermonis auctor sit Augustinus, ut in admonitione ostendimus, omnis de Sixto III opinio evanescit. Si vero ille ipsum sermonem in Hipponensi ecclesia recitavit, alicujus praedecessoris sui elogium hic attexere voluit. Cum porro idem doctor serm. 300 de Machabaeis disserens basilicam in eorum honorem Antiochiae quidem, non autem in ecclesia, ubi loquebatur, dedicatam memoret num. 6, in praesenti quoque sermone habito occasione dedicationis ecclesiae, quae in diem Machabaeis sacrum inciderat, de utroque argumento sanctorum martyrum et dedicationis sibi egisse videtur. Cod. Barb., utilitate. Quesnellus vocibus ad profectum praemisit conjunctionem et, quae non satis congrua, a plerisque nostris codicibus et anterioribus etiam editionibus abest. Antiquissimus cod. Vat. 3836, superponat. Dein cod. Barb., lapidibus congerendo indissolubilem connexionem, crescat in Dominici operis unitatem. Voces, ipso angulari lapide Deo et, antecedentibus congruentes adjectae fuerunt ex antiquissimo Vaticano 3836.

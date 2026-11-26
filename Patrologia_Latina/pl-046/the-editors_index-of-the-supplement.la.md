@@ -1,17 +1,17 @@
 ---
-id: pl.046.4201
-sigla: pl.46.index-of-the-supplement
+id: pl.046.4201.la
+work: pl.046.4201
 title: "Index of the supplement"
-work: "Index of the supplement"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 46"
+authority-type: father
+edition: "PL 46"
 columns: "46–1004"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4201.xml)"
 status: current
-anchors: "sigla.reference — {#pl.46.colN}"
+anchors: "migne-column — {#pl.46.colN}"
 ---
 
 # Index of the supplement
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.46.colN}"
 **Author**: The Editors  
 **Series**: PL 46  
 **Columns**: 46–1004  
-
 [46] {#pl.46.46}
 Index supplementi
 INDEX SUPLEMENTI. SERMONES RECENS EDITI A MICHAELE DIONYSIO, CUI INDICI JUNGIMUS INITIA SERMONUM.

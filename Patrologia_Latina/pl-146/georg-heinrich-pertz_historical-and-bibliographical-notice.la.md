@@ -1,17 +1,17 @@
 ---
-id: pl.146.7433
-sigla: pl.146.historical-and-bibliographical-notice
+id: pl.146.7433.la
+work: pl.146.7433
 title: "Historical and bibliographical notice"
-work: "Historical and bibliographical notice"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7433.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Historical and bibliographical notice
@@ -19,195 +19,194 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Notitia historica et bibliographica
 IN ADAMUM NOTITIA HISTORICA ET BIBLIOGRAPHICA.(Apud Pertz Monumenta Germaniae historica, Script. tom. VII, pag. 267, Prooem. V. cl. Joan. M. Lappenberg ad Adami Gesta Hammaburgensis Ecclesiae pontificum. )
 Paucissimi sane sunt inter medii aevi historicos, qui rerum traditarum gravitate, perspicuitate, judicii ingenuitate, fontium scriptorum cognitione, sermonum ore traditorum accurata perceptione ita emineant, ut Adamus, magister scholarum Bremensis. Accedit quod archiepiscopatus Hammenburgensis et regnorum huic dioecesi subjectorum, quorum ille historiam tradit, septentrionalium annales omnino fere desiderantur. Adamo soli id debemus, ut notitiae, quae de populorum septentrionalium rebus gestis passim apud auctores varios reperiuntur aut ex eorum poematis hauriuntur, annis certis tribui et historiae usui inservire possint. Quid quod multa alia de rebus Germanicis et Slavicis scitu dignissima, necnon de Britannia et Hibernia haud contemnenda meminit. Vix igitur sunt chronica hujus temporis, quorum textus aeque ac indagatio fontium quibus superstructa sunt, opera diligentissima tam digna videantur quam Mag. Adami Gesta pontificum ecclesiae Hammenburgensis.
 
 
-[0433C] {#pl.146.0433c}
+[433C] {#pl.146.433c}
 Ita inscribi libros, quos jamnunc curis nostris edituri sumus, tradidit nobis Helmoldus 1 . Ex ipso opere ejusque praefatione illud tantum discimus, scriptorem fuisse canonicum ecclesiae Bremensis, nomenque ejus incipere a littera initiali A. Eum ex Germania superiori, id est ex Saxonia superiori, oriundum fuisse, jam ex vestigiis dialecti ejus conjecit auctor scholii 145 (l. IV, c. 35) . Archiepiscopus Adalbertus, ortus domo comitum de Wettin, e regione natali sua viros plurimos Ecclesiae litterisque utiles Bremam accersivit. Plurima quae Adamus noster de Magdeburgo profert, per se haud plane necessaria, conjecturam fulcire videntur, Adamum in scholis monasteriorum in hac civitate sive prope illam litteris imbutum fuisse. Anno 24 archiepiscopatus Adalberti, qui incoepit a die 16 m. Aprilis anni 1068, Bremam venit 2 , ubi inter canonicos hujus sedis cathedralis receptus est. In charta archiepiscopi jam dicti, data anno 1069, Jun. 11, eum munere magistri scholarum insignitum inter testes post decanos et ante presbyteros collocatum invenimus 3 . Paulo post regem Danorum Svend Estrithson adiit, in Selandia, ut videtur, morantem, qui benignissime eum excepit et circa terrarum aquilonarium situm et historiam plurima docuit 4 . Post mortem Adalberti pontificis opus suum De gestis pontificum Hammenburgensium exorsus est, quod, ut ex epilogo effici posse videtur, circa annum 1075 absolvit. Etenim illud ante annum emortualem regis Svend, scilicet 1076, factum esse docent quae leguntur verbis l. II, cap. 24: « Rex Daniae, qui hodieque superest » et cap. 26: « qui nunc in Dania regnat Svein. » Quandiu in officio scholastici Bremae permanserit, non constat, cum de scholasticis Bremensibus hujus temporis nil inveniamus usque ad Vicelinum, postea Wagriae apostolum, qui hoc munere circa annum 1125 functus est. Nec liquet usque ad quem annum vixerit, quamvis obitus magistri Adami in diptycho Bremensi ad d. 12 m. Octobris ascriptus sit 5 . Traditur Adamus conventui in Ramesloli silvam quamdam donasse, ibique sepultus esse 6 . Iterata hujus conventus commemoratio certe praedilectionem quamdam Adami prodere videtur 7 .
 
 
-[0435A] {#pl.146.0435a}
+[435A] {#pl.146.435a}
 In fontes historiae Adami inquirenti 8 mox apparet perquam diligentissime eum cum ecclesiae suae chartis et documentis usum fuisse, tum antiquiores rerum tradendarum auctores omni cum cura consuluisse, multosque scriptores etiam Romanos et recentiores, inveniendi quidquam spe atque studio motum, perscrutatum esse 9 . Citat chartas in scriniis vel chirographa in archivis ecclesiae suae 10 , privilegia Romanorum 11 sive Romanae sedis 12 papae 13 , necnon praecepta imperatorum et regum 14 . Praeter ipsa documenta laudat Adamus librum donationum sive traditionum ecclesiae Bremensis, in quo praeter diplomatum copiam alia quaedam de ejus historia juribusque exstitisse videntur 15 . Librum quoque fraternitatis Bremensis memorat in scholio 42. Versus etiam quosdam affert ex antiquioribus ecclesiae libris 16 . Opera historica, quae Adamus noster tum excerpsit, tum citavit, sunt haec: Eginhardi Vita Caroli Magni 17 , ejusdemque historia vel scripta 18 ; liber quem vocat Eginhardi Gesta Saxonum 19 , Eginhardi Annales, Fuldenses vulgo dicti 20 , qui ex historia quam vocat Francorum 21 usque ad annum 911 perducta ei innotuisse videntur; Annales Caesarum 22 ; Gregorius Turonensis 23 , fortasse in epitome Fredegarii; Gesta Francorum 24 ; Gesta Anglorum; Computus a Corbeia delatus qui a nostratibus Fasti Corbeienses inscribitur 25 ; Gesta S. Bonifacii 26 ; Vita S. Willibrordi 27 ; Anskarii liber Vitae et actuum S. Willehadi 28 ; Altfridi Vita S. Liudgeri 29 ; Gesta, Vita s. actus S. Anskarii 30 ; Gesta, Vita s. liber Vitae S. Rimberti 31 ; Bovo, abbas Corveiensis, de actis sui temporis 32 ; Rabani scriptum quoddam, quod Capitulum vocat 33 . Memorat etiam acta conciliorum quorumdam in Germania, videlicet Triburii, Alteimii, Moguntiae habitorum 34 . Canones passim allegantur 35 . Epistolis quoque nonnullis usus est, ut Anskarii, Alexandri papae II, Adalberti archiepiscopi 36 .
 
 
-[0436A] {#pl.146.0436a}
+[436A] {#pl.146.436a}
 Auctores classici Romani nonnulli scholastico nostro Bremensi probe noti fuerunt, saepissimeque ex eorum scriptis centones in ejus sermone reperiuntur. Graece autem doctum fuisse Adamum non constat, quamvis saepe usurparit vocabula Graeca in linguam Latinam recepta, exempli gratia: proselita pro advena Prooemio; acephalus III, 14, schol. 16; cenodoxia III, 2; gigas IV, 40; giganteus II, 22; gnatho et pantomimus III, 38; trigonus l. I, c. 1; orthodoxus I, 29; IV, 41; parasitus III, 38; toparchia III, 25; ypocrita III, 35; celeuma IV, 39; zelare II, 53; abyssi baratrum IV, 38; abyssus, chaos et euripus ibid. c. 39; gaza ibid. c. 40; macrobii ibid. c. 19. Poetarum opera, quorum versus citantur, sunt Virgilii Aeneis 37 et Georgica, 38 Horatii Lyrica, Sermones et Epistolae, 39 Lucani Pharsalia, 40 Juvenalis Satyrae, 41 itemque Persii 42 . Noti ei fuisse videntur Ciceronis libri De finibus 43 et Somnium Scipionis 44 . Nullius tamen opera saepius manibus versavit quam Sallustii, ex quo noster, hac in re similis Widukendo et Lamberto Hersfeldensi, et totas sententias deprompsit et saepenumero locutiones breviores in textum suum recepit 45 . Laudantur Macrobii libri in Somnium Scipionis 46 , Orosii Chronica 47 , Solini Polyhistor 48 , Marciani Capellae libri De Geometria in ejusdem opere De nuptiis Philologiae 49 . Citantur quoque Bedae Venerabilis libri De temporum ratione et De rerum natura 50 , et sancti Patres Ambrosius 51 , Hieronymus 52 , Gregorius 53 ; Historia ecclesiastica tripartita, quae Cassiodoro ascribi solet, laudatur 54 ; Pauli Diaconi quoque Historia, ut videtur, Adamum non latuit 55 . Minime vero Adami fontibus annumeranda sunt Sigeberti Gemblacensis Chronicon, et liber De pontificum Romanorum Vitis Liutprando vulgo ascriptus, quippe quae opera post Adami scholastici tempora composita sunt 56 . Refertus est praeterea Adami sermo locis e Scriptura sancta depromptis. Ad carmina historica seu Teutonica seu populorum septentrionalium non attendebat 57 .
 
 
-[0437B] {#pl.146.0437b}
+[437B] {#pl.146.437b}
 Praeter chartas et scripta quae evolvit, Adamus consuluit quos testes fide dignos de rebus gestis et de terris et moribus populorum dioecesi Hammenburgensi subjectorum invenire potuit. Quorum nemo erat gravior quam rex Danorum jam supra laudatus, Svend Estrithson. Praeterea provocat ad Adalbertum archiepiscopum 58 , ad episcopum quemdam Danorum 59 , ad nobilem quemdam de terra Nordalbengorum 60 , ad comites episcopi Adalwardi junioris, aliosque 61 . Plurima haud dubie cognovit ex Guilielmo, episcopo Selandiae, regis Kanuti Magni quondam cancellario. et ex Adalwardo seniore, decano Bremensi, episcopo quondam Gothorum in Sueonia. Patrum relationem saepius laudat 62 . Nonnunquam se ipsum quoque testem affert, qui ea quae narrat aut viderit 63 aut ab aliis ipse acceperit 64 .
 
 
-[0437C] {#pl.146.0437c}
+[437C] {#pl.146.437c}
 Adami orationem vix laudibus efferendam duxerim. Sermo ejus Latinus maxima difficultate laborat. Iisdem vocabulis et formis dicendi saepissime utitur, non semel in capite eodem vel statim subsequente. Hujus rei exempla pauca afferamus: adsiscere ad suam familiaritatem l. III, c. 35, 37; fremens oceanus l. IV, c. 30, 34; acceptus omnibus seu populo l. I, c. 17; l. II, c. 45, 57, 73, 74; principibus l. II, c. 65; Deo et hominibus l. II, c. 34. Angustiae multiformes l. III, c. 61; emergentes l. III, c. 4; angustiarum laquei l. III, c. 48; constringere tanta (magna) virtute l. II, c. 5, 53; potestate l. III, c. 33; potentia l. IV, c. 22; compertum est nobis l. I, c. 3; l. III, c. 26, 57, 68 (l. IV, c. 38) ; habeo l. IV, c. 30 f.; decens honor l. I, c. 20, 64; l. II, c. 59; l. III, c. 70 (l. IV, c. 44) ; forte et justum imperium l. III, c. 21; fortissimus et justissimus imperator ibid.; judex justus, fortis l. II, c. 42; funditus excidere l. III, c. 50 bis; exstinguere l. II c. 2; diruere l. III, c. 3; interficere l. III, c. 48; amovere l. II, c. 46; abjicere l. II, c. 77; pristina libertas l. I, c. 13; l. II, c. 9; l. III, c. 5, 33; ingens gloria l. II, c. 67; honor l. III, c. 14; l. IV, c. 35; amor ibid., c. 21; veneratio l. III, c. 68 (l. IV, c. 38) ; luctus l. II, c. 78; exercitus l. III, c. 21; factum l. IV, c. 26; multitudo l. III, c. 36; auri pondus l. II, c. 27; lucrum l. II, c. 9; ingentes divitiae l. III, c. 27, 35; gratiae l. I, c. 18; ingentia signa l. III, c. 61; munera l. II, c. 56; pestifer morbus l. II, c. 67, schol. 51; invectio l. III, c. 39; consuetudo l. IV, c. 8; mulierum vinculum schol. 77. Insignia virtutum l. IV, c. 9; morum ibid. c. 30; in moribus ibid., c. 35; operis l. II, c. 68. Vela torquere l. IV, c. 32; pandere l. II c. 50; l. IV, c. 36; tendere l. II, c. 19; l. IV, c. 39. Victor et victus occubuit l. I, c. 40; decessit l. II, c. 21; prosperis succedentibus l. II, c. 8; l. III, c. 11, 58; legatio gentium prosperis semper est aucta incrementis l. III, c. 17 f; l. IV, c. 41. Ulla vix voce saepius utitur quam verbo deridendi et substantivo derisio seu ludibrium, id quod ex moribus temporis ejus explicandum videtur. Ita derideri l. I, c. 46; l. III. c. 42, 50; derisioni habere l. III, c. 47, 55; in derisionem habere l. III, c. 50; in derisione habere l. III, c. 48; derisui habere l. III, c. 42; deridere l. IV, c. 34; ludibrio habere l. I, c. 41, 55; l. II, c. 29, 45; ad ludibrium ducere l. III, c. 50; exponere l. II, c. 59; servare l. II, c. 41; post multa ludibria l. II, c. 60.
 
 
-[0438C] {#pl.146.0438c}
+[438C] {#pl.146.438c}
 Saepissime inveniuntur apud Adamum errores velut pertinxerit l. I, c. 9, pro pertigerit, numerus singularis pro plurali, ut in Prooemio: ecce occurrit mihi plurima. Genus masculinum pro neutro: quartus . . . ex fluminibus, l. I, c. 2; l. IV, c. 1; activum pro deponenti execrare l. II, c. 25; debacchare l. I, c. 41; modus indicativus pro conjunctivo saepissime; conjunctivus pro indicativo. Neque casuum neque praepositionum vim intellexit, veluti: largitas peregrinorum, pro in peregrinos l. III, c. 65; prudentia et fortitudine praedicandus l. III, c. 18, pro propter prudentiam, etc. Male interpretatus est vocabula nonnulla, veluti: occasus fluminis pro ostio l. I, c. 2, vocabulum pro nomine l. I, c. 3; conversus pro divertens l. III, c. 10; l. IV, c, 3; discedere pro decedere l. III, c. 33; luere periculum l. III, c. 22; corripere de rapina l. II, c. 66; considerari l. I, c. 1. Verba et dicendi formulae quae vix apud alios auctores inveniuntur, veluti: adgloriare l. III, c. 38; plenarius l. I. c. 11; articulum convertere l. IV, 20; compaginare historiam l. III, c. 70; pugnare conatibus animi et sumptum l. III, c. 9; exaggerare parricidium l. II, c. 26; innacessus paludibus l. IV, c. 18, schol. 3; indeficuus l. II, c. 78; inexpugnabile consilium l. III, c. 30; litteralia studia l. II, c. 64; malepotens l. II, c. 67; l. III, c. 65; pavorabile l. III, c. 61; occasio locorum se praebet l. II, c. 15; l. IV, c. 10; putari aliqui ibid. c. 40; subterrare l. II, c. 66; succedere in sceptrum l. II, c. 54; triumphare aliquem praelio l. I, c. 58; vocalitas l. III, c. 26; manens l. II, c. 8. Germanismi apud eum non desunt, velut: in animo gerere l. III, c. 17, « im Sinne führen; » colligere ad se ibid. « an sich knüpfen; » fieri extra « herausgeschafft werden » l. III, c. 29; juxta esse « bei einander sein » l. IV, c. 28; malle, « gerne mögen wollen » l. I, c. 17; l. II, c. 26; l. III, c. 8, 23, 60, 70 (l. IV, c. 46) ; subsistere ante impetum, « vor dem Angriff Stand halten, still stehen » l. I, c. 44; levare castellum « eine Burg errichten » l. III, c. 36; opis molem l. III, c. 4.
 
 
-[0439B] {#pl.146.0439b}
+[439B] {#pl.146.439b}
 Libri Adami Bremensis haud diu ignoti remanserunt. Quam plurimum eis usi sunt Annalista Saxo, Anonymus Roskildensis, Helmoldus, auctor Vitae Meinverci episcopi Paderbornensis, Snorro Sturleson, auctores fragmenti de Haroldo Blaatand et Svend Tveskiaeg, Sagae de Olavo Trvggvason, Annalium regiorum Islandorum, fragmenti veteris Islandici historico-geographici; Albertus abbas Stadensis, Historia archiepiscoporum Bremensium, Historia gentis Danorum usque ad annum 1288, quae Erico regi tribuitur, Annales Esromienses, Hermannus Cornerus, Albertus Cranzius 65 .
 
 
-[0439C] {#pl.146.0439c}
+[439C] {#pl.146.439c}
 Quamvis magna operum Adami nostri jam apud historicos saeculi duodecimi fragmenta excerpta reperiantur, nullus tamen exstat codex Gestorum ejus saeculo tertio decimo antiquior.
 I) Nullus codicum Adami gravior illo qui quondam Salisburgi, nunc asservatur in bibliotheca palatina Vindobonensi sub 413 inscriptus, 83 foliis pergamenis numero distinctis. Inscribitur: Mappa terre Saxonie et Chronica Saxonum. Item diverse forme literarum. Pertzius noster, cui collationem hujus codicis diligentissimam debemus, descriptionem ejusdem dedit valde accuratam 66 . Nil habet tamen, praeter quaedam de Arnoldo et Thietmari comitis filio l. III, c. 8, versum Virgilii l. III, c. 64, et passim pauca verba veluti l. III, c. 32, 38, quae in codicibus caeteris non reperiantur, seu in textu seu in scholiis; plurima tamen ei desunt quae ipse Adamus aut auctor aliquis fere coaevus addidit 67 . Scholia huic codici desunt, quamvis eorum materia et ipsa verba saepius in textu reperiantur. Quamvis argumento hoc probari non potest codicem Vindobonensem e manuscripto emanasse antiquiori quam manuscripta fuerunt e quibus jam Annalista Saxo et Helmoldus scholia illa descripserunt, et quamvis codex ille vitiis et defectibus quibusdam haud careat, illa tamen suspicio fulcitur bonitate textus. Accedit quod omnium codicum praestantiorum ille solus sit integer. Quare eum recensioni nostrae supponendum esse haud dubitavimus. Hunc vero codicem Adami inter eos quos superstites habemus ad autographum proxime accedere facile probari potest ex melioribus, quas ille solus habet, lectionibus, videlicet l. II, c. 3, Harit vel Haredum; c. 5, ubi Bruno recte dicitur confrater Ottonis; c. 29, nimisque infelix; c. 48, epulis, c. 62, Guduin . . . ducis; c. 55, firmius coalesceret; l. III, c. 37, pro denario; c. 42, otium terebat; l. III, c. 42, Belo; c. 51, in Gallia; c. 63, gemitibus; l. III, c. 55, nomen Dedonis. Illud tamen non ipsum auctoris autographum reputandum esse patet ex plurimis lacunis et mendis quae nonnisi vitio scriptoris debentur, veluti l. I, c. 8, ter; c. 6, cum aut--rebus; c. 28, commendari; c. 29, invidiam--regnum et nuncios; c. 31, crudelem--reddidit; c. 49, visum--forte; c. 52, annus et dies Adalgarii erroneus; c. 53, dux; lib. II, c. 21, regibus Francorum et obediens; c. 43, Bennonis; c. 47, seq. Chunt; c. 52, Guduin ducis; c. 55, nec cessavit--imperio; l. III, c. 15, Et primo--Anund. Tota sententia, quae l. III, c. 37, in codice I desideratur, in autographo deesse non potuit, ut ex sequentibus: Ita pugnans contra naturam patriae, facile intelligitur. Lib. III, c. 70, quo describitur pro de quo scribitur, etc. Confer quoque l. I, c. 4-8 et 15, ubi plura ex translatione sancti Alexandri in caeteris codicibus accuratius descripta leguntur quam in codice Vindobonensi.
 
 
-[0440C] {#pl.146.0440c}
+[440C] {#pl.146.440c}
 1b) Codex Vaticanus n. 2010, scriptus 86 foliis pergamenis anno 1451, codicis Vindobonensis apographum videtur 68 .
 2) Codex Guidianus n. 83, nunc in bibliotheca Guelferbytana, anno 1706 ex bibliotheca Marquardi Gudii 69 in bibliothecam Helmstadiensem delatus, 49 foliis papyraceis in fol. a Dano quodam, ut videtur scriptus, tum Gesta pontificum Hammenburgensium, tum majorem partem libri De situ Daniae amplectitur. Desunt sex folia, ut manus recentior quaedam annotavit. Capitula habuit 252 divisione in libros carentia, ut ex indice libro praefixo videri potest; quorum 207 tantum adsunt. Codex saeculo XV oriundus, paginas habet in duas columnas dispartitas 37-43 linearum, inscriptiones, litteras initiales numerosque capitulorum rubro tinctos. Ad Vindobonensem codicem hic quam proxime accedit; attamen non pauca in textu habet quae illi desunt, praeter scholia plurima. Illa reperiuntur l. I, c. 2, 3, 15, 17, 20, 23; l. II, c. 10, 22, 23, 26, 27, 30, 34, 38, 52, 59, 74 bis, 75 bis, 76, 78; l. III, c. 33, 36, 41, 44, 45, 68, 70, necnon tota capitula nonnulla in fine adduntur. Item nonnulla in l. IV, c. 16, 20, 24, et, ut videtur, c. 26, 35, 38, totumque caput 40.
 
 
-[0441A] {#pl.146.0441a}
+[441A] {#pl.146.441a}
 2a) Codex chartaceus bibliothecae regiae Havniensis, in collectione regia vetustiore n. 1175. Adami Bremensis historiae ecclesiasticae apographum saeculo XVI sive XVII scriptum, variis locis a manu fere coaeva emendatum 70 .
 3) Ex egregio quodam Adami nostri codice membranaceo, a Dano quodam scripto, reperto a Mag. Iwaro Bartolino in libris monasterii Soroe in Selandia, Andreas Vedel (Velleus) Gesta pontificum Hammaburgensium in quatuor libros dispartita anno 1379 typis expressit. Qui codex librum etiam De situ Daniae amplectebatur, de quo vide infra sub 8 et 8 b. Delatus est postea in bibliothecam universitatis Havniensis 71 , ubi in incendio anni 1728 cum aliis ejusdem cimeliis interiit. Asservabatur ibidem in capsa Ambrosii, parte prima, ordine primo, inscriptus: Gesta pontificum Bremensium est nomen istius libri. Scholia plurima in hoc codice reperiebantur, quae in codice Guelferbytano, attamen abbreviata. V. schol. 48, 53, 55, 56, 91. Alia plane desunt, veluti 43, 45, 61, 62, 68, 77, etc.
 
 
-[0441B] {#pl.146.0441b}
+[441B] {#pl.146.441b}
 4) Codex bibliothecae regiae Havniensis membranaceus, in collectione vetustiore 2296, elegantissime scriptus saeculo XIII. Quaternionis noni folia quaedam desunt, quare capita tantum 229 amplectitur 72 . Saeculo XVI, Hamburgi invenimus eum apud Joachimum Mollerum, consulem (+ 1558), ejusque filium Everhardum, proconsulem (+ 1588), quorum nomina folio primo inscripta sunt. Idem videtur esse manuscriptum quod Sperlingius ms. Hamburgense Scheliorum vocat 73 . Anno 1746 Michael Richey, professor gymnasii Hamburgensis (+ 1761), illud tenuit, nomenque suum illi folio inscripsit, cujus ex libris in manus F. C. Sevelii, regi Danorum a consilis, pervenit, apud quem Langebekius eo usus est 74 . Post Sevelii mortem anno 1781 bibliotheca regia Havniensis hunc codicem acquisivit 75 .
 
 
-[0441C] {#pl.146.0441c}
+[441C] {#pl.146.441c}
 In hoc codice et proxime sequenti textum ab eo quem codices modo dicti praebent plane discrepantem invenimus. Verborum constructio non tantum saepissime immutata est, sed ea quae Adamus ex scriptoribus antiquioribus deprompta affert, cum ipsius verbis confunduntur, totusque textus secundis nec tamen doctis curis editus videtur. Recensio haec Alberto Stadensi jam prae oculis fuit, ut ex ejus excerptis elucet, qui et ipsa scholia 21, 22 et 33, transcripsit, quae ex Chronico Sigeberti Gemblacensis hausta manus secunda codici nostro adjecit. Hanc autem recensionem Adamo non deberi vel maxime inde patet quod nec in ea, nec in dedicatione, nec in epilogo omnimodo ad eventus recentiores seu recensionem novam alludatur.
 
 
-[0442A] {#pl.146.0442a}
+[442A] {#pl.146.442a}
 5) Simillimus huic codici fuit ille quem Erpoldus Lindenbruch in bibliotheca Henrici Ranzovii, Holsatiae producis, Breitenbergi invenit et anno 1595 edidit. In 251 capita fuit dispertitus. Qui, nisi idem fuit atque antecedens, deperditus est.
 6) Optimae notae fuit codex saeculi XI seu XII ineuntis, cujus fragmenta, quondam in bibliotheca Isaaci Vossii n. 206, nunc in bibliotheca universitatis Lugdunensis, inscripta M. L. Lat. Vos., Q. 123, asservantur. Leguntur in his foliis, quorum octo tantum exstant: 1) l. II, c. 8, usque ad capitis 13 verba: ingreditur Britanniam; 2) Descriptio insularum aquilonis. Plura ibidem reperiuntur scholia quae codici Vindobonensi desunt 76 . Plurima in hoc codice sunt aut abscissa aut illegibilia, quae tamen saepius conjectura suppleri possunt, ideoque litteris cursivis distincta a nobis addita sunt.
 
 
-[0442B] {#pl.146.0442b}
+[442B] {#pl.146.442b}
 7) Exemplar Descriptionis insularum aquilonarium, saeculo XVI descriptum, exstat in bibliotheca Hamburgensi fol., n. 22, p. 1-18. Textus nonnunquam Vindobonensi codici tantum similis; caeterum naevis quam plurimis scatet. Collationem hujus manuscripti cum editione patris sui instituit Fridericus Lindenbruch, quam Staphorst in Historia sua ecclesiastica Hamburg. t. I, p. 368-370, prelo subjecit. Cum tamen collatio ista valde negligenter facta sit, manuscriptum nonnunquam numero 7a, illam vero numero 7b distinximus 77 .
 
 
-[0442C] {#pl.146.0442c}
+[442C] {#pl.146.442c}
 7c) Manuscripti praedicti exemplar videtur esse illud quod, octo foliis chartaceis scriptum saec. XV, exstat in veteri collectione regali Havniensim. 718 78 , quondam in bibliotheca Gottorpiana.
 8) Numero hoc separato insignivimus codicis Sorensis sub n. 3 descripti partem ultimam sive Descriptionem Aquilonis, quam Velleus typis non expressit. Collationem hujus libri cum editione Lindenbrogii instituerat Arnas Magnaeus, bibliothecarius Havniensis, quam Lackmannus in dissertatione supra laudata pag. 33-36 typis excussit. Proxime accedit hic codex ad Guelferbytanum.
 
 
-[0442D] {#pl.146.0442d}
+[442D] {#pl.146.442d}
 8b) Collectio nova regia Havniensis n. 139 12 folia chartacea ex eodem codice descripta habet: Scholia antiqua ad libellum vel Descriptionem insularum aquilonarium. Ibique additur: « Sequentia scholia mutuata sunt ex Adamo Bremensi ms. in membrana in folio in bibliotheca publica academiae Hafniensis caps. Ambros. par. I, ord. 1, num. 3 79 . »
 
 
-[0443A] {#pl.146.0443a}
+[443A] {#pl.146.443a}
 9) Nova collectio regia 4to n. 522. Descriptio regionum septentrional. Daniae, Sueciae et Norwegiae atque insularum adjacentium, hausta ex codicillo vetustissimo ms. anno 1685 in Esgr. Angl. Schleswic. 20. fol. Suhmius, cujus hic codex quondam fuit, et qui eo translationis Danicae suae hujus libri in opere suo: Historie af Danmark t. IV, fundamento usus est, ipsi adscripsit verba: « Apographum hoc est codic. membran. Academ. Hafn. » Non sine vitiis est hic codex, cujus margini scholia addita sunt plura. Lackmann in libello supra laudato pag. 36-39 varias lectiones hujus codicis transcripsit.
 9b) Codex chartaceus regiae bibliothecae Hannover. n. 80, 20 fol. 4to ejusdem codicis, cujus antedictus, apographum vitiis scatens.
 
 
-[0443B] {#pl.146.0443b}
+[443B] {#pl.146.443b}
 10) Antiquae collectionis regiae Havniensis codex chartaceus n. 719, 16 pag. in fol., manu saeculi XVI exaratus. Ad codicem Guelferbytanum hic proxime accedit 80 .
 Supra jam indicavimus plura in caeteris codicibus reperiri quae in codice Vindobonensi desunt, tam in textu quam scholia. Nec in utrisque caeteri codices consentiunt, pleraque tamen antiquissima esse ex eo demonstrari potest quod apud Annalistam Saxonem, Helmoldum et Albertum Stadensem excerpta legantur, id quod singulis locis annotare non omisimus. Omnia haec loca in codice Vindobonensi desiderata, quorum nonnulla, velut l. III, c. 15, scriptoris tantum negligentia omissa sunt, ea sunt quae ab Adamo ipso secundis curis, seu certe ab homine fere coaevo, rerum ecclesiae Hammaburgensis expertissimo inserta videantur. Quare haec loca omnia in textum, uncis tamen inclusa, recipere haud dubitavimus.
 
 
-[0443C] {#pl.146.0443c}
+[443C] {#pl.146.443c}
 Scholia multa ab ipso Adamo codici operis sui in margine addita esse, vix dubium est. Nemo nisi ipse Adamus in schol. 65 loqui potuit: sicut prius (sc. l. II, c. 52) diximus; schol. 119, haec et supra (sc. l. III, c. 15) diximus et ipse Adalwardus episcopus recitavit coram nobis. Idem etiam ostendere nobis videntur verba scholii 73, ut arbitror; schol. 77, audivimus Adalbertum; schol. 78 et 81, noster pontifex, schol. 131, nostro archiepiscopo (sc. Adalberto); schol. 137, apud nos defuncto; schol. 122; nostrae sedis confessores; schol. 136 et 141, archiepiscopus, sc. Adalbertus. Adde quod in scholiis 5, 6, 7, 34, 38, 48, 49 et 61 privilegiorum et documentorum ecclesiae Hamburgensis expressa fit mentio. Antiquissima esse etiam scholia 135 et 138 ex ipsis patet verbis. Scholia nonnulla, scilicet, 23, 27, 89, 120, 137, 140, ipsis verbis aut paululum mutatis in codicis Vindobonensis ipso textu leguntur; duo priora etiam in textu codicum Guelferbytani et Sorensis, tria ultima etiam in textu codicis Lugdunensis.--Schol. 69, in codicis Sorensis textu l. III, c. 17, scholion 61 in codicis Guelferbytani textu l. III, c. 7, leguntur.
 
 
-[0444A] {#pl.146.0444a}
+[444A] {#pl.146.444a}
 Quamvis certissimum videatur non omnia scholia Adamo, neque uni omnino auctori deberi, cum in nullo codicum omnia eademque reperiantur, paucissima tamen sunt de quibus pro certo constet, ab Adamo ea scripta non esse. Haec sunt scholia 21, 22 et 33, quae a Sigeberti Gemblacensis Chronico deprompta esse apparet, nec non scholion 144 de ipsius Adami nostri dialecto 81 .
 Pauca dicenda sunt de divisione librorum Adami, cum nullus codicum praestantiorum cum altero hac parte plane conveniat. Codices 1, 2 et 4, in quatuor divisi reperiuntur libros, nempe Gesta archiepiscoporum Hammaburgensium tres amplectuntur libros, quibus Descriptio insularum Aquilonis sub titulo libri quarti adjungitur. In omnibus his codicibus liber primus inscriptione caret; initium vero libri III et IV versiculo distinguitur in omnibus quos vidimus codicibus; in codice 1 libro II aeque versiculus talis praefigitur. Qui codex hos libros singulos in singula capita dispertit: l. I in cap. 65, l. II in cap. 78, l. III in cap. 70; quae summam efficiunt 213 capitum; et librum IV, sive De descriptione insularum, in capita 42. Illorum igitur numerus est 213 capitum, omnino autem capita numerantur 255. Numerus capitis 15 in libro II bis repetitur; l. III, capp. 6 et 9 desunt. Superflua et inepta videtur distinctio cap. 10 l. I. Desunt omnino huic codici octo capita, quae in aliis codicibus leguntur, sc. quae infra dicta sunt, l. IV, c. 38, 41-46, et Descript. c. 249.
 
 
-[0444C] {#pl.146.0444c}
+[444C] {#pl.146.444c}
 In codice 2 totum opus in capita 252 numeris continuis distinctum est, quorum initium et plerumque etiam contenta in indice operi praemisso recensentur. Liber I habet capita 49; liber II horum numerum continuat usque ad 117, liber III vero usque ad 207. Minime ergo partitio singulorum capitum cum codice primo convenit. Libro secundo inscriptio prorsus deest; libri quarti hic, ut in codice 4, inscriptio reperitur eo loco ubi codex Adami antiquissimus libro tertio finem imposuerat, inter scholia ad calcem capitis 200.
 In codice 4 numeri capitulorum omnino desunt. Singulorum capitum, ab antea dictis multo tamen diversorum, initia litteris rubris indicantur.
 
 
-[0444D] {#pl.146.0444d}
+[444D] {#pl.146.444d}
 At codex 5, in aliis codici 4 quam simillimus, quo Lindenbruchius usus est, et ex quo librum De descriptione insularum primus edidit, totum opus in 251 capita distinxit, ita ut libro I capita 50, libro II capita 67, libro III capita 41, libro IV vero capita 49 tribuantur, numeris tamen continuis scilicet 207 capitum, quos Descriptio insularum usque ad cap. 251 continuat. Quamvis capitum summa in hoc codice cum codice 2 fere conveniat, eorum initia nonnunquam differunt, quod negligentiae scriptorum tribuendum videtur. Codicis Guelferbytani caput 43 hic in duo capita est distinctum, caput 51 vero in hoc codice 5 bis est ascriptum, caput 228 vero amplectitur codicis 2 capita 228 et 229.
 
 
-[0445A] {#pl.146.0445a}
+[445A] {#pl.146.445a}
 Codex tertius, cui, sicut Velleus typis eum mandavit, liber De descriptione insularum defuit, Gesta archiepiscoporum Hammaburgensium omnium codicum solus in quatuor distribuit libres. Librorum I et II partitio cum codicibus 1, 2 et 4 convenit; ea vero capita quibus in his liber tertius continetur, in illo in libros III et IV sunt dispertita. De distinctione autem capitulorum tantopere inter se differunt codices, ut ea quae codex 1 habet distincta in 213 capitibus, praeter octo quae huic omnino desunt, et quae in codicibus 2 et 5 in 207 capitibus continentur, apud Velleum in capitula 205, scil. l. I c. 52, l. II c. 63, l. III c. 44 et l. IV c. 46, distributa reperiantur, multo majore etiam discrepantia in singulorum capitum initiis.
 
 
-[0445B] {#pl.146.0445b}
+[445B] {#pl.146.445b}
 Constat, opinor, ex iis quae diximus, distinctionem utriusque operis in libros quatuor ipsi Adamo Bremensi deberi, quanquam dubium est quaenam capitum distinctio ab eo profecta sit. Eam igitur quam exhibet codex Vindobonensis cum ipsius textu in editione nostra recepimus; subjunximus ei, uncis inclusam, distinctionem quam habet editio princeps, scilicet Velleana, et quam omnes post eam editiones et versiones secutae sunt. Ascripsimus quoque capitum numeros continuos qui leguntur in codice Guelferbytano, illosque quos primus dedit Lindenbruchius, ubi cum istis non consonant, uncis inclusimus.
 
 
-[0445C] {#pl.146.0445c}
+[445C] {#pl.146.445c}
 Primam operis majoris Adami nostri editionem 82 paravit M. Andreas Severinus Velleus (Vedel), Friderici II Danorum regis historicus atque sacerdos Ripensis. Titulus, quem libro e codice Sorensi transcripto dedit, hic est: Historia ecclesiastica, continens religionis propagatae gesta, quae a temporibus Caroli Magni usque ad imp. Henricum IIII acciderunt in Ecclesia, non tam Bremensi, quam vicina Septentrionali ferme universa! scripta ante annos quingentos, a M. Adamo quodam, loci istius canonico. Nunc recens mendis vindicata, et e tenebris in lucem vocata, studio et opera Andreae Severini Vellei. Hafniae. MDLXXIX. Et in fine: Imprimebat Andreas Gutteruitz, . . . impensis Balthazari Kavs, bibliopolae Hafniensis. Sunt schedae sine paginarum numero Rr et d in 4to. Descriptio Aquilonis huic editioni deest, quam Velleus ob praematuram uxoris mortem dolore, ut ferunt, correptus omisit. Codex quem secutus est, ille fuit quem supra tertio loco enumeravimus.
 
 
-[0445D] {#pl.146.0445d}
+[445D] {#pl.146.445d}
 Paucissima hujus editionis exempla in Germaniam pervenere, quare jam anno 1595 Erpoldus Lindenbruch, canonicus Hamburgensis, novam historiae Adami Bremensis editionem paravit, in qua codices Henrici Ranzovii, producis Cimbrici, et Ottonis a During, decani Bremensis, secutus est. Qui codices non solum lectionum varietate et diversa capitum distinctione ab exemplari Velleano discrepabant, sed et libellum De insulis Aquilonis continebant, quem Lindenbruchius tunc primum edidit. Prodiit hic liber Lugduni Batavorum ex officina Plantiniana apud Franciscum Raphelengium in 4to.
 
 
-[0446A] {#pl.146.0446a}
+[446A] {#pl.146.446a}
 Hanc editionem repetivit ipse E. Lindenbruch in libro quem anno 1609 edidit sub titulo: Scriptores rerum Germanicarum septentrionalium, forma maxima. Miror eum hic scholia antiqua omisisse. Et alia insunt huic libro vitia, ex editoris negligentia orta. Quartam editionem Adami nostri curavit Joachim Johannes Maderus, rector scholae Schoeningensis. Helmestadii 1670, 4to. Editionem Lindenbruchianam anni 1609 secutus est, additis tamen scholiis editionis prioris. Plurimae vero sententiae et versus in libro suo desunt, qui praeterea plurimis aliis scatet vitiis typographicis.
 
 
-[0446B] {#pl.146.0446b}
+[446B] {#pl.146.446b}
 Cl. J. A. Fabricius novam repetiit editionem Scriptorum rerum Germanicarum septentrionalium ab E. Lindenbruchio collectorum. Hamburgi 1706, fol. Sed in textu Adami Bremensis non ipsam editionem Lindenbruchii, sed pessimam Maderi est secutus
 Libellum De insulis Aquilonis separatim edidit Johan. Messenius Holmiae 1615 4to, qui iterum prelo est subditus in Stephani Johannis Stephanii Sylloge scriptorum de regno Daniae. Lugduni Batav. Elzevir. 1629, 12mo.
 
 
-[0446C] {#pl.146.0446c}
+[446C] {#pl.146.446c}
 Adami Historiam ecclesiasticam in linguam Germanicam transferre conabatur Erpoldus Lindenbruch. Quae tamen versio typis excusa non est, sicut Gallica versio, quam ante hos quadraginta seu quinquaginta annos quidam de Chastelus, ex urbe Salmurio oriundus, perfecit. Majorem partem librorum III et IV Gestorum, quae pontificis Adalberti historiam respicit, in sermonem Germanicum vertit F. B. de Buchholz, ad calcem translationis Historiae Lamberti Scafnaburgensis. Translationem utriusque operis Adami, quam melius omisisset, suscepit quidam C. Miesegaes et vel ipse Bremae anno 1825 typis dedit. Libellum De descriptione insularum Aquilonis in linguam Suecicam versum edidit Joh. Frid. Peringskiold. Stocklom 1718; eumdemque in linguam Danicam transtulit notisque instruxit P. F. Suhm in opere suo: Historie af Danmark t. IV, p. 490 sq.
 
 
-[0446D] {#pl.146.0446d}
+[446D] {#pl.146.446d}
 Plurima ad interpretationem Adami Bremensis, praesertim saeculo antecedente, saepissime quoque in ejus vituperationem, scripta leguntur, quae scriptorum ipsorum tantum ignorantiam circa fontes Adami Bremensis et historiam sui temporis probant 83 . Optime vero de Adamo nostro meriti sunt: V. Seelen in Diatribe de Adamo Bremensi; J. Ph. Murray in dissertationibus duabus De descriptione terrarum septentrionalium, impressis in Novis Commentariis societatis reg. scientiar. Gottingen. t. I. A; Ch. Wedekind in libro: Noten zu einigen Geschichtschreibern des Mittelalters; Jac. Asmussen in dissertatione De fontibus Adami Bremensis. Kiliae 1834; Lud. Giesebrecht tum in dissertationibus suis: Ueber die Nordlandskunde des Adam von Bremen (in Histor. u. literar. Abhandlungen der K. Deutschen Gesellschaft zu Könisberg. 1834, t. III.) et Zur Beurtheilung Adams von Bremen (in Baltische Studien t. VI, p. 183 seq.) , tum in opere suo: Wendische Geschichten aus den Jahren 780-1182; Geyer in Historia Sueciae, et Dahlmannus noster in Historia Daniae, quae Norvegiam et Islandiam simul amplectitur.
 
 
-[0447B] {#pl.146.0447b}
+[447B] {#pl.146.447b}
 Nova operum Adami editio vel maximis propter hoc obstructa est difficultatibus quod plures eorum recensiones exstant, quarum quamlibet quantumvis a caeteris discrepantem ab ipso Adamo profectam esse vix est quod negemus, quanquam codicum quos possidemus nullum ab eo conscriptum esse apparet. Codicem Vindobonensem, qui saeculo XIII exaratus est, Adamo ipsi non deberi jam supra demonstravimus. Codicem Lugdunensem Adami ipsius fuisse haud verisimile est, cum, si res quae in illis quae vulgo dicuntur scholiis, quibus hic codex prae omnibus aliis codicibus abundasse videtur, traduntur, ei cognitae fuissent, plurima eorum textui ipsi inserere auctor ipse haud omisisset. Minime tamen marginalia codicis Lugdunensis ab Adamo profecta esse pro certo denegari potest, si, ut supra jam monuimus, n. 21, 22, 33 et 144 excipias. Neque quidquam in omnibus caeteris scholiis reperitur, quod serioris aevi auctorem indigitet. In omnibus omnino apparet auctor, qui in capitulo Bremensi vixit, optime cognita habuit legationis evangelicae in septentrionali Europa fata, haud dubie per Adalbertum juniorem episcopum, et qui eadem fere litterarum suppellectili, praesertim linguae Latinae et auctorum Romanorum notitia gaudebat, qua Adamus noster. Sunt nonnulla scholia in codice Lugdunensi, veluti n. 16, 19, 20, quae in caeteris codicibus frustra quaeruntur. Quae codex Gulferbytanus exhibet scholia, ea omnia in codice 4 iisdem fere verbis aut aeque ac scholia margini ascripta aut textui inserta sunt. Codex Sorensis autem nonnulla eorum brevius contraxit; et pauca habet, videlicet n. 24 et 34, quae codex 4 tantum repetit. Causa vero nulla est cur omnia scholia, adnotatis illis quibus deprompta sunt codicibus, textui codicis Vindobonensis non subjungamus.
 
 
-[0447D] {#pl.146.0447d}
+[447D] {#pl.146.447d}
 Hoc vero fundamento editionem nostram quasi superstruere minime dubitavimus. Cum illo codex Lugdunensis, quantum ex fragmentis ejus conjicere licet, accuratissime convenit. Hic vel ipsos locos qui in codice Vindobonensi in ipso textu, apud caeteros vero inter scholia leguntur, et ipse in textu habet. Omnium vero codicum Lugdunensem optime descriptum esse vel probat ipsa lectio l. II, c. 14: Evraccus pro Curacco. Plura scriptoris vitia tamen ex codicibus 2 et 3, inter se plurimum consentientibus, necnon ex Annalista Saxone emendanda sunt. Quantum hic cum codice Vindobonensi convenit, liquet apud illum ad an. 983 ex verbis: Heueldi et Wilini. Eadem verba: vel Heruli et vel Walani manu secunda superaddita sunt, ut similiter manu secunda in codicibus Vindobonensi et Lugdunensi Adami l. II, c. 18. At codex 4 similiter saepissime attendendus nobis erat, cum, nisi ubi textum pro arbitrio suo scriptor immutavit, ille cum codicibus Vindobonensi et Lugdunensi haud raro magis convenit quam cum Guelferbytano et Sorensi.
 
 
-[0448B] {#pl.146.0448b}
+[448B] {#pl.146.448b}
 Cavendum tamen est ne nimium pretium codicibus his (2 et 3) attribuatur, cum iis plurima vitia scripturae et parvae omissiones cum codice 4 communia sint; v. c. l. I, c. 6, 37, 55, 62; l. II, c. 5, 9, 40, 46, 48, 67; l. III, c. 9, 32; l. IV, c. 3. Vel ipsi errores graviores in his codicibus reperiuntur, veluti l. II, c. 5, de archiepiscopo Brunone, c. 9, ubi Leo promtus dicitur, c. 40 ubi Mystiwoi appellatur Mistrowoi.
 Similiter mutationes quaedam parvae textus, tum grammaticae tum styli, codicibus 2, 3 et 4, communes sunt, V. c. l. II, c. 78, si fata concessissent pro si fata concesserint; l. III, c. 64, cognovit pro cognoscens; c. 68, sustentari pro sustineri; c. 70, esset pro est. Lectiones codicum 2, 3, 4, quamvis consonantium, in textum nostrum recipere, si a cod. 1 differant, non placuit, cum in hoc casu lectiones pessimae quoque, veluti l. III, c. 36, et regionem, et c. 38, otium impendebat, in textum recipiendae fuissent.
 
 
-[0448C] {#pl.146.0448c}
+[448C] {#pl.146.448c}
 Si has tum emendationes, tum omissiones erroneas et errores codicibus 2, 3 et 4, communes respicimus, dubitare non licet illos ab uno codice derivandos esse, qui codicis autographi copiam a scriptore, qui ejus vitia leviora tamen correxit, parum accurate litteris exaratam continebat.
 Codex 2 vero additiones plurimas majores in textu habet, quas supra in ejus descriptione enumeravimus. Notandum videtur eas nihil fere de archiepiscopis antiquioribus tradere, sed plurima de Adalberto, in quibus auctorem fere coaevum facile cognoscas, nonnulla quoque de rebus septentrionalibus, veluti l. II, c. 22, 34, 38; l. IV, c. 28, quae ab illis qui hic laudantur Adalwardi stipatoribus fortasse communicata erant. Iidem quoque his in locis, praesertim l. IV, c. 38 et 40, auctores citantur, quos Adamo cognitos fuisse jam vidimus. Attendendum quoque Adamum l. III, c. 24, ea polliceri quae tradit in fine capitis 70, quamvis in codice Vindobonensi desint. Omnes hae additiones etiam in codicibus 3 et 4 reperiuntur. Nonnullae inter eas in ipsius auctoris exemplari jam suo loco comparuisse constat, ut supra jam de l. III, c. 36, adnotavi. Pleraeque vero prius margini ascriptae fuerant et ab alio scriptore textui insertae sunt, veluti in cod. 2 cum scholio 2 factum est, quod in aliorum codicum semper margine apparet.
 
 
-[0449A] {#pl.146.0449a}
+[449A] {#pl.146.449a}
 Inserendis his marginalibus textus ipse nonnunquam immutatus est, ideoque lector diligens facile quam violenter et incongrue hoc factum sit, animadvertet, veluti l. II, c. 74; l. III, c. 33. Ita etiam videbit l. III, c. 68, codicis 3 l. IV, c. 39, statim finem capitis 37 secutum esse, a quo per caput 38 hic intrusum separatum est. Sunt vel harum notarum marginalium nonnullae quae in diversis codicibus diversis locis textus insertae sunt, velut ea quae de Ascomannis proferuntur l. II, c. 74.
 Omnium additamentorum nulla fere sunt quae tam evidenter Adami ipsius manum prodant, quam ea quae in fine libri III (in cod. 3 l. IV, cap. 38, 41-46) reperiuntur. Adamus in prima librorum De gestis archiepiscoporum Hammenburgensium recensione hos scriptoris excusatione et lectoris admonitione, quae in codice 3 l. IV, c. 40 reperiuntur, finierat.
 
 
-[0449B] {#pl.146.0449b}
+[449B] {#pl.146.449b}
 Capita l. IV 41-46, solummodo agunt de legatione ecclesiae Hammenburgiensis sive de ecclesiis praeter Saxonicas ei subjectis, in terris quarum situm et incolas libellus De descriptione insularum Aquilonis illustrat. Quare haec capita, ut nobis videtur, rectius huic libello praeposuisset, quae libro antecedenti addidit et vel per ipsam particulam autem cum capite 40 conjunxit. Hoc ita per Adamum institutum esse vix credimus. Ab alio quam ab ipso auctore tum haec, tum repetitio magnae partis l. III, c. 23, in capite 70 (cod. 3 l. IV, c. 42) facilius fieri potuerunt. Si vero ad dicendi genus et Sallustii imitationem attenderis, capita ultima libri tertii vix alii quam ipsi Adamo ascribere poteris.
 
 
-[0449C] {#pl.146.0449c}
+[449C] {#pl.146.449c}
 Recte igitur egisse nobis videmur, ea quae desunt codici Vindobonensi, sed quae caeteri codices textui omnes intercalaverunt, et ipsi eidem jungentes, uncis tamen additis, ut facilius ista a textu antiquissimo distinguantur, et quam inepte nonnunquam facta sit insertio facile animadvertatur. Ubi intercalationes in codicibus diversis locis factae sunt, codicem Guellerbytanum secuti sumus.
 Pluribus vero hic agendum videtur de codice Havniensi (4), tum quia in illo reperimus textum qui ex Lindenbrogii editione fere solus notus est, tum quia quaestio est proposita utrum textus codicis 4 Adami ipsius secundis curis debeatur, et ipse juxta textum codicis 1 prelo subjiciendus sit?
 
 
-[0449D] {#pl.146.0449d}
+[449D] {#pl.146.449d}
 Nemini dubium est textum codicis 2 et 3, qui cum codicibus 1 et 6 magis convenit, antiquiorem esse illo codicis 4. Illi codices omnia jam habent quae in codice 4 lectori traduntur, si excipias l. II, c. 41, diem emortualem Oddari praepositi; l. II, c. 42, fundationem monasterii Rosanveld; l. II, c. 76, de Gisla regina Bremam accedente, et scholia 58, 59 et 66, quae accuratiorem monasterii Bremensis cognitionem certe probant. Conjicio haec ex codice Adami praestantissimo, qualis fuit Lugdunensis, desumpta, a caeteris, utpote scitu parum digna, esse omissa, qualiter alia scholia in codice Lugdunensi tantum recepta sunt.
 
 
-[0450A] {#pl.146.0450a}
+[450A] {#pl.146.450a}
 In codice 4 vero non tantum desunt quae desiderantur codicibus 2 et 3, sed totae etiam sententiae veluti l. I, c. 51; l. II, c. 11; l. III, c. 21, 45 et 63. Praesertim vero haec recensio a caeteris discrepat eo quod narrationem abbreviat, et pro certo affirmat, ubi in codicibus antiquioribus ad traditionem se referebat, veluti I, II, c. 1, 5, 11, 34 bis, vel ipsos fontes ab Adamo citatos tacet, veluti l. I, c. 51, acta concilii; l. III, c. 21, nobilem hominem de Nordalbingia, l. II, c. 36, Adamum ipsum.
 Nonnulla in codice 4 ita abbreviata sunt, ut omittantur quae auctor disertis verbis exprimere voluit, veluti l. II, c. 36, ubi mortem regis Henrici diu optatam fuisse dixerat, codex 4 autem solummodo refert: Mortuo post haec Herico. Adde quod sententiae et locutiones auctoribus classicis desumptae in codice 4 a scriptore ut videtur ignaro immutatae sunt. Ita l. III, c. 5 et 38, ubi auctor Sallustium imitatus erat. Quid quod vel ipsa verba quae ex fontibus suis Adamus deprompserat, in isto codice non amplius vel aliter legantur. v. c. l. I, c. 41, verba Bovonis, c. 46, verbum, quod ipse praedicat, nobile Rimberti. L. I, c. 41, quae laudantur ex gestis S. Rimberti ita immutata sunt et adulterata, ut non ipsi auctori nostro, sed scriptoris cujusdam ineptissimo corrigendi pruritui tribuere tantum possis.
 
 
-[0450C] {#pl.146.0450c}
+[450C] {#pl.146.450c}
 Si quid deesset ad probandum quod codex 4 ab Adamo ipso profectus non sit, facillime intelligi id potest, si attendatur quam inepte scholia marginalia textui sint inserta. Veluti l. I, c. 51, ubi reperiuntur quae de Arnulfi regis morte in scholio 10 itidem dicta sunt. Schol. 44, textui l. II, c. 60 male insertum; et schol. 52, quod ad temporis rationem multum servit, omissum est. Scholion 54 in l. II, c. 67 non post comprehensa addendum, sed paulo post inter verba: diceretur verbum et Nam et claustrum inserendum erat. Scholion 82 de destructione civitatis Sleswic in l. III, c. 50 minime ante ea quae de destructione urbis Hammemburg ibidem dicta sunt, interponendum erat. Insignis quoque videtur ineptia qua l. II, c. 42 codici 4 inserta sunt quae codices meliores margini adnotaverunt, ubi de oppressione Sclavorum per Bernhardum ducem fit sermo. Res gestae annorum 976 982 hic ad annum 1000 vel ad ipsum annum 1010 referuntur, et maxima inde apud historicos recentiores confusio orta est.
 
 
-[0450D] {#pl.146.0450d}
+[450D] {#pl.146.450d}
 Error alius, Adamo minime imputandus, reperitur in codice 4, in scholio 61, quod ex ipsius narrationis textu deprompsit. Craccaben quod constat esse cognomen regis Nordmannorum Olavi, Thrucconis filii, pro nomine adversarii ejus habetur et confunditur cum Danorum rege Suend Tveskiaeg, qui illum in pugna vicerat. Si et ipse codicis Guelferbytam textus similem errorem habet, hoc eo fit quod haec quoque recensio Adamo ascribenda non est.
 
 
-[0451A] {#pl.146.0451a}
+[451A] {#pl.146.451a}
 Notandum etiam est nullum afferri posse argumentum quo probetur textum illum codicis 4 curis secundis politum vel saeculo duodecimo cognitum fuisse. Neque Annalista Saxo, neque Helmoldus eo usi sunt, quamvis scholia plurima ad Adamum operibus suis ipsis fere verbis vix mutatis inseruerint. Objiciat mihi forsan aliquis res gestas in codice 4, l. II, c. 42, ab Helmoldo non solum eodem falso ordine chronologico tradi, sed etiam ab eo narrari filium ducis Winulorum a Saxonibus Canem esse appellatum. Sed scriptor codicis 4 aeque atque Helmoldus hanc lectionem in antiquis Adami codicibus invenire potuit. Nec plane incredibile nobis videtur scriptori codicis 4 Helmoldi Historiam cognitam fuisse, cum de vocabulo Canis fusius omnino hic agat.
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Chron. Slavic. l. I, c. 14: Testis est magister Adam, qui gesta Hammenburgensis Ecclesiae pontificum disertissimo sermone conscripsit. V. infra l. III, c. 4. Hamburg. Urkundenbuch, ed. Lappenberg, tom. I, n. CI. V. l. III, c. 53; conf. l. I, c. 50, 54; l. II, c. 24-26, 28, 32, 36, 41, 42, 73; l. III, c. 22, l. IV, c. 21, 25, 37, 38. Vaterländ. Archiv. 1835, p. 304. Von Seelen apud Pratje Bremen und Verden t. VI, p. 477. Lib. I, c. 25, 32, 53; l. II. schol. 24, c. 43; schol. 34, c. 62; l. III, c. 32; l. IV, c. 28. Fusius haec omnia tractavimus in Archiv für ältere Deutsche Geschichtskunde., tom. VI, pag. 766-892. Compertum est nobis ex multa lectione veterum, l, I, c. 3. L. II, c. 5, schol. 49. Praefat. l. I, c. 23. Adde schol. 5. L. II, c. 3. L. I, c. 18, 29, 51, 52, schol. 34. Vide etiam l. I, c. 47. L. I. c. 18, 51; l. II, c. 1, 3, 21, schol. 49; conf. etiam notata ad l. III, c. 25, schol. 6. L. I, c. 15, 20, 21, 26. L. I, c. 53, 56. L. I, c. 1, 9 sq.; l. II, c. 16; l. IV, c. 10, 12, 13. L. I, c. 3-8. L. I, c. 34. Conf. Archiv l. I, pag. 772 sq L. I, c. 12, 16, 17, 30, 39, 40. L. I, c. 17, 23, 30, 39, 42, 49, 54 L. I, c. 40. L. I, c. 3. Conf. ibid. c. 9. L. I, c. 39. L. I, c. 37, 47, 53, 56. L. I, c. 11. L. IV, c. 2, l. I, c. 17. L. I, c. 14. V. ibid. not. et schol. 4. L. I, c. 15-26; l. IV, c. 1, 26. L. I, c. 37-47. L. I, c. 41. L. I. c. 24. L. I, c. 51, 55; l. III, c. 28. L. I. c. 26; l. III, c. 32, 56. L. I, c. 35. l. III, c. 16, 70, schol. 70. (l. IV, c. 43) . Praef. l. II, c. 1, 15, 18, 58, 60, 67, 78; l. III, c. 3, 16, 31, 62, 64, 68; l. IV, c. 38, 39. L. I, c. 65; l. IV, c. 26 et schol. 129. Prolog. l. II, c. 21; l. III, c. 9, 61, schol. 118, 149. Epilog. L. I, c. 2, 30; l. II, c. 25, 76; l. III, c. 13, 16, 37; l. IV, c. 21, 32, 40, 42 schol. 127. L. I, c. 44; l. III, c. 37, 64. L. III, c. 61. L. III, c. 27. Praefat. L. I, c. 3, 59; l. II, c. 5, 55; l. III, c. 1, 25. 26, 30, 33 bis, 34, 35 bis, 36 bis, 38, 46, 55 bis, 56, 57 ter, 61, 62, 70. (l. IV, c. 46) schol. 127. L. IV, c. 40. L. I, c. 3; l. IV, c. 21. Conf. c. 34. L. II, c. 19; l. IV, c. 7, 19, 21, 25, 26 (34), 35, schol. 132. L. IV, c. 12, 19, 34, 38. L. IV c. 35, 40. Bedae Historia eccl. Anglorum exscribitur in scholio 20. L. I, c. 41. L. I, c. 63. L. IV, c. 42. L. II, c. 48. L. I, c. 3; l. IV, c. 39, schol. 123, 139. Schol. 11, 21, 22, 33. Conf. Var. lect. ad l. I, c. 52. Quae dicit Adamus l. IV, c. 16, de cantilena quam rex Svend ipsi recitavit, plane aliud sibi volunt, ut et voce recitare Adamus saepe de auctoribus suis utitur. Vid. l. I, c. 54; l. II, c. 19, 24, 28; l. IV, c. 17, 19, 25, 38, schol. 119. L. III, c. 2, 15, 46, 55; l. IV, c. 39. L. I, c. 59. L. III, c. 21. L. IV, c. 29. L. II, c. 10, 31, 44, 46. L. III, c. 63, 69. L. II, c. 32, 44, 58, 60, 67; l. III, c. 57, 60. Plura de historicis qui Adamum nostrum secuti sunt vide Archiv. l. I. pag. 827-836. Archiv. t. III, p. 650-667. Conf. ibid. t. VI, p. 836 sq. Archiv. t. VI, p. 877 sq. Pertz in Archiv. t. V, pag. 153-155. Catalogus librorum venundandorum Marquardi Gudii, Kilon. 1706, pag. 346 sub n. 19. Archiv. t. VI, pag. 854; t. VII, p. 155 et 451. A. H. Lackmann: De codice biblioth. Academiae Havniensis membranaceo, in quo Adami Bremensis opera inscripta fuere, dissertatio critica litteraria, Kiliae 1746, 4o. Archiv. t. VI, p. 843 sq., t. VII, p. 449 sq. Apud E. l. de Westphalen Mon. ineditor. t. II, p. 666. Scriptor. rerum Danic. t. I, p. 52. Werlauf Histor. Efteretninger om det store kongel. Biblioth. i Kiobenhavn, p. 229. Archiv. t. VI, p. 847 sq. Archiv. t. VII, p. 850 sq. Archiv. t. VI, p. 854; t. VII, p. 455. Archiv. t. VII, p. 454. Archiv t. VII, p. 453. Fusius de his egi Archiv. t. VI, p. 870-879. De editionibus et translationibus vide plura in Archiv. l. I, p. 855 sq. De erroribus chronologicis Adamo imputandis confer quae passim annotavimus, veluti ad l. I, c. 12, 20 sq., 26, 34, 40, 42; l. II, c. 8, 9. 21, 33; l. III, c. 33 43. Errores geographicos strinximus ad l. I, c. 3, 31, et alibi. Quorum plurimi deprehenduntur in libro IV. Plerumque orti sunt ex fide nimia tributa geographis aliisque auctoribus Romanis, quos vel ipse nonnunquam male interpretatus est.

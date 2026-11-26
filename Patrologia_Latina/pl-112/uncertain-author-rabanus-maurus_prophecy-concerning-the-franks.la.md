@@ -1,17 +1,17 @@
 ---
-id: pl.112.2366
-sigla: pl.112.prophecy-concerning-the-franks
+id: pl.112.2366.la
+work: pl.112.2366
 title: "Prophecy concerning the Franks"
-work: "Prophecy concerning the Franks"
 creator: "Uncertain author (Rabanus Maurus?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112–1507"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2366.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Prophecy concerning the Franks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Uncertain author (Rabanus Maurus?)  
 **Series**: PL 112  
 **Columns**: 112–1507  
-
 [112] {#pl.112.112}
 Prophetia de Francis
 PROPHETIA DE FRANCIS.

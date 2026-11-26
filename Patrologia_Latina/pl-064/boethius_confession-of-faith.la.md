@@ -1,17 +1,17 @@
 ---
-id: pl.064.3275
-sigla: pl.64.confession-of-faith
+id: pl.064.3275.la
+work: pl.064.3275
 title: "Confession of Faith"
-work: "Confession of Faith"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3275.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # Confession of Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Boethius  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Confessio fidei
 AN. MANL. SEV. BOETII BREVIS FIDEI CHRISTIANAE COMPLEXIO.
@@ -50,5 +49,5 @@ Crevit itaque secundum carnem Christus; baptizatus est, ut qui baptizandi formam
 Diffunditur ergo per mundum coelestis illa doctrina, adunantur populi, instituuntur Ecclesiae, fit unum corpus quod mundi latitudinem occuparet; cujus caput Christus ascendit in coelos, ut necessario caput suum membra sequerentur. Haec itaque doctrina et praesentem vitam bonis informat operibus, et post consummationem saeculi, resurrectura corpora nostra, praeter corruptionem ad regna coelestia pollicetur, ita ut qui hic bene, ipso donante, vixerit, esset in illa resurrectione beatissimus; qui vero male, miser post munus resurrectionis adesset. Et hoc est principale religionis nostrae, ut credamus, non solum animas non perire, sed ipsa quoque corpora quae mortis adventus resolverat, in statum pristinum futura beatitudine reparari. Haec ergo Ecclesia catholica, per orbem diffusa, tribus modis probatur existere. Quidquid in ea tenetur, aut auctoritas est Scripturarum, aut traditio universalis, aut certe propria et particularis instructio; sed auctoritate tota constringitur, universali traditione majorum nihilominus tota, privatis vero constitutionibus et propriis informationibus unaquaeque vel pro locorum varietate, vel prout cuique bene visum est, subsistit et regitur. Sola ergo nunc est fidelium exspectatio, qua credimus adfuturum finem mundi, omnia corruptibilia transitura, resurrecturos homines ad examen futuri judicii, recepturos pro meritis singulos, et in perpetuum atque in aeternum debitis finibus permansuros; solumque esse praemium beatitudinis, contemplationem Conditoris; tantam duntaxat, quanta a creatura ad Creatorem fieri potest: ut ex eis, reparato angelico numero, superna illa civitas impleatur, ubi rex est Virginis Filius; eritque gaudium sempiternum, delectatio, cibus, opus 2 , laus perpetua Creatoris.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 Opusculum hoc, quod nunc primum publici juris facimus, Boetii esse, ipse orationis stylus et mysteriorum religionis Christianae series compendiosa sic confirmant, ut addere minime necesse sit exstare ejus nomine illud in meo, Fossatensi, Regio et S. Victoris codicib., ut eos taceam ex quibus idem jam olim monuerat Tritemius, qui librum de Fide vocat. Beatos laudare in coelo Deum receptissima praesertim apud Christianos sententia est, ex admiratione nimirum divinitatis et bonitatis ejus: quae laus cum summa angelorum beatorumque Dei contemplatione conjuncta est. Illorum enim, ait Athanasius, opus unicum est,Ὕμνος ἄληκτος καὶ αἶνος ἄπαυστος τῆς μεγαλοπρεπείας τοῦ Θεοῦ, Hymnus perpetuus et laus magnificentiae Dei indefessa; nec horum minus: Nam maxima et unica sanctis est requies, in coelo laudem summae Trinitatis, quae Deus est, indefessa voce dicere, inquit Junilius Africanus, si modo is est. Nec tantum in coelo beatorum opus illud est, sed et mortalium in terris hominum esse debet: quod non ex innumeris solum sacri Codicis Patrumque testimoniis, verum et ex his ethnici, sed sapientissimi viri Epicteti, apud Arrianum verbis convincere est: Ε ἰ γὰρ νοῦν εἴχομεν, ἄλλο τί ἔδει ἡμᾶς ποιεῖν καὶ κοινῆ καὶ ἰδία, ἢ ὑμνεῖν τὸ Θεῖον, καὶ εὐφημεῖν, καὶ ἐπεξέρχεσθαι τὰς χάριτας ; Nam si sani essemus, quid nobis aliud agendum erat et publice et privatim, quam numen celebrandum et laudandum, et grates persolvendae? et, τί γὰρ ἄλλο δύναμαι γέρων χωλὸς, εἰ μὴ ὑμνεῖν τὸν Θεὸν; εἰ γοῦν ἀηδὼν ἤμην, ἐποίουν τὰ τῆς ἀηδόνος· εἰ κύκνος, τὰ τοῦ κύκνου· νῦν δὲ λογικός εἰμι. ὑμνεῖν με δεῖ τὸν Θεόν. Τοῦτό μου τὸ ἔργον ἐστί, ποιῶ αὐτὸ, οὐ δ ἐγκαταλείψω τὴν τάξιν ταύτην, ἐφόσου ἂν δίδοται, καὶ ὑμᾶς ἐπὶ τὴν αὐτὴν ταύτην ὠδὴν παρακαλῶ· Quid enim possum aliud senex claudus, nisi celebrare laudibus Deum? quod si luscinia essem, lusciniae officio fungerer: si olor, oloris. Nunc rationis cum particeps sim, Deus mihi celebrandus est: hoc meum munus est, hoc exsequor: neque stationem hanc deseram, quoad licuerit, et vos ad eamdem hanc cantilenam exhortor.

@@ -1,17 +1,17 @@
 ---
-id: pl.020.4827
-sigla: pl.20.book-against-the-catholic-faith
+id: pl.020.4827.la
+work: pl.020.4827
 title: "Book against the Catholic faith"
-work: "Book against the Catholic faith"
 creator: "Faustus the Manichaean"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4827.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Book against the Catholic faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Faustus the Manichaean  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Liber contra fidem catholicam
 ANNO DOMINI CCCCI. FAUSTUS MANICHAEUS. LIBER CONTRA FIDEM CATHOLICAM.

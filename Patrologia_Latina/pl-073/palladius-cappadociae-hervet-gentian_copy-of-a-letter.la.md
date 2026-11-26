@@ -1,17 +1,17 @@
 ---
-id: pl.073.7317
-sigla: pl.73.copy-of-a-letter
+id: pl.073.7317.la
+work: pl.073.7317
 title: "Copy of a Letter"
-work: "Copy of a Letter"
 creator: "Palladius Cappadociae; Hervet, Gentian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73–1091"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7317.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Copy of a Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Palladius Cappadociae; Hervet, Gentian  
 **Series**: PL 73  
 **Columns**: 73–1091  
-
 [73] {#pl.73.73}
 Exemplar epistolae
 EXEMPLAR EPISTOLAE SCRIPTAE AD LAUSUM PRAEPOSITUM, A PALLADIO EPISCOPO CAPPADOCIAE

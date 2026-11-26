@@ -1,17 +1,17 @@
 ---
-id: pl.070.3502
-sigla: pl.70.on-the-soul
+id: pl.070.3502.la
+work: pl.070.3502
 title: "On the Soul"
-work: "On the Soul"
 creator: "Cassiodorus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3502.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # On the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Cassiodorus  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 De anima
 M. AURELII CASSIODORI DE ANIMA.
@@ -370,5 +369,5 @@ Domine, quia in nobis non est quod remunereris, sed in te semper est quod largia
 Quapropter contra peccata nostra misericordiae tuae munimen insurgat, quae nominis sui testimonio miseris datur; ut trina remunerati [ Jur., trinae remunerationis] conditione sentiamus nobis propitiam Trinitatem. Petimus, quia jubes; pulsamus, quia praecipis; et sine fine conferre mavis, qui semper commones, ut rogeris. O altitudo pietatis! o clementiae incomprehensa profunditas! Cum nemo possit aliquid accipere, si resistis, vim te precibus nostris pati posse testaris; merito, quando a judice petimus ut ad poenale judicium non vocemur, et per legislatoris gratiam speramus eripi, ne possimus a promulgata constitutione damnari. Tibi, sancte Domine, Rex regum, confidenter dicimus: Dimitte peccata, et concede nobis non debita. Omnis te creatura operis tui bonitate collaudat. Debemus tibi quod existimus: obligamur etiam, quod quotidiano munere continemur. Gaudemus et hinc quoque, gloriosissime Domine, quod tua beneficia non irrite postulamus. Tempera, bone artifex, organum corporis nostri, ut harmoniae mentis possit aptari; nec sic roboretur, ut superbiat; nec sic languescat, ut deficiat. Tu nosti quae vere moderata sunt. Vasa tua sic reple prosperis, ut capacitas non praebeatur adversis. Dominetur ratio, serviat caro: quoniam a te solo potest effici, ne fragilitate corporis possit offendi. Verum haec pro nostro modulo, non pro rerum ipsarum magnitudine dicta sufficiant: quando et amplius quam expetebamur ediximus, et alma lumina veracium litterarum breviter talia cauteque docuerunt. Illi enim potuerunt de his inoffense dicere, qui purificati divino munere, probabili se meruerunt conversatione tractare.
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Alludit ad varias formulas a se scriptas, cum esset cancellarius in aula regum Gothorum. Vide Basilium homil. 9 in Hexaemer., circa finem. Anima lunae comparatur; sic etiam Ecclesia eadem ratione ab Ambrosio in epistola contra Symmachum pag. 231; et Glica in Animalib. pag. 32, Praegnans definitio recte; nam dicit in fine capitis sequentis: Ecce gravida definitio illa jam feta est. Ed., nisi virtus ejus, scilicet calor, tantum membra vegetaret. Animae nulla reminiscentia est. Vide Arnobium, lib. II, pag. 519. Vide Tertullianum, lib. de Anima. D. Cyprianus, lib. de Nativitate Christi: Spiritu sancto obumbrante incendium originale exstinctum est, etc. Ms. Aud., amissa statuta. Ed., anima statum, quae, etc. Genitalis membri dignitas. Vide Gregor. Nyssen. de Fide, Lactantium lib. de Opificio Dei cap. 13. Queri satis est homines impios ac profanos summum nefas admittere, qui dignum et admirabile Dei opus, ad propagandam successionem inexcogitabili ratione provisum et effectum, vel ad turpissimos quaestus, vel ad obscenae libidinis pudenda opera convertunt, ut jam nihil aliud ex re sanctissima petant, quam inanem et sterilem voluptatem. Adde locum Deuteronomii cap. XXV. Tale est illud quod scribitur in Symbolo fidei Judaeorum, p. 30, affirmativa esse Mosis praecepta 248, quot hominum membra, id est ossa a medicis numerantur: et negantia esse 365, qui numerus est dierum anni. Ms. Aud., quales intus anima voluntates volutet. Ms. Aud., quem antea pro criminibus non meruit habere hospitem. Ms. Aud., totumque reciperet creaturam. Ms. Aud., inter haec tamen jure Deo obediunt; et quia semper bonos sequuntur contrariae persecutiones, fortiori semper eriguntur audacia. Ms. Aud.: Istae enim quae se . . . Virtutes superna miseratione consequuntur. Ms. Aud.: Nullum plusquam semetipsum vituperat, nulli. Ms. Aud.: districtus: dicens, quam grave sit Deum deserere, quam injustum ab ipsa perpeti vita discedere. Vide D. Augustinum, lib. XXI de Civit. Dei, c. 4. De incendiis montium et Salamandra, vide lib. III Variar., ep. 47. Mss. Aud. et de Noa, veritas ipsius facie operitur. Ms. Aud., qui insat . . . videri desideraris ab angelis. Ed. et Jur., pandebat inferos. Ed., invidam. Ms. Jur., invidiae pestem, quae.

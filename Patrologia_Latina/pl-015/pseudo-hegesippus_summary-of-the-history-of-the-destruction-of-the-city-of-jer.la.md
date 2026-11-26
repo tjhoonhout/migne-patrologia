@@ -1,17 +1,17 @@
 ---
-id: pl.015.332
-sigla: pl.15.summary-of-the-history-of-the-destruction-of-the-city-of-jer
+id: pl.015.332.la
+work: pl.015.332
 title: "Summary of the History of the Destruction of the City of Jerusalem"
-work: "Summary of the History of the Destruction of the City of Jerusalem"
 creator: "Pseudo-Hegesippus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/332.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Summary of the History of the Destruction of the City of Jerusalem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: Pseudo-Hegesippus  
 **Series**: PL 15  
 **Columns**: 15  
-
 [15] {#pl.15.15}
 Anacephalaeosis Historiae de excidio Hierosolymitanae urbis
 HISTORIAE DE EXCIDIO HIEROSOLYMITANAE URBIS ANACEPHALAEOSIS, ID EST Omnium pene quae in superioribus dicta sunt libris REPETITIO.
@@ -192,5 +191,5 @@ CAPUT XXIII.
 Bene autem post quadraginta et duos visitationis suae annos Israel a terra promissionis exterminatur, quia post quadraginta egressionis ab Aegypto annos, in eam introductus perhibetur; in quibus duas decalogi lapideas secundo suscepit tabulas, per quas perfiguratur biennium, ad adversionis numerum destinatum; in quibus etiam maxime notanda est aenei serpentis exaltatio, cujus respectu quisque moribundus vitae restituebatur. Sicut enim illo temporis spatio et manna pasti sunt, et per mediatorem Mosen legem tabulis descriptam lapideis acceperunt, et qui in articulo mortis serpentem non respexerunt exaltatum, perierunt: sic intra hoc eversionis tempus verum manna (unde dictum fuerat (Joan. VI, 51) : Ego sum panis vivus, qui de coelo, etc.) haurire salubriter renuentes, verumque mediatorem Christum Jesum, de quo praecinebatur: Prophetam vobis suscitabit Dominus Deus vester de fratribus vestris; tamquam me ipsum audietis, quem si quis non audierit, exterminabitur de populo suo (Deut. XVIII, 15-18) : ejusque legalia in se ipso vera petra descripta sequi dissimulantes, exaltatum in cruce, et a mortuis surrexisse, sub articulo miserrimae eversionis credere respuentes, a terra promissionis exterminati, perierunt: ut populus ille qui sedebat in tenebris et habitabat in regione umbrae mortis (Esa. IX, 2) , lucem aeternam videns resurrectionis, in eam cum plenitudine sua introeat; et sic reliquiae Israel salvae fiant (Rom. IX, 2) , quatenus ex duobus parietibus, una conseratur in resurrectione Ecclesia super illum lapidem angularem qui faciet utraque unum (Ephes. II, 14) , Dominum nostrum Christum Jesum, qui vivit et regnat in saecula saeculorum. Amen.
 
 
-[15] {#pl.15.15}
+[15] {#pl.15.15.2}
 Codex ms., trino intra se praelio. Factiones ibi siquidem tres erant, Joannis, Simonis et Eleazari: supra lib. V, cap. 1. [BARR.] Expeditorum . . . . aboleverit. [ID.] An amiserunt? [GALLAND.] Arma tua. [BARR.] Supra legitur Ananus et Jesus. [ID.] Insurgeret. [BARR.] Forte sentientium. [GALLAND.] Ex Josepho viceni. [BARR.] Locus hiulcus videtur. Legendum forte, vel et sept. vel sexcenta aut sept. [GALLAND.] Gualtherus ex Josepho legendum putat gonoricos. [BARR.] Precando. Et paulo post imperaret. [BARR.] Forte additum. Quae mox sequuntur restitutionem suadere videntur. [GALLAND.] Sequerentur. [GALLAND.] Editi fundibulari. De hac vero emendatione videsis quae annotabamus superius ad caput 44 lib. V.[GALLAND.] Editi perperam defecerunt. Caeterum hic locus superius lib. V, cap. 44, sub finem, sic effertur: tetragonum circuitum templi fecerunt. [GALLAND.] Monentibus. [BARR.] Josephus, octodecim millia. [ID.] Sortitus restituebat Barrensis superius, ad lib. V, cap. 53, circa fin. [GALLAND.] Legendum forsan ex parte. [BARR.]

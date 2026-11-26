@@ -1,17 +1,17 @@
 ---
-id: pl.112.7817
-sigla: pl.112.on-the-passion-of-the-lord
+id: pl.112.7817.la
+work: pl.112.7817
 title: "On the Passion of the Lord"
-work: "On the Passion of the Lord"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112–1430C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7817.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # On the Passion of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112–1430C  
-
 [112] {#pl.112.112}
 De passione Domini
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI OPUSCULUM DE PASSIONE DOMINI.(Pez., Anecd., tom. II, part. II, pag. 8.

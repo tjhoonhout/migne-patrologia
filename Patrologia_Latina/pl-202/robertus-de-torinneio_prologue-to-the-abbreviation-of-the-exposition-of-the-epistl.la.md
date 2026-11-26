@@ -1,17 +1,17 @@
 ---
-id: pl.202.8021
-sigla: pl.202.prologue-to-the-abbreviation-of-the-exposition-of-the-epistl
+id: pl.202.8021.la
+work: pl.202.8021
 title: "Prologue to the abbreviation of the exposition of the Epistles of the Apostle according to"
-work: "Prologue to the abbreviation of the exposition of the Epistles of the Apostle according to"
 creator: "Robertus de Torinneio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8021.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Prologue to the abbreviation of the exposition of the Epistles of the Apostle according to
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Robertus de Torinneio  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Prologus in abbreviationem expositionis epistolarum apostoli secundum Augustinum
 ROBERTI DE TORINNEIO PROLOGUS IN ABBREVIATIONEM EXPOSITIONIS EPISTOLARUM APOSTOLI SECUNDUM AUGUSTINUM.

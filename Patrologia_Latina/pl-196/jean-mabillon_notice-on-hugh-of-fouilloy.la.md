@@ -1,17 +1,17 @@
 ---
-id: pl.196.6554
-sigla: pl.196.notice-on-hugh-of-fouilloy
+id: pl.196.6554.la
+work: pl.196.6554
 title: "Notice on Hugh of Fouilloy"
-work: "Notice on Hugh of Fouilloy"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6554.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Notice on Hugh of Fouilloy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notitia
 NOTITIA(MABILLON., Annal. Bened., tom. VI, pag. 457)
@@ -44,5 +43,5 @@ In prologo libri tertii ait Hugo, quod ea quae de ordinatione claustri materiali
 Alia quoque scripta composuit idem auctor: qualis est libellus ad amicum volentem nubere, qui domni Hugonis de Folleio nomine inscribitur in codice Fulcardi montis, ut jam superius observavimus. Ad haec in codice Alnensis monasterii in Belgio, ordinis Cisterciensis, legimus aliquando librum magistri Hugonis de S. Laurentio De medicina animae, cujus prologus sic incipit: Cogis me, frater charissime, etc. Legimus denique ibidem alium prologum magistri Hugonis prioris S. Laurentii in libro de pastoribus et ovibus sub hoc exordio: Tibi frater, qui in grege, etc. Haec sunt quae nobis de hoc eximio viro in evolvendis bibliothecis occurrerunt.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Spicil. t. XI, ad an. 1140. Metropol. Rem. t. II, p. 153.

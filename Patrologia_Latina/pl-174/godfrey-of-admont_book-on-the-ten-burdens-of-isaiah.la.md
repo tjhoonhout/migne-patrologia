@@ -1,17 +1,17 @@
 ---
-id: pl.174.5224
-sigla: pl.174.book-on-the-ten-burdens-of-isaiah
+id: pl.174.5224.la
+work: pl.174.5224
 title: "Book on the ten burdens of Isaiah"
-work: "Book on the ten burdens of Isaiah"
 creator: "Godfrey of Admont"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5224.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Book on the ten burdens of Isaiah
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Godfrey of Admont  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Liber de decem oneribus Isaiae
 VEN. GODEFRIDI ABBATIS ADMONTENSIS LIBER DE DECEM ONERIBUS ISAIAEEx codice ms. Admontensi.
@@ -749,5 +748,5 @@ Si revertamini, et requiescatis, salvi eritis. Ac si patenter dicat: Si relictis
 In silentio, et in spe erit fortitudo vestra. [Si] subrepentibus perstrepentibusque vitiis nec consentaneis cogitationibus interius, nec perversis actionibus exterius responderitis; insuper etiam spe firma, fide integerrima mihi soli, qui sperantibus in me, et de misericordia mea praesumentibus adjutor indeficiens assisto, perfecte adhaeseritis, infirmabuntur et peribunt a facie vestra fortissima nequissimi hostis machinamenta.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Ita cod. Verba haec: in aquis multis, in vulgatis editionibus referuntur ad versum seq.

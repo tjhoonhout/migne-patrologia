@@ -1,17 +1,17 @@
 ---
-id: pl.139.4
-sigla: pl.139.acrostic-poem
+id: pl.139.4.la
+work: pl.139.4
 title: "Acrostic poem"
-work: "Acrostic poem"
 creator: "Abbo of Fleury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Acrostic poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Abbo of Fleury  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Carmen acrostichum
 S. ABBONIS CARMEN ACROSTICHUM AD OTTONEM IMPERATOREM.(Apud Fabricium Biblioth. Lat., tom. III, lib. IV, cap. 1.)

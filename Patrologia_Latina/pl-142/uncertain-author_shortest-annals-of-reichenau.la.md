@@ -1,17 +1,17 @@
 ---
-id: pl.142.757
-sigla: pl.142.shortest-annals-of-reichenau
+id: pl.142.757.la
+work: pl.142.757
 title: "Shortest Annals of Reichenau"
-work: "Shortest Annals of Reichenau"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1214C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/757.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Shortest Annals of Reichenau
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Uncertain author  
 **Series**: PL 142  
 **Columns**: 142–1214C  
-
 [142] {#pl.142.142}
 Annales Augienses brevissimi
 ANNALES AUGIENSES BREVISSIMI.(Apud Pertz, Monum. Germ. hist., III, 187.)

@@ -1,17 +1,17 @@
 ---
-id: pl.031.1883
-sigla: pl.31.geographical-cross-references
+id: pl.031.1883.la
+work: pl.031.1883
 title: "Geographical Cross-References"
-work: "Geographical Cross-References"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1883.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Geographical Cross-References
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Uncertain author  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Remissiones geographicae
 REMISSIONES GEOGRAPHICAE QUARUMDAM VOCUM MODERNARUM URBIUM, ET LOCORUM, De quibus in Dextri Commentariis mentio fit.

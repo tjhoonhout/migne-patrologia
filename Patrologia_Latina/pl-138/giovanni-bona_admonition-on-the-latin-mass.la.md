@@ -1,17 +1,17 @@
 ---
-id: pl.138.3318
-sigla: pl.138.admonition-on-the-latin-mass
+id: pl.138.3318.la
+work: pl.138.3318
 title: "Admonition on the Latin Mass"
-work: "Admonition on the Latin Mass"
 creator: "Giovanni Bona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1304A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3318.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Admonition on the Latin Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Giovanni Bona  
 **Series**: PL 138  
 **Columns**: 138–1304A  
-
 [138] {#pl.138.138}
 Admonitio in Missam Latinam
 IN SEQUENTEM MISSAM ET MISSAE FRAGMENTUM JOANNIS BONAE Sanctae Romanae Ecclesiae tit. S. Bernardi ad Thermas presbytero cardinali, ordinis Cisterciensis, ADMONITIO. ( Rerum liturgicarum, lib. I, pag. 108.)

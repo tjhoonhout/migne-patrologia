@@ -1,17 +1,17 @@
 ---
-id: pl.112.2365
-sigla: pl.112.fragment-of-a-latin-old-high-german-glossary
+id: pl.112.2365.la
+work: pl.112.2365
 title: "Fragment of a Latin-Old High German glossary"
-work: "Fragment of a Latin-Old High German glossary"
 creator: "Uncertain author (Rabanus Maurus?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2365.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Fragment of a Latin-Old High German glossary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Uncertain author (Rabanus Maurus?)  
 **Series**: PL 112  
 **Columns**: 112  
-
 [112] {#pl.112.112}
 Fragmentum glossarii Latino Theotisci
 FRAGMENTUM GLOSSARII LATINO THEOTISCI RABANO ASCRIPTI.(Apud Lambecium, Biblioth. Vindob.) In nomine Dei summi incipiunt Glossae RABANI MAURI.

@@ -1,25 +1,24 @@
 ---
-id: pl.003.6325
-sigla: pl.3.dissertation-on-the-book-which-is-inscribed-octavius
+id: pl.003.6325.la
+work: pl.003.6325
 title: "Dissertation on the Book which is Inscribed Octavius"
-work: "Dissertation on the Book which is Inscribed Octavius"
 creator: "Le Nourry, Nicolas"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
-columns: "3–0650D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 3"
+columns: "3–650D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6325.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Dissertation on the Book which is Inscribed Octavius
 
 **Author**: Le Nourry, Nicolas  
 **Series**: PL 3  
-**Columns**: 3–0650D  
-
+**Columns**: 3–650D  
 [3] {#pl.3.3}
 Dissertatio in librum qui Octavius inscribitur
 DISSERTATIO IN MARCI MINUCII FELICIS LIBRUM QUI OCTAVIUS INSCRIBITUR. AUCTORE D. NIC. LE NOURRY, MONACHO O. S. B. E CONGREGATIONE S. MAURI.
@@ -30,954 +29,954 @@ CAPUT PRIMUM. ANALYSIS HUJUS LIBRI, QUIS ILLIUS AUCTOR, AC QUI FUERINT CAECILIUS
 ### ARTICULUS PRIMUS. Analysis hujus libri.
 
 
-[0371B] {#pl.3.0371b}
+[371B] {#pl.3.371b}
 ARTICULUS PRIMUS. Analysis hujus libri.
 LIBER hic nihil aliud complectitur, quam dialogum quo Caecilius superstitiosis ethnicorum hominum vanitatibus addictus, patrium et avitum deorum cultum, a nemine deserendum, omnibusque in eo perseverandum esse, variis rationibus probare conatur. Contra vero Octavius, qui impio illo cultu rejecto, christianae professioni nomen cum Minutio Felice dederat, omnia Caecilii argumeta sic funditus evertit, tantisque rationum momentis christianae religionis demonstrat veritatem, ut Caecilius illis plane convictus hanc laeto gratantique animo amplexatus fuerit.
 
 
-[0371C] {#pl.3.0371c}
+[371C] {#pl.3.371c}
 Ab ipso autem libri exordio narrat Minucius, quam jucunda eorum, quae sibi cum Octavio, dum apud se Romae habitaret, contigerant, ac potissimum hujusce disputationis recordatione delectaretur. Quorumdam siquidem negotiorum causa Octavius ad eum, vindemiarum forensiumque feriarum tempore ex inopinato advenerat. Tam gratus autem Minucio, quam improvisus fuit ille Octavii adventus. Post expletam uno et altero die summi desiderii aviditatem, utrique ad marina Ostiae balnea, adscito Minucii comite Caeciliano, ire placuit. Diluculo itaque cum ad mare, « inambulando » , ut ait, littore pergerent, Caecilius, « denotato » Serapidis simulacro, manum ori admovit, labiisque impressit osculum. Quamobrem illico Octavius Minucio acriter exprobravit non minorem in ipsum, utpote Caecilii hospitem, quam in eumdem Caecilium redundare hujusce impii facinoris infamiam. Reliquum tamen exinde itineris spatium emensi, in maris littore de navigatione confabulando deambulabant.
 
 
-[0372B] {#pl.3.0372b}
+[372B] {#pl.3.372b}
 Ibi porro cum pueros testarum in mare jaculationibus ludentes, aliqua non sine voluptate Minucius Octavius que conspicerent, Caecilius e contrario ad tam gratum spectaculum minime intentus, subtristem prae se ferebat animum. Quapropter Minucius solitam in eo desideravit alacritatem. At ille ingenue confessus est se Octavii sermone perculsum; atque idcirco petiit, ut sibi cum Octavio de religionis suae veritate disputare liceret. Annuit cum socio suo Octavius, ac selecto paulo eminentiori loco, medius inter eum et Octavium sedit Minucius.
 Ad hanc porro disputationem prinsquam Caecilius aggrediatur, a Minucio postulat, ut aequissimi judicis libram perinde teneat, ac si de ulla religione nihil hactenus sibi fuisset compertum. Dehinc vero haud dubitanter asseverat posse facillime probari omnia in rebus humanis esse dubia, suspensa, incerta minusque vera, quam verisimilia. Dolendum igitur, inquit, et omnium indignatione illud dignum, quod indocti quidam, ac scientiarum artiumque ignari de summa rerum et divina majestate aliquid decernere non dubitent, de qua philosophi nihil certi ad hunc usque diem statuere ausi fuerant. Nec immerito quidem; persuasum siquidem ipsis erat infirmis hominibus coelestia scrutari negatum, quibus satis esse debet, si seipsos familiarius noverint. Tum brevi inductione demonstrare conatur certum non esse utrum Deo aliquo auctore facta sint omnia. Ex prospera autem pravorum hominum Phalaridis et Dionysii, et adversa bonorum Rutilii, Camilli et Socratis fortuna, ac variis et lubricis terrenarum rerum casibus, probare contendit nobis nondum constare utrum Dei providentia mundus regatur, aut soluta legibus fortuna rebus omnibus dominetur.
 
 
-[0372D] {#pl.3.0372d}
+[372D] {#pl.3.372d}
 Inde igitur ille concludit satius esse traditis antiquis religionibus adhaerere, deosque vereri et adorare quam ullam de illis ferre sententiam. Ab ipso quippe mundi principio parentes nostri hosce deos aut faciles, aut reges habuerunt. Quaelibet enim natio, ac Romani postmodum numina sua sic coluere, ut hi pio eorum cultu supremum meruerint totius orbis terrae imperium. Tum deinde asseverare non veretur hunc deorum cultum, qui eo sanctior, quo vetustior est, quibusdam satis probari miraculis, nec impune a nonnullis impiis spretum et irrisum. Alia autem bene multa de deorum naturalibus et donis, de carminibus poetarum, et oraculis futura praenuntiantibus se praetermisisse contestatus, fidenter pronuntiat manifestam cuilibet fieri deorum praesentiam ex templis, quae incolebant; ex vatibus, qui ventura noverant; ex beneficiis, quibus dii ipsi solebant bene de hominibus mereri, ac tandem ex somniis, quibus evidentissime agnoscebantur. Quamvis ergo horum deorum natura vel origo incerta sit; firma tamen manere debet omnium gentium de iis consensio. Quamobrem minime ferendam esse ait Theodori, Diagorae, ac Protagorae impiam temeritatem qui hanc religionem penitus tollere, aut saltem infirmare voluerunt.
 
 
-[0373B] {#pl.3.0373b}
+[373B] {#pl.3.373b}
 At certe multo minus, inquit, tolerari debet illi cita et desperata factio Christianorum, lucifugaque eorum natio, ex ultima faece hominum collecta, ac nocturnis congregationibus, jejuniis solemnibus, inhumanisque cibis foederata. Isti enimvero templa, ut busta, despiciunt, deos respuunt, rident sacra, honores floccifaciunt, tormenta denique sic spernunt ut dum mori post mortem timent, mori interim non vereantur. Per universas nihilominus terrae partes disseminati, occultis notis sese invicem cognoscunt, amantque pene antequam noverint. At dicuntur caput adorare asini, colere sacerdotis genitalia, atque hominem crucifixum, ipsumque hujus supplicii instrumentum venerari. Quid plura? Ad epulas solemni die coeunt, atque ibi epoto infantis crudelissime occisi sanguine, ictum foedus sanciunt, et eorum tirunculi initiantur. Post illud vero immanissimae feritatis convivium, extinctis a cane luminibus, per impudentes tenebras, incerta sorte omnes permiscentur, atque ita, aut reipsa, aut conscientia fiunt incesti. Caeterum quidquid colunt, magno studio occultare nituntur; nullas aras habent, templa nulla, nulla nota simulacra.
 
 
-[0373D] {#pl.3.0373d}
+[373D] {#pl.3.373d}
 Deus porro illorum, sicuti et Judaeorum, unicus esse fertur, quem cum nec videre, nec ostendere queant, illum nihilominus animo plane inquietum, praepostere curiosum, ubique praesentem, omnia hominum facta, atque intimas animi cogitationes, etiamsi singulis inservire non possit, diligenter inquirere arbitrantur. Futurum quoque asserunt totius mundi incendium, ac post corporum nostrorum resurrectionem justis beatissimae vitae, injustis maximarum poenarum aeternitatem repromittunt. Eapropter damnant rogos, igniumque sepulturas, et cuncta voluntati divinae seu fato adscribunt. Nullus tamen mortuus ab inferis excitari potest; et nemo umquam Protesilai sorte vel hora unica ad vitam fuit revocatus. Quid autem hisce Christianis post mortem eventurum sit, inde ipsi augurari debent, quod nunc omni divina ope destituti, Romanis vero subditi, summis calamitatibus et miseriis premuntur, honestis voluptatibus, spectaculis, pompis, conviviis publicis, idolothytis, floribus, coronis abstinent, et unguenda funeribus reservant.
 
 
-[0374A] {#pl.3.0374a}
+[374A] {#pl.3.374a}
 Comites itaque suos Caecilius adhortatur desinant coeli plagas mundique secreta rimari, hancque sequantur Socratis sententiam: « Quod supra nos, nihil ad nos. » Et certe ille divino oraculo laudari idcirco meruit: « Quod nihil se scire didicisset. » Ex hoc autem fonte manavit prudens Arcesilae, Carneadis, plurimorumque Academicorum in summis quaestionibus dubitatio, ac Simonidis, de diis ab Hierone tyranno interrogati, cunctatio omnibus imitanda. Denique Caecilius horum opinioni se lubenti animo subscribere declarat; nec sine elati animi fastidio Octavium, ut argumentis suis respondeat, provocando, finem sermoni suo imponit.
 
 
-[0374B] {#pl.3.0374b}
+[374B] {#pl.3.374b}
 Tum Minucius Caecilio modeste respondit de sermonis sui concinnitate, subtili orationis varietate, suaque haud mediocri eloquentia ipsi non esse exsultandum; sed singula ejus argumenta diligenter expendenda, ut quod in eis verum validumque sit, seligatur, probetur. et suscipiatur. At Caecilius non sine aliqua laesi animi significatione dixit eum, disputationis suae vires infirmando, ab officio religiosi discedere judicis. Integrum siquidem Octavio erat ea omnia, quae in medium protulerat, si posset, confutare, seque ad eum magno silentio audiendum jam esse paratissimum.
 
 
-[0374C] {#pl.3.0374c}
+[374C] {#pl.3.374c}
 « Dicam equidem, respondit Octavius, ac pro viribus adnitar, ut veracium verborum flumine amarissimam conviciorum labem diluam. » Ante omnia vero ille profiteretur fas sibi non esse dubiam, ancipitem, vagam et fluctuantem dissimulare Caecilii mentem ac sententiam. At fatetur tamen eam nec ulli malo illius dolo, nec callido versutoque ejus animo, ab ejus sinceritate prorsus abhorrenti, sed veritatis ignorationi esse tribuendam.
 Ad infirmanda dehinc singula Caecilii argumenta aggressus, docet nemini aegre ferendum, quod Christiani, quantumvis illiterati et pauperes, de coelestibus rebus disputent. Tales enimvero non solum fuerunt philosophi, et alii artium inventores; verum nostrates etiam, qui, quantumvis inopes et egentes, aliis prudentiam et disciplinam tradiderunt. Et vero cum ingenium non fortunae aut facultatibus detur, sed a natura nobis insitum sit, quilibet cujusvis sexus et conditionis homo, divina investigare, et de iis sententiam ferre potest.
 
 
-[0374D] {#pl.3.0374d}
+[374D] {#pl.3.374d}
 Fatetur quidem hominem debere se ipsum nosse, ac quis, unde, quare, a quo, et ex quibus elementis factus sit: sed plane penitusque negat hanc cognitionem ab eo posse comparari, quin rerum universitatem, et Deum ipsum antea cognoscat. Nullus etenim, nisi mente omnino captus, totius mundi ornatum advertere potest, quin persuasum confestim habeat, eum non fortuito atomorum concursu, sed a Deo conditum fuisse, atque ab eo regi et administrari. Quod quidem ille confirmat ac stabilit ex coeli, solis, lunae, siderumque motibus ac utilitate, ex mensium circulo, tenebrarum lucisque vicissitudine, ex miro temporum ordine, ex stabili varietate frugum, maris finibus, innata animantibus ad sui defensionem multiformi armatura, hominis forma ac figura, et generandi nascendique ratione. Nam haec omnia sine omnipotentis Dei providentia fieri non possunt. Non universo autem tantum mundo, sed singulis ejus partibus Deus consulit. Quis enim dubitat ejus imperio Britanniam maris tepore, Aegyptum Nilo, Euphrate Mesopotamiam, Orientem Indo flumine foecundari? Denique sicut domui praeclaro ornatu dispositae aliquem, sic toti mundo hunc Dominum praeesse cernimus.
 
 
-[0375B] {#pl.3.0375b}
+[375B] {#pl.3.375b}
 Porro autem ipsum unicum esse Deum probat Octavius terrenorum exemplo imperiorum, scilicet Persarum, Thebanorum, Romanorum, ubi, inquit, nullus neque frater fratrem, neque socer generum regni consortem pati umquam potuit. Quid vero, quod sicuti apibus, gregibus, et armentis unus est tantummodo rex aut dux, ita unus est Deus, qui principio et fine carens, omnia moderatur?
 Quamvis autem ille infinitus et immensus, sibique soli, quantus est, cognitus, a nobis nec videri, nec nominari queat; eum tamen, si nominum terrestrium tollas additamenta, perspicue cognosces. Et sane unanimem esse omnium de illo consensum inde Octavius arguit, quod vulgus, manus ad coelum tendendo, ipsum invocat. Praeterea poetae illum divum hominumque patrem, et Virgilius omnium rerum creatorem, mentem, et spiritum appellavere. Quin etiam ipsimet, uti ille singillatim ostendit, praestantiores philosophi, Thales, Anaximenes, Diogenes Apolloniates, Anaxagoras, Pythagoras, Xenophanes, Antisthenes, Speusippus, Democritus, Straton, Aristoteles, Heraclides, Theophrastus, Zenon, Chrysippus, Cleanthes, Diogenes Babylonius, Xenophon, Aristo et Plato, quamvis a nobis verbis et sermone discrepent, in nostram nihilominus de illo ipsomet Deo unico alii obscurius, alii planius iverunt sententiam.
 
 
-[0375D] {#pl.3.0375d}
+[375D] {#pl.3.375d}
 Ex his ita disputatis Octavius falsitatis evidenter arguit venditatas a majoribus nostris, tamquam miracula, ridiculas de Scylla, Chimaera, Hydra, Centauris, aliisque aniles fabulas, et absurdas traditiones. Nec minus evidenter ostendit insulsum impiumque semper fuisse deorum cultum. Antiquissimi enimvero homines primum sane suos reges, duces inclytos, pudicas et sexu suo fortiores reginas, artiumque inventores, ob praeclara illorum facta, vel accepta ab eis beneficia non secus ac deos venerati sunt. Et hoc quidem ab Octavio probatur Euhemeri, Prodici, Persei et Alexandri Magni testimonio a quibus deorum patria, dies natales, sepulchra, vel beneficia, et sacerdotum secreta recensentur. Negare igitur haec non poterant ethnici, sicuti nec sistrum, inquit, Isidis, ac Serapidis seu Osiridis tumulum, sacraque mysteria nihil aliud prodere, quam miserorum deorum tristes exitus, fata et funera. Quis etiam non videat Eleusinia Cereris, aliaque Jovis et Cybeles sacra non minus absurda esse quam probrosa?
 
 
-[0376A] {#pl.3.0376a}
+[376A] {#pl.3.376a}
 Quantas insuper de deorum suorum forma ac figura ineptias putidasque nugas ethnici venditant! Claudum quippe fingunt Vulcanum, Apollinem imberbem, Aesculapium filium ejus barbatum, glaucis Neptunum oculis, Minervam caesiis, bubulis Junenem, Mercurium pedibus alatis, ungulatis Pana, Saturnum compeditis, duplici fronte Janum, Dianam alte succinctam, Ephesiam multis mammis, trino capite et multis manibus Triviam, Jovem tot formae monstris horridum, quot appellatum nominibus, Erigonen laqueo suspensam, Castores alternis diebus viventes ac morientes, ictum flumine Aesculapium, et Herculem Oeteis crematum ignibus.
 
 
-[0376B] {#pl.3.0376b}
+[376B] {#pl.3.376b}
 Has porro fabulas ab impiis hominibus primum traditas, alii deinceps celebrarunt, ac poetae potissimum, qui haud parum veritati sua nocuerunt auctoritate. Quamobrem Plato civitate non immerito ejecit Homerum, qui impudente ludibrio cecinit sauciatam Venerem, Martem non sine vulneribus fugatum, Jovem a Briareo liberatum, Sarpedonis casum cruentis imbribus flentem, ac loro illectum Veneris; Herculem stercora egerentem, Neptunum sine ulla mercede instituentem Laomedontis muros, Apollinem pascentem Admeti pecus, Vulcanum Jovis in Creta nati fulmina fabricantem, Martis Venerisque adulterium, et raptum ab eodem Jove Ganymedem. At ridiculis illis obscenisque commentis ingenia puerorum corrumpuntur, ac tandem in iis turpiter nequiterque consenescunt.
 
 
-[0376C] {#pl.3.0376c}
+[376C] {#pl.3.376c}
 A Diodoro nihilominus Siculo, Thallo, et Nepote, quos citat Octavius, omnes discere facillime potuerant horum principem fuisse Saturnum; qui quidem metu filii e Creta aufugiens, atque in Italia a Jano susceptus, plurima rudes homines docuit, atque imposito variis locis suo nomine, se ipsum probavit esse hominem. Jupiter vero, qui in Creta, unde eum expulerat, regnavit, in hac insula mortuus est, ubi sepulchrum ejus ostenditur. Praeterea Romulus post mortem suam, pejerante Proculo, Juba Mauris volentibus, aliique etiam quamvis inviti et reluctantes, dii renuntiati sunt. Atqui verus Deus nec nasci, nec mori potest.
 
 
-[0376D] {#pl.3.0376d}
+[376D] {#pl.3.376d}
 Deorum deinde imagines et simulacra Octavius exagitat, palamque facit ea vel ex vili sordidaque, vel pretiosa materia, manibus et arte fabrorum quoquo modo conficta, ab avibus aliisque animalibus saepe saepius coinquinata, impie coli ab ethnicis, ac precibus frustra et inutiliter fatigari. Brevi insuper inductione demonstrat quantum in celebrandis quorumdam deorum mysteriis ridiculi, obsceni, crudelesque ritus observarentur.
 
 
-[0377A] {#pl.3.0377a}
+[377A] {#pl.3.377a}
 Tum dehinc ostendit ab Caecilio perperam jactitari Romanos, hujusmodi superstitionibus rite observatis, totius orbis potiri imperio. Etenim parricidio regnum illud inchoatum, sceleribus, impietate, et sacrilegiis accrevit. Quid vero, quod vernaculi dii, Romulus, Picus, Tiberinus, Consus, Pilumnus, Picumnus, Cloacina, Pavor, Pallor, Febris, Morbus, Acca Laurentia, et Flora nullam iisdem Romanis opem ferre potuerunt? Multo autem minus aliarum gentium dii, quos illi non coluere, nisi bello prius victos, ac post actum de ipsis triumphum. Denique nullus ignorat, Assyrios, Medos, Persas, Graecos, Aegyptios, regnasse ante quaslibet, caeterisque omnibus deteriores Romanorum superstitiones.
 
 
-[0377B] {#pl.3.0377b}
+[377B] {#pl.3.377b}
 Ex avium porro auspiciis atque auguriis vibratum leviter a Caecilio telum, contra ipsum Octavius Reguli, Mancini, Pauli, Caesarisque exempla retundit. Similibus etiam ille Amphiarai, Tiresiae et Apollinis Pythii exemplis demonstrat non magis validam esse petitam ex oraculis argumentationem. Sed quia urgere aliquis poterat, quaedam saltem vera fuisse oracula, idcirco Octavius rem altius, et a prima sua origine repetendam esse censuit. Dicit itaque quosdam esse impuros spiritus, qui cupiditate et vitiis, substantiae suae simplicitatem amiserunt. Neque id negare poterant ethnici. Nam hos poetae daemonas vocant, notique erant Magis ac Socrati, qui unum ex illis custodem et consiliarium habuit. Qui vero illi sint, Holstanes et Plato edisserunt. Atqui Magi aliique horum perditorum angelorum, qui homines secum perdere conantur, afflatu et inspiratione varias praestigias edunt.
 
 
-[0377C] {#pl.3.0377c}
+[377C] {#pl.3.377c}
 Ipsi vero illi daemones sub statuis et imaginibus delitescunt, commorantur in fanis, vel in hominum corpora irrepunt, naturalem quarumdam rerum ordinem perturbant, oracula falsis involuta responsis fundunt, aliaque extraordinaria, sicuti ea, quae de Jove, Castoribus, et Claudia Caecilius recensuerat, sic efficiunt, ut ethnicis videantur vera patravisse miracula. Verumtamen tunc fateri coguntur haec non a Deo, sed a se ipsis facta fuisse, cum a Christianis per Deum verum adjurati, et sacris exorcismis ab obsessis corporibus fugantur. Quamobrem Christianos de proximo fugitant, tantumque gentilium in eos concitant odium, ut illos non solum prius odisse, quam nosse incipiant, sed nefanda etiam illis inferant crimina, quae a nemine probari hactenus potuerunt. Et certe Octavius plane testificatur se id sua experientia didicisse, cum ipse adhuc ethnicus, ejusque socii, Christianos variis tormentis, non tam ad fictitia ea crimina confitenda, quam ad ejurandam Christi fidem compellere nitebantur.
 
 
-[0377D] {#pl.3.0377d}
+[377D] {#pl.3.377d}
 Ibi autem ille invictissime demonstrat Christianos sacrilegii, incestus, stupri, parricidii tam falso insimulari, quam certum verumque erat eadem prorsus crimina, aut his omnino similia, atque etiam majora ab ipsismet ethnicis reapse committi. Ac primo quidem qui caput, inquit, asini a Christianis adorari praepostere clamitabant, hi cum Epona et Iside consecrabant asinos, capita boum ac vervecum venerabantur, deosque dedicabant vel caprina humanaque forma, vel bovino caninoque vultu repraesentatos. Ad haec autem ipsi Romani bovem Apim, aliique animalia, serpentes, aves, belluas, pisces colebant, sicuti Aegyptii, qui non magis Isidem et Serapidem quam acrimonias ceparum et ventris crepitus verebantur.
 
 
-[0378A] {#pl.3.0378a}
+[378A] {#pl.3.378a}
 Quod subinde objecit Caecilius a Christianis coli sacerdotis genitalia, illud tam falsum esse Octavius asseverat, quam certum est ethnicos obscenissimis constuprari turpitudinibus, quas nobis nec nominare, nec audire fas umquam fuit.
 
 
-[0378B] {#pl.3.0378b}
+[378B] {#pl.3.378b}
 Nec magis verum erat hominem cruci propter crimina sua affixum a nobis coli. Nam eum non modo innocentem, sed Deum esse merito credimus. Contra vero Aegyptii homini a se electo mactant victimas, et sacrificia faciunt. Alii autem regum in Deos a se adscriptorum invocant numina, ad imagines supplicant, atque eorum implorant genios.
 Cruces autem, pergit Octavius, nec colimus, nec optamus. Sed ethnici eas fortasse tanquam deorum suorum partes venerantur. Crucis etenim figura in ipsorum, quae colunt, signis, cantabris, vexillis, et trophaeis, ac pluribus aliis, quas ille commemorat, naturalibus rebus conspicitur.
 Impudentissimam quoque esse ait de potato a Christianis infantis a se occisi sanguine calumniam. Ethnici vero, uti ille arguit, et pueros recens natos crudeliter exponunt, et priusquam nascantur, crudelissimo necant abortu. Saturnus autem dicitur filios vorasse, et infantes a quibusdam Africae incolis, sicut a Tauris et Busiride Aegyptio hospites, a Gallis et Romanis homines, immolantur; et Jupiter ipse hac quoque, horrenda dictu, colitur victima. Quid plura? Sanguine humano conjuravit Catilina, litatur Bellonae, et comitialis morbus sanatur. Denique athletae belluas hominum cruore et membris adhuc saginatas devorant. At Christianis homicidium vel audire, vel cernere non licet, et animalium sanguine interdictum.
 
 
-[0378C] {#pl.3.0378c}
+[378C] {#pl.3.378c}
 Ab omni etiam verisimilitudine tam alienum est, quod Christianis objicitur, pollutum incesto convivium, quam constat incesti reos reipsa esse gentiles. Persae enimvero cum matribus, Aegyptii et Athenienses cum sororibus miscentur. Poetae autem varia et exsecranda deorum canunt adulteria, quorum etiam plerique gentiles conscii erant. Christiani vero unius matrimonii vinculo illigati, extra illud semper casti, aut in virginitate perseverantes, pudica, sobria, et gravi hilaritate temperata convivia agebant.
 
 
-[0378D] {#pl.3.0378d}
+[378D] {#pl.3.378d}
 Quamvis autem purpuras et honores recusent, non sunt tamen ex ultima plebis faece orti, nec factiosi, nec in angulis garruli. De probata etenim eorum vita haud incertum testimonium erat saepius repetita de crescente quotidie ipsorum numero querimonia. Et certe non corporis, sed innocentiae signo sese invicem agnoscunt, quantumque sese mutuo amant, ac jure merito se fratrum nomine compellant, tantum ethnici, sibi invicem ignoti, mutuis odiis in seipsos crudelius saeviunt.
 
 
-[0379A] {#pl.3.0379a}
+[379A] {#pl.3.379a}
 Neque dici potest eosdem Christianos occultare quod colunt, quoniam nulla delubra, nullasque aras habent. Persuasum siquidem ipsis erat non posse Deum ullo templo circumscribi, aut fingi illius simulacrum, ac nullam pura et sincera hominis conscientia hostiam ipsi esse gratiorem et acceptiorem.
 Hunc porro Deum tametsi oculis nostris, quemadmodum ventos, solem, nostramque animam non videamus, ex ejus nihilominus operibus evidenter cognoscimus. Ubique autem praesens omnia videt, etiam secretiores mentis nostrae cogitationes, ac prope cum illo, et in ejus vivimus sinu. Quod si tamen Deus Judaeis nihil profuisse dicatur, certe Judaicorum annalium scriptores testes utique erant locupletissimi, illos prius Deum deseruisse, quam ab ipso fuisse desertos.
 
 
-[0379B] {#pl.3.0379b}
+[379B] {#pl.3.379b}
 Caeterum cum omnia quae initium, eadem et finem habeant, nihil mirum si mundus hic igne tandem consumendus sit. Et certe Octavius ostendit hanc de illo mundi incendio fuisse Stoicorum, Epicureorum, et Platonis opinionem. At hic, sicuti Pythagoras, dimidiatam tantum mortui hominis ad vitam revocationem agnovit. Constat tamen Deum posse hominem, quem ex nihilo finxit, ex morte excitare ad vitam. Quibusdam vero exemplis probat Octavius futuram esse hanc resurrectionem corporum, quae Christiani antiquo et meliori more sepeliebant. Nec longe absimili modo ille ostendit justos piosque homines post hanc vitam aeterna felicitate, injustos vero poenis sempiternis afficiendos. Tum deinde luculenter demonstrat multo sanctiores esse mores Christianorum, quam Gentilium. Nec minus perspicue docet fatum nihil aliud esse, quam quod fatus est Deus, qui pro singulorum meritis fata determinat. Ibi autem se de fato fusius aliquando disputaturum pollicetur.
 
 
-[0379C] {#pl.3.0379c}
+[379C] {#pl.3.379c}
 Manifestissimum post haec facit exprobratam Christianis pauperiem non infamiam esse, sed gloriam, quemadmodum adversos eorum casus, ac quantumlibet horrendos, ipsis iniquissime pro Christi confessione inflictos cruciatus, ac mortem ipsam, non poenas esse, sed virtutis probationes, ac triumphos, dignaque Deo spectacula. Quod quidem Octavius luculenter ostendit facta fortissimorum quorumdam ethnicorum cum martyribus nostris comparatione. Si qui vero Deum nescientes, divitiis et honoribus affluant, vel ad summum dignitatum atque imperii evehantur culmen, hos ille asserit victimas esse ad supplicium saginatas et coronatas, qui profecte, quo lapsu graviore ruant, altius tolluntur. Nulla enim absque Dei cognitione potest esse solida felicitas.
 
 
-[0379D] {#pl.3.0379d}
+[379D] {#pl.3.379d}
 Spectaculis porro et pompis Christianos ideo non interesse declarat, quia ea non minus impia, quam crudelia esse, certo certius moverant. Ab idolothytis quoque iidem abstinent, ne quis eos existimet aut cedere daemoniis, aut religionis suae pudere. Non omnem vero florum colorem odoremque aspernantur. Sparsis enim, solutis ac mollibus uti solent, ac sertis colla complecti: sed mortui caput coronare superfluum et inutile censent. Eadem etiam tranquillitate, qua vivunt, sepeliunt mortuos, coronam aeternae felicitatis certissima spe exspectantes. Quamobrem quantumvis Socrates, Arcesilas, Carneades, Pyrrho, Academici et Simonides nihil se certo scire asseverent; Christiani tamen eam, quam frustra illi quaesierant, veritatem se invenisse haud immerito gloriantur. Vera igitur eorum religio, rejectis gentilium superstitionibus, ab omnibus suscipienda est.
 
 
-[0380A] {#pl.3.0380a}
+[380A] {#pl.3.380a}
 Haec porro cum Octavius perorasset, ac Minucius in illius admirationem raptus conticeret, Caecilius exclamavit se ab Octavio victum, nunc erroris sui esse vietorem, ac christianam religionem jam tum profiteri. Postremo dilata in crastinum diem clariori mysteriorum nostrorum explicatione, omnes laeti hilaresque domum reversi sunt.
 
 ### ARTICULUS II. Utrum Minucius Felix sit hujus libri auctor, et quis ille fuerit.
 
 
-[0380B] {#pl.3.0380b}
+[380B] {#pl.3.380b}
 ARTICULUS II. Utrum Minucius Felix sit hujus libri auctor, et quis ille fuerit.
 Minucium Felicem hujus libri, sive dialogi, auctorem esse tam invicta scriptorum omni fide majorum auctoritate probatur, ut nullus ea de re dubitandi locus ulli superesse possit. Firmianus siquidem Lactantius, qui Diocletiano imperante, sicuti notat Hieronymus (Hieronym. Catalog. Script. § 80) , nec longo post Minucium tempore floruit, haec de illo habet verba (Lactant. lib. I de vera Relig. cap. 11) : « Minucius Felix in eo libro, qui Octavius inscribitur, sic argumentatus est: Saturnum, cum fugatus esset a filio, in Italiamque venisset, etc. » Quae quidem in hoc Minucii libro revera legimus. Post haec vero idem Lactantius: « Ex his, inquit, qui mihi noti sunt, Minucius Felix non ignobilis inter causidicos loci fuit. Hujus liber, cui Octavius titulus est, declarat quam idoneus veritatis assertor esse potuisset, si se totum ad id studium contulisset (Lactant. lib. V de Justitia cap. 1) . »
 
 
-[0380C] {#pl.3.0380c}
+[380C] {#pl.3.380c}
 Hieronymus vero in suo de Viris Illustribus seu Ecclesiasticis Scriptoribus Catalogo: « Minucius Felix, inquit, Romae insignis causidicus, scripsit dialogum Christiani et ethnici disputantium (antiquissimus S. Germani a Pratis codex ms. disputantis ), qui Octavius inscribitur . . . Meminit hujus Minucii et Lactantius in libris suis » (Hieronym. de Scriptor. Eccles. cap. 58) , in his scilicet, qui a nobis, uti vides, citati sunt. Ad Magnum vero, haec adhuc de illo scripsit (Idem, Epist. ad Magn) : « Minucius Felix, causidicus Romani fori, in libro, cui titulus Octavius est, et in altero contra Mathematicos, si tamen inscriptio non mentitur auctorem, quid gentilium scripturarum dimisit intactum? » Ad Heliodorum quoque haec de Nepotiano scribit (Idem, Epist. ad Heliodor.) : « Illud aiebat Tertulliani . . . Sic Minucius Felix, ita Victorinus, in hunc modum est locutus Arnobius. » Denique in Apologia adversus Jovinianum (Idem, Epist. 30, ad Pammach, seu Apolog. Adv. Jovin.) : « Taceo, inquit, de latinis Scriptoribus Tertulliano, Cypriano, Minucio, Victorino, Lactantio, Hilario. »
 
 
-[0381A] {#pl.3.0381a}
+[381A] {#pl.3.381a}
 Longum sane et inutile foret omnia recentiorum scriptorum de hujus libri auctore proferre testimonia. Satis enim constat eum Minucio nostro ab omnibus, nomine reclamante, attribui, ac jure plane merito vindicari.
 Ei autem, qui ab aliquibus Minucius littera c, in t mutata, nuncupatur, Marci agnomen erat. Octavius siquidem his eum verbis compellavit: « Non boni viri est, Marce frater, hominem, etc. » Caecilius vero: « Quamquam tibi, Marce frater, etc. »
 
 
-[0381B] {#pl.3.0381b}
+[381B] {#pl.3.381b}
 Quam nota autem omnibus, et nobilis fuit consularis apud Romanos Minuciorum familia tam cuilibet hactenus incompertum utrum ex ea, aut qua ex alia suam Minucius noster originem duxerit. Neque ulli magis exploratum quae fuerit illius patria. Quidam tamen eum ex hujus, de quo agimus, stylo in Africa natum suspicantur. Sed hi nec probant, nec probare possunt aliquid durioris Africani sermonis in eo deprehendi. Numquid potiori jure dici posset Caecilium et Octavium, tanto amoris vinculo Minucio devinctos, revera Africanos fuisse, ejusque populares? At sane id, sicut paulo post videbimus, neque ita certum est, neque ex illorum quantavis amicitiae necessitudine potest ullo absque dubio colligi.
 
 
-[0381C] {#pl.3.0381c}
+[381C] {#pl.3.381c}
 Neminem vero fore putamus, qui negabit Minucium Romae, quae tunc caeterarum totius mundi urbium caput erat, diu mansisse, ubi causidici munere fungebatur. Citati quippe a nobis Lactantius atque Hieronymus illud palam aperteque asseverant. Ipsemet vero Minucius hujus libri initio scribit Octavium ad se Romam venisse, atque una cum eo et altero comite paulo post Ostiam petivisse: « Cum ad vindemiam, inquit, feriae judiciariam curam relaxaverant, » id est, cum a forensi labore, quo per totum annum occupabatur, vindemiarum tempore vacaret. Nonne etiam Octavius de se ipso, et de Minucio, vel potius Minucii tantum nomine dixit: « Nos tamen sacrilegos aliquos, et incestos, parricidas etiam defendendos et tuendos suscipiebamus; hos vero, » scilicet Christianos, « nec audiendos in totum putabamus. » Ex quibus liquet illum, cum ethnicus adhuc esset, causidici obiise munus.
 
 
-[0381D] {#pl.3.0381d}
+[381D] {#pl.3.381d}
 Nobis autem ipsemet testis est se ab ineunte aetate, et usque ad eam jam satis adultam, omnibus obligatum fuisse gentilium superstitionibus, ac nuntio tandem eis misso, christianam fidem amplexatum. De se siquidem, ac de Octavio haec scriptis tradidit: « Solus in amoribus conscius ipse, socius in erroribus; et cum discussa caligine de tenebrarum profundo in lucem sapientiae et veritatis emergerem, non respuit comitem, sed quod gloriosius est, praecucurrit. » Caelius vero ab ipso orationis suae exordio, ita eum alloquitur: « Quam tibi, Marce frater, de quo cum maxime quaerimus, » id est, de ethnicae et christianae religionis veritate, « non sit ambiguum; ut pote cum diligenter in utroque vivendi genere versatus, repudiaris alterum, alterum comprobaris. » Quin etiam Octavius non tam de ipso fortasse, quemadmodum diximus, quam de Minucio Felice hunc rursus loquitur in modum: « Quam autem iniquum sit de incognitis, » scilicet Christianis, « et inexploratis judicare, quod facitis, nobis ipsis poenitentibus credite. Et nos enim idem fuimus, et eadem vobiscum quondam adhuc caeci et hebetes sentiebamus, quasi Christiani monstra colerent, infantes vorarent, convivia incesta miscerent. Nec intelligebamus ab his fabulas istas semper ventilari, et numquam vel investigari, vel probari . . . hos nec audiendos in totum putabamus. Nonnumquam etiam miserantes eorum crudelius saeviebamus, ut torqueremus confitentes ad negandum, videlicet, ne perirent, exserentes in his perversam quaestionem, non quae verum erueret, sed quae mendacium cogeret. Et si quis infirmior, malo pressus et victus, Christianum se negasset, favebamus ei, quasi ejerato nomine, jam omnia facta sua illa negatione purgaret. Agnoscitisne eadem nos sensisse et egisse, quae sentitis et geritis? »
 
 
-[0382B] {#pl.3.0382b}
+[382B] {#pl.3.382b}
 Sed a nobis fortasse aliquis insuper inquiret, utrum Minucius Felix post datum christianae fidei nomen, in causidici munere obeundo suam adhuc impenderit operam. Sed is, quaeso, animum ad ea advertat, quae paulo ante observabamus, illum cum Caecilio et Octavio Ostiam, ubi disputatio, quae hoc, quo de agimus, libro exhibetur, habita est: tunc venisse, quando, « Ad vindemiam feriae judiciariam ejus curam relaxaverant. » Atqui tum, uti ex citatis paulo ante Caecilii verbis ostendimus, Minucius christianam religionem profitebatur. Quapropter ubi Caecilius obvium Serapidis simulacrum adorasset, tum illico in Minucium sic Octavius invectus est: « Non boni viri est, Marce frater, hominem domi forisque lateri inhaerentem sic in hac imperitiae vulgaris caecitate deserere, ut tam luculento die in lapides eum patiaris impingere . . . cum scias hujus erroris non minorem ad te, quam ad ipsum infamiam redundare. » At ibi Octavius, uti vides, Minucium ideo arguit, quod christianam religionem tunc professus, in eo, quod ad Ostiense littus pergebat, itinere passus fuisset Serapidis simulacrum a Caecilio individuo suo comite adorari.
 
 
-[0382D] {#pl.3.0382d}
+[382D] {#pl.3.382d}
 Neque id ulli mirum videri debet. Tum enim Christiani nec sua munera, nec dignitates, aut alia officia cum ethnicorum religione deponere consueverant. Sed illi tunc, sicuti diximus, et fusius infra dicemus, per totum terrarum orbem dispersi, atque cum ethnicis permisti, solebant quaelibet munia et negotia, solo deorum cultu excepto, cum eis agere. Unde Tertullianus (Tertull. Apologet. cap. 37, pag. 33) : « Hesterni, inquiebat, sumus, et vestra omnia implevimus, urbes, insulas, castella, municipia, conciliabula, castra ipsa, tribus, decurias, palatium, senatum, forum, sola vobis reliquimus templa. » Et infra (Idem ibid. cap. 42) : « Itaque non sine foro, non sine macello, non sine balneis, tabernis, officinis, stabulis, nundinis vestris, caeterisque commerciis cohabitamus hoc saeculum. Navigamus et nos vobiscum, et vobiscum militamus, et rusticamur, et mercamur; proinde miscemus artes, operas nostras publicamus usui vestro. Quomodo infructuosi videamur negotiis vestris, cum quibus, et de quibus vivimus, non scio. Sed ceremonias tuas non frequento, etc. »
 
 
-[0383A] {#pl.3.0383a}
+[383A] {#pl.3.383a}
 Quam pie autem et sancte postea Minucius vixerit, his Eucherius Lugdunensis episcopus docet verbis ( Eucher. Lugdun. epist. ad Valerianum ): « Et quando clarissimos facundia Firmianum, Minucium, Cyprianum, Hilarium, Joannem, Ambrosium ex illo volumine numerositatis evolvam? Dixerant, credo; Quid hoc est? Surgunt indocti et coelum rapiunt: et nos cum doctrinis nostris ecce ubi in errore volutamur et sanguine. Dixerant istud; et idcirco ipsi postea vim intulerunt regno. »
 
 ### ARTICULUS III. Qui fuerint Caecilius, et Octavius, qui in hoc libro disputantes introducuntur.
 
 
-[0383B] {#pl.3.0383b}
+[383B] {#pl.3.383b}
 ARTICULUS III. Qui fuerint Caecilius, et Octavius, qui in hoc libro disputantes introducuntur.
 Cum hic liber nihil aliud, uti vidimus, contineat praeter Caecilii et Octavii de ethnica et christiana religione disputantium dialogum, a nobis haud dubie aliquis sciscitabitur quinam illi fuerint. Sed huic ingenue respondebimus nihil de iis certius, quam ex hoc libro posse proferri. Caecilius autem, qui causam orat ethnicorum, ibi alio nomine Natalis ab Octavio nuncupatur. « Nec dissimulabo, inquit, principio ita Natalis mei errantem, vagam, lubricam nutasse sententiam . . . . sed in Natali meo versutiam nolo, non credo, procul ab ejus simplicitate subtilis urbanitas. » Quibus ex verbis praeterea colligimus eum virum bonum, rectum, sincerum et simplicis veritatis amicum fuisse.
 
 
-[0383C] {#pl.3.0383c}
+[383C] {#pl.3.383c}
 Neque dubium ulli esse potest, quin ille primum quidem mancipatus fuerit gentilium religioni, quam bona fide, totisque ingenii viribus in hoc libro defendere connititur. Et vero ubi intellexit se per Minucii latus ab Octavio feriri, quia Serapidis simulacrum, more gentilium, uti dictum est, salutaverat, tanto dolore correptus est, ut in haec eruperit verba: « Jamdudum me Octavii nostri acriter angit et remordet oratio, qua in te invectus, objurgavit negligentiae, ut me dissimulanter gravius argueret inscientiae. » Denique ea fuit illius probitas et ingenuitas, isque animi candor, ut Octavii oratione attentissime audita, victum se statim utroque confessus, pristinos ejuraverit errores, ac christianam fidem amplexus sit.
 
 
-[0383D] {#pl.3.0383d}
+[383D] {#pl.3.383d}
 Eum vero patria Cirtensem, seu Cirta, nobilissimo Numidiae oppido oriundum, ex his quidam colligi posse putant illius verbis, quibus Frontonem Cirtensem oratorem suum appellat: « Id etiam Cirtensis nostri testatur oratio. » Quod quidem quia verum esse Octavius probe noverat, ipsi ita respondit: « Sic de isto et tuus Fronto, non ut affirmator testimonium fecit, sed convicium ut orator aspersit. » Verumtamen quoniam Caecilius Frontonem alia de causa suum dicere potuit, quanti hoc argumentum sit ponderis, aliorum esto judicium.
 
 
-[0384A] {#pl.3.0384a}
+[384A] {#pl.3.384a}
 Quidquid porro de illius patria statuatur, scimus sane ipsum Romae diu, atque in eadem, qua Minucius, habitasse domo. Ibi autem tanta inter utrumque intercesserat amicitiae necessitudo, ut Caecilius a Minucii latere numquam discederet. Octavius siquidem aperte declarat eum fuisse « hominem domi forisque lateri » Minucii Felicis « inhaerentem. » Quapropter cum Caecilius Serapidis adorasset effigiem, tunc continuo Octavius Minucium increpando dixit: « Scias hujus erroris non minorem ad te, quam ad ipsum infamiam redundare. »
 
 
-[0384B] {#pl.3.0384b}
+[384B] {#pl.3.384b}
 Caeterum ille philosophus, videtur et Academicorum, qui omnia dubia atque incerta, nihilque se scire asserebant, sectam secutus. Sua enim vero in oratione non alias, quam hujuscemodi academici viri partes agit, uti ab ipso non solum illius exordio, sed fine etiam manifestissime omnibus patet. Quid vero quod ipse eadem oratione probare nititur incertum omnino esse, nec sibi, nec ulli hactenus homini exploratum, utrum unus pluresve sint dii, atque idcirco satius esse in re tam dubia sequi acceptas a majoribus de iisdem diis eorumque cultu traditiones? Sed ubi veritatis lumen ei affulsit, tunc protinus repudiatis, ut vidimus, erroribus pristinis, Deum unum agnovit, crediditque, ac christianam religionem professus est.
 
 
-[0384C] {#pl.3.0384c}
+[384C] {#pl.3.384c}
 Quidam vero ex Lampridii scriptis confici posse putaverunt hunc Caecilium natione Afrum, rhetorem professione, ac Diadumeni, qui Macrini filius erat, fuisse praeceptorem. Sed haec opinio nulla prorsus, nec vero quidem simili ratione, immo nec ipso etiam nomine fundatur. Quibus enim Lampridii manuscriptos codices legere licuit, hi Diadumeni magistrum in illis omnibus, neque Caecilium, neque Caecilianum, sed Caelianum vocari asseverant. Quod vero alii quidam illum Natalem fuisse suspicantur, qui Severo imperante, Christum confessus, ad Theodotianos haereticos postea defecit, hi profecto mera ac prorsus debili conjectura, nominis scilicet sola similitudine nituntur.
 
 
-[0384D] {#pl.3.0384d}
+[384D] {#pl.3.384d}
 At vero itaque propius abesse creduntur, qui eum esse censent, qui in Africam reversus, et presbyter deinde creatus, Cyprianum Carthaginensem episcopum ad ipsam christianam religionem adduxit. De illo namque haec Pontius Diaconus in ejusdem Cypriani vita narrat ( Pont. Vita Cyprian. ): « Erat sane illi etiam de nobis contubernium viri justi et laudabilis memoriae Caecilii, et aetate tunc et honore presbyteri, qui eum ad agnitionem verae divinitatis a saeculari errore correxerat. Hunc toto honore atque omni observantia diligebat, obsequenti veneratione suscipiens, non jam ut amicum animae coaequalem, sed tamquam novae vitae parentem. » In tanti autem beneficii memoriam Cyprianus procul dubio cognomen Caecilii assumpsit. Quid enim, quaeso, aliud significant haec Hieronymi verba (Hieronym. de Script. Eccles. cap. 67) : « Exinde suadente presbytero Caecilio, a quo et cognomentum sortitus est, Christianus factus? » Caecilius vero vicissim tanto Cyprianum et amore et honore prosecutus est, ut, teste adhuc Pontio, conjugem suam et liberos illi moriens commendaverit. « Demulsus ejus obsequiis, ait Pontius ( Pont. Vit. Cypr. ), in tantum dilectionis immensae merito provocatus est, ut de saeculo excedens, accersitione jam proxima, commendaret illi conjugem ac liberos suos, et quem fecerat de sectae communione participem, postmodum faceret pietatis haeredem. » At hunc esse, de quo agimus, Caecilium inde haud inepte confirmari arbitrantur, quod eadem fuerit hujus et Cypriani aetas, atque eadem, uti apparet, patria, in quam Caecilius post datum Christi nomen redierat. Huc accedit, quod plura, de quibus nos inferius, hujusce libri fragmenta, totidem verbis transcripsit Cyprianus. Verum etiamsi hisce rationum momentis huic opinioni nihil repugnare probaveris; nemini tamen umquam persuadebis, aliquid prorsus certi et indubitati posse ex eis concludi.
 
 
-[0385B] {#pl.3.0385b}
+[385B] {#pl.3.385b}
 Octavius vero, qui et Januarius a Caecilio cognominatur, vir fuit, ut ait Minucius, eximius et sanctus, ipsique amicissimus. Et certe tanto uterque in se invicem amore flagrabat, « ut crederes unam, » inquit idem Minucius, « mentem in duobus fuisse divisam. » Uterque etiam, ut annotavimus, causarum fuerat patronus et ethnicus, et ambo simul, ejurato impio gentilium cultu, christianae religioni initiati sunt. Tunc autem Octavius Minucii fidelissimus, ita enim Minucius ipse loquitur, contubernalis erat, id est, Romae cum eo commorabatur. Inde postea rediit in patriam, matrimonioque ibi copulatus, plures liberos suscepit. Sed ii adhuc infantibus, et dimidiata verba tentantibus relictis, Romam negotii et visendi Minucii gratia iterum venit, ubi summo cum gaudio ab illo exceptus est. Pietatem vero sanctitatemque ejus satis patefaciunt mentis ardor et studium, quo in gentilium superstitiones raptus, Caecilium, atque etiam ipsum Minucium, ob adoratam ab illo, sicut vidimus, Serapidis effigiem tam acriter castigavit. Scimus quidem Cypriani tempore quosdam in Africa extitisse episcopos, quorum unus Natalis, alter vero Januarius appellatur. Sed eosdem illos esse, qui in hoc Minucii libro disputant, quicumque dixerint, hi nulla prorsus vel minima ratione fulti, pro libito divinabunt.
 
 
-[0385D] {#pl.3.0385d}
+[385D] {#pl.3.385d}
 Porro autem Minucius hujusce libri initio significare videtur Octavium ex hac vita migravisse, quando hunc illius cum Caecilio dialogum scriptis tradidit. Quam grata etenim sibi esset illius memoria, quantumque intimis suis sensibus ille inhaereret, ibi explicat, continuoque addit: « Nec immerito discedens vir eximius et sanctus, immensum sui desiderium nobis reliquit. » Verumtamen quia simplici verbo discedens utitur, nobis dictu non ita facile videtur, utrum illud de Octavii morte, vel de illius ab ipso et Roma discessu intelligendum sit. Neque tamen ignoramus haec priori significatu a doctis quibusdam viris explicari, haud dubie quoniam Minucius adjecit: « Immensum sui desiderium nobis reliquit. » At certe utrum de viro sibi conjunctissimo et amicissimo, quocum una ipsi erat mens et anima, quique longo terrarum intervallo jam a se separatus erat, dicere id ille non potuerit, tuum sit, lector erudite, judicium.
 
 
-[0386A] {#pl.3.0386a}
+[386A] {#pl.3.386a}
 Quoquo autem modo res se habeat, non desunt quidam, qui suspicantur Octavium et Caecilium fictos personatosque esse homines, qui a Minucio nostro in hoc libro disputantes introducuntur. Sed isti quoque nullam omnino conjecturae suae proferunt vel levissimam confirmationem. Nescii porro non sumus saepius a variis scriptoribus, ex quibus hanc auctor noster dialogi formam dubio procul mutuatus est, suis in libris simulatos hujusmodi viros induci. At hujus fictionis aut expressis plerumque verbis lectores ipsi suos admonent, aut id ex eorum sermone facile intelligitur. Contra vero in hoc auctoris nostri libro nihil quidquam occurrit, quo nec veros homines disputasse, nec ea omnia, quae narrantur, vera esse credamus. Caeterum quidquid ea de re dixeris, integra semper, et ejusdem ponderis erunt Minucii contra gentilium ritus, ac pro christianae religionis defensione argumenta.
 
 ### CAPUT II. DE HUJUS LIBRI AETATE, STYLO, TITULO, ARGUMENTO, DIVISIONIBUS, MANUSCRIPTIS CODICIBUS, ET EDITIONIBUS, DE VARIORUM IN EUM OBSERVATIONIBUS, DE CORRUPTIS LOCIS, ET QUID MINUCIUS EX ALIIS, ET ALIIS EX IPSO DELIBAVERINT.
 
 
-[0386B] {#pl.3.0386b}
+[386B] {#pl.3.386b}
 CAPUT II. DE HUJUS LIBRI AETATE, STYLO, TITULO, ARGUMENTO, DIVISIONIBUS, MANUSCRIPTIS CODICIBUS, ET EDITIONIBUS, DE VARIORUM IN EUM OBSERVATIONIBUS, DE CORRUPTIS LOCIS, ET QUID MINUCIUS EX ALIIS, ET ALIIS EX IPSO DELIBAVERINT.
 
 ### ARTICULUS PRIMUS. Quo tempore hic liber editus fuerit.
 
 
-[0386C] {#pl.3.0386c}
+[386C] {#pl.3.386c}
 ARTICULUS PRIMUS. Quo tempore hic liber editus fuerit.
 Quo tempore illud Caecilii et Octavii colloquium litteris Minucius mandaverit, in eamque, quam prae se fert, libri formam redegerit, res est inter doctissimos hujus aetatis scriptores controversa. Quidam enim hunc librum a Minucio circa annum Christi 160 scriptum fuisse opinantur. Sed hi nulla alia ducuntur ratione, quam quia in animum sibi induxerunt Frontonem Cirtensem oratorem, quem M. Aurelii imperatoris magistrum dicunt, hoc in libro citari. Sed incertum omnino est an Fronto a Minucio laudatus Aurelii revera fuerit praeceptor. Deinde quid prohibet, quominus Fronto, antea mortuus, ab auctore nostro postmodum citari potuerit? Denique Hieronymus in Catalogo Scriptorum Ecclesiasticorum (Hieronym. Catalog. § 53 et 584) Tertulliano, quem Severo et Caracalla imperantibus regnasse, sicut et alii, perhibet, longe antiquiorem quam Minucio locum assignat.
 
 
-[0386D] {#pl.3.0386d}
+[386D] {#pl.3.386d}
 Quidam e contrario opinati sunt Minucium posteriorem esse Cypriano, qui anno Christi 258 martyrio vitam finivit. Hieronymus enim, inquiunt, in sua adversus Jovinianum Apologia, sive ad Pammachium Epistola, Minucium nostrum post eumdem Cyprianum nominavit. Inde autem duo confici posse putant, ac primo quidem, ab ipso Minucio, ubi de Christianorum vexatione disputat, ibi excitatam a Decio Imperatore persecutionem indicari: secundo, Minucium hoc in libro plura ex Cypriani delibasse commentationibus.
 
 
-[0387A] {#pl.3.0387a}
+[387A] {#pl.3.387a}
 Verum tota haec argumentatio in sola nititur Hieronymi Apologia. Sed ibi ille varios Scriptores appellando, temporum non sequitur ordinem. Everso igitur hujus opinionis fundamento, ipsa quoque ruat necesse est. Neque etiam Minucius de persecutione Deciana, sed alia antiquiore loqui videtur. Cyprianus etiam sua a Minucio, potius quam Minucius ab eo haud dubie excerpsit.
 
 
-[0387B] {#pl.3.0387b}
+[387B] {#pl.3.387b}
 Quamobrem alii censent hunc Minucii nostri librum editum fuisse initio tertii Ecclesiae saeculi, cum post data a Severo imperatore edicta, gentiles in Christianos saeviebant. Nam Hieronymus in Catalogo Scriptorum Ecclesiasticorum (Idem, Catalog. Script. Eccles. § 58 et 59) , ubi ordinem temporum accuratius observat, Minucium nostrum posuit proxime ante Caium, ut in omnibus illius Catalogi editionibus, vel proxime post ipsum, ut in vetustissimo codice nostro Sangermanensi, Longobardicis litteris ante mille annos descripto. At in omnibus hujus libri sive editis sive ineditis codicibus Cyprianus longe post utrumque, videlicet post septem alios scriptores, collocatur. Nonne autem inde colligere licet Minucium et Caium fuisse coaetaneos, et Cypriano vetustiores? Atqui « Caius sub Zephyrino Romanae urbis episcopo » inquit idem Hieronymus, « id est, sub Antonino, Severi filio, disputationem adversum Proculum, Montani sectatorem valde insignem habuit. » Prius vero Eusebius semel et iterum dixerat hunc Caium vixisse sub Zephyrini pontificatu (Euseb. libr. II Histor. Eccles. cap. 25, et lib. VI, cap. 20) . At hic Romanae Ecclesiae ab anno 201 aut 202 praefuisse perhibetur. Severi autem filius, sive Caracalla, cujus Hieronymus mentionem facit, post Severum patrem suum ab anno 211 ad annum 217 imperavit. Nonne autem inde concludi potest Minucii nostri librum editum in lucem fuisse sub Caracallae imperio, et cum ethnici in Christianos adhuc grassabantur?
 
 
-[0387D] {#pl.3.0387d}
+[387D] {#pl.3.387d}
 Sed objiciunt eruditi viri Caecilium exprobravisse Octavio nulla tunc fuisse Christianis templa, nec id utique ab Octavio negatum. Atqui Origenes, inquiunt, in suis, quae Philippo regnante, hoc est, circa annum 244 composuisse fertur, in Matthaeum commentariis (Origen. Tract. in Matth. cap. 28) , testatum nobis fecit incensas fuisse Christianorum ecclesias. Antea ergo publicis in locis exstructae fuerant, sed non longum ante tempus, ac dumtaxat cum Alexander Severus, circa annum 222, Romanis imperabat. Nam is, teste Lampridio, « Christo templum facere voluit, eumque inter deos recipere, quod et Adrianus cogitasse fertur, qui templa in omnibus civitatibus sine simulacris jusserat fieri. » ( Lamprid. in Vita Alex. Sev. post med. ) Christiani igitur oblatam sibi Alexandro construendi ecclesias occasionem procul dubio non amiserunt. Sed cur, quaeso, datam sibi prius ab Adriano, uti ibidem narrat Lampridius, similem occasionem amisissent? Nutat igitur haec argumentatio, nihilque ex ea certi omnino confici potest.
 
 
-[0388A] {#pl.3.0388a}
+[388A] {#pl.3.388a}
 Urgent tamen Caecilium audacter asseruisse Christianos ex ultima faece plebis fuisse homines, summisque miseriis ac paupertate ubique oppressos. At hoc dici non potuit, nisi paulo ante imperium Alexandri Severi, cujus palatium Christianis repletum erat, qui vitam procul dubio in summis miseriis ac paupertate non agebant.
 
 
-[0388B] {#pl.3.0388b}
+[388B] {#pl.3.388b}
 Sed hujus argumentationis non majus profecto est pondus et robur. Jam enim audivimus Tertullianum dicentem urbes, castella, forum, senatum, palatium oppleta fuisse Christianis, qui gentilibus nihil aliud, quam falsorum deorum templa reliquerant. Quis autem diffitebitur hos, sicut ethnicos, non omnes sortis infimae, sed cujuslibet fuisse conditionis?
 Quid vero, quod ipsemet Minucius noster post christianae religionis professionem non minoris, quam antea conditionis fuit: sed insignis erat, uti supra a nobis observatum, causarum patronus? Quamvis autem Caecilius, et alii etiam, ut inferius explicabimus, dixerint plures ex Christianis pauperes egenosque fuisse, non negant tamen non paucos ex illis abundasse magnis divitiis ac facultatibus. Quamobrem Octavius Caecilio, Christianorum paupertatem, ignobilitatem, et humilitatem exprobranti, respondet: « Non de ultima statim plebe consistimus, si honores vestros et purpuras, » quando scilicet christianae sanctitati repugnabant, recusamus.
 
 
-[0388C] {#pl.3.0388c}
+[388C] {#pl.3.388c}
 Quid ergo, inquiet aliquis, nihilne certi de hujus libri aetate definiri potest? Respondebimus Minucium haud obscure inficiari publicas, cum haec scriberet, a Christianis aedificatas ecclesias, aut ut ipse loquitur, ulla fuisse templa publica, in quae palam convenire potuerint. At inde non inepte colligitur hunc librum prius editum fuisse, quam Romanorum imperio potiretur Alexander Severus, cujus palatium, sicuti diximus, plenum erat Christianis, quorum Deo ipse templum construere decreverat. Quo autem potissimum tempore liber ille divulgatus sit, non aliunde certius, sicuti opinamur, colligi potest quam ex citato Hieronymi de Scriptoribus Ecclesiasticis Catalogo. Quamvis enim probaretur non omnes omnino memoratos ab eo scriptores ibi servato ad amussim tempore recenseri; plures nihilominus a Tertulliano ad Minucium nostrum, et ab eodem Minucio ad Cyprianum enumerantur, quam ut inde concludi haud absurde non possit hunc librum a Minucio editum esse, post Tertulliani et ante Cypriani eodem de argumento lucubrationes (Hieronym. Catalog. Script. Eccles. § 53, pag. 115; § 58, pag. 117, et § 67, pag. 119) . Atqui Tertullianus Apologeticum suum, de quo infra disputandum, in lucem protulit circa annum 200; Cyprianus vero suum ad Demetrianum circa annum 257 scripsisse perhibetur. Medio igitur intra hos annos intervallo Minucius librum hunc publici juris fecisse dicendus est. Deinde vero si ille revera, sicut paulo ante dicebamus, asserat nullas tunc fuisse publicas Christianorum ecclesias, inde adhuc conficietur hunc librum in vulgus prodiisse ante annum 220, quo Alexander Severus ad imperium evectus est. At haec porro omnia si secum componantur, nonne probabilius dici potest hunc librum a Minucio editum esse circa annum Christi 217, quo Caracalla occisus fuit vel cum regnaret Heliogabalus, ac per varias Romani imperii tempestates Christiani ab ethnicis impune divexarentur. Nos tamen peritiori non invidemus qui meliora suggesserit.
 
 ### ARTICULUS II. Cujus verbis, quove stylo hic liber compositus sit, quis ejus titulus, quis Minucii Felicis in eo scopus, et utrum ille Christianorum causam plene perfecteque peroraverit.
 
 
-[0389B] {#pl.3.0389b}
+[389B] {#pl.3.389b}
 ARTICULUS II. Cujus verbis, quove stylo hic liber compositus sit, quis ejus titulus, quis Minucii Felicis in eo scopus, et utrum ille Christianorum causam plene perfecteque peroraverit.
 Etsi Minucius Felix apertissime declaret editum a se fuisse hunc librum ex instituta, quemadmodum superius dictum est, inter Caecilium et Octavium disputatione; nemini tamen dubium esse debet, quin eum non tam illorum, quam suis verbis composuerit. Quae enim ab illis pronuntiata sunt, eo difficilius potuit memoriter retinere, quod non statim, sed elapso quodam tempore, et post Octavii a se discessum in hanc, quam videmus, libri formam se redegisse testificetur. Praeterea idem plane est totius hujus libri stylus. Quis autem facile patietur sibi persuaderi Caecilium et Octavium. ex tempore disputantes, eodem prorsus modo esse locutos? Ad haec vero idem quoque est in praefatione huic disputationi, ab ipsomet Minucio praeposita, ac toto in libro modus loquendi, eademque dicendi ratio. Sed illum a Minucio confectum ii longe facilius concedent, qui Caecilium et Octavium personatos homines fuisse arbitrantur.
 
 
-[0389C] {#pl.3.0389c}
+[389C] {#pl.3.389c}
 Omnes porro magno plane consensu, unaque voce fatentur, Minucii in hoc Dialogo dicendi genus esse grave, argutum, elegans, politum, acre, vehemens, pressum, concisum, praeclaris gravibusque sententiis passim ubique repletum. In eo etiam elegantes quaedam, concinnae, et ipsa sua brevitate gratissimae descriptiones occurrunt, atque ea in primis, cunctorum ore celebrata, qua puerorum sese testarum in mare jaculationibus oblectantium ludus describitur.
 
 
-[0389D] {#pl.3.0389d}
+[389D] {#pl.3.389d}
 Nemo est etiam, qui non videat hunc librum duas distinctum esse in partes, quarum prima Caecilii pro ethnicis, et secunda Octavii pro Christianis orationem complectitur. Verum omnia in eo continenter, et ulla absque sermonis distinctione, cum in codice manuscripto, tum in editis scripta semper fuerunt. In ultima siquidem tantum illius editione quaedam textus in capita dividendi notae seu numeri in marginibus apposita sunt. Sed hae divisiones saepius satis accuratae non videntur. In majus autem legentium commodum totus liber in varia capita potest facile distingui.
 
 
-[0390A] {#pl.3.0390a}
+[390A] {#pl.3.390a}
 Verus autem et genuinus hujus libri titulus est Octavius, quem illi ab ipsomet Minucio impositum citati a nobis locupletissimi testes Lactantius et Hieronymus apertissime pronuntiant. Eum autem Minucius ita inscribendo, Platonem. Ciceronemque, et alios imitatus est, qui ejuscemodi libris, in dialogi formam compositis, illius nomen praefixerunt, qui praecipuas in eis agit partes. Talis autem in hoc libro Octavius repraesentatur, qui de suo adversario, nimirum Caecilio, triumphavit, eoque tandem illum adegit, ut quam impugnabat christianam religionem, veram esse agnosceret, illamque confestim amplexaretur.
 
 
-[0390B] {#pl.3.0390b}
+[390B] {#pl.3.390b}
 Non alius porro Minucii toto hoc in libro scopus, finisque fuit, quam ut falsitatem ethnicae religionis, et christianae veritatem demonstraret. Sed quia haec demonstratio variis argumentis, diversisque modis fieri potest, Minucius in se dumtaxat probandum suscepit falsos commentitiosque esse gentilium deos, impios omnino et absurdos illorum cultus, unum tantummodo esse Deum, ubique praesentem, et omnibus ac singulis providentem; sanctos, illibatosque Christianorum mores et conventus, ethnicos eorum criminum reos esse, quorum falso accusabant Christianos, quosque contra jus omne et fas propter suum solum nomen quolibet dirissimo suppliciorum genere excarnificabant et trucidabant. Quae quidem ab eo vel argumentis, ut aiunt, ad hominem, hoc est, ethnicorum ipsorummet scriptorum testimonio, vel aliis ab ipsa naturali ratione et aequitate petitis, invictissime probantur.
 
 
-[0390C] {#pl.3.0390c}
+[390C] {#pl.3.390c}
 At si res ita se habeat, qua, inquiet aliquis, ratione Lactantius Minucium nostrum ex his christianae religionis defensoribus unum esse dicit, qui « defensioni ejus non suffecerunt? » (Lactant. lib. V Divin. Instit. cap. 1) . Cur etiam haud dubitanter asseverat hoc illius opere declarari « quam idoneus veritatis assertor fuisset, si se totum ad id studium contulisset? » Nonne his verbis satis aperte significat hoc argumentum a Minucio, aut levissime, aut animi dumtaxat relaxandi recreandique gratia pertractatum? Minime quidem. Ea quippe disputatio tam serio, tantoque studio ab ipso instituta est, ut illa sola Caecilius se victum, atque ad gentilium errores ejurandos, amplexandamque christianam religionem coactum fuisse palam professus sit. Nihil itaque aliud sibi Lactantius voluisse videtur, nisi christianae religionis defensionem hoc Minucii in libro totam, integram, atque omni, qua poterat, parte perfectam et absolutam non exhiberi. Christianae enimvero religionis veritas variis, uti jam monuimus et omnes ultro fatentur argumentis, quae sola separataque sufficiunt, demonstrari potest. Minucio itaque nullus vitio umquam jure merito verterit, quod ad funditus evertendos gentilium errores, ad propulsandas illorum in Christianos falsissimas criminationes, ac stabiliendam christianae religionis veritatem, ex pluribus argumentis ea selegerit, quibus haec satis superque demonstrantur. Ita sane aliqui haud plane ignobiles christianae religionis defensores, illius veritatem demonstrarunt ex adimpletis divinorum prophetarum oraculis, alii ex Christi discipulorumque ejus miraculis, alii vero aliis argumentis, quae hic dinumerare nihil necesse est, quis tamen illos suo defensoris munere non rite perfunctos dicere umquam ausus est?
 
 ### ARTICULUS III. De hujus libri manuscriptis codicibus variisque editionibus.
 
 
-[0391A] {#pl.3.0391a}
+[391A] {#pl.3.391a}
 ARTICULUS III. De hujus libri manuscriptis codicibus variisque editionibus.
 Unus nobis jam a longo tempore tantum superest hujus libri manuscriptus codex, octingentis abhinc annis eleganti sane charactere, sed ab imperito librario descriptus. Arnobii autem nomine post septem illius adversus gentes libros hoc titulo exhibetur: Arnobii liber VII explicit: Incipit liber VIII feliciter. Summus autem Pontifex hunc codicem, Romae in bibliotheca Vaticana repertum, Francisco primo Galliarum regi cum uno primae illius editionis exemplari dono dedit: jamque in regia bibliotheca Parisiis olim numero 1344, nunc 3975, notatus asservatur.
 
 
-[0391B] {#pl.3.0391b}
+[391B] {#pl.3.391b}
 Falso hujus codicis titulo deceptus Faustus Sabaeus Brixianus, anno 1542 cum Arnobii nomine, et tamquam octavum illius librum typis edi curavit. Elapso inde triennio, hoc est, anno 1545, Sigismundus Gelenius novam hujus libri, eodem titulo et nomine, Basileae typis Frobenii editionem juris fecit publici.
 
 
-[0391C] {#pl.3.0391c}
+[391C] {#pl.3.391c}
 Eodem postea errore ducti sunt, ii a quibus hic liber eodem modo iterum in Germania excusus, et divulgatus est.
 Sic igitur hic liber, Arnobio praepostere ascriptus, tamdiu nemine animadvertente, variis in mundi partibus, Italia, Gallia, Germania volutabatur. Omnes quoque alios etiam doctiores homines hic error adeo invaserat, ut Erasmus ipse, in legendis sanctorum Ecclesiae Patrum libris exercitatus, verum Minucii Octavium non amplius exstare asseruerit. Sed si attentiori ille animo et hunc auctoris nostri, atque alios Arnobii libros legisset, non minus ipsi, quam olim Nepotiano, ut Hieronymus testatur (Hieronym. epist. 35, ad Heliod. p. 271) , facile promtumque fuisset, diversam plane utriusque discernere dicendi rationem. Et vero. quid Erasmo caeterisque omnibus facilius, quam hunc librum volvendo, confestim deprehendere Arnobii libros non in dialogi formam, sicut hic Minucii Octavius, styloque longe diverso esse compositos.
 
 
-[0391D] {#pl.3.0391d}
+[391D] {#pl.3.391d}
 At optime quidem id intellexit Franciscus Balduinus, atque hac ipsa de causa, Lactantii, Hieronymique, quos supra citavimus, auctoritate fretus, Octavium hunc genuino suo parenti Minucio Felici restituit. Quamobrem anno 1560 illum, ipso Minucii nomine inscriptum, curavit Heidelbergae typis Ludovici Lucii excudi.
 
 
-[0392A] {#pl.3.0392a}
+[392A] {#pl.3.392a}
 Tredecim tamen postea annis, nimirum anno 1583, nova hujus libri cum septem Arnobianis editio a Fulvio Ursino Romae adornata est, in qua ille ab his ita sejunctus fuit, tamquam Ursinus id fecisset omnium primus, nec ullus de hoc Minucii libro ab Arnobianis sejungendo hactenus cogitasset. Sed Balduini editionem si viderat, bonam illius fidem; si non noverat, diligentiam haud plane immerito desiderabis.
 Deinceps vero a caeteris omnibus hic liber Minucii nomine editus est. Nam posthaec studio et cura Johannis a Wower Basileae ex Frobenii typographia anno 1603 prodiit. Nos autem ille admonet se Minuciani textus errata correxisse ex illa Fulvii Ursini editione, atque ex alio quodam libro, cujus margini variantes lectiones ex manuscripto regio, atque aliis ex libris Petrus Daniel collegerat.
 
 
-[0392B] {#pl.3.0392b}
+[392B] {#pl.3.392b}
 Hamburgi vero semel et iterum annis 1610 et 1612 idem ille Minucii nostri liber ab Gebharto Elmenhorstio cum septem Arnobii libris publicatus fuit.
 Simili quoque modo alia illius editio Parisiis anno 1613 a Desiderio Heraldo, sed ullis absque in Octavium observationibus, uti mox dicetur, adornata, in publicam lucem emissa est.
 Aliam hujus libri editionem, ab Oxoniensium typographorum officina profectam, sed ab aliis parum discrepantem nobis indicat Ouzelius.
 Postea vero Nicolaus Rigaltius illum ad codicis Regii fidem denuo castigatum, variisque in locis, ut ipse ait, correctum et emendatum Lutetiae Parisiorum apud viduam Mathurini Dupuis protulit in vulgus. Et certe in hoc regio codice manuscripto deprehendimus Rigaltii notas, quibus Minucii verba separavit correxitque, ac varias interpunctiones, quibus commata et phrases credidit esse distinguenda. Ex hac autem editione idem liber Amstelodami anno 1645, et inter Cypriani Opera anno 1666 postmodum excusus est. Verum editio a Rigaltio adornata plurium vituperationem effugere non potuit.
 
 
-[0392C] {#pl.3.0392c}
+[392C] {#pl.3.392c}
 Quamvis enim Jacobus Ouzelius non minimis illam extollat laudibus; aliam tamen, uti putabat, meliorem ipse adhuc adolescens anno 1652 Lugduni Batavorum apud Johannem le Maire promulgavit. Nam in illius praefatione monitum lectorem facit se auctoris verba, ab aliis ex regio codice recte emendata, retinuisse, alias vulgatam praetulisse lectionem. Conjecturas vero suas, easque, ut ipse ait, certissimas semel tantum aut bis Minuciano inseruit textui, caeteras suis commisit animadversionibus. Denique plurima in prava verborum interpunctione a distinctione se immutasse testificatur.
 
 
-[0392D] {#pl.3.0392d}
+[392D] {#pl.3.392d}
 Ea autem Ouzelii editio recusa est in officina Hackiana Lugduni Batavorum anno 1672; sed quo auctore, cujusve studio et labore, penitus tacetur. Brevi etenim tantum monito declarant typographi, se dubios anxiosque haesisse, cujus potissimum scriptoris opera novis typis cuderint, doctorum tandem virorum consilio hunc edidisse Minucii Felicis Octavium, omnibus, uti aiunt, numeris suis absolutum, ac quibuslibet variorum, quae hactenus prodierant, notis et animadversionibus illustratum.
 
 
-[0393A] {#pl.3.0393a}
+[393A] {#pl.3.393a}
 At Gronovio, sicuti paulo post dicetur, longe aliter visum est. Nullam enimvero esse putat, hac ipsa propter easdem Ouzelii notas pejorem minusque probandam. Porro autem tametsi illa elegantioribus, quam caeterae omnes, typis excusa videatur, plura nihilominus ac potissimum in observationibus et notis, ubi auctorum libri citantur, typographorum errata deprehendimus. Quod quidem idcirco monendum esse duximus, ne quis in posterum, iis non satis diligenter examinatis, in errorem inducatur.
 
 
-[0393B] {#pl.3.0393b}
+[393B] {#pl.3.393b}
 Aliam praeterea hujusce Minuciani libri editionem Christophorus Cellarius in christianae juventutis gratiam curavit, Hallae anno 1699, perfici. Haec enim illius, utinam et omnium, fuit sententia, optimos latinitatis auctores, Ciceronem, aliosque, qui nihil nisi pudicum et honestum exhibent, ab adolescentibus christianis legendos sane, sed iis conjungendos christianae Ecclesiae antiquissimos et purioris latinitatis scriptores. Persuasum siquidem ille nec immerito habuit, hac lectione adolescentes posse latini sermonis nitore et elegantia, ac fidei nostrae documentis, morum sanctitate, ac historia ecclesiastica simul imbui et informari.
 
 
-[0393C] {#pl.3.0393c}
+[393C] {#pl.3.393c}
 Denique hic liber anno 1709 Lugduni Batavorum « ex recensione Jacobi Gronovii » typis mandatus est. Quibus autem rationibus ad eum rursus publicandum adductus fuerit, sic ille ab ipso praefationis suae exordio explicat: « Repetenda erat in hac urbe editio M. Minucii Felicis, cum vario sermone ad librariorum notitiam venit mea frequens hujus libelli commendatio, et olim ac semper lectio, ut fieri nequiret, quin iretur ad me. » Multis itaque nominibus ei procul dubio obstricta est litteratorum respublica, quod suam hisce librariis, seu potius typographis, non negaverit operum. Sine ea enimvero actum erat de nova Octavii editione, aut minus doctis manibus inquinata potius, quam repurgata prodiisset.
 
 
-[0393D] {#pl.3.0393d}
+[393D] {#pl.3.393d}
 Omnes vero vituperat superiores hujus libri editiones, nullamque esse asserit, in qua plura non desiderentur. At illas in primis infamare conatur, quae annis 1645, 1652, et 1672, a Rigaltio et Ouzelio concinnatae sunt. Nihil tamen aliud reprehendit, nisi quod vulgatae in iis annotationes « sint nimis, inquit, copiosae et loquaces, aut nimis paucae. » Longioribus quippe non solum obscuratur et evanescit tota Minuciani sermonis venustas, sed ejus etiam textus, in illis mersus, magno sine taedio vix a quoquam perlegi potest. Plura insuper loca superesse putat quae tametsi correctione indigeant, ab earum tamen animadversionum scriptoribus intacta omnino, ac praetermissa fuerunt.
 
 
-[0394A] {#pl.3.0394a}
+[394A] {#pl.3.394a}
 At certe non alio Gronovius animo harum aliarumque editionum vitia exaggerare videtur, nisi ut unicuique persuadeat suam caeteris aliis esse praestantiorem, omnibusque numeris absolutam. Verumtamen quae in Minucii nostri textu mendis adhuc pluribus foedata, aut obscuriora esse censet, haec nullius manuscripti codicis auctoritate, sed suis tantummodo, vel aliorum conjecturis enucleare, vel quod rarius est, emendare connititur. Quanti porro hae conjecturae sint momenti, infra suo loco ostendemus. palamque mox faciemus illum suis in notis in eadem incidisse vitia, quae in aliis tanta confidentia redarguere ausus est.
 Observandum adhuc est quasdam ex hactenus recensitis hujusce Minuciani libri editionibus non semel, sed secundo, tertio, atque etiam amplius typis excusas fuisse. Sed quia nihil eis novi accessit, illas hic annumerare et recensere parum utile, aut potius plane supervacuum nobis videtur.
 
 ### ARTICULUS IV. De variorum in hunc librum notis et animadversionibus.
 
 
-[0394B] {#pl.3.0394b}
+[394B] {#pl.3.394b}
 ARTICULUS IV. De variorum in hunc librum notis et animadversionibus.
 Ex iis omnibus, quorum opera hunc librum typis editum diximus, pauci sunt, qui multas in eum notas et observationes non publicaverint. Quae itaque, qualesve ac cujus generis sint, jam a nobis explicandum est. Primo quidem Joannes Meursius nonnullas in hunc Octavium protulit, quas in quodam opusculo, Hypocriticus Minucianus, sive Criticus subsecivus, inscripto, excusas habemus. In iis autem nonnulla auctoris nostri, quae corrupta ipsi videbantur, loca conjecturis suis corrigere, sed saepe saepius minus feliciter et apposite conatus est. Alia vero quaedam pauca aliorum scriptorum verbis explicat et interpretatur.
 
 
-[0394C] {#pl.3.0394c}
+[394C] {#pl.3.394c}
 Franciscus autem Balduinus in suis in hunc librum Prolegomenis, postquam illum Minucio Felici vindicavit, quaedam de ejus aetate, familia, patria, professione, causidicis, Romanoque foro praefatur. Tum deinde disserit de hujus libri stylo, argumento, varia Caecilii Octaviique disputandi ratione, ac plura hujus disputationis capita breviter exponit. Ea autem ex aliis quibusdam scriptoribus, ac potissimum ex christianae religionis defensoribus, Justino martyre, Athenagora, Theophilo Antiocheno, Clemente Alexandrino, Arnobio, Lactantio, Ambrosio, Augustino confirmat; sed nullibi fere indicat quibus in libris, vel qua librorum in parte haec quae citavit loca reperiantur. Denique ad praefationis calcem Christianos ad venerandae cohortatur antiquitatis ecclesiasticae studium.
 
 
-[0394D] {#pl.3.0394d}
+[394D] {#pl.3.394d}
 Wowerus vero in suis notis brevitati satis consuluit. His autem vel textus menda corrigere nititur, vel Minucii Felicis verba ac dicta quibusdam aliorum scriptorum testimoniis explicare aut confirmare. Verum majorem in iis citandis jure certe merito diligentiam ab ipso requiras. Nam alicubi appellat tantum scriptoris nomen, sed illius librum, vel libri locum, ubi citata ab illo verba occurrant, indicare non curat. Quod quidem ab eo in primis factitatum animadvertimus, ubi ad Tertulliani libros atque in primis illius Apologeticum nos mittit. Aliquando etiam vagatur extra propositum. Exemplo sit ille locus, ubi Octavius a Caecilio « pistorum praecipuus, » non sine convicio appellatur. Ibi enim Wowerus multa, quae ad auctoris propositum nihil penitus faciunt, perperam congessit.
 
 
-[0395A] {#pl.3.0395a}
+[395A] {#pl.3.395a}
 Elmenhorstii autem notae Wowerianis prolixiores sunt, atque in iis multo accuratius quam Wowerus annotat auctorum a se citatorum loca. Frustra tamen quidquam in tam longis observationibus quaeres, quod ad Minuciani textus integritatem aut emendationem pertineat; nam in illis eo tantum collineat, ut plura quae ab auctore dicta sunt, aliorum testimoniis asserantur, et stabiliantur. Demum nos aliquando ad suas mittit in Arnobii, aut Woweri in hunc Minucii nostri librum animadversiones. Omnes porro illas Elmenhorstii notas Gronovius solito more suo contemnit, verumque illud esse asseverat, quod de iis a Scaligero antea fuerat pronuntiatum (Scaliger. Epist. 260 et 261) .
 
 
-[0395B] {#pl.3.0395b}
+[395B] {#pl.3.395b}
 Quae vero ab Heraldo profectae sunt, in plerisque illis de emendato, manuscripti regii auctoritate, auctoris nostri textu, vel de eo conjecturis suis corrigendo disputat. In aliis vero nos ille vel ad suas remittit notas in Arnobii libros, vel Tertulliani Apologeticum, cujus tamen vix ulla ullibi citat capita. In caeteris tandem notis sententias Minucii ex aliis scriptoribus confirmare conatur. Sed illae primam hujus libri partem, nimirum Caecilii sermonem, et illius in Christianos calumnias magis spectant. Paucissimae autem ejusmodi sunt in Octavii responsionem, et in rejectos atque exagitatos ab illo impios ethnicorum ritus.
 
 
-[0395C] {#pl.3.0395c}
+[395C] {#pl.3.395c}
 Quibusdam autem observationes Rigaltii in hunc librum eruditae nec parum curiosae videntur. Ut enim alios omittamus, Ouzelius in sua ad eum librum praefatione fatetur multa in eis praeclara inveniri, et plus caeteris omnibus ab illo restitutam Octavio sanitatem. Rigaltium tamen propterea arguit, quod conjecturis suis nimium indulgeat, easque Minucii verbis intermiscendo, illum ea loquentem faciat, quae in mentem ipsi non venerant. Gronovio autem si credas, haec Minucii Felicis disputatio merebatur, « ut procederet reverentius, et acrius expolita ac meliore in lumine posita, » quam in illa Rigaltii editione.
 
 
-[0395D] {#pl.3.0395d}
+[395D] {#pl.3.395d}
 At certe quisquis hujus observationes legerit, is manifesto comperiet, in illis emendati textus rationem aliquando afferri, aliqua obscuriora verba explanari, ac plura Minucii loca aliorum auctorum firmari auctoritate. Non minus tamen clare perspiciet horum saepe nec libros, nec librorum capita, sed solum nomen citari. Multa quoque deprehendet ab illo omnino praetermissa, quae non minus, quam caetera, explanatione aliqua egere videantur. Postremo quilibet ex postea dicendis agnoscere poterit, quam levibus saepe conjecturis textum Minucii emendare voluerit.
 
 
-[0396A] {#pl.3.0396a}
+[396A] {#pl.3.396a}
 Quamvis longissimae profecto sint Ouzelii in hunc librum animadversiones, eas tamen a se « juvenilibus annis, » ac « currente praelo » compositas fatetur. Ad haec vero declarat in iis se ab aliorum tametsi doctissimorum virorum sententia nonnumquam, sed citra contumeliam, discessisse. Verum eas prolixiores esse nemo sane negaverit. Saepe enim a proposito auctoris textu prorsus digreditur, et plura, quae ad illum nihil penitus faciunt, ad nauseam usque congerit. Visne quaedam harumce digressionum tibi proferri exempla? Vide, quaeso, quantum a proposito aliena sint, quae ad Minucii de lapidibus effigiatis et unctis sermonem explicandum retulit, de idolis in Meccano Turcarum templo constitutis? Quid vero ad Minucii propositum conducit longior Ouzelii disquisitio de opera a Romanis in delubris dedicandis, vel ab aliis quibusdam in observandis auguriis data, ac de primo auguriorum inventore, et de delubri etymologia? Ut quid etiam ille, oblata sibi de deorum tantum natalibus dicendi occasione, ad explanandos hominum tam principum, quam privatorum, atque etiam urbium natales dies, variosque eorum celebrandorum ritus, perquam longissime excurrit? Nec minores sunt illius digressiones de Mercurii nomine et officiis, ubi a Minucio simpliciter dicitur pedibus alatis depictus: de sternutatione, ubi Socratis daemonium commemoratur; atque ut alia bene multa praetermittamus, de cane aliisque animalibus quae Aegyptii colebant, quorum Minucius nullam fecerat mentionem. Sed haec fortasse quibusdam videbuntur facilius condonanda adolescenti, qui cum vanam eruditionem suam ostentare vellet, observationes suas, « praelo, » ut ipse ait, « currente » editas, non potuit facere breviores. Sed nullam tamen Gronovius ei veniam dare potuit. Nam illum appellat virum ferum et ferreum, ac commentatorem impium, qui falso venditat animadversiones sibi fuisse « praelo currente » natas. Scelestum enimvero, inquit ille, sunt receptaculum, quo sua condidit furta, quae diris potius debebantur, nisi aliqua ex sui ipsiusmet Gronovii patre, Boxhornio, Vossio et Elia Schevio accepisset. Sed quis non fatebitur graviorem, et viri magis feri ac ferrei, quam aequi judicis hanc esse censuram.
 
 
-[0396D] {#pl.3.0396d}
+[396D] {#pl.3.396d}
 Cellarius vero tria in suis notis se praestitisse significat. Primo redditam textus a se emendati rationem. Secundo historias et fabulas, si quae obscuriores sunt, illustrari, ac tandem latina Minucii verba, si quando minus usitata aut difficiliora occurrant, clarius enucleari. At in his animadversionibus, aut plura ab aliis dicta repetit, aut multa tacita relinquit, quae nihil caeteris minus expositione indigebant.
 Praeterea Jacobus Gronovius hanc omnium, de quibus hactenus egimus, notarum animadversionumque collectionem nihil aliud esse asserit, nisi indigestam molem, colluviem infinitam, atque insanas a Minucii textu digressiones. At certe quamvis fateatur absurda illa et inutili animadversionum luxurie eumdem Minucii textum omnino praepostere obrui ac submergi, plura tamen in eis omissa fuisse deplorat, quibus Salmasius, Brummerus, Ernestius, ac potissimum Johannes Pricaeus alienis in locis, obscura quaedam auctoris nostri loca emendare aut enucleare tentaverunt.
 
 
-[0397A] {#pl.3.0397a}
+[397A] {#pl.3.397a}
 Quamobrem is ipse Gronovius, in sua hujus libri omnium ultima editione, superioribus illis observationibus, si quasdam Ouzelii exceperis, has Salmasii aliorumque, et suas adjecit. Verum in easdem, quas in aliis tanta confidentia condemnat, aberrationes imprudenter omnino dilabitur. Longioribus etenim ipsius aliorumque, quas transcripsit, annotationibus, textus Minucii longe magis quam in superioribus editionibus plane mergitur. Plures siquidem videre est paginas, in quibus nullum exstat Minucii verbum; in aliis vero una tantum, aut duae vel tres, in caeteris paucissimae ipsius textus lineae. Quis igitur diffitebitur ipsum Ouzelium, cujus notas Gronovius tanto despicatui ducendas arbitratur, longe fuisse prudentiorem, qui sua in editione totum integrumque Minucii textum repraesentat, omnesque suas animadversiones ad illius calcem rejecit?
 
 
-[0397B] {#pl.3.0397b}
+[397B] {#pl.3.397b}
 Quanti autem momenti, et quanto caeteris praestantiores sint ejusdem Gronovii notae, si scire aveas, id tibi quibusdam exemplis patefaciendum est. Primum itaque annotat his Minucii verbis: « In praeterita redire, » efficacissimam exhiberi verae jucunditatis, praeteritis gaudiis perceptae, descriptionem. Quod quidem ille Tullii et Vespasiani exemplis, nihil magis, quam alia innumera, ad propositum facientibus, probare conatur. Tunc continuo sic prosequitur: « Certe quod hic oculi, in aliis potest efficere cogitatio; immo ne vivam, si non haec felicitas me per annos meos comitetur; ut et domestica me felicitas consoletur, et Cantabrigiae vivam cum Jo. Pearsonio, Lutetiae cum Henr. Valesio, Florentiae cum Ant. Magliabequio, viris ab omni doctrinae laude beatissimis in aeternum. » Papae, quam praeclara, quam erudita, quam necessaria erat haec observatio! Quis umquam, ea praetermissa, Minucium clare omnino et perspicue loquentem audire potuisset?
 
 
-[0397C] {#pl.3.0397c}
+[397C] {#pl.3.397c}
 Ubi vero Caecilius dixit « nebulas semper adolescere, » ibi plura de graecis nominibus ανεφέλη et νέφος ideo congerit, non ut auctoris sui textum explicet, sed ut Pricaeum, et Gallicum hujus libri interpretem redarguat.
 
 
-[0397D] {#pl.3.0397d}
+[397D] {#pl.3.397d}
 Sed longius adhuc postea evagatur, ubi Caecilius Christianis objecit nullum ex inferis vel Protesilai sorte remeasse, « horarum saltem permisso commeatu. » Primum enim nos ille admonet nihil hac latina enuntiatione esse aut venustius, aut quod ipsi magis placuerit. Deinde vero fuse lateque probat, hoc solo et eleganti genitivo « horarum » significari exiguam temporis partem, quae non ultra unum diem processerit. Quis umquam, amabo te, nisi monente Gronovio, id animo percepisset? Denique Janum Brouxhusium, qui ante vocem « horarum » scribi voluit « paucarum, » acriter castigat, additque se ab illo omni mendaciorum calumniarumque genere vexatum. Siccine ergo ei potius, quam aliis, fas fuit notis longioribus non solum digredi ab auctoris sui proposito, sed privatas quoque injurias ulcisci?
 
 
-[0398A] {#pl.3.0398a}
+[398A] {#pl.3.398a}
 Sed agedum, quis in hujus libri editionibus animadversionem aliquam protulit ea longiorem, quae ab illo scripta est in haec pauca Minucii de Dianae simulacro verba: « Mammis multis, et verubus exstructa? Sex enim illius libri et amplius haec nota paginas implet, et integra ibi Holstenii Epistola, haud semel edita, transcribitur. Nonne poterat eam, si necesse esset, aut in libri calcem amandare, aut ex illa quemadmodum ex Woweri, Elmenhorstii, aliorumque observationibus, quaedam delibare, quae ad auctoris nostri explicationem magis conducebant.
 
 
-[0398B] {#pl.3.0398b}
+[398B] {#pl.3.398b}
 Verum et nos ipsi longiores utique essemus, si alias Gronovii his similes notas singillatim recensere vellemus, atque illas in primis, quibus recentioris cujusdam scriptoris testimonia gallico idiomate scripta interserit, atque Ouzelii furta et compilationes passim ubique indicat. Quasi vero, his praetermissis, textus Minucii intelligi non potuerit?
 Neque tamen ii sumus, qui aliorum omnium, sicuti Gronovius, notas et animadversiones adspernemur, aut prorsus explodendas esse censeamus. Fatendum enim est variam in eis cum ipsiusmet Gronovii, tum aliorum eruditionem identidem deprehendi, iisque explicari nonnullos Minucii obscuriores loquendi modos, ac verba quaedam a librario foede corrupta. Sed alia adhuc supersunt, quae medicam manum postulant, et quae explicatione egere nemo sane negaverit. Nova ergo hujus libri editio caeteris magis accurata et perfecta, ab aliquo erudito sinceroque veritatis amatore, nec partibus suis nimium studenti, adornari procul dubio potest.
 
 ### ARTICULUS V. De corruptis aut corruptionis suspectis quibusdam hujus libri locis.
 
 
-[0398C] {#pl.3.0398c}
+[398C] {#pl.3.398c}
 ARTICULUS V. De corruptis aut corruptionis suspectis quibusdam hujus libri locis.
 Cum unus tantum nobis supersit hujus libri manuscriptus codex regius, non mirum sane, si in auctoris textu varia occurrant imperiti et latine nescientis librarii errata, quae tot scholiorum notarumque editores vel intacta praeteriere, vel conjecturis aut parum certis aut falsis emendare conati sunt. De his itaque locis corruptis aut corruptionis suspectis, praeter ea, quae inferius, ubi occasio opportunior se dederit, dicentur, hic aliquid promendum, et medica, si fieri possit, manus eis adhibenda.
 
 
-[0398D] {#pl.3.0398d}
+[398D] {#pl.3.398d}
 Primum igitur suspicabatur Meursius, in hoc Octavii loco, ubi Minucius dixit: « Cum diluculo ad mare inambulando, etc. » Caecilii aliorum comitis nomen omissum. Sed perperam. Nam mox eum Minucius nomine suo appellat; et paulo post Octavius illum vocat « hominem domi forisque » Minucii « lateri inhaerentem. » At inde satis liquet priori loco facile Caecilii nomen ab omnibus posse suppleri.
 
 
-[0399A] {#pl.3.0399a}
+[399A] {#pl.3.399a}
 Observavit Rigaltius Minucium, de fluctibus maris disserentem, dixisse: « Crispis torosisque ibidem erroribus delectati. » Verum in manuscripto codice regio prima prioris nominis crispis littera C, correcta fuit, et alia quae hanc praecedebat, deleta videtur, quemadmodum et illa quae in voce torosis media erat. Quamobrem quidam ibi legendum putarunt tortuosis; alii bene a librario correctum torosis. Quae quidem lectio probatur Rigaltio. Nam venarum, inquit, toros medici dixere, et jubarum toros poetae. Sed magis ad Minucii propositum citare poterat hunc Virgilii versum: Riparumque toros, et prata recentia rivis Incolimus. (Virgil. l. VI Aeneid. V. 674.) Postea vero in codice regio legimus: « Facilius in contubernalibus disputare, quam conserere sapientium modo in istis, etc. » Quae quidem depravata pluribus apparent. Quamobrem aliqui opinati sunt legendum « quam conserere sapienti manum: » alii vero « quam conserere sapientium modo, » id est, sicut sapientes inter se colloqui et disputare solent. At quia hoc verbum « conserere, » solum, ac sine addito aliquo nomine, puta manum, pugnam, bellum, aut quid simile, vix umquam a bonis scriptoribus adhibetur, nihil procul dubio certi, sine alterius manuscripti codicis auxilio definiri potest.
 
 
-[0399B] {#pl.3.0399b}
+[399B] {#pl.3.399b}
 Paulo post Caecilius a Minucio petit, ut in sua cum Octavio disputatione libram teneat aequissimi judicis. « Ac mihi quasi ignarus, » ita eum alloquitur: « partis utriusque considas. » Verum Ouzelius contra codicis regii fidem ibi, sicut in Oxoniensi editione, corrigendum censet: « Mihi . . . . confidas; » quandoquidem grammaticis dictu inusitatum est: « Judex mihi confidas. » At nonne apud Virgilium saepe legitur arvis, mensis, transtris considere? Cur ergo fas Minucio non fuit scribere: « Judex mihi considas; » cum a Cicerone etiam aliisque politissimis scriptoribus dictum fuerit, « Mihi assidet, Jovi assidet. »
 
 
-[0399C] {#pl.3.0399c}
+[399C] {#pl.3.399c}
 Quod insuper in manuscripto codice scriptum est: « Quae supra nos, coelo suspensa, sublata sunt, » erroris suspectum quibusdam videtur. Pro sublata igitur restituendum putant sublimata; quod quidem ut confirmet Rigaltius, citat haec libri cujusdam, praepostere Ambrosio adscripti, verba, « Qualiter esset hoc coelum omne, quod cernimus, ardua sublimitate suspensum ( Lib. de Salomone append. ). » Sed potiori jure pro manuscripti regii lectione possumus verum laudare Ciceronem, qui contra Rullum pro lege Agraria dixit: « Romam in montibus positam et convallibus coenaculis sublatam atque suspensam (Cicer. Orat. 2, pro lege Agrar. pag. 309) . »
 
 
-[0399D] {#pl.3.0399d}
+[399D] {#pl.3.399d}
 In nonnullis editionibus haec verba legere est: « Licet terram fundaverint pondera. » In aliis vero: « Licet terram fundaverit pondus. » Sed meris conjecturis immutari non debuit haec codicis manuscripti lectio: « Licet terram fundaverit pondere. » Nam ibi subaudiri debent haec duo verba, « sua materia, » atque ex his suppleri, quae illa sic antecedunt: « Coleum licet suspenderit sua materia, licet terram fundaverit pondere: » id est, coelum materia sua suspenderit, et terram sua quoque materia, quae crassa et ponderosa est, pondere fundaverit.
 
 
-[0400A] {#pl.3.0400a}
+[400A] {#pl.3.400a}
 Corruptissimus vero est hic locus, in manuscripto regio codice ita descriptus: « At etiam κρῖ ani quant ᾶ nr ᾶ, quae portenta confingunt? » Quid enim haec verba significent, dictu difficillimum. Rigaltius autem ea sic reddidit: « At etiam Christiani qua in tam nostra, quae portenta confingunt? » eaque ab ipso sic explicantur: « Christiani qua sunt in urbes Italiae, in populi Romani provincias, in tam nostra diffusi, quae portenta confingunt? » Verum hanc lectionem et conjecturam nemo secutus est. Quamobrem alii omnes emendari voluerunt: « Quaenam monstra, quae portenta confingunt? » Et haec quidem superioribus et subsequentibus magis conveniunt verbis. Sed quid definire audeas, ubi unicus est manuscriptus codex, isque plane corruptus, nisi alium meliorem inveneris?
 
 
-[0400B] {#pl.3.0400b}
+[400B] {#pl.3.400b}
 Ubi vero Minucius ex creaturis Deum creatorem existere ostendit, ibi dixit: « Hyberna olivitas necessaria. » Sed quorsum haec ad Minucii institutum, inquit Rigaltius? Plerisque enim in regionibus olivae non proveniunt. Melius, pergit ille, scribi debuit « hyberna uligo, » qua humus hyeme, velut olivo perfusa, quiescit. At satis ille non animadvertit quod apud Columellam legimus: « Media est olivitas plerumque initium mensis Decembris; nam et ante hoc tempus acerbum oleum conficitur (Colum. lib. XII, cap. 50. init. pag. 484) . » Quamvis autem id aliquibus tantum in regionibus contingat, haec nihilominus Columellae verba ad auctoris nostri probandam lectionem plane sufficiebant. Si enim olivitas est mense Decembri, nonne hyberna dici potuit? Ad haec vero Cicero ex vitibus et olivetis, quae non in omnibus terrae partibus crescunt, eodem plane, quo Minucius modo argumentatur (Cic. lib. II de Nat. Deor. pag. 238, lin. 16) . » At Gronovius ariolatur ab eodem Minucio scriptum fuisse hyberni, id est hyemis olivitas; sed futili prorsus vanaque, ac contra manuscripti codicis fidem conjectura.
 
 
-[0400C] {#pl.3.0400c}
+[400C] {#pl.3.400c}
 Post haec in editis legimus haec Octavii verba: « Aves sine patrimonio vivunt, et in diem pecua pascuntur. » At in codice regio scriptum est « pascua pascuntur. » Quae certe auctoris lectio non debuit tanta facilitate immutari. Pascua enim sunt loca, in quibus pecudes pascuntur. Cur ergo ab Octavio dici non potuit, « pascua pascuntur, » quemadmodum a Virgilio: Pascuntur vero sylvas et summa Lycaei. (Virgil. lib. III Georg. V. 314.)
 
 
-[0400D] {#pl.3.0400d}
+[400D] {#pl.3.400d}
 Tam obscurus adhuc quam depravatus est hic locus, quem manuscriptus codex sic exhibet: « In hoc adeo quidam imperiis ac dominationibus eriguntur, ut ingenium eorum perditae mentis licentiae potestatis libere nundinentur. » Haec autem cum ullum vix sensum habere viderentur, sic in editis emendata sunt: « In hoc adeo quidam imperiis ac dominationibus eriguntur, ut ingenium eorum perditae mentes licentiae potestatis libere nundinentur. » Rigaltius autem, « perditae mentes, » idem significare censet, atque calumniatores, adulatores, et hujusmodi alias generis humani pestes. Nec plura quidem ille ibi observat. Minucii porro verba, sic correcta, hunc efficiunt sensum: Adulatores, vel calumniatores ingenium principum et regum, licentia potestatis, quam in eos habent, libere nundinantur. Alii vero legendum mallent: « Ut ingenium eorum perditae mentis licentiam potestatis libere nundinetur: » id est, ideo evehuntur, ut ingenium perditae eorum mentis nundinetur potestatis liberae licentiam. Gronovius tandem, retentis vocibus « licentia, et liberae potestatis, » totum hunc locum sic explicat: Dominationes et imperia nundinantur eorum ingenium perditae mentis, licentia liberae potestatis. Sed quis asseverare audeat tanta perspicuitate et elegantia ubique loquentem Minucium, in tantam prolapsum esse sermonis obscuritatem? Satius igitur est ad hunc locum sanandum melioris notae codicis opem expectare, quam vanis levibusque indulgere conjecturis.
 
 
-[0401B] {#pl.3.0401b}
+[401B] {#pl.3.401b}
 Tum deinde continenter Octavius: « Absque notitia Dei, inquit, quae potest esse solida felicitas, cum mors sit somnio similis? Antequam teneatur, elabitur. » Suspicantur quidam ibi vocem, mors, esse supervacaneam. Alii pro ea nomen res substitui volunt. At prudenter nihil in textu mutatum. Satis enim planus ac perspicuus est hic auctoris nostri sensus: Absque Dei notitia non potest esse solida felicitas, sed fluxa tantum et vana; quandoquidem haec felicitas mors est, quam somnio, sive somno similem apud Xenophontem Cyrus dicebat: ἐγγύτερον μὲν τω ἀνθρωπίνω θανάτω οὐδὲν έστιν ὕπνου (Xenoph. lib. VIII de Expedit. Cyr. pag. 237) .
 
 
-[0401C] {#pl.3.0401c}
+[401C] {#pl.3.401c}
 Suspectus tandem quibusdam fortassis erit unus ex his duobus locis, quorum prior libri initio sic habetur: « Itaque cum diluculo inambulando littore pergeremus, etc. » Quibus verbis Minucius significat, se summo mane cum duobus sociis suis ad mare inambulando perrexisse, ac post non longam deambulationem, omnes ad disputandum in eodem consedisse loco. Alter vero locus, qui huic repugnare videtur, in libri fine sic habetur: « Etiam nunc tamen aliqua consubsidunt . . . . . de quibus crastino; quod jam sol occasui declivis est. » Numquid enim, inquiet aliquis, Caecilii Octaviique ambulatio, ac disputatio, quae hoc parvo Minucii libro continetur, per totam duraverunt diem? Numquid praeter hanc disputationem, et haud longam deambulationem, nihil aliud Minucius cum sociis egit, omnesque pariter totam diem aut ambulantes, aut disputantes, atque impransi et jejuni transegere? Delenda itaque, forsitan, ultima loci hujus posterioris verba, vel in priore, vox diluculo.
 
 
-[0401D] {#pl.3.0401d}
+[401D] {#pl.3.401d}
 Sed hoc dicendi genus ad juris, ut aiunt, apices non prorsus accipiendum est. Minucius siquidem non omnia scripto tradidit, quae eo die ab ipso sociisque suis acta sunt. Et vero, cum ille hanc disputationem alio, quam habita est, tempore se conscripsisse testetur; ea tantum quae ad illam faciebant, caeteris praetermissis, putavit esse narranda. Denique Tertullianus simili Christianum inter et proselytum Judaeum disputatione totum diem ad vesperam usque insumptum fuisse his primis libri sui adversus Judaeos verbis aperte declarat: « Proxime accidit, disputatio habita est Christiano et proselyto Judaeo. Alternis vicibus contentioso fune uterque diem in vesperam traxerunt (Tertull. lib. advers. Judaeos, cap. 2) . » Nemo tamen inde aut contra hujus textus sinceritatem, aut contra disputationis veritatem argumentari umquam ausus est. Si quae porro alia sint depravata Minucii verba, aut corruptionis suspecta, de iis ubi occasio se offeret, infra disputabimus.
 
 ### ARTICULUS VI. Quid Minucius ex aliis scriptoribus Cicerone, Seneca, Tertulliano, ac vicissim ex hoc ejusdem Minucii libro Cyprianus aliique delibaverint.
 
 
-[0402A] {#pl.3.0402a}
+[402A] {#pl.3.402a}
 ARTICULUS VI. Quid Minucius ex aliis scriptoribus Cicerone, Seneca, Tertulliano, ac vicissim ex hoc ejusdem Minucii libro Cyprianus aliique delibaverint.
 
 
-[0402B] {#pl.3.0402b}
+[402B] {#pl.3.402b}
 Quemadmodum plura in hoc Minucii libro ex aliis scriptoribus, puta Cicerone, Seneca, et Tertulliano delibata; ita etiam multa ex illo a Cypriano totidem verbis, in suum praesertim de Idolorum Vanitate librum, translata animadvertimus. Nonnulla vero ex illis nunc seligemus; caetera ne eadem repetantur suis locis, ubi quae Minucius docet, excutienda erunt, commodius reservaturi.
 Primum itaque Minucius unum Deum revera existere hoc probat argumento: « Quid potest esse tam apertum, tam confessum, tamque perspicuum, cum oculos in coelum suspexeris, et quae sunt infra circaque lustraveris, quam esse aliquod numen praestantissimae mentis, quo omnis natura inspiretur, moveatur, alatur, gubernetur? » Cicero autem idem argumentum eodem plane modo, sed brevius, sic urget: « Quid potest esse tam apertum tamque perspicuum, cum coelum suspeximus, coelestiaque contemplati sumus, quam esse aliquod numen praestantissimae mentis, quo haec reguntur (Cicer. lib. II de Nat. Deor. init. pag. 214, lin. 10) ? » Videsne pleraque eadem Ciceronis verba, quae ab Minucio amplificata sunt?
 
 
-[0402C] {#pl.3.0402c}
+[402C] {#pl.3.402c}
 Tum deinde Minucius: « Relinquenda vero astrologis prolixior de sideribus oratio . . . . . quae singula non modo ut crearentur, fierent, disponerentur, summi artificis et perfectae rationis eguerunt; verum etiam sentiri, perspici, intelligi sine summa solertia et ratione non possunt. » Tullius vero: « Haec omnis descriptio siderum . . . . alia quae natura, mentis expers, haec efficere potuit, quae non modo ut fierent, ratione eguerunt, sed intelligi qualia sint, sine summa ratione non possunt (Cic. eodem lib. pag. 231, lin. 41) ? »
 
 
-[0402D] {#pl.3.0402d}
+[402D] {#pl.3.402d}
 Rursum Minucius: « Quidve animantium loquar adversus sese tutelam multiformem? alias armatas cornibus, alias dentibus septas, et fundatas ungulis, et spicatas aculeis, aut pedum celeritate liberas, aut elatione spinarum? » Explicatius Cicero: « Jam illa cernimus, ut contra metum et vim, suis se armis quaeque defendat. Cornibus tauri, apri dentibus, morsu leones, aliae fuga se, aliae occultatione tutantur (Cic. ibid. pag. 233, lin. 39) . »
 
 
-[0403A] {#pl.3.0403a}
+[403A] {#pl.3.403a}
 Praeterea Minucius aliquando contractione id brevius facit, quod Cicero longius produxerat. Sic enim ille: « Aegypti siccitatem temperat Nilus, colit Euphrates Mesopotamiam, Indus et serere Orientem dicitur et rigare. » Fusius autem Cicero: « Aegyptum Nilus irrigat, et cum tota aestate obrutam oppletamque tenuerit, tum recedit, mollitosque et oblimatos agros ad serendum relinquit. Mesopotamiam fertilem efficit Euphrates, in quem quotannis quasi novos agros invehit. Indus vero, qui est omnium fluminum maximus, non aqua solum agros laetificat et mitigat, sed eos etiam conserit; magnam enim vim seminum secum frumenti et similium dicitur deportare (Cic. ibid. pag. 234, lin. 20) . »
 Tum continenter Minucius: « Quod si ingressus aliquam domum, omnia exculta, disposita, ornata vidisses, utique praeesse ei crederes dominum, et illis bonis rebus multo esse meliorem; ita in hac mundi domo, cum coelum terramque perspicias, providentiam, ordinem, legem, crede esse universitatis dominum parentemque, ipsis sideribus et totius mundi partibus pulchriorem. » Praeiverat his verbis Cicero: « Ut si quis, in domum aliquam, aut in gymnasium, aut in forum venerit, cum videat omnium rerum rationem, modum, disciplinam, non possit ea sine causa fieri judicare, sed esse aliquem intelligat, qui praesit, et cui pareatur; multo magis in tantis motibus, tantisque vicissitudinibus tam multarum rerum, atque tantarum ordinibus, in quibus nihil umquam immensa et infinita vetustas mentita sit, statuat necesse est ab aliqua mente tantos naturae motus gubernari (Cicer. ibid. pag. 216, lin. 3) . »
 
 
-[0403B] {#pl.3.0403b}
+[403B] {#pl.3.403b}
 Ex Seneca etiam multa Minucium decerpsisse probatu facile est. Caecilium etenim inducit Christianos, qui mortua hominum corpora rogis cremari nolebant, sic exagitantem: « Quasi nec intersit, utrum ferae diripiant, an maria consumant, an humus contegat, an flamma subducat. » Seneca vero dixerat: « Ille divinus animus egressurus hominem, quo receptaculum suum conferatur, ignis illud exurat, an ferae distrahant, an terra contegat, non magis ad se judicat pertinere, quam secundas ad editum infantem (Senec. Epist. 92, pag. 381) . »
 
 
-[0403C] {#pl.3.0403c}
+[403C] {#pl.3.403c}
 Octavius autem ad objectam Christianis paupertatem respondet: « Nemo tam pauper esse potest, quam natus est. » Simili plane modo Seneca: « Nemo tam pauper vivit, quam natus est (Senec. lib. Quare viris bonis, etc., seu de Provident. cap. 6, pag. 504) . »
 Idem Octavius paulo post: « Quod corporis humana vitia sentimus, non est poena, sed militia . . . calamitas saepius disciplina virtutis est. » Seneca vero: « Verberat nos et lacerat fortuna. Patiamur, non est saevitia, certamen est. » Et paulo ante haec verba: « Calamitas virtutis occasio est (Senec. ibid. cap. 4, pag. 409) . »
 
 
-[0403D] {#pl.3.0403d}
+[403D] {#pl.3.403d}
 Pergit Octavius: « Deus . . . in adversis unumquemque explorat et examinat: ingenium singulorum periculis pensitat: usque ad extremam mortem sciscitatur, nihil sibi posse perire securus. » Jam quaeso audi Senecam: « Hos itaque Deus quos probat quos amat, indurat, recognoscit, exercet: eos autem quibus indulgere videtur, quibus parcere, molles venturis malis servat. Erratis enim, si quem judicatis exceptum. Veniet ad illum diu felicem sua portio. Quisquis videtur dimissus esse, dilatus est (Senec. ibid. cap. 4, pag. 408) . »
 
 
-[0404A] {#pl.3.0404a}
+[404A] {#pl.3.404a}
 Addit Octavius: « Itaque ut aurum ignibus, sic nos discriminibus arguimur. » Et Seneca post citata a nobis ejus verba: « Ignis aurum probat, miseria fortes viros (Senec. ibid. cap. 5, pag. 391) . »
 Quid plura? Prosequitur Octavius, et ait: « Quam pulchrum spectaculum Deo, cum Christianus cum dolore congreditur, cum adversus minas et supplicia et tormenta componitur? » Prius Seneca eodem in libro dixerat: « Ecce spectaculum dignum, ad quod respiciat intentus operi suo Deus. Ecce par Deo dignum, vir fortis cum mala fortuna compositus (Senec. ibid. cap. 2, p. 492) . » Videsne quam recte Minucius ea, quae Seneca, vir inter ethnicos optimus et honestissimus scripserat, contra ipsosmet ethnicos, et ad tuendam Christianorum doctrinam, gentilli longe sanctiorem, traduxerit?
 
 
-[0404B] {#pl.3.0404b}
+[404B] {#pl.3.404b}
 Ab ethnicis scriptoribus ad Christianos si transeamus, plura quoque animadvertemus, quae Minucius ex Tertulliani libris, ac potissimum ex illius Apologetico decerpsit. Ad id autem probandum, quaedam tantum ex iis proferre nunc sufficiet. De Deo itaque haec Octavius dixit: Universa quaecumque sunt, verbo jubet, ratione dispensat, virtute consummat. » De eo etiam Tertullianus; « Quod colimus, Deus unus est, qui totam molem istam . . . . verbo, quo jussit; ratione, qua dispensat; virtute, qua potuit, de nihilo expressit (Tertull. Apologet. cap. 17, p. 18) . »
 Rursum de eodem Deo Octavius: « Quid, quod omnium de isto habeo consensum? Audio vulgus, cum ad coelum manus tendunt, nihil aliud quam Deum dicunt: et, Deus magnus est; et, Deus verus est; et, Si Deus dederit. Vulgi iste naturalis sermo est, an Christiani confitentis oratio? » Similiter Tertullianus: « Anima . . . . . Deum nominat hoc solo nomine, quia proprio Dei veri: Deus magnus, Deus bonus; et, quod Deus dederit: omnium vox est. Judicem quoque contestatur illum: Deus videt; et Deo commendo; et Deus mihi reddet. O testimonium animae naturaliter christianae! Denique pronuntians haec non ad Capitolium, sed ad coelum respicit (Tertull. ibid) . » Eadem ille sed brevius dixit duobus aliis in libris (Idem lib. de Testimon. animae cap. 2, pag. 81, et libr. de Resurr. carn. cap. 3, pag. 381) . At Minucium ad haec, quae retulimus, ejusdem Tertulliani verba respexisse, nulli dubium esse debet.
 
 
-[0404C] {#pl.3.0404c}
+[404C] {#pl.3.404c}
 Nonne etiam ad alia ejus verba collineabat, ubi haec gentilibus jure merito objecit: « Ubi magis a sacerdotibus, quam inter aras et delubra, conducuntur stupra, tractantur lenocinia, adulteria meditantur. Frequentius denique in aedituorum cellulis, quam in ipsis lupanaribus, flagrans libido defungitur. » Nam Tertullianus simili plane modo iisdem ethnicis prius objecerat: « Conscientiae omnium recognoscent in templis adulteria componi, inter aras lenocinia tractari, in ipsis plerumque aedituorum et sacerdotum tabernaculis, sub iisdem vittis, et apicibus, et purpuris, thure flagrante, libidinem expungi (Tertull. Apologet. cap. 15, p. 16) . »
 
 
-[0405A] {#pl.3.0405a}
+[405A] {#pl.3.405a}
 De gladiatorum praeterea crudeli prorsus feritate haec sunt Octavii verba: Non dissimiles et qui de arena feras devorant, illitas et infectas cruore, vel membris hominis et viscere saginatas. » De iisdem Tertullianus: « Illi qui de arena ferinis obsoniis coenant, qui de apro, qui de cervo petunt. Aper ille quem cruentavit, colluctando detersit. Cervus ille in gladiatoris sanguine jacuit. Ipsorum ursorum alvei appetuntur, cruditantes adhuc in visceribus humanis. Ructatur porro ab homine caro pasta de homine (Tertull. Apologet. cap. 9. pag. 10) . »
 
 
-[0405B] {#pl.3.0405b}
+[405B] {#pl.3.405b}
 Ad haec vero Octavius: « Nec factiosi, inquit, sumus, si omnes unum bonum sapimus, eadem congregati quiete, qua singuli. » Tertullianus autem: « Haec coitio Christianorum . . . . si quis de ea queritur eo titulo, quo de factionibus querela est: in cujus perniciem aliquando convenimus? Hoc sumus congregati, quod et dispersi, hoc universi quod et singuli, neminem laedentes, neminem contristantes (Tertull. Apolog. cap. 39, p. 36) . »
 Denique ut alia bene multa, inferius citanda, nunc missa faciamus, dicit Octavius: « Vicit, qui quod contendit, obtinuit. » Tertullianus autem: « Victoria est, pro quo certaveris, obtinere (Tertull. Apolog. cap. 50, pag. 44) . »
 
 
-[0405C] {#pl.3.0405c}
+[405C] {#pl.3.405c}
 Jam vero ad ea veniamus quae Cyprianus ex Minucio nostro transcripsit: « Quando umquam, ait auctor noster, regni societas aut cum fide coepit, aut sine cruore discessit? » Totidem verbis Cyprianus: Quando umquam regni societas, aut cum fide coepit, aut sine cruore desiit (Cyprian. lib. de Idolor. Vanit. pag. 14) ? » Unde forsitan colligas in Minucii textu similiter, pro discessit, legendum desiit, quod verbo coepit melius opponitur.
 Minucius: « Rex unus apibus, dux unus in gregibus, in armentis rector unus. » Cyprianus: « Rex unus est apibus, et dux unus in gregibus, et in armentis rector unus (Cypr. ibid.) . »
 
 
-[0405D] {#pl.3.0405d}
+[405D] {#pl.3.405d}
 Minucius: « Qui universa quaecumque sunt, verbo jubet, ratione dispensat, virtute consummat, hic nec videri potest, visu clarior est; nec comprehendi, tactu purior est; nec aestimari, sensibus major est . . . . et ideo sic eum digne aestimamus, dum inaestimabilem dicimus. » Cyprianus vero: « Qui universa quaecumque sunt, verbo jubet, ratione dispensat, virtute consummat; hic nec videri potest, visu clarior est; nec comprehendi, tactu purior est; nec aestimari, sensu major est: et ideo sic eum digne aestimamus, dum inaestimabilem dicimus ( Cypr. loc. cit. ). Ibi autem Cyprianus quaedam Minucii verba, a nobis omissa, et quibusdam punctis notata, brevitatis haud dubie causa praetermisit.
 
 
-[0406A] {#pl.3.0406a}
+[406A] {#pl.3.406a}
 Minucius: « Nec nomen Deo quaeras: Deus nomen est. Illic vocabulis opus est, cum per singulos propriis appellationum insignibus multitudo dirimenda est. Deo qui solus est, Dei vocabulum totum est . . . . Audio vulgus . . . . Et, Deus magnus est; et, Deus verus est; et, Si Deus dederit; vulgi iste naturalis sermo est. » Cyprianus: « Nec nomen Dei quaeras; Deus nomen est illi. Illic vocabulis opus est, ubi propriis appellationum insignibus multitudo dirimenda est. Deo qui solus est, Deus vocabulum totum est . . . . Vulgus in multis Deum naturaliter confitetur . . . Dici frequenter audimus: O Deus! et, Deus videt; et, Deo commendo; et, Deus mihi reddet; et, Quod vult Deus; et, Si Deus dederit. » (Cypr. ibid. pag. 15.) Videsne quomodo inter Minucii verba Cyprianus sua interjecerit? Minucius insuper de mortuorum hominum imaginibus haec litteris mandaverat: « Sacra facta sunt, quae fuerant assumpta solatia. » De iisdem Cyprianus: « Facta sunt sacra, quae primis fuerant assumpta solatia (Cypr. ibid. pag. 11) . »
 
 
-[0406B] {#pl.3.0406b}
+[406B] {#pl.3.406b}
 Minucius: « Alexander ille magnus Macedo insigni volumine ad matrem scripsit, metu suae potestatis proditum sibi de diis hominibus a sacerdote secretum. » Cyprianus: « Alexander Magnus insigni volumine ad matrem suam scribit, metu potestatis proditum sibi de diis hominibus a sacerdote secretum (Cypr. ibid. pag. 12) . »
 Minucius: « Castores alternis moriuntur, ut vivant, Aesculapius ut in deum surgat, fulminatur. Hercules ut hominem exuat, Oeteis ignibus concrematur. » Cyprianus iisdem adhuc verbis: « Castor et Pollux alternis moriuntur, ut vivant; Aesculapius ut in deum surgat, fulminatur; Hercules ut hominem exuat, Oeteis ignibus concrematur (Cypr. ibid. pag. 11) . »
 
 
-[0406C] {#pl.3.0406c}
+[406C] {#pl.3.406c}
 Minucius: « Apollo Admeti pecus pascit. Laomedonti muros Neptunus instituit, nec mercedem operis infelix structor accepit. » Cyprianus: « Apollo Admeti pecus pavit. Laomedonti muros Neptunus instituit, nec mercedem operis infelix structor accepit (Cypr. ibid.) . »
 Minucius postea de Saturno et Jano haec memorat: « Docuit litteras imprimere, nummos signare . . . . Itaque latebram vocari maluit Latium . . . . et Janiculum Janus. » Cyprianus: « Inde Latium de latebra ejus nomen accepit. Hic litteras imprimere, hic signare nummos in Italia primus instituit . . . De cujus, Jani, nomine Janiculum dictum est (Cypr. ibid.) . »
 
 
-[0406D] {#pl.3.0406d}
+[406D] {#pl.3.406d}
 Minucius: « Antrum Jovis visitur, et sepulchrum ejus ostenditur. » Cyprianus haec totidem plane verbis retulit: « Antrum Jovis in Creta visitur, et sepulchrum ejus ostenditur (Cypr. ibid.) . »
 Minucius: « Pejerante Proculo Deus Romulus. » Cyprianus vero: « Est Romulus, pejerante Proculo deus factus (Cypr. ibid. pag. 12) . »
 Minucius de diis: « Cur si nati sunt, non hodieque nascuntur, nisi forte jam Jupiter senuit, et partus in Junone defecit. » De iisdem Cyprianus: « Si autem aliquando dii nati sunt, cur non hodieque nascuntur, nisi forte Jupiter senuit, aut partus in Junone defecit (Cypr. ibid.) . »
 
 
-[0407A] {#pl.3.0407a}
+[407A] {#pl.3.407a}
 Minucius: « Romanorum deos vernaculos novimus. Romulus, Picus, Tiberius, et Consus, et Pilumnus, ac Picumnus dii. Cloacinam Tatius et invenit, et coluit. Pavorem Hostilius, atque Pallorem: mox a nescio quo Febris dedicata est . . . . sane et Acca Larentia, et Flora meretrices. » Cyprianus: « Romanorum deos vernaculos novimus. Est Romulus . . . Picus, et Tiberius, et Pilumnus et Consus . . . . Deam quoque Cloacinam Tatius et invenit, et coluit: Pavorem Hostilius atque Pallorem: mox a nescio quo Febris dedicata: et Acca et Flora meretrices (Cypr. ibid. pag. 12) . »
 Minucius: « Mars Thracius, vel Jupiter Creticus, vel Juno nunc Argiva, nunc Samia, nunc Poena, nunc Diana Taurica vel mater Idaea, vel Egyptia, illa non numina, sed portenta. » Cyprianus: « Mars Thracius et Jupiter Creticus, et Juno vel Argiva vel Samia vel Poena et Diana Taurica, et Deum Mater Idaea et Aegyptia portenta, non numina (Cypr. ibid. pag. 13) . »
 
 
-[0407B] {#pl.3.0407b}
+[407B] {#pl.3.407b}
 Minucius: « Ante eos, Deo dispensante, diu regna tenuerunt Assyrii, Medi, et Persae, Graeci etiam et Aegyptii. » Cyprianus: « Imperium ante tenuerunt et Assyrii, et Medi, et Persae; et Graecos et Aegyptios regnasse cognovimus (Cypr. ibid.) . »
 Minucius: « Quid Regulus? Nonne auguria servavit, et captus est? Mancinus religionem tenuit, et sub jugum missus est, et deditus. Pullos edaces habuit et Paulus apud Cannas; tamen cum majore reipublicae parte prostratus est. Caius Caesar, ne ante brumam in Africam navigia transmitteret, auguriis et auspiciis renitentibus, sprevit, eo facilius et navigavit et vicit. » Cyprianus: « Regulus auspicia servavit et captus est. Mancinus religionem tenuit et sub jugum missus est: et pullos edaces Paulus habuit, et apud Cannas tamen caesus est. C. Caesar, ne ante brumam in Africam navigia transmitteret, auguriis et auspiciis renitentibus, sprevit, et eo facilius navigavit et vicit (Cypr. ibid.) . »
 
 
-[0407C] {#pl.3.0407c}
+[407C] {#pl.3.407c}
 Minucius de daemonibus: « Spiritus insinceri et vagi a coelesti vigore, terrenis labibus et cupiditatibus degravati . . . . Non desinunt perditi jam perdere, et depravati errorem pravitatis infundere. » Cyprianus simili modo: Spiritus insinceri et vagi, qui posteaquam terrenis vitiis immersi sunt, et a vigore coelesti terreno contagio recesserunt, non desinunt perditi perdere, et depravati errorem pravitatis infundere (Cypr. ibid.) . »
 
 
-[0407D] {#pl.3.0407d}
+[407D] {#pl.3.407d}
 Minucius de iisdem adhuc: « Isti igitur impuri spiritus . . . . sub statuis et imaginibus consecrati delitescunt, et afflatu suo . . . inspirantur vatibus . . . . Nonnumquam extorum fibras animant, avium volatus gubernant, sortes regunt, oracula efficiunt falsis pluribus involuta. Nam et falluntur et fallunt . . . . vitam turbant, somnos inquietant, irrepentes etiam corporibus occulte . . . . terrent mentes, membra distorquent; ut ad cultum sui cogant, ut nidore altarium, vel hostiis pecudum saginati, remissis quae constrinxerant, curasse videantur. » Cyprianus: « Hi ergo spiritus sub statuis atque imaginibus consecratis delitescunt, hi afflatu suo vatum pectora inspirant, extorum fibras animant, avium volatus gubernant, sortes regunt, oracula efficiunt, falsa veris semper in involvunt. Nam et falluntur et fallunt: vitam turbant, somnos inquietant. Irrepentes etiam in corporibus occulte, mentes terrent, membra distorquent . . . . ut ad cultum sui cogant, ut nidore altarium et rogis pecorum saginati, remissis quae constrinxerant, curasse videantur (Cypr. ibid. pag. 14) . »
 
 
-[0408A] {#pl.3.0408a}
+[408A] {#pl.3.408a}
 Minucius rursum de iisdem daemonibus: « Sic occupant animos, ut ante nos incipiant homines odisse, quam nosse; ne cognitos aut imitari possint, aut damnare non possint. » Cyprianus quoque: « Hinc vulgus in odium nostri nominis cogunt, ut nos odisse incipiant homines antequam nosse; ne cognitos aut imitari possint, aut damnare non possint (Cyprian. ibid.) . »
 
 
-[0408B] {#pl.3.0408b}
+[408B] {#pl.3.408b}
 Minucius: « Templum quod ei, Deo, exstruam, cum totus hic mundus, ejus opera fabricatus, eum capere non possit; et cum homo latius maneam, intra unam aediculam vim tantae majestatis includam? Nonne melius in nostra dedicandus est mente, in nostro imo consecrandus est pectore. » Cyprianus vero: « Quod templum habere possit Deus, cujus templum totus est mundus? Et cum homo latius maneat, intra unam aediculam vim tantae majestatis includam? In nostra dedicandus est mente, in nostro consecrandus est pectore (Cypr. ibid. pag. 15) . »
 
 
-[0408C] {#pl.3.0408c}
+[408C] {#pl.3.408c}
 Alia adhuc in hoc Minucii libro occurrunt, quae quidem his similia, quae Cyprianus vel in libro, jam a nobis saepius citato, vel in suis ad Donatum et Demetrianum libris, et alibi scripsit, quae nunc transcribere longius foret. Quamobrem illa, ubi ad confirmandam auctoris nostri sententiam opus erit, inferius proferemus.
 At mirum haud dubie videbitur Cyprianum, tam disertum eruditumque virum, tot unius libelli, a Minucio compositi, loca de verbo exscripsisse ad verbum. Plurimi itaque suum in animum facile inducent Minucium ex Cypriano potius, quam Cyprianum ex Minucio sua esse mutuatum. Sed si Minucius librum suum uti jam ostendimus, prior edidit, non ille certe ex Cypriano, sed Cyprianus ex illo sua desumpsit. Quid vero, quod nec infimi nec obscuri fuit nominis Minucius noster; quippe quem Lactantius eruditione haud mediocri praeditum, et insignem, uti supra observatum est, causidicum appellat, atque ex ejus libro plura haurire non dubitavit. Quidni ergo et Cyprianus?
 
 ### CAPUT III. NOVAE IN MINUCII FELICIS LIBRUM ANNOTATIONES; AC PRIMO EXPENDUNTUR ARGUMENTA, QUIBUS DEUM EXISTERE CAECILIUS NEGAT, ET PROBAT OCTAVIUS.
 
 
-[0408D] {#pl.3.0408d}
+[408D] {#pl.3.408d}
 CAPUT III. NOVAE IN MINUCII FELICIS LIBRUM ANNOTATIONES; AC PRIMO EXPENDUNTUR ARGUMENTA, QUIBUS DEUM EXISTERE CAECILIUS NEGAT, ET PROBAT OCTAVIUS.
 
 ### ARTICULUS PRIMUS. Quid et quomodo in his notis agetur, ac primo inquiritur utrum Christiani ab hac disputatione rejiciendi.
 
 
-[0409A] {#pl.3.0409a}
+[409A] {#pl.3.409a}
 ARTICULUS PRIMUS. Quid et quomodo in his notis agetur, ac primo inquiritur utrum Christiani ab hac disputatione rejiciendi.
 Nihil, ut jam diximus, toto hoc Minucii in libro, si prologum, et epilogum, atque ejusdem Minucii judicium exceperis, aliud occurrit, nisi Caecilii Octaviique disputatio; qua ille ethnicorum, hic Christianorum religionem omnibus ingenii sui viribus propugnare ac tueri connituntur. Sed utriusque argumenta, ac potissimum Octavii ad iniquas Caecilii criminationes responsa, longo sermonum intervallo a se invicem separata, lectoris mentem ita perturbare possunt; ut illorum vim et pondus, nisi iterum iterumque eadem legat et relegat, vix possit perspicere. Ad haec vero, plura in eis strictim summatimque attinguntur, quae tametsi Minucii tempore essent clara et perspicua, multis jam obscura sunt, atque idcirco debent a nobis explicari.
 
 
-[0409B] {#pl.3.0409b}
+[409B] {#pl.3.409b}
 Quamobrem tria nostris in observationibus praestanda esse censuimus Primo quidem quodlibet Caecilii argumentum, et Octavii ad illud responsiones ac confutationes, a se invicem sejunctas, simul et conjunctim proponemus examinabimusque. Secundo ostendimus quid in eis firmum, aut invalidum, verum aut falsum sit. Tertio quae strictius et compressius, vel obscurius dicta sunt, explanare conabimur.
 
 
-[0409C] {#pl.3.0409c}
+[409C] {#pl.3.409c}
 Priore autem contra Christianos argumento Caecilius contendit eos ad hanc de diis disputationem nullo prorsus modo admittendos esse, et a nemine audiendos. Suam vero argumentationem duci posse arbitratur ex duplici eorumdem Christianorum conditione, quarum altera ipsis peculiaris, altera cum caeteris hominibus communis erat. Eos enim ex ultima plebis faece collectos dicit, artium liberalium penitus expertes, illitteratos indoctos plane, ac idiotas, atque idcirco omnino indignos qui « de summa rerum, ac majestate » id est, de Deo, utrum existat, ac quis qualisve sit, disputantes ac decernentes audiantur. Quid vero, quod non modo indignum est, sed etiam, ut ipse ait « indignandum » hujuscemodi honines eo devenisse audaciae, ut certi aliquid de Deo constituant, de quo philosophorum doctissimi nihil hactenus statuere ausi fuissent? Visne ipsamet tibi proferri Caecilii verba? Ecce haec ipsa sunt; « Indignandum omnibus indolescendumque est, audere quosdam et hoc studiorum rudes, litterarum profanos, expertes artium etiam sordidarum, certum aliquid de summa rerum, ac majestate decernere, de qua tot omnibus saeculis sectarum plurimarum usque adhuc ipsa philosophia deliberat. » Rursus vero urget Christianos fuisse « homines deploratae, illicitae ac desperatae factionis, qui de ultima faece collectis imperitioribus, et mulieribus sexus sui facilitate labentibus, plebem profanae conjurationis instituunt, ac tandem latebrosa, inquit, et lucifugax natio in publicum muta, in angulis garrula. »
 
 
-[0410A] {#pl.3.0410a}
+[410A] {#pl.3.410a}
 Neque porro Caecilius solus hanc Christianis, ultimam hominum omnium, rusticitate, et imperitia postremorum, conditionem exprobravit. Nam Celsus et ipsemet ethnicus apud Origenem in eos, tamquam vilissimos omniumque infimos, nihilque nisi coram pueris, mulierculis et fatuis docere aliquid audentes, sic invehitur: Ὁρῶμεν δὴ ποῦ καὶ τοὺς ἐν ταῖς ἀγοραῖς ἐπιῤῥητότατα ἐπιδεικνυμένους, καὶ ἀγείροντας, εἰς μὲν φρονίμων ἀνδρῶν σύλλογον οὐκ ἄν ποτε παρελθόντας, οὐδ ἐν τούτοις τὰ ἑαυτῶν κατατολμήσαντας ἐπιδεικνύειν· ἔνθα δ ἂν ὁρῶσι μειράκια, καὶ οἰκοτρίβων ὄχλον, καὶ ἀνοήτων ἀνθρώπων ὅμιλον ἐνταῦθα ὡθουμένοὺς τε, καὶ καλλωπιζομένους. « Cernimus certe et circumforaneos istos circulatores ostentare ista vulgo jactatissima, non apud coetus hominum prudentium, quod id nequaquam audeant, sed ubicumque animadverterint, adolescentum mediastinorum, et fatuorum turbam eo se ingerere, ibique se venditare. » Et paulo post:Ὁρῶμεν καὶ κατὰ τὰς ἰδίας οἰκιας ἐριουργοὺς, καὶ σκυτοτόμους, καὶ κναφεῖς, καὶ τοὺς ἀπαιδευτοτάτοὺς τε καὶ ἀγροικοτάτους, ἐναντίον μὲν τῶν πρεσβυτέρων, καὶ φρονιμωτέρων δεσποτῶν οὐδὲν φθέγγεσθαι τολμῶντας· ἐπειδὰν δὲ τῶν παίδων ἰδία λάβωνται, καὶ γυναίκων τινῶν σὺν αὐτοῖς ἂν ἁνοήτων, θαύμασι ἄττα διεξιόντας, ὼς οὐ χρὴ προσέχειν τῶ πατρὶ καὶ τοῖς διδασκάλοις, σφίσι δὲ πειθεσθαι. « Videre licet lanificos, sutores, fullones in suis aedibus, et illiteratissimum quemque et rusticissimum coram senioribus et prudentioribus patribus familias nihil audere proloqui. Ubi vero seorsum nacti fuerint pueros eorum, et mulierculas imperitas, mira quaedam disserere, non esse audiendos parentes ac praeceptores, sed sibi credendum (Origen. lib. III, contra Celsum, pag. 141, 144, in 4o) .
 
 
-[0410C] {#pl.3.0410c}
+[410C] {#pl.3.410c}
 Quapropter Gregorius Nazianzenus ita Julianum Apostatam imperatorem irridet: « Hae nostrae, hoc est, Gallilaeorum hae contemptorum et abjectorum hominum narrationes. Haec nos, qui Christum adoramus. Haec piscatorum, et ut ipsi aiunt, imperitorum discipuli. Haec nos, qui cum vetulis sedemus et psallimus. Haec nos longis jejuniis confecti et semianimes. Haec nos, qui frustra vigilamus, atque in nocturnis stationibus nugamur, et tamen vos prosternimus. Ubi sunt grammatici? Ubi consiliarii? Libet enim ab indoctorum nostratium quodam, ut quidem vobis videtur, triumphalem hymnum mutuari » (Gregor. Nazianz. Orat. 4, in Julian. pag. 298 et seq.)
 
 
-[0410D] {#pl.3.0410d}
+[410D] {#pl.3.410d}
 Verumtamen ipsemet Julianus apud Cyrillum Alexandrinum isthaec non tam suae aetatis quam primi Ecclesiae saeculi Christianis vitio vertit: μηδὲ ἤλπισαν εἰς τοῦτο ἀφίξεσθαί ποτε δυνάμεως ὑμᾶς. ἡγάπων γὰρ εἰ θεραπαίνας ἐξαπατήσουσι καὶ δούλους, καὶ διὰ τούτων τὰς γυναῖκας, ἄνδρὰς τε ὄιους Κορνήλιος καὶ Σέργιος, ὧν εἶς ἐὰν φανῆ τῶν τηνικαῦτα γνωριζομένων ἐπιμνήσθεις, ἐπὶ Τιβεριου γὰρ ἤτοι Κλαυδίου ταῦτα ἑγένετο, περὶ πάντων ὅτι ψεύδομαι νομίζετε « Neque sperarunt, inquit, vos eo potestatis venturos umquam. Satis enim habebant ipsi, si ancillas, aut servos deciperent, et per hos uxores et viros, quales Cornelius et Sergius, quorum unus si illustres inter viros ejus aetatis appareat (atqui Tiberii vel Claudii temporibus haec fuerunt), de omnibus me mentiri putatote (Cyril. Alex. lib. VI, contra Julian. pag. 206) . » Caecilius vero asseverare non veretur Christianos sua adhuc aetate fuisse vilissimae plebis illitteratos indoctosque homines.
 
 
-[0411A] {#pl.3.0411a}
+[411A] {#pl.3.411a}
 Atqui absurdum est, ait ille, aut si mavis, indignandum illos de Deo aliquid haud dubitanter decernere, de quo philosophi quamplurimi adhuc deliberant. Neque dixeris id a Caecilio de tot philosophis gratis confictum. Nam Cicero non modo varias ac valde discrepantes asserit fuisse doctissimorum horumce, ut ipse loquitur, hominum de Deo sententias: Sed, « qui deos, inquit, esse dixerant, tanta sunt in varietate ac dissensione constituti; ut eorum molestum sit annumerare sententias. » Et paulo post: « Profecto eos ipsos, qui se aliquid habere arbitrantur, addubitare coget doctissimorum hominum de maxima re tanta dubitatio (Cic. lib. II de Natur. Deor. pag. 195, 197) . »
 
 
-[0411B] {#pl.3.0411b}
+[411B] {#pl.3.411b}
 Verum Octavius, seu potius Octavii nomine Minucius, hanc Caecilii aliorumque ethnicorum argumenmentationem duplici ratione diluit, funditusque evertit. Primum enim Caecilio gratis dat, et concedit Christianos omnes, uti ille falso tamen contendebat, fuisse pauperes, illitteratos, et imperitos. Sed argumentum, inde ab eo desumptum, penitus imbecille et infirmum esse multiplici ratione demonstrat. Quilibet enimvero homines cujusvis aetatis, sexus, et dignitatis, naturaliter sensus et rationis capaces sunt, iisque sapientia non temere, sed a natura inseritur.
 
 
-[0411C] {#pl.3.0411c}
+[411C] {#pl.3.411c}
 Deinde ipsimet gentiles philosophi, atque alii artium inventores, initio, plebeii indocti, ac seminudi fuerant. Quin immo nostrates, inquit Octavius, quamtumvis pauperes, commenti sunt prudentiam, eamque aliis postea tradiderunt. Ingenium ergo nec facultatibus et divitiis datur, nec paratur studio et labore, sed homini cum ipsa sua mente ingeneratum est.
 Denique in disceptationibus et controversiis non tam disputantis auctoritas quaeritur, quam rationum momenta, et veritas. Quod quidem, ut id obiter dicamus, his a Cicerone asseritur verbis: « Non enim, tam auctoritatis (alias auctores) in disputando, quam, rationis momenta quaerenda sunt (Cic. lib. I de Natur. Deor. post init. pag. 197) . » Quapropter qui de Deo rebusque divinis disputat, is eo efficacius veritatem a se propugnari omnibus persuadet, quo magis ejus sermo impolitus, minusque vanae eloquentiae pompa fucatus est. Sed praestat Octavium suis verbis contra Caecilium disputantem audire: « Sciant, ait, omnes homines sine delectu aetatis, sexus, dignitatis, rationis et sensus capaces et habiles procreatos, nec fortuna nactos, sed natura insitos esse sapientiam. Quin ipsos etiam philosophos, vel si qui alii artium repertores in memorias exierunt, priusquam solertia mentis parerent nominis claritatem, habitos esse plebeios, indoctos, seminudos. At vero divites facultatibus suis illigatos, magis aurum suspicere consuesse, quam coelum. Nostrates pauperes et commentos esse prudentiam, et tradidisse caeteris disciplinam. Unde apparet ingenium non dari facultatibus, nec studio parari, sed cum ipsa mentis formatione generari. Nihil itaque indignandum vel dolendum, si quicumque de divinis quaerat, sentiat, proferat; cum non disputantis auctoritas, sed disputationis ipsius veritas requiratur: atque etiam quo imperitior sermo, hoc illustrior est; quoniam non fucatur pompa facundiae et gratia, sed, ut est, recti regula sustinetur. »
 
 
-[0412A] {#pl.3.0412a}
+[412A] {#pl.3.412a}
 Simili plane modo Cyrillus Alexandrinus adversus Julianum eadem objicientem argumentatur: « Quod vero mulierculae crediderint, ac famuli, et obscuri nonnulli homines vocati fuerint, inde Servatoris clementiam vituperat. Sed numquid satius est sentire hominem, in quantum natus est homo, nullo pacto homini antecellere, sed unam per omnes rationem substantiae procedere. Unus quippe omnium ingressus in mundum, et aequalis egressus, ut scriptum est . . . . . Una quidem omnibus hominibus est natura. Illa autem sic comparata est, ut ad quidvis laude dignum sit idonea. Sapiens enim est, et secernere potest a deterioribus meliora. Nihil ergo prohibet, quominus infimae sortis homo sit sapiens, et qui destitutus est pecuniis, justitiam colat, et qui servili est conditione, aequus et honestus videatur . . . . Equidem dixerim ego, virum inopem, si rectum honestumque vivendi genus susceperit, citra comparationem praestare diviti avaro, et servum sapientem hero insano . . . . Videre autem licet eos, qui laude virtutis apud Graecos maxime praestiterunt caeteris, artifices initio fuisse popularemque et sordidam artem exercuisse, quam a parentibus accepissent, non sine tamen admiratione sapientiae. Multos praetermitto. Ad ipsum venio Socratem, Sophronisci filium, qui matre obstetrice genitus, patre autem statuario, eamque artem apprime calluit, neque id sibi dedecori esse putavit (Cyril. Alex. lib. VI contra Julian. pag. 207) . » Graeca Cyrilli verba, quia longius esset hic referre, in ejus libro legere poteris, ubi illud et auctoritate et verbis Porphyrii, ex tertio Historiae Philosophorum libro a se transcriptis, luculentissime probatum, Timaei testimonio confirmat. His addi potest Laertius, qui in Socratis Vita Platonem citat, qui illum Sophronisco patre lapidario, cujus artem postea exercuit, et matre Phaenareta obstetrice natum tradidit. (Laert. lib. II, § 18) . Ei autem suffragantur Valerius Maximus, Suidas, Timon a nobis articulo sequenti laudandus, et alii (Valer. Maxim. lib. III, cap. 4) .
 
 
-[0412D] {#pl.3.0412d}
+[412D] {#pl.3.412d}
 Quid vero, quod Cyrillus ibidem, adhuc eodem Porphyrio teste, demonstrat Platonem palaestris diu primum exercitatum, et athleticis sudoribus, vel, ut quidam aiunt, ex Isthmiis et Pythiis, vel aliis certaminibus ad philosophiam transivisse (Cyrill. Alex. libr. VI advers. Julian. pag. 208) .
 
 
-[0413A] {#pl.3.0413a}
+[413A] {#pl.3.413a}
 Addit praeterea ille Zalmoxim Thracem fuisse Pythagorae servum, et illum multas mulieres, quemadmodum Plato Marcellam, philosophicis imbuisse disciplinis. Huc porro accedit, quod nos alibi de mulieribus philosophis, pictricibus, et poetriis disputavimus (Tom. I, Apparat. lib. III, dissert. II, cap. 18, art. 4, pag. 1155; et cap. 24, art. 3, pag. 25, et seq.) .
 Denique si Minucius hoc nomine, Nostrates, designaverit Hebraeos, qui ethnicis artes et disciplinas tradiderint, id a nobis jam probatum est tom. I, Apparat. lib. II, dissertatione 2, cap. 7, §. 2. pag. 387, ex Justino martyre, et ex Clemente Alexandrino. Ibidem lib. III, dissert. 2, cap. I, art. I, pag. 834, cap. 15, art. I, et seqq.; atque ex iis quae de Thalete, cap. 17, art. I, pag. 1121; de Pythagora, ibidem cap. 17, art. 2; de Platone, ibidem art. 4, atque philosophorum ex sacra nostra Scriptura furtis et expilationibus, cap. 16, art. 2; ac tandem ex artium et scientiarum inventoribus. Ibidem cap. 31, art. I, pag. 1187, et seqq.
 
 
-[0413B] {#pl.3.0413b}
+[413B] {#pl.3.413b}
 Quamvis autem haec Minucii responsio, quae frivolam Caecilii argumentationem funditus evertit, et ipsi et cuilibet, quantumvis moroso homini, plene satisfacere debuerit; secundam tamen ei adjicit. Plane siquidem penitusque pernegat tales suo tempore Christianos fuisse, quales Caecilius tam audacter asseruit, pauperes atque infimae omnium sortis homines indoctos et illitteratos. Non enim « de ultima, inquit, statim plebe consistimus, si honores vestros et purpuras recusamus. » Atque haec profecto nec plura homo modestissimus, quibus id quod Caecilius temere affirmabat, verum esse paucissimis verbis inficiatur.
 
 
-[0413C] {#pl.3.0413c}
+[413C] {#pl.3.413c}
 Sed quod tanta modestia negat illud Origenes, ubi Celso respondet, maximum convicium et impudentem calumniam esse palam asseverat (Orig. lib. III, contr. Cels. pag. 142, et seqq.) . Nec mirum quidem. Nam Tertullianus Minucio paulo antiquior, de se, omnibusque aetatis suae Christianis haec memoriae prodidit: « Hesterni sumus, et vestra omnia implevimus, urbes, insulas, castella, municipia, conciliabula, castra ipsa, tribus, decurias, palatium, senatum, forum: sola vobis relinquimus templa (Tertull. Apolog. cap. 37, pag. 33) . » At certe, qui urbes, forum, castra, decurias, palatium, senatum et tot alia loca implebant, ex his certe plurimi, ut jam diximus, nec infimae sortis erant homines, nec pauperes, nec indocti et illitterati.
 
 
-[0413D] {#pl.3.0413d}
+[413D] {#pl.3.413d}
 At cur, inquiet aliquis, haec et alia a nobis inferius citanda, tam alto Minucius silentio praetermisit? Cur, inquimus et nos, ille vel solo suo exemplo os Caecilii, tam impudenter mentientis continuo non occlusit? Non enim ex infimae plebis faece vir dici potuit, qui ut jam ex locupletissimis testibus Lactantio atque Hieronymo observavimus, Romae insignis causidicus erat. Nobis itaque haud aegre persuadebitur, eum tam modesta moderataque responsione sibi utendum existimavisse; ut ea lenitate ac moderatione adversarium suum ad ejurandos errores suos, christianamque religionem amplexandam facilius alliceret.
 
 
-[0414A] {#pl.3.0414a}
+[414A] {#pl.3.414a}
 Nihil porro ineptius erat, quam illud quod urgebat Caecilius Christianos nationem esse latebrosam, lucifugacem, et in angulis garrulam. Sua enim vero documenta publice praedicabant: sed haec ethnici, ne vera esse negare non possent, audire erubescebant ac verebantur. Sed de his infra fusius.
 Postremo ex dictis evidenter adhuc ostenditur quantumvis variae ac discrepantes fuerint philosophorum gentilium de Deo sententiae, quantumvis de illo dubitaverint, ac, si velis, quidam eum existere negaverint; Christianos tamen, etiamsi pauperes et illitteratos, potuisse de ipso disputare, ac certi statuere aliquid, veramque ferre sententiam.
 
 
-[0414B] {#pl.3.0414b}
+[414B] {#pl.3.414b}
 Frustra ergo Caecilius eos sub orationis finem hortatur, desinant « coeli plagas, et mundi fata et secreta rimari. Satis enim est pro pedibus aspicere, maxime indoctis, impolitis et rudibus. » Quod quidem ex Democrito, cujus fonte Epicurus hortulos suos vanis falsisque opinionibus rigavit, haustum fuisse, docet his verbis Cicero: « Democritus non inscite nugatur, ut physicus, quo genere nihil arrogantius: « Quod ante pedes, nemo spectat; coeli scrutatur plagas. » (Cic., lib. II de Divinat. p. 282, lin. 30.) Nam hoc superbi hominis, litteris et otio intemperanter abutentis, argumentum ex hactenus dictis prorsus eversum est.
 
 ### ARTICULUS II. Expenduntur argumenta quibus Caecilius probare nititur fas Christianis et aliis non esse de Deo disputare.
 ARTICULUS II. Expenduntur argumenta quibus Caecilius probare nititur fas Christianis et aliis non esse de Deo disputare.
 
 
-[0414C] {#pl.3.0414c}
+[414C] {#pl.3.414c}
 Christianos ab omni de Deo disputatione arcendos alia Caecilius probat ratione, quae ipsis cum caeteris hominibus plane communis est. Eam etenim objicit esse naturae humanae infirmitatem; ut nemini quae supra nos coelo suspensa, aut infra in terrae visceribus posita, scire, aut scrutari concedatur: « Absit, inquit ille, ab exploratione divina humana mediocritas, cum neque quae supra nos coelo suspensa . . . . . neque quae infra terram . . . . . scire sit datum, aut scrutari permissum. » Unicuique siquidem sufficit, si « secundum vetus sapientis oraculum nosmetipsos noverimus. » Alludit autem ad celeberrimum illud adagium, γνῶθι σεαυτόν, « Nosce te ipsum; » quod nos alibi ab aliis Thaleti, ab aliis Chiloni, atque etiam Pythiae adscriptum annotavimus (Tom. I Apparat. lib. III, diss. 2, cap. 14, art. 3, pag. 1097; et cap. 19, art. 4, pag. 1170) .
 
 
-[0414D] {#pl.3.0414d}
+[414D] {#pl.3.414d}
 Addit Caecilius quod si aliquando insano ineptoque labori indulgentes, ultra humilitatis nostrae terminos evagemur, hunc errorem vanis formidolosisque Christianorum opinionibus non esse implicandum. Non vult ergo ullam a Christianis de Deo rebusque divinis institui disputationem, satisque ipsis esse, si se ipsos noverint.
 Magna autem, uti quidem ipsi videbatur, Socratis, qui divino oraculo hominum sapientissimus renuntiatus est, auctoritate testimonioque, illud stabilire et confirmare nititur: « Si philosophandi, ait, libido est, Socratem, sapientiae principem, quisque vestrum tantus est, si poterit, imitetur. Ejus viri quoties de coelestibus rogabatur, nota responsio est: QUOD SUPRA NOS NIHIL AD NOS. Merito ergo de oraculo testitimonium meruit prudentiae singularis. Quod oraculum ipse praesensit, idcirco universis esse praepositum, non quod omnia comperisset, sed quod nihil se scire didicisset. Ita confessae sapientiae summa prudentia est. »
 
 
-[0415A] {#pl.3.0415a}
+[415A] {#pl.3.415a}
 Haec autem a Caecilio non inconsiderate dicta fuisse inde probatur, quod de eodem Socrate Cicero litteris similiter mandavit: « Socrates mihi videtur, id quod constat inter omnes, primus a rebus occultis, et ab ipsa natura involutis . . . . . avocavisse philosophiam, et ad vitam communem adduxisse; ut de virtutibus et vitiis, omninoque de bonis rebus et malis quaereret: coelestia autem aut procul esse a nostra cogitatione censeret, vel si maxime cognita essent, nihil tamen ad bene vivendum conferre. Hic in omnibus fere sermonibus, qui ab iis, qui illum audierunt, perscripti varie, copiose sunt, ita disputat, ut nihil affirmet ipse, refellat alios: nihil se scire dicat, nisi idipsum; eoque praestare caeteris, quod illi, quae nesciant, scire se putent: ipse se nihil scire id unum sciat; ob eamque rem se arbitrari ab Apolline omnium sapientissimum esse dictum, quod haec esset una omnis sapientia, non arbitrari sese scire, quod nesciat (Cic. lib. I Acad. quaest. pag. 5, lin. 41, et seqq.) . » Quis autem facile sibi persuaderi non sinet haec et alia Ciceronis verba, alibi a nobis, ubi de eodem Socrate agebamus, relata, Caecilii dictis ita consentanea esse; ut hunc inde sua hausisse haud prorsus absurde suspicandi locum nos habere videamur (Tom. II Apparat. lib. III, dissert. 2, cap. 17, art. 5, pag. 1133, et seqq.) ?
 
 
-[0415C] {#pl.3.0415c}
+[415C] {#pl.3.415c}
 Porro autem hujusce Apollinis in Socratis laudem oraculi rursus Cicero aliis in libris (Cicer. lib. de Senect. pag. 417, lin. 12; et lib. de Amicit. pag. 419, lin. 43, et pag. 429, lin. 22.) , Pausanias (Pausan. lib. I, pag. 20) , Plinius (Plin. lib. VII natur. Hist. cap. 31) , Solinus (Solin. cap. I, pag. 11) , Valerius Maximus (Valer. Max. lib. III, cap. 4) , aliique quam plures meminere. Laertius vero illud sic a Pythia fusum testatur: Ἀνδρῶν ἁπάντων Σωκράτης σοφώτατος· Mortalium omnium Socrates sapientissimus. (Laert. l. II in Vit. Socr. § 37.) Martyr autem Justinus (Justin. Cohortat. ad Graec. pag. 33) , eamdem ac Caecilius et Cicero, hujus oraculi rationem protulit. Lucianus vero (Lucian. de Saltat. pag. 507; Dial. Amor. pag. 583; et Dial. de Sectis, pag. 304) , postquam illius mentionem semel atque iterum fecit, de ipsomet Socrate haec in verba loquitur: Ὅς ἐκεκράγει πρὸς ἅπαντας, οὐχ ὅπως μη πάντα ἀλλὰ μήδ ὅλως εἰδέναι τὶ, ἢ τοῦτο μόνον, ὅτι ὀυκ οἶδε. « Omnium testimonio professus est, se non tantum omnia, sed in universum nihil nosse, aut hoc tantum se scire, quod nesciret. »
 
 
-[0416A] {#pl.3.0416a}
+[416A] {#pl.3.416a}
 Theodoretus porro (Theodor. de Graec. affect. curat. serm. 2, pag. 488; ibid. serm. 4, pag. 531) , qui Pythiae hoc oraculum attribuit, alicubi Xenophontis verba refert (Xenoph. lib. I Memorab. pag. 710; et lib. IV, pag. 815) , quibus narrat quomodo Socrates quoslibet homines a coelestium divinarumque rerum investigatione dehortabatur; asserebatque eos, qui illas rimari conabantur, aut fatuos esse, aut in maximo stultitiae periculo. Xenophontis autem verba integra in ejus libris, et adhuc a Cyrillo Alexandrino (Cyrill. l. V contra Julian. pag. 180) , et Gellio citata reperies (Gellius. lib. IV Noct. Alt. cap. 4) . Laertius nihilominus (Laert. lib. II, § 37 et 45) ejusdem Xenophontis testimonio (Xenoph. lib. I Memorab. pag. 726) probat Socratem de Providentia Dei aliquando disputasse: et laudatus ab eo Xenophontis locus in ipsius libris revera invenitur.
 
 
-[0416B] {#pl.3.0416b}
+[416B] {#pl.3.416b}
 Citatum tandem a Caecilio ejusdem Socratis adagium: « Quod supra nos, nihil ad nos, » a Lactantio (Lactant. lib. III, de falsa Sapient. cap. 20, pag. 308) , his profertur verbis: « Celebre hoc proverbium Socrates habuit: Quod supra nos, nihil ad nos. » Hieronymus vero sic illud contra Rufinum adhibet: « Totam mihi physicam opponis, ut frustra ad ethicam transiens Socrates dixerit: Quae supra nos, nihil ad nos (Hieronym. Apologet. advers. Rufin. lib. II, longe post medium) . » Caeterum Caecilius ex his concludit imitandam esse Arcesilae, Carneadis, Simonidis, et Academicorum in summis, ac potissimum de diis, tutam dubitationem. Vides certe quibus fundamentis nitatur haec Caecilii, sive ethnici hominis argumentatio. Jam vero quid ad eam respondeat Octavius, examinemus.
 
 ### ARTICULUS III. Exponuntur Octavii responsa, quibus superiora Caecilii argumenta diluit et evertit.
 
 
-[0416C] {#pl.3.0416c}
+[416C] {#pl.3.416c}
 ARTICULUS III. Exponuntur Octavii responsa, quibus superiora Caecilii argumenta diluit et evertit.
 Fatetur quidem Octavius, ac Caecilio concedit hominem nosse se ipsum debere, atque attento circumspicere animo, quid ipse, et unde sit, utrum ex elementis, vel atomis concretus, vel a Deo factus et creatus. Sed hoc, inquit, ab illo sciri non potest, nisi Deum cognoscat. Deinde vero sicut caetera animantia prona, atque ad hoc nata, ut solum pabulumque conspiciant; ita homo vultum sublimem et erectum habet, ut humi non repat, sed attollendo ad coelum oculos, omnemque mundi ornatum contemplando, ad Dei perveniat cognitionem. Quid vero, quod fas illi non est, ingerentem sese oculis sensibusque nostris divinam ignorare claritatem? Quae enim infra, circa, supraque ipsum, quae ante pedes suos, et in coeli plagis sunt posita, si lustraverit; tum illico apertissime comperiet esse aliquod praestantissimae mentis numen, a quo creata omnis natura movetur, alitur et gubernatur. Et hoc quidem ex primo Ciceronis de Natura Deorum libro eum decerpsisse jam vidimus. Christiani igitur id constantissime asserentes, nullis se vanis aut formidolosis opinionibus implicabant.
 
 
-[0417A] {#pl.3.0417a}
+[417A] {#pl.3.417a}
 Ab objecta vero Socratis auctoritate ille facillime se se expedit, et eam paucissimis verbis elevat, planeque conficit. Postquam enim multa, quibus Deum existere probaverat, certa esse ostendisset, tum continuo haec adjecit: « Proinde Socrates scurra Atticus viderit, nihil se scire confessus, testimonio licet fallacissimi daemonis gloriosus. » Nec ibi quidem ille plura, sed quae abunde sufficiunt ad ea omnia penitus destruenda, quae ex Socratis auctoritate decerpta erant Caecilio enim libenter largitur Socratem se nihil scire confessum quidem esse, sed ibidem asserit illum fuisse « scurram Atticum. » Quo autem auctore id dixerit, si quaeras, tibi respondebit Cicero eum ita a Zenone appellatum: Zeno quidem, inquit, non eos solum qui tum erant, Apollodorum, Syllum caeterosque figebat maledictis: sed Socratem ipsum, parentem philosophiae, latino verbo utens, scurram Atticum fuisse dicebat (Cic. lib. I, de Natur. Deor. pag. 209, lin. 9) . » Quapropter Lactantius hanc ipsam in rem, eodem Zenone citato, his Socratem verbis exagitat: « Per canem et anserem dejerebat. O hominem scurram, ut ait Zeno Epicureus, ineptum, perditum, desperatum, si cavillari voluit religionem; dementem, si hoc serio fecit, ut animal turpissimum pro Deo habuerit. » (Lactant. lib. III de falsa Sapient. cap. 20, pag. 309.) Ita quidem ille certe probat Socratem jure merito, a Zenone, quamvis Epicureo, scurram appellatum; quandoquidem si per canem et anserem jocose juravit, religionem irrisit, et cavillatus est. Si autem serio, demens profecto fuit, qui turpissimum animal, non secus atque Aegyptii, pro Deo habebat. Inde procul dubio Timon in Sillis hunc philosophum his depinxit versibus: Ἐκ δ ἄρα τῶν ἀπέκλινε λιθοξόος, ἐννομολέσχης. Ἑλλήνων ἐπαοιδὸς, ἀκριβολόγους ἀποφήνας, Μυκτὴρ ῥητορόμυκτος, ὑπαττικὸς, εἰρωνευτής. Fluxit ab his legumque loquax lapidumque politor, Graecorum vates, imposturaeque magister, Derisor, rhetorque subatticus, et simulator. (Laert. lib. II in Vit. Socrat. § 19.) Nec est quod aliquis objiciat, Socratem a Graecis, ut testatur Cicero εἴρωνα vocatum, id est, festivum, facetum, elegantem (Cic. lib. II de Orat. pag. 167; et in Bruto, pag. 240, lib. II Acad. quaest. pag. 14; lib. II de Offic. pag. 365) ; quippe qui sale Attico, seu verbis gravitate salsis, alios philosophos, qui sibi sapientiam ascivisse venditabant, numquam non insectabatur: cum vero Epicurei gravius id ferrent, illum contumeliosissimo scurrae dicterio verberarunt. Quis enim negaverit hominem, qui nihil, ne Deum quidem ipsum se scire profitebatur, ab aliis ethnicis philosophis, atque a Minucio et Lactantio « scurram » , vel quod mitius est « scurram Atticum » recte vocitari.
 
 
-[0417D] {#pl.3.0417d}
+[417D] {#pl.3.417d}
 Porro autem Minucius acute omnino et facete Socratem illum corripit, qui de Apollinis testimonio gloriabatur. Fallacissimi quippe daemonis oraculum erat, quod sane sicut et alia ab ethnicis jactitata, ab impiis daemonibus fusum profectumque fuisse, quemadmodum infra videbimus, demonstrat. Unde optime quidem Tertullianus in hoc ipsum Apollinis oraculum, quo, inquit, « Socratem Apollo sapientissimum omnium cecinit, sic exclamat: O Apollinem inconsideratum! Sapientiae testimonium reddidit ei viro, qui negabat deos esse (Tertull. Apolog. cap. 46, pag. 40) . »
 
 
-[0418A] {#pl.3.0418a}
+[418A] {#pl.3.418a}
 Socratis itaque auctoritate sic eversa, citatum deinde a Caecilio Arcesilae, Carneadis, aliorumque Academicorum testimonium plane penitusque corruat necesse est. Nam hi, sicut et ipse Caecilius fatetur, Socratis discipuli fuerunt, ejusdemque opinionis assertores: « Hoc fonte » Caecilii verba sunt, « defluxit Arcesilae, et multo post Carneadis, et Academicorum plurimorum in summis quaestionibus tuta dubitatio: quo genere philosophari et caute indocti possunt, et docti gloriose. » Hanc autem Arcesilae, Carneadis, et aliorum Academicorum opinionem clarissime explicat Cicero, lib. III de Orat. pag. 193; lib. II de Finib. pag. 58: lib III de Offic. pag. 390: de Divinat. lib. II, pag. 301: praecipue lib. I Academ. quaest. pag. 10, et lib. IV, pag. 15, 14, et seqq.; et Diogenes Laertius lib. IV de Vit. et Dogmat. Philosoph. ubi utriusque Arcesilae et Carneadis vitam scripsit. Augustinus lib. XIX de Civitat. cap. 18, et lib. III, cont. Academ. pag. 284. Gellius lib. XI Noct. Attic. cap. 5, ubi Academicos inter et Pyrrhonios quid discriminis intersit, perspicue enucleat; Vossius, Jonstonus, et alii, qui de philosophis eorumque sectis plura litteris mandaverunt. Nos autem de vana Academicorum secta, ac nominatim de Arcesilao et Carneade, tomo primo hujusce Apparatus lib. III, dissert. 2, cap. 17, art. 5, pag. 1134 disputavimus. Quis porro non intelligit quo jure Minucius, confutato rejectoque Socrate, horum omnium opiniones, et testimonium flocci nihilique facit, ac penitus adspernatur?
 
 
-[0418C] {#pl.3.0418c}
+[418C] {#pl.3.418c}
 Non majoris illud apud eum est pretii, quod ex Simonide paulo fusius urget Caecilius. « Quid? Simonidis Melici, inquit, nonne admiranda omnibus et sectanda cunctatio est? Qui Simonides cum de eo quid et quales arbitraretur deos, ab Hierone tyranno quaereretur, primo deliberationi diem petiit, postridie biduum prorogavit, mox alterum tantum admonitus adjunxit; postremo cum causas tantae morae tyrannus inquireret, respondit ille quod sibi quanto inquisitio tardior pergeret, tanto veritas fieret obscurior. » A Cicerone autem haec mutuatus esse videtur. Latinus enim orator eadem sic narrat: « Rogas me quid aut qualis sit Deus? Auctore utar Simonide, de quo cum quaesivisset hoc idem tyrannus Hiero, deliberandi causa sibi unum diem postulavit. Cum idem ex eo postridie quaereret, biduum petivit; cum saepius duplicaret numerum dierum, admiransque Hiero quaereret, cur ita faceret: Quia quanto, inquit, diutius considero, tanto mihi videtur obscurior (Cic. lib. I de Natur. Deor. pag. 204, lin. 12, et seqq.) . » Ibi vero Simonides ab eodem Cicerone « Poeta suavis » appellatur, atque inde, ut ait Suidas, Μελικέρτης, Melicertus, propter suavitatem vocatus. Quapropter corrupte in manuscripto regio Minucii nostri codice legitur Simonidis Melchi, nec male in editis Melici restitutum. Illius autem Pausanias meminit, et Aelianus, patria Ceum fuisse testificatur. Nos autem de illo jam disseruimus (Pausan. lib. I Atti. pag. 2, Aelian. lib. IV Variar. Hist. cap. 15, lib. IX, cap. ult. et lib. XII, cap. 25. Tom. I, Apparat. lib. III, dissert. 2, cap. ult. art. ult. pag. 1284) .
 
 
-[0419A] {#pl.3.0419a}
+[419A] {#pl.3.419a}
 Quam vili porro Minucius pendat non solum hunc Simonidem, vel Arcesilaum et Carneadem, sed etiam Pyrrhonem aliosque omnes Academicos et gentiles philosophos, ex his ejus verbis collige: « Arcesilas, et Carneades, et Pyrrho, » de quo Laertius, Eusebius, et alii, nosque alibi, « et omnis Academicorum multitudo deliberet; Simonides etiam in perpetuum comperendinet: philosophorum supercilia contemnimus, quos corruptores et adulteros novimus, et tyrannos, et adversus sua vitia facundos. Nos non habitu sapientiam, sed mente praeferimus; non eloquimur magna, sed vivimus: gloriamur nos consecutos, quod illi summa intentione quaesiverunt, nec invenire potuerunt (Laert. lib. IX in Vita Pyrrh. Euseb. lib. XIV, Praepar. Evang. cap. 17 et 18, pag. 350) . »
 
 
-[0419B] {#pl.3.0419b}
+[419B] {#pl.3.419b}
 Similiter Cyprianus, qui ex his verbis quaedam in suum de Bono Patientiae librum sic transtulit: « Philosophos nec humiles videmus esse, nec mites, sed sibi multum placentes, sed hoc ipso quod sibi placeant, Deo displicentes . . . Nos autem, qui philosophi non verbis, sed factis sumus, non vestitu sapientiam, sed veritate praeferimus, qui virtutum conscientiam magis, quam jactantiam novimus: qui non loquimur magna, sed vivimus (Cypr. lib. de Bono Patient. post init. pag. 210, et seqq.) . »
 
 
-[0419C] {#pl.3.0419c}
+[419C] {#pl.3.419c}
 Caeterum Tertullianus, de quo nos suo loco (Dissert. in Tertull. cap. 4, art. 4) , eadem de Thalete, quae Minucius de Simonide hunc retulit in modum: « Quid Thales ille princeps physicorum sciscitanti Croeso de Divinitate certum renuntiavit, commeatus deliberandi saepe frustratus (Tertull. Apologet. cap. 46, pag. 40) . Recte ergo Minucius concludit neque humanam infirmitatem, neque professam philosophorum ignorationem prohibere umquam potuisse, quin Christiani de Deo coelestibusque rebus disputarent. Nam ante Minucium nostrum Tertullianus citato jam loco dixerat: « Deum quilibet opifex christianus et invenit et ostendit, et exinde totum, quod in Deo quaeritur, re quoque assignat: licet Plato affirmet factitatorem universitatis neque inveniri facilem, et inventum in omnes enarrari difficilem. » Denique ibi Tertullianus, ut fusius suo loco ostendemus, ea probat quae de philosophorum vitiis dixit Minucius.
 
 ### ARTICULUS IV. Examinantur argumenta, quibus Deum existere negat Caecilius, et Octavius demonstrat.
 
 
-[0419D] {#pl.3.0419d}
+[419D] {#pl.3.419d}
 ARTICULUS IV. Examinantur argumenta, quibus Deum existere negat Caecilius, et Octavius demonstrat.
 
 
-[0420A] {#pl.3.0420a}
+[420A] {#pl.3.420a}
 Cum Caecilius sua in disputatione partes officiumque Academicorum, uti diximus, sustineat, nihil mirum, si ab ipso orationis exordio asseveranter affirmet, nullo plane negotio probari posse « omnia in rebus humanis dubia, incerta, suspensa, magisque omnia verisimilia, quam vera. » Quamvis autem tam absurdae insulsaeque propositionis falsitas a nobis post Octavium in superioribus articulis abunde demonstrata sit, inde tamen Caecilius conficere conatur nemini hactenus certum exploratumque fuisse utrum Deus existat: « Sint principio, inquit, omnium semina, natura in se coeunte, densata, quis hic auctor Deus? Sint fortuitis concursionibus totius mundi membra coalita, digesta, formata, quis Deus machinator? Sidera licet ignis accenderit, et coelum licet materia sua suspenderit, licet terram fundaverit pondere, et mare licet influxerit liquor, unde haec religio, unde formido, quae superstitio est? » At his certe verbis Caecilius rejecta ab aliis philosophis Democriti et Epicuri opinione, qua ut Cicero aliique aiunt, atomorum motu et concursione omnia formata esse arbitrabantur, verum Christianorum de Deo documentum labefactare molitur (Cic. lib. I de Fin. pag. 41, et seqq. et lib. I Acad. Quaest. pag. 4; et lib. I de Nat. Deor. pag. 203, 204, et seqq.; Laert. lib. IX et X, in Democ. et Epic. Vita. Theodoret. serm. 2, pag. 487, et serm. 4, pag. 528, Gassend. tom. I, pag. 256, et seqq. tom. Synt. philosop. Epicur. part. 2, § I, cap. 15; et nos. tom. I. Apparat. pag. 435 et 1136) . Apud ipsum enim Ciceronem Velleius Epicureus Platonis de Deo sententiam refellere eadem argumentatione connisus est: « Quibus, inquiebat, oculis intueri potuit vester Plato fabricam illam tanti operis, quae construi a Deo, atque aedificari mundum facit? Quae molitio? quae ferramenta? qui vectes? quae machinae? qui ministri tanti muneris fuerunt? Quemadmodum autem obedire et parere voluntati architecti aer, ignis, aqua, terra potuerunt! Unde vero ortae illae quinque formae, ex quibus reliqua formantur, apte cadentes ad animum efficiendum, pariendosque sensus. Longum est iter ad omnia, quae talia sunt; ut optata magis, quam inventa videantur (Cic. lib. de Nat. Deor. pag. 198, lin. 22) ? »
 
 
-[0420D] {#pl.3.0420d}
+[420D] {#pl.3.420d}
 At Caecilius haud dubie existimabat hoc Ciceronis cuniculo omnes expugnari philosophorum de Deo opiniones. Si enim fortuito atomorum motu et concursu cuncta composita sunt, atque elementa sine ullo artifice vel auctore in se ipsa refluunt ac revolvuntur, nullus profecto Deus existit, aut certe dubium illud incertumque est.
 Sed recte respondet Octavius, eos, qui mundum omnemque ejus ornatum frustis quibusdam seu atomis temere, ac fortuito sibi cohaerentibus, conglobatum esse censent, videri nec mentem, nec sensum nec oculos habere. Prius vero Cicero dixerat: « Hic ergo non mirer esse quemquam, qui sibi persuadeat corpora quaedam solida atque individua vi et gravitate ferri, mundumque effici ornatissimum et pulcherrimum ex eorum corporum concursione fortuita? Hoc qui existimat fieri potuisse, non intelligo cur non idem putet, si innumerabiles unius et viginti formae litterarum, vel aureae, vel qualeslibet aliquo conjiciantur, posse ex his in terram excussis, annales Ennii, ut deinceps legi possint, effici. Quod nescio an ne in uno quidem versu possit tantum valere fortuna . . . . . Quod si mundum efficere potest concursus atomorum, cur porticum, cur templum, cur domum, aut urbem non potest, quae sunt minus operosa, et multo quidem faciliora? Certe ita temere de mundo effutiunt, ut mihi quidem numquam hunc admirabilem coeli ornatum, qui locus est proximus, suspexisse videatur (Cic. lib. II de Natur. Deor. pag. 228, lin. 6) . » Neque semel id dixisse contentus, alio in libro brevius quidem, sed non minus perspicue repetit: « Esse, inquit, praestantem aliquam aeternamque naturam, et eam suspiciendam admirandamque hominum generi, pulchritudo mundi, ordoque rerum coelestium cogit confiteri (Idem, lib. de Divinat. pag. 301, lin. 22) . »
 
 
-[0421B] {#pl.3.0421b}
+[421B] {#pl.3.421b}
 Nec est quod nobis atheus nescio quis, aut pertinax incredulus objiciat Ciceronem academicam sectam secutum fuisse, qui omnia incerta esse opinabatur, atque utrum verus Deus, aut alii gentilium dii exsisterent revera dubitabat. Non enim quaerimus quid ille sentiret, nec utrum timore aliquo non auderet, quem cognoscebat verum Deum, palam confiteri. Sed expendimus quanti momenti sit illius argumentum. Atqui nemo est sani capitis homo, qui negare possit eo invictissime demonstrari unicum existere Deum, rerum omnium creatorem et rectorem. Quoquo enimvero oculos, uti ait Octavius, sive sursum, sive deorsum, sive ultro citroque vertat, tam facile, quam certo comperiet esse aliquod praestantissimae mentis unmen, a quo omnia facta sunt, ac gubernantur.
 
 
-[0421C] {#pl.3.0421c}
+[421C] {#pl.3.421c}
 Uterque autem et Cicero et Octavius illud haud brevi rerum creatarum enarratione manifestissime comprobant. Et Octavius quidem ex coelo, rapidoque ejus, ac solis et lunae rato statoque motu; ex ejusdem lunae senio et labore, id est, variis illius erroribus sive incrementis et decrementis, uti ex Cicerone mox citando, atque Marone intelligere est (Virgil. lib. II Georg. v. 478) ; item lucis ac tenebrarum continuata vicissitudine, siderum ordine ac dispositione; stabili frugum, et quatuor anni tempestatum varietate; mari suis orarum littorumque finibus circumscripto; reciprocatis Oceani aestibus; perenni fluminum fluviorumque cursu, rectis montibus, collibus flexis, porrectisque campis; naturali animantium tutela; ac praecipue hominis pulchritudine, illiusque membris, quorum nullum nisi necessitatis aut decoris causa formatum, atque ipsa hominum omnium figura; qua etsi sibi videantur similes, certis tamen lineamentis singuli dissimiles inveniuntur; ac tandem ex indita unicuique aut ratione nascendi, aut generandi cupidine.
 
 
-[0422A] {#pl.3.0422a}
+[422A] {#pl.3.422a}
 Cicero autem hanc inductionem longe fusius prosequitur, atque plurimam totius secundi de Natura Deorum libri partem, in eam explicandam enucleandamque (Cicer. lib. II de Natur. Deor. pag. 228, et seqq.) . Longius profecto esset, et parum utile ea omnia, quae ab illo, more suo elegantissime dicta, et a Minucio nostro delibata sunt, hic transcribere; vel eo maxime, quod a quolibet apud eum facile videri possint. Satis itaque nobis erit si observemus ibi nos a Cicerone, quantumvis Academicorum sectatore, admoneri hoc argumentum non modo a quibusdam tractari philosophis, ac nominatim a Cleanthe, sed omnes etiam philosophos debuisse eo plane penitusque convinci. « Nam philosophi, inquit, debuerunt, si forte eos primus adspectus mundi conturbaverat, postea cum vidissent motus ejus finitos, et aequabiles, omniaque ratis ordinibus moderata, immutabilique constantia, intelligere inesse aliquem non solum habitatorem in hac coelesti ac divina domo, sed etiam rectorem ac moderatorem, et tamquam architectum tanti operis, tantique muneris (Lib. II de Nat. Deor. pag. 227; ibid. p. 216) . » Alia his plane similia eodem in libro jam dixerat. Sed adire adhuc poteris Philonem Judaeum, auctorem libri de Monarchia, et Quaestionum graecarum, Athenagoram, Theophilum Antiochenum, Irenaeum, Lactantium, Athanasium et alios.
 
 
-[0422B] {#pl.3.0422b}
+[422B] {#pl.3.422b}
 Quid vero, quod non hi tantummodo ethnici, Judaei, ac Christiani scriptores, sed recentiores etiam scholastici, ac praesertim D. Thomas, qui ad demonstrandam, uti hi loquuntur, Dei existentiam, hoc argumento, eoque aliis tanto gravioris momenti, utuntur, quanto ab omnibus facilius percipi intelligique potest. Quamobrem Apostolus inde asseveranter pronuntiat neminem esse hominem, qui possit ullam prorsus ignorati a se Dei habere excusationem. Nam « Invisibilia, inquit, ipsius a creatura mundi per ea, quae facta sunt, intellecta conspiciuntur. Sempiterna quoque ejus virtus et divinitas; ita ut sint inexcusabiles (Roman. I, 20) . » Hinc Tertullianus: « Et haec ait, est summa delicti nolentium recognoscere, quae ignorare non possunt (Tertull. Apolog. cap. 17, pag. 18) . » Cyprianus vero iisdem pene verbis: « Atque est summa delicti, nolle agnoscere, quem ignorare non possis (Cypr. lib. de Idol. Vanit. p. 14) . » Quod quidem ante utrumque a Clemente Alexandrino assertum vidimus (tom. I Appar. dissert. 2, cap. 6, art. 1, pag. 948) .
 
 ### ARTICULUS V. Expenditur aliud Minucii argumentum, quo Deum intimo hominum sensu, ac ipsa eorum conscientia cognitum, revera existere demonstrat.
 
 
-[0422D] {#pl.3.0422d}
+[422D] {#pl.3.422d}
 ARTICULUS V. Expenditur aliud Minucii argumentum, quo Deum intimo hominum sensu, ac ipsa eorum conscientia cognitum, revera existere demonstrat.
 Ethnicos Minucius noster a creaturis, mirandoque prorsus totius mundi ornatu, ad se ipsos, intimumque eorum sensum, ac propriam uniuscujusque conscientiam revocat. Dei quippe revera exsistentis idea, et cognitio, inquit, illorum animis adeo insita ingenitaque est; ut non modo philosophi, ac docti, sed plebeii etiam et indocti, natura duce, eum existere palam aperteque variis in occasionibus confiteantur. « Quid, inquit Minucius, quod omnium de isto habeo consensum? Audio vulgus, cum in coelum manus tendunt, nihil aliud, quam Deum dicunt: et, Deus magnus est; et, Deus verus est; et, Si Deus dederit. Vulgi iste naturalis sermo est, aut Christiani confitentis oratio? »
 
 
-[0423A] {#pl.3.0423a}
+[423A] {#pl.3.423a}
 Praeterea ibi ille continenter adjecit ethnicos, falso Jovis deorumque suorum nomine, verum ipsummet Deum reipsa appellare. « Qui Jovem, inquit, principem volunt, falluntur in nomine, sed de divina potestate consentiunt. » Eadem plane Cyprianus, ut antea vidimus, scriptis tradidit. Sed utrique praeiverat Tertullianus, qui in eosdem ethnicos simili plane modo argumentatur: « Vultis, inquit, ex animae ipsius testimonio comprobemus » unum videlicet dumtaxat rerum Deum exsistere? « Quae licet carcere corporis pressa, licet institutionibus pravis circumscripta, licet libidinibus ac concupiscentiis evigorata, licet falsis deis exancillata; cum tamen resipiscit, ut ex crapula, ut ex somno, ut ex aliqua valetudine, Deum nominat, hoc solo, quia proprie verus hic unus Deus bonus et magnus; » ita codices manuscripti antiquiores et melioris notae, quemadmodum suo loco videbimus. « Et, quod Deus dederit, omnium vox est. Judicem quoque contestatur illum: Deus videt: et, Deo me commendo; et, Deus mihi reddet. O testimonium animae naturaliter christianae! Denique pronuntians haec, non ad Capitolium, sed ad coelum respicit. Novit enim sedem Dei vivi. Ab illo enim et inde descendit (Tertull. Apolog. cap. 17, p. 18) . »
 
 
-[0423C] {#pl.3.0423c}
+[423C] {#pl.3.423c}
 Sed haec ille adhuc fusius alio in libro prosequitur. Quae quidem omnia describere cum longius foret, nonnulla, atque ea in primis, quae ad secundum Minucii nostri locum faciunt, proferemus: « Te palam, inquit, et tota libertate, qua non licet nobis, domi ac foris audimus ita pronuntiare: Quod Deus dederit: et, Si Deus voluerit. Ea voce et aliquem esse significas, et omnem illi confiteris potestatem, ad cujus spectas voluntatem: simul et caeteros negas deos esse, dum suis vocabulis nuncupas, Saturnum, Jovem, Martem, et Minervam. Solum Deum confirmas, quem tantum Deum nominas; ut cum illos interdum deos appellas, de alieno, et quasi pro mutuo usa videaris. De natura quoque Dei, quam praedicamus, nec te latet. Deus bonus, Deus benefacit, tua vox est (Lib. de Testimon. animae cap. 2, pag. 81) . » In libro quoque ad Scapulam: « Populus, inquit, acclamans Deo Deorum, qui solus potens est, in Jovis nomine, Deo nostro testimonium reddidit (Idem, lib. ad Scapul. cap. 4, pag. 87) . »
 
 
-[0423D] {#pl.3.0423d}
+[423D] {#pl.3.423d}
 At illud, inquit, est « testimonium animae naturaliter christianae, » in hoc videlicet, quod insitam a natura habeat veri Christianorum Dei cognitionem. Non enim minus perspicue, sicut suo loco videbimus, alibi affirmat fieri, non nasci Christianos. Quamobrem Minucius noster dixit: « Vulgaris iste naturalis sermo est, aut christiani confitentis » Deum scilicet existere « oratio. » Ubi vero hoc primum ac praecipuum verae religionis documentum variis comprobavit philosophorum gentilium testimoniis, ex iis concludit « aut nunc Christianos esse philosophos, aut philosophos jam tunc fuisse Christianos, » in hoc, quod verum Deum, non vero alia Christianae religionis placita agnoverint. Sed de hoc adhuc in nostra de Tertulliani Apologetico dissertatione.
 
 
-[0424A] {#pl.3.0424a}
+[424A] {#pl.3.424a}
 Caeterum eodem plane, quo ille, et Minucius noster, modo argumentatur Arnobius: « Da, inquit, verum judicium, et haec omnia circumspiciens, quae videmus, magis an sint dii caeteri, dubitabit, quam in Deo cunctabitur, quem esse omnes naturaliter scimus, sive cum exclamamus: O Deus! sive cum illum testem constituimus improborum, et quasi nos cernat, faciem sublevamus in coelum (Arnob. lib. II advers. Gent. init. pag. 43) . »
 
 
-[0424B] {#pl.3.0424b}
+[424B] {#pl.3.424b}
 Denique Lactantius similiter in ethnicos disputat: « Nam cum jurant, inquit, et cum optant, et cum gratias agunt, non Jovem, aut deos multos, sed Deum nominant, adeo ipsa veritas, cogente natura, etiam ab invitis pectoribus erumpit . . . . . At vero si qua necessitas gravis presserit, tunc Deum recordantur. Si belli tremor infremuerit, si alimenta frugibus longa siccitas denegaverit, si saeva tempestas, si grando ingruerit, ad Deum confugiunt, a Deo petitur auxilium; Deus, ut subveniat, oratur. Si quis in mari, vento saeviente, jactatur, hunc invocat. Si quis aliqua vi afflictatur, hunc protinus implorat. Si quis ad extremam mendicandi necessitatem deductus, victum precibus exposcit, Deum solum obtestatur, et per ejus divinum atque unicum numen (Lactant. lib. II Institut. cap. 2, pag. 138) . »
 
 
-[0424C] {#pl.3.0424c}
+[424C] {#pl.3.424c}
 Porro illa Dei cognitio ita menti hominum intimisque sensibus ingenerata est, ut a nemine sine magno piaculo ignorari possit. Nam « ignorare, ait auctor noster, nec fas est, nec licet ingerentem sese oculis, et sensibus nostris coelestem claritatem. » Quamobrem ille postea fidenter asseverat, quoslibet Deum ignorantes non secus atque impios, debitis mulctandos esse poenis ac suppliciis. Loquentem illum si audire velis, ecce ipsamet ejus verba: « Eos merito, qui Deum nesciunt, ut impios, ut injustos, nisi profanus nemo deliberat; cum parentem omnium, et omnium Dominum non minoris sceleris sit ignorare, quam laedere. » Sed jam audisti citatos a nobis Paulum Apostolum, Tertullianum, Cyprianum eadem de illis pronuntiantes, qui nec ex rebus creatis, nec ex illa ingenita mentibus suis Dei cognitione, illum agnoscunt, aut volunt agnoscere.
 
 
-[0424D] {#pl.3.0424d}
+[424D] {#pl.3.424d}
 At huic de homini innata Dei cognitione opinioni quantum gentiles etiam philosophi faveant, ex illorum Oratore latino accipe: « Quae est, inquit, gens aut quod genus hominum, quod non habeat sine doctrina anticipationem quamdam deorum, quam appellatπρόληψιν Epicurus, id est, anteceptam animo rei quamdam informationem, sine qua nec intelligi, nec quaeri, nec disputari possit . . . . . Cum enim non instituto aliquo, aut more, aut lege sit opinio constituta, maneatque ad unum omnium firma consensio, intelligi necesse est esse deos; quoniam insitas eorum, vel potius innatas cognitiones habemus. De quo autem omnium natura consentit, id verum esse necesse est. Esse igitur deos confitendum est » (Cic., lib. I de Natur. Deor., pag. 202, lin. 5 et seqq.) . Quid autem illa hominis ethnici confessione et argumentatione verius, nisi deos suos pro vero et unico Deo dixisset? At vide, quaeso, an hunc errorem emendaverit, ubi Ennii testimonio ostendit hunc verum Deum, sicuti Minucius et Tertullianus aiunt, Jovis nomine ab omnibus invocari: « Quod ni ita esset, » inquit, « qui potuisset assensu omnium dicere Ennius: Aspice hoc Sublime candens, quem invocant omnes Jovem. Illum vero et Jovem et dominatorem rerum, et omnia nutu regentem, et ut idem Ennius, Patrem Divumque hominumque. et praesentem, ac praepotentem Deum. Quod qui dubitat, haud sane intelligo, cur non idem, sol sit, an nullus sit, dubitare possit » (lib. II de Nat. Deor., pag. 214, lin. 12 et seqq.) .
 
 ### CAPUT IV. DE DEO UNO.
 
 
-[0425B] {#pl.3.0425b}
+[425B] {#pl.3.425b}
 CAPUT IV. DE DEO UNO.
 
 ### ARTICULUS PRIMUS. Examinatur argumentum, quo Octavius ethnicorum poetarum Homeri et Virgilii, philosophorum Thaletis, Anaximenis, Diogenis Apolloniatis, Anaxagorae, Pythagorae et Xenophanis auctoritate unum dumtaxat Deum esse ostendit.
 ARTICULUS PRIMUS. Examinatur argumentum, quo Octavius ethnicorum poetarum Homeri et Virgilii, philosophorum Thaletis, Anaximenis, Diogenis Apolloniatis, Anaxagorae, Pythagorae et Xenophanis auctoritate unum dumtaxat Deum esse ostendit.
 
 
-[0425C] {#pl.3.0425c}
+[425C] {#pl.3.425c}
 Quemadmodum Minucius validissimis rationum momentis, ac communi omnium populorum consensu demonstrat Deum revera existere: ita etiam illum plane unicum esse, ipsorummet ethnicorum cum poetarum tum philosophorum testimonio luculenter ostendit. A poetis autem sic orditur: « Audio, » inquit, » poetas quoque unum patrem divum atque hominum praedicantes, et talem esse mortalium mentem, qualem parens omnium dixerit. »
 Utrum vero unius poetae Graeci vel Latini, an plurium sint haec verba, a nobis fortasse aliquis requiret. At in fine superioris articuli vidimus Jovem, quem omnes invocant, ab Ennio poeta vocari « Patrem divumque hominumque. » Cicero autem ibi Balbum Stoicum inducit haec ipsa verba citantem, quibus praestantissimae mentis numen existere confirmet. Testatum praeterea Augustinus facit eumdem Ciceronem (August., lib. V de Civit., cap. 8, p. 121) , ubi probat a Stoicis Jovem « quem summum Deum » putabant, appellari, hos citasse Homeri versus, sicque in latinam vertisse linguam: Tales sunt hominum mentes quali pater ipse Jupiter, auctiferas lustravit lumine terras. Hi autem versus apud ipsummet Homerum sic graece exhibentur: Τοῖος γὰρ νόος ἐστὶν ἐπιχθονίων ἀνθρώπων, Οἷον ἐπ ἥμαρ ἄγησε πατὴρ ἀνδρῶν τε θεῶν τε. (HOM., Odyss. XXVIII, V. 135.) Quos latinus interpres sic reddidit: Talis enim mens est terrestrium hominum Qualem quotidie ducit pater hominumque deorumque.
 
 
-[0426A] {#pl.3.0426a}
+[426A] {#pl.3.426a}
 Scimus quidem a Lactantio traditum, nihil ab Homero dari potuisse quod pertineat ad veritatem; quippe qui humana potius quam divina conscripserit (Lactant., lib. I Instit divin., cap. 5, pag. 21) . Verum praeterquam quod Cicero haec carmina tamquam probata Stoicis citavit, ea sane Minucii nostri proposito sic congruunt, ut ad illa collineasse plane videatur. Si quis tamen, aut Ennium, aut alios poetas ibi ab illo citari nobis recte probaverit, illi statim subscribemus.
 
 
-[0426B] {#pl.3.0426b}
+[426B] {#pl.3.426b}
 Alter poeta a Minucio, quemadmodum postea a Lactantio (Lactant., lib. I Instit. divin., cap. 5, pag. 22) , nomine suo sic appellatur: « Quid Mantuanus Maro? Nonne apertius, proximius, et verius, » id est, propius ad veram de Deo sententiam accedit, eamque apertius et verius declarat? Illius tamen versus auctor noster nec integros, nec quo in libro habeantur, sed eorum dumtaxat sensum, et quaedam verba quamvis ex duobus ejus libris excerpta, hunc exhibet in modum: « Principio coelum et terras, et caetera mundi membra, spiritus intus alit, et infusa mens agitat; inde hominum pecudumque genus, et quidquid aliud animalium. » Idem alio loco mentem istam et spiritum nominat. Haec enim ejus sunt: « Deum namque ire per omnes terrasque tractusque maris, coelumque profundum: unde homines et pecudes, unde imber et ignes. » Non igitur inutilis omnino quibusdam operae pretium erit integros versus illos describere, et indicare ubi reperiantur. Priores autem in sexto Aeneidos libro sic leguntur: Principio coelum, terras, camposque liquentes, Lucentemque globum lunae, Titaniaque astra, Spiritus intus alit; totamque infusa per artus Mens agitat molem, et magno se corpore miscet: Inde hominum pecudumque genus, vitaeque volantum, Et quae marmoreo fert monstra sub aequore pontus. (Virgil., Aeneid., l. VI, v. 719 et seqq.) Posteriores vero in Georgicorum libro quarto sic habentur: Deum namque ire per omnes Terrasque, tractusque maris, coelumque profundum, Hinc pecudes, armenta, viros, genus omne ferarum; Quemque sibi tenues nascentem arcessere vitas. (Idem, l. IV. Georgic., v. 220 et seqq.) In hos autem, ac potissimum priores versus legendae sunt Servii observationes. Plures alios ac praecipue Graecos poetas, de quibus superiore tomo egimus, Minucius citare poterat (tom I Apparat., pag. 784) : sed quia Homerum, uti apparet, omnium Graecorum poetarum, Maronem vero Latinorum coryphaeum ac principem fuisse nemo non fatetur, idcirco horum testimonia ad praecipuum illud christianae religionis dogma probandum satis superque esse existimavit.
 
 
-[0427A] {#pl.3.0427a}
+[427A] {#pl.3.427a}
 Ad celebriores itaque philosophos transit, probatque eos in eamdem, etsi non iisdem verbis, re tamen vera conspirasse sententiam. A Thalete autem dicendi sic facit initium: « Thales Milesius, qui primus omnium de coelestibus disputavit, rerum initium aquam, » ut alibi vidimus, « dixit, Deum autem eam mentem quae ex aqua cuncta formaverit » (tom. I Apparat., pag. 434 et 776) . Et haec quidem decerpta videntur ex Cicerone, ubi de eadem, ac Minucius noster, quaestione disputat. Philosophorum enim, sicuti ille, opiniones ibi recenset, atque ab eodem quoque Thalete sic incipit: « Thales Milesius, qui primus de talibus rebus quaesivit, aquam dixit esse initium rerum, Deum autem eam mentem quae ex aqua cuncta fingeret » (Cic., lib. I de Nat. Deor., p. 199. lin. 20) Eadem porro Lactantius, ac totidem pene ac Minucius verbis postea tradidit (Lactant., lib. I Institut. divin., cap. 5, pag. 24) .
 
 
-[0427B] {#pl.3.0427b}
+[427B] {#pl.3.427b}
 Sed Minucius haec continenter subjunxit, quae incuria amanuensium librariorum ita depravata sunt, ut sine aliquo novo codice manuscripto vix a quoquam vera eorum lectio inveniri queat. In editis etenim nostris sic exhibentur: « Et (ms. reg. eo, Rigaltius eho ) altior et sublimior aquae et spiritus ratio, quam ut ab homine potuerit (ms. reg. poterit, male), inveniri, a Deo tradita (ms. reg. traditum ). » Nonne horum verborum initio pro voce eo, legendum sed, vel ejuscemodi aliquid? Ut ut sit, sensus Minucii esse videtur altiorem et sublimiorem esse aquae et spiritus, tamquam rerum omnium causae, ut aiunt, materialis et efficientis rationem, quam ut ab homine potuerit inveniri, nisi a Deo ipso edoceatur. Quamobrem Thales hoc invenire non potuit, quod a solo Deo traditum est. Verumtamen id ille poterat discere ab Aegyptiis quibuscum, ut alibi diximus, congressus fuerat. Aegyptii autem a Moyse, et hic a Deo illud acceperat (tom. II Apparat., pag. 1120, et seqq.) .
 
 
-[0427C] {#pl.3.0427c}
+[427C] {#pl.3.427c}
 « Anaximenes deinceps, » pergit Minucius, « et post, Apolloniates Diogenes aera infinitum et immensum. » Verum Cicero utriusque opinionem separatim explicat. Et primum quidem de Anaximene haec illius sunt verba: « Anaximenes aera Deum statuit, eumque gigni, esseque immensum et infinitum, et semper in motu » (Cic., lib. I, de Nat. Deor., pag. 199, lin. 25) . Minucius vero haec verba, « eumque gigni, » de industria omisit: nam ille prioribus verbis eo magis a vera nostra de Deo sententia aberrabat, quo propius subsequentibus, « infinitum et immensum, » ad eam accedere videtur.
 
 
-[0427D] {#pl.3.0427d}
+[427D] {#pl.3.427d}
 De Diogene vero Apolloniate ita Tullius postea: « Quid aer, quo Diogenes Apolloniates utitur Deo, quem sensum habere potest, aut quam formam Dei? » (Idem Cic., ibid., pag. 200, lin. 10.) Quis vero qualisve fuerit ille aer, quo Diogenes Apolloniates Deo utebatur, tacet quidem latinus ille orator: sed ab Augustino his verbis declaratur: « Diogenes, Anaximenis alter auditor, aerem quidem dixit rerum esse materiam, de qua omnia fierent, sed eum esse compotem divinae rationis, sine qua nihil ex eo fieri posset » (Aug., lib. VIII de Civit., cap. 2) . Vides sane quam merito jure Minucius dixerit eamdem esse utriusque Anaximenis et Diogenis de Deo opinionem, eamque a christiana non prorsus abhorrere. Quamvis enim ab aliis ideo dissentiat, quod aerem rerum materiam dixerit, in hoc tamen cum Christianis consentit, quod pro certo habuisse videatur aerem, divinae rationis compotem, rerum omnium efficientem esse causam.
 
 
-[0428A] {#pl.3.0428a}
+[428A] {#pl.3.428a}
 Non desunt enim scriptores qui suspicantur hos philosophos aeris infiniti immensique nomine intellexisse non hunc quidem quem spiramus aerem, sed divinum quemdam spiritum, quemadmodum Virgilium canentem audivimus, quo tota mundi machina fovetur et animatur. Huic autem suspicioni favere videntur haec Plutarchi apud Eusebium de Anaximenis opinione verba: « Anaximenes Milesius aerem ejusmodi principium esse docuit; ex eo enim omnia nasci, in eumque vicissim cuncta dissolvi. Nam animus,ψυχὴ, noster, exempli causa, aer est, nosque fovet ac tuetur, cunctumque adeo mundum spiritus aerque, πνεῦμα καὶ ἀὴρ, complectitur: est autem spiritus eademque aeris significatio, λέγεται δὲ συνωνύμως ἀὴρ καὶ πνεῦμα » (Euseb., lib. XIV Praepar. Evang., cap. 14, pag. 74) . In primo autem Plutarchi de Philosophorum Placitis libro haec leguntur (Plutarch., lib. I de Placit. Philos., cap. 3, pag. 876, tom. 2) . Sed ibi Anaximenes ab eo redarguitur, quod rerum dumtaxat materiam, non vero efficientem causam assignaverit. Prius vero Eusebius ex alio Plutarchi libro Stromatum non aliud ab Anaximene assertum fuisse narrat, nisi aerem, quem infinitum putabat, rerum omnium esse principium. Sed haec ita explicat Laertius, tamquam Anaximenes quo inde prima rerum principia constituerit (Laert., lib. II, § 3, et lib. IX § 57) . At hi fortasse aut non totam illius, neque Diogenis Apolloniatis sententiam exposuere, aut infiniti nomine spiritus immensus intelligendus est. De utriusque porro opinione videsis alios, a nobis alibi laudatos auctores, et Augustinum Epist. CXVIII, ad Dioscorum, pag. 338 (tom. I Apparat., lib. II, dissert. 2, § 29, pag. 435, et lib. III, dissert. 3, cap. 1, art. 1, pag. 776) .
 
 
-[0428C] {#pl.3.0428c}
+[428C] {#pl.3.428c}
 Pergit Minucius: « Anaxagorae, descriptio et motus infinitae mentis Deus dicitur. » Similiter Cicero: « Inde, » inquit, « Anaxagoras, qui accepit ab Anaximene disciplinam, primus omnium rerum descriptionem et motum, mentis infinitae vi ac ratione designari et confici voluit » (Cic., lib. I de Nat. Deor., p. 199, lin. 22) . Alibi vero paulo aliter: « Anaxagoras materiam infinitam, sed eas particulas similes inter se, et minutas, eas primum confusas, postea in ordinem reductas a mente divina » (lib. IV Acad. quaest., pag. 33, lin. 12) . Sed illius opinionem Laertius longe enodatius certiusque ex illius libris, et Timonis auctoritate sic exposuit: Πρῶτος τῆ ὕλη νοῦν ἐπέστησεν, ἀρξάμενος οὕτω τοῦ συγγράμματος, ὅ ἐστιν ἡδέως, καὶ μεγαλοφρόνως ἡρμηνευμένον· Πάντα χρὴματα ἦν ὁμοῦ, εἶτα νοῦς ἐλθὼν αὐτὰ διεκόσμησε, παρ ὃ καὶ νοῦς ἐπεκλὴθη· καί φησι περὶ αὐτοῦ Τίμων, ἐν τοῖς Σίλλοις οὕτω. Καί που Ἀναξαγόρην φάσ ἔμμεναι, ἀλκίμον ἥρω, Νοῦν, ὅτι δὴ νόος αὐτῶ, ὃς ἐξαπίνης ἐπαγείρας Πάντα συνεσφήκωσεν ὁμοῦ τεταραγμένα πρόσθεν. « Primus hic materiae mentem adjecit, in principio Operis sui, suavi et magnifica oratione sic scribens: « Omnia simul erant, deinde accessit mens, eaque composuit; quamobrem et mens sive animus, ὁ νοῦς, dicitur. Timon hoc ipsnm de Anaxagora in Sillis decantavit: Nunc ubi Anaxagoras, mens est, fortissimus heros, Qui mentem subito, nam mens non defuit illi, Composuisse putat fuerant quae incondita quondam. » De illo quoque plura Lucretius, atque etiam Augustinus, et nos quoque locis jam citatis (Lucret., lib. I, ante fin.) .
 
 
-[0429B] {#pl.3.0429b}
+[429B] {#pl.3.429b}
 Dehinc Minucius: « Pythagorae Deus est animus, per universam rerum naturam commeans, et intentus, ex quo etiam animalium omnium vita capiatur. » Ex Cicerone haec adhuc auctor noster delibavit: « Pythagoras, » ait ille, « censuit animum esse per naturam rerum intentum et commeantem, ex quo animi nostri carperentur » (Cic., lib. I, de Nat. Deor., p. 199, lin. 37) . Utrumque haud dubie secutus est Lactantius. Atque eo etiam recidit, quod de asserta ab illo Pythagorea unitate et dualitate Laertius Plutarchusque memorant, uti liquet ex his quae de eodem philosopho superiori Apparatus nostri tomo locis jam citatis observavimus (Lactant., lib. I Instit. divin., cap. 5, pag. 24, et lib. de Ira Dei, cap. 11, pag. 796; Laert., lib. VI in Vit. Pythag.; Plutar., lib. I, de Pl. Philosoph., pag. 876, tom. 1, Apparat., pag. 783) .
 
 
-[0429C] {#pl.3.0429c}
+[429C] {#pl.3.429c}
 Post haec autem Minucius: « Xenophanem, » inquit, « notum est omne infinitum cum mente, Deum tradere. » Ciceronis autem haec sunt verba ipsissima: « Tum Xenophanes, mente adjuncta, omne praeterea quod esset infinitum, Deum voluit esse » (Cic., lib. I de Natur. Deor., pag. 199, lin. 4) . At Laertius paulo aliter, sed non alio prorsus sensu narrat eum existimavisse: « Dei substantiam globosam esse, nihilque cum hominibus habere commune. Totum cernere, totumque audire, non tamen respirare. Simulque esse omnia, mentem, prudentiam, aeternitatem » (Laert., lib. IX. § 15) . Ibi autem hac voce σφαιροειδῆ, globosam seu rotundam substantiam, nihil aliud nisi infinitam significat. Ea autem idcirco usus est, quia figura rotunda neque initium habet neque finem. Quapropter rursus Cicero alio in libro eamdem Xenophanis sententiam his retulit verbis: « Xenophanes dixit unum esse omnia, neque id esse mutabile, et id esse Deum, neque natum umquam, et sempiternum, et conglobata figura » (lib. IV Academ. quaest., pag. 33) . Ante Minucii porro aetatem Clemens Alexandrinus aperte docuit hanc Xenophanis sententiam consentaneam esse christianae doctrinae, hisque Isaiae verbis: « Cui assimilavistis me, dicit Dominus? » Quod quidem hunc ille probat in modum: Ε ὖ γοῦν καὶ Χενοφάνης ὁ Κολοφώνιος διδάσκων, ὅτι εἷς καὶ ἀσωματος ὁ Θεὸς, ἐπιφέρει. Ε ἷς Θεὸς ἔν τε θεοῖσι καὶ ἀνθρώποισι μέγιστος Οὔ τι δέμας θνητοῖσιν ὀμοίῖος, οὐ δὲ νοηρά. « Recte ergo Xenophanes Colophonius docens unum esse Deum, et incorporeum, subjungit: » Maximus in genere est divum atque hominum Deus unus, Qui nec corpore, nec mente est mortalibus ullis Assimilis. Hunc locum quem alibi breviter attigimus, integrum descripsit Eusebius; qui tamen alio in loco Plutarchi verba exhibet, quibus longe aliter Xenophanis de Deo opinionem repraesentat. Videsis Epiphanium atque Theodoretum (tom. I Apparat., pag. 1113; Euseb., lib. XIII Praepar. Evang., cap. 13, pag. 679, et lib. I, cap. 8, pag. 23; Epiphan., Exposit. fid., pag. 1087; Theodor., Serm. 2, de Graec. Affect. curat., pag. 486) .
 
 ### ARTICULUS II. De aliis gentilibus philosophis Antisthene, Speusippo, Democrito, Stratone, Epicuro, Aristotele, Heraclide Pontico, Theophrasto, Cleanthe, Zenone, Chrysippo, Diogene Babylonio, Xenophonte, Aristone et Platone.
 
 
-[0430B] {#pl.3.0430b}
+[430B] {#pl.3.430b}
 ARTICULUS II. De aliis gentilibus philosophis Antisthene, Speusippo, Democrito, Stratone, Epicuro, Aristotele, Heraclide Pontico, Theophrasto, Cleanthe, Zenone, Chrysippo, Diogene Babylonio, Xenophonte, Aristone et Platone.
 Ad alios gentiles philosophos gradum, si placet, cum Minucio nostro faciamus. Quidnam autem de Deo Antisthenes ac Speusippus censuerint, ille sic enarrat: « Antisthenem, populares deos multos, sed naturalem unum praecipuum: Speusippum vero naturalem animalem, quo omnia reguntur, Deum nosse. » At haec procul dubio ex Cicerone mutuatus est, qui de utroque totidem pene verbis dixerat: « Antisthenes in eo libro qui Physicus inscribitur, populares deos multos, naturalem unum esse dicit . . . . Nec multo secus Speusippus (in manuscripto regio Seuxippus, sed male) Platonem avunculum subsequens, vim quamdam dicit, qua omnia regantur, eamque animalem » (Cic., lib. I de Natur. Deor. pag. 200, lin. 22) . De illa Antisthenis opinione Lactantius postea litteris eadem mandavit (Lactant., lib. I Instit. Divin., cap. 5, pag. 24; et lib. de Ira Dei, cap. 11, pag. 796) . De hoc autem philosopho ac de Speusippo alibi egimus (Tom. I Apparat., pag. 1113, 1122 et 1134) . Laertius vero in hujus Vita asserit eum intra Platonis avunculi sui dogmata perstitisse. Verum de illis ab eo labefactatis Numenius apud Eusebium expostulat. Denique Laertius animadvertit ab ipso scriptum fuisse Definitionum librum, quem nonnulli eum esse opinantur qui inter nota Platonis opera in lucem prodiit. Illius autem libri initio haec Dei definitio legitur:Θεὸς ζῶον ἀθάνατον, αὐτάρκες πρὸς εὐδαιμονίαν, οὐσία αἴδιος, τοῦ ἀγαθοῦ φύσεως αἰτία : « Deus est animal immortale se ipso contentum, essentia sempiterna, naturae boni causa » (Laert., lib. IV. § 1, 5; Euseb., lib. IV Praepar. Evang., cap. 5, pag. 727 apud Platon., tom. 3, pag. 411) .
 
 
-[0430D] {#pl.3.0430d}
+[430D] {#pl.3.430d}
 Rursum vero ex Cicerone ea Minucius delibaverat, quae de Democrito postmodum adjecit: « Quid Democritus, quamvis atomorum primus inventor, nonne plerumque naturam, quae imagines fundat, et intelligentiam, Deum loquitur? » Etenim Cicero similiter de illo: « Quid Democritus, inquit, qui tum imagines earumque circuitus in deorum numero refert, tum illam naturam quae imagines fundat ac mittat, tum scientiam intelligentiamque nostram » (Cicer., lib. cit., pag. 200, lin. 5) . Quocirca Augustinus haec ad Dioscorum de illa Democriti opinione scribit: « Quanto melius ne audissem quidem nomen Democriti, quam cum dolore cogitarem nescio quem suis temporibus magnum putatum, qui Deos esse arbitraretur imagines quae de solidis corporibus fluerent, solidaeque ipsae non essent, easque hac atque hac motu proprio circumeundo, atque illabendo in animos hominum, facere ut vis divina cogitetur, cum profecto illud corpus unde imago flueret, quanto solidius est, tanto praestantius quoque esse judicetur. Ideoque fluctuavit, sicut isti dicunt, nutavitque sententia; ut aliquando naturam quamdam, de qua fluerent imagines, Deum esse dicent, qui tamen cogitari non posset, nisi per eas imagines quas fundit et emittit, id est, quae de illa natura, quam nescio quam corpoream et sempiternam, ac per hoc etiam divinam putat, quasi corporis similitudine, continua velut emanatione ferrentur, et venirent, atque intrarent in animos nostros; ut Deum vel deos cogitare possemus » (Augustin., Epist, 118, pag. 340) . Sed quantumvis fluctuaverit vacillaveritque Democritus, ex his certe quae ipse Augustinus ac Cicero de illius opinione scriptis tradiderunt, quis non videat Minucium jure haud immerito dixisse quodam saltem modo agnitam ab illo fuisse naturam divinam, ac Deum revera esse unum? Atqui id ad ejusdem Minucii sufficiebat propositum.
 
 
-[0431C] {#pl.3.0431c}
+[431C] {#pl.3.431c}
 Stratonis dehinc opinionem his paucissimis verbis exponit: « Straton quoque et ipse naturam. » Sed quo pauciora, eo minus clara sunt haec verba. Eorum itaque enodationem saepius laudatus a nobis Cicero tibi suppeditabit: « Nec audiendus est, » inquit, « ejus, Theophrasti, auditor Strato, is qui physicus appellatur, qui omnem vim divinam in natura sitam esse censet, quae causas gignendi, augendi, minuendive habeat, sed careat omni sensu et figura » (Cic., lib. cit., pag. 200, lin. 45) . Visne plura? Audi rursus eumdem Oratorem de illo loquentem: « Negas sine Deo posse quidquam. Ecce tibi e transverso Lampsacenus Strato, qui det isti Deo immunitatem magni quidem muneris. Sed cum sacerdotes deorum vacationem habeant, quanto est aequius habere istos Deos? Negat opera deorum se uti ad fabricandum mundum. Quaecumque sint docet omnia esse effecta natura, nec ut ille qui asperis et laevibus, et hamatis uncinatisque corporibus concreta haec esse dicat, interjecto inani: somnia censet haec esse Democrati non docentis, sed optantis. Ipse autem singulas mundi partes persequens, quidquid aut sit, aut fiat, naturalibus fieri aut factum esse docet ponderibus et motibus. Sic ille Deum opere magno liberat, et me timore » (Lib. 4, Academ. quaest., pag. 33, lin. 46) . Alium tibi citari si desideras, en praesto est Plutarchus qui hoc de Stratonis opinione scriptum reliquit:Καὶ μὴν τῶν ἄλλων περιπατητικῶν ὁ κορυφαίοτατος Στράτων οὔτε Ἀριστοτέλει κατὰ πολλὰ συμφέρεται, καὶ Πλάτωνι τὰς ἐναντίας ἔσχηκε δόξας περὶ κινήσεως, περὶ νοῦ, καὶ περὶ ψυχῆς, καὶ περὶ γενέσεως· αὐτὸν, τελευτῶν, τὸν κόσμον, οὐ ζῶον εἶναί φησι, τὸ δὲ κατὰ φύσιν ἔπεσθαι τῶ κατὰ τύχην. « Et quidem Peripateticorum reliquorum summus Strato, neque cum Aristotele sentit multis de rebus, et de motu, mente, anima, ortu, contraria Platoni defendit. Denique mundum ipsum animal esse negat, aitque naturam sequi fortunae impetus, casu initium motus naturae praebente, et deinde sic a natura motus physicos absolvi » (Plutarch., lib. advers. Colot. Epicur., pag. 1115) . Quam porro Strato naturam appellavit, jam a Cicerone explicatum vidimus. Sed de hac illius opinione nobis aliquid adhuc dicendum erit, ubi quomodo a Lactantio refellatur, palam omnibus facere conabimur.
 
 
-[0432B] {#pl.3.0432b}
+[432B] {#pl.3.432b}
 Minucium nostrum interim sequamur: « Etiam Epicurus ille, » inquit, « qui deos aut otiosos fingit, aut nullos, naturam tamen superimponit. » Sed hanc Epicuri de Deo opinionem fuse enucleat apud Ciceronem Velleius Epicureus. Postquam enimvero multis probavit Dei vitam eam esse, qua nihil beatius, nihil omnino bonis omnibus affluentius excogitari potest, hanc sententiae suae reddit rationem: « Nihil enim agit, nullis occupationibus est implicatus, nulla opera molitur, sua sapientia et virtute gaudet: habet exploratum fore se semper cum in maximis, tum in aeternis voluptatibus » Postea ille ibidem declarat Epicurum falso docuisse natura effectum esse mundum: nihil opus fuisse fabrica, eamque rem ei esse facillimam » (Cic. lib. I de Natur. Deor., pag. 203, lin. 8) . Nam omnia, ut jam diximus, fortuito atomorum concursu facta fuisse garriebat. Denique ibidem Velleii seu Epicureorum nomine Tullius dixit: « Et pie sancteque colimus naturam excellentem, atque praestantem. » At Minucius noster quae Epicurus falsa esse docebat, ab his distinguit, quibus praestantiorem caeteris omnibus naturam, atque idirco divinam, volens nolens, confessus est. Adi, si lubet, Laertium, et Menagii ac Gassendi in illum notas, et alium hujus librum (Laert. lib. X, § 123; Menag. et Gassend. notas ad hujus lib. IV, de vita et morib. Epicur., cap. 1, 2, 3) .
 
 
-[0432D] {#pl.3.0432d}
+[432D] {#pl.3.432d}
 Deinceps vero Minucius plurima transcripsit Ciceronis verba, quibus Aristotelis de Deo refert opinionem. Ecce siquidem quomodo ille loquitur: « Aristoteles variat, et assignat tamen unam potestatem. Nam interim mentem, mundum interim Deum dicit, interim mundo Deum praeficit. » Sic autem Tullius: « Aristoteles in tertio de Philosophia libro multa turbat, a magistro Platone uno dissentiens. Modo enim menti tribuit omnem divinitatem, modo mundum ipsum Deum dicit esse, modo quemdam alium praeficit mundo » (Cic. lib. citat., pag. 200, lin. 26, et seqq.) . Et haec quidem decerpsit Minucius, sed reliquit sequentia: « Eique eas partes tribuit, ut replicatione mundi quadam motum regat atque tueatur: tum coeli ardorem Deum dicit esse . . . . . Cum autem sine corpore idem vult esse Deum, omni illum sensu privat et prudentia. » Pauciora nihilominus, quam uterque, de illa Aristotelis sententia retulit hunc in modum Lactantius: « Aristoteles quamvis secum ipse dissideat, ac repugnantia sibi dicat et sentiat, is summam tamen unam mentem mundo praeesse testatur » (Lactant. lib. II Institut. divin., cap. 25, p. 25; et lib. de Ira Dei cap. 11, pag. 796) . Et brevius adhuc alio in libro: Eadem fere, inquit, atque Antisthenes, » de quo nos paulo ante diximus « Aristoteles cum suis Peripateticis. » Videsis Plutarchum, Lescalopierum, ac si velis quae alibi observavimus (Plutarch. lib. I de Placit. Philosoph., cap. 7, pag. 881; Lescalop. in cit. Cicer. § 33, pag. 54, et de Arist. Theologia, pag. 184 et seqq., tom. I Apparat., pag. 781) .
 
 
-[0433B] {#pl.3.0433b}
+[433B] {#pl.3.433b}
 Praeterea « Heraclides Ponticus, ait Minucius, Deo divinam mentem, quamvis varie adscribit, alias mundo, alias divinae menti tribuens principatum. » At haec quidem, et alia insuper de illo tradit Cicero: « Ex eadem, » inquit, « Platonis schola Ponticus Heraclides puerilibus fabulis refersit libros; et tamen modo mundum, tum mentem divinam esse putat: errantibus etiam stellis tribuit divinitatem, sensuque Deum privat, et ejus formam mutabilem esse vult, eodemque libro rursus terram et coelum refert in Deos » (Cic. lib. I de Natur. Deor., pag. 200, lin. 39, et seq.) . Minucius itaque, sicuti vides, de Heraclidis opinione ea tantum refert, quae ad rem suam faciebant. Illius vitam scripsit Laertius, nosque de illo tomo superiori loco paulo ante citato disseruimus (Laert. sub finem lib. V tom. I Apparat., pag. 779) .
 
 
-[0433C] {#pl.3.0433c}
+[433C] {#pl.3.433c}
 Quatuor subinde alios philosophos simul Minucius ita conjungit: « Theophrastus et Zenon, et Chrysippus, et Cleanthes sunt et ipsi multiformes, sed ad unitatem providentiae omnes revolvuntur. » Tum continuo trium posteriorum opiniones singillatim recenset, sed nihil de primo amplius dixit. Utrum autem id ab ipsomet Minucio, vel librarii oscitantia omissum fuerit, quis asserere audeat? Theophrasti porro opinionem si scire aveas, eam tibi patefacient haec Ciceronis verba: « Nec vero Theophrasti inconstantia ferenda est; modo enim menti divinum tribuit principatum, modo coelo, tum autem signis, sideribusque coelestibus » (Cic. ibid., pag. 200, lin. 42) . Vide, si lubet, quae de illo alibi animadvertimus (Tom. I Apparat., pag. 781) .
 
 
-[0433D] {#pl.3.0433d}
+[433D] {#pl.3.433d}
 His observatis, jam quid de tribus aliis Minucius statuat, examinemus. A Cleanthe autem sic incipit: « Cleanthes mentem, modo animum, modo aethera, plerumque rationem, Deum asserit. » Ita ille ab ultimo exorsus est, quamvis eum, sicuti Cicero, cujus vestigiis more suo insistit, Zenonis discipulum fuisse fateatur. De illius autem sententia haec scriptis ipse Cicero mandavit: « Cleanthes qui Zenonem audivit, tum ipsum mundum Deum dicit esse; tum totius naturae menti atque animo hoc nomen tribuit, tum ultimum et altissimum, atque undique circumfusum, et extremum omnia cingentem, atque complexum ardorem, qui aether nominatur, certissimum Deum judicat » (Cic. lib. cit., pag. 101, lin. 10) . Quod quidem ille fusius adhuc enucleat, quemadmodum a nobis alibi annotatum est (Tom. I Apparat., pag, 782) .
 
 
-[0434A] {#pl.3.0434a}
+[434A] {#pl.3.434a}
 Secundum dehinc locum Minucius Zenoni Cleanthis magistro assignat, illiusque de Deo opinionem sic exponit: « Zenon, ejusdem magister, naturalem legem atque divinam, et aethera interim, interdumque rationem vult omnium esse principium. Idem interpretando, Junonem aera, Jovem coelum, Neptunum mare, ignem esse Vulcanum, et caeteros similiter vulgi Deos elementa esse monstrando, publicum graviter arguit et revincit errorem. » Nonne autem haec adhuc delibata sunt ex hoc Ciceronis loco? « Zenon naturalem legem divinam esse censet, eamque vim obtinere recta imperantem, prohibentemque contraria . . . . . Alio loco aethera Deum dicit esse . . . . . Aliis autem libris rationem quamdam per omnem pertinentem naturam, ut divinam esse affectam putat. Idem astris hoc idem tribuit, tum annis, mensibus, annorumque mutationibus. Cum vero Hesiodi Theogoniam interpretatur, tollit omnino usitatas perceptasque cognitiones deorum. Neque enim Jovem, neque Junonem, neque Vestam, neque quemquam qui ita appelletur in deorum habet numero, sed rebus inanimatis atque mutis, per quamdam significationem haec tribuit nomina » (Cic. lib. cit. pag. 200, lin. 47 et seqq.) . Laertius vero testatum nobis facit eam fuisse Zenonis opinionem: Ἕνα τε εἶναι Θεὸν, καὶ νοῦν, καὶ εἰμαρμένην, καὶ Δία, πολλαῖς τε ἑτέραις ὀνομασίαις προσονομάζεσθαι. « Unum esse Deum, et mentem, et fatum, et Jovem, multisque aliis appellari nominibus » (Laert. lib. VII in Vita Zenon., § 135 et 147) . Quae quidem nomina ille postea recensuit. Hinc Tertullianus: « Apud vestros quoque sapientes λόγον, id est, sermonem atque rationem, constat artificem videri universitatis. Hunc enim Zeno determinat factitatorem, qui cuncta in dispositione formaverit, eumdem et fatum vocari, et Deum, et animum Jovis, et necessitatem omnium rerum » (Tertull. Apolog., cap. 21) . Tertullianum sequitur Lactantius (Lactant. lib. IV Institut., cap. 7, pag 373) . Sed quaedam ex iis jam attigimus in superiore Apparatus nostri tomo (Tom. I Apparat., pag. 780) . Qua autem ratione iidem Zeno et Stoici deos vulgi elementa esse putaverint, in sequenti dissertatione ostendemus (Dissert. in Arnob. c. 17, art. 5) .
 
 
-[0434D] {#pl.3.0434d}
+[434D] {#pl.3.434d}
 Tertius a Minucio appellatur Chrysippus qui « eadem fere, » inquit, « vim divinam, rationalem naturam, et fatalem necessitatem Deum credit: Zenonemque interpretatione physiologiae in Hesiodi, Homeri, Orpheique carminibus imitatur. » Atque haec longe fusius Cicero prosequitur (Cic., lib. cit. pag. 201, lin. 27) . Ex primo etenim ejusdem Chrysippi de natura deorum libro, haec litteris consignata memorat: « Ait vim divinam in ratione esse positam, et universae naturae animo, atque mente; ipsumque mundum, Deum dicit esse, et ejus animi fusionem universam: tum ejus ipsius principatum, qui in mente et ratione versetur, communemque rerum naturam, universa atque omnia continentem; tum fatalem umbram, et necessitatem rerum futurarum. » Quibus quidem alia, quae ibidem legere poteris, cum adjecisset, haec ex secundo illius de Natura itidem Deorum libro retulit: « In secundo autem vult Orphei, Musaei, Hesiodi, Homerique fabellas accommodare ad ea, quae ipse primo libro de diis immortalibus dixerat, ut etiam veterrimi poetae, qui haec ne suspicati quidem sint, Stoici fuisse videantur. » De his autem aliisque Stoicis videsis Laertium, qui eorum vitas publicavit, Plutarchum, Lipsium, ac quae a nobis tomo superiore observata sunt. (Laert., lib. VII de Vitis et dogmat. clar. philosoph., Plutarch., lib. I de Placit. Philosoph., cap. 7 et 8; ac lib. de Stoïcor. repugnant.; Lipsi., lib. I Physiolog. Stoic., dissertat. 3, et seqq.; tom. I Apparat., pag. 780.)
 
 
-[0435B] {#pl.3.0435b}
+[435B] {#pl.3.435b}
 Prosequitur Minucius noster, et ait: « Babylonio etiam Diogeni, disciplina est exponendi et disserendi Jovis partum, et ortum Minervae, et hoc genus caetera, rerum vocabula esse, non deorum. » Praeiverat Cicero his verbis: « Diogenes Babylonius, » quem alibi magnum et gravem Stoïcum vocat, « in eo libro, qui inscribitur de Minerva, partum Jovis ortumque virginis ad philosophiam traducens, disjungit a fabula (Cic., lib. I de Natur. Deor., pag. 220, lin. 41, et lib. 3, de Offic., pag. 394) » Alios ejus libros de Divinatione, Nobilitate, et Legibus ab eodem Cicerone, Athenaeo, et Plutarcho citatos reperies. Laertio autem si credas, « Stoicus, » fuit « ex Selencia, appellatusque est Babylonius ob urbium vicinitatem: » Si Gellio fidem habeas, ille Plauti poetae, Carneadisque Academici vixit tempore: si Luciano, usque ad secundum supra nonaginta annos vitam suam produxit (Cic., lib. I de Divinat., pag. 255; Athen., lib. IV Deipnosoph., p. 168, et lib. XII, pag. 526; Plutarch., lib. de Exil., pag. 605: Laert., lib. VI, sub finem Vitae Diog., § 81; Gellius, lib. XVII Noct. atti., cap. 21; Lucian., de Macrob., pag. 916) .
 
 
-[0435C] {#pl.3.0435c}
+[435C] {#pl.3.435c}
 Quid plura? Duos alios Minucius profert in medium, qui Dei majestatem ab hominibus intelligi posse pernegarunt. Alter enim, ut illius verbis utamur, « Socraticus Xenophon formam Dei veri negat videri posse, et ideo quaeri non oportere. » Alter vero, « Aristo Chius comprehendi omnino non posse. » De priore enodatius Cicero: « Xenophon facit in iis, quae a Socrate dicta retulit, Socratem disputantem, formam Dei quaeri non oportere, eumdemque et solem, et animum Deum dicere, et modo unum, tum autem plures deos. » In quarto autem Xenophontis Memorabilium libro, id quod de eo narrat Cicero, revera invenitur. Primam vero hujus propositionis partem in usus suos sumpsit Minucius noster, et post illum Lactantius, atque etiam Theodoretus. Nos autem de ea alibi egimus (Cic. lib. I de Natur. Deor., pag. 200, lin. 18; Xenoph., lib. IV Memorab., pag. 802; Lactant., lib. de Ira Dei, cap. 11, pag. 795; Theodor., tom. 4, serm. de Fide, pag. 477) .
 
 
-[0436A] {#pl.3.0436a}
+[436A] {#pl.3.436a}
 Pauca Minucii de Aristonis opinione verba, pluribus his Cicero, ac clarioribus exposuit: « Neque formam Dei intelligi posse censet, neque in diis sensum esse dicit, dubitatque omnino Deus animans necne sit (Tom. I Apparat., pag. 782; Cic., lib. I de Nat. Deor., pag. 201, lin. 8) . » Observandum obiter in regio cod. ms. Minucii non legi sicut in editis « Aristo Chius, » Sed « Aristo Stoicus. » Quapropter rogabis fortasse, an ibi « Stoicus » potius, quam « Chius » legendum? Sed quolibet modo legas, parum interest. Aristo siquidem et patria Chius, et philosophiae secta Stoicus fuit. Id autem satis patet ex iis quae de illo alibi animadvertimus (Tom. I Apparat., 3 dissert. 2, cap. 18, art. 2. pag. 1145, et seq.)
 
 
-[0436B] {#pl.3.0436b}
+[436B] {#pl.3.436b}
 Horum denique philosophorum agmen merito claudit Plato, caeterorum omnium facile princeps. Illius autem de Deo sententiam sic Minucius enarrat: « Platoni in Timaeo Deus est, ipso suo nomine mundi parens, artifex animae, coelestium terrestriumque fabricator quem et invenire difficile prae nimia et incredibili potestate, et cum inveneris, in publicum dicere impossibile praefatur. » Quocirca palam ille declarat hanc Platonis sententiam aliis omnibus esse apertiorem, totamque fere coelestem, « nisi ille persuasionis civilis nonnumquam admixtione sordesceret, » hoc est, nisi Socratis praeceptoris sui cicutam necemque veritus, falsis vanisque imperiti vulgi opinionibus ignave serviliterque interdum adulari coactus fuisset. Unde Justinus Martyr: Ἐνταῦθα ὁ Πλάτων τοὺς τὴν πολυθεότητα ἀσπαζομένους δεδιὼς, τὰ ἐναντία ἑαυτῶ τὸν κατ αὐτὸν δημιουργὸν εἰσάγει λέγοντα. « Plato multorum deorum cultum amplexos veritus, contraria inter se opificem Deum suum inducit loquentem » (Justin., Cohort. ad Graec., pag. 21; Plato in Timaeo, pag. 41, tom. 3) , cum aliis utique diis, quos ab eo genitos fuisse ibidem dixerat.
 
 
-[0436C] {#pl.3.0436c}
+[436C] {#pl.3.436c}
 Cicero autem ubi illius opinionem enarrat, primum exprobrat inconstantiam: « Jam de Platonis inconstantia, » ait, « longum est dicere, qui in Timaeo patrem hujus mundi nominari negat posse, in Legum autem libris quid sit omnino Deus, inquiri oportere non censet » (Cic., lib. I de Natur. Deor., pag. 200, lin. 11) . Eumdem Platonis librum, ac sententiam citavit Lactantius » (Lactant., lib. I Instit., cap. 8, pag. 41, et lib. de Ira Dei, cap. 11, pag. 795) . Sed plura ibi Cicero, et postea Eusebius de ipso Platone, ejusque inconstantia memorant, quibus respondere Lescalopierius conatus est (Euseb., lib. XIII Praepar. Evang., cap. 14; Lescalop., Exposit. in lib. I Cic. de Nat. Deor., § 30, pag. 50) . Ea autem Minucius ad institutum suum non conducentia praetermisit.
 
 
-[0436D] {#pl.3.0436d}
+[436D] {#pl.3.436d}
 Porro autem citata a Minucio et aliis Platonis verba in ejus Timaeo sic revera leguntur: « Atque illum quidem parentem hujus universitatis invenire difficile, et cum inveneris, indicare in vulgus impossibile,εἰς πάνται ἀδύνατον λέγειν » (Plato, tom. III, p. 28) . Eadem transcripsit Athenagoras, ubi sicut Minucius noster, plane ostendit ethnicos philosophos unum agnovisse summum Deum (Athenag., Legat. pro Christian., pag. 6. et seq.) . Rursus vero illa philosophi verba citarunt Cicero in Fragmentis, et Tertullianus, nosque alibi ea retulimus (Cic., Fragm., pag. 26; Tertull., Apolog. cap. 46, pag. 40; Tom. I Apparat., pag. 781 et 948, pag. 155) .
 
 
-[0437A] {#pl.3.0437a}
+[437A] {#pl.3.437a}
 Tum deinde Minucius haec subnectit: « Eadem fere et ista, quae nostra sunt Nam et Deum novimus, et parentem omnium diximus. » Similiter Athenagoras:εἰ τοίνυν οὐκ ἔστιν ἄθεος Πλάτων, ἕνα τὸν δημιουργὸν τῶν ὅλων νοῶν ἀγέννητον Θεὸν, οὐδὲ ἡμεῖς ἄθεοι, ὑφ οὗ λόγω δεδημιούργηται, καὶ τῶ παρ αὐτοῦ πνεύματι συνέχεται τὰ πάντα, τοῦτον εἰδοτες καὶ κρατοῦντες Θεόν . « Quod si non impia est haec Platonis de uno universitatis ingenito Deo sententia, ne nos quidem fuerimus impii, qui illum agnoscimus et observamus Deum, cujus ut verbo fabricata sunt, sic spiritu continentur haec universa. »
 
 
-[0437B] {#pl.3.0437b}
+[437B] {#pl.3.437b}
 Ex his omnibus philosophorum opinionibus ita explicatis hanc Minucius conclusionem elicit: « Exposui opiniones omnium ferme philosophorum, quibus illustrior gloria est, Deum unum multis licet designasse nominibus, ut quivis arbitretur aut nunc Christianos esse philosophos, aut philosophos fuisse jam tunc Christianos, » eo videlicet sensu, quem superius explicavimus. At perpende, quaeso, utrum ab hac conclusione longe recesserit Augustinus, qui de iisdem philosophis haec pronuntiat: « Itaque si hanc vitam illi viri nobiscum rursum agere potuissent, viderent profecto cujus auctoritate facilius consuleretur hominibus, et paucis mutatis verbis atque sententiis, Christiani fierent, sicut plerique recentiorum nostrorumque temporum Platonici fecerunt » (Aug., lib. de vera Relig., cap. 4, tom. 7, pag. 750) . Unum porro his adjicere liceat, plerosque illos philosophos eamdem ob causam citari a Tertulliano, Lactantio, et aliis, atque ex eorum opinionibus idem plane confici ac concludi. Sed de illis postea agemus.
 
 ### ARTICULUS III. Expenditur aliud Octavii de Deo uno argumentum, ex terrenorum regnorum, et rerum naturalium exemplis desumptum.
 
 
-[0437C] {#pl.3.0437c}
+[437C] {#pl.3.437c}
 ARTICULUS III. Expenditur aliud Octavii de Deo uno argumentum, ex terrenorum regnorum, et rerum naturalium exemplis desumptum.
 Ex terrenis, imperiis, ubi nullus regni socium pati potest, aliud Minucius petit argumentum, quo non modo unum dumtaxat Deum esse, sed illius unius tantum imperio omnia gubernari confirmat ac convincit: « Quando enim, » inquit ille, « umquam regni societas aut cum fide coepit aut sine cruore permansit? » Antea Ennius apud Ciceronem: Nulla sancta societas, nec fides regni est. (Cic., l. I de Offic., p. 354, lin. 9.)
 
 
-[0437D] {#pl.3.0437d}
+[437D] {#pl.3.437d}
 Minucius vero noster id quatuor probat exemplis, quorum ultimum a Cicerone ibidem proponitur. Sed ea auctor noster quo brevius, eo obscurius retulit. Nam ne nomine quidem suo illos, quibus de agitur, umquam appellat. Non abs re itaque erit haec paulo enodatius explicare.
 A Persis itaque initium hisce duxit verbis: « Omitto Persas, de equorum hinnitu augurantes principatum. » Verum quis haec intelliget, nisi Darii Persarum regis historiam noverit aut revocarit in memoriam? Occisis siquidem Magis, oppressaque sordida, ut ait Valerius Maximus, eorum dominatione, Darius ex pacto et conventu rex solus creatus est, postquam ejus equus sub ipsum solis ortum dolo Aebaris hinnitum edidisset (Valer. Max., lib. VII, cap. 2, Exter., §, 2) . Videsis Herodotum, Justinum historicum, Valerium Maximum, et alios (Herodot. lib III, § 82, 85 et seq.; Justin., sub fin. lib. I; Valer. Max. loc cit.) .
 
 
-[0438A] {#pl.3.0438a}
+[438A] {#pl.3.438a}
 Nec magis clara sunt haec subsequentia Minucii verba: « Et Thebanorum par mortuum, fabulam transeo: » vel obscurius ac corrupte in codice regio « per mortuam fabulam. » Paucis his verbis Minucius decantatam a Statio Polynicis et Eteoclis fratrum, atque Oedipi Thebanorum regis filiorum fabulam perstringit (Statius, lib. XI et XII Thebaid.) . Haec autem sic narratur. Cum Oedipus in exsilium sponte proficisceretur, eisdem illis filiis suis regno suo ea lege cessit, ut alternis imperarent. Natu porro major Eteocles postquam anno primo regnasset, Polynici subsequenti anno imperandi locum denegavit. Repulsam ille passus, se contulit ad Adrastum Argivorum regem, et Argiam illius filiam sibi despondit. Tum coacto exercitu, Thebanis ille cum Tydaeo, altero Adrasti genero, intulit bellum. In eo autem ambo fratres Eteocles et Polynices singulari certamine inito, mutuis vulneribus occiderunt. Denique eorum cadaveribus rogo impositis, flamma duas in partes sese in odii implacabilis signum divisisse fertur. Audi, si lubet, Ovidium illud his versibus canentem: Consilio, commune sacrum cum fiat in ara Fratribus, alterna qui periere manu. Ipsa sibi discors, tanquam mandetur ab illis Scinditur in partes atra favilla duas. (Ovid., l. V. Trist., eleg. 5, v. 33 et seqq.)
 
 
-[0438C] {#pl.3.0438c}
+[438C] {#pl.3.438c}
 Exstant hanc in rem Graeci Branoris versus, quos Ausonius latinos fecit (Auson., Epigr. 129). Atque ut Pausaniam, Diodorum Siculum, Senecam aliosque omittamus, Lucanus ad id allusit his versibus: Ostendens confectas flamma latinas Scinditur in partes, geminoque cacumine surgit Thebanos imitata rogos.
 Deinde vero Minucius: « Ob pastorum, » inquit, « et casae regnum, de geminis memoria notissima est. » Recte quidem, sed longe clarius, si Romuli et Remi nomen addidisset. Nemo enim nescit Remum, propterea quod fratris ludibrio novos transilivisset Romae muros, ab irato fratre Romulo, aut illius saltem jussu interfectum (Livius, lib I; Florus, lib. I, et alii) .
 
 
-[0438D] {#pl.3.0438d}
+[438D] {#pl.3.438d}
 Eorum quoque, quos auctor noster ultimum profert in exemplum, nomina reticuit: « Generi et soceri, » ait ille, « bella toto orbe diffusa sunt, et tam magni imperii duos fortuna non cepit » At Cyprianus, qui haec tria posteriora exempla, sicut et alia plura ex Minucio, uti diximus, compilavit; utrumque suo appellat nomine: « Pompeius, » inquit, « et Caesar affines fuerunt, nec tamen necessitudinis foedus in aemula potestate tenuerunt » (Cyprian., lib. de Idolor. Vanitat., pag. 14) . Quomodo autem affines, atque unus socer, generque alius fuerit, his Suetonii de Caesare verbis dices: « Ad retinendam Pompeii necessitudinem ac voluntatem, Octaviam sororis suae neptem, quae C. Marcello nupta erat, conditione ei detulit, sibique filiam ejus in matrimonium petiit » (Sueton., in Vita Caesar., § 27) , Fausto Syllae destinatam. Prius vero dixerat: « Sub idem tempus Calphurniam L. Pisonis filiam, successuri sibi in consulatu, duxit uxorem, suamque Juliam Cn. Pompeio collocavit, repudiato priore sponso Servilio Caepione » (§ 21). Vide praeterea, si lubet, Plutarchum in Vita Pompeii, et alios Romanae historiae scriptores (Plutarch., tom. I, pag. 644) .
 
 
-[0439B] {#pl.3.0439b}
+[439B] {#pl.3.439b}
 Neque porro homines tantum, sicuti Minucius pergit, pati potuerunt regnum duos inter, etiam arctioribus naturae vinculis conjunctos, dividi, sed nec ipsa quoque natura. « Vide, » inquit, « caetera: Rex unus apibus, dux unus in gregibus, in armentis rector unus. » Quae quidem Cyprianus totidem verbis retulit (Cypr., lib. de Idol. Vanit., pag 14) . Uterque vero inde concludit, neque summam in coelo dividi potestatem, atque idirco unum dumtaxat esse Deum. Plura ex his alia hujuscemodi post Lactantium, de quo nos suo loco, Hieronymus profert exempla, quibus probandum susceperat unum in monasterio debere esse rectorem: « Etiam muta, » ait, « animalia, et ferarum greges duces sequuntur suos. In apibus principes sunt. Grues unam sequuntur ordine litterato. Imperator unus; judex unus provinciae. Roma ut condita est, duos fratres simul habere reges non potuit, et parricidio dedicatur. In Rebeccae utero Esau et Jacob bella gesserunt . . . . . In navi unus gubernator; in domo unus dominus. In quamvis grandi exercitu unius signum exspectatur. » (Lactant., lib. I Institut divin., cap. 3, et seq., lib. de Ira Dei, cap. 11, pag. 793; Hieronym., Epist. 95, ad Rustic. Monach., pag. 775) .
 
 
-[0439C] {#pl.3.0439c}
+[439C] {#pl.3.439c}
 Ex iis autem sic contra Caecilium gentilem Octavius Minucii nomine argumentatur: « Tu in coelo summam potestatem dividi credis, et scindi veri illius ac divini imperii totam potestatem? » Cyprianus paucioribus verbis: « Multo magis, » inquit, « mundi unus est rector (Cypr. ibid.) . » Et hoc quidem argumentum Athanasius hunc urget in modum, quo illius vim et pondus omnes adhuc facilius sentire percipereque possunt. « Ipse, » inquit, « dispositionis ordo, omniumque partium concors conspiratio, non multos, sed unum mundi ducem et moderatorem esse manifeste ostendit. Nam si plures mundo praeessent, ordo ille servari non posset; sed omnia confusione et perturbatione plena essent, dum unusquisque omnia ad suum arbitrium traheret, et adversus alium pugnaret. Namque et multos deos, nullos deos esse, τὴν πολυθεότητα ἀθεότητα εἶναι, ducebamus, sic multos rectores nullos rectores, esse dicendum est. Cum enim alter alterius imperium everteret, nullus certe esset, qui imperaret et dominaretur, nemo qui regeret et gubernaret » (Athanas. Orat. contr. Gent., § 38, pag. 37) .
 
 
-[0440A] {#pl.3.0440a}
+[440A] {#pl.3.440a}
 Quis autem non videat idem penitus a Minucio nostro hac probari ratione? « Cum palam sit parentem omnium Deum nec principium habere nec terminum, qui nativitatem omnibus praestet, sibi perpetuitatem, qui ante mundum fuerit, sibi ipse pro mundo, qui universa quaecumque sunt verbo jubet, ratione dispensat, virtute consummat » Eadem porro et antea a Tertulliano et postea a Cypriano dicta esse vidimus. Cernisne quanti roboris sit istud argumentum, quo doctissimi illi viri evidenter demonstrant nullos plane, si plures sint, posse esse deos, atque idcirco ut unus tantummodo, nec plures sint dii, esse prorsus necessarium?
 
 ### CAPUT V. DE DEI NOMINE, NATURA, ET ATTRIBUTIS.
@@ -986,480 +985,480 @@ CAPUT V. DE DEI NOMINE, NATURA, ET ATTRIBUTIS.
 ### ARTICULUS PRIMUS. Quis et quid sit Deus, quodve ejus nomen, ac quomodo ab homine cognoscatur; tametsi corporeis oculis videri non possit.
 
 
-[0440B] {#pl.3.0440b}
+[440B] {#pl.3.440b}
 ARTICULUS PRIMUS. Quis et quid sit Deus, quodve ejus nomen, ac quomodo ab homine cognoscatur; tametsi corporeis oculis videri non possit.
 Quamvis Octavius tam certis, quam evidentibus, argumentis probaverit Deum existere, eumque esse unicum, Caecilius tamen solita gentilium pervicacia adhuc nutans, eorum, si tamen potuisset umquam, vim et robur infirmare hac percunctatione conatur: « Unde, » inquit, « vel quis ille, aut ubi Deus unicus, solitarius, destitutus, quem non gens libera, non regna, non saltem Romana superstitio noverant? Judaeorum sola et misera gentilitas unum et ipsi Deum coluerunt. » Ad haec autem Caecilii, aliorumque Gentilium, interrogata Minucius constanter respondet eorumdem omnino Judaeorum Deum esse atque Christianorum, quos Caecilius ipse jam tum per totum terrarum orbem dispersos, ac Tertullianus, uti observavimus, loca omnia implevisse declaraverat.
 
 
-[0440C] {#pl.3.0440c}
+[440C] {#pl.3.440c}
 Interroganti autem quis ille Deus sit, respondet Octavius: « Nec nomen Deo quaeras: Deus nomen est. Illic vocabulis opus est, cum per singulos propriis appellationum insignibus multitudo dirimenda est, Deo qui solus est, Dei vocabulum totum est; quem si patrem dixero, terrenum opineris; si regem, carnalem suspiceris; si dominum, intelliges utique mortalem. Aufer additamenta nominum, et perspicies claritatem. » Apud Cyprianum, qui primam phrasim totidem verbis transcripsit, omissa sunt haec duo verba « per singulos, » atque ibidem scriptum est: « Deus nomen illi; illic vocabulis opus est, ubi propriis appellationum insignibus multitudo dirimenda est » (Cypr., lib. de Idolor. Vanit., pag. 15) . Neque ibi ille plura.
 
 
-[0440D] {#pl.3.0440d}
+[440D] {#pl.3.440d}
 Lactantius autem de Trismegisto: « Hic, » inquit, « scripsit libros, et quidem multos, in quibus majestatem summi ac singularis Dei asserit, iisdemque nominibus appellat, quibus nos, Deum et Patrem: ac ne quis nomen ejus requireret, ἀνώνυμον esse dixit eo quod nominis proprietate non egeat, ob ipsam unitatem (Lactant. lib I, cap. 6 pag. 30) . Trismegisti verba a Lactantio sic citata sunt: Ὁ δὲ Θεὸς εἷς, ὁ δὲ εἷς, ὀνόματος οὐ πρὸσδέεται· ἔστι γὰρ ὁ ὢν ἀνώνυμος. Tum deinde ipsemet Lactantius sic disputat: « Deo igitur nomen non est, quia solus. Nec opus est proprio vocabulo, nisi cum discrimen exigit multitudo; ut unamquamque personam sua nota et appellatione designes. Deo autem, quia semper unus est, proprium nomen est Deus. » At quod ibi post graeca Trismegisti verba adjecit, illud profecto ex nostro auctore, sicut et alia plura, delibasse videtur, et sensum illius reddidit clariorem.
 
 
-[0441A] {#pl.3.0441a}
+[441A] {#pl.3.441a}
 Docet itaque Minucius primo naturam Dei esse simplicissimam, quae nullo penitus modo dividi queat, ipsum vero neque terrenum, neque corporeum, neque mortalem, atque ideo spiritalis immortalisque esse substantiae.
 
 
-[0441B] {#pl.3.0441b}
+[441B] {#pl.3.441b}
 Deinde vero Deum quidem, qualis quantusque in se est, a nobis non cognosci: quemlibet tamen hominem ab illius idea, quaecumque terrena et imperfecta sunt removendo, ad manifestam illius pervenire cognitionem.
 Tertio, nomina iis tantum rebus imponi, quae a se invicem distinctae, ac diversae sunt; ut quae una quaeque sit, designetur. Quamobrem Deo, inquit, qui simplicissimus est, ac solus ante omnes creaturas semperque exstitit, nullum, uti mox citatus a Lactantio Trismegistus aiebat, nomen dari potest. Neque absimili prorsus modo Justinus Martyr:Θεῶ δὲ οὔτε ὁ τιθεὶς ὄνομα προϋπῆρχεν, οὔτε αὐτὸς ἑαυτὸν ὀνομάζειν ὠήθη δεῖν, εἷς καὶ μόνος ὑπάρχων . » Fieri omnino non potest, ut proprium aliquod Deo nomen attribuatur, propterea quod nomina ad designationem et discretionem subjectarum rerum imponantur, quae variae sunt et multae. Deo autem, qui nomen inderet, nemo ante eum exstitit: neque ipse se ipsum nomine aliquo designari opus esse duxit, unus et solus existens (Justin. Cohort. ad Graec., pag. 19) . » Rursus vero alibi haud semel ille, sicut et alii Ecclesiae Patres, negat ullum fingi posse proprium Dei nomen.
 
 
-[0441C] {#pl.3.0441c}
+[441C] {#pl.3.441c}
 Neque his officit, quod Celso objicienti Deum esse innominabilem, respondet Origenes: Διαστολῆς δεῖται. εἰ μὲν γὰρ, ὅτι οὐδὲν τῶν ἐν λέξεσι καὶ σημαινομένοις δύναται παραστῆσαι τὰς ἰδιότητας τοῦ Θεοῦ, ἀληθές ἔστι τὸ λεγόμενον, εἴ γε καὶ πολλαὶ ποιότητες οὐκ εἰσὶν ὀνομασταί. τίς γὰρ δύναται ὀνόμασι διαφορὰν δοῦναι ποιότητος φοίνικος, καὶ γλυκύτητος ἰσχάδος . . . . οὐδὲν οὖν θαυμαστὸν εἰ οὐκ ὀνομαστὸς οὕτως ὁ Θεός. εἰ δὲ τὸ ὀνομαστὸν λαμβάνεις, καθὸ οἷον τέ ἐστιν ὀνόμασι παραστῆσαι τι τῶν περὶ αὐτοῦ, εἰς τὸ χειραγωγῆσαι τὸν ἀκροατὴν, καὶ ποιῆσαι νοῆσαι περὶ Θεοῦ, κατὰ τὸ ἐφικτὸν τῆ ἀνθρωπίνη φύσει, τινὰ τῶν περὶ αὐτοῦ, οὐδὲν ἄτοπον λέγειν αὐτὸν ὀνομαστόν. « Distinctione opus est. Si enim hoc vult, quod in verborum significatis nihil potest Dei proprietates exprimere, verum est; quandoquidem multae qualitates sunt innominabiles. Quis enim discernat nominibus qualitatem dulcedinis palmulae, et dulcedinis caricae . . . Non mirum igitur, si Deus hoc pacto est innominabilis. Quod si nominabile accipiatur, quatenus auditorem potest nominibus ad aliquam cognitionem Dei manuducere, quantum naturae humanae licet comprehendere, non absurde dicetur nominabilis (Origen., lib. LXI contr. Cels., pag. 320, in 4o) . » Fatetur siquidem Origenes a nemine posse Deo proprium nomen imponi, nec ab ullo nominari, nisi quatenus fragilitati humanae datum est.
 
 
-[0442A] {#pl.3.0442a}
+[442A] {#pl.3.442a}
 At iis quidem ita vere prorsus ac recte positis, Minucius noster, ac cum illo Cyprianus, et Lactantius asserunt hoc vocabulum Deus, revera esse, quantum homini, ut ait Origenes, eum nominare fas est, totum ac proprium veri Dei nomen. Antea vero illud a Tertulliano his comprobatum verbis legimus: Anima « licet corpore pressa, licet . . . . Deum nominat, hoc solo, quia proprie verus hic Deus bonus et magnus (Tertul., Apologet., cap. 17, pag. 24) . » Quapropter hoc Dei nomen ipsi soli nec alteri dandum esse asseverat.
 
 
-[0442B] {#pl.3.0442b}
+[442B] {#pl.3.442b}
 Quis autem ille sit, si quis a Minucio nostro, quemadmodum Caecilius, sciscitetur, hoc protinus ab eo responsum accipiet: « Hic nec videri potest, visu clarior est, nec comprehendi, tactu purior est (haec tria posteriora verba etsi a Cypriano transcripta, in ms. codice regio desunt) nec aestimari, sensibus major est (infinitus, immensus, et soli sibi quantus est notus. Nobis vero ad intellectum pectus angustum est), et ideo sic eum digne aestimamus, dum inaestimabilem dicimus » (Cypr., lib. de Idol. Vanit., pag. 14) . Ea autem omnia, his tantum exceptis, quae uncinis clauduntur, totidem verbis descripsit Cyprianus. At utroque prior Tertullianus, idem aliis verbis hunc dixerat in modum: « Invisibilis est, etsi videatur; incomprehensibilis, etsi per gratiam repraesentetur; inaestimabilis, etsi humanis sensibus aestimetur, ideo verus tantus est. Caeterum quod videri communiter, quod comprehendi, quod aestimari potest, minus est et oculis quibus occupatur, et manibus quibus contaminatur, et sensibus quibus invenitur. Quod vero immensum, soli sibi notum est; hoc est, quod Deum aestimari facit, dum aestimari non capit: ita eum vis magnitudinis et notum hominibus objicit et ignotum. » Eadem a Theophilo Anthiocheno, et a Nazianzeno aliisque Ecclesiae Patribus saepe saepius tradita quis ignorat? (Theoph. Antioch., lib. I ad Autolyc. post. init., pag. 71.)
 
 
-[0442C] {#pl.3.0442c}
+[442C] {#pl.3.442c}
 Sed contra haec tam certa tamque vera documenta insurget adhuc aliquis ethnicus, et cum Caecilio urgebit, haec Christianorum placitorum monstra esse ac portenta, quibus se frustra Deum habere affirmant. Etenim illum nec ostendi, nec videri posse fateri coguntur. At, quid mirum, ait Minucius, si Christiani Deum suum, quem ex operibus ejus evidenter agnoscunt, corporis oculis se non videre profitcantur? Numquid tu ipse, quisquis es gentilis homo, ventum et flatus, quibus omnia impelluntur, oculis tuis vides? Numquid oculorum tuorum acies solem, qui omnibus videndi causa est, intuendo non hebescit, et obtunditur? Numquid animam tuam, qua vivis, qua animaris, qua loqueris, vides ac conspicis?
 
 
-[0442D] {#pl.3.0442d}
+[442D] {#pl.3.442d}
 Nec suum, quaeso, ullus inducat in animum a solo auctore nostro his comparationibus infirmatas fuisse vanas ethnicorum argutias, et cavillationes. Nam iisdem comparationibus usi sunt, non antiquissimi modo, aliique Ecclesiae Patres, sed doctissimi etiam quidam gentilium Scriptores. Atque ut ex multis quosdam seligamus, Theophilus Antiochenus: « Deus universa, » inquit, « cum non forent, creavit, ut ex operibus suis quam excellens sit, homini innotesceret. Est anima humana in humano corpore, non videtur, invisibilis existens, verum ex corporis motibus cognoscitur, sic nec Deus humanis et corporeis oculis videri potest . . . Quemadmodum si quis cernat navem, suis armamentis instructam, mare sulcare et in portum appellere, certe credit aliquem a quo gubernetur, in ea esse gubernatorem . . . . Si in solem, quod sane minimum est elementum, » cum Deo videlicet compositum, « homo oculos intendere nequit, propter caloris et potentiae excellentiam, multo minus gloriam Dei, quae ineffabilis est homini, homo mortalis contueri potest » (Theoph. Antioch., lib. I ad Autolyc., pag. 72) . Plura adhuc ille ibi, quae si graece scripta videre cupias, in ejus libro legere haud difficiliter poteris.
 
 
-[0443B] {#pl.3.0443b}
+[443B] {#pl.3.443b}
 Postea vero Lactantius eodem plane modo argumentatur ac plures quoque adhibet ejuscemodi comparationes: « Ante omnia, quoniam Deus ab homine videri non potest, ne quis tamen ex eo ipso putaret Deum non esse, quia mortalibus oculis non videtur: inter caetera institutorum suorum miracula, fecit etiam multa, quorum vis quidem apparet, substantia tamen non videtur, sicut est vox, odor, ventus, ut harum rerum argumento et exemplo, etiam Deum, licet sub oculos non veniret, de sua tamen vi, et effectu, et operibus, cerneremus. Quid voce clarius, aut vento fortius, aut odore violentius? Haec tamen cum per aerem feruntur, ad sensusque nostros veniunt, et eos potentia impellunt, non cernuntur acie luminum, sed aliis corporis partibus sentiuntur. Similiter Deus non aspectu nobis, aliove fragili sensu comprehendendus est, sed mentis oculis intuendus, cum opera ejus praeclara et miranda videamus » (Lact., lib. VII de Vita beata, cap. 9) . Irenaeum aliosque eadem enarrantes adire poteris: longiora quippe illa sunt, ut omnia transcribamus.
 
 
-[0443C] {#pl.3.0443c}
+[443C] {#pl.3.443c}
 Quid quod, et ipse Cicero, ut etiam ethnicis hominibus ethnicum scriptorem opponamus, simili prorsus modo dixit: « Sic mentem hominis, quamvis eam non videas, ut Deum non vides; tamen ut Deum cognoscis ex operibus ejus, sic ex memoria rerum, et inventione, et celeritate motus, omnique pulchritudine virtutis, vim divinam mentis cognoscito » (Cic. lib. I Tuscul., pag. 126, lin. 38) .
 
 
-[0443D] {#pl.3.0443d}
+[443D] {#pl.3.443d}
 Minucius itaque his rationibus, quas tam ethnici quam Christiani scriptores aequo jure comprobarunt, Caecilio planissime satisfacit, ejusque funditus diruit ratiocinationem. Quocirca recte ille concludit: « Ex hoc credimus Deum, quod eum sentire possumus, videre non possumus. In operibus enim ejus, et in mundi motibus omnibus, virtutem ejus semper praesentem adspicimus, cum tonat, fulgurat, fulminat, cum serenat, » quemadmodum supra ostendimus.
 
 ### ARTICULUS II. Quibus argumentis Minucius probaverit Deum esse infinitum, aeternum, immensum, ac scire omnia.
 
 
-[0444A] {#pl.3.0444a}
+[444A] {#pl.3.444a}
 ARTICULUS II. Quibus argumentis Minucius probaverit Deum esse infinitum, aeternum, immensum, ac scire omnia.
 Pleraque Dei attributa, sive summae divinaeque ejus perfectiones, a nostro Minucio perspicue explicantur. Eum enim infinitum esse ideo pronuntiat, quia principio et fine caret. Nec id Caecilius inficiari poterat, cui illud memoratum a Laertio effatum Thaletis, notum esse debuit: Τί τὸ Θεῖον? aiebat Thales:τὸ μήτε ἀρχὴν ἔχον μήτε τελευτην . « Quid Deus? quod initio et fine caret » (Laert., lib. I in Vita Thalet., §. 36) .
 
 
-[0444B] {#pl.3.0444b}
+[444B] {#pl.3.444b}
 Deinde vero Minucius asserit illum esse aeternum; ut pote qui « nativitatem omnibus praestet, sibi perpetuitatem, » atque ipse ante mundum fuerit. Tertullianus autem hanc Dei aeternitatem repetere videtur ex superiori Minucii ratione, qua probatur esse infinitus. Nam ille contra Hermogenem sic disputat: « Quis alius Dei census, quam aeternitas? Quis alius aeternitatis status, quam semper fuisse et futurum esse, ex praerogativa nullius initii, et nullius finis » (Tertull. lib. cont. Hermog., cap. 4, pag. 267) ? Sed illa duo infinitatis et aeternitatis attributa secum ita connectuntur, ut utrumque ab alio aeque possit probari. Sed audias adhuc, velim, Gregorium Nazianzenum de aeternitate Dei disputantem: « Deus et erat semper, » inquit, « et est, et erit: vel ut rectius loquar, semper est; nam erat et erit, nostri temporis fluxaeque naturae segmenta sunt. Ille autem semper est, atque hoc modo se ipsum nominat, cum in monte Moysi oraculum edit. Universum enim id quod est, in se complectitur, nec principium habens, nec finem habiturus » (Greg. Nazian. Orat. 38, pag. 811) . Quae quidem iisdem verbis in ejusdem Oratione secunda supra quadragesimam habentur (Idem, Orat. 42, pag. 898) . Deus itaque cum nihil ab alio, sed a se ipso, et quod est, et quidquid est, accipiat, idcirco et infinitus et aeternus esse debet.
 
 
-[0444C] {#pl.3.0444c}
+[444C] {#pl.3.444c}
 Aliud autem christianae doctrinae novum Caecilius contendebat esse monstrum, quod illius sectatores Deum immensum, et ubique praesentem praedicarent. Quomodo etenim, inquiebat, potest locis omnibus interesse, in coelo constitutus, et simul « per universa districtus? » Quid ergo? respondet Minucius. Nonne sol coelo affixus, ubique praesens est? Nonne ille sine luminis corruptione, sed eo semper integro et illibato, omnibus miscetur? Atqui multo magis Deus non solum rebus singulis, sed etiam nobis et proximus et infusus est. Quinimmo addit Minucius: « Non tantum sub illo agimus, sed et cum illo, ut prope dixerim, vivimus. » Quibus quidem verbis ad illud Apostoli effatum: « In eo vivimus, movemur et sumus (Actor. cap. XVII, v. 28) , animadvertisse nonnulli forsitan suspicabuntur. Sed cum tota in disputatione contra ethnicos agendo, nihil, uti observavimus, ex sacra nostra Scriptura delibaverit, hanc certe rationem ideo protulit; quia ethnici eam aut infirmare, aut respuere non poterant. Et certe Seneca, tametsi gentilis, quadam in Epistola scripserat: « Ipse (Deus) humano generi ministrat: ubique et omnibus praesto est. » Alibi vero: « Quocumque flexeris, ibi illum videbis occurentem. Nihil ab illo vacat (Seneca, Epist. 95, pag. 397, et seq., lib. IV de Benef., cap. 8) . » Denique ut plura omittamus, in alia rursus Epistola: « Deus ad homines venit, immo quod propius est, in homines venit (Epist. 73, pag. 305) . » Cum itaque omnia, uti recte post Thaletem et Aratum tradit Minucius, Deo plena sint, debent quoque et cuncta esse ipsi cognita (Thales, apud Aristot. lib. I de Anim cap. 5) . Quamobrem ille omnium speculator, omnes novit hominum et actus et cogitationes.
 
 
-[0445B] {#pl.3.0445b}
+[445B] {#pl.3.445b}
 Sed contra haec omnia Caecilius pertinaciter instabat, Deum frustra gratisque fingi omnibus locis, factis, et cogitationibus interesse. Quid enim, inquit, hujusce opinionis assertores aliud his verbis ingerebant, nisi Deum « molestum, inquietum, et impudenter etiam curiosum? » At haec erat ipsamet Epicurei philosophi impia apud Ciceronem expostulatio. « Imposuistis. » inquit, « in cervicibus nostris sempiternum dominum, quem dies et noctes timeremus. Quis enim non timeat omnia providentem, et cogitantem, et animadvertentem, et omnia ad se pertinere putantem, curiosum, et plenum negotii Deum? » (Cic. lib. I de Nat. Deor., pag. 203, lin. 29.) Quapropter Lucretius de hoc timore depulso, et gratias Epicuro maximas agit, et summopere gratulatur. Quid vero, quod Cicero ubi narrat Stratonem docuisse « omnia esse effecta natura, » ibi postea addidit: « Sic ille et Deum opere magno liberat, et me timore. Quis enim potest, cum existimet a Deo se curari, non et dies et noctes divinum numen horrere; et si quid adversi acciderit, quod cui non accidit, extimescere ne id jure evenerit? » (Cic. lib. Academ. pag. 33, lin. 47.)
 
 
-[0445C] {#pl.3.0445c}
+[445C] {#pl.3.445c}
 Sed philosophi illi, atque in primis Epicurei, homines plane voluptuarii, haec objiciebant. Persuasum siquidem ipsis erat Deum, si actus cogitationesque hominum cognoscat, esse timendum, atque adeo hoc timore voluptatem felicitatemque suam perturbari. Deus nihilominus minime similis est aliis regibus, qui « regni sui, » ait Minucius, « per officia ministrorum, universa novere; » sed cuncta per semetipsum cognoscit. Neque illi ad ea cognoscenda « indiciis opus est. » Quod quidem antiquissimi philosophi ultro fatebantur. Thales quippe Milesius, quemadmodum ex Laertio discimus, « Interrogatus, lateretne deos homo male agens: ἀλλ οὐδὲ διανούμενος, ἔφη. Ne cogitans quidem, inquit » (Laert., lib. I, in Vit. Thalet § 36) . Valerius vero Maximus idem posteris tradidit, atque istius pronuntiati hanc reddidit rationem: « Mirifice Thales: nam interrogatus an facta hominum deos fallerent: Nec cogitata, inquit. Ut non solum manus, sed etiam mentes puras habere vellemus, cum secretis cogitationibus nostris numen adesse credidissemus (Valer. Max. lib. VII, cap. 2, § 8, exter.) . » Ortus itaque inde hominibus timor, si Epicureis malisque hominibus incommodus sit, caeteris jure merito optimus justissimusque censetur. Videsis in Laertii locum citatos auctores Lucanum. Euripidem, et Theonem Sophistam, qui hoc effatum non Thaleti, sed Pittaco tribuit.
 
 ### CAPUT VI. DE DIVINA PROVIDENTIA.
 
 
-[0446A] {#pl.3.0446a}
+[446A] {#pl.3.446a}
 CAPUT VI. DE DIVINA PROVIDENTIA.
 
 ### ARTICULUS PRIMUS. Examinantur argumenta, quibus Minucius ostendit mundum, et omnia, ac singula Dei providentia gubernari; ubi de Britannia, Nilo, Euphrate, et Indo.
 ARTICULUS PRIMUS. Examinantur argumenta, quibus Minucius ostendit mundum, et omnia, ac singula Dei providentia gubernari; ubi de Britannia, Nilo, Euphrate, et Indo.
 
 
-[0446B] {#pl.3.0446b}
+[446B] {#pl.3.446b}
 Quibus argumentis Minucius Deum existere probavit, iisdem colligit universa et singula, quae ejus nutu ac voluntate primum creata sunt, ac totum mundum divina ejus Providentia regi et gubernari. Jam vero ea argumenta superius exposuimus et examinavimus. Nemo autem negare potest summam esse illorum vim, et pondus maximum. Cicero autem, quemadmodum diximus, in praecipua secundi sui de Natura Deorum libri parte, longe copiosius, quam auctor noster, iisdem rationum momentis contra Epicureos demonstrat mundum divina providentia administrari.
 Ille vero, ac post eum Minucius hoc de divina Providentia documentum, obvia cuilibet domus comparatione asserit et illustrat. Ac Minucius quidem noster: « Quod si, » inquit, « ingressus aliquam domum, omnia exculta, disposita, ornata vidisses, utique praeesse ei crederes dominum, et illis bonis rebus esse meliorem: ita in hac mundi domo, cum coelum terramque prospicias, providentiam, ordinem, legem; crede esse universitatis dominum, parentemque, ipsis sideribus, et totius mundi partibus pulchriorem. » Antea vero Orator: « Ut si quis in domum aliquam, aut in gymnasium, aut in forum venerit, cum videat omnium rerum rationem, modum, disciplinam, non possit ea sine causa fieri, judicare, sed esse aliquem intelligat, qui praesit, et cui pareatur; multo magis in tantis motibus, tantisque vicissitudinibus tam multarum rerum, atque tantarum ordinibus, in quibus nihil umquam immensa et infinita vetustas mentita sit, statuat necesse est ab aliqua mente tantos naturae motus gubernari » (Cic. lib. II de Natur. Deor., pag. 216, lin. 3, et seq.) .
 
 
-[0446D] {#pl.3.0446d}
+[446D] {#pl.3.446d}
 Neque rerum tantummodo universitati, qua omnia continentur, sed singulis etiam mundi partibus Deus Providentia sua consulit. Sed audiamus, si lubet, Minucium id quibusdam quoque exemplis demonstrantem: « Britannia, » inquit, « sole deficitur, sed circumfluentis maris tempore recreatur. Aegypti siccitatem temperat Nilus Colit Euphrates Mesopotamiam. Indus et serere Orientem dicitur et irrigare. » In manuscripto autem regio codice post vocem « Nilus » haec leguntur: « Amnis Euphrates Mesopotamiam pro imbribus pensat. » Quae quidem cur in editis mutata sint, nobis certe incompertum est.
 
 
-[0447A] {#pl.3.0447a}
+[447A] {#pl.3.447a}
 At nulli dubitamus haec excerpta fuisse ex secundo Ciceronis de Natura Deorum libro, ubi iisdem Nili, Euphratis, et Indi exemplis, ad probandam quoque Dei Providentiam utitur. Transcripta autem a nobis superius illius verba, hic repetere supervacaneum duximus (Cic., lib. II de Nat. Deor., pag. 234, lin. 20; vid. supr. cap. 2, art. 6) .
 At nonne, inquies, Minucius perperam et praepostere, primo pro exemplo Britanniam proposuit? Undenam enim ille accepit illam sole defici? Sed dic, quaeso, nonne etiam Strabo similiter de Britannis haec scripto tradidit: Ἔπομβροι δ εἰσὶν οἱ ἀέρες μᾶλλον ἢ νιφιτώδεις. ἐν δὲ ταῖς αἰθρίαις ὁμίχλη κατέχει πολὺν χρόνον· ὥστε δι ἡμέρας ὅλης, ἐπὶ τρεῖς μόνον ἢ τέτταρας ὥρας τὰς περὶ τὴν μεσημβρίαν, ὁρᾶθαι τὸν ἥλιον· τοῦτο δὲ κἀν τοῖς Μορινοῖς συμβαίνει, καὶ τοῖς Μεναπίοις, καὶ ὅσοι τούτων πλησίοχωροι. « Aer apud eos imbribus magis est, quam nivibus obnoxius: ac sereno etiam coelo caligo quaedam multum temporis obtinet, ita ut toto die non ultra tres aut quatuor, quae sunt circa meridiem, horas, conspici sol possit. Quod ipsum Morinis quoque, et Menapiis, et eorum vicinis contingit » (Strabo, lib. IV Geogr., pag. 200) .
 
 
-[0447B] {#pl.3.0447b}
+[447B] {#pl.3.447b}
 Visne et alium tibi proferri testem? En praesto est Tacitus, cujus haec sunt verba: « Coelum crebris imbribus ac nebulis foedum; asperitas frigorum abest. Dierum spatia ultra orbis nostri mensuram; et nox clara, et extrema Britanniae parte, brevis, ut finem atque initium lucis exiguo discrimine internoscas. Quod si nubes non officiant, aspici per noctem solis fulgorem, nec occidere et exsurgere, sed transire affirmant; scilicet extrema et plana terrarum humili umbra non erigunt tenebras, infraque coelum et sidera nox cadit » ( Tacit. in Vita Julii Agricol., longe post. init. ).
 
 
-[0447C] {#pl.3.0447c}
+[447C] {#pl.3.447c}
 At si praeterea tertium adhuc testem desideres, nobis adhuc in promptu est Caesar, qui in hanc insulam trajecerat. De illa siquidem hunc scribit in modum: « Loca sunt temperatiora, quam in Gallia, remissioribus frigoribus . . . In hoc medio cursu est insula, quae appellatur Mona, complures praeterea minores objectae insulae existimantur, de quibus insulis nonnulli scripserunt dies continuos triginta sub bruma noctem esse » (Caesar. lib. IV de Bello Gall. pag. 743) . Sed, hi, quemadmodum Herodianus, Servius et Jornandes aut falso rumore decepti fuerunt, aut de ultimis Scotiae versus septentrionem finibus loquuntur. Nam Tacitus jam laudatus in Vita Julii Agricolae: « Nox, » inquit, « clara, et extrema Britanniae parte, brevis; ut finem atque initium lucis exiguo discrimine internoscas. » (Herodian. lib. III Histor. pag. 84; Serv. in lib. I Georgic. Virgil. pag. 81; Jornand. de reb. Getic. cap. 2) .
 
 
-[0447D] {#pl.3.0447d}
+[447D] {#pl.3.447d}
 Esto, dicet alius, res ita se habeat, cedo equidem. Verum qua inquiet, Minucius ratione constanter affirmat Britanniam maris tempore recreari? Huic itaque Ciceronis verbis respondebimus: « Maria, inquit, agitata ventis ita tepescunt, ut intelligi facile possit in tantis illis humoribus inclusum esse calorem. Nec enim ille externus et adventitius habendus est tepor: sed intimis maris partibus agitatione excitatus. Quod nostris quoque corporibus contingit, cum motu atque exercitatione calescunt » (Cic. lib. II de Natur. Deor., pag. 217, lin. 42, et seq.) . At generatim de quolibet mari loquitur. Quid ergo mirum, si Britannia tempore maris, undique eam circumdantis, calore tepescat. Sed melius forsitan dixisset hunc teporem non ex incluso in mari calore, sed ex illius tantum agitatis salsis partibus, ejusque vaporibus excitari.
 
 
-[0448A] {#pl.3.0448a}
+[448A] {#pl.3.448a}
 De tribus autem memoratis a Minucio fluminibus, si aliorum, praeter Ciceronem, Scriptorum testimonia petieris, multa tibi cito proferentur. Nam primo quidem, Diodorus Siculus luculenter ostendit non solum quomodo Nilus Aegypti siccitatem, ut ait Minucius, temperet, verum etiam quomodo eam foecundam fertilemque reddat. Graeca autem ejus verba, quia longiora sunt, latino tantum ex interprete reddemus: « Exundatio ejus, » inquit, « a solstitio incipiens aestivo, ad equinoctium usque autumnale augetur. Interim novum subinde limum importans, tam ignava quam frugibus et plantis culta sola, quamdiu velint agricolae, humectat. Aquas enim leniter accedentes modicis facile aggeribus avertunt, iisque apertis, si ex usu videatur, non magno labore iterum inducunt; adeoque tantum laboribus compendii, et hominibus emolumenti affert, ut pars rusticorum maxima seminibus in exsiccatos telluris agros conjectis, pecora ad conculcandum inducant, et post quatuor aut quinque menses ad demetendum revertantur. Aliqui levibus aratris summo terrae dorso, post humectationem obiter proscisso, ingentes frugum acervos absque magnis impendiis, et laborum aerumnis inde tollunt » (Diodor. lib. I Bibliot., pag. 22) . Sanctus quoque Ambrosius, non minus luculenter: « Verno, » inquit, » apud Aegyptios tempore Nilus exundat, ut jaciendis seminibus terra mollescat, et blandiore sinu, et clementiore gremio semina missa suscipiantur » (Ambros., lib. de Noe et arca, cap. 14, § 48, pag. 247) . Qui plura voluerit, adeat Strabonem, Melam, Plinium, Solinum, et alios (Strab. lib. V Geograph., pag. 694, et lib. VII, pag. 788; Mela, lib. I de Situ orb., cap. 9. Plin., lib. I Histor. natur., cap. 9, pag. 557, et lib. XVIII, cap. 8, pag. 490; Solin., cap. 32) .
 
 
-[0448D] {#pl.3.0448d}
+[448D] {#pl.3.448d}
 Testatum iidem auctores faciunt sicut Aegyptum Nilo, ita Mesopotamiam, quomodo ait Minucius, Euphrate foecundam fieri. De hoc enimvero flumine Plinius haec narrat: « Increscit et ipse Nili modo statis diebus, paulum differens, ac Mesopotamiam inundat. sole obtinente vicesimam partem Cancri. Minui incipit in Virgine, Leone transgresso. In totum vero remeat in vicesima nona parte Virginis » (Plin. lib. V Natur. histor. cap. 27, pag. 584) . Solinus vero, Plinii sequester et imitater: « Mesopotamiam, » inquit opimat inundationis annuae excessibus, ad instar Aegyptii amnis, id est, Nili, terras contegens, invecta soli foecunditate, iisdem ferme temporibus, quibus Nilus » (Solin., cap. 38) . Videsis Strabonem, Arrianum, Quintum Curtium, atque alios geographos (Strab. lib. XVI Geograph., pag. 740; Arian. lib. VII de Expedit. Alexand., pag. 453 et 489; Q. Curt. lib. V, paulo post. init.) .
 
 
-[0449A] {#pl.3.0449a}
+[449A] {#pl.3.449a}
 Porro autem postquam idem Strabo quaedam de fluviis, qui in Gangem, et Indum influunt, praefatus est, haec quae de Indo Minucius, litteris prodidit, Eratosthenis auctoritate confirmat: Ἐκ δὲ τῆς ἀναθυμιάσεως τῶν τοσούτων ποταμῶν, καὶ ἐκ τῶν ἐτεσίων, ὡς Ἐρατοσθένης φησι, βρέχεται τοῖς θερινοῖς ὄμβροις ἡ Ἰνδικὴ καὶ λιμνάζει τὰ πεδία· ἐν μὲν οὖν τούτοις τοῖς ὄμβροις λίνον, σπείρεται, καὶ κέγχρον· πρὸς τούτοις σησάμην, ὄρυζα, βοσμορον. τοῖς χιμερινοῖς δὲ καιροῖς πυροὶ, κριθαὶ, ὃσπρια, καὶ ἄλλοι καρποὶ ἐδώδιμοι, ὧν ἡμεῖς ἄπειροι. » Eratosthenes auctor est ex horum tantorum fluviorum exhalationibus, et flatu Etesiarum, Indiam aestivis imbribus madere ac campos stagnis oppleri, et in iis imbribus linum seri et milium, et sesamum, orizam et bosmorum; Hiberno autem tempore seri triticum, hordeum, legumina, et alias fruges esculentas, quarum nos expertes » (Strabo, lib. XV Geograph, pag. 690) .
 
 
-[0449B] {#pl.3.0449b}
+[449B] {#pl.3.449b}
 Videsne quam recte Minucius ex his omnibus concludat omnia et singula Dei Providentia administrari. Terras enimvero natura sua steriles, et solis ardore tostas, nec imbribus madefactas, horum fluminum inundationibus foecundas efficit. Eodem plane modo prius ostenderat hac divina providentia, aliarum mundi partium foecunditati a stata, quatuor anni tempestatum vicissitudine mirum plane in modum fuisse consultum: » Jam providentiae quantae, inquit, ne hiems sola glacie ureret, aut sola aestas ardore torreret autumni et veris inserere medium temperamentum; ut per vestigia sua anni revertentis, occulti et innoxii transitus reverterentur. Ibi autem dixit: « Hiems glacie urit, » quemadmodum Virgilius: . . . . Aut Boreae penetrabile frigus adurat. (Virgil. lib. I Georg. v. 93.)
 
 ### ARTICULUS II. Excutiuntur Caecilii ethnici contra divinam Providentiam argumenta, ex rebus prosperis malorum, et bonorum adversis ducta, ubi de Dionysio tyranno Phalaride, Rutilio, Socrate, Camillo, et Judaeorum Christianorumque miseria.
 
 
-[0449C] {#pl.3.0449c}
+[449C] {#pl.3.449c}
 ARTICULUS II. Excutiuntur Caecilii ethnici contra divinam Providentiam argumenta, ex rebus prosperis malorum, et bonorum adversis ducta, ubi de Dionysio tyranno Phalaride, Rutilio, Socrate, Camillo, et Judaeorum Christianorumque miseria.
 
 
-[0449D] {#pl.3.0449d}
+[449D] {#pl.3.449d}
 Plura adversus divinam Providentiam Caecilius objicit, quorum alia ad omnes universim homines, alia ad quosdam particulatim, alia ad Gentiles, alia ad Judaeos, alia denique ad Christianos spectant. Primum autem, quomodo, inquiebat ille, stante Dei Providentia, loca sacra et profana, quemadmodum homines pii et impii, fulmine aliisque fortuitis casibus pariter aequaliterque feriuntur? Cur sontes, aeque ac insontes, boni et mali, tempestatibus ac naufragiis ullo sine discrimine opprimuntur? Cur denique viri nequissimi optimis saepe saepius florentiores sunt et feliciores?
 Deinde vero quibusdam exemplis ille probandum suscipit falsum esse divina Providentia mundum gubernari, aut omnibus ac singulis consuli. Sed praestat ipsummet Caecilium, ea proferentem, audire: « Quod si mundus, » inquit, « divina Providentia, et alicujus numinis auctoritate regeretur, numquam mereretur Phalaris et Dyonisius regnum, numquam Butilius et Camillus exilium, Socrates venenum » Eodem plane argumento apud Ciceronem Cotta Academicus Providentiam Dei concutere moliebatur (Cic., lib. V, de Nat. Deor., pag. 252, lin. 4 et sqq.) . Pro certo autem is posuit, quod a Telamone de diis hoc uno versu decantatum est: Nam si curent, bene bonis sit, quod nunc abest.
 
 
-[0450A] {#pl.3.0450a}
+[450A] {#pl.3.450a}
 Academicus autem ille iisdem atque aliis pluribus quam Caecilius exemplis, omisso tamen Camillo, haec confirmare nititur. Ibi autem ea sic urget: « Cur avunculus meus vir innocentissimus idemque doctissimus P. Rutilius in exsilio est . . . . Duo de quadraginta Dionysius tyrannus annos fuit opulentissimae, et beatissimae civitatis. Quam multas ante hunc in ipso Graeciae flore Pisistratus, ac Phalaris, ac Apollodorus poenas sustulit, multis quidem ante cruciatis et necatis . . . Quid dicam de Socrate, cujus morti illacrymari soleo Platonem legens? » Denique postquam multa Dionysii impia facta et sacrilegia, a Valerio etiam maximo postmodum notata (lib. I, cap. 1. Extern. § 3) , recensuit, his narrationem suam absolvit verbis: « Hunc igitur nec Olympius Jupiter fulmine percussit, nec Aesculapius misero diuturnoque morbo intabescentem interemit, atque in suo lectulo mortuus, in Tympanidis rogum illatus est, eamque potestatem, quam ipse per scelus erat nactus, quasi justam et legitimam, haereditatis loco filio tradidit » (Cicer. loc. cit) .
 
 
-[0450C] {#pl.3.0450c}
+[450C] {#pl.3.450c}
 Dissimulare tamen nec Caecilius nec alii Gentiles poterant Dionysium illum, cujus varia singulariaque facinora uterque, Cicero, et Valerius Maximus, alibi adhuc recensent, in tam beata felicique fortuna fuisse miserrimum (Idem lib. v. Tuscul., p. 186, lin. 3 et seqq. Val. Max. lib. IX, cap. 13. Exter., § 4) . Nam ipsemet Cicero haec de illo litteris alio in libro mandavit: « Quid censemus superiorem illum Dionysium? Quo cruciatu timoris angi solitum, qui cultros metuens tonsorios, candenti carbone sibi adurebat capillum? (Cic. lib. II de Offic pag. 377 lin. 17, et seqq.)
 
 
-[0450D] {#pl.3.0450d}
+[450D] {#pl.3.450d}
 Valerius vero maximus eum alio modo scelerum suorum poenas dedisse sic enarrat: « qui tametsi debita supplicia non exsolvit dedecore tamen filii, mortuus poenas rependit, quas vivus effugerat. Lento enim gradu ad vindictam sui divina procedit ira, tarditatemque supplicii gravitate compensat » (Val. Max., lib. I, cap. 1, Exter., § 5) .
 De Phaladiris vero morte haec posteris tradidit Cicero: « Testis est Phalaris, cujus est praeter caeteros nobilitata crudelitas, qui non ex insidiis interiit ut is quem modo dixi, Alexander: non a paucis, ut hic noster; sed in quem universa Agrigentinorum multitudo impetum fecit. » Ex Valerio autem Maximo disces cujus consilio, et quomodo hic tyrannus ab Agrigentinis interfectus fuerit (Valer. Max., lib. III, cap. 3, Exter., § 2.
 
 
-[0451A] {#pl.3.0451a}
+[451A] {#pl.3.451a}
 P. Rutilii Ruffi, quem Paterculus virum non saeculi tantum sui, sed omnis aevi optimum appellat, nota est omnibus historia (Patercul. lib. II Histor.) . Quis enim nescit illum publicanorum, quorum latrocinia coercuerat, conspiratione, depulsum fuisse in exsilium, quamvis teste Cicerone, esset innocentissimus (Cic. Orat. II, pro Fonte., pag. 227, et seq. et Orat. 37, in Pison, pag. 544) ? De illo autem Valerius Maximus sic loquitur: » Quid damnatione, quid exsilio miserius? At P. Rutilio, conspiratione publicanorum perculso, auctoritatem adimere non valuerunt. Cui Asiam petenti omnes provinciae illius civitates legatos, secessum ejus opperientes, obviam miserunt. Exsulare aliquis hoc loco, an triumphare justius dixerit? » (Valer. Max., lib II, cap. 10, § 5.) Sumilia haud semel dixit Seneca (Senec., lib. Quare bonis viris mala, etc., cap. 3; lib. de Benefic., cap. 17; et epist. 24 et 69) . At omittenda non sunt haec Ovidii de eodem Rutilio carmina: Et grave magnanimi robur mirare Rutili, Non usi redditus conditione dati. Smyrna virum tenuit, non pontus, et hostica tellus (Ovid., Eleg. IV, l. I, de Pont. v. 65.) Denique hujus meminit Vossius, quem si lubet adire haud difficile poteris (Voss., lib. I de Histor. graec., cap. 22) .
 
 
-[0451B] {#pl.3.0451b}
+[451B] {#pl.3.451b}
 Platonis porro de Socratis Morte liber, quem Cicero non sine lacrymis umquam a se lectitatum testatur, is ipse est, qui Phedo, sive de Animo inscribitur. In ejus autem fine Plato, quomodo idem Socrates veneno epoto vitam finierit, non minori eloquentia, quam dolore deplorat (Plato in Phaed., tom. I, pag. 116, et seqq. et Apologet. Socrat., tom. I) . At de hac tanti philosophi caede legi potest illius Apologia ab eodem Platone, Xenophonte, et Apuleio conscripta, atque Senecae, Origenis, Augustini, aliorumque plurium libri ac commentationes (Xenoph. Apolog. Socrat. pag. 705, et lib. II Memor. Apulei. Apolog. Socrat. Laert., lib. II Vitae Socrat., § 42. Senec. lib. de Provid. pag. 272; lib. I de Vit. beat., cap. 26 et 27; et epist. LXXIV. Origen., lib. II, contr. Cels., pag. 71. Augustin. lib. VIII de Civit., cap.3, pag. 192 Laert. loc. cit. Origen., lib. I, contra Cels., pag. 5. Senec. lib. de Provid., cap. 3, pag. 495) . Caeterum citati a nobis Scriptores narrant quam falsa fictitiaque fuerint crimina, propter quae ab iniquissimis judicibus morte damnatus est. Demum Laertius ac postea Origenes memoriae prodiderunt, Athenienses injustae condemnationis, statim atque ille mortuus est, poenituisse. Quamobrem Seneca hanc mortem illi tam gloriosam fuisse asseverat, quam infamis fuit aliorum plurimorum vita: « Male, » inquit, « tractatum Socratem judicas, quod illam potionem publice mixtam, non aliter quam medicamentum immortalitatis obduxit, et de morte disputavit usque ad ipsam. Male cum illo actum est, quod gelatus est sanguis, ac paulatim frigore inducto, venarum vigor constitit. Quanto magis huic invidendum est, quam illis, quibus gemma ministratur, quibus exoletus, omnia pati doctus, suspensam auro nivem diluit? Hi quidquid biberint, vomitu remetientur tristes, et bilem suam regustantes. At ille venenum laetus et libens hauriet. »
 
 
-[0452A] {#pl.3.0452a}
+[452A] {#pl.3.452a}
 De Camillo tandem, quem Caecilius non autem Cicero memorat, haec a Valerio Maximo scripta reperies: « Virium Romanarum et incrementum laetissimum, et tutela certissima Furius Camillus in Urbe incolumitatem suam tueri non valuit, cujus ipse salutem stabilierat, felicitatem auxerat. Siquidem a L. Apuleio tribuno plebis tamquam peculator Vegetanae praedae reus factus, duris, atque ut ita dicam, ferreis sententiis in exilium missus est. Et quidem eo tempore, quo optimo juvene filio privatus, solatiis magis allevandus, quam cladibus onerandus erat. Sed immemor patria tanti viri maximorum meritorum, exequiis filii, damnationem patris junxit: « At, » inquit, « aerario abesse tribunus plebis querebatur quindecim millia aeris, tanti namque poena finita est. Indignam summam, propter quam populus Romanus tali principe careret » (Valer. Max., lib. V, cap. 3, § 2) . Haec copiosus descripsit Plutarchus, quem adire poteris, quemadmodum Senecam, Diodorum Siculum, Livium, Florum, et alios (Plutarch., in Camil. Vit., tom. I, pag. 334 et seqq. Senec., lib. IV, de Benefic., cap. 27, et lib. V, cap. 17. Diodor. Sicul., lib. XIV Bibliot., pag. 456. Livius, lib. V, § 32) .
 
 
-[0452B] {#pl.3.0452b}
+[452B] {#pl.3.452b}
 Ab Ethnicis ad Judaeos et Christianos transit Caecilius, atque eorum exemplo divinam Providentiam tollere sic nititur: « Scio equidem, » inquiebat, « unum Deum ab Judaeis palam aperteque coli. Sed quam eis opem, quodve tulit auxilium? Nonne miserrima est natio, quae cum Deo suo Romanis Numinibus ( cod. reg. nominibus, editio Rigaltii hominibus) est captiva? »
 
 
-[0452C] {#pl.3.0452c}
+[452C] {#pl.3.452c}
 Christianos vero adhuc acrius urget: « Ecce, » ait, « pars vestrum et major et melior, ut dicitis, egetis, algetis, opere, fame laboratis, et Deus patitur et dissimulat: non vult, aut non potest opitulari suis; ita aut invalidus, aut iniquus est. » Sed « haec, » pergit ille, « pauca sunt, et cum aliis communia. Vobis autem insuper peculiaria propriaque semper mala esse videmus, minas videlicet, supplicia, tormenta, cruces et ignes. Ubi ergo Deus vester? Cur vobis non subvenit, et opitulatur? »
 
 
-[0452D] {#pl.3.0452d}
+[452D] {#pl.3.452d}
 Sed non solus Caecilius, verum ethnici omnes hac ipsa querela et expostulatione Christianos pulsare consueverant. Nam illis, sicuti refert Clemens Alexandrinus, objiciebant: Ε ἰ κήδεται ὑμῶν ὁ Θεὸς τὶ δήποτε διώκεσθε, καὶ φονεύεσθε; ἢ αὐτὸς ὑμᾶς εἰς τοῦτο ἐκδίδωσι. « Si Deus vestri curam gerit, cur patimini persecutionem, et morte afficimini? An ipse vos eis tradit? » (Clemens Alexand., lib. IV Strom., pag. 504) Et paulo post: Διατί δὲ οὐ βοηθεῖσθε διωκόμενοι . . . . « Cur autem cum vos persequuntur, nihil vobis affertur auxilii » (Ibid. pag. 505) ? Apud Eusebium quoque Lugdunensis Viennensisque Ecclesia scribebat: Οἱ δὲ ἐπιεικέστεροι, καὶ κατὰ ποσὸν συμπαθεῖν δοκοῦντες, ὠνείδιζον πολὺ, λέγοντες ποῦ ὁ Θεὸς αὐτῶν, και τί αὐτοὺς ὤνησεν ἡ θρησκεία, ἣν καὶ πρὸ τῆς ἐαυτῶν εἵλοντο ψυχῆς. « Nonnulli paulo aequiores, et qui vicem nostram dolere quodammodo videbantur, exprobrabant identidem, haec dicentes: Ubi est Deus eorum, et quid illis profuit haec religio, cui vitam quoque suam postposuerunt? » (Euseb., lib. V Histor., cap. 2, pag. 165.)
 
 
-[0453A] {#pl.3.0453a}
+[453A] {#pl.3.453a}
 Omnibus itaque his argumentis cum ipse Caecilius, tum plurimi alii Ethnici, ac praesertim Epicurei et Academici, uti ex Ciceronis de Natura Deorum libris ostendimus Providentiam divinam impugnabant. His autem probare conabantur Deum, si quis sit, summa quiete, et felicitate perfrui, nihil agere, nullis occupationibus distineri, nulla opera moliri, atque eo esse beatum, quod certum exploratumque habeat fore se semper in maximis aeternisque voluptatibus. Quamobrem assertam a Stoicis Dei Providentiam tamquam fatidicam anum rejiciebant, negabantque Deum aliquid curare, aut aliqua ejus Providentia mundum gubernari. Verum haec illi tam impie, quam contra conscientiae suae stimulos objectabant, ut impune peccare, et quodlibet agere possent. Sed Octavium, si lubet, varia illa argumenta refellentem, et evertentem audiamus.
 
 ### ARTICULUS III. Quomodo Octavius superiora Caecilii argumenta infirmet, et destruat.
 
 
-[0453B] {#pl.3.0453b}
+[453B] {#pl.3.453b}
 ARTICULUS III. Quomodo Octavius superiora Caecilii argumenta infirmet, et destruat.
 Objecta sibi a Caecilio contra divinam Providentiam argumenta Octavius tanta facilitate, quanta soliditate diluit funditusque destruit. Jam enim proposita ab ethnicis tyrannorum Phalaridis, ac Dionysii, atque etiam Socratis, summi, ut aiebant, mirandique philosophi exempla, ab iis ipsis eversa animadvertisti. Ad illud autem quod ducitur ex fulminibus, quae casso irritoque ictu, aut ullo absque discrimine loca sacra et profana, piosque et impios homines feriunt, Octavius respondet tantum abesse, ut inde Deum esse negemus, quin potius, « in mundi, » inquit, « omnibus motibus virtutem ejus semper praesentem aspicimus, cum tonat, fulgurat, fulminat, cum serenat. » Nos enimvero sicut Deum, et omnipotentem ejus virtutem, in coeli serenitate, ita in maximis hujus turbulentissimisque tempestatibus agnoscimus. Et certe etsi nemo tunc Deum corporeis oculis videat, quis dubitare tamen potest horum tantorum motuum primum esse auctorem, quem tunc timet ac veretur? Nam idcirco tonitrua mugiunt, ait Tertullianus, « ut homines terreantur, » eoque terrore improbi ad saniorem mentem redeant, et implorent Dei misericordiam (Tertul., Apologet., cap. 17, pag. 18) . Sed de Tertulliano nos suo loco.
 
 
-[0453D] {#pl.3.0453d}
+[453D] {#pl.3.453d}
 Secunda Caecilii adversus Dei Providentiam argumentatio, ab aliis gentilibus, et athaeis saepius nec sine fastidio repetita, desumitur ex malorum quorumdam hominum felicitate, et bonorum miseria. Quonam enim modo, inquiunt, Deus aeque justus ac potens haec ferre potuisset? Sed Minucius facile luculenterque ostendit eum solum esse felicem, qui verum Deum cognoscit, eique pie ac fideliter servit et obtemperat. Ad infirmandam vero Caecilii argumentationem iisdem plerumque atque Seneca, tametsi Ethicus, et rationibus et verbis utitur (Senec., lib. Quare viris bonis, etc. pag. 488, et seqq.) .
 
 
-[0454A] {#pl.3.0454a}
+[454A] {#pl.3.454a}
 Primo itaque penitus negat eos esse felices, qui divitiis affluant, vel amplissimos honorum dignitatumque gradus adepti sunt. Altius siquidem tolluntur, ut gravius decidant; vel sicuti Claudianus cecinit: Tolluntur in altum Ut lapsu graviore cadant. (Claudian., l. I in Rufin.) Adhaec vero hi, ut victimae, saginantur ad supplicium, et tamquam hostiae ad poenam coronantur. Quid etiam, quod adulatores fictis saepissime blanditiis et assentationibus aliorum abutuntur potentia?
 
 
-[0454B] {#pl.3.0454b}
+[454B] {#pl.3.454b}
 Praeterea nonne dives « fortunae male creditur, » inquit Minucius, ejusque inconstantiae committitur? Nonne divitiis suis, tamquam viatico, ad breve conficiendum vitae iter, minus locupletatur, quam oneratur? Rex autem, tam timet, quam timetur, et ad periculum solus est. Nam Labienus a Seneca citatus recte canebat: Necesse est multos timeat quem multi timent. Qui vero generis sui praedicat nobilitatem, non seipsum laudat, sed parentes. Denique qui fascibus et purpura gloriatur, hic mente sordescit. Omnes quippe homines, sive pauperes sive divites, pari sorte nascuntur, sola virtute distinguuntur.
 
 
-[0454C] {#pl.3.0454c}
+[454C] {#pl.3.454c}
 Cyprianus vero in sua ad Donatum Epistola longe copiosius, quam auctor noster, prosequitur (Cyprian., epist. 2 ad Donat, pag. 7 et 8) . Non audemus longiorem illius sermonem integrum hic describere, quem tamen legisse procul dubio te non poenitebit. Addemus itaque illud quod, brevius ab Apuleio scriptum legimus: « Generosus est? Parentes laudas. Dives est? Non credo fortunae. Magis ista dinumero. Validus est? Aegritudine fatigabitur. Pernix est? Abibit in senectutem. Formosus est? Expecta paulisper, et non erit » (Apul., de Deo Socrat. sub finem). Vide, si lubet, citatum a nobis Senecae librum de Providentia, sive Quare bonis viris mala accidant, cum sit Providentia, atque in hunc librum Mureti Disputationem, et Morellii, atque aliorum Observationes.
 
 
-[0454D] {#pl.3.0454d}
+[454D] {#pl.3.454d}
 Pergit Minucius, ac desumptum ex proborum hominum paupertate, adversisque casibus argumentum simili modo explodit. Ea enimvero paupertas, inquit, neque infamia est, neque miseria, sed gloria, virtutisque comparandae ac stabiliendae occasio. Noster siquidem « animus ut luxu solvitur, ita frugalitate firmatur. » Deinde vero in egestate dives est, qui nihil concupiscit: pauper e contrario ille est, qui divitiis abundans, plura adhuc desiderat. Quamobrem Pomponius Rufus apud Valerium Maximum dicebat: « Omnia habet, qui nihil concupiscit, eo quidem certius, quam qui cuncta possidet. » (Valer. Maxim., lib. IV, cap. 4 prooem.)
 Huc accedit, quod nemo, uti Minucius post Senecam ait, « tam pauper vivit, quam pauper natus est. » Inde autem infert Seneca contemnendam esse paupertatem (Sen., lib. de Prov., cap. 6, pag. 504.) . Deinde quod Christianos spectat, Minucius haud dubitanter asserit illos posse divitias et facultates, si eis utiles forent, a Deo impetrare; sed illas ab ipsis sperni atque innocentiam anteferri ac pietatem.
 
 
-[0455A] {#pl.3.0455a}
+[455A] {#pl.3.455a}
 Longe autem minoris, vel potius nullius plane momenti illud est, quod ex miserrima Judaeorum conditione urget Caecilius. Quamdiu enim Deum pie sancteque coluerunt, quamdiu praeceptis ejus morem sedulo gesserunt, tamdiu illos secundis rebus et omni prosperitatum genere, non magnis sine miraculis, usos esse constat. At postquam impietate suisque sceleribus Deum deseruerunt, tum ab eo deserti, debitas luerunt impietatis suae scelerumque poenas. Audi, quaeso, Minucii verba: « Quamdiu caste, innoxie, religioseque coluerunt, quamdiu praeceptis salutaribus obtemperaverunt, de paucis innumeri facti, de egentibus divites, de servientibus reges; modici multos, inermi armatos, dum fugiunt insequentes, Dei jussu et elementis adnitentibus obruerunt . . . . . Ita prius eos deseruisse comprehendes, quam esse desertos, nec cum Deo suo captos, sed a Deo ut disciplinae transfugas, deditos. »
 
 
-[0455B] {#pl.3.0455b}
+[455B] {#pl.3.455b}
 Neque Caecilius, aut alius quilibet respondere poterat illud gratis a Minucio fictum, quod in eorumdem Judaeorum scriptis aeternae memoriae traditum, passim ubique legitur. Nihil enim in eis contra se suesque parentes scripsere, nisi quod aut tacere aut dissimulare non poterant. Addit vero Minucius eo magis reos fuisse Judaeos, quod haec omnia in iisdem illorum libris longo ante tempore fuerunt praedicta, quam acciderint.
 
 
-[0455C] {#pl.3.0455c}
+[455C] {#pl.3.455c}
 Duos autem praeterea testes nominatim appellat Josephum et Antonium Julianum. At prior sane omni fide hac in re major erat. Judaeus siquidem fuit, atque in libris, quos de gente sua, belloque Judaico scripsit, quique omnium manibus teruntur, quivis ea, quae Minucius refert, legere facillime poterit. Posterior quoque de Judaeis, ut satis aperte Minucius innuit, commentarios divulgaverat. Sed illorum jacturam a tam longo tempore fecimus, ut qui vel eorum vel ipsiusmet Juliani meminerit, vix ullus praeter auctorem nostrum occurrat. Nullus tamen, nisi plane incredulus, negare potest ea vera esse, quae a Minucio nostro proferuntur.
 
 
-[0455D] {#pl.3.0455d}
+[455D] {#pl.3.455d}
 Si quis autem, Caecilio morosior, alium pro Juliano testem sibi citari postulet, ei protinus dabimus Tertullianum cujus haec verba sunt: « Tantum Judaeis erat apud Deum gratia, ob insignem justitiam et fidem originalium auctorum, unde illis et generis magnitudo et regni sublimitas floruit; et tanta felicitas, ut Dei vocibus de promerendo Deo et non offendendo praemonerentur. Sed quanta deliquerint, fiducia patrum inflati, deviantes a disciplina in profanum modum, etsi ipsi non confiterentur, probaret exitus hodiernus ipsorum; dispersi, palabundi, et coeli et soli sui extorres vagantur per orbem sine homine, sine Deo rege, quibus nec advenarum jure terram patriam saltem vestigio salutare conceditur? » (Tertul., Apologet., cap. I, pag. 20.) Eadem porro reperies apud Cyprianum, qui totum hunc Tertulliani locum delibando, ipsamet etiam aliquando illius verba mutuatus est (Cyprian., lib. de Idol. Vanit., pag. 15) . Sed de his fusius alia in dissertatione nostra agendum.
 
 
-[0456A] {#pl.3.0456a}
+[456A] {#pl.3.456a}
 Urgebat tamen Caecilius frustra praedicari Providentiam Dei, qui impune patitur probos homines quibuslibet adversis casibus affligi; ac potissimum Christianos maximis, et exquisitissimis suppliciis vexari, excarnificari, necari. At Minucius id verum quidem esse fatetur: sed contendit haec non solum Dei Providentiae, sed miserationis etiam, immo vero amoris et benevolentiae certissima esse indicia. Deus etenim, uti ille post Senecam ait, unumquemque in adversis probat et examinat: vel ut ipsiusmet Senecae verbis utamur: « Hos Deus, quos probat, quos amat, indurat, recognoscit, exercet. Eos autem quibus indulgere videtur, quibus parcere, molles venturis malis servat. Erratis enim, si quem credatis exceptum. Veniet ad illum diu felicem sua portio, quisquis videtur dimissus esse dilatus est (Senec., lib. de Provid. cap. 4; pag. 498) . » Itaque sicut aurum igne, inquit uterque, Seneca et Minucius, sic fortis vir, pius et probus miseriis ac calamitatibus probatur. Potest ergo miser videri, sed reipsa miser non est. Quaecumque enim corporis mala et tormenta, non poenae sunt, sed militia, et saepius disciplina virtutis, vel ut Seneca loquitur: « Non saevitia; certamen est, » et virtutis occasio (Ibid. cap. 5, pag. 501; cap. 3, pag. 494; cap. 4, pag. 498) . » Addit insuper Minucius id quod non solum ab eodem Seneca sed etiam a Platone et Xenophonte confirmatur, vires nostras sine laboris exercitatione prorsus torpescere. (Plato, in Theaet., tom. I, pag. 153; Xenophon., lib. VII de Exped. Cyr., pag. 198) .
 
 
-[0456C] {#pl.3.0456c}
+[456C] {#pl.3.456c}
 Porro autem prae caeteris omnibus hic laudamus Senecam, ejusque verba retulimus; quia Minucius plura, ut supra ostendimus, ex illo desumpsit. Caeterum de his omnibus legere praeterea poteris Ciceronis paradoxa, Valerium Maximum lib. IV, cap 4, de Paupertate laudata. Justinum Martyrem Apolog. 76, pag. 43 et seqq. Clementem Alexandrinum, lib. IV Strom. pag. 504 et seqq. Tertullianum Apologetic. cap. 41. Cyprianum tract. de Mortalitate, pag. 158. Arnobium lib. II adversus Gentes, pag. 97. Lactantium lib. V, cap. 21 et 22, pag. 529 et seqq. Ambrosium, Serm. 11, in Psalm. CXVIII, pag. 1110 et seqq. ac lib. II de Jacob. et Vita beat. cap. 9, pag 473. et seqq. Augustinum lib. de Civitat. cap. 29, pag. 27. Theodoret. Orat. 6. de Provident. pag. 378 et seqq. de Graecor. affect. curand. serm. 6. itidem de Provident. pag. 573. et seqq. et alios quam plurimos. Interim vero auctorem nostrum sequamur, hoc imbelle Ethnicorum telum in ipsos acerrime retundentem.
 
 ### ARTICULUS IV. Quomodo Octavius diluerit deductam a Caecilio ex martyrum suppliciis et morte argumentationem, ubi proposita Scaevolae, Reguli et Aquilii exempla exponuntur: ac de magno martyrum numero, et divinae ad subeundum martyrium gratiae necessitate.
 
 
-[0456D] {#pl.3.0456d}
+[456D] {#pl.3.456d}
 ARTICULUS IV. Quomodo Octavius diluerit deductam a Caecilio ex martyrum suppliciis et morte argumentationem, ubi proposita Scaevolae, Reguli et Aquilii exempla exponuntur: ac de magno martyrum numero, et divinae ad subeundum martyrium gratiae necessitate.
 
 
-[0457A] {#pl.3.0457a}
+[457A] {#pl.3.457a}
 Pergit Minucius, ac luculenter Caecilio aliisque ethnicis ostendit, crudelissimis Christianorum martyrum suppliciis, non modo non laedi Dei Providentiam, sed mirum plane in modum commendari. Tantum enim ei abesse videtur, ut Christianus ob suae religionis professionem dirissimis cruciatibus ac tormentis excarnificatus, atque iis animam agendo, miser infelixque sit, quin illum dignum censeat Deo spectaculum, Nonne etenim benignis summae illius majestatis conspectibus dignus, ipsique acceptissimus est sanctissimus martyr, qui propter publicam fidei christianae confessionem innumera, eaque atrocissima perpessus supplicia, effuso tandem sanguine, de carnificibus et tyrannis triumphat?
 
 
-[0457B] {#pl.3.0457b}
+[457B] {#pl.3.457b}
 Nemo certe quantumvis pervicax gentilis negare id merito jure potest, qui haec Senecae de forti viro legerit verba: « Ecce spectaculum dignum, ad quod respiciat intentus operi suo Deus. Ecce par Deo dignum, vir fortis cum mala fortuna compositus, utique si et provocavit. Non video, inquam, quid habeat in terris Jupiter pulchrius, si convertere animum velit, quam ut spectet Catonem, jam partibus non semel fractis, stantem nihilominus inter ruinas publicas rectum . . . . . Liquet mihi cum magno spectasse gaudio deos, cum jam ille vir, acerrimus sui vindex, alienae saluti consulit, et instruit discedentium fugam; dum etiam studia nocte ultima tractat, dum gladium sacro pectori figit, dum viscera spargit, et illam sanctissimam animam indignamque, quae ferro contaminaretur, manu educit. » (Senec., lib. de Provid., cap. 2, pag. 492.) Si haec Seneca de ethnico forti homine, in tot adversis constituto, de sua post hanc vitam sorte incerto, dicere potuit; quid dicere debebat de Christiano martyre, qui certo certius novit se morte sua aeternam felicitatem consecuturum?
 
 
-[0457C] {#pl.3.0457c}
+[457C] {#pl.3.457c}
 Ne autem Caecilius aut alius gentilis quispiam opponeret hanc quidem Senecae, aut Stoici cujusdam philosophi, non aliorum vero fuisse opinionem, idcirco urget adhuc Minucius, atque ob Caecilii et caeterorum oculos ponit Mucii Scaevolae, Reguli, et Aquilii exempla, quos tametsi calamitosi viderentur, ob invictam nihilominus in acerbissimis tormentis constantiam, ethnici omnes summis laudibus in coelum extulerunt. Quae porro supplicia, Aquilius et Regulus pertulerint, silet Minucius, haud dubie quia haec suo tempore nemini incomperta erant. Sed ne alicui forsitan incognita sint, ea breviter enarrabimus; de Mucii autem Scaevolae supplicio, haec Arnobius ibidem adjecit: « Qui cum errasset in Regem, periisset in hostibus, nisi dextram perdidisset. » Is enim cum Porsenna, Etruscorum rex, Romam gravi diutinoque bello obsideret, in hostium castra audacter, et sine ulla, ut ait Cicero, spe salutis intravit, ibique Regis scribam, pro ipsomet rege, quem occidere volebat, imprudens interfecit (Cic., Paradox., p. 434) . Quamobrem captus et ante regis tribunal adductus, dextram accenso ad sacrificium foco injecit intrepidus. Qua audacia exterrefactus Porsenna, illum libertate donatum dimisit (Livius, Decad. I, lib. II, pag. 22 et seq.) . At de hoc illius facto alibi diximus.
 
 
-[0458A] {#pl.3.0458a}
+[458A] {#pl.3.458a}
 Marcus vero Attilius Regulus, cujus postea auctor noster meminit, iterum consul, primo Punico bello, ab hostibus, quos variis cladibus fregerat et vicerat, captus, cum de captivis commutandis Romam missus esset, jurassetque se rediturum: « Ut venit, ait Cicero, captivos reddendos in senatu non censuit. Deinde cum retineretur a propinquis et ab amicis, ad certissimum tamen supplicium redire maluit, quam hosti datam fidem fallere (Cic., lib. I de Offic., pag. 356, lin. 16 et seqq.) » Ad eos itaque reversus, vigiliis et inedia necatus est. Videsis eumdem Ciceronem lib. V de Finib., pag. 112, atque imprimis lib. III de Offic., pag. 401 et seq. Valer. Max., lib. I, cap. 1, § 14, p. 13. Eutropium, lib. II Histor. Rom. Aurelium Victorem de Viris illustribus, pag. 605. A. Gellium, lib. VI Noct. attic., cap. 4. Florum, lib. II, cap. 2. Senecam, lib. de Provident., cap. 13, pag. 272. Aug., lib. I de Civitat., cap. 13, pag. 15; cap. 24, pag. 23; lib. II, cap 23, pag. 52, et lib. III, cap. 18, p. 76. De utroque autem, Scaevola et Regulo, Cicero, lib. III de Offic., pag. 252. Lactant., lib. V, cap. 13, pag. 496. Tertullian., Apologet., cap. 50, et lib. ad Martyr., cap. 4 et alios. Unum porro dumtaxat animadvertemus varias fuisse de Reguli poenis suppliciique genere horum Scriptorum opiniones.
 
 
-[0458C] {#pl.3.0458c}
+[458C] {#pl.3.458c}
 Caeterum quo frequentior hujus Reguli ac Mucii Scaevolae apud varios scriptores, eo rarior Aquilii, ab auctore nostro ibidem memorati, mentio. Hinc certe quidam ipinantur in ejus nomine scribendo errasse librarium, atque ibi pro Aquilio, legendum Atilio aut Acilio. Qua quidem facta emendatione, censent hunc esse, quem Dionysius HalicarnasseusἈτύλιον , seu potius, ut eis placet, Ἀκύλιον, appellavit (Halicarn., lib. III Antiquit., pag. 259 et seq.) . Sed futiles vanaeque sunt hae conjecturae. Minucius enim de viris innocentissimis, qui vario suppliciorum dirissimorum genere occisi sunt, loquitur. Atilius autem, teste eodem Halicarnasseo, meritas criminis sui poenas persolvit.
 
 
-[0458D] {#pl.3.0458d}
+[458D] {#pl.3.458d}
 Quid vero, amabo te, vetat quominus dicamus sermonem a Minucio fieri de Marcio Aquilio, quem Appianus, a Mithridate crudelissimae morti traditum, his narrat verbis: « Nec multo post Marcium Aquilium, legationis hujus et belli auctorem praecipuum, captum vinctumque in asino circumvehebat, coactum suapte voce apud spectatores proclamare se esse Marcium, donec Pergami aurum liquatum in os ejus infundit, corruptelas largitionum exprobrans Romano nomini? » (Appian., lib. de Bel. Mithrid., longe post init., pag. 123) . Plinius quoque: « Nec jam, inquit, Quiritium aliquo, sed universo nomine Romano infami, rex Mithridates Aquilio duci capto aurum in os infudit (Plin, lib. XXXIII Natur. Hist., cap. 3, pag. 32) .
 
 
-[0459A] {#pl.3.0459a}
+[459A] {#pl.3.459a}
 Nescii quidem non sumus scriptis a Valerio Maximo proditum, M. Aquilium maluisse Mithridati turpiter servire, quam gloriose ac fortiter mori. Sed ipse Valerius alto ibi premit silentio quo mortis genere obierit (Valer. Max., lib. IX, cap. 13, § 1) . Quamvis autem ille de Aquilii morte aliter, quam Appianus et alii, sentiret, id certe prohibere non potuit, ne Minucius horum potius, quam Valerii Maximi, secutus sit opinionem. Huc accedit, quod hic Aquilius esse credatur, de quo Cicero quadam in Oratione sic disserit: « Vos eum regem (Mithridatem), inultum esse patiemini, qui legatum populi Romani consularem, vinculis, ac verberibus, atque omni supplicio excruciatum necavit? (Cic., orat. 13, pro Lege Manil., pag. 243.) Denique Arnobius, de quo nos suo loco, exemplum ejusdem Aquilii contra ethnicos, quemadmodum Minucius noster, adhibuit (Arnob., lib. I, pag. 23) .
 
 
-[0459B] {#pl.3.0459b}
+[459B] {#pl.3.459b}
 Jam autem animum, quaeso, advertas quam recte ex his exemplis auctor noster contra ethnicos argumentetur. Primum enim ex Scaevolae exemplo sic ille disputat: « Et quot ex nostris non dexteram solum, sed totum corpus uri, cremari, sine ullis ejulatibus pertulerunt, cum dimitti praesertim haberent in sua potestate? » Acrius deinde, ex omnibus simul conglobatis, hunc instat in modum: « Viros cum Mucio, vel cum Aquilio aut Regulo comparo. Pueri et mulierculae nostrae cruces et tormenta, feras et omnes suppliciorum terriculas inspirata patientia doloris illudunt. » Eodem plane modo et ex iisdem Mucii ac Reguli exemplis Lactantius ratiocinatur: « Nostri, ut de viris, inquit, taceam, pueri et mulierculae tortores suos taciti vincunt, et exprimere illis gemitum nec ignis potest. Eant Romani, et Mucio glorientur aut Regulo . . . . . Ecce sexus infirmus, et fragilis aetas, dilacerari se toto corpore utique perpetitur, non necessitate, quia licet vitare, si vellent, sed voluntate, quia confidunt Deo (Lactant., lib. V Instit. divin. cap. 13, pag. 495 et seq.) . » Alii vero ethnici, quamvis robusto corpore vigentes, cum torquerentur, exclamabant, edebantque gemitus, quia « deest illis, inquit, inspirata patientia. » Quibus quidem verbis Minucius noster, uti cernis, jam usus fuerat. Lactantius igitur non modo auctoris nostri sensum et mentem, sed ipsa etiam quaedam verba expressit.
 
 
-[0459D] {#pl.3.0459d}
+[459D] {#pl.3.459d}
 Nemini porro ingratum aut injucundum fore putamus, si ex utroque illo Minucii Lactantiique loco observemus non parvum, sicut quidam falso existimant, fuisse eorum tempore martyrum numerum. Nonne enim magnam horum fuisse multitudinem illi palam aperteque declarant, cum dicunt non tantum viros, verum etiam pueros et mulierculas summa patientia ac sine ullo gemitu passos esse corpus suum uri et cremari? Quid vero dicendum de variis aliis cruciatuum, de quibus illi tacuerunt, generibus, crucibus, feris, et « omnibus, » ut ipse loquitur, « suppliciorum terriculis? » Nonne tot tamque diversis tormentis, non tam parvo Christiani numero crudeliter necati, palmam martyrii tunc consecuti sunt?
 
 
-[0460A] {#pl.3.0460a}
+[460A] {#pl.3.460a}
 Animadvertendum insuper persuasum Minucio, quemadmodum Lactantio, fuisse, neminem sine divino victricis gratiae auxilio, potuisse crudelissimos illos cruciatus pro Christi confessione ad mortem usque tanta perferre constantia (Lactant., loc. cit.) . Primum etenim uterque diserte affirmat inspiratam eis fuisse patientiam. Sed quomodo inspirata est, nisi divinae gratiae auxilio? Deinde addit Minucius « neminem esse, qui aut sine ratione velit poenam subire, aut tormenta sine Deo possit sustinere. » Lactantius vero postea scripsit: « Nec ipsam patientiam, sine Deo, cruciatus tantos posse superare (Lactant., loco cit.) . » Nonne autem his verbis ipsam divinae gratiae, ad mortem tot tantisque tormentis obeundam, necessitatem luculentissime asserit et vindicant? De Lactantio autem aliquid adhuc infra dicendum. (Dissert. in Lactant., cap. 28, art. 1) .
 
 ### ARTICULUS V. Quomodo ultimum Caecilii contra divinam Providentiam argumentum ex Christianorum de fato opinione petitum, ab Octavio solvatur.
 
 
-[0460B] {#pl.3.0460b}
+[460B] {#pl.3.460b}
 ARTICULUS V. Quomodo ultimum Caecilii contra divinam Providentiam argumentum ex Christianorum de fato opinione petitum, ab Octavio solvatur.
 Ultimum contra divinam Providentiam Caecilii propugnaculum fuit communis, uti aiebat, opinio, non modo gentilium, sed omnium etiam Christianorum, qui fato omnia fieri arbitrabantur. Quid ergo? quomodo Caecilius tam affirmate asseverare potuit hanc communem fuisse Christianorum universorum sententiam? Nonne eam totis animi ingeniique viribus impugnaverunt? Si de aliquibus haereticis id ille dixisset, manus ei haud inviti daremus. Sed quis ipsum, de omnibus universim Christianis hoc asserentem, ferre potest? Audi tamen, obsecro, qua ratione illud probare conatur. « Quidquid agimus, inquit, ut alii fato, ita vos Deo dicitis; sic sectae vestrae non spontaneos agere, sed electos, » id est, vos Christiani non ultro et sponte vestra, sed divina electione, sectam religionemque vestram amplexati estis. Cum autem haec objectabat, respexisse videtur ad ea Christi verba, quae vel ex Christianis audierat, vel legerat in Joannis Evangelio: Non vos me elegistis, sed ego elegi vos (Joan. XV, 16) . Ex iis autem ille concludit: « Igitur iniquum judicem fingitis, qui sortem in hominibus puniat, non voluntatem. »
 
 
-[0460D] {#pl.3.0460d}
+[460D] {#pl.3.460d}
 Sed hanc futilem ineptamque argumentationem cito et facile Minucius evertit. Quamvis enimvero a Deo simus electi, certum tamen est liberam semper esse humanam voluntatem, ac proinde homines propter liberos suos actus, si pravi sint, non vero illorum sortem a Deo puniri. « Mens, quippe, uti ille ait, libera est, et ideo actus hominis, non dignitas judicatur. » Deus ergo justus aequusque est judex, qui homines propter bonos actus praemio, ac propter malos, poenis afficit.
 Verum Octavius cum Caecilio agit liberalius. Concedit illi, quod vult, omnes Christianos credidisse omnia fato fieri. At quid est fatum, inquit? « Fatum est, quod de unoquoque nostrum Deus fatus est. » Neque huic fati definitioni repugnat Augustinus. Nam « ordinem causarum, inquit, ubi voluntas Dei plurimum potest, neque negamus, neque fati vocabulo nuncupamus, nisi forte, ut fatum a fando dictum intelligamus, id est, a loquendo (August., lib. de Civit., cap. 9, pag. 123) . » Plura hanc in rem apud Vossium in Etymologico videbis.
 
 
-[0461A] {#pl.3.0461a}
+[461A] {#pl.3.461a}
 Hac autem posita fati definitione, contendit Octavius nullam homini ad agendum a Deo imponi fatalem necessitatem. Deus enim vero « cum materiam, » inquit, seu futura omnia, sive bona, sive mala hominum opera, « possit praescire, pro meritis et qualitatibus singulorum fata determinat. » Quibus sane verbis docet Deum, qui divina sua praescientia omnia futura, ac quidquid unusquisque aut bene, aut male, sed semper magna cum libertate, acturus est, optime cognoscit, pro meritis singulorum, sive bonis, sive malis, fata, id est, aeterna aut supplicia, aut praemia determinare, seu aeterno decreto suo statuere ac decernere. Ex quibus ille hunc concludit in modum: « Ita in nobis non genitura plectitur, sed ingenii natura punitur; » hoc est, non genitura, sine nascendi modus, sed vitia nostra, ac ea omnia, quae Dei mandatis non obtemperando, peccavimus, ab illo justissime puniuntur.
 
 
-[0461B] {#pl.3.0461b}
+[461B] {#pl.3.461b}
 Porro autem quia Caecilius palam asseverat propugnatam a plurimis gentilibus impiam de fato seu fatali necessitate opinionem, a nobis haud dubie aliquis sciscitabitur quinam illi fuerint. At cuilibet id petenti plenissime, uti arbitramur, his Ciceronis verbis satisfaciemus: « Ac mihi quidem, inquit, videtur, cum duae sententiae fuissent veterum philosophorum, una eorum, qui censerent omnia ita fato fieri, ut id fatum vim necessitatis afferret, in qua sententia Democritus, Heraclitus, Empedocles, Aristoteles fuit: altera eorum, quibus viderentur sine ullo fato esse animorum motus voluntarii; Chrysippus tamquam arbiter honorarius, medium se ferre voluisse: sed applicat se ad eos potius qui necessitate motus animos liberatos volunt. Dum autem verbis utitur suis, delabitur in eas difficultates, ut necessitatem fati confirmet invitus (Cicer., lib. de Fato, pag. 307, lin. 48 et seq.) » Qui plura voluerit, is adeat ejusdem Ciceronis de Fato librum, ex quo haec desumpta sunt Legat etiam ex recentioribus Christianis scriptoribus plurimos, Lipsium, et Vossium ex antiquis vero Ecclesiae Patribus, Augustinum, Eusebium et Tatianum, qui in sua ad Graecos Oratione, uti alibi observavimus, hunc errorem plane exagitat ac refellit (Voss., l. II de Orig. et Progres. idolol., cap. 45 et seqq. Lips., lib. de Const., cap. 29 et seqq. August., lib. V de Civit., cap. 2 et 20. Euseb., lib. VI de Praepar. Evang., cap. 1, 2, 3 et seqq., et Talian., tom. I Apparat. nostri, pag. 543) .
 
 ### CAPUT VII. DE ALIIS CHRISTIANAE RELIGIONIS DOGMATIBUS.
 
 
-[0461D] {#pl.3.0461d}
+[461D] {#pl.3.461d}
 CAPUT VII. DE ALIIS CHRISTIANAE RELIGIONIS DOGMATIBUS.
 
 ### ARTICULUS PRIMUS. Excutiuntur argumenta, quibus Caecilius corporum nostrorum resurrectionem impugnat, et Octavius eam tuetur; ubi de metempsychosi atque hujus opinionis auctoribus et assertoribus Pythagora et Platone.
 
 
-[0462A] {#pl.3.0462a}
+[462A] {#pl.3.462a}
 ARTICULUS PRIMUS. Excutiuntur argumenta, quibus Caecilius corporum nostrorum resurrectionem impugnat, et Octavius eam tuetur; ubi de metempsychosi atque hujus opinionis auctoribus et assertoribus Pythagora et Platone.
 Alia quaedam christianae religionis documenta convellere nititur Caecilius, sed non feliciori successu. Unum autem ex praecipuis illud procul dubio est, quo futurus corporis nostri ad vitam reditus asseritur. Eo enim sublato, vana, ut ait Apostolus, et inanis erit fides nostra. Caecilius vero hoc fidei speique nostrae fundamentum isto dilemmate evertere moliebatur: Vel resurgemus, inquit, sine corpore, vel cum corpore. Non primum quidem; nam sine corpore neque mens, neque anima, neque vita est. Atque ita argumentabantur ethnici, qui nihil nisi corporeum exsistere posse garriebant. Neque etiam cum corpore, pergit Caecilius, vel ipsomet nostro, vel alieno resurgemus. Non ipsomet quidem nostro, quod a tam longo tempore erit mortuum; ut nihil prorsus illius residui quidquam possit remanere. Non alieno etiam, quandoquidem non idem numero, sed alius a mortuo redivivus homo foret.
 
 
-[0462B] {#pl.3.0462b}
+[462B] {#pl.3.462b}
 Secundo deinde argumento contra mortui nostri corporis ad vitam excitationem sic adhuc pugnat Caecilius: « Quis unus ullus ab inferis vel Protesilai sorte remeavit, horarum saltem permisso commeatu, vel ut exemplo crederemus? » Jam vero observatum a nobis fuit quosdam frustra ominari in hoc Minucii textu nomini horarum subjungendum esse adjectivum paucarum. Satis enim ibi subintelligitur; quia de sorte agitur Protesilai, qui primus ex Graeciae principibus ab Hectore in Trojano bello interfectus dicitur. Laodamia vero illius uxor, statim atque eum mortuum fuisse rescivit, magnis precibus a diis impetrasse fertur, ut illius ad vitam excitati colloquio per tres horas frui sibi liceret. Videsis Propertium, Hyginum, Catullum et Ovidium, qui ad hunc Protesilaum uxoris ejus nomine scripsit Epistolam (Propert., lib. I, Eleg. 19; Hygin., Fab. 103. Catul., Epist. 63 ad Mallium. Ovid. Epist. 13) .
 
 
-[0462D] {#pl.3.0462d}
+[462D] {#pl.3.462d}
 Frequens autem ac saepius repetita fuit haec ethnicorum argumentatio. A Justino siquidem martyre sic proponitur: διὰ τὸ μήπω ἑωρακέναι ὑμᾶς ἀναστάντα νεκρὸν, ἀπιστία ἔχει. « Propterea quod nondum mortuum resurrexisse videritis, vos incredulitas resurrectionis tenet. (Justin., Apolog. 2, p. 65.) » Similiter a Theophilo Antiocheno: ἀλλὰ καὶ τὸ ἀρνεῖσθαί σε νεκροὺς ἐγείρεσθαι φὴς γὰρ, Δεῖξόν μοι κἄν ἕνα ἐγερθέντα ἐκ νεκρῶν, ἵνα ἰδὼν πιστεύσω: « Sed et negas mortuorum resurrectionem. Ais namque: Ostende mihi saltem unum ex mortuis revocatum, quem si videro, verbis tuis fidem habebo. (Theoph., lib. I ad Autol., pag. 77.) » His praeter caeteros, quos referre longum esset, adjungatur Lactantius, qui pari quoque modo ethnicos haec objicientes inducit: « Tot jam saecula transierunt, quis umquam unus ab inferis resurrexit, ut ejus exemplo credamus? (Lactant., lib. VII, cap. 22, pag. 719.) »
 
 
-[0463A] {#pl.3.0463a}
+[463A] {#pl.3.463a}
 Sed cur, inquit, Minucius, tu Caecili, homo ethnice, audes hanc Christianorum de corporum nostrorum resurrectione sententiam, tamquam anilem fabulam rejicere? Cur petis id unius exemplo tibi probari? Numquid oblitus es dimidiam saltem illius partem constanter propugnari a Pythagora et Platone, qui animarum nostrarum ex mortuis corporibus in alia transmigrationem asseruerunt? At id si ex memoria tua excidit, lege, quaeso, librum primum Diodori Siculi, et ibi ab eo scriptum reperies Pythagoram ab Aegyptiis hanc accepisse opinionem (Diodor. Sicul., lib. I Biblioth., pag. 62) . Revolve Herodoti libros, et ibi videbis illum similiter dixisse Graecos, quorum nomine haud dubie Pythagoram et Platonem comprehendit, illam ab iisdem delibasse Aegyptiis (Herodot., lib. II, § 123) . Adi Laertium, atque ex citatis ab illo Scriptoribus comperies, quid Pythagoras de variis animae suae transmigrationibus praedicabat (Laert., lib. VIII, § 4 et 5) . Si haec omnia satis tibi non sint, fidem procul dubio non denegabis Laberio, qui apud Tertullianum hanc ipsam de metempsychosi opinionem a Pythagora propugnatam aperte testificatur (Tertull., Apologet, cap. 48, pag. 42) . At ipsemet Tertullianus, Ambrosius, aliique, quemadmodum Minucius noster, hinc recte concludunt incredibilem ethnicis esse non debere Christianorum de corporis nostri resurrectione sententiam (Ambros., lib. II de fide Resurr., § 65, tom. II, pag. 1151) .
 
 
-[0463C] {#pl.3.0463c}
+[463C] {#pl.3.463c}
 Quid vero, quod idem Tertullianus alibi haud dubitanter asseverat, hoc de animarum transmigratione absurdum dogma non modo ab eodem Pythagora, sed etiam a Platone, sicuti dixit Minucius noster, fuisse assertum (Idem, lib. de Anim., cap. 28) . Sed quod ad Platonem attinet, nullo prorsus ad id probandum teste opus est. Non obscure enim nec semel in libris suis illud tradidisse legitur (Plat., in fin. lib. de Anim., tom. III, pag. 104, et lib. X de Republ., tom. II, pag. 620) .
 Priusquam vero progrediamur ulterius, duo hic observanda sunt. Et primo quidem de illo ridiculo philosophorum errore Minucium dixisse: « Non philosophi studio, sed mimico vitio digna ista sententia est. » Mirum etenim quanto studio nec pauci, nec ineruditi viri hunc locum, quem corruptum censent, et emendare nitantur, et quam varias illius correctiones excogitaverint. Sed nihil certi afferunt, propter quod genuina manuscripti codicis regii lectio immutari debeat. Quamobrem ea retenta, Rigaltius suspicatur Minucium his verbis ad mimos collineasse, qui in scena sese aliquando in belluas transformabant, earumque induebant figuras. Alii vero opinantur a Minucio notari Laberium, a Tertulliano, uti paulo ante annotavimus, laudatum, et haec illius carmina a Crinito descripta: Et audio mala multa etiam ex bonis Per illud, ut nos olim mutant philosophi, Et nunc de mulo hominem, de muliere colubrum Faciunt, et ex diversis diversa alia. (Crinit., l. XI de Honest. discipl. cap. 3.)
 
 
-[0464A] {#pl.3.0464a}
+[464A] {#pl.3.464a}
 Laberius autem et poeta et mimus fuit, de quo praeter caeteros Macrobius: « Laberium asperae libertatis equitem Romanum Caesar quingentis millibus invitavit, ut prodiret in scenam, et ipse ageret mimos, quos scriptitabat. » (Macrob., lib. II, Saturnal., cap. 7.) Atque ibi Macrobius plura Laberii carmina refert, quibus ad scriptos a se mimos agendos coactus est. De illo quoque Horatius cecinit. Et Laberi mimos, ut pulchra poemata mirer. (Horat., lib. II, Sermon. Satir. 10.) Laberius itaque has philosophorum de metempsychosi delirationes, non solum scriptis, paulo ante citatis, sed etiam actis mimicis haud dubie deriserat. Minucius ergo inde inferre potuit hunc errorem « mimico « vitio, » aut mimico convitio, » aut « mimi convicio, » nimirum Laberii, vel si velis, cujuslibet pantomimi esse dignum.
 
 
-[0464B] {#pl.3.0464b}
+[464B] {#pl.3.464b}
 Animadvertendum secundo Pythagoram a Minucio appellari primum, qui hanc opinionem, seu potius delirationem introduxit. Sed quo jure, quove teste id tam asseveranter affirmavit? Nam Diodorus Siculus apertissime, uti jam diximus, et Herodotus paulo obscurius testificantur primos hujus opinionis auctores fuisse Aegyptios, a quibus eam Pythagoras accepit. Quamobrem aut erravit Minucius, aut potius nihil aliud sibi voluit, nisi hanc sententiam a Pythagora, tamquam primo illius inventore et auctore apud Graecos disseminatam. Quod si hoc posterius ille tantum edixit, ipsummet procul dubio testem habebit Herodotum, cujus haec sunt verba: Τούτω τῶ λόγω εἴσι οἳ Ἑλλήνων ἐχρήσαντο, οἱ μὲν πρότερον, οἱ δὲ ὕστερον, ὡς ἰδίω ἱαυτῶν ἐόντι. τῶν ἐγὼ εἰδὼς τὰ οὐνόματα, οὐ γράφω. « Hanc rationem sunt ex Graecis, qui usurpaverint tamquam suam ipsorum, alii prius, alii posterius, quorum ego nomina sciens non duco esse scribenda (Herodot., lib. II, § 123) . » Sed longe clarius ab Hieronymo scriptum fuit: « Et quia Pythagorica dogmata me legisse dixeram, audi quid apud Graecos Pythagoras primus invenerit, immortales esse animas, et de aliis corporibus transire in alia. » (Hieronym., Apologet. adver. Rufin., lib. III. ante fin., pag. 470. Tom. I Apparat., pag. 522, 620 et 1136. Dissert. in Lactant., cap. 29, art. 1, Dissert. in Tertull. Apologet., cap. 11, art. 2.) De hac porro illius ac Platonis opinione a nobis jam dictum est, et infra adhuc disputabitur.
 
 ### ARTICULUS II. Alia ad probandam corporum nostrorum resurrectionem Octavii, et contraria Caecilii argumenta examinantur.
 
 
-[0464D] {#pl.3.0464d}
+[464D] {#pl.3.464d}
 ARTICULUS II. Alia ad probandam corporum nostrorum resurrectionem Octavii, et contraria Caecilii argumenta examinantur.
 Contra primam Octavii argumentationem objectabat Caecilius, aliique gentiles, se numquam ridiculae prorsus aut Pythagorae et Platonis, aut Christianorum de corpore nostro ad vitam revocando opinioni subscribere potuisse; quandoquidem nulla umquam, quaecumque fingatur, ratione fieri illud potest. Sed Octavius insulam adversarii sui, de potestate divina dubitantis, temeritatem sic reprimit: « Quis tam stultus, aut brutus est, ut negare audeat mortuum hominem potuisse a Deo ad vitam revocari? » Quemadmodum enim hominem ex nihilo finxit ac creavit, ita aeque facile illum a mortuis excitare potest. Sed hoc argumentum acrius urget Justinus martyr: « Si quis umquam vobis, cum nondum tales exstaretis, neque ex talibus orti essetis, asseveraret semen humanum et imaginem pictam indicans, ex eo ipso semine naturam hujusmodi fieri posse; num priusquam id factum esset, crederetis? Non equidem opinor quemquam contra hoc dicere ausurum esse. Sed enim quomodo ab initio non credidissetis possibile esse, ut e tenui gutta tales existerent et extitisse tamen videtis: eodem modo existimate impossibile non esse ut dissoluta, atque seminum instar in terram dejecta corpora humana, tempore suo, jussu Dei relinquant et naturam incorruptibilem induant (Justin., Apol. II, pag. 65) »
 
 
-[0465B] {#pl.3.0465b}
+[465B] {#pl.3.465b}
 Eodem quoque telo ethnicos non solum Tatianus, et Athenagoras, a nobis mox citandi, verum etiam Tertullianus sic ferit: « Considera te ipsum, o homo, et fidem rei invenies. Recogita quid fueris, antequam esses, utique nihil: meminisses enim, si quid fuisses. Qui ergo nihil fueris priusquam esses, idem nihil factus, cum esse desieris, cur non possis rursus esse de nihilo, ejusdem auctoris voluntate, qui te voluit esse de nihilo? Qui non eras, factus es, cum iterum non eris, fies. Redde, si potes, rationem, qua factus es, et tunc require qua fies. Et tamen facilius utique fies, quod fuisti aliquando; quia aeque non difficile factus es. quod numquam fuisti aliquando. Dubitabitur, credo, de Dei viribus, qui tantum hoc corpus mundi de eo, quod non fuerat, non minus quam de morte vacationis et inanitatis composuit, animatum spiritu omnium animatorum (Tert., Apolog. c. 48, p. 42) . » Atque haec ille uberius eo in libro prosequitur (Idem, lib. de Resurrect. carnis, c. 11 et seqq) Brevius autem postea Lactantius: « Si a principio Deus hominem nescio quo inenarrabili modo instituit, credamus ab eo restitui veterem posse, qui novum fecit (Lactant., lib. VII Institut., cap. 23, pag. 721) . »
 
 
-[0465C] {#pl.3.0465c}
+[465C] {#pl.3.465c}
 Instabant tamen gentiles fieri omnino non posse, ut hominis corpus aquis absorptum, igne crematum, in pulverem, cineres et favillas redactum, in aliud corpus transmutatum, idem numero rursus exsuscitetur, reficiatur, ac reformetur. At respondet Minucius, quamquam corpus illud « nobis subducatur, Deo tamen elementorum custodi reservari. » Et id quidem ille paucis, quod pluribus Tatianus et hunc urgebat in modum: « Hoc ita futurum credimus, nihil interim curantes, utcumque nugari nos et blaterare arbitremini. Quoniam sicut ignorabam, quis essem, antequam nascerer, cum nullus adhuc essem, solum autem in subjecto materiae carnis existebam; deinde genitus, qui olim non eram, ipsa generatione essentiae meae fidem habeo; ita natus, et per mortem ad non esse redactus, atque iterum conspicuus oculis denuo existam. Quamvis enim caro tota incendio consumatur, materiam tamen evaporatam mundus excipit: quamquam aut in fluviis, aut mari contabescam, aut feris dilanier, condor tamen in penu perdivitis domini. Quod licet pauperes et impii nesciant; Deus tamen qui regnat, substantiam sibi soli conspicuam, quando voluerit, ad pristinam integritatem reducet (Tatian. Orat. contr. Graec. pag. 146). »
 
 
-[0466A] {#pl.3.0466a}
+[466A] {#pl.3.466a}
 Pari etiam modo Tertullianus respondet: « Ubicumque resolutus fueris, quaecumque te materia destruxerit, hauserit, aboleverit, in nihilum redegerit, reddet te. Ejus est nihilum ipsum, cujus et totum (Tertull. Apolog. cap. 48, pag. 43) . » Longe autem fusius Athenagoras haec adversus gentiles urget et explicat. Ibi autem ipse, quemadmodum alii jam citati a nobis Scriptores: Ε ἰ μὴ ὄντα κατὰ τὴν πρώτην σύστασιν, ἐποίησε τὰ τῶν ἀνθρώπων σώματα, καὶ τὰς τούτων ὰρχὰς, καὶ διαλυθέντα, καθ ὃν τύχη τύπον, ἀναστάσει μετὰ τῆς εὐμαρείας. ἐπίσης γὰρ αὐτῶ καὶ τοῦτο δυνατόν. « Si hominum corpora cum non essent, condidit Deus, eorumque principia unde originem trahunt, procreavit; etiam quomodocumque dissoluta, cum eadem facilitate instaurabit. Id enim illi aeque facile est (Athenagor. lib. de Resur. car. pag. 43 et seqq) . » Caetera autem quae hic transcribere longius foret, in ejus libro legere te non pigeat.
 
 
-[0466B] {#pl.3.0466b}
+[466B] {#pl.3.466b}
 Quamvis autem Minucius tot tantique ponderis rationibus frivolas ethnicorum cavillationes funditus everterit; variis nihilominus exemplis illas adhuc refellit et destruit: « Vide adeo, inquiebat, quam in solatium nostri, resurrectionem futuram omnis natura meditetur. Sol demergit et nascitur, astra labuntur et redeunt, flores occidunt et reviviscunt, post senium arbusta frondescunt, semina non nisi corrupta revirescunt: ita corpus in saeculo, ut arbores in hyberno adhuc occultant virorem, ariditate mentita. Quid festinas ut cruda adhuc hyeme reviviscat et redeat? » Eaedem est Theophili Antiocheni futuram corporis nostri resurrectionem comprobandi ratio. « Deus plurimarum, inquit, rerum argumenta suppeditat, quibus incredulitatem nostram, quantum ad resurrectionis negotium attinet, propellat. Observa, nisi molestum sit, temporum, dierum et noctium interitum. Annon animadvertis, ut ista moriuntur et resurgunt? Quid praeterea referam resurrectionem fructuum et seminum, quae omnia nostrae voluntati serviunt? Si enim granum, exempli gratia, tritici, aut reliquorum fructuum in terram sparseris, primum quidem moritur et dissolvitur, et tum demum nascitur, et in culmum fructificantem assurgit. Arborum et quercuum natura, secundum Domini imperium, occulta quadam vi, nobisque invisibili, statis temporibus fructus proferunt. Interdum passerculus, aut alia avicula devorans semen mali, aut ficus, aut alterius rei, avolat in locum aliquem editum, saxosum, et id in foveam aliquam per diversam corporis partem emittit. Quid fit? Semen illud subcressit, et in arborem magnam evadit, quamvis devoratum, per tantum calorem transierit . . . . Sin autem volueris mirabilius spectaculum cernere, quod ad id comparatum est, ut majore evidentia mortuorum resurrectio comprobetur, jubeo te erigere vultum, non solum ad terrestria, verum etiam ad coelestium resurrectionem. Lunam vide, quae singulis mensibus et perit et renascitur, nec non et alia considerato astra. Praeterea et in temetipso, quamvis id ignores, resurrectionis operationem cognosce, o homo. Non dubito quin aliquando adversa valetudine afflictus, amiseris carnes tuas, et formam, roburque; caeterum Deus tibi misericordiam impertiens et medicinam tribuens, effecit ut carnes amissas, formam, roburque recuperares. Et quemadmodum ignoras quo, te relicto, carnes abierint, sic te fugit unde redierint, et unde eas acceperis. Verum enimvero, inquis, ex alimento et saporibus, in sanguinem conversis, carnes repullularunt. Pulchre quidem; sed ne erres, hoc Dei beneficium est, nec alteri est accepto referendum (Theoph., lib. II de Autolyc., pag. 77 et seq.) . » Iisdem quoque aut similibus plane exemplis plurimi, iique doctissimi Ecclesiae Patres, futuram corporum nostrorum resurrectionem confirmarunt. Sed quia prolixiora sunt eorum verba, quam ut hic integra exhibeantur, ea curiosis omnibus, qui omnia suismet oculis lustrare volunt, indicabimus. Legant itaque Tertullianum Apologet. cap. 48, et lib. de Resurrectione carnis, cap. 12. Ambrosium lib. V Hexaem. cap. 22 et 23, pag. 109 et seq. atque in primis lib. II de Fide resurect. § 53 et seq. pag. 1147 et seq. Theodoretum orat. 9, de Provident, sub finem, pag. 436 et seqq. Nilum orat. 1, in Pascha, apud Photium, Biblioth. pag. 1530. Adeant adhuc Augustinum lib. XXII de Civit., cap. 21 et seqq., pag. 676 et seqq., ubi ille explicat utrum, et quomodo corpora, aut illa quae in favillas et cineres redacta sunt, aut alia ab aliis hominibus comesta, aut etiam infantium, sint ad vitam revocanda. Revolvant etiam, si vacat et lubet, pseudonymum Justini martyris librum Quaest. et Respons. ad Graec., pag. 208 et seqq., inter ejusdem Justini opera divulgatum.
 
 
-[0467C] {#pl.3.0467c}
+[467C] {#pl.3.467c}
 Verum insurget ethnicus aliquis, aut nescio quis incredulus, nobisque objiciet, proposita hactenus ad probandam corporis nostri resurrectionem exempla, minimi aut potius nullius esse momenti. Neque enim sol et astra moriuntur, neque iidem numero flores et fructus mortui reviviscunt. At sane non adeo bardi et hebetes fuerunt laudati a nobis doctissimi illi viri; ut haec aut ignoraverint, aut non animadverterint. Nescii quippe non erant omnes comparationes aliqua, ut aiunt, ex parte claudicare. Quamobrem eas ideo instituunt, ut ex illis patefaciant multa suppetere nobis exempla, quae aliquid cum mortuis corporibus nostris, ad vitam aliquando revocandis, commune ac simile habeant, et quibus ad ea revocanda Dei potestas, qua de sola agitur, plane ac perspicue probatur. Nonne etenim solis astrorumque occasus, et ortus, nonne fructus aliaque hujusmodi ex putrescentibus granis suis renascentia, nobis exhibent aliquam resurgentis nostri corporis similitudinem? At si haec solita Dei potestate continuo fiunt, quomodo ethnici negare audebant corpora nostra mortua posse eadem Dei potentia ad vitam excitari? Ut ea igitur ad amissi luminis auras redeant, nihil aliud quam ipsius Dei voluntas desideratur. Atqui id Deum velle ex sacris nostris Scripturis evidentissime colligitur, uti inferius ex aliis nostris scriptoribus ostendemus. Quia vero ethnici non de hac utique Dei voluntate, sed de illius tantum potentia litem faciebant, satis sibi Minucius, aliique, esse putarunt hanc variis exemplis, ac quibusdam etiam ad hominem, uti loquuntur, argumentis demonstrasse.
 
 
-[0468B] {#pl.3.0468b}
+[468B] {#pl.3.468b}
 Porro autem his ita stabilitis ac confirmatis, nihil auctor noster amplius censuit respondendum ad ineptam Caecilii cavillationem, qua postulabat aliquem mortuum sibi proferri, qui ad nos umquam vivus remeaverit. Quid enim opus erat divinam mortuos exsuscitandi potestatem aut Protesilai, aut alio probari exemplo, quae certissimis rationum momentis demonstrata fuerat? Theophilus tamen Antiochenus, ut hebes illud et imbelle gentilium telum retundat, alia, quam Protesilai, tradita ab ipsismet gentilibus exempla hunc profert in modum: « Sed quid memorabile facis, si videas et credis? Ε ἴτε πιστεύεις τὸν Ἡρακλέα καύσαντα ἑαυτὸν ζῆν, καὶ Ἀσκλήπιον κεραυνωθέντα ἐγηγέρθαι, τὰ δὲ ὑπὸ τοῦ Θεοῦ σοὶ λεγόμενα ἀπιστεῖς, ἴσως κἂν ἐπιδείξώ σοι νεκρὸν ἐγερθέντα, καὶ ζῶντα, καὶ τοῦτο ἀπιστεύσεις. Si credis Herculem, quem flamma assumpsit, vivere, Aescolapium fulmine tactum, vitae restitutum, quae dementia est nolle dare fidem illis, quae Deus loquitur? Dubitatio te teneret, et si tibi praesentarem aliquem e mortuis evocatum, an apud te fidem invenire possem? » (Theoph., lib. ad Autolyc., pag. 77.) Poterat adhuc ille allatum a Platone Heri Armenii, de quo nos alibi, exemplum, aliaque plura, ab ethnicis venditata, in medium adducere; sed haec tanquam supervacanea Scriptores nostri aspernati sunt. Caeterum si de futura mortuorum resurrectione plura adhuc, quam ea, quae ex citatis auctoribus retulimus, aliquis desideret, is Tatianum, Ambrosium, aliosque adeat, qui integros hoc de argumento tractatus ediderunt (Tom. 1 Apparat. lib. III, dissert. 2, cap. 16, art. 1, pag. 1116) .
 
 ### ARTICULUS III. Expenduntur argumenta, quibus ostenditur improbos homines poenis aeternis atque igne sempiterno cruciandos; pios autem et justos perpetua felicitate donandos; ubi de montis Aetnae et Vesuvii ignibus, Stygia palude, et igneo inferni flumine.
 
 
-[0468D] {#pl.3.0468d}
+[468D] {#pl.3.468d}
 ARTICULUS III. Expenduntur argumenta, quibus ostenditur improbos homines poenis aeternis atque igne sempiterno cruciandos; pios autem et justos perpetua felicitate donandos; ubi de montis Aetnae et Vesuvii ignibus, Stygia palude, et igneo inferni flumine.
 Quemadmodum Caecilius christianae fidei de mortuorum hominum ad vitam regressu, ita et de improborum poenis sempiternis, aeternaque piorum felicitate dogma, non sine irrisione rejicit ac repudiat. « Hoc, inquit, errore, » futuri de morte ad vitam reditus, Christiani « decepti beatam sibi, ut bonis, et perpetem vitam mortuis pollicentur; caeteris ut injustis, poenam sempiternam . . . . . Quid post mortem impendeat, miseri dum vivitis, aestimate . . . Tu qui immortalitatem posthumam somnias, cum periculo quateris, cum febribus ureris, cum dolore laceraris, nondum conditionem tuam sentis? » Denique tam audacter quam impie ille pronuntiat: « Sicut nascimur, et interimus, » id est; quemadmodum antequam nasceremur, nihil eramus, ita post mortem ad idem nihilum redacti, nihil penitus erimus. Et ita quidem argumentabatur Caecilius, At hic obiter observandum in hoc textu verba periculo quateris, quibusdam displicuisse, eosque ariolari legendum querquero, id est, frigore et tremore, sive febri frigida quateris. Sed huic conjecturae repugnat manuscriptus codex regius, ac verba etiam subsequentia eam admitti prohibent.
 
 
-[0469B] {#pl.3.0469b}
+[469B] {#pl.3.469b}
 Octavius autem Caecilio haec Christianis objicienti, vel potius arroganter exprobranti, modeste respondet plerosque « conscientia meritorum, » id est, peccatis vitiisque conscientiam illorum redarguentibus, magis optare, quam re ipsa credere hominem morte exstingui penitus, nec ad ulla postea supplicia reservari. Et sane dubium non est, quin in illos hoc errore seipsos fallentes, ac liberius peccantes, quo tardius, eo severius justissimo Dei judicio animadvertatur. Unde Valerius Maximus de Dionysio Syracusanorum tyranno: « Lento, inquit, gradu ad vindictam sui divina procedit ira, tarditatemque supplicii gravitate compensat (Valer. Max., lib. I, cap. 1, Extern. § 3, pag. 21) .
 
 
-[0469C] {#pl.3.0469c}
+[469C] {#pl.3.469c}
 At si, fatente ethnico homine, divina vindicta non sinit graviorum criminum reos abire impunitos, negare procul dubio alii non possunt improbos, sceleratos, et impios homines, qui criminibus adhuc coinquinati moriuntur, debitis post mortem poenis esse afficiendos. Tunc enim quas in hac vita non dederunt, in altera, quae aeterna erit, sempiternas igne aeterno luent. Nam « sapiens ignis, ait Minucius, membra urit, et reficit, carpit et nutrit. » Neque ethnici respondere poterant illud quorumdam, qui alios terrere volebant, esse commentum. Non id quippe omnipotenti Deo difficilius est, quam mortuum hominem ad vitam excitare. Sufficit igitur ut id velit. Atqui eum ita velle non solum sacrae Scripturae declarant, sed divina etiam illius justitia, quae nullum scelus inultum relinquere potest.
 
 
-[0469D] {#pl.3.0469d}
+[469D] {#pl.3.469d}
 At Minucius ut illud ethnicis facilius persuadeat, in hujus documenti confirmationem quaedam affert exempla ignium, fulminum, ac montium Aetnae et Vesuvii, atque terrarum ubique ardentium, quae quidem illis incognita procul dubio non erant. Audias velim eum loquentem: « Sicut ignes fulminum, inquit, corpora tangunt, nec absumunt; sicut ignes Aetnae et Vesuvii, et ardentium ubique terrarum, flagrant nec erogantur: ita poenale illud incendium, non damnis ardentium pascitur, sed inexesa corporum laceratione nutritur. » At haec ille delibasse videtur ex hoc Tertulliani de iisdem aeternis ignibus disputantis loco: « Noverunt et philosophi diversitatem arcani et publici ignis. Ita longe alius est, qui usui humano, alius qui judicio Dei apparet, sive de coelo fulmina stringens, sive de terra per vertices montium eructans. Non enim absumit, quod exurit: sed dum erogat, reparat. Adeo manent montes semper ardentes, et qui de coelo tangitur, salvus est, ut nullo jam igni decinerescat. Et hoc erit testimonium ignis aeterni, hoc exemplum jugis judicii poenam nutrientis. Montes uruntur et durant. Quid nocentes et Dei hostes? Haec sunt quae in nobis solis praesumptiones vocantur, in philosophis et poetis summae scientiae et insignia judicia (Tertull. Apologet. cap. 48 pag. 43) . » Eodem quoque modo Lactantius, post utrumque, Tertullianum ac Minucium Felicem, haec plane in verba, ab aliis paulo diversa, argumentatus est (Lactant., lib. VII divin. Institut. cap. 21 pag. 715 et seq.) Ignis sempiterni « natura diversa est ab hoc nostro, quoad vitae necessaria utimur, qui nisi alicujus materiae fomite alatur exstinguitur. At ille divinus per se ipsum semper vivit ac viget sine ullis alimentis, nec admixtum habet fumum, sed est purus ac liquidus, et in aquae modum fluidus. Non enim vi aliqua sursum versus urgetur, sicut noster . . . . Idem igitur divinus ignis una eademque vi, atque potentia et cremabit impios, et recreabit; et quantum a corporibus absumet, tantum reponet (noster codex resumet ) ac sibi ipse aeternum pabulum subministrabit. Quod poetae in vulturem Tityi transtulerunt: ita sine ullo revirescentium corporum detrimento aduret tantum, ac sensu doloris afficiet (Dissert. in Lactant. cap. 29) . » Sed de hac Lactantii Tertullianique argumentatione adhuc aliquid suo loco dicemus ostendemusque quo sensu hic et Minucius verbum erogare acceperint (Dissert. in Tertull. cap. 11) .
 
 
-[0470C] {#pl.3.0470c}
+[470C] {#pl.3.470c}
 Pergamus interim, iisque occurramus, qui gentilium nomine nobis forsitan objicient, prorsus ineptas esse fulminum, montium ac terrarum semper ardentium, cum inferorum igne comparationes Nonne etenim, inquiet, aliquid ex hominis fulmine tacti substantia hujus ardore consumitur? Nonne etiam ignibus Aetnae Vesuviique (in manuscripto codice Hennei et Jesui, corrupte, uti vides) seu aliorum montium, aut ardentium terrarum nova semper subministratur materia? Contra vero Christiani asseverabant eumdem semper fore ignem inferorum, nihilque penitus humani corporis ab illo exusti deperire. Verum Tertullianus, quem Minucius noster, uti jam monuimus, sequitur, hoc rationis momentum ethnicis plane praecidit. Maximam quippe hujus argumenti vim in hoc positam esse ostendit, quod gentiles, nemine reclamante, faterentur quosdam fulminum, montium, et terrarum ignes esse prorsus extraordinarios. Nonne autem inde inferre potuit, ab iisdem ethnicis perperam negari alium non posse infinita Dei potentia excitari ignem, qui idem semper maneat, impiorumque corpora non consumendo, aeternum exuret, ac cruciabit.
 
 
-[0471A] {#pl.3.0471a}
+[471A] {#pl.3.471a}
 Neque porro ibi stetit Minucius, sed alia adhuc comparatione, seu alio, ut aiunt ad hominem, argumento confirmat, quam inepte Caecilius aliique gentiles id abnuerint: « Admonentur, inquit, homines doctissimorum libris, et carminibus poetarum, illius ignei fluminis, et de Stygia palude saepius ambientis ardoris, quae cruciatibus aeternis praeparata, et daemonum indiciis et de oraculis Prophetarum cognita tradiderunt. » Ibi autem Minucius et profanos et sacros scriptores procul dubio citavit. Prophetarum siquidem nomine, libros Veteris Testamenti, atque etiam, si velis, Sibyllarum, et aliorum, quos ethnici prophetas esse putabant, effata designat: « daemonum vero indiciis, » sacros Novi Testamenti codices; ubi legimus daemones palam, ac omnibus audientibus, confessos fuisse aeternis se ignibus cruciari. Ethnicis itaque publicam illam daemonum confessionem objicit, quam nec illi, nec ullus alius negare poterat.
 
 
-[0471B] {#pl.3.0471b}
+[471B] {#pl.3.471b}
 Scriptores vero profanos, sive ethnicos, testes appellat « ignei fluminis de Stygia palude, » puta Acherontis, quem iidem ethnici unum ex quatuor celebratissimis inferorum fluviis esse fabulabantur, ignibusque, ut ait Servius, plenum, qui Pyriphlegethontis aquas recipiebat (Serv. in lib. VI Virgil. Aeneid. pag. 404) . Qui autem fuerint hi aliique duo inferorum fluvii, ex Platone, qui illos descripsit, atque aliis quam plurimis discere quilibet facillime poterit (Plato Phae. tom. I, pag. 112 et seqq.) .
 
 
-[0471C] {#pl.3.0471c}
+[471C] {#pl.3.471c}
 Ab illo quoque Platone eadem facilitate edocebitur, cur Styx a Minucio palus, eaque ardore saepius ambiri dicatur; tametsi alii fluvium esse tradiderint, cujus adeo frigida est aqua, ut ea epota quivis protinus moriatur. Styx enim, inquit, in horridum immanemque locum incidit, paludemque efficit. (Idem, ibid. pag. 113) . Terram vero ingreditur, et circumrotans influit in Pyriphlegethontem, igne ardentem, neque ejus tamen aqua illi aut cuipiam alteri fluvio miscetur. Circulo autem facto, effundit se in tartarum. Totus porro ille Platonis locus ab Eusebio descriptus est (Euseb. lib. XI Praepar. Evang. cap. 23, p. 567) . Quis vero sibi facile non persuadebit hunc ipsum in primis Platonem, doctissimorum hominum, vel, ut ait Tertullianus, philosophorum, nomine, huncque ejus librum a Minucio nostro citari? Nullus quoque inficias fortasse ibit, e laudatis ab eo et Tertulliano poetis, primum Homero, et secundum Virgilio dandum esse locum. Homerus enimvero cecinit: Ἔνθα μὲν εἰς Ἀχέροντα Πυριφλεγέθων τε ῥέοισι, Κώκυτὁς θ, ὃς δὴ Στυγὸς ὕδατός ἐστιν ἀποῤῥὼξ, Πέτρη τε, ξύνεσίς τε δύω ποταμῶν ἐριδούπων. Hic quidem in Acherontem Pyyriphlegethonque confluunt Cocytusque, qui certe Stygis aquae est fluxus. Petraque, et concursus duorum fluviorum valde sonantium. (Hom., Odyss. X, v. 145.) Postea vero Virgilius: Hinc via Tartarei, quae fert Acherontis ad undas, Turbidus hic coeno, vastaque voragine gurges Aestuat, atque omnem Cocyto eructat arenam. (Virgil., l. VI Aeneid., v. 295 et seqq.)
 
 
-[0472A] {#pl.3.0472a}
+[472A] {#pl.3.472a}
 Quos in versus haec Servius observat: « Acheronta vult quasi de imo nasci tartaro; hujus aestuaria Stygem creare, de Styge autem nasci Cocytum. » Vide adhuc si velis, quae ille prius in ejusdem libri versum 107 annotaverat. Sed Stygiae paludis frequens apud varios Scriptores mentio.
 Tum deinde Minucius: « Et ideo apud eos, inquit, etiam ipse rex Jupiter per torrentes ripas et atram voraginem jurat religiose, » hoc est, per aquas dubio procul Stygias, de quibus Homerus: Ἄγρει νῦν μοι ὀμόσσον ἀάατον Στυγὸς ὕδωρ. Age nunc mihi jura inviolabilem Stygis aquam. (Homer., Iliad. XIV, v. 271.) Alio etiam in libro canebat: Καὶ πὸ κατειβόμενον Στυγὸς ὕδωρ, ὥστε μέγιστος Ὅρκος, δεινότατός τε πέλει μακάρεσσι θεοῖσι. Et ipsa subjacens Stygis aqua, quod maximum Juramentum, gravissimumque existit beatis Diis. (Idem, Odyss. l. v, v. 185 et seqq.) Homero plane concinit Virgilius hisce carminibus latinis: Cocyti stagna alta vides Stygiamque paludem, Di cujus jurare timent et fallere numen. (Virg., l. VI Aeneid., v. 323 et seqq.)
 
 
-[0472B] {#pl.3.0472b}
+[472B] {#pl.3.472b}
 Plura si velis, adi Apollonium Argonaut. lib. II, v. 290 Hesiodum Theogon. IV, 383 et seqq. et v. 775 et seqq. Ovidium lib. I Metamorph. v. 184 et seqq. Apuleium lib. VII Metamorph. circa med. Natalem Comitem lib. III Mytholog. cap. 1 et seqq. Vossium lib. II de Orig. et Progr. Idolo. cap. 81 pag. 359 et seqq.
 
 
-[0472C] {#pl.3.0472c}
+[472C] {#pl.3.472c}
 Quam certum porro est improbos homines, qui ex hac vita criminum conscii migrant, aeternis suppliciis a justo et omnipotente Deo affici, tam constare debet justos, in justitia morientes, ab eodem Deo sempiterna felicitate donari. Minucius autem eo ipso, quo primum provabit, secundum satis se demonstrasse arbitratus est. Quocirca illud amplius probandum non existimavit, palamque pronuntiare non dubitat: « Hos pios videlicet homines, spe futurae felicitatis securos vivere. »
 
 ### ARTICULUS IV. Examinantur argumenta quibus Octavius contra Caecilium probat mundum igne aliquando periturum; ac de Stoicorum, Epicureorum, et Platonis ea de re opinionibus.
 
 
-[0472D] {#pl.3.0472d}
+[472D] {#pl.3.472d}
 ARTICULUS IV. Examinantur argumenta quibus Octavius contra Caecilium probat mundum igne aliquando periturum; ac de Stoicorum, Epicureorum, et Platonis ea de re opinionibus.
 Christiani pro certo adhuc ratoque decreto habebant totum hunc mundum, et omnia quae in eo sunt, igne consumenda. Sed illud Caecilius paucis his verbis impugnat: « Quasi aut naturae divinis legibus constitutus aeternus ordo turbetur, aut rupto elementorum omnium foedere, et coelesti compage divisa, moles ista, quae continetur, et cingitur, subruatur. » Sed illum Octavius his verbis castigat: « Aut improvisum ignem cadere, aut difficile non credere, vulgaris erroris est. » Multis autem haec obscura videntur. Quamobrem Rigaltius, et quidam alii duorum verborum transpositione, sic in editis correcta scribi voluerunt: « Aut improvisum ignem credere, aut difficile non cadere vulgaris opinionis est. » Ouzelius vero unius verbi additione putavit mendum debere ita sanari: « Aut improvisum ignem cadere, aut sufficere non credere, vulgaris erroris est. » Sed perperam, ac contra fidem manuscripti codicis, ac Minucii mentem. Omnibus siquidem satis apertus est hic illius sensus: Vulgaris erroris est credere improvisum ignem non cadere, aut id esse difficile, nimirum Deo, qui pari utique facilitate, qua omnia creavit, illa potest destruere. At hanc esse veram ejus mentem liquido patet ex subsequentibus ipsius verbis et argumentatione.
 
 
-[0473B] {#pl.3.0473b}
+[473B] {#pl.3.473b}
 Verum enimvero propositionem suam, his ille probat argumentis; ac primo quidem: « Quis sapientium, inquit, ignorat omnia quae orta sunt, occidere; quae facta sunt, interire? Coelum quoque cum omnibus, quae coelo continentur, ita ut coepisse, desinere. » Ibi procul dubio indoctae hominum multitudini opponit sapientes, sive eo nomine philosophos designet, sivet alios quoslibet, qui imperitae plebis opinionibus duci se non patiuntur. Prius autem Cicero, Velleium Epicureum sic disputantem induxerat: « Hunc (Platonem) censes primis, ut dicitur, labris gustasse physiologiam, qui quidquam, quod ortum sit, putet aeternum esse posse? Quae est enim coagmentatio non dissolubilis? Aut quid est, cujus principium aliquid sit, nihil sit extremum? » (Cic. lib. II de Natur. Deor. pag. 198 lin. 31 et seqq.)
 
 
-[0473C] {#pl.3.0473c}
+[473C] {#pl.3.473c}
 Cyprianus vero ad Demetrianum scribit hanc ab ipsomet Deo constitutam esse legem, ut quae orta sunt, omnia occidant, et aliquando finiantur: « Haec, inquit, sententia mundo data est, haec Dei lex est; ut omnia orta occidant, et aucta senescant, et infirmentur fortia, et magna minuantur, et cum infirmata et diminuta fuerunt, finiantur. » (Cyprian. ad Demetr. tom. I pag. 187) . Et haec quidem ille fusius prosequitur, quae in ejus libro legere poteris, sicuti et infinita propemodum alia, in eamdem rem ab aliis scriptoribus tradita, quae nunc congerere nihil necesse est.
 
 
-[0473D] {#pl.3.0473d}
+[473D] {#pl.3.473d}
 Porro autem Minucius noster verissimam illam Christianorum de mundi fine, futuroque illius incendio sententiam, non modo communi sapientum opinione confirmat, sed quorumdam quoque tametsi non ejusdem sectae philosophorum testimoniis. Post citata enimvero a nobis superiora illius verba, continenter subjecit: « Fontium dulci (ms. dulcis) aqua marisve nutriri (ms. maria nutrire) in vim ignis abiturum, Stoicis constans opinio est, quod consumpto humore mundus hic omnis ignescat. » Mirum sane quantum in hoc loco, quem corruptum esse volunt, emendando eruditi viri a se invicem dissentiant. Nam quidam retinendam censent manuscripti codicis lectionem, sed post haec verba: « constans opinio est, » quae ibi subsequuntur, tamquam superfluum, quod ex margine in textum irrepsit, additamentum penitus rejiciunt. Eam autem aiunt esse Minucii mentem: fontes suis dulcibus aquis non amplius nutrient maris aquas: sed illud nutrire, sive maris nutrimentum, uti Stoicorum opinio est, in nivim ignis abibit, seu igne conficietur. Alii nihil in textu manuscripti codicis, nisi dulces aquas, pro dulcis aqua, immutandum suspicantur, eumque esse auctoris nostri sensum: Nutrire, sive nutrimenta, quae fontes et maria coelo debent, pariter cum illo in vim ignis abitura.
 
 
-[0474B] {#pl.3.0474b}
+[474B] {#pl.3.474b}
 Sed Gronovius, explosis hisce omnibus conjecturis, putat Minucii verbis omnia comprehendi, quae triplicis differentiae sunt, liquorum genera. Quamobrem textum ejus sic corrigendum esse opinatur: « Fontium, dulcis aquae, maris nutrimen in vim ignis abiturum. » Verum praeterquam quod haec correctio auctoritate nulla stabilitur, quodnam, obsecro, est inter fontium et dulcis aquae nutrimentum discrimen?
 At quam obscura et emendatu difficilia sunt auctoris nostri verba, tam certum profecto videtur illum ad haec respexisse Ciceronis verba: « Sunt stellae natura flammeae: quocirca terrae, maris, aquarum vaporibus aluntur iis, qui a sole ex agris tepefactis, et ex aquis excitantur . . . . Ex quo eventurum nostri (scilicet Stoici) putant id, de quo Panaetium addubitare dicebant; ut ad extremum omnis mundus ignesceret, cum, humore consumpto, neque terra ali posset. neque remearet aer, cujus ortus, aqua omni exhausta, esse non posset. Ita relinqui nihil praeter ignem, a quo rursum animante ac Deo, renovatio mundi fieret, atque idem ornatus oriretur (Cic. lib. II de Natur. Deor. pag. 232, lin. 12 et seqq.) . » Vides enim quaedam ex iis verbis eadem esse, atque apud Minucium, qui proinde sensum Ciceronis reddere voluit. Is vero esse videtur: neminem sapientium ignorare coelum, ac omnia, quae in eo continentur, tam dulci fontium, quam maris aqua nutriri; illudque ipsum coelum, omnemque mundum, consumpto, uti Stoici opinabantur, humore, in eam unde coeperat, vim ignis abiturum. Si quid tamen aliquis certius proferat, huic non refragabimur.
 
 
-[0474D] {#pl.3.0474d}
+[474D] {#pl.3.474d}
 De hoc autem Stoicorum placito, praeter laudatum a nobis Ciceronem, Philo haec scriptis tradidit: Οἱ δὲ Στωϊκοὶ κόσμον ἓνα, γενέσεως δ αὐτοῦ Θεὸν αἴτιον, φθοθᾶς δὲ μηκέτι Θεὸν, ἀλλὰ τὴν ὑπάρχουσαν ἐν τοῖς οὖσι πυρὸς ἀκαμάτου δύναμιν, χρόνων μακραῖς περιόδοις, ἀναλύουσαν τὰ πάντα εἰς ἑαυτὴν, ἐξ ἧς πάλιν αὖ ἀναγέννησιν κόσμου ἵστασθαι τῆ προμηθεία τοῦ τεχνίτου. « Stoici unum mundum asserunt, et Deum auctorem ejus generationis; corruptionis vero non item Deum, sed indefessam vim ignis, rebus insitam, post longas temporum ambages absumpturam, et in semet mutaturam omnia, ex qua denuo mundum instauraturam Opificis providentiam (Philo. lib. Quod mun. sit corrupt., pag. 940) . » Postea tamen adjecit: « Boethus, Possidonius et Panaetius, viri Stoica doctrina valentissimi, tamquam correpti numine, omissis exustionibus et instaurationibus, transfugerunt ad divinius de incorruptibilitate mundi placitum. » Πρὸς θειότερον δόγμα, τὸ τῆς ἀφθαρσίας τοῦ κόσμου παντὸς, αὐτομόλησαν. Animum autem, quaeso, advertas an his verbis confirmari possit, quod dictum a Cicerone vidimus, non Panaetium solum, sed alios etiam Stoicos addubitasse utrum vera esset aliorum sodalium suorum de futuro mundi incendio sententia. Sed Minucio nostro hanc longe plurium fuisse sufficiebat. Videsis in citatum Ciceronis locum Lescalopierii observationes, et Origenis adversus Celsum disputationem (Orig. lib. V. contr. Cels. pag. 244) , ac ea etiam, si velis, quae a nobis in superiori Apparatus nostri tomo observata sunt (Tom. I. Apparat. lib. III, dissert. 2 cap. 16. art. 1, pag. 1117) .
 
 
-[0475B] {#pl.3.0475b}
+[475B] {#pl.3.475b}
 Neque porro hanc Minucius noster Stoicorum tantummodo de elementorum conflagratione, et mundi ruina esse opinionem asserit; sed etiam « Epicureis, inquit, eadem ipsa sententia est. » Utrum autem ibi de omnibus, vel de quibusdam dumtaxat Epicureis intelligendus sit, et utrum Epicurum a praeceptore suo Democrito, id accepisse crediderit, non minimus datur dubitandi locus. Ad Pythoclem enimvero haec Epicurus scripsit (Apud Laert. lib. X, § 88) in verba:Κόσμος ἐστὶ περιοχὴ τις οὐρανοῦ, ἄστρα τε καὶ πάντα φαινόμενα περιέχουσα, ἀποτομὴν ἔχουσα ἀπὸ τοῦ ἀπείρου, καὶ καταλήγουσα ἐν πέρατι, ἢ ἀραιῶ, ἢ πυκνῶ. καὶ οὗ λυομένου, πάντα τὰ ἐν αὐτῶ σύγχυσιν λήψεται . . . ἐν ὧ λῆγον οὐκ ἔστι καταλαβεῖν . « Mundus est coeli quaedam continentia, stellas, et terram, et quae videntur omnia continens, abscissionemque ex infinito habens, atque in termino desinens sive raro, sive denso: quo soluto, quae in illo sunt omnia, confusionem accipient: aut desinens, aut in eo, quod circumagitur, aut in eo, quod stabilitatem habet . . . . in quo terminum comprehendere nequimus. » Plutarchus vero, cujus Eusebius verba retulit, haec narrat in secundo de Placitis philosophorum libro: Ε πίκουρος φθαρτὸν (κόσμον) ὅτι γενετὸν, ὡς ζῶον, ὡς φυτὸν. « Epicurus periturum, dixit (mundum) quia genitus sit, ut animantem, et plantam (Plutarch. lib. II de Placit. Phil. cap. 4. pag. 886. Euseb. lib. XV Praepar. Evang., pag. 842) . » Testatum vero Lactantius facit haec hausta ab Epicuro ex Democriti fontibus: « Epicurus, auctore Democrito, ait mundum, et ortum, et aliquando esse periturum. » Postea vero illius opinionem enucleatius exponit: « Epicurus, inquit, sive Democritus sua sponte natum esse dixit, seminibus inter se coeuntibus, quibus iterum resolutis, dissidium, atque interitum secuturum (Lactant., lib. VII, Divin. Instit., cap. pag. 647, et cap. 3, pag. 657) . » Et recte quidem. Nam paulo supra Epicureum audivimus, qui apud Ciceronem asseverat omne, quod ortum est, necessario periturum.
 
 
-[0475D] {#pl.3.0475d}
+[475D] {#pl.3.475d}
 At nendum satis exploratum habemus quonam modo Epicurus vel ejus sectatores mundum interiturum dixerint, utrum aqua, an igne, aut atomorum corpusculorumve, sicut Lactantius ait, dissolutione, vel eorum conflictu, ac percussionibus, quemadmodum Philo his significat de Democrito, et Epicuro verbis: Πολλοὺς κόσμους ὑπογράφυυσιν, ὧν τὴν μὲν γένεσιν ἀλληλοτυπίαις, καὶ ἐπιπλοκαῖς ἀτόμων ἀνατιθέασι, τὴν δὲ φθορὰν ἀντικοπαῖς, καὶ ἀποστάσεσι τῶν γεγονότων. « Multos mundos imaginantur, quorum generationem conflictationibus et connexionibus atomorum tribuunt, corruptionem percussionibus et dissultibus (Philon., lib. Quod mund sit incorrupt., pag. 940) . » Multos enimvero mundos si variis hujusce modi conflictionibus ac percussionibus corrumpi posse Epicurus autumavit, cur non et omnes? Gassendus tamen verisimilius opinatur illum docuisse mundum hunc igne, utpote caeteris omnibus elementis magis actuoso, penitus absumendum. (Gassendus, Syntag. Philosoph. Epic. § 2, cap. 7, tom. III, pag. 32) . At si citata paulo ante a nobis auctoris nostri verba aut legisset, aut se aliquando legisse meminisset, poterat procul dubio illa in conjecturae suae haud prorsus invalidam proferre confirmationem.
 
 
-[0476B] {#pl.3.0476b}
+[476B] {#pl.3.476b}
 Venit postremo Minucius ad Platonem, qui, ut ipse refert: « Loquitur Plato partes orbis nunc inundare dicit » (sed hoc ultimum verbum quidam, aut rejiciunt, aut retinent, si post Plato, addatur), « et nunc alternis vicibus ardescere; et cum ipsum mundum perpetuum, et insolubilem diceret esse fabricatum, addit tamen ipsi artifici Deo soli, et solubilem, et esse mortalem. Ita nihil mirum est, si ista moles ab eo, quo extructa est, destruatur. » Duo ibi Minucius a Platone asserta narrat. Primo mundum a Deo « insolubilem » creatum, sed ita tamen ut ab illo solvi et destrui possit. Secundo partes mundi alternis vicibus, aut inundare, id est, aquis obrui, aut « ardescere, » hoc est igne concremari.
 
 
-[0476C] {#pl.3.0476c}
+[476C] {#pl.3.476c}
 At primum quidem Plato apertissime edixit: Δηλούμενος οὖν ἄριστον γέννημα ποιεῖν, τοῦτον ἐποίει Θεὸν γεννητὸν, οὔποκα φθαρησόμενον ὑπ ἄλλω αἰτίω, ἔξω τῶ αὐτὸν σηντεταγμένω Θεῶ, εἴποκα δήλετο αὐτὸν διαλύειν. « Cum igitur Deus vellet pulcherrimum foetum, mundum producere, hunc effecit Deum genitum, numquam corrumpendum ab alia causa, praeter quam a Deo, qui ipsum composuit, si quando voluit ipsum dissolvere (Plato. in Timaeo, tom. III, pag. 94) . » Quam sane ob causam ab Arnobio litteris hoc mandatum legimus: « Plato ille divinus multa de Deo digna, nec communia sentiens multitudini, in eo sermone ac libro, cui nomen Timaeus inscribitur, deos dicit et mundum corruptibiles esse natura, neque omnino dissolutionis expertes: sed voluntate Dei regis ac principis, vinctione in perpetua contineri (Arnob., lib. II, pag. 68) . »
 
 
-[0476D] {#pl.3.0476d}
+[476D] {#pl.3.476d}
 Testatum autem fecit Philo Judaeus hanc revera fuisse Platonis de mundo creato et incorruptibili sententiam, quia ab illo Deus supremus inducitur haec ad alios deos fecisse verba: (Phil. lib. Quod mund. sit corrup. pag. 950) . Θεοὶ θεῶν, ὧν ἐγὼ δημιουργὸς πατερ τε ἔργων, ἄλυτα ἐμοῦ μὴ θέλοντος. τὸ μὲν οὖν δὴ δεθὲν πᾶν λυτόν· τό γε μὴν κάλῶς ἁρμοσθὲν καὶ ἔχον εὐ, λύειν ἐθέλειν κακοῦ. διὸ καὶ ἐπείπερ γεγένησθε, ἀθάνατοι μὲν οὐκ ἐστὲ, οὐδὲ ἀλυτοι τοπάμπαν· οὔτι γε μῆν λυθήσεσθέ γε, οὐδὲ τεύξεσθε θανάτου μοίρας, τῆς ἐμῆς βουλήσεως μείζονος ἔτι δεσμοῦ, καὶ κυριωτέρου λαχόντες ἐκείνων, οἷς, ὄτ ἐγίγνεσθε, συνεδεῖσθε (Plato, Tim. tom. II, pag. 41) . Quae quidem in Platonis Timaeo, exceptis nonnullis diversis lectionibus, inveniuntur. Prima autem verba ab Athenagora citata sunt (Athenag., Legat pro Christian., pag. 7) ; omnia vero in quodam operum Ciceronis fragmento, sic latine reddita exhibentur: « Haec vos, qui deorum satu orti estis, attendite: Quorum operum ego parens effectorque sum, quae per me facta sunt, non sunt dissoluta, me invito, quamquam omne colligatum solvi potest: sed haud quaquam boni est, ratione vinctum velle dissolvere. Sed quoniam orti estis, immortales vos quidem esse, et indissolubiles non potestis; neutiquam tamen dissolvemini, nec vos ulla mortis fata periment, nec fraus valentior, quam consilium meum, quod majus est vinculum ad perpetuitatem, quam illa quibus estis tum, cum gignebamini, colligati (Cicer. lib. de Univers. Append., pag. 29. lin. 6 et seqq.) . »
 
 
-[0477B] {#pl.3.0477b}
+[477B] {#pl.3.477b}
 At hi non explicant utrum Plato censuerit mundum alternis vicibus igne et aqua corrumpendum. Clemens vero Alexandrinus illud hisce edisseruit verbis: Ὁ δὲ Πλάτων τὴν γῆν χρόνοις τισὶ διὰ πυρὸς καθαίρεσθαι καὶ ὕδατος, ὧδέ πως φησί· Πολλαὶ κατὰ πολλὰ φθοραὶ γεγόνασιν ἀνθρώπων, καὶ ἔσονται πυρὶ μὲν καὶ ὕδατι μέγισται, μυρίαις δὲ καὶ ἄλλαις ἕτεραι βραχύτεραι. καὶ μετ ὀλίγα ἐπιφέρει· Τὸ δὲ ἀληθὲς, ἔστι τῶν περὶ γῆν καὶ κατ οὐρανὸν ἰόντων παράλλαξις, καὶ διὰ μακρῶν γινομένη τῶν ἐπὶ γῆς πυρὶ πολλῶ φθορά. ἔπειτα περὶ τοῦ κατακλυσμοῦ ἐπιλέγει· Ὅτ ἃν δὲ αὖ θεοὶ γῆν ὕδασι καθαίροντες κατακλύζουσιν, οἱ μὲν ἐν τοῖς ὄρεσι διασώζονται βουκόλοι καὶ νομεῖς οἱ δὲ ἐν ταῖς παρ ἡμῖν πόλεσιν, εἰς τὴν θάλασσαν ὑπὸ τῶν ποταμῶν φέρονται. « Plato autem terram quibusdam temporibus dicit per ignem, et aquam expurgari hoc modo: Multi saepe fuerunt interitus, et erunt igne quidem, et aqua maximi; quin etiam aliis quoque innumerabilibus alii breviores. Et paulo post subjungit: Revera autem est eorum, quae terram et coelum obeunt, immutatio, et qui post longa intervalla eorum, quae sunt in terra, multo igne fit interitus. Deinde subjungit de diluvio: Quando autem rursus dii terram aquis expurgnantes inundant, qui sunt quidem in montibus bubulci et pastores conservantur: qui autem sunt in iis, quae sunt apud vos urbibus, in mare feruntur a fluviis (Clemens Alexand. lib. V. Strom. pag. 549 et seqq.) . »
 
 
-[0477D] {#pl.3.0477d}
+[477D] {#pl.3.477d}
 Perpende autem, obsecro, utrum Minucius noster ad hunc Clementis Alexandrini locum collineaverit, atque ex dictis ii conciliari inter se possint, qui, sicuti Lactantius (Lactant. lib. VII Institut., cap. 1 pag. 646; et cap. 3. pag. 656) , dicunt Platonem docuisse mundum in aeternum esse mansurum, vel ut Epiphanius (Epiphan. lib. I adv. Haeres. pag. 12. et Expos. Fid., pag. 1088) , illum esse corruptioni obnoxium, cum tempore dissolutum iri. Docebat enim Plato, quemadmodum vidimus, mundum sola Dei voluntate dissolvendum, atque idcirco ex se, ac nisi Deus vellet, perpetuo mansurum. Vide etiam an ille jure merito a Cicerone, paulo antea citato, propterea arguatur, quod mundum et ortum fuisse, sed eo tamen, quo diximus, modo aeternum fore putaverit. Quidquid porro pronunties, negare non poteris Minucium ex hac Platonis aliorumque de mundo tandem destruendo sententia, haud absurde conficere ethnicos non potuisse inficiari verum esse Christianorum placitum, quo mundum igne aliquando periturum asserebant. De illo autem aliquid notavimus in superiore Apparatus nostri tomo, et in subsequentibus dissertationibus nostris adhuc dicemus (Tom. I Apparat., pag. 1117) .
 
 ### CAPUT VIII. DE TRIBUS EXSECRANDIS CRIMINIBUS, INFANTICIDIO, COMESIS HUMANIS CARNIBUS, ET INCESTU, QUORUM CHRISTIANI A CAECILIO ET ALIIS ETHNICIS ACCUSABANTUR.
 
 
-[0478B] {#pl.3.0478b}
+[478B] {#pl.3.478b}
 CAPUT VIII. DE TRIBUS EXSECRANDIS CRIMINIBUS, INFANTICIDIO, COMESIS HUMANIS CARNIBUS, ET INCESTU, QUORUM CHRISTIANI A CAECILIO ET ALIIS ETHNICIS ACCUSABANTUR.
 
 ### ARTICULUS PRIMUS. Quae qualisve fuerit ea accusatio, quae illius occasiones, et quamdiu duraverit?
@@ -1467,319 +1466,319 @@ ARTICULUS PRIMUS. Quae qualisve fuerit ea accusatio, quae illius occasiones, et 
 Vidimus hactenus quam vano inutilique conatu Caecilius praecipua quaedam Christianorum documenta labefactare molitus sit, ac quibus rationum momentis ab Octavio, seu potius Minucio Felice stabiliantur. Ad eas nunc veniamus criminationes, quibus Caecilius aliique ethnici sacros eorumdem Christianorum ritus, moresque sanctissimos ausu plane temerario infamare conati sunt. Primum autem Caecilius Christianos omnes horrendorum prorsus criminum in synaxibus, et nocturnis congregationibus admissorum, accusat. Ait enim eos solemni quodam die ad epulas, in iis nocturnis synaxibus agendas, alicubi congregari. Accenso autem ibi lumine infantem ab ipsis crudelissime necari, eosque rabie plusquam ferina vesci illius carnibus, et lambere sanguinem: extinctis demum facibus, omnes quolibet stupri, adulterii, incestusque scelere pollui.
 
 
-[0478C] {#pl.3.0478c}
+[478C] {#pl.3.478c}
 Jam quidem in superiore Apparatus nostri tomo observavimus a quibusdam secundi Ecclesiae saeculi scriptoribus, ac praesertim Justino martyre, Athenagora, et Theophilo Antiocheno memoriae proditum, Christianos horumce criminum ab ethnicis fuisse insimulatos. Sed etiamsi hi aliique nostri auctores concesserint quosdam haereticos, a nobis ibidem notatos, puta Cataphrygas, vel Basilidem, aut Carpocratem ejusque sectatores, aut Gnosticos sicuti Irenaeus (Iren., lib. I advers. Haeres., cap. 24) , Eusebius (Euseb. lib. IV Hist. cap. 7, pag. 120) , Epiphanius testificantur (Epiph. in Haeres. 26, § 5, p. 87, et haeres. 27, § 3, pag. 104) , praebuisse aliquam hujus calumniae occasionem; palam tamen ac constantissime asserunt falsissimam esse hanc criminationem. Quin immo publice contestantur ethnicos numquam investigasse, vel ausos investigare utrum vera essent illa Christianorum crimina, ne falsa esse aliquando agnoscerent. Nullum quoque cujuslibet conditionis hominem, ut postea dicetur, invenire umquam potuerunt, nisi paucissimos Christianorum mendaces servos, a quibus crudelissimus omnium tyrannus, exquisitissimis quantumlibet suppliciis extorquere potuerit, ut haec crimina vera et a Christianis patrata fuisse fateretur.
 
 
-[0479A] {#pl.3.0479a}
+[479A] {#pl.3.479a}
 Quamvis autem hoc tam certum, quam publicum testimonium ad Minucii nostri haec execranda crimina jure merito praefracte negantis, explicandam confirmandamque sententiam sufficiant; quia tamen Caecilius paulo aliter, quam citati a nobis scriptores hanc instruit accusationem, juvat eum audire. Quo etenim modo ethnici tunc detestabili illo mendacio impudenter abuterentur, hunc ille explicat in modum: « De initiandis tirunculis fabula tam detestanda, quam nota est. Infans farre contectus, ut decipiant incautos, apponitur ei qui sacris imbuitur. Is infans a tirunculo farris superficie, quasi ad innoxios ictus provocato, caecis occultisque vulneribus occiditur. Hujus, proh nefas! sitienter sanguinem lambunt, hujus certatim membra dispertiunt . . . . . Et de convivio notum est . . . . . Ad epulas solemni die coeunt cum omnibus liberis, sororibus, matribus, sexus omnis homines, et omnis aetatis. Illic post multas epulas, ubi convivium caluit, et incestae libidinis furor ebrietate exarsit, canis qui candelabro nexus est, jactu offulae ultra spatium lineae, qua vinctus est, ad impetum et saltum provocatur. Sic everso et extincto conscio lumine, impudentibus tenebris, nexus infandae cupiditatis involvunt, per incertum sortis, et si non omnes opera, conscientia tamen incesti. » Quid his sceleribus magis crudele, impium, inhumanum, et horridum?
 
 
-[0479C] {#pl.3.0479c}
+[479C] {#pl.3.479c}
 At priusquam ulterius progrediamur, observandum est in manuscripto codice legi: « Incestae libidinis fervor ebrietatis; » sed librarii oscitantia, ut plerique arbitrati sunt. Quocirca in pluribus editionibus scriptum voluerunt ebrietate, satis utique claro et aperto sensu. Verum haec emendatio non placuit Gronovio, qui voces incestae libidinis depravatas suspicatus est, ac legendum « in caecas libidines fervor ebrietatis exarsit. » Nam de incestu, inquit, paulo post dicitur: conscientia tamen pariter incesti. Sed tantum abest, ut his verbis ultimis excludantur superiora incestae libidinis, quin ea potius videantur jam dicta indicare. Ad verum itaque propius accedit altera lectio; melioris tamen codicis auctoritate debet confirmari.
 
 
-[0479D] {#pl.3.0479d}
+[479D] {#pl.3.479d}
 At omni probabilitate illud caret, quod Gronovius ibidem adjecit, his Caecilii de Christianarum synaxeum verbis, designari infantium Baptisma. Numquid enim Caecilius Gentilium nomine, in Christianos disputando, de sacris horum coetibus loqui non potuit, nisi mentionem Baptismi faceret? Numquid illi et ethnicis compertum erat quidquid in his coetibus agebatur? Numquid etiam infantes toties sacro Baptismate initiabantur, quoties Christiani solemnes quidem suos coetus, sed secretos inibant? Bene tamen est, quod Gronovius infantes sacris Baptismatis undis aetate Minucii Felicis ablutos fuisse ultro fateatur.
 
 
-[0480A] {#pl.3.0480a}
+[480A] {#pl.3.480a}
 Quod vero spectat ad crimina, quorum Christiani tam falso, quam temere postulabantur, de his Tertullianus scriptum nobis id reliquit: « Dicimur sceleratissimi de sacramento ifanticidii, et pabulo inde, et post convivium incesto; quod eversores luminum canes, lenones scilicet tenebras, tum et libidinum impiarum inverecundiam procurent (Tertull. Apologet. cap. 7, pag. 8) . Ibi autem ille paucis verbis omnia congerit crimina, quae Caecilius, sive Minucius pluribus edixit, nempe infanticidium, convivium carne et sanguine infantis inhumanissime occisi adornatum, eversores dehinc luminum canes, ac promiscuos quoslibet concubitus atque incestus. Ibi tamen Tertullianus non perspicue omnino edisserit, quomodo infans diceretur a Christianis occidi.
 
 
-[0480B] {#pl.3.0480b}
+[480B] {#pl.3.480b}
 Aperte autem postea declarat ethnicos revera credidisse a Christianis exceptum infantis rudem, sive crudum sanguinem, eoque panem intinctum, quo tum quidem, quemadmodum et ejusdem infantis carnibus, vescebantur (Ibid. cap. 8, pag. 9) . Alio autem in libro obscurius loquitur, nihilque aliud memorat, nisi « infanticidium, horam Incernarum, caninum ministerium, et ingenia tenebrarum, » quibus faventibus. Christiani quolibet stupro, adulterio et incestu contaminari dicebantur (Idem, lib. I ad Nation., cap. 15 et 16, pag. 60) . Sed haec suo loco enucleatius explicabimus (Dissert. in Tertull., cap. 20, art. 1) .
 
 
-[0480C] {#pl.3.0480c}
+[480C] {#pl.3.480c}
 Origenes vero ubi Celsum haec adhuc crimina Christianis solita procacitate objectantem pro merito castigat, ibi testificatur hujus caluminiae, ab ipso nascentis Ecclesiae initio Christianis illatae, auctores fuisse non quidem ethnicos, aut haereticos, ut ab aliis paulo ante dictum vidimus, sed Judaeos. Addit praeterea suo adhuc tempore quosdam his quantumvis falsissimis rumoribus ab amplectenda Christiana religione deterritos, omniumque Christianorum fugisse colloquia. Δοκεῖ μοι παραπλήσιον Ἰουδαίοις πεποιηκέναι, τοῖς κατὰ τὴν ἀρχὴν Χριστιανισμοῦ κατασκεδάσασι δυσφημίαν τοῦ λόγου· ὡς ἄρα καταθύσαντες παιδίον μεταλαμβάνουσιν αὐτοῦ τῶν σαρκῶν· καὶ πάλιν, ὅτι οἱ ἀπὸ τοῦ λόγου, τὰ τοῦ σκότου πράττειν βουλόμενοι, σβεννύουσι μὲν τὸ φῶς, ἕκαστος δὲ τῆ παρατυχούση μίγνυται. ἥ τις δυσφημία παράλογος πάλιν μὲν πλείστων ὄσων ἐκράτει πείθουσα τοὺς ἀλλοτρίους τοῦ λόγου, ὅτι τοιοῦτοί εἰσι Χριστιανοί. καὶ νῦν δὲ ἔτι, ἀπατᾶ τινας, ἀποτρεπομένους διὰ τὰ τοιαῦτα, κἂν εἰς κοινωνίαν ἀπλουστέραν τῶν λόγων ἥκειν πρὸς Χριστιανούς. « Videtur, aiebat, mihi, Celsus, fecisse idem. quod Judaei, Christianae doctrinae initio, sparso rumore, quod ejus sectae homines mactati pueri vescerentur carnibus; et quod quoties eis libeat operam dare occultis libidinibus, extincto lumine, constupret quam quisque primam nactus fuerit. Quae falsa et iniqua opinio dudum valde multos a religione nostra alienos tenuit, persuasos quod tales sint Christiani; et ad hoc temporis nonnullos fallit; quia ea de causa Christianos ita aversantur, ut ne simplex colloquium cum homine Christiano habere velint. » (Orig., lib. VI contr. Cels., pag. 293 et seqq.)
 
 
-[0481A] {#pl.3.0481a}
+[481A] {#pl.3.481a}
 Verumtamen si Judaei hujus calumniae auctores fuerunt, eam procul dubio auxerunt quidam, in Lugdunensis Viennensisque Ecclesiae Epistola, ab Eusebio descripta, notati gentiles Christianorum servi, qui a praeside capti, cum tormenta reformidarent, et daemonum instinctu, et militibus incitantibus, mentiti fuerant Christianorum θυέστεια δεῖπνα, καὶ οἰδιποδέιους μίξεις, « Thyaesteas coenas, et incestos Oedipi concubitus, » quae paulo post a nobis explicabuntur (Euseb. lib. V, cap. 2, pag. 156) .
 At brevi postea tempore duravit haec calumnia. Nam teste adhuc Eusebio, postquam Christianorum innocentia omnibus innotuisset, impudentissima illa criminatio penitus extincta est. « Sed hae daemonis artes, » inquit eruditus ille vir, « nequaquam in diuturnum tempus ei processere; quippe cum veritas ipsa se ipsam astrueret, et commendaret, progressuque temporis in dies elucesceret . . . . . Simul etiam exstincta est temporis lapsu calumnia illa, quae nostrae religioni afficta fuerat (Euseb., lib. IV Histor., cap. 7, pag. 120) . » Jamvero examinandum est quomodo Minucius haec tam falsa, quam horrenda crimina diluat.
 
 ### ARTICULUS II. Expenduntur generales rationes, quibus Octavius objecta Christianis a Caecilio et Gentilibus crimina diluit.
 
 
-[0481B] {#pl.3.0481b}
+[481B] {#pl.3.481b}
 ARTICULUS II. Expenduntur generales rationes, quibus Octavius objecta Christianis a Caecilio et Gentilibus crimina diluit.
 
 
-[0481C] {#pl.3.0481c}
+[481C] {#pl.3.481c}
 Duplici responsione Octavius planum omnibus facit, nihil prorsus his calumniis esse putidius, ab ipsaque veritate, et omni prorsus verisimilitudine magis alienum. Prima autem responsio generalis est, atque omnia simul complectitur illa crimina, quae Octavius falsissima atque omnino incredibilia esse demonstrat. Secunda vero unumquodque crimen diluit, ac perspicue ostendit singula tam falso Christianis inferri, quam impudenter, et impune a gentilibus perpetrabantur. Prior illa responsio in hoc articulo, posterior in subsequentibus examinanda est.
 Octavius itaque, seu Minucius, fidenter respondet malis daemonum artibus factum, ut ethnici « ante nos incipiant homines odisse, quam nosse; ne cognitos aut imitari possint aut damnare non possint. Quod quidem totidem verbis repetit Cyprianus (Cypr., lib. de Idol. Vanit., pag. 14) . Quamobrem justissime cum Caecilio aliisque gentilibus ille expostulat, quod Christianos incognitos, inexploratos, et numquam auditos condemnarent. Ne autem id ethnici negare auderent, asseveranter affirmat se illud non ab aliis tantum certo didicisse, sed compertum omnino habere funestissima sua experientia, cujus tunc ipsum maxime poenitebat. Si nobis non credas, ecce ipsamet illius verba, « Quam iniquum sit de incognitis et inexploratis judicare, quod facitis; nobis ipsis poenitentibus credite. Et nos idem fuimus, et eadem vobiscum quondam adhuc caeci et hebetes sentiebamus, quasi Christiani monstra colerent, infantes vorarent, convivia incesta miscerent. Nec intelligebamus ab his fabulas istas semper ventilari, nec umquam vel investigari, vel probari; nec tanto tempore aliquem existere, qui proderet non tantum facti veniam, verum etiam indicii gratiam consecuturum. » Eamdem autem vidimus fuisse aequissimam Justini martyris, aliorumque a nobis paulo ante citatorum, querimoniam. Sed eam adhuc acrius fusiusque contra ethnicos urget Tertullianus, et post eum Lactantius, atque alii, sicut a nobis suo loco demonstrandum est (Tertull. Apolog., cap. 1 et 2, et lib. I ad Nation. cap. 7. Lactant, lib. v, cap. 1) .
 
 
-[0482A] {#pl.3.0482a}
+[482A] {#pl.3.482a}
 Neque ibi tamen stetit summa gentilium adversus Christianos contra jus omne iniquitas. Minucius siquidem et Octavius, cum adhuc gentilium superstitionibus addicti, publico causidici, ut diximus, munere fungerentur, quoslibet sacrilegos, parricidas, aliorumque scelerum gravissimorum reos coram judicibus defendebant, illorumque suscipiebant patrocinium. Contra vero in Christianos, impia prorsus atque hactenus inaudita commiseratione, saevientes, dira quaestione acerbissimisque suppliciis eos, si fieri posset, cogebant, non ut crimina illa faterentur, sed se christianos esse negarent. « Exercentes, ait, in his perversam quaestionem, non quae verum erueret, sed quae mendacium cogeret. »
 
 
-[0482B] {#pl.3.0482b}
+[482B] {#pl.3.482b}
 Tertullianus quoque eamdem Gentilium iniquissimam crudelitatem sic exagitat « Itaque nec in illo ex forma malorum judicandorum agitis erga nos, quod caeteris negantibus adhibetis tormenta ad confitendum, solis Christianis ad negandum, cum si malum esset, nos quidem negaremus, vos vero confiteri tormentis compelleretis . . . . . Vociferatur homo: Christianus sum. Quod est, dicit: tu vis audire quod non est. Veritatis extorquendae praesides de nobis solis mendacium elaboratis audire. Hoc sum, inquit, quod quaeris an sim. Quid me torques in perversum? Confiteor, et torques; quid faceres, si negarem? Plane aliis negantibus non facile fidem accommodatis: nobis si negaverimus, statim creditis. Suspecta sit vobis ista perversitas, ne qua vis lateat in occulto, quae vos adversus formam, adversus naturam judicandi, contra ipsas quoque leges ministret » (Tertull. Apolog. cap. 2, pag. 3, et lib: I ad Nation. cap. 2, pag. 46 et seqq.) . Nec id semel dixisse contentus fuit, sed rursus postea ethnicos urget, aitque: « Longe aliud munus carnifici in Christianos imperatis, non ut dicant, quae faciunt, sed ut negent, quod sunt. »
 
 
-[0482D] {#pl.3.0482d}
+[482D] {#pl.3.482d}
 Cyprianus vero in eosdem gentiles simili modo argumentatur, eosque hoc confutat confunditque dilemmate: « Christianum esse aut est crimen, aut non est. Si crimen est, quid non interficis confitentem? Si crimen non est, quid persequeris innocentem? Torqueri enim debui, si negarem, si poenam tuam metuens, id quod prius fueram, et quod deos tuos non colueram, mendacio fallente celarem, tunc torquendus fuissem, tunc ad confessionem criminis vi doloris adigendus, sicut in caeteris quaestionibus torquentur rei, qui se negant crimine, quo accusantur, teneri; ut facinoris veritas, quae indice voce non premitur, dolore corporis exprimatur. Nunc vero cum sponte confitear, et clamem, et crebris ac repetitis identidem vocibus Christianum me esse contester, quid tormenta adhibes confitenti (Cypr. lib. ad Demet. pag. 190 et seqq.) ? »
 
 
-[0483A] {#pl.3.0483a}
+[483A] {#pl.3.483a}
 Aliud iniquissimi gentilium in Christianos judicii caput fuit, quod si quis cruciatuum vi tandem victus, Christianum se esse inficiaretur, tunc ei favebant, laudibus illum extollebant, augebantque honoribus. Quasi vero fas eis fuisset hac falsa pietate homines, tot tantorumque criminum accusatos, nec ea se commisisse negantes, non solum absolvere, sed omnibus bonis, ob solam nominis christiani negationem, cumulare? Sic itaque fatebantur in solo, ut ait Tertullianus, Christianorum nomine posita fuisse omnia corum crimina (Tertull. Apolog. cap. 2 et 3, pag. 4, et lib. I ad Nation. cap. 3, 5) .
 
 
-[0483B] {#pl.3.0483b}
+[483B] {#pl.3.483b}
 Verum hac impii homines fraude et astutia alios ad ejurandam christianam fidem facilius allicere volebant. Neque id gratis a nobis fictum putes. Minucius etenim illud a se factum, non sine maximo contriti cordis dolore confitetur. « Et si quis, ait, infirmior, malo pressus et victus, christianum se negasset, favebamus ei, quasi ejerato nomine, jam omnia facta sua illa sua negatione purgaret. Agnoscitisne eadem nos sensisse et egisse, quae sentitis et geritis? Cum si ratio, non instigatio daemonis judicaret, urgendi magis, non ut diffiterentur se Christianos, sed de incestis, stupris, de impiatis, id est, pollutis, sacris, de infantibus immolatis faterentur. » Eadem quoque Lactantius memoriae postea his totidemque verbis prodidit: « Si qui autem doloris vel mortis metu, vel suapte perfidia coeleste sacramentum deseruerint, vel ad funesta sacrificia consenserint, eos laudant, et honoribus mactant, ut eorum exemplo caeteros illiciant (Lactant. lib. I, cap. 9, pag. 483) . »
 
 
-[0483C] {#pl.3.0483c}
+[483C] {#pl.3.483c}
 Aliud certissimum integritatis et innocentiae Christianorum indicium erat, quod si tanta flagitia admisissent, aliquos saltem eorum aliquando poenituisset, aut timuissent poenas criminibus suis debitas lucre, aut tandem erubuissent nomen ei dedisse religioni, quae ad illa perpetranda compellebat. « Atqui malum adeo non est, ait Minucius, ut Christianus reus non erubesceret, nec timeret, et unum solummodo, quod non ante fuerit, poeniteret. » Sed haec fusius a Tertulliano antea dicta fuisse legimus. Ipsamet enim illius isthaec sunt verba: « Christianus vero quid simile? Neminem pudet, neminem poenitet, nisi retro non fuisse. Si denotetur, gloriatur: si accusatur, non defendit: interrogatus, vel ultro confitetur: damnatus, gratias agit. Quid hoc mali est, quod naturalia (ms. natura alia ), mali non habet, timorem, pudorem, tergiversationem, poenitentiam, deplorationem? Quid hoc mali est, cujus reus gaudet, cujus accusatio votum est, et poena felicitas (Tertull. Apolog. cap. 2, pag. 4) ? » Quanti autem hoc argumentum sit ponderis et momenti, inde colligitur, quod fieri non possit, ut homo tot criminum conscius, vel sola vindice conscientia, non erubuerit; vel eum non poenituerit sectae, ad haec scelera impellentis, suum dedisse nomen; aut denique tot exsecrandorum flagitiorum accusatus, poenas subire non fuerit veritus. Atqui nihil tale Christianis accidit. Quinimo et de nomine suo, et professione semper gloriati, pro utriusque defensione quaelibet etiam crudelissima ad mortem usque tormenta constantissime pertulerunt.
 
 
-[0484A] {#pl.3.0484a}
+[484A] {#pl.3.484a}
 Porro autem Minucius noster ferre non potest sibi ab ethnicis objici Christianos tot tantorumque criminum fama ubique vulgata coargui. Primum enim falsos hos rumores pravis daemonum artibus disseminatos fuisse contendit. Deinde vero: « Fama, inquit, semper sparsis mendaciis alitur, ostensa veritate consumitur. » Sed hoc Tertullianus longe fusius prosequitur, ac citato etiam Virgilii carmine, invictissime demonstrat nihil hoc argumento esse quidquam magis leve, infirmum, et absurdum (Tertull. Apolog. cap. 7, et lib. I ad Nation. cap. 7) . Sed quomodo illud, aliaque a nobis exposita urgeat, suo loco examinabimus (Dissert. in Tertull. cap. 20, art. 1) .
 
 ### CAPUT IX. DEMONSTRATUR QUAM FALSA SINT DUO PRIMA CRIMINA CHRISTIANIS OBJECTA, INFANTEM AB IPSIS SACRA INTER MYSTERIA OCCIDI, AC POSTEA DEVORARI EJUS CARNES, ATQUE ETHNICOS E CONTRARIO HORUM REVERA ESSE REOS.
 
 
-[0484B] {#pl.3.0484b}
+[484B] {#pl.3.484b}
 CAPUT IX. DEMONSTRATUR QUAM FALSA SINT DUO PRIMA CRIMINA CHRISTIANIS OBJECTA, INFANTEM AB IPSIS SACRA INTER MYSTERIA OCCIDI, AC POSTEA DEVORARI EJUS CARNES, ATQUE ETHNICOS E CONTRARIO HORUM REVERA ESSE REOS.
 
 ### ARTICULUS PRIMUS. Excutiuntur argumenta, quibus Minucius Christianos hoc utroque crimine prorsus liberat.
 
 
-[0484C] {#pl.3.0484c}
+[484C] {#pl.3.484c}
 ARTICULUS PRIMUS. Excutiuntur argumenta, quibus Minucius Christianos hoc utroque crimine prorsus liberat.
 Tametsi Minucius generalibus responsis inusta Christianis a Caecilio, et aliis gentilibus tria horrenda infandaque scelera satis superque diluisset, ad unumquodque tamen venit, quod singulatim duplici ratione confutat et destruit. Primo enim illud falsum omnino esse demonstrat. Deinde vero luculentissime probat ipsosmet gentiles, Christianorum odiosos accusatores, illius reipsa esse reos ac conscios.
 Initium autem ab infante occiso, adesis ejus carnibus, potatoque sanguine, his ille verbis duxit: « Illum jam velim convenire, qui initiari nos dicit, aut credit de caede infantis, aut sanguine. Putas posse fieri, ut tam molle, tam parvulum corpus fata vulnerum capiat, ut quisquam illum rudem sanguinem, (eodem Tertullianus verbo utitur) novelli, et vix dum nati hominis caedat, fundat, exhauriat? Nemo hoc potest credere, nisi qui possit audere (Tertull. Apolog. cap. 8, pag. 9) . » Dicit itaque hanc criminationem ab omni prorsus veritate sic abhorrere; ut ab iis solum credi possit, qui scelus idem perpetrabant. Martyr vero Justinus rationes nobis reddit, cur id omnem humanam fidem superet (Justin. Mart., Apol. pag. 50) . Nemini enimvero credibile, inquit, fieri potest, ut homines flagitiosissimis voluptatibus dediti, humanisque caesi infantis carnibus, quales Christiani ab ethnicis fingebantur, vescentes, sponte se omnibus bonis, divitiis et facultatibus privarent, sinerentque se ob solam religionis adeo crudelis confessionem, exquisitissimis tormentis occidi, ac ultro etiam quandoque morti se offerrent.
 
 
-[0485A] {#pl.3.0485a}
+[485A] {#pl.3.485a}
 Quid autem, quod Trypho Judaeus ab eodem Justino martyre interrogatus, an verum esse censeret illud et alterum, quod Christianis infligere solebant flagitium: « Homines vorare, et post epulum, lucernis extinctis, nefario promiscue concubitu involvi; » ulla absque haesitatione respondit: Περὶ δὲ ὧν πολλοὶ λέγουσιν, οὐ πιστεῦσαι ἄξιον· πόῤῥω γὰρ κεχώρηκη τῆς ἀνθρωπίνης φύσεως. « Quae a multis jactantur, indigna sunt fide; longe enim a natura humana absunt (Justin., Dialog. contra Tryph. pag. 227) . » Audisne Judaeum non sua tantum sponte fateri haec esse incredibilia; sed rationem etiam reddere cur illa falsa esse omnino, nec credi posse persuasum habuerit?
 
 
-[0485B] {#pl.3.0485b}
+[485B] {#pl.3.485b}
 Tertullianus autem haud immerito asserit extra omnem penitus esse credibilitatem, atque hominis non mente penitus capti opinionem, eo Christianos venisse dementiae, ut vitam mercedemque aeternam iis promitterent, qui tantis tamque horrendis sceleribus non semel aut raro, sed toto ferme vitae suae tempore contaminarentur. Praestat vero eum loquentem audire: « Ut fidem naturae ipsius appellem adversus eos, qui talia credenda esse praesumunt; ecce proponimus horum facinorum mercedem. Vitam aeternam repromittunt. Credite interim. De hoc enim quaero, an et qui credideris, tanti habeas ad eam tali conscientia pervenire. Veni, demerge ferrum in infantem, nullius inimicum, nullius reum, omnium filium: vel si alterius officium est, tu modo assiste morienti homini, antequam vixit. Fugientem animam novam exspecta. Excipe rudem sanguinem; eo panem tuum satia; vescere libenter. Interea discumbens, dinumera loca; ubi mater, ubi soror, nota diligenter, ut cum tenebrae ceciderint caninae, non erres. Piaculum enim admiseris, nisi incestum feceris. Talia initiatus, et consignatus, vivis in aevum. Cupio respondeas, si tanti aeternitas? Aut si non, ideo nec credenda. Etiamsi credideris, nego te velle: etiamsi volueris, nego te posse. Cur ergo alii possint, si vos non potestis? Cur non possitis, si alii possunt (Tertull., Apolog. cap. 8, pag. 9. Idem Tertull., lib. I ad Nation. cap. 7 pag. 52. Dissert. in Tertull. cap. 20 art. 1 et seqq.) ? » At ille fusius adhuc ibi et alibi haec enarrat, quae a nobis suo loco explananda sunt.
 
 
-[0485D] {#pl.3.0485d}
+[485D] {#pl.3.485d}
 Huic autem responsioni secundam Minucius adjicit, infanticidium illud tam ab ipsa veritate, quam a Christianorum moribus et institutis esse alienum. Quomodo enim illis Ecclesiae suae aut consuetudine aut praecepto, infantem impune interficere liceret, quibus « homicidium, » uti ille arguit, « nec videre fas, nec audire? »
 In eosdem publicos nefariosque calumniatores idem quoque telum contorquet Athenagoras: « Quomodo quisquam, ait ille, vel homicidii, vel humanarum carnium epulationis insimularet illos, quos ne juste quidem occidendi hominis supplicium intueri velle aut posse cognoverit. « Οὒς γὰρ ἴσασιν οὐδ ἰδεῖν, κἂν δικαίως φονευόμενον ὑπομένοντας, τούτων τίς ἂν κατείποι, ἢ ἀνθρωποφονίαν, ἢ ἀνθρωποβορίαν; » Pergit ille: « Quis non spectacula illa, in quibus gladiatores et belluas populo praesertim vos Imperatores exhibetis, maximi facit? Nos vero non ita multum, sive spectator sit aliquis, sive auctor caedis, interesse judicantes, alieno ab his spectaculis animo sumus. Quomodo igitur qui ne ab aliis quidem fieri, ne quid inde sceleris, et piaculi in nos redundet, videre sustinemus, homicidium committemus ipsi (Athenag., Legat. pro Christian., pag. 38) ? »
 
 
-[0486A] {#pl.3.0486a}
+[486A] {#pl.3.486a}
 Eumdem plane in modum contra Gentiles disputat Theophilus Antiochenus. Ad Autolycum (Theoph. lib. III ad Autolyc., pag. 126) quippe haec in verba scripsit: « Nunc vide an hi qui talia » , hoc est, memoratas a se sanctissimas Christi leges, « docentur, taliaque discunt, possint more brutorum animalium vivere, et pollui nefariis commixtionibus, aut possint, quod omnium immanissimum est, carnes humanas, infantis scilicet a se occisi, attingere? » Ὅπου γε καὶ τὰς θέας τῶν μονομαχων ἡμῖν ἀπερὶηται ὁρᾶν, ἵνα μὴ κοινωνοὶ, καὶ συνίστορες τῶν φόνων γενώμεθα. ἀλλ οὐδὲ τὰς λοιπὰς θεωρίας ὁρᾶν χρὴ, ἵνα μὴ μολύνωνται ἡμῶν οἱ ὀφθαλμοὶ, καὶ τὰ ὠτα, γενόμενα συμμέτοχα τῶν ἐκεῖ φωνῶν ἀδομένων, εἰ γὰρ εἴποι τις περὶ ἀνθρωποβορίας ἐκεῖ τὰ Θυέστου, καὶ Τερέως τέκνα ἑσθιόμενα . « Praesertim cum etiam monomachias spectare nobis interdictum sit, ne videlicet participes hujusmodi caedium reddamur. Nec caetera spectacula spectare audemus, ne oculi nostri inquinentur, et aures nostrae audiant profana, quae ibi decantantur, carmina; nempe dum Thyestis tragica facinora commemorant, et Terei liberos devoratos recitant. »
 
 
-[0486C] {#pl.3.0486c}
+[486C] {#pl.3.486c}
 Nemo est autem qui nesciat quae sint illa Thyestis Tereique tragica immanissimaque facinora, quae ethnici publicis in spectaculis repraesentabant. Thyetes enim fertur Atrei fratris sui uxorem adulterio vitiasse. Cujus flagitii in vindictam Atreus filium epulandum ei apposuit, quae quidem scelera ne sol videret, suum idcirco cursum retro convertisse fabulantur. Tereus vero, Thracum Rex, Philomelam Prognes uxoris suae sororem, postquam constuprasset, linguam ei praecidit, arctissimaque custodia inclusit. Sed inde a Progne educta est, ac utraque Itym, adulterino concubitu prognatum, Tereo patri in convivio comedendum dedit. Tot crimina praeter Ovidium et alios, Martialis duobus carminibus ita cecinit. Ille magis ludit, qui scribit prandia saevi Tereos, aut coenam crude Thyeste tuam. (Ovid., l. VI et XIV Metamorph.; Martial., I. Epigr. 19). Vides igitur quam merito jure Minucius noster aliique antiquissimi Ecclesiae Patres asseverarent Christianos ab ethnicis homicidii falso falsius accusari; quippe qui illud adeo abhorrebant, ut illud ne quidem in publicis spectaculis repraesentatum videre aut audire umquam vellent. Nec minus clare conspicis illos comesae humanae carnis tam falso, quam vere quosdam ethnicos insimulari. Si quis autem alios similiter argumentantes sibi adhuc proferri velit, Tertullianum citabimus lib. de Spectaculis, cap. 19 et 20, Cyprianum, Epistola ad Donat. cap. 15. Lactantium lib. VI, cap. 20, pag. 619, et in Epitome cap. 6, pag. 743.
 
 
-[0487A] {#pl.3.0487a}
+[487A] {#pl.3.487a}
 Neque porro hoc tantum, sed alio etiam argumento Minucius illam calumniam refellit: « Tantum, inquit, ab humano sanguine cavemus; ut nec edulium pecorum in cibis sanguinem noverimus. » Acrius vero et vehementius Tertullianus in eosdem ethnicos hanc argumentationem urget. Digna autem profecto sunt, quae hic describantur illius verba: « Erubescat error vester Christianis, qui ne animalium quidem sanguinem in epulis esculentis habemus; qui propterea quoque suffocatis et morticinis abstinemus, ne quo sanguine contaminemur, vel intra viscera sepulto. Denique inter tentamenta Christianorum botulos etiam cruore distentos admovetis, certissimi scilicet illicitum esse penes illos, per quod exorbitare vos vultis. Porro quale est, ut quos sanguinem pecoris horrere confiditis, humano inhiare credatis? (Tertul. Apolog. cap. 9, pag. 10) .
 
 
-[0487B] {#pl.3.0487b}
+[487B] {#pl.3.487b}
 Non soli autem viri, sed et mulieres hac valida ratione Christianos fictitio plane crimine purgabant. Narrat siquidem Eusebius Bibliadem, christianam feminam, dirissimis suppliciis superatam, primo quidem ejurasse fidem Christi, multaque de Christianis tam impia quam falsa coram tyranno dixisse: Ἡ δὲ ἐν τῆ στρεβλώσει ἀνένηψε, καὶ ὡς ἂν εἰπεῖν, ἐκ βαθέος ὕπνου ἀνεγρηγόρησεν· ὑπομνησθεῖσα διὰ τῆς προσκαίρου τιμωρίας τὴν αἰώνιον ἐν γεέννα κόλασιν, καὶ ἐξ ἐναντίας ἀντεῖπε τοῖς βλασφήμοις φήσασα· Πῶς ἂν παιδία φάγοιεν οἱ τοιοῦτοι, οἷς μηδὲ ἀλόγων ζώων αἷμα φαγεῖν ἐξόν. « Verum illa resipuit, Eusebii verba sunt, inter cruciatus, ac veluti ex alto somno excitata est, praesente supplicio de aeternae gehennae cruciatibus ipsam submonente, et contradicens impiis: Qui fieri posset, inquiebat, ut infantes comederent, quibus ne sanguinem quidem animantium degustare licet (Euseb. lib. V Eccl. Hist., cap. I, pag. 159) ? »
 
 
-[0487C] {#pl.3.0487c}
+[487C] {#pl.3.487c}
 Quid hoc feminae testimonio ad revincendam ethnicorum calumniam validius et efficacius? Bibliades Christiana femina, immanissimis suppliciis vexata, impactum Christianis crimen falsum esse affirmat, sed summis doloribus victa, atque ut iis liberaretur, verum esse tam falso, quam invito fatetur. Ad saniorem deinde mentem redit, palamque declarat se vi tormentorum coactam, falsum dixisse; ac tandem dirioribus tormentis excarnificata, in hac ultima illa confessione perseverat, et moritur. Quis ergo sanae mentis homo huic testimonio fidem abrogabit? De interdicto autem Christianis animalium sanguine alibi disputavimus (Tom. I Appar. lib. III, dissert. 1, cap. 3, art. 5, pag. 680 et seqq.) .
 
 ### ARTICULUS II. Ostenditur quam certo Minucius ethnicos homicidii convincat, utpote qui filios recens natos exponerent, aut abortu necarent, atque etiam Carthaginenses Saturno filiorum suorum voratori, suos immolarent, tumque illorum gemitum blanditiis et osculis comprimere conarentur, ac quam ob causam.
 
 
-[0487D] {#pl.3.0487d}
+[487D] {#pl.3.487d}
 ARTICULUS II. Ostenditur quam certo Minucius ethnicos homicidii convincat, utpote qui filios recens natos exponerent, aut abortu necarent, atque etiam Carthaginenses Saturno filiorum suorum voratori, suos immolarent, tumque illorum gemitum blanditiis et osculis comprimere conarentur, ac quam ob causam.
 
 
-[0488A] {#pl.3.0488a}
+[488A] {#pl.3.488a}
 Nulla major a depravatissimis hominibus calumnia excogitari potest, quam cum gravissimorum scelerum quorum ipsimet rei sunt, alios omnino insontes insimulant. Tales autem Minucius probat fuisse ethnicos. Palam enimvero omnibus ille facit homicidium, cujus falsissime, uti superiori articulo dictum est, Christianos arguebant, ab ipsis revera, nec semel, nec uno tantum modo, sed saepe saepius variisque modis committi. Nam praeter illa, quae in superiori articulo ex Theophilo Antiocheno retulimus, Minucius noster duplex eis exprobrat homicidii genus, filiorum recens natorum expositionem, et antequam nascerentur abortum: « Video, inquit, vos procreatos filios nunc feris et avibus exponere, nunc adstrangulatos misero mortis genere elidere. Sunt quae in ipsis visceribus, medicaminibus epotis, originem futuri hominis extinguant et parricidium faciant, antequam pariant. »
 
 
-[0488B] {#pl.3.0488b}
+[488B] {#pl.3.488b}
 Eodem quoque modo antea Athenagoras. Qua ratione, inquit, homines jugulabimus? Οἱ, τὰς τοῖς ἀμβλωθριδίοις χρωμένας ἀνδροφονεῖν τε καὶ λόγον ὑφέξειν τῆς ἐξαμβλώσεως τῶ Θεῶ, φαμέν. « Qui mulieres medicamentis abortivis utentes homicidii reas, et rationem Deo reddituras dicimus. » (Athenag., Legat. pro Christian., p. 38.) Nonne enim ejusdem, pergit ille, sceleris conscius est, qui foetum in matris utero extinguit, aut recens natum morti exponit haud incertae, atque ille qui hominem aetate provectum interficit? Atqui ab his criminibus, ait ibi ille, tam abhorrebant Christiani, quam saepe ac impune ab Ethnicis perpetrabantur. Sed audiamus Tertullianum qui palam audacterque haec illis exprobrat, et in eos sic argumentatur: « Sed quoniam de infanticidio nihil interest, sacro, an arbitrio perpetretur, licet de parricidio intersit, convertar ad populum: Quot vultis ex his circumstantibus, et in Christianorum sanguinem hiantibus, et ipsis etiam vobis justissimis, et severissimis in nos praesidibus apud conscientias pulsem, qui natos sibi liberos enecant? Siquidem et de genere necis differt, utique crudelius in aqua spiritum extorquetis; aut frigori, et fami, et canibus exponitis? Ferro enim mori aetas quoque major optaverit. Nobis vero homicidio semel interdicto, etiam conceptum utero, dum adhuc sanguis in hominem deliberatur, dissolvere non licet. Homicidii festinatio est, prohibere nasci; nec refert natam quis eripiat animam, an nascentem disturbet. Homo est, et qui futurus; etiam fructus omnis jam in semine est (Tertull. Apolog. cap. 9, pag. 10) . » At de his nos plenius in nostra de hoc libro dissertatione (Dissertat. in Tertullian., cap. 20, art. 3) .
 
 
-[0489A] {#pl.3.0489a}
+[489A] {#pl.3.489a}
 Nec minus acriter, nec sine ironia Lactantius hancce impudentem calumniam propulsat, quam ipsimet rei adversus innocentes adhibere non verebantur: « Impios, inquit, vocant ipsi scilicet pii, et ab humano sanguine abhorrentes, cum si et actus suos considerent, et illorum, quos tamquam impios damnant, jam intelligant quam mendaces sint, et iis omnibus quae adversus bonos aut dicunt, aut faciunt, digniores. Non enim de nostro, sed ex illorum numero semper exsistunt, qui vias obsident armati . . . . . venena clam temperent, qui uxores necent, ut dotes earum lucrentur, aut maritos, ut adulteris nubant, qui natos ex se pueros aut strangulent, aut si nimium pii fuerint, exponant » (Lactant. lib. V Institut. cap. 9, pag. 483. Dissertat in Lactant. cap. 27, art. 2) . Sed alia quaedam de his ille alibi, ut suo loco videbimus. Plura qui voluerit, is adeat Dionysium Halicarnasseum, Platonem a Theodoreto citatum, Philonem Judaeum, Clementem Alexandrinum, et quae alibi a nobis de puerorum expositione observata sunt (Dionys. Halicarn. lib. II Antiq. Roman. pag. 88; Theodoret. tom. 4. serm. 9, pag. 678; Philon. lib. de Special. legib. pag. 793, et seq.; Clem. Alex. lib. III Paed. pag. 226, et lib II Stromat. pag. 400, tom. I Apparat. pag. 805) .
 
 
-[0489B] {#pl.3.0489b}
+[489B] {#pl.3.489b}
 Aliis praeterea exemplis Minucius invictissime probat crudelissimum parricidium, aliaque homicidia non solum impune ab ethnicis, sed publica cum laude et plausu olim et suo adhuc tempore consuevisse committi. Persuasum enimvero ethnici habebant, ait ille, a Saturno filios suos devoratos. Quamobrem creduli homines in quibusdam Africae partibus pietati ducebant ei suos quoque filios immolare. Humanae quoque victimae a Tauris Ponticis et ab Aegyptio Busiride, a Gallis Mercurio, a Romanis Graecus et Graeca, Gallus et Galla caedebantur. Praeterea ab iisdem Romanis Latialis Jupiter hominis crudeliter necati sanguine placari ferebatur. Tam horrendae autem feritatis exemplo factum auctor noster censet, ut Catilina cruore humano conjuraverit, alii Bellonae sacrificaverint humani haustu sanguinis, ac plures comitialem morbum eodem humano sanguine, id est, ut recte Minucius animadvertit, morbo graviore sanaverint. Denique huic perquam immanissimae crudelitati eam haud dissimilem esse dixit, qua athletae aliqui in arena feras, hominum cruore et membris saginatas, liguriunt ac devorant. Qua ergo fronte Gentiles, concludit Minucius, tot criminum rei, impudenti calumnia objicere poterant infantem a Christianis occidi, vorari ejus carnes et bibi sanguinem? Sed prius Tertullianus falsissimam illam criminationem acrius huncque confutaverat in modum: « Haec quo magis refutaverim, a vobis fieri ostendam partim in aperto, et partim in occulto, per quod forsitan et de nobis credidistis. Infantes penes Africam Saturno immolabantur palam usque ad consulatum Tiberii, qui ipsos sacerdotes in eisdem arboribus templi sui obumbratricibus scelerum, votivis crucibus exposuit, teste militia patriae nostrae, quae idipsum munus illi proconsuli functa est. Sed et nunc in occulto perseveratur hoc sacrum facinus . . . . . Cum propriis filiis Saturnus non pepercit, extraneis utique non parcendo perseverabat, quos quidem ipsi parentes offerebant, et libentes respondebant, et infantibus blandiebantur, ne lacrymantes immolarentur. Et tamen multum homicidio parricidium differt. Major aetas apud Gallos Mercurio prosecabatur. Remitto Tauricas fabulas theatris suis. Ecce in illa religiosissima urbe Aeneadarum piorum, nimirum Roma, est Jupiter quidam, quem ludis suis, Latiali haud dubie Jovi dicatis, humano proluunt sanguine . . . . . De sanguinis pabulo, et ejusmodi tragicis ferculis legite necubi relatum sit (est apud Herodotum opinor) defusum brachiis sanguinem ex alterutro degustatum nationes quasdam foederi comparasse. Nescio quid et sub Catilina tale degustatum est. Aiunt et apud quosdam Gentiles Scytharum defunctum quemque a suis comedi. Longe excurro. Hodie isthic Bellonae sacratos ( ms. sacratus) sanguis de femore proscisso in palmulam exceptus, esui datus signat. Item illi qui munere in arena noxiorum jugulatorum sanguinem recentem avida siti, comitiali morbo medentes auferunt, ubi sunt? Item illi qui de arena ferinis obsoniis coenant, qui de apro, qui de cervo petunt! Aper ille, quem cruentavit, colluctando detersit. Cervus ille in gladiatoris sanguine jacuit. Ipsorum ursorum alvei appetuntur, cruditantes adhuc de visceribus humanis. Ructatur proinde ab homine caro pasta de homine » (Tertullian Apolog. cap. 9, pag. 9) . Integrum hunc Tertulliani locum exhibendum esse duximus, quia ibi ille quaedam exempla ab auctore nostro intacta protulit; et alia clarius uberiusque exponit, quorum ipse Minucius noster videtur fecisse compendium. Negare tamen non possumus priora ejusdem Tertulliani verba quibusdam non carere difficultatibus. Sed ea suo loco pro virili parte nostra explanare et dissolvere conabimur ( Dissertat. in Tertull. Apolog. ).
 
 
-[0490C] {#pl.3.0490c}
+[490C] {#pl.3.490c}
 Interim vero aliquid de horrendis illis hominum ab aliis hominibus mactatorum sacrificiis dicendum. Nihil vero necesse ut plura congeramus de celebri, paucisque incognita ethnicorum opinione, qua Saturnus filios suos vorasse perhibetur. Missis itaque Pausania, Strabone, Diodoro Siculo, Luciano, Appollodoro, Theophilo Antiocheno, et aliis quamplurimis (Pausan. lib. VII, p. 242; Strab. Geogr. p. 468; Diod. Sicul. l. V Biblioth., p. 235; Lucian. de Sacrif. p. 73; Apollod. lib. I Bib. init.; Theop. Antioch. lib. I ad Autol. p. 75, et lib. III, pag. 118) , sufficiat annotasse eam ab Hesiodo his decantari versibus (Hesiod. V, 463 et sqq.) : Πεύθετο γὰρ γαίης τε καὶ οὐρανοῦ ἀστερόεντος Οὕνεκά οἱ πέπρωτο ἐῶ ὑπὸ παιδὶ δαμῆναι, Καὶ κρατερῶ περ ἐοντι, Διὸς μεγάλου διὰ βουλάς. Τῶ ὅγε οὐκ ἀλαοσκοπίην ἔσχεν, ἀλλὰ δοκεύων Παῖδας ἐοὺς κατέπινε. Audierat enim ex terra et coelo stellis micante Quod sibi fatale esset proprio a filio domari, Quantumvis robusto existenti, Jovis magni per consilia, Ideoque non caecam speculationem habuit, sed insidias struens Filios suos devorabat.
 
 
-[0491A] {#pl.3.0491a}
+[491A] {#pl.3.491a}
 Quamobrem Nonnus eumdem Saturnum vocat « suorum devoratorem puerorum, » ἐῶν θοινήτορα παίδων (Nonn., lib. XXI; Dionys., car. 249) .
 Unum his nobis adjicere liceat Tatianum, qui ejusdem non solum Saturni, sed aliorum quoque exemplis, ethnicos anthropophagiae, cujus Christianos falso insimulabant, hisce verbis arguit: « Apud nos, inquit, non invenitur anthropophagia: falsi testes, hoc crimine contra nos conficto, deprehensi estis. Apud vos autem Pelops deorum epulis apponitur, et amatus Neptuno puer, et Saturnus filios, et Jupiter Metim devorat. » Παρ ἡμῖν οὐκ ἔστιν ἀνθρωποφαγία, ψευδομάρτυρες οἱ ἐπιτηδευόμενοι γεγόνατε. παρ ὑμῖν δὲ ὁ Πέλοψ δεῖπνον τῶν θεῶν γίνεται, καὶ Ποσειδῶνος ἐρώμενος, καὶ Κρόνος τοὺς υἱοὺς ἀναλίσκει, καὶ ὁ Ζεὺς τὸν Μῆτιν καταπίνει (Tatian. Orat. contra Graec. pag. 162) .
 
 
-[0491B] {#pl.3.0491b}
+[491B] {#pl.3.491b}
 Carthaginenses autem Saturno filiorum suorum voratori gratificari cupientes, ei suos, uti recte ait Minucius noster, filios sacrificabant. Plato siquidem etsi palam negaverit homines hoc barbaro more a popularibus suis fuisse revera mactatos, ibidem nihilominus adjecit: « Contra vero Carthaginenses id solent; quippe quod ipsis sanctum, atque legitimum,Καρχηδόνιοι δὲ θύουσιν, ὡς ὅσιον, καὶ νόμιμον αὐτοῖς . Illud autem apud ipsos solemne est ut ipsorum nonnulli filios suos Saturno sacrificent . . . . Sed etiam ii Graeci, qui in Lycia habitant, et ex Athamante oriundi, aequales hostias sacrificant » (Plato, tom. II lib. Polit. pag. 315) .
 
 
-[0491C] {#pl.3.0491c}
+[491C] {#pl.3.491c}
 Apud Eusebium quoque haec leguntur Diodori Siculi de Carthaginensibus, ab Agathocle Siciliae tyranno obsessis, verba: « Iratum sibi Saturnum esse hac de causa dubitabant, quod cum ipsi antea liberorum suorum florem immolarent, deinceps nonnisi pueros quosdam, furtim coemptos, atque abs se educatos, ad sacrificium submitterent. Itaque hac de re quaestione habita, nonnullos ex eis, qui sacro ac solemni ritu caesi erant, supposititios fuisse repererunt. Quae cum secum ipsi reputarent, hostiumque castra moenibus suis imminere cernerent, magna illis injecta religio est, quasi patrios deorum honores sustulissent. Atque hunc errorem ut mature procurarent, primum quidem eximios, communibusque lectos suffragiis, adolescentes omnino ducentos publice immolarunt. Deinde vero alii praeterea, qui violatae religionis vulgo suspecti essent, ultro sese ac sponte obtulerunt, trecentis haud pauciores » (Euseb. lib. IV Praepar. Evang. cap. 16, pag. 161) . Haec autem desumpta sunt ex vicesimo Bibliothecae ejusdem Diodori libro, illiusque, et Eusebii graeca verba inter se conferre poteris. Alio autem Diodorus in libro de Imilcare dixerat: « Diis supplicationes ritu patriae instituens, τῶ μὲν Κρόνω παῖδα σφαγιάσας τῶ δὲ Ποσειδῶνι πλῆθος ἱερέων καταποντίσας, puerum Saturno mactat, et Neptuno turbam Sacerdotum in mare demergit » (Diodor. Biblioth. lib. XX, pag. 739 et seqq. Idem lib. XIII, pag. 377) . Quid vero, quod Plutarchus narrat Gelonem cum victis a se magno praelio Carthaginensibus, pacemque petentibus, ea tantum conditione illam confecisse, ut Saturno filios suos amplius non immolarent. Huc accedit quod a Dionysio Halicarnasseo scriptum legimus: « Fertur veteres Saturnum placare solitos humanis victimis, sicut Carthaginenses, dum stetit eorum urbs, et idem nunc quoque fit apud Gallos, aliasque gentes Occidenti proximas » (Dionys. Halicar. lib. I, Antiquit. Roman. pag. 30) . Cui porro haec non sufficient, is legat adhuc Justinum martyrem, Origenem, Augustinum, qui testem suum Varronem citavit (Justin. Apolog. II, pag. 50; Origen. lib. V contr. Cels. pag. 249; Augustin. lib. VII. de Civit. cap. 19 et 26) .
 
 
-[0492B] {#pl.3.0492b}
+[492B] {#pl.3.492b}
 Sed attende, quaeso, quid non possint homines, sola falsae pietatis umbra decepti? « A parentibus infantes, » inquit Minucius, « immolabantur, blanditiis et osculo comprimentes vagitum, ne flebilis hostia immoletur. » Praeeuntem vero ibi sequitur Tertullianum, qui uti jam annotavimus, dixerat: « Parentes offerebant filios suos, et libentes respondebant, et infantibus blandiebantur ne lacrymantes immolarentur » (Tertul. Apol. cap. 9) . At si tunc filiorum suorum vagitum et lacrymas, quomodo ipsi sua suspiria, gemitus et omnem paterni cordis sensum, illos occidendo, continere poterant? Ea tamen praepostera omnino fortitudine liberorum gemitus et lacrymas comprimebant, ne flebilis et lacrymans hostia, atque idcirco diis minime grata, mactaretur. Malum enimvero omen erat, si hostia repugnans, atque invita sacrificabatur. Testem si aliquem velis, audi Macrobium: « Observatum est à sacrificantibus, ut si hostia quae ad aras duceretur, fuisset vehementius reluctata, ostendissetque se invitam altaribus admoveri, amoveretur, quia invito Deo offerri eam putabant. » Sive ut ait Plinius; « nec aliena hostia deos placari, nec retrahente se aris » (Macrob. lib. III Saturnal. cap. 5; Plin. lib. VIII Natur. Hist. cap. 45, p. 221) . Quapropter infaustum, teste adhuc Ammiano Marcellino, existimaverunt, quod in Juliani Apostatae sacrificio decimus taurus, ruptis vinculis elapsus, aegre reductus est. (Ammian. Marcel. lib. XXIV, cap. 6, pag. 409.) Funestum etiam Pompeio portendere aliquid visa est « Ab ipsis, » sicut ait Valerius Maximus, « altaribus hostiarum fuga » (Valer. Max. lib. I, cap. 6, § 12) ; vel quemadmodum cecinit Lucanus: Admotus superis, discussa fugit ab ara Taurus, et Emathios praeceps se jecit in agros, Nullaque funestis inventa est victima sacris. (Lucan., l VII, v. 156.) At non his tantum exemplis Gentiles homicidii parricidiique convincebantur, sed aliis adhuc plurimis, quae a nobis excutienda sunt.
 
 ### ARTICULUS III. Quo adhuc modo Minucius ostendat a Tauris Ponticis, et Busiride Aegyptio sacrificatos hospites, a Gallis homines Mercurio: a Romanis Graecum et Graecam, Gallum et Gallam, aliosque Jovi Latiali.
 
 
-[0492D] {#pl.3.0492d}
+[492D] {#pl.3.492d}
 ARTICULUS III. Quo adhuc modo Minucius ostendat a Tauris Ponticis, et Busiride Aegyptio sacrificatos hospites, a Gallis homines Mercurio: a Romanis Graecum et Graecam, Gallum et Gallam, aliosque Jovi Latiali.
 
 
-[0493A] {#pl.3.0493a}
+[493A] {#pl.3.493a}
 Quemadmodum quibusdam Africae populis infantes Saturno immolare inhumanissimus mos fuit, ita « Tauris Ponticis, » ait Minucius, « et Aegyptio Busiridi, suos diis fictitiis sacrificare hospites. » De Tauris autem haec Clemens Alexandrinus graecis litteris mandavit: Ταῦροι τὸ ἔθνος, οἱ περὶ τὴν Ταυρικὴν Χεῤῥόνησον κατοικοῦντες, οὓς ἂν τῶν ξένων παρ αὐτοῖς ἕλωσι, τούτων δὴ τῶν κατὰ θάλασσαν ἐπταικότων, αὐτίκα μάλα τῆ Ταυρικῆ καταθύουσιν Ἀρτέμιδι. « Tauri populi, qui habitant circa Tauricam Chersonesum, quoscumque hospites apud se ceperint, ex iis qui in mari aberrarunt, Dianae Tauricae statim sacrificant » (Clem. Alex. Admonit. ad Gent. pag. 27) . Ea autem Clementis Alexandrini verba ab Eusebio descripta invenies. Athenagoras vero brevius, Origines clarius, et utroque uberius Athanasius, eadem plane memorant (Euseb. lib. IV Praepar. Evang. cap. 16, p. 157; Athenagor. legat. pro Christ. pag. 29; Origen. lib. V contr. Cels. pag. 249; Athanas. Orat. contr. Graec. § 25, pag. 2) . Prius autem his omnibus Naso immanissimam illam magis ferarum, quam hominum, crudelitatem sic cecinit: Illi, quos audis hominum gaudere cruore, Pene sub ejusdem frigoris axe jacent. Nec procul a nobis locus est, ubi Taurica dira Caede pharetratae spargitur ara Deae. (Ovid., l. IV Trist., Eleg. IV, v. 325, et seqq.) Ovidio concinit his versibus Juvenalis: Tale quid excusat Maeotide saevior ara Aegyptus; quippe illa nefandi Taurica sacri Inventrix, homines (ut jam quae carmina tradunt Digna fide credas) tamen immolat. . . . . (Juven. Satyr., XV, v. 115 et seqq.)
 
 
-[0493C] {#pl.3.0493c}
+[493C] {#pl.3.493c}
 Prudentius autem utrique scriptori etiam hoc sermone subscripsit: Incassum arguere jam Taurica sacra solemus; Funditur humanus Latiali in munere sanguis. (Aurel. Prudent., l. I, contr. Symmach. in spectaculis, etc.
 Lucanus quoque et alii mox citandi, his non absimilia narrant. At Diodorus Siculus hujus dirissimi moris rationes profert, quas apud eum, si animus tibi est, legere poteris, ac praeterea Senecam adire, et Gregorium Nazianzenum (Diodor. Sicul. lib. IV Biblioth. pag. 173; Senec. in fin. Octav.; Gregor. Nazianz. Orat. 39, in Sac. lumin., pag. 829) .
 
 
-[0493D] {#pl.3.0493d}
+[493D] {#pl.3.493d}
 Sed quantum ibi Minucio favet Diodorus, tantum ab eo dissidere videtur de Busiride. Meram enim contestatur esse fabulam, advenas Busiridis saevitia fuisse mactatos. Audi, quaeso, ejus verba:Τῶν ἀνθρώπων δὲ τοὺς ὁμοχρωμάτους τῶ Τυφῶνι, τὸ παλαίον, ὑπὸ τῶν βασιλέων φασὶ θύεσθαι πρὸς τῶ τάφω Ὀσίριδος· τῶν μὲνο ὖν Αἰγυπτίων ὀλίγους τινὰς εὐρίσκεσθαι πυῤῥοὺς, τῶν δὲ ξένων τοὺς πλείους. διὸ καὶ περὶ τῆς Βουσίριδος ξενοκτονίας παρὰ τοῖς Ἕλλησιν ἑνισχύσαι τὸν μῦθον, οὐ τοῦ βασιλέως ὀνομαζομένου βουσίσιδος, ἀλλὰ τοῦ Ὀσίριδος τάφου ταύτην ἔχοντος τὴν προσηγορίαν, κατὰ τὴν τῶν ἐγχωρίων διάλεκτον . « Homines aiunt ejusdem, quem Typhon habuit, coloris (scilicet rufi) antiquitus ad Osiridis monumentum a regibus mactatos esse. Et pauci sane Aegyptiorum rufi inveniuntur, sed peregrinorum complures. Proinde fabula de Busiridis, advenas obtruncantis, saevitia apud Graecos invaluit, non quod rex aliquis Busiris vocatus sit; sed tumulus Osiridis lingua vernacula id nominis habuit » (Diodor. Lib. I, p. 53 et seqq.) . At hoc tamen in libro non prorsus inficiatur, aliquos fuisse Aegyptios reges, Busiridis nomine appellatos. Duorum etenim sic cognominatorum meminit (Idem, lib. I, pag. 29) . Tantum itaque asserere videtur non homines, sed boves ad Osiridis tumulum, non tamen a Busiride, sacrificatos. Diodoro autem suffragari Strabo videtur his totidemque verbis:Ἡ Βουσειρις πόλις ἐν τῆ Βουσειρίτη νόμω, καὶ κυνὸς πόλις· φησὶ δ Ἐρατοσθένης κοινὸν μὲν εἶναι πᾶσι τοῖς βαρβάροις ἔθος τὴν ξενηλασίαν· τοὺς δ Αἰγυπτίους ἐλέγχεσθαι διὰ τῶν περὶ τὸν Βούσειριν μεμυθευμένων ἐν τῶ Βουσειρίτη νόμω, διαβάλλειν τὴν ἀξενίαν βουλομένων τοῦ τόπου τούτου τῶν ὕστερον· οὐδὲ βασιλέως μὰ Δία, οὐδὲ τυράννου γενομένου τινὸς τοῦ Βουσείριδος. « In Busiritica praefectura est Busiris civitas, et Cynospolis. Auctor est Eratosthenes communem barbaris omnibus consuetudinem esse, ut hospites pellant. Aegyptios vero accusari propter ea, quae in fabulis de Busiride et Busiritica praefectura dicta sunt, volentibus posteris loci hujus inhospitalitatem calumniari; cum medius fidius, nullus rex neque fuerit Busiris, nec tyrannus » (Strab. lib. XVII Geograph. pag. 802) .
 
 
-[0494C] {#pl.3.0494c}
+[494C] {#pl.3.494c}
 At quamvis haec illi negaverint; plures tamen Minucius habet adstipulatores, atque imprimis Ovidium, hisce versibus canentem: Dicitur Aegyptus caruisse juvantibus arva Imbribus; atque annis sicca fuisse novem. Cum Thrasius Busirin adit, monstratque piari, Hospitis effuso sanguine, posse Jovem. Alibi vero: Ergo ego foedantem peregrino templa cruore Busirim domui. (Ovid., l. I, de Art. aman. v. 650 et l. IX, Metam., v. 293.) Nec minus perspicue Virgilius dixit: Quis aut Eurystea purum, Aut illaudati nescit Busiridis aras. (Virgil., l. III Georgic., v. 4 et 5.)
 
 
-[0494D] {#pl.3.0494d}
+[494D] {#pl.3.494d}
 Quem in locum Servius haec observat: « Busiris rex fuit Aegypti, qui cum susceptos hospites immolaret, ab Hercule interemptus est, cum etiam eum voluisset occidere. Hujus laudes scripsit Isocrates. » Quamobrem Statius alicubi appellavit: Immites . . . Busiridis aras.
 Eusebius vero haec de Busiride tradidit: « Busiris Neptuni et Libyae, Epaphi filiae, nlius, apud vicina Nili loca tyrannidem exercet, transeuntes hospites crudeli scelere interficiens » (Euseb. Chron. ad an. 546) . Cui praeter alios suffragatus Augustinus, « Illo, inquit, tempore, scilicet Herculis, vel rex, vel tyrannus Busiris, suis diis suos hospites immolabat, quem filium perhibent fuisse Neptuni ex matre Lybia, filia Epaphi » (August. lib. XVIII de Civit. cap. 12) . Vides sane plures Minucio de illa immani Busiridis feritate tulisse suffragium.
 
 
-[0495A] {#pl.3.0495a}
+[495A] {#pl.3.495a}
 Plurimi quoque nobis suppetunt haud incerti testes, quibus illud etiam confirmetur, quod ipse postea adjecit: « Mercurio Gallos humanas vel inhumanas victimas caedere. » Tantae enim inhumanitatis sponsor testisque est Cornelius Tacitus, ubi de Gallorum moribus haec praeter alia plura commemorat: « Deorum maxime Mercurium colunt, cui certis diebus, humanis quoque hostiis litare fas habent. Caesar vero, cui potissimum notissima erat Gallorum natio, scribit illos gravioribus vexatos morbis, aut in praeliis versantes, pro victimis immolasse homines, vel se immolaturos vovisse, atque ad ea sacrificia ministris usos esse Druidibus » (Tacit. de Morib. German. paulo post init.; Caes. lib. I de Bell. Gall. post init.) . Non ibi tamen explicat cui deo has praeberent hostias: sed quia ille ibidem, quemadmodum Strabo, asserit Gallos deum praecipue Mercurium coluisse, nonne cum Minucio nostro dici potest huic in primis deo, atque Heso etiam, ut mox dicetur, factum fuisse crudele illud sacrificium (Strab., lib. IV, Geogr. pag. 198) . Idem procul dubio judicium ferendum est de Diodoro Siculo, Mela, Strabone, Cicerone, et Solino, qui generatim quoque a Gallis homines diis immolatos fuisse testificantur » (Diod., l. V Biblioth., p. 214; Mela, l. VI, ubi de Gallia; Strabo, lib. IV Geogr., pag. 193; Cic. Orat. pro M. Fonte, p. 222; Solin. cap. 21, p. 41) . Denique Lucanus de iis, et Diana Taurica, de qua nos paulo antea egimus, haec cecinit (Luc. l. I Phars. v. 444 sqq.) : Et quibus immitis placatur sanguine diro Tentates, horrensque feris altaribus Hesus, Et Taranis Scythicae non mitior ara Dianae. Lucano autem Lactantius adstipulatur. At testatum praeterea Suetonius facit impiam illam detestandamque immolationem ab Augusto imperatore interdictam, a Claudio deinceps abrogatam fuisse: « Druidarum, ait ille, religionem apud Gallos dirae immanitatis, et tantum civibus sub Augusto interdictam, penitus abolevit » (Lactant. lib. I, Divin. Institut. cap. 21, pag. 112; Sueton. lib. V, § 25) .
 
 
-[0495D] {#pl.3.0495d}
+[495D] {#pl.3.495d}
 Non minus procul dubio crudele erat memoratum deinde a Minucio nostro Romanorum sacrificium, quo Graecum et Graecam, Gallam et Gallum vivos in foro Boario sub terra defodiebant. A Livio autem haec de illo inhumano prorsus sacrificio litteris mandata accepimus: « Ex fatalibus libris sacrificia aliquot extraordinaria facta, inter quae Gallus et Galla, Graecus et Graeca in foro Boario sub terra vivi demissi sunt, in locum saxo conseptum, ubi ante hostiis humanis maxime Romano sacro imbutum » (Livius Decad. III, lib. II, pag. 195) . Eadem narrat Plutarchus, hisque tamen addidit sacra illa facta mense novembri. Plinius vero aperte declarat ea ad suam usque aetatem perseverasse (Plutarch., tom. I, in Vita Marcelli., pag. 299, et tom. II, Quaest. Rom., pag. 283; Plin., lib. XXVIII Histor. Nat., cap. 1, pag. 537) .
 
 
-[0496A] {#pl.3.0496a}
+[496A] {#pl.3.496a}
 Quin enim Jupiter Latiaris, uti auctor noster prosequitur, ab iisdem Romanis homicidio celebratur; vel ut antea scripsit: Jupiter, cum Latiaris, cruore perfunditur. » Et certe Tatianus asseverat se hujus horrendi, et alterius Dianae facti sacrificii testem fuisse oculatum: « Haec, inquit, cum viderem . . . . . . . apud Romanos Latiarem Jovem humano cruore et sanguine, per homicidia fuso, placari, Dianam vero non procul Megalopoli similibus gaudere » (Tatian. Orat. contr. Graec., pag. 165) . Quapropter Theophilus Antiochenus ethnicis jure prorsus merito exprobrabat lasciviam Matris Deum, et crudelitatem « Jovis Latiaris sitientis, διψῶντος, humanum sanguinem » (Theoph., lib. III ad Autolyc., pag. 122) . Tertullianus vero non solum in suo Apologetico, sicuti annotatum est, haec aperte confirmat, sed alio adhuc in libro his repetit verbis: « Scytharum Dianam, aut Gallorum Mercurium, aut Afrorum Saturnum hominum victima placari apud saeculum licuit: et Latio ad hodiernum Jovi media in Urbe humanus sanguis ingustatur » (Tertull. Scorpiac., cap. 7, pag. 624) . Suo igitur tempore mos ille horribilis perseverabat, et adhuc postea duravit. Nam Lactantius similiter quoque scribit: « Nec Latini quidem hujus immanitatis expertes fuerunt. Siquidem Latiaris Jupiter etiam nunc sanguine colitur humano » (Lact., lib. I, cap. 21, pag. 113) . Tot autem, tamque certis testibus fidem quis abrogare audebit? An autem diu postea tam immane sacrificium factum fuerit, haud ita compertum. Certe quidem id Athanasius non credidit, quippe qui de illo hunc loquatur in modum:Καὶ οἱ πάλαι δὲ Ῥωμαῖοι τὸν καλούμενον Λατιάριον Δία ἀνθρωποθυσίαις ἐθρήσκευον : « Prisci item Romani Latiarem, ut vocant, Jovem humanis hostiis colebant » (Athanas. Orar. contr. Graec., § 25, pag. 23) .
 
 
-[0496C] {#pl.3.0496c}
+[496C] {#pl.3.496c}
 De hoc porro detestabili hominum diis mactandorum ritu et more alibi disputavimus. Praeter scriptores autem a nobis ibi citatos, legere adhuc poteris Philonem Judaeum, Cornelium Tacitum, Plinium, Suetonium, Porphyrium, Eusebium, Cyrillum Alexandrinum, quibus addi possunt Tertullianus atque Lactantius: sed de his nos suo loco (Tom. I Apparat., lib. III, disser. 1, cap. 9, art. 2, pag, 757; Philip., lib. de vict. Offer., pag. 853; Tacit., lib. XIV Annal, circ. med.; Plin., lib. XXX Natur. Hist., cap. 1, pag. 728; Sueton. Vita. Claud., § 25; Porphyr., lib. XII de Abstinent. animal., pag. 223; Euseb. Orat. de Laud. Constant., pag. 646; Cyril. Alex., lib. IV contr. Julian., pag. 128; Dissert. in Lactant., cap. 34, art. 1, et in Tertull. cap. 20, art. 2 et seqq.) .
 
 ### ARTICULUS IV. De aliis sceleribus ex illo fero mactandorum hominum more profectis, nimirum Catilinae humano sanguine conjuratione, sacris Bellonae hominum cruore imbutis quaesita illius haustu morbo comitiali medicina, ac belluis eo saginatis ab hominibus in arena devoratis.
 
 
-[0496D] {#pl.3.0496d}
+[496D] {#pl.3.496d}
 ARTICULUS IV. De aliis sceleribus ex illo fero mactandorum hominum more profectis, nimirum Catilinae humano sanguine conjuratione, sacris Bellonae hominum cruore imbutis quaesita illius haustu morbo comitiali medicina, ac belluis eo saginatis ab hominibus in arena devoratis.
 
 
-[0497A] {#pl.3.0497a}
+[497A] {#pl.3.497a}
 Suspicatur Minucius ex hactenus explicato hominum fictitiis diis sacrificandorum more, tamquam corruptissimo fonte, scaturivisse horrenda tria facinora: sceleratam videlicet Catilinae foedere humani sanguinis conjurationem; sacra Bellonae haustu humani cruoris imbuta; eodemque hominum sanguine quaesitam comitiali morbo medicinam. Visne cum loquentem audire? « Ipsum, inquit, credo docuisse sanguinis foedere conjurare Catilinam et Bellonam sacrum suum haustu humani erroris imbuere et Comitialem morbum homines sanguine, id est morbo graviore sanare. » Jam vero audisti citata a nobis Tertulliani verba, quibus eadem antea scriptis tradiderat.
 
 
-[0497B] {#pl.3.0497b}
+[497B] {#pl.3.497b}
 Non eodem tamen omnes modo narrant factam a Catilina conjurationem. De illa enimvero Sallustius haec posteris mandavit: « Fuere ea tempestate, qui dicerent Catilinam oratione habita, cum ad jusjurandum populares sceleris sui adigeret, humani cruoris sanguinem vino permixtum in patera circumtulisse. Inde cum post execrationem omnes degustassent, sicut in solemnibus sacris fieri consuevit, dicitur aperuisse consilium suum » (Sallust. de Conjur. Catilin. cap. 8) . Narrat itaque hanc non omnium, sed quorumdam dumtaxat fuisse opinionem, de qua nihil ipse certo pronuntiat. Florus vero rem ita se habuisse haud dubitanter affirmavit (Florus lib. IV de Gestis Rom., cap. 1) .
 
 
-[0497C] {#pl.3.0497c}
+[497C] {#pl.3.497c}
 At Dio Cassius illud aliter factum esse his testificatur verbis: οἷς ἀθεμίτων ὁρκωμοσίων ἀνάγκην προσήγαγε, παῖδα γάρ τινα καταθύσας, καὶ ἐπὶ τῶν σπλάγχνων αὐτοῦ τὰ ὅρκια ποιήσας, ἔπειτα ἐσπλάγχνευσεν αὐτὰ μετὰ τῶν ἄλλων. « Hos ut se nefando jurejurando adstringerent, adegit. Puerum enim quemdam mactavit, juramentoque inito super ejus visceribus, ea deinde ipse cum aliis comedit » (Dio Cass., lib. XXXVII Hist. Rom., pag. 48 et seqq.) . Plutarchus autem tradidit eos mactati hominis gustasse carnes (Plutarch. in Vit. Cic., pag. 866) . At minoris forsitan ponderis quibusdam haud dubie videbitur horum posteriorum, utpote Graecorum, quam priorum auctoritas. Non immerito igitur jure his latinis scriptoribus auctor noster Tertulllanusque suffragantur (Tertull., Apolog., cap. 9, pag. 10) .
 
 
-[0497D] {#pl.3.0497d}
+[497D] {#pl.3.497d}
 De Bellonae autem sacris, ac festis, in illius honorem celebrari solitis, haec sunt Lactantii verba, quibus sanguinolentum hominum sacrificium describit: « Sacra alia virtutis, quam eamdem Bellonam vocant, in quibus ipsi sacerdotes non alieno, sed suo cruore sacrificant. Sectis namque humeris, et utraque manu gladios exserentes, currunt, efferuntur, insaniunt » (Lactant., lib. I, cap. 21, pag. 116) . Lampridius autem de Commodo Imperatore: « Bellonae, » inquit, « servientes vere exsecare brachium praecepit studio crudelitatis » (Lamprid. in Commod., pag. 49) . Quapropter Lucanus canebat: . . . . Quos sectis Bellona lacertis Sacra movet. (Lucan., l. I Pharsal., post med.) Rursum vero alio in libro: . . . . . Quacumque vagatur Sanguineum veluti quatiens Bellona flagellum. (Idem, l. VII, post medi.) Videsis in haec Lucani carmina Montfortii, et in Lampridium Casauboni observationes, ac Caecilii scholia, in illa Juvenalis carmina: . . . . Ecce furentis Bellonae, Matrisque deum chorus intrat. (Juvenal., Satyr. VI, circa med.) Animadvertisti sane a quibusdam traditum in his mysteriis sectos humeros, ab aliis lacertos, ab aliis brachium. Eas autem omnes corporis partes Seneca semel simulque his memorat verbis: « Cum aliquis secandi lacertos suos artifex, brachia atque humeros suspensa manu cruentat » (Senec. lib. de Vita. beat., cap. 27) . At eum ibi ad Bellonae sacra alludere quis non videat?
 
 
-[0498B] {#pl.3.0498b}
+[498B] {#pl.3.498b}
 Cur ergo Tertullianus, inquiet aliquis, solius femoris proscissi mentionem fecit? « Hodie istic, » ait, « Bellonae sacratos (mss. sacratus) sanguis de femore proscisso in palmulam exceptus, esui datus signat » (Tertull. Apolog., cap. 9, pag. 10) . Quidni illi solum femur, quemadmodum aliis solos humeros vel lacertos memorare fas fuit? Non enim ille, neque alii membra omnia, quae in Bellonae sacris secabantur, dinumeranda esse arbitrati sunt. Sed de his mysteriis et illo Tertulliani loco infra adhuc aliquid dicendum (Infr., cap. 20, art. 3) .
 
 
-[0498C] {#pl.3.0498c}
+[498C] {#pl.3.498c}
 At observes velim Minucium nostrum non dixisse quidem in his sacris elicitum ex mystarum membris sanguinem, sed haec sacra haustu humani cruoris imbuta. At sane hoc secundum ab illo dumtaxat denotatur, quia gravius erat, nec mystae sanguinem humanum bibebant, nisi prius ex eorum membris eductus fuisset. Tertullianum vero mox audisti, qui sanguinis tunc et eliciti et epoti mentionem fecisse videtur. Sed de illo postea agemus (Dissert. in Tertullian., cap. 20, art. 4) .
 
 
-[0498D] {#pl.3.0498d}
+[498D] {#pl.3.498d}
 Demum auctor noster eos jure corripit, qui comitiali morbo laborantes, gladiatorum, in arena vulneratorum, sanguinem, quo sanari posse opinabantur, avide bibebant. Nam Plinius ipse, tametsi ethnicus, in illos non minus acriter invehitur: « Sanguinem gladiatorum, » inquit, « bibunt, ut viventibus poculis comitiales morbi, quod spectare facientes in eadem arena feras quoque horror est. At Hercule illi ex homine ipso sorbere efficacissimum putant calidum spirantemque, et una ipsam animam ex osculo vulnerum, cum plagis ne ferarum quidem admoveri ora fas sit humana . . . Quasi vero sanitas videri possit, feram ex homine fieri, morboque dignum in ipsa medicina, egregia hercule frustratione, si non prosit. Adspici humana exta nefas habetur, quid mandi? Quis ista invenit ostenta? Tecum enim res erit, eversor juris humani monstrorumque artifex, qui primus ea condidisti, credo, ne vita tui oblivisceretur. Quis invenit singula membra humana mandere? Qua conjectura inductus? Quam potest medicina ista originem habuisse? Quis veneficia innocentiora effecit, quam remedia? Esto barbari externique ritus invenerint, etiamne Graeci suas fecere has artes? » (Plin., lib. XXVIII Hist. Natur., cap. 1, pag. 54.) Celsum praeterea adire poteris, ac jam citatum a nobis Tertullianum, et alios (Cels. lib. III, cap. 23, de comit. Morb.; Tertullian. Apologet., cap. 9 pag. 10) .
 
 
-[0499A] {#pl.3.0499a}
+[499A] {#pl.3.499a}
 Denique feras cruore, visceribus, membrisque saginatas hominum, ab hominibus aliis, in circo cum eis dimicantibus, fuisse devoratas discere quivis facile poterit ex Apuleio, jamque citato Tertulliano, quemadmodum in sequenti de ejus libris dissertatione ostendemus (Apulei. lib. IV Metamorph. ante med., pag. 58, et seqq.; Dissertat. in Tertullian., cap. 20, art. 4 et 5) .
 
 ### CAPUT X. DE TERTIO CRIMINE, SCILICET INFAMI POST EPULAS STUPRO, ADULTERIO, ET INCESTU, CUJUS CHRISTIANI REI DICEBANTUR.
 
 
-[0499B] {#pl.3.0499b}
+[499B] {#pl.3.499b}
 CAPUT X. DE TERTIO CRIMINE, SCILICET INFAMI POST EPULAS STUPRO, ADULTERIO, ET INCESTU, CUJUS CHRISTIANI REI DICEBANTUR.
 
 ### ARTICULUS PRIMUS. Quantum Christiani ab hoc scelere abhorrerent, quam castum fuerit eorum conjugium, quamque multi perpetua in virginitate perseverarint.
 ARTICULUS PRIMUS. Quantum Christiani ab hoc scelere abhorrerent, quam castum fuerit eorum conjugium, quamque multi perpetua in virginitate perseverarint.
 
 
-[0499C] {#pl.3.0499c}
+[499C] {#pl.3.499c}
 Ethnici per alteram calumniam, priore non minus impudentem, Christianos petebant, illos infamis post epulas et convivium stupri, adulterii et incestus accusantes. Caecilius vero illam animo nec magis aequo, nec minus acri, quam superiorem adhibuit. Quamquam enim fictum plane ac commentitium fuerit hoc crimen, duplici tamen argumento illud probare nititur. Et primum quidem duxit ex Frontonis testimonio et auctoritate; alterum ex eo, quod « honesta, » sicut ille aiebat, « semper publico gaudeant: » contra autem Christiani magno semper studio mysteria sua occultarent.
 At Octavius totam hanc et calumniam, et argumentationem duplici etiam responsione obterit et contundit. Audacter enim palamque contestatur solitis daemonum mendaciis confictum fuisse hoc Christianorum scelus, et a nemine umquam probatum. Secundo ipsosmet Gentiles hujus ipsius detestandi flagitii, Christianis perperam objecti, reapse convincit.
 
 
-[0499D] {#pl.3.0499d}
+[499D] {#pl.3.499d}
 Asseveranter itaque pronuntiat: « Grandem esse fabulam quum adversum nos daemonum coitio dupliplicem ob rationem mentita est: primo ut gloriam pudicitiae deformis infamiae aversione macularet. » Sed plures corruptum nomen aversione, atque alii legendum suspicantur aspersione, alii accessione. Quis autem inconsulto altero emendatiori codice, certi aliquid statuere audeat? Quid enim si Minucius nomen illud aversione, seu adversione acceperit eo sensu quo a solis Jurisconsultis usurpatur pro repulsione in alterum, aut re non bene perspecta nec explorata? Causidici autem Minucii nostri hic sensus erit: Daemones hanc excogitavere fabulam, ut, deformi infamia in Christianos rejecta, aut, ab ethnicis nec perspecta nec examinata, gloriam christianae pudicitiae macularent. Utrum vero scopum attigerimus, aliorum esto judicium. Posterior porro auctoris nostri ratio, qua prior confirmari videtur, haec est: Ut ante exploratam veritatem homines a nobis atque a suspicienda religione christiana terrore infandae opinionis daemones averterent. »
 
 
-[0500A] {#pl.3.0500a}
+[500A] {#pl.3.500a}
 Interpositam deinde Frontonis auctoritatem Octavius facillime infirmat: « Tuus, » siquidem, quemadmodum ille prosequitur, « Fronto, non ut affirmator, testimonium fecit, sed convicium, ut orator aspersit. » Quis autem non videt hoc nomine, tuus, perspicue declarari Frontonem de quo supra diximus, oratorem fuisse ethnicum, cujus proinde testimonium contra Christianos nullius momenti esse poterat?
 
 
-[0500B] {#pl.3.0500b}
+[500B] {#pl.3.500b}
 Verum, ut id clarius pateat, Octavius impudentem illam Gentilium calumniam, singularemque innocentiam Christianorum patefacit ex sobriis illorum conviviis, summaque potissimum castitate, quam ille tam vere quam simpliciter hunc exponit in modum: « Nos pudorem, non facie, sed mente praestamus. Unius matrimonii vinculo libenter inhaeremus; cupiditatem procreandi aut unam scimus, aut nullam. » Minucii itaque tempore ea erat, semperque, ex Christi praecepto, esse debuit conjugum christianorum castimonia. At, majoris perfectionis studio, plures nullo umquam matrimonii vinculo colligati, in perpetua virginitate permanebant. Verum praestat rursus auctorem nostrum de illa loquentem audire: « Plerique inviolati, » ait, « corporis virginitate perpetua fruuntur, potius quam gloriantur. Tantum itaque abest incesti cupido, ut nonnullis rubori sit etiam pudica conjunctio. » Ibi vero his verbis, « Fruuntur potius, quam gloriantur, » ethnicos obiter perstringit, apud quos Vestales, et Matris deum sacerdotes de virginitate sua magis gloriabantur, quam revera fruerentur. Sed de his infra.
 
 
-[0500D] {#pl.3.0500d}
+[500D] {#pl.3.500d}
 Tertullianus etiam ad eamdem falsissimam ethnicorum criminationem similiter respondet: « Nos ab isto eventu diligentissima et fidelissima castitas sepsit; quantumque ab stupris et ab omni post matrimonium excessu, tantum et ab incesti casu tuti sumus. Quidam multo securiores totam vim hujus erroris virgine continentia depellunt, senes pueri (Tert. Apologet., cap. 9, pag. 10) . » Senes pueros ibi vocat qui ad senectutis usque tempus, puerilem virginitatem servaverunt. Antea vero Justinus martyr illud his verbis declaraverat: Καὶ πολλοί τινες καὶ πολλαὶ ἑξηκοντοῦται, καὶ ἑβδομηκοντοῦται, οἳ ἐκ παιδίων ἐμαθητεύθησαν τῶ Χριστῶ, ἄφθοροι διαμένουσι· καὶ εὔχομαι κατὰ πᾶν γένος ἀνθρώπων τοιούτους δεῖξαι. « Permulti profecto sexus utriusque et sexaginta et septuaginta annos nati, qui a pueris disciplinam Christi sunt assectati, incorrupti et caelibes perseverant. Et glorior me per omne genus hominum tales commonstrare posse » (Justin. martyr. Apolog. 1, pag. 62) . De his porro non solum virginibus, sed conjugibus etiam christianis eadem ille postea, atque Tertullianus nosterque Minucius, tradidit Christianos vel liberorum dumtaxat creandorum atque educandorum gratia conjunctos connubio, vel, eo recusato, in continentiae perpetuae mansisse statu. Pari quoque modo eademque publica testificatione Athenagoras iniquam gentilium accusationem propulsat: Γυναῖκα μὲν ἕκαστος ἡμῶν, ἣν ἢγάγετο κατὰ τοὺς ὑφ ἡμῶν τεθειμένους νόμους, νομίζων, καὶ ταύτην μέχρι τοῦ παιδοποιήσασθαι. ὡς γὰρ ὁ γεουργὸς καταβάλλων εἰς γῆν τὰ σπέρματα, ἄμητον περιμένει οὐκ ἐπισπείρων· καὶ ἡμῖν μέτρον ἐπιθυμίας ἡ παιδοποιΐα. εὕροις δὲ ἂν πολλοὺς τῶν παρ ἡμῖν καὶ ἄνδρας, καὶ γυναῖκας, καταγηράσκοντας ἀγάμους, ἔλπιδι τοῦ μᾶλλον συνέσεσθαι τῶ Θεῶ: « Itaque uxorem, quam secundum approbatas nobis leges sibi quisque duxerit, reputat non in alium quam in procreandae sobolis finem. Quemadmodum enim agricola, postquam semina terrae mandavit, messis tempus exspectat nec alia superinjicit, sic nobis etiam concupiscentiae modus liberorum procreatione definitur. Invenias autem multos ex nostris in utroque sexu qu in caelibatu consenescant, quod in hoc statu Deo conjunctiores se futuros cognoscant » (Athenag. Legat. pro Christian., pag. 36 et seq) .
 
 
-[0501C] {#pl.3.0501c}
+[501C] {#pl.3.501c}
 Denique, ut alios omittamus, Origenes certe, frivolas Celsi cavillationes confutando, palam utique facit viros ac mulieres, post datum christianae religioni nomen, tanto fuisse castiores, quanto antea impuri impudicique fuerant: ἐξ οὗ δὲ παρειλήφασι τὸν λόγον, τινὰ τρόπον γεγόνασιν ἐπιεικέστεροι, καὶ σεμνότεροι, καὶ εὐσταθέστεροι, ὥς τινας αὐτῶν διὰ τὸν ἔρωτα ὑπερβαλλούσης καθαρότητος, καὶ διὰ τὸ καθαρώτερον θρησκεύειν τὸ θεῖον, μηδὲ τῶν συγκεχωρημένων ὑπὸ τοῦ νόμου ἅπτεσθαι ἀφροδισίων: « Ex quo autem tempore verbum receperunt, tanto aequiores sunt redditi, graviores, constantiores; adeo ut quidam ex ipsis, amore eximiae puritatis et quo castiores ad Dei cultum accederent, ne concessa quidem et legitima utantur Venere » (Orig., lib. I, cont. Cels., pag. 21) . Alio autem in libro, postquam ostendit gentiles philosophos sese in quolibet impuritatis, lasciviae et turpitudinis luto volutasse, haec de Christianis subjungit: Οἱ δὲ ὑπ αὐτῶν ἐπὶ ἰδιωτία ἐξουθενούμενοι, καὶ μωροὶ, καὶ ἀνδράποδα εἶναι λεγόμενοι, κἂν μόνον πιστεύωσιν ἑαυτοὺς τῶ Θεῶ, παραδεξάμενοι τὴν τοῦ Ἰησοῦ διδασκαλίαν, τοσοῦτον ἀποδέουσιν ἀσελγείας, καὶ ἀκαθαρσίας, καὶ πάσης τῆς ἐν συνουσίαις ἀσχημοσύνης, ὡς καὶ τρόπον τελείων ἱερέων πᾶσαν συνουσίαν ἀποστραφέντων, πολλοὺς αὐτῶν παντελῶς καθαρεύειν, οὐ μόνον ἀπὸ πάσης μίξεως . . . . ἐν δὲ Χριστιανοῖς, οὐ διὰ τὰς παρὰ ἀνθρώποις τιμὰς, οὐ διὰ μισθοὺς καὶ ἀργύρια, οὐδὲ διὰ δοξάριον, ἀσκοῦσι τὴν παντελῆ παρθενίαν, καὶ ὡς ἐδοκίμασαν τὸν Θεὸν ἔχειν ἐν ἐπιγνώσει, τηροῦνται ὑπὸ τοῦ Θεοῦ ἐν δοκίμω νῶ, καὶ τῶ ποιεῖν τὰ καθήκοντα, πληρούμενοι πάσης δικαιοσύνης, καὶ ἀγαθότητος: « Caeterum, homines idiotae, ab eis pro nihilo habiti, ac stulti et illiberales, si modo committant se in fidem Dei et doctrinam Jesu recipiant, tantum absunt ab omni lascivia. spurcitia, turpitudine libidinum, ut in morem perfectorum sacerdotum, ab omni coitu abhorrentium, multi eorum in totum caste pureque vivant, alieni a congressu mulierum etiam legitimo . . . . Apud Christianos, non propter humanos honores, non propter mercedes pecuniarias, non propter gloriolas viget virginitatis studium; et quamprimum approbaverunt Deum habere in notitia, conservantur a Deo in hac mente laudabili et pietatis officiis, pleni omni bonitate ac justitia » (Idem, lib. VII, p. 364, et seqq.) . Ibi Christianos in castitate aut perpetua virginitate viventes, opponit Atheniensium pontifici, qui ad solemnes caerimonias caste obeundas cicuta utebatur, ac quibusdam ethnicis, sed paucissimis, virginibus, quae, religionis atque honoris aut mercedis gratia, sicut ille pontifex, in virginitate videbantur permanere. Nos autem in aliis dissertationibus disputavimus (Tom. I Apparat. lib. III, Dissert. I, cap. 5, art. 3, pag. 708; Ibid., Dissert. II, cap. 10, art. 4, pag. 1021) de servata a plurimis Christianis per totum vitae suae curriculum continentia ac virginitate, et apud caeteros omnes castissimo matrimonii usu. At de utraque illa Christianorum virtute infra adhuc aliquid dicendum erit (Dissert. in Lactant., cap. 27, art. 5 et 6) .
 
 
-[0502B] {#pl.3.0502b}
+[502B] {#pl.3.502b}
 Porro autem, cum dixit auctor noster, « unius matrimonii vinculo libenter inhaeremus, » ne in tuum, quaeso, animum inducas, secundum matrimonium ab eo improbari: nam ideo addidit libenter, ut eo significaret posse quidem christianum hominem secundam ducere uxorem, sed id ex indulgentia illi ab Apostolo concedi. Vide, si lubeat, quae eam in rem alibi animadvertimus (Tom. I Apparat. loc. cit., p. 2015 et seqq.) .
 
 ### ARTICULUS II. Quomodo Minucius Caecilii argumentum contra ethnicos retorqueat, ac eos cum matribus et sororibus connubium inire, atque illorum deos stupro, adulterio et incestu coinquinatos ex ipsorum memoriis demonstret.
 
 
-[0502C] {#pl.3.0502c}
+[502C] {#pl.3.502c}
 ARTICULUS II. Quomodo Minucius Caecilii argumentum contra ethnicos retorqueat, ac eos cum matribus et sororibus connubium inire, atque illorum deos stupro, adulterio et incestu coinquinatos ex ipsorum memoriis demonstret.
 Satis Minucio nostro non fuit calumniam repulisse ethnicorum ac Christianorum patefecisse innocentiam: pergit enim ac validissimis rationum momentis demonstrat ipsosmet Gentiles stupri, adulterii et incestus, de quo Christianos invidiose criminabantur, vere esse conscios. Jus siquidem « est apud Persas, » quemadmodum ille ait, « misceri cum matribus; Aegyptiis et Atheniensibus cum sororibus legitima connubia. » De Persis autem, praeter Tertullianum (Apologet., cap. 9, pag. 11) , Tatianus scribit Graecis abominandum videri filios cum matribus suis conjungi, sed illud apud magos Persarum esse in primis laudabile (Tatian. Orat. contr. Graec., pag. 164) . Origenes vero asseverat multas esse leges quibus Persae non arcentur, « nec matres a filiorum, nec patres a filiarum connubio: » Μὴ κωλύοντες γαμεῖσθαι τοῖς παισὶ μητέρας, μηδὲ ὑπὸ τῶν πατέρων τὰς ἑαυτῶν θυγαθέρας (Orig. lib. V, contr. Cels., pag. 248) . Quantum porro id quod aliis hominibus plane exsecrandum videtur, laudabile probatumque Persis fuerit, disces ex his Philonis Judaei verbis: Μητέρας οἱ ἐν τέλει Περσῶν τὰς αὐτῶν ἄγονται, καὶ τοὺς φύντας ἐκ τούτων εὐγενεστάτους νομίζουσιν, καὶ βασιλείας τῆς μεγίστης, ὡς λόγος, ἀξίους: « Honoratiores Persae cum matribus contrahunt matrimonia, et natos inde arbitrantur nobilissimos, regioque, ut ferunt, dignantur solio » (Philo. lib. de special. Leg., pag. 778) .
 
 
-[0503A] {#pl.3.0503a}
+[503A] {#pl.3.503a}
 Ad haec vero nobis post Eusebium (Euseb. lib. I, Praepar. Evang., cap. 4, pag. 11) testis est Theodoretus, hanc impiissimam legem a Zarada latam esse, quae, post receptam ab iisdem Persis christianam fidem, protinus abrogata est: Κατὰ τοὺς Ζαράδου πάλαι Πέρσαι πολιτευόμενοι νόμους, καὶ μητράσι, καὶ ἀδελφαῖς, καὶ θυγαθράσι μιγνύμενοι, καὶ νόμον ἔννομον τὸν παρανομίαν νομίζοντες, ἐπειδὴ τῆς τῶν ἀλιέων νομοθεσίας ὑπήκουσαν, τοὺς μὲν Ζαράδου νόμους ὡς ἐπάτησαν παρανομίαν, τὴν δὲ εὐαγγελικὴν σωφροσύνην ἢγάπησαν: « Persae, » inquit ille, « qui ex Zaradae olim legibus viventes, et matribus et sororibus et filiabus quoque suis miscebantur, et rem injustissimam justae legis loco habebant, postquam piscatorum leges audierunt, Zaradae leges ut nefarias proculcarunt, et evangelicam continentiam amplexi sunt » (Theodoret., tom. IV, serm. IX de Legib., pag. 614) . Jam vero de hac nefanda Persarum lege et consuetudine disseruimus (Tom. I Apparat. lib. III, dissert. II, cap. 24. art. 1, pag. 1239 et seqq) .
 
 
-[0503C] {#pl.3.0503c}
+[503C] {#pl.3.503c}
 Ad Aegyptios Atheniensesque si veniamus, Philo Judaeus utrorumque conjugium pessimum esse pronuntiat: « Praecipitur ne sororem quidem esse ducendam; honestum sane praeceptum et aptum continentiae, quamvis Atheniensibus Ὁ μὲν Σόλων ὁμοπατρίους ἐφιεὶς ἄγεσθαι, τὰς ὁμομητρίους ἐκώλυσεν· ὁ δὲ Λακεδαιμονίων νομοθέτης ἔμπαλιν, τὸν ἐπὶ ταῖς ὁμογαστρίοις γάμον ἐπιτρέψας, τὸν πρὸς τὰς ὁμοπατρίους ἀπεῖπεν· ὁ δὲ τῶν Αἰγυπτίων χλευάζων τὴν ἑκατέρων εὐλάβειαν, ὡς ἡμίεργα διαταττομένων, εὐφόρησεν εἰς ἀσέλγειαν ἐπιδαψιλευόμενος δυσθεράπευτον κακὸν σώμασι καὶ ψυχαῖς, ἀκρασίαν, καὶ παρασχὢν ἄδειαν ἁπάσας ἀδελφὰς ἄγεσθαι, τάς τε ἰδίας τοῦ ἑτέρου τῶν γονέων τοῦδε ἢ τοῦδε, καὶ τὰς ἐξ ἀμφοῖν, καὶ τὰς οὐ νεωτέρας μόνον, ἀλλὰ καὶ πρεσβυτέρας, καὶ ἰσηλίκας, καὶ δίδυμοι γὰρ πολλάκις ἐγεννήθησαν, οὓς ἡ μὲν φύσις ἅμα τῆ γενέσει διήρτησε, καὶ διέζευξεν. ἡ δὲ ἀκολασία καὶ φιληδονία εἰς κοινωνίαν ἐκάλεσεν ἀκοινώνητον, καὶ ἁρμονίαν ἀνάρμοστον. « Solon hoc observat in uterinis tantum germanis, eodem patre prognatis relinquit liberum. Contra Lacedaemoniorum legislator uterinis non interdicit connubio, sed solis eodem patre genitis. At Aegyptius, ridens utriusque simplicitatem et semiperfecta placita, laxavit libidinem, et auxit in corporibus animisque insanabile malum intemperantiae, permissa licentia ducendi sorores, sive per alterutrum parentem sive per utrumque cognatas, majores pariter et minores, aequalesve, ne gemellis quidem exceptis, quas natura ipso natali sejunctis; intemperantia vero societate copulavit insociabili, et male comparata junctura » (Philo, loc. cit. p. 779 et seqq.) .
 
 
-[0504A] {#pl.3.0504a}
+[504A] {#pl.3.504a}
 Diodorus vero Siculus prius dixerat Aegyptiis permissum legibus sororum cum fratribus conjugium, quandoquidem hoc Isidi feliciter cesserat: γαμεῖν ἀδελφὰς διὰ τὸ γεγονὸς ἐν τούτοις τῆς Ἴσιδος ἐπίτεγμα (Diodor. Sicul., lib. I Biblioth., pag. 16) .
 Ejusdem iniquissimae legis meminit Pausanias, ubi de Ptolemaeo sermonem sic habet: Οὗτος ὁ Πτολεμαῖος Ἀρσινόης ἀδελφῆς ἀμφοτέρωθεν ἐρασθεὶς, ἔγημε αὐτὴν, Μακέδοσιν οὐδαμῶς ποίων νομιζόμενα, Αἰγυπτίοις μέντοι, ὧν ἦρχε: « Ptolemaeus Arsinoes, germanae sororis amore ductus, eam sibi matrimonio adjunxit, atque id sane, non ex Macedonum. sed Aegyptiorum, quibus imperabat, lege fecit » (Pausan., lib. I, pag. 6) . Aemilius quoque Probus, sive auctor libelli de Viris illustribus, ad Atticum, eadem de Cimonis apud Athenienses cum Elpenia sorore sua conjugio narrasse legitur. Plutarchus tamen eam ab illo ductam fuisse dicit quia parem generis sui dignitate sponsam non invenerat (Plutarch., tom. I, in Vit. Cimon., pag. 481) . Athenaeus vero id contra leges factum esse asserit (Athenae., lib. XIII, Deipnos. pag. 589) . At satis hactenus a nobis probatum putamus, quod auctor noster de his cum Atheniensium tum Aegyptiorum scelestis nefariisque conjugiis tradidit.
 
 
-[0504B] {#pl.3.0504b}
+[504B] {#pl.3.504b}
 Instat tamen ille acrius, et sic adversus Caecilium ethnicosque disputat: « Memoriae et tragoediae vestrae incestis gloriantur, quas vos libenter et legitis et auditis. Sic et deos colitis incestos. » Memoriarum autem nomine supra usus fuerat: « Specta de libris memorias. » Et hoc quidem verbum ab A. Gellio saepius usurpatum est. Alicubi enim: « In libris, » inquit, « memoriarum scriptum est » (A. Gell. lib. V Noc. Attic., cap. 5) . Alibi vero simplicius: « In veteribus memoriis scriptum legimus » (Lib. IV, cap. 6) . Memoriae itaque idem sonant ac scripta, commentaria et ea quae litteris ad rerum memoriam mandata fuerant. Quo etiam sensu Tertullianus dixit: « Inter caetera memoriarum » (Tertull. Apolog., cap. 18) ; et paulo post, « canas memoriarum » (cap. 19, pag. 19) . Alibi vero: « Secundum memorias populus Judaeorum, id est antiquior, derelicto Deo, idolis servivit » (Lib. advers. Judaeos, cap. I, pag. 205) . Caecilio igitur recte Octavius exprobrat lectas auditasque lubenti animo a gentilibus Memorias, hoc est scripta et libros seu historiarum seu poetarum quibus scripto, ac tragoedias queis voce et gestu, incestus deorum suorum repraesentabantur. Nemo enim est qui nesciat in comoediis tragoediisque poetarum tam Graecorum quam Latinorum, et aliorum ethnicorum historiis, stupra, adulteria atque incestus deorum non minus frequenter quam impudenter decantari. Vide autem, si vacat et lubet, quid de hisce comoediis ac tragoediis dixerint Lactantius (Lactant. lib. VI, Institut., cap 20, pag. 19; et in Epitom. c. 63) , Cyprianus (Cyprian. Epist. ad Donat., pag. 5) , Augustinus (Augustin. lib. II de Civit. cap. 8 et seqq.) et alii. Sed. nos plura de illis in hac et sequentibus dissertationibus nostris.
 
 
-[0505A] {#pl.3.0505a}
+[505A] {#pl.3.505a}
 Alio tandem modo Octavius ethnicos incesti idcirco arguit quod liberi recens nati, uti jam dixerat et a nobis prius observatum est (Cap. supr. art. 3) , saepe saepius a parentibus suis exponerentur. Haud raro enim accidebat ut nequissimi libidinosissimique illi parentes, cum filiis natu grandioribus aut filiabus ad servitutem redactis vel meretriciam vitam agentibus, nefario incestu, aut nescientes aut se nescire dissimulantes, polluerentur. Quapropter Clemens Alexandrinus: Παιδὶ πορνεύσαντι, καὶ μαχλώσαις θυγαθράσιν ἀγνοήσαντες πολλάκις μίγνυνται πατέρες, οὐ μεμνημένοι τῶν ἐκτιθέντων παιδίων, καὶ ἄνδρας δείκνυσι τοὺς γεγενηκότας ἀκρασίας ἐξουσία· ταῦτα οἱ σοφοὶ τῶν νόμων ἐπιτρέπουσι: « Cum meritorio, inquit, filio et meretricibus filiabus saepe patres coeunt. Expositorum filiorum immemores, et viros fieri eos qui genuerunt efficit nimia libidinis licentia. Haec sapientes leges permittunt » (Clem. Alex. lib. III Paedag., cap. 3, pag. 226) . Ita ille Gentiles et immanem illorum in exponendis filiis feritatem ac crudelitatem acri irrisione insectatur. Nec immerito quidem incestus inde frequenter fieri conqueritur. Verumtamen Minucii nostri contra illos argumentum expressius fusiusque Tertullianus (Tertullian. Apologet. cap. 9) . Lactantiusque (Lactant. lib. VI, cap. 20, pag, 618 et seqq.) prosequuntur; ad quos te, ne longiores simus, mittendum duximus, donec novam de illorum libris instituamus disputationem.
 
 ### CAPUT XI. DE ABSURDO CULTU QUEM ASININO CAPITI ET SACERDOTIS VIRILIBUS CHRISTIANOS EXHIBUISSE CAECILIUS FALSISSISSIME OBJICIT.
 
 
-[0505C] {#pl.3.0505c}
+[505C] {#pl.3.505c}
 CAPUT XI. DE ABSURDO CULTU QUEM ASININO CAPITI ET SACERDOTIS VIRILIBUS CHRISTIANOS EXHIBUISSE CAECILIUS FALSISSISSIME OBJICIT.
 
 ### ARTICULUS PRIMUS. Quam falsa sit haec accusatio, et utrum Judaei vel Gnostici occasionem illi dederint, ac primi omnium caput asini revera adoraverint.
@@ -1787,414 +1786,414 @@ ARTICULUS PRIMUS. Quam falsa sit haec accusatio, et utrum Judaei vel Gnostici oc
 Aliud ethnici tam absurde confictum quam impium crimen Christianis inferebant, quod Caecilius his verbis Octavio objectat: « Audio eos turpissimae pecudis caput asini consecratum nescio qua persuasione venerari. » Tertullianus vero hanc ridiculam accusationem clarius explicat, illiusque occasionem et causam his patefecit verbis: « Somniastis, » ita ille Gentiles alloquitur, « caput asininum esse deum nostrum. Hanc Cornelius Tacitus suspicionem hujusmodi inseruit. Is enim in quinta Historiarum suarum, bellum Judaicum exorsus ab origine gentis, etiam de ipsa tam origine quam de nomine et religione gentis, quae voluit argumentatus, Judaeos refert Aegypto expeditos sive, ut putavit, extorres, vastis Arabiae in locis, aquarum egentissimis, cum siti macerarentur, onagris, qui forte de pastu potum petituri aestimabantur, indicibus fontis usos, ob eam gratiam consimilis bestiae superficiem consecrasse. Atque ita inde praesumptum opinor nos quoque, ut Judaicae religionis propinquos, eidem simulacro initiari » (Tertul. Apologet. cap. 16, pag. 17) . Et hoc quidem ille alio in libro repetit (Idem, lib. I ad Nation., cap. 11, pag. 57 et seqq.) . Quam merito autem Tertullianus absurdam hancce calumniam in Cornelium Tacitum refundendam esse dixerit, ex his ejusdem Taciti in citato quinto Historiarum libro verbis conjice: « Sed nihil aeque Judaeos, quam inopia aquae fatigabant. Jamque, haud procul exitio, totis campis procubuerant, cum grex asinorum agrestium e pastu in rupem nemore opacam concessit. Secutus Moyses, conjectura herbidi soli, largas aquarum venas aperit . . . Effigiem animalis, quo monstrante errorem sitimque depulerant, penetrali sacravere, caeso ariete, velut in contumeliam Hammonis » (Corn. Tac. lib. V Hist. init.) . Quamvis autem Tertullianus Tacitum « mendaciorum loquacissimum » hac saltem in re haud immerito appellet, falsae tamen illius opinioni subscripsit Plutarchus, ubi de iisdem Judaeis sic loquitur: « Nunc tam interficere quam edere suem eis est religio. Et fortassis hoc rationi consentit, Ὡς τὸν ὄνον δὲ ἀναφήναντα πηγὴν αὐτοῖς ὕδατος τιμῶσι. Sicut asino suus apud eos est honor, qui fontem aquae eis monstravit, ita suem eos revereri, ut sationis et arationis magistrum » (Plutarch. tom. II, lib. IV, Sympos., pag. 670) .
 
 
-[0506B] {#pl.3.0506b}
+[506B] {#pl.3.506b}
 Quid vero quod et Democritus historicus, narrante Suida, haec de Judaeis memoriae prodidit: Χρυσῆν ὄνου κεφαλὴν προσεκύνουν κατὰ τριετίαν ξένον ἀγρεύοντες προσέφερον, καὶ κατὰ λεπτὸν τὰς σάρκας δίεξαινον, καὶ οὕτως ἀνήρουν: « Asini caput adorabant, et tertio quoque anno hospitem capiebant et offerebant, et minutatim carnes dissecabant, et sic interficiebant » (Suidas ad v.Ἰούδας ). Inde fortasse factum est ut in hujus absurdi cultus, tametsi plane fictitii, irrisionem, Zeno quidem Alexandrinus, primum Judaeus, ut idem Suidas refert (Idem, v. Ζήνων), misso religionis suae nuntio, asinum album per eorum synagogam die sabbati traduxerit.
 
 
-[0506C] {#pl.3.0506c}
+[506C] {#pl.3.506c}
 Verum Josephus, Appioni eamdem calumniam objicienti ubi respondet, illius falsitatem variis rationibus demonstrat. Proferenda autem sunt ejus verba, quae etiamsi in graeco exemplari desint, in editis nihilominus sic latine habentur: « In sacrario Appion praesumpsit edicere asini caput collocasse Judaeos, et id colere ac dignum facere tanta religione. Et hoc affirmat fuisse depalatum dum Antiochus Epiphanes et exspoliasset templum et illud caput invenisset ex auro compositum, multis pecuniis dignum. Ad hoc igitur primum quidem respondeo quoniam Aegyptius, vel si aliquid tale apud nos fuisset, nequaquam debuerat increpare cum non sit deterior asinus furonibus et hircis et aliis qui sunt apud eos dii. Deinde, quomodo non intellexit, operibus increpatus, de incredibili suo mendacio? Legibus namque semper utimur iisdem, in quibus sine fine constitimus. Et cum varii casus nostram civitatem, sicut etiam aliorum, vexaverint et Theos ac Pompeius magnus ac Licinius Crassus, et ad novissimum Titus Caesar, bello vincentes, obtinuerint templum, nihil hujusmodi illi invenere » (Joseph. lib. II, cont. Ap., pag. 1065) . Ad insulsum itaque hoc mendacium, tam saepe et repetitum et repulsum, duo Josephus reponit. Primo, argumentum in ipsummet Appionem, Aegyptium hominem, retorquet, ostenditque de hoc crimine iniquissimam esse illius expostulationem: Aegyptii quippe non minus absurdo impioque cultu bestias adorabant ac venerabantur. Secundo, probat illud non falsum tantummodo, sed incredibile penitus esse: nam Judaei, qui omnem prorsus idololatriam, ac proinde asinini, quantumvis aurei, capitis cultum, summo odio numquam non habuerunt, iisdem semper vixere legibus. Deinde, quod Appion de Antiocho Epiphane memorat, hoc Josephus ab ipsa veritate omnino abhorrere ostendit. Nullus enimvero, neque Pompeius magnus neque alii Romani imperatores, post reportatas de Judaeis victorias in Hierosolymitanum templum ingressi, ullum asinini capitis simulacrum in eo umquam invenere.
 
 
-[0507B] {#pl.3.0507b}
+[507B] {#pl.3.507b}
 Neque id negare potuit Tacitus, quem Tertullianus tanquam mendacem immemorem ipsiusmet testimonio refellit et insectatur: « At enim idem Cornelius Tacitus, » ipsamet Tertulliani sunt verba, « sane ille mendaciorum loquacissimus, in eadem Historia refert Cneium Pompeium, cum Hierusalem cepisset, proptereaque templum adiisset speculandis Judaicae religionis arcanis, nullum illic reperisse simulacrum. Et utique, si id colebatur quod aliqua effigie repraesentabatur, nusquam magis quam in sacrario suo exhiberetur; eo magis quia nec verebatur extraneos arbitros, quamquam vana cultura: solis enim sacerdotibus adire licitum; etiam conspectus caeterorum velo oppanso interdicebatur » (Tertull. Apol. cap. 16, pag. 17) . Eadem ab illo, sed aliis verbis, in primo ad Nationes libro (cap. 11) rursus scriptis tradita legimus. Et recte quidem; nam Cornelius Tacitus haec citato in libro revera scripserat: « Romanorum primus Cn. Pompeius Judaeos domuit, templumque jure victoriae ingressus est. Inde vulgatum nulla intus Deum effigie, » pictum videlicet aut fabricatum, « vacuam sedem et inania arcana » (Tacit. lib. V Hist. post init.) .
 
 
-[0507C] {#pl.3.0507c}
+[507C] {#pl.3.507c}
 Ex his porro quae hactenus disputata sunt, quis non videat nullam plane fidem habendam neque huic Cornelio Tacito neque aliis improbis calumniatoribus, qui a Judaeis primum, deinde Christianis divinum aliquem cultum asinino capiti tributum impudentissime mentiebantur?
 
 
-[0507D] {#pl.3.0507d}
+[507D] {#pl.3.507d}
 Unde vero tam putida fabula exorta sit, varias, praeter eam quae jam a nobis allata est, Bochartus (Bochart. de Animal. sacr. script. tom. I, cap. 18, pag. 221 et seqq.) ac Vossius (Voss. lib. III, de Ort. et Progress. Idololatr., cap. 75, p. 565) rationes reddiderunt. Eae autem, cum in eorum libris facile a quolibet legi possint, illud tantum adjiciemus quod de quodam Judaeo, homine perditissimo, Tertullianus memorat. Is enim, post ejuratam Judaicam religionem « picturam, » inquit eruditus ille Africanus scriptor, « proposuit cum ejusmodi inscriptione: DEUS CHRISTIANORUM ONOCHOETES » (Tertull. lib. I ad Nation., cap. 11, pag. 57, et seqq.) . Tum addit huncce fictitium deum fuisse repraesentatum cum asininis auribus, altero pede ungulatum, librum gestantem ac togatum (Idem, Apologet., cap. 16, pag. 17) , uti suo loco explicabimus. Ad haec vero Epiphanius, ubi de Gnosticis, famosissimis illis Christianorum haereticis, sermonem instituit, haec memoriae litterisque mandavit: « Quod ad Sabaoth pertinet, hunc asini quidam, alii porci figura constare censent » (Epiphan. in Haeres. XXVI, § 40, pag. 91) . At sive haec sive alia quaelibet ficta ratio, aliquam Christianos scelestissimi hujusmodi cultus insimulandi occasionem dederit, certe Minucius noster plane penitusque pernegat, illam nefarii Judaicae religionis desertoris sycophantiam, eumque absurdissimum Gnosticorum cultum ullo prorsus modo ad veros pertinuisse Christianos. Palam enimvero constanterque asseverat hunc falsum de asinini capitis cultu rumorem a daemonibus sparsum ac pervulgatum, cui nullus sanae mentis homo fidem umquam habere potuit. « Quis enim, » « inquit ille, tam stultus, ut hoc colat? Quis stultior, ut hoc coli credat? » Meram itaque calumniam, atque impudentissimum mendacium cuilibet, nisi omnino desipiat, homini prorsus incredibile esse asserit. Pluribus porro verbis illud non refellit, quandoquidem hoc semel negando, satis se confutasse existimabat.
 
 ### ARTICULUS II. Quomodo Minucius probaverit ethnicos hujus, similisque aut pejoris sceleris esse reos, qui asinos cum Epona et Iside, atque boum et vervecum capita impie colebant, ac venerabantur.
 
 
-[0508B] {#pl.3.0508b}
+[508B] {#pl.3.508b}
 ARTICULUS II. Quomodo Minucius probaverit ethnicos hujus, similisque aut pejoris sceleris esse reos, qui asinos cum Epona et Iside, atque boum et vervecum capita impie colebant, ac venerabantur.
 
 
-[0508C] {#pl.3.0508c}
+[508C] {#pl.3.508c}
 Quanta vero esset ethnicorum Christianos asinini cultus accusantium dementia, manifestum inde auctor noster facit, quod illi non semel, sed saepissime ejusdem aut similis flagitii certissime convincerentur. Tot autem exemplis hoc ab eo probatur, ut nihil ethnici contra respondere, aut omnino hiscere auderent. Ab ipso itaque, quem asinis et Eponae adhibebant, cultu sic incipit: « Vos et totos asinos cum vestra (Regius codex addidit vel ) Epona consecratis. » Sed plurimi ibi librarii mendum subesse existimant, quod quisque pro ingenii sui acumine corrigere conatus est. Quidam enim illud vel expulerunt, scribique in editis voluerunt simpliciter « cum vestra Epona. » Ex his tamen aliqui suspicati sunt ab aliquo in margine notatum, « cum Hippona. » Verum hae merae conjecturae sunt, nulla auctoritate vel testimonio fultae. Alii vero in sua editione jusserunt scribi, « cum vestra vel sua Epona. » Quam quidem conjecturam, etsi contra manuscripti fidem, mox citandis Tertulliani verbis confirmare, sed perperam nituntur. Quidam tandem emendandum opinantur: « cum Vesta, vel Epona; » quia gentiles persuasum habebant asinum esse Vestae delicium. At certe tametsi asinus revera in deliciis fuisset Vestae, probandum adhuc erat asinos ei consecrari, et cur Minucius dixerit, « vel Epona. » Praeterea scribere debuisset, « et Epona, » atque eo maxime, quod continenter adjecerit asinos Isidi mactatos. Quid ergo si particula, vel, ab auctore nostro, sicut a pluribus aliis sumatur pro etiam? Nonne latina ac perspicua erit ejus locutio, nihilque in ejus textu mutandum?
 
 
-[0509A] {#pl.3.0509a}
+[509A] {#pl.3.509a}
 Quae porro fuerit Epona, his Plutarchus post Agesilaum ( Ages. III Italic. ) exponit verbis: « Fulvius Stellus, a mulieriubs animo alieno, cum equa rem habuit. Ea suo tempore filiam edidit perpulchram, cui pater Eponae nomen indidit, ὠνόμασεν Ἱππώναν; atque haec est dea, equorum procreationem gerens » (Plutarch. tom. II. in Parallel. pag. 312) .
 
 
-[0509B] {#pl.3.0509b}
+[509B] {#pl.3.509b}
 Ipsius autem simulacrum in praesepiis collocari solitum colligunt ex his Juvenalis dictis: . . . . . . . . . . . . Jurat Solam hippo, et facies olida ad praesenia pictas. (Juvenal. Satyr. VIII, v. 157.) Ibi vero nonnulli pro Hippo legi Eponam volunt. De eodem quoque Eponae, sive Hipponae, simulacro in praesepiis posito haec sunt Apuleii verba: « Respicio pilae mediae, quae stabuli trabes sustinebat, in ipso fere meditullio Hipponae, seu Eponae, deae simulacrum, residens aediculae, quod accurate corollis roseis, et quidem recentibus, fuerat coronatum » (Apulei. lib. III Metam. sub fin.) .
 Caeterum Minucius noster dum ethnicis impium illum Eponae cultum objicit, videtur in vestigiis insistere Tertulliani, qui pari modo contra eos sic disputaverat: « Vos tamen non negabitis et jumenta omnia, et totos cantherios cum sua Epona coli a vobis. Hoc forsitan improbamur, quod inter cultores omnium pecudum bestiarumque asinarii tantum sumus » (Tertull. Apologet. cap. 16, pag. 17, et ad Nation cap. 11, pag. 58) . Eadem quoque iisdem plerisque verbis alio in libro repetit. Quapropter Prudentius hanc insulam divinitatem his versibus explodit: Nemo Cloacinae aut Eponae super astra deabus, Dat solium, quamvis solidam persolvat acerram, Sacrilegisque molam manibus rimetur et exta. (Prudent., Apothec., § II.)
 
 
-[0509C] {#pl.3.0509c}
+[509C] {#pl.3.509c}
 Post haec Octavius Caecilium, aliosque ethnicos sic increpare pergit: « Eosdem asinos cum Iside religiose devotatis, » in regio codice « devoratis, » sed hoc plerisque omnibus videtur librarii mendum. Legendum itaque nonnulli putaverunt « devotatis, » id est, devotos ostenditis. Sed probare debebant ubinam verbum devotare eo sensu accipitur? Alii scriptum ariolabantur « denotatis. » At quid ad Octavii propositum? Alii autumabant emendandum « devocatis, » quo sensu Socrates a bonis auctoribus dicitur philosophiam devocasse de coelo. Sed quorsum, amabo te, asinorum cum Iside devocatio? Alii tandem corrigendum censent « decoratis, » quia utramque asini, deam Isidem portantis, atque ipsiusmet Isidis, effigiem vario ornatu decoratam simul venerabantur. Nec inepta prorsus videtur haec conjectura; jam enim Apuleium audivimus dicentem deae Eponae simulacrum recentibus corollis roseis fuisse accurate coronatum. Alio autem in libro non minus perspicue declarat Isidis effigiem ab ejus sacerdotibus per casulas, vicos et castra circumferri solitam serico contectam amiculo, quae ab obviis omnibus gentilibus colebatur (Apulei. lib. VI. Metam. sub fin) . Expende ergo utrum hic sit Minucii nostri sensus, et in ejus textu legendum sit « decoratis. » Nihil enim nos sine integri codicis auctoritate certo definiendum putamus.
 
 
-[0510A] {#pl.3.0510a}
+[510A] {#pl.3.510a}
 Ad alia itaque transeamus: « Boum, » addit ille, « capita, et capita vervecum, et immolatis, et colitis. » At de boum cultu et sacrificio sic loquitur Herodotus: « Boves mares, eosdemque mundos, ac vitulos universi Aegyptii, θύουσι, immolant. At feminas eis θύειν immolare non licet, utpote Isidi consecratas. Nam Isidis simulacrum muliebre est, bubulis praeditum cornibus, quemadmodum Io Graeci describunt. Καὶ τὰς βοῦς τὰς θηλείας Αἰγύπτιοι πάντες ὁμοίως σέβονται προβάτων πάντων μάλιστα: Bovesque feminas omnes iidem Aegyptii venerantur ex omnibus pecudibus longe plurimum: eoque nemo Aegyptius, Aegyptiave, Graeci viri aut os suaviaretur, aut cultro, vel veru, vel olla illius uteretur, aut pura bovis carne graeco cultro incisa vesceretur » (Herodot. lib. II. § 41) .
 
 
-[0510C] {#pl.3.0510c}
+[510C] {#pl.3.510c}
 Quid ergo, arguet aliquis? Nonne falsum omnino est ullam bovi ab Aegyptiis exhibitam venerationem, utpote qui illum diis immolarent? Eusebius enimvero apertissime inficiatus est ab iisdem Aegyptiis boves pro diis habitos; quandoquidem his eosdem boves sacrificabant. Haec autem illius sunt verba: Ὅτι δὲ οὐδὲ τὰ ζῶα θεοὺς ἡγοῦνται, δηλοῖ τὸ πολλαχοῦ βοῦς ἀναχθέντας θεοῖς ἐν ταῖς ἱερομηνίαις: « Quod illi, Aegyptii, brutas animantes deos esse nequam arbitrarentur, vel ex eo liquet, quod in plerisque locis boves diis consecratos solemnibus feriis deorumque religionibus immolare solebant » (Euseb. lib. III. Praepar. Evang. cap. 12, pag. 117) . Animum tamen is advertat utrum facta ab Herodoto bovis, maris et feminae, distinctione, nodus hujusce difficultatis non solvatur.
 
 
-[0510D] {#pl.3.0510d}
+[510D] {#pl.3.510d}
 Inficias siquidem nullus ibit, Aegyptios aliquando bovi reverentiam honoremque adhibuisse, cum praeter plurimos alios, Philo Judaeus hoc de illis scriptum reliquerit: Ἐκλαθόμενοι τῆς πρὸς τὸ ὃν ὁσιότητος, ζηλωταὶ τῶν αἰγυπτιακῶν γίνονται πλασμάτων. εἶτα χρυσοῦν ταῦρον κατασκευασάμνοι, μίμημα τοῦ κατὰ χώραν ἱερωτάτου ζώου δοκοῦντος εἶναι, θυσίας ἀθύτους ἀνήγαγον. « Obliti, Israelitae, veri Dei, coeperunt aemulari figmenta Aegyptiae, facto juvenco aureo, ad imitationem animalis ejus sacratissimi, cui profana sacra faciebant, choreas agebant, etc. » (Philo. lib. III. de Vita Moys. pag. 677) . Hieronymus vero similiter: « Videtur mihi idcirco populus Israel in solitudine fecisse sibi caput vituli quod coleret, et Hieroboam filius Nabath vitulos aureos fabricatus; ut quod in Aegypto didicerant Apim et Muevim, qui sub figura boum coluntur, esse deos, hoc in superstitione servarent » (Hieron. in cap. XLVII. Oseae v. 15) . Prius vero Lactantius de iisdem quoque Israelitis: « In luxuriam, » inquit, « prolapsi ad profanos Aegyptiorum ritus animos transtulerunt. Cum enim Moyses dux eorum ascendisset in montem atque ibi 40 diebus moraretur, aureum caput bovis, quem vocant Apim, quod eos in signum praecederet, figurarunt » (Lactant. lib. IV, cap. 10, pag. 376) . Sed de Api bove nos paulo infra disseremus.
 
 
-[0511A] {#pl.3.0511a}
+[511A] {#pl.3.511a}
 Neque porro quemquam moveat, quod uterque Lactantius et Hieronymus dixerit, « caput vituli, » quemadmodum Minucius noster capita boum. Eo siquidem loquendi modo nihil aliud, quam vitulum aut boves ipsos integros significant. Bochartum ea de re, si lubet, consulere poteris (Bochart. lib. II. de Animal. sacr. Script. cap. 34, pag. 346) .
 
 
-[0511B] {#pl.3.0511b}
+[511B] {#pl.3.511b}
 Eodem plane sensu auctor noster adjecit: et « capita vervecum. » At nemo est proculdubio, qui nesciat vervecem esse masculum ovem castratum. Nos autem alibi annotavimus Samios revera cultum exhibuisse ovi, et quam ob causam (Tom. I. Apparat. lib. III. dissert. 1, cap. 9, art. 3, pag. 768) . Sed id non prohibuit quominus Laribus ab aliis, teste Cicerone, sacrificaretur: « Neque necesse est, » inquit ille, « edisseri a nobis. . . quod genus sacrificii Lari vervecibus fiat » (Cic. lib. II. de Legib. pag. 340) . Quod quidem Lambinus suis in hunc Ciceronis locum observationibus confirmat hac fratrum Larvalium inscriptione: LARIB. VERB. N. II. MATRI. LAR. OV. N. II.
 
 
-[0511C] {#pl.3.0511c}
+[511C] {#pl.3.511c}
 Deinde vero narrat propter indictum Octavio Caesari Augusti nomen, atque in hujusce rei memoriam, « vervecem » in templo Jovis idibus Januariis a flamine immolatum. Quam ob causam Ovidius haec cecinit: Idibus in magni castus Jovis aede sacerdos Semimaris flammis viscera libat ovis. Redditaque est omnis populo provincia nostro, Et tuus Augusto nomine dictus avus. (Ovid., l. I Fast., v. 346, et seqq.)
 
 ### ARTICULUS III. Quomodo Minucius adhuc probaverit ab gentilibus coli et adorari deos capro et homine mixtos, vultusque leonum et canum praeferentes, item Apim bovem, serpentes, crocodilos, atque alias aves et belluas, ac cepe etiam, et ventris crepitus.
 
 
-[0511D] {#pl.3.0511d}
+[511D] {#pl.3.511d}
 ARTICULUS III. Quomodo Minucius adhuc probaverit ab gentilibus coli et adorari deos capro et homine mixtos, vultusque leonum et canum praeferentes, item Apim bovem, serpentes, crocodilos, atque alias aves et belluas, ac cepe etiam, et ventris crepitus.
 Prosequitur Minucius, et ut ethnicos insulsae prorsus, qua Christianos asinini cultus falso arguebant, calumniae puderet: « De capro, » ait, « et homine mixtos deos, et leonum et canum vultus deos dedicatis. » Quales ille primos dicit, talis procul dubio erat Pan, quem sic a pictoribus et statuariis repraesentatum narrat Herodotus: Γράφουσι δὲ δὴ καὶ γλύφουσι οἱ ζωγράφοι, καὶ οἱ ἀγαλματοποιοὶ, τοῦ Πανὸς, καθάπερ Ἕλληνες, τὤγαλμα αἰγοπρόσωπον, καὶ τραγοσκελέα. « Panis autem simulacrum, et pictores pingunt, et statuarii sculpunt, quemadmodum Graeci caprina facie, hircinisque cruribus » (Herod. lib. II, § 46) . Addit tamen eos existimasse Panem similem fuisse alii diis, sed eo modo ab illis pictum quasdam propter causas, quas referre minime sibi gratum esse declarat. Satyri quoque fingebantur humano quidem, sed cornuto capite, pedibus caprinis, ac villoso corpore. Hos autem Lucianus sicuti Panem et Silenum dicit forma monstrosa esse spectabiles:Ὦν ὁ μὲν κέρατα ἔχων, καὶ ὅσον ἐξ ἡμισείας, ἐς τὸ κάτω αἰγὶ ἐοικὼς, παὶ γένειον βαθὺ καθειμένος . . . . . οἱ δὲ σάτυροι ὀξεῖς τὸ ὦτα, καὶ αὐτοὶ φαλακροὶ, κεράσται, οἷα τοῖς ἄρτι γεννηθεῖσιν ἐρίφοις τὰ κέρατα ὑποφύεται . « Quorum hic quidem gerens cornua, dimidia parte corporis caprum referens, barbamque profundam nutriens, parum ab hirco discrepat. . . . . . Satyri acutis auribus, et ipsi calvi, cornigeri, qualia fere haedis nuper natis excrescunt cornua » (Lucian. in Deor. convi. pag. 1096) . Hinc Propertius, lib. III. Eleg. 16: Capripedes calamo Panes hiante canent. Et Lucretius, lib. IV, ante med.: Haec joca Capripedes Satyros Nymphasque tenere Finitimi fingunt, et Faunos esse loquuntur.
 
 
-[0512B] {#pl.3.0512b}
+[512B] {#pl.3.512b}
 Si rei haud incompertae alios desideras testes, adire poteris Eusebium, Servium, Vossium, Natalem Comitem, aliosque non paucos (Euseb. lib. III. Praepar. Evang. cap. 4, pag. 124; Serv. in Eclog. 2 Virgil. v. 31. Voss. lib. I. de Orig. et Progress. Idololatr. cap. 8, pag. 31, et lib. VII, cap. 3. pag. 359) .
 
 
-[0512C] {#pl.3.0512c}
+[512C] {#pl.3.512c}
 De illis autem diis, qui leonum canumque vultus prae se ferebant, atque aliis monstrosis deorum figuris, haud infrequens a variis scriptoribus mentio facta est. Primo etenim haec apud Eusebium a Porphyrio tradita legimus: « In effingendis numinum simulacris, omni genere animalium usi, feras aliquando cum hominibus una miscuere, aliquando avium pariterque hominum corpora conjunxere. » Ε ἴκασται γάρ τις παρ αὐτοῖς μέχρι τραχήλου ἀνθρωποειδής, τὸ δὲ πρόσωπον ὀρνέου, ἢ λέοντος, ἢ ἄλλου τινὸς ζώου κεκτημένος. καὶ πάλιν αὖ κεφαλὴ ἀνθρώπειος, καὶ ἄλλων τινῶν ζώων μέρη, πὴ μὲν ὑποκείμενα, πὴ δὲ ἐπικείμενα. « Videas apud ipsos imagines quasdam cervice tenus humana specie, vultu autem modo volucrem, modo leonem, aut aliud quodvis animal referentes; aliasque rursum capite quidem hominum similes, reliquis vero partibus corporis, modo inferioribus, modo superioribus, aliorum animantium formam ostendentes » (Apud Eus. lib III Praepar. Evang. cap. 4, pag. 93) . Mutuatus autem haec fuerat, ex quarto Porphyrii περὶ ἐποχῆς ἐμψύχων libro et inde adversus ethnicos pugnando, intortum ab eis contra Christianos idem, atque Minucius, telum retorquet (Porphyr. lib. IV, ante med. pag. 372) .
 
 
-[0512D] {#pl.3.0512d}
+[512D] {#pl.3.512d}
 At Tertullianus pari etiam modo adversus eosdem gentiles argumentatus, eidem auctori nostro facem hisce verbis praetulerat: « Sed illi debebant adorare statim biforme numen; quia et canino, et leonino capite commistos, et de capro, et de ariete cornutos, et a lumbis hircos, et a cruribus serpentes, et planta vel tergo alites deos receperunt » (Tertull. Apolog. cap. 16) . Et alio rursus in libro: « Sunt penes vos, gentiles nimirum, et caprino capite, et leonino, et de bove, et ariete, et hirco caprini dii, caprigenae, vel anguini, et alites planta, fronte et tergo » (Idem, lib. I ad Nation. cap. 14) .
 
 
-[0513A] {#pl.3.0513a}
+[513A] {#pl.3.513a}
 Quae quidem confirmari adhuc possunt cum aliorum, tum maxime his totidemque Macrobii verbis: « Eidem Aegypto adjacens civitas, quae conditorem Alexandrum Macedonem magnum gloriatur. Serapim atque Isim cultu pene attonitae venerationis observat. Omnem tamen illam venerationem soli se sub illius nomine testatur impendere: vel dum simulacro tricipitis animantis adjungunt, quod exprimit medio eodemque maximo capite leonis effigiem, dextera parte canis exoritur mansueta specie blandientis: pars vero laeva cervici, rapacis lupi capite finitur, easque formas animalium draco connectit volumine suo, capite redeunte ad Dei dexteram, qua conspicitur monstrum » (Macrob. lib. I Saturnal. cap. 20) .
 
 
-[0513B] {#pl.3.0513b}
+[513B] {#pl.3.513b}
 Sed auctorem, si placet, sequamur nostrum: « Nonne, » inquit, « et Apim bovem cum Aegyptiis, et adoratis, et pascitis. » De hujus prodigiosi numinis et pastu et cultu, si testem quaeras, Strabonem invenies, qui narrat Memphim esse Aegyptiorum regiam, ubi Apidis, qui idem atque Osiris, templum solis erat: Καὶ τὸν βοῦν τὸν Μνευῖν, ἐν σηκῶ τινι τρεφόμενον, ὃς παρ αὐτοῖς νενόμισται Θεὸς, ὥσπερ καὶ ἐν Μέμφει ὁ Ἄπις. « Et Muevim bovem, qui in septo quodam nutritur, et ab iis, Heliopolitanis, pro deo habetur, quemadmodum Apis a Memphitis » (Strab. lib. XVII Geogr. p. 803, et seqq.) . Addit ille quibusdam signis denotari quis alius, eo defuncto, ad successionem sit aptus. Plura adhuc si velis, adi Diodorum Siculum, qui narrat etiam quomodo bos ille Apis post mortem sepulturae mandari, atque alius in illius substitui locum, a quibus pasci, atque ubi collocatus honorari soleret. Adire praeterea poteris Herodotum, Aelianum, Melam, Porphyrium ab Eusebio citatum, Ciceronem, ac si velis, quae in primo Apparatus nostri tomo retulimus (Diodor. Sicul. lib. I Biblioth. pag. 53, et seqq.; Herod. lib. III, § 27; Aeli. lib. X de Animal., cap. 28; Mela, de sit. Orb. cap. 9; Euseb. lib. III Praepar. Evang. cap. 13, pag. 117; Cicer. lib. I Nat. Deor. pag. 207; Tom. I Apparat. pag. 1090 et seqq.) .
 
 
-[0513D] {#pl.3.0513d}
+[513D] {#pl.3.513d}
 Romanis porro Minucius vitio criminique vertit, quod non solum cum Aegyptiis Apim bovem adorarent, sed ea etiam non condemnassent, quae illi de belluis, avibus, crocodilis, ac serpentibus ita constituerant; ut si quis aliquem ex eis occidisset, capite puniretur. Hujus impii Aegyptiorum moris scriptores quam plurimi mentionem fecerunt. Quosdam autem ex magno illorum numero ut seligamus, primus prodeat Cicero, qui quanta fuerit earum gentium superstitio, paucis his edisserit verbis: « Omne fere bestiarum genus Aegyptii consecraverunt » (Cic. lib. III de Natur. Deor. pag. 245, lin. 25; Ibid., lib. I, pag. 207, lin. 18) . Eo autem usque hanc superstitionem processisse alibi memorat, ut ne fando quidem auditum sit crocodilum aut ibim, aut felem ab iis violatum. Quin immo: « Quorum etiam si imprudentes quidpiam » ut ille alio in libro ait, « fecerint, poenam nullam recusant » (lib. V Tusc. pag. 189, lin. 25) . De Hac porro violatae pecudis poena non minus perspicue Herodotus: « Quarum, inquit, bestiarum, si quam quis necaverit, si volens, morte mulctatur, si nolens, plectitur ea mulcta, quam sacerdotes statuerint » (Herodot. lib. II, § 65) . Tertullianus vero, cujus in vestigiis auctor noster stare adhuc videtur, id de iisdem Aegyptiis perhibet: « Nemo se ab invito coli volet, ne homo quidem: atque ideo et Aegyptiis permissa est tam vanae superstitionis potestas, avibus et bestiis consecrandis, et capite damnandis, qui aliquem hujusmodi deum occiderint » (Tertull. Apolog. cap. 24, pag. 26) .
 
 
-[0514B] {#pl.3.0514b}
+[514B] {#pl.3.514b}
 Nos vero nonnihil de hoc ridiculo Aegyptiorum cultu in superiore Apparatus nostri tomo perstrinximus. Sed si haec tibi non sufficiant, mittemus ad Herodotum, Diodorum Siculum, Strabonem, Aelianum, qui vadem suum Plutarchum dedit, Cyrillum Hierosolymitanum, Hieronymum et Theodoretum (Tom. I Apparat. pag. 496 et 636; Herodot. lib. II, § 65 et seqq.; Diodor. Sicul. lib. I Biblioth. pag. 52, 54 et seqq.; Strab. lib. XVII. Geograph. pag. 811 et seqq.; Aelian. lib. X de Animal. cap. 13, et lib. XVII, cap. 5; Cyrill. Hierosol. Catech. 6, pag. 61; Hieron. lib. II adv. Jovin. pag. 59; Theod. Serm. 4, de Angel. et daemon, pag. 521) . Quod autem Minucius adjecit, has Aegyptiorum superstitiones a Romanis non condemnari, quivis facile concedet, qui meminerit ab eis aut susceptas, aut toleratas omnium aliarum gentium, quantumvis absurdas religiones. Nam ut ipse Caecilius aiebat: « Dum universarum gentium sacra suscipiunt, etiam regna meruerunt. »
 
 
-[0514C] {#pl.3.0514c}
+[514C] {#pl.3.514c}
 Magis adhuc absurdum illud erat, quod subjungit Minucius, Aegyptios cum plerisque Romanis, timuisse ceparum acrimonias, et ventris strepitus. Ad id tamen non minus, quam superiora, verum certumque fuisse ex his discere poteris Juvenalis carminibus: Quis nescit, Volusi Bithynice, qualia demens Aegyptus portenta colat? Crocodilon adorat Pars haec, illa pavet saturam serpentibus Ibin: Effigies sacri nitet aurea cercopitheci, . . . . . . . . . . Illi caeruleos, hic piscem fluminis, illic Oppida tota canem venerantur, nemo Dianam. Porrum et cepe nefas violare, ac frangere morsu. O sanctas gentes, quibus haec nascuntur in hortis Numina! (Juven., Sat. XV, init.) Similia posthaec a Prudentio decantata sic legimus: Venerem precaris? comprecare et simiam. Placet sacratus aspis Esculapii? Crocodili, ibis, et canes cur displicent? Appone toris religiosas arulas, Venerare acerbum cepe, mordax allium. (Prudent. Hymno in honor. sancti Rom., v. 256. et seqq.) Quapropter Plinius de cepe haud dubitanter dixerat: « Allium cepasque inter deos in jurejurando habet Aegyptus » (Plin. lib. XIX Natur. Hist. c. 6, p. 593) .
 
 
-[0515A] {#pl.3.0515a}
+[515A] {#pl.3.515a}
 Causas hujus ridiculae venerationis, et cultus si requiras, Plutarchi verbis dabimus: Οἱ δὲ ἱερεῖς ἀφοσιοῦνται, καὶ δυσχεραίνουσι, καὶ τὸ κρόμμυον παραφυλάττοντες, ὅτι τῆς σελήνης φθινούσης μόνον, εὐτροφεῖν τοῦτο καὶ τεθηλέναι πέφυκεν. ἔστι δὲ πρόσφορον οὔτε ἁγνεύουσιν, οὔτε ἑορτάζουσιν· τοῖς μὲν, ὅτι διψῆν, τοῖς δὲ, ὅτι δακρύειν ποιεῖ τοὺς προσφερομένους. « Sacerdotes aversantur cepum et cavent, quia haec sola planta, luna decrescente, vigere, et augere solet; et cepe usus neque castimoniam exercentibus commodus est, neque dies festos celebrantibus; alteris, quia sitim creat; alteris, quia lacrymas elicit » (Plutarch. lib. de Isid. et Osir. pag. 853) . Priorem istam causam ex eodem Plutarcho retulit quidem A. Gellius, sed id sacerdotes Aegyptios de Pelusiotis dixisse asseverat (Gell. lib. XX Noct. Atti. cap. 8) . Nec immerito prorsus jure. Etenim Lucianus hosce Pelusiotas huic ridiculo absurdoque cultui, sicut et alios alteri addictos fuisse tradidit: Μεμφίταις μὲν ὁ βοῦς Θεὸς, Πηλυσιώταις δὲ κρόμμυον, καὶ ἄλλοις ἴβις, ἢ κροκόδειλος, καὶ ἄλλοις κυνοκέφαλος, ἢ αἴλουρος, ἢ πίθηκος. « Memphitis quidem bos Deus est, Pelusiotis vero cepe, jam aliis ciconia, aut crocodilus, aliis cynocephalus, aut feles, aut simia » (Lucian. Dialog. Jupit. Tragoed. pag. 699 et seqq.) . Quocirca Hieronymus: « Impelle, inquit, si potes, Pelusiotem, ut manducet cepe » (Hieronym. adv. Jovin. pag. 59) .
 
 
-[0515C] {#pl.3.0515c}
+[515C] {#pl.3.515c}
 Alibi vero idem Hieronymus, tam de eodem cepe, quam de crepitu ventris, quem secundo loco auctor noster memorat, sic loquitur: « Pleraque oppida eorum, Aegyptiorum, ex bestiis . . . . . ut taceam de formidoloso, et horribili cepe, et crepitu ventris inflati, quae Pelusiaca religio est » (Idem in cap. XLVI Esai) . Suffragatur Hieronymo Pseudo-Clemens, qui de his, atque aliis, de quibus auctor noster disserit, isthaec fecit verba: « Aegyptiorum alii bovem, qui Apis dicitur, colendum tradidere, alii hircum, alii gattas, nonnulli ibim, quidam serpentem, piscem quoque et cepas, et ventris crepitus, et cloacas, et brutorum animantium membra, et mille aliis subdiderunt odiosissimis turpitudinibus » (Pseudo-Cle. lib. V Recognit. § 20, pag. 466) . Similia ille alibi memorat, quem si vacat adire poteris (Idem, Hom. 10, pag. 657) . Quid ergo dicendum de Romanis, qui insanos illos ritus, uti diximus, aut non improbabant, aut sectabantur, patienter tamen ferebant illos a poetis derideri?
 
 ### ARTICULUS IV. Falsum esse a Christianis adorari sacerdotis virilia; ac ethnicos turpiorum flagitiorum convinci, et quae fuerit turpissimae illius venerationis Christianos accusandi occasio.
 
 
-[0515D] {#pl.3.0515d}
+[515D] {#pl.3.515d}
 ARTICULUS IV. Falsum esse a Christianis adorari sacerdotis virilia; ac ethnicos turpiorum flagitiorum convinci, et quae fuerit turpissimae illius venerationis Christianos accusandi occasio.
 Aliud adhuc facinus flagitii sane dedecorisque plenum, ita Christianis Caecilius objicit, ut illos tamen tanti propudii certo accusare non audeat: « Alii, » inquit, « eos ferunt ipsius antistitis ac sacerdotis colere genitalia, et quasi parentis adorare naturam. » Nihil sane hac calumnia futilius, minusque veritate fundatum. Factitata autem a Caecilio dicitur, non ab omnibus, sed a quibusdam tantum, qui, quod non audebant asseverare, illud falso rumore venditabant.
 
 
-[0516A] {#pl.3.0516a}
+[516A] {#pl.3.516a}
 Octavius itaque hoc plane fictitium crimen, Christianis iniquissime inustum, duplici, uti solet, responsione diluit. Negat quippe primo id umquam ab illis factum; sed ridiculam fabulam, meramque calumniam esse contestatur. Deinde ille asserit ethnicos longe turpioribus, quas nec nominare, nec audire castis auribus fas erat, obscenitatibus foedari. Sed haec quidem praestat illius potius, quam nostris verbis enuntiari: « Qui de adoratis, ait, sacerdotis virilibus adversus nos fabulatur, tentat in nos conferre quae sua sunt. Ista enim impudicitiae eorum forsitan sacra sint, apud quos sexus omnis membris omnibus prostat, apud quos tota impudicitia vocatur urbanitas: qui scortorum licentiae invident, qui medios viros lambunt, libidinoso ore inguinibus inhaerescunt, homines malae linguae, etiamsi tacerent; quos prius taedescit impudicitiae, quam pudescit. Proh nefas! Id in se pessimi facinoris admittunt, quod nec aetas potest pati mollior, nec cogi servitus durior. Haec et hujusmodi propudia nobis non licet nec audire, etiam pluribus turpe defendere est. » Quamvis dixerit nefas esse haec turpissima ethnicorum flagitia clarius explicari, nec aut ab ullo Christiano audiri, aut ab alio quolibet homine defendi; non minus tamen vera, cunctisque explorata erant. Nam praeter varia poetarum aliorumque, atque imprimis Martialis de iis testimonia, sanctissimus sane Apostolus in sua sola ad Romanos Epistola tanto potiori jure nonnulla, eaque gravissima, Gentilibus exprobravit, quanto veriora esse certo certius noverat. (S. Paul., Epist. ad Rom. cap. I, vers. 16 et seqq.)
 
 
-[0516C] {#pl.3.0516c}
+[516C] {#pl.3.516c}
 Recte igitur auctor noster ethnicorum argumentum in eos retorquet. Nullus siquidem probare umquam potuit Christianos tanti sceleris, de quo suspicabantur, fuisse reos. Quin immo tam ridiculam suspicionem piissimum illorum vivendi genus plane penitusque removebat. Contra vero Gentiles hujus aliorumque adhuc majorum scelerum a suis, ut dictum est, auctoribus, aliisque testibus, omni fide majoribus, certe convincebantur.
 
 
-[0516D] {#pl.3.0516d}
+[516D] {#pl.3.516d}
 Verum, tametsi, inquiet aliquis, a veritate omnino abhorruerit virilia sacerdotis a Christianis adorari; credibile tamen non est publicum de horrendo illo crimine, nisi data saltem occasione aliqua, sparsum fuisse rumorem. Quae igitur illa fuerit occasio, quisquis scire avebit, huic respondebimus Christianos, qui prioribus Ecclesiae saeculis publicam delictorum suorum criminumque graviorum poenitentiam agebant, extra fores limenque Ecclesiae ad omnium, praesertim sacerdotum, sese prostravisse pedes, ut illorum veniam impetrare possent. Gentiles vero cum id vaga incertaque fama excepissent, inde fabulam confecerunt ab eis sacerdotis virilia adorari. De hujuscemodi enim poenitentibus, de quibus nos alibi fusius, haec prae caeteris scribit Tertullianus: « Exhomologesis prosternendi et humilificandi hominis disciplina est . . . . . Plerumque jejuniis preces alere, ingemiscere, lacrymari, et mugire dies noctesque ad Dominum Deum suum, presbyteris advolvi, et caris Dei adgeniculari, omnibus fratribus legationes deprecationis suae injungere (Tertullian. lib. de Poenit. cap. 6, pag. 146) . » Rursum vero ille, tametsi Montanistae erroribus tunc implicatus, ab vera Ecclesiae doctrina defecisset: « Et te quidem, » inquit, « poenitentiam moechi ad exorandam fraternitatem in Ecclesiam inducens, conciliatum et concineratum, cum dedecore et horrore compositum prosternis in medium, ante viduas, ante presbyteros, omnium lacinias invadentem, omnium vestigia lambentem, omnium genua detinentem » (Idem, lib. de Pudic. cap. 13, pag. 729) .
 
 
-[0517B] {#pl.3.0517b}
+[517B] {#pl.3.517b}
 Narrat etiam Eusebius Natalem confessorem, ab haereticis Asclepiodoto et Theodoto argentario plane deceptum, accepto salario, eorum sectae episcopum creatum fuisse. Sed tanti criminis ille nocturnis visionibus saepe admonitus, cum eas negligeret, a sanctis Angelis per totam noctem flagris gravissime caesus est: Ὥστε ἕωθεν ἀναστῆναι, καὶ ἐνδυσάμενον σάκκον, καὶ σποδὸν καταπασάμενον μετὰ πολλῆς σπουδῆς, καὶ δακρύων προσπεσεῖν Ζεφυρίνω τῶ ἐπισκόπω, κυλιόμενον ὑπὸ τοὺς πόδας οὐ μόνον τῶν ἐν τῶ κλήρω, ἀλλὰ καὶ τῶν λαικῶν, συγχέαι τε τοῖς δάκρυσι τὴν εὔσπλαγχνον ἐκκλησίαν τοῦ ἐλεήμονος Χριστοῦ. « Adeo ut primo diluculo consurgens, saccum induerit, et cinere conspersus confestim cum lacrymis ad pedes Zephyrini episcopi sese abjecerit, non solum cleri, verum etiam saecularium vestigiis advolutus, et Christi misericordis Ecclesiam quoque misericordem fletibus suis commoverit atque concusserit. » Vero itaque simillimum esse quis negabit ethnicos ex hoc pio sanctoque more, quem aut non satis intellexerant, aut malitiose interpretabantur, ansam arripuisse, Christianos turpis illius, qua de auctor noster loquitur, adorationis falso accusandi.
 
 ### CAPUT XII. ALIAE CAECILII CRIMINATIONES, ET AD EAS OCTAVII RESPONSA EXAMINANTUR.
 
 
-[0517C] {#pl.3.0517c}
+[517C] {#pl.3.517c}
 CAPUT XII. ALIAE CAECILII CRIMINATIONES, ET AD EAS OCTAVII RESPONSA EXAMINANTUR.
 
 ### ARTICULUS PRIMUS. Quam immerito Caecilius Christianorum synaxes, et jejunia condemnet, dicatque eos esse desperatae factionis homines, lucifugam nationem, occultis signis se agnoscentes, atque antea se mutuo amantes, quam noverint.
 
 
-[0517D] {#pl.3.0517d}
+[517D] {#pl.3.517d}
 ARTICULUS PRIMUS. Quam immerito Caecilius Christianorum synaxes, et jejunia condemnet, dicatque eos esse desperatae factionis homines, lucifugam nationem, occultis signis se agnoscentes, atque antea se mutuo amantes, quam noverint.
 Aliis ethnici conviciis potius quam legitimis accusationibus, Christianos infamare nitebantur. Quae enimvero illi piacula et scelera esse criminabantur, haec isti contendebant optima esse, probanda, ac recte instituta. Tale procul dubio est illud, cujus Caecilius Christianos tamquam sceleris alicujus arguit, nocturnis scilicet congregationibus et jejuniis solemnibus, « non sacro quodam, sed piaculo foederari. » Sed lubenter illi fatebantur tam verum id esse, quam falsum erat, in iis synaxibus, quas solemni, ut ait Caecilius, die agere solebant, aliquid nisi sanctissimum peragi. Et id certe evidentissime inde probatur, quod de illis ex Justini martyris Apologia alibi a nobis deprompta, et infra ex Tertulliano proferentur. At sane illud jam satis ex iis demonstratum est, quae hactenus contra impudentes Caecilii protulimus calumnias, quibus scelera non minus nefanda, quam incredibilia, in illis admissa fuisse perperam causatus est.
 
 
-[0518A] {#pl.3.0518a}
+[518A] {#pl.3.518a}
 Visne alium adhuc testem, hac in re omni exceptione majorem, tibi dari? Plinium, ethnicum utique hominem, producemus, cui crimina, quorum Christiani insimulabantur, diligenter inquirendi provincia a Trajano imperatore demandata fuerat. Is quippe omnibus, qua potuit maxima diligentia, investigatis, ad eum scripsit Christianos, qui, ut ille ait, a christiana fide defecerant, affirmasse: « Hanc fuisse summam vel culpae suae, vel erroris, quod essent soliti stato die ante lucem convenire, carmenque Christo, quasi Deo, dicere secum invicem; seque sacramento non in scelus aliquod obstringere, sed ne furta, ne latrocinia, ne adulteria, ne fidem fallerent, ne depositum appellati negarent. Quibus peractis, morem sibi discedendi fuisse, rursusque coeundi, ad capiendum cibum, promiscuum tamen, et innoxium » (Plin. lib. X, Epist. ad Trajan. pag. 376) . Quid hoc testimonio, quod a Tertulliano transcriptum videbimus, ad probandam Christianarum synaxeum sanctitatem luculentius et efficacius (Tertullian. Apologet. cap. 2) ?
 
 
-[0518C] {#pl.3.0518c}
+[518C] {#pl.3.518c}
 Nullus itaque Christianus in his non solum congregationibus, sed « solemnibus etiam jejuniis omni laude dignis, non solum non erubescebat, verum etiam gloriabatur. Quamobrem Gregorius Nazianzenus in una adversus Julianum apostatam oratione: « Haec nos, » inquiebat, « longis jejuniis confecti, et semianimes. Haec nos, qui frustra vigilantes, atque in nocturnis stationibus nugamur, et tamen vos prosternimus » (Greg. Nazian. Orat. 4, pag. 299) .
 Gronovium itaque aliquis proculdubio mirabitur, qui in Minucii textu pro « solemnibus jejuniis, » legendum suspicatur, « olentibus jejuniis. » Nonne enim tunc solemnia erant Christianorum, atque imprimis Quadragesimae jejunia? Nonne de iis Tertullianus scripsit: « Die Paschae communis et quasi publica jejunii religio est » (Tertullian. lib. de Orat. cap. 14) . Si autem communis et publica, cur non et solemnis erat religio? At haec, pergit Gronovius, a Caecilio, ethnicorum partes agente, jejunia Christianorum in malam partem accipiuntur. Sed quid vetat cur ille homo ethnicus ea, aut irridendo, aut verum dicendo, appellaverit Solemnia? De his porro aliisque Christianorum jejuniis, qui plura desiderabit, is adeat Irenaeum ab Eusebio, lib. V Histor. Eccles. cap. 24, pag 192, citatum; Tertullianum mox laudatum, lib. II ad Uxorem, cap. 4, lib. de Baptismo cap. 20, libro de Fuga cap. 1, lib. de Jejun. cap. 13 et 14.; Athanasium, Apologia ad Constantium Imperatorem, p. 310, et Apolog. de Fuga sua, p. 334; Cotelerii notas in Hermam, pag. 72 et seqq; atque in lib. V Constitut. Apostol. cap. 15, pag. 245, et seqq. Nos autem de Christianorum Vigiliis disseruimus tom. I. Apparat. lib. III, dissert. 1, cap. 6, art. 3, pag. 712 et seqq. De Jejuniis vero ibid., lib. I, dissert. 4, art. 5, pag. 53, et art. 23, pag. 67; nec non lib. II, dissert. 1, cap. 7, art. 2, pag. 330; ac lib. III, dissert. 1, cap. 1, art. 7, pag. 884; cap. 11, art. 7, pag. 1038 et seqq; et cap. 12, art. 4, pag. 1049.
 
 
-[0519A] {#pl.3.0519a}
+[519A] {#pl.3.519a}
 Caecilii ergo aliorumque Gentilium intolerabilis plane erat impudentia, qui Christianos castissimis moribus ornatos, et virtutibus sedulam operam dantes appellare audebant homines deploratae, illicitae et desperatae factionis, latebrosam lucifugamque, in publicum mutam, et in angulis garrulam nationem, qui occultis se notis ac insignibus agnoscebant antequam noverint, ac praesentia tandem tormenta mortemque penitus aspernabantur. Nam « propterea » inquiebat Tertullianus, quod omne supplicii necisque genus, repudiato solo nostro Christianorum nomine, statim declinare possumus, « desperati, » sicut etiam Lactantius aiebat, « et perditi existimamur » (Tertul. Apolog. cap. 50, pag. 44; Lactant. lib. V Instit. cap. 9, pag. 463) .
 
 
-[0519B] {#pl.3.0519b}
+[519B] {#pl.3.519b}
 Sed quo impudentior fuit illa Caecilii aliorumque Gentilium petulantia ac procacitas, eo certe major fuit Octavii pro Christianis respondentis moderatio. Quid enim, amabo te, hac illius responsione moderatius? « Nec fastidiosi, » inquit, « sumus, si omnes unum bonum sapimus, eadem congregati quiete, qua singuli, nec in angulis garruli, si audire nos publice, aut erubescitis, aut timetis. » Ita autem ille singula accusationis capita elevat ac refellit. Primum enim negat Christianos esse illicitae factionis homines; quia, inquit, omnes unum bonum sapiunt. At illicita factio esse non potest sine partibus diversis, quae aliquid contra bonum publicum machinentur. Quamobrem nonnulli pro « fastidiosi » suspicantur legendum « factiosi. » Non male quidem si haec emendatio auctoritate codicis alicujus firmaretur. Quis enim scit utrum Minucius verbum « factiosi, » ad illa, « bonum sapimus, » non retulerit? Quid si factionis illicitae criminationem his verbis, « eadem omnes congregati quiete, qua singuli » diluat? Verum si quis sit de vera illa lectione dubitandi locus, auctor tamen noster apertissime pronuntiat, probatque Christianos non illicitae factionis dici posse homines.
 
 
-[0519D] {#pl.3.0519d}
+[519D] {#pl.3.519d}
 Tertulliani porro ibi ille premit vestigia, qui neutiquam Christianorum, sed ipsorummet Gentilium illicitam factionem esse planius hisque verbis demonstrat: « Haec coitio Christianorum merito sane illicita, si illicitis par: merito damnanda, si non dissimilis damnandis: si quis de ea queritur eo titulo, quo de factionibus querela est, in cujus perniciem aliquando convenimus? Hoc sumus congregati, quod et dispersi; hoc universi, quod et singuli, neminem laedentes, neminem contristantes. Cum probi, cum boni coeunt, cum pii, cum casti congregantur, non est factio dicenda, sed curia. At e contrario illis nomen factionis accommodandum est, qui in odium bonorum et proborum conspirant, qui adversus sanguinem innocentium, scilicet Christianorum, conclamant » (Tertull. Apolog. cap. 39 et 40, pag. 36) . Sed de his plura, ubi de hoc Tertulliani libro disputabimus.
 
 
-[0520A] {#pl.3.0520a}
+[520A] {#pl.3.520a}
 Si Christianorum secta dici non potuit illicita factio, multo certe minus « desperata; » quando quidem « securi, » ut ait Minucius, « spe futurae felicitatis, fide praesentis Dei majestatis animamur. » Nulla igitur desperatione, sed certissima aeternitatis spe quaelibet tormenta pro religionis suae professione constantissime perferebant, immo iis, ut diximus, gloriabantur. Acrius vero urget Lactantius nequaquam Christianos, qui « corpori suo non parcunt, » sed ipsosmet gentiles debuisse desperatos vocari, cum « nihil desperatius esse possit, quam torquere ac dilaniare eum, quem scias esse innocentem » (Lactant. lib. v. Instit. cap. 9, pag. 485) . De his autem aliquid adhuc postea dicendum.
 
 
-[0520B] {#pl.3.0520b}
+[520B] {#pl.3.520b}
 Non jure potiori ethnici objectabant Christianos nationem esse latebrosam et lucifugam, in publicum mutam, in angulis garrulam. Suam enim doctrinam palam praedicabant, promptumque ethnicis erat illos, « audire publice. » nisi aut erubuissent impietatem criminaque sua patefieri, aut veram religionem sibi demonstrari timuissent.
 
 
-[0520C] {#pl.3.0520c}
+[520C] {#pl.3.520c}
 Objicienti dehinc Caecilio Christianos occultis se notis, atque insignibus agnoscere, tam vere, quam simpliciter respondet: « Nos non notaculo corporis, ut putatis, sed innocentiae ac modestiae signo facile dignoscimus. » A nobis tamen observatum est Carpocratianos in posteriore sectatorum suorum auriculae dexterae parte, quamdam impressisse notam, qua eos haud dubie a caeteris hominibs discernerent (Tom. I Appar. lib. II Dissertat., cap. 3, art. 3, § 12, pag. 293) . Sed neque Caecilius, neque Octavius de his aliisve haereticis loquuntur, sed de omnibus generatim Christianis, qui se invicem, ut ait auctor noster, non alio quam innocentiae et modestiae signo dignoscebant. De illorum innocentia ex hactenus dictis, et infra adhuc dicendis constat, quemadmodum et de eorumdem praecipue in Ecclesia consistentium, vel ad eam venientium modestia, ex iis quae in Clementis Alexandrini libros annotavimus (Tom. I Apparat. lib. III, Dissert. 1, cap. 6, art. 4, pag. 713) .
 
 
-[0520D] {#pl.3.0520d}
+[520D] {#pl.3.520d}
 Ad postremum tandem Caecilii, de mutua Christianorum dilectione, convicium respondet Minucius Christianos mutuo et sincero amore sese diligere tum quia alios odisse non noverant, tum etiam quia unius parentis fratres, ut etiam dixerat Tertullianus, et consortes fidei, speique cohaeredes erant. Instat vero Octavius hunc, qui maximi profecto aestimandus est, mutuum amorem ab Ethnicis exprobrari, quia « in mutua, » sicuti eos alloquendo asseverat, « odia saevitis; nec fratres vos, nisi plane ad parricidium recognoscitis, » vel ut mox laudatus a nobis Tertullianus ait, « ad occidendum alterutrum paratiores . . . . . . . quod apud ipsos omne sanguinis nomen de affectione simulatum » (Tertullian, loc. cit.) . At de his fusius in nostra ad hunc Tertulliani librum dissertatione (Tertullian. Apologet., cap. 39, pag. 35) . Interim vero de illa fraterna Christianorum charitate, et fratrum nomine, videsis Lucianum de Morte Peregrini, pag. 996, ac si lubeat, ea quae a nobis tom. super. pag. 473, ac pag. 999, observata sunt.
 
 ### ARTICULUS II. Quo jure Caecilius dixerit templa tamquam busta a Christianis despici, nullaque ipsis esse templa, nullas aras, nulla nota simulacra, et ineptae recentiorum Iconoclastarum cavillationes refelluntur.
 
 
-[0521A] {#pl.3.0521a}
+[521A] {#pl.3.521a}
 ARTICULUS II. Quo jure Caecilius dixerit templa tamquam busta a Christianis despici, nullaque ipsis esse templa, nullas aras, nulla nota simulacra, et ineptae recentiorum Iconoclastarum cavillationes refelluntur.
 
 
-[0521B] {#pl.3.0521b}
+[521B] {#pl.3.521b}
 Gravissimum profecto crimen illud Caecilio videbatur, quod Christiani templa diis gentilium dicata non secus ac busta despicerent: « Templa, aiebat ille, ut busta, » id est, ut hominum mortuorum sepulchra aspernantur. Quamvis enim vox « bustum » a verbo uro derivetur, ac locum, in quo mortuorum corpora comburi solebant, primitus significaverit; solet tamen a probis auctoribus pro sepulchro, quemadmodum hic ab auctore nostro, usurpari. Testem quemdam si postules, Tertullianum, ex quo sua Minucius hausisse videtur, tibi in medium illico adducemus, qui Ethnicis antea dixerat: « Nec minus templa, quam monumenta despicimus » (Tertull. lib. de Spectacul. cap. 13) . Vides sane « bustorum » significationem clare explicari a Tertulliano, ab eoque confirmari deorum templa a Christianis despici, tamquam defunctorum hominum sepulchra. Quidni ea hunc in modum contempsissent, cum Clemens Alexandrinus, et alii, sicut alibi annotavimus, deorum templa esse reapse mortuorum hominum sepulchra demonstraverit? (Tom. 1. Apparat. lib. III, dissert. 1. cap. 7, art. 3, pag. 72, et seqq.)
 
 
-[0521C] {#pl.3.0521c}
+[521C] {#pl.3.521c}
 Altera Caecilii querimonia criminatioque fuit, non solum deorum templa a Christianis contemni, verum etiam illis, ut securius mysteria sua occultarent, nulla esse templa, nullas aras, nullaque simulacra: Audi, quaeso, quomodo ille ipse de iis conqueratur: « Cur nullas aras habent, templa nulla, nulla nota simulacra . . . . Nisi illud, quod colunt, et interprimunt, aut puniendum est, aut pudendum? » Nonne autem eadem est apud Origenem Celsi ethnici querela, Christianos incusantis ararum, statuarum, templorumque dedicationes, seu potius positiones, et collocationes fugere? βωμοὺς, καὶ ἀγάλματα, καὶ νεὼς ἱδρύσθαι φεύγειν (Orig. lib. VIII, contr. Cels. pag. 389) .
 
 
-[0521D] {#pl.3.0521d}
+[521D] {#pl.3.521d}
 Quid ergo putas Minucium ad hanc respondisse accusationem? Ultro concedit nullas fuisse Christianis aras, nulla simulacra, immo nec ulla etiam templa ac delubra. Cur autem ea omnia non habuerint, hanc ille reddit rationem: « Putatis nos occultare, quod colimus, si delubra et aras non habemus. Quod enim simulacrum Deo fingam, cum si recte existimas, sit Dei homo ipse simulacrum? Templum quod ei extruam, cum totus hic mundus ejus opera fabricatus, eum capere non possit? Et cum homo latius maneam, intra aediculam vim tantae majestatis includam? » Haec ultima de templo verba ex hoc auctoris nostri loco transcripsit, atque ideo probavit Cyprianus (Cypr. de Idol. Vanit. pag. 15) .
 
 
-[0522A] {#pl.3.0522a}
+[522A] {#pl.3.522a}
 Aedicula autem, ut id obiter annotemus, erat sacellum aliquod, sive sacrae alicujus aedis appendix, aut loculamentum, ubi Dei alicujus simulacrum ei imago collocabatur. Unde Cicero: « Quid, inquit, cum Licinia virgo Vestalis . . . . . Aram, et aediculam, et pulvinar sub saxo sacro dedicasset? » (Cic. Orat. 29, pro Domo sua, pag. 427.) Apuleius vero: « In ipso meditullio Hipponae deae simulacrum residens aediculae » (Apulei. lib. III Metam., sub fin.) . Denique ut Plinium omittamus, certe Tertullianus, quemadmodum auctor noster, templa seu delubra, aras et aediculam his verbis distinxit: « Nec enim differt an extruas, vel exornes, si templum, si aram, si aediculam ejus instruxeris » (Tertullian., lib. de Idol. cap. 8, pag. 107) . Verumtamen uterque quodlibet templum designat aediculae nomine, quo quidem idcirco utitur, ut melius ostendat quanto infinita Dei majestate minus augustiusque sit.
 
 
-[0522C] {#pl.3.0522c}
+[522C] {#pl.3.522c}
 Alia itaque Minucius ac longe praestantiora Christianis, quam ethnicis templa, delubra, altaria, aras et victimas, aliaque longe sacratiora sacrificia fuisse testificatur: « Nonne, Deus, inquit, melius in nostra dedicandus est mente, in nostro imo consecrandus est pectore? Hostias et victimas Domino offeram, quas in usum mei protulit, ut rejiciam ei suum munus? Ingratum est, cum sit litabilis hostia bonus animus, et pura mens et sincera conscientia. Igitur qui innocentiam colit, Domino supplicat; qui justitiam, Deo libat; qui fraudibus abstinet, propitiat Deum; qui hominem periculo subripit, optimam victimam caedit. Haec nostra sacrificia, haec Dei sacra sunt. »
 Quemadmodum autem Caecilio Octavius, ita Origenes Celso itidem ethnico, ac eadem, ut paulo ante dicebamus, objicienti respondet, illum non videre,ὅτι βωμοὶ , « quod arae » , unicuique nostrum sit ipsa « mens sua, ex qua » sursum feruntur vere intelligibiles ac suave olentes suffitus, precesque ex pura conscientia:Ἀγάλματα δὲ καὶ πρέποντα Θεῶ, οὐκ ὑπὸ βαναύσων τεχνιτῶν κατεσκευασμένα . « Simulacra autem Deo dicanda sunt non labrorum opera, sed a verbo Dei dedolata, formataque in nobis, videlicet virtutes, ad imitationem primogeniti totius creaturae, in quo sunt justitiae, temperantiae, fortitudinis, sapientiae, caeterarumque virtutum exempla. Haec sunt statuae, ἀγάλματα, Deo dicandae in animis justitiam juxta praeceptum Dei, et fortitudinem, et pietatem, reliquasque virtutes exercentium » (Origen. lib. VIII, contr. Cels. pag. 389) .
 
 
-[0523A] {#pl.3.0523a}
+[523A] {#pl.3.523a}
 Pari itaque modo Minucius noster, et Origenes, atque alii ejusdem aetatis scriptores nostri, palam asserunt nulla Christianis fuisse templa et delubra, nullas sacras aedes, nullas aras, nulla simulacra. De iis autem omnibus uno eodemque modo illi loquuntur: immo vero si quid sit discriminis, illud est, quod Minucius ad verbum simulacra adjecit nota, quasi significare voluerit, Christianis nonnulla quidem fuisse simulacra, sed quae non erant nota, ac secreto et occulte servabantur.
 Sed vide, quaeso, ineptas Calvinianorum aliorumque Protestantium cavillationes, qui in antiquissimorum Patrum scriptis, quodcumque sibi placuerit admittunt, rejiciunt quod displicuerit. Palam enim vero cum Dallaeo fatentur Minucii nostri tempore, atque a primis Ecclesiae saeculis sua Christianis fuisse quidem templa, sed nullas aras, nullaque simulacra. At qua temeritate distinxerint ea, quae a vetustissimis illis scriptoribus non distinguuntur, parumper obsecro attendamus.
 
 
-[0523B] {#pl.3.0523b}
+[523B] {#pl.3.523b}
 Bene quidem est, quod Dallaeus aliique Protestantes concedant prima Ecclesiae aetate Christianos sua habuisse templa. Sed qua fronte id negassent, quod ab illis Ecclesiae Patribus certo certius asseritur? Tertullianus siquidem, uti alibi vidimus, diserte pronuntiat illis fuisse templa, quae post Apostolum Ecclesiarum nomine, a Calvinianis tamen rejecto, appellavit. Visne aliud illius, etiam contra catholicam Ecclesiam scribentis, testimonium? « Reliquas, inquit, libidinum furias, impias, et in corpora, et in sexus ultra jura naturae, non modo limine, verum etiam omni Ecclesiae tecto submovemus. » Jam vero annotavimus ea quoque graeco nomine έκκλησίαν, a Clemente Alexadrino nuncupari (Ap. p. 741, Tertul. lib. de Idol. cap. 7, pag. 107; et lib. de Virgin. veland. cap. 13, pag. 201; et lib. de Pudic. cap. 4, pag. 718, tom. 1. Apparat. pag. 713. Clem. Alex. lib. III. Paedag., cap. 11, pag. 255.)
 
 
-[0523C] {#pl.3.0523c}
+[523C] {#pl.3.523c}
 Nec minus evidenter id evincitur ex Christianorum synaxibus, quas in aedibus templisque, ut saepius vidimus, agere solebant: ac praeterea ex publica reorum poenitentia, qui ad fores Ecclesiae prostrati, fidelium preces ac sacerdotum clementiam implorabant. Denique hoc manifestissime probatur auctoritate Arnobii atque Lactantii, qui ethnicos idcirco vituperant, quod Christianorum conventicula et Ecclesias diruerint, aut combusserint. Plura autem de illa ecclesiarum eversione et instauratione narrat Eusebius easque vocat, προσευκτηρίων τοὺς οἴκους, « sacras aedes » , et ἐκκλησίας, « ecclesias » alibi vero τοὺς οἴκους ἐν οἷς συνήγοντο, « aedes suas, in quibus conventus peragebant, ac tandem οἴκους ἐκκλησίων, aedes ecclesiarum » (Arnob. lib. IV, contr. Gent. pag. 152. Lactan., lib. V, Inst. cap. 11. Euseb. lib. VIII. Hist. Eccl. cap. 2, pag. 293 et 294, Ibid. cap. 17, pag. 316. Ibid. lib. IX, cap. 9, pag. 362) .
 
 
-[0523D] {#pl.3.0523d}
+[523D] {#pl.3.523d}
 Sed quid opus est pluribus illud probari, quod certissimum est, nec ab adversariis nostris negari umquam potuit? Advertas igitur velim versipelle versutumque illorum ingenium. Confitentur Christianos sua quidem habuisse templa, non in nostrorum tamen, sed suorum dumtaxat formam. Nobis si non credas, ecce totidem Dallaei verba: « Neque enim sic accipienda est Minucii oratio, quasi nullae tum fuerint aedes, in quibus christianae communionis homines sacros conventus habuerint, quo et de rebus divinis edoceri, et communi Deo supplicare possent, qualia sunt, quae hodie Protestantium dicuntur templa » (Dallae, lib. I, de Imag. cap. 3, pag. 52) . At qua, amabo te, ille, aliique ejusdem sectae homines, ratione umquam probaverunt templa vetustissimorum Christianorum, suis, non vero nostris, fuisse similia? Ne minima quidem. Num ergo quia sicut Missae sacrificium, ita ex templis suis aras, et altaria, simulacra, et imagines penitus abstulerunt, inde antiquissima Christianorum templa suis similia esse venditant?
 
 
-[0524B] {#pl.3.0524b}
+[524B] {#pl.3.524b}
 Verum qua profecto facilitate probatum est aedificata ab illis templa, eadem plane evidentia demonstrari potest positas fuisse in illis veteribus templis et ecclesiis aras, et erecta altaria. Tertullianus enim illud hisce verbis disertissime declarat: « Nonne solemniter erit statio tua, si ad aram Dei steteris » (Tertull. lib. de Orat. cap. 14, pag 155) . Cyprianus vero non solum de altari, sed et sacrificio, quod adversarii nostri tam insolenter rejiciunt, haec in verba ad Furnenses scripsit: « Jam pridem in concilio episcoporum statutum, ne quis de clericis et Dei ministris tutorem, vel curatorem testamento suo constituat, quando singuli divino sacerdotio honorati, et in clerico ministerio constituti, non nisi altari et sacrificiis deservire, et precibus atque orationibus vacare debeant. » Tum deinde ait, ab antecessoribus suis episcopis decretum: « Ne quis frater excedens ex hac vita, ad tutelam vel curam clericum nominaret: ac si quis hoc fecisset, non offerretur pro eo, nec sacrificium pro dormitione ejus celebraretur. Neque enim apud altare Dei meretur nominari in sacerdotum prece, qui ab altari sacerdotes et ministros voluit avocare. Et ideo Victor cum presbyterum ausus sit tutorem constituere, non est quod pro dormitione ejus apud vos fiat oblatio, aut deprecatio aliqua nomine ejus in Ecclesia frequentetur » (Cyprian. Epist. 1 ad Presbyt.) . Cernis certe ab eo altare et sacrificium ab Christianorum precibus, deprecationibus et orationibus distingui. In illorum ergo Ecclesiis vera ac proprie dicta erant altaria, ac sacrificium pro mortuis fieri tum solebat.
 
 
-[0524D] {#pl.3.0524d}
+[524D] {#pl.3.524d}
 Alia autem ad Cornelium papam Epistola scribit rejectum Novatianorum, qui eum falso accusabant, librum « considentibus Dei sacerdotibus, et altari posito » (Idem, Epist. 45, pag. 87) . Atque ut alia bene multa, in ejus scriptis cuique obvia praetermittamus, Lucio papae, de illius ab exsilio reditu, gratulatur; quandoquidem « magis crevit sacerdotalis auctoritas, ut altari Dei assistat antistes. » Sed illud a nobis hoc jam probatum est, quod etiam celeberrimus horum Cypriani operum editioni praefectus, licet Anglicanae ecclesiae sectator, ultro palamque confitetur. Tam igitur certum est in Christianorum ecclesiis sive templis posita fuisse altaria, quam aedificatas ab eis Ecclesias, in quibus suos, uti fatetur Dallaeus, sacros conventus habebant. Nam sicut ille ait, « non modo ex Eusebii Historia, sed ex aliis aliquot veteris Ecclesiae monumentis satis constat, jam tum Christianis fuisse sacras hujus generis aedes, quibus si uspiam caruerunt, id factum paganorum vi ac injuria, praeter fas eam piis hominibus copiam ac libertatem invidentium, non autem ulla Christianorum ipsorum religione » (Dallae, lib. I, de Imaq. cap. 3, pag. 52, et seqq.) .
 
 
-[0525A] {#pl.3.0525a}
+[525A] {#pl.3.525a}
 Sed dic, quaeso, mi Dallaee; fateris quod dissimulare amplius non potuisti, suas Christianis fuisse sacras aedes, negas altaria, negas simulacra, ubi fides? Nonne eodem plane modo dixit Minucius: « Cur nullas aras habent, templa nulla, nulla nota simulacra? » Cur ergo unum concedis, negas alterum? Numquid « fuit umquam » , ut tuis ipsis verbis utamur, « ulla vis major aut iniquior, quam ut tibi jus atque auctoritatem sumas, ipsas hominum, et quidem ante multa saecula mortuorum cogitationes pro arbitrio immutandi » (Dallae, de Imaginib. lib. I, pag. 52) . Minus enim Minucius negare videtur Christianis fuisse templa et altaria, quam simulacra. Non enim inconsiderate addidit Caecilius, « nota simulacra » , id est, ut diximus, quae publica, aliisque cognita essent. Satis autem a nobis demonstratum est, a Christianis constructa fuisse templa et altaria, in quibus sacrificium verum facere consueverant. Qua autem idem Dallaeus ratione illos nulla simulacra et imagines habuisse contendat, jam videamus.
 
 
-[0525C] {#pl.3.0525c}
+[525C] {#pl.3.525c}
 Respondet ille « fieri posse » , ut Caecilius, quemadmodum alius quilibet gentilis, ambiguus haeserit utrum Christiani, « turpis et inhonestae formae numen in arcano colerent. » Nam ibidem Caecilius ipse dixit: « Abscondere quidquid illud colunt, magnopere nituntur. » Itane vero quia putas illud « fieri posse » , jus tibi sumis inde concludendi nec hunc gentilem, nec Minucium christianum negavisse quidem sua Christianos habuisse templa, et aras, sed tantum simulacra, de quibus uno eodemque modo loquuntur? Unde vero accepisti Ethnicis minus nota fuisse Christianorum simulacra, quam sacras aedes, quas occulte tantum adire consueverant?
 
 
-[0525D] {#pl.3.0525d}
+[525D] {#pl.3.525d}
 Urget tamen Dallaeus facile promptumque fuisse Octavio respondere, quaedam Christianis fuisse simulacra et altaria, sed longe ab Ethnicorum simulacris et altaribus diversa. Tantum autem abest, ut ita responderit, quin immo dicat nullum exstruendum Deo templum, quem non totus mundus, multo minus una aedicula includere potest: sed bonum animum, puram mentem, sinceram conscientiam optimas esse et litabiles Deo hostias ac victimas, denique hominem esse Dei simulacrum.
 Verum nihil plane hoc responso levius ac futilius. Nam Judaei et Gentiles, apud quos tot aras, victimas et sacrificia facta fuisse nemo nescit, eodem ac Minucius loquendi modo utuntur. In Philonis siquidem Judaei « de victimis, » libro haec legimus: Τοῦ Θεοῦ θυσιαστήριον ἐστιν ἡ ἐυχάριστος τοῦ σοφοῦ ψυχὴ, παγεῖσα ἐκ τελέιων ἀριθμῶν ἀτμετων καὶ ἀδιαιρέτων. « Dei altare intelligitur grata sapientis anima, compacta ex numeris solidis et individuis. » At longe plura eam in rem paulo ante scripserat (Philon., lib. de Victim., pag 851) .
 
 
-[0526A] {#pl.3.0526a}
+[526A] {#pl.3.526a}
 Gentilis vero Seneca, a Lactantio citatus: « Non est beneficium ipsum, inquit, quod numeratur, aut traditur. Sicut nec in victimis quidem, licet opimae sint, auroque praefulgeant, deorum est honos, sed pia ac recta mente venerantium » (Senec., lib. I, de Benef., cap. 6; Lactant., lib. VI, Institut., cap. 25, pag. 638) . Quin etiam prius Cicero: « Cultus, aiebat, deorum est optimus, idemque castissimus, plenissimusque pietatis; ut eos semper pura, integra, et incorrupta, et mente, et voce veneremur » (Cic., lib. II, de Nat. Deor., pag. 224, lin. 42) . Si plura velis, adi Porphyrium aliosque plures a Le-caloperio, in hunc Ciceronis locum citatos. At quis umquam dixerit Judaeos, aut gentiles, his verbis negavisse apud suos vera fuisse altaria, aras, victimas, sacrificia. (Porphyr., lib. II. de Abstin. animal. sub fin.; Lescalop., in lib. II, de Nat. Deor., § 72, pag. 347.)
 
 
-[0526B] {#pl.3.0526b}
+[526B] {#pl.3.526b}
 Quid vero facies Tertulliano, quem tam presso vestigio Minucius prosequitur? Nonne ipse quoque scripsit: « Nec minus templa, quam monumenta despicimus, neutram aram novimus, neutram effigiem adoramus? » (Tertull., lib. de Spectac., cap. 13, pag. 96.) Nonne ibi tam aperte, quam Minucius ulla prorsus Christianis templa, aras et simulacra fuisse abnuit? Nonne etiam alibi ethnico Scapulae respondet: « Sacrificamus pro salute Imperatoris, sed Deo nostro et ipsius, sed quomodo praecepit Deus, pura prece? » (Idem, lib. ad Scapul., cap. 2, pag. 86.) Numquid idcirco negavit Christianos omnibus omnino caruisse templis, aris, et altaribus? Minime quidem, sicuti aliis paulo ante citatis probatum est illius verbis, et ab ipso Dallaeo concessum.
 
 
-[0526C] {#pl.3.0526c}
+[526C] {#pl.3.526c}
 Necesse est igitur, ut dicamus a Minucio nostro, Tertulliano aliisque eodem modo loquentibus, illud uno concedi sensu, et alio negari. At quoniam contra ethnicos disputabant, idcirco negaverunt Christianos gentilium more habuisse templa, in quibus fictitios deos colebant, et eos habitare arbitrabantur, vel aras et altaria, ad caedendas offerendasque eis victimas, sed habuisse sacras aedes et altaria, in quibus christiano ritu verum Deum colebant, incruentumque faciebant sacrificium. Nihil ergo dictu absurdius, quam citatis Minucii verbis, uti garriebat Dallaeus, excludi « Romanorum, » ita invidiose Catholicos haereticus homo appellat, « hominum » altaria, quia ipsi ejusque sodalibus sacrificium eucharisticum auctoritate propria rejicere placuit. Jam enim certissimo veterum Patrum testimonio ostendimus Minucii tempore in Christianorum templis sive Ecclesiis posita fuisse altaria, factumque sacrae Eucharistiae sacrificium. Quod quidem postea Augustinus disertissime asseverat (August. lib. VIII, de Civit., cap. 27, pag. 217; et lib. X, cap. 20, pag. 255) .
 
 
-[0527A] {#pl.3.0527a}
+[527A] {#pl.3.527a}
 Eadem porro cum sint Minucii et Tertulliani de templis, et altaribus, atque de simulacris verba, eodem sane modo explicanda sunt. Negant itaque ulla apud Christianos fuisse simulacra, qualia videlicet ethnici deorum suorum construxerant. At hanc fuisse Minucii mentem non solum ex hactenus dictis, sed tota etiam inter ipsum ac Caecilium disputatione colligitur. Caecilius quippe objiciebat nulla Christianis, quemadmodum gentilibus fuisse falsorum deorum, sicut templa, ita nec simulacra. Fatetur autem Minucius rem profecto sic se habere. At quomodo non negat iis fuisse alia quam fictitiorum deorum templa, ita etiam nec alia quam ipsorum ab illis facta simulacra inficiatur.
 
 
-[0527B] {#pl.3.0527b}
+[527B] {#pl.3.527b}
 Neque urgeas omnia a Minucio omnino simulacra et imagines excludi, quandoquidem respondet: « Quod simulacrum Deo fingam, cum si recte existimes, sit Dei homo ipse simulacrum? » Nam de templis similiter, uti annotavimus dixerat: « Templum quod ei exstruam, cum totus hic mundus, ejus opere fabricatus, cum capere non possit? » Atqui Dallaeus, aliique ejusdem sectae homines, confiteri coguntur, his posterioribus verbis vera Christianorum templa non excludi. Ergo similiter fateantur necesse est, prioribus ejusdem Minucii verbis non alia excludi, quam falsorum deorum simulacra, statuas et imagines, quae a Christianis sine idololatria ferri non poterant. De his porro Christianorum imaginibus et simulacris, eorumque usu in superioribus nostris dissertationibus egimus, ac plura a Petavio, Thomassino et aliis pluribus tradita legere poteris (tom. I, Apparat., pag. 747 et seqq.; Petav., tom. V, Theolog. dogmat., lib. XV, cap. 11, et Thomass., lib. XII; Theol dogmat. de Incarnat., cap. 7, et seqq.) . Quid autem auctor noster de exhibito a Christianis cruci Christi cultu et honore statuerit, in quarto subsequenti articulo investigandum est.
 
 ### ARTICULUS III. Quomodo Octavius refellat Caecilium objicientem a Christianis coli hominem cruci pro facinore affixum, ubi de suprema Christi divinitate: quam perspicue idem Octavius ostendat ab Aegyptiis scelestum hominem, et a Romanis reges et imperatores divino cultu honoratos, ac per illorum genios juratum; utrum vero Christianis per eorum salutem jurare fas fuerit.
 
 
-[0527C] {#pl.3.0527c}
+[527C] {#pl.3.527c}
 ARTICULUS III. Quomodo Octavius refellat Caecilium objicientem a Christianis coli hominem cruci pro facinore affixum, ubi de suprema Christi divinitate: quam perspicue idem Octavius ostendat ab Aegyptiis scelestum hominem, et a Romanis reges et imperatores divino cultu honoratos, ac per illorum genios juratum; utrum vero Christianis per eorum salutem jurare fas fuerit.
 
 
-[0527D] {#pl.3.0527d}
+[527D] {#pl.3.527d}
 Christianos duplicis adhuc sceleris Caecilius arguit: « Qui hominem, inquit, summo supplicio pro facinore punitum, et crucis ligna feralia eorum caerimonias fabulantur, vel potius, fabulatur, congruentia perditis sceleratisque tribuit altaria; ut id colant, quod merentur. » Audis sane quomodo gentiles duplicis adhuc nefarii, uti putabant, cultus Christianos condemnaverint; primo quod hominem crucis supplicio sua propter scelera affectum; secundo quod crucem, ferale supplicii illius instrumentum, colerent ac venerarentur.
 
 
-[0528A] {#pl.3.0528a}
+[528A] {#pl.3.528a}
 At Minucius utramque illam criminationem falsam esse singulatim ostendit. Ad priorem enim quod spectat, palam ille constanterque asseverat gentiles falli omnino, totaque errare via, qui in suum induxerant animum, hominem terrenum, ac cruci sua propter crimina suffixum, meruisse aut potuisse a Christianis Deum credi, atque eo titulo divinum ipsi ab illis tribui honorem. Persuasissimum quippe iidem Christiani habebant eos prorsus esse miserabiles, qui spem in mortali ponunt homine, quo mortuo, quod ab illo exspectare poterant, auxilium omne finitur.
 Sed ipsemet Minucius audiendus est: « Quod religioni nostrae hominem noxium, et crucem ejus asscribitis, longe de vicinia erratis, qui putatis Deum credi, aut meruisse noxium, aut potuisse terrenum. Nae ille miserabilis, cujus in homine mortali spes omnis in ititur; totum enim ejus auxilium cum extincto homine finitur. » Praefracte igitur negat a Christianis coli, noxium hominem ac morte merito mulctatum.
 
 
-[0528B] {#pl.3.0528b}
+[528B] {#pl.3.528b}
 Quid ergo? Numquid Minucius tam certo affirmare potuit omnem prorsus cultum, ac venerationem Christo Servatori a Christianis denegatum, nullamque prorsus in illo spem habuisse? Nemo sane homo id umquam crediderit. Cum certum itaque et exploratum sit Christianos et coluisse Christum, et in eo, qui pro ipsis mortuus fuerat, spem collocasse, quid inde colligas, nisi pro rato fixoque Minucium posuisse, Christum a sectatoribus suis revera coli, non quidem sicut hominem, a quo mortuo nihil amplius sperandum, sed sicut Deum, in quo, utpote vero et immortali Deo, spem maximam semper habebant? Nonne autem inde, ut id obiter observemus, recte colligi potest persuasum Minucio prorsus fuisse Christum esse verum summumque Deum, atque ejusdem cum aeterno Patre suo substantiae? Nam ille, uti supra ostendimus, constantissime docuit, unum dumtaxat esse Deum. Ubi ergo Christum Deum agnovit, ibi ipsum profecto unum eumdemque cum Patre suo Deum confessus est.
 
 
-[0528C] {#pl.3.0528c}
+[528C] {#pl.3.528c}
 Petavius ergo ex iisdem Minucii verbis, sed alia ratione probare conatur, agnitam ab illo fuisse supremam Christi divinitatem (Petav., tom. II, Theolog. dogmat., praef., cap. 5, § 3) . Censet enim vir doctus illum fateri verum Deum esse Christum, eoque nomine coli a Christianis, quemadmodum ethnici deos suos venerabantur. Sed doctissimi viri pace nobis dicere liceat, paulo enodatius explicandum quomodo illud ex paucis, quae integra retulimus, Minucii verbis colligi possit. At haec videtur esse illius argumentatio. Erratis, ethnici, qui putatis hominem, mere terrenum ac noxium a nobis Deum credi. Nam credimus Christum non modo innoxium hominem, sed verum etiam fuisse Deum, in quo spes nostra firmissime innititur.
 
 
-[0528D] {#pl.3.0528d}
+[528D] {#pl.3.528d}
 Christiani siquidem ab ethnicis judicibus interrogati, nec imminentium suppliciorum metu deterriti, constanter, sicut Plinius ad Trajanum Imperatorem scripsit, respondebant: « Carmen Christo, quasi Deo, dicere secum invicem, » id est, Christo, quem verum Deum esse asserebant, et quales, uti visum Petavio, ethnici esse deos suos arbitrabantur (Plin., Epist. 101) .
 
 
-[0529A] {#pl.3.0529a}
+[529A] {#pl.3.529a}
 Tum deinde Minucius ethnicorum argumentum in ipsos retorquet ac demonstrat ab illis hunc ipsum, quem Christianis falso exprobrabant, religiosum cultum mero homini revera exhiberi. Nam Aegyptii, inquit ille, unum hominem selectum de omnibus consulebant, « illum propitiabant, » atque ipsi, quem dicebant esse Deum, caedebant victimas. Quam autem verum id sit, docebit te Porphyrius, qui ad Anebonem haec, sicut Eusebius refert, scripsit in verba: « Homini quoque circa pagum, quem Anabin vocant, divinos honores tribuunt, eique sacrificium offerunt, et impositas altaribus hostias adolent. » Ἂνθρωπον σέβουσι, κατ Ἄναβιν κώμην, ἐν ἧ καὶ τούτω θύεται, καὶ ἐπὶ τῶν βωμῶν τὰ ἱερὰ ἐκκαίεται. « Ille vero postea tantum comedit, quae sibi ex privato penu, tamquam privato homini parata et apposita fuerint » (Euseb., lib. III, Praepar. Evang., cap. 3, pag. 94) . Eadem ille, nullo auctore citato, repetit, sicut postea Theodoretus, qui Porphyrii quidem citat Epistolam, illiusque sensum, sed non verba exhibet (Theodoret., tom. IV, Serm. 3, de Angel. et daemon., pag. 516) .
 
 
-[0529B] {#pl.3.0529b}
+[529B] {#pl.3.529b}
 Alio adhuc argumento Minucius ethnicos ac potissimum Romanos ejusdem impietatis coarguit. Non suis enim tantum principibus et regibus, tamquam diis, turpiter adulabantur: sed eorum etiam numen invocabant, ad eorum imagines supplicabant, implorabant ipsorum daemonem, ac tutius illis erat, per Jovis, quam regis sui genium jurare.
 
 
-[0529C] {#pl.3.0529c}
+[529C] {#pl.3.529c}
 De scelerata illa adulatione, qua mortuos Imperatores suos Romani deorum numero adscribebant, haec apud Justinum Martyrem legimus: Καὶ τί γὰρ ἀποθνήσκοντας παρ ὑμῖν αὐτοκράτορας ἀπαθανατίζεσθαι ἀξιοῦντες, καὶ ὁμνύντα τινὰ προάγετε ἑωρακέναι ἐκ τῆς πυρᾶς ἀνερχόμενον εἰς τὸν οὐρανὸν τὸν κατακαέντα Καίσαρα. « Morientes apud vos Imperatores semper immortalitati consecrare dignamini, producentes quempiam, qui jurejurando confirmet vidisse se e rogo in coelum ascendere ardentem Caesarem. » Postea vero: « Et qui apud vos moriuntur, Imperatorum imagines forma ista consecratis, et deos inscriptionibus nominatis » (Justin., martyr., Apolog. I, pag. 67-90) . Sed haec impia Imperatorum Romanorum apotheosis nemini plane, qui vel primoribus labris aliquam illorum historiam attigerit, incognita esse potest. Non ibi tamen stetit prorsus detestanda ethnicorum adulatio, sed iisdem suis Imperatoribus, adhuc vivis. uti Julio Caesari, Octaviano Augusto, aliisque, exstruxerunt templa, et aras, atque sacerdotes creaverunt (Sueton., in Vita Julii Caes., § 76; et in Vita August., § 52. Cornel. Tacit., lib. III, Annal., circ. med.) .
 
 
-[0529D] {#pl.3.0529d}
+[529D] {#pl.3.529d}
 Suos autem Imperatores adhuc viventes, aut post mortem, deos a se renuntiatos, magis verebantur, quam antiquiores, longoque jam a tempore a suis consecratos patribus. Cur ergo? Quia « tutius, » inquit Octavius, eis erat, « per Jovis genium pejerare, quam regis. » Ibi autem ille praeeuntem proculdubio secutus est Tertullianum, cujus haec ipsa verba legisse videtur: « Citius apud vos, gentiles, per omnes deos quam per unum genium Caesaris pejeratur » (Tertullian., Apolog, cap. 28) .
 
 
-[0530A] {#pl.3.0530a}
+[530A] {#pl.3.530a}
 Certo quidem certius est jam ab Augusti imperatoris tempore morem invaluisse, ut ii per nomen sive genium Imperatoris jurarent. Etenim Horatius eumdem Augustum alloquendo, sic canebat: Paesenti tibi maturos largimur honores, Jurandasque tuum per nomen ponimus aras. (Horat., l. II, Epist, l, v. 15 et 16.) Audis certe et positas, sicut proxime diximus, Augusto adhuc viventi aras, ac per nomen, id est, genium ejus ethnicos jurasse. Postquam vero ille fato functus fuisset, Claudius Caesar, teste Suetonio, « Jusjurandum neque sanctius sibi, neque crebrius instituit, quam per Augustum » (Sueton., in Vita Claud., § 11) , id est, per ejus genium et nomen. Quam sacrum autem ac religiosum fuerit hoc jusjurandum si tibi adhuc probari aveas, disces utique ex his Taciti verbis: « Aubrio crimini dabatur violatum perjurio nomen Augusti. Quae ubi Tiberio notuere, scripsit consulibus . . . . . . . . . jusjurandum perinde aestimandum, quam si Jovem fefellisset » (Tacit., lib. I, Annal. ante fin.) .
 
 
-[0530B] {#pl.3.0530b}
+[530B] {#pl.3.530b}
 Neque porro per solius Augusti, sed aliorum etiam Imperatorum genium gentiles jurare consueverant. Perversissimi siquidem hujus moris locupletissimus testis nobis est Apuleius. Cum enim Magistratus hortulanum quemdam quaererent, atque ubi esset sciscitarentur: « Militones, inquit, ibi nec uspiam delitescere adjurantes, genium principis contendebant » (Apulei. lib. IX, Metamorph. sub fin.) . Caligula insuper multos, Suetonio teste, gravibus poenis affecit: « quod numquam per genium suum dejerassent » (Suet., lib. IV, § 27) . Denique, ut plura omittamus, narrat Tertullianus, perduelles. qui a Cassii et Albini partibus stabant, per genios pejerasse Imperatorum (Tertullian., Apologet., cap. 35, et lib. ad Scapul., cap. 2, pag. 85) .
 
 
-[0530C] {#pl.3.0530c}
+[530C] {#pl.3.530c}
 Sed impium illud jusjurandum Christiani detestabantur. Quamobrem Polycarpus, quemadmodum aiebat Eusebius, numquam a tyranno cogi potuit, ut per Caesaris genium juraret (Euseb., lib. IV, Hist. Eccl., cap. 15, pag. 131 et seqq.) . Alii vero Christiani, sic uti idem Tertullianus testatur, irreligiosi, ac populi hostes propterea proclamati sunt, quod Caesarum imagines repropitiari, eorumque genios dejerare detrectaverint. Sed de Tertulliano adhuc aliquid suo loco dicendum (Tertullian., Apologet., cap. 32, p. 31, et lib. I, ad Nation., cap. 17, pag. 61) .
 
 
-[0530D] {#pl.3.0530d}
+[530D] {#pl.3.530d}
 Nonnulli porro a nobis fortassis inquirent cur Minucius tam confidenter pronuntiet ethnicos, « tutius, » vel sicut ait Tertullianus, « citius, » per Jovis, quam Imperatoris genium jurasse (idem, Apologet., cap. 28) . Duplicem itaque rationem illis dabimus. Prima est, quam Tertullianus nobis suggerit, gentiles minus deos suos timuisse, quam praesentem Imperatorum potestatem. Secunda vero, quia juramenti Deo praestiti, inquit Zozimus, condonatio divinae benignitati permissa erat (Zozim., lib. V, Histor. in fin.) . Qui vero per genium principis, vel in re aliqua minoris momenti, verbi gratia pecuniaria, pejerabat, is, sicuti Ulpianus annotavit, fustibus castigari jubebatur (Ulpian., lib. II, titul. 2, leg. 13, § Si quis) . Plura qui voluerit, ille adeat Brissonium, Hansenium Trelierum, et alios qui de veterum juramento, et Taffinum qui de genii cultu, ac per eum jurandi more scripserunt (Brisson., lib. VIII, de Formul. pag. 809; Hansen., de Jurament. veter., cap. 16; Taffin., de Anno saecul., etc., cap. 13) .
 
 ### ARTICULUS IV. Qua ratione Minucius dixerit cruces a Christianis nec coli, nec optari.
 
 
-[0531A] {#pl.3.0531a}
+[531A] {#pl.3.531a}
 ARTICULUS IV. Qua ratione Minucius dixerit cruces a Christianis nec coli, nec optari.
 
 
-[0531B] {#pl.3.0531b}
+[531B] {#pl.3.531b}
 Octavius ad secundam Caecilii de crucis cultu objurgationem duobus quoque modis respondet. Prius autem illius responsum his nec pluribus verbis comprehenditur: « Cruces nec colimus, nec optamus. » Sed id quo brevius, eo obscurius multis videbitur. Itane vero Christiani, inquies, nec ipsam quidem Christi crucem, nec ullam prorsus ejus imaginem colebant? Nonne crux Christi a Cyrillo Hierosolymitano vocatur, « τὸ σωτήριον τοῦ σταυροῦ ξύλον, salutare crucis lignum; et Eusebio, σωτήριον σημεῖον,, salutare signum, σωτήριον καὶ ζωοποιόν,, salutare ac vivificum, atque etiam, σωτήριον τροπαῖον,, salutare trophaeum, » Romanae urbis, imperii, ac totius orbis praesidium, cujus divinam potentiam Licinius Imperator ethnicus agnovit? (Cyrill. Hierosol., Epist. ad Constan. Imperat., pag. 247.) Quis autem dubitat tale crucis signum a christianis sincero cultu honoratum? Si quis tamen reluctetur, is audiat Eusebium, qui Constantinum Magnum summis laudibus ideo extollit, quia triumphale, uti ait, illud signum coluit τὸ νικοποιὸν ἐτίμα σημεῖον,, in quo vim divinitatis et memoratos ibi ab eodem Eusebio mirabiles effectus, saepius expertus fuerat (Euseb., lib. I, de Vita Constant., cap. 31, pag. 423; lib. II, cap. 16, p. 451; lib. IV, cap. 21, pag. 535; et Orat. de Laudib. Constant., pag. 627 et 628) . Ambrosius vero haud dubitanter pronuntiat Christi crucem ab Helena, ejusdem Constantini matre, in capite regum locatam; « ut in regibus adoretur » (Ambros., orat. de Obit. Theodos., § 46, pag. 1211) . Hieronymus vero ait Paulam « prostratam ante crucem, quasi pendentem Dominum cerneret, adorasse » (Hieron., Epist. 86, seu Epitaph. Paulae, pag. 673) .
 
 
-[0531D] {#pl.3.0531d}
+[531D] {#pl.3.531d}
 Quid plura? Julianus Apostata Christianos, quemadmodum Caecilius, objurgabat quod coelitus delapsum Jovis ac Martis clypeum irridentes ac contemnentes, crucis signum venerabantur. At illi respondet Cyrillus Alexandrinus, τὸ σωτήριον ξύλον, « salutare lignum,τοῦ τιμίου σταυροῦ , honorandae crucis, » refricare beneficiorum omnium in nos Christi morte collatorum memoriam (Cyrill. Alexandr., lib. VI, contr. Julian., pag. 194 et seqq.) . Quis autem dubitet longe aequius justiusque esse hujus salutaris signi, quam horrendorum ac turpissimorum flagitiorum a diis admissorum depictas in parietibus colere imagines?
 
 
-[0532A] {#pl.3.0532a}
+[532A] {#pl.3.532a}
 Sed si res ita se habuerit, qua Minucius ratione dicere potuit: « Cruces nec colimus, nec optamus. » Quidam autem male ibi legerunt « oramus. » Alii auctoris nostri sensum perspectum satis non habentes, corrigendum censuerunt, et revera scribi voluerunt, « horremus. » Sed haec omnia contra codicis manuscripti fidem, nec meliori sensu.
 Quid igitur, inquies, Minucius sibi voluit his verbis: « Cruces nec colimus, nec optamus, » aut quomodo ea possunt explicari? Certum autem videtur illa non de ipso vero crucis Christi stipite et ligno, de quo jam citati a nobis Ambrosius et Hieronymus loquuntur, posse intelligi. Illius enimvero tempore vera illa crux Domini ab Helena, Constantini Magni matre, nondum reperta fuerat.
 
 
-[0532B] {#pl.3.0532b}
+[532B] {#pl.3.532b}
 Quapropter ibi vel de hujus sacrae crucis signo et imagine, vel de aliorum sceleratorum hominum crucibus proculdubio loquitur. Atqui hoc secundo significatu verba ejus posse accipi inde haud absurde quis colliget, quod sicut « ethnici, » teste Origene, « legentes » Christi historiam, opinati sunt Christianos omnibus in crucem actis aliquam exhibere venerationem; ita etiam falso crediderunt, illos quaslibet cruces revereri (Origen., lib. II, contr. Cels., pag. 87) . Huic autem explicationi favere videtur et Caecilii redargutio, et Minucii responsum. Uterque enim non de cruce aliqua singulariter, sed generatim de crucibus sermonem fecit. Potuit autem Minucius recte omnino dicere Christianos hominum, ob scelera morte damnatorum, cruces nec colere, nec optare.
 
 
-[0532C] {#pl.3.0532c}
+[532C] {#pl.3.532c}
 Si quis vero haec ipsius verba de verae Christi crucis imaginibus exponenda esse arbitretur, hanc proculdubio existimabit esse ejus mentem ac sensum. Cruces aut ligneas, aut cujusvis materiei non colimus; quia ipsum lignum, aut aliam similem materiam non honoramus, sed crucem videndo, omnem nostrum cultum, ad ipsummet, qui in cruce pependit, Christum referimus. Nec explicatio illa quibusdam nimis violenta censebitur. Ambrosius enimvero, qui veram crucem Christi, uti observavimus, in regibus dixit adorari; paulo ante de illa ipsa sic scripserat: Helena « invenit titulum » crucis, « Regem adoravit, non lignum utique, quia hic gentilis est error, et vanitas impiorum: sed adoravit illum, qui pependit in ligno, scriptus in titulo » (Ambros., orat. de Obit. Theodos., § 46, pag. 1211) .
 
 
-[0532D] {#pl.3.0532d}
+[532D] {#pl.3.532d}
 Verum si ea sit auctoris nostri mens, quo jure adjecit, « nec optamus? » Quid enim Christianis optabilius, quam crucis Christi videre effigiem, aut pro Christo subire crucis supplicia? Responderi potest, Minucii verbum « colimus, » ad prius Caecilii, « adorandae; » atque « optamus, » ad « subeundae cruces » referri, ita ut hic sit sensus: Cruces non optamus, aut quaerimus; sed si a tyrannis capti, eas subire cogimur, lubenti animo patimur, et optamus crucis supplicio vitam finire. Eodem autem sensu Tertullianus: « Plane volumus pati, verum eo more, quo et bellum nemo quis lubens patitur, cum et trepidare et periclitari necesse sit; tamen praeliatur omnibus viribus, et vincens in praelio gaudet, qui de praelio querebatur (Tertullian., Apologet., cap. 50) . » At dissimulare non possumus, hac secunda interpretatione vim aliquam Minucii verbis afferri. Etenim una eademque vox simul signum dumtaxat crucis, et veram crucem significabit. Vide igitur qua ratione huic expositioni altera praeferenda sit.
 
 
-[0533A] {#pl.3.0533a}
+[533A] {#pl.3.533a}
 Caeterum quidquid de horum Minucii verborum sensu pronuntietur, negari certe non potest Christianos ejus tempore cultum aliquem reddidisse Dominicae crucis signo. Frontibus quippe suis illud saepissime imponebant, virginemque Eustochium Hieronymus hortatur: « Ad omnem actum, ad omnem incessum manus pingat Domini crucem; » atque aliam quoque virginem: « Crebro signaculo crucis munias frontem tuam, ne exterminator Aegypti in te locum reperiat, sed primogenita, quae apud Aegyptios pereunt, in tua mente salventur » (Hieronym., Epist. 18 ad Eustoch., pag. 46; et Epist. 97 ad Demetr., p. 790) Longe vero antiquiorem fuisse hunc Christianorum morem in sequentibus nostris dissertationibus demonstrabimus, ac eodem etiam crucis signo saepe saepius fugatos a Christianis daemones, sicut alia in dissertatione postea annotabimus (Dissert. in lib. Luc. Caecil. de Mort persecut., cap. 5. art. 2 et 3) . Quis itaque sanae mentis homo diffitebitur tributum a Christianis honorem crucis Christi signo, quo se creberrime ac singulis fere horis signabant, et cujus virtute tot tantaque miracula fieri mirabantur. Apage ergo ineptam Gronovii in hunc Minucii locum animadversionem, qua insulse asserit nullum cruci Christi tribuendum honorem. De illo autem adhuc postea agendum, de quo interim consulere poteris Petavium, Thomassinum, Gretserum, aliosque theologos sive scholasticos, sive controversiarum scriptores (Petav., tom. V, Theol. dogm., lib. XV, cap. 8. Thomass., lib. XII, Theol. dog. de Incarn., cap. 8; et Theolog. in Magist. Sentent., lib. III, diss. 9; et in D. Thom., III, part. quaest. 25) .
 
 ### ARTICULUS V. Quomodo Minucius telum ethnicorum, Christianis cultum crucis objicientium, in illos retundat, qui cruces in deorum simulacris, cantabris, vexillis, tropaeis honorabant, ac quarum signum in tumentibus navium velis, in jugo, et homine expansis brachiis orante repraesentatur.
 
 
-[0533C] {#pl.3.0533c}
+[533C] {#pl.3.533c}
 ARTICULUS V. Quomodo Minucius telum ethnicorum, Christianis cultum crucis objicientium, in illos retundat, qui cruces in deorum simulacris, cantabris, vexillis, tropaeis honorabant, ac quarum signum in tumentibus navium velis, in jugo, et homine expansis brachiis orante repraesentatur.
 
 
-[0533D] {#pl.3.0533d}
+[533D] {#pl.3.533d}
 Satis Minucio non fuit Ethnicos crucis cultum Christianis exprobrantes confutasse, sed id ipsum, quod inde conjiciebant telum, in illos sic retundit: « Vos plane ligneos deos consecratis, cruces ligneas, ut deorum vestrorum partes forsitan adoratis. Nam et signa ipsa, et cantabra, » (male aliqui scriptum volunt labara ) « et vexilla castrorum, quid aliud, quam inauratae cruces sunt et ornatae? Tropaea vestra victricia non tantum simplicis crucis faciem, verum et affixi hominis imitantur. » Videtur autem auctor noster haec delibasse ex Tertulliano, qui eodem prorsus modo illam ethnicorum de cultu cruci, a Christianis exhibito, vanam argumentationem refellit: « Qui crucis, » inquit, nos « religiosos putat, consecraneus erit noster, cum lignum aliquod propitiatur. Viderit habitus, dum materiae qualitas eadem sit. Viderit forma, dum id ipsum Dei corpus sit. Et tamen quanto distinguitur a crucis stipite Pallas Attica, et Ceres Pharia, quae sine effigie rudi palo, et informi ligno prostat? Pars crucis est omne robur, quod erecta statione defigitur: nos si forte integrum et totum Deum colimus. Diximus originem deorum vestrorum a plastis de cruce induci. Sed et victorias adoratis, cum in tropaeis cruces intestina sunt tropaeorum. Religio tota castrensis signa veneratur, signa jurat, signa omnibus deis praeponit. Omnes illi imaginum suggestus insignes, monilia crucum sunt, siphara illa vexillorum, et cantabrorum stolae crucum sunt. Laudo diligentiam: noluistis nudas et incultas cruces consecrare » (Tertullian., Apologet., cap. 16, pag. 17) . Alio autem in libro eadem, sed aliis verbis repetita legi ab omnibus possunt (idem, lib. I, ad Nation., cap. 12, pag. 58) .
 
 
-[0534B] {#pl.3.0534b}
+[534B] {#pl.3.534b}
 Cur autem Minucius dixerit ab ethnicis cruces ligneas, ut deorum suorum partes adorari, his intelliges ejusdem Tertulliani verbis. Cujusvis Dei « simulacrum, inquit, prius argilla deformat cruci et stipiti superstructa. In patibulo, » id est, cruce, « corpus Dei vestri dedicatur » (idem, Apologet., cap. 12, pag. 14. Idem, lib. I, ad Nation., cap. 12, pag. 58 et seqq.) . Quod quidem alio in libro planius clariusque explicat: sed quia longior ibi est, ad ejus librum te mittendum satius duximus. Neque tamen sine aliqua observatione praetermittendum est, adjectum a Minucio adverbium « forsitan » ante « adoratis. » Numquid enim illud omnino asseverare noluit, quoniam ethnici deorum suorum simulacra adorantes, ad suppositas eis cruces animum non advertebant? Quid vero, si illud ironice, atque idcirco affirmanter, quemadmodum Tertullianus, dixerit?
 
 
-[0534C] {#pl.3.0534c}
+[534C] {#pl.3.534c}
 Ante utrumque vero Justinus Martyr Ethnicis similiter objecerat « castrorum vexilla, et tropaea victricia » esse cruces, ut ait Minucius, vel sicut Tertullianus dixit « crucum stolas » (Justin. Apol. I, pag. 90) . Omnibus autem cum id satis compertum sit, nihil amplius addemus, nisi illa Hieronymi ad Laetam verba: « Vexilla militum crucis insignia sunt » (Hieronym. epist. 57, ad Laet. pag. 591) .
 
 
-[0534D] {#pl.3.0534d}
+[534D] {#pl.3.534d}
 Memorata vero ab auctore nostro, et Tertulliano « cantabra » erant signa, quae purpura, et auro ornata, in pompis et solemnitatibus cum deorum figuris per urbem ferebantur. Neque aliud inter cantabra et vexilla intercedebat discrimen, nisi quia haec vela tantum erant, colore suo notissima: cantabra vero ab illis discernebantur et colore suo, et carmine aliquo, vel nomine, quo grati aliquid ac jucundi significabatur.
 
 
-[0535A] {#pl.3.0535a}
+[535A] {#pl.3.535a}
 « Tropaea » porro erant capta hostium spolia, quae duplici veru, uno recto, et transverso altero, atque idcirco crucis effigiem referente, solebant imponi. Tropaeis autem ferendis praepositi vocabantur cantabrarii, quorum mentio in Theodosiano codice, in quem legendae sunt Gothofredi notae, et Bullingeri, de Spoliis Gallicis, animadversiones (Cod. Theodos. leg. 2 de Collegiatis, tom. V, pag. 192. Bulling. de Spol. Graec., cap. 3) .
 Pergit Minucius, et ait crucis signum naturaliter videri in navi, quae velis tumentibus vehitur, et in jugo, quo consuevit terra arari. Sed haec adhuc fusius explicat Justinus martyr. Navis autem antennam esse crucis signum Tertullianus Hieronymusque observarunt (Tertullian. lib. advers. Judaeos, cap. 11. Hieronym. Epist. ad Heliod.) .
 
 
-[0535B] {#pl.3.0535b}
+[535B] {#pl.3.535b}
 Aliud porro naturale crucis signum est homo « manibus, » uti ait Tertullianus, « expansis » vel quemadmodum Minucius noster loquitur: « Homo qui, porrectis manibus, Deum pura mente veneratur » (Tertull. lib. II, ad Nation., cap. 12) .
 Sed quorsum, inquies, ex hoc exemplo contra Ethnicos ille disputavit? Numquid et hi ethnici expansis etiam manibus preces fundebant? Ita sane; nec preces tantum, sed et sua hoc ritu faciebant vota, quemadmodum plurimis quorumlibet scriptorum testimoniis probatu facillimum est. Virgilius siquidem de Anchise cecinit: At Pater Anchises oculos ad sidera laetus Extulit, et coelo palmas cum voce tetendit: Jupiter omnipotens, precibus si flecteris ullis, etc. (Virgil., l. II Aeneid., v. 687 et seqq.) Sequenti autem in libro: Corripio e stratis corpus, tendoque supinas Ad coelum cum voce manus, et munera libo Intemerata focis. (Virgil., l. III Aeneid., v. 176 et seqq.) Paulo post vero dicit ab eodem Auchise passis, id est, extensis manibus numen invocatum: At Pater Anchises passis de littore palmis, Numina magna vocat. (Ibid., v. 263.) Quid plura? Ipse alibi de alio cecinit: Respicit ignarus rerum ingratusque salutis, Et duplices cum voce manus ad sidera tendit: Omnipotens genitor, etc. (Idem, l. X, v. 666 et seqq.) Ovidius etiam de nauclero tempestatis tempore: Ipse gubernator tollens ad sidera pulmas, Exposuit votis, immemor artis, opem. (Ovid., l. I Trist., Eleg. 10). Alibi vero: . . . . . . . . Hic votis numen adorat, Brachiaque ad coelum, quod non videt, irrita tollens, Poscit opem. (Idem., l. II, Metamorph., 58.) Plura si velis, tibi suppeditabit Brissonius (Brisson., lib. II, de Formul., pag. 44 et 118) . Non solum autem gentiles, sed Moyses etiam, Israelitis contra Amalecitas pugnantibus, « cum levaret, » scilicet ad coelum manus, ac Deum pro eis precaretur, « vincebat Israel » (Exod., cap. XVII, 11) .
 
 
-[0536A] {#pl.3.0536a}
+[536A] {#pl.3.536a}
 Christianorum vero eumdem fuisse morem perspicue docet Tertullianus: « Illuc, » id est, coelum, « suspicientes Christiani, inquit, manibus expansis, quia innocuis; capite nudo, quia non erubescimus; denique sine monitore, quia de pectore oramus (Tertull., Apolog, cap. 30) . Alio quoque in libro scribit: « Nos vero non attollimus tantum manus, sed etiam expandimus e dominica passione modulatum, et orantes confitemur Christo » (Idem, lib. de Orat., cap. 11) . At de his Tertulliani verbis nos suo loco.
 Ambrosius etiam ubi sanctissimae Agnetis martyrium describit: « Si ad aras, ait ille, invita traheretur, tendere Christo inter ignes manus, atque in ipsis sacrilegis focis tropaeum Domini signare victoris, » id est, dominicae crucis signum, uti ibidem annotavimus (Ambros., lib. II, de Virgin., cap. 2, § 7, pag. 148) .
 
 
-[0536B] {#pl.3.0536b}
+[536B] {#pl.3.536b}
 Denique ut alios complures missos faciamus, Prudentius cecinit ex martyrum Fructuosi, Aurelii, et Eulogii manibus, quas ad Deum in flammis tollebant, vincula excidisse: Non ausa est cohibere poena palmas, In morem crucis ad Patrem levandas, Solvit brachia, quae Deum precentur (Prudentius in Hymno Fruct., etc., p. 187.) Nec mirum sane; quandoquidem Paulus in prima ad Timotheum epistola scripserat: « Volo viros orare in omni loco, levantes puras manus » (Paul. Epist. I, ad Tim., cap. II, 8) .
 
 
-[0536C] {#pl.3.0536c}
+[536C] {#pl.3.536c}
 Recte igitur ex his auctor noster concludit: « Ita signo crucis aut ratio naturalis innititur, aut vestra, » scilicet gentilium, « religio formatur. »
 
 ### CAPUT XIII. ALIA INIQUISSIMARUM CAECILII ACCUSATIONUM CAPITA EXPENDUNTUR.
@@ -2204,170 +2203,170 @@ CAPUT XIII. ALIA INIQUISSIMARUM CAECILII ACCUSATIONUM CAPITA EXPENDUNTUR.
 ARTICULUS PRIMUS. Quanta injustitia Caecilius vitio Christianis vertat, quod honestis voluptatibus, spectaculis, pompis, circensibus et gladiatoriis ludis, ac turpibus theatri scenis abstinerent.
 
 
-[0536D] {#pl.3.0536d}
+[536D] {#pl.3.536d}
 Alia Caecilius tamquam dedecora et crimina Christianis objicit, quae eo minus probro vitioque eis dari debebant, quo magis manifestam omnibus faciebant illorum pietatem et sanctimoniam. Nemo tamen mirabitur singularem hujuscemodi accusationis insolentiam, si animadverterit impios homines aegre semper tulisse prava, ac turpissima sua opera insigni eximiaque Christianorum sanctitate redargui et condemnari. Sed age videamus quaenam Caecilius illis exprobrare ausus est.
 Christiani, inquiebat ille, honestis voluptatibus abstinent. O grande scelus! Quid autem, amabo te, miram, si Christianus, qui crucifixum Dominum sequendo crucem suam quotidie ferre debet, omnem fugiat voluptatem? Nonne a Clemente Alexandrino didicimus voluptatem, ἡδονὴν, ab ipsismet gentilibus philosophis definiri, ἔπαρσινψυχῆς ἀπειθῆ λόγω, « elationem animae, quae non paret rationi » (Clemens Alexand., lib. I. Paedag., cap. 13, pag. 135) ? Observavimus vero ipsum adhuc docuisse voluptatis omnis principium esse cupiditatem, ac vicissim cupiditatem voluptate generari (Tom. I. Apparat., lib. III, dissertat. 2, cap. 21, art 2, pag. 1024) . Quamobrem ab omni Christiano, quantum potest fieri, semper fugienda est. Quid vero, quod Cicero, etsi ethnicus, libros, quibus filium suum colendis officiis informat, sic absolvit? « Omnem voluptatem dicimus honestati esse contrariam . . . . Nam ut tribuamus aliquid voluptati, condimenti fortasse nonnihil, utilitatis certe nihil habebit » (Cic., lib. III, Offic. pag. 404, et seqq.) .
 
 
-[0537B] {#pl.3.0537b}
+[537B] {#pl.3.537b}
 Caeterum Minucius noster, ne Caecilii animum nimis irritaret, modeste illi respondit: Christianos « malis abstinere voluptatibus, » quibus tamquam honestis ac licitis Ethnici indulgebant.
 Dic ergo nobis, o Caecili, quae sunt illae honestae voluptates, quibus abstinere Christianis nefas esse contendis: « Non spectacula visitis, » ita illos alloquitur, « non pompis interestis, convivia publica absque vobis, sacra certamina, praecerptos cibos, et delibatos altaribus potus abhorretis. » Sed novum profecto illud ac singulare criminis genus Minucium minime perculit, aut perturbavit Ultro enim confitetur ea omnia tamquam noxia, nefaria, ac pudori castisque moribus opposita Christianos fugere et aversari.
 
 
-[0537C] {#pl.3.0537c}
+[537C] {#pl.3.537c}
 Ad spectacula enimvero et pompas quod attinet: « Nos, inquit, qui pudore et moribus censemur, malis voluptatibus, et pompis vestris, et spectaculis abstinemus, quorum et de sacris originem novimus, et noxia blandimenta damnamus. » Antea vero Tertullianus simili plane modo dixerat: « Aeque spectaculis vestris in tantum renuntiamus, in quantum originibus eorum, quas scimus de superstitione conceptas. Quin et ipsis rebus, de quibus transiguntur, praetersumus (Tertullian. Apologet., cap. 38, pag. 34) . » Quae autem fuerunt illae spectaculorum origines, ac quomodo ex idololatria et impio falsorum deorum cultu ortae sint, liquido edisseruit in suo de Spectaculis libro (Tertull., lib. de Spectac., cap. 5 et seqq., pag. 91 et seqq.) , ubi plura de iisdem spectaculis eorumque interdicto legere poteris, quemadmodum in aliis passim SS. Patrum operibus.
 
 
-[0537D] {#pl.3.0537d}
+[537D] {#pl.3.537d}
 Bene quidem dicet aliquis. Sed quid sunt « pompae, » a Minucio postea memoratae, quas Christiani non minus, quam spectacula fugiebant? Pompa graece dicitur πομπὴ, a verbo πέμπω, quod latine significat mitto, deduco, transveho. Solemnis autem erat et publica per civitatum vicos deductio, et transvectio, quae fieri solebat in triumphis, supplicationibus aliisque solemnitatibus, ac praecipue circensibus. In ea delecti viri ordine quisque suo, ac tibicines, aliique procedebant, et ab ultimis deorum simulacra deferebantur. Unde Macrobius: « Ferculo vehuntur in pompa ludorum circensium deorum simulacra (Macrob. Saturnal., lib. I, cap. 23) Tertullianus quoque: Circensium paulo pompatior suggestus, quibus proprie hoc nomen, pompa praecedens, quorum sit in semetipsa, probat de simulacrorum serie, de imaginum agmine, de curribus, de thensis, de armamaxis, de sedibus, de coronis, de exuviis. Quanta praeterea sacra, quanta sacrificia praecedant, intercedant, succedant, quot collegia, quot sacerdotia, quot officia moveantur, sciunt homines illius urbis, in qua daemoniorum conventus consedit » (Tertullian., lib. de Spectac., cap. 7, pag. 93) . Quaedam adhuc alia alibi retulit. Sed haec omnia singillatim et graphice a Dionysio Halicarnasseo descripta invenies (Idem lib. de Idololat., cap 11, pag. 110. Dionys. Halicar., lib. VII, Antiq. Roman. pag. 475 et seqq) . De his vero nos nonnihil subnotavimus in quosdam Ambrosii libros (Ambr. Expos. psal. 118, serm. V, et lib I de Offic., cap. 18 § 73, pag. 21) .
 
 
-[0538B] {#pl.3.0538b}
+[538B] {#pl.3.538b}
 Quamvis autem inde, ac potissimum ex Tertultulliani verbis facile intelligatur, cur illa Ethnicorum spectacula Christianis prohibita sint; peculiares tamen quasdam hujus interdicti rationes auctor noster reddidit: « Nam in ludis curulibus, » inquit, « quis non horreat populi in se rixantis insaniam, in gladiatoriis homicidii disciplinam, in scenicis etiam non minor furor, turpitudo prolixior. » In manuscripto codice regio legitur, « non minor furore, nec omnino absurdo sensu. Utut sit, Tertullianus auctori nostro praeiverat in suo Apologetico, ubi similiter scriptum legimus: Nihil est nobis cum insania circi, cum impudicitia theatri, cum atrocitate arenae, cum xysti vanitate. » Rursus vero alibi: « quid non frequentas, aiebat, tam solemnes voluptates circi furentis, et caveae saevientis, et scenae lascivientis? » Demum alio adhuc in libro: « Perit et fidelis, elapsus in spectaculum quadrigarii furoris, et gladiatorii cruoris, et scenicae foeditatis, et xysticae vanitatis, in lusus et convivia saecularis solemnitatis, in officium, in ministerium alienae idololatriae » (Tertullian. Apolog., cap. 38, pag. 34. Idem lib. I, adver. Marcion., cap. 27, pag. 451. Lib. de Pudic., cap. 7, pag. 722) . Quapropter Hieronymus ad Marcellam haec scribit: « Habeat sibi Roma suos tumultus, arena saeviat, circus insaniat, theatra luxurient. » Etenim: « credens in dominum, Jesum, » uti ille alibi de sancto Hilarione dixit, « non circi furoribus, non arenae sanguine, non theatri luxuria delectatur (Hieronym., epist. 45, ad Marcel., pag. 554, et in vita Hilarion., pag. 75) .
 
 
-[0538D] {#pl.3.0538d}
+[538D] {#pl.3.538d}
 Porro autem Tertullianus in jam citato a nobis de Spectaculis libro, postquam manifestum omnibus fecit, quid sit circus, cur sic nuncupatus, et quid in eo ageretur, tum postea, quid haec auctoris nostri verba: « Populi in se rixantis insaniam, » significent, luculenter explicavit: « Cum furor, inquit, interdicitur nobis, ab omni spectaculo auferimur, etiam a circo, ubi proprie furor praesidet. Aspice populum ad spectaculum jam cum furore venientem, jam tumultuosum, jam caecum, jam de sponsionibus concitatum. Tardus est illi praetor, semper oculi in urna ejus cum sortibus volutantur. Dehinc ad signum anxii pendent; unius dementiae una vox est. Cognosco dementiam de vanitate: Misit, dicunt, et nuntiant invicem, quod simul ab omnibus visum est. Teneo testimonium caecitatis. Non vident missum quod sit: mappam putant; sed est diaboli ab alto praecipitati figura, (alias, gula ). Ex eo itaque itur in furias, et animos, et discordias, et quidquid non licet sacerdotibus pacis. Inde maledicta, convicia sine justitia, odii etiam suffragia sine merito amoris » (Tertul., lib. de Spectac., cap. 8, pag. 93. Ibid. cap. 16, pag. 97) . His plura addit, quae te legere non pigeat. Videre quoque poteris, quae de iisdem spectaculis adjecit; ubi ille, sicut Martialis, Suetonius et alii, mentionem fecit mappae, quae, ut quidam aiunt, victori a praetore mitti solebat, vel sicut aliis placet, quae committendorum ludorum signum erat (Juven. in fin. Satyr. 11. Martial., lib. XII, Epigr. 29. Sueton. in Vita Neron., § 22) . Carminis vero iambici, inter Gregorii Nazianzeni opera editi auctor enucleate describit circi furorem, iras, rixas, convicia, odia, pugnas, vulnera, et caedes (Gregor. Nazianz., Carm., iam. 3, pag. 292) .
 
 
-[0539B] {#pl.3.0539b}
+[539B] {#pl.3.539b}
 Quam autem Minucius dehinc notat, « in gladiatoriis » ludis, « homicidii disciplinam, » haec clarius a Cypriano exponitur: « Paratur, ait sanctissimus ille martyr, gladiatorius ludus; ut libidinem crudelium luminum sanguis oblectet. Impletur in succum cibis fortioribus corpus, et arvinae toris membrorum moles robusta pinguescit; ut saginatus in poenam carius pereat. Homo occiditur in hominis voluptatem; et ut quis possit occidere, peritia est, usus est, ars est. Scelus non tantum geritur, sed et docetur. Quid potest inhumanius et acerbius dici? Disciplina est, ut perire quis possit; et gloria, quod perimit » (Cyprian. lib. ad Donat., pag. 5) . Vide adhuc, si placet, Tatianum, Arnobium, Lactantium, Prudentium, et quae de illis gladiatorum certaminibus alibi observavimus » (Tatian. Orat. contr. Graec., pag. 161. Arnob. lib. II, pag. 72. Lactant. lib. VI, cap. 20, pag. 617. Prudent. lib. II. contr. Symmach., pag. 429, in hymn. SS. Fructu. Augur., etc., pag. 135; et Hamart., pag. 322. Tom. 1. Apparat., pag. 800) .
 
 
-[0539D] {#pl.3.0539d}
+[539D] {#pl.3.539d}
 Denique de scenicis turpitudinibus idem quoque Cyprianus, quae ab auctore nostro dicta sunt, paulo copiosius edisserit: « In theatris, inquit, conspicies, quod tibi et dolori sit et pudori. Cothurnus est tragicus prisca carminum facinora recensere: de parricidiis et incestis error antiquus, expressa ad imaginem veritatis actione replicatur, ne scelus transeuntibus exolescat, quod aliquando commissum est. Admonetur omnis coetus auditu, fieri posse, quod factum est . . . . . Tum delectat in mimis turpitudinum magisterio, vel quid domi gesserit, recognoscere; vel quid gerere possit, discere. Adulterium discitur, dum videtur, et lenocinante ad vitia publicae auctoritatis malo, quae pudica fortasse ad spectaculum matrona processerat, de spectaculo revertitur impudica . . . . Exprimuni impudicam Venerem, adulterum Martem, et Jovem illum suum non magis regno, quam vitiis principem . . . . Deos suos, quos venerantur, imitantur; fiunt miseris et religiosa delicta » (Cypr. ibid., pag. 5 et seqq.) .
 
 
-[0540A] {#pl.3.0540a}
+[540A] {#pl.3.540a}
 Prius vero Tertullianus: « A theatro, inquit, separamur, quod est privatum consistorium impudicitiae . . . . summa gratia ejus de spurcitia plurimum concinnata est, quam Atelanus gesticulatur, quam mimus etiam per mulieres repraesentat, sexum pudoris exterminans, ut facilius domi, quam in scena erubescant; quam denique pantomimus a pueritia patitur in corpore, ut artifex esse possit. Ipsa etiam prostibula publicae libidinis hostiae in scena proferuntur, etc. » (Tert. lib. de Spectac., cap. 17, pag. 98) . Ante utrumque porro Theophilus Antiochenus, Clemens Alexandrinus, ac postea Lactantius, Hieronymus, Auctor carminis iambici Gregorio Nazianzeno ascripti, et alii in has obscenitates scenicas jure merito invehuntur. Quis porro nescit iis scatere ethnicorum poetarum cum graecorum tum latinorum tragoedias et comoediasquae in multorum perniciem longe diutius, quam plura eaque utilissima veterum Ecclesiae Patrum opera, typis editae perseverarunt? (Theoph., lib. III, ad Autolyc., pag. 126 et seqq. Clem. Alex. lib. II, Poedag., cap. 6, pag. 169 et lib. II, cap. 11, pag. 254. Lactant. lib. 6. Institut., cap. 20, pag. 619 et seqq. Hieronym. epist. 18. ad Marcell. Apud Greg. Nazianz. tom. 2, pag. 191.)
 
 ### ARTICULUS II. Quomodo Minucius respondeat aliis Caecilii obtrectationibus, Christianos publicis conviviis, et sacris certaminibus non interesse, et abstinere ab idolothytis, ubi ostenditur, quae essent illa publica ethnicorum convivia, ac quantum a Christianis discreparent.
 
 
-[0540C] {#pl.3.0540c}
+[540C] {#pl.3.540c}
 ARTICULUS II. Quomodo Minucius respondeat aliis Caecilii obtrectationibus, Christianos publicis conviviis, et sacris certaminibus non interesse, et abstinere ab idolothytis, ubi ostenditur, quae essent illa publica ethnicorum convivia, ac quantum a Christianis discreparent.
 Triplici adhuc de causa Christianos increpat Caecilius, quod publica cum Ethnicis convivia celebrare, sacris eorum certaminibus interesse, ac delibatos diis cibos et potus praegustare detrectarent. Quae autem essent illa convivia ethnicorum, et cur instituta, si scire desideras, docebunt te haec Tertulliani verba: « Grande videlicet officium focos ut toros in publicum educere, vicatim epulari, civitatem tabernae habitu abolefacere, vino lutum cogere, catervatim cursitare ad injurias, ad impudentias, ad libidinis illecebras. Siccine exprimitur publicum gaudium per publicum dedecus? Haeccine solemnes dies principum decent, quae alios non decent? Qui observant disciplinam de Caesaris respectu, hi eam propter Caesarem deserent; et malorum morum licentia pietas erit, occasio luxuriae religio deputabitur » (Tertull., Apologet., cap. 35) .
 
 
-[0540D] {#pl.3.0540d}
+[540D] {#pl.3.540d}
 Ex his aliisque ejus verbis facile quivis intelligat, ea convivia summo cum dedecore celebrata fuisse solemnibus Imperatorum, Caesarumque diebus, nimirum natalibus, sicut ille alibi narrat, item illorum quinquennalibus, de quibus aliquid praestrinximus, decennalibus, vicennalibus ac cujuslibet anni initio, ut suo loco explicabitur, atque maxima triumphorum solemnitate (Tertull. lib. II, ad Uxor., cap. 6; lib. de Spectaculis, cap. 6; Dissert. in Luc. Caecil., cap. 8 et 13, art. 7 et 3.)
 
 
-[0541A] {#pl.3.0541a}
+[541A] {#pl.3.541a}
 Nec minori profecto morum depravatione, ethnici alia adhuc certis quibusdam deorum festis convivia agebant. Talia enimvero illa erant, de quibus idem Tertullianus: « Non in publico, inquit, Liberalibus discumbo, quod bestiariis supremam coenantibus mos est » (Tertullian. Apologet., cap. 42, pag. 38) . Quamobrem Christiani ea impia, et idololatriae vitio coinquinata penitus detestabantur. Et certe Martialis episcopus, teste Cypriano, convictus est idololatriae, quoniam gentilium turpia et lutulenta convivia frequentaverat (Cyprian. epist. 67, pag. 173) .
 
 
-[0541B] {#pl.3.0541b}
+[541B] {#pl.3.541b}
 Minucius itaque cum haec a nemine pio homine ignorari posse probe sciret, iniquae Caecilii objurgationi nihil aliud respondendum esse duxit, quam illi omnibusque aliis ethnicis demonstrando, quantum ab illorum conviviis nostra dissiderent: « Convivia, inquit, non tantum pudica colimus, sed et sobria. Nec enim indulgemus epulis, aut convivium mero ducimus, sed gravitate hilaritatem temperamus. » At de his jam aliquid delibavimus, et plura in sequenti de Tertulliani apologetico sermone disputabimus (Tom. 1. Apparat., lib. II, dissert. 1, cap. 6, art., 4. pag 715) .
 
 
-[0541C] {#pl.3.0541c}
+[541C] {#pl.3.541c}
 De sacris autem, quemadmodum illa Caecilius appellat, certaminibus disseruimus, tomo primo nostri Apparatus, et superiori articulo, ubi de gladiatoribus et spectaculis egimus (Tom. I. Apparat. pag. 774 et 800) . Minucius porro huic obtrectationi nihil aliud adhuc, quam quae a nobis citato ejusdem Apparatus nostri loco observata sunt, videtur respondisse. Satis autem ex dictis patet quam horrenda fuerit eorum crudelitas.
 Tertium Caecilianae reprehensionis caput est, quod Christiani delibatos diis cibos gustare renuerent. At Minucius id libenter fatetur, simulque hujus abstinentiae reddit rationem: « Quod vero sacrificiorum reliquias, » ita ille loquitur, « et pocula delibata contemnimus, non confessio timoris est, sed verae libertatis assertio. Nam etsi omne quod nascitur, ut inviolabile Dei munus, nullo opere corrumpitur, abstinemus tamen, ne quis existimet, aut daemoniis, quibus libatum est, cedere, aut nostrae religionis pudere. »
 
 
-[0541D] {#pl.3.0541d}
+[541D] {#pl.3.541d}
 Quamvis autem Minucius nusquam, uti jam annotavimus, expressa sacrae nostrae Scripturae auctoritate, contra ethnicos eam aspernantes, pugnaverit, atque idcirco legem ab Apostolis de idolotythorum abstinentia latam penitus taceat, videtur tamen ad ea alludere, quae Paulus de illa, et hujus abstinentiae ratione in prima ad Corinthios Epistola tradidit (I Corint., cap. VIII, 1 et seqq. et cap. X. 19 et seqq.) . Tertullianus vero ipsamet Pauli verba eamdem profecto in rem citare non dubitavit: « Sed neque, inquit, de sacrificato et parentato edimus, quia non possum coenam domini edere, et coenam daemoniorum (Tertull. lib. de Spectac., cap. 13) . Denique Clemens Alexandrinus plura his, quae auctor noster dixit, plane consentanea, prius tradiderat (Clemens Alexandr. lib. II. Paedag., cap. 10, pag. 213) .
 
 
-[0542A] {#pl.3.0542a}
+[542A] {#pl.3.542a}
 Contra tamen Celsus apud Origenem acrius Christianos hoc, uti aiunt, argumento ad hominem urgebat: « Si idola nihil sunt, » uti Christiani contendebant, « quid molesti est frui epulis? » Sed futilem illam argumentationem Origenes, jam citatae a nobis Pauli ad Corinthios Epistolae verbis funditus evertit, additque: « Etiamsi sunt daemones, quibus sacrificantur victimae, non debemus eorum sacrificiorum fieri participes, ἐπισταμένους διαφορὰν τραπέζης Κυρίου, καὶ τραπέζης δαιμονίων· καὶ διὰ τὸ ἐπίστασθαι, πάντα μὲν πράττοντας, ἵνα τραπέζης Κυρίου ἀεὶ μετέχωμεν· παντὶ δὲ τρόπω φυλλαττομένους, ἵνα μηδέ ποτε κοινωνοὶ γινώμεθα τραπέζης δαιμονίων, cum sciamus differentiam inter mensam Domini, et mensam daemoniorum; et hoc scientes, nihil non faciamus, ut semper participantes mensae Domini, modis omnibus caveamus a communicatione mensae daemonum » (Orig., lib. VIII, contr. Cels., pag. 394) . Videsis Cyrillum Alexandrinum, simili argumentationi a Juliano apostata propositae respondentem, et Cyrillum Hierosolymitanum, Oecumenium, Estium aliosque Scripturae interpretes in citata Apostoli verba » (Cyrill. Alexand. lib. VII, contr. Julian., pag. 233. Cyrill. Hierosol. Cateches. 4, pag. 34) .
 
 ### ARTICULUS III. Examinantur aliae Caecilii reprehensiones, quibus Christianos idcirco vituperat, quod floribus caput, odoribus corpus non honestarent, unguenta funeribus reservarent, coronas negarent mortuis, quorum corpora non cremabant, sed sepeliebant; ubi de more sepeliendi corpora ejusque antiquitate.
 
 
-[0542C] {#pl.3.0542c}
+[542C] {#pl.3.542c}
 ARTICULUS III. Examinantur aliae Caecilii reprehensiones, quibus Christianos idcirco vituperat, quod floribus caput, odoribus corpus non honestarent, unguenta funeribus reservarent, coronas negarent mortuis, quorum corpora non cremabant, sed sepeliebant; ubi de more sepeliendi corpora ejusque antiquitate.
 Alia Caecilius in Christianis reprehendit, quae laude longe magis, quam vituperatione digna erant: « Non floribus, inquit, caput nectitis, non corpus odoribus honestatis, reservatis unguenta funeribus, coronas etiam sepulchris denegatis. » Triplex est illa criminatio, uti vides Minucius autem priori respondet non legitimum florum usum, sed abusum coronarum a Christianis jure merito reprobari. Audi, quaeso, ejus verba: « Quis ille, qui dubitat vernis indulgere nos floribus, cum capiamus et rosam veris et lilium, et quidquid aliud in floribus blandi coloris, et odoris est. His enim et sparsis utimur mollibus, ac solutis, et sertis colla complectimur. Sane quod caput non coronamus, ignoscite. Auram boni floris naribus ducere, non occipitio, capillisve solemus haurire. »
 
 
-[0542D] {#pl.3.0542d}
+[542D] {#pl.3.542d}
 Praevium vero ibi sequi videtur Tertullianum, qui absurdam hancce gentilium criminationem simili plane responso diluerat: « Non amo, inquit, capiti coronam; quid tua interest? Emptis nihilominus floribus quomodo utar? Puto gratius liberis et solutis, et undique vagis, sed et si in coronam coactis, nos coronam naribus novimus. Viderint qui per capillum odorantur » (Tertullian. Apologet., cap. 42, pag. 38) . Sed haec fusius ille alio in libro prosecutus, ostendit licitum esse florum usum, modo illorum color et odor non aliis, quam visus et odoratus sensibus, ad hunc finem divina Providentia destinatis, percipiatur: « Utere, inquit, floribus visu et odoratu, quorum sensuum fructus est . . . Caeterum in capite quis sapor floris? Qui coronae sensus, nisi vinculi tantum, quo neque color cernitur, neque odor ducitur, nec temeritas commendatur? Tam contra naturam est florem capite sectari, quam cibum aure, quam sonum nare. Omne autem quod contra naturam est, monstri meretur notam penes omnes, penes nos vero etiam elogium sacrilegii in Deum, naturae dominum et auctorem » (idem lib. de Corona., cap. 5, pag. 123) . Quin etiam apud Lucianum, tametsi gentilem, ii castigantur, qui gestabant coronas, ὅτι μὴ ἴσασι τοῦ στεφάνου τὸν τόπον, « quia coronae locum, » ubi imponenda esset, « nesciebant » (Lucian. Dial. de Morib. philosoph., pag. 24) .
 
 
-[0543B] {#pl.3.0543b}
+[543B] {#pl.3.543b}
 Aliam tamen improbati a Christianis coronarum usus rationem Justinus Martyr reddidit; quia deorum simulacris anima carentibus tribui ab ethnicis solebat (Justin. Apolog. 2, pag. 57) Quin immo mox laudatus a nobis Tertullianus variis argumentis probat, illius moris originem ab impio illo deorum cultu derivari. Postea vero haec adjecit: « Quo satis instruamur, quam alienam judicare debeamus coronati capitis institutionem ab eis probatam, et in eorum deinceps honorem dispensatam, » sicut adhuc alio in libro ostendit, « quos saeculum deos credidit (Tertullian. lib. de Coron., cap. 7 et seq., pag. 124 et seq. Et lib. de Spect., cap. 7, 11 et 12, pag. 93 et 95) . » Quamobrem sequester ejus Cyprianus confessoribus Christi gratulabatur hisce verbis: « Ab impio sceleratoque velamine, quo illic velabantur sacrificantium capita captiva, caput vestrum liberum mansit. Frons cum signo Dei pura diaboli coronam ferre non potuit, coronae se Domini reservavit » (Cypr., de Lapsis, p. 122) . Consule adhuc, si lubet, singularem Maderi de Coronis librum, et ea, si velis, quae de illis superiore Apparatus nostri tomo diximus, et quae adhuc postea dicenda sunt (Tom. I. Apparat., pag. 801 et seq. et infr., cap. 19, art. 2.)
 
 
-[0543D] {#pl.3.0543d}
+[543D] {#pl.3.543d}
 Verum Caecilius, aliique gentiles, non eo tantum nomine Christianos culpabant, quia coronas vivis hominibus denegabant, sed etiam mortuis: « Coronas, inquiebat, etiam sepulcris denegatis. » Quid vero ad haec Octavius? Verum plane id esse libenter concedit, miraturque mortuos ab Ethnicis coronari: « Ego vos, ait, in hoc magis miror, quemadmodum tribuatis exanimi aut non facem, aut non sentienti coronam, cum et beatus non egeat, et miser non gaudeat floribus » (Ibid. pag. 341) . Verum corruptus plurimis videtur hic auctoris nostri textus, et in quibusdam editionibus particula non et nomen exanimi omissa sunt. Sed haec correctio codici manuscripto adversatur, augetque potius quam tollit difficultatem. Minucii quippe menti contraria apparet. Non enim mirum « sentienti » facem tribui, sed mortuo, qui nihil videre potest. Servata autem codicis lectione, is videtur esse auctoris nostri sensus: « Miror equidem cur non sentienti et mortuo homini coronas tribuatis. » Non minus siquidem illud absurdum est, quam si « exanimi, » atque idcirco non sentienti, admoveatis facem. Mortuus namque homo aut « beatus » est aut « miser: » si beatus ac felicitate aeterna fruatur, non eget floribus; si miser poenisque crucietur aeternis, gaudere non potest floribus, qui nullo gaudii sensu affici potest.
 
 
-[0544A] {#pl.3.0544a}
+[544A] {#pl.3.544a}
 Eo autem argumento gentiles exagitat, qui non solum usitato more coronabant mortuos, sed quibus etiam illud antiquissima lege praeceptum fuerat. Testem, si velis, habebis Ciceronem, ubi de XII Tabularum legibus disserit: « Illa, inquit, jam significatio est laudis, ornamenta ad mortuos pertinere, quod coronam virtute partam, et ei qui non peperisset, et ejus parenti sine fraude esse lex impositam jubet » (Cic. lib. II de Legib., pag. 341, lin. 39) . Docet vero Plinius quando imponenda erat: « Quis ergo honos, inquit, ut ipsi mortuo parentibusque ejus, dum intus positus esset forisve ferretur, sine fraude esset imposita? » (Plin. lib. XXI Natur. Hist., cap. 3. pag. 107.) hoc est, cum mortui corpus servabatur domi, indeque efferebatur ac funebris pompa fiebat. De omnibus etiam mortuis scripsit Lucianus: Στεφανώσαντες ὡραίοις ἄνθεσι προτίθενται λαμπρῶς ἀμφιέσαντες: « Coronatos pulcherrimis floribus splendide vestitos proponunt » (Lucian. de Luctu, pag. 810) . Sed hunc ille morem aliosque gentiles sepulturae ritus irridet et explodit. Quidni ergo Christiani illum rejecissent coronarum usum, de quo nos alibi disputavimus? (Tom. I Apparat. lib. III, Dissert. I, cap. 19, art. 6, pag. 802 et seqq.) Cur autem eum respuerint, hanc Minucius reddidit rationem: « At enim nos exequias adornamus eadem tranquillitate qua vivimus; nec annectimus arescentem coronam, sed a Deo aeternis floribus vividam sustinemus » (Minuc. pag. 342) , hoc est exspectamus.
 
 
-[0544C] {#pl.3.0544c}
+[544C] {#pl.3.544c}
 Quamvis autem Christiani mortuorum caput nulla redimirent corona, unguentis tamen illorum corpora ungere solebant (Ibid. pag. 98) . Quid enim aequius quam ut propositum sibi ab Evangelista uncti corporis Christi (Johan. XIX, 39 et seq.) exemplum imitarentur? Neque Caecilius hunc morem condemnare ausus est. Cum enim unguentorum usus Darii tempore, inquit Plinius, ad eos pervasisset, « tum honos et ad defunctos pertinere coepit » (Plin. lib. XIII, Natur. Hist., cap. 1, pag. 56) . Quid igitur ipse Caecilius in Christianis redarguat, audiamus: « Non corpus odoribus honestatis, reservatis unguenta funeribus » (Minuc. pag. 97) . Eos itaque corripit, non quia mortuos unguentis perfunderent, sed non ungerent dum adhuc vivebant. Octavius vero hanc praeposteram omnino accusationem aspernatus, nihil videtur ad eam respondisse, nisi forte quod ibidem dixerat, Christianos licitum quidem florum atque adeo unguentorum usum non rejecisse, sed intulerabilem, sicut alibi patefecimus (Tom. I Apparat., pag. 803 et seq.) , gentilium abusum. Plura porro Tertullianus de pio laudandoque Christianorum mortua corpora ungendi ritu tradidit, quae suo loco a nobis examinanda sunt.
 
 
-[0545A] {#pl.3.0545a}
+[545A] {#pl.3.545a}
 Postremo Caecilius Christianos adhuc antiquum mortuos sepeliendi morem servantes, sic insectatur: « Exsecrantur rogos et ignium sepulturas, quasi non omne corpus, etsi flammis subtrahatur, annis tamen et aetatibus in terram resolvatur; nec intersit utrum ferae diripiant, an maria consumant, an humus contegat, an flamma subducat: cum cadaveribus omnis sepultura, si sentiunt, poena sit; si non sentiunt, ipsa conficiendi celeritate, medicina » (Minuc. pag. 97 et seqq.) . Quae quidem ex Seneca delibata fuisse jam observavimus (Sup. cap. 2, art. 5) .
 
 
-[0545B] {#pl.3.0545b}
+[545B] {#pl.3.545b}
 Tam frigidae autem irrisioni, quid respondet Minucius? « Nec ut creditis, inquit, ullum damnum sepulturae timemus, sed veterem et meliorem humandi consuetudinem frequentamus » (Minuc. pag. 255) . Atqui reipsa antiquissimum et optimum fuisse cadaverum sepeliendorum morem his Cicero, si dubites, te docebit verbis: « At mihi quidem antiquissimum sepulturae genus id fuisse videtur quo apud Xenophontem Cyrus utitur. Redditur enim terrae corpus, et ita locatum ac situm quasi operimento matris obducitur. Eodemque ritu in eo sepulchro quod procul ad Fontis aras regem nostrum Numam conditum accepimus: gentemque Corneliam usque ad memoriam nostram hac sepultura scimus esse humatam: C. Marii sitas reliquias apud Anienem dissipari jussit Sylla victor. . . . Quod haud scio an timens suo corpori posse accidere, primus e patriciis Corneliis igni voluit cremari » (Cic. lib. II de Legib., pag. 340, lin. 45 et seqq.) .
 
 
-[0545C] {#pl.3.0545c}
+[545C] {#pl.3.545c}
 Et de Numa quidem haec quoque Plutarchus memoriae prodidit: « Corpus ex praecepto ejus, ut fama est, πυρὶ μὲν οὐκ ἔδοσαν τὸν νεκρὸν, αὐτοῦ κωλύσαντος. δυὸ δὲ ποιησάμενοι λιθίνας σοροὺς, ὑπὸ τὸν Ἰανικλὸν, τὴν μὲν ἑτέραν ἔχουσαν τὸ σῶμα, non cremaverunt; verum duas arcas lapideas fecerunt, quas condiderunt sub Janiculo; quarum in una cadaver ejus positum est » (Plutarch. tom. in Vita Numae, pag. 74) . Ex his igitur liquet vetustissimam fuisse sepeliendi cadavera consuetudinem. Plinius quoque huic sententiae subscripsit, quemadmodum ex hisce illius patet verbis: « Ipsum cremare apud Romanos non fuit veteris instituti: terra condebantur. At, postquam longinquis bellis obrutos erui cognovere, tunc institutum. Et tamen multae familiae priscos servavere ritus, sicut in Cornelia nemo ante Syllam dictatorem traditur crematus; idque voluisse, veritum talionem, eruto C. Marii cadavere. Sepultus vero intelligatur, quoquo modo conditus; humatus, vero humo contectus » (Plin. lib. VII Natur. Hist., cap. 54, pag. 91 et seqq.) . Ciceronem, uti vides, κατὰ πόδα sequitur, et quid sepulturam inter et humationem intersit, clare explicat.
 
 
-[0545D] {#pl.3.0545d}
+[545D] {#pl.3.545d}
 Testis autem est idem Cicero, non solum apud Romanos, sed alias etiam apud gentes morem illum invaluisse. De Aegyptiis quippe, Persis et Magis haec litteris memoriaeque mandavit: « Condiunt Aegyptii mortuos, et eos domi servant. Persae etiam cera circumlitos condiunt, ut quam maxime permaneant diuturna corpora. Magorum mos est non humare corpora suorum, nisi a feris sint antea laniata » (Cic. lib. I Tuscul., pag. 133, lin. 23) . Addit Hircanos optimam censuisse sepulturam cum mortuorum cadavera a canibus laniarentur.
 
 
-[0546A] {#pl.3.0546a}
+[546A] {#pl.3.546a}
 De Atheniensibus vero ille haec in citato a nobis secundo de Legibus libro memorat: « Athenis jam ille mos a Cecrope, ut aiunt, permansit hoc jus terra humandi, quam cum proximi fecerant, obductaque terra erat, frugibus obserebatur, ut sinus et gremium quasi matris mortuo tribueretur; solum autem frugibus expiatum, ut vivis redderetur » (Ibid. lib. II, de Legib., pag. 342, lin. 9) . Neque praetermitti debet Servius, qui in suis ad sextum Aeneidos librum commentariis haec observat: « Qui de pietatis generibus scripserunt, primum locum in sepultura esse voluerunt. Unde, cum pontificibus nefas esset cadaver videre, tamen magis nefas fuerat si visum insepultum relinquerent. Genus autem fuerat sepulturae injectio pulveris. Unde est: Aut tu mihi terram injice, namque potes. Horatius: Non est mora longa, licebit, injecto ter pulvere, curras » (Servius in lib. VI Aeneid. v. 175 et seqq. pag. 409, et in lib. II, pag. 618 et 619) . Sed ea de re adhuc ille alibi, quem videsis, sicuti et Macrobium, qui aperte testificatur suo saeculo nullum fuisse urendi mortuorum corpora usum (Macrob. lib. VII Saturnal., cap. 7) . Alio autem in libro scripsit plurimarum gentium vel regionum institutis sancitum fuisse mortuorum corpora non sine cantu ad sepulturam deferendi (et lib. II in Somn. Scipion., cap. 3) . Plura porro de vario sepeliendi ritu disputat Lilius Gyraldus in scripto eam in rem libro peculiari; Alexander ab Alexandro, sexto libro Genialium Dierum; ac Tiraquellus suis in hunc librum annotationibus.
 
 ### ARTICULUS IV. Tam sanctos Christianorum quam Ethnicorum corruptos fuisse mores: cur illorum disciplina minor a Caecilio dicatur: quantum iidem Christiani philosophis gentilibus pietate et doctrina antecellerent: Ethnicos tamen et Christianos fuisse amicos, ac fratrum nomine sese invicem compellavisse.
 
 
-[0546C] {#pl.3.0546c}
+[546C] {#pl.3.546c}
 ARTICULUS IV. Tam sanctos Christianorum quam Ethnicorum corruptos fuisse mores: cur illorum disciplina minor a Caecilio dicatur: quantum iidem Christiani philosophis gentilibus pietate et doctrina antecellerent: Ethnicos tamen et Christianos fuisse amicos, ac fratrum nomine sese invicem compellavisse.
 
 
-[0546D] {#pl.3.0546d}
+[546D] {#pl.3.546d}
 Nemini ex hactenus dictis obscurum esse potest quam falso jactitarit Caecilius, ut ipsemet postea recte agnovit, tota sua oratione se probasse Christianos esse homines non modo rudes et imperitos, sed impios etiam ac maximis hactenusque inauditis contaminatos sceleribus; Octavius vero tantam calumniam, satis superque confutatam, his adhuc refellit verbis: « Si vobiscum, » nimirum Ethnicis, nos « Christiani comparemur, quamvis in nonnullis disciplina nostra minor est, multo tamen vobis meliores deprehendemur. » Quibus sane verbis ille haud dubitanter asseverat longe puriores sanctioresque fuisse Christianorum quam gentilium mores.
 
 
-[0547A] {#pl.3.0547a}
+[547A] {#pl.3.547a}
 Verum, inquiet aliquis, quid sibi vult Octavius cum ait, « In nonnullis nostra disciplina minor » quam ethnicorum « est? » Duplex esse potest horum verborum sensus: primo quidem, quamvis in nonnullis Christianis ignavis et desidiosis minor sit nostra disciplina, hi tamen ethnicis sunt meliores. Alter vero sensus: Christiani meliores ethnicis deprehenduntur, quamvis in nonnullis rebus disciplina eorum minor sit quam gentilium, puta legum multitudine, caeremoniis ad deorum cultum atque religionem pertinentibus, templis, aris, sacrificiis, pompis, coronarum usu aliisque ritibus, de quibus a nobis superius disputatum est. Vide autem an hic sensus priore melior propterea videatur quod Minucius Christianos cum ethnicis, non vero secum componat.
 
 
-[0547B] {#pl.3.0547b}
+[547B] {#pl.3.547b}
 Quam autem integri, casti et religiosi Christianorum, gentilium vero corrupti, depravati improbique essent mores, brevi comparatione, quam Tertullianus fusius prosequitur (Tertullian. Apologet., cap. 46, pag. 39 et seqq.) , Minucius sive ejus nomine Octavius ostendit: « Vos enim, ait ille, adulteria prohibetis, et facitis; nos uxoribus nostris solummodo viri nascimur. » Quod quidem proxime citatus a nobis Tertullianus Speusippi exemplo sic comprobat: « Audio, inquit, quemdam Speusippum de Platonis schola in adulterio periisse: Christianus uxori suae soli masculus nascitur » (Tertullian. loco cit. pag. 40) . Sed de Christianorum castitate et infami ethnicorum impudicitia nos jam supra quaedam retulimus (Supr. cap. 10, art. 1. et 2, et cap. 16, art. 2) , et adhuc infra dicemus.
 
 
-[0547C] {#pl.3.0547c}
+[547C] {#pl.3.547c}
 Deinde vero Minucius: « Vos scelera admissa putatis apud nos et cogitare peccare est: vos conscios timetis, nos etiam conscientiam solam, sine qua esse non possumus. » Tertullianus vero: « Democritus excaecando semetipsum, quod mulieres sine concupiscentia aspicere non posset et doleret si non esset potitus, incontinentiam emendatione profitetur. At Christianus salvis oculis feminas non videt, animo adversus libidinem caecus est » (Tertullian. loc. cit., pag. 40) . Sed probatione id non indiget. Quis enim nescit statutam a Christo legem: Omnis qui viderit mulierem ad concupiscendam eam, jam moechatus est eam in corde suo (Matth. V, 28) ? Atque inde Tertullianus concludit divinam legem humana esse perfectiorem: « Quid perfectius, inquit, prohibere adulterium, an etiam ab oculorum solitaria concupiscentia arcere? » (Tertull. Apolog. cap 44, pag. 39.) Sed de his plura in subsequentibus dissertationibus (Dissert. in Tertullian., cap. 12, art. 4) .
 
 
-[0547D] {#pl.3.0547d}
+[547D] {#pl.3.547d}
 Denique de reis in carcerem detrusis haec auctor noster subjunxit: « De vestro numero carcer exaestuat; Christianus ibi nullus, nisi aut reus religionis suae aut profugus. » Quae quidem Tertulliani dictis adeo congruunt, ut ab illo excerpta translataque videantur. Ita enim ille: « Tot a vobis nocentes variis criminum elogiis recensentur: quis illic sicarius, quis manticularius, quis sacrilegus, aut corruptor, aut lavantium praedo, idem etiam Christianus ascribitur? Aut, cum Christiani suo titulo offeruntur, quis ex illis etiam talis quales tot nocentes? De vestris semper aestuat carcer, de vestris semper metalla suspirant, de vestris semper bestiae saginantur, de vestris semper munerarii noxiorum greges pascunt. Nemo illic Christianus, nisi hoc tantum, aut si et aliud, jam non christianus » (Tertull. Apol., cap. 45, pag. 39) : hoc est, nullus Christianus in carcerem detrusus propter ullum quodvis scelus, sed ob solum nomen christiani christianaeque legis professionem. Sin vero propter aliquod scelus, jam ille non erat christianus, id est a christiana professione defecerat. At hoc ipsum est quod a Minucio nostro dictum vidimus. Alia porro in dissertatione (Dissertat. in Tertullian., cap. 12, art. 3, 4) ostendemus quam longe fusius idem Tertullianus hanc Christianorum ethnicorumque comparationem prosequatur. Interim legere poteris quae in horum confirmationem ab illo ac Lactantio et Eusebio scriptis mandata sunt (Tertull. ad Scapul., cap. 2; Lactant. lib. V Instit., cap. 9, pag. 383; Euseb. lib. V Hist. eccl., cap. 2, pag. 160) .
 
 
-[0548B] {#pl.3.0548b}
+[548B] {#pl.3.548b}
 Pergit Minucius noster, aliamque Christianorum cum ethnicis philosophis comparationem hunc instituit in modum. « Philosophorum supercilia contemnimus, quos corruptores et adulteros novimus et tyrannos, et semper adversus sua vitia facundos. Nos non habitu sapientiam, sed mente praeferimus; non eloquimur magna, sed vivimus. Gloriamur nos consecutos quod illi summa intentione quaesierunt nec invenire potuerunt. » Cyprianus vero ex hoc auctoris nostri loco hanc ipsam comparationem procul dubio mutuatus est, ac plura etiam illius verba quae a nobis superius descripta sunt (Supr. cap. 2, art. 39. pag. 4) .
 
 
-[0548C] {#pl.3.0548c}
+[548C] {#pl.3.548c}
 Sed hoc antea longe copiosius a Tertulliano tractatum fuerat: « Philosophi, ait, affectant veritatem, et affectando corrumpunt, ut qui gloriam captant. Christiani et necessario appetunt et integre praestant, ut qui saluti suae curant. Adeo neque de scientia neque de disciplina, ut putatis, aequamur » (Tertull. Apolog. cap. 46, pag. 40) . Plura hanc in rem ibi disputat, quae a nobis suo loco examinanda sunt (Dissert. in Tertullian. cap. 12. art. 3 et 4; et cap. 13, art. 2 et 3.)
 
 
-[0548D] {#pl.3.0548d}
+[548D] {#pl.3.548d}
 Praeterea philosophi gentiles, ait Minucius, vanae eloquentiae fuco cum magna eloquebantur, adversus suamet vitia facundi erant. Prius autem ab eodem Tertulliano appellati sunt « homines gloriae et eloquentiae libidinosi » (Tertullian. ibid. cap. 47, pag. 41) , quia ea ad libidinem abutebantur. Nihil ergo aliud nisi verborum fucum vendebant. Neque illud ipsis gentilibus incompertum quod Anaxippus apud Athenaeum hisce versibus cantabat: Οἴ μοι, φιλοσοφεῖς, ἀλλὰ τοὺς φιλοσόφους Ἐν τοῖς λόγοις φρονοῦντας εὑρίσκω μόνον, Ἐν τοῖσι δὲ ἔργοις ὄντας ἀνοήτους ὁρῶ. Heu me! tu philosopharis: et ego philosophos Verbis tantum sapere animadverto, Gerendis autem rebus dementes esse perspicio. (Athen., l. XIII Deipnosoph., cap. 9, p. 610 et seqq.) Visne celebre hujus exemplum? Dabit tibi Rufinus insignem philosophum, qui, quamvis caeteris omnibus eloquentia et doctrina excelleret, ab uno nihilominus concilii Nicaeni episcopo, sola ac simplici christianae doctrinae expositione consternatus, victum se palam confessus est (Rufin. lib. X, Histor. Eccles. cap. 13) .
 
 
-[0549A] {#pl.3.0549a}
+[549A] {#pl.3.549a}
 Tametsi autem Minucius dixerit nec quaesitam nec inventam ab ethnicis philosophis veritatem, paulo tamen antea scriptum ab eo legimus: « Illi de divinis praedicationibus Prophetarum umbram interpolatae veritatis imitati sunt. » Sed his verbis nihil aliud significat nisi philosophos ex sacris Prophetarum nostrorum praedicationibus, sive scripto sive verbo traditis, umbram consectatos esse veritatis, utpote qui hanc ibi repertam variis erroribus suis corruperint. Quod quidem a nobis haud semel in aliis dissertationibus nostris satis aperte, nisi fallimur, demonstratum (Tom. I Apparat., pag. 327, 423, 1104, 1112) , atque in sequentibus adhuc demonstrabitur.
 
 
-[0549B] {#pl.3.0549b}
+[549B] {#pl.3.549b}
 Summum porro doctrinae morumque inter Christianos et gentiles discrimen non impedivit quominus in eadem aliquando habitarent domo, seseque mutuo fratrum nomine compellarent. Vidimus enim Caecilium ethnicum Romae apud Minucium Felicem habitasse, tamque illum ab Octavio quam Octavium ab illo fratrem vocari (Sup. cap. 3. art. 2, pag. 11 et 12.
 
 
-[0549C] {#pl.3.0549c}
+[549C] {#pl.3.549c}
 Neque dixeris Caecilium et Octavium non veros, sed personatos fuisse homines; tametsi quippe res ita se haberet, certum nihilominus esse debet haec a Minucio dicta non fuisse, nisi quia hujusce appellationis atque habitationis mos et consuetudo suo tempore invaluerat.
 
 ### CAPUT XIV. EXCUTIUNTUR CAECILII ARGUMENTA QUIBUS PROBARE CONATUR DEOS SUOS REVERA EXISTERE, AC PROINDE VERAM ESSE GENTILIUM RELIGIONEM.
@@ -2377,80 +2376,80 @@ CAPUT XIV. EXCUTIUNTUR CAECILII ARGUMENTA QUIBUS PROBARE CONATUR DEOS SUOS REVER
 ARTICULUS PRIMUS. Explicatur primum Caecilii argumentum quo probare nititur veros esse deos suos ex majorum traditione et antiquissimo cultu deorum, nimirum Cereris Eleusiniae, Phrygiae matris seu Cybeles, Aesculapii Epidaurii, Beli Chaldaici, Astartes Syriae, Tauricae Dianae et Mercurii Gallici.
 
 
-[0549D] {#pl.3.0549d}
+[549D] {#pl.3.549d}
 Huc usque Caecilium contra religionem christianam irrito semper conatu disputantem, ac de illo triumphantem Octavium audivimus. Nunc videndum est utrum ille pro tuenda gentili religione sua feliciori successu pugnaverit. Primum autem, et quod validissimum putat, ab illius antiquitate petit argumentum. Ab ipso enim mundi exordio, vel sicut ipse Caecilius ait, « rudi adhuc saeculo et in ipsius mundi natalibus, » majores nostri deos aut « faciles » aut « reges, » habere meruerunt. Dixit autem faciles, Ovidium secutus, qui cecinit: Optastis, facilesque deos habuistis; (Ovid., l. v, Metamorph., § antepenult.) id est propensos, benevolos et qui optata facile concedebant. Inde vero illorum cultus in universas terrae partes manavit. Nam Eleusinii coluerunt Cererem, Phryges Matrem, id est, Cybelem, Epidaurii Aesculapium, Belum Chaldaei, Syri Astartem, Dianam Tauri, Galli Mercurium, omnes deos Romani. Et hi quidem, quia sacris omnium gentium ritibus castisque virginibus et sacerdotum honoribus urbem suam munivere, totius mundi adepti sunt imperium. Ex quibus Caecilius concludit, cum omnia incerta sint, satius esse traditas a majoribus ab mundi incunabulis et ad suam usque aetatem perseverantes, has religiones, ritus ac deorum cultum sequi, quam novae religioni, secretis, sed corruptissimis sceleribus foedatae, caeca volubilitate mancipari. Eadem est Cottae Academici apud Ciceronem, eadem Celci apud Origenem, Symmachi apud Ambrosium, et aliorum, testibus Arnobio et Lactantio, gentilium conclusio (Cic. lib. III. de Natur. Deor. init., pag. 240. Orig. lib. V, contr. Cels. pag. 254, et seqq. Symmach. Relat. apud. Ambr. § 3, 5, et 8. pag. 829. Arnob. lib. II adv. Gentil. pag. 30 et seq. Lactant. lib. II, cap. 6, pag 171) .
 
 
-[0550B] {#pl.3.0550b}
+[550B] {#pl.3.550b}
 Quia vero Caecilius omnia, quae de diis suis a nobis recensita protulit, nemini incognita esse credebat, ea singillatim probare non curavit. At si quis de iis, sibi nunc forsitan incognitis, aliquid scire aveat, observabimus Eleusin Atticae civitatem fuisse, non longe ab Athenis sitam, ubi memorata a Caecilio Ceres filiam suam quaerens, ab Eleusio ibi imperante hospitio benignissime suscepta est. Eleusinii vero in horum memoriam agebant sacra, quae Eleusinia vocantur, de quibus alibi disseruimus (Tom. I Apparat. lib. III. dissert. I, cap. 9, art. 2 pag. 789 et seqq.) . Testatur autem Herodotus ibi templum Cereris Eleusiniae, a Philisto Pasiclis filio conditum fuisse. Plura legere poteris apud Diodorum Siculum, Strabonem, Melam, Pausaniam, atque ea, si velis, quae alibi annotavimus (Herodot. lib. IX, § 64 et 96. Diodor. Sicul. lib. I. Biblioth. pag. 117 et lib. V, pag. 200. Strab. lib. IX. Geograph. pag. 395, Mel. de Sit. orb. cap. 3. Pausan. lib. VI, pag. 103. et lib. VIII, pag. 249 et 256. Tom. I Apparat. pag. 759 et seq.) .
 
 
-[0550D] {#pl.3.0550d}
+[550D] {#pl.3.550d}
 Disces autem a jam citato Pausania, cur « Aesculapius, » ut ait Caecilius, ab Epidauriis coleretur, et ubi situm fuerit illius templum. Livius vero scribit: « Haud parem opibus Sicyoni et Argo Epidaurum, sed inclytam Aesculapii nobili templo, quod quinque millibus passuum ab urbe distans, nunc vestigiis revulsorum donorum, tum donis dives erat, quae remediorum salutarium aegri mercedem sacraverunt Deo. » De hujus autem templi inscriptione aliquid alibi a nobis observatum est (Pausan. lib. II, pag. 68. Liv. lib. XLV. § 18. Tom. I Apparat. pag. 1093) .
 Phryges vero, inquit adhuc Caecilius, Matrem venerabantur, quemadmodum Strabo his testificatur, verbis: « Berecyntes Phrygia gens et in universum Phryges, ac Troum, qui circa Idam accolunt Ῥέαν μὲν καὶ αὐτοὶ τιμῶσι καὶ ὀργιάζουσι ταύτη, μητέρα καλοῦντες θεῶν, Rheam ipsi quoque colunt, eique orgia peragunt, Matrem appellantes deorum, et Agdestin, et Phrygiam, Magnam deam; a locis autem Idaeam, Dindymenen, Bylenen, Pessinuntida, Cybelem » (Strab. lib. X, Geogr. pag. 469) . Videsis praeterea quae a nobis annotata alibi fuerunt (Tom. I. Apparat. lib. III, dissertat. I. cap. 9, art. 2, pag. 758) .
 
 
-[0551A] {#pl.3.0551a}
+[551A] {#pl.3.551a}
 Quanta vero observantia Chaldaei Belum reveriti sint, facile colligas ex templi, in illius honorem constructi, amplitudine. De eo siquidem haec Herodotus, uti de Babylone tradidit: Ἐν δὲ τῶ ἑτέρω Διὸς Βήλου ἱρὸν χαλκόπυλον, καὶ ἐς ἐμὲ τοῦτο ἔτι ἐὸν, δύο σταδίων, πάντη ἐὸν τετράγωνον. ἐν μέσω δὲ τοῦ πύργος στερεὸς οἱκοδόμηται . . . . . οὐδὲ νύκτα οὐδεὶς ἐναυλίζεται ἀνθρώπων, ὅτι μὴ γύνη μούνη τῶν ἐριχωρίων, τὴν ἂν ὁ Θεὸς ἕληται ἐκ πασέων, ὡς λέγουσιν οἱ Χαλδαῖοι ἐόντες ἱερέες τούτου τοῦ Θεοῦ. « In altero Jovis Beli templum aereis portis; id quod mea etiam nunc aetate existit, duorum undequaque stadiorum amplitudine, figura quadrata. In sacri medio turris solida . . . . . . . Neque hic noctu cubat aliquis, praeter mulierem unam ex indigenis, quam ex omnibus deus delegerit, uti narrant Chaldaei, hujus dei sacerdotes (Herodot. lib. I, § 181) . Plura etiam de hoc templo Diodorus Siculus, qui perhibet illud a Semiramide aedificatum fuisse, sed vetustate collapsum (Diodor. Biblioth. lib. pag. 69) . Verumtamen Plinius idem templum suo adhuc tempore permansisse asseverat (Plin. lib. V. Natur. Hist. cap. 26. pag. 712) . Quidquid autem sit de illius templi destructione, alibi ostendimus, Theophilum Antiochenum, a Lactantio laudatum, scripsise Assyrios, et Babylonios Belo cultum exhibuisse ac venerationem. Legesis rursus Herodotum lib. III, § 158, pag. 223; Hieronymum in cap. XXIV, Ezechiel V. II et in cap. II. Oseae, V\ 16. Claudi num, Panegyr. I in laudem Stiliconis. Vossium lib. I de Origine et Progr. idolol. cap. 24, pag. 93. Giraldum, Histor. Deor. syntag. 2, pag. 108. et seqq. (Tom. I Apparat. lib. II, dissert. 4, cap. 2, § I. pag. 502) .
 
 
-[0551C] {#pl.3.0551c}
+[551C] {#pl.3.551c}
 Quid autem mirum si « Astartem, » cujus adhuc meminit Caecilius, Syri coluerint; quandoquidem ut testis nobis est Tertullianus: « Unicuique provinciae et civitati suus est deus, ut Syriae Astartes. » Alibi tamen, uti suo loco videbimus, ab eo appellatur « Atagartis, » et a Cicerone quarta Venus: « Quarta, enim, inquit, Syria, Tyroque concepta, quae Astarte vocatur, quam Adonidi nupsisse traditum est. » Philo quoque Biblius ex Sanchoniatone apud Eusebium: « Hanc, inquit, ipsam Astartem Phoenices Venerem esse memorant. » At Luciano eadem ac luna videtur; quamvis ex sacerdote aliquo atque a Phoenicibus Europam fuisse acceperit. Ex sacris porro Scripturis, quidam colligunt eam esse Astartem deam Sidoniorum, quam coluit rex Salomon, eique excelsa statuit, ab Josia rege postmodum destructa (Tertull. Apolog. cap. 24, pag. 26. et lib. II. ad Nation. cap. 8, pag. 70. Dissert. in Tertull. Apologet. cap. 27 art. I. Cic. lib. III de Natur. Deor. pag. 248, lin. 30. Apud Euseb. lib. I Praepar. Evang. cap. 10, pag. 38. Lucian. lib. de Dea Syria init. III Reg. XI. 5. IV. Reg. XVIII, 13) . Vide adhuc, si velis, Varronem, et Scaligeri in ejus verba notas, Eusebium, Suidam, Gyraldum, Salmasium, et Vossium (Varr. lib. IV de Ling. lat. pag. 14. Euseb. lib. I Praepar. Evang. cap. 10, pag. 37. Suid. ad v. Astarte Gyrald. Syntag. 13, pag. 375. Salmas. exercit. in Solin. pag. 574, Voss. lib. I. de Orig. et Progres. idololatr. cap. 28. pag. 88, et lib. II, pag. 206) .
 
 
-[0552A] {#pl.3.0552a}
+[552A] {#pl.3.552a}
 Addit Caecilius divinos honores « Mercurio » a Gallis redditos, quemadmodum his confirmatur Caesaris verbis: « Deorum maxime Mercurium colunt. Hujus sunt plurima simulacra. Hunc omnium inventorem artium faciunt; hunc viarum atque itinerum ducem, hunc ad quaestus pecuniae, mercaturasque habere vim maximam. » Caesari suffragatur Tacitus, qui narrat Gallos eidem Mercurio humanis, ut supra annotavimus, hostiis litasse (Caesar. lib. VI, de Bello Gallic. longe post init. Tacit. de Morib. German. post init.) . Videre est etiam Vossium, qui a quibusdam tamen propterea arguitur, quod Titi Livii testimonio probare voluerit repertum fuisse juxta Carthaginem novam Mercurii Tentatis tumulum. Quae enim citavit ejusdem Livii verba, in vetustissimo codice Puteano non leguntur. Et id quidem obiter annotasse nemini fortasse, qui Vossium adire cupiat, molestum erit (Vossius lib. I de Orig. idololatr. cap. 13, pag. 134. cap. 37, pag. 140 et lib. II, pag. 238, et seqq.) .
 
 
-[0552C] {#pl.3.0552c}
+[552C] {#pl.3.552c}
 Nemini denique incompertum est eam fuisse Romanorum superstitionem, ut omnes, de quibus Caecilius gloriatur, deos coluerint. Eorum quippe civitas, « cum pene omnibus, uti ait Leo Magnus, dominaretur gentibus, omnium gentium serviebat erroribus; et magnam sibi videbatur assumpsisse religionem, quia nullam respuebat falsitatem » (Leo Pap. serm. I in Natal. Apost. Pet. et Paul.) . Utrum autem, hoc pio, ut loquitur contenditque Caecilius, cultu meruerint totius orbis imperium, paulo post expendemus.
 Ex his porro omnibus ille concludi posse existimat deos gentilium revera existere, ac de iis ortas a mundi exordio traditiones minime deserendas, sed in hac majorum nostrorum religione constanter perseverandum. Quonam autem modo, et quibus rationum momentis Minucius eum impugnet ac refellat, solito more nostro examinandum est.
 
 ### ARTICULUS II. Quomodo Octavius Caecilii argumentum refellat ostendatque nec deorum cultum tantae esse antiquitatis, nec sectandas majorum impias ac superstitiosas traditiones, quales erant de Scylla, Chimaera, Hydra et Centauris.
 
 
-[0552D] {#pl.3.0552d}
+[552D] {#pl.3.552d}
 ARTICULUS II. Quomodo Octavius Caecilii argumentum refellat ostendatque nec deorum cultum tantae esse antiquitatis, nec sectandas majorum impias ac superstitiosas traditiones, quales erant de Scylla, Chimaera, Hydra et Centauris.
 Duae sunt Caecilianae argumentationis a caeteris quoque gentilibus numquam non usurpatae partes. Prima omnes omnino gentiles spectat, secunda ipsos speciatim Romanos. Utraque autem totidem Minucii responsis, variisque ac gravissimis rationum momentis funditus evertitur. Quapropter ut recto ordine omnia tractentur, ducto a primis dicendi initio, ad alia postea veniemus.
 
 
-[0553A] {#pl.3.0553a}
+[553A] {#pl.3.553a}
 Primum itaque nemini ea, qui hactenus dicta sunt, non iniquo prorsus animo consideranti, obscurum esse debet utramque illam Caecilianae disputationis partem jam iis argumentis prorsus infirmatam, fractamque fuisse, quibus Minucius, uti vidimus, non plures deos, sed unum solum esse, eumque omnibus et singulis rebus divina sua providentia consulere, invictissime demonstravit.
 Quamobrem posteaquam utrumque illud verae religionis fundamentum inexpugnabili rationum, ex ipsis ut plurimum gentilium philosophorum sententiis petitarum, propugnaculo munivit, tum ad primam Caecilianae ratiocinationis partem refellendam aggreditur. Dixerat autem Caecilius antiquissimis, et mundo coaevis, majorum nostrorum, qui a mundi primordio deos suos coluerunt, traditionibus, constantissime inhaerendum.
 
 
-[0553B] {#pl.3.0553b}
+[553B] {#pl.3.553b}
 At id Minucius noster absurdum et recte rationi prorsus contrarium esse luculentissime ostendit: « Nam si providentia, inquit, mundus regitur, et unius Dei nutu gubernatur, non nos debet antiquitas imperitorum fabellis suis delectata, vel capta, ad errorem mutui rapere consensus, cum philosophorum suorum sententiis refellatur, quibus et rationis et vetustatis assistit auctoritas. » Duplici, uti vides, ariete venditatam ab Ethnicis suae religionis, et deorum cultus antiquitatem ibi percutit ac subvertit. Primo enim philosophorum auctoritate, cui refragari nemo gentilis homo poterat, manifestam facit hujus vetustatis falsitatem. Atque in hujusce assertionis confirmationem ea non parum profecto faciebant, quae ab ipso, et a Clemente Alexandrino tradita probataque vidimus, eosdem scilicet philosophos pleraque sua placita ex sacris nostris Scripturis, sed a se postmodum depravatis ac corruptis, hausisse.
 
 
-[0553C] {#pl.3.0553c}
+[553C] {#pl.3.553c}
 Deinde vero quantumvis antiqua esset Ethnicorum religio, nuntium nihilominus ei omnes ideo remittere debebant; quia tota fabellis, mendaciis absurdissimis, monstrosis opinionibus, delirantiumque hominum somniis compacta fuit. Etenim quemadmodum Ambrosius, idem Symmachi argumentum refellendo, praeclare docet: « Erubescat senectus, quae emendare se non potest, non annorum canities est laudata, sed morum, nullus pudor est ad meliora transire (Ambros. epist. 18, § 7, pag. 834) Plura eam in rem legere poteris, apud Clementem Alexandrinum, Arnobium, de quo nos suo loco, et Prudentium (Clem. Alex. Cohort. ad gent pag. 57; Arnob. lib. II adv. Gent. pag. 90 et seqq; Prudent. lib. II in Symmach.) .
 
 
-[0553D] {#pl.3.0553d}
+[553D] {#pl.3.553d}
 At Tertullianum praetermittere non possumus, qui longius adhuc progressus, ethnicos scite acriterque ideo castigat, quod majorum suorum traditiones, magnis saepiusque repetitis clamoribus jactatas, Christianis ad nauseam usque objicerent, quas ipsi pessumdabant et aspernabantur: « Ubi religio, inquit, ubi veneratio majoribus debita a vobis? Habitu, victu, instructu, censu, ipso denique sermone, proavis renuntiastis. Laudatis semper antiquos, sed nove de die in diem vivitis, per quod ostenditur dum a bonis majorum institutis deceditis, ea vos retinere et custodire quae non debuistis, cum quae debuistis, non custodistis. » Sed de iis plura nos suo loco, ubi de illius libris disseremus (Tertul Apolog. cap. 6, pag. 7; Dissert. in Tertullian. cap. 18, pag 15) .
 
 
-[0554A] {#pl.3.0554a}
+[554A] {#pl.3.554a}
 Ridiculas autem planeque absurdas fuisse gentilium antiquas opiniones, tametsi nemini incognitum esse poterat, Minucius tamen, ut omnibus cumulate satisfaceret, pluribus id demonstrat exemplis. Gentiles enim credebant, inquit, existere Scyllam multiplicem, Chimeram multiformem, Hydram vulneribus renascentem, et Centauros equos hominibus implexos. Scyllam vero Virgilius his versibus descripsit: At Scyllam caecis cohibet spelunca latebris, Ora exsertantem, et naves in saxa trahentem. Prima hominis facies, et pulchro pectore virgo Pube tenus; postrema immani corpore Pistris, Delphinum caudas utero commissa luporum. (Virgil., l. III Aeneid., v. 424 et seqq.) Aliter tamen, sed non minus portentosa repraesentatur ab Homero, quem adire poteris, sicut et Ovidium, Ausonium, Natalem Comitem et Vossium (Homer., Odyss. lib. XII, pag. 172; Ovid., Metamorphos. lib. IV, fab. 1; Auson., Idyl. 4; Nat Com., lib. VIII Mytholog., cap. 12; Voss., lib IV de Orig. de progr. idol. cap. 17, pag. 34) . Chimaeram vero depinxerunt idem Homerus, Hesiodus, Lucretius, Ovidius, qui tibi si non sufficiant, adire praeterea poteris Virgilium, ac Natalem Comitem (Homer. Iliad. VI, pag. 106; Hesiod. Theogon., pag. 469; Lucret. lib. V, pag. 57; Ovid. lib. IX Metamorp., § 11; Virg., lib. IV Aeneid., 28; Natal. Com., lib. IX Myt., cap. 4) .
 
 
-[0554C] {#pl.3.0554c}
+[554C] {#pl.3.554c}
 Variae autem fuerunt de Centauris opiniones, quas his verbis refert Diodorus Siculus: « Ixion Junonis amore incensus, de stupro deam compellare non dubitavit. Jupiter ergo, τὸ μὲν διὰ ἴδωλον ποιήσαντα τῆς Ἥρᾶς νεφέλην ἐξαποστεῖλαι· τὸν δὲ Ἰξίονα τῆ νεφελη μιγέντα γενῆσαι τοὺς ὀνομαζομένους Κενταύρους ἀνθρωπωφυεῖς, nubis spectrum Junonis loco ei subjecit, quo inito Centauros ex parte homines procreavit . . . . . . Alii Centauros perhibent in Pelio a Nymphis educatos, adulta post aetate ex equarum incensu biforme Hipocentaurorum, ut vocant, genus proseminasse. Quidam affirmant Nephele et Ixione prognatos Centauros, quod principes equitandi studium aggressi fuerint, inde nomen hippocentaurorum retulisse, et inde figmentum de duplici natura in fabulam abiisse » (Diodor. Sicul., lib. IV Biblioth. pag. 189. Idem. pag. 153) . Prius vero narraverat quomodo Hercules eosdem Centauros quarto certamine debellasse perhibeatur. Primam autem ex his opinionibus notat apud Ciceronem Cotta, ubi ait: « Una etiam nubes Centauros peperisse dicitur » (Cic., lib. III de Natur. deor., pag. 247) .
 
 
-[0555A] {#pl.3.0555a}
+[555A] {#pl.3.555a}
 Eusebiani vero Chronici auctor: « Bellum, inquit, Lapitharum et Centaurorum sub hoc tempore; quod scribit Palaephatus libro de Incredibilibus nobiles fuisse equites Thessalorum » (Euseb. chron. ad ann. 772) . Scaliger tamen in suis ad haec verba animadversionibus illum libere audacterque castigat, quod Palaephatum in opinionis hujus confirmationem citaverit, a qua longe discrepat. Alii nihilominus illam non solum Palaephati auctoritate probare conantur, sed Tzerzae etiam, et Orosii, qui insuper his adjecit Lapithas a Thessalis dictos fuisse Centauros, quia ex equis pugnantes, unum cum eis corpus efficere viderentur (Tzelz. hist. Chili. VII, cap. 99; Oros., lib. I, cap. 13) . Adisis Ovidium, Natalem Comitem, et Vossium (Ovid. lib. XII Metamorp. fab. 4; Comes, lib. VII Mythol. cap. 4; Voss., lib. I de Orig. et progr. idolol. cap. 15, pag. 62) .
 
 
-[0555B] {#pl.3.0555b}
+[555B] {#pl.3.555b}
 Addit denique Minucius ab Ethnicis decantari ex hominibus aves, flores, arbores, ex alia ejusmodi facta fuisse. Quae quidem in Ovidii libris Metamorphoseon passim occurrere nullus ignorat. At haec omnia Hieronymus, ubi de Nabuchodonosor disserit, paucis verbis complectitur: « Multo, inquit, incredibiliora, et Graecae, et Romanae historiae accidisse hominibus prodiderunt: Scyllam quoque, et Chimaeram, Hydram, atque Centauros, aves et feras, flores et arbores, stellas et lapides factos ex hominibus narrant fabulae » (Hieronym., in cap. IV Daniel. V. 1) .
 Vides itaque quam jure merito Minucius, ex his et aliis pluribus, infra recensendis, concludat falsum omnino esse Caecilium, aliosque omnes errare Ethnicos, qui docebant unicuique satius esse sequi majorum nostrorum de diis ac religione traditiones, et deos ab illis agnitos magis timendos, quam familiarius nosse, atque de illis ferre sententiam.
 
 ### CAPUT XV. EXPENDUNTUR ARGUMENTA QUIBUS MINUCIUS OSTENDIT FALSOS ESSE GENTILIUM DEOS.
 
 
-[0555C] {#pl.3.0555c}
+[555C] {#pl.3.555c}
 CAPUT XV. EXPENDUNTUR ARGUMENTA QUIBUS MINUCIUS OSTENDIT FALSOS ESSE GENTILIUM DEOS.
 
 ### ARTICULUS PRIMUS. Qua insulsitate Gentiles praedicabant homines ob merita virtutis, vel beneficia aliis hominibus collata factos fuisse deos.
@@ -2458,227 +2457,227 @@ ARTICULUS PRIMUS. Qua insulsitate Gentiles praedicabant homines ob merita virtut
 Falsi deorum cultus fons origoque uberior fuit insana Ethnicorum persuasio, qua non solum praedicabant, sed etiam gloriabantur deos suos fuisse quidem homines, sed qui propter collata aliis hominibus beneficia, egregiaque facinora, praemium divinitatis consecuti fuerant, sive eos, ut ait Minucius, « ob merita virtutis, aut muneris deos habitos. » Testis hujusce deorum originis, omni exceptione major, nobis est Cicero, qui illud his verbis, a Lactantio citatis, mirum in modum confirmat. « Suscepit vita hominum, inquit, consuetudoque communis, ut beneficiis excellentes viros in coelum fama ac voluntate tollerent. Hinc Hercules, hinc Castor et Pollux, hinc Aesculapius, hinc liber etiam » (Cic. lib. II de Natur. Deor., pag. 223, lin. 13; Lactant., lib. I Instit. cap. 8 et 15, pag. 43 et 80) . Rursus autem alio in libro haec a Lactantio adhuc descripta, illius verba legimus: « In plerisque civitatibus intelligi potest augendae virtutis gratia, quo libentius reipublicae causa periculum adiret optimus quisque, virorum fortium memoriam honore deorum immortalium consecratam » (Cic., lib. III de Natur. deor., pag. 247, lin. 8; Lactant. loc. cit.) . Poterat certe Lactantius tertium proferre Ciceronis locum, ubi non minus clare, quam in superioribus loquitur: « Fortes, inquit, aut claros, aut potentes viros tradunt post mortem ad deos pervenisse, eosque esse ipsos, quos nos colere, precari, venerari soleamus? » (Cic., lib. I de Natur. deor. pag. 212, lin. 34.) Perpende autem, quaeso, utrum Minucius ad haec potissimum Ciceronis verba collineaverit.
 
 
-[0556A] {#pl.3.0556a}
+[556A] {#pl.3.556a}
 Tacuit quidem latinus iste Orator, quod fuerit perversi hujusce moris initium: sed Plinius vetustissimum esse declarat: « Hic est vetustissimus referendi bene merentibus gratiam mos, ut tales numinibus adscribant? » (Plin., lib. II Natur. Hist., cap. 7, pag. 144.) Verum quantumlibet antiquus fuerit ille mos, non in ipsius tamen mundi, uti aiebat Caecilius, natalibus ortus est. Tunc enim dumtaxat coepit, ut recte arguit Octavius, quando « quaeque natio conditorem suum, aut ducem inclytum, aut reginam pudicam, sexu suo fortiorem, aut alicujus muneris vel artis repertorem venerabatur. »
 
 
-[0556B] {#pl.3.0556b}
+[556B] {#pl.3.556b}
 Fac tamen, si velis, illum mundo, quod fieri neutiquam potest fuisse coaevum, numquam inde conficies hos esse veros Deos, qui nec aeterni sunt, nec immortales, quique ab hominibus sicut vitam, ita et fictitiam divinitatem acceperunt: vel quibus, ut ait Octavius, divinitas fuit, « defunctis praemium, et futuris dabatur exemplum. » Variis autem argumentis illud, quemadmodum Athanasius, et Theodoretus, probare poterat (Athanas., Orat. cont. gent., pag. 18, tom. I; Theodoret., tom. IV. serm. 3, de Angel., pag. 510) : sed satius duxit Caecilium, aliosque gentiles ad nosmetipsos scriptores mittere: « Lege, inquit, Stoicorum scripta, vel scripta sapientium, eadem mecum recognosces, » ob virtutis ac fortitudinis, vel muneris sive beneficiorum « merita, deos habitos. » Sed quidam suspicantur ibi pro Stoicorum legendum esse historicorum haud dubie, quia hoc nomen magis opponitur subsequenti sapientium. At mera est conjectura, nec sane sola sufficit ad explodendam nostri codicis lectionem, quae Ciceronis auctoritate firmari videtur. Ubi enim disputat de iis, qui « dii, » ut ipse loquitur, « rite sunt habiti, » et de magnae eorum multitudinis origine, ibidem adjecit: « Atque hic locus a Zenone tractatus, post a Cleanthe, et Chrysippo pluribus verbis explicatus est. » (Cic., lib. II de Natur. deor., pag. 223, lin. 20 et seqq.) . Constat autem Zenonem Stoicorum fuisse principem, hosque illius discipulos, sicut docet Laertius, qui eorum vitam scripsit, nosque alibi animadvertimus (Laert. lib. VII de Vit. et dogmat. philosoph., § 1 et seq. Tom. I Apparat. pag. 1123) .
 
 
-[0556D] {#pl.3.0556d}
+[556D] {#pl.3.556d}
 Duo praeterea alii testes a Minucio nostro proferuntur, et prior quidem: « Prodicus assumptos, inquit, in deos loquitur, qui errando inventis novis frugibus, utilitati hominum profecere. » Nonne autem haec ille delibavit ex hisce Ciceronis verbis: « Prodicus Chius ea, quae prodessent hominum vitae, deorum in numero habita esse dixit? » Alio adhuc in libro refert, quid de eo Xenophon tradidit, huncque Xenophontis locum alibi notavimus (Cic., lib. I de Natur. deor., pag. 212, lin. 72, et lib. I de Offic., pag. 367, lin. 19; Tom. 1. Apparat. pag. 1245) .
 
 
-[0557A] {#pl.3.0557a}
+[557A] {#pl.3.557a}
 Secundus ab auctore nostro appellatur « Perseus, » seu Persaeus, « qui in eamdem, » uti ait, « sententiam philosophatur, et annectit inventas fruges, et frugum ipsarum repertores iisdem nominibus, ut comicus sermo est Venerem sine Libero et Cerere frigere. » Comicus autem Terentius cecinit: Verbum, hercle, hoc verum est: Sine Libero et Cerere friget Venus. (Terent., Ennuch. act. IV scen. 5.) At ibi illud ab alio adhuc desumptum esse significat. A quo autem, nisi ab Euripide, cujus est hoc graecum carmen? Νεκρὸν Ἀφροδίτη Διονύσου δἴχα, καὶ Δήμητρος. Mortua est Venus, sine Baccho, et Cerere. Quae autem de Perseo retulit Minucius, hausta quoque fuerant, sicut superiora, ex eodem libro Ciceronis a nobis jam citato, ubi haec legimus: « Perseus Zenonis auditor, » sicut etiam Laertius, vel sicut Athenaeus ait, famulus, « eos dicit esse habitos deos a quibus magna utilitas ad vitae cultum esset inventa; ipsasque res utiles, et salutares deorum esse vocabulis nuncupatas, ut ne hoc quidem diceret illa inventa esse deorum, sed ipsa divina » (Cic., lib. I de Natur. deor., pag. 201, lin. 18; Laert., lib. VII, in vita Zenon., § 13 et 54; Athen., lib. IV Deipnosoph. cap. 17, pag. 162) . At ex citato Latini et Graeci poetae versu facile intelligitur a Minucio nostro post Ciceronem designari potissimum Cererem et Bacchum, qui res hominum vitae omnium utilissimas invenisse ferebantur. Quapropter Athenagoras eosdem Ethnicos arguit, qui elementa, eorumque partes deificant, Τὰ στοιχεῖα καὶ τὰ μόρια αὐτῶν θεοποιοῦσι, ac vitis fructum Bacchum appellant, vitemque ipsam Semelem, et fulmen aestum Solis, τὸν δὲ τῆς ἀμπέλου καρπὸν Διόνυσον, καὶ Σεμέλην αὐτὴν τὴν ἄμπελον, καὶ κεραυνὸν τὴν τοῦ ἢλίου φλόγα (Athenag. legat. pro Christian. pag. 24) . Quam audacter vero ethnici Cereri frugum et vini Baccho, uti narrat Diodorus Siculus, aliisque aliarum rerum, hominibus utilium, inventionem tribuerint, in sequentibus nostris dissertationibus ostendemus (Diodor. Sicul., lib. III Biblioth., pag. 142, et lib. V, pag. 232; Dissert in Arnob., cap. 9, art. 2; in Lactant., cap. 30, art. 5; in Tertullian., cap. 25, art. 3) . Nec minus perspicue demonstrabimus quam recte antiquissimi nostri scriptores, sicuti Minucius noster, probaverint a nullo sanae mentis homine, ex his vel aliis quibuscumque beneficiis sibi collatis, confici posse eos, a quibus reperta nec creata sunt, esse deos, aut meruisse divinitatem. Nam ipsemet Cicero post citata a nobis paulo ante de Prodico verba, continuo subjunxit: « Quam tandem religionem, » ille Prodicus, « relinquit? » (Cic., lib. II de Natur. deor., pag. 212, lin. 34.) Rejecto siquidem vero Deo, falsisque introductis, nulla plane religio, sed vana tantum superstitio esse potest. At si rerum hominibus utilium inventores dii esse non possunt, multo minus res ab aliis inventae. « Quid, » namque « absurdius, » ait adhuc Cicero, « quam aut res sordidas, atque deformes, deorum esse vocabulis nominatas, aut homines jam morte deletos, reponere in deos, quorum omnis cultus futurus esset in luctu (Ibid. pag. 201, lin. 21) . » Nihil autem ea sententia verius, quandoquidem ante quaslibet res inventas, ac quoslibet earum inventores, creatae procul dubio ab illo fuerant, qui mundum et omnes creaturas condidit, solusque idcirco Deus esse potest. Quis ergo non mirabitur hunc in primis ex corruptissimis fontibus unum esse, ex quo manavit idololatria impiusque falsorum deorum cultus totum terrarum orbem inundavit.
 
 ### ARTICULUS II. Examinatur Minucii argumentum quo falsos esse gentilium deos probat ex eorum ortu, patria, morte, sepulchris, ac praesertim Jovis Dictaei, Apollinis Delphici, Isidis Phariae, et Eleusiniae Cereris.
 
 
-[0558B] {#pl.3.0558b}
+[558B] {#pl.3.558b}
 ARTICULUS II. Examinatur Minucii argumentum quo falsos esse gentilium deos probat ex eorum ortu, patria, morte, sepulchris, ac praesertim Jovis Dictaei, Apollinis Delphici, Isidis Phariae, et Eleusiniae Cereris.
 Alio adhuc Minucius argumento funditus evertit fictam a gentilibus omnium numinum suorum divinitatem. Ab iis autem illud rursum deprompsit, quae illi ipsi de eorumdem deorum suorum natalibus, patria et sepulchris tradebant, ac numquam non venditabant. Necesse proculdubio non erat, ut id quo mirifice gloriabantur, probandum susciperet. Testem nihilominus vademque certissimum Euhemerum hisce todidemque verbis dedit: « Euhemerus exsequitur, et eorum natales, patrias, sepulchra dinumerat, et per provincias monstrat. » Praevium autem ibi more suo sequi videtur Ciceronem, qui « ab Euhemero, » inquit, « et mortes, et sepulturae demonstrantur deorum » (Cicer. lib. I de Natur. deor., pag. 112, lin. 37) . Iste vero Euhemerus, si hoc scire aveas, graecus fuit scriptor, quem alii patria Agrigentinum, alii Messenium, quidam Coum, atque etiam Tegeatem crediderunt. Plura autem historiarum composuit volumina, ubi ea, quae a Cicerone Minucioque memorantur, litteris mandavit. Legesis Plutarchum, Athenaeum, Aelianum, Augustinum, Theodoretum, aliosque a nobis in superiori Apparatus nostri tomo citatos (Plutarch. lib. de Isid. et Osir., pag. 360; Athen., lib. XIV, Deipnosoph., pag. 658; Aelian. lib. II Var. hist., cap. 32; Augustin., lib. I de Evangel., cap. 23; Theodor., serm. 3, de Angel., pag 506) . Ibi autem observavimus hunc Euhemerum a multis atheorum numero, haud dubie propter illas deorum historias, fuisse adscriptum. Sed id non prohibuit, quominus Ennius, uti Cicero, et postea Augustinus aiunt, ejus libros interpretatus sit, eaque vera sint, quae de illorum deorum natalibus, rebus gestis, mortibus, et sepulchris narraverat (Cicer. loc. cit.; August., lib. VII de Civit., cap. 17, § I, pag. 183) .
 
 
-[0559A] {#pl.3.0559a}
+[559A] {#pl.3.559a}
 Minucius porro ex iis, quae ille graecus scriptor de deorum ortu, patria, et sepulchris dixerat, nonnulla tantum perstringit, nimirum « Dictaei Jovis, Apollinis Delphici, Phariae Isidis, et Cereris Eleusiniae. » Dicta autem, seu Dicte mons in Creta insula est, in cujus antro Ops. seu Rhea, Saturni uxor, Jovem peperit, ac Curetibus, seu Corybantibus, et Idaeis Dactylis, ne recens natus a patre, sicut alii filii, devoraretur, custodiendum occulte tradidit (Strabo, lib. XX Geogr., pag. 478) . Inde Virgilius: Nunc age, naturas apibus, quas Jupiter ipse Addidit, expediam; pro qua mercede canoros Curetum strepidus crepitantiaque aera secutae, Dictaeo coeli regem pavere sub antro. (Virgil. Georg. lib. IV, v. 149 et seqq.)
 
 
-[0559B] {#pl.3.0559b}
+[559B] {#pl.3.559b}
 Alium si desideres latinum poetam, tibi cito producemus Lucretium, qui similiter cecinit: Dictaeos referunt Curetas, qui Jovis illum Vagitum in Creta quondam occultasse feruntur, Cum pueri circum puerum pernice choraea, Armati in numerum, pulsarent aeribus aera, Ne Saturnus eum malis mendaret adeptus, Aeternumque daret matri sub pectore vulnus. (Lucret., l. II, v. 637 et seqq.)
 Lege adhuc, si vacat, Servium in citatos Virgilii, et alios ejus versus, Ovidium, Diodorum Siculum, Lucanum, Strabonem, Theophilum Antiochenum, Athanasium, et quae a nobis alibi delibata sunt (Serv., in citat. versus et in lib. III Aeneid., pag. 270; Ovid., lib. IV Fast.; Diodor., lib. V Bibli., pag. 253; Lucan., de Sacrific., pag. 183; Strab., lib. X Geogr., pag. 468; Theophil. Antiochen., lib. I ad Autolyc., pag. 75; Athanas., Orat. contr. Graec., § 10, tom. I; Tom. I Apparat., pag. 1164) . Neque te moveat, quod nonnulli Jovem non in Dicta, sed in Ida monte educatum asserunt. Etenim uterque mons proximus erat, ut testatur Aratus; quamvis eos Strabo stadiis CIC distare existimaverit (Strab., lib. X Geogr., pag. 478) .
 
 
-[0559C] {#pl.3.0559c}
+[559C] {#pl.3.559c}
 Porro autem ex jam citato Diodoro Siculo discimus quam verum illud sit, quod postea auctor noster retulit, capram fuisse ejusdem Jovis infantis nutricem, vel uti ipse loquitur: « Jovis nutrix capella est. » Nymphae etenim, quemadmodum ipse Diodorus loquitur, « mellis et lactis temperamento infantem cibarunt, et caprae Amalteae, ut vocatur, ubera ad pleniorem ei nutricationem porrexerunt . . . . . Caprae etiam nutrici cum alios tribuit honores, tum Aegiochi, id est, Capritenentis cognomentum ab illa desumpsit » (Diod., lib. V Biblioth., pag. 233) . Quamobrem Ovidius: Nascitur Oleniae sidus pluviale capellae Illa dati coelum praemia lactis habet. Nais Amalthea Cretaea nobilis Ida, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Cornibus aereis, atque in sua terga recurvis: Ubere, quod nutrix posset habere Jovis, Lac dabat illa deo. (Ovid. lib. V Fastor., § 2.)
 
 
-[0559D] {#pl.3.0559d}
+[559D] {#pl.3.559d}
 Ad illius autem sepulchrum, a Minucio nostro, ac sequestre ejus Cypriano memoratum, quod spectat, Cretenses, teste Luciano, affirmabant, « Jovem non modo vixisse apud se, nutritumque fuisse; verum etiam sepulchrum ejus ostendunt: τὸν τάφον δεικνύουσι. » Tres vero Tultius distinxit Jove quorum « tertium, » inquit, numerabant « Cretensem, Saturni filium, cujus in illa insula sepulchrum ostenditur. » Varro autem, ut annotat Solinus, « in Opere, quod de littoralibus est, etiam suis temporibus affirmat sepulchrum Jovis ibi visitatum. » Callimachus tamen dubiam rem esse canit, ac Cretenses mendacii accusat: sed ibi cum Jovem semper exstitisse dicat, putide mentitur. Legesis adhuc Theophilum Antiochenum, Clementem Alexandrinum, Origenem, Tertullianum, Arnobium, Lactantium, Eusebium et Epiphanium. Vossius tamen existimat duos fuisse Cretenses Joves, unum antiquissimum Cretae regem, a quo Creta nomen accepit; alterum juniorem, qui Europam rapuit, de quo Ciceronem et Lactantium loqui opinatur (Cypr. de Idol. Vanit., pag. 11; Lucian. de Sacrifi., pag. 185, lin. 39; Cicer., lib. III de Nat. deor., pag. 2, 7, lin. 34; Solin. Polyhist. cap. 11, pag. 29; Callimac., Hymn. in Jovem, pag. 535, tom. I poet. Graec.; Theophil., lib. II ad Autol., pag. 81; Clement., Alexandr., Admonit. pag. 24; Origen., lib. III contr. Cels., pag. 137; Tertull., Apologet., cap. 25, pag. 27; Arnob., lib. IV adv. Gent., pag. 135; Lactant., lib. I Instit., cap. 11, pag. 64; Euseb., lib. III Praepar. Evang., cap. 10, pag. 107; Epiph. Anachorat., § 108, pag. 108; Vossius, lib. I de Orig. et prog. idolol., cap. 1, pag. 61) . Nobis vero sufficit id probasse, quod ab auctore nostro traditum est. De Jove autem aliquid postea dicendum.
 
 
-[0560C] {#pl.3.0560c}
+[560C] {#pl.3.560c}
 Quam recte etiam Minucius Jovi Apollinem Delphicum subjunxerit, ex ipso rursus Cicerone liquido confirmari potest. Plurimos enimvero recenset Apollines, quorum « tertius, ait ille, Jove tertio natus, et Latona, quem ex Hyperboreis Delphos ferunt advenisse. » Lucianus vero: « Per regiones, inquit, illos » deos « distributos colunt, eos in civitatem suam receptant. Nempe, ὁ μὲν Δελφὸς τον Απόλλω, Apollinem Delphi Deliique, Minervam Athenienses, cives suos exhibent et faciunt. » At Diodorus Siculus magis expresse narrat plerosque deos ex Creta prodiisse: « Ωσαύτως δὲ μὲν Απόλλωνα πλεῖστον χρόνον φανῆναι περὶ Δῆλον, καὶ Λυκιαν, καὶ Δελφούς. Consimiliter multum temporis in Delo, Lycia, et Delphis Apollo exegit. » Delphi autem urbs erat Phocidis in Achaia ad Parnassum montem, oraculo Apollinis, ut nemo nescit, celeberrima. Quosdam tamen adhuc scriptores hanc in rem legere si velis, adi Pausaniam, Plutarchum, Strabonem, et alios Mythologos. Macrobio nihilominus varia Solis nomina interpretanti si credas, « Ἀπόλλωνα Δελφῶν, vocant, quod quae obscura sunt, claritudine lucis ostendit, ἀπὸ τοῦ δηλοῦν ἅφανη, aut, ut Numenio placet, quasi unum et solum. Ait enim prisca Graecorum lingua δελφὸν unum vocitari. Unde et frater, inquit, ἀδελφὸς dicitur, quasi non unus » (Cicer. lib. III de Natur. deor., pag. 248; Lucian., de Sacrific., pag. 185; Diodor. Sicul., lib. V Biblioth., pag. 237; Pausan., lib. X, pag. 320 et seqq.; Plutartarch. de oracul. Defect., pag. 433; Strab., lib. IX Geogr., pag. 417 et seq.; Macrob., lib. I Saturnal. cap. 17) .
 
 
-[0561A] {#pl.3.0561a}
+[561A] {#pl.3.561a}
 Isidis Phariae Minucius postea meminit. At si Euhemeri ab eo laudati commentationes in nostras manus devenissent, sciremus utique utrum Isidis Phariae patriam, an sepulchrum, vel utrumque nobis indicaverit. Varias enim de illis fuisse opiniones Herodotus, a quo Ιοῦν lo appellatur, Diodorus Siculus, et alii testificantur (Herodot. lib. I, et Diodor. Sicul., lib. I Biblioth., pag. 9, 14 et 17, et lib. V, pag. 32) . Duobus tamen hisce verbis, Isidis Phariae, auctor noster non obscure significat sepulchrum illius in Pharo, celeberrima Aegypti insula, conditum, ubi maximo honore colebatur. Fatetur quidem Diodorus Siculus (Idem, lib. I, pag. 16) , scriptores quosdam venditasse, Isim virumque ejus Osiridem ad Nisam Arabiae tumulatos, ibique columnas, in utriusque honorem positas, in quarum una sacris litteris exarata inscriptio haec legebatur. « Ego Isis sum, regina hujus loci, a Mercurio erudita. Quae lege per me sancita sunt, nemo solvere potest. Ego Saturni novissimi dei filia sum, natu minima. Ego sum Osiridis regis uxor et soror. Ego sum illa, quae prima fruges mortalibus reperi. Ego regis Hori mater sum. Ego sum, quae in Canis sidere exoritur. Mihi Bubastos urbs aedificata. Vale, gaude, Aegypte mea nutrix. » Sed his magnam fidem se non habuisse plane non dissimulat.
 
 
-[0561B] {#pl.3.0561b}
+[561B] {#pl.3.561b}
 Et certe Aegyptii haud semel quotannis, teste Herodoto, frequentes agebant conventus, atque in primis, « ἐς Βουβάστιν πόλιν τῆ Ἀρτέμιδι, in urbe Bubasti in honorem Dianae. Δεύτερα, ἐς Βούσιριν πόλιν τῆ Ἴσι. Secundo loco, in urbe Busiri in honorem Isidis. In qua urbe maximum est, ἱρόν, templum Isidis, ipsa in medio Delta Aegypti sita. Est autem Isis, quae Graeca lingua dicitur Δημήτηρ, id est, Ceres » (Herod. lib. II, § 59) .
 
 
-[0561C] {#pl.3.0561c}
+[561C] {#pl.3.561c}
 Ex Strabone autem discimus Busirim civitatem esse Busiriticae provinciae, quae portum habet ad Pharum a Bubulcis custoditum (Strab., lib. XVII Geogr., pag. 802) . Nonne ergo colligi inde potest hanc esse Isim, quae ab auctore nostro nominatur Pharia, seu Paria; sic enim in numismatibus ab Frederico Ubaldino exhibitis apellatam videbis? (Ubaldin., de Symbol. Dian. Ephes. statu., pag. 365, tom. VII Antiq. Graec.)
 
 
-[0561D] {#pl.3.0561d}
+[561D] {#pl.3.561d}
 Caeterum cum Isis, ut citati paulo ante Herodotus, Diodorus Siculus, aliique plurimi prodiderunt, eadem sit atque Ceres, illius dubio procul Tertullianus mentionem his verbis fecit: « Quanto distinguitur a crucis stipite Pallas Attica, et Ceres Pharia » (Tertull. Apolog. cap. 17) .
 Solo autem cognomine, vel potius locis, ubi colebatur Isis Pharia, distincta fuit a Cerere Eleusinia, cujus adhuc auctor noster post Euhemerum meminit. Scriptum vero nobis Strabo reliquit: Ε ἴτ Ἐλευσὶν πόλις, ἐν ἧ τὸ τῆς Δήμητρος ἱερὸν τῆς Ε λευσινίας, καὶ ὁ μυστικὸς, σηκὸς, ὃν κατεσκεύασεν Ἴκτινος, ὅχλον θεάτρου δέξασθαι δυνάμενον. « Sequitur urbs Eleusin, in qua templum est Eleusiniae Cereris, et mysticum delubrum, turbae, quanta in theatro solet esse, capax, opus Ictim » (Strab. lib. IX Geogr., pag. 395) . Accedat et Cicero, cujus haec sunt verba: « Omitto Eleusinam sanctam illam et augustam, Ubi initiantur gentes orarum ultimae. » (Cic., l. II de Natur. Deor., p. 12 lin. 38.)
 
 
-[0562A] {#pl.3.0562a}
+[562A] {#pl.3.562a}
 Quis autem cum Minucio nostro fictitias illas Cereris, et Isidis, aliorumque divinitates non rideat et explodat, quos mortuos sepultosque Ethnici fatebantur?
 
 ### ARTICULUS III. Examinatur Minucii argumentum, quo commentitio Gentilium deos esse probat ex Alexandri Magni aa matrem epistola, qua proditum sibi de diis secretum testificabatur, ac Vulcanum fecit illorum principem; atque de Isidis ad hirundinem sistro, et vacuo Serapidis, seu Osiridis sepulcro disputatur.
 ARTICULUS III. Examinatur Minucii argumentum, quo commentitio Gentilium deos esse probat ex Alexandri Magni aa matrem epistola, qua proditum sibi de diis secretum testificabatur, ac Vulcanum fecit illorum principem; atque de Isidis ad hirundinem sistro, et vacuo Serapidis, seu Osiridis sepulcro disputatur.
 
 
-[0562B] {#pl.3.0562b}
+[562B] {#pl.3.562b}
 Mirabitur haud dubie aliquis fictitiae deorum gentilium divinitatis testem a Minucio citari Alexandrum Magnum, « qui insigni, inquit, volumine ad matrem suam scripsit, metu suae potestatis proditum sibi de diis hominibus a sacerdote secretum. » Sed id tamquam verissimum Cyprianus totidem verbis, uti jam vidimus, in suum de Vanitate idolorum librum transtulit (Cyprian. de idolor. Vanit., pag. 12. Supr., cap. 2, art. 4, p. 35) .
 
 
-[0562C] {#pl.3.0562c}
+[562C] {#pl.3.562c}
 Prius Athenagoras dixerat: Ἢρόδοτος, καὶ Ἀλέξανδρος Φιλίππου ἐν τῆ πρὸς τὴν μητέρα ἐπιστολῆ (ἐκάτεροι δὲ ἐν τῆ Ἡλιοπόλει, καὶ Μέμφει, καὶ Θηβαῖς, εἰς λόγους τοῖς ἱερεῦσιν ἀφῖχθαι λέγγονται), φασὶ παρ ἐκείνων, ἀνθρώπους αὐτοὺς γίνεσθαι, μαθεῖν. « Herodotus et Alexander Philippi filius in epistola ad matrem (qui utrique in diversis civitatibus Aegypti, Heliopoli, Memphis, et Thebis in colloquium cum sacerdotibus venisse dicuntur) homines deos fuisse, ex illis se cognovisse, aiunt » (Athenagor. legat. pro Christian., pag. 31) . Quod itaque Minucius, ac post eum Cyprianus, insigne volumen, hoc Athenagoras epistolam vocat. Ita etiam Augustinus, qui docet illum, sicuti loquitur idem Minucius, sacerdotem patria Aegyptium fuisse, ac Leonem cognominatum » (August., lib. VIII de Civit., cap. 5, pag. 194, et cap. ult., pag. 218, et lib. XII, cap. 10, pag. 309, ac lib. I de Cons. Evang., cap. 3) .
 
 
-[0562D] {#pl.3.0562d}
+[562D] {#pl.3.562d}
 Contra tamen reclamant Rigaltius ac Cellarius, et Minucium, aliosque a nobis laudatos scriptores, errasse, atque ab iis Alexandrum Magnum Macedonem Alexandro Polyhistori suppositum esse contendunt. Opinionem vero suam duplici ratione stabilire conantur, tum quia Polyhistor Αἰγυπτιακὰ edidit, tum quia Tertullianus dixit: « Cedo jam de vestro, quod Aegyptii narrant, et Alexander digerit, et mater legit » (Tertull. lib. de Pallio, cap. 3, pag. 134) .
 Verum, praeterquam quod verisimile non sit, Polyhistorem potestatis suae metu a sacerdote Aegyptio extorquere potuisse de diis hominibus secretum, ac matri suae scripsisse ea de re librum, aut epistolam; certe Plutarchus, cui Rigaltius fortasse Cellariusque majorem, quam Ecclesiae Patribus, fidem habebant, eadem in Alexandri Magni Vita narrat: Ἀυτὸς δὲ Ἀλέξανδρος ἐν ἐπιστολῆ πρὸς τὴν μητέρα, φησὶν γεγονέναι τινὰς αὐτῶ μαντείας ἀποῤῥήτους, ἃς αὐτὸς ἐπανελθὼν φράσει πρὸς μόνην ἐκείνην . . . . λέγεται δὲ καὶ Ψάμμωνος ἐν Ἀιγύπτω τοῦ φιλοσόφου διακούσας, ἀποδέξασθαι μάλιστα τῶν λεχθέντων, ὅτι πάντες ἀνθρώποι βασιλεύονται ὑπὸ Θεου τὸ γὰρ ἄρχον ἐν ἑκάστω καὶ κρατοῦν, θεῖόν ἐστιν. « Ipse in epistola ad matrem Alexander sortes quasdam sibi ait arcanas traditas, quas reversus soli ei relaturus esset . . . . . Perhibetur etiam, cum Psammonem philosophum audivisset in Aegypto, ex dictis ejus praecipue probasse omnes mortales a Deo regi, quippe quod in quaque re imperat et dominatur, esse divinum » (Plutarch., Vit. Alexandr., tom. II, pag. 680) . Qui vero a Minucio, Cypriano, Athenagora sacerdos, et ab Augustino Leo vocatur, hunc ibi Plutarchus Psammonem philosophum appellat. Non dixit quidem Alexandrum matri suae scripsisse, quae ab illo Psammone acceperat, sed neque hoc etiam inficiatur Verum quid vetat, quominus Athenagoras, Minucius, et alii aliunde hac de re certiores fieri potuerint? Tam levibus itaque conjecturis tantae auctoritatis scriptores erroris condemnandi non erant.
 
 
-[0563B] {#pl.3.0563b}
+[563B] {#pl.3.563b}
 Quae porro apud auctorem nostrum verba proxime sequuntur, haec corruptionis multum, et plurimum obscuritatis habent. Sic autem ea legimus: « Illic ( ms. Reg. Illi) Vulcanum facit omnium principem, et postea Jovis gentem. Despice ( ms. Reg. et de spicis) Isidis ad hirundinem sistrum, et dispersis ( ms. Reg. adspersis) membris inanem tui Serapidis sive Osiridis ( ms. Reg. Osiridis) tumulum. Ex variis hisce lectionibus cernis procul dubio, utrum immerito quibusdam haec videantur esse adeo depravata, ut absque alterius sanioris manuscripti codicis auxilio sanari posse desperaverint.
 
 
-[0563C] {#pl.3.0563c}
+[563C] {#pl.3.563c}
 Sensus autem primorum auctoris nostri verborum, quantum ex ms. Regii, aliis haud absurde praeferenda lectione, potest colligi, hic est, Illi, seu potius ille Alexander, ac forte melius illic, id est, in citata epistola Alexander facit Vulcanum omnium, scilicet deorum principem, et postea Jovis gentem. Et id quidem confirmari optime poterit transcriptis ab Eusebio hisce Diodori Siculi verbis: Ἔνιοι δὲ τῶν ἱερέων φασὶ πρῶτον Ἤφαιστον βασιλεῦσαι πυρὸς εὐρετὴν γενόμενον. « E sacerdotibus nonnulli volunt Vulcanum, illum ignis inventorem, primum regem numerandum esse, cui Saturnus, Jovis pater, imperio successerit » (Diodor. lib. I Biblioth pag. 8; Euseb., lib. II Praepar. Evang., cap. 1) . Utrum autem istud verum sit articulo sequenti examinabimus. At certe neminem esse putamus, qui ultro non fateatur non minimas fuisse Gentilium de deorum suorum origine dissentiones. Nam alii plerique omnes illam a Saturno ductam esse opinati sunt, sicuti paulo post explicabimus. Caeterum sive a Saturno, sive a Vulcano initium sumpserit, hi certe, neque eorum filii et nepotes veri umquam dii immortales esse potuerunt.
 
 
-[0564A] {#pl.3.0564a}
+[564A] {#pl.3.564a}
 Quod autem postea Minucius de Iside, ejusque ad hirundinem sistro dixit, difficillimos sane habet explicatus. Quidam enim putant hunc esse Minucii sensum: Alexander sua in epistola facit de spicis Isidis sistrum ad hirundinem, id est sonum hirundinino similem. Spicae enimvero succussae, agitatae, et collisae sonum edunt, qualis concussione sistri redditur.
 Salmasius vero suspicatur Minucium in aliquo graeci scriptoris libro legisse inter Isidis insignia numerariΧελιδονίαν σεῖστρον , hoc est, Chelidoniam aspidem et sistrum: quod ipse vertit, « ad hirundinem sistrum, » quasi sistrum similem hirundini sonum crepitaculo faceret, ut κερκίδες, et radii textorii in graeco epigrammate χελιδόσιν εἰκελόφωνοι dicuntur (Salmas. in Solin., pag. 343) . Atque inde sic corrigendum censet auctoris nostri textum: « Aspicesis Isidis ad hirundinem sistrum. » Sed si Minucius aliquod graeci scriptoris opus legerit, non aliud sane videtur praeter citatam ab illo Alexandri Magni epistolam, vel Plutarchi, vel aliorum libros. At in illis quid ea de re scriptum fuerit, quis divinare potest? Non tam incerta itaque conjectura contra manuscripti antiquissimi, et editionum omnium fidem, textus ille emendari debet.
 
 
-[0564B] {#pl.3.0564b}
+[564B] {#pl.3.564b}
 Quid ergo ibi sibi Minucius voluerit, a nobis si postules, nihil nos certi habere ingenue fatebimur. Quid vero conjiciamus, si roges; ut tibi morem geramus observare prius juvat quod Plutarchus tradidit, Isidem in hirundinem mutatam (Plutarch., lib. de Isid. et Osirid. pag. 356. Ibid. pag. 376) . Deinde vero sistrum depingit superiore parte rotundum, ac curvamini illius in vertice effingi felem humana specie, et imae parti, infra ea, quae quatiuntur, aliquando Isidis, aliqua do Nephtyos faciem. At non unius tantum, sed varii generis diversaeque formae sistra erant, ut recte contra Bossium Tollius (Tom. VI Antiquit. Graec. pag. 411 et seq.) , aliique demonstrant. Porro autem Isidis figura repraesentabatur, dextra manu sistrum gestans. Ipsa vero, ut vidimus, eadem est ac Ceres, quae fruges invenisse ferebatur. Quibus ita explicatis, expende, quaeso, an dici possit hanc esse auctoris nostri mentem. Alexander sua in epistola scripsit repraesentari Isidem seu Cererem frumenti, a se, uti aiebant, inventi, spicas in capite, subtus hirundinem, in quam mutata fuerat, ac dextra manu sistrum gestantem. Meliora tamen tibi in mentem si venerint, nobisque suggeras, confestim, minimeque reluctantes, sententiae tuae subscribemus. At fatendum tamen erit Minucium hinc recte concludere ridiculam omnino esse et explodendam hanc Isidis divinitatem.
 
 
-[0564D] {#pl.3.0564d}
+[564D] {#pl.3.564d}
 Postremo in eadem Alexandri epistola, sive, ut loquitur auctor noster « volumine, » scriptum erat « dispersis, » vel « adspersis membris inanem Serapidis, sive Osiridis tumulum. » Nec prorsus sane immerito. Narrat enim Diodorus Siculus quosdam tradidisse Typhonem fratris sui Osiridis, a se crudeliter necati, corpus in partes viginti sex desecasse, quas totidem parricidii sui sociis distribuit (Diodor. Sicul. I Bibl. pag. 12; et apud Euseb. lib. II Praepar. Evang., cap. 1, pag. 46) . Postea vero eas Isis invenit, ac singulas quasque in fabricata hominis effigie inclusit. Accersitis deinde totius Aegypti sacerdotibus, unamquamque partem tributim divisit, quam suo quisque loco sepeliret. Quamobrem quaelibet Aegypti tribus Osiridis tumulum, apud se habere existimabat, sed, uti ait auctor noster, inanem et vacuum. Plutarchus vero simplicius breviusque dicit Isidem cadaver Osiridis se dare dissimulantem, singula tantum singulis urbibus dedisse simulacra, vel ut alii opinantur, singulas illius cadaveris partes, ita ut inciderant, humasse (Plutarch. lib. de Isid. et Osirid., pag. 358) .
 
 
-[0565A] {#pl.3.0565a}
+[565A] {#pl.3.565a}
 Esto, inquiet aliquis; concedo inanem fuisse Osiridis tumulum. Sed cur Minucius addidit: « Sive Serapidis tui? » At haec percontanti Plutarchi verbis respondebimus (Idem ibid. pag. 362) : « Praestat Osirim cum Baccho eumdem facere, et cum Osiride Serapim, sic dictum postquam naturam mutavit, quia omnibus communis est Serapis. » Deinde observat plerosque sacerdotes docuisse eumdem esse Osirim atque Apim, et hunc « intelligendum formosam animae Osiridis imaginem. » Nos vero alibi ostendimus quomodo ex Api factum fuerit Serapidis nomen (Tom. I Apparat. lib. III, dissert. 2, cap. 4, art. 1, pag. 1090) . Quamobrem Lactantius, Plutarcho haud dubie subscripsit, ubi ait: « Est Osiris, quem Serapin et Serapidem vulgus appellat. Solent enim mortuis consecratis nomina immutari; credo ne quis putet eos homines fuisse (Lactant. lib. I, cap. 21, pag. 118) . » Utrique adjiciamus, qui prior citari debuit, Diodorum Siculum, cujus haec legimus verba: « Osirim modo Serapin, modo Dionysum, interdum Plutonem, interdum Ammonem, quandoque Jovem, non raro Pana esse putant: τὸν Ὄσιριν οἱ μὲν Σάραπιν . . . . νενομίκασι » (Diodor. lib. I Biblioth. pag. 15) .
 
 
-[0565C] {#pl.3.0565c}
+[565C] {#pl.3.565c}
 Cur autem Minucius addiderit tui, facile intelliges, si animadvertas illum contra Caecilium disputare, qui et ethnicus adhuc erat, et obvium Serapidis simulacrum, sicuti libri hujus in initio narratur, impio cultu salutaverat. Atqui sive plenum Osiridis vel Serapidis ossibus, sive vacuum fuerit sepulchrum, hinc certissime conficitur neque illos, neque alios similiter mortuos divinitatis esse compotes. Deus enimvero est aeternus, qui a se ipso tantum vitam habet, quam idcirco amittere numquam potest.
 
 ### CAPUT XVI. QUAM VALIDA SINT ALIA ARGUMENTA, QUIBUS OCTAVIUS CONTRA CAECILIUM PROBAT, FALSOS NULLOSQUE ESSE GENTILIUM DEOS.
 
 
-[0565D] {#pl.3.0565d}
+[565D] {#pl.3.565d}
 CAPUT XVI. QUAM VALIDA SINT ALIA ARGUMENTA, QUIBUS OCTAVIUS CONTRA CAECILIUM PROBAT, FALSOS NULLOSQUE ESSE GENTILIUM DEOS.
 
 ### ARTICULUS PRIMUS. Quam luculenter Octavius ex prima deorum origine ostendat eos deos non fuisse, sed meros homines; ac primo quidem eorum principem Saturnum, Creta profugum, a Jano in Italia susceptum, ubi homines plura docuit, ac praesertim nummos signare, imprimere litteras, ac cujus nomine Saturnia nuncupata est.
 
 
-[0566A] {#pl.3.0566a}
+[566A] {#pl.3.566a}
 ARTICULUS PRIMUS. Quam luculenter Octavius ex prima deorum origine ostendat eos deos non fuisse, sed meros homines; ac primo quidem eorum principem Saturnum, Creta profugum, a Jano in Italia susceptum, ubi homines plura docuit, ac praesertim nummos signare, imprimere litteras, ac cujus nomine Saturnia nuncupata est.
 Intolerandam prorsus Caecilii, aliorumque gentilium, de diis suis ostentationem ut Minucius in perpetuum comprimat, ipsos nequaquam deos, sed a prima sua origine meros homines fuisse hunc demonstrat in modum: « Saturnum principem hujus, » scilicet deorum, « generis, omnes scriptores vetustatis Graeci Romanique, hominem prodiderunt. Scit hoc Nepos et Cassius in historia, et Thallus et Diodorus hoc loquuntur. »
 
 
-[0566B] {#pl.3.0566b}
+[566B] {#pl.3.566b}
 Eodem penitus modo Tertullianus eosdem christianae religionis hostes prosternit ac debeliat: « Ante Saturnum, inquit, Deus penes vos nemo est. Ab illo census totius, vel potioris, vel notioris divinitatis. Itaque quod de origine constiterit, id et de posteritate conveniet. Saturnum itaque, quantum litterae docent, neque Diodorus Graecus, aut Thallus, neque Cassius Severus, aut Cornelius Nepos, neque ullus commentator ejusmodi antiquitatum, aliud quam hominem promulgaverunt » (Tertullian. Apolog. cap. 10, pag. 12) . Eadem alio in libro repetit, nisi quod a nescio quo Tacitus, pro Thallus, ut suo loco annotabimus, scriptum est (Idem, lib. II ad Nation. cap. 12, pag. 75; Dissert. in Tertullian. cap. 27, art. 1) . Nam Lactantius, qui eum et Minucium nostrum sequitur, haec de eodem Saturno totidem verbis dixit: « Omnes non tantum poetae, sed historiarum quoque, ac rerum antiquarum scriptores, hominem fuisse consentiunt, qui res ejus in Italia gestas memoriae prodiderunt; Graeci Diodorus et Thallus; Latini Nepos, et Cassius, et Varro » (Lactant. lib. I, cap. 13, pag. 76) .
 
 
-[0566C] {#pl.3.0566c}
+[566C] {#pl.3.566c}
 Quatuor tamen scriptoribus a Minucio, quemadmodum a Tertulliano laudatis, quintum ille adjecit Varronem. Ita sane strenui illi pugiles, conversis in hostes propriis eorum copiis, illos penitus delent profligantque.
 
 
-[0566D] {#pl.3.0566d}
+[566D] {#pl.3.566d}
 Verum cur, inquies, scriptores illi tanta asseveratione affirmare ausi sunt Saturnum deorum omnium primum esse et principem? Nonne Alexander a sacerdote admonitus, in epistola, paulo ante a nobis citata, scripsit deorum principem esse Vulcanum, et postea Jovis gentem? Sed quid mirum si aberrantium gentilium variae fuerint de prima falsorum deorum suorum origine opiniones? Deinde vero haec unius sacerdotis sententia, vel ut ait Minucius, secretum fuit. Quis igitur dixerit huic magis, quam tot celeberrimis scriptoribus, ab auctore nostro citatis, credendum? Denique ex infra dicendis satis utique patebit Vulcanum dici non potuisse deorum omnium nec primum nec principem (Tom. I Apparat., pag. 755) .
 
 
-[0567A] {#pl.3.0567a}
+[567A] {#pl.3.567a}
 Tum deinde Minucius ex iisdem procul dubio scriptoribus narrat Saturnum, sicuti alibi annotavimus, Creta profugum, in Italiam metu filii confugisse. Ibi autem a Jano susceptus, « rudes homines, » quemadmodum etiam Diodorus Siculus, a Minucio laudatus, testificatur, multa docuit, ac praesertim litteras imprimere, nummos signare, et conficere instrumenta. Praeterea locum, in quo latuit, appellari voluit Saturniam, sicuti Janus Janiculum. At ea omnia Tertullianus antea, et postea Cyprianus, atque Lactantius scripto prodidere (Diodor., lib. III Biblioth., pag. 136, et lib. V, pag. 231 et 233; Tertull., Apolog., cap. 10, pag. 12, et lib. II ad Nation., cap. 12, pag. 75; Cyprian., de Idol. vanit., pag. 11; Lactant., lib. I, cap. 13, pag. 76) .
 
 
-[0567B] {#pl.3.0567b}
+[567B] {#pl.3.567b}
 De Saturnia autem urbe et Janiculo haec cecinit Virgilius: Haec duo praeterea disjectis oppida muris, Relliquias veterumque vides monumenta virorum: Hanc Janus pater, hanc Saturnus condidit urbem; Janiculum huic, illi fuerat Saturnia nomen. (Virgil., l. VIII Aeneid., v. 354 et seqq.) Sed de his, signatoque nummo Ovidius, a Lactantio (lib. I Institut. divin., cap. 13, p. 76) etiam laudatus, Saturnum sic interrogabat: Multa quidem didici, sed cur navalis in aere Altera signata est, altera forma biceps? Saturnum vero sic respondentem induxit: Noscere me duplici posses in imagine, dixit, Ni vetus ipse dies extenuasset opus. Causa ratis superest: Thuscum rate venit in amnem, Ante peragrato falcifer orbe deus. Hac ego Saturnum memini tellure receptum; Coelitibus regnis a Jove pulsus erat. Inde diu genti mansit Saturnia nomen: Dicta quoque est Latium terra, latente deo. At bona posteritas puppim formavit in aere, Hospitis adventum testificata sui. Ipse solum colui, cujus placidissima laevum Radit arenosi Tybridis unda latus. Hic ubi nunc Roma est, tunc ardua sylva virebat, Tantaque res paucis pascua bobus erat. Arx mea collis erat, quam vulgus nomine nostro Nuncupat, haec aetas Janiculumque vocat. (Ovid., l. I Fastor., v. 231 et seqq.)
 
 
-[0567C] {#pl.3.0567c}
+[567C] {#pl.3.567c}
 At qua ratione, arguet aliquis, Saturnus dicitur artem docuisse nummos signandi? Nonne Servius in citatos Virgilii versus, illam soli Jano hacce animadversione adscribit: « Janus in Janiculo habitavit, qui quod una navi exsul venit, in pecunia ejus ex una parte Jani caput, ex altera navis signata est (Serv., pag. 509) . Verum ibi Servius tam de Saturno, quam Jano, sicuti auctor ejus Virgilius, disserit. Quia ergo Saturnus, neutiquam vero Janus, « una navi exsul venit, » nonne de pecunia utriusque nomine signata intelligendus est?
 
 
-[0567D] {#pl.3.0567d}
+[567D] {#pl.3.567d}
 Esto, urgebit alius: at certe Draco Corcyraeus, apud Athenaenum, cui Macrobius suffragatur, diserte asseverat: « νόμισμα χαλκοῦ πρῶτων ξαράξαι, nummum aureum ab illo Jano primo signatum; » hancque esse causam cur multae in Graecia, Italia, et Sicilia urbes, monetam ex una parte bicipiti facie, ex altera vero, vel rate, vel navigio, vel corona impressam cuderunt (Athenae., lib. XV Deiphnosoph., cap. 18, pag. 692; Macrob., Saturnal. lib. I, cap. 7) . Sed cur, quaeso, in hac moneta aut ratis, aut navigii effigies excusa est? Nonne quia, ut diximus, aitque Plutarchus, « ἐπὶ τιμῆ Κρόνου πλοίω διαπεράσαντος εἰς Ἰταλίαν, in honorem Saturni navigio in Italia advecti? » (Plutarch., tom. II, Quaest. Rom., pag. 274.) Quid ergo si Janus nummum in honorem Saturni, et Saturnus alium in hospitis sui memoriam cuderit? Quidquid sit, Minucius certe praevium vadem habuisse videtur citatum a nobis Ovidium, et magis expresse Tertullianum, qui de eodem Saturno haec scriptis haud dubitanter mandavit: « Ab ipso primum tabulae, et imagine signatus nummus; et inde aerario praesidet » (Tertullian. Apologet., cap. 10, pag. 12) . Magistrum vero suum Cyprianus, sicuti Minucium nostrum, his verbis pone sequitur: « Hic litteras imprimere, hic signare nummos in Italia primus instituit; unde aerarium Saturni vocatur » (Cyprian., de Idolor. Vanit., pag. 11) . Addamus, si lubet, Polydorium Vergilium, qui hanc opinionem Eutropii auctoritate confirmare nititur (Polyd. Vergil., lib. II de Invent., cap. 20) .
 
 
-[0568B] {#pl.3.0568b}
+[568B] {#pl.3.568b}
 Recte ergo Minucius ex dictis concludit: « Homo igitur, utique » Saturnus, « qui fugit: homo utique qui latuit. » Eadem est Lactantii conclusio: « Censetne aliquis, inquit, Deum esse, qui fugit, qui latuit? Nemo tam stultus est. Qui enim fugit, et latet, et vim, et mortem timeat necesse est » (Lactant., lib. I Instit. divin., cap. 13, pag. 176) .
 
 ### ARTICULUS II. Quam praepostere Ethnici dixerint Saturnum ex coelo et terra ortum: unde nata haec opinio: utrum illius ratio, a Minucio data, recte a Lactantio redarguatur, ac inde tamen confici Saturnum non deum fuisse, sed merum hominem?
 
 
-[0568C] {#pl.3.0568c}
+[568C] {#pl.3.568c}
 ARTICULUS II. Quam praepostere Ethnici dixerint Saturnum ex coelo et terra ortum: unde nata haec opinio: utrum illius ratio, a Minucio data, recte a Lactantio redarguatur, ac inde tamen confici Saturnum non deum fuisse, sed merum hominem?
 Satis abundanter in superiori articulo demonstratum est Saturnum non esse Deum, ut pote qui « natus, » sicut ait Minucius, « ex homine » fuit. Quin immo, inquit, Tertullianus, « quia ab homine, non utique de coelo et terra » genitus est, quemadmodum Ethnici passim et verbo et scripto, domi et foris, et ubi non venditabant? (Tertull., Apolog., cap. 10, pag. 12, et lib. II ad Nation., cap. 12, pag. 75.) Cur autem inani adeo jactatione illum de coelo et terra ortum dicerent, si rationem ab auctore nostro postulas, hanc tibi dabit: « Saturnus enim dicitur terrae et coeli filius, quod apud Italos esset ignotis parentibus proditus; ut in hodiernum inopinato visos, coelo missos, ignobiles et ignotos terrae filios nominamus. » Sed haec ratio non placuit Lactantio, et ab illo sic refellitur: « Minucius Felix in eo libro, qui Octavius inscribitur, sic argumentatus est: Saturnum, cum fugatus esset a filio, in Italiamque venisset, coeli filium dictum, quod soleamus eos, quorum virtutem miremur, aut qui repentino advenerint, de coelo cecidisse dicere: terrae autem, quod ignotis parentibus natos, terrae filios nominemus. Sunt haec quidem similia veri, non tamen vera; quia constat etiam tunc, cum regnaret, ita esse habitum. Potuit et sic argumentari: Cum potentissimus rex esset, ad retinendam patrum suorum memoriam, nomina eorum coelo terraeque indidisse, cum haec prius aliis vocabulis appellarentur: qua ratione montibus et fluminibus nomina scimus imposita » (Lactant., lib. I Instit., cap. 11, pag. 67) . Tum recensitis quorumdam flumiminum nominibus, sic concludit: « Apparet ergo non ex coelo natum esse, quod fieri non potest, sed ex eo homine cui nomen Urano fuit: quod esse verum Trismegistus auctor est. » Addit vero haec incomperta fuisse Minucio, qui idcirco historiam alio traduxit. Denique verius esse censet Jovem, cum ex alto monte terram coelumque contemplatus fuisset, aetheri qui supra mundum est, dedisse nomen coeli, sive Urani Οὐρανοῦ, quo avus ejus vocabatur. Sed probandum illi erat Saturni patrem, dum adhuc videbat, coeli nomine ab Italis revera fuisse appellatum. At de hac Lactantii opinione suo loco dicendum.
 
 
-[0569B] {#pl.3.0569b}
+[569B] {#pl.3.569b}
 Vitiosam itaque censet esse Minucii argumentationem. Potius enim dicere debuisset Saturnum vocatum fuisse filium coeli et terrae, quoniam cum potentissimus rex esset, ad retinendam patrum suorum memoriam coeli ac terrae nomen eis imposuit. Probare autem id conatur auctoritate Trismegisti, qui memoriae prodiderat Saturni patrem cognominatum fuisse Uranum, sive Coelum. Sed ibi ille non ostendit utrum Trismegistus dixerit, quando et a quo Uranus nomen suum acceperit. Verius itaque scribere potuisset rudes homines, summa regiaque Saturni potestate perculsos, credidisse illum a coelo et terra suam duxisse originem. Sybilla siquidem his carminibus, ab Athenagora (Legat. pro Christian., p. 14) citatis, hoc cecinit: Καὶ βασιλεὺς Κρόνος, καὶ Τιτὰν, Ἰαπετός τε, Γαίης τέκνα φέριστα, καὶ οὐρανίους ἐκάλεσσαν Ἄνθρωποι, γαίαν τε, καὶ οὐρανὸν οὐνομα θέντες, Οὕνεκα οἱ πρώτιστοι ἔσαν μερόπων ἀνθρώπων. Porro Saturnus et Titan, Japetusque, Regnarunt, coelo quos et tellure creatos Dixerunt homines, terrae coelique vocantes Nomine, quod cunctos homines, virtute praeirent. (Sibyll. III v. 48 et seqq.) Sed Minucius hanc rationem non omnino praetermisisse videtur. Nobiles enim viros ab ignobilibus distinxit dixitque hos terrae, illos coeli filios cognominatos ab Italis, quibus parentes illorum cogniti non erant.
 
 
-[0569D] {#pl.3.0569d}
+[569D] {#pl.3.569d}
 Lactantio autem verisimilius, quam verius esse videtur, homines ignotis parentibus ortos, et ex inopinato advenientes, coeli et terrae unde exhorti credebantur, nuncupatos fuisse nominibus. Attamen illud aliis et ethnicis, et christianis scriptoribus probatur. Primus ex illis citari potest Titus Livius, qui narrat Romulum Urbem Romam condendo, usum esse « vetere consilio condentium urbes, qui obscuram, atque humilem consciendo ad se multitudinem, natam e terra sibi prolem ementiebantur » (Liv., lib. I, 58) . At quomodo illud ementiri potuerunt, nisi obscurae multitudini in cognita fuisset eorum proles? Quis autem inficiabitur idem de parentibus ac filiis dicendum? Si quis tamen difficilis ac morosus, illud de parentibus velit sibi probari, is audiat Servii de Acheloide verba: « Terrae filius dicitur, ut solet de iis dici, quorum, per antiquitatem latent parentes » (Serv., in lib. I Georgic. Virgil. v. 9) . Magis verum ad nostrum de ipso Saturno propositum Aurelius Victor, aut quisquis libri de Origine gentis Romanae auctor: « Primus, inquit, in Italiam creditur venisse Saturnus . . . . . Tanta autem usque id tempus antiquorum hominum traditur fuisse simplicitas, ut venientes ad se advenas, qui modo consilio ac sapientia praediti, ad instruendam vitam, formandosque mores aliquid conferrent, quod eorum parentes ignorabant, coelo et terra editos non solum ipsi crederent, verum etiam posteris affirmarent, velut hunc ipsum Saturnum, quem coeli et terrae filium dixerunt (Aurel. Vict., Orig. gent. Rom. init.) .
 
 
-[0570B] {#pl.3.0570b}
+[570B] {#pl.3.570b}
 Accedat et Tertullianus, qui non uno tantum, sed duobus in libris hoc de Saturno scriptum reliquit: « Cujus parentes ignoti erant, facile fuit eorum filium dici, quorum et omnes possumus videri. Quis enim non coelum et terram, matrem ac parentem venerationis et honoris causa appellet, vel ex consuetudine humana, qua ignoti vel ex inopinato apparentes de coelo supervenisse dicuntur? Proinde Saturno repentino ubique coelitem contigit dici. Nam et terrae filios vulgus vocat, quorum genus incertum est » (Tertull., Apologet., cap. 10, pag. 12, et lib. II ad Nation., cap. 75) . Utrum autem haec ad stabiliendam Minucii nostri opinionem sufficiant, nec satis recte a Lactantio redarguatur, peritiorum exspectabimus judicium. Lubenter enim fatemur nostrum non esse inter tantos, tamque venerandae antiquitatis viros lites componere. Quidquid porro statuatur, inde profecto invictissime conficitur hunc Saturnum, quem Ethnici aliorum deorum suorum parentem esse garriebant, neutiquam deum, sed hominem tantummodo fuisse, qui non secus ac caeteri homines ex homine genitus fuit.
 
 ### ARTICULUS III. Quibus rationum momentis Caecilius demonstret falsam esse divinitatem Jovis et aliorum, qui ex hominibus geniti fuerant, vel aliorum libidine et arbitratu, ut Romulus et Juba dii renuntiati sunt.
 
 
-[0570C] {#pl.3.0570c}
+[570C] {#pl.3.570c}
 ARTICULUS III. Quibus rationum momentis Caecilius demonstret falsam esse divinitatem Jovis et aliorum, qui ex hominibus geniti fuerant, vel aliorum libidine et arbitratu, ut Romulus et Juba dii renuntiati sunt.
 Minucius Felix a Saturno venit ad filium ejus Jovem, eumque hominem, nequaquam vero Deum fuisse similiter demonstrat. Saturni quippe « filius, inquit, Jupiter Cretae, excluso parente, regnavit, illic obiit, illic filios habuit; adhuc antrum Jovis visitur, et sepulchrum ejus ostenditur, et in ipsis sacris suis humanitatis arguitur. » Sed de his jam paulo antea disputavimus, atque adhuc in subsequentibus nostris dissertationibus agendum. De Jovis porro sacris, quae hominem illum fuisse adhuc ostendebant, infra disputabimus.
 
 
-[0570D] {#pl.3.0570d}
+[570D] {#pl.3.570d}
 Is itaque Jupiter cum deus esse non possit, quia ex alio homine genitus est, inde necessario sequitur caeteros ex illo, aliisque hominibus ortos, nequaquam deos, sed mortales fuisse homines, a natura divina infinite alienatos. Quamobrem Minucius declarat descriptas Ethnicis illorum generationes, quas proferre tam longum, quam inutile foret, silentio a se praetermitti. Nam « otiosum est, inquit, ire per singulos, et totam seriem generis istius explicare, cum in primis parentibus probata mortalitas, in caeteros ordine successionis influxerit. » Nonne vero haec delibavit ex Tertulliano, qui prius dixerat: « Otiosum est etiam titulos, persequi . . . . . quod de origine constiterit, id et de posteritate conveniet? » (Tertull., Apologet., cap. 10, pag. 12.) Hosce nimirum commentitios esse deos, merosque homines.
 
 
-[0571A] {#pl.3.0571a}
+[571A] {#pl.3.571a}
 Sed Minucius Ethnicos acrius urget, hisque, quae pene omnia Cyprianus transcripsit, verbis insectatur: « Cur si nati sunt, non hodieque nascuntur? nisi forte jam Jupiter senuit, et partus in Junone defecit, et Minerva canuit antequam peperit » (Cyprian., de Idolor. van., pag. 12) . Prius Theophilus Antiochenus Ethnicos eodem argumento confutaverat: Ε ἰ γὰρ τότε ἐγεννων, καὶ ἐγεννῶντο, δηλον, ὅτι ἐχρῆν καὶ ἕως τοῦ δεῦρο γίνεσθαι θεοὺς γεννητοὺς· ἢ γὰρ ἐγήρασαν διὸ οὐκ ἕτι γεννῶσι· ἢ ἀπέθανον, καὶ οὐκ ἔτι εἰσί. « Si tum genuere, et geniti sunt, opportebat eorum generationem hucusque porrigi. Sin secus se res habet, certe infirmum deorum genus reputabitur. Aut enim senio confecti, generare desierunt, aut e viventium numero penitus sunt sublati, et in nihilum redacti » (Theoph., lib. I ad Autolyc., pag. 81) . Brevius quidem Tatianus, sed non minus festive: « Si deorum generationem, inquit, memoratis, mortales eos ostenditis: διὰ τὶ γὰρ οὐ κύει νῦν ἡ Ἦρα; πότερον γεγήρακεν; ἢ τοῦ μηνὺσαντος ὑμῖν ἀπορεῖτε; Cur non amplius parit Juno? Consenuitne? Aut qui rem aperiat, habetis neminem? (Tatian., Orat. contr. Graec., pag. 160.)
 
 
-[0571C] {#pl.3.0571c}
+[571C] {#pl.3.571c}
 Sic etiam Seneca, a Lactantio laudatus, gentiles suos irridendo argumentatur: « Quid est ergo, inquit, quare apud poetas salacissimus Jupiter desierit liberos tollere? Utrum sexagenarius factus est, et illi lex Papia fibulam imposuit? An impetravit jus trium liberorum. An tandem illi venit in mentem: Ab alio exspectes, alteri quod feceris; et timet ne quis sihi faciat, quod ipse Saturno? » (Lact., lib. I, cap. 16, pag. 88.) Id est, ne sicut ille Saturnum patrem suum, ita ipsum filii ejus regno spoliarent. Sed de Lactantio, hisque Senecae verbis aliquid infra dicendum. Denique ut alios missos faciamus, Juvenalis etiam cecinit: Quis tamen affirmet nil actum in montibus, aut in Speluncis? Adeo senuerunt Jupiter et Mars. (Juvenal., Satyr., VI, v. 62. et seqq.)
 
 
-[0571D] {#pl.3.0571d}
+[571D] {#pl.3.571d}
 Instat Minucius, et falsas de diis opiniones altera adhuc ratione funditus destruit: « Si dii, inquit, creari possent, interire non possent, plures totis hominibus deos haberemus; ut jam eos nec coelum contineret, nec aer caperet, nec terra gestaret. » Sed hoc telo utique acerrimo, quo etiam Sybilla utitur, Ethnicos citatus jam a nobis Theophilus Antiochenus penitus transfixerat. Hinc enim, inquit, μᾶλλον καὶ πλείονες θεοὶ ὤφειλον εἶναι τῶν ἀνθρώπων, ὥς φησι Σίβυλλα, « colligitur plures esse deos, quam homines, sicut et Sibylla perhibet. » Caetera quae longiora sunt apud eum, sicut et alia his similia, apud Arnobium, Lactantium, de quibus nos suo loco, et Eusebium quilibet legere haud difficulter poterit (Arnob., lib. III adv. Gent., pag. 104 et seqq.; Lactan., lib. I, cap. 16 et seqq.; Euseb., in Orat. Constant. ad sanct. caet., cap. 4, pag. 570) .
 
 
-[0572A] {#pl.3.0572a}
+[572A] {#pl.3.572a}
 Interea vero monitum te esse volumus tantum in hoc argumento esse virium et ponderis; ut Plinius illo plane oppressus, fateatur aut majorem esse debere coelitum, quam hominum numerum, aut vera non fuisse deorum matrimonia. Sed ipsummet loquentem audire juvat: « Major, inquit, coelitum populus etiam, quam hominum intelligi potest, cum singuli quoque ex semetipsis totidem deos faciant, Junones geniosque adoptando sibi: gentes vero quaedam animalia, et aliqua etiam obscena pro diis habeant; ac multa dictu magis pudenda, per foetidos cibos et alia jurantes. Matrimonia quidem inter deos credi, tantoque aevo ex his neminem nasci, et alios esse grandaevos semperque canos, et alios juvenes atque pueros, aligeros, claudos, ovo genitos, et alternis diebus viventes morientesque, puerilium prope deliramentorum est » (Plin., lib. II Natur. Hist., cap. 7, pag. 142 et seq.) . Quod ergo, amabo te, efficacius ad tollendas Gentilium religiones argumentum afferri poterat quam illa sincera, et publica Plinii aliorumque etiam Ethnicorum confessio?
 
 
-[0572B] {#pl.3.0572b}
+[572B] {#pl.3.572b}
 Neque dixeris illas indoctae rudisque plebis opiniones a Plinio, quemadmodum ab illis Ethnicorum hominum doctissimis, tamquam aniles fabulas repudiari. Nam id Minucio, caeterisque christianae religionis defensoribus, plane sufficiebat ad impios omnium Ethnicorum cultus, qui in hisce errorum monstris nitebantur, funditus evertendos. Quis enim illorum vanas superstitiones ferre quaeat, qui unicum aeternumque Deum negabant, et alios plurimos mortales, aut generantes, ac genitos deos colebant et venerabantur? Non minus autem docti quam indocti Gentiles, rejecto vero Deo, ridiculos, illos Deos colebant; vel colere se simulantes, nullum admittebant; aut aliud aliquid a vera divinitate eo magis remotum, quod creatum, vel ipsamet ratione privatum erat.
 
 
-[0572C] {#pl.3.0572c}
+[572C] {#pl.3.572c}
 Nonne ergo a recto veritatis tramite similiter aberrabant, qui stulte praedicabant mortales quosdam homines, vel ortu suo, vel aliorum perjurio, libidine, et arbitratu, factos esse deos? Talis tamen fuit, « pejerante Proculo, » uti Minucius ait, « Deus Romulus, quemadmodum paulo post explicabimus. Talis quoque, « Juba » pergit ille, « Mauris volentibus, deus est, et divi, caeteri reges, qui consecrantur, non ad fidem numinis, sed ad honorem emeritae potestatis? » Subscripsit auctori nostro Lactantius, scriptisque tradidit: « Privatim singuli populi gentis aut urbis suae conditores, seu viri fortitudine insignes erant, seu feminae castitate mirabiles, summa veneratione coluerunt, ut Aegyptii Isidem, Mauri Jubam (Lactan., lib. I Instit., cap. 15, pag. 81) . » Antea vero Tertullianus magis generatim, ac suppresso, sed subintellecto Jubae nomine. « Unicuique provinciae, et civitati suus est deus . . . . . ut Mauritaniae reguli sui. » Sequitur ibi Tertullianum more suo Cyprianus, aitque: « Mauri manifeste reges colunt, nec ullo velamento hoc nomen obtexunt » (Cyprian. de Idol. van., pag. 12) .
 
 
-[0573A] {#pl.3.0573a}
+[573A] {#pl.3.573a}
 Verum Cellarius suspicatur in Minucii nostri textu aliquod subesse mendum. Non enim Maurorum, inquit, sed Numidarum rex fuit Juba. Nec negare quidem possumus illud a Dione Cassio, ac Plutarcho fuisse litteris traditum. At numquid idcirco Minucius, aut ejus librarius, aut citati a nobis scriptores erraverunt (Dio., Histor. Rom., pag. 193; Plutar. in vita Caesar., pag. 732) ? Numquid potius Cellarius non satis accurate libros Strabonis pervolutaverat? Ibi enim haec illius verba legere poterat: Νυνὶ εἰς Ἰούβαν περιέστηκεν Μαυρουσία, καὶ πολλὰ μέρη τῆς ἄλλης Λιβύης, δὶα τὴν πρὸς Ρωμαίους εὔνοιάν τε, καὶ φιλίαν. « Nunc Mauritaniam aliasque multas partes Africae Juba obtinet, ob studium in Romanos, et amicitiam hoc consecutus » (Strab., lib. VI Geogr., sub. fin., pag. 288) .
 
 
-[0573B] {#pl.3.0573b}
+[573B] {#pl.3.573b}
 Cur ergo, inquies, Juba, a Dione, et Plutarcho, Numidarum rex dicitur? Difficultatis hujusce nodum solvit Herodianus, qui Mauritaniam, ubi imperabat Juba, quaeque Romanis erat subjecta, ab incolis suis Numidiam vocatam fuisse testificatur: Καπελλιανὸς ἦν τις ὄνομα, ἀπὸ τοῦ συγκλήτου, ἡγεῖτο δὲ Μαυρουσίων τῶν ὑπὸ Ρωμαίοις, Νομάδων δὲ καλουμένων. « Capellianus quidam, senatorii ordinis vir, procurator Mauritaniae Romanis subjectae, quae ab ipsis Numidia appellatur » (Herodian., lib. VII Hist., p. 280) .
 Instat Cellarius vero non esse simile Jubam, qui a Caesare victus violentas sibi manus intulit, in deorum numero a Mauris fuisse repositum. Sed levissimi momenti haec ratio est. Quis enim nescit morem apud Romanos pervasisse, ut Imperatores suos quantumlibet improbos ac scelestos, solemni ritu, et apotheosi, deorum albo adscriberent? Neque saepius eorum expectabant mortem, sed dum adhuc vivebant, illis etiam invitis ac reluctantibus divinos deferebant honores. Quapropter Minucius post citata a nobis verba, continenter adjecit: « Invitis his denique hoc nomen adscribitur: optant in homine perseverare, fieri se deos metuunt, et si jam senes, nolunt. » Sed haec acrius urget Tertullianus, uti in nostra de Apologeticis ejus libris dissertatione videbimus. Quid ergo mirum, si Mauri ad Romanorum instar regem suum Jubam deum esse voluerint?
 
 ### CAPUT XVII. QUANTI PONDERIS SIT ALIUD MINUCII ADVERSUS GENTILIUM DEOS ARGUMENTUM, PETITUM EX RIDICULIS EORUM FORMIS ET FIGURIS, ATQUE INDIGNIS TURPIBUSQUE ILLORUM FACTIS ET FLAGITIIS.
 
 
-[0573D] {#pl.3.0573d}
+[573D] {#pl.3.573d}
 CAPUT XVII. QUANTI PONDERIS SIT ALIUD MINUCII ADVERSUS GENTILIUM DEOS ARGUMENTUM, PETITUM EX RIDICULIS EORUM FORMIS ET FIGURIS, ATQUE INDIGNIS TURPIBUSQUE ILLORUM FACTIS ET FLAGITIIS.
 
 ### ARTICULUS PRIMUS. Quam absurde ab Ethnicis fingatur Vulcanus claudus, Apollo imberbis, Aesculapius barbatus, et aliquando imberbis; Neptunus glaucis oculis, caesiis Minerva, Juno bubulis, pedibus alatis Mercurius. Pan unguilatus, compeditus Saturnus, Janus bifrons et quatriformis.
@@ -2686,626 +2685,626 @@ ARTICULUS PRIMUS. Quam absurde ab Ethnicis fingatur Vulcanus claudus, Apollo imb
 Ridiculae deorum formae ac figurae aliud Minucio ad commentitiam illorum divinitatem explodendam invictissimum suppeditant argumentum. « Nam, quid, eorum, ait Minucius, formae ipsae, et habitus? Nonne arguunt ludibria et dedecora, (mss. decora, sed male) deorum vestrorum? » Scire autem si aveas quae illae fuerint, audi Gregorium Nazianzenum, eas paucis his versibus enarrantem: Ἰθυφάλους, κερόεντας, ἀναύχενας, ἡμιδρακόντας, Θῆρας, θηρομιγεῖς τε γελοΐιον εἶδος ἔχοντας. Qui ita latine redditi sunt: . . . . . . . . Cornuti, semidracones Ithyphali obsceni, colli exortesque feraeque, Aeque feris mixti variis, ridenda gereutes. Ora. (Greg. Nazianz., Carm. LXI, p. 142, t. II.) Verum auctor noster hoc longe fusius prosequitur, atque ut tales deos colere Ethnicos tandem puderet, monstrosas plerasque omnes illorum formas recenset, ipsisque ponit ob oculos. Quamvis autem nullum fictae illorum aetatis, aut dignitatis ordinem sequatur; quia tamen id parum, aut nihil ad argumentationis robur, et convictionem facit, idcirco in ejus vestigiis inhaerendum esse satius duximus.
 
 
-[0574B] {#pl.3.0574b}
+[574B] {#pl.3.574b}
 A Vulcano autem sic orditur: « Vulcanus claudus deus, et debilis est. » Eodem etiam argumento apud Ciceronem Cotta, servato tamen magis deorum suorum ordine, Velleium Epicureum refellit, illique Vulcanum haec objicit in verba: « Et quidem Athenis laudamus Vulcanum, eum quem fecit Alcamenes in quo stante atque vestito, leviter apparet claudicatio non deformis. Claudum igitur habebimus deum, quoniam de Vulcano sic accepimus » (Cic., lib. I de Natur. deor., pag. 207, lin. 27) .
 
 
-[0574C] {#pl.3.0574c}
+[574C] {#pl.3.574c}
 Narrat vero Lucianus eum claudicasse, cum a Jove praeceps datus esset e coelo: Ε ἴγε μὴ Λέμνιοι καλῶς ποιοῦντες, ἔτι φερόμενον αὐτὸν ὑπεδέξαντο, ἐτεθνήκει ἂν ἡμῖν Ἤφαιστος, ὥσπερ ὁ Αστυάναξ ἀπὸ πύργου καταπεσών. « Quid Lemnii pro sua bonitate nisi eum, dum ferretur in aere suscepissent, perierat nobis Vulcanus, non aliter quam Astyanax e turridejectus? » (Lucian. de sacrific., p. 184; Homer., Iliad. I, v. 590 et seq.; idem, Ilia. XVIII, v. 304 et seqq.) At ibi procul dubio ad Homeri, a Clemente etiam Alexandrino citati, unam et alteram Iliadem alludit, ubi Vulcanus e coelo in Lemnum praecipitatus, atque inde claudus effectus dicitur. Athanasius vero ubi Ethnicos, quemadmodum auctor noster, impugnat, illis objicit: Ἤφαιστον ῥιπτόμενον, καὶ χωλαίνοντα. « Vulcanum e coelo projici, eoque casu claudum fieri. » Caeterum Arnobius illum uno, Gregorius autem utroque pede claudum fuisse tradiderunt. Nec desunt, qui illum bis e coelo, et primo quidem a Junone, deinde a Jove dejectum opinentur (Clemens Alexand., Admonit. ad gent., pag. 18; Athanas., Orat. contr. gent., § 12, pag. 13, tom. I; Arnob., lib. IV adv. Gent., pag. 134; Greg. Naz., Orat. 3 adv. Julian., pag. 259 et orat. 4, pag. 308) .
 
 
-[0574D] {#pl.3.0574d}
+[574D] {#pl.3.574d}
 Secundus ab auctore nostro inducitur: « Apollo tot aetatibus laevis, et Aesculapius semper barbatus. » Ob eam certe causam ferunt a Dionysio Siciliae tyranno detractam Aesculapio barbam, ut pote qui Apollinis semper imberbis, ut ait Cicero, esset filius. Qua de re videsis adhuc Ciceronem, Valerium Maximum, Arnobium Lactantium, et alios complures. Ipse autem Cicero, aliique barbam non cuilibet Aesculapio, sed Epidaurio demptam asserunt (Cicer., lib. I de Natur. deor., pag. 107, lin. 26; Idem ibid., lib. III. pag. 252, lin. 40; Valer. Max., lib. II, cap. 1, de Exter., § 3; Arnob., lib. VI adver. Gent., pag. 206; Lactant., lib. II Instit., cap. 4, pag. 157; Cic., lib. III deor. Nat., pag. 252, lin. 45) . Pausanias vero ubi de Phliasiis, haec de Aesculapii simulacro memorat:Κατιόντων δὲ ἐκ τῆς ἀκροπόλεως ἔστιν Ασκλητιοὺ νάος ἐν δεξιᾶ, καὶ ἄγαλμα οὐκ ἔχον πωγωνεῖα . « Qua ex arce descenditur, Aesculapii aedes ad dextram est, in qua signum imberbe » (Pausan., lib. II, Corinth., pag. 56) .
 
 
-[0575B] {#pl.3.0575b}
+[575B] {#pl.3.575b}
 At si quae Luciano fides, Apollo ab omnibus imberbis, exceptis tantummodo Assyriis, repraesentabatur:Οἱ μὲν γὰρ ἄλλοι πάντες Απόλλωνα νέον τε ἥγηνται, καὶ πρωθήβην ποιοῦσι· μοῦνοι δὲ οὗτοι Απόλλωνος γενειητέω ξόανον δεικνύουσι . « Caeteri, enim omnes, ut ille ait, Apollinem et juvenem putant, et cum prima lanugine effingunt: soli autem isti Apollinis barbati simulacrum effigiant » (Lucian., de Dea Syria, pag. 1071) . Macrobius tamen illud non ab omnibus Assyriis, sed Hieropolitanis factum esse tradidit: « Hieropolitani, ait, quae sunt gentes Assyriorum, omnes Solis effectus, atque virtutes ad unius simulacri barbati speciem redigunt eumdemque Apollinem appellant. Hujus facies prolixa in acutum barba figurata est » (Macrob., lib. I Saturnal. cap. 17) .
 
 
-[0575C] {#pl.3.0575c}
+[575C] {#pl.3.575c}
 Tertio Minucius: « Neptunus glaucis oculis, Minerva caesiis (Minuc., pag. 181) . » Jam vero citatus a nobis Cicero: « Dicere, inquit, licebit caesios oculos Minervae, caeruleos esse Neptuni » (Cicer., lib. I de Natur. deor. pag. 207, lin. 24) . Quamquam autem Diodorus Siculus illud tamquam insulsum commentum rejiciat, putetque Minervam, quia glauco aer aspectu est, glaucopin fingi (Diodor. lib. I, Biblioth. pag. 88) ; eam tamen Lucianus appellat γλαυκῶπιν, quo quidem epitheto passim ab Homero ubique nuncupatur, illudque latinus illius interpres modo « caesii, » modo « glaucis oculis reddidit » (Lucian., Dialog. Vulcan. et Jovis, pag. 74, et de sacrific., pag. 185) . Et certe Latinis scriptoribus idem est caesius, seu caeruleus, ac glaucus color, quales, inquiunt, sunt felium oculi.
 
 
-[0575D] {#pl.3.0575d}
+[575D] {#pl.3.575d}
 Quid vero, quod Pausanias Neptunum, de quo Minucius, glaucos, sicut Minervam, habuisse oculos testificatur? « Minervae signum, » illius verba sunt, « quod glaucos habeat oculos, γλαυκοὺς ἔχον τοὺς ὀφθαλμοὺς, Lybicam de ea re fabulam comperio: Minervam Neptuni, et Tritonidis paludis filiam esse, atque ideo glaucos illi itidem ut Neptuno oculos esse:Καὶ διὰ τοῦτο γλαυκοὺς ιναι ὥσπερ καὶ τῶ Ποσειδῶνι ὀφθαλμούς . » Si quis autem contendat, probetque illum ibi de alia, quam citati a nobis scriptoris, Minerva loqui, non repugnabimus. Nemo tamen negabit inter Neptuni et Minervae oculos, aliquid a Cicerone, et Minucio nostro positum fuisse discrimen, forsitan quia unius magis, quam alterius virides essent oculi. At de his Minervae oculis Arnobius, de quo nos suo loco (Dissert. in Arnob. cap. 14, art. 1) .
 
 
-[0576A] {#pl.3.0576a}
+[576A] {#pl.3.576a}
 Juno autem ab ethnicis, ut ait deinde auctor noster, dicebatur « bubulis oculis » (Hom. Iliad. IV, v. 5) . At Homerum haud dubie secutus est, a quo vocatur: βοῶπις πότνια Ἥρη, bovinis oculis veneranda Juno (Iliad. XIV, v. 159) . Quod Poetae interpres latine exprimit: « Pulchris oculis veneranda Juno. » Rationem si quaeras, respondebimus graecum illud nomen ab eo sic redditum; quia oculi bubuli omnium pulcherrimi videbantur. Nam a Luciano (Imag. pag. 590) peritissimus pictor habetur, βοῶπίν τινα ποιήσας αὐτῶν, qui Junonem « illam bovinis oculis pingebat. »
 
 
-[0576B] {#pl.3.0576b}
+[576B] {#pl.3.576b}
 Pergit Minucius (pag. 184) : « Pedibus Mercurius alatis, Pan ungulatis, Saturnus compeditis. » Nullus est sane, qui ignoret Mercurium fingi deorum nuntium, atque idcirco alas in capite et pedibus gestantem. Quapropter de illo a Jove misso haec cecinit Homerus: Ὡς ἔφατ, οὐδ ἀπίθητε διάκτορος Ἀαγειφόντης. Αὐτικ ἔπειθ, ὑπὸ ποσσὶν ἐδήσατο κάλα πέδιλα, Ἀμβρόσια, χρύσεια· τά μιν φέρον ἡ μὲν ἐφ ὑγρὴν, Ἡδ ἐπ ἀπείρονα γαῖαν, ἅμα πνοιῆς ἀνέμοιο. (Hom Odyss. V, v. 43 et seqq.) Sic ait: Neque renuit internuncius Mercurius, Statim deinde pedibus subligavit pulchra talaria, Immortalia, aurea, quae ipsum ferebant sive per mare, Sive per immensam terram pariter cum flamine venti. (Hom., Odyss., V, v. 43 et seqq.) Pan vero ungulatos sive hircinos pedes habuisse ferebatur, uti perhibet his verbis Eusebius: « Quin etiam suorum ipsi corporum speciem figuramque describunt, velut ipse Pan, qui cujusmodi fuerit, ex ejus oraculis docemur: Mortalis ergo cum sim, vota nuncupo, Πανὶ συμφύτω θεῶ, θισσοκέρατι, δισσόποδι τραγοσκελεῖ. Pani, nativo deo, cornu gemino, gemino pede, hircinisque cruribus, insigni voluptuario » (Euseb. lib. III Proepar. Evang. cap. 14, pag. 124) . Fatetur quidem Herodotus illum a pictoribus et statuariis figurari caprina facie, hircinisque cruribus: quam tamen ob causam id factum fuerit, explicatu sibi jucundum non esse ingenne confitetur (Herodot. lib. II, §. 46) . Sed adire poteris Servii in Virgilium notas, et alios ( Serv. in Virgil. ).
 
 
-[0576D] {#pl.3.0576d}
+[576D] {#pl.3.576d}
 De Saturni deinde « pedibus, » uti auctor noster ait, « compeditis, » haec a Cicerone litteris mandata legimus: « Vetus haec opinio Graeciam opplevit, exsectum Coelum a filio Saturno, vinctum autem Saturnum ipsum a filio Jove. » Latino autem Oratori suffragantur auctores nostri Athenagoras, Athanasius, ac praeter alios bene multos Epiphanius, qui ad Minucii nostri mentem inde sic argumentatur: « At qui in custodia detinetur, non modo potentiori alicui subjicitur, sed ob maleficium aliquod vinculis coerceri solet » (Eclog. 2. v. 31. Cic. lib. II de Natur. deor. pag. 223; Athenag. legat. pro Christian. pag. 19 et 20; Athanas. Orat. contr. Gent. § 11, pag. 12; Epiphan. Anchorat. §. 106, pag. 107) .
 
 
-[0577A] {#pl.3.0577a}
+[577A] {#pl.3.577a}
 Apud Lucianum porro cum sacerdos ipsummet Saturnum interrogasset, num a Jove filio suo in tartarum, vinculis injectis, fuisset revera praecipitatus, respondet ille: « Senex jam et podagrosus cum essem ob aetatem, unde etiam factum est, ut plerique mihi compedes esse finxerint, τὸ μὲν ὅλον γέρων ἥδη καὶ ποδαγρὸς ὢν, διὸ καὶ πεπεδῆσθαί με οἱ πολλοὶ εἴκασαν, impar eram viribus ad tam multa hujus aetatis facinora punienda . . . . . Itaque mihi consulens, Jovi locum dedi. » Alias tandem cur a Jove victus fuerit causas Cicero et Macrobius afferunt (Lucian. Saturnal. pag. 1022 et seq. Cicer. loc. cit. Macrob. lib. I Saturnal. cap. 8) .
 Tum postea Minucius: « Janus vero frontes duas gestat, quasi ut aversus incedat. » Athenaeum (lib. XV Deipnosoph. p. 592) enim aliosque quam plurimos ut praetermittamus, Ovidii de illo haec sunt carmina: Jane biceps anni tacite labentis origo, Solus de superis qui tua terga vides. . . . . . . . . . . . . . . . Quem tamen esse deum te dicam Jane biformis? Nam tibi par nullum Graecia numen habet. (Ovid., l. I Fast., § 4, v. 65.) Cur autem bifrontem eum dixerint, si postules, diversas tibi rationes reddent Plutarchus, Macrobius, Cyprianus, et Vossius (Plutarch. quaest. Roman. pag. 279; Macrob. lib. I Saturnal. cap. 7 et 9; Cyprian. lib. de idol. Vanit. pag. 12; Voss. lib. I de Orig. et progr. idol., cap. 18, pag. 71 et seqq.) . Denique his adjiciemus hunc Janum, eodem Macrobio, atque etiam Augustino testibus, non solum bifrontem, sed etiam quatrifrontem, et quatriformem ab ethnicis praedicari (Macrob. lib. I Satur. cap. 9. August. lib. VII de Civit. cap. 4) . Quis ergo non deplorabit horrendam illam ethnicorum caecitatem, qui nos non tam homines, quam hominum monstra, deos esse arbitrabantur, eisque divinos honores reddebant? Non ibi tamen stetit insana illorum superstitio. Sed plures adhuc non minus infames colebant aliorum deorum figuras, quae quidem quomodo ab auctore nostro explicentur et explodantur, jam investigandum est.
 
 ### ARTICULUS II. Quanta dementia ab ethnicis decantata sit Diana alte succincta, venatrix, mammis multis Ephesia, ac Trivia trinis capitibus, multisque manibus: Jupiter modo barbatus, modo imberbis: Ammon cum cornibus, Capitolinus fulmina gerens, Latiaris cruore perfusus, Feretrius non auditus, cujus tot monstra, quot nomina.
 
 
-[0577C] {#pl.3.0577c}
+[577C] {#pl.3.577c}
 ARTICULUS II. Quanta dementia ab ethnicis decantata sit Diana alte succincta, venatrix, mammis multis Ephesia, ac Trivia trinis capitibus, multisque manibus: Jupiter modo barbatus, modo imberbis: Ammon cum cornibus, Capitolinus fulmina gerens, Latiaris cruore perfusus, Feretrius non auditus, cujus tot monstra, quot nomina.
 
 
-[0577D] {#pl.3.0577d}
+[577D] {#pl.3.577d}
 Argumentum suum prosequitur Minucius, ac triplicem exagitat Dianae formam: « Diana, inquit, alte succincta, venatrix, et Ephesia mammis multis, et uberibus (codex « veribus » ) exstructa, et trivia trinis capitibus, multis manibus horrifica. » Dianam venatricem fuisse quis nescit? Illius autem haud semel Pausanias (lib. VII, pag. 230 et 234) aliique meminere. Eam itaque venando alte succinctam jure merito dici, ex his collige Ovidii versibus: Per juga, per sylvas, dumosaque saxa vagatur Nuda genu vestem ritu succincta Dianae. (Ovid., l. X Metamorph., fab. 12.) Et rursus alibi, Talia pinguntur succinctae crura Dianae. Cum sequitur fortes fortior ipsa feras. (Lib. V Amor. Eleg., 22.) Nihil necesse est alia ejusdem Ovidii, Prudentii (epist. IV, hymn. in Rom. v. 257) , aliorumque, seu carmina, seu testimonia de re satis omnibus nota citari.
 
 
-[0578A] {#pl.3.0578a}
+[578A] {#pl.3.578a}
 Quibusdam vero corrupta videntur sequentia in codice nostro manuscripto verba: « Ephesia, mammis multis et veribus exstructa. » In animum enim vero suum inducere quidam non potuerunt Dianam, ut pote virginem, plures habuisse mammas. Putant itaque addendam esse vocem, « Ceres, » quae mammosa vocabatur. Alii autem pro « veribus, » legendum autumant « uberibus, » aut « tuberibus. » Sed levissimae vel potius falsae sunt hae conjecturae, nec mutanda est veteris codicis nostri lectio. Hieronymus siquidem in suo in Pauli ad Ephesios Epistolam commentario haec de utraque Diana, et alte succincta, et mammosa tradidit: « Scribebat ad Ephesios Dianam colentes, non hanc venatricem, quae arcum tenet, et succincta est, sed illam multimammiam, quam Graeci πολύμαστον vocant; ut scilicet ex ipsa quoque effigie mentirentur omnium bestiarum et viventium esse naturam » (Hieronym. proem. ad Epist. Pauli ad Ephes.) .
 
 
-[0578C] {#pl.3.0578c}
+[578C] {#pl.3.578c}
 Neque urgeas Hieronymum ibi sequi errantem Minucium nostrum, atque in eumdem impegisse erroris scopulum. Certum quippe est neutrum errasse; quandoquidem constat Dianam Ephesiam a multis memorari, cujus celeberrimum apud Ephesios templum fuisse nullus ignorat. Atqui ejus effigies multis cum mammis illic repraesentabatur, uti patet ex variis illius simulacris et imaginibus, quae a Friderico Ubaldino in suo de symbolica Dianae Ephesiae statua exposita tractatu, exhibentur (Tom. VII, Graec. Antiquit. pag. 364) .
 Nec minus constat has Dianae, sicut et alias deorum statuas rectis ac transversis sustentatas fuisse verubus, quae sustentacula, et fulcra, seu virgae ferreae erant. Nam id disertissime probat Lucas Holstenius, in sua ad Franciscum Cardinalem Barberinum epistola, « de fulcris Dianae Ephesiae simulacro appositis » (Ibid. pag. 396) . Ibi autem quasdam ejusdem Dianae cum suis fulcris, pluribusque mammis imagines, in numismatibus sculptas exhibet. Ex his ergo evidenter colligitur textum auctoris nostri, et Hieronymi testimonium a nonnullis immerito vexari.
 
 
-[0578D] {#pl.3.0578d}
+[578D] {#pl.3.578d}
 Dianam porro Triviam, trinis capitibus, ut ait Minucius, horrificam, his versibus canit Virgilius: Tercentum tonat ore deos, creabumque, chaosque, Tergeminamque Hecatem, tria virginis ora Dianae. (Virgil., l. IV Aeneid., v. 518 et 511.) Quos in versus observat Servius eam non modo Dianam, sed Lucinam quoque et Hecatem nuncupari, ac propter triplicem potestatem, fingi triplicem ac triformem, atque idcirco templa illius in triviis fuisse constructa. Varro autem ex Ennio animadvertit illam vocari Triviam, vel quia in trivio ponitur fere in oppidis graecis, vel quia lona dicitur, quae in coelo tribus viis in altitudinem, latitudinem, et longitudinem movetur (Varr. lib. VI de Ling. lat. pag. 74) . Primam haud dubie propter rationem dixit Ovidius: Ora vides Hecates in tres vergentia formas; Servet ut in ternas compita secta vias
 
 
-[0579A] {#pl.3.0579a}
+[579A] {#pl.3.579a}
 Quam sane ob causam ab illo vocatur « triceps Hecate, « et ab Horatio, et aliis « Diva triformis. » Videsis Orpheum, Pausaniam, et quae ex Porphyrio Eusebius retulit, ac si velis etiam Prudentium (Ovid. lib. I Fast. §. 3, et lib. VII Metamorp. fab. 3; Horat. lib. II, Ode 22; Orph. Argon. et voto ad Musae tom. I Graec. poet. pag. 494 et 501; Pausan. lib. II, pag. 72; Euseb. lib. IV Praepar. Evang. cap. 23, pag. 174; Prudent. lib. I in Symmac. § 174) .
 
 
-[0579B] {#pl.3.0579b}
+[579B] {#pl.3.579b}
 Non mirum itaque si triformis cum fuerit, plures quoque manus habuisse perhibeatur. Et certe Rigaltius in hunc Minucii locum testificatur se talem in numismate aereo apud Johan. Baptistam Altinum vidisse. Adi adhuc, si velis, Caelium Rhodinginum, Vossium, Verderium, Giraldum, et alios de eadem Diana disputantes (Rhodig. lib. XX Antiq. lect. cap. 6. Vossius lib. II de Orig. et progr. idololatr. cap. 25, pag. 216 et seqq.) . Tales ergo deos quis cum Minucio nostro non rideat, ac detestetur?
 
 
-[0579C] {#pl.3.0579c}
+[579C] {#pl.3.579c}
 Nec leviori ictu Ethnicos ille ferit, qui varios esse venditabant Jovis vultus, faciesque diversas. Quid enim « ipse, inquiebat, Jupiter vester? Modo imberbis statuitur, modo barbatus locatur. » Prius vero Cotta apud Ciceronem sic urgebat Velleium: « Isto modo dicere licebit Jovem semper barbatum » (Cic. lib. I de Natur. deor. pag. 207, lin. 26) . Sed Lucianus petit ubinam ethnici hunc barbatum Jovem viderint (Lucian. de Sacrific. pag. 185) ? Si tu quoque id postules, respondebit Prudentius: Ars seminandis efficax erroribus, Barbam rigentem dum Jovis circumplicat. (Prudent., de Roman. Martyr., v. 243.) A Virgilio tamen Anxur dicitur: Circaeumque jugum, queis Jupiter Anxurus arvis Praesidet. (Virgil., l. VII Aeneid., v. 799.) Nomen autem anxur idem ac imberbis significat, quemadmodum Servius in hos Virgilii versus nos admonuit: « Circa hunc, inquit, tractum Campaniae, colebatur puer Jupiter, qui Anxurus dicebatur, quasi ἄνευ ξυρᾶς, id est, sine novacula, quia barbam numquam rasisset, » eratque imberbis. Neque in illo tantum Campaniae tractu, sed alibi quoque hac juvenili forma repraesentabatur. Pausanias enimvero duo ejusmodi Jovis simulacra juxta Pelopis templum ab Eleis posita memorat, quorum unum, « Jupiter est impuber, οὐκ ἔχον γένεια, inter Smicythi dona . . . . . Paululum hinc recta progressis aliud est Jovis impuberis signum: dedicarunt Elcitae (Pausan. lib. V Eliacor. pag. 173) . Huc accedit et Naso, a quo Jupiter juvenis ita describitur: Jupiter et juvenis, juveniles aspice vultus; Aspice deinde manus, fulmina nulla tenet. (Ovid., l. III Fas., § 6, v. 437.) Posthaec Minucius alias recenset ridiculas ejusdem Jovis figuras, quas venerari ethnicos non pudebat: « Cum Ammon, inquit, dicitur, habet cornua, et cum Capitolinus, tunc gerit fulmina. » At Cicero antea dixerat: « et quidem alia (species) nobis Capitolini, alia Afris Ammonis Jovis » (Cicer. lib. I de Natur. deor. pag. 207. lin. 23) . Cur vero Jupiter Ammon cornua habere aestimabatur, his Herodotus edisserit verbis: « Thebani et quicumque propter illos ovibus parcunt, cum ab Hercule, cernere eum volente, cerni nollet, tandem exoratus, hoc commentus sit; ut, amputato arietis capite, pelleque villosa, quam ei detraxerat, induta sibi, ita sese Herculi ostenderet, et ob id Aegyptios instituisse Jovis simulacrum facere arietina facie, ἀπὸ τούτου κριοωρόσωπον τὤγαλμα τοῦ Διος ποιοῦσι, et ab Aegyptiis Ammonios accepisse, qui sunt Aegyptiorum, atque Aethiopum coloni, et linguam inter utrosque usurpantes. Qui etiam mihi videntur ideo se Ammonios cognominasse, quod Aegyptii Jovem Ammonem appellent » (Herodot. lib. II, § 42) . Inde profecto a Graecisκερατοφόρος , et a Luciano κριοπρόσωπος, a Macrobio, et Arnobio, « arietinis cornibus, » atque a poetis Ovidio Claudiano aliisque corniger Ammon vocatur (Lucian. de Sacrific. pag. 186. Macrob. lib. I Saturnal. cap. 21. Arnob. lib. VI adv. Gent. pag. 197) .
 
 
-[0580C] {#pl.3.0580c}
+[580C] {#pl.3.580c}
 De eodem porro Ammone, atque etiam de Capitolino, haec legimus Lucani carmina: Ventum erat ad templum, Lybicis quod gentibus unum Inculti Grammates habent, stat corniger illic Jupiter, ut memorant, sed non ut fulmina vibrant. Aut similis nostro, sed tortis cornibus Ammon. (Lucan. l. IX, v. 517.) Frequentissima Jovis Capitolini apud varios et maxime Romanae historiae scriptores mentio. Eo autem nomine nuncupatus est, quia aedes ejus et imago in Capitolio collocata fuit. Illius meminere Titus Livius, Suetonius, Dion Cassius, Plutarchus, Plinius, Valerius Maximus. Denique simulacrum ejus visitur in pervetusto numismate Aureliae Quirinae Vestalis, in quo sedet superne nudus media corporis parte, inferne amictus, dextera fulmen, sinistra sceptrum gerens, ac circumscriptum nomen habet: Jup. Opt. Max. Capitolinus (Liv. lib. II, § 21; Sueton. lib. II, pag. 344; Cass. lib. LIV Rom. hist. pag. 598 et seqq.; Plutarch. in Vita Publicol. pag. 104; Plin. lib. III Hist. natur. cap. 2 et 8, pag. 91, et 125; Valer. lib. I, cap. 2, § 2; Lescalop. in lib. I Cic. de Natur. deor. § 83. pag. 118) .
 
 
-[0581A] {#pl.3.0581a}
+[581A] {#pl.3.581a}
 Duplex adhuc Jupiter ab auctore nostro memoratur: « Latiaris, inquit, cruore perfunditur; » quia nimirum humanae hostiae, uti ostendimus, illi immolabantur: « Et Feretrius non auditur. » Refert Plutarchus varias hujus cognominis rationes, easque his exponit verbis: Φερέτριος ζεὺς, ὡς μὲν ἔνιοι φασὶν, ἀπὸ τοῦ φερητρευομένου τροπαίου, κατὰ τὴν ἑλλήνιδα γλῶσσαν ἔτι πολλὴν τοτὲ συμμεμιγμένην τῆ λατίνων. Ως δὲ ἕτεροι, Δίος ἐστι ἡ προσωνυμία κεραυνοβολοῦντος, τὸ γὰρ τύπτειν, φερίρε, οἱ Ρωμαῖοι καλοῦσιν· ἃλλοι δὲ παρὰ τὴν τοῦ πολέμου πληγὴν γεγονέναι τούνομα λέγουσι· καὶ γὰρ νῦν ἐν ταῖς μάχαις ὅταν διώκωσι τοὺς πολεμίους, πυκνὸν τὸ φέρι, τουτέστιν πᾶιε, παρεγγυῶσιν ἀλλήλοις. « Jupiter Feretrius vocatur a tropaeo, quod feretro gestabatur, deducto nomine a graeca lingua, quae passim sermoni latino erat etiam confusa. Alii cognomen esse fulminantis affirmant, a feriendo dictum. Sunt qui deductum volunt ab ictibus, qui in bello inferuntur. Nam nunc etiam in conflictibus, cum hostibus instant ad feriendum, crebro adhortantur se mutuo » (Plutarch. in Vita Marcelli, pag. 302) . Addit quorumdam esse opinionem Numam jussisse, ut prima et opima spolia Jovi Feretrio consecrarentur.
 
 
-[0581B] {#pl.3.0581b}
+[581B] {#pl.3.581b}
 Testatum autem Titus Livius facit hoc cognomen illi datum a Romulo, qui victo et obtrunccato Acrone, Caeniensium rege, spolia ejus « fabricato ad id apto ferculo, » Livii ipsa sunt verba, « gerens in Capitolium ascendit; ibique ea cum ad quercum pastoribus sacram deposuisset, simul cum dono designavit templo Jovis fines, cognomenque addidit Deo: Jupiter Feretri, inquit, haec tibi victor Romulus rex regia arma fero, templumque iis regionibus, quas modo animo metatus sum, dedico sedem opimis spoliis, quae regibus ducibusque hostium caesis, me auctorem sequentes, posteri ferent » (Liv. lib. I, § 10) . Eamdem historiam memoriae commendarunt non solum Dionysius Halicarnassaeus, Dion Cassius, Florus, Messala Corvinus, aliique (Diony. Hal. lib. II, pag. 182; Dion Cass. lib. XLIV Hist. Rom. pag. 274; Florus, lib. I, cap. 1; Mess. Corv. lib de August. prog. pag. 531) . At jam citatus a nobis ipsemet etiam Plutarchus, aperte significat inde manasse morem, ut opima occisorum ducum spolia eidem Jovi Feretrio ferrentur (Plutarch. in Vita Romuli. pag. 27) . Hinc etiam Propertius canebat: . . . . . . . . Causa Feretri, Omne quod certo dux ferit ense ducem. Seu quia victa suis humeris haec arma ferebant, Hinc Feretri ducta est ara superba Jovis. (Propert. l. IV.) Quidam vero in hoc Minucii textu, « Feretrius non auditur, » corruptum esse putant ultimum verbum « auditur, » ac legendum « aditur. » Numa enim Pompilius post Romuli mortem jussit opima hostium spolia Marti, aut Quirino, non Jovi Feretrio deferri. Deinde vero quid significare potest verbum « non auditur. » Numquid Feretrium Jovem esse mutum? At nonne etiam mutus pariter erat Jupiter Latiaris? Alii tamen scriptum in codice nostro manuscripto, « non auditur, » retinendum censent, atque adverbium « non » ibi sumi pro voce « nomen » Perinde ac si Minucius dixisset, Feretrii nomen cujus nullum erat simulacrum, amplius « non auditur. » Quibusdam autem exemplis id probare nituntur, sed quae non magni sunt momenti. Quid ergo, si haec verba « non auditur, » suo nativo sensu accipias, pro relinquitur, spernitur, contemnitur? Nonne satis aperta claraque erit Minucii sententia, Jovem Latiarem suo adhuc tempore cruore perfundi, sed non amplius audiri Feretrium? Caeterum sive legas « auditur, » sive « aditur, » nec multum diversa eorum significatio, nec a Minucii mente valde aliena videbitur.
 
 
-[0582B] {#pl.3.0582b}
+[582B] {#pl.3.582b}
 Denique « tot, inquit adhuc Minucius, Jovis monstra, quot nomina. » Et ideo certe Theophilus in suo ad Autolycum libro: « Te, aiebat, interrogare lubet, o homo, et quot tandem inveniantur Joves.Ζεὺς μὲν γὰρ ἐν πρώτοις προσαγορεύεται Ὀλύμπιος, καὶ Ζεὺς Λατεάριος, καὶ Ζεὺς Κασσιος, καὶ Ζεὺς Κεραύνιος, καὶ Ζεὺς Προπάτωρ, καὶ Ζεὺς Παννύχιος, καὶ Ζεὺς Πολιοῦχος, καὶ Ζεὺς Καπετωλιος : Jupiter primum Olympius, deinde Latiaris, Cassius, Fulminator, Propater, Pervigil, urbium Defensor, Capitolinus. Et quidem Jupiter, Saturni filius, Cretensium rex, in Creta sepultus est » (Theophil. lib. II ad Autolych. pag. 76) . Caeteros autem Joves nulla sepultura dignos fuisse arbitratur.
 
 
-[0582C] {#pl.3.0582c}
+[582C] {#pl.3.582c}
 Porro autem de infinita propemodum illorum, quos trecentos quidam fingebant, Jovium turba et multitudine, aut ut recte auctor noster dixit, monstris et portentis videsis Lilium Giraldum, ac si lubet et vacat, quae alibi disputavimus (Girald. Hist. deor. Syntag. 2, pag. 72 et seqq. Tom. I Apparat. lib. III, dissert 1, cap. 9, pag. 752) .
 
 ### ARTICULUS III. Exponitur aliud ejusdem momenti argumentum, quod deprompsit Minucius ex indignis, et turpissimis deorum factis, quibus ferebatur Erigone laqueo suspensa, Castor et Pollux alternis ac morientes, Aesculapius fulmine percussus, Oeteis ignibus crematus Hercules.
 ARTICULUS III. Exponitur aliud ejusdem momenti argumentum, quod deprompsit Minucius ex indignis, et turpissimis deorum factis, quibus ferebatur Erigone laqueo suspensa, Castor et Pollux alternis ac morientes, Aesculapius fulmine percussus, Oeteis ignibus crematus Hercules.
 
 
-[0582D] {#pl.3.0582d}
+[582D] {#pl.3.582d}
 Ab absurdissimis planeque ridiculis deorum formis transit Minucius ad turpissima nelandaque illorum facinora, quibus illos non modo deorum, sed hominum etiam ratione praeditorum nomine prorsus indignos esse evidentissime demonstrat. Ad id autem probandum plura ex iis singillatim recenset, eumque in hac, quemadmodum in superiori argumentatione, sequemur.
 Ab Erigone autem dicendi sumit initium: « Quae suspensa, sicut ille ait, de laqueo est; ut virgo inter astra ignita sit. » Duplex vero est Scriptorum ethnicorum de illa Erigone opinio, seu potius fabula. A quibusdam enim dicitur filia Icari Atheniensis, quem cum rustici temulenti occidissent, illa paternae necis a cane admonita, visoque illius cadavere, laqueo se suspendit. Post mortem vero ipsa virgo, ac canis monitor suo nomine sedem inter astra habere finguntur.
 
 
-[0583A] {#pl.3.0583a}
+[583A] {#pl.3.583a}
 Fabulantur alii Erigonem fuisse Aegysti, et Clytemnestrae filiam, quae ut Orestem accusaret, Athenas cum Tyndaro avo suo profecta ubi de illius absolutione certior facta est, laqueo vitam sibi ademit.
 Minucius vero magis spectasse videtur ad primam opinionem, qua Erigonem canemque illum inter astra censeri garriebant, quemadmodum Statius cantaverat: . . . . Vim coeptis indulgent astra, meaeque Aestifer Erigones spumat canis. (Stat., l. IV Thebaid., v. 538.) Plura si desideres, Nonnium, Servium, aliosque adire licet (Nonn. lib. XLVII Diony. V. 600, et seqq. Serv. in lib. II Georg. Virgil. v. 388) . Quamobrem Tatianus ethnicis objecerat: Κύων ὁ τῆς Ἢριγόνης ἐν οὐρανῶ δείκνυται, « Canis Erigones in coelo ostenditur » (Tatiat. Orat. cont. Graec. pag. 149) .
 
 
-[0583B] {#pl.3.0583b}
+[583B] {#pl.3.583b}
 Observare porro hic juvat in nostro ms. codice legit, « ut in astra ignata sit » proculdubio librarii lapsu. Quapropter in editis scriptum est « ignita sit, » id est, ut Erigone inter astra ignea collocaretur. Nec plane rejicienda haec emendatio, quae citatis Statii et Tatiani verbis haud inepte stabiliri potest. Gronovio tamen non placuit, corrigique maluit « signata sit, » id est locata. Sed prius ostendere debebat ubinam Minucius hoc loquendi modo utatur. Caeterum quaecumque sit genuina illius lectio, apertissime significat absurdam omnino esse gentilium de diis suis opinionem, qui Erigonem posteaquam laqueo vitam finivit, et deam, et inter astra positam serio praedicabant.
 
 
-[0583C] {#pl.3.0583c}
+[583C] {#pl.3.583c}
 Post haec Minucius, et sequester ejus Cyprianus: « Castores, » hoc est, Castor et Pollux, « alternis moriuntur, ut vivant » (Cyprian. lib. de Idol. Vanit. pag. 11) . Quae quidem paulo uberius a Lactantio sic exponuntur: « Castor et Pollux dum alienas sponsas rapiunt, esse gemini desierunt. Nam dolore injuriae concitatus Idas alterum gladio transverberavit, et eosdem poetae alternis vivere, alternis mori narrant » (Lactant. lib. I. cap. 10, pag. 150) . Fingebant enim Castorem et Pollucem, Phaebes et Talaitae filiarum Leucippi, quae Lynceo et Idae desponsatae fuerant, amore captos. Quamobrem Castor a Lynceo, ut quidam autumant, vel ab Ida, vel a Meleagro, vel a Policine, ut alii opinantur, interfectus est. Pollux vero a Jove patre suo petiit, ut Castorem immortalitate donaret. Sed id impetrare cum non potuisset, obtinuit ut immortalitatis dimidium uni, et alteri dimidium impertiretur. Alternis itaque diebus vivere dicti sunt, vel, ut ait Plinius, « alternis diebus viventes morientesque » (Plin. lib. II Natur. Hist. cap. 7, pag. 143) . Eam autem in rem habemus citatos ab Origene hos Homeri versus: Ἄλλοτε μὲν ζώουσ, ἑτερήμεροι, ἄλλοτε δ αὖτε Τετνᾶσιν, τιμὴν δὲ λελόγχασιν ἶσα θεοῖσι. « Interdum quidem vivunt alternis diebus, interdumque rursus moriuntur, honorem autem sortiti aequalem diis » (Origen., l. III contr. Cels., p. 123; Homer., Odyss., t. XI. v. 331 et seqq) . Inde a Tatiano post eumdem Homerum vocantur ἑτερόμμεροι Διόσκουροι (Tati. Orat. cont. Graec. pag. 150) . Denique, ut alios complures omittamus, de iis canit Virgilius: Si fratrem Pollux alterna morte redemit, Itque, reditque viam toties. (Virgil., l. VI Aeneid., v. 121.) Sed id omnibus persuasum non fuisse alibi videbimus.
 
 
-[0584B] {#pl.3.0584b}
+[584B] {#pl.3.584b}
 Dehinc vero Minucius, atque etiam totidem verbis Cyprianus: « Aesculapius ut in Deum surgat, fulminatur » (Cyprian. lib. de Idol. Vanit. pag. 11) . Quis iste sit, si a Cicerone postulabis, responsum ab eo accipies: « Aesculapius secundus, secundi Mercurii frater: is fulmine percussus, dicitur humatus esse Cynosuris » (Cicer. lib. III de Natur. deor. pag. 248) .
 Cur autem fulmine percussus fuerit, si rursum scisciteris, respondet Diodorus Siculus: « Pluto querelam de Aesculapio, quod videlicet medicatione ejus mortuorum numerus subinde decresceret, apud Jovem instituit, eumque de diminuta regni inferni potentia accusavit. Hoc iratus Jupiter fulminis ictu Aesculapium necavit. Παραξυνθέντα, καὶ κεραυνώσαντα Ἀσκληπιὸν θιαφθεῖραι » (Diodor. Sicul. lib. IV Biblioth. pag. 190) . At Plato scribit illum ideo fulmine ictum, quia avaritia auroque corruptus, « opulentum quemdam virum lethali morbo laborantem, et animam agentem curaverit » (Plato. lib. III de Repub. tom. II. pag. 408) . Aut sicuti Virgilius cecinit: Quia Hippolytum, novercae suae arte occisum, ad vitam revocaverit (Virgil. lib. VII Aeneid. v. 765 et seqq) . Eadem dixit Pindarus laudatus a Tertulliano, Arnobio, Athenagora, qui secundum testem Hesiodum accivit, a quo tamen hominis a mortuis excitatis nomen recitatur (Tertullian. Apologet. cap. 14, et lib. II ad Nation. cap. 14; Arnob. lib. IV, pag. 143; Athenag. Legat. pro Christian. pag. 33; Pindar. Ode 3) . Legesis praeterea Lucianum, Origenem, Arnobium, Lactantium, Theodoretum, ac si grave non sit, quae a nobis in superiori tomo annotata sunt (Lucian. Dial. deor. pag. 78. Orig. lib. III cont. Cels. pag. 123; Arnob. lib. IV, pag. 143; Lactant. lib. I Instit. cap. 17, pag. 84; Theodoret. Serm. 8, de Martyr. pag. 595, Tom. I Appar. lib. III, Dissertat. I, cap. 9, art. 1. pag. 754) . Recte igitur, Plato, Tertullianus, et Lactantius, uti suo loco videbimus, inde cum auctore nostro concludunt Aesculapium dici non posse Dei filium.
 
 
-[0585A] {#pl.3.0585a}
+[585A] {#pl.3.585a}
 Quid plura? « Hercules, » auctoris adhuc nostri, totidemque Cypriani verba sunt, « ut hominem exuat, Oeteis (ms. Reg. Henneis, sed male) ignibus concrematur. » Res tota, seu haec fabula a Diodoro Siculo, quem Servius sequitur, hunc narratur in modum. Postquam Hercules interulam, a Dejanira philtro Centauri, ad perniciem comparato, perunctam induisset, in exitialem, vel ut narrat Arnobius, in comitialem morbum statim incidit. Dehinc morbo ingravescente, et omni recuperandae salutis spe abjecta, pyram, ut Delphico oraculo obtemperaret, conscendit. Huic ignem subjecit Philoctetes, moxque fulminibus tacta in cineres cum Herculis corpore redacta est. Postea vero cum ossa illius frustra Iolaus conquisivisset, fama percrebuit illum ad deos convolasse. Augustinus vero indicat ubi, et quo tempore id factum, et quis ille Hercules fuerit. Tum inde et ad auctoris nostri mentem apposite, ita argumentatur: « Quomodo nunc quidem est, non video quo pacto ille Hercules, cui in monte Oetaeo allatae lampades fuerunt, ut ait Acius, in domum aeternam patris, Jovis, ex illo ardore pervenerit. » Adisis Ovidium, lib. IX Metamorph. fabula 3; Sophoclem in Trachiniis, tom. II Poet. Graec.; Ciceronem lib. II Tusculan. pag. 138; Senecam in Hercule Oetaeo; Justinum Martyrem, Apolog. I, pag. 76; Athenagoram, Legat. pro Christian. pag. 53; Theodoretum, Serm. 3, de Angel., pag. 510, et fusius Sermon. 8 de Martyr., pag. 594, et seqq.; Lactantium lib. I Institut. divin., cap. 9; atque Hyginum et Apollodorum, qui de his aliisque memoratis gentilium opinionibus plura scripto tradiderunt.
 
 ### ARTICULUS IV. Cur ac quomodo Minucius ostendat falsos esse Gentilium deos, lectitatis ab omnibus ad vitae morumque institutionem libris Homeri, quibus decantantur Venus sauciata, Mars vinctus et vulneratus; Jupiter a Briareo liberatus, Sarpedonem deflens, illectusque Veneris loro, Hercules stercora egerens, Admeti pecus pascens Apollo, Neptunus muros reficiens Laomedontis, fulmen Jovis cum Aeneae armis fabricatum, Martis Venerisque adulterium, Ganymedes a Jove raptus, ac quam merito Homerus a Platone ex civitate sua ejectus sit.
 
 
-[0585C] {#pl.3.0585c}
+[585C] {#pl.3.585c}
 ARTICULUS IV. Cur ac quomodo Minucius ostendat falsos esse Gentilium deos, lectitatis ab omnibus ad vitae morumque institutionem libris Homeri, quibus decantantur Venus sauciata, Mars vinctus et vulneratus; Jupiter a Briareo liberatus, Sarpedonem deflens, illectusque Veneris loro, Hercules stercora egerens, Admeti pecus pascens Apollo, Neptunus muros reficiens Laomedontis, fulmen Jovis cum Aeneae armis fabricatum, Martis Venerisque adulterium, Ganymedes a Jove raptus, ac quam merito Homerus a Platone ex civitate sua ejectus sit.
 
 
-[0585D] {#pl.3.0585d}
+[585D] {#pl.3.585d}
 Deplorat Minucius miseram prorsus et infelicem ethnicorum conditionem, qui aniles de diis suis fabulas a parentibus edocti, pene cum lacte suxerant. Quin etiam grandiores facti, « ipsis studiis et disciplinis, » eas poetarum ac potissimum Homeri didicerant carminibus. In iis enim quae jucunda sibi videbantur, venena bibentes, auditis deorum suorum flagitiis, mores suos corruperunt. Quid enim non fecissent, audientes Homerum illum, ut ait Minucius, « inclytum, laudatum, coronatum, » ab omnibus populis, qui « bello Troico deos, etsi ludos facit, tamen in hominum rebus et actibus miscuit? Hic eorum paria composuit, sauciavit Venerem, Martem vinxit, vulneravit, fugavit. Jovem narrat a Briareo liberatum, ne a diis caeteris ligaretur, et Sarpedonem filium, quoniam morti non poterat eripere, cruentis imbribus flevisse, et loro Veneris illectum, flagrantius quam in adulteras soleat, cum Junone uxore concumbere. » Eadem plane, sed aliis verbis scripserat Tertullianus: « Sed conversus ad litteras vestras, quibus informamini ad prudentiam, et liberalia officia, quanta invenio ludibria? Deos inter se propter Trojanos et Achivos, ut gladiatorum paria, congressos depugnasse: Venerem humana sagitta sauciatam; Martem tredecim mensibus in vinculis pene consumptum; Jovem ne eamdem vim a caeteris coelitibus experiretur, opera cujusdam monstri liberatum; et nunc flentem Sarpedonis casum, nunc foede subantem in sororem, sub commemoratione non ita dilectarum jampridem amicarum » (Tertul. Apolog., cap. 14) . Integra Minucii nostri ac Tertulliani loca simul retulimus; tum quia sibi invicem mutuo lucem afferunt; tum quia adeo similia sunt, ut sua Minucius a Tertulliano mutuatus videatur.
 
 
-[0586B] {#pl.3.0586b}
+[586B] {#pl.3.586b}
 Quae autem Tertullianus ex ethnicorum litteris generaliter tantum, haec Minucius noster ex Homero deprompta esse declarat. Atque hinc intelligimus cur illi, aliique christianae religionis defensores hasce absurdissimas, vixque ulli sanae mentis homini credibiles fabulas, ethnicis omnibus ad falsas illorum religiones destruendas objecerint. Tanto enim in honore apud illos erat Homerus, ut pueros decantata ab illo deorum ludibria docerent, aliique illius carminibus « ad prudentiam, » ut ait Tertullianus, « et liberalia officia » informarentar. Itaque his a prima aetate imbuti, tantoque, uti putabant, viro fidem derogare nefas ducentes, facile crediderunt tales esse deos suos quales ab eo et aliis poetis ficti, in theatris postmodum, ac mysteriis, ut infra ostendemus, publice repraesentabantur. Quamobrem » his, ait Minucius, atque hujusmodi figmentis, et mendaciis dulcioribus corrumpuntur ingenia puerorum, et iisdem fabulis inhaerentibus, ad usque summae aetatis robur consenescunt, cum sit veritas obvia, sed requirentibus. » Ad haec vero tametsi Homerus, aliique poetae tam nefanda turpiaque de diis carmina fecerint, ipsi tamen, sicut ait Augustinus, ethnicorum theologi dicebantur (Augustin., lib. XVIII, de Civit., cap. 14, pag. 498) . Non mirum igitur, si Minucius noster, aliique vetustissimi Ecclesiae Patres hanc Homeri caeterorumque poetarum auctoritatem, licet ridiculis adeo fabulis fundatam, serio saepiusque profligaverint.
 
 
-[0586D] {#pl.3.0586d}
+[586D] {#pl.3.586d}
 Quia vero Minucius et Tertullianus Homeri nec libros, nec loca, ubi haec quae narrant, scripta sint, citaverunt, nostri idcirco officii esse duximus, ea singillatim indicare, aliosque appellare, quibus, au similiter laudantur, aut confirmantur. De Venere autem sauciata, nimirum a Diomede, quod primum Minucius memorat, illud legimus in quinta Homeri Iliad. v. 335, et seqq. citatumque fuit a Platone, lib. IX Sympos. Quaest. 4, pag. 739; Virgilio, lib. II Aeneid. v. 277; Justino Martyre, Cohort. ad Graec. pag. 3; Athenagora, Legat. pro Christian., pag. 21; Clemente Alexandrino, Admonit. ad Graec., pag. 23; Athanasio, Orat. contr. Graec., § 12, pag. 112.
 De Marte etiam vincto et vulnerato quod Minucius narravit, decantatum invenies eadem Homeri Iliade v. 385, et seqq. de quo etiam Clemens Alexandr. et Athanasius citatis locis, ac Gregorius Nazianzenus Orat. 3, contr. Julianum, pag. 258, et Orat. 4, pag. 308.
 Cecinit adhuc Homerus, quem Minucius subinde notat, Jovem a Briareo liberatum, Iliade I, v. 399, et seqq.; de quo postea Justinus Martyr Cohort. ad Graec., pag. 3; et Servius in lib. VI Aeneid. pag. 415.
 Dehinc vero apud eumdem Homerum Iliade XVI, v. 667, et seqq. id reperies, quod de eodem Jove et Sarpedone narrat non solum Minucius, verum etiam Athenagoras, Legat. pro Christian. pag. 21, et Clemens Alexandrinus, Cohort. ad Graec.; a quibus duo Homeri carmina transcripta sunt.
 
 
-[0587B] {#pl.3.0587b}
+[587B] {#pl.3.587b}
 Denique de loro seu cingulo, quo Venus, sicut ait auctor noster, Jovem illexit, cantantem audies Homerum Iliad. XIV, v. 204 et seqq. Gregorius autem Nazianzenus illud in ethnicos, sicuti Minucius, vertit Orat. 3, adversus Julianum, pag. 258. Videsis ibi notas Billii, qui hujus poetae carmina, de illo Veneris loro, latinis versibus reddidit.
 Age vero, atque alia videamus non minus absurda, aliis pariter Homeri versibus haud dubie descripta, quae Minucius non designavit: « Hercules, » inquit, « stercora egerit, et Apollo Admeto pecus pascit, Laomedonti muros Neptunus instituit. » At quintus a Diodoro Siculo perhibetur Herculis labor, quo Augiae regis stabulum stercoribus purgavit. Pluribus haec ille explicat, non secus ac Pausanias, Natalis Comes et alii bene multi (Diodor. Sicul., lib. IV Biblioth., pag. 154, et seqq.; Pausan., lib. V, pag. 148) . Vide autem utrum auctor noster ad Homeri Iliad. II, v. 695, et seqq. collineare voluerit.
 
 
-[0587C] {#pl.3.0587c}
+[587C] {#pl.3.587c}
 Longe autem clarius ille cecinit memoratos ab auctore nostro Apollinem, qui pecus pavit Admeti; et Neptunum, qui Trojano Laomedonti muros construxit. Primum enimvero occurrit Iliade secunda v. 780 et seqq.; secundum vero Iliade XXI, v. 443, quas Pausanias citasse legitur (Pausan., lib. VII, pag. 226) . De utroque autem Apolline, et Neptuno Lucianus, de Sacrificiis pag. 188. Arnobius lib. IV advers. Gent., pag. 144; Lactantius lib. I, cap. 10; Tertullianus Apolog., cap. 14; Cyprianus, lib. de idolorum Vanitate pag. 11; Augustinus, lib. III de Civit., cap. 2, et lib. XVIII, cap. 13; Servius in lib. III. Georg. Virgilii v. 2, atque in lib. I. Aeneid., v. 554; Vossius lib. I de Orig. et progr. Idol., cap. 15, pag. 16, et lib. II, cap. 12, pag. 187. De Apolline tandem Callimachus Ode 2, in Apollinem; Euripides prologo in Alcestim; Nonnius lib. I. Dionys. v. 323; Ovidius, lib. II de Arte amandi, pag. 447; Athenagoras, Legat. pro Christian., pag. 22; Tatianus Orat. contr. Graec., pag. 159; Eusebius in Chron. lib. I, pag. 19. Atque ex jam citato, et alio Augustini loco lux aliqua praeferri potest his, quae de eadem Apollinis servitute a Clemente Alexandrino scriptis tradita alibi annotavimus (Tom. I Apparat., lib. III, dissert. 2, cap. 14, art. 1, pag. 1090) .
 
 
-[0588A] {#pl.3.0588a}
+[588A] {#pl.3.588a}
 Pergit Minucius, ethnicisque exprobrat: « Jovis fulmen cum Aeneae armis in incude fabricatum. » Vulcani de incude procul dubio loquitur. At Homerus narrat quomodo in illa idem Vulcanus, non Aeneae quidem, sed Achillis arma fabricaverit (Hom. Iliad. XVIII, v. 454 et seqq.) . Expende igitur num auctor noster ibi non solum ad Homerum respexerit, sed etiam ad Virgilium, qui quidem cecinit Vulcanum Cyclopibus fulmina Jovi fabricantibus, praecepisse, ut iis relictis arma quae Venus poscebat, Aeneae conficerent (Virgil., lib. VIII. Aeneid., v. 422, et seqq.) .
 
 
-[0588B] {#pl.3.0588b}
+[588B] {#pl.3.588b}
 At deprehensum, sicuti adhuc Minucius noster loquitur, ab Vulcano, Martis et Veneris adulterium Homerus et Ovidius cantaverant (Homer. Odysse. 8, v. 267; Ovid., lib. II de Art. amand. ante fin.) . Si Luciano autem credimus, saltator quidam per se sine strepitibus et tibiis, sed saltu tantum ac gestu illud nefarium deorum adulterium expressit (Lucian. de Saltat, pag. 515) . Inde Porro Clemens Alexandrinus dicebat: Ἀφροδίτη ἐπ Ἄρει κατησχυμμένη, « Venus propter Martem est probro et dedecore affecta. » De eo Arnobius et Lactantius, uti nos infra notabimus (Clem. Alex. Admonit. ad gent. pag. 21. Dissertat. in Arnob., cap. 10, art. 1, et in Lactant., cap. 31, art. 1) .
 Postremo apud Homerum legitur, quod ait Minucius: « In Ganimedem, Jovis stuprum, coelo consecratum. » Et certe Pausanias: Ἔστι δὲ Ὁμήρω πεποιημένα, ὡς ἁρπασθείη τε ὑπὸ θεῶν Γανυμήδης οἰνοχοεῖν Διί. « Homerus carminibus mandavit suis raptum a diis Ganymedem, Jovi ut pocula ministraret, pro eo vero equos Troi, » ejus scilicet patri, « datos » (Minuc., pag. 208. Hom. Illiad. 20, v. 231 et seqq. et Hymn. in Venerem; Pausan., lib. V, pag. 173) . Sed Graecum ipsummet apud poetam, si lubet, poteris loco a nobis citato adire, et Ovidium, lib. X Metam., fab. 5; Theocritum, Idyl. 12, v. 35, et seqq.; Apollonium, Argonaut. lib. III, v. 114 et seqq. ac Nonnum Dionys., lib. I, v. 316.
 
 
-[0588C] {#pl.3.0588c}
+[588C] {#pl.3.588c}
 Ex tota porro illa auctoris nostri argumentatione, vides sane quam merito ipsi probetur sententia Platonis, qui Homerum, inclytum, ut diximus, « laudatum et coronatum, » quo etiam verbo Tertullianus usus est, propter illa exsecranda detestabiliaque commenta e civitate sua ejecit, tamquam licentiae et impietatis magistrum, ut ait Theodoretus, vel tamquam juventutis pestem, sicut Origenes recte arguit. Sed ipse Plato omnesque omnino ethnici hosce decantatos ab Homero scelestos, aliosque Gentilium deos non una, sed omni civitate ac parte mundi ejicere debebant (Tertull., lib. II, ad Nat. cap. 7; Theodor., serm. 2 de Principio, pag. 486; Origen. lib. IV contr. Cels., pag. 186) .
 
 ### CAPUT XVIII. EXAMINATUR CAECILII ARGUMENTUM QUO GENTILIUM DEOS EXSISTERE EO PROBARE NITITUR, QUIA ROMANI PIO EORUM CULTU IMPERIUM TOTIUS MUNDI MERUERINT.
 
 
-[0588D] {#pl.3.0588d}
+[588D] {#pl.3.588d}
 CAPUT XVIII. EXAMINATUR CAECILII ARGUMENTUM QUO GENTILIUM DEOS EXSISTERE EO PROBARE NITITUR, QUIA ROMANI PIO EORUM CULTU IMPERIUM TOTIUS MUNDI MERUERINT.
 
 ### ARTICULUS PRIMUS. Exponitur illud Caecilii argumentum.
 
 
-[0589A] {#pl.3.0589a}
+[589A] {#pl.3.589a}
 ARTICULUS PRIMUS. Exponitur illud Caecilii argumentum.
 Contendit Caecilius Romanorum imperium ideo « ultra solis vias, et ipsius Oceani limites » propagatum, quia non aliquos tantum, sed omnes deos, universaque numina pio semper cultu ac vera religione coluerunt. Neque id solus ille Caecilius asseruit venditavitque, sed alii etiam plerique omnes ethnici, atque imprimis Valerius Maximus. Haec enim ipsa sunt illius verba: « Non mirum, si pro eo imperio augendo custodiendoque pertinax deorum indulgentia semper excubuit, quod tam scrupulosa cura, parvula quoque momenta religionis examinare videtur; quia numquam remotos ab exactissimo cultu caeremoniarum oculos habuisse nostra civitas existimanda est » (Valer. Max. Exempl. memorab., cap. 1, § 8, pag. 8) . Tantam autem Romani sua in deos pietate mercedem accipere non potuerunt, quin hi dii revera exstiterint, summaque fuerit eorum potestas.
 
 
-[0589B] {#pl.3.0589b}
+[589B] {#pl.3.589b}
 Sed quid sibi, inquies, voluit Caecilius, qui dum varia Romanae illius pietatis officia insolentius praedicat, haud dubitanter asseverat eosdem Romanos non sola sua pietate, sed virtute etiam bellica maximum illud ab diis suis impetrasse beneficium? At mentem sensumque illius haud magna proculdubio difficultate intelliges, si prius observare velis: « In oppugnationibus » urbium, quemadmodum post Verrium Flaccum scribit Plinius, « solitum a Romanis sacerdotibus evocari deum, cujus in tutela oppidum esset, promittique illi eumdem, aut ampliorem apud Romanos cultum. Et durat, » pergit ille, « in pontificum disciplina id sacrum, constatque ideo occultatum, in cujus tutela Roma esset, ne qui hostium simili modo agerent » (Plin. lib. XXVIII Natur. Hist. cap. 2, pag. 559) . Eadem narrat Macrobius, formulamque exhibet, qua Romani in urbium obsidionibus tutelares earum deos evocare, ipsisque templa ac ludos vovere consueverant (Macrob. lib. III Saturnal. cap. 9) . Itaque hunc procul dubio ob bellicum morem asserit Caecilius Romanos a diis obstinuisse totius mundi imperium. Quomodo autem id probare conatus sit, attendamus, si placet. Primum, « dum exercent, » inquit, « in armis virtutem religiosam » , deorum scilicet pia, uti diximus, evocatione, factisque solemnibus votis, precibus, et sacrificiis. Secundo, « dum urbem, Romam, muniunt sacrorum religionibus, » tam suis, quam aliarum a se devictarum gentium. Nam iis debellatis, illarum cum deos, tum sacrum, seu potius prophanum nefandumque cultum Romam asportabant. Atque eamdem ob causam subjecit Caecilius: « Dum undique hospites deos quaerunt, et suos faciunt. »
 
 
-[0589D] {#pl.3.0589d}
+[589D] {#pl.3.589d}
 Prosequitur ille, aitque Romanos non his tantummodo piis sacrisque ritibus urbem suam munivisse, verum etiam, « castis virginibus, nimirum Vestalibus, multisque honoribus ac nominibus sacerdotum » , id est, stipendiis, reditibus, immunitatibus, ac privilegiis. Et hunc quidem esse auctoris nostri sensum, a quibusdam minime perceptum, confirmari potest Symmachi itidem gentilis, atque Ambrosii ei respondentis auctoritate. In sua enimvero Symmachus ad Valentinianum Imperatorem Relatione his eum compellat verbis: « Honoraverat lex parentum Vestales virgines, ac ministros deorum victu modico, justisque privilegiis » (Symmach. apud Ambr. Relat. § 14, pag. 831) . Cui respondet Ambrosius: « Sacerdotibus suis et ministris queruntur alimenta publica non deberi . . . . . Nemo tamen donaria delubris, et legata aruspicibus denegavit: sola sublata sunt praedia, quia non religiose utebantur iis, quae religionis jure defenderent » (Ambros. Epist. 18, § 13-16) .
 
 
-[0590B] {#pl.3.0590b}
+[590B] {#pl.3.590b}
 Audacter adhuc Caecilius contestatur deos tulisse certissimum Romanis auxilium, « dum obsessi, et citra Capitolium capti, colunt deos, quos alius jam sprevisset iratos, et per Gallorum acies, mirantium superstitionis audaciam, pergunt telis inermes, sed cultu religionis armati, dum captis hostilibus moenibus, adhuc ferociente victoria, numina victa venerantur. » De Senonibus procul dubio loquitur, qui capta urbe Roma, Capitolium obsidebant. Nec dubitavit Symmachus hebes obtusumque illud telum in Christianos his paucioribus verbis adhuc torquere: « Haec sacra Annibalem a moenibus, a Capitolio Senonas repulerunt » (Symmach. Relat. § 9, pag. 830, et Ambros. Epist. 18, § 4, pag. 834) .
 
 
-[0590C] {#pl.3.0590c}
+[590C] {#pl.3.590c}
 At Gronovius post aliquos alios in auctoris nostri textu, ac contra manuscripti nostri codicis fidem pro « iratos » , legendum ominatur, « iratus. » Non enim Romani, » inquit, « contempserunt deos iratos, a quibus se castigari sentiebant. Minucii itaque hunc opinatur esse sensum: Romani colunt deos suos, quos alius iis opem suam negantibus « iratus, » jam sprevisset. Verum melior proculdubio erit sensus, si legas: « Quos alius jam sprevisset iratos » , sibique idcirco auxilium non ferentes. Quid namque, si ibi nomen « iratos » opponatur « diis propitiis, » de quibus plura apud Brissonium legi possunt? » (Brisson. lib. I de Form. pag. 120 et seqq.) Quae porro Caecilius de Capitolio a Senonibus obsesso, atque Romanorum in deos religione enarrat, haec a Tito Livio, Valerio Maximo, Floro, aliisque explicata invenies (Liv. lib. V, § 46, et seqq. Valer. Max. lib. I, cap. I, § 10, et 11; Flor. lib. I, cap. 13; ibid. pag. 51) .
 
 
-[0590D] {#pl.3.0590d}
+[590D] {#pl.3.590d}
 Ad haec vero Caecilius aliud religionis Romanorum certum esse putat argumentum, « dum aras extruunt ignotis numinibus et Manibus. » De primis haec sunt Tertulliani verba: « Invenio plane ignotis diis aras prostitutas. Sed attica idololatria est. Item incertis diis, sed superstitio Romana est. Porro incerti dii minus noti, ut minus certi; et proinde ignoti, quia minus certi (Tertull. lib. cont. Marc. cap. 9) . Quibus autem verbis ignoti illi dii invocarentur, si scire aveas, Gellius, Macrobius, ac Brissonius te docebunt (Gell. lib. II, Noct. Attic. cap. 28; Macrob. lib. III, Saturnal. cap. 9; Brisson. lib. I, de Formul. pag. 120) .
 
 
-[0591A] {#pl.3.0591a}
+[591A] {#pl.3.591a}
 Miraberis forsitan in mentem quibusdam venisse adulteratum esse illud Caecilii verbum, et « Manibus, » ac pro illo scribendum « inanibus. » Nihil quippe magis contra auctoritatem ms. codicis regii, et auctoris mentem fingi potuit. Quis enim nisi somniando suspicatus est Caecilium, qui ibi ethnici hominis contra Christianum partes agit, serio dixisse a Romanis aras diis « inanibus » fuisse exstructas?
 At quorsum, inquiunt, ibi « Manium » mentio, aut cui incogniti esse poterant? Quid ergo, si adjectivum « ignotis » , ad solum substantivum « numinibus » referatur? Manium autem ibi Caecilius idcirco meminit, quia ethnici saepius eos invocabant, sacrificiaque illis faciebant. Neque etiam adeo erant, sicuti volunt, omnibus cogniti. Nam alii, quemadmodum observat Servius, illos coelestes, alii infernos deos, alii nocturnos, atque inter coelum et terram vagari arbitrabantur. De his plura Servius, et Lilius Gyraldus (Serv. in lib. III, Aeneid. Virg. pag. 266, Gyrald. Syntagm. 7, de Hist. deor. pag. 205) . Nihil igitur mutandum in auctoris nostri textu, sive cognitos, sive incognitos Manes dixeris.
 
 
-[0591B] {#pl.3.0591b}
+[591B] {#pl.3.591b}
 Denique concludit Caecilius: « Sic dum, Romani, universarum gentium sacra suscipiunt, etiam regna meruerunt. » Verum quidem est universa gentium sacra a Romanis suscepta fuisse. Nam Ovidius id unico hoc versu cecinit: Dignus Roma locus, quo Deus omnis eat. (Ovid., l. I, Fast., § 3, Sed de his alius nobis dicendi locus erit.
 
 
-[0591C] {#pl.3.0591c}
+[591C] {#pl.3.591c}
 Caecilius porro aliique gentiles ex hactenus dictis confici posse putabant deos suos revera existere, quia Romani, « dum universarum, » uti ille garriebat, « gentium sacra suscipiunt, etiam regna meruerunt. » Negari autem non potest, hanc argumentationem non minimi profecto esse ponderis, si tanta veritate, quanta falsitate niteretur. Vim illius plane sensit Tertullianus, eamque hisce nihil utique dissimulando proposuit verbis: « Non omittam congressionem, quam provocat illa praesumptio dicentium, Romanos pro merito religiositatis diligentissimae in tantum sublimitatis elatos, ut orbem occuparint, et adeo dignos esse, ut praeter caeteros floreant, qui illis officium praeter caeteros faciunt (Tertull. Apolog. cap. 25) . Sed hoc eruditissimus ille Africanus scriptor falso, sicut suo loco videbimus, falsius esse demonstrat. Nunc autem quomodo hoc ipsum argumentum a Minucio nostro refellatur, examinandum est.
 
 ### ARTICULUS II. Quomodo Minucius Caecilii refellat argumentum, ac demonstret Romanorum imperium, neutiquam illorum in deos religione, sed impietate et sceleribus esse fundatum, nullumque iisdem Romanis ad propagandos regni fines auxilium deos tulisse, nec primo quidem peregrinos, et advenas, Martem Thracium, Jovem Creticum, Junonem Argivam, Samiam, et Poenam, nec Dianam Tauricam, aut Idaeam Matrem.
 
 
-[0591D] {#pl.3.0591d}
+[591D] {#pl.3.591d}
 ARTICULUS II. Quomodo Minucius Caecilii refellat argumentum, ac demonstret Romanorum imperium, neutiquam illorum in deos religione, sed impietate et sceleribus esse fundatum, nullumque iisdem Romanis ad propagandos regni fines auxilium deos tulisse, nec primo quidem peregrinos, et advenas, Martem Thracium, Jovem Creticum, Junonem Argivam, Samiam, et Poenam, nec Dianam Tauricam, aut Idaeam Matrem.
 
 
-[0592A] {#pl.3.0592a}
+[592A] {#pl.3.592a}
 Ridiculam Romanorum in deos suos pietatis jactantiam tanta facilitate Minucius reprimit, quanta temeritate venditabant se singulari castissimoque eorumdem deorum cultu meruisse totius mundi imperium. Nullius enim gentis sive ejus primordia, sive progressus spectes, major fuit, quam Romanorum impietas. Sciunt sane omnes primam illorum originem non aliunde ductam, quam a perditorum, facinorosorum, incestorum, sicariorum, et grassatorum multitudine, in asylum congregata, ac Romulum parricidio jecisse urbis suae fundamenta (August. lib. III, de Civit. cap. 6, pag. 62. Livius et alii) . Mox ille « alienas, » uti Minucius ait, « Virgines sine more » , id est, sine ullo exemplo, aut bono more, « rapuit. » Quo loquendi modo ad illud Virgilianum alludit: . . . Et raptas sine more Sabinas. (Virgil., VIII Aeneid., v. 655.)
 
 
-[0592B] {#pl.3.0592b}
+[592B] {#pl.3.592b}
 Tum deinde Romulus bellum intulit, « earum parentibus, id est, soceris suis. » Quae quidem verba in regio codice leguntur. Cur ergo illa quidam praepostere textui inserta ariolentur, non videmus. Adde vero haec confirmari Cypriani testimonio, qui ea omnia, hactenus memorata, ex hoc ipso auctoris loco delibavit (Cypr. lib. de Idol. van. pag. 16) . Cum autem haec nemine reclamante sint certissima, ex his recte Minucius contra Caecilium concludit nihil esse his Romanorum initiis « irreligiosius » , magisque sceleratum et impium.
 
 
-[0592C] {#pl.3.0592c}
+[592C] {#pl.3.592c}
 Pergit ille, et ostendit Romanos eadem, qua coeperant, impietate imperium suum propagasse, proximas videlicet civitates, cum suis templis et altaribus evertendo, captos hostes cogendo suis sceleribus sociari, « templaque omnia de manubiis, id est, de ruinis urbium, » Minucii verba sunt, « de spoliis deorum, de coedibus sacerdotum, construendo. » Quamobrem, « toties, » ut ille adhuc ait, « Romanis impiatum est, quoties triumphatum. Tot de diis spolia, quot de gentibus et tropaea. » Unde hanc meritissimo jure elicit conclusionem: « Igitur Romani non ideo tanti, quod religiosi, sed quod impune sacrilegi. »
 
 
-[0592D] {#pl.3.0592d}
+[592D] {#pl.3.592d}
 Perpendas autem velim, utrum Minucius, cum haec scriberet, ad Tertulliani Apologeticum non respexerit. Nam in hoc libro postquam eamdem ethnicorum jactationem exagitavit, atque oppressit, argumentum suum hac simili conclusione absolvit: « Ergo non ante religiosi Romani, quam magni, ideoque non ob hoc magni, quia religiosi. Atqui quomodo ob religionem magni, quibus magnitudo de irreligiositate provenit? Ni fallor enim, omne regnum vel imperium bellis quaeritur, et victoriis propagatur. Porro bella et victoriae captis et eversis plurimum urbibus constant. Id negotium sine deorum injuria non est. Eaedem strages moenium et templorum, pares caedes civium et sacerdotum, nec dissimiles rapinae sacrarum divitiarum et profanarum. Tot igitur sacrilegia Romanorum, quot tropaea: tot de diis, quot de gentibus triumphi: tot manubiae, quot manent adhuc simulacra captivorum deorum » (Tertull. Apol. cap. 25, pag. 28) .
 
 
-[0593A] {#pl.3.0593a}
+[593A] {#pl.3.593a}
 Quod autem Minucius ex hostium urbiumque captarum manubiis templa deorum a Romanis victoribus constructa refert, id Flori testimonio luculenter confirmatur. De Tarquinio etenim Superbo haec ab eo memoriae mandata legimus: « De manubiis captarum urbium templum erexit » (Flor. lib. I Rer. a Rom. gestar. cap. 7) . Tertullianum vero mox audivimus dicentem Romanorum manubias esse captivorum deorum simulacra At hoc quidem non minus aperte his Prudentii versibus asseritur: Innumeros post deinde deos, virtute subactis Urbibus, ex claris peperit sibi Roma triumphis, Inter fumantes templorum armata ruinas Dextera victoris, simulacra hostilia cepit, Et captiva domum, venerans seu numina vexit. . . . . . . . . . . . . . . . . Roma triumphantis quoties ducis inclyta currum Plausibus excepit, toties altaria divum Addidit, et spoliis sibimet nova numina fecit. (Prudent., l. II, Symmach., § 2.) At brevius Lactantius et templa, et simulacra significasse videtur. Ubi enim hostium urbes armis Romanorum subversas memorat, ibi continenter subjungit: « Consecrant diis manubias, et rapinas suas » (Lact. lib. I Instit. cap. 6, pag. 170. Dissert. in Lactant. cap. 33, art. 4) . Ex manubiis siquidem, id est, pecuniis ex vendita hostium suorum, ut alibi explicabimus, praeda coactis, nova deorum aedificabant templa; ac rapta, secumque Romam asportata deorum simulacra, et in templis suis collocata denuo consecrabant ornabantque.
 
 
-[0593C] {#pl.3.0593c}
+[593C] {#pl.3.593c}
 Testis quoque nobis est Cicero detractum a Dionysio tyranno amiculum, quo Jovem ornarat ex manubiis Carthaginensium tyrannus Gelo. Quadam insuper in Oratione: Qui cum Aetolis, ait, Ennio comite, bellavit Fulvius, non dubitavit manubias Musis consecrare (Cicer. lib. III de Natur. deor. pag. 252, lin. 87, et Orat. pro Archia, pag. 390, lin. 25) .
 
 
-[0593D] {#pl.3.0593d}
+[593D] {#pl.3.593d}
 Pergit Octavius, atque suo et Christianorum nomine ab adversario suo, aliisque ethnicis, petit quinam dii Romanis propitii, atque in bellis ad propagandos fines imperii sui adjutores venerint, num peregrini et advenae, vel proprii ac vernaculi? Atqui nulli ex iis opem Romanis ferre potuerunt. Non primi quidem. Nam quomodo Romanis propitii adjutoresque fuissent, qui numquam potuere clientes cultoresque suos contra hostium suorum impetus tueri: « Neque enim eos, » ait Minucius, « adversus suos homines, a quibus colebantur, vel Mars Thracius, vel Jupiter Creticus, vel Juno Argiva, nunc Poena, nunc Diana Taurica, vel mater Idaea, vel Aegyptia, illa non numina, sed portenta, juverant. » Eos enimvero Romanorum armis victos, profligatosque fuisse nemo est qui nesciat. Quamobrem Cyprianus, qui eadem ex hoc auctore nostro repetit, continenter adjecit: « Quae utique si quid potestatis habuissent, sua ac suorum regna servassent » (Cypr. lib. de Idolor. Vanit. pag. 13) .
 
 
-[0594A] {#pl.3.0594a}
+[594A] {#pl.3.594a}
 Scire autem si quis cupiat, qui sint illi, quos Minucius portenta numinum appellavit, dicemus Martem ideo Thracium cognominari, quia nonnulli eum ex Thracia oriundum putaverunt, uti a nobis alibi observatum est (Tom. I Apparat, lib. III, dissertat, I, cap. 9, art. I, pag. 753) . Ad haec vero Ammianus Marcellinus (Ammian. lib. XXVII, cap. 4, pag. 482) Martem Thracibus maximo honori cultuique fuisse testificatur.
 De Jove autem Cretico, quem scilicet in Creta natum et sepultum ferebant, quemadmodum Junone, tum Argiva, cum Samia haud semel disputavimus (Tom. I Apparat. lib. III, cap. 7, art. 4, pag. 730, et cap. 8, art. I, pag. 735, et cap. 14, art. 5, pag. 827) .
 
 
-[0594B] {#pl.3.0594b}
+[594B] {#pl.3.594b}
 Huc accedat Cicero (Cicer. lib. I de Natur. deor. pag. 207) , qui de prima Junone haec posteris tradidit: « At non est talis, ac Sospita, Argiva, nec Romana Juno. Ergo alia species Junonis Argivis, alia Latinis. » De hac autem Junone illud Virgilii carmen legimus: Junoni Argivae justos adolemus honores.
 Videsis Pausaniam (Pausan. lib. II, pag. 59, et lib. III, pag. 95) , Lucianum (Lucian. de Sacrific. pag. 185) , et Strabonem (Strab. lib. V, pag. 215, et lib. VI, pag. 252) , qui mentionem illius haud semel fecerunt, sicut et alii recentiores bene multi.
 De Junone vero Samia haec narrat Aethlius apud Clementem Alexandrinum (Clemens Alexandr. Admonit. ad Gent. pag. 30): Τῆς Σαμίας Ἥρας, ὥς φησιν Αἴθλιος, πρότερον μὲν ἦν σανίς ὕστερον δὲ ἐπὶ Προκλέους ἄρχοντος, ἀνδριαντοειδὲς ἐμένετο. « Samiae Junonis prius quidem erat tabula, postea autem, Archonte Procleo, in formam statuae efficta est. » Unde patet quam antiqua fuit illius apud ethnicos veneratio. Lege adhuc, si velis, Pausaniam (Pausan. lib. VII, pag. 209) , et Origenem (Orig. lib. IV, contr. Cels. pag. 196) . Utriusque porro illius Junonis, ac tertiae, quae Poena, seu Carthaginensis vocabatur, his Virgilius carminibus meminit: Urbs antiqua fuit (Tyrii tenuere coloni) Carthago. . . . . . . . . . . . . . . . . . . . Quam Juno fertur terris magis omnibus unam Posthabita coluisse Samo: hic illius arma Hic currus fuit: hoc regnum dea gentibus esse, Si qua fata sinant, jam tum tenditque fovetque. . . . . . . . . . . . . Prima quod ad Trojam pro charis gesserat Argis. (Virg., l. I Aeneid., v. 16.)
 
 
-[0594D] {#pl.3.0594d}
+[594D] {#pl.3.594d}
 Denique de Matre Idaea infra dicetur, sicut et de monstrosis Aegyptiorum numinibus superius disseruimus. Et hi quidem dii deaeque sunt, quos sicut alium quemlibet, nullam omnino opem Romanis tulisse Minucius recte asseruit. Nec longe aliter adversus Symmachum Ambrosius postea argumentatus est. « Utrum volunt, eligant. Si in Romanis vicerunt sacra, in Carthaginensibus ergo superata sunt: si in Carthaginensibus triumphata, nec Romanis utique profuerunt » (Ambros. Epist. 18, § 6, pag. 834) .
 
 
-[0595A] {#pl.3.0595a}
+[595A] {#pl.3.595a}
 Recte ergo Minucius ex dictis concludit nihil magis dictu absurdum, quam ab hujuscemodi diis et deabus desertos oppressosque cultores suos, ut Romani imperii fines dilatarentur. Eumdem plane in modum idem Ambrosius adversus Symmachum disputavit: « Nam de Senonibus, » supra a Minucio, sicut vidimus, tacito tamen nomine, designatis, « quid loquar, quos Capitolii secreta penetrantes Romanae reliquiae non tulissent, nisi eos pavido anser strepitu prodidisset? En quales templa Romana praesules habebant. Ubi tunc erat Jupiter? An in ansere loquebatur? » (Idem § 5, Supr. art. 1.) Ex Annibalis victoriis simili modo gentiles premebat: « Annibal diu sacris insultavit Romanis, et diis contra se dimicantibus, usque ad muros urbis vincendos pervenit. Cur se obsideri passi sunt, pro quibus deorum suorum arma pugnabant? » (Ambr. ibid. § 4.) Adi, si lubet et vacat, quae ibidem annotavimus. Nullum igitur Romani subsidium, quo imperium suum augeretur, a peregrinis diis nec comparare, nec sperare potuerunt. Neque etiam ab vernaculis ac propriis, quod jam excutiendum est.
 
 ### ARTICULUS III. Nulli a Romanis ad propagandos imperii fines auxilio fuisse vernaculos deos, Romulum, pejerante Proculo, diis adscriptum, Picum, Tiberinum, Pilumnum, Picumnum, Consum, Cloacinam, Pavorem, Pallorem, Febrem, Morbum, Accam Laurentiam, et Floram: ubi de sacris Larentialibus, et ludis Consualibus, atque Floralibus.
 
 
-[0595B] {#pl.3.0595b}
+[595B] {#pl.3.595b}
 ARTICULUS III. Nulli a Romanis ad propagandos imperii fines auxilio fuisse vernaculos deos, Romulum, pejerante Proculo, diis adscriptum, Picum, Tiberinum, Pilumnum, Picumnum, Consum, Cloacinam, Pavorem, Pallorem, Febrem, Morbum, Accam Laurentiam, et Floram: ubi de sacris Larentialibus, et ludis Consualibus, atque Floralibus.
 
 
-[0595C] {#pl.3.0595c}
+[595C] {#pl.3.595c}
 Transit Minucius ad vernaculos Romanorum deos, planeque asseverat hos non ad majus, quam peregrinos, praesidium praesto iisdem Romanis fuisse. Tam certum vero illud esse putavit, ut nulla probatione indigeret, nec aliud agendum, quam deos illos suis appellare nominibus. Primi itaque ab illo, ac postea a Cypriano, non observato tamen temporis ordine, recensentur Romulus, Picus, Tiberinus, Consus, Pilumnus, et Picumnus (Cypr. lib. de Idol. Vanit. pag. 11) .
 Romulum autem Romanae gentis et Urbis, uti nemo nescit, conditorem, deorum numero ascriptum Ennius apud Ciceronem uno hoc versu decantavit: Romulus in coelo cum diis agit aevum. (Cic., l. I Tuscnl., p. 119, lin. 33.) At non nisi « pejerante » Proculo, ut auctor noster antea dixerat, « Deus Romulus. » Rem sic narrat Titus Livius. Cum varii de Romuli morte rumores manarent, ac quidam illum senatorum manibus discerptum tacito murmure disseminarent: « Proculus, » uti ille ait, « Julius sollicita civitate desiderio regis, et infensa Patribus, gravis, ut traditur, quamvis magnae rei auctor in concionem prodit: Romulus, inquit, Quirites, parens urbis hujus, prima hodierna luce, coelo repente delapsus, se mihi obvium dedit. Cum perfusus horrore venerabundusque astitissem, petens precibus, ut contra intueri fas esset: Abi, nuntia, inquit, Romanis coelites ita velle, ut mea Roma caput orbis terrarum sit. Proinde rem militarem colant, sciantque et ita posteris tradant, nullas opes humanas armis Romanis resistere posse. Haec, inquit, locutus, sublimis abiit. Mirum quantum illi viro nun tianti haec fides fuerit, quamque desiderium Romuli apud plebem exercitumque, facta fide immortalitatis, lenitum sit » (Liv. Decad. I, lib. 1, § 16) . Sed haec Ovidius (Ovid. lib. II Fastor. pag. 492, et seqq.) , Dionysius Halicarnasseus (Dionys. lib. II Antiquit. Rom. pag. 118, et 124) , Plutarchus (Plutarch. in Vita Romul. pag. 35) paulo fusius, brevius vero Florus (Florus lib. I, cap. 1) , Lactantius (Lactan. lib. I, cap. 15, pag. 87) , et Augustinus (August. lib. III, de Civit. cap. 15, pag. 70) retulerunt. Cyprianus (Cyprian. de Idol. vanit, pag. 13) pro more sequitur auctoris nostri vestigia. Quamobrem Tertullianus (Tertull. Apolog. cap. 21) de Christi in coelum ascensu loquens: « Multo melius, » ait, « quam apud vos asseverare de Proculis solent. » Quapropter Tatianus (Tatian. Orat. contr. Graec. pag. 149) suppresso Romuli nomine dicebat:Τοὺς βασιλέας, μισθοῦ ἢ δι ἐπιορκίας τις τοὺς θεοὺς καταγελῶν, εἰς τὸν οὐρανὸν ἀνεληλυθέναι φήσας, πεπίστευται . « Reges olim quosdam mercede nimirum conductus, et pejerans (eos in coelum ascendisse) homines qui id crederent invenit. »
 
 
-[0596B] {#pl.3.0596b}
+[596B] {#pl.3.596b}
 Ad alios autem Romanorum deos quod attinet, ab Augustino discimus in falsum fictumque eorum ordinem serio aggregatos Picum, et Tiberinum (August. lib. IV de Civit. cap. 23, pag. 104, lib. VI, cap. 10, pag. 159, lib. XVIII, cap. 15, pag. 499) . Quod quidem ab illo postea his confirmatur Varronis verbis: « Picum, Tiberinumque Romulus consecravit. » Quis autem Picus, et quo tempore regnaverit, atque in deorum album relatus, ipse alio in libro hunc narrat in modum: « Laurentum Saturni filius Picus regnum primus accepit, judicante apud Hebraeos femina Debora . . . . . . De hujus Pici patre Saturno viderint, quid sentiant talium deorum cultores, qui negant hominem fuisse; de quo alii scripserunt, quod ante Picum filium suum in Italia ipse regnaverit (Idem ibid.) . » Monitos autem nos facit hanc secundam opinionem ab illius patronis, Virgilioque, a nobis mox citando, probari. Denique haec addidit: « Picus Faunum genuit, Laurentum regem secundum: etiam iste deus illis est, vel fuit. Hos ante Trojanum bellum divinos honores mortuis hominibus detulerunt. »
 
 
-[0596D] {#pl.3.0596d}
+[596D] {#pl.3.596d}
 Laudatus autem ab Augustino Virgilius de Pico haec cecinit: . . . Fauno Picus pater, isque parentem Te, Saturne, refert. (Virgil., Aeneid., l. VII, v. 48.) Rursus vero: Ipse Quirinali lituo parvaque sedebat Succinctus trabea, laevaque ancyle gerebat Picus equum domitor, quem capta cupidine conjux Aurea percussum virga, versumque venenis Fecit avem Circe, sparsitque coloribus alas. (Idem, v. 187, et seqq) Plura de hac Pici in avem transmutatione Ovidius, quem legere poteris, sicut et Servium in illa Virgilii carmina (Ovid. lib. XIV Metam. § 7, pag. 517, et seqq. Serv. in Virgil. pag. 457) .
 
 
-[0597A] {#pl.3.0597a}
+[597A] {#pl.3.597a}
 De Tiberino quoque idem poeta hos fecit versus: Huic Deus ipse loci fluvius Tyberinus amaeno Populeas inter senior se attollere frondes. (Virgil., l. VIII Aeneid., v. 31, et seqq.) Qui de illo plura desiderabit, is consulat Dionysium Halicarnasseum lib. I Antiquitat. Rom. pag. 57; Livium lib. I, pag. 2; Auctorem lib. de Origene gent. Rom. et alias.
 De Pilumno autem Virgilium adhuc audiamus, haec canentem: . . . . . Luco tum forte parentis Pilumni Turnus sacrata valle sedebat. (Lib. IX Aeneid., v. 3 et 4.) Atque iterum libro sequente: Indignum est Italos Trojam circumdare flammis Nascentem, et patria Turnum consistere terra, Cui Pilumnus avus, cui diva Venilia mater. (Lib. X, v. 74, et seqq.) Porro autem Servius in priores hos versus animadvertit Pilumnum, qui idem proculdubio est atque Picumnus, et ab auctore nostro parvula immutatione ita vocatur, fratrem fuisse Pithumni. Hic autem fertur, inquit idem Servius, usum invenisse agrorum stercorandorum, atque idcirco impositum illi Sterquilinii nomen. Primus quoque dicitur excogitasse « pinsendi frumenti » artem, ideoque a pistoribus coli. Adjecit tamen Servius utrumque Pithumnum et Pilumnum quibusdam eosdem censeri ac Castorem et Pollucem, ab aliis vero Laudum deos, quos etiam Varro conjugales deos esse suspicatur. In posteriores deinde poetae versus, denuo Servius observat utrumque ab eodem Varrone dici infantium deos, eisque pro puerpera lectum sterni, dum exploretur, an utilis sit, qui natus est. Denique ille nos admonet quosdam opinari Pilumno nomen idcirco datum, quia mala infantiae pellit: sed huic nomenclationi tam aperte refragatur, quam alteri libentius subscribit.
 
 
-[0597C] {#pl.3.0597c}
+[597C] {#pl.3.597c}
 Ad Consum tandem Deum quod spectat, litteris a Plutarcho traditum legimus solemnes ludos, in quibus Sabinae virgines raptae sunt, indictos fuisse a Romulo, postquam invenisset defossam sub terra cujusdam dei aram, quem Consum vocabant. Eum autem esse putat sive consiliorum praesidem, a consilio, vel a consulibus sic cognominatum, sive Neptunum equestrem (Plutarch. in Vita Romuli. pag. 25) . Et Livius quidem eosdem ludos, qui consualia appellantur, in Neptuni Equestris honorem a Romulo paratos declarat (Livius lib. I, § 9) . Verumtamen Varro: « Consualia, inquit, dicta, a Conso, quod tum feriae publicae ei deo, et in circo ad aram ejus a sacerdotibus fiunt ludi illi, quibus virgines Sabinae raptae (Varr. de Ling. lat., pag. 50) . In animum tamen tuum non ita facile inducas magnam fuisse hos inter scriptores dissensionem. Testis siquidem nobis est Dionysius Halicarnasseus, quem Consum Romani vocabant, hunc a Graecis Ποσειδῶνα στεισίχθονα, Neptunum terrae quassatorem nuncupari, eumque ipsum esse, in cujus honorem ludos supra memoratos Romulus instituit (Dionys. Halyc. lib. II Antiquit. Rom. pag. 100) .
 
 
-[0598A] {#pl.3.0598a}
+[598A] {#pl.3.598a}
 Magis autem Tertullianus eosdem scriptores his verbis inter se conciliat: « Exinde ludi Consualia dicti, qui initio Neptunum honorabant . . . . Consualia Romulo defendunt, quod ea Conso dicaverit deo, ut volunt, consilii, ejus scilicet, quo tunc Sabinarum virginum rapinam militibus suis in matrimonia excogitavit . . . . Et nunc ara Conso illi in circo defossa est ad primas metas sub terra, cum inscriptione hujus modi: Consus consilio, Mars Duello, Lares coillo potentes. Sacrificant apud eam Nonis Julii sacerdotes publici, 12 calend. septembres; flamen Quirinalis et virgines (Tertul. lib. De Spect. cap. 5, pag, 92) . » Lege adhuc, si lubeat, Arnobium lib. III adv. Gent. pag. 113; Hieronymum in Vita Hilarionis pag. 81; Augustinum lib. IV, de Civit. cap. 11, pag. 97; et Servium in lib. VIII. Aeneid. Virgil. pag. 525.
 
 
-[0598B] {#pl.3.0598b}
+[598B] {#pl.3.598b}
 Age vero, atque iterum prodeat Tertullianus, qui alios Romanorum deos a Minucio appellatos, Conso adjungit: « Sic, » inquit, « homo deum commentabitur, quomodo Romulus Consum, et Tatius Cloacinam, et Hostilius Pavorem » (Idem lib. I cont. Marcion. cap. 18) . Minucius siquidem dixit: « Cloacinam Tatius et invenit et coluit, Pavorem Hostilius, atque Pallorem: mox a nescio quo Febris dedicata. » Quae quidem totidem verbis a Cypriano transcripta sunt (Cypr. lib. de Idolor. Vanit. pag. 10) . Horum autem ridiculorum numinum, atque etiam supradictorum Pici, et Tyberini, Varro (Varr. lib. IV, de Ling. lat. pag. 18, et seq.) apud Augustinum (lib. IV de Civit. cap. 10, pag. 159) mentionem facit. At nominatim de Cloacina Lactantius: « Cloacinae, » inquit, « simulacrum, in Cloaca maxima repertum, Tatius consecravit, et quia cujus esse effigies ignorabat, ex loco ille nomen imposuit » (Lactant. lib. I de Fals. Relig. cap. 20, pag. 104) . Adi adhuc, si velis, Tertullianum loco proxime citato (Tertullian. loc cit. et lib. de Pall. cap. 4) , alioque in libro, et Augustinum (lib. IV de Civit. cap. 8, pag. 93, et cap. 23, pag. 104) , qui non solum de Cloacina, sed notatis insuper a Minucio nostro Pavore, Pallore, et Febre disputat.
 
 
-[0598C] {#pl.3.0598c}
+[598C] {#pl.3.598c}
 Non desunt porro, qui existimant illam Cloacinam esse eamdem, quae a Plinio Venus Cloacina his appellatur verbis: « Traditur myrtea verbena Romanos Sabinosque, cum propter raptas virgines dimicare voluissent, depositis armis purgatos in eo loco, quo nunc signa Veneris Cloacinae habet. Cluere enim antiqui purgare dicebant (Plin. lib. XV. Natur. Hist. cap. 29, pag. 212) . Sed cum haec Venus purgatrix fuerit, male cum ea, de qua agimus, Cloacina confundi videtur.
 
 
-[0598D] {#pl.3.0598d}
+[598D] {#pl.3.598d}
 De aliis autem portentosis numinibus a Minucio et Lactantio ibidem memoratis, Pavore, Pallore, Febre et Morbo alibi disseruimus (Tom. I Apparat. lib. III, dissert. I, cap. 9, art. 4, pag. 764 et seq.) , ostendimusque illa ab ethnicis in deorum Averruncorum, sive mali depulsorum grege non sine maxima insulsitate annumeratos.
 
 
-[0599A] {#pl.3.0599a}
+[599A] {#pl.3.599a}
 Totum autem tam ridiculorum deorum agmen claudunt: « Acca Laurentia et Flora, meretrices, ut ait auctor noster, propudiosae, inter morbos Romanorum et deos computandae. » Quae quidem ut intelligantur observandum est, aut memoria repetendum quod veteres tradiderunt Romulum et Remum adulterino Martis concubitu a Rhea Sylvia Vestali editos, atque, ut quidam aiunt, a lupa, aut sicuti alii verius narrant, a Laurentia educatos, quam, inquit Livius, vulgato corpore lupam inter pastores vocatam putaverunt (Liv. Decad. I, lib. 1, § 4) . Quapropter publicum scortum a Tertulliano vocatur (Tertullian. Apologet. cap. 13, pag. 15) . Sed id non prohibuit quominus in dearum aggregata fuerit numerum, atque in ejus honorem festum et sacra, quae Laurentialia vocabantur, instituta sint. Horum omnium si testes produci postules, tibi praeter Livium dabimus Dionysium Halicarnasseum lib. I Antiq. Roman. pag. 26, et 70; Plutarchum in Vita Romuli pag. 19, et Quaest. Roman. pag. 272; Ovidium lib. III Fastor, init.; Servium in lib. I Aeneid. Virgil. v. 278, et seqq. et ipsum Virgilium lib. VIII Aeneid. v. 630, et seqq.; Plinium lib. VIII, cap. 17, pag. 163; et lib. XV, cap. 18, pag. 197. Macrobium lib. I Saturn. cap. 10; A. Gellium, lib. VI Noct. Attic. cap. 7; Lactantium lib. II, cap. 20, pag. 101 et 102, sicuti suo loco ostendemus; Augustinum lib. XVIII de Civit. cap. 21, pag. 503; Aurelium Victorem seu Auctorem lib. de Orig. Gent. Rom. ante finem, et de Viris illustribus cap. 1.
 
 
-[0599C] {#pl.3.0599c}
+[599C] {#pl.3.599c}
 Flora, inquit Minucius, altera fuit propudiosa meretrix, quae teste apud Gellium, M. Catone, « palam corpore pecuniam » quaesivit (Gell. lib. IX. Noct. Attic. cap. 20, pag. 485) . Turpissimo autem illo quaestu cum magnas, ait Lactantius, opes comparasset, earum haeredem populum Romanum ea conditione instituit, ut illarum reditu ipsa natalis dies sua quotannis ludorum, quos Fiorales, sive Floralia nuncupaverunt, editione celebraretur (Lactant. lib. I Institut. cap. 10, pag. 103) . Sed quia temporis lapsu haec ludorum origo turpissima, et infamis visa est, finxerunt illam esse deam, quae floribus, velut ait Augustinus, florentibus frumentis praesidebat, ac mutato priori Chloridis nomine Floram appellaverunt (August. lib. IV de Civit. cap. 8, pag. 94) . Meretriciae vero illius artis memoriam cum penitus abolere non possent, commenti sunt eam non ab aliquo homine, sed a Zephyro deo fuisse constupratam. Quasi vero stuprum dei minus, quam hominis, probrosum dici queat? Ab Ovidio tamen haec, non secus atque alia diis suis per quam dignissima decantantur: Chloris eram, quae Flora vocor, corrupta latino Nominis est nostri littera graeca sono. Chloris eram Nymphe campi felicis, ubi audis Rem fortunatis ante fuisse viris. Quae fuerit mihi forma, grave est narrare modestae: Sed generum matri repperit illa deum. Ver erat: Errabam. Zephyrus conspexit: abibam: Insequitur; fugio: fortior ille fuit. (Ovid., l. V Fastor. v. 195, et seqq.) Neque dubites famosam illam meretricem in dearum grege a Gentilibus annumeratam imploratamque ejus opem, ne fruges aliquando corrumperentur. Nam Varro haec de se ipso litteris mandavit: « Quarto invoco Robigum, ac Floram, quibus propitiis, neque rubigo frumenta atque arbores corrumpit, neque non tempestive florent. Itaque publicae Robigo feriae Robigalia, Florae ludi Floralia instituti » (Varr. lib. I de Re rustica, init.) . de quibus in sequenti dissertatione agendum. Denique Cornelius Tacitus memoriae prodidit dedicatam a Tiberio Caesare juxta circum maximum: « Florae aedem, ab Lucio et Marco publicis aedilibus constitutam » (Tacit. lib. II, post med.) .
 
 
-[0600B] {#pl.3.0600b}
+[600B] {#pl.3.600b}
 Quis ergo, si quid sanae mentis habeat, audita illa deorum ac dearum non ridicula prorsus et infami caterva, statim non fatebitur quam recte Minucius illorum enumerationem hac non ineleganti ironia concludat? « Isti scilicet adversus caeteros, qui in Gentibus colebantur, Romanum imperium protulerunt? » Sed age, et videamus quibus ille aliis rationum momentis hanc absurdam eorumdem Romanorum opinationem convellat et dissipet.
 
 ### ARTICULUS IV. Quam falsum sit ob concessos Vestalibus et sacerdotibus honores, dataque privilegia, amplificatos a diis Romani imperii fines: quanta fuerint utrorumque incontinentia ac flagitia; atque in ipsis templis adulteria et sacrilegia.
 ARTICULUS IV. Quam falsum sit ob concessos Vestalibus et sacerdotibus honores, dataque privilegia, amplificatos a diis Romani imperii fines: quanta fuerint utrorumque incontinentia ac flagitia; atque in ipsis templis adulteria et sacrilegia.
 
 
-[0600C] {#pl.3.0600c}
+[600C] {#pl.3.600c}
 Non molliori brachio illud Minucius propulsat, quod venditatum a Caecilio animadvertimus deos subsidio venisse Romanis, totiusque orbis terrae dedisse imperium ob concessos Vestalibus sacerdotibusque honores, dataque privilegia. Quo enim titulo, arguit Minucius, id Vestales aut sacerdotes meruerunt? Numquid apud illas major caeteris castitas, aut apud istos religio sanctior? Minime gentium. Plurimae enimvero Vestales violatae pudicitiae dederunt poenas, quas aliae earum gregales non minus quidem, sed occultius impudicae effugerunt.
 Rhea siquidem Sylvia Vestalis, uti paulo ante observabamus, et scite Augustinus post alios memorat, turpi adulterio Remum atque Romulum edidisse ferebatur (August. lib. XVIII, de Civit. cap. 21, pag. 503) . Quidni ergo et aliae Vestales pravum illius exemplum impune se imitari posse crediderint? Suetonius vero narrat Domitianum incesta Vestalium, a patre suo et fratre neglecta varie, ac severe coercuisse, priora capitali supplicio, posteriora more veteri. « Nam cum Ocellatis, addit ille, sororibus, item Varonillae liberum mortis permisisset arbitrium, corruptoresque earum relegasset, mox Corneliam virginem maximam, » id est, aliis Vestalibus praefectam, « absolutam olim, dehinc longo intervallo repetitam, atque convictam, defodi imperavit, strupratoresque virgis in comitio ad necem caedi » (Sueton. lib. VIII, in Vita Domit. § 8) . Hinc Eusebius notat, Domitiano imperante, « tres virgines Vestales ob stuprum damnatas » (Euseb. Chron. ad ann. 2099) . De Cornelia autem Plinius ad Minucianum scribit: « Ad supplicium nescio an innocens, certe tamquam nocens ducta est » (Plin. Epist. lib. IV, Epist. 11) . Sed de illius stupro, justaque condemnatione nullo plane modo Suetonius dubitavit. Tres alias Plutarchus Vestales memorat, videlicet Aemiliam, Liciniam, et Martiam, quae incestus poenas luisse perhibet, postquam nefariam cum viris consuetudinem jam diu habuissent » (Plutarch. Quaest. Romam. pag. 284) . At Lipsium praeterea, si vacat, adire poteris (Lips. Synt. de Vesta et Vestal. cap. III, tom. III, pag. 606) .
 
 
-[0601A] {#pl.3.0601a}
+[601A] {#pl.3.601a}
 Addamus, si lubet, Ambrosium, qui Symmacho, eodem modo atque Caecilius, adversus Christianos, ac pro ethnicis argumentanti, respondet septem tantum suo tempore superfuisse Vestales, quarum « non est, » inquit, « virginitas, quae pretio emitur, non virtutis studio possidetur » (Ambros. Epist. 18, cont. Symmach. pag. 836) .
 
 
-[0601B] {#pl.3.0601b}
+[601B] {#pl.3.601b}
 Neque minorem asserit auctor noster fuisse ethnicorum sacerdotum, quam Vestalium impudicitiam: « Ubi enim, » inquit ille, « magis a sacerdotibus, quam inter aras et delubra conducuntur stupra, tractantur lenocinia, adulteria meditantur? Frequentius in aedituorum cellulis, quam in ipsis lupanaribus flagrans libido defungitur. » At expende, quaeso, utrum ibi ad haec non respexerit, quae a Tertulliano dicta legimus: « In templis adulteria componi, inter aras lenocinia tractari, in ipsis plerumque aedituorum et sacerdotum tabernaculis, sub iisdem vitiis, et apicibus, et purpuris thure flagrante, libidinem expungi » (Tertull. Apolog. cap. 15, pag. 16) . Quapropter alio in libro ipsammet idololatriam ita loquentem induxit: « Ego quidem idololatria saepissime moechiae occasionem subministro. Sciunt luci mei, et mei montes, et vivae aquae, ipsaque in urbibus templa, quantum evertendae pudicitiae procuremus » (Tertull. lib. de Pudicit. cap. 5, pag. 719) . Quid, quod Phoenissae mulieres, ut ait Athanasius, putabant vulgato ante idola corpore, deos fore sibi propitios (Athanas. Orat. contr. Gent. § 26, pag. 24) . At de Tertulliano adhuc suo loco dicendum (Dissert. in Tertull. Apologet. cap. 24, art. 3) .
 
 
-[0601C] {#pl.3.0601c}
+[601C] {#pl.3.601c}
 Neque dixeris haec fortasse a Christianis scriptoribus, implacabili ethnicorum odio ductis, aut gratis conficta, aut malitiose amplificata. Nam infinitis propemodum ipsorummet Gentilium testimoniis, quae brevitatis causa omittimus, probari possunt. Quaedam itaque huc retulisse sufficiat, ac primum quidem haec Ovidii carmina: Luminis exigui fuerat prope templa recessus, Speluncae similis, nativo pumice tectus, Relligione sacer prisca, quo multa sacerdos Lignea contulerat veterum simulacra deorum; Hunc init, et vetito temerat sacraria probro. (Ovid., l. X Metamorp., § penult.) Acrius vero Juvenalis in haec turpissima flagitia, et sacrilegia, sicque invehitur: Nuper enim, ut repeto, fanum Isidis, et Ganymedem, Pacis et advecta secreta palatia Matris, Et Cererem, nam quo non prostat femina templo? Notior Aufidio moechus celebrare solebas Quod taceo, atque ipsos etiam inclinare maritos. (Juvenal., Satyr. IX, v. 22 et seqq.) Plura adhuc legere poteris in sexta illius Satyra, ubi praeter alia bene multa dixit: . . . . Jamque expectatur in hortis Aut apud Isiacae potius sacraria lenae. (Idem, Satyr., VI, v. 485.)
 
 
-[0602A] {#pl.3.0602a}
+[602A] {#pl.3.602a}
 Neque poetae tantum, sed alii etiam scriptores ethnici tantorum scelerum testes sunt certissimi. Nonne enim Cicero queritur Clodium esse « hominem illum, » qui pulvinaribus « Bonae deae stuprum intulerit, eaque sacra, quae viri oculis, ne imprudentis quidem, aspici fas est, non solum aspectu virili, sed flagitio stuproque violarit? » (Cicer. Orat. 30, de Aruspic. Respon. pag. 429, lin. 34.) Nonne Suetonius haec de Tiberio Imperatore litteris consignavit? « Fertur etiam in sacrificando quondam captus facie ministri, acerram praeferentis, nequisse abstinere, quin pene vixdum re divina paracta, ibidem statim seductum constupraret, simulque fratrem ejus tibicinem: atque utrique mox, quod mutuo flagitium exprobrabant, crura fregisse » (Sueton. lib. III, in Vita Tiber. § 4) . Dicendi finem certe non faceremus, si omnia describenda essent, quae uterque et alii de his detestandis sceleribus saepe saepius tradiderunt.
 
 
-[0602B] {#pl.3.0602b}
+[602B] {#pl.3.602b}
 At si ea omnia ab ipsismet sacerdotibus, uti ab illo, de quo infra disserendum, qui Herculis personam agebat, non perpetrabantur, ii certe plerique omnes illorum conscii erant. Vide ergo quam falso et impudenter ethnici venditarent propter concessos his sacerdotibus ac Vestalibus honores, dataque privilegia, Romanos totius terrarum orbis adeptos esse imperium.
 
 ### ARTICULUS V. Quomodo Minucius ostendat Romanorum imperium pietate in deos nec fundatum nec auctum, quia Assyrii, Medi, Persae, Graeci, Aegyptii regnaverunt ante illos, et ante eorum Pontifices, Arvales, Salios, Vestales, atque Augures.
 
 
-[0602C] {#pl.3.0602c}
+[602C] {#pl.3.602c}
 ARTICULUS V. Quomodo Minucius ostendat Romanorum imperium pietate in deos nec fundatum nec auctum, quia Assyrii, Medi, Persae, Graeci, Aegyptii regnaverunt ante illos, et ante eorum Pontifices, Arvales, Salios, Vestales, atque Augures.
 Pergit Minucius, alioque non minoris ponderis argumento ea omnia refellit, quae Caecilius ac gentiles Romani de tradito sibi propter summam in deos suos pietatem totius mundi imperio stulte jactitabant. Non hi enimvero dii, quos falsos esse ostendimus, aut regna suis cultoribus dederunt, aut propagaverunt eorum fines: sed haec solus verus omnipotensque Deus quibus, ac quando vult, largitur. Neque id probatu difficile est. Nam quemadmodum recte arguit Minucius, omnesque noverunt: « Ante illos, Romanos, Deo dispensante, diu regna tenuerunt Assyrii, Medi, Persae, Graeci etiam, et Aegyptii, cum Pontifices, et Arvales, et Salios, et Vestales, et Augures non haberent. » Prius vero dixerat Tertullianus regna ab illo summo Deo dispensari, nec sua Romanos a fictitiis diis suis accepisse. Etenim « regnarunt Babylonii, » inquit, « ante Pontifices, et Medi ante Quindecim viros, et Aegyptii ante Salios, et Assyrii ante Lupercos, et Amazones ante virgines Vestales » (Tertullian. Apologet. cap. 26, pag. 28; et lib. II, ad Nation. cap. 17, pag. 79) .
 
 
-[0603A] {#pl.3.0603a}
+[603A] {#pl.3.603a}
 Paulo tamen aliter Cyprianus: « Regna, » inquit, « non merito accidunt, sed sorte variantur. Caeterum imperium ante Romanos, tenuerunt et Assyrii, et Medi, et Persae; et Graecos, et Aegyptios regnasse cognovimus. Ita vicibus potestatum Romanis quoque, ut caeteris, imperandi tempus obvenit » (Cyprian. de Idolor. van. pag. 13) , id est, regna inconstantiam et vicissitudinem rerum humanarum sortita sunt, ac sicut principium, ita finem habuerunt. Romanum autem imperium longo post plura alia tempore coepit, atque bellis, ut diximus, impietate, sceleribus, sacrilegiis fundatum ac propagatum est. At haec Deus omnipotens et aequissimus justissimis de causis permittit, atque illo permittente, quibus, et quando vult, regna omnia dispensantur.
 
 
-[0603B] {#pl.3.0603b}
+[603B] {#pl.3.603b}
 Cum nullus autem ne minimus quidem dubitandi locus sit, quin Assyrii, aliaeque a scriptoribus nostris nominatae gentes, ante Romanos regna sua habuerint, certum esse debet nec imperium Romanorum, nec aliorum populorum regna ab ipsorum diis donata umquam fuisse. Ut quid enim ea dedissent, quae postmodum ablata sunt, aut in quae Romani, et alii non sine summa impietate, maximoque deorum contemptu invaserunt? Plura si quis adhuc desideret, is adeat Ambrosium, et Prudentium, qui funditus evertunt eamdem Romanorum argumentationem, a Symmacho gentili absurde repetitam. Videsis etiam Augustinum, qui haec fusius prosequitur, et insulsam eorumdem ethnicorum jactationem opprimit ac profligat (Ambros. Epist. 18, pag. 834, et seqq. Prudent. lib. II, cont. Symmach. § 4. Aug. lib. III, de Civ. cap. 8, 9 et seqq; et lib. IV, cap. 3 et seqq.) .
 
 
-[0603C] {#pl.3.0603c}
+[603C] {#pl.3.603c}
 Sed a nobis aliquis haud dubie sciscitabitur, qui sint illi Arvales et Salii, quorum mentionem Minucius noster fecit. Quamobrem huic respondebimus his totidemque Plinii verbis: « Arvorum sacerdotes Romulus in primis instituit, seque duodecimum fratrem appellavit inter illos, ab Acca Laurentia nutrice sua genitos, spicea corona, quae vitta alba colligaretur, in sacerdotio eis pro religiosissimo insigni data, quae prima apud Romanos corona fuit » (Plin. lib. XVIII Hist. Nat. cap. 2, pag. 433) . Alium testem si postules, cito aderit Sabinus Massurius, cujus verba ab A. Gellio sic transcripta sunt: « Ea mulier ex duodecim filiis maribus unum morte amisit. In illius locum Romulus Accae Laurentiae sese filium dedit, seque et caeteros ejus filios fratres Arvales appellavit. Eo tempore collegium mansit fratrum Arvalium numero duodecim, cujus sacerdotii insigne est spicea corona, et albae infulae » (Gell. lib. I Noct. Attic. cap. 7, pag. 377) . Varro autem illos Arvales fratres nuncupatos esse dixit, quia publica sacra faciebant, ut arva ferrent fruges, atque idcirco mactatae ab illis hostiae Ambarvales, ut ait Festus, appellabantur » (Var. lib. IV de Ling. lat. pag. 21. Fest. cap. 20 de Verb. Signific. et in Fragm.) .
 
 
-[0604A] {#pl.3.0604a}
+[604A] {#pl.3.604a}
 Qui autem fuerint Salii, docebit te Livius, ubi de Numa Pompilio haec scripto tradidit: « Salios duodecim Marti Gradivo legit, tunicaeque pictae insigne dedit, et super tunicam aeneum pectori tegumen, coelestiaque arma, quae ancilia appellantur, ferre, ac per urbem ire, canentes carmina cum tripudiis solemnique saltatu jussit » (Liv. lib. I, § 20) . At longe plura de iis Servius, atque inter Graecos Plutarchus, et Dionysius Halicarnasseus, atque alii, quos adire cuilibet promptum est. Nobis vero alia postmodum occurret de his adhuc disserendi occasio (Serv. in lib. VII Aeneid. pag. 503. Plutarch. in Vit. Numae. pag. 66. Dionys. Halicar. lib. II, pag. 29) .
 Ab iisdem porro scriptoribus litteris mandatum est, quomodo idem Numa Pompilius Pontifices et Vestales instituerit, ac quales fuerint, quemadmodum Augures, qui cibo, ut ait Cicero, pullorum ore aut sumpto, aut rejecto, vel in terram cadente, se futura praesagire ac praenuntiare mentiebantur. Sed id a nobis in sequenti capite enodatius explicandum est (Cic. lib. II de Divinit. pag. 289) .
 
 
-[0604B] {#pl.3.0604b}
+[604B] {#pl.3.604b}
 Satis autem inter omnes constat hanc fuisse primam illorum sacerdotum pontificumque Romanorum, ac proinde eorum religionis, et publici deorum cultus institutionem. At Minucius recte hinc concludit falsum esse Romanos sua in hosce deos pietate meruisse totius mundi imperium. Nam antequam eos colerent, regnabant Assyrii, aliaeque gentes, superius nominatae, quae suos pariter deos venerabantur, et illorum cultui sacerdotes praefecerant. Atqui isti ab his diis suis regna non acceperunt, quibus eos adhuc colentibus ademptum est. Ergo nec Romani eorum sive suorum, sive alienorum favore, vel auxilio adepti sunt imperium, quod summis sceleribus fundatum ac propagatum ostendimus. Sed de his adhuc alia in dissertatione agendum nobis erit.
 
 ### CAPUT XIX. EXPENDUNTUR ARGUMENTA, QUIBUS CAECILIUS EX MIRACULIS, ORACULIS, AUSPICIIS, AUGURIIS, SOMNIIS, ATQUE ALIIS PRAEDICTIONIBUS DEOS EXSISTERE PROBARI POSSE ARBITRATUS EST.
 
 
-[0604C] {#pl.3.0604c}
+[604C] {#pl.3.604c}
 CAPUT XIX. EXPENDUNTUR ARGUMENTA, QUIBUS CAECILIUS EX MIRACULIS, ORACULIS, AUSPICIIS, AUGURIIS, SOMNIIS, ATQUE ALIIS PRAEDICTIONIBUS DEOS EXSISTERE PROBARI POSSE ARBITRATUS EST.
 
 ### ARTICULUS PRIMUS. Utrum Caecilius deos exsistere probaverit ex miraculis Claudiae Quintiae, quae navim, qua Idaeae matris simulacrum vehebatur, solo suo cingulo traxisse ferebatur: Castoris et Pollucis, qui a Romanis reportatam de Perse rege victoriam annuntiarunt; Latinii somnio, quo ludi instaurati; Deciorum devotione, qua hostes fusi et victi; ac simili Curtii devotione, qua hiatus terrae mirabiliter completus narratur.
 ARTICULUS PRIMUS. Utrum Caecilius deos exsistere probaverit ex miraculis Claudiae Quintiae, quae navim, qua Idaeae matris simulacrum vehebatur, solo suo cingulo traxisse ferebatur: Castoris et Pollucis, qui a Romanis reportatam de Perse rege victoriam annuntiarunt; Latinii somnio, quo ludi instaurati; Deciorum devotione, qua hostes fusi et victi; ac simili Curtii devotione, qua hiatus terrae mirabiliter completus narratur.
 
 
-[0604D] {#pl.3.0604d}
+[604D] {#pl.3.604d}
 Omnium argumentorum, quibus ethnici deos suos revera exsistere probandum susceperant, illud profecto videtur praecipuum, quod ex eorum miraculis, oraculis, auspiciis, auguriis, aliisque hujuscemodi praedictionibus elicere conabantur. Nemo enim jure umquam merito negabit hanc argumentationem, si veritate niteretur, et ea omnia, quae ethnici venditare solebant, si creaturae vires superassent, maximi esse ponderis ac momenti. Quamobrem illa sedulo et more nostro ita examinanda sunt, ut nihil quidquam ex iis dissimuletur, quae vel gentilis Caecilius profert, vel respondet christianus Octavius, ac singula, quoad fieri poterit, et augeantur, et majori perfundantur lumine.
 
 
-[0605A] {#pl.3.0605a}
+[605A] {#pl.3.605a}
 Cum Caecilio itaque a miraculis incipiamus. Quo majori, inquiebat, miraculo deos exsistere, et suis opem ferre probari potest, quam eo, quo Mater Idaea « adventu suo et probavit matronae castitatem, et Urbem metu hostili liberavit? » Paucis his verbis, quae nonnullis obscura esse possunt, designat celebre apud ethnicos scriptores Claudiae Quintiae factum. Narrant enimvero lapideum Idaeae, seu deorum matris, hoc est, Cybeles, seu Cereris simulacrum Pessinunte Romam, ut Annibal Punico bello ex Italia pelleretur, quodam vate suadente, advectum. Ad ostia autem Tiberina cum navis, qua simulacrum ferebatur, appulisset, ita immotum permansit, ut nulla hominum vi potuerit loco suo dimoveri. Tum vero Claudia, cui hactenus dubia pudicitiae fama fuerat, eam evidentissime probavit, cum post fusas ad deam, ut aiebant, preces simulacrum illius cum ipsa navi sola, suoque tantum cingulo, quo Romani volebant, in terram deduxit. Et haec quidem posteris mandaverunt Livius, Ovidius, ac paulo obscurius Cicero: atque etiam Christiani scriptores, Arnobius, Lactantius, Augustinus et alii (Liv. Decad. 3, lib. IX, post initium. Ovid. lib. IV Fast. § 3. Cicer. Orat. 30, pro Arusp. Respon. pag. 438. Tertullian. Apologet. cap. 22. Arnob. lib. VII adv. Gent. pag 253, et seqq. Lactant. lib. II, cap. 7. Aug. lib. II de Civit. cap. 7; lib. III, cap. 12; et lib. X, cap. 16) .
 
 
-[0605C] {#pl.3.0605c}
+[605C] {#pl.3.605c}
 Sed Arnobius respondet hoc si verum sit, Romanos frustra credidisse hujus simulacri, seu Pessinuntii lapidis, in quo nullum inerat numen, opera vel auxilio partam, uti venditabant ethnici, victoriam, decus Urbis restitutum, ac porrectos imperii Romani fines. Nam postea caesis profligatisque tot tantisque Romanorum exercitibus, illa sane eximia deum mater maximos belli impetus nec fregit, nec repulit. Jam vero a nobis observatum est simili modo Minucium dixisse tutelares urbium et gentium deos nullam ipsis, aut Romanis adversus hostes suos opem tulisse. Nunc autem respondet haec non vera, sed falsa esse miracula, utpote quae non virtute aliqua divina, sed daemonum artibus, potentia et praestigiis facta fuerint. Quod ab illo, ut paulo post ostendemus, copiose ac perspicue demonstratur.
 
 
-[0605D] {#pl.3.0605d}
+[605D] {#pl.3.605d}
 Eadem quoque responsione id ab ipso exploditur, quod Caecilius deinde sic objicit: « Testes Equestrium fratrum in lacu, sicut ostenderant, statuae consecratae, qui anheli, spumantibus equis atque fumantibus, de Perse victoriam ea die, qua fecerant nuntiaverunt. » Equestres autem fratres appellat Castorem et Pollucem, quos alii Tyndaridas vocant (Cicer. lib. II de Natur. pag. 214; et Tuscul. I, pag. 119, lin. 36) . Audacter vero asseverat facta ab illis duo miracula, ac primo quidem eorum praesidio. Persem regem a Romanis victum et captum; atque victoriam Romae ipso die, quo reportata fuerat, senatui nuntiatam; denique in tanti miraculi memoriam erectas eorum statuas. Eadem narrant Valerius Maximus (Valer. Max. lib. I, cap. 8, § 1, pag. 62, et seqq.) , Florus (Florus lib. I, cap. 11) , Ammianus Marcellinus (Marcell. lib. XXVIII, cap. 4, pag. 528) , Dionysius Halicarnasseus (Dionys. Halic. lib. VI, Antiq. Rom. pag 350) , Plutarchus (Plutarch. in Vit. Coriolan. pag. 215) , et alii plures. Verum ex illis aliqui illud nobis tradidere non tamquam omnino certum, sed rumore publico venditatum. Quin immo Cicero duos personatos homines induxit, Balbum Stoicum, qui hoc exemplo probare conatur deorum suorum praesentiam, deinde vero Cottam Academicum, haec ad aniles fabulas rejicientem (Cicer. lib. II de Natur. Deor. pag. 214, lin. 28; et lib. III, pag. 241, lin. 30) .
 
 
-[0606B] {#pl.3.0606b}
+[606B] {#pl.3.606b}
 Aliud Caecilius urget miraculum: « Testis ludorum, » inquit, « offensi Jovis, de somnio plebeii hominis iteratio. » Si cui vero haec quo breviora, eo obscuriora videantur, explicata inveniet hisce Ciceronis verbis: « Cum bello latino ludi votivi maximi primum fierent, civitas repente ad arma est excitata. Itaque ludis intermissis, instaurativi constituti sunt. Qui antequam fierent, cumque jam populus consedisset, servus per circum cum virgis caederetur, furcam ferens, ductus est. Exin cuidam rustico Romano dormienti visus est venire, qui diceret praesultorem sibi non placuisse ludis, idque ab eo jussum esse eum senatui nuntiare, illum autem non ausum; iterum esse idem jussum, et monitum, ne vim suam experiri vellet, ne tum quidem esse ausum; exin filium ejus esse mortuum; eamdem in somniis admonitionem fuisse tertiam: tum illum etiam debilem factum, rem ad amicos detulisse, quorum de sententia lecticula in curiam esse delatum, cumque senatui somnium enarravisset, pedibus suis domum revertisse. Itaque somnio comprobato a senatu, ludos illos iterum instauratos memoriae proditum est » (Cic. lib. I de Divin. pag. 264, lin. 49) .
 
 
-[0606C] {#pl.3.0606c}
+[606C] {#pl.3.606c}
 Rem adhuc paulo uberius describit Livius (Liv. lib. II, cap. 36) , et quem Orator, et Arnobius (Arnob. lib. VII, adv. Gent. pag. 244, et seqq.) rusticum dumtaxat vocant, ab illo, atque ab Augustino T. Latinius (August. lib. IV, de Civit. cap. 26, pag. 207) in quadam hujus editione Tib. Atinius, plebeius homo, qui a Dionysio Halicarnassaeo (Dionys. Halic. lib. VII Antiq. Rom. pag. 472) , et Plutarcho, Τῖτος Λατῖνος (Plutarch. in Vita Coriolan, tom. I, pag. 225) , satis dives. a Valerio autem Maximo (Valer. Max. lib. I, cap. 7, § 4) , nisi in ejus editis ac manuscriptis erratum sit, Ti. Atinius, et a Lactantio Tib. Attinius (Lactant. lib. II, cap. 7, pag. 176) , a Macrobio (Macrob. lib. I Saturnal. cap. 11) , qui id anno ab urbe condita 473 contigisse scribit, Annius appellatur.
 
 
-[0607A] {#pl.3.0607a}
+[607A] {#pl.3.607a}
 Verum citati a nobis Lactantius et Augustinus, quemadmodum Minucius, contendunt, haec daemonum dolis ac praestigiis esse tribuenda: « De ipsis, » inquit Minucius, « illa quae paulo ante dicta sunt, ut Jupiter ludos repeteret ex somnio, ut cum equis Castores viderentur, ut cingulum matronae navicula sequeretur. Haec omnia sciunt plerique pars vestrum ipsos daemones de se ipsis confiteri, quoties a nobis tormentis verborum, et orationis incendiis de corporibus exiguntur. » Quae quidem infra explicabimus clarius, et quam vera sint, demonstrabimus.
 Quid deinde Caecilius: « Et Deciorum, » inquit, « devotio rata. » His ille, nec pluribus verbis innuit Decios patrem et filium, quibus aliqui nepotem adjungunt, postquam se pro Romanis excercitibus devovissent, armatos irruisse medios in hostes, ac desperatam gloriosa morte victoriam fuisse consecutos. Atque haec varii scriptores, ac in primis Cicero, Valerius Maximus, Florus, Plinius, et Livius narraverunt.
 
 
-[0607B] {#pl.3.0607b}
+[607B] {#pl.3.607b}
 Verum Balbo Stoico haec apud Ciceronem objicienti, Cotta tamquam caeteris omnibus ethnicis, adversus Christianos postea pugnaturis, obviam ire voluisset, his respondit verbis: « Tu autem Deciorum devotionibus placatos esse deos censes. Quae fuit eorum tanta iniquitas ut placari populo Romano non possent, nisi viri tales occidissent? Consilium illud Imperatorum fuit, qui patriae consulerent, vitae non parcerent. Rebantur enim fore ut exercitus Imperatorem, equo incitato se in hostes immittentem persequerentur. Id quod evenit (Cicer. lib. II de Finib., pag. 61; lib. I Tuscul, pag. 130; lib. III, pag. 146; de Senect., pag. 416; Parad. 2, pag. 434. Valer. Max. lib. V, cap. 6, § 5 et 6. Florus lib II, cap. 14 et 17. Plin. lib. XXII, Hist. natur., pag. 180; cap. 2, pag. 557. Liv. Decad. I, lib. XVIII, pag. 121. Cic. lib. II de Natur. Deor., pag. 215; et lib. III, pag. 242) . » Tantum igitur abest, ut in hac victoria quidpiam miraculi, aut deorum praesentium auxilii fuisse putaverit; quin potius maximam illorum, si id fecissent, iniquitatem haud immerito coarguat. Docet itaque hanc Deciorum devotionem nihil aliud fuisse nisi Imperatorum στρατήγημα, consuetasque artes et dolos, quibus hostes fuderunt, ac de iis reportarunt victoriam. Cui quidem Cottae, seu malis, Ciceronis sententiae Zonaras subscripsisse visus est (Zonar. lib. VII Annal. §. 26, pag. 363) .
 
 
-[0607D] {#pl.3.0607d}
+[607D] {#pl.3.607d}
 Postremo addit Caecilius: « Testis et Curtius, qui equitis sui vel mole, vel honore hiatum profundae voraginis coaequavit. » Quidam putant ibi duplex esse librarii mendum, ac pro « equitis . . . . . honore, » scribendum « equi . . . . . . . onere. » Sed nequicquam. Etenim scribit Livius Curtium « equo quam maxime poterat ornato insedisse. » Observat autem Servius « equitem, » aliquando apud Virgilium idem atque equum significare (Liv. Decad. I, lib. VII, pag. 106. Virgil. lib. III Georg. v. 116) .
 Apud eumdem porro Livium legimus, cum repentinus medio in urbis foro hiatus terrae expleri a nemine potuisset, M. Curtium, bellicosum juvenem, sese diis devovisse, atque armatum, equo conscenso, eam in specum se dedisse praecipitem, ac continuo, ut loquitur Valerius Maximus (Valer. Max., lib. V, cap. 6, §. 2) , terram injectis honoris gratia frugibus, pristinum recuperasse habitum. Quod Livio quemadmodum Caecilio non mediocre prodigium videbatur. Sed Varro (Varr., lib. IV de Ling. lat., pag. 36 et seqq.) triplicem ea de re historiam a Procilio, Pisone, et Aelio Stilone, diversa narrantibus, proditam perhibet. Quid vero, quod Zonaras (Zonar., lib. VII Annal., §. 25, pag. 360) iis se minime refragaturum esse profitetur, qui haec a fide veri aliena existimabunt. Orosius vero quoscumque sive deos, sive homines corripit, qui terrae hiatum, nisi vivus homo sorbeatur, compleri non posse opinati sunt (Oros., lib. III Hist., cap. 5) . Denique ne Hieronymum omnino praetereamus, observare juvat eum aperte docuisse his Curtii, Deciorum, aliorumque similium factis, quamvis vera esse probentur, fidem Christianorum non modo non minui, sed iis fieri certiorem: « Si historiis, » inquit, « gentilium credimus, quod Codrus, et Curtius, et Decii mures pestilentias urbium, et fames, et bella suis mortibus represserint, quanto magis hoc Dei filio possibile credendum est, quod cruore suo non urbem unam, sed totum purgaret orbem » (Hieronym. in cap. I Epist. ad Ephes. V. 7) . Plura de his insolitis effectibus, quae miracula ethnicis videbantur, disputat Augustinus, quem facile adire poteris (August. lib. X de Civ., pag. 252; et lib. XXI, cap. 6 et seqq., pag. 624 et seqq) .
 
 
-[0608C] {#pl.3.0608c}
+[608C] {#pl.3.608c}
 Caeterum ea omnia Christianis objecta a Caecilio aliisve gentilibus exempla, sive argumenta, jam Minucius invictissimis illis rationibus funditus subverterat, quibus unum tantummodo Deum, nec plures esse demonstravit. Verum hac responsione non contentus, palam cuilibet facit ea omnia, ut paulo ante diximus, ac sequenti capite ostendemus, facta fuisse daemonum fraudulentis artibus et praestigiis.
 
 ### ARTICULUS II. Deorum praesentiam a Caecilio non probari oraculis, vatumque responsis, quibus Minucius opponit Amphiarai, Tiresiae, Apollinis Pythii exempla, atque oraculorum Amphibologiam, et defectum.
 ARTICULUS II. Deorum praesentiam a Caecilio non probari oraculis, vatumque responsis, quibus Minucius opponit Amphiarai, Tiresiae, Apollinis Pythii exempla, atque oraculorum Amphibologiam, et defectum.
 
 
-[0608D] {#pl.3.0608d}
+[608D] {#pl.3.608d}
 Tametsi ad probandam deorum praesentiam non infimi momenti sint oracula, quibus res futurae modo aliquo rerum creatarum vim superante praenuntiantur; Caecilius nihilominus: « Praedicta, » inquit, « de oraculis fata transilio. » Rationem autem continenter reddit, cur tanti ponderis argumentum praetermittat. « Ne vobis, » ait ille, « antiquitas nimium fabulosa videatur: et recte quidem. Nam quanto validius ex veris sacrisque Prophetarum nostrorum oraculis, quae effectum suum sortita sunt, ad asserendam christianae religionis veritatem argumentum, ut alibi videbimus, eruitur, tanto levius et debilius est, si oracula fabulosa, dubia, et amphibologiae plena sint. At talia fuisse ethnicorum oracula sic eventus probavit, ut id Caecilius non potuerit inficiari.
 
 
-[0609A] {#pl.3.0609a}
+[609A] {#pl.3.609a}
 Ad aliud itaque confugit propugnaculum, unde contra Christianorum impetus deos suos, eorumque superstitiosos cultus felicius se defensurum arbitratur. Urget ergo responsa, quae vates in templis reddere solebant. Contendit enim illos in iisdem suis templis, ubi deos habitare opinabantur, divino eorum afflatu ac numine plenos futura praedixisse, ac dedisse cautelam periculis, morbis medelam, spem afflictis, et aliis solatium aut levamen. Verum quomodo dii illi haec praestare potuissent, quos Minucius plane fictitios, nullosque esse perquam evidentissime demonstraverat?
 Ne tamen petitam ex vaticiniis, illorum uti putabant ethnici, afflatu editis, argumentationem, quamvis jam eversam, declinari Caecilius causaretur, plura idcirco atque celebriora vatum responsa singillatim confutat, ac Christianis perperam objici ostendit: « Quae vero, et quanta de oraculis prosequar? Post mortem Amphiaraus ventura respondit, qui proditum iri se ob monile ab uxore nescivit. » Eriphylae nomen huic fuit Amphiarai uxori, de qua Cicero: « Eriphylam accepimus in fabulis ea cupiditate, ut cum vidisset monile, ut opinor, ex auro et gemmis, » a Polynice oblatum, « pulchritudine ejus incensa, salutem viri proderet » (Cicer. lib. IX, in Verrem., pag. 167, lin. 3) . Sed de Amphiarao jam disputavimus (Tom. I Apparat. lib. III, dissert. 2, cap. 20, art. 2, pag. 1117) . Citatis porro ibi scriptoribus adjungemus Hieronymum, qui Ciceronis, Minuciique nostri sententiam sic comprobat: « Eriphyle dicitur prodidisse Amphiaraum, et saluti viri monile aureum praetulisse » (Hieronym., lib. I adv. Jovinian. circ. fin.) . Vide adhuc, si lubeat, in Odyss. Homeri lib. XI, v. 325 scholia; et in Virgilii lib. VI Aeneid. V. 44 Servii annotationes.
 
 
-[0609C] {#pl.3.0609c}
+[609C] {#pl.3.609c}
 Deinde vero « Tiresias, » ait auctor noster, « caecus futura videbat, qui praesentia non videbat. » Prius autem Cicero, ex quo sua ille videtur delibasse, diserte affirmat: « Augurem Tiresiam, quem sapientem fingunt poetae, numquam inducunt deplorantem caecitatem suam » (Cic. lib. V Tuscul., pag. 194, lin. 17) . Poetarum autem nomine si graecos comprehendit, Homerum eorum principem haud dubie designat, qui Tiresiae caecitatem Odyss. X, V. 492 cecinit. Hujus in commentario duae illius caecitatis causae proferuntur. Tertiam Ovidius suppeditat, quia cum sententiam de mulieris virique voluptate contra Junonis opinionem tulisset, ab ea excaecatus dicitur (Ovid. lib. III Metamorp., § 4, pag. 106 et seqq.) . Quartam alii, quod lavantem Minervam vidisset. De illo alibi disseruimus (Tom. I Apparat. lib. III, dissert. 2, cap. 20, art. 4, p. 1186) . At hinc certe intelliges quo jure Minucius noster illum irrideat, qui gloria batur futura praevidere, qui praesentia non videbat.
 
 
-[0609D] {#pl.3.0609d}
+[609D] {#pl.3.609d}
 Magis serium, nec minus verum illud est, quod continenter adjecit: De Pyrrho « Ennius Apollinis Pythii responsa confinxit, cum jam Apollo versus facere desiisset. » Quae procul dubio desumpta sunt ex his Ciceronis verbis: « Herodotum an veraciorem ducam Ennio? Num minus ille potuit de Craeso, quam de Pyrrho fingere Ennius? Quis enim est, qui credat Apollinis ex oraculo hoc esse responsum: Àio te, Aeacida, Romanos vincere posse. Primum latine numquam Apollo locutus est. Deinde ista sors inaudita Graecis est. Praeterea Pyrrhi temporibus jam Apollo versus facere desierat. Postremo, quamquam semper fuit, ut apud Ennium est, stolidum Aeacidarum genus . . . . . tamen hanc amphibologiam versus intelligere potuisset, vincere te Romanos, nihilo magis in se, quam in Romanos valere . . . . Sed quod caput est, cur isto modo jam oracula Delphis non eduntur, non modo nostra aetate, sed jam diu; jam ut nihil possit esse contemptius » (Cicer. lib. II de Divin., pag. 296, lin. 21) .
 
 
-[0610B] {#pl.3.0610b}
+[610B] {#pl.3.610b}
 Intelligis sane quantum deducta ex ethnicorum oraculis in illorum religionis gratiam argumentatio ab ipsomet Cicerone infirmetur. Et certe praeter rationes ab eo allatas, solus ille oraculorum ante et multo magis post Oratoris aetatem defectus, atque eorum amphibologia, manifeste demonstrat nihil ex illis in ethnicorum religionis gratiam posse confici. Recte igitur inde contra Caecilium aliosque ethnicos non solum Minucius, sed alii etiam antiquissimi nostri scriptores argumentati sunt, uti alibi patefecimus. Consule adhuc, si lubet, atque attente, si vacat, lege quae Eusebius de oraculis, eorumque amphibologia ex ipsismet ethnicis scriptoribus retulit (Tom. I Apparat., pag. 770. Euseb. lib. V Praepar. Evang., cap. 18, 19 et pag. 208 et seqq. lib VI, cap. 1, pag. 256 et seqq.) .
 
 
-[0610C] {#pl.3.0610c}
+[610C] {#pl.3.610c}
 Unum his adjicere nobis liceat, ex eodem adhuc Cicerone decerpta fuisse, quae continuo dixit Minucius: Demosthenes quod sciret responsa simulata,φιλιππίζειν Pythiam querebatur. » Apud latinum enimvero Oratorem litteris mandatum legimus: « Demosthenes quidem, qui ab hinc annos prope CCC fuit, jam tum φιλιππίζειν Pythiam dicebat, id est, quasi cum Philippo facere. Hoc autem eo spectabat, ut eam a Philippo corruptam diceret (Cicer. lib. II de Divin., pag. 296, lin. 38) . Quid autem ad explicandam auctoris nostri mentem clarius, et ad refellendos Gentiles validius proferri potest?
 
 ### ARTICULUS III. Proponitur Caecilii argumentum, quo probare nititur ob auspicia et auguria a Sulpitio, Claudio, Junio, Flaminio et Crasso contempta, Romanorum exercitus, diis vindicantibus, atque adeo exsistentibus, caesos, ac profligatos.
 
 
-[0610D] {#pl.3.0610d}
+[610D] {#pl.3.610d}
 ARTICULUS III. Proponitur Caecilii argumentum, quo probare nititur ob auspicia et auguria a Sulpitio, Claudio, Junio, Flaminio et Crasso contempta, Romanorum exercitus, diis vindicantibus, atque adeo exsistentibus, caesos, ac profligatos.
 Instat adhuc Caecilius, et argumento ex auspiciis et auguriis deducto, deos reapse exsistere evidenter probari posse opinatus, illud variis exemplis firmare ac stabilire molitur: « Frequentius » etenim, quemadmodum ille loquitur, « quam volebamus, deorum praesentiam contempta auspicia contestata sunt. Sic Allia nomen infaustum. » Celeberrimam ibi notat Alliensem cladem, qua Romanus exercitus, cui Sulpitius tribunus militum praepositus fuerat, ad Alliam flumen, et lapidem undecimum, a Gallis, Brenno duce, caesus fususque, et Urbs ab iis capta est. Quamobrem diem illum, de quo tamen non una scriptorum omnium est sententia, inter infaustos, atros, nefastosque deinceps habuerunt. Et certe Cicero ad Atticum scripsit: « Majores nostri funestiorem diem esse voluerunt Alliensis pugnae, quam Urbis captae; quia hoc malum ex alio. » Plura qui desiderabit, adeat Livium Decade 1, lib. V, pag. 85 et seq.; et lib. VI, init. pag. 92. Cornelium Tacitum lib. XV Annal. pag. 193, et lib. II Hist., cap. 230. Gellium lib. V, cap. 17. Macrobium lib. I Saturnal. cap. 17. Plutarchum tom. II in Vita Camilli pag. 137 et tom. II Quaest. Rom. pag. 269.
 
 
-[0611B] {#pl.3.0611b}
+[611B] {#pl.3.611b}
 Alia deinde funesta spretorum auspiciorum, atque auguriorum exempla proponit urgetque Caecilius: « Claudii et Junii non praelium in Poenos, sed ferale naufragium est: et ut Thrasymenus Romanorum sanguine major esset, et decolor, sprevit auguria Flaminius. » Quae quidem omnia Cicero paulo explicatius ac dilucidius, ubi Balbum Stoicum eodem, ac Caecilius, modo pro diis suis disputantem introducit: « Nihil nos P. Claudii, bello Punico primo, temeritas movebit, qui etiam per jocum deos irridens, cum cavea liberati pulli non pascerentur, mergi eos in aquam jussit, ut biberent quoniam esse nollent. Qui risus, classe devicta, multas ipsi lacrymas, magnam populo Romano cladem attulit. Quid collega ejus Junius eodem bello? Nonne tempestate classem amisit, cum auspiciis non paruisset? Itaque P. Claudius a populo condemnatus est; Junius necem ipse sibi conscivit. C. Flaminium Caecilius, religione neglecta, cecidisse apud Thrasymenum scribit, cum magno reipublicae vulnere. Quorum exitio intelligi potest eorum imperiis Rempublicam amplificatam, qui religionibus paruissent » (Cicer. lib. II de Nat. deor. pag. 214, lin. 43) . Numquid vero auditis his Tullii verbis, quibus omnia a Caecilio dicta simul continentur, ei prorsus refragaberis, qui ad illa eumdem Caecilium respexisse suspicabitur? Quod si tamen persuasum habeas eum ad alia spectasse ejusdem Ciceronis loca, ubi rursus de tribus illis ducibus, sed brevius retulit, vel ubi seorsum de Junio et Claudio, et alibi de Flaminio eadem copiosus narravit, tibi non omnino repugnabimus (Idem, lib. II de Divinat., pag. 281 et 289, ac lib. I, pag. 268) . De illis autem agunt quoque Valerius Maximus, quemadmodum de Flaminio Livius, Plutarchus, Florus, atque in primis Ovidius, qui hanc in rem expresse cecinit: Sint tibi Flaminius Thrasymenaque littora testes, Per volucres aequos multa monere deos. (Ovid., I. VI Fast. p. 685.)
 
 
-[0611D] {#pl.3.0611d}
+[611D] {#pl.3.611d}
 Sed de hac historia adhuc in sequenti dissertatione, aliquid nobis dicendum.
 Postremo Caecilius: « Et ut Parthos signa repetamus, dirarum imprecationes Crassus et meruit et irrisit. » Quis horum verborum sensus sit, ut percipiatur, observandum est quod Suetonius in Vita Octavii Augusti tradidit: « Parthi, » inquit, « Armeniam vindicanti facile cesserunt, et signa militaria, quae M. Crasso, et M. Antonio ademerant, reposcenti reddiderunt » (Suet. in Vita Octavia. Aug. §. 21) . Ex his quippe verbis colligi potest hunc esse auctoris nostri sensum: Et ut a Parthis signa militaria Augustus reposceret, ea Crassus, spretis dirarum imprecationibus, amiserat. Inde Cicero paucioribus verbis idem memoriae mandaverat: « M. Crasso quid acciderit videmus, dirarum obnuntiatione neglecta » (Cic. lib. II de Divin., pag. 260, lin. 26) . Sed fusius totam hanc historiam descripserunt Plutarchus in Vita Crassi tom. I, pag. 552 et seqq. Dion Cassius lib. XXXIX Histor. Rom., pag. 121 et seqq. Florus lib. IV de Gestis Rom., cap. 11. Eutropius lib. VI Histor. Rom., ante finem. Velleius Paterculus lib. II Hist. ante medium, atque alii quibus adjungendus est Valerius Maximus, qui eam sicuti Caecilius his verbis absolvit: « Sic dii spreti excandescunt, sic humana consilia castigantur ubi se coelestibus praeferunt » (Val. Max. lib. I, c. § 11) .
 
 ### ARTICULUS IV. Quomodo Minucius superius Caecilii argumentum aliis Reguli, Mancini, Pauli, ac Julii Caesaris exemplis, funditus evertat, ubi de solistimo tripudio.
 
 
-[0612B] {#pl.3.0612b}
+[612B] {#pl.3.612b}
 ARTICULUS IV. Quomodo Minucius superius Caecilii argumentum aliis Reguli, Mancini, Pauli, ac Julii Caesaris exemplis, funditus evertat, ubi de solistimo tripudio.
 Superius Caecilii argumentum priusquam solvat Minucius, illud sic repetit: « Claudius et Flaminius, et Junius ideo exercitus perdiderunt, quod pullorum solistimum tripudium exspectandum non putaverunt. » Quid sit autem solistimum tripudium ex Cicerone, qui illud divinandi genus repudiat, discere quivis poterit. Sic autem Orator: « Attulit in cavea pullos is, qui ex eo ipso nominatur pullarius. Hae sunt igitur aves internuntiae Jovis, quae pascantur necne quid refert? Nihil ad auspicia. Sed quia cum pascuntur necesse est aliquid ex ore cadere, et terram pavire, terripavium primo, post terripudium dictum est; hoc quidem jam tripudium dicitur. Cum igitur offa jam cadit ex ore pulli, tum auspicanti tripudium solistimum nuntiavit » (Cicer. lib. II de Divin., pag. 289, lin. 33) . Frustra igitur quidam in auctoris nostri textu, solemnissimum pro solistimum, corrigi voluerunt. Nam hoc nomine proprie illud significabant, quod ex ore pulli in solidum cadebat. Neque ibi tantum, sed prius Cicero dixerat: « Nostri quidem magistratus auspiciis utuntur coactis; necesse enim est, offa objecta, cadere frustum ex pulli ore, cum pascitur. Quod autem scriptum habetis, aut tripudium fieri, si ex ea quid in solidum ceciderit, hoc quoque quod dixi coactum, tripudium solistimum dicitis » (Ibidem, pag. 260, lin. 13) . Sed de his plura Brissonius, quae te legisse proculdubio non poenitebit (Brisson. lib. I Formul., pag. 137) .
 
 
-[0612D] {#pl.3.0612d}
+[612D] {#pl.3.612d}
 Posthaec Minucius objecta a Caecilio exempla aliis plane oppositis, quae a Cypriano totidem pene verbis pro more descripta sunt, infirmat penitusque destruit (Cyprian. lib. de Idol. vanit., pag. 13) . Nam iis perspicue demonstrat sive servatis hujuscemodi auspiciis et auguriis, sive spretis ac neglectis, res non minus feliciter, aut infeliciter ducibus quibusdam cessisse. Recte ergo inde arguit ex iis non posse deorum praesentiam demonstrari. Ac primum quidem: « Quid, » inquit, « Regulus? Nonne auguria servavit, et captus est? » Jam vero ostendimus M. Attilium Regulum a Poenis, quos haud semel vicerat, captum, crudelissimaque morte interemptum fuisse. Atqui ab illo ante hanc pugnam auguria more solito observata, ex hisce colligi potest Valerii Maximi verbis, quibus palam profitetur se nescire utrum ille « in his, quae ad custodiam religionis pertinent, omnes non praecesserit » (Valer. Max., lib. I, cap. 1, § 14) . Quocirca Augustinus inde cum auctore nostro concludit Regulum exemplo suo docuisse: « Nihil deos ad istam temporalem felicitatem suis prodesse cultoribus; quandoquidem ille eorum deditus cultui, et victus, et captivus abductus: et qui noluit aliter, quam per eos juraverat, facere, novo ac prius inaudito, nimiumque horribili supplicii genere cruciatus, exstinctus est » (August. lib. I de Civit., cap. 15, pag. 15) .
 
 
-[0613B] {#pl.3.0613b}
+[613B] {#pl.3.613b}
 Secundum Minucius exemplum statuit in Mancino: « Qui religionem, » ut ille loquitur, « tenuit, et sub jugum missus est, et deditus. » At sane quo certius est Mancinum post infausta adversus Numantinos praelia, in eorum adductum fuisse servitutem, eo dictu difficilius, qua ratione religionem tenuisse dicatur. Ethnici siquidem scriptores haud obscure testificantur illum idcirco tantis calamitatibus afflictum, quia invitis ac reluctantibus auspiciis diisque suis, bellum susceperat. Audi, quaeso, Titum Livium: « C. Hostilio Mancino consule sacrificante, pulli ex cavea evolaverunt; conscendenti in navem, ut in Hispaniam proficisceretur, accidit audiri: Mane, mane, Mancine; quae auspicia tristia fuisse eventu probatum est » (Liv. epit., lib. LV) . Valerius autem Maximus haec paulo uberius, hisque verbis enarrat, « Consuli Mancino, in Hispaniam ituro, haec prodigia acciderunt. Cum Lavinii sacrificium facere vellet, pulli cavea emissi, in proximam sylvam fugerunt, summaque diligentia quaesiti, reperiri nequiverunt. Cumque ab Herculis portu, quo pedibus pervenerat, navem conscenderet, talis vox sine ullo auctore ad aures ejus pervenit: Mancine, mane. Qua territus cum itinere converso, Genuam petisset, et in scapham esset ingressus, anguis eximiae magnitudinis visus, e conspectu abiit. Ergo numerum prodigiorum numero calamitatum aequavit, infelici pugna, turpi foedere, deditione funesta » (Valer. Max., lib. I, cap. 6, § 7) . Praecipitem itaque, addit ille, Flaminii, de quo paulo ante disseruimus, vesanamque perseverantiam subsecutus est.
 
 
-[0613D] {#pl.3.0613d}
+[613D] {#pl.3.613d}
 Quomodo igitur religionem servavit, qui « adversum Numantinos, » sicut Aurelius Victor adhuc perhibet, « vetantibus avibus, et nescio qua voce revocante profectus . . . . in leges hostium foedus percussit, quo per senatum improbato, Numantinis deditus est? » (Aurel. Vict. de Viris illustr., cap. 59.) Etenim « senatus » teste etiam Paulo Orosio, « dissolvi foedus, et Mancinum dedi Numantinis praecepit, qui nudato corpore, manibus post tergum revinctis, ante portas Numantinorum expositus, ibique usque in noctem manens, a suis desertus, ab hostibus autem non susceptus, lacrymabile utrisque spectaculum praebuit » (Oros. lib. V Hist., cap. 4) . Nonne ergo tam miserabilis consulis exemplum magis facit pro Caecilio, qui eo conficere poterat Mancinum tantis caesum fuisse plagis, quia deorum auspicia et religionem spreverat?
 
 
-[0614A] {#pl.3.0614a}
+[614A] {#pl.3.614a}
 Verum Orosius ibidem nos admonet hunc ex illis unum esse, a quibus « quantum in ipsis fuit, prodigia ex more curata sunt » (Ibid.) , et tamen ab aruspicibus fallaciarum structoribus deceptus est. Quamobrem Augustinus ridet haec ipsa auguria, petitque an alii pulli contra Numantiam processerant (Augustin. lib. III de Civit., cap. 21, pag. 80) . Perpende ergo an Mancinus eo sensu religionem tenuisse dicatur, quia more solito sacrificaverat, ac fallentibus auguribus, auspicia sibi propitia esse crediderit.
 
 
-[0614B] {#pl.3.0614b}
+[614B] {#pl.3.614b}
 Certius itaque est propositum deinde a Minucio exemplum Pauli, qui sicut ille ait, « pullos edaces habuit, » atque ideo felicem exitum praesagientes, « tamen cum majore reipublicae parte prostratus est. » De Cannensi pugna loquitur, quam omnes Romanae historiae, aliique scriptores et Paulo, et Romanis funestissimam fuisse fatentur, ac Livius Alliensi nobilitate parem esse asseverat (Liv. lib. XXII, §. 50) . Rei igitur certae neminique incognitae plures dari testes nihil necesse est. Sed audiendus Cotta, qui apud Ciceronem inde arguit nullam esse deorum providentiam: Si enim « hominum, generi, » inquit, consulebant, « cur Paulum Cannae sustulerunt? cur Poenorum crudelitati Reguli, de quo mox loquebamur, corpus est praebitum? » (Cic. lib III de Nat. Deor., pag. 252, lin. 7 et seqq.) Quin etiam ipsemet Cicero hinc concludit nulla esse deorum auspicia, quibus Paulus paruit, nec minus cecidit in Cannensi pugna cum exercitu (Idem, lib. II de divinat., pag. 289, lin. 24) .
 
 
-[0614C] {#pl.3.0614c}
+[614C] {#pl.3.614c}
 Eodem adhuc modo ea ibidem confirmat, quae ultimo loco de Julio Caesare auctor memorat, eum renitentibus spretisque auguriis et auspiciis, ante brumam in Africam feliciter navigasse ac vicisse. Hanc enimvero in rem haec ipsissima sunt illius Oratoris verba: « Quid ipse Caesar? Cum a summo haruspice moneretur, ne in Africam ante brumam transmitteret, nonne transmisit? Quod ni fecisset, unum in locum omnes adversariorum copiae convenissent » (Cicer. ibid., pag. 286, lin. 15 et seqq.) . Tum ille continenter haec, quae ad auctoris nostri propositum maxime faciunt, adjecit: « Quid ego haruspicum responsae commemorem (possem equidem innumerabilia) quae aut nullos habuerunt exitus aut contrarios? » Totus porro hic et alius describendus esset Ciceronis liber, si omnia referre vellemus, quibus hujusmodi auspiciorum, aliarumque divinationum vanitatem demonstrat. Sed quia id longius foret, ad hunc librum, eamdemque ob causam ad Eusebium, et Augustinum, adversus illa similiter disputantes, mittendum te esse satius duximus (Euseb. lib. II Praepar. Evang., cap. 4 et seqq., cap. 13 et seqq.; Augustin. lib. IV de Civit., cap 29, pag. 109 et seqq. et lib. de Div., tom. VI, pag. 505 et seqq.) . Ex iis autem, atque ex hactenus disputatis, cito facileque perspicies quam infirma sit Caecilii et aliorum gentilium ad probandam deorum suorum praesentiam deducta ex auguriis et auspiciis argumentatio.
 
 ### CAPUT XX. EXPENDITUR GENERALIS MINUCII RESPONSIO, QUA MIRACULA, ORACULA, AUSPICIA, AUGURIA, SOMNIA, ET ALIA EXTRAORDINARIA APUD ETHNICOS FACTA, NON EX DEORUM SUORUM POTESTATE, SED DAEMONUM FRAUDIBUS AC PRAESTIGIIS PROFECTA ESSE DEMONSTRAT.
 
 
-[0615A] {#pl.3.0615a}
+[615A] {#pl.3.615a}
 CAPUT XX. EXPENDITUR GENERALIS MINUCII RESPONSIO, QUA MIRACULA, ORACULA, AUSPICIA, AUGURIA, SOMNIA, ET ALIA EXTRAORDINARIA APUD ETHNICOS FACTA, NON EX DEORUM SUORUM POTESTATE, SED DAEMONUM FRAUDIBUS AC PRAESTIGIIS PROFECTA ESSE DEMONSTRAT.
 
 ### ARTICULUS PRIMUS. Qualem Minucius putaverit esse daemonum naturam, et quam recte dixit illos poetis, philosophis, ac in primis Platoni et Socrati, atque etiam Magis ac praecipue Holstani fuisse cognitos.
 
 
-[0615B] {#pl.3.0615b}
+[615B] {#pl.3.615b}
 ARTICULUS PRIMUS. Qualem Minucius putaverit esse daemonum naturam, et quam recte dixit illos poetis, philosophis, ac in primis Platoni et Socrati, atque etiam Magis ac praecipue Holstani fuisse cognitos.
 Quas Minucius singillatim everterat Caecilii caeterorumque gentilium argumentationes, has ipsas sive ex auspiciis et auguriis, sive ex oraculis et praedictionibus, sive ex somniis et aliis quibuscumque extraordinariis effectis, prodigiis, atque veris, uti putabant, miraculis desumptas, generali responsione dissolvit ac penitus conficit. Omissis autem bene multis, quae etiamsi prorsus insolita videbantur, solo tamen casu facta fuerant, in ipsummet invadit erroris, totiusque pravitatis caput, vel ut ipse loquitur, ad illius fontem, unde omnis caligo manavit, aperiendum aggreditur. Docet itaque omnium, quae extra consuetum rerum ordinem apud ethnicos facta perhibebantur, non ipsorum deos, sed malos daemones esse revera auctores. Quidquid autem ibi ille refert, id Cyprianus (Cyprian. de Idolor. vanit., pag. 13 et seqq.) suo, ut saepe vidimus, more in suum « de Idolorum vanitate » librum transtulit. Lactantius (Lactan. lib. II, cap. 14 et seqq., pag. 216 et seqq.) quoque idem argumentum fusius prosecutus, plura etiam ex auctore nostro mutuatus est; quemadmodum, ipse Minucius ex Tertulliano (Tertull. Apologet., cap. 22 et seqq.) sua desumpsisse haud immerito videtur. Nec desunt etiam alii illo adhuc antiquiores Ecclesiae Patres, qui his similia scriptis tradidere, quos infra suo loco citabimus.
 
 
-[0615D] {#pl.3.0615d}
+[615D] {#pl.3.615d}
 Quae autem ab ipso dicenda erant, ut ab omnibus facilius intelligi possent, prius explicandum esse duxit quinam, cujusve naturae sint daemones, ac de illis sic statuit: « Spiritus sunt, » inquit, « insinceri, vagi, a coelesti vigore terrenis labibus et cupiditatibus degravati. Isti igitur spiritus simplicitatem substantiae suae, onusti et immersi vitiis, perdiderunt. » Nonne autem his verbis bonorum angelorum, malorumque sive daemonum naturam distinguit? Nonne satis aperte declarare videtur prioribus, qui in ea, qua creati fuerant, sanctitate et gratia perseverarunt, simplicem omnino fuisse, spiritualem, et ab omni prorsus re corporea secretam substantiam? Quae enim alia a mali, qui ejusdem cum illis naturae erant, nisi simplicitas sanctitatis amissa dici potest? Nam eos post peccatum vocat adhuc « spiritus, » sed terrenis labibus et cupiditatibus degravatos. Non plura ibi ille tradidit de illorum natura, de qua nos in priori Apparatus tomo, et in sequentibus dissertationibus (Tom. I Apparat., pag. 491-535 et seqq. 988 et seqq.) . Nec magis enucleate edisseruit, quae sint illae terrenae labes, quibus pristinam substantiae simplicitatem amiserunt. Nulli tamen mirum id esse debet, quandoquidem ad refellenda vana Ethnicorum argumenta sibi satis esse putavit indicare quantae subtilitatis, agilitatis ac tenuitatis sit daemonum natura, idque non modo philosophorum ac poetarum, verum etiam Magorum, quibus refragari non poterant, confirmare testimonio.
 
 
-[0616B] {#pl.3.0616b}
+[616B] {#pl.3.616b}
 Plato autem, ait ille, « in Symposio naturam daemonum exprimere connititur. Vult enim esse substantiam inter mortalem immortalemque, id est, inter corpus et spiritum mediam, terreni ponderis, et coelestis levitatis admixtione concretam. » Et re quidem vera haec sunt illius in citato Symposio verba: « Vides te eo devenisse, ut Amorem deum esse minime existimes? Quid ergo, inquam? Num mortalis est Amor? Nequaquam. Ecquidnam igitur? Sicuti in superioribus diximus, aliquid intermedium inter mortale et immortale. Quid ergo, Diotime Magnus, ô Socrates, daemon: Πᾶν γὰρ τὸ δαιμόνων μεταξύ ἐστι θεοῦ τε, καὶ θνητοῦ: Omnis enim daemonum natura inter deum et mortalem intermedia (Plat. Sympos. tom. I, pag. 202) . » Ab Augustino autem discimus daemonia ab Apuleio Platonico definiri, « animalia animo passiva, mente rationalia, corpore aeria, tempore aeterna, » post suam nempe creationem, si ibi ille Platonis magistri sui opinionem sequitur. (August. lib. IX de Civit. cap. 8, pag. 224.)
 
 
-[0616C] {#pl.3.0616c}
+[616C] {#pl.3.616c}
 Non minus autem noti erant daemones Socrati, « qui ad nutum, » ait Minucius, « et arbitrium, assidentis sibi daemonis, vel declinabat negotia vel petebat, » aut sicut postea dixit Cyprianus, « instrui se et regi ad daemonis arbitrium praedicabat » (Cyprian. de Idol. Vanit. pag. 13 et 14) . Augustinus vero rursus narrat quid de illo Apuleius Platonicus scripserit (August. lib. VII de Civit. cap. 14, pag. 202) . At de hoc bello tanti philosophi comite ac custode, vel sicut ait Tertullianus, paedagogo, alibi disseruimus. Alios porro philosophos auctor noster non citat, haud dubie quia nemini ethnico ignota erat illorum de daemonibus opinio, nec ulla erat magna fusiusque explicanda contentio (Tom. I Apparat. pag. 1113 et 1115) .
 
 
-[0616D] {#pl.3.0616d}
+[616D] {#pl.3.616d}
 Idem sane dicendum de poetis, quos his tantum duobus verbis, « Poetae sciunt, » nec ullius nomine designato, testes adhibet. Sed de poetarum, atque etiam philosophorum de natura daemonum opinionibus, in superiori Apparatus tomo actum est, et in sequentibus adhuc agetur (Ibid. pag. 991 et seq. dissertat. in Lactant. cap. 20, art. 4; et in Tertullian. cap. 10, art. 3) .
 
 
-[0617A] {#pl.3.0617a}
+[617A] {#pl.3.617a}
 Denique Magis, uti Minucius noster, atque Tertullianus, et Lactantius aiunt, cogniti sunt daemones. Ecquis vero eos melius cognoscere poterat, quam Magi, qui sicuti citati a nobis scriptores testificantur, eorumdem daemonum impiis artibus ac praestigiis ea faciunt, quibus illudunt incautis hominibus, ac miracula se edere persuadent? Quin immo si Clementi Alexandrino credimus, Magi illi palam jactitabant ministros famulosque se habere daemones, quos carminibus suis fecerant necessitate adactos. Vide, si lubet, quae in hunc Clementis Alexandrini locum annotavimus, et citatum ibi a nobis Eusebium, qui ex variis scriptoribus plurima de daemonibus congessit. De Lactantio autem et Tertulliano nos suo loco disputabimus (Tertul. Apolog. cap. 22; Lactant. lib. II. Institut. cap. 14, pag. 216; Clemens Alexandr. Admonit. ad gent. pag. 39; Tom. 1. Apparat. pag. 1239) .
 
 
-[0617B] {#pl.3.0617b}
+[617B] {#pl.3.617b}
 Daemones porro Magis cognitos fuisse probat Minucius noster, Ostanis, seu Hostanis illorum principis auctoritate. Haec autem sunt ejus verba: « Eorum, videlicet daemonum, Magorum eloquio et negotio primus Hostanes ( ms. reg. Sostanes) et verum Deum merita majestate prosequitur; et Angelos, id est, ministros et nuntios Dei, sed veri, ejusque venerationi novit assistere, ut et nutu ipso, et vultu domini territi contremiscant. Idem etiam daemones prodidit terrenos, vagos, humanitatis inimicos. » Is ergo Hostanes dicitur Magorum primus « eloquio, » id est, doctrina, sive magiam docendi peritia; « et negotio, » hoc est, opere et artibus. At Plinius scripsit hunc Ostanem seu Hostanem, dum in Persarum bello Xerxem comitaretur, artis magicae semina sparsisse quocumque commeabat, sed a quibusdam Zoroastrem, ab aliis Proconnesium illo paulo antiquiores censeri (Plin. lib. XXX Natur. Hist. cap. I, pag. 726.) Eusebius vero nobis exhibet citata a Porphyrio Apollinis carmina, quibus Ostanes appellatur: Μάγων ὄχ ἄριστος, « Magorum maximus. » Prius vero ipse Eusebius dixerat scriptum ab Ostane Octateuchum volumen, in quo de Deo, uti annotat Minucius, ac de ipsis haud dubie daemonibus disputaverat, ac cujus de rerum natura doctrinam reliqui omnes secuti sunt (Euseb. lib. V, Praepar. Evang. cap. 14, pag. 202. Idem lib. I, cap. ultim. pag. 42) . Et certe Augustinus haec de eodem Hostane citat Cypriani verba: « Quorum (Magorum) praecipuus Hostanes, et formam veri Dei negat conspici posse, et Angelos veros sedi ejus dicit assistere. » Sed haec Cyprianus ex Minucio nostro, uti assolet, proculdubio mutuatus fuerat. Ejusdem porro Hostanis mentionem faciunt Laertius, Apuleius et alii, nosque alibi de illo audivimus Tatianum disserentem (August. lib. VII de Baptis. cap. 44, pag. 185, tom. IX; Cypr., lib. de Idol. Van. pag. 14; Laert. Proc. § I, Apulei; Apolog. pag. 100, tom. I. Apparat, pag. 550 .
 
 
-[0618A] {#pl.3.0618a}
+[618A] {#pl.3.618a}
 Exposuimus hactenus quid Minucius noster de natura daemonum, non tam ex sua, uti videtur, quam gentilium philosophorum, poetarum, et Magorum opinionibus traditum fuisse docuerit. Quomodo autem ex iis ille ostendat, non fictorum ab Ethnicis deorum opera, sed eorumdem daemonum praestigiis ea facta esse, quae extra naturae ordinem contigisse ferebantur, jam examinandum est.
 
 ### ARTICULUS II. Exponuntur Minucii argumenta, quibus demonstrat, cur et quomodo daemonum artibus ac praestigiis ea omnia facta sint, quae supra consuetas naturae vires effecta videbantur; ubi plura de somniis, variis sortibus, ac vatum furore.
 ARTICULUS II. Exponuntur Minucii argumenta, quibus demonstrat, cur et quomodo daemonum artibus ac praestigiis ea omnia facta sint, quae supra consuetas naturae vires effecta videbantur; ubi plura de somniis, variis sortibus, ac vatum furore.
 
 
-[0618B] {#pl.3.0618b}
+[618B] {#pl.3.618b}
 Vidimus in superiori articulo qua ratione Minucius dixerit daemones amisisse « substantiae suae simplicitatem » , vel sicut mitiori verbo interpres ejus Lactantius effatur, « substantiae coelestis dignitatem, » id est, praestantiam et excellentiam, quam suis nimirum peccatis foedaverunt (Lactant. lib. II. Institut. cap. 14, pag. 216) . Cum igitur merito damnati eorum poenas luunt, « ad solatium calamitatis suae » ut ait Auctor noster, et nos infra explicabimus, « non desinunt perditi » jam homines perdere, eosque a veri Dei cultu avocant, ac praecipitant in omne erroris scelerisque genus (Dissert. in Lactant., cap. 20, art. 6) . Eadem iisdem pene verbis dixit Cyprianus, et uterque sequitur Tertullianum, iisque Lactantius, ac Prudentius suffragantur. Omnibus autem illis praeiverat Tatianus, quem legere poteris, atque in primis Augustinum, qui haec fusius prosequitur (Cyprian. lib. de Idol. Vanit. pag. 13; Tertull. Apolog. cap. 22; Lactan. lib. II Institut. cap. 14, pag. 218; Prudent. hymn. in S. Vincent. strop. 20 et 21; Tatian. Orat. contr. Graec. pag. 155; August. lib. II. de Civit. cap. 23, et seqq., pag. 53, et seqq.) .
 
 
-[0618C] {#pl.3.0618c}
+[618C] {#pl.3.618c}
 Quamvis autem daemones amiserint substantiae suae simplicitatem et dignitatem, remanserunt tamen « spiritus insinceri, » ut loquitur Minucius, « et vagi, » quae Cypriani quoque verba sunt, sed « tenues, » aut sicut ait Lactantius, « spiritus tenues et incomprehensibiles. » Sua autem tenuitate, subtilitate, atque agilitate « vitam turbant, » pergit Minucius noster, ac post eum Cyprianus, « somnos inquietant, irrepentes etiam corporibus occulte, morbos fingunt, terrent mentes, membra distorquent, ut ad sui cultum cogant, » et ab hominibus tamquam veri dii colantur et adorentur, atque sanasse eos videantur, quorum valetudinem vitiaverant. Eadem verbis paulo diversis Lactantius tradidit. Sed hi omnes praecursorem magistrumque habuerunt Tertullianum, qui illis facem his verbis praetulerat: « Suppetit illis, » daemonibus, « ad utramque substantiam hominis, » hoc est, corpus et animum, « adeundam subtilitas, et tenuitas sua. Multum spiritualibus viribus licet; ut invisibiles et insensibiles in effectu, potius quam in actu suo appareant » (Cypr. lib. de Idolor. vanit. pag. 13 et 14; Lactant. lib. II. Institut. cap. 14, pag. 218; Tertullian. Apologet. cap. 22, pag. 23) . Ea igitur invisibili naturae et virium subtilitate miracula edere videbantur, quae minime miracula sunt.
 
 
-[0619A] {#pl.3.0619a}
+[619A] {#pl.3.619a}
 Incauti enimvero ac creduli Gentiles « prodesse eos putant, ait Lactantius, cum nocere desinunt, qui nihil aliud possunt quam nocere. (Lactant., loc. cit. p. 219.) Nam uti mox diximus, atque Tertullianus, antea vero Tatianus, et postea Eusebius asseruerant, laedunt homines, morbis affligunt, ac cum desinunt laedere, ab aegris avolantes, remotisque maleficiis, curasse creduntur. Similibus quoque machinis, ac dolis alia prodigia et miracula facere credebantur, de quibus supra disseruimus (Tertullian. loc. cit.; Tatian. Orat. contr. Graec. pag. 157; Euseb. lib. V Praepar. evang., cap. 2, pag. 181; Supr. cap. 19, art. 1 et seqq.) .
 
 
-[0619B] {#pl.3.0619b}
+[619B] {#pl.3.619b}
 Praeterea « Magi, ait Minucius, quidquid miraculi ludunt, per daemones faciunt; illis aspirantibus et infundentibus, praestigias edunt, vel quae non sunt videri, vel quae sunt non videri. » Nonne autem ad hunc illius locum tum respiciebat Lactantius, cum scripsit: « Magorum ars omnis ac potentia horum, daemonum, aspirationibus constat, a quibus invocati, visus hominum praestigiis obcaecantibus fallunt, ut non videant ea quae sunt, et videre se putent illa, quae non sunt? (Lactant. lib. II, cap. 14, pag. 218) . At utrumque his verbis anteverterat Tertullianus: « Magi multa circulationis praestigiis ludunt . . . . habentes semel invitatorum angelorum et daemonum assistentem sibi potestatem. » (Tertull. Apolog. cap. 23, pag. 24) . Jam vero Clementem Alexandrinum audivimus dicentem, Magos gloriari impietatis suae ministros habere daemonas, quos advocabant suis carminibus, sibique praesto esse compellebant, atque, ut ait adhuc Lactantius, suis ipsis ciebant nominibus, quibus scilicet in sacris Scripturis appellantur. Alios vero praeter Christianos testes si desideras, adi Eusebium, ac plures tibi ille suppeditabit, ex quibus ostendit non alios, quam daemones maleficae artis ab initio fuisse magistros. (Lactant. lib. cit. cap. 16, pag. 223; Euseb. lib. V, Praepar. evang., cap. 8, pag. 193 et seqq.; Ibid. cap. 10, pag. 199) .
 
 
-[0619D] {#pl.3.0619d}
+[619D] {#pl.3.619d}
 Satis jam ex his patet quam vana falsaque eloquentiae pompa Caecilius Christianis objecerit: « Per quietem deos videmus, audimus, agnoscimus quos impie per diem negamus, nolumus, pejeramus. » Quamobrem Octavius Minucii et caeterorum Christianorum nomine, ac postea Cyprianus simpliciter respondent, non deos, sed daemonas esse, qui « somnos inquietant, » vel sicuti Lactantius loquitur, « somniis animos terrent, » et antea Tertullianus, « somnia immittunt » (Cyprian. de Idolor. Vanit. pag. 13: Lactant. lib. II. Instit. cap. 14, pag. 219; Tertull. Apolog. cap. 23, pag. 24) . Quin etiam ipse Cicero ferre non potuit gentiles suos, somnia divinitus inspirata esse garrientes. Nam « multa sunt, inquit, ex historiis prolata somnia, matris Phalaridis, Cyri superioris, matris Dionysii, Poeni Amilcaris, Annibalis, P. Decii . . . . Sed haec externa, ob eamque causam ignota nobis sunt, nonnulla etiam ficta fortasse. » Post longam vero de quibuslibet somniis disputationem, concludit nullum deum esse illorum effectorem, ac ductam ex iis divinationem cum caeteris prorsus explodendam esse pronuntiat. (Cic. lib. II, de Divinat., pag. 299, lin. 25; Ibid. pag. 301, lin. 10 et seqq.) Nihil igitur Caecilii ratione futilius, qua ex Ethnicorum somniis praesentiam deorum suorum probari posse ipse aliique gentiles somniaverant. Si quid enim in illis, de quibus disputant, extraordinarii fuerit, hoc Minucius, atque alii antiquissimi Ecclesiae patres, daemonum fraudibus ac fallaciis tribuendum esse haud dubitanter asseverant.
 
 
-[0620B] {#pl.3.0620b}
+[620B] {#pl.3.620b}
 At iisdem dolis praestigiisque « sortes, » ait Minucius ac similiter Cyprianus, « regunt » (Cyprian. lib. de Idol. Vanit. pag. 13) . Sed quae sunt istae sortes, si a nobis aliquis requirat, huic respondebimus ipsismet Ciceronis verbis, quibus sortes « idem propemodum esse docet, quod micare, quod talos jacere, quod tesseras. Quibus temeritas et casus, non ratio nec consilium valet. Tota res est inventa fallaciis, aut ad quaestum, aut ad superstitiones, aut ad errorem. » (Cicer. lib. cit. pag. 291, lin. 17.) Quae igitur major amentia, quam effutire has sortes ab aliquo regi deo, qui si deus verus est, aut mentiri, aut fallere numquam potuit?
 
 
-[0620C] {#pl.3.0620c}
+[620C] {#pl.3.620c}
 Eumdem vero Ciceronem ne sibi ipsi, quaeso, opponas, qui prius dixerat sortem non contemnendam, « si et auctoritatem habet vetustatis, et eae sunt sortes, quas e terra editas accepimus, quae tamen ductae, ut in rem apte cadant, fieri posse credo divinitus. » (Ibid. lib. I, pag. 291, lin. 21.) Priore siquidem de Divinatione in libro fratrem suum haec proferentem inducit. At illum in posteriore confutat, contenditque nullam sortibus habendam fidem. Si quas vero divinitus ductas esse credidit, in hoc erroris arguitur cum suis gentilibus, qui falsis diis ea adscripsere, quae daemonum, uti dictum est, fallaciis facta erant. De his porro aliisque sortibus Danielem Classenium, et Caesarem Bulengerum consulere poteris (Classen. lib. I, Theolog. gent., cap. 5; Buleng. lib. de Sortibus, etc.) .
 
 
-[0620D] {#pl.3.0620d}
+[620D] {#pl.3.620d}
 Aliae autem sunt sortes, « quae, » sicut idem Cicero observat, « vaticinatione funduntur, quae oracula verius dicimus (Cicer. loc. cit., pag. 291, lin. 12) . » Eae autem in primis esse videntur, quas daemones, quemadmodum Minucius palam asseverat, ac Cyprianus totidem verbis repetit, vatibus inspirant, qui quidem dum navant auspiciis faciendis operam, « nonnumquam extorum fibras animant, avium volatus gubernant. » ac tandem eorumdem vatum ministerio « oracula efficiunt falsis pluribus involuta » (Cyprian. de Idolor. Van., pag. 14) . Plato autem docet a daemonibus, quorum media inter Deum et res mortales natura est, omnem divinationum artem proficisci. Nam, θεός, inquit, ἀνθρώπω οὐ μίγνυται, ἀλλὰ διὰ τούτου πᾶσά ἐστιν ἡ ὁμιλία, καὶ διάλεκτος θεοῖς πρὸς ἀνθρώπους, καὶ ἐγρηγορόσι, καὶ καθεύδουσι, καὶ ὁ μὲν περὶ τὰ τοιαῦτα σοφὸς, δαιμόνιος ἀνὴρ. « Deus cum homine non miscetur, sed per hanc daemonum naturam commercium omne atque colloquium inter deos hominesque conficitur, et vigilantibus et dormientibus nobis. Quicumque harum rerum peritus est, daemonius vocatur » (Plato Sympos., tom, III, pag. 201 et seqq.) . Nec ab hac opinione recedit Plutarchus, aliique scriptores citati ab Eusebio, qui tamen illos jure merito erroris eo convincit, quia bonis daemonibus illud ascribunt, quod a pravis tantum atque sceleratis efficitur (Euseb., lib. V, Praepar. Evang., cap. 4, pag. 184 et seqq.) . Recte igitur Tertullianus asseruit haec ab illis facta substantiae subtilitate, qua ubique momento adsunt, sciuntque ac renuntiant quid agatur, et « aemulantur divinitatem, dum furantur divinationem (Tertullian. Apologet., cap. 23, pag. 23 et seqq.) . Quam vero ipsimet Ethnici fidem auspiciis tribuerent, disces ex Cicerone, qui notat « leges Julias contra auspicia latas. » Et rursus alibi, « Consulibus sedentibus et inspectantibus, inquit, lata lex, ne auspicia valerent (Cicer. orat. XXX, pro arusp. Respon., pag. 437, lin. 27; et orat. XXXII, pro P. Sext., pag. 464, lin. 32) . »
 
 
-[0621B] {#pl.3.0621b}
+[621B] {#pl.3.621b}
 Vaticiniorum quoque vanitatem apertissime demonstrant ipsi vates « furentes, ait Minucius, quos in publicum videtis excurrere: vates et ipsi absque templo sic insaniunt, sic bacchantur, sic rotantur: par et in illis instigatio daemonis, sed argumentum dispar furoris. » At non placuerunt cuidam haec tria manuscripti regii codicis verba, « ipsi absque templo, » emendarique volebat, « ipsi in ipso templo. » Sed id probandum illi erat codicis alicujus auctoritate. Quid vero, quod Minucius de iis loquitur, qui in publicum excurrentes fata praenuntiabant? Denique vates illo furore acti, aut agi se simulantes, etiam extra templa vaticinabantur. Ubi enim Apuleius de iis, qui deam Syriam per oppida ac compita circumferebant: « Unus, inquit, ex illis bacchatur effusius, ac de imis praecordiis anhelitus crebros referens, velut numinis divino spiritu repletus, simulabat sauciam vecordiam, prorsus quasi deum praesentia soleant homines non sui fieri meliores, sed debiles effici et aegroti (Apulei., lib. VIII Metam., pag. 141) . » Cur autem ille extra templum divino numinis spiritu se agi simulasset, nisi gentiles credidissent quoscumque quolibet in loco eodem furoris spiritu repleri. Virgilius vero hunc vaticinantium furorem, insaniam et vecordiam describit istis de Sibylla versibus: At Phoebi nondum patiens, immanis in antro Bacchatur vates, magnum si pectore possit Excussisse deum, tanto magis ille fatigat Os rabidum, fera corda domans, fingitque premendo. (Virgil., l. VI Aeneid., v. 77, et seqq.) Lucanus vero: . . . Bacchatur demens, aliena per antrum Colla ferens, vittasque dei, Phoebeaque serta Erectis discussa comis, per inania templi Ancipiti cervice rotat, spargitque vaganti Obstantes tripodas magnoque exaestuat igne. (Lucan., l. V, v. 166.) Inutilis procul dubio operae sit plura hanc in rem satis certam et cognitam huc congerere. Si cui tamen grave non est, audiat et tertium poetam Statium: Vates sanctior incipit, tacendum est. En et colla rotat, novisque late Bacchatur spatiis, viamque replet. (Stat., l. IV, Thebaïd. de Vit. Domit., v. 80 et seqq.) At si ex ipso Cicerone curiosius inquiras quis ille sit vaticinantium furor, tibi non tam suo quam aliorum, quos citat, nomine respondebit: « Inest igitur in animis praesagitio extrinsecus injecta, atque inclusa divinitus. Ea si exarsit acrius, furor appellatur, cum a corpore animus abstractus divino instinctu concitatur (Cicer., lib. I de Divin., pag. 266, lin. 44) . » Neque ille infimos quosdam vates hoc furore correptos fuisse significat; verum illustriores Bacchidem, Boetium, Epimenidem Cretem, et Sibyllam Erythraeam (Idem ibid., pag. 261, lin. 20) . Sed ipse ibi, sicut mox laudatus Apuleius, aliique gentiles, falsis praejudiciis excaecati, haec deorum suorum praesentiae ac divino instinctui tribuebant, quae solis daemonum praestigiis atque artibus efficiebantur (Cap. super. art. 4) . Verumtamen Cicero aliorum potius quam suam opinionem retulisse proculdubio videtur. Nam duobus suis de Divinatione libris hunc errorem abunde refellit, quemadmodum libris totidem illum, et alium de gentilium oraculis convellunt Eusebius et Augustinus a nobis paulo ante citati. Nobis vero illum in subsequentibus nostris dissertationibus confutandi locus adhuc dabitur (Euseb. Praepar. Evang., lib. IV et V, et Demonst. evang., § 5, pag. 126. Dissertat. in Lactant., cap 20, art. 7; cap. 32, art. 4; in Tertulliani Apologet., cap. 8, art. 5 et seqq.) .
 
 ### ARTICULUS III. Quam evidenter Minucius demonstraverit daemones a Christianis adjuratos, atque ab obsessis hominum corporibus ejectos palam declaravisse extraordinariorum apud Ethnicos effectuum se fuisse auctores; atque ii refelluntur, qui haec et vatum oracula solis sacerdotum Ethnicorum artificiis et fraudibus edita fuisse garriunt.
 
 
-[0622C] {#pl.3.0622c}
+[622C] {#pl.3.622c}
 ARTICULUS III. Quam evidenter Minucius demonstraverit daemones a Christianis adjuratos, atque ab obsessis hominum corporibus ejectos palam declaravisse extraordinariorum apud Ethnicos effectuum se fuisse auctores; atque ii refelluntur, qui haec et vatum oracula solis sacerdotum Ethnicorum artificiis et fraudibus edita fuisse garriunt.
 Alio Minucius argumento, eoque invictissimo adhuc demonstrat ea omnia, quae hactenus recensuimus, facta extraordinaria, omnesque vatum, somniantium, aliorumque quoquomodo divinantium praedictiones, fraudibus ac praestigiis profecta esse daemonum. Nam « haec omnia, inquit ille, sciunt pars vestrum ipsos daemones de se ipsis confiteri, quoties a nobis tormentis verborum, et orationis incendiis de corporibus exiguntur. » Nemo profecto statim non videt quanti ponderis sit istud argumentum, quod ex publico ipsorummet adversariorum, etiam invitorum, testimonio elicitur. Daemones enim Christianorum verbis, tamquam gravioribus quaestionum tormentis excruciati, atque illorum precibus non secus ac igne torti acriore, cogebantur ab obsessis corporibus excedere ac palam fateri se illorum effectuum insolitorum fuisse auctores.
 
 
-[0623A] {#pl.3.0623a}
+[623A] {#pl.3.623a}
 Quae vero sint ea Christianorum verba, et quae preces, sic Minucius noster explicat. « Adjurati enim per Deum verum et solum, inviti, miseri corporibus inhorrescunt, et vel exsiliunt statim, vel evanescunt gradatim, prout fides patientis adjuvat, aut gratia curantis aspirat. » Sed haec paulo fusius Cyprianus, qui et quaedam illius verba mutuatus est. « Hi, inquit, adjurati per Deum verum a nobis, statim cedunt et fatentur, et de obsessis corporibus exire coguntur. Videas illos nostra voce, et operatione majestatis occultae flagris caedi, igne torreri, incremento poenae propagantis extendi, ejulare, gemere, deprecari; unde veniant, et quando discedant, ipsis etiam qui se colunt audientibus confiteri, vel exsiliunt statim, vel evanescunt gradatim, prout fides patientis adjuvat, aut gratia curantis aspirat (Cypr. de Idol. vanit., pag. 14) . Eadem ille aliis in libris aliisque verbis repetit, quae omnibus legere cum promptum sit, ea hic non transcribemus (Idem lib. ad Donat. pag. 4; et lib. ad Demetrian., pag. 191) .
 
 
-[0623B] {#pl.3.0623b}
+[623B] {#pl.3.623b}
 Utriusque vestigiis insistit Lactantius, ac de iisdem daemonibus dixit: « Justos, id est, cultores Dei metuunt, cujus nomine adjurati de corporibus excedunt, quorum verbis tamquam flagris verberati, non modo se daemones esse confitentur, sed etiam nomina sua edunt, illa quae in templis adorantur, et quod plerumque coram cultoribus suis faciunt, non utique in opprobrium religionis; quia nec Deo, per quem adjurantur; nec justis, quorum voce torquentur, mentiri possunt (Lactant., lib. II Instit., cap. 14, pag. 218) .
 
 
-[0623C] {#pl.3.0623c}
+[623C] {#pl.3.623c}
 Antea vero ipsemet Minucius noster dixerat: « Ipse Saturnus et Serapis, et Jupiter, et quidquid daemonum colitis, victi dolore, quod sunt eloquuntur, nec utique in turpitudinem sui, nonnullis vestrum assistentibus, mentiuntur. » At Tertullianus Ethnicos urget longe vehementius, eosque audacter provocat ut quodlibet hujusce rei periculum faciant, ac nisi daemones a quovis Christiano adjurati, tum qui ipsi sint palam confiteantur, vult optatque hujusce Christiani protinus, et eodem in loco fundi sanguinem (Tertull. Apolog., cap. 23, pag. 24) . Neque in animum, quaeso, induxeris hanc esse Africani scriptoris nimio ingenii ardentioris impetu abrepti exaggerationem, aut id casu tantum aliquo, aut ejus dumtaxat tempore accidisse. Nam postea Athanasius semel et iterum asseveranter affirmat crucis Christi signo omnem magicam artem, omniaque incantamenta evanescere, ac cunctas daemonum fraudes repelli. Experientia autem id sic comprobatum esse contestatur, ut non minus audacter, quam Tertullianus, Ethnicos ad periculum illius faciendum provocet. Audias velim ejus verba: Ἡκέτω δὲ ὁ πεῖραν τῶν προλεχθέντων βουλόμενος λαβεῖν, καὶ ἐπ αὐτῆς τῆς φαντασίας τῶν δαιμόνων, καὶ τῆς τῶν μαντειῶν ἀπάτης, καὶ τῶν τῆς μαγείας θαυμάτῶν, χρησάσθω τῶ σημείω τοῦ γελωμένου παρ αὐτοῖς σταυροῦ, τὸν Χριστὸν ὀνομάσας μόνον, καὶ ὄψεται πῶς δι αὐτοῦ δαίμονες μὲν φεύγουσι, μαντεία δὲ παύεται, μαγεία δὲ πᾶσα καὶ φαρμακεία κατήργηται. « Veniat et quisquis ea quae diximus experiri cupit, atque in mediis ipsis daemonum praestigiis, et oraculorum fallaciis, ac magiae prodigiis, signo crucis, quae apud ipsos ludibrio est, utatur, solumque Christum nominet; mox videbit quam cito per ipsum fugentur daemones, cessent oracula, ars omnis magica veneficaque evanescant » (Athanas., lib. de Incar. Verb., pag. 73 et 88. Ibid. pag. 89) .
 
 
-[0624A] {#pl.3.0624a}
+[624A] {#pl.3.624a}
 Minucius autem ac Tertullianus, aliique a nobis jam laudati constanter asseverant illud non solo crucis Christi signo fieri, sed Christianorum etiam adjurationibus. Quis autem, nisi qui se ipsum excaecare velit, aperte non videat, quam id certum sit, ac saepius factum et testatum? Sed inde confirmari adhuc potest, quod ab auctore nostro, et Cypriano adjicitur, « prout fides patientis adjuvat, aut gratia curantis aspirat, » id est, prout major aut minor est fides daemonem patientis, vel major aut minor gratia Christiani adjurantis, daemon citius aut paulo tardius ejicitur. Verum sive illico, sive post brevem moram aliquam daemon ejiceretur, tunc profecto cogebatur quis ipse esset publice confiteri. Quapropter Minucius argumentationem suam, ipsosmet Ethnicos alloquendo, sic absolvit: « Ipsis testibus, eos daemonas de se confitentibus credite. » Antea vero Tertullianus pari modo adversus eosdem gentiles disputando, hic eos compellaverat verbis: « Credite illis (daemonibus), cum verum de se loquuntur, qui mentientibus creditis. Nemo ad suum dedecus mentitur, quin potius ad honorem. Magis fides proxima est adversus semetipsos confitentes, quam pro se ipsis negantes » (Tertull. Apolog., cap. 23, pag. 23. Ibid. pag. 25) . Tam certa autem, tam manifesta et publica erat haec daemonum confessio; ut ibidem Tertullianus constanter affirmet hac ipsa consuevisse novos fieri Christianos.
 
 
-[0624C] {#pl.3.0624c}
+[624C] {#pl.3.624c}
 Quis ergo non mirabitur quosdam nostrae aetatis Christianos, immo etiam et catholicae fidei sectatores, eo devenisse ut editis publicam in lucem libris asserere non dubitaverint non aliqua tantum, quod ipsis concedimus, sed ea omnia quae recensuimus, oracula, prodigia, portenta, atque, ut aiebant, miracula omnesque vaticinandi modos nullis umquam daemonum, sed solis sacerdotum ac ministrorum idolis servientium dolis, artibus, fraudibus, et praestigiis facta fuisse. Neque eos moratur antiquissimorum caeterorumque Ecclesiae Patrum veneranda auctoritas, testificatio minime dubia, et communis omnium consensus (Euseb., lib. IX. Histor. Eccl., cap. 11, pag. 367) . Pro certo enim, inquiunt, et rato cum positum fuisset plures esse daemones, tum creduli simplicesque illi viri in animum facile induxerunt daemones illos horum omnium insolitorum effectuum fuisse auctores.
 
 
-[0624D] {#pl.3.0624d}
+[624D] {#pl.3.624d}
 Quid ergo? Numquid antiquissimi Ecclesiae Patres, caeterique scriptores christiani, per tot saecula adeo tardi, hebetes, et caeci fuerunt, ut deprehendere non potuerint neutiquam daemonum, sed ethnicorum sacerdotum artificiis et fallaciis edita fuisse oracula, atque alia etiam, quae supra communem naturae ordinem fieri videbantur? Numquid ergo majoris erat operae, gentilium sacerdotum fraudes retegere, quam tam operosis disputationibus explicare quae fuerit daemonum natura, quid de illa philosophi, poetae, magi aliique gentiles censuerint et tradiderint, quae fuerint eorum artificia, doli, artes, praestigiae quibus tamdiu Ethnicis etiam oculatioribus, immo et Christianis, haec omni studio investigantibus, illuserint? Sed dic, obsecro, qua fronte Tertullianus, Athanasius, aliique doctissimi cujuslibet aetatis viri ethnicos provocare audebant, ut experirentur utrum daemones oracula fundentes, mira quaedam edentes, corpora hominum obsidentes, a Christianis adjurati, aut protinus, aut paulo post, quinam ipsi vel quo appellati essent nomine, palam confiterentur? Si vero sacerdotes ethnici, non autem daemones haec fraudulenter agebant, cur sinebant se adjurari? cur adjurantes non irridebant, cur eos vel solo suo silentio ad pudendum non inducebant? cur non suo, sed daemonum nomine se vocari mentiebantur? cur patiebantur imperatores suos Diocletianum, de quo nos alibi, et Julianum Apostatam, de quo nos infra, mysteriis suis turbatis, terreri et fugari? cur tandem hac falsa declaratione funditus evertebant deorum suorum cultum, omnesque suas religiones? (Dissertat. in Luc. Caecil. cap. 5, art. 2. Dissert. in Lactant. cap. 9, art. 2) . Nonne Christiani tunc divinum suum imitabantur praeceptorem, qui daemonem a corpore hominis expellendo, nomen suum renuntiare coegit (Marc., V, 9; Luc., VIII, 36) ? Quis respondere audeat hanc fuisse alicujus ethnici sacerdotis fraudem, ipsimet Christo incognitam? Nemo est, qui hominem christianum, ita loquentem, audire non perhorrescat? Bene ergo actum ab uno e societate Jesu viro clarissimo, qui absurdam illam opinionem, vel potius paradoxum, edito nuper libro plane penitusque subvertit. Jam vero a nobis confutatum est alia in dissertatione, ubi de mirabili signi dominicae crucis potentia disputavimus, ac rursus his refelletur, quae in sequentibus nostris dissertationibus dicenda sunt (Balth. Respons. ad Hist. Orac.; Dissert. in Luc. Caecil. cap. 5, art. 2, pag. 180, et seqq.; Dissert. in Lactant. cap. 9, art. 2; et in Tertullian. cap. 11, art. 6) .
 
 ### CAPUT XXI. DE DEORUM IMAGINIBUS ET SIMULACRIS, SUB QUIBUS DELITESCENTES DAEMONES CREDEBANTUR MIRA QUAEDAM OPERARI, AC QUAE AB ETHNICIS IMPIE COLEBANTUR.
 
 
-[0625D] {#pl.3.0625d}
+[625D] {#pl.3.625d}
 CAPUT XXI. DE DEORUM IMAGINIBUS ET SIMULACRIS, SUB QUIBUS DELITESCENTES DAEMONES CREDEBANTUR MIRA QUAEDAM OPERARI, AC QUAE AB ETHNICIS IMPIE COLEBANTUR.
 
 ### ARTICULUS PRIMUS. Quanta impietate Ethnici simulacra deorum suorum, sub quibus daemones habitabant, colerent et adorarent, atque ab eis, hominum manibus aliquando ex vase sordidissimo factis, divinam opem peterent, ac exspectarent.
@@ -3313,65 +3312,65 @@ ARTICULUS PRIMUS. Quanta impietate Ethnici simulacra deorum suorum, sub quibus d
 Alio ad decipiendos homines artificio daemones abutebantur. Etenim sub statuis et imaginibus, ait Minucius, « consecrati, » Cyprianus, « consecratis delitescunt (Cyprian. lib. de Idol. Vanit., pag. 14) . » Utriusque autem hujus lectionis idem plane sensus. Gentiles quippe illas deorum suorum imagines solemni dedicatione consecrabant. Testem si velis tibi locupletissimum proferri, citabimus Ciceronem, qui post multa de antiquo consecrandarum dedicandarumque aedium more et ritu disputata, narrat a Qu. Marcio censore factum concordiae signum et collocatum in publico. Cum autem C. Cassius censor illud transtulisset in curiam, consuluit collegium pontificum numquid causae videretur, quin illud dedicaret. Cui M. Aemilius pontifex maximus pro collegio respondit, « nisi eum populus Romanus nominatim praefecisset, atque ejus jussu faceret, non videri illud recte posse dedicari (Cicer. orat. XXIX, pro Domo sua, ad Pontif. pag. 424, et seqq) . » Variis itaque caeremoniis cujuslibet dei simulacrum consecrabatur, et ita deus fiebat. Nam quemadmodum Auctor noster arguit: « Quando hic nascitur, ecce funditur, fabricatur, scalpitur; nondum deus est: ecce plumbatur, construitur, erigitur, nondum deus est: ecce ornatur, consecratur, oratur; tunc postremo deus est, cum homo illum voluit, et dedicavit. » Ita ille gentilium irridet caecitatem, qui haec simulacra, pro hominum arbitrio consecrata, aut deos suos esse, aut in eis habitare stulte opinabantur.
 
 
-[0626B] {#pl.3.0626b}
+[626B] {#pl.3.626b}
 At daemones sub his signis ac simulacris maxima, ut diximus, naturae suae subtilitate delitescentes, iis sua, sicut ait Athenagoras, nomina communicabant, aut veluti addidit Tertullianus, signis, miraculis, oraculis, quae nimirum falsa aut subdola esse ostendimus, « fidem divinitatis operabantur (Athenag. legat. pro Christian. pag. 29; Tertull. Apolog. cap. 21, pag. 23) . » Quam insulsus autem erat hic ethnicorum error, ostendit primo Minucius ex eorumdem simulacrorum origine. Majores enim nostri, ait, improvidi et creduli, colebant reges suos, atque ideo desiderabant « defunctos in imaginibus videre, » sive quemadmodum loquitur Cyprianus: « Inde ad defunctorum vultus per imaginem detinendos expressa sunt simulacra (Cypr. lib de Idolor. Vanit. pag. 11) . » Quin etiam si Lactantio credimus, ipsimet daemones docuerunt fingere imagines et simulacra, « et fictos mortuorum regum vultus, et ornatos, (ms. r. ornatus ), exquisita pulchritudine statui consecrarique fecerunt » (Lactant. lib. II. Institut. cap. 16. pag. 228; Tom. I. Apparat. pag. 432 et 736) . Sed de hac simulacrorum origine alibi disseruimus. Quae ergo major amentia, quam mortuorum, saepe saepius sceleratorum hominum, aut plane fictitiorum deorum, imagines et simulacra colere et adorare tamquam veros deos, aut ipsorum sedem et domicilium?
 
 
-[0626D] {#pl.3.0626d}
+[626D] {#pl.3.626d}
 Neque illud incompertum fuit peritioribus saltem quibusdam Ethnicis; quandoquidem Justinus Martyr (Justin., Cohort. ad gent., pag. 18) , Clemens Alexandrinus (Clem. Alex., lib. V Strom., pag. 603) , et Eusebius (Euseb., lib. XIII Praep. Evang., pag. 680) contra absurdam illam gentilium plerorumque omnium opinionem citant hos Sophoclis versus: Θνητοὶ δὲ πολλοὶ καρδία πλανώμενοι Ἱδρυσάμεσθα, πηματῶν παραψυχὴν. Θεῶν ἀγάλματ ἐκ λίθων τε καὶ ξύλων, &sbEEgvgr; χρυσοτεύκτων, ἢ ἐλεφαντίνων τύπους Θυσίας τε τούτοις, καὶ καλὰς πανηγύρεις Τευχόντες, οὕτως εὐσεβεῖν νομίζομεν. Plerique nostrum, mente sed capti, deum Simulacra nobis, seu mali solatium, Cum saxea atque lignea consecravimus; Tum et aureas, eburneasque imagines. Hos victimis placamus, his festos dies Agimus, pios hoc esse nos rati modo. Si qui itaque sagaciores Ethnici haec opinionum monstra deriderent, nemo tamen dubitat, « horum, » inquit Minucius, « imagines consecratas vulgus orare, et publice colere, » tamquam deos, a quibus etiam miracula fieri, ac sibi subveniri existimabant.
 
 
-[0627B] {#pl.3.0627b}
+[627B] {#pl.3.627b}
 Verum hi tam perniciosum errorem non tantum ex praefata simulacrorum origine, sed quo fingebantur modo agnoscere debuerunt. Etenim « si deus, » sive simulacrum « ligneus » est, inquit Minucius, « rogi fortasse vel infelicis stipitis portio, suspenditur, caeditur, dolatur, runcinatur, » hoc est, secatur majoribus serris, vel potius, ut aliis placet, complanatur ac politur: « Si lapideus, caeditur, scalpitur, et ab impurato homine levigatur. Denique si aereus vel argenteus est, conflatur, ac incudibus et malleis figuratur, « de immundo vasculo, ut saepius factum Aegyptio regi, » videlicet Amasi. Narrat enim Herodotus ab illo factum ἄγαλμα δαίμονον, « daemonis, » seu dei, « simulacrum, » ex pelvi aurea, in qua ipse atque alii convivae, ἐνεμεῖν, καὶ ἐνουρεῖν, καὶ πόδας ἐναπονίζεσθαι, « vomere, immingere, et pedes abluere solebant, » Aegyptii vero simulacrum illud summa veneratione coluerunt, vel, ut ait Herodotus, μεγάλως σέβεσθαι. (Herodot. lib. II. § 172.) Quamobrem Justinus martyr acriter corripit ethnicos, qui ἐξ ἀτίμων πολλάκις σκευῶν διὰ τέχνης, τὸ σχῆμα μόνον ἀλλάξαντες, καὶ μορφοποιήσαντες, θεοὺς ἐπονομάζουσι, « ex inhonestis saepenumero vasis, figuram tantum mutantes et conformantes, atque exinde deos cognominantes » (Justin. Apolog, pag. 57) .
 
 
-[0627C] {#pl.3.0627c}
+[627C] {#pl.3.627c}
 Neque respondere poterant, Gentiles hujusmodi simulacra deos non esse, nisi post suam, de qua nos paulo ante diximus, consecrationem et dedicationem. Quid enim divinitati magis contumeliosum, quam Deum fieri ex turpissimo inhonestissimoque vase, quod impurati, vel ut Justinus mox citatus, ait, ὅτι οἱ τούτων τεχνῖται ἀσελγεῖς, καὶ πᾶσαν κακίαν ἔχουσι « opifices impudici et omni pravitate contaminati simulacrum effinxerant (Ibid) . »
 
 
-[0627D] {#pl.3.0627d}
+[627D] {#pl.3.627d}
 Deinde vero qua ratione hae imagines et statuae post consecrationem dii aut, eorum domicilia fieri potuerunt? Quid eis ad divinitatem ea consecratio contulit? Cur postea ab araneis, hirundinibus, milvis, aliisque animalibus adhuc roduntur et coinquinantur? Cur haec Jupiter omnipotens, aliique dii impune patiuntur? cur homines coguntur ea tergere, mundare, erodere? Sed ipsi ethnici, si plane excaecati non fuissent, ab illis avibus, atque anima libus discere debuerant haec simulacra, sicut ait etiam Clemens Alexandrinus, omni sensu esse destituta, ac non sine summa impietate coli et adorari. Sed de his in superioribus nostris, de ejusdem Clementis Alexandrini, et rursus in sequentibus de Arnobii, Lactantii, et Tertulliani libris dissertationibus. Plura adhuc apud Philonem Judaeum Athanasium, et Hieronymum legere poteris (Clem. Alex. admonit. ad Gent. pag. 34; Tom. I. Apparat. pag. 736 et seq.; Philo de Decal. pag. 753, de Monarch. pag. 813. de Vita contempl. pag. 890; Athanas. contr. gent. § 13. pag. 13; Hieronym. lib. XII. in cap. XLIV. Isai.) . Nihil itaque nunc addemus, nisi ex tota hac Minucii nostri adversus Caecilium et Ethnicos disputatione haud obscure colligi sive eumdem Minucium, sive alios, quotiescumque negaverunt ulla Christianis nota fuisse simulacra, non de aliis, sicuti supra a nobis observatum est, loqui, quam falsorum deorum simulacris, quae a gentilibus colebantur.
 
 ### ARTICULUS II. De effigiato, uncto, et coronato Serapidis simulacro, quod Caecilius adoravit, ubi de Gentilium vario simulacra adorandi ritu, et utrum illud Serapidis simulacrum Terminale fuerit.
 
 
-[0628B] {#pl.3.0628b}
+[628B] {#pl.3.628b}
 ARTICULUS II. De effigiato, uncto, et coronato Serapidis simulacro, quod Caecilius adoravit, ubi de Gentilium vario simulacra adorandi ritu, et utrum illud Serapidis simulacrum Terminale fuerit.
 Unum procul dubio ex iis, de quibus egimus, deorum simulacris illud fuit Serapidis lapideum, effigiatum, unctum, et coronatum, quo, ut ait Minucius noster, « denotato, » Caecilius, « manum ori admovens, osculum labiis pressit. » Quae vero de simulacrorum consecratione, superiori articulo dicta sunt, haec cuilibet facile persuadebunt illud simulacrum, quod Serapidem repraesentabat, ipso consecrationis ac dedicationis die, unctum fuisse et coronatum. Et certe uncta fuisse ejuscemodi simulacra testes haud incerti nobis sunt antiqui scriptores. Augustinus etenim post citata haec libri Geneseos de Patriarcha Jacob verba: « Sumpsit lapidem, et superfudit oleum super cacumen ejus, » scripsit: Hoc ad prophetiam pertinet, nec more idololatriae, lapidem perfudit oleo Jacob, velut faciens illum deum; neque enim adoravit eumdem lapidem, vel ei sacrificavit (Genes XXVIII, 18; August. lib. XVI, de Civ. cap. 28, pag. 449, et seqq.) .
 
 
-[0628D] {#pl.3.0628d}
+[628D] {#pl.3.628d}
 Scriptum quoque a Clemente Alexandrino legimus:Οἱ αὐτοὶ δὲ οὗτοι πᾶν ξύλον, καὶ πάντα λίθον, τὸ δὴ λεγόμενον λιπαρὸν προσκυνοῦντες , « Ipsi autem omne lignum, et omnem lapidem, ut dicitur, unctum adorantes » (Clem. Alex. lib. XVII. Strom. pag. 713, D) . Postea vero Arnobius de se ipso cum adhuc ethnicus esset, hunc loquitur in modum: « Picturas, veternosis in arboribus taenias si quando conspexeram, lubricatum lapidem, et ex olivi unguine sordidatum, tamquam inesset vis praesens, adulabar, affabar, et beneficia poscebam, nihil sentiente de trunco » (Arnob. lib. I. in Gent. pag. 22) .
 Quid plura? Aemilianus ab Apuleio propterea corripitur, quod nullum plane habuerit lucum consecratum, nec ullum unctum lapidem: Nullum, inquit, in villa ejus delubrum situm, nullus lucus consecratus. Et quid ego de luco et delubro loquor? Negant vidisse se, qui fuere, unum saltem in finibus ejus aut lapidem unctum, aut ramum coronatum (Apuleius, Apolog. I. pag. 349) . » Alio quoque in libro haec, quae ad auctoris nostri propositum non minus faciunt, litteris mandavit: « Neque justius religiosam moram viatori objecerit, aut ara floribus redimita, aut spelunca frondibus inumbrata, aut quercus cornibus onerata, aut fagus pellibus coronata, vel etiam colliculus sepimine consecratus, vel truncus dolamine effigiatus, vel cespes libamine humigatus, vel lapis unguine delibutus (Idem. lib. I. Floridorum, init. pag. 217) . »
 
 
-[0629B] {#pl.3.0629b}
+[629B] {#pl.3.629b}
 Coronata quoque fuisse ejusmodi deorum simulacra jam ex citatis scriptoribus audivimus. Sed id insuper Clemens Alexandrinus, Sophoclis Saphusque auctoritate confirmat, ibidemque adjecit: « Qui a verbo instituuntur, » id est, Christiani, « a coronis arcentur . . . quod ea dicata sit simulacris. Ἀλλ οὐδὲ τὴν εἰκόνα τοῦ θεοῦ τὴν ζῶσαν, δίκην εἰδώλων τῶν νεκρῶν, καταστεπτέον. Sed nec dei imago, mortuorum simulacrorum ritu est coronanda (Clem. Alex. lib. II. Paedag. cap. 8. pag. 181) . » Prius autem Justinus martyr, nec minus perspicue: « Neque victimis multis, inquit,καὶ πλοκαῖς ἀνθῶν τιμῶμεν , et florum coronis colimus, quos homines effigiantes, et in templis collocantes deos cognominarunt, quandoquidem haec anima carentia, mortua, et Dei formam non habentia simulacra novimus. (Just. Apolog. II, pag. 57 C.) « Quam ob causam Arnobius: « Etiamne dii sertis, coronis afficiuntur, et floribus? » Lactantius vero: « Alacres, inquit, ad deorum templa concurrunt, his libant, his sacrificant, hos coronant » (Arnob. lib. VII. adv. gent. pag. 237; Lactant. lib. II. Institut. cap. 1. pag. 138) .
 
 
-[0629C] {#pl.3.0629c}
+[629C] {#pl.3.629c}
 Huc rursum accedat ex Ethnicorum numero Apuleius, et audiemus dicentem: « Respicio pilae mediae, quae stabuli trabes sustinebat, in ipso fere meditullio Eponae deae simulacrum, residens aediculae, quod accurate corollis roseis, et quidem recentibus fuerat coronatum. » Praeterea Plinius: « Et jam tum coronae, inquit, deorum honos erant, et Larium publicorum, privatorumque, ac sepulchrorum, et Manium (Apuleius, lib III Metamorph. paulo ante fin.; Plin. lib. XVI Natur. Hist. cap. 4; pag. 227) . » Denique ut Tertullianum, qui de Corona librum edidit, et alios complures missos faciamus; Ovidius de deo Termino haec caecinit: Te duo diversa domini de parte coronant, Binaque serta tibi, binaque dona ferunt. (Ovid., l. II, Fast., § 17.)
 
 
-[0629D] {#pl.3.0629d}
+[629D] {#pl.3.629d}
 Tale igitur erat Serapidis simulacrum, « quo denotato, » Caecilius, uti ait Minucius, « manum ori admovens, osculum labiis pressit, » id est, Ethnicorum ritu veneratus est et adoravit. Verum ut hoc manifestius fiat, observandum est varium fuisse hunc deos adorandi modum. Quidam enim deorum suorum simulacra adorantes, his osculum dabant, quemadmodum Cicero hisce verbis diserte significat: « Herculis templum est apud Agrigentinos . . . ibi est ex aere simulacrum ipsius Herculis, quo non facile quidquam dixerim me vidisse pulchrius . . . usque eo, judices, ut rictus ejus, ac mentum paulo sit attritius, quod in precibus, et gratulationibus non solum id venerari, verum etiam osculari solent » (Cicero, lib. IV in Verr. pag. 177. lin. 22 et seqq.) . Alii vero dexteram tantum manum suam deosculabantur. Ubi enim Lucianus de Ethnicorum sacrificiis et victimis disserit, haec de pauperibus hominibus memorat: « At si quis pauper, is ita deo litat, ut dexteram dumtaxat suam ipsius deosculetur, » φιλήσας μόνον τὴν αὐτοῦ δεξίαν. Alio autem in libro: « Inde, inquit, posteaquam mane e strato surrexerunt, solem venerantur, οὐχ ὥσπερ ἡμεῖς τὴν χεῖρα κύσαντες, ἡγούμεθα ἐντελῆ ἡμῶν εἶναι τὴν εὐχήν. « Non quemadmodum nos deosculata manu perfectam precationem esse arbitramur » (Lucian. de Sacrif. pag. 186. Idem de Saltat., pag. 505) . Quocirca Apuleius Aemiliano illud vitio vertit, quod: « Si fanum aliquod praetereat, nefas habet adorandi gratia manum labris admovere » (Apuleius, Apolog. I, pag. 349) .
 
 
-[0630B] {#pl.3.0630b}
+[630B] {#pl.3.630b}
 Quo autem modo manum ori admoverent, ille alibi sic explicat: « Multi civium, et advenae copiosi, quos eximii spectaculi rumor studiosa celebritate congregabat, inacessae formositatis admiratione stupidi, et admoventes oribus suis dexteram, primore digito in erectum pollicem residente, ut ipsam prorsus deam Venerem religiosis adorationibus venerarentur (Idem lib. IV Metamor. pag. 67) . » Plinius autem: « In adorando, ait, dexteram ad osculum referimus, totumque corpus circumagimus, quod in laevam fecisse Galliae religiosius credunt » (Plin., lib. XXVIII Natur. Hist., cap. 2, pag. 564) . Hieronymus etiam in haec Oseae verba: « Immolate homines, vitulos adorantes » (Hieronym. in Oseae cap. XIII, 2) , scripsit: « Pro eo quod juxta Symmachum et Theodotionem vertimus adorantes, Aquila interpretatus est, καταφιλοῦντες, id est, deosculantes. Qui enim adorant, solent deosculari manum suam, quod Job fecisse negat dicens: Si vidi solem . . . si osculatus sum, manum meam apponens ori meo, et hoc mihi ad iniquitatem reputetur » (Jobi cap. XXXI, 27; Hieronym., lib. I. adv. Rufin., pag. 371) . Alia his plane similia apud eum et alios sacrae Scripturae interpretes in citata Jobi verba legere poteris.
 
 
-[0630D] {#pl.3.0630d}
+[630D] {#pl.3.630d}
 His porro ita observatis, inquirendum est quis sit Auctoris nostri sensus, de quo non minima est inter celebres duos aetatis nostrae scriptores Lipsium et Salmasium disceptatio. Prior enimvero censet sic esse intelligenda citata a nobis illius verba; ut Caecilius manum versus Serapidis simulacrum prius extenderit, eamque deinde, tamquam ex simulacri contactu expiatam osculatus sit. Contra vero Salmasius contendit iisdem Minucii verbis significari Caecilium pro gentilium more antea osculatum esse manum suam, ac eam postea versus simulacrum, quod adorabat, porrexisse. Plures autem in Lipsii inclinant sententiam et explicationem. Quid vero, si dicatur his Minucii verbis declarari Caecilium et manum admovisse ori suo, et Serapidis simulacro dedisse osculum? Solebant enim gentiles, uti ex paulo antea citato Cicerone vidimus, deorum suorum simulacra osculari. Expende tamen singula, et in eam, quam probabiliorem judicabis, abeas sententiam, per nos semper licebit. De hoc porro simulacra adorandi more multa Brissonius, ad quem te potius, quam plura in rem satis cognitam congerenda esse, mittendum duximus (Brisson. lib. II de Form. pag. 840 et seqq.) .
 
 
-[0631A] {#pl.3.0631a}
+[631A] {#pl.3.631a}
 Demum pro certo quidam ponunt notatum a Minucio Serapidis simulacrum fuisse terminale, sive pro deo Termino positum. Nonne autem eorum opinio his confirmari potest Tibulli versibus: Nam veneror, seu stipes habet desertus in agris, Seu vetus in trivio florida serta lapis. (Tibull., l. I, Eleg., 1.) Verumtamen, ut verum fateamur, nobis hi facile non persuadebunt illud tam certo posse ex Auctoris nostri verbis colligi. Ibi enim ille haud obscure significat hoc simulacrum non in agris, sed circa mediam collocatum fuisse urbis Ostiae partem, quae littus maris respiciebat. Quamvis ergo ibi trivium fuisset, Minucius tamen illud non Termini, sed Serapidis simulacrum nominatim appellavit. At de his aliorum esto judicium. De deo autem Termino alius adhuc agendi locus nobis dabitur (Dissert. in Lactant., cap. 32, art. 2) .
 
 ### CAPUT XXII. EXPENDITUR MINUCII ARGUMENTUM, QUO EX SACRIS IPSIS, QUAE ETHNICI IN DEORUM SUORUM HONOREM CELEBRABANT, MYSTERIIS ATQUE FESTIS, ILLOS NON EXISTERE ARGUIT.
 
 
-[0631C] {#pl.3.0631c}
+[631C] {#pl.3.631c}
 CAPUT XXII. EXPENDITUR MINUCII ARGUMENTUM, QUO EX SACRIS IPSIS, QUAE ETHNICI IN DEORUM SUORUM HONOREM CELEBRABANT, MYSTERIIS ATQUE FESTIS, ILLOS NON EXISTERE ARGUIT.
 
 ### ARTICULUS PRIMUS. De Isidis sacris de mysteriis, quibus illa filium aut maritum suum perditum cum Cynocephalo quaerere, et eo invento, gaudere fingebatur: quam ridicula horum mysteriorum ab Aegyptiis ad Romanos transmissorum pompa, et quam validum contra Gentilium deos argumentum inde deducatur.
@@ -3379,212 +3378,212 @@ ARTICULUS PRIMUS. De Isidis sacris de mysteriis, quibus illa filium aut maritum 
 Quamvis celebrata ab Ethnicis deorum suorum festa et mysteria manifestam omnibus facere debuissent veram illorum divinitatem; ex iis tamen ipsis Minucius demonstrat illam penitus falsam esse et commentitiam: « Considera, inquit, sacra ipsa, et ipsa mysteria, invenies exitus tristes, fata, et funera, et luctus, atque planctus miserorum deorum. » Qua ergo caecitate perculsi fuerunt infelices Ethnici, ut eos pro diis haberent, colerent, et adorarent, quos ipsis hominibus miseriores singulis annis repraesenabant, fingebantque exitus suos, fata, ac funera lugere et lamentari? Miraberis forsitan, ac vix tandem, et ne vix quidem tibi persuaderi sines tantam gentilium, quorum saltem multorum mens sana esse debebat, fuisse dementiam; ut ea serio crederent quae in hac mysteriorum celebratione de diis suis exhibere solebant. Verumtamen Minucius noster illud variis exemplis evidentissime ostendit.
 
 
-[0632A] {#pl.3.0632a}
+[632A] {#pl.3.632a}
 Ab Isidis autem sacris sic ille incipit: « Isis perditum filium cum Cynocephalo suo, et calvis sacerdotibus luget, plangit, inquirit; et Isiaci miseri caedunt pectora, et dolorem infelicissimae matris imitantur. Mox invento, gaudet Isis, exultant sacerdotes, Cynocephalus inventor gloriatur. Nec desinunt annis omnibus vel perdere, quod inveniunt; vel invenire, quod perdunt. » A Lactantio autem haec sacra sic describuntur: « Isidis Aegyptia sacra sunt, quatenus filium parvulum vel perdiderit, vel invenerit. Nam primo sacerdotes, deglabrato corpore, sua pectora tundunt, lamentantur, sicut ipsa, cum perdidit, fecerat. Deinde puer producitur, quasi inventus; et in laetitiam luctus ille mutatur. Ideo Lucanus: . . . Numquamque satis quaesitus Osiris, Semper enim perdunt, et semper inveniunt. Refertur ergo in sacris imago rei, quae vere gesta est, quae profecto, si quid sapimus, declarat mortalem mulierem fuisse, ac pene orbam, nisi unicum reperisset » (Lactant. lib. I, cap. 21, pag. 117. et seqq.) . At ibi aut Lactantius aut librarius erravit. Non Lucani enim est citatus ab illo versus, sed Ovidii (lib. IX Metam. fab. 8) qui plura a Minucio nostro, et eodem Lactantio memorata decantavit. At Lucanum si citare voluisset Lactantius, poterat utique haec, quae non parum ad argumentum suum faciunt, in medium proferre illius carmina: Nos in templa tuam Romana accepimus Isim, Semideosque canes, et sistra jubentia luctus, Et quem tu plangens, hominem testaris Osirim, (Lucan., l. VIII Pharsal., cit. fin.) Confirmari autem haec omnia possunt non solum Theophili Antiocheni, et Senecae ab Augustino laudati testimonio, sed Julii etiam Firmici, qui eadem Isidis mysteria sic breviter explicat: « Haec est Isiaci sacri summa. In adytis habent idolum Osiridis sepultum; hoc annuis luctibus plangunt, radunt capita: ut miserandum casum regis sui, turpitudine dehonestati defleant capitis, tundunt pectus, lacerant lacertos, veterum vulnerum resecant cicatrices, ut annuis luctibus in animis eorum funestae ac miserandae necis exitium renascatur: et cum haec certis diebus fecerint, tunc fingunt se lacerati corporis reliquias reperire, et cum invenerint, quasi sopitis luctibus gaudent » (Theophil. lib. I ad Autolyc., pag. 75; August. lib. VI de Civit. cap. 10, pag. 159; Jul. Firmic., lib. de Error. profan. relig. init.) .
 
 
-[0632D] {#pl.3.0632d}
+[632D] {#pl.3.632d}
 Nonne autem haec et Minucii nostri dictis optime congruunt, et iis etiam quae supra de Osiridis corpore, membratim dilacerato, atque ab Iside postea reperto observavimus. Sed ab aliis ille et Lactantius eo dissident, quod Osirim Isidis filium appellent, qui ab aliis illius frater et maritus vocatur. Arnobius vero illum haud dubitanter vocat maritum et filium, nisi dixeris duos ab eo distingui hisce ipsius verbis: « Aethiopicis solibus Isis furva, moerens perditum filium et membratim conjugem lancinatum » (Arnob. lib. I adv. Gent. pag. 20) .
 
 
-[0633A] {#pl.3.0633a}
+[633A] {#pl.3.633a}
 Numquid ergo erraverunt Minucius noster atque Lactantius, cujus jam alium errorem citando Ovidium notavimus? Verum Diodorus Siculus, qui Osiridis necem eo, quo retulimus, modo narravit, haec transcripta deinde ab Eusebio de Iside, et Oro ejus et Osiridis filio, verba fecit. « Invenit illa immortalitatis pharmacum, quo filium suum Orum, Titanum insidiis oppressum, et mortuum, in aquis inventum, non tantum reddita anima, in vitam reduxit, sed etiam immortalitatis participem fecit. » Praeterea Herodotus, et Plutarchus Orum Osiridis, et Isidis filium fuisse testificantur: et Herodotus quidem illum Apollinem et Orum, Plutarchus vero Harpocratem cognominatum esse perhibent. Atqui in Isidis mysteriis, uti Tertullianus narrat, Ethnici Serapidem, Isidem et Harpocratem cum Cynocephalo suo, cujus etiam Augustinus meminit, impio plane cultu venerabantur (Diodor. lib. I, Biblioth. pag. 15; Euseb. lib. VII, Praepar. Evang. cap. 1, pag. 48; Herodot. lib. II, § 144; Plutar. lib. de Isid. et Osir. pag. 356 et seqq.; Tertull. Apolog, cap. 6, pag. 7; August lib. III. de Civit. cap. 12, pag. 66) . At certe haec cum Minucii nostri et Lactantii dictis optime, sicuti vides, conveniunt. Non solum enim Orus idem atque Harpocrates, sed Serapis etiam, quemadmodum Lactantius paulo ante laudatus, atque alii observarunt, ipsemet erat Osiris, sicuti nos quoque alibi annotavimus. Si quis tamen Osirim ab Iside hisce in sacris quaesitum inventumque illius fratrem ac maritum fuisse contendat, et recte probaverit, quin is in sua maneat sententia, minime prohibemus. At meminisse semper debet non modo obscuram prorsus ac confusam esse hanc historiam, seu potius fabulam, sed Minucium quoque et Lactantium plures habuisse opinionis suae assertores ac patronos.
 
 
-[0633C] {#pl.3.0633c}
+[633C] {#pl.3.633c}
 Probatu longe faciliora haec omnia sunt, quae auctor noster in horumce impiorum mysteriorum celebratione peragi palam conqueritur: « Isis, inquit, perditum filium cum Cynocephalo suo, id est, Anubi, cujus figura publice circumferebatur, cum calvis sacerdotibus luget, plangit, inquirit. » Ridiculam vero prorsus harum caeremoniarum pompam graphice his Apuleius descripsit verbis: « Hi capillum derasi funditus, vertice praenitentes, magnae religionis terrena sydera cereis et argenteis, immo vero aureis etiam sistris argutum tinnitum constrepentes . . . . Ille superum commeator et inferum, nunc atra, nunc aurea facie sublimis, attollens canis cervices arduas Anubis, laeva caducaeum gerens, dextra palmam virentem quatiens » (Apul. lib. II Metamorph. pag. 201) . Unde Martialis cecinit: Linigeri fugiunt sistrataque turba. (Martial., l. XII Epigramm. 29.) Expressius vero Juvenalis. Ergo hic praecipuum summumque meretur honorem Qui grege linigero circumdatus et grege calvo, Plangentis populi currit derisor Anubis. (Juvenal., Satyr. VI, ante fin.) Denique Ambrosius ad Sabinum scripsit: « Ipsi capita et supercilia sua radunt, si quando Isidis suscipiunt sacra » (Ambros. Epist. LVIII ad Sabin. pag. 1013) . Vide, si lubeat, quae in hunc locum annotavimus, et Hieronymum, Prudentium, atque alios (Hieronym. in cap. XLIV Ezechiel.; Prudent. lib. II. cont. Symmach.) .
 
 
-[0634A] {#pl.3.0634a}
+[634A] {#pl.3.634a}
 Nec minus constat Isiacos, sicut ait Auctor noster, his festis caedere pectora, et dolorem infelicissimae matris imitari. Praeter laudatos siquidem a nobis Lactantium et Julium Firmicum, Herodotus certe ubi de iis, qui Isidis festum agebant, disputat: « Verberantur, inquit, τύπτονται, post sacrificium cuncti et cunctae, πάντες καὶ πᾶσαι, multa sane hominum millia. Quo autem verberantur non est mihi fas dicere, sed ex omnibus praecipue hoc faciunt Cares, qui Aegyptum incolunt; adeo quidem ut gladiis quoque frontes concidant, τὰ μέτωπα κόπτονται μαχαίρησι » (Herodot. lib. II, § 61) . Descripta autem ab Athenagora haec Herodoti verba invenies, ex quibus ille concludit deos immortales non esse, qui tam cruentum in modum verberati, in sacris suis exhibentur (Athenag. Legat. pro Christian., pag. 32. Ibid. pag. 14) . Quid enim magis absurdum, quam ab Ethnicis, ut paulo ante dixerat, deos plangi, pectusque propter illos tamquam mortuos crudeliter tundi, et ipsis tum sacrificari tamquam diis immortalibus. Sed de his ridiculis gentilium ritibus plura Dionysius Halicarnasseus, aliique a nobis mox citandi (Dionys. Halic., lib. II. Antiquit. Rom., pag. 91) .
 
 
-[0634B] {#pl.3.0634b}
+[634B] {#pl.3.634b}
 Pergit Minucius: « Haec tamen Aegyptia quondam sacra et mysteria. » Optime quidem, ut patet ex proxime laudatis cum Herodoto, tum Athenagora, atque aliis: « Nunc et sacra, » ait adhuc Minucius, « Romana sunt. » Quod etiam citatis paulo ante Lucani versibus traditum assertumque vidimus. Testis quoque est Suetonius Othonem, Romanorum Imperatorem, sacra Isidis saepe in lintea religiosaque veste propalam celebrasse (Sueton. lib. VII, § 12) . Commodus autem Romanorum itidem Imperator, teste Lampridio, « sacra Isidis coluit, et ut caput raderet et Anubin portaret . . . . Isiacos vero pineis usque ad perniciem pectus tundere cogebat. Cum Anubin portaret, capita Isiacorum graviter obtundebat ore simulacri. » Postea vero illud adhuc repetit et confirmat (Lamprid., pag. 313 et 327) .
 
 
-[0634D] {#pl.3.0634d}
+[634D] {#pl.3.634d}
 Huc accedit, quod posteris prodidit Valerius Maximus, Isidis fana, a L. Aemilio Paulo consule, Romano senatu jubente, diruta et eversa fuisse: « L. Aemilius Paulus Consul, cum senatus Isidis, inquit, et Serapis fana diruenda censuisset, eaque nemo opificum attingere auderet, posita praetexta, securim arripuit templique ejus foribus inflexit » (Valer. Maxim., lib. I, c. 3, § ult.) . A Tertulliano quoque, ut suo loco videbimus, memoriae traditum est Isidis aras a Romanis destructas, sacraque abrogata ac deinde restituta » (Tertull. Apolog., cap. 6, pag. 9; et lib. II. ad Nation. cap. 10, pag. 54) .
 Recte ergo ex his Minucius concludit: « Nonne ridiculum est lugere quod colas, vel colere quod lugeas? » Simili plane modo Plutarchus, quamvis ethnicus, Xenophanem Colophonium ejusque sectatores refellit: « Absurditas rei, ait ille, in conspectu fuit non modo Xenophani Colophonio, aut qui eum subsecuti, Aegyptios monuerunt, Ε ἰ θεοὺς νομίζουσι μὴ θρηνεῖν, εἰ δὲ θρηνοῦσι, θεοὺς μὴ νομίζειν: aut ne lugerent eos, quos deos censerent esse; aut pro diis non haberent, si lugendos crederent » (Plutarch, lib. de Isid. et Ostrid. pag. 379) . Heraclitus etiam, narrante Clemente Alexandrino, ac postmodum Epiphanio, iisdem Aegyptiis objiciebat: « Si existimatis deos, ne ipsos lugeatis, neque plangatis: si autem lugetis, ne eos deos esse putetis » (Clem. Alex., Admon. ad gent., pag. 15. Epiph. Ancorat. § 106, pag. 106) . Denique ut alios gentiles et christianos praetermittamus, eadem prorsus ratione Athanasius, et Julius Firmicus haec nefanda mysteria explodunt atque exsibilant, et in iis falsos deos ab ethnicis coli concludunt (Athanas., orat. cont. gent. § 10 pag. 11; Jul., Firmic., de Error. profan. relig. pag. 21) .
 
 ### ARTICULUS II. De Eleusiniis mysteriis festoque die in Cereris filiam suam Proserpinam a Plutone raptam inquirentis, memoriam celebratis; de Jovis sacris atque etiam Cybeles Dindimenae seu Cereris, vel Rheae, vel matris deum, et Atydis castrati, quae a gallis seu exsectis hominibus peragebantur.
 
 
-[0635B] {#pl.3.0635b}
+[635B] {#pl.3.635b}
 ARTICULUS II. De Eleusiniis mysteriis festoque die in Cereris filiam suam Proserpinam a Plutone raptam inquirentis, memoriam celebratis; de Jovis sacris atque etiam Cybeles Dindimenae seu Cereris, vel Rheae, vel matris deum, et Atydis castrati, quae a gallis seu exsectis hominibus peragebantur.
 Isidis sacris similia erant Eleusinia, quae in Cereris filiam suam Proserpinam seu Liberam a Plutone raptam quaerentis, honorem vel potius contumeliam quotannis ab ethnicis celebrari solebant. Minucius autem paucis quidem verbis, sed quae sufficiebant, ridiculam horum mysteriorum impietatem demonstrat: « Ceres, inquit, facibus accensis et serpente circumdata, errore subreptam et corruptam Liberam, auxia et sollicita vestigat. » Sed haec Cicero enodatius in quarta adversus Verrem oratione, hisce verbis enucleavit: « Haec est opinio, ait, quae constat ex antiquissimis Graecorum litteris atque monumentis, insulam Siciliam totam esse Cereri et Liberae consecratam. Hoc cum caeterae gentes sic arbitrantur, tum ipsis Siculis tam persuasum est, ut animis eorum insitum atque innatum esse videatur. Nam et natas esse has in his locis deas, et fruges in ea terra primum repertas arbitrantur; et raptam esse Liberam, quam eamdem Proserpinam vocant, ex Ennensium nemore, qui locus, qui in media est insula situs, umbilicus Siciliae nominatur: quam cum investigare et conquirere Ceres vellet, dicitur inflammasse taedas lis ignibus qui ex Aetnae vertice erumpunt, quas sibi cum ipsa praeferret, orbem omnium peragrasse terrarum . . . . . Etenim propter est spelunca quaedam conversa ad Aquilonem infinita altitudine, qua Ditem patrem, » hoc est Plutonem, « ferunt repente cum curru extitisse, abreptamque ex eo loco virginem secum asportasse, et subito non longe a Syracusis penetrasse sub terras, lacumque in eo loco repente exstitisse ubi usque ad hoc tempus Syracusani festos dies anniversarios agunt celeberrimo virorum mulierumque conventu » (Cic. Orat. IV. in Verr. pag. 179. et seqq.) . Et haec sanc iis plane consentanea sunt, quae eadem de re narrat Diodorus Siculus; qui in sententiae suae confirmationem hos retulit Corcini poetae graecos versus. Λέγουσι Δήμητρός ποτ ἄῤῥητον κόρην Πλούτωνα κρυφίοις ἁρπάσαι βουλεύμασι, Δῦναί τε γαίας εἰς μελαμφαεῖς μυχούς. Πόθω δὲ μητέρ ἢφανισμένης κόρης Μαστῆρ ἐπελθεῖν πᾶσαν ἐν κύκλω χθόνα. Καὶ τὴν μὲν Αἰτναίοισι Σικελίαν πάγοις Πυρὸς γέμουσαν ῥεύμασι δυσεμβόλοις Πᾶσαν στενάξαι· πένθεσι δὲ παρθένου, Σίτων ἄμοιρον διοτρεφὲς φθίνειν γένος, Ὅθεν θεὰς τιμῶσιν εἰς τὰ νῦν ἔτι. Ferunt quod alma Cereris olim filia, Sic fraudulentis rapta Ditis machinis, Et nigricantes inierit terrae specus, Materque perditam requirens anxie, Totum vagata sit per orbis ambitum. Tunc quae sub Aetnae collibus Trinacria Igni scatet, globosque jactat flammeos, Ingemuit omnis: dumque virgo plangitur, Gens Jovis alumna, egena victus tabuit. Hinc est, deas adhuc quod impense colunt. (Diodor. Sicul., init. l. V Bibliothec., p. 201 et seqq.) Sed Ovidius haec uberius stricta adhuc describit oratione. Duos autem tantum ex iis versus, quibus Cererem, cum ad Aetnam montem pervenisset, memoratas faces accendisse canit, nunc transcribemus: Illic accendit geminas pro lampade pinus, Hinc Cereris sacris, nunc quoque taeda datur. (Ovid., l. IV Fast., § 6.) Statius quoque in silvis hos ad Julium Menecratem scripsit duos versus: Tuque Actaea Ceres, cursu cui semper anhelo Votivum taciti quassamus lampada mystae. (Stat., l. IV, Sylv. Carm., penult.) Ad haec vero Claudianus tribus libris decantavit raptum Proserpinae, atque ipso libri primi initio faces illas et serpentes sic memorat: . . . . . Jam magnus ab imis Auditur strepitus terris, templumque remugit Cecropidum, sanctasque faces extollit Eleusis: Angues Triptolemi strident, et squamea curvis Colla levant astricta jugis, lapsuque sereno Erecti roseas tendunt ad carmina cristas. (Claudian., l. de Rapt. Proserp.) De his porro Cereris mysteriis, diebusque festis verba quoque fecit Lactantius, nosque etiam de his alibi egimus, pluresque, quos adire et legere poteris, citavimus scriptores, qui de illis data opera disputaverunt (Lactant. lib. I. div. Inst., cap. 21, pag. 119. tom. I. Apparat. lib. III. dissert. 1, cap. 9, art. 2, pag. 758; et Not. in lib. I Ambros, de Virgin. cap. 4. § 16) .
 
 
-[0636D] {#pl.3.0636d}
+[636D] {#pl.3.636d}
 Pergit Auctor noster: « Et quae Jovis, inquit, sacra sunt? Nutrix capella est, et avido subtrahitur infans, ne voretur, et Corybantum cymbalis, ne pater audiat vagitus, tinnitus eliditur. » Sed haec, quae de Jove ac ethnicis praedicabantur, festisque ejus diebus, a nobis superius (Supr., cap. 14, art. 3.) , atque insuper a mox laudato Ovidio satis explicata sunt (Ovid. lib. V Fastor., pag. 617 et seqq.) . Quamobrem id tantum observavimus haec non modo Jovis, sed ejus etiam matris Rheae sacra fuisse, quae ab eodem. Ovidio et Lactantio, uti suo loco videbimus, perspicue describuntur (Idem lib. IV Fastor., pag. 172 et seq. Lact., lib. I cap. 21, pag. 123) .
 
 
-[0637A] {#pl.3.0637a}
+[637A] {#pl.3.637a}
 Ad Dindymenae tandem Cybeles sacra venit Minucius: Sed « pudet, inquit, dicere. Adulterum suum infeliciter placitum, quoniam et ipsa deformis vetula et multorum deorum mater, ad stuprum illicere non poterat, exsecavit, ut deum scilicet faceret eunuchum. Propter hanc fabulam galli eam et semiviri sui corporis supplicio colunt. » Quamvis autem hanc, ut recte auctor noster ait, fabulam aliter Diodorus Siculus, Pausanias, Servius, aliter vero Ovidius atque Arnobius, ut infra ostendemus, enarraverint, nec Luciano tamquam omnino vera videatur, ab isto tamen hunc, quem verisimiliorem censet, exponitur in modum: « Attes genere quidem Lydus fuit, primus autem sacrorum ritus, quibus Rhea coleretur, tradidit: ac quibus Phryges, et Lydi, et Samothraces in sacris utuntur, ea omnia ab Atte acceperunt. Postquam enim ipsum castravit Rhea, vitam quidem virilem agere desiit, formam autem femineam assumpsit, vestemque muliebrem induit . . . Dicebat autem et de gallis, qui in templo sunt, quod galli Junoni quidem haudquaquam, Rheae autem castrari soleant, et Attem imitentur. » Tum deinde ille edisserit quomodo fierent galli, ac virilia eis amputarentur (Diodor., lib. III Biblioth. pag. 134; Pausan. lib. VII Arcadic. pag. 223; Serv., in lib. IX Aeneid. Virg. v. 135; Ovid., lib. IV Fast. § 3; Arnob., lib. adv. Gent. pag. 157 et seq.; Dissert. in Arnob., cap. 26, art. 1; Lucian. de Dea Syr. pag. 1501 et seqq. Ibid. pag. 1075) . Ex his autem quae audisti et ab eo alibi adhuc tradita sunt, Minucii nostri narratio plane confirmatur atque illustratur.
 
 
-[0637C] {#pl.3.0637c}
+[637C] {#pl.3.637c}
 Praeterea ut Lactantium, Prudentium, aliosque quam plurimos mittamus, Augustinus qui haec mysteria Carthagine, « usque in hesternum, inquit, diem, » id est, ad suum usque tempus celebrata fuisse testificatur, de iis eadem rursus, atque ipsemet auctor noster, litteris mandavit: « Sacra sunt, ait, Matris deum, ubi Atys pulcher adolescens, ab ea dilectus, et muliebri zelo abscissus, etiam hominum abscissorum, quos gallos vocant, infelicitate deploratur » (Lactant., lib. I, cap. 21; Prudent. hymn. in S. Roman. sub fin.; August. lib. VI de Civitat., cap. 26, pag. 154) . Addit porro haec horrenda sacra, omni scenica obscoenitate turpiora, ab ipsis quoque observata fuisse Romanis (Ibid. pag. 182) . Quapropter Tatianus antea illud ethnicis vitio verterat: « Rhea, inquiebat, quam in Phrygii montibus Cybelem vocant, puerorum exsectionem propter Atym amatum ei puerum, instituisse ferunt » (Tatian., orat. cont. Graec., pag. 147) . Nec minus diserte, immo et magis dilucide Hieronymus de iisdem, ac Minucius, Romanis haec turpissima Cybeles mysteria suo adhuc tempore celebrantibus, sic loquitur: « Hi sunt quos hodie Romae Matri non deorum, sed daemoniorum servientes, gallos vocant, eo quod de hac gente Romani truncatos libidine, in honorem Atys, quem Eunuchum dea meretrix fecerat, sacerdotes illius manciparint. Propterea autem Gallorum gentis homines effeminantur; ut qui urbem Romam ceperant, hac feriantur ignominia (Hieronym., in cap. IV Oseae, v. 2) .
 
 
-[0638A] {#pl.3.0638a}
+[638A] {#pl.3.638a}
 Sed ab aliis ille arguitur quod hos castratos Matris deum seu Cybeles sacerdotes, natione Gallos fuisse putaverit. Vero etenim similius quibusdam videtur gallorum nomen illis impositum a viro nomine Gallo, qui, ut ait Stephanus, fuit primus forsitan Cybeles sacerdos. Alii sic nuncupatos putant a Gallo, Phrygiae fluvio, qui ex Celenis montibus in Sangarium influit. Et haec est non modo Herodiani (Herodian., lib. I, pag. 476) , verum etiam Ovidii opinio, quam hisce versibus exprimit: Cur igitur gallos, qui se excidere vocamus, Cum tantum a Phrygia Gallica distet humus? Inter, ait, viridem Cybelen altasque Celenas, Amnis in insana, nomine Gallus, aqua. Quilibet inde furit, procul hinc discedite queis est, Cura bonae mentis: qui bibit inde, furit. (Ovid., I. IV Fast., § 3.) Fluminis autem illius meminit Plinius, quem videre poteris, quemadmodum et Vossium, ac Lilium Giraldum de illa Cybeles et Atys fabula, de eorum mysteriis, illisque gallis disputantes. De his nos quoque, ac potissimum de illorum mysteriorum auctore alibi disputavimus (Plin. lib. XXXI Hist. Nat. cap. 2, pag. 779; Voss. I. I de Orig. et Progr. Idolol. cap. 20, pag. 78 et seqq.; Girald. syntag. IV Hist. deor.; Tom. 1 Apparat. lib. III. dissert. II, cap. 9, art. 2, pag. 758 et seqq) .
 
 
-[0638C] {#pl.3.0638c}
+[638C] {#pl.3.638c}
 Caeterum tametsi eadem, uti jam annotavimus, diceretur Isis, Ceres, Cybele, Rhea, Dindymene, ac Deorum mater, aliisque adhuc, ut Plutarchus et Strabo observant, nominibus appellaretur; constat nihilominus diversa fuisse sacra et festa, quae agebantur in Cereris Proserpinam quaerentis, ac Cybeles simul et Atydis memoriam (Plutarch. in Vita Caesar. pag. 111. Strab. lib. X. Geogr. pag. 169) . Sed quaecumque ea sint, evidentissime demonstrant falsam illorum divinitatem, atque gentilium eos colentium deplorandam caecitatem et amentiam.
 
 ### ARTICULUS III. De aliis superstitiosis et absurdis Gentilium ritibus, quibus plures sanguine suo libabant, ac vulneribus viriliumque excisione supplicabant, deosque ducebant vicatim mendicantes; de lupercis cruda hyeme nudis discurrentibus, obvios verberantibus ac pelles caedentibus; de Saliis pileatis, et scuta vetera circumferentibus.
 ARTICULUS III. De aliis superstitiosis et absurdis Gentilium ritibus, quibus plures sanguine suo libabant, ac vulneribus viriliumque excisione supplicabant, deosque ducebant vicatim mendicantes; de lupercis cruda hyeme nudis discurrentibus, obvios verberantibus ac pelles caedentibus; de Saliis pileatis, et scuta vetera circumferentibus.
 
 
-[0638D] {#pl.3.0638d}
+[638D] {#pl.3.638d}
 Neminem esse putamus, qui ex hactenus disputatis facile non intelligat quid sibi Minucius velit, cum absurdos planeque superstitiosos Romanorum falsos deos adorantium ritus insectatur, ac quemlibet ex illis hominem merito corripit: « Qui sanguine suo libat, et vulneribus suis supplicat . . . . . . aut cui exta sunt obscena demessa, quomodo deum violat, qui hoc modo placat; cum si eunuchos Deus vellet, posset procreare, non facere. » Nonne enim ille ibi et de Cybeles, uti proxime dicebamus, atque etiam de Bellonae, quemadmodum antea etiam animadvertimus (Supr. cap. 9, art. 2) insanis utique sacerdotibus disputat? Et certe Juvenalis de utrisque cecinit: . . . . Ecce furentis Bellonae, matrisque deum chorus intrat, et ingens Semiviri obsceno facies reverenda minori, Mollia qui rupta secuit genitalia testa Jam pridem, cui rauca cohors, cui tympana caedunt Plebeia, et Phrygia vestitur bucca tiara. (Juvenal., Satyr., V, circa med.)
 
 
-[0639A] {#pl.3.0639a}
+[639A] {#pl.3.639a}
 Nonne etiam Athenagoras de iisdem, etsi tam obscure de secundis quam perspicue de primis, dixit: Οἱ μὲν ἀποτέμνουσι τὰ αἰδοῖα, οἱ περὶ τὴν Ῥέαν . . . ἐῶ γὰρ τοὺς ταῖς μαχαίραις, καὶ τοῖς ἀστραγάλοις αἰκιζομένους αὐτοὺς λέγειν. « Alii pudenda exscindunt, qui conjuncti sunt Rheae: ut nihil dicam de illis qui cultris et flagellis nodatis seipsos discruciant? » (Athenag., Legat. pro Christian., pag. 29.) At, sicut ille soluto, ita Martialis stricto sermone dixit: Alba minus saevis lacerantur brachia cultris, Cum furit ad Phrygios enthea turba modos. (Martial., l. II, Epigramm., 85.) De Matris vero deum mystis Seneca: Non, si molles imitata viros, Tristi laceret brachia tecum, Quae turritae turba parenii Pectore rauco concita, buxum Ferit, ut Phrygium lugeat Atym. (Senec., Agamem., act., III, scen. 2.) Concinit utrique Juvenalis duobus his carminibus: Quid tamen exspectant, Phrygio quos tempus erat jam More supervacuam cultris abrumpere carnem? (Juvenal., Satyr., II, circ. fin.) Lucianus etiam, τὴν κεφαλὴν κάτωθεν ἐξ αὐχένος ἐλίσσοντες, τοῖς ξίφεσιν ἐτέμνοντο τοὺς πήχεις, καὶ τὴν γλῶτταν τῶν ὀδόντων ὑπερβάλλων ἑκαστος, ἔτεμνε καὶ ταύτην· ὥστε ἐν ἀνκρεῖ πάντα πεπλῆσθαι μαλακοῦ αἵματος. « Caput subtus guttur ligantes, ensibus lacertos feriunt, linguam insuper foris dentes extensam quisque incidit, ut brevi tempore omnia sanguine manarent. » (Lucian. in Luc. sive asin. pag. 660) . Apuleius vero ferrum illud anceps vocat, quo sua quisque brachia dissecabat, et, ut ait Tertullianus, hi galli et eorum princeps archigallus sanguinem impurum, castrando lacertos, libabat. Quamobrem Seneca apud Augustinum inde gentilium suorum deos sic exagitat. « Ille viriles sibi partes amputat, ille lacertos secat. Ubi iratos deos timent, qui sic propitios merentur? Dii autem nullo debent coli genere, si et hoc volunt. » (Apul. lib. VIII Metamorph. ante fin. pag. 141. Tertull. Apologet. cap. 23 et 25, pag. 24 et 27. August. lib. VII de Civit. cap. 10, pag. 159) . Recte ergo Minucius de his, atque Bellonae etiam forsitan consecratis, similiter argumentatur.
 
 
-[0639D] {#pl.3.0639d}
+[639D] {#pl.3.639d}
 Sed caeci gentiles tantae deorum suorum contumeliae aliam adjiciebant, qui « mendicantes, » sicut ille pergit, « vicatim deos ducunt, » Cybeles videlicet, sive Matris Deum simulacrum. Tum enim turpi prorsus mendicitate quaslibet stipes colligebant aureas et argenteas, inquit Apuleius (Apulei. loc. cit.) , velὀβολοὺς καὶ δραγμὰς , « obolos et dragmas, uti ait Lucianus, ac quidquid unusquisque illis affatim largiebatur (Lucian.) loc. cit. Uno autem verbo a Dionysio Halicarnasseo appellantur μητραγυρτοῦντες, (Dionys. Halic. lib. II Antiq. Rom. p. 91) , ab aliis, ut alibi vidimus, μητραγύρτες, « sive stipem Matri deum colligentes. » Quamobrem a Tertulliano, sicut suo loco videbimus, nuncupatur « religio mendicans, » quae cauponas circuibat (Tom. 1 Apparat. pag. 784) . Quis autem non mirabitur hunc sordidissimum morem sacratioribus firmatum fuisse gentilium legibus? At Cicero tamen hanc, inter alias ad deorum cultum pertinentes, legem exhibet: « Praeter Ideae Matris famulos, eosque justis diebus, ne quis stipem cogito. » Eam sane ob causam non ausi sunt hunc ridiculum morem antiquare (Cic. lib. II de Legib. p. 335, lin. 14) . Paulo enim postea idem Cicero: « Stipem sustulimus, inquit, nisi eam quae ad paucos dies propria Ideae Matris, excepimus » (Idem pag. 338, lin. 20) . Idaea porro mater eadem est ac deum mater et Cybele.
 
 
-[0640B] {#pl.3.0640b}
+[640B] {#pl.3.640b}
 De Lupercis deinde haec proculdubio Minucius, nec plura scripsit: « Nudi cruda hyeme discurrunt. » Certis autem testibus si hoc tibi probari postules, ad manus nobis plures utique sunt. Primus siquidem obviam venit Livius, qui narrat institutum fuisse ab Evandro solemne ex Arcadia allatum, « ut nudi juvenes, Lyceum Pana venerantes, per lusum atque lasciviam currerent » (Liv. lib. I, § 5) . Deinde Aelius Tubero, a Dionysio Halicarnasseo citatus, eamdem tradidit hujus solemnitatis originem, in qua solebant juvenes, περιελθεῖν δρόμω τὴν κώμην γυμνοὺς, « nudos circa vicum cursitare, pudendis tantum recens mactatarum pecudum exuviis succinctis » (Dionys. Halic. lib. I. Antiq. Rom. pag. 67) . Huc etiam accedit Plutarchus, qui quidem opinatur hujus festi, quod Lupercalia vocabant, et juvenum cursus initium duci potuisse non tam ab Evandro, quam a Lupa, qua Romulus educatus fuerat. At fatetur juvenes nudos discurrisse, caecidisse scuticis albis obvium quemque, nec mulieres declinasse illorum verbera. (Plutarch. in Vita Romuli, pag. 31, et Quaestione Rom. pag. 280) . Alibi vero narrat M. Antonium unum ex his fuisse coram Caesare hunc in modum discurrentibus (Et in Vita Antonii, pag. 921) . Mulieres porro horum Lupercorum ictu ac verbere foecundas se fieri posse credebant. Audi, si velis, Ovidium haec decantantem: Nupta quid exspectas? Non tu pollentibus herbis Nec prece, nec magico carmine mater eris: Excipe fecundae patienter verbera dextrae, Jam socer optatum nomen habebit avi. (Ovid., l. II, Fast., § 9.) Sed hanc superstitionem ridet Juvenalis: Nec prodest agili palmas praebere luperco. (Juvenal., Satyr. II, ante fin.) Acrius autem Prudentius in eam invehitur: Quid illa turpis pompa? Nempe ignobiles Vos esse monstrat, cum Luperci curritis. Quem servulorum non reor vilissimum, Nudus plateas si per omnes cursitans, Pulset puellas verbere ictas lubrico. (Prudent., Hymn. in S. Roman.)
 
 
-[0641A] {#pl.3.0641a}
+[641A] {#pl.3.641a}
 Cur autem a Minucio « Cruda hieme » nudi discurrere dicantur, disces ex Plutarcho, qui locis jam citatis observat haec festa peragi mense februario, ac ipsa tertia post idus die, quemadmodum Ovidius his etiam cecinit versibus: Tertia post Idus nudos aurora lupercos Aspicit, et Fauni sacra bicornis erunt. (Ovid., lib. II, Fast. § 9.) Videsis adhuc Valerium Maximum et Morestellum (Valer. Max. lib. II, cap. 1, § 9; Morestel. dial. 6 de Fer. Rom.) .
 
 
-[0641B] {#pl.3.0641b}
+[641B] {#pl.3.641b}
 Tum deinde Minucius: « Alii, inquit, incedunt pilcati, scuta vetera circumferunt. » Nullus autem dubitandi locus est quin hi Salii sint, quos a Numa Pompilio institutos his Livius docet verbis: « Salios duodecim Marti Gradivo legit, tunicaeque pictae insigne dedit, et super tunicam aereum pectori tegumen coelestiaque arma, quae ancilia appellantur, ferre, ac per Urbem ire, canentes carmina cum tripudiis solemnique saltatu, jussit » (Liv. lib I, § 20) . De eodem etiam Numa Ovidius: Jam dederat Saliis (a saltu nomina ducunt) Armaque, et ad certos verba canenda modos. (Ovid., l. III Fast., § 2.) Ibi autem describit quomodo illa arma, quae « ancilia » et auctor noster, « scuta vetera, nuncupat, e coelo cecidisse ferantur. Unde Juvenalis canebat: Arcano qui sacra ferens nutantia loro, Sudavit clypeis ancilibus. (Juvenal., Satyr. II, sub fin.) At de his, atque etiam Lupercis mox dictis, Virgilius qui eos « pileatos, » ut ait Minucius, incessisse illis confirmat versibus: Hic exultantes Salios nudosque Lupercos, Lanigerosque apices, et lapsa ancilia coelo Extuderat. (Virgil., l. VIII Aeneid., v. 663 et seqq.) Videsis Servii in hos versus annotationes, ac plura apud Plutarchum, Dionysium Halicarnasseum, Valerium Maximum et alios (Plutarch. in Vita Numae pag. 98 et seqq.; Dionys. Halicar. lib. II Antiq. Rom. pag. 129; Valer. Max. lib. I, cap. 1, § 9) .
 
 
-[0641D] {#pl.3.0641d}
+[641D] {#pl.3.641d}
 Denique Minucius haec continenter adjecit: « Pelles caedunt, mendicantes vicatim deos ducunt. » At constat sane Matris deum sacerdotes, de quibus paulo ante egimus, his posterioribus verbis denotari. Verum in controversiam vocatur, ad quos illa priora, « Pelles caedunt, » referri debeant. Quidam enim suspicantur ea loco suo esse mota, ac post haec, « hyeme discurrunt, » reponenda. Quasi vero soli discurrentes Luperci pelles caederent? Quidni et Salii, aut « mendicantes, » qui teste Apulcio, cymbala et tympana pulsabant (Apul. lib. VIII Metamorp. pag. 143) ? Nihil ergo in Minucii textu sine codicis alicujus auctoritate mutandum. At certe nemo sanae mentis homo diffitebitur, quam recte ex dictis Auctor noster inferat falsam divinitatem eis ascribi, quos gentiles tam absurdis tamque indignis deorum nomine et dignitate superstitionibus venerabantur.
 
 ### ARTICULUS IV. De templis, quoram aditus vel semel tantum in anno, vel nemini umquam, vel numquam viris patebat; de quibusdam sacris caeremoniis, quae aut feminis aut servis interdicebantur, atque de aliis sacris, quae vel univira, vel multivira coronabat.
 
 
-[0642A] {#pl.3.0642a}
+[642A] {#pl.3.642a}
 ARTICULUS IV. De templis, quoram aditus vel semel tantum in anno, vel nemini umquam, vel numquam viris patebat; de quibusdam sacris caeremoniis, quae aut feminis aut servis interdicebantur, atque de aliis sacris, quae vel univira, vel multivira coronabat.
 Auctorem nostrum alios absurdos eorumdem Gentilium ritus exagitantem sequamur. « Quaedam, inquit, fana semel anno adire permittunt. » Tale proculdubio erat Eurimones fanum, de quo Pausanias. « Stato, ait, die Eurimones templum aperiunt; aperiri alio tempore mos patrius non est. Sacra eo die privatim ac publice fiunt. Mihi certe non contigit, ut eo tempore adessem, neque Eurymones simulacrum videre potui (Pausan. lib. VIII Arcad. pag. 271) . Tale etiam, eodem teste, Dyndimenae matris, de qua nos supra, sacrarium fuit. Nam ab ipso adhuc haec memoriae prodita legimus. « Die unico anniversario sacrarium Dyndimenae matris aperire solemne habent. Eo ipso die mihi ut adessem contigit. » Superius denique de Cereris et Proserpinae fano dixerat: « Huc feminis quovis tempore aditus patet, viris quotannis semel » (Sup. cap. 6, art. 2. Pausan. lib. VII, pag. 300. Idem Ibid. pag. 263) .
 
 
-[0642C] {#pl.3.0642c}
+[642C] {#pl.3.642c}
 Tum deinde auctor noster, « Quaedam, inquit, fana, in totum nefas visere. » At idem Pausanias, haec, quibus Minucii sententia corroboratur, de Aepyto Arcadum rege scriptum reliquit: « Cum in templum Neptuni, quod Mantineae est, penetrare esset ausus, quo nulli cuiquam homini hac ipsa etiam aetate fas est accedere, oculis primum captus, deinde non ita multo post e vita excessit. » Addit postea cum idem templum jussu Adriani Imperatoris reaedificaretur, omnes prorsus illius aditu prohibitos, ac memoratum Aepytum, qui illud ingrediendo religionem violaverat, marinae aquae vi subita obcaecatum, ac paulo post mortem obiisse. Nec prorsus omittendum, quod prius ab eodem Pausania litteris consignatum est: « Sunt Solis arae, Necessitatis, et Violentiae aedes, in quam ingredi fas esse negant. » (Pausan. lib. VIII. Arcad. pag. 240. Idem ibid. pag. 244. Idem lib. II, pag. 48.)
 
 
-[0642D] {#pl.3.0642d}
+[642D] {#pl.3.642d}
 Pergit Minucius: « Est templum, quo viro non licet introire. « Unum proculdubio illius modi sacrarium, uti Ciceronis contra Verrem utamur verbis: « Cereris est apud Catinenses eadem religione, qua Romae, qua in caeteris locis, qua prope in toto orbe terrarum. In eo sacrario intimo fuit signum Cereris perantiquum, quod viri non modo cujusmodi esset, sed ne esse quidem sciebant. Aditus enim in id sacrarium non est viris; sacra per mulieres ac virgines confici solent » (Cic. orat. 4, in Verr. pag. 178, lin. 21.) Quapropter Lactantius citatis ejusdem Ciceronis verbis ostendit, quaedam esse templa in quae ingredi viris non licebat. (Lactant. lib. II, cap. 4, pag. 159; et lib. III, cap. 20, pag. 307) .
 
 
-[0643A] {#pl.3.0643a}
+[643A] {#pl.3.643a}
 De Cereris autem Mysiae sacrario, ac festis diebus, isthaec memorat Pausanias, quae ad Minucii nostri propositum nonnihil etiam facere possunt: « Festos, inquit, dies agitant septem, quorum tertio e templo viri omnes exeunt, mulieres vero intus relictae; ritu a majoribus tradito, nocturnum peragunt sacrum. Neque vero viros tantum excludunt, sed canes etiam masculos ejiciunt. Postero die revisunt feminas in templo viri, multoque cum risu ultro citroque sales et dicta jaciuntur » (Pausan. lib. VII, in fin. pag. 236.)
 
 
-[0643B] {#pl.3.0643b}
+[643B] {#pl.3.643b}
 Quid plura? Dionysius Halicarnasseus monitos nos fecit nefas viris fuisse in Vestae fano pernoctare. Neque etiam illis in Bonae deae templum ullus, sicut Macrobius, Plutarchusque testantur, patebat aditus. Addit vero iste quotiescumque mulieres quacumque in domo festum illius agerent, ea omnibus viris, atque ipsius etiam domus domino plane cedendum. Quapropter Cicero tota eloquentiae suae vi in Clodium, cujus etiam Plutarchus loco citato meminit, invenitur, quod ea sacra aspexerit ac violaverit, quae viri ne imprudentis quidem oculis conspici fas erat. (Dionys. Halicar. lib. II, Antiq. Rom., pag. 127; Plutarch. Quaest. Roman. pag. 268; Macrob. lib. I. Saturnal. cap. 12; Plutarch. in Vita Caesaris, pag. 713; Cicer. orat. 30, de Aruspic. respon., pag. 435, lin. 6 et seq. et orat. 29, pag. 420, lin. 28.)
 
 
-[0643C] {#pl.3.0643c}
+[643C] {#pl.3.643c}
 Scriptoribus autem Graecis ac Latinis concinunt poetae, et Tibullus quidem hoc versu: Sacra Bonae maribus non adeunda deae. (Tibull., l. I, Eleg., 6.) Propertius quoque his duobus carminibus: Femineae loca clausa deae, fontesque piandos, Impune et nullis sacra retecta viris. (Prop., l. IV, Eleg., 10.)
 Neque viros tantum, sed illorum etiam imagines inde exclusas fuisse auctor nobis est Seneca (lib. XVI, epist. 2, pag. 404) , et Juvenalis his versibus: . . . Ubi velari pictura jubetur, Quaecumque alterius sexus imitata figuram est. (Juven., Satyr. 6, v. 339)
 
 
-[0643D] {#pl.3.0643d}
+[643D] {#pl.3.643d}
 At vicissim feminis quaedam virorum sacra adire non minus piaculum: « Nonnulla, ait rursum Minucius, absque feminis sacra sunt, » quia « Herculaneo, inquit A. Gellius, sacrificio abstinent » (Gell. lib. XI. Noct. Attic., cap. 6, pag. 586) . Rationem hujus interdicti hanc Macrobius reddidit: « Herculi, cum boves Geryonis per Italiae agros duceret, sitienti respondit mulier aquam se non posse praestare, quod feminarum deae celebraretur dies, nec ex eo apparatu viris gustare fas esset. Propter quod Hercules facturus sacrum detestatus est praesentiam mulierum, et Potito ac Pinario, sacrorum custodibus, jussit ne mulierem interesse permitterent. » (Macrob. lib. I. Saturnal. cap. 12) . Quamobrem canebat Propertius: Maxima quae gregibus devota est ara repertis, Ara per has, inquit, maxima facta manus: Haec nullis umquam pateat veneranda puellis, Herculis eximii ne sit inulta sitis. (Prop. l. IV, eleg. 10.) Juvenalis etiam: . . . . . . Sed more sinistro Exagitata procul non intrat femina limen, Solis ara deae maribus patet. (Juven., Satyr, II, v. 87.)
 
 
-[0644A] {#pl.3.0644a}
+[644A] {#pl.3.644a}
 De ejusdem adhuc Herculis caeremoniis haud dubie intelligendus est Minucius, cum inceptum sermonem sic prosequitur. « Servo quibusdam caeremoniis interesse piaculare flagitium est. » Tantum autem fuit illud scelus, ac diis adeo, uti somniaverant gentiles, odiosum; ut Potitii omnes in duodecim familias divisi, qui auctore Appio, sacra Herculis ad humile servorum ministerium transtulerant, intra annum extincti fuerint; ipse vero Appius post aliquot annos luminibus orbatus. Quamvis autem haec deorum vindicta falsa prorsus fictaque sanae mentis hominibus merito videatur; eamtamen ab Ethnicis tamquam omnino veram certamque venditatam esse testes sunt Titus Livius, Valerius Maximus, Auctor libri de Origine gentis Romanae, Aurelius Victor, Lactantius et alii (Liv. lib. I, § 8; Valer. Max. lib. I, cap. 1, § 17; Auct. libr. gent. Rom. pag. 504, Aurel. Vict. de Viris illustr. § 34; Lactan. lib. II. Institut. cap. 7, pag. 175) .
 
 
-[0644C] {#pl.3.0644c}
+[644C] {#pl.3.644c}
 Opinatur praeterea Meursius (Meurs., l. IV, Graec. feriatae, p. 800, tom. 7. Antiq. graecar.) ancillisque vetitum, ne ad thesmophoria, Cereris scilicet sacra accederent, atque in opinionis suae confirmationem hos Aristophanis, nullo tamen indicato loco, citat versus: . . . Σὺ δ ἄπιθ ὦ Θρᾶττ ἐκ ποδῶν, Δούλοις γὰρ οὐκ ἔξεστ ἀκούειν τῶν λόγων. . . . Tu vero abi, o ancilla, e medio; Servis enim non licet audire verba. Aristoph., concion., act. 3, v. 164.) In illius autem comoedia, Concionantes inscripta, inveniuntur. Quis ergo ex hactenus dictis, plane non perspiciat quo jure Lactantius dixerit Romae, et in plerisque aliis urbibus esse quaedam sacra, quae nefas erat a viris aspici, ac sceleratos haberi, qui Vestae, aut Bonae deae, aut Cereris aedem, tametsi ab ipsis viris fabricatam intraverint? (Lactant. lib. III. div. Inst., cap. 10, pag. 307.)
 
 
-[0644D] {#pl.3.0644d}
+[644D] {#pl.3.644d}
 Denique Minucius: « Alia sacra, inquit, coronat univira, alia multivira. » Recte quidem. Apud Tertullianum enim legimus: « Fortunae Muliebri coronam non imponit nisi univira, sicut nec matri Matutae, » id est, Ino filiae Cadmi, et Athamantis uxori, quam Graeci Λευκοθέαν vocabant. (Tertullian. lib. de Monog., cap. ult., pag. 688.) Scriptum quoque a Dionysio Halicarnasseo legimus ejusdem Muliebris Fortunae simulacrum non coronari vel a bis nuptis, vel a viduis, sed hunc honorem solis recens nuptis deferri. Servius quoque observat Fortunam illam Muliebrem, seu ejus simulacrum, non coronari a bis nuptis mulieribus (Dionys. Halicar. lib. VIII Antiq. Rom. pag. 526; Serv. in lib. IV. Aeneid. Virg. v. 19) .
 
 
-[0645A] {#pl.3.0645a}
+[645A] {#pl.3.645a}
 Caeterum quis adeo hebes obtususque esse potest qui ex his, quae hactenus exposuimus, non protinus intelligat quam impia, crudelia et absurda fuerint, sacra, festa, mysteria; quam superstitiosi, ridiculi, infames ritus, quibus Ethnici deos suos colere arbitrabantur? Qui enim nisi plane fictitii dii, et hominibus recta ratione praeditis deteriores, pati poterant se tam impio absurdoque cultu honorari? Nullum itaque esse putamus, qui inde, atque ex omnibus, tota hac in dissertatione disputatis, apertissime non videat quam certo et evidenter Minucius demonstraverit nuntium his nefandis ritibus, totique gentilium religioni esse remittendum, ac christianam Religionem, quae nihil nisi rectum, pium, et sanctum docet, ab omnibus suscipiendam esse et amplectendam.
 
 ### CAPUT XXIII. DE QUODAM LIBRO, QUEM MINUCIUS SE SCRIPTURUM PROMISISSE VIDETUR, AC DE QUIBUSDAM LOCIS OBSCURIS, NONNULLISQUE SCRIPTORIBUS ET ATHEIS AB ILLO MEMORATIS.
 
 
-[0645B] {#pl.3.0645b}
+[645B] {#pl.3.645b}
 CAPUT XXIII. DE QUODAM LIBRO, QUEM MINUCIUS SE SCRIPTURUM PROMISISSE VIDETUR, AC DE QUIBUSDAM LOCIS OBSCURIS, NONNULLISQUE SCRIPTORIBUS ET ATHEIS AB ILLO MEMORATIS.
 
 ### ARTICULUS PRIMUS. Utrum Minucius scripserit librum de Fato, aut eum se editurum promiserit? et obscura quaedam explicantur Minucii loca, ubi de marinis ad Ostia Tiberina lavacris, de feriis forensibus et autumnitate; quid substrata navibus robora, quis puerilis testarum in mare jaculationibus ludus, sive epostracismus; quid soles alii atque alii, ac de nebulis, nubibus, fulgure, fulmine, et Lunae laboribus.
 ARTICULUS PRIMUS. Utrum Minucius scripserit librum de Fato, aut eum se editurum promiserit? et obscura quaedam explicantur Minucii loca, ubi de marinis ad Ostia Tiberina lavacris, de feriis forensibus et autumnitate; quid substrata navibus robora, quis puerilis testarum in mare jaculationibus ludus, sive epostracismus; quid soles alii atque alii, ac de nebulis, nubibus, fulgure, fulmine, et Lunae laboribus.
 
 
-[0645C] {#pl.3.0645c}
+[645C] {#pl.3.645c}
 Gentilium de fato errorem ubi rejicit Minucius, ibi de illo se aliquando fusius disputaturum pollicetur? « Ac de fato, inquit, satis, vel si pauca pro tempore, disputaturi alias et uberius et plenius. » Utrum autem fidem liberaverit suam, dictu non facile est. Fatetur siquidem Hieronymus publicam in lucem prodiisse inscriptum ipsiusmet Minucii nomine de Fato librum, seu dialogum, sed qui ab Octavii stylo discrepare sibi videbatur. Quis igitur hunc esse, quem se scripturum auctor noster polliceri visus est, asserere audebit? Et id quidem ut planius fiat, audiendus est Hieronymus: « Alius, ait, liber sive potius dialogus, sub nomine ejus fertur de Fato, vel contra Mathematicos, qui cum sit et ipse diserti hominis, non mihi videtur cum superioris libri, » Octavii scilicet, « stylo convenire. » Neque id semel dixisse contentus, ad Magnum haec rursus de eodem libro scripsit: « Minucius Felix, causidicus Romani fori, in libro cui titulus Octavius est, et in altero contra Mathematicos, si tamen inscriptio non mentitur auctorem, quid gentilium scripturarum dimisit intactum? » (Hieronym. Catal. scrip. eccl. § 68. Idem Epist. 83 ad Mag. pag. 665.) At si Hieronymus tam solers et perspicax librorum indagator, hunc quem legerat librum, Minucii nomen falso praetulisse censuit, qua ratione aliud de illo nos, quorum in manus non venit, feremus judicium?
 
 
-[0646A] {#pl.3.0646a}
+[646A] {#pl.3.646a}
 Admirationem vero quibusdam is sane movebit, qui contendit Minucium Felicem, maxima argumenti hujus tractandi difficultate deterritum, non stetisse promissis, ne aliquid temere definire cogeretur. Ab hac enimvero insulsa ostentatione aut dissimulatione plane abhorrebat Minucius noster, cujus singularis, uti vidimus, modestia, candorque animi toto in Octavii libro emicat.
 Alii autem opinantur citatis ejus verbis nihil promissum, sed suspensos tantum retineri auditorum animos. Nam Minucius haud plane absimili modo dixerat: « Multa ad haec suppetunt, ni festinet oratio. » Quae enim, inquiunt, plura Minucius uno, quam alio loco promisit? Sed dissimulare non possumus promissionem prioribus potius, quam posterioribus verbis exprimi. De hoc porro sive numquam edito, sive jam a longo tempore deperdito opere nihil nobis amplius succurrit.
 
 
-[0646B] {#pl.3.0646b}
+[646B] {#pl.3.646b}
 Ad ea itaque veniamus Minucii verba, quae obscuritatis aliquid habere videntur. Libri autem sui initio Octavium appellat fidelissimum suum conturbernalem, quia apud se, cum Romam veniebat, diversabatur, eratque ejus hospes. Cum eo autem ac Caecilio marinas ad Ostia Tiberina balneas se petivisse testatur. At postea Augustinus ibi lavit, « quia » Graeci βαλανέιον, inquit, « dixerint, quod anxietatem pellat, » Minucius vero tradit eas siccandis corporis humoribus non parum esse utiles (Augustin. lib. IX. Confess. cap. 12) . Nonne autem hoc confirmari inde potest, quod Suetonius memoriae prodidit de Augusto Imperatore: « Quoties nervorum causa marinis Albulisque calidis utendum esset, hoc contentus erat » (Sueton. lib. II August. § 82) . At si nervi laxati, et humoribus remissiores facti, aquis marinis curari possunt, nonne dici etiam potest Minucium, ejusque socios eamdem ob causam usos esse Ostiensibus? De balneis porro libros habemus a medicis recens editos, quos consulere cuivis promptum est.
 
 
-[0646C] {#pl.3.0646c}
+[646C] {#pl.3.646c}
 Lavatum autem Minucius illuc ibat, « quo tempore ad vindemiam, inquit, feriae judiciariam curam relaxaverant. Nam et id temporis post aestivam diem in temperiem semet autumnitas dirigebat. » De his forensibus feriis haec canit Statius: Certe jam latiae non miscent jurgia leges, Et pacem piger annus habet, messesque reversae Dimisere forum, nec jam tibi turba reorum Vestibulo, querulique rogant exire clientes. (Stat., l. IV, Sylvar. ad Marcel., v. 36 et seqq.)
 
 
-[0646D] {#pl.3.0646d}
+[646D] {#pl.3.646d}
 Post haec Valentinianus Junior et Theodosius Magnus harumce feriarum spatium duobus mensibus circumscribi voluerunt, data anno 389 hac lege: « Illos tantum feriarum dies fas erit, quos geminis mensibus ad requiem laboris indulgentior annus accepit aestivis fervoribus mitigandis et autumni foetibus decerpendis. » Vide, si velis, Gothofredi in hanc legem ac Tiraquelli in Alexandri libros annotationes, et aliorum in l. 1 ff. de Feriis. Caeterum nomine, « autumnitas, » non solus Minucius noster, sed Cato etiam et Arnobius utuntur (Cod. theodos., titul. de Feriis, leg. 2, tom. I, p. 121; Alex., lib. III Genial. Dier., cap. 20; Cat., lib. de Re Rust., cap. 5 et 158) . Scaliger vero alicubi animadvertit hoc nomine significari fructum autumnalem, eoque probat disticho: Cape hanc caducam Liberi mollem dapem De fronde Bromiae autumnitatis uvidam. (Scalig. not. in Varr. lib. V de Ling. latin. p. 79.)
 
 
-[0647A] {#pl.3.0647a}
+[647A] {#pl.3.647a}
 Testatum deinde Minucius facit se ad id loci venisse, « ubi subductae naviculae, substratis roboribus, a terrena labe suspensae quiescebant. » Quae autem fuerint illa substrata robora, si quis nauticarum rerum scientia parum imbutus a nobis postulet, respondebimus fuisse quercea, longa, rotunda, ac durissima ligna, sive ut quidam loquuntur, fustes teretes, vel trabes, quibus naves ad littus aut portum tractae elevabantur a terra, ne putrescerent, et iisdem in pelagus postea revehebantur. Ea porro robora a Graecis, uti a Polluce et Suida observatum,φάλαγγες , et φαλλάγγες, vocabantur, a Latinis vero pulvini, sicut Isidorus his verbis significavit: « Pulvini sunt machinae, quibus naves deducuntur, et subducuntur » (Poll. Onomast. lib. VII, cap. 33, § 9, pag. 371, et lib. X, cap. 31, pag. 492; Suid. ad φάλαγγες, Isidor. lib. XX, cap. 2) . Unde Horatius canebat: Solvitur acris hyems grata vice Veris et favoni; Trahuntque siccas machinae carinas (Horat., l. I, Ode, 4.)
 
 
-[0647C] {#pl.3.0647c}
+[647C] {#pl.3.647c}
 Si quis tamen substrata robora, quibus naves quiescebant, a machinis quibus trahebantur, distinguenda esse velit, id si ille probaverit, illico cedemus.
 Eo porro loci Minucius nocte cum duobus sociis suis vidit « pueros certatim gestientes, testarum in mare jaculationibus ludere » . Puerilis ille ludus est, qui ab eo non minus brevi, quam eleganti narratione describitur. A Graecis vero appellatur, ἐποστρακισμός atque a P. Julio Polluce sic explicatur: ὁ δὲ ἐποστρακισμός. &sbOgvgr;στρακον τῶν βαλαντίων κατὰ τοῦ ὕδατος ἐπιπολῆς ἀφιᾶσιν, ἀριθμοῦντες αὐτοῦ τὰ πρὸ τοῦ καταδῦναι πηδήματα ἐν τῆ ὑπὲρ τὸ ὕδωρ ἐπιδρομῆ. ἐκ γὰρ τοῦ πλήθους τῶν ἀλμάτων ἡ νίκη τῶ βάλλοντι. « Epostracismus. Testulam marinam in aquae superficiem mittunt, numerantes ipsius saltus in aquae superficie factos ante submersionem; ex saltuum enim multitudine jacienti victoria ascribitur » (Poll. lib. IX. cap. 7, pag. 444) . Brevius Suidas: ἐποστρακίζειν. παιδία τις, ἣν παίζουσιν οἱ παῖδες, ὄστρακα ἀφιέντες εἰς θάλασσαν. « Ostracis seu testulis ludere. Ludus quidam, quem pueri ludunt, ostracam seu testulam in mare projicientes » (Suid, ad v. ἐποστρακίζειν). Videsis Eustathium in Homeri Iliadem Σ seu 18.
 
 
-[0647D] {#pl.3.0647d}
+[647D] {#pl.3.647d}
 Postea Caecilius, Academici de vero Deo ejusque providentia dubitantis personam indutus, pro certo ponere conatur omnia sine ullo Deo, in seipsa revolvi, ac « congregatis ignium seminibus Soles alios atque alios semper splendere, sic exhalatis terrae vaporibus, nebulas semper adolescere, quibus densatis coactisque, nubes altius surgere, iisdem labentibus, pluvias fluere, flare ventos, grandines increpare, vel nimbis collidentibus, tonitrua mugire, rutilare fulgura, fulmina praemicare. » Garriebat itaque absque ullius divinae providentiae motu haec omnia naturalibus suis causis effici. Sol quippe congregatis ignium seminibus fovetur, semperque splendet. Soles autem alios atque alios dicere maluit, quia Sol novis semper ignium seminibus acceptis, novus alterque quotidie videtur renasci. Poetis autem insolens non est, ut soles plurali numero pro Sole dicant. Omnium instar nobis sit Virgilius, qui cecinit: . . . . . . . . Saepe ego longos Cantando puerum memini me condere soles. Alio itidem in libro: . . . . . . . . Glebasque jacentes Pulverulenta coquat matur solibus aestas. (Virgil., Ecl., IX, v. 51, et lib. I, Georg., v, 65.)
 
 
-[0648B] {#pl.3.0648b}
+[648B] {#pl.3.648b}
 Solis autem nomine si diem a Caecilio, sicut ibi a Virgilio, significari velis, non multum quidem repugnabimus. Nam major vis inde argumento ejus accederet, quod tamen ab Octavio prorsus eversum esse supra ostendimus.
 De nebulis porro, nubibus, aliisque meteoris ab eodem Caecilio memoratis, legere poteris ex antiquis scriptoribus Aristotelem, Laertium, Plinium, Lucretium, Senecam; ex recentioribus vero Cartesium, Gassendum, Antonium le Grand, et alios, qui de his data opera disputaverunt (Aristot. lib. I. Meteor. cap. 4. et seqq.; Laert. lib. X. § 99; Plin. lib. II. Hist. Natur. cap. 42. et seq.; Lucret. lib. VI; Senec. lib. II. Nat. Quaest. cap. 12. et seqq.; Cart. lib. de Meteor.; Gass. Syntag. vitae Epic. art. 2, § 4, cap. 9. et seqq.) .
 
 
-[0648C] {#pl.3.0648c}
+[648C] {#pl.3.648c}
 Octavius postea asserit divinam providentiam in eo emicare, quod luna « mensem auctu, senio, labore circumagat. » Varios siquidem Ethnici fingebant lunae labores, atque eum in primis, cum incantationibus defectum pati stulte arbitrabantur. Quamobrem aeris tinnitu, aliisque sonitibus, ac magnis clamoribus conabantur laboranti ita succurrere, ut incantationes non audiret. Unde Juvenalis de clamosa muliere canebat: Una laboranti poterit succurrere lunae. (Juven., Sat. VI, post med.) Statius vero illos aeris sonitus sic describit et irridet: . . . . . Attonitis quoties avellitur astris Solis opaca soror, procul auxiliantia gentes Aera crepant, frustraque timent. (Stat., lib. VI Thebaid., post med.) Livius autem narrat coeptum ab Annibale praelium « aeris crepitu, qualis in defectu lunae silenti nocte cieri solet » (Liv. lib. XXVI. § 5) . Denique ne in re aperta longiores simus, hos tantum adjiciemus Virgilii versus: . . . Coelique vias et sidera monstrat, Defectus solis varios, lunaeque labores. (Virgil., l. II Georg., v. 478.) At contra hanc ridiculam superstitionem saepius invehuntur sanctissimi Ecclesiae Patres, ac praecipue Maximus Taurinensis, in quodam sermone de Lunae defectu, quem ex Ambrosii ejecimus Operibus, ubi falso ejus nomine editus fuerat (Ambros. Append. pag. 377) . Minucius vero haec adversus Ethnicos urget, ut eorum errorem, simulque divinam Providentiam ex lunae incrementis et decrementis ostendat.
 
 ### ARTICULUS II. De citatis a Minucio quibusdam scriptoribus, Nepote, Cassio, Thallo, Diodoro, et atheis Theodoro, Diagora, ac Protagora.
 
 
-[0649A] {#pl.3.0649a}
+[649A] {#pl.3.649a}
 ARTICULUS II. De citatis a Minucio quibusdam scriptoribus, Nepote, Cassio, Thallo, Diodoro, et atheis Theodoro, Diagora, ac Protagora.
 Tota Minucii disputatio tametsi variis potissimum, sicuti monuimus, rationum momentis nitatur, plurimos nihilominus, celebris apud Ethnicos nominis, scriptores, variis illorum opinionibus plane penitusque repugnantes, citavit. Quatuor autem in uno eodemque loco ab illo appellantur, Nepos, Cassius, Thallus, ac Diodorus haud dubie Siculus, a Justino Martyre non minimis laudibus exornatus ob Bibliothecae historicae libros, qui graece et latine editi omnium manibus teruntur (Justin., Cohortat. ad Graec. pag. 10) .
 
 
-[0649B] {#pl.3.0649b}
+[649B] {#pl.3.649b}
 Primus vero ex his scriptoribus nominatur Cornelius Nepos, qui sicut A. Gellius perhibet, scripsit Ciceronis amici sui Vitam, et libros de Viris illustribus, Exemplorum, atque Chronicorum (Gell. lib. XV Noct. Attic., cap. 28; lib. I, cap. 18; lib. VII, cap. 18; et lib. XVII, cap. 21) . Saepe etiam laudatur a Plinio, ac Augusto imperante, obiisse, et in Chronico Eusebiano tunc floruisse dicitur. Ab eodem autem Plinio vocatur, « Padi incola » (Plin., l. IX, cap. 39, pag. 343; et lib. X, cap. 33, p. 411. Chron. Euseb., ad ann. 4 Augusti. Plin. l. VI, cap. 9, pag. 373) . Quapropter a Catullo, « unus Italorum, » his appellatur versibus, quibus suum librum ei misit dedicavitque: Cui dono lepidum novum libellum Arido modo pumice expolitum Corneli, tibi namque tu solebas Meas esse aliquid putare nugas, Jam tu cum ausus es, unus Italorum Omne aevum tribus explicare chartis Doctis, Jupiter, et laboriosis. (Catull., init. lib. I, pag. 1.) Neque est quod te moveat Ausonius, qui hos Catulli versus citando, Nepotem Gallum ibidem nuncupavit: Nec doctum minus, nec magis benignum Quam quem Gallia praebuit Catullo. (Auson., Edv. 7 ad Drepan.) Non enim testi suo contradixit, sed Galliam indicat Togatam, quae eadem ac Italia Transpadana est. Alibi vero citat ejusdem « Nepotis Chronica » (Idem epist. III ad Probum. P. P.) . Denique Lactantius illius ad Ciceronem, et contra ejus de philosophia opinionem scribentis verba transcripsit. Videsis Suetonium, Vossium, et plura quae ab illo post editam excellentium virorum vitam observata sunt (Lactant. lib. III Instit., cap. 15, pag. 282. Suet. lib. I, § 56, et lib. II, § 77. Voss. de Hist. latin., lib. I, cap. 14 .
 
 
-[0650A] {#pl.3.0650a}
+[650A] {#pl.3.650a}
 Cassius, cognomento Hemina, vixisse fertur C. Cornelio Lentulo, et L. Mummio Achaico Coss., anno. V. C. 608, atque a Plinio appellatur « vetustissimus auctor Annalium. » Sed ibi quidam legi volunt « verissimus, » non vetustissimus, ut pote qui vix 70 annis Plinio antiquior fuerit; « Cassius » autem « Hemina » vocatur a Macrobio, qui secundum citat Historiarum ejus librum, atque a Solino Hemina simpliciter appellatur (Plin. lib. XIII Hist. Natur., cap. 18, pag. 84; Macrob. lib. I Saturnal., cap. 16, pag. 247; Solin. Polyhist., cap. 2, pag. 13) . Difficile ergo dictu cur a Tertulliano cognominetur. « Cassius Severus. » De eodem quippe, atque Minucius noster, proculdubio loqui videtur. Sed de hoc Tertulliani loco in nostra de ejus libris dissertatione agendum (Tertull. Apolog. cap. 10, pag. 12) .
 
 
-[0650B] {#pl.3.0650b}
+[650B] {#pl.3.650b}
 Thallus porro Graecus scriptor fuit, quem Africanus apud Eusebium res Syriacas scripsisse testificatur. Mentionem ejus fecerunt Justinus Martyr, Theophilus Antiochenus, ac post hunc Lactantius, et in Chronico graeco Eusebius (Euseb. lib. X Praepar. Evang. cap. 10, pag. 489; Theophil. III, ad Autol. pag. 139; Lactant. lib. I Instit. cap. 23, pag. 132; Euseb. lib. I Chron. pag. 14) .
 Tres praeterea impietate sua famosos citavit Caecilius, Theodorum, Diagoram, et Protagoram. At « Theodorus, » uti ille ait, « Cyrenaeus, » sive Cyrenaicus, « vel qui prior Diagoras Melius; qui uterque nullos deos » esse asseverabant. Nonne autem ibi more suo secutus est Ciceronem, qui de utroque dixerat: « Nullos deos esse omnino Diagoras Melius, et Theodorus Cyrenaicus putaverunt. » Rursum vero paulo post: « Diagoras atheos qui dictus est, posteaque Theodorus, nonne aperte deorum naturam sustulerunt? » (Cicer. lib. I de Natur. Deor., pag. 195, lin. 40; ibid. pag. 204, lin. 32.) Videsne his latini Oratoris verbis colligi posse cur Minucius consulto addiderit: « Vel qui prior Diagoras? » Nam aperte Cicero hunc Theodoro antiquiorem fuisse significat. Et certe in Chronico Eusebiano ad annum 1535 legimus: « Diagoras agnoscitur, et sectatores ejus physici philosophi. » Et ad annum 1549: « Diagoras atheus plurimo sermone celebratur. » Postea vero ad annum 1697, « Theodorus atheos cognoscitur. » Quamvis ergo annorum ordo non satis accurate in hoc Chronico notatus fuerit, inde tamen haud incerto colligitur Diagoram esse Theodoro antiquiorem.
 
 
-[0650D] {#pl.3.0650d}
+[650D] {#pl.3.650d}
 De tertio autem ejusdem impietatis accusato Caecilius sic loquitur: « Abderitem Protagoram Athenienses viri consulte potius quam profane de divinitate disputantem, et expulerunt suis finibus, et in concione ejus scripta deusserunt. » At haec etiam proculdubio hausta sunt ex Cicerone, qui cum dixisset Protagoram palam asseruisse se nihil omnino de diis habere « quod liqueat an sint, vel non sint, qualesve sint, » haec paulo post adjecit: « Abderites Protagoras cum in principio libri sui sic posuisset: De diisque ut sint, neque ut non sint, habeo dicere: Atheniensium jussu, urbe atque agro est exterminatus, libri ejus in concione combusti » (Cicer. lib. cit. pag. 200, lin. 3; ibid. pag. 204, lin. 33) ; vel ut ait Laertius,κατέκαυσαν ἐν τῆ ἀγορᾶ ὑπὸ κήρυκα , « cremati sunt in foro sub praeconis voce. » Suidas vero simpliciter,ἐκαύθη , « cremati sunt » (Laert. lib. IX in Vita Protag. § 52; Suid. ad V. Πρωταγόρας.) . Citata porro a nobis Ciceronis verba a Minucio transcripta legimus, ac similiter dictum incertam, ancipitem ac dubiam fuisse illius de diis opinionem. Verumtamen Epiphanius diserte asserit hunc Protagoram non modo dubitasse utrum dii essent, sed plane penitusque negasse: ἔφη μὴ θεοὺς εἶναι, μηδὲ ὅλως θεὸν ὑπάρχειν, « Deos negabat, ac divinitatem omnem funditus tollebat » (Epiphan. Exposit. fid. § 9, pag. 1088) . Quid igitur, inquies? Idemne est deos negare, ac de illis dubitare? At si non idem prorsus censes, huic certe quam proximum dixeris, necesse est. Nam de hoc ipso Protagora scriptum ab Eusebio legimus: Πρωταγόρας ἄθεον ἐκτήσατο δόξαν. Λέγεται γοῦν τοιᾶδε κεχρῆσθαι εἰσβολῆ, ἐν τῶ περὶ θεῶν; οὐκ οἶδα οὕθ ὥς εἰσιν, οὔθ ὡς οὔκ εἰσιν, οὔθ ὁποῖοί τινες ἰδίαν. « Protagoras athei opinione laboravit, cujus hic, in suo de diis opere, primus est in illam disputationem ingressus: Diine sint, an non, inquit, quave forma illi sint, equidem nescio » (Euseb. lib. XIV Praepar. Evang. cap. 2, pag. 720) . Theodoretus vero ex citatis his ipsis Protagorae verbis concludit:τοὺς ἀμφιβόλους περὶ τοῦ Θεοῦ, καὶ ἀπιστους λόγους , illius « ambiguos de Deo, infidosque » fuisse « sermones » (Theodoret. serm. 2. de Princip. pag. 505, et serm. 6 de Provident. pag. 561) . Caeterum Caecilio Academicorum sectatori placebat haec intoleranda prorsus dubitatio. Quamobrem asserere non verebatur illum « consulte potius, » hoc est, de divinitate magis prudenter disputasse, « quam profane, » sive contra ipsam, uti putabant, religionem ac veritatem, atque idcirco injuste ab Atheniensibus condemnatum. Sed Minucius insanam prorsus ejus temeritatem acriter, sicut vidimus, ac pro merito repressit. Denique de illo Protagora, aliisque duobus atheis in superiori Apparatus nostri tomo aliquid, de aliis vero Scriptoribus, in isto Minucii nostri libro citatis, hac in dissertatione, ubi occasio sese obtulit, jam disputavimus (Tom. I Apparat. lib. III, dissert. I, cap. 11, art. 5, pag. 785, et seqq.) .

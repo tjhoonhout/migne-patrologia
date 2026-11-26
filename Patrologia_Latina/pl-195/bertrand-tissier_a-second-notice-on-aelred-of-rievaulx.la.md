@@ -1,32 +1,31 @@
 ---
-id: pl.195.8597
-sigla: pl.195.a-second-notice-on-aelred-of-rievaulx
+id: pl.195.8597.la
+work: pl.195.8597
 title: "A second notice on Aelred of Rievaulx"
-work: "A second notice on Aelred of Rievaulx"
 creator: "Bertrand Tissier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 195"
-columns: "195–0207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 195"
+columns: "195–207"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8597.xml)"
 status: current
-anchors: "sigla.reference — {#pl.195.colN}"
+anchors: "migne-column — {#pl.195.colN}"
 ---
 
 # A second notice on Aelred of Rievaulx
 
 **Author**: Bertrand Tissier  
 **Series**: PL 195  
-**Columns**: 195–0207  
-
+**Columns**: 195–207  
 [195] {#pl.195.195}
 Notitia altera
 NOTITIA ALTERA.(D. B. TISSIER, Biblioth. Patr. Cisterc., Bonofonte, 1662, in fol., tom. V, pag. 160.)
 Quis fuerit hic Ailredus, seu Aelredus, disce ex Pitseo lib. De illustribus Angliae scriptoribus, aetate 12 ad annum 1166, ubi haec de illo habet: « Aelredus nobilibus in Anglia parentibus natus, ab ipsa tenera aetate in timore Dei et bonis studiis sollicite educatus, a primis annis adolescentiae suae didicit jugum Domini portare; semper innocens vitae, scelerisque purus. Crescente cum annis pietate et doctrina factus est ordinis Cisterciensis monachus, in quo solitariae vitae genere rerum coelestium contemplationi ita se dedidit, ut inter suos, tanquam luna inter stellas minores emineret. Nec tamen interea sacrarum litterarum studium neglexit, nec aliarum scientiarum cognitionem amisit. Unde tantis virtutum ornamentis insignitus, primum communi suorum suffragio Rievallensis abbas electus est, qui locus Eboracensis dioecesis est: nec multo post tempore ad aures Davidis Scotorum regis hominis fama pervenit; eumque rex sibi fecit familiarissimum, quamvis ille mundanos libenter fugeret honores, et varias dignitates ecclesiasticas, adeoque episcopatum aliquando recusaverit, ut ad divinarum rerum contemplationem fieret expeditior, et Evangelii praedicationi liberius vacare posset. Frequens erat in volvendis S. Augustini libris; in quibus ejus Confessiones prae caeteris omnibus mirifice placebant. Erat in scriptis, dictis, factis, omnique vitae ratione sancti Bernardi diligentissimus imitator. Mitis, mansuetus, humilis, modestus, pius, temperans, castus, et qui in se, et cum aliis, et inter omnes pacem et concordiam, supra quam dici vel cogitari potest, amabat, conciliabat, fovebat. Tam in omnibus et cum omnibus pacificus, ut eo nomine merito beatus dici, et optimo jure filius Dei posset vocari. » Haec Pitseus, qui mox enumerat ejus opuscula, de quibus et nos statim dicturi sumus. Ex ipsius autem Aelredi praefatione in Speculum, apparet eum ante conversionem aeconomum seu dapiferum regis, vel alicujus principis fuisse, aut simile aliquod munus obiisse; cum dicat, se de coquinis ad eremum venientem, locum, non officium mutasse; quia scilicet cum haec scriberet, monasterii sui, ut hinc colligitur, aeconomum seu dispensatorem agebat. Rievalle migravit ab hoc saeculo anno salutis humanae 1166, pridie Idus Januarii, vitae suae anno 57, sub Henrico II Anglorum rege sanctorum ascriptus tandem numero, ut tradunt Molanus in notis ad Usuardum, Missalis veteris Cisterciensis ordinator, qui inter beatos et sanctos ordinis ei dant locum; Joannes abbas, in suo Catalago sanctorum; Trithemius lib. De scriptoribus ecclesiasticis; Arnoldus de Wion, Ligni Vitae lib. I, cap. 47; Petrus Calzelarius, Guillelmus Eysengreinus, Pitseus, Richardus Gibbonus, Miraeus, et novissime P. Chrysostomus Henriquez in Fasciculo sanctorum ordinis Cisterciensis et in Menologio. Refert ex codice manuscripto Cisterciensi Manrique haec verba de Aelredo: « Ejus solemnitas in octavis Epiphaniae solemniter celebratur, juxta decretum capituli generalis anni 1276, quae et ego in codice antiquo Clarae-Vallis legi. Miror autem eumdem P. Henriquez in praedicto Menologio hujus auctoris mortem in annum 1220 referre; cum in Fasciculo eam cum aliis ad an. 1166 recte retulisset, et notasset, eum quandoque confundi cum alio auctore qui Edilbredus est appellatus, et obiit anno 1220. Certe noster Aelredus successit in abbatis dignitatem Guillelmo primo Rievallis abbati S. Bernardi discipulo (qui et primam in ordine epistolarum ejusdem Bernardi scripsit in medio imbre sine imbre, et mortuus est anno Domini 1148). De Aelredi transitu ab hoc saeculo loquitur Gilbertus ejus synchronus, serm. 41 in Cantica vicissim ab eo laudatus serm. 2 De oneribus. Aelredi opera recensent Pitseus, Henriquez, et alii, sed confuse; quaedam enim ter aut quater ponunt diversis titulis et inscriptionibus, ut sermones in Isaiam, sermones De oneribus, etc., cum sit idem opus. Postquam autem descripsi hujus sancti opera ipsa, inveni ea a P. Gibbono societatis Jesu theologo edita, magna tamen parte omissa, sermonibus scilicet per anni circulum, tam de tempore quam de sanctis, quos ex Clara-Vallensi codice exscripsi. Hos sequentur sermones De oneribus, et homilia De puero Jesu duodenui S. Bernardo falso ascripta: deinde Speculum charitatis tres in libros divisum: denique liber De amicitia, qui mutilus inter opera Augustini reperitur tomo IV. Hujus viri sancti, ut testantur auctores, eloquentiae Bernardinae prope par fuit: ac imprimis Nicolaus Rievallensis monachus, qui haec de eo cecinit: Inclytus Aelredus conditus aromate morum, Et mellis favus, et dulcedo fuit monachorum. Flore juventutis hunc regis regia fovit. Quaeque nociva procul animoque manuque removit. De Jericho venit in Jerusalem, duce Christo. Hic cito fructificat, spinas in lilia vertit. Sparsa recollegit, et in unum fracta redegit. Celsior hinc factus, post coelica praemia natus. Si libet, et fas est hic dicere, vera retexam: Nec reor ordiri quidquam de stamine falsi. Maurus erat maturis moribus, et Benedictus Exemplo, similis Bernardo caelibe vita. Virtutum specimen, vitiorum scopa, decusque Ordinis, et speculum, via pacis, fibula legis. Praetulit exuvias Pauli Hieronymus auro, Craesi, nostra pari decoratur gemma nitore. Intitulant alios praeconia multa, sed ipse Pacificus Salomon fuit, et mansuetus ut agnus. Antiquo de consilio, non multa revolvo.
 
 
-[0207] {#pl.195.0207}
+[207] {#pl.195.207}
 Idem in alio epigrammate, haec de tribus primis abbatibus Rievallis, ex quibus Aelredus fuit secundus, habet: Primitias capit Willelmus, sed proximus illi Aelredus majora tulit, Silvanus adauxit. Tres sunt praecipue meriti vix imparis, ille Primus, et alter ei successor, et iste supremus.
 Alius: Ecquis Aelredum Bernardo invidit, et uno Tam similes calamo credidit esse duos?
 Item: Vincit Aelredus mella Attica, sacchara vincit. Tam bene nec Siculae mellificatis apes. Stillat nescio quid dulcedine dulcius ipsa, Et cito quam legitur, tam cito relegitur. Nulla venit cupido saties, accrescit edendo Irritata fames, lecta relecta placent. Istud Aelredi, Bernardi est istud, et idem Creditus ore sonus, creditus ore favus. Pangit uterque pios caste festivus amores, Doctus uterque sacris ludit acuminibus. Fovit utrumquo, reor, mellita Maria clientem, Mel de virgineo suxit uterque sinu. Bernardo prope par fluit, et dulcedine certat: Mire mellitos condit uterque favos. Bernardo primas demus, ferat ille secundas, Proximus a primo jure legendus eat. Par utrique aetas, ambos eademque tulere Tempora, par ordo, par pietatis amor. Gallia Bernardum, nostrum tulit Anglia, sed tum Discolor, heu! nostris Anglia temporibus. Anglia tum terris fundebat dulcia mella, Dulcis Hybla Europae, dulcis Hymettus erat. Jam prope fit Colchis, quidquid modo transfretat inde, Noxia pestiferis fert aconita libris.

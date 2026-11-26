@@ -1,30 +1,29 @@
 ---
-id: pl.089.1721
-sigla: pl.89.new-order-of-the-letters-of-st-boniface
+id: pl.089.1721.la
+work: pl.089.1721
 title: "New order of the letters of St. Boniface"
-work: "New order of the letters of St. Boniface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
-columns: "89–0687"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 89"
+columns: "89–687"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1721.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # New order of the letters of St. Boniface
 
 **Author**: Uncertain author  
 **Series**: PL 89  
-**Columns**: 89–0687  
-
+**Columns**: 89–687  
 [89] {#pl.89.89}
 Ordo novus epistolarum S. Bonifacii
 S. BONIFACII EPISTOLARUM ORDO NOVUS CUM ORDINIBUS ANTEA VULGATIS COMPARATUS.
 Ord. nov. Gil. Wurdt. Ser. I Daniel univ. regibus.--Dum universis. 1 1 33 II Gregorius Bonifacio.--Exigit manifestata. 2 2 118 III Bugga Bonifacio.--Notum sit almitati tuae. 3 3 35 IV Winfridus Vidhardo.--Humilibus med. 4 4 1 V Gregorius Carolo.--Comperientes te. 5 5 -- VI Gregorius universis Germ. episcopis.--Sollicitudinem. 6 6 123 VII Gregorius populo Thuring.--Dominus Jesus. 7 7 120 VIII Gregorius Optimat. Thuring.--Insinuatam. 8 8 119 IX Gregorius pap. Altsax.--Sapientibus. 9 9 121 X Gregorius pap. et cler. Germ.--Probabilibus. 10 10 124 XI Carolus episcopis, etc.--Cognoscatis qual. 11 11 32 XII Bonifacius Danieli.--Consuetudo. 12 12 3 XIII Daniel Bonifacio.--Lectis litteris. 13 13 -- XIV Daniel Bonifacio.--Quamvis, mi fr. 14 14 67 XV Gregorius Bonifacio.--Creditae. 15 15 125 XVI N . . . . . diaconus Eadburgae.--Almitatis. 16 16 7 XVII Bonifacius Eadburgae.--Dilectionis vestrae. 17 17 13 XVIII Bonifacius Eadburgae.--Charissimam sor. 18 18 14 XIX Bonifacius Eadburgae.--Dominum. 19 19 28 XX Bonifacius Eadburgae.--Rogabas. 20 20 21 XXI Leobgitha Bonifacio.--Rogo tuam. 21 21 36 XXII Bonifacius quibusdam monial.--Obsecro et pr. 22 22 25 XXIII Bonifacius Leobgithae.--Notum tuae sit. 23 23 31 XXIV Gregorius Bonifacio.--Desiderabilem. 24 24 126 XXV Gregorius Bonifacio.--Magna nos. 25 25 122 XXVI Sigebaldus Bonifacio.--Primitus sub. 26 26 49 XXVII Bonifacius cuidam.--Charitatis vest. clem. int. obs. 27 27 16 XXVIII Torthelmus Bonifacio.--Desiderabiles lit. 28 28 43 XXIX Ebwaldus Bonifacio.--Imprimis. 29 29 76 XXX Cangitha Bonifacio.--Ad referendas. 30 30 38 XXXI Bonifacius Buggae.--Soror charissima. 31 31 2 XXXII Bonifacius Buggae.--Notum sit tibi, sor. char. 32 32 20 XXXIII Egburga Winfrido.--Charitatis tuae cop. 33 33 101 XXXIV Cena Bonifacio.--Jam fateor. 34 34 -- XXXV Den. et L. et D. Kanebadae.--Agnoscere. 35 35 5 XXXVI Bonifacius om. cathol.--Fraternitatis vest. clem. 36 36 6 XXXVII Bonifacius Cuthberto.--Fraternitatis vest. piet. 37 37 9 et 150 XXXVIII Bonifacius Egberto.--Dona ac lib. 38 38 85 XXXIX Bonifacius Pechthelmo.--Paternam. 39 39 11 XL Bonifacius Nothelmo.--Almitatis vest. cl. int. obs. 40 40 15 XLI Bonifacius Duddo.--Memorem. 41 41 22 XLII Bonifacius Geppan.--Notum sit charit. vest. 42 42 27 XLIII Gregorius universis ep., etc.--Domino . . . . Sanctissimum. 43 43 127 XLIV Gregorius universis ep., etc.--Quoniam decessor nost. 44 44 128 XLV Gregorius episcopis Aleman. et Baioar.--Catholica. 45 45 129 XLVI Gregorius Bonifacio.--Doctoris omnium. 46 46 130 XLVII Bonifacius Regemberto.--Dignitatis. 47 47 29 XLVIII Zacharias episcopis Galliae.--Referente. 48 50 137 XLIX Bonifacius Zachariae.--Confitemur Dom. Pat. 49 51 132 L Zacharias Bonifacio.--Susceptis Sanct. fr. 50 52 142 LI Zacharias Wittae.--Domino . . . . ad dilitandam. 51 53 131/132 LII Bonifacius Egberto.--Charitatis tuae muneribus. 52 54 8 LIII Bonifacius Ethelberto.--Obsecramus. 53 55 12 LIV Zacharias Bonifacio.--Legimus. 54 59 144 LV Zacharias Bonifacio.--Suscipientes. 55 60 143 LVI Zacharias Bonifacio.--Virgilius. 56 62 134 LVII Bonifacius Zachariae.--Postquam me. 57 67 135 LVIII Gemmulus Bonifacio.--Summis. 58 68 148 LIX Gemmulus Bonifacio.--Venerabilibus. 59 69 149 LX Zacharias Bonifacio.--Cum nobis. 60 70 138 LXI Bonifacius Herefrido.--Almitatis tuae . . . . Sacrosanctis. 61 71 10 LXII Bonifacius Ethelbaldo.--Confitemur coram. 62 72 19
 
 
-[0687] {#pl.89.0687}
+[687] {#pl.89.687}
 APPENDIX LXIIIBonifacius Cuthberto.--Scriptum est.6373103 LXIVZacharias Bonifacio.--Egregie.6474139 LXVZacharias Pippino.--Gaudio.6575-- LXVIBonifacius viris religiosis in Gallia.--Non incognitum.6676-- LXVIIZacharias Adhuno.--Quare non.677742 LXVIIIZacharias diversis episc.--Gratias ago.6878136 LXIXBonifacius quibusdam monachis.--Paterno.697917 LXXWethbertus quibusdam monachis.--Benedictus . . . . qui.708053 LXXIZacharias Bonifacio.--Sacris liminibus.7182140 LXXIIZacharias Bonifacio.--Qualiter Dominus.7283-- LXXIIIEthelbertus Bonifacio.--Ante paucos.738440 LXXIVBenedictus Bonifacio.--Praesens Lullus.7485145 LXXVBonifacius Zachariae.--Paternae pietatis vest.7586141 LXXVIZacharias Bonifacio.--Benedictus Deus pater.7687142 LXXVIIZacharias Bonifacio.--Quoniam semper.7788-- LXXVIIIBonifacius Stephano.--Sanctitatis vestrae.788991 LXXIXBonifacius Fubredo.--Fraternae dilectionis.799092 LXXXBonifacius Pippino.--Celsitudinis vestrae.8091104 LXXXIBonifacius Griponi.--Obsecro et adjuro.819226 LXXXIIBonifacius Optato.--Venerandam Sanct.8293106 LXXXIIITheophylacias Bonifacio.--Inter sua.8394146 LXXXIVTheophylacias Bonifacio.--Inter amoena.8495147 LXXXVN . . . . . Bonifacio.--Sacra Scriptura.859698 LXXXVIBonifacius Gemmulo.--Saepe spiritalis.869718 LXXXVIIBonifacius anonymo.--Clementiam fraternit.879823 LXXXVIIIBonifacius Deneardo.--Mando tibi.889930 LXXXIXBonifacius Aldherio.--Charitatis vest . . . . . medullatis.8910024 XCBonifacius Stephano.--Nam tempore.9410597 XCIPippinus Bonifacio.--Quia veneranda.95106151 XCIIAttotam . . . . . . --Dominationi vestrae.131141107 XCIII. . . . . . . Ludovico.--Piissimis auribus.132142115 XCIVAnonymus anonymo.--Fateor, o beatiss.13314368 XCVAnonymus anonymo.--Direximus itaque.134144108 XCVIAnonymus anonymo.--Interdum enim.13514573 XCVIIAnonymus anonymo.--Aliae usque ad.13714771 XCVIIIDaniel Portherio.--Recitatis supplicatoriis.13814866 XCIX. . . . . . Baldhardo.--Notum sit . . . . . quod.13915064 CBergitha Baldhardo.--Taedet.14015163 CILatito N . . . . . --Audio de te.14115261 CIIAnonymus anonymo.--Deprecor te ergo.14215360 CIIIAnonymus anonymo.-- In nomine Domini. 14315459 CIVBerthwaldus Portherio.--Quomodo petitio mea.14415558 CVH . . . . . N . . . . --Quid est, frater mi.14515756 CVIAnonymus anonymo.--Fateor charitati tuae.14615855 CVIIWethbertus anonymo.--Intimae charitatis.14715954 CVIIICongregatio trium monast. Coengilso, etc.--Libenter namque.14816052 CIXAnonymus anonymo.--In Dei nomine.149161-- CXAnonymus anonymo.--Quorumdam venerab.15016248 CXIAnonymus anonymo.--Puto enim.15116534 CXIIElfleda Adalanae.--Ex quo.15216651

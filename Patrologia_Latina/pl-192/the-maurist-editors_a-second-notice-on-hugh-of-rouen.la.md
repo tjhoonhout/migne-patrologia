@@ -1,17 +1,17 @@
 ---
-id: pl.192.6932
-sigla: pl.192.a-second-notice-on-hugh-of-rouen
+id: pl.192.6932.la
+work: pl.192.6932
 title: "A second notice on Hugh of Rouen"
-work: "A second notice on Hugh of Rouen"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6932.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # A second notice on Hugh of Rouen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Notitia altera
 NOTITIA ALTERA( Histoire littéraire de la France, par des religieux bénédictins, t. XII, pag. 647.)
@@ -97,5 +96,5 @@ Pour bien juger de ces clauses, il faut se rappeler qu' on était alors au milie
 Hugues d' Amiens peut être compté parmi les théologiens du XIIe siècle qui nous ont fidèlement transmis la doctrine de l' antiquité. Si l' on excepte l' article que nous avons relevé dans ses Dialogues, tout ce qu' il enseigne est puisé dans les sources les plus pures de la tradition. On ne trouve dans ses écrits aucune de ces questions frivoles qui s' agitaient alors avec tant de bruit et si peu d' utilité dans les écoles publiques C' est un docteur vraiment sage, qui cherche à instruire solidement, et non à faire briller vainement la subtilité de son esprit. A l' égard de son style, il est clair, simple, facile, assorti aux sujets qu' il traite, et presque également éloigné de la barbarie et de l' affectation.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 Antiq. d' Amiens, p. 29. Déf. des dr. de l' ab. de S.-Ouen, p. 275; POMMER. Hist. de l' ab. de S.-Ouen, p. 425. Gaufrido Huic 4 successit amor plebis, tremor Hugo potentum, Clarus avis, clarus studiis, recreator egentum. (Apud ALBER. ad an. 1183.) Pierre le Vénérable (liv. II De Mir., c. 4) en parlant de Hugues d' Amiens dit: « Fuit autem hic non obscuri secundum carnem generis, ortus ex Remensi provincia utroque parente et nobilitate, ut dictum est, insignito, et mundanis opibus locuplete. Hic in pueritia litteris traditus est; et postquam adolevit, in Laudunensi Ecclesia clericale officium adeptus est. » Hist. de l' ab. de Saint-Germain des Prés, pr. n. 53, p. XL. On conserve à la Bibliothèque du roi, sous le no 1246, un manuscrit qui renferme les actes que Odon Rigaut, archevêque de Rouen, mort en 1275, faisait, non-seulement dans son diocèse, mais dans toute l' étendue de sa province. Order. Vit. l. XIII, p. 900. Wil. Malm. ibid., fol. 102 vo. Ott. Fris. De Gen. Frid. Liberum arbitrium est quaedam facultas intelligentiae rationalis, habens possibilitatem quod judicat exsequendi. Idem namque efficiunt et monachi consecratio et baptismi regeneratio. Hoc enim (monasticum indumentum) dum per manum patris spiritualis more ecclesiastico devotus induit, mox a peccatis solutus illam quam in baptismo habuit, gratiam recipit. Gerohus dit l' avoir tirée des archives de l' eglise Romaine. Epistola sequens quam de scriniis Romanae curiae accepimus. Add. ad. Guib. Op., p. 69 715. D. Mabillon (Ann. t. VI, p. 421) pense qu' il n' y a nul doute que ce ne soit le fameux Eon de l' Etoile. Sans prétendre rejeter absolument cette opinion, plusieurs raisons nous empêchent d' y souscrire: 1o nul des anciens n' attribue à ce fanatique les erreurs que l' archevêque de Rouen entreprend de réfuter; 2o ignorant et extravagant, comme l' histoire nous le représente, Eon ne paraît guère avoir été capable d' imaginer les objections et les raisonnements subtils que le prélat met dans la bouche de ses adversaires; 3o Hugues ne dit mot de l' insigne folie d' Eon, adoptée par ses disciples, folie qui le portait à se croire le fils de Dieu sur une allusion grossiere de son nom avec le mot eum employé dans cette conclusion des exorcismes, per eum qui venturus est, etc. Il est vrai toutefois que Robert du Mont rapporte qu' Eon se présenta devant le légat Albéric, et ne craignit pas de le braver, dans la mission que ce prélat fit en Bretagne. Mais cela même semble prouver qu' il n' était pas le chef des hérétiques qu' Albéric allait combattre, puisque Hugues, dans le prologue de son ouvrage, atteste que ce chef n' osa se montrer. Quoi qu' il en soit, nous laissons la liberté à qui le voudra, de suivre le sentiment de D. Mabillon, ou de le regarder avec nous comme douteux. Lib. I Hist. nov., fo 100 vo.--Elle se rencontre aussi dans le neuvième tome de la grande collection de D. Martène, p. 1236. Vide Patrologiae tom. CLXXXI, col. 1703. Histoire de Languedoc t. II, p. 13, et p. 476. Hist. maj. ad an. 1156. Flor. Hist. ad an. 1156. Chr. ad an. 1157. Voyez le Nouveau traité de diplomatique, t. V, p. 540, note 1, où, après avoir observé que la suscription des chartes de ce prélat varie beaucoup, on en rapporte une où il s' intitule: Sanctae sedis legatus et Rothomagensis sacerdos. Vide Patrologiae t. CLXXVIII.

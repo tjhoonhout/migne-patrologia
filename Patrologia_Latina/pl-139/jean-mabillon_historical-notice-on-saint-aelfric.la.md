@@ -1,17 +1,17 @@
 ---
-id: pl.139.6568
-sigla: pl.139.historical-notice-on-saint-aelfric
+id: pl.139.6568.la
+work: pl.139.6568
 title: "Historical notice on Saint Aelfric"
-work: "Historical notice on Saint Aelfric"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1460A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6568.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Historical notice on Saint Aelfric
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 139  
 **Columns**: 139–1460A  
-
 [139] {#pl.139.139}
 Notitia historica
 NOTITIA HISTORICA IN SANCTUM AELFRICUM.(MABILL., Acta SS. Bened., tom. VIII, pag. 55.)

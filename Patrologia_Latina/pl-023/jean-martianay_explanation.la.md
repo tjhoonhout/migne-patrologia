@@ -1,17 +1,17 @@
 ---
-id: pl.023.6792
-sigla: pl.23.explanation
+id: pl.023.6792.la
+work: pl.023.6792
 title: "Explanation"
-work: "Explanation"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1558B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6792.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Explanation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23–1558B  
-
 [23] {#pl.23.23}
 Explanatio
 EXPLANATIO IN LIBRUM DE SITU ET NOMINIBUS LOCORUM HEBRAICORUM.

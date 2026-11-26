@@ -1,17 +1,17 @@
 ---
-id: pl.148.3114
-sigla: pl.148.letters-to-reccho
+id: pl.148.3114.la
+work: pl.148.3114
 title: "Letters to Reccho"
-work: "Letters to Reccho"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3114.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Letters to Reccho
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Epistolae ad Recchonem
 BERNALDI DE VITANDIS EXCOMMUNICATIS, EORUMQUE COMMUNICATORIBUS, AD RECCHONEM.
@@ -78,5 +77,5 @@ IV. De sententia B. Gelasii papae, quae dicit ( vid. epist. praec.): Nihil nobis
 V. Accipe ergo sanum consilium, et catholicae communioni reconciliare, et a pertinaci defensione cesses, quae B. Augustino attestante schisma in haeresim solet convertere. In Domino rogatus cito resipiscas, teque nobis communicabilem restituas, ne si nimis pertinaciter Ecclesiae auctoritati obstiteris, aliquid gravius, quod absit, ab ipsa matre Ecclesia audire merearis.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Haec falsa esse demonstrat Pagius, in Vita Anastasii II. Idipsum autographus Bernoldi codex in Hermanno (Patrologiae tom. CXLIII) , ad ann. 916, in concilio Altheimensi factum scribit, quod alibi haud legitur. Unde novum pro Bernoldi et Bernaldi identitate argumentum.

@@ -1,17 +1,17 @@
 ---
-id: pl.148.5308
-sigla: pl.148.decree
+id: pl.148.5308.la
+work: pl.148.5308
 title: "Decree"
-work: "Decree"
 creator: "Gregory VII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5308.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Decree
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Gregory VII  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Decretum
 GREGORII PAPAE VII DECRETUM.(MANSI, Concil. XX, 385.)

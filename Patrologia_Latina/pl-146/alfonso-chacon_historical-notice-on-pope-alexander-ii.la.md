@@ -1,0 +1,42 @@
+---
+id: pl.146.3604.la
+work: pl.146.3604
+title: "Historical notice on Pope Alexander II"
+creator: "Alfonso Chacón"
+language: la
+original-language: yes
+authority-type: father
+edition: "PL 146"
+columns: "146–1274D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3604.xml)"
+status: current
+anchors: "migne-column — {#pl.146.colN}"
+---
+
+# Historical notice on Pope Alexander II
+
+**Author**: Alfonso Chacón  
+**Series**: PL 146  
+**Columns**: 146–1274D  
+[146] {#pl.146.146}
+Notitia historica in Alexandrum II
+NOTITIA HISTORICA IN ALEXANDRUM II.(CIACONI, Vitae et Gesta Romanorum pontificum et cardinalium, II, 317.)
+Agebatur annus salutis sexagesimus primus supra millesimum, cum, Nicolao II vita functo, ingens seditio de novo pontifice deligendo clerum populumque Romanum invasit. Alii enim, Caesare Henrico inconsulto, pontificem dicere constituerant. Alii vero, more per id temporis in aliquot Romanorum pontificum creationibus usurpato, et Caesaris voluntate pontificem creari petebant. Quorum caput Hugo Candidus, Tridentinus, presbyter cardinalis tituli Sancti Clementis erat. Caesar, maximo episcoporum conventu Basileae habito, auctoribus maxime Giberto Corrigia Parmensi, Caesareae aulae cancellario, Placentino, et Vercellensi episcopis, Cadaloum Palovicinum, episcopum Parmensem, absentem ad suum episcopatum, summum pontificem designari curavit. Qui, electionis decretum probans, Honorii II nomen accepit, eique Cisalpini omnes episcopi obtemperaverunt. Quae dum in Germania gererentur, cardinalium et populi Romani pars major, auctore Hildebrando archidiacono qui unus omnium maxime laboravit, Anselmum, de Baedagio nobilem, Mediolanensem, doctrina et vitae integritate illustrem, Anselnis viri olim in ea urbe primarii filium, tunc episcopum Lucensem etiam absentem, Romanum pontificem renuntiaverunt. Is, dudum canonicus regularis in monasterio Lateranensi factus, ex eo ordine ad Ecclesiam Luccensem promotus fuerat. Lucca accitus, Romam illico venit; ubi antequam Cadalous ut consecraretur accederet, pridie Kal. Octobris, die Dominico, in basilica Sancti Petri, ab episcopis cardinalibus inauguratus, Alexandri II appellationem sibi imposuit, seditque, Caesare Henrico IV, annos undecim, menses sex, dies viginti duos.
+
+
+[1273A] {#pl.146.1273a}
+Haec audiens Cadalous, imperatorem Augustae Vindelicorum adiit, et insignia pontificalia, illi ab Urbe transmissa, usurpans, se pontificem maximum appellabat, et bellum contra Alexandrum adornans, in Italiam venit, et haud contemnendis Longobardorum copiis comparatis, armata manu Romam, ut apostolicam sedem vi consequeretur, accessit. Cui Cincio quodam nobili Romano, Stephani praefecti filio, urbs Leonina, arx S. Angeli, pons Milvius prodita fuere, quae valido praesidio ab eo munita sunt. Cadaolo superveniente, in pratis Neronianis gravis pugna committitur, qua multi utrinque cecidere; pars tamen Cadaloi praevalere visa est, plurimis Alexandrinorum caesis. Alexander tum Laterani armato praesidio se continebat. Superveniens interim dux Gothefridus, ambas partes discedere ab armis jussit, suasitque ut controversia, non ferro, sed jure finiretur. Quievere aliquantisper factiones. Alexander, media Quadragesima anni 1062, synodo episcoporum Laterani coacta, Cadaloum excommunicavit. Cadalous, Parmam reversus, idem cum consentientibus episcopis adversus Alexandrum fecit, majorique exercitu coacto, anno qui secutus est, ad urbis oppugnationem rediit. At vero, erumpentibus Romanis cum Gothefridi ducis copiis, tantus terror Honorianos invasit ut omnes in fugam acti sint, et paulum abfuerit quin Cadaolus, a suis desertus, in hostium potestatem veniret, quem Cincius, facto cum suis cuneo, per media civium agmina, aegre in Hadriani arce perduxit. Ubi aliquandiu cum obsessus et nullam sibi libere abeundi facultatem esse videret, trecentis argenti libris Cincio persolutis, incolumis dimissus est. Cum magnas urbi duplici oppugnatione calamitates intulisset, turpi fuga cum paucis aliquot actus, Parmam rediit, et pontificalia munia usurpabat. At vero cum schisma in longum protraheretur, actum est ut Mantuae concilium indiceretur in Quadragesima proxima, anno Domini 1064.
+
+
+[1273D] {#pl.146.1273d}
+Advenere ex Germania Vanno, archiepiscopus Coloniensis, cui regni administratio et pueri imperatoris tutela ab imperii principibus, matre Agnete exclusa, commissa fuerant, et Vinceslaus Altaichii episcopus, Annalium Baiorum scriptor, multis episcopis comitati, et ex Italia episcopi et abbates multi; ad quod Alexander cum cardinalibus accessit. Honorius ad Aquas Nigras subsistens, eo accedere recusavit, nisi ex officio suo synodo praeesse permitteretur, cujus superbiam et pertinaciam cuncta synodus damnans, eum quod venire gravatus esset pontificatu privavit, et Alexandrum, ut legitimum pontificem, complectitur. Qui objecta sibi Simoniae, et adversus Caesarem cum Normandis conspirationis, crimina diluit. Tum ab omnibus episcopis, et praesertim Longobardis, qui ejus creationem maxime oppugnaverant, ut verus Christi vicarius veneratur; quos blandissime allocutos, sibi amicissimos, et fidos dimisit. Rebus omnibus ex sententia compositis, et Mantuana synodo absoluta, Alexander Romam versus iter cepit; Cadalous Parmam, et alii ad urbes suas reversi sunt. Atque hac ratione, archidiacono Hildebrando praecipuo auctore, Romana Ecclesia in creatione pontificum suam libertatem recuperavit. Alexander, Romam rediens, Luccae tandiu subsistit quoad archidiaconus Romae res Normannorum tumultu turbatas componeret.
+
+
+[1274B] {#pl.146.1274b}
+Luccae ecclesiam, cujus antea episcopus fuerat, dedicavit, et multis privilegiis exornavit. Quo anno Hugo Candidus cardinalis, totius schismatis auctor, poenitentia ductus, veniam supplex ab Alexandro petiit et impetravit.
+Anno salutis 1065, rebus omnibus Hildebrandi diligentia in urbe pacatis, Alexander Romam rediit, cujus suasu Hildebrandus, Gothefridi ducis et Mathildis comitissae auxiliaribus copiis fretus, quae schismatis tempore Normanni in Campania de Ecclesia Romana vi abstulerant, recepit, pacemque cum iis renovavit, et ipsorum dux Robertus Guiscardus principatus sui possessionem beneficiario jure ab Alexandro secundo, quemadmodum etiam a Nicolao secundo etiam tum primum fecerat, suscepit; pontifex postea in Campaniam profectus, Cassini aliquot monachos Cassinates variis dignitatibus, etiam cardinalatu, Hildebrandi rogatu, exornavit. Apud urbem Melphim primum, post schisma, concilium alterum Laterani in urbem reversus celebravit. Petrum Damiani Ostiensem episcopum ad imperatorem Henricum IV cum legatione misit, ne legitimam uxorem, pellice inducta, sine causa ejiceret. Eumdem imperatorem ad satisfactionem Romam vocavit pro labe Simoniaca sibi objecta, quippe qui episcopatus et abbatias plus offerentibus et hominibus his honoribus indignis vendidisse diceretur. Carolum episcopum Constantiensem, de Simoniaca labe convictum in synodo Moguntiae coacta, episcopatu ejici jussit; Robertum Augiensem abbatem, ejusdem criminis reum, opera Hugonis abbatis Cluniacensis legato apostolico privante. Cassinatem ecclesiam, ab abbate Desiderio a fundamentis aedificatam, magno Italiae episcoporum et procerum numero congregato, Kal. octobris anni 1061 multa cum solemnitate dedicavit. Interfuerunt tantae celebritati pontifex cum cardinalibus, archiepiscopi, episcopi XLIV, et totius Apuliae et Calabriae proceres.
+
+
+[1274D] {#pl.146.1274d}
+Eidem coenobio pontifex monasterium Palladium Romae et Tarracinam concessit. Anno qui secutus est pontifex aliud Laterani concilium quintum egit, in quo episcopos aliquot et abbates Teutonicos, de Simoniaca labe convictos, damnavit, et legatum ad eam reprimendam misit Hugonem abbatem Cluniacensem. In sequentis anni synodo alia Lateranensi, quae sexta fuit earum quas ab eo congregatas constat, aliquot praelati honoribus exuti sunt. Gibertus Corrigia Parmensis, olim imperialis aulae cancellarius, rogatu Augustae Agnetis, archiepiscopus Ravennas ab Alexandro papa, quanquam fere invito et reluctante, consecratus est, cum quanta mala Dei Ecclesiae eum illaturum esse vir sanctus praesageret. Et haud longe post, festis paschalibus celebratis, Alexander papa, senio confectus, Romae in palatio Lateranensi beato fine quievit. Cujus corpus in basilica Constantiniana, cujus olim canonicus fuerat et in qua eumdem ordinem collapsum restituerat, sepultum est. Non vacavit sedes.

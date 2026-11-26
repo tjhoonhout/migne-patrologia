@@ -1,17 +1,17 @@
 ---
-id: pl.004.8056
-sigla: pl.4.selected-annotations
+id: pl.004.8056.la
+work: pl.004.8056
 title: "Selected Annotations"
-work: "Selected Annotations"
 creator: "Martin Joseph Routh"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4–1150B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8056.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Selected Annotations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: Martin Joseph Routh  
 **Series**: PL 4  
 **Columns**: 4–1150B  
-
 [4] {#pl.4.4}
 Annotationes selectae
 MARTIN. JOS. ROUTH. S. T. P. COLLEGII S. MAGDALENAE OXON. PRAESIDIS, IN QUATUOR D. CYPRIANI LIBROS ANNOTATIONES SELECTAE.(E Script. Ecclesiastic. opusc. praecip. t. I, edit. alt. Oxon. 1840, p. 330-359.)

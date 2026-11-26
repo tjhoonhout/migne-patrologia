@@ -1,17 +1,17 @@
 ---
-id: pl.162.6201
-sigla: pl.162.sermons
+id: pl.162.6201.la
+work: pl.162.6201
 title: "Sermons"
-work: "Sermons"
 creator: "John the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1169A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6201.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: John the Deacon  
 **Series**: PL 162  
 **Columns**: 162–1169A  
-
 [162] {#pl.162.162}
 Sermones
 JOANNIS DIACONI S. AUDOENI MONACHI SERMONES QUATUOR.(MARTENE, Thesaurus anecdot., III, 1669.)

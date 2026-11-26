@@ -1,17 +1,17 @@
 ---
-id: pl.134.8962
-sigla: pl.134.dedication-letter
+id: pl.134.8962.la
+work: pl.134.8962
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Carlo Burontio del Signore"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8962.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Carlo Burontio del Signore  
 **Series**: PL 134  
 **Columns**: 134  
-
 [134] {#pl.134.134}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA.

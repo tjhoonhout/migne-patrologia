@@ -1,17 +1,17 @@
 ---
-id: pl.150.8024
-sigla: pl.150.letter-to-the-monks-of-saint-michaels-mount
+id: pl.150.8024.la
+work: pl.150.8024
 title: "Letter to the monks of Saint Michael's Mount"
-work: "Letter to the monks of Saint Michael's Mount"
 creator: "Robertus de Tumbalena"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1377D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8024.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Letter to the monks of Saint Michael's Mount
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Robertus de Tumbalena  
 **Series**: PL 150  
 **Columns**: 150–1377D  
-
 [150] {#pl.150.150}
 Epistola ad Monachos S. Michaelis de Monte
 ROBERTI DE TUMBALENA PRIORIS S. VIGORIS EPISTOLA AD MONACHOS S. MICHAELIS DE MONTE De quodam monacho epileptico a levitate converso. (MABILL. Annal. Bened., t. V, Append., p. 659, ex ms. cod. olim bibliothecae S. Stephani Cadomensi nunc Ottobonianae.)

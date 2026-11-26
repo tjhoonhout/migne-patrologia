@@ -1,17 +1,17 @@
 ---
-id: pl.072.5151
-sigla: pl.72.epistle
+id: pl.072.5151.la
+work: pl.072.5151
 title: "Epistle"
-work: "Epistle"
 creator: "Germanus of Paris"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5151.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Germanus of Paris  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Epistola
 SANCTI GERMANI, PARISIENSIS EPISCOPI, EPISTOLA AD BRUNICHILDEM REGINAM.

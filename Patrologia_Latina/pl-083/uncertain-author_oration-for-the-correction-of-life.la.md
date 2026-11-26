@@ -1,17 +1,17 @@
 ---
-id: pl.083.1688
-sigla: pl.83.oration-for-the-correction-of-life
+id: pl.083.1688.la
+work: pl.083.1688
 title: "Oration for the Correction of Life"
-work: "Oration for the Correction of Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1688.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Oration for the Correction of Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83  
-
 [83] {#pl.83.83}
 Oratio pro correptione vitae
 APPENDIX XVIII. ORATIO PRO CORREPTIONE VITAE. FLENDA SEMPER PECCATA.
@@ -185,5 +184,5 @@ APPENDIX XVIII. ORATIO PRO CORREPTIONE VITAE. FLENDA SEMPER PECCATA.
 43. Esto, Domine, adjutor, et protector meus in salutem, et misericordia tua subsequatur me omnibus diebus vitae meae; atque in umbris laetabilibus collocatus umbra alarum tuarum me protegens recrea. Dum vero diem vocationis induxeris, ecce, Domine flens, dico, introibo miser, tremebundus, et pavidus viam amarissimae mortis obscurissimam, ignotam, et irremediabilem, profunda demergentem caligine. Adesto, precor, et subveni, atque in manus tuas commendatum tibi spiritum suscipe, liberans animam meam de ore draconis saevissimi, et de manu atrocissimi inferni, cum acceperis eam, et auferas me de medio umbrae mortis; imo deducas super semitam lucis nemorosam, et clarissimam regionem viventium. Colloca me, Domine, in caulis tutissimis gregum tuorum, et associatum numera cum ovibus tuis in supernarum mansionum gubernaculis, quo sancti tui Abraham, Isaac et Jacob, amoenitate fruentes lucis et refrigerii, cum universa multitudine sanctorum tuorum inhabitant, quia tu es pastor bonus, qui ducis et reducis perdita, tueris et salvas inventa, foves et sanas languentia, et tu es misericors Dominus, qui sperantes in te non confundis, requirentes te non derelinquis, revertentes ad te non despicis, sed exsultando et laudando suscipis, amplius gaudens coram angelis tuis super unum poenitentem, et conversum errulum, quam super novem et nonaginta numeros beatorum; cui est cum Patre et Spiritu sancto una deitas, gloria, virtus, imperium, et potestas in saecula saeculorum. Amen.
 
 
-[83] {#pl.83.83}
+[83] {#pl.83.83.2}
 Vide Isidoriana, cap. 81, n. 29.

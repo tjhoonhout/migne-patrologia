@@ -1,17 +1,17 @@
 ---
-id: pl.003.7069
-sigla: pl.3.annals-of-the-african-church
+id: pl.003.7069.la
+work: pl.003.7069
 title: "Annals of the African Church"
-work: "Annals of the African Church"
 creator: "Stefano Antonio Morcelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7069.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Annals of the African Church
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Stefano Antonio Morcelli  
 **Series**: PL 3  
 **Columns**: 3  
-
 [3] {#pl.3.3}
 Annales ecclesiae Africanae
 ANNALES ECCLESIAE AFRICANAE. TEMPORIBUS CYPRIANICIS (AUCTORE MORCELLI).
@@ -398,5 +397,5 @@ V. Hic tota Christianorum multitudo graviter ingenuit, auditique qui dicerent: �
 VI. A Cypriani morte quietis parum admodum Carthagine fuit, quippe haud multo post Galerius Maximus proconsul diem obiit supremum (Act. Procos., Cypr., n. 5) ; et vice ejus procurator Caesaris fungi coepit); et Pass. ss. Montani et Lucie, n. 2 et 6), qui Christianis infensus omnia rursus terrore implevit, et popularis quoque tumultus auctor, inde Christianorum vexandorum causas quaesivit. Itaque de successore Cypriani designando nulla intra annum deliberatio, nullusque conventus haberi potuit. Quod et Romae pari ratione contigit: non Xysti loco, qui martyr hoc anno decesserat, non nisi integrum fere post annum Dionysius renunciatus est.
 
 
-[3] {#pl.3.3}
+[3] {#pl.3.3.2}
 Decius uterque appellatur in Afr. Inc. apud Oct. Falcon. in Auctario ad Insc. Athletic., n. 8. In commonit. n. 10. Voy. Bedan. lib. var. quaest. quaest. v. in illud Apost. Unusquisque in suo sensu abundet. De baptismo Contra Donat. lib. II, c. 4; v. epist. 93, n. 36; v. Boschium Bolland, t. I. Aug. p. 118, § 4.

@@ -1,17 +1,17 @@
 ---
-id: pl.089.8445
-sigla: pl.89.order-of-the-office-in-the-house-of-st-benedict
+id: pl.089.8445.la
+work: pl.089.8445
 title: "Order of the office in the house of St. Benedict"
-work: "Order of the office in the house of St. Benedict"
 creator: "Sturmius of Fulda"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8445.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Order of the office in the house of St. Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Sturmius of Fulda  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Ordo officii in domo S. Benedicti
 ORDO OFFICII IN DOMO S. BENEDICTI ANTE PASCHA.(Mabill. analect. p. 151 nov. edit.)
@@ -56,5 +55,5 @@ Tertia vero feria procedens juso [ Id est deorsum seu inferius], jungentes se in
 In his festivitatibus fiunt XII lectiones, et dicitur Dominus regnavit, Pascha, Ascensio Domini, Pentecosten, S. Joannis Baptistae, S. Petri, S. Laurentii, S. Mariae, S. Martini, Nativitas Domini, Epiphania Domini, Octabas Domini, Octabas Epiphaniae, Purificatio S. Mariae, Nativitas S. Faustini, et Jovitae, et depositio S. Benedicti abbatis, et S. Gregorii papae, et S. Germani episcopi. In his autem festivitatibus in vigilia non processio, nec jejunium ad vesperum, videlicet octaba Domini, octaba Epiphaniae, et Purificatione sanctae Mariae. In reliquis autem sanctorum festivitatibus VIII lectiones. 2
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Gallice le Dome. ADNOTATIO.--Praemissus Ordo habetur in codice bibliothecae sancti Udalrici apud Augustam Vindelicorum, scripto ab annis fere nongentis. Hunc conjicimus esse Ordinem antiquum Ecclesiae Frisingensis, quae etiam sancto Benedicto sacrata erat, monachis a sancto Corbiniano episcopo primitus commissa, ut alibi ostendimus. Illud observatione dignum quod Passio Domini triplex in Parasceve legenda praescribitur. In eo Codice praemittitur alia manu vetus Kalendarium seu breve Martyrologium; deinde Regula sancti Benedicti, in cujus fine legitur, Facienti haec vita erit aeterna. Tum sequuntur versus, Qui leni jugo, etc. Deinde ordo legendi libros sacros in Ecclesia Romana: postea Ordo, quem mox edidimus, cum hymnis ecclesiasticis. Item breve scriptum de ponderibus absque auctoris nomine, ubi haec verba: Unciae XII libram efficiunt. . . . . Libra una et semis heminam facit: duae heminae sextarium reddunt. XXIV sextaria modium faciunt, quindecim modia gomor, duo gomor corum. Huic Ordini, propter argumenti affinitatem, subjicimus ex pervetusto Codice sancti Galli antiquas Consuetudines in monasteriis nostris olim servatas. Deinde vero epistolam seu rescriptum Casinensium ad litteras monachorum Teutonicorum de ritibus Cluniacensibus: quam epistolam in operculo cujusdam Codicis publicae bibliothecae Basileensis invenimus.

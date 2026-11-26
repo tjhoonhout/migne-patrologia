@@ -1,17 +1,17 @@
 ---
-id: pl.148.3108
-sigla: pl.148.on-the-sacraments-of-dying-infants
+id: pl.148.3108.la
+work: pl.148.3108
 title: "On the Sacraments of Dying Infants"
-work: "On the Sacraments of Dying Infants"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3108.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On the Sacraments of Dying Infants
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 De sacramentis morientium infantum
 DE SACRAMENTIS MORIENTIUM INFANTUM. ALIUS.
@@ -46,5 +45,5 @@ IV. Sed nos superflue de eorum unctione videmur laborare, cum jam nec majores, p
 V. Si quando autem ipsa infirmitas hujusmodi parvulum de hac vita transire coegerit, non videtur esse necessarium, ut omnia in ejus obsequio dicantur, quae in majorum commendatione mortuorum usitantur, et illae minime orationes, quae specialiter agunt de peccatorum remissione, sicut et supra notavimus de unctione. Credimus enim illos a peccatis a Deo absolutos, ut in illa aetate si moriantur, certissimum nobis sit quod nec purgatoriam poenam experiantur. Tales ergo cum ad sepeliendum deferuntur, quidam satis caute usuale obsequium non ex integro dicunt, sed psalmos tantum, quibus tres illas orationes subjiciunt, quae annos temeritatis praecedunt quae videlicet orationes de hujusmodi absolutione nihil videntur agere; sic enim et honeste illos sepelimus, nec aliquid tamen contra fidem nostram postulare videmur. Hoc autem canones generaliter praecipiunt, ut corpora defunctorum cum psalmis ad sepulturam deducantur: et hoc satis congrue, quia in illis vox Ecclesiae pro omnibus membris suis non dubitatur orare.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Fuisse aliquando in usu hanc infantum unctionem, nullibi proditur, neque etiam illam olim prohibitam legimus, quamvis certe superfluam, cum forma in iis verificari nequeat, qui nondum per sensus inungendos peccare potuerunt. Theodulphus vero Aurelianensis dum in capitulari suo ipsis quoque pueris inunctionem necessariam esse dicit, ed illis loquitur, qui doli vel peccati jam capaces sunt, ut ex consequentibus patet. Quod si aliqui olim infantes ante usum rationis unxerunt, id sanitatis corporae obtinendae causa fecisse censendi sunt, qui secundarius est hujus sacramenti effectus: quod tamen illis dari posse negant theologi, qui primarii, seu remissionis peccatorum capaces haud sunt. Imo De peccat. merit. l. I, c. 20, n. 27, t. X, pag. 15. Crucem pluribus fixit theologis haec S. Augustini sententia, quam tamen ipse tum l. c., tum vero praecipue l. III, cap. 5, De peccatorum meritis satis explicat, ac manifeste demonstrat, infantes manducare corpus et sanguinem Domini, cum per baptismum eidem tanquam viva membra inseruntur; ait vero: « Quid autem apertius tot tantisque testimoniis divinorum eloquiorum, quibus dilucidissime apparet, nec praeter Christi societatem ad vitam salutemque aeternam posse quemquam hominum pervenire? . . . unde fit consequens, ut quoniam nihil agitur aliud, cum parvuli baptizantur, nisi ut incorporentur Ecclesiae, id est Christi corpori membrisque socientur, manifestum fit eos ad damnationem, nisi hoc eis collatum fuerit, pertinere . . . Ac per hoc, si ambigui aliquid habent verba Apostoli, per unum hominem, etc., nunquid etiam illud: Quia nisi manducaverint homines carnem ejus, hoc est, participes facti fuerint corporis ejus, non habebunt vitam? His atque hujusmodi aliis, quae nunc praetereo, testimoniis divina luce clarissimis, divina auctoritate certissimis, nonne veritas sine ulla ambiguitate proclamat, non solum in regnum Dei non baptizatos parvulos intrare non posse, sed nec vitam aeternam posse habere praeter Christi corpus, cui ut incorporentur, sacramento baptismatis imbuuntur? » Ex ordinibus Romanis constat, saeculis VIII, IX et X, parvulos eodem die baptismate, confirmatione et eucharistia solitos fuisse donari, ubi simul additur: Per illud parvulis providendum est, ut postquam baptizati fuerint, neque lactentur sine summa necessitate, antequam communicent sacramento corporis Christi. Indulgentior aliquantulum ineunte saeculo VII fuit Gregorius M., qui in Sacramentario suo de Sabbato sancto haec notat: Qui etiam infantes non prohibentur lactari ante sacram communionem, si necesse fuerit. Communio autem parvulorum in extremis haud adeo in praxi fuit, ut illa recens baptizatorum, unde piis Bernaldi desideriis tribuenda est ejus de his illatio. Sufficere namque credebant antiqui, ut semel saltem post baptismum eucharistiam perciperent infantes, antequam usum rationis obtinerent. Neque adducta paritas valet; nam etiam perditis peccatoribus, dummodo poenitentibus, in extremis providendum erat de hoc remedio, quo parvuli innocentes necdum indigent. De hoc infantum osculo agit quidem S. Cyprianus in epistola 64 ad Fidum, ubi tamen illud ad baptismum duntaxat refert, post quem tunc infantibus calicem saltem sacrum fuisse propinatum, ex libro ejus De lapsis colligimus. Hunc etiam solum sui hac in re laboris fructum tulit auctor, nec enim unquam in praxin deductum fuit istud consilium, sed uti extrema unctio sic et Eucharistia infantibus saltem a quadringentis jam annis fuit prohibita. Alicubi tamen hodieque in memoriam antiqui ritus praebentur hisce infantibus, dum in purificatione matris offeruntur, aliquae guttulae ex ablutione calicis sacerdotalis in sacrificio missae.

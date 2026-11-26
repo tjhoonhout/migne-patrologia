@@ -1,17 +1,17 @@
 ---
-id: pl.163.2264
-sigla: pl.163.on-the-origin-of-the-soul
+id: pl.163.2264.la
+work: pl.163.2264
 title: "On the Origin of the Soul"
-work: "On the Origin of the Soul"
 creator: "Uncertain author (William of Champeaux?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1043C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2264.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # On the Origin of the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Uncertain author (William of Champeaux?)  
 **Series**: PL 163  
 **Columns**: 163–1043C  
-
 [163] {#pl.163.163}
 De origine animae
 DE ORIGINE ANIMAE.(MARTENE. Thes. Anecd. V, 881.)

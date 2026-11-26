@@ -1,17 +1,17 @@
 ---
-id: pl.074.1278
-sigla: pl.74.chorographical-index
+id: pl.074.1278.la
+work: pl.074.1278
 title: "Chorographical index"
-work: "Chorographical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1278.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Chorographical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Index chorographicus
 INDEX CHOROGRAPHICUS IN VITAS PATRUM.
@@ -65,5 +64,5 @@ X
 Z Thebais provincia, vel Thebaida, 44, 100, 114, 117, 352, 504, 528, 543, 546, 551, 577, 580, 590, 594, 599, 627, 630, 650, 675, 680, 706, 723, 729, 736, 739, 740, 759, 767, 774, 866, 870, 874, 881, 904, 910, 918.--Thebais superior, 48, 114, 123, 538, 757. Thebae, 13, 654. Thebastion, 97. Thecue vicus, 553, 558. Thelasomenus, 880. Theopolis, 872, 883, 887, 888, 890, 892, 897. Therenuthum, alias Terenuthe, 529, 662, 877, 896. Thessalia, 24. Thessalonica, 724, 874, 880. Thorax oppidum, 925. Thracia, 819. Tiberis, 139, 348. Ticinum, 91. Tmuis, 71. Trapezuntum, 339. Treveri, 4. Tripolitana regio, 50. Trohen supra Babylonem, 622. Trullum, 166. Turone, 138, 392. Turres, 865. Turrium monasterium, 864, 891. Tuthelas, alias Cothylas, 877. Tygris, 224, 225, 231. Tyrrhenum mare, 400. Tyrus, 202, 920. Venetiae, 395. Verona, 33. Xeropotamus, 916. Zeugma oppidum, 814.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

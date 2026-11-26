@@ -1,17 +1,17 @@
 ---
-id: pl.121.110
-sigla: pl.121.booklet-on-waldrada
+id: pl.121.110.la
+work: pl.121.110
 title: "Booklet on Waldrada"
-work: "Booklet on Waldrada"
 creator: "Adventius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/110.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Booklet on Waldrada
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Adventius of Metz  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Libellus de Waldrada
 ADVENTII LIBELLUS DE WALDRADA, In quo probare conatur Waldradam pellicem Lotharii, conjunctam matrimonio, jam a tenera aetate, ab ejus patre Lothario Augusto; Theutpergam vero, legitimam uxorem, postea ipsi invito regi minis fuisse conjunctam.(Apud Baronium ad ann. 862, n. 29.)
@@ -34,5 +33,5 @@ Fama pessimae turpitudinis Theutpergam sequitur, et de incestuoso concubitu frat
 De Theutperga vero, quod sceleris sui malum de horrendo impudendi [ f. impudici] fratris amplexu confessa, et comprobata fuerit, similiter omnino protestati sunt, quae non pavidis a nobis minis territa est, nec amoenis confota blanditiis. Ipse autem secundum Apostolum faciens, ubi dicit: Si fieri potest, cum omnibus hominibus pacem habete (Rom. XII) , et consulum nobilium voces audiens, sicut supra per succedentia tempora exemplis annotavimus, quod audita et approbata sunt senatorum consilia, in omnibus subscriptionibus, et definitionibus nostris hoc modo censuimus, ut si Theutperga confessa praedictum fuisset reatum, regia societate indignam esse censui. Et si Waldrada in fide Dei munere patris juncta esset regi, fidem Dei non ausus fui blasphemare, ne forte perfoderet me Scriptura verbi jaculo dicens: Blasphemos ne patiaris vivere (Lev. XXIV) . Apostolus licentiam dat, ut unusquisque in suo sensu abundet (Rom. XIV) 1 .
 
 
-[121] {#pl.121.121}
+[121] {#pl.121.121.2}
 Hucusque libellus Adventii, unius ex illis qui postea meruere a Nicolao Romano pontifice excommunicari; verum non ut alii, nempe Coloniensis et Trevirensis, obstinatione obduruit, sed peccati poenitens, seipsum accusans, et veniam petens, obtinuit illam ab eodem Nicolao pontifice, ut patet ex epistola mox sequenti,

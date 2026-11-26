@@ -1,17 +1,17 @@
 ---
-id: pl.178.7466
-sigla: pl.178.book-against-heresies
+id: pl.178.7466.la
+work: pl.178.7466
 title: "Book Against Heresies"
-work: "Book Against Heresies"
 creator: "Peter Abelard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7466.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Book Against Heresies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Peter Abelard  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Liber adversus haereses
 LIBER ADVERSUS HAERESES.(Edit. Opp. anni 1616, ex veteri ms. Francisci Amboesii.)
@@ -221,5 +220,5 @@ Contra quorumdam haereticorum perversam opinionem, qui asserunt sanctos et eorum
 Caetera in ms. exesa et lacerata.
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Hic errat; non enim Ecclesia hoc tenet.

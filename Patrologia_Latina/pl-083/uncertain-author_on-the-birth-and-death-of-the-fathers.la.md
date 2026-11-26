@@ -1,17 +1,17 @@
 ---
-id: pl.083.1012
-sigla: pl.83.on-the-birth-and-death-of-the-fathers
+id: pl.083.1012.la
+work: pl.083.1012
 title: "On the Birth and Death of the Fathers"
-work: "On the Birth and Death of the Fathers"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1293B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1012.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # On the Birth and Death of the Fathers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1293B  
-
 [83] {#pl.83.83}
 De ortu et obitu Patrum
 APPENDIX XX. LIBER DE ORTU ET OBITU PATRUM, De quo in Isidorianis, cap. 61, n. 48.

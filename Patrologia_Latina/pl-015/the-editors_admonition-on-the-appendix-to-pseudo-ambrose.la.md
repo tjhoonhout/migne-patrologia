@@ -1,17 +1,17 @@
 ---
-id: pl.015.4215
-sigla: pl.15.admonition-on-the-appendix-to-pseudo-ambrose
+id: pl.015.4215.la
+work: pl.015.4215
 title: "Admonition on the Appendix to Pseudo-Ambrose"
-work: "Admonition on the Appendix to Pseudo-Ambrose"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15–1961"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4215.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Admonition on the Appendix to Pseudo-Ambrose
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: The Editors  
 **Series**: PL 15  
 **Columns**: 15–1961  
-
 [15] {#pl.15.15}
 Monitum
 APPENDIX AD PRIOREM TOMUM BENEDICTINIANAE EDITIONIS. MONITUM EDITORIS.

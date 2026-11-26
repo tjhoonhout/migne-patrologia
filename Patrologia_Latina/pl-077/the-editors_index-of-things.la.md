@@ -1,17 +1,17 @@
 ---
-id: pl.077.4181
-sigla: pl.77.index-of-things
+id: pl.077.4181.la
+work: pl.077.4181
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77–1593"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4181.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: The Editors  
 **Series**: PL 77  
 **Columns**: 77–1593  
-
 [77] {#pl.77.77}
 Index rerum
 INDEX RERUM ET SENTENTIARUM QUAE IN PRAESENTI TOMO CONTINENTUR. Revocatur lector ad numeros crassiore typo expressos qui in textu voluminis reperiuntur.

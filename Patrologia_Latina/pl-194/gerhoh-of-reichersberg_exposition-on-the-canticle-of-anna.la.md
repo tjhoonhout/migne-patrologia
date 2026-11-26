@@ -1,17 +1,17 @@
 ---
-id: pl.194.5139
-sigla: pl.194.exposition-on-the-canticle-of-anna
+id: pl.194.5139.la
+work: pl.194.5139
 title: "Exposition on the Canticle of Anna"
-work: "Exposition on the Canticle of Anna"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1016D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5139.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Exposition on the Canticle of Anna
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194–1016D  
-
 [194] {#pl.194.194}
 Expositio in canticum Annae
 EXPOSITIO IN CANTICUM ANNAE, LIB. I REG. CAP. II.

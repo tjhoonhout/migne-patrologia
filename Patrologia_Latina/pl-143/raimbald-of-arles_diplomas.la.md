@@ -1,17 +1,17 @@
 ---
-id: pl.143.7867
-sigla: pl.143.diplomas
+id: pl.143.7867.la
+work: pl.143.7867
 title: "Diplomas"
-work: "Diplomas"
 creator: "Raimbald of Arles"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7867.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Raimbald of Arles  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Diplomata
 RAIMBALDI DIPLOMATA.
@@ -72,5 +71,5 @@ V. Charta Raimbaldi, qua ecclesiam Sancti Genesii et Sancti Honorati, dat Victor
 Omnipotentis Dei incomprehensibili dispositione adeptus hujus sanctae sedis Arelatensis pontificale culmen, multa subinde mecum de eodem regimine coepi in animo evolvere, etc. Unde quadam die de religioso loco in honorem Sancti Genesii vel Sancti Honorati constructo, foras muros nostrae civitatis posito, multa volvens mecum in animo, quomodo de tam spiritali prisci temporis monachorum officio versus esset in possessionis saecularis servitio, mecum tractavi ut illum locum darem monasterio sancti Victoris de Massilia, in quo constitueret Isarnus abbas monachos in Christi servitia. Igitur ego Raimbaldus, gratia Dei in praesulatus honorem sublimatus, ipsam ecclesiam Sancti Genesii cum omnibus sibi subjectis ecclesiis, et caetera omnia quae in praesenti videntur tenere, et quidquid in futuro potuerit acquirere, de ipsis rebus quas jam tenuit, vel unde quoque aliunde acquisierit, exceptis illis laicalibus feudis, et quidquid laici illi ex ipsis suis feudis abbati congregationis cesserunt, cum eo consilio, vel caeterorum episcoporum meorum successorum, totum in manus Isarni abbatis S. Victoris Massiliensis tradimus, donamus, cedimus jure perpetuo, nobis in hoc consentientibus totius provinciae principibus seu comitibus Josefredo atque Bertranno, et nostrae sedis canonicis Arelatensibus, Poncio Massiliensi episcopo, cum fratribus; tali ratione ut a monachis vel ab abbate census per singulos annos reddatur altari Sancti Stephani vel Sancti Trophimi, libra una incensi in festo sancti Trophimi. Id ipsumque enim, quod inspirante Deo egimus, sacrorum canonum et legalis jubet auctoritas, ut de rebus episcopii construatur monasterium.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Hugo Flaviniacensis abbas trevam auctore S. Odilone in primis firmatam fuisse anno 1041 disertis verbis asserit in Chronico, eamque non solum humana auctoritate, sed etiam divinis terroribus confirmatam.

@@ -1,17 +1,17 @@
 ---
-id: pl.092.3044
-sigla: pl.92.questions-on-the-acts-of-the-apostles
+id: pl.092.3044.la
+work: pl.092.3044
 title: "Questions on the Acts of the Apostles"
-work: "Questions on the Acts of the Apostles"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 92"
+authority-type: father
+edition: "PL 92"
 columns: "92–1034C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3044.xml)"
 status: current
-anchors: "sigla.reference — {#pl.92.colN}"
+anchors: "migne-column — {#pl.92.colN}"
 ---
 
 # Questions on the Acts of the Apostles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.92.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 92  
 **Columns**: 92–1034C  
-
 [92] {#pl.92.92}
 Quaestiones in Acta Apostolorum
 IN ACTA APOSTOLORUM QUAESTIONES QUINQUE.

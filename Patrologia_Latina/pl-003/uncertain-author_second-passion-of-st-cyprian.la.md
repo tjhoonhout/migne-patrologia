@@ -1,17 +1,17 @@
 ---
-id: pl.003.1736
-sigla: pl.3.second-passion-of-st-cyprian
+id: pl.003.1736.la
+work: pl.003.1736
 title: "Second Passion of St. Cyprian"
-work: "Second Passion of St. Cyprian"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1508C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1736.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Second Passion of St. Cyprian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Uncertain author  
 **Series**: PL 3  
 **Columns**: 3–1508C  
-
 [3] {#pl.3.3}
 Passio altera S. Cypriani
 APPENDIX PASSIO S. CYPRIANI EX M. S. VICTORIS NEC NON BODLEIANO I.

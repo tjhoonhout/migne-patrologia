@@ -1,17 +1,17 @@
 ---
-id: pl.179.6186
-sigla: pl.179.appendix
+id: pl.179.6186.la
+work: pl.179.6186
 title: "Appendix"
-work: "Appendix"
 creator: "John XIX"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6186.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: John XIX  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Appendix
 APPENDIX. Joannis papae XIX diploma, quo facultatem concedit episcopo Silvae Candidae divina officia certis diebus celebrandi in ecclesia Sancti Petri in Vaticano.

@@ -1,17 +1,17 @@
 ---
-id: pl.151.764
-sigla: pl.151.older-life-of-matilda
+id: pl.151.764.la
+work: pl.151.764
 title: "Older Life of Matilda"
-work: "Older Life of Matilda"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/764.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Older Life of Matilda
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Uncertain author  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Antiquior vita Mathildis
 SANCTAE MATHILDIS VITA ANTIQUIOR(Edit D. Rud. Koepke Ph. D., apud PERTZ Monumenta Germaniae historica, Script. tom. X, pag. 573.)
@@ -109,5 +108,5 @@ INCIPIT TEXTUS EJUSDEM VITAE
 16. Post cujus excessum legati scripta ferentes in Italiam ingressi sunt, ubi filius ejus Otto inperator rem publicam gubernabat Latio, vir omni pietate merito praedicandus, si ei vel diadema non legitime sed tumultuante milite inpositum repudiare 43 , vel armis abstinere licuisset. Sed magnum inperium nec sine armis potuit teneri. Non tamen illum opes regni, nec inperii dignitas, non diadema, non purpura, Christi a famulatu divellere poterant. Huic palacium insidenti legati, ut diximus, introgressi, quo rex alto sedebat solio, et coram data copia fandi, epistolas aperiendo matrem ipsius obisse nunciarunt. Qua ille voce percepta totus excussus, facie pallidus, lacrimis obortis uberrime flevit, materno illum excitante amore. Deinde omnia se inpleturum quae genitrix petierat affirmabat. Perfecit vero statim et aliqua Northusensi coenobio tradita parte matrimonii materni in occidentali regione. Misit et illuc privilegium a Romano papa datum, ut ipsa domina prius postulaverat. Sed aliquod in Ausonia 44 tempus morabatur, donec filio suo Ottoni juniori de partibus Graeciae, augusti de palatio, regalis fuisset data conjux praeclara dicta nomine Theophanu cum innumeris thesaurorum divitiis 45 ( An. 972, Apr. 14). Et cum fecisset ambos imperiali decorari nomine 46 , tunc demum conjuge simul comitante filioque pariter cum uxore, patriam Saxonum revisit 47 . Paschali vero tempore ad urbem Quidilingaburg venit ( An. 973, Mart. 23), ubi patris fuerat ac matris sepulcrum, ibique honorifice susceptus, omni populo ei 48 obviam congregato, sacratissimos illic permanebat dies. Inde jam egressus Mimilevum aegrotus pervenit 49 ( Mai. 6), ibique die quadam oratorium inductus et vespertinas laudes audiens, ut semper ecclesias Deique servitium diligebat, angelis suscipientibus emisit spiritum ( Mai. 7). Igitur post ejus exitum Otto junior, filius ejus excellentissimus, regnum Latinorum possedit et Saxonum, quem paternae avitaeque non imparem credimus virtutis praestante domino nostro Jesu Christo, qui vivit et regnat in omnia secula. Amen.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 IV, 282 sqq. (Patrologiae tom. CXXXV.) Prolog. Nos autem gloriosissimi Ottonis imperatoris jussu--perscripsimus.--Te, hujus operis, inperator Otto, judicem facimus. Verba in prologo ad Ottonem scripta: Omnis eloquentiae praesul, quem non solum magni extollit sublimitas inperii, imo etiam philosophiae favet auctoritas, expleto judicio cujusdam dicentis beatum regimen fore si sapientiae studiosos rectores esse contigisset, ad unum Gerberti clarissimi philosophi discipulum scribi poterant. Accedunt verba c. 4: O Germania--regem feliciter serviendo dilige, eumque, quantum poteris, juvare conare, princepsque ne desit ab illo genere optare ne cesses, ne despoliata gradibus honorum omnibus prioris redeas ad statum servitutis, quae auctorem veritum esse probant ne alia domus ad imperii fastigium eveheretur. Qui metus ex gravibus turbis post Ottonis II mortem de imperii successione exortis originem ducere poterat, cui altera illa accedebat sollicitudo, quod Otto III juvenis liberis careret. Quotiescunque denique auctor in narratione Ottonis II mentionem fecit, hunc eumdem esse Ottonem ad quem librum miserit minime innuit. Prolog. Cf. Vitae posterioris c. 1, 2, 3, 4, 15, 18, cum antiquioris Vitae capitibus 1, 2, 3, 4, 9, 12. Prolog. Cap. 6. Archiv. VI, 200. cod. falso inpellenti. cod. in. inserit. cod. sciri. Auctorem vehementer errare nemo non videt. ipsas c. totas cod. Enger prope Herford. industrie cod. permixta cod. in repetit cod. condigne cod. eam addit cod. sabatis cod. Diemot Memleben prosperis glossa in codice apposita. De tempore quo obierit Edith cf. Jahrbücher des Deutschen Reichs I, 2, p. 103. Imo Lotharium. In eumdem errorem incidit Widukindus III, 7; auctor Vitae recentioris regem recte nominat Lotharium. Non in patria, sed in Italia, celebratae sunt nuptiae; cf. Widukind. III, 10. Ann. Quedlinburg. ad 1014, et Thietmarus, II, 13 monasterii conditorem fuisse Geronem marchionem tradunt, neque alias, quod sciam de hac fundatione Mathildis legitur. deferri cod. excidisse videtur et; perplexa est verborum constructio. ita legendum; cod. quam. devotissima cod. super cod. Joanne XII. Vite Ottonis I tabulas 293 sqq. ap. Bohmer. Mathilda filia. i. n. desunt in c. sed supplenda. decus c. sciens c. excidit in cod. alios c. Otto dux Sueviae, filius Liudolfi, natus est 954. Cf. Cont. Reg. Hoc falsum esse constat; bella quae coronationem sequebantur ad hanc ipsam falso retulit auctor. Italia glossa in cod. Cf. Annales Hildesh. ad a. 972. Ottonem II, a. 967, imperatorem coronatum esse constat, Theophaniam a papa Joanne XIII imperialem accepisse coronam soli habent Ann. Lobienses 972, M. G. II. In Germaniam redierat a. 972, in Saxoniam venit a. 973. in c. Cf. Widukind. III, 75.

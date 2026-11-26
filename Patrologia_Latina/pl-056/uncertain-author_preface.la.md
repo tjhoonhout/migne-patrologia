@@ -1,25 +1,24 @@
 ---
-id: pl.056.1772
-sigla: pl.56.preface
+id: pl.056.1772.la
+work: pl.056.1772
 title: "Preface"
-work: "Preface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 56"
-columns: "56–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 56"
+columns: "56–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1772.xml)"
 status: current
-anchors: "sigla.reference — {#pl.56.colN}"
+anchors: "migne-column — {#pl.56.colN}"
 ---
 
 # Preface
 
 **Author**: Uncertain author  
 **Series**: PL 56  
-**Columns**: 56–0011  
-
+**Columns**: 56–11  
 [56] {#pl.56.56}
 Praefatio
 AD EMINENTISSIMUM FORTUNATUM TAMBURINUM S. R. E. CARDINALEM PRAEFATIO.
@@ -27,7 +26,7 @@ Quantum ad veteris novique juris canonici scientiam conferant antiquae canonum c
 Duae tantum collectiones olim prodierunt, Dionysio-Hadriana et Isidoriana. Cum ex hac postrema, quae, praeter multa spuria, in ipsis sinceris documentis non paucas, ut suo loco dicemus, liberiores lectiones et arbitrarias emendationes receperat, pleraque antiqua canonum ac decretalium documenta a Merlino primum edita fuerint, ea subinde in editiones conciliorum transierunt, ac proinde lectiones eorumdem documentorum minus exactae latius obtinuere. Juvit non modicum editio collectionis Dionysio-Hadrianae, quae post Merlinum impressa fuit. At praeterquam quod haec editio purum Dionysium non exhibet, permagnique interest scire, quid vulgaverit Dionysius, quidque Dionysio superadditum fuerit, aliae plures collectiones in manuscriptis codicibus exstant, quae vel ipso Dionysio antiquiores sunt, vel aliam certe a Dionysio originem habent. Unam ex his produxit Quesnellus: quam nobis hoc tomo integriorem et emendatiorem recudentibus, quantum praesidii attulerint aliarum antiquarum collectionum quas reperimus manuscripta exemplaria, ex notationibus in eamdem collectionem palam fiet. Posteriorum etiam collectionum, quarum auctores aliqua ex Dionysio sumpserunt, alia vero aliunde derivarunt, cognitio non inutilis erit. Immo earum quoque collectionum, quae antiquiorum abbreviationes continent, vel decreta Romanorum pontificum et conciliorum canones in libros ac titulos distributos repraesentant, rationem describere, et originem, si fieri possit, detegere, quantum utilitatis afferat, peritus quisque perspiciet. Ex horum enim omnium complexu cognoscere licebit quae exordia et quos progressus habuerit studium juris canonici; quid ex una collectione traductum fuerit in alias; quae fuerint apocryphorum initia; quid interpolatum obrepserit, quid corruptum, quid mutilum; et quandonam documenta in antiquis collectionibus integra in partes discindi ac per materias distribui coeperint: quod usui magis commodum jamdiu receptum obtinuit.
 
 
-[0011] {#pl.56.0011}
+[11] {#pl.56.11}
 Hinc etsi multum debemus iis qui de vulgatis collectionibus disseruere, plurimum tamen illis obstringimur qui, antiqua tabularia excutientes, veterum manuscriptarum collectionum notitiam aliquam nobis dederunt. Quamplurium ejusmodi codicum, qui in Caesarea Vindebonensi bibliotheca abundant, descriptionem proferre meditabatur Petrus Lambecius, ut ipse testatur libro primo Commentariorum in eamdem bibliothecam, cap. 8, pag. 932. Indicato enim pervetusto ejusdem bibliothecae codice collectionis Hispanicae, addit: Multo autem prolixius et accuratius de eodem alias volente Deo, acturus sum in peculiari dissertatione de plus quam ducentis augustissimae bibliothecae Caesareae antiquis et bonae notae codicibus mss. partim Graecis, partim Latinis, quorum ope et beneficio historia conciliorum tam generalium quam provincialium non mediocriter potest locupletari. Idipsum quoad Romana exemplaria in mentem venerat Emanueli Schelestratio Vaticanae bibliothecae custodi, qui tertio Antiquitatum tomo edere volebat Opus synodicon de canonibus conciliorum, deque collectionibus canonum, et de pontificum decretis, in cujus appendice varias collectiones, ex mss. majori ex parte erutas, sese prolaturum in scheda post ejus mortem relicta et praefationi tomi secundi earumdem Antiquitatum inserta receperat. Omnium vero maxime hac in re laboravit Benedictini ordinis decus P. Petrus Coustantius, cujus praefatio in tomum primum Epistolarum Romanorum pontificum locupletissimam priscarum manuscriptarum collectionum, quas reperire potuit, descriptionem exhibet.
 Dum vero nos hoc eodem consilio ejusmodi collectionum exempla in bibliothecis delitescentia sollicitius inquireremus, vetustissimos codices nacti sumus, in quibus partim ignotae collectiones fuerunt detectae, partim vero peculiares notitiae quantum ad collectiones jam vulgatas patuerunt. Hinc uberiorem de collectionibus canonum tum editis, tum ineditis, tractatum lucubrari posse perspeximus, qui huic tomo tertio praestantissimam collectionem aliaque veteris juris canonici documenta continenti non incongrue praefigeretur. Totus hic tractatus dividetur in partes quatuor. Prima aget de Graeco canonum codice, et de quibusdam particulis, seu canonibus, qui in eo aliquam difficultatem facessunt. Secunda versabitur circa antiquiores collectiones Latinas, quae vel Dionysio vetustiores sunt, vel a Dionysio non prodeunt: ubi inter caetera canonum Africanorum, qui pluribus difficultatibus involvuntur, exacta discussio atque distinctio exhibebitur. Tertia explicabit collectionem Dionysianam, et caeteras quae ex Dionysio aliqua documenta recepere, uti sunt Hadriana, Hispanica, et Isidoriana. Quarta disseret de antiquis abbreviationibus canonum, aliisque collectionibus Latinis, quae jus canonicum in libros ac titulos digesserunt.
 Hac autem de re dum alter e nobis Romae tecum aliqua diceret, cardinalis eminentissime, totumque consilium nostrum, quod tunc vix conceptum fuerat, tibi aperiret, acriores addidisti stimulos ut perficeretur, eodemque reverso in patriam ipsi operi auxilium tuum, quod ubi opus esset pollicitus fueras, humanissime praestitisti. Hunc igitur qualemcunque tractatum tibi non ingratum futurum confidentes, ad te dirigendum credidimus, ut praecellentis hac in re studii et favoris tui, nostrique erga te grati animi atque observantiae perenne testimonium praebeat.

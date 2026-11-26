@@ -1,17 +1,17 @@
 ---
-id: pl.219.4149
-sigla: pl.219.index-of-works-on-discipline
+id: pl.219.4149.la
+work: pl.219.4149
 title: "Index of Works on Discipline"
-work: "Index of Works on Discipline"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219–1351"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4149.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of Works on Discipline
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219–1351  
-
 [219] {#pl.219.219}
 Index operum de disciplina
 CXX. INDEX ALPHABETICUS OMNIUM OPERUM ET OPUSCULORUM CIRCA DISCIPLINAM TUM ECCLESIASTICAM TUM MONASTICAM QUAE IN PATROLOGIAE CURSU RECENSENTUR.

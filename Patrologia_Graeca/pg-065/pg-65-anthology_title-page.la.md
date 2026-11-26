@@ -1,0 +1,25 @@
+---
+id: pg.065.1615.la
+work: pg.065.1615
+title: "Title Page"
+creator: "PG 65 (anthology)"
+language: la
+original-language: no
+translation-of: pg.065.1615.grc
+authority-type: father
+edition: "PG 65"
+columns: "6"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1615.xml)"
+status: current
+anchors: "migne-column — {#pg.65.colN}"
+---
+
+# Title Page
+
+**Author**: PG 65 (anthology)  
+**Series**: PG 65  
+**Columns**: 6  
+[6] {#pg.65.6}
+
+### TRADITIO CATHOLICA. SÆCULUM V, ANNI 408-445. S. P. N. PROCLI ARCHIEPISCOPI CONSTANTINOPOLITANI OPERA OMNIA. ACCEDUNT SEVERIANI GABALITANI EPISCOPI, THEOPHILI ALEXANDRINI, PALLADII HELENOPOLITANI, PHILOSTORGII, S. ATTICI, S. FLAVIANI CP., S. MARCI EREMITÆ, B. MARCI DIADOCHI, MARCI DIACONI, SCRIPTA QUÆ SUPERSUNT. ACCURANTE ET DENUO RECOGNOSCENTE J.-P. MIGNE, Bibliothecæ Cleri universæ, SIVE CURSUUM COMPLETORUM IN SINGULOS SCIENTIÆ ECCLESIASTICÆ RAMOS EDITORE. TOMUS UNICUS. VENIT 10 FRANCIS GALLICIS. EXCUDEBATUR ET VENIT APUD J.-P. MIGNE, EDITOREM, IN VIA DICTA D'AMBOISE, OLIM PROPE PORTAM LUTETIÆ PARISIORUM VULGO D'ENFER NOMINATAM, SEU PETIT-MONTROUGE, NUNC VERO INTRA MŒNIA PARISINA. 1864

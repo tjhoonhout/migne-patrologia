@@ -1,17 +1,17 @@
 ---
-id: pl.005.4465
-sigla: pl.5.table-of-contents
+id: pl.005.4465.la
+work: pl.005.4465
 title: "Table of contents"
-work: "Table of contents"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5–1388"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4465.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Table of contents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: The Editors  
 **Series**: PL 5  
 **Columns**: 5–1388  
-
 [5] {#pl.5.5}
 Syllabus rerum
 SYLLABUS RERUM QUAE IN HOC TOMO CONTINENTUR.

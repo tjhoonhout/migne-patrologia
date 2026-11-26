@@ -1,17 +1,17 @@
 ---
-id: pl.152.3774
-sigla: pl.152.will
+id: pl.152.3774.la
+work: pl.152.3774
 title: "Will"
-work: "Will"
 creator: "Bruno D'Affringues"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 152"
+authority-type: father
+edition: "PL 152"
 columns: "152"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3774.xml)"
 status: current
-anchors: "sigla.reference — {#pl.152.colN}"
+anchors: "migne-column — {#pl.152.colN}"
 ---
 
 # Will
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.152.colN}"
 **Author**: Bruno D'Affringues  
 **Series**: PL 152  
 **Columns**: 152  
-
 [152] {#pl.152.152}
 Voluntas
 VOLUNTAS R. P. generalis ordinis Carthusiensis pro revidendis recudendisque B. Brunonis Operibus.

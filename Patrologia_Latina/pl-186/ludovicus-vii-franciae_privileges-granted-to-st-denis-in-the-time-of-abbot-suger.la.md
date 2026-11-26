@@ -1,17 +1,17 @@
 ---
-id: pl.186.6495
-sigla: pl.186.privileges-granted-to-st-denis-in-the-time-of-abbot-suger
+id: pl.186.6495.la
+work: pl.186.6495
 title: "Privileges granted to St. Denis in the time of Abbot Suger"
-work: "Privileges granted to St. Denis in the time of Abbot Suger"
 creator: "Ludovicus VII Franciae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6495.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Privileges granted to St. Denis in the time of Abbot Suger
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Ludovicus VII Franciae  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Privilegia concessa S. Dionysio tempore Sugerii abbatis
 PRIVILEGIA S. DIONYSIO CONCESSA TEMPORE SUGERII ABBATIS.(Dom FELIBIEN, Histoire de l' abbaye de Saint-Denis en France, Preuves, partie I, page xciij.)
@@ -89,5 +88,5 @@ Nobilem et gloriosam beati Dionysii ecclesiam praedecessores nostri Francorum re
 Actum publice Parisius, anno ab Incarnatione Domini 1145, regni vero nostri IX, astantibus in palatio nostro quorum nomina subtitulata sunt et signa. Signum Radulphi Viromandorum comitis, dapiferi nostri. Signum Willelmi buticularii. Signum Matthaei camerarii. Signum Matthaei constabularii. Data per manum Cadurci cancellarii.
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 Comme ce roi Philippe, fils aîné de Louis VI, ne survécut pas au roi son père, il n' est pas d' ordinaire compris dans le catalogue des Rois de France. Cependant on n' a pas laissé de le compter quelquefois avec les autres, comme l' on peut voir dans l' ancienne inscription d' un reliquaire où est enchâssée une relique du roi saint Louis, qui se voit au trésor de Saint-Denis. On y lit d' un côté: Philippus IV, Rex Franciae, filius beati Ludovici Regis; et de l' autre: Philippus V, Rex Franciae, filius Philippi Quarti Regis; pour marquer les rois Philippe-le-Hardi et Philippe-le-Bel, son fils, désignés encore par les armes des reines leurs épouses, qui sont au soubassement de ce reliquaire. Et ainsi au compte de l' auteur de cette inscription, le fils aîné de Louis VI était Philippe III, au lieu que sous ce nom l' on comprend communément le successeur de saint Louis.

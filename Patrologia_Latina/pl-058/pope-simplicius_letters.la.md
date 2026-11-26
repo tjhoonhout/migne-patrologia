@@ -1,17 +1,17 @@
 ---
-id: pl.058.8335
-sigla: pl.58.letters
+id: pl.058.8335.la
+work: pl.058.8335
 title: "Letters"
-work: "Letters"
 creator: "Pope Simplicius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8335.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Pope Simplicius  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Epistolae
 EPISTOLAE SIMPLICII PAPAE.
@@ -29,11 +28,11 @@ EPISTOLAE SIMPLICII PAPAE.
 De commissa illi vice sedis in omnibus Hispaniarum Ecclesiis. Hispalensem episcopum virum optimum sedis apostolicae vicarium constituit.
 
 
-[0035B] {#pl.58.0035b}
+[35B] {#pl.58.35b}
 Dilectissimo fratri Zenoni Simplicius.
 
 
-[0035C] {#pl.58.0035c}
+[35C] {#pl.58.35c}
 Plurimorum relatu comperimus dilectionem tuam fervore Spiritus sancti ita te Ecclesiae gubernatorem existere, ut naufragii detrimenta, Deo auctore, non sentiat. Talibus idcirco gloriantes indiciis, congruum duximus vicaria sedis nostrae te auctoritate fulciri, cujus vigore munitus, apostolicae institutionis decreta, vel sanctorum terminos Patrum, nullo modo transcendi permittas: quoniam digna honoris remuneratione cumulandus est per quem in his regionibus divinus crescere innotuit cultus. Deus te incolumem custodiat, frater carissime.
 
 ### EPISTOLA II SIMPLICII PAPAE AD JOANNEM RAVENNATEM EPISCOPUM.
@@ -41,14 +40,14 @@ EPISTOLA II SIMPLICII PAPAE AD JOANNEM RAVENNATEM EPISCOPUM.
 Reprehendit Joannem quod Gregorium adhibita vi episcopum ordinasset; cui ut Mutinensem Ecclesiam, nullam causam cum Joanne habiturus, gubernet, praecipit.
 
 
-[0035D] {#pl.58.0035d}
+[35D] {#pl.58.35d}
 Simplicius episcopus Joanni episcopo Ravennati.
 Si quis esset intuitus ecclesiasticae disciplinae, vel si quid apud te sacerdotalis modestiae teneretur, nunquam plectibiles perpetrarentur excessus: a quibus si nullo te paternarum regularum poteras continere praecepto, saltem sanctae memoriae praedecessoris tui fueras revocandus exemplo. Qui cum minus deliquisset faciendo presbyterum invitum, senserat tamen dignum pro tali usurpatione judicium. Ubi ista didicisti, quae in fratrem et coepiscopum nostrum Gregorium non electione, sed invidia perpetrasti, quem inexcusabili violentia pertrahi ad te passus es, atque vexari, ut ei honorem tantum non per animi tranquillitatem, sed per amentiam (sicut dicendum est) irrogares? Neque enim talia potuissent fieri sanitate consilii. Nolumus exaggerare quod 2 dignum est, ne cogamur judicare quod dignum. Nam privilegium meretur amittere qui permissa sibi abutitur potestate. Sed una nos ratio facit esse sententiae mollioris, quam maluimus te, fratre et coepiscopo nostro Projecto referente, cognoscere, non nostris litteris propter opprobrium publicare. Nam scandalum, cujus auctor cognosceris, ita moderatio nostra compescuit, ut frater et coepiscopus meus Gregorius (quem non provectum constat esse, sed pulsum) nullam causam (sicut petiit) tecum habiturus, Mutinensem gubernet Ecclesiam, et contubernium spiritale [ speciale ], quod sortiri non oportebat invitum, non recuset amplecti. Cui si quid negotii forsitan emerserit, nostrum 3 ex [ ab ] eo vel contra eum petatur examen. Necessitatibus etiam, quas (faciente te) compellitur sustinere, hac definitione 4 consulemus, ut refuso praedio, quod ante annum 5 sibi datum esse commemorat, atque ad Ecclesiam Ravennatem reverso, possessio in Bononiensi triginta solidorum reddituum [ reditus ] liberorum sine dubitatione tradatur in diem scilicet vitae ejus, salvo proprietatis jure Ravennatis Ecclesiae, ad quam post praedicti obitum revertetur. Quod si non fuerit nostris paritum constitutis, quid post transgressionem maneat contumacem, ipse perpendis. Denuntiamus autem, quod si post hac quidquam tale praesumpseris, et aliquem seu episcopum seu presbyterum, seu diaconum, invitum facere forte credideris, ordinationes tibi Ravennatis Ecclesiae vel Aemiliensis noveris auferendas. Data 6 tertio calendas Junii (anno Domini 482) , Severino viro clarissimo consule.
 
 ### EPISTOLA III SIMPLICII PAPAE AD FLORENTIUM, EQUITIUM ET SEVERUM EPISCOPOS.
 
 
-[0037B] {#pl.58.0037b}
+[37B] {#pl.58.37b}
 EPISTOLA III SIMPLICII PAPAE AD FLORENTIUM, EQUITIUM ET SEVERUM EPISCOPOS.
 Gaudentius Aufiniensis episcopus, ob illicitas ordinationes factas, munere sacerdotali et triplici parte redituum ecclesiae privatur.
 Simplicius episcopus, Florentio, Equitio et Severo episcopis.
@@ -57,65 +56,65 @@ Relatio nos vestrae dilectionis instruxit, et gestorum series plenius intimavit,
 ### EPISTOLA IV SIMPLICII PAPAE AD ZENONEM.
 
 
-[0038A] {#pl.58.0038a}
+[38A] {#pl.58.38a}
 EPISTOLA IV SIMPLICII PAPAE AD ZENONEM.
 Rogat ut Timotheum Aelurum, qui Alexandrinam sedem iterum occupare, et clam Constantinopoli suas haereses disseminare conabatur, regia potestate cohibeat.
 Zenoni Augusto [ Basilisco in cod. Virdunensi 9 ] Simplicius episcopus.
 Cuperem quidem, quantum ad meae spectat devotionis arbitrium, qua principes Christianos jugi veneratione suscipio, debita pietati vestrae continuis officia deferre colloquiis. Sed cum ad hujus intentionis augmentum etiam sacrae cura religionis accedat, ratio mihi negotii potioris incumbit, ut simul honorificentiam vobis prona mente persolvam, et causas fideliter insinuem: quia me ad utramque vel dicata trahit clementiae vestrae semper affectio, vel respectus ordinis mei et apostolici moderaminis sollicitudo compellit.
 
 
-[0038B] {#pl.58.0038b}
+[38B] {#pl.58.38b}
 Functus igitur, gloriosissime ac clementissime fili imperator Auguste, munere salutandi, quae in Ecclesiis Orientis per haereticorum latrocinia recidiva rursus dicuntur scandala concitari, nec debeo silere, nec possum. Nam sicut in meam notitiam ferventium pro fide catholica detulerunt scripta 10 monachorum, comperi Timotheum parricidam, qui Aegyptiacae pridem vastator Ecclesiae in morem Cain (ut lectio divina [Gen. IV] testatur) ejectus a facie Dei, hoc est, ab Ecclesiae dignitate seclusus, et jam per deserta vagus, sceleratae conscientiae diu tormenta passurus, in exsilium proprii erroris abductus est, resumptis pristini furoris incendiis conflasse nihilominus agmina perditorum, et Alexandrinae urbis Ecclesiam, quam sacerdotali prius sanguine cruentavit, ipsum denuo nunc cruentum depulsione legitimi pervasisse pontificis: ut cui illa relegationis humilitas injicere debuerit ex iis quae impie gesserat, aculeum poenitendi, nutriendi potius otia tribuisse videatur atrocioris insaniae: quo procul dubio Cain ipso longe detestabilior approbatur. Ille siquidem a perpetrato semel facinore damnatus abstinuit, hic profecit ad crimina majora post poenam.
 
 
-[0039A] {#pl.58.0039a}
+[39A] {#pl.58.39a}
 Nec eo tamen scelerum fine contentus, Constantinopolitanam insuper urbem, recti semper dogmatis amore flagrantem (ne quid intemeratum populator humanae salutis omitteret) fertur audacter ingressus, et a suae consortibus pravitatis libenter audisse soli Christo debitam vocem, qua plane non in nomine Domini venire benedictus, sed divini culminis usurpator evidenter est monstratus Antichristus: qui cum etiam a communione catholica tam laudabiliter esset exclusus, per quorumdam privatas domos, respersis humano sanguine manibus, non divina sacrificia, sed sacrilegia celebrasse memoratur, in quo utique non est ejus firmata susceptio, sed consciorum divulgata proditio, cum eodem de illa iniquitatis sede, nisi resipiscant, omnimode casuros, quam sicut diabolus pater ejus, Altissimo similem se faciens, aeternum sibi perfidus construere non desinit ad ruinam.
 
 
-[0039B] {#pl.58.0039b}
+[39B] {#pl.58.39b}
 Haec venerabilis imperator, cum horreat animus vel a tanto gladiatore fuisse tentata, maximo tamen (fateor) stupore detineor, sub vestrae pietatis aspectibus potuisse committi. Quis enim devotam semper Deo clementiae vestrae mentem, et orthodoxis deditam regulis, aut ignoret, aut ambigat? quippe qui supernae dispositione providentiae, sicut pro utilitate publica augustae memoriae Marciani pariter et Leonis eruditi virtutibus, sic eorum sitis etiam ad catholicam veritatem sensibus instituti: nec cuiquam omnino sit dubium, pietatem tuam illorum esse fidei sequacem, quorum es successor imperii. Quae cum de vestrae tranquillitatis animo certa ab omnibus teneantur et fixa, absit ut temporibus vestris divini cultus integritas, et antiquitus roborata fidei catholicae putetur interpellanda sinceritas.
 
 
-[0039C] {#pl.58.0039c}
+[39C] {#pl.58.39c}
 Respicite, quaeso, ad divina beneficia; et quae sint vobis collata perpendite; atque ut haec prospera valeant permanere, propitiandum esse censete auctorem muneris, non laedendum. Inter quaslibet enim occupationes publicas a religioso principe magnopere procurandum est, quod ejus protegit principatum: et praeferenda cunctis rebus est coelestis observantiae rectitudo, sine qua recte nulla consistunt. Suppetunt affatim clementiae tuae (si in palatii sui requiri mandet archivis) cum nostrorum coeuntia definitione majorum documenta copiosa. Neque enim conscientiam vestram latere credendum est, quae per cunctas provincias Orientis ex imperii vestri arce diffusa sunt: illa scilicet quae vel ad augustae memoriae Marciani, nihilominus et Leonis, vel ad Chalcedonensis concilii beatae recordationis praedecessor meus Leo consulta direxit: quibus ita plene atque dilucide sacramentum dominicae incarnationis exposuit, ut non modo catholicus, sed ne Christianus quidem valeat nuncupari, quisquis illic et redemptionis suae causas non evidenter agnoscat.
 
 
-[0039D] {#pl.58.0039d}
+[39D] {#pl.58.39d}
 Certe ut facilis vobis necessaria non desit instructio, earumdem exemplaria litterarum ad fratrem et coepiscopum nostrum Acacium misi vestris sensibus, offerenda. Haec igitur pietas tua si recensere dignetur, vel quae totius Orientis episcopi de hujus praedicationis consensione rescripserint, aspiciet profecto examinata diligenter, et veraciter promulgata, atque ideo pestiferae falsitatis ambagibus nequaquam debere pulsari. Quia revera quae de Scripturarum fonte purissimo sincera perspicuaque manarunt, nullis agitari nebulosae versutiae poterunt argumentis. Perstat enim in successoribus suis haec et eadem apostolicae norma doctrinae, cui Dominus totius curam ovilis injunxit, cui se usque ad finem saeculi minime defuturum, cui portas inferi nunquam praevalituras esse promisit; cujus sententia quae ligarentur in terris, solvi testatus est non posse nec in coelo (Matth. XVI) .
 
 
-[0040B] {#pl.58.0040b}
+[40B] {#pl.58.40b}
 Quapropter clementiam vestram, cui mea vice propensius frater et coepiscopus meus Acacius supplicabit, precor atque obsecro, ut imitatores facti tantorum et talium praedecessorum, nefandae praesumptionis operarios catholico pectore respuentes, regia censeatis potestate cohiberi. Quisquis aliud (sicut praedixit Apostolus) praeterquam quod accepimus, seminare molitur; anathema sit (Galat. I) . Nullus ad aures vestras perniciosis mentibus subrependi (Al. subripiendi ) pandatur accessus: nulla retractandi quidpiam de veteribus constitutis fiducia concedatur. Quia (sicut saepius iterandum est) quod apostolicis manibus cum Ecclesiae universalis assensu acie meruit evangelistae falcis abscindi, vigorem sumere non potest renascendi: nec in dominicae vitis fructivam ( fructiferum ) valet redire propaginem, quod igni deputatum constat aeterno.
 
 
-[0040C] {#pl.58.0040c}
+[40C] {#pl.58.40c}
 Si haeresum denique machinamenta cunctarum ecclesiasticis prostrata decretis nunquam sinuntur oppugnatione elisa reparari certamina: ante omnia autem quaeso, ut beati Marci evangelistae sedes (Alexandrinam loquor Ecclesiam) a cruentissimi praedonis incubatione liberata, catholico reformetur antistiti, libertatemque suam pariter recipiat et quietem. At vero impius parricida, qui divinis simul est reus legibus et humanis, reductus eodem quo jure fuerat ante detrusus, ab innocentium nece retrahatur animarum; procul a regno pietatis vestrae funesti capitis venena discedant: quae quoniam salutiferae praedicationis auribus obturatis, medicantia verba capere nequiverunt, ab humani conventus abducta pernicie, in virulentiae suae congrua solitudine contabescant: quo magis B. Petri apostoli voce, qualiscunque sedis ejus minister, obtestor, ut inimicos antiquae fidei non sinas impune grassari, qui vestros optatis habere subjectos; ut verae confessionis pacem cunctas Domini servare decernatis Ecclesias, qui orbem vestri imperii desideratis tenere pacatum; et unicam spem salutis, quae genus hominum ad regna coelestia vitamque perducit aeternam, nulla patiamini parte violari, qui placatum Deum vel regno vestro cupitis, vel saluti. Data quarto idus 11 Januarias (anno Chr. 476) , Basilisco Augusto [ Armato coss. ] consule.
 
 ### EPISTOLA V. SIMPLICII PAPAE AD ACACIUM.
 
 
-[0041A] {#pl.58.0041a}
+[41A] {#pl.58.41a}
 12 EPISTOLA V. SIMPLICII PAPAE AD ACACIUM.
 Scribit Acacio, ut omni conatu obsistat Timotheo ne concilium universale, quod ille apud imperatorem agebat, habeatur.
 Simplicius papa Acacio episcopo Constantinopolitano.
 Quantum presbyterorum et ex diversis monasteriis Domino servientium monachorum relatione patefactum est, Ecclesias Domini rursus diabolus inquietat; ita ut excluso Alexandrino sacerdote, haereticus, atque ab universitate damnatus, eumdem locum de quo pulsus fuerat occupasse dicatur; insuper, quibusdam faventibus, Constantinopolim ausum fuisse contendere, ut civitas Christianorum principum circa fidei catholicae veritatem devotione praecellens, et Christiana plebs in defensione religionis attenta, haereticorum pravitate, quae jam fuerat sopita, turbetur. Sed misericordia Dei, cujus est causa, non defuit, ut Timotheus, qui ab universali Ecclesia sacerdotalibus sententiis et imperialibus constitutis juste fuerat segregatus [Al. jure est segregatus] , ad Ecclesiam tuae dilectionis, vel ad fidelium domorum limina non permitteretur accedere. Quem conventus novos pro se didicimus comminari, resolvi existimantem quod de se universalis decrevit auctoritas. Unde quia sanctae memoriae praedecessorum nostrorum exstante doctrina, contra quam nefas est disputare, quisquis recte sapere videtur, novis assertionibus non indiget edoceri, sed plana atque perfecta sunt omnia quibus potest vel deceptus ab haereticis erudiri, vel in vinea Domini plantandus institui, implorata fide clementissimi principis vocem faciendae synodi fac respui, nec sit apud aures imperatoris Christiani pigra suggestio; quia salus ejus et regni ipsius Christus est fortitudo.
 
 
-[0041C] {#pl.58.0041c}
+[41C] {#pl.58.41c}
 Ergo cum praedictis presbyteris ac monachis opportune pietati ejus nostro quoque nomine supplica, et legationem hanc pro nobis quoque clementiae ipsius, ne quid subrepatur [Al. subripiatur] , insinua: omnium pariter precibus instruatur, ne per occupationes publicas quieti ecclesiasticae aliquas inimicus moliatur insidias: integritati suae Alexandrinam reddi praestet Ecclesiam, et beati Marci evangelistae sede hostem parricidamque propellat; et qualiter catholicae fidei teneatur integritas, in penetralibus aulae suae dignanter inquirat: quae ne aliqua forsitan fidei aemulorum fraude vitientur, licet in ecclesiae tuae possint scriniis inveniri, tamen exemplaria misimus, quae pietati ipsius praeparabis [Al. properabis] offerri.
 
 
-[0041D] {#pl.58.0041d}
+[41D] {#pl.58.41d}
 Nota namque et omnibus illic potestatibus celebrata, quae sanctae memoriae praedecessor meus Leo ad consultationem augustae recordationis Leonis scripserit, et quam veneranter accepta sint, recognoscant: appareat sic (ut confidimus) ejus imitator fidei, cujus, propitiante Deo, dignior est successor imperii; sibique scriptum aestimet, quidquid ante se principibus pia est traditum lectione. Illa est namque perennitas, regnique per seriem propaganda posteritas, si in successore reperitur, quod a praedecessore descendit.
 
 
-[0042A] {#pl.58.0042a}
+[42A] {#pl.58.42a}
 Hortor ergo, frater carissime, ut modis omnibus faciendae synodi perversorum conatibus resistatur; quae non alias semper indicta est, nisi cum aliquid in pravis sensibus novum, aut in assertione dogmatum emersit ambiguum: ut in commune tractantibus, si quae esset obscuritas, sacerdotalis deliberationis illuminaret auctoritas; sicut primum Arii, ac deinde Nestorii, postremum Dioscori atque Eutychetis fieri coegit impietas. Et (quod misericordia Christi Dei nostri salvatoris avertat!) intimandum est abominabile esse contra sententias totius orbis Domini sacerdotum et principum utriusque rectorum, damnatos reos restituere, reduci exsules, relegatos in causa nefariae conjurationis absolvi. Itaque (quod saepe repetendum est) haec omnia clementissimis auribus suppliciter intimato. Veniet procul dubio Deus in adjutorium vestrum, in cujus manu cor regis esse retinens constitutum potestatis suae nesciat [Al. nescit] aliunde principium. Data quinto idus Januarii [Al. VI cal. Februarias] .
 
 ### EPISTOLA VI. SIMPLICII PAPAE AD ACACIUM.
 
 
-[0042C] {#pl.58.0042c}
+[42C] {#pl.58.42c}
 13 EPISTOLA VI. SIMPLICII PAPAE AD ACACIUM.
 Commendat Acacium quod Timotheo Aeluro nulla ecclesia Constantinopoli patuerit, hortaturque eumdem ut imperatorem moneat ne Chalcedonensis concilii statuta violari permittat.
 Simplicius episcopus Acacio episcopo Constantinopolitano.
@@ -124,31 +123,31 @@ Cum filii nostri illustris vir Latinus patricius et spectabilis Madusius pro leg
 ### EPISTOLA VII. SIMPLICII PAPAE AD PRESBYTEROS ET ARCHIMANDRITAS CONSTANTINOPOLITANOS.
 
 
-[0043A] {#pl.58.0043a}
+[43A] {#pl.58.43a}
 EPISTOLA VII. SIMPLICII PAPAE AD PRESBYTEROS ET ARCHIMANDRITAS CONSTANTINOPOLITANOS.
 Clericorum ac monachorum Constantinopoli degentium fidei constantiam commendat, cum Timotheum ad communionem non admiserint; illumque, ut saepe damnatum, ostendit non audiendum.
 
 
-[0043B] {#pl.58.0043b}
+[43B] {#pl.58.43b}
 Simplicius episcopus presbyteris et archimandritis apud Constantinopolim constitutis.
 Per filium nostrum laudabilem virum Epiphanium litteris vestrae dilectionis serius quam voluistis acceptis, magno sumus dolore permoti, quod illic intra Ecclesiam Dei scandalorum recidiva nascuntur incendia, ubi totius [Al. toties] auctoritate apostolicae sedis, et sententia synodi universalis exstincta sunt. Cui namque in toto terrarum orbe cum perversitate dogmatum nefandorum Nestorii, Eutychetis, Dioscorique damnatio; cui Timothei rursus Alexandrinae Ecclesiae pervasoris non est nota dejectio? Testis est anterius Ephesinum, testis est recens Chalcedonense concilium, quod quisquis desiderat retractari, in numero fidelium pronuntiat se non haberi; cum praedictorum talis impietas auctoribus et principibus Christianis, non solum ab Ecclesiae corpore, verum a coetu omnium exsiliis segregata diversis, unitae sententiae damnatione percussa est. De quorum nihil est nunc errore dicendum; quia post traditionem tantorum Domini sacerdotum, qui longe ante nos in universa mundi parte has quoque haereses evicerunt, beatae recordationis praedecessor noster Leo multiplici sermone doctrinae, quid catholicae veritatis sequatur integritas, quid detestetur, asseruit. Hac eruditione fundata, non contentione opus est, ut adhuc tanquam de dubiis judicetur. Sed sicut dilectionem vestram gaudemus facere, firmis contra dejectos state vestigiis: nec vos adversarius terreat, aut tardam putetis desuper venire victoriam. Cadere didicit qui resultat. Breviter haec ad consultationem, imo etiam consolationem vestrae scripsimus caritati, volentes aliquos, quemadmodum cupitis, pro causae necessitate dirigere, nisi ad omnem plenitudinem, non jam defendendae, quae solidae [forte solide ] jacta est, fidei, sed repellendis haereticis atque damnatis illa sufficerent, quae etiam ad sanctae memoriae Flavianum, atque ad sanctam Chalcedonensem synodum, vel ad augustae recordationis Marcianum ac Leonem, beatae memoriae antecessorem meum scripsisse retinetis, atque totius Orientis episcopi rescriptis ad principem tunc Leonem propriis intimarunt. Unde insolubile esse non dubium est, quod vel ante decreverunt in unum convenientes tot Domini sacerdotes, vel quod singuli per suas Ecclesias constituti, eadem nihilominus sentientes, diversis quid vocibus, sed una mente dixerunt, damnantes eorum exsecrabilium auctores pariter et sequaces. Quapropter inter tot formas, quae erectae sunt, praedicandi, non assertione nova, sed constantia nitendum est. Jam probatum est, quid (Domino vos juvante) profecerint labores vestri, Deo placitus fructus ostendit, quando ejus domum vobis obsistentibus latroni introire non licuit, qui nonnullis occurrentibus sibi, latentes adhuc forsitan sui similes publicavit, non enim junguntur bona pessimis, recta perversis; nec possut salutaria coire cum noxiis: quia luci communio nulla cum tenebris, nec infideli portio cum fideli. Unde necessario damnatorum comitabuntur exitum, qui talium delegere consortium; nisi forte resipiscentibus animis, et maxime qui nuper decepti sunt, videntes in quae abrupta sunt ducti, ad splendorem verae fidei discussa conferant se nube mendacii. Quod apostolicae sedis pietate ut provenire possit optamus, quia vitam in Domini voluntatem cognoscimus, ad christianissimum quoque principem, vel ad fratrem et coepiscopum nostrum Acacium competentia simul scripta direximus, cujus accusandum silentium non putamus, quia scientes fidem probatissimi sacerdotis, certum tenemus suum non esse quod tacuit. Ut autem plenius dilectio vestra cognoscat nostrarum, quas ad Christianissimum principem misimus, seriem litterarum, exemplaria, internuntio quem misistis redeunte, direximus. Data III idus Januarii, consule suprascripto.
 
 ### EPISTOLA VIII SIMPLICII AD ZENONEM IMPERATOREM.
 
 
-[0044C] {#pl.58.0044c}
+[44C] {#pl.58.44c}
 EPISTOLA 14 VIII SIMPLICII AD ZENONEM IMPERATOREM.
 Gratulatur ei de recuperato imperio, hortaturque ut Alexandrinum episcopum sedi suae restituat, et Leonis, et Chalcedonensis concilii decreta servari faciat.
 
 
-[0044D] {#pl.58.0044d}
+[44D] {#pl.58.44d}
 Simplicius episcopus Zenoni Augusto.
 Inter opera divinae providentiae, quae pia semper et justa sunt, nostris quoque temporibus eloqui potentias Domini vix quaelibet humana lingua sufficiet. Quis etenim valeat vel cogitatione complecti, vel voce depromere, quod in ipso utriusque rei laborantis articulo et votis publicis religionis sanctae reddidit vos quieti, nisi quod tanti consideratione miraculi clamandum est cum propheta: Haec est mutatio dexterae excelsi (Psal. LXXVI) , quae exaltantes semetipsos potenter humiliat, et humiliantes se clementer exaltat? In quibus etiam si dispensationis supernae sagacius mensura libretur, profecto evidenter apparet, ideo perfidorum irrepsisse perniciem, ut fides clementiae tuae etiam inter adversa probaretur; quantoque magis rebus urgeri crederetur infestis, tanto clarius vestra magnanimitas immineret: atque ob hoc mansuetudinis vestrae de Constantinopolitana urbe provenisse discessum, ut universorum desideriis expetiti, gloria majore rediretis; ut ex contrariorum periculis, quod in vobis esset cunctis utile nosceretur. Davidicae nimirum illius virtutis exemplo, qua singulari patientia cedens paululum furoribus parricidae, continuo victoriam populorum precibus imploratus praestantiore fastigio est reversus in regnum. Laetare igitur, venerabilis imperator, eos fuisse tuos hostes qui exstiterunt Divinitatis inimici; atque gaude cum Ecclesia laborasse, et cum fidei catholicae libertate imperium restitutum, atque ut in omnibus doceas causam tibi cum Deo esse communem, cujus ope viriliter fretus insiste; ut per quem publicos incubatores subegit, Ecclesiae quoque depellat tyrannos. Sicut enim pietas vestra merito recteque confidit, illo nos tempore nihil aliud Deum nostrum suppliciter implorasse, quam ut nobis Romani imperii praesules quales nunc loquimur, redderentur; ita exspectari cernis, ut hujusmodi vos esse ipsorum actuum qualitate monstretis. Respicite, quaeso, augustae memoriae Marciani atque Leonis omni mundo conspicuam catholica devotione constantiam; et salubri consideratione perpendite, cum in eodem loco stare nequiverint qui ab eorum rectitudine deviarunt, successorem regiae potestatis legitimum, ac divinitus attributum eum fore sine dubio, qui illorum fidei perstiterit imitator. Debes, gloriosissime et clementissime fili imperator, augustae memoriae tantorum virorum taliumque reverentiam, debes vices muneribus Dei. Ille te ad istorum reduxit imperium: tu Deo istis similem redde famulatum. Et quia haec beato Apostolo docente nos Petro mea nuper humilitate praedicante, refutata sunt, a casuris, Deo fautore, proficiant in regni soliditate mansuris. Equidem litteris quas vestra clementia destinavit, pignus immensum venerandae religiositatis accipiens, et ingenti gratulatione respiro, et omnino non ambigo mentem vestram in rebus divinis gesturam longe potiora quam cupio: sed mei memor officii, in hanc partem clementiam tuam ideo prolixiore hortor alloquio, quia imperii tui pariter et salutis affectu, illis te causis inhaerere semper exopto, quibus solis et praesentis regni stabilitas custoditur, et aeterni gloria comparatur. Unde ante omnia precor, ut Alexandrinam Ecclesiam non minus a funesto quam ab haeretico pervasore clementiae vestrae dispositionibus liberatam, catholico ac legitimo restitui censeatis antistiti; eisque etiam quos temeritate diabolica diversis ecclesiis ordinasse perhibetur ejectis, rectae fidei subrogari constituatis episcopos: ut sicut rempublicam vestram a tyrannica dominatione purgastis, ita ubique Ecclesiam Dei ab haereticorum latrociniis atque contagiis exuatis; nec id potius praevalere patiamini, quod iniquitas temporum, et eos quos non solum vestro imperio, sed et in Deum quoque rebellis spiritus concitavit; quam quod tot tantique pontifices, et cum egregiis orthodoxisque pontificibus universalis Ecclesiae decrevit assensus. Chalcedonensis synodi constituta, vel ea quae beatae memoriae praedecessor meus Leo apostolica eruditione perdocuit, intemerata vigere jubeatis; quia nec ullo modo retractari potest quod illorum definitione sopitum est, nec ullatenus recipi totiens uno undique ore damnatus. Ipsa est quippe, sicut experti estis, catholica fides, quae potentes de sede laesa deposuit, et exaltandos humiles custodia servavit. Quare satis agendum est pietati tuae, ut qui hujus tibi auctor est doni, sit ipse etiam propagator. Data octavo [al. septimo] idus Octobris (anno Chr. 477) post consulatum Basilisci et Armati.
 
 ### EPISTOLA ACACII AD SIMPLICIUM PAPAM.
 
 
-[0046B] {#pl.58.0046b}
+[46B] {#pl.58.46b}
 EPISTOLA ACACII AD SIMPLICIUM PAPAM 15 .
 Simplicium de Alexandrinae Ecclesiae statu certiorem facit, scribens ob Timothei haeretici mortem, Petri Moggi ejusdem Ecclesiae perturbatoris fugam, pacem Ecclesiae redditam esse, ac Timotheum suae sedi restitutum
 Domino beatissimo sancto patri archiepiscopo [ patriarchae episcopo ] Simplicio Acacius.
@@ -157,7 +156,7 @@ Sollicitudinem omnium Ecclesiarum, secundum Apostolum (II Cor. XI) , circumferen
 ### EPISTOLA IX. SIMPLICII PAPAE AD ACACIUM.
 
 
-[0047C] {#pl.58.0047c}
+[47C] {#pl.58.47c}
 EPISTOLA IX. SIMPLICII PAPAE AD ACACIUM.
 Gratulatur Timotheum Alexandriae episcopum catholicum suae Ecclesiae fuisse restitutum.
 Simplicius episcopus Acacio episcopo Constantinopolitano.
@@ -166,19 +165,19 @@ Quam sit efficax supplicantium Domino perseverantia sacerdotum, et quam jucundo 
 ### EPISTOLA X. SIMPLICII PAPAE AD ZENONEM IMPERATOREM.
 
 
-[0048A] {#pl.58.0048a}
+[48A] {#pl.58.48a}
 EPISTOLA X. SIMPLICII PAPAE AD ZENONEM IMPERATOREM.
 Gratias agit Timotheum Alexandrinae Ecclesiae restitutum, eumque rogat ut Petrum ejusdem Ecclesiae perturbatorem expelli jubeat.
 Simplicius episcopus Zenoni Augusto.
 
 
-[0048B] {#pl.58.0048b}
+[48B] {#pl.58.48b}
 Per Petrum virum spectabilem comitem Placidiae nobilissimae feminae olim divinorum exsultatione munerum, triumphalis in Domino regni vestri gloria dilatatur, cum universalis Ecclesiae gaudio mediocritatis meae litteras obtulisse meminerim; nec inter universos catholicae fidei sacerdotes opera Domini nostri vel solus potui tacere, vel primus: quia secundum beatum Paulum apostolum (II Cor. XII) , Ecclesiarum omnium curam sustinens, mihi summam gaudii de reddita pro clementia vestra earum quiete specialiter vindicavi, quod vos Divinitatis auxilio, dejectis religionis et regni hostibus, meruerimus habere victores, et in uno eodemque proventu, Christo in nobis ubique vincente, et cultus verae fidei, et status est reparatus imperii: quod utrumque ideo fuerat (diabolo se ad tempus interserente) turbatum, ut alterutrius adversariis dissipatis, praeconia fierent majora vincentis; unde tam praeclarae fructum virtutis adeptus cum laetitia universalis Ecclesiae nunc quoque sine cessatione facio; tacere non possum gratias sine dubio perennes quod antiquae veraeque fidei in fratre et coepiscopo meo Timotheo Alexandrinam Ecclesiam reddidistis, cujus ad me nuper litterae commeantes, expulsa profanitate Eutychetis atque Dioscori damnatorum, ad regendos orthodoxos beati Petri et evangelistae Marci sedem (quod ante compertum est) se recepisse commemoravit; incitans nos volentes, ut haec ipsa pietatis vestris sensibus referremus. Ut ergo tranquillitas vestri perpetua et fixa sit regni, quietem quam cunctis in memorata Ecclesia praestitistis, pervigili protectione custodite: et quod juvante vos Domino pro innocentium fecistis salute animarum, religiosiore studio et diligentia attentiore protegite: quia non minoris est gloriae quod condideris servare quam concedere [ condere ]; et omnibus est probatum, tantum vobis divini favoris impensum, quantum Christianae religioni a vestra pietate est sedulitatis exhibitum. Et quamvis in omni parte regni sui profutura divina cultui providentia vestra non desisteret curis publicis tranquillitatem Ecclesiae praeferre, precor tamen ut quod per nos serio postulat, imo quod ipsi specialius supplicamus, Petrum Alexandrinae Ecclesiae pervasorem, et ob hoc jure damnatum, quia moliri quaedam latens in Alexandrina (sicut ad nos scriptum est) civitate contra haec quae a vobis sunt statuta, memoratur, ad exteriora transferri piissima praeceptione jubeatis, ne aliquos modicae fidei (quod facere perhibetur) inficiat, et ad perversitatis suae instrumenta traducat. Longe sint ab innocentibus perniciosa contagia, ut per vos intra Domini gregis ovile sit sinceritas, quam sola tenere potest imperialis auctoritas.
 
 ### EPISTOLA XI. SIMPLICII PAPAE AD ACACIUM.
 
 
-[0049A] {#pl.58.0049a}
+[49A] {#pl.58.49a}
 EPISTOLA XI. SIMPLICII PAPAE AD ACACIUM.
 Scribit Timotheum Alexandriae catholicum episcopum a se veniam petiisse, quod Dioscori nomen inter altaria timore ductus recitasset, et se ad imperatorem litteras dedisse ut Petrum dictae Ecclesiae perturbatorem procul arceat.
 Simplicius episcopus Acacio Constantinopolitano episcopo.
@@ -187,19 +186,19 @@ Quantos et quam uberes fructus constantiae fidei, et devotarum circa religionem 
 ### EPISTOLA XIII. SIMPLICII PAPAE AD ZENONEM IMPERATOREM.
 
 
-[0050B] {#pl.58.0050b}
+[50B] {#pl.58.50b}
 EPISTOLA XIII. SIMPLICII PAPAE AD ZENONEM IMPERATOREM.
 Hortatur ut Timotheum Alexandrinae Ecclesiae sua opera restitutum protegat, et ut Petrum ejusdem Ecclesiae perturbatorem longius expelli jubeat.
 
 
-[0050C] {#pl.58.0050c}
+[50C] {#pl.58.50c}
 Simplicius episcopus Zenoni Augusto.
 Proxime quidem cum ad Urbem frater et coepiscopus mediocritatis meae Timotheus Alexandrinae urbis antistes novato more misisset, victoriam vestrae fidei in ejus restitutione cognovi. Pietate enim vestra fulta Divinitatis auxilio, et imperii tranquillitas, et catholicae religionis splendorem suum, scandalorum nube discussa, recepit integritas: de quo me gratias post Deum clementiae vestrae egisse reminiscor, et nunc quoque cultum vestro regno debitum silere non potui, ne quodammodo viderer ingratus, si vobis qualibet opportunitate vel imperii vel Ecclesiarum laudare desisterem tot triumphos. Exhibens ergo debitae venerationis officium, precor ut studiosius circa universos rectae fidei sacerdotes, et maxime circa Alexandrinum episcopum, cujus certaminis et testes fuistis et judices, protectionis impendatis auxilium, et decernatis piissimis constitutis Petrum sedis ipsius pervasorem (cui nec in diaconatu suus potuit orde constare) longius a tam praeclara civitate relegari, ne infirmiores [forte infirmioris ] fidei aliquos forte seducat, et in eadem Ecclesia (quod absit) quae sopistis scandala rursus exagitet. Probastis in corpore illum vobis dexterae suae dedisse praesidium, qui ad totius orbis gaudium, et in Ecclesiae universalis exsultationem in vestra clementia Romanum servat imperium. Data X calendas Novembris (anno Chr. 478) , viro clarissimo consule.
 
 ### EPISTOLA XIII. SIMPLICII PAPAE AD ACACIUM.
 
 
-[0051A] {#pl.58.0051a}
+[51A] {#pl.58.51a}
 16 EPISTOLA XIII. SIMPLICII PAPAE AD ACACIUM.
 Eadem quae in superiori epistola.
 Simplicius episcopus, Acacio episcopo Constantinopolitano.
@@ -208,7 +207,7 @@ Proxime quidem dilectioni tuae, petentibus his qui ad nos a fratre et coepiscopo
 ### EPISTOLA XIV. SIMPLICII PAPAE AD ZENONEM IMPERATOREM.
 
 
-[0051C] {#pl.58.0051c}
+[51C] {#pl.58.51c}
 EPISTOLA XIV. SIMPLICII PAPAE AD ZENONEM IMPERATOREM.
 Laudat imperatoris sollicitudinem in his puniendis qui Antiochiae in episcoporum caedes conspiraverunt. Dolet suas ad Acacium litteras exsecutioni non fuisse mandatas, et Antiochenae Ecclesiae antistitis electionem, Nicaeni concilii non observato decreto, factam approbat.
 Simplicius episcopus, Zenoni Augusto.
@@ -217,7 +216,7 @@ De Ecclesia Antiochena venerandos mihi semper vestrae pietatis apices gavisus ac
 ### EPISTOLA XV. SIMPLICII PAPAE AD ACACIUM.
 
 
-[0053A] {#pl.58.0053a}
+[53A] {#pl.58.53a}
 17 EPISTOLA XV. SIMPLICII PAPAE AD ACACIUM.
 Eadem quae et in superiori.
 Simplicius episcopus Acacio episcopo Constantinopolitano.
@@ -226,17 +225,17 @@ Clementissimi principis litteris, tuaeque dilectionis, de sacrilega et funestiss
 ### OBSERVATIO P. ANTONII PAGI. Ad an. Christi 479, num. 2 et seqq.
 
 
-[0054A] {#pl.58.0054a}
+[54A] {#pl.58.54a}
 OBSERVATIO P. ANTONII PAGI. Ad an. Christi 479, num. 2 et seqq.
 
 
-[0054] {#pl.58.0054}
+[54] {#pl.58.54}
 Hae duae proxime allatae epistolae Baronio omnibusque suasere Stephanum seniorem episcopum Antiochenum, anno 479, ab haereticis interfectum fuisse, et in ejus locum imperatoris jussu Stephanum juniorem Constantinopoli ab Acacio ordinatum. Verum vulgaris haec opinio falsa est, et in subscriptione prioris epistolae Simplicii papae ad Zenonem loco, post consulatum illi V. C. legendum est, post consulatum Placidi V. C., ideoque ea epistola data anno 482, cum Placidius an. 481 consulatum gesserit. Detritis enim prioribus nominis Placidi litteris facile fuit librario errare, et loco Placidi legere Illi; eo magis quo epistolae 12 et 13 quae eam praecedunt, datae sunt Illo V. C. consule, anno sc. 478. Hae duae igitur epistolae Simplicii, in quibus mentio de caede episcopi Antiocheni, ejus nomine suppresso, pertinent ad an. 482, eaeque non de Stephano seniori, sed de Stephano juniori intelligendae. Hic enim ab haereticis interfectus, et neuter ab Acacio ordinatus, sed Calendio, qui Stephano juniori successit, ut ad an. 482 monstrabo. Quod vero ex Baronio ait Binius novo et inusitato exemplo episcopum Antiochenum Constantinopoli ordinatum fuisse, corruit ex iis quae ad an. 449 diximus. Ibi enim ostendimus Maximum ep. Antiochenum Constantinopoli ab Anatolio consecratum. In Evagrii verbis a Binio post Baronium relatis illa, quam triennio in hunc usque annum tenuit, neque in editione Christophorsoni, neque in editione Valesii leguntur. Ea igitur errore typographi Baronii verba ab Evagrii textu diverso charactere non distinguentis, ita edita. Evagrius enim durationem sedis Stephani non memorat, et tamen hic Binius, aliique locum illum integrum Evagrio ascribunt, quod monendum duxi, ne in posterum locus ille fucum faciat. (Lege Pagium ad an. Christi 482, num. 3 et seqq. ubi plura de his Simplicii epistolis, de caede Stephani non senioris, sed junioris; et de solo Calendione ab Acacio Constantinopoli ordinato.)
 
 ### EPISTOLA XVI. SIMPLICII PAPAE AD EUMDEM.
 
 
-[0055A] {#pl.58.0055a}
+[55A] {#pl.58.55a}
 18 EPISTOLA XVI. SIMPLICII PAPAE AD EUMDEM.
 Calendionis Antiocheni episcopi electionem confirmat.
 Simplicius episcopus Acacio episcopo Constantinopolitano.
@@ -245,64 +244,64 @@ Antiocheni exordium sacerdotis qua ratione fuerit serius indicatum, quamvis mini
 ### EPISTOLA XVII. SIMPLICII PAPAE AD EUMDEM.
 
 
-[0055C] {#pl.58.0055c}
+[55C] {#pl.58.55c}
 20 EPISTOLA XVII. SIMPLICII PAPAE AD EUMDEM.
 Conqueritur una cum imperatoris litteris ab eo litteras non accepisse, et imperatorem, Petrum haereticum in Alexandriae episcopum petere, dum ipse paratus esset Joannem confirmare: demum precatur ut imperatorem moneat, ne haeretico jam damnato favere velit.
 Simplicius episcopus Acacio episcopo Constantinopolitano.
 
 
-[0056A] {#pl.58.0056a}
+[56A] {#pl.58.56a}
 Miramur pariter et dolemus, ita in tuae dilectionis animo dissimulatam lacerare [ latitare ] curam caritatis et fidei, ut cum christianissimus imperator pietatis et religionis instinctu affandi me, et de causis ecclesiasticis consulendi, fideles atque solertes internuntios destinaret, ipse et alternae gratiae et vigilantiae pastoralis oblitus, nec alloqui nos volueris, nec de his quae ad catholicae veritatis custodiam pertinebant duxeris instruendos: atque ideo, frater carissime, quae non immerito cernis libera affectione culpari, potiore diligentia repensando, cognosce proinde delegatum tibi munus impendens, sensus tuos prudenter attolle, et pro tuendis Chalcedonensis synodi constitutis vehementer invigila, ne per negligentiam desidiamque nostram subrepatur gregibus Domini lethale dispendium [Al. suspendium] . Nuper ab Aegyptia synodo, quae et numero plurima, et fidei catholicae esset communione suffulta, atque ab ipso omnipropemodum clero Alexandrinae sedis ad nos ex more relatio missa patefecit, sanctae memoriae fratrem quemdam [ quondam ] et coepiscopum nostrum obiisse Timotheum, inque ejus vicem consona fidelium voluntate Joannem, cui ad sacerdotium constare crederentur omnia, subrogatum, ut nihil omnino restare videbatur, nisi ut Deo nostro gratias agentibus nobis atque gaudentibus, ut sine strepitu, quod catholicus in defuncti ministerium successisset antistes, apostolicae quoque moderationis assensu votivam sumeret firmitatem: cum ecce secundum consuetudinem mihi talia disponenti tranquillissimi principis scripta sunt reddita, quibus memoratum tanquam perjurii reum, quod fraternitati quoque tuae non esse diceretur incognitum, sacerdotio perhiberet indignum. Illico retraxi pedem, et meam revocavi super ejus confirmatione sententiam, ne quid contra tantum ac tale testimonium praepropere fecisse judicarer. Sed illud me non mediocriter fecit attonitum, quod iisdem litteris suis Petrum, qui haereticorum socius dudum exstitisse probetur et princeps, quod conscientiam dilectionis tuae meminimus non latere, instructionesque ipsas quibus fuerit confutatus, nosse confidimus, quemque etiam dubium non sit adhuc extra communionem durare catholicam, saepeque nos de eodem ex illa urbe pellendo scripsisse sit certum, ad praefatae Ecclesiae regimen existimet provehendum: cumque promittat rectae fidei definitionibus convenire, a cujus utique (sicut superius dixi) consortio tam degit extraneus, quam ab ejus communione discretus est, ad quam si nunc redire contendit, nisi per satisfactionem Christianis regulis competentem non potest introire, ac perinde [ proinde ] non ad fastigium sacerdotalis dignitatis accedere; sed medelae, quae post poenitudinem praestanda est, consequenter aptari animae suae cupiens reconciliatus auxilium, non gradum summi honoris affectans, qui diu convincitur fuisse perversus, ne per speciem remeantis non remedium sincerae salvationis inquirat, sed facultatem propagandae pravitatis inveniat. Quo facto non hunc magis ab errore detrahimus, quam perniciem fidelibus irrogamus, eoque modo Chalcedonensis synodi statuta violantes, aditum saeva copulatione grassandi in Ecclesiam lupis rapacibus aperimus. Denique ab eisdem ipsis, cum quibus olim a catholica participatione divisus est, pontifex dicitur postulari: ut satis evidenter appareat non eos rectam fidem velle, sed in praesule proprio nefandi dogmatis quaerere potestatem; neque inter ipsos et veraciter sentientes pax inde possit foeda generari, unde haereticarum mentium crescit funesta damnatio, et catholicorum succedit miseranda captivitas. Tantis igitur malis atque periculis pro sacerdotii qualitate, et catholicae praedicationis intuitu, ut qua potes ratione sapienter obsistas, maximis undique rebus astringeris: nec dilectioni tuae fas est id segnius operari, quod ad animae tuae causam, honoris aestimationisque respectum non dubitas pertinere. Opportunitatibus ergo repertis, clementissimi principis voluntatem incessabiliter pro fide catholica supplicando, et ab his sedulo revocare quae nociva sunt dogmati Christiano, et secundum haec quae mandamus, informare crebro, inque eam partem quae amica sit veritati, potius instare non desinas, et (ut sanctum Timotheum venerandus apostolus Paulus instituit) opportune, importune, obsecrando, insinuando exponendoque nullatenus allegare cessabis, et nobis subinde quae gerantur, quaeve gerenda sint, veraciter indicare, ut creditorum tibimet dispensatione dominica talentorum in hac multiplicatione fidelis servus ostendaris, si non tantum in Ecclesia cui praesides, sed ubicunque potueris, pro unitate catholica et pro paternis definitionibus suadere non renuas. Data idibus Juliis (anno Chr. 482) , Severino viro clarissimo consule.
 
 ### FRAGMENTUM EPISTOLAE SIMPLICII PAPAE AD ZENONEM.
 
 
-[0058A] {#pl.58.0058a}
+[58A] {#pl.58.58a}
 21 FRAGMENTUM EPISTOLAE SIMPLICII PAPAE AD ZENONEM.
 Incipit epistola sanctae memoriae Simplicii papae ad Zenonem imperatorem.
 Inter caetera et ad locum.
 
 
-[0058B] {#pl.58.0058b}
+[58B] {#pl.58.58b}
 Sed jam veniamus ad eos quorum unum a pontificio Alexandrinae Ecclesiae secludendum, alterum huic praeficiendum tranquillitatis tuae scripta pronuntiant, ac primo, si placet persona Petri, meritum expendamus. Nimirum hic est complex parricidae [forte parricidii ] Timothei, et exsilio sempiterno vestra quoque jussione dignissimus. Hic contra veritatem militantium socius semper, et doctor. Hic, de quo Alexandrina urbe pellendo saepe me litteris rogasso non dubium est; qui si esset rectae fidei, in catholica utique communione mansisset. Quod si ad eam nuper emendandus accedit hoc ipsum diu retenti confutatur erroris, quam tamen emendationem si vel nunc sincera mente perquireret, satisfactionem consequenter afferret: non expetit [forte exspectat ] dignitatem, qui post poenitudinem indulgentia dignus est, non honore. Absit ut ejus saluti si resipiscit, invideam; complector, hortor et gaudeo, gloriosissime imperator; sed diu pravitatis vulnere sauciato medicinae venia competit, non potestatis. Tunc enim religionis poterit nuncupari, si perversitate damnata ad sanam fidem remeare praeelegerit. Alioquin manifestus est eum non curationem proprii desiderare languoris, sed ambire fastigium, quo perfidiae suae virus miseris animantibus confidentius licentiusque diffundat, et de superiore loco multo violentius in servitutem catholicam redigat libertatem. Quaeso deinde qui ejus provectui suffragentur, et eos audio esse archimandritas, et monachos, vel si qui sunt alii qui sese a communione catholica separaverunt. Horum ergo testimonium comprobandum est, quorum admittenda persona, quibus sanae fidei est conscientiae causa non suppetit, et qui cum eumdem [eodem] pari tenentur errore. Finis.
 
 ### EPISTOLA XVIII. SIMPLICII AD EUMDEM.
 
 
-[0058D] {#pl.58.0058d}
+[58D] {#pl.58.58d}
 22 EPISTOLA XVIII. SIMPLICII AD EUMDEM.
 Mirari se ait Acacium de Alexandrinae Ecclesiae vexationibus nequaquam se monuisse; hortatur autem ut imperatori insinuet ut eidem Ecclesiae pax optata reddatur.
 
 
-[0059A] {#pl.58.0059a}
+[59A] {#pl.58.59a}
 Dilectissimo fratri Acacio Simplicius.
 Cogitationum ferias non habemus: nec enim quiescere nos causa permittit, quam si relinquamus, apud Christum Dominum nostrum, cujus interest, excusabiles [forte inexcusabiles ] sumus. Et mirum est dilectionem tuam tot emensis temporibus, et tot opportunitatibus inde venientibus, nil nos de Alexandrina Ecclesia, quae tam graviter quatitur, instruere voluisse; cum monere te nec increpatio nostra destiterit, ut participata sollicitudine, litteras meas apud Christianissimum et clementissimum principem praesentibus tuae dilectionis prosequereris alloquiis, et instituti veteris memor, in orthodoxorum defensionem nobiscum sic semper incumberes, ne quisquam nostrum, Christiana plebe pereunte, reatum deditionis incurrat, et mercenarius potius videatur esse quam pastor. Unde hortamur dilectionem tuam ut opportune atque importune piis auribus insinuare non desinat, quatenus remotis scandalis quae in Alexandrinam Ecclesiam recidivis ausibus irruerunt, pax optata reddatur, et celeriter vigilantiae tuae profectus, posthabitis difficultatibus, inducatur. Data octavo idus Novembris, Severino consule, directa per Restitutum.
 
 ### EPISTOLA SIMPLICII AD EUMDEM. A Luca Holsteinio Romae edita.
 
 
-[0059B] {#pl.58.0059b}
+[59B] {#pl.58.59b}
 EPISTOLA SIMPLICII AD EUMDEM. A Luca Holsteinio Romae edita.
 
 
-[0059C] {#pl.58.0059c}
+[59C] {#pl.58.59c}
 Dilectissimo fratri Acacio Simplicius.
 Litteris tuae dilectionis, quas per filium nostrum Epiphanium diaconum probatae fidei direxisti, ea quae strictim religiosissimi viri filii nostri presbyteri, archimandritae cum monachis vel ante scripserant, latius indicasti, et prolixo quidem volumine, sed sermone necessario retulisti; ut quid vel Constantinopoli, vel in aliis regionibus ab haereticis gestum disceremus: ac singula quae contra ecclesiasticas regulas, et contra ipsam catholicam fidem ubicunque commissa sunt, ante nostros oculos collocasti; quatenus videatur quo etiam remedio subveniretur Ecclesiis, quibus vim sub occasione tyrannicae dominationis, et per absentiam Christianissimi principis perniciosus latro et recidivus invasor Alexandrinae Ecclesiae lapsus exsiliis irrogavit. Unde unicum post Deum, qui Ecclesiam et rempublicam consolatione mirabili visitavit, etiamsi hoc fieri minime postulasses, clementissimi imperatoris auxilium duximus implorandum; ut pro omnibus quae regno ejus Dominus tribuit, ne ulterius in orbe terrarum, quas subditas suo cognoscit imperio, Ecclesiae Dei ab haereticorum contagione et pravitate violentur, sed doctrinae diabolicae praeceptione pietatis ipsius praestentur immunes. Ut ii qui sibi crediderint sacerdotale ministerium damnati hominis praesumptione conferri, promulgata imperiali constitutione etiam a conventu hominum segregandi jubeantur excludi: quatenus his submotis, atque in solitudinis perpetua relegatione damnatis, antistites catholici deceptis vel reddantur Ecclesiis, vel creentur. In quo nec nostrae preces apud religiosissimum principem, nec dilectionis tuae suggestio, aut tantorum fratrum nostrorum, quos advenisse Constantinopolim reperimus, imploratio sacerdotum, aut supplicatio monachorum laborare poterit. Quin quidquid ad integritatem catholicae fidei pertinet, in qua Ecclesiarum est constituta securitas regressu pietatis suae, Domino se ubique prosequente omnium praeveniens vota restituit. Et apud mentem Christianissimam facilis est impetrandi gratia, ubi religionis est causa. Sicut ergo litteris nostris, ita tuae dilectionis, vel omnium fratrum qui se ad documenta fidei suae Christianissimi principis praesentavere conspectui, suggestione repetendum est, ut Timotheus cum sequacibus suis ad irremeabile dirigatur exsilium. Cum quo Paulus ab Ephesina Ecclesia, et Petrus ab Antiochena civitate depulsus, atque omnes qui ab eo se, vel ab his quos illicite fecerat, aestimant episcopos ordinatos, eadem debent lege percelli. De Antonio autem, qui eorum quos contra Ecclesiam tyrannos miserat, antesignanus existens, sicut scriptum est (Psal. VIII, 3) , inimicus et defensor apparuit. De Joanne quodam Constantinopolitano, qui ab haereticis Apamenum sacerdotium, quod ei, qui presbyter aliunde fuerat, vel a catholicis sumere non licebat, se haereticum publicavit, et quod in se perperam factum est improperium retorsit in auctorem; expellens ab Antiochia Petrum pervasorem ipsius, eamdem Ecclesiam ipse pervasit, sub anathemate a Christianorum consortio, vel ipsa appellatione removemus: nec unquam his satisfactionis patefaciendus est locus. Quia sicut Judas inter apostolos, ita isti inter ministros Dei subdola et diabolici spiritus fraude latuerunt. De Christiani quoque populi fide et devotione gaudentes, profectum ejus et multiplicationem Deo jugiter supplicantes expetimus: ut in timore atque amore Domini perseverans, et numero augeri, et coelesti mereatur protectione muniri. In quo maxime gloriamur, et Deo nostro gratulabimur complacere, quia pastoralem respicit fructum, religiosi ovilis augmentum. Diu autem fratres et coepiscopos nostros apud Constantinopolim non convenit demorari: nunc praecipue, cum propter concussionem persecutionis quae mota fuerat, sollicitae atque attonitae sunt in suprascriptis Ecclesiis civitates: ne aliquis dubius rationis et trepidus mentis exspectet novi aliquid post Chalcedonense concilium contra definitiones ipsius retractari: quia per universum mundum insolubili observatione retinetur, quod a sacerdotum universitate est constitutum; et sicut apparuit coelestis totiens ultionis assertione firmatum. Unde divino judicio reluctatur quisquis ejusdem venerabilis definita concilii post tot divinae indignationis exempla non sequitur.
 
 ### OBSERVATIO P. ANTONII PAGI ad an. Christi 477, num. 12 et 13.
 
 
-[0061A] {#pl.58.0061a}
+[61A] {#pl.58.61a}
 OBSERVATIO P. ANTONII PAGI ad an. Christi 477, num. 12 et 13.
 
 
-[0061] {#pl.58.0061}
+[61] {#pl.58.61}
 Holstenius in Collectione Romana publicavit epistolam Simplicii papae ad Acacium Constantinopol. episcopum quae sine die et consule est, quamque Labbeus tom. IV Concil., pag. 1039, post omnes Simplicii epistolas male collocavit. Cum enim eam scripserit Simplicius, paulo postquam accepit ab Acacio vim, quae illata fuerat Ecclesiis, sub occasione tyrannicae dominationis, et per absentiam Christianissimi principis; et ipso tempore, quo Aelurus adhuc vivebat, quem cum sequacibus suis ad irremediabile exsilium dirigi, a Zenone imp. petendum esse dicit, apparet eam epistolam in futura Collectione conciliorum immediate collocandam esse post epistolam 8 Simplicii ad Zenonem imp. datam VIII idus Octob. post consulatum Basilici et Armati, qua Simplicius gratulatur imperatori de recuperato imperio; cum post illam in eadem collectione concil. sequatur epistola Acacii ad Simplicium, qua ei Timothei Aeluri mortem significat, quae adhuc Simplicium latebat, cum Epistolam ab Holstenio editam ad Acacium scripsit. Ex ea intelligimus Acacium monuisse Simplicium de synodo a se apud Constantinopolim indicta. Ait enim Simplicius: Unde unicum post Deum, qui Ecclesiam et rempublicam consolatione mirabili visitavit, etiamsi hoc fieri minime postulasses, clementissimi imperatoris auxilium duximus implorandum, ut pro omnibus quae regno ejus Dominus tribuit, ne ulterius in orbe terrarum, quas subditas suo cognoscit imperio, Ecclesiae Dei ab haereticorum contagione et pravitate violentur, sed doctrinae diabolicae praeceptione pietatis ipsius praestentur immunes. Ut ii qui sibi crediderint sacerdotale ministerium damnati hominis praesumptione conferri, promulgata imperiali constitutione, etiam a conventu hominum segregati, jubeantur excludi: quatenus his submotis, atque in solitudinis perpetua relegatione damnatis, antistites catholici deceptis vel reddantur Ecclesiis, vel creentur. In quo nec nostrae preces apud religiosissimum principem, nec dilectionis tuae suggestio, aut tantorum fratrum nostrorum, quod advenisse Constantinopolim reperimus, imploratio sacerdotum, aut supplicatio monachorum laborare poterit.
 
 
-[0062B] {#pl.58.0062b}
+[62B] {#pl.58.62b}
 Imploraverat autem imperatoris auxilium Simplicius in epistola ad Zenonem VIII idus Octob. post consulatum Basilisci et Armatii, ideoque Holsteniana epistola prioribus mensibus anni insequentis data. In illa enim, quam an. 477 VIII idus Octob. scripsit Simplicius, ait. Unde ante omnia precor, ut Alexandrinam Ecclesiam non minus a funesto, quam ab haeretico pervasore clementiae vestrae dispositionibus liberatam, catholico et legitimo restitui censeatis antistiti eisque etiam, quos temeritate diabolica diversis ordinasse perhibetur, ejectis, rectae fidei subrogari constituatis episcopos, etc.
 
 
-[58] {#pl.58.58}
+[58] {#pl.58.58.2}
 Haec epistola magnum et vigilantissimum Simplicii papae studium ostendit, quod sub gladio Erulorum existens, non praetermiserit sollicitudinem externarum Ecclesiarum, quae longius positae, sub Gothica servitute gemebant. Observandum quod, sicut hoc loco Zenonem Hispalensem Ecclesiarum Hispanicarum vicarium constituit, ita alibi Acacio Constantinopolitano in Orientalibus Ecclesiis moderandis vices suas delegaverit. Idque factum ideo ut is cui totius Ecclesiae cura a Deo commissa fuit, nulla in re officio suo defuisse videretur. [SEV. BINIUS] Cod. Luc., gestum. Cod. Luc., ab eo. Cod. Luc. ita et prima manu; sed altera aeque antiqua emendat: consulimus. Cod. Luc., ibi. Cod. Luc., quarto calendas Junii. Cod. Luc., ultimam clerici . . . dividant. Manus aeque antiqua in margine addit haec verba in textum ad locum a me signatum revocanda: et quae abstulit restituere cogatur, cui, etc. Et Basilisco, non Zenoni scriptam a Simplicio hanc epistolam probat Pagius ad an. Ch. 476, n. 11 et seqq. Cum Simplicius ea fidelissima relatione monachorum Constantinopolitanae Ecclesiae accepisset Timotheum Aelurum, scelestissimum Alexandrinae Ecclesiae invasorem, non solum ab exsilio solutum fuisse, sed etiam libere Constantinopoli morari, ibique vires omnes pro haeresi propaganda insumere, hanc epistolam ad Zenonem Augustum, cujus patrocinio ipse clanculo fovebatur, scripsit: adjungit patentem ad Acacium episcopum scriptam hac de re epistolam, eidem Zenoni offerendam, ea quidem intentione, ne in transversum ab haereticis penitus ageretur. Et quanquam uni imperatori omnis mali origo tribui deberet, utpote qui sacrilegum invasorem Ecclesiae ab exsilio cum honore revocasset, tamen ipsi culpam ascribere prudentissime dissimulat, ut ad poenitentiam agendam commotum, faciat patrati sceleris destructorem. In consularem notam mendum irrepsit: nam loco Armati, qui hoc anno, prout emendatiores fasti testantur, cum Basilisco consulatum agebat, positum est nomen Augusti. [SEV. BINIUS]. Legendum: IV nonas Jun., sicut et in sequenti: V idus Jun., et in septima: III id Jun., ut suspicabatur Bollandus ad diem 2 mensis Martii, ubi de S. Simplicio agit. Vide Pagium ad an. Ch. 476, n. 14. Haec est illa epistola ad Acacium scripta quam pontifex patentem et nondum obsignatam cum praecedente epistola misit ad imperatorem illo fine et argumento quo supra dixi. [SEV. BINIUS] Hanc epistolam aliasque nonnullas ejusdem argumenti, occasione publicae legationis quam misit Odoacer ad Zenonem, Acacio scripsit. Ex Vaticano codice acceptam, primumque tomo I Epistolarum Romanorum pontificum excusam, huc transtulimus cum sequentibus. [SEV. BINIUS]. Cum Zeno imperator scelestissimum Timotheum ab exsilio quo illum Leo imperator mulctaverat, posthabitis omnium catholicorum votis, spretisque sanctissimi pontificis Leonis piis admonitionibus, revocasset, et contra ipsum Christum Dominum in urbem introduxisset, accidit justo Dei judicio, ut Basiliscus flagellum Dei et virga furoris Domini ad Zenonem puniendum, imperium invaserit, eoque in exsilium, unde exsecrandum haereticum revocaverat, fugato, illud anno uno et sex mensibus tenuerit. Quibus evolutis, Zeno per hujusmodi vexationem nonnihil melior redditus, precibus et intercessione sanctae protomartyris Theclae, devicto tyranno ad fasces imperii rediit, scriptaque statim ad pontificem Simplicium epistola, orthodoxae fidei catholicae professionem integerrimam edidit. Quam cum pontifex magno cum gaudio accepisset, hanc illi gratulatoriam epistolam reddidit, qua de recuperato per Dei gratiam imperio ei congratulatur, et ut, amoto violento invasore Timotheo, verum Alexandrinae Ecclesiae antistitem exsulantem sedi suae restituat, hortatur. Invasor sedis, cognito zelo imperatoris, non exspectans sententiam judicis, optavit sibi mortem, inquit Liberatus capite decimo sexto, et istud perseveranter orans, ab humana vita hausto veneno solutus est. Ita in semetipsum justo Dei judicio vindex scelerum suorum insurrexit, cui imperatores qui praecesserunt inique admodum ignoverant. [SEV. BINIUS]. In cod. vetustiss. Frisingensi saec., ut alibi annotavi, VIII, haec epistola ita enuntiatur: Incip. exemplum epistolae quem (sic) misit Acacius ad sanctae memoriae Simplicium papam Romanae urbis, ubi damnatum retulit Petrum Alexandrinum. Timotheus Alexandrinus episcopus in sedem restitutus tres hosce legatos, Isaiam episcopum, Nilum presbyterum et Martyrium diaconum, ex more antiquo ad Romanum pontificem ablegavit, veniam rogans delicti sui illius quo, gladiis Eutychianorum coactus, contra constitutiones Leonis papae, nomen Dioscori apud altare recitavit. Et quanquam id monitus fecisset, non leve tamen facinus illud in tanto pontifice videri poterat. Insuper eadem legatione notum fecit Petrum Moggum Alexandrinae sedis invasorem, qui fugam captasse videbatur, in civitate latitare, et secreto rem agere, seducentem multos, et cladem illius Ecclesiae graviter procurare: adeoque necessarium videri ut ad haec pericula tollenda, longius in exsilium pelleretur. His acceptis scribit imperatori et Acacio episcopo Simplicius papa, petens hoc sedulo curari ut quamprimum homo scelestus longius in exsilium detrudatur: ideo in primis, quod episcopum Alexandriae ageret, quem necdum diaconum ordinatum esse constaret. Vide Baronium anno 478, num. 9 et sequentibus. [SEV. BINIUS]. Auctore et impulsore Petro Cnapheo, quem Zeno imperator ab ipso throno dejectum, in Antiochena Ecclesia nimis inconsulte degere versarique permisit, Eutychiani ibidem novas turbationes cruentasque seditiones vicissim concitarunt. Nam cum Stephanus, orthodoxus episcopus, una cum suis in magna ecclesia sacram synaxim solemniter celebraret, Petri Cnaphei omnium hominum perditissimi soboles Eutychiani, confecto agmine, exertis gladiis furentes ingressi, in Dei sacerdotes saevientes, eosdem saevissime trucidarunt, sanctissimumque ipsum antistitem Stephanum, in quem potissimum majore odio aestuabant, et ira incensi corripiebant ad necem, usque atrocissimis tormentis confecerunt. De quo ex Joanne Rhetore suorum temporum accuratissimo scriptore Evagrius lib. III, cap. 10, haec scribit: Petro Ecclesiae Antiochenae exturbato, Stephanus illius sedem capessit, quam triennio in hunc usque annum tenuit. Hunc, subdit, Antiocheni calamis ad similitudinem hastarum praeacutis, uti scribit Joannes Rhetor, confecerunt. Corpus ejusdem in Orontem amnem projectum fuisse, ex eodem Joanne scribit Nicephorus lib. XV, cap. 18. Postquam vero Zeno imperator, missis Antiochiam militibus ultoribus, de sacrilegis homicidis debitas poenas sumpsisset, jussit ut Antiochenus futurus episcopus Constantinopoli eligeretur; idque ideo ut paci et quieti ejus civitatis prospiceret: timebatur enim obducta cicatrix in ulcus vicissim eruptura, si de antistite deligendo Antiochiae comitia haberentur. Electus est Constantinopoli Stephanus junior. Sed cum id praeter regulas ecclesiasticas et antiquam Antiochenae Ecclesiae consuetudinem accidisset, utpote quae non nisi in concilio omnium Syriae episcoporum Antiochenum episcopum ordinare soleret, Zeno imperator litteras ad pontificem scripsit, quibus ea quae gesta erant a Romano pontifice rata haberentur. Pontifex respondit se factam ordinationem libenter ratam habiturum, modo exemplum hoc extraordinarium posteris nihil praejudicii afferat, idque imperator juramento promittat. Ita novo et prorsus inaudito exemplo contigit, ut qui a totius Syriae episcopis ordinari soleret antistes Antiochenus, agente imperatore, et ratum habente pontifice Romano, Stephanus junior ab Acacio Constantinopolitano episcopo ordinatus fuerit. Accidit etiam hac occasione, quod sicut latens humor malus, cum a natura in cutem transmittitur, levi confricatione pruritus mordacior excitatur; ita plane ambitio primatus quae in Acacio hactenus latuit, hoc facto magis magisque incensa, appetitum primatus illi vehementiorem ingessit, usque adeo ut famis, seu potius explendae rabiei causa, custodita canonum claustra ruperit, et vincula catholicae communionis fregerit, et se suosque posteros praecipites dederit, ut infra suo loco dicem S. Vide Baronium anno 479, num. 1 et 2. [SEV. BINIUS]. Anno Redemptoris nostri 482, sub consulatu Severini, Stephanus junior Antiochenus episcopus tertio anno sedis suae ex hac vita migravit: collectaque ibidem synodo vicinorum episcoporum, electus est in ejus locum Calendion episcopus, qui, ut testatur Evagrius lib. III, capite 10, omnes se convenientes induxit ut tum haeretico Timotheo, tum litteris Basilisci generatim ad omnes scriptis, anathema dicerent: quique Zenonis permissu, magni illius Eustathii Antiocheni episcopi, de quo in notis Nicaeni concilii supra egimus, sacras reliquias Antiochiam transtulit. Ad hunc in sede Antiochena confirmandum esse missum Anastasium episcopum, eumque Calendionis electi confirmationem ab apostolica sede impetrasse Simplicius papa Acacio Constantinopolitano renuntiat. Quid post haec Acacius? Calendionem criminis laesae majestatis reum, adeoque episcopatu indignum esse denuntiat; tum quod factiosis quibusdam, ut ait Evagrius, contra Zenonem adhaesisset; tum etiam quod nomen ejusdem Zenonis e diptychis abstulisset. Gelasius epist. 11 ad Dardanos. Ita qui confessorem Eustathium in nomine confessoris recepit, sustinendo exsilium confessionis gloriam est consecutus. Post amotum Calendionem, subdit Evagrius cap. 16 praedicti libri, Petrus Fullo cognomento Cnapheus, qui ante Calendionem et Stephanum episcopus fuit Antiochiae, perperam sedem recuperavit: eaque per vim et dolum vicissim occupata, Theopaschitarum haeresim saepe damnatam palam non tantum promulgavit, sed ipsi etiam sanctissimae Trinitati in trisagio hymno crucem ascripsit, verbo et opere docens, non unam tantum personam, sed totam sacrosanctam Trinitatem passam esse. Unde quam vehementer Orientalis Ecclesia turbata fuerit infra dicetur. Vide Baronium anno 482, num. 2, 3. [SEV. BINIUS]. Timotheus Alexandrinus episcopus catholicus anno 492 diem obiit, cum sedisset annos 23. Liberatus cap. 16. Ab episcopis Aegypti in unum coeuntibus communi consensu Joannes homo orthodoxus in locum ejusdem subrogatus fuit. Missa est legatio quae electionis confirmationem peteret. Hujus legationis relatu cum statum Antiochenae Ecclesiae pontifex cognovisset, eumque Acacius subdole et malitiose subticuisset, sequentem illi epistolam 17 scripsit, qua eum non immerito redarguit quod de rebus tanti momenti nihil scripsisset, cum ex credito sibi vicariae praefecturae sedis apostolicae officio illud facere debuisset. Qua occasione haec epistola scripta sit dixi supra in notis epistolae decimae sextae verbis sanctae memoriae Timothei. Subrogatum in locum Timothei Joannem Zeno imperator impulsu Acacii episcopum amovit, eique nefandum illum Petrum Moggum ante dejectum haereticum substituit, eo praetextu quod perjurus esset Joannes: utpote qui jurasset non futurum ut pateretur se aliquando in Alexandrinum episcopum eligi. Vide Baronium anno 482, num. 11 et 12. [SEV. BINIUS]. Epistola Simplicii papae qua respondet Zenoni imperatori petenti Alexandrinae Ecclesiae ex nece Timotheo illata vacanti praefici Petrum Moggum, rejecto Joanne quem sibi Alexandrina Ecclesia elegerat, epistola haec, inquam, hucusque latuit eruditos, quamvis de petitione hac a Zenone facta moniti fuerunt ex epistola Simplicii ad Acacium. Hanc vero, quamvis non integram, dedit nobis insperato vetustissimus cod. Frisingensis, quem in usum hujus editionis consuluit P. Frobenius Forster Benedictinus prior et bibliothecarius S. Emmerami Ratisbonae. Ex hac vero nihil discimus supra id quod jam innotuerat, Simplicium scilicet obsequi imperatori recusasse.[JOAN. DOM. MANSI] . Perbreves hasce et aculeatas litteras postremas ad Acacium dedit Simplicius, quibus illum adversus haereticos ad praelium evocare conatur; sed frustra, utpote qui transfuga factus in castris adversariorum militet, solliciteque apud imperatorem agat, ut duo venenati colubri, truculentae bestiae et faces haereticorum, Cnapheus et Moggus Antiochenae et Alexandrinae sedi obtrudantur, legitimique possessores Calendion et Joannes episcopi inde expellantur. [SEV. BINIUS].

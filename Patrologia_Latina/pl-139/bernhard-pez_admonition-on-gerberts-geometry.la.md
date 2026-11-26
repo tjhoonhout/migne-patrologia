@@ -1,17 +1,17 @@
 ---
-id: pl.139.7636
-sigla: pl.139.admonition-on-gerberts-geometry
+id: pl.139.7636.la
+work: pl.139.7636
 title: "Admonition on Gerbert's Geometry"
-work: "Admonition on Gerbert's Geometry"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7636.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Admonition on Gerbert's Geometry
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Admonitio
 R. P. BERNARDI PEZII IN OPUSCULUM SUBSEQUENS ADMONITIO( Thesaurus Anecdotorum novissimus, Praefat. ad tom. III.)

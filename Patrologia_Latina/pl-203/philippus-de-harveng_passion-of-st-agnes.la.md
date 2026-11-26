@@ -1,17 +1,17 @@
 ---
-id: pl.203.7675
-sigla: pl.203.passion-of-st-agnes
+id: pl.203.7675.la
+work: pl.203.7675
 title: "Passion of St. Agnes"
-work: "Passion of St. Agnes"
 creator: "Philippus de Harveng"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7675.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Passion of St. Agnes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Philippus de Harveng  
 **Series**: PL 203  
 **Columns**: 203  
-
 [203] {#pl.203.203}
 Passio S. Agnetis
 PASSIO S. AGNETIS MARTYRIS

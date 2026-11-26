@@ -1,17 +1,17 @@
 ---
-id: pl.220.3964
-sigla: pl.220.second-biographical-index
+id: pl.220.3964.la
+work: pl.220.3964
 title: "Second biographical index"
-work: "Second biographical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3964.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Second biographical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index biographicus alter
 CLXXXIII. INDEX BIOGRAPHICUS ALTER, VEL SYNOPSIS VITARUM QUAE IN PATROLOGIA REFERUNTUR, SERIE PERSONARUM HIERARCHICA, ET IN UNAQUAQUE SERIE ORDINE NOMINUM CONCINNATUS ALPHABETICO.
@@ -483,5 +482,5 @@ Waldetrudis (S.).--Vita S. Waldetrudis, a Philippo de Harveng, CCIII, 1376 .
 Wereburga (S.).--Vita S. Wereburgae virginis, regis Merciorum filiae, auctore Goscelino, CLV, 94 . 1
 
 
-[220] {#pl.220.220}
+[220] {#pl.220.220.2}
 Nota. --Ad ampliora documenta de singulis, vide libros capiti ejusdem tabulae praefixos. Non loquor tantum de sanctis, in ultimo loco citatis, sed etiam de summis pontificibus, episcopis, regibus, etc.--Tabula specialis efficietur de scriptoribus ecclesiasticis.

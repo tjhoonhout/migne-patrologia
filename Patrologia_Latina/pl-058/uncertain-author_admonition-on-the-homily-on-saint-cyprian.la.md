@@ -1,17 +1,17 @@
 ---
-id: pl.058.713
-sigla: pl.58.admonition-on-the-homily-on-saint-cyprian
+id: pl.058.713.la
+work: pl.058.713
 title: "Admonition on the Homily on Saint Cyprian"
-work: "Admonition on the Homily on Saint Cyprian"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/713.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Admonition on the Homily on Saint Cyprian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Admonitio
 ADMONITIO IN HOMILIAM SEQUENTEM.

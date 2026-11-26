@@ -1,17 +1,17 @@
 ---
-id: pl.149.5433
-sigla: pl.149.confession
+id: pl.149.5433.la
+work: pl.149.5433
 title: "Confession"
-work: "Confession"
 creator: "Guitmond of Aversa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1500B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5433.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Confession
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Guitmond of Aversa  
 **Series**: PL 149  
 **Columns**: 149–1500B  
-
 [149] {#pl.149.149}
 Confessio
 GUITMUNDI ARCHIEPISCOPI AVERSANI CONFESSIO De sancta Trinitate, Christi humanitate, corporisque ac sanguinis Domini nostri veritate.( Bibliotheca Patrum XVIII, 465.)

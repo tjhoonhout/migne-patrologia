@@ -1,17 +1,17 @@
 ---
-id: pl.171.5732
-sigla: pl.171.on-the-works-of-the-six-days
+id: pl.171.5732.la
+work: pl.171.5732
 title: "On the Works of the Six Days"
-work: "On the Works of the Six Days"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5732.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Works of the Six Days
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De operibus sex dierum
 ILDEBERTUS CYNOMANENSIS DE OPERIBUS SEX DIERUM. (Gen. I-II.)
@@ -53,5 +52,5 @@ DIES SEXTUS.
 Sexta luce Deo produxit terra jubente Reptile, jumentum, cumque fera pecudem. Haec motus hominis designant exterioris, Qui praedictorum terrea more petunt. Quod mare produxit hominis notat interioris Sensus, quos, piscis more, profunda tegunt. At motus hominis designant exterioris Terreni fetus, utraque nempe patent. Hocque nota, quod nil ubi signat littera carnis Motus, productum quod voles invenies. Nam caro nostra gravis, naturaque semper ad ima Nos trahit, et terram sic quasi nata petit. Sic jam completis praedictis omnibus istis, Ornatum mundo quae speciemque dabant, Quaeque figuratum, quae mundum ornare minorem Possent, innuerent, Conditor orbis ait: Plasmemus hominem, quem nostra venustet imago Et similitudo. Munera quanta dedit, Cuncta creans homini si dantis jussa teneret, Et nisi peccando par pecudi fieret! 1171 Non tamen haec homini data credas exteriori, Interior solus haec homo dona tenet. Hinc invisibilis, immortalisque creatus, Est rationalis, sicque Deo similis. In nobis ratio quaedam Deitatis imago est, Et nostri tantum pars videt illa Deum. Praeferimur sola mutis animantibus illa, Quique regit coelum quaerimus hujus ope. Est similitudo Deitatis, nos imitari Justitia et morum nobilitate Deum. Est aliud quod habet humana creatio dignum, Quod bene verba Dei mystica significant. Dixerat in reliquis: Fiat; Deus hic: Faciamus, Dixit; consilio res quasi digna fuit. Jureque trina simul Deitas hunc est operata, Quem solum propriam fecit ad effigiem; Adjecitque Deus: Terrae dominetur, et illis Quae mare, quae tellus, quae levis aer habent. Dignius hoc animal Deitatis imagine clarum, Praeficitur reliquis, voce creantis, homo, Non vi, qua potius pollent animalia plura, Sed ratione, Dei quae tenet effigiem. Qua bene dum fruitur, merito praeponitur illis, Dum male, jumentis efficitur similis. Sic Deitas hominem, censurae pondere quodam Consilioque, suam fecit ad effigiem. Dum dicit nostram, Deitas est trina notanda; Nam nostram solus dicere non poterat. ecit ad effigiem, repetendo: Dei, Deus, illum, Non tres credendos innuit esse deos, Subditur his quod mas fuerit et femina facta, Dicatur factus cum prius unus homo; Nam mas feminei retinebat semina sexus, Et fuit ex costa femina facta maris. Unde volens hominis benedicere posteritati, Ex una quoniam non poterat fieri, Vox Domini merito geminis benedixit in uno, Ut fecisse Deus Melchisedech legitur: In lumbis Abrahae, qui tunc benedixit Aaron, Cum decimas, rediens victor ab hoste, daret. Hinc homo primus erat duo, carne prophetabat una, Cum de se factam susciperet sociam. Vult et in hoc geminos quod sic benedicit in uno, Commendare Deus vincula conjugii. Inde Dei sequitur benedictio, quae datur omni Qui cura vigili quae jubet illa facit: Crescite, multiplici tellurem prole replete, Et vobis illam subdite; dicta nota. Praesitisque maris animantibus alitibusque, His quoque quae varii terra creat generis Crescere justitia nos vult et multiplicari, Doctrinaeque bonis corda repleri hominum. 1172 Corporis et nostri terram macerando subactam Subdere nos animae praecipit imperio, Et cordis nostri dominari, corporis atque Motibus illicitis, ut prius edocuit. Quod cunctas herbas, fructumque ferentia ligna Dat Deus, his escas sic potes accipere. Parvos et magnos, herbas et ligna, fideles Accipe, qui patribus dant alimenta sacris; Nec solum patribus, sed et illa bonisque malisque Praebent, quos pecudes significant et aves. Nam Christi pietas posse dare praecipit omni Qui petit, at sanctis praecipue patribus. Vidit cuncta Deus quae fecerat, et bona valde (Mox infertur) erant; respice dicta prius. In reliquis vidisse bonum per singula dictum est, At non formato dicitur hoc homine. Non vidisse bonnm, vox mystica, sed bona dicit, Non per se laudans hunc, nisi cum reliquis. Spiritus ille Dei, per quem sunt ista relata, Hic peccaturum noverat esse hominem. Noluit hunc ergo solum laudare, creantis Qui solus jussum postpositurus erat; Atque inter pecudum laudes laus dicitur ejus, Qui peccans pecudi par meruit fieri. Ergo die sexta mundus formatus, et omnis Illius ornatus est, operante Deo. Perfecto numero facta est perfectio mundi, Disponente bono taliter artifice. Complevitque suum septena luce Creator Quod patrarat opus; cautius ista vide. Nil fecisse die Dominus narratur in ista, Et dicit quod in hac luce peregit opus. Si tamen attente spectes, duo facta videbis; Namque diem fecit et benedixit eum: Et bene cuncta Deus numero complevit in isto, Per quem circuitus tempora semper agunt. Hac in luce Deus requievit ab omnibus illis Quae perpetrarat; haec quoque dicta nota. Non Deus humano defessus more quievit, Et quia vera quies est, labor hunc domuit, Non sic, sed Domini cessare quiescere dicit: Nam nova cessavit condere tunc opera. Quod si perspicias animo subtilius ista, Quod dici possit altius invenies. Nos operamur, ob hoc operum mercede juvati, Ut requiescamus; sed Deitas aliter. Nempe Deus mundum sola bonitate creavit, Indiguit mundi non tamen ille bonis. Et nec in his, sed ab his requievit, nullius horum Indigus; et tribuens, non requiem accipiens.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Ita praefatus codex sine H.

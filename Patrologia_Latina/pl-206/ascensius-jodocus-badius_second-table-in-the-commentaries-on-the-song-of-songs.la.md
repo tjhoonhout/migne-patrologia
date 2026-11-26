@@ -1,17 +1,17 @@
 ---
-id: pl.206.581
-sigla: pl.206.second-table-in-the-commentaries-on-the-song-of-songs
+id: pl.206.581.la
+work: pl.206.581
 title: "Second Table in the Commentaries on the Song of Songs"
-work: "Second Table in the Commentaries on the Song of Songs"
 creator: "Ascensius, Jodocus Badius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 206"
+authority-type: father
+edition: "PL 206"
 columns: "206"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/581.xml)"
 status: current
-anchors: "sigla.reference — {#pl.206.colN}"
+anchors: "migne-column — {#pl.206.colN}"
 ---
 
 # Second Table in the Commentaries on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.206.colN}"
 **Author**: Ascensius, Jodocus Badius  
 **Series**: PL 206  
 **Columns**: 206  
-
 [206] {#pl.206.206}
 Tabula secunda in Commentariis in Cantica canticorum
 TABULA SECUNDA IN COMMENTARIIS IN CANTICA CANTICORUM.
@@ -34,5 +33,5 @@ Finis notandorum de Christo. Concubinae praelatorum sunt animae, 133. Crux est a
 Finis adnotatorum de Maria. filii decore sermonem, 126. Contemplatio, 105, 158. Deprecatio, 153. Desiderium filii et fidelium salutis, 161. Cognitionis deitatis, 174. Dispensatio omnium in coelis, 177. Dolor in passione Filii, 13, 113. Eminentia altitudinis, 168. Fecunditas, 95. Fons signatus, 93. Gaudium de resurrectione Filii et salute fidelium, 26, 87. Generatio, 136. Gratia, 96. Hortus conclusus, 93. Humilitas, 24. Incomparabilitas inter filias hominum, 37. Innocentia, 83. Intentio bona, 152. Inventa a magistratibus non invenit filium inter illos, 62. Lacrymae, 149. Laus a filio, 78. Majestatem Filii non vidit, 131. Mentis circumcisio, 151. Misericordia et pietas, 86, 91, 173. Mortificatio carnis, 112. Mulieres ad sepulcrum alloquitur, 115. Murus est defensionis nostrae, 184. Nasus id est discretio, 150, 154. Nomen, 6. Obedientia, 111. Odor meritorum, 92. Parva per humilitatem, 173. Perseverantia in bonis operibus, 159. Preces pro nobis, 82. Privilegia, 75. Protectio, 20. Pulchra tota, 87. Ut luna, 136. Puteus aquarum gratiae, 96. Quaestioni non respondet, 126. Requirit filium in templo, 113. Reverti ter dicitur, 141. Rogat filium ut revertatur, 74. Simplicitas et innocentia, 27. Singularis cum filio unitio, 129. Sollicita pro suis, 18, 19, 105. Soror est et sponsa Christi, 89. Spiritus sancti in ea impletio, 41. Sublimitatis eminentia, 84. Turbatio per quadrigas, 141 Vas est castrum, 142. Ubera, ejus, 6, 89. Venter, 146. Verborum modestia, 22. Verecundia, 21, 83. Virginitatem, vovit, 108. Virtutes singulares, 23, 24. Umbilicus castitatis, 145. Vocatur ad coronam triumphalem, 87 Vocat filium ad hortum operum, 99. Vulneribus filii faciem raepresentat, 61. Murmur contra Mariam, 44. Mustum, 164. Naturarum duarum conjunctio, 2. Operum bonorum initia, 42. Pluviae praesentis miseriae, 56. Praelatorum aurea et aureola, 176. Quadrigae turbantes Mariam, 141. Reginae praelatorum sunt animae, 133. Sunamitis cui dicitur revertere, 141. Turtur, 56. Turris David, 74. Vinea, 175. Vinum, 164. Virgula fumi, 27. Virtus Altissimi, 39. Unguentorum potentia, 91. Vulpes sunt haeretici, 62.
 
 
-[206] {#pl.206.206}
+[206] {#pl.206.206.2}
 The following index applies only to the texts of Cardinal Joannes Algrinus in the commentary on the Canticle of Canticles found between columns 0015 and 0862 of this volume. Its citations refer to the boldface numbers in the text rather than to Migne' s column numbers.

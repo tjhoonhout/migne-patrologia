@@ -1,17 +1,17 @@
 ---
-id: pl.006.6286
-sigla: pl.6.epitome-of-the-divine-institutes
+id: pl.006.6286.la
+work: pl.006.6286
 title: "Epitome of the Divine Institutes"
-work: "Epitome of the Divine Institutes"
 creator: "Lactantius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
+authority-type: father
+edition: "PL 6"
 columns: "6–1094B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6286.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Epitome of the Divine Institutes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.6.colN}"
 **Author**: Lactantius  
 **Series**: PL 6  
 **Columns**: 6–1094B  
-
 [6] {#pl.6.6}
 Epitome Divinarum institutionum
 LUCII CAECILII FIRMIANI LACTANTII EPITOME DIVINARUM INSTITUTIONUM, AD PENTADIUM FRATREM.
@@ -690,7 +689,7 @@ CAPUT LXXIII, alias XII. (Lib. VII Inst., c. ult.) Spes salutis in Dei religione
 Quare cum haec omnia vera et certa sint, prophetarum omnium consona annuntiatione praedicta, cum eadem Trismegistus, eadem Hystaspes, eadem sibyllae cecinerint, dubitari non potest quin spes omnis vitae ac salutis in sola Dei religione sit posita. 40 Itaque nisi homo Christum susceperit, quem Deus ad liberationem misit atque missurus est, nisi summum Deum per eum cognoverit, nisi mandata ejus legemque servaverit, in eas incidet poenas de quibus locuti sumus. Proinde fragilia contemnenda sunt, ut solida consequamur; spernenda terrena, ut coelestibus honoremur; temporalia fugienda, ut ad aeterna veniamus. Erudiat se quisque ad justitiam, formet ad continentiam, praeparet ad agonem, instruat ad virtutem; ut si forte adversarius indixerit bellum, nulla vi, nullo terrore, nullis cruciatibus a recto et bono divellatur, non se substernat insensibilibus figmentis, sed verum et solum Deum rectus agnoscat: abjiciat voluptates, quarum illecebris anima sublimis deprimitur ad terram: teneat innocentiam, prosit quamplurimis, incorruptibiles sibi thesauros bonis operibus acquirat, ut possit, Deo judice, pro virtutis suae meritis, vel coronam fidei, vel praemium immortalitatis adipisci.
 
 
-[6] {#pl.6.6}
+[6] {#pl.6.6.2}
 [Variorum Notae to columns 1017-1018]
 
 
@@ -782,7 +781,7 @@ Mater ipsa, etc. Id est mater deorum, quae est Rhea, vel alio nomine Cybeles. Ha
 Adolescentem. In ms. adulescentem, more usitato in antiquis mss. Hic fuit Attis de quo vide not. ad pag. 95, tom. I. [Variorum Notae to columns 1025-1026]
 
 
-[1025C] {#pl.6.1025c}
+[1025C] {#pl.6.1025c.2}
 Regnaret. In ms. regnat. Sed legendum regnaret, ut conjicere licet ex capite 17 libri 1.
 Semen. Non extat in ms., sed legitur in capite 17 libri I.
 Relegavit. Ita legendum profecto, non quidem ex mss. ubi est religavit, verum ex fine cap. 17 lib. I Div. Institut., ubi legitur: Quid secretae sedes? quid relegatio vel tam longe, vel ad mulierem, vel in solitudinem? Sic et Virgilius Aeneid. VII, vers. 775, de eodem Hippolyto dicit:
@@ -858,7 +857,7 @@ Latiaris. Ita in ms. in editis erat Latialis. Utraque lectio recepta. Sequor man
 Saturnum. Legitur in ms.: Etiam ante Saturno . . . . . dejiciebantur. Scriptura manuscripti Taurin.: Ante Saturno, quod pace clarissimi Pfaffii dixerim, non debuit mutari in ante Saturnum in Paris. editione, neque enim ullus unquam tradidit, ante Saturnum sexagenarios de ponte in Tiberim dejectos esse; ad ipsum enim Saturnum haec pertinent, et ante significat adverbialiter hoc modo: Saturno etiam antea homines in Tiberim pro sacrificio dejiciebantur. Ita Lactant., lib. I, cap. 21: Saturnus in Latio eodem genere sacrificii cultus est: non quidem ut homo ad aram immolaretur; sed uti in Tiberim de ponte Milvio mitteretur, quod ex responso quodam (Apollinis) factitatum Varro auctor est, cujus responsi ultimus versus est talis:
 
 
-[1030C] {#pl.6.1030c}
+[1030C] {#pl.6.1030c.2}
 Καὶ κεφαλὰς Κρονίδη, καὶ τῶ πατρὶ πέμπετε φῶτα.
 
 
@@ -949,7 +948,7 @@ An. Hic idem est ac cur non.
 Ἀρχήν. In ms. archen litteris latinis; ἀρχὴν hic loci significat potestatem, auctoritatem; sed putat Heumannus unico vocaculo graeco scribendum esse δαιμονιάρχην· de quo vide Lactantium, libro II, cap. 14.[BUNEM] . [Variorum Notae to columns 1037-1038]
 
 
-[1017C] {#pl.6.1017c}
+[1017C] {#pl.6.1017c.2}
 A. Gellius. In ms. Agellius. Legendum A. Gellius, sicut lib. VI, cap. 1.
 Deus. Non extat in ms.
 Περὶ Προνοίας. Latine, de Providentia.
@@ -990,7 +989,7 @@ Susceperant. In ms. subreperunt.
 Ne ipsi quidem. Heumannus putat legendum esse, ne ipsum quidem.
 
 
-[1040D] {#pl.6.1040d}
+[1040D] {#pl.6.1040d.2}
 Munimenti. In mss. monimenti.
 Extinguant. Heumannus et anonymus putant legendum esse extinguunt.
 Consumat ac finiat. Heumannus putat legi debere, consumit ac conficit.
@@ -1102,7 +1101,7 @@ Sapientia. In ms. sapientiam.
 Ipse. Deest in edito; legitur tamen in autographo clariss. Pfaffii. [Variorum Notae to columns 1049-1050]
 
 
-[1049C] {#pl.6.1049c}
+[1049C] {#pl.6.1049c.2}
 De suis spiritibus. Lege De suo spiritu.--De suis spiritibus. Heumannus: Lege, inquit, de suo spiritu. At nihil hic mutandum, uti patet ex lib. IV, c. 8: et alios spiritus suos in angelos figuravit. Spiritus hic sunt spirationes. [BUN].
 
 
@@ -1152,12 +1151,12 @@ Inauribat. Id est, audientes faciebat; verbum sane obsoletum et peregrinum.
 Maculatos. Id est leprosos.
 
 
-[1052C] {#pl.6.1052c}
+[1052C] {#pl.6.1052c.2}
 Quinque millia. Vide Matth. cap. XIV.
 Super mare. Priores supra ediderunt. Lego cum Heumanno, super mare, ex Vulgato Interp. Matth. XIV, 26. Sic Hyginus fab. 14, ed. Munckeri, pag. 40: Hic super aquas sicco pede concurrisse dicitur. [BUN].
 
 
-[1052D] {#pl.6.1052d}
+[1052D] {#pl.6.1052d.2}
 Circumveniamus. Hac voce etiam utitur Lactantius infra cap. 64, et lib. V, c. 1, ante finem.
 Exprobrat. In ms. exprobat.
 Viis. In ms. viris.
@@ -1188,7 +1187,7 @@ Jeremias. Quae sequuntur aliter leguntur libro IV Divin. Institut., cap. 19.
 Confusa. In ms. contusa. Sed confusa legendum est ut l. IV, c. 19, Divin. Instit.
 
 
-[1054C] {#pl.6.1054c}
+[1054C] {#pl.6.1054c.2}
 Salomon. In ms. Salomoni. At Heumannus legit Salomon.
 Improperium. Sic ms. Ed. Paris. habet opprobrium. Vid. not. ad lib. IV Divin. Institut., cap. 18.-- Et in improperium. Manuscriptum, Et in improperium, quod licet minus elegans, rectum tamen, et alibi in versione antiqua usitatum. Cyprian. ad Demetrian.: n. 21. Hi sunt, quos aliquando habuimus in derisum, et similitudinem improperii. Irenaei Interpr. IV, c. 66, f. 364: Improperium passa est. [BUN] .
 
@@ -1215,7 +1214,7 @@ Qui Filium, etc. De hoc dicto Jesu Christi, vide Joan. VIII, 19 et XIV, 1 et 7.
 Et substantia. Et deest in editione Parisiensi: at legitur in ms. Taurin. [Variorum Notae to columns 1057-1058]
 
 
-[1057C] {#pl.6.1057c}
+[1057C] {#pl.6.1057c.2}
 Filium. Adde est, juxta clarissim. Pfaffium.
 
 
@@ -1227,7 +1226,7 @@ Haec sunt. Forte legendum, hae sunt utique virtutes.--Haec sunt . . . virtutes. 
 Sed. In ms. set.
 
 
-[1058C] {#pl.6.1058c}
+[1058C] {#pl.6.1058c.2}
 Corporatus est. Ita ms. Taurin. at in editione Parisiensi legitur incorporatus est.
 
 
@@ -1271,7 +1270,7 @@ Conatur. In ms. cogatur.
 Sinueris. Ita habet ms. pro siveris. [Variorum Notae to columns 1061-1062]
 
 
-[1061C] {#pl.6.1061c}
+[1061C] {#pl.6.1061c.2}
 Si fit. Elegantius est legere, si sit.
 Atqui. In ms. ad quin.--Atqui. Ms. Atquin. PFAF.--Pro Pfaffii et reliquorum atqui, restituit Taurin. ms., atquin, quod in antiquis mss. fere perpetuum. Vide cap. 55, et quae notavi ad lib. I, cap. 4. [BUN] .
 
@@ -1287,7 +1286,7 @@ Morte. In ms. mortem.
 Exercentes. In ms. exercent.--Exercentes. Ob ingratum sonum innocentes . . . exercentes, et quia in ms. exercent legitur, Davisius corrigit: Et dum hanc adversus innocentes carnificam exercent. [BUN].
 
 
-[1062C] {#pl.6.1062c}
+[1062C] {#pl.6.1062c.2}
 Praescribetur. Clariss. Pfaffius putat legendum esse, num praescribetur, vel praescribeturne nobis.
 
 
@@ -1319,7 +1318,7 @@ Consulit. Ita mss. mille aut saltem 900 annor. Taurin., Bonon., Regio-Put. n. 37
 Negligit. 1 Reg. rec. et editi, negliget; mss. tres antiquissimi, negligit.
 
 
-[1064B] {#pl.6.1064b}
+[1064B] {#pl.6.1064b.2}
 Possederint. Sic mss. Bon., Taurin., Regio-Put. Alter Reg. rec. editi. et Cicero, possedere.
 Casas. Ita mss. Bon., 2 Reg. et editi; nec aliter Lactantius ipse lib. V, cap. 16, sub initium. At ms. Taurin. et Cicero vulgatus, causas, sed corrupte. Justos. Apud Ciceronem et in editis est, justos dicemus quidem. Tres veterrimi mss. ut in textu.
 Judicari. In 1 Reg. rec. et edit. judicare: in Taurin. et Regio-Put. judicari.
@@ -1377,7 +1376,7 @@ A quo si fames. Ms. Taurin. solus, quod si fames.
 Abest. Solus ms. Taurin. adest. [Variorum Notae to columns 1065-1066]
 
 
-[1065C] {#pl.6.1065c}
+[1065C] {#pl.6.1065c.2}
 Arguta. Editiones quaedam pro et arguta, ponunt, intelligens redargui videtur, quia non.
 Et. Deest in edit. et in ms. Reg. rec., sed legitur in caeteris.
 Est. Taurin. Ms. esset.
@@ -1387,13 +1386,13 @@ Existimant. In Taurin. ms. aestimant. Caeteri mss. et ed. existimant.
 Quo diutius commodiusque. Recte edit. Is., Spark. faventibus mss. Taurin., Bon. et 5 editis, in quibus legitur quod justius, pro quo diutius; Regio-Put. quod ius per abbreviationem; al. Reg. rec., ed. Paris. 1525, et Graph. quo justius, manifesto errore, qui repugnat sententiae. Restituendus itaque hic locus ex ipsomet Lactantio, lib. V Institut., cap. 19, ubi habetur: Si enim post mortem nihil sumus, profecto stultissimi est hominis non huic vitae consulere, ut sit quam diutina et commodis omnibus plena; quod qui faciet, a justitiae regula discedat necesse est. Si autem superest homini vita melior et longior. In edit. Paris. 1525, Gymnic., Betul., Tornes. et in ora Plantin. positum est jucundius, atque in mss. Heumanni; unde vero, mihi non compertum: sed hoc fere idem est quam commodius.
 
 
-[1065D] {#pl.6.1065d}
+[1065D] {#pl.6.1065d.2}
 Quia. Ms. Taurin. qui. Caeteri, cum editis, quia.
 Malle. Ms. 1 Reg. rec. et editi, velle. Melius mss. Regio-Put. et Taurin. mori malle, cum eodem Lactantio, lib. V Institut.
 Quam libare diis, et abire sine noxa. Ita Ms. Taurin. Optima lectio, cui favet ms. Regio-Put. in quo legitur, quam liberare di, sed abire sine noxa. Haec mendose accepta ab auditore amanuensi, pro quam libare dis, et abire sine noxa. Alter ms. Reg. rec. quam liberam dicet abire sine noxa; dicet male intellectum pro dis et. Editi, cum libere liceat abire sine noxa. Sed et supra, cap. 54, Si quem fortem adegerint libare diis suis.
 
 
-[1066C] {#pl.6.1066c}
+[1066C] {#pl.6.1066c.2}
 Tamen. Ms. Taurin. tam. Caeteri cum editis, tamen, ut in textu.
 Non. Edit. nec.
 Stultos vocent, dummodo ipsi sint stultissimi, etc. Ita edit. Is. cum mss. Taurin., Bonon., Regio-Put., nisi quod in Taurinensi deest, stultissimi. In Reg. rec. et editis, pro vocent, est notent.
@@ -1403,7 +1402,7 @@ Dei recusaverint. Haec lectio est mss. Bon., 2 Reg. et editorum. Ms. Taurin. Dei
 Haec est, etc. Hunc locum sic restitui ex mss. Taurin., Bonon. et 2 Reg. Primus habet: Haec est fides summa, unde in Bononiensi et edit. Is. factum est fidissima. In Regio-Put. deest fides; in Taurin. justitia. In Reg. rec. et editis lego: Haec est illa fidelissima; caetera ut in textu. Forte legendum fidei summa, quod accedit ad fidissima et fidelissima aliorum codicum.
 
 
-[1066D] {#pl.6.1066d}
+[1066D] {#pl.6.1066d.2}
 Quid judicent. Haec duo verba desunt in ms. Taurin.
 Judicaverunt. Ms. solus Taurin, judicant.
 Quod sit. Ita antiq. mss. tres. 1 Reg. rec. cum editis, quid sit.
@@ -1588,7 +1587,7 @@ Superatis. Mss. Reg. rec. et ed. suppositis. Caeteri ut in textu.
 Labor est ei, qui sit Dei. Verba, ei, qui sit, non leguntur in manuscripto Taur. Forsan ita distinguendum: Labor est, Dei veritatisque sectator non maledicet unquam. Anonymus Britannus, approbante Heumanno: labor est Dei veritatisque sectatori. [BUN].
 
 
-[1076B] {#pl.6.1076b}
+[1076B] {#pl.6.1076b.2}
 Speravit. Ms. Reg. rec. spectabit. At editi expectabit.
 Non pejerabit. Ita mss. Taurin. Regio-Put. At Bon. hic pejerabit; Reg. rec., hinc jurabit; 6 edit., hinc vitabit. Deut. V, Matth. I, Tim. I.
 
@@ -1612,7 +1611,7 @@ Vindicatur. Ita Taur. et Regio-Put. mss. At ed. jubetur. Bon. et ed. Is., vindic
 Sed hac. Ita ex Bon. et 3 editis restitui: ed. habent, sed nec, pro sed hac. Vide infra, sed hoc praecepto. [Variorum Notae to columns 1077-1078]
 
 
-[1077B] {#pl.6.1077b}
+[1077B] {#pl.6.1077b.2}
 Inferre. Restitui ex Taurin., Bon., Regio-Put. et Bodl. mss. et 4 editis, mortis inferre. In caeteris deest mortis.--Periculum inferre. In ms. Taur. est, periculum mortis inferre; habet quoque Bonon. et secuti sunt Isaeus, Gall., Spark., Cell.; labitur Heumannus scribens, mortis omissum in mss. Taurinensi.[BUN] .
 
 
@@ -1630,7 +1629,7 @@ Insuavis. Ita et lib. V, c. 1, ac de Ira Dei, c. 20.
 Instructas ad inferendam. Sic ms. Reg. rec.; at Taurin. ms., ad ferendum; et ms. Regio-Put., structas ad inferendum.
 
 
-[1078B] {#pl.6.1078b}
+[1078B] {#pl.6.1078b.2}
 Affectum, usque ad dedit. Desunt in ms. Taurin. Ficti. Ms. Reg. et ed., facti.--Ficti. Saepe hae voces in Lactantio confusae, et saepe id monui; vide, ex. gr., l. II Institut., c. 10, in not. Hic ficti cum Davisio et Heumanno praefero, quia repetita ex l. VI Institut., c. 10, quem (hominem) Deus finxit; et infra, a Deo fictus est; Epit., c. 67: in fingendo homine. [BUN].
 
 
@@ -1797,7 +1796,7 @@ Viderunt. In ed. recte ergo hoc viderunt philosophi.
 Tanta opera. Sic mss.; at editi, tantam operam; 1 Reg., totam operam.
 
 
-[1086C] {#pl.6.1086c}
+[1086C] {#pl.6.1086c.2}
 Tantum. Ita mss. Taurin., Reg. et omnes fere ed. In ms. Bonon. tantos illi honores.
 Tantum dederit potestatis. Editi legunt, tantum illi potestatis tribuerit. Abest illi a mss. Bonon., Reg.
 In. Deest in ed. et in ms. Reg.

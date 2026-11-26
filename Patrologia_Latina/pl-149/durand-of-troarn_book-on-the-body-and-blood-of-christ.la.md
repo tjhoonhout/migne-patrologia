@@ -1,17 +1,17 @@
 ---
-id: pl.149.3857
-sigla: pl.149.book-on-the-body-and-blood-of-christ
+id: pl.149.3857.la
+work: pl.149.3857
 title: "Book on the body and blood of Christ"
-work: "Book on the body and blood of Christ"
 creator: "Durand of Troarn"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1421D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3857.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Book on the body and blood of Christ
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Durand of Troarn  
 **Series**: PL 149  
 **Columns**: 149–1421D  
-
 [149] {#pl.149.149}
 Liber de corpore et sanguine Christi
 DOMNI DURANDI ABBATIS TROARNENSIS LIBER DE CORPORE ET SANGUINE CHRISTI CONTRA BERENGARIUM ET EJUS SECTATORES.(GALLAND. Veterum Patrum Bibliotheca, tom. XIV, pag. 245, ex codice ms. bibliothecae domni Bigot, Rothomagensis curiae monetarum senatoris.)

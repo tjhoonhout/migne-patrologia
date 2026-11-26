@@ -1,17 +1,17 @@
 ---
-id: pl.022.1286
-sigla: pl.22.index-of-letters-by-subject
+id: pl.022.1286.la
+work: pl.022.1286
 title: "Index of letters by subject"
-work: "Index of letters by subject"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1286.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Index of letters by subject
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Uncertain author  
 **Series**: PL 22  
 **Columns**: 22  
-
 [22] {#pl.22.22}
 Index epistolarum juxta argumenta
 EPISTOLARUM S. HIERONYMI INDEX QUARTUS SECUNDUM PRAECIPUA EARUM ARGUMENTA DIGESTUS.
@@ -43,5 +42,5 @@ EPISTOLAE VARIAE. Objurgatoriae, ad Virgines Aemon. 21. Ad Antonium Monachum De 
 EPISTOLAE VARIORUM AD HIERON. 22. Ad Castorinam 23. ad Marcellam 27. et de Onaso 40. ad Marcellam. 45 Laudatoriae ad Theodosium 2. ad Ruffinum 3. ad Julianum 6. ad Chromat. 7. ad Niceam 8. ad Chrysogonum 9. ad Paulum Concord. 10. De operibus Origenis ad Paulam 33. de munusculis ad Eustochium 31. et ad Marcellam 44. de laudibus ruris ad eamd. 43. Familiares ad Florentium 4. et 5. ad Augustinum 102. 103. ad Desiderium. 47 Consolatoriae de adversis, ad Castrucium 68. et ad Abigaum. 76 Quatenus utendum litteris profanis, ad Magnum. 70 Damasi de Osanna 19. ejusdem de V. Quaest. 35. Paulae et Eustoch. 46. Epiphanii ad Joannem 51. et ad Hieron. 91. Augustini 56. 67. 101. 104. 110. 111. 116. 131. 132. 144. Praef. Ruffin. 80. Pammachii 82. Synodica Theophili 92. Respons. ad Synodic. 93. Dionysii Lid. 94. Anastasii 95. Theophili 87. 89. 90. Paschales 96. 98. 100. Fragmentum ejusd. 113. Innocentii ad Aurel. 135. ejusdem ad Hier. 136. ejusd. ad Joan.
 
 
-[22] {#pl.22.22}
+[22] {#pl.22.22.2}
 This index refers to the Epistolae S. Hieronymi between columns 325 and 1224 of this volume.

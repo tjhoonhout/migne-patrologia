@@ -1,17 +1,17 @@
 ---
-id: pl.199.6148
-sigla: pl.199.poem-on-the-conspiring-members
+id: pl.199.6148.la
+work: pl.199.6148
 title: "Poem on the Conspiring Members"
-work: "Poem on the Conspiring Members"
 creator: "John of Salisbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6148.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Poem on the Conspiring Members
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: John of Salisbury  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Carmen de membris conspirantibus
 JOANNIS SARESBERIENSIS CARMEN DE MEMBRIS CONSPIRANTIBUS.

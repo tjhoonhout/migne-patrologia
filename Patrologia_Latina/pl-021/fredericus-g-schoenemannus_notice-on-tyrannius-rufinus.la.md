@@ -1,17 +1,17 @@
 ---
-id: pl.021.8237
-sigla: pl.21.notice-on-tyrannius-rufinus
+id: pl.021.8237.la
+work: pl.021.8237
 title: "Notice on Tyrannius Rufinus"
-work: "Notice on Tyrannius Rufinus"
 creator: "Fredericus G. Schoenemannus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8237.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Notice on Tyrannius Rufinus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Fredericus G. Schoenemannus  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Notitia
 NOTITIA EX SCHOENNEMANNO(Bibliotheca Patrum Latinorum historico-litteraria) .
@@ -28,131 +27,131 @@ NOTITIA EX SCHOENNEMANNO(Bibliotheca Patrum Latinorum historico-litteraria) .
 § 1. Vita.
 
 
-[0009A] {#pl.21.0009a}
+[9A] {#pl.21.9a}
 Cognomen diversissime scribi solet Toranus, Turranius, Tyrannius. Annus natalis ejus a Blondello scriptus est 345. Fontaninus, quem nos in adumbranda hujus doctoris vita potissimum sequemur 2 , nullum definire audet, Concordiam tamen patriam tribuit, cujus rationes non magis expeditas esse quam anni nativitatis de Rubeis censet. Adulta aetate Aquileiam se contulit, monasticae vivendi regulae in monasterio quod Athanasii institutionibus primordia debebat nomen daturus, ibique post aliquot temporis spatium litteris et fidei Christianae formulis addiscendis consecratum baptizatus est a Chromatio presbytero, digniorem forte tunc inter Aquileiensis Ecclesiae presbyteros locum tenente, ministrante archidiacono Jovino et susceptore Eusebio diacono, qui antea catechesi illum imbuerat 3 . Intra hoc tempus cum S. Hieronymo, qui et ante iter in Gallias aliquantisper in eodem monasterio commoratus esse videtur, et post reditum ibidem substitit, arctam amicitiam contraxit mutuae virtutis contemplatione et amore innutritam et animis offciosissimis conglutinatam. Sed antequam baptismum Rufinus susciperet, hic in Orientem profectus est, cujus visendi desiderio etiam Rufinus flagrabat. Opportune igitur accidit ut S. Melania, nobilis Romana, Hierosolymam proficiscendi consilium cepisset, cui comitem se eodem quo baptizatus erat anno Rufinus adjunxit. Roma anno 371 relicta, Alexandriam anno 372, vivente adhuc Athanasio, applicuerunt. Hinc monachos Aegypti invisit Rufinus, cujus nuntium semel iterumque ad se in eremum perlatum Hieronymus in Aegypto moranti significat 4 . Et cum Ariani, Athanasio mortuo, duce Lucio Alexandrinae sedis invasore, nefanda immanitate et omni facinorum genere in orthodoxos Alexandriae et per eremum saevirent, ipsum quoque furentis tempestatis calamitas feriit 5 . Tandem, sex mensibus in Aegypto cum Melania transactis, cum eadem monachos confessores exsilio mulctatos in Palaestinam comitatus est, ubi illi quidem circa Diocaesaream consederunt. Melania brevi post anno 373, post V Cal. Apriles, ut Fontanino placet 6 , Hierosolymam contendit, Rufinus autem Alexandriam repetiit, ibique sex annos in consortio et institutione Didymi et aliorum tunc Alexandriae florentium doctorum versatus est, Origenisque ingenium adamare coepit, tametsi non omnem ejus doctrinam amplexatus videri debet. Rediit Hierosolymam, si cum Fontanino calculum ponere institueris, anno 377; hic enim sextus currebat a primo ejus in Aegyptum adventu 7 , rediitque eo animo, ut totum se deinceps vitae monasticae traderet, cellulasque inhabitavit in monte Oliveti, quae ab aliis etiam quamplurimis monachis frequentabantur. Hierosolymis in varias adjacentes regiones ad visendos eximios viros excurrit, fortasse etiam Alexandriam iterum cum Melania, quam circa idem tempus Aegyptum tetendisse constat. Dein plures annos cum Melania in omnis generis hominibus illuc pietatis causa adventantibus liberaliter excipiendis impendit. Interea Hieronymum ipsum et amicos veteri ac diuturna necessitudine copulatos mutuoque alterius videndi desiderio, dum propius invicem admoverentur, suspensos, mira quaedam casuum et eventuum connexio identidem distraxit, non aliter ac si occulta aliqua vis hac ipsa divisione animorum conjunctioni prospexisset, quam ruptam iri ipsorum congressibus praesentiret. Nam cum primum in Palaestinam Rufinus adventasset, adhuc in eremo degebat Hieronymus, sed litteras amicitiae veteris, quam Aquileiae olim strinxerant, testes anno 373 aestate media ab Hieronymo scriptas ibidem recepit. Dum in Aegypto litteris operam navaret Rufinus, aliquandiu Antiochiae Hieronymus substiterat, unde Constantinopolim profectus erat eo ipso tempore quo fortasse Rufinus ad breve tempus, si Rubeo assenseris, Palaestinam repetierat. Reverso denique anno 385, post tres annos integros Romae traductos. Hieronymo, nullum est dubium quin Hierosolymis obviam sibi facti pristinae pietatis ac officiorum memoriam instauraverint, nunc ad breve tantum duraturam.
 
 
-[0011C] {#pl.21.0011c}
+[11C] {#pl.21.11c}
 Prima discordiae semina inter ipsos sparsit Aterbius quidam, qui Hierosolymam perlatus Rufinum tanquam Origenis commenta sectantem carpsit, eademque criminatione Hieronymum tanquam Rufini amicum et Origenis laudatorem traduxit. Tunc primum alienatior a Rufino factus est Hieronymus. Mox (a. 394) uterque in causam Epiphanii Salaminis episcopi et Joannis Hierosolymitani involvitur. Nam Hieronymus non solum ut respuere se Origenis haereses omnibus testatum faceret, S. Epiphanio ( Origenis et Joannis adversario ) adhaesit, sed per monachos etiam Bethleemiticos, quod monasterii unius conditor esset Epiphanius, in partes ejus pertrahebatur. Rufino autem, cui per septem fere annos cum Joanne familiaris consuetudo intercesserat, quique ab eodem haud dubie presbyter ordinatus erat, non temere licebat ab eo revelli. Litigatum est utrinque animis infestis, aliis alia suppetente irascendi causa. Nam Epiphanius tanquam Origenistam Joannem insectari; Joannes ordinatione Pauliniani fratris Hieronymi in presbyterum ab Epiphanio in paroecia sua facta juri suo inique detractum esse, urgere; Hieronymus non vanam omnino fuisse suspicionis de Origenis haeresi in se ex familiaritate cum Rufino aliquando subnatae causam stomachari, idque impense dolere, quod hominem amicitia sit prosecutus, qui occulte haeresibus desponsum habuisset animum. Addita est indignationi huic fomes epistola ab Epiphanio de ordinatione alieno loco a se facta ad Joannem Hieros. scripta, quam Hieronymus in Eusebii Cremonensis Graeci sermonis ignari gratiam inque privatos usus ut homini in monasterio suo versanti latinam reddiderat, sed quae furto ablata ad Rufinum pervenerat eique occasionem dederat in interprete si non malignitatem reprehendere, certe desiderare veritatem. Hieronymus autem aegrius hoc pati, quod Rufinus haereseos ac dogmatum perversionis insimulatus nihil respondere ausus sit: interpretem laceraret, de syllabis calumniaretur et totam defensionem sui putaret, si tacenti detraheret. Interclusus erat ad animos reconciliandos aditus, cum pro se quisque poenam ab altero posceret, et dolum sibi a conciliaturis metueret. Hinc frustra a Theophilo Alex. et Archelao Palaestinae comite pax inter eos tentata, inseditque per triennale spatium hic rancor animis 8 . Quo auctore tandem extinctum sit diuturnum illud dissidium, haud liquet. Id constat, Hieronymum ac Rufinum more solemni in Anastasi, templo Hierosolymitano, post sacrificium missae in gratiam rediisse, illumque Rufinum nullius erroris compertum agnovisse.
 
 
-[0012C] {#pl.21.0012c}
+[12C] {#pl.21.12c}
 Pace revocata, revertendi in Occidentem cura Rufinum invasit. Profectus est a. 397, mense Augusto vel Septembri. Discedentem Hieronymus pace invicem data et accepta prosecutus est 9 . Romam non continuo appulit, sed ad monasterium Ursei Abbatis in loco Pineti, in agro Romano devertit. Ibi tum plurimi rerum Orientalium curiosi et scriptorum avidi circumsteterunt, percontantur, narranti auscultant, postremo, ut Graeca Latine sibi legenda reddat, flagitant. Erat inter hos ipse abbas Urseius, cui percontanti quaenam in Oriente monachorum esset observatio, quae instituta servarentur, cum respondisset, Basilii, efflagitari se ab eo magnam ab Occidentalibus gratiam ei habitum iri pollicente sivit, ut Latinitate eam donaret. Similiter Macarius, monasterii istius monachus, ut Fontanino visum, seu Romae degens, ut Rubeus contendit 10 , Pamphili Apologiam Origenis ab eo impetrat, quam Romae, quo a 397 exeunte vel ineunte 398 se contulerat, transtulit, addito de suo pro fide sua vindicanda libello de Adulteratione librorum Origenis. Cumque in Pamphili Apologia Origenis libros de Principiis identidem laudari observasset Macarius, iterum Rufinum rogavit ut Romanis auribus accommodaret. Nec in hoc quidem, quanquam praevideret quantum sibi invidiae conflaturus esset hac obsequendi facilitate, morem ei gerere recusavit, sed primum duo priores edidit atque in praefatione haud dixerim bona fide an invidiae declinandae causa. Rufini auctoritatem praetendit, quod in praefatione ad homilias duas Origenis in Canticum canticorum tam magnifice de auctore locutus esset, ut cuivis legendi ejus desiderium commoveret et plurima se ipsum posthac translaturum promisisset. Interea evenit quod metuerat. Ingentes per totam urbem rumores suborti, aestusque plane in turbinem editis duobus posterioribus libris cessit. Sed quod longe pejus Rufino accidit, Pammachius et Oceanus, schedas Rufini imperfectas et nondum expolitas, ut forte de manu exciderant, ad Hieronymum tacito auctoris nomine, ut postmodum ille contendit, transmiserant. Simul novam librorum de Principiis versionem ab eo expetunt. Eodem tempore Rufinus, nuntio de obitu matris accepto, Aquileiam proficisci instituit: ad Hieronymum id perscripsit litterisque formatis a papa Siricio acceptis via mediterranea per Mediolanum eo contendit 11 . Aquileiae imprimis consuetudine et benevolentia Chromati episcopi recreatus est. Num vero ab eodem Aquileiensi Ecclesiae aggregatus sit, cum a Joanne Hierosolymitano presbyter monasticae professionis esset ordinatus, nemo pro certo affirmaverit. Interea litterae Hieronymi, quibus Rufinianis respondebat, a Pammachio et Oceano interceptae erant; alias, quas ad ipsos dederat, in quibus Rufini praefationem refutabat et alienum se ab Origenis dogmate testabatur, una cum nova librorum de Principiis versione, Romae circumferebant. Ab Aproniano Aquileiam transmissae ad respondendum Rufinum permovent, cui responsioni ab an. 399 usque ad an. 401 insudavit. Carptim ei ab amicis speculatoribus, quae Rufinus procuderat, transmissa erant, et vixdum absoluta ea et Aproniano inscripta cum amicis qui Hieronymi maxime verbis laesi erant, Rufinus communicaverat: cum duo jam illius Apologiae libri contra tria istius volumina nondum plena, sed summatim tantum accepta prodeunt. Horum exemplar Aquileiam per negotiatorem transeuntem perlatum biduoque tantum concessum brevem Rufino responsionem extorsit 12 . Simul integros Apologiae libros Hieronymo legendos mittit. Reddita fuisse videntur an. 402. Eodem certe anno, mense Martio vel Aprili, tertium Apologiae librum Hieronymus effudit, licet pridem a Chromatio esset commonefactus ut contentioni Christianorum animos offendenti silentio finem imponeret. Quid quod ad Augustinum adeo tanquam moderationis suae testem postremam hanc Apologiam misit, Rufiniana maledicta, quo nomine ejus Apologiam vocat, in Africa studio ipsius dudum perlata esse ratus. Ad quae ille, « nescire se quae scripta maledica super nomine ejus Africam pervenerint, contabuisse autem dolore, et timore obriguisse legentem quae illis maledictis respondisset: exanimatum iri si in manus suas forte venirent, quae a Rufino tam effrenata libidine in se jacta nuntiasset. » Cum an. 400 Theophilus Alexandrinus episcopos ad exstirpandam haeresim provocasset; Anastasius etiam et, impulsu ejus, Mediolanenses et Aquileienses episcopi Origenis dogmata damnarant. At Anastasius, cui, cum ipse Romam proficisci non potuisset, brevem fidei suae Apologiam Rufinus miserat, ejus causam a causa Origenis plane diversam deprehendit, testatus id in litteris ad Joannem Hierosolymitanum datis; in quibus, cum aperte Origenem damnasset, Rufinum tunc demum se damnare scribit, si assensum istis quae interpretatus sit praebuerit, quod ad Dei, non hominum judicium censet remittendum. Nihilominus in extrema epistola procul se a communione sua habere Rufinum significat, et hanc ipsam epistolam cum altera, quae periit, in rem suam interpretatus erat Hieronymus, unde neutram pro vera agnoscere voluit Rufinus. Tandem, reducta coeli serenitate, totus scribendis aut de Graeco traducendis libris vacavit, plurimamque partem scriptorum intra septennium, quod adhuc Aquileiae transegit, confecit. Aquileia an. 408 relicta, in monasterium Pineti iterum concessit, ibique alterum de Benedictionibus patriarcharum librum, quem Paulino post primum Aquileia ipsi transmissum pollicitus erat, absolvit, Romam deinde perrecturus. Ingruentibus autem Romae barbaris, profugo Piniani coetui adjunctus eodem anno in Siciliam transfretavit. Ibi in conspectu vastatae cum caeteris regionibus ab Alarico Calabriae aliquot Origenis libris, homiliis scilicet in Numeros, quas Donato alicui inscripsit, et Cantico canticorum, in Piniani gratiam, extremas vires insumpsit, tandemque animam in amicorum complexibus anno 410 reddidit.
 
 ### 2. Scripta.
 
 
-[0015A] {#pl.21.0015a}
+[15A] {#pl.21.15a}
 § 2. Scripta.
 Longe maxima pars operum Rufini versionibus librorum Graecorum Latinis conficitur. Quae de suo scripsit exiguo numero constant. Utriusque autem generis elenchum, quemadmodum a Fontanino, qui de iis accuratius egit, concinnatus est, dabimus.
 I. OPERA SINCERA.--1. Scripta propria. Apologia, seu Invectivarum libri duo adversus Dissertatio de Adulteratione librorum Origenis. Benedictionum XII patriarcharum explanatio. Hieronymum. Apologia pro fide sua ad Anastasium pontificem. Historiae ecclesiasticae libri duo, scilicet X et XI post Historiam Eusebianam. Historia eremitica, sive Vitae Patrum vulgo sub Hieronymi nomine editae. Explicatio Symboli.
 
 
-[0015B] {#pl.21.0015b}
+[15B] {#pl.21.15b}
 2. Versa e Graeca in Latinam Linguam. Basilii Magni Regula. Ejusdem Homiliae octo. Liber unus Apologiae Pamphili pro Origene; in quo Sententiae adversus Mathematicos. Origenis libri quatuor Περὶ Ἀρχῶν. Ejusdem Homiliae XVII in Genesin. Apologetici liber unus. De Epiphaniis. De Luminibus. De Fide liber unus. De Nicaena Fide, Pentecoste et Spiritu sancto. De Semetipso ex Agro reverso. De Dictis Hieremiae. De Reconciliatione et Unitate Monachorum. De Grandinis vastatione. De ----XIII in Exodum. ----XVI in Leviticum. ----XXVIII in Numeros. ----XXVI in Josue. ----IX in Judices. ----I in I librum Regum. ----IV in Cantica canticorum. ----Tomi XV in libros decem distincti in Epistolam D. Pauli ad Romanos. Gregorii Nazianzeni opuscula decem, nempe: Arianis. Sixti Pythagoraei Sententiae. Evagrii C. Sententiae ad monachos. Ejusdem Sententiae de Apathia. --liber ad Virgines. Clementis Romani Recognitiones. Eusebii Historiae ecclesiasticae libri decem. Anatolii Alexandrini Canon paschalis.
 
 
-[0015D] {#pl.21.0015d}
+[15D] {#pl.21.15d}
 II. SUPPOSITITIA et ALIENA. Versio Origenis Homiliarum in Lucam non Rufini, cui ascribitur, sed Hieronymi. Versio Josephi operum, non Rufini, sed Ambrosii. Commentarii in LXXV priores Davidis psalmos. --in Oseam, Joelem, Amos. Vita sanctae Eugeniae. Libellus de Fide brevior. Libellus de Fide fusior.
 
 
-[0016A] {#pl.21.0016a}
+[16A] {#pl.21.16a}
 III. DUBIA.
 IV. DEPERDITA. Epistola ad Hieronymum, in qua hujus prima Apologia Origenis Homiliae VII in Matthaeum. --Homilia I in Joannem. Ejusdem de Maria Magdalena. --de Epiphania Domini; in Latinum conversae. confutatur. Epistolae ad Aniciam Falconiam Probam. Librorum aliquot e Latino in Graecum sermonem conversio.
 
 ### 3. Editiones.
 
 
-[0016B] {#pl.21.0016b}
+[16B] {#pl.21.16b}
 § 3. Editiones.
 Iniqua plane auctoris optimi et scriptorum ejus, maxime ex quo arte typographica libri multiplicari et ornari consueverunt, fortuna fuit. Nam in communi illa, quae versus finem saeculi XV obtinebat, librorum ecclesiastici potissimum argumenti imprimendorum aemulatione, in qua vix pauci fuerunt insigniorum auctorum, quibus non honos suus habitus esset, solus Rufinus tamen exsors et absque munere mansit. Atque ut collectiones taceam, quarum una demum eaque et manca et supposititiis libris interpolata exeunte saeculo XVI facta noscitur, ne singulis libellis quidem vel hoc vel sequentibus saeculis opera aliqua impensa est. Ex quo autem a. 1580 Laurentius de la Barre opuscula quaedam Rufini protulit, uno amplius et dimidio saeculo cessatum fuit, donec celeber Hieronymi editor Dominicus Vallarsius novae et integrae editioni manum admoveret, cujus tomus I Veronae 1745 prodiit, alter vero etiam nunc, quantum quidem nobis compertum, desideratur 13 . Minus invidiae versionibus ejus Latinis scriptorum Graecorum adhaesit, quae et ab initio pene apud Occidentales Graeci sermonis ignaros magni aestimatae sunt, et recentiori aetate benevolentiores expertae sunt Christianae sapientiae studiosos. Quid quod tanta in eum insolentia usa fuerit fortuna, ut Historia ejus eremitarum sub Hieronymi ipsius nomine vigesies et amplius intra saeculum impressa et in complura aliarum linguarum idiomata translata sit. Quae cum ita sint, in recensendis operum Rufini editionibus ita pergemus, ut primum quae collectionibus comprehensa fuerint vel ex propriis ejus scriptis aut perperam ei tributis cum singulatim excusa, tum aliorum operibus permista habeantur, deinde Historiae ecclesiasticae itemque eremiticae eorumque, quae de Graeco vertit, editiones referamus.
 
 
-[0016D] {#pl.21.0016d}
+[16D] {#pl.21.16d}
 SAEC. XV.
 
 
-[0017A] {#pl.21.0017a}
+[17A] {#pl.21.17a}
 1468. Oxonii, in-4o (in-8o). B. Hieronymi exposicio in Symbolo apostolorum ad papam Laurentium. Impressa Oxonioe et finita anno Domini MCCCCLXVIII 17 die Decembris. Liber decantatus propter origines rei typographicae in Anglia, de quo pluribus Maitt. Ann. typ. t. I, pag. 279. Specimen litterarum sistit Ames typogr. Antiquities, p. 437. Middletonus quidem vitium typographicum subesse et omisso altero X, 1468 pro 1478, excusum nihil Caxtoni gloriae, qui primus artem typographicam in Anglia exercuisse fertur, detrahere debere censuit. Vid. The Substance of his Diss. on the Origin of Printing in England in Two Essays on the Or. of Print., ed. 2, Lond. 1776, in-8o. Sed licet assentientes haud paucos, attamen et adversarios reperit, inque his gravissimum Meermannum in Ep. ad Andr. Coltée Ducarel. inserta Origg. typogr., indeque in Suppl. to the Origin of Printing, 1781, in-8o, p. 236 sqq.
 
 
-[0017B] {#pl.21.0017b}
+[17B] {#pl.21.17b}
 1470. Romae, ap. Sweynh. et Pannartz, fo. Exposicio in Symbolum cum priore volumine Epistolarum Hieronymi. Assignatur etiam huic anno a nonnullis veluti Caveo, Ittigio, et aliis editio Operum Rufini Romae facta, sed hujusmodi editio merum figmentum est, a quo lectores sibi cavere debent. Auctor fuit Labbeus in Novae Bibl. ms. Suppl., p. 340, hanc editionem tanquam existentem in Bibl. Reg. Paris. laudans. Unde Maitt. Ann. t. I, p. 298, ex eoque plures deinceps bona fide descripserunt. At vero in Catalogo dictae Bibl. nullum de ea vestigium reperias nec ab alio perito et curioso harum rerum indagatore usquam visa intelligitur. Facile autem conjeceris Labbeum editione praecedente Symboli cum epistolis Rufinianis inductum esse, ut editionem Operum Rufini statueret, quae partem illorum licet minimam in fronte gereret; cujus quidem opinionis astipulatorem habes Fontaninum. Fortasse catalogus imperite confectus eum decepit.
 
 
-[0017C] {#pl.21.0017c}
+[17C] {#pl.21.17c}
 1498. Oxonii, in-8o. B. Hieronymi Exposicio in Symbolo apostolorum.
 SAEC. XVI.
 1516. Venetiis, apud Lazarum Soardum, fo. Rufinus de Benedictionibus patriarcharum, sub falso titulo Homiliae XVII in Genesim cum Origenis Opp. in Nov. Test., fol. CIIII. Editor Constantius Hierotheus jam primum hoc Rufini opusculum, sed tanquam Origenis fetum et pessime tractatum produxit.
 
 
-[0017D] {#pl.21.0017d}
+[17D] {#pl.21.17d}
 1519. Basileae, ap. Frob., fo. Symbolum fidei, cum Operibus Cypriani ab Erasmo editis, qui de eo ita in epistola ad Laur. Puccium card. scribit: « Symbolum fidei quod in evulgatis pariter ac descriptis voluminibus Cypriani titulum habet, inter Opera divi Hieronymi fertur Rufini nomine. » In notis vero post epistolam: « Stylus satis arguit hoc opus non esse Cypriani, et inter Opera Hieronymi fertur inscriptum Rufino. Nec abhorret phrasis a phrasi Rufini; et inter hujus Opera magnifice de Symbolo meminit Gennadius, quod adeo praeclare dicit esse dissertum, ut caeteri ad hunc dixisse videantur. » Recusum est deinde cum omnibus Erasmianis non modo, sed et aliis fere omnibus Cypriani editionibus veluti Romana ap. Paul. Manutium 1563, p. 381, in qua optime singulos articulos separatim ante expositionem dispositos et diverso charactere expressos Fontaninus laudat; item in Pamelianis, Oxoniensi et Baluziana denique.
 
 
-[0018A] {#pl.21.0018a}
+[18A] {#pl.21.18a}
 1555. Basileae, apud Henr. Petri, fo. Rufini Aquilei. de Benedictionibus Judae et reliquorum patriarcharum. in Orthodoxographis Joh. Heroldi, tom. II, p. 1423. Heroldus, ignorata Hierothei editione, vero auctori librum suum restituit ex codice ms., quem pluribus, quae lectu non indigna videbuntur et a Fontanino etiam allata sunt, ita describit: « Georgius Pistorius, vir clarissimus apud Ensisheym medicus excellens, atque de litteratura universali optime meritus, cum procul dubio nonnisi vel ingenii summis laboribus aut aeris impensa insani, libellum hunc Rufini Bibliothecae suae, tanquam thesaurum parasset, qua est in litteras bonas atque erga amicos humanitate, domino Henrico Petri, jam sacrorum auctorum Bibliothecam edenti, etiam hunc libellum sponte obtulit; qui quidem Romanorum majusculis litteris, iis quidem (quibus) Pandectas Florentinorum scriptas vidimus, sine distinctione ulla, ante mille ac plus annos, scriptus erat, venerandae antiquitatis gemma mehercle pretiosa. Hunc vero, ut solet, temporis injuria, incuriaque barbarorum misere laceravit, quippe cum de benedictione Judae mystica tractatur sententia, tres plagellae rescissae ac perditae desiderantur; quarta etsi supersit lacera, quo loco reponenda sit, vix potest divinari. Erat proinde membranula tam tenera, ut teneriorem me vidisse affirmare non ausim: quod quidem tanto plus damni attulit scripto. Equidem ipsum scriptorium atramentum acerbitate sua plures versus erosos ac transparentes reddiderat, ut ex stigmatibus tantum legi possent, nisi si e regione in facie alterius paginae versus versui responderet, tunc utrinque major instabat labor. Accedebat et hoc quod vel pluvia irrorante, qua olim asservabatur, bibliothecam, vel dum huc atque illuc ad ostentationem veteris monumenti perfertur, in marginibus totus madefactus fuerit liber, atque membranula tenerrima, quasi glutino concreta, quod ferme singula folia, nonnisi lacerarentur, disjungi aut aperiri possent. Sed et hoc taedii devorare volui, ut qualis qualis oblatus esset, a me describeretur liber; qui quidem finem suum non habet, pauca tamen deesse suspicor. Adhortor itaque studiosos omnes, ut quod huic deest scripto, quacunque occasione in bibliothecis venari velint, ut tandem et integer theologisque minus mancus offerri possit. »
 
 
-[0018D] {#pl.21.0018d}
+[18D] {#pl.21.18d}
 1569. Bas. ap. Henr. Petri, fo. Rufini Explicatio benedictionis Judae et rel. Patriarch. in Monum. Orthodox. Jo. Jac. Grynaei, t. II, p. 1065, Heroldi opera, ipso tamen non nominato.
 1570. Lugduni ap. Guilielm. Rovillium sub scuta Veneto, fo. Rufini Aquileiensis presbyteri in LXXV. Davidis Psalmos Commentarius ex vetustissimo exemplari bibliothecae monasterii insulae Barbatae juxta Lugdunum nunc primum in lucem editus; cum indice copiosissimo.
 
 
-[0019A] {#pl.21.0019a}
+[19A] {#pl.21.19a}
 Editor est Antonius Alboneus (de Albone) , archiepiscopus Lugdun. et primas Galliarum, qui in prolixa, qua Pio V pontifici librum nuncupavit, epistola (dat. Lugd. Id. Martii 1570), occasionem commentariis hisce potiundi hoc modo enarrat: Est in agro Lugdunensi insula quaedam quam Barbae appellant incolae, docti vero Barbatam, medium alveum Araris findens, in qua pervetus ac sanctum monasterium exstructum fuit, et magna totius provinciae veneratione celebratum; sed ita superiore bello ab haereticis disturbatum atque dirutum, ut nihil in eo nisi loci cujusdam divinioris vestigia superesse videantur. Id cum ego multis jam superioribus annis auctoritate sedis apostolicae (uti fit) gubernandum suscepissem, cum multa in eo offendi pietatis antiquae monimenta, tum vero praecipue bibliothecam opulentam, quam cum studiose lustrassem, offendi Commentarios Rufini presbyteri Aquileiensis in septuaginta quinque Davidis psalmos notis et characteribus qui summam antiquitatem prae se ferrent descriptos, et membranis propemodum exesis, ac ipsa vetustate et situ attritis commendatos; quos cum avide perlegissem, aliisque viris eruditis legendos tradidissem, censui non esse hunc thesaurum denuo defodiendum, sed luci, ac aurae exhibendum. Neque vero (pergit) ab edendo hoc opere se deterritum esse, eo quod ex amicis quidam observassent plerisque ac infinitis prope locis ita cum Augustino in suis tractatibus in Psalmos consentire, ut eaedem saepe sint sententiae, eadem verba atque adeo similes inter se periodi. Id enim in hoc opere evenisse censet, quod D. Ambrosio in suis libris Exameron ac de Spiritu sancto contigit, ut quemadmodum hic integras in suum opus ex divo Basilio periodos transtulit, sic ex Rufino, veluti alibi ex Hieronymo et Cypriano, in suos ille Commentarios quamplurima derivarit. Ad haec ex ipsa styli facilitate ac aequabili dicendi genere elucescere putat Rufinum auctorem esse, simulque causa ipsi reperta est, cur studiosius a primis a Barbata insulis monachis hi commentarii asservati fuerint, scilicet, quod in eos fere duntaxat Psalmos ille scripserit, quos sine controversia Davidis esse docti fere omnes asseverarint. Postremo Gelasii testimonium profert, qui nonnullas ab eo Scripturas explicatas tradiderit, quibus hosce septuaginta quinque Psalmos declaratos putat. Ac aliquandiu pro genuiuo sane Rufini fetu habiti sunt isti Commentarii; non omnes tamen fallere potuerunt. Primum, qui illis larvam detraxerit fuisse Joan. Lorinum Fontaninus notat, ejusque locum ex Commentariis in Psalmos Lugduni apud Joan. Cardon 1623 editis profert 14 . Animadvertit idem a nonnullis viris eximie doctis subinde pro vero citari Rufinum in Psalmos, veluti a Jac Usserio in Historia de Scripturis et sacris vernaculis, p. 67, et Baluzio in Cyprianum. Caeterum in plures adeo Psalmos auctorem huncce Commentarios perscripsisse, Alboneus persuasum sibi habuisse videtur, dum ad reliqua, sicubi exstent, eruenda et proferenda lectores nota in calce libri apposita excitat. Rufini Aquil. in Psalmos LXXVI Commentarios nonnihil diversos ab editis ex indice Bibl. sancti Germani Paris. laudat Labbeus Nova Bibl. Mss. libr., part. I, p. 23.
 
 
-[0020A] {#pl.21.0020a}
+[20A] {#pl.21.20a}
 1576. Romae, in aed. Pop. Rom., fo. Rufini Expositio in Symbolum cum Operibus sancti Hieronymi a Mariano Victorio editis tomo IX, part. 108.
 1580. Parisiis, ap. Mich. Sonnium, fo. Rufini Aquileiensis presb. Opuscula quaedam, partim antehac nunquam in lucem edita, partim nuper ope doctissimorum virorum emendata et castigata; cum indicibus, tum locorum sacrae Scripturae explicatorum, tum rerum ac verborum, amplissimis.
 
 
-[0020B] {#pl.21.0020b}
+[20B] {#pl.21.20b}
 Insunt, 1o de Benedictionibus Judae ad Paulinum episc. Nolanum, lib. I; 2o Paulini ad Rufinum epistola; 3o Rufini ad Paulinum Fr. epistola; 4o ejusdem in Benedictiones reliquorum undecim patriarcharum, sive Commentariorum in Geneseos cap. 49, lib. II; 5o Commentariorum in Oseam prophetam libri III; 6o ejusdem Comment. in Joel prophetam; 7o ejusdem in Amos; 8o Comment. in Symbolum; 9o ejusdem Historiae ecclesiasticae lib. II. Ex quibus n. 2, 3, 5, 6, 7, nunc primum ex codice ms. monasterii Montis Dei proferuntur. Editor Renatus Laurentius de la Barre jam Tertulliano et Arnobio circa idem tempus edito nobis cognitus in epistola nuncupatoria ad Joan. a Sancto Andrea Paris. Eccles. canonicum (d. Id. Jun. 1580) de Rufino ejusque scriptis exstantibus et deperditis quaedam disputat, criticorum sui temporis studia, qui neglecta fere codicum mss. investigatione ad conjecturas omnia referrent, obiter perstringens. Scripsit Fontaninus lib. V, cap. 17, Commentarios in LXXV Psalmos, decennio ante ab Alboneo editos hoc anno apud eumdem Michaelem Sonnium titulo immutato esse recusos et tomum II Operum Rufini constituere; de quo nobis haud liquet. Certe in priori volumine nulla adjectorum commentariorum est significatio. Sed exemplar quod manibus tenemus cum ipsa Albonei editione Commentar. anni 1570 compactum est.
 
 
-[0020C] {#pl.21.0020c}
+[20C] {#pl.21.20c}
 1745. Veronae . . . . fo. Rufini Torani Aquileiensis presbyteri Opera quae supersunt. Ad codices mss. denuo emendavit Dominicus Vallarsius presbyter Veronensis, t. I.
 
 
-[0020D] {#pl.21.0020d}
+[20D] {#pl.21.20d}
 Exhibentur 1o Liber de Benedictionibus patriarcharum cum notis editoris ad codicem ms. Bibl. Bononiensis recensitus; 2o Commentarius in Symbolum apostolorum ad Baluzianam editionem exactus; 3o Historia monachorum et itinera per Aegyptum, ex ed. Rosweydiana repraesentata; 4o Duo Historiae ecclesiasticae libri cum mss. codicibus comparati; 5o Libri apologetici duo adversus Hieronymum, subjuncta Apologia ad Anastasium. Succedit his appendix dubia et spuria continens, in quibus 1o Commentarius in LXXV priores Psalmos, cujus auctorem Gallum nec facile alium esse a Vicentio presbytero Gallo (de quo Gennad. de SS. Eccl., cap. 80) Vallarsius contendit. 2o In tres minores prophetas, Oseam, Joelem, Amos Commentarius Hispani cujusdam scriptoris, fortasse Pauli Orosii, ut Vallarsius suspicatur. 3o Vita sanctae Eugeniae virginis ac martyris ex Rosweydo et cum ejus notis. 4o Libellus de Fide a card. Sirmondo olim e Vaticano et a Garnerio e Bellovacensi codice sub Rufini nomine prolatus. 5o Rufini presbyteri provinciae Palaestinae liber de Fide a Sirmondo olim vulgatus et nunc iterum recusus, additis ex mss. codicibus variantibus. Quibus omnibus praetermittitur Vita Rufini a Fontanino condita, nonnullisque in locis a Vallarsio correcta et emendata. Haec de hujus ed. tomo I et unico Joan. Domin. Mansius ad Fabricium 15 . Frustra mentionem de eo vel titulum saltem in diariis eruditis et bibliothecarum illustrium catalogis perquisivimus. Mansius dicto loco excitat codicem ms. duorum librorum Hist. eccles. Rufinianae vetustissimum et a nemine hactenus collatum, qui in Bibl. cathedralis Ecclesiae Lucensis exstat et Caroli Magni tempore scriptus censetur, de quo idem peculiarem alibi dissertationem perscripsit 16 .
 
 
-[0021B] {#pl.21.0021b}
+[21B] {#pl.21.21b}
 Caeterum Rufini libri apologetici contra Hieronymum in variis hujus editionibus recusi sunt, quibus singulatim ostendendis otium perdere nolumus. Gallice conversi exstant in Recueil de pièces concernant la Vie de Rufin (Paris., 1727, in-12), qui liber jam supra in Hieronymo nobis laudatus est.
 I. Eusebii Historia eccl. a Rufino conversa et duobus libris aucta.
 
 
-[0021C] {#pl.21.0021c}
+[21C] {#pl.21.21c}
 Hujus operis editionum indicem tanto majoris utilitatis fore confidimus, quanto minus jamjam ex usu illae et frequenti lectione cognosci solent. Ex quo Musculi enim et Christophorsoni versiones invaluerunt, Rufinianae versionis studium languescere visum et Valesianae deinde celebritate omnis ejus usus pene cessavit. Tametsi vero Rufiniana non satis fida ubique et integra dici possit, singularia tamen ab Rufino inserta habet et ad crisin Graeci textus Eusebii haud exigui momenti est.
 SAEC. XV. 1474. Sine loci et typographi indicio, fo. Eusebii Historia ecclesiastica, per Rufinum e Graeco in Latinum traducta. Maittaire, t. I, p. 332, et ex eo Hamberger, t. III, p. 43. Fontanino haud innotuit, qui sequentem principem putat 17 .
 
 
-[0021D] {#pl.21.0021d}
+[21D] {#pl.21.21d}
 1476. Romae, apud Joannem Philippum de Lignamine, fo. Liber Historiae ecclesiasticae Eusebii Caesariensis, quam beatus Rufinus presbyter de Graeco in Latinum transtulit. Haec inscriptio non in prima pagina, sed post Lignaminei ad Xystum pontificem nuncupatoriam epistolam legitur. In fine: Millesimo CCCCLXXVI, die 15 Maii P. M. Sixti quarti, anno ejus quinto completum est hoc opus. Nuncupavit Joannes Philippus, archiater pontificius, Xysto IV P. M., cujus in litteras et litteratos homines studium ac patrocinium in epistola praefixa mirifice extollit, atque post plurima, jussu illius typis impressa et eidem Xysto dicata ad Historiam se convertisse et ab hac Rufiniana auspicatum esse dicit. In quibusdam exemplaribus hujus epistolae loco alia plane ad card. Guil. de Estoutavilla legitur, unde hanc editionem distractis statim exemplaribus recusam censuit, duasque adeo ejusdem typographi proposuit Fontaninus. Audiffredus contra non negat consilium forte recudendae editionis Lignamineo fuisse, sed ultra primum voluminis quinternionem typographum non processisse, idque institutum rursus abjectum esse contendit. Caeterum secunda editio, sive tota excusa, sive incepta tantum fuerit, admodum rara et elegans est, litteris tamen paulo crassioribus et syllabis pro saeculi more saepe contractis, de eaque nec non aliis a Joan. Phil. excusis libris pluribus Fontaninus l. l., et nuper P. Franc. Xaver. Laire, in Specim. p. 232, 233, et Audiffredi, p. 212 sq.
 
 
-[0022B] {#pl.21.0022b}
+[22B] {#pl.21.22b}
 1479. Mantuae, apud Joan. Schallum Herosfeldensem, fo. Eusebii Historia eccl., etc. Joan. Schallus Germanus, arte pariter ac Lignamineus medicus, utrumque et curam et typos novae editioni accommodavit, Romana editione ignorata. Fontaninus aeque elegantem esse dicit ac Romanam. Inscripta est Friderico Gonzaga, Mantuae marchioni. Epigramma in fine operis adjectum quinque distichis constans vide apud Fontaninum.
 1497. Parisiis, apud Petrum Lovet, in-4o. Eusebii Hist. eccl., etc.
 
 
-[0022C] {#pl.21.0022c}
+[22C] {#pl.21.22c}
 SAEC. XVI. 1514. Argentinae . . . . in-fol. min. Eadem cum Bedae Historia eccl. gentis Anglorum. Rarissima putatur, emendata non item; quippe quam depravatissimam et mendosissimam Joan. Gravius apud Fontaninum excitatus dicit 18 .
 Intra an. 1514 et sequentem, ed. Parisiis, sine anni et typogr. nota, in-8o Eusebii Hist. eccl., Rufino interprete. Accuravit et ad codices mss. et varias edd. denuo recognovit Gaufridus Boussardus, theol. Paris. Nuncupavit Stephano Poucherio senatus Galliarum praesidi et Parisiens. postea antistiti.
 1523. Lugduni, apud Benedictum Bonnyn, in-8o. Eadem ex editione Boussardi.
 Basileae, apud Joan. Froben, fo. Historiae ecclesiasticae Eusebii Pamphili Caesariensis libri IX, Rufino interprete. Rufini presbyteri Aquileiensis libri duo recogniti ad antiqua exemplaria Latina per beatum Rhenanum, in Auctoribus Historiae eccl. primum locum occupant.
 
 
-[0022D] {#pl.21.0022d}
+[22D] {#pl.21.22d}
 1525. Parisiis, apud Franc. Regnault, in-8o. Eadem ex Boussardi editione.
 1528. Basileae, ap. Joan. Froben, fo. Eusebii Hist. eccl libri IX, Rufino interprete, etc.; repetitio Rhenanianae, cujus tamen praefationes sunt rejectae.
 1533. Lugduni, apud Bened. Bonnyn, in-8o. Eadem ex editione Boussardi.
 
 
-[0023A] {#pl.21.0023a}
+[23A] {#pl.21.23a}
 1539. Basileae, ap. Joan. Froben, fo. Eadem cum iisdem historicis Rhen. aliquot libellis auctioribus.
 1541. Parisiis per Galeotum a Prato, fo. Eadem cum iisdem ex recognitione Rhenani impressis.
 1542. Basileae, apud Henric Petri, fo. Eadem in tomo III Operum Eusebii Latine editorum.
@@ -161,226 +160,226 @@ Basileae, apud Joan. Froben, fo. Historiae ecclesiasticae Eusebii Pamphili Caesa
 1549. Basil. ap. Froben, fo. Rufini Historiae eccl. libri II, cum auctoribus Histor. eccles., ex interpret. Wolfg. Musculi. Similiter in repetitis an. 1554 et 1557, nec non ed. Henricpetrina, Bas. 1611.
 
 
-[0023B] {#pl.21.0023b}
+[23B] {#pl.21.23b}
 1570. Basileae, ap. Henric Petri, fo. Eadem cum brevibus scholiis Joan. Jac. Grynaei, in tomo II eorumdem Eusebii Operum, ubi tamen liber X est ex versione Joan. Christophorsoni, liber vero XI ex Rufino.
 1571. Parisiis, ap. Nic. Chesnan, fo. Rufini libri duo Historiae eccl., quibus Eusebium supplet, cum Eusebii Hist. eccl. ex versione Christophorsoni et Schol. Joan. Curterii.
 1580. Parisiis, ap. Mich. Sonn, fo. Rufini Hist. eccl. libri II, cum ejus Opusculis a Ren. Laur. de la Barre editis.
 SAEC. XVIII. 1740-41. Romae, typis Antonii de Rubeis, in-4o. Tomi II ecclesiasticae Historiae Eusebii Pamphili libri novem, Rufino Aquileiensi interprete, ac duo ipsius Rufini libri: opus in duas partes distributum, quarum altera Eusebii, altera Rufini libros continet, ad Vaticanos mss. Codices exactos notisque illustratos labore ac studio F. Petri Thomae Cacciari a Bononia Carmelitae rel. Accedit postremae parti ejusdem historica dissertatio de vita, fide ac Eusebiana ipsa Rufini translatione et cum iudice locupletissimo.
 
 
-[0023C] {#pl.21.0023c}
+[23C] {#pl.21.23c}
 Per centum et sexaginta sex annos Rufiniana Eusebii translatio prelo non tradita erat. Haec vero tam commendati veteribus operis fortuna iniquior Cacciario visa est, quam tolerari diutius ab homine ecclesiasticae historiae studioso fas esset. Bene autem intellexit non satis esse typis iterum describendum textum Rhenanianum tradere, sed emaculandum et expoliendum ab innumeris, quas facile in pristina specie detegeres, sordibus sibi sumpsit, atque ita restitutum demum Valesianae versioni opponere ausus est, si junior ejus ac nitidior forma detrahere aliquid amatorum illi posset. Non opus est ut multis declaremus quam dextre ipsi hoc propositum cesserit, cum satis superque viri doctrina et solertia ex Leonis Operum editione constet, cui hoc labore quodammodo praelusisse videri queat. Textum igitur ad quinque insignes codices mss. Vaticanos collatum exhibuit, his legibus sibi scriptis, ut nihil de superiorum editorum lectione immutaret, nisi duo saltem codices suffragarentur, etiamsi in loca incideret, de quorum corruptione vix dubitari posset. Aspersit etiam notas, sed quas juvenibus studiosis tantum, non viris doctis scripsisse videri vult; in quibus partim historica breviter et quae geographiam attinent vel loca sanctorum et Patrum notantur. Ultimo loco denique et quidem in dictae dissertationis de Rufini vita et fide, quae cum libris ab ipso Rufino ad supplendum Eusebium scriptis secundum volumen constituit, parte tertia, de versione Rufiniana, videlicet 1o de ejus apud majores auctoritate, usu et pretio; 2o de Musculana et Christophorsoniana Eusebii versionibus; 3o de Valesii translatione; 4o de Rufinianae versionis laudibus ex ipso Valesio disserit, ac 5o utriusque Rufini et Valesii versiones ad Graecum textum invicem examinat, illamque huic superiorem censet. Quo novo tamen judicio Valesium non protinus contemnit et flocci facit; sed deteriorem ejus conditionem a codicibus imprimis Graecis Eusebii ducit, quos ad unum omnes pro interpolatis et corruptis habet, Rufinum contra, Eusebii temporibus tam propinquum, verisimile putat ex limpidioribus fontibus hausisse. Deinde vero in potioribus ipsius Rufini vestigia pressisse ab eoque subsidia petiisse juniores interpretes, addit atque exempla, utrumque argumentum roborantia, quinto potissimum paragrapho subministrat.
 
 
-[0024B] {#pl.21.0024b}
+[24B] {#pl.21.24b}
 Codices Cacciarii. Omnes Vaticani. Primus, n. 1978, pergamenus, in-4o, circa saeculum XIII scriptus, constabat fol. 174, solamque Rufini versionem continebat cum decimo et undecimo libro ab eodem scripto. Textus in columnas divisus. In margine variae aspersae erant annotationes.
 
 
-[0024C] {#pl.21.0024c}
+[24C] {#pl.21.24c}
 Secundus, n. 5989, quaternis, scriptus a. 1448, et absolutus die 13 Decembris in Verona, libros tantum a Rufino conversos complectebatur. Singulis capitibus tituli praefixi et marginibus notae appictae erant, iis quas Rhenaniana exhibet non dissimiles. Atqui hunc potissimum se secutum testatur, quod accuratissime scriptus esset.
 Tertius, n. 564, formae majoris, pergamenus et in duabus columnis scriptus, constabat fol. 77. Saeculi videbatur XI, et optimas lectiones dedit. Fuit olim reginae Sueciae.
 
 
-[0024D] {#pl.21.0024d}
+[24D] {#pl.21.24d}
 Quartus, n. 563, pergamenus, constabat fol. 72, ad saec. XII. Cacciarius refert. Litterae initiales vario ornatu gaudebant. Complectitur praeterea Recognitiones Clementis a Rufino versas hac epigraphe: Ruffini Aquileiensis episcopi ( sic) in historiam Clementis quae dicitur Itinerarium Petri seu Clementis recognitionum.
 Quintus, n. 385, recenti sed perpulchro charactere scriptus, et miniatis figuris operose distinctus, unde ex perantiquo insigniori quopiam exemplari sumptum suspicatur editor, constabat fol. 201, asservaturque in ea Vaticanae Bibl. parte quam Urbinatem dicunt.
 II. Rufini Historia eremitica, seu de Vitis Patrum liber.
 
 
-[0025A] {#pl.21.0025a}
+[25A] {#pl.21.25a}
 Patres vel sanctos quorum vitae Rufini hoc libello enarrantur, in Nitriae eremo aliquando floruisse discimus, atque ut certius, qualem volumus librum, constet, nomina singulorum et ordinem in recentissimis editionibus obvium apposuisse plurimum juvabit.
 Praemittitur prologus incipiens a verbis Benedictus Deus, desinens: Et perfectae sapientiae palmam vel patientiae requirant. Capitula libri sunt 33. 1. De S. Joanne; 2. de Hor.; 3. de Ammone; 4. de Beno; 5. de Oxyryncho civitate; 6. de Theone; 7. de Apollonio; 8. de Ammone; 9. de Coprete presb. et Paternatio; 10. de Syro abbate, Isaia, Paulo et Anuph.; 11. de Heleno; 12. de Elia; 13. de Pithyrione; 14. de Patre Eulogio; 15. de Apellen presb. et Joanne, 16. de Paphnutio; 17. de Monasterio abbatis Isidori; 18. de Serapione presb.; 19. de Apollonio monacho et presb.; 20. de Dioscoro presb.; 21. de Monachis in Nitria commorantibus; 22. de loco qui dicitur Cella; 23. de Ammonio; 24. de Didymo; 25. de Cronio; 26. de Origene; 27. de Enagrio; 28, 29. de duobus Macariis, Aegyptio et Alex.; 30. de Ammone primo Nitriae monacho; 31. de Paulo Simplice; 32. de Piammone presb.; 33. de Joanne. Epilogus tandem De periculis itineris ad eremos.
 
 
-[0025B] {#pl.21.0025b}
+[25B] {#pl.21.25b}
 Hoc ergo opusculum, quo ab omni inde aevo nihil pene frequentius lectitatum ac descriptum, et recenti memoria impressum est, temporibus proxime Rufinum attingentibus lectores dubios de auctore suo habuit, successuque temporis tanta opinionum hac de re seges succrevit, ut Rosweydus decem vel undecim enumerare posset, quibus passim ascriptus fuerit, nomina, ac verus illius auctor non nisi recentiorum studio agnitus sit et postliminio restitutus. Quod primum a Jac. Fabro Stapulensi 19 factum Rosweydus deprehendit. Nititur hoc maxime Hieronymi testimonio in epist. 43 ad Ctesiphontem, quo ipso diu nimis ad eripiendum, quod Rufino debebatur, usi fuerant, ut scilicet Evagrio tribuerent; deinde ipsius etiam Rufini in Historia eccl., lib. XI, cap. 4 innuentis se ejusmodi libro scribendo post absolutam historiae seriem operam daturum. Quibus positis, multis et variis praeterea argumentis ex ipso plerisque libro petitis idem astruxerunt Rosweydus 20 et Fontaninus 21 in hoc tamen inter se discrepantes, quod ille Rufinum pro interprete tantum eorum quae Heraclides forte aut Palladius graece scripsissent, habeat, idque ex parte causam putet cur tam facile ignorari Rufini opera potuerit, alteram eam ratus, quod propter Origenistas nonnullos immixtos non ausus sit proprio nomine fetum suum protrudere et venditare; Fontaninus contra expedita argumentatione tueatur, Rufinum ipsum scriptorem fuisse, sed nomine alterius qui in Aegypto versatus itinera et res a se visas ipsi ut stylo romano decoraret, narraverit, quem fuisse vult Petronium Bononiensem, cui Gennadius scribit 22 sua aetate vitas Patrum assignatas. Tantum autem abest ut ex Graeco interpretatum vitas istas Rufinum putet, ut ejus potius operam Graece postea versam et Palladii Historiae ob rerum cognationem immixtam esse, ita ut ex utroque auctore unum corpus fieret, non improbabiliter credat. Causam porro ob quam Hieronymi nomen libro praefigi consueverit, minime a vero profecto abludentem Fontaninus docet, Vitas Patrum aliquas ab Hieronymo conscriptas, cum hisce Rufinianis, nullum nomen praeferentibus, ob argumenti similitudinem compactas effecisse dicens, ut omnia ad Hieronymum tanquam unicum auctorem referrentur. Atque jam opportunum erit ut lectorem moneamus. Vitas Patrum a Rufino scriptas nunquam seorsim esse vulgatas, sed in codicibus mss. omnibus aeque ac impressis libris a prima ad novissimam usque editionem cum aliis diversorum auctorum esse conjunctas, iis scilicet quae apud Rosweydum septem prioribus libris comprehenduntur, in editionibus antecedentibus autem varie pro cujusque concinnatoris captu dispersae sunt aut coagmentatae Rosweydus viginti enumerat Vitarum harum editio nes, quas tamen ad tria commode genera revocari posse putat hoc modo, ut primam familiam ducat editio sine loco, anno et typographi nomine excusa, quam ipse reliquis omnibus vetustate anteponit, nosque suo deinde loco ad ductum ejus cognoscendum dabimus; alteram exordiatur editio Norimbergensis anni 1478, tertiam denique Coloniensis anni 1548 constituat. Quam viri diligentissimi descriptionem equidem hactenus valere putaverim, si non cunctis quae usquequaque exstent, sed viginti tantum ab isto enumeratis editionibus Latinis regulam hancce scriptam velit. Sunt enim apud nos editiones duae, altera plane innominata, altera anni nota carens, quae et inter se diversae et a prima, quam facit Rosweydus, ambae differunt. Nec dubito quin aliquanto plures reperiri possint, quae inter se comparatae omnino nullam inter antiquissimas editiones intercedere cognationem evincant.
 
 
-[0026C] {#pl.21.0026c}
+[26C] {#pl.21.26c}
 Caeterum in ipso singularum editionum recensu morem hactenus a nobis semper conservatum, ut innominatas editiones post reliquas saeculi XV demum commemoraremus, semel hoc loco deserere ac reliquis eas praemittere placuit, tum quoniam vix dubium esse possit quin singulae anni 1478 vetustate superent, tum ne a secunda, quam Rosweydus facit, editionum classe initium faceremus. Deinde Rufinus solus nobis curae est, cujus quidem liber in Collectione vitarum semper eminuit et antiquitus unice intelligebatur, dum Vitas Patrum veteres citarent, quapropter multa, quae in universum editionibus, imprimis principibus quas putat, accuratius noscendis, admirabili diligentia describendo et inter se conferendo Rosweydus explanavit, hic omissa vides, quae bibliographis haudquaquam posthabenda sunt.
 
 
-[0027A] {#pl.21.0027a}
+[27A] {#pl.21.27a}
 SAEC. XV.
 I. Sine loco et anno, fo. Deest inscriptio. Typis plane rudibus et qui certe in ipsa typographiae infantia impressam eam arguant, exscriptam Rosweydus tradit. Initium libri sic habet: Incipit praefatio Hieronymi presbyteri in primum librum de Vita sanctorum Patrum. Deinde: Benedictus Deus, etc. Desinit totus liber in Marino monacho. Constat omnino quinque libris, quorum primus Rufini nostri post prologum Benedictus Deus, etc., a Vita sancti Johannis abbatis incipit. Finit in septem periculis itineris. Atque haec est princeps omnium ex Rosweydi sententia editionum, quam nisi ante annum 1471 excusam putat. Posterius ex Dionysio Carthus. de quatuor novissimis probat, qui articulo 52 historiam Macarii de cranio sacerdotis gentilis invento narrat, eamque citat ex lib. IV Vitarum Patrum, quae in hac prima editione libro IV habetur. Obiit autem Dionysius, Trithemio teste, eo ipso anno. Alterum ex ms. monasterii Cortracensis conjicit, quod, cum verbotenus cum hac editione conveniat, ita ut descriptum ex eadem putet, completum subscriptione significatur anno 1469, mense Novembri. Haec ergo editio eadem forma et ordine tertio fuit typis submissa, nulla, ut Rosweydus animadvertit, plane accessione aut immutatione, nisi quod summaria capitum posteriores duae adjecerint et interseverint, quae in prima omnino desiderantur. Fontaninus huic primae Rosweydi anteposuit Ulmensem apud Joan. Zainer, de qua nos pluribus.
 
 
-[0027C] {#pl.21.0027c}
+[27C] {#pl.21.27c}
 II. Sine loco et anno, fo. Deest inscriptio. initium: Incipit prologus. Praesto nobis est talis editio, qualem hic innuit Rosweydus, cujus initium: Incipit prologus in Vitas Patrum. Videtur summae antiquitatis, charactere Gothico admodum rudi, diffluente et inaequali, paginis sectis, sine plagularum ac foliorum signis et numeris impressa. Similiter omnes litterae initiales majores et minores desunt. Prologum sequitur tabula in librum primum, cujusmodi etiam singulis reliquorum quatuor librorum praeemittitur. In fine, qui in paginae a versae columnam alteram dimidiam incidit: Explicit liber quintus de Vitis sanctorum Patrum. Deo gratias. Haec ultima verba litteris Gothicis majusculis. Differt tamen a prima, qualem Rosweydus descripsit, in eo quod Vita Marini, quam in illa post finitum textum libri V sequi notavit, tanquam ipsius hujus libri pars, nempe caput 94 in praesenti editione compareat atque insuper caput 95 accedat, Vitam Euphrosinae habens, quod incipit: Fuit vir quidam Pafuntius nomine, etc.; desinit verbis: Glorificantes Deum Patrem et Filium ejus Jesum Christum una cum sancto Spiritu in sempiterna saecula. Amen. Manus ignota ad calcem voluminis ascripsit: Excusum comperi ex collatione cum antiquissima editione anni 1462, circa idem tempus.
 
 
-[0027D] {#pl.21.0027d}
+[27D] {#pl.21.27d}
 III. Sine anno et loco, fo. Absque inscriptione incipit: Prologus infructuosum.
 
 
-[0028A] {#pl.21.0028a}
+[28A] {#pl.21.28a}
 Sine loco et anno, fo. Inscriptio abest. Primo loco exhibentur Vitae Patrum quae Rufino Aquileiensi tribuuntur, deinde sub titulo: Exhortationes sanctorum Patrum et perfectiones monachorum, quas de Graeco transtulit Hyeronymus, Vitae eremitarum a Graeco anonymo scriptae interpretibus Pelagio diacono, Joanne subdiacono et Paschasio diacono apud Rosweydum libris V, VI et VII comprehensae. In extrema vero parte admodum a Rosweydi textu differunt. A Paschasii praefatione volumen exorditur, cui litteris majusculis superscriptum: Prephatio operis. Ante prologum autem inscriptio legitur: Divi Hyeronimi libellus de Vitis Patrum editus feliciter incipit, proximumque deinceps caput inscriptum est de sancto Johanne Baptista. Impressus est charactere minuto Gothico eleganti, qualem alibi non vidimus. Ad calcem nostri exemplaris manus ignota ascripsit: Opus hoc Neapoli a magistro Matthia Moravo circa an. 1470, impressum maxime probabile videri. Certe Italica est, nam familiam Germanicarum editionum haud duxit.
 
 
-[0028B] {#pl.21.0028b}
+[28B] {#pl.21.28b}
 Ulmae, ap. Joan. Zainer, sine anno, in-fol. Deest inscriptio. Impressum est paginis latis, charactere Gothico admodum luculento in charta nitidissima. Exordium fit in aversa primi folii pagina a registro duabus columnis impresso, per sequentia novem folia integra, excepta ultimi folii columna quarta, quae vacua est, continuato. Textus complet folia 375. Constat duabus partibus seu libris, quarum prima a Rufinianis Vitis incipiens, quas eodem plane ordine quo supra enumeratae sunt, exhibet, Hieronymianas sancti Hilarionis, etc., itemque feminarum, quas ille contexuit; denique multas alias e diversis auctoribus subjungit. Inscripta est: Incipit prologus sancti Hieronimi cardinalis. presbiteri. in libros vitaspatrum sanctorum. Egiptiorum. etiam eorumque in Scithia Thebaida. atque Mesopotamia morati sunt: non solum quos oculis vidit. maximoque labore inspexit: verum et quamplura a fide dignis relata inscripsit notabili diligencia. Denique aliorum etiam autenticorum libellos. fideliter e greco in latinum transtulit: et ab aliis translata pro sui perfectione huic operi inseruit. Subscriptio sonat: Finit vita beati patris Effrem. et per consequens liber primus vitaspatrum. Altera pars exordium ducit (p. 215) a libro qui apud Rosweydum tertius est et ab eo Rufino simul ascribitur, cujus Prologus: Vere mundum quis dubitet meritis stare sanctorum, qui hoc loco toti secundae parti praefigitur. Textus inscriptio est: Incipiunt adhortationes sanctorum Patrum profectionesque monachorum; ceterique subsequentes libelli, quos de Graeco in Latinum transtulit sanctus Hieronymus cardinalis presbiter. Finitur in epistola sancti Macharii ad monachos, verbis: Prestet nobis itaque dominus ut inveniat in nobis talem mansionem. qui vivit et regnat deus in secula seculorum. Amen. Extrema denique subscriptio: Liber Vitaspatrum sancti Hieronymi cardinalis presbiteri secundum alphabeti ordinem bene registratus impressus per lohannem Zainer in oppido Ulm finiunt feliciter. Memorant de Bure Bibl. instr. t. I, p. . .; Seemiller, Biblioth. Ingolstd. Incunab. typogr., fasc. 1, p. 128, n. 30. Adde Helmschrot, t. II, 72. Servat etiam Bibl. Reg. Acad. Ex allatis autem constabit quantum inter hanc et reliquas editiones discrimen intercedat.
 
 
-[0029A] {#pl.21.0029a}
+[29A] {#pl.21.29a}
 1478. Norimbergae per Anton. Koburger. Nonas Mai., fo. Inscriptio deest. Charaetere Gothico majori paginis sectis impressum. Incipit a praefatione, quam ad ed. 1483 notabimus, quae editionem innominatam et Ulmensem tangere videtur. Cf. etiam Seemiller Incun. Typ. Ingolst. Bibl., fasc. 2, p. 25, n. 9. Accuratius descripsit Rosweydus imprimisque ea quae de dispositione totius voluminis per litteras alphabeti editor docet, distincte enucleavit. Ex his autem quae proleg. 19 de contentis hujus editionis annotavit, intelleximus ex Ulmensi aeque ac Rosweydi principe esse conflatam. Rufini liber ut in superioribus ab initio exhibetur.
 
 
-[0029B] {#pl.21.0029b}
+[29B] {#pl.21.29b}
 1483. Norimb. per Ant. Koburger, fo. S. Hieronymi cardinalis presbyteri Vitae Patrum. In fine: Anno Christi Nativitatis millesimo quadringentesimo octuagesimo tertio, Nonas vero April., ob beatorum Patrum profectum vitam eremiticam diligentium gesta, quorum (haud immerito) memoriter sunt commendanda. Opus (Vitas Patrum appellatum) insigne a quamplurimis excerptum codicibus per sacrarum Scripturarum viros admodum peritissimos. In oppido Nurinbergen per Anthonium Koburger oppidi praefati incolam, quam compte impressum, finit feliciter. Character est medius inter Gothicum et rotundum et ad hunc prope accedens. Impressum est paginis sectis. Sequitur post subscriptionem index rerum, quem praecedit praefatiuncula supra in antecessum jam laudata, quae novam atque a superioribus editionibus, quas confusas vocat, recedentem partitionis rationem explicat. « In quatuor, inquit editor anonymus, distinxi partes divisas differentesque: in cujus prima collegi historialia; in parte secunda libellos et doctrinalia; in parte tertia de regulari observantia; et finali parte de laude et virtutum efficacia. Ita sane, ut pars prima per historias, secunda per libellos et paragraphos, pars tertia per rubricas, et quarta per rubricarum capitula distinguatur, » etc. Cf. etiam Repetitio ed. Koburgerianae 1478; Pray, Index lib. rar., Bibl. Bud., p. I, p. 506.
 
 
-[0029D] {#pl.21.0029d}
+[29D] {#pl.21.29d}
 Venetiis, per Octavianum Scotum Modoetiensem, in-4o. B. Hieronymi Vitae Patrum. Rosweydus. in Cat. Bibl. S. Angeli ad Nidum Neapoli (1750, in-fol.] p. 152 occurrit, absque typographi indicio. Commemorat etiam talem fere editionem Vitarum, quae dimidia folii ultimi parte truncata erat, cl. Helmschrot, p. II, p. 105 sq., quam eamdem cum hac esse nullus dubito, sed lectorem curiosum ad eumdem missum facio.
 Sine loco et typographi nomine, fo. Vitaspatrum. Rosweydus laudat, et Germanicam sibi videri addit.
 
 
-[0030A] {#pl.21.0030a}
+[30A] {#pl.21.30a}
 1485. Norimbergae, ap. Anthon. Koburger, fo. Eaedem. Weislinger, Catal. Bibl. Ord. S. Joan. Hieros. Argentorati, p. 110. Aliam ejusdem anni et formae, sed loco et typographi nomine destitutam Rosweydus octavo loco commemorat. Alteruter erraverit, an uterque vera tradiderit, videant alii.
 1500. Venetiis, apud Bonet. Locatellum, in-4o. Vitaspatrum. Haec in titulo litteris majusculis inter Gothicos et rotundos mediis, quibus, minutioribus tamen, totum volumen exscriptum est. In fine: Beatissimi Hieronymi card. presb. sancte rom. eccl. cath. doctoris praecipui Libris qui vitaspatrum inscribuntur; diligenter examinatis: vigilantique studio emendatis: atque per punctas et comas distinctis: finem imposuit Venetiis Bonetus Locatellus presbyter. Iussu impensisque viri domini Nicholai ex Franchfordia oriundi. Anno ab incarnatione domini nostri Iesu christi. Millesimo quingentesimo. Octavo Idus aprilis. Incipit ab iis quae sequuntur subscriptionem editionis 1483, pariterque ac illa paginis sectis impressum est. Utraque admodum luculenta.
 
 
-[0030B] {#pl.21.0030b}
+[30B] {#pl.21.30b}
 SAEC. XVI.
 1502. Lugduni, per Nicolaum Wolff de Lutreâ, et venundantur a Jacobo Huguetano, in-4o. B. Hieronymi Vitae SS. Patrum. Titulus sistit insigne bibliographi, ligno quidem impressum, sed quod aeris pene ἀκριβείαν et nitorem refert cum inscriptione: La marque de Jacques. Huguetan libraire en Hoc supra: Vitaspatrum. Circum latera ejusdem versiculi: Si virtus animi rebus praestare caducis Creditur, excultis nil dignum duxero libris. Ecce parare tibi posthac, studiosa juventus, Aere potes modico quos multo impressimus auro.
 
 
-[0030C] {#pl.21.0030c}
+[30C] {#pl.21.30c}
 Infra legitur: Venundatur lugduni ab jacobo huguetano eiusdem civitatis bibliopola et cive in vico mercuriali ad angiportum qui in Ararin ducit. Et parisiis in vico sancti iacobi sub diva virgine prope sanctum benedictum. In fine subscriptio, quae in superioribus, additis: Impressum Lugduni amaenissima urbe, per magistrum Nicolaum Wolff de Lutrea MCCCCCII mensis Aprilis die vero XXVIII. Expressa est Koburgeriana, charactere Gothico minuto, paginis sectis. Laudatam praeterquam a Rosweydo nusquam invenimus. Praemittitur epistola dedicatoria Hugonis Dissuti in utroque jure doctoris Cabilonensis canonici, qua Joanni de Ponpeto, J. U. D. Cabilonensique episcopo ac abbatialis monasterii S. Petri prope muros Cabilonenses commendatario administratorique perpetuo, operae suae pretium exponit, nihil sani, nihil prorsus a mendis tutum superioribus editionibus tribuens, ut sibi soli omnem emaculationem debere intelligant.
 
 
-[0030D] {#pl.21.0030d}
+[30D] {#pl.21.30d}
 1507. Lugduni, per Jannot de Campis, in-4o. Eaedem, cum eadem Jo. Dissuti praefatione. Rosw. in Cat. Musei Britt. ejusdem anni et formae editio sine loco prostat.
 1508. Venetiis, per Bonnetum, in-4o. Eaedem. Undecima apud Rosweydum.
 1509. Lugduni, per Steph. Balann, in-4o. Eaedem.
 1512. Lugduni, per Jacobum Sachon, in-4o. S. Hieronymi in Vitas Patrum celebre opus. Rosw.
 
 
-[0031A] {#pl.21.0031a}
+[31A] {#pl.21.31a}
 Venetiis, apud Nicolaum de Francofurdia, in-4o. Idem opus. Rosw.
 1515. Lugduni, per Jac. Myt, in-4o. S. Hieronymi in Vitas Patrum percelebre opus, oculos mortalibus coelumque aperiens. Scandere celsa volens supremi sidera coeli Me planum lecto quisquis habebit iter, Hic cernet magno coelum subiisse labore Antiquos; levior ad datur astra via.
 Venundantur Lugduni abs Jacobo Huguetan in vico Mercuriali ad angiportum qui in Ararin ducit. In fine: Beatissimi Hieronymi cardinalis presbyteri, sancte Romane ecclesie Catholice doctoris praecipui Libris, qui Vitaspatrum inscribuntur, diligenter examinatis vigilantique studio emendatis atque per puncta et commata distributis nuper finis imponitur. Impressis Lugduni per honestum Jacobum Myt. 1515, die vero XVII, mense Augusti. Pray ind. libr. rar. Bibl. Bud. t. I, p. 507.
 
 
-[0031B] {#pl.21.0031b}
+[31B] {#pl.21.31b}
 1520. Lugduni, per Jacobum Mareschal, in-4o. Idem opus. Rosw.
 1536. Lugduni . . . . S. Hieronymus de Vitis Patrum. Cat. Bibl. Barber.
 1537. Lugduni, per Anton. Vincentium, in-4o. Idem. Rosw.
 1547. Coloniae, per Gasparem Gennepaeum, fo. Prototypon veteris Ecclesiae, continens vitas, gesta, dictaque sanctorum Dei amicorum utriusque sexus, auctore seu rhapsodo sancto Hieronymo partim, partim aliis atque aliis.
 
 
-[0031C] {#pl.21.0031c}
+[31C] {#pl.21.31c}
 Adornavit hanc editionem frater Theodoricus Loher a Stratis Carthusiae aulae Mariae in Bruxia prior ac provincialis visitator, eamque dedicavit principi Othoni S. R. E. card. episcopo Augustano, quem in epistola sua dedicatoria (d. Ratisponae an. 1546) de opera in hunc librum impensa edocet se antiquis iisque fide dignis mss. exemplaribus octo aut decem simul collatis textum recognovisse et restituisse, deinde in ordinem certum, juxta seriem et rationem temporum, quo quisque Patrum huic illuxerit mundo, digessisse. Constat haec editio quinque libris ut prima, sed ordine multum immutato et quibusdam ex secunda editione et aliunde (Ulmensi puta, quam ignoravit Rosweydus) additis. Rufini liber non continuo tractu, sed dilaceratus exhibetur, nempe ex tribus, quibus liber primus constat, partibus, prima de sanctis viris et secunda de sanctis mulieribus permista et conflata est e Rufino. Reliqua vide apud Rosweydum.
 
 
-[0031D] {#pl.21.0031d}
+[31D] {#pl.21.31d}
 1548. Ibidem, apud eumdem typogr., fo. Vitae sanctorum Patrum veteris catholicae atque apostolicae Ecclesiae dicta gestaque insignia et admiranda excellentium aliquot Dei amicorum utriusque sexus complectentes, auctore D. Hieronymo partim, partimque aliis atque aliis, quos versa pagella nosse poteris. Accepta et approbata ab Ecclesia catholica ante annus plus mille quinquaginta.
 Ab eodem editore proficiscitur, qui ovam tamen epistolam dedicatoriam (d. Augustae XII Kal. Febr. 1548) ad Henricum abbatem coenobii ord. D. Bened. in Wiblinghen Constantiensis dioecesis praemisit, in qua a plus mille erroribus ad vetustissima pariter ac diversa exemplaria Vitas Patrum repurgasse se affirmat. Quod utrum de iterata hac opera ejus, an de cura universa intelligendum, novane editio sit, an titulus tantum prioris mutatus, nescire se Rosweydus fatetur. Ordo idem est ac in superiore, et Rufiniani operis eadem plane ratio, omninoque nihil differre Fontaninus scribit.
 
 
-[0032A] {#pl.21.0032a}
+[32A] {#pl.21.32a}
 1596. Compluti, apud Joan. Gratianum, in-4o. Vitae sanctorum Patrum. Rosweydus.
 SAEC. XVII.
 1615. Antuerpiae, ex off. Plant., fo. Vitae Patrum de vita et verbis seniorum, sive Historiae eremiticae libri X auctoribus suis et nitori pristino restituti ac notationibus illustrati opera et studio Heriberti Rosweydi Ultrajectini e soc. Jesu theologi.
 
 
-[0032B] {#pl.21.0032b}
+[32B] {#pl.21.32b}
 Totius hujus operis ratio ad nos haud pertinet. Sufficit indicasse quaenam Rufini partes in eo sint. Vitae scilicet Patrum eremitarum librum secundum hujus collectionis constituunt. Editor autem non veritus est totum etiam tertium librum Verba Seniorum inscriptum et in sectiones 220 divisum, cujus prologus fere mundum quis dubitet meritis stare sanctorum, Rufino deferre. Cujus judicii sui causam tam universam styli similitudinem, quam singulorum in utriusque libri prologo locorum convenientiam praetendit, quae posterior tamen vix admittenda erit, sed diversum potius auctorem Rufini imitatorem prodere videtur. In prolegomenis, ut supra jam indicavimus, fusius de fatis omnium horum scriptorum de Vitis Patrum et Rufini libris disputat. Singulis libris notas haud vulgaris eruditionis plurimumque criticas adjecit.
 
 
-[0032C] {#pl.21.0032c}
+[32C] {#pl.21.32c}
 1617. Lugduni . . . . in-fo. Vitae Patrum; studio Heriberti Rosweydi. Repetitio Antuerpianae.
 1628. Antuerpiae, ex off. Plant., fo. Vitae Patrum; studio Herib. Rosweydi, editio secunda varie aucta et illustrata.
 Rufini liber primus a p. 445-491 extenditur; secundus, qui ibi tertius est, a p. 492-535.
 Versiones. Mature in Graecam linguam traductam esse Historiam eremiticam, haud temere Fontaninus asseruit. Exstat enim etiamnunc in mss. codd. pura puta haec versio, a Palladii Historia Lausiaca plane diversa sub Hieronymi nomine. Talem in Biblioth. Coisliniana se deprehendisse notavit Montefalconius, p. 198, sub titulo Historiae monachorum Aegypti, cujus verum auctorem ille quidem ignorabat, ut ante eum Joan. Meursius, qui in praefatione ad Palladii Historiam Lausiacam, quam graece vulgavit, penes se librum esse inquit de Vitis Patrum Aegypti a nostro haud dubie nequaquam diversum. Quid quod Cotelerius adeo in Monum. graec., t. III, p. 171, praefationem et partem hujus versionis ex codicibus Colbertinis et regiis, quos laudat p. 564, ediderit, ubi in cod. Colbertino 1215 Rufini Historiam Graece scriptam et Hieronymi presb. Dalmatae nomen praeferentem, post Palladii Lausiacam exstare annotavit? Fragmenta etiam hujus versionis ex codd. Venetis et Augustanis Rosweydus accepisse se scribit proleg. 4, § 8, p. 23.
 
 
-[0033A] {#pl.21.0033a}
+[33A] {#pl.21.33a}
 Nec Graece solum versa est, sed in Syriacam et Arabicam linguam etiam transfusa, ut Fontanino Maronita quidam narrabat. Frequentissime denique linguis recentioribus loqui docta, quarum versionum antiquissimae sunt Italicae, plurimae Gallicae, nec Belgicae, Germanicae et Anglicae desunt. Italia I, 1476. Venetiis, apud Anthon. Bartholomaei, fo, in libros VI distincta, quorum primus Hieronymi nomen gerens ex diversis auctoribus, sed maximam partem Rufino, constat. Gallica IV, 1605, Parisiis, apud Guillelm. Chaudiere, in-4o cum figuris, interprete anonymo. Ex tertia Latina expressam vult Rosweydus. Quatuor libros Italica II, 1589. Venetiis, apud Gurros (in typograph. dei Guerra ), in-4o, cum figuris ex nova interpretatione Joan. Marci Verdizotti.--Has duas commemorat Rosweydus; sed longe plures intra paucorum annorum spatium saeculo XV Italia vidit, quarum octo unus Francisci Car. Alter libellus (Bibliograph. Nachrichten Wien, 1779, in-8o) profert, nempe 1o 1475, in Vinetia, impresse da M. Gabriel di Pietro da Trivisio, fo, nitidis characteribus, columnis sectis: 2o 1477, in Vicenza, per Herm. Liechtenstein, fo; 3o 1479, in Vinetia, per M. Nicolao Girandengo, fo; 4o 1483, in Venezia, per Bernardino di Pino da Como, fo; 5o 1490, in Milano, pergli discreti Compagni Leonardo Pachel et Hulderico Scinzenzeller, fo, litteris Gothicis minusculis, absque signaturis; 6o 1493, in Vinegia, per Gioanne, fo; 7o 1499, in Milano, per M. Uld. Scinzenz., fo; 8o 1499, in Venezia, per Cristof. di Pensa, fo. Gallica I, 1486, Lugduni, laudatur in editione Anglica mox adducenda. Gallica II, 1494, Parisiis, ap. Joan. Dupré, fo, cum figuris, interprete anonymo. Ex secunda Latina expressum monet Rosweydus. Gallica III, Parisiis, absque indicio anni et typographi, in-4o cum figuris. Cum praecedente plane convenire ac forte ea priorem esse Rosweydos notat. tantum continet, omisso toto quinto libro et Paschasio. Gallica V, 1606, Parisiis, ap. Guil. de la Nove, in-8o, interprete Jacobo Gaultier. Continet primum et secundum librum Rosweydi collectionis ex ed. secunda Latina. Gallica VI, 1657, Parisiis, apud Petrum Petitum, in-4o, interpr. Arnoldo Andillio tomi n ed. 4. Gallica VII, Fosseo interprete, laudatur a Tillemontio in Vita S. Apollonii, t. X, p. 36. Belgica I, 1490 ( Zwollae ) ap. Petrum van Os, fo. Constat tribus partibus varie dispositis et mixtis. Rufini librum totum continet. Belgica II, 1498, Delphis, apud Henricum Ekert, van Hombrech, fo, priori similis. Belgica III, 1311, Leydae, apud Joan. Seversoen, fo, sequitur priores. Germanica, sine anni et loci indicio, fo cum figuris. Convenit fere cum Belgica editione. Rufini Vitae a folio 85 circiter ad 161 extenduntur. Anglica, 1495, Westmonasterici apud Wynkyn de Worde, fo, interprete Guilelmo Capton, ad editionem Gallicam Lugdunens. 1486 confecta est.
 
 
-[0034A] {#pl.21.0034a}
+[34A] {#pl.21.34a}
 Codices. Ex pluribus harum Vitarum codicibus, qui Rosweydo praesto fuerunt, Rufini librum exhibebant: Ms. Ingolstadiensis collegii Soc. Jesu, fo in membrana Ms. S. Floriani, fo in membrana ante annos 800 scriptus. Ms. Laetiensis minor, olim S. Michaelis in Sarto, scriptus valde vetustus. Ms. Audomarensis ex ecclesia collegiata S. Audomari, vetustus et maxime perfectus. Librum Rufini sub ipsius nomine exhibet. Ms. Affligeniensis ex abbatia S. Petri apud Alostum fo, membrana bonae notae. Ms. Crisbiniensis ex monasterio ord. S. Ben. apud Valentianas, fo in membrana scriptus a vetusta manu. Ms. Aquicinctinus ex coenobio ord. S. Bened. apud Duacum, fo in membrana. Ms. Laetiensis major ex monasterio S. Bened. sub patrocinio S. Lamberti, fo in membrana. Liber secundus hic Posthumiano ascribitur et dicitur ad Phydosum missus. in-4o in membrana. Ms. Bonae Spei ex abbatia ejusdem nominis ord. Praemonstrat. apud Binchium Hannoniae oppidum, in-4o obl. in membrana charactere bono et vetere. Fragmenta tantum ex diversis libris et Rufino continet. Ms. Moretianus, fo in membrana, non valde vetustus quidem, sed plurima continens. Rufini librum Posthumiano ut Laetiensis major ascribit. A filiis D. Moreti acceperat Rosweydus. Ms. S. Jacobi in Insula, ubi est abbatia ordin. S. Bened. Leodii, fo in membrana an. 1312 scriptus.
 
 
-[0034C] {#pl.21.0034c}
+[34C] {#pl.21.34c}
 Ex eadem abbatia habebat libellum chartaceum in-8o, in quo Vita S. Onuphrii erat recenti manu. Ms. S. Sepulcri Major ex monasterio S. Sepulcri, Ms. Camberonensis ex abbatia S. Mariae de Camberone ord. S. Bernardi apud Athum, in membrana, fo recentiore manu. Liber Rufini sub hoc titulo venit: Incipiunt actus SS. Patrum a Posthumiano monacho editi et ad Fidosum missi. Ms. Claromarescanus ex abbatia S. Mariae de Claromaresco juxta Audomarum, ord. S. Bernardi, fo in membrana charactere bono, sed non valde veteri. Liber Rufini nulli auctori inscriptus est. Ms. S. Mariae Bibrach in Germania, fo in membrana, charactere utcunque vetusto. Ms. S. Petri in Munster, fo in membrana, recentiore charactere quaedam tantum ex libro Rufini continet. quod Cameraci est ord. S. Bened., fo chartaceus recentiore manu. Rufini liber Palladio tribuitur et ab Hieronymo Graece versus dicitur. Ms. S. Sepulcri Major, in-4o in membrana, manu recenti. Librum Rufini Hieronymo tribuit. Ms. Carthusianorum Mariae de Gratia prope Bruxellas, fo in membrana scriptus an. 1460. Ms. Ruraemundanus ex collegio soc. Jesu Ruraemundae, fo in membrana, ex ed. prima videtur exscriptus. Ms. Sionius monasterii religiosorum de Sion ord. S. Augustini Cortraci, fo chartaceus scriptus an. 1469, haud dubie ad ed. primam.
 
 
-[0035A] {#pl.21.0035a}
+[35A] {#pl.21.35a}
 III. Basilii Magni Regula seu Instituta monachorum.
 Haec Rufini versio, ut ab ipso olim in Italia vulgata erat, sancti Benedicti aevo vulgo Regula sancti Basilii audiebat, atque tunc temporis et in sequentibus saeculis frequenti lectione per monasteria versabatur. At recentioribus a typographia inventa temporibus non admodum typis frequentata est. Primus eam vulgavit Joannes Franciscus Brixianus, monachus congregationis sanctae Justinae, anno
 
 
-[0035B] {#pl.21.0035b}
+[35B] {#pl.21.35b}
 1500. Venetiis, apud Lucam Antonium Juntam, in-4o, in libro cui titulus: Quatuor primum approbatae religiosis quibusque vivendi formulae. Haec editio postea renovata est anno
 1519. Parisiis, apud Joan. Petit, in-4o, ubi tamen, ut Fontaninus observat, qui in codicibus mss. est Urseius, mendose appellatur Ursarius, fortasse Ursacius dicendus. Monachus Brixianus adnotavit in fine hanc regulam in suo fonte apud Graecos ampliorem et in ordine accuratiorem haberi, eamque se cum aliis ejusdem Basilii diversis tractatibus Rufino interprete propediem Latinis donaturum 23 . Ad manus nostras est editio operum Basilii Magni Latina ex interpretationibus Joan. Argyropuli, Geo. Trapezuntii et Raphaelis Volaterrani, anno
 
 
-[0035C] {#pl.21.0035c}
+[35C] {#pl.21.35c}
 1523. Parisiis, apud Jod. Bad. Ascens., in fol., parata, in qua Regula de institutione monachorum Rufino interprete a folio 156 usque in finem legitur. Fol. 155 extremo praefatio Rufini in opus ipsum, quod capitibus centum constat, legitur. In fine praecedentis opusculi subscriptum: Finis Operum D. Basilii M. per R. Volaterranum traductorum. Sequitur Regula et quaedam alia per Rufinum translata. Quorum similia fere in superioribus habentur opusculis. Id quo sit referendum non video, cum in ipso hoc opusculo totum volumen desinit; nisi forte ex ultima subscriptione divinare aliquid audeas, quae sic sonat: Explicitae sunt Institutiones monachorum sancti Basilii M. Caesariensis episcopi. Sub cujus regula militant omnes monachi Orientales et in Asia ferme et Graecia et olim etiam Carmelitae, ut et nunc, non sane multis mutatis. Epistola ad B. Gregorium Nazianzenum prius inter translata ab R. Volaterrano posita est. --Ita vero et hanc Rufinianae translatione deberi existimaverit oportet editor vel edendorum auctor saltem Jacobus Faber Stapulensis. Caeterum hic quoque Ursarius pro Ursacius exscriptum est. Repetita est, si quid judico, haec editio, anno
 
 
-[0036A] {#pl.21.0036a}
+[36A] {#pl.21.36a}
 1531. Coloniae, apud Eucharium, fo, quam Fontaninus laudat.
 1575. Coloniae, apud Geruinum Calenium, fo. Eadem Regula, accessit Regula sancti Benedicti, Commentario illustratae per Joannem cardinalem a Turrecremata, p. 537.
 Vera ac germana prae caeteris Rufini interpretatio creditur, quae laudatur in Concordia Benedicti Anianensis, cujus codici Regularum seorsum inseritur. Hinc ad membranas Colonienses, olim ex autographo sancti Mariani Trevirensis descriptas, ubi Rufiniana Regula primo loco legebatur, ad amussim expressam evulgavit Lucas Holstenius anno
 
 
-[0036B] {#pl.21.0036b}
+[36B] {#pl.21.36b}
 1661. Romae, ap. Vitalem Mascardum, in-4o, in editione codicis Regularum quas SS. Patres monachis et virginibus sanctimonialibus praescripsere. Collecta olim a sancto Benedicto Anianensi abbate, parte prima.
 Ex membranis Coloniensibus descripserat et ad Lucam Holstenium editionis causa miserat an. 1643 Fabius Chisius Neritinorum tunc episcopus sedis apostolicae apud Ubios Apocrisiarius, postea summus pontifex Alexandri VII nomine. Mox
 Parisiis, ap. Ludovicum Billaine, in-4o. Eadem editio repetita est et nuper admodum anno.
 1759. Augustae Vindelicorum, sumpt. Ignatii Adami et Franc. Ant. Veith, fo, cum eodem codice a Mariano Brockie multis accessionibus aucto, amplificato et in sex tomos diviso. Tomo I, parte prima, p. 67-108, haec Basilii Regula recusa est.
 
 
-[0036C] {#pl.21.0036c}
+[36C] {#pl.21.36c}
 Praeterea de quodam consilio edendae hujus Regulae Rufinianae una cum aliis ejusdem operibus, initio saeculi XVII nescio quibus auctoribus suscepto, sed quod exitum non habuit, Fontaninus in medium profert verba sequentia praefationis in Opera sancti Basilii Gr. Lat. Parisiis apud Mich. Sonnium an. 1617 in-folio impressa: « Exstat etiam asceticorum librorum epitome vel certe regularum fusius expositarum, quam Latinitate donavit Rufinus Aquileiensis, ac librum de Institutis monachorum appellavit, eaque Coloniae una cum caeteris Rufini seorsim edetur, praesertim cum ordinem Regularum non servet quem Basilii Opera prae se ferunt. » Idem observat Frontonem Ducaeum ibidem, tomo II, p. 28, col. 2, in notis ad Regulam fusius disputatam emendationes Latinae versionis Rufini ex duobus mss. codicibus Puteanis inseruisse. Porro aliam Basilii Regulam esse, quam Prosper Stellartius in libro cui titulus, Fundamina et regulae omnium ordinum, edito Duaci per Balthassarem Bellerum, an. 1626, in-4o, p. 138, attulit. Denique hos insuper et obiter quidem codices Fontaninus laudavit: 1o unum pervetustum membranaceum bibliothecae Sanctae Crucis in Hierusalem; 2o alterum vetustissimum bibliothecae Sancti Germani a Pratis, in quo in ducentas interrogationes totidemque responsiones iisdem subjectas Regula divisa sit.
 
 
-[0037A] {#pl.21.0037a}
+[37A] {#pl.21.37a}
 IV. Basilii Magni homiliae septem a Rufino conversae.
 Haec non nisi a Juliano Garnerio in ed. Operum sancti Basilii, Parisiis 1722, tomo II, p. 713, ex codicibus Regio et Colbertino editae sunt. Easdem in codice bibliothecae Vaticanae Urbinate, n. 67, membranaceo deprehendit Fontaninus loco laudato, cap. 8, t. I, p. 299.
 In Benedictina Operum sancti Augustini editione post initium tomi IV exstat sancti Basilii praefatio ad Commentarium in Psalmos olim sancto Augustino attributa, quam editionis illius auctores interpreti Rufino transcribunt, quod item in codice bibliothecae Thuaneae t. II, p. 456, fieri Fontaninus observat. Haec est praefatio homiliae primae sancti Basilii, a Rufino Latine translata; quam pariter Thomasius utrique Psalterio editionis 1 et 2, p. 11 et 43 praeposuit. Fontan.
 
 
-[0037B] {#pl.21.0037b}
+[37B] {#pl.21.37b}
 V. Pamphili Apologia pro Origene a Rufino conversa.
 Ex sex libris quibus haec Apologia constabat, solus primus a Rufino Latine redditus est. Reliquos, quorum quatuor ab Eusebio et Pamphilo conjunctis studiis, sextus ab Eusebio solo compositi erant, non attigit. Fuit haec ex causis una, quas cum aliis non gravioribus ad derogandum vero auctori librum Hieronymus excogitavit, et Fontaninus severa lance expendit, Lib. V, cap. 5, III, p. 254 sqq. Insertus est hic liber una cum Rufini Apologia in variis Origenis et Hieronymi editionibus, veluti Hieronymi Martianaea, tomo V, p. 219-249, Origenis Ruaei, tomo IV inter Opera ad Origenem spectantia primo loco, ad sex codices mss., I. Corbeiensem tum S. Germani a Pratis noni saeculi; 2. Regium, 1641, tertii decimi saeculi; 3. Sorbonicum; 4. S. Rhemigii Rhemensis; 5. S. Vitoni; 6. S. in periculo maris, nec non eos ad quorum fidem libri de Principiis emendati erant, collatus praeviaque docta et ampla Admonitione.
 
 
-[0037C] {#pl.21.0037c}
+[37C] {#pl.21.37c}
 VI. Origenis libri quatuor de Principiis et Homiliae.
 Reperiuntur haec opuscula ex Rufini interpretatione in omnibus Origenis Operum editionibus. Librorum de Principiis prima editio videtur esse ea quae cum variis Origenis operibus studio Constantii Hierothei canonici regularis Sancti Salvatoris facta est Venetiis apud Lazarum Soardum, 1514, in-fol. Hinc in Erasmianas transiit. In novissima Ruaei exstat tomo IV. Quod Homilias attinet, hae pariter in omnibus Operum descriptionibus cum Latinis tum Graece ac Latine editis prostant. Ne quis autem miretur si intellexerit in antiquioribus non Rufino sed Hieronymo earum interpretationem tribui, in omnibus codicibus mss. idem fieri discat; in quibus insuper prologi plerumque omnium librorum invidiae evitandae gratia resecti sunt, ne Origenis errorum metu, quorum suspicione Rufinus premebatur, lectores ab emendo deterrerentur, ut Erasmus libere in censura homiliis in Genesin addita edixit. Unum, si bene memini, commemorat Fontaninus, qui Rufinum interpretem simpliciter ascriptum habuerit, codicem homiliarum in Leviticum bibliothecae S. Antonii Venetiis, sed quae incendio interim absumpta est. In editione Ruaei homiliae in Genesin, Exodum, Leviticum, Numeros, Josue, et Judices, tomo II (1733), p. 52 usque ad 489, in Psalmos, ibid., a p. 654-700. Libri decem in Pauli Ep. ad Romanos tomo IV (1759) pgg. 458-689 leguntur. Praeterea peculiares quasdam occurrunt editiones, quas juxta Fontaninum enumeratas dabimus.
 
 
-[0038A] {#pl.21.0038a}
+[38A] {#pl.21.38a}
 Conjunctim Origenis Homilias in Genesin, Exodum, Leviticum, Numeros, Jesu Nave et librum Judicum, divo Hieronymo interprete, primus omnium edidit Aegidio Viterbiensi divinorum verborum oratori excellenti, ordinis Eremitarum, postea S. R. E. cardinali, nuncupatas, Aldus Manutius, Venetiis, 1503, fo. Editioni operam suam commodavit monachus qui nomen suum in praefatione reticuit, multum se debere professus sodali suo in coenobio Patavino Sanctae Justinae, Hieronymo a Valentis, Hispano. Quanquam autem universi operis interpretem Hieronymum facit, nimirum quod in codicibus mss. unde illud eruit, pro Rufino ab librariis Hieronymum scriptum reperisset, ut ejus nomine volumen acceptius evaderet, prologum tamen, quem in codicibus repererat, tanquam alienum ac Hieronymo haud dignum praetermisit. Haud quidem dubitare se, inquit, tam auctorem quam interpretem absque prooemio opus edidisse, verum scriptorum incuria ad nos minime pervenisse. Recusa est haec editio iterum a Bernardino Benalio, Venetiis, 1512, in-fol.
 
 
-[0038C] {#pl.21.0038c}
+[38C] {#pl.21.38c}
 Homilias in Leviticum in libros sexdecim digestas Rufini nomine ex codice Corbeiensi primum vulgavit Jodocus Clichtoveus, Lutetiae typis Wolfgangi Hopylii, 1514, fo. Perperam Cyrillo tribuuntur in Latinis Patris ejus editionibus, ex quibus duas prae caeteris appellat Fontaninus, Coloniensem per Melch. Novesianum 1546, tomis duobus in-folio, accurante Petro Canisio, factam, in quo tomo I, p. 41, exstant; et Parisiensem apud Mich. Sonnium, an. 1573, fo, ubi p. 66 reperiuntur.
 Homiliarum in Numeros prologus, qui sicut reliquarum etiam praefationes in editionibus typis descriptis et codicibus desideratur, seorsum in quibusdam codicibus reperitur, quorum complures apud Fontaninum lib. V, cap. 7, p. 286 sq., enumeratos videas. Editus autem est ex codice Bigotiano ab Henrico Valesio in notis ad Historiam Eusebii lib. VI, cap. 38, et pluribus collatis Petro Franc. Chiffletio in Paulino illustrato, parte II, cap. 25, qui tamen non Ursacio, sed Donato inscripsit. De quo errore ejusque occasione accurate Fontaninus.
 
 
-[0038D] {#pl.21.0038d}
+[38D] {#pl.21.38d}
 Homiliarum in librum Josue codicem ms. subnotavit Fontaninus ex bibliotheca ms. Antonii Augustini edita Tarracone apud Philippum Mey, 1587, in-4o, cod. 48, hoc lemmate: Origenis Alexandrini, qui et Adamantius, in librum Josue Homiliae XVI. Beato Hieronymo interprete, vel Rufino, ad Chromatium. Liber in membrana annorum 300 et ultra, forma quadrati.
 
 
-[0039A] {#pl.21.0039a}
+[39A] {#pl.21.39a}
 Homilias IX in Judices a Rufino translatas et cum prologo ad Apronianum directas post Merlini primam editionem Latinam Operum Origenis (Paris. 1512) vulgavit Constantius Hierotheus cum aliis Adamantii Operibus in Novum Testamentum, praemissa Apologia Jacobi Merlini pro Origene, Venetiis, apud Lazarum Soardum, 1516, fo. Occurrunt ibi post homilias in Lucam fol. 87, exstantque etiam in codice ms. Vaticano, Urbinate 65, fol. 34, p. 2. Fontan.
 Homilias in Cantica canticorum incerto interpreti ascriptas Joannes Martianaeus conjecit in tomum V Operum Hieronymi, p. 603. In quibusdam codicibus Hieronymo et Ambrosio tribuuntur. Nec Erasmus verum auctorem agnovit; sed Cassiodorus Div. Lect. cap. 5, Rufinum facit interpretem, et firmat codex Petri Pithoei, sic inscriptus: Incipit tractatus Origenis in Cantica canticorum a Rufino translatus in Latinum.
 
 
-[0039B] {#pl.21.0039b}
+[39B] {#pl.21.39b}
 Commentarii in Epist. Pauli ad Romanos. Hos Theophilus Salodianus ordinis Fratrum Observantium, de quo in scriptoribus Minorum silet Lucas Waddingus, in Fesulani monasterii bibliotheca Hieronymi interpretis nomine a se repertos foras emisit Venetiis, apud Simonem de Luere, 1506, fo, nuncupavitque Alexandro Portensi Vicetino, equestris ord. viro. Recudit postea idem opus Bernardinus Benalius, 1512, fo, Operumque Origenianorum collectioni suae deinde inseruit Erasmus. Prologum Rufini ad Heraclium, Hieronymum auctorem arbitratus Joannes Martianaeus inseruit epistolis ab se novo ordine digestis tomo IV, n. 107, p. 808. Codices mss. quosdam obiter notat Fontaninus, p. 297.
 
 
-[0039C] {#pl.21.0039c}
+[39C] {#pl.21.39c}
 VII. Gregorii Nazianzeni opuscula decem a Rufino Latinitate donata.
 Ipse Rufinus in Historia ecclesiastica denas Gregorii oratiunculas a se conversas notavit. Has primus Joannes Adelphus Mulingus luci dedit Argentinae, 1508, hoc titulo: Hi sunt in hoc codice libelli X Gregorii Nazianzeni. --Ad calcem: Explicit liber B. Gregorii Nazianzeni, translatus a quodam Rufino, impressus Argentinae per Joannem Knoblouch, anno MDVIII, in-4o. Editor librum dicat Geargio Bohem, Moguntinae, et Joanni Flamingo, Boppardiensis Ecclesiarum presbyteris, quibus palam facit se Joanni Francisco Pico, Mirandulae comiti, necessitudine junctum, seque scripta Rufini in lucem ferre, ne tandem pereant. Prodierunt deinde cum aliis Nazianzeni operibus ex interpretatione Petri Mosellani et Bilibaldi Pirckheimeri, Lipsiae, 1522, in-8o, Fontan. Aliam editionem a Fabricio etiam praetermissam memorant recentissimae Nazianzeni Operum editionis conditores, monachi Benedictini (Parisiis 1778, t. I) , ita inscriptam: Gregorii Nazianzeni cognomento Theologi orationes XXXVIII, tractatus, sermones, et libros aliquot Latine, Bilibaldo Pirckheimero, Rufino presbytero, et Petro Mosellano interpretibus, ex editione Joannis Straub et Desiderii Erasmi.
 
 
-[0040A] {#pl.21.0040a}
+[40A] {#pl.21.40a}
 Denique de codicibus Rufini Gregorianis mss. singulatim paucis egit Fontaninus, quae repetere haud poeniteat.
 Vaticani codices, n. 4259 et 5259, exhibent opusculum secundum de Natali Domini.
 Urbinas 72 Apologeticum una cum prologo caeterisque opusculis comprehendit, non tamen de Nicaena Fide deque Arianis.
@@ -388,25 +387,25 @@ Palatinus 66 Apologeticum quoque cum prologo. Hic libellus servatur etiam in bib
 Codex Norvicensis, n. 9333, caetera opuscula sub prologo ad Apronianum complectitur.
 
 
-[0040B] {#pl.21.0040b}
+[40B] {#pl.21.40b}
 Codex Baluzianus Rufiniana Nazianzeni Opera complectens (Cat. Bibl. Baluz. t. III, p. 24) in Regiam transit.
 Codicem Regium, n. 313, in quo aliquot Gregorii orationes ex versione Rufini exstent, Labbeus in Bibl. min. suppl. p. 274 laudat.
 VIII. Sixti Sententiae.
 Enchiridium etiam vel Annulus inscribuntur. De auctore Sixtinae hujus Sententiarum collectionis jam ab ipsa Rufini aetate contrariis opinionibus disceptatum fuit, aliis ethnicum aliis Christianum censentibus. Fuerunt qui ad Sextium philosophum Stoicum a Seneca laudatum; alii, qui ad Pythagoraeum nescio quem referrent; alii rursus Sixtum II pontificem Rom. et martyrem auctorem ejus fecerunt. Plurima editorum pars, ut alios innumeros scriptores taceam, in hac quaestione occupata fuit, nec tamen multum, si quid video, profecit. Erat quidem saeculum illud post Christum natum secundum gnomographis hujus generis fertile. Potuit autem liber varie postmodum a gentilibus et Christianis interpolari. Et sane a Rufino admodum interpolatus est et immutatus. Quid obstat igitur quominus Hieronymus, cui alias, ob invidiam qua in Rufinum commovebatur, parum equidem tribuerim, vera dixerit, ethnicum primarium scilicet auctorem statuens? Quid quod Galeus observaverit Rufinianarum sententiarum codices adeo inter se discrepare, ut ferme constet duas Xysti editiones antiquitus prodiisse? Alios enim codices plures, alios pauciores sententias comprehendere; alibi multa repeti, interdum ordinem immutari; alia quoque exemplaria non uno tenore procedere, sed duas partes constituere, quod posterius etiam ab Hieronymo notatum Fontaninus animadvertit. Denique Galeus nullum se codicem nactum affirmat, cui ex accurata praedictorum collatione non aliqua accessio fieri posset. Prima editio fuit Symphoriani Champerii, an. 1507. In sequentibus, quarum hic indicem statuimus, eminent editiones Hillesemii, Galei et Siberi quae est novissima.
 
 
-[0040D] {#pl.21.0040d}
+[40D] {#pl.21.40d}
 1507. Lugduni, apud Jannot de Campis, in-4o. Sixti Annulus cum prologo ad Apronianum cum Symphoriani Champerii libro de Quadruplici Vita. Miratur editor in praefatione ad Philibertum Naturellum, librum eximium a nemine Gallorum ante, quod sciret, impressum.
 
 
-[0041A] {#pl.21.0041a}
+[41A] {#pl.21.41a}
 1514. Wittenbergae, in officina Grunenbergi, in-4o. Idem, cum Pythagorae aureis carminibus.
 1516. Basileae, apud Joan. Frobenium, in-4o, cum aliorum quibusdam scriptis hoc titulo: Aeneae Platonici Christiani de immortalitate animae deque corporum resurrectione Dialogus, qui Theophrasius inscribitur, Ambrosio Camaldulensi interprete.
 Athenagoras Atheniensis de Resurrectione, Marsilio Ficino interprete.
 Xysti Pythagorici Sententiae, Rufino interprete. Rhenanus in epistola ad Paulum Volzium, abbatem Hugonicae curiae in Valle Vogesina, inque altera, qua praefatur in Xystum, ait hujus sententias, ad antiquum exemplar, quod apud Divam Fidem Selestadii exstiterit, ab se recognitas. Utraque editio ut inter se conferantur, optat Fontaninus, p. 304. Discrepat imprimis quoad prologum.
 
 
-[0041B] {#pl.21.0041b}
+[41B] {#pl.21.41b}
 1518. Lovanii, in-4o. Eaedem. Font.
 1520. Basileae, in-4o. Haud dubie repetitio Rhenanianae.
 1522. Coloniae Agripp., in-4o. Eaedem.
@@ -415,92 +414,92 @@ Xysti Pythagorici Sententiae, Rufino interprete. Rhenanus in epistola ad Paulum 
 1574. Coloniae, apud Maternum Cholinum, in-8o. Sententiae Sixti aut Xysti quae verae sapientiae praeceptis refertae sunt et ad coelestem disciplinam animos informant, Ludovici Hillesemii Andernaci docta explanatione illustratae. Sine prologo.--Praeter commentarium legentium commoditati succurrit sententiarum distinctione per numeros in margine indicata. Dicavit Gregorio XIII, summo pontifici.
 
 
-[0041C] {#pl.21.0041c}
+[41C] {#pl.21.41c}
 1575. Parisiis, ap. Mich. Sonnium. Eaedem ex Hillesemii editione, sed notis omissis in Bibl. PP. Bign., t. III, p. 962. Ad eamdem etiam in reliquis Bibl. PP. editionibus 1589, 1609, 1624, 1634, 1644, (1654), tomo VI, Coloniensi 1618, t. III et Bibl. Max. Lugd. 1677, t. III descriptae sunt, in quibus omnibus prologo carent.
 1615. Helmstadii, ap. Jac. Lucium, in-12. Gnomae sive sententiae de moribus, non minus eruditae quam piae, Xysti philosophi, Laurentii Pisani et Thalassii episcopi, nunc primum seorsim editae studio Joannis a Fuchte, sine prologo quoque.
 
 
-[0041D] {#pl.21.0041d}
+[41D] {#pl.21.41d}
 1670. Cantabrigiae, ap. Joan. Hages, in-8o. Sexti Pythagorei sententiae e Graeco in Latinum a Rufino versae, et Xysto Romanae Ecclesiae episcopo falso attributae cum Opusculis mythologicis Thomae Galei, 1671.
 Textum desumpsit Galeus ex Bibl. PP., Rhenanianam haud sibi visam fassus. Hinc etiam prologus deest.
 1725. Lipsiae, in offic. Weidmanniana, in 4-o. S. Sixti II philosophi pontificis Rom. et martyris Enchiridion ut Christianum saec. III monumentum juxta codicem beati Rhenani edit, observationibus illustrat, adversus sancti Hieronymi, Gelasii, I. M. Brasichellensis, etc., censuras vindicat, concilioque Romano sub auspiciis Benedicti XIII. P. R. A. R. S. MDCCXXV convocato, ad restituendam libri famam off. offert Urbanus Godofredus Siberus prof. Lips.
 
 
-[0042A] {#pl.21.0042a}
+[42A] {#pl.21.42a}
 Quod si editor famam libri reparari posse putabat, demonstrando auctorem nisi primarium, potioris tamen partis fuisse Christianum, nihil reliquisse censebitur, quod ad hanc illi gloriam vindicandam spectare possit. Tam docte enim quam sagaciter fontes plerarumque sententiarum in sacris aut antiquissimorum Christianorum scriptis indagavit, et ex iis potius quam ex veterum Graecorum doctrina derivandas esse probavit. Sin in eo contineri libri existimationem censuit, ut a Sixto II pontifice profectus putaretur, nimium probasse magis quam verum videbitur. Caeterum ordo et descriptio commodissima est et omnino ad gratiam lectorum promerendam aptissima.
 
 
-[0042B] {#pl.21.0042b}
+[42B] {#pl.21.42b}
 IX. Evagrii opuscula.
 Constat ex Hieronymi (ad Ctesiphontem) testimonio, Rufinum aliquot Evagrii opuscula Latine interpretatum esse, et disertis verbis sententiarum illius versionem ei tribuit Gennadius cap. 17. Sed cum non unus Evagrii liber hac inscriptione olim exstaret, per se quidem haud facile dirimi posset qualis ille liber fuerit, nisi alter ejusdem Gennadii locus quodammodo subvenire huic dubitationi videretur. Is enim cap. 11 Evagrii scripta recensens quinquaginta Sententiarum librum commemorat, quem ego, inquit, Latinum primus feci. Nam superiorem olim translatum, quia vitiatum et per tempus confusum vidi, partim reinterpretando, partim emendando auctoris veritati restitui. Liber superior seu praecedens est liber centum Sententiarum. Hujus ergo versionis olim factae et a Gennadio emendatae auctorem alium ac Rufinum neminem fuisse, Fontaninus contendit, lib. V, cap. 9, § 4. Quam recte, judicent alii. Nobis quidem hae Fontanini suspiciones non tantae videntur, ut absque dubio inter Rufiniana hunc Evagrii librum, nedum alterum et tertium cum eo referendum censeamus. Nam quod ait, Gennadium cap. 11 quaedam Evagrii opuscula a se, quaedam ab alio, quem Rufinum esse vult, translata esse, scribere et in posteriorem classem tres illos libellos rejecisse, falsum est. Nec Hieronymus, hos libros, sed hujus, Evagrii libros aliquot a Rufino conversos ab Occidentalibus lectitari, scribit. Interea dictos tres Evagrii libros, qui jamdudum periisse credebantur, in appendice codicis Regularum sancti Benedicti abbatis Anianensis, quem Holstenius publici juris fecit ex membranis Floriacensibus Reginae Suecorum, nunc Vaticanis vulgatos esse, Fontaninus ostendit. Monet autem priores duo absque distinctione sententiarum ob similitudinem in unum coaluisse utrique una, quam subjicimus epigraphe imposita, hoc pacto tamen dividenda: 1o Evagrii monachi Sententiae. 2o Ad eos qui in coenobiis et xenodochiis habitant. Quorum primus centum Sententiis constans absolvitur pag. 35 ed. Paris., verbis: Suavis est mel, et dulcis favus. Scientia autem Dei dulcior ambobus. Alter inchoatur verbis: Audi, o monache, sermones Patris tui. Atque his succedit tertium opusculum, Sententiae ad virgines. Jam vero addit summopere optandum esse ut singuli seorsim dispositi, et sententiis per numeros ad oram distinctis cum caeteris Rufini Operibus, tam alienis quam propriis in unum corpus redactis officinas typographicas subeant.
 
 
-[0043A] {#pl.21.0043a}
+[43A] {#pl.21.43a}
 X. Recognitiones Clementis.
 Variis hic liber in diversis codicibus mss. gaudet inscriptionibus, unde etiam in impressis diversa interdum nomina. Audit igitur mox Recognitiones vel Recognitio Clementis, mox Clementis Romani Itinerarium ad Jacobum fratrem Domini; vel Itinerarium S. Clementis de factis et dictis B. Petri apostoli; item Acta Petri apostoli, Circuitus, Periodus Petri, Clementis Itinerarium; Historia, Chronica Gesta, simpliciter denique, Liber vel Libri Clementis; aliquoties etiam inscribitur: De vera disputatione Petri apostoli contra falsitatem Simonis Magi, vel De disputatione Petri cum Simone Mago.
 
 
-[0043B] {#pl.21.0043b}
+[43B] {#pl.21.43b}
 Primus, qui typis describendum daret exstitit Jacobus Faber Stapulensis, anno
 1504. Parisiis, ex officina Bellovisiana, impensis Joan. Parvi, in-fol. min., in libro cui titulus: Paradisus Heraclidis, Epistola Clementis, Recognitiones Petri apostoli, Complementum epistolae Clementis, Epistola Anacleti. Duobus et viginti annis post secuta est Sichardi editio
 
 
-[0043C] {#pl.21.0043c}
+[43C] {#pl.21.43c}
 1526. Basileae, per Joan. Bebelium, fo. Divi Clementis Recognitionum libri decem ad Jacobum fratrem Domini, Rufino Torano Aquileiense interprete, cui accessit non poenitenda epistolarum pars vetustissimorum episcoporum hactenus non visa, eorum qui abhinc annis 1200 Romanae Ecclesiae praefuerunt.
 Cum Fabri editionem Sichardus ignorasset, tanquam opus novum et ab ipso demum erutum ex codicibus duobus, Basileensi et Schonaugiensi, edidit et Bernardo Clesio Tridentino episcopo, et postea cardinali, nuncupavit. Duo in illo reprehendit Fontaninus: primum, quod Recognitiones ab Eusebio suppilatas tradiderit; alterum a Vossio et Barthio quoque reprehensum, quod Gelasii et septuaginta episcoporum de Clemente judicium reprehendere non sit veritus. Nempe Decreti Gelasiani vulgatam lectionem eum fefellisse, huncque offensionis lapidem genuinum et vetustissimum Gelasium a se editum sustulisse. Ab hac deinde reliquas editiones fluxisse observat, veluti
 
 
-[0043D] {#pl.21.0043d}
+[43D] {#pl.21.43d}
 1547. Colonias, ex off. Melch. Novesiani, in-8o, eodem titulo, et
 1568. Parisiis, ap. Audoenum Parvum, alias ap. Mich. Sonnium et Sebast. Nivellium, in-8o, quae eadem est, sed mutato titulo. Neminem autem in Rufinianis Clementis Recognitionibus majorem operam posuisse Fontaninus censet, quam Lambertum Gruterum Maximiliani II, imperatoris a sacris concionibus, qui universa quae sub nomine Clementis Romani circumferuntur, uno volumine complexus praefationibus, argumentis, notis et monitis instructa vulgavit. Prodiit opus
 
 
-[0044A] {#pl.21.0044a}
+[44A] {#pl.21.44a}
 1569. Coloniae Agrippinae, apud Joan. Birckmannum, in-fo, hoc titulo: Clementina, hoc est, B. Clementis Romani Opera, quae quidem in hunc usque diem a variis auctoribus collecta, conversa emendataque latine exstant, omnia, cum nova praefatione de veris falsisque B. Clementis scriptis, postremaque eorumdem fideli emendatione ac diligenti argumentorum difficiliumque locorum explanatione D. Lamberti Gruteri Veriradii ad D. Danielem archiep. Mog., etc. Hanc editionem nonnullis resectis deinde expresserunt editores Bibliothecae PP. Lugd. (ap. Anissonios, 1677) , tomo II, p. 376.
 
 
-[0044B] {#pl.21.0044b}
+[44B] {#pl.21.44b}
 Omnium denique hactenus laudatorum editorum industriam et diligentiam vicit Joan. Bapt. Cotelerius in celebratissima collectione Patrum apostolicorum, quae primum
 1672. Parisiis, ap. Joan. te Petit, fo, deinde auctior aliquanto et commodiori habitu, 1698, Amstelodami, sub nomine Antuerpiae, Huguetanorum sumptibus; tertia denique vice, 1724, Amstelodami, ap. Joan. Wetsten. prodiit. Amstelodamenses editiones curavit Joan. Clericus, qui Cotelerii epistolam nuncupatoriam et praefationem in qua ratio operum explicatur, consulto omisit. Titulus a Cotelerio scriptus est hoc modo:
 Recognitionum S. Clementis ad Jacobum fratrem Domini libri decem a Rufino Torano, Aquileiense presbytero e Graeco in Latinum versi, cum ejusdem interpretis praefatione ad Gaudentium episcopum.
 
 
-[0044C] {#pl.21.0044c}
+[44C] {#pl.21.44c}
 Cotelerius totum opus ad sex egregios codices accuratissime exegit, variantes lectiones attexuit, notisque brevibus, sed bonae frugis, Clementem ubi opus fuit, passim illustravit, libris in capita post Fabrum, quanquam diversa ratione, distinctis.
 Codices mss. quibus usus est in praefatione hujus editionis enumerantur:
 1. Sorbonicus; 2. Thuanus; 3. Regius; 4. Petri Candelerii; 5. Carmelitarum Excalceatorum.
 Colbertinum alium Nurrius in diss. de his libris p. 224 adducit. Palatinum quoque pervetustum servant Plutei Vaticani. Fontaninus, p. 339.
 
 
-[0044D] {#pl.21.0044d}
+[44D] {#pl.21.44d}
 Duo insuper adjicienda sunt, de quibus itidem Fontaninus loco suo disertius. Primo, ne quis sibi imponi sinat volumine hoc titulo impresso: Clementis Romani episcopi de rebus gestis, peregrinationibus atque concionibus S. Petri, Epitome ad Jacobum Hierosolymitanum episcopum. Parisiis, apud Hadrianum Turnebum, 1555, in-4o.
 Neque enim Recognitiones continet, sed puram Epitomen non ex solis tamen Recognitionibus a Rufino editis, sed etiam ex Homiliis et Epistola Clementis ad Jacobum, nec non martyrio ejusdem et narratione Ephraemi episcopi Chersonesi conflatam, ut dudum Cotelerius ostendit, qui ad septem mss. codices Regios istud opus collatum vulgavit, p. 749, post Recognitiones et Homilias.
 
 
-[0045A] {#pl.21.0045a}
+[45A] {#pl.21.45a}
 Alterum de quo dicturi sumus, concernit Epistolam quae Clementina ad Jacobum fratrem Domini dicitur, recognitionum libris subjectam, Rufino pariter interprete. De authentia ejus et interprete inter ipsos catholicae Ecclesiae doctos primi ordinis lis pendet. Attamen Fontaninus pro utroque fidem facere nititur. Simul ab eo notatae sunt collectiones aliquot epistolarum pontificum Rom. et conciliorum, in quibus illa locum occupavit. Hujusmodi sunt Epistolae summorum pontif. quae an. 1591, Romae in aedibus Populi Romani, tribus tomis distinctae prodierunt, in quorum primo ante omnes alias haec exstat, cum appendice spuria p. 7, cujus ad oram epigraphe: Compendiolum fidei Christianae.
 
 
-[0045B] {#pl.21.0045b}
+[45B] {#pl.21.45b}
 Porro Labbei Concilia, ubi tomo I, p. 89, inseritur, deque additamento haec leguntur: Hic desinit Epistola in quibusdam codicibus. Caetera sunt vice appendicis addita circa annum 800, ut videtur.
 Concilia Petri Crabbe, ed. Coloniae, apud Petr. Quentel. 1538, t. I, p. 14, ubi assumento conjuncta est.
 Theodorus Bibliander, libro inscripto Christiana atque catholica doctrina, Basileae ap. Jacob Parcum, 1550, in-8o, p. 221, eamdem, Rufino interprete, sed ablata appendice inseruit. Sine nomine interpretis et appendice dudum inserta fuerat alteri libro inscripto: Epistolae aliquot illustres, graves et eruditae, extra Bibliorum canonem licet, apostolicae tamen et piae. Augustae Vindelicorum, per Alexandrum Weyssenhorn, 1529, in-8o. Primam inter epistolas pseudo-Isidori statuit Blondellus.
 
 
-[0045C] {#pl.21.0045c}
+[45C] {#pl.21.45c}
 Ab editoribus Recognitionum appendix ista mox conjuncta est Epistolae, mox disjuncta ab ea. Posterius fecit Faber. Sichardus in prima sua editione an. 1526, quartae ex Epistolis Clementis appendicem ita inscriptam subjecerat: Compendium Fidei. In altera ipsi Epistolae conjunxit. Eum secutus est Gruterus. Cotelerius, cum post Recognitiones eamdem Epistolam Graece et Latine, sine ullo additamento edidisset, postea Rufini interpretationem ad veteres editiones et codices mss. collatam et in capita 20 distinctam exhibuit.
 
 
-[0046A] {#pl.21.0046a}
+[46A] {#pl.21.46a}
 Versiones. Germanica: Recognitiones oder Historie von den Reisen und Reden des Apostels Petri in zehn Büchern: Nunmehr ins Teutsche übersetzt, mit einem Vorbericht Gottfried Arnolds. Berlin, bey l. M. Rüdiger, 1702, in-8o.
 
 
-[0046B] {#pl.21.0046b}
+[46B] {#pl.21.46b}
 Composita est ex editione Gruteri, quod dolet Arnoldus, et opere pene absoluto demum a se animadversum dicit.
 Anglica: The Recognitions of Clement: or the Travels of Peter, in ten Books. Done in to English by William Whiston. With a praeface, or Preliminary Discourse: as also two Appendixes-- in his Primitive Christianity reviv' d. Vol. V. Lond. 1712, in-8o.
 XI. Anatolii Alexandrini, Laodicensis episc. Canon paschalis.
 Cujus versione Latina Rufinum Eusebianam Historiam interpolasse censent 24 , edidit primus e veteri codice ms. Aegidius Bucherius in Commentario de Doctrina temporum, p. 439. Cf. Fontanin. lib. V, cap. 15, § 1.
 
 
-[21] {#pl.21.21}
+[21] {#pl.21.21.2}
 Nonnulla in hac Notitia emendare vel etiam resecare necesse habuimus, quae Schoenemannus ex suo in catholicam fidem odio expressisse videtur. [EDIT.] Just. Fontaninus, archiep. Ancyranus, Historia litteraria Aquileiensi, quae quinque libris constat, et post mortem auctoris Romae 1742-4, publici juris facta est, optime et copiosissime de Rufini rebus gestis, scriptis eorumque codicibus Mss. et editis disseruit. Non pauca tamen diligentius excussit et explorata retulit Joan. Franc. Bernard. Maria de Rubeis accuratioris doctrinae laude insignis in libro inscripto: Dissertationes duae, quarum prima de Turranio seu Tyrannio Rufino monacho et presb., altera de vetustis liturgicis aliisque sacris ritibus; Venetiis, 1754.4. Utrumque invicem non sine molestia contulimus, quaeque Rubeus certius vel verisimilius explicasset, aut adoptavimus statim, aut adnotare non negleximus. Ita Rubeus, cap. 2, p. 8 sqq., verba Rufini invect. 1, n. 4, apte et ritibus Ecclesiarum convenienter interpretatus est additque, incertum esse, qua de causa Valerianus episcopus abfuerit, sed non dubitandum quin post baptismum Rufinus ad illum adductus fuerit, sacro chrismate ungendus. Secus Fontaninus, baptizatum a Valeriano ep., susceptoribus baptismi Chromatio, Jovino et Eusebio, scribit. Ep. 1, al. 41; 2, al. 5. Ruf. Apol. l. II, cap. 3, ubi horrendam istam orthodoxorum stragem cruentis coloribus describit, et se quoque oppressorum in passionibus socium fuisse dicit. Anno 373 cadenti vel appetenti aut currenti etiam an. 374 de Rubeis cap. 7, assignat. Pendent nimirum haec ex diversa anni emortualis Athanasii notatione. Nimirum Fontaninus dicto loco et peculiari etiam dissertatione Historiae Aquileiensi litt. subnexa mortem Athanasii an. 372, 11 Maii affigit, Baronii sententiam tuitus, Rubeus contra laudatae dissert. cap. 4, 5 et 6, nova discussione facta, anno 373 ascribendam docet. Octennium, interposito aliquo intervallo, in Aegypto eum degisse, Rubeus ex Codice Guarneriano contendit, ejusque rationes ita subducit, ut prima vice Alexandriam an. 375 repetiisse ibique usque ad an. 380, vel insequentem inceptum aut adultum mansisse statuat. Hinc negotii vel Melaniae visendae causa in Palaestinam profectum ponit, atque inde altera vice in Aegyptum rediisse ac tandem aliis insumptis annis ante annum 385 remeasse Hierosolymam. De Rubeis, cap. 9, n. 6, p. 65. Permultorum ea sententia est non solum, sed cum Melania in Italiam hoc anno Rufinum rediisse: ita Fontaninus, Baronio et Pagio consentiens. At plurium auctoritate, inter quos Lebrunus etiam in Vita Paulini, reditum Melaniae an. 402 illigant, quam plane sententiam argumentis novis astruit de Rubeis, c. 40, p. 70. Cap. 12, p. 84. Ex calculo Rubei paulo ante Siricii obitum, qui secundum Baronii sententiam an. 398, Febr. 22, secundum Pagium die 26 Novemb. accidit, Romam pervenit, ac integrum pene annum ibi commoratus, Aquileiam mense Augusto vel Septembri adiit. Haec epistola nunc quidem intercidit. Non per biduum exaratam esse potuisse Hieronymus objecit. Hodie etiam tomo altero caret editio Vallarsiana. [EDIT.] Hist. litt. Aquil., p. 404. Bibl. M. et Inf. Lat. t. VI, p. 132 sq. In Opusculis P. Calogiera, tom. XV, § 15. His. Aqui., litt. lib. V, cap. 11, p. 356 sqq. Lib. V, cap. 11, n. 9. In praefatione ad Paradisum Heraclidis. Proleg. 4, § 10, p. 25. Cap. 12, p. 360 sqq. De Vir. ill., cap. 41. Fontan. lib. V, cap. 1, p. 207. Commemorat eum Eusebius Hist. lib. VII, c. 26.

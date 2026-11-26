@@ -1,25 +1,24 @@
 ---
-id: pl.051.6734
-sigla: pl.51.chronicle
+id: pl.051.6734.la
+work: pl.051.6734
 title: "Chronicle"
-work: "Chronicle"
 creator: "Marcellinus comes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0948A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–948A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6734.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Chronicle
 
 **Author**: Marcellinus comes  
 **Series**: PL 51  
-**Columns**: 51–0948A  
-
+**Columns**: 51–948A  
 [51] {#pl.51.51}
 Chronicon
 MARCELLINI COMITIS V. C. CHRONICON.
@@ -31,44 +30,44 @@ Post mirandum opus quod a mundi fabrica usque in Constantinum principem Eusebius
 ### INCIPIT CHRONICON.
 
 
-[0918B] {#pl.51.0918b}
+[918B] {#pl.51.918b}
 INCIPIT CHRONICON.
 
 ### (A. C. 379.) Indictione VII, Ausonio et Olybrio coss.
 
 
-[0917] {#pl.51.0917}
+[917] {#pl.51.917}
 (A. C. 379.) Indictione VII, Ausonio et Olybrio coss.
 
 
-[0917B] {#pl.51.0917b}
+[917B] {#pl.51.917b}
 Theodosius Hispanus Italicae divi Trajani civitatis, a Gratiano Augusto apud Sirmium XXXIX post Valentis interitum imperator creatus est, XIV kalendas Februarias, Orientalem dumtaxat rempublicam recturus, vir admodum religiosus et catholicae Ecclesiae propagator, omnibusque Orientalibus principibus praeponendus, nisi quod Marcianum, tertium post se principem, imitatorem habuerit. Alanos, Hunos, Gothos, gentes Scythicas magnis multisque praeliis vicit.
 
 ### (A. C. 380.) Ind. VIII, Gratiano Aug. V et Theodosio Aug. coss.
 
 
-[0917C] {#pl.51.0917c}
+[917C] {#pl.51.917c}
 (A. C. 380.) Ind. VIII, Gratiano Aug. V et Theodosio Aug. coss.
 Gregorius Nazianzenus facundissimus Christi sacerdos, et Hieronymi nostri praeceptor, ecclesia nostra apud Byzantium capta ab Arianis, plebem catholicam in beatae Anastasiae oratorio catholica quotidie allocutione continuit. Saepe namque pravorum conviciis insectatus est: sed gratia Christi praeditus, usque ad id tempus quo eadem ecclesia sui praesentia nostris est reddita, perfidis obstitit Arianis. Nam his coss. Theodosius Magnus postquam de Scythicis gentibus triumphavit, expulsis continuo ab orthodoxorum ecclesia Arianis, qui eam per XL ferme annos sub Arianis imperatoribus tenuerant, nostris catholicis orthodoxus restituit imperator mense Decembri.
 
 ### (A. C. 381.) Ind. IX, Eucherio et Evagrio Forte Syagrio coss.
 
 
-[0918B] {#pl.51.0918b}
+[918B] {#pl.51.918b.2}
 (A. C. 381.) Ind. IX, Eucherio et Evagrio [Forte Syagrio] coss.
 Sanctis CL Patribus urbe Augusta congregatis adversus Macedonium in Spiritum sanctum naufragantem, ab iisdem episcopis sancta synodus confirmata est: Damaso videlicet sedem beati Petri tenente, Constantinopoli vero per Timotheum Alexandrinum, perque Meletium Antiochenum et Cyrillum Hierosolymitanum episcopos, Nectario ex pagano protinus baptizato, et in praefata synodo pontifice ordinato. Athanaricus rex Gothorum cum quo Theodosius imp. foedus pepigerat, Constantinopolim mense Januario venit, eodemque mense morbo periit.
 
 ### (A. C. 382.) Ind. X, Antonio et Syagrio coss.
 
 
-[0918C] {#pl.51.0918c}
+[918C] {#pl.51.918c}
 (A. C. 382.) Ind. X, Antonio et Syagrio coss.
 Divi Valentiniani magni cadaver [ Al. cadavere] Theodosius princeps ab Italia reportatum [ Al. reportato], apud Comitatum regio in sepulcro recondidit. Eodem anno universa gens Gothorum, Athanarico rege suo defuncto, Romano sese imperio dedit menso Octobrio. Damasus Romanae Ecclesiae, exceptis Liberio et Felice, XXXV episcopus, anno pontificatus sui XVIII, in Domino requievit.
 
 ### (A. C. 383.) Ind. XI, Merobaude II et Saturnino coss.
 
 
-[0919A] {#pl.51.0919a}
+[919A] {#pl.51.919a}
 (A. C. 383.) Ind. XI, Merobaude II et Saturnino coss.
 Romanae Ecclesiae Siricius XXXVI antistes factus, vixit annos XV. Archadius patri suo Theodosio Aug. consors imperii septimo ab Urbe milliario coronatus est. Gratianus imp. Maximi tyranni dolo apud Lugdunum occisus est VIII kal. Septembris.
 
@@ -83,7 +82,7 @@ Theodosius imp. aliquantas Eoas [ Al. saevas] nationes per legatos suos suo utpo
 ### (A. C. 386.) Ind. XIV, Honorio Caesare et Evodio coss.
 
 
-[0919B] {#pl.51.0919b}
+[919B] {#pl.51.919b}
 (A. C. 386.) Ind. XIV, Honorio Caesare et Evodio coss.
 Invasam princeps Theodosius ab hostibus Thraciam vindicavit, victorque cum Archadio filio suo Urbem ingressus est. Galla Theodosii regis altera uxor his consulibus Constantinopolim venit.
 
@@ -98,7 +97,7 @@ Valentinianus Gratiani frater et Theodosius imp. Maximum tyrannum et Victorem fi
 ### (A. C. 389.) Ind. II, Timasio et Promoto coss.
 
 
-[0919C] {#pl.51.0919c}
+[919C] {#pl.51.919c}
 (A. C. 389.) Ind. II, Timasio et Promoto coss.
 Theodosius imp. cum Honorio filio suo Romam mense Junio introivit, congiarium Romano populo tribuit, Urbeque egressus est kal. Septembris. Per idem tempus grando crepitans per biduum continuum pro pluvia cecidit, pecorum arborumque pernicies. Stella a septentrione gallicinio surgens, et in modum Luciferi ardens potius quam splendens apparuit, vicesimo tertio die [ Al. vicesimo die] esse desiit. Templum Serapidis apud Alexandriam Theodosii Imp. edicto solutum est.
 
@@ -106,7 +105,7 @@ Theodosius imp. cum Honorio filio suo Romam mense Junio introivit, congiarium Ro
 (A. C. 390.) Ind. III, Valentiniano Aug. IV et Neoterio coss.
 
 
-[0919D] {#pl.51.0919d}
+[919D] {#pl.51.919d}
 Signum in coelo quasi columna pendens ardensque per dies XXX apparuit. Galla Theodosii uxor ab Archadio privigno suo ejecta est. Obeliscus in circo positus est: columna haud longe ab ecclesia constituta est, quae argenteam Theodosii Magni statuam ferens hactenus contemplatur.
 
 ### (A. C. 391.) Ind. IV, Tatiano et Symmacho coss.
@@ -117,13 +116,13 @@ Theodosius imp. Italia decedens Constantinopolim remeavit. Valentinianus imp. ap
 (A. C. 392.) Ind. V, Archadio II et Rufino coss.
 
 
-[0920A] {#pl.51.0920a}
+[920A] {#pl.51.920a}
 Arbogastes Valentiniano imp. exstincto, et Eugenio Caesare facto, innumeras invictasque copias undique in Gallias contraxit, Occidentale sibi imperium utpote vindicaturus, vir barbarus, animo, consilio, manu, audacia, potentiaque nimius. Contraxit autem undique innumeras copias, vel Romanorum praesidiis, vel Barbarorum auxiliis, alibi potestate, alibi cognatione subnixus. Usque hunc XIX Theodosii imperii annum, beatus Hieronymus post ascensionem D. N. Jesu Christi, a Petro apostolo incipiens, et in semetipsum desinens, CXXXV virorum illustrium ecclesiastica volumina descripsit, apud Bethleem oppidum degens; ubi et monasterium sibi condidit, et alia multa ecclesiastica litteris quoque Hebraicis edoctus scripsit, finemque vitae suae admodum senex fecit, ibique sepultus est; catholicis quidem inexpugnabilis ecclesiae turris, haereticis autem omnibus infatigabilis hostis, tam proposito vitae suae, quam librorum a se editorum assertionibus depugnans.
 
 ### (A. C. 393.) Ind. VI, Theodosio III et Abundantio coss.
 
 
-[0920B] {#pl.51.0920b}
+[920B] {#pl.51.920b}
 (A. C. 393.) Ind. VI, Theodosio III et Abundantio coss.
 Honorium pater suus Theodosius in eodem loco quo fratrem ejus Archadium, Caesarem fecit, id est septimo ab urbe regia milliario. Tunc quippe hora diei tertia tenebrae factae sunt.
 
@@ -134,14 +133,14 @@ Theodosius Augustus assumpto Honorio Caesare, eodemque filio, contra Arbogastem 
 ### (A. C. 395.) Ind. VIII, Olybrio et Probino coss.
 
 
-[0920C] {#pl.51.0920c}
+[920C] {#pl.51.920c}
 (A. C. 395.) Ind. VIII, Olybrio et Probino coss.
 Theodosius Magnus apud Mediolanum vita decessit. Imperavit annos XVII. Corpus ejus eodem anno Constantinopolim allatum, atque sepultum. Archadius et Honorius germani, utrumque imperium divisis tantum sedibus tenere coeperunt. Rufinus patricius Archadio principi insidias tendens, Alaricum Gothorum regem, missis ei clam pecuniis, infestum reipublicae fecit, et in Graeciam misit. Porro detecto dolo suo Rufinus ab Italicis militibus, olim [ Al. deest olim] cum Gaina comite Archadio missis, ante portas urbis merito trucidatus est. Caput ejus manusque dextra per totam Constantinopolim demonstrata.
 
 ### (A. C. 396.) Ind. IX, Arcadio IV et Honorio III coss.
 
 
-[0920D] {#pl.51.0920d}
+[920D] {#pl.51.920d}
 (A. C. 396.) Ind. IX, Arcadio IV et Honorio III coss.
 Rufini uxor et filia exsulant. Eutropius sacri palatii cubicularius omnes opes abripuit, avaritiamque transgressus est. Terraemotus per dies plurimos fuit, coelumque ardere visum est.
 
@@ -156,11 +155,11 @@ Romanae Ecclesiae Anastasius XXXVII episcopus ordinatus vixit annos quatuor. Amb
 ### (A. C. 399.) Ind. XII, Theodoro et Eutropio eunucho coss.
 
 
-[0921B] {#pl.51.0921b}
+[921B] {#pl.51.921b}
 (A. C. 399.) Ind. XII, Theodoro et Eutropio eunucho coss.
 
 
-[0921C] {#pl.51.0921c}
+[921C] {#pl.51.921c}
 Hic Eutropius omnium spadonum primus atque ultimus consul fuit, de quo Claudianus poeta: Omnia cesserunt Eunucho consule monstra. Pulcheria Arcadio altera filia nata est. Gaina comes apud Constantinopolim ad praeparandum civile bellum barbaros suos occulte admonet; ipse valetudinem simulans urbe digreditur: coepto adversus Byzantios praelio plurimi hostium cadunt, caeteri fugientes ecclesiae nostrae succedunt, ibique retecto [ Al. detecto] ecclesiae culmine jactisque desuper lapidibus obruuntur.
 
 ### (A. C. 400.) Ind. XIII, Stilicone et Aureliano coss.
@@ -170,7 +169,7 @@ Bellum navale contra Gainam tyrannum inter Chersonesum et Hellespontum gestum es
 ### (A. C. 401.) Ind. XIV, Vincentio et Fravita Chiffl. Fravito coss.
 
 
-[0921D] {#pl.51.0921d}
+[921D] {#pl.51.921d}
 (A. C. 401.) Ind. XIV, Vincentio et Fravita [Chiffl. Fravito] coss.
 Caput Gainae hastili praefixum Constantinopolim allatum est. Maris Pontici superficies ita gelu frenata est, ut per triginta dies soluta tandem glacies instar montium per Propontidem superne portata decurreret. Theodosius junior patre Archadio natus est III [ Al. IV] idus Apriles.
 
@@ -178,7 +177,7 @@ Caput Gainae hastili praefixum Constantinopolim allatum est. Maris Pontici super
 (A. C. 402.) Ind. XV, Archadio V et Honorio V coss.
 
 
-[0922A] {#pl.51.0922a}
+[922A] {#pl.51.922a}
 Romanae Ecclesiae Innocentius XXXVIII creatus antistes, vixit annos XV. Theodosius junior in loco quo pater patruusque suus, Caesar creatus est. Constantinopoli ingens terraemotus fuit.
 
 ### (A. C. 403.) Ind. I, Theodosio juniore et Rumorido coss.
@@ -188,7 +187,7 @@ Marina patre Archadio nata III idus Febr. Eudoxiae Archadii uxoris super porphyr
 ### (A. C. 404.) Ind. II, Honorio VI et Aristaeneto coss.
 
 
-[0922B] {#pl.51.0922b}
+[922B] {#pl.51.922b}
 (A. C. 404.) Ind. II, Honorio VI et Aristaeneto coss.
 Ecclesiam Constantinopolitanam flamma ignis quae de beati Joannis throno quondam episcopi nata fuit, subito conflagravit, vicinamque ecclesiae urbis faciem serpens nihilominus exussit. Eudoxia uxor Archadii diem obiit.
 
@@ -199,7 +198,7 @@ Isauri per montem Tauri discursantes ingens dispendium reipublicae importarunt, 
 ### (A. C. 406.) Ind. IV, Archadio VI et Probo coss.
 
 
-[0922C] {#pl.51.0922c}
+[922C] {#pl.51.922c}
 (A. C. 406.) Ind. IV, Archadio VI et Probo coss.
 Theodosius junior quinquennalia dedit. Radagaisus paganus et Scytha cum ducentis millibus suorum totam Italiam inundavit. Huldin et Sarus [ Chiffl. Saurus] Hunnorum Gothorumque reges Radagaisum continuo devicerunt, ipsius capite amputato, captivos ejus singulis aureis distrahentes.
 
@@ -210,7 +209,7 @@ Cisterna maxima juxta porphyreticam Constantini imperatoris columnam in foro eju
 ### (A. C. 408.) Ind. VI, Basso et Philippo coss.
 
 
-[0922D] {#pl.51.0922d}
+[922D] {#pl.51.922d}
 (A. C. 408.) Ind. VI, Basso et Philippo coss.
 Stilicho comes, cujus duae filiae Maria et Thermantia singulae uxores Honorii principis fuere, utraque tamen virgo defuncta, spreto Honorio, regnumque ejus inhians, Alanorum, Suevorum, Wandalorumque gentes donis pecuniisque illectas contra regnum Honorii excitavit, Eucherium filium suum paganum et adversum Christianos insidias molientem cupiens Caesarem ordinare. Qui cum eodem Eucherio dolo suo detecto occisus est. Romae in foro pacis per dies septem terra mugitum dedit. Archadius imp. vitae finem fecit: regnavit post obitum patris sui Theodosii annos XIII.
 
@@ -218,7 +217,7 @@ Stilicho comes, cujus duae filiae Maria et Thermantia singulae uxores Honorii pr
 (A. C. 409.) Ind. VII, Honorio VIII et Theodosio juniore III coss.
 
 
-[0923A] {#pl.51.0923a}
+[923A] {#pl.51.923a}
 Apud Constantinopolim magna exarsit populi seditio, panis scilicet penuria sibimet ingruente.
 
 ### (A. C. 410.) Ind. VIII, Varane solo cos.
@@ -232,7 +231,7 @@ Theodosius junior decennalia, Honorius Romae vicennalia dedit. Constantinus apud
 ### (A. C. 412.) Ind. X, Theodosio imp. V solo cos. Al. Honorio IX et Theodosio V .
 
 
-[0923B] {#pl.51.0923b}
+[923B] {#pl.51.923b}
 (A. C. 412.) Ind. X, Theodosio imp. V solo cos. [Al. Honorio IX et Theodosio V] .
 Jovinus ac Sebastianus in Galliis tyrannidem molientes occisi sunt. Attalus in mari captus, atque Honorio exhibitus, truncata manu vitae relictus est.
 
@@ -244,7 +243,7 @@ Heraclianus [ Chiffl. Heraclius] Africae comes cum septingentis navibus et tribu
 (A. C. 414.) Ind. XII, Constantino et Constante coss.
 
 
-[0923C] {#pl.51.0923c}
+[923C] {#pl.51.923c}
 Pulcheria Theodosii soror Augusta appellata est. Valia rex Gothorum, facta cum Honorio principe pace, Placidiam sororem ejus eidem viduam reddidit.
 
 ### (A. C. 415.) Ind. XIII, Honorio X et Theodosio VI coss.
@@ -255,7 +254,7 @@ Ecclesia Constantinopolitana dudum igni cremata, iis coss. restaurata dedicataqu
 (A. C. 416.) Ind. XIV, Theodosio VII et Palladio coss.
 
 
-[0923D] {#pl.51.0923d}
+[923D] {#pl.51.923d}
 Orosius presbyter Hispanici generis septem libros Historiarum descripsit. Missus ab Augustino episcopo idem Orosius pro discenda animae ratione ad Hieronymum presbyterum, reliquias beati Stephani tunc nuper inventas rediens primus intulit Occidenti. Atticus Constantinopolitanus episcopus scripsit ad reginas, Archadii imp. filias, de Fide et Virginitate librum valde egregium, in quo praeveniens Nestorianum dogma impugnat.
 
 ### (A. C. 417.) Ind. XV, Honorio XI et Constantio II coss.
@@ -265,7 +264,7 @@ Tenebrae in die factae sunt. Cybera Asiae civitas, aliquantaque praedia terraemo
 ### (A. C. 418.) Ind. I, Honorio XII et Theodosio VIII coss.
 
 
-[0924A] {#pl.51.0924a}
+[924A] {#pl.51.924a}
 (A. C. 418.) Ind. I, Honorio XII et Theodosio VIII coss.
 Plinta comes, idemque rebellium apud Palaestinam provinciam auctor deletus est. Solis defectio facta est. Stella ab Oriente per septem menses surgens ardensque apparuit.
 
@@ -276,7 +275,7 @@ Valentinianus junior apud Ravennam patre Constantio et Placidia matre, V nonas J
 ### (A. C. 420.) Ind. III, Theodosio IX et Constantio III coss.
 
 
-[0924B] {#pl.51.0924b}
+[924B] {#pl.51.924b}
 (A. C. 420.) Ind. III, Theodosio IX et Constantio III coss.
 Romanae Ecclesiae Bonifacius XL episcopus ordinatus, vixit annis tribus. In Oriente tumultum milites excitarunt, ductoremque suum Maximinum nomine exstinxerunt. In Perside in Christianos persecutio desaevit.
 
@@ -287,7 +286,7 @@ Theodosius imp. Eudoxiam Achivam duxit uxorem. Archadio patri suo in foro ejus; 
 ### (A. C. 422.) Ind. V, Honorio XIII et Theodosio X coss.
 
 
-[0924C] {#pl.51.0924c}
+[924C] {#pl.51.924c}
 (A. C. 422.) Ind. V, Honorio XIII et Theodosio X coss.
 Theodosius imp. Eudoxiam filiam genuit. In tricennalia Honorii, Maximus tyrannus et Jovinus ferro victi, adducti de Hispaniis atque interfecti sunt. Hunni Thraciam vastaverunt. Persae cum Romanis pacem pepigere.
 
@@ -298,7 +297,7 @@ Coelestinus Romanae Ecclesiae XLI antistes creatus est: vixit annos IX. Evagrius
 ### (A. C. 424.) Ind. VII, Victore et Castino coss.
 
 
-[0924D] {#pl.51.0924d}
+[924D] {#pl.51.924d}
 (A. C. 424.) Ind. VII, Victore et Castino coss.
 Placidia mater Valentiniani Augusta nuncupata est. Valentinianus Caesar creatus Theodosii imp. Eudoxiam filiam sibimet desponsavit. Joannes regnum Occidentale Honorio defuncto invasit.
 
@@ -309,7 +308,7 @@ Supra fatus Joannes dolo potius Ardaburis et Asparis quam virtute occiditur. Val
 ### (A. C. 426.) Ind. IX, Theodosio XII et Valentiniano II coss.
 
 
-[0925A] {#pl.51.0925a}
+[925A] {#pl.51.925a}
 (A. C. 426.) Ind. IX, Theodosio XII et Valentiniano II coss.
 Sisinnius vir sanctae simplicitatis et simplicis sanctitatis, Constantinopolitanus episcopus factus est.
 
@@ -324,7 +323,7 @@ Nestorius Antiochia natus, vir satis quidem eloquentiae, sapientiae vero parum h
 ### (A. C. 429.) Ind. XII, Florentino et Dionysio coss.
 
 
-[0925B] {#pl.51.0925b}
+[925B] {#pl.51.925b}
 (A. C. 429.) Ind. XII, Florentino et Dionysio coss.
 Orthodoxi nostri Macedonianorum ecclesiam extra muros urbis positam abstulerunt, quoniam iidem Macedoniani Antoninum Germis catholicum episcopum interfecerunt. Beatissimus Augustinus Hipponensis Ecclesiae elegantissimus Christi sacerdos, doctorque praecipuus, morte placida quievit.
 
@@ -335,14 +334,14 @@ Theodosius imp. tricennalia gessit. Felix apud Ravennam occiditur. Coelestinus R
 ### (A. C. 431.) Ind. XIV, Antiocho et Basso coss.
 
 
-[0925C] {#pl.51.0925c}
+[925C] {#pl.51.925c}
 (A. C. 431.) Ind. XIV, Antiocho et Basso coss.
 Flacilla Theodosii Augusti filia extremum spiritum fudit. Barbari urbe augusta enutriti ad ecclesiam nostram hostili ritu confluunt; ignem in ecclesiam ad comburendum altare dum infesti jaciunt, invicem sese, resistente Deo, trucidant. Hoc tempore dum ad horrea publica Theodosius processum celebrat, tritici in plebe ingruente penuria, imperator ab esuriente populo lapidibus impetitur.
 
 ### (A. C. 432.) Ind. XV, Valerio et Aetio coss.
 
 
-[0925D] {#pl.51.0925d}
+[925D] {#pl.51.925d}
 (A. C. 432.) Ind. XV, Valerio et Aetio coss.
 Romanae Ecclesiae Xystus XLII episcopus ordinatus, vixit annis VIII. Placidiae matris Valentiniani imp. instinctu, ingens bellum inter Bonifacium et Aetium patricios gestum est. Aetius longiore Bonifacii telo pridie sibimet praeparato, Bonifacium congredientem vulneravit illaesus; tertioque mense Bonifacius vulnere quo sauciatus fuerat emoritur, Pelagiam uxorem suam valde locupletem, nulli alteri nisi Aetio ut nuberet exhortans.
 
@@ -350,7 +349,7 @@ Romanae Ecclesiae Xystus XLII episcopus ordinatus, vixit annis VIII. Placidiae m
 (A. C. 433.) Ind. I, Theodosio XIV et Maximo coss.
 
 
-[0926A] {#pl.51.0926a}
+[926A] {#pl.51.926a}
 Maxima urbis regiae pars septentrionalis per tres dies continuos incensa, collapsaque est mense Augusto.
 
 ### (A. C. 434.) Ind. II, Ariobindo et Aspare coss.
@@ -364,7 +363,7 @@ Forum Theodosii imp. in loco qui Helianae dicitur aedificatum est. Sebastianus B
 ### (A. C. 436.) Ind. IV, Isidoro et Senatore coss.
 
 
-[0926B] {#pl.51.0926b}
+[926B] {#pl.51.926b}
 (A. C. 436.) Ind. IV, Isidoro et Senatore coss.
 Theodosius imp. Cyzicum civitatem navibus petit, multaque eidem civitati munificentia praestita, urbem Augustam renavigavit.
 
@@ -379,7 +378,7 @@ Cotradis [ Chiffl. Contradis] praedo cum piratis suisque comitibus captus interf
 ### (A. C. 439.) Ind. VII, Theodosio XVII et Festo coss.
 
 
-[0926C] {#pl.51.0926c}
+[926C] {#pl.51.926c}
 (A. C. 439.) Ind. VII, Theodosio XVII et Festo coss.
 Theodosius imp. octava quinquennalia edidit. Eudoxia uxor Theodosii principis ab Hierosolymis urbem regiam remeavit, beatissimi Stephani primi martyris reliquias quae in basilica sancti Laurentii positae venerantur, secum deferens. Hoc tempore Gensericus rex Wandalorum Africae civitates, Carthaginemque metropolim cum suis satellitibus occupavit X kalend. Novembris.
 
@@ -387,7 +386,7 @@ Theodosius imp. octava quinquennalia edidit. Eudoxia uxor Theodosii principis ab
 (A. C. 440.) Ind. VIII, Valentiniano V et Anatolio coss.
 
 
-[0926D] {#pl.51.0926d}
+[926D] {#pl.51.926d}
 Paulinus magister officiorum in Caesarea Cappa dociae, jubente Theodosio principe, interemptus est Romanae Ecclesiae Leo XLIII papa creatus, vixit annos XXI.
 
 ### (A. C. 441.) Ind. IX, Cyro solo cos.
@@ -397,7 +396,7 @@ Persae, Sarraceni, Zanni [ Al. Tzanni], Isauri, Hunni, finibus suis egressi, Rom
 ### (A. C. 442.) Ind. X, Eudoxio et Dioscoro coss.
 
 
-[0927A] {#pl.51.0927a}
+[927A] {#pl.51.927a}
 (A. C. 442.) Ind. X, Eudoxio et Dioscoro coss.
 Stella quae crinita dicitur, per plurimum tempus ardens apparuit. Bleda et Attila, fratres, multarumque gentium reges, Illyricum Thraciamque depopulati sunt.
 
@@ -409,14 +408,14 @@ His consulibus tanta nix cecidit, ut per sex menses vix liquescere potuerit: mul
 (A. C. 444.) Ind. XII, Theodosio XVIII et Alberto coss.
 
 
-[0927B] {#pl.51.0927b}
+[927B] {#pl.51.927b}
 Theodosius princeps nona quinquennalia dedit. Archadia soror Theodosii vivendi finem fecit. Aliquanta Bithyniae oppida atque praedia continuarum vi longa pluviarum, et fluviorum inundatione crescentium, sublapsa dissolutaque perierunt. Severum presbyterum et Joannem diaconum Eudoxiae reginae apud Aeliam urbem ministrantes, missus ab imp. Theodosio Saturninus comes domesticorum occidit. Eudoxia nescio quo excita dolore Saturninum protinus obtruncavit: statimque mariti imp. nutu, regiis spoliata ministris apud Aeliam civitatem moritura remansit.
 
 ### (A. C. 445.) Ind. XIII, Valentiniano VI et Nomo Vel Nonio coss.
 (A. C. 445.) Ind. XIII, Valentiniano VI et Nomo [Vel Nonio] coss.
 
 
-[0927C] {#pl.51.0927c}
+[927C] {#pl.51.927c}
 Bleda rex Hunnorum Attilae fratris sui insidiis interimitur. Apud Byzantium populari orta in circo seditione multi sese invicem occiderunt, multaque intrinsecus [ Chiffl. extrinsecus] hominum pecudumque morbo corpora perierunt.
 
 ### (A. C. 446.) Ind. XIV, Aetio III et Symmacho Al. Valentiniano VII et Aetio III coss.
@@ -430,7 +429,7 @@ Ingenti terraemotu per loca varia imminente plurimi urbis augustae muri recenti 
 ### (A. C. 448.) Ind. I, Zenone et Postumiano coss.
 
 
-[0928A] {#pl.51.0928a}
+[928A] {#pl.51.928a}
 (A. C. 448.) Ind. I, Zenone et Postumiano coss.
 Provincia India Theodosio principi pro munere tigrim domitam misit. Utramque porticum Troadensem, turresque portarum utrasque ignis subitus exussit: quarum ruina continuo repurgata, Antiochus praefectus praetorio in pristinam erexit speciem, legatis Attilae a Theodosio despectas [ Al. depactas] olim pecunias flagitantibus.
 
@@ -441,7 +440,7 @@ Marina Theodosii regis soror fati munus implevit. Flavianus episcopus in secunda
 ### (A. C. 450.) Ind. III, Valentiniano VII et Abieno coss.
 
 
-[0928B] {#pl.51.0928b}
+[928B] {#pl.51.928b}
 (A. C. 450.) Ind. III, Valentiniano VII et Abieno coss.
 Theodosius imp. vivendi finem fecit: regnavit post mortem Archadii patris sui annos XLII. Loco [ Al. Locum] ejus Marcianus imperium [ Al. imperator] adeptus est. Crysaphius eunuchus, Pulcheriae Theodosii sororis nutu, sua cum avaritia interemptus est.
 
@@ -452,7 +451,7 @@ Leone pontifice sedem beati Petri regente, DCXXX Patrum sancta et universalis sy
 ### (A. C. 452.) Ind. V, Sporacio et Herculano coss.
 
 
-[0928C] {#pl.51.0928c}
+[928C] {#pl.51.928c}
 (A. C. 452.) Ind. V, Sporacio et Herculano coss.
 Marcianus Aug. suis statuit decretis ut hi qui consules fieri cupiebant, nihil aeris in populum spargerent, sed statutam pecuniam ad reparandum Urbis aquae ductum dependerent. Hoc tempore tres magni lapides e coelo in Thracia ceciderunt. Aquileia civitas ab Attila Hunnorum rege excisa est.
 
@@ -463,21 +462,21 @@ Joannes praecursor Domini et baptista, caput suum quod olim Herodias impia nefan
 ### (A. C. 454.) Ind. VII, Aetio et Studio coss.
 
 
-[0929B] {#pl.51.0929b}
+[929B] {#pl.51.929b}
 (A. C. 454.) Ind. VII, Aetio et Studio coss.
 Attila rex Hunnorum Europae orbator provinciae noctu mulieris manu cultroque confoditur. Quidam vero sanguinis rejectione necatum perhibent. Aetius patricius, magna Occidentalis reipublicae salus, et regis Attilae terror, a Valentiniano imp. cum Boetio amico in palatio trucidatur: atque cum ipso Hesperium cecidit regnum, nec hactenus valuit relevari.
 
 ### (A. C. 455.) Ind. VIII, Valentiniano VIII et Anthemio coss.
 
 
-[0929C] {#pl.51.0929c}
+[929C] {#pl.51.929c}
 (A. C. 455.) Ind. VIII, Valentiniano VIII et Anthemio coss.
 Valentinianus princeps, dolo Maximi patricii, cujus etiam fraude Aetius perierat, in campo Martio per Optilam [ Chiffl. Ostilam] et Traustilam Aetii satellites, jam percusso Heraclio spadone, truncatus est. Idem Maximus invasit imperium, tertioque tyrannidis suae mense membratim Romae a Romanis tractus discerptusque est [ Al. discerptus est]. Gensericus rex Wandalorum, ab Eudoxia Valentiniani uxore epistolis invitatus, ex Africa Romam ingressus est, eaque urbe rebus omnibus spoliata, eamdem Eudoxiam cum duabus filiabus secum rediens abduxit.
 
 ### (A. C. 456. Ind. IX, Varane et Joanne coss.
 
 
-[0929D] {#pl.51.0929d}
+[929D] {#pl.51.929d}
 (A. C. 456. Ind. IX, Varane et Joanne coss.
 His consulibus innumera locustarum agmina fructum Phrygiae vastaverunt. Eucherius Lugdunensis Ecclesiae pontifex multa scripsit, tam ecclesiasticis quam monasticis studiis necessaria.
 
@@ -488,7 +487,7 @@ Marcianus imp. bonis principibus comparandus vitae spiritum amisit; imperavit an
 ### (A. C. 458.) Ind. XI, Leone Aug. et Majoriano Al. add. Aug. coss.
 
 
-[0930A] {#pl.51.0930a}
+[930A] {#pl.51.930a}
 (A. C. 458.) Ind. XI, Leone Aug. et Majoriano [Al. add. Aug.] coss.
 Leo imp. pro tomo Chalcedonense per universum orbem singulis orthodoxorum episcopis, singulas consonantesque misit epistolas, quo sibi quid de eodem tomo sentirent cuncti suis rescriptionibus indicarent. Horum omnium episcoporum ita conspirantes suscepit epistolas, ut eas putares uno tempore unius viri eloquio fuisse dictatas.
 
@@ -499,7 +498,7 @@ Isaac Antiochenae Ecclesiae presbyter scripsit Syro sermone multa, praecipueque 
 ### (A. C. 460.) Ind. XIII, Apollonio et Magno coss.
 
 
-[0930B] {#pl.51.0930b}
+[930B] {#pl.51.930b}
 (A. C. 460.) Ind. XIII, Apollonio et Magno coss.
 Cyzicus civitas terraemotu concussa, murorumque suorum ambitu interrupto, sese suosque diu deplanxit.
 
@@ -514,14 +513,14 @@ Jacobus natione Achivus, religione paganus, medicinae artis peritia, tam ingenio
 ### (A. C. 463.) Ind. I, Viviano et Felice coss.
 
 
-[0930C] {#pl.51.0930c}
+[930C] {#pl.51.930c}
 (A. C. 463.) Ind. I, Viviano et Felice coss.
 Prosper homo Aquitanicae regionis, sermone scholasticus et assertionibus nervosus, multa composuisse dicitur. Epistolae quoque papae Leonis adversus Eutychem de vera Christi Incarnatione datae, ab isto dictatae creduntur.
 
 ### (A. C. 464.) Ind. II, Rusticio et Olybrio coss.
 
 
-[0930D] {#pl.51.0930d}
+[930D] {#pl.51.930d}
 (A. C. 464.) Ind. II, Rusticio et Olybrio coss.
 Beorgor rex Alanorum a Ricimere rege occiditur. (A. C. 465.) Ind. III, Basilisco et Herminerico coss.
 Constantinopolis magno invasa incendio, facieque foedata deplanxit. Severus, qui Occidentis arripuit principatum, Romae interiit.
@@ -533,7 +532,7 @@ Theodoritus episcopus Cyri civitatis scripsit de Incarnatione Domini adversus Eu
 ### (A. C. 467.) Ind. V, Puseo et Joanne coss.
 
 
-[0931A] {#pl.51.0931a}
+[931A] {#pl.51.931a}
 (A. C. 467.) Ind. V, Puseo et Joanne coss.
 Leo imp. Anthemium patricium Romam misit, imperatoremque constituit. Romanae Ecclesiae Simplicius XLV pontifex creatus, vixit annos XV. Ravennam civitatem terraemotus deterruit.
 
@@ -548,7 +547,7 @@ His coss. caput Denzicis Hunnorum regis Attilae filii Constantinopolim allatum e
 ### (A. C. 470.) Ind. VIII, Jordane et Severo coss.
 
 
-[0931B] {#pl.51.0931b}
+[931B] {#pl.51.931b}
 (A. C. 470.) Ind. VIII, Jordane et Severo coss.
 Gennadius Constantinopolitanae Ecclesiae pontifex Danielem prophetam ex integro ad verbum commentatus est, et homilias multas composuit, et Pauli Epistolas omnes exposuit.
 
@@ -560,7 +559,7 @@ Aspar primus patriciorum cum Ardabure et Patriciolo filiis, illo quidem olim pat
 (A. C. 472.) Ind. X, Marciano et Festo coss.
 
 
-[0931C] {#pl.51.0931c}
+[931C] {#pl.51.931c}
 Vesuvius mons Campaniae torridus intestinis ignibus aestuans exusta evomuit viscera, nocturnisque in die tenebris incumbentibus, omnem Europae faciem minuto contexit pulvere. Hujus metuendi memoriam cineris Byzantii annue celebrant VIII idus Novemb. Anthemius imp. Romae a Ricimere genero suo occiditur. Loco ejus Olybrius substitutus, septimo mense imperii sui vita defunctus est. In Asia aliquantae civitates vel oppida terraemotu collapsa sunt.
 
 ### (A. C. 473.) Ind. XI, Leone Aug. V solo cos.
@@ -570,7 +569,7 @@ Glycerius apud Ravennam plus praesumptione quam electione Caesar factus est. Con
 ### (A. C. 474.) Ind. XII, Leone juniore solo cos.
 
 
-[0931D] {#pl.51.0931d}
+[931D] {#pl.51.931d}
 (A. C. 474.) Ind. XII, Leone juniore solo cos.
 Leo senior imp., Leone juniore a se jam Caesare constituto, morbo periit, tam sui imperii annis quam hujus Leonis regni mensibus computatis, anno XVII, mense VI. Zenonem Leo junior, idemque filius imperator principem regni constituit. Glycerius Caesar Romae imperium tenens, a Nepote, Marcellini quondam patricii sororis filio, imperio expulsus, in portu urbis Romae ex Caesare episcopus ordinatus est, et obiit.
 
@@ -581,14 +580,14 @@ Zeno imp. Verinae socrus suae et Basilisci fratris ejus insidiis circumventus, c
 ### (A. C. 476.) Ind. XIV, Basilisco et Armato coss.
 
 
-[0932A] {#pl.51.0932a}
+[932A] {#pl.51.932a}
 (A. C. 476.) Ind. XIV, Basilisco et Armato coss.
 Basiliscus tyrannus Marco filio suo Caesare facto, dum contra fidem catholicam Nestoriana [ Potius Eutychiana] perfidia intumescens conatur assurgere, ante inflatus crepuit quam poenitens stare potuerit. Basiliscus cum filio et Zenonida uxore sua, jam Zenone pristinum ad imperium remeante, in exsilium missus est, atque in oppidulum quod Leminis in provincia Cappadociae dicitur, trusus famo extabuit. Odoacer rex Gothorum Romam obtinuit; Orestem Odoacer illico trucidavit; Augustulum filium Orestis Odoacer in Lucullano Campaniae castello exsilii poena damnavit. Hesperium Romanae gentis imperium, quod septingentesimo nono [ Chiffl. septing. octavo] Urbis conditae anno primus Augustorum Octavianus Augustus tenere coepit, cum hoc Augustulo periit, anno decessorum regni imperatorum DXXII, Gothorum dehinc regibus Romam tenentibus.
 
 ### (A. C. 477.) Ind. XV, sine consulibus.
 
 
-[0932B] {#pl.51.0932b}
+[932B] {#pl.51.932b}
 (A. C. 477.) Ind. XV, sine consulibus.
 Bracilam comitem Odoacer rex apud Ravennam occidit.
 
@@ -599,7 +598,7 @@ Theodulus presbyter in Coelesyria multa conscripsit, clarusque habetur.
 ### (A. C. 479.) Ind. II, Zenone Aug. III cos.
 
 
-[0932C] {#pl.51.0932c}
+[932C] {#pl.51.932c}
 (A. C. 479.) Ind. II, Zenone Aug. III cos.
 Sabinianus magnus Illyricianae utriusque militiae ductor creatus, curiam fragilem, conlapsumque justum reipublicae censum, vel praepaventem fovit, vel dependentem tutatus est. Disciplinae praeterea militaris ita optimus institutor coercitorque fuit, ut priscis Romanorum ductoribus comparetur. Theodoricum idem Sabinianus regem apud Graeciam debacchantem ingenio magis quam virtute deterruit.
 
@@ -610,14 +609,14 @@ Urbs regia per XL continuos dies assiduo terraemotu quassata magnopere sese affl
 ### (A. C. 481.) Ind. IV, Placido solo cos.
 
 
-[0932D] {#pl.51.0932d}
+[932D] {#pl.51.932d}
 (A. C. 481.) Ind. IV, Placido solo cos.
 Theodoricus Triarii filius rex Gothorum, ascitis suis usque ad Anaplum, quarto Urbis milliario armatus advenit: nulli tamen Romanorum noxius continuo reversus est. Porro in Illyricum properans, dum inter suorum moventia plaustra progreditur, jacentis super carpentum teli acumine, et pavescentis equi sui impulsione, fixus transverberatusque interiit. Sabinianum Magnum mors quae huic peccanti mundo merito imminet, ante eum ademit quam integrum defatigatae reipublicae subsidium foret.
 
 ### (A. C. 482.) Ind. V, Trocondo et Severino Scil. juniore coss.
 
 
-[0933A] {#pl.51.0933a}
+[933A] {#pl.51.933a}
 (A. C. 482.) Ind. V, Trocondo et Severino [Scil. juniore] coss.
 Romanae Ecclesiae Felix XLVI episcopus ordinatus, vixit annis XII. Theodoricus cognomento Valamer utramque Macedoniam Thessaliamque depopulatus est, Larissam quoque metropolim depraedatus.
 
@@ -625,7 +624,7 @@ Romanae Ecclesiae Felix XLVI episcopus ordinatus, vixit annis XII. Theodoricus c
 (A. C. 483.) Ind. VI, Fausto solo cos.
 
 
-[0933B] {#pl.51.0933b}
+[933B] {#pl.51.933b}
 Idem Theodoricus rex Gothorum Zenonis Aug. munificentiis pene pacatus, magisterque praesentis militiae factus, consul quoque designatus; creditam sibi ripensis Daciae partem Moesiaeque inferioris, cum suis satellitibus pro tempore tenuit.
 
 ### (A. C. 484.) Ind. VII, Theodorico et Venantio coss.
@@ -635,14 +634,14 @@ Illus natione Isaurus, dignitate magister officiorum, amputata apud comitatum au
 ### (A. C. 485.) Ind. VIII, Symmacho solo cos.
 
 
-[0933C] {#pl.51.0933c}
+[933C] {#pl.51.933c}
 (A. C. 485.) Ind. VIII, Symmacho solo cos.
 Longinus Zenonis frater Augusti, post decennalem custodiam quam eidem Illus apud Isauriam inflixerat, ad germanum suum Constantinopolim advenit.
 
 ### (A. C. 486.) Ind. IX, Longino solo cos. Al. et Decio coss.
 
 
-[0933D] {#pl.51.0933d}
+[933D] {#pl.51.933d}
 (A. C. 486.) Ind. IX, Longino solo cos. [Al. et Decio coss. ]
 Joannes Antiochenae paroeciae ex grammatico presbyter, scripsit adversum eos qui in una tantum substantia adorandum asserunt Christum, nec acquiescunt duas in Christo confitendas esse naturas.
 
@@ -653,7 +652,7 @@ Theodoricus rex Gothorum Zenonis Augusti numquam, beneficiis satiatus magna suor
 ### (A. C. 488.) Ind. XI, Dinamio et Sifidio coss.
 
 
-[0934A] {#pl.51.0934a}
+[934A] {#pl.51.934a}
 (A. C. 488.) Ind. XI, Dinamio et Sifidio coss.
 Leontius interea rex et Illus tyrannus, in Papyrio Isauriae castello capti, decollatique sunt. Capita eorum Constantinopolim allata praefixa hastilibus tabuere. Eodem anno Theodoricus rex omnium suorum multitudine assumpta Gothorum in Italiam tendit.
 
@@ -664,7 +663,7 @@ Idem Theodoricus rex Gothorum optatam occupavit Italiam. Odoacer itidem rex Goth
 ### (A. C. 490.) Ind. XIII, Longino II et Fausto coss.
 
 
-[0934B] {#pl.51.0934b}
+[934B] {#pl.51.934b}
 (A. C. 490.) Ind. XIII, Longino II et Fausto coss.
 Zeno imp. Pelagii gulam in insula quae Panormum dicitur, laqueo frangi praecepit.
 
@@ -679,7 +678,7 @@ Dum bellum paratur Isauricum, dumque Isauri imperium sibi vindicare nituntur, in
 ### (A. C. 493.) Ind. I, Eusebio II et Albino coss.
 
 
-[0934C] {#pl.51.0934c}
+[934C] {#pl.51.934c}
 (A. C. 493.) Ind. I, Eusebio II et Albino coss.
 Bella civilia adversus Anastasii regnum apud Constantinopolim gesta sunt: statuae regis reginaeque funibus ligatae, atque per urbem tractae. Julianus magister militiae nocturno praelio pugnans, Scythico ferro in Thracia confossus interiit.
 
@@ -690,7 +689,7 @@ Anastasius imp. contra orthodoxorum fidei majestatem intestina coepit praelia co
 ### (A. C. 495.) Ind. III, Viatore solo cos.
 
 
-[0934D] {#pl.51.0934d}
+[934D] {#pl.51.934d}
 (A. C. 495.) Ind. III, Viatore solo cos.
 Eufemius Augustae civitatis antistes de quo superius fecimus mentionem, falso ab Anastasio principe accusatus atque damnatus, in exsilium ductus est. Locum Eufemii Macedonius tenuit.
 
@@ -698,7 +697,7 @@ Eufemius Augustae civitatis antistes de quo superius fecimus mentionem, falso ab
 (A. C. 496.) Ind. IV, Paulo solo cos.
 
 
-[0935A] {#pl.51.0935a}
+[935A] {#pl.51.935a}
 Augustatico suo dudum Anastasius militibus praestito, donativum quoque hoc fratre consule tribuit. India Anastasio principi elephantem, quem Plautus poeta noster Lucabum [ Id est Lucam bovem] nomine dicit, duasque camelopardalas pro munere misit.
 
 ### (A. C. 497.) Ind. V, Anastasio Aug. Al. II solo cos.
@@ -712,14 +711,14 @@ Romanae Ecclesiae XLVIII Anastasius pontifex ordinatus, vixit annos II. Longinus
 ### (A. C. 499.) Ind. VII, Joanne Gibbo solo cos.
 
 
-[0935B] {#pl.51.0935b}
+[935B] {#pl.51.935b}
 (A. C. 499.) Ind. VII, Joanne Gibbo solo cos.
 Aristus Illyricianae ductor militae cum XV millibus armatorum, et cum DXX plaustris armis ad praeliandum necessariis oneratis, contra Bulgares Thraciam devastantes profectus est. Bellum juxta Zurtam fluvium consertum, ubi plus quam IV millia nostrorum, aut in fuga, aut in praecipitio ripae fluminis interempta sunt. Ibique Illyriciana virtus militum periit, Nicostrato, Innocentio et Aquilino comitibus interfectis. Hoc anno ingens terraemotus Ponticam concussit provinciam.
 
 ### (A. C. 500.) Ind. VIII, Patricio et Hypatio coss.
 
 
-[0935C] {#pl.51.0935c}
+[935C] {#pl.51.935c}
 (A. C. 500.) Ind. VIII, Patricio et Hypatio coss.
 Romanae Ecclesiae XLIX Symmachus episcopus factus, vixit annos XV. Anastasius imp. donativum Illyricianis militibus per Paulum tribunum notariorum erogandum misit.
 
@@ -730,7 +729,7 @@ Constantio praefecto urbis ludos theatrales meridiano tempore spectante, pars in
 ### (A. C. 502.) Ind. X, Probo et Avieno coss.
 
 
-[0936A] {#pl.51.0936a}
+[936A] {#pl.51.936a}
 (A. C. 502.) Ind. X, Probo et Avieno coss.
 Consueta gens Bulgarorum depraedatam saepe Thraciam, nullo Romanorum milite resistente, iterum devastavit. Amidam opulentissimam civitatem, monachorum ejus astu proditam, Choadis rex Persarum, quinto mense quam expugnare eam coeperat, irrupit, proditoresque ejus monachos obtruncavit.
 
@@ -741,21 +740,21 @@ Tres Romanorum ductores, Patricius, Hypatius et Areobinda, qui cum XV millibus a
 ### (A. C. 504.) Ind. XII, Cethego solo cos.
 
 
-[0936B] {#pl.51.0936b}
+[936B] {#pl.51.936b}
 (A. C. 504.) Ind. XII, Cethego solo cos.
 Interea Celer magister officiorum per Callinicum Mesopotamiae civitatem armatum ducens militem, ad devastanda Persarum rura discurrit, plurimos agrestes rusticis intentos laboribus more pecudum trucidat, pastores diversorum pecorum cum numerosis jumentis abducit, castella latere lutoque constructa invadit, usque ad Pontem Ferreum sic nomine dictum, cuncta vastando progreditur, omnique praeda potitus ad communia castra ditato milite remeat, aliquanta dehinc ob percutiendum foedus cum Persis deliberat, misso ad se pro pepigendo foedere Armonio a secretis.
 
 ### (A. C. 505.) Ind. XIII, Sabiniano et Theodoro coss.
 
 
-[0936C] {#pl.51.0936c}
+[936C] {#pl.51.936c}
 (A. C. 505.) Ind. XIII, Sabiniano et Theodoro coss.
 Idem Sabinianus Sabiniani Magni filius, ductorque militiae, delegatus contra Mundonem Getam arma construxit, X millia armatorum sibimet ascitorum plaustraque armis atque commeatibus onerata secum trahens, pugnaturus accessit: commissoque ad Horreo Margo [ Fort. Horrea Margi] praelio, multis suorum militibus in hoc conflictu perditis, et in Margo flumine enecatis, amissis praeterea plaustris, in castellum quod Nato dicitur cum paucis fugit: tanta in hoc lamentabili bello spes militum cecidit, ut quantum apud mortales nequaquam potuerit reparari.
 
 ### (A. C. 506.) Ind. XIV, Areobinda et Messala coss.
 
 
-[0936D] {#pl.51.0936d}
+[936D] {#pl.51.936d}
 (A. C. 506.) Ind. XIV, Areobinda et Messala coss.
 His coss. Anastasii principis statua, in eodem loco quo dudum Theodosii Magni steterat, super immanem columnam in foro Tauri statuta est.
 
@@ -770,7 +769,7 @@ Romanus comes domesticorum et Rusticus comes scholariorum, cum centum armatis na
 ### (A. C. 509.) Ind. II, Opportuno Sive Importuno solo cos.
 
 
-[0937A] {#pl.51.0937a}
+[937A] {#pl.51.937a}
 (A. C. 509.) Ind. II, Opportuno [Sive Importuno] solo cos.
 Orto augusta urbe incendio utramque porticum a foro Constantini usque ad Perdiccae tenuissimam statuam ignis in pulverem redegit. Portus Juliani, undis suis rotalibus machinis prius exhaustus, coenoque effosso, purgatus est.
 
@@ -781,74 +780,74 @@ Simulacrum aeneum in foro Strategii super fornicem residens, et cornu copiae for
 ### (A. C. 511.) Ind. IV, Secundino et Felice coss.
 
 
-[0937B] {#pl.51.0937b}
+[937B] {#pl.51.937b}
 (A. C. 511.) Ind. IV, Secundino et Felice coss.
 Macedonius Augustae urbis episcopus, licet olim Anastasii imperatoris dolis fallaciisque circumventus, pravorumque testimoniis eidem Caesari accusatus, quoniam tomum sanctorum Patrum apud Calchedonam sancta dudum subscriptione roboratum eidem principi dare distulit, ab eodem Euchaita in exsilium deputatus est. Locum Macedonii Timotheus meridiano tempore ab Anastasio Caesare episcopus ordinatus invasit.
 
 ### (A. C. 512.) Ind. V, Paulo et Musciano coss.
 
 
-[0937C] {#pl.51.0937c}
+[937C] {#pl.51.937c}
 (A. C. 512.) Ind. V, Paulo et Musciano coss.
 Saepe coelum a septemtrionali plaga ardere visum est. Die dominico, dum jubente Anastasio Caesare per Marinum perque Platonem in ecclesiae pulpito consistentes, in hymnum Trinitatis Deipassianorum quaternitas additur, multi orthodoxorum pristina voce psallentes, perfidosque praecones clamoribus objurgantes, in ejusdem ecclesiae gremio caesi sunt, ductique in carceres perierunt: altera nihilominus die in atrio sancti Theodori [ Chiffl. Theodosii] majori caede catholici pro fide unica perculsi sunt. Quapropter commota orthodoxorum agmina die sequenti, id est, VIII idus Novemb. (in quo die memoria cineris dudum totam Europam tegentis apud Byzantios celebratur) in forum Constantini undique confluunt: quorum alii quidem, caeteris die noctuque hymnum Trinitatis Christo Deo psallentibus, totam peragrant civitatem, et Anastasii Caesaris monastico habitu assentatores ferro flammisque interimunt: alii claves portarum omniaque signa militaria, ad forum quo religionis castra metati fuerant, deferunt: ibique Anastasio Caesare in processibus degente, Areobindam sibi imperatorem fieri clamitant. Imaginibus deinde statuisque Anastasii in terram dejectis, Celerem et Patricium senatores, ad se supplicandi sibi vel satisfaciendi gratia missos, jactis pluviae instar lapidibus repulerunt. Domibus Marini et Pompeii succensis, in circum ad Anastasium venientes, et ante suum solium consistentes, hymnum Trinitatis juxta morem catholicorum concinentes, coruscansque evangelium crucemque Christi ferentes, e foro plurimi convenerunt, Marinum Platonemque pravitatis ejus auctores feris subjici conclamantes. Hos cives idem Anastasius Caesar solitis perjuriis simulatisque vocibus, sese facturum cuncta promittens, tertio die quam in forum advenerant, sine ullo rerum effectu ad sua fecit habitacula repedare. Porro redintegrata Anastasius pravitate, infamem et irridendam synodum apud Sidonem civitatem, cujus de nomine in ridiculis nomina praeponuntur, LXXX ferme perfidorum episcopis congregatis, adversum orthodoxorum episcopum [ Al. episcopos], fieri imperavit. Flavianus Antiochiae catholicus patriarcha, et Joannes Paltensium oppidi pontifex, quoniam hunc coetum sacrilegum refellerant, in castellum quod Petra dicitur, exsules missi sunt. Ibi Flavianus confessor Christi in Domino requievit: Joannem Justinus Aug. mox imperator factus, revocavit. Iisdem ferme temporibus solis defectus contigit. Gens Erulorum in terras atque civitates Romanorum jussu Anastasii Caesaris introducta.
 
 ### (A. C. 513.) Ind. VI, Clementino et Probo coss.
 
 
-[0938B] {#pl.51.0938b}
+[938B] {#pl.51.938b}
 (A. C. 513.) Ind. VI, Clementino et Probo coss.
 Severus Eutychetis perfidiae cultor, Anastasio Caesare volente, sedem Flaviani antistitis ex monacho factus episcopus occupavit. Dorotheus Ancyrae civitatis venerandus antistes, Anastasio principi propter unicam orthodoxorum fidem jugiter adversarius, finem vivendi quem sibimet misso contra se a Caesare magistriano ipse praedixerat, in dicto tempore fecit.
 
 ### (A. C. 514.) Ind. VII, Senatore solo cos.
 
 
-[0938C] {#pl.51.0938c}
+[938C] {#pl.51.938c}
 (A. C. 514.) Ind. VII, Senatore solo cos.
 Vitalianus Scytha, assumptis Romanorum equitum peditumque plusquam LX millibus armatorum in triduo congregatorum, in locum qui Septimius dicitur, advenit, ibique castra metatus est; dispositisque a mari in mare suorum ordinibus, ipse ad usque portam quae Aurea dicitur, sine ullius accessit dispendio; scilicet pro orthodoxorum se fide, proque Macedonio urbis episcopo, incassum ab Anastasio principe exsulato, Constantinopolim accessisse asserens. Porro Anastasii simulationibus atque perjuriis per Theodorum internuntium illectus atque illusus, octavo die quam urbem accesserat, remeavit. Hinc Odyssum Moesiae civitatem Vitalianus pernoctans astu ingressus est. Cyrillum lenocinantem magis quam strenuum militiae ductorem, inter duas pellices Vitalianus reperit dormientem, eumque abstractum mox cultro Getico jugulavit, hostemque se Anastasio Caesari palam aperteque exhibuit.
 
 ### (A. C. 515.) Ind. VIII, Anthemio et Florentio coss.
 
 
-[0938D] {#pl.51.0938d}
+[938D] {#pl.51.938d}
 (A. C. 515.) Ind. VIII, Anthemio et Florentio coss.
 Romanae Ecclesiae L Hormisda episcopus ordinatus, vixit annos IX. Idem Vitalianus eidem Anastasio imp. immanior factus est inimicus: praemissis quippe suorum equitibus, armatisque naviculis sinistro sibi littore decurrentibus, ipse peditum armis stipatus Systhenense praedium ingressus est, totiusque loci palatium habuit mansionem. Missi sunt ad Vitalianum a Caesare senatores, qui pacis cum eo leges componerent: nonaginta auri pondo, exceptis regalibus muneribus, pro pretio tunc accepit Hypatii, jam mille centum auri libris cum Uranio captivo sibi a suis in Sozopoli oblatis. Magister militum Vitalianus per Thraciam factus, Hypatium quem captivum catenatumque apud Acres castellum tenebat, reversus suo remisit avunculo. Ea tempestate Hunni, Armenia transmissa, totam Cappadociam devastantes, usque Lycaoniam perrexerunt: Ariadne Augusta LX annis in palatio exactis vita decessit.
 
 ### (A. C. 516.) Ind. IX, Petro solo cos.
 
 
-[0939A] {#pl.51.0939a}
+[939A] {#pl.51.939a}
 (A. C. 516.) Ind. IX, Petro solo cos.
 Mutata fide Anastasius imp. Vitaliano succedit, eidemque Rufinum destinat successorem. Helias Hierosolymitanae urbis episcopus in villa quae Haila dicitur, ab eodem principe relegatus emoritur. Laurentium praeterea Lychnidensem, Domnionem Serdicensem, Alcissum Nicopolitanum, Gaianum Naisitanum et Evangelum Pautaliensem, catholicos Illyrici sacerdotes, suis Anastasius praesentari jussit obtutibus. Alcissus et Gaianus episcopi apud Byzantium vita defuncti sunt, unoque sepulcro reconditi. Domnione et Evangelo ad sedes proprias, ob metum Illyriciani catholici militis, extemplo remissis, solus Laurentius Anastasium imp. in palatio pro fide catholica saepe convincens, apud comitatum, ac si in exsilio relegatus, retentus est, mobiliorque deinde corpore, quam Constantinopolim advenerat, effectus. Nam septimo infirmitatis suae anno idem Laurentius fide sua, sed [ Onuphr. et] Christi gratia, in atrio Cosmae et Damiani sanatus est, pedibusque sistere propriis gressibusque meruit confirmari, suaeque dein patriae incolumis reddi, ubi major octogenario requiescit.
 
 ### (A. C. 517.) Ind. X, Anastasio et Agapito coss.
 
 
-[0939C] {#pl.51.0939c}
+[939C] {#pl.51.939c}
 (A. C. 517.) Ind. X, Anastasio et Agapito coss.
 Olla illa quae in Jeremia vate ab aquilone adversum nos nostraque delicta saepe succenditur, tela ignita fabricavit, maximamque partem Illyrici iisdem jaculis vulneravit. Duae tunc Macedoniae, Thessaliaque vastata est, et usque Thermopylas veteremque Epirum Getae equites depraedati sunt. Mille tunc librarum auri denarios per Paulum Anastasius imperator pro redimendis Romanorum captivis, Joanni praefecto Illyrici misit: deficiente pretio, vel inclusi suis cum domunculis captivi Romani tenti sunt, vel pro muris clausarum urbium trucidati.
 
 ### (A. C. 518.) Ind. XI, Magno solo Al. et Florentio. Al. et Agapeto II cos.
 
 
-[0939D] {#pl.51.0939d}
+[939D] {#pl.51.939d}
 (A. C. 518.) Ind. XI, Magno solo [Al. et Florentio. Al. et Agapeto II] cos.
 In provincia Dardania assiduo terrae motu XXIV castella uno momento collapsa sunt. Quorum duo suis cum habitatoribus demersa, quatuor dimidia aedificiorum suorum hominumque amissa parte destructa, undecim tertia domorum totidemque populi clade dejecta, septem quarta tectorum suorum, tantaque plebis parte depressa, vicina vero metu [ Onuphr. vicinarum metu] ruinarum despecta sunt. Scupus namque metropolis, licet sine civium suorum hostem fugientium clade, funditus tamen corruit. Uno in castello regionis Canisae quod Sarnunto dicitur, ruptis tunc terra venis, et ad instar torridae fornacis exaestuans, diutinum altrinsecus ferventemque imbrem evomuit. Plurimi totius provinciae montes hoc terraemotu scissi sunt, saxaque suis evulsa compagibus, devolutaque arborum crepido per XXX passuum millia patens, et in XII pedum latitudinem dehiscens, profundam aliquantis voraginem civibus, castellorum saxorumque ruinas, vel adhuc hostium incursiones fugientibus, jussa paravit. Anastasius imp. subita morte praeventus major octogenario periit: regnavit annos XXVII menses 11 dies XXIX.
 
 ### (A. C. 519.) Ind. XII, Justino Aug. et Eutharico coss.
 
 
-[0940A] {#pl.51.0940a}
+[940A] {#pl.51.940a}
 (A. C. 519.) Ind. XII, Justino Aug. et Eutharico coss.
 Justinus a senatu electus imperator continuo ordinatus est. Amantius palatii praepositus, Andreas, Misael et Ardabur cubicularii, Manichaeorum fautores, et Justini Augusti deprehensi sunt proditores. Quorum duo, Amantius et Andreas, ferro trucidati sunt: Misael et Ardabur Serdicam in exsilium missi. Theocritus Amantii satelles, quem idem Amantius praepositus ad regnandum clam praeparaverat, comprehensus, et in carcere saxis contusus ingentibus periit, salsoque in gurgite jacuit, sepultura quoque cum imperio cui inhiarat caruit. Vitalianus Scytha Justini principis pietate ad rempublicam revocatus, Constantinopolim ingressus est, septimoque receptionis suae die magister militiae ordinatus.
 
 ### (A. C. 520). Ind. XIII, Vitaliano et Rustico coss.
 
 
-[0940B] {#pl.51.0940b}
+[940B] {#pl.51.940b}
 (A. C. 520). Ind. XIII, Vitaliano et Rustico coss.
 
 
-[0940C] {#pl.51.0940c}
+[940C] {#pl.51.940c}
 Vitalianus consul VII, mense consulatus sui XVI, vulneribus confossus, in palatio cum Celeriano et Paulo satellitibus suis interemptus est.
 
 ### (A. C. 521.) Ind. XIV, Justiniano et Valerio coss.
@@ -858,7 +857,7 @@ Famosissimum hunc consulatum Justinianus consul omnium Orientalium consulatu pro
 ### (A. C. 522.) Ind. XV, Symmacho et Boetio coss.
 
 
-[0940D] {#pl.51.0940d}
+[940D] {#pl.51.940d}
 (A. C. 522.) Ind. XV, Symmacho et Boetio coss.
 
 ### (A. C. 523.) Ind. I, Maximo solo cos.
@@ -876,14 +875,14 @@ Joannes Romanae Ecclesiae papa LI anno a Petro apostolorum pontificumque praesul
 ### (A. C. 526.) Ind. IV, Olybrio solo cos.
 
 
-[0941A] {#pl.51.0941a}
+[941A] {#pl.51.941a}
 (A. C. 526.) Ind. IV, Olybrio solo cos.
 Totam quidem Antiochiam Syriae civitatem repens inter prandendum terrae motus invasit: alioquin occiduam urbis magnam ejus partem, sinistris mox ventis undique flantibus, flammasque coquinarum pro tempore aestuantes ruentia in aedificia miscentibus, duplex torridumque exitium importavit. Eufrasium quoque totius urbis [ Onuph. loci hujus urbis] episcopum, adempto ejus capite, combusto simul obruit sepulcro, obelisco circi inverso et humi defosso.
 
 ### (A. C. 527.) Ind. V, Mabortio Sive Mavortio solo cos.
 
 
-[0941B] {#pl.51.0941b}
+[941B] {#pl.51.941b}
 (A. C. 527.) Ind. V, Mabortio [Sive Mavortio] solo cos.
 Anno regiae Urbis conditae CXCVII, Justinus imperator Justinianum ex sorore sua nepotem, jamdudum a se nobilissimum designatum, participem quoque regni sui successoremque creavit kal. Aprilis. Ipse vero quarto ab hoc mense vita decessit, anno imperii IX, mense II.
 
@@ -894,7 +893,7 @@ Anno regiae Urbis conditae CXCVIII, regium vestibulum, priscumque in eo solium, 
 ### (A. C. 529.) Ind. VII, Decio solo cos.
 
 
-[0941C] {#pl.51.0941c}
+[941C] {#pl.51.941c}
 (A. C. 529.) Ind. VII, Decio solo cos.
 Parthis bella moventibus arma Romanus paravit exercitus, finesque suos rebellans tutatus est. Haec expeditio nostrorum pene per quinquennium tenuit, digressaque Oriente Africam petit, contra Wandalos feliciter dimicatura.
 
@@ -905,7 +904,7 @@ Mundo Illyricianae utriusque militiae ductor, dudum Getis Illyricum discursantib
 ### (A. C. 531.) Ind. IX, post consulatum Lampadii et Orestis.
 
 
-[0941D] {#pl.51.0941d}
+[941D] {#pl.51.941d}
 (A. C. 531.) Ind. IX, post consulatum Lampadii et Orestis.
 His coss. codex Justinianus [ Chiffl. Justiniani] orbi promulgatus est.
 
@@ -916,7 +915,7 @@ Hypatius, Pompeius et Probus genere consobrini, divique Anastasii nepotes, imper
 ### (A. C. 533.) Ind. XI, Justiniano Aug. III coss.
 
 
-[0942B] {#pl.51.0942b}
+[942B] {#pl.51.942b}
 (A. C. 533.) Ind. XI, Justiniano Aug. III coss.
 Post diuturnum immanemque laborem contra Medos Romanis gestum sudoribus, tandem per Ruffinum patricium, perque Hermogenem magistrum officiorum, utrumque legatum a principe nostro missum, pax cum Parthis depacta est. Sponsionem percussi foederis ab utroque imperatore invicem sibi munera in concordiam missa secuta sunt.
 
@@ -927,49 +926,49 @@ Provincia Africa quae in divisione orbis terrarum a plerisque in parte tertia po
 ### (A. C. 535.) Ind. XIII, Belisario solo cos.
 
 
-[0942C] {#pl.51.0942c}
+[942C] {#pl.51.942c}
 (A. C. 535.) Ind. XIII, Belisario solo cos.
 Postquam Carthago Libyaque suo cum rege Selimero per Belisarium est subjugata, de Roma Italiaque deliberat imperator: iterumque expeditio, iterumque classis paratur, idemque ductor qui consul eligitur, rectoque navigio Siciliam properat, Catanam et Syracusas sine mora, immo omnem pervadit Trinacriam. Ibique comperiens quod in Africa civile bellum exoritur, et miles in proprium ducem insurgit, cum paucis ad Africam tendit, Solomoni qui praeerat subvenit: exercitum vero partim blandiendo, partim ulciscendo, inimicum tyrannum offugando, reipublicae consulit utilitati, remensoque navigio Trinacriam redit. Agapitus Romanae urbis episcopus a Theodato rege Gothorum in legationem directus Constantinopolim venit. Tzitta patricius in Mysia cum hoste Bulgarum congrediens ad latrum superior invenitur. Epiphanius episcopus regiae urbis ante adventum Romani praesulis moritur: cujus episcopatum contra canones Anthimus Trapezuntena Ecclesia relicta invadit.
 
 ### (A. C. 536.) Ind. XIV, post consulatum Belisarii.
 
 
-[0943A] {#pl.51.0943a}
+[943A] {#pl.51.943a}
 (A. C. 536.) Ind. XIV, post consulatum Belisarii.
 Ebremud Theodati genere relicto exercitu regio in Brutiis, ad Belisarium in Siciliam convolavit. In Africa vero, Solomone itidem cum exercitu dissidente, Germanus succedit Solomonem remittens ad principem. Belisarius Campaniam transiens Neapolim vastat. Gothorum exercitus Theodahadum regem habens suspectum, Vitigem in regnum asciscit: qui mox in campo barbarico regnum pervasit. Expeditione soluta Romam ingreditur, ubi jam Agapito Constantinopoli defuncto, Theodahadus rex Silverium episcopatui subrogarat, ibique residens dirigit Ravennam, Theodatum occidit, in loco qui dicitur Quintus, juxta fluvium Santernum: et ipse subsequitur per Tusciam, omnes opes Theodati diripiens, quas in Insula, vel in Urbevetus congregaverat. Ravennamque ingressus Matesuentham neptem Theodorici sibi sociam in regno plus vi copulat, quam amore. Belisarius favente Domino ingreditur. Germanus in Africa feliciter administrat. Agapitus Constantinopolim, ut diximus, episcopus de Roma adveniens, Anthimum mox Ecclesia pellit, dicens eum juxta ecclesiasticam regulam adulterum, qui sua Ecclesia dimissa ambierat alienam: in cujus locum Mennam presbyterum episcopum ordinavit: et ipse extremum diem obiit in Domino: in nullo tamen, sicut ei a principe objiciebatur, sentiens contra fidem. Ipso namque anno ob nimiam siccitatem pastura in Perside denegata, circiter quindecim millia Saracenorum ab Alamundaro cum Chabo et Hezido phylarchis limites Euphratesiae ingressa sunt. Ubi Batzas dux eos partim blanditiis, partim distractione [ Vel districtione] pacifica fovit, et inhiantes bellare repressit.
 
 ### (A. C. 537.) Ind. XV, iterum post consulatum Belisarii.
 
 
-[0943C] {#pl.51.0943c}
+[943C] {#pl.51.943c}
 (A. C. 537.) Ind. XV, iterum post consulatum Belisarii.
 Vitiges tyrannus exercitu aggregato Romam obsidet, cui tunc faventem papam Silverium Belisarius ab episcopatu submovit, et loco ejus Vigilium diaconum ordinavit. Temporeque longo Romam obsidente Vitige, Belisarius intus inedia vigiliisque laborans, auxilium ab imperatore deposcit. Cui directi sunt Martinus et Valerianus, uterque magister militiae: nec sic tamen Vitiges obsidionem reliquit. In Africa Germanus rebelliones milites cum Stotza tyranno inter Maurorum deserta bellando effugat. In Oriente quoque Joannes Cottistis arripiens tyrannidem, ante quam adversi aliquid tentaret, Daras exstinctus est. Ecclesia major Constantinopoli ab imperatore Justiniano singulariter in mundo constructa dedicatur die VI kal. Januarias.
 
 ### (A. C. 538.) Ind. I, Joanne solo Vel Volusiano et Joanne cos.
 
 
-[0943D] {#pl.51.0943d}
+[943D] {#pl.51.943d}
 (A. C. 538.) Ind. I, Joanne solo [Vel Volusiano et Joanne] cos.
 Adhuc Vitige in obsidione Romae morante, Joannes magister militum cum Batza, Conone, Paulo Remaque illustribus, magnoque exercitu apparato, ad Italiam properant, castraque ad portum Romanum collocant, laboranti Romae subveniunt. Quorum adventum Vitiges cernens, trium mensium temporis cum Belisario pacta confirmat, suosque legatos ad imperatorem transmittit. In qua pace Belisarius Campaniam redit, annonae copiam Romae illaturus: reversusque Campania contrarium sibi de medio aufert Constantinum patricium. Joannes vero in portu quae posuerat castra deserens, Samnitum regionem ingressus est, Aternoque oppido expugnato, Tremonem Gothorum ducem cum suis prosternit. Ortonam quoque similiter invadit: Picenum depraedans, Ariminum occupat. Quo audito Vitiges ab obsidione Urbis in qua adhuc post turbatam pacem consistebat, relicta Roma, per Clodiae aggerem et annonariam Tusciam transit Apenninum, et in Rubiconis fluminis ripa castra metatus, Ariminum obsidet. Unde proturbatus a Narsete de Constantinopoli, et a Belisario de Roma venientibus, fugit Ravennam. Cujus nepos Oraio Mediolanum longa inedia deterit, Mundilam Paulumque duces ibi positos cum suo milite obsidens. Narsete vero Arimino residente, Belisarius accedens Romam ad exhiemandum, deditione suscipit Urbinum, et Urbemvetus, et insulam laci Bulsinensis.
 
 ### (A. C. 539.) Ind. II, Appione solo cos.
 
 
-[0944B] {#pl.51.0944b}
+[944B] {#pl.51.944b}
 (A. C. 539.) Ind. II, Appione solo cos.
 Narses revertitur Constantinopolim. Belisarius obsidens Auximum septimo mense ingreditur, similiterque et Fesulam. Gothi Mediolanum ingressi muros diruunt, praedamque potiti, omnes Romanos interficiunt. Mundilam Paulumque duces abducunt Ravennam. Theudibertus Francorum rex cum magno exercitu adveniens, Liguriam totamque depraedat Aemiliam. Genuam oppidum in littore Tyrreni maris situm evertit ac praedat. Exercitu dehinc suo morbo laborante, ut subveniat paciscens cum Belisario, ad Gallias revertitur. Germanus de Africa Constantinopolim evocatur. Solomon ibi rursus dirigitur. Calluc magister militum cum Gepidis primum feliciter dimicans, secundo infeliciter ruit.
 
 ### (A. C. 540.) Ind. III, Justino jun. solo cos.
 
 
-[0944C] {#pl.51.0944c}
+[944C] {#pl.51.944c}
 (A. C. 540.) Ind. III, Justino jun. solo cos.
 Parthi in Syriam ingressi multas urbes subvertunt: contra quos Germanus arma arripiens, Justinum filium, eumdemque consulem, in ipsis fascibus secum ducit. Antiochia magna depraedata demolitur a Persis. Belisarius Ravennam ingreditur, regem Vitigem et reginam, cunctasque opes Gothosque nobiliores tollens secum, ad imperatorem revertitur, evocante se Marcello comite. Solomon in Africa feliciter dimicans rebelliones proturbat. Gothi trans Padum residentes, Oraio Vitigis nepote et Heldebado ductantibus, Vitigem regem cum regina opibusque palatii, nec non et Gothos audientes sedibus propriis pulsos, Orientemque per Belisarium abductos, rebellare disponunt, regem sibi statuentes Heldebadum: contra quem debellaturus Bessa patricius Placentium a Ravenna conscendit, Constantino Ravennam de Dalmatiis, ut praeesset exercitui, ab imperatore directo.
 
 ### (A. C. 541.) Ind. IV, Basilio solo cos.
 
 
-[0945A] {#pl.51.0945a}
+[945A] {#pl.51.945a}
 (A. C. 541.) Ind. IV, Basilio solo cos.
 Parthis persistentibus inimicis, Belisarius Orientis suscepit expeditionem, Germano regresso ad urbem regiam. Gothi Heldibado occiso Erarium sibi ordinant regem. Solomon in Africa interficitur: Sergius loco ejus dux successit belli, moderatorque provinciae.
 
@@ -980,14 +979,14 @@ Milites clam Veronam ingressi, dum avaritia inhiante de praeda concertant, a Got
 ### (A. C. 543.) Ind. VI, post consulatum Basilii anno II.
 
 
-[0945B] {#pl.51.0945b}
+[945B] {#pl.51.945b}
 (A. C. 543.) Ind. VI, post consulatum Basilii anno II.
 Totila devastat Campaniam, urbesque muratas evertens, per suos Tiburim obsidet. Mortalitas magna Italiae solum devastat, Oriente jam et Illyrico peraeque attritis. In Oriente Persis adhuc tenentibus conflictum cum nostris, Sergius in Africa inquietatur a rebellionibus cum Stotza et Mauris.
 
 ### (A. C. 544.) Ind. VII, post consulatum Basilii anno III.
 
 
-[0945C] {#pl.51.0945c}
+[945C] {#pl.51.945c}
 (A. C. 544.) Ind. VII, post consulatum Basilii anno III.
 Totila obsidet Firmum et Asculum, invasamque Neapolim desolat et Tibur. Roma vero obsidetur a longe, in qua praeerat Joannes magister militum. In Oriente Belisario constituto, exsulatur Joannes ex consule ordinario patricius atque praefectus praetorio, et domus ejus datur Belisario.
 
@@ -998,28 +997,28 @@ Totila Firmum et Asculum sub juramento ingressus est: milite Romano cum rebus su
 ### (A. C. 546.) Ind. IX, post consulatum Basilii anno V.
 
 
-[0945D] {#pl.51.0945d}
+[945D] {#pl.51.945d}
 (A. C. 546.) Ind. IX, post consulatum Basilii anno V.
 Vigilius papa LIX [ Forte LX] ab apostolo Petro, evocatus ab imperatore Roma egreditur, et in Siciliam venit. Totila occupata Lucania et Brutiis Neapolim subvertit. Romam obsidet. De Africa Sergius evocatur, et Areobindas, nepte imperatoris accepta, ibi judex dirigitur. In Oriente cum Parthis foedus initur per Constantianum magistrum militiae, et exercitus revertitur Constantinopolim.
 
 ### (A. C. 547.) Ind. X, post consulatum Basilii VI.
 
 
-[0946A] {#pl.51.0946a}
+[946A] {#pl.51.946a}
 (A. C. 547.) Ind. X, post consulatum Basilii VI.
 Gothi legationem mittunt ad imperatorem per episcopum civitatis Asisinatium, nomine Aventium. Joannes magister militum ad Italiam properat. Belisarius a Ravenna egressus venit Dyrrachium: indeque directo Joanne Calabria, ipse per Siciliam Romam perrexit. Papa Vigilius ingressus est Constantinopolim VIII kal. Febr. Totila dolo Isaurorum ingreditur Romam die XVI kal. Januarias, ac evertit muros, domos aliquantas igni comburens, ac omnes Romanorum res in praedam accepit; hos ipsos Romanos in Campaniam captivos abduxit. Post quam devastationem, XL aut amplius dies Roma fuit ita desolata, ut nemo ibi hominum nisi bestiae morarentur. Hinc veniens Belisarius murorum partem restaurat, venienteque Totila ad pugnam resistit. Eodemque anno de Africa neptis imperatoris revertitur vidua, occiso Areobinda a Gunthario tyranno, qui cum Stotza juniore tractans eum occiderat. Sed Artabanes utrosque comprehensos Guntharium occidit, Joannem idem Stotzam juniorem vinctum transmittit ad principem. Post aliquantos dies mittitur in Africam Joannes, et Artabanes evocatus praesentale accepit magisterium.
 
 ### (A. C. 548.) Ind. XI, post consulatum Basilii VII.
 
 
-[0946B] {#pl.51.0946b}
+[946B] {#pl.51.946b}
 (A. C. 548.) Ind. XI, post consulatum Basilii VII.
 Joannes magister militum in Campania praedans Gothos, nonnullos liberat senatores: qui postea patitur nocturnum Totilae superventum Bulgarum suorum proditione . . . . . . .
 
 ### (A. C. 549.) Ind. XII, post consulatum Basilii VIII. (A. C. 550.) Ind. XIII, post consulatum Basilii IX. (A. C. 551.) Ind. XIV, post consulatum Basilii X.
 
 
-[0946C] {#pl.51.0946c}
+[946C] {#pl.51.946c}
 (A. C. 549.) Ind. XII, post consulatum Basilii VIII. (A. C. 550.) Ind. XIII, post consulatum Basilii IX. (A. C. 551.) Ind. XIV, post consulatum Basilii X.
 His temporibus in Africa Mauri per Joannem patricium domiti sunt.
 
@@ -1030,14 +1029,14 @@ Hoc tempore Justinianus Augustus Narsem eunuchum chartularium et cubicularium su
 ### (A. C. 553.) Ind. I, post consulatum Basilii v. c. XII.
 
 
-[0946D] {#pl.51.0946d}
+[946D] {#pl.51.946d}
 (A. C. 553.) Ind. I, post consulatum Basilii v. c. XII.
 Theodebaldus Francorum rex moritur, et regnum ejus uxoremque Vanderadam Hlotarius rex, patris ejus Theodeberti patruus, accepit, qui jam XLIV annis regnabat. Quo ipso anno Illotarius ipse Saxones rebellantes juxta Wiseram fluvium magna caede domuit, et Thuringiam pervasam devastavit.
 
 ### (A. C. 554.) Ind. II, post consulatum Basilii v. c. XIII.
 
 
-[0947A] {#pl.51.0947a}
+[947A] {#pl.51.947a}
 (A. C. 554.) Ind. II, post consulatum Basilii v. c. XIII.
 Vigilius papa, tandem ab imperatoribus Romanis et a Narse de exsilio relaxatus, cum Romam redire coepisset, in Sicilia morbo calculi tactus decessit: moxque Romam perlatus, apud S. Marcellum in via Salaria sepultus est. Pro quo ordinatus Pelagius papa LXII [ Forte LXI] sedit annis XI, mensibus X. Qui a populo Romano factionis contra Vigilium incusatus, celebratis una cum Narse litaniis, apud S. Petrum ambone ascenso, evangelioque super caput suum posito, juramento se crimine purgavit.
 
@@ -1048,14 +1047,14 @@ Hoc tempore Saxones iterum Hlotario rebellantes, cum ab eo peterentur hostiliter
 ### (A. C. 556.) Ind. IV, post consulatum Basilii v. c. XV.
 
 
-[0947B] {#pl.51.0947b}
+[947B] {#pl.51.947b}
 (A. C. 556.) Ind. IV, post consulatum Basilii v. c. XV.
 His diebus Hramnus patri suo Hlotario, annuente patruo Hildeberto rebellans, regnum Francorum seditione perturbat. Saxones factione Hildeberti in Francia praedas egerunt. Hildebertus Remensem Campaniam populatur.
 
 ### (A. C. 557.) Ind. V, post consulatum Basilii v. c. XVI.
 
 
-[0948A] {#pl.51.0948a}
+[948A] {#pl.51.948a}
 (A. C. 557.) Ind. V, post consulatum Basilii v. c. XVI.
 In Britannia Bridus rex Pictorum efficitur. Hildebertus rex Francorum circa haec tempora moritur, et Parisius in Basilica S. Vincentii a se constructa sepelitur, regnumque ejus frater Hlotarius assumens, totam paterni regni monarchiam obtinuit.
 

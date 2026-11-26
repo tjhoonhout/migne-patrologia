@@ -1,17 +1,17 @@
 ---
-id: pg.031.412
-sigla: pg.31.variant-readings-of-paris-manuscripts
+id: pg.031.412.grc
+work: pg.031.412
 title: "Variant Readings of Paris Manuscripts"
-work: "Variant Readings of Paris Manuscripts"
 creator: "Basil the Great"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 31"
+authority-type: father
+edition: "PG 31"
 columns: "1831–1847"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/412.xml)"
 status: current
-anchors: "sigla.reference — {#pg.31.colN}"
+anchors: "migne-column — {#pg.31.colN}"
 ---
 
 # Variant Readings of Paris Manuscripts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.31.colN}"
 **Author**: Basil the Great  
 **Series**: PG 31  
 **Columns**: 1831–1847  
-
 [1831] {#pg.31.1831}
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.202.5165
-sigla: pl.202.preface-to-his-collection-of-homilies
+id: pl.202.5165.la
+work: pl.202.5165
 title: "Preface to his collection of homilies"
-work: "Preface to his collection of homilies"
 creator: "Gilbertus Foliot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202–1306B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5165.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Preface to his collection of homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Gilbertus Foliot  
 **Series**: PL 202  
 **Columns**: 202–1306B  
-
 [202] {#pl.202.202}
 Praefatio in suam collectionem homiliarum
 GILBERTI PRAEFATIO IN SUAM HOMILIARUM COLLECTIONEM.(D. GILES, Epist. Gilb. Foliot, ep. 329.)

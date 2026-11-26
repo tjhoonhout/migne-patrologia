@@ -1,17 +1,17 @@
 ---
-id: pg.159.2745
-sigla: pg.159.title-page
+id: pg.159.2745.grc
+work: pg.159.2745
 title: "Title Page"
-work: "Title Page"
 creator: "PG 159 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 159"
+authority-type: father
+edition: "PG 159"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2745.xml)"
 status: current
-anchors: "sigla.reference — {#pg.159.colN}"
+anchors: "migne-column — {#pg.159.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.159.colN}"
 **Author**: PG 159 (anthology)  
 **Series**: PG 159  
 **Columns**: 5–7  
-
 [5] {#pg.159.5}
 
 ### ΛΑΟΝΙΚΟΥ ΧΑΛΚΟΚΟΝΔΥΛΟΥ ΑΠΟΔΕΙΞΙΣ ΙΣΤΟΡΙΩΝ ΔΕΚΑ.

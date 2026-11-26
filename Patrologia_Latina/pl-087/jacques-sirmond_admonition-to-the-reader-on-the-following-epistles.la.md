@@ -1,17 +1,17 @@
 ---
-id: pl.087.8357
-sigla: pl.87.admonition-to-the-reader-on-the-following-epistles
+id: pl.087.8357.la
+work: pl.087.8357
 title: "Admonition to the Reader on the Following Epistles"
-work: "Admonition to the Reader on the Following Epistles"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8357.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Admonition to the Reader on the Following Epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Admonitio
 JACOBI SIRMONDI ADMONITIO AD LECTOREM DE SEQUENTIBUS EPISTOLIS.

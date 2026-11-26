@@ -1,17 +1,17 @@
 ---
-id: pl.143.3403
-sigla: pl.143.diplomas
+id: pl.143.3403.la
+work: pl.143.3403
 title: "Diplomas"
-work: "Diplomas"
 creator: "Bruno of Toul"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3403.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Bruno of Toul  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Diplomata
 SANCTI LEONIS IX DIPLOMATA DATA CUM ADHUC EPISCOPUS TULLENSIS AGERET.
@@ -28,21 +27,21 @@ SANCTI LEONIS IX DIPLOMATA DATA CUM ADHUC EPISCOPUS TULLENSIS AGERET.
 I. Bruno, episcopus Tullensis abbatiae Sancti Apri possessiones confirmat. (Anno 1034.)[Dom Calmet, Histoire de Lorraine, Preuves, I, 413.]
 
 
-[0583C] {#pl.143.0583c}
+[583C] {#pl.143.583c}
 In nomine sanctae et individuae Trinitatis, omnium quae subsistunt aeternaliter creatricis atque moderatricis, Bruno, sanctae Tullensis Ecclesiae, humilis praesul.
 Divinae dispositionis gratia agitur quotiescunque animus uniuscujusque ad bonum velle inspiratur, maxime ille qui plus caeteris in hoc mundo aliquid habere cernitur, cum invigilat ut de rebus terrenae dominationis Dei clementia sibi propitietur; nobis tamen pastoribus Ecclesiae pia sollicitudo indicitur ut grex Dominicus in ea constitutus nostra providentia pascatur, et gemina vitae substantia sub temporali administratione fulciatur. Idcirco universis Ecclesiae nostrae, cui Deo auctore praesidemus, tam praesentibus fidelibus quam etiam post longe sequentibus, certa ratione manifestum esse volumus quod ad locum Sancti Apri devenientes, et victualem monachorum administrationem pie considerantes, nobis in futuri districtione judicii non modice profuturum esse credimus si ea quae ad alimenta fratrum illic Deo servientium pertinent augeremus; ut per hoc et memoriale nostrum in eo loco certius consisteret, et servorum Dei pro adeptione salutis nostrae oratio perpetualiter non cessaret. Hujus itaque rei gratia ducti, ac paterna sollicitudine permoti, altaria ecclesiarum quas modernis temporibus ab ingenuis hominibus, seu a quibuslibet vicinis noviter acquisitas possidere videntur, consilio fidelium nostrorum per synodale decretum eis donatione firma concessimus: ea scilicet stabilitate et lege qua caetera altaria totius abbatiae tenuerant ab antiquo tempore, id est ut, decedentibus vicariis quibus tantummodo curam animarum per eorum electionem committimus, ipsi eadem altaria redimere nequaquam compellantur, sed solummodo electione sua, ut dictum est, succiduos vicarios exhibeant, qui de manu nostra curam animarum suscipiant. Altaria vero quae illis concessimus, haec sunt, videlicet, altare ecclesiae in villa quae dicitur Vallis-Curia; altare ecclesiae in villa quae dicitur S. Germani Archadis; altare ecclesiae in Saponaria; altare ecclesiae in Mollenis-Villa; altare ecclesiae in Claregio. Habebant etiam dimidiam ecclesiam in Tantonis-Villa, quam vir recordabilis memoriae Rainardus, ex comite in praedicto monasterio monachus factus, cum omni patrimonio quod ibidem possederat, ad coelestes thesauros transtulerat, dum maneret in vita; nam altera dimidia pars de praebenda fratrum canonicorum hujus sedis erat. Et quia altare non poterat dividi lege supradicta, tradidimus utrumque donatione communi, quatenus de hac pietate fratres praesentialiter in memoriam reducant, quantum pro bona voluntate omnipotenti Deo pro nobis instanter supplicare debeant. Petimus denique et obsecrantes deprecamur successorum nostrorum paternam benevolentiam, ut haec nostrae largitatis oblatio firma habeatur et rata, sicuti et ipsi quoque sua decreta constituturi sunt servare perenniter illibata; scientes procul dubio se ita pro bona voluntate remunerandos, sicuti pro temeritate eorum, quae pro animarum remedio constituta sunt, ab auctore mundi gravius puniendos. Ut autem haec nostrae traditionis concessio in futuris temporibus firmior habeatur ac perpetualiter illaesa conservetur, manu omnium fidelium nostrorum eam corroborari fecimus, et auctoritatis nostrae gratia durare per succedentia tempora decernimus.
 
 
-[0585B] {#pl.143.0585b}
+[585B] {#pl.143.585b}
 Ego Bruno indignus episcopus manu propria subscripsi. Signum Gibuini primicerii. Signum Dudonis Virdunensis primicerii Signum Ulderici archid. Signum Ebydrici archid. Signum item Udelrici archid Signum Lamberti archid. Signum Benzelini archid. Signum Geberoni archid. Signum Lanzelini archid.
 
 
-[0585C] {#pl.143.0585c}
+[585C] {#pl.143.585c}
 Data XVIII Kal. Julii, anno ab incarnatione Domini 1034, indictione II, anno vero domni Conradi regis X, imperii nono, pontif. quoque domni Brunonis VIII, comite Rainardo juniore.
 Ego Harduinus sacerdos et mon. jussu domni abbatis Vidrici scripsi.
 
 
-[0585D] {#pl.143.0585d}
+[585D] {#pl.143.585d}
 Acta Tullo in plenaria synodo.
 
 ### II. Bruno Tullensis Ecclesiae episcopus consecrat oratorium Bertiniacae curtis. (Anno 1036.)Perard, Recueil de diverses pièces servant à l' histoire de Bourgogne, pag. 185.
@@ -51,19 +50,19 @@ In nomine Dei omnipotentis, nomine triplicis, numine simplicis, BRUNO humilis Le
 Noverit industria fidelium Christi, tam futuri temporis quam praesentis, quod vice quadam dum, ex more pastorali, nostri parochiam pontificii perambularemus, contigit nos apud Bertiniacam cellam hospitari cum fidelibus. Itaque eo loci dominus abbas Divionensis, Halinardus nomine dictus, cujus cella illa intererat, pariterque domnus abbas, Vuidricus noster, de coenobio sancti Apri, ambo conversatione laudabiles, convenere gratia nostri. Porro locus ille satis eleganter Dei servitio exstiterat constructus et dedicationis benedictione nondum munitus, et, quod nobis gratius, disciplinate a monachis religiosis incolebatur. Igitur praefati abbates petierunt illud nos dedicare oratorium, utpote ecclesiam nostrae dioecesis et regiminis. Quorum annuendo preci explevimus quod nostri erat officii. Ordinatis vero de quibus interpellabamur rebus omnibus, consultu fidelium commorati sumus ut sanctum Christi martyrem Benignum, cujus honori illum sacravimus locum, quavis donatione sustentaremus quatenus per hoc stabiliretur inibi memoriale nostri, et vivi et defuncti. Diu ergo super his meditantibus nec ad manus quod dari posset celebre habentibus suggestum est altaria de duabus ecclesiis, quae erant sancti illius, sub nostra ditione pendere darique possibile nostro consisteret velle.
 
 
-[0586B] {#pl.143.0586b}
+[586B] {#pl.143.586b}
 Sed quia res perspicuas saepe contingit quadam dubietatis caligine impediri, verebamur ne illata, subita et indiscussa donatio contraheret in posterum aliquid sinistri et ne fieret quandoque seminarium scandali; sed quoniam legis praesidio et aequitatis lance id facere conabamur, statutis induciis distulimus quod sedem nostram repeteremus. Denique postmodum, una dierum, convocari fecimus nostri cleri concilium, cujus in medium recitatur petitio abbatum praedictorum. Relatum est omnium qui aderant concilio id nec perfici nec stabiliri posse absque testamentis utrinque cum chirographo notatis. Horum laude, et petitione et arctius caeteris domno abbate Vuidrico insistente, donavimus sancto Benigno duo altaria, videlicet de Solvis monte et Volferei curte, eo rationis tenore quandiu inibi regulariter celebraretur ordo vitae monasticae; sin secus, quoniam, proh dolor! potentes saeculi tales non sunt quales ante habiti sunt, si forsan episcopus Singonensis per cupiditatis zelum usibus suis illud rapuerit monasterium, sive, pulsis exinde monachis regularibus, pomposa saecularitas idem subintroierit coenobium, haec altaria, illi Ecclesiae concessa sine ulla controversia, absque apostrophali garrulitate, in nostram redeant potestatem. Et quia thesaurus rerum omnium memoria est, ne posteri nostri ullo perturbationis errore praepediantur, sed conventio ista sine velamine fieri illis aperta reveletur, haec testamenta in alterutram partem chirographo notare fecimus, ut comprobatione veri testimonii sit tenentibus et tollere volentibus idoneus defensionis locus.
 
 
-[0586D] {#pl.143.0586d}
+[586D] {#pl.143.586d}
 Signum Brunonis pontificis, manu propria hoc testamentum confirmantis; S. domni abbatis Halinardi; S. Gregorii praefatae cellae prioris; S. Vuidrici abbatis; S. Hunaldi abbatis; S. Gibuini primicerii; S. Vualterii decani; S. Odelbrici archid.; S. Lietardi archid.; S. Gelizonis archid.; S. Herberti archid.; S. Vuidrici archid.; S. Lamberti archid.; S. Stephani archid.; S. Rodulphi archid.; S. Beselini archid.; S. Raynardi ejusdem civitatis comitis; S. Hugonis fratris domni episcopi; S. Milonis; S. Bruchardi; S. Stephani; S. Bosonis; sig. Heinrici advocati; S. filii ejus Sigifridi.
 
 
-[0587A] {#pl.143.0587a}
+[587A] {#pl.143.587a}
 Igitur quoniam, secundum Apostolum, « nobis est videndum quomodo caute ambulemus, quoniam dies mali sunt, » hunc censum de istis altaribus non perdonamus, sed pro solida vestitura nobis nostrisque successoribus persolvendum reservamus. Cum autem contigerit ea vicariis viduari, potestatem libere obtineant, sine respectu episcopi et archidiaconi, alios imponendi et illis ea vendendi.
 
 
-[0587B] {#pl.143.0587b}
+[587B] {#pl.143.587b}
 Acta sunt haec Tulli, in plenaria synodo habita VIII Idus Octobris, luna XIII, epacta prima, concurrente IV, bissexto, anno incarnationis Dominicae 1036, indictione V; anno regni Chonradi XIII, imperii vero X.
 Ego Dizilinus cancellarius, indignus levita domus sancti Stephani, scripsi et publice relegi.
 
@@ -71,24 +70,24 @@ Ego Dizilinus cancellarius, indignus levita domus sancti Stephani, scripsi et pu
 III. Bruno, Tullensis episcopus, fundationem prioratus de Daguliaco (de Deuilly) confirmat. (Anno 1044.)[Dom Calmet, Histoire de Lorraine, I. Preuves, pag. 417.]
 
 
-[0587C] {#pl.143.0587c}
+[587C] {#pl.143.587c}
 In nomine sanctae et individuae Trinitatis, Patris, et Filii, et Spiritus sancti, Bruno episc. Divinae legis praecepto commonemur bonum facientes non deficere, sed de die in diem sanctorum loca accrescendo, Christi annuente gratia, in eleemosynarum largitate proficere pro viribus. Itaque noverit universitas credentium, quod Galterius de Daguliaco, cum consilio et voluntate conjugis suae Adilae, construxerit in antiquo sui juris praedio quoddam coenobiolum monastico ordini congruum, quod pro sua suorumque praedecessorum ac successorum salute monasterio Sancti Apri in suburbio Leuchorum urbis sito perpetua possessione tradiderit subjectum, et quasdam suae haereditatis ecclesias ad subsidium fratrum Deo ibi servientium perpetuo retinendas jure eidem loco delegaverit, et ad confirmandum suae donationis testimonium, hanc chartam in praesentia nostra cum auctoritate apostolica conscribi inde et roborari fecerit. Inter Francos scilicet Maireium ( entre Frain et Maré ), mansos duos in dote praedicti coenobii ecclesiae, cum terris, pratis et mancipiis Durando et uxore ejus Gisla et filiis ejus. Ecclesiam de domno Valerio ( Domvallier ), cum V solidis et dimidio de fisco, et modiis V avenae cum capella Sirei-curtis ( Sérécourt ), et mancipiis Thihero et Durando cum sua matre. Ecclesiam Malisei-curtis ( Morizécourt, autrefois Malsécourt ) cum duodecim denariis de fisco, et mancipiis Grimaldo et uxore ejus ac filiis ejus, et Roberto. Medietatem ecclesiae de Domno-Petro ( Dampierre, présentement la Petite Martigny ) cum manso uno, et terra, et prato. Medietatem ecclesiae de Aureliani mansionibus ( Oreilmaison ). Ecclesiam Totelenei-curtis ( Tolaincourt ) cum duodecim denariis de fisco et uno receptorio, et cum mancipiis Joseleino et Haimone, cum fratribus et sororibus eorum uxoribusque ac filiis, et Humberto cum liberis. Ecclesiam Seivillae cum receptorio. Et duodecim denariis de fisco. Ecclesiam Madonis villae, cum quinque solidis de fisco et totidem modiis avenae, et cum capella Morlenicurtis ( Morlaincourt ), et cum tribus receptoriis in anno, et mancipiis Rainfredo, cum uxore et liberis, terris et pratis. Medietatem ecclesiae Ciricis-curtis ( Xircourt ) cum receptorio uno et duodecim denariis. Ecclesiam Sancti Hilarii-montis ( Hilairmont ) cum receptorio uno, et duodecim denariis cum omni praedio in silvis, pratis, terris cultis et incultis, servis et ancillis. Tres partes ecclesiae Faucaudicurtis ( Foucaucourt ) cum duobus receptoriis et totidem solidis, et cum medietate eleemosynarum et oblationum, et cum omni praedio in silvis, vineis, pratis, terris cultis et incultis, servis et ancillis. Tertiam partem Radalli-villae cum receptorio uno et sex denariis, et cum servo Rainero ejusque manso. Ecclesiam de Monasteriolo ( Le Mouserot ) cum receptorio uno et sex denariis, et cum servo Rodulfo et uxore ac liberis, ac manso. Ecclesiam de Frasnello ( Frenel ) cum servis Josperto et Angelrada, et Bernardo cum medietate liberorum. Medietatem ecclesiae de Roverio ( Rouvre en Saintois ), et de alia medietate sextam partem cum duobus receptoriis, et quindecim denariis, et cum mancipiis Folberto et uxore ac liberis, et manso. Ecclesiam de Masnillo ( Mainil ) cum servo Balduino et uxore ac liberis, cum duobus receptoriis et duodecim denariis. De ecclesia sancti Hilarii medietatem, cum duabus capellis Mannonis-curtis ( Manoncour ), Girandi-curtis ( Girancour ), et servo Thiebaudo cum uxore et liberis, et banno territorii ipsius ecclesiae cum tribus receptoriis et quindecim denariis, et cum tertia parte eleemosynarum et oblationum. Campum qui adjacet monasterio, usque ad silvam quae vocatur Banosus, et ultra silvam alterum campum usque ad rivum, aliumque inibi cum silva apposita, quem dedit Erembertus presbyter pro suae animae remedio. Molendinum versus occidentem, cum duobus pratis adjacentibus. Campum a Romoldo villico datum, juxta nostram corvatam situm. Mansum apud Mannonis-curtem ab Everardo presbytero datum, cum terra et prato ibi adjacente et vineam ab Eremberto presbytero datam. Apud Martiniacum ( Martigny ) pratum ad tres carros, datum pro remedio Albrici. Alodum de Rosolio ( Ronceux ) cum servis et ancillis, pratis, terris cultis et incultis, silvis, aquis, cum piscatione suae partis, Albertum cum uxore et liberis. Pratum etiam apud Gimiriacum ad duodecim carros feni. Praedia apud Bonfagit ( Bonfay ), et Danvillam; usum silvae adjacentis castro suo, concessit monachis hominibusque eis subditis quomodo sui uterentur servi. Usum etiam aliarum silvarum et pascuarum aquarumque in omnibus suis praediis, servis ejusdem cellae concessit ibidem manentibus, ut utantur sine omni servitio more suorum servorum. De mercato etiam castro suo adjacente concessit eis decimum denarium, scilicet de teloneo, de justitia vel de omni alio redditu. Unum ex furnis banalem. Widricus etiam abbas coenobii Sancti Apri plurima ornamenta contulit praedictae cellae, et apud Vallerias vineam ad quinque carros vini, quae dicitur Clausus Lamberti in pago Tullensi. Concessit quoque, ut si servus S. Apri acciperet uxorem ex ancillis hujus cellae, absque omni refragatione eam teneret, similiterque servum hujus ancillae Sancti Apri facta stabili communitate in conjugium susciperet. Advocatiam autem praedicti loci Walterius sibi et uxori suae Adilae retinuit, et post eos uni suorum haeredum qui major natu fuerit. Constituit autem ne ulli suorum haeredum hanc advocatiam tenenti cuiquam in beneficium eam dare liceat, sed ipse eam in suo dominio possideat, quae post eos ad filium suum Odelricum deveniat, et post eum quicunque propinquior haeres castrum Daguliacum jure possederit, eamdem advocatiam teneat. Summam autem servitii sibi suisque haeredibus pro memoria advocatiae dandi omnibus annis statuit, extra quam nihil amplius requiratur, id est, duos solidos monetae ejusdem pagi in festo sanctae Mariae de Candelis; de justitiis autem clamationum quas praepositus ejusdem loci per se potuerit diffinire, nihil advocatum concessit accipere. Sed si monachus non valeret contumaciam alicujus evincere, advocatum sibi in adjutorium advocaverit, tunc trium denariorum summam accipiat, ita tamen ut duas partes monacho habere prius faciat, reliqua omnia dispositioni abbatis Sancti Apri coenobii ordinanda permittit. Ego vero Bruno Dei gratia praesul indignus, pro bona fidelis viri intentione, ecclesiam inibi constructam Deo et beatae Mariae dedicavi, eamque a subjectione ecclesiae de domno Valerio cum omnibus appendiciis suis removi, et quidquid infra atrium continetur potestati monachorum subjeci, et auctoritate apostolica interdixi ut nullus aliquo temerario ausu, sive episcopus aut quilibet, in loco illo de aliqua violentia infra atrium facta justitiam expetat, nisi monachi per vicarium suum clamaverint, aut aliqui maligni rebellaverint; in qua ecclesia tria altaria constructa, et a nobis benedicta, ipsamque privilegio auctoritatis apostolicae cum vinculo perpetuae anathematis hac libertate donavi, ut nemo deinceps ea infringere nec sigillare aut in eis divina officia celebrare nisi permissione aut jussione monachorum praesumat. Et qui extra in castro vel in suburbio commanserint, parochiales ejusdem ecclesiae et subditos vicario et monachis per omnia esse decrevi. Praeterea pro bono affectu quem erga ipsum et Sancti Apri locum habui, ad supplementum eleemosynae, quatuor altaria cum suis redditibus eidem loco tradidi, scilicet altare Totileni-curtis, altare Medonis-villae ( Médonville ), altare Faucaudis-curtis, altare de ecclesia Sancti Hilarii, ea conditione ut jam in reliquo decedentibus vicariis non redimantur, secundum morem aliarum ecclesiarum, sed ab eo qui coenobio praefuerit idonei vicarii eligantur, et ab episcopo cura eis animarum tantummodo injungatur. Ut autem hae nostrae convenientiae firmius stabiliantur, decrevimus omni anno duodecim denarios ejusdem pretii ad altare S. Stephani Leuchorum sedis, pro memoria subjectionis, in Purificatione sanctae Mariae, a loci ejusdem cellae praeposito persolvi. Si autem aliquis successorum nostrorum per succedentia tempora hanc eleemosynam infirmare aut infringere, vel contra justitiam nostrae devotioni refragare voluerit, pastorali auctoritate et etiam anathemate constringatur atque ad rectitudinem redire cogatur. Et ut haec nostra traditio firmior vel stabilior habeatur, hanc chartam in praesentia nostra in plenaria synodo recitari fecimus, testibusque subscriptis roborandam tradidimus, laude et consensu omnium clericorum nostrorum, omnesque qui huic nostrae sanctioni rebellaverint perpetuo anathemate a communione sanctae Ecclesiae separavimus, nisi resipuerint et Deo digne per poenitentiam satisfecerint.
 
 
-[0590B] {#pl.143.0590b}
+[590B] {#pl.143.590b}
 ( Quod sequitur atramento et scriptura paulum differre videtur a praecedentibus. )
 Hanc quoque diffinitionem praebendariam auctoritate qua supra omnia disposuimus, inter monachos et capellanum ordinare summa pace cum consilio ipsius domini, qui cellam construxerat procuravimus, et subtus ascribere ad memoriam posterorum fecimus, scilicet quinque modia frumenti cum siligine, vel pisae, vel fabae, V modios spelte, quinque annonae, privatas missas, primam missam ad corpus defuncti, peras, nuptias, purificationes mulierum, sepulturam albatorum, confessiones, festum sanctarum animarum, absque candela in quinque festivitatibus annualibus, singulos denarios, et in ipsis festivitatibus cum fratribus refectionem eleemosynam defuncti quantum vivus donaverit, monachis autem quorum ecclesia est reliqua omnia concessimus; et omnes qui huic ordinationi obviaverint, sub perpetuo anathemate damnavimus. Signum Gebisonis primicerii et cancellarii. Sig. Stephani archidiaconi. Sig. Roberti archidiaconi. Sign. Widrici archidiaconi. Sign. Rainardi com. Sign. Conraudi com.
 
 
-[0590D] {#pl.143.0590d}
+[590D] {#pl.143.590d}
 Anno pontificatus domni Brunonis XIX, urbis comite Rainardo juniore; Segettensis pagi ubi ipsa cella sita est, comite Ricuino juniore.
 Ego Lambertus levita ad vicem domni Gebizonis primicerii et cancellarii rogatus scripsi et subscripsi.
 ( Quod sequitur est atramenti primitivi et manus ejusdem cum initio diplomatis. )
 
 
-[0591A] {#pl.143.0591a}
+[591A] {#pl.143.591a}
 Ego Bruno Dei gratia Leuchorum praesul indignus subscripsi et signavi. Sign. Theoderici 2 note Sign. Herberardi Signum Hugonis de Cysa urbe Italorum. archiepiscopi Trevirorum. Sign. Adhelberonis Metensis episc. Virdunensis episcopi. Sign. Hugonis Chrisopolitani archiepiscopi. Sign. Widrici abbatis sancti Apri. Sign. Herberti primicerii. Sign. Herberti archidiaconi. Sign. Valtheri comitis. Sign. Rainardi comitis. Sign. Odelrici comitis. Sign. alterius Oderrici comitis. Sign. Henrici advocati. Sign. Gomberti. Sign. Norberti. Sign. Reimbaldi. Data sunt haec anno ab Incarnatione Domini 1043, indictione II, epacta XIV, concurrente VI, regnante Henrico secundo Romanorum Augusto.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Il ne fut fait archevêque qu' en 1047. Il ne fut aussi evêque qu' en 1047.

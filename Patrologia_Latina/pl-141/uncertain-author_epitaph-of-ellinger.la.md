@@ -1,17 +1,17 @@
 ---
-id: pl.141.1129
-sigla: pl.141.epitaph-of-ellinger
+id: pl.141.1129.la
+work: pl.141.1129
 title: "Epitaph of Ellinger"
-work: "Epitaph of Ellinger"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1129.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Epitaph of Ellinger
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epitaphium Ellingeri
 EPITAPHIUM ELLINGERI ABBATIS(MABILL., Analect. nov. edit., pag. 437.)

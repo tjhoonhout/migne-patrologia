@@ -1,17 +1,17 @@
 ---
-id: pl.061.2354
-sigla: pl.61.poems
+id: pl.061.2354.la
+work: pl.061.2354
 title: "Poems"
-work: "Poems"
 creator: "Uncertain author (Paulinus of Nola?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2354.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author (Paulinus of Nola?)  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 Poemata
 POEMATA.
@@ -33,10 +32,10 @@ POEMA PRIMUM 2 . Uxorem hortatur ut se totam Deo dedicet 3 .
 ### POEMA II. De nomine Jesu.
 
 
-[0740C] {#pl.61.0740c}
+[740C] {#pl.61.740c}
 POEMA II. De nomine Jesu.
 (Huc adscitum ex Adversar. Commentar. Barthii lib XXXIV, c. 1. Vide Dissert. 6, n. 2.) 751-752 Lux festa sacris vult 41 litari paginis, Remove profanos codices: Hymno sacranda 42 Nominis primordia Quae Christus imperat coli. In ore Christus nectar, in lingua favus; Ambrosia viva in gutture, 43 Lotus beata in pectore, a qua nescias Abire gustata semel. Mel in medullis, lux serena 44 pupullis, In auribus vitae sonus. Elin ve plectrum suavis eloquentiae Hoc nomine audito redit. Cursu vagante, lubrico infortunio Tentationibus 45 Mali, Siti et 46 fame, calore et algu mortuis 47 Malagma praebetur potens, Penetrale mentis dira desperatio 48 Peccaminum ob molem quatit? Saevit paterna in viscere imo pravitas? Libido succendit faces? Auri cupido molle pectus incitat Per fas nefasque cogere? Faetentis animus 49 ardet ingluviem gulae Venere atque Baccho perditam? Cruentus ultor raptat iracundiam Mucrone prompto 50 stinguere? Inferre mandat terror infortunium Cavere quod possis male? Vis impotens sui ejicit patientiam, Et arma quaerit perdita? Fidem sinistra quassat obstinatio Felix 51 errorum non diu? Hoc ad salutem nomen auditum venit, Hoc omne tollit pharmacum. Obsessa membra, spiritusque daemone Vexatus impurissimo, Hoc hoc medelam sortiuntur nomine, Redeuntque sursum ab inferis Cantata 52 diro carmine; et bustis sono Devota 53 sago corpora Vim colligantis perfidam excutiunt luis, Et sana vertuntur 54 domum. 753-754 Compago quem soluta membratim jubet Lecto sedere debilem; Quem caecitas, crux omnium miserrima Addixit alieno pedi; Utroque claudum quem venire poplite Videt universa civitas, Suis redire gressibus domum queunt Nomen celebrantes Dei. Salve, o Apollo vere, Paean inclite, Pulsor draconis inferi. Dulcis tui pharetra 55 Testimonii Quod quatuor constat viris; Sagitta melle tinctilis prophetico, 56 Pinnata patrum oraculis; Arcus paternae forte virtutis sonans, Miraculis nervus potens, Stravere veterem morte serpentem 57 sua. Io triumphe nobilis! Salve beata 58 seculi victoria, Patens beati temporis. Salve, quod omnes coelici, medii, inferi, Nomen genu flexo audiunt. Salve unus, unus, unus, in trino Deus, Salve una in uno Trinitas. Haec, lux Eoo cum levata cardine Iter diurnum suscipit; Haec, cum occidente sol subit curru fretum, Benedictio me consecrat, Crucifixe victor, expiator criminum 59 In morte vita praepotens, Fac cum supremo sevocabor tempore, Ab obruto malis chao Traducat ista me tibi benedictio; 60 Caro interim terrae data, Ne se inquieta mentis excruciet mora, Faetente vincta carcere.
 
 
-[61] {#pl.61.61}
+[61] {#pl.61.61.2}
 Additional notes to these poems have been printed by Migne as a separate document at columns 741-744. Each superscript number in the text of the poems refers to the number of the note in this separate document. Alias 31. Vide Dissert. 6, n. 2. Manuscripti codices quatuor, cupidasque vana mentes. Ita mss. tres Germ., Jol. et Vict. 1. Alter cum ed. Rosv., alta. Vide prae edentia. Vide carm. 24, v. 304. Ex mss. quatuor emendavimus silvae. Ed. Rosv., silva. Vide carm. 35, v. 12, Sic mss. 4. Ed. Rosv., Ut. Mss. codices Jol. et Victorini duo, sit., et vers. seqq., putant. Mss. tres, Non autem gravis est. Vulgata lectio concinnior. Vide carm. 24, v. 792, et 25, v. 4. Ita reposuimus ex mss. codicibus quatuor; nec tamen vulgata lectio non optima, Et proprio pascat loculo quos norit egentes. Mss. duo Jol. et Vict. 1, habere. Sic emendavimus ex mss. quatuor codicibus. Ed. Rosv., curae. Vide eamdem licentiam carm. 24, v. 293, et c. 35, v. 616. Ita restitutum ex tribus mss., 1 Germ. et Victorinis duobus. Ante erat Ille Deus coeli, rerum, ter raeque creator. V. carm. 35, v. 54. Vide carm. 35, v. 137, 155 et 156. Ibid., v. 138. Ibid., v. 154 et 170. Vide carm. 15, v. 195. Vide carm. 35, v. 457. Sic repositum ex mss. Germ. Jol. et 1 Vict. Alter Vict. cum ed. Rosv., sit. Vide carm. 26, v. 31, et carm. 30, v. 105. Vide ep. 38, n. 4. Vide carm. 17, v. 322. Ita mss. Germ. et 1 Vict. Alii codices, honores. Vide carm. 27, v. 507. Ms., luminis. Correctio nostra confirmatur ex v. 12, 33, 37, 50 et 64. Arbor, cujus fructus suavissimus. Vide Paul. ep. 16, n. 7. Id est pupillis, ut apud Prudent. Hamartig. v. 308, 374, 382. Id est diaboli: haec vox Paulino familiaris. Vide carm. 24, v. 304, et append. carm. 1, v. 25. Malagma est medicamentum quod molli tritione et absque igne, ut tradunt veteres magistri, mixtum est. Barthius Adversar. Commentar. lib. VII, c. 8. Eadem voce usus est Paulinus noster in epist. 12 ad Amandum, n. 3. Peccaminum. Ita Prudentius in Apotheosi, v. 915, et Cathemer. hymno 9. Ms., horret, nullo sensu. Id est exstinguere. Simplex pro composito saepissime apud Paulinum. Licentia poetica. Vide carm. 24, v. 494. Vide Dissert. 6, n. 2. Sago, id est magico. S. Ambrosius lib. IV in Hexaemer., c. 8, n. 33, in editis plerisque, magicae artis carmina. Mss., sagae, semel et iterum. Id est revertuntur. Id est Novi Testamenti. Pro pennata. Hac voce usus est Prudentius Apotheos. v. 615. Vide not. 59. Ms., seculis. Vide carm. 24, v. 573. Ms., Quod utile interim dato. Neu, etc.

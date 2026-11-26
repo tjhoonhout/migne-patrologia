@@ -1,17 +1,17 @@
 ---
-id: pl.032.2115
-sigla: pl.32.second-rule
+id: pl.032.2115.la
+work: pl.032.2115
 title: "Second Rule"
-work: "Second Rule"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2115.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Second Rule
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Regula secunda
 REGULA SECUNDA.
@@ -37,5 +36,5 @@ Contulimus istud opusculum ad exemplar Corbeiense ante mille annos, uti videtur,
 2. Operentur a mane usque ad sextam, et a sexta usque ad nonam vacent lectioni, et ad nonam reddant codices. Et postquam refecerint, sive in horto, sive ubicumque necesse fuerit, faciant opus usque ad horam lucernarii. Nemo sibi aliquid vindicet proprium, sive in vestimento, sive in quacumque re. Apostolicam enim vitam optamus vivere (Act. XI, 43) . Nemo cum murmure aliquid faciat, ut non simili judicio murmuratorum pereat: fideliter obediant: patrem suum honorent post Deum: Praeposito suo deferant sicut decet sanctos: sedentes ad mensam taceant audientes lectionem: si autem aliquid opus fuerit, Praepositus eorum sit sollicitus. Sabbato et Dominica, sicut consuetudo est 1 , qui volunt vinum accipiant. Si opus fuerit ad aliquam necessitatem monasterii mitti, duo eant. Nemo extra monasterium sine praecepto manducet neque bibat; non enim hoc ad disciplinam pertinet monasterii. Si opera monasterii mittantur fratres vendere, sollicite observent ne quid faciant contra praeceptum, scientes quia Deum exacerbant in servis ipsius: sive aliquid emant ad necessitatem monasterii, sollicite et fideliter ut servi Dei agant. Otiosum verbum apud eos non sit. A mane ad opera sua sedeant: post orationem tertiae eant similiter ad opera sua. Non stantes fabulas contexant, nisi forte aliquid sit pro utilitate animae: sed sedentes ad opera taceant, nisi forte necessitas operis exegerit ut loquatur quis. Si quis autem non omni virtute, adjuvante misericordia Dei, haec conatus fuerit implere, sed contumaci animo despexerit; semel atque iterum commonitus, si non emendaverit, sciat se subjacere disciplinae monasterii sicut oportet: si autem talis fuerit aetas ipsius, etiam vapulet. Haec autem in nomine Christi fideliter et pie observantes, et vos proficietis, et nobis non parva erit laetitia de vestra salute. Amen. Haec sunt quae ut observetis praecipimus in monasterio constituti. Primo, etc.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Ms. Corbeiensis, constitutum est.

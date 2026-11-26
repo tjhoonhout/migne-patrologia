@@ -1,25 +1,24 @@
 ---
-id: pl.219.4020
-sigla: pl.219.index-on-ecclesiastical-hierarchy
+id: pl.219.4020.la
+work: pl.219.4020
 title: "Index on ecclesiastical hierarchy"
-work: "Index on ecclesiastical hierarchy"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0688"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–688"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4020.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on ecclesiastical hierarchy
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0688  
-
+**Columns**: 219–688  
 [219] {#pl.219.219}
 Index de hierarchia ecclesiastica
 LXXX. INDEX DE HIERARCHIA ECCLESIASTICA.
@@ -30,7 +29,7 @@ Quare illa missio in orbem universum, propria et peculiaris fuit apostolorum, pe
 Itaque omnes episcopi, qui suis praefecti sunt Ecclesiis, ceu membris, quae omnia in unum collecta una catholica Ecclesia continet, curare debent, ut particulares Ecclesiae, quas regunt, in unum confluant commune centrum, atque uni capiti subjiciantur. Sic enim Ecclesiae unitas efficitur et conservatur, cum omnia membra unum caput agnoscunt, et unum habent centrum in quo conjunguntur.
 
 
-[0688] {#pl.219.0688}
+[688] {#pl.219.688}
 Commune hoc unitatis centrum et hoc omnium caput Christus Petrum constituit. Sed cum ipse vita fungi deberet, Ecclesia autem usque ad consummationem saeculi esset futura, alius, eo mortuo, constituendus erat, qui Ecclesiam universam regeret. Quis enim ovili perpetuo, cujusmodi Ecclesiam suam Christus esse voluit, temporarium pastorem datum putet? Itaque ad Petri successores transmissum est munus, et translata potestas, quod et quae Petro a Christo datum dataque fuerat. Hi sunt Romani Pontifices, qui ipsum tenent in Ecclesia locum quem vivens tenuit Petrus, hoc est, locum capitis, et capitis non otiosi, sed instructi praeditique potestate quam habere debet caput Ecclesiam regens.
 Non enim Christus hoc caput constituit, ut vacuum et inane nomen haberet, sed ut totius Ecclesiae unitatem custodiret. Ex quo efficitur ut ei dederit omnem potestatem, qua opus est, ut suas impleat partes; cum dici nequeat, Christum alicui dedisse munus, et non dedisse facultates, sine quibus munus ipsum exerceri non potest. Cujus rei consequens est, ut primatus, quem Petrus ejusque successores a Christo acceperunt, non tantum honoris et dignitatis, sed etiam jurisdictionis esse debeat. Atque errant vehementer, qui cum ignorare non possint, primatus instituendi causam fuisse unitatem tot hominum et tot Ecclesiarum, ex quibus una efficitur Ecclesia catholica, aut nullum esse putant caput, per quod illa hominum et Ecclesiarum multitudo conjungatur, aut caput fingunt inane et otiosum, sine vi et potestate, qua hones ad parendum cogat. Quemadmodum si quis exercitum conficeret sine imperatore, aut imperatorem daret, qui umbratile haberet nomen, vacuum potestate et imperio, cui milites pareant, et per quod in officio contineantur.
 Cumque summus Pontifex omnes, quas una catholica Ecclesia complectitur, dioeceses, provincias, nationes cogere ad unitatem debeat, in omnes potestatem habeat necesse est. Ita ejus imperium, quod totam comprehendit Ecclesiam, fertur in omnes patriarchas, primates, metropolitas, episcopos, quoniam si quis eorum non esset obnoxius huic potestati, is impune disrumpere posset unitatem, quae a catholica Ecclesia disjungi non potest. Atque haec ecclesiasticae hierarchiae ratio est, ut Christiani omnes episcopi metropolitis, metropolitae primatibus ac patriarchis, cuncti demum Romano Pontifici subjiciantur. Episcopi, metropolitae, primates, patriarchae et omnium princeps summus Pontifex proprie efficiunt hierarchiam, quae jurisdictionis appellatur.

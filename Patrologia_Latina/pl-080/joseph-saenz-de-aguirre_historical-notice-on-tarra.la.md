@@ -1,17 +1,17 @@
 ---
-id: pl.080.172
-sigla: pl.80.historical-notice-on-tarra
+id: pl.080.172.la
+work: pl.080.172
 title: "Historical notice on Tarra"
-work: "Historical notice on Tarra"
 creator: "Joseph Saenz de Aguirre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/172.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Historical notice on Tarra
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Joseph Saenz de Aguirre  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Notitia historica
 NOTITIA HISTORICA IN TARRAM.(Antonii Bibl. Hisp. Vet. t. I, p. 502, n. 115.)

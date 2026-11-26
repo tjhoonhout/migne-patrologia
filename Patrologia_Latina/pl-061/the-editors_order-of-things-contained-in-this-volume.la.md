@@ -1,17 +1,17 @@
 ---
-id: pl.061.4424
-sigla: pl.61.order-of-things-contained-in-this-volume
+id: pl.061.4424.la
+work: pl.061.4424
 title: "Order of things contained in this volume"
-work: "Order of things contained in this volume"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4424.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Order of things contained in this volume
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: The Editors  
 **Series**: PL 61  
 **Columns**: 61–1156  
-
 [61] {#pl.61.61}
 Ordo rerum quae in hoc tomo continentur
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

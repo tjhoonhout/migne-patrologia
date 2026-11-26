@@ -1,17 +1,17 @@
 ---
-id: pl.162.8015
-sigla: pl.162.rules-for-the-nuns-of-fontevraud
+id: pl.162.8015.la
+work: pl.162.8015
 title: "Rules for the Nuns of Fontevraud"
-work: "Rules for the Nuns of Fontevraud"
 creator: "Robertus de Arbrissello"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8015.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Rules for the Nuns of Fontevraud
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Robertus de Arbrissello  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Regulae sanctimonialium Fontis Ebraldi
 REGULAE SANCTIMONIALIUM FONTIS EBRALDI.(Michael COSNIER, Exordium Fontis Ebraldi. Flexiae 1641, 4o, p. 201.) Haec sunt capitula regularia magistri nostri domini Roberti de Arbrisello, Petronillae primae abbatissae et nobis sanctimonialibus Ecclesiae Fontis Ebraldi, et aliarum cellarum eidem Ecclesiae pertinentium, data ab ipso ad custodiam religionis et disciplinae, dum viveret.
@@ -142,5 +141,5 @@ Statutum abbatissae.
 Statuit etiam abbatissa ut in manum priorissae majoris veniant decimae denariorum et argenti, et pullorum, equarum, et vitulorum, et equorum, qui dabuntur ecclesiae, ut ipsa ex hujusmodi donis faciat pitantias in refectorio in septimana, non in Dominicis nec in festis diebus.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Quidam tollunt nisi.

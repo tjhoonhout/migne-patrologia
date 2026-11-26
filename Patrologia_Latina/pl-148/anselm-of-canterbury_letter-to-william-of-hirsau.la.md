@@ -1,17 +1,17 @@
 ---
-id: pl.148.447
-sigla: pl.148.letter-to-william-of-hirsau
+id: pl.148.447.la
+work: pl.148.447
 title: "Letter to William of Hirsau"
-work: "Letter to William of Hirsau"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148–1447C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/447.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Letter to William of Hirsau
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 148  
 **Columns**: 148–1447C  
-
 [148] {#pl.148.148}
 Epistola ad Wilhelmum Hirausgiensem
 EPISTOLA S. ANSELMI ARCHIEPISCOPI CANTUARIENSIS, Ad Wilhelmum abbatem Hirsaugiensem Docet quid agendum sit cum comite quodam qui divina celebrantibus sese immiscuerat; et de presbyteris incontinentibus.

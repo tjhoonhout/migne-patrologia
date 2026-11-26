@@ -1,17 +1,17 @@
 ---
-id: pl.019.2877
-sigla: pl.19.letters
+id: pl.019.2877.la
+work: pl.019.2877
 title: "Letters"
-work: "Letters"
 creator: "Ausonius of Bordeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 19"
+authority-type: father
+edition: "PL 19"
 columns: "19"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2877.xml)"
 status: current
-anchors: "sigla.reference — {#pl.19.colN}"
+anchors: "migne-column — {#pl.19.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.19.colN}"
 **Author**: Ausonius of Bordeaux  
 **Series**: PL 19  
 **Columns**: 19  
-
 [19] {#pl.19.19}
 Epistolae
 EPISTOLARUM LIBER.
@@ -31,35 +30,35 @@ Credideram nil posse meis affectibus addi, Quo, venerande pater, diligerere magi
 ### EPISTOLA II. Pater ad filium; cum temporibus tyrannicis ipse Treveris remansisset, et filius a patre profectus esset. Hoc inchoatum neque impletum sic de liturariis scriptum.
 
 
-[0915C] {#pl.19.0915c}
+[915C] {#pl.19.915c}
 EPISTOLA II. Pater ad filium; cum temporibus tyrannicis ipse Treveris remansisset, et filius a patre profectus esset. Hoc inchoatum neque impletum sic de liturariis scriptum.
 Debeo et hanc nostris, fili dulcissime, curis Historiam: quamquam titulo non digna sereno Anxia moestarum fuerit querimonia rerum. Jam super egelidae stagnantia terga Mosellae Protulerat te, nate, rates: moestique parentis Oscula et amplexus discreverat invidus amnis. Solus ego; et quamvis coetu celebratus amico, Solus eram: profugaeque dabam pia vota carinae, Solus adhuc te, nate, videns: celerisque remulci Culpabam properos adverso flumine cursus. Quis fuit ille dies? non annus longior ille est, Attica quem docti collegit cura Metonis. Desertus, vacuis solisque exerceor Aris. Nunc ego pubentes salicum deverbero frondes: Gramineos nunc frango toros: viridesque per ulvas Lubrica substratis vestigia libro lapillis. Sic lux prima abiit; sic altera meta diei; Sic geminas alterna rotat vertigo tenebras, Sic alias: totusque mihi sic annus abibit, Restituant donec tua me tibi fata parentem. Haec ego conditione licet, vel morte paciscar: Dum decores suprema patris, tu nate, superstes.
 
 ### EPISTOLA III. AUSONIUS HESPERIO.
 
 
-[0916A] {#pl.19.0916a}
+[916A] {#pl.19.916a}
 EPISTOLA III. AUSONIUS HESPERIO.
 Qualis Picenae populator turdus olivae Clunes opimat cereas: Vel qui lucentes rapuit de vitibus uvas, Pendetque nexus retibus: Quae vesperinis fluitant nebulosa sub horis, Vel mane tenta roscido: Tales hibernis ad te de sepibus, ipsos Capi volentes, misimus, Bis denos: tot enim crepero sub lucis Eoae Praeceps volatus intulit. Tum quas vicinae suggessit praeda lacunae, Anates maritas junximus, Remipedes, lato populantes caerula rostro, Et crure rubras punico. Iricolor vario pinxit quas pluma colore, Collum columbis aemulas. Defrudata meae non sunt haec fercula mensae. Vescente te, fruimur magis. Vale bene, ut valeam.
 
 ### EPISTOLA IV. AUSONIUS, cujus ferulam nunc sceptra verentur, Paganum medulis jubeo salvere THEONEM.
 
 
-[0916B] {#pl.19.0916b}
+[916B] {#pl.19.916b}
 EPISTOLA IV. AUSONIUS, cujus ferulam nunc sceptra verentur, Paganum medulis jubeo salvere THEONEM.
 Quid geris, extremis positus telluris in oris, Cultor arenarum vates? cui littus arandum, Oceani finem juxta, solemque cadentem: Vilis arundeis cohibet quem pergula tectis: Et tingit piceo lacrymosa colonica fumo. Quid rerum, Musaeque gerunt, et cautor Apollo? Musae non Helicone satae, nec fonte caballi: Sed quae fecundo de pectore Clementini Inspirant vacuos aliena mente poetas. Jure quidem: nam quis malit sua carmina dici, Qui te securo possit proscindere risu? Haec quoque ne nostrum possint urgere pudorem, Tu recita: et vere poterunt tua dicta videri. Quam tamen exerces Medulorum in littore vitam? Mercatusne agitas, leviore nomismate captans, Insanis quod mox pretiis gravis auctio vendat? Albentes sevi globulos, et pinguia cerae Pondera, Naryciamque picem, scissamque papyrum, Fumantesque olim paganica lumina taedas? An majora gerens, tota regione vagantes Persequeris fures, qui te, postrema timentes, In partem, praedamque vocent? Tu mitis, et osor Sanguinis humani condonas crimina nummis, Erroremque vocas, pretiumque imponis abactis Bobus, et in partem scelerum de judice transis? An cum fratre vagos dumeta per avia cervos Circumdas maculis, et multa indagine pinnae? Aut spumantis apri cursum clamoribus urges, Subsidisque fero? moneo tamen, usque recuses Stringere fulmineo venabula cominus hosti. Exemplum de fratre time, qui veste reducta Ostentat foedas prope turpia membra lacunas, Perfossasque nates vicino podice nudat. Inde ostentator volitat: mirentur ut ipsum Gedippa, Ursinusque suus, prolesque Jovini, Taurinusque, ipsum priscis heroibus aequans: Qualis in Olenio victor Calidonius apro, Aut Erymantheo pubes fuit Attica monstro. Sed tu parce feris venatibus, et fuge nota Crimina silvarum: ne sis Cinyreia proles, Accedasque iterum Veneri plorandus Adonis. Sic certe crinem flavus, niveusque lacertos, Caesariem rutilam per candida colla refundis: Pectore sic tenero, plana sic junceus alvo, Per teretes feminum gyros, surasque nitentes Descendis, talos a vertice pulcher ad imos. Qualis floricoma quondam populator in Aetna, Virgineas inter choreas Deoida raptam Sustulit emersus stygiis fornacibus Orcus. An quia venatus ob tanta pericula vitas, Piscandi traheris studio? nam tota supellex Dumnotini tales solita est ostendere gazas: Nodosas vestes animantum Nerinorum, Et jacula, et fundas, et nomina villica lini, Colaque, et indutos terrenis vermibus hamos. His opibus confise tumes? domus omnis abundat Littoreis dives spoliis, referuntur ab unda Carroco, letalis trygon, mollesque platessae, Urentes thynni, et male tecti spina elegati, Nec duraturi post bina trihoria corvi. An te carminibus juvat incestare canoras Mnemosynes natas, aut tres, aut octo sorores? Et quoniam huc ventum, si vis cognoscere, quid sit Inter doctrinam, deridendasque Camenas: Accipe congestas mysteria frivola nugas, Quas tamen explicitis nequeas dependere chartis, Scillite decies non si purgeris aceto, Anticipesque tuo Samii Lucumonis acumen: Aut adsit interpres tuus, Aenigmatum qui cognitor Fuit meorum: cum tibi Cadmi nigellas filias, Melonis albam filiam, Notasque furvae sepiae, Cuidiosque nodos prodidit. Nunc adsit: et certe modo Praesul creatus litteris, Enucleabit protinus, Quod militantes scribimus. Notos fingo tibi poeta versus: Quos scis hendecasyllabos vocari: Sed nescis modulis tribus moveri. Istos composuit Phalaecus olim, Qui penthemimerin habent priorem: Et post semipedem duos iambos. Sunt quos hexametri creant revulsi: Ut penthemimeris prior locetur. Tum quod bucolice tome relinquit. Sunt et quos generat puella Sappho: Quos primus regit Hippius secundus: Ut claudat Choriambon Antibacchus. Sed jam non poteris, Theon, doceri: Nec fas est mihi regio magistro Plebeiam numeros docere pulpam. Verum protinus ede, quod requiro. Nil quaero, nisi quod libris tenetur: Et quod non opicae tegunt papyri. Quas si solveris, o poeta, nugas, Totam trado tibi simul Vacunam, Nec jam post metues ubique dictum, Hic est ille Theon poeta falsus, Bonorum mala carminum taberna.
 
 ### EPISTOLA V.
 
 
-[0918A] {#pl.19.0918a}
+[918A] {#pl.19.918a}
 EPISTOLA V.
 AUSONIUS Salve caro mihi dico THEONI, Versibus experiens quod volo, quodve queror. Tertia fissipedes renovavit Luna juvencas, Ut fugitas nostram, dulcis amice, domum. Nonaginta dies sine te, charissime, traxi: Huc adde aestivos: hoc mihi pene duplum est. Vis novies denos dicam, deciesque novenos Isse dies? anni portio quarta abiit. Sexaginta horas super et duo millia centum Te sine consumpsi: quo sine et hora gravis. Millia bis nongenta jubet demensio legum Annumerata reos per tot obire dies. Jam potui Romam pedes ire, pedesque reverti, Ex quo te dirimunt millia pauca mihi. Scirpea Domnotoni tanti est habitatio vati? Pauliacus tanti non mihi villa foret. An quia per tabulam medico pugnante notatam, Debita summa mihi est; ne repetamus, abes? Bis septem rutilos regale nomisma Philippos, Ne tanti fuerint, perdere malo, Theon: Implicitum quam te nostris interne medullis Defore tam longi temporis in spatio. Ergo aut praedictos jam nunc rescribe Darios; Et redime, ut mora sit libera desidiae: Aut alios a me totidem dabo; dummodo cari Conspicer ora viri, pauperis usque licet. Puppe citus propera, sinuosaque lintea veli Pande. Medullini te feret aura noti Expositum subter paradas, lectoque jacentem: Corporis ut tanti non moveatur onus. Unus Domnotoni te littore perferet aestus Condatem ad portum: si modo deproperes. Inque vicem venti, quotiens tua flamina cessant, Remipedem jubeas protinus ire ratem: Invenies praesto subjuncta petorita mulis. Villa Lucani-mox potieris aco. Rescisso disce componere nomine versum. Lucili vatis sic imitator eris.
 
 ### EPISTOLA VI.
 
 
-[0918D] {#pl.19.0918d}
+[918D] {#pl.19.918d}
 EPISTOLA VI.
 AUSONIUS consul vatem resaluto THEONEM. Aurea mala, Theo, sed plumbea carmina mittis. Unius massae quis putet has species? Unum nomen utrisque: sed est discrimen utrisque: Poma ut mala voces, carmina vero mala. Vale beatis nomen a divis Theon. Metoche sed ista saepe currentem indicat.
 
@@ -70,35 +69,35 @@ Ostrea Baianis certantia, quae Medulorum Dulcibus in stagnis reflui maris aestus
 ### EPISTOLA VIII.
 
 
-[0919D] {#pl.19.0919d}
+[919D] {#pl.19.919d}
 EPISTOLA VIII.
 
 
-[0920A] {#pl.19.0920a}
+[920A] {#pl.19.920a}
 AUSONIUS AXIO PAULO RHETORI SALUTEM. Tandem eluctati retinacula blanda morarum, Burdigalae molles liquimus illecebras, Santonicamque urbem vicino accessimus agro. Quod tibi si gratum est, optime Paule, proba. Cornipedes rapiant imposta petorita mulae: Vel cisio trijugi, si placet, insilias: Vel celerem mannum, vel ruptum terga veredum Conscendas, propere dummodo jam venias. Instantis revocant quia nos solemnia Paschae: Libera nec nobis est mora desidiae. Perfer in excursu vel terjuga millia epodon, Vel falsas lites, quas schola vestra serit. Nobiscum invenies nullas. Quia liquimus istic Nugarum veteres cum sale reliquias.
 
 ### EPISTOLA IX.
 
 
-[0920B] {#pl.19.0920b}
+[920B] {#pl.19.920b}
 EPISTOLA IX.
 AUSONIUS PAULO. Ostrea nobilium coenis, sumptuque nepotum Cognita, diversoque maris defensa profundo, Aut refugis nudata vadis, aut scrupea subter Antra, et muriceis scopulorum mersa lacunis, Quae viridis muscus, quae dedecor alga recondit, Quae testis concreta suis, ceu saxa cohaerent, Quae mutata loco, pingui mox condita limo, Nutrit secretus conclusae uliginis humor, Enumerare jubes, vetus o mihi, Paule, sodalis, Assuefacte meis joculari carmine nugis, Aggrediar; quamvis curam non ista senilem Sollicitent, frugique viro dignanda putentur. Nam mihi non saliare epulum, non coena dapalis, Qualem Penelopes nebulonum mensa procorum, Alcinoique habuit nitidae cutis uncta juventus. Enumerabo tamen, famam testesque secutus, Pro studiis hominum semper diversa probantum. Sed mihi prae cunctis ditissima, quae Medulorum Educat Oceanus, quae Burdigalensia nomen Usque ad Caesareas tulit admiratio mensas, Non laudata minus nostri quam gloria vini. Haec inter cunctas palmam meruere priorem Omnibus ex longo cedentibus. Ista et opimi Visceris, et nivei, dulcique tenerrima succo, Miscent aequoreum tenui sale tincta saporem. Proxima sint quaevis, sed longe proxima multo, Ex intervallo: quae Massiliensia portu, Quae Narbo ad Veneris nutrit; cultuque carentia Hellespontiaci quae protegit aequor Abydi: Vel quae Baianis pendent fluitantia palis: Santonico quae tecta salo: quae nota Genonis: Aut Eborum mixtus pelago quae protegit amnis, Ut multo jaceant algarum obducta recessu; Aspera quae testis, et dulcia farris opimae. Sunt et Aremorici qui laudent ostrea ponti: Et quae Pictonici legit accola littoris: et quae Mira Caledonius nonnumquam detegit aestus. Accedunt, quae (fama recens) Byzantia subter Littora, et insana generata Propontidis acta, Promoti celebrata ducis de nomine, laudant. Haec tibi non vates, non historicus, neque toto Orbe vagus conviva loquor, sed tradita multis: Ut solitum, quotiens dextrae invitatio mensae Sollicitat lenem comi sermone Lyaeum. Haec non per vulgum mihi cognita, perque popinas. Aut parasitorum collegia Plautinorum: Sed, festos quia saepe dies partim ipse meorum Excolui, inque vicem conviva vocatus adivi, Natalis si forte fuit solemnis amico, Conjugioque dapes, aut sacra repotia patrum, Audivi: meminique bonos laudare frequentes.
 
 ### EPISTOLA X.
 
 
-[0921A] {#pl.19.0921a}
+[921A] {#pl.19.921a}
 EPISTOLA X.
 AUSONIUS PAULO. Si qua fides falsis umquam est adhibenda poetis, Nec plasma semper allinunt, Paule, Camenarum celeberrime Castaliarum Alumne quondam, nunc pater, Aut avus, aut proavis antiquior, ut fuit olim Tartessiorum regulus: Intemerata tibi maneant promissa memento. Phoebus jubet verum loqui. Et si Pierias patitur lirare sorores, Numquam ipse torquet αἄλακα. Te quoque ne pigeat consponsi foederis: et jam Citus veni remo, aut rota. Aequoris undosi qua multiplicata recursu, Garumna pontum provocat. Aut iteratarum qua glarea trita viarum, Fert militarem ad Blaviam. Nos etenim primis sanctum post Pascha diebus Avemus agrum visere. Nam populi coetus, et compita sordida rixis Fastidientes, cernimus Angustas fervere vias, et congrege vulgo Nomen plateas perdere. Turbida congestis referitur vocibus Echo, Tene, feri, duc, da, cave: Sus lutulenta fugit, rabidus canis impete saevo, Et impares plaustro boves. Nec prodest penetrale domus et operta subire: Per tecta clamores meant. Haec, et quae possunt placidos offendere mores, Cogunt relinqui moenia: Dulcia secreti repetantur ut otia ruris Nugis amoena seriis. Tempora disponas ubi tu tua: jusque tuum sit, Ut nil agas, vel quod voles. Ad quae si properas, tota cum merce tuarum Veni Camenarum citus. Dactylicos, elegos, choriambum carmen, epodos, Socci et cothurni musicam, Carpentis impone tuis: nam tota supellex Vatum piorum chartea est. Nobiscum invenies catenoplia, si libet uti, Non Poena, sed Graeca fide.
 
 
-[0921D] {#pl.19.0921d}
+[921D] {#pl.19.921d}
 Versus meos utili et conscio sibi pudore celatos carmine tuo et sermone praemissis dum putas elici, repressisti. Nam qui ipse facundus, et musicus editioni alienae prolectat, audaciam consilio, quo suadet, exterret. Tegat oportet auditor doctrinam suam, qui volet ad dicendum sollicitare trepidantem: nec emerita adversum tyrunculos arma concutiat veterana calliditas. Sensit hoc Venus de pulchritudinis palma diu ambiguo ampliata judicio. Pudenter enim ut apud patrem, velata certaverat: neque deterrebat aemulas ornatus aequalis. At postquam in pastoris examen deducta est lis dearum, qualis emerserat mari, aut cum Marte convenerat, et consternavit arbitrum, et contendentium certamen oppressit. Ergo nisi delirus tuus in re tenui non tenuiter laboratus opuscula mea, quae promi studueras, retardasset, jamdudum ego, ut palmes audacior, in hybernas adhuc curas improbum germen egissem, periculum judicii gravis inconsulta festinatione subiturus. Denique dissonum, quem colonomon existimo proprie a philologis appellatum, accrevi, ut jubebas recenti versuum tuorum lectione non ausus ea quae tibi jam cursim fuerant recitata, transmisi. Etenim hoc poposcisti, atque id ego malui, tu ut tua culpa ad eumdem lapidem bis offenderes, ego autem, quaecumque fortuna esset, semel erubescerem.
 
 ### EPISTOLA XI.
 
 
-[0922B] {#pl.19.0922b}
+[922B] {#pl.19.922b}
 EPISTOLA XI.
 AUSONIUS PAULO salutem.
 Vide, mi Paule, quam ineptum lacessieris, in verbis rudem, in eloquendo hiulcum, a propositis discrepantem, in versibus concinnationis expertem, in cavillando natura invenustum nec arte conditum, diluti salis et fellis ignavi, nec de mimo planipedem, nec de comoediis histrionem. Ac nisi haec a nobis missa ipse lecturus esses, etiam de pronuntiatione rideres. Nunc commodiore fato sunt, quod licet apud nos genuina, apud te erunt adoptiva. Vinum cum bijugo parabo plaustro Primo tempore Santonos vehendum, Ovum tu quoque passeris marini, Quod nunc promus ait procul relictum In fundo patriae Bigerritanae.
@@ -106,35 +105,35 @@ Vide, mi Paule, quam ineptum lacessieris, in verbis rudem, in eloquendo hiulcum,
 ### EPISTOLA XII.
 
 
-[0922C] {#pl.19.0922c}
+[922C] {#pl.19.922c}
 EPISTOLA XII.
 ΑΥΣΟΝΊΟΣ ΠΑΥΛΩ. Ἐλλαδικῆς μετέχων Μούσης, Latiaeque Camenae, Ἀξίω Αὐσόνιος sermone alludo bilingui. Musae, quid facimus? τί κεναῖσιν ἐπ ἐλπίσιν αὕτως Ludimus ἀφραδίησιν, ἐν ἤματι γηράσκοντες: Σαντονικοῖς campοισιν ὅπη κρύος ἄσπετόν ἐστιν, Erramus gelido τρομεροὶ rigidique poetae. Πιερίδων τερενοπλοκάμων θεράποντες inertes. Πάντα δ ἔχει παγετός τε pedum καὶ κρυμὸς ὀδόντων, Θαλπωρὴ quia nulla πέλει χιονώδεϊ χώρη, Et duplicant frigus ψυχρὰ carmina μητιόωντες. Ἀρχόμενος δ ἄρα μῆνιν ἢώϊα. . . . Primitias Παύλω nostro πέμψω μελιηδεῖς. Μνημοσύνης κρηδεμνοκόμου πολύ inclyta τέκνα Ἐννέα verbosae, κρινοστέφανοί τε puellae. Ἔνθ ἄγε μοι τολυπεύετ ἔπη, κουρώδεα μολπὴν. Φρόνtibus ἡμετέραις πτέρινον praeferte libellum Υματαρ..· στίχον.. . . . Παύλω ἐφαρμόζητε μεμιγμένον . . . ὠδήν. Οὐ γάρ μοι θεμίς ἐστιιν in hac regione μένοντι Ἄξιον ab nostris ἐπιδευέα esse καμήναις. Κεῖνος ἐμοὶ πάντων μέτοχος, qui seria nostra, Qui joca παντοδαπῆ novit tractare παλαίστρη. Καὶ νῦν sepositus μοναχῶ ἐνὶ rure κρεβέννω, Ἀσταφύλω ἐνὶ χώρω, habet θυμαλγέα λέσχην, Ὄυτε φίλοις ἑτάροις, nec mensae accommodus ulli, Ὄττι ἀθελξινόοις . . . μὲν φάτο μούσαις. Jam satis, ὦ φίλε Παῦλε, πόνων ἀπεπειρήθημεν Ἐν τε foρω causαις τε καὶ ingratαῖσι καθέδραις, Ῥητορικοῖς luδοισι καὶ ἔπλετο οὐδέν ὄνειαρ. Ἀλλ ἤδη κεῖνος μὲν ἅπας juvenάλιος ἱδρὼς Ἐκκέχυται μελέων τρομερὴ λάβε βλέμμα senectus, Καὶ minus in sumptum δαπανὰς levis arca ministrat. Οὐ γὰρ ἔχει ἀπάλαμνος ἀνὴρ. . . Κλεινικὸς οὐθ ὁ γέρων. . . . . Aequanimus si qua fueris, ἐς πάντα μάλ εὕδειν Malueris, λήθη δὲ πόνου ἔσετ, ἢδὲ πενίης. Κεῖνο δὲ παγκάλλιστον, ut omnibus undique mensis Σὺν φιάλη ἢ σὺν δέπαϊ συνοπάονι μουσέων Θυμοῦ ἀκηχεμένου solatia blanda requiras. Hic erit et fructus Δημήτερος ἀγλαοκάρπου. Ἔνθα σοι εἴδαρ ἔοι, πολυχανδέα pocula θέντι Κιρνᾶν, αἴκε θέλοις, νέκταρ vinοιο bonοιο Ambo igitur nostrae παραλέξομεν otia vitae, Dum res, et aetas, et sororum Νήματα πορφύρεα πλέκονται.
 
 ### EPISTOLA XIII.
 
 
-[0923B] {#pl.19.0923b}
+[923B] {#pl.19.923b}
 EPISTOLA XIII.
 ΑΥΣΟΝΙΟΣ ΠΑΥΛΩ. Ῥωμαίων ὕπατος ἀρεταλόγω ἢδὲ ποιητῆ Αὐσόνιος Παύλω σπεῦδε φίλους ἰδέειν.
 
 ### EPISTOLA XIV.
 
 
-[0923C] {#pl.19.0923c}
+[923C] {#pl.19.923c}
 EPISTOLA XIV.
 AUSONIUS PAULO. Aequoream liqui te propter, amice, Garumnam. Te propter campos incolo Santonicos. Congressus igitur nostros pete. Si tibi cura, Quae mihi, conspectu jam potiere meo. Sed tantum appropera, quantum pote corpore, et aevo: Ut salvum videam, sat cito te video. Si post infaustas vigor integratus habenas, Et rediit membris jam sua mobilitas: Si riguam laetis recolis Pimpleida Musis, Jam vates, et non flagrifer Automedon: Pelle soporiferi senium, nubemque veterni: Atque alacri mediam carpe vigore viam. Sed cisium, aut pigrum cautus conscende veredum. Non tibi sit rhedae, non amor acris equi. Canteri moneo male nota petorita vites. Nec celeres mulas ipse Metiscus agas. Sic tibi sint Musae faciles, meditatio prompta, Et memor: et liquidi mel fluat eloquii. Sic, qui venalis tam longa aetate Crebennus Non habet emptorem, sit tibi pro pretio. Attamen ut citius venias, leviusque vehare, Historiam, mimos, carmina, linque domi: Grande onus in Musis; tot saecula condita chartis, Quae sua vix tolerant tempora, nostra gravant. Nobiscum invenies ἐπέων πολυμορφέα πληθύν, Γραμματικῶν τε πλοκὰς καὶ λογοδαιδαλίην, Δάκτυλον ἡρῶον, καὶ ἀοιδοπόλον χορίαμβον, Σὺν Θαλίες τε χόρω σύρματα Τερψιχόρες. Σωταδικόν τε κίναιδον, ἰωνικὸν ἀμφοτέρωθεν, Ῥυθμῶν Πινδαρικῶν ἔννομον εὐεπίην Ε ἰλιπόδην σκάζοντα, καὶ οὐ σκάζοντα τρίμετρον, Ὀκτὼ Θουκυδίδου, ἔννεα Ἡροδότου. Ῥητορικῶν θαυμαστὰ σοφῶν ἐρικύδεα φῦλα Πάντα μάλ, αἴκε θέλοις, καὶ πλέον, αἴκε θέλοις. Hoc tibi de nostris ἀσπαστικὸν offero libris. Vale. Valere si voles me, jam veni.
 
 ### EPISTOLA XV.
 
 
-[0924A] {#pl.19.0924a}
+[924A] {#pl.19.924a}
 EPISTOLA XV.
 AUSONIUS TETRADIO salutem. O qui venustos uberi facundia Sales opimas, Tetradi: Cavesque, ne sit tristis et dulci carens Amara concinnatio: Qui felle carmen atque melle temperans, Torpere Musas non sinis, Pariterque fucas, quaeque gustu ignava sunt, Et quae sapore tristia: Rudes Camenas qui Suessae praevenis: Aevoque cedis, non stylo. Cur me propinquum Santonorum moenibus Declinas, ut Lucas boves Olim resumpto praeferoces praelio Fugit juventus Romula? Non ut tigris te, non leonis impetu, Amore sed charo expeto. Videre alumni gestio vultus mei, Et indole optata frui. Invitus olim devoravi absentiae Necessitatem pristinae, Quondam docendi munere adstrictum gravi Iculisma cum te absconderet. Et invidebam devio, ac solo loco Opes camenarum tegi. At nunc frequentes, atque claros, nec procul, Cum floreas inter viros: Tibique nostras ventus auras deferat, Auresque sermo verberet: Cur me supino pectoris fastu tumens Spernis poetam consulem? Tuique amantem, teque mirantem, ac tua Desiderantem carmina, Oblitus alto negligis fastidio? Plectendus exemplo tuo: Ni stabilis aevo pectoris nostri fides Quamquam recusantes amet. Vale: valere si voles me: pervola Cum scrinio et musis tuis.
 
 ### EPISTOLA XVI.
 
 
-[0924D] {#pl.19.0924d}
+[924D] {#pl.19.924d}
 EPISTOLA XVI.
 AUSONIUS PROBO praefecto praetorio salutem.
 Oblata per antiquarios mora, scio promissi mei gratiam exspectatione consumptam, Probe vir optime. In secundis tamen habeo non fefellisse. Apologos Titiani, et Nepotis chronica quasi alios apologos (nam et ipsa instar sunt fabularum) ad nobilitatem tuam misi, gaudens atque etiam glorians fore aliquid, quod ad institutionem tuorum sedulitatis meae studio conferatur. Libello tamen apologorum antetuli paucos epodos, studio in te observantiae meae impudentissimos: paucos quidem, ut ego loquax judico: verum tu cum legeris, etiam nimium multos putabis. Adjuro benevolentiam tuam verecundiae meae testem, eos mihi subita persuasione fluxisse. (Nam quis hos diu cogitaret?) quod sane ipsi per se probabunt. Fors fuat, ut si mihi vita suppetet, aliquid rerum tuarum quamvis incultus exspoliam: quod tu etsi lectum non probes, scriptum boni consules. Cumque ego imitatus sim vesaniam Chaerili, tu ignoscas magnanimitate Alexandri. Hi igitur, ut Plautus ait, interim erunt antilogium fabularum, garruli et deceptores, qui compositi ad honorificentiae obsequium, ad aurium convicium concurrerunt. Vale, et me dilige.
@@ -142,34 +141,34 @@ Oblata per antiquarios mora, scio promissi mei gratiam exspectatione consumptam,
 ### Ad librum: ut eat ad Probum.
 
 
-[0925B] {#pl.19.0925b}
+[925B] {#pl.19.925b}
 Ad librum: ut eat ad Probum.
 Perge, o libelle, Sirmium, Et dic hero meo, ac tuo, Ave atque salve plurimum. Quis iste sit nobis herus, Nescis, libelle? an, cum scias, Libenter audis, quod juvat? Possem absolute dicere: Sed dulcius circumloquar, Diuque fando, perfruar. Hunc dico, qui lingua potens, Minorem Atridam praeterit, Orando pauca et musica. Qui grandines Ulixei, Mellifluentem Nestora, Concinnatorem et Tullium, Qui solus, exceptis tribus Heris, herorum primus est, Praetorioque maximus. Dico hunc senati praesulem, Praefectum eumdem, et consulem (Nam consul aeternum cluet), Collegam Augusti consulis, Columen curulis Romulae, Primum in secundis fascibus. Nam primus e cunctis erit Consul, secundus principi. Generi hic superstes aureo, Satorque prolis aureae, Convincit Ascraeum senem. Qui saeculum omne ferreum: Qui vincit aevi injuriam; Stirpis novator Anniae: Paribusque comit infulis Aniciorum stemmata. Probum loquor. Scis optime, Quem nemo fando dixerit, Qui non prius laudaverit. Perge, o libelle, et utere Felicitate intermina. Quin et require, si sinet Tenore fari obnoxio: Age vera proles Romuli, Effare causam nominis. Utrumne mores hoc tui Nomen dedere, an nomen hoc Secuta morum regula? An ille venturi sciens Mundi supremus arbiter, Qualem creavit moribus, Jussit vocari nomine? Nomen datum praeconiis, Vitaeque testimonio. Libelle felix: quem sinu Vir tantus evolvet suo, Nec occupari tempora Grato queretur otio. Quem mille cum vocis modis, Leni aut susurro impertiet: Cuique vigiles luminum Vacare dignabunt corae. Quem mente, et aure consciis, Quibusdam omissis, pelleget. Quaecumque fortuna est tibi, Perge, o libelle, et utere Felicitate intermina. Dic me valere, et vivere. Dic vivere ex voto pio, Sanctis precantem vocibus, Ut quem Curulis proxima Collegio nati dedit: Hunc rursus Augustus prior Suis perennet fascibus. Subnecte et illud leniter: Apologos, en, misit tibi Ab usque Rheni limite Ausonius, nomen Italum, Praeceptor Augusti tui, Aesopiam trimetriam: Quam vertit exili stylo. Pedestre concinnans opus, Fandi Titianus artifex. Ut hic avi ac patris decus Mixto refulgens sanguine, Probianoque, ac Anicio; (Ut quondam in Albae moenibus Supremus Aenea satus, Silvios Iulis miscuit:) Sic iste, qui natus tuus, Flos flosculorum Romuli Nutricis inter lemmata, Lallique somniferos modos, Suescat peritis fabulis Simul jocari, et discere. Et adde votum, quod pio Concepimus rei Deo: Ut genitor Augustus dedit Collegio nati Probum: Sic Gratianus hunc novum Stirpi futurae copulet. Rata sunt futura, quae loquor. Sic merita, sic fatum jubet. Sed jam ut loquatur Julius, Fandi modum invita accipe Volucripes dimetria. Aveque dicto, dic, Vale.
 
 ### EPISTOLA XVII. Ad URSULUM, grammaticum Trevirorum: cui strenas kalendis Januariis ab imperatore non datas reddi fecit.
 
 
-[0927A] {#pl.19.0927a}
+[927A] {#pl.19.927a}
 EPISTOLA XVII. Ad URSULUM, grammaticum Trevirorum: cui strenas kalendis Januariis ab imperatore non datas reddi fecit.
 Primus jucundi fuit hic tibi fructus honoris, Augustae faustum munus habere manus. Proximus ex longo gradus est, Quaestoris amici Curam pro strenis excubuisse tuis. Ergo, interceptos regale nomisma Philippos Accipe tot numero, quot duo Geryones. Quot terni bijuges: demptoque triente Camenae: Quotque doces horis, quotque domi resides. Ostia quot pro parte aperit stridentia Circus: Excepto, medium quod patet ad stadium. Quot pedibus gradiuntur apes, et versus Homeri: Quotque horis pelagus profluit, aut refluit. Protulit in scenam quot dramata fabellarum Arcadiae medio qui jacet in gremio. Vel quot juncturas geometrica forma favorum Conserit extremis omnibus, et mediis. Quot telios primus numeris, solusque probatur; Quot par, atque impar partibus aequiparat. Bis ternos, et ter binos qui conserit unus: Qui solus totidem congeminatus habet. Quot faciunt juncti subterque supraque locati, Qui numerant Hyadas, Pleiadasque simul. . . . . . . . . . . . . . . . . Ursule, collega nobilis Harmonio. Harmonio, quem Claranus, quem Scaurus, et Asper, Quem sibi conferret Varro, priorque Crates, Quique sacri lacerum collegit corpus Homeri, Quique notas spuriis versibus apposuit: Cecropiae commune decus, latiaeque camenae, Solus qui Chium miscet, et Ammineum,
 
 ### EPISTOLA XVIII.
 
 
-[0927C] {#pl.19.0927c}
+[927C] {#pl.19.927c}
 EPISTOLA XVIII.
 AUSONIUS PONTIO PAULINO. Condiderat jam solis equos Tartessia Calpe: Stridebatque freto Titan insignis Ibero: Jam succedentes quatiebat Luna juvencas; Vinceret ut tenebras radiis, velut aemula fratris. Jam volucres, hominumque genus superabile curis, Mulcebant placidi tranquilla oblivia somni. Transierant idus, medius suprema december Tempora venturo properabat jungere Jano. Et nonas decimas ab se nox longa kalendas Jugiter acciri celebranda ad festa jubebat.
 
 
-[0927D] {#pl.19.0927d}
+[927D] {#pl.19.927d}
 Nescis, puto, quid velim tot versibus dicere; medius fidius neque ipse bene intelligo: tamen suspicor. Jam prima nox erat ante diem nonum decimum kalendarum Januariarum, cum redditae sunt mihi litterae tuae oppido quam litteratae. His longe jucundissimum poema subdideras, quod de tribus Suetonii libris, quos ille de regibus dedit, in epitomen coegisti, tanta elegantia, solus ut mihi videare assecutus, quod contra rerum naturam est, brevitas ut obscura non esset. In his versibus ego ista cognovi. Europamque Asiamque duo vel maxima terrae Membra: quibus Libyam dubie Sallustius addit Europae adjunctam, possit cum tertia dici: Regnatas multis, quos fama obliterat: et quos Barbara Romanae non tradunt nomina linguae, Illibanum, Numidamque Avelim, Parthumque Vononem, Et Caranum, Pellaea dedit qui nomina regum. Quique magos docuit mysteria vana Necepsus: Et qui regnavit sine nomine mox Sesoostris.
 
 
-[0928B] {#pl.19.0928b}
+[928B] {#pl.19.928b}
 Haec tu quam perite, et concinne, quam modulate, et dulciter, ita juxta naturam Romanorum accentuum enuntiasti, ut tamen veris, ac primigeniis vocibus sua fastigia non perirent. Jam quid de eloquentia dicam? liquide adjurare possum, nullum tibi ad poeticam facundiam Romanae juventutis aequari. Certe ita mihi videris. Si erro, pater sum, fer me: et noli exigere judicium, obstante pietate. Verum cum pie diligam, sincere ac severe judico. Affice me, oro, tali munere frequenter: quo et oblector, et honoror. Accessit tibi ad partem poeticam mellea modulatio. Quid enim aliud agunt, Audax Icario qui fecit nomina ponto, Et qui Chalcidicas moderate enavit ad arces,
 
 
-[0928C] {#pl.19.0928c}
+[928C] {#pl.19.928c}
 nisi ut et vegetam, et sublimem alacritatem tuam, temeritatem voces: me vero, et consultum, et quem filius debeat imitari, salutari prudentia praeditum dicas? Quod equidem contra est. Nam tu summa sic appetis, ut non decidas: senectus mea satis habet, si consistat. Haec ad te breviter, et illico, vesperis illius secuto mane dictavi. Ita enim tabellarius tuus, ut epistolam referret, instabat. Nam si mihi otium fuerit, oblectabile negotium erit ad te prolixius delirare, te ut eliciam, mihi ut satisfaciam. Vale.
 
 ### EPISTOLA XIX.
@@ -179,11 +178,11 @@ PAULINO AUSONIUS. Metrum sic suasit, ut esses Tu prior, et nomen praegrederere m
 ### EPISTOLA XX.
 
 
-[0928D] {#pl.19.0928d}
+[928D] {#pl.19.928d}
 EPISTOLA XX.
 
 
-[0929A] {#pl.19.0929a}
+[929A] {#pl.19.929a}
 AUSONIUS PAULINO SUO salutem.
 Quanto me affecit beneficio, non delata quidem, sed suscepta querimonia mea, Pauline fili! veritus displicuisse oleum, quod miseras, munus iterasti: addito etiam Barcinonensis muriae condimento cumulatius praestitisti. Scis autem me id nomen MURIAE, quod in usu vulgi est, nec solere, nec posse dicere: cum scientissimi veterum, et Graeca vocabula fastidientes, Latinum in GARI appellatione non habeant. Sed ego quocumque nomine loquar, liquor iste SOCIORUM vocatur. Vale. Jam patinas implebo meas, ut parcior ille Majorum mensis applaria succus inundet.
 Quid autem tam amabile, tamque hospitale, quam quod tu, ut me participes, delicias tuas in ipsa primitiarum novitate defraudas? o melle dulcior, o gratiae venustate festivior, o ab omnibus patrio stringende complexu! Sed haec, atque alia hujusmodi documenta liberalis animi, alicui fortasse, et aliquando, quamvis rarius: illud de epistolarum tuarum eruditione, de poematis jucunditate, de inventione, et concinnatione, juro omnia, nulli umquam imitabile futurum, etsi fateatur imitandum. De quo opusculo, ut jubes, faciam. Exquisitius universa limabo: et quamvis per te manus summa contigerit, coelum superfluae expolitionis adhibebo: magis ut tibi parcam, quam ut perfectis aliquid adjiciam. Interea tamen, ne sine corollario poetico tabellarius tuus rediret, paucis iambicis praeludendum putavi: dum illud, quod a me heroico metro desideras, inchoatur. Isti tamen, ita te et Hesperium salvos habeam, quod spatio lucubratiunculae unius effusi quamquam hoc ipsi de se probabunt, tamen nihil diligentiae ulterioris habuerunt. Vale. Iambe Parthis, et Cydonum spiculis, Iambe pinnis alitum velocior, Padi ruentis impetu torrentior, Magna sonorae grandinis vi densior, Flammis corusci fulminis vibratior, Jam nunc per auras Persei talaribus, Petasoque ditis Arcados vectus, vola. Si vera fama est Hippocrene, quam pedis Pulsu citatam cornipes fudit fremens: Tu fonte in ipso procreatus Pegasi, Primus novorum metra junxisti pedum: Illicque musis concinentibus novem, Caedem in draconis concitasti Delium. Fer hanc salutem praepes et volucripes Paulini ad usque moenia, Hebromagum loquor. Et protinus, jam si resumptis viribus Alacri refecti corporis motu viget, Salvere jussum mox reposce mutuum. Nihil moreris: jamque dum loquor, redi, Imitatus illum stirpis auctorem tuae. Triplici furentem qui Chimaeram incendio Supervolavit, tutus igne proximo. Dic et Valere: dic, Avere te jubet Amicus, et vicinus, et fautor tuus, Honoris auctor, altor ingeni tui. Dic et magister, dic parens, dic omnia Blanda atque sancta charitatis nomina. Aveque dicto, dic Vale, et actutum redi. Quod si rogabit, quid super scriptis novis Maturus aevi, nec rudis dijudicem: Nescire dices, sed paratum jam fore Heroicorum versuum plenum essedum. Cui subjugabo de molarum ambagibus, Qui machinali saxa volvunt pondere, Tripedes caballos terga ruptos verbere. His ut vehantur tres sodales nuntii. Fors et rogabit, quos sodales dixeris Simul venire: dic, Trinodem dactylum Vidi paratum crucianti canterio: Spondeus illi lentipes ibat comes, Paribus moratur qui locis cursum meum: Mihique similis, semper adversus tamen, Nec par, nec impar, qui Trochaeus dicitur. Haec fare cursim, nec moratus pervola, Aliquid reportans interim munusculi De largitate musici promptarii.
@@ -191,7 +190,7 @@ Quid autem tam amabile, tamque hospitale, quam quod tu, ut me participes, delici
 ### EPISTOLA XXI.
 
 
-[0930B] {#pl.19.0930b}
+[930B] {#pl.19.930b}
 EPISTOLA XXI.
 AUSONIUS PAULINO SUO salutem.
 Multas et frequentes mihi gratiae tuae causas et occasio subinde nata concinnat, et naturae tuae facilitas benigna conciliat, Pauline fili. Nam, quia nihil, poscente me, abnuis, magis acuis procaciam, quam retundis: ut nunc quoque in causa Philonis procuratoris quondam mei experiere, qui apud Hebromanum conditis mercibus, quas per agros diversos coemit, concesso ab hominibus tuis usus hospitio immature periclitatur expelli. Quod nisi indulseris, rogante me, ut et mora habitandi ad commodum suum utatur: et nauso, aliaque quavis navi usque ad oppidum praebita, frugis aliquantulum nostrae advehi possit, Lucaniacus ut inopia liberetur mature: tota illa familia hominis litterati non ad Tullii frumentariam, sed ad Curculionem Plauti pertinebit. Hoc quo facilius impetrarem, aut quo majorem verereris molestiam, si negares, concinnatam iambis, signatamque ad te epistolam misi: ne subornatum diceres tabellarium, si ad te sine signi fide veniret. Signavi autem, non ut Plautus ait, per ceram, et linum, litterasque interpretes, sed per poeticum characterem magis notavimus, tamquam signum impressum judicares. Philon, meis qui villicatus praediis, Ut ipse vult, epitropos; (Nam gloriosum Graeculus nomen putat, Quod sermo fucat Doricus) Suis querelis asserit nostras preces: Quas ipse lentus prosequor. Videbis ipsum, qualis adstet cominus, Imago fortunae suae, Canus, comosus, hispidus, trux, attubus, Terentianus Phormio. Horrens capillis ut marinus asperis Echinus, aut versus mei. Hic saepe falsus messibus vegrandibus, Nomen perosus villici, Semente sera, sive multum praecoqua, Et siderali inscitia, Coelum lacessens, seque culpae subtrahens, Reos peregit coelites. Non cultor instans, non arator gnaruris, Promusque, quam condus magis, Terram infidelem, nec feracem criminans, Negotiari maluit. Mercatur quoquo foro venalium. Mutuatur ad Graecam fidem. Sapiensque supra Graeciae septem viros, Octavus accessit sophos. Et nunc paravit triticum caseo sale, Novusque pollet emporus. Adit inquilinos, rura, vicos, oppida. Soli et sali commercio. Acatis, phaselis, lintribus, stlatis, rate, Tarnim et Garumnam permeat. Ac lucra damnis, damna mutans fraudibus, Se ditat, et me pauperat. Is nunc ad usque vectus Hebromagum tuam, Sedem locavit mercibus. . . . . . . . . . . . . . . . . Ut inde nauso devehat . . . . . . . . . . . . . . . Nostros in usus, ut refert, Hunc ego paucis, ne graveris hospitem. . . . . . . . . . . . . . . . . Adjutus ut mox navis auxilio tuae, Ad usque portus oppidi, Jam jam Perusina, et Saguntina fame, Lucaniacum liberet. Hoc si impetratum munus abs te accepero, Prior colere, quam Ceres. Triptolemon olim, sive Epimenidem vocant, Aut Bulianum Buzygen, Tuo locabo postferendos nomini. Nam munus hoc fiet tuum.
@@ -199,32 +198,32 @@ Multas et frequentes mihi gratiae tuae causas et occasio subinde nata concinnat,
 ### EPISTOLA XXII.
 
 
-[0931C] {#pl.19.0931c}
+[931C] {#pl.19.931c}
 EPISTOLA XXII.
 AUSONIUS PAULINO salutem. Proxima quae nostrae fuerat querimonia chartae, Credideram, quod te, Pauline, inflectere posset, Eliceretque tuam blanda objurgatio vocem. Sed tu juratis velut alta silentia sacris Devotus teneas, perstas in lege tacendi. Non licet: anne pudet, si quis tibi jure paterno Vivat amicus adhuc, maneasque obnoxius haeres? Ignavos agitet talis timor; at tibi nullus Sit metus; et morem missae acceptaeque salutis Audacter retine; vel si tibi proditor instat, Aut quaesitoris gravior censura timetur, Occurre ingenio, quo saepe occulta teguntur. Threicii quondam quam saeva licentia regis Fecerat elinguem, per licia texta querelas Edidit, et tacitis mandavit crimina telis. Et pudibunda suos malo commisit amores Virgo, nec erubuit tacituro conscia pomo. Depressis scrobibus vitium regale minister Credidit, idque diu texit fidissima tellus: Inspirata dehinc vento cantavit arundo. Lacte incide notas: arescens charta tenebit Semper inaspicuas: prodentur scripta favillis. Vel Lacedaemoniam scytalen imitare, libelli Segmina Pergamei tereti circumdata ligno Perpetuo inscribens versu; qui deinde solutus Non respondentes sparso dabit ordine formas, Donec consimilis ligni replicetur in orbem. Innumeras possum celandi ostendere formas, Et clandestinas veterum reserare loquelas, Si prodi, Pauline, times, nostraeque vereris Crimen amicitiae. Tanaquil tua nesciat istud. Tu contemne alios; nec dedignare parentem Affari verbis. Ego sum tuus altor, et ille Praeceptor primus, primus largitor honorum, Primus in Aonidum qui te collegia duxi.
 
 ### EPISTOLA XXIII.
 
 
-[0932B] {#pl.19.0932b}
+[932B] {#pl.19.932b}
 EPISTOLA XXIII.
 AUSONIUS PAULINO salutem. Discutimus, Pauline, jugum, quod certa fovebat Temperies: leve quod positu, et tolerabile junctis, Tractabat paribus concordia mitis habenis, Quod per tam longam seriem volventibus annis Fabula non umquam, numquam querimonia movit, Nulla querela loco pepulit, non ira, nec error, Nec quae compositis malesuadae credula causis, Concinnat verisimilis suspicio culpas. Tam placidum, tam mite jugum: quod uterque parentes Ad senium nostri traxere ab origine vitae: Impositumque piis haeredibus, usque manere Optarunt, dum longa dies dissolveret aevum. Et mansit, dum laeta fides, nec cura laborat Officii servare vices: sed sponte feruntur Incustoditum sibi continuantia cursum. Hoc tam mite jugum docili cervice subirent Martis equi, stabuloque feri Diomedis abacti: Et qui mutatis ignoti solis habenis Fulmineum Phaethonta Pado mersere jugales. Discutimus, Pauline, tamen: nec culpa duorum Ista, sed unius tantum tua: namque ego semper Contenta cervice feram; consorte laborum Destituor; nec tam promptum gestata duobus Unum deficiente pari perferre sodalem. Non animus, viresque labant: sed iniqua ferendo Conditio est oneri, cum pondus utrumque relicto Ingruit; acceduntque alienae pondera librae. Sic pars aegra hominis trahit ad contagia sanum Corpus: et exigui quamvis discrimine membri, Tota per innumeros artus compago vacillat. Obruar usque tamen, veteris ne desit amici Me durante fides: memorique ut fixa sub aevo Restituant profugum solatia casta sodalem. Impie, Pirithoo disjungere Thesea possis, Euryalumque suo socium secernere Niso. Te suadente fugam, Pylades liquisset Orestem; Nec custodisset Siculus vadimonia Damon. Quantum oblectamen populi, quae vota bonorum Sperato fraudata bono? Gratantia cuncti Verba loquebantur; jam nomina nostra parabant Inserere antiquis aevi melioris amicis; Cedebat Pylades: Phrygii quoque gloria Nisi Jam minor, et promissa obiens vadimonia Damon. Nos documenta magis felicia: qualia magnus Scipio, longaevique dedit sapientia Laeli; Nos studiis animisque iisdem, miracula cunctis: Hoc majora, pares fuimus quod dispare in aevo. Ocyus illa jugi fatalis solvere lora Pellaeum potuisse ducem reor, abdita opertis Principiis, et utroque caput celantia nodo. Grande aliquod verbum nimirum diximus, ut se Inferret nimiis vindex Rhamnusia votis; Arsacidae ut quondam regis non laeta triumphis Grandia verba premens ultrix dea Medica belli Sistere Cecropidum in terris monumenta paranti Obstitit: et Graio jam jam figenda tropaeo, Ultro etiam victis Nemesis stetit Attica Persis. Quae tibi Romulidas proceres vexare libido est? In Medos, Arabasque tuos per nubila, et atrum Perge chaos. Romana procul tibi nomina sunto. Illic quaere alios oppugnatura sodales: Livor ubi iste tuus, ferrugineumque venenum Opportuna tuis inimicat pectora fucis. Paulinum, Ausoniumque, viros, quos sacra Quirini Purpura, et auratus trabeae velavit amictus, Non decet insidiis peregrinae cedere divae. Quid queror, Eoique insector crimina monstri? Occidui me ripa Tagi, me Punica laedit Barcino, me bimaris juga ninguida Pyrenaei. Moenibus e patriis forsan quoque vestis et oris, Quemque suo longe dirimat provincia tractu Trans montes, solemque alium; trans flumina et urbes, Et quod terrarum coelique extenditur inter Emeritensis Anae, lataeque fluenta Garumnae. Quod si intervallis spatium tolerabile limes Poneret exiguus (quamvis longa omnia credant, Qui simul esse volunt), faceret tamen ipsa propinquos Cura locos, mediis jungens distantia verbis. Santonus ut sibi Burdigalam, mox jungit Aginnum Illa sibi et populos Aquitanica rura colentes: Utque duplex Arelas, Alpinae tecta Viennae, Narbonemque pari spatio sibi conserit; et mox Quincuplicem socias tibi, Martie Narbo, Tolosam. Hoc mihi si spatium vicinis moenibus esset, Tunc ego te ut nostris aptum complecterer ulnis: Afflaretque tuas aures nostrae aura loquelae. Nunc tibi trans Alpes, et marmoream Pyrenen Caesareae Augustae domus est. Tyrrhenica propter Tarraco, et ostrifero superaddita Barcino ponto. Me juga Burdigalae, trino me flumina coetu Secernunt turbis popularibus: otiaque inter Vitiferi exercent colles, laetumque colonis Uber agri, tum prata virentia, tum nemus umbris Mobilibus, celebrique frequens ecclesia vico; Totque mea in Novero sibi proxima praedia pago, Dispositis totum vicibus variata per annum; Egelidae ut tepeant hiemes, rabidosque per aestus Aspirent tenues frigus subtile aquilones: Te sine sed nullus grata vice provenit annus; Ver pluvium sine flore fugit; canis aestifer ardet; Nulla autumnales variat Pomona sapores; Effusaque hiemem contristat Aquarius unda. Agnoscisne tuam, Ponti dulcissime, culpam? Nam mihi certa fides, nec commutabilis umquam Paulini illius veteris reverentia durat: Quaeque meo, atque tuo fuerat concordia patri. Si tendi facilis cuiquam fuit arcus Ulixei, Aut praeter dominum vibrabilis ornus Achillei, Nos quoque tam longo Rhamnusia foedere solvet. Sed cur tam moesto sero tristia carmina versu? Et non in meliora animus se vota propinquat? Sit procul iste metus: certa est fiducia nobis, Si genitor natusque Dei pia verba volentum Accipiat, nostro reddi te posse precatu: Ne sparsam raptamque domum, lacerataque centum Per dominos, veteris Paulini regna fleamus. Teque vagum toto quam longa Hispania tractu, Immemorem veterum, peregrinis fidere amicis. Accurre, o nostrum decus, o mea maxima cura, Votis, ominibusque bonis, precibusque vocatus, Appropera: dum tu juvenis, dum nostra senectus Servat inexhaustum tibi gratificata vigorem. Et quando iste meas impellet nuntius aures? Ecce tuus Paulinus adest; jam ninguida linquit Oppida Iberorum, Tarbellica jam tenet arva; Hebromagi jam tecta subit; jam praedia fratris Vicina ingreditur; jam labitur amne secundo; Jamque in conspectu est; jam prora obvertitur amni; Ingressusque sui celebrata per ostia portus Totum occursantis populi praevertitur agmen: Et sua praeteriens, jam jam tua limina pulsat. Credimus, an qui amant, ipsi sibi somnia fingunt?
 
 ### EPISTOLA XXIV.
 
 
-[0934C] {#pl.19.0934c}
+[934C] {#pl.19.934c}
 EPISTOLA XXIV.
 AUSONIUS PAULINO SUO salutem. Quarta tibi haec notos detexit epistola questus, Pauline, et blando residem sermone lacessit. Officium sed nulla pium mihi pagina reddit, Fausta salutigeris ascribens orsa libellis. Unde istam meruit non felix charta repulsam, Spernit tam longo cessatio quam tua fastu? Hostis ab hoste tamen per barbara verba salutem Accipit: et Salve mediis intervenit armis. Respondent et saxa homini. Percussus ab antris Sermo redit, redit et nemorum vocalis imago: Littorei clamant scopuli, dant murmura rivi, Hyblaeis apibus sepes depasta susurrat. Est et arundineis modulatio musica ripis: Cumque suis loquitur tremulum coma pinea ventis. Incubuit foliis quoties levis Eurus acutis, Dindyma Gargarico respondent cantica luco. Nil mutum natura dedit: non aeris ales, Quadrupedesve silent, habet et sua sibila serpens, Et pecus aequoreum tenui vice vocis anhelat. Cymbala dant flictu sonitum, dant pulpita saltu Icta pedum: tentis reboant cava tympana tergis: Isiacos agitant Mareotica sistra tumultus; Nec Dodonaei cessat tinnitus aheni, In numerum quotiens radiis ferientibus ictae Respondent dociles modulato verbere pelves. Tu velut Oebaliis habites taciturnus Amyclis, Aut tua Sigalion Aegyptius oscula signet, Obnixum, Pauline, taces. Agnosco pudorem: Quod vitium fovet ipsa suum cessatio jugis. Dumque pudet tacuisse diu, placet officiorum Non servare vices: et amant longa otia culpam. Quis prohibet Salve atque Vale brevitate parata Scribere? felicesque notas mandare libellis? Non ego longinquos ut texat pagina versus Postulo: multiplicique oneres sermone tabellas. Una fuit tantum, qua respondere Lacones, Littera: et irato regi placuere negantes. Est etenim comis brevitas. Sic fama renatum Pythagoram docuisse refert, cum multa loquaces Ambiguis sererent verbis, contra omnia solum Est, respondebat, vel non. O certa loquendi Regula! nam brevius nihil est, nec plenius istis: Quae firmata probant, aut infirmata relidunt. Nemo silens placuit: multi brevitate loquendi. Verum ego quo stulte dudum spatiosa locutus Provehor? ut diversa sibi vicinaque culpa est, Multa loquens, et cuncta silens! non ambo placemus: Nec possum reticere, jugum quod libera numquam Fert pietas, nec amat blandis postponere verum. Vertisti, Pauline, tuos dulcissime mores? Vasconis hoc saltus, et ninguida Pyrenaei Hospitia, et nostri facit hoc oblivio coeli? Imprecer ex merito quid non tibi, Hiberia tellus? Te populent Poeni: te perfidus Annibal urat: Te belli sedem repetat Sertorius exsul. Ergo meum, patriaeque decus, columenque senati, Bilbilis, aut haerens scopulis, Calagorris habebit? Aut quae dejectis juga par scruposa ruinis Arida torrentem Sicorim despectat Hilerda? Hic trabeam, Pauline, tuam, Latiamque curulem Constituis, patriosque isthic sepelibis honores? Quis tamen ista tibi tam longa silentia suasit? Impius ut nullos hic vocem vertat in usus: Gaudia non illum vegetent: non dulcia vatum Carmina, non blandae modulatio flexa querelae, Non fera, non illum pecudes, non mulceat ales, Non quae pastorum nemoralibus abdita lucis Solatur nostras Echo resecuta loquelas. Tristis, egens, deserta colat: tacitusque pererret Alpini convexa jugi: ceu dicitur olim Mentis inops, coetus hominum, et vestigia vitans, Avia perlustrasse vagus loca Bellerophontes. Haec precor: hanc vocem, Boeotia numina, Musae, Accipite, et Latiis vatem revocate Camenis.
 
 ### EPISTOLA XXV.
 
 
-[0935D] {#pl.19.0935d}
+[935D] {#pl.19.935d}
 EPISTOLA XXV.
 AUSONIUS SYMMACHO.
 Modo intelligo, quam mellea res sit oratio, quam delenifica, et quam suada facundia. Persuasisti mihi quod epistolae meae apud Capuam tibi redditae concinnatio inhumana non esset. Sed hoc non diutius, quam dum epistolam tuam legi, quae me blanditiis inhiantem tuis, velut succo nectaris delibuta, ducit. Ubi vero chartulam pono, et meipsum interrogo, tum absynthium meum resipit, et circumlita melle tuo pocula deprehendo. Si vero, id quod saepe facio, ad epistolam tuam redii, rursus illicior, et rursum ille suavissimus, ille floridus tui sermonis affatus, deposita lectione, vanescit, et testimonii pondus prohibet inesse dulcedini. Hoc me velut aerius bracteae fucus, aut picta nebula, non longius, quam dum videtur, oblectat: Chamaeleontis bestiolae vice, quae de subjectis sumit colorem. Aliud sentio ex epistola tua, aliud ex conscientia mea: et tu me audes facundissimorum hominum laude dignari? tu, inquam mihi ista, qui te ultra emendationem omnium protulisti? aut quisquam ita nitet, ut comparatus tibi non sordeat? Quis ita ad Aesopi venustatem, quis ad sophisticas Isocratis conclusiones, quis ad enthymemata Demosthenis, aut opulentiam Tullianam, aut proprietatem nostri Maronis accedat? quis ita affectet singula, ut tu imples omnia? Quid enim aliud es, quam ex omni bonarum artium ingenio collecta perfectio? Haec, domine mi fili Symmache, non vereor, ne in te blandius dicta videantur esse quam verius. Et expertus es fidem meam mentis atque dictorum, dum in comitatu degimus ambo aevo dispari: ubi tu veteris militiae praemia tyro meruisti, ego tyrocinium jam veteranus exercui. In comitatu tibi verus fui, nedum me peregre existimes composita fabulari. In comitatu, inquam, qui frontes hominum operit, mentes tegit, ibi me et parentem, et amicum, et si quid utroque charius est, chariorem fuisse sensisti. Sed abeamus ab his, ne isthaec commemoratio ad illam Sosiae formidinem videatur accedere. Illud quod pene praeterii, quanta affectatione addidisti? ut ad te didascalicum aliquod opusculum, aut sermonem protrepticum mitterem. Ego te docebo docendus adhuc, si essem id aetatis, ut discerem? aut ego te vegetum, atque alacrem commonebo? eadem opera et musas hortabor, ut canant, et maria ut effluant, et auras ut vigeant, et ignes ut caleant admonebo: aut si quid invitis quoque nobis natura fit, superfluus instigator agitabo. Sat est unius erroris: quod aliquid meorum me poenitente vulgatum est: quod bona fortuna in manus amicorum incidit. Nam si contra id evenisset, nec tu mihi persuaderes placere me posse. Haec ad litteras tuas responsa sint: caetera quae noscere habes, compendii faciam. Sic quoque jam longa est epistola. Julianum tamen familiarem domus nostrae, si quid de nobis percontandum arbitraris, allego. Simul admoneo, ut cum causam adventus ejus agnoveris, juves studium, quod ex parte fovisti. Vale. 1
 
 
-[19] {#pl.19.19}
+[19] {#pl.19.19.2}
 Nota. Symmachus et Paulinus, quibus direxit plures epistolas Ausonius, Ausonio vice rescripserunt plures. Quas videsis sive tomo praecedenti in Epistolario Symmachi, sive ad poetas Christianos quinti saeculi, inter opera Paulini.

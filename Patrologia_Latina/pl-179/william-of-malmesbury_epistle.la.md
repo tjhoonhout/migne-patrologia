@@ -1,17 +1,17 @@
 ---
-id: pl.179.8897
-sigla: pl.179.epistle
+id: pl.179.8897.la
+work: pl.179.8897
 title: "Epistle"
-work: "Epistle"
 creator: "William of Malmesbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179–1771"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8897.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: William of Malmesbury  
 **Series**: PL 179  
 **Columns**: 179–1771  
-
 [179] {#pl.179.179}
 Epistola
 WILLELMI MALMESBURIENSIS EPISTOLA AD PETRUM MONACHUM DE VITA ET SCRIPTIS JOANNIS SCOTI (ERIGENAE).

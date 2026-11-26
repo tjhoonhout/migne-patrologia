@@ -1,25 +1,24 @@
 ---
-id: pl.219.3942
-sigla: pl.219.apologetic-index
+id: pl.219.3942.la
+work: pl.219.3942
 title: "Apologetic Index"
-work: "Apologetic Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0440"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–440"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3942.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Apologetic Index
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0440  
-
+**Columns**: 219–440  
 [219] {#pl.219.219}
 Index apologeticus
 LXII. INDEX APOLOGETICUS VEL SYNOPSIS OPERUM AUT ETIAM OPUSCULORUM APOLOGETICORUM QUAE IN PATROLOGIAE CURSU RECENSENTUR USQUE AD SAECULUM XII.
@@ -31,14 +30,14 @@ Hoc in Indice opera vel etiam opuscula apologetica particulari syntagmate connec
 ### I. Sectio generalis complectens opera quae ad vindictam religionis attinent.
 
 
-[0435] {#pl.219.0435}
+[435] {#pl.219.435}
 I. Sectio generalis complectens opera quae ad vindictam religionis attinent.
 Apologeticus adversus gentes pro Christianis, in quo: Defensio et apologia Christianorum; vera eorum doctrina; eximii eorum mores, dum gentiles in omnia vitia se dant praecipites. Christiani non sunt laesae majestatis divinae vel humanae culpabiles; nec causa cladium, nec factiosi, nec hostes reipublicae. Dii gentium falsi et absurdi. Deorum imagines, templa, sacrificia quam vana et turpia, Tertullianus, I, 258.--Libri duo ad nationes, in quibus: Ex ignorantia procedit odium erga religionem Christianam; qui sciunt, odisse desinunt; horrenda et absurda sunt crimina quibus Christiani insectantur. Justificatio eorum de accusatione avaritiae, luxuriae et improbitatis. Gentiles vero de istis criminibus rei; origo, vanitas, absurditas et infamia deorum ethnicorum; cur Christianorum nomen in crimen vertitur, Tertullianus, I, 559.--Liber ad Scapulam, ubi: Christiani sunt innocentes, dum gentiles ipsi vere offendunt in quo illos falso reprehendunt. Non fictitios et absurdos deos adorant, sed unicum Deum. Nunquam reperti sunt in seditionibus eo tempore; sincere honorant imperatorem; patienter tolerant supplicia. Nihil iniquius jubere Christianos omnibus virtutibus navantes operam, occidi gladio et etiam comburi. Quidquid agat scapula, non deficiet Christianorum secta quae tum crescit cum caedi videtur. Vera et divina religio quae tam constantes reddit martyres inter quaelibet supplicia, Tertullianus, I, 697.--Liber ad Demetrianum, in quo: Christiani nec defensi nec auditi, et tamen condemnati ostenduntur. Non sunt publicarum calamitatum causa. Illae publicae clades ex falsorum deorum cultu, S. Cyprianus, IV, 545 .--Liber de idolorum vanitate, in quo: Idololatriae origo; deorum gentilium absurditas. S. Cyprianus, IV, 563 .--Epistola de exhortatione martyrii, in qua: Idola dii non sunt; crimen idololatriae; Deus solus colendus, S. Cyprianus, IV, 651 .--Octavius, vel liber apologeticus, in quo: Absurditas cultus falsorum deorum, quorum dies natales, tristes exitus, fata, actiones nefandae et finis noscuntur. Obscoeni, crudeles et ridiculi ritus in eorum mysteriis. Auspicia, auguria, quam stulta et superstitiosa. Tribuunt falsa crimina Christianis. Longe repellenda est ab eis accusatio sacrilegii, stupri, incestus; nunquam infantes immolant. Convivia eorum sobria et pudica. Vera eorum religio et sunt rejiciendae gentilium superstitiones. Ethnici turpissimis criminibus convincuntur, Minucius Felix, III, 231 .--Libri apocritici, quibus religio Christiana stabilitur et justificatur contra quemdam philosophum, Magnes presbyt., V, 346 .--Libri disputationum adversus gentes, in quibus: Religio christiana non est rejicienda ut nova; Paganismus non sicut religio christiana ante 2000 annos exstitit; Christiani nihil novum adorant; non sunt calamitatum causa; falsa divinitas deorum ethnicorum. Absurdae opiniones gentilium de diis; eorum vitia; turpitudo et falsitas uniuscujusque dei eorum; simulacra, auspicia, oracula, quam vana et contemnenda. Exigua philosophorum scientia; dissensio eorum et variae opiniones; comparatio Christianorum et ethnicorum opinionum; hinc patet Christianos pios esse, gentiles vero dementis impietatis, Arnobius, V, 714 .--Liber de falsa religione, ubi: De falsis diis, origo erroris; de philosophis et falsa sapientia; praecepta philosophica parum conferunt; vera sapientia in religione, Lactantius, VI, 110 .--Liber de divinis institutionibus, in quo: Falsa est deorum ethnicorum divinitas; origo et turpis vita istorum deorum; obscoenissima illorum festa; omnes satis recentes sunt; simulacra ridicula; oracula et auguria ex daemonum praestigiis. Philosophorum sectae a se invicem distinguuntur. Philosophia multitudinem fugit, sed facile est invenire doctrinam coelestem in religione christiana. Vera sapientia non in multorum deorum cultu sed in vera religione; nulla etiam justitia possibilis apud falsorum deorum cultores; exsistit solum in vera religione, Lactantius, VI, 1019 .--Liber de errore profanarum religiorum, ubi: Elementa non sunt dii nec principia rerum; ex cultu elementorum ad alias superstitiones transierunt ethnici; absurditas et turpitudo uniuscujusque illorum deorum; vanitas idolorum; signa et symbola in cultu idolorum ridicula et abjicienda. Imperatores debent ad idolorum sacra penitus delenda accedere; de iis exstirpandis mandatum, Firmicus Maternus, XII, 981 .--Liber de vera religione, in quo: Vera religio non reperitur apud paganos, neque in secta ulla, praeterquam in Ecclesia catholica. Divina oeconomia erga humanam salutem; duplici via Deus humanae saluti consulit, auctoritate credentes, ratione intelligentes, S. Augustinus, XXXV, 918.--Apologia contra paganos, in qua: Non fato cuncta fiunt et ordinantur; idola non sunt dii, nec elementa, neque stellae, S. Maximus Taurin., LVII, 781 .
 
 ### II. Sectio apologetico-dogmatica quae ad quoddam punctum vel dogma fidei refertur.
 
 
-[0436] {#pl.219.0436}
+[436] {#pl.219.436}
 II. Sectio apologetico-dogmatica quae ad quoddam punctum vel dogma fidei refertur.
 Defensio verae fidei de exsistentia et unitate Dei. Tertullianus, apologeticus, I, 539. De testimonio animae, I, 607. De idololatria, I, 661.--Minutius Felix, Octavius, III, 231 .--S. Cyprianus, liber ad Demetrianum, IV, 545 . De exhortatione martyrii, IV, 651 .--Arnobius Rhetor, adversus gentes libri septem, V, 714.--Lactantius, de falsa religione, VI, 110 .--Robertus Pullus, sententiarum lib., CLXXXVI, 625 .
 Defensio verae fidei de trinitate unius Dei. Tertullianus, in Apologetico, I, 559.--S. Cyprianus, liber de idolorum vanitate, IV, 565 .--S. Hilarius Pictav., libri de Trinitate, X, 26.--Arnobius Junior, De Deo uno et trino, LIII, 239 .--Vigilius Tapsens., contra Marivadum, LXII, 95 .--Boetius, quomodo Deus sit unus et trinus, LXIV, 1247 .--S. Fulgentius, De Trinitate, LXV, 495 ; contra Pintum, testimonia de SS. Trinitate, LXV, 254 .--Robertus Pullus, lib. Sententiarum, CLXXXVI, 625 .--Anonymus saeculi XII, ex Genesi probatur SS. Trinitas, CCIII, 749.--Alanus de Insulis. contra Judaeos; sunt tres personae in Deo testimonia, probationes, auctoritates quibus demonstratur trinam esse Deitatem, CCX, 305.
@@ -48,7 +47,7 @@ Divinitas Christi probatur, et justificatur fides in Christum Deum. Tertullianus
 Christus incarnatus est, et vere factus est homo. Tertullianus, De vera Christi carne, II, 9 .--S. Cyprianus, liber adversus Judaeos, V, 9 ,.--Arnobius, De incarnatione adversus gentes, V, 369 .--Lactantius, De falsa religione, VI, 110 .--Constantinus imper., conciones, VIII, 321 .--Zachaeus Christian., consultationes, XX, 107 .--Cassianus, De incarnatione, L, 9 .--Arnobius Junior, De Deo uno, etc., LIII, 239 .--S. Maximus Taurin., contra Judaeos, LVII, 793 .--Vigilius Tapsens., contra Eutycheten, LXII, 95 .--Boetius, De persona et duabus naturis, LXIII, 1345 .--S. Fulgentius, ad Trasimundum, LXV, 223 ; De fide catholica adversus Pintum, 254 .--Facundus, De defensione, etc., LXVII, 547 .--S. Julianus Tolet., De tribus capitulis, XCVI, 525.--S. Paulinus Aquileiens., libellus sacro-syllabus, XCIX, 151.--B. Alcuinus, libellus adversus Felicis haeresim, C, 85 .--S. Agobardus, liber adversus Felicem, CIV, 299.--Paulus Alvarus, Apologia verae fidei de humanitate Christi, CXXI, 503 .--S. Petrus Damian., Opusculum I, CXLV, 51 .--S. Anselmus Cantuar., Cur Deus Homo, CLVIII, 299 .--Hugo a S. Victore, De Verbo incarnato, CLXXVII, 295 .--Petrus Venerab., Contra Judaeos, CLXXXIX, 509 .--Hugo Rothomag., Contra haereticos, CXCII, 1257 .--Gerhohus abb., De gloria Filii hominis, CXCIV, 1074.--Frater B. Reichersperg., Fragmentum contra Folmarum, CXCIV, 1529 .--Richardus a S. Victore, De Emmanuele, CXCVI, 601 .--Anonymus saeculi XII, Tractatus adversus Judaeum, CCIII, 749.--Gualterus de Castellione, Contra Judaeos, CCIX, 421.--Alanus de Insulis, Contra Judaeos, CCX, 305.
 
 
-[0437] {#pl.219.0437}
+[437] {#pl.219.437}
 Divinitas et processio Spiritus sancti. Zachaeus Christian., consultationum lib., XX, 1071 .--Paschasius diac., De Spiritu sancto, LXII, 9 .--Vigilius Tapsens., Contra Eutycheten, LXII, 349 .--Boetius, De unitate Trinitatis, LXIII, 1254.--S. Fulgentius, De fide catholica adversus Pintum, LXV, 254 .--S Anselmus, De processione Spiritus sancti, CLVIII, 285 .--Robertus Pullus, Sententiarum liber, CLXXXVI, 625 .--Anonymus saeculi XII, Tractatus adversus Judaeum, CCIII, 749.
 B. Maria semper virgo fuit et intemerata. Cassianus, De incarnatione, L. 9.--S. Hildefonsus Tolet., De virginitate B. Mariae, XCVI, 58 .----Gerhohus abb., De gloria Filii hominis, CXCIV, 1162 .--Anonymus saeculi XII. Tractatus adversus Judaeum, CCIII, 749.
 B. Maria vere est Mater Dei. S. Hilarius Pict., Apologetica, etc., X, 9.--Cassianus, De incarnatione, L, 9.--Boetius, De persona et duabus naturis, LXIII, 1345 .--Facundus, De defensione, etc., LXVII, 547 .--S. Paulinus Aquileiens., Libellus sacro-syllabus, XCIX, 159 .--B. Alcuinus, Libellus adversus Felicem, C, 119.--S. Agobardus, Liber adversus Felicem, CIV, 29 .--Hugo a S. Victore, De Verbo incarnato, CLXXVII, 295 .--Hugo Rothomag., Contra haereticos, CXCII. 1257 .--Gerhohus Vener., De gloria Filii hominis, CXCIV, 1162 .--Richardus a S. Victore, De Emmanuele, CXCVI, 663 .--Anonymus saeculi XII, Adversus Judaeum, CCIII, 749.--Alanus de Insulis, Contra Judaeos, CCX, 319 .
@@ -59,7 +58,7 @@ Praedestinatio vera probatur et defenditur. Lactantius, De ira Dei, VII, 79 .--S
 Immortalitas futura; praemia bonorum; poenae malis reservatae. Tertullianus, De testimonio animae, I, 607.--Minucius Felix, Octavius, III, 193.--S. Cyprianus, Liber de mortalitate, IV, 583 ; De exhortatione martyrii, IV, 651 .--Lactantius, De falsa religione, VI, 110 ; De divinis institutionibus, VI, 1019 ; De ira Dei, 79 .--Boetius, De consolatione philosophiae, LXIII, 786 .--Resurrectio mortuorum asseritur et probatur. Tertullianus, in Apologetico, I, 559 .--Minucius Felix, in Octavio, III, 193.--S. Cyprianus, Contra Judaeos, IV, 679 .--Lactantius, De divinis institutionibus, VI, 1019 .--Zachaeus Christian., Lib. consultationum, XX, 1071 .--Florus diac., Adversus Joannem Scotum, CXIX, 101 .--Alanus de Insulis, CCX, 305.
 
 
-[0438] {#pl.219.0438}
+[438] {#pl.219.438}
 Regeneratio per baptismum; parvuli etiam baptizandi. Petrus Vener., Contra Petrobrusianos, CLXXXIX, 618 .--Hugo Rothomagens., Contra haereticos, CXCII, 1257 .--Eckbertus abb., Adversus Catharos, CXCV, 9.--Alanus de Insulis, De fide catholica, CCX, 305.
 Sacramenta prosunt fidelibus; potestas ligandi atque solvendi divinitus tradita. S. Cyprianus, Liber de lapsis, IV, 461 .--Petrus Vener., Contra Petrobrusianos, CLXXXIX, 618 .--Hugo Rothomagens., Contra haereticos, CXCII, 1257 .--Eckbertus abb., Adversus Catharos, CXCV, 9.--Alanus de Insulis, De fide catholica, CCX, 305.
 Corpus et sanguis Christi sunt realiter in sacramento Eucharistiae. Florus diac., contra Amalarium, CXIX, 71 .--Ratramnus, De corpore et sanguine Domini, CXXI, 9.--Hugo Lingonens., Tractatus de corpore et sanguine Domini, CXLII, 1325 .--D. Algerus Scholast., De sacramento corporis et sanguinis Domini, CLXXX, 1657.--Petrus Vener., Contra Petrobrusianos, CLXXXIX, 618 .--Gerhohus Vener., De gloria Filii hominis, CXCIV, 1074.--Eckbertus abb., Adversus Catharos, CXCV, 9.--Alanus de Insulis, De fide catholica, CCX, 305.
@@ -81,7 +80,7 @@ FELICEM ORGELLITANUM, B. Alcuinus, Libellus contra Felicem, C, 119.--S. Paulinus
 FREDEGISUM, S. Agobardus, Epistola ad Fredegisum abbatem, CIV, 299.
 
 
-[0439] {#pl.219.0439}
+[439] {#pl.219.439}
 GUILLELMUM DE CONCHIS, Guillelmus abb., De erroribus Guillelmi de Conchis, CLXXX, 234 .
 HAERESES IN GENERE, Tertullianus, Liber de praescriptionibus, II, 9 .--S. Vincentius Lirinensis, Commonitorium, L, 637.--Abaelardus, Lib. adversus haereses, CLXXVIII, 1823 .
 INFIDELES, PAGANOS, Tertullianus, Ad nationes, II, 9 .--S. Cyprianus, Lib. ad Demetrianum, IV, 545 ; De idolorum vanitate, 565 .--Arnobius, Lib. adversus gentes, V, 369 .--Firmicus Maternus, De errore profanarum religionum, XII, 981 .--S. Augustinus, Epistolae adversus paganos, XXXIII, passim.--Alanus de Insulis, Contra paganos, CCX, 349 .
@@ -99,7 +98,7 @@ ORIGENISTAS, S. Hieronymus, Epistolae, XXII, passim.
 PATRIPASSIANOS, Zachaeus Christian. Consultationum Lib., XX, 1079 .--Prudentius Aurelius, Apotheosis, LIX, 922 .--Vigilius Tapsens., Dialogus, LXII, 339 .--S. Fulgentius, Epist. ad Trasimundum, LXV, 419 .--S. Paulinus Aquileiens., Libellus sacrosyllabus, XCIX, 159 .
 
 
-[0440] {#pl.219.0440}
+[440] {#pl.219.440}
 PELAGIANOS, S. Hieronymus, Epistolae adversus Pelagianos, XXII, 41 et passim.--S. Augustinus, Epistolae, XXXIII, passim.--S. Prosper Aquitan., Responsiones, LI, 177 .--S. Fulgentius, De veritate praedestinationis, LXV.--Florus diacon., Adversus Joan. Scotum, CXIX, 101 .--Rupertus abb., De voluntate Dei, CLXIX, 437 .
 PETROBRUSIANOS, Petrus Vener., Adversus Petrobrusianos, CLXXXIX, 709 .--Gerhohus Vener., Contra duas haereses, CXCIV, 1162 .--Alanus de Insulis, Contra haereticos, CCX, 309 .
 PHOTINIANOS, Zachaeus Christian., Constitutionum Lib., XX, 1079 .--Vigilius Tapsens., Dialogus, LXII, 333 .

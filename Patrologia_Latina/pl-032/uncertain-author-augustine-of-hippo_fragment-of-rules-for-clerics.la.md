@@ -1,17 +1,17 @@
 ---
-id: pl.032.2116
-sigla: pl.32.fragment-of-rules-for-clerics
+id: pl.032.2116.la
+work: pl.032.2116
 title: "Fragment of Rules for Clerics"
-work: "Fragment of Rules for Clerics"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2116.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Fragment of Rules for Clerics
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Regulae clericis fragmentum
 REGULAE CLERICIS TRADITAE FRAGMENTUM.

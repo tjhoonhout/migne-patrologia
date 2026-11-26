@@ -1,17 +1,17 @@
 ---
-id: pl.142.8195
-sigla: pl.142.historical-notice-on-jordan-of-limoges
+id: pl.142.8195.la
+work: pl.142.8195
 title: "Historical notice on Jordan of Limoges"
-work: "Historical notice on Jordan of Limoges"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1350C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8195.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Jordan of Limoges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 142  
 **Columns**: 142–1350C  
-
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana, tom. IV, pag. 514.)

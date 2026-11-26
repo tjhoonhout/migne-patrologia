@@ -1,17 +1,17 @@
 ---
-id: pl.137.5382
-sigla: pl.137.on-the-restitution-of-manuscripts-to-monasteries
+id: pl.137.5382.la
+work: pl.137.5382
 title: "On the Restitution of Manuscripts to Monasteries"
-work: "On the Restitution of Manuscripts to Monasteries"
 creator: "Guy II of Le Puy"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5382.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # On the Restitution of Manuscripts to Monasteries
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Guy II of Le Puy  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 De restitutione scriptorum monasteriis
 GUIDONIS CHARTA Scripta cum abbas ageret in monasterio S. Pauli Cormaricensis.--Monasteriis ablata restituit. (Apud Mabill. Annal. lib. XLVII, pag. 624.)

@@ -1,17 +1,17 @@
 ---
-id: pg.003.33
-sigla: pg.3.title-page
+id: pg.003.33.grc
+work: pg.003.33
 title: "Title Page"
-work: "Title Page"
 creator: "Dionysius the Areopagite"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 3"
+authority-type: father
+edition: "PG 3"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/33.xml)"
 status: current
-anchors: "sigla.reference — {#pg.3.colN}"
+anchors: "migne-column — {#pg.3.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.3.colN}"
 **Author**: Dionysius the Areopagite  
 **Series**: PG 3  
 **Columns**: 5  
-
 [5] {#pg.3.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΔΙΟΝΥΣΙΟΥ ΤΟΥ ΑΡΕΙΟΠΑΓΙΤΟΥ ΤΑ ΣΩΖΟΜΕΝΑ ΠΑΝΤΑ.

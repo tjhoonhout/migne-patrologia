@@ -1,17 +1,17 @@
 ---
-id: pl.068.3958
-sigla: pl.68.index-of-ancient-authors
+id: pl.068.3958.la
+work: pl.068.3958
 title: "Index of Ancient Authors"
-work: "Index of Ancient Authors"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 68"
+authority-type: father
+edition: "PL 68"
 columns: "68"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3958.xml)"
 status: current
-anchors: "sigla.reference — {#pl.68.colN}"
+anchors: "migne-column — {#pl.68.colN}"
 ---
 
 # Index of Ancient Authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.68.colN}"
 **Author**: The Editors  
 **Series**: PL 68  
 **Columns**: 68  
-
 [68] {#pl.68.68}
 Index auctorum veterum
 INDEX AUCTORUM VETERUM QUI IN NOTIS EMENDANTUR AUT ILLUSTRANTUR.

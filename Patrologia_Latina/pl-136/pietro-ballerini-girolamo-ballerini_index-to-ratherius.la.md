@@ -1,17 +1,17 @@
 ---
-id: pl.136.2949
-sigla: pl.136.index-to-ratherius
+id: pl.136.2949.la
+work: pl.136.2949
 title: "Index to Ratherius"
-work: "Index to Ratherius"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2949.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Index to Ratherius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
 **Columns**: 136  
-
 [136] {#pl.136.136}
 Index in Ratherium
 INDEX IN RATHERIUM. Numeri Arabici (crassioribus ciffris in textu expressi) designant opera, Romani vero prolegomena operibus praemissa.
@@ -100,5 +99,5 @@ W Visitationes parochiarum ruralium, in quibus quo sensu synodus agi et capitula
 Z Warnerius, Cononis seu Conradi ducis frater, 25. Wido archiepiscopus Lugdunensis, ad quem Ratherius epistolam dedit, misitque libros Praeloquiorum, 525. Adnotatio Ratherii ad eumdem in formam epistolae, 150 not. Wiffa quid sit, 114. Willelmus archiepiscopus Moguntinus, Ottonis I filius, Ratherium pulsum e sede Leodicensi munificenter excepit, 219. Zeno (S.) episcopus Veronensis laudatus, 158, 360, 362, 502. Specialis noster, seu Veronensium, doctor atque provisor, 413. Noster patronus, 500. Pecunia collata ab Ottone I ab ejus basilicam perficiendam, ibid.
 
 
-[136] {#pl.136.136}
+[136] {#pl.136.136.2}
 This index applies only to the works of Ratherius between columns 0009 and 0768.

@@ -1,17 +1,17 @@
 ---
-id: pl.026.2126
-sigla: pl.26.summary-of-the-psalms
+id: pl.026.2126.la
+work: pl.026.2126
 title: "Summary of the Psalms"
-work: "Summary of the Psalms"
 creator: "Uncertain author (Augustine of Hippo?); Uncertain author ("
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 26"
+authority-type: father
+edition: "PL 26"
 columns: "26"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2126.xml)"
 status: current
-anchors: "sigla.reference — {#pl.26.colN}"
+anchors: "migne-column — {#pl.26.colN}"
 ---
 
 # Summary of the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.26.colN}"
 **Author**: Uncertain author (Augustine of Hippo?); Uncertain author (  
 **Series**: PL 26  
 **Columns**: 26  
-
 [26] {#pl.26.26}
 Breviarium in Psalmos
 BREVIARIUM IN PSALMOS.
@@ -28,107 +27,107 @@ BREVIARIUM IN PSALMOS.
 PROLOGUS.
 
 
-[0821C] {#pl.26.0821c}
+[821C] {#pl.26.821c}
 Proxime cum Origenis Psalterium, quod Enchiridion ille vocabat, strictis et necessariis interpretationibus annotatum, in commune legeremus: simul uterque deprehendimus nonnulla eum, vel perstrinxisse leviter, vel intacta penitus reliquisse: de quibus in alio opere latissime disputavit, quod scilicet non putaret rem magnam brevi sermone concludere. Igitur pro familiaritate quae inter nos est, studiose et sedule postulasti, ut quaecumque mihi digna memoria videbantur, signis quibusdam potius quam interpretationibus annotarem. Et quod solent hi facere, qui in brevi tabella terrarum et urbium situs pingunt, et latissimas regiones in modico spatio conantur ostendere: ita in Psalterii opere latissimo, quasi praeteriens aliqua perstringerem, ut ex paucis quae tetigissem, intelligantur et caetera quae omissa sunt, quam vim habeant atque rationem. Non quod putem a me posse dici quae ille praeteriit, sed quod ea quae in tomis vel homiliis ipse disseruit, vel ego digna arbitror lectione, in hunc angustum commentariolum referam. Psalterium Graecum est, et Latine organum dicitur, quod Hebraei NEBEL vocant. Psalmus dicitur, eo quod a psalterio nomen accepit, vel pro psallendo. Quamvis David omnes psalmos cantasset, tamen omnes psalmi in persona Christi pertinent, et qui praetitulati esse non videntur apud Hebraeos, pro uno psalmo habentur. Nam per titulum intelligitur uniuscujusque psalmi intellectus. Quid est titulus, nisi 1 clavis? Ut ita dixerim, in domum non ingreditur nisi per clavem, ita et uniuscujusque psalmi intellectus per clavem, hoc est, per titulum intelligitur, in cujus persona cantatur, aut in persona Christi, aut in persona Ecclesiae, aut in persona prophetae.
 
 ### PSALMI INCIPIUNT EDISSERI.
 
 
-[0824A] {#pl.26.0824a}
+[824A] {#pl.26.824a}
 PSALMI INCIPIUNT EDISSERI.
 
 ### PSALMUS PRIMUS.
 
 
-[0823] {#pl.26.0823}
+[823] {#pl.26.823}
 PSALMUS PRIMUS.
 
 
-[0823B] {#pl.26.0823b}
+[823B] {#pl.26.823b}
 Beatus vir qui non abiit in consilio impiorum. Quidam dicunt hunc psalmum, quasi praefationem esse Spiritus sancti: et ideo titulum non habere. Alii in eo quod primus sit, ordinis sui habere principium, et πλεονασμὸν esse vitium eum primum dicere, ante quem nullus sit. Aliter: Apud Hebraeos, et primus et secundus unus est psalmus, quod in apostolorum quoque Actibus comprobatur. Denique quia a beatitudine coeperat, in beatitudine desinit, dicens: Beati omnes qui confidunt in eum. Aliter: Beatus qui non cogitavit, non fecit, non docuit mala. Aliter: Beatus qui non est Judaeus, gentilis, haereticus. Aliter: Tertullianus, in libro de Spectaculis, asserit hunc psalmum et de Joseph posse intelligi, qui corpus Domini sepelivit, et de his qui ad spectacula gentium non conveniunt. Et in via peccatorum non stetit. Non dixit, et in via peccatorum non ambulavit: hoc quippe impossibile est: quia nullus absque peccato, nec si unius quidem horae fuerit vita ejus. Nullum sine peccato dicit: sed in via peccatorum non stetit: hoc est, qui non perseveravit in delicto, sed per poenitentiam ad meliora conversus est. Et in cathedra pestilentiae non sedit. Pro pestilentibus in Hebraeo delusores habet, quod scilicet omnes discipulos perversus doctor illudat. Unde Jeremias: Non sedi, ait, in consilio ludentium (Jerem. XV) .
 
 
-[0823C] {#pl.26.0823c}
+[823C] {#pl.26.823c}
 Sed in Lege Domini voluntas ejus. Tribus duo retulit, ut habeat voluntatem, et voluntati jungat et studium. Et in lege ejus meditabitur die ac nocte. Meditatio legis est, non solum in legendis Scripturis, sed etiam in his quae scripta sunt faciendo. Justus igitur, sive manducet, sive bibat, sive dormiat, in nomine Domini omnia faciens, meditatur legem ejus die ac nocte.
 
 
-[0823D] {#pl.26.0823d}
+[823D] {#pl.26.823d}
 Et erit tamquam lignum quod plantatum est, etc. Pro plantatum, transplantatum Aquila transtulit. Lignum autem cui vir beatus comparatur, sapientiam puto, de qua et Salomon loquitur, Lignum vitae est his qui sequuntur eam (Proverb. III) . Sapientia autem per Apostolum Christus Dei Filius declaratur. Christum, ait, Dei virtutem, et Dei sapientiam (I Cor. 1) , hoc est, Christo Filio Dei conformis utique factus corpori gloriae ejus. Quod fructum suum dabit in tempore suo. Dabit enim fructum non quocumque tempore, sed praescripto: illo scilicet cum devictis potestatibus principatibusque tradiderit regnum Deo Patri, conformatus claritati corporis sui. Quod autem se arborem Dominus dici voluit, ait: Aut facite arborem bonam et fructum ejus bonum (Matth. XII) . Quod lignum ita dixit: Si in viridi ligno hoc faciunt, in arido quid fiet (Luc. XXIII) .
 
 
-[0824B] {#pl.26.0824b}
+[824B] {#pl.26.824b}
 Et folium ejus non decidet. Verba doctrinae quae ad salutem gentibus proficiunt, juxta illud Apocalypsis: Et folia ligni hujus ad sanitatem gentium. Et omnia quaecumque fecerit, prosperabuntur (Apoc. XXII) . Judaei hunc psalmum dictum esse existimant de Josia: quod solus inter profanos reges non abierit in consilio impiorum, sed secutus sit legem Dei. Verum hoc quod modo lectum est, et omnia quaecumque faciet prosperabuntur, non solum de Josia, sed de nullo sanctorum accipi potest, nisi forte in futuro saeculo. Melius igitur de eo intelligimus homine, qui a Salvatore nostro assumptus est atque salvatus: non quo alium assumpsisse, alium assumptum esse testemur; sed quo unus atque idem Filius Dei et filius hominis, qui ante saecula Verbum semper fuit, ipse postea et carnem est dignatus assumere.
 
 
-[0824D] {#pl.26.0824d}
+[824D] {#pl.26.824d}
 Non sic impii, non sic. Id quod secundo dicitur, non sic, in Hebraeis voluminibus non habetur: sed ne in ipsis quidem LXX interpretibus. Nam in exemplis Origenis in Caesariensi bibliotheca legens, semel tantum scriptum reperi. Inter impium et peccatorem hoc interest, qui impius est, negat Deum: qui peccator est, confitetur et peccat. Sicut justus vir comparatur ligno: sic impius comparatur pulveri. Qui justus est, ligno paradisi comparatur: qui autem impius est, pulveri comparatur.
 
 
-[0825A] {#pl.26.0825a}
+[825A] {#pl.26.825a}
 Sed tamquam pulvis, quem projicit ventus a facie terrae. Pulvis licet de terra sit, tamen desinit esse terra. Tam infelix erit impius, ut nec terrenus quidem sit pulvis. Videtur quidem habere terrae substantiam, sed habet suam substantiam: nihil habet solidum, sed quod habet, ad poenam habet. Huc illucque dispergitur, numquam in uno loco est, quocumque ventus traxerit, illuc ejus impetus dirigitur. Sic et impius, qui semel Deum negaverit, quocumque illum aura diaboli traxerit, illuc errore perducitur.
 Ideo non resurgunt impii in judicio: Non quia non resurgant, sed quia in judicio non resurgant: 2 jam enim de his praejudicatum est. Neque peccatores in concilio justorum. Si non resurgunt peccatores in concilio justorum, diversa est peccatorum justorumque resurrectio.
 
 
-[0825B] {#pl.26.0825b}
+[825B] {#pl.26.825b}
 Quia cognoscit Dominus viam justorum. Nihil aliud cognoscit Dominus, nisi quod notitia ejus dignum est. Cognoscit quippe Dominus eos qui ejus sunt: et si qui nescit, nescietur (Tim. II) . Et ad peccatores dicitur: Discedite a me, operarii iniquitatis, non novi vos (Luc. XIII) . Viam autem justorum illum puto esse qui loquitur: Ego sum via (Joan. XIV) . De quo et propheta dicit: Videte quae sit via bona. Et iter impiorum peribit (Jerem. VI) . Quam clementer, non impii peribunt, sed impietas.
 
 ### PSALMUS II.
 
 
-[0825C] {#pl.26.0825c}
+[825C] {#pl.26.825c}
 PSALMUS II.
 Quare fremuerunt gentes, et populi meditati sunt inania. Audacis est hunc psalmum interpretari velle post Petrum: immo de eo sentire aliud quam in Actibus apostolorum dixerit Petrus.
 Astiterunt reges terrae, et principes convenerunt in unum adversus Dominum et adversus Christum ejus. Non solum Herodes rex, sed etiam illi reges adversus Dominum constiterunt, quorum regna ei in puncto temporis diabolus ostendit.
 Dirumpamus vincula eorum, et projiciamus, etc. Quatuor praecedentes versus vel angeli, vel prophetae sunt locuti, mirantes quare humana temeritas adversus Dei Filium consurrexerit. A quinto autem versiculo Dominus ipse respondit, cohortans populum gentilium, et omnes qui sibi ex Judaeis credituri sunt, ut legalia vincula dissolvant, et grave onus Legis abjiciant, quod non potuerunt portare patres eorum, sed sequantur eum cujus jugum suave est, et onus leve.
 
 
-[0825D] {#pl.26.0825d}
+[825D] {#pl.26.825d}
 Qui habitat in coelis irridebit eos. Per humanae sermocinationis exempla, affectus Dei discimus: non quo ille quempiam derideat, sed quod nos derisu digna faciamus. Et Dominus subsannabit eos. Subsannatio proprie rugata fronte, et contracto naso exprimitur. Absit itaque hoc nos de Deo corporaliter existimare, quod etiam in gravibus viris quidam reprehensione dignum arbitrantur.
 
 
-[0826A] {#pl.26.0826a}
+[826A] {#pl.26.826a}
 Tunc loquetur ad eos in ira sua. De ira Dei et Lactantius librum pulcherrimum scripsit, et ipse Origenes creberrime disputat, non tam iram esse, quam necessariam correptionem, ut patris in filium, medici in aegrotum, magistri in discipulum. Ira autem patientibus videri potest, non quod Deus emendet iratus. Et in furore suo conturbabit eos. Sicut in Epistola ad Romanos: Revelatur, inquit, ira Dei (Rom. I) , ut qui eam venturam intelligunt, studeant devitare: ita et in praesenti loco benigne, non ait, puniet: sed, turbabit, ut absque poenis qui turbatus est, corrigatur.
 
 
-[0826B] {#pl.26.0826b}
+[826B] {#pl.26.826b}
 Ego autem. Vox Christi. Constitutus sum rex, pro parte carnis dicitur. Ab eo, Deo patre. Super Sion, id est, super Ecclesiam. Sion, specula vitae interpretatur. Montem sanctum ejus, mons est Ecclesia, vel ipse Christus, ut illud: Et erit in novissimis diebus praeparatus mons domus Domini in vertice montium. Praedicans praeceptum Domini (Isa. II) . Hoc est doctrinam Evangelii.
 Dominus dixit ad me, filius meus es tu: ego hodie genui te. Jesus Christus est heri et hodie, et in aeternum. Recte autem ei qui natus est in tempore, dicitur:
 Postula a me, et dabo tibi gentes haereditatem tuam. Ac si dicat: Dum Judaei te noluerunt recipere: omnes gentes tibi venient in haereditatem.
 
 
-[0826C] {#pl.26.0826c}
+[826C] {#pl.26.826c}
 Reges eos in virga ferrea. In dura disciplina Romanorum. Vel per virgam ferream, disciplina intolerabilis: quia corda illorum tortuosa erant. Tamquam vas figuli confringes eos. Vas figuli antequam in testam fuerit obduratum, si dissipetur, reformabile est. Lege Jeremiam (Jerem. XIX) . Si autem semel testa fracta fuerit, nequaquam in integrum compingi potest. Verum quae apud homines impossibilia sunt, apud Deum sunt possibilia. Figulus, Christus: vas, homo, ut est illud: Sicut vas in manu figuli, sic vos in manu mea, dicit Dominus (Ibid. XVIII) . Aliter: Confringitur in poenitentiam hic, vel in die judicii in ignem.
 
 
-[0826D] {#pl.26.0826d}
+[826D] {#pl.26.826d}
 Nunc reges intelligite. Reges saeculi omnes vel reges sancti apostoli, intelligite ista supradicta. Erudimini. Hoc est, vosmetipsos, vel alios. Qui judicatis terram, sanctam Ecclesiam.
 Servite Domino in timore. Timore dixit, ut elationem eis tolleret: quia reges eos appellarat. Et exsultate ei. Ut eos iterum confortaret, ut illud: Gaudete et exsultate, cum tremore: ut cum tremore essent, id est, tremore corporis, et timore animae.
 
 
-[0827A] {#pl.26.0827a}
+[827A] {#pl.26.827a}
 Apprehendite disciplinam, ne quando irascatur Dominus. Pro eo quod in Graeco dicitur, δράξασθε παιδίας: in Hebraeo legitur NESCU BAR, quod interpretari potest, adorate filium. Apertissima itaque de Christo prophetia, et ordo praecepti, Adorate Filium; ne forte irascatur Dominus, hoc est, Pater. Et pereatis de via justa. Judaeis qui noluerunt adorare Filium, iratus est Dominus, et perierunt de via recta. Via justa, vel recta, Christus est. In via sumus, quando mandata Dei implemus. De via perimus, quando ab eis declinamus.
 In brevi ira ejus. Hoc est, in exitu uniuscujusque hominis. Vel brevi ira in die judicii, ut illud: Cum enim dixerint homines, pax et securitas, tunc veniet eis repentinus interitus (I Thess. V) . Beati omnes qui confidunt in eum. Non in hominibus, neque in semetipsis, sed in Deum. Iste psalmus, ut praefati sumus, in beatitudinem terminatur, unde superior incipit, et ideo apud Hebraeos pro uno habentur.
 
 ### PSALMUS III.
 
 
-[0827B] {#pl.26.0827b}
+[827B] {#pl.26.827b}
 PSALMUS III.
 Psalmus David, quando fugit a facie Absalom filii sui. Iste psalmus posterior est sequentibus plurimis, qui ad Saulis videntur historiam pertinere. Ante siquidem David a Saul est passus insidias, quam Absalom adversus eum arma corriperet. Sed quia propositum ei erat, ut non tantum de se referret quae passus est, quam ut per exemplum sui omnes homines institueret, ideo primis secunda praeposuit, ut tentationum ordinem doceat. Siquidem ante propter peccata corripimur, et postea propter virtutem probamur. In David vero tentationum ordo mutatus est. Sub Saul persecutione, innocens fuit: sub Absalom, manifestissime criminis reus tenetur, Uria interfecto. Lege quinquagesimi psalmi titulum, et intelliges eum juxta ordinem priorem esse quem tertium.
 
 
-[0827C] {#pl.26.0827c}
+[827C] {#pl.26.827c}
 Domine, quid multiplicati sunt, qui tribulant me, multi exsurgunt adversum me. Potest hic psalmus et ad David, et ad Christum, et per eum, ad omnes sanctos pertinere.
 Exaudivit me de monte sancto suo. Montem sanctum puto unigenitum esse Filium Dei, ad quem in novissimis diebus populi confluituri sunt. Isaia et Michaea hoc ipsum vaticinantibus. Sed et de Ecclesia intelligitur, quia non potest civitas abscondi super montem posita.
 Ego dormivi, et soporatus sum, et exsurrexi, quia Dominus suscepit me. Quasi somnus, inquit, et locus ejus persecutio.
 
 
-[0827D] {#pl.26.0827d}
+[827D] {#pl.26.827d}
 Non timebo millia populi circumdantis me. Et David potest hoc de Absalom, et exercitu ejus dicere: et Dominus de Judaeis frementibus adversum se, et clamantibus: Tolle, tolle, crucifige eum (Joan. XXIX) .
 Quoniam tu percussisti omnes adversantes mihi sine causa. Percutit Dominus, et vineas alienigenarum in grandine, et Salvator, qui pro nobis factus est omnia, percussus a Patre scribitur: Percutiam pastorem, et oves dispergentur (Zach. XIII) . Pro sine causa autem, maxilla legitur in Haebraeo, id est, LECHI. Et quia maxillam praemiserat, consequenter infertur. Dentes peccatorum contrivisti. Respondeant ergo amici solius historiae, quomodo Deus maxillam percutiat, et confringat dentes peccatorum, pugilum contra se more certantium. Dentes peccatorum contrivisti. Principes Judaeorum: dentes, vel haeretici doctores, vel verba ipsorum.
 
 
-[0828A] {#pl.26.0828a}
+[828A] {#pl.26.828a}
 Domini est salus. Hoc est, non ab homine, sed a Deo. Ipse solus potest, et per ipsum a morte in vitam transire. Et super populum tuum. Hoc est, populum Christianum. Benedictio tua. Populo credentium benedictionem infundit: transmittens eis Spiritum sanctum, vel in futuro quando dicturus erit: Venite, benedicti Patris mei, percipite regnum quod vobis paratum est ab origine mundi (Matth. XXV) .
 
 ### PSALMUS IV.
@@ -136,18 +135,18 @@ PSALMUS IV.
 In finem in carminibus, psalmus David. In finem, id est, in Christo. Finis enim Legis Christus ad justitiam omni credenti. In carminibus, hoc est, in laudibus. Psalmus David, hoc est, laus Christi.
 
 
-[0828B] {#pl.26.0828b}
+[828B] {#pl.26.828b}
 Cum invocarem exaudivit me Deus justitiae meae. Incongruum est hoc de David accipere, ut qui in superiori psalmo propter occisionem Uriae pene est interfectus a filio, nunc audeat dicere: Exaudivit me Deus justitiae meae. Totus itaque psalmus ad Christum, et per Christum ad justos referendus est. Horum simile quid etiam Jacob locutus est, dicens: Exaudiet me cras justitia mea (Genes. XXX) .
 In tribulatione mea dilatasti mihi. Miserere mei, et exaudi orationem meam. Licet mihi auxilium tuleris, et in tribulatione mea dilatasti mihi: tamen ego misericordia tua semper indigeo.
 
 
-[0828C] {#pl.26.0828c}
+[828C] {#pl.26.828c}
 Ut quid diligitis vanitatem, et quaeritis mendacium. Diapsalma. Verbum SELA, LXX interpretes, Symmachus et Theodotio, diapsalma transtulerunt. Aquila vero, semper; et puto aut musici cujusdam soni esse signaculum, aut certe perpetuitatem eorum quae praedicta sunt, indicari, ut ubicumque SELA, hoc est, diapsalma, sive, semper apponitur, ibi sciamus non tantum ad praesens tempus, verum ad aeternum, vel quae sequuntur, vel quae praecesserint, pertinere.
 Quae dicitis in cordibus vestris, et in cubilibus vestris compungimini. Quod in die cogitando peccatis, nocte expiate per lacrymas.
 Sacrificate sacrificium justitiae, et sperate in Domino. Sacrificium Deo immolate justitiam, et consequenter sperabitis in Domino.
 
 
-[0828D] {#pl.26.0828d}
+[828D] {#pl.26.828d}
 Signatum est super nos lumen vultus tui, Domine. In cujus facie lumen Domini signatum est, iste revelata facie gloriam Domini contemplatur. Tale signum et in gementium frontibus in libro Ezechielis prophetae notari Dominus praecepit (Ezech. IX) .
 A fructu frumenti, et vini eorum repleti sunt. Id quod in pluribus codicibus invenitur, et olei eorum, cum vetustum Origenis exemplum Psalterii revolverem, quod ipsius manu fuerat emendatum, nec in Hebraeo, nec in caeteris editionibus, nec apud ipsos Septuaginta interpretes reperi.
 
@@ -156,134 +155,134 @@ PSALMUS V.
 In finem pro ea quae haereditatem consequitur, psalmus David. De Ecclesia quae in fine et consummatione mundi haereditatem consecutura est universis nationibus Christo credentibus, psalmus iste contexitur. Denique et ex persona ejus oratio ad Dominum dirigitur.
 
 
-[0829A] {#pl.26.0829a}
+[829A] {#pl.26.829a}
 Verba mea auribus percipe, Domine. Nullus habet hanc fiduciam nisi Ecclesia. Qui peccator est, non est ausus dicere: Verba mea auribus percipe, Domine; qui irascitur et maledicit, non est ausus dicere: Verba mea auribus percipe, Domine; sed optat ut Deus claudat aures suas. Intellige clamorem meum, etc. Clamor in Scripturis non vocis, sed cordis est. Denique ad Moysen dicitur: Quid clamas ad me (Exod. XIV) ? cum Moyses ante non clamasset. Intellige clamorem meum. Et Apostolus: Clamantes in cordibus nostris, abba pater (Galat. IV) . Utique qui clamat, non in corde clamat, sed in lingua clamat. Et quomodo dicit Apostolus, clamantes in cordibus nostris? Quando igitur gemitus noster, et conscientia deprecatur, istum clamorem intelligit Deus. Unde dicit et Jeremias: Non sileat pupilla oculi mei (Thren. II) . Videte quid dicat: Non taceat pupilla oculi mei: et aliquando pupilla oculi clamat ad Deum. Utique si clamat, lingua clamat, non pupilla oculi. Sed quomodo clamamus in cordibus nostris, quando cum gemitu Dominum deprecamur: sic quando lacrymas ad Deum fundimus, eo tempore pupilla oculi nostri clamat ad Dominum. Rex meus, et Deus meus. Ille vere ausus est dicere, Rex meus et Deus meus, cui non regnat peccatum in mortali corpore. Rex meus et Deus meus, quia regnas in me, et non regnat peccatum: propterea Deus meus es. Tu es Deus meus: quia non est venter Deus meus: quia non est aurum Deus meus: quia non est libido Deus meus. Quoniam tu virtus es, et ego cupio habere virtutes, propterea tu es Deus meus, hoc est, virtus mea.
 
 
-[0829C] {#pl.26.0829c}
+[829C] {#pl.26.829c}
 Mane exaudies vocem meam. Quidam simplicius interpretantur, hoc est, exsurgo diluculo ad orandum, et deprecor te. Et quae est ista interpretatio, qua dicitur, mane nos exaudit, vespere non exaudit, media nocte non exaudit. Sed videte quid dicat: Quamdiu in tenebris erroris sum, non me exaudit. Quando vero sol justitiae venerit in corde meo, tunc me exaudit: mane exaudies vocem meam. Non dixit, tertia hora, non dixit sexta hora, non dixit plena luce; sed videte quid dicat: Mane, statim ut tenebrae fugere coeperint, exaudis: statim in principio boni operis me exaudis, non quaeris finem. Est enim meum velle, tuum perficere. Mane astabo tibi. Videte ordinem, mane, non vespere, non in tenebris, sed mane. Mane astabo tibi: stabo constanter, et imitabor Moysen. Mane astabo tibi: tibi astabo, non aliis. Cum autem mane fuerit, et stetero, et tibi stetero, tunc merebor te videre. Et videbo. Subauditur, te videbo, multi male legunt, et dicunt, καὶ ἐπόψειμε: sed sciamus errorem esse; sic dicitur, καὶ ἐπόψομαι hoc est, videbo, ut sic ordo quem diximus, incipiente luce virtutum in anima mea, quando stare tibi coepero, non sedere, non jacere, sed stare: et statues supra petram pedes meos, tunc per istos gradus merebor te videre. Quoniam tu es Deus non volens iniquitatem. Propterea non me exaudies plena luce, sed mane, quoniam non vis, Deus, iniquitatem. Cum enim recedere coepero ab iniquitate, statim merebor exauditionem tuam.
 
 
-[0830A] {#pl.26.0830a}
+[830A] {#pl.26.830a}
 Neque habitabit juxta te malignus. Quando aliquis recedit a nobis qui malus est, gratulemur, hoc in nobis fit quod factum est et in Domino. Videte enim quid dicat Spiritus sanctus: Neque habitabit juxta te malignus, quae enim communicatio luci et tenebris? qui consensus Christo et Belial? quando ergo recedunt aliqui ex nobis, dicamus et nos: Exierunt ex nobis, sed non fuerunt ex nobis. Si enim fuissent ex nobis, mansissent utique nobiscum (I Joan. XII) . Dicitur ad Deum: Non habitabit juxta te malignus. Si enim Deus ignis est, et ignis consumens, quicumque stipula est, quicumque lignum est, fugit ab igne, ne consumatur ab igne. Neque permanebunt injusti ante oculos tuos. Quando dicitur, neque permanebunt, ostenditur quod aliquando manserint. Manserunt autem aliquando injusti ante oculos Dei: manserunt Deo exspectante poenitentiam ipsorum; sed quoniam permanserunt injusti, propterea non permanserunt ante oculos Dei.
 
 
-[0830B] {#pl.26.0830b}
+[830B] {#pl.26.830b}
 Odisti omnes qui operantur iniquitatem. Infelix est, quem odit Deus. Quis est ille quem odit Deus? qui operatur iniquitatem. Si enim omnes peccamus, et quicumque peccat, odio habetur a Deo, ergo odio habemur a Domino. Si autem odio habemur a Domino, quomodo gratia salvati sumus? Odisti omnes qui operantur iniquitatem. Non dixit qui operati sunt iniquitatem, sed qui operantur iniquitatem. Qui perseverant in peccato, illi odio habentur a Domino: qui autem dimiserunt, illi amantur a Domino: Perdes omnes qui loquuntur mendacium. Rem novam video. Qui malum operatur, odio habetur: qui mentitur, perit. Videamus quid sit plus, odio haberi a Domino, an perire. Infelix quidem est qui odio habetur a Domino, sed adhuc vivit. Qui autem loquitur mendacium et perit, jam esse desistit. Ergo infelicior est, qui mendacium loquitur, quam ille qui operatur iniquitatem, qui enim operatur iniquitatem, odio habetur: qui autem loquitur mendacium, perit. Os enim, quod mentitur, occidit animam (Sap. I) . Et quomodo scriptum est: ut sit Deus verax, omnis autem homo mendax (Rom. III) . Si autem quicumque loquitur mendacium, jam perit, et occidit animam suam: omnes autem mentimur, ergo omnes peribimus? Hoc autem quod dicit: Perdes omnes qui loquuntur mendacium, et ex consequentibus psalmi, et ex ipso ordine intelligere possumus, quia de haereticis dicit: Qui enim operatur iniquitatem, suam tantum animam occidit: qui autem haereticus est, et loquitur mendacium, tot occidit homines, quot induxerit.
 
 
-[0830D] {#pl.26.0830d}
+[830D] {#pl.26.830d}
 Virum sanguinum et dolosum abominabitur Dominus. Vir sanguinum, omnis haereticus est, quotidie animarum sanguinem fundit. Recte dixit dolosum: et homicida est, et dolosus.
 Ego autem in multitudine misericordiae tuae, introibo in domum tuam. Illi in iniquitate sua egrediuntur de domo tua, ego in tua misericordia ingrediar in domum tuam, Introibo in domum tuam, quae est Ecclesia.
 
 
-[0831A] {#pl.26.0831a}
+[831A] {#pl.26.831a}
 Adorabo ad templum, etc. Ipsa est domus quae et templum.
 Domine, deduc me in tua justitia. Ego autem cupio intrare in domum tuam et volo intrare per viam tuam rectam; sed quoniam continuata semitis scandala ponunt inimici mei, et mihi in domum tuam ire cupienti, laqueos ponunt in itinere; propterea, quaeso te, ut dirigas pedes meos usque ad finem. Meum est pedes ponere in via tua: tuum est corrigere gressus meos: Propter inimicos meos dirige in conspectu tuo viam meam. Hoc est, viam tuam rectam fac propter inimicos meos, qui insidiantur mihi. Quae est autem ista via? Lectio Scripturarum, hoc est, ne in Scripturis tuis, per quas ingredi cupio in Ecclesiam tuam, corruam. Omnis enim qui male intelligit Scripturas, in via Dei corruit.
 
 
-[0831B] {#pl.26.0831b}
+[831B] {#pl.26.831b}
 Quoniam non est in ore eorum veritas. Describuntur haeretici, describitur vir sanguinarius et dolosus, quem abominabitur Dominus. Non est in ore eorum veritas. Non habent Christum veritatem in ore suo, quia nec in corde habent. Cor eorum vanum est. Melius habetur in Hebraeo ἐπίβουλον. Vere enim insidiatur cor haereticorum omnibus quos decipit.
 Sepulcrum patens est guttur eorum. Infelices sunt haeretici, qui sepulcra sunt dealbata, plena ossibus mortuorum. Sepulcrum patens est guttur eorum. Arius, Eunomius, et caeteri haeretici linguas sagittas habent: fauces suas sepulcrum habent. Sepulcrum patens est guttur eorum. Et recte dixit, patens quandocumque enim vult aliquis deceptus intrare, paratus est haereticus, et suscipit. Numquam haeretici claudunt os suum, sed semper aperiunt os suum. Linguis suis dolose agebant. Aliud in corde tenebant, aliud in sermone pollicebantur. Pietatem loquebantur, et impietatem celabant. Christum loquuntur, et occultant Antichristum. Sciunt enim quod nemo possit induci, si proferant Antichristum. Lucem proferunt, ut celent tenebras, ut per lucem ducant ad tenebras. Judica illos, Deus. Sciunt te judicem, sciunt te respicere res humanas. Qui judicaturus in fine es, etiam in praesenti judica. Qui generaliter judicaturus es, nunc ex parte judica. Qui patrem sentire nolunt, sentiant judicem. Judica illos, Deus. Quare? qua de causa? Sequitur:
 
 
-[0831D] {#pl.26.0831d}
+[831D] {#pl.26.831d}
 Decidant a cogitationibus suis. Si enim in praesenti reddideris illis quod merentur, incipiunt recedere a malis cogitationibus suis: quamdiu te judicem non sentiunt, non timent. Decidant a cogitationibus suis. Egregie dixit, a cogitationibus suis. Quotidie enim haeretici immutant dogmata sua. Denique si vir ecclesiasticus de Scripturis eruditus contenderit contra eos, et Scripturis sanctis coarguerit eos, statim requirunt, quomodo aliud novum dogma reperiant. Non quaerunt quomodo salventur, sed quomodo superent. Propterea nunc dixit. Decidant a cogitationibus suis, et te habeant unam cogitationem.
 
 
-[0832A] {#pl.26.0832a}
+[832A] {#pl.26.832a}
 Secundum multitudinem impietatum eorum expelle eos. Non dixit, unde eos expellat: de coelo eos expellat, de terra eos expellat: unde eos expellat Scriptura non dicit: sed ὑπερβατὸν est, et ὕστερον πρότερον. Debemus ergo legere: Secundum multitudinem impietatum eorum expelle eos. Quod dicit, hoc est: Ab impietatibus suis multis propter tuam misericordiam expelle eos, hoc est, non sint in multis impietatibus suis. Potest et aliter interpretari: Quoniam plurimum impii fuerunt et noluerunt decidere a cogitationibus suis, et impietates impietatibus augent, et quotidie congregant, et plures habent impietates, propterea expelle eos. Unde? Ab ea quae haereditatem consequitur. Tu expelle eos inde, ut quoniam fidem non habent Ecclesiae, ne versentur in ea. Quoniam irritaverunt te, Domine. Tu, Domine, per naturam dulcis es, sed quicumque peccatores sunt et haeretici, naturam tuae dulcedinis vitio suo vertunt in amaritudinem.
 
 
-[0832B] {#pl.26.0832b}
+[832B] {#pl.26.832b}
 Et laetentur omnes qui sperant in te. Illi pereant, et ecclesiastici laetentur. In aeternum exsultabunt. Hic, in aeternum, non de praesenti saeculo debemus dicere, sed de futuro. Denique non dixit, in saeculo exsultant, sed exsultabunt, de futuro dicitur. Hic enim tristitia est, ibi vero laetitia. Haeretici de praesenti rident, sed in futuro lugebunt. Nos vero in praesenti lugemus, ut in futuro rideamus. In aeternum exsultabunt. Quae erit exsultatio sanctorum virorum? Et inhabitabis in eis. Felices erunt qui Christum hospitem habere merebuntur: felices qui tabernaculum Christi erunt.
 
 
-[0832C] {#pl.26.0832c}
+[832C] {#pl.26.832c}
 Et gloriabuntur in te omnes qui diligunt nomen tuum. Quicumque diligit Deum, gloriabitur in Domino. Qui diligunt. Non dixit, qui timent, sed, qui diligunt. Ubicumque enim timor est, ibi non est dilectio. Perfecta quippe dilectio foras mittit timorem. Quicumque enim diligunt nomen Domini, illi gloriabuntur. Gloriabuntur. Futura est beatitudo nostra: totum quod promittitur de futuro est. Alii regnent; alii possideant; alii glorientur. Nos hic sumus miseri, ut postea felices simus. Sequamur Christum Dominum nostrum. Qui dicit se in Christo credere, debet quomodo ille ambulavit, et ipse sic ambulare. Christus Dei Filius non venit ut ministraretur, sed ut ministraret. Non venit ut imperaret, sed ut serviret. Non venit ut lavarentur illi pedes, sed ut lavaret pedes discipulorum. Non venit ut caederet, sed ut caederetur. Non dedit alapam, sed accepit. Non crucifixit, sed crucifixus est. Non alios occidit, sed ipse passus est. Pauper fuit, ut nos divites faceret. Ille accepit pro nobis plagam, ut nos verberati non doleremus. Quotiescumque caedimur, praebeamus maxillam, dorsum opponamus, imitemur Christum. Qui caeditur, Christum imitatur: qui caedit, Antichristum. Hoc totum quare dico? Ut in praesenti saeculo quod sustinemus, pro Christo glorificemus nomen Domini. Dum loquimur, dum ambulamus, repente subtrahimur. Ego ipse qui vobis hodie loquor, die crastina qui de me futurum sit, nescio. Si venerit levis febricula, ubi est ista vox? Ubi est superbia? Repente vertitur in cinerem. Quid gloriatur terra et cinis? Secundum corporis naturam, terra et cinis sumus. Terra es, et in terram ibis; et terra gloriatur contra factorem suum. Sequitur.
 
 
-[0833A] {#pl.26.0833a}
+[833A] {#pl.26.833a}
 Quoniam tu benedices justo. In futurum ergo differtur beatitudo.
 Domine, ut scuto bonae voluntatis, etc. Apud saeculum aliud est scutum, aliud corona: apud Deum vero ipse est scutum, ipse est et corona, quasi scutum protegit, quasi Deus coronat, ipse est scutum nostrum, ipse est et corona nostra: et ob hoc dicit: Domine, ut scuto bonae voluntatis tuae coronasti nos. Protexisti nos scuto tuo, et protectio tua corona nostra fuit, hoc est, corona nostra scutum tuum fuit, id est, nostra victoria. Corona enim victoria interpretatur. Gratias agamus Deo, et deprecemur illum, ut in bona voluntate sua ipse sit scutum et corona nostra, ut numquam recedamus ab eo, ut sequamur illum, et dicamus cum Jeremia: Et post te subsequens non laboravi, Domine, ut scuto bonae voluntatis tuae coronasti nos (Thren. I) . Scuto protegimur, et cum perfecti fuerimus, coronamur.
 
 ### PSALMUS VI.
 
 
-[0833B] {#pl.26.0833b}
+[833B] {#pl.26.833b}
 PSALMUS VI.
 In finem pro carminibus pro octava psalmus David. Iste et undecimus psalmus, pro octava inscriptionem habent, resurrectionis, et poenitentiae, ac per hoc salutis nostrae mysterium continentes. In quo humanum genus postulat, ut corrigamur quidem et judicemur a Deo, sed non in ira et in furore ejus. Longum est de sacramento hujus numeri plura exempla revocare. Octo animae ingressae sunt in Arcam Noe, quae in diluvio salvatae sunt. Octavus filius Jesse David fuit, qui et desperatur a patre, et a Deo solus eligitur. Octavo die circumciduntur primogenita, et immunda esse desistunt. Zacharias quoque pater Joannis octava die circumcisionis filii sui loquitur. Et post dies octo sive sex (utrumque enim in diversis evangelistis legitur) Dominus transformatur in monte, ut sic octonarius in sexto numero contineatur, quomodo nunc in sexto psalmo, inscriptio ponitur ogdoadis.
 
 
-[0833C] {#pl.26.0833c}
+[833C] {#pl.26.833c}
 Domine, ne in furore tuo arguas me, etc. Poenitentiae psalmus est, et non emendari refutat et corripi, sed in furore et in ira, quia infirmus sit, et turbata sint ossa ejus. Et aliquando prius furor est, et postea ira; sed maxime unum est. Tamen furor in praesenti, ira in futuro.
 Miserere mei, Domine. Vox Ecclesiae. Miserere mei, quia miser sum. Et ipse misericordiam Dei invenit, qui se miserum confitetur. Quoniam infirmus sum, sana me, Domine. Ac si dicat: infirmus sum pro peccato: sana me, quia medicus es. Ego sum aegrotus, tu es medicus. Ego habeo infirmitatem, tu habes sanitatem. Ego sum infirmus per peccatum, tu sana per misericordiam.
 
 
-[0833D] {#pl.26.0833d}
+[833D] {#pl.26.833d}
 Quoniam conturbata sunt omnia ossa mea. Ac si dicat: omnes virtutes, quae ossa appellavit, in primo homine transgressae sunt, sive perditae. Anima mea exinde turbata est. Per poenitentiam ut emendemur.
 Et tu, Domine, usquequo. Subauditur, usquequo animam meam quae est conturbata vehementer, non eripis, non corrigis, non emendas?
 
 
-[0834A] {#pl.26.0834a}
+[834A] {#pl.26.834a}
 Convertere, Domine, et eripe animam meam. Nisi animam nostram ante converterit, non eam potest eruere de periculo. Vel illud: Domine, qui avertisti vultum tuum a nobis, convertere et nos videre dignare, et erue animam nostram.
 Quoniam non est in morte qui memor sit tui. Non enim mortui laudabunt te, Domine, sed nos qui viventes sumus, quia non est Deus mortuorum, sed vivorum. In inferno autem quis confitebitur tibi? Non pro impossibili, sed pro raro posuit. In omnibus enim Dei judiciis delectatur sanctus, et laudat judicia ejus.
 Laboravi in gemitu meo. Miserere mei, quia haec et haec quae sequuntur, feci. Lavabo per singulas noctes lectum meum. Qui quotidie lacrymis stratum rigat, non potest in cogitatione ejus libidinum pompa surrepere. In lacrymis meis stratum meum rigabo. Quanta multitudo lacrymarum, ut stratum ejus lacrymis rigatum sit.
 
 
-[0834B] {#pl.26.0834b}
+[834B] {#pl.26.834b}
 Turbatus est a furore oculus meus. Ubi sunt amici litterae? Certe oculus iste corporeus ibi ab ira non conturbatur, nisi forte in tantam rabiem extollimur, ut vultus quoque nostri et ora mutentur. Ille itaque turbatur oculus: qui si scandalizatus fuerit, eruetur. Non autem ait: Ab ira mea turbatur oculus meus: sed, ab ira tua. O Deus, per quem supplicia mihi timeo praeparata: turbata est mens mea, et totum cordis mei principale contremuit. Inveteravi in omnibus inimicis meis. Non nova adversum me inimici bella gerunt, meus hostis antiquus est. Aliter: Pubertatem ejus hominis qui renovatur de die in diem, non possum consequi: quia veterem hominem cum vitiis et concupiscentiis ejus inimicis meis adversum me porto pugnantibus.
 
 
-[0834C] {#pl.26.0834c}
+[834C] {#pl.26.834c}
 Discedite a me omnes qui operamini iniquitatem. Postquam ipse misericordiam consecutus est, caeteros docet, vel cohortatur, ut a se abeant. Non enim vult iniquorum habere consortium. Simul autem et illud notandum est, quod jam superius diximus: quod non eos qui operati sunt iniquitatem; sed qui operantur, a se jubeat recedere.
 Convertantur et erubescant valde velociter. Non contra inimicos, sed pro inimicis orat: ut convertantur et erubescant a peccatis suis: et erubescant non leviter, sed vehementer: nec recrastinato tempore, sed cito.
 
 ### PSALMUS VII.
 
 
-[0834D] {#pl.26.0834d}
+[834D] {#pl.26.834d}
 PSALMUS VII.
 Psalmus David, quem cantavit Domino pro verbis Chusi filii Jemini. Plerique, et maxime hi qui Hebraei sermonis scientiam non habent, hunc psalmum arbitrantur eo tempore esse cantatum, quo Chusi filius Arachi, amicus David, destruxit consilium Achitophel: et ad eum nuntios misit, ne in eremo ultra sederet, sed procul fugeret, ne opprimeretur a filio. Verum sciendum est vehementer errare. Primum, quod nomen Chusi per samech litteram scriptum est: hic vero per sin. Deinde quod numquam David qui Joab et caeteris ducibus exercitus sui praeceperat, dicens: Parcite puero Abessalon (II Reg. XVIII) , de morte filii loqueretur: Concepit dolorem, et peperit iniquitatem: Lacum aperuit et effodit eum, et incidit in foveam quam fecit: maxime qui, morte ejus audita, operuit caput suum, et ejulans clamaret: Filius meus Abessalon, filius meus Abessalon. Ad extremum quod illic Chusi, amicus David, filius Arachi scriptum est: hic vero filius Jemini. Sciendum itaque Chusi interpretari, Aethiopem: et totum psalmum contra Saul esse conscriptum, qui persequebatur eum: et in foveam quam foderat, ipse indicit. Quem Aethiopem vocat, propter sanguinarios, et tetros, et crudeles mores. Jemini vero, familia, quod ad tribum pertineat Benjamin, de qua Saul ortus est, Regnorum libri testimonio sunt, in quibus Scriptura commemorat: Et erat vir de filiis Benjamin, et nomen ejus Cis, filius Abihel, filii Sareth, filii Bechor, filii Aphi, filii viri Jemini, vir potens, et huic filius, et nomen ejus Saul (I Reg. IX) . Semei quoque ille qui lapides et pulverem in David jaciebat, de familia Saul, hoc est, Jemineus fuit: sicut in eisdem libris scribitur; Egrediebatur vir de propinquitate domus Saul, et nomen ei Semei, filius Gera (II Reg. XVII) ; de quo postea David loquens inducitur: Ecce filius meus qui egressus est de ventre meo, quaerit animam meam: et quanto magis nunc filius Jemini? Aquila hunc locum ita interpretatus est. Pro ignoratione David, qui cecinit Domino pro verbis Aethiopis: Symmachus in hunc modum: Pro ignoratione David, quod cecinit Domino pro verbis Chusi filii Jemini. Haec omnia latius exsecutus sum, quia eruditissimi viri putaverunt hunc psalmum non contra Saul, sed contra Abessalon esse compositum, quod pro parte non esse monstravi.
 
 
-[0835B] {#pl.26.0835b}
+[835B] {#pl.26.835b}
 Domine Deus meus, in te speravi, etc. Non speravi in gladio meo: non speravi in virtute mea; sed speravi in auxilio tuo.
 Ne quando rapiat ut leo animam meam, etc. Hoc convenit Sauli, Abessalon non convenit. Quomodo enim poterat Abessalon leonem vocare, de quo dicit: Parcite puero meo Abessalon? Si ibi illum puerum vocat, et quasi infantulum et ignorantem: quomodo hic leonem vocat? Hoc interim secundum historiam, et multa sunt quae dicantur, et totus psalmus in persona Saul interpretari potest. Caeterum quia nobis curae est, non solum secundum historiam, sed et secundum spiritualem intelligentiam interpretari: Chusi istum Aethiopem non alium, nisi diabolum interpretamur. Quaeritur, iste Chusi quomodo filius sit Jemini: quomodo diabolus Aethiops filius est dextrae? Quod Aethiops, vitio suo est: quod filius dextrae est, creatus a Deo: recte de isto dicitur: Ne quando rapiat ut leo animam meam. Adversarius noster diabolus quasi leo rugiens, circuit quaerens quem rapiat.
 
 
-[0835D] {#pl.26.0835d}
+[835D] {#pl.26.835d}
 Domine Deus meus, si feci istud. Ecce vir princeps mundi istius: et in me non invenit quidquam. Si est iniquitas in manibus meis. Quia peccatum non fecit, nec dolus inventus est in ore ejus.
 Si reddidi retribuentibus mihi mala. Saul bis in manus ejus traditus est, quem noluit interficere, dicens: Non tangam Christum Domini (I Reg. XXIV) . Hoc est ergo non restituere ei pro malis mala: qui sibi pro bonis mala restituebat. Si, inquit, inimicis meis mala reddidi pro malis, non resurgam; et si pro malis mala quaesivi, illi pro bonis mala restituent. Decidam merito ab inimicis meis inanis. In Hebraeo pro inani RECAM scribitur. Unde intelligimus id quod in Evangelio continetur: Qui fratri suo dixerit, raca et fatue (Matth. V) , quam habeat interpretationem.
 
 
-[0836A] {#pl.26.0836a}
+[836A] {#pl.26.836a}
 Persequatur inimicus animam meam, etc. Novissima animae inimica destructa est mors. Et conculcet in terra vitam meam. Non potest conculcari, quia non fecit supra dicta. Et gloriam meam in pulverem deducat. Si, inquit, inimicis meis mala reddidi pro malis, non resurgam.
 Exsurge, Domine, in ira tua. Quoniam te non senserunt per beneficia, sentiant per iracundiam. Et exaltare in finibus inimicorum meorum. Pro inimicis rogat, ut in inimicorum finibus exaltetur. Cum inimici esse cessaverint, tunc tu, Domine, exaltaberis in eis.
 
 
-[0836B] {#pl.26.0836b}
+[836B] {#pl.26.836b}
 Et exsurge, Domine Deus meus, in praecepto quod mandasti, etc. Hoc nos dicimus: hoc credentes loquimur. Semper enim personae mutantur in Psalmis. Multum est nunc si velimus dicere in quot, quantae personae mutentur. Exsurge, Domine Deus meus, in praecepto quod mandasti: hoc nos dicimus, pro nobis passus es, crucifixus es; exsurge, et salva nos. Propterea exsurge, ut credat in te plurima multitudo. Cum ergo exsurrexeris, quid aliud deprecamur, nisi revertere ad patrem?
 Et propter hanc in altum regredere. Pro qua? pro synagoga populorum. Quod mortuus es, pro nobis mortuus es: quod resurrexisti, nobis resurrexisti, quod ascendisti ad Patrem, nobis ascendisti. Et propter hanc in altum regredere. Nemo ascendit in coelum, nisi qui de coelo descendit, filius hominis, qui est in coelis.
 
 
-[0836C] {#pl.26.0836c}
+[836C] {#pl.26.836c}
 Judica me, Domine, secundum justitiam meam, etc.
 Hoc David dicere non potest: hoc proprie Salvatori convenit, qui non peccavit.
 Consumetur nequitia peccatorum, et diriges justum. Non potest mea justitia dirigi, nisi illorum iniquitas impleta fuerit, videlicet Judaeorum.
 Nisi conversi fueritis, gladium suum vibrabit. Iste locum duplicem recipit intelligentiam. Multi enim putant de Deo dictum, ut dicatur ad peccatores. Et quid dicit? Nisi conversi fueritis, gladium suum vibrabit: hoc est, nisi egeritis poenitentiam, Dominus vos gladio suo percutiet. Sed videamus si consequentia aptari possint personae Domini. Arcum suum tetendit, etc. Hoc potest dici de Deo. Et in illum paravit vasa mortis. Hoc difficile est: Dominus enim non habet vasa mortis, sed vasa vitae. Sed et hoc potest intelligi super persona Salvatoris. Hoc vero quod sequitur:
 
 
-[0836D] {#pl.26.0836d}
+[836D] {#pl.26.836d}
 Ecce parturiit injustitiam, etc. Hoc est, ut haeretici in contemptum Dei concitarentur.
 Lacum aperuit, etc. Quo eos perderet. Et incidit in foveam quam fecit. In fovea enim mortis quam patefecerat, ipse prior periit: sicut de Ario scriptum est: hoc est, nisi conversi fueritis, nisi egeritis poenitentiam, semper diabolus paratum habet arcum, emittit sagittas, quibus nos percutiat. Quorum enim corda ardent libidine, vitiis, et passionibus: isti victi sunt a diabolo. Sagittas suas ardentibus effecit. Pulchre dixit, ardentibus: non dixit, arsuris: hoc est, qui arsuri sunt sagittis ipsius: sed quorumcumque corda ardere viderit, illos percutit. Dicit enim Apostolus ardentes habere diabolum sagittas (Ephes. VI) . Ecce parturiit injustitiam, concepit dolorem, et peperit iniquitatem. Diabolus sic concipit, sic parturit, sic nutrit, sic exaltat. Lacum aperuit, et effodit eum, et incidit in foveam quam fecit. Diabolus ipse est lacus, ipse est fovea. Lacum aperuit. Sed quoniam non potest aquam continere secundum Jeremiam: propterea lacus illius versus est in foveam. Omnia conciliabula haereticorum, foveae diaboli sunt. Sed quod superius praeterivimus: Scrutans corda et renes Deus, justum adjutorium meum a Deo: in Hebraeo ita scriptum est: Scrutans corda et renes Deus justus: ut postea consequatur: Adjutorium meum a Deo, qui salvos facit rectos corde. Numquid irascetur per singulos dies? Melius pro hoc in Hebraeo habetur: Comminatur in omni die, quod Aquila quoque transtulit. Et pulchre ait: Comminans et infrindens in omni die. Qui enim propter patientiam suam ita delicta non punit: quasi iratus et comminatus, diem ultionis exspectat, ut metu corrigat delinquentem. Exsequamur ordinem.
 
 
-[0837B] {#pl.26.0837b}
+[837B] {#pl.26.837b}
 Convertetur dolor ejus in caput ejus, etc. Quomodo si aliquis mittat in altum lapidem, et non sit cautus, et lapis venerit in caput ejus, suo vulnere vulneratur: sic et diabolus occiditur sua superbia, exaltatur, et corruit. Modo exaltare vult caput, et non potest: quoniam convertetur dolor ejus in caput ejus, et deprimet illum. Diabolus secundum regulam Scripturarum lectus est in Genesi; ipse est coluber, ipse serpens, qui loquebatur ad Evam: quoniam totus terrae haeret. Caetera animalia licet ambulent in terra (Gen. III) , tamen non omne corpus in terra jacens habent: licet habeant pedes in terra, tamen aliam partem corporis sursum habent. Caeterum diabolus, hoc est, serpens et coluber antiquus, secundum Isaiam totus in terra est (Isai. XIV) : et caput et reliquum corpus aequale habet. Revertetur dolor ejus in caput ejus et in verticem ipsius iniquitas ejus descendet. Vide quid dicat: et in caput ejus, et in verticem capitis. Cum autem iniquitas caput premit, et verticem premit, ubi est potentia diaboli? Iste finis diaboli. Revertetur dolor ejus in caput ejus, et in verticem ipsius iniquitas ejus descendet.
 
 
-[0837D] {#pl.26.0837d}
+[837D] {#pl.26.837d}
 Confitebor Domino secundum justitiam ejus. Qui non permisit timentes se disperdi. Et psallam nomini Domini altissimi. Qui nos a lamentis tristitiae, in gaudia sempiterna perduxit.
 
 ### PSALMUS VIII.
@@ -291,27 +290,27 @@ PSALMUS VIII.
 In finem pro torcularibus, psalmus David. Tres pro torcularibus psalmi diversorum hominum praescribuntur: David, Asaph, filiorum Chore, et qui ad mysterium Ecclesiae pertinent: propterea octavum et octogesimum numerum tenent. Quod autem octogesimus, tertius extremus est psalmus, qui pro torcularibus praenotatur, hoc ostendit in Trinitate sacramentum resurrectionis Ecclesiae contineri.
 
 
-[0838A] {#pl.26.0838a}
+[838A] {#pl.26.838a}
 Domine Dominus noster. Prius nomen Domini apud Hebraeos quatuor litterarum est, jod, he, vau, he: quod proprie Dei vocabulum sonat: et legi potestΙΑΗ Ο, et Hebraei ἄῤῥητον, id est, ineffabile opinantur. Secundum vero ADONAI, omnium commune est, quod saepe et in hominibus ponitur. Quam admirabile est nomen tuum in universa terra. Quod pro nobis homo factus es, quod mortuus, quod resurrexisti, in cunctis gentibus est vulgatum.
 Quoniam elevata est magnificentia tua super coelos. Quod post resurrectionem coelos cum triumpho gloriae conscendisti.
 Ex ore infantium et lactentium perfecisti laudem. Licet per seniorum Prophetarum doctrinam, multa sint quae Domini contineant laudem: tamen hunc versiculum in Evangelio completum ipse Dominus esse declarat, clamantibus pueris: Osanna filio David (Matth. XXI) . Propter inimicos tuos. Ad confusionem Judaeorum. Ut destruas inimicum et ultorem, Haereticum, qui cum nequitia sua impugnat Ecclesiam, defendere eam tamen assimulat.
 
 
-[0838B] {#pl.26.0838b}
+[838B] {#pl.26.838b}
 Quoniam videbo coelos opera digitorum tuorum. Coelos Scripturas intelligimus sanctas: quae per Dei digitum, hoc est, per Spiritum sanctum sunt prolatae. Quoniam videbo coelos opera digitorum tuorum. Qui se visurum esse promittit, necdum praesentem videt. Videbo, inquit. Tunc enim etiam rationem operis ejus cursumque cognoscam. Aliter videt gubernator navim: aliter medicus aegrotantem, aliter picturam pictor, quam imperitorum rudes oculi. Lunam et stellas quae tu fundasti: Ecclesiam, vel doctores ejus.
 
 
-[0838C] {#pl.26.0838c}
+[838C] {#pl.26.838c}
 Quid est homo quod memor es ejus? Quale meritum stat hominis, ut memor ejus factus, pro ejus redemptione suscipias carnem. Aut Filius hominis, quoniam visitas eum. Filius Dei, factus est Filius hominis: id est, Filius virginis Mariae: qui visitatavit corpus humilitatis nostrae, quod assumere est dignatus.
 Minorasti eum paulo minus ab angelis. In Hebraeo pro eo quod est, ab angelis, qui dicuntur MALACHIM, Deum habet, hoc est ELOHIM. Hunc locum Apostolus in Epistola ad Hebraeos super Christo interpretatur. (Heb. II) . Gloria et honore coronasti eum. Gloria cum in ejus descensu inferi claruerunt; honore cum vicit mortem; corona, cum circumdatus sanctorum choro, triumphans rediit ex inferno. Et constituisti eum super opera, etc. Ut sint ei subjecta praeter eum qui illa sibi subjecit.
 
 
-[0838D] {#pl.26.0838d}
+[838D] {#pl.26.838d}
 Omnia subjecisti pedibus ejus. Cum ascenderet ad coelos. Oves et boves universas. Animas sanctas, fructum innocentiae operantes. Insuper et pecora campi. Inferioris meriti homines.
 Volucres coeli. Qui per superbiam, iniquitatem in excelso loquuntur. Et pisces maris, qui perambulant semitas maris. Qui per nimiam curiositatem non contemplantes coelestia: inter hujus saeculi fluctus putant esse vitam aeternam.
 
 
-[0839A] {#pl.26.0839a}
+[839A] {#pl.26.839a}
 Domine Dominus noster, quam admirabile est, etc. De beatitudine incipit, vel de laude et in laudem terminatur. Hoc admiratur Ecclesia, quomodo sancti voluntarii pro nomine Christi patiuntur, vel quomodo sumus omnes a Creatore mundi redempti.
 
 ### PSALMUS IX.
@@ -319,281 +318,281 @@ PSALMUS IX.
 In finem pro absconditis filii, psalmus David. Licet Aquila pro absconditis filii, adolescentiam filii posuerit: tamen sciendum in Hebraeo haberi, pro morte filii. Denique et Symmachus in hunc modum transtulit, pro victoria de morte filii. Totus igitur psalmus per tropologiam ad Christi pertinet sacramentum. Unde et Septuaginta interpretes, Christi passionem et resurrectionem, quae ignota prius mundo fuit, per verbum absconsionis celare voluerunt, ne a gentibus illo tempore facile nosceretur. Hic de isto filio quod superius dixit, non de illo filio secundum historiam David, id est Abessalon dicit: cujus opera non occulta, sed manifesta et mala fuerunt contra patrem: sed hoc de Unigenito Dei patris intelligitur. Scimus duos adventus, primum et secundum. In primo adventu, et manifestus et occultus venit. Manifestus carne, et occultus divinitate. Et in secundo adventu, et occultus et manifestus veniet. Occultus, quia nescimus diem neque horam. Manifestus, quia videbit eum omnis oculus. Et alio modo occultus, quia nescimus occultum judicium Dei: hoc est, quia repudiati sunt Judaei, electae sunt gentes. Aliter: Videmus sanctos tribulari, et nescimus an pro probatione, an pro emendatione, ut ad melius crescat eorum gloria. Videmus alios tribulari, quorum poena hic incipit, et in futuro cum ipsis permanet. Videmus alios nec tribulari, nec injuriam pati: sed sanos corpore, laetitia temporali omnibus abundare. Isti tales periculosi sunt: quia credimus quod ipsos Deus non visitat, quia non sunt digni visitari, ut postmodum sine fine puniantur. Iste psalmus totus in persona Ecclesiae per prophetam de Antichristo cantatur.
 
 
-[0839C] {#pl.26.0839c}
+[839C] {#pl.26.839c}
 Confitebor tibi, Domine, etc. Vox Ecclesiae. Trina confessio hic sonat: id est, peccatorum, martyrum, confessorum: gratiarum actio, sive laus, ut in Evangelio: Confiteor tibi, Pater Domine coeli et terrae (Matth. XI) , et hic trina dilectio intelligitur: id est, diliges Dominum Deum tuum ex toto corde tuo: et ex tota anima tua, et ex totis viribus tuis (Matth. XXII) . Narrabo omnia mirabilia tua. Quomodo dicit, se omnia mirabilia Dei narrare: quia nullus homo potest nec videre, nec comprehendere Deum? Nam omnia mirabilia Dei si narrare velimus impossibile est. Cur non possumus? quia alio loco dicit: Pronuntiabo omnia judicia (Psal. XVIII) . Nec ipsum potest facere homo. Quomodo non potest? quia Dominus dicit: Omnia quaecumque audivi a Patre meo, nota feci vobis (Joan. XV) . Sed quare non narravit diem judicii, sed dixit; Non est vestrum nosse tempora vel momenta, quae Pater posuit in sua potestate (Actor. II) ? Sed in hoc solvitur haec quaestio, cum subjunxit, omnia judicia: postea dicit, oris tui: ac si dicat propheta vel unusquisque sanctus: Quantum me docuisti, tantum narrabo: quia si tantum narras quantum intelligis, omnia mirabilia Dei narras, quamvis in semetipsa plura sint. Vel narrabo omnia mirabilia tua, non illa tantum quod mortui resuscitantur, caeci illuminantur, vel caetera; sed et quod per te animae perditae, saluti insperatae redduntur.
 
 
-[0840A] {#pl.26.0840a}
+[840A] {#pl.26.840a}
 Laetabor et exsultabo in te. Laetabor, in spe, et exsultabo, in re: juxta illud Apostoli: Qui gloriatur, in Domino glorietur (II Cor. X) , Et psallam nomini tuo, Altissime. Psallam, opere compleam, nomini tuo. Nomen Patris Filius est, Altissimus ipse est Deus. Vel, psallam nomini tuo: hic laus cum opere.
 In convertendo inimicum meum retrorsum. Qualem inimicum, id est, diabolum: quia Dominus dixit: Vaderetro, Satana (Marc. VIII) . Ante adventum Christi diabolus dux itineris mortis fuit: sed postea retro Ecclesiam sequens, est quasi canis. Unde alibi dicit: Tu conteres caput illius, et ille calcaneum tuum observabit (Genes. III) : hoc est, finem vitae uniuscujusque. Mulier Ecclesia, serpens diabolus. Infirmabuntur et peribunt a facie tua. Impii utique ab impietate sua peribunt. Vel sicut superius dixit singulariter, ita et hic pluraliter, id est, omnes satellites suos insimul comprehendit, qui perituri sunt in die judicii. Quare infirmabuntur? quia prius fortes erant propter peccata nostra: sed modo infirmitas Dei nos fecit fortes, et illos infirmos: ut dicit Apostolus: Quod infirmum est Dei, fortius est hominibus (I Cor. I) .
 
 
-[0840B] {#pl.26.0840b}
+[840B] {#pl.26.840b}
 Quoniam fecisti judicium meum. Vox Ecclesiae, ac si dicat: Aperte gentes elegisti, et Judaeos reprobasti. Quando dicit, judicium meum: hic apparet quod Ecclesia ex gentibus venit. Et causam meam. Ac si dicat Ecclesia. Causasti pro me contra adversarios, et vindicasti me; et fecisti causam meam bonam. Sedisti super thronum. Thronus Graecum est, Latine sedes: quia unusquisque sanctus sedes Dei est: ut ipse ait. Coelum mihi sedes est (Isai. LXVI) . Et alibi: Anima justi sedes est sapientiae (Sap. VII) . Dicit unus thronus ex ipsis, id est, Paulus: An experimentum ejus quaeritis, qui in me loquitur Christus (II Cor. XIII) ? Qui judicas aequitatem. Hoc est, justitiam: judicasti juste tu Pater, causam meam, ut me resuscitares: quia injuste me tradiderunt morti.
 
 
-[0840C] {#pl.26.0840c}
+[840C] {#pl.26.840c}
 Increpasti gentes. Per praedicatores, qui idola adorabant, ligna et lapides. Et periit impius. Diabolus qui in ipsis lignis vel lapidibus adoratur: vel per praedicationem Apostolicam increpatae sunt gentes, et ab impio factus est prius. Nomen eorum delesti in aeternum. Id est, memoriam eorum. Non memorabitur in his ultra nomen impietatis: quia credentes in te acceperunt nomen tuum novum, quod benedicetur in terris.
 
 
-[0840D] {#pl.26.0840d}
+[840D] {#pl.26.840d}
 Inimici defecerunt frameae in finem. Quasi dicat: arma diaboli, quae erant peccatoribus membra sua, per quos diabolus alios persequebatur, defecerunt. Vel aliter: Inimici defecerunt framea, quasi dicat, de framea, quod est verbum Dei, in futuro judicio deficient, quando per ipsum verbum judicandi erunt. Et civitates eorum destruxisti. Id est peccatores. Quot sunt vitia peccatorum, tantae et civitates, hoc est, munitiones, in quibus diabolus regnabat: ac si dicat: Defecerunt per tuos praedicatores.
 
 
-[0841A] {#pl.26.0841a}
+[841A] {#pl.26.841a}
 Periit memoria eorum cum sonitu. Sonus doctrinae illorum, vel haereticorum mala cum ipsis periit. Vel cum sonitu, id est, a praedicatione Evangelii. Et Dominus in aeternum permanet. Et ipse et sui sancti cum tumultuatione sua peribunt, in saecula Domino permanente, ut diximus, et suis sanctis.
 Paravit in judicio, etc. Omne enim judicium dedit Filio. Paravit in judicio sedem suam: id est, Ecclesiam: de qua ipse judicabit orbem terrae, quod sunt omnes gentes. In aequitate judicabit populos. Quod est aequitas, hoc est et justitia, id est, Christus. Vel iterato scilicet adventu cum justis praemia, injustis infernum et poenam.
 
 
-[0841B] {#pl.26.0841b}
+[841B] {#pl.26.841b}
 Et factus est Dominus refugium pauperi. Inter pauperem et adversarium, hoc est, diabolum, judex erit Christus: qui judicabit inter Ecclesiam et adversarium, hoc est, diabolum. Unde et in Apocalypsi dicitur: Qui est accusator fratrum nostrorum. Vel illi pauperes, qui propter eum pauperes facti, divitias suas in cibos distribuunt pauperum. Adjutor in opportunitatibus. Adjutor est Ecclesiae suae. In tribulatione. Quando opportunum est, ut ait Apostolus. Fidelis Deus qui non patietur vos tentari supra id quod potestis: sed faciet cum tentatione etiam proventum, ut possitis sustinere: ne cum peccatoribus in supplicio damnemur aeterno (I Cor. X) .
 Sperent in te. Id est, non in se, sed in te, et non in concupiscentiis saeculi. Qui noverant nomen tuum. Sive potentiam, sive magnificentiam tuam. Vel nomem tuum: id est, Filium tuum. Quare propter hoc quod sequitur: Quoniam non dereliquisti quaerentes te, Domine. Ideo sperant in te: ut illud: Si corpus occidunt, animam autem non possunt occidere. Tamen permittit illos tentari, sed non usquequaque.
 
 
-[0841C] {#pl.26.0841c}
+[841C] {#pl.26.841c}
 Psallite Domino. Id est, cantate Domino, praedicate, opere implete. Qui habitat in Sion. Sion, specula, id est, Jerusalem, hoc est, visio pacis: modo Ecclesia hic speculatio: quia speculatur de futuro judicio Dei. Sed cum venerit ad Jerusalem coelestem, non erit tunc speculatio, sed visio. Unde dicit Paulus: Videmus nunc per speculum in aenigmate, tunc autem facie ad faciem (I Cor. XIII) . Annuntiate inter gentes studia ejus. Vox prophetae admonet praedicatores ut praedicent. Annuntiate studia ejus: hoc est, praedicate mandata ejus. Forsitan illi dicent: Moriemur si ad gentes ambulaverimus: sed adjungit propheta:
 
 
-[0841D] {#pl.26.0841d}
+[841D] {#pl.26.841d}
 Quoniam requirens sanguinem eorum. Et Dominus: Nolite timere: quia si occidunt corpus, animam non possunt occidere (Mat. X) . Memoratus est Dominus: et non est oblitus orationem pauperis. Ac si dicat propheta: Non est oblitus vindicare sanguinem vestrum. Unde ipse Dominus dixit: Deus autem non faciet vindictam electorum suorum clamantium ad se die ac nocte (Luc. XVIII) .
 Miserere mei, Domine. Vox Ecclesiae: Vide humilitatem meam de inimicis meis: qui exaltas me de portis mortis, etc. Portae mortis sunt studia parentum, qui colebant diversos deos daemoniorum. Ipsi erant portae mortis, quorum doctrina ad mortem ducebat. Aliter: Portae mortis, haereticorum doctrina, de quibus portis exaltata est Ecclesia: et missa est in portas filiae Sion, quae sunt portae vitae. Sicut per malam doctrinam quasi portas mortis intelligimus, quae nos ad interitum ducunt: ita et portas vitae intelligimus bonos praedicatores, qui nos per suam doctrinam ad vitam aeternam ducunt.
 
 
-[0842A] {#pl.26.0842a}
+[842A] {#pl.26.842a}
 Exsultabo in salutari tuo. Exsultabo, id est, gaudebo: In salutari tuo, in Christo tuo.
 Infixae sunt gentes in interitu quem fecerunt. Hoc est, in malis operibus quae fecerunt, ibi infixae sunt, de quibus judicandae sunt. In laqueo isto quem absconderunt, etc. Quia unusquisque laqueum quem alteri parat ad cadendum, ipse prius in eo cadet.
 
 
-[0842B] {#pl.26.0842b}
+[842B] {#pl.26.842b}
 Cognoscetur Dominus judicia faciens. Cognoscetur, hoc est, ad judicium. In operibus manuum suarum comprehensus est peccator. Quia unusquisque peccator ipse sibi secum portat et funes, et vincula, et tormenta, unde sustineat mala. Nam ab aliis non est necesse praeparari unde torqueatur, cum ipse sibi praeparet quae ad poenam pertinent:
 Convertantur peccatores in infernum. Id est, quia ultra finem saeculi vivere volunt, convertantur in infernum. Omnes gentes quae obliviscuntur Deum. Hoc est, qui dicunt quod Deus obliviscatur, et non habeat curam de rebus suis, ipsi obliviscantur a Domino: quia non dicunt verum quod Deus obliviscatur creaturas suas; quia dicit:
 
 
-[0842C] {#pl.26.0842c}
+[842C] {#pl.26.842c}
 Quoniam non in finem oblivio, etc. Quia si differt, non aufert suum auxilium a sanctis suis.
 Exsurge, Domine, non praevaleat homo. Vox Ecclesiae sonat contra Antichristum: Exsurge, in judicium: non praevaleat homo: id est, homo peccator Antichristus. Judicentur gentes in conspectu tuo. Duobus modis primum jam in praescientia Dei judicati sunt. Quare? Quia ad Ecclesiam non pertinent, sed ad Antichristum: quia dictum est: Qui autem non credit, jam judicatus est (Joan. III) .
 Constitue, Domine, legislatorem super eos. Id est, Antichristum, qui lator legis malae doctrinae est, ut ait Paulus: Noluerunt recipere veritatem, sed consenserunt iniquitati (I Thess. II) .
 
 
-[0842D] {#pl.26.0842d}
+[842D] {#pl.26.842d}
 Sciant gentes quoniam homines sunt. Cum condemnatae fuerint, tunc cognoscent quia spem in homine posuerunt, et non in Deum, qui solus salvare potest.
 Ut quid, Domine, recessisti longe? Quare elongas salutare tuum cum nos inflammati sumus ab exspectatione adventus tui? Unde Dominus dixit in Evangelio: Nisi breviati fuissent dies illi, non fieret salva omnis caro (Matth. XXIV) . Despicis in opportunitatibus, etc. Tunc videntur despicere, quando opportunum tempus est Ecclesiae ut adjuvet, et non statim occurrit illi in tribulatione. Quare? ut illam exerceat secundum suam voluntatem: quia quanto magis differt, tanto magis Ecclesia dilatatur in desiderio suo.
 
 
-[0843A] {#pl.26.0843a}
+[843A] {#pl.26.843a}
 Dum superbit impius, etc. Dum superbit impius, Antichristus: accenditur pauper, Ecclesia in tribulatione, a superbia ipsius Antichristi. Comprehenduntur in consiliis, etc. Ab ipsis enim cogitationibus suis alligantur, qui contra Deum sunt.
 Quoniam laudatur peccator in desideriis, etc. Ab adulatoribus, et non a justis laudatur peccator, tunc quando peccator peccatorem laudat, alius alium, dum se invicem laudant, occidunt.
 Exacerbavit Dominum peccator. Ipse Antichristus. Secundum multitudinem irae suae. Quia flagella correptionis non accepit. Non quaeret. Ut se quasi Deum adorent: hoc est, non est dignus ut requiratur, sed ut puniatur.
 
 
-[0843B] {#pl.26.0843b}
+[843B] {#pl.26.843b}
 Non est Deus in conspectu ejus. Quia nihil ei dignum operatur. Inquinatae sunt viae illius, etc. Non enim per viam rectam graditur, quae est Christus.
 Auferentur judicia tua, etc. Quia non credit in se futurum esse judicium. Omnium inimicorum, et Christianorum utique, ad probandum qui eum sequi contemnunt.
 Dixit enim in corde, etc. Semper enim seducam homines, ut in malis perseverantes, voluntati Dei resistant. Dixit enim, hoc est, Antichristus: quid dixit? Non movebor a generatione in generationem sine malo: id est, tanta mala faciam in una gente, ut antequam veniam ad alteram gentem, antea meam famam audiant et timeant. Aliter: Non movebor a generatione carnali in generationem spiritualem: id est, de terra cum corpore in coelum conscendam: sine malo, ac si dicat, sine ulla injuria. Cum voluerit ascendere ad montem Oliveti, Dominus eum interficiet spiritu oris sui. Voluit unus de membris suis Simon Magus coelum conscendere, sed interiit.
 
 
-[0843C] {#pl.26.0843c}
+[843C] {#pl.26.843c}
 Cujus os maledictione et amaritudine plenum est. Ac si dicat: Qui se sua justitia jactat ut sit Deus, apud Deum maledictus est. Sub lingua ejus. Sub corde ejus. Labor et dolor. Dolor sibi est, et aliorum temperat laborem et dolorem.
 Sedet in insidiis cum divitibus. Id est, diabolus insidiatur per membra sua in quibus praesidet, et aliis nocet. Ut interficiat innocentem. Id est, ut de innocentibus faciat nocentes, et sibi primum noceat.
 
 
-[0843D] {#pl.26.0843d}
+[843D] {#pl.26.843d}
 Oculi ejus. Id est, oculi Antichristi. In pauperem respiciunt. Hoc est, in Ecclesiam, quae est corpus Christi: ad nocendum respicit, et non ad adjuvandum. Insidiatur in occulto, sicut leo in cubili suo. Diabolus, et leo, et draco potest dici. Draco, quando occulte nocet: et leo, quando aperte persequitur. Ut rapiat pauperem. Id est, Christianum.
 Rapere pauperem, dum attrahit eum. In laqueo suo humiliabit eum: inclinabit se, et cadet, etc. Videtur inclinare se quasi ad humilitatem, ut videatur quasi mitis et sanctus, et cum se inclinaverit, tunc casurus est: quia dum sperat longe se esse a morte, tunc repentinus ei superveniet interitus.
 
 
-[0844A] {#pl.26.0844a}
+[844A] {#pl.26.844a}
 Dixit enim in corde suo, Oblitus est Deus: avertit faciem suam, ne videat usque in finem. Oblitus est: ac si dicat: Mea sunt omnia quamdiu saeculum fuerit, et in oblivione tradidit illa Deus: numquam usus est illis: sed mea sunt, quia ego Deus sum.
 Exsurge, Domine. Hoc est, ad judicium. Ecclesia dicit contra Antichristum. Et exaltetur manus tua. Id est, potentia tua: dum Antichristus se taliter jactat omnia possidere sine fine. Ne obliviscaris pauperum in finem. Dum ille se dicit regnare usque in finem. Propter hoc superius dicit.
 Irritavit impius Deum. Id est, Antichristus. Dixit enim in corde suo, Non requiret Deus. Dicit Antichristus: Non curat Deus de isto praesenti.
 
 
-[0844B] {#pl.26.0844b}
+[844B] {#pl.26.844b}
 Vides quoniam tu laborem et dolorem consideras. Propheta loquitur ad Deum: Quia Antichristus meditatur ut noceat, tu consideras. Ut tradas eos in manus tuas. Manus Dei illi dicuntur, qui justam vindictam Dei exercent super peccatores. Propter hoc manus, quia per illos vindicatur Deus. Aliter: Ut tradas eos in manus tuas, id est, in operibus suis: ut digni sint tradi, qui indigna gesserunt: quia ipsi sibi suis miseriis tradiderunt, et dimisit illos in omnes voluntates suas.
 Tibi enim derelictus est pauper. Id est, Ecclesia. Ac si dicat: Tua est ad salvandum. Pupillo tu eris adjutor. Pupillus dicitur, qui non habet patrem: orphanus, qui nec patrem nec matrem habet. Pupillus dicitur, qui patrem diabolum non habet, ut in Evangelio: Nolite vocare vobis patrem super terram (Matth. XXIII) . Et qui non habet matrem, id est, gentilitatem. Ac si dicat: ad istum eris adjutor.
 
 
-[0844C] {#pl.26.0844c}
+[844C] {#pl.26.844c}
 Conterens brachium peccatoris. Ista ad Antichristum pertinent: quia confringet Dominus fortitudinem ejus. Et maligni. Ipse est malignus. Quaeretur delictum ejus, nec invenietur. Hoc est, ad emendationem non est dignus venire. Et aliter: Non invenietur, ut habeat peccatum: sed sit sicut Deus qui peccatum non habet, quantum apud ipsum.
 Dominus regnabit in aeternum sine fine. Quia tunc regnum cum tranquillitate, ut Paulus ait: Cum tradiderit regnum Deo et Patri, quando erit Deus omnia in omnibus (I Cor. XV) . Peribitis, gentes, de terra illius. Qui Antichristum receperunt, peribunt ab Ecclesia, hoc est, de Ecclesia; regnante Christo, gentes criminum a corpore humano depereunt.
 
 
-[0844D] {#pl.26.0844d}
+[844D] {#pl.26.844d}
 Desiderium pauperum exaudivit Dominus. Id est, Ecclesiam suam exaudivit Dominus ut vindicetur. Exaudivit, ut eis tribueret regna coelorum. Praeparationem cordis eorum audivit auris tua. Hoc est, clementia tua. Aures Domini audire dicuntur, cum exaudire dignatur: id est, aeternam vitam, quam Ecclesia desiderat, cum eam ei dederit: ut quod quondam concupierat in ipse, tandem fruatur in specie.
 Judicare pupillo et humili. Hic enim dativo, non accusativo casu loquitur: hoc est, non ut pupillum judicet, sed ut judicetur pupillo et humili, ut accipiant vitam aeternam. Ut non apponat ultra magnificare se homo super terram. Ut ex hoc non erigatur Antichristus super electos Dei, neque tentet illos: quia oppressus regno Filii Dei, amplius non erit. Nos quoque oremus Dominum, ut nos ab ejus operibus custodire dignetur illaesos: ut ab eo pupilli facti, patrem Christum Dominum cognoscentes, ipsum sequamur fide, ipsum retineamus corde, ipsum glorificemus in opere: quia ipsi est cum aeterno Patre et Spiritu sancto honor, et gloria in saecula saeculorum. Amen.
 
 ### PSALMUS X.
 
 
-[0845A] {#pl.26.0845a}
+[845A] {#pl.26.845a}
 PSALMUS X.
 In finem, psalmus David. Decimus psalmus contra haereticos, et male credentes canitur.
 In Domino confido. Vox Ecclesiae, contra haereticos, sive Christi contra daemones. Transmigra in montem sicut passer. Vult justum ad deserta migrare, ut ibi eum facilius elidat. Vel quia haeretici dolosi sunt, de quibus ait propheta: Vae his qui dicunt dulce amarum, et amarum dulce (Isai. V) : ideo volunt ad se seducere justum, dicentes: Ad nos transmigra. Qui respondit eis: In Domino est spes mea. Quomodo, inquit, ad vestros montes, hoc est, ad vestram superbiam transmigrabo? Quod autem ait, sicut passer: saepe passerem loco prudentia poni legimus. Ideo isti dicunt: Transi ad nos sicut prudens, cum eorum prudentia sit stulta.
 
 
-[0845B] {#pl.26.0845b}
+[845B] {#pl.26.845b}
 Quoniam ecce peccatores intenderunt arcum. Id est, haeretici ora illorum contra Ecclesiam intenderunt arcum, potentiam verbositatis suae. Paraverunt sagittas suas: hoc est, verba. In pharetra, in semetipsis. Quia ipsi sunt pharetrae: ubi verba inania, et sententias venenosas quas de Scripturis sanctis conficiunt, occultas retinent. Ut sagittent in obscuro rectos corde. Numquam enim in luce pugnant, sed semper in tenebris. Quapropter justus aiebat: Lucerna pedibus meis, verbum tuum, Domine. Ut sagittent in obscuro rectos corde (Psal. CXVIII) . Ut cum viderint in Ecclesia imperitos quosque, vel simplices, laqueis dolosis ac occultis illiciant.
 
 
-[0845C] {#pl.26.0845c}
+[845C] {#pl.26.845c}
 Quoniam quae tu perfecisti destruxerunt. Quid est quod fecisti? Ecclesiam tuam in unitate. Unde dicit: Ex ore infantium et lactentium perfecisti laudem (Ps. VIII) . Haeretici destruere volunt hoc et in se, et in aliis, quia unitatem scindunt. Aliter: Quem tu perfecisti, Christum de Spiritu sancto conceptum, Judaei occiderunt. Justus autem quid fecit? Cum calumniantur haeretici, et discordant inter se, hoc respondet Ecclesia in persona Ecclesiae. Inter vos discordamini, sed de vobis Christus non tacet: quia dixit: Pacem meam do vobis, pacem meam relinquo vobis (Joan. XIV) . Et aliter: Quid fecit justus? Hoc est, redemit mundum, et seipsum dedit pro mundo.
 
 
-[0845D] {#pl.26.0845d}
+[845D] {#pl.26.845d}
 Dominus in templo sancto suo. Ac si dicat propheta: Quamvis, vos haeretici, aversemini Ecclesiam, tamen Dominus in templo erit, hoc est, in Ecclesia. Dicit Apostolus: Vos estis templum Dei vivi (II Cor. VI) . Dominus in templo sancto suo: In Ecclesia quam sibi exhibuit sanctam. Dominus in coelo sedes ejus. In coelo, hoc est, in sancto praedicatore. Unde dixit. Coelum mihi sedes est (Isai. LXVI) , et anima justi, sedes sapientiae in anima justi, quae coelestia meditatur.
 
 
-[0846A] {#pl.26.0846a}
+[846A] {#pl.26.846a}
 Oculi ejus in pauperem respiciunt. Oculi Christi aspectu divinitatis ad populum christianum respiciunt. Ad quid respiciunt? Hoc est, ad adjuvandum. Palpebrae ejus interrogant filios hominum. Subtilitas divinitatis, id est, judicia Dei occulta, in quibus nos interrogat: quia per hoc cognoscit quid habet unusquisque, quia judicia Dei occulta sunt. Sicut Scriptura aliquando obscuratur, ut nos infirmitatem nostram cognoscamus: iterum allevamur, ne desperemus. Et alio modo: Per prospera et adversa interrogat: quia per hoc probat Deus qualis quisque fuerit. Alio modo: Videmus unam gentem flagellari, et scimus pro qua causa flagellatur: hic manifesta judicia sunt. Et alio modo: Videmus flagellari, et nescimus pro qua causa, et hic occulta judicia, per haec superius comprehensa.
 
 
-[0846B] {#pl.26.0846b}
+[846B] {#pl.26.846b}
 Justum et impium interrogat Dominus. Id est, probat. Qui autem diligit iniquitatem, odit animam suam. Hoc est, perdit illam.
 Pluet super peccatores laqueos: ignis, etc. Hoc secundum historiam factum fuit: quando Dominus pluit sulphur et ignem super Sodomam. Ut ait apostolus Judas, in exemplum ignis aeterni factum fuit. Pluet super peccatores. Duobus modis et haeretici pluunt mala doctrina. Et sicut una pluvia irrigat terram fecundam et aridam: sic et una praedicatio est a Deo, quae infundit terram bonam, id est, sanctos: et terram malam, peccatores, quibus pertinent ista quae sequuntur: Ignis, cupiditas, sulphur, putredo peccatorum, spiritus procellarum, spiritus tempestatis. Spiritus procellarum, poenam aeterni judicii, et verbera indicat peccatorum, quos ignis exurit, tempestas exanimat. Et prophetam dicit: In circuitu ejus tempestas valida. Pars calicis eorum (Ps. XL) : Quare dixit partem? Quia unicuique pro parte sua, quasi de calice, id est, justam vindictam recipiet prout gessit miseriam suam: ut ait propheta: Reddet Deus unicuique secundum opera sua (Ps. LXI, Jerem. XXV) .
 
 
-[0846C] {#pl.26.0846c}
+[846C] {#pl.26.846c}
 Quoniam justus Dominus, et justitias dilexit: aequitatem vidit vultus ejus. Quia unicuique quasi in speculo, cum venerit in conspectu ejus, videbit iniquitatem suam et ipse praevidet iniquitatem illorum. Vel praesentia Dei vidit sanctos ad regendum. Diligit enim justitiam: quia unumquemque secundum opus proprium judicat. Aequitatem vidit vultus ejus: ut sanctis praemia, peccatoribus tribuat poenam. Qui nos vocatione sua dignetur dignos efficere, et non secundum peccata nostra nobis supplicia interat, sed secundum magnam misericordiam suam veniam largiatur: quia ipsi est cum aeterno Patre et Spiritu sancto honor et gloria in saecula saeculorum. Amen.
 
 ### PSALMUS XI.
 
 
-[0846D] {#pl.26.0846d}
+[846D] {#pl.26.846d}
 PSALMUS XI.
 In finem pro octava, psalmus David. Iste psalmus de passione Christi cantatur. Pro octava, sicut superius diximus.
 
 
-[0847A] {#pl.26.0847a}
+[847A] {#pl.26.847a}
 Salvum me fac, Domine. Vox Christi ad Patrem pro parte carnis in passione. Quoniam defecit sanctus. Praeter te, non superest qui possit salvare. Quoniam diminutae sunt veritates a filiis hominum. Quare dixit veritates, dum non scimus qui est veritas, ut ait: Ego sum via et veritas (Joan. XIV) . Sicut multae Ecclesiae et una Ecclesia, sic multae veritates: quia multorum justorum opera, et multi qui faciunt bonum. Sed quare diminutae? Quia ante adventum Christi, sive prophetae, sive patriarchae, tam bonae naturae, quam qui ex parte dejecti videbant servire, in multis modis diminuti erant: quia caput, id est, veritas, qui est Christus, nondum venerat. Membra diminuta erant, usquequo caput eorum, quod est Christus, advenit.
 
 
-[0847B] {#pl.26.0847b}
+[847B] {#pl.26.847b}
 Vana locuti sunt, etc. Primum Petrus, quando dixit: Et si oportuerit me mori tecum, non te negabo. Similiter et omnes discipuli dixerunt (Matth. XXVI) : sed hi omnes vana locuti sunt, dum adimplere quod proposuerunt, non potuerunt. Et haeretici, mali doctores, qui doctrinam perversam docent, vana locuti sunt unusquisque ad proximum suum. Christus Dominus, qui haec loquitur, est omnium proximus: qui fecit misericordiam, ut morte sua alligaret vulnera nostra. Contra quem Judaei in vaniloquio exercebantur. Labia dolosa in corde et corde locuti sunt. Simmachus ita transtulit Labia lubrica, in corde aliud est, et loquitur. Labia dolosa, bilingues dicuntur, quia duabus linguis loquuntur: quia aliud dicunt, et aliud retinent. Sic labia dolosa qui de corde in corde locuti sunt mala: secus quod conceperunt corde, protulerunt ore in opere.
 
 
-[0847C] {#pl.26.0847c}
+[847C] {#pl.26.847c}
 Disperdat Dominus universa labia dolosa. Numquid maledicendo dicit? Non: quia non est mos sanctorum maledicere, sed pronuntiando quod futurum est, dixit: non optando, et sed prophetando (Joan. VIII) . Qui sunt labia dolosa? Haeretici, et mali praedicatores. Et linguam magniloquam. Id est, qui superba loquuntur.
 Qui dixerunt, linguam nostram magnificabimus. Hoc est, qui semetipsos in invicem laudant, et opera sua magnificant. Labia nostra a nobis sunt. Ac si dicat: Doctores nostros ex nobis ipsis habemus, non aliunde. Plaudunt enim in vana verbositate, dicentes: Nos filii Abrahae sumus, et nemini umquam servivimus. Quis noster est Dominus? Ac si dicant: Nullum habemus Dominum, quia omnia scimus.
 
 
-[0847D] {#pl.26.0847d}
+[847D] {#pl.26.847d}
 Propter miseriam inopum, et gemitum pauperum. Vox Patris est. Quis erat miser, nisi humanum genus in saeculo, quod in istam miseriam venit in qua gemebat in peccatis? Et gemitus erat in inferno, in illis qui in poenis habitabant. Nunc exsurgam, dicit Dominus. Hoc est, mittam Filium meum qui eos redimat, et illos qui in miseria sunt in mundo, vel eos qui in inferno commorantur. Quod ita factum est: Misit Deus Pater Filium suum ad nos miseros, ut nos liberaret, et illius paupertate divites essemus.
 Ponam in salutari meo. Dixit, in salutari, et non dixit, quid ponam: subauditur, salutem gentium. Et adhuc quid ponam? Contra gemitum laetitiam: et contra paupertatem, divitias spirituales. Fiducialiter agam in eo. Vox Patris de Filio. Ac si dicat: Cum fiducia omnia facio per eum: quia divinitas firmavit humanitatem: ut scriptum est, libere egit.
 
 
-[0848A] {#pl.26.0848a}
+[848A] {#pl.26.848a}
 Eloquia Domini, eloquia casta. Utriusque Testamenti doctrinam insimul comprehendit. Tunc casta sunt, si a bonis praedicatoribus incorruptibiliter et sine corruptione praedicentur. Tunc erit istud: si quando praedicant non parentum provocati amore, non potentum timore, non propter dona praesentia, non pro honore vano. Aliter: Qui nec audent addere aliquid amplius, nec minuere tam in veteri quam in novo Testamento, sed fideliter praedicant. Argentum igne examinatum. Hoc est, Spiritu sancto probatum. Non illi eloquia divina probant: sed Spiritus sanctus illos illuminat, qui ipsa praedicant: sicut in Isaia ille angelus, quando accepit calculum ab altari, et tetigit labia ejus, dicens: Ecce tetigi hoc labia tua, et auferetur iniquitas tua, et peccatum tuum mundabitur. Per argentum, vetus Testamentum: per aurum, novum. Sic est littera et spiritalis intellectus, quasi ex argento producatur aurum. Probatum terrae, hoc est, Ecclesia. Illa eloquia divina probata sunt per Spiritum sanctum, quem accepit Ecclesia. Aliter: Probatum terrae, id est; Christus Dominus, qui venit in humanitate illa pro parte carnis, quam ex Maria accepit, quasi terram Dominus suscepit. Purgatum septuplum. Septem dona quae in Christo fuerunt: non ut ille purificaretur, sed qui ipsa dona accepturi erant, purificarentur.
 
 
-[0848C] {#pl.26.0848c}
+[848C] {#pl.26.848c}
 Tu, Domine, servabis nos. Hoc est, in fide, Ecclesia rogat. Et custodies nos a generatione hac. Omnium malorum turbam simul comprehendit, haereticorum, dialecticorum, et reliquorum. Ab istorum generatione Dominus separavit Ecclesiam suam. Unde et in Evangelio: Haec omnia venient universae generationi illi, a sanguine Abel qui effusus est; vel a sanguine Zachariae filii Barachiae, quem occidederunt inter templum et altare (Matth. XXIII) .
 In circuitu impii ambulant. Cum transtulerint nos de praesenti saeculo in futurum, tunc impii foris ambulant: nec poterunt intrare cum sanctis, quos tu, secundum magnitudinem tuam, tua sollicitudine conservasti. In circuitu impii ambulant: quia in aeternam vitam non pervenient. Et aliter: Cum electi recepti fuerint, extra januam clamabunt: Domine, Domine, aperi nobis. Aliter: In circuitu eorum, et dicetur eis. Nescio vos: Secundum altitudinem tuam multiplicasti filios hominum. Filios Dei. Secundum multitudinem juxta abundantiam misericordiae tuae, quia multiplicatur Ecclesia, hoc est, de pietate et misericordia ipsius: cum in retributione futurae beatitudinis promissa tua percipientes, conformes effecti fuerint corpori gloriae tuae, in quo tibi est cum aeterno Patre, et Spiritu sancto, honor et gloria in saecula saeculorum. Amen.
 
 ### PSALMUS XII.
 
 
-[0848D] {#pl.26.0848d}
+[848D] {#pl.26.848d}
 PSALMUS XII.
 
 
-[0849A] {#pl.26.0849a}
+[849A] {#pl.26.849a}
 In finem, psalmus David. Duodecimus psalmus vocem continet animae fidelis, requirentis Deum.
 Usquequo, Domine, oblivisceris me in finem? Vox Ecclesiae. Ac si dicat: Quamdiu? Quare in finem dicit? quatuor elementis constat homo, igne, aere, aqua et terra. Terra inferior est ab his creaturis, quia finis creaturarum terra est: ideo dicit Ecclesia: Et si vilior sum, vilissima quasi terra, usquequo oblivisceris me? Non propterea, quia infima sum, et finis aliarum creaturarum: non propter hoc me obliviscaris in finem. Usquequo avertis faciem tuam a me, ut non habeam notitiam, neque illuminationem cogitationis tuae ante terminum vitae hujus.
 
 
-[0849B] {#pl.26.0849b}
+[849B] {#pl.26.849b}
 Quamdiu ponam consilia in anima mea. Patior haec, inquit, quoadusque per spiritale consilium te requiram. Dolorem in corde meo per diem. Per illud scilicet lumen notitiae tuae quod diu perdideram, apponam dolorem super tenebras peccatorum meorum: hoc est, agam poenitentiam.
 Usquequo exaltabitur inimicus meus super me? Quamdiu ad te conversus non fuero, erigitur adversus me diabolus, qui est humani generis inimicus. Usquequo exaltabitur inimicus meus super me? Quasi dicat: Quamdiu habet adversarius dominationem Ecclesiae? Usque in finem. Respice, et exaudi me, Domine Deus meus. Oratio Ecclesiae est, de tribus personis potest intelligi: Respice in tribulatione, vel in auxilio: et exaudi in hoc quod deprecor.
 
 
-[0849C] {#pl.26.0849c}
+[849C] {#pl.26.849c}
 Illumina oculos meos. Id est, oculos cordis. Ne umquam obdormiam in morte. Scimus quia non potest homo dormire qui in tormento est, sed dormire pro nocte illa ponit. Unde superius ait: Mors sine morte, et defectus sine defectu. Et Dominus dormivit in navi, cum suscitatur a discipulis. Notandum, quod Dominus dormiebat, quando fides apostolorum titubabat. Unicuique Dominus pro fide sua vigilat, et per fidem excitatur. Et si non habetur fides, quasi dormire videtur. Unde dicit: Excita fidem tuam, et tunc suscitas Christum. Respice, et exaudi me, Domine Deus meus. Illumina oculos meos, ne umquam obdormiam in morte. Tu es enim lux vera quae illuminas omnem hominem venientem in hunc mundum. Tu enim illuminas oculos cordis nostri, ne nos aeternae mortis obrepat somnus. Nequando dicat inimicus, etc. Nequando, hoc est, in futuro judicio, dicat inimicus meus, praevalui adversus eum: id est, seduxi eum ut deciperem. Ac si dicat: Si nos potest adversarius in somno infidelitatis invenire, tunc praevalet super nos.
 
 
-[0849D] {#pl.26.0849d}
+[849D] {#pl.26.849d}
 Exsultabunt si motus fuero. Ipsi quorum pedes moti: quia in veritate Dei non steterunt, si meos pedes, hoc est, sensus, de fide catholica potuerint elongare: tunc exsultabunt: id est, gaudebunt, ut ait Propheta: Mei autem pene moti sunt pedes: sed ego in tua misericordia spero, ut stabiliar in fide.
 Exsultabit cor meum in salutari tuo: In Domino Jesu Christo. Cantabo Domino, id est laudabo, et praedicabo. Qui bona tribuit mihi, hoc est, istius vitae praesentis subsidia, quibus subsistimus: ut, despectis pompis saeculi, spiritualia mente conspicerem. Aliter: Bona tribuit: virtutes Ecclesiae, id est, fidem, spem, et charitatem: et in futuro vitam aeternam. Psallam nomini tuo, Altissime: hoc est, quod canto et praedico, opere impleam. Merito ergo, Domine Jesu Christe, nomini tuo psallitur, quia dives pietate, et justis victoriam praestas, et peccatores ut ad te convertantur invitas: tibi gloria et honor cum aeterno Patre et Spiritu sancto in saecula saeculorum. Amen.
 
 ### PSALMUS XIII.
 
 
-[0850A] {#pl.26.0850a}
+[850A] {#pl.26.850a}
 PSALMUS XIII.
 Tertius decimus psalmus non habet inscriptionem, sed redemptionem nostram ex Sion processuram esse pronuntiat. Et primo quidem contra impios loquitur, qui confidentes in divitiis saeculi, Deum qui has largitur, ignorant.
 
 
-[0850B] {#pl.26.0850b}
+[850B] {#pl.26.850b}
 Dixit insipiens in corde suo. Pro eo quod est, insipiens, in Hebraeo NABAL positum est. Unde et Abigail de viro suo Nabal ait in monte Carmelo: Vere secundum nomen suum insipiens est (I Reg. XXV) . Non est qui faciat bonum, non est usque ad unum. Hunc psalmum de passione Christi referunt, quando omnes Dominum reliquerunt: in tantum ut Petrus quoque qui apostolorum fuit princeps negaverit. Qui dixerunt in corde suo, non est Deus. In corde dixerunt, non in ore. Quare? Quia non ausi sunt: ne forte deorum suorum numina violarent. Dixit insipiens, populus Judaicus: qui dicunt in corde, Non est Deus, non est Christus Filius Dei. Unus ex eis non solum pro Deo non habuit, sed nec prophetam credidit, dum dixit: Hic si esset propheta, sciret utique, quae et qualis esset mulier quae tangit eum, quia peccatrix est (Luc. VII) . Et alter: Si Filius Dei est, descendat nunc de cruce, et credimus ei (Marc. XV) .
 
 
-[0850C] {#pl.26.0850c}
+[850C] {#pl.26.850c}
 Corrupti sunt. Ab illa integritate bonae naturae degeneres. Abominabiles facti sunt. Id est, odibiles. In voluntatibus suis. Id est, in factis suis. Corrupti sunt et abominabiles facti sunt in voluntatibus suis. Si enim Dei notitiam habuissent, corrupti et abominabiles non fuissent. Non est qui faciat bonum, non est usque ad unum. Nisi quis cognoverit Christum, qui est unicus Patris, bonus prorsus esse non poterit. Non est qui faciat bonum, non est usque ad unum. Hic apparet quod iste psalmus ad passionem pertinet: quia nullus de discipulis, neque Petrus qui caput Ecclesiae est: quia et ipse negavit: nullus de hominibus, quia totus mundus ad inferiorem partem declinaverat, praeter unum hominem, qui est Christus.
 
 
-[0850D] {#pl.26.0850d}
+[850D] {#pl.26.850d}
 Dominus de coelo prospexit. Salutem generi humano dare. Vel, de coelo, id est, de sanctis. Super filios hominum. Quos sanctos suos faciat. Vel, de sancto suo. Super filios hominum: id est, super genus humanum: Ut videat, hoc est, ut videre sanctos suos faciat: per quos respicit, et in quibus habitat. Dominus de coelo prospexit super filios hominum: ut videat si est intelligens aut requirens Deum. Prospicit per animas sanctas, quas saepe coelum diximus, ut videat si sit sapiens, qui Deum mente requirat: nam apud divinam potentiam nihil habetur obtectum.
 
 
-[0851A] {#pl.26.0851a}
+[851A] {#pl.26.851a}
 Omnes declinaverunt. Declinaverat totum genus humanum ad inferiorem partem. Simul inutiles facti sunt, et sibi, et aliis. Omnes declinaverunt, simul inutiles facti sunt. Non est qui faciat bonum, non est usque ad unum. Dicit enim haec de gentibus. Sed quia interponit omnes, adjungit Judaeos intelligendos, qui saepe se in volutabris atque idololatriis gentium miscuerunt.
 Sepulcrum patens est guttur eorum. Ab hoc 3 versu usque ad eum, ubi dicit: Non est timor Dei in conspectu oculorum eorum, in Hebraeis codicibus non habetur. Quaeritur ergo quomodo Apostolus hoc usus sit testimonio in Epistola quam ad Romanos scripsit (Rom. III) . Respondemus Apostolum de Deuteronomio ac Psalterio, et caeteris Scripturarum locis hoc testimonium texuisse.
 
 
-[0851B] {#pl.26.0851b}
+[851B] {#pl.26.851b}
 Ibi timuerunt timore: hoc quod sequitur, Ubi non erat timor: In Hebraeis voluminibus non habetur.
 Sepulcrum patens est guttur eorum. Per seductiones suas in ora tamquam in sepulcra homines congesserunt. Nam et alibi simile huic ponitur: Nisi Dominus fuisset in nobis, forsitan vivos deglutissent nos (Ps. CXXIII) . Linguis suis dolose agebant. Corrumpentes mores bonos colloquiis malis. Venenum aspidum sub labiis eorum. Quia, sicut aspides, ita obturant aures suas, ne praecepta divinae Legis exaudiant. Venenum enim, dolus iniquorum colloquiorum intelligitur.
 
 
-[0851C] {#pl.26.0851c}
+[851C] {#pl.26.851c}
 Quorum os maledictione et amaritudine plenum est. Benedictio adulationis maledictionem infert. Amaritudo enim ad id refertur: quia dulcia eloquia Dei, male sentiendo, in suam perniciem amara fecerunt. Quorum os maledictione et amaritudine plenum est: quia et sibi et aliis nocet eorum doctrina, et in futuro condemnat. Veloces pedes eorum ad effundendum sanguinem. Et corporaliter et spiritualiter occidunt, dum Christum, qui vita est animae, ab ipsa effundere desiderant.
 Contritio et infelicitas in viis eorum: contritio corporis, infelicitas animae. In viis eorum, in operibus eorum. Semper peccatores in via sua infeliciter conteruntur. Quoniam viam pacis non cognoverunt. Quae est Christus Dominus: nec per fidem, nec per operationem. Quare non cognoverunt? Propter hoc quod sequitur: Quia non est timor Dei ante oculos eorum. Non proposuerunt Deum ante sensus eorum, in memoria et sancto timore. Non est timor Dei ante oculos eorum. Non enim metuunt futurum judicium, ideo non observant mandata ejus.
 
 
-[0852A] {#pl.26.0852a}
+[852A] {#pl.26.852a}
 Nonne cognoscent omnes qui operantur iniquitatem, venturam ultionem? Ac si dicat: Si modo non cognoscunt, cognoscent in judicio quando venturus est. Qui devorant plebem meam sicut cibum panis: haeretici populum Christianum. Sicut panis in omnes cibos currit, sine ipso satiari non potest, sed cum omnibus cibis sumitur: sic et haeretici numquam satiantur iniquitatibus suis, nisi de plebe Dei, vel de Ecclesia, quos possunt capere inde satiantur. Qui devorant plebem suam, populum ecclesiasticum, sicut cibum panis: quia non est panis vivus, nisi qui de coelo descendit. Dominum non invocaverunt. Si enim invocassent, salvi utique fuissent. Aliter: Deum non invocaverunt. Quare? Quia multi invocant, sed non Deum, sed aliam rem quam desiderant habere pro Deo, non ipsum Deum.
 
 
-[0852B] {#pl.26.0852b}
+[852B] {#pl.26.852b}
 Illic trepidaverunt timore, ubi non erat timor. Et gentes suos timent deos, et ipsos potentes Judaei, quando de Christo dixerunt: Si dimittimus eum vivere, venient Romani, et tollent nostrum regnum et gentem. Illi trepidaverunt timore, ubi non erat timor: In idolis utique et vanis simulacrorum ritibus.
 Quoniam Dominus in generatione justa est. In populo Christiano. Et in Judaeis fuit: quia ex ipsis carnem sumpsit. Consilium inopis confudistis. Christum Judaei credere noluerunt: hoc est, de adventu mysterium incarnationis ejus credere noluerunt. Inops dicitur Christus, ut ait Paulus: Quia eum dives esset, inops factus est, ut illius inopia nos divites faceret (II Cor. VIII) . Consilium inopis confudistis: id est, Christi: non intelligentes eum a Deo processisse cnm praeberet consilium, dicens: Poenitentiam agite. Quia Dominus spes ejus est. Pater utique, propter assumptam carnem: quia humanitas confortata est a divinitate.
 
 
-[0852C] {#pl.26.0852c}
+[852C] {#pl.26.852c}
 Quis dabit ex Sion salutare Israel? Quis nisi Deus qui est in Sion? Ille dedit salutem, ipsum Christum in Ecclesia sancta. Aliter: Quis dabit ex Sion salutare Israel? Christus Dominus, quem habitatores illius terrenae Sion non crediderunt. Dum averterit Dominus captivitatem plebis suae. Jam redempti sumus de illa captivitate transgressionis, sed adhuc in captivitate vitae istius sumus. Et aliter: De parte Judaeorum: quod ipsa avertatur de captivitate tempore Eliae et Enoch, ut Paulus dixit: Cum plenitudo gentium subintraverit, tunc omnis Israel salvus fiet. Aliter: Dum avertet Dominus captivitatem plebis suae, per propriam passionem. Laetetur Jacob, et exsultet Israel. Ipse est Jacob qui et Israel: sed hic Jacob, et illic Israel. Hic supplantator vitiorum, et illic videns Deum facie ad faciem: quando erit Deus omnia in omnibus: qui, relictis saecularibus, mente Dominum contuetur. Qui nobis tribuere dignetur: ut nos actu Jacob effecti, supplantatis vitiis et vere Israelitae, ipsum mente videre, ipsum corde tenere mereamur, cui est cum aeterno Patre et Spiritu sancto, honor et gloria in saecula saeculorum. Amen.
 
 ### PSALMUS XIV.
 
 
-[0853A] {#pl.26.0853a}
+[853A] {#pl.26.853a}
 PSALMUS XIV.
 Psalmus David. Opportune quartus decimus psalmus lectus est: et secundum ordinem ita evenit, ut propemodum de industria lectus esse videatur, secundum ordinem lectus est psalmus. Ex dispensatione Dei puto factum esse: ut quod vobis proderat, in ordine exponendi hodie recitaretur. Quartus decimus psalmus lectus est, qui praescribitur, Psalmus David. David autem noster Christus est, ut saepe diximus. Deinde legimus in Exodo: quia quarta decima die agnus immolatur (Exod. XII) . Quarta decima die immolatur, quando luna plena est, quando nihil deest de lumine. Videte ergo quod Christus non immolatur, nisi in perfecto et pleno lumine. Quoniam ergo quarta decima die immolandus est vobis agnus, nunc propheta miratur, et interrogat:
 
 
-[0853B] {#pl.26.0853b}
+[853B] {#pl.26.853b}
 Domine, quis habitabit in tabernaculo tuo? Vos qui vultis habitare in tabernaculo Domini, audite quae dicit Dominus: Domine, quis habitabit in tabernaculo tuo? Tabernaculum hic pro aeternitate accipimus, quamvis in aliis locis opera intelligatur: quia hic in tabernaculo praesenti, quod est Ecclesia, multi habitant corpore et non fide: quia hic dum inferiores sumus, quasi in tabernaculo consistimus, usquequo post victoriam in domum perveniatur. Aliter: Domine, quis habitabit in tabernaculo tuo? Quis, inquit, terrenus poterit templum Dei effici, et habitare in civitate viventis Dei? De qua Apostolus multa loquitur. Aut quis requiescet in monte sancto tuo? Quis, ait, dignus erit conformis fieri imagini Filii Dei (Hebr. XII, Rom. IX) , qui saepe mons dicitur? Hic lapis excisus de monte sine manibus: hic factus est mons magnus, hic implevit latitudinem orbis terrae (Dan. II) , in hoc sanctorum animae requiescunt. In hoc ergo nullus accipit requiem, nisi qui ingreditur sine macula, et operatur justitiam: qui immunis est ab omni labe peccati, et praecepta Dei inviolabiliter custodierit. Aliter: Aut quis requiescet in monte sancto tuo? Non prius in monte, et postea in tabernaculo: sed prius in tabernaculo, et ita in monte. Tabernaculum non est firma domus, tabernaculum non habet fundamentum: sed huc illucque mutatur, et cum transmigrante migrat: quia tabernaculum non habet fundamentum, sed est domus incerta: domus autem firma habet fundamenta. Mons pro vita aeterna ponitur.
 
 
-[0853D] {#pl.26.0853d}
+[853D] {#pl.26.853d}
 Qui ingreditur sine macula. Hoc est, sine mortalibus peccatis, quia sine minutis esse non possumus. Unde dicitur: Si dicimus quia peccatum non habemus, ipsi nos seducimus, et veritas in nobis non est. Vel aliter: Qui ingreditur sine macula. Videte quid praecipitur. Non dixit: qui pervenit ad finem sine macula, sed qui adhuc in itinere est, et maculam non habet. Dicere aliquis potest: Non habeo maculam, non feci malum. Non sufficit nobis malum non facere nisi fecerimus et bonum. Denique sequitur: Et operatur justitiam. Non dixit, operatur castitatem, operatur sapientiam, operatur fortitudinem. Et hae quidem virtutes optimae sunt. Sapientia nobis prodest, fortitudo nobis prodest, ut persecutionibus resistamus. Deinde temperantia et castitas nobis necessariae sunt, ne perdamus animas nostras. Justitia sola magna virtus est, et mater omnium. Dicat aliquis: Quomodo justitia major est caeteris virtutibus? Caeterae virtutes habentem delectant: justitia non delectat habentem, sed alios. Si sapiens sum, sapientia me delectat: si fortis sum, fortitudo mea me delectat: si fuero castus, castitas mea laetitia mea est. Caeterum justitia non prodest habentibus, sed caeteris miseris non habentibus. Vel aliter: Et operatur justitiam, hoc est custodit mandata, ut illud: Si vis ad vitam venire, serva mandata (Matt. XIX) .
 
 
-[0854B] {#pl.26.0854b}
+[854B] {#pl.26.854b}
 Qui loquitur veritatem in corde suo. Multi loquuntur veritatem in labiis, sed non in corde, qui videntur vera dicere, sed cor cum labiis non consonat. Aliter: Qui loquitur veritatem in corde suo, ut vera de veritate cogitet, qui est Christus: nec se assertionibus haereticis misceat, quae falsae semper inveniuntur ac vacuae. Unde Paulus dixit: Corde creditur ad justitiam; ore autem confessio fit ad salutem (Rom. X) . Qui non egit dolum in lingua sua. Non protulit dolose doctrinam catholicam ad decipiendum; sed quae locutus est ore, complevit opere. Ille dolose agit, qui aliud cogitat et aliud dicit: sicut propheta ait: Prohibe linguam tuam a malo, et labia tua ne loquantur dolum (Psalm. XXXIII) .
 
 
-[0854C] {#pl.26.0854c}
+[854C] {#pl.26.854c}
 Nec fecit proximo suo malum. Qui facit misericordiam, ipse est proximus. Christus Dominus fecit misericordiam, ut nos sua passione redimeret: cujus doctrinam nullus in malum vertat, sicut haeretici faciunt. Proximus noster, omnis homo Christianus est. Quod tibi non vis fieri, alii ne facias. Et alibi dicit: Diliges proximum tuum sicut teipsum. Et iterum dicit: Declina a malo, et fac bonum. Quidam putant proximum esse fratrem, aut vicinum, aut cognatum, aut consanguineum. Sed Dominus noster docet in Evangelio in ea parabola, ubi quidam descendit de Jerusalem in Jericho: Sacerdos transivit, Levita transivit, et non est misertus: Samaritanus transivit, et misertus est. Et interrogat postea Dominus, et dicit: Quis horum proximus fuit? Statim dicitur, qui bene fecit. Et infert Dominus: Ite, et vos similiter facite (Luc. X) . Omnes ergo homines nobis proximi sunt, et nulli debemus malum facere. Et opprobrium non accepit, etc. Numquam a suis vicinis, quasi noxius accusatur. Timentes autem Dominum glorificat. Non divites glorificat, non potentes, sed eos tantum qui Dominum timent. Et opprobrium non accepit adversus proximos suos. Opprobrium detractionis de fratre tunc non accepit, si prius non credit illa antequam probet. Ac si dicat: Qui ista custodit quae superius dixit, ille est sine macula, et operatur justitiam. Et iste habitat in tabernaculo, et requiescet in monte sancto tuo, hoc est, in vita aeterna.
 
 
-[0855A] {#pl.26.0855a}
+[855A] {#pl.26.855a}
 Ad nihilum deductus est in conspectu ejus malignus. In illius justi conspectu diabolus. Nam in Ecclesia quicumque malus est, in conspectu sancti pro nihilo computatur. Ad nihilum deductus est, quia apud talem sanctum pro nihilo habetur: dum angelus fuit, et refuga factus est; et sicut fuit factus ex nihilo, postea quam bona perdidit, redactus est ad nihilum. Et dum nihil est, fortissimi sancti non eum timent. Timentes autem Dominum magnificat. Vox Ecclesiae: Qui timent Dominum timore sancto, Dominus eos magnificat. Aliter ad sensum moralem: Timentes autem Dominum magnificat. Scit enim in his habitare Deum, sicut ait Dominus: Qui vos diligit, me diligit (Joan. XIV) .
 
 
-[0855B] {#pl.26.0855b}
+[855B] {#pl.26.855b}
 Qui jurat proximo suo, et non decipit. Iste jam minor est a perfectione, et si bona facit, quia et si pro juramento non decipit, tamen vituperantur pro illo praecepto quo dicitur: Non jurare omnino, neque per coelum, neque per terram: sit autem sermo vester: Est, est: Non, non. Quia ista sententia perfectorum est, non jurare (Matth. V) . Quia anima quando promittit Dei praecepta custodire, si proximus corpus est: tunc illum decipit, si hoc quod promittit, non observat. Qui pecuniam suam non dedit ad usuram. Etsi non peccet quis eo quod quantum dat, tantum recipit: tamen perfectio non est: quia dictum est: Frange esurienti panem tuum (Isai. LI) . Et beatius est magis dare, quam accipere (Act. X) . Usquequo ad ista pervenit, minor est a perfectione. Aliter: Pecunia Domini est praedicatio: multi nolunt illam donare, si exinde pretium non recipiunt. Tamen licet victum et vestitum de ipsa praedicatione accipere (sicut sanctus Paulus dicit): amplius exinde nihil habere, sicut dicit: Qui Evangelium praedicant, de Evangelio vivere (I Cor. IX) . Et Dominus ait: Dignus est operarius cibo suo (Matth. X) . Sed qui plus requirere voluerit, in usuram reputatur. Unde Paulus dicit: Si vobis spiritualia seminavimus, magnum est si vestra carnalia metamus (I Cor. IX) ? Ac si dicat: Non est magnum adversus illa spiritualia quae vobis annuntiamus: Habentes autem victum, his contenti simus (I Tim. VI) . Sicut enim visibilis pecunia prohibetur ad usuram dari, ne is qui commodat, magis spoliet: ita et verbum Dei, quod est magna pecunia, non tantum divitibus qui pascunt et munerant, verum etiam indigentibus et pauperibus gratis debet insinuari: Domino sic dicente: Gratis accepistis, gratis date (Matth. X) . Et munera super innocentem non accepit, ut non conturbent judicium veritatis, munera offerentes. Et aliter: Ne similis Judae efficiatur: qui, accepto argenti pondere, vendidit innocentem. Sicut propheta dicit: Qui excutit manus suas ab omni munere, iste in excelsis habitabit (Isai. XXXIII) .
 
 
-[0856A] {#pl.26.0856a}
+[856A] {#pl.26.856a}
 Qui facit haec, non commovebitur in aeternum. Haec omnia sicut allegorice retineri: ita et secundum litteram exposita custodiri debent in moribus. Quae si quis irreprehensibiliter custodierit, non solum a commotione aeterni judicis securus erit, verum et etiam ipsum montem tabernaculumque coeleste possidere merebitur in Christo Jesu Domino nostro; cui est honor et gloria cum aeterno Patre et Spiritu sancto in saecula saeculorum. Amen.
 
 ### PSALMUS XV.
@@ -601,308 +600,308 @@ PSALMUS XV.
 Tituli inscriptio ipsi David. Tituli inscriptio in tumulis, et in sepulcris est, quae mortuorum corpora tenent. Pro quo Aquila et Symmachus, humilem et simplicem immaculatumque posuerunt: significantes psalmum ad Christum proprie pertinere dicentem: Discite a me quia mitis sum et humilis corde, et mansuetus (Matth. XI) . Psalmus, ut diximus, regis nostri vocem, quam in assumpto homine profert, sine diminutione retinet deitatis missam a Patre. David, id est, ipse Christus. Iste psalmus ad passionem pertinet. Tres sunt tituli, qui scribuntur: unus, super tumulos mortuorum: alius, in liminibus civitatis, vel domorum: tertius, in victoria regis. Hic ergo de titulo victoriae regis dicit: sicut iste rex fuit, hoc est Christus, et fuit scriptum super caput ejus in pascha post victoriam, id est, post victum diabolum, redempto humano genere, tribus linguis: id est, Graece, Hebraice, et Latine. Unde et Pilatus dixit: Quod scripsi, scripsi. Et posuit super caput ipsius causam Christi: Hic est rex Judaeorum (Matth. XXVII) .
 
 
-[0856B] {#pl.26.0856b}
+[856B] {#pl.26.856b}
 Conserva me, Domine, quoniam in te speravi. Vox Christi ad Patrem in passione, in persona hominis assumpti. Ac si dicat: A Patre, a quo exivi, in passione custodiar: quia tu es spes mea. Dixi Domino, Deus meus es tu. Ostendit se hominem in humilitate carnis, cum aequalis sit in omnipotentia majestatis: quia si dixisset, Dominus meus es tu: Filium minorem demonstrasset, Patrem majorem. Propterea dixit: Dixi Domino, Deus meus es tu: quia in divinitate aequalis est Patri. Quia bonorum meorum non indiges. Eamdem lineam et in Job scriptam legimus. Quid prodest, si tu simplicem facias viam tuam? Universa igitur bona quae Dominus secundum formam servi in carne monstravit: non Patri prosunt, sed generi humano. Quoniam bonorum meorum non eges. Vox Christi. Quae sunt bona Christi? Hoc est, incarnatio, passio, resurrectio, et redemptio nostra. Vel aliter: Bona sunt, coeli et quae in eis sunt, et terra bona, et quae in ea sunt, quae Deus creavit. Haec Pater nec postquam facta sunt, indiguit: nec antea. Ista Patri non sunt opus, nec necessaria. Sed cui?
 
 
-[0856D] {#pl.26.0856d}
+[856D] {#pl.26.856d}
 Sanctis qui in terra sunt ejus. Istis haec omnia sunt necessaria. In terra sunt ejus, id est, in Ecclesia. Mirificavit omnes voluntates suas inter illos. Christus per sanctos suos mysteria sua mirificavit: hoc est: magnificavit.
 Multiplicatae sunt infirmitates eorum: postea acceleraverunt. Gentes de quibus nunc Ecclesiam congrego: antequam idola eorum multiplicarentur, Deum naturaliter noverant. Sed postquam multiplicata sunt idola, quod Septuaginta infirmitates interpretati sunt: relinquentes ea, ad me celerrime sunt reversi.
 
 
-[0857A] {#pl.26.0857a}
+[857A] {#pl.26.857a}
 Non congregabo conventicula eorum de sanguinibus. Quia spiritualis est religio novi Testamenti. Nec memor ero nominum eorum per labia mea. Mutamur quippe in lavacro: et ex filiis hominum, vocamur Filii Dei. Nec memor ero nominum eorum per labia mea. Vox Christi. Nec memor ero istorum apostolorum nominum, quae prius ante fidem habuerunt, quando infidelitatem habuerunt. Illa non recordabor: quia crescentibus meritis, nomina addita sunt nova, sicut Abraham, sicut et Sara, sicut Petro, et reliquis, quia antea servi peccati, sed postea amici: sicut Dominus dixit: Jam non dicam vos servos, sed amicos (Joan. XV) . Et sanctus Paulus fuerat, quando dicebat: Fuimus aliquando et nos stulti, et increduli sicut et caeteri; sed misericordiam Dei consecuti sumus (Tit. III) . Et iterum: Sed abluti estis; sed sanctificati estis (I Cor. VI) .
 
 
-[0857B] {#pl.26.0857b}
+[857B] {#pl.26.857b}
 Dominus pars haereditatis meae. Vox Christi ad Patrem. Haereditas Christi, Ecclesia est, et Dominus est pars corporis sui. Pro parte hominis assumpti dicit: quia ille accepit de nostro humanitatem, et nos de suo immortalitatem. Et calicis mei. Quare dixit calicem? Quia per calicem accipit unusquisque juxta mensuram: sed Christus plusquam membra sua: ut ait Paulus: Qui est primogenitus in multis fratribus (Rom. VIII) . Tu es qui restitues haereditatem meam mihi. Hoc est quod in Evangelio dicitur: Nemo venit ad me, nisi Pater meus traxerit eum ad se (Joan. VI) . Secundum historiam, Christi haereditas Judaei fuerunt, ad quos Christus venit. Sed tunc dissipata est, quando eum crucifixerunt: sed restituetur in futuro, cum plenitudo gentium subintraverit. Aliter: Restituet Deus Pater haereditatem Christi, quando electos suos, corpus sanctae Ecclesiae ad illam integritatem attraxerit, ut post resurrectionem acceptis corporibus suis, incorrupti et immortales vivant: quia illam immortalitatem in Adam perdiderunt.
 
 
-[0857C] {#pl.26.0857c}
+[857C] {#pl.26.857c}
 Funes ceciderunt mihi in praeclaris. In optimis. Pro uno Israel, universi orbis haereditatem consecutus. Funes in haereditate dantur: quia quod dixit, ceciderunt mihi in praeclaris, tantumdem est, ac si dicat, in patriarchis, et prophetis atque apostolis: vel quoscumque advocaverit Pater, Christus secum recipit. Propterea dixit, in praeclaris, sanctis vel apostolis.
 
 
-[0857D] {#pl.26.0857d}
+[857D] {#pl.26.857d}
 Benedicam Dominum qui tribuit mihi intellectum, Vox capitis cum membris. Tribuit intellectum discernendi inter bonum et malum: inter sensum et litteram: inter Deum et proximum: inter lucem et tenebras. Benedicam Dominum qui mihi tribuit intellectum. Qui sapientia Dei est, non indiget ipsa sapientia: sed secundum illud accipiendum quod in Evangelio dicitur: Jesus proficiebat aetate, sapientia et gratia coram Deo et hominibus (Luc. II) . Insuper et usque ad noctem increpuerunt me renes mei. Noctem, tempus significat passionis: in quo interiori erudita est divinitate humana fragilitas. Insuper et usque ad noctem increpuerunt me renes mei. Delectationes carnales tunc me increpant, quando mihi suggerunt ut peccem, quando delectatur caro. Sed nisi tu fuisses a dextris, forsitan infirmarer.
 
 
-[0858A] {#pl.26.0858a}
+[858A] {#pl.26.858a}
 Providebam Dominum in conspectu meo semper. Filius Patrem, Ecclesia Christum. Quoniam a dextris est mihi ne commovear. Ac si dicat: Si tu non fuisses a dextris, forsitan commotus essem de fide ad infidelitatem, de bono ad malum.
 Propter hoc laetatum est cor meum, etc. Propter resurrectionem laetatus sum, quia per eam liberatus est mundus. Aliter: Propter hoc laetatum est cor meum, et exsultavit lingua mea. Propter istud, quod me adjuvas, cor meum laetatur, lingua mea praedicat. Insuper et caro mea requiescet in spe. Vox Christi. Pro persona corporis requiescit in spe. Ac si dicat: Ecclesia, quae est caro mea, modo requiescit in spe. Id est, in spe resurrectionis: ut ubi caput praecessit, membra sequantur.
 
 
-[0858B] {#pl.26.0858b}
+[858B] {#pl.26.858b}
 Quoniam non derelinques animam meam in inferno. Non derelinques: quia propterea illuc descendit, ut electos suos exinde ejiceret, et diabolum ligaret. Diabolus antea se taliter jactabat, ut omnia regna mundi haberet, sed modo non solum illum tenere non potuit, sed potius a Christo ligatus perhibetur. Nec dabis sanctum tuum videre corruptionem. Quomodo dicit: Non dabis videre corruptionem: dum alibi dicit: Quae utilitas in sanguine meo dum descendero in corruptionem (Psal. XXV) ? Non de corruptione corporis Christi in sepulcro dicit; sed de caeterorum sanctorum.
 
 
-[0858C] {#pl.26.0858c}
+[858C] {#pl.26.858c}
 Notas mihi fecisti vias vitae. Vox capitis pro corpore. Viae vitae, mandata Christi sunt: ut scriptum est: Si vis ad vitam ingredi, serva mandata (Matt. XIX) . Adimplebis me laetitia cum vultu tuo. Tunc erit plena laetitia, cum adunatum fuerit corpus Ecclesiae in regnum Dei: hoc est, cum tradiderit regnum Deo Patri suo: tunc erit Deus omnia in omnibus. Delectationes in dextera tua usque in finem. Dextera Patris, Filius est. Delectatio vitae aeternae in dextera: id est, in prosperitate quae Filio datur: usque in finem: ac si dicat, sine fine: quia finis legis Christus est ad justitiam omni credenti: quia plenitudo legis charitas, et finis praecepti charitas. Aliter: Delectationes in dextera tua usque in finem. In illa delectabili potentia tua qua tecum sancti sunt regnaturi, quae nullo fine concluditur. Unde eos deprecamur ut ab his nequaquam disjuncti, si non meremur vestiri gloria, non excludamur a venia. Tibi est enim cum aeterno Patre et Spiritu sancto honor et gloria in saecula saeculorum. Amen.
 
 ### PSALMUS XVI.
 
 
-[0858D] {#pl.26.0858d}
+[858D] {#pl.26.858d}
 PSALMUS XVI.
 Sextus decimus psalmus orationem continet personae Dominicae conjuncto sibi corpore, quod est Ecclesia. Oratio David. Ad tres personas intelligitur. Haec oratio in quatuor psalmis habetur. Iste psalmus cantatur ex persona Christi contra Judaeos: et ex persona Ecclesiae contra haereticos. Exponunt Hebraei, quod quando psalmum David cantavit, quia dixit: Exaudi, Domine, justitiam meam: pro ipsa praesumptione qua se exaudiri pro sua justitia jactabat, cecidisset in crimen.
 
 
-[0859A] {#pl.26.0859a}
+[859A] {#pl.26.859a}
 Exaudi, Domine, justitiam meam. Juxta LXX, Deus justitiae, vel Deus justus natura. Nam, Exaudi, Deus, justitiam 4 meam: hic persona Christi datur intelligi. Exaudi, Deus, justitiam meam: vox Christi in passione, et vox Ecclesiae in tribulatione. Vel justitiam dicit Ecclesia suam, et non suam: Quid [ Fort. quia] suam, si implet mandata Dei in opere. Non suam: quia a Deo datur, non a se. Exaudi, Deus, justitiam meam: quia tibi usque ad mortem obediens fui. Intende deprecationem meam. Differentia est inter orationem et deprecationem. Oratio sanctorum est pro devotis, ut perseverent in bono. Deprecatio, pro peccatis suis, vel aliorum. Totius est deprecatio.
 
 
-[0859B] {#pl.26.0859b}
+[859B] {#pl.26.859b}
 Auribus percipe orationem meam. Hoc est, in hoc quod rogo, auribus percipe orationem meam. Orat enim non diminutio deitatis, sed infirmitas carnis. Non in labiis dolosis. Sed per puritatem quae tibi est placita.
 De vultu tuo judicium meum prodeat. Non in labiis dolosis. Ac si dicat: Exaudi orationem meam, quia ex toto corde oro: non sicut illi qui in labiis dolosis, quia aliud loquuntur, et aliud habent in corde, sive haeretici, sive Judaei. De vultu tuo judicium meum prodeat, non in labiis dolosis. Vox Christi ad Patrem. Quia qui labia habent dolosa, me judicant, sed illos tu judica in futuro. Propheta non optando, sed pronuntiando dicit. Hoc ostendit quod facturus est Dominus in judicio. Oculi mei videant aequitatem. Oculi Christi, sancti praedicatores, videant, id est, intelligant, aequitatem, id est, aequalitatem, ut justitiam quam praedicant, opere impleant.
 
 
-[0859C] {#pl.26.0859c}
+[859C] {#pl.26.859c}
 Probasti cor meum, Deus, et visitasti nocte. Etiam in angustiis me probasti: quia tristis, et velut in quadam pressura sum noctis tenebrosae. Probasti cor meum, Deus. Vox Christi ad Patrem. Probasti Christum in passione, et Ecclesiam in tribulatione. Igne me examinasti. Id est, per ipsam tribulationem peccata mea confudisti. Et non est inventa in me iniquitas. Ut non loquatur os meum opera hominum. Qualia sunt opera hominum? Vanitates quas ipsi amant: vel diversa negotia, ista sunt hominum opera: sicut in Evangelio Dominus dicit (Matth. XXI) . Quod si de verbo otioso redditur ratio: quanto magis de operibus hominum, quae ex ipso sensu studiose loquuntur.
 
 
-[0859D] {#pl.26.0859d}
+[859D] {#pl.26.859d}
 Propter verba labiorum tuorum ego custodivi vias duras. Propter praedicationem et propter ea quae promittuntur in coelis, custodivi vias duras. Quomodo dicit hic duras, dum in Evangelio dicitur: Jugum meum suave est, et onus meum leve (Matt. XI) ? Suave est volentibus: durum est nolentibus. Quamvis durum videatur esse ad sanctos propter corporalem tribulationem, tamen suave est: quia habent spem vitae aeternae: Vel aliter: Propter verba labiorum tuorum ego custodivi vias duras. Ac si dicat: Timens futura supplicia, quae legis transgressoribus comminatus es, duris me laboribus exercui, et subjeci corpus animae potestati.
 
 
-[0860A] {#pl.26.0860a}
+[860A] {#pl.26.860a}
 Perfice gressus meos in semitis tuis. Sensus meos in mandatis tuis perfice. Vox Ecclesiae. Quia a Deo est incipere, et a Deo est finire. Gressus, sensus. Ut non moveantur vestigia mea. Ab his quorum moti sunt pedes: id est, quicumque male fecerunt.
 Ego clamavi, etc. Quare dixit, clamavi? Quia credidit per fidem: propterea dixit, Ego clamavi. Inclina aurem tuam mihi, etc. Christus aurem inclinat, quando exaudire dignatur. Per similitudinem infirmi rogat, qui in lecto est, ut veniat medicus, et sanet infirmitates suas. Sic et genus humanum infirmum erat: quando jacebat in lecto: id est in peccato. Rogabat ut veniret verus medicus, qui est Christus in carne, et sanaret languores suos.
 
 
-[0860B] {#pl.26.0860b}
+[860B] {#pl.26.860b}
 Mirifica misericordias tuas, Domine, etc. Numquid antea non fuerant mirificatae? Sed tunc mirificavit misericordias suas: quando per sanctos apostolos et sanctos suos infirmitates curabat.
 A resistentibus dexterae tuae. Salvos facis a resistentibus dexterae tuae tripliciter: daemones, Deum: Judaei, Christum: haeretici, Ecclesiam. Custodi me, Domine, ut pupillam oculi. Vox Ecclesiae. Oculus intelligitur corpus Ecclesiae, et pupilla humilitas Christi, per cujus exemplum vivimus, et videmus. Hoc supplicat Ecclesia, ut possit illam humilitatem observare quam Christus docuit. Quia si per pupillam non custoditur oculus, nequaquam videt. Quia oculi praedicatores intelliguntur, per pupillam sensus spiritualis. Hoc rogat corpus Christi quae est Ecclesia, ut custodiatur sensus praedicatorum, qui est oculus: ne rapiatur in infidelitate haereticorum.
 
 
-[0860C] {#pl.26.0860c}
+[860C] {#pl.26.860c}
 Sub umbra alarum tuarum protege me. Umbra duabus rebus constat: lumine et corpore. Per lumen, divinitas: per corpus, humanitas intelligitur. Unde et Mariae dicitur: Spiritus sanctus superveniet in te, et virtus Altissimi obumbrabit tibi (Luc. I) . Sub ista umbra protege me, ut me non rapiat milvus. Et sub duabus Testamentorum alis: id est, ipsorum doctrinis quibus vivitur, et custoditur, ac tegitur sicut gallina: quia per gallinam intelligitur sapientia Dei Patris. Quia sicut gallina sub alis pullos suos abscondit propter milvos: sic et sapientia divina, et duae alae, quae sunt duo testamenta, protegunt Ecclesiam a milvo: hoc est, a diabolo. A facie impiorum qui me afflixerunt. Judaei Christum in passione, et haeretici Ecclesiam.
 
 
-[0860D] {#pl.26.0860d}
+[860D] {#pl.26.860d}
 Inimici mei animam meam circumdederunt. Judaei Christum in passione. Animam dixi [ F. dixit], non corpus: quia diabolus in anima intrinsecus nescit quid cogitet homo, nisi per exteriores motus intelligat, et in quo unumquemque delectari videt, diversas suggestiones infert. Istud ad Ecclesiam pertinet, Adipem suum concluserunt. Quid per adipem, nisi malitia Judaeorum designatur? Quae in veteri Testamento adipem manducare prohibetur: quia cor eorum incrassatum erat. Unde dixit in Cantico Deuteronomii: Incrassatus est dilectus, et recalcitravit (Deut. XXXII) . Quare? Quia incrassatus erat de malitia, et recalcitravit: quia nolebat mandata Dei observare. Dilectus a Deo fuit populus Judaicus: quia manna divinum pluit illis: quod ad nos pertinet, quia manducamus Christum. Sed Judaei contempserunt semetipsos: hoc est, obligaverunt se in malitia. Os eorum locutum est superbiam. Os impiorum: quia contra Christum, et contra Ecclesiam faciunt.
 
 
-[0861B] {#pl.26.0861b}
+[861B] {#pl.26.861b}
 Projicientes me nunc circumdederunt me: oculos suos statuerunt declinare in terram. Quando Christus passus est, omnis terra tremuit, et sidera obscurata sunt, et petrae scissae sunt. Sed Judaei oculos in terram statuerunt, quia hominem solum existimaverunt, et divinitatem non intellexerunt. Vel oculos suos in terram statuerunt: quia de terrenis actibus cogitabant, sed de coelestibus non meditabantur.
 Susceperunt me sicut leo paratus ad praedam, etc. Sicut leo paratus est ad praedam: sic susceperunt Judaei Christum in passione. Et sicut catulus leonis. Leo, diabolus: catulus, filius ejus Antichristus. Vel aliud. Leo, diabolus: et filii ejus, Judaei. In absconditis, in eorum cordibus, quasi in obscuro. Diabolus, vel membra illius in quibus diabolus habitat, appellantur loca abscondita.
 
 
-[0861C] {#pl.26.0861c}
+[861C] {#pl.26.861c}
 Exsurge, Domine, praeveni eos, etc. Vox Christi loquitur ad divinitatem, ut praeveniat animae suae, ne rapiatur a principe diabolo, quod ita et fecit. Praevenit eum, et alligavit, et ad infernum deduxit. Veniebat diabolus aliquid de suo requirere in Christo, sed in eo nihil invenit, ut dixit in Evangelio: Venit princeps hujus mundi, et in me non invenit quidquam (Joan. XIV) . Et sancta Ecclesia rogat antequam supplantetur a diabolo, et in ejus insidiis, qui sunt haeretici: ut veniat catholicus noster, qui est Christus, et subvertat astutias inimici, id est, supplantet. Erue animam meam ab impio, gladium tuum ab inimicis manus tuae. Oro, gladium manus tuae erue ab inimicis tuis, inimicus enim accepit potestatem ut propter peccata nos puniat. Quos tradidi Satanae, ut discant non blasphemare, ait Apostolo (I Tim. I) . Erue animam meam ab impio. Vox Christi ad Deum Patrem loquitur: hoc est, erue animam meam a diabolo. Et vox Ecclesiae ad Christum hoc rogat, ut liberetur a diabolo, vel ab haereticis, et ab unoquoque homine malo. Frameam tuam ab inimicis manus tuae. Framea de Christo, et de Ecclesia intelligitur. Framea Dei Patris, anima Christi est, de qua facit justam vindictam. Diabolus framea ejus est, de qua framea vindictam facit in mundo.
 
 
-[0862A] {#pl.26.0862a}
+[862A] {#pl.26.862a}
 Domine, a paucis a terra divide eos, etc. Vox Ecclesiae. A paucis, a terra. Vult Ecclesia separari a carnalibus, et a zizania, et a paleis ante diem judicii: sed sine causa: quia a Deo accepit responsum, sicut Dominus dixit in Evangelio: Sinite utraque crescere usque ad messem (Mat. XIII) : hoc est, usque in diem judicii. Quia hic Ecclesia commixta est cum peccatoribus: rogat pro illis qui praedestinati sunt, ut veniant, et separentur ab illis qui non sunt praedestinati, ut dicitur: Multi vocati, pauci vero electi (Mat. XXII) . Supplanta eos qui in impietate sunt; ut hic emendari debeant, aut in futuro supplantentur in vindicta. De absconditis tuis adimpletus est venter eorum. Tripliciter hic intelligitur venter. Venter, castitas, intelligitur, ut dicit 5 Eucherius. Et angelorum venter repletus fuit mysteriis Dei antequam cecidissent, et Judaeorum venter de mysteriis legis, et haereticorum venter de mysteriis Ecclesiae.
 
 
-[0862B] {#pl.26.0862b}
+[862B] {#pl.26.862b}
 Saturati sunt filiis. Judaei saturati sunt: quia multiplicati sunt in procreatione filiorum, et in rebus saeculi. Quando dicit, 6 saturati sunt porcina, hoc Judaeorum immunditiam designat. Dimiserunt reliquias suas parvulis suis. Hoc est illam justam vindictam quae illis debetur. Reliquerunt reliquias suas parvulis suis; hoc est, quando dixerunt: Sanguis ejus super nos, et super filios nostros (Mat. XXVII) . Et haereticorum filii similiter condemnationem habebunt. Qui sunt reliquiae eorum? Ipsorum discipuli, qui de illa mala doctrina eorum regenerati sunt. Saturati sunt filiis, et reliquerunt residua parvulis suis. Propter ambiguitatem verbi, quidam pro filiis, porcinam scriptum arbitrantur, quod Symmachus, Hebraeam exprimens veritatem, transtulit, saturabuntur filiis, et relinquent residua parvulis suis. Saturati sunt filiis, et dimiserunt reliquias suas, immunditiam, et iniquitatem: conculcantes margaritas sermonum tuorum. Et dimiserunt reliquias suas parvulis suis, clamantes: Sanguis ejus super nos et super filios nostros.
 
 
-[0862C] {#pl.26.0862c}
+[862C] {#pl.26.862c}
 Ego autem cum justitia apparebo in conspectu tuo. Vox Ecclesiae. Cum justitia: hoc est, mandata tua adimplere. Apparebo in conspectu tuo: hoc est, in praesentia tua in futuro. Satiabor. Coelesti refectione. Cum apparuerit gloria tua. Filius tuus, qui est salus, et vita, et Sanctorum omnium gloria: quia Christus et salus, et gloria dicitur. Ego autem in justitia apparebo, devicta morte. In conspectu tuo satiabor, coelos ascendens. Cum apparuerit gloria tua, sanctis et electis tuis qui per me crediderunt: quia meum est quod illis est praestitum. Nam ego in illis sum, et ipsi in me tecum. Nos vero a te redempti, Domine Jesu, tantam potentiam pietatemque cernentes, supplices exoramus, ut examinati divino igne, non simus humanorum operum detractores, sed in te stabiles fixique tuam gloriam jugiter extollamus in opere, proferamus in fide, laudemus in voce. Amen.
 
 ### PSALMUS XVII.
 
 
-[0863A] {#pl.26.0863a}
+[863A] {#pl.26.863a}
 PSALMUS XVII.
 In finem, pro puero Domini David: quae locutus est Domino verba cantici hujus, in die qua eripuit eum Dominus de manu omnium inimicorum ejus, et de manu Saul. Totus hic psalmus sub persona David ad Christum pertinet. David Christi typum tenet, qui est manu fortis, de cujus semine est noster David, qui est Christus. Puero Domini, hoc est, Dei Patris, sicut ait propheta. Magnum est tibi vocari filium meum. Etenim ecce ego, et pueri mei quos dedit mihi Deus. Et propheta Isaias: Puer datus est nobis, filius natus est nobis. Quae locutus est Domino verba cantici hujus. Et David secundum historiam cantavit istud canticum cum persequeretur ab inimicis, et Christus, qui est caput nostrum, et ad Patrem cantavit in passione: Ecclesia in persecutione. Eripuit eum Dominus: hoc est, et David a persecutione Saul, et Christum in passione Deus Pater eripuit de manu inimicorum; hoc est, de manu Judaeorum, et de manu Saul. Saul appetitio interpretatur, quia contra voluntatem Dei expetierunt eum regem. Iste Saul typum diaboli gessit. Isti inimici membra diaboli sunt: id est, Judaei qui persecuti sunt Christum, et daemones, vel membra eorum qui persequuntur Ecclesiam.
 
 
-[0863B] {#pl.26.0863b}
+[863B] {#pl.26.863b}
 Diligam te, Domine, virtus mea. Alii dicunt, fortitudo mea, sed unum est virtus, et fortitudo. Totus hic psalmus sub persona David, ad Christum pertinet: qui est vera fortitudo. Diligam te, virtus mea. Vox Christi. Virtus mea: hoc est, divinitas: virtus hominis assumpti. Et Ecclesia virtus Christi est, qui dicit: Diligam te, Domine. Si vox Christi est, cum sint unum, una et substantia divinitatis, quia dictum est: Una potestas, una voluntas, una majestas Patris, et Filii, et Spiritus sancti: quomodo dicit, diligam te, Domine. Pater dicitur eo quod habet filium, et Filius dicitur eo quod habeat patrem. Spiritus sanctus nec Pater est, nec Filius, sed dilectio quam habet Pater in Filio, et Filius in Patre. Unde Paulus apostolus dixit: Quia charitas Dei diffusa est in cordibus nostris per Spiritum sanctum qui datus est nobis (Rom. V) . Dominus firmamentum meum. Vox Christi, et vox Ecclesiae. Firmamentum, sicut ait propheta; turris fortitudinis a facie inimici (Ps. LX) . Et refugium meum. Vox Christi, et vox Ecclesiae. Refugium Christi in Patre, et refugium Ecclesiae in Christo. Et liberator meus, in tribulatione.
 
 
-[0863D] {#pl.26.0863d}
+[863D] {#pl.26.863d}
 Deus meus, qui me creasti. Adjutor meus, de necessitatibus. Sperabo in eum, in ipsum totam spem ponam.
 Protector meus, qui me protegis, vel defendis. Et cornu salutis meae. Cornu salutis: quia infirmitatem nostram confortavit. Quia ante adventum Christi Ecclesia infirmata erat per peccatum, sed postea confortata per Christum, sicut ait propheta: Erexit cornu nobis salutis nostrae (Luc. I) . Ac si dicat: Dedit nobis regnum forte, ut illud: Et fecit nos regnum Deo Patri suo (I Thess. II) . Non ergo in cornu illud superbiae, sed in cornu salutis tuae, adjutorium habere confido. Susceptor meus. Susceptus est Christus a Patre in humanitate, et Ecclesia suscipitur in fide.
 
 
-[0864A] {#pl.26.0864a}
+[864A] {#pl.26.864a}
 Laudans invocabo Dominum. Justi laudant: quia de omnibus malis liberavit eos, pro eo quod sequitur: Et ab inimicis meis salvus ero. Invocavi Dominum. Christus invocavit Deum Patrem. Ecclesia Christum. Et ab inimicis meis salvus ero, Christus a Judaeis, et Ecclesia ab haereticis.
 Circumdederunt me gemitus mortis. Vox Christi, et vox Ecclesiae. Circumdederunt Christum illi qui in inferno gemebant, qui in inferno erant, et Ecclesia similiter. Et torrentes iniquitatis conturbaverunt me. Torrentes aquas dicit quae pertranseunt. Torrens dicitur qui non de fonte neque de viva aqua, sed a pluviis, vel de montibus in valles descendit, et in mare vadit. Quid per torrentes, nisi universas gentes significat, quae per montem carnis in mare istud descendunt? Unde scriptum est: Generatio vadit et generatio venit (Eccles. I) : Et aliter. Et torrentes iniquitatis conturbaverunt me. Turbae iniquorum, quae sicut torrentes in hyeme intumescunt, protinus defluentes.
 
 
-[0864B] {#pl.26.0864b}
+[864B] {#pl.26.864b}
 Dolores inferni circumdederunt me. In die detrahentium, quae mortem infernalem operantur. Praevenerunt me laquei mortis. Praevenerunt Christum inimici in passione ante vindictam crucis, laqueis mortis, quos mihi adversarii intendebant.
 
 
-[0864C] {#pl.26.0864c}
+[864C] {#pl.26.864c}
 Et in tribulatione mea invocavi Dominum. Humanitas invocavit divinitatem, et Ecclesia Christum: non oris voce, sed cordis. Et ad Deum meum clamavi, et exaudivit de templo sancto suo vocem meam. Templum corpus dominicum, ubi exaudita est humanitas a divinitate, et Ecclesia similiter a Christo. In templo, in sancta Ecclesia. Et aliud. In corde meo quod sanctificavit: in quo templo sancto inhabitat. Et clamor meus in conspectu ejus introivit in aures ejus. Aures ejus: hoc est, vis auditionis. Vis fortitudo est, qua sancti fortiter deprecantur, quia dictum est, Regnum coelorum vim patitur, et violenti diripiunt illud.
 
 
-[0864D] {#pl.26.0864d}
+[864D] {#pl.26.864d}
 Commota est, et contremuit terra. Secundum historiam factum fuit: quando Moyses accipit legem in monte Sina. Terra tremuit, quod praefiguravit passionem Christi, quia in passione Christi omnis terra tremuit, quando nova lex data est populo Christiano. Aliter: Commota est terra, quando de infidelitate ad fidem venerunt, et credentibus terrenis, factum est coelum. Fundamenta montium conturbata sunt, et commota sunt. Hic montes superbi intelliguntur. Fundamenta eorum, daemones sunt: sicut et fundamenta sanctorum, prophetae et apostoli sunt. Unde dicit sanctus Paulus: Aedificati super fundamenta prophetarum, et apostolorum: Fundamenta montium conturbata sunt, et commota sunt (Ephes. II) , eorum superbia qui in hoc mundo confidunt. Quoniam iratus est eis Deus. Hoc est, eis montibus, vel persecutoribus: dissipans spem mundialium voluptatum.
 
 
-[0865A] {#pl.26.0865a}
+[865A] {#pl.26.865a}
 Ascendit fumus in ira ejus, etc. Fumus ex duabus rebus fit: ex igne et aqua. Per fumum, lacrymae excitantur, et per ignem compunctio cordis intelligitur, et per lacrymas, aqua. Carbones succensi sunt ab eo. Quid per carbones, nisi bonae naturae genus humanum, exstinctum per Adam, in adventu Christi illuminatum per baptismum sive per poenitentiam designatur? Exstinguuntur carbones ab aqua, quae est cupiditas: et illuminantur per gratiam, quae est Spiritus sanctus.
 
 
-[0865B] {#pl.26.0865b}
+[865B] {#pl.26.865b}
 Inclinavit coelos et descendit. Hoc est, quod in alio psalmo ait: Descendit sicut pluvia in vellus (Psalm. LXXI) : quia humilem se nobis, et in forma servi occultum praebuit, et latentem. Vel aliud: Coeli, angeli inclinati sunt, quando Gabriel ad Mariam venit, et descendit Christus, et venit in carnem. Vel aliter: Coeli, sancti apostoli, vel imitatores eorum. Inclinaverunt ab altitudine: hoc est, de contemplatione, ut doceant brutos, infirmos in Ecclesia propter compassionem proximorum. Vel ad conjugatos, ut sanctus Paulus ait: Vir reddat debitum uxori, et uxor similiter viro (I Cor. VII) . Et caligo sub pedibus ejus. Invisibilem substantiam Dei, et judiciorum occulta significat. Vel aliud: Et caligo sub pedibus ejus. Caligo: hoc est, profunditas Scripturarum: quam dedit Deus pedibus suis, qui sunt sancti sui: id est, Ecclesiae suae: quia in sensu sanctorum ibi est profunditas Scripturarum, et Christus super illos praesidet.
 
 
-[0865C] {#pl.26.0865c}
+[865C] {#pl.26.865c}
 Et ascendit super Cherubim. Hoc est, super plenitudinem scientiae, Christus ascendit cum corpore suo super omnes angelos, et archangelos. Cherubim, interpretatur, plenitudo scientiae, quae est charitas: quia plenitudo legis est dilectio, hoc est charitas. Christus super hoc ascendit, sicut in Evangelio ipse Dominus dicit: Majorem charitatem nemo habet, quam ut animam suam ponat quis pro amicis suis (Joan. XV) . Quod ita Christus fecit, qui animam suam pro amicis dedit. Et volavit, etc. Secundum historiam quod prius est, volavit super pennas ventorum: quia velocior est ventus omnibus creaturis, et Dominus velocior est vento, quia penetrat usque ad fines terrae, et omnia suaviter disponit. Quia ultra ventum ipse est, ideo velocior. Et ad moralem sensum: animam significare voluit vento. Sicut ventus iste invisibilis est, ita et anima. Ventus movet corpus, et anima movet corpus similiter. Sed cur ventum appellavit animam? Hoc est, quia Deus insufflavit in Adam. Non quod corporalis sit Deus Pater; sed tunc insufflavit, quando animam dedit, ut ait, propheta: Tu, Domine, creas omnem flatum (Isai. LVII) . Per haec intelligimus omnes animas a Deo esse creatas. Et volavit: volavit super pennas ventorum: hoc est, virtutes sanctarum animarum, quia Christus velocior est vento, et levior quam anima, et praecelsior angelis et sanctis.
 
 
-[0866A] {#pl.26.0866a}
+[866A] {#pl.26.866a}
 Posuit tenebras latibulum suum, etc. Latibulum seipsum dixit in Scripturis. In circuitu ejus tabernaculum ejus. Christus in Maria quasi sponsus in thalamo, et corpus Mariae quasi tabernaculum. Tenebras dicit: eo quod nobis obscura est Incarnatio, vel Nativitas ejus. Tenebrosa aqua in nubibus aeris. Nubes prophetae sunt: et aqua, doctrina eorum, quia obscurae sunt Scripturae prophetarum. Quia sicut nubes pluviam portant, et terram aridam irrigant, sic et prophetae per eorum doctrinam irrigant corda arida.
 Prae fulgure in conspectu ejus nubes transierunt. Fulgura, illuminatio Spiritus sancti. Ipse nubes scilicet prophetae, transierunt in Judaeis ad gentes, Spiritu sancto gubernante. Per fulgura ignis, compunctio cordis intelligitur. Grando, et carbones ignis. In grandine, verbera: in igne, charitatis accensio ostenditur: quibus fidelium corda moventur ad cognoscendum Deum.
 
 
-[0866B] {#pl.26.0866b}
+[866B] {#pl.26.866b}
 Et intonuit de coelo Dominus. Per sanctos suos intonuit: quasi de coelo per justorum corda evangelizavit. Et Altissimus dedit vocem suam. Per evangelistas malitiam humanam disperdidit. Altissimus vocem suam dedit: hoc est, praedicationem, ut ait propheta: Vox tonitrui tui in rota (Psal. LXXVI) , id est, praedicatio eorum in toto mundo.
 Et misit sagittas suas, et dissipavit eos. Misit verba sua sancta quasi sagittas, quae pleniter et malis, et bonis praedicant. Bonos remunerat Deus, si faciunt: et malos conterit, si audiunt, et non faciunt. Unde sanctus apostolus ait: Alii quidem sumus odor vitae in vitam, et alii odor mortis in mortem (II Cor. II) . Odor vitae sunt his, qui audiunt et faciunt; et odor mortis sunt his qui audiunt et non faciunt. Quia praedicatores nesciunt qui sunt praedestinati; tamen fiducialiter praedicant. Et fulgura multiplicavit, et conturbavit eos. Fulgura, miracula, atque claritas virtutis suae. Conturbavit illos. Per illa miracula apostolorum compuncti sunt, et illi qui dixerunt ad Petrum; Quid faciemus, viri fratres? Et ille: Poenitentiam, inquit, agite: et baptizetur unusquisque vestrum (Act. II) .
 
 
-[0866C] {#pl.26.0866c}
+[866C] {#pl.26.866c}
 Et apparuerunt fontes aquarum. Fontes apostoli, quasi aquis de uno fonte potati sunt. De uno fonte qui est Christus, satiati fuerunt apostoli, sicut in Evangelio dixit. Qui biberit aquam quam ego dabo ei non sitiet in aeternum (Joan. IV) . Et aliter: Fontes aquarum, illi, qui per baptismi sacramentum facti sunt peccatoribus fons aquae vivae salientis in vitam aeternam. Et revelata sunt fundamenta orbis terrae. Prophetae atque apostoli super quos omnium Ecclesiarum fundamenta locantur. Revelata sunt fundamenta orbis terrae, secundum historiam, quando in passione velum templi scissum est desursum usque deorsum, et illa quae in templo erant apparuerunt. Et ad sensum de littera sensus spiritualis, quia quod ibidem latebat in figura, omnibus patuit per mysteria.
 
 
-[0867A] {#pl.26.0867a}
+[867A] {#pl.26.867a}
 Ab increpatione tua, Domine, ab inspiratione spiritus irae tuae. Ab increpatione tua, Domine, cum diceres: Nisi vos filius liberaverit, moriemini in peccatis vestris (Joan. VIII) . Ab inspiratione spiritus irae tuae, promittens in his appropinquare regnum Dei.
 Misit de summo et accepit me. Vocando me. Et assumpsit me de multitudine aquarum. Adversantium populorum. Vel aliter: Misit de summo, et accepit me, et assumpsit me de multitudine aquarum. Deus Pater misit Filium suum, sicut dictum est: Verbum caro factum est, et habitavit in nobis (Joan. I) . Misit sponsus ad sponsam: verum sponsum junxit sponsae: hoc est, carnem in utero virginis Mariae. Assumpsit me de multitudine aquarum: id est, de multitudine populi, Ecclesia collecta est. Aquae multae, populi multi.
 
 
-[0867B] {#pl.26.0867b}
+[867B] {#pl.26.867b}
 Eripuit me de inimicis meis fortissimis. Deus Pater eripuit Christum a Judaeis, et Ecclesiam ab haereticis. Et ab iis qui oderunt me, quia confortati sunt super me. Oderunt Judaei Dominum, et haeretici Ecclesiam. Quia confortati sunt super me, quasi vincere potuissent.
 Praevenerunt me. Ut superius diximus, ante vindictam crucis. Et factus est Dominus protector meus. Deus Pater Filium suum protexit, et Filius Ecclesiam suam.
 Eduxit me in latitudine. Eduxit Ecclesiam de tribulatione, quasi de angustia: In latitudine: quae est spes futuri, vel remuneratio vitae aeternae. Salvum me fecit, quoniam voluit me. Vox Ecclesiae, qui me voluit, ut exhiberet sibi Ecclesiam. Quoniam voluit me. Voluntate propria, et non ex meo merito me vocavit, dicente Apostolo: Gratia estis salvati per fidem: et hoc non ex vobis (Ephes. II) .
 
 
-[0867C] {#pl.26.0867c}
+[867C] {#pl.26.867c}
 Et retribuet mihi Dominus secundum justitiam meam, et secundum innocentiam manuum mearum retribuet mihi. Quae autem sit justitia, et innocentia manuum ejus: audi quid sequitur: Quia, inquit, custodivi, ut viae Dei custodiantur, et nihil impie de eo cum haereticis sentiatur.
 Quia custodivi vias Domini. Id est, sua mandata. Nec impie gessi a Deo meo. Ut ad idolum converterem laudem.
 Quoniam omnia judicia ejus in conspectu meo sunt semper. Quatuor sunt judicia Dei; duo de praesenti, et duo de futuro. In praesenti, prosperitas malorum, et tribulatio sanctorum. In futuro, remuneratio sanctorum, et condemnatio peccatorum. Ecclesia adhaeret Christo, quia Christus non fecit peccatum; nec inventus est in ore ejus dolus. Et Ecclesia Christo adhaeret, quoniam omnia judicia ejus in conspectu meo sunt semper. Et justitias ejus non repuli a me. Sed amplexus sum eas.
 
 
-[0867D] {#pl.26.0867d}
+[867D] {#pl.26.867d}
 Et ero immaculatus cum eo, et observabo me ab iniquitate mea. Perseverabo in illa innocentia, in qua vocatus sum. Et observabo me ab iniquitate mea: id est, non convertar ad illam iniquitatem ubi prius fui in infidelitate.
 
 
-[0868A] {#pl.26.0868a}
+[868A] {#pl.26.868a}
 Et retribuet mihi Dominus secundum justitiam meam, et secundum puritatem manuum mearum in conspectu oculorum ejus. Per oculos, aspectus divinitatis intelligitur: quia ipse aspicit quidquid operatur homo in mandatis Dei. In retributione beatorum, qui eam per altitudinem spei considero.
 Cum sancto sanctus eris, cum eo qui a te sanctificatur. Et cum viro innocente, innocens eris, cum eo qui non corruperit vitiis vitam suam.
 Et cum electo, electus eris, cum illo quem praescitum scis. Et cum perverso, subverteris, cum haeretico, qui male intelligendo pervertit divina eloquia: sicut alibi Judaeis ipse Dominus loquitur: Si incesseritis perverse coram me, incedam et ego perversus vobis. Cum sancto sanctus eris. Tu, Christe, sanctus natura es: quem tu sanctificaveris, ab illo cognosceris, quoniam tu sanctus es. Vox prophetae ad Christum: Quem tu innocentem feceris, ab illo cognosceris, quod tu innocens es: quia nulli noces, ideo innocens. Quem tu elegeris, ut sit electus: ab illo cognosceris quod electus es, ut Paulus dixit: Comprehendam autem a quo comprehensus sum (Philipp. III) . Perversi dicuntur, qui de rectitudine declinant ad perversitatem, ut diabolus, et Judas, et haeretici, et omnes superbi. Quoties Deus facit justam vindictam, reprehendunt illum, cum eligit pauperes, et reprobat potentes, cum elegit piscatores, sicut Petrum, et reliquit nobiles. Hoc perversum videtur esse apud perversos, ut propheta ait: Viae Domini rectae (Ose. XIV) , sed viae vestrae perversae.
 
 
-[0868C] {#pl.26.0868c}
+[868C] {#pl.26.868c}
 Quoniam tu populum humilem salvum facies, quod superius diximus. Et oculos superborum humiliabis. Quoniam tu populum humilem salvum facies, poenitentiam agentem, et oculos superborum humiliabis: quia elati superbia, poenitentiam agere dedignantur.
 Quoniam tu illuminas lucernam meam. Quid est lucerna nisi intellectus animae? Sicut oculi corporis, si de lucerna exteriori non habent lumen, in tenebris non vident: ita et intellectus animae nisi illuminetur ab altero, hoc est a Christo, non videt: sicut in Evangelio dicit: Erat lumen verum, quod illuminat omnem hominem venientem in hunc mundum (Joan. 1) . Domine Deus meus, illumina tenebras meas. Hoc est ignorantiam cordis. Unde scriptum est: Si lumen quod in te est, tenebrae sunt, ipsae tenebrae quantae erunt (Matth. VI) ? Et apostolus ait: Fuistis aliquando tenebrae, nunc autem lux in Domino (Ephes. V) .
 
 
-[0868D] {#pl.26.0868d}
+[868D] {#pl.26.868d}
 Quoniam in te eripiar a tentatione. Vox Ecclesiae. Nisi a Deo eripiar, per me nequaquam possum. Et in Deo transgrediar murum. Murum dicit Ecclesia peccata nostra; quem aedificamus, peccatis peccata augendo. Nisi a Deo destruantur illa peccata, non possumus per nos transire ad Deum.
 Deus meus, impolluta via ejus. Impolluta via: hoc est, incarnatio ejus: quia non est ex virili semine, sed de Spiritu sancto conceptus. Et aliter: Fides perfecta Ecclesiae, impolluta via ejus dicitur per quam Deus venit ad nos. Eloquia Domini igne examinata. Eloquia Domini, sua mandata, in hoc Deo sunt placita: non quod ipsa sint examinata ab igne, aut quod fuissent inquinata; sed qui illa acceperit, faciant eum ut aurum mundum, purificatum per ignem. Protector est omnium sperantium in se. Qui in eum credunt. Deus illos protegit, qui sancto timore illum timent.
 
 
-[0869A] {#pl.26.0869a}
+[869A] {#pl.26.869a}
 Quoniam quis Deus praeter Dominum: aut quis Deus praeter Deum nostrum? Hic Trinitas intelligitur. Praeter Dominum, quod dixit, Deus Pater intelligitur. Praeter Deum nostrum: Filius: et tertia persona, id est, Spiritus sanctus: quia Deus Pater, Deus Filius, Deus Spiritus sanctus, unus est Deus.
 
 
-[0869B] {#pl.26.0869b}
+[869B] {#pl.26.869b}
 Deus qui praecinxit me virtute. Per similitudinem, sicut homo praecingit vestimenta sua, ut non noceant pedibus, qui sunt sensus: et manibus, quae sunt opera. Praecinxit: hoc est, ut restringant sinus cupiditatis, ut supra dixi, ne impediantur per cupiditatem. Vel aliter: Deus qui praecinxit me virtute: Spiritus sanctus qui nos armat adversus potestates iniquas, secundum Apostolum: Induite vos arma Dei, et gladium Spiritus sancti, ut possitis resistere diabolo (Ephes. VI) . Conticescant nunc haeretici aspicientes hic Trinitatem expressam, et cognoscant Filium quem minorem Patre dicunt, primum a propheta praenuntiatum, non quasi priorem, sed nihil inferiorem. Et posuit immaculatam viam meam. Hoc est, fidem meam, ne ab ea violarer.
 
 
-[0869C] {#pl.26.0869c}
+[869C] {#pl.26.869c}
 Qui perfecit pedes meos tamquam cervorum. Sicut cervi calcant pedibus spinas, et transiliunt silvas: ita sancti calcant spinas, id est, peccata; transiliunt silvas, id est, infidelitatem: et subeunt usque ad Deum, hoc est, usque ad altitudinem charitatis. Qui perfecit pedes meos tamquam cervorum, ad transilienda saeculi hujus impedimenta. Et super excelsa statuit me. Excelsa, sancta Ecclesia est: et Christus super excelsa, et excelsa super excelsa: id est, super sublime Ecclesiae. Super excelsa statuit me, spem meam in coelestibus collocavit.
 Qui docet manus meas ad praelium. Opera mea adversus diabolum destructorem. Qui docet manus meas ad praelium, ad debellanda facinora. Et posuit ut arcum aereum brachia mea. Arcum aereum: id est, intentio, brachia, fortitudo: hoc est, ut non deficiant bene agere.
 
 
-[0869D] {#pl.26.0869d}
+[869D] {#pl.26.869d}
 Dedisti mihi protectionem salutis tuae. Vox Ecclesiae ad Christum. Salutis: quia ipse est salus nostra, ut dicit: Domini est salus. Dedisti mihi protectionem salutis tuae: ne opprimar a malis. Et dextera tua suscepit me. Dextera Patris Christus est. Suscepit me, Ecclesiam per incarnationem. Disciplina tua correxit me in finem. Quem enim diligit Dominus, corripit. Erigimur ergo qui prius corrueramus, cum caesi a Domino fuerimus. Et doctrina tua ipsa me docebit. Necesse est dum sumus hic, sub doctrina esse. Unde Paulus ait: Omnis, inquit, doctrina in praesenti non videtur esse gaudii, sed moeroris, sed postea in futurum reddit fructum plurimum (Hebr. XII) .
 
 
-[0870A] {#pl.26.0870a}
+[870A] {#pl.26.870a}
 Dilatasti gressus meos subtus me. Sensus Ecclesiae: sub me, sub potestate Ecclesiae. Dilatasti gressus meos subtus me, in amplitudine charitatis tuae. Et non sunt infirmata vestigia mea. Vestigia, exemplo Ecclesiae, non sunt infirmata a successoribus: quia impressi sequentibus me. Hinc vox Christi post resurrectionem.
 Persequar inimicos meos, et comprehendam illos. Judaeos utique, qui ei injuste inimici sunt facti. Vel aliter: Persequar inimicos meos, affectus carnales. Et comprehendam illos, antequam ego comprehendar ab illis. Et non convertar donec deficiant, etc. Non convertar pugnare contra illos: vel non convertar ab hac intentione donec deficiant, sive a malitia, sive a cogitationibus pravis. Affligam illos in multis malis, sicut jam factum tempore legimus Titi. Nec poterunt stare, quia iniqui, et superbi erecti fuerant. Cadent subtus pedes meos, sive ut adorent, sive ut conculcentur.
 
 
-[0870B] {#pl.26.0870b}
+[870B] {#pl.26.870b}
 Praecinxisti me virtute ad bellum, contra mortem, sive ministros ejus. Praecinxisti me virtute, id est, fortitudine contra diabolum, vel contra ista supradicta vitia. Supplantasti insurgentes in me subtus me, illos qui super caput meum erigebantur.
 Et inimicos meos dedisti mihi dorsum. Noluerunt enim convertere faciem suam ad me. Et inimicorum meorum dedisti mihi dorsum. Inimici mei dorsum dant, quando confugiunt, et quando post me vadunt. Et odientes me disperdidisti. Omnes inimicos Ecclesiae: vel ipsa vitia et peccata disperdidit Deus. Et odientes me disperdidisti. Unusquisque enim in malitia sua dispersus est.
 
 
-[0870C] {#pl.26.0870c}
+[870C] {#pl.26.870c}
 Clamaverunt, nec erat qui salvos faceret eos: ad Dominum, nec exaudivit eos. Quia indigni erant exauditione ejus. Clamabunt. Qui clamabunt? Impii daemones, et Judaei et haeretici clamabunt in futuro judicio: nec erit qui salvos faciat eos: quia quando clamavit Deus ad illos per prophetas, vel per reliquas Scripturas, audire noluerunt: propterea illi clamabunt, et non erit qui exaudiat eos, ut Salomon ait: Vocavi, et renuistis, extendi manum meam, et non fuit qui aspiceret (Prov. I) . Despexistis omne consilium meum, et increpationes meas neglexistis. Propterea et ego in interitu vestro ridebo: cum vobis quod timebatis supervenerit. Subsannabo, cum irruerit super vos repentina calamitas. Tunc invocabitis me, et non exaudiam.
 
 
-[0870D] {#pl.26.0870d}
+[870D] {#pl.26.870d}
 Et comminuam illos, ut pulverem ante faciem venti. Comminuam illos, id est, illos supradictos affectus carnales pro nihilo deducam. Et comminuam illos, ut pulverem ante faciem venti: quia aridi et sine imbre misericordiae fuerunt projecti, et comminuti sunt in superbia sua, et quasi pulvis campi dispersi. Ut lutum platearum delebo eos, in modum turbidi luti.
 Eripe me de contradictionibus populi, constitues me in caput gentium. Vox Christi ad Patrem: Eripies me de contradictionibus populi Judaici, utique: quia cum aliqui dicerent, Verax est: illi contrario dicebant, Non; sed seducit turbam. Erue me de illis populis infidelibus qui mihi contradicunt. Tu erue a Judaeis infidelibus, et eorum caput, id est, gentium constitue.
 
 
-[0871A] {#pl.26.0871a}
+[871A] {#pl.26.871a}
 Populus quem non cognovi servivit mihi. Id est, gentes quae me non cognoverunt neque per fidem, neque per legem, servient mihi. Populus quem non cognovi serviet mihi. Ignorabam enim eum, cum idolis serviret: nunc credens, cognitus ac serviens factus est mihi. In auditu auris obedivit mihi. Obaudierunt mihi auribus, quia non viderunt mirabilia, neque meam praesentiam corporalem. Postea audierunt, et crediderunt. Imbuentibus praedicatoribus accepit Ecclesia aurem spiritualem: qua intelligens custodiat praecepta divina.
 
 
-[0871B] {#pl.26.0871b}
+[871B] {#pl.26.871b}
 Filii alieni. Hoc idem et Isaias loquitur: Vae genti peccatrici, filiis alienis, populo pleno peccatis (Is. I) . Antiquo vocabulo, Judaei filii Dei appellati sunt: sed alienati, quia filii diaboli effecti sunt. Et idem Judaei, quorum pater diabolus est: Mentiti sunt mihi, quia in veritate non steterunt sicut et pater eorum. Filii alieni inveteraverunt: hoc est, quia novi hominis non receperunt adventum, in veteri homine permanserunt. Et claudicaverunt a semitis suis. Claudicant: quia patrem credunt, et filium non credunt. Unum pedem habent, et alium non habent: inde claudicant in legis littera. Vox ecclesiae.
 
 
-[0871C] {#pl.26.0871c}
+[871C] {#pl.26.871c}
 Vivit Dominus. Quem in sepulcro sub signaculorum positione clauserant. Et benedictus Deus meus, a Deo Patre. Vivit Dominus, et benedictus Dominus Deus meus. Numquid antea non vivebat? Sed hoc pro incarnatione dicit: sicut sanctus Paulus dicit: Qui mortuus est ad tempus ex infirmitate carnis, sed vivit ex virtute Dei. Jam enim non moritur, mors illi ultra non dominabitur (Rom. VI) . Et exaltetur Deus salutis meae. Vox Ecclesiae ad Christum: Quia Christus exaltatus est in Ascensione. Vel aliter: Exaltetur Deus salutis meae: In me semper excelsus sit: cujus vocatio salus mea est: ne quidquam de eo vile sentiam.
 Deus, qui das vindictam mihi, subvertendo Judaeos: vel ipsum traditorem Judam. Vel aliter: Deus, qui das vindictam mihi. Vox Ecclesiae ad Christum. Dedit Deus potestatem Ecclesiae ligandi et solvendi, et disciplinam faciendi; ut habuit potestatem Petrus et Paulus, per Spiritum Domini: sicut dixit: Ecce dedi vobis potestatem calcare super serpentes, et scorpiones, et super omnem virtutem inimici (Luc. X) . Et subdidisti populos sub me, sub potestate Ecclesiae, ad regendum gentes incredulas. Liberator meus Dominus de gentibus iracundis: Christus in passione a Judaeis clamantibus: Crucifige, crucifige eum, et Ecclesia ab haereticis, et anima ab universis vitiis, quae appellavit gentes.
 
 
-[0871D] {#pl.26.0871d}
+[871D] {#pl.26.871d}
 Et ab insurgentibus in me exaltabis me, id est, a persecutoribus. A viro iniquo eripies me, id est, a diabolo, ut dictum est inimicus homo hoc fecit.
 
 
-[0872A] {#pl.26.0872a}
+[872A] {#pl.26.872a}
 Propterea confitebor tibi in populis, Domine. Ecclesia dicit: Laudabo te in credentibus. Psalmum dicam tibi inter gentes: id est, laudabo, et operabor: Propterea confitebor tibi in populis, Domine. Psalmum dicam nomini tuo. Quia ego in his sum; ego confitebor tibi, Pater: et psallam, vox prophetae.
 Magnificans salutem regis ipsius, Christi Domini, quod resurrexit. Vel aliter: propheta ad Deum Patrem loquitur; quia sanitatem facit, et salutem per singulos, quia animas attrahit per praedicationem, ut sit salus credentium, qui credunt in salutem regis ipsius. Et faciens misericordiam Christo suo David: Hoc est, unigenito suo. David manu fortis interpretatur, quod est Christus. Et semini ejus usque in finem. Semen ejus, hoc sunt sancti ejus. Facit misericordiam Dominus semper cum sanctis suis sine fine. Et faciens misericordiam Christo suo, David et semini ejus usque in saeculum, ipsi mediatori Jesu Domino, et populo ecclesiastico, qui per verbum ejus credidit. Ipse fortissimus liberator nos ab hoc mundo dignetur eruere, et in fide stabilire per Evangelium, quia ipsi gloria, et imperium cum aeterno Patre, et Spiritu sancto, in cuncta saecula saeculorum. Amen.
 
 ### PSALMUS XVIII.
 
 
-[0872B] {#pl.26.0872b}
+[872B] {#pl.26.872b}
 PSALMUS XVIII.
 In finem, psalmus David. Psalmus vocem continet prophetae de Christo loquentis. Iste psalmus in persona Christi cantatur per prophetam, et in persona Ecclesiae.
 
 
-[0872C] {#pl.26.0872c}
+[872C] {#pl.26.872c}
 Coeli enarrant gloriam Dei, etc. Ex creaturis consequenter Creator agnoscitur. Aliter: Coeli enarrant gloriam Dei: Terra non potest enarrare. Secundum historiam coelum et terra cum caeteris creaturis suis gloriam Dei narrant, ut ait Paulus: Per ea quae facta sunt, intellecta conspiciuntur (Rom. I) : id est, ab intelligentibus intellecta conspiciuntur. Coelum hoc, est firmamentum. Unde dixit: Et posuit Deus firmamentum inter medium aquarum, id est, coelum (Genes. I) . Aliter secundum sensum: Coeli apostoli, et quod est gloria, hoc est, opus: et quod est narrant, hoc est annuntiant: quia praedicant gloriam Dei. Et ut sciamus quia hoc est firmamentum quod et coelum dicit in Genesi: Et appellavit Deus firmamentum coelum. Annuntiant. Unde et Dominus ad discipulos: Omnia quaecumque audivi a Patre meo, annuntiavi vobis (Joan. XV) .
 
 
-[0872D] {#pl.26.0872d}
+[872D] {#pl.26.872d}
 Dies diei eructat verbum, et nox nocti indicat scientiam. Paria paribus retulit, quod ex ordine temporum ad Dei magis notitiam perveniamus. Dies diei eructat verbum, et nox nocti indicat scientiam. Dies hesternus diem hodiernum annuntiavit, et hodiernus dies crastinum diem. Secundum sensum: dies, Christus. Et aliter, dies, apostoli. Quomodo Christus dies est, sicut dicit: Ego sum lux mundi (Joan. VIII) : sic et apostoli dies sunt, sicut ait: Vos estis lux mundi (Matth. V) . Et unus dies, duodecim horas habet. Unde ipse Dominus in Evangelio dixit: Nonne duodecim horae sunt diei (Joan. XI) ? ipsae intelliguntur duodecim apostoli. Nox nocti. Nox Judas; nocti Judaeis: indicat scientiam, id est, quando dixit: Quem osculatus fuero, ipse est, tenete eum (Matth. XXVI) . Aliter: Nox, profunditas Scripturarum in prophetis, nuntiat profunditatem veteris Testamenti.
 
 
-[0873A] {#pl.26.0873a}
+[873A] {#pl.26.873a}
 Non sunt loquelae, neque sermones, quorum non audiantur verba eorum. Non sunt loquelae: ac si dicat, linguae: neque sermones, quia linguae multi sermones sunt. Sive diversitates verborum intelliguntur per sermones: ac si dicat: Non fuerunt ullae locutiones quas apostoli in varietate linguarum non acceperint, et ideo non fuerunt ullae linguae quae sermones apostolorum non audissent: dum dicit: In omnem terram exivit sonus eorum: et in fines orbis terrae verba eorum, hoc est, in omnes insulas, vel fines mundi.
 
 
-[0873B] {#pl.26.0873b}
+[873B] {#pl.26.873b}
 In omnem terram exivit sonus eorum: et in fines orbis terrae verba eorum, apostolorum scilicet, atque evangeliorum.
 In sole posuit tabernaculum suum. In Hebraeo ita habet: Soli posuit tabernaculum in eis, id est, in coelis. Deus in sole posuit tabernaculum suum, et ipse tamquam sponsus procedens de thalamo suo. In sole, in utero sanctae Mariae virginis. Maria interpretatur stella maris. Lumen solis magis lucet quam stellarum. Sol justitiae Dominus, ut ait propheta: Orietur vobis sol justitiae (Malach. IV) : quod est Christus. Illuminavit sol iste stellam, id est, Mariam, ut esset sicut sol. Ideo posuit tabernaculum suum in sole, quando corpus assumpsit de utero suo. Et ipse tamquam sponsus procedens de thalamo suo. Sponsus, verbum Patris, sponsa caro humana: cum qua de thalamo processit, id est, de utero Virginis.
 
 
-[0873C] {#pl.26.0873c}
+[873C] {#pl.26.873c}
 Exsultavit ut gigas ad currendam viam. Per solem mystice Christus intelligitur. Exsultavit ut gigas ad currendam viam. Hic gigas pro fortitudine Christi ponitur, eo quod ipse alligavit fortem diabolum, et vasa ejus (quae nos fuimus) diripuit. Ad currendam viam: quia non habuit hic moras. Quomodo? Hic natus venit in passionem, resurrexit et ascendit. A summo coelo egressio ejus, et occursus ejus usque ad summum ejus. A summo coelo, id est, a Patre, quod est principale nomen: non ideo quod major sit Filio secundum divinitatem, sed pro nomine Patris. A summo, id est, ab aeternitate egressus ejus. Et occursus ejus usque ad summum ejus. Occursus ejus, in coaequalitate aeternitatis. Quia ascendit ad coelos, sedet ad dexteram Patris, ubi antea et semper fuit cum ipso. Et non est qui se abscondat a calore ejus. Nullus quippe est, qui non habeat semina intellectus Dei. Nec est qui se abscondat a calore ejus. Nullus est qui de calore suo non habeat aliquid quod ei non dedisset ex multis divisionibus gratiarum actionum; sicut dixit Paulus: Alii datur sermo sapientiae: alii sermo scientiae (I Cor. XII) .
 
 
-[0873D] {#pl.26.0873d}
+[873D] {#pl.26.873d}
 Lex Domini irreprehensibilis. Lex ipse est Christus, qui non venit legem solvere, sed adimplere (Matth. V) . Irreprehensibilis: quia non habuit peccatum. Lex Domini immaculata. Qui per creaturas Deum ante laudaverat: nunc eum per donationem legis incipit praedicare. Convertens animas, de captivitate in libertatem. Testimonium Domini fidele. Quale testimonium? nisi quia dixit: Discite a me, quia mitis sum et humilis corde, et invenietis requiem animabus vestris (Matth. XI) ? Fidele, quia non mentitur. Sapientiam praestans parvulis, parvulis non sensu, sed humilitate. Unde scriptum est: Quia abscondisti haec a sapientibus et prudentibus, et revelasti ea parvulis (Matth. X) .
 
 
-[0874A] {#pl.26.0874a}
+[874A] {#pl.26.874a}
 Justitiae Domini rectae, laetificantes corda. Justitiae, id est, judicia: Rectae: quia recte judicat Deus, et a rectis recta habentur. Laetificantes corda, animas sanctorum. Praeceptum Domini lucidum, novum Testamentum. Illuminans oculos, hoc est, oculos cordis.
 
 
-[0874B] {#pl.26.0874b}
+[874B] {#pl.26.874b}
 Timor Domini sanctus permanet in saeculum saeculi. Timor cum charitate: Unde dixit: Perfecta charitas foras mittit timorem (I Joan. IV) . Timeat non timore gehennae, aut timore poenae, sed timore sancto: sic timeat, ut quem amat non perdat per negligentiam. Judicia Domini vera justificata in semetipsa, non ab alio, sed a semetipsis. Neminem enim fallit Deus.
 Desiderabilia super aurum et lapidem pretiosum multum, super omnes thesauros mundiales dilecta. Et dulciora super mel et favum, quia nullum metallum pretiosum judiciis aut sapientiae Dei comparari potest: neque aurum aut lapis pretiosus, neque quod ad ornamentum et vestitum pertinet: neque mel unde pascitur. His duabus rebus homo vestitur et pascitur: ut Paulus: Habentes victum et vestitum, his contenti simus (I Tim. III) . Si fueris lapis pretiosus et probatus sicut aurum, mereberis intelligere judicia et sapientiam Dei.
 
 
-[0874C] {#pl.26.0874c}
+[874C] {#pl.26.874c}
 Etenim servus tuus custodit ea, in custodiendis illis retributio multa. Propter quid custodit ea: nisi, in custodiendis illis retributio multa? Si custodieritis, inquit Dominus, praecepta mea, manebitis in dilectione mea (Joan. XV) . Quae major retributio quam ut quis diligatur a Deo?
 Delicta quis intelligit? Qui in delictis est, id est, in peccatis, judicia Dei non intelligit, neque sua peccata: quamdiu est in delictis. Delicta quis intelligit? Tertia laudis divisio, qua docet impossibile legis, quo per praevaricationem legis peccatum magis apparuerat in mundo, Evangelii gratia fuisse completum: neque posse quemquam a cogitationum sordibus liberari: nisi per adventum Spiritus sancti. Delicta quis intelligit, nisi scrutator cordium Deus, qui et potest ea dimittere? Ab occultis meis munda me: et ab alienis parce servo tuo. Ab occultis, id est, praeteritis peccatis, et ab alienis, hoc est, quae futura sunt, et adhuc ad me non venerunt. Vel aliter: Ab occultis, id est, omnibus quae in me sunt, et ab alienis, peccatis: quia diabolus habuit in occulto superbiam, et projectus est: postea alienus erat ab Adam, antequam ipse Adam peccasset. Sed postquam consensit ei, superbia et voluntate conjuncti sunt, et de uno peccato fecit sibi duo judicia diabolus, ut dupliciter judicaretur, quia et se et alium occidit.
 
 
-[0875A] {#pl.26.0875a}
+[875A] {#pl.26.875a}
 Si mei non fuerint dominati, tunc immaculatus ero. Si ista peccata non fuerint mihi dominata, tunc ero immaculatus. Et emundabor a delicto maximo, id est, a superbia; quia superbia initium est omnis peccati.
 Et erunt ut complaceant eloquia oris mei. Tunc tibi placebunt eloquia mea. Et meditatio cordis mei in conspectu tuo semper, id est, de recordatione humilitatis.
 Domine, adjutor meus et redemptor meus. Adjutor in tribulatione et in necessitatibus. Et redemptor meus: quia tu me redemisti sanguine tuo pretioso. Tu es adjutor humani generis: cum nos ad te accedere facis. Tu es redemptor: quia nos tua passione ac resurrectione ab interitu redemisti, qui nos jugiter in lege tua gradientes custodire digneris: quia tibi est cum aeterno Patre et Spiritu sancto honor et gloria in saecula saeculorum. Amen.
@@ -910,205 +909,205 @@ Domine, adjutor meus et redemptor meus. Adjutor in tribulatione et in necessitat
 ### PSALMUS XIX.
 
 
-[0875B] {#pl.26.0875b}
+[875B] {#pl.26.875b}
 PSALMUS XIX.
 In finem, psalmus David. Istum psalmum propheta in persona Ecclesiae canit de Christo. Praevidebat propheta Christum ad redemptionem nostram venire in carne, et pro inimicis orare. Inde dixit: Exaudiat.
 Exaudiat te Dominus in die tribulationis. In die tribulationis, pro parte carnis dixit. Quidam hunc psalmum dictum putant ex voce populi ad Christum loquentis, ut ad regem pariter et sacerdotem.
 Mittat tibi auxilium de sancto. Qui formam servi acceperat, recte ei quasi homini imprecatur auxilium. Mittat tibi auxilium de sancto: hoc est, de semetipso, quia illa divinitas in ipso corpore erat. Et de Sion suscipiat te: Hoc est, de Ecclesia ipsa Sion, quae et Ecclesia, et ipse est in Ecclesia.
 
 
-[0875C] {#pl.26.0875c}
+[875C] {#pl.26.875c}
 Memor sit Dominus omnis sacrificii tui. Hoc est, ut redimat per passionem suam. Quia Christus ipse est rex, et sacerdos, et hostia: quia semetipsum obtulit in passione, quia pro nobis sanguinem suum dedit. Holocaustum tuum pingue fiat, id est, acceptabile sit Deo. Holocaustum est totum combustum: quia Christus cum corpore et anima ascendit in crucem. Omnes victimae tuae, sacrificium Christi est, sive quod ei omnes offerimus deprecando: sive quod pro omnibus suum ipse sanguinem fudit. Et est sensus: Ne patiaris quemquam perire, cum pro omnibus mortuus sis, et omnem voluntatem tuam impleat Pater. Unde ait: Volo ut quomodo ego et tu unum sumus, sic et isti in nobis unum sint. (Joan. XVII) .
 
 
-[0875D] {#pl.26.0875d}
+[875D] {#pl.26.875d}
 Tribuat tibi Dominus secundum cor tuum, id est, sive pro humanitate carnis Christi, sive pro corpore suo, hoc est, Ecclesia, ut exaudiatur optat. Et omne consilium tuum confirmet: id est, consilium Trinitatis.
 Laetabimur in salutari tuo. Vox Ecclesiae: in salutem quam dedisti patiendo. Et in nomine Domini Dei nostri magnificabimur: Non in nobis, sed in illo, quia in Ecclesia in tuo sumus nomine congregati.
 Impleat Dominus omnes petitiones tuas. Usque huc de passione dixit, modo de resurrectione, et ascensione, et remuneratione. Duae sunt petitiones Christi cum dicit: Exaudiat te Dominus, et impleat omnes petitiones tuas. Quando dixit Christus ad Patrem: Clarifica me, Pater, apud temetipsum claritate, quam habui priusquam mundus fieret (Joan. XVII) . Et alibi: Pater sancte, serva eos in nomine tuo quos dedisti mihi, ut quomodo nos unum sumus, sic et illi unum sint (Ibidem) . Nunc cognovi, quoniam salvum fecit Dominus Christum suum. Nunc dicit propheta ad tempus quando accepit Spiritum sanctum. Tunc cognovit, quod salvaret Deus Pater Filium suum.
 
 
-[0876A] {#pl.26.0876a}
+[876A] {#pl.26.876a}
 Et exaudiet illum de coelo sancto suo: id est, de semetipso et de sancta Ecclesia. In potentatibus salus dexterae ejus. Potentatibus sanctae Ecclesiae: quibus salus facta est per Christum qui est dextera ejus, id est Dei Patris, quia habet Ecclesia ligandi et solvendi potestatem, et disciplinam faciendi. Et Dominus: Ecce dedi vobis potestatem calcare super serpentes, et virtutes omnes inimici (Luc. X) . Unde Paulus dicit: Quid vultis? In virga veniam ad vos, an in charitate (I Cor. IV) ? In potentatibus salus dexterae ejus. In illa potentia qua victor ab inferis resurrexit.
 
 
-[0876B] {#pl.26.0876b}
+[876B] {#pl.26.876b}
 Hi in curribus, et hi in equis. Currus et equus semper in Egyptiis arguuntur. Alii credant idolis atque daemoniis; nos confidamus in Christo. Vel aliter: Hi in curribus, et hi in equis. Per currus, voluptas mundi, sive mundanorum omnium cupiditas designatur; quia quasi rotae, quae instabiles sunt, sic ipsi in mente huc illucque discurrunt. Per equos, superbi, et ipsi sunt cupidi. Nos autem in nomine Domini Dei nostri invocabimus: non in his supra dictis, sed in nomine Domini.
 
 
-[0876C] {#pl.26.0876c}
+[876C] {#pl.26.876c}
 Ipsi obligati sunt, et ceciderunt: qui vitiorum funibus ligati sunt et in superiora non valent ascendere, sed cadent ut illud: Et abierunt retrorsum, et ceciderunt (Joan. XVIII) . Nos vero resurreximus et erecti sumus. Resurreximus ab infidelitate: erecti sumus per fidem: quia tortuosi fuimus in peccatis.
 Domine, salvum fac regem: et exaudi nos in die qua invocaverimus te. Salvum fac regem: hoc est, Christum, pro parte carnis. Et exaudi nos. Rogat Ecclesia ut exaudiatur tempore opportuno. Domine, salvum fac regem, et exaudi nos in die qua invocaverimus te. In Hebraeo ita scriptum est: Domine, salvum fac regem: qui exaudiat nos in quacumque die invocaverimus te.
 
 ### PSALMUS XX.
 
 
-[0876D] {#pl.26.0876d}
+[876D] {#pl.26.876d}
 PSALMUS XX.
 Domine, in fortitudine tua laetabitur rex. Iste est rex, cui et in superiori psalmo secundum formam servi oratur salus. Christus rex regum, et Dominus dominantium. Et super salutari tuo exsultabit vehementer: id est in eo quod salvasti homines: Filius tuus qui Salvator est, exsultabit.
 Desiderium cordis ejus dedisti ei: et voluntate labiorum ejus non fraudasti eum. Jam quippe non sumus servi, sed amici. Quod petivit, expletum est. Quomodo ipse et Pater unum sunt, sic et nos in ipso unum sumus. Vel aliter: Desiderium animae ejus tribuisti ei. Desideravit Filius Dei ut veniret genus humanum redimere. Unde dixit: Desiderio desideravi hoc pascha manducare vobiscum, antequam moriar (Luc. XXII) . Et voluntate labiorum ejus non fraudasti eum. Et hoc est quando Dominus dixit: Pacem meam do vobis: pacem meam relinquo vobis (Joan. XIV) .
 
 
-[0877A] {#pl.26.0877a}
+[877A] {#pl.26.877a}
 Quoniam praevenisti eum in benedictionibus dulcedinis. Hoc est a longe, quando Melchisedec benedixit Abraham (Genes. XIV) . Et deinde quotquot benedictiones in patriarchis usque ad adventum Christi fuerunt, Christus in ipsis benedictus est. Quoniam praevenisti eum: hoc est ante praevenit eum in benedictionibus dulcedinis, quam a Judaeis fel porrectum gustasset: quia antea eum istae benedictiones venerunt. Gustavit et noluit bibere (Matth. XXVII) . Gustavit, quia de morte nostra suscepit. Noluit bibere: quia die tertia resurrexit. Noluit bibere: hoc est, non permansit in morte. Posuisti super caput ejus coronam de lapide pretioso. Corona Dei: Ecclesia ex variis gentibus congregatio est. De qua Paulus sub persona credentium ait: Gaudium et corona mea (Philipp. IV) .
 
 
-[0877B] {#pl.26.0877b}
+[877B] {#pl.26.877b}
 Vitam petiit, et dedisti ei. Ut homo mortuus est, ut homo resurrexit: Deus quippe vitam postulare non potuit. Longitudinem dierum in saeculum saeculi. Impia synagoga conticeat. Quis hominum vivit in saeculum, et in saeculum saeculi? David et Salomon non amplius quam quadragenis annis regnaverunt.
 Magna est gloria ejus in salutari tuo. Impletum est quod ipse in Evangelio postulavit: Pater, glorifica me apud temetipsum (Joan. XIII, XVII) . Magna est gloria ejus in salutari tuo: ac si dicat: Magna est gloria ejus: magnum est hominem assumptum esse ad dexteram Dei Patris. Gloriam et magnum decorem impones super eum; gloriam resurrectionis; decorem, quando in monte resplenduit facies ejus sicut sol, et vestimenta ejus facta sunt alba sicut nix (Matt. XVII) .
 
 
-[0877C] {#pl.26.0877c}
+[877C] {#pl.26.877c}
 Quoniam dabis ei benedictionem in saeculum saeculi: quia omnis creatura benedicit eum. Laetificabis eum in gaudio cum vultu tuo: hoc est, erit tecum semper in coelis. Laetificabis eum in gaudio cum vultu tuo. Tunc laetificabis Filium in gaudio, cum adunata fuerit illa multitudo sanctorum, et numerus restitutus ei. Gaudebit Christus pro acquisitis, pro quibus passus est.
 Quoniam rex sperat in Domino: secundum corporis dispensationem: vel homo assumptus in divinitate. Et in misericordia Altissimi non commovebitur. Nec humanitas Filii, nec Ecclesia primitiva, in finem commovebitur. Usque huc, propheta locutus est in persona Ecclesiae ad Deum Patrem de humanitate Christi: modo loquitur ad divinitatem. Unde dixit:
 
 
-[0877D] {#pl.26.0877d}
+[877D] {#pl.26.877d}
 Inveniatur manus tua omnibus inimicis tuis. Inveniant inimici tui potestatem tuam, ut revertantur in bonum. Inveniat potestas Dei illos qui in humilitate noluerunt Christum credere: inveniant illos in vindicta. Dextera tua inveniat omnes qui te oderunt. Odientes se, nimia elementia Dei vult converti, cum etiam inimicos suos invenire desiderat.
 Pones eos ut clibanum ignis in tempore vultus tui: in bonam partem, ut comburantur illorum peccata. Sicut clibanus intrinsecus ardet, sic illorum conscientia intrinsecus ardebit, eo quod bona non fecerunt. Domine, in ira conturbabis eos. Et hic clementia Dei non punit, sed turbat, ut ad poenitentiam convertantur. Devorabit eos ignis: a Spiritu sancto illorum peccata. Devorabit ignis in tempore vultus Dei, cum venerit judicare mundum.
 
 
-[0878A] {#pl.26.0878a}
+[878A] {#pl.26.878a}
 Fructum eorum de terra perdes: id est, ipsos perdes, vel opera ipsorum de sancta Ecclesia. Et comedet eos ignis. Iste ignis est de quo Dominus in Evangelio ait: Ignem veni mittere in terram, et quid volo nisi ut ardeat (Luc. XII) ? De hoc igne et duo quibus in itinere Scripturas Salvator aperuit, dicebant: Nonne cor nostrum ardens erat in via, cum aperiret nobis Scripturas (Ibid. XXIV) ? Et semen eorum a filiis hominum. Semen, id est, filios qui generati sunt in mala doctrina. A filiis hominum: id est, a consortio bonorum perdes illos.
 
 
-[0878B] {#pl.26.0878b}
+[878B] {#pl.26.878b}
 Quoniam declinaverunt in te mala. Judaei quod super se per justam vindictam recipere debuerant, in Christum declinaverunt, quando dixerunt, quod dignus erat morte, et expedit ut unus moriatur quam ut tota gens pereat (Joan. XI) . Cogitaverunt consilium quod non potuerunt stabilire: quando dixerunt ad Pilatum: Domine, recordati sumus, quod seductor ille dixit adhuc vivens, post diem tertium resurgam. Jube ergo custodiri sepulcrum usque ad diem tertium. At ille: Habetis custodiam: ite, custodite sicut scitis. Et postea posuerunt sigilla, sed mortui tenere viventem non potuerunt (Matt. XXVII) . Resurrexit, quod illi nec voluerunt, nec crediderunt. Tunc non potuerunt stabilire consilium quod cogitaverunt.
 
 
-[0878C] {#pl.26.0878c}
+[878C] {#pl.26.878c}
 Quoniam pones eos dorsum. Duobus modis. Dorsum, quia semper terrena desiderant: aliter, dorsum, ut retro cadant, aut quando respiciunt retro. In reliquiis tuis praeparabis vultum eorum. Pro reliquiis, in Hebraeo in bonis habet. Sensus itaque iste contexitur: Ad similitudinem sanctorum quos tibi de omni orbe servasti, etiam eos qui tormentis purgati sunt, esse facias, ut juxta vultum sanctorum, vultus quoque esse incipiant peccatorum: hoc est, ut tales sint qui peccatores fuerunt, quales et hi qui sancti sunt. Vel aliter: In reliquiis tuis praeparabis vultum eorum: id est, prophetas, quos patres eorum occiderunt. Reliquiae eorum, filii Judaeorum qui occiderunt caput prophetarum: ut illa vindicta quae coepit a prophetis, veniat super illos qui Dominum occiderunt. Aliter: In reliquiis tuis praeparabis vultum illorum: hoc est, per Eliam et Enoch credituri sunt in finem. Praeparabis vultum illorum: ad te credentium, ut illud: Ut convertat corda patrum in filios (Luc. I) .
 
 
-[0878D] {#pl.26.0878d}
+[878D] {#pl.26.878d}
 Exaltare, Domine, in virtute tua. Vox Ecclesiae. Exaltare in virtute tua: id est, demonstra tuam potestatem et majestatem, quia prius venisti in humilitate, sed modo veni in majestate. Cantabimus et psallemus virtutes tuas, Domine. Cantabimus in corde: psallemus in opere: virtutes tuas annuntiamus.
 
 ### PSALMUS XXI.
 
 
-[0879A] {#pl.26.0879a}
+[879A] {#pl.26.879a}
 PSALMUS XXI.
 In finem, pro assumptione matutina, psalmus David. Matutina assumptio resurrectionis Dominicae et ascensionis ad Patrem significat sacramentum. Hanc inscriptionem Hebraei aliter habent: Pro cervo matutino, et interpretatione perversa putant de 7 Esther totum vigesimum primum psalmum esse compositum, quod videlicet ipsius periculo et intercessione apud regem sit de periculo Israeliticus populus liberatus. Sed nos cervum qui interficiat serpentes, et venena consumat, nullum alium nisi Christum intelligimus, sicut totius psalmi contextus ostendit.
 Deus Deus meus, respice in me, quare me dereliquisti? Hoc versiculo Dominus in cruce pendens usus est. Ex quo animadvertimus totum psalmum a Domino in cruce posito decantari. Quod autem habet in medio, intende mihi, in Hebraeis codicibus non habetur, et appositum vox Domini declarat, quae etiam illud in Evangelio praetermisit: ac si dicat: Quare me dereliquisti? Hic humanitas loquitur quomodo derelicta fuit in Adam, quando praeceptum transgressus est. Vel in passione derelictus Christus pro parte carnis. Longe a salute mea verba delictorum meorum. Longe: hic divinitas loquitur. Verba delictorum meorum: quia nostra peccata sua reputat. Nam in salute sua nullum est peccatum: sed a peccatore longe est salus. Vel aliter: Longe a salute mea verba delictorum meorum. Aquila hunc locum sic interpretatus est: Longe a salute mea verba 8 gemitus mei: Symmachus, verba gemituum meorum: quinta et sexta editio: verba clamoris mei. Et est sensus juxta caeteros interpretes: Gemitus mei atque conatus quibus semper populum Israel salvare quaesivi, longe facti sunt a salute mea, quam populo tribuere cupiebam: quia ipsi noluerunt recipere sanitatem. Juxta LXX vero interpretes iste sensus est: Hoc quod salutem deprecor, quod me conqueror derelictum: non ex propria persona loquor, sed ex populi, cujus peccata in meo corpore ipse suscepi. Unde dico: Longe sunt a salute mea, verba ista quae fundo. Non enim tam mihi salutem postulo, qui Deus sum, quam populo qui salute indiget.
 
 
-[0879C] {#pl.26.0879c}
+[879C] {#pl.26.879c}
 Clamabo per diem, et non exaudies: et nocte, et non ad insipientiam mihi. In die pendens non exauditur a Patre: nocte resurgit ab inferis victor. Aliter: Qui in gaudio non exauditur, exauditur in lacrymis. Unde ait: Non in stultitiam mihi, id est, non frustra clamavi. Et Aquila transtulit ex Hebraeo dicens: Et nocte, et non tacebis: id est, audies me: respondebis mihi: facies quod oravi. Deus meus clamabo per diem, nec exaudies, et nocte. Clamavit Christus in cruce, et oravit pro suis: exauditus, et non exauditus. Exauditus pro praedestinatis: sicut in octo millibus, vel pro illis centum viginti et quingentis fratribus. Et non exauditus: hoc est pro illis qui non erant praedestinati. Unde dixit evangelista: Sanguis ejus super nos et super filios nostros (Matt. XXVII) . Ergo dies hic pro bonis, et nox pro malis intelligitur. Vel dies et nox prosperitas et adversitas in Ecclesia. Ecclesia non exauditur in prosperitate, ut non se extollat, et non exauditur in adversitate, ut amplius mundetur. Et non ad insipientiam mihi: id est, Filius coaeternus Patri scit omnia, cur non sit exauditus in die passionis, id est, pro filiis mortis, et prosperitate, et tribulatione Ecclesiae suae.
 
 
-[0880A] {#pl.26.0880a}
+[880A] {#pl.26.880a}
 Tu autem in sancto habitas: laus Israel. Vox prophetae. In sancto habitas, hoc est, in suo corpore, vel in coelo, sive in Ecclesia.
 In te speraverunt patres nostri, Domine: speraverunt, et liberasti eos. Speraverunt patriarchae et prophetae, vel reliqui: et liberasti eos: id est, de Aegypto vel de Babylonia. Non sunt confusi: quia quod promisisti adimplesti, hoc est, terram repromissionis et vitam longam. Aliter: in te speraverunt patres nostri, doctores Ecclesiae. Non sunt confusi, quia spes ipsorum semper es.
 
 
-[0880B] {#pl.26.0880b}
+[880B] {#pl.26.880b}
 Ego autem sum vermis et non homo. Hoc propter humilitatem assumpti corporis loquitur: Isaia quoque eadem concinente: Ne timeas, vermis Jacob (Isai. XLI) . Opprobrium hominum et abjectio plebis. Quod majus opprobrium quam crucis? Et despectio plebis: id est, Judaici populi derisus. Cur vermis et non homo; dum dicit in Evangelio: Venit Filius hominis redimere quod perierat (Luc. XIX) ? Christus et vermis dicitur et homo. Vermis, ut ait propheta: Noli timere, vermis Jacob; et homo, quia ex Maria natus, assimilatur sua nativitas vermi: quia vermis qui in ligno nascitur, non habet patrem, nisi matrem. Et Christus ex Maria est natus absque coitu viri. Duo habitacula fecit Deus, coelum et terram. Coelum habitatio angelorum, et terra habitatio vermium. Fecit Deus vermem ascendere in coelum, et angelum in terram. Christus per humilitatem super omnes angelos ascendit, et diabolus per superbiam projectus est in terram. Opprobrium hominum et abjectio plebis: opprobrium, quando dixerunt Judaei: Tu discipulus illius sis (Joan. IX) : abjectio, quando ejecerunt eum extra civitatem, et crucifixerunt eum.
 
 
-[0880D] {#pl.26.0880d}
+[880D] {#pl.26.880d}
 Omnes videntes me irridebant me. Pro parte malorum dicitur, sicut et ipsi Judaei dixerunt: Si Filius Dei es, descende de cruce: vel: Ave, rex Judaeorum (Matth. XXVII) . Locuti sunt labiis, et moverunt caput. Locuti sunt labiis, quia quod habebant in corde, hoc loquebantur in verbis. Moverunt caput: id est, reliquerunt unum caput quod est Christus, et fecerunt multa sibi capita daemoniorum.
 Speravit in Domino, eripiat eum: salvum faciat eum, quoniam vult eum. Vox prophetae de humanitate loquitur. Speravit in Domino: hoc est, humanitas in divinitate. Eripiat eum: id est, de Judaeis. Quoniam vult eum: id est, Deus Pater voluit talem Filium habere sine peccato, per quem peccata mundi tolleret, ut ait propheta: Ipse infirmitates nostras accepit, et aegritudines nostras portavit (Isai. LII) .
 
 
-[0881A] {#pl.26.0881a}
+[881A] {#pl.26.881a}
 Quoniam tu es qui eduxisti me de ventre. Vox humanitatis. Eduxisti me de ventre: id est, de utero sanctae Mariae, vel de synagoga, quia per vaticinium prophetarum conceptus est, et ad sensum spiritualem, quasi de ventre eductus est. Spes mea ab uberibus matris meae, etc.: id est, ubera matris non dedignatus est sugere Christus: id est, ab uberibus Mariae. Vel ubera matris: lex synagogae. Duo ubera habere dicuntur, quia litteram et sensum habent. Sed ipsi, id est, Judaei, una ubera susceperunt: hoc est, quia litteram legis tantummodo observant. Deus meus es tu, ne discedas a me, in die passionis.
 
 
-[0881B] {#pl.26.0881b}
+[881B] {#pl.26.881b}
 Quoniam tribulatio proxima est. Ut ipse dixit: Surgite, eamus: ecce appropinquavit qui me traditurus est (Joan. XIV) . Non est qui adjuvet, neque angelus, neque homo, nisi tu, Pater.
 Circumdederunt me vituli multi: Vituli lascivientes: id est, Judaei, qui lascivientes et incontinentes erant. Tauri pingues circumdederunt me. Pro pinguibus, Symmachus altiles interpretatus est. In Hebraeo verbum ponitur Basan, quod et ignominia transferri potest: quia circumdederunt me. Tauri dicuntur, propter superbiam illorum: id est, principes illorum Anna et Caiphas, vel reliqui. Pingues, propter crassitudinem malitiae.
 
 
-[0881C] {#pl.26.0881c}
+[881C] {#pl.26.881c}
 Aperuerunt in me os suum. Quando dixerunt, crucifigatur. Sicut leo rapiens et rugiens. Id est, quando de illo cogitabant quomodo eum interficerent. Rapiens, quando cum gladiis et fustibus eum comprehenderunt.
 Sicut aqua effusus sum, et dispersa sunt omnia ossa mea. Sic voluerunt Judaei Christum exstinguere quasi aquam, quae hauritur, et dispergitur, et non revertitur. Dispersa sunt omnia ossa mea. Ossa Christi, apostoli dicuntur; quia sicut caro ab ossibus roboratur, ita et corpus Christi, quod est Ecclesia, ab apostolis vel doctoribus firmatur.
 Factum est cor meum. Cor Christi Ecclesia intelligitur, antequam Christus ascenderet in crucem: quae dura videbatur esse, quia pauci pro nomine illius patiebantur. Unde dicitur: Pro justo quis moritur? Tamquam cera liquescens. Quia postquam Christus ascendit in crucem, postea omnes sancti coeperunt tribulationem pro ipso sustinere propter spem retributionis futuri muneris (Rom. V) . In medio ventris mei. Hoc est, in medio Ecclesiae. Factum est cor meum tamquam cera liquescens in medio ventris mei. Sapientia mea, quae prius non intelligebatur, accensa igni passionis incaluit, et suscepta est ab Ecclesia.
 
 
-[0881D] {#pl.26.0881d}
+[881D] {#pl.26.881d}
 Exaruit tamquam testa virtus mea. Testa antequam in igne ponatur, infirma est: postquam in igne ponitur, roboratur. Et Christus posteaquam in patibulum crucis ascendit, suam Ecclesiam roboravit. Ergo non aruit sicut fenum ut caderet: sed quasi testa ut firmaretur. Et lingua mea adhaesit faucibus meis. Id est, linguae apostolorum obmutuerunt tempore Passionis: licet unus locutus est, tamen negando non confitendo, id est Petrus. Nam discipuli servantes praecepta mea, de me in posterum loquuntur. Et in limum mortis deduxerunt me. Hoc est, in incarnationem, vel in infernum, quando animas sanctorum exinde deduxit secum. Et in limum mortis deduxerunt me. Sicut impios quos ventus projecit, ita me existimaverunt in mortem decidere: tamquam si resurgere non valerem.
 
 
-[0882A] {#pl.26.0882a}
+[882A] {#pl.26.882a}
 Quoniam circumdederunt me canes multi. Canum proprium est, ut domino suo congaudeant, et latronem allatrent. Canes hic Judaei intelliguntur, qui allatraverunt Christum, et latroni congavisi sunt: hoc est, Barrabbae: quando illum petierunt, et Christum occiderunt (Joan. XVIII) : Quoniam circumdederunt me canes multi: non loquentes recta, sed latrantes iniqua. Consilium malignantium obsedit me. Congregatio Judaeorum. Canes multi. Pro canibus in Hebraeo habet chelabim, quod Aquila et Theodotio venatores interpretati sunt. Concilium malignantium obsedit me. Judaei obsederunt: id est, circumdederunt Christum.
 
 
-[0882B] {#pl.26.0882b}
+[882B] {#pl.26.882b}
 Foderunt manus meas et pedes meos. Praeteritum pro futuro ponitur. Foderunt, clavos fixerunt, et fructum magnum invenerunt: id est, salutem gentium. Et dinumeraverunt omnia ossa mea. In cruce distenta conspexerunt membra sua.
 
 
-[0882C] {#pl.26.0882c}
+[882C] {#pl.26.882c}
 Ipsi vero consideraverunt, etc. Dicentes: Alios salvos fecit: seipsum non potest salvum facere (Matt. XXVII) .
 Diviserunt sibi vestimenta mea. Facientes unicuique militi partem suam. Et super vestem meam miserunt sortem. Tractantes de tunica: Non scindamus eam: sed sortiamur de ea cujus sit. Vel aliter: Diviserunt sibi vestimenta mea, et super vestem meam miserunt sortem. Quod quatuor milites fecerunt quatuor partes, et tunicam non diviserunt: significabat unitatem Ecclesiae, quod non scinderetur. Volunt haeretici eam scindere, et non possunt.
 Tu autem, Domine, ne elongaveris auxilium tuum a me. Humanitas ad divinitatem loquitur: ut auxilietur ei in tempore Passionis. Tu autem, Domine, ne elongaveris auxilium tuum a me; sed protinus me resuscita. Ad defensionem meam conspice. Ne quid mihi pars inferni illa voracis praevaleat.
 
 
-[0882D] {#pl.26.0882d}
+[882D] {#pl.26.882d}
 Erue a framea animam meam. Erue a gladio vel malitia Judaeorum. Vel erue animam meam de illa potestate, quae seducendo jugulat. Et de manu canis unicam meam. Canes, Judaei. Unica: id est, anima Christi. Unica dicitur, quia non habet peccatum illa anima, et aliae animae ab ipsa mundantur. Vel unica, Ecclesia: et de manu canis: de ore inferni, qui more canino avide devorat.
 Salvum me fac de ore leonis. Os leonis, populus Judaicus: propter fortitudinem malitiae suae. Et a cornibus unicornium humilitatem meam. Unicornis, ipse populus Judaicus intelligitur: quia unum cornu habet, id est, unam legem: unde ventilabat omnes gentes ante praevaricationem illorum. Et a cornibus unicornium humilitatem meam. A satellitibus Satanae: per quos homines singulariter in superbia exaltantur. Usque huc de Passione dixit: jam de resurrectione loquitur cum dicit:
 
 
-[0883A] {#pl.26.0883a}
+[883A] {#pl.26.883a}
 Narrabo nomen tuum fratribus meis. Vox Christi. Fratres, apostoli, postquam resurrexit, ut ipse ait: Ite, nuntiate fratribus meis, ut eant in Galilaeam, ibi me videbunt (Matt. X) . In medio Ecclesiae laudabo te. Hoc est, in unitate Ecclesiae: in medio credentium populorum. Laudabo te, praedicabo te.
 
 
-[0883B] {#pl.26.0883b}
+[883B] {#pl.26.883b}
 Qui timetis Dominum, laudate eum. Omnes sancti qui timore sancto illum timent, laudant eum. Universum semen Jacob, magnificate eum. Id est, populus minor, supplantatores vitiorum, magnificate illum: Christianorum utique semen, cui serviet major. (Gen. XXV) .
 Timeat eum omne semen Israel. Hoc est omnes videntes Deum, qui renati per baptismum, videtis mente Deum. Quoniam non sprevit neque despexit deprecationem pauperis: Meam, qui pro vobis factus sum pauper. Vel populos Christianos non sprevit Deus, sed exaudivit.
 Neque avertit faciem suam a me. Sed resuscitavit me a mortuis. Et cum clamarem ad eum, exaudivit me. Respondens: Et clarificavi, et iterum clarificabo (Joan. XII) : Christus exauditus est in Passione, et Ecclesia in tribulatione.
 
 
-[0883C] {#pl.26.0883c}
+[883C] {#pl.26.883c}
 Apud te laus mea in Ecclesia magna. Id est, apud Patrem ut dixit: Ego et Pater unum sumus (Joan. X) . Apud te laus mea in Ecclesia magna: quae per omnem orbem terrarum credulitate diffusa est. Vota mea Domino reddam coram timentibus eum. Vota Christi, nativitas vel passio: vota Ecclesiae, opera bona. Vel mysterium corporis ac sanguinis mei offerant cum his qui in ejus timore haec celebrant.
 Edent pauperes et saturabuntur. Pauperes, apostoli, edent corpus Christi. Laudabunt Dominum qui requirent eum. Per finem et opera cognoscentes, quod ipse est panis vivus qui de coelo descendit (Joan. VI) .
 
 
-[0883D] {#pl.26.0883d}
+[883D] {#pl.26.883d}
 Vivent corda eorum in saeculum saeculi. Cor anima ipsorum. Sine fine, quia qui manducaverit ex hoc pane, vivet in eo spiritualis sensus in sempiternum.
 Reminiscentur et convertentur ad Dominum omnes fines terrae. Hoc est, fecit Dominus Deus populum Christianum, ut recordaretur in eum, et reverteretur de viis suis pravis. Omnis multitudo gentium recognoscunt se in tenebris involutos: ideo accedunt ut illuminentur.
 Et adorabunt in conspectu ejus universae familiae gentium. Et hic adorant, et in futuro: quia juxta Apostolum, ipsi flectentur omnia genua (Philipp. II) .
 Quoniam Domini est regnum: et ipse dominabitur gentium. Regnum diaboli cecidit, et regnum Christi advenit. Ascendente eo in coelis, omnia subjecta sunt ei.
 
 
-[0884A] {#pl.26.0884a}
+[884A] {#pl.26.884a}
 Manducaverunt et adoraverunt omnes divites terrae. Id est, apostoli vel caeteri sancti manducaverunt corpus Christi, ut dixit superius. Divites terrae: hoc est, in fide, et opere, vel virtutibus: cognoscentes quia suavis est Dominus. In conspectu ejus cadent universi qui descendunt in terram. Procident, id est, peccatores in die judicii in conspectu Dei erunt. Descendunt a superbia saeculi: ut adorent in sensu humilitatis purae.
 Anima mea illi vivet: et semen meum serviet ipsi. Ecclesia, quae jam non sibi vivit, vivit autem Christus in ea. Vel aliter: Anima mea illi vivet, et semen meum serviet ipsi. Anima Christi vivit Deo Patri, et mors ei ultra non dominabitur (Rom. VIII) . Vel Ecclesia vivet Christo. Semen meum, filii Ecclesiae, serviet ipsi, populus credentium.
 
 
-[0884B] {#pl.26.0884b}
+[884B] {#pl.26.884b}
 Annuntiabitur Domino generatio ventura. Propheta dicit: Generatio ventura, hoc est, populus gentium, qui venturi erant antequam Christus veniret in mundum ad credendum ei. Vel, generatio ventura, hoc est, in diem judicii tota integra claritas. Annuntiabunt coeli justitiam ejus. Hoc est, apostoli vel doctores. Justitiam ejus. Hoc est, mandata illius. Populo qui nascetur. Hoc est, per verbum praedicationis. Quem fecit Dominus. Hoc est, praedestinavit ante saecula. Populo qui nascetur quem fecit Dominus. Qui per fidem accedens, per baptismum est renatus in Christo. Qui nobis praestare dignetur in conspectu nostro habere vulnera ejus, et cum Thoma palpantes fixuram clavorum illius (Joan. XX) : vel de omni humilitate passionis ejus jugem memoriam facientes, cum suspirio etiam eum pro peccatis nostris inferna penetrasse recolentes, ea semper agamus in hoc corpore terreno, ut ipsi copulari mereamur in regno. Amen.
 
 ### PSALMUS XXII.
 
 
-[0884C] {#pl.26.0884c}
+[884C] {#pl.26.884c}
 PSALMUS XXII.
 Psalmus David. Psalmus iste continet vocem Ecclesiae collaudantis Christum.
 Dominus pascit me, et nihil mihi deerit. De isto pastore, et Ezechiel loquitur: Suscitabo pastorem, et pascet eos servus meus David (Ezech. XXXIV) . Vel aliter: Pastor bonus, qui animam suam pro me posuit (Joan. X) : aequo me moderamine regit: ideo nullius egeo. Vel aliter: Regit me: Ecclesia fiducialiter loquitur per fidem: quia ante adventum Christi, diabolus regebat mundum: sed modo Christus regit Ecclesiam suam. Quod nos dicimus: Dominus regit me. Hebraei dicunt, sicut superius est scriptum: Dominus pascit me, et nihil mihi deerit. Qui Deum habet, et qui Deo adhaeret, nihil boni deest ei, ut ait propheta: Nihil deest timentibus eum (Psal. XXIII) . In loco pascuae ibi me collocavit. Ac si dicat: In unitatem fidei, in unitatem Ecclesiae. In loco pascuae ibi me collocavit: In futura beatitudine composuit spem meam. Pascua enim, futura intelligitur beatitudo.
 
 
-[0884D] {#pl.26.0884d}
+[884D] {#pl.26.884d}
 Super aquam refectionis educavit me. Abluendo per baptismum me enutrivit, vel doctrina patriarcharum, et prophetarum, sive apostolorum. Animam meam convertit. Ad se cognoscendum: id est, animam Ecclesiae: quia antea ad infernum descenderat per culpam primi hominis Adae: sed modo ad Christum conversa est per fidem.
 
 
-[0885A] {#pl.26.0885a}
+[885A] {#pl.26.885a}
 Deduxit me super semitam justitiae: id est, super semitam mandatorum per arctam viam. Propter nomen suum; non propter meum meritum.
 Nam et si ambulavero in medio umbrae mortis: per hujus saeculi obscuritates: non timebo mala: quoniam tu mecum es. Domine, te corde retineo. Vel aliter: Umbra duobus modis, id est, a corpore, et a lumine fit. Per corpus, mors intelligitur: per umbram, peccata et ignorantia. Et tamen, quamvis Ecclesia inter haec supradicta ambulet, non timet: quia Dominum apud se habet, ut ipse dixit: Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi (Mat. ult.) Propterea Ecclesia non timet.
 
 
-[0885B] {#pl.26.0885b}
+[885B] {#pl.26.885b}
 Virga tua et baculus tuus: ipsa me consolata sunt. Quem enim diligit Dominus, corripit (Prov. III) . Per virgam intelligitur tribulatio vel disciplina patris, aut persecutio Ecclesiae. Et baculus tuus, quo filios castigas spirituales. Vel per baculum, sustentatio et consolatio futura. Ipsa me consolata sunt. Erudierunt me consolando, non afflixerunt mortificando.
 Parasti in conspectu meo mensam, etc. Ut jam non lacte quasi parvulus alar, sed solido cibo: id est, ut spirituali dente ruminans Scripturas sanctas, possim perversis resistere. Parasti in conspectu meo mensam adversus eos qui tribulant me. Mensa, id est, Scriptura divina. Sicut post laborem in mensa invenitur consolatio, et refectio, sic et sancti per mensam, id est, per Scripturam divinam habent consolationem, et refectionem, id est, spem, fidem, et charitatem. Adversus eos qui tribulant me. Persecutores Ecclesiae, qui sunt daemones, Judaei et haeretici. Contra istos omnes in Scripturis sacris invenimus consolationem.
 
 
-[0885C] {#pl.26.0885c}
+[885C] {#pl.26.885c}
 Impinguasti in oleo caput meum. Per caput, id est, principale mentis, Ecclesia intelligitur. Mens etenim caput vocatur: quia sicut a capite reguntur membra, ita cogitationes mente disponuntur. Per oleum intelligitur consolatio: quia sicut per oleum consolatur corpus, ita et per consolationem Scripturarum, mens Ecclesiae. Impinguasti in oleo caput meum: Laetificasti spirituali laetitia mentem meam, quae caput est totius corporis. Et calix meus inebrians quam praeclarus est. Calix intelligitur verbum Dei. Inebrians, quia per praedicationem compungitur homo in mente, quando separat hominem, id est, patrem a filio: filium a patre suo: matrem a filia, et filiam a matre sua: et nurum adversus socrum suam. Tunc nos inebriat, quando ista facit. Per calicem, mensura intelligitur: quia unicuique juxta quod meretur, vel potest capere, sic illi dividit Deus, id est, dat. Vel mystico me calice inebriasti, ut oblivioni traderem delectationes prioris vitae.
 
 
-[0885D] {#pl.26.0885d}
+[885D] {#pl.26.885d}
 Et misericordia tua, Domine, subsequetur me. Vox Ecclesiae ad Christum. Misericordia Dei et praevenit et subsequitur. Praevenit, per fidem: subsequitur, in custodiendo mandata Dei. Omnibus diebus vitae meae. Quamdiu in hoc corpore dego.
 
 
-[0886A] {#pl.26.0886a}
+[886A] {#pl.26.886a}
 Et ut inhabitem in domo Domini. Ecclesia hic quasi in tabernaculo consistit. Quia sicut tabernaculum mutatur de loco in locum: sic et Ecclesia de isto tabernaculo transfertur in domum, hoc est, in vitam aeternam, sive perpetuam, ubi sine fine habitabunt sancti. In longitudinem dierum. Diebus sine fine. Ut inhabitem in domo Domini in longitudinem dierum: id est, coelestem Jerusalem communiter cum omnibus sanctis congregatis in me per fidem inhabitem.
 
 ### PSALMUS XXIII.
@@ -1116,289 +1115,289 @@ PSALMUS XXIII.
 Psalmus David, in prima Sabbati. Psalmus iste continet interdum vocem prophetae de Ecclesia loquentis.
 
 
-[0886B] {#pl.26.0886b}
+[886B] {#pl.26.886b}
 Domini est terra et plenitudo ejus. Cum conversi fuerint qui terrena sapiunt. Domini est terra, hoc est, totus mundus: et plenitudo ejus, hoc est, habitatores mundi istius. Vel, Domini est terra, hoc est, Ecclesia: et plenitudo ejus, id est, omnes sancti. Orbis terrarum, et universi qui habitant in ea. Clarificato Jesu, omnium gentium fides fit una Ecclesia.
 Ipse super maria fundavit eam. Per maria, fluctuationes istius mundi: quia calcant et superant Ecclesiam ab initio fluctuationes saeculi. Sed fundavit, hoc est, corroboravit Ecclesiam suam in fide. Super fluctus hujus saeculi stabilivit eam, ne ab his dilabatur. Et super flumina praeparavit illam. Per flumina intelliguntur potentes saeculi, vel cupidi: ut ait Salomon: Omnia flumina intrant in mare. Sic et ipsi potentes, licet magnum habeant censum, numquam satiantur. Super ista flumina est Ecclesia, ut illis praedicet: et convertantur qui potestatem habent. Si audire noluerint: super flumina praeparavit illam. Super cupiditates hujus saeculi constituit eam: ut ipsa superior esset, munda sine macula et ruga.
 
 
-[0886C] {#pl.26.0886c}
+[886C] {#pl.26.886c}
 Quis ascendit in montem David? Vox prophetae interrogantis: id est, in coelestem Jerusalem? Quis pro charitate ponitur. Vel mons hic pro alta justitia: ut illud: Vade, vende omnia quae habes, et da pauperibus: et habebis thesaurum in coelis (Luc. XVIII) . Aut quis stabit in loco sancto ejus? Super altissimam justitiam ejus: ac si dicat, quis perseverabit? quia multi ascendunt, et non perseverant.
 Innocens manibus et mundo corde. Purus in opere: quia per manus, opera intelliguntur: et mundo corde, id est, mundis sermonibus. Vel mundo corde, sanctus in cogitatione. Qui non accepit in vanum animam suam. Qui nullis eam faecibus peccaminum post baptismum maculavit. Ille in vanum non accepit animam suam, qui opera bona agit. Nec juravit in dolo proximo suo. Ille in dolo non jurat proximo suo, qui quae cogitat, haec praedicat, et in opere implet. Multi sunt enim qui dolose jurant, ut decipiant proximum: quod abominatur Pater luminum Deus, dicente Petro; Non es hominibus mentitus, sed Deo (Act. V) . Ergo qui se ab his custodierit maculis,
 
 
-[0886D] {#pl.26.0886d}
+[886D] {#pl.26.886d}
 Hic accipiet benedictionem a Domino: et misericordiam a Deo salutari suo. A Christo aequali Patri, cujus morte salvatus est. Vel aliter: Hic accipiet benedictionem a Domino. De isto supradicto dicit: Qui non jurat in dolo proximo suo, accipiet benedictionem a Domino, quando dicturus erit: Venite, benedicti Patris mei, percipite paratum vobis regnum a constitutione mundi (Matth. XXV) . Et misericordiam a Deo salutari suo. Misericordiam a Deo consequitur, qui se putat esse miserum.
 
 
-[0887A] {#pl.26.0887a}
+[887A] {#pl.26.887a}
 Haec est generatio quaerentium Dominum. Superius singulariter dixit: Hic accipiet benedictionem: modo pluraliter, quia Ecclesia ex pluribus personis congregatur: et tamen una dicitur, propter unitatem fidei. Generatio haec, id est, populus Christianorum, quae in tenebris jacens, verum Dominum Salvatoremque quaesivit.
 
 
-[0887B] {#pl.26.0887b}
+[887B] {#pl.26.887b}
 Requirentium faciem Dei Jacob. Id est, populus Christianus requirit faciem Dei Jacob. Unde dictum est: Major serviet minori (Gen. XXV) : quia posterius nato primatum dedit. Intercedit diapsalma, ut immutet personam. Ipse enim Dominus nunc coelestia regna repetens, nuntiatur. Ascendente ergo cum angelis, hi qui praecedebant sive comitabantur, aliis eorum principibus acclamabant:
 Tollite portas, principes, vestras: et elevamini, portae aeternales. Hoc est, reserate coelestes aditus: pateat aeternitatis ingressus. Vel, tollite portas, principes, vestras: Vox angelorum 9 bonorum, ad angelos malos: quorum princeps diabolus est. Portas, principes, vestras: id est, cupiditatem et timorem. Bene conjunxit cupiditatem et timorem: quia quicumque per cupiditatem congregat, per timorem et malitiam custodit, ut non perdat; et qui timorem, et cupiditatem, et malitiam habet, spiritum malignum de se non dejicit. Et elevamini, portae aeternales: id est, fides et charitas. Aeternales dicuntur: quia ab Adam usque ad Christum in imo jacuerunt: et ideo elevari dicuntur. Et introibit rex gloriae: hoc est, Christus; quia per fidem et charitatem introivit Christus in Ecclesiam. Et introibit rex gloriae: Christus Dominus immensae claritatis retinens regnum. Ili quoque attoniti et mentis stupore perculsi dicunt:
 
 
-[0887C] {#pl.26.0887c}
+[887C] {#pl.26.887c}
 Quis est iste rex gloriae? Vox majorum daemonum. Ac si dicerent; Nos nostrum regem habemus diabolum: iste rex gloriae quis est? Quis, inquit, est iste rex gloriae? Respondet qui loquitur: Dominus fortis et potens. Vox angelorum bonorum. Fortis est, qui alligavit fortem principem vestrum (Marc. III) . Fortis, cum suscepit mortem: potens, cum vicit infernum. In praelio, cum spoliato Tartaro, reduxit secum multitudinem captivorum. Clamat iterato, et dicit:
 
 
-[0887D] {#pl.26.0887d}
+[887D] {#pl.26.887d}
 Tollite portas, principes, vestras, et elevamini, portae aeternales. Eleventur aethereae januae: aperiantur aeternarum aedium valvae. Et introibit rex gloriae. Quia non solum post resurrectionem, immensam possedit claritatem: verum etiam et illam quam aequalem cum Patre habuit priusquam fieret mundus. Adorantes igitur hi tantae gloriae unicam singularemque potentiam, aiunt:
 
 
-[0888A] {#pl.26.0888a}
+[888A] {#pl.26.888a}
 Quis est iste rex gloriae? Respondetur his: Dominus virtutum ipse est rex gloriae. Pluraliter hic virtutum, Christus intelligitur: quia super novem virtutes coelorum sedet. Vel virtutum dicit: quia super omnes virtutes diaboli, Dominus est. Vel virtutum dicitur: quia diabolus novem ordines angelorum sub sua habuit dominatione, sive bonos sive malos. Tollite portas. Vox angelorum bonorum. Vel vox Dominica ad angelos bonos. Tollite portas, hoc est, quia quando Adam peccavit, portae paradisi clausae fuerunt: et data est romphaea ignea angelo Seraphim, ut eum custodire deberet. Sed postquam Christus venit in mundum, et luctavit cum diabolo, aperuit infernum, et animas sanctorum secum eduxit: et cum angelis bonis ad coelestia remeavit. Tunc portae paradisi, quae ante clausae fuerant, apertae sunt. Vel portae aeternales, angeli dicuntur: per quorum custodiam, ad coelestia conscendimus. Elevatae dicuntur: quia antea omnes animae sanctorum ad infernum descendebant. Sed postquam Christus ascendit una cum corpore suo super omnes virtutes coelorum, post angeli laetati sunt: quia animas sanctorum apud se illuc deduxit. Quis est iste rex gloriae? Vox angelorum, qui apud Patrem semper fuerant: ac si dicerent: Nos Patrem, et Filium semper simul esse videmus: iste rex gloriae quis est? Pro parte carnis dicebant: Tollite portas: Vox prophetae de Judaeis, Tollite portas: id est, superbiam, et cupiditatem, et avaritiam: quia per has tres, omnis homo ad infernum descendebat. Vel elevate portas, principes, vestras: pro quo in Hebraeo positum est: Levate, portae, capita vestra: recto ferantur itinere. Ad perfectum munditiae dicit hominem venire non posse: et quemquam ad perfectum munditiae venire non valere. Portae aeternales quas dicit elevari, fides, charitas, et castitas est, quia per has tres Christus Ecclesiam ingreditur. Quis est iste rex gloriae? Humana fragilitas respondit: Quis est iste? Ac si dicant: Iste est quem nos crucifiximus, et improperavimus, ac pro nihilo habuimus. Respondent: Dominus virtutum, id est, qui mortuus est ad tempus ex infirmitate carnis: sed nunc vivit ex virtute Dei. Vel virtus fuit, quando dixit Thomae: Infer digitum tuum in locum clavorum, et mitte manum tuam in latus meum, et noli esse incredulus, sed fidelis (Joan. XXVI) . Dominus virtutum dicitur, sicut Paulus ait: Quis nos separabit a charitate Christi (Rom. VIII) ? Tribulatio, an angustia, an persecutio, et reliqua. Item: Tollite portas, principes, vestras. Vox angelorum, qui cum Christo ad infernum descenderunt, ad subjectos diaboli dicunt. Ostendunt se principem illorum ligatum ducere: Tollite portas: quia fractae sunt portae, id est, potestas illorum tunc abstracta est. Et elevamini, portae aeternales. Et tunc elevatae sunt aeternales, id est, animae sanctorum de inferno. Aeternales dicuntur, quia semper sine fine apud Deum regnaturi sunt. Dominus virtutum, ipse est rex gloriae. Pro Domino virtutum, in Hebraeo legitur Dominus sabaoth, quod in alio loco Septuaginta interpretes omnipotentem transtulerunt. Merito virtutum Dominus, qui pro nobis homo factus est: morti traditus, infernalibus est tenebris addictus: quod clementer suscepit, patienter toleravit, fortiter vicit, mirabiliter consummavit. Qui cum virtute propria calcans inferos: cum triumpho rediens ad superos: cum gloria ascendit ad coelos: sedet nunc ad dexteram Dei Patris omnipotentis, interpellans nostris jugiter pro delictis. Amen.
 
 ### PSALMUS XXIV.
 
 
-[0889B] {#pl.26.0889b}
+[889B] {#pl.26.889b}
 PSALMUS XXIV.
 Psalmus David. Vicesimus quartus psalmus mediatoris nostri missam ad Patrem continet vocem: interdum habet Ecclesiae supplicantis clamorem.
 Ad te, Domine, levavi animam meam. Hic vox Ecclesiae intelligitur ad Christum. Levavi dicit, id est, elevavi: quia prius in valle lacrymarum, vel in imo jacebat Ecclesia, antequam Christus veniret in mundum. In quid elevavit? Hoc est, in spe, fide et charitate, per sanctificationem, quia triticum si in imo jaceat, computrescit; si sursum elevatur, custoditur. Sic et anima, si in peccatorum putredine, hoc est, si in imo jaceat, computrescit et perit. Nam si sursum elevatur in his supradictis, spe, fide et charitate, custoditur a Deo. Vel, ad te, Domine, levavi animam meam per crucem. Deus meus, in te confido, Ecclesiae confessio est: In te confido, non in me, sed in te. Non erubescam: quia in homine non confido: de quibus dictum est: Maledictus homo qui spem suam ponit in homine (Jerem. XVII) ; et: Benedictus vir qui confidit in Domino (Psal. XXXV) . Non sit dilatio resurrectionis, quae opprobrium generet inter credentes.
 
 
-[0889C] {#pl.26.0889c}
+[889C] {#pl.26.889c}
 Neque irrideant me inimici mei. Qui me irriserant prius cum dicerem: Possum destruere templum, et hoc in triduo reaedificare (Matt. XXVI) . Neque irrideant me inimici mei: id est, illi qui in homine tantummodo confidunt, quia postquam ille defectus fuerit, inimici ipsorum irrident ei: et inimici Ecclesiae sunt daemones, haeretici, vitia et peccata. Etenim universi qui te exspectant: qui te sustinent: non confundentur. Neque hic, neque in futuro: Apostoli, vel hi qui credituri sunt per verbum eorum in te.
 
 
-[0889D] {#pl.26.0889d}
+[889D] {#pl.26.889d}
 Confundantur iniqua agentes supervacue. Propheta non optando, sed prophetando dicit: Confundantur in die judicii illi, qui usque in finem in malitiam ipsorum perseverant: illi qui super perpetratum in me scelus illud addiderunt, ut sigillis tumulum communirent. Usque huc Dominus de Passione sua: hinc vox succedit Ecclesiae: quae post resurrectionem Dominicam se supplicat edoceri.
 
 
-[0890A] {#pl.26.0890a}
+[890A] {#pl.26.890a}
 Vias tuas, Domine, demonstra mihi: et semitas tuas edoce me. Illas per quas venitur in regnum tuum, vel vias tuas: hoc est, mandata tua: notas fac, hoc est, demonstra mihi, Semitas tuas edoce me. Semita minor est quam via: per semitam intelligitur arcta et angusta via, quae ducit ad vitam.
 Dirige me in veritate tua. Vox Ecclesiae. Dirige me, quia ego tortuosus sum. In veritate tua: hoc est, in Christo tuo: edoce me, ut nihil perverse agam. Quia tu es Deus salutaris meus. Tua enim resurrectione meum salutare mihi collatum est. Et te sustinui tota die. Hoc est toto tempore. Videbant me pro te sustinere per omne vitae hujus tempus. Audieram enim per voces prophetarum te venturum esse in mundum. Sustinui autem per lumen fidei, donec me vocares.
 
 
-[0890B] {#pl.26.0890b}
+[890B] {#pl.26.890b}
 Reminiscere miserationum tuarum, Domine, etc. In quibus ut nos redimeres, homo factus es. Vel populus Christianus loquitur: ut rectos eos faciat de sua miseratione; ut illud: Misericordiae tuae multae sunt, Domine; et: Misericordiae tuae a saeculo sunt (Psal. CXVIII) ; et: Misericordias tuas ab initio saeculi promisisti nobis (Ibid.) .
 Delicta juventutis meae et ignorantias meas ne memineris, Domine. Illa quae in adolescentia gessi, priusquam de domo patris iniqui procederem. Aut delicta juventutis, ante baptismum: et ignorantiae meae hoc est, post baptismum.
 Secundum magnam misericordiam tuam memor esto mei, Deus. Id est, non secundum merita, sed secundum tuam misericordiam. Immensa est enim misericordia tua, qui vocas ea quae non sunt tamquam quae sunt. Propter bonitatem tuam, Domine. Quia provocas peccatores ad poenitentiam.
 
 
-[0890C] {#pl.26.0890c}
+[890C] {#pl.26.890c}
 Dulcis et rectus Dominus. Dulcis, quia est panis vitae. Dulcis, quia promittit praemia futura. Rectus, quia reddit unicuique secundum opera sua. Propter hoc legem dabit delinquentibus in via. Legem charitatis; per quam dimittentes offensas, reconciliamur Deo. Delinquentibus in via, peccatoribus in ista vita.
 Diriget mites in judicio. Mites et humiles corde diriget in judicio, hoc est discretionem facit hic in praesenti inter corpus et animam: ut se invicem corrigant in viis mandatorum Dei. Vel illud quod superius scriptum est: Peccata adolescentiae meae et ignorantiae meae ne memineris. Istum et aetas excusat, et ignorantia. Unde intelligimus eum qui peccat in adolescentia, et non ignorat, veniam non habere. Servus quippe qui novit voluntatem Domini sui, et non facit: vapulabit multum (Luc. XII) . Omnes viae Domini, misericordia et veritas: quia et ipsa misericordia, aequis est librata ponderibus. Docebit mansuetos vias suas. Misericordiam et veritatem: et ut se ex toto corde diligant, quae est vera via. Sic enim sequitur:
 
 
-[0890D] {#pl.26.0890d}
+[890D] {#pl.26.890d}
 Universae viae Domini misericordia et veritas. Misericordia, quia nos redemit: et veritas, quia impios judicabit. Dulcis et rectus Dominus: quia qui se miserum confitetur, miseretur illi Deus. Requirentibus testamentum ejus. Illis facit misericordiam, qui requirunt novum Testamentum: quo nos sanguine suo reconciliavit Deo Patri. Et testimonia ejus. Prophetas et apostolos: quorum testimoniis est Ecclesia congregata.
 
 
-[0891A] {#pl.26.0891a}
+[891A] {#pl.26.891a}
 Propter nomen tuum, Domine, propitiaberis peccato meo. Non propter mea merita, sed propter tuam misericordiam. Multum est enim. Grande est peccatum meum. Grande est, inquit, generale peccatum: quod nisi Deus per baptismum delere dignetur, aliter non abluetur.
 Quis est homo qui timet Dominum: legem statuit ei in via quam elegit. Ut ad ea quae elegit, deflectatur. Simile huic per Moysen ad populum Dominus protestatur, dicens: Ecce hodie statui ante oculos tuos ignem et aquam, bonum et malum, vitam et mortem: elige vitam, et vives (Deut. XXX) .
 
 
-[0891B] {#pl.26.0891b}
+[891B] {#pl.26.891b}
 Anima ejus in bonis demorabitur. Si elegerit vitam. Et semen ejus haereditabit terram. Per opera justitiae, haereditatem capiet in regione vivorum. Vel anima ejus in bonis demorabitur: id est, sperabit in praemiis futuris: et semen ejus haereditate possidebit terram. Semen ejus, opera ejus, possidebunt terram: id est, vitam aeternam.
 Firmamentum est Dominus timentibus eum. Nos infirmi et imbecilles sumus: sed ab illo hortamur ne ab hujus saeculi fluctibus quatiamur. Et testamentum ipsius ut manifestetur illis. Hoc est novum Testamentum. Lex quae eum annuntiavit per litteram velata, in Christo manifestatur.
 
 
-[0891C] {#pl.26.0891c}
+[891C] {#pl.26.891c}
 Oculi mei semper ad Dominum (Eccl. II) . Oculi cordis intenta mente ad Deum: de quibus dicitur: Oculi sapientis in capite ejus. Quia ipse evellet de laqueo pedes meos: hoc est, de laqueo diaboli sensus meos, a quo prius per voluptates saeculi capiebar.
 Respice in me, et miserere mei. Respice, in adjutorium: et miserere, quia miser sum. Quia unicus et pauper sum ego. Ad Christum pertinet: quia Christus unicus sine peccato: ut ait propheta: Qui peccatum non fecit (Isai. LIII) . Pauper pro nobis, ut Paulus dicit: Qui cum dives esset, pauper factus est, ut illius inopia nos divites essemus (II Cor. VIII) . Vel unicus, populus Christianus. Sed bene se unicum dicit, quia unigenitus est Patris. Qui pauper natus in carne, factus est unicum pretium mundi. Quia unicus et pauper sum ego. Sic et Elias solus remansit (III Reg. XVIII) : et Jeremias solus sedit et flevit, a malis hominibus separatus (Jerem. XV) : Unde et David alibi dicit: Habitare facit unius moris in domo (Psal. LXVII) .
 
 
-[0891D] {#pl.26.0891d}
+[891D] {#pl.26.891d}
 Tribulationes cordis mei multiplicatae sunt. Per passionem. De necessitatibus meis erue me. Necessitates meae sunt, ut homo pro hominibus moriar, et ideo a te eripiar, ut resurgam.
 Vide humilitatem meam. Per quam carnem suscepi. Et laborem meum. Quo morti subdor. Vel aliter. Vide humilitatem meam et laborem meum. Ecclesia loquitur ad Christum. Humilitatem, quia humiliant eam peccatores. Laborem, in tribulatione. Et dimitte omnia delicta mea. Populi delicta, quae in me suscepi.
 
 
-[0892A] {#pl.26.0892a}
+[892A] {#pl.26.892a}
 Respice inimicos meos: Judaeos utique, ut confundantur. Respice inimicos meos, quoniam multiplicati sunt. Vox Ecclesiae de persecutoribus. Odio iniquo oderunt me. Iniquum odium ad distinctionem justi dicitur. Si enim non odissent me, non utique condemnassent morte.
 Custodi animam meam, et eripe me. Ecclesia supplicat ut custodiatur et eripiatur ab omni malo. Non confundar, quia invocavi te. In manus tuas commendo spiritum meum. Non confundar, neque hic, neque in futuro, quia invocavi te.
 Innocentes et recti adhaeserunt mihi. Innocentes, qui puritatem vitae ab exordio nativitatis custodierunt. Sicut collo adhaeret caput, et membra in eodem corpore continentur: sic et Ecclesia per justitiam adhaesit Christo, et membra ejus in eodem corpore continentur. Innocentes, id est, successores apostolorum, vel caeteri sancti et recti, quorum cor non fuit perversum post deos alienos. Adhaeserunt mihi, revertenti ex inferis. Quoniam sustinui te, Domine. Implevi, Pater, voluntatem tuam.
 
 
-[0892B] {#pl.26.0892b}
+[892B] {#pl.26.892b}
 Libera me, Deus Israel, ex omnibus tribulationibus meis. Ut mihi mors ultra non dominetur: sicut Apostolus ait: Scitote quia Christus resurgens ex mortuis, jam non moritur, mors illi ultra non dominabitur (Rom. VI) . Sciendum tamen, quod humilitas orationis non ad divinitatem, sed ad humilitatem assumptae carnis est referenda. Nos vero deprecemur Dominum, ut viventes immaculati, ab infernalibus angustiis liberari mereamur. Quia sustinui te, Domine. Libera me, Deus Israel. Israel, id est, animarum videntium Deum. Ex omnibus angustiis, ex omnibus tribulationibus meis.
 
 ### PSALMUS XXV.
 
 
-[0892C] {#pl.26.0892c}
+[892C] {#pl.26.892c}
 PSALMUS XXV.
 In finem, Psalmus David. Psalmus iste de homine et Christo testatur: et omnis Ecclesiae in Christo perfectae continet vocem.
 Judica me, Domine, quoniam ego in innocentia mea ingressus sum. Ut sit mihi per judicium tuum misericordia: quoniam per innocentiae gradior viam. Superius dictum est: Judica me, Domine. Vox Ecclesiae ad Christum. Judica me, non quod judicium futurum roget a Deo, sed discretionem: de qua in alio psalmo legimus: Judica me, Deus, et discerne causam meam (Psal. XLII) : hoc est, ut non me judices in futuro, sicut caeteri peccatores judicandi sunt. Quoniam ego in innocentia mea ingressus sum. Pro parte sua dicit Ecclesia. Ac si dicat: Parata sum innocenter vivere, quia nulli nocuit, nec nocere desiderat Ecclesia. Ingressus sum, id est, inter peccatores, ubi usque in finem habitat. Et in Domino sperans non infirmor. Sed firmor in fide. Non infirmor, id est, inter hos peccatores: propterea quia in te spero, non in me.
 
 
-[0892D] {#pl.26.0892d}
+[892D] {#pl.26.892d}
 Proba me, Domine, et tenta me. Probari se rogat Ecclesia, ut se noscat, et ab aliis cognoscatur probata. Sicut Job probatus est, ut se cognosceret, et alii eum cognoscerent: sicut illi reges fecerunt qui eum visitaverunt. Proba me, Domine, in tentationibus: et tenta me, ne aliquid in me delicti remaneat. Ure renes meos et cor meum. Quid renes sonent, in corde significat: quia misericordia tua in conspectu oculorum meorum est. Sic petit judicium, ut misericordiae recordetur. Ure renes meos et cor meum. Spiritum sanctum adhibe delectationibus et cogitationibus meis: qui utraque exurens, me dignum efficiat. Ure, hoc est, igne Spiritus sancti, de quo igne dicit: Ignem veni mittere in terram (Luc. XII) .
 
 
-[0893A] {#pl.26.0893a}
+[893A] {#pl.26.893a}
 Quoniam misericordia tua ante oculos meos est. Ut ab hoc igne arguar, et non exurar. Et complacui in veritate tua. In Christo tuo: ut non in meo mendacio, sed in tua veritate placerem.
 
 
-[0893B] {#pl.26.0893b}
+[893B] {#pl.26.893b}
 Non sedi in concilio vanitatis. Non sum conjunctus his qui contra te, Christum meum, vanum agebant concilium. Non sedi in concilio vanitatis, id est, qui de terrenis cogitant semper, non sedit Ecclesia in eorum concilio. Et cum iniqua gerentibus non introibo. Non posui cum his absconditam conscientiam meam.
 Odivi Ecclesiam malignantium: Judaeorum, sive haereticorum. Et cum impiis non sedebo: pactum cum his non inibo. Et cum impiis non sedebo: id est, non solum cogitaverunt in verbo, sed perfecerunt in opere.
 Lavabo inter innocentes manus meas. In bonis operibus lavabo manus meas, quae peccatis ante sordebant. Manus lavabo, id est, opera. Lavat per lacrymas, per baptismum et poenitentiam. Et circumdabo altare tuum, Domine. Amplectar sublimia tua, ut discam laudare te. Altare, id est, fides. Circumdabo, id est, operibus bonis. Unusquisque sanctus altare Domini in se habet: quod est fides.
 
 
-[0893C] {#pl.26.0893c}
+[893C] {#pl.26.893c}
 Ut audiam vocem laudis tuae: et enarrem universa mirabilia tua. Ut cum didicero, exponam caeteris miraculum illud: qualiter pro nobis vel passus es, vel resurrexisti. Et enarrem universa mirabilia tua, laudis tuae: id est, quidquid boni agimus, a Deo reputatur esse, et quidquid mali facimus, a nobis est. Laus Dei perfecta est, et laus hominum imperfecta.
 Domine, dilexi decorem domus tuae, et locum habitationis gloriae tuae. Pulchram effeci mentem meam, ut esset tibi commoratio digna: in qua habitans glorifices me gloria tua. Domus Domini est Ecclesia. Sacerdotes et habitatio gloriae tuae ipsi sunt in quibus habitat Deus.
 
 
-[0893D] {#pl.26.0893d}
+[893D] {#pl.26.893d}
 Ne perdas cum impiis animam meam. Cum his qui per impietatem, mitem tradiderunt. Et cum viris sanguinum vitam meam. Qui dolose insidiantes, effuderunt sanguinem tuum.
 In quorum manibus iniquitates sunt. Hoc est, in operibus eorum. Dextera eorum repleta est muneribus. Abstinendum a muneribus docet: culpans eos qui accipiunt munera: qui iniquitatem agentes, quaestum hujus impietatis lucrum aliquod arbitrati sunt: sicut ipse proditor Judas fecit. Dextera eorum repleta est muneribus. De sinistra fecerunt sibi dexteram: quia vita futura, dextera dicitur, et sinistra, vita praesens. Illi pro dextera, habuerunt sinistram: ut est illud: Est munus a lingua, et est munus a manu, et est munus ab obsequio. A lingua, laus: hoc est, favor humanus. A manu, a rebus terrenis. Ab obsequio, servitium indebite impensum. Sed melius est, quod ait propheta: Qui excutit manus suas ab omni munere, iste in excelsis habitat (Isai. XXXIII) .
 
 
-[0894A] {#pl.26.0894a}
+[894A] {#pl.26.894a}
 Ego autem in innocentia mea ingressus sum. Ecclesia loquitur pro parte bonorum: per studium sanctae vitae a prioribus delictis. Ingressus, inter peccatores. Libera me. De tribulatione. Et miserere mei. Quia miser sum.
 Pes enim meus stetit in via recta. Sensus meus in Christo: quia ipse est via. Pes enim meus, ne mihi praevaleant, stetit in via recta: ille scilicet, in quo ad te accedere coepi per justitiae viam. In Ecclesiis benedicam Dominum. De unitate congregationis dicit. In Ecclesia, non in latebris, sed in conventiculis populorum te benedicens. Praedicabo dilectionem illam qua tuo me sanguine redemisti: baptismo abluisti: ac pane coelesti et sacris dapibus adimpletum, innocentiae me melioris vitae restituisti.
 
 ### PSALMUS XXVI.
 
 
-[0894B] {#pl.26.0894b}
+[894B] {#pl.26.894b}
 PSALMUS XXVI.
 In finem, Psalmus David antequam ungeretur. Ter unctus est David: Semel sub patre suo Jesse in Bethlehem (I Reg. XVI) : secundo, in Hebron (II Reg. II) : tertio, quando regnavit super omnem Israel in Jerusalem (II Reg. V) . Quaere ergo cui potissimum hic psalmus conveniat unctioni. Sciendum autem quod antequam ungeretur, in Hebraeis voluminibus non habetur. Sed de istis tribus unctionibus, media ad istum pertinet psalmum. David figuram Christi tenet: quia et ipse unctus est in baptismo, quando in specie columbae Spiritus sanctus super eum venit. David a prima unctione non accepit regnum: sic nec Christus secundum carnem tempore passionis accepit regnum, nisi posteaquam ascendit.
 
 
-[0894C] {#pl.26.0894c}
+[894C] {#pl.26.894c}
 Dominus illuminatio mea, et salus mea, quem timebo? Nullis tenebris obtegi formidat, quem Dominus illuminat semper et salvat. Dominus illuminatio mea et salus mea, quem timebo? Vox Ecclesiae ad Christum. In omnibus psalmis verba Spiritus sancti sunt. Sicut oculi corporis illuminantur ab alia luce: sic et oculi cordis nostri a virtute fidei, hoc est, a Christo illuminantur. Unde dictum est: Qui illuminat omnem hominem venientem in hunc mundum (Joan. X) .
 
 
-[0894D] {#pl.26.0894d}
+[894D] {#pl.26.894d}
 Dominus defensor vitae meae, a quo trepidabo? Ipse est enim fidelis animae protectio: idcirco non metuit inimicum. Defensor est ipse qui et salus; sed tamen defensor adjutor dicitur: A quo trepidabo? Dicit Ecclesia: A nullo, nec a diabolo, neque ab haeretico, neque a persecutore, dum ipsum habeo defensorem.
 Dum appropinquant super me nocentes, ut edant carnes meas. Accedunt, ut excitatis in me prioribus delictis, corpus meum rabido dente dilacerent. Vel, dum appropinquant super me nocentes, ut edant carnes meas, id est, daemones vel persecutores. Carnes vero, id est, affectus carnis: quia hoc est cibus ipsorum. Et tamen dantur illis carnes edere: id est, corpora sanctorum ad persequendum. Sed habent sancti consolationem a Domino, ut ait in Evangelio: Nolite timere eos qui occidunt corpus: animam autem non possunt occidere (Matth. X) .
 
 
-[0895A] {#pl.26.0895a}
+[895A] {#pl.26.895a}
 Qui tribulant me inimici mei: ipsi infirmati sunt et ceciderunt. Quia Dominus illuminatio mea est: qui tribulant me inimici mei, daemones, vel persecutores: ipsi infirmati sunt et ceciderunt. Tunc infirmati sunt, quando Christus nostram suscepit humanitatem.
 Si consistant adversum me castra: non timebit cor meum. Dominus enim bellator fortis, ipse pugnabit pro me. Si consistant adversum me castra: id est, fortitudo daemoniorum, vel persecutorum. Castra dicit, secundum illud: Castrametati sunt (Num. XXXIII) . Non timebit cor meum. Ecclesia dicit, propter illud quod Dominus dixit: Ecce ego vobiscum sum omnibus diebus, usque ad consummationem saeculi (Matth. ult.) .
 
 
-[0895B] {#pl.26.0895b}
+[895B] {#pl.26.895b}
 Si exsurgat in me praelium, in hoc ego sperabo. Et si moveantur adversus me pugnae, confidens sum in his: eo quod possit Deus, qui est spes mea, iniqua tela in inimicorum ora detorquere. Si insurgat in me praelium. Ista supradicta praelia, pugna daemoniorum. Ego, dicit Ecclesia, in auxilium tuum et defensionem tuam sperabo.
 Unam petii a Domino, hanc requiram. Quidam putant unam charitatem, sive gratiam, aut certe unam petitionem dici: cum ahath verbum Hebraeum, absolute unum neutrali genere sonet, et legatur: Unum petii a Domino, id est, ipsum Dominum. Hunc requiram, id est, ipsum Dominum.
 
 
-[0895C] {#pl.26.0895c}
+[895C] {#pl.26.895c}
 Ut inhabitem in domo Domini omnibus diebus vitae meae. In domo Domini, in vita perpetua: quia quamvis Ecclesia hic dicatur domus: tamen non proprie, sed nuncupative. Unde dicit: Beati qui habitant in domo tua, Domine (Ps. LXXXIII) .
 Ut videam voluntatem Domini: id est, dilectionem Dei: ut illud: Videbimus eum sicuti est (Joan. III) , sed hic per speculum. Unam petii a Domino, hanc requiram. Videamus quae est una petitio: Ut inhabitem, inquit, in domo Domini omnibus diebus vitae meae: ut in hac vita mortali, templum sanctum efficiar, in quo Deus inhabitare dignetur. Et visitem templum ejus. Eis qui in terris positi, coelestem vitam agunt, particeps fiam. Et protegar in templo sancto ejus: id est, protectionem ab ipso supra dicto habeam.
 
 
-[0895D] {#pl.26.0895d}
+[895D] {#pl.26.895d}
 Quoniam abscondit me in tabernaculo suo. In quo per fidem inhabitet mecum: ne mihi tentationum obviarent procellae. Tabernaculum divinitatis, humanitas Christi est. Abscondit Ecclesiam in tabernaculo suo: quia caput nostrum Christus est, et nos membra illius. Abscondit ergo Ecclesiam apud se, ut dictum est: Mortui enim estis, et vita vestra abscondita est cum Christo in Deo (Coloss. III) . In die malorum. Numquid dies mali sunt? Non, sed in nostris operibus mali dicuntur, ut Paulus dicit: Quoniam dies mali sunt (Ephes. V) . De istis praesentibus diebus dicit. Quia quamvis caput sursum sit, membra tamen adhuc deorsum sunt usque in finem. Quia et hoc puto significari, quando ipse solus in monte: navicula in mari jactabatur fluctibus, et ideo ab ipso protectione indigent (Matth. VIII) . In die malorum: in insidiantium felicitate. Protexit me in abscondito tabernaculi sui. In corde credenti ad justitiam.
 
 
-[0896A] {#pl.26.0896a}
+[896A] {#pl.26.896a}
 In petra exaltavit me. In Christo exaltavit per fidem. Petra, Christus: ut Paulus ait: Petra autem erat Christus (I Cor. X) . In petra exaltavit me: In se, qui est stabilis petra ac verissimum fundamentum. Et nunc exaltavit caput meum super inimicos meos. Nunc, in praesenti: super inimicos, id est, super istos supradictos, exaltatum est caput nostrum, quod est Christus: super omnes inimicos Ecclesiae. Et nunc exaltavit caput meum super inimicos meos, super motus carnales, qui me saepe humiliabant, ne coelestia contemplarer.
 
 
-[0896B] {#pl.26.0896b}
+[896B] {#pl.26.896b}
 Circuibo et immolabo in tabernaculo ejus hostiam jubilationis. Circuibo, id est, exercitabor in creaturis Dei: considerans orbem in Christo credentem. Quia considerat creaturas Dei: cum aliquis coelum et terram, vel mare cum suis ornamentis conspexerit, invenit quid immolet Deo, hoc est, laudem. Circuibo, hoc est, per quatuor partes mundi exempla sanctorum inquiro, et ibi invenitur laus Dei. Et immolabo in tabernaculo ejus hostiam vociferationis. Quod pro nobis ad tempus humilitatem sustinuit, gaudens praedicabo: quia talibus hostiis delectatur. Hostiam jubilationis, hoc est, praedicationis. Jubilus dicitur, qui nec per litteras, nec per syllabas, nec verbis potest comprehendere magnitudinem laudationis Dei. Hostia dicitur, quae per partes dividitur, et sanguis circa altare effunditur, et ipsa hostia foris comburitur. Sacrificium dicitur vinum et oleum, et medium animal; et holocaustum, totum combustum, et victima, antequam occidatur. Unde Paulus: Hostiam vivam (Rom. XII) . Cantabo et psalmum dicam Domino. Cantabo, praedicabo; Psalmum dicam, opere compleam: vel laudes spirituales mente concinam dilatata.
 
 
-[0896C] {#pl.26.0896c}
+[896C] {#pl.26.896c}
 Exaudi, Domine, vocem meam, qua clamavi ad te: miserere mei et exaudi me. Per interioris enim hominis clamorem deprecor ut exaudias me.
 
 
-[0896D] {#pl.26.0896d}
+[896D] {#pl.26.896d}
 Tibi dixit cor meum, exquisivit te facies mea: faciem tuam, Domine, requiram. Merito cor justi vultum viventis Dei requirit: quia eum videre posse confidit. Beati enim mundo corde: quoniam ipsi Deum videbunt (Matth. II) . Quaesivit facies mea faciem tuam, hoc est, Ecclesia mea faciem tuam requisivit: hoc est, praesentiam tuam.
 Ne avertas faciem tuam a me. Alibi dicit: Averte faciem tuam a peccatis meis (Psal. L) . Et hoc orandum est. Sed hic dicit: Ne avertas faciem tuam; id est, ne dimittas me in propria voluntate: sicut dictum est: Tradidit illos Deus in reprobum sensum (Rom. I) : hoc est, permisit. Ne declines in ira a servo tuo. Servus si Dominum terrenum offendit, cum pavore et metu est: quanto magis homo, si Deum coelestem offendat? Ergo hoc rogat Ecclesia, ut illam hic corripiat, et illam videat. Ut non ab illa cum ira discedat, sed ut illa gerat ea a quibus non declinet: sed facie propitiata respiciat.
 
 
-[0897A] {#pl.26.0897a}
+[897A] {#pl.26.897a}
 Adjutor meus esto, Domine, ne derelinquas me, neque despicias me Deus salutaris meus. Adjutor, in praesenti. Esto, tam de praesenti, quam de futuro pertinet. Ne derelinquas me: neque hic, neque in futuro. Neque despicias me, Deus salutaris meus. Salutaris noster Christus est, et hoc rogat Ecclesia ut non despiciatur ab illo: id est, non committat illud peccatum per quod a Deo despiciatur. Ne derelinquas me: cum crucifigo carnes meas cum vitiis et concupiscentiis. Neque despicias me, Deus salutaris meus: quia et si mortalis sum tamen, coelestia quaero.
 
 
-[0897B] {#pl.26.0897b}
+[897B] {#pl.26.897b}
 Quoniam pater meus et mater mea dereliquerunt me. Pater, diabolus: mater, Babylonia, vel gentilitas, antequam Christus veniret in mundum, parentes nobis fuerunt. Modo pater noster, Deus est, et mater nostra, Jerusalem coelestis: ut ait Paulus: Jerusalem quae est mater nostra (Galat. IV) . Quoniam pater meus et mater mea dereliquerunt me: Dominus autem assumpsit me. Regnum mundi et civitates hujus saeculi quae me genuerunt, et caduca promittebant, reliqui, et a te assumptus, ab his sum derelictus. Quia pater meus et mater mea dereliquerunt me. Potest et de David simpliciter accipi, quod minimus inter fratres, a parentibus contemptus, a Deo electus est per Samuelem. In commune vero, parentum in filiis amor morte finitur: Dei amor crescit in tempore.
 
 
-[0897C] {#pl.26.0897c}
+[897C] {#pl.26.897c}
 Legem mihi constitue, Domine. Legem, temetipsum, quia ipse est lex. In via tua: id est, mandatis tuis. Quae sunt illa mandata? Ut non declines ad dexteram, neque ad sinistram, et non respicias retro, ut illud: Nemo ponens manum suam in aratro, et aspiciens retro, aptus est regno coelorum (Luc. IX, 6) . Et item: Memores estote uxoris Lot (Luc. XVII) . Et ea quae sursum sunt quaerite, non quae super terram. Legem pone mihi, Domine, in via tua: et dirige me in semita recta. Ut non declinem a dextris et sinistris, sed tua sequens mandata, viamque regiam gradiens, terram repromissionis ingrediar. Propter inimicos meos: carnales motus, daemones, haereticos persecutores.
 
 
-[0897D] {#pl.26.0897d}
+[897D] {#pl.26.897d}
 Ne tradideris me in animas persequentium me. Ut non satietur anima eorum de adversitatibus quae accidunt mihi. Quoniam insurrexerunt in me testes iniqui: et mentita est iniquitas sibi. Insurrexerunt in me, dicentes mendacium: sed cum in te confiderem, destructi sunt in mendacio suo. Quoniam insurrexerunt in me testes iniqui. Contra Christum testes iniqui surrexerunt, quando dixerunt Judaei: Hic dixit: Destruite templum hoc, et in triduo reaedificabo illud (Matth. XXVI) . Vel contra Ecclesiam dicunt adversarii. Mentita est iniquitas sibi: id est, sibimetipsis mentiti sunt, et non mihi: quia unius cujusque vitium in suum recurrit auctorem. Et mentita est iniquitas sibi. Testes flagitiosi, in eo quod contra alios mentiuntur: sibi mentiuntur, dum in se supplicia praeparant, putantes Deum non vindicare mendacia.
 
 
-[0898A] {#pl.26.0898a}
+[898A] {#pl.26.898a}
 Credo videre bona Domini, in terra viventium. Vox Ecclesiae. In terra viventium, quia pignus nostrum illuc sursum habemus, quod est Christus. Ille accepit de nostra terra mortale corpus, et nos ab ipso accepimus spem et fidem, et per spem et fidem credentes, perveniemus in terram viventium: in qua sancti capient haereditatem regni coelorum. Exspecta Dominum. Id est, usque in finem saeculi quidquid tibi accesserit [ Forte acciderit], pro Christo patienter sustine.
 
 
-[0898B] {#pl.26.0898b}
+[898B] {#pl.26.898b}
 Viriliter age. Id est, fortiter age: ut dixit Angelus ad Jesum: Confortare, et esto robustus (Josue I) . Et confortetur cor tuum: hoc est, anima tua. Et exspecta Dominum: hoc est, sustine Dominum. Propheta hic hortatur fidelem illum, qui usque nunc locutus est, dicens: Exspecta primum, ut contra certamina mundi a Deo conforteris. Exspecta deinceps, ut victor ab eodem Domino coroneris: quia non coronabitur, nisi qui legitime certaverit. Nos vero deprecemur Dominum, ut ipso confortante, sustinendo viriliter mundialium fluctuum procellas, exspectemus per fidem: quoadusque veniat reddere, quae dignatus est polliceri.
 
 ### PSALMUS XXVII.
 PSALMUS XXVII.
 
 
-[0898C] {#pl.26.0898c}
+[898C] {#pl.26.898c}
 Psalmus ipsi David. Psalmus vocem habet ipsius mediatoris, Passionis in conflictu loquentis ad Patrem. Quae autem inimicis optantur: non malitiae est, sed ratio prophetiae praedicentis: quae eis pro malis suis immineant. Vel vox hominis assumpti in divinitate: Clamavit Jesus in cruce, et dixit: Eli, Eli.
 Ad te, Domine, clamavi, Deus meus. Ut me clarifices illa claritate quam habui apud te priusquam mundus fieret: quia nunc hominem assumpsi. Ne sileas a me. Sed loquaris: quia aequalem tecum habeo aeternitatem. Ne sileas a me: hoc est, non me derelinquas. Et ero similis descendentibus in lacum. Id est, in miseriam istius vitae: quia si divinitas ab eo recessisset, similis nobis in miseria fuisset. Si silueris, ero similis pereuntibus: tamen si taceas, non cognosceris.
 
 
-[0898D] {#pl.26.0898d}
+[898D] {#pl.26.898d}
 Exaudi vocem deprecationis meae, dum oro ad te. Oravit Christus in cruce pro toto mundo, et pro Judaeis, et pro apostolis. Dum extollo manus meas ad templum sanctum tuum. Extollo manus meas: id est, extendi eas in cruce. Ad templum sanctum: id est, ad hoc extendi, ut templum tibi praepararem: hoc est, corpus Ecclesiae. Et assimilabor descendentibus in lacum. Lacus significat infernum: locum videlicet eorum qui sub custodia retinentur. Et alibi scribitur: Usque ad captivam quae erat in lacu (Exod. XII) : Exaudi vocem deprecationis meae, dum oro ad te: dum extollo manus meas ad templum sanctum tuum: in cruce scilicet pro credentibus, qui templum tuum futuri sunt.
 
 
-[0899A] {#pl.26.0899a}
+[899A] {#pl.26.899a}
 Ne simul tradas me cum peccatoribus. Peccatores, latrones, inter quos pendebat, ut ait propheta: Et inter iniquos deputatus est (Isai. LIII) . Cum operantibus iniquitatem ne perdas me. Id est, in die judicii cum his latronibus, aut caeteris malis. Tam ad Christum, quam ad Ecclesiam pertinet, ut non sic peream, mortem suscipiens, sicut operarii iniquitatis.
 Cum his qui loquuntur pacem cum proximo suo: mala autem, etc. Loquebantur Judaei pacem cum Christo, dicentes: Magister, scimus quia verax es, et quia a Deo venisti magister, et viam Dei in veritate doces (Matt. XXII) . Mala autem sunt in cordibus eorum, quando interrogabant eum: Licet tributum dari Caesari, an non (Marc. XII) ?
 
 
-[0899B] {#pl.26.0899b}
+[899B] {#pl.26.899b}
 Da illis secundum opera eorum. Qui te non intelligunt per beneficia, intelligant per cruciatus, ut male agentes, bona tua invenire non possint. Propheta non optando, sed pronuntiando, dicit: Ac si dixisset: Daturus es illis vindictam in die judicii. Et secundum nequitiam adinventionum eorum, etc. Studia eorum sunt, ut mihi noceant, et laqueos tentationum intendant: ideo justum est, ut in his ipsi deficiant. Redde retributionem eorum ipsis. Ipsi enim reddiderunt mala pro bonis, te non intelligentes. Quoniam non intellexerunt opera Domini, etc. Machinae eorum quae contra Ecclesiam meam eriguntur, nihil praevaleant.
 
 
-[0899C] {#pl.26.0899c}
+[899C] {#pl.26.899c}
 Benedictus Dominus. Pater. Quoniam exaudivit vocem deprecationis meae. Respondens ante passionem: Et clarificavi, et iterum clarificabo (Joan. XII) .
 Dominus adjutor meus. In passione. Et protector meus. In morte. Et in ipso speravit cor meum, Humanitas in divinitate. Et adjutus sum. In tribulatione, ut resurgerem.
 Et refloruit caro mea. Caro Christi in resurrectione refloruit. Vel, refloruit caro mea: refloruerunt apostoli: quia post negationem, ad fidem venerunt. Refloruit caro mea, procedense tumulo incorrupta. Et refloruit caro mea. Pro carne, Theodotio cor interpretatus est. Aliter: Quippe resurreximus cum Christo. Et de resurrectione dicitur: Ossa vestra ut herba orientur (Isai. LXVI) . Et ex voluntate mea confitebor illi. Ipsi Patri, ut illud: Confitebor tibi, Pater, Domine coeli et terrae: quia abscondisti haec a sapientibus et prudentibus, et revelasti ea parvulis (Matt. XI) . Et Ecclesia Christo: ut illud: Providentes gregem, non coacte, sed voluntarie (I Petr. III) ; et item: Voluntarie sacrificabo tibi, et confitebor nomini tuo (Psal. LIII) . Et ex voluntate mea confitebor ei, non ex necessitate. Confitebor tibi per baptismum. Dominus fortitudo plebi suae. Populo Christiano. Et protector salutarium Christi sui est. Quicumque in Christo baptizatus est, et ipse Christus vocatur. Sciendum autem quod et iste psalmus, excepta una littera, in Hebraeis voluminibus scriptus sit secundum ordinem litterarum. Protector, hoc est, defensor. Salutarium Christi sui est. Pluraliter dicit: quia omnes virtutes Christi divinitas custodit.
 
 
-[0900A] {#pl.26.0900a}
+[900A] {#pl.26.900a}
 Salvum fac populum tuum, Domine. Hoc est, populum Christianum. Vel, salvam fac plebem tuam, Domine, quam morte mea redemi. Et benedic haereditati tuae. Quam per corporis et sanguinis mei mysterium in Ecclesia congregasti. Hereditas Christi, sua Ecclesia, de qua dixit: Dabo tibi gentes in haereditatem tuam (Is. II) . Et rege eos, et extolle illos usque in saeculum. Rege illos, ac si dicat: Tu rege, non diabolus, nec peccatum. Et extolle eos usque in saeculum: hoc est, defende eos usque in saeculum, in vita aeterna. Tu, Domine, rege et eleva nos: quia populus tuus sumus, ut in hac vita quae tibi sunt placita facientibus ab hac mortalitate in immortalitatem, te commutante, extollamur: id est, in coelestibus elevemur, regnaturi cum sanctis tuis.
 
 ### PSALMUS XXVIII.
 
 
-[0900B] {#pl.26.0900b}
+[900B] {#pl.26.900b}
 PSALMUS XXVIII.
 In finem, Psalmus David, in consummatione tabernaculi. Quando area de captivitate Philistinorum reducta est, pro qua multa mala habuerunt, dimissa est, in Silo, et David aedificavit ei tabernaculum: in quo hortatur populum, ut offerant sacrificia Deo (I Reg. IV, V et seq.) . David apertissime figuram Christi tenet, et arca figuram Ecclesiae. Sicut David reduxit arcam de captivitate, sic et Christus reduxit arcam, hoc est, sanctam Ecclesiam de captivitate: id est, de potestate diaboli. Psalmus ergo vocem continet prophetae loquentis de perfectione Ecclesiae in hoc saeculo congregatae.
 Afferte Domino, filii Dei. Qui per gratiam in adoptionem filiorum vocati estis. Vox Christi praedicatores admonet: Afferte praedicationem, et exemplum, vel fidem et opera. Afferte Domino filios arietum. Quos per Evangelium duces gregum apostoli genuerunt. Arietes, apostoli dicuntur. Arietes in capite duo cornua habent. Et sancti apostoli duo cornua habuerunt: id est, duo testamenta praedicaverunt. Filii arietum, successores apostolorum sunt, quos genuerunt per verbum praedicationis. Consummatio tabernaculi, secundum sensum, perfectio Ecclesiae est conjunctae de Judaeis et gentibus hic in praesenti.
 
 
-[0900C] {#pl.26.0900c}
+[900C] {#pl.26.900c}
 Afferte Domino gloriam et honorem. Ut per opera vestra glorificetur aeternus Deus per verbum et exemplum. Unde dicit: honorificabant et glorificabant. Filios generant, ut diximus, per praedicationem, ut Paulus dixit: Per Evangelium ego vos genui (II Cor. IV) . Hoc est, gloria et honor Dei. Afferte Domino gloriam nomini ejus. Gloriosum per vos nomen ejus in cunctis innotescat. Nomen Patris, Filius est: gloria Christi, Ecclesia est. Adorate Dominum in atrio sancto ejus. Dilatate cor vestrum in sanctificatione perfecta, in qua Deus habitet: id est, in Ecclesia, vel in conscientia: ubi unusquisque ipsum adorare debet.
 
 
-[0900D] {#pl.26.0900d}
+[900D] {#pl.26.900d}
 Vox Domini. Praedicatio Domini. Super aquas. Super populos. Ut illud: Aquae multae, populi multi (Apoc. XVII) . Vel, vox Domini super aquas: id est, in Baptismo super Christum, ut dicit: Hic est Filius meus dilectus, in quo mihi complacui (Matt III) . Super aquas: quia populus qui ibidem aderat, vocem audivit. Vel, super aquas, ut apostolis ait: Ite, baptizate omnes gentes in nomine Patris, et Filii, et Spiritus sancti (Matt. ult.) . Deus majestatis. Deus potestatis. Intonuit Dominus super aquas multas. De tabernaculo corporis assumpti, terribiliter populis conversionem praedicavit, dicens: Poenitentiam agite, appropinquabit enim regnum coelorum (Matt. III) . Sicut tonitruum a nube procedit, ita et Christus intonuit a nube: hoc est, de corpore suo, quando dixit: Poenitentiam agite.
 
 
-[0901A] {#pl.26.0901a}
+[901A] {#pl.26.901a}
 Vox Domini in virtute. In credentibus potens facta, quando dixit: Lazare, veni foras (Joan. XI) . Vel in virtute, qua in unoquoque sancto loquitur. Vox Domini in magnificentia. Quando magnificatur per opera sanctorum. Magnificentia, Ecclesiis dilatata.
 
 
-[0901B] {#pl.26.0901b}
+[901B] {#pl.26.901b}
 Vox Domini confringentis cedros. Cedri dicuntur omnes sublimes, et excelsi, vel superbi. Confringet illos, aut per poenitentiam, aut in die judicii in vindicta. Cedros, superbos quosque. Ecce securis ad radices arborum posita est. Confringentis cedros, humilians superbos. Sciendum quod cedrus duas habet intelligentias, sicut et unicornis: hoc est, si ad bonam partem, justos; si ad malam, peccatores ac superbos ostendit. Et confringet Dominus cedros Libani. Conteret per poenitentiam elationes ejus, ac collidet dum ignobilia elegit, ut fortia conterat et confundat.
 Et comminuet eos ut vitulos Libani. Ramos earum, et virgulta calcibus verberans. Pro hoc in Hebraeo habet, et vitulus Libani. Excisa superbia ac petulantia, adducit eos ad imitationem humanitatis suae, quia tamquam vitulus immolatus est. Iste vitulus est saginatus qui occisus est, hoc est, Christus pro salute mundi. Sicut confringit vitulus de cornibus virgulta tenera: ita Christus confregit Judaeos. Unde dixit: Jam securis ad radices arborum posita est (Matt. III) . Et dilectus quemadmodum filius unicornium. Factus est dilectus Filius Dei per assumptionem corporis, filius Judaeorum, et contrivit eos qui per superbiam singularem, suam erigere justitiam conabantur. Christus est filius Judaeorum, quia ex stirpe eorum secundum carnem fuit. Judaei unicornes dicuntur, pro una lege quam habuerunt, per quam in superbiam se extulerunt.
 
 
-[0901C] {#pl.26.0901c}
+[901C] {#pl.26.901c}
 Vox Domini intercidentis flammam ignis. Poenitentiam Joannes in deserto praedicans, omnem gehennae restinguebat ardorem. Intercidentis, id est, dividentis persecutorum furentem iracundiam: cum alii dicerent, hic est Christus, alii autem dicebant, non: sed seducit turbam (Joan. VII) . Ille vero praecidens hunc furorem, credentes ascivit charitati suae: incredulos autem reliquit. Post flammam sonus venit: ita et post praedicationem persecutio. Vox Domini intercidentis, id est, auxilium illius inter persecutores, quia suis sanctis subvenit. Intercidentis flammam: illam flammam idoli, ubi tres pueri fuerunt. Vel quotidie in unoquoque nostrum, flammam libidinis per confessionem et gratiam sancti Spiritus intercidit, id est, per orationem sacerdotis facit cessare, sicut legimus per Aaron, Deum fecisse in deserto (Num. XVI) . Vox Domini concutientis desertum. Anima quae deserta fuerat, occupantibus ante se vitiis, ad verba poenitentiae commovebitur: ut exeuntibus vitiis ab illa, habitabilis Deo fiat. Vox Domini concutientis desertum. Ad fidem commovens gentes desertas, in quibus nullus sulcus praedicationis impositus erat ad suscipiendum verbum Dei. Vel gentes quae desertae erant, conversae sunt de infidelitate ad fidem, per verbum praedicationis. Et commovebit Dominus desertum Cades. Tunc celebrabuntur hac mundi solitudine verba sancta Legis, quae prius a Judaeis non intelligebantur: quia Cades, interpretatur Sancta. Vel aliter: Commotio tineae. Bene illos tineae comparavit, quia sicut tinea pannos comedit: sic conscientia eorum eos comedebat. Commotio tineae dicitur, eo quod commovit illos de illorum conscientia prava, ad fidem Ecclesiae.
 
 
-[0902B] {#pl.26.0902b}
+[902B] {#pl.26.902b}
 Vox Domini praeparantis cervos. Cervos volunt quidam quasi superatores venenosarum linguarum in Ecclesia. Cervi, praedicatores. Praeparavit illos, quando misit ipsos praedicare. Cervi transeunt et calcant spinas vel serpentes: sic, et praedicatores venena diaboli et spinas peccatorum transeunt, et ad altiora fugiunt: id est, ad theoricam vitam. Et revelabit condensa. Obscura divinarum Scripturarum sive mysteriorum coelestium, per Spiritum sanctum patefecit. Unde in Evangelio illi duo quibus ipse apparuit, dicebant: Nonne cor nostrum ardens erat in nobis, cum loqueretur in via, et aperiret nobis Scripturas (Luc. XXIV) ? Et in templo ejus. Hoc est, in Ecclesia. Omnes dicent gloriam. Collaudant claritatem Dei. Vel gloria Patri, et Filio, et Spiritui sancto.
 
 
-[0902C] {#pl.26.0902c}
+[902C] {#pl.26.902c}
 Dominus diluvium inhabitare facit. Aridam terram Deus non possidet. Simul attende vim verbi, quod non dixerit aquas, sed diluvium: ut abundantiam gratiae spiritualis ostenderet, tamquam in arca Noe sanctos a fluctibus saeculi hujus protegens. Et modo inhabitat diluvium in conscientia per abundantiam Spiritus sancti, per quem delentur peccata. Et sedebit Dominus rex in aeternum. In Ecclesiis vel in sanctis, qui sedes ejus effecti sunt, vel humanitas Christi ad dexteram Dei Patris. Reges, sancti dicuntur, qui se regunt.
 
 
-[0902D] {#pl.26.0902d}
+[902D] {#pl.26.902d}
 Dominus virtutem populo suo dabit. Id est, virtutem fidei. Populo suo, populo Christiano, dimicanti contra hujus mundi turbines ac procellas. Et benedicet populo suo in pace. Populo Christiano benedicet et hic et in futuro, quando dicturus erit: Venite, benedicti Patris mei (Mat. XXV) : In pace, in semetipso, quia ipse est pax nostra, qui fecit utraque unum (Ephes. II) . In seipso nos benedicit pax vera Christus Dominus, qui sumus Ecclesiastica plebs.
 
 ### PSALMUS XXIX.
@@ -1406,347 +1405,347 @@ PSALMUS XXIX.
 Psalmus cantici in dedicatione domus David. Psalmus cantici, laus cum opere, dedicatio domus David, resurrectio Salvatoris intelligitur, in qua omnia vitae corpora dedicantur. David figuram Christi tenet. Domus David, domus Christi, id est, humanitas, domus est divinitatis. Tunc aedificavit domum, quando humanitatem carnis assumpsit. Et tunc dedicavit, quando a mortuis eum resurgere fecit. Et modo aedificatur domus David, id est, Christi: hoc est, Ecclesia usque in finem aedificatur, sed in resurrectione dedicatur, quando immortalitatem acceptura est. Vocem redemptoris nostri continet, qui per resurrectionem corporis sui Ecclesiam (quae omnium mater est) acquisitam suo nomini dedicavit.
 
 
-[0903A] {#pl.26.0903a}
+[903A] {#pl.26.903a}
 Exaltabo te, Domine, quoniam suscepisti me. Excelse te glorificabo, Pater: quoniam suscepisti me de morte. Exaltabo te, Domine. Vox Christi ad Patrem, et vox Ecclesiae ad Christum. Exaltabo te, laudabo te. Quoniam suscepisti me, id est, Christum ad dexteram Patris. Et Christus suscepit Ecclesiam, quando humanitatem carnis assumpsit. Nec delectasti inimicos meos super me. Ut meo jucundarentur interitu. Quomodo dicit, nec delectasti inimicos, dum et Judaei Christum crucifixerunt, et conspuerunt, et flagellaverunt, et persecutores delectantur super Ecclesiam, quando persequuntur? Sed nec Judaei delectati super Christum fuerunt: quia non potuerunt eum exstinguere sicut voluerunt. Sed hic non intelligendum de hominibus, sed de daemonibus, quia delectari coeperunt, quando aestimaverunt eum cum latronibus ad infernum ducendum: sicut in montem se permisit ab eodem duci (Luc. IV) . Sed non fuerunt delectati daemones, quia tunc et principem, et suos subjectos ligavit: ita nec super Ecclesiam erunt delectati in die judicii, quando dicturi erunt sancti: Ubi est, mors, aculeus tuus: ubi est, mors, victoria tua? Absorpta est mors in victoria (I Cor. XV) : id est, in victoria sanctorum disrupta est.
 
 
-[0903C] {#pl.26.0903c}
+[903C] {#pl.26.903c}
 Domine Deus meus, clamavi ad te, et sanasti me. Domine Deus meus. Oratio Christi, sive Ecclesiae. Sanasti me: resurgere me fecisti, ut corpus mortalitati obnoxium non corrumperetur a morte.
 Revocasti ab inferis animam meam: id est, animam Christi cum aliis animabus sanctorum Deus de inferno revocavit. Ipse se resuscitatum a patre pronuntiat, sicut ait Apostolus: Qui crediderit quod Deus illum suscitavit a mortuis, salvus erit (Rom. IV) . Salvasti me a descendentibus in lacum. Id est, de miseria istius vitae praesentis. Vel de lacu inferni, ubi animae peccatorum sunt: ne sicut illi, praeceps caderem in mortem. Hinc tam immensum miraculum propheta cernens, exsultat et dicit.
 
 
-[0903D] {#pl.26.0903d}
+[903D] {#pl.26.903d}
 Psallite Domino, sancti ejus, etc. Quod memoratus vestri sanctificavit vos vocando ad agnitionem nominis sui. Psallite, Domino, sancti ejus. Propheta hortatur sanctos, ut laudent illum a quo salvati sunt. Et confitemini memoriae sanctitatis ejus. Memoria, id est, ut memores sitis beneficiorum qualiter vos de peccato redimere venit.
 Quoniam ira in indignatione ejus, et vita in voluntate ipsius. Non quod ira aut indignatio in Deo sit, sed justa vindicta. Indignatio Dei fuit, quando Adam peccavit. Ira, justa vindicta intelligitur: quando cum a paradiso dejecit. Et vita in voluntate ipsius, id est, sicut per Deum justa vindicta super ipsum Adam venit: ita per ipsum, id est Deum, vita restituta est, quando humanitatem carnis assumpsit. Quoniam ira in indignatione ejus: cum se de impiis vindicat. Et vita in voluntate ipsius: ut qui fecerit voluntatem ejus, maneat in aeternum.
 
 
-[0904A] {#pl.26.0904a}
+[904A] {#pl.26.904a}
 Ad vesperum demorabitur fletus. Cum in passione ejus tenebris obtecta omnia essent, apostoli in fletu et gemitu morabantur. Et ad matutinum laetitia. Futuram Domini gloriam, quae matutina ejus resurrectione praefloruit, figuravit. Ad vesperum demorabitur fletus, et ad matutinum laetitia. Vesper post meridiem dicitur: post meridiem, Adam in paradiso vocem Domini audivit deambulantis, et sub arboris foliis se contexit, tremefactus, eo quod pactum trangressus esset. Vespera, tota ista vita praesens intelligitur, quia per peccatum Adae, omnes usque in finem saeculi gemunt. Fletus quia fletum habet homo, quando recordatur bona paradisi quae perdidit in Adam. Et ad matutinum laetitia: id est, in resurrectione, quando simul jam ad libertatem restitues. Vel vesperum, quando flebat Maria et apostoli in Passione Domini. Et mane laetitia, quando resurrexit, ut dictum est mulieribus: Ite et nuntiate fratribus meis ut eant in Galilaeam; ibi me videbunt (Matth. XXVIII) . Et dixerunt mulieres ad apostolos: Vidimus Dominum, et haec dixit nobis (Joan. XX) . Ad vesperam demorabitur fletus, et ad matutinum laetitia. Potest hoc et de tempore Passionis, sicut superius, et de resurrectione, et consummatione saeculi accipi.
 
 
-[0904C] {#pl.26.0904c}
+[904C] {#pl.26.904c}
 Ego autem dixi in abundantia mea: Non movebor in aeternum. Haec redemptus populus dicit: Jam nullam a te satiatus patior egestatem: neque in te defixus, commoveor. Ego autem dixi in abundantia mea: Non movebor in aeternum. Vox Adam in paradiso quia sine fine ibidem se putabat esse. Et dum sic cogitasset, et tanta bona ei dedisset, coepit cogitare quid esset causae, cur praecepisset ei Deus ne contingeret de pomo vetito. Hoc vero, inquit, probare volo. Et [ Al. ei] contigit, et probavit: quia projectus est.
 Domine, in voluntate tua praestitisti decori meo virtutem. Et ipsa est vox Adae postquam projectus est de paradiso pro sua culpa. Tunc cognovit quod sapientia lucis ab eo recessisset: et quod a Deo in paradiso collocatus fuerat abundantiae, non a semetipso. Avertisti faciem tuam a me, et factus sum conturbatus. Tunc avertit faciem suam Deus ab Adam, quando peccavit. Et tunc conturbatus est, quando sub maledictione de paradiso projectus est. Et unusquisque homo quando de suis conturbatur peccatis. Vel aliter; Domine, in voluntate tua, et non ex mea: praestitisti decori meo, corpori assumpto: virtutem, ut te cognoscerem. Avertisti faciem tuam a me, cum peccarem: et factus sum conturbatus. Ignorabam enim adhuc lumen veritatis tuae.
 
 
-[0904D] {#pl.26.0904d}
+[904D] {#pl.26.904d}
 Ad te, Domine, clamabo, et ad Deum meum deprecabor. Christus Dominus hoc dicit, qui pro redempto populo interpellat ad Patrem. Christus clamavit in cruce, et Ecclesia in persecutione.
 
 
-[0905A] {#pl.26.0905a}
+[905A] {#pl.26.905a}
 Quae utilitas in sanguine meo, dum descendo in corruptionem? Si non resurrexero: nam quia effusus est sanguis meus, surgam et sit utilitas: ut acquiram omnes gentes resurrectione mea. Humanitas Christi ad Patrem loquitur, ac si dixisset: Nulla est utilitas quod sanguinem effudi, nisi resurrexero a mortuis. Vel, quae utilitas in sanguine meo, id est, in gente mea? Judaeorum nulla est utilitas: quia non credunt, nisi hominem purum tantum. Non solum non crediderunt, sed etiam latus ejus aperuerunt.
 Numquid confitebitur tibi [Al. tacet tibi] pulvis? Non poterit turba impiorum, quae adhuc, velut pulvis, omni vento doctrinae movetur, justificari, si ego non resurgam. Si ego non resurrexero, non confitebitur tibi pulvis. Pulvis, id est, impii, vel infructuosi. Aut annuntiabit veritatem tuam. Id est, Christum tuum: ac si dicat: Si non resurrexero, non annuntiant.
 
 
-[0905B] {#pl.26.0905b}
+[905B] {#pl.26.905b}
 Audivit Dominus, et misertus est mei. Audivit Dominus, Deus Pater, et misertus est mei. Vox Christi, quia resurgere me fecit a mortuis. Dominus factus est adjutor meus. Defensor meus, qui me fecit primogenitum mortuorum.
 Convertisti planctum meum. Cum dicerem: Tristis est anima mea usque ad mortem. In gaudium mihi. Cum resurgens dixi: Ite, nuntiate fratribus meis, ut eant in Galilaeam, ibi me videbunt. Sed haec sicut a Christo, ita etiam ab Ecclesia dicuntur: cujus planctus, resurgente Domino, in gaudium est conversus, et quae deinceps cum ipso Domino, et ad ipsum Dominum, jam mundata Agni sanguine dicit:
 
 
-[0905C] {#pl.26.0905c}
+[905C] {#pl.26.905c}
 Conscidisti saccum meum. Velamentum peccatorum meorum: quia saccus, et cilicium ad peccatores pertinet. Dum ergo dicit: Conscidisti saccum meum, et alibi dicit: Induebam me cilicio, et humiliabam in jejunio animam meam (Psal. IV) , et quidem Christus non est usus isto indumento. Quid est saccus Christi, nisi mortalitas quam de nobis assumpsit? Tunc conscissus est iste saccus, quando resurrexit, et immortalis effectus est. Et licet habuit saccum, sed non habuit opus sacci: id est, peccatum: de quo scriptum est: Qui peccatum non fecit: nec dolus inventus est in ore ejus (Isai. LIII) . Nobis ergo necesse est saccum et cilicium induere: quia opus sacci habuimus, id est, peccatum. Praecinxisti me laetitia. Id est, laetitia resurrectionis, sive Christum, sive Ecclesiam in futuro: induens me stola prima immortalitatis per resurrectionem tuam.
 
 
-[0905D] {#pl.26.0905d}
+[905D] {#pl.26.905d}
 Ut cantent [Al. cantet] tibi gloria mea. In his qui crediderunt gloriae resurrectionis. Et non compungar. A stimulis peccatorum. Neque Christus: quia nullum habuit peccatum.
 Domine Deus meus, in aeternum confitebor tibi. Id est, sine fine laudabo te. In his, ut jam dixi, tibi concinam atque confitear: qui in me congregati sunt per resurrectionem meam. Omnia enim quae in hoc psalmo humiliter de Christo dicuntur, ad assumptionem corporis magis referenda sunt, quam ad potentiam Deitatis. Nos quoque supplices deprecamur, ut convertat Dominus in gaudium planctum nostrum, remissa mole facinorum; ac mysterio resurrectionis suae laetificatos attollere dignetur in coelum: pro quibus descendere dignatus est in infernum.
 
 ### PSALMUS XXX.
 
 
-[0906A] {#pl.26.0906a}
+[906A] {#pl.26.906a}
 PSALMUS XXX.
 In finem, Psalmus David, etc. Psalmus ipsius Mediatoris initio continet vocem; deinde redempti sanguine ejus populi, gratias agentis, ex ipsius interponitur persona prophetae. Ait ergo Redemptor ad Patrem:
 
 
-[0906B] {#pl.26.0906b}
+[906B] {#pl.26.906b}
 In te, Domine, speravi, non confundar in aeternum. In te, Pater, spes est corroborationis meae, dum mihi tamquam caeteris hominibus insultant adversarii, vel illudunt. Vel vox prophetae ex persona Ecclesiae dicit, non confundar: quia recte confiteor finem Trinitatis. In te, Domine, speravi. In te, non in me. Non confundar in aeternum: quia qui illum integre confitentur, non confundentur neque hic, neque in futuro. Et in tua justitia libera me, et eripe me. De fovea quam statuerunt animae meae. Quia nisi a Deo justificemur, per nos non possumus justificari. Unde scriptum est; Qui se justificat, ipse se condemnat (Job IX) . Unde et Paulus de quibusdam dicit: Suam quaerentes statuere justitiam, justitiae Dei non sunt subjecti (Rom. X) .
 
 
-[0906C] {#pl.26.0906c}
+[906C] {#pl.26.906c}
 Inclina ad me aurem tuam. Vox Ecclesiae ad Christum. Per aurem benignitas Dei intelligitur. Inclinat Christus aurem, quando exaudire dignatur. Vel tunc inclinavit Deus aurem suam, quando misit Verbum suum, et nos exaudivit in mundo; et intantum inclinavit, ut nostra peccata digito in terra scriberet. Accelera ut eripias me. Accelera, id est, festina: ut eripias me. Vult sancta Ecclesia liberari de corpore, ut ait Paulus: Cupio dissolvi, et esse cum Christo (Philip. I) .
 Esto mihi in Deum protectorem. Vox Ecclesiae. In Deum protectorem. In Deum defensorem: quia multi sunt dii nocivi, qui non prosunt. Unde Paulus dicit: Sunt quidem dii multi, et domini multi: nobis tamen unus Deus, una fides, unum baptisma (I Cor. VIII) . Esto mihi in Deum protectorem, tamquam proximus. Et in domum refugii, ut salvum me facias. Quia Ecclesia, tempestate persecutionis, ad Deum habet refugium. Ut salvum me facias, a peccatoribus. Domus autem refugii ipse est in quo Pater inhabitat. Multi volunt fugere a praesentia Dei: sed non possunt evadere, ut ait propheta: Et a facie tua quo fugiam (Psal. CXXXVIII) ? Sed nos, dicit Ecclesia, insimul in domo habemus refugium: hoc est, in ipso qui est Deus.
 
 
-[0906D] {#pl.26.0906d}
+[906D] {#pl.26.906d}
 Quoniam firmamentum meum, et refugium meum es tu. Ad sustinendos eos qui in me saeviunt. Vel firmamentum fidei; et refugium meum es tu: refugium meum dicit: quia Ecclesia in Christo habet refugium, ut ait propheta; Domine, refugium factus es nobis (Psal. LXXXIX) . Propter nomen tuum educes me. Ut hoc notum faciam gentibus credituris. Propter nomen tuum dux mihi eris: Quando ego facio aliquid boni, nomen Domini ex hoc glorificatur. Et enutries me. Aggregatis paulatim sanctis, educas Ecclesiam tuam, quae in me fundatur. Et enutries me. Tunc enutrivit Ecclesiam, quando nostram carnem suscepit. Unde et Paulus: Nemo enim carnem suam odio habet, sed nutrit et fovet (Ephes. V) . Et enutrivit nos, ut fortes simus.
 
 
-[0907A] {#pl.26.0907a}
+[907A] {#pl.26.907a}
 Et educes me de laqueo quem absconderunt mihi. Laqueus dicitur captio: quia quamdiu in via es, hoc est, in Christo, non times in laqueum cadere: laquei secus viam ponuntur. Via, Christus est: sicut ipse ait: Ego sum via (Joan. XIV) . Et tu si es in via, hoc est in Christo, non times cadere in laqueum diaboli: quia omnis laqueus ab ipso est. Quoniam tu es protector meus: in manus tuas commendo spiritum meum. Vox Christi ad Patrem in Passione: quando commendavit animam suam, et dixit: Pater, in manus tuas commendo spiritum meum (Luc. XLVI) . Quod commendatur, salvum recipitur. Et ipse dixit: Potestatem habeo ponendi animam meam, et potestatem habeo iterum sumendi eam (Joan. XX) . Tu es protector meus. Vox Ecclesiae. In manus tuas commendo spiritum meum: hoc est, in potestatem tuam commendo animam meam. Hoc exemplum accepit Ecclesia a Christo. Hoc et sanctus Stephanus fecit: hoc et sancti orant, quando exeunt de corpore, ut illud: Fideli creatori commendant animas suas in benefactis. Hoc in cruce positus Dominus dixit, quod in Patris manus spiritum commendaverit: cito eum ipso resuscitante sumpturus. Dicat nunc populus redemptus sanguine Agni: Redemisti me, Domine, Deus veritatis. Qui es veritas et vita: quia quod promisit Deus, non mentitur. Sicut promisit per servos suos prophetas: ita et venit, et redemit nos sanguine suo. Unde et Paulus dicit; Empti enim estis pretio magno (I Cor. VI) .
 
 
-[0907C] {#pl.26.0907c}
+[907C] {#pl.26.907c}
 Odisti omnes observantes vanitatem, supervacue. Supervacue dicit: non quod Deus odiat quemquam. Absit hoc sentire. Sed qui istam tantummodo vitam praesentem amant, et coelestia contemnunt: sperantes inaniter in beatitudinem saeculi seducentis, odit illos Deus. Non quod odium, sicut dixi, in Deum cadat: sed odire Deus, qui sic faciunt, dicitur: id est, repudiare: quia repudiat illos Deus.
 
 
-[0907D] {#pl.26.0907d}
+[907D] {#pl.26.907d}
 Ego autem in te, Domine, speravi. Vox Ecclesiae: Non in me: sed in te speravi et spero: exspectans resurrectionem tuam. Exsultabo et laetabor in misericordia tua. Pro quo exsultabo, et pro quo laetabor? Pro hoc quod sequitur.
 Quia respexisti humilitatem meam. Exsultabo, corpore: laetabor, mente. Tunc respexit, quando carnem suscepit: quia contemptibilis, et captiva, et despecta erat Ecclesia. Exsultabo et laetabor in misericordia tua, pro tantae pietatis commodo, nt me tua morte redimeres: quia respexisti humilitatem meam, in spe illa positam, per quam ea quae non videntur, desiderantur. Salvasti de necessitatibus animam meam. Necessitates corporis multae sunt: id est, manducare, bibere, dormire, vel aliud quod necessario est faciendum: sed necessarium animae, omnino unum: id est, vita aeterna. Salvavit Deus animam de sua necessitate: quia dedit ei vitam aeternam: quod est sua necessitas. Proinde salvasti de necessitatibus mortis perpetuae animam meam quae tibi erat charitate devincta.
 
 
-[0908A] {#pl.26.0908a}
+[908A] {#pl.26.908a}
 Nec conclusisti me in manus inimici. Illi concluduntur in manus inimici, qui perseverant in peccatis suis. Sed ego, dicit Ecclesia, non concludar: quia non volo perseverare in malis. Statuisti in loco spatioso pedes meos. Dilatasti unitatem Ecclesiae in toto mundo. Quomodo dicit, in loco? Numquid localis est Deus? Et localis, et non localis. Localis est ad se venientibus, et non localis, quia ubique est: sed invenitur in loco pure quaerentibus. Ut illud: Et motus est locus in quo erant sedentes (Act. IV) . In loco spatioso pedes meos. Pedes, sancti praedicatores, qui portant verbum praedicationis in toto mundo: vel in Ecclesiam, quam tua resurrectione dilatasti in amplitudinem libertatis.
 
 
-[0908B] {#pl.26.0908b}
+[908B] {#pl.26.908b}
 Miserere mei, Domine, quoniam tribulor. Miserere mei; ac si dicat: Fac in me misericordiam, quoniam tribulor. Illorum vox, qui tribulantur a qualibet tribulatione. Miserere mei, Domine, quoniam tribulor. Non jam mortem timens, sed insectationem metuens vitiorum. Conturbatus est in ira oculus meus. Ecclesia conturbatur de vitiis et peccatis, tam de suis, quam et de aliorum. Sed orandum est, ut ira non vertatur in odium, neque de festuca fiat trabs. Vel conturbatur oculus de futuro judicio. Conturbatus est in ira oculus meus, quo te mente cernebam. Anima mea, qua te diligebam. Et venter meus. Quo tui recordabar. Haec omnia conturbata sunt, propter priora delicta.
 
 
-[0908C] {#pl.26.0908c}
+[908C] {#pl.26.908c}
 Quoniam defecit in dolore. Ideo in dolore; quia Ecclesia non potest emendare malos; nec segregare malos a sanctis usque in finem. Unde Dominus dixit: Sinite utraque crescere usque ad messem, et in tempore messis dicam messoribus: Colligite primum zizania, et colligate fasciculos ad comburendum (Matth. XIII) . Vita mea et anni mei in gemitibus. Quamdiu est hic in praesenti vita, habet gemitum et fletum unusquisque homo: Quoniam defecit in dolore vita mea, et anni mei in gemitibus; donec persecutionem patior propter nomen tuum. Praesens vita deficit, quia mihi tempora sunt, perpetuitatem confiteri.
 
 
-[0908D] {#pl.26.0908d}
+[908D] {#pl.26.908d}
 Infirmata est in paupertate virtus mea. Vox Ecclesiae. Infirmata est Ecclesia inter homines malos, inter quos habitat hic in praesenti vita; quia plures sunt peccatores, et pauci sunt sancti. Vel aliter: Infirmata est in paupertate virtus mea. Sanitas hujus corporis, inter cruciatus passionum. Et ossa mea conturbata sunt. Fortitudo utique mea. Ossa fortes sancti; vel ossa, virtutes Ecclesiae, vel sanctorum. Conturbata sunt, ab illo. Unde superius dicit secundum apostolum: Scimus quia omnis creatura congemiscit; non solum illa, sed et nos intra nos gemimus (Rom. VIII) .
 
 
-[0909A] {#pl.26.0909a}
+[909A] {#pl.26.909a}
 Super omnes inimicos meos factus sum opprobrium. Qui me propter tuum nomen persequuntur. Factus sum opprobrium vicinis meis. Vox Christi, et vox Ecclesiae. Domino Judaei multa opprobria dixerunt, et haeretici, et persecutores, dicunt Ecclesiae. Et vicinis meis valde. Qui ad credendum appropinquabit. Et timor notis meis. Quia amici mei, propter metum inimicorum, a me longe recesserunt. Totus psalmus, et super David juxta historiam, et super Dominum juxta prophetiam intelligi potest. Nimium, et timor notis meis, id est, apostolis: qui timuerunt in passione. Vel noti, mali Christiani: qui dicunt se credere in Deum, et operibus negant, et despiciunt vitam sanctorum. Vicini dicuntur, per fidem; et noti, propter christianitatem.
 
 
-[0909B] {#pl.26.0909b}
+[909B] {#pl.26.909b}
 Qui videbant me, foras fugiebant a me. Id est, apostoli; qui viderunt Christum comprehendi in passione, et, relicto eo, fugerunt. Vel Judaei fugiunt sacramenta mysterii Ecclesiae, id est, corpus et sanguinem Christi. Omnes qui videbant me, foras fugerunt a me: non intelligentes interiorem spem meam, pro qua patior; ad exteriora visibilia fugiebant. Excidi tamquam mortuus a corde. Obliti sunt me corde, tamquam si fuerim jam defunctus. Excidi tamquam mortuus a corde. Id est, sic habuerunt Judaei Christum, quasi hominem mortuum pro nihilo.
 
 
-[0909C] {#pl.26.0909c}
+[909C] {#pl.26.909c}
 Et factus sum sicut vas perditum. Sic habuerunt Judaei Christum quasi vas perditum; id est, hominem mortuum in suo peccato. Sic sunt sancti apud haereticos, velut homo perditus. Quoniam audivi vituperationem multorum. Id est, Christi a Judaeis, et Ecclesiae ab haereticis. In circuitu inhabitantium. Id est, in circuitu Christi, et in circuitu Ecclesiae: quos ipsi supradicti circumdederunt. Quoniam audivi vituperationem multorum, commorantium in circuitu. Erant vituperantes me, positi in peregrinatione hujus terrae: sequentes circuitum temporum, et ad patriam aeternam redire nolentes.
 Dum convenirent simul adversum me; accipere animam meam consiliati sunt. Congregati sunt persecutores, et fecerunt consilium, ut acciperent animam meam, ad consentiendum sibi in sceleribus mortis. Ut acciperent animam meam; id est, Judaei Christum; et haeretici, Ecclesiam. Consiliati sunt mala consilia, et non bona. Consiliati sunt, ut quaererent et ut tollerent animam Christi, Judaei; et haeretici, animam Ecclesiae.
 
 
-[0909D] {#pl.26.0909d}
+[909D] {#pl.26.909d}
 Ego autem in te speravi, Domine; dixi: Deus meus es tu. Qui solus fortis es ad liberandum. Vel vox Ecclesiae. In te speravi. In te, non in me. Et peccatores dicunt: In te speravi. Sed sancti, et fidem, et opera habent. Peccatores sperant in Deum, et non timent illum. In manibus tuis sortes meae. Id est, gratia Spiritus sancti. Non per memetipsum, sed a te actio vitae hujus, quae in hoc saeculo geritur.
 
 
-[0910A] {#pl.26.0910a}
+[910A] {#pl.26.910a}
 Eripe me de manu inimicorum meorum, et a persequentibus me. Ne mihi praevaleant.
 Illustra faciem tuam super servum tuum. Illustra, hoc est, cerne et discerne quicumque sit melior de sanctis tuis. Et salvum me fac in misericordia tua; Domine, non confundar, quoniam invocavi te. Illuminatio respectus tui super me refulgeat; ut non confundar, sed salver ab his persecutoribus.
 Erubescant impii, et deducantur in infernum. Erubescant impii, daemones, haeretici, vel qui non credunt resurrectionem. Erubescant tunc, quando illos sanctos quos in despectionem habuerunt, videbunt coronatos, et se condemnatos. Vel qui, relinquentes verum Deum, ligna adorant, ac lapides venerantur. Muta fiant labia dolosa, quae loquuntur adversus justum iniquitatem: in superbia et in abusione. Crucifixum irridentes, et ignorantes resurgentem. Ista cernens propheta, exclamat exsultans et dicit:
 
 
-[0910B] {#pl.26.0910b}
+[910B] {#pl.26.910b}
 Quam magna multitudo dulcedinis tuae, Domine, quam abscondisti timentibus te! Quia multifarie copiosa dulcedo tua est, quam reservasti timentibus nomen tuum. Nec eam in his tentationibus ostendisti: ne, accepta securitate, excederemus a via justitiae. Vel, quam magna multitudo dulcedinis tuae, Domine! id est, quantam gloriam, quanta praemia praeparasti Ecclesiae tuae, ut esset semper cum angelis sine fine in aeternum mansura. Quam abscondisti timentibus te; id est bona sanctorum in temetipso abscondisti.
 
 
-[0910C] {#pl.26.0910c}
+[910C] {#pl.26.910c}
 Perfecisti eis qui sperant in te. Perfecisti: ac si dicat, perfecturus eris. In conspectu filiorum hominum. Qui non erubuerunt confiteri quod credunt, ante reges et potestates, ut ait propheta: Et loquebar in testimoniis tuis in conspectu regum, et non confundebar (Ps. CXVIII) . Quam abscondisti timentibus te: Quia hic per tribulationem pleniter non accipiunt praemium, sed in futuro exspectant. Et perfecisti eis qui sperant in te. Consummata spe, retribuisti exspectata in specie. In conspectu filiorum hominum; qui humana, et non coelestia, quaesierunt. Vel cum ibunt in supplicium aeternum: justi autem in vitam aeternam.
 Abscondes eos in abscondito faciei tuae, a conturbatione hominum. Illuminatio enim vultus tui teget eos; ne ab humana malitia conturbentur: In abscondito vultus tui, scilicet justitiae tuae abditis; hoc est, in secreto tuo, sicut Job, et ipse, et omnia quae habuit, absconsa fuerunt in Deum. A conturbatione hominum, a persecutione peccatorum.
 
 
-[0910D] {#pl.26.0910d}
+[910D] {#pl.26.910d}
 Proteges eos in tabernaculo tuo, a contradictione linguarum. In tabernaculo fidei, a strepitu malarum linguarum velantur, qui dicunt: Quis novit haec? aut quis redivit ex inferis?
 Benedictus Dominus. Cui benedicit omnis creatura. Quomodo dicit: Benedictus Dominus? Numquid illi opus est nostra benedictio? Non, sed ut nos ab ipso benedictionem accipere mereamur. Quoniam mirificavit misericordiam suam in civitate munita. In civitate Jerusalem, in medio mundo. In civitate munita dicitur, eo quod firmata vel robusta sit, et in gyro omnes gentes illam circumdant. In circuitu Ecclesiae totius diffusae: ibi mirificavit misericordiam suam Dominus; quia ibi natus, ibi passus, ibi resurrexit, et inde ascendit ad coelos, ut ait propheta: Operatus est salutem in medio terrae (Ps. LXXIII) . Vel aliter: Jerusalem coelestis munita de congregatione angelorum, et hominum.
 
 
-[0911A] {#pl.26.0911a}
+[911A] {#pl.26.911a}
 Ego autem dixi in excessu mentis meae. Ecclesia quando recordatur de paradiso, quomodo immortalis poterat esse, et cogitat qualiter ibidem poterat esse; et meminit qualis est, et qualiter Deus per angelum Adae loquebatur (Gen. III) , et quomodo oculis interioribus Deum videbat: quando ista cogitat, tunc in excessu mentis est Ecclesia. Ego autem dixi in excessu mentis meae: Projectus sum a facie oculorum tuorum. Populus haec dicit ille conversus ad Christum: Existimavi me, inquit, projectum esse a contemplatione luminum tuorum, et expavi, cum me tanta propter nomen tuum pati permitteres; vel, Projectus sum a vultu oculorum tuorum. Adam, quando transgressus fuit mandatum Dei, tunc projectus est a facie Dei (Ibid.) , et ipse, et nos, et omnis posteritas sua post eum.
 
 
-[0911B] {#pl.26.0911b}
+[911B] {#pl.26.911b}
 Ideo exaudisti vocem deprecationis meae, dum clamarem ad te. Ideo, dicit Ecclesia, exaudisti vocem orationis meae: quia cognovi, ubi poteram esse; et cognosco, ubi modo sum. Exaudisti vocem interioris hominis, te in mentis splendore precantis, et amovisti horribiles tribulationes.
 
 
-[0911C] {#pl.26.0911c}
+[911C] {#pl.26.911c}
 Diligite Dominum, omnes sancti ejus; quoniam veritatem requiret Dominus, et retribuet abundanter facientibus superbiam. Humiliatis his, statuet sanctos suos in magna constantia. Diligite Dominum, omnes sancti ejus. Diligite, id est, amate illum. Quoniam veritatem requiret Dominus, qui perseverant usque in finem in bonitate, ut dictum est: Qui perseveraverit usque in finem, hic salvus erit (Matth. XXIV) .
 Viriliter agite. Hoc est, immobiliter. Et confortetur cor vestrum, omnes qui speratis in Domino. Cor vestrum: hoc est, anima vestra, in Domino semper. Viriliter agite, et confortetur cor vestrum, omnes qui speratis in Domino. Fortiter atque constanter custodite propositum, ut fructum metatis in Christo. Quem supplices deprecamur ut insinuet mentibus nostris curam se diligendi, pro nobis passum jugiter confiteri, ut mereamur contra iniquam superbiam, humilitatis armis viriliter repugnare.
 
 ### PSALMUS XXXI.
 
 
-[0911D] {#pl.26.0911d}
+[911D] {#pl.26.911d}
 PSALMUS XXXI.
 Intellectus David. Intellectus Christi. Duplex intellectus est in isto titulo, maxime de illo Publicano et Pharisaeo qui in templo orabant (Luc. XVIII) : quia unus se justificabat; et alius se condemnabat, id est, accusabat. Psalmus vocem continet prophetae, ostendentis hominem non propriis meritis, sed Dei gratia posse salvari, si confiteatur admissa.
 Beati quorum remissae sunt iniquitates et quorum tecta sunt peccata. Beatus immortalis, laudabilis sive gloriosus. Sed tamen nullus potest apud se esse beatus, nisi ab illo accipiat qui justificat impium: hoc est, Deo. Unde et Paulus dicit: Credenti autem in eo qui justificat impium, deputatur fides ejus ad justitiam (Rom. IV) . Beati quorum remissae sunt iniquitates: quorum peccata per confessionem a Domino diluuntur. Quibus modis remittuntur peccata? Tribus. Remittuntur per baptismum: teguntur per charitatem, non imputantur per martyrium. Et quorum tecta sunt peccata, per charitatem: secundum illud: Charitas operit multitudinem peccatorum (Jacob. V) . Vel, quorum tecta sunt peccata: hoc est, ut hic velentur per poenitentiam, ne in judicio revelentur.
 
 
-[0912A] {#pl.26.0912a}
+[912A] {#pl.26.912a}
 Beatur vir cui non imputabit Dominus peccatum. Qui se in hoc saeculo diligenter potuerit expurgare, vel per martyrium. Quod tegitur, non videtur: quod non videtur, non imputatur; quod non imputatur, nec punietur. Nec est in ore ejus dolus. Hoc est in illius ore qui se confitetur esse peccatorem, sicut Nathanael. Unde Dominus dixit: Ecce vere Israelita, in quo dolus non est (Joan. I) . Et de illo publicano, de quo superius diximus, qui se confitebatur esse peccatorem dicens: Deus, propitius esto mihi peccatori (Luc. XVIII) . Nec est in ore ejus dolus, sed in veritate credens Deum, hoc corde retinuit, quod ore confitebatur.
 
 
-[0912B] {#pl.26.0912b}
+[912B] {#pl.26.912b}
 Quoniam tacui, inveteraverunt in me omnia ossa mea. Non protuli confessionem ad salutem: ideo omnis fortitudo mea in carnis infirmitate consenuit. Quoniam tacui, inveteraverunt in me omnia ossa mea, dum clamarem tota die. Tacui, vox malorum est. Tacui: id est, tacent illorum peccata, et in confessione nolunt dicere. Inveteraverunt ossa, id est, virtutes quas debuerant habere, inveteraverunt per peccatum. Dum clamarem: id est, clamant. Si aliquid boni habent: per vanitatem demonstrant, ut ille Pharisaeus impius faciebat, qui dicebat: Deus, gratias tibi ago, quia non sum sicut caeteri homines, raptores, adulteri. Dum clamarem tota die: in istius vitae momento.
 
 
-[0912C] {#pl.26.0912c}
+[912C] {#pl.26.912c}
 Quoniam die ac nocte gravata est super me manus tua. Potentia tua. Cum essem impius, et blasphemus: gravata est super me manus tua: id est, potestas tua: quia qui hic non emendant, gravatur super illos manus Dei, id est, potestas vindictae in die judicii. Conversus sum in aerumna. In assidua tribulatione flagellorum tuorum. Dum configitur mihi spina. Stimulus conscientiae peccatricis. Conversus sum in aerumna dum configitur mihi spina: aerumna: id est, miseria. Dum configitur mihi spina: id est, dum pungit me conscientia peccati.
 
 
-[0912D] {#pl.26.0912d}
+[912D] {#pl.26.912d}
 Delictum meum cognitum tibi feci, et injustitias meas non abscondi. Sed confessus sum, et patefeci omnia. Scio enim te cito remittere delicta, cum tibi fuerint integre reserata, et ideo dixi:
 Confitebor adversus me injustitias meas Domino. Non enim adversus Dominum, sed adversus me has pronuntiavi ut justificarer: Dixi, pronuntiavi adversus me injustitias meas Domino, et tu remisisti iniquitatem peccati mei. In persona illorum dicit propheta qui convertuntur, sicut ille filius qui peregre profectus est, et dixit: Ibo ad Patrem meum (Luc. XV) . Dixit in corde, ubi Deus videtur: Et tu remisisti impietatem peccati mei. Quae prius gesseram, misericorditer indulsisti.
 
 
-[0913A] {#pl.26.0913a}
+[913A] {#pl.26.913a}
 Pro hac impietate orabit ad te omnis sanctus in tempore opportuno. Tempus opportunum ad exorandum pro peccatis, haec vita est: in qua ideo sancti orant: quia nemo est a peccatis immunis. Pro hac iniquitate, vel pro hac remissione, quod superius dixit: Beati quorum remissae sunt iniquitates, et quorum tecta sunt peccata. Omnis sanctus: hoc est, per baptismum; et qui post baptismum peccat, postea dimittitur illi per poenitentiam, aut per martyrium.
 
 
-[0913B] {#pl.26.0913b}
+[913B] {#pl.26.913b}
 Verumtamen in diluvio aquarum multarum ad eum non approximabunt. Multi fructus diluviorum in judicio impios vallabunt, qui sanctis nocituri non erunt. Verumtamen in diluvio aquarum multarum ad eum non appropinquabunt. Sine angustiis, ait, quae quasi aquis inundantibus comparantur, ad Deum sancti appropinquare non poterunt: quia qui sustinuerit usque in finem, hic salvus erit. Vel, in diluvio aquarum: id est, varietate doctrinarum haereticorum: per hoc ipsi ad Deum non approximabunt.
 Tu es mihi refugium a tribulatione quae circumdedit me. Vox Ecclesiae ad Christum. De hujus saeculi pressuris haec dicit. Exsultatio mea. Quia in te gaudeo. Erue me a circumdantibus me. Vel ab inimicis publicis, vel a peccatis. Dum dixit, exsultatio mea, redime me a circumdantibus me: quomodo dicit, Redime me, cum ille qui redimitur in captivitate est, et illi qui exsultant, redemptione non indigent? Hoc ad sensum pertinet. Vox illorum est, qui cum Deo sunt, et rogant pro illis qui in ista captivitate tribulantur.
 
 
-[0913C] {#pl.26.0913c}
+[913C] {#pl.26.913c}
 Intellectum tibi dabo, et instruam te in via hac qua gradieris. Qualem intellectum dat Deus Ecclesiae suae. Ut intelligat pro qua causa anxiatur sanctus, et facit prosperare peccatores. Intellectum dabo tibi, et instruam te in via hac qua gradieris. In via, scilicet confessionis istius doceam te sapientiam, ut non recedas ab ea. Intelligere te faciam, et docebo te in via hac qua gradieris. Vox Domini loquentis inducitur, et docentis, quomodo homo suum mereatur auxilium, si Dei videlicet praecepta custodiens recto feratur itinere. Itaque ad perfectum munditiae dicit hominem venire non posse. Et quamquam ad perfectum munditiae venire non valeat: tamen in animalium modum pronus non feratur in vitia. Firmabo super te oculos meos. Vox Christi ad Ecclesiam. Firma super te oculos meos: id est, aspectum divinitatis. Firmabo super te oculos meos, ut in dilectione luminis mei permaneas.
 
 
-[0913D] {#pl.26.0913d}
+[913D] {#pl.26.913d}
 Nolite fieri sicut equus, etc. Qui non Dei voluntate, sed proprio motu se regere volunt, et effrenes in luxuriam decidunt, hos propheta coercet verbis terribilibus dicens:
 In chamo et freno maxillas eorum constringe. Freno et chamo moderationis suae, Deus coarctat impiorum supervacuas blasphemias. Equus, indomitus: mulus, piger. Hoc rogat Ecclesia Deum Patrem, ut per frenum, id est, praedicationem, populum gentilem, quos equos nominavit, de lata via et spatiosa saeculi hujus, faciat ad se appropinquare, et populum Judaicum, quos mulos nominavit, qui piger est ad Deum credendum, per chamum, id est, contritionem cordis faciat ad se venire. Qui non approximant ad te. Sed per superbiam elongantur.
 
 
-[0914A] {#pl.26.0914a}
+[914A] {#pl.26.914a}
 Multa flagella peccatorum. Quia aliqui peccatores sunt, quorum in ista vita initiantur flagella, quae postea in futuro habebunt sine fine: Multa flagella peccatorum: qui poenitentiam agere noluerunt. Sperantes autem in Domino misericordia circumdabit. Illa misericordia, ut vitam mereantur aeternam. Qui rectam spem et fidem in Deo habent: ipsos misericordia Dei circumdabit, ut illud: Misit angelum Dominus in circuitu timentium eum (Psal. XXXII) ; et alibi: Custodit Dominus omnes diligentes se (Psal. CXLIV) .
 
 
-[0914B] {#pl.26.0914b}
+[914B] {#pl.26.914b}
 Laetamini in Domino, et exsultate, justi. Propheta hortatur Ecclesiam laetari de spe vitae aeternae et regenerationis: tamen laetatur et hic Ecclesia in tribulatione. Et gloriamini omnes recti corde. Ut Paulus: Qui gloriatur, in Domino glorietur (I Cor. I) . Recti corde dicuntur, quibus omnia judicia Dei placent, et se accusant de suis peccatis, et Deum, sive in prosperis, sive in adversis, semper laudant: Laetamini in Domino, et exsultate, justi; et gloriamini, omnes recti corde. Ut gloria vestra ad eum referatur, sicut ait Apostolus: Qui gloriatur, in Domino glorietur. Quem supplices deprecemur, ut obtectis per indulgentiam peccatis, nec reputatis ultra delictis, mereamur sanctorum exsultationis perpetuae esse participes.
 
 ### PSALMUS XXXII.
 
 
-[0914C] {#pl.26.0914c}
+[914C] {#pl.26.914c}
 PSALMUS XXXII.
 In finem, Psalmus David. Psalmus iste vocem continet prophetae ad Deum hortantis populos: atque monentis justos in quem debeant exsultare.
 Exsultate, justi, in Domino. Propheta hortatur sanctos, ut laudent Deum. Exsultate, justi. Alibi dicit: Gaudete, sed unum est. Alii exsultant in rebus hujus saeculi, alii in circo: alii in theatro: Sed tu, dicit propheta unicuique sancto, in Domino exsulta, et non in prosperitatibus mundi. Rectos decet collaudatio. Rectos dicit, qui in regulam veritatis corda illorum dirigunt: non iniquos, dicente propheta: Vae his qui dicunt dulce amarum, et amarum dulce (Isaiae V) .
 
 
-[0914D] {#pl.26.0914d}
+[914D] {#pl.26.914d}
 Confitemini Domino in cithara. Cithara deorsum habet cavamen, et sex chordas habet. Opera sanctorum intelliguntur per citharam, quae sunt sex opera misericordiae. Et de illis chordis aliae bene cantant: aliae murmurant. Sic et sancti, alii sic, alii vero sic. Confitemini Domino in cithara. In carne vitiis et concupiscentiis mortificata per crucem Dominicam. In psalterio decem chordarum psallite ei. In Decalogo mandatorum. Psalterium desursum habet cavamen: praedicatio vel mandata intelligitur in sanctis, quae de supernis veniunt. Unde dixit: Omne datum optimum, et omne donum perfectum, desursum est descendens a Patre luminum, apud quem non est transmutatio, vel vicissitudinis obumbratio (Jacob. I) . Decem chordarum, id est, decem verba legis. Tria mandata in una tabula, quae ad finem Trinitatis pertinent, haec sunt; primum: Audi, Israel, Dominus Deus tuus Deus unus est; secundum: Non habebis nomen Dei tui in vanum; tertium: Observa diem sabbati (Deut. VI) . Septem, in altera tabula, ad dilectionem proximi pertinent.
 
 
-[0915A] {#pl.26.0915a}
+[915A] {#pl.26.915a}
 Cantate ei canticum novum. Id est, psallite ei novum canticum: id est, novam vitam, quia novus homo venit in mundum: novam legem instituit nobis, et novam Ecclesiam per baptismum. Cantate ei canticum novum, quia resurrexit, quia sedet ad dextram Patris. Bene psallite ei. Ille bene psallit, qui implet in opere quod cantat: id est, praedicat. In jubilatione. Jubilus dicitur, quod nec verbis, nec syllabis, et nec litteris, nec voce potest erumpere, aut comprehendere quantum homo Deum debeat laudare. Bene psallite ei in vociferatione. Per jubilationem quondam sacerdotum, Jericho mundi figuram retinens corruit (Jos. VI) , nunc per nostram orationem, ejus concupiscentiae eliduntur.
 
 
-[0915B] {#pl.26.0915b}
+[915B] {#pl.26.915b}
 Quoniam rectus est sermo Domini. Nec in aliquo curvatur, sed prosperabitur in his ad quae dirigit illum. Et omnia opera ejus in fide. Sicut ait in Evangelio. Si habueritis fidem integram, et dixeritis huic monti, Transfer te et mitte te in mare: fiet (Matth. XVII) . Et omnia quaecumque fideliter petieritis: credite quia accipietis, et venient vobis. Quia rectus est sermo Domini, et omnia opera ejus in fide. Rectus est in rectis. Opera ejus in fide, in fide sanctorum: quia quod promittit Deus sanctis suis, non mentitur.
 
 
-[0915C] {#pl.26.0915c}
+[915C] {#pl.26.915c}
 Diligit misericordiam, et judicium Dominus. Quomodo dicit, diligit misericordiam, cum in alio loco dicat: Ne miserearis pauperi in judicio (Exod. XXII) : id est, non propter pauperem nec propter divitem, non propter proximum et longinquum, non propter cognitum et incognitum, declines a recto judicio: sed prius judica rectum judicium, et postea subveniat misericordia. Diligit misericordiam, quia nos assumpta carne redemit, et judicium, qui inter impios justosque discernit. Misericordia Domini plena est terra. Totus mundus. Vel terra, sancta Ecclesia de misericordia Dei plena est: quia sicut ille ubique est, et sua misericordia cum illo, et ab illo inseparabilis est: quia non tantum ut justos custodiat, descendit, sed ut peccatores redimeret, ut salvos faceret.
 
 
-[0915D] {#pl.26.0915d}
+[915D] {#pl.26.915d}
 Verbo Domini coeli firmati sunt. Verbum Patris, Filius est. Coeli firmati sunt: sancti apostoli per ipsum in fide. Verbo Domini coeli firmati sunt. In ipso Verbo, quod erat in principio apud Deum: sive visibiles coeli, sive apostoli sunt creati. Verbo Domini coeli firmati sunt, et spiritu oris ejus omnis virtus eorum. Trinitatis majestas manifestissime declaratur: Dominus, Verbum, Spiritus Domini. Et spiritu oris ejus omnis virtus eorum. Paracleto scilicet cooperante, horum virtutes coelorum creatae sunt. Nam in Domino Pater, in Verbo Filius; in spiritu oris, Spiritus sanctus declaratur. Et quia dicit, oris ejus: non procedens quasi minor credatur. Nam sicut Filius a Patre, et aequalis Patri: ita et Spiritus sanctus aequalis Patri habetur ac Filio. Vel, spiritu oris ejus omnis virtus eorum, id est, per Spiritum sanctum virtutes illorum. Quia per Spiritum sanctum habuerunt diversas gratias: id est, virtutes. Nam per nos nihil boni habuimus, nisi per ipsum.
 
 
-[0916A] {#pl.26.0916a}
+[916A] {#pl.26.916a}
 Congregans sicut in utre aquas maris. Clausum littoribus mare ostendit. Congregans sicut in utre aquas maris. Per aquas, saeculi tribulationes significat, et persecutiones sanctorum: quia sicut homo in utre aquas stringit, et quando vult spargit: sic Dominus tribulationes Ecclesiae, ut ait Paulus: Fidelis Deus qui non patietur vos tentari super id quod potestis ferre, sed faciet etiam proventum ut possitis sustinere (I Cor. X) . Congregans sicut in utre, in novo Ecclesiae homine: aquas maris, saeculi populos, ut sint vinum novum, sicut Dominus ait, in utres novos (Matt. IX) : id est, Evangelicum praeceptum, reconditum in cordibus credentium. Ponens in thesauris abyssos. O magna Creatoris potentia, recondens in thesauris abyssos: producens de thesauris ventos! Tamen hic abyssos, mysteriorum coelestium altitudinem intelligimus, juxta illud Apostoli: O altitudo divitiarum sapientiae, et scientiae Dei (Rom. XI) ! Vel, in thesauris, id est, in absconditis Dei. Thesaurus, id est, largitas: hoc est, profundum Scripturarum. Unde alio loco dicit: Qui producit ventum de thesauris suis (Psal. CXXXIV) . Nam quantum voluit per servos suos nobis demonstrare: tantum per nos intelligere potuimus: ipsam profunditatem Scripturarum nequaquam possumus.
 
 
-[0916C] {#pl.26.0916c}
+[916C] {#pl.26.916c}
 Timeat Dominum omnis terra. Qui terrena sapiunt, ipsum potius, et non creaturam, adorent. Ab eo autem commoveantur omnes inhabitantes orbem. Haec quidam de futuro arbitrantur judicio, sed ad sequentem expositionem magis respiciunt. Ab ipso autem commoveantur universi, omnes qui inhabitant orbem. Ab ipso Deo commoveantur universi; id est, de infidelitate ad fidem. Vel universi: omnes creaturae ab ipso veniunt, et non sicut peccatores dicunt, quod tempus illas adducit, et non Deus: quia et tempora, et dies, et annos, vel etiam momenta Deus constituit.
 
 
-[0916D] {#pl.26.0916d}
+[916D] {#pl.26.916d}
 Quia ipse dixit, et facta sunt: ipse mandavit, et creata sunt. Ideo ipsum cuncta timeant: quia ab ipso vel facta sunt, vel creata. Ipse dixit: hoc est per Filium, qui verbum est, dixit: mandavit, per imperium: hoc est, inenarrabiliter.
 Dominus dissipat consilia gentium. Secundum illud: Non est consilium, non est prudentia, non est sapientia, non est fortitudo contra Deum (Prov. XII) . Dominus dissipat consilia gentium: Judaeorum scilicet, qui tamquam increduli contra Deum Christum susurrant. Vel dissipat consilia eorum, qui turrim aedificare voluerunt; destruxit, ut illud: Venite, confundamus ibidem linguas eorum (Gen. XI) . Reprobat autem cogitationes populorum. Hoc est, Judaeorum consilia, quia non potuerunt illa facere nisi quantum a Deo praefinitum fuit. Reprobat autem cogitationes populorum: Pharisaeorum, et Sadducaeorum, vel reliquarum potestatum genera. Et reprobat consilia principum. Hoc est, Annae et Caiphae, quia ipsi principes erant ipsorum sacerdotum qui primatum tenebant hujus sceleris. Hos omnes cum suis consiliis Dominus resurgendo destruxit.
 
 
-[0917A] {#pl.26.0917a}
+[917A] {#pl.26.917a}
 Consilium vero Domini manet in aeternum. Consilium Domini fuit, ut resurgeret a mortuis, sicut et fecit. Istud consilium, Judaei, vel principes illorum, destruere non potuerunt. Cogitationes cordis ejus in generatione et generationem. Nihil ex eis diminuetur, juxta illud: Coelum et terra transibunt: verba autem mea non praeteribunt (Matt. XXIV) .
 
 
-[0917B] {#pl.26.0917b}
+[917B] {#pl.26.917b}
 Beata gens, cujus est Dominus Deus ejus. Hoc est qui credunt quod Dominus creavit illas creaturas, unde superius mentionem fecit; non quod tempus illas adducat. Vel, beata gens, Christianorum, cujus Dominus Deus ejus. Dominum enim elegit habere Deum, idolis derelictis. Populus quem elegit Dominus in haereditatem sibi. Ipsi populum Christianum in haereditatem sibi, ut dixit in alio psalmo: Dabo tibi gentes in haereditatem tuam, et possessionem tuam terminos terrae (Psal. II) ; et alibi: Dominus pars haereditatis meae (Psal. XV) ; et item: Portio mea Dominus (Psal. CXVIII) . In haereditatem sibi. Repulsis Judaeis, nos sumus in haereditatem asciti.
 
 
-[0917C] {#pl.26.0917c}
+[917C] {#pl.26.917c}
 De coelo respexit Dominus: vidit omnes filios hominum. Ut omnibus misereatur: quia numquam respectus ejus sine misericordia fuit. Vel Dominus de coelo prospexit: hoc est, misertus est nobis. Super filios hominum. Filii hominum: filii Adam. Vel filii hominum, successores apostolorum.
 De praeparato habitaculo suo respexit super omnes qui inhabitant terram. Qui finxit sigillatim corda eorum. Ut alii detur sermo scientiae, alii interpretatio sermonum, alii genera linguarum, et reliqua: quae operatur unus atque idem Spiritus. Vel qui finxit per singulos corda eorum. Quidam hunc locum mendaciter ad illud referunt, quod animam ex anima existiment esse generatam, et in Adam omnium animas contineri; quia id quod Graece dicitur καταμόνας, non unum, sed per multos quemque significet.
 
 
-[0917D] {#pl.26.0917d}
+[917D] {#pl.26.917d}
 Qui finxit sigillatim corda eorum. Qui finxit: id est, fecit. Sigillatim. Per singulos omnes intelligit, et insimul omnes cognoscit. Corda eorum: opera illorum. Qui intelligit omnia opera eorum. Ipse est enim speculator prospiciens de die in diem actus humanos. Qui intelligit omnia opera eorum: hoc est, qualiter donum Dei unaquaeque anima habeat, ipse dispensat.
 Non salvabitur rex per multam virtutem, et gigas non salvabitur in multitudine virtutis suae. Sed per justitiam, et auxilium Dei. Nam et Goliae fortitudinem confudit Deus per manum David pueri sui. Non fit salvus rex per multitudinem virtutis suae. Quare? quia alibi dicit: Dominus est salus (Psal. III) . Nec gigas salvus erit in multitudine fortitudinis suae. Gigas pro sua fortitudine dicitur. Nec ipse salvus esse potest per fortitudinem suam, sicut superius de Golia et David.
 
 
-[0918A] {#pl.26.0918a}
+[918A] {#pl.26.918a}
 Fallax equus ad salutem, in abundantia autem virtutis suae non salvabitur. Nisi Deus fuerit ascensor ejus. Fallax equus ad salutem. Equus, corpus humanum, jumentum est animae, ideo fallax. In abundantia autem virtutis suae, non erit salvus: id est, nec gigas, nec rex.
 
 
-[0918B] {#pl.26.0918b}
+[918B] {#pl.26.918b}
 Ecce oculi Domini super timentes eum. Oculi Dei, aspectus divinitatis. Super timentes eum, qui eum timent timore sancto. Deus enim sperantes in se inspectione coelesti protegit ac defendit. Et in eis qui sperant in misericordia ejus. Ut eruat a morte animas eorum. Id est, in hoc sperant in misericordia ejus, id est, Dei, ut a morte perpetua eruat animas eorum. Vel a morte, hoc est a diabolo.
 Ut eruat a morte animas eorum: Et alat eos in fame. Cum alii verbi Dei penuriam patiuntur: isti ab eo vivificantur.
 Anima autem nostra sustinet Dominum. Id est, patiens est in Domino. Quidquid accesserit ei sive bonum, sive malum, sustinet propter Deum, ut ait Paulus: Omnia mihi placent (I Cor, X) . Vel, alit eos in fame: id est, pascit eos. Unde dixit: Et aluit eos quadraginta annis in deserto (Exod. XVI) . Quia quotiescumque homines habent famem, Deus pascit servos suos: licet de cibo terreno, sed tamen plus est, unde pascit eos de cibo spirituali: id est, de sua doctrina et suo verbo: Anima autem nostra sustinet Dominum: quoniam adjutor et protector noster est. Et in ipso laetabitur cor nostrum, et in nomine sancto ejus speravimus. Scimus enim quod nullus speravit in eum, et confusus abscessit. Quoniam adjutor et protector noster est. Hoc est, quia ipse est et adjutor et defensor Ecclesiae. Et in ipso laetabitur cor nostrum. Id est, anima nostra laetabitur de spe futurae remunerationis, et laetabitur Ecclesia in tribulatione. Et in nomine sancto ejus speravimus. Nomen Patris Filius est.
 
 
-[0918D] {#pl.26.0918d}
+[918D] {#pl.26.918d}
 Fiat misericordia tua, Domine, super nos, sicut speravimus in te. Oratio Ecclesiae est: tamen istum versiculum cogitare debet unusquisque antequam legatur, ut fideliter dicat, sicut speravimus in te, ne alibi vacet mens sua. Fiat, Domine, misericordia tua super nos: sicut speravimus in te. Ut qui nos per baptismum abluisti, Spiritus sancti infusione confirmes, sicut in Actibus apostolorum cernimus esse factum (Act. II) . Qui nunc in nobis venire dignetur, ut per ejus lumen effici mereamur haeredes gloriae sempiternae, Amen.
 
 ### PSALMUS XXXIII.
 PSALMUS XXXIII.
 
 
-[0919A] {#pl.26.0919a}
+[919A] {#pl.26.919a}
 Psalmus David cum mutavit faciem suam coram Abimelech, et dimisit eum, et abiit. Mutatio faciei in verborum mutatione monstratur: quando a Saul se missum esse simulavit. Aut si veram mutationem vultus volumus intelligere, Abimelech sciamus dictum esse 10 pro Achis. Nec in nomine error est, cum ex parte generatus, etiam Abimelech potuerit appellari. Abimelech quippe interpretatur pater meus rex. Quomodo dicit, commutavit vultum suum coram Abimelech? Quia in Regum sic legimus, quod in Geth civitatem ad regem Achis fugit in Philistiim (I Reg. VIII) . Vel quomodo ausus fuit ibidem ambulare, quia inimicus illorum erat, et ipse interfecit antea Goliam principem illorum? Propterea illuc ambulavit, pro hoc quod mulieres dixerunt: Percussit Saul mille, et David decem millia. Et postea intravit diabolus in Saul per invidiam, et dixit: Quid superest ei, nisi tantum ut regnum habeat? Et pervenit David ad regem Achis. Sed postea Achis misit missos suos ut David ad se ducerent, ut eum interficerent. Et cum invenisset eum ad portam civitatis, cognovit David quod ipsum interficere volebant, necessitate compulsus ad arcem declinavit. Misericordia Dei providente, cecidit Spiritus sanctus super ipsum, et coepit labi, et salivam mittebat super suam barbam. Et cum adduxissent eum ad regem, dixit illis rex: Pro qua causa adduxistis istum hominem arreptivum, et furibundum super me? David pulcher homo erat, et quando eum apprehenderunt, tympanizabat ad portam civitatis, et in manibus suis ferebatur. Et cum eum dimisissent, et fugisset, istum psalmum cantavit: qui totus circa pietatem, totus circa inspectionem divinam, totus circa compescendas sanctorum tribulationes commemoratur. David figuram Christi tenet: Saul figuram diaboli. Abimelech interpretatur, regnum patris mei. Achis interpretatur, quomodo est, vel, ignorantia, vel, niger. David venit in Geth ad regem Achis, et Dominus venit in regnum Patris sui: hoc est, ad regnum Judaeorum. Mutavit vultum suum coram Abimelech: hoc est, coram regno patris sui. Unde sanctus Paulus dixit: Qui cum in forma Dei esset, non rapinam arbitratus est esse se aequalem Deo, sed formam servi accepit: in similitudinem hominum factus, et habitu inventus ut homo: humiliavit semetipsum factus obediens usque ad mortem (Philip. XVI) . Vel aliter: Mutavit vultum suum, id est, in sacerdotium. Tunc commutavit, quando Melchisedech obtulit panem et vinum (Gen. XIV) . Immutavit vultum: quia quantum adventus Christi appropinquabat, tantum illae figurae apertae erant: quia antea hostias offerebat, sed postea spiritualiter impletum fuit in novo Testamento secundum ordinem Melchisedech: non dixit secundum ordinem Aaron, sed secundum ordinem Melchisedech. Tympanizabat ad portam civitatis. Tympanum de corio extenditur. Et Dominus extendit manus suas in cruce. Portas civitatis, initium fidei nostrae intelligitur, quando credimus incarnationem Christi. Per salivam, infirmitatem carnis quam dignatus est suscipere. Illa barba, fortitudo divinitatis. Dimisit eum et abiit. Dimisit Christus Judaeos, et venit in gentibus. Unde dictum est: Quia indignos vos judicastis vitae aeternae: nos ex hoc ibimus ad gentes (Act. XIII) .
 
 
-[0919D] {#pl.26.0919d}
+[919D] {#pl.26.919d}
 Benedicam Dominum in omni tempore, etc. Cum ait: omni tempore et semper, docet nos, nec in adversis succumbere debere, nec in secundis extolli, sed tam prospera quam contraria aequanimiter ferre: ac beatum ante oculos proponentes, in omnibus quae acciderint, Dei benedicere nomen. Benedicam Dominum in omni tempore. Benedicam, id est, laudabo Dominum. In omni tempore: in prosperis et adversis. Fecit hoc David, et modo Ecclesia. Semper laus ejus in ore meo. In ore et corde, intenta mente Deum semper laudare.
 
 
-[0920A] {#pl.26.0920a}
+[920A] {#pl.26.920a}
 In Domino laudabitur anima mea. Hoc est, vita mea. Cum huic studio anima dedita, aspera mundi aequo animo sustinuerit: ab his qui sunt Domini, collaudatur. Audiant mansueti. Id est, sancti. Et laetentur. Non de terrenis, sed de coelestibus; qui non habent pugnam vitiorum in se, illi qui glebam corporis sui tali testamento coercent. Beati enim mansueti: quoniam ipsi possidebunt terram.
 
 
-[0920B] {#pl.26.0920b}
+[920B] {#pl.26.920b}
 Magnificate Dominum mecum. Patrem Dominum laudate. Et exaltemus nomen ejus in idipsum. Ac si dicat propheta: Quomodo ego amo, et vos sic facite. Vel, exaltemus nomen ejus in idipsum: Filium cui Pater dedit nomen, quod est super omne nomen.
 Inquisivi Dominum. Spiritum sanctum. Et exaudivit me, et ex omnibus tribulationibus meis eripuit me. Consumens corruptelam carnis: quae mihi tribulationes peccaminum ingerebat, ne eum attentius deprecarer.
 Accedite ad Dominum. Credite in eum. Accedite ad Dominum, non loco, sed fide, et opere. Et illuminamini. Id est, in mente intelligite: quia nisi credideritis, non intelligetis. Et facies vestrae non confundentur. In judicio quo impii confundentur in condemnationem, in die judicii.
 
 
-[0920C] {#pl.26.0920c}
+[920C] {#pl.26.920c}
 Iste pauper clamavit. Christus Dominus qui pro nobis pauper factus est, ad Patrem in passione clamavit. Vel, iste pauper, id est, David, clamavit, quando dixit: Domine Deus, vanum fac consilium Achitophel (II Reg. XXVI) . Et Ecclesia clamat modo. Et Dominus exaudivit eum, et ex omnibus tribulationibus ejus liberavit eum. Resuscitans illum a mortuis.
 Emittit angelum Dominus in circuitu timentium eum, et eripiet eos. Hoc est, angelum magni consilii dedit illis. Haud dubium est, timentes Dominum, ab angelis custodiri: sicut ipse Dominus per Evangelium docet: Amen, amen dico vobis: quia angeli eorum quotidie vident faciem Patris mei, qui est in coelis (Matth. XVIII) . Vallantur ergo praesidio angelico, qui de cordis puritate timuerint Deum.
 
 
-[0920D] {#pl.26.0920d}
+[920D] {#pl.26.920d}
 Gustate, etc. Gustus per fauces discitur; visus per oculos, quia per oculos videtur. Propheta dicit, Gustavi. Et quomodo gustavi: sic inveni per fidem, per spem, et per opera bona. Beatus vir qui sperat in eum. Quare beatus? Quia illum habet qui omnia habet: hoc est, Deum. Ergo hic dicitur gustus, ut cum quis cognoverit Deum, timeat illum: quia tamquam de gustu ita alibi dixit: Initium sapientiae timor Domini (Psal. CX) . Cum autem timere coeperit, tunc praecepta custodit, et tunc sciet quia suavis est Dominus: quia ipse est panis vivus qui satietatem dat huic mundo. Beatus vir qui sperat in eum, et non in incerto divitiarum.
 
 
-[0921A] {#pl.26.0921a}
+[921A] {#pl.26.921a}
 Timete Dominum, omnes sancti ejus. Qui firmi statis in promissis ejus, timete, ne accepta securitate decipiamini. Quoniam nihil deest timentibus eum. Quorum Deus est Christus, nihil deest eis, id est, nihil boni deest eis. Quaerite regnum Dei, et justitiam ejus, et caetera apponuntur vobis. Justitia enim Dei omnia praestat.
 Divites eguerunt et esurierunt: inquirentes autem Dominum non minuentur omni bono. Multi sunt mundi locupletes, et egent gloria Dei, de quibus fuit, et dives ille, ante cujus januam Lazarus decumbebat: qui sitiens in tormentis, quia non fecerat misericordiam, non meruit accipere guttam. Inquirens autem Lazarus non purpuras, sed coelestia regna, meruit in sinu Abrahae bonis omnibus adimpleri (Luc. XVI) .
 
 
-[0921B] {#pl.26.0921b}
+[921B] {#pl.26.921b}
 Venite, filii, audite me: timorem Domini docebo vos. Mos est propheticus, ut discipulos filios nuncupet, sicut Paulus: Filioli, quos iterum parturio, donec formetur Christus in vobis (Galat. IV) . Hos docet, ut primo omnium sapientia: id est, timore Domini imbuantur. Venite, filii, audite me. Vocat Christus Ecclesiam ad se venire, id est, per fidem, sancti filii Dei dicuntur: juxta quod dictum est in Evangelio: Quotquot autem receperunt eum, dedit eis potestatem filios Dei fieri (Joan. I) . Et Joannes dicit in Epistola sua: Nunc Filii Dei sumus (I Joan. III) . Timorem Domini docebo vos. Ut illud: Initium sapientiae timor Domini (Eccli. I) . Et alibi dicit: De timore nascitur compunctio salutis. Ad hoc debet unusquisque venire, ut timorem Domini debeat habere.
 
 
-[0921C] {#pl.26.0921c}
+[921C] {#pl.26.921c}
 Quis est homo qui vult vitam. Aeternam utique. Et cupit dies videre bonos. In quibus cum sanctis jucundetur in regno Dei. Vel vox prophetae interrogando, et alius dicit, Ego volo, et ille dicit: Si vis, fac ergo quod sequitur, et videbis vitam, hoc est, habebis vitam aeternam, et dies bonos, hoc est, dies aeternos.
 Prohibe linguam tuam a malo, et labia tua ne loquantur dolum. Prohibe linguam tuam, id est, a detractione, vel ab amaritudine: quia dictum est: Mors et vita in manibus linguae (Prov. XVIII) . Quia qui custodit linguam suam, custodit animam suam. Et alibi dicit: Custos justitiae, silentium et pax (Isai. XXIII) . Si quis putat se esse religiosum, non refrenans linguam suam, hujus erit vana religio (Jacob. I) . Et labia tua, ne loquantur dolum: ne aliud ore assimiles, aliud corde retineas.
 
 
-[0921D] {#pl.26.0921d}
+[921D] {#pl.26.921d}
 Diverte a malo, et fac bonum. Hoc est, destrue vitia et aedifica virtutes. Nihil prodest, si destruis, et non aedificas. Hoc est, si destruis vitia, et non aedificas virtutes. Ac si dicat: Quis est homo, qui sine his velit vitam? Nullus. Quia in eo nullum bonum fuit, qui nullum malum destruit. Diverte a malo et fac bonum. Mala omnia a diaboli instinctu procedunt, sicut bona a Dei. Relinque ergo quae instigat diabolus, et operare quae praecipit Christus. Inquire pacem et persequere eam. Secundum Apostolum pacem sequimini et sanctimoniam; sine qua nemo videt regnum Dei (Hebr. XII) . Vel Judaei quaesierunt pacem, id est, Christum ad occidendum, non ad imitandum, quia sequi, imitari dicitur. Inquire pacem et sequere eam, id est, Christum: quia ipse est pax nostra. Vel sequere, imitare. Unde in Evangelio dictum est: Qui vult post me venire, abneget semetipsum, et tollat crucem suam et sequatur me (Luc. IX) . Inquire pacem et sequere eam. Non sufficit malum fugere, nisi bonum quoque feceris.
 
 
-[0922A] {#pl.26.0922a}
+[922A] {#pl.26.922a}
 Oculi Domini super justos. Pietatis enim inspectione eos jugiter contemplatur. Et aures ejus in preces eorum. Quia quae justa sunt postulant. Oculi Domini, id est, aspectus divinitatis, super justos. Et aures ejus ad preces eorum. Quidquid rogant sancti de bono, exaudit illos: quia Deus et audit, et videt nos: propterea nos faciamus voluntatem illius.
 
 
-[0922B] {#pl.26.0922b}
+[922B] {#pl.26.922b}
 Vultus autem Domini super facientes mala. Iste psalmus in persona bonorum et in persona malorum currit. Propter quid vultus Dei super eos qui mala faciunt? Ut disperdat de terra memoriam eorum. Hoc est, de terra viventium, ut ait propheta: Deleantur de libro viventium (Ps. LXXXVI) . Vultum hic furorem intelligimus, qui minando iram, memoriam peccati a terra disperdit, ut radices benignitatis suae (unde eam exciderat) plantet. Quae de auribus, oculis, ac de vultu dicuntur, non ad corporationem Deitatis, sed ad majestatis potentiam referenda sunt.
 
 
-[0922C] {#pl.26.0922c}
+[922C] {#pl.26.922c}
 Clamaverunt justi, et Dominus exaudivit eos, etc. Quia de puritate cordis integra clamaverunt. Vel tres pueri inter flammas clamaverunt, et Dominus exaudivit eos (Dan. III) . Filii Machabaeorum, vel modo unusquisque sanctus; et illos, et modo unumquemque ex omnibus tribulationibus liberat.
 Juxta est Dominus his qui tribulato sunt corde. Numquam elongatur ab eis qui propter illum sustinent. Cum ipsis est in tribulatione: non loco, sed auxilio, quia Deus non est localis. Et humiles spiritu salvabit. Ut eis regna coelestia largiatur. Humiles spiritu, id est, mites, ut illud: Discite a me quia mitis sum et humilis corde (Matth. XI) . Vel illud: Beati enim pauperes spiritu, quoniam ipsorum est regnum coelorum.
 
 
-[0922D] {#pl.26.0922d}
+[922D] {#pl.26.922d}
 Multae tribulationes justorum. Ergo qui tribulationem non patitur, justus non est. Mors peccatorum pessima est. Justorum tribulatio morte finitur, peccatorum vero supplicia post mortem incipiunt. Vel, multae tribulationes justorum, et de omnibus his liberavit eos Dominus. Tentantur enim, ut probati manifesti fiant. Sed in tempore erit respectus ipsorum, cum judicaverint nationes, et dominati fuerint populis.
 Dominus custodit omnia ossa eorum. Id est, virtutes eorum. Unum ex his non conteretur. De sanctis suis in futuro judicio, quomodo dicit, unum ex his non conteretur, quia multi habent ossa fracta, sicut legimus de sanctis martyribus? Sed hic ossa, firmamentum, vel virtutes animae intelliguntur. Dominus custodit omnia ossa eorum, unum ex his non conteretur. Aeternitatem perpetuae vitae dicit, quam per spem fidei gerunt, sive fortitudinem quam in ipso habent Deo custodire: ne in his tribulationibus tepescant, aut conterantur in aliquo.
 
 
-[0923A] {#pl.26.0923a}
+[923A] {#pl.26.923a}
 Mors peccatorum pessima est. Quia et hic initiantur, et in futuro sine fine torquentur. Et qui oderunt justum, delinquent. Christum vel testamentum ejus Judaei oderunt. Oderunt justum, id est, Christum, et sine causa. Delinquent, hoc est, peccabunt. Vel qui odit modo justum, hoc est, unumquemque sanctum, peccat.
 Redemit Dominus animas servorum suorum. Redemit nos Christus sanguine suo pretioso, et modo per singulos dies redimit. Vel, redemit Dominus animas servorum suorum, de potestate secundae mortis. Et non derelinquet omnes qui sperant in eum.
 
 
-[0923B] {#pl.26.0923b}
+[923B] {#pl.26.923b}
 Qui in Deo sperant, non derelinquet eos, neque hic neque in futuro: sed cum ipsis est, secundum promissionem suam, usque ad consummationem saeculi. Qui nobis praestare dignetur, ut sit jugiter laus ejus in ore nostro: ejusque doctrina mediocriter utentes, nec extollere prospera, nec incommoda valeant inclinare.
 
 ### PSALMUS XXXIV.
@@ -1754,231 +1753,231 @@ PSALMUS XXXIV.
 In finem, Psalmus ipsi David. In finem, id est, in Christum, ut illud: Finis legis Christus ad justitiam omni credenti (Rom. X) . Vel finis, perfectio Christi. Unde et apostoli dixerunt: Domine, ostende nobis Patrem, et sufficit nobis (Joan. XIV) . Et Dominus: Qui me videt, videt et Patrem meum: quia ego in Patre, et Pater in me est. In hoc est perfectio Christi. David, fortis manu interpretatur, sive desiderabilis. Et Dominus manu fortis, quia tetigit loculum, et surrexit juvenis filius viduae. Vel fortis, per quem facta sunt omnia. Desiderabilis, quia intantum desiderant sancti videre Christum, ut etiam corpora sua pro ipso tradant in martyrium. Vel passionis Dominicae psalmus continet sacramentum. In quo notandum est, quod ea quae in humilitate, fletu ac lamentatione dicuntur, non divinitati, sed assumptae carni conveniunt. Orat ergo Dominum Patrem, dicens:
 
 
-[0923C] {#pl.26.0923c}
+[923C] {#pl.26.923c}
 Judica, Domine, nocentes me: expugna impugnantes me. Judaeos et principes sacerdotum, qui in carne positum Dominum saepe impugnantes, nocere voluerunt. Judica, Domine, nocentes me. Vox Christi in passione, et vox Ecclesiae in tribulatione. Judica: hoc est, judicio discretionis. Vel judica, id est, discerne inter me et Judaeos: inter Ecclesiam et persecutores. Expugna impugnantes me. Ac si dicat: Tu fac vindictam pro me: sicut dicitur per sanctum Paulum: Mihi vindictam, et ego retribuam (Rom. XII) . Et item, Si Deus pro nobis, quis contra nos (Rom. VIII) ?
 
 
-[0923D] {#pl.26.0923d}
+[923D] {#pl.26.923d}
 Apprehende arma et scutum, et exsurge in adjutorium mihi. In armis, coelestia adjutoria: in scuto divinam protectionem designat, quam secundum infirmitatem carnis sibi postulat ministrari. Sed et nos spiritualibus defendit armis ac munit, secundum Apostolum: Induite vos arma Dei (Ephes. VI) . Arma Domini protectio divinitatis. Quid fortius, quid pulchrius quam Christum armatum stare pro suis sanctis? sicut sanctus Stephanus vidit, quando dixit: Ecce video coelos apertos, et Filium hominis stantem a dextris Dei Patris (Act. VII) . Stare, pugnantis vel adversantis est. Tu non potes mutare tua arma: Dominus accedens de armis facit scutum. Et nos debemus arma accipere, ut possimus resistere in die malo, et in omnibus perfecti stare.
 
 
-[0924A] {#pl.26.0924a}
+[924A] {#pl.26.924a}
 Effunde frameam et conclude adversus eos qui persequuntur me. Ut effusus irae tuae gladius super eos decidat, eosque concludat: ne ad nocendum valeant evagari. Per frameam intelligitur anima Dominica: per quam facit Deus Pater justam vindictam. Vel framea intelligitur anima uniuscujusque sancti: quia Deus per animas sanctas facit vindictam: sicut per Petrum fecit de Anania et Saphira (Act. V) , et per Eliam de quinquagenariis viris (IV Reg. I) . Domine, dic animae meae: Salus tua ego sum. Vox Ecclesiae. Dic animae meae, ut te intelligat, quod tu es Deus meus: tu es salus animae meae. Dic animae meae, Salus tua ego sum. A me erit, inquit, post mortem vivificanda.
 
 
-[0924B] {#pl.26.0924b}
+[924B] {#pl.26.924b}
 Confundantur et revereantur quaerentes animam meam, ut auferant eam. Cum me resuscitaveris, tunc hi confundantur. Avertantur retrorsum et erubescant qui volunt mihi mala. Non ut proficiant in ante, sed retrorsum convertantur, ut pereant, id est, daemones, Judaei, vel persecutores Ecclesiae, avertantur in futuro judicio. Confundantur et revereantur gentiles de idolis: confundantur de infidelitate ad fidem Christi. Unde Paulus dicit: Qualem ergo fructum habuistis tunc in his, in quibus nunc erubescitis (Rom. VI) ? Vel, revertantur retrorsum, id est, illi qui malum cursum habuerunt: sicut Dominus ait ad Petrum: Vade post me, Satana (Matth. XVI) .
 
 
-[0924C] {#pl.26.0924c}
+[924C] {#pl.26.924c}
 Fiant tamquam pulvis ante faciem venti: et angelus Domini persequens eos. Id est, angelo persequente, disperdantur, ut nihil prorsus ex his vel exiguum relinquatur. Pulvis, leves et infructuosi homines dicti sunt: quia sicut pulvis ante ventum, sic peccatores ante sententiam divinam in die judicii. Et angelus Domini persequens eos. Angelus Domini, id est, spiritus malus. Si malus, cur Domini? Si Domini, cur malus? Domini: quia Dominus illum creavit, et Dominus illum habet in potestate. Malignus, non natura, sed sua adinventione. Diabolus habet voluntatem nocendi, sed non habet potestatem faciendi, ut ait propheta: Immissiones per angelos malos (Psalm. LXXVII) ; id est, tantam habet potestatem, quantum Dominus ei permittit.
 
 
-[0924D] {#pl.26.0924d}
+[924D] {#pl.26.924d}
 Fiant viae illorum tenebrae et lubricum. Tenebrae, ignorantiae. Lubricum, id est, luxuria. Quia qui istis mente est deditus, diabolus illum persequitur. Vel aliter: Non cognoscant veritatis lumen, nec firma statione consistant, sed lubrici fiant gressus eorum, qui in hac passione grassantur, atque ab angelo claritatis Dominicae affligantur.
 
 
-[0925A] {#pl.26.0925a}
+[925A] {#pl.26.925a}
 Quoniam gratis absconderunt mihi interitum laquei sui. Bene, sui, quia quem putabant Domini interitum, eorum effectus est laqueus. Quoniam gratis absconderunt mihi interitum. Gratis, id est, sine causa, tam Judaei Christum, quam persecutores Ecclesiam. Ipsi semetipsos laqueaverunt in vindictam. Supervacue exprobraverunt animam meam. Nihil enim utile habuit exprobratio eorum.
 Veniat illis laqueus quem ignorant. Exscidium illud minatur, quod temporibus Vespasiani super eos advenit. Vel unusquisque peccator funiculis vitiorum suorum constringitur in die judicii. Et captio quam abscondit apprehendat eos: in laqueum cadant in ipso. In mortem utique repentinam, quam occulte ipsi Domino nostro moliebantur, ut illud: Foderunt ante faciem meam foveam, et ipsi inciderunt in eam (Ps. LVI) . Et item dicit: Foveam quam fratri tuo paraveras, in eam cades (Prov. XXVI) .
 
 
-[0925B] {#pl.26.0925b}
+[925B] {#pl.26.925b}
 Anima autem mea exsultabit in Domino. Et Christus in Patre, et Ecclesia in Christo. Delectabitur super salutari ejus. Cum ab eo resuscitatus fuerit. Vel, delectabitur, hoc est, laetabitur super salutari ejus. Salutaris noster Christus est, quia in ipso delectatur Ecclesia: ut ait Salomon: Quae est ista quae ascendit dealbata, et innixa super fratruelem suum (Cant. III) ?
 Omnia ossa mea dicent: Domine, quis similis tibi? In ossibus, aeternitas, sive fortitudo intelligitur, quod ad apostolos refertur: ut quibus visa fuerint primum verba resurrectionis quasi deliramenta, nunc collaudent et dicant: Quis similis tibi? hoc est, quis ut tu potuit de morte revocare? Vel ossa, fortiores sancti, vel virtutes sanctorum. Quis similis tibi? Ac si dicat, Nemo. Alio loco dicit: Deus, quis similis tibi (Psal. LXX) ? id est, nullus.
 
 
-[0925C] {#pl.26.0925c}
+[925C] {#pl.26.925c}
 Eripiens inopem de manu fortiorum ejus. Inops Christus pro nobis, ut illius inopia nos divites faceret. De manu fortiorum: id est, de manu Judaeorum liberavit eum Deus Pater. Inops Christus, ex persona membrorum suorum loquitur. Egenum et pauperem a diripientibus eum. A potestatibus tenebrarum. Quorum maxima virtus est, ut possint diripere pauperes tuos.
 Exsurgentes testes iniqui, quae ignorabant interrogabant me. Evangelium falsos testes dicit: Propheta, iniquos. Et falsi quos Evangelium vocat, interrogantur; de quibus vero propheta loquitur, interrogant. Unde intelligendum est quod principes sacerdotum sunt iniqui testes, qui interrogaverunt quae nesciebant, dicentes: Adjuramus te per Deum, ut dicas nobis si tu es Filius Dei (Mat. XXVI) . Dicente autem illo, Ego sum, sciderunt vestimenta sua, et quasi in testimonium clamaverunt: Ipsi audistis blasphemiam; quid adhuc quaerimus testes? Falsum enim erat testimonium, ut dicerent eum blasphemasse, qui dixerat veritatem.
 
 
-[0925D] {#pl.26.0925d}
+[925D] {#pl.26.925d}
 Et retribuebant mihi mala pro bonis: sterilitatem animae meae. Exhibente me vitam, condemnaverunt me morti, et fecunditatem bonorum coelestium promittenti, vitae penuriam intulerunt. Sic fecerunt Judaei Christo: pro bonis mala reddiderunt. Sterilitatem animae meae; id est, quomodo illorum animae steriles erant de bono, et plenae de peccato: sic voluerunt ut anima Christi fuisset.
 
 
-[0926A] {#pl.26.0926a}
+[926A] {#pl.26.926a}
 Ego autem cum mihi molesti essent, induebar cilicio. Haec sunt arma sanctorum. Totus autem psalmus ex persona Christi est, et per Christum ad omnes sanctos referri potest. Induebar cilicio. Et humiliabam in jejunio animam meam. Legimus illius jejunium, non legimus cilicium. Sed per cilicium peccatores, quia vestitus poenitentiae est. Induebar cilicio. Ac si dicat: Induit se divinitas carne, et de peccato damnavit peccatum. Ego autem cum mihi molesti essent, induebar cilicio, et humiliabam in jejunio animam meam, et oratio mea in sinu meo convertetur. Induit enim Dominus asperitatem passionis, et luctum de duritia populi non credentis: celebravit jejunium usque ad vesperam, cum in vespera mundi oblatus est, pro mundi salute. Conversa est oratio ejus in sinum Patris, cum in nihilo est frustratus a Patre, et Pater non quasi minori praestitit, sed ut assumptum hominem declararet. Christus non carnaliter, sed spiritualiter jejunavit. Esuriens venit ad arborem fici: sitiens venit ad fontem. Esuriebat salutem humani generis: sitiebat fidem Ecclesiae. Esuriebat in passione, quando omnes, maxime apostoli, negaverunt, nisi tantum latro in cruce confessus est. Et oratio mea in sinu meo convertetur. Hoc est, in secreto Dei Patris agebat. Et sancti orant in secreto: id est, in corde, ubi Deus videtur ut in Evangelio: Cum oras, intra in cubiculum tuum, et ora Patrem tuum in abscondito (Matt. VI) . Et Anna orabat in templo (I Reg. I) .
 
 
-[0926C] {#pl.26.0926c}
+[926C] {#pl.26.926c}
 Quasi proximum, quasi fratrem nostrum. Si ex persona David psalmum accipimus, proximum accipimus Saulem. Si ex Christi, Judam proditorem proximum vocat. Vel proximus, et frater Christus Judaeis: quia de ipsis humanitatem attraxit. Ita complacebam. Id est, Deo Patri: frater ac proximus erat propter generationem corpoream. Quasi lugens, et contristatus, sic humiliabar. Lugebat enim, cum, confortante angelo, guttae sudoris ejus tamquam sanguis defluebant ad terram. Et contristatus est cum diceret: Tristis est anima mea usque ad mortem (Matth. XXVI) . Tamquam lugens et contristatus. Lugebat Christus pro parte nostra, ut illud: Videns, inquit, civitatem, flevit super eam (Luc. XIX) . Ita humiliabar: quia Christus humiliatus est in passione. Vel, sic complacebam: quia complacebat Patri per fidem et spem.
 
 
-[0926D] {#pl.26.0926d}
+[926D] {#pl.26.926d}
 Et adversum me laetati sunt. Laetati sunt Judaei, quando Christum apprehenderunt, ut eum crucifigerent. Et convenerunt in unum. Ad hoc convenerunt, ut Christum crucifigerent, non ut crederent. Vel adversus me congregati sunt, et convenerunt, cum traditionis meae promissionem haberent. Congregata sunt in me flagella. Flagellaverunt Christum, sicut dixit: Cum gladiis et fustibus ad me venistis (Matth. XXVI) . Et Pilatus dixit: Dimittam eum emendatum: id est, flagellatum dimittam. Et non cognovi. Quid non cognoverit, quaeritur. Quidam putant dolorem vulnerum quae patiebatur in cruce. Sed melius ad peccata refertur, quod non habuerit conscientiam peccatorum, quare crucifixus sit. Et ignoravi, non quod ignoret Christus aliquid: sed ignoravi, quia propter quod istud mihi accidit, non commisi. Vel ignoraverunt, quod Deus sub carnis velamento lateret.
 
 
-[0927A] {#pl.26.0927a}
+[927A] {#pl.26.927a}
 Dissipati sunt. A vinculo charitatis. Nec compuncti. Ut agerent poenitentiam. Tentaverunt me. Multis modis tentaverunt Judaei Christum, sicut dixit unus ex ipsis: Magister, quod est primum mandatum (Matth. XXII) ? Subsannaverunt me subsannatione. Deludentes atque dicentes: Ave, rex Judaeorum (Joan. XIX) . Frenduerunt super me dentibus suis. Clamantes, Crucifige eum. Per motus corporis, ostenditur motus animae. Per dentes intelligitur malitia: quia per malitiam ipsum crucifixerunt, et in hunc dentibus striderunt.
 
 
-[0927B] {#pl.26.0927b}
+[927B] {#pl.26.927b}
 Domine, quando respicies. Propheta ex persona Ecclesiae dicit. Ac si dicat: Respice malorum iniquitatem, et meam justitiam ab ipsis discerne. Et restitues animam meam a malignitate eorum, a leonibus unicam meam. Leones ipsos persecutores dicit, qui animam ejus deglutire ore nitebantur: sed ejus resurrectione confusi sunt. Ecce conversa est oratio ejus in sinum ejus, cum unica, id est, ipsa anima integra corpori restituta est. Et quis, inquis, eam restituit? Ipse cum paterna voluntate, qui dixit: Potestatem habeo tollendi animam meam, et potestatem habeo iterum sumendi eam (Joan. X) . Et a leonibus unicam meam. Leo ipse populus Judaicus, propter fortitudinem malitiae suae. Unicam meam: quia unica fuit anima Christi sine peccato, secundum prophetam: Qui peccatum non fecit, nec dolus inventus est in ore ejus (Isai. LIII) .
 
 
-[0927C] {#pl.26.0927c}
+[927C] {#pl.26.927c}
 Confitebor tibi, Domine, in Ecclesia magna. Id est, in toto mundo diffusa. In populo gravi laudabo te. Id est, in populo Christiano, ibi te laudabo. Gravis dicitur. Quia non est levis ad peccandum: Non levi, quem ventus ut pulverem a facie terrae projiciet: sed in gravi, et supra petram fundato, firmiterque praecepta custodiente. Hinc iterum recordatur passionis suae, quo potius eis judicium mortis annuntiet dicens:
 
 
-[0927D] {#pl.26.0927d}
+[927D] {#pl.26.927d}
 Non supergaudeant mihi qui adversantur mihi inique. Judaei Christo, et persecutores Ecclesiae. Qui oderunt me gratis, et annuunt oculis. Haec dicit ut non sit iterata passio: quia nec redemptio veniet iterata. Et annuerunt oculis: quia nihil boni in opere ostenderunt.
 Quoniam mihi quidem pacifice loquebantur. Et est illud: Magister, licet tributum dari Caesari, an non (Matth. XXII) ? Vel quando dixerunt: Magister, scimus quia verax es, et in veritate viam Dei doces (Ibid.) Sed haec pacifica plena erant dolo et ira. Et in iracundia dolos cogitabant. Sic loquebantur, sed cogitabant, ut apprehenderent eum, et ligarent eum: sicut postea fecerunt. In ira hoc fecerunt, sicut Jacobus ait: Ira viri justitiam Dei non operatur (Jacob. I) . Et sicut alibi dicit: Irascimini et nolite peccare (Psal. IV) . Sol non occidat super iracundiam vestram (Ephes. IV) .
 
 
-[0928A] {#pl.26.0928a}
+[928A] {#pl.26.928a}
 Dilataverunt super me os suum. Dilataverunt, quando accusaverunt in blasphemiis. Et, dilataverunt super me os suum: quia non solum peccaverunt in me: sed etiam insultaverunt, dicentes: Si Filius Dei est, descendat de cruce, et credimus ei (Matth. XXVII) . Dixerunt: Euge, euge. Sicut dicit in Evangelio: Euge, serve bone, et fidelis (Luc. XIX) . Vel vox Judaeorum est: ac si dicat: Bene, bene videmus quod exspectavimus, illae virtutes quas faciebas, quod nihil erant. Vel dixerunt, bene: sed dolose. Viderunt oculi nostri. Quia non accipis personam hominis, nec est tibi cura de aliquo.
 
 
-[0928B] {#pl.26.0928b}
+[928B] {#pl.26.928b}
 Vidisti, Domine. Pater, illusiones eorum. Ac si dicat: Vidisti illos ad judicandum. Ne sileas, Domine. Ne taceas. Tacet modo, et non tacet: id est, non tacet mandatum, tacet judicium. Te in testimonium advoco, cum judicavero mundum. Ne discedas a me. Quia Pater a Filio non discessit in passione. Sed tuae adhaeream dexterae, donec digna ultione puniantur.
 Exsurge, Domine, exsurge. Hoc est, in adjutorium. Intende judicium meum. Id est, discerne inter me et Judaeos. Intende judicium meum, quia par est poena, et dispar est culpa. Id est, quando cum illis latronibus pendebat, quia ipse innocens pendebat. Exsurge, et intende judicium meum, qualiter judicantes condemnaverunt me morti. Deus meus, et Dominus meus in causa mea. Vox humanitatis ad divinitatem, pro parte carnis loquitur. Judica me secundum magnam misericordiam tuam. Unde dixit, intende judicium meum, id est, fac discretionem inter me et illos.
 
 
-[0928C] {#pl.26.0928c}
+[928C] {#pl.26.928c}
 Judica me secundum justitiam tuam, Domine Deus meus. Judicavi ego adulteram, ut non condemnaretur; judicaverunt et isti me innocentem, dignum morte, ideo unusquisque secundum opus proprium judicium mereatur. Non supergaudeant mihi inimici mei, ne dicant in cordibus suis, Euge, euge animae nostrae; nec dicant, Devorabimus eum. Non patefiat ultra os eorum ad me devorandum, ne dicant, devorabimus eum. Devorat homo quod in os mittit. Sed in hoc dicit devorare, quia peccatores volunt illos sanctos devorare: id est, ut unum corpus efficiantur.
 
 
-[0928D] {#pl.26.0928d}
+[928D] {#pl.26.928d}
 Erubescant et revereantur simul qui gratulantur malis meis. Id est, daemones, Judaei, haeretici, et persecutores: qui gratulantur malis meis, hoc est, non solum qui faciunt, sed etiam qui consentiunt facientibus. Induantur confusione et reverentia qui maligna loquuntur adversum me. Isti supradicti confusione aeterna. Unde dicit: Discedite a me, maledicti, in ignem aeternum (Matt. XXV) . Ut qui me quasi hominem judicaverunt, ut Deum videant judicantem. Hinc propheta ad Patrem loquitur.
 
 
-[0929A] {#pl.26.0929a}
+[929A] {#pl.26.929a}
 Exsultent et laetentur qui volunt justitiam meam. Christum exspectantes, qui est justitia Patris. Vel, exsultent et laetentur qui volunt justitiam meam: id est, sancti qui volunt justitiam Dei implere, ipsi exsultent et laetentur in remuneratione vitae aeternae. Et dicant, semper magnificetur Dominus: qui volunt pacem servi ejus. Ipse Dominus est pax nostra: juxta Apostolum (Ephes. II) . Servi ejus: id est, Christi: qui est servus Dei Patris. Unde dicit: Magnum est tibi vocari servum meum (Isai. XLIX) : pro parte carnis.
 Sed et lingua mea meditabitur justitiam tuam. Lingua mea, sancti sunt, qui meditantur mandata Christi. Tota die, laudem tuam. Tota die, toto tempore laudare Deum. Sed et lingua mea meditabitur justitiam tuam: quia pro vita populi mortuus, non es in tartaro derelictus. Tota die laudem tuam: quia devicta triumphans morte, in coelis es susceptus a Patre: cum quo tibi et Spiritu sancto est honor et gloria. Amen.
 
 ### PSALMUS XXXV.
 
 
-[0929B] {#pl.26.0929b}
+[929B] {#pl.26.929b}
 PSALMUS XXXV.
 In finem, puero Domini Psalmus David. Iste psalmus personam peccatoris designat, superbiam notat, fontem aeterni luminis monstrat.
 Dixit injustus, ut delinquat sibi. Id est, sibimetipsi, injustus, hoc est, diabolus cum suis satellitibus. Id est, populis Judaeorum: vel reliquis suis membris sibi deliquit. Nec alius quispiam per injustitiam sic loquitur ut peccet: sicut ille qui dixit: Ponam solium meum super sidera, et ero similis Altissimo (Isai. XIV) . Semper enim iniquitas proprio se confodit jaculo; juxta illud: Fili, si malus evaseris, solus hauries mala (Prov. XII) . Vel aliter: Dixit iniquus ut delinqueret sibi: id est, decrevit se peccare debere. Non est timor Dei ante oculos ejus. Si enim timorem Dei ante oculos haberet, numquam exsecrabilia et abominanda committeret. Non est timor Dei ante oculos ejus. Id est, ante populum Judaicum: quia si timorem Domini habuissent ante oculos cordis, numquam tanta mala fecissent.
 
 
-[0929C] {#pl.26.0929c}
+[929C] {#pl.26.929c}
 Quoniam dolose egit in conspectu ejus. Diabolus, et Judaei ante conspectum Dei. Vel, dolose egit in conspectu ejus, iniquae concupiscentiae flammam stimulatus. Ut inveniatur iniquitas ejus et odium. Dum concupisceret contra justitiam iniquitatem, dum auferre non potest, odium possedit. Sed et ad Judam proditorem haec pertinere sequentia docent.
 
 
-[0929D] {#pl.26.0929d}
+[929D] {#pl.26.929d}
 Verba oris ejus iniquitas et dolus. Dixit autem: Ave, Rabbi, et osculo magistrum tradidit inimicis. Ecce verba oris, plena dolo atque iniquitate. Verba oris ejus iniquitas, et dolus, et in diabolo, et in populo Judaeorum. Noluit intelligere ut bene ageret. Id est, diabolus et sui satellites: quia aliud est non posse, aliud est nolle. Et Judas videbat quotidie cum apostolis Christum multa mirabilia operantem, sed non intelligebat. In malivolam enim animam non ingreditur sapientia.
 Iniquitatem meditatus est in cubili suo. In cordis secreto, in quo compungi debuit, iniquitatem meditatus est, unde jam superius mentionem fecimus. In cubili, id est, in corde eorum. Astitit omni viae non bonae. Quia ibi astitit, ideo ad nullum justitiae fructum potuit pervenire. Malitiam autem non odivit. Sed dilexit: quia non solum non oderunt, sed amplexati sunt.
 
 
-[0930A] {#pl.26.0930a}
+[930A] {#pl.26.930a}
 Domine, in coelo misericordia tua. Id est, in sanctis angelis, qui ibidem firmati fuerunt, et non ceciderunt. Vel, in coelo misericordia tua, id est, in sancta Ecclesia, Domine, in coelo misericordia tua. Christus Dominus, qui humanos miseratus labores descendit de coelo, ut colligaret vulnera nostra. Et veritas tua usque ad nubes. Veritas, Christus est, ut illud: Ego sum via, et veritas (Joan. XIV) . Nubes, sancti praedicatores. Unde dicitur: Mandabo nubibus meis, ut non pluant imbrem super eam (Isai. I) . Quia sicut nubes pluviam portant: et irrigant terram: sic et sancti praedicatores pluviam, id est, doctrinam Evangelii portant, et irrigant corda arentia. Et veritas tua usque ad nubes. Qui spiritualiter Scripturas nolunt intelligere: quaerendum est ab eis, quomodo veritas Dei sit usque ad nubes.
 
 
-[0930B] {#pl.26.0930b}
+[930B] {#pl.26.930b}
 Justitia tua sicut montes Dei. Mons Dei sapientia: mons Dei judicium: mons Dei sanctificatio est. Sunt et hujuscemodi montes plurimi, in quibus reconduntur arcana Dei: quae difficile humanitas potest investigare: juxta Apostolum: Quam inscrutabilia sunt judicia ejus, et investigabiles viae ejus (Rom. XI) ! Vel aliter: Justitia tua sicut montes Dei. Justitia tua, mandata tua. Montes Dei, sancti majoris meriti: sicut sanctus Joannes, vel caeteri apostoli. Montes prius a sole illuminantur, et postea valles. Sed montes, id est, sancti non a semetipsis, nisi a sole, id est, a Christo. Unde dixit: Orietur vobis sol justitiae (Malach. IV) . Et judicia tua velut abyssus multa. Abyssus multa, judicia Dei occulta: quia unum reprobat, et alium assumit, sicut dixit: Jacob dilexi, Esau odio habui (Malach. I) . Vel judicia sunt, quibus vel justis beatitudo, vel impiis poena infertur. Quae ideo abysso comparantur, quia in novi veterisque Testamenti profunditatibus contemplantur.
 
 
-[0930C] {#pl.26.0930c}
+[930C] {#pl.26.930c}
 Homines, et jumenta salvos facies, Domine. Rationabiles irrationabilesque personas juxta illud Apostoli: Sapientibus, et insipientibus debitor sum (Rom. I) . Quemadmodum multiplicasti misericordiam tuam, Deus. Ab initio quidem proflua fuit misericordia tua; sed tunc multiplicata est, cum nos cruore proprio redemisti.
 
 
-[0930D] {#pl.26.0930d}
+[930D] {#pl.26.930d}
 Filii autem hominum in tegmine alarum tuarum sperabunt. Non progenies viperarum, sed illi qui ad imaginem Dei mente perfecti sunt, sperant sub crucis tuae defensione muniri. Vel, Filii hominum, id est, filii Christi: quia ipse hominis Filius est, et sancti filii hominum. In protectione alarum tuarum, vel, in tegmine. Duae alae, duo Testamenta, quia inde teguntur sancti a Christo. Et inebriabuntur. Id est, ipsi filii: inebriabuntur quidem ab ubertate domus tuae, a pinguedine gratiae Spiritus sancti. Domus tuae, sanctae Ecclesiae. Vel, inebriabuntur, ut, oblitis flagitiis, virtutibus copulentur. Ab ubertate domus tuae. Ab intellectu dogmatum Ecclesiasticorum. Et torrente voluptatis tuae potabis eos. Torrens voluptatis Dei, Spiritus sanctus est: qui irrigat omnem animam spiritualibus fluentis, ut fructum exhibeat sanctitatis.
 
 
-[0931A] {#pl.26.0931a}
+[931A] {#pl.26.931a}
 Quoniam apud te, Domine, est fons vitae. Et tu es, et apud te est origo omnium bonorum, et tu praestas baptismum: per quod ablutis facinoribus, viam largiaris aeternam. Vel fons vitae: quia doctrina Dei, animae vita est. In lumine tuo videbimus lumen. Lumen Patris Christus est. In Christo Patris lumine, lumen Spiritum sanctum videbimus. Lumen tuum Pater est: cujus voluntatem faciens, venisti illuminare occulta tenebrarum, ut in te, qui es lux mundi, mereremur illud lumen cernere in gratia mentis purae: Sic enim ait ad Philippum: Qui videt me, videt et Patrem meum (Joan. XIV) . In lumine ejus, id est, in Christo, videbimus lumen: id est Spiritum sanctum, qui super apostolos in specie ignis illuminantis apparuit (Act. II) . Et in lumine tuo videbimus lumen, id est, a Christo illuminabimur, ut ait in Evangelio: Erat lumen verum quod illuminat omnem hominem venientem in hunc mundum (Joan. VIII) .
 
 
-[0931B] {#pl.26.0931b}
+[931B] {#pl.26.931b}
 Praetende misericordiam tuam scientibus te. Qui te venturum in mundum noverunt. De quibus postmodum in Evangelio dicis: Multi justi et prophetae cupierunt videre quae videtis, et non viderunt (Matt. XI) . Non superbis, et subdolis, sed mundis corde. Vel ostende misericordiam tuam scientibus te, id est, qui te sciunt, et te intelligunt, ipsis ostende misericordiam tuam, Domine. Et justitiam tuam his qui recto sunt corde: Justitiam tuam, mandata tua. Qui recto sunt corde, id est, qui non habent duplicitatem cordis.
 
 
-[0931C] {#pl.26.0931c}
+[931C] {#pl.26.931c}
 Non veniat mihi pes superbiae. Ne elatus vanitate, incidam in laqueum diaboli, et evadere non possim: Et manus peccatorum non moveat me: id est, opera malorum me non moveat de bono in malum. Non me moveat, ut a te divellar.
 Ibi ceciderunt omnes qui operantur iniquitatem. In hac superbia atque vanitate contra quam stare debuerant, ceciderunt. Expulsi sunt. A regno Dei. Nec potuerunt stare. Expulsi sunt daemones de coelo: nec potuerunt stare. Coelum eos non potuit tenere: quia in pedes superbiae jam corruerant. Nos vero oremus Dominum, ut nobis nominis sui timorem insinuet, misericordiam de coelo solite largiatur: superbiam a nobis bonis suis inimicam auferat, atque omnem dolum avertat: nosque sacrosancti luminis sui cognitione illuminatos, regno suo dignos efficiat. Amen.
 
 ### PSALMUS XXXVI.
 
 
-[0931D] {#pl.26.0931d}
+[931D] {#pl.26.931d}
 PSALMUS XXXVI.
 Psalmus David. Trigesimus sextus psalmus personam justi glorificat, injusti notat: mores instruit, bonitatem Dei docet, pravitatem evellit.
 Noli aemulari in malignantibus. Multas habet aemulatio interpretationes, quae loco suo debent vel intelligi, vel exponi: Nam hic dicit, Noli particeps esse malignis: neque ad zelum, neque ad invidiam, quia zelus ira est, secundum illud quod per prophetam Dominus ait: In indignatione magna zelatus sum Sion (Zach. VIII) . Invidia autem livor est: juxta illud: Occidi adolescentulum in livore meo (Gen. IV) . Neque zelaveris facientes iniquitatem. Non imiteris eos qui per iniquas fraudes divitias congregant, honoremque requirunt: sed Deum attendens, bonitatem apostolicam quaere.
 
 
-[0932A] {#pl.26.0932a}
+[932A] {#pl.26.932a}
 Quoniam tamquam fenum velociter arescent, et quemadmodum olera herbarum cito decident. Recte haec carnalis gloria, et mundata potentia, feno (juxta Isaiam) comparantur. Omnis, inquit, caro fenum, et omnis gloria ejus sicut flos feni (Isai. XL) . Aruit enim fenum, et flos ejus decidit. Huic sententiae addidit Jacobus apostolus: Ita et dives in itineribus suis marcescet (Jacob. I) . Simili ratione et de oleribus sentiendum est: quia non omnia olera infirmis sunt opportuna.
 
 
-[0932B] {#pl.26.0932b}
+[932B] {#pl.26.932b}
 Spera in Domino et fac bonitatem. Tamquam aegro tibi loquitur sermo divinus: ut inter reliquas gratias quae sunt fructus spiritus, exhibeas bonitatem. Spera in Domino: spem habeas semper in Domino. Et fac bonitatem: hoc est, adimple mandata. Inhabita terram, sanctam Ecclesiam: vel corpus tuum. Tu dominare carni: non caro tibi. Et pasceris in divitiis ejus. In sacris voluminibus. Si haec terra fructum exhibeat sanctitatis, tunc et tu jucundaberis in divitiis Dei.
 Delectare in Domino, et dabit tibi petitiones cordis tui. Cor semper sapientiam petit. Ergo si, admissis his jucunditatibus, in Domino delecteris, dabit tibi thesauros sapientiae suae, vel quidquid petieris per fidem. Unde dixit: Quia si duo ex vobis consenserint super terram, de omni re quam petierint a Patre meo, fiet eis (Matt. XV) .
 
 
-[0932C] {#pl.26.0932c}
+[932C] {#pl.26.932c}
 Revela Domino viam tuam. Quomodo dicit, revela? numquid aliquid nescit Deus? Non, sed tu quod habes in corde, patefacere debes Deo in sermone per confessionem tuam. Confitere ei actiones tuas; et spera in eum semper, et ipse tibi dimittet peccata tua. Et spera in eum. Quod possit remittere delinquenti. Et ipse faciet. Et quid, inquis, faciet?
 Et educet quasi lumen justitiam tuam. Ad claritatem qua eum credidisti. Justitiam tuam: id est, in claritate opera tua. Et judicium tuum. Quo ea quae bona sunt elegisti. Tamquam meridiem. In pleno splendore gratiae suae, quem revelat coram angelis suis. Vel meridies, opera sanctorum intelliguntur.
 
 
-[0932D] {#pl.26.0932d}
+[932D] {#pl.26.932d}
 Subditus esto Domino. Non peccato, sed humilis esto coram Domino. Et ora eum. Pro delictis praesentibus et antiquis. Unde Paulus dixit: Primo omnium fieri orationes, obsecrationes, postulationes, gratiarum actiones: pro regibus et omnibus qui in sublimitate sunt (I Tim. II) .
 Noli aemulari in eo. Ne invidus ei sis, sicut superius: Et judicium tuum tamquam meridies. Tunc enim justi fulgebunt sicut sol in regno patris eorum, et erunt clara omnia quae nunc abscondita sunt. Vel, noli aemulari in eo, qui prospere agit in via sua. Non te terreat impii felicitas brevis. Quiesce ab ira, et derelinque furorem. Noli aemulari ut malefacias. Depone iram, ne iniqua patiens, vicem reddere compellaris.
 
 
-[0933A] {#pl.26.0933a}
+[933A] {#pl.26.933a}
 Qui prosperatur in via sua. Qui feliciter agit in hoc saeculo. In homine faciente injustitiam. Ipse enim se peccando praecipitat, ne cum illo esse desideres qui iniquitatem facit.
 Desine ab ira. Quae Dei justitiam non operatur (Jacob. I) . Derelinque furorem. Qui secundum Salomonem etiam sapientes perdit (Prov. XIX) . Vel desine, cessa ab ira animi, et furore corporis. Noli aemulari ut maligneris. Ne alios provocando ad nequitiam, ipse nequam efficiaris.
 
 
-[0933B] {#pl.26.0933b}
+[933B] {#pl.26.933b}
 Quoniam qui malignantur exterminabuntur. Quia non habent radicem pietatis. Vel exterminabuntur de terra viventium. Sustinentes autem Dominum, ipsi haereditabunt terram. Id est, terram repromissionis, quae fluit mel et lac.
 Adhuc pusillum, et non erit peccator. Modice exspecta, et non erit peccator, qui tolletur hinc: quia divina opprimetur ultione. Et quaeres locum ejus, et non invenies. In futurum non erit: neque locum quietis accipiet, et quaeres locum ejus, et non invenies. Si locus diaboli peccatum est, erit tempus quando peccatum non erit. Hoc autem tunc erit, cum exsultaverimus in multitudine pacis.
 Mansueti autem haereditabunt terram. Quos nullus turbo furoris exagitat; neque concupiscentiae ignis inflammat. Haereditabunt terram illam viventium: quia mites et humiles possidebunt terram: hoc est, vitam aeternam. Et delectabuntur in multitudine pacis. Delectabuntur: Id est, laetabuntur in multitudine pacis: id est, in Christo: cum in regno Christi conjuncti fuerint, qui est pax nostra.
 
 
-[0933C] {#pl.26.0933c}
+[933C] {#pl.26.933c}
 Observabit peccator justum. Ut invento loco noceat ei: quia per illa opera sanctorum ipsi cruciantur, et torquentur in ista praesenti vita: id est, in mente intus malitia et invidia, quam habent. Et stridebit super eum dentibus suis. Nequitiae et malitiae dentibus, quibus eum nititur devorare. Per motum corporis, ut diximus, ostendit motum animae.
 Dominus autem irridebit eum: quia prospicit quod venient dies ejus. Dies ultionis irae Dei. Numquid Dominus aliquem irridet? Non, sed quia digni sunt ipsi ut irrideantur in vindicta. Quoniam prospicit quod veniant dies ejus: hoc est, Dominus scit quando veniet perditio ejus.
 
 
-[0933D] {#pl.26.0933d}
+[933D] {#pl.26.933d}
 Gladium evaginaverunt peccatores, etc. Gladius, sive sagittae peccatorum, verba seductionis sunt. Arcus vero vel vagina, mens est eorum de quibus proferuntur. Vel, gladium evaginaverunt peccatores, id est, gladium persecutorum in persecutione. Intenderunt arcum: id est, tendicula ipsorum contra sanctos. Ut decipiant pauperem, et inopem. Non divitem mundi, sed pauperem Christi. Ut trucident rectos corde. Ut eos qui bene credunt, seducendo interimant. Quia tunc animae sanguis funditur, cum quis blande seducitur, et cadit in peccatum. Sed haec ad haereticos referenda sunt, contra quos debemus fortes stare: ut eis quod propheta adjecit, adveniat.
 
 
-[0934A] {#pl.26.0934a}
+[934A] {#pl.26.934a}
 Gladius eorum intret in corda ipsorum, etc. Unusquisque enim qui contra Deum loquitur: aut cujus mens in stulta arrogantiae vanitate superfluit: nec Scripturis spiritualiter intendens, vitiosa eas interpretatione corrumpit: ipse se proprio interimit pugione. Et sicut ad apostolos pax eorum, si indigna sit domus, revertitur (Matt. X) : ita et in corda istorum gladius, si contra insontem evaginetur, infigitur. Vel, gladius eorum intret in corda ipsorum: hoc est, vindicta in animas ipsorum. Et arcus eorum confringatur, tendicula ipsorum.
 Melius est modicum justo super divitias peccatorum multas. Metuit enim illud quod Dominus ait in Evangelio: Quid prodest homini, si mundum universum lucretur: animae autem suae detrimentum patiatur (Matt. XVI) ? Modicum autem quod dixit, fides est. Quae quamquam grano sinapis comparetur, magnam tamen habet virtutem. Melius est modicum justo, super divitias peccatorum multas. Quamvis parva sint, meliora sunt: quia dixit Salomon: Melior est exigua portio cum requie, quam plena manus cum iniquitate (Eccles. IV) .
 
 
-[0934B] {#pl.26.0934b}
+[934B] {#pl.26.934b}
 Quoniam brachia peccatorum conterentur: Brachia, id est, fortitudo illorum conteretur in vindicta, ne innocentibus noceant. Confirmat autem justos Dominus. In fide conversantium infirma corroborat.
 Novit Dominus vias immaculatorum. Id est, conversationem illorum. Novit Dominus qui sunt ejus: immundos autem et eos qui eum ignorant, nescit. Omnis enim ignorans ignorabitur. Et haereditas eorum in aeternum erit. In Christo, qui est perpetuus et aeternus. Vel in aeternum erit: hoc est, in vita aeterna.
 
 
-[0934C] {#pl.26.0934c}
+[934C] {#pl.26.934c}
 Non confundentur in tempore malo. etc. Tempus malum, judicii tempus ostendit: in quo cum justi non patiantur famem, de peccatoribus dicitur: Vae vobis qui saturati estis, quoniam esurietis (Luc. VI) , Non confundentur in tempore malo. In tempore discussionis, quod impiis malum erit. Et in diebus famis saturabuntur, et si desinant esse ministratores verbi Dei, et hi in Christo, qui panis est vivus, reficientur. Vel, in diebus famis saturabuntur: hoc est, quando illi peccatores erunt vacui, tunc sancti saturabuntur de gratia Dei. Quia peccatores peribunt. Quia non custodiunt mandata Dei, si non emendaverint.
 
 
-[0934D] {#pl.26.0934d}
+[934D] {#pl.26.934d}
 Inimici vero Domini mox ut honorificati fuerint. In potestate terrena. Et exaltati. In vana gloria. Deficientes quemadmodum fumus deficient. Adveniente autem morte, omnis gloria eorum tamquam fumus aut nebula tabescet; quia cito omnia transeunt.
 Mutabitur peccator, et non retribuet. Quia non restituet pecuniam Domini cum usuris. Mutuum accepit a Domino: id est, quinque sensus corporis, vel divitias, et non gratias agit Deo. Justus autem miseratur et commodat. Id est, et in se facit misericordiam, et in aliis: hoc est, discernit ipsos quinque sensus corporis. Vel, justus miseretur et commodat. Accepit verbum, et spiritualibus spiritualia subministrat: ut non solum se, sed alios lucrifaciat. In hoc vero versiculo, etiam miseratio pauperum intelligenda est.
 
 
-[0935A] {#pl.26.0935a}
+[935A] {#pl.26.935a}
 Quia benedicentes ei haereditabunt terram. In qua bona Dei reposita sunt. Qui semper Deum laudant, et ipsi possidebunt terram: id est, et istam terram solent possidere, et postea terram viventium possidebunt. Maledicentes autem ei disperibunt. Promittente Domino: Inimicus ero inimicis tuis, et affligam affligentes te (Exod. XXIII) .
 Apud Dominum gressus hominis dirigentur. Quibus ad eum transire conatur. Sic et Rebecca abiit interrogare non de loco ad locum, sed de vita ad vitam (Gen. XXIV) ; et Moyses, solutis vinculis pedum, transivit videre rubum (Exod. III) . Et tu si apponas animum ut transeas a morte ad vitam, non pedum gressibus, sed animi virtute, diriguntur a Domino gressus tui. Ad Dominum gressus hominum dirigentur, sensus uniuscujusque: ut ait Salomon: Hominis est praeparare viam suam, sed Dominus diriget gressus suos (Prov. XVI) . Et viam ejus volet. Ut ad se veniat, qui est via, veritas et vita. Vel mandata ejus desiderat.
 
 
-[0935B] {#pl.26.0935b}
+[935B] {#pl.26.935b}
 Cum ceciderit non collidetur. Quare? Quia Dominus firmat manum ejus. Id est, opera ejus. Cum ceciderit, propter infirmitatem carnis: quia septies cadit justus, et resurgit: non collidetur, quia Dominus supponit manum suam. Agenti poenitentiam, statim miseretur. Sic et David et Petrus cognitum lacrymis purgaverunt delictum, et a Domino confirmati sunt.
 
 
-[0935C] {#pl.26.0935c}
+[935C] {#pl.26.935c}
 Junior fui, et senui, et non vidi justum derelictum. Nolite, inquit Apostolus, pueri effici sensibus vestris, sed malitia parvuli estote (II Cor. XIV) . Ergo iste ab initio aetatis suae parvulus in malitia, sed senex in virtute divina: intellexit, numquam posse justum a Domino derelinqui, nec semen ejus quaerens panem doctrinae coelestis: de qua verbum insipientibus praebuit. Nec semen ejus quaerens panem. Semen ejus, opera ejus. Quaerens panem, id est, verbum Dei.
 Tota die miseretur et commodat. Dies est, cum unusquisque bonum exercet. Iste ergo omnibus diebus vitae suae fenerat Domini sui pecuniam, non ad lucra mundana, sed ad coelestia conquirenda. Tota die, omni tempore. Miseretur, a Deo: id est, qui aliis ministrat doctrinam Dei. Et semen ejus in benedictione erit. Opera quae gessit, vel doctrinam quam docuit, a Domino benedicentur. Sed et semen ad Christianum refertur populum, qui in Ecclesia assidua benedictione ditatur. Et semen ejus in benedictione erit, in abundantia et gloria.
 
 
-[0935D] {#pl.26.0935d}
+[935D] {#pl.26.935d}
 Declina a malo. Opere. Et fac bonum. Quod Deus praecepit. Declina a malo, et fac bonum. Declina a malo: a diabolo, vel a peccato, et fac bonum, hoc est, imple mandata. Et inhabita in saeculum saeculi. In Ecclesia, in unitate fidei, esto cum eo perpetuus.
 
 
-[0936A] {#pl.26.0936a}
+[936A] {#pl.26.936a}
 Quia Dominus amat judicium. Rectum judicium, quo justos impiosque discernit.
 Et non derelinquet sanctos suos. Qui in eum totam spem locaverunt. In aeternum conservabuntur. Hoc est, in perpetuum, quia aeterna concupierunt.
 Injusti punientur. In vindicta. Et semen impiorum peribit. Semen impiorum: hoc est, opera illorum cum ipsis punientur in tormentis, et omne opus eorum disperdetur, quia iniquum est.
@@ -1986,89 +1985,89 @@ Justi autem haereditate possidebunt terram. Terram viventium. Et inhabitabunt in
 Os justi meditabitur sapientiam. Id est, Christum: unde dicit: Et in lege ejus meditabitur die ac nocte (Psal. I) . Cum ait, meditabitur, futurum significat tempus, quod in regno Dei intelligitur ad agendum: in quo non vino luxuriae, neque cibis voluptuosis, sed sapientia Dei, justorum ora replebuntur. Et lingua ejus loquetur judicium. Cum omnia ponderate; et non fraudulenter, neque cum ira, sed justo judicio, quae de Deo sentit, enarrat. In quo enim abundat gratia spiritualis, omnia perscrutatur, etiam alta Dei.
 
 
-[0936B] {#pl.26.0936b}
+[936B] {#pl.26.936b}
 Lex Dei ejus in corde ipsius. Hoc est, in mente justi. Non solum in ore ac lingua, sed etiam in alto cordis ejus fructificabunt, per legem Dei, opera sanctitatis. Et non supplantabuntur. Ab adversario. Gressus ejus. Quibus ad Deum pervenire nititur. Vel, non supplantabuntur gressus ejus. Sensus ejus a diabolo, vel a peccato.
 
 
-[0936C] {#pl.26.0936c}
+[936C] {#pl.26.936c}
 Considerat peccator justum, etc. Intuebatur enim populus Judaeorum justum Filium Dei, et stridebat in eum: quia gravis ei erat etiam ad videndum. Sic et nunc inimicus considerat unumquemque nostrum ut perdat. Sed si vigilanter resistat, eveniet quod sequitur.
 Dominus autem non derelinquet eum in manibus ejus. In potestate utique illius. Nec damnabit eum cum judicabitur illi. Dat judicium impius, ut pereat justus, et Dominus non damnat eum, quia custodivit legem ejus. Sed illum justum non condemnat in die judicii, cum impium judicat.
 Exspecta Dominum, et custodi vias ejus. Per spem firmam, et indeficientem mandatorum custodiam exspectatur Deus: ideo non debemus confundi in diversis mundi tentationibus. Exspecta Dominum: Quidquid tibi accidat in prosperis et in adversis, patienter exspecta: id est, sustine. Exaltabit te, ut haereditate capias terram. Illam utique aeternae beatitudinis tellurem: in qua justi post terminatos labores exaltabuntur. Cum perierint peccatores, videbis. Tunc justi peccatores perire videbunt, cum fructum mercedis, Domino tribuente, percipient.
 
 
-[0936D] {#pl.26.0936d}
+[936D] {#pl.26.936d}
 Vidi impium exaltatum, et elevatum super cedros Libani, et transivi, et ecce non erat. Cum mundi hujus pelagum transierimus, tunc videbimus non esse diabolum, et locum ejus nequaquam apparere peccatum. Cedrus duas habet interpretationes, sed in hoc loco ejus explanatio haec est: sicut enim cedrus super excelsos montes apparet exaltata, et impulsu ventorum saepe delabitur: ita et impius qui, relicto Deo, in divitiis mundi confidit: quamlibet floreat, quamlibet extollatur et elevetur, non invenietur cum ab hoc mundo migraverit. Sed et ad Judam traditorem ista referuntur. Vel cedrus Libani, sancti propter altitudinem meritorum ipsorum, et sacerdotes, odore boni operis. Impii super ipsos sunt: quia calcant et opprimunt illos. Transivi, et ecce non erat. Dicat hoc apostolicus coetus, quia transivi procellam passionis Jesu: et illo resurgente, hic non erat: quia abiit et laqueo se suspendit. Quaesivi eum, et non est inventus locus ejus. Quod autem non sit inventus locus ejus, et habitatio ejus desolata remanserit, Petrus in Actibus apostolicis prodidit, cum Matthiam in ejus ordinem subrogavit (Act. I) . Vel, transivi, et ecce non erat: quaesivi eum, et non est inventus locus ejus: id est, ipsius impii. Non est inventus locus ejus: pro tanta velocitate qua deficiunt.
 
 
-[0937B] {#pl.26.0937b}
+[937B] {#pl.26.937b}
 Custodi innocentiam, et vide aequitatem. Si nulli noceas: si cum nullo litigiosus sis, videbis Christum: quia sicut via, veritas et vita: ita et aequitas intelligitur. Quoniam sunt reliquiae homini pacifico. Qui hic pacifice vixerit, ut Filius Dei vocetur: hujus reliquiae, hoc est, corpus mortale, reservatur ad gloriam resurrectionis, juxta illud Apostoli: Oportet mortale hoc induere immortalitatem (I Cor. XV) . Reliquiae impiorum peribunt. Pro reliquiis, in Hebraeo, novissima habet.
 
 
-[0937C] {#pl.26.0937c}
+[937C] {#pl.26.937c}
 Injusti autem, etc.; reliquiae impiorum peribunt. Non reservantur eorum reliquiae ex superbia, ut in aeternum vivant: sed ut in poenam gehennae ignis intereant.
 Salus autem justorum a Domino. Per quem et praesentem vitam capiunt, et adipisci praestolantur aeternam. Salus autem justorum a Domino. Ipse est nostra salus. Et protector eorum est in tempore tribulationis. Adjuvabit eos, etc. Propterea salvos faciet eos, et protector eorum est in tempore tribulationis, cum per arctam viam, quae ad vitam ducit, incedunt, plenam doloribus et aerumnis. Et adjuvabit eos Dominus, et liberabit eos a peccatoribus: salvos faciet eos, qui speraverunt in eum, cum ad perfectionem purae mentis perducit. Ad eum venire meruerunt: quoniam speraverunt in eum. In omnibus enim angustiis in eum spem locaverunt, qui dixit: Ego sum Deus, et absque me non est alius. Ego occidam, et vivere faciam: percutiam, et ego sanabo (Deut. XXXII) . Qui sanet omnes infirmitates mentium nostrarum: nobisque praestet toto corde erigere spem nostram, et in se tribuat collocari: ut, a peccatis liberati, mereamur, ipso distribuente, etiam aeternitatis praemium adipisci.
 
 ### PSALMUS XXXVII.
 
 
-[0937D] {#pl.26.0937d}
+[937D] {#pl.26.937d}
 PSALMUS XXXVII.
 
 
-[0938A] {#pl.26.0938a}
+[938A] {#pl.26.938a}
 In finem, Psalmus David in rememoratione diei Sabbati. Sabbatum, requies interpretatur: hoc est, quando requiescunt sancti: id est, quando requiescit Ecclesia illa requie paradisi quam perdidit in Adam. Iste psalmus ostendit, ut si accidat infirmitas corporeae fragilitati, non desistat requiri medicina coelestis.
 Domine, ne in furore tuo arguas me: neque in ira tua corripias me. Totus psalmus ex persona poenitentis est: sed ad Christum referri potest, sicut et sexagesimus octavus. Domine, ne in furore tuo arguas me: neque in ira tua corripias me. Ira est, ut saepe diximus, commotio animi. Furor vero vindicta irrationabilis, cum fellis amaritudine. Ideo iste qui se peccatorem scit: non in ira, sed per misericordiam: nec in furore, sed per patientiam se argui postulat.
 Quoniam sagittae tuae infixae sunt mihi. Verba doctrinae, quae ut jaculum transverberarunt cor meum, ut agerem poenitentiam. Et confirmasti super me manum tuam. Ut tamquam bonus magister verberibus castigationis afflictum redderes emendatum.
 
 
-[0938B] {#pl.26.0938b}
+[938B] {#pl.26.938b}
 Non est sanitas in carne mea a facie irae tuae. Vidi faciem irae tuae, et non ipsam iram: hoc est, intellexi per Scripturas sanctas, quanta minaberis peccatoribus, et extabui, petens ne ipsa super me ira descenderet. Non est pax ossibus meis a facie peccatorum meorum. Nullam quietem indulsi, vel ossibus, vel membris meis, donec ea poenitendo purgarem.
 Quoniam iniquitates meae supergressae sunt caput meum. Invaluerunt enim mihi, ut sequitur: Sicut onus grave gravatae sunt super me. Non est enim mihi leve peccatum meum, sed recognosco, quia grave mihi judicii pondus imposuit, et super verticem capitis mei excrevit. Sicut pondus grande, sic peccata mea super me.
 
 
-[0938C] {#pl.26.0938c}
+[938C] {#pl.26.938c}
 Putruerunt et corruptae sunt cicatrices meae. Porcorum mos est, coeno aut stercoribus pro bonis odoribus uti: nec intelligunt se in his sordidissime volutari. Nam mihi foetent et computrescunt vulnera peccatorum, desideranterque expeto medicum. Et cur, inquis, computruerunt? A facie insipientiae meae. Quia nolebam agere poenitentiam. A facie insipientiae meae. Per hoc putruerunt, scilicet per insipientiam meam: ut Paulus dicit: Quod infirmum est Dei, fortius est hominibus (I Cor. II) .
 Miser factus sum et curvatus sum usque in finem. Usque dum confitendo purgarer: quia sine confusione et moestitia non dimittuntur peccata. Tota die contristatus ingrediebar. Indignum me esse judicans, qui vel oculos ad coelum levare auderem: sed percutiens pectus meum, aiebam: Deus, propitius esto mihi peccatori.
 
 
-[0938D] {#pl.26.0938d}
+[938D] {#pl.26.938d}
 Quoniam lumbi mei impleti sunt illusionibus. Illis illusionibus se profitetur esse infirmatum atque repletum, quibus diabolus humanum genus allicit, ut delinquat. Deus, tu cognovisti insipientiam meam: quia lumbi mei impleti sunt illusionibus. Se unusquisque consideret, et titillantem corporis intelligat voluptatem, et tunc dicere potest cum Paulo apostolo: Miser ego homo, quis me liberabit de corpore mortis hujus (Rom. VII) ? Et illud; Neque enim quod volo, hoc facio: sed quod nolo.
 Incurvatus sum et humiliatus sum nimis. Ad poenitentiam. Rugiebam a gemitu cordis mei. Petens cum luctu remissionem. Aliud est gemitus corporis, et aliud gemitus cordis. Gemitus corporis, est propter res terrenas vel propter mortem gemere. Gemitus cordis, propter sua peccata, vel aliorum. Sed Christus non habuit quod gemeret, quia non fecit peccatum. Et gemitus meus non est absconditus a te. Id est, quidquid habet homo, Deus scit. Quidquid deliqui, quidquid mali gessi, omnia tibi cum gemitu reseravi: sciens quia tibi non occultantur occulta.
 
 
-[0939A] {#pl.26.0939a}
+[939A] {#pl.26.939a}
 Cor meum conturbatum est in me, dereliquit me virtus mea. Quia iram quam superius memoravi, incurrere expavesco. Et lumen oculorum meorum non est mecum. Quia, postposito veritatis lumine, in tenebras decideram peccatorum. Sic enim prophetam omnem ordinem hujus psalmi ex peccatoris persona prosecutum fuisse, anteriores nostri docuerunt. Sentiant illi quod libet. Ego vero ab illo loco, ubi ait; Amici mei et proximi mei, usque ad finem psalmi: video Dominum meum Jesum Christum a Judaeis circumdari, in cruce suspendi, et ex inferno resurgere. Ait ergo ipse Dominus de passione sua:
 
 
-[0939B] {#pl.26.0939b}
+[939B] {#pl.26.939b}
 Amici mei et proximi mei adversus me appropinquaverunt et steterunt. Amici, dicuntur Judaei, propter Abraham. Proximi, eo quod ab eorum generatione assumpserit carnem, qui appropiaverunt ei, ut comprehenderetur. Amici mei et noti mei contra me steterunt. Potest et de discipulis accipi, qui, in passione metu territi, a Domino recesserunt: intantum ut etiam eum Petrus denegaret. Vel steterunt, causantes contra eum.
 
 
-[0939C] {#pl.26.0939c}
+[939C] {#pl.26.939c}
 Et qui juxta me erant, de longe steterunt. Apostoli vel reliqui discipuli, de quibus ait evangelista: Cum autem apprehendissent eum, stabant omnes noti ejus a longe (Luc. XXIII) . Et vim faciebant qui quaerebant animam meam. Faciebant vim, non noti, sed Judaei: vel Petro, cum dicerent: Nam et tu ex illis es (Luc. XXII) . Vel Jacobo; qui cum traheretur, relicta sindone, nudus aufugit ab eis (Marc. XIV) . Et vim faciebant qui quaerebant animam meam: scilicet Judaei, quasi illorum fortitudo esset, et a Deo ipsam potestatem non accepissent.
 Et qui quaerebant mala mihi, locuti sunt vanitates, et dolos tota die meditabantur. Multos quidem dolos meditati sunt; cum interrogarent si deberent dare censum Caesari, an non (Matth. XXII) : aut si mulier deprehensa lapidaretur (Joan. VIII) . Sed tunc aperte dolum ingerunt, cum falsos testes adducunt. Vel, qui inquirebant mala mihi, locuti sunt vanitatem, quando dixerunt: In Beelzebub ejicit daemonia (Luc. XI) .
 
 
-[0939D] {#pl.26.0939d}
+[939D] {#pl.26.939d}
 Ego autem tamquam surdus non audiebam, et sicut mutus non aperiens os suum. Semper quae exprobrabant, sustuli, et jugiter silui. Hoc et Pilatus manifestat, cum dicit: Mihi non respondes? An nescis quia potestatem habeo dimittere te (Joan. XIX) ? Ego autem tamquam mutus non aperiens os suum. Et apud Pilatum Dominus non est locutus. Et Isaias de eodem loquitur: Tamquam agnus ad victimam ductus, non aperiens os suum (Isai. LII) .
 
 
-[0940A] {#pl.26.0940a}
+[940A] {#pl.26.940a}
 Et factus sum sicut homo non audiens et non habens in ore suo redargutiones. Nam cum me sputis linirent, arundine verberarent, illuderentque genu flexo, nihil eis motus respondi. Et non habens in ore suo redargutiones. Sic tacui accusatus, quasi non habens quid pro me respondere deberem. Christus in omnibus exemplum dedit, ut homo flagella et correctionem patienter portare debeat.
 Quoniam in te, Domine, speravi, tu exaudies me, Domine Deus meus: Ut me resuscites. Vel tu exaudies me: hoc est, vide illorum superbiam et meam humilitatem.
 
 
-[0940B] {#pl.26.0940b}
+[940B] {#pl.26.940b}
 Quia dixi nequando supergaudeant mihi inimici mei, et dum commoventur pedes mei. Pedes Christi in passione: vel sancti apostoli, qui pedes Christi esse debuerant: commoti sunt de fide ad infidelitatem. Commoveri possunt pedes mei a stabilitate sua, et inimici in me insultare: si in hac crucis morte humiliatus, non resurrexero. In me magna locuti sunt. Dicentes: Si Filius Dei es, descende de cruce (Matth. XXVII) .
 Ego autem in flagella paratus sum. Praeparo me ad sustinendam crucem, lanceam, fel, acetum, ut perhanc mortem meo sanguine redimam populum pereuntem, quia Christus ad hoc venit, ut passionem sustineret. Et dolor meus in conspectu meo semper. Donec ejiciam victoriam in judicium.
 
 
-[0940C] {#pl.26.0940c}
+[940C] {#pl.26.940c}
 Quoniam iniquitatem meam annuntiabo, et cogitabo pro peccato meo. Sicut enim maledictioni subjacuit, ut nos a maledicto legis erueret, ita et peccatorem se profitetur, qui peccata nostra portavit, ut pio cogitatu ac misericordiae consilio, nos ab eisdem erueret. Et sollicitus ero pro peccato meo. Peccatum Christi, humani delicta sunt generis: propter quae et Patri dicitur nunc esse subjectus.
 Inimici autem mei vivunt. Quia non sunt statim ultione divina puniti. Et confirmati sunt super me. Confirmati sunt in legis littera: in qua spiritualiter nuntiatum non intellexerunt. Et multiplicati sunt, qui oderunt me inique. Certe inique et non rationabiliter: quia in hac littera, semen suum, ceu astra coeli multiplicari credebant.
 
 
-[0940D] {#pl.26.0940d}
+[940D] {#pl.26.940d}
 Qui retribuebant mihi mala pro bonis. Dulcedinem aeternae vitae afferentem aceto potaverunt, ac felle. Detrahebant mihi. Dicentes: Alios salvos fecit; semetipsum non potest salvum facere (Luc. XXIII) . Quoniam sequebar bonitatem. Ut implens voluntatem Patris, pro vita populi susciperem mortem.
 Non derelinquas me, Domine Deus meus: ne discesseris a me. Cum profunda inferni penetravero.
 Intende in adjutorium meum, Domine Deus salutis meae. Manifestum est, Domine Jesu, quia intendit in te Pater suscitans te a mortuis tertia die, et collocans ad dexteram suam in coelestibus super omnem principatum et potestatem: dans tibi nomen quod est supra omne nomen. Ergo quia graves sunt pugnae carnis, tu, Domine, intende in adjutorium nostrum, et esto nobis salus in tempore tribulationis.
@@ -2076,53 +2075,53 @@ Intende in adjutorium meum, Domine Deus salutis meae. Manifestum est, Domine Jes
 ### PSALMUS XXXVIII.
 
 
-[0941A] {#pl.26.0941a}
+[941A] {#pl.26.941a}
 PSALMUS XXXVIII.
 In finem pro Idithun Canticum David. Idithun, transiliens eos, interpretatur. Iste psalmus patientiam docet, ut refrenans homo os suum, observet ne per fatuitatem verborum incidat in peccatum: quia scit propheta etiam de verbis otiosis rationem esse reddendam. Docet etiam ut ea thesaurizemus in saeculo, quae ad profectum pertineant animarum.
 Dixi, custodiam vias meas: ut non delinquam in lingua mea. Non aliter scio vitae meae custodire vias: nisi ut non loquar fatua, ac diversa, sive otiosa. Ex verbis, inquit Dominus, tuis justificaberis, et ex verbis tuis condemnaberis. Dixi, custodiam vias meas: id est, disposui custodire opera mea: scilicet quinque sensus corporis. Ut non delinquam in lingua mea. Non delinquam, non peccem: quia qui custodit linguam suam, custodit animam suam (Prov. XVIII) : quia mors et vita in manibus linguae (Isai. XXXII) . Et item: Cultus justitiae, silentium et pax (Eccli. XXVIII) .
 
 
-[0941B] {#pl.26.0941b}
+[941B] {#pl.26.941b}
 Posui ori meo custodiam. Juxta illud: Pecuniam et aurum tuum alliga bene, et facito ori tuo ostium et seram. Beatum enim hominem oris custodia facit: cum non profert inania, sed quae Deo sunt digna. Cum consisteret peccator adversus me. Id est, diabolus, qui justis maledicit ac detrahit, et instigator eorum est, qui sanctis insidiantur.
 
 
-[0941C] {#pl.26.0941c}
+[941C] {#pl.26.941c}
 Obmutui. Ne objurgantibus me obstreperem. Obmutui, et non aperui os meum, quia tu fecisti. Ideo patienter fero: quia te scio ad probationem me tentationibus reliquisse. Et humiliatus sum. Ad sustinenda eorum improperia. Et silui a bonis. De bona conscientia procedebat mihi securitas: ideo me non justificavi coram hominibus: neque bona quae in me erant, divulgavi: quia scio quod Pater qui videt in absconso, reddet mihi. Et dolor meus renovatus est. Nondum enim veneram ad perfectum virum. Nam etsi sustinebam cum dolore improperia, non tamen sciebam maledicentibus benedicere. Vel, dolor meus renovatus est. In hoc dicitur dolor Christi: quia illi non fuerunt digni audire verba mysterii, ut ait propheta: Vae mihi, quia tacui (Isai. VI) . Vel illud: Adhaerere faciam linguam tuam palato tuo, quia Dominus exasperans est (Ezech. III) .
 
 
-[0941D] {#pl.26.0941d}
+[941D] {#pl.26.941d}
 Conculcavit cor meum intra me. Dicit Ecclesia. A recordatione delictorum priorum. Et in meditatione mea exardescet ignis. Quid, inquis, meditabaris? Illud nempe, qualiter ignem illum reperire possim, qui peccata consumeret, mentem illuminaret, qui est Spiritus sanctus, de quo Cleophas et qui cum eo erant, dicebant; Nonne cor nostrum ardens erat in nobis, cum loqueretur in via, et aperiret nobis Scripturas (Luc. XXIV) ?
 
 
-[0942A] {#pl.26.0942a}
+[942A] {#pl.26.942a}
 Locutus sum in lingua mea. Hoc est, praedicavi omnibus hominibus, ut illud: Si non annuntiaveris iniquo iniquitatem suam, sanguinem ejus de manu tua requiram (Ezech. III) . Notum fac mihi, Domine, finem meum. Et numerum dierum meorum quis est? Non istius vitae finem quaerit sibi notum fieri propheta: sed illum in quo, evacuatis potestatibus ac destructa morte, Christo jungatur qui est finis legis. Neque istorum dierum numerum vult scire, sed illorum de quibus dicit Dominus: Apud Patrem meum mansiones multae sunt (Joan. XIV) . Et numerum dierum meorum quis est? Hoc est, numerus sine numero, dies sine die, tempora sine tempore. Quis est? qui semper est. Ut sciam quid desit mihi. Hoc est, ut me facias intelligere omnia bona, ut cum haec nota habuero, sciam quid adhuc in saeculo degente desit ad palmam beatitudinis consequendam. Perfectus enim erat Paulus qui dicebat: Certamen bonum certavi: cursum consummavi. Nunc autem deest mihi corona justitiae, quam Dominus retribuet mihi (II Tim. IV) . Quod autem non de suis diebus haec loquatur, sequentia docent.
 
 
-[0942B] {#pl.26.0942b}
+[942B] {#pl.26.942b}
 Ecce mensurabiles posuisti dies meos. Secundum veterem hominem usque nunc fuerunt: nunc novum desidero, illum quem Abraham vidit et gavisus est (Joan. VIII) . In quo alibi hortamur laetari, in quo Deus Dominus illuxit nobis. Qui non a sole, neque a luna illuminabitur, sed ab ipso Domino perpetua luce refulget. Et substantia mea tamquam nihilum ante te. Suscipiens altiori mente claritatem tuam: pro nihilo judicavi substantiam meam.
 
 
-[0942C] {#pl.26.0942c}
+[942C] {#pl.26.942c}
 Verumtamen universa vanitas, omnis homo vivens. Si peccator est, et in deliciis fluxerit, vanitati subsistit. Si justus, et desiderat dissolvi, et cum Christo esse, vana est ei nihilominus vita praesens.
 Verumtamen in imagine 11 Dei pertransit homo, sed frustra conturbatur. Omnis homo ad imaginem Dei factus est. Si ergo in ea ambulare videatur, et in rapinis versetur atque concupiscentiis, conturbatur in actione.
 Thesaurizat, et ignorat cui congregabit ea. Saepe enim plerique thesaurizant et congregant multa, quae aut desidia filiorum evertit, aut fiscus occupat, aut diripiunt alieni. Beatus autem ille est, qui ibi thesaurizat, ubi fures non effodiunt, nec furantur (Matth. VI) , ubi audire mereatur: Quamdiu fecistis uni ex minimis istis, mihi fecistis (Matth. XXV) .
 
 
-[0942D] {#pl.26.0942d}
+[942D] {#pl.26.942d}
 Et nunc quae est exspectatio mea, nonne Dominus? et substantia mea apud te est. Relictis omnibus, te, Domine, praestolabor, quia substantia vitae istius non comparatur ad illam beatitudinem sempiternam.
 Ab omnibus iniquitatibus meis erue me. Praeteritis, praesentibus et futuris. Opprobrium insipienti dedisti me. Dum peccator fui, opprobrium factus sum insipienti diabolo, qui est omnium criminum, et incentor, et accusator. Ideo purgari cupio in hoc saeculo, ne ille me accuset in judicio tuo.
 
 
-[0943A] {#pl.26.0943a}
+[943A] {#pl.26.943a}
 Obmutui et non aperui os meum, quoniam tu fecisti. Cum me conviciis, iracundiis, ac diversis improperiis lacesseret: cogitans me a te factum, nihil ad ea quae inferebantur, respondi: Amove a me plagas tuas. Quia me sentio emendatum.
 A fortitudine manus tuae ego defeci. Incumbente manu vindictae, virtus delicti defecit, sicut Paulus apostolus ait: Cum autem infirmor, tunc potens sum (II Cor. XII) . Ab increpationibus propter iniquitatem corripuisti hominem. Increpatur omnis homo propter iniquitatem, quem perdere non vult divina majestas. Flagellat autem omnem filium quem recipit.
 
 
-[0943B] {#pl.26.0943b}
+[943B] {#pl.26.943b}
 Tabescere fecisti sicut araneam animam ejus. Tabescit anima, cum caro a luxuriis et concupiscentiis refrenatur. Hoc est tabescere, obstupescere de anterioribus delictis. Ille vero qui ea agit quae mundanae vanitati sunt apta, telas texit araneae, juxta Isaiam prophetam (Isai. LIX) : hoc est, die noctuque in opere vano vacat, et non utilia, sed dissolubilia et incorruptibilia, operatur. Sed quia propheta animam ceu araneam tabescere dicit: hoc intelligendum est, ut ad tantam subtilitatem per abstinentiam decoquatur, ut ad instar filorum illorum deducatur: scilicet ut nihil crassum, durumque peccati contineat. Verumtamen vane conturbatur omnis homo. Vivens in vanitatibus hujus saeculi. Sed et qui in Deo vivit, vana est ei inutilis haec mundana conturbatio.
 
 
-[0943C] {#pl.26.0943c}
+[943C] {#pl.26.943c}
 Exaudi orationem meam, Domine, et deprecationem meam: auribus percipe lacrymas meas. Pro eo quod a te peregrinor, et desiderium habeo dissolvi, et ad te transire.
 Ne sileas, quoniam advena sum apud te, et peregrinus sicut omnes patres mei. Incolam atque peregrinum se dicit, sicut omnes sancti: quia sicut et illi dum erant in corpore, peregrinatur a Domino.
 Remitte mihi ut refrigerer priusquam abeam, et amplius non ero. Hic remitte, Domine, si quid deliqui: quia in inferno nulla est remissio: quia nec confessio valet. Qui nos ab hujus saeculi ereptos peregrinatione, facere digneris cives sanctorum et domesticos Dei Patris, ut aedificati super firmissimum fundamentum in templum sanctum, effici mereamur conformes corpori gloriae tuae. Amen.
@@ -2130,106 +2129,106 @@ Remitte mihi ut refrigerer priusquam abeam, et amplius non ero. Hic remitte, Dom
 ### PSALMUS XXXIX.
 
 
-[0943D] {#pl.26.0943d}
+[943D] {#pl.26.943d}
 PSALMUS XXXIX.
 In finem, Psalmus David. Hic psalmus in exordio vocem habet populi ex gentibus in haereditatem vocati, inde ipsius Mediatoris ad Patrem.
 Exspectans exspectavi Dominum: In promissionibus prophetarum, in quibus me illuminavit: quia praevidebat propheta Christum per Spiritum sanctum venturum esse in carne. Et intendit mihi. Per splendorem Evangeliorum, in quibus me illuminavit.
 
 
-[0944A] {#pl.26.0944a}
+[944A] {#pl.26.944a}
 Et exaudivit preces meas. Quia prophetis et patriarchis se abdidit, sicut ipse postmodum dixit: Quia multi prophetae et justi cupierunt videre quae videtis, et non viderunt (Luc. X) . Ipse mihi in novo Testamento refulget. Et eduxit me de lacu miseriae, et de luto faecis. In quibus immersus eram, cum simulacra muta adorarem. Vel, de luto faecis: quia adhaeseram terrenis desideriis.
 Statuit supra petram pedes meos. Supra petram: hoc est, super Christum. Pedes meos, sensus meos: ut illud: Petra autem erat Christus (I Cor. X) . In se, qui est stabilis petra, confirmavit me: ne ab hujus saeculi nutarem impulsibus. Et direxit gressus meos. Ne ad eum veniens, post tergum respicerem. Et direxit gressus meos: id est, sensus bonorum operum: Ecclesiae dirigit: quia unusquisque per se tortuosus est.
 
 
-[0944B] {#pl.26.0944b}
+[944B] {#pl.26.944b}
 Et immisit in os meum canticum novum. Laudem utique suam: quia novus homo venit in mundum, novam legem dedit mundo. Carmen Deo nostro: Laudem Deo nostro, ut jam non sonos turpes et theatrales concinam, sed in Dei viventis hymnis per harmoniam novi Testamenti delecter.
 Videbunt multi. Annuntiatum venisse. Et timebunt. Qui se intelligunt peccatores. Et sperabunt in Domino. Ut eis pristina remittantur delicta.
 Beatus vir cujus est nomen Domini spes ipsius. In qua bonis omnibus impleatur. Felix illa anima, quae habet fidem firmam et spem directam in Christo. Et non respexit in vanitates et insanias falsas. Omnia quae in mundo sunt, juxta Salomonem, vanitas est (Eccles. I) . Insaniae autem falsae sunt, irae, rixae, direptiones, et reliqua: in quibus homines insaniunt ut peccent: quae Apostolus opera carnis esse dicit (Galat. I) .
 
 
-[0944C] {#pl.26.0944c}
+[944C] {#pl.26.944c}
 Multa fecisti tu, Domine Deus meus, mirabilia tua, et cogitationibus tuis non est qui similis sit tibi. Ostendistis patribus nostris mirabilia tua multa, quae non crediderunt. Revelasti eis te venturum in lege, et non intellexerunt: nos vero credidimus. Usque huc credentium populus: hinc ipse Dominus ad Patrem ita exorsus est:
 Annuntiavi et locutus sum. Dicens: Poenitentiam agite, appropinquavit enim regnum coelorum (Matth. III) . Multiplicati sunt super numerum. Judaei in malitia sua. Vel, super numerum: hoc est, peccatores super numerum, et foris numerum sunt: quia non sunt digni numerari in numero justorum.
 
 
-[0944D] {#pl.26.0944d}
+[944D] {#pl.26.944d}
 Sacrificium et oblationes noluisti: aures autem perfecisti mihi. Holocausta et pro peccato non postulasti. Aperte haec Apostolus declarat: quod, adveniente Domino, cessaverint sacrificia Judaeorum. Impossibile est, inquit, sanguine hircorum, aut taurorum, auferri peccata (Hebr. X) . Ideo ingrediens mundum, dicit: Hostiam et oblationem noluisti, corpus autem aptasti mihi. Holocaustum et pro peccato non tibi placuit, nisi meipsum pro totius mundi delicto tibi sacrificium exhiberes.
 
 
-[0945A] {#pl.26.0945a}
+[945A] {#pl.26.945a}
 Tunc dixi: Ecce venio. In capite libri scriptum est de me. Quia sacrificia et caeremonias Judaeorum, et sabbata, et superstitiones Legis veteris, spiritualis Evangelii religione mutasti: propterea laetus in mundum venio, et de me scribitur: In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum (Joan. I) . Tunc dixi, Ecce venio, ut assumam carnem in qua patiar. In capite libri scriptum est de me. Caput libri Testamenti veteris tale sumit exordium: In principio fecit Deus coelum et terram (Gen. I) : id est, in Christo Domino. Hoc mysterium et Joannes cernens, sic Evangelium inchoavit: In principio, inquit, erat Verbum, et Verbum erat Deus. Nam et ipse interrogantibus Judaeis quis esset, respondit: Principium (Joan. VIII) . Caput ergo libri, intellige principium, quod est Christus Jesus, qui in hoc libri capite nuntiatus est.
 
 
-[0945B] {#pl.26.0945b}
+[945B] {#pl.26.945b}
 Ut faciam voluntatem tuam, Deus meus, volui. Descendi enim de coelo: non ut faciam voluntatem meam, sed tuam, Pater. Non voluntas est carnis, sed Patris: ut pro vita hominum moriar. Et legem tuam in medio cordis mei. Quam non veni solvere, sed adimplere.
 Annuntiavi justitiam tuam in Ecclesia magna. Gratias tibi ago, Salvator mundi, quod magnam fecisti Ecclesiam tuam, a quatuor mundi partibus evangelica praedicatione vocatam, tua passione collectam, tua resurrectione mundatam. In Ecclesia magna, in toto mundo diffusa.
 
 
-[0945C] {#pl.26.0945c}
+[945C] {#pl.26.945c}
 Ecce labia mea non prohibebo, Domine, tu scisti, etc. Non silui, nihil clam locutus sum, sed omnem virtutem tuam, quod justus, quod verax, quod misericors, quod salus omnium es: non solum in Ecclesiis populorum, sed etiam in synagogis Judaeorum incessabiliter praedicavi. Ecce labia mea non prohibebo. Labia Christi, sancti sunt. Non prohibet illos praedicare, sicut sanctus Paulus dicit: Verbum Dei non est alligatum (II Tim. II) . Tu cognovisti: tu scis quod non feci, id est, non prohibui. Justitiam tuam non abscondi in corde meo, hoc est, mandata tua. Veritatem tuam et salutare tuum dixi. Veritas et salutare, Christus est: hoc praedicant sancti. Non celavi misericordiam tuam, et veritatem tuam synagogae multae, id est, in tota plebe annuntiavi.
 
 
-[0945D] {#pl.26.0945d}
+[945D] {#pl.26.945d}
 Tu autem, Domine, ne longe facias miserationes tuas a me: misericordia tua et veritas tua semper susceperunt me. Quoniam circumdederunt me mala quorum non est numerus. Quod misericordiam Patris postulat, quod a Judaeis se circumdatum et iniquitates super se multiplicatas dicit: quod a corde derelictus, rursum Patris praesidium precatur: omnia ad infirmitatem carnis sunt referenda, ut sicut verus Deus, ita verus homo credatur. Tu autem, Domine, ne longe facias misericordias tuas a me. Non longe, sed prope. Misericordia tua et veritas tua semper susceperunt me. Misericordia facit peccata dimittere. Veritas reddit unicuique quod fecit. Comprehenderunt me iniquitates meae, et non potui ut viderem. Id est, genus humanum circumdatur originalibus peccatis, et non potui ut viderem: quia abstracta fuerat illa lux veritatis. Unde dictum est: De terra excaecaberis, et de terra illuminaberis.
 
 
-[0946A] {#pl.26.0946a}
+[946A] {#pl.26.946a}
 Multiplicatae sunt super capillos capitis mei. Id est, ipsae iniquitates super genus humanum. Cor meum dereliquit me. Quando homo peccat, cor suum non habet. Unde David dixit: Invenit servus tuus cor suum (II Reg. VII) . Ergo antea quando peccavit, non habuit illud.
 Complaceat tibi, Domine, libera me, Domine, Ecclesia rogat ad Christum: Hoc tibi complaceat, ut me liberes. In auxilium meum respice. Infirmitas voluntatem habet impetrandi, non potestatem habet.
 
 
-[0946B] {#pl.26.0946b}
+[946B] {#pl.26.946b}
 Confundantur. In cogitationibus pravis, ut ea quae sunt recta, percipiant: Aut hic emendent, aut in futuro, et revereantur. Hoc est, ut reverentiam habeant.
 Avertantur retrorsum. Qui malum cursum habuerunt.
 Ferant confestim confusionem suam: qui dicunt mihi, Euge, euge. Misericorditer eos deprecatur confundi, ut confestim cognoscant justitiam. Portent confusionem suam, qui se non emendaverint. Qui dicunt mihi, Euge, euge. Duos hostes habet Ecclesia, adulationes et blasphemationes.
 Exsultent et laetentur qui volunt justitiam meam. Hoc est, fidem et opera. Et dicant semper, Magnificetur Dominus. Magnificetur populus sanctorum. Unde dixit: Videant vestra bona opera, et glorificent Patrem vestrum qui in coelis est (Matt. V) . Qui diligunt salutare tuum. Id est, Christum tuum. Haec propheta dicit de his, quibus ipse Dominus per Evangelium ait: Si dilexeritis me, et verba mea in vobis manserint, omnia quaecumque petieritis, fient vobis (Joan. XV) .
 
 
-[0946C] {#pl.26.0946c}
+[946C] {#pl.26.946c}
 Ego vero egenus et pauper sum: Deus, adjuva me. Egenus et pauper Christus: cum dives esset, egenus factus est. Egenus dicitur qui aliquid habet, et aliquo indiget. Et pauper dicitur, qui nihil habet. Inops, id est, sine ope.
 Adjutor et liberator meus esto, Domine; Deus meus, ne tardaveris. Et haec ad trepidationem corporalem sunt referenda. Nam divinitas quae fuit in assumpto homine, nulli est obnoxia passioni, sed in eadem potentia qua fuit, et permanet, et permanebit, et nunc, et tunc in saecula saeculorum. Amen.
 
 ### PSALMUS XL.
 
 
-[0946D] {#pl.26.0946d}
+[946D] {#pl.26.946d}
 PSALMUS XL.
 In finem, Psalmus David. Istum psalmum propheta per Spiritum sanctum in persona Christi cantavit. Psalmus vocem continet prophetae de Christo pronuntiantis in initio: deinde ipsius Mediatoris loquentis ad Patrem: quae maxime sunt in Evangeliis impleta.
 Beatus qui intelligit super egenum et pauperem. Qui cognoscit Christum in assumpta carne venisse, in qua pro nobis pauper factus est et egenus, hic beatitudinum coelestium opes capit. Ipse autem Dominus factus est pauper: cum non haberet ubi caput reclinaret (Luc. IX) . Egenus, cum se in egentibus refici demonstravit. Beatus qui intelligit. Beatus, et felix, qui intelligit super egenum et pauperem. Christus egenus et pauper factus est pro nobis, ut illius inopia nos divites faceret: Qui intelligit, id est, qui intelligit illum verum Deum et verum hominem esse. In die mala liberavit eum Dominus. In die judicii, in qua Judaeos nos [ Al. non] intelligentes damnabit Christus. Aderit tibi dies mala: si non intellexeris super egenum et pauperem.
 
 
-[0947A] {#pl.26.0947a}
+[947A] {#pl.26.947a}
 Dominus conservet eum. Ne ab hoc intellectu recedat in praesenti. Et vivificet eum. In hac sapientia perseverantem, transferat a morte in vitam. Et beatum faciat eum. Cum sanctis suis in regno coelorum. In terra. In sancta Ecclesia vel in die aeternitatis. Et non tradat eum in manus inimicorum ejus. Id est, in potestate diaboli, qui credulitati nostrae semper inimicus exsistit.
 
 
-[0947B] {#pl.26.0947b}
+[947B] {#pl.26.947b}
 Dominus opem ferat illi super lectum doloris ejus. Opem ferat illi: hoc est, adjutorium praestet illi. In lecto doloris, in infirmitate carnis. Vel de illo paralytico potest intelligi, quando Dominus dixit: Surge, tolle lectum tuum (Matt. IX) : quia corpus quod corrumpitur, aggravat animam, et inhabitatio terrena deprimit sensum multa cogitantem (Sap. IX) . In hujus corporis aegrotatione in quo anima tamquam in lectulo requiescit, ope Dominici praesidii consoletur. Universum stratum ejus versasti in infirmitate ejus. Corpus, ut diximus, quod pro strato accipitur, in diversis tribulationibus inquietasti, ut probatum atque ab illecebris expurgatum, assumeres. Hic propheta immutat ordinem, et profert vocem Dominici hominis dicentis:
 
 
-[0947C] {#pl.26.0947c}
+[947C] {#pl.26.947c}
 Ego dixi, Domine, miserere mei: sana animam meam, quia peccavi tibi. Quae moesta usque ad mortem: non ab originali facinore, sed pro delictis populi contristatur. Vel, miserere mei, Ecclesia dicit: quia multi sunt qui peccata committunt, sed verba excusationis praetendunt. Unde Ecclesia dicit: Ego me accuso pro meis peccatis, quia ego peccavi.
 Inimici mei dixerunt mala mihi: Quando morietur et peribit nomen ejus? Quando videbant caecos illuminari, leprosos mundari, sabbata dissolvi, Lazarum resuscitari, quando dicebant: Ecce mundus totus post eum abiit (Joan. XIV) : quid aliud poterant cogitare, nisi, ut morte ei haec virtus eriperetur? Nam et unus ex illis, Caiphas nomine, licet nesciens quae diceret, aiebat: Expedit ut unus moriatur pro populo, ut non tota gens pereat. Quando morietur? Hoc est quod in Evangelii parabola scribitur, colonis dicentibus: Iste est haeres, venite, interficiamus eum: et nostra erit haereditas, et non memoretur nomen ejus amplius (Marc. XII) .
 
 
-[0947D] {#pl.26.0947d}
+[947D] {#pl.26.947d}
 Et si ingrediebantur ut viderent, vana loquebatur cor eorum. Introeuntes praetorium, loquebantur de corde malo, dicentes: Omnis qui se facit regem, contradicit Caesari (Joan. XIX) . Vel ad hoc ingrediebantur, ut exstinguerent Ecclesiam, et explorarent, sicut Paulus dicit: Falsi fratres qui subintroierunt explorare libertatem nostram (Galat. II) . Vana locutum est cor eorum, lingua ficta in dilectione, ut illud: Magister, scimus quia verax es, et viam Dei in veritate doces (Matt. XXII) . Hoc vanum est. Congregaverunt iniquitatem sibi. Clamantes: Quid ad nos? Tu videris. Sanguis ejus super nos et super filios nostros.
 
 
-[0948A] {#pl.26.0948a}
+[948A] {#pl.26.948a}
 Egrediebantur foras. Foras, cum Pilato. Et loquebantur in idipsum. Adversum me susurrabant omnes inimici mei: adversum me cogitabant mala mihi. Adhibentes testes iniquos, et quaerentes me interficere. Adversum me susurrabant: id est, murmurabant. Omnes inimici mei cogitabant mala mihi: supradicti Judaei, vel modo contra Ecclesiam haeretici.
 
 
-[0948B] {#pl.26.0948b}
+[948B] {#pl.26.948b}
 Verbum iniquum constituerunt adversus me. Aientes: Nobis non licet occidere quemquam, sed tu accipe, et crucifige eum (Joan. XVIII) . Vel quando dixerunt: In Beelzebub ejicit daemonia (Luc. XI) , et non solum super vivum, sed etiam super mortuum falsos testes miserunt.
 Numquid qui dormit, non adjiciet ut resurgat? Sic me interficere festinabant, quasi post mortem resurgere non haberem. Hoc est dicere: qui ab iniquis injuste somno mortis opprimitur, non resurget? Sicut alius propheta dixit: Numquid qui cadit, non resurget (Jerem. VIII) ? Cecidit enim granum frumenti, et messis copiosa surrexit.
 Etenim homo pacis meae in quo speravi, qui edebat panes meos, magnificavit super me supplantationem. Manifestissime hic Judam denuntiat proditorem, sicut ipse Dominus in Evangelio ait: Cui ego panem intinctum dedero, ipse est (Joan. XIII) ; et alibi: Levabit adversum me calcaneum. Quod autem ait: Qui edebat: hoc est, qui coelestem cibum, vitam huic mundo dantem, sumebat, et aliis distribuebat, cum esset apostolus: ipse hanc vitam morti, propter cupiditatis pretium, destinavit.
 
 
-[0948C] {#pl.26.0948c}
+[948C] {#pl.26.948c}
 Tu autem, Domine, miserere mei, et resuscita me, et retribuam eis. Resuscitatus est Dominus noster virtute paterna, ad cujus dexteram sedet. Antequam resurgeret, anticipavit ultio Judam, cum eum interitus debitus suggillavit. Quod autem ait: Retribuam illi, futurum ei judicium comminatur.
 
 
-[0948D] {#pl.26.0948d}
+[948D] {#pl.26.948d}
 In hoc cognovi quoniam voluisti me. Resuscitans me. Quoniam non gaudebit inimicus meus super me. Diabolus: cujus instinctu haec Judaei sunt operati: non est gavisus eum retinendo in inferis.
 Me autem propter innocentiam suscepisti, et confirmasti me in conspectu tuo in aeternum. Maxima est haec innocentia, cum justus pro impiis moritur: qui non sua, sed nostra peccata portavit. Propter quam innocentiam, et a Patre devicta morte, cum assumpta carne susceptus est in coelestibus.
 Benedictus Dominus Deus Israel a saeculo, et usque in saeculum fiat, fiat. Pro fiat, fiat, in Hebraeo scribitur amen, amen, quod Aquila, πεπιστομενώς: id est, vere, sive fideliter, transtulit. Et sciendum primum librum Psalterii hic esse finitum. Secundum vero esse a quadragesimo primo, usque ad septuagesimum primum. Tertium a septuagesimo secundo, usque in octogesimum octavum. Quartum ab octogesimo nono, usque in centesimum quintum. Quintum vero a centesimo sexto, usque ad finem.
@@ -2237,53 +2236,53 @@ Benedictus Dominus Deus Israel a saeculo, et usque in saeculum fiat, fiat. Pro f
 ### PSALMUS XLI.
 
 
-[0949A] {#pl.26.0949a}
+[949A] {#pl.26.949a}
 PSALMUS XLI.
 In finem intellectus filiis Core, Psalmus. In finem, in Christo: intellectus: hoc est, intellectus spiritualis. Filiis Core: id est, filiis Christi, qui sunt credentes. Psalmus vocem continet Ecclesiae, sive fidelis viri Deum desiderantis.
 Quemadmodum desiderat cervus ad fontes aquarum: ita desiderat anima mea ad te, Deus. Primum enim intelligendum est, quare, vel qualiter desiderat cervus ad fontes aquarum. 12 Mos est enim ejus, ut inventum serpentem naribus hauriat, et post haec exardescens, exstinguat sitim. Ergo homo Ecclesiae, qui diu in actu venenoso degebat, ubi se perspicit coeno fornicationis, idololatriae fetore repletum: desiderat venire ad Christum, in quo est fons luminis, ut, ablutus baptismo, accipiat donum remissionis. Scit enim, quia nisi quis renatus fuerit ex aqua et Spiritu sancto, non habebit vitam aeternam (Joan. III) . Sed et si quis hodie nostrum, exstinctis vitiis, ignescat in desiderium Dominicae contemplationis, potest et ipse dicere: quia desiderat anima mea ad te Deus: hoc est, relicto saeculo, ad te desidero transire.
 
 
-[0949B] {#pl.26.0949b}
+[949B] {#pl.26.949b}
 Sitivit anima mea ad Deum fortem vivum. Non ad mortua simulacra, sed ad illum qui dixit: Vivo ego, dicit Dominus: quia mihi flectetur omne genu (Num. XIV) . Vivus, quia ipse dicit: Sicut misit me vivens Pater, et ego vivo propter Patrem, et qui credit in me, et ipse vivet propter me (Joan. VI) . Quando veniam et apparebo ante faciem Dei mei? Ac si diceret: Quando erit tempus, ut illa gloria qua efficiuntur sancti conformes gloriae tuae, ego in claritate cum illis appaream? Vel, quando veniam, id est, quando erit illud tempus, quo Ecclesia vult dissolvi a corpore et esse cum Christo? Et parebo ante faciem Dei mei: id est, ante conspectum divinitatis, et tunc videbimus eum sicuti est.
 
 
-[0949C] {#pl.26.0949c}
+[949C] {#pl.26.949c}
 Fuerunt mihi lacrymae meae panes die ac nocte. Quomodo potest de lacrymis panis fieri? Potest: quia sicut corpus satiatur de pane, ita anima de lacrymis, quia exinde sperat remissionem peccatorum habere. Fletus ac gemitus erant mihi ac lamentatio, ob desiderium tui. Dum dicitur mihi quotidie: Ubi est Deus tuus. Siquidem pagani deos suos digito ostendunt, et ob hoc ingerunt mihi improperia. Unde sciant, quia ego mente Deum meum reconditum teneo, et per interiorem hominem cum ipso habito.
 
 
-[0949D] {#pl.26.0949d}
+[949D] {#pl.26.949d}
 Haec recordatus sum, et effudi in me animam meam. Dum hoc improperium quotidie sustinens memorarem, liquefacta est in me anima mea, et tabui in tractatu: cum neque in coelo neque terra Deum meum cernere possem visibiliter, sed inveniens eum in mente mea gubernantem me ac dirigentem in illo tabernaculo sempiterno, de quo loquor: Quoniam transibo in locum tabernaculi admirabilis usque ad domum Dei. Tabernaculum Dei, Ecclesia est, quae adhuc peregrinatur a Domino: per quam ad aeterna tabernacula, id est, ad coelestem Jerusalem, quae est mater omnium nostrum, venitur. In qua sunt multi admirabiles et virtutibus sacris pollentes: quia aedificati super fundamentum apostolorum, tamquam una domus habentur. In quam iste mente ingrediens, qui, relicta idololatria, jam cognoverat baptismi sacramenta, admirans harmoniam Cantici spiritualis, per suavitatem aeternae dulcedinis, accessit ad domum Dei, quod est Sancta sanctorum. Et quasi diceretur ei: Quis te huc adduxit: vel, qualiter huc venisti: vel, quo delectatus es, ut huc accederes? Respondit:
 
 
-[0950B] {#pl.26.0950b}
+[950B] {#pl.26.950b}
 In voce exsultationis et confessionis, sonus epulantis. Exsultatio, confessio et epulatio haec, non musicis artibus adimplentur, neque inchoantur, et praetereunt; sed jugiter angelicis vocibus et sanctorum concentibus celebrantur. Quod dum iste adhuc in saeculo positus, mente suspiceret: ingemiscens cur ab eo haec differtur habitatio, moestae animae ait:
 Quare tristis es, anima mea, et quare conturbas me? Quia, inquit, suavitatem hanc praesens nondum accepi, et insidiator meus adhuc contra me vigilat, adhuc mihi laqueos intendit. Et ille inquit: Spera in Domino. Per patientiam sustine. Vel, spera in Deo. Anima semetipsam hortatur: vel interior homo hortatur exteriorem. Quoniam adhuc confitebor illi, salutare vultus mei, et Deus meus. Confessus sum jam delicta: confitebor deinde laudem ejus, per quam me salvavit a morte perituram, vel illicit ad aeterna.
 
 
-[0950C] {#pl.26.0950c}
+[950C] {#pl.26.950c}
 Ad me ipsum anima mea conturbata est. Ob recordationem delictorum priorum. Propterea memor ero tui de terra Jordanis, et Hermoniim, a monte modico. Jordanis pro baptismo accipitur: Hermon, anathema interpretatur. Igitur iste qui erat peccator, qui sicut cervus desiderabat fontes aquarum, memor fuit in humilitate poenitentiae, et baptismi ablutione abluit vetera delicta: anathematizavit peccata sua, et non se extulit magnum gloriando, sed effecit parvulum poenitendo.
 
 
-[0950D] {#pl.26.0950d}
+[950D] {#pl.26.950d}
 Abyssus abyssum invocat. Multae sunt de abysso opiniones, quae opportunis locis explanabuntur. Nam hic, abyssus abyssum invocat; cum vel vetus Testamentum novum annuntiat; vel novum vetus in testimonium vocat. Vetus annuntiat novum, cum dicit Moyses: Prophetam vobis suscitabit Deus de fratribus vestris (Deut. XVIII) . Novum vero vetus in testimonium vocat: cum dicit Paulus: Bibebant de sequenti petra: petra autem erat Christus (I Cor. X) . Propter profunditatem enim intelligentiae, dicuntur abyssus. In voce cataractarum tuarum. In voce prophetarum, quae adventum Domini annuntiavit. Ideo enim cataractae dicuntur, quia obscurus in eorum prophetia adventus Domini fuit, nec a Judaeis est intellectus. Annuntiat enim haec vox judicium futurum, vel de beatorum meritis, vel de suppliciis impiorum.
 
 
-[0951A] {#pl.26.0951a}
+[951A] {#pl.26.951a}
 Omnia excelsa tua, et fluctus tui super me transierunt. Excelsae sunt atque potentes hae minae, per quas mortis judicium minabaris: quia non statim decidunt propter immensam patientiam tuam. Fluctus autem sunt: dum ea adveniunt, quae fuerunt comminata. Ideo iste dicit ea super se ingressa: cum in desideriis mortalibus degens, verberatus plagis, eruditus est, ut desideret Dominus vivum.
 
 
-[0951B] {#pl.26.0951b}
+[951B] {#pl.26.951b}
 In die mandavit Dominus misericordiam suam. Quia per lucem eam Scripturarum sanctarum promisit. Et nocte canticum ejus. In tribulationibus posito eam ostendit.
 Apud me oratio mea. Et non extra me. Deo vitae meae. Ut ei merear liber ab hoc saeculo quandoque conjungi. Dicam Deo, susceptor meus es. Licet in tribulationibus exercear: semper tamen a te peto protegi ac defendi.
 Quare oblitus es mei? Et quare me repulisti? Cur tam diu differs, ut non inducas me in illum locum tabernaculi admirabilis? Quare contristatus incedo, dum affligit me inimicus? Diabolus, qui multas mihi tetendit insidias, vel persecutores Ecclesiae.
 
 
-[0951C] {#pl.26.0951c}
+[951C] {#pl.26.951c}
 Dum confringuntur ossa mea. Dum fortiores Ecclesiae scandalis ac diversis jurgiis cedere video. Vel ossa, virtutes Ecclesiae, quasi confringuntur per illas tribulationes, quas sustinent sancti. Exprobraverunt me inimici mei. Vel in martyribus, vel in aliis confessoribus.
 Dum dicitur mihi per singulos dies: Ubi est Deus tuus? Cum ego te per poenitentiam et afflictionem corporis animaeque placare desiderarem: inimici mei, quasi incassum haec facerem, dicebant: Ubi est Deus tuus? nescientes illa occulta quae praeparavit Deus diligentibus se. Quare tristis es, anima mea, et quare conturbas me? Quia meum desiderium prolongatur.
 
 
-[0951D] {#pl.26.0951d}
+[951D] {#pl.26.951d}
 Spera in Deo, quoniam confitebor illi salutare vultus mei et Deus meus. In ipso nostra sit spes semper attenta: ipse omnes fluctus mitiget: ipse nos in tentationibus conservet: ipse sitim nostram sua contemplatione satiet, nosque vultus sui salutari vivificet.
 
 ### PSALMUS XLII.
@@ -2292,15 +2291,15 @@ Psalmus David. Iste psalmus, licet in aliquibus versiculis passionem Dominicam s
 Judica me, Deus, et discerne causam meam de gente non sancta. Expeto judicium tuum, quia misericors es. Tu autem discerne me a paleis inter quas in hoc saeculo ingemisco, supervestiri cupiens: ut absorbeatur quod mortale est a vita. Sed et Domini vox est, quibus prius dixerat, Sancti estote, quoniam ego sanctus sum (Levit. XX) : et non impleverunt: Ab homine iniquo et doloso erue me. Nemo magis iniquus atque dolosus, quam ille qui iniquitatis inventor atque aemulator est sanctitatis: id est, diabolus, qui introivit in cor Judae ut traderet Christum. Sed et homo ille fidelis quem prius diximus, haec ait:
 
 
-[0952A] {#pl.26.0952a}
+[952A] {#pl.26.952a}
 Quia tu es, Deus, fortitudo mea. Scio me infirmum et fragilem: nec sentio me aliquam habere fortitudinem in qua eruar, nisi tu salvaveris. Quare me repulisti? Fortitudo nostra Christus est: qui tunc nos repellit, cum peccaverimus. Quare tristis incedo, dum affligit me inimicus? Tristis sum propter peccata mea, et ideo affligor in tentationibus variis ab ipso inimico, qui superius homo iniquus dictus est. Unde quia me conturbant tenebrae peccatorum, ad te, qui lux es mundi, confugio supplex.
 
 
-[0952B] {#pl.26.0952b}
+[952B] {#pl.26.952b}
 Emitte lucem tuam et veritatem tuam. Tu es lux, qui dixisti: Ego sum lux mundi (Joan. VIII) . Tu es veritas qui dixisti: Ego sum via, veritas et vita, qui nos illuminare digneris: ut relinquentes mendacium diaboli, sequamur veritatem tuam. Ipsa me deduxerunt. Ab errore peccati. Et adduxerunt in montem sanctum tuum. In Ecclesiam tuam. In tabernaculum tuum. In illam coelestem Jerusalem, de qua alius psalmus ait (Ps. LXXXIII) : Quam dilecta sunt tabernacula tua, Domine!
 
 
-[0952C] {#pl.26.0952c}
+[952C] {#pl.26.952c}
 Introibo ad altare Dei. Mei, ubi non jam vitulos et arietes, sed meipsum exhibeam hostiam vivam placentem illi. Ad Deum qui laetificat juventutem meam. Cum expurgato fermento veteri in novo me homine tanquam juvenculum consolatur.
 Confitebor tibi in cithara, Deus Deus meus. Per mortificationem carnis: quia crucifixus est mihi mundus, et ego mundo. Quare tristis es, anima mea, et quare conturbas me? Quia desidero videre in quo spem posui.
 Spera in Deo, quoniam adhuc confitebor illi, etc. Ipsum confitetur: ab ipso peccata sua dimitti postulat. Ipsum salutare vultus sui dicit: ipsum invocat et adorat. Quem et nos confitentes exposcimus: ut mereamur ejus luce illuminari, via dirigi, veritate corrigi, vita locupletari: Vel, salutare vultus mei Deus meus. Salvatio animae meae Deus meus est, et vultus, hoc est, aspectus animae meae Deus meus est.
@@ -2308,67 +2307,67 @@ Spera in Deo, quoniam adhuc confitebor illi, etc. Ipsum confitetur: ab ipso pecc
 ### PSALMUS XLIII.
 
 
-[0952D] {#pl.26.0952d}
+[952D] {#pl.26.952d}
 PSALMUS XLIII.
 In finem, pro filiis Core, intellectus. Core, interpretatur de Calvario, et Dominus in monte Calvariae fuit crucifixus. Filii Core, filii Christi: sancti apostoli, vel martyres sunt. Unde dictum est: Non possunt filii sponsi lugere, quamdiu cum illis est sponsus (Matth. IX) . Intellectus: hoc est, ut intelligamus illum, qui initium sumpsit secundum carnem ex tempore, et ante saecula est genitus. Vel, intellectus est: ut intelligamus de prosperitate praesenti peccatorum, et de tribulatione praesenti sanctorum. Psalmus non anteriora facta docet, sed Ecclesiam in Christo renasci pronuntiat, ac fideles in ea provocat ad agonem, ostendens neminem posse, nisi qui legitime certaverit, coronari: in quo etiam plerumque voces martyrum proferuntur.
 
 
-[0953A] {#pl.26.0953a}
+[953A] {#pl.26.953a}
 Deus, auribus nostris audivimus. Per spiritualem sensum cognovimus, juxta illud Domini: Qui habet aures audiendi, audiat (Luc. VIII) . Et patres nostri. Apostoli et prophetae, quorum praedicatione renati sumus ad vitam. Annuntiaverunt nobis opus quod operatus es in diebus eorum, et in diebus antiquis. Annuntiaverunt prophetae quae sunt gesta illorum tempore. Annuntiaverunt apostoli, quae te viderunt operantem.
 Manus tua gentes disperdidit, et plantasti eos. Disperdidisti ab Ecclesia onera vitiorum, et plantasti ornamenta virtutum: id est, homines justos, qui fructum exhibeant sanctitatis. Afflixisti populos, et expulisti eos. Illos, qui, te relicto, ad idololatriam declinabant.
 
 
-[0953B] {#pl.26.0953b}
+[953B] {#pl.26.953b}
 Non enim in gladio suo possederunt terram. Sed in mansuetudine mentis: quia beati mansueti, ipsi haereditabunt viventium terram (Matth. V) . Et brachium eorum non salvabit eos: sed dextera tua, et brachium tuum, et illuminatio faciei tuae. Dextera Patris, Christus est: ut illud: Dextera enim sua exaltavit nos: id est, brachium: sicut alibi: Et brachium Domini cui revelatum est (Isai. LIII) ? Ipse et illuminatio: ut ibi: In lumine tuo videbimus lumen (Psal. LIII) . Hic est igitur missus a Patre, ut liberaret suos. Et cur eos liberaverit, adjecit: Quoniam complacuisti in eis. Vult enim Deus; ut sicut ei beneplacitum est in Filio, ita et nos beneplacentes simus in ipso, si volumus liberari.
 
 
-[0953C] {#pl.26.0953c}
+[953C] {#pl.26.953c}
 Tu es ipse rex meus. Qui in me regnas, et non peccatum. Et Deus meus. A quo sum acquisitus. Qui mandas salutes Jacob. Hoc est, populo Christiano: qui supplantato seniore, mandatum salutis per doctrinam propheticam atque apostolicam suscepit.
 In te enim inimicos nostros ventilabimus cornu, et in nomine tuo spernemus insurgentes in nobis. A cornibus aliquid ventilatur, ut Sedechias, qui factis duobus ferreis cornibus dicebat: Sic ventilabis totam Syriam (III Reg. XXI) . Cornu vero nostrum, Christus est. Idem et nomen Patris, in quo adversarii nostri, vel ventilantur, vel spernuntur.
 
 
-[0953D] {#pl.26.0953d}
+[953D] {#pl.26.953d}
 Non enim in arcu meo sperabo, et gladius meus non salvabit me. Sed virtus tua.
 Salvasti enim nos a tribulantibus nos. Quia in armis meis sperare non debeam; haec causa est, quod salvasti nos semper a persequentibus, et absque nostra virtute, nostroque gladio custodisti. Salvasti enim nos de affligentibus nos, et odientes nos confudisti: aversae sunt potestates, quibus confusis, a Christo Domino liberati sumus.
 In Deo laudabimur tota die. Quia ipse est laus et gloria nostra. Et in nomine tuo confitebimur tibi in saeculum. Quod a te Christo, Christiani vocamur.
 
 
-[0954A] {#pl.26.0954a}
+[954A] {#pl.26.954a}
 Nunc autem repulisti et confudisti nos. Cum ait, nunc, praesens tempus ostendit. Ergo in praesenti tempore ad exercitationem repellimur, ut in aeternum glorificemur. Saepe enim et martyres in tempore dicunt: Et non egredieris, Deus, in virtutibus nostris. Ut nos in posterum perpetua virtute corroborares.
 Avertisti nos retrorsum post inimicos nostros. Sic et Petrum Dominus retrorsum convertit, ut in melius repararet. Ergo et nos debemus retrorsum converti, ne in viis pravis perduret iter nostrum. Debemus et inimicos nostros ante nos habere, ut sciamus quid cavere debeamus. Quod et si post Christum convertimur ut Petrus, habentes eum ante nos, nihil ultra metuemus. Et qui oderunt nos, diripiebant sibi. Propter nomen enim tuum diripiebant nos: cum in carceribus, in plagis, in reliquis nos vexarent tormentis. Sed non nos separavit a charitate tua illa tribulatio.
 
 
-[0954B] {#pl.26.0954b}
+[954B] {#pl.26.954b}
 Dedisti nos tamquam oves escarum. Sicut enim Dominus tamquam ovis ad occisionem ductus, datus est esca populis, cum dicit: Nisi manducaveritis carnem Filii hominis, non habebitis vitam in vobis (Joan. VI) : ita et sancti, sicut superius diximus, in multis tribulationibus dati, facti sunt pabulum gentibus: vel cum alimenta aeternae vitae ministrant: vel dum rapacitatem eorum de suis aerumnis exsatiant. Et in nationibus dispersisti nos. Ut ad tempus dominarentur nostri.
 
 
-[0954C] {#pl.26.0954c}
+[954C] {#pl.26.954c}
 Vendisti populum tuum sine pretio. 13 Usque nunc de se locuti sunt martyres: nunc de Judaeorum populo dicitur, quibus dictum est: In peccatis vestris venditi estis (Isai. L) . Et ideo sine pretio: quia non est effusus Agni sanguis pro eis. Et non fuit multitudo in commutationibus nostris. Vilior erat merces quae fuit vendita: ideo non est commutatio facta. Nam Dominus populum quem emit, non auro neque argento, sed pretioso ac proprio eum sanguine comparavit: sicut ait Petrus apostolus (I Petr. I) .
 Posuisti nos opprobrium vicinis nostris: subsannationem et derisum his qui in circuitu nostro sunt. Vicini dicti persecutores, propter cohabitationem mundanam, qui saepe exprobant irridendo, dicentes: Veniat Deus vester, et eruat vos de manibus nostris (II Par. XXXII) .
 
 
-[0954D] {#pl.26.0954d}
+[954D] {#pl.26.954d}
 Posuisti nos in similitudinem gentibus. In tuam utique similitudinem: ut sicut te mundus odio habuit prius, ita et nos deinceps odiret. Commotionem capitis in populis. Sicut enim in passione tua transeuntes movebant capita sua, ita et in martyribus tuis faciunt. Sed et si quis nunc in te pie voluerit vivere: protinus iniqui blasphemant cum irrisione vel capitis commotione.
 Tota die verecundia mea contra me est, et confusio faciei meae cooperuit me. Dominus haec in assumpta loquitur carne, qui pro nobis verecundiam patitur, maledicitur, atque confunditur, usque ad ipsum etiam patibulum Crucis.
 
 
-[0955A] {#pl.26.0955a}
+[955A] {#pl.26.955a}
 A voce exprobrantis et obloquentis. Cum ei diceretur: Si Filius Dei es, descende de cruce (Matt. XXVII) . A facie inimici: Judae. Et persequentis. Populi Judaici.
 Haec omnia venerunt super nos, nec obliti sumus te. Martyres ista dicunt: quia omnia quae tu, Domine Jesu, pertulisti, et nos eadem pertulimus, sed te semper confessi sumus. Et inique non egimus in testamento tuo. Sed veraciter te praedicavimus. Et non recessit retro cor nostrum. Ut errores fanaticos unde digressi fuimus, sequeremur. Et declinasti semitas nostras a via tua. Actio nostra non est a tuis justificationibus separata.
 
 
-[0955B] {#pl.26.0955b}
+[955B] {#pl.26.955b}
 Quoniam humiliasti nos in loco afflictionis. In corpore isto, in quo versamur et affligimur propter te. Et operuit nos umbra mortis. Bene umbra mortis in hoc saeculo opprimit, et non ipsa mors: quia martyres, vel reliqui sancti, et si affliguntur, et si morti destinantur, vivunt tamen Deo, et haec mors umbra eis est, et non veritas mortis.
 Si obliti sumus nomen Dei nostri. Id est, Christum, Et si expandimus manus nostras ad deum alienum. Ad idolum.
 Nonne Deus requiret ista? ipse enim novit abscondita cordis. Quod cognoscat Deus cogitationes hominum, ipse in Evangelio prodit ad Pharisaeos dicens: Quid cogitatis nequam in cordibus vestris (Luc. V) ? Sic et martyres dicunt: Si alicubi excessimus a viis Dei, ipse qui arcana cordis novit, inquirat.
 
 
-[0955C] {#pl.26.0955c}
+[955C] {#pl.26.955c}
 Quoniam propter te mortificamur tota die. In diversis tribulationibus opprimimur propter te, sed sponte praebemus colla caedentibus. Aestimati sumus, ut oves occisionis (Matth. X) . Dixeras enim, quod missurus nos esses tamquam oves in medio luporum (Matth. VIII) : Nunc autem quia ab his tentationibus elongatus es, et tamquam si in navi dormiens, non nos a tempestate defendis, excitamus te, Domine, confessione supplici deprecantes.
 Exsurge, quare obdormis, Domine? exsurge et ne repellas in finem. Ut qui mortuus es pro nobis, et resurrexisti: exciteris in cordibus eorum, qui te mortuum confitentur, et resurrexisse non credunt, ut tandem desinentes nos persequi, non usque in finem aeternae mortis intereant.
 
 
-[0955D] {#pl.26.0955d}
+[955D] {#pl.26.955d}
 Quare faciem tuam avertis? Avertit enim Deus faciem ad tempus, ut probet electos suos. Oblivisceris inopiae nostrae et tribulationis nostrae. Patimur inopiam, pro nihilo habentes hujus mundi divitias, regnum coeleste desideramus. Tribulamur enim, cum elongatur desiderium nostrum.
 Quoniam humiliata est in pulvere anima nostra. Ut ab illis inclinaremur, quos ventus ut pulverem a facie terrae projicit. Conglutinatus est in terra venter noster. Ac si diceret: Caro infirmatur, sed sensus in coelestibus est attentus.
 Exsurge, Domine, adjuva nos, et redime nos propter nomen tuum. Jam tuum in tribulationibus auxilium mereamur, ut liberemur ab his pressuris: non propter meritum nostrum, sed propter nomen tuum.
@@ -2376,68 +2375,68 @@ Exsurge, Domine, adjuva nos, et redime nos propter nomen tuum. Jam tuum in tribu
 ### PSALMUS XLIV.
 
 
-[0956A] {#pl.26.0956a}
+[956A] {#pl.26.956a}
 PSALMUS XLIV.
 In finem, pro his qui commutabuntur, filiis Core, ad intellectum, Canticum pro dilecto. Pro quo in Hebraeo ita habet, Lamanasse, al sosannim labne Core mescil sir Jedidoth: quod nos in Latinum vertimus: Victori pro filiis liliorum Core, eruditionis canticum amantissimum. Quod autem ait, pro dilecto, totus psalmus refertur ad Christum: de quo Pater loquitur in Evangelio: Hic Filius est meus dilectus in quo mihi complacui (Matth. XVII) . Vel psalmus spiritualium nuptiarum continet Sacramentum: id est, conjunctionem Christi cum Ecclesia. Initiatur ergo a voce paterna.
 Eructavit cor meum verbum bonum. Non de conjunctione corporea, sed de corde protulit aequale sibi Verbum per quod facta sunt omnia: Bonum est enim hoc Verbum: quia quod factum est in eo, vita est (Joan.) . Dico ego opera mea Regi. Loquor ipsi Verbo, regi filio, et cuncta perficiuntur.
 
 
-[0956B] {#pl.26.0956b}
+[956B] {#pl.26.956b}
 Lingua mea calamus scribae velociter scribentis. Sicut enim quae scribuntur non sunt levia neque facilia, sed utilia atque salubria: sic et Dei eloquium tamquam scribatur, ita perficitur. De velocitate vero, hoc est, quod non tardantur quae dixerit, sed velociter adimplentur, ideo calamus dicit. Et ad quid pertinet calamus? Aut quomodo comparatur calamus Christo? Quia sicut pertinet petra ad Christum, leo, dextra, mons, vel alia his similia: sic pertinet et calamus, scilicet quia mensurator et scriptor est. Unde dixit in Propheta: Surge, et accipe calamum, et metire templum et civitatem (Ezech. XL) . Calamus scribae: Scriba ipse est Christus. Unde dixit in Evangelio: Omnis scriba doctus in regno coelorum, similis est patrifamilias (Matth. XIII) . Velociter scribentis. Quia nullus tam cito scribit, sicut ipse Dominus in cordibus sanctorum scribit. Quid scribit, nisi fidem, spem et charitatem suam, verbum praedicationis tribuit?
 
 
-[0956C] {#pl.26.0956c}
+[956C] {#pl.26.956c}
 Speciosus forma prae filiis hominum. Ut non ex aequo, ut alius homo, sed cum homine Dei Filius intelligatur, et ideo pulchrior dicitur prae aliis filiis hominum. Forma autem de qua loquitur, non magnitudini deputanda est, sed decori. Vel quomodo speciosus, cum Isaias dicit: Vidimus eum non habentem speciem, neque decorem: sed quasi despectum, et humiliatum, et percussum, et flagellatum a Deo (Isa. LI) ? Propheta Isaias ex persona Judaeorum dicit hoc, quia illi humanitatem carnis, quasi purum hominem esse crediderunt. Sed hic propheta secundum divinitatem loquitur. Item Isaias propheta praesciebat per Spiritum sanctum illam humanitatem a foris quam viderunt Judaei: sed intrinsecus divinitatem non potuerunt intelligere. Diffusa est gratia in labiis tuis. Cum morbos verbo curas, cum mare quiescere facis, cum silentium ventis indicis, cum febrem discedere jubes, cum Lazarum vocas, et venit: Patrem interpellas, et audit, et non solum audit, sed etiam respondet: et omnia quae loqueris, gratia labiorum tuorum perficiuntur. Diffusio gratiae in Scripturis sanctis gratia Spiritus sancti est, vel Christi. Diffusa est gratia Spiritus sancti in baptismo in specie columbae: cum descendit in capite, venit in barbam: deinde in oram vestimenti ejus. Caput nostrum, Christus est; barba, sancti Apostoli; ora vestimenti ejus, sancti praedicatores: sicut ait propheta: Sicut unguentum in capite, quod descendit in barbam Aaron, et quod descendit in oram vestimenti ejus (Psal. CXXXII) . Gratia in labiis tuis: quia lex per Moysen data est, gratia et veritas per Jesum Christum facta est (Joan. I) . Propterea benedixit te Deus in aeternum. Ob hanc gratiam. Nam cum semper Christus Dominus in Patre fuerit benedictus, in assumpta benedicitur carne: cum descendente Spiritu sancto super eum in baptismo, dicit Pater: Hic est Filius meus dilectus, in quo mihi complacui (Matth. III) . Vel benedixit Pater Deus Filium suum, et Christus suam Ecclesiam.
 
 
-[0957B] {#pl.26.0957b}
+[957B] {#pl.26.957b}
 Accingere gladio tuo super femur tuum potentissime. Gladium circa femur. Per gladium, verbum: per femur, incarnatio. Accingit homo gladium ad pugnandum. Sed, accingere gladium, potentissime. Ac si dicat propheta: Tu, Christe, indue carnem: pugna contra diabolum, et libera genus humanum de inferno. Accingere gladio, verbo praedicationis, qui divisit filium a patre: filiam a matre, nurum a socru: circa femur tuum, super carnem assumptam. Potentissime, non segniter, neque leviter, sed viriliter.
 Specie tua et pulchritudine tua. Sanctitate atque justitia: vel ad divinitatem pertinet. Intende prospere, procede et regna. Si tibi intendis, semper tibi prospera erunt. Procede: id est, de coelo veni. Et regna: quia regnum diaboli antea erat. Unde dicimus in Oratione Dominica: Veniat regnum tuum in nobis, et discedat regnum diaboli (Luc. XI) . Intende prospere: vide feliciter. Procede, de thalamo uteri virginalis: et regna, oppresso mortis imperio.
 
 
-[0957C] {#pl.26.0957c}
+[957C] {#pl.26.957c}
 Propter veritatem, et mansuetudinem, et justitiam. Veritas, ipse Christus: quia ipse est veritas. Unde de illa muliere dixit ad Judaeos: Qui sine peccato est vestrum, prior in illam lapidem mittat (Joan. VIII) . Mansuetudo, quando dixit: Nec ego te condemnabo. Justitia, quando dixit: Vade, mulier, et amplius noli peccare. Propter veritatem: qua illa quae per prophetas promiseras, adimplesti. Et mansuetudinem: quia sicut ovis pro vita populi immolaris. Et justitiam: cum non potestate, sed humilitate eripuisti hominem. Et deducet te mirabiliter dextera tua. Potentia, sive virtus. Vel potestas deducet te, scilicet te, in coelum.
 
 
-[0957D] {#pl.26.0957d}
+[957D] {#pl.26.957d}
 Sagittae tuae acutae. Praedicationes, corda hominum transfigentes. Acutae, quia usque ad interiora cordis penetrant. Populi sub te cadent in corda inimicorum regis. A compunctione praedicationis, in corda corruunt ut non superbiant, sed humiliter credant. Qui fuerant non credendo inimici regis, fiant credendo amici. Quia qui Christi inimici erant, postea amici effecti sunt.
 
 
-[0958A] {#pl.26.0958a}
+[958A] {#pl.26.958a}
 Sedes tua, Deus, in saeculum saeculi. Non temporalis, sed aeterna. Vel sedes Dei, sancta Ecclesia est, aut anima: quia anima justi est sedes sapientiae. Virga directionis, virga regni tui. Per virgam, correptio disciplinae: quia per ipsam regulam veritatis, corda illorum diriguntur quae tortuosa erant.
 Dilexisti justitiam, et odisti iniquitatem. Id est, mandata Dei Patris implevisti. Et odisti iniquitatem, non quod odium cadat in Deum: sed odire Deus dicitur, id est, repudiare. Iniquitas ipse diabolus intelligitur. Vel virga, disciplina coelestis accipitur: per quam iniquam tortuositatem nostram quam odivit, ad suam direxit justitiam. Propterea unxit te Deus tuus. Deum, inquit Apostolus, et Christum: Deus illum fecit (Hebr. I) . Oleo laetitiae prae consortibus tuis. Alii reges qui typum illius praetulerunt, et regnando consortes dicti sunt, oleo corruptibili sunt inuncti: hic vero Filius Dei a Deo Patre, oleo exsultationis: hoc est, resurrectionis, ascensionis, dominationisque est delibutus: quia Christus natura unctus, nos per gratiam: quia in illo pleniter fuit divinitas, nam in sanctis per partes datur.
 
 
-[0958B] {#pl.26.0958b}
+[958B] {#pl.26.958b}
 Myrrha et gutta et casia a vestimentis tuis. Myrrha pro sepultura ponitur: gutta, contra venena accipitur. In casia homo, qui saepe arbor dicitur, demonstratur. Ergo defluxerunt haec a vestimentis ejus: id est, ab assumpta carne, qua velut vestimentum se divinitas circumdedit. Stillavit odor myrrhae, cum est traditus sepulturae. Fluxit gutta, cum, compresso serpentis veneno, tartarea restinxit incendia. Prodivit et casia: cum in eo homine per quem evicit inferos, ascendit in coelos. A domibus eburneis, ex quibus delectaverunt te filiae regum in honore tuo. Domus eburneas, propter magnitudinem elephantorum, domus amplas accipimus: ampla est enim via quae ducit ad perditionem (Matth. VII) . Sed ebur, nisi radatur limis, dividatur serris, ac subulis perforetur, obscurum et horribile est: sic et apostoli erant antequam vocarentur et inhabitarentur. Sed postquam vocati sunt, serris secti, ungulis rasi, scalpellis scalpti, flammis igniti: ac diversis suppliciis elimati, facti sunt domus Dei: in qua ipse Christus dignaretur inhabitare. Horum exempla sequentes martyres, effecti sunt suorum corporum reges. Istorum regum sunt filiae, animae sanctae: quae Christum delectatae sunt, honorando nomen majestatis ejus, et praeconando misericordiam ejus. A domibus eburneis: de quibus laetificaverunt te. Multi per errorem pro 14 domibus, graves, dicunt: quia apud Graecos verbumβάρεων utrumque significat.
 
 
-[0958D] {#pl.26.0958d}
+[958D] {#pl.26.958d}
 Astitit regina a dextris tuis. Quia nihil in regno tuo sinistrum. In vestitu deaurato. Spiritualis credulitatis ornamento. Circumdata varietate. Gentium ac populorum. Ipsi nunc Ecclesiae propheta loquitur. Regina, Ecclesia est. Unde dicit in Cantico canticorum: Quae est ista quae ascendit dealbata, innixa super fratruelem suum? Regina dicitur: quia regit sua vitia et peccata. A dextris tuis. Ut illud: Statuet quidem oves a dextris suis, quando dicturus erit: Venite, benedicti Patris mei, percipite regnum quod pro vobis paratum est ab origine mundi (Matth. XXV) . In vestitu: id est, non nuda, sed vestita sensu spirituali. Circumamicta varietate. De septuaginta et duabus linguis: id est, de diversitate gentium vel gratiarum actione.
 
 
-[0959A] {#pl.26.0959a}
+[959A] {#pl.26.959a}
 Audi, filia, et vide. Crede ut munderis. Filia, quia ab eo renata. Sponsa, quia ipsi es sociata. Vel Christus vocat Ecclesiam suam per fidem filiam. Filiam dicit: ut casta sit mente et corpore. Et inclina aurem tuam. Humiliter ac sapienter ausculta vel desidera. Et audi, aure cordis, ut illud, Qui habet aures audiendi, audiat (Luc. VIII) . Et vide: hoc est, oculis cordis, unde Deus videtur, ut ait: Beati mundo corde, quoniam ipsi Deum videbunt (Marc. V) . Et obliviscere populum tuum, etc. Consortia daemoniorum, vel vitia, et peccata, et domum patris tui diaboli, qui te prius genuerat: quia totus mundus in maligno positus erat (I Joan. V) : ideo, inclina aurem tuam.
 
 
-[0959B] {#pl.26.0959b}
+[959B] {#pl.26.959b}
 Quoniam concupivit rex decorem tuum. Christus Jesus a quo regeris, quia nigra eras in domo patris: nunc autem abscondis post baptismum, vel vitiis abluta, vel gratia fidei candida. Quia ipse est Dominus. A quo redempta es. Deus tuus. Quem nunc, relictis simulacris, excolis et adoras. Quomodo dicit speciem et pulchritudinem tuam: cum non pulchra, nec speciosa, quam antea fetida, deformis erat Ecclesia? Sed postea pulchra et speciosa per lavacrum baptismi: quia justus pro impiis mortuus est, id est, Christus: mundans eam per lavacrum sanguinis sui, ut ait Apostolus: Non habentem maculam aut rugam (Ephes. V) . Et adorabunt eum filiae Tyri. Tyrus, interpretatur, angustia. Filiae Tyri, filiae angustiae. Ipsi adorant Christum, qui sunt in angustia. Vel animae credentes ex gentibus. In muneribus vultum tuum deprecabuntur divites plebis. Istae recondentes thesauros suos, de corde te mundo requirunt: quia ubi sunt thesauri eorum, ibi erit et cor eorum (Matt. VI) . Fecerunt hoc Magi, qui cum thure, et myrrha, et auro venerunt: quia non tantum verbis, sed etiam muneribus adoraverunt Christum.
 
 
-[0959D] {#pl.26.0959d}
+[959D] {#pl.26.959d}
 Omnis gloria ejus filiae regis, animae fidelis, ab intus, in fimbriis aureis circumamicta varietatibus. Superius diximus, varietate gentium: hic, gratiarum Omnis gloria ejus filiae regis ab intus: id est, seniores Ecclesiae, vel reges et potentes: qui habent modo spem, fidem et charitatem: ipsi obtulerunt ad intus: hoc est in conscientia Ecclesiae. In fimbriis aureis circumamicta varietate. Non solum littera, sed etiam sensu spirituali, illi qui intrant, obtulerunt, vel varietate virtutum repleti sunt.
 
 
-[0960A] {#pl.26.0960a}
+[960A] {#pl.26.960a}
 Adducentur regi virgines post eam, proximae ejus. Per unam Ecclesiam, apostolica institutione fundatam, multi convertuntur ad Christum. Afferentur tibi in laetitia et exsultatione. Non in tristitia peccati, neque in lacrymis poenitentiae: sed in laetitia virtutum et exsultatione gratiarum. Adducentur in templum regis. Vidit enim Joannes Jerusalem civitatem sanctam descendentem de coelo, habentem claritatem Dei: sed templum in ea non vidit (Apoc. XXI) : Dominus, inquit, est templum ejus. Inducentur ergo in hoc templum virgines istae: hoc est, animae sanctorum: ut conformes efficiantur corpori gloriae ejus.
 
 
-[0960B] {#pl.26.0960b}
+[960B] {#pl.26.960b}
 Pro patribus tuis nati sunt tibi filii. Fuerunt, o Ecclesia, apostoli patres tui: quia ipsi te genuerunt. Nunc autem quia illi recesserunt a mundo, habes pro his episcopos filios, qui a te creati sunt. Sunt enim et hi patres tui: quia ab ipsis regeris. Constitues eos principes super omnem terram. Constituit Christus sanctos suos super omnes populos. In nomine enim Dei dilatatum est Evangelium in omnibus finibus mundi: in quibus principes Ecclesiae, id est, episcopi, constituti sunt.
 Memores erunt nominis tui, in omni generatione et generatione. Ideo memores erunt: quia numquam obliviscuntur, sed semper te praedicabunt, sive aedificabunt in generationibus sanctorum.
 
 
-[0960C] {#pl.26.0960c}
+[960C] {#pl.26.960c}
 Propterea populi confitebuntur tibi in aeternum, et in saeculum saeculi. Ob eorum praedicationem semper tibi delicta populi confitentur: tuam gloriam enarrabunt, tuam laudem annuntiabunt.
 
 ### PSALMUS XLV.
@@ -2446,31 +2445,31 @@ In finem, pro filiis Core pro arcanis, Psalmus. Pro arcanis: id est pro occultis
 Deus noster refugium et virtus: adjutor in tribulationibus quae invenerunt nos nimis. Plenus est enim mundus aerumnis atque pressuris: ideoque quia sunt alia adjutoria regum, virtutes potentium, refugia civitatum: nostra munitio Christus est, qui nos ab his potenter eripere potest.
 
 
-[0960D] {#pl.26.0960d}
+[960D] {#pl.26.960d}
 Propterea non timebimus: Quia in ipso credulitatem [ Mart. vitiose crudelitatem] habemus. Dum turbabitur terra. Generatio Judaeorum, qui terrena sapiunt. Et transferentur montes in cor maris. Praedicationes apostolicae in corda gentilium hujus mundi, sicut in Evangelio: Si habueritis, inquit, fidem sicut granum sinapis, dicetis huic monti: Transi, et faciet (Matt. XVII) . In corde maris; id est, in gentilitate.
 Sonuerunt et turbatae sunt aquae eorum. Aquae, populi: motus, daemones intelliguntur. Qui nunc turbati sonum dederunt: cum eversoribus simulacrorum, vel restituerunt, vel mortem parare voluerunt. Conturbati sunt montes in fortitudine ejus. Excelsiores saeculi potestates.
 
 
-[0961A] {#pl.26.0961a}
+[961A] {#pl.26.961a}
 Fluminis impetus laetificat civitatem Dei. Post eversos cultus daemoniorum, ablutio baptismi, vel irrigatio Spiritus sancti laetificat animam civitatem Dei, sive Ecclesiam, quae est civitas Dei, quae super montem posita, non absconditur (Matt. V) . Sanctificavit tabernaculum suum Altissimus. Congregationem fidelium, in qua per fidem habitat.
 Deus in medio ejus non commovebitur. Sed firmatur, ut ait: Ne timeas, Maria (Luc. I) : vel Ecclesia in tribulatione. Adjuvabit eam Deus mane diluculo. Inspectione sancta, qua mundum promerebitur cor. Beati enim mundo corde: quoniam ipsi Deum videbunt (Matt. V) .
 
 
-[0961B] {#pl.26.0961b}
+[961B] {#pl.26.961b}
 Conturbatae sunt gentes. Vitiorum ac criminum. Et inclinata sunt regna. Potestates daemoniorum, sub potestate Christi. Dederunt vocem suum. In praedicationibus. Mota est terra. Obstupuerunt gentes in incredulitate sua: hoc est, gentilitas de infidelitate ad fidem Christi.
 Dominus virtutum nobiscum. Per assumptionem carnis, particeps factus est pro nobis. Ideo et Emmanuel, hoc est, nobiscum Deus. Dominus virtutum, angelorum et hominum. Susceptor noster Deus Jacob. Ipse virtutum Dominus, qui vicit diabolum. Ipse susceptor noster, ut nos in aeternum conservet. Adjutor, Deus Jacob. Per Jacob, supplantatio vitiorum.
 
 
-[0961C] {#pl.26.0961c}
+[961C] {#pl.26.961c}
 Venite et videte opera Domini. Christus vocat suam Ecclesiam ad fidem, vel ad credulitatem. Videte, id est, intelligite: opera Domini, virtutes Domini. Vel, opera Domini: quia, juxta Danielem, lapis excisus de monte sine manibus, comminutis regnis mundi, occupavit latitudinem omnis terrae (Dan. II) . Quae posuit prodigia super terram. Multa enim signa, vel ante adventum corporeum, vel post illum ostendit in populis. Auferens bella usque ad fines terrae. Omnia bella in adventu Domini quievisse, multorum narrant historiae. Sed et nunc in Ecclesia sua quotidie bella coercet, ut non saeviant, vel haeretici, vel Judaei. Vel auferens, tollens, bella: hoc est, pugnam, quia semper est pugna vitiorum et peccatorum. Usque ad fines terrae, usque ad finem saeculorum. Dominus aufert a nobis istam pugnam: nam per nos non possumus.
 
 
-[0961D] {#pl.26.0961d}
+[961D] {#pl.26.961d}
 Arcum conteret. Occultas malorum insidias. Et confringet arma. Praesentes pugnas. Et scuta comburet igni. Insanas diabolicae protectionis phantasias, quae omnia illo igni spirituali consumit: de quo ait: Ignem veni mittere in terram: hoc est, in Ecclesiam (Luc. XII) .
 Vacate et videte quoniam ego sum Dominus. Ego feci, et non feram: ego creavi, et ego sustineam: redimam vos et dimittam peccata vestra, ait Dominus (Isai. XLVI) . Vacate ergo ut me cognoscatis, et non in aliud conturbemini. Exaltabor in gentibus. Quae fuerint ad credulitatem conversae. Exaltabor in terra. Si ex Judaeorum gente ad me reversi fuerunt: quos non terrena sapere manifestum est.
 
 
-[0962A] {#pl.26.0962a}
+[962A] {#pl.26.962a}
 Dominus virtutum nobiscum: susceptor noster Deus, Jacob. Semper enim cum credentibus dignanter inhabitat: sicut apostolis post resurrectionem polliceri dignatus est, dicens: Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi (Matth. ult.) .
 
 ### PSALMUS XLVI.
@@ -2478,73 +2477,73 @@ PSALMUS XLVI.
 In finem, pro filiis Core, Psalmus. Filii Core, filii calvi. Vox deridentis est. Hoc de illis quadraginta duobus pueris dicit, qui Elisaeum deriserunt, et dixerunt: Ascende, calve; ascende, calve, et maledixit eos in nomine Domini (IV Reg. II) . Et egressi duo ursi, comederunt eos. Elisaeus figuram Christi tenet, illi pueri figuram Judaeorum, qui dixerunt: Ave, rex Judaeorum. Unde Paulus dicit: Nolite pueri effici sensibus, sed malitia parvuli estote (I Cor. XIV) . Venit medicus sanare aegrotos, sed aegroti occiderunt medicum. Ursi proprie daemones intelliguntur, quia devoraverunt corda illorum. Psalmus vocem continet apostolicam, admonentem, ut in ipso solo laetemur, cujus sumus sanguine liberati.
 
 
-[0962B] {#pl.26.0962b}
+[962B] {#pl.26.962b}
 Omnes gentes, plaudite manibus. Spiritus sanctus per prophetam vocat ad fidem omnes gentes venire Omnes gentes: id est, totus mundus simul, plaudite manibus. Plaudere, laudare. Plausus namque laus dicitur. Gaudete in bonis operibus. Jubilate Deo in voce exsultationis. Voce sublimi Dominum confitemini in ipso corde, et omni membrorum officio exsultate. Propter magnitudinem laetitiae dicit. Vox exsultationis est: quod nec verbis, nec litteris, nec syllabis potest homo comprehendere, quantum Deum laudare debeat.
 
 
-[0962C] {#pl.26.0962c}
+[962C] {#pl.26.962c}
 Quoniam Deus excelsus terribilis. Ille qui quondam irritabatur a Judaeis, obtentis gentibus, excelsus coelos ascendens, terribilis factus est, residens ad dexteram Patris. Et rex magnus super omnem terram. Non solum super Judaeorum gentem, sed super omnes nationes terrae. Vel, super omnem terram, id est, super omnem Ecclesiam, quia Ecclesia terra dicitur: Christus super eam, quia data est ei potestas in terra et in coelo. Vel de quo nunc apostoli dicunt:
 Subjecit populos nobis et gentes sub pedibus nostris. Elegit nobis haereditatem suam. Subjectas sibi a Christo gentes et populos dicunt: quorum malitia conculcata, dignos in haereditatem Christi fecerunt. Vel haereditas Christi, sancta Ecclesia est. Unde dixit in alio loco: Dominus pars haereditatis meae (Psal. XV) . Et nos sua, et ille nostra: secundum illud: Portio mea Dominus (Psal. CXVIII) . Speciem Jacob quam dilexit. De pulchritudine enim Jacob elegit apostolos, qui ab ejus stirpe descendentes, haec dicunt. Quod autem eum diligat, audi prophetam: Jacob dilexi, Esau autem odio habui (Malach. I) .
 
 
-[0962D] {#pl.26.0962d}
+[962D] {#pl.26.962d}
 Ascendit Deus in jubilo. Claruit enim ascensio ejus, in qua multitudo angelorum cum magna jubilatione dicebat: Tollite portas, principes, vestras (Psal. XXIII) : jam redit victor ex praeliis. Et Dominus in voce tubae. In qua duo angeli tamquam tuba, illo ascendente, apostolis clamaverunt: Hic Jesus, qui receptus est a vobis, sic veniet quemadmodum vidistis eum euntem in coelum (Act. I) . Vel post victoriam, qua vicit diabolum, sic ascendit. Unde dicit in alio psalmo: Tollite portas, principes, vestras, et elevamini, portae aeternales, et introibit Rex gloriae (Psal. XXIII) . Vel sicut legimus in Actibus apostolorum, quando ascendit de monte Oliveti; Viri Galilaei, quid statis aspicientes in coelum? Hic Jesus qui assumptus est a vobis in coelum: sic veniet quemadmodum vidistis eum euntem in coelum (Act. I) .
 
 
-[0963A] {#pl.26.0963a}
+[963A] {#pl.26.963a}
 Psallite Deo nostro, psallite, psallite regi nostro, psallite. Qui, oppresso mortis dominatu, carnem cum qua jacuit in tumulo, evexit ad coelum.
 
 
-[0963B] {#pl.26.0963b}
+[963B] {#pl.26.963b}
 Quoniam rex omnis terrae Deus. Quia jam non solum in Judaea et Jerusalem notus, sed in omni terra fidei lumine declaratus. Psallite sapienter. Ut quae canitis per litteram, intelligatis spiritualiter dicta.
 Regnabit Dominus super omnes gentes. Quas in haereditatem accepit a Patre. Unde et in alio psalmo dicit; Dabo tibi gentes haereditatem tuam, et possessionem tuam terminos terrae (Psal. II) . Vel, excelsus Dominus super omnes gentes et super coelos gloria ejus (Psal. CXII) . Deus sedet super sedem sanctam suam. Ad dexteram Patris. Vel angeli pro innocentia eorum dicuntur sedes, quia non peccaverunt. Inde dixit: Coelum mihi sedes est (Isai. LXVI) . Deus sedet super sedem sanctam suam: hoc est, in Ecclesia. Unde dictum est: Anima justi, sedes est sapientiae (Sap. VII) .
 
 
-[0963C] {#pl.26.0963c}
+[963C] {#pl.26.963c}
 Principes populorum. Apostoli. Congregati sunt. Ad judicandum. Vel, principes populorum: id est, seniores Christianorum; quorum figuram tenebat centurio; vel modo illi qui tenent ipsam fidem, quam habuit Abraham. Unde dictum est: Multi venient ab Oriente et Occidente, et recumbent cum Abraham, Isaac et Jacob in regno coelorum (Matt. II) . Cum Deo Abraham. Deus Abrahae, Deus verus est, qui est Deus viventium, cum quo justi judicium facient. Sic enim et Dominus in Evangelio ait; Cum sederit Filius hominis in sede majestatis suae; sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israel. Quoniam dii fortes terrae, vehementer elevati sunt. Dii, sancti sunt; sicut ait propheta; Ego dixi: Dii estis et filii excelsi omnes (Psal. XXI) : Elevati sunt vehementer. Elevati sunt, per fidem et praedicationem. Vel illi qui elevati sunt in superbia, et relictis coelestibus, terrena concupierunt; quibus dicitur: Sicut homines moriemini: isti a Deo Abrahae, vel apostolis ejus, sunt judicandi. Nos vero oremus Dominum, ut, deposito omni tumore superbiae, ita illi conjungamur in hoc saeculo; ut in judicio a sinistra parte disjuncti, non inveniatur in nobis quod damnet in poenam; sed quod pietate multiplici provehat ad coronam.
 
 ### PSALMUS XLVII.
 
 
-[0963D] {#pl.26.0963d}
+[963D] {#pl.26.963d}
 PSALMUS XLVII.
 Psalmus cantici Filiis Core, secunda sabbati. Per psalmum, opus vel praedicatio intelligitur. Per canticum, scientia et laus. Filii Core, sancti apostoli, vel martyres. Prima Sabbati, fecit lucem; secunda sabbati, fecit firmamentum. Lucem, angelos; firmamentum, homines. Habet inde aliquid in novo Testamento. Prima Sabbati, resurrexit lux Christus. Unde dicit in Evangelio: Erat lumen verum, quod illuminat omnem hominem venientem in hunc mundum (Joan. I) . Secunda Sabbati, firmata est Ecclesia in fide, quando dixit Dominus: Et super hanc petram aedificabo Ecclesiam meam (Matth. XVI) . Psalmus totus circa sanctam plebem, totus circa Ecclesiastica mysteria commoratur.
 
 
-[0964A] {#pl.26.0964a}
+[964A] {#pl.26.964a}
 Magnus Dominus et laudabilis nimis. Vox Ecclesiae. Magnus dicitur, non comparatione, sed pro magnitudine gloriae suae. Quasi interrogaretur, ubi magnus, ubi laudabilis? Respondet: In civitate Dei nostri. Anima sancta, cujus cives atque domestici, boni actus intelliguntur. In monte sancto ejus. In assumpto Dominici hominis corpore.
 
 
-[0964B] {#pl.26.0964b}
+[964B] {#pl.26.964b}
 Fundatur exsultatione universae terrae. Terram quae prius peccatis et maledictionibus subjacebat, ascensione sua occupavit, atque in ea credulitatis suae exsultationem ac laetitiam dilatavit. Vel fundata fuit, et est Ecclesia, in toto mundo in fide. Mons Sion, latera aquilonis, civitas Regis magni: Ad hunc montem, id est, ad Christum Dominum, accesserunt duo populi ex Sion: unus de lateribus aquilonis, qui est ex praeputio, alter ex circumcisione. Christus ergo Dominus, qui est pax nostra, abstulit maceriam inimicitiae de medio, et fecit utraque unum: et collocavit in Ecclesia sua, quae est civitas Regis magni, hos populos per fidem. Vel mons Sion: hoc est, sancta Ecclesia. De latere aquilonis: quia de malis est congregata. Unde dictum est: Ab aquilone exorientur mala quae sunt super terram. Hic aquilo diabolus, cui dicitur: Veni, aquilo, perfla hortum meum (Cant. IV) : hoc est, Ecclesiam tentationibus. Unde Apostolus dicit: Oportet haereses esse, ut qui probati sunt, manifesti fiant in vobis (I Cor. XI) . Vel, civitas Regis magni: hoc est, sancta Ecclesia.
 
 
-[0964C] {#pl.26.0964c}
+[964C] {#pl.26.964c}
 Deus in domibus ejus cognoscetur cum suscipiet eam. Suscepit eam per gratiam. Cognoscitur autem in gradibus ejus, id est, in apostolis, vel reliquis praedicatoribus: per quos Ecclesiae fides annuntiata est. Gratia enim sumus salvati per fidem: et hoc non ex nobis. Dei donum est, ut nemo de se glorietur. Vel, in domibus, id est: in sancta Ecclesia. Cum suscipiet eam, in fide; quia antea inter malos erat.
 
 
-[0964D] {#pl.26.0964d}
+[964D] {#pl.26.964d}
 Quoniam ecce reges terrae congregati sunt. Principes saeculi, quorum regnum in cultu idolorum atque daemoniorum erat. Ex lateribus aquilonis, id est, diaboli accedentes. Vel, congregati sunt, et convenerunt in unum, id est, in unitatem Ecclesiae. Convenerunt in unum. Lapidem summum angularem in fundamento fundatum.
 Ipsi videntes sic admirati sunt. Gloriam ac potentiam Redemptoris. Vel virtutes Apostolorum admirati sunt, et commoti sunt de infidelitate ad fidem. Conturbati sunt et commoti sunt, tremor apprehendit eos. A conscientia delictorum: quia dictum est: A timore tuo concepimus et peperimus spiritum salutis (Isa. XXVI) .
 
 
-[0965A] {#pl.26.0965a}
+[965A] {#pl.26.965a}
 Ibi dolores ut parturientis: in spiritu vehementi. Cum corpora exercere per abstinentiam coeperint: in spiritu fortissimo, id est, sancto. Conterens naves Tharsis. Humilians superbiam gentium: quia Tharsis, in principio suo, a navigatione negotiatorum superba ac praecellens facta est. Ideo hic comparantur huic navigio, qui in hujus saeculi fluctibus circumferuntur omni vento luxuriae atque vanitatis. Ipsi nunc in ea credentes dicunt:
 Sicut audivimus. Per prophetas. Sic vidimus in civitate Domini virtutum, in civitate Dei nostri: Deus fundavit eam in aeternum. Vidimus in Evangelio, quae est civitas virtutum. Vidimus in Ecclesia, quae est civitas Dei in illo regno magno fundata.
 
 
-[0965B] {#pl.26.0965b}
+[965B] {#pl.26.965b}
 Suscepimus, Deus, misericordiam tuam in medio templi tui. In Ecclesia tua suscepimus sanctum Spiritum, sicut et illi prius super quos in Actibus apostolorum est effusus.
 Secundum nomen tuum, Deus, sic et laus tua in fines terrae. Cum, accepto Spiritu sancto, cunctarum gentium locuti sunt linguis. Sed et in amplitudine fidelis populi semper tua laudatio commoratur. Justitia plena est dextera tua. In his qui in judicio in dextera parte sunt collocandi.
 Laetetur mons Sion. Ecclesia in Christo. Et exsultent filiae Judae. Animae confessorum: quia Judas, confessio interpretatur. Propter judicia tua, Domine. Quia custodierunt ea ut poenitentiam agerent. Vel, judicia tua, judicia Dei occulta: quia reprobati sunt Judaei, et electae sunt gentes in fide.
 
 
-[0965C] {#pl.26.0965c}
+[965C] {#pl.26.965c}
 Circumdate Sion. Id est, defendite Ecclesiam in credulitate vestra. Et complectimini eam. In charitate. Narrate in turribus ejus. Laudem et gloriam Christi. Narrate, hoc est, praedicate. Turres, hi sunt principes Ecclesiae tuae: quia turris fortis est, et undique speculatur. Sic et sancti et fortes, et speculatores debent esse in gente humana.
 Ponite corda vestra in virtute ejus. Ne separemini a charitate quam docuit. Ponite, hoc est, intelligite. In virtute ejus, in charitate ejus: quia non solum docere, sed etiam quod praedicant, opere debent implere. Et distribuite domos ejus. O vos, Doctores Ecclesiarum, distribuite gradus ordinationum, canonice et sancte; non praemiis corrupti; non personarum acceptione per adulationem decepti. Ut enarretis in progenie altera. Non solum his qui credunt, sed et his qui credituri sunt. Sed quid, inquis, enarremus.
 
 
-[0965D] {#pl.26.0965d}
+[965D] {#pl.26.965d}
 Quoniam hic est Deus noster in aeternum, et in saeculum saeculi, et ipse reget nos in saecula. Deus, quia per ipsum facti sumus. Rex, quia ab ipso regimur. Ipse enim lubricos et tortuosos gressus nostros direxit in se, qui est via pacis, et pax nostrae salutis.
 
 ### PSALMUS XLVIII.
@@ -2552,48 +2551,48 @@ PSALMUS XLVIII.
 In finem, pro filiis Core, Psalmus. Filii Core, sancti apostoli vel martyres sunt. Istum psalmum Spiritus sanctus per prophetam in persona praedicatorum cantavit. Vel ideo iste psalmus, eo quod doceat mundi divitias cum vanis honoribus spernendas: cavendas etiam serpentis astutias, et omnem orbem ad audiendum Dei verbum instanter admonet dicens:
 
 
-[0966A] {#pl.26.0966a}
+[966A] {#pl.26.966a}
 Audite haec, omnes gentes: auribus percipite, qui habitatis orbem. Sapienter intelligite in spiritualibus auribus, quas Dominus ad audiendum elegit. In Evangelio autem cordis requirit, unde Deus auditur. Qui habitatis orbem, id est, corpora vestra.
 Quique terrigenae et filii hominum; in unum dives et pauper. Intelligendum est quod omnes habitatores terrae ad audiendum Dei verbum vocat: scilicet ut nulli hominum occultentur divina, vel judicia, vel mandata. Vel simul, in unum dives et pauper: hoc est, servus et liber. Vel, pauper: unde dixit: Beati pauperes spiritu: quoniam ipsorum est regnum coelorum (Matth. V) .
 
 
-[0966B] {#pl.26.0966b}
+[966B] {#pl.26.966b}
 Os meum loquetur sapientiam. Loquetur illam sapientiam quae occulta est ab hujus saeculi sapientibus, et revelata est parvulis, hoc est, ut cognoscant parvuli Ecclesiae, quia Christus est sapientia Patris; de quo omnes prophetae loquuntur. Vel, os meum loquetur sapientiam: id est, Christum quem praedicat Ecclesia. Et meditatio cordis mei prudentiam. Semper in corde meditabar, ut relinquentes homines stolidam vanitatem, Christi prudentiam sequerentur.
 Inclinabo in parabolam aurem meam. Quia scit propheta Christum Dominum venturum in mundum, qui in similitudine loquatur: ideo se ad audiendum praeparat, id est, spiritualiter ad intelligendum. Vel inclinabo aurem cordis ad humilitatem. In parabola, id est, in similitudine intelligam. Aperiam in psalterio propositionem meam. Hoc propono, ut quod ille decalogus praedixit, si custodiatur, coelestia regna largiuntur. Vel quod proposui in corde, praedicabo in sermone et intelligam.
 
 
-[0966C] {#pl.26.0966c}
+[966C] {#pl.26.966c}
 Cur timebo in die mala. In die judicii. Iniquitas calcanei mei circumdabit me. Quia in calcaneo quisquis peccaverit, labitur. Sed et iniquitas calcanei, originale peccatum accipitur ex Adam: ut dictum est ad mulierem: Inimicitias ponam inter te et serpentem, et semen tuum, et semen illius (Genes. V) . Tu observabis, id est, conteres caput suum, et ipse calcaneum tuum.
 
 
-[0966D] {#pl.26.0966d}
+[966D] {#pl.26.966d}
 Qui confidunt in virtute sua, et in multitudine divitiarum suarum gloriantur. Isti labuntur in calcaneo: quia per illum non incedunt qui est via, veritas et vita, vel, qui confidunt in virtute sua: quique in abundantia divitiarum suarum gloriantur.
 Frater non redemit, redimet homo. Si Christus non redemit, qui se fratrem dixit apostolorum, et resurgendo factus est primogenitus resurgentium: non redimet Adam, quia primus homo mortuus non resurrexit. Nam frater noster Christus est Deus et homo, qui nos redemit. Vel quod non redemit Moyses, redemit Christus. Non dabit Deo placationem suam. Qui non agit poenitentiam, per quam placatus Deus.
 
 
-[0967A] {#pl.26.0967a}
+[967A] {#pl.26.967a}
 Et pretium redemptionis animae suae. Non fecit eleemosynam per quam peccata delentur. Laboravit in aeternum. In tormentis perpetuis positus. Et vivet in finem. Quia non interficitur, sed semper reparatur ad poenam.
 Non videbit interitum. Non intelligit imminere sibi mortem. Cum videris sapientes morientes. Si viderit hominem sapientem in Deo ab hoc mundo migrare, dicit: Quid huic jejunia? quid castitas? quid eleemosynae profuerunt? Nonne et ipse mortuus est? Tale quidam et Redemptori nostro Judaei insultantes, dicebant: Numquid tu major es patre nostro Abraham qui mortuus est, et prophetae mortui sunt (Joan. VIII) ? Simul insipiens et stultus peribunt, et relinquent alienis divitias suas. Insipiens est, qui Dei notitiam habere contemnit: de quo Apostolus ait: Omnis ignorans ignorabitur. Stultus vero est qui in divitiis et non in Deum sperat. Perdunt ergo ambo divitias: quia ibi congregant, ubi fures effodiunt et furantur (I Cor. XIV) .
 
 
-[0967B] {#pl.26.0967b}
+[967B] {#pl.26.967b}
 Sepulcra eorum domus illorum in aeternum. Tabernacula eorum in progenie et progenie. Haec illis erit perpetua habitatio: quia non resurgent, ut habeant aeternam vitam: sed ut damnentur in poena.
 Vocaverunt nomina sua, in terris suis. Saepe enim pagani super defunctorum epulantes sepulcra, atque in nomine eorum qui mortui sunt bibentes, inania cum quodam modulamine cantant: sed nihil prodest in inferno damnatis.
 
 
-[0967C] {#pl.26.0967c}
+[967C] {#pl.26.967c}
 Homo cum in honore esset, non intellexit. Esse se ad imaginem Dei formatum. Comparatus est jumentis insipientibus, et similis factus est illis. Deposita forma coelesti, factus est in similitudinem insipientium jumentorum.
 Haec via illorum scandalum ipsis. Quia de judicio ad poenam eos deducit: Et postea in ore suo complacebunt. Sed nihil proficit confessio in inferno.
 Sicut oves in inferno positi sunt: mors depascet eos. Merito a morte depascuntur, qui Christum noluerunt habere pastorem.
 Et dominabuntur eorum justi in matutino. In resurrectione. Et auxilium eorum veterascet in inferno. Habuerunt divitias, sed cum descenderent in infernum, evanuerunt. A gloria sua. Quia non quaesierunt gloriam Christi, qui nunc de se loquitur.
 
 
-[0967D] {#pl.26.0967d}
+[967D] {#pl.26.967d}
 Verumtatem Deus redimet animam meam de manu inferi cum acceperit me. Homo Deus non rapinam arbitratus est esse se aequalem Deo: sed semetipsum exinanivit, formam suscipiens servi. Suscepta etiam morte, resuscitatus paterna virtute, hominem qui corruerat reparavit.
 Ne timueris cum dives factus faerit homo, et cum multiplicata fuerit gloria domus ejus, etc. Dives effectus est Judas proditor vendendo Magistrum: sed nihil pretii quod assumpserat, secum cum moritur deportavit. Sic ergo nunc unusquisque, oppresso paupere, dives efficitur et multiplicatur. Noli timere; cito praeterit, et nihil secum de his quae rapuerat, tollit: Domino in Evangeliis sic dicente: Stulte, hac nocte animam tuam repetent a te, quae autem parasti cujus erunt (Luc. XIII) ?
 
 
-[0968A] {#pl.26.0968a}
+[968A] {#pl.26.968a}
 Quia anima ejus in vita ipsius benedicetur. Benedicitur a stultis propter potentiam: sed victus affluentia ac potus, proferunt non de bene vivente, sed de bene pascente sententiam. Sed non haec excusant a poena. Confitebitur tibi cum benefeceris ei. Tunc gratias agit, quando aliquid lucri conquirit.
 Et introibit usque ad progenies patrum suorum: in aeternum non videbit lumen. Magis in divitiis quam in Deo speravit, sicut parentes ejus: ideoque de eo dicitur: Ejicite eum in tenebras exteriores, ibi erit fletus et stridor dentium (Matth. XVI) .
 Homo cum in honore esset, non intellexit: comparatus est jumentis insipientibus, et similis factus est illis. Non cognovit, quia haec omnia ei a Deo fuerant attributa: idcirco insipientia ejus jumentis insensibilibus comparatur. Nos vero deprecemur Dominum, ut ipse nobis tribuat intellectum, ut dum ea quae videntur, abjiciamus: illa quae non videntur, adipisci mereamur.
@@ -2601,306 +2600,306 @@ Homo cum in honore esset, non intellexit: comparatus est jumentis insipientibus,
 ### PSALMUS XLIX.
 
 
-[0968B] {#pl.26.0968b}
+[968B] {#pl.26.968b}
 PSALMUS XLIX.
 Psalmus Asaph. Asaph interpretatur, congregatio. Psalmus discernit justos ab impiis, coelestes a terrenis, sanctos a peccatoribus protestatur. In quo non propheta se locutum, sed ipsum Dominum pronuntiat, dicens:
 Deus deorum Dominus locutus est. Deus in Trinitate, Pater, et Filius, et Spiritus sanctus, unus Deus: deorum Deus: quia credentes deos voluit nuncupari. Dedit enim eis potestatem filios Dei fieri: his qui credunt in nomine ejus (Joan. I) . Dominus autem est: eo quod omnium dominantium dominetur. Et utique ipse qui dudum in patriarchis loquebatur atque prophetis, ipse nunc loquitur. Et quid, inquis, loquitur? Et vocavit terram. Non partem aliquam; sed audi quid adjecit:
 
 
-[0968C] {#pl.26.0968c}
+[968C] {#pl.26.968c}
 A solis ortu usque ad occasum. Nihil reliquit, quod non sua vocatione faceret dignum. Ex Sion species decoris ejus. Quae est fides atque credulitas quae ex Sion incipit. Unde Dominus in Evangeliis: Oportebat enim haec Christum pati et resurgere a mortuis tertia die, et praedicari in nomine ejus poenitentiam et remissionem peccatorum in omnes gentes: incipientibus ab Jerusalem, quae est Sion (Luc. XXIV) .
 
 
-[0968D] {#pl.26.0968d}
+[968D] {#pl.26.968d}
 Deus manifeste veniet. Non occultus. Vel, Deus manifeste veniet: hoc est, in die judicii, quia omnis homo eum videbit: ut in Apocalypsi ait: Et videbit eum omnis oculus (Apoc. I) . Deus noster et non silebit. Quia ad judicandum veniet: juxta illud: Tacui, numquid semper tacebo (Isai. XLII) ? Modo tacet, tamen et si tacet judicio, non tacet mandato. In primo adventu tacuit, quia humilis apparuit.
 Ignis in conspectu ejus ardebit. Duplicem hic ignis intelligitur habere virtutem. Illuminat enim, et exurit. Gaudeant justi: quia illuminantur ex eo. Timeant peccatores, qui exurendi sunt ab eo. Et incircuitu ejus tempestas valida. Quae flagellat et corrigit peccatores, triticumque secernit a paleis. Et quos ignis exurit, tempestas involvit. Et in alio loco dicit: Purgabit aream suam, et congregabit triticum in horreum: paleas autem comburet igni inexstinguibili (Luc. V) .
 
 
-[0969A] {#pl.26.0969a}
+[969A] {#pl.26.969a}
 Et vocavit coelum desursum. Apostolos vel reliquos sanctos, qui despectis terrenis, quae sursum sunt sapiunt. Et terram discernere populum suum. Discernit autem et terrenos, ut cum coelestes ponuntur ad dexteram, hi ad sinistram collocentur. Vel discernet populum suum, in futuro judicio quando dicturus erit: Ite, maledicti, in ignem aeternum. Et ad sanctos: Ite in vitam aeternam (Matt. XXV) .
 Congregate illi sanctos ejus. O quam mirabiliter haec Evangelio sancto conveniunt! Dominus enim post dispensationem finis, audit quid dicit: Mittet filius hominis angelos suos cum tuba et virtute magna, et congregabunt electos ejus a quatuor ventis, a summo coelorum (Matt. XXIV) . Et hic dicit: Congregate illi omnes sanctos ejus. Intelligite ergo per haec, unum veteris novique Testamenti esse dispositorem.
 
 
-[0969B] {#pl.26.0969b}
+[969B] {#pl.26.969b}
 Qui ordinant testamentum ejus super sacrificia. In quorum miserationibus Deus super omnibus sacrificiis delectatur. Vel ordinant, praedicant et implent Testamentum novum super vetus, quia transeunt vetera, et ecce facta sunt omnia nova (II Cor. V) .
 Et annuntiabunt coeli justitiam ejus. Evangelistae, vel lex Moysi. Quoniam Deus judex est. Qui separare facit bonos a malis. Vel coeli, sancti: annuntiabunt, praedicabunt: ut illud, Coeli enarrant gloriam Dei (Psal. XVIII) . Justitiam ejus, mandata ejus. Quoniam Deus judex est: quia ipse est judex vivorum et mortuorum. Et advocatus noster est, et judex est, et Deus noster est.
 
 
-[0969C] {#pl.26.0969c}
+[969C] {#pl.26.969c}
 Audi, populus meus: et loquar tibi, Israel. Vox Dei Patris, ad populum Judaicum loquitur. Audi, populus meus. Aurem cordis requirit: unde ait propheta: Audiam quid loquatur in me Dominus Deus (Psal. LXXXIV) . Et alibi: Audi, Israel: Dominus Deus tuus, Deus unus est (Deut. VI) . Vel accipe aures audiendi, ut intelligas, Israel. Et testificabor tibi. Si mente spirituali perspexeris. Vel testificabor tibi, id est, per patriarchas et prophetas, sicut dixit: Ego sum qui sum (Exod. V) . Quoniam Deus, Deus tuus ego sum. Deus sum, omnipotentia; tuus sum autem Deus, per gratiam: non simulacra muta et surda, quae hactenus veneratus es. Vel ego sum, qui semper sum ipse.
 
 
-[0969D] {#pl.26.0969d}
+[969D] {#pl.26.969d}
 Non in sacrificiis tuis arguam te. Quia corde contrito delector. Holocausta autem tua in conspectu meo sunt semper. Si odorem rectae orationis, tamquam suavitatis incensum, ad me usque direxeris.
 Non accipiam de domo tua vitulos: neque de gregibus tuis hircos. Ista enim sprevi: quia sanguis veri agni effusus est pro peccatis populi mei. Vel, non accipiam de domo tua vitulos: id est, incontinentes et superbos. Neque de gregibus tuis hircos: Hircos, qui foetidi sunt in peccato.
 Quoniam meae sunt omnes ferae silvarum, jumenta in montibus et boves. Irrationabiles et diversis montibus vacantes homines: quos oportet vocatione Filii Dei salvos fieri.
 
 
-[0970A] {#pl.26.0970a}
+[970A] {#pl.26.970a}
 Cognovi omnia volatilia coeli. Sive haereticos, sive divites hujus mundi, qui per mundanam superbiam et irrationabilem scientiam extolluntur. Et species agri mecum est. Quia ubi voluero, rerum omnium copia, vel diffunditur, vel negatur. Vel species agri mecum est: virtus sanctae Ecclesiae. Volatilia coeli quae mihi offers, turtures et columbas, ego tibi dedi, et omnia antequam fiant, apud Deum vivunt: et quali loco essent, et quali tempore venerint, et in pondere, et in mensura omnia apud Deum sunt: ut ait in Evangelio: Nam et capilli capitis vestri omnes numerati sunt (Luc. XII) . Vel, volatilia coeli, sancti angeli.
 Si esuriero, non dicam tibi. Esurire Dei est, non in escis corruptibilibus, sed ut faciat quis voluntatem ejus: sicut ipse ait in Evangelio: Meus cibus est, ut faciam voluntatem Patris mei (Joan. IV) . Ergo tacet Christus suam esuriem: quia exspectat peccatores ad poenitentiam. Meus est enim orbis terrae, et plenitudo ejus. Totus mundus. Vel, orbis terrae, sancta Ecclesia. Ac si diceret, suo eam esse sanguine redemptam.
 
 
-[0970B] {#pl.26.0970b}
+[970B] {#pl.26.970b}
 Numquid manducabo carnes taurorum, aut sanguinem hircorum potabo? Vetera hic sacrificia evacuanda esse declarat: ideoque in moribus bonis sacrificium requirit: dicens.
 Immola Deo sacrificium laudis, et redde Altissimo vota tua. Hoc est sacrificium acceptabile: hoc est holocaustum pingue: ut laudetur Deus ab homine quem creavit, quem redemit: cui et regnum coeleste promittit. Vel vox prophetae admonet sanctos, immolare spiritualiter, et vota reddere, ut ait: In me sunt, Deus, vota tua: quae reddam laudationes tibi.
 
 
-[0970C] {#pl.26.0970c}
+[970C] {#pl.26.970c}
 Invoca me in die tribulationis tuae, etc. Tentamur, ut probemur: perseveremus in fide, invocemus in tribulatione: magnificemus eum cum fuerimus a periculis liberati.
 Peccatori autem dixit Deus: quare tu enarras justitias meas, et assumis testamentum meum per os tuum? Audiant haec doctores vel episcopi Ecclesiarum: qui peccata populorum resecant praedicando. Unde sanctus Paulus dicit: Manifesti sunt qui praeceptum Christi non sustinuerunt (I Tim. V) , id est, non implent in opere quod praedicant. Unde Dominus dixit apostolis: Quae dixerint vobis facite: secundum opera vero illorum nolite facere (Matt. XXIII) .
 
 
-[0970D] {#pl.26.0970d}
+[970D] {#pl.26.970d}
 Tu vero odisti disciplinam, et projecisti sermones meos retrorsum. Quae praedicabas in Ecclesia, non custodiebas in vita.
 Si videbas furem, currebas cum eo, et cum adulteris portionem tuam ponebas. Cucurristi cum fure, participatus es adultero, quando eis, vel in adulatoriis laudibus, vel in consentaneis voluptatibus es adjunctus. Quod dixit superius, portionem tuam ponebas, id est, portionem quam cum Deo et angelis habere debueras, ponas illam in inferno.
 Os tuum abundavit malitia, et lingua tua concinnabat dolos. Illo male agente: tu nequiter ac dolose bene agere collaudabas. Vel, lingua tua concinnabat dolum, id est, Judas contra Christum. Os suum abundavit nequitia, quando consilium fecit cum Judaeis, ut eum crucifigerent.
 
 
-[0971A] {#pl.26.0971a}
+[971A] {#pl.26.971a}
 Sedens adversum fratrem tuum loquebaris, et adversus filium matris tuae ponebas scandalum. Filius dicitur Christus: quia de synagoga processit. Vel Judas frater Domini dicitur, ut ait propheta: Narrabo nomen tuum fratribus meis (Ps. XXI) . Vel aliter: Fratres, fortiores sancti: filii, simpliciores. Unde sanctus Paulus dixit: Nos qui firmiores sumus, debemus infirmiores fratres sustinere (Rom. XV) . Sedens adversus fratrem tuum loquebaris: qui tibi in baptismo est renatus. Et adversus filium matris tuae ponebas scandalum: quem Ecclesia Dei sicut teipsum per fidem exhibuit Christo. Haec fecisti, et tacui. Quia examinanda ea in futuro judicio reservavi. Et tacui: quia non statim vindicavi, sed sustinui.
 
 
-[0971B] {#pl.26.0971b}
+[971B] {#pl.26.971b}
 Existimasti, inique, quod ero tui similis. Dum non vindico in praesenti: arbitratus es ea mihi placere, sicut tibi placent tua mala et aliorum. Arguam te. Cum in sinistra parte sedis fueris collocatus, in futuro judicio. Et statuam illa contra faciem tuam. Ut his confusus damneris in morte perpetua, hoc est, per illa mandata quae non custodisti: vel tua peccata, et aliorum, quae post te reliquisti, ut illud: Quia si non annuntiaveris iniquo iniquitatem suam, sanguinem ejus de manu tua requiram (Ezech. III) . Utinam nos in hoc saeculo poneremus ante nos peccata nostra: et non Deus ea in judicio statueret ante faciem nostram: ubi jam non castigatio, sed judicium mortis accedit.
 
 
-[0971C] {#pl.26.0971c}
+[971C] {#pl.26.971c}
 Intelligite nunc haec qui obliviscimini Deum. Vox prophetae admonet unumquemque, ut non ponat Dominum in oblivione, nec sua mandata (Job. II) . Ne quando rapiat, et non sit qui eripiat. Ne quando rapiat, ad mortem vel ad diem judicii: unde dixit: Et non est qui de manu tua possit eruere. Vel rapit ille: hoc est, in mortem praecipitat obliviscentes se, et nemo eripere potest:
 Sacrificium laudis honorificabit me. Quia de omni bono quod sancti faciunt, Deus honoratur. Unde dixit Paulus: Omnia quaecumque facitis in verbo aut in opere: omnia in gloriam Dei facite (I Cor. X) , ut et in Evangelio: Ut videant vestra opera bona, et glorificent Patrem vestrum, qui est in coelis (Matt. V) . Ob hoc me honorat ille coram angelis: quia ego eum honorificavi coram hominibus in sacrificiis laudis; implevitque quod in Evangeliis est locutus: Qui me confessus fuerit coram hominibus, ego eum confitebor coram Patre meo et angelis ejus (Luc. XII) . Et illic iter est. Christi iter per opera Sanctorum est. In quo ostendam illi salutare Dei. Salutaris Dei Patris, Filius est. In hoc sacrificio indicat viam, quae ducit ad vitam, id est, ad Christum. Qui nobis praestare dignetur, ut discreti a paleis, impleti fructu sanctificationis offeramus ei sacrificium laudis, ut ipso illuminante, intelligere mereamur viam nostrae salutis. Amen.
 
 ### PSALMUS L.
 
 
-[0971D] {#pl.26.0971d}
+[971D] {#pl.26.971d}
 PSALMUS L.
 
 
-[0972A] {#pl.26.0972a}
+[972A] {#pl.26.972a}
 In finem, Psalmus David, cum venit ad eum Nathan propheta: quando intravit ad Betsabee. Iste quinquagesimus psalmus vocem continet poenitentis personae: ostendens, ut qui ceciderit in crimine, confitendo mala sua, redeat ad salutem.
 Miserere mei, Deus, secundum magnam misericordiam tuam. Confiteor immensam miseriam: ideo peto magnam misericordiam. Quia qui se miserum putat esse de suis peccatis: cum illo facit Deus misericordiam magnam. Quia minor misericordia est hic in praesenti, hoc est, quia homo cum non esset, ex nihilo creavit illum Deus ut esset, et regit, et gubernat. Major misericordia dicitur: quando ipsum hominem quem creavit, in futuro remunerat. Et secundum multitudinem miserationum tuarum, etc. Confugio ad miserationes tuas, ut gravibus vulneribus theriacam remissionis infundas. Miserationum, dicit: quia multa sunt peccata mea, et miserationes tuae multae (Ps. LXVIII) . Unde dicit propheta in alio loco: Miserationes tuae multae sunt, Domine.
 
 
-[0972B] {#pl.26.0972b}
+[972B] {#pl.26.972b}
 Amplius lava me ab iniquitate mea, et a peccato meo munda me. Expeto ut abluas fonte misericordiae: quia non vis in aeternum peccati vulnera reservare: Ac si dicat: Tu potes plus mihi remittere, quam ego intelligam rogare.
 Quoniam iniquitatem meam ego cognosco. Ante faciem enim meam eam pono. Si tu pronuntias in confessione tua peccata, Deus ignoscet tibi. Et peccatum meum contra me est semper. Quia mea peccata a tuae bonitatis divitiis separant. Quia non trado illud in oblivionem, propono illud semper ante oculos meos. Quia si tu ponis illud ante te: Deus illud non ponit ante se.
 
 
-[0972C] {#pl.26.0972c}
+[972C] {#pl.26.972c}
 Tibi soli peccavi, et malum coram te feci. Tibi enim delinquit quisque cum peccaverit: quia tu solus sine peccato es: dicente Apostolo: Est Deus verax, omnis autem homo mendax (Rom. III) . Vel dicit David: Ego peccavi, et tu solus sine peccato es, sicut dicit Isaias: Qui peccatum non fecit; nec inventus est in ore ejus dolus (Isa. LIII) . Vel illud: Quis arguet me de peccato (Joan. VIII) ? Et item dicit: Venit princeps mundi hujus, et in me non invenit quidquam (Joan. XIV) . Ut justificeris in sermonibus tuis, et vincas cum judicaris. Quia tu rectum judicium judicas. Propter nos transgressores et peccatores ille fuit judicatus, et damnatus. Unde dictum est: Justus ab iniquis judicatus est. Sed ille in futuro judicio erit alios judicaturus et condemnaturus. Justificatus es, Domine Jesu, in sermonibus tuis: cum ductus pro populi peccatis ad mortem, non est inventus dolus in ore tuo. Vicisti judicatus: cum in te nihil dignum morte princeps tenebrarum invenit. Consuetudo prophetae est, ut acta pro agendis loquatur.
 
 
-[0972D] {#pl.26.0972d}
+[972D] {#pl.26.972d}
 Ecce enim in iniquitatibus conceptus sum, et in peccatis concepit me mater mea. Hic versiculus totius generis humani casum exponit, sicut in Job: Nec si unius diei sit super terram, potest esse mundus a sorde peccati (Job. XV et XXV) . Concipitur autem et nascitur in originali peccato, quod ex Adam trahitur, sed baptismo per gratiam Christi purificatur. Vel, ut justificeris in sermonibus tuis, et vincas cum judicaris. Hunc locum diligentius in Epistola ad Romanos Paulus edisserit: quod Deus cum possit de nobis judicis auctoritate discernere, non hoc facit, sed nobiscum vult judicari, ut magis justitia appareat judicantis (Rom. III) . In peccatis concepit me mater mea. Obscurus locus et altius retractandus.
 
 
-[0973A] {#pl.26.0973a}
+[973A] {#pl.26.973a}
 Ecce enim veritatem dilexisti. Cum per prophetam peccantem famulum increpasti, veritatem dilexisti. Veritas Christus est: quia Pater diligit Filium suum, vel diligit confessionem ex ore peccatoris. Incerta et occulta sapientiae tuae manifestasti mihi. Hoc est, quod in alio loco ait: Revela oculos meos, et considerabo mirabilia de lege tua (Psal. CXVIII) . Incertum et abditum mihi erit, si remittis tale facinus. Sed manifestum est: cum ignoscere dignatus es delinquenti. Sapientiae enim tuae est, ut prius increpes, sic remittas. Nam et Ninivitis occulta erat sapientia pietatis tuae, cum dicerent: Quis scit si convertatur Deus a furore suo, et non peribimus (Jon. III) ? Vel Deus per Nathan prophetam incerta et occulta manifestavit: id est, narravit David, quando dixit: dimissum est peccatum tuum, sicut Ninivitae conversi sunt de malo in bonum, per praedicationem Jonae.
 
 
-[0973B] {#pl.26.0973b}
+[973B] {#pl.26.973b}
 Asperges me, Domine, hyssopo, et mundabor. Sicut enim hyssopus terrenus curandis pulmonibus aptus est, ut avertat inflationem: ita coelesti quis respersus hyssopo: id est, humilitate cordis, ab omni superbiae malignitate purgatur. Lavabis me, et super nivem dealbabor. Ut quia peccata mea sunt phoeniceo similia, quasi nix dealbentur. Tu, inquam, Domine, potens es peccatum piceum in lacteum candorem transferre: fuliginosumque hebenum in crystalli fulgorem convertere. Vel, lavabis me: hoc est, per poenitentiam et baptismum. Et super nivem dealbabor, sicut dixit Isaias: Si fuerint peccata vestra sicut phoeniceum, velut nivem dealbabor (Isai. I) .
 
 
-[0973C] {#pl.26.0973c}
+[973C] {#pl.26.973c}
 Auditui meo dabis gaudium et laetitiam. Cum jacens in infirmitate peccati, audire meruero: Homo, dimissa sunt tibi peccata tua. Vel auditui dicit: quando dixit: Nathan, dimissum est peccatum tuum, Et exsultabunt ossa humiliata. Id est, virtutes quae prius fuerant peccatis humiliatae. Vel aeternitas spei meae, quae, peccante me, humiliata fuerat: te indulgente persultat.
 
 
-[0973D] {#pl.26.0973d}
+[973D] {#pl.26.973d}
 Averte faciem tuam a peccatis meis. Nec ea sic aspicias ut revertantur in commemorationem tuam. Averte faciem tuam. Ac si dicat; ne videas, nec recorderis illa. Et omnes iniquitates meas dele. Praeteritas, praesentes atque futuras.
 Cor mundum crea in me, Deus. Quo te videam. Sicut rogabat David: ita et unusquisque debet facere. Cor mundum crea in me, Deus. Propterea rogabat, ut mundus fieret a peccato. Et spiritum rectum innova in visceribus meis. Quo te recte confitear. Vel, spiritum rectum, ad videndum et discernendum: sicut antea rectus fuit in me.
 
 
-[0974A] {#pl.26.0974a}
+[974A] {#pl.26.974a}
 Ne projicias me a facie tua. Sicut Cain, ut exsul a te efficiar. A facie tua: id est, a praesentia tua. Et spiritum sanctum tuum ne auferas a me: Sed ab eo consumptis delictis, tuo statuas conspectui. Spiritum sanctum tuum ne auferas a me: id est, spiritum prophetiae.
 Redde mihi laetitiam salutaris tui. Christi tui illam exsultationem quam in eo habui prius quam peccaverim. Salutaris Dei Patris, Christus est. Ac si dicat: sicut antea praevidebam per spiritum, Christum in carne venturum: et modo sic faciam. Et spiritu principali confirma me. Ut ipse in me: et non vitia principentur. Tu vero qui legis sanctam Scripturam: sanctam hic Trinitatem intellige. Vel, confirma me, in regno. Spiritum rectum: hoc est, innovando Spiritum sanctum: hoc est, spiritum prophetiae. Spiritum principalem, Patrem. Spiritum rectum, Filium: Spiritum sanctum, Spiritum sanctum.
 
 
-[0974B] {#pl.26.0974b}
+[974B] {#pl.26.974b}
 Docebo iniquos vias tuas: et impii ad te convertentur. Ut declinantes a viis pravis, poenitentiam agentes misericordiam consequantur, sicut et ego a te misericordiam consecutus sum. Docebo iniquos vias tuas: et impii ad te convertentur: hoc est, ponam meipsum, ut meum exemplum alii imitentur.
 Libera me de sanguinibus, Deus. De peccatis multis: de quibus et Paulus ait: quia caro et sanguis regnum Dei non possidebunt (I Cor. XV) . Deus salutis meae. A quo post peccatum vivificor. Quia alius nullus potest hoc facere. Et exsultabit lingua mea justitias tuas. Per quas punito in me peccato, misericordiam praebuisti. Vel praedicabit mea lingua mandata tua.
 
 
-[0974C] {#pl.26.0974c}
+[974C] {#pl.26.974c}
 Domine, labia mea aperies: et os meum annuntiabit laudem tuam. Si aperias os meum sicut Moysi quondam: ego praeconabo quia sanctus, quia pius, quia misericors es. Vel clausa erant per peccatum: nec locus erat, nec tempus, nec persona, nec exemplum poterant dare: quia non est pulchra laus in ore peccatoris.
 Quoniam si voluisses sacrificium, dedissem utique, holocaustis non delectaberis. Audiant Judaei sacrificia sua cessasse: intelligant etiam per alium prophetam Deum loquentem: Sabbata, holocausta neomeniasque vestras odivit anima mea (Isai. I) . Quid ergo tu, homo, offeres? Audi quid subjecit:
 
 
-[0974D] {#pl.26.0974d}
+[974D] {#pl.26.974d}
 Sacrificium Deo spiritus contribulatus: cor contritum et humiliatum Deus non spernit. Merito inter reliquas beatitudines Evangelicas, beatitudo haec continet principatum. Beati, inquit, pauperes spiritu, quoniam ipsorum est regnum coelorum (Matt. V) . Qui non in vanitatibus saeculi inflantur: sed a Deo accipiunt spiraculum vitae: atque contritionem anxii cordis in eum refundunt, qui pro nobis humilis factus est. Vel multi habent cor contritum, sed non habent humiliatum: quia plangunt quod fecerunt: et postea ad ipsum reverti desiderant, quod antea fecerunt: et de praeterito nolunt poenitere.
 Benigne fac, Domine. Hoc est, placitam fac spem nostram. In bona voluntate tua, Sion. Qua te contemplamur. Et aedificentur muri Jerusalem. Munitiones fidei charitatisque illius quas in Ecclesia positi in te collocavimus.
 
 
-[0975A] {#pl.26.0975a}
+[975A] {#pl.26.975a}
 Tunc acceptabis sacrificium justitiae, oblationes et holocausta. Cum vel te pro nobis offers Patri: vel a nobis laudes et gratiarum accipis actiones. Vel, muri Jerusalem, virtutes animae, vel Ecclesiae. Tunc acceptabis sacrificium: id est, confessionem ex ore peccatoris. Oblationem: hoc est, laudationem, et holocausta. Tunc imponent super altare tuum vitulos. Altare, fides: quia quidquid offers, per fidem offerre debes: Vitulum, laudes, vel cogitationes, vel victimas, scilicet, ut meipsum offeram hostiam vivam, sanctam, placentem tibi. Nos quoque famuli tui supplices deprecamur, Domine Jesu Christe, ut pietatis consilio, magnis facinoribus nostris, immensam misericordiam largiaris: nosque per contritionem cordis humiliati, mactando vitia, jugulando delicta, dignum tibi acceptabileque praepares holocaustum. Amen.
 
 ### PSALMUS LI.
 
 
-[0975B] {#pl.26.0975b}
+[975B] {#pl.26.975b}
 PSALMUS LI.
 In finem, intellectus David, cum venit ad eum Doec Idumaeus, et annuntiavit Sauli, et dixit: Venit David in domum Achimelech. In Regnorum libro, et in ipso Hebraico Psalterio, Abimelech, scriptum est: sed quoniam beth et caph apud Hebraeos litterae, modico apice distinguuntur: ideo error facilius obrepsit. Abimelech interpretatur, regnum patris mei. David interpretatur, fortis manu. Venit in domum Abimelech: et Christus venit in regnum Judaeorum. Per Saul intelligitur mors: per David vita. Quid est quod mors persequitur vitam: nisi quod ab initio saeculi semper mors persequitur vitam nostram? Quia qui ista praesentia amant: persequuntur sanctam Ecclesiam: id est, illos qui coelestia diligunt. Psalmus vocem continet prophetae peccata Judaici populi exprobrantis: ad ipsum enim haec loquitur, dicens:
 
 
-[0975C] {#pl.26.0975c}
+[975C] {#pl.26.975c}
 Quid gloriaris in malitia? Cur monitis divinis obvians, prophetas interficis? Qui potens es in iniquitate. Nam cum ope Dei crescens, interficis prophetas ejus: hoc ad cumulum auxisti malitiae, ut ipsum Dominum traderes neci. Vel, quid gloriaris in malitia? hoc est Adam, et diabolus: quia quod Deus aedificavit, illi destruxerunt in semetipsis: imaginem Dei et angelorum. Qui potens es in iniquitate. Non in bonitate, sed in iniquitate.
 Tota die. Omne tempus vitae tuae in quo haec malitia usque ad effusionem Dominici sanguinis propagata est. Injustitiam cogitavit lingua tua. Cogitatio sapientium corde concipitur, et ore profertur. Nam in ore stultorum, cor eorum. Ac si diceret: Non tractavit corde, quod vomit ex ore: ideo haec ad cogitationem detulit linguae. Vel hic lingua pro corde ponitur: secundum illud: Tu dixisti in corde tuo, in coelum ascendam, super astra coeli ponam sedem meam, in monte testamenti, in lateribus aquilonis: ascendam super altitudinem nubium: similis ero Altissimo (Isai. XLI) . Sicut novacula acuta, fecisti dolum. Dolus est cum aliud agitur, aliud simulatur. Et novacula si assimilet agere vultus nitorem, et genas vulnere suo sauciet, dolum faciet. Quia cum ait acutam, indicavit dolo versutam. Sic et Judaei Dominum, quem colere debuerant, non solum non coluerunt: sed diversis dolis superare nitentes, interfecerunt. Vel aliter: Novacula, persecutores intelliguntur: quia novacula capillum incidit: sed per capillum superfluitas divitiarum intelligitur. Sicut novacula acuta, fecisti dolum. Ille facit dolum, qui in negotio circumvenit fratrem suum. Unde Paulus ait: Nemo circumveniat, aut supergrediatur in negotio fratrem suum: quia de his omnibus vindex est Dominus (I Thess. IV) .
 
 
-[0976A] {#pl.26.0976a}
+[976A] {#pl.26.976a}
 Dilexisti malitiam super benignitatem: iniquitatem magis, quam loqui aequitatem. Dilexit populus ille malitiam, cum eum qui benignitate propria ad liberandum venerat, interemit. Sed et nunc ipsi Judaei falsa de eo in quem non crediderunt, proloquuntur.
 
 
-[0976B] {#pl.26.0976b}
+[976B] {#pl.26.976b}
 Dilexisti omnia verba praecipitationis, lingua dolosa. In excelsum enim iniquitatem loquentes, ipsi se praecipitant in laqueum damnationis. Verba praecipitationis, dicit: quia semetipsos praecipitaverunt: sicut diabolus de coelo, sicut et Adam de paradiso. In lingua dolosa: quia aliud habuerunt in sermone, aliud in corde.
 Propterea Deus destruet te in finem: et evellet te, et emigrabit te de tabernaculo tuo: et radicem tuam de terra viventium. Omnia haec in Judaico impleta sunt populo: quia et a legis littera destructus, et evulsus de civitate: migratusque est de tabernaculo Dei. Sed et de his haec intelliguntur, qui non credunt Dominici corporis tabernaculum: quia exterminabuntur a consortio claritatis ejus, ac de beatae sedis habitaculo, vel de viventium terra quam sancti haereditabunt. Vel, destruet te Deus in finem: hoc est memoriam diaboli. Ut alibi: Ut non apponat ultra magnificare se homo super terram (Psal. XLIX) . Unde sanctus Paulus apostolus dixit: In finem saeculorum inimica destruetur mors (I Cor. XV) : id est, diabolus. Evellet te et emigrabit te de tabernaculo tuo, et radicem tuam de terra viventium. Ut mors in Adam data est: ita omnibus ejus filiis dominatur. Unde dictum est: Terra es, et in terram ibis (Gen. III) . Diabolus et Adam eradicaverunt se: et unusquisque sic facit quando peccat.
 
 
-[0976C] {#pl.26.0976c}
+[976C] {#pl.26.976c}
 q Videbunt justi, et timebunt. Ne talia appetant. Et super eum ridebunt. De ultione calamitatis ejus. Videbunt, hoc est, intelligent eorum poenam: et timebunt, sicut sanctus Paulus dicit: Vide ne et tu tenteris (Galat. VI) . Vel, timebunt: id est, nescient exitum illorum. Unde dictum est: Nescit homo finem suum (Eccles. IX) . Adhuc, Et super eum ridebunt. Duo tempora sunt: Tempus flendi, et tempus ridendi. Hic habent sancti tempus flendi, et in futuro tempus ridendi. Et dicent: ecce homo qui non posuit Deum adjutorem suum: sed speravit in multitudine divitiarum suarum: et praevaluit in vanitate sua. Ideo super eum haec vindicta descendit. Vel de illo divite dicit, qui in inferno torquebatur, quia bona receperat in vita sua (Luc. XVI) : et de illo alio cui dicit: Stulte, hac nocte animam tuam repetunt a te: quae autem parasti cujus erunt (Luc. XI) ? Sic est qui sibi thesaurizat, et non est in Deum dives. Numquid malum sit divitias habere, tantum ut de justo habeantur: et Deo gratiae referantur, qui eas dedit? Non, sed malum est spem in divitiis ponere: cum in alio psalmo dicat: Divitiae si affluant, nolite cor apponere (Psal. LXI) . Divitias licet habere ad necessitatem, et non licet possidere ex amore. Nam et Abraham, et reliqui boni divitias habuerunt: sed spem in divitias non miserunt.
 
 
-[0977A] {#pl.26.0977a}
+[977A] {#pl.26.977a}
 Ego autem sicut oliva fructifera in domo. Comparat se propheta olivae fructiferae per pinguedinem sapientiae: ut in Ecclesia Dei collocatus, vivens in legis allegoria, Evangelica proferat poma. Unus est enim Deus veteris novique Testamenti prolator. Oliva fructifera, sancta Ecclesia est: ut illud: Promptuaria eorum plena, eructantia (Psal. CXLIII) . Hic in bonam partem. Item oliva non fructifera: sicut ait propheta: Vocavit Dominus nomen tuum, a voce loquelae grandis exarsit ignis in ea: et combusta sunt fruteta ejus (Jerem. XI) . Et illud: Olivam uberem, pulchram, fructiferam, speciosam (Ibid.) ; sed conversa es in oleastrum. Item in bonam partem dicit: Tu autem cum oleaster esses, insertus es in bonam olivam (Rom. XI) : id est, in fidem patriarcharum. Speravi in misericordia Dei in aeternum, et in saeculum saeculi. Quia non est humanae fragilitatis facultas, ut per se quis salvus fiat, sed per misericordiam Dei.
 
 
-[0977B] {#pl.26.0977b}
+[977B] {#pl.26.977b}
 Confitebor tibi in saeculum quia fecisti. Deprecans ut in hoc saeculo, quod verbo creasti, confessionem merear, et illud clementia solita largiatur. Et exspectabo nomen tuum: quoniam bonum est in conspectu sanctorum tuorum. Nomen illud ante cuncta saecula benedictum, quod reddit sanctis debitum praemium. Quod propheta sitiens postulat: ut in conspectu ejus aeternae beatitudinis accipiat sortem. Qui nobis praestare dignetur, ut ab omni dolo liberi, ab omni iniquitate mundati, Filium Dei aequalem Patri Spirituique sancto confessi, mereamur sicut oliva fructifera in Jerusalem coelesti plantari.
 
 ### PSALMUS LII.
 
 
-[0977C] {#pl.26.0977c}
+[977C] {#pl.26.977c}
 PSALMUS LII.
 In finem, pro Amalech, intellectus ipsi David. Amalech interpretatur, 15 dolens, sive parturiens: corpus Christi intelligitur. Et Dominus doluit pro peccatis nostris: quia verum corpus fuit, et parturivit filios. Et Ecclesia corpus Christi, dolet pro peccatis suis, et aliorum, et parturivit filios per verbum praedicationis: ut illud: Per Evangelium ego vos genui (I Cor. IV) . Et item: Filioli mei, quos iterum parturio donec formetur Christus in vobis (Galat. IV) . Hic psalmus vocem continet prophetae peccatores atque impios increpantis. Dixit insipiens in corde suo: non est Deus. Dixit insipiens, populus Judaicus, sive diabolus, non est Deus. Ac si dicat, non est Christus Filius Dei.
 
 
-[0978A] {#pl.26.0978a}
+[978A] {#pl.26.978a}
 Corrupti sunt. De lege bonae naturae. Abominabiles facti sunt. Hoc est, odibiles facti sunt. In iniquitatibus suis. Hoc est, in desideriis suis. Deum stulti cum ore negare ausi non sint, corde tamen dicunt eum non esse: in quo malo horribiles et abominabiles Deo fiunt. Non est qui faciat bonum: non est usque ad unum. Non de omnibus, sed de his omnibus tantum, qui Deum negant, propheta dicit: quia aliquotiens bona loquuntur: numquam tamen faciunt.
 Dominus de coelo prospexit super filios hominum, ut videat si est intelligens, aut requirens Dominum. Id est, ut inveniret quos eligeret: sicut quondam in prophetis patriarchisque fecit: inventumque tamquam proprium manciparet alumnum. Prospicere et videre, ignorantis et quaerentis est. Numquid Deus aliquid ignorat? Non, sed coeli sancti sunt: ut ait propheta: Coeli enarrant gloriam Dei (Psal. XVIII) . Et alibi juxta Apostolum: Nostra autem conversatio in coelis est (Philip. III) : quia Spiritus sanctus facit sanctos amare et diligere Deum, et ipse Spiritus sanctus Deus est. Prospicit Deus per suos sanctos, quia ille praedicat, et loquitur per illos, ut Dominus ait: Non enim vos estis qui loquimini, sed Spiritus Patris vestri, qui loquitur in vobis (Matth. X) .
 
 
-[0978B] {#pl.26.0978b}
+[978B] {#pl.26.978b}
 Omnes declinaverunt, simul inutiles facti sunt. Hi insipientes, quia non requirebant Deum: omnes declinaverunt, in passiones: simul inutiles facti sunt. Inutilis dicitur, qui non operatur aliquid boni: unde dicit in Evangelio: Tollite talentum ab eo, et inutilem servum projicite in tenebras exteriores; ibi erit fletus et stridor dentium (Matt. XXV) . Sibimetipsis sunt inutiles, qui mandata Dei adimplere non volunt. Non est qui faciat bonum: non est usque ad unum. Nullus enim ex his implet voluntatem Patris coelestis.
 
 
-[0978C] {#pl.26.0978c}
+[978C] {#pl.26.978c}
 Nonne cognoscent omnes qui operantur iniquitatem: qui devorant plebem meam sicut escam panis? Deum non invocaverunt. Cognoscunt enim se impie agere, et non solum non emendant, sed etiam Dei populum devorant dentibus malitiae suae: Deumque invocare contemnunt. Illic trepidaverunt timore, ubi non erat timor. Idola ac simulacra mortua timuerunt: qui Deum timere debuerant.
 
 
-[0978D] {#pl.26.0978d}
+[978D] {#pl.26.978d}
 Quoniam Deus dissipavit ossa eorum, qui hominibus placent. Conteret enim spem aeternitatis eorum Deus, qui in ejus contumeliam magis sibi quam illi placuerunt. Sibi placentes confusi sunt, id est, qui hominibus placent, et non Deo. Confusi sunt, quoniam Deus sprevit eos. Merito spernitur a Deo qui reliquerit Deum: et qui eum relinquit, digne tamquam ignotus ab eo confunditur, dicente Apostolo: Omnis ignorans ignorabitur (II Cor. XIV) .
 
 
-[0979A] {#pl.26.0979a}
+[979A] {#pl.26.979a}
 Quis dabit ex Sion salutare Israel? De Sion, ut ait propheta, exibit Lex, et verbum Domini de Jerusalem (Isai. II) . Quis dabit? Deus Pater dedit Filium suum in Sion: hoc est, in sanctam Ecclesiam. Salutare Israel. Salutaris noster Christus est. Quis dabit nisi Dominus in adventu suo, per quem gloriam aeternitatis speculamur? Cum averterit Dominus captivitatem plebis suae. Ipse quoque, aversa captivitate vitiorum, erexit nos in libertate virtutum. De qua captivitate dicit: Jam redempti sunt de peccato Adae; sed tamen adhuc in captivitate detinemur, quia non est integra libertas, quia dum sumus in corpore, peregrinamur a Domino. Et item dicit: Infelix ego homo, quis me liberabit de corpore mortis hujus (II Cor. II) ? Gratia Dei per Jesum Christum Dominum nostrum (Rom. VII) . Sed in die judicii quando inimica destructur mors, tunc erit vera redemptio. Exsultabit Jacob, et laetabitur Israel. Utrumque Christianus populus audit: qui est Jacob, dum supplantat Judaicum populum, benedictionemque ejus accipit, et Israel, dum Deum fidei oculis intuetur. Igitur et nos supplices deprecamur Deum ut declinantes a loquacitate superflua, ipso instruente, intelligamus omnia in ejus dominatione consistere, qui dignetur, ablata captivitate vitiorum, erigere nos in libertatem virtutum.
 
 ### PSALMUS LIII.
 
 
-[0979B] {#pl.26.0979b}
+[979B] {#pl.26.979b}
 PSALMUS LIII.
 In finem, in carminibus intellectus David, cum veniunt Ziphaei, et dicunt Saul: David absconditus est apud nos in spelunca Ziph. Ziph vicus est, et inde Ziphaei dicuntur. Ziphaei interpretantur, florentes, id est, peccatores, qui quasi florentes et virides sunt in praesenti vita, ut ait propheta: Omnis caro fenum, et omnis gloria ejus, sicut flos agri (Isai. XL) , quia quod siccum est, igni reservatur. Isti deputantur in poenam: sancti ad regnum. Sicut herba hodie quasi viridis videtur esse, usquequo fuerit aestus: sic peccatores quia videntur florere, in die judicii arescent, et sancti qui hic videntur quasi aridi et sicci, tunc erunt florentes et virides. Unde dictum est: Justus ut palma florebit (Psal. XCI) . David fuit absconditus in inferiori parte terrae: et Dominus in utero sanctae Mariae, et in una gente Judaeorum, et divinitas in carne Christi. Iste psalmus orationem Dominici hominis continere dignoscitur, formam servi accipientis, accedentisque ad passionem in forma servi.
 
 
-[0979D] {#pl.26.0979d}
+[979D] {#pl.26.979d}
 Deus, in nomine tuo salvum me fac. Postulat haec a Patre, ut ostendat carnis infirmitatem. In nomine tuo: hoc est in illo nomine humilitatis quod est salvatio. Et in virtute tua judica me. Vult se judicari, ut illud honorabile majestatis nomen divinitate conscendant. Humilitas fuit, quando venit de coelo in uterum, de utero in praesepe, et sustinuit multa, id est, alapas, sputa et reliqua. Virtus fuit, quando resurrexit et ascendit in coelos quadragesimo die, et quinquagesimo die venit Spiritus sanctus super apostolos, et praedicaverunt doctrinam Evangelii in toto mundo. Unde dictum est: Et dedit illi nomen quod est super omne nomen: ut in nomine Jesu omne genu flectatur, coelestium, terrestrium, et infernorum: et omnis lingua confiteatur, quia Dominus Jesus Christus in gloria est Dei Patris (Philipp. II) . Et quia mortuus est ad tempus ex infirmitate carnis, vivit ex virtute Dei. Et item dicit Apostolus: Nihil existimavi me scire inter vos nisi Christum Jesum, et hunc crucifixum (II Cor. II) . Vel, judica me. Vox Ecclesiae discretionem rogat.
 
 
-[0980A] {#pl.26.0980a}
+[980A] {#pl.26.980a}
 Deus, exaudi orationem meam. Et hoc rogat, ut mereatur a Deo exaudiri. Noverat enim ille solus orare constanter, nec ignorare, ut homo quid peteret: juxta illud Apostoli: Nam quid oremus, sicut oportet, nescimus (Rom. VIII) . Auribus percipe verba oris mei. Vox Ecclesiae. Aures Domini dicuntur, quando exaudire dignatur.
 
 
-[0980B] {#pl.26.0980b}
+[980B] {#pl.26.980b}
 Quoniam alieni insurrexerunt adversus me. Hoc est Judaei, qui cum peculiares Dei essent, alienos se per transgressionem ab eo fecerunt: non cognitione, sed vita et operibus. Unde dicit: Filii alieni mentiti sunt mihi (Psal. XVII) . Et si filii, quomodo alieni? De una tribu erant: sed alieni erant, quia ejus vitam qui illos venerat vivificare, volebant tollere. Et fortes quaesierunt animam meam. Herodes principesque sacerdotum mundanam habentes fortitudinem. Et Dominus dicit: Non haberes in me ullam potestatem, nisi tibi desuper datum fuisset (Joan. XIX) . Sic et haeretici persecutores super sanctam Ecclesiam. Non proposuerunt Deum ante conspectum suum. Non intellexerunt sub persona corporea latere divinitatem. Diapsalma interpositum orationem immutat: ut eum qui prius precabatur quasi homo: ostendat effectum orationis obtinuisse. Ideoque subjecit:
 
 
-[0980C] {#pl.26.0980c}
+[980C] {#pl.26.980c}
 Ecce enim Deus adjuvat me. Quia Dominus descendit in mortem. Et Dominus susceptor est animae meae. Cito eum redditurus. Vel Deus pater suscepit Filium suum, et Christus suam Ecclesiam in fide.
 Averte mala inimicis meis, et in veritate tua disperde illos. Qui me non intellexerunt per malitiam suam, dispergantur in veritate tua: sicut nunc cernimus factum. Dispersi sunt enim in regionibus. Veritatem dicit: quia veras est, id est, reddet unicuique secundum opera sua. Disperde illos, in die judicii et in tua justa vindicta: hoc est, diabolum et membra sua.
 
 
-[0980D] {#pl.26.0980d}
+[980D] {#pl.26.980d}
 Voluntarie sacrificabo tibi. Bene voluntarie: quia propria voluntate ipse sacerdos et hostia pro delictis populi se obtulit Patri, ut hoc sacrificium vitam tribueret mundo. Voluntarie sacrificabo tibi. Vox Ecclesiae. Voluntarie dicit, id est, non necessitate aut coacte, sed voluntarie, secundum illud: Providentes gregem non coacte, sed spontanee (I Petr. V) . Et confitebor nomini tuo, quoniam bonum est. Confessus sum in mundo: quia descendi de coelo, non ut faciam voluntatem meam, sed tuam quia bona est (Joan. VI) . Confitebor: hoc est laudabo nomen tuum: hoc bonum est.
 Quoniam ex omni tribulatione eripuisti me: et super inimicos meos despexit oculus meus. Quia orationem mundam fudit in principio psalmi: ideo ut Deus omnia praevidens, ereptum se a tribulationibus et inimicos despectos inspectione paterna pronuntiat: scilicet ut illa eum intelligas regnare potentia, quia post resurrectionem victor remeavit ad astra. Quem nos supplices deprecamur, ut ejus adjutorio ab inimicis salvati, a tribulationibus mundanis erepti, ipsum caput nostrum Dominum Jesum Christum quem in coelis suspicimus, mente et opere prosequamur.
 
 ### PSALMUS LIV.
 
 
-[0981A] {#pl.26.0981a}
+[981A] {#pl.26.981a}
 PSALMUS LIV.
 In finem, in carminibus intellectus David. In finem, in Christo: ut illud: Finis enim legis Christus ad justitiam omni credenti (Rom. X) . In finem, semper de Christo intelligitur. Unde et sancti apostoli dixerunt: Domine, ostende nobis Patrem, et sufficit nobis (Joan. XIV) . Non potes legem implere, nisi ab ipso impleatur. Omnis Scriptura sancta de illo est. In carminibus, id est, in laudibus: Sicut carmina saeculi sunt, sic et carmina Ecclesiae: unde laus Dei cantatur: et consolatio sanctorum est: quia dictum est: Tunc justi fulgebunt sicut sol in regno Patris eorum: aequales angelis (Matth. XIX) . Psalmus vocem continet Mediatoris, qui cum Deus esset, formam servilem pro nostra libertate suscepit.
 
 
-[0981B] {#pl.26.0981b}
+[981B] {#pl.26.981b}
 Exaudi, Deus, orationem meam, et ne despexeris deprecationem meam: intende mihi, et exaudi me. Triplex haec deprecatio ideo ostenditur: quod primam homo Deus in statu servili manens, a conscientia sanctitatis emittit. Secundam, quia se scit justum, obedientiam non despici postulat. Tertiam, propter infirmitatem carnis, ut sibi intendatur exorat. Qua ratione intellige, o homo: quia nisi pura conscientia depreceris, a Deo prorsus non exaudieris.
 
 
-[0981C] {#pl.26.0981c}
+[981C] {#pl.26.981c}
 Contristatus sum in exercitatione mea. Quam pro mundi vita suscepi: quia semper exercitatio ad res utiles ac necessarias agitur. Conturbatus sum a voce inimici. Qui me Samaritanum, et daemonium habentem, cum Deus essem antea saecula, increpabant. Vel vox Ecclesiae. Duos inimicos habet Ecclesia. Unum aperte, et unum occulte. Unum debet diligere, et alium odire. Diligere proximum, ut illud: Diligite inimicos vestros: benefacite his qui oderunt vos (Luc. VI) : Et alium contemnere et odire: id est, diabolum qui occulte venit per suggestiones et delectationes. Et a tribulatione peccatoris. Qui mihi semper tribulationum insidias intendebat. Propter hoc tribulat Deus peccatores; aut ut emendentur, aut ut per illos corrigat bonos.
 
 
-[0981D] {#pl.26.0981d}
+[981D] {#pl.26.981d}
 Quoniam declinaverunt in me iniquitates. Populus utique declinat ad iniquitatem, qui mendacium profert super proximum. Vel Judaei super Dominum, sicut dixerunt: In Beelzebub principe daemoniorum ejicit daemonia (Matt. XII) : Et in ira molesti erant mihi. Persequentes me in invidia sua. Et in ira molesti erant. Molestus, id est, saevus. In ira, festuca, trabs, odium. Ira conturbat; trabs excaecat: ut illud: Turbatus est prae ira oculus meus (Psal. VI) .
 Cor meum conturbatum est. Secundum hominem, sed virtute divina confortatum est. Nam et angelus, inquit Evangelista, accedens confortabat eum (Luc. XXII) . Et formido mortis cecidit super me. Timor animae, et tremor corporis. Timor et tremor venit super me. Siquidem ipse dixit: Tristis est anima mea usque ad mortem (Marc. XXVI) . Contexerunt me tenebrae. Tenebrae dicuntur mali homines, qui persequuntur Ecclesiam, et qui tegunt ipsam in odio, quia qui odit fratrem suum, in tenebris est. Et contexerunt me tenebrae: sed quia lux eram, non me comprehenderunt.
 
 
-[0982A] {#pl.26.0982a}
+[982A] {#pl.26.982a}
 Et dixi: quis dabit mihi pennas sicut columbae? et volabo, et requiescam. Non ab alio summam evolationem evadendae mortis, nisi a me ipso. Potestatem habeo ponendi animam meam, et potestatem habeo iterum sumendi eam: ut de tenebris ad coelestia revertar. In columba autem spiritualem naturam designat, sicut in baptismo ostensum est. Columba simplex animal est absque felle, et a malitia fellis alienum: quia osculum charitatis animae significat: quia Ecclesia duas pennas habet, hoc est, duo praecepta charitatis: dilectionem Dei videlicet, et proximi.
 
 
-[0982B] {#pl.26.0982b}
+[982B] {#pl.26.982b}
 Ecce elongavi fugiens. A Judaeis. Longe est enim a peccatoribus salus. Et mansi in solitudine. Cum gentibus incredulis, quas adventu meo florere feci. De quibus alius ait propheta: Laetetur ac floreat desertum (Isai. XXXV) . Ecce elongavi fugiens, et mansi in solitudine. Columba fugit a conversatione humana, et sancti fugiunt a consortio hominum, non corporaliter, sed spiritualiter, hoc est, in conscientia, quia cogitant, quomodo se contra suggestiones diaboli vel haereticorum defendere debeant.
 
 
-[0982C] {#pl.26.0982c}
+[982C] {#pl.26.982c}
 Exspectabam eum qui salvum me fecit a pusillanimitate spiritus et tempestate. Exspectat in corpore positus, non solum salvationem patris, ut a diversis tempestatibus eruatur: sed etiam, ut ultionem de inimicis accipiat. Sequitur:
 Praecipita, Domine, et divide linguas eorum. In aqua aliquis saepe praecipitatur. Ergo hi ita demergantur sicut in diluvio, et dispergantur divisis linguis, ceu factum est in aedificatione turris. Sed cur ista fiant, adjecit: Quoniam vidi iniquitatem, et contradictionem in civitate. Iniquitatem, cum non crediderunt. Contradictionem, cum exprobrant, contradicentes: Nonne hic est filius Joseph fabri (Marc. VI) ? Et alia multa.
 
 
-[0982D] {#pl.26.0982d}
+[982D] {#pl.26.982d}
 Die ac note. Id est, omni tempore. Die, cum doceret turbas, et illi non crediderunt. Nocte, cum pateretur, et illi blasphemarent. Ergo taliter circumdata repletaque est eorum civitas, id est, Jerosolyma, ut supra muros redundaret iniquitas ejus.
 Et non defecit de plateis ejus usura et dolus. Omnia enim quae in lege prohibita sunt, ad augendi peccati cumulum excreverunt. In lege enim usurae accipi prohibentur (Deut. XXIII) . Usura est plus accipere quam dare. Unde propheta dicit: Non feneravi, neque feneravit mihi quisquam (Jerem. XV) . Et, Si vis quod tibi dimittatur, dimitte (Matth. VI) .
 Quoniam si inimicus meus maledixisset mihi, sustinuissem utique, et si is qui oderat me super me magna locutus fuisset: abscondissem me forsitan ab eo. Non hic tantum de passione Dominus queritur, sed et de discipulo proditore. Nam legimus in Evangeliis, quia absconderit se a Judaeis (Joan. VIII) . A Juda autem non se abscondit: sed eum etiam convivio sancto ascivit, sicut sequitur:
 
 
-[0983A] {#pl.26.0983a}
+[983A] {#pl.26.983a}
 Tu vero homo unanimis. Qui cum aliis conjunctus eras apostolis. Dux meus. Ad praedicandum cum caeteris missus. Et notus meus. Quia me per legis mysterium cognoveras esse venturum. Dux meus et notus meus. Vox Christi de Juda. Unanimis dicit: quia videbatur ab aliis quasi bonus. Dux dicit, propter quod Christum tradidit, dux mortis fuit. Notus, quando misit eos binos ante faciem suam in praedicationem (Luc. X) .
 
 
-[0983B] {#pl.26.0983b}
+[983B] {#pl.26.983b}
 Qui simul mecum dulces capiebas cibos. Cum mandatis vitae et voluntate patris plerumque refectus es. Cibus enim dulcis est, Patris facere voluntatem, ut illud: Qui intingit mecum manum in paropside, levabit contra me calcaneum suum (Matt. XXVI) . Vel cibus dulcis, id est, corpus et sanguis Christi: quod ipse accepit indignus. In domo Dei ambulavimus cum consensu. Saepe enim cum ipso Domino in templo Salomonis cum praedicationis consensu abiit.
 Veniat mors super illos, et descendant ad infernum viventes. Ut majorem sui cordis dolorem secundum hominem ostenderet: ideo quasi in maledictione quae eis erant ventura praedixit. Veniat mors super illos, et descendant ad infernum viventes. Factum fuit hoc de Dathan, et Core, et Abiron, et simul venit ignis et mortui fuerunt, et terra absorbuit eos vivos (Num. XVI) .
 
 
-[0983C] {#pl.26.0983c}
+[983C] {#pl.26.983c}
 Quoniam nequitia in habitaculis eorum in medio ipsorum. Etenim tam opere quam cogitatione, nequitia pleni sunt.
 Ego autem ad Dominum clamavi, et Dominus salvabit me. Vespere, et mane, et meridie. Vespere cum passionem suscepit, mane cum resurrexit: meridie, cum omni claritate virtutis suae adimpleta, coelos ascendit, sedet ad dexteram Patris.
 Narrabo et annuntiabo, et exaudiet vocem meam. Redimet in pace animam meam, ab his qui appropinquant mihi. Narrat scilicet: quod eum velociter pater exaudivit: quod eum de tribulationibus mortis eripuit: quod in pace animam ejus ab inimicis, qui ei ob inferendam mortem propinquaverant, liberavit. Vel, narrabo, quasi minora, et annuntiabo, quasi majora. Liberavit in pace animam meam. In pace, hoc est, in semetipso, ut Paulus dixit: Ipse est pax nostra, qui fecit utraque unum (Ephes. I) . Ab his qui appropinquant mihi. Appropinquant corpore, non vita nec merito. Quoniam inter multos erant mecum. Inter multos, sed non in paucis. In multis vero, id est, in baptismo, et in fide non ficta. In paucis non sunt, hoc est, in fide firma, et spe, et charitate. Inter multos, credentes, erant mecum, et non credebant.
 
 
-[0983D] {#pl.26.0983d}
+[983D] {#pl.26.983d}
 Exaudiet Deus. Me benedicentem, non illos maledicentes. Exaudiet Deus: sanctos suos. Et humiliabit eos. Hoc est, superbos. Qui est ante saecula. Pater utique, quem in me manere non cognoverunt: quia est ante saecula, et manet in aeternum. Ille qui initium sumpsit ex Maria, ante saecula genitus est.
 
 
-[0984A] {#pl.26.0984a}
+[984A] {#pl.26.984a}
 Non est enim illis commutatio. De malo in bonum: non commutantur, non transferuntur secundum Evangelium de morte in vitam. Et non timuerunt Deum. Ideo causa ad ultionem descendit, sicut sequitur: Expandit manum suam in retribuendo. Quia cum eis ad auxilium porrecta fuisset: non eam receperunt. Non timuerunt Deum: propterea non declinaverunt de malo in bonum: quia non cognoverunt. Et extendit manum suam, in retribuendo illis. Extendit manum suam, ut ait propheta: Tota die expandi manus meas ad populum non credentem et contradicentem mihi (Isai. LXV) : ideo quia non credit opera mea et potentiam meam. In retribuendo illis, hoc est, in vindicta in die judicii: praesertim cum Abrahae dixi: In semine tuo benedicentur omnes gentes terrae (Genes. XXV) , id est, in Christo, et in alio loco: Et dabo tibi gentes haereditatem tuam, et possessionem tuam terminos terrae (Psal. II) . Christus per novum Testamentum acquisivit haereditatem suam.
 
 
-[0984B] {#pl.26.0984b}
+[984B] {#pl.26.984b}
 Contaminaverunt testamentum ejus. Quia non intellexerunt Dominum Jesum sanctorum virorum praeconio repromissum. Et divisi sunt ab ira vultus ejus. Ab spirituali providentia, divisa est contemplatio eorum: ideo pars eorum cum infidelibus posita est. Post eorum exprobrationem ad Judam sermo refertur dicens: Et appropinquavit cor illius, ut impletum a diabolo traderet Christum. Contaminaverunt testamentum ejus, et divisi sunt ab ira vultus ejus, id est, haeretici, qui voluerunt contaminare testamentum Dei, divisi erunt in die judicii quando accipient sententiam damnationis: Ite, maledicti, in ignem aeternum (Matt. XXV) . Et appropinquavit cor illius. Voluntas ejus: quia quod intelligunt de Scripturis, in malum vertunt, quia de fide Trinitatis, non recte credunt. Unde dictum est: Oportet esse haereses, ut qui probati sunt, manifesti fiant in vobis (I Cor. XI) .
 
 
-[0984C] {#pl.26.0984c}
+[984C] {#pl.26.984c}
 Molliti sunt sermones ejus super oleum, et ipsi sunt jacula. Cum ait, molliti sunt: de pluribus dicit, cum prius de uno locutus fuisset. Ergo intellige diabolum nuncupatum, et Judam, qui leniores oleo fecit sermones suos, cum ait: Ave, Rabbi, et osculatus est eum (Matt. XVI) . Tale oleum renuentes, ut in tribulationibus positi, Dei petamus auxilium, ipse nos Deus suo exemplo docuit dicens:
 
 
-[0984D] {#pl.26.0984d}
+[984D] {#pl.26.984d}
 Jacta in Dominum curam tuam, et ipse te enutriet. Ut ab eo educatus inimicis fortis resistas. Non dabis in aeternum fluctuationem justo. Si enim justus fueris, non te patitur ab iniquis fluctibus fatigari. Qui fluctuat, in mari est. Per mare, mundus iste intelligitur: in quo sancti fluctuant.
 Tu vero, Deus, deduces illos in puteum interitus. Ut qui noluerunt bibere de fonte aquae vivae: in puteum interitus demergantur. In puteum interitus: hoc est, in infernum, justa vindicta super illos.
 
 
-[0985A] {#pl.26.0985a}
+[985A] {#pl.26.985a}
 Viri sanguinum et dolosi. Qui sunt effusores sanguinis Redemptoris nostri. Non dimidiabunt dies suos: Non solum non impleverunt aeternitatis dies, sed nec ad dimidium temporis ejus venire meruerunt. In modico enim spatio in ultione Dominica ab hostibus trucidati sunt.
 Ego autem sperabo in te, Domine. Ut pleni inveniantur dies mei. Et nos supplices deprecamur, ut a te, Domine, exauditi: nec peccati oleo delibuti, a te enutriti, a te ab hujus saeculi fluctibus liberati, a te mereamur longitudinem dierum pro bonis actibus adipisci. Amen.
 
@@ -2908,35 +2907,35 @@ Ego autem sperabo in te, Domine. Ut pleni inveniantur dies mei. Et nos supplices
 PSALMUS LV.
 
 
-[0985B] {#pl.26.0985b}
+[985B] {#pl.26.985b}
 In finem, pro populo, qui a sanctis longe factus est: David in tituli inscriptionem, quando tenuerunt eum alienigenae in Geth. In Hebraeo ita habet: Pro columba muta longitudinum David, humilis atque perfecti, cum tenuissent eum Philistiim in Geth. Columba muta, et David humilis atque perfectus Christus in passione monstratur.
 Miserere mei, Deus, quoniam conculcavit me homo: tota die impugnans tribulavit me. In homine atque bellante, diaboli vel reliquarum nequitiarum spiritualium ostendit immissionem: quorum instinctu Dominus passus est. In die autem corporalem aetatem monstrat. Miserere mei, Domine. Ac si dicat: Fac in me misericordiam. Quoniam conculcavit me homo, id est, Christus a Judaeis in passione conculcatus est, et Ecclesia a persecutoribus. Homo unus pro multis dicitur, et plures pro uno dicuntur. Unus: hoc est, pro unitate malitiae. Duae civitates sunt in mundo: Babylon et Jerusalem. Per Babyloniam intelliguntur mali, qui persequuntur sanctos: sic et Jerusalem, id est, anima electa, non cessat orare pro inimicis. Tota die impugnans tribulavit me. Tota die, toto tempore pugnae.
 
 
-[0985C] {#pl.26.0985c}
+[985C] {#pl.26.985c}
 Conculcaverunt me inimici mei. Judaei utique. Tota die. A tempore carnis assumptae. Ab altitudine diei timebo. Duos sensus habet hic. Unum, quasi dicat Ecclesia in rogando: Non timebo altitudinem superborum. Alium affirmando: Timebo altitudinem: hoc est, altitudinem divinitatis: quia qui non timet, praesumptuose agit. Quoniam multi bellantes adversum me. Ab altitudine diei timebunt: quia non in Deum, sed in rebus transitoriis posuerunt spes suas.
 
 
-[0985D] {#pl.26.0985d}
+[985D] {#pl.26.985d}
 Ego vero in te sperabo: in Deo laudabo sermones meos. Quia in ejus ope praesidioque confido, sicut Dominus dixit: Mea doctrina non est mea, sed ejus qui me misit Patris (Joan. VII) . Quanto magis nos qui omnia ab illo accepimus, et illum accepimus: ipsum semper laudare debemus!
 In Deo sperabo, non timebo quid faciat mihi homo. In ipso confirmatus, non timebo bella quae mihi adversarius movet, quia dictum est: Si corpus occidunt: animam autem non possunt occidere (Matt. X) .
 Tota die verba mea exsecrabantur adversum me. Cum dicerent, non est hic propheta, sed seducit turbam (Joan. VII) . Omnia consilia eorum in malum. In malum enim eis conversa sunt: cum eos divina ultio post Dominicae passionis scelera verberavit. Omnia consilia eorum in malum: Judaei contra Christum, et peccatores contra sanctos.
 
 
-[0986A] {#pl.26.0986a}
+[986A] {#pl.26.986a}
 Inhabitabunt. Unanimiter. Et abscondent. Laqueos nequitiae suae. Ipsi calcaneum meum observabunt. Ut me supplantare possint, sicut voluerunt: vel in numismate census (Luc. XX) : vel in muliere deprehensa (Joan. VIII) . Ipsi calcaneum meum observabunt. Judaei finem Christi, et peccatores finem Ecclesiae: quia septies in die cadit justus, et resurgit (Prov. XXIV) . Vel, calcaneum meum observabunt: sicut dictum est de illa muliere, et serpente (Gen. III) . Per caput, initium suggestionis malae, et per calcaneum, finem vitae. Vel haeretici in qualicumque sermone, finem observare quaerunt.
 
 
-[0986B] {#pl.26.0986b}
+[986B] {#pl.26.986b}
 Sicut sustinuerunt animam meam. Ut captum in verbis accusarent apud principes. Pro nihilo salvos facies illos. Salvantur enim pro nihilo, cum non commutantur ad gloriam, sed ad supplicia transferuntur. Pro nihilo salvos facies illos: quia non fecit Christus propter quod sustinuit, sed expetiverunt Judaei ut illum interficerent. In ira populos confringes. Quia impacti sunt in petram offensionis et lapidem scandali. Post hanc ultionem propheta gaudens, praevidens futura decantat.
 Deus, vitam meam annuntiavi tibi. Tu es enim vita mea, omnisque populi, qui ad redemptionem venturus es mundi. Unusquisque debet nuntiare per confessionem: sicut Paulus fecit: quando dicebat: Qui prius fui blasphemus, et persecutor, et contumeliosus, sed misericordiam consecutus sum: quia ignorans feci in incredulitate (I Tim. I) . Et item dicebat: Vivo autem jam non ego: vivit vero in me Christus (Galat. II) . Posuisti lacrymas meas in conspectu tuo, sicut et in promissione tua. Tunc convertentur inimici mei retrorsum. Promissiones tuae erant, ut veteres lacrymas, conversis post tergum inimicis, in gaudia novella transferres: meque cum sanctis caeteris tua gloria munerares. Posuisti lacrymas meas in conspectu tuo: hoc est, audisti et vidisti. Sicut in promissione tua. Deus promisit sanctis suis bona: sed tamen dicit: Confitere tu prius iniquitates tuas, ut justificeris. Tunc convertentur inimici mei retrorsum. Optando dicit Ecclesia, ut qui currunt ad infernum, convertantur ad Deum (Isai. XLIII, sec. LXX) .
 
 
-[0986D] {#pl.26.0986d}
+[986D] {#pl.26.986d}
 In quacumque die invocavero te: ecce cognovi quoniam Deus meus es. In omni enim necessitate tu Deus assistis: misericordiam praestans tuis. In quacumque die invocavero te, id est, aut in prosperis, aut in adversis: Et cognovi quoniam Deus meus es tu. Vox Ecclesiae. Aliqui cognoscunt, per creaturam coeli, et terrae: sicut sanctus Paulus dicit: Per ea quae facta sunt intellecta concipiuntur (Rom. I) . Et alii per Deum, qui inspirat in animas illorum: sicut Thomae dixit: infer digitum tuum huc, et mitte manum tuam in latus meum, et cognosce loca clavorum, et noli esse incredulus, sed fidelis (Joan. XX) . Et ipse recordatus dicit: Dominus meus et Deus meus.
 
 
-[0987A] {#pl.26.0987a}
+[987A] {#pl.26.987a}
 In Deo laudabo Verbum, et in Domino laudabo sermonem: in Deo sperabo, non timebo quid faciat mihi homo. Laudat iterum propheta Verbum illud, sive sermonem, qui erat in principio apud Patrem: quia sperans in eum, non metuit adversarii minas, dicens:
 In me sunt, Deus, vota tua: quae reddam laudationes tibi. Haec sunt vota prophetae, ut laudem Dominicam celebret: sicut alibi dicit: Immola Deo sacrificium laudis (Psal. XL) . Et cur haec faciat, adjecit:
 Quoniam eripuisti animam meam de morte. Secunda utique. Oculos meos a lacrymis. Ne jam necesse esset peccata deflere, ut illud: Absterget Deus omnem lacrymam ab oculis eorum in die judicii (Apoc. VII) : quia dictum est: Beati qui lugent, quoniam ipsi consolabuntur (Matth. V) . Pedes meos a lapsu. Ne ultra laberentur in peccata. Pedes meos, hoc est, sensus, a lapsu, quia non erit tunc suggestio mala, nec tribulatio. Ut placeam coram Deo in lumine viventium. Lumen viventium Christus est, secundum illud: Ego sum lux mundi (Joan. VIII) . Et item: erat lumen verum quod illuminat omnem hominem venientem in hunc mundum (Ibid. I) . Sicut in Apocalypsi de illa sancta civitate: Lucerna non erat ibi, quia Dominus Deus omnipotens illuminavit eam, et lucerna ejus est agnus, quo sancti ab hujus mundi tenebris eruti clarificantur (Apoc. XXI) . Haec propheta non pro se tantum, sed et pro nobis orat. Unde nos deprecemur, ut compressis bellis corporeis, superatis saeculi tentamentis, mereamur Jesu Christo in ipso lumine complacere. Amen.
@@ -2944,133 +2943,133 @@ Quoniam eripuisti animam meam de morte. Secunda utique. Oculos meos a lacrymis. 
 ### PSALMUS LVI.
 
 
-[0987C] {#pl.26.0987c}
+[987C] {#pl.26.987c}
 PSALMUS LVI.
 In finem, ne disperdas, ipsi David, in tituli inscriptione, cum fugeret a facie Saul regis Israel, in speluncam. Ipsi David, in tituli inscriptione ne disperdas, hoc est, ne corrumpas tituli inscriptionem: quando scripsit Pilatus super Domini crucem linguis tribus: Jesus rex Judaeorum. Et illi: Noli scribere rex Judaeorum: sed quia ipse dixit, rex sum Judaeorum. Et Pilatus dixit: Quod scripsi, scripsi (Joan. XIX) . David in spelunca absconditus, hoc est, in inferiore parte terrae; praefigurabat corpus humanum, ubi illa majestas fuit abscondita in corpore Christi, ut illud: Traditus sum, et non egrediebar (Psal. LXXXVII) Et Paulus dicit: Si enim intellexissent, numquam Dominum gloriae crucifixissent (I Cor. II) .
 
 
-[0987D] {#pl.26.0987d}
+[987D] {#pl.26.987d}
 Miserere mei, Deus, miserere mei: quoniam in te confidit anima mea. Geminata postulatione misericordiae, confidentiam suam quam in Patre habet, adjungit, ut facilius audiatur. Quoniam in te confidit anima mea. Quasi unus homo dicit: sed unus pro multis: quia dictum est: A finibus terrae ad te clamavi, Domine (Psal. VI) . Et alibi: Erat illis anima una et cor unum (Act. II) . Et in umbra alarum tuarum sperabo. Id est, in protectione paterna. A calore umbra quaeritur: sed per calorem persecutio, vel tribulatio intelligitur, et per umbram protectio divinitatis: ubi semper confugere debemus. Sed duae alae, duo Testamenta, vel duo praecepta charitatis. Donec transeat iniquitas. Insultatio iniquorum. Docet enim per haec in spiritualium alarum sperare protectionem. Hinc propheta loquitur.
 
 
-[0988A] {#pl.26.0988a}
+[988A] {#pl.26.988a}
 Clamabo ad Deum altissimum: Deum qui benefecit mihi. Haec sunt quae post dinumerata bona sequuntur. Donec transeat iniquitas, hoc est, diabolus cum suis membris, vel suis satellitibus. Clamabo ad Deum altissimum. Clamavit Christus ad Deum Patrem, et oravit pro falsis fratribus. Et Ecclesia pro inimicis orat. Et ad Deum qui benefecit mihi, id est, fecit me ex nihilo ad suam imaginem, et dedit mihi omnia bona praesentis vitae, et postea in futuro vitam aeternam promisit.
 Misit de coelo, et liberavit me. Misit Filium suum de coelis, ut hominem a peccato erueret: vel genus humanum de potestate diaboli, vel de inferno. Misit in opprobrium conculcantes me. Impios et peccato obnoxios, qui verbum propheticum negligebant. Vel ut alibi: Dedit apostolis potestatem calcandi super serpentes, et scorpiones, et super omnem virtutem inimici (Luc. X) .
 
 
-[0988B] {#pl.26.0988b}
+[988B] {#pl.26.988b}
 Misit Deus misericordiam suam et veritatem suam. Misericordia et veritas Christus est. In uno continentur: nec una sine altera. Si sola misericordia fuisset, licentia fuisset peccare; et si sola veritas, non potuisset homo sustinere. Animam meam eripuit de medio catulorum leonum. Leones, principes Judaeorum: catuli, plebs subjecta: qui clamabant, crucifige eum. Leo, diabolus, juxta Epistolam Petri: Adversarius vester diabolus circuit quasi leo, quaerens quem devoret (I Petr.) . Propterea ipse Dominus misericordia ac veritas intelligitur, qui missus a Patre, animas nostras eripuit de daemonum potestate: qui nos cen saeculi leones devorare nitebantur: qui et nunc loquitur, dicens: Dormivi conturbatus. Dormivit enim in somno passionis cum diceret: Nunc anima mea turbata est (Psal. VI) : quia dictum est: ego dormivi, et soporatus sum, et exsurrexi: quoniam Dominus suscitavit me secundum illud: Potestatem habeo ponendi animam meam, et potestatem iterum sumendi eam (Joan. X) .
 
 
-[0988C] {#pl.26.0988c}
+[988C] {#pl.26.988c}
 Filii hominum dentes eorum arma, etc. Inimicorum dentes quasi arma impugnantium esse dicit quos Dominus sua resurrectione confregit.
 Exaltare super coelos, Deus, etc. Nullus est modus exaltationis divinae. Nos vero nihil aliud de coelis quam quae vidimus novimus. Nam cum ait, super coelos: notitiam excedit humanam. De gloria autem quae super terram est, illud intelligitur quod alibi ipse Dominus ait: Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi (Matt. ult.) . Hinc iterum Dominus:
 
 
-[0988D] {#pl.26.0988d}
+[988D] {#pl.26.988d}
 Laqueum paraverunt pedibus meis. Cum mihi interrogationes inferebant dolosas. Et incurvaverunt animam meam. In morte, sed non fuit perpetualiter subdita morti. Sic voluerunt Judaei Christum incurvare: ut non nominaretur nomen ejus.
 Foderunt ante faciem meam foveam, et ipsi inciderunt in eam. Cum post resurrectionem inimicis traditi, capti, interfecti atque dispersi sunt.
 
 
-[0989A] {#pl.26.0989a}
+[989A] {#pl.26.989a}
 Paratum cor meum, Deus, paratum cor meum: cantabo et psalmum dicam Domino. Exsultat et concinit de triumpho mortis illius liber. Cantabo, praedicabo: Psalmum dicam, opere complebo.
 Exsurge, gloria mea; exsurge, psalterium et cithara: exsurgam diluculo. Diluculo enim resurrexit, mane cum adhuc tenebrae essent super terram. Sic enim psalterium et cithara: haec enim dictio Davidica cecinerat: exsurge, psalterium et cithara. Quid significant ista organa? unum de supernis, aliud de terrenis. Quid intelligitur psalterium? Christus intelligitur ut illud: Ite, dicite Joanni quae vidistis, et audistis: Ad lumen redeunt caeci, mortui resurgunt: pauperes evangelizantur, et beatus qui in me non fuerit scandalizatus, hoc est divinitas operata per carnem (Matt. XI) . Cithara de terrenis, hoc est lassescere, dormire, egere, esurire, sitire, vel caetera. Aliter: Psalterium ad nos pertinet, spes, fides, charitas, longanimitas, bonitas, vel alia his similia. Per citharam, sex opera misericordiae intelliguntur, quae debemus implere, id est, esurivi, sitivi, hospes eram, nudus, infirmus, in carcere. Item psalterium, id est, in tribulatione gratias agere Deo: de supernis venit per quem sustines. Cithara, persecutio et tribulatio quae in corpore sustines. Exsurgam diluculo. Respondit Christus ad Patrem. Unde superius dixit: exsurge, gloria mea.
 
 
-[0989B] {#pl.26.0989b}
+[989B] {#pl.26.989b}
 Confitebor tibi in populis, Domine, et psalmum dicam tibi in gentibus. Quas per prophetas, vel apostolos vocavi. Confitebor tibi in populis, Domine, hoc est, postquam resurrexero. Psalmum dicam tibi inter gentes, id est, praedicare, opere implere.
 
 
-[0989C] {#pl.26.0989c}
+[989C] {#pl.26.989c}
 Quoniam magnificata est usque ad coelos misericordia tua. Mea enim resurrectione pacificata sunt omnia tibi, quae in coelo et quae in terra sunt. Et usque ad nubes veritas tua. Complens per prophetas quae nobis praedixeras. Coeli, sunt sancti quando de supernis contemplantur: nubes, quando irrigant corda humana de praedicatione.
 Exaltare super coelos, Deus. Propheta haec dicit de gloriosa Christi ascensione. Et super omnem terram gloria tua. Cum effuderis donum Spiritus sancti in omnem carnem. Quod et nunc nobis praestare digneris, ut in cunctis pressuris ac tribulationibus universis mittas Spiritum tuum sanctum: cujus ope ac praesidio, sive munitione protecti, ad aeterna gaudia praeparari, ad coelestia transferri praemia mereamur. Amen.
 
 ### PSALMUS LVII.
 
 
-[0989D] {#pl.26.0989d}
+[989D] {#pl.26.989d}
 PSALMUS LVII.
 In finem, ne disperdas, David, in tituli inscriptione. Vos suggeritis falsitatem, ego non corrumpam veritatem: quod scripsi, scripsi (Joan. XIX) . Psalmus vocem continet Prophetae de judiciis atque justitia commonentis.
 Si vere utique justitiam loquimini, recta judicate, filii hominum. Edocet ut quisquis mortalium judicio usus fuerit publico, si verum loquitur, et verum judicet: nec ponat blanditiis sermonum muscipulam deceptionis, per quam occulte interimat innocentes. Si vere utique justitiam loquimini: justa judicate, filii hominum. Judaei justa loquebantur ad Christum, quando dicebant: Magister, scimus quia verax es, et in veritate viam Dei doces (Matt. XXII) . Non judicabant justa, quando petierunt Barabbam, filium mortis, et interfecerunt Christum, filium vitae (Joan. XVIII) . Vel aliter: Justa judicate, id est, vos qui judicatis justitiam bonam esse, recta judicate, hoc est, quod tibi non vis, alteri ne facias.
 
 
-[0990A] {#pl.26.0990a}
+[990A] {#pl.26.990a}
 Etenim in corde iniquitates operamini in terra. In hac terra quam habitatis, cogitatione mala, dum bona videmini loqui. Iniquitatem manus vestrae concinant. Opera enim vestra quae secundum allegoriam manus accipiuntur, iniquitate repleta sunt.
 
 
-[0990B] {#pl.26.0990b}
+[990B] {#pl.26.990b}
 Alienati sunt peccatores a vulva. Quidam de descensu animae in corpus, alii vero de Judaeis intelligunt: quod abalienati sunt a Deo: ex quo Maria genuit Salvatorem. Erraverunt ab utero, locuti sunt falsa. Praescius futurorum Deus, iniquitatem ipsam, prius quam nasceretur, exterminat. Ideo peccatores falsa loqui dicit, eosque errare atque alienari prophetat, sicut quondam de Esau qui priusquam gigneretur, ab haereditate Dei est repulsus (Malach. I et Rom. IX) .
 Furor illis secundum similitudinem serpentis. Illis, qui obiter per iram devorare, veneficis morsibus, Dei famulos volunt, et per poenitentiam negligunt. Sicut aspidis surdae, et obturantis aures suas, etc.: Diabolum vel satellites ejus dicit: qui cum quotidie noceant, et eis utique qui canticum per invocationem Dominici nominis indicamus: Illi obturato aurium aditu, saevire non desinunt. Aspis genus serpentis. Ille homo qui incantat, Marsus 16 dicitur, et trahit illas de tenebris ad lumen.
 
 
-[0990C] {#pl.26.0990c}
+[990C] {#pl.26.990c}
 Deus conteret dentes eorum in ore ipsorum, molas leonum confringet Dominus. In dentibus, aperta persecutio, in molaribus significatur abscondita. Deus conteret dentes eorum in ore ipsorum: ne lacerare valeant iniquis morsibus servos ejus. Molas leonum confringet Dominus. Malarum nequitiarum insidias: qui quasi molares leonum dentes ad validiorem morsum habentur.
 Ad nihilum devenient tamquam aqua decurrens. Sicut enim aqua decurrens, aut absorbetur a terra, aut in mari deficit: ita et isti ad hoc deducuntur ut pereant. Sicut aqua quae ab initio saeculi in gyro vadit: ita ipsorum est doctrina. Aqua decurrens, quod est torrens, hoc est, aqua quae montibus decurrit in valles. Vel sicut aquae hyemales cum veniunt, statim siccantur: sic isti cito transeunt. Unde dictum est: De torrente in via bibit (Psal. X) . Dominus de torrente in via bibit, quia de nostro accepit. Intendit arcum suum donec infirmentur. Per arcum, irae et comminationes Dei intelliguntur. Unde dixit: Nisi conversi fueritis, id est, de superbia ad humilitatem; arcum suum vibravit, sicut Paulus audivit: Saule, Saule, quid me persequeris (Act. IX) ? Intendit arcum suum, futurum judicium: donec infirmentur: hoc est, usque dum evanescant insidiae eorum.
 
 
-[0991A] {#pl.26.0991a}
+[991A] {#pl.26.991a}
 Sicut cera quae fluit, auferentur. Sicut enim cera igne dissolvitur, ita et isti futuro judicii igne perdentur. Supercecidit ignis, Judicium mortuis: Et non viderunt solem. Non intellexerunt Christum Dominum, qui est sol justitiae, de quo in judicio dicturi sunt impii: Et sol justitiae non luxit nobis (Sap. V) . Cecidit ignis, et non viderunt solem. Peccatores Christum ignem vident, justi solem justitiae. Aliter: Qui comminationibus Scripturarum territus agit poenitentiam, huic per ignem suppliciorum sol verus ostenditur.
 
 
-[0991B] {#pl.26.0991b}
+[991B] {#pl.26.991b}
 Antequam intelligant spinae vestrae rhamnum. Quasi vivos, quasi in ira absorbet eos. Antequam peccata vestra ad finem usque perveniant, et cogitationum spinae in arborem ebulliant peccatorum: Deus vos corripiet non iratus, sed quasi iratus. Non est quippe Dei ira, sed emendatio, et corripiet vos non ut vivos, sed quasi vivos. Qui enim spinas habent delictorum, vivi non merentur vocari. Priusquam intelligerent spinae vestrae rhamnum, haec ad populum peccantem loquitur: Rhamnus sentium genus est asperrimum aculeis, et flore gratissimum. Unde intelligitur duplam habere virtutem: ultionis et bonorum retributionis: id est, justis floret ad ornatum, peccatoribus praebet spinas ad 17 confringendum.
 Sicut viventes, sicut in ira absorbet eos. Velociter eos absorbet poena, quia qui non crediderit, jam judicatus est (Joan. III) . Viventes, id est, sapientes mundi qui per illorum sapientiam putant se, quasi viventes sint. Sed sapientia hujus mundi, stultitia est apud Deum. Sed ira Dei quam dicit, justa vindicta est.
 
 
-[0991C] {#pl.26.0991c}
+[991C] {#pl.26.991c}
 Laetabitur justus cum viderit vindictam. Impiorum: quia quando illi damnantur in poenis, isti laetificantur in praemiis. Manus suas lavabit in sanguine peccatorum. Quia difficilis est hic versiculus ad intelligendum: ipsa verba quae anteriores tractaverunt, educam; Hilarius beatus antistes et, ut ita dicam, inter procellas mundi magnus sustentator Ecclesiae, ita de eo dicit: « Justus manus suas, non peccatorum sanguine abluit: sed cum peccatores in sanguine sint, quia rei sunt sanguinum, manus suas ille ab omni reatu sanguinis continebit ablutas. » Tunc lavat justus manus in sanguine peccatorum cum vindictam de ipsis viderit, non procurantibus sanctis, et tunc faetabitur, cum post exitum eorum, ejus opera gloriose refulgent.
 
 
-[0991D] {#pl.26.0991d}
+[991D] {#pl.26.991d}
 Et dicet homo si utique est fructus justo. Tunc enim erit ejus fructus, cum ei Christus Dominus coelorum regna participaverit. Utique est Deus judicans eos in terra. Illi ante judicium finis in hac terra judicantur, de quibus superius diximus: Qui non crediderit, jam judicatus est. Et nos si in praeceptis Dei, aures non obturamus: si sanctorum monita, cum innocentia exsequamur, si nostrorum spinis facinorum non affligamur: si manus ab omni sanguine immunes cum innocentibus abluamus, honorabit nos Jesus Dominus dignis praemiis, quibus sancti cum ipso perpetualiter collaetantur. Amen.
 
 ### PSALMUS LVIII.
 
 
-[0992A] {#pl.26.0992a}
+[992A] {#pl.26.992a}
 PSALMUS LVIII.
 In finem, ne disperdas David in inscriptione tituli: quando misit Saul custodire domum ejus ut interficeret eum. Iste psalmus quia David docet per titulum custodire, Dominicae passionis declarat mysterium, dicens:
 Eripe me de inimicis meis, Deus meus, etc. Per hos inimicitiarum gradus usque ad effusionem ascenditur sanguinis. Inimici etenim fuerunt Judaei Jesu Christo Domino nostro, cum ei invidebant occulte. Insurrexerunt contra eum, cum praeceptis ejus obviaverunt. Operarii iniquitatis effecti sunt, cum manus armaverunt ad interfectionem. Viri sunt facti cruoris, cum sanguinem justi super se suosque filios futurum esse dixerunt (Matth. XXVII) .
 
 
-[0992B] {#pl.26.0992b}
+[992B] {#pl.26.992b}
 Quia ecce ceperunt animam meam: irruerunt in me fortes. Ut me traderent morti.
 Neque iniquitas mea neque peccatum, Domine, sine iniquitate cucurri, et direxi. Non haec David de se dicere potuit, qui se in alio psalmo plenum peccatis esse cognovit; sed de eo qui peccata nostra portans, sine ullo iniquitatis pondere usque ad exitum corporeae mortis cucurrit. Sine iniquitate cucurri, et direxi. Et iste psalmus ex persona Domini intelligi potest. Ait quippe: Venit princeps mundi istius, et invenit in me nihil (Joan. XVI) . Vel certe cucurrit: id est, de coelo venit in uterum, de utero in praesepe, de praesepi in crucem: de cruce in sepulcrum: de sepulcro ad inferos: de inferis victor remeavit ad coelos. Et direxit, non sensus suos, sed nostros, quia pravi erant, et tortuosi. Unde propheta dixit: Et erunt prava in directa, et aspera in vias planas (Isai. XIV) .
 
 
-[0992C] {#pl.26.0992c}
+[992C] {#pl.26.992c}
 Exsurge in occursum meum. Ad Patrem haec loquitur, a quo se in Evangeliis clarificari precatur. Qui et tamquam occurrens, manumque porrigens, respondit dicens: Et clarificavi, et iterum clarificabo (Joan. XII) . Quem occursum usque ad visitationem gentium extendi postulat, dicens: Sed exsurge in occursum mihi: id est, fac illos intelligere de illo cursu quem habui, quod ego aequalis tibi. Unde ait: A summo coelo egressio ejus, et occursus ejus usque ad summum ejus (Ps. XVIII) : hoc est, Deus Pater super omnes creaturas spirituales. Et vide. Ac si dicat: ut facias tu eos videre: id est, ut credant me aequalem tibi.
 
 
-[0992D] {#pl.26.0992d}
+[992D] {#pl.26.992d}
 Et tu, Domine Deus virtutum, Deus Israel: intende ad visitandas omnes gentes: non miserearis omnibus qui operantur iniquitatem. Ut cum justos visitatio divina respicit, illos peccati poena constringat. Et tu, Domine Deus virtutum: id est angelorum et hominum. Deus Israel: hoc est, Deus animarum videntium Deum. Christus ad Patrem: Intende ad visitandas omnes gentes, non solum in Judaea, sed etiam et in gentibus.
 
 
-[0993A] {#pl.26.0993a}
+[993A] {#pl.26.993a}
 Convertantur ad vesperum, et famem patientur ut canes. Usque ad exitum vitae suae, famem verbi Dei patientur, nec arguuntur in diversis malis, ut poenitentiam agerent. Et circuibunt civitatem. Sed nullam solemnitatum jucunditatem ac sacrificiorum in ea reperiunt. Vel de his loquitur, qui in fine ex Judaeis credituri sunt. Cum enim subintroierit plenitudo gentium, tunc omnis Israel salvus erit (Rom. XI) .
 Ecce loquentur in ore suo: et gladius in labiis eorum. Blasphemiae et infidelitates eorum, gladio comparatae sunt. Quoniam quis audivit. Nemo enim hominum audit, cum hi a Domino irridentur, sicut sequitur.
 
 
-[0993B] {#pl.26.0993b}
+[993B] {#pl.26.993b}
 Et tu, Domine, deridebis eos. Qui te in risu et despectu habent. Pro nihilo deduces omnes gentes. Illas quae te resurrexisse non credunt. Nam sunt in his multi credentes: qui non irridentur a Deo. Vel, omnes gentes, qui ligna, et lapides adorabant: nullis meritis praecedentibus, adducit illos Deus ad cognoscendam veritatem.
 Fortitudinem meam ad te custodiam. Id est omnes virtutes meas ad te custodiam, non ad me, sed ad te; quia semper in ipsis tibi laudes refero, non meis viribus. Unde Paulus dicit: Si enim accepisti, quid gloriaris quasi non acceperis (I Cor. IV) ? Fortitudinem meam ad te custodiam, quia, Deus, susceptor meus es. Fortitudinem illam custodiam dicit, quia animam ejus nemo auferre potuit, ipso dicente: Nemo eam auferet a me: sed ego potestatem habeo tollendi, resumendique eam (Joan. X) . Deus meus, misericordia ejus praeveniet me. Praevenit illum misericordia Patris: cum prius centurio eum Deum confessus est, quam videret ab inferis resurrexisse. Sed et multi percutientes pectora sua, revertebantur dicentes: Vere Filius Dei erat iste (Marc. XV) .
 
 
-[0993C] {#pl.26.0993c}
+[993C] {#pl.26.993c}
 Deus ostendit mihi super inimicos meos, ne occidas eos: nequando obliviscantur populi mei. Ut et si non credant, tamen intelligant eum esse Deum, juxta illud: et videbit omnis caro salutare Dei nostri (Luc. XXXIV) . Et non occidas illos, ne forte obliviscantur nominis tui.
 Disperge eos in virtute tua. Noli penitus delere Judaeos: quia populus tuus semper est appellatus, sed in toto orbe disperge, ut saltem sic emendati, superbire desistant, ut vel in hac dispersione scelus suum poenitendo deplorent. Et depone eos, protector meus Domine. Delictum oris eorum, sermones labiorum ipsorum. Destruantur in malitia sua: propter verba quibus Christum tuum negaverunt, et tamen filios Abrahae se esse jactitant. Comprehendantur in superbia sua. Hoc est, humiles fiant.
 
 
-[0993D] {#pl.26.0993d}
+[993D] {#pl.26.993d}
 Et de exsecratione et mendacio annuntiabuntur in consummatione. Exsecrabantur enim Dominum: cum eum filium Joseph fabri dicebant (Matth. VI) . Innectebant mendacium, cum eum daemonium habere aiebant (Matth. IX) . In ira consummationis, et non erunt. Ut non possint perseverare in malitia sua, sed in ea consummentur.
 
 
-[0994A] {#pl.26.0994a}
+[994A] {#pl.26.994a}
 Et scient quia Deus dominabitur Jacob, finium terrae. Nam sunt nonnulli qui se descendere ab Jacob genere gloriantur. Et finium terrae: id est omnium gentium.
 Convertentur ad vesperam, et famem patientur ut canes, et circuibunt civitatem. Ipsi dispergentur ad manducandum: si vero non fuerint saturati, et murmurabunt. Post diapsalma, iterat sententiam, qua inimici famem patientur ut canes: dum legis litteram cum circumcisione carnali, et sacrificia de nece pecudum prosequuntur. Sed quia in peregrinatione haec celebrant, nec ab his reficiuntur spiritualiter, murmurant contra Deum. Hinc propheta Dominicae mysterium resurrectionis contuens, exsultat et dicit:
 
 
-[0994B] {#pl.26.0994b}
+[994B] {#pl.26.994b}
 Ego autem cantabo fortitudinem tuam, Domine. Quia vicisti mortem. Vel fortitudinem divinitatis: quomodo vicit diabolum, hoc praedicabo. Et exsultabo misericordiam tuam. Quia diluculo surrexit. Mane, hoc est, quando convertit in juventute. Vel mane, initium fidei catholicae: vel mane, ut dixi, resurrectionem.
 Quia factus es susceptor meus et refugium meum in die tribulationis meae. Suscepisti me protectione praesidii tui, ne cum his conjungeretur conscientia mea.
 Adjutor meus, tibi psallam: quia, Deus, susceptor meus es: Deus meus, misericordia mea. Ipsi se Domino propheta pollicetur jugiter psallere, cujus ope adjutus atque susceptus est. Qui et nobis praestare dignetur, ut adjutorio ejus muniti, misericordia adjuti, resurrectione glorificati, mereamur in Ecclesia sancta laudes ejus immaculatis sensibus exaltare. Amen.
@@ -3078,39 +3077,39 @@ Adjutor meus, tibi psallam: quia, Deus, susceptor meus es: Deus meus, misericord
 ### PSALMUS LIX.
 
 
-[0994C] {#pl.26.0994c}
+[994C] {#pl.26.994c}
 PSALMUS LIX.
 In finem, pro his qui commutabuntur in tituli inscriptione, ipsi David in doctrinam, cum succendit Mesopotamiam Syriae et Syriam Sobal, et convertit Joab, et percussit Edom in valle Salinarum duodecim millia. Quaeritur ubi haec historia scripta sit. In Regnorum libris, quae hic manifestissime legitur (II Reg. VIII) . Sed ibi pro valle Salinarum LXX Interpretes ipsa Hebraea verba posuerunt, GEMELAII. Sed quia interpretatum non est, ab his qui Hebraei sermonis non habent notitiam, quid significet ignoratur.
 Deus, repulisti nos et destruxisti nos. Pertinet ad populum Judaicum. Quando illum permittebat Deus tribulari: quasi tunc videbatur repellere. Et modo Ecclesiam videtur repellere, quando illam permittit tentari per tribulationem. Nam aliter non repellit: quia dixit sanctus Paulus: Non repellit Deus plebem suam, quam praescivit (Rom. XI) . Unde et vox ad Jeremiam Prophetam ait: Vade, et destrue, et dissipa, et evelle, et aedifica (Jerem. I) . Ac si dixisset: Destrue vitia et peccata, et aedifica virtutes. Repellit nos ac destruit, cum peccamus. Miseretur et aedificat cum ad eum poenitendo revertimur. Iratus es, et misertus es nobis. Ira Dei justa vindicta dicitur.
 
 
-[0994D] {#pl.26.0994d}
+[994D] {#pl.26.994d}
 Commovisti terram. Corporis utique nostri. Et conturbasti eam. Cum tribulos produceret et spinas. Sana contritiones ejus, quia commota est. Mota est enim a malitiis: ut fructum exhibeat sanctitatis.
 
 
-[0995A] {#pl.26.0995a}
+[995A] {#pl.26.995a}
 Ostendisti populo tuo dura. Ut te attentius quaereret. Castigas enim omnem filium quem recipis (Hebr. XII) . Ostendisti populo tuo dura: hoc est, tribulationem. Unde sanctus Paulus dicit: Qui volunt pie vivere in Christo, persecutionem patiuntur (II Tim. III) . Potasti nos vino compunctionis. Ut confusi in facinoribus, compunctio sit ad te revertendi. Per vinum, lex populi Dei intelligitur, et ipsa compunctio gratia Dei est.
 Dedisti metuentibus te significationem, ut fugiant a facie arcus, ut liberentur dilecti tui. Praebuisti baptismum, quo abluti, fugeremus a futura ira: per quod non solum peccatores, sed etiam dilecti tui liberantur. Salvum fac dextera tua. Christo tuo, qui est salus nostra. Et exaudi me. Cum te invocavero. Dextera Patris, Filius est. Salvum fac. De illis dicit qui salvandi erunt, quando Filius tuus mittet me in dexteram tuam in die judicii. Unde in alio loco dicit: Dextera Domini fecit virtutem (Psal. CXVII) .
 
 
-[0995B] {#pl.26.0995b}
+[995B] {#pl.26.995b}
 Deus locutus est in sancto suo. Pater in Deo homine, de quo Gabriel ad Mariam ait: Quod nascetur ex te sanctum, vocabitur Filius Dei (Luc. I) . Vel ut sanctus Paulus dicit: Deus erat in Christo, mundum reconcilians sibi (I Cor. IV) . Laetabor et dividam Sicemam, et convallem tabernaculorum metibor. Quidam Sicemam Samariam putant: convallem vero tabernaculorum, hanc habitationem terrenam. Ergo cum venerit Dominus in laetitia splendoris aeterni judicare mundum, dividet Samariam: ac convallem tabernaculorum dimetietur. Tunc aliam partem ad beatitudinem transferet: aliam vero quam injustam reperiet, cum infidelibus puniet.
 
 
-[0995C] {#pl.26.0995c}
+[995C] {#pl.26.995c}
 Meus est Galaad, et meus est Manasses, et Ephraim fortitudo capitis mei. In Galaad atque Manasse, totum sibi subjectum indicat mundum. In Ephraim vero populi futuri: id est, Ecclesiae congregandae speciem signat: propter benedictionem Jacob, quam in eum effudit. Fortitudinem autem, ipsam Ecclesiam dicit, cujus factus est caput. Meus est Galaad, meus est Manasses. Universa haec de gentium vocatione dicuntur: quarum diversae virtutes, sub singulorum nominum interpretatione referendae erunt.
 Juda rex meus. Quia ex tribu Juda ortus est Christus. Quia non deficiet princeps de stirpe ejus: donec veniat Dominus, ut dixit Jacob: Juda, te laudabunt fratres tui: manus tuae in cervicibus inimicorum tuorum. Tu dominaberis super fratres tuos (Gen. XLVII) : Christus intelligitur per Judam, ut illud: Vicit leo de tribu Juda (Apoc. V, 5) . Moab olla spei meae. Moab in Genesi maledictionis suscepit opprobrium (Gen. XIX) : qui post decem generationes recipitur in Ecclesia Dei (Deut. XXIII) . Ideoque et olla spei, quasi post conversionem urens crudelitatem peccati. Spes enim Dei de peccatoribus haec est, ut decoctis peccatis, convertantur et vivant. Inde dicit Jeremias propheta: Vidi ollam succensam, et facies ejus a facie aquilonis (Jerem. I) . Et alibi dicit: Ab aquilone exardescent mala, quae sunt super terram (Ibidem) : id est, tribulationes veniunt a diabolo super terram, quae est Ecclesia, sicut Paulus dicit: Tribulatio patientiam operatur: patientia autem probationem: probatio vero spem: spes vero non confunditur, quia charitas Dei diffusa est in cordibus nostris, per Spiritum sanctum qui datus est nobis (Rom. V) .
 
 
-[0996A] {#pl.26.0996a}
+[996A] {#pl.26.996a}
 In Idumaeam extendam calciamentum meum. Usque in regionem Esau, apostolorum pedes dirigendos esse pronuntiat: quia in calciamentis, pedes: in pedibus vero gressus apostolici intelliguntur, juxta illud: Quam speciosi pedes evangelizantium pacem, evangelizantium bona (Nahum I et Rom. X) ! Idumaea interpretatur, sanguinea, sive terrena. Ac si dicat: In istos tales ostendam calciamentum meum, id est, mea exempla. Mihi alienigenae subditi sunt. Alienigenae: id est, gentes: subditae sunt Ecclesiae. In Allophylis, alienarum gentium pravitates ostendit, qui usque ad adventum Christi, in ignorantiae tenebris residebant. Nunc autem subditae, id est, humiliter auscultantes prophetiam, quae Christum annuntiat: per fidem suam, lucem vident magnam.
 
 
-[0996B] {#pl.26.0996b}
+[996B] {#pl.26.996b}
 Quis deducet me in civitatem munitam? Christus Dominus qui avertit impietatem ab Jacob: ipse deducet nos in civitatem Jerusalem: in qua sancti divinam circumstant majestatem. Vel, in civitatem munitam: hoc est, in Ecclesiam: quae munita est per fidem. Aut quis deducet me usque in Idumaeam? Ille qui se superius calciamenta extendere repromisit, ipse etiam prophetiam, id est, praedicationem propheticam dirigi jubet in eam.
 
 
-[0996C] {#pl.26.0996c}
+[996C] {#pl.26.996c}
 Nonne tu, Deus, qui repulisti nos? Ut probatos agnosceres. Repulisti, propter transgressionem nostram, vel peccatum Adae: hoc est, destruxit idololatriam, vel nostra vitia et peccata. Et non egredieris, Deus, in virtutibus nostris. Quia peccatis infirmi sumus.
 Da nobis auxilium de tribulatione: quia vana salus hominis. Audiant haec qui spes suas in potentatibus hominum, vel in terrenarum divitiarum splendoribus ponunt: quia vana est salus hominis, et Deus solus opportunum tribulationibus nostris praestat auxilium.
 In Deo faciemus virtutem, et ipse ad nihilum deducet tribulantes nos. In ipso sit virtus nostra: in ipso omnis gloria, et ipse ad nihilum rediget tam vitia, quae nos tribulant, quam inimicos, qui nos impugnant et a spe aeternitatis revocare conantur.
@@ -3118,60 +3117,60 @@ In Deo faciemus virtutem, et ipse ad nihilum deducet tribulantes nos. In ipso si
 ### PSALMUS LX.
 
 
-[0996D] {#pl.26.0996d}
+[996D] {#pl.26.996d}
 PSALMUS LX.
 In finem, in hymnis, Psalmus David. Vocem continet gratulantis prophetae de aeternitatis beatitudine.
 Exaudi, Deus, deprecationem meam. Fiducialiter se audiri postulat, quia scit se sanctum. Intende orationi meae. Ac si diceret: Vide eam si justa vel pura sit, ubi tu solus audis et vides in corde: sicut ad Moysen dictum est: Quid clamas ad me (Exod. XIV) ? Numquid voce clamoris dicit? Non: sed voce cordis clamat.
 
 
-[0997A] {#pl.26.0997a}
+[997A] {#pl.26.997a}
 A finibus terrae ad te clamavi: dum anxiaretur cor meum. Non de extremis terrae terminis, sed de hujus corporis habitaculo quod superindui cupit, et ex intimi cordis dolore clamavit, ut absorbeatur hoc quod mortale est a vita. A finibus: id est, a quatuor partibus mundi: quasi unus homo clamet. Vel unus homo, est una Ecclesia. Propter unitatem dicitur una. Unde et in Cantico canticorum dicitur: Una est columba mea (Cant. VI) , id est, Ecclesia in toto mundo diffusa. Dum anxiaretur: id est, propter transgressionem aliorum. Vel finem meum: dum nescit homo exitum suum. In petra exaltasti me: deduxisti me quia factus es spes mea. In Christo se exaltatum dicit, qui secundum Apostolum, et petra stabilis, et credentium spes nominatur. In petra exaltasti me: hoc est, in temetipso, ut illud: Petra autem erat Christus (I Cor. X) . Petrus de petra. Unde Dominus dixit: Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam (Matt. XVI) ; et alibi: Venerunt flumina, et flaverunt venti, et irruerunt in domum illam, et non cecidit; fundata enim erat supra firmam petram (Matt. VII) , quae est Christus. Deduxisti me: id est, in temetipso: quia tu es dux meus, tu es viator meus. Quia factus es spes mea. Vox Ecclesiae ad Christum. Ac si dicat: Quomodo tu resurrexisti immortalis, et nos sic credimus resurgere. Turris fortitudinis a facie inimici. Haec enim spes, Christus Dominus, turris nobis factus est a facie diaboli, vel nequitiarum ejus, ut nos ab ejus insidiis muniat ac defendat. Sed et Deus Pater factus est nobis turris fortitudinis: exaltans nos in petra, id est, in Christo suo. Tu, Christe, turris fortitudinis, qui vicisti diabolum, et dignatus es pati propter nos. Sunt ergo turres infirmitatis, id est, illi qui confidunt in virtute sua, sicut in Evangelio dicitur: Si quis vult turrem aedificare, et non computat sumptus ejus, et reliqua, postea qui viderint illudent ei dicentes: hic homo coepit aedificare, et non potuit consummare.
 
 
-[0997C] {#pl.26.0997c}
+[997C] {#pl.26.997c}
 Inhabitabo in tabernaculo tuo in saecula. In illo utique, ubi sine fine mansuri Deum jugiter contemplabimur. Protegar in velamento alarum tuarum, etc. Dum adhuc commoror in hoc corpore, tua muniar protectione. Protegar: id est, defendar. In velamento alarum. Alae tuae, duo Testamenta sunt, quibus protegitur Ecclesia. Vel sub protectione divinitatis.
 
 
-[0997D] {#pl.26.0997d}
+[997D] {#pl.26.997d}
 Dedisti haereditatem timentibus nomen tuum. Id est, in regno coelorum praestitisti eis, ut in vitam aeternam haereditent.
 Dies super dies regis. Regi aeterno: id est, Christo Domino, dies aeterni sunt, qui quotidie super dies augentur: quod claritatem ejus nulla discriminet nox. Adjicies annos ejus usque in diem generationis et generationis. Generatio igitur hujus regis prima est: qua de Deo Patre ineffabiliter nascitur. Secunda, qua factus est primogenitus mortuorum, quae extenditur usque ad illam generationem futuri judicii, de qua Dominus ait: Vos qui secuti estis me in regeneratione, cum sederit Filius hominis in sede majestatis suae, sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israel (Matt. XIX) . Ergo adjicientur inter istas generationes regis hujus, et dies et anni, cum congregatis electis, supplantatisque inimicis sub pedibus tradiderit: Regnum Deo Patri, ipsis simul congregatis sanctis, sicut sequitur:
 
 
-[0998A] {#pl.26.0998a}
+[998A] {#pl.26.998a}
 Permanet in aeternum in conspectu Dei. Manebit enim aeternus in his, quos tradidit Deo Patri in regnum coelorum, et fecit cohaeredes, et conformes ac participes sibi, nullo jam in his mortis dominio dominante. In conspectu Dei: id est, ubi non erit mutabilitas. Misericordiam et veritatem ejus quis requiret? Misericordia est: quia indulget nostra peccata. Veritas, ut amplius non peccemus, ut peccatum super peccatum non inducamus. Quis, propter quid hic dicit? Quia pauci sunt qui aliquid boni habeant, et Deum requirant, sed plus dicunt eorum virtute vel suis viribus, quam Dei donum. Misericordiam et veritatem quis requiret ejus? Non ejus requiritur misericordia ac veritas ab eis, qui in plenitudine Dei consistunt: Sed nec his quidquam deest, juxta illud oraculum Salvatoris: In die illa nihil rogabitis Patrem (Joan. XVI) . In hac ergo plenitudine propheta spem ponens, subjecit:
 
 
-[0998B] {#pl.26.0998b}
+[998B] {#pl.26.998b}
 Sic psallam nomini tuo, Deus, in saeculum saeculi. Vox Ecclesiae. Psallam, praedicabo, et opere complebo. Ut reddam vota mea de die in diem. Ut reddam vota mea: id est, quidquid spopondimus Deo custodire: De die in diem: hoc est, et hic te semper laudare, et in futuro sine fine. Psallet assidue et vota jugiter reddet, cum corruptio corporis hujus induerit incorruptionem, et mortale hoc induerit immortalitatem, et refulserit (I Cor. XV) . Quod et nobis praestare dignetur, ut conformes facti gloriae suae: eruti a corruptione mortis secundae, psallere mereamur nomini ejus in spiritualium oblatione votorum.
 
 ### PSALMUS LXI.
 
 
-[0998C] {#pl.26.0998c}
+[998C] {#pl.26.998c}
 PSALMUS LXI.
 In finem, pro Idithun, Psalmus David. Iste psalmus plenum in Deo affectum prophetae edocet, dicens:
 Nonne Deo subjecta erit anima mea? ab ipso enim salutare meum. Potest hoc et homo ille dicere: qui, relictis vanae deliramentis philosophiae, ac erroris idololatriae coeno, mundo se corde Domino subdidit.
 
 
-[0998D] {#pl.26.0998d}
+[998D] {#pl.26.998d}
 Nam et ipse Deus meus, et salutaris meus. Scit enim salutare mundi, Jesum Christum hominis formam suscepisse, qui se tranferat a morte in vitam. Ab ipso enim Deo salutare meum: sicut dixit Simeon: Quia viderunt oculi mei salutare tuum (Luc. II) . Et in alio loco dicit: Salutare vultus mei, Deus meus (Psal. XLI) . Adjutor meus, non movebor amplius. Firmiter enim se in eo staturum confidit. Adjutor meus in praesenti, susceptor in aeternitate. Ipse postea non timet cadere. Non habet ubi currat amplius, nisi usque ad Deum. Apostoli dixerunt ad Christum: Domine, ostende nobis Patrem, et sufficit nobis (Joan. XIV) .
 Quousque irruitis in hominem, interficitis universi vos, tamquam parieti inclinato, et maceriae depulsae? Non vult acquiescere iniquis, qui tenues hominum ac vitiosas mentes, in nova facinora inclinare compellunt. Interficietis vos omnes. Qui voluntatem habet occidendi, etiamsi non percutiat, occidit. Quasi parieti inclinato, et maceriae depulsae. Cum ego passionem pati advenerim, vos quasi invitum mori cogitis. Aliter, juxta Symmachi tamen interpretationem: Naturalis in vobis inversus est sensus: ut cum recti sitis creati, proni ad ruinam feramini.
 
 
-[0999A] {#pl.26.0999a}
+[999A] {#pl.26.999a}
 Verumtamen pretium meum cogitaverunt repellere: cucurri in siti. Declinat a talibus, qui non solum peccatores impugnant; sed etiam justis honorem auferre nituntur. Ideo currit in sancta siti: quia beati sunt qui esuriunt, et sitiunt justitiam (Matt. V) . Cucurri in siti. Cucurrit Christus de coelo, venit in uterum, de utero in praesepium: vel caetera his similia. Cucurrit sitiens, venit ad fontem: esuriens venit ad arborem. Vel sitivit, id est, in cruce salutem humani generis sitivit. Unde dictum est: De torrente in via bibit (Psal. CIX) . Et sancti currunt et sitiunt: Currunt, ut Paulus dicit: Cursum consummavi, fidem servavi (II Tim. IV) . Sitiunt, ut dictum est: Beati qui esuriunt, et sitiunt justitiam: quoniam ipsi saturabuntur. Ore suo benedicebant, et corde suo maledicebant. Proferebant ad seducendum ore venefico bona, cum mala cordibus retinerent.
 
 
-[0999B] {#pl.26.0999b}
+[999B] {#pl.26.999b}
 Verumtamen Deo subjecta erit anima mea: ab ipso enim salutare meum. Nam et ipse Deus meus, et salutaris meus, adjutor meus non emigrabo. In Deo salutare meum, gloria mea Deus auxilii mei, et spes mea in Deo est. Post interjectionem Diapsalmatis profitetur se sive adjutorium, sive gloriam ab ipso habere, qui nobis de his omnibus a passionis suae contumelia reliquit exempla.
 
 
-[0999C] {#pl.26.0999c}
+[999C] {#pl.26.999c}
 Sperate in eo, omnis congregatio populi. Ipse est et auxilium, et spes: in quo omnis coetus ecclesiasticus sperare debet ac deprecari, sicut sequitur: Effundite coram illo corda vestra: Deus adjutor noster in aeternum. Si cum fletu ei occulta cordium reseramus, ut omnes faciunt sancti, adjutoria ejus adipiscemur. Nam quia haec peccatores omittunt, adjecit:
 Verumtamen vani filii hominum, mendaces filii hominum in stateris ut decipiant, ipsi in vanitate in idipsum. Qui sub justitiae ponderatione atque eloquentiae vanitate, decipiunt innocentes. Filii hominis, filii Adam, filii transgressoris. Unde dicit: Filii hominum usquequo gravi corde (Psal. IV) ? Mendaces filii hominum in stateris. Salomon dicit: Pondus et pondus, mensura et mensura: utrumque abominabile apud Deum (Prov. XX) . Et in alio loco dicit: Statera dolosa abominabilis Domino, et pondus aequum voluntas ejus (Prov. XI) .
 
 
-[0999D] {#pl.26.0999d}
+[999D] {#pl.26.999d}
 Nolite sperare in iniquitate, et rapinas nolite concupiscere: divitiae si affluant, nolite cor apponere. Quia qui in his speraverit, regnum capere coeleste non potest. Unde dicit Apostolus ad Timotheum: Praecipe divitibus hujus saeculi non sperare in incerto divitiarum; sed in Deo vivo, qui praestat nobis omnia abundanter ad fruendum (I Tim. VI) .
 
 
@@ -7338,5 +7337,5 @@ Heu mihi, quia incolatus meus prolongatus est! Hoc sanctus dicit, qui corpus non
 Cum his qui oderunt pacem, eram pacificus: cum loquebar illis, impugnabant me gratis. Infelices nos, linguam nostram continere non possumus non detrahere: si nos aliquis offenderit, quasi vultum ostendimus pacatum, caeterum cor habet venenum. Monachi dicimur, et licet non simus quales esse debemus, tamen dicimur. Hora tertia oramus: hora sexta oramus: nona, lucernarium facimus: media nocte consurgimus: deinde gallicinio oramus. Videte quibus horis semper ad obsequium Dei suscitamur. Videte quid dicat, hora tertia, sexta, nona, lucernarium, medio noctis, gallicinio, mane primo. Hoc totum facimus, et non consideramus, quia si inimicitias habet anima nostra contra fratrem, sine causa oramus. In Evangelio enim quid dicitur? Si offers munus tuum ad altare, et recordatus fueris ibi, quod aliquid frater tuus habet adversus te (Matth. V) . Videte quid dicat: Non dixit, si habes aliquid contra fratrem tuum; sed, si aliquid frater tuus habet contra te. Rem quasi injustam videtur nobis imponere; si enim dixisset, si habes aliquid contra fratrem tuum, in nostra erat potestate quod habebamus. Nunc vero quid dicit? Si recordatus fueris, quod aliquid habet frater tuus adversus te. Respondeo ei: Domine, non est hoc in mea potestate, si frater meus habet aliquid contra me, ego nihil habeo contra eum. Si ille habet contra me, ad me quid pertinet? Et quare non vis suscipere munus meum, et dicis, si offers munus tuum ad altare, et ibi recordatus fueris quod frater tuus aliquid habet contra te: dimitte munus tuum, et vade prius reconciliari fratri tuo, et sic offeras munus tuum? Ecce ego nihil habeo; si ille habet, ad me quid pertinet? Respondet tibi Dominus: Et quid dicit? Male serve, intelligo animum tuum: Nihil habes contra fratrem tuum? nihil habes? amas illum? Quare ergo salvari eum non vis? Si amas illum, vade, roga eum ne ille contra te habeat, ut salvari possit. Sed ostendis quia non diligis cum; quia salvari eum non vis; vade, roga eum, mitte te ei ad pedes ejus, diebus et noctibus deprecare, dicito: munus meum dimisi ad altare, propter te victimas offerre non possum. Ille compungitur, et quid dicit? Si iste qui me rogat, non offert munus suum, ego qui rogatus sum, et non ignosco, quid facturus sum? Propterea dicit et Apostolus, ut inimicis nostris manducare demus, et bibere (Rom. XII) . Et quid dicit? Haec enim, inquit, faciens, carbones ignis congregas super caput ejus. Dicat aliquis, hoc inimici faciunt; ideo bene faciunt adversario, ut carbones ignis congregent super caput ejus. Sed aliud dicitur: si tibi ille male fecerit, et tu ei bene feceris, carbones ignis congregas super caput ejus, hoc est, mundas vitia ejus, et excoquis malitiam ejus, ut ad poenitentiam convertatur. Videte ergo quid dicat sanctus propheta. Cum his qui oderunt pacem, eram pacificus. Non dixit, qui volebant pacem: sed, qui oderunt pacem. Illi oderant pacem, et ego amabam eos qui oderant pacem. Ideo dicit et Apostolus: Quantum ex vobis est, cum omnibus hominibus pacem habentes (Rom. XII) . Rogemus fratrem. Si inimicus noster est, rogemus et bis, et ter, et septies. Tamen et si peccaverit frater meus, quotiens dimittam illi, septies? Dico tibi, non septies, sed septuagies septies, hoc est quadringenties nonagies (Matth. XVIII) . Si voluerimus computare de mane usque ad vesperam, tanta peccata facere non possumus, quadringenta nonaginta. Tamen quid dicit Dominus? Si septuagies septies peccaverit in die, et conversus rogaverit te, dimitte ei. Sed dicis, non ex toto corde convertitur, mentitur. Nos dimittamus Deo judicium; rogat me, deprecatur, non dicit hoc vere, Deus novit; Ego vocem audio, Christus cor intelligit: ego suscipio quod audio, suscipiat Christus quod novit. Deinde vide mercedem tuam: mentitur ille, tu verum suscipis; illius interfectio est, tua salus est. Hoc totum quare locutus sum? Quoniam in monasteriis, et maxime in coenobiis, solent esse ista vitia. Non erubescimus, non dolemus: dimisimus matres, dimisimus patres, dimisimus fratres, dimisimus sorores, dimisimus uxores, dimisimus filios, dimisimus patrias nostras, dimisimus domos, dimisimus cellulas nostras, dimisimus cellas, in quibus nati sumus, et nutriti, et dimisimus servulos, cum quibus nutriti sumus: venimus in monasterium, et propterea haec dimisimus omnia, ut propter rem frivolam rixam cum fratribus faciamus in monasterio? Dimisimus possessionem, dimisimus patriam, dimisimus saeculum, et propter calamum rixam facimus in monasterio? Si verbum amarum audiero, ferre non possum: aestuat in corde meo: scribitur in medullis meis diebus decem aut quindecim, non potest tolli de corde meo, loquor fratri meo, qui mihi injuriam fecerat, et pacem labiis promitto, et corde venenum teneo. Frequenter et oculi et vultus, mentis indicium sunt. Quando cor nostrum vulneratum est contra aliquem, non possumus eum aspicere rectis oculis: vultus ipse et oculi, quasi speculum animae nostrae sunt. Quid dicit Scriptura? Et non poterant loqui ei quidquam pacificum (Gen. XXXVII) , non poterat lingua mentiri, quod cor intus non continebat. Hoc igitur dico, vobis ipsis et mihi, neque enim ad hoc praedico, ut quasi me securum faciam: occasio istius versiculi compulit nos ita dicere. Grande malum est lingua. Domine, libera animam meam a labiis iniquis et a lingua dolosa. Non ab alterius lingua, sed a mea lingua libera. Nihil mihi nocet lingua alterius: mea lingua mihi inimica est. Domine, libera animam meam: Me libera a lingua mea, lingua mea gladius est: interficit animam meam. Puto quod inimico meo noceam, et nescio quod meipsum occido. Pugnant adversarii, quando loquor illis, et ego pacifica loquor. Illi habeant inimicalem animum, nos vero habeamus pacificalem animum, siquidem scriptum est et in Paralipomenon: Et egressi sunt, inquit, filii Israel ad pugnandum mente pacifica. Aliquis vadit ad pugnam, et mentem pacificam habet: sed Christianorum arma, pax est: pax Christi, quae exsuperat omnem sensum (Philip. IV) . Beati pacifici: non solum qui pacem faciunt inter rixantes, sed qui in seipsis pacem faciunt. Beati pacifici. Si alii rixam faciunt, et ego medius intercedam, et faciam inter eos pacem, et ipse non habeam pacem in mente mea: quid mihi prodest quod illi pacem fecerunt? Beati pacifici, quoniam filii Dei vocabuntur (Matth. V) . Beati pacifici qui loquuntur his qui oderant pacem, pacifica. Beati pacifici. Christus pax est. Si enim Salomon interpretatur, Christus: Salomon autem interpretatur, pacificus: ergo Christus Deus noster, pax est. Vadens ad coelum, nobis vexillum dimisit, dicens: Pacem meam do vobis, pacem meam relinquo vobis (Joan. XIV) . Servemus quod Christus donavit: habeamus pacem: Servemus pacem, et illa nos servat in Christo Jesu: cui sit gloria in saecula saeculorum. Amen.
 
 
-[26] {#pl.26.26}
+[26] {#pl.26.26.2}
 Sumpta ex Origene comparatio est, quam ipsemet ab Hebraeo quodam didicisse se profitetur. Placuit et S. Hilario. Dicemus de ea nos postea ad Praefationem alterius Expositionis Psalmorum, quam itidem falso tributam Hieronymo subnectemus. Diximus a Servato Lupo, in Collectaneo de tribus quaestionibus, laudari hunc Hieronymi locum iis verbis: Idem Doctor (Hieronymus) alio verbo sensum praedestinationis expressit in explanatione primi psalmi: Qui autem non credit, inquit, jam judicatus est; jam enim praejudicatus ad poenam est. Confer nunc verum Hieronymum, Dialogo contra Pelagianos, num. 28: In primo, inquit, psalmo canitur, quoniam non resurgunt impii in judicio. Jam enim in perditionem sunt praejudicati. Neque peccatores in consilio justorum; aliud enim est gloriam pendere resurgendi, aliud perire perpetuo. Placet nunc verum audire Hieronymum in Praefatione libri XVI Commentariorum in Isaiam: Sicut, inquit, omnis pene ad Romanos Epistola de veteri structa est Instrumento: sic et hoc testimonium de Psalmis, et Isaiae contextum est: Nam duo primi versus: Sepulcrum patens est guttur eorum, linguis suis dolose agebant, quinti psalmi sunt. Illud autem quod sequitur: Venenum aspidum sub labiis eorum, centesimi trigesimi noni psalmi est. Rursumque quod dicitur: Quorum os maledictione et amaritudine plenum est, de nono psalmo sumptum est. Tres autem versiculi, qui sequuntur: Veloces pedes eorum, usque, viam pacis non cognoverunt, in Isaia propheta reperi, etc. Porro ut in Psalmum decimum tertium una omnes importarentur in veteri Latina interpretatione, eoque magis in Graecum textum in Alexandrino exemplari, illud ipsum Pauli testimonium in causa fuit, quod praeter Apostoli intentionem acceptum est, ut ex eodem psalmo singuli versus putarentur desumi. Postremi tres habentur etiam in Proverbiis I, 16, quod Hieronymus dissimulat; verum minime invenire est quid simile in Deuteronomio, quod hic Pseudo-Hieronymus tradit. Minime vero meam addunt Septuaginta, qui tantum habent εἰσάκουσον, Κύριε, τῆς δικαιοσύνης: quin, ut vetus scholiastes notat, ipsi veteres interpretes,τὸ μοῦ οὐ προσέθηκαν. Quem laudat Eucherius uno fere saeculo post Hieronymum claruit. Ita enim vero, saturati sunt porcina, vel suilla, vetera quaedam Latina exemplaria ex Graeco legebant, ubi pro υἱῶν, filiis, lectum ὑῶν, porcis, velὑείων, ut hodiernus quoque Graecus textus habet porcinis, sive, porcina. Consule epistolam S. Paulini 50, ad Augustinum; et Augustini ad eumdem 149, n. 4 et seq. Quod Symmachi interpretationem spectat, mss. exemplaria pleraque legunt υἱοὶ, in casu recto, saturabuntur filii, quemadmodum etiam Agellius ad Symmachum, atque Eusebius, et Theodoritus, aliique testantur. Verus Hieron. in commentar. in Matth. cap. XXVII: Impii sunt qui psalmum istum ex persona David, sive Esther et Mardochaei dictum putant, cum etiam evangelista testimonia ex eo sumpta super Salvatore intelligat. Aquila, βρυχήματός μου, proprie, rugitus mei, non gemitus; sed et vereor ne sextam editionem hic cum illa Theodotionis confundat, qui revera βοήσεώς μου vertit, ut et quinta; nam sexta δεήσεών μου habet, nempe supplicationum mearum. Hieronymum Origeniano errori de sanctis hominibus, qui vere natura angeli essent, adhaesisse, ex hoc psalmi commentario Genebrardus suspicatur. Quam vero ab hoc errore S. doctor abhorruerit, evincunt ep. ad Evang. de Melchisedech in nostra recens. 73 et 121 ad Algas. Quaest. 1, etc. Quin econtrario novum exinde excudere argumentum licet contra hujusce operis germanitatem. Vid. quae in cap. I Aggaei annotavimus. Scilicet nomen Abimelech, quod Patrem regem sonat, commune regum Palaestinae fuit, ut illud Pharaonis, regum erat Aegypti. Id ex hoc ipso psalmi titulo constat, ubi Achis Abimelech appellatur. S. Basilius in hunc locum οἱ βασιλεῖς τῶν ἀλλοφύλων κοινὸν μὲν εἶχον ὄνομα τὸ Ἀβιμέλεχ. Reges Alienigenarum (Palaestinae, sive Philistinorum) communi nomine Abimelech vocabantur. Vox Dei nec in Hebraeo est textu, nec Graeco, nec demum in Lat. apud S. August. legitur: ac videtur quidem ex his commentariis ipsave Augustini interpretatione irrepsisse in Romanum, ut vocant, Psalterium. Quod cervis comparatum est a natura, id ad moralem sensum torquent plerique veterum Patrum, et cumprimis Epiphanius in Physiologo, ubi cervum, serpentibus halitu suo excitis, iisque devoratis, obiturum, ait, mortem, nisi venenum ante trium horarum spatium praevertat. Noster hic auctor ex illo Epiphanii testimonio sumpsisse videatur. Locum hunc Servatus Lupus in Collectaneo de tribus quaestionibus, sub finem recitat totidem verbis tamquam ex Hieronymi Commentario, quemadmodum et supra in psalm. primum alium hujusce Breviarii locum describens, Hieronymo acceptum refert. Quamquam totam veri Hieronymi ad Principiam Epistolam in nostra recensione 65, quae tota in hoc est exponendo psalmo XLIV, operae pretium fuerit cum hac pseudo-Hieronymi enarratione contulisse; hic tamen praestat ipsa describere S. Patris ad hunc locum verba, ubi, pro eo, inquit, quod nos transtulimus, domibus eburneis, quia in Graeco scriptum est, ἀπὸ βάρεων ἐλεφαντίνων, quidam Latinorum ob verbi ambiguitatem, a gravibus, interpretati sunt, cum βάρις verbum sit ἐπιχώριον Palestinae: et usque hodie domus ex omni parte conclusae in modum aedificatae turrium ac moenium publicorum, βάρεις appellentur. Vide et quae nos ibi observamus. Amalech nomen nec in Hebraeo nec in Graeco aut Latino est textu. Scriptionem quoque nominis ipsa statim interpretatio rejicit, nam Amalech non parturientem interpretatur Hieronymus, sed populum lambentem, etc. Corrigendum vulgo putant in Machalath, Hebraice , aut Maeleth, ut Latini quidam codices habent. Sed neque istud nomen exponit S. doctor parturientem, quin potius chorum, seu symphoniam, ut in epist. 21, ad Damasum de filio prodigo. Et vero , Chorum denotare, constat psalm. CXLIX, 3 et alibi, a radice , saltare. Quod si parturientem interpretari oporteat, a Chul deflectenda sit nominis etymologia. Notum illud Ovid. de Medic. fac.: Nos media, Marsis finduntur cantibus angues. Malim reponi, ad confingendum. Confer Hieron, in cap. III Isaiae et in serm. 4 et 10. Vid. quae observamus ad lib. [de Spiritu] S. Tom. 2, col. 157. Immo hanc verus Hieronymus lectionem multis reprehendit. Vide in Jovinian. lib. I, cap. 12, et initio Commentariorum in Oseam. Consule verum Hieron. Commentario in Matthaeum cap. XIII, vers. 35, et quae in eum locum observamus. Origenes homil. 4 in Exod.: Per ranas indicari singulariter arbitror carmina Poetarum, qui inani quaedam et inflata modulatione, velut ranarum sonis et cantibus mundo huic fabulas intulerunt, etc. Tractator in sua transtulit. Satis inepte callidum cum duplici ll, penitus diverso sensu. Chami nomen tractator exponit, quod verus Hieronymus calidum, sive calorem, interpretatur. Origenianum quoque Lexicon, Χᾶμ, θέρμη: Cham, Calor. Nec tamen auctor, quod in promptu erat, ex hoc titulo psalmum Moysi tribuendum concludit. Docuerat vero id Hieronymus cum alibi, tum ex Origenis sententia lib. I contra Rufinum: Octogesimum quoque nonum psalmum, qui scribitur Oratio Mosis hominis Dei, et reliquos undecim qui non habent titulos, secundum Huilli expositionem, ejusdem Moysi (Origenes) putat: nec dedignatur Hebraeam Scripturam interpretans, per singula loca quid Hebraeis videatur inserere. Vid. epist. in nostra recensione 140, ad Cyprianum num. 6, et quae in eum locum annotamus. Inde et conficias, plane simili recurrente sententia, Hieronymum de suo hoc opere fieri non potuisse ut taceret, si istud elucubrasset. Verus Hieronym. in Michaeam cap. V: Quantum ego possum mea recolere memoria, numquam venatorem in bonam partem legi. Ismael et Esau venatores fuerunt, et praecesserunt in typo populi Judaici. Quibus succinit Ambrosius in psal. CXVIII: Nullum invenimus in divinarum serie litterarum de venatoribus justum. Tota haec περικοπὴ ab his verbis: Iste locus usque in finem ex Hieronymo recitat S. Augustinus in Commonitorio ad Fortunatianum, seu Epist. 148, affirmatque ab eo scriptam, cum hunc psalmum exponeret. Ait enim: Ne multa commemorando majores moras faciam, hoc unum S. Hieronymi interpono, ut noverit iste frater, etc . . . . . Cum ergo ille vir in Scripturis doctissimus psalmum exponeret, ubi dictum est: Intelligite ergo qui insipientes estis in populo et, stulti aliquando sapite, qui plantavit aurem non audiet aut qui finxit oculum non considerat: inter caetera: Iste locus, inquit, adversus eos maxime facit, etc. Vide quae in praefixa huic operi admonitione hac de re diximus. Recole quae paulo superius in psalm. LXXVII ad geminum istius locum observamus. De cynomyia, quae subsequitur, atque hic auctor contra veri Hieronymi sententiam vertit in caninam muscam, vide quae in praefixa admonitione perstrinximus. Vide quae sub initium epist. in nostra recensione 30, ad Paulam, observamus, not. e, col. 444. Juvabit recoluisse quae tradit Euthymius in hunc locum. Quod sequior ista Hieronymi aetate sit, reum ementiti nominis tractatorem hunc agunt eruditi. Est tamen hic locus et in Aquicinctensi ms. apud Martene Anecdotor. tom. IX, ubi Hilario Pictaviensi, seniori scilicet Patri, opus ascribitur. Vide quae in praefixa Admonitione observamus. Confer verum Hieronymum initio libri IV, pag. 181, Comment. in Matth. Notatum Martianaeo, hanc mss. codicum lectionem esse pro chazab, quod editi praeferebant. Ex quo et imperitiae tractatorem hunc arguit, qui ultimam syllabam nominis chazab, confuderit cum prima vocis sequentis ma, id est, quid: indeque effecerit dictionem zecam, vel zecham, legendo Caph, pro Beth. Vide admon. nostram. Hoc loco non potuerunt editiones veteres restituere voces interpretum graecorum, quae leguntur in mss. codicibus nostris paululum depravata. [MART.] Verus Hieronymus, Quaest. in Genes. c. XLV: Licet in plerisque codicibus pro vidua, hoc est, pro χήρα, nonnulli legant θήραν, in Hebraeo habet Seda, id est, cibaria. Et χήραν quidem cum Alexandrino quaedam alia exemplaria habent, et S. Hilarius in hunc locum lectionem eamdem ex translationis auctoritate laudat. Vide Quaestion. in Genes., loco laudato: et quae nos ibi observamus. Vide praefixam huic libro admonitionem nostram. Facile hic est Egregorωn lib. Puta Origenem, Commentar. in Job. Id non de salice, sed de alia planta, quam Agnum castum vocant, veteres prodidere. In ea tamen sententia verus Hieronymus fuit lib. II, cap. XIV, commentar. in Zachariam. Videtur ex S. Hilario delibasse, ubi ille, lignorum, inquit, salicum natura ea est, ut arefacta licet, si modo aquis alluantur, virescant: deinde excisa, atque in humido fixa, radicibus sese ipsa demergant. Et sub hujus arboris natura sanctos, et fideles viros significari prophetica auctoritas est. Locus insignis ad veritatem corporis Christi in mysterio Eucharistiae comprobandam ex vetustissimo auctore ecclesiastico. Quamvis enim eam plane demonstrent editiones Erasmi et Mariani, ubi hoc modo legimus, quia vera caro Christi est. Caeterum dicamus, etc., auctior tamen est ac magis explicata lectio manuscripti codicis Corbeiensis n. 134, qui complectitur expositionem quinquaginta et octo psalmorum, quam maxima parte in suos commentarios transcripsit falsus iste Hieronymus veterum compilator, ut mox dicturus sum in admonitione proxime sequenti post praesentem Explanationem, seu Breviarium S. Hieronymo ascriptum. Igitur in supradicto ms. Corbeiensi haec leguntur, Et haec quidem accipimus, QUIA VERE CARO CHRISTI EST et VERE SANGUIS CHRISTI EST. Caeterum dicamus, etc. Quae profecto invictissime demonstrant Christianis quarti saeculi persuasum fuisse omnino, verum Christi corpus et verum sanguinem in mysterio Eucharistiae contentum, nobis in cibum et potum datum esse, et sumptum sub symbolis panis et vini. [MART.]--Veteres editiones alterum comma, et vere sanguis Christi est, solemni scribarum lapsu ob ejusdem verbi recursum praetermittunt. Martianaeus, qui locum e ms. Corbeiensi restituit, animadverti praeterea jubet insigne testimonium ad veritatem corporis Christi in Eucharistia comprobandam. Hoc nomen ΙΑΟ Hebraice confundunt veteres editiones cum alio nomine Dei consequenti , ΙΑ. Quia Erasmus et Marianus Victorius nescierunt nomen tetragrammaton legi apud veteres ΙΑΟ. Consule supra exemplaria Origeniani lexici Hebraicorum Nominum, ubi Ἰαὼ interpretatur Κύριος, ἢ Θεὸς, ἢ Ἀόρατος, Dominus, vel Deus, vel invisibilis. [MART.] --Huc refer epistolium de decem Dei nominibus ad Marcellam in nostra recensione 25. Pro Iao veteres editiones Ia praeferunt. Immo vero tibias ipsas, κνήμας nempe, non ocreas, seu περικνημίδας intelligi opus est ex Graeco textu, et Patrum interpretatione. Ambrosius in Psalter. habet in tibialibus. Huc refer interpolatorem Ignatianae epist. ad Philadelphenos, ubi se ait, confugere ad Evangelium tamquam ad carnem Jesu Christi. Vide et Clement. Alexand. Paedag. l. I, c. 6; Origenem in Levitic. homil. 7, c. 10; Euseb. lib. III Theolog. Eccles. contra Marcellum Ancyranum. Alii libri habent, Corpus Christi, pro Jesu.

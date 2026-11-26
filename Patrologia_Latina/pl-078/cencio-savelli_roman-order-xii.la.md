@@ -1,17 +1,17 @@
 ---
-id: pl.078.3539
-sigla: pl.78.roman-order-xii
+id: pl.078.3539.la
+work: pl.078.3539
 title: "Roman Order XII"
-work: "Roman Order XII"
 creator: "Cencio Savelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3539.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order XII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Cencio Savelli  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus XII
 ORDO ROMANUS XII, DE CONSUETUDINIBUS ET OBSERVANTIIS, PRESBYTERIO VEL SCHOLARI, ET ALIIS ECCLESIAE ROMANAE IN PRAECIPUIS SOLEMNITATIBUS Auctore CENCIO DE SABELLIS cardinale.
@@ -508,5 +507,5 @@ Domine Deus omnipotens, cujus est omnis potestas et dignitas, te supplici devoti
 91. Demum vero pontifex Romanus sursum altare imponit ei diadema, in eo dicens: Accipe signum gloriae, in nomine Patris, et Filii, et Spiritus sancti, ut, spreto antiquo hoste, spretisque contagiis vitiorum omnium, sic judicium et justitiam diligas, et ita misericorditer vivas, ut ab ipso Domino nostro Jesu Christo in consortio sanctorum aeterni regni coronam percipere merearis. Qui cum Patre et sancto Spiritu vivit, etc.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Hoc Lectionarium vocatur Liber Comitis, editus apud Pamelium. Vide appendicem Capitularium Baluzianam. Ita constet hic scriunrii, non scriniarii. Formam hujusmodi calceorum, aliorumque praefecti urbani ornamentorum habes in libro Felicis Contelorii de praefecto Urbis. Planellorum nomine, quos hic reaccipit pontifex, intelliguntur calcei, quos antea deposuerat. Id patet ex num. sequenti. Alia assignatur Oratio ad Collectam in Sacramentario Gregoriano, nempe Erudi, quaesumus, Domine, plebem tuam. Est autem Oratio ad Collectam illa quae dicitur in loco ubi fit Collecta seu conventus ad Processionem, qua de re supra in commentario nostro. Hoc loco indicat Onufrius veterem librum Caeremonialem editum nomine Caroli Magni, qui liber modo circumfertur sub nomine Alcuini. Hunc confer cum Ordine Romano vulgato, cujus pleraeque Orationes, quae ad hunc diem pertinent, desunt in Codice Vindocinensi. Omittebantur haec verba tempore Urbani VI erga papam, ex Caeremoniali Petri Amelii, inferius. Nihil hic dicitur de Sabbato ante Palmas, quo potissimum die pontifex eleemosynam tribuit in memoriam facti Mariae sororis Lazari, quae ante sex dies Paschae unxit pedes Domini. Ideo haec Sabbati dies a statione publica vacat, ut habet vulgatus Alcuinus, non tamen a celebratione Missae, quae ex praecedentibus feriis repetitur. De fermento eodem die distribuendo lege commentarium nostrum. Hoc caput cum sequente in solo Codice regio invenimus. De hoc portatorio seu feretro actum est in commentario praevio. Nihil ejusmodi legitur in libro Sacramentorum Gelasiano, quem eruditus Thomasius publici juris fecit. Manus est presbyterium duplex, ex superiori libro Benedicti canonici, num. 21. Haec basilica sancti Laurentii adhaeret palatio Lateranensi. Ita etiam legit Panvinius. An femoralia cerata? Lege Anastasium in Vita Adriani papae, ubi Carolus Magnus Romam ingressus Sabbato, in basilica Salvatoris juxta Lateranum dicitur stetisse, quousque baptismatis sacramentum pontifex perficeret, quod Onufrius notavit. Vide ibidem eumdem Anastasium de sequentibus diebus. Interpretatio ad verbum: Pascha sacrum nobis hodie ostensum est, Pascha novum, sanctum Pascha, mysticum Pascha, maxime venerabile Pascha Christi redemptoris, Pascha immaculatum, Pascha magnum Pascha fidelium, Pascha portas nobis paradisi reseravit, Pascha omnes reformans mortales, novum Papam, Christe, conserva Hinc illustrari potest locus obscurus supra, pag. 164, ubi pro vineis forsan legendum. Onufrius reddidit psalmam seu salmam, quo nomine sagma seu onus ac sarcina equi aliusve animalis oneriferi intelligitur. Leo IV constituit, testante Anastasio, ut in basilica sancti Petri Vesperae a cuncto clero et a schola in die natalis ejus psallerentur. Onufrio duas salmas mortellae. De salma superius dictum; quid autem sit mortella seu mortula, aliis divinandum relinquo. Infra, num. 75, legitur sex fascios mortulae pro camera sua; Onufrio mortellae. Quomodo hanc crucem Sergius papa primus invenerit, Anastasius tradit. Hinc patet librum hunc tempore Coelestini III scriptum fuisse. Fusior et distinctior est Ordo apud Onufrium Panvinium; at satius visum est Codicem nostrum, uti jacet, exhibere. Eadem fere verba ab Henrico I imperatore dicta refert Ditmarus initio lib. VII.

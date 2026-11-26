@@ -1,25 +1,24 @@
 ---
-id: pl.221.4156
-sigla: pl.221.philological-index
+id: pl.221.4156.la
+work: pl.221.4156
 title: "Philological index"
-work: "Philological index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0800"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–800"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4156.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Philological index
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0800  
-
+**Columns**: 221–800  
 [221] {#pl.221.221}
 Index philologicus
 CCXXXII. INDEX PHILOLOGICUS, ORDINE ALPHABETICO REVOCANS VERBA VARIA QUAE EX ARABICO, CHALDAICO, HEBRAICO, SYRIACO, IN LATINUM A SS. PATRIBUS TRANSLATA FUERUNT ET ENUCLEATA.
@@ -37,7 +36,7 @@ ABDO ( servus ejus ).--S. Hieron., XXIII, 801. S. Isid., LXXXII, 278 .
 ABEL ( fratris interfectio, parentum luctus ).--Auctor incertus, IV, 913 . ( luctus, vanitas, vapor, miserabilis ). S. Hieron., XXIII, 773 . S. August., XLI, 461 . S. Gregorius Magn, LXXIX, 199 . S. Isidor., LXXXII, 275 . LXXXIII, 228 . Beda, XC, 522 ; XCI, 63 ; XCIII, 286 , 290 ; Raban. Maur., CVII, 501 ; CXI, 32 . Walaf. Strab., CXIII, 98 . Angelom., CXV, 146 . Remigius Antissiod., CXXXI. 68 , 970. Guibert, CLVI, 79 . Rupert., CLXVII, 322. Godefridus CLXXIV, 666 . Petrus Comestor, CXCVIII, 1076 .
 
 
-[0752] {#pl.221.0752}
+[752] {#pl.221.752}
 ABELMAULA ( luctus parturiens ).--S. Eucherius, L, 1178. Claudius Taurin., CIV. 765. Hervaeus, CLXXXI, 121 .
 ABELSATHIM vel ABELSETTIM ( luctus spinarum ).--S. Hieron., XXII, 723; XXIII, 791. Raban Maur., CVIII, 825; CXI, 368 .
 ABENESER ( lapis adjutorii ).--S. Hieronymus, XXII, 706 . S. Augustinus, XLI, 509 . Rabanus Maurus, CIX, 34 ; CXI, 369 .
@@ -51,7 +50,7 @@ ABIEL ( pater meus Deus ).--Rabanus Maurus, CIX, 36 , 319 . Angelomus, CXVI, 291
 ABIESER ( pater adjutor ).--Rabanus Maurus, CVIII 598 . Walafridus Strabus, CXIII, 384 . Hervaeus, CLXXXI, 117 .
 
 
-[0753] {#pl.221.0753}
+[753] {#pl.221.753}
 ABIGAIL ( patris exsultationis persona ).--Beda Ven., XCI, 682 . Rabanus Maurus, CIX, 64 . Angelomus, CXVI, 325 . Rupertus, CLXVII, 1112. Godefridus, CLXXIV, 304 .
 ABIMELECH ( pater meus rex, patris mei regnum ).--S. Hieronymus, XXIII, 775; XXVI, 919 , 975 . S. Augustinus, XXXVI, 302 , 308 Primasius, LXVIII, 823. Cassiodorus, LXX, 233 . S. Isidorus Hispalensis, LXXXII, 278 . Beda Ven., XCI, 249 . Rabanus, CVIII, 1175 ; CIX, 59 , 370 , 394 . Walafridus Strabus, CXIV, 252 . Angelomus, CXV, 190 , 210 . Bruno Carthus., CLII, 769. Guibertus, CLVI, 198 . Bruno Astensis, CLXIV, 884 . Rupertus, CLXVII, 453 . Gerhohus, CXCIII, 161 . Garnerius, CCVI, 680 . Sicardus, CCXIII, 302 .
 ABINADAB ( pater meus spontaneus ).--Rabanus Maurus, CIX, 32 , 70 , 319 . Walafridus Strabus, CXIII, 645 . Angelomus, CXV, 332 , 349 . Rupertus, CLXVII, 1127 .
@@ -75,7 +74,7 @@ ACHAZIAS ( apprehendens Dominum ).--S. Isidorus, LXXXII, 180 . Rabanus Maurus, C
 ACHELDAMA ( ager sanguinis ).--S. Hieronymus, XXIII, 839; XXVI, 1046 .
 
 
-[0754] {#pl.221.0754}
+[754] {#pl.221.754}
 ACHELDEMACH ( parvulus venit ).--Rabanus Maurus, CXI, 370 .
 ACHIAS ( umbraculum ).--S. Gregorius Magnus, LXXIX, 362, 363 . S. Isidorus Hispalensis, LXXXIII, 1283 . Beda Ven., XCI, 587 . Rabanus Maurus, CIX, 113 , 399 .
 ACHIEL ( unicus Deo ).--Claudius Maurus, Rabanus, CIX, 205 ; CIV, 746.
@@ -107,7 +106,7 @@ AEGYPTII ( affligentes ).--S. Isidorus, LXXXII, 333 .
 AEGYPTUS ( Persequens, tribulans ). S. Hieronymus, XXIII, 775; XXIV, 259 . S. Augustinus, XXXVI, 1001 ; XXXVII, 1477, 1750. S. Prosper, LI, 384 . S. Gregorius Magnus, LXXIX, 187 , 417 . Beda Vener., XCII, 564 ; XCIII, 841 , 1041 . Rabanus Maurus, CX, 171 , 797; CXI, 342, 439 ; CXII, 915 . Walafridus Strabus, CXIII, 1054 . Haymo, CXVI, 420 ; CXVII, 24 , 108 , 1035 ; CXVIII, 77 . S. Bruno Carthus., CLII, 1237 . Bruno Astensis, CLXIV, 1001 . Rupertus, CLXVIII, 255 . S. Bernardus Claraeval., CLXXXIX, 822 . Petrus Lombardus, CXCI, 1191. Gerhohus, CXCIV, 652. Petrus Cellensis, CCII, 703 .
 
 
-[0755] {#pl.221.0755}
+[755] {#pl.221.755}
 AEINAIIN, AENAN ( fontes ).--S. Hieronymus, XXIII, 779. S. Augustinus, XLII, 1120 . S. Isidorus, LXXXIII, 270 . Rabanus Maurus, CVII, 629 . Walafridus Strabus, CXIII, 167 .
 AELAM, Godefridus, CLXXIV, 80 . Hugo a S. Victore, CLXXVII, 1108 . Hervaeus, CLXXXI, 145 , 204 .
 AETIOPES ( humiles, dejecti ).--S. Hieronymus, 259. Beda Vener, XCIII, 841 . Rabanus Maurus, CXI, 444 . Hervaeus, CLXXXI, 145 . Philippus de Harveng, CCII, 1187 .
@@ -137,7 +136,7 @@ AMALECITUS ( populus lambens ).--S. Gregorius Magnus, LXXVI, 1270 ; LXXIX, 397 .
 AMAN ( frater ejus ),--S. Augustinus, XXXVII, 1110. Rabanus Maurus, CIX, 635 ; CXI, 109 . Garnerus Ling., CCV, 754 .
 
 
-[0756] {#pl.221.0756}
+[756] {#pl.221.756}
 AMANA ( iniquitas ).--Angelomus. CXIV, 609 . Anselmus Laudunensis, CLXII, 1207 . S. Bernardus, CLXXXIV, 152 . Wolbero, CXCV, 1159 . Philippus de Harveng, CCIII, 384 .
 AMASIAS ( sermo Domini ).--Rabanus Maurus, CIX, 62 . ( populus elevatus ).--Haymo, CVII, 197 . Paschasius Radbertus, CXX, 91. e
 AMATHI ( veritas mea, indignatio mea ).--S. Hieronymus, XXXIII, 774 , 791 . S. Isidorus, LXXXII, 285 . Rabanus Maurus, CIX, 1198 . Haymo, CXVII, 128 .
@@ -163,7 +162,7 @@ ANDREAS ( virilis, decorus, respondens ).--S. Hieronymus, XXX, 596 . S. Isidorus
 ANNA ( gratia ).--S. Hieronymus, XXII, 376 , 558 ; XXX, 587 . S. Augustinus, XLI, 528 , S. Eucherius, L, 1048. S. Isidorus, LXXXII, 279 ; LXXXIII, 392 , 425 . Beda Vener., XCI, 502 ; XCII, 347 . Smaragdus, CII, 66 . Druthmar., CVI, 1505. Rabanus Maurus, CIX, 14; CXI, 57 . Angelom. CXV, 247 , 253, 258. Rupertus, CLXVII, 1062 . Godefridus, CLXXIV, 91 . Hugo a S. Victore, CLXXV, 682 . Gerhohus, CLXXV, 707 .
 
 
-[0757] {#pl.221.0757}
+[757] {#pl.221.757}
 ANTIOCHUS ( paupertatis silentium ).--Rabanus Maurus, CIX, 1139 . Godefridus, CLXXIV, 1132 .
 AOD ( gloriosus, laus ).--S. Hieronymus, XXIII, 775; 786. S. Isidorus, LXXXII, 278 . Rabanus Maurus, CVIII, 1131 ; CXI, 55 . Godefridus, CLXXIII, 269 .
 APHEC ( furor novus, apprehendens ).--Beda Vener., XCI, 702 . Rabanus Maurus, CVIII, 1062; CIX, 26 ; CXI. 61 . Walafridus, CXIII, 620 . Angelom. CXV, 280 , 281
@@ -196,7 +195,7 @@ ARMATHAIM SOPHIM ( excelsa, specula ).--Angelomus, CXV, 252.
 ARNON ( illuminatus ).--S. Hieronymus, XXIV, 234 . Rabanus Maurus, CVIII, 714 ( maledictio ), 722 , 852. Walafridus Strabus, CXIII, 1257 . Petrus Damianus, CXLV, 1044 . Rupertus, CLXVII, 890 . Hervaeus, CLXXXI, 177 . Ae red., CXCV, 479 .
 
 
-[0758] {#pl.221.0758}
+[758] {#pl.221.758}
 AROER ( sublevans ).--S. Hieronymus, XXIII, 791; XXIV, 174. Godefridus, CLXXIV, 1170 . Hervaeus, CLXXXI, 183 .
 ARPHAXAD ( sanans depopulationem ).--S. Hieronymus, XXIII, 775; S. Isidorus, LXXXII, 276 .
 ASA ( tollens, sustollens ).--S. Isidorus, Hispalensis, LXXXII, 280 . Druthmarus, CVI, 1271. Rabanus Maurus, CVII, 741; CIX, 203 , 204 ; CXI, 60 . Angelomus, CXV, 475 . Paschasius, CXX, 91.
@@ -225,7 +224,7 @@ AZOR ( adjutor )--S. Hieronymus, XXV, 98 . Druthmarus, CVI, 1173. 1275 . Rabanus
 AZOTUS ( ignis generationis, ignis uberis, dissolutio, effusio incendium ) S. Hieronymus, XXIV, 259 ; XXV, 998, 1359 , 1482. S. Isidorus, LXXXIII, 431 . Beda Vener., XCI, 529 . Rabanus Maurus, CIX, 27 . 29 , 1156 , 1180 , 1191 ; CXI, 377 Angelomus, CXV, 283 . 285 , 286 . Haymo, CXVII, 127 . Paschasius Radbertus, CXX, 1118 . Rupertus, CLXVIII, 270. Godefridus, CLXXIII, 60 . Hugo a S. Victore, CLXXV, 664 .
 
 
-[0759] {#pl.221.0759}
+[759] {#pl.221.759}
 BAAL seu BAALIM ( habens, vir, ascendentes, superiores ).--S. Hieronymus, XXIII, 792; XXV, 832 ; 1344. Rabanus Maurus, CIX, 33 , 190 ; CXI, 818 . Angelomus, CXV, 288 Haymo, CXVII, 25 , 198 . Guibertus, CLVI, 351 .
 BAALBERITH ( idolum conjurationis ).--Hugo a S. Victore, CLXXV, 92 .
 BAALI ( vir meus, maritus ).--S. Hieronymus, XXV, 838 , ( idolum meum ) 839 .
@@ -250,7 +249,7 @@ BARA ( malitia, creatura ).--S. Hieronymus, XXIII, 775. Rabanus Maurus, CVII, 53
 BARABBAS ( filius patris, filius magistri ).--S. Hieronymus, XXIII, 413 , 839. S. Isidorus, LXXXII, 289 . Beda Vener., XCI 122. Rabanus Maurus, CXI, 83 . Haymo, CXVIII, 373 , 434 , 473 . Paschasius, CXX, 937. Anselmus Laudunensis, CLXII, 1482 . Zacharias Chrysopolitanus, CLXXXVI, 570 . Petrus Comestor, CXCVIII, 1628 . Martinus Legionensis, CCVIII, 906 .
 
 
-[0760] {#pl.221.0760}
+[760] {#pl.221.760}
 BARACH ( fulgurans, coruscatio ).--S. Isidorus, LXXXII, 278 ; LXXXIII, 380 . Beda, XCIII, 423 . Rabanus Maurus, CVIII, 1135. Petrus Damianus, CXLV, 1080 . Rupertus, CLXVII, 1026 . Godefridus, CLXXIII, 666. Hugo a S. Victore, CLXXV, 88 .
 BARACHEL ( benedictio Dei ).--S. Gregorius Magnus, LXXVI, 256. Bruno Astensis, CLXIV, 654 . Rupertus, CLXVIII, 1113 . Garner. Lingon., CCV, 800 .
 BARACHIAS ( benedictio Domini ).--S. Hieronymus, XXII, 1426; XXIV, 115 . S. Isidorus, LXXXII, 386 . Beda Vener., XCII, 101 . Rabanus Maurus, CIX, 505 . Walafridus Strabus, CXIII, 1246 . Haymo, CXVI, 765 ; CXVII, 767 . Paschasius Radbertus, CXX, 786. Hervaeus, CLXXXI, 105 . Petrus Comestor, CXCVIII, 1399 .
@@ -279,7 +278,7 @@ BEELSEPHON ( dominus aquilonis, ascensus speculae, habens arcana ).--S. Hieronym
 BEELZEBUB ( vir muscarum ).--S. Hieronymus, XXVI, 63 . S. Isidorus, LXXXII, 317 . Beda Vener., CCII, 69 . Rabanus Maurus, CVII, 900 ; CXI, 428 . Haymo, CXVIII, 256 . Paschasius, CXX, 426 . Werner, abbas, CLVII, 877 . Godefridus, CLXXIII, 213 . Gerhohus, CXCIIII, 1666
 
 
-[0761] {#pl.221.0761}
+[761] {#pl.221.761}
 BEERI ( puteus meus, lumen meum ).--S. Hieronymus, XXVI, 775 ; XXV, 820 . Haymo, CXVII, 11 . Guibertus, CLVI, 205 , 341 . Rupertus, CLXVII, 458 .
 BELIAL ( praevaricator, apostata ).--S. Hieronymus, XXV, 1242 ; XXVI, 511 . Beda Venerab., XCI, 506 , 512 . Rabanus Maurus, CVIII, 1222 ; CIX, 13 . Angelomus, CXV, 251 . Rupertus, CLXVII, 1061 . Godefridus, CLXXIII, 413 . Abaelardus, CLXXIII, 815. Innocentius III, CCXVII, 588 .
 BELOM ( filius doloris mei ).--S. Bruno Astensis, CLXIV, 217 .
@@ -307,7 +306,7 @@ BETHEL ( domus Dei ).--S. Hieronymus, XXII, 966 ; XXIII, 775, 1140 ; XXV, 854, 9
 BETHJESIMATH ( villa deserta, domus solitudinis ).--S. Hieronymus, XXV, 235 , 236.
 
 
-[0762] {#pl.221.0762}
+[762] {#pl.221.762}
 BETHLEHEM ( domus panis ).--S. Hieronymus, XXII, 885; XXIV, 877 ; XXV, 1197; XXX, 536 . S. Gregorius Magnus, LXXVI, 1104 ; LXXIX, 448 . S. Isidorus, LXXXII, 530 . Beda Ven., XCI, 594 , 644 ; XCII, 330 . Smaragdus, CII, 24 Druthmarus, CVI, 1280. Rabanus Maurus, CVII, 617 ; CVIII, 1201 ; CXI, 377 , 1035 . Walafridus Strabus, CXIII, 162 , 533 . Angelomus, CXV, 225 . Haymo, CXVIII, 107 . Paschasius Radbertus, CXX, 125. Bruno Carthus., CLXV, 78 . S. Bernardus, CLXXXIII, 89 . Zacharias Chrysopolit., CLXXXVI, 73 . Algrinus, CCVI, 740. Martinus Leg., CCVIII, 67 .
 BETHORON ( domus irae, domus montium ).--S. Gregorius Magnus, LXXIX, 354 . Beda, XCI, 582 . Rabanus Maurus, CIX, 468 , 690 . 1150 ; CXI, 468. Walafridus Strabus, CXIII, 462 , 667 . Angelomus, CXV, 462 . Hugo a S. Victore, CLXXVI. 1155.
 BETHPHAGE ( villa sacerdotalium mamillarum ).--S. Hieronymus, XXII, 887 ; XXVI, 186 , 301; XXX, 556 . Beda Ven., XCII, 90 . Smaragdus, CII, 513 . Rabanus Maurus, CVII, 1055 ; CXI, 381 . Walafridus Strabus, CXIV, 884 ( domus buccae ). Haymo, CXVIII, 11 , 253 , 254. Paschasius, CXX, 999. Wernerus, CLVII, 899 . Godefridus, CLXXIV, 22 . Abaelardus, CLXXVIII, 456 . Zacharias Chrysopolis, CLXXXVI, 360 .
@@ -334,7 +333,7 @@ CABSEEL ( congregatio domini )--Walafridus Strabus, CXIII, 385 , 648 . Godefridu
 CADES ( mutata, translata, sancta ),--Bachiarius, XX, 1052 , S. Hieronymus, XXII, 716; XXIII, 776, 786, 792; XXV, 489 . S. Isidorus, LXXXIII, 353 . Beda Ven., XCI, 377. Rabanus Maurus, CVIII, 669 , 760 , 821 , 841; CIX, 1194 , Angelomus, CXV, 189 . Remigius, CXXXI, 184 . Petrus Damianus, CXLV, 1051 Guibertus, CLVI, 136 . Anselmus, CLVIII, 590 . Godefridus, CLXXIV, 983 . Garnerius Ling., CCV, 733 .
 
 
-[0763] {#pl.221.0763}
+[763] {#pl.221.763}
 CADUMIN ( resurrectio inutilis ).--Rabanus Maurus. CVIII, 1148 . Rupertus, CLVII, 113 . Petrus Comestor, CXCVIII, 1277 .
 CAIN ( possessio ).--S. Hieronymus, XXIII, 776. S. Augustinus, XLI, 460 , 461 . S. Isidorus, LXXXII, 275 . Rabanus Maurus, CVII, 501 ; CXI, 32 . Walafridus Strabus, CXIII, 98 . Angelomus, CXV, 146 . Remigius Antissiodor., CXI, 61 , 68 . Guibertus, CLVI, 78 . Rupertus, CLVII, 322. Petrus Comestor, CXCVIII, 1076 . Innocentius III, CCXVII, 328 .
 CAINAN ( lamentatio, possessio eorum ).--S. Hieronymus, XXIII, 776. S. Isidorus, LXXXII, 275 . Rabanus Maurus, CVII, 510 ; CXI, 33 . Walafridus, CXIII, 103 . Angelomus, CXV, 1153 . Adonis, CXXIII, 25 .
@@ -364,7 +363,7 @@ CARRAM ( foramina ).--S. Hieronymus, XXV, 997 .
 CARTHADA ( civitas nova ).--S. Isidorus, LXXXII 531 .
 
 
-[0764] {#pl.221.0764}
+[764] {#pl.221.764}
 CEDAR ( tenebrae ).--S. Hieronymus, XXII, 878 ; XXIII, 776, 1126; XXIV, 266 , 591; XXV, 259 ; XXVI, 1206 , 1276 . S. Augustinus, XXXVII, 1605. Cassiodorus, LXX, 904 , 1058 . S. Gregorius Magnus LXXIX, 486 . Beda Venerabilis, XCIII, 1086 . Rabanus Maurus, CVII, 166 ; CX, 779 ; CXI, 1136. Haymo, CXVIII, 1035 . Paschasius Radbertus, CXX, 1146. Petrus Damianus, CXLV, 1143 . Godefridus, CLXXIV, 1190 . Hervaeus, CLXXXI, 1190 . Philippus de Harveng. CCIII, 227 .
 CEDMA ( antiquorum ).--Walafridus Strabus. CXIII, 641 .
 CEDRON ( tenebrae ).--S. Hieronymus, XXIV, 887. Rabanus Maurus, CIX, 1211 ; CXI, 322 . Godefridus, CXXIII, 788 . Hugo a S. Victore, CLXXVI, 1146 .
@@ -394,7 +393,7 @@ CHELBON ( lacteus ).--S. Hieronymus, XXV, 357 Rabanus Maurus, CX, 778 .
 CHELEAB ( judicans patrem ).--Rabanus Maurus, CIX, 296 .
 
 
-[0765] {#pl.221.0765}
+[765] {#pl.221.765}
 CHELION ( consummatio ).--Rabanus Maurus, CVIII, 1201 . Walafridus Strabus, CXIII, 533 .
 CHELMAD ( vineae ).--S. Hieronymus, XXV, 260 . Rabanus Maurus, CX, 780 .
 CHERETHI ( exterminatores ).--Claudius Taurinens., CIV, 818 . Walafridus, CXIII, 379 . Angelomus, CXV, 385 . Rabanus, CIX, 378 . Petrus Damianus, CXLV, 623 . Petrus Comestor, CXCVIII, 1332 .
@@ -423,7 +422,7 @@ CORATHI ( divisio, cognitio ).--Rabanus Maurus. CXI, 322 .
 COZBI ( calix immensus ).--Rabanus Maurus, CVIII, 770 .
 
 
-[0766] {#pl.221.0766}
+[766] {#pl.221.766}
 CORBONA. S. Hieronymus ( oblatio, ), XXIII, 839; XXX, 560 . Haymo, CXVIII, 372 . Paschasius, CXX, 931 .
 CORE ( calvus, calvaria ).--Rufinus, XXI, 804 , 834 ; S. Hieronymus, XXIII, 792; XXVI, 952 , 1074 . S. Augustinus, XXVI, 404 , 482 , 493 , 514 , 525 , 533 , 605; XXXVII, 1056, 1069; XL, 1203 . Beda Vener., XCI, 365 ; XCIII, 931 . Rabanus Maurus, CIX, 316 ; CXI, 71 . Walafridus Strabus, CXIII, 644 , 904 . Paschasius Rad., CXX, 1003 . Gerhohus, CXCIV, 513.
 CORITA ( disperdens, dissipans ).--Rabanus Maurus, CIX, 317 .
@@ -451,7 +450,7 @@ DEBBORA ( apis, loquax ).--S. Hieronymus, XXIII, 1119 , 1175. S. Isidorus, LXXXI
 DEBELAIM ( voluptas ).--Haymo, CXVIII, 13. Guibertus, CLVI, 343 .
 
 
-[0767] {#pl.221.0767}
+[767] {#pl.221.767}
 DEBLETHAIM ( palathae eorum ).--S. Hieronymus, XXII, 721 . XXIII, 833. S. Isidorus Hispalensis, LXXXIII, 356 , 380 . Rabanus Maurus, CVIII, 823 .
 DEDAN ( judicium, solitarius ).--S. Hieronymus, XXIII, 777. XXIV, 266 ; XXV, 238 , 356.
 DEMAS ( silens ).--Alcuinus, C, 1023.
@@ -482,7 +481,7 @@ EDOM ( rufus, terrenus, sanguineus ).--Rufinus, XXI, 882 . S. Hieronymus, XXIII,
 EGEI ( festivus, solemnis ).--Rabanus Maurus, CIX, 645 . Hugo a S. Victore, CLXXV, 735 .
 
 
-[0768] {#pl.221.0768}
+[768] {#pl.221.768}
 EGLA ( vitula ).--Walafridus Strabus, CXIII, 637 .
 EGLOM ( rotatus, orbitas, vitulus moeroris ).--Rabanus Maurus, CVIII, 1131 , 1062; CXI, 55 . Godefridus, CLXXIV, 269 .
 ELAM ( ascensus eorum ).--S. Hieronymus, XXIV, 270 .
@@ -510,7 +509,7 @@ ELISAEUS ( Domini salus ).--S Eucherius, L, 1178. S. Isidorus, LXXXII, 283 ; LXX
 ELISAMA ( Deus meus audiens ).--S. Hieronymus, XXII, 794 . Rabanus Maurus, CVIII, 594. Walafridus Strabus, CXIII, 567 . Angelomus, CXV, 347 .
 
 
-[0769] {#pl.221.0769}
+[769] {#pl.221.769}
 ELISAPHAN aut ELIZAPHAN ( Dei illuminatio, Dei speculum ).--S. Hieronymus, XXIII, 787. Walafridus Strabus, CXIII, 326 . Angelomus, CXV, 252. Rupertus, CLXVII, 794 .
 ELISUA ( Dei mei salus ).--Walafridus Strabus, CXIII, 567 . Angelomus, CXV, 347 .
 ELIUD ( Deus meus iste, Deus adjutor ).--Druthm., CVI, 1274 . Rabanus Maurus, CVII, 743. Walafridus Strabus, CXIV, 858 . Paschasius Radbertus, CXX, 94.
@@ -542,7 +541,7 @@ EPHER ( pulvis ).--Rabanus Maurus, CIX, 305 .
 EPHESUS ( voluntas, consilium meum ).--S. Ambrosius, XVII, 769 . S. Hieronymus, XXIII, 857. Beda Venerabilis, XCIII, 137 . Alcuinus, C, 1096 . Rabanus Maurus, CXI, 344 . Haymo, CXVII, 699 , 951 . Anselmus, CLII, 1507. Rupertus, CLXIX, 866. Hervaeus, CLXXXI, 1204 . Martinus Legionensis, CCIX, 304 .
 
 
-[0770] {#pl.221.0770}
+[770] {#pl.221.770}
 EPHOD ( superhumerale, superindumentum ).--S. Hieronymus, XXII, 437 ; XXIII, 792. Beda Venerabilis, XCI, 513 . Rabanus Maurus, CVIII, 1168 .
 EPHPHAETA ( adaperire ).--S. Hieronymus, XXV, 949 . Haymo, CXCVIII, 667 . Godefridus, CLXXIV, 561 .
 EPHRAIM ( fructificatio, frugifer, ubertas ).--S. Ambrosius, XIV, 675 . Rufinus, XXI, 884 . S. Hieronymus, XXIII, 778, 793; XXIV, 709 ; XXV, 862 , 1483 , 1493 , XXVI, 620 . S. Augustinus, XXXVI, 719 , 1022 . Cassiodorus, LXX, 558 , 571 , 580 , 779 . S. Gregorius Magnus, LXXIX, 24 , 50 . S. Isidorus, LXXXII, 283 ; LXXXIII, 425 . Beda Ven., XCI, 273 , 501 ; XCIII, 797 , 908 , 915 . Rabanus, CIX, 14; CIX, 49 . Walafridus Strabus, CXIII, 1028 . Angelomus, CXV, 251 . Haymo, CXVI, 396 , 397 , 467 . Bruno, CXLII, 231 . Guibertus, CLVI, 361 . Rupertus, CLXVII, 528 . Godefridus, CLXXIV, 402 . Gerhohus, CXCIV, 492. Martinus Legionensis, CCVIII, 250 .
@@ -567,7 +566,7 @@ EUPHRATES ( fertilitas ).--S. Hieronymus, XXIII, 778; XXX, 533. Druthmarus, CVI,
 EVA ( vita, calamitas ).--S. Hieronymus, XXIII, 778. S. Augustinus, XXXIV, 207 , 212 , 215 . S. Eucherius, L, 909. S. Isidorus, Hispalensis, LXXXII, 275 . Rabanus Maurus, CXI, 31 . Guibertus, CLVI, 77 . Petrus Comestor, CXCVIII, 1071 .
 
 
-[0771] {#pl.221.0771}
+[771] {#pl.221.771}
 EVANGELIUM ( bono annuntiatio ).--S. Hieronymus, XXX, 591 . Druthmarus, CVI, 1264 . Rabanus Maurus, CVI, 110 . Haymo, CXVII, 365.
 EVILATH ( parturiens ).--S. Hieronymus, XXIII, 773 , 778. S. Gregorius Magnus, LXXIX, 417 . Walafridus, Strabus, CXIII, 87 . Angelomus, CXV, 131 . Guibertus, CLVI, 65 . Godefridus, CLXXIV, 148. Adamus, CXCVIII, 250 .
 EVIM ( belluinus, ferinus ).--Rabanus Maurus, CVIII, 796 . Petrus Damianus, CXLV, 1050 .
@@ -598,7 +597,7 @@ GABRIEL ( fortitudo Dei ).--S. Hieronymus, XXIII, 843; XXV, 538 ; XXVI, 861 ; XX
 GAD ( tentatio, praecinctus ).--Bachiarus, XX, 1052 . XXI, 324 . S. Hieronymus, XXIII, 779, 787; XXV, 889 . S Eucherius, L. 1043. S. Isidorus, LXXXIII, 283 , 352 . Beda Vener., XCI, 262, 282, 536 . Rabanus Maurus, CX, 1080 . Angelomus, CXV, 215 , 218 . Rupertus, CLXIX, 972.
 
 
-[0772] {#pl.221.0772}
+[772] {#pl.221.772}
 GADDIS ( tentatio mea, hoedus ).--Rabanus Maurus, CIX, 1142 .
 GADER ( Maceria, sepes ).--Rabanus Maurus, CVIII, 1062. Walafridus Strab., CXIII, 640 .
 GADOR ( sepes ejus ).--Rabanus Maurus, CIX, 308 . Angelomus, CXV, 640 . Godefridus, CLXXIV, 1168
@@ -624,7 +623,7 @@ GEBAL ( vallis vana, fallaciter humilis, vallis vetus ).--S. Hieronymus, XXIII, 
 GEDEON ( tentatio iniquitatis, circuiens in utero ).--Prim., LXVIII, 770. Isidorus Hispalensis, LXXII, 278 ; LXXXIII, 380 , 384 . Beda Vener., XCI, 425 . Rabanus Maurus, CVIII, 595, 1163; CXL, 36 . Angelomus, CXVII, 913. Rupertus, CLXVII, 1038 Godefridus, CLXXIV, 34 . Hervens., CLXXXI, 117 . Garnerius, CXCIII, 233 . Martinus, CCLX, 143.
 
 
-[0773] {#pl.221.0773}
+[773] {#pl.221.773}
 GEDOR ( sepes ejus ).--Rabanus Maurus, CIX, 305 .
 GEHENNAM ( vallis gratuita ).--S. Hieronymus, XXIII, 841.
 GEHENNOM ( vallis filiorum ).--S. Hieronymus, XXVI, 66 .
@@ -656,7 +655,7 @@ GOLATHMAIM ( possessio aquae ).--Rabanus Maurus, CVII, 1135 ; CXI, 368 .
 GOLGOTHA ( calvaria ).--S. Hieronymus, XXIII, 841. Beda Vener., XCII, 123 . Haymo, CXVIII, 437 . Anselmus, CLXII, 1485 . Petrus Comestor, CXCVIII, 1629 .
 
 
-[0774] {#pl.221.0774}
+[774] {#pl.221.774}
 GOLIATH ( revelatus, transmigrans ).--Beda Vener., XCI, 611 . Rabanus Maurus, CIX, 59 ; CXI, 368 . Rupertus, CLXVII, 1098 .
 GOMER ( amaritudo, consummata, perfecta ).--S. Hieronymus, XXIII, 779; XXV, 821 , 824 .--Haymo, CXVII, 13 . Guibertus, CLVI, 343 .
 GOMORRA ( populi timor ).--S. Hieronymus, XXIII, 779. Rabanus Maurus, CVII, 539; CXI, 341. Remigius Antissiodor, CLXXXI, 84 . Guibertus, CLVI, 118 . Hugo a S. Victore, CLXXXI, 1097.
@@ -688,7 +687,7 @@ HERMONIIM ( anathema, alienatio ).--S. Augustinus, XXXVI, 472 . Cassiodorus, LXX
 HERODES ( pelliceus, gloriosus ).--S. Isidorus, LXXXII, 289 . Smaragdus, CII, 54 . Druthmarus, CVI, 1285 . Rabanus Maurus, CXI, 83 . Haymo, CXVIII, 113 , Hugo a S. Victore, CLXXVI, 1069 . Martinus Legionensis, CCIX, 134 .
 
 
-[0775] {#pl.221.0775}
+[775] {#pl.221.775}
 HESMONA ( festinatio ).--S. Hieronymus, XXII, 114 ; XXIII, 791. S. Isidorus, LXXXIII, 351 . Beda Vener., XCI, 376; XCIII, 404 . Rabanus Maurus, CVIII, 819. Walafridus Strabus, CXIII, 441 .
 HETH ( formido, stupor ).--Guibertus, CLVI, 174 . Rupertus, CLXVII, 435 .
 HETHAEUS ( abscissus, formidans, stupens ).--Primarius, LXVIII, 824. S. Isidorus, LXXXIII, 411 . Beda Vener., XCI, 691 . Rabanus Maurus, CVIII, 1061. Walafridus Strabus, CXIII, 508 . Angelomus, CXV, 363 . Hugo a S. Victore, CLXXV, 384 .
@@ -720,7 +719,7 @@ IDUMAEA ( terrena, sanguinea ).--Rufinus, XXI, 885 . S. Hieronymus, XXIV, 264 ; 
 IDUMAEUS ( terrenus ).--Rufinus, XXI, 854 . S. Hieronymus, XXV, 998. S. Augustinus, XXXVI, 721 . Cassiodorus, LXX, 1598. Beda, XCI, 660 ; XCIII, 755 . Bruno Astensis, GLXIV, 884 , 1020 . Gerhohus, CXCIV, 509.
 
 
-[0776] {#pl.221.0776}
+[776] {#pl.221.776}
 IETHEBATHA. Vid. JETHEBATHA.
 IRAD ( civitatis descensio, descendens, roborans ).--S. Hieronymus, XXIII, 781. Beda, XCIII, 289 .
 IRAS ( fratris mei visio ).--S. Hieronymus, XXIII, 781. Paschasius Radbertus, CXX, 57.
@@ -745,7 +744,7 @@ JACIM ( praeparatio ).--Walafridus Strabus, CXIII, 640 .
 JACOB ( supplantator ).--Rufinus, XXI, 694 , 724 , 815 , 830 . S. Hieronymus, XXIII, 781; XXV, 910 ; XXX, 596 , 600, 1167. S. Augustinus, XXXVI, 987 ; XXXVII, 1937. Cassiodorus, LXX, 561 . S. Isidorus, LXXXII, 281 . Druthmarus, CVI, 1268, 1274 . Rabanus Maurus, CVII, 738 , 889 ; CXI, 38 . Walafridus Strabus, CXIII, 152 , 852 ; CXIV, 858 . Angel., CXV, 214 , 222 . Paschasius Radbertus, CXX, 94, 211, 405 . Remigius Antissiodor., CXXXI, 102 . Guibertus, CLVI, 197 . Oddo, CLXV, 1243 . Godefridus, CLXXIV, 797 . Hugo a S. Victore, CLXXVI, 1161. Gerhohus, CXCIV, 710. Adamus, CXVIII, 141. Garnerus, CCV, 666 . Martinus Legionensis, CCVIII, 751 .
 
 
-[0777] {#pl.221.0777}
+[777] {#pl.221.777}
 JAEL ( ascensio ).--S. Isidorus, LXXXII, 278 ; LXXXIII, 381 . Rabanus Maurus, CVIII, 1150 ; CXI, 56 . Petrus Damianus, CXLV, 1081 . Rupertus, CLXXVIII, 1033 .
 JADAIAS ( dimidium fuit ).--Rabanus Maurus, CIX, 405 .
 JAHIEL ( requies Dei ).--Rabanus Maurus, CIX, 405 . Walafridus, CXIII, 645 .
@@ -775,7 +774,7 @@ JEHU ( ipse est ).--S. Isidorus, LXXXII, 281 . Godefridus, CLXXIV, 1095 .
 JEMINI ( dextra ).--Rufinus, XXI, 668 . S. Augustinus, XXXVI, 97 , 835 . Beda, XCIII, 516. Remigius, CXXXI, 176 . Bruno Astensis, CLXIV, 715 . Gerhohus, CXCIII, 721 .
 
 
-[0778] {#pl.221.0778}
+[778] {#pl.221.778}
 JEPHTE ( aperiens ).--S. Augustinus, XXXIV, 817 , 818 . S. Isidorus, LXXXII, 278 . Rabanus Maurus, CXI, 57 . Walafridus Strabus, CXIII, 529 . Algrinus, CCVI, 813 .
 JEREMIAS ( sublimitas domini, excelsus domini ).--S. Hieronymus, XXIII, 841; XXIV, 684 , 889 ; XXV, 948. S. Isidorus, LXXXII, 284 ; LXXXIII, 167 , 1278 .--Rabanus Maurus, CIX, 1255 ; CXI, 114 , 800 . Walafridus Strabus, CXIII, 936 . Remigius, CXXXI, 464 . Bruno Carthus., CLII, 935 . Rupertus, CLXVII, 1205 . Gerhohus, CXCIV, 13.
 JERIA ( timens dominum ).--Rabanus Maurus, CIX, 401 .
@@ -802,7 +801,7 @@ JEZONIAS ( aures ejus ).--S. Hieronymus, XXV, 98 .
 JOAB ( inimicus ).--Rufinus XXI, 882 . S. Augustinus, XXXVI, 715. Beda Vener., XCIII, 793 . Rabanus Maurus, CIX, 78 , 305 , 307 , 407 . Walafridus Strabus, CXIII, 663 . Angelomus, CXV, 341 . Haymo, CXVI, 394 . Bruno Astensis, CLXIV, 912 . Godefridus, CLXXIII, 509. Petrus Lombardus, CXCI, 551 . Gerhohus, CXCIII, 1749 .
 
 
-[0779] {#pl.221.0779}
+[779] {#pl.221.779}
 JOACHAZ ( robustus, retentus ).--S. Isidorus, LXXXII, 280 . Rabanus Maurus, CIX, 271 ; CXI, 63 . Angelomus, CXV, 542 .
 JOACHIM ( Domini praeparatio ).--S. Isidorus, LXXXII, 280 . Druthmarus, CVI, 1272 . Rabanus Maurus, CVII, 742; CXI, 64 . Paschasius Radbertus, CXX, 93.
 JOAKIN ( domini resurrectio ).--Rabanus Maurus, CVII, 742; CIX, 532 . Walafridus Strabus, CXIV, 857 .
@@ -826,7 +825,7 @@ JORAM ( qui est excelsus ).--S. Isidorus, LXXXII, 280 . Rabanus Maurus, CVIII, 7
 JORDANIS ( descensio eorum ).--Rufinus, XXI, 808 . S. Hieronymus, XXII, 781 ; XXV, 479 , 1146 ; XXVI, 1174 ; XXX, 592 . Cassiodorus, LXX, 304 . S. Gregorius Magnus, LXXVI, 678; LXXIX, 346 . Beda Vener. XCI, 576 ; XCIII, 407 , 493 . Rabanus Maurus, CIX, 1166 ; CXI, 321 . Walafridus Strabus, CXIII, 117 . Haymo, CXVIII, 47 . Paschasius, CXX, 168, 171 , 396. S. Anselmus, CLVIII, 716 . Godefridus, CLXXIII, 87 . Petrus Lombardus, CXCI, 419 . Sicardus, CCXIII, 236.
 
 
-[0780] {#pl.221.0780}
+[780] {#pl.221.780}
 JOSABA ( saturitas Domini ).--Rabanus Maurus, CIX, 239 . Angelomus, CXV, 511 .
 JOSABET ( saturitas Domini ).--Rabanus Maurus, CIX, 498 . Walafridus, CXIII, 616 , 685 .
 JOSAPHAT ( Domini judicium ).--S. Hieronymus, XXV, 984 . S. Isidorus, LXXXII, 280 . Druthmarus, CVI, 1171. Rabanus Maurus, CVII, 741; CIX, 489 ( Domini dos ); CXI, 60 . Walafridus Strabus, CXIV, 68 , 855 . Haymo, CXVII, 105 . Paschasius, CXX, 91. Philippus de Harveng, CCIII, 1002 .
@@ -849,7 +848,7 @@ LAMUEL ( in quo est Deus ).--Beda Vener., XCI, 1023 . Rabanus Maurus, CXI, 779 .
 LAODICIA ( nativitas exspectata, tribus amabilis Domino ).--S. Ambrosius, XVII, 769 . S. Hieronymus, XXIII, 854. Primus, LXVIII, 800. Beda, XCIII, 141 . Alcuinus, C, 1096 , 1097 . Rabanus Maurus, CXI, 344 . Haymo, CXVII, 993 . Anselmus, CLXII, 1515 Garnerius, CCV, 708 . Martinus Legionensis, CCIV, 304 .
 
 
-[0781] {#pl.221.0781}
+[781] {#pl.221.781}
 LATUSIM ( metalla cudentes ).--S. Hieronymus, XXIII, 781. Remigius Antissiodor., CXXXI, 100 .
 LAZARUS ( adjutus ).--S. Gregorius Magnus, LXXV, 341 , 1303. S Isidorus, LXXXII, 289 . Smaragdus, CII, 352 . Rabanus Maurus, CXI, 83 . Rupertus, CLXVIII, 1131 . Hugo a S. Victore, CLXXV, 822 ; CLXXVI, 1044 . Garnerius, CXCIII, 102 . Martinus Legionensis, CCIX, 118.
 LEBNA ( in laterem ).--S. Hieronymus, XXII, 711 . S. Isidorus, LXXXIII, 350 . Beda Vener., XCIII, 403 . Rabanus Maurus, CVIII, 817, 1062. Walafridus, CXIII, 439 . Hervaeus, CLXXXI, 346 .
@@ -878,7 +877,7 @@ MAALON ( de fenestra, a principio ).--Rabanus Maurus, CVIII, 1201 . Walafridus S
 MAASIA ( factura, opus Domini ).--Rabanus Maurus, CXI, 1052 .
 
 
-[0782] {#pl.221.0782}
+[782] {#pl.221.782}
 MACEDA ( exustio, orientalis )--Rabanus Maurus, CVIII, 1062. Godefridus, CLXXIV, 1131 . Gerhohus, CXCIII, 1701 .
 MACEDO ( orientalis ).--S. Hieronymus, XXIII, 848.
 MACETOTH ( coelus ).--S. Hieronymus, XXII, 712 . S. Isidorus, LXXXIII, 351 . Beda Vener., XCI, 376; XCIII, 404 . Rabanus Maurus, CVIII, 818. Walafridus Strabus, CXIII, 440 .
@@ -911,7 +910,7 @@ MANAHEN ( consolans ).--S. Isidorus, LXXXII, 281 .
 MANASSES ( oblivio ).--Rufinus, XXI, 884 . S. Hieronymus, XXVII, 782 ; XXVI, 719 , 1022 . S. Augustinus, XXXIV, 820 ; XXXVI, 719 , 1022 . Cassiodorus, LXX, 421 , 580 , 779 . S. Isidorus, LXXXIII, 276 ; LXXXII, 280 , 283 . Beda, XCI, 273 ; XCIII, 796 , 915 . S. Isidorus Hispalensis, LXXXII, 280 , 283 ; LXXXIII, 276 , 298 . Alcuinus, C, 1131 . Druthmarus, CVI, 1272 . Rabanus Maurus, CVII, 653 , 741; CVIII, 1188 . Walafridus Strabus, CXIV, 68 , 856 . Haymo, CXVI, 396 , 471 . Paschasius, CXX, 92. Rupertus, CLXVII, 528 . Godefridus, CLXXIII, 335 . Hugo a S. Victore, CLXXV, 747 ; CLXXVII, 333 . Hervaeus, CLXXXI, 118 . Gerhohus, CXCIV, 492.
 
 
-[0783] {#pl.221.0783}
+[783] {#pl.221.783}
 MANE ( numerus ).--S. Hieronymus, XXV, 521 . Petrus Comestor, CXCVIII, 1457 . Petrus Blesensis, CCVII, 725.
 MANRES ( divisione perspicua ).--S. Hieronymus, XXIII, 781. Guibertus, CLVI, 178 .
 MAOCH ( Eviratus ).--Beda, XCI, 695 .
@@ -945,7 +944,7 @@ MEETABETH ( benignitas Domini ).--Rabanus Maurus, CIX, 288 .
 MELCHA ( regina ejus ).--S. Hieronymus, XXIII, 781. Guibertus, CLVI, 184 . Bruno Astensis, CLXIV, 201 . Rupertus, CLXVII, 440.
 
 
-[0784] {#pl.221.0784}
+[784] {#pl.221.784}
 MELCHOM ( rex eorum ).--S. Hieronymus, XXV, 1002 , 1344. Rabanus Maurus, CIX, 372 . Angelomus, CXV, 365 , 366 . Rupertus, CLXVIII, 649.
 MELCHISEDECH ( rex justus ).--S. Hieronymus, XXIII, 782. S. Isidorus, LXXXIII, 240 . Alcuinus, C, 1063 . Druthmarus, CVI, 1281. Rabanus Maurus, CVII, 538 , 540 ; CXI, 35 . Walafridus Strabus, CXIII, 120 . Remig., CXXXI, 85 , 711. Atto, CXXXIV, 764 . Gerhohus, CXCI, 696 .
 MELCHISUA ( rex meus salus ).--S. Gregorius Magnus, LXXIX, 399 . Beda Vener., XCI, 710 . Rabanus Maurus, CIX, 321 . Walafridus Strabus, CXIII, 645 .
@@ -977,7 +976,7 @@ MISOR ( directa, campestris, tribulatio ).--Rabanus Maurus, CXI, 346.
 MOAB ( aqua paterna, ex patre, abutens lege ).--Rufinus, XXI, 884 . S. Hieronymus, XXIII, 789; XXIV, 231 , 292 ; XXV, 236, 1004 , 1209 , 1263; XXVI, 1152 , 1153 . S. Augustinus, XXXVI, 720 . Cassiodorus, LXX, 598 , 779 . S. Gregorius Magnus, LXXIX, 396 . S. Isidorus, LXXXII, 276 . Beda Vener., XCI, 371; XCIII, 314 , 796 , 797 , 798 . Rabanus Maurus, CVII, 559 ; CVIII, 724 ; CIX, 94 , 126 ; CXI, 380 , 1112. Walafridus, CXIII, 133 , 569 , 612 , 983 . Angelomus, CXV, 358 , 498 . Haymo, CXVI, 496 , 479 , 705 ; CXVII, 609 . Remigius, CXXI, 590 . Bruno Carthusianus, CLII, 917 . Rupertus, CLXVII, 651. S. Bernardus, CLXXXIV, 821 . Gerhohus, CXCIV, 509.
 
 
-[0785] {#pl.221.0785}
+[785] {#pl.221.785}
 MODIN ( judicium ).--Rabanus Maurus, CIX, 1143 ; CXI, 381 .
 MOLOCH ( rex vester ).--S. Hieronymus, XXIV, 552. Rabanus Maurus, CVIII, 462. Rupertus, CLXVII, 1343. Philippus de Harveng, CCIII, 903.
 MORASTHI ( haeres meus ).--S. Hieronymus, XXIII, 831; XXV, 1152. Rupertus, CLXVIII, 441 .
@@ -1008,7 +1007,7 @@ NAIM ( commotio, fluctus ).--Godefridus, CLXXIV, 585 .
 NAITH ( instabilis, vagus ).--Remigius, CXXXI, 71 .
 
 
-[0786] {#pl.221.0786}
+[786] {#pl.221.786}
 NAISOTH ( pulchritudo ).--Beda, XCI, 637 , 639 . Rabanus Maurus, CIX, 56 . Angelomus, CXV, 316 .
 NAMSI ( attrectans, palpans ).--S. Eucherius, L, 1178. Claudius Taurin., CLV, 765. Godefridus, CLXXIV, 1089 .
 NAON ( area praeparata ).--Rabanus Maurus, CLX, 339, 341 .
@@ -1043,7 +1042,7 @@ NOE ( requies ).--S. Hieronymus, XXIII, 782. S. Isidorus Hispalens., LXXXII, 276
 NOEMA ( decor, voluptas ).--S. Hieronymus, XXIII, 782. S. Augustinus, XLI, 465 . Beda, XCI, 75 ; XCIII, 291 S. Isidorus, LXXXIII, 229 . Guibertus, CLVI, 84 .
 
 
-[0787] {#pl.221.0787}
+[787] {#pl.221.787}
 NOEMI ( consolata ). S. Hieronymus, XXII, 559 . S. Isidorus. LXXXII, 279 . Hugo a S. Victore, CLXXVII. 1063 .
 NOFE ( sufflans, spirans ).--Rabanus Maurus, CVIII, 724 .
 NOHESTAN ( aes eorum ).--Rabanus Maurus, CIX, 252 .
@@ -1077,7 +1076,7 @@ OREB ( siccitas, ardor ).--S. Hieronymus, XXIII, 789. S. Augustinus, XXXVII, 105
 ORNAM ( lumen nobis ).--Rabanus Maurus, CIX, 123 , 423 . Walafridus, CXIII, 580 . Angelomus, CXV, 390 , 413
 
 
-[0788] {#pl.221.0788}
+[788] {#pl.221.788}
 ORONAIM ( foramen moeroris ).--S. Hieronymus, XXIV, 232 . Godefridus, CLXXIV, 1166 . Hervaeus, CLXXXI, 176 . Aelredus, CXCV, 474.
 OSEE ( salvator ).--S. Hieronymus, XXV, 817, 819 , 947. S. Isidorus, LXXXII, 284 ; LXXXIII, 169 , 1279 . Rabanus Maurus, CXI, 116 . Haymo, CXVII, 11 , 13 . Guibertus, CLVI, 341 .
 OTHONIEL ( tempus ejus Deus, responsio Dei, revelatio Dei, tempus mei Dei, signum Dei ).--S. Isidorus, LXXXII, 278 . Rabanus Maurus, CVIII, 1076; CXI, 54 . Rupertus, CLXVII, 1024 . Godefridus, CLXXIV, 272 . Philippus de Harveng, CCIII, 1188.
@@ -1106,7 +1105,7 @@ PHALTIAS ( ruina ).--S. Hieronymus, XXV, 98 .
 PHALTIEL ( evadens a Deo ).--Rabanus Maurus, CIX, 65 . Angelomus, CXV, 327 .
 
 
-[0789] {#pl.221.0789}
+[789] {#pl.221.789}
 PHANUEL seu FANUEL ( vultus Dei ). S. Hieronymus, XXII, 558 . Beda, XCI, 260 . Smaragdus, CII, 66 . Rabanus Maurus, CXI, 368 . Remigius, CXXXI, 110 . Rupertus, CLXVII, 497 . Godefridus, CLXXIII, 91 . Hugo, CLXXVI, 1162 .
 PHARA ( Onager ).--Remigius, CXXXI, 87 .
 PHARAN ( onager, feritas, auctus, os videntis ).--S. Hieronymus, XXII, 708 ; XXV, 1311. S. Augustinus, XXXIV, 775 . Beda, XCI, 380 . Rabanus Maurus, CVIII, 816. Walafridus Strabus, CXIII, 402 , 493 . Haymo, CXVII, 189 . Guibertus, CLVI, 123 . Bruno Astensis, CLXIV, 543 ; CLXV, 394. Rupertus, CLXVII, 918 .
@@ -1134,7 +1133,7 @@ PHILIPPUS ( os lampadis ).--S. Hieronymus, XXX, 600. S. Isidorus, LXXXII, 288 ; 
 PHILISTIM ( cadentes poculo ).--S. Hieronymus, XXIV, 229 ; XXV, 145 , 239 , 999 , 1482. S. Augustinus, XXXVI, 1053 . Beda, XCI, 312 Rabanus Maurus, CIX, 480 ; CXI, 346 Walafridus Strabus, CXIII, 230 , 983 . Angelomus, CXV, 280 . Haymo, CXVI, 479 , 705 Remigius, CXXXI, 580 . Bruno Astensis, CLXIV, 263 . Rupertus, CLXVII, 583; CLXVIII. 247. Hervaeus, CLXXXI, 145 . S. Bernardus, CLXXXIV, 820 . Gerhohus, CXCIV, 509.
 
 
-[0790] {#pl.221.0790}
+[790] {#pl.221.790}
 PHINEES ( ori parcens ).--S. Hieronymus, XXIII, 787. S. Isidorus, LXXXII, 278 , 279 ; LXXXIII, 426 Beda, XCI, 503 ( os mutum ). Rabanus Maurus, CVIII, 770 ; CIX, 21 ; CXI, 53 . Walafridus Strabus, CXIII, 540 . Angelomus, CXV. 254, 281 . Rupertus, CLXVII, 1073 . Hugo a S. Victore, CLXXV, 683 . Garnerius, CCV, 764 .
 PHINON ( os ).--S. aeieronymus, XXII, 718 . S. Isidorus Hispalensis, LXXXIII, 355 . Rabanus Maurus, CVIII, 713 . Walafridus Strabus, CXIII, 442 .
 PHISON ( oris mutatio, inflatio ).--S. Ambrosius, XIV, 941 ; XXX, 533. Rabanus Maurus, CXI, 320. Angelomus, CXV, 130 . Remigius Antissiodor., CXXXI, 61 . Guibertus, CLVI, 64 . Bruno Astensis, CLXIV, 163 . Godefridus, CLXXIV, 147 . Adamus, CXCVIII, 249 . Petrus Comestor, CXCVIII, 1069 .
@@ -1163,7 +1162,7 @@ RAMA ( excelsus ).--S. Hieronymus, XXV, 861 ; XXX, 538 . S. Maximus Taurinus (ap
 RAMATHA ( excelsa, visio consummata, altitudo ).--S. Gregorius Magnus, LXXIX, 10, 24 , 50 . Beda, XCI, 546 . Rabanus Maurus, CIX, 14.
 
 
-[0791] {#pl.221.0791}
+[791] {#pl.221.791}
 RAMATHAIM ( excelsa earum ).--Beda, XCI, 501 . Rupertus, CLXVII, 1061 . Godefridus, CLXXIV, 402 .
 RAMAHTLEBI ( elevatio maxillae ).--Petrus Comestor, CXCVIII, 1288 .
 RAMESSES ( commotio turbulenta, tonitru, commotio tineae ).--S. Hieronymus, XXII, 700 ; XXIII, 783, 789. S. Isidorus, LXXXIII, 339 . Beda, XCI, 287, 373 ; XCIII, 377 . Walafridus Strabus, CXIII, 185 . Bruno Astensis, CLXIV, 234 . Rupertus, CLXVII, 631 . Philippus de Harveng, CCIII, 561 . Absalo, CCXI, 33 .
@@ -1197,7 +1196,7 @@ BOBOOT ( platea ).--Alcuinus, C, 532. Angelomus, CXV, 165 .
 ROGEL ( tristis, deorsum ).--Rabanus Maurus, CIX, 109 . Angelomus, CXV, 375 . Petrus Damianus, CXLV, 1108 .
 
 
-[0792] {#pl.221.0792}
+[792] {#pl.221.792}
 ROMA ( sublimis, tonitru ).--S. Hieronymus, XXIII, 377. Smaragdus, CII, 1113 . Rabanus Maurus, CVIII, 1147 . Godefridus, CLXXIV, 268 , 295 .
 ROMELIA ( excelsus Domini ).--Hervaeus, CLXXXI, 95 . 96 .
 ROS ( caput ).--S Hieronymus, XXIII, 783, 789. XXV, 357.
@@ -1226,7 +1225,7 @@ SALMANA ( umbra commotionis ).--S. Augustinus, XXXVII, 1053, 1054. Cassiodorus, 
 SALMON ( sensibilis, sensus ).--Druthmarus, CVI, 1269 . Rabanus Maurus, CVII, 739. Walafridus Strabus, CXIV, 66 , 853 .
 
 
-[0793] {#pl.221.0793}
+[793] {#pl.221.793}
 SALOMAE Godefridus, CLXXIV, 797 .
 SALOMON ( pacificus ).--Rufinus, XXI, 936 . S. Hieronymus, XXII, 434 , 485 ; XXIV, 672 ; XXV, 998, 1325; XXVI, 1278. S. Augustinus, XXXVI, 901 ; XXXVII, 1668; XXXVIII, 94 , 96 ; XLII, 285 , 450 . Cassiodorus, LXX, 505 . S. Isidorus, LXXXII, 279 ; LXXXIII, 413 ; XCIII, 443 , 862 . Druthmarus, CVI, 1270. Rabanus Maurus, CVII, 740; CIX, 135 , 291 , 365, 413 ; CXL, 59 , 74 . Walafridus, CXIII, 555 , 664 , 842 ; CXIV, 854 . Angelomus, CXV, 398, 405, 555 . Paschasius Radbertus, CXX, 90. Rupertus, CLXVII, 1145 ; CLVIII, 1197 . Hugo a S. Victore, CLXXVI, 1141 . S. Bernardus, CLXXXIII, 147 . Aelredus, CXCV, 334 . Philippus de Harveng, CCIII, 185 .
 SALPHAAD ( umbra fortitudinis ).--Beda Vener., XCI, 372 . Rabanus Maurus, CCVIII, 775 . Petrus Damianus, CXLV, 1046 .
@@ -1255,7 +1254,7 @@ SAREPTA ( Angustia panis, incendium ).--S. Hieronymus, XXV, 1116. Rabanus Maurus
 SARGON ( princeps horti ).--S. Hieronymus, XXIV, 259 . Paschalis, CXX, 1117. Godefridus, CLXXIV, 60 . Hervaeus, CLXXXI, 201 .
 
 
-[0794] {#pl.221.0794}
+[794] {#pl.221.794}
 SARON vel SARONAS ( princeps moeroris ).--Rabanus Maurus, CVIII, 1062; Rabanus Maurus, CXI, 347 . Haymo, CXVI, 1068 . Hervaeus, CLXXXI, 314 . Algrinus, CCVI, 807 . Petrus Blesensis, CCVII, 673 .
 SASSABASAR ( tribulatus ).--Rabanus Maurus, CIX, 301 .
 SATAN ( adversarius; contrarius ).--S. Hieronymus, XXVI, 119 , 511 , 623 . S. Isidorus, LXXXII, 316 . Beda, XCIII, 191 . Paschasius, CXX, 568. Anselmus, CLXII, 1397 . Rupertus, CLXVII, 529 ; CLXIX, 1054. Hugo a S. Victore, CLXXVI, 96 . Philippus de Harveng, CCIII, 185 .
@@ -1281,7 +1280,7 @@ SEM ( nominatus ).--S. Hieronymus,, XXIII, 787. S. Augustinus, XLI, 477 . S. Euc
 SEMEBAD ( ibi perditio ).--S. Hieronymus, XXIII, 784. Rabanus Maurus, CVII, 539. Walafridus, CXIII, 119 . Remigius, CXXXI, 84 .
 
 
-[0795] {#pl.221.0795}
+[795] {#pl.221.795}
 SEMEIAS ( audiens Dominum ).--S. Isidorus, LXXXII, 285 Rabanus Maurus, CIX, 394 , 404 . Walafridus, CXIII, 662 . Bruno Astens., CXLIV, 715 . Rupertus, CLXVII, 1144.
 SEMERON ( custos ejus ).--S. Hieronymus, XXIII, 784; CVIII, 1062.
 SEMMA ( audiens ).--Angelomus, CXV, 378 . Godefridus, CLXXIII, 504.
@@ -1313,7 +1312,7 @@ SICHIMIUS ( humerus ).--Haymo, CXVI, 395 .
 SIDON ( venator ). Rufinus, XXI, 317 . S. Hieronymus, XXIV, 276 ; XXV, 250 , 316; XXX, 611 . S. Augustinus, XXXV, 2264. Beda, XCI, 122, 279; XCII, 58 . Alcuinus, C, 564 . Rabanus Maurus, CXII, 915 ; CXI, 380 , Anselmus, CLXII, 1353. Rupertus, CLXVII, 1141 . Godefridus, CLXXIV, 92 .
 
 
-[0796] {#pl.221.0796}
+[796] {#pl.221.796}
 SIDONIA ( inutilis venatio ).--Rabanus Maurus, CLX, 207 ; CX, 794 . Angelomus, CXV, 478 . Haymo, CXVIII, 264 .
 SIDRAC ( decorus meus ).--S. Isidorus, LXXXII, 285 .
 SIHOR ( firmamentum novum ).--S. Hieronymus, XXII, 890 . Rabanus Maurus, CIX, 238 ; CXI, 369 . Walafridus Strabus, CXIII, 650 .
@@ -1337,7 +1336,7 @@ SOCHEN ( tabernaculum, thalamus ).--S. Hieronymus, XXIV, 273.
 SOCHOTH ( tabernacula ).--S. Hieronymus, XXII, 701 . S. Isidorus, LXXXIII, 340 . Beda Vener., XCI, 373 , 731 ; XCIII, 307, 342 , 397 . Rabanus Maurus, CVII, 513 ; CVIII, 812; CXI, 34 . Angelomus, CXV, 310 , 523 . Guibertus, CLVI, 246 . Bruno, CLXIV, 261 . Rupertus, 631 . Philippus de Harveng., CCIII, 531.
 
 
-[0797] {#pl.221.0797}
+[797] {#pl.221.797}
 SODOMA ( caecitas) (pecus silens ).--S. Hieronymus, XXIII, 784. Druthmarus, CVI, 1359 . Rabanus Maurus, CVII, 557 ; CXI, 341, 380 . Walafridus Strabus, CXIII, 119 , 131 . Haymo, CXVII, 1074 , Remigius, CXXXI, 84 . Guibertus, CLVI, 118 , 183 . Hugo a S. Victore, CLXXVI, 1097 .
 SOFAMOTH ( labium mortis ).--Rabanus Maurus, CXI, 370 .
 SOPHAR ( dissipatio speculae ).--S. Hieronymus, XXIII, 785; XXVI, 620 . Walafridus Strabus, CXIII, 750 . Bruno, CLXIV, 561 . Rupertus, CLXVIII, 974 .
@@ -1368,7 +1367,7 @@ THATH ( subter, pavor ).--S. Hieronymus, XXII, 712 .
 THABOR ( veniens lumen ).--S. Hieronymus, XXV, 857 . S. Augustinus, XXXVII, 1127. Beda Vener., XCI, 561 ; XCIII, 956 . Druthmarus, CVI, 1401 . Rabanus Maurus, CIX, 38 ; CXI, 362 . Bruno Herbipolensis, CXLII, 329 . Bruno Carthusianus, CLII, 1108 . Bruno Astensis, CLXIV, 1042 .
 
 
-[0798] {#pl.221.0798}
+[798] {#pl.221.798}
 THADAL ( sciens jugum, explorator ).--Rabanus Maurus, CVII, 539. Walafridus Strabus, CXIII, 118 Remigius, CXXXI, 84 .
 THADDAEUS ( cosculos ).--S. Hieronymus, XXX, 600. S. Isidorus, LXXXII, 289 . Rabanus Maurus, CVII, 890 .
 THAHATH ( pavor ).--S. Hieronymus, XXII, 713 . S. Isidorus, LXXXIII, 351 . Beda Vener., XCIII, 404 . Rabanus Maurus, CVIII, 818. Walafridus Strabus, CXIII, 440 .
@@ -1397,7 +1396,7 @@ THOPETH ( protectio oris sive gehennae ).--Rabanus Maurus, CXI, 370 , 865 .
 THOPHEL ( insulsitas ).--Beda Vener, XCI, 380 , Rabanus Maurus, CVIII, 841. Rupertus, CLXVII, 918 .
 
 
-[0799] {#pl.221.0799}
+[799] {#pl.221.799}
 THOPHET ( lata et spatiosa gehenna ).--S. Hieronymus, XXIV, 354 , 721 , 801 , 802 . S. Encherius, L, 1204. Angelomus, CXV, 539 . Philippus de Harveng, CCVIII, 903 .
 THUBAL aut THOBEL ( ductus ad luctum ).--S. Hieronymus, XXIII, 785; XXIV, 669; XXV, tota, omnia, 257 , 315.
 THIATYRAE ( illuminata ).--S. Ambrosius, XVII, 769 . Beda, XCIII, 139 . Alcuinus, C, 1096 . Rabanus Maurus, CXI, 344 . Anselmus, CLXII, 1511 . Martinus, CCIX, 304 .
@@ -1418,7 +1417,7 @@ ZACHARIAS ( memoria Domini ).--S. Hieronymus, XXIV, 115 ; XXV, 948; XXX, 556 . S
 ZACHAEUS ( Justus, justificandus, justificans ).--S. Hieronymus, XXX, 575 . S. Isidorus, LXXXII, 289 . Beda, XCII, 559 . Rabanus Maurus, CXI, 82 . Walafridus, CXIV, 325 . Bruno, CLXV, 433. Zacharias, CLXXXVI, 356 . Innocentius III, CCXVII, 447 .
 
 
-[0800] {#pl.221.0800}
+[800] {#pl.221.800}
 ZAMBRI ( psalmus, canticum meum ).--S. Isidorus, LXXXII, 278 , 280 . Rabanus Maurus, CVIII, 770 ; CXI, 53 .
 ZANOA ( gubernator ).--Rabanus Maurus, CIX, 305 .
 ZARA ( oriens ).--S. Eucherius, L, 1018. S. Isidorus, LXXXII, 277 . Beda, XCI, 216; XCIII, 346 . Alcuinus, C. 555 . Druthmarus, CVI, 1269 . Rabanus Maurus, CVII, 627 , 739; CIX, 307 . Walafridus Strabus, CXIII, 168 , 640 ; CXIV, 852 . Angelomus, CXV, 228 . Paschasius, CXX, 59, 68, 88. Rupertus, CLXVII, 518 .

@@ -1,17 +1,17 @@
 ---
-id: pl.093.866
-sigla: pl.93.catalogue-of-the-diapsalmata
+id: pl.093.866.la
+work: pl.093.866
 title: "Catalogue of the diapsalmata"
-work: "Catalogue of the diapsalmata"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 93"
+authority-type: father
+edition: "PL 93"
 columns: "93"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/866.xml)"
 status: current
-anchors: "sigla.reference — {#pl.93.colN}"
+anchors: "migne-column — {#pl.93.colN}"
 ---
 
 # Catalogue of the diapsalmata
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.93.colN}"
 **Author**: Uncertain author  
 **Series**: PL 93  
 **Columns**: 93  
-
 [93] {#pl.93.93}
 Catalogus diapsalmatum
 BEDAE PRESBYTERI IN PSALTERIUM ET EJUSDEM VOCABULA EXPOSITIO, ET DE DIAPSALMIS COLLECTIO.

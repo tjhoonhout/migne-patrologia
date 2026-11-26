@@ -1,17 +1,17 @@
 ---
-id: pl.096.8162
-sigla: pl.96.historical-notice-on-angelram-of-metz
+id: pl.096.8162.la
+work: pl.096.8162
 title: "Historical notice on Angelram of Metz"
-work: "Historical notice on Angelram of Metz"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1033C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8162.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Historical notice on Angelram of Metz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 96  
 **Columns**: 96–1033C  
-
 [96] {#pl.96.96}
 Notitia historica
 NOTITIA HISTORICA IN ANGELRAMNUM.(Ex Gallia Christiana, tomo XIII.)

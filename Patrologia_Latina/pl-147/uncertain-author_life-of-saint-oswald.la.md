@@ -1,17 +1,17 @@
 ---
-id: pl.147.2033
-sigla: pl.147.life-of-saint-oswald
+id: pl.147.2033.la
+work: pl.147.2033
 title: "Life of Saint Oswald"
-work: "Life of Saint Oswald"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2033.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life of Saint Oswald
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Uncertain author  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Vita S. Oswaldi
 VITA S. OSWALDI EPISCOPI WIGORNIENSIS ET ARCHIEPISCOPI EBORACENSIS, Auctore anonymo incertae aetatis. (MABILL. Acta SS. Bened. Saec. V, parte 1, pag. 727, ex Capgravio et Bollando.)
@@ -49,7 +48,7 @@ OBSERVATIONES PRAEVIAE.
 2. Quo intellecto, spreta saeculari pompa nec non divitiis, Floriacum, ubi corpus sancti Benedicti requiescit, pergere decrevit. Missis enim a sancto Odone commendatitiis litteris, et donis plurimis, juvenem dicto commendavit et facto. Idem vero sanctus Odo in juventute constitutus, mari transito habitum monasticum apud eumdem Floriacum susceperat. Suscepto itaque habitu 1 sacro, qui ab aliis doceri venerat, talem se exhibuit, ut satis in eo quod docerent, quod imitarentur haberent. Erat enim somno parcus, cibo sobrius, in loquendo discretus, in oratione assiduus. Quam patiens, humilis, benignus, mansuetus exstiterit et benevolus, ex sincera charitate, qua supra aestimationem humanam enituit, perpendi potest. Secretum ab abbate in ecclesia accepit locum, in quo Deo familiarius adhaereret. Illic enim orationi, meditationi, contemplationi vitae perennis, ab aliorum inquietudine remotus, operam dare solitus, magnum humani generis hosti fomitem livoris et odii ministrabat.
 
 
-[1192B] {#pl.147.1192b}
+[1192B] {#pl.147.1192b.2}
 3. Una nocte quadam, dum contemplationi et orationi vacaret, adfuit spiritus malignus, et sonos horrificos edens ut coepto desisteret, et segnius aut nullatenus talia attentaret, hominen Dei terrere moliebatur. At ille, fidei scuto protectus, non magis ad fremitum leonis vel sibilum serpentis, quam ab balatum ovis exterritus est. Harum et aliarum bestiarum ei improbus ille voces ingessit; sed imperterritus cuncta cum suo Auctore derisit. Quod daemon advertens disparuit; sed in Angelum lucis e vestigio transfiguratus, eidem sancto apparuit. Sed vir Dei signo crucis se munivit, sciens exinde angelum lucis non irritandum; angelum autem tenebrarum eminus effugandum. Et factum est ita. Nam malignus tentator, viso crucis signaculo, velut fumus ab oculis ejus evanuit.
 
 
@@ -137,5 +136,5 @@ OBSERVATIONES PRAEVIAE.
 27. Saeva pestilentia Wigorniensem provinciam vice quadam depopulans, viros ac mulieres, juvenes et parvulos interitu repentino involvit. Ambulantes quandoque aut stantes subito cadebant, et impoenitentes inconfessi exspirabant. Monachi vero cum feretro sancti antistitis per circuitum urbis litanias cantantes pro salute populi devote supplicabant: et ecce confestim pestilentia tota non solum Wigorniam penitus reliquit, sed et villas circumjacentes, de quibus incolae opem sancti implorantes advenerant.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Willelmus: Apud Floriacum, inquit, alteratus est in monachum, familiari per id tempus Anglis consuetudine: ut si qui boni afflati essent desiderio, in beatissimi Benedicti monasterio coenobialem susciperent habitum, a quo religionis hujuscemodi manavit exordium. In hoc ergo loco juventutis fregit lubricum, multis annis religioni et litteris serviendo. Oswaldus Floriaci habitum monasticum suscepit, non a Wifaldo abbate, qui iniit regimen anno 962, sed ab ejus decessore Archembaldo, de quo lege Aimoini lib. I De miraculis S. Benedicti, num. 13 et 14, et notas ad Aimoinum in tomo superiori. Lege decumbentis. Discumbere enim verbum tricliniare, de pluribus, diversos lectos coenandi causa petentibus, dici solitum. Decumbere autem de aegrotantibus: Fatigatione itineris affectus, . . aliquammulus diebus decumbo [APUL.] Apol.); Accedente febri, decubueram [(GELL.). ED. PATROL.] Willelm.: Et licet ab archiepiscopo invitaretur, crebris restitit epistolis, praetendens causam novitatis in veste, teneritudinis in religione: nec nisi tarde venit, nuntio aegri jam discumbentis 3 avunculi perculsus. Jam ergo Dofus appulsus, ut defunctum audivit, minimum abfuit quin statim Floriacum rediret. Sed admonitu sociorum necessitates parentum non negligendas, post justa sancto archiepiscopo soluta, ad archiepiscopum Eboracensem Oskitellum, quem proximo consanguinitatis gradu attingebat, venit: ejus dulcedine captus, non paucis annis religione et contubernio ejus fruitus est. Odo archiepiscopus Cantuariensis mortuus est anno 961, quo proinde anno contigit Oswaldi reditus in Angliam, cum Archembaldus abbas Floriaco praeesset, ut mox notabam. Dorcestrensem etiam episcopum vocat infra chronographus Ramesiensis: Willelmus Eboracensem. Utrique sedi successive praefuisse ex eodem chronographo probatur. Infra ad annum 960 referunt Simeon Dunelmensis et Rogerius Hovedenus, qui Odonis mortem anno 958 consignant, quae triennio secius accidit, ut probatum est ad Vitam S. Odonis. Non ergo ante annum 961 promotus est Oswaldus in sedem Wigorniensem. De Westburiensi monasterio agri Wigorniensis lege Monastici tomum I a pag. 125. De Ailwino comite in alia Vita. Oswaldus duodecim monachos de Westbiri Ramesiam misisse dicitur in Monastico pag. 231. De hoc concilio vide Acta S. Dunstani supra. De eo apud Pitseum ad annum 980, ubi eum Fuldebertum vocat. De eo et de Pershorensi monasterio lege dicta superius pag. 641 Saeculi V. Fuit et alius Alfricus seu Elfricus abbas Abandoniensis post S. Ethelwolfum, cujus Vitam Alfricus ipse scripsit, ut superius vidimus. Godmannus Thorneiensis abbas fuit, ex secundae Vitae et ex actis S. Ethelwoldi. Non a monachis, sed a servis monasterii regulae tumultuantibus, infra in ejus Actis. Osketello scilicet, superius laudato, cujus mortem anno 972 assignant Ingulfus, Simeon Dunelmensis, Rogerius Hovedenus, Florentius Wigorniensis, et alii. Hujus facti causam suggerit Radulfus de Diceto, quia Dani Northanimbriam vastaverant. Wilfridi senioris acta retulimus tum in prima parte Saeculi tertii, tum in Appendice Saeculi quarti, ubi de Ripensi monasterio actum est. De Wilfrido juniori lege carmen de episcopis Eboracensibus in Appendice Saeculi tertii, de hac vero translatione Gervasium monachum, et Chronicon Joannis Bromtonis. Unctio infirmorum ubique per id tempus viatico praemittitur, ut alias diximus. Dominica tertia Quadragesimae ejus obitum accidisse tradit infra Chronographus Ramesiensis; sed feria secunda alii, et rectius, ut dictum est in observationibus praeviis. De Alwini obitu atque rebus gestis fusius in libro sequenti. Ergo anno 962 aut sequenti ordinatus est episcopus Wigorniensis, ut superius praestriximus. Istius translationis seu elevationis mentio facta est supra in observationibus praeviis.

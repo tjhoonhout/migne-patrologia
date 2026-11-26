@@ -1,17 +1,17 @@
 ---
-id: pl.166.6557
-sigla: pl.166.a-second-notice-on-saint-hugh-of-grenoble
+id: pl.166.6557.la
+work: pl.166.6557
 title: "A second notice on Saint Hugh of Grenoble"
-work: "A second notice on Saint Hugh of Grenoble"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6557.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # A second notice on Saint Hugh of Grenoble
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia altera
 NOTITIA ALTERA.(MABILL. Annal. Bened. tom. V, pag. 188.)
@@ -30,5 +29,5 @@ Erat Hugo filius Odonis, nobilis Valentinensis, viri in militari habitu admodum 
 Juvat ad rerum consequentium illustrationem hoc loco disquirere quo praecise anno Hugo factus et consecratus sit episcopus. Hujus nodi solutio ex duplici capite pendet: ex anno scilicet habiti concilii Avenionensis, in quo electus fuit ad episcopatum; et anno fundatae Carthusiae Majoris, quae anno ejus episcopatus fere sexto facta est. Ad primum quod attinet, Avenionense concilium celebratum fuit post scriptam a Gregorio papa epistolam ad Arelatenses 1 quos ad eligendum sibi episcopum hortatur, qui in praedicto concilio electus fuit, uti et Hugo, ut constat ex Chronico Hugonis Flaviniacensis. Atqui haec epistola scripta est: Kalendis Martii, indictione II » adeoque anno 1079. Non ergo ante hunc annum aut insequentem utraque electio facta est. Ut vero potius anno 1079 factam existimem, mihi duo persuadent argumenta: unum est, quod pro comperto habeam Carthusiae fundationem, quae anno Hugonis episcopatus fere sexto facta est, collocandam esse anno 1084. Alterum est quod Hugo decesserit, teste Guigone, anno 1133, Kalendis Aprilis, « aetatis suae anno ad minus octogesimo ( erat autem annorum fere viginti septem quando electus fuit ), consecrationis autem suae ad minus quinquagesimo secundo. » Quos calculos si compares, ejus electionem anno 1079, consecrationem ineunte anno sequenti factam admittas necesse est.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Greg., Registr. lib. VI, ep. 21.

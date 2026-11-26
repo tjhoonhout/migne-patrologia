@@ -1,17 +1,17 @@
 ---
-id: pl.220.4134
-sigla: pl.220.moral-index-of-authors
+id: pl.220.4134.la
+work: pl.220.4134
 title: "Moral index of authors"
-work: "Moral index of authors"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4134.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Moral index of authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index moralis auctorum
 CXXXV. INDEX MORALIS. SIVE ALPHABETICA SYNOPSIS AUCTORUM OMNIUM QUI MORALES EXPLANARUNT VERITATES, ET QUORUM SCRIPTA IN TOTO PATROLOGIAE LATINAE CURSU INVENIUNTUR.

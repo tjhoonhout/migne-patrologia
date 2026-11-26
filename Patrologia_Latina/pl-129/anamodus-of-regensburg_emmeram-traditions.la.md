@@ -1,17 +1,17 @@
 ---
-id: pl.129.391
-sigla: pl.129.emmeram-traditions
+id: pl.129.391.la
+work: pl.129.391
 title: "Emmeram Traditions"
-work: "Emmeram Traditions"
 creator: "Anamodus of Regensburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/391.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Emmeram Traditions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Anamodus of Regensburg  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Traditiones Emmerammenses
 ANAMODI SUBDIACONI RATISPONENSIS TRADITIONUM SANCT-EMMERAMMENSIUM, LIBRI DUO Quibus chartae donationum, commutationum, commarcarum, concambiorum et complacitationum, ad imperiale monasterium Sanct-Emmerammense ord. S. Bened. attinentium, et saeculo Christi nono conditarum, continentur. (Prodierunt primum in lucem ex codice autographo, in eodem inclyto monasterio asservato, studio et opera P. Bernardi Pez, Benedictini et bibliothecarii Mellicensis.)
@@ -31,7 +30,7 @@ Praesulis hic pulchram venerandi cernite formam Qui nobis sacro saepe favet meri
 ### PRAEFATIUNCULA ANAMODI.
 
 
-[0899] {#pl.129.0899}
+[899] {#pl.129.899}
 PRAEFATIUNCULA ANAMODI.
 Excellentissimo domino A. episcopo ANAMODUS, humillimus famulus.
 Vestram igitur mentem quoniam in omni librorum studio caeteroque divini cultus mancipatu semper inhaerere cognoveram, hoc opusculum ultronea voluntate pulcherrimis sanctitatis vestrae manibus praesentare conabar. Plurimas quippe schedas traditionum, atque concambiorum, necnon et commarcarum colligens, in unum Collectarioli hujus corpusculum complexui atque conclusi, quatenus errore submoto facilius, cum necesse foret, per capitula antenotata nanciscerentur et cognoscerentur.
@@ -42,411 +41,411 @@ TRADITIONUM EMMERAMMENSIUM LIBER PRIMUS.
 ### CAP. I.-- De commutatione Hludowici regis quorumdam clericorum.
 
 
-[0901] {#pl.129.0901}
+[901] {#pl.129.901}
 CAP. I.-- De commutatione Hludowici regis quorumdam clericorum.
 
 
-[0901A] {#pl.129.0901a}
+[901A] {#pl.129.901a}
 In nomine sanctae et unicae Trinitatis. Cunctorum liquefiat industriae fidelium, quorumcunque obtutibus haec Chartula intuenda porrigatur, qualiter piissimus rex Hludowicus, pater videlicet Karlomanni, quemdam clericum, nomine Gundpertum, de ecclesia sancti Petri apostoli cum suo quolibet clerico commutavit. Largiente igitur clementia sua praedictum Gundpertum sibi accepit, ut eum ob remedium animae suae liberum, atque ab opere servili securum praecepto auctoritatis suae efficeret: quod etenim misericorditer ita peregit. Econtra autem donavit clericum suum, nomine Elefantem in manum sanctae Dei ecclesiae paulo ante nominatae ac venerabilis episcopi Ambrichonis. Porro eidem Gundperto, quia utilior et majoris ingenii fuit scribendi, necnon et legendi, addidit rex prudentissimus quae subsequenter referam. Nam donatione sua donavit in manum praedictae sanctae Dei ecclesiae ejusdemque provisoris novalia quae sunt contra monasterium ad Uderida et contra nemus medium, quod ibidem obvium exstat. Omne vero quod noviter in eodem loco agrorum vel pratorum exstirpatum est ex integro illuc transfudit, ac eidem adjacentia in parte orientali postea in commutationem allaxavit. Illo autem in tempore Wuito ministerialis regis fuit, princeps super omnes forestes. Subjectus quoque ejus, nomine Wichad, haec ad perficienda et investienda dirigebatur.
 
 ### CAP. II.-- Traditio Ekkiperti comitis.
 
 
-[0901B] {#pl.129.0901b}
+[901B] {#pl.129.901b}
 CAP. II.-- Traditio Ekkiperti comitis.
 Igitur in Dei nomine. Ego Ekkibertus, per misericordiam Dei comes, pro remedio animae meae et remissione peccatorum meorum, ut in futuro veniam consequi merear aeternam, tradidi atque vestivi vassum meum Deotpertum, qui manere videtur in pago qui dicitur Folcfeld, de rebus proprietatis meae quas habere visus sum in pago, vocabulo Rangewi, infra ipsum eremum, quidquid mihi in eodem loco traditum fuit ubi duo flumina quae vocantur Piparodi, confluunt, ut ipse supra dictus meus missus Deotpertus easdem res quas praedixi cum omnibus integris ad monasterium sancti Salvatoris 1 quod est constructum juxta fluenta Rehtratanze ubi in Dei nomine Adalwinus episcopus vel abba praeesse videtur, pro animae meae remedio tradidisset, atque revestisset de eadem re Adalwinum episcopum. Tunc Deotpertus venit vassus atque missus Ekkiberti comitis ad idem coenobium quod Adalwimus episcopus gubernare videretur in pago qui dicitur Swalavelda, et eamdem rem tradidit, atque Fridabertus consocius ejus exinde fidejussor exstitit secundum legem eorum, astantibus his quorum haec nomina sunt: Erchanloh, Muniholf, Herimot, Reginfrid, Leidrat, Adalpreht, Gisalfrid, Pereger, Wolfhart, Herirat, Wico, Altuni, Irminfrid, Halpdurinc, Amalger, Einhart, Egispreht, Rihpold, Otfrid, Adalram, Gisalpreht, Meginhart, Meginfrid, Deotolf, Sigihart, Engilhart. Hi viderunt et audierunt hanc traditionem factam, atque eamdem vestituram Adalwino episcopo. Postea venit Adalwinus episcopus ad eumdem locum, vocabulo Piparodi, una cum testimonialibus suis et interpellavit Deotpertus Rodfridum, ut eum revestiret secundum Ekkiperti comitis jussionem: qui statim ita fecit, et ipse Deotpertus de eadem re Adalwinum episcopum et Erchanlohum advocatum suum revestivit coram testimonialibus quorum nomina subter inseruntur, cum omnibus aedificiis, casis, vel scuris terris, campis, silvis, pratis, pascuis, aquis, aquarumve decursibus, mobilibus et immobilibus, molendino, quidquid in eo loco de re propria habere videbatur. De commarca vero ex orientali parte usque in commarcam Deotkarii abbatis, australi etiam parte usque in commarcam Gundperti, ubi ipsi signum fecerunt, et perrexerunt in commarcam Gundperti, et contradixit Gundpertus Adalwino episcopo et Deotberto partem quamdam inter flumina duo, nomine Piparodi. Et postea consideraverunt Gundpertus, et Hurih atque Gozmar: et partem quam contradicebant ad Salvatorem pro illorum animae remedio tradiderunt. Parte meridiana milliaria III, aquilone milliaria II. Facta vero vestitura venit Odilwart cum duobus filiis suis, Pezirone, Reginwarto, et cum aliis quorum nomina sunt: Reginhoh, Arphert, Adalolf. Haec nomina testimonialium qui hanc vestituram factam viderunt: Napuhhi, Hunrih, Gundperht, Gozmar, Fridaperht, Otrih, Heriwic, Rantwic, Rodfrid, Petto, Peronzan, Frohnolf, Kipiho, Eccho. Facta autem anno Domini incarn. 810 in ipso loco qui dicitur Piparodi.
 
 ### CAP. III.-- De Marca ad Chamba.
 
 
-[0902C] {#pl.129.0902c}
+[902C] {#pl.129.902c}
 CAP. III.-- De Marca ad Chamba.
 Anno Dominicae Incarnationis 819, et sexto imperii Hludowici Augusti, ac tertio episcopi Baturici, venit Baturicus episcopus ad Chambe, ubi cella ipsa constructa est super flumen quod Regan dicitur, inter duas aquas, id est, inter Gewinaha, et Marclaha, et habebat secum Rodoldum venatorem, necnon et Bettonem vicarium, scilicet et missum Hattonis comitis, nomine Hiltirochum, quem ipse Hatto commiserat ad eumdem Chambe locum, ut audiret qualem ipse episcopus cum illis vicinis haberet rationem qui commarcam sancti Petri apostoli et beati Emmerammi martyris injuste sibimet usurpaverunt. Venerunt etiam et illi qui injuste eamdem commarcam, ultra quod debuerant, exstirpaverunt contra legem. Id sunt Ratpreht, Scurz, Engilmunt, Tago, Rihhart, Liupger, Meio. Et coepit episcopus Baturicus inquirere ipsam commarcam totam per omnia, quemadmodum eam Tessilo dux renovans anterioris traditionem beato restituit Emmerammo pro sua suorumque anima parentum. Et cum hinc et inde plura loquerentur tam qui injuste possessam et propraeceptam eamdem habuerunt quam hi qui iterum beato Petro et sancto Emmerammo justitiam suam cupierunt juxta legem Beoariorum, surrexit Baturicus episcopus et Rodolt una cum Bettone et Hiltiroho, et venerunt primitus contra occidentem ad illam stirpem quam Gewinahare injustam usurpatam habebat, usque ad ipsum rivum Gewinaha, et ibi dixit Rodolt et Betto quod commarca Baturici episcopi debuisset esse ad illam domum Dei, contra meridiem sursum juxta rivum usque ad illum locum, ubi ipse rivus exoritur, et inde Rodolt et Betto duxerunt Bituricum episcopum contra orientem usque ad Marclaha. Et dixerunt quod commarca ipsius episcopi Baturici deberet venire in medium rivum, hoc est, in Marclaha. Et inde duxerunt eumdem episcopum ubi ipse rivus in eodem monte oritur. Et dixerunt Rodolt et Betto: ista commarca debet esse per istum medium montem Bosun, id est de eo loco ubi Marclaha in Regan fluvium cadit, usque ad jam dictum locum contra meridiem, et deinde per medium montem in orientem usque ad eum locum ubi Gewinaha exoritur; et inde in orientali parte ipsius aquae usque ad flumen Regan ubi ipsa Gewinaha introit in Regan. Tunc dixit Rodolt et Betto: Nos audemus hoc dicere et confirmare, etiamsi fuerit coram Domino imperatore, quod ista omnis commarca, sicut hunc eumdem episcopum Baturicum circumducentes consignavimus, debet consistere cum omni justitia ad sanctum Petrum et sanctum Emmerammum in traditione ducum qui istam patriam possederunt. Haec sunt nomina eorum qui audierunt rationem istam, et cavallicaverunt illam commarcam, et fuerunt in ista pireisa, die Mercurii XIX Kal. Jan. Baturicus episcopus, Welo presbyter et monachus, David presbyter et monachus, Folrat presbyter, Couperht presbyter et monachus, Hunrih monachus. Item Rodolt, Betto, Hiltiroh, Immo, Baldram, Pillinc, Meiol, Fridaperht, Welagrim, Cotaperht, Avo. Item Cotaperht, Amalperht, Radholf, Irminolf, Baldrih, Irminperht, Mauri, Waltrih, Unlaz, Cunzo, Folchuni, Ogast filius Bettonis, Willibato, et caeteri plurimi. Ellinhard scripsit.
 
 ### CAP. IV.-- Commutatio inter Ambrichonem episcopum et Egilolfum.
 
 
-[0903D] {#pl.129.0903d}
+[903D] {#pl.129.903d}
 CAP. IV.-- Commutatio inter Ambrichonem episcopum et Egilolfum.
 
 
-[0904A] {#pl.129.0904a}
+[904A] {#pl.129.904a}
 Fructuosa valde ac nimium utilis consuetudo olim inter homines inoleverat commutandi videlicet quasdam res pro ambarum opportunitate partium. Haec etenim modernis temporibus crebrius ac crebrius piissimorum licentia regum conficitur frequentissimeque inter nobilium substantias atque ecclesiasticarum rerum portiones contingere solet. Proinde ergo quidam vir nobilis, nomine Egilolfus, tradidit ad sanctum Petrum apostolum sanctumque Dei martyrem Emmerammum talem proprietatem qualem habuit juxta fluenta Labarae et juxta locum qui dicitur Perc in manum Ambrichonis venerabilis episcopi et advocati ejus Helfrici. Id est: areas IV, Pomaria II, terrae arabilis jugera CLX, Pratorum jugera L, silvae fructiferae jugera LXXXII, molam I, nihilque extra dimittens, viis, pascuis, aquis, aquarumve decursibus quin omnia ex integro illuc transfudisset. E contra vero Helfricus atque Ogo cum consensu domini sui episcopi tradiderunt eidem nobili de rebus praedictorum sanctorum, id est ad Talachirichun, aream I, terrae arabilis jugera CCCXX, pratorum L, silvae fructiferae jug. VI, molendinum locum I, et viam ad illius ecclesiae introitum in latitudine pedum VI, extra dimittens autem eamdem ecclesiam, ac areolam I, et territorium juger. XXX, atque extraneas inquisitiones, quidquid praecaptum fuisset. Caetera vero omnia praefato Egilolfo in proprium jure perpetuo possidendum contradiderunt. Testium quoque nomina sunt haec: Patho, Ogo, Papo, Sigipold, Nanzo, Fastmot, Machelm, Wicram, Lantperht, Rihker, Amalperht, Ato, Engilperht, Rodhart, Engilscalh, Lantfrid, Swidker, Adalhoh, Rihheri, Egilhelm, Elindeo, Rodmunt, Anthat, Heriwic, Walto, Wegalanzo, Immo, Peregher, Otperth, Gernando, Lantpertus autem frater ejusdem Egilolfi et Adalhun vassus episcopi fidejussores et vestitores exstiterunt.
 
 ### CAP. V.-- Complacitatio inter Ambrichonem episcopum et Arndeonem.
 
 
-[0904C] {#pl.129.0904c}
+[904C] {#pl.129.904c}
 CAP. V.-- Complacitatio inter Ambrichonem episcopum et Arndeonem.
 Nonnullorum comperiat industria fidelium praesentis concambii qualitatem quod secundum antiquam quae olim apud homines inoleverat consuetudinem peractum est hoc modo. Igitur quidam vir nobilis nomine Arndeo tradidit ad S. Petrum apostolum ac martyrem Dei Emmerammum, in manum videlicet Ambrichonis venerabilis episcopi et vicarii ejus Ogonis talem proprietatem qualem cum conjuge sua consequebatur in vico Hartinga nuncupato, id est casam cum curte, terrae arabilis jugera XXX. Pratorum carrd. X, mancipia XVI. E contra vero praefatus episcopus et vicarius ejus Ogo tradiderunt eidem nobili et conjugi suae, nomine Totae, illud beneficiolum ad Tanna, id est, casam cum curte, ecclesiam et quidquid in ea habebatur. De terra arabili hobas III, pratorum carrd. XIII, mancipia XXXVI, ea videlicet ratione, quatenus id possideant usque ad obitum suum. Post autem redigatur ad pristinum sanctorum locum jure perpetuo.
 
 ### CAP. VI.-- Commutatio inter Ambrichonem ep. et Otkarium episcopum.
 
 
-[0905A] {#pl.129.0905a}
+[905A] {#pl.129.905a}
 CAP. VI.-- Commutatio inter Ambrichonem ep. et Otkarium episcopum.
 Fructuosa valde, et non solum honesta, sed etiam nimium utilis consuetudo jam olim inter homines inoleverat commutandi scilicet quasdam res pro commoditate utrarumque partium. Hac igitur ratione convenit quaedam commutatio inter Ambrichonem videlicet Reginensis Ecclesiae episcopum et Otkarium, Eistatensis Ecclesiae praesulem. Tradidit itaque Otkarius et advocatus ejus Wicpotus talem proprietatem ut a rege assecutus est ad Zullingon, et ad Mammingon et ad Ustarlingon, et mancipia XX, quorum nomina sunt haec: Ratmunt, Rihholf, Adalmot, Otmar, Adalperht, Otmunt, Rodilo, Alprat, Liupcundo, Wolfliup, Arnhilt, Gozpire, Wasa, Swanahilt, Perhetger, Rihni, Alpwiz, Altrat, Eparhart, Cundperht, ad sanctum Petrum. E contra vero praefatus Ambricho episcopus et advocatus ejus Ratoldus tradiderunt una cum consensu famulorum Dei ibidem servientium Otkario praedicto episcopo talem haereditatem ut Teuit quidam nobilis ad S. Petrum pro remedio animae suae contradidit ad Perga et ad Egiwila, scilicet in proprietatem habendam, et mancipia iterum XX, quorum nomina sunt haec: Wolfolt, Ilina, Gundigart, Ruodilo, Wolfolt, Rihholf, Rodflat, Popo, Purcman, Adalgoz, Nendilo, Alphilt, Ata, Reginhart, Frowihilt, Isanhart, Machelm, Adalswind, Heimo, Odalperht. Et (ut haec commutatio et commoditas ambarum partium inconvulsa permaneat, placuit testes adhibere quorum nomina hic sunt insignita: Fritilo, Papo, item Papo, Wolfdregi, iterum Wolfdregi, Erchanperht, Chuniperht, Reginpold, Irminolt, Reginolf, Otachar, Adalger, Masso, Patager, Odalperht, Arfrid, Machelm, Otperht, Hartrih, Mahalfrid, Irminolt, Otachar, Heimperht. Actum est in Regina civitate juxta altare S. Petri, anno Incarn. Domini 863.
 
 ### CAP. VII.-- Donatio Hludowici regis de Maninsea.
 
 
-[0905C] {#pl.129.0905c}
+[905C] {#pl.129.905c}
 CAP. VII.-- Donatio Hludowici regis de Maninsea.
 In hac igitur notitia continetur qualiter Lantper tus abbas Hludowicum regem postulavit, interce dentibus Ernosto et Adaiperto, ut ad monasterium sancti Michaelis quod est constitutum ad Maninseo in eleemosynam suam perdonaret quemdam lacum, nomine Aparinesseo, cum omni foreste circumjacente ad utilitatem servorum Dei qui in eodem monasterio Domino servire student. Ipse vero rex ob mercedem animae fecit ita, et donavit ad S. Michaelem supradictum lacum et forestem, ut nullus de die illa et deinceps aliquam contrarietatem in his rebus facere auderet, deditque missum suum qui inde supra nominatum abbatem et servos Dei vestiret. Tunc et ille missus jussionem dominicam implens vestituram peregit. In occidente a rivo nominato Zinchinpah ubi ipse in Aparinesseo decurrit, et ab oriente ab eo loco ubi Tinnilipah in eumdem lacum fluit, usque ad eum locum ubi Iscula in Trunam cadit, ut absque ullius contradictione illuc constaret; et ex alia parte terminum haberet usque ad Wizinpah ubi et ipse in Atarseo vadit, et ad alium Wizinpah usque dum ipse in Trunam decurrit, ita videlicet, ut nemo alienus in hoc lacu piscari auderet neque in supradictis locis venationem exercere, sed pleniter ad supradictum archangelum constaret. Haec donatio facta est ad Rantesdorf anno Domini 829.
 
 ### CAP. VIII.-- Commutatio inter Ambrichonem episcopum et Amalpertum.
 
 
-[0906A] {#pl.129.0906a}
+[906A] {#pl.129.906a}
 CAP. VIII.-- Commutatio inter Ambrichonem episcopum et Amalpertum.
 Fructuosa valde et nimium rationabilis olim inter homines inolere coeperat consuetudo commutandi videlicet quasdam res pro ambarum utilitate partium. Hoc etiam regum celsitudo, cum in diversis terrarum locis homines eodem usu utebantur, maxime in ecclesiasticis rebus fieri decrevit et quinque hobarum supplemento id constare permisit. Proinde igitur quidam nobilis, nomine Amalpertus, tradidit ad sanctum Dei martyrem Emmerammum proprietates suas, quas ad Perga, et Hasalpah atque Gamminchova habere visus est. In areis namque ac domibus cum universis simul aedibus, exceptis autem servorum mansiunculis, reliqua vero omnia ad supradictum sanctum contradidit atque transfudit, terris cultis et incultis, pratis, silvis, pascuis, aquis, aquarumque decursibus, molendinis, nihil quidem praetermittens, sed cuncta ad sanctum bis praedictum tradidit in manu Ambrichonis venerabilis episcopi et advocati ejus Antarboti. E contra vero idem advocatus cum consensu episcopi tradidit praenominato Amalperto de rebus sancti Emmerammi ad Drudpah ecclesiam unam, et areas III cum omnibus appenditiis earum, territoriis, pratis, pascuis, aquis, silvis, necnon cum integro pariter termino illuc pertinente. Actum est autem in praesentia episcopi, assistente ei Egilperto, Deotperto, Faramundo, presbyteris et monachis. De canonicis vero, Eremperto, Ermanoldo, Germundo, presbyteris. Testes quoque sunt per aures tracti Harahad, Gerperht, Poso, Adalhun, Folcpold, Reginperht, Foleger, Richolt, item Rihholt, Ato, Gammo, Egilolf, Helfrih, Faramunt, Waldger, Liutprant, Liuthart, Rihmunt, Perehtrih, Freso, Reginhoh, Rasfolt, Nordheri, Gregorius, etc.
 
 ### CAP. IX.-- Commutatio inter Ambrichonem episcopum et Engilpertum comitem.
 
 
-[0906D] {#pl.129.0906d}
+[906D] {#pl.129.906d}
 CAP. IX.-- Commutatio inter Ambrichonem episcopum et Engilpertum comitem.
 Omnium noverit industria fidelium quibuscunque per hujus chartulae assertionem manifestetur intelligentia qualiter praesens (commutatio) pro ambarum utilitate partium peracta sit: quae etiam liquidissima intellectui consistit subsequentium ordine litterarum. Ita igitur Engilpertus comes magna sublimatus praestantia tradidit ad sanctum Dei martyrem Emmerammum proprietatis suae de silva jugera CXXX in loco Atinga nuncupato, in manum Ambrichonis venerabilis episcopi et advocati ejus Wicrammi. E contra vero magnificus praesul ejusque advocatus praedictus de rebus sancti Emmerammi in eodem loco tradiderunt supradicto comiti Engilberto pratorum jugera XXIV, in proprium perpetualiter habendum. Isti autem sunt testes qui hoc viderunt et audierunt: Framrih, Wichad, Pernbart, Perehtgoz, Nanzo, Egilpreht, Engilhelm, Helmrih, Hartnand, Gatahelm, Plidker, Gotascalch, etc.
 
 ### CAP. X.-- Commutatio inter Ambrichonem episcopum et Alawihum presbyterum.
 
 
-[0907A] {#pl.129.0907a}
+[907A] {#pl.129.907a}
 CAP. X.-- Commutatio inter Ambrichonem episcopum et Alawihum presbyterum.
 Fructuosa valde et honesta ac nimium utilis consuetudo olim inter homines inoleverat commutandi videlicet res quasdam pro ambarum commoditate partium. Eo igitur tenore ac ratione quaedam commutatio convenit inter Ambrichonem Reginensis Ecclesiae venerabilem episcopum, et quemdam nobilem presbyterum, Alawihum, cancellarium Rodoldi comitis venerandi. Tradidit namque praefatus presbyter pariter cum suo advocato in manum episcopi et advocati ejus Immonis talem proprietatem ut habuit ad Ottarpah, nihil extramittens, sed totum ex integro in potestatem sancti Emmerammi transfundens. Et ad Hacinhofa aream unam et jugera duo. E contra vero tradidit praedictus Immo una cum episcopo jam dicto ex rebus S. Emmerammi talem proprietatem ut Poppo quondam ad sanctum Emmerammum contradidit in loco nuncupante Holzhusa, Alawiho scilicet in proprietatem jure perpetuo possidendam, nihil extramittens, sed totum ex integro, silvis, pratis, pascuis, aquis, aquarumque decursibus et viarum redditibus fortissimo tenore transfudit. Vestitores vero Ratoldus, et Berehtricus et Immo fuerunt. Et ut haec commutatio firmior in perpetuum et inconvulsa permaneret, placuit testes adhibere quorum nomina sunt: Albrat comes, Polo, Cundpold comes, Herrant, Perehtrih, Ratolt, Snelhart, Garaheri, Reginperht, Fridaperht, Kepahart, Somperht, Hunrih, Hisso, Helmger, Hiltrih, Grimuni, Gomerih, Sigiwunds, Cotascalch comes, Odalhart. Actum est autem in civitate Regina anno Dominicae Incarnationis 871, indictione 4.
 
 ### CAP. XI.-- Complacitatio inter Ambrichonem episcopum et Baldricum diaconum.
 
 
-[0907C] {#pl.129.0907c}
+[907C] {#pl.129.907c}
 CAP. XI.-- Complacitatio inter Ambrichonem episcopum et Baldricum diaconum.
 In creaturis igitur nulli animantium datur sensus pro aeterna remuneratione praemeditari posse seu qualem habeat beatitudinis portionem sine fine manentis pro factis bonis, nisi tantum animali ratione degenti, id est homini. Hanc igitur ecclesiasticus vir, nomine Baldricus, non est oblitus sensibilitatem, sed valde utiliter de futura animae suae mercede praecogitabat considerans divinum quod dicit: Date terrena ut acquiratis aeterna. Eodem hic praefatus venerabilis vir instinctus eloquio tradidit quamdam pecuniae suae partem ad sanctum Emmerammum in manum reverentissimi praesulis Ambrichonis, et advocati ejus, nomine Walah, ea ratione quatenus proprietas quam patruus ipsius Otachar ad praedictum sanctum Dei contradidit in loco qui dicitur Rorpah ei remitteretur usque ad finem vitae suae, et ut post obitum suum eadem proprietas perpetuo jure in potestate S. Emmerammi permaneret una cum illa pecunia quam donavit; id est: calix cum patena argent., Lectionar. II, Missal. II, librum Homeliarum, Gradal. II, Nocturnal. II, lib. Can. I, Psalterium I, Passion. II, Officiale I, Collectarium I, Poenitentiale I: servum videlicet et ancillam, hoc est, Adalhoh et Imma, cavalli VI, et fetus qui ex eis post factam donationem fuerit, in illa proprietate cum caeteris omnibus ad saepe dictum sanctum Dei martyrem stabiliter firmiterque pertineant. Quatenus haec complacitatio firmior fiat, testes per aures tracti sunt quorum nomina subsequentur: Heriperht, Avo, Helfrih, Jacob, Erchanfrid, item Jacob, Salmon, Sigiperht, Erchanperht, Rupo, Cundachar, Erchanpold, Oto, Nidhart.
 
 ### CAP. XII.-- Commutatio inter Baturicum episcopum et Sigimodum abbatem.
 
 
-[0908B] {#pl.129.0908b}
+[908B] {#pl.129.908b}
 CAP. XII.-- Commutatio inter Baturicum episcopum et Sigimodum abbatem.
 Postquam orthodoxus vir sanctae memoriae Baturicus episcopus et Sigimundus abbas mutua inter se conventione facta tale concambium fecerunt, ut idem venerabilis praesul ipsi abbati in beneficium concambii concessit servos quos habebat ad Perindorf, et abbas e contra donavit quod ille possidebat juxta fluenta Labarae. Contigit, ex parte Sigismundi, ut servi quos ipsi episcopus in concambium dedit injuriam sustinerent, et saepe reclamarent ad praefatum pontificem; quamvis haec mitis idem audiret episcopus, voluit tamen dissensionem devitare, et ad ipsum abbatem loqui rogavit ut injuste contumeliam non paterentur servi ab eo quos in concambium accepit. Sed tamen nullo modo illud emendare volebat. Dum haec ita se haberent, Baturicus episcopus juxta rationem condignam non ferens animo injuriae causam servorum suorum venit cum amicis et hominibus ad supranominatum vicum obviam ipsi abbati. Et cum sedissent, facto silentio cum convenientia Baturicus praesul reddidit prior eidem abbati cum ferula sua concambium quod ab eo accepit, et abbas cum baculo suo eodem modo reddidit episcopo concambium quod cum illo gesserat. Et sic placitum quandoque se habere condixerant; ut, si quando quid inter se de causis ipsis quaerere voluissent, hoc tunc in caput constituissent. Ibi fuerunt praesentes Oto, Kamanolf, Rodolt, Swarzloh, Pillunc, Uzant, Cundheri, Pern, Erchanpold, Jacob, Marcho et alii. Actum est in vico supra scripto, an. Domini 829.
 
 ### CAP. XIII.-- Commutatio inter Ambrichonem episcopum et Gundpertum.
 
 
-[0908D] {#pl.129.0908d}
+[908D] {#pl.129.908d}
 CAP. XIII.-- Commutatio inter Ambrichonem episcopum et Gundpertum.
 Fructuosa coadunatio et nimium utilis consuetudo inter homines olim inoleverat commutandi videlicet non solum ob locorum opportunitatem rerum facultates diversarum, sed forte, quod magis fore existimo, per placidam rei commutabilis aestimationem. Proinde quoque regalis hoc in antea fieri in rebus suis, et maxime ecclesiasticis, sanxit auctoritas, et ita usque ad quinque hobarum supplementum constare concessit. Hoc autem numero expleto, si quaelibet commutatio desideretur perficienda, haud aliter quam praecepto annuloque praefatae magnitudinis firmetur. Ex hoc etiam cuidam nobili viro, nomine Cundberto, complacuit quamdam proprietatis suae vicissitudinem peragere. Tradidit quippe ad S. Petrum apostolum, sanctumque Dei martyrem Emmerammum in manum Ambrichonis venerabilis episcopi et advocati ejus Ogonis talem proprietatem qualem habuit ad Purcpah, id est domum cum curte, ecclesiam et in ea capsam argent. I, altare argento parat. I, alia II, lapidem altaris argent., parat. II, calicem cum patena argentea, crucem argenteam I, Missale I, Lection. I, albam I, casulam coccineam I, tholam I, thuribulum aeneum I, tintinnabulum I, campanam aeneam II, pomarium I, vineam I, molam I, vivarium I, inter terram arabilem et prata hobas XIII, silvae jugera CX, mancipia XI, id est Ratkis, Motuni, et filia ejus, Perehtwar cum filio et filia, Ciliga et filii ejus duo, Deotpurc, Nordpold. Ad Hapuhpah hobam I, ad Sulzpah hobam I, et molam I. Haec etiam ad superiorem locum pertinent. Nihil ergo praetermittens in rivis rivorumque decursibus, pascuis, silvis, sed omnia ad praedictos sanctos tradidit atque transfudit. Ea siquidem ratione, si beneficium quod ad Filesa habuit ei in proprium regis praecepto donetur, id est, casam cum curte, ecclesiam, et in ea altare I, palliolum I, terrae arabilis hobas V, pratorum carrd. XL, silvae jugera XXX, molam I. Et ibi prope in eodem termino hobam I quam Jacob advocatus in Megilone et fratre ejus Hungario lucratus est, pratorum jugera VIII, ad Hasalpah vero quod etiam illuc pertinet, casam cum curte, terrae arabilis hobas II, pratorum carrad. VIII, silvae jugera V. Ibidem autem ad Filesa cui subsequentia appendent, sunt mancipia XI, id est, Wolfpero, Ratpoto, Heimpreht, Liutfrid, Otfrid, Anthad, Kisalolf, Somni, Helmdrud, Mahtlind, Chunipreht. Isti sunt autem testes auribus tracti traditionis ante nominati Gundperti: Ogo, Avo, Adalhun, Karaheri, Rodheri, Hittipero, Hitto, Erchanperht, Marcho, Lantperht, Liutperht, Folcrih, Ascrih et alii. Actum est ad Rockinga sub quercu quae contra ecclesiam est, anno imperii Karoli super Baoarios et Francos primo.
 
 ### CAP. XIV.-- Complacitatio inter Erchanfridum episcopum atque David.
 
 
-[0909D] {#pl.129.0909d}
+[909D] {#pl.129.909d}
 CAP. XIV.-- Complacitatio inter Erchanfridum episcopum atque David.
 O quam caduca et fragilis hominum generatio quae procul dubio miserae morti semper fit obnoxia, et quam jocunda coelestis vita, ubi erit sanctis sine fine laetitia! Haec ego David summa intentione mentis perpendens trado quasdam res proprietatis meae in locis nominatis ad Perge et ad Egiwila, quidquid in illis locis habeo cum mancipiis XXV ad S. Petrum ubi Erchanfridus venerabilis episcopus Dei Ecclesiam regere dignoscitur, eo tenore et ea ratione ut capellam ad Alarespurc, et si superstes soceri sui Werinperti fieret, illud beneficium ad Biucheim usque ad finem vitae suae possideret, et postea omnia emeliorata ad S. Petrum sine illius contradictione permaneant. Et, ut firmior et certior haec ratio posteris consistat, placuit testes adhibere. Babo com. Meginhart, Ratolt, Masso, Elit, Epo, Sigimot, Odalperth, Walah, Avo, Jacob, Albrih, item Jacob. Testimoniales Waldker, Ogo, item Ogo, etc.
 
 ### CAP. XV.-- Commutatio inter Ambrichonem episcopum et Adalpertum.
 
 
-[0910A] {#pl.129.0910a}
+[910A] {#pl.129.910a}
 CAP. XV.-- Commutatio inter Ambrichonem episcopum et Adalpertum.
 Fructuosa valde, necnon et nimium utilis consuetudo olim inter homines inoleverat commutandi scilicet quasdam res pro ambarum utilitate partium. Hoc tenore et hac ratione convenit inter Ambrichonem venerabilem episcopum et Adalbertum quemdam virum nobilem quasdam causas commutare. Tradidit namque advocatus episcopi Puolo cum consensu et jussu praefati episcopi et omnium monachorum S. Emmerammi martyris Christi talem proprietatem ut Wolfheri ad praedictum sanctum tradidit in Frumdorf jure perpetuo possidendum. Contra etiam tradidit in Reitinpoh Adalpertus talem concapacitatem, et proprietatem quam in illa concapacitate habet, conveniente ad causas praedicti sancti Emmerammi, quatenus sine ullius contradictione ad sanctum Dei pertineret perpetualiter. Facta est haec commutatio anno Domini 866, indict. 13, in loco nuncupato Pereharteshusa in praesentia jam dicta episcopi et Rodolti comitis.
 
 ### CAP. XVI.-- Commutatio inter Ambrichonem episcopum et Chrestingum.
 
 
-[0910C] {#pl.129.0910c}
+[910C] {#pl.129.910c}
 CAP. XVI.-- Commutatio inter Ambrichonem episcopum et Chrestingum.
 Plurimorum sentiat industria fidelium, praesentium videlicet atque futurorum per relationem mei humillimi breviatoris qualiter reverendus Dei cultor Ambricho congruam commutationem cum quolibet campione nobili, nomine Chrestingo, peregit. Hic itaque robustus et ingenuus vir tradidit ad S. Emmerammum martyrem Dei, in loco qui dicitur Cheleheim, de terra arabili jugera XXI, et de silva satis pulchram portionem. Ut plerisque arbitratur, ejusdem silvae sunt jugera XX, vel amplius. E contra vero venerabilis sanctae sedis episcopus Ambricho una cum advocato suo Cundberto redonavit eidem praenotato nobili de rebus sancti Dei Emmerammi totidem jugera de arabili territorio aequalemque silvae portionem in loco Arnhelmashova nuncupato, uterque inter se utilitatem vel commoditatem locorum conquirere studentes, sicut et fecerunt. Quatenus firmior existat a posterisque melius credatur haec complacitatio, placuit duas chartulas inde exhibere patrio tenore scriptas, ac testimonialium nomina innotare qui sunt Ascrih, Adalhun, Cotaperht, fraterque ejus Irimperht, Helfrih, Paldrih, Cundhart, Arperht, Strupo, Hiltiprant, Rafolt, Engilpero, Odalscalch, Odalhart, Reginger, Cundperht et Rihho frater ejus.
 
 ### CAP. XVII.-- Commutatio inter Ambrichonem episcopum et Ogonem.
 
 
-[0910D] {#pl.129.0910d}
+[910D] {#pl.129.910d}
 CAP. XVII.-- Commutatio inter Ambrichonem episcopum et Ogonem.
 
 
-[0911A] {#pl.129.0911a}
+[911A] {#pl.129.911a}
 Deo gratias quod valde utilis et nimium fructuosa olim inter homines inoleverat consuetudo et adhuc plerumque apud quosdam nobiles bene cauteque frequentatur commutandi videlicet quasdam res pro ambarum commoditate partium. Deinde complacuit fidelibus episcopi Ambrichonis ut illum instigarent ut fecisset unam commutationem cum fidele suo Ogone qui habuit bonas res, comparatas in proprietatem, bene pertinentes ad fiscos supradicti episcopi. Tunc Ogo confitebatur eo modo se fecisse, si bene restitueretur sibi. Et statim episcopus consuluit monachos atque canonicos, si voluntas illorum esset. Et illi dixerunt quod bene esset, si antea misisset suos fideles, et investigaret quae pars melior esset. Tunc jussit episcopus Egilperto praeposito, atque Avoni advocato, et Wolfhoho clerico et Deotfrido vicario, ut perrexissent, et investigarent atque emensurarent subtiliter cum pertica. Placuit illis, et indicaverunt episcopo eo modo quo invenerunt de proprietate Ogonis de terra arabili et de silva jugera CLXXVIIII. Quod debuit episcopus e contra dare, fuerunt jugera CXXXIII. Tunc dixit episcopus ut melius fuisset, si interrogasset dominum suum regem, quomodo sua voluntas esset. Tunc dixit rex eo modo fieri sicut licentiam dedi, ut commutatio esset usque ad quinque hobas. Haec dictio a rege dicta est in Idibus Junii. Postea convocavit domnus episcopus Ambricho suos monachos, atque canonicos et alios fideles suos, et fecerunt commutationem illam. Tradidit itaque supradictus Ogo ad S. Emmerammum in praesentia servorum Dei et advocati ejusdem ecclesiae nomine Avonis in loco qui dicitur Puohhusa casam cum curte, et de terra arabili jugera LXX, et de silva jugera X, et ad Punninchova jugera X, et de silva jugera XXXIX, et ad Munolfinga casam cum curte jugera XXX, et de silva jugera XX. E contra quoque Avo advocatus praefati episcopi tradidit jam dicto Ogoni de rebus S. Emmerammi in loco qui dicitur Matinga casam cum curte, et de terra arabili jugera CXXXIII. Isti sunt qui praesentes tunc aderant de monachis: Egilperht, Faraman, Deotperht, Reginfrid, Adalgoz et caeteri fere omnes. De canonicis Sandrat, Ermanolt, Erchanperht, Wolfhoh, Rodult, Rihholf, etc. Postea episcopus et sui fideles praeceperunt Avoni advocato et Ogoni ut perrexissent ad concilium comitum ad Eitaraha ibique testes tracti essent per aures. Hoc fuit in praesentia Chuniperti comitis, et Cundopoldi comitis, et Rumoldi comitis. Isti testes sunt ibi tracti: Reginhoh, Pazrih, Nidhart, Rodmunt, Liudhart, Eparhoh, Wihmunt, Arhart, Perahthelm, Pern, Erchanpold, Rodmar, Erchanfrid et caeteri.
 
 ### CAP. XVIII.-- Commutatio inter Berehtgundam et Grimharium.
 
 
-[0911D] {#pl.129.0911d}
+[911D] {#pl.129.911d}
 CAP. XVIII.-- Commutatio inter Berehtgundam et Grimharium.
 Cunctorum industria fidelium agnoscat qualiter Berehtcund venerabilis matrona et Grimheri commutationem convenientem fecerunt. Tradidit itaque Grimharius ante nominatus nobilis ad S. Emmerammum terrae arabilis jugera XXX, et de pratis carrad. XIV in loco Stinpah nuncupato in manum Perehtgundae atque advocati illius, nomine Lantberti. E contra vero illa Perehtgund ipseque advocatus Lantbertus, episcopo honorabili Ambrichone licentiam concedente, tradiderunt de rebus S. Emmerammi eidem nobili Grimhario ad Imminpere de terra arabili jugera XXX, et de pratis carrad. XII. Isti quoque ejusdem gestae rei testes existunt auribus tracti: Strachol, Hunolt, Deotolt, Sigimunt, Meiol, Hunger, Amalger, Otperht, Reginhart, Deotcoz, Ermenperht, Ruodolf, Petilo, Hamadeo, Engilwart, Reginolt. Actum autem in Stinpah primo anno Karolomanni regis serenissimi
 
 ### CAP. XIX.-- Commutatio inter Ambrichonem episcopum et Winichonem.
 
 
-[0912A] {#pl.129.0912a}
+[912A] {#pl.129.912a}
 CAP. XIX.-- Commutatio inter Ambrichonem episcopum et Winichonem.
 
 
-[0912B] {#pl.129.0912b}
+[912B] {#pl.129.912b}
 Fructuosa valde, non solum honesta, sed nimium utilis consuetudo olim inter homines inoleverat commutandi videlicet pro commoditate utrarumque partium. Hac igitur ratione tradidit Winicho quidam nobilis ad S. Emmerammum proprietatem suam quam habuit ad Puocha et ad Stupinga nihil extra dimittens. E contra vero cum licentia Ambrichonis venerabilis episcopi et consensu fratrum Isan advocatus episcopi praedicto Winichoni ex rebus S. Emmerammi tradidit, in loco qui dicitur Buohloh, domum cum curte et aedificiis, de terra arabili jugera LIII, de pratis carrad. XII in proprietatem possidendam, et quidquid exinde pars parti contulerat liberam in omnibus habeant potestatem sine alicujus contradictionis obstaculo. Et, ut firmius haec commutatio a posteris credatur, placuit testes adhibere quorum nomina sunt haec: Folcrat, Masso, Immo, Luitprant, Wicpold, Waninc, Jacob, Adalscalh, Pazrih, Albrih, Altmar, Truogilo, Adalunc, Rafolt, Gotafort, Swapilo, Meginhart, Teorotnand.
 
 ### CAP. XX.-- Commutatio inter Ambrichonem episcopum et Ellinpoldum.
 
 
-[0912C] {#pl.129.0912c}
+[912C] {#pl.129.912c}
 CAP. XX.-- Commutatio inter Ambrichonem episcopum et Ellinpoldum.
 Fructuosa valde, et non solum honesta, verum etiam nimium utilis consuetudo olim inter homines inoleverat commutandi videlicet quasdam res pro ambarum utilitate partium. Hac siquidem ratione convenit inter venerabilem episcopum Ambrichonem et quemdam nobilem Ellinpoldum ista commutatio. Tradidit itaque praefatus Ellinpoldus ad S. Emmerammum in manum praedicti episcopi et advocati ejus Apponis de rebus proprietatis suae ad Perga aream unam et pratum unum ad molinam instituendam. E contra vero jam dictus advocatus cum licentia episcopi tradidit Ellinpoldo de rebus S. Emmerammi partem areae ad Hedinpah, id est, in longitudine perticas XII, in latitudine duas. Et ut haec commutatio firmior esset et a posteris melius crederetur, placuit duas chartas uno tenore conscriptas inde exhibere et testes adhibere quorum nomina hic sunt: Erchanperht, Grimperht, Amalperht, Petilo, Otmar, Erchanhart, Amalrih, etc.
 
 ### CAP. XXI.-- Commutatio inter Ambrichonem episcopum et Reginpertum.
 
 
-[0912D] {#pl.129.0912d}
+[912D] {#pl.129.912d}
 CAP. XXI.-- Commutatio inter Ambrichonem episcopum et Reginpertum.
 
 
-[0913A] {#pl.129.0913a}
+[913A] {#pl.129.913a}
 Fructuosa valde jam olim inter homines et utilis nimium inoleverat consuetudo, scilicet ut res suas pro commoditate ambarum partium commutarent et utrinque, quod sibi contiguum esset, sumerent. Hac igitur considerata ratione nobilis quidem Reginpertus Ambrichonis venerabilis episcopi vasallus quasdam res quae sibi ex conjugis suae, nomine Wicbirgae, consortio in haereditatem cesserunt, in provincia Baoariorum in pago Tonocgewa, in villa Tuncilinga, id est, locum aedificii desertum, de terra arabili jugera XLVIII, prata ad carrad. XV, de silva jugera C, vias, aquas, vel quidquid in illo loco visus est habere, tradidit ad sanctum Dei martyrem Emmerammum, supra dicto accipiente episcopo advocatoque suo Cundperto. Et e contra eisdem tradentibus accepit de sancti supra dicti martyris rebus locum quemdam qui dicitur Puoh, prope curtem quae vulgari vocabulo vocatur Tan Monachorum, id est Ecclesiam, curtem cum pomerio, de terra arabili aeque ut dedit jugera XLVIII, prata ad carradas XV, de silva jugera III, et quidquid in eodem loco prius in beneficium visus est accepisse, ea videlicet ratione ut ipse et posteri ejus, vel cuicunque donare voluerit, haereditario jure perpetualiter possideret. Denique, ut haec insolubilior esset traditio, placuit ex utraque parte testibus Norico more auribus tractis affirmari, quorum etiam nomina, ne quis error posteros invaderet, congruum duximus ascribi: Cundpertus, advocatus Ambrichonis episcopi, qui, ut supra dictum est, hanc traditionem pariter cum episcopo et accepit et fecit. Teste Helfrico, Durinchardo, Waltungo, Askarico, Rodhario, Deotmaro, Rihpaldo, Rihperto, Cundhardo. Et ut nullum omnino foret ab utrisque partibus impedimentum, placuit duas assignari chartulas. Quippe unam in bibliothecam sancti martyris reponi, alteram vero a Reginperto jam supra dicto teneri. Actum est autem praesente episcopo jam saepe nominato caeterisque quam plurimis anno Domini nostri Jesu Christi 879, indictione 12, regnantibus clarissimi regis Hludowici filiis Carlomanno, Hludowico, Carolo, anno 4.
 
 ### CAP. XXII.-- Commutatio inter Ambrichonem episcopum et Ekkihardum.
 
 
-[0913C] {#pl.129.0913c}
+[913C] {#pl.129.913c}
 CAP. XXII.-- Commutatio inter Ambrichonem episcopum et Ekkihardum.
 
 
-[0913D] {#pl.129.0913d}
+[913D] {#pl.129.913d}
 Fructuosa valde, et non solum honesta, verum etiam nimium utilis consuetudo olim inter homines inoleverat commutandi videlicet quasdam res pro ambarum utilitate partium. Hac siquidem ratione convenit inter venerabilem episcopum Ambrichonem, et quemdam nobilem Eckihardum ista commutatio. Tradidit itaque praefatus Eckihardus ad S. Emmerammum in manum praedicti episcopi et advocati ejus Adalrici proprietatem suam quam habere visus est in loco qui dicitur Stargina, et servum unum. E contra vero jam dictus advocatus cum licentia episcopi tradidit ad Ewistun jam dicto Eckihardo de rebus S. Emmerammi de terra arabili aequali mensura et de pratis carradas III. Et, ut haec commutatio firmior esset et a posteris melius crederetur, placuit duas chartas uno tenore conscriptas inde exhibere, et testes adhibere, quorum nomina sunt haec: Rihhart, Sigiperht, Helmperht, Engilperht, Marcholt, Eparhart, Kepahart, Erchanpold et caeteri quamplurimi.
 
 ### CAP. XXIII.-- Complacitatio inter Ambrichonem episcopum et Gundbatonem diaconum.
 
 
-[0914A] {#pl.129.0914a}
+[914A] {#pl.129.914a}
 CAP. XXIII.-- Complacitatio inter Ambrichonem episcopum et Gundbatonem diaconum.
 Comperiat, imo etiam liquido plurimum industria fidelium quorumcunque auribus per praesentem chartulam subsequens traditio et complacitatio manifestetur, qualiter diaconus quidam venerabilis, nomine Cundbato, pro remedio animae suae cogitavit. Speravit namque, quod et omnino credendum est, si de rebus terrenis sanctas Dei ecclesias ditaret, ut inde sibi corporalis cura ac animae salus aeterna amplificaretur. Quapropter ergo divino cogitatu instinctus tradidit proprietatem suam, quam habuit ad Quartinaha juxta Bilisaseo, ad sanctum Dei martyrem Emmerammum, domino suo Arnolfo filio regali permittente a quo eam in possessionem accepit. Tradita est autem praedicta proprietas ab eodem venerabili Cundbatone pro domino suo Arnolfo et pro se in ipsam aram S. Emmerammi in manum videlicet Ambrichonis reverentissimi praesulis et advocati ejus Gundberti; id est, ecclesiam S. Joannis evangelistae cum omnibus pertinentiis et adjacentiis suis, cum curte et parochia, et cum omnibus illuc concessis, mancipiis, agris, cultis et incultis, pratis, pascuis, silvis, decimis, aquis aquarumque decursibus locis illis traditis, id est, ad fluvium Salam quod Froperht jam olim in beneficium habuit et ad Velih, caeterisque omnibus mobilibus et immobilibus. E contra vero praefatus Gundpertus advocatus consentiente domino suo episcopo tradidit de rebus S. Emmerammi ante nominato Gundbatoni venerabili diacono quod Chezil Dux jam quondam pro remedio animae suae ad praedictum sanctum condonavit juxta amnem qui dicitur Raba; ea scilicet ratione, quatenus idem Gundbato ambas res illas firmiter atque utiliter possideat usque ad obitum suum. Post vero integriter cuncta ad saepe jam dictum Dei sanctum redigantur et restituantur. Et ut haec auctoritas traditionis firmior habeatur, subnotati testes per aures trahuntur: Polo, Jacob, Reginhoh, Solomon, Eckirih, Adamar, Avo, Fastmot, Gotaperht, Irmperht, Heripold, Unlaz, Pernhart, Herrant, Engilscalh, Erchanperht, Reginhart, Strupo, Hungis, Ambricho, Liutperht, Sigihart, Vicker, Patto. Item Avo, Switker, Gammo, Adalrih, Salacho. Insuper etiam juxta ipsam Aram praedicti sancti ille episcopus eidem Gundbatoni licentiam concessit, ut mancipia S. Emmerammi quae ultra Rabam fuga lapsa sunt inquirat, et capiat et in easdem res ecclesiae constituat, ut post obitum suum, sicut supra diximus, cuncta emeliorata ad sanctum Dei martyrem Emmerammum revertantur.
 
 ### CAP. XXIV.-- Commutatio inter Ambrichonem episcopum et Ernustum.
 
 
-[0914D] {#pl.129.0914d}
+[914D] {#pl.129.914d}
 CAP. XXIV.-- Commutatio inter Ambrichonem episcopum et Ernustum.
 
 
-[0915A] {#pl.129.0915a}
+[915A] {#pl.129.915a}
 Concambium inter Ambrichonem episcopum et Ernustum quemdam venerabilem virum. Dedit igitur Ambricho ep. de rebus sanctae Ecclesiae jugera XXVI in loco qui dicitur Gundpatinga. Et e contra dedit Ernustus de rebus proprietatis suae jugera XXVIII in loco qui dicitur Preitprunnin, ea videlicet ratione, ut, si quis successor jam memorati episcopi hoc concambium mutare conaverit, tunc potestatem habeat Ernost res suas convertere quocunque voluerit. Et haec nomina circumstantium, atque audientium: Erchenmar, Willihelm, Wichart, Anthelm, Eigil, Reginhart, Herilung, Anzo, Gundpold, Gerolt, Drudolt, Hartnid, Helfrih, Eckirih, Weladeo, Ato, Ermanolt, Rodcog, Merimuz, etc.
 
 ### CAP. XXV.-- Commutatio inter Ambrichonem episcopum et Richelmum.
 
 
-[0915B] {#pl.129.0915b}
+[915B] {#pl.129.915b}
 CAP. XXV.-- Commutatio inter Ambrichonem episcopum et Richelmum.
 Fructuosa valde, et non solum honesta, verum etiam nimium utilis consuetudo olim inter homines inoleverat communtandi videlicet quasdam res pro ambarum utilitate partium. Hac siquidem ratione convenit inter venerabilem episcopum Ambrichonem, et quemdam Dominicalem servum Rihhelmum ista commutatio. Tradidit itaque praefatus Rihhelmus in manum supradicti episcopi et advocati ejus Hahardi de rebus proprietatis uxoris suae pratum unum habens jugera XII, et de arabili terra jugera VIII quae sunt sita juxta cellulam quae dicitur Dehtapeta. E contra etiam jam dictus advocatus cum licentia episcopi tradidit jam saepe dicto Rihhelmo de rebus sancti Petri de arabili terra jugera XX quae sunt sita prope villam quae dicitur Winzara. Et ut haec commutatio firmior esset et a posteris melius crederetur, placuit duas chartas uno tenore conscriptas inde exhibere et testes adhibere quorum nomina sunt haec: Kaganhart, Ciliman, Pezo, item Ciliman, Odalperht, Engici, Eiorih, Plidker, Salacho, Alpgoz, Amalheri, Sono, etc.
 
 ### CAP. XXVI.-- Traditio Avalunae.
 
 
-[0915C] {#pl.129.0915c}
+[915C] {#pl.129.915c}
 CAP. XXVI.-- Traditio Avalunae.
 In Dei nomine tradidit Avaluna ad S. Emmerammum mancipia X quorum nomina sunt: Leva, Kerhart, Paldrih, Folcrat, Willirih, Deotperht, Willipurc, Reginpold, Cotaperht, Kisalfrid. E contra vero Immo advocatus et Ogo tradiderunt de rebus S. Emmerammi praedictae Avalunae in proprietatem mancipia V, id est: Unroh, Helidolf, Snelhart, Hitto, Egilwih. Hi sunt testes: Ogo, Masso, Epucho, item Epucho, Wago, Isanpero, Adalperht, Rodolt. Actum est ad Potinreinna.
 
 ### CAP. XXVII.-- Traditio Ratharii cujusdam Romani.
 
 
-[0915D] {#pl.129.0915d}
+[915D] {#pl.129.915d}
 CAP. XXVII.-- Traditio Ratharii cujusdam Romani.
 In nomine summi Dei notum sit omnibus Christianae religionis hominibus, talem scilicet causam scire volentibus, quod ego Ratheri pro futura mercede cogitans ac servitii mihimet placiti memor, propriam ancillulam meis videlicet laboribus acquisitam, nomine Ellinpurgam ad altare Dei, quod constat dicatum in honore S. martyris Emmerammi tradidi propriamque post obitum meum illi loco dicavi. Quippe ea ratione, ut inde patrocinium ac defensionem speraret, atque per singulos annos nihil plus quam quatuor denarios persolveret, reliquum quoque vitae hujus tempus proprio dispensaret arbitrio. Denique tres filios meos, quos mihi supra nominata genuit mulier, nomine Alawinum, Johannem, Bernhardum, liberos atque ab omni servitutis humanae vinculo securos reliqui. Fratribus quoque meis praesentibus, nomine Allino et Alawino, et in utraque re, id est feminae filiorumque libenti animo consentientibus. Actum autem hoc coram civibus urbis regiae Radasponensis quorum nomina cernuntur in subjecto: Lantolt subvicarius civitatis, Adalpero exactor telonei, Odalman, Egilolf, Ratker, Wolffrid, Ratcoz, Huntolf, Otwin, Welo, Wachilo, Adalrat, Enci.
 
 ### CAP. XXVIII.-- Commutatio inter Ambrichonem episcopum et Rihcowonem.
 
 
-[0916B] {#pl.129.0916b}
+[916B] {#pl.129.916b}
 CAP. XXVIII.-- Commutatio inter Ambrichonem episcopum et Rihcowonem.
 Fructuosa valde et nimium utilis consuetudo olim inter homines inoleverat commutandi videlicet quasdam res pro ambarum commoditate partium. Hoc quoque quidam nobilis, nomine Rihcowo, non praetermisit, sed etiam tradidit ad S. Emmerammum proprietatem suam quam habuit in illa marca ad Menzinpah in manum Ambrichonis venerabilis episcopi et advocati ejus Garaharii. E contra vero idem advocatus cum licentia episcopi tradidit praedicto Rihcowoni de rebus S. Emmerammi ad Talamazinga terrae arabilis jugera VIIII, et nemusculum unum. Isti autem sunt testes concambii hujus: Unlaz, Erchanfrid, Askarih, Deotmar, Helfrih, Sigifrid, Tinto et caeteri.
 
 ### CAP. XXIX.-- Commutatio inter Ambrichonem episcopum et Engilmarum et fratres ejus.
 
 
-[0916C] {#pl.129.0916c}
+[916C] {#pl.129.916c}
 CAP. XXIX.-- Commutatio inter Ambrichonem episcopum et Engilmarum et fratres ejus.
 Nonnullorum comperiat industria fidelium quorumcunque auribus hujus chartulae injuncta fuerit notitia qualiter Ambricho reverentissimus praesul, et quidam vir nobilis, nomine Engilmarus, germanique ejus, Mezi videlicet atque Vitalis pro utrarumque utilitate partium commutationem perfecere praesentem. Tradidit namque praedictus puer Engilmarus cum fratrum suorum consensu ad S. Petrum sanctumque Dei martyrem Emmerammum talem proprietatem qualem habuit ad Menzinpah, nihil extra dimittens nisi tribus carris ligna sumenda ac pastum porcis XL. Caetera vero omnia sine ulla contradictione ad praedictos sanctos contradidit in manum Ambrichonis vener. ep. et advocati ejus Gundberti; id est, casam cum curte, marcam silvae bonam, terrae arabilis jugera XLIIII, pratorum carradas XXX et servum unum, nomine Othelmum. E contra autem praefatus magni meriti episcopus et advocatus suus Gundbertus tradiderunt eisdem viris nobilibus de rebus S. Emmerammi ad Sallahopit casam cum curte, ecclesiam et quidquid in ea fuit. Terrae arabilis jugera XLV, pratorum carradas XXX, silvae lucos II et servum unum, nomine Egilwolfum. Sunt etiam testes hujus commutationis auribus tracti: Ogo, Adolf, Avo, Strupo, Sinzo, Helfrih, Hartwic, Truhthad, Hawart, Unlaz, Cheftinc, Engilperht. Actum coram Engildeone comite et Engilmaro abbate, regnante Karolo imperatore.
 
 ### CAP. XXX.-- Commutatio inter Ambrichonem episcopum et Salamannum.
 
 
-[0917A] {#pl.129.0917a}
+[917A] {#pl.129.917a}
 CAP. XXX.-- Commutatio inter Ambrichonem episcopum et Salamannum.
 Fructuosa valde et mirabiliter utilis olim inter homines inoleverat consuetudo commutandi videlicet quasdam res pro ambarum opportunitate partium. Idem quoque Salomanno cuidam nobili viro imitandum complacuit suam fideliter praecogitando commoditatem. Tradidit namque paulo superius nominatus nobilis ad S. Dei martyrem Emmerammum proprietatem uxoris suae Adalburnae, consentiente illa, qualem ad Menzpah haereditario jure habere visus est, in manum Ambrichonis ven. ep. et advocati ejus Helfrici. Hoc est, in territorio culto et inculto, silva ejusque termino, pratis, aquis et earum decursibus, necnon et omnia quae ibidem habuit ex integro ad praedictum sanctum tradidit atque transfudit. E contra vero praesul et praedictus advocatus de rebus S. Emmerammi tradiderunt eidem nobili territorium ad Reitinpoh quod Otmar jam quondam tradidit ad sanctum jam saepe dictum. Testes autem hujus commutationis sunt hi: Avo, Strupo, Rupo, Ogo, Hahart, Polo, Unlaz, Hiltipero, Hatto et caeteri.
 
 ### CAP. XXXI.-- Commutatio inter Ambrichonem episcopum et Rathardum et fratrem ejus.
 
 
-[0917B] {#pl.129.0917b}
+[917B] {#pl.129.917b}
 CAP. XXXI.-- Commutatio inter Ambrichonem episcopum et Rathardum et fratrem ejus.
 
 
-[0917C] {#pl.129.0917c}
+[917C] {#pl.129.917c}
 Igitur fructuosa valde et plurimis consuetudo utilis jam olim inter homines inolescere coepit commutandi scilicet quasdam res propter ambarum commoditatem partium, quod et nunc magis magisque, maxime autem apud nobiles frequentatur. Hoc ergo quidam generosi viri, uterini videlicet fratres, vocabulis nuncupati Cundhart et Rathart, ob suam utilitatem praeterire noluerunt. Nam hi praefati viri tradiderunt ad S. martyrem Emmerammum in manum Ambrichonis vener. ep. illiusque advocati nomine Gundberti in loco Atinga nuncupato curtes duas cum totidem domibus, terrae arabilis jugera LXX et noval. jugera X, de pratis ad carradas XXV, de silva bene provisa jugera XX, et molinam unam. E contra vero praenotatus cultor venerabilis et advocatus ejus de rebus B. martyris Dei Emmerammi tradiderunt illis nobilibus, quippe ad Totinaccharon Cundhardo casam cum curte, de rure jugera LII, de pratis carrad. I, et Rathado casam cum curte, territorii jugera XLII, pratorum ad carrad. XII, de silva jugera III, in loco qui Vekkinga vocatur. Et, ut hoc stabile permaneat in futuro a posterisque melius credatur, placuit duas chartulas pari tenore scribere.
 
 ### CAP. XXXII.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 
 
-[0917D] {#pl.129.0917d}
+[917D] {#pl.129.917d}
 CAP. XXXII.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 Nonnullorum comperiat industria fidelium quorumcunque auribus hujus chartulae inseratur notitia. Tradidit igitur diaconus quidam venerabilis, nomine Altoltus, ad sanctum Dei martyrem Emmerammum talem proprietatem qualem habuit ad Atinga in manum videlicet Ambrichonis ven. ep. ejusque advocati Wicrammi, id est terrae arabilis et pratorum jugera XXX, et frutices ad exstirpandas jug. XV et eo amplius. E contra vero praedictus advocatus, nomine Wicrammus, tradidit de rebus S. Emmerammi cum licentia domini episcopi eidem venerabili diacono terrae arabilis jugera XXX, ac silvae jugera VI, et pratorum carradas IV et aream I. Et hoc est juxta lacum qui dicitur Munituna, quatenus praefatus sanctus suarumque rerum provisor illud possideat ad Atinga, et ille placidae praestantiae diaconus illud firmiter obtineat ad Munituna. Et, ut haec commutatio ita firma persistat, placuit duas chartulas pari tenore conscriptas exhiberi cum testibus subnominatis, id est Polo, Adolf, Avo, Strupo, Karaheri, Cotaperht, Helfrih, Liuthart, Waltunc, Erchanperht, Hungis, Adalhun. Actum autem ad Rockinga, praesente Engilmaro, et Hittone abbatibus, ac Sandrato archipresbytero atque Reginone diacono.
 
 ### CAP. XXXIII.-- Commutatio inter Ambrichonem episcopum et Lantpertum.
 
 
-[0918B] {#pl.129.0918b}
+[918B] {#pl.129.918b}
 CAP. XXXIII.-- Commutatio inter Ambrichonem episcopum et Lantpertum.
 Nonnullorum noverit industria fidelium qualiter reverendus Dei cultor Ambricho concambium cum quodam manumisso, nomine Lantperto, peregit. Ille namque vir nuper ante nominatus tradidit ad S. Petrum sanctumque Dei martyrem Emmerammum proprietatis suae de terra arabili jugera CL in manum Ambrichonis ven. ep. et advocati ejus Helfrici, et hoc jacet juxta castellum Erilinga nuncupatum. E contra vero praedictus advocatus cum consensu episcopi tradidit eidem Lantperto de rebus sanctorum, quos praenotavi, terrae arabilis jugera CXXXIII in loco Eidrateshusa nuncupato. Et ut haec commutatio firmior habeatur, placuit duas chartulas uno tenore conscriptas exhibere.
 
 ### CAP. XXXIV.-- Commutatio inter Ambrichonem episcopum et Adolfum.
 
 
-[0918C] {#pl.129.0918c}
+[918C] {#pl.129.918c}
 CAP. XXXIV.-- Commutatio inter Ambrichonem episcopum et Adolfum.
 Per compendiosum hujus chartulae narratum cujuspiam affectum commutationis pandere conabor omni aurem accommodare volenti. Tradidit ergo vir quidam nobilis, nomine Adolf, ad S. Petrum sanctumque Dei martyrem Emmerammum in manum Ambrichonis vener. ep. et advocatorum ejus, Helfrici videlicet atque Gundberti, proprietatem suam quam habuit ad Husun, id est terrae arabilis jugera LXIII, casam cum curte, horreum quoque, atque pomarium, pratorum carradas IX, silvae jugera XXV. Necnon etiam omnia quae sua sunt eidem loco appendentia ad praedictos sanctos contradidit atque transfudit. E contra vero Helfricus et Gundbertus cum consensu episcopi tradiderunt praedicto nobili Adolfo de rebus sanctorum in loco Altaha nuncupato casam cum curte, horreum, pomerium, terrae arabilis et pratorum jugera LX, et terminum in silvam copiosum. Hujus autem traditionis testes sunt Polo, Avo, Strupo, Heidfolc, Gataperht, Irmperht, Perehtrih, Isanperht, Sindperht, Adalliun, Hiltiprant, Patarih. Ilpunc.
 
 ### CAP. XXXV.-- Commutatio inter Ambrichonem episcopum et Polonem.
 
 
-[0919A] {#pl.129.0919a}
+[919A] {#pl.129.919a}
 CAP. XXXV.-- Commutatio inter Ambrichonem episcopum et Polonem.
 Multorum agnoscat industria fidelium qualiter quidam servi quarumlibet suarum rerum, dominis scilicet magistrisque suis non contradicentibus, commutationem peregerunt. Dedit ergo Polo vicarius regis dimidiam hobam Cotabaldi filii Kaganhardi ad Chuningesdorf, et aream I et pomerium I servo S. Petri, nomine Rinconi, in manum ven. ep. Ambrichonis, atque advocati illius Helfrici. E contra vero advocatus Polo ante nominatus praesente episcopo dedit hobam unam areamque unam Rinconis servi S. Petri Cotabaldo famulo regis in manum Polonis in villa quae vocatur Tanhusa. Haec ergo commutatio facta est Ambrichone episcopo permittente et Polone in domo episcopi inter Erilapah et Menzinpah constructa.
 
 ### CAP. XXXVI.-- Commutatio inter Ambrichonem episcopum et Posonem.
 
 
-[0919B] {#pl.129.0919b}
+[919B] {#pl.129.919b}
 CAP. XXXVI.-- Commutatio inter Ambrichonem episcopum et Posonem.
 Olim igitur utilis et fructuosa inter homines consuetudo subolescere coepit, commutandi videlicet quasdam res pro ambarum commoditate partium, quod et moderni siquidem plerumque peragere conantur crebrius ac crebrius commutantes vestigia imitando antecedentium patrum. Id etiam quidam nobilis vir, nomine Poso praetermittere noluit, sed propter utilitatem suam tradere studuit ad sanctum Dei martyrem Emmerammum quamdam partem proprietatis suae, quod et perficiebat. Hoc est, ad Perga et Hasalpah inter agros cultos et incultos, pratorumque terminos jugera CXVIII in manum quoque venerabilis Dei cultoris Ambrichonis ep. et advocati ejus Adalhuni. E contra vero idem venerabilis praesul suusque advocatus de rebus S. Emmerammi ad Hedinpah et Tecchinpah tradiderunt praefato nobili aequalem partem agrorum atque pratorum. Et ut firmius in futuro permaneat traxerunt testes quorum nomina sunt: Ogo, Adolf, Sindperht, Tevit, Grimperht, Embricho, Engilmar, Otachar, Rihker, Helfrih, Albrih, Gammo, Petilo, Unlaz, Cotahelm, item Embricho.
 
 ### CAP. XXXVII.-- Commutatio inter Ambrichonem episcopum et Hahardum.
 
 
-[0919C] {#pl.129.0919c}
+[919C] {#pl.129.919c}
 CAP. XXXVII.-- Commutatio inter Ambrichonem episcopum et Hahardum.
 
 
-[0919D] {#pl.129.0919d}
+[919D] {#pl.129.919d}
 Nonnullorum cognoscat industria fidelium, quorumcunque auribus hujus chartulae injungatur effectio, quam utiliter ac honeste commutatio subsequens perficeretur. Karolus igitur imperator licentiam donavit cuidam nobili, Hahardo nomine, quamdam commutationem beneficii sui agere, missosque prudentes direxit eam valde caute perficere, Willihelmum videlicet atque Sindbertum, necnon et Hadamarum. Tunc quippe praefatus nobilis tradidit ad S. Emmerammum cum consensu domini sui Caesaris in manum Ambrichonis vener. ep. et vicarii sui Ogonis de terra arabili et de pratis jugera CLXX, juxta fluenta Fattarae in loco Bozilinga nuncupato. E contra vero praesul venerandus et vicarius suus dederunt eidem nobili, de rebus S. Emmerammi, terrae arabilis jugera LXX et silvae LX in loco qui dicitur Hitinchova, juxta Isuram fluvium. Et ut haec commutatio firma ac inconvulsa habeatur, placuit duas chartulas pari tenore conscriptas utrinque continere.
 
 ### CAP. XXXVIII.-- Traditio Hiltigardae ad Mencinpah.
 
 
-[0920A] {#pl.129.0920a}
+[920A] {#pl.129.920a}
 CAP. XXXVIII.-- Traditio Hiltigardae ad Mencinpah.
 Noverit plurimorum capacitas fidelium per chartulae hujus notitiam qualiter Hiltigart divino compuncta instinctu pro se suorumque parentum remedio res suas tradendo operata est. Talem itaque proprietatem qualem habuit ad Menzinpah, eadem Hiltigart tradidit ad S. Emmerammum in manum Ambrichonis ven. ep. ejusque advocati, nomine Helfrici, hoc est, territorium arabile et inarabile, prata, aquas, aquarumve decursus, terminum silvae, necnon omnia quae ibidem habuit, ad praedictum sanctum contradidit, nihil quippe praetermittens, nisi tantum in termino ejusdem silvae ligni incisionem ad unum carrum. Hoc autem testificantur Berehtcoz, Ogo, Avo, Strupo, Rodmunt, Liutperht, Erchanperht, Rupo, Avo, Hiltipero, Ambricho, Adalpold, Walah, Gammo, Eparhart.
 
 ### CAP. XXXIX.-- Traditio Engilberti atque Gundperti diaconi.
 
 
-[0920B] {#pl.129.0920b}
+[920B] {#pl.129.920b}
 CAP. XXXIX.-- Traditio Engilberti atque Gundperti diaconi.
 Commemoratio traditionis Engilperti atque Cundperti diaconi ac nepotis sui. Tradidit igitur Engilpertus atque Cundpertus nepos ejus in pago Rotacgewae in villa nuncupata Skefowa ad monasterium Maninseo ad sanctum Dei archangelum Michaelem quidquid ibidem in illa villa habere visus est, casam cum curte, reliquisque aedificiis, terris, pratis, pomerio, vivariis, pascuis, silvis, mancipia VI quorum nomina haec sunt: Rodker, Lantker, Paldmunt, Reginpurc, Rihdrud, Rihger. Omnia haec supradicta ex integro firma ratione nullo contradicente supradicti Engilpertus scilicet atque Cundpertus tradiderunt; illo tamen tenore, ut hoc beneficium in villa nominata Ezinpah et etiam ipsam supradictam traditionem Skefowa, quandiu ambo vixissent, proprio jure possiderent. Isti sunt testes per aures tracti: Kerolt comes, Kerolt filius ejus, Ratolf vicarius, Antrib vicarius, Pazrih, Cundperht, item Antrih, Isanperht, Meginpold, Gerhart, Hotto, Kerhoh, Ato, Adalhoh, Erchanfrid, Lantperht, Ratolt, Saxo, Wlfrih, Avo, Samuel, Nothart, Cundhart, Wirunt, Otachar, Reginperht, Isanger, Cuniperht, Rato, Engilscalh, Otker, Cozolt, Otperht, Gisalmunt, Mahtheri, Cundpold et caeteri. Fidejussores Pazrih, et Cundperht ex utraque parte. Erchanfridus episcopus et advocatus ejus Cundpertus acceperunt illam traditionem, et concesserunt supradictum beneficium praedictis diaconibus Engilberto atque Cundberto cum consensu monachorum. Actum ad Rota in ecclesia anno Dominicae Incarnationis 852.
 
 ### CAP. XL.-- Commutatio inter Ambrichonem episcopum et Morenzonem.
 
 
-[0920D] {#pl.129.0920d}
+[920D] {#pl.129.920d}
 CAP. XL.-- Commutatio inter Ambrichonem episcopum et Morenzonem.
 
 
-[0921A] {#pl.129.0921a}
+[921A] {#pl.129.921a}
 Fructuosa valde et honesta consuetudo olim inter homines inoleverat commutandi videlicet quasdam res pro ambarum utilitate partium. Ea igitur ratione tradidit Morenzo cum licentia venerabilis episcopi Ambrichonis de rebus S. Emmerammi ad Otmuntingon jugera VII cuidam viro nobili Wolframmo in proprietatem. E contra vero praedictus Wolframmus tradidit ad S. Emmerammum de rebus proprietatis suae jugera VII ad Scussinchofun. Et ut haec commutatio firmior esset et a posteris melius crederetur, placuit duas chartas uno tenore inde haberi conscriptas, unam ad sanctum Dei, et aliam viro praedicto.
 
 ### CAP. XLI.-- Commutatio inter Ambrichonem episcopum et Ekkiricum.
 CAP. XLI.-- Commutatio inter Ambrichonem episcopum et Ekkiricum.
 
 
-[0921B] {#pl.129.0921b}
+[921B] {#pl.129.921b}
 Usus jam olim apud veteres nimium fructuosus pollere coepit commutandi videlicet quasdam res pro ambarum utilitate partium possessiones. Proinde quoque modernis temporibus hoc inantea fieri in ecclesiasticis frequentissime facultatibus regum sanxit auctoritas, idque usque ad quinque hobarum numerum constare permisit. Ex hac igitur imitatione quidam nobilis Ekkiricus nomine inductus tradidit ad sanctum Dei martyrem Emmerammum proprietatem suam, quam habuit ad Homeres, in manum Ambrichonis ven. ep. et advocati ejus Reginhohi, id est, casam cum curte, terrae arabilis jugera XLVI, pratorum carradas XXVI, silvam copiosam, molam unam, aquas, aquarumque decursus, una cum omnibus ad eumdem locum accedentibus ad praedictum sanctum contradidit atque transfudit. E contra vero ante nominatus advocatus cum episcopi consensu tradidit Ekkirico de rebus S. Emmerammi ad Espilipah casam cum curte, ac totidem jugera agrorum et pratorum in perpetuo habendum simul cum omnibus illuc pertinentibus. Sunt quidem testes per aures tracti ejusdem vicissitudinis Ogo, Willihelm, Oto, Helfrih, Adalperht, Sigiperht, Helinger, Gammo, Erchanpold, Pern, Gemmunt, Rafolt, Nidhart et caeteri.
 
 ### CAP. XLII.-- Traditio Engilmari presbyteri.
 
 
-[0921C] {#pl.129.0921c}
+[921C] {#pl.129.921c}
 CAP. XLII.-- Traditio Engilmari presbyteri.
 Notum sit omnibus fidelibus sanctae Dei Ecclesiae, praesentibus scilicet et futuris, quod quidam presbyter, nomine Engilmarus tradidit mancipia VII ad S. Petrum, quorum nomina sunt haec: Zeiza, Sigipirc, Wolfo, Asflat, Toto, Nordker, Rodmunt, et conciliavit ut Zeiza scoparet tantum ecclesiam S. Petri, et illi serviret quod potuisset; Asflat autem serviret Wolfoni clerico et fratri suo ad dies vitae suae, et post obitum ejus ad eamdem traditionem constaret. Hanc traditionem excepit Salomon vassus Ambrichonis ven. ep. Et isti sunt testes per aures tracti: Durinchart, Hiltipero, Perehtcoz, Pillunc, Folrat, Reginhoh, Ekkirih, Arperht, Egilfrid, Erchanfrid, Adalger, Wippo, Adalperht, Otili, Anthelm, Strupo. Factum est in ecclesia S. Petri.
 
 ### CAP. XLIII.-- Commutatio inter Ambrichonem episcopum et Otmarum.
 
 
-[0921D] {#pl.129.0921d}
+[921D] {#pl.129.921d}
 CAP. XLIII.-- Commutatio inter Ambrichonem episcopum et Otmarum.
 
 
-[0922A] {#pl.129.0922a}
+[922A] {#pl.129.922a}
 Multum namque utilis et nimium commoda consuetudo jam olim inter homines inoleverat quod, res suas inter se pro aptis finibus locorum commutare coeperunt. Pro eadem utilitate ambarum partium convenit inter vener. ep. Ambrichonem et quemdam virum nobilem, Otmarum nomine, ut aliquam rerum suarum inter se commutationem facerent, quod et ita fecerunt. Tradidit igitur praedictus Otmar ad S. Emmerammum de rebus proprietatis suae aream unam, et de terra arabili jugera IX in loco nuncupato Ipah. Et e contra dedit venerandus praefatus episcopus de rebus S. Emmerammi in eodem loco Ipah in proprietatem habendam ipsi Otmaro de terra arabili jugera X. Isti sunt testes utriusque traditionis: Ogo, Pirihtilo, Walah, Terpiton, Jacob, Erchanfrid, Willihelm, Willipold, Parto, Meiol, Ekkirih, Adalger, Ludo, Wago, Isanpero, Reginhart Amalker. Anno Domini 865.
 
 ### CAP. XLIV.-- Traditio Otberti Castaldi.
 
 
-[0922B] {#pl.129.0922b}
+[922B] {#pl.129.922b}
 CAP. XLIV.-- Traditio Otberti Castaldi.
 Breve commemoratorium de rebus Otberti Castaldi de Longobardia, quas dedit ad S. Emmerammum, quae sunt in Statuaras. Inprimis casas duas cum introitu suo et hortum, olivas X, de prato partes tres, vineae perticas duas, de terra aratoria perticas VI. Et de ipsis rebus fuit investitus in praesentia Plagiverti, et Ratberti, et Batruini de Banilo, et Gunduini, et Gumarii de ipso loco, et alii homines fuerunt ibi de Romania, Florinus, et Manulfus, et Valerius, et ipsas res pro anima Otberti Castaldi in casa S. Emmerammi accepit Liutpold presbyter et Heimo laicus de Ergoltespach.
 
 ### CAP. XLV.-- Traditio Einhardi presbyteri et Erhardi.
 
 
-[0922C] {#pl.129.0922c}
+[922C] {#pl.129.922c}
 CAP. XLV.-- Traditio Einhardi presbyteri et Erhardi.
 In nomine Patris, et Filii, et Spiritus sancti. Cogitando cogitavimus ego Einhardus presbyter et Erhardus de futura beatitudine et illorum retributione qui vitam meruerunt habere aeternam. Ideoque tradidimus proprias res nostras quas habere visi sumus in vico nuncupante Wolfmuntingas ad monasterium Adlwini episcopi quod situm est juxta fluenta, quae vocatur Rehtratanze ad sanctum Salvatorem pro remedio animarum nostrarum, vel parentum nostrorum, ecclesiam cum aedificiis, terris, silvis, campis, pratis, molendinis, pascuis, aquis, aquarum que decursibus, mobilibus et immobilibus, casas vel scurias, et haec firmata esse volumus perpetualiter. Postmodum venerunt Adalwinus episcopus cum multis nobilibus viris in ipso vico qui vocatur Wolfmuntingas, et tunc in praesentia eorum Einhardus et Erhardus et uxor ejus Willipurc traditionem fecerunt coram ipsis cum ecclesia, aedificiis, terris, silvis, campis, pratis, molendinis, pascuis, aquis, aquarumque decursibus, mobilibus et immobilibus, casas vel scurias, et omnia aedificia et tegumenta tradiderunt ad S. Salvatorem, sicut hic superius scriptum est. Et vestitudinem fecerunt Adalwino episcopo de his omnibus quorum hic commemoravimus, exceptis locis quae dicuntur Turunfeld et Altstat. Et Willipurc tradidit mancipia quatuor. Et convenit nos, ut Pernhardus filius Erhardi habeat ibidem suo pecori pascua et de silva utilitatem ad suum usum, in ea vero ratione ut, quandiu vixissent, in eorum sit potestate. Post vero discessum eorum redeat, sicut superius in traditione continetur, ad monasterium S. Salvatoris quod Adalwinus episcopus gubernare visus est, ad utilitatem servorum Dei qui in eodem loco Deo servire noscuntur. Si quis vero, quod fieri non credimus, aut nos ipsi, aut aliquis de haeredibus nostris, aut ulla opposita persona, quod futurum esse non credimus, contra hanc chartulam traditionis inire tentaverit, non valeat vindicare, sed ista charta a die praesenti et deinceps firma omni tempore et inviolata maneat stipulatione subnixa. Haec autem traditio facta est in praesentia Adalwini episcopi et aliorum nobilium, quorum nomina haec sunt: Hadager, Wicterb, Sigihart, Adalperht, Wicco, Grimuni, Meiol, Waldperht, Erchanloh, Huswart, etc.
 
 ### CAP. XLVI.-- Commutatio inter Ambrichonem episcopum et Arnmodum.
 
 
-[0923B] {#pl.129.0923b}
+[923B] {#pl.129.923b}
 CAP. XLVI.-- Commutatio inter Ambrichonem episcopum et Arnmodum.
 Comperiat multorum industria virorum qualiter venerabilis Dei cultor Ambricho episcopus ac quidam nobilis Arnmodus in invicem commutarunt res suas ob ambarum utilitatem portionum. Tradidit itaque praefatus vir nobilis ad S. Dei martyrem Emmerammum proprietatis suae partem unam. Hoc sunt terrae arabilis jugera XII in loco qui dicitur Lipolfinga, in manum quoque Ambrichonis venerabilis episcopi et advocati ejus Atonis. E contra vero bis praescriptus praesul cum advocato suo tradidit eidem nobili de rebus S. Emmerammi in eodem loco totidem jugera de terra culta. Et ut hoc inconvulsum permaneat, placuit etiam duas chartulas exhibere uno tenore conscriptas.
 
 ### CAP. XLVII.-- Complacitatio quam Thevit et Erhilt uxor ejus fecerunt.
 
 
-[0923C] {#pl.129.0923c}
+[923C] {#pl.129.923c}
 CAP. XLVII.-- Complacitatio quam Thevit et Erhilt uxor ejus fecerunt.
 Commemoratorium renovationis illius traditionis, quam Thevit quidam nobilis et Erhilt uxor ejus jam pridem ad sanctum Emmerammum perfecerunt. Venit namque Ambricho venerabilis episcopus in ecclesiam S. Emmerammi, et Pernhardus et alii multi ejusdem provinciae nobiles viri. Tunc praedictus Thevit accessit ad aram S. Emmerammi et renovavit traditionem suam antiquam, tradendo videlicet talem proprietatem ut habuit ad Hornpah, et IV mancipia quorum nomina sunt: Hucimor, Gamanhilt, Deotfrid, Walahilt. Nihil de omnibus extra dimittens quae in hoc loco Hornpah habere visus est. Ea tamen ratione; ut sua beneficia omnia in proprietatem haberet usque ad finem vitae suae, et Erhilt, si diutius viveret, in proprietatem possideret; post amborum namque obitum omnia praedicta emeliorata cum acquisitione illorum sine ullius contradictione ad sanctum Dei constarent jure perenni. Hanc renovationem et vestituram accepit praedictus venerandus episcopus et Helfricus advocatus ejus. Erlapold fidejussor et testis erat; et alii vero multi testes: Pernhart, Ogo, Reginperht, Isanperht, Terpaton, Walto, Saxo, Uzant, Rihholf, Durinchart, Hiltrih, Erchanfrid, Pazrih, Sigivuns, Salomon, Sigihart, Folcrat, Dancholf, Liutperht, Lantperht. Acta sunt haec anno Incarnationis Domini 868.
 
 ### CAP. XLVIII.-- Commutatio inter Ambrichonem episcopum et Gerpertum.
 
 
-[0924A] {#pl.129.0924a}
+[924A] {#pl.129.924a}
 CAP. XLVIII.-- Commutatio inter Ambrichonem episcopum et Gerpertum.
 Valde venusta et utilis nimium jam olim inter homines inolevit consuetudo ut res suas sub reconciliatione commutarent. Quapropter convenit inter venerandum episcopum Ambrichonem et Kerpertum vassum suum, ut et ipsi inter se pro utilitate ambarum partium in rebus suis commutationem facerent. Tradidit igitur praedictus Gerpertus quidquid habere visus est proprietatis in villa, quae dicitur Sempinchova, necnon et in villa quae vocatur Altaha; id est, servos II quorum nomina: Frumolt et Walger, et terram, prataque, et omnia, ut supra scriptum est, quae in his duobus locis visus est habere, sancto Emmerammo tradidit in manus episcopi et advocati sui Wicrammi, et de terra arabili jugera XX et de pratis carradas XXX; plus tradidit Gerpertus quam accepisset. E contra tradiderunt episcopus et advocatus ejus Wicrammus ipsi Gerperto in proprietatem jure perenni quidquid sanctus Emmerammus visus est habere in villa quae vocatur Pilinga, et servos II, Lupum et Winimarum. Et isti sunt testes utriusque traditionis: Lantpero, Uzant, Engilscalc, Adalperht, Lantperht, Liuthart, Fastmot, Otker, Horscmot, Helfant.
 
 ### CAP. XLIX.-- Commutatio inter Ambrichonem et Witoldum.
 
 
-[0924C] {#pl.129.0924c}
+[924C] {#pl.129.924c}
 CAP. XLIX.-- Commutatio inter Ambrichonem et Witoldum.
 Noverit hujus chartulae relationem plurimorum industria fidelium qualiter quarumlibet rerum commutatio ambarum ob utilitatem partium peracta sit. Tradidit itaque Witoldus quidam nobilis ad S. Emmerammum jugera IV in manum Ambrichonis venerab. ep. et advocati sui Rodkarii, juxta Filsea quoque in loco qui dicitur Niwinhusa. E contra vero in eodem termino, piissimo rege Karlomanno permittente, tradidit praedictus advocatus eidem nobili de rebus sancti Dei martyris Emmerammi, consentiente Episcopo, jugera III. Actum est ergo ad locum Chirichun in praesentia Geionis atque Rumoldi comitum, astantibus primatibus pagi illius. Et isti sunt testes qui hoc testificant per aures tracti: Milo, Perehtheri, Perehtcoz, Offo, Rodolf, Lantperht, Egilpern, Hadager, Pero. Placuit etiam duas chartulas de hoc exhibere uno tenore scriptas, quatenus melius credatur.
 
 ### CAP. L.-- Traditio Chocilonis comitis.
 
 
-[0924D] {#pl.129.0924d}
+[924D] {#pl.129.924d}
 CAP. L.-- Traditio Chocilonis comitis.
 In nomine Domini nostri Jesu Christi. Notum igitur fieri volumus cunctis Christianis fidelibus et infidelibus, praesentibus sc. et absentibus, necnon et futuris, quod ego Chozil humillimus comes de haereditate mea tradidi ad S. Emmerammum in proprietatem ad Stromogin quantum Gundpoldus habuit in proprietatem et in beneficium in villa nuncupante Reginwartesdorf, et in Rosdorf, cum terra, aratura, vineis, atque pratis, pascuis, aquis, aquarumque decursibus, molendinis, et in omnibus marchis. In nomine Domini. Amen. Hi sunt testes: Ratpot comes, Gundram comes, Gundpold comes, Huogo, Hunolf, Engildeo, Gundpold, Puoso, Cotahelm.
 
 ### CAP. LI.-- Commutatio inter Ambrichonem episcopum et Alawicum presbyterum.
 
 
-[0925A] {#pl.129.0925a}
+[925A] {#pl.129.925a}
 CAP. LI.-- Commutatio inter Ambrichonem episcopum et Alawicum presbyterum.
 Fructuosa et honesta ac nimium utilis consuetudo jam inter homines inoleverat commutandi videlicet quasdam res pro ambarum commoditate partium. Ex hac igitur consuetudine quidam vir nobilis, nomine Alawih quoque presbyter provocatus, tradidit ad S. Emmerammum una cum advocato suo Gundalperto in manum Ambrichonis reverentissimi praesulis et advocati ejus Adalrici talem proprietatem qualem habuit ad Ottarpah quam ei Hludowicus piissimus rex praecepto auctoritatis suae condonare dignatus est in perpetuam possessionem. E contra vero Adalricus cum consensu domini sui episcopi tradidit de rebus S. Emmerammi eidem Alawico illam Ecclesiam ad Holzhusa cum territorio appendente in proprium firmiter habendum, quod Popo presbyter jam quondam in beneficio habuit. Hujus vero rei testes sunt: Polo, Ogo, Deotpold, Jacob, Wago, Reginhoh, Odalperht, Gozperht, Unlaz, Eparhart, Sigifrid, Adalperht, Gammo, Job, Ambricho, Albrih. Vestitores autem Adalricus advocatus episcopi, atque Gundalbertus advocatus Alawici presbyteri.
 
 ### CAP. LII.-- Commutatio inter Ambrichonem episcopum et Rodoldum
 
 
-[0925C] {#pl.129.0925c}
+[925C] {#pl.129.925c}
 CAP. LII.-- Commutatio inter Ambrichonem episcopum et Rodoldum
 In nomine summi et aeterni Dei. Convenit inter venerab. virum Ambrichonem ep. et quemdam hominem, cujus nomen Rodolt, de commutabilitate aliquarum rerum, quod et ita fecerunt. Tradidit praefatus vir Rodolt ad sanctum Emmerammum martyrem Christi unum servum, nomine Arndeonem, et de terra arabili jugera XV in loco qui dicitur ad Prunnon. E contra praedictus Ambricho, venerandus episcopus et advocatus ejus, nomine Rodker, cum consensu monachorum et totius familiae tradiderunt ipsi Rodolto in proprietatem unam ancillam, nomine Anstrat, et de terra arabili jugera XV, in ipso loco qui vocatur ad Prunnon, ac perpetua stabilitate firmavit.
 
 ### CAP. LIII.-- Commutatio inter Ambrich. episcopum et Truhthardum.
 
 
-[0925D] {#pl.129.0925d}
+[925D] {#pl.129.925d}
 CAP. LIII.-- Commutatio inter Ambrich. episcopum et Truhthardum.
 Utilis et nimium fructuosa consuetudo olim inter homines inoleverat, et adhuc plerumque apud quosdam nobiles bene cauteque frequentatur, commutandi videlicet quasdam res pro ambarum commoditate partium. Deinde ista commutatio quae subsequenter explicatur apud Ambrichonem ep., et quemdam nobilem, nomine Truhthardum, peracta est. Tradidit itaque ille Truhthardus ad sanctum Emmerammum in manum episcopi Ambrichonis et advocati ejus Avonis agros III in loco qui dicitur Sallohopit. E contra quoque Avo advocatus praefati episcopi tradidit in eodem loco de rebus S. Emmerammi jam dicto Truhthardo agrum unum.
 
 ### CAP. LIV.-- Commutatio inter eosdem.
 
 
-[0926A] {#pl.129.0926a}
+[926A] {#pl.129.926a}
 CAP. LIV.-- Commutatio inter eosdem.
 Notitia qualiter dominus Ambricho ep. et Truhthad advocatus Waltratae commutationem pro commoditate amborum fecerunt. Dedit supra dictus ep. ancillam, quae vocatur Deotmot in proprietatem Waltratae. Et e contra tradidit advocatus ejus in manum episcopi et advocati sui Helfrici alteram ancillam, nomine Deotpurc, sine utrarumque filiis. Et isti sunt inde testes per aures tracti: Avo, Rihger, Alawih, Alprih, Atto, Ermenhart.
 
@@ -454,14 +453,14 @@ Notitia qualiter dominus Ambricho ep. et Truhthad advocatus Waltratae commutatio
 CAP. LV.-- Commutatio inter Ambrichonem episcopum et Heinricum comitem.
 
 
-[0926B] {#pl.129.0926b}
+[926B] {#pl.129.926b}
 Fructuosa valde ac nimium utilis consuetudo olim inter homines inoleverat transmutandi videlicet quasdam res pro ambarum utilitate partium. Proinde quoque Ambricho ven. episcopus atque Heinricus comes ob commoditatem quorumlibet mancipiorum commutationem fecerunt. Porro Heinricus comes tradidit ad S. Emmerammum mancipia II, Cirninum atque Razonem, in manum praefati praesulis et advocati ejus Helfrici. E contra vero idem episcopus cum eodem advocato suo tradidit Heinrico in manum advocati sui Rodhardi Hadaricum Sciurram. Quatenus haec commutatio firma habeatur, placuit duas chartulas uno tenore scriptas exhibere.
 
 ### CAP. LVI.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 CAP. LVI.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 
 
-[0926C] {#pl.129.0926c}
+[926C] {#pl.129.926c}
 Notum sit omnibus fidelibus quia Altoldus quilibet diaconus de nobili ortus prosapia ad Munolfingon proprietatis suae agrum unum ad sanctum Dei Emmerammum tradidit in manum Ambrichonis ven. ep. ejusque advocati Otonis, ipso quoque praefato episcopo et Rumoldo comite praesentibus. In recompensatione vero eadem tradidit praenotatus praesul et advocatus illius de rebus S. Emmerammi eidem nobili clerico in eodem loco agrum unum. Isti sunt testes per aures tracti: Kerperht, Ekkirih, Gotaperht, Wicram, Reginperht, Reginwart, Rihpold, Rodperht, Willihelm, Askarih.
 
 ### CAP. LVII.-- Commutatio inter Ambrichonem et Folricum.
@@ -471,228 +470,228 @@ Nonnullorum comperiat industria fidelium quia vir quidam nobilis, nomine Folcrih
 ### CAP. LVIII.-- Commutatio inter Engilscalchum et Engilbertum.
 
 
-[0926D] {#pl.129.0926d}
+[926D] {#pl.129.926d}
 CAP. LVIII.-- Commutatio inter Engilscalchum et Engilbertum.
 Notum sit omnibus fidelibus quia Engilscalch quidam nobilis tradidit proprietatis suae agrum unum juxta villam Aespilipah ad S. Emmerammum in manum Engilberti, qui hoc beneficium habuit in loco praedicto. E contra vero idem Engilbertus tradidit de rebus S. Emmerammi praefato Engilscalcho cum consensu Ambrichonis ven. ep. pratum unum juxta laticem quae Alaha vocatur.
 
 ### CAP. LIX.-- Traditio cujusdam feminae quae vocatur Sicca.
 
 
-[0927A] {#pl.129.0927a}
+[927A] {#pl.129.927a}
 CAP. LIX.-- Traditio cujusdam feminae quae vocatur Sicca.
 Noverit plurimorum industria virorum qualiter Sicca et advocatus ejus Richo desierunt partem unius ecclesiae rurisque ad illam pendentis inquirere ad Erininga. Abrenuntiaverunt se autem portioni eidem, et sic laxaverunt eam ad S. Emmerammum, dicentes eam amplius nunquam sese velle inquirere. Ad hoc confirmandum sunt testes Avo, Strupo, Gundperht, Erchanperht, Woladeo, Rihger, Arperht, Hiltigoz, Gammo, Embricho, Amalperht, Rihperht, Petilo, Wallah, Adalger.
 
 ### CAP. LX.-- Commutatio inter Erchanfridum episcopum et Perehthardum.
 
 
-[0927B] {#pl.129.0927b}
+[927B] {#pl.129.927b}
 CAP. LX.-- Commutatio inter Erchanfridum episcopum et Perehthardum.
 Fructuosa valde et nimium utilis consuetudo olim apud homines inoleverat commutandi videlicet quarumlibet rerum portiones pro ambarum opportunitate partium. Ergo quam ob rem quidam nobilis, nomine Perethardus, tradidit ad S. Petrum ap. sanctumque Dei martyrem Emmeram. molendinum unum ad Atinga in manum Erchanfridi venerabilis ep. et advocati ejus Odalperti. E contra vero idem advocatus cum consensu episcopi juxta praedictum vicum tradidit eidem nobili viro jugera III, in proprio habendum. Proinde quoque placuit duas chartulas uno tenore conscriptas exhibere ut haec commutatio firmior habeatur et a posteris melius credatur. Et isti sunt testes: Pernhart, Dultinc, Anthelm et alii multi.
 
 ### CAP. LXI.-- Commutatio inter Ambrichonem episcopum et Richonem.
 
 
-[0927C] {#pl.129.0927c}
+[927C] {#pl.129.927c}
 CAP. LXI.-- Commutatio inter Ambrichonem episcopum et Richonem.
 In antiquis igitur patres qui fuerunt temporibus nonnunquam pro necessariis cogitaverunt commerciis terrenisque utilitatibus suis invicem consensum praebentes quarumlibet rerum facultates vendere vel comparare, tradere aut etiam aliud in aliud transmutare. Unde et moderni successores illorum imitantes institutiones crebrius id ipsum facere solent pro locorum commoditate arvorum pratorumque jugera domibus et proprietatibus suis aptius copulantes commutatione concordi. Hoc etenim non praetermiserunt Ambricho electus Dei pontifex, et quidam nobiles viri Rihho ejusque filius Freso, sed illorum consensu haec subsequens commutatio convenienter peracta est. Tradiderunt supradicti nobiles ad sanctum Dei Emmerammum in manum Ambrichonis ven. ep. et advocati ejus Helfrici in loco nuncupato Atinga casam cum curte ac jugera XXVII hac ratione; ut si quis hoc resolvere voluisset, quatenus S. Emmerammus suum obtineret, et illi nobiles suum reciperent. E contra saepe dictus praesul atque advocatus suus Helfrih tradiderunt de rebus S. Emmerammi in loco qui dicitur Mezinga eisdem praescriptis viris domum cum fisco ac jug. XXVII. Hoc namque ex utraque parte ad testificandum isti per aures tracti sunt: Helfrih, Lantpero, Erchanpold, Sindiho, Reginolt, Froperht.
 
 ### CAP. LXII.-- Commutatio inter Ambrichonem et Gisalam.
 
 
-[0928A] {#pl.129.0928a}
+[928A] {#pl.129.928a}
 CAP. LXII.-- Commutatio inter Ambrichonem et Gisalam.
 Gisala dedit Ambrichoni episcopo servum, nomine Ratpertum. E contrario episcopus dedit Gisalae Petonem. Hanc etiam commutationem cum wadio peregerunt Wolfger Gisalae et Helfrih advocatus episcopi, in praesentia ejusdem episcopi, et Hittonis abbatis et aliorum qui vocantur Adolf, Ogo, Wicram, Odalperht, Sindperht, Westargowo, Gerperht. Hoc autem actum est IX Kal. Mai., in prato ad Mozinga.
 
 ### CAP. LXIII.-- Commutatio inter Ambrichonem episcopum et Tatonem.
 
 
-[0928B] {#pl.129.0928b}
+[928B] {#pl.129.928b}
 CAP. LXIII.-- Commutatio inter Ambrichonem episcopum et Tatonem.
 In nomine Dei summi. Placitum atque conventum inter ven. ep. Ambrichonem et quemdam fidelem suum, nomine Tatonem, nobilem virum ut aliquas res inter se pro communi utilitate et compendio commutarent. Dedit igitur praedictus Tatto de rebus proprietatis suae uxoris ad S. Emmerammum, id est inter terram arabilem et silvam exstirpativam jugera CL, insuper separatim silvam I in villa Perge; ut e contra praedictus Ambricho ven. ep. sive a rege cum praecepto in proprietatem acquireret, quidquid de ipsa sancta ac praedicta Dei ecclesia in beneficio antea habere videbatur ad Fatiragimundi, id est: ecclesiam, de terra arabili jugera LXXV, de pratis ad carradas VIII, de silva jugera II. Isti sunt per aures tracti: Arnmot, Folcrat, Dultinc, Tevit, Cotaperht, Vulvilo, Wichram, Ogo, Oto, Waltunc, Otachar, Fastmot, Perchart, Gemmunt, Hunrih, qui et investiturae fidei jussor Waldperht, similiter Gerwih, similiter Gernod testis, Pazrih, Irinc, Abrih, Liutperht, Engilhelm, Odalperht, Salagrim, Folrat, Rodmunt, Otker Wisunt, Hiltimot, Lantrat, Salomon, Durinchart, Pillinc, Samuel, Ratpero monachus, Wolfram monachus, Adalger monachus et Wichart presbyter commutationem scrutati sunt et probaverunt.
 
 ### CAP. LXIV.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 
 
-[0928C] {#pl.129.0928c}
+[928C] {#pl.129.928c}
 CAP. LXIV.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 
 
-[0928D] {#pl.129.0928d}
+[928D] {#pl.129.928d}
 Perutilis ac nimium fructuosa olim inter homines consuetudo inolescere initiavit commutandi scilicet pro ambarum commoditate partium quaslibet res sive haereditatum quoque, seu beneficiorum aut accedentium proprietatum. Propterea vero placuit cuidam ecclesiastico diacono, videlicet Altoldo tradere jugera terrae arabilis tria ad sanctum Dei martyrem Emmerammum jacentia in planitie camporum juxta vicum qui dicitur Atinga in manum ven. ep. Ambrichonis ejusque advocati, nomine Wicrammi. Porro e contra ipse advocatus cum licentia praedicti antistitis tradidit eidem nobili Altolto jugera II de rebus S. Emmerammi. Testium nempe qui idem testificaturi sunt, nomina subsequuntur; id est: Hiltimar, Gerperht, Deotmar, Irinc, Nanzo, Engilhelm, Cozperht, Adalhoh.
 
 ### CAP. LXV.-- Commutatio inter Ambrichonem episcopum et Ellinpurgam.
 
 
-[0929A] {#pl.129.0929a}
+[929A] {#pl.129.929a}
 CAP. LXV.-- Commutatio inter Ambrichonem episcopum et Ellinpurgam.
 In nomine summi et aeterni Dei. Convenit inter ven. virum Ambrichonem ep. et quamdam feminam, nomine Ellanpurc, de commutabilitate aliquarum rerum, quod et ita fecerunt. Tradidit praefata Ellanpurc et advocatus ejus nomine Folcrat ad S. Emmerammum de terra arabili jugera II in loco qui dicitur Murcilashaha. Et e contra tradidit Rodker advocatus S. Emmerammi jug. I, Ellanpurgae et advocato ejus cum consensu venerandi episcopi, et monachorum et totius familiae in ipso supradicto loco ad Murcilashaha, ac firmavit cum testibus. Iterum fecerunt concambium in placito coram populo praesente Othelm, Wago, Pirihtilo, Isanspero, Hadager, Willihelm, Snellolf, Isandeo, Ellandeo, Ogo, Paldram, Francho, Ermperht, Isanperht, Gozperht, Willipold, Engilperht, Chuniperht, Chuntilo, Rupo et alii plures.
 
 ### CAP. LXVI.-- Commutatio inter Ambrichonem episcopum et Paldricum.
 
 
-[0929B] {#pl.129.0929b}
+[929B] {#pl.129.929b}
 CAP. LXVI.-- Commutatio inter Ambrichonem episcopum et Paldricum.
 Fructuosa et nimium utilis consuetudo olim apud homines rationales inolescere coepit commutandi videlicet quasdam res pro ambarum commoditate partium. Illa etenim antiquorum consuetudo inter juniores saepius saepiusque celebratur. Tradidit itaque quidam vir nobilis, Baldricus nomine, proprietatis suae ad sanctum Dei martyrem Emmerammum unum pratum cum molendino loco situm in dextro littoris fine illius aquae quae dicitur Filisa juxta Opirinhusa in manum quoque ven. ep. Ambrichonis et advocati ejus Rodkarii. Cujus prati longitudo quinquaginta perticis constat, atque latitudo duodecim. Porro praefatus venerabilis vir Dei et advocatus suus Rodkarius e contra tradiderunt eidem nobili in sinistro ejusdem fluentis margine alterum pratum aequali mensura de rebus praedicti sancti Dei. Et, ut hoc vero firmius fiat, placuit duas chartulas uno tenore conscriptas exhibere ac testes adhibere. Hi sunt: Othelm, Wago, Heriperht, Paldrih, Einhart, Arnamar, Isangrim, Heimger, Gerhart.
 
 ### CAP. LXVII.-- Traditio Rihpaldi abbatis.
 
 
-[0929C] {#pl.129.0929c}
+[929C] {#pl.129.929c}
 CAP. LXVII.-- Traditio Rihpaldi abbatis.
 
 
-[0929D] {#pl.129.0929d}
+[929D] {#pl.129.929d}
 Quoniam priscis temporibus nobilis quidam vir, nomine Rihpald abbas, et amita ejus, nomine Deotlind, tradiderunt Deo et S. Emmerammo res proprietatis suae pro remedio animarum suarum, quidquid habuerunt ad Phetarah, sive ad Yvpinpah, seu ad Ahu, quod postea ipse Rihpald voluit complacitare nepotibus suis Engilmone et Isandeone, sed non perfecit, quodque ita ab eis fuit injuste abreptum de potestate S. Emmerammi, quodque Baturicus episcopus et advocatus ejus Immo exquisierunt ab eis in mallo publico ad Phetarah coram Cotafrido comite multisque aliis ibi praesentibus, et illi lege cogente hoc ipsum totum reddiderunt Baturico episcopo et advocato ejus Immoni, et idem Immo inde ab eis vestituram accepit. Sed postea eorum fuit petitio aliorumque bonorum hominum, ut hoc ipsum iterum eis in beneficium concederetur. Quodque benignitas Baturici episcopi eis noluit denegare, sed ita illis concessit hoc in beneficium usque ad dies vitae suae contra censum condignum, et hoc fecit una cum consensu congregationis S. Emmerammi, et illi accepto inde beneficio ab episcopo Baturico et ab advocato ejus Immone wadiaverunt inde censum quatuor solidorum annis singulis persolvere ad festivitatem S. Emmerammi, et nullam inde negligentiam facere nullamque amplius controversiam ullo modo pastoribus S. Emmerammi neque familiae ejus. Quod si facerent, secundum legem omnino componant neque ullo modo habeant potestatem hoc de ipsa casa Dei alienare, sed meliorare, quantum praevaleant. Et ideo inde duas cartulas uno tenore conscriptas ad firmitatem atque memoriam posteris fieri decrevit supradictus episcopus. Et isti ibi praesentes erant qui hoc viderunt et audierunt: Odalperht, Salahho, Immo, Rihhart, Pillinc, Cundalperht, Marcho, Otger, Mauri, Adalger, Puoso, Aopi, Ritant, Wichart, Cundfrid, Engilpald, Adalperht, Appo, Antrih, Winiho, Atto, Cotaperht, Sigiperht, Ratperht, Truhthad Ratolt, Ratolf, Amalrih, Wolfbero, Ratpald, Nidhart, Egino, Berehttold, Waldger, Rahholf. Actum est hoc ad Reganaspurc anno Incarnationis Domini 822, imperii vero Hludowici octavo, ad missam sancti Martini, indictione prima, tertia feria, et ego Dignus nomine scripsi hanc chartam ad confirmationem jubente Baturico ep.
 
 
-[0930C] {#pl.129.0930c}
+[930C] {#pl.129.930c}
 Commemoratio brevi sermone conclusa de haereditate Rihpaldi abbatis quam tradidit ad S. Emmerammum in locis his, id est: ad Ahu, et ad Yvpinpah, sive ad Pheterah, quamque postea Engilmon, et Isandeo invasores injusti reddiderunt Immoni advocato S. Emmerammi, secundum quod placitatum habuerunt persolvendo per singulos annos in censu ante Cotafridum comitem, id est quatuor solidorum. Actum autem coram his omnibus, id est Gamanolf, Salaho, Sahso, Adalrih, Reginhart, Wichart, Kerrih, Erchanpald, Rihlant, Frehholf, Gisalfrid, Engilpald, Odalscalc, Herigoz, Staracholf, Rodicho, Wolfrid, Adalo, Heimo, Cundbertus, Cozzol, Frumolt. Missi enim sunt ibi in his locis ad possidendam vestituram istam hi tres homines nostri: Cundperht ad Ahu, et Stephanus clericus ad Jupinpah, Cadenchilo ad Phetarah hanc vestituram consedit. Et ita finita sunt placita haec et revocata in concordiam.
 
 ### CAP. LXVIII.-- Commutatio inter Ambrichonem episcopum et Rodoldum comitem.
 
 
-[0930D] {#pl.129.0930d}
+[930D] {#pl.129.930d}
 CAP. LXVIII.-- Commutatio inter Ambrichonem episcopum et Rodoldum comitem.
 Notitia, qualiter Ambricho Radasponensium episcopus et Rodoltus comes [Cod. hic semper: comis ] complacitaverunt inter se. Dedit itaque supradictus episcopus supra memorato comiti in loco, qui vocatur Umpalasdorf de terra arabili jugera LXXXIII. Et e contra dedit Rodoltus comes Ambrichoni ep. in manum advocati sui Perahtrici in loco qui dicitur Stupinga jugera XL, et in loco qui nominatur Pirihhinwanc similiter. Hoc autem factum est anno Incarnationis Domini 874, Indict. 7, et in VIII Kal. Junii.
 
 ### CAP. LXIX.-- De Marca ad Bramam fluvium.
 
 
-[0931A] {#pl.129.0931a}
+[931A] {#pl.129.931a}
 CAP. LXIX.-- De Marca ad Bramam fluvium.
 Haec ratio vel notitia manifestat de marca nostra in loco qui vocatur Braama, quae pertinebat ad Sconinowe et monasterium S. Martini, quae injuste diu nobis ablata est; sed nunc tandem reddita est per Anawanum et fratrem ejus Rihwassum; hoc est, de fluvio qui dicitur Braama, usque ad locum qui dicitur Tiufbah inter cultam et incultam terram jug. CXX, et hoc fuit factum coram Wichelmo misso comitis Geroldi in ipsa marca nostra coram his omnibus, quorum nomina sunt ista, et Ellenricus exstitit advocatus noster ex parte monasterii S. Martini: Erchanpertus, Eigil, Paturih, Cundperht, Cuniperht, Rodperht, Anthelm, Reginhart, Regino, Engilperht, Tevit, Rodperht, Hetin, Helmuni, Engilpero, Friccho, Rodolt, Egilmunt, Willihelm, Etilo, Reginperht. Actum VIII Id. Martii, Feria III, in quadragesima in loco, ut supra. Scripsi autem ego Ellinhardus diaconus jussu domini mei Baturici episcopi.
 
 ### CAP. LXX.-- Traditio Rihpaldi abbatis ad Sezpah.
 
 
-[0931B] {#pl.129.0931b}
+[931B] {#pl.129.931b}
 CAP. LXX.-- Traditio Rihpaldi abbatis ad Sezpah.
 In nomine Patris, et Filii, et Spiritus sancti. Igitur in Dei nomine ego Rihpaldus abbas tradidi haereditatem meam quam habui ad Sezpah, et ad Niwinhusun in manus Abbonis et Engilmonis et Isandeonis, et Paldrici, et Ratolfi et Anoni; ut si ego mortuus fuissem in isto itinere ad palatium eundo, tunc ipsi viri haec omnia pro anima mea ad S. Emmerammum tradidissent, petoque Adalwinum episcopum vel ejus successores, ut haec duo loca, id est, ad Sezpah et ad Niwinhusun semper ad S. Emmerammum serviant, et nemini in beneficio donentur, et manentes ipsi non mutentur, sed maneant in locis suis et ipsa mancipia. Defuncto vero Rihpaldo abbate, venit Abbo una cum Paldrico et Ratolfo, similiter et Ano ad S. Emmerammum, et camdem traditionem quam Rihpald abbas in eorum manus posuit tradiderunt S. Emmerammo pro Rihpaldi abbatis animae aeterna mercede, et vestierunt casam S. Emmerammi de omnibus quaecunque tradiderunt, id est, manentes XIV, ad Sezpah, ad Niwinhuson IV, cum mancipiis et domibus, curtes similiter et terras, campis, silvis, pratis, pascuis, aquis, mobilibus et immobilibus. Omnia culta vel inculta; omnia. Nihil praetermisit Rihpald, excepto hobas III quas concambiavit cum Meginhardo abbate; hoc tantummodo praetermisit. Et ideo ego Rihpald tradidi hoc in tam multorum manus hominum, id est sex hominum, ut quicunque ex his voluissent, tam unus, quam duo, sive tres, seu omnes simul ad sanctum Emmerammum tradendi liberam potestatem in omnibus habuissent. Post haec vero venit Abbo et Paldrih, et cum eis Ratolf et Ano, et vestierunt Immonem advocatum Adalwini ep. et Wicrammum presbyterum et Praepositum de his duobus locis, hoc est, ad Sezpah et Niwinhuson, et concessa sunt haec loca. Ad Sezpah sedebat Ratolf monachus cum servis domini episcopi Adalwini; ad Niwinhuson Wicrammus praepositus. Precabatur etiam Rihpaldus abbas ad Adalwinum episc., ut in ipsa marca una ecclesia fabricari debuisset, hoc est, ad Sezpah, et ibidem posuisset aliquem sacerdotum qui ibidem cantet et cum omnibus S. Emmerammo serviret. Praesentium nomina qui viderunt: Erchanperht diaconus, Reginperht diaconus, Welto clericus, Heriperht clericus, Pillinc, Frumolt, Cunthart, Paldmot. Ad tumulum S. Emmerammi factum est hoc. Isti sunt qui viderunt; quod Rihpald tradidit in manus Abbonis et aliorum, quod supra diximus, haereditatem suam: Gerhart, Liutperht, Engilperht, Pillunc, Ogast. Haec sunt nomina testium qui per aures tracti sunt: Chuniperht, Ambricho, Pillunc, Immo, Crimuni, Fridaperht, Erchanperht, Hadamar, Gerpald, Toto, Sipihho, Wolfpero, Adalrih, Unolz, Huno, Altiperht, Hegilo, Wiclant. Facta fuit haec traditio ad Cundareshuson anno 814 Incarnationis Domini nostri Jesu Christi; anno secundo imperii domini Illudowici Augusti, indict. 7, V Kal. Nov., die Dominico. Facta vestitura ad S. Emmerammum die Lunae, quod est XII Kal. Decemb. in ipsa ecclesia S. Emmerammi. Ellinhart diaconus jussus a domino meo Adalwino episcopo ipsam traditionem scripsi.
 
 ### CAP. LXXI.-- Traditio Willihelmi comitis.
 
 
-[0932C] {#pl.129.0932c}
+[932C] {#pl.129.932c}
 CAP. LXXI.-- Traditio Willihelmi comitis.
 Constat omnibus mortalibus quia haec vita nimium brevis est, sed longa futura. Quapropter Willihelmus comes considerans haec ita se habere pro ( sic Cod ) adipiscendi gaudia sempiterna et remedio animae suae tradidit ad S. Emmerammum res proprietatis suae quas habere videbatur in loco nominato Bersnicha, id est ecclesiam et casam cum curte, atque reliquis aedificiis cum mancipiis infra domum, et manentibus servilibus, terris, pratis, pascuis, et dimidio foreste, aquis, aquarumque decursibus, mobilibus et immobilibus, cultis, vel incultis, quidquid dici vel nominari potest cum omni lucro quod nunc in eisdem causis esse videtur vel deinceps, ad quae situm fuerit, nihil extra dimittens, et eaedem causae in ejus potestate fierent usque dum viveret ipse, et conjugis ejus Engilradae donec ipsa vixisset, et quandiu thorum maritalem conservaret, et haec omnibus modis firma persisterent, si sibi haeres non nasceretur. Hoc insuper complacitans cum Baturico ven. pontifice, ut ad Eskitunam et Wesin omnia quae ibidem praefati praesulis fierent in beneficium ipsius ad dies vitae suae possiderent, et post illorum vitam supradictae res quae ab eo traditae sunt, vel quae in beneficium accepit, per omnia emelioratae ad praedictum Dei sanctum firmiter consistant absque ullius contradictione. Hanc vero traditionem suscepit Baturicus ep. una cum Erinperto advocato suo. Et testes hujus traditionis per aures tracti sunt: Hilpung, Fezzilo, Madalhelm, qui et fide jussores vestiturae sunt, Pazrih, Arnmot, Mahalfrid, Alaman, Adalwart, Poso, Reginwart, Eckeo, Ermperht, Kerhart, Eccho, Odalhart, Erchanpald, Kerhoh, Wldar, Willihelm, Trostmar, Eigil, Pillunc, Erinperht, Cotaperht, item Madalhelm, Engildeo, Odalhart, Wolfhart, Reginhart, Gewibald, Erchanperht, Ellenperht, Sigibald, Albrat, Adalperht. Acta sunt haec ad Sconinowam monasterium. Anno Dominicae Incarnationis 834.
 
 ### CAP. LXXII.-- Traditio Willihelmi comitis.
 
 
-[0933A] {#pl.129.0933a}
+[933A] {#pl.129.933a}
 CAP. LXXII.-- Traditio Willihelmi comitis.
 Quisquis in hac vita quae cunctis mortalibus incerta est caute semetipsum tota mentis devotione circumspicit, ad illam sine dubio perveniet feliciter vitam ubi illi cum Christo regnant qui hic provide gesserunt praecepta Domini sui conservando. Hac cautela compunctus quidam comis, nomine Willihelmus, et, ut refrigerium animae suae ac perpetuae beatitudinis gloriam acquireret, ad S. Emmerammum Dei martyrem omnia quae habuit in locis subter scriptis tradidit: nihilque proprietatis suae extra dimisit quod non traderet in vicis istis; Sconheringa, Cheminatum et Purcheim, ea scilicet ratione: ut post obitum suum firmiter ad ipsum sanctum Dei ipsa traditionis causa constaret, si haeredem non haberet, et tamen conjux ipsius easdem res in ditione sua teneret quandiu lectum suum conservaret. Si vero humano more contingeret ut lectum suum non custodiret, mox traditio ad locum suum reverteretur. Si autem haeredem superstitem habeat, ut ipse potestative haereditatem suam possideat absque ullius contradictione. Et testes ejusdem traditionis isti exstiterunt: Ratpot comis, Cundpald, Cuniperht, Orendil comites; Heriperht, Crimuni, Madalhelm, Rodolf, Poso, Cundperht, Outo vicarius, Mezzi, Vitalis, Sahso, Rihpald, Rubo; Isangrim, Cotafrid, Ougast, Scroth, Reginhart, Egilolf, Hadager, Willihelm, Mahalfrid, Hessi, Urolt, Trogo, Graman, Cundwin. Baturicus ep. una cum Pazrico advocato suo ipsam traditionem accepit. Factum est hoc ad Reganesburg anno Dominicae Incarnationis 833.
 
 ### CAP. LXXIII.-- Traditio Ratpodi comitis.
 
 
-[0933C] {#pl.129.0933c}
+[933C] {#pl.129.933c}
 CAP. LXXIII.-- Traditio Ratpodi comitis.
 
 
-[0933D] {#pl.129.0933d}
+[933D] {#pl.129.933d}
 Postquam ergo in Dei nomine Ratpodus comis ad sanctum tradidit Emmerammum, sicut in charta traditionis scriptum invenitur, quidquid proprietatis ad Tullinam habere videbatur, in praesentiam Ludovici regis Reganesburc venit, et omnia quae ad Tullinam visus est possidere ad praedictum sanctum Dei nihil extra dimittens tradidit, ita scilicet, ut si haeres sibi non nasceretur, post obitum suum statim ista traditionis causa firmiter ad locum sancti Dei constaret. Si autem haeres sibi nasceretur; ut cum ducentis solidis res ejusdem traditionis redimeretur, ut sicut supra dictum est, in praesentia regis et optimatum ejus, omniumque sibi astantium haec traditio facta est quorum ex parte nomina innotescimus. Ernost comis, Werinheri, Timo, Ermfrid, Ratperht, Uto, Waning, Willihelm, Rihheri, Wolfdrigil, Poso, Eginolf, Perehttolt, Rihho com., Adalo, Ratolt, Popili, Rodolt, Fritilo, Reginperht, Adalhoh, Managolt, Papo, Albker. Facta est haec traditio in loco supra dicto anno Domini 837.
 
 ### CAP. LXXIV.-- Commutatio inter Erchanfridum episcopum et Eparhohum.
 
 
-[0934A] {#pl.129.0934a}
+[934A] {#pl.129.934a}
 CAP. LXXIV.-- Commutatio inter Erchanfridum episcopum et Eparhohum.
 In nomine sanctae et unicae Trinitatis. Complacuit inter Erchanfridum vener. episcopum et Eparhohum virum nobilem pro amborum utilitate commutationem quamdam fieri. Tradidit Wicrammus advocatus episcopi cum jussione et licentia domini Hludowici regis praedicto laico illam traditionem quam fecit Pernger clericus ad S. Emmerammum martyrem Christi in loco qui dicitur Tahhinga. E contra vero tradidit praefatus Eparhoh talem haereditatem, ut in Atingun habuit, ex integro, nihil extra dimittens, sed omnia lege firmissima transfundens. Isti ergo testes sunt per aures tracti: Unolz, Erchanperht, Otperht, Ratolf, Herigoz, Wicram, Alo, Swidker, Odalger, Rodker, Freso, Wlfilo, Ratolt, Vulfrih, Rihho, Richolf, Sigo, Deotpato. Et, ut firmius haec commutatio permaneret et posteri certius scirent, complacuit duas chartas uno tenore conscribi, quatenus uterque unum haberet et sine ulla contradictione perpetua maneret.
 
 ### CAP. LXXV.-- Complacitatio inter Ambrichonem episcopum et Adalfridum.
 
 
-[0934B] {#pl.129.0934b}
+[934B] {#pl.129.934b}
 CAP. LXXV.-- Complacitatio inter Ambrichonem episcopum et Adalfridum.
 
 
-[0934C] {#pl.129.0934c}
+[934C] {#pl.129.934c}
 Comperiat plurimorum sagacitas fidelium, qualiter quidam regis vassus, vir quoque venerabilis, nomine Adalfridus, tradidit ad S. Emmerammum portiones haereditatis suae, exinde complacitando beneficium quoddam. Tradidit igitur paulo superius commemoratus nobilis ad praefatum sanctum Dei martyrem proprietates suas quales habuit ad Gimundin et ad Adinhard Cum areis namque ac domibus, territoriis, pascuis, aquis, aquarumve decursibus, et mancipiis VIII, id est Ditolf, Hiltipirc, Rihhilt, et filii ejus duo, Liutto, Gerhoh, Perehtman. Omnia integriter illuc transfudit in manum reverentissimi praesulis Ambrichonis advocatique ejus Gundberti. Ea videlicet ratione, quatenus beneficium ad Utilinga firmiter in proprio obtineat usque ad finem suum. Post obitum vero suum ex integro relaxetur in pristinam potestatem. Hoc autem actum est cum consensu praedicti provisoris sanctae Dei Ecclesiae, strenuissimo rege Karlomanno permittente jam anno secundo regnante in Bawariorum regione, in Longobardorumque primo. Et isti sunt, qui hoc per aures tracti testificantur: Reginolf, Albrih, Perehtolt, Pillunc, Arperht, Unlaz, Gammo, Amalperht, Liutperht, Machelm, Wolfmunt, Freso, Ogo et reliqui.
 
 ### CAP. LXXVI.-- Commutatio inter Erchanfridum et Hartwigum episcopos.
 
 
-[0934D] {#pl.129.0934d}
+[934D] {#pl.129.934d}
 CAP. LXXVI.-- Commutatio inter Erchanfridum et Hartwigum episcopos.
 In Dei nomine. Placuit atque convenit inter venerabilem virum Erchanfridum Reganesburgensis Ecclesiae episcopum, necnon et virum venerabilem Harduvigum Pataviensis Ecclesiae episcopum, ut aliquas res pro communi utilitate et compendio inter se commutare deberent, quod ita et fecerunt. Dedit igitur memoratus episcopus Erchanfridus de rebus proprietatis suae, et advocatus ipsius Nordheri jam dicto praesuli ad partem monasterii sui Sancti Quirini in perpetuum tenendum: in loco qui dicitur Hunolzenghova hobam I, et casam, et de terra arabili jugera XXXIX, de pratis, ubi possunt colligi fenum carrad. XXX, et de fructuosa silva jugera XXIIII. Et e contra in compensatione earumdem rerum dedit praefatus episcopus Hardwigus et ejus advocatus Liuthardus praescripto Erchanfrido episcopo de rebus monasterii sui Sancti Quirini una cum consensu et conhibentia monachorum in eodem monasterio degentium, etiam et per licentiam domini Hludowici gloriosissimi regis ad suum proprium tenendum in loco, vocabulo Bodolunghova, casam unam, et de terra hobas II, de pratis ubi possunt colligi de feno carradae XX, vel quidquid ibi in loco Heitfoleus ex suo proprio ad monasterium S. Quirini tradiderat. Unde et duas commutationes pari tenore conscriptas inter se fieri et affirmare rogaverunt; ut unusquisque hoc quod a pare suo accepit teneat atque possideat, et faciat exinde quidquid sibi libuerit; et taliter inter eos hic inserere placuerit; ut si fuerit post hunc diem ullus ex ipsis, aut alia quaelibet opposita, aut emissa, vel subrogata persona quae contra hanc commutationem de qua duae chartulae uno tenore conscripta esse videntur venire tentaverit, aut eam per quodlibet ingenium irrumpere conatus fuerit, inferat parti contra quem litem intulerit, distringente fisco auri libr. II, argenti pondera V coactus exsolvat, et sua repetitio nullum obtineat effectum; sed praesens commutatio omni tempore firma et stabilis permaneat cum stipulatione subnixa. Actum Reganesburg civitate. Signum Hardwigi ep. qui hanc commutationem fieri et affirmare rogavit. Et isti sunt testes per aures tracti qui viderunt et audierunt quando ista commutatio fuit coram domni Hludowici gloriosissimi regis. Hoc est: Eginolf venator, Engilscaldh, Uzzant, Bernhart, Patager, Engildeo, Rumolt, Batto, Odalrih, Engilbold, Isanperht, Gamanolf, Waning, Eccho, David, Rihmar, Wicbold.
 
 ### CAP. LXXVII.-- Commutatio inter Baturicum episcopum et Erchanpertum.
 
 
-[0935D] {#pl.129.0935d}
+[935D] {#pl.129.935d}
 CAP. LXXVII.-- Commutatio inter Baturicum episcopum et Erchanpertum.
 In Dei nomine. Placuit atque convenit inter venerabilem virum Baturicum Reganesburgensis Ecclesiae ep., necnon et quemdam hominem Erchanpertum, ut pro communi utilitate et compendio quasdam res inter se commutarent, quod ita et fecerunt. Dedit igitur praedictus venerabilis vir Baturicus episcopus ex ratione ecclesiae sancti Petri et sancti Emmerammi una cum consensu et conhibentia canonicorum et monachorum ibidem degentium, etiam et per licentiam domini Hludowici gloriosi regis eidem Erchanperto ad suum proprium habendum in pago nominato Feldun in loco qui dicitur Jazaha ecclesiam unam cum mans. III, id est, de terra jug. C, de pratis ad carras XV. Et e contra in compensatione harum rerum dedit praefatus Erchanpertus ex suo proprio supradicto venerabili episcopo Baturico ad partem episcopatus sui in pago qui dicitur Tonahgewi, in loco nominato Hahalinga, mansos III, id est, de terra jug. C, de pratis ad carras L, de silva jug. CXX. Unde et duas commutationes pari tenore conscriptas inter se fieri et affirmare rogaverunt; unam praedictus episcopus ad partem ecclesiae suae penes se habeat; et alteram, quam ipse Erchampertus pro se retineat; ut in futurum, quidquid pars ab altera accepit parte, habeat, teneat, atque possideat, et faciat exinde quidquid utilitati suae perspexerit, et taliter eis hic inserere placuit; ut, si fuerit post hunc diem ullus ex ipsis, aut alia quaelibet opposita, aut emissa persona quae contra hanc commutationem de qua duae cartulae uno tenore conscriptae esse videntur, venire tentaverit, aut eam ullo modo infringere conatus fuerit, inferat parti contra quam litem intulerit distringente fisco auri libras II, multa componat, et sua repetitio nullum obtineat effectum; sed praesens commutatio omni tempore firma permaneat cum stipulatione subnixa. Actum Reganesburg civitate sub die 4 Non. Sept. Isti sunt testes per aures tracti qui hoc viderunt et audierunt. Rodhoh, Cozzilo, Macho, Cundolf, Altram, Sigihart, Kisalolt, Erchanmar, Immo, Willibato, Cundperht, Heririh, Petilo, Oto, Isanpero, Immo, Wicbald, Rodolt, Helmrih, Sahso, Warmunt, Albker, Adalperht, Eparswind.
 
 ### CAP. LXXVIII.-- Commutatio inter Apollonium abbatem, et Erchanfridum diaconum.
 
 
-[0936C] {#pl.129.0936c}
+[936C] {#pl.129.936c}
 CAP. LXXVIII.-- Commutatio inter Apollonium abbatem, et Erchanfridum diaconum.
 In Dei nomine. Placuit atque convenit inter venerabilem virum Abpollonium abbatem, necnon et Erchanfridum diaconum, ut aliquas res pro communi utilitate et compendio inter se commutare deberent, quod et ita fecerunt. Dedit igitur Abpollonius abbas ex ratione monasterii sui Perga una cum consensu et conhibentia monachorum in eodem monasterio degentium, etiam et per licentiam domni Hludowici regis memorato Erchandfrido diacono ad suum proprium habendum in pago qui dicitur Tonahgewi in loco vocabulo Ginginchova, id est, terra culta, et inculta, campis, pratis, silvis, pascuis, aquis, aquarumve decursibus, adjacentiis, perviis, exitibus et regressibus quaesitum et adinquirendum, vel quantumcunque praenominatus Abpollonius abbas ibi in loco ex suo beneficio habere videbatur. Et e contra in compensatione harum rerum dedit praescriptus Erchanfridus diaconus de rebus proprietatis suae in eodem pago Tonahgewi in loco qui dicitur Scampah eidem Abpollonio abbati ad partem monasterii sui perpetualiter tenendum, idipsum terra culta et inculta, campis, silvis, pratis, pascuis, aquis, aquarumve decursibus, adjacentiis, perviis, exitibus et regressibus, quaesitum et adinquirendum, vel quidquid inibi ex suo proprio legaliter habere videbatur. Unde et duas commutationes pari tenore conscriptas in manibusque bonorum hominum roboratas inter se fieri et affirmare rogaverunt; ut unusquisque in futurum hoc quod a pare suo accepit, teneat, atque possideat et faciat exinde, quidquid sibi libuerit, et taliter inter eos hic inserere placuit, ut si fuerit post hunc diem ullus ex ipsis, aut alia quaelibet opposita, aut emissa seu subrogata persona quae contra hanc commutationem de qua duae cartulae uno tenore conscriptae esse videntur, venire tentaverit, aut eam per quodlibet ingenium irrumpere conatus fuerit, inferat parti contra quem litem intulerit, distringente fisco, auri lib. II, argenti pondera V, coactus exsolvat, et sua repetitio nullum obtineat effectum; sed praesens commutatio omni tempore firma et stabilis permaneat cum stipulatione subnixa. Actum Reganesburc civitate sub die 7 Kalend. April. Uzzand, Deotrih, Strupo, Egilolf, Werilo, Hartwig, Hiltiroh, Rodhart, Unolz, Erchanperht, Haguno, Ishad, Waltunc, Trogo, Eckibart, Hartmot, Florenti, Folcpold, Isanhart, Avo, Walto, Deothart.
 
 ### CAP. LXXIX.-- Commutatio inter Ambrichonem episcopum et Eckilindam.
 
 
-[0937B] {#pl.129.0937b}
+[937B] {#pl.129.937b}
 CAP. LXXIX.-- Commutatio inter Ambrichonem episcopum et Eckilindam.
 In Dei nomine. Placitum atque conventum inter Ambrichonem ven. ep. necnon et quamdam nobilem viduam, nomine Ekkilind ut aliquas res pro communi utilitate inter se confirmarent, quod ita et fecerunt. Tradidit igitur vidua Ekkilind de rebus proprietatis suae ad S. Emmerammum simul cum advocato suo Bernhardo quidquid habere videbatur in vico qui dicitur Ucchinpiunt cum mancipiis VII quorum nomina sunt haec: Helfrih, Ellanrih, Maganrih, Rodimar, Willipirc, Regindrud, Reginswind, et hobam I, in vico qui dicitur Talamazinga, et silvam unam prope vicum qui nuncupatur Tuzilinga. Et haec omnia sunt in pago qui dicitur Tonahgewi. Hanc traditionem accepit praedictus Ambricho episcopus atque Helfrih advocatus ejus, Helmoni et Waltunc fidejussores. Et e contra tradidit Helfrih advocatus de rebus S. Emmerammi una cum consensu et voluntate praedicti episcopi et servorum Dei in eadem sede degentium quidquid Billunc, pater praedictae viduae, in beneficio habuit in vico qui dicitur Talamazinga cum mancipiis XIX, quorum nomina sunt haec: Cundram, Mahhelm, Cristan, Salvan, Gerlinto, Folcmar, Paldhilt, Ratpirn, Wolfpirc, Waldcund, Frohilt, Sonpirc, Peinhart, Lantswinto, Merigis, Rodni, Mahtheri, Magolf, Ceizperht. Insuper de terra arabili jug. XVII, et de pratis ad carradas IX adjacens vico qui dicitur Leichilinga, ut hoc in proprietatem habeat praedicta Ekkilind, vel mater ipsius, si longius vixerit. Et hoc ea ratione conciliatum est ut, si quislibet successor Ambrichonis ep. hoc placitum dissolvere conaverit, tunc praedicta vidua Ekkilind potestatem supra scriptas res seu habere, seu tradere cui delectet. Isti sunt testes ex utraque parte per aures tracti: Engilpero, Cuniperht, Helmuni, Avo, Ogo Perehtrih, Salomon, Erchanfrid Strupo, Sanuel, Amalperht, Fridaperht, Appo, Lantrih, Gomarih, Adalperht, Rodmunt, Odolung, Terpiton, Cotaperht, Ato, Fastmot, Amalperht, Erchanfrid, Walto, Anthelm, Waltunc, Adalhun, Alo, Petilo, Rihholt, Hiltimot, Engilmar, Hardperht, Irmperht, Parto, Perehtgoz, Ellinpald Trogo, Reginhart. Pigo, Harpold, Patirih, Rodmunt, Erchanpoldt Actum est hoc anno Incarnationis Domini nostri Jesu Christi 866, in loco qui nuncupatur Letinchoua.
 
 ### CAP. LXXX.-- Commutatio inter Baturicum episcopum et Ucciandum.
 
 
-[0938A] {#pl.129.0938a}
+[938A] {#pl.129.938a}
 CAP. LXXX.-- Commutatio inter Baturicum episcopum et Ucciandum.
 In Dei nomine. Placuit atque convenit inter venerab. virum Baturicum Reganesburgensis Ecclesiae ep. et illustrem virum Ucciandum ut aliquas res pro communi utilitate et compendio inter se commutare deberent, quod ita et fecerunt. Dedit igitur praedictus ven. ep. Baturicus ex ratione ecclesiae suae sancti Petri et sancti Emmerammi una cum consensu et cohibentia fratrum ibidem degentium, etiam et per licentiam domni Hludowici gloriosi regis praefato Ucciando ad suum ad habendum in loco qui dicitur Mahalgozzinhovon mansos tres cum ecclesia ibidem constructa, et cum reliquis aedificiis desuper positis, cum terris, silvis, pratis, pascuis, aquis, aquarumve decursibus, quidquid in praedicto loco habere visus est. Et e contra memoratus Ucciandus ex suo proprio, praescripto ven. viro Baturico ep. ad partem supradictae ecclesiae suae in loco nuncupante Atinhard, mansos VI cum casis, et reliquis aedificiis, et curtiferis, cum terris, pratis, silvis, pascuis, aquis, aquarumve decursibus, quantumcunque in eodem loco habere visus fuit. Unde et duas commutationes pari tenore conscriptas inter se fieri et affirmare rogaverunt; ut unusquisque hoc quod a pare suo accepit ab hodierno die et tempore teneat atque possideat, vel quidquid exinde ob utilitatem vel commoditatem facere [ sic COD.] sui, vel judicare voluerit, liberam in omnibus habeat potestatem faciendi; et taliter inter eos convenit: ut si fuerit post hunc diem ullus ex ipsis, aut alia quaelibet opposita persona vel emissa quae contra hanc commutationem de qua duae cartulae uno tenore conscriptae esse videntur venire tentaverit, aut eam infringere voluerit, inferat parti contra quem litem intulerit, auri libras II multa componat, et sua repetitio nullum obtineat effectum, sed praesens commutatio omni tempore firma permaneat cum stipulatione subnixa. Actum Reganesburg civitate sub die V Kal. Septemb., anno IV propitio Christo regni domni Hludowici regis in orientali Francia, indict. 15 in Dei nomine feliciter. Signum Ucciandi qui hanc commutationem fieri et affirmare rogavit. Signum Meilonis. Signum Alberati. Signum Swarzalohi. Signum Odalfriti. Signum Hugolfi. Signum Herardi. Signum Billungi. Signum Berehttoldi. Signum Alberici. Signum Randulfi. Signum Adalperti. Signum Wolfharii. Signum Grimoni. Signum Egilolfi. Signum Rodperti. Signum Ogasti. Signum Wicconis. Signum Unlazi. Signum Albuni. Signum Hildrici. Dominicus clericus jussus scripsi.
 
 ### CAP. LXXXI.-- Traditio Andarbodi archipresbyteri.
 
 
-[0938D] {#pl.129.0938d}
+[938D] {#pl.129.938d}
 CAP. LXXXI.-- Traditio Andarbodi archipresbyteri.
 
 
-[0939A] {#pl.129.0939a}
+[939A] {#pl.129.939a}
 In nomine Patris, et Filii, et Spiritus sancti. Ego Baturicus largiente Redemptoris Christi gratia episcopus hanc conscriptionem fieri praecepi ad commemorandum quatenus omnes scirent et praesentes scilicet et futuri qualiter vir venerabilis Antarbodus archipresbyter Romam eundo, pro remedio animae suae sanctorum Petri et Pauli apostolorum limina quaerens, mihi omnia nimirum suae proprietatis in potestatem donavit eo modo: ut si obitus ipsius sibi adveniret in eodem itinere, sicut proh dolor! et factum est, pro remedio spiritus ipsius omnia dispensarem per loca sancta quocunque ipse pertractarem maximum ejus fuisse profectum. Unde frater ejus Ternod consentienti charitati testis est, collaudans etiam hoc omni modo ita bene esse et sibimet ipsi placere. Denique in eadem via praedicto illustri viro ex hac luce, sicut mortis debitum urgerat, migrante, et ad nos hoc nuntio delato pervenisset, subito ad Ergeltesbah veniens misi et Bernhardum alium fratrem Antarboti, sive filium ejus Engilhardum et caeteros parentes venire precabar; ut quidnam et ipsi exinde velint et dicerent scire potuissem; hoc est: utrum contradicerent potestati illi quae jam in meis manibus posita erat? An bono animo ita stabile fieri permisissent? Actum est ita; et venerunt ad me, et idem Bernhardus erat hoc amabiliter consentiens, sive caeteri proximi ejus, sicut a praedicto benignae viro memoriae potestatem accepi, ita de suis rebus pro se facerem quidquid voluissem. Actum est autem hoc in loco supra conscripto in praesentia eorum quorum haec nomina sunt: primitus Job vicarius et vassus Cotafridi, necnon et Cundalpertus filius Helmoni, Immo advocatus noster, et Biltunc; Mezzi nepos Waltoni comitis, Hunger, Ato, Erchanpreht, Antarbot, Isangrim, Suidger.
 
 
-[0939C] {#pl.129.0939c}
+[939C] {#pl.129.939c}
 Igitur hac convenientia inter nos finita, venit Bernhardus in placitum publicum in loco nuncupato Rodhoheskirihha super Lapara, ubi Walto comes cum omni suo ministerio residebat, et cum eo Machelm, filius Otleipi, assistente etiam multa turba hominum nobilium, Baturico praesente nihilominus episcopo, et ibi mallavit Bernhardus Baturicum ep. et Immonem advocatum ejus de causa Antarbordi, et contra directum de placito jam in caput, et convenientia constituto coram hominibus supra memoratis. Tunc surrexit Immo et dedit Waltoni wadium suum quod idem Bernhardus contra legem pacatum placitum praesumebat inquietare, et habuit testimonia sua in praesenti et adduxit eos, id est: Billunc, Mezzi, Nidhart, Hunolt, Erchanperht, Hunger; sed Bernhardus noluit hoc modo wadiare, sed dixit: si inveneris mihi unde tales testes qui hoc testificent quomodo Antarbot ita fecisset, consentiens ero, et quod lex praeceperit faciam. Tunc mox advenit in ipso placito liber homo Ternodi, nomine Herini, ab eodem Ternodo directus ad Baturicum ep. et Waltonem comitem, et in auditu omnium retulit ea quae sibi fuerant imperata; eo quod direxerit Ternodus, quomodo nihil voluisset neque potuisset contradicere de his omnibus quae frater ejus in Baturici ep. manibus commendaret, sed magis per cuncta consentiret ubicunque ea dare voluisset Baturicus ep. Tunc tandem eodem wadio et testimonio convictus est, et non credidit sibi, et dedit wadium juxta legem et judicium populi pro se et filio suo Engilhardo, ut ex hac eadem causa ulterius nihil inquietarent. Unde Nidhart et Erchanpertus ei fidei jussores effecti sunt, et hoc modo finitum est. Hic in beneplacito fuerunt Baturicus episc. Walto comes, Machelm, Immo, Eckirih, Billunc, Jacob, Tevit, Rodgoz, Meginhelm, Hunolt, Heribald, Freso, Rihhart, Nidhart, Hegilo, Mezzi, Rihperht, Ratolt, Adalrih, Reginhart, etc. Actum est anno Domini 822.
 
 ### CAP. LXXXII.-- Traditio Hawardi.
 
 
-[0940B] {#pl.129.0940b}
+[940B] {#pl.129.940b}
 CAP. LXXXII.-- Traditio Hawardi.
 Felix est haec vita activa; sed multo felicior contemplativa. Ad hanc igitur tendens quidam nobilis nomine Hawart, tradidit ad S. Emmerammum in manum Arnimari cognati sui talem partem proprietatis suae qualem habuit ad Tegarindorf nemine contradicente; quatenus Arnimar ipse eamdem partem proprietatis simul cum mancipiis vestiret ad praedictum sanctum pro ante nominato Hawardo, et Odalhardo et Meginhardo. Et isti sunt testes ejusdem traditionis: Pillunc, Gozpold, Wanninc, Immo, Liupoton, Perethtuni, Salamari, Chuniperht, Alpuni, Heriperht, Ellingrim, Liuthart, Adalperht, Horscolf, Gisalmar, Eginolf.
 
 ### CAP. LXXXIII.-- Commutatio inter Ambrichonem episcopum et Swidkarium.
 
 
-[0940C] {#pl.129.0940c}
+[940C] {#pl.129.940c}
 CAP. LXXXIII.-- Commutatio inter Ambrichonem episcopum et Swidkarium.
 Convenit inter venerabilem virum Erchanfridum episcopum, et quemdam hominem, nomine Swidkerum, de quadam commutatione aliquorum locorum, quod et ita fecerunt. Dedit praefatus venerandus episcopus pro utilitate ambarum partium cum licentia regis, venerabilis Hludowici, et monachorum omnium morantium ad monasterium S. Emmerammi praedicto Swidkero in loco nuncupato Wolamotasaha, quidquid Otram in beneficium habuit in illo loco. Et e contra tradidit ipse Swidker propriam haereditatem suam ad S. Emmerammum, quod est prope flumen quod dicitur Apansa, quidquid a filiis Sigihelmi e mendo acquisivit. Testes idonei sunt isti: Fritilo, Reginperht, Einhart, Friccho, Albato, Alprat comes, Isanger, Ambricho, Dultinc, Piligrim, Horscrat, Alpuni, Hunolf, Lantperht, Wolfdrigil, Walto, etc.
 
 ### CAP. LXXXIV.-- Commutatio inter Ambrichonem episcopum et Attonem.
 
 
-[0940D] {#pl.129.0940d}
+[940D] {#pl.129.940d}
 CAP. LXXXIV.-- Commutatio inter Ambrichonem episcopum et Attonem.
 Noverit plurimorum industria fidelium qualiter quidam viri inter se commutaverunt. Tradidit itaque quidam nobilis nomine Atto, ad S. Emmerammum de terra arabili jugera II in loco Wolfhareshusa nuncupato in potestatem ven. ep. Ambrichonis et advocati ejus Berchtrici. E contra vero quidam famulus, nomine Rodheri cum licentia episcopi tradidit eidem nobili de rebus S. Emmerammi totidem jugera in eodem loco. Et isti sunt testes: Atto, Herrant, Egilolf, Kaganhart, Etti, Engilrih, Eparachar, Folrat, Alpolt, Reginperht, Willipold, Odalperht, Purchoh, Ratolt, Albuni, Egino, Bernhart, Rihho, Analo, Amalperht, Nidhart, etc.
 
 ### CAP. LXXXV.-- Commutatio inter Ambrichonem episcopum et Engilpertum comitem.
 
 
-[0941A] {#pl.129.0941a}
+[941A] {#pl.129.941a}
 CAP. LXXXV.-- Commutatio inter Ambrichonem episcopum et Engilpertum comitem.
 Nonnullorum comperiat industria virorum quorumque auribus hujus cartulae injuncta fuerit notitia qualiter Ambricho reverentissimus praesul, et quidam vir honorabilis praestantiae, Engilbertus videlicet comes pro utrarumque utilitate partium commutationem perfecere praesentem. Tradidit namque praedictus Engilbertus comes ad S. Petrum apostolum, sanctumque Dei martyrem Emmerammum de terra arabili jugera LIX in loco Swindpah nuncupato, nihil extra dimittens, quidquid in eodem loco terris, pratis et silvis habere visus est, quin ex integro ad praedictos sanctos contraderet in manum Ambrichonis ven. ep. ejusque advocati Otonis. E contra vero isdem Oto cum licentia Domini sui episcopi tradidit de rebus sanctorum antedictorum, in loco Eholtinga nominato, terrae arabilis jugera XLIX eidem Engilberto venerando comiti in proprium perpetuo possidendum. Testes enim ejusdem traditionis sunt Reginhoh, Cotaperht, Ogo, Hadamar, Willihelm, Askarih, Nidhart, Rodmunt, Irinc, Odalperht, Pern, Erchanperht, Folcpold, Arnimar.
 
 
-[0941B] {#pl.129.0941b}
+[941B] {#pl.129.941b}
 Item commutatio.
 
 
-[0941C] {#pl.129.0941c}
+[941C] {#pl.129.941c}
 Tradidit Engilbertus comes duo mancipia ad S. Emmerammum, id est Liupuni, et Irminhilt. E contra vero Oto cum consensu episcopi Ambrichonis tradidit Wilcozum. Et isti sunt testes: Hadamar, Ogo, Erchanperht, Reginhoh, Cataperht, Willihelm, Item Cotaperht, Patarih, Warmunt, Item Ogo.
 
 ### CAP. LXXXVI.-- Commutatio inter Ambrichonem episcopum et Liupatonem.
@@ -702,63 +701,63 @@ Igitur omnibus notum sit fidelibus, praesentibus scilicet et futuris, quia nobil
 ### CAP. LXXXVII.-- Commutatio inter Ambrichonem episcopum et Gundpaltonem diaconum.
 
 
-[0941D] {#pl.129.0941d}
+[941D] {#pl.129.941d}
 CAP. LXXXVII.-- Commutatio inter Ambrichonem episcopum et Gundpaltonem diaconum.
 Nonnullorum noverit industria fidelium quod Gundpato ven. diaconus traditionem quae capitulo 23 conscripta est secundo firmavit, addens quoque et caetera loca. In praesentia igitur Arnulfi ducis praedictus Gundpato una cum advocato suo Starchando tradidit ad sanctum Emmerammum talem proprietatem qualem habuit ad Quartinaha, et ad Sala et ad Weligam in manum videlicet Hittonis abbatis atque Ekkirici missorum praefati sancti ac venerabilis ep. Ambrichonis. Isti autem sunt testes: Gundram comes, et filius ejus Megingoz, Sigihart, Droant, Willihelm, Hoholt, Lantperht, Rihger, Drudolt, Sigiperht, Eparachar. Witger, Otachar. Einhart, Einhart Pero, Framrih, Karentanus, Glaz, Mirei, Kasiz, Necliuchim, etc.
 
 ### CAP. LXXXVIII.-- Commutatio inter Ambrichonem episcopum et Baldricum.
 
 
-[0942A] {#pl.129.0942a}
+[942A] {#pl.129.942a}
 CAP. LXXXVIII.-- Commutatio inter Ambrichonem episcopum et Baldricum.
 
 
-[0942B] {#pl.129.0942b}
+[942B] {#pl.129.942b}
 Plurimorum cognoscat industria fidelium quia nobilis vir quidam, nomine Baldricus tradidit ad sanctum Dei martyrem Emmerammum proprietatis suae jugera XII in loco Hiltrateschiricha nuncupato in manum videlicet Ambrichonis ven. ep. ejusque vicarii Ogonis. E contra vero idem Ogo cum licentia Domini sui episcopi tradidit praedicto nobili de rebus S. Emmerammi jug. XII juxta montem qui dicitur Paninperc. Isti sunt testes ejusdem traditionis: Askrih, Adalo, Liufo, Plidgoz, Hagano, Erchanperht, Alprih, Oto, Charaf, Hucperht, Eccho, etc. Actum est autem ad Rispah ad convenientiam omnium Bawariorum.
 
 ### CAP. LXXXIX.-- Commutatio inter Ambrichonem episcopum et Altmannum.
 CAP. LXXXIX.-- Commutatio inter Ambrichonem episcopum et Altmannum.
 
 
-[0942C] {#pl.129.0942c}
+[942C] {#pl.129.942c}
 Notitia qualiter ven. episcopus et Altman quidam nobilis convenerunt, concambium inter se perficientes. Tradidit itaque idem nobilis ad S. Emmerammum terrae arabilis jug. XII in loco Rorpah nuncupato, addens etiam jugum unum et pratorum, jugera II pro perficienda commutatione in manum videlicet Ambrichonis venerandi praesulis ejusque advocati, nomine Reginhohi. E contra vero tradidit praedictus advocatus de rebus S. Emmerammi cum licentia Domini sui episcopi jam praefato Altmanno terrae arabilis jug. XII in loco Ratinpah nuncupato. Et ut haec commutatio firmior habeatur placuit duas cartulas, uno tenore conscriptas utrinque continere, et testes subnotare quorum nomina sunt: Ogo, Wago, Isanpero, Wasagrim, Askarih, Ekkirih, Gundheri, Arbo, Chuntilo.
 
 ### CAP. XC.-- Commutatio inter Ambrichonem episcopum et Pernuvinum.
 
 
-[0942D] {#pl.129.0942d}
+[942D] {#pl.129.942d}
 CAP. XC.-- Commutatio inter Ambrichonem episcopum et Pernuvinum.
 Noverit industria omnium fidelium quia Pernuvin quidam nobilis talem proprietatem qualem habuit ad Tuncilingon, tradidit ad sanctum Dei martyrem Emmerammum in manum Ambrichonis ven. ep. ejusque advocati Avonis; id est, terrae arabilis jugera XLVIII, pratorum jug. XV, silvae jug. C, nihil extra dimittens, viis, aquis, pascuis, accessibus et recessibus, quin omnia illuc transfudisset. E contra vero praedictus advocatus cum licentia domini sui episcopi tradidit eidem Pernuvino de rebus S. Emmerammi terrae arabilis jug. XLIII, silvae jug. XXXV, pratorum jug. XV in loco Nisindorf nuncupato. Isti etiam sunt testes ejusdem commutationis: Polo, Engilperht, Reginolf, Fridarih, Erchanperht, item Reginolf, Rihheri, Helfrih, Arnimar, item Erchanperht, Adalperht, Hiltiperht, etc.
 
 ### CAP. XCI.-- Commutatio inter Ambrichonem episcopum et Witagovonem.
 
 
-[0943A] {#pl.129.0943a}
+[943A] {#pl.129.943a}
 CAP. XCI.-- Commutatio inter Ambrichonem episcopum et Witagovonem.
 Notum sit omnibus fidelibus quod quidam nobilis, nomine Witagovo, tradidit ad sanctum Dei martyrem Emmerammum unius prati tres partes rivumque unum ad molam in loco Sempinchova nuncupato, in manum Ambrichonis ven. ep. ejusque advocati Garaharii. E contra vero idem advocatus cum licentia domini sui episcopi tradidit de rebus sancti Emmerammi in eodem loco praedicto nobili in perpetuo possidendum arcam I. Et isti sunt testes: Ogo, Avo, Helfrih et caeteri.
 
 ### CAP. XCII.-- Commutatio inter Ambrichonem episcopum et Swidgarium.
 
 
-[0943B] {#pl.129.0943b}
+[943B] {#pl.129.943b}
 CAP. XCII.-- Commutatio inter Ambrichonem episcopum et Swidgarium.
 Omnium comperiat industria fidelium qualiter subsequens peracta sit commutatio. Tradidit igitur quidam nobilis, nomine Swidger, ad S. Dei martyrem Emmerammum terrae arabilis jugera XLV, et pratorum carrad. III, et frutices ad stirpandas jugera XL juxta locum Puopinga nuncupatum in manum videlicet Ambrichonis ven. ep. et advocati ejus Reginhohi. E contra vero idem advocatus cum licentia domini sui episcopi tradidit de rebus S. Emmerammi praedicto nobili in proprium terrae arabilis jug. XLV, et pratorum carrad. III, et ad evellendas frutices jug. III in loco Beninga nuncupato. Isti quoque sunt testes: Wicram, Ogo, Engilhelm, Cozperht, Giso, Gerhoh, Deotolt, Machelm. Vestitores et revestitores autem sunt praefatus Swidger atque Wicram.
 
 ### CAP. XCIII.-- Commutatio inter Ambrichonem episcopum et Reginhohum.
 
 
-[0943C] {#pl.129.0943c}
+[943C] {#pl.129.943c}
 CAP. XCIII.-- Commutatio inter Ambrichonem episcopum et Reginhohum.
 Notitia qualiter Ambricho reverentissimus praesul, et quidam nobilis, nomine Reginhoh, convenientiam composuere inter se quamlibet peragere commutationem. Tradidit ergo praedictus nobilis ad sanctum Dei martyrem Emmerammum talem proprietatem qualem ad Ellinuvolfesdorf habere visus est, id est, ecclesiam, domum cum curte inter terram arabilem, et prata, atque silvam hobas IV, deessentibus duobus tantum jugeribus, et quidquid in eodem loco habuit, ad supradictum sanctum contradidit in manum Ambrichonis ven. ep. ejusque advocati al. Reginhohi. E contra idem advocatus cum licentia domini sui ep. tradidit de rebus S. Emmerammi jam dicto nobili, nomine Reginhoho, ecclesiam, domum cum curte in terra arabili, ac pratis atque silva, totidem hobas jure perpetuo possidendum in loco Heikkinga nuncupato. Isti autem sunt testes per aures tracti: Isanpero, Wago, Wasagrim, Ekkirih, Eparachar, Sigipreth, Cauzo, Rihpold Nidhart, Rodmunt, Warmunt, Tato, Arbo, Gundheri, Adalpold, Ogo, Rafolt, Gemmunt, Oto, Liuthart.
 
 ### CAP. XCIV.-- Commutatio inter Ambrichonem episcopum et Hattonem.
 
 
-[0943D] {#pl.129.0943d}
+[943D] {#pl.129.943d}
 CAP. XCIV.-- Commutatio inter Ambrichonem episcopum et Hattonem.
 
 
-[0944A] {#pl.129.0944a}
+[944A] {#pl.129.944a}
 Noverit industria omnium fidelium qualiter praesens peracta sit commutatio. Tradidit ergo Elfricus advocatus Ambrichonis ven. ep. Hattoni cuidam viro de rebus S. Emmerammi, ipso episcopo consentiente, cujuslibet areae partem unam in loco Iniringa nuncupato. E contra vero idem Hatto tradidit ad sanctum Dei martyrem Emmerammum in manum videlicet Ambrichonis ep. ejusque advocati Elfrici terrae arabilis partes duas in eodem loco.
 Item alia commutatio in eodem die Wolfhohi.
 Tradidit igitur Wolfhoh una cum advocato suo Helfrico in supradicto loco cujusdam areae partem unam ad S. Emmerammum. E contra vero Hiltipero quidam nobilis tradidit eidem Wolfhoho de beneficio suo quod habuit ad Iniringa Ambrichone ep. permittente terrae arabilis duas partes. Et isti sunt testes: Helfrih, Avo, Waltunc, Strupo, Fastmot, Unlaz, Wetti, Wirot, Meginhoh, et caeteri.
@@ -766,35 +765,35 @@ Tradidit igitur Wolfhoh una cum advocato suo Helfrico in supradicto loco cujusda
 ### CAP. XCV.-- Commutatio inter Ambrichonem episcopum et Waldgarium.
 
 
-[0944B] {#pl.129.0944b}
+[944B] {#pl.129.944b}
 CAP. XCV.-- Commutatio inter Ambrichonem episcopum et Waldgarium.
 Notum cunctis fidelibus fiat quia Waldgarius quidam nobilis tradidit ad S. Emmerammum jug. I in loco Mezinga nuncupato in manum Ambrichonis ven. episc. ejusque advocati Otonis. E contra vero idem advocatus cum licentia domini sui episcopi tradidit de rebus S. Emmerammi praedicto Waldgario in eodem loco tertiam partem areae unius. Et isti sunt testes per aures tracti: Lantfrid, Wicram, Hadamar, Engilhelm, etc.
 
 ### CAP. XCVI.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 
 
-[0944C] {#pl.129.0944c}
+[944C] {#pl.129.944c}
 CAP. XCVI.-- Commutatio inter Ambrichonem episcopum et Altoldum diaconum.
 Quoniam nimium fructuosa inter mortales jam olim consuetudo inoleverat commutandi videlicet quasdam res pro utrarum utilitate partium; praecellentissima regum sanxit clementia inter ecclesiasticarum rerum facultates licenter idem fieri et usque ad quinque hobarum supplementum cum cartulis ac testibus ita constare. Proinde igitur quidam nobilis, venerabilis scilicet diaconus, nomine Altoltus, tradidit ad S. Petrum apostolum sanctumque Dei martyrem Emmerammum talem proprietatem qualem habuit ad Gartheringon, et ad Haninchova et ad Atinga, in domibus, curtis, horreis, pomeriis, terris, pratis, silvis, pascuis, aquis, aquarumve decursibus, nihil extradimittens quin ex integro ad praedictos sanctos transfudisset, in manum Ambrichonis ven. ep., ejusque advocati Gundberti atque Ogonis vicedomini. E contra vero praefatus advocatus, nomine Gundbertus, una cum domino suo episcopo tradidit de rebus S. Petri et S. Emmerammi eidem ven. diacono Altolto in proprium perpetualiter possidendum quidquid habere visus est ad Munolfinga, aedificiis, terris, pratis, silvis, pascuis, aquis aquarumque decursibus. Et isti sunt testes auribus tracti: Herrant, Askarih, Ambricho, Albrih, Pernhart, Epoho, Engilperht, Avo, Strupo, Karaheri, Hungis, Salomon, Cotaperht, Irmperht, Gerperht, etc. Vestitor autem Albricus. Actum est coram Engildeone comite ad Reganespure.
 
 ### CAP. XCVII.-- Commutatio inter Ambrichonem episcopum et Ehamarum et Helmpertum.
 
 
-[0945A] {#pl.129.0945a}
+[945A] {#pl.129.945a}
 CAP. XCVII.-- Commutatio inter Ambrichonem episcopum et Ehamarum et Helmpertum.
 Cunctis patescat fidelibus quia nobilis quidam Ehamarus videlicet et frater ejus Helmpertus tradiderunt ad S. Emmerammum quidquid proprietatis habuerunt ad Atinga in manum Ambrichonis ven. ep. ejusque advocati Wicrammi, ea videlicet ratione: ut uterque eorum suam uxorem et filios quae sunt mancipia S. Emmerammi, id est, Herosta, Chuonrat, Wasa, Cotahilt, Deotfrit, Gozlind, simul cum proprietate possideat usque ad obitum suum. Post vero omnia revertantur ad praedictum sanctum. Et isti sunt testes: Adalhun, Nanzo, Hiltigoz, Gozpreht, Helfrih, Engilhelm, Eparachar, Ellinpoto.
 
 ### CAP. XCVIII.-- Commutatio inter Ambrichonem episcopum et Engildeonem comitem.
 
 
-[0945B] {#pl.129.0945b}
+[945B] {#pl.129.945b}
 CAP. XCVIII.-- Commutatio inter Ambrichonem episcopum et Engildeonem comitem.
 Omnium industria fidelium comperiat congruentiam commutationis quam ven. ep. Ambricho atque Engildeo comes in invicem perfecerunt. Quidquid igitur Engildeo praedictus comes habere visus est ad Stupinga ad comitium suum pertinentis, id est, areis, terris cultis et incultis, pratis, pascuis, silvis, Atto advocatus suus totum contradidit ad S. Emmerammum, ipso comite jubente, in manum videlicet Ambrichonis ven. ep. ejusque advocati Herrandi. E contra vero idem Herrandus cum licentia domini sui episcopi tradidit praedicto comiti de rebus S. Emmerammi quidquid Ambricho ep. providit ad Elisindorf, id est tria mancipia et domum cum curte, cum omnibus appendiciis ejus, Actum est autem ad Reganespunc in praesentia praenominati episcopi atque comitis. Vestitor quoque fuit Atto; revestitores vero fuere Owart presbyter et Gundhart.
 
 ### CAP. XCIX.-- Traditio Polonis.
 
 
-[0945C] {#pl.129.0945c}
+[945C] {#pl.129.945c}
 CAP. XCIX.-- Traditio Polonis.
 Polo tradidit Ambrichoni ven. episc. quemdam servum, nomine Adalfridum, in proprio possidendum. Et isti sunt testes: Albrih, Pald, Sigifrid, Raffolt, Sonperht, Ratolt, Lantpero.
 
@@ -805,60 +804,60 @@ Notum sit omnibus fidelibus quia nobilis quidam, nomine Hartuvigus, tradidit ad 
 ### CAP. CI.-- Commutatio inter Ambrichonem episcopum et Engilhardum.
 
 
-[0945D] {#pl.129.0945d}
+[945D] {#pl.129.945d}
 CAP. CI.-- Commutatio inter Ambrichonem episcopum et Engilhardum.
 Notum sit omnibus fidelibus quia nobilis quidam, nomine Engilhart, tradidit ad S. Emmerammum terrae arabilis agrum I et pratorum carrad. II loco Sempinchova nuncupato. E contra vero Strupo advocatus jubente domino suo Ambrichone ep. tradidit praedicto nobili in eodem loco aream I. Et isti sunt testes: Sindperht, Pernhart, Hartuvic, Avo, Gozperht, Wicram, et reliqui.
 
 ### CAP. CII.-- Commutatio inter Ambrichonem episcopum et Helfricum.
 
 
-[0946A] {#pl.129.0946a}
+[946A] {#pl.129.946a}
 CAP. CII.-- Commutatio inter Ambrichonem episcopum et Helfricum.
 Utilis valde et nimium fructuosa olim inter homines inoleverat consuetudo commutandi videlicet quasdam res ob utrarumque opportunitatem partium. Id itaque quidam vir nobilis, nomine Helfrih, ejusque conjux Hiltisnot recolentes tradiderunt ad S. Emmerammum talem proprietatem qualem illa ad Chaparussa habuit. Statim vero relinquentes ad praedictum sanctum; et fuit Avo fidejussor atque vestitor. E contra vero Ambricho ven. ep. et supradictus Avo advocatus suus qui hanc traditionem receperunt, de rebus S. Emmerammi tradiderunt eidem Helfrico ac illius conjugi beneficium quale ipse Helfrih ad Sempinchova habuit, ea scilicet ratione, ut si unus eorum vita decederet, alter possideret usque ad obitum suum; post vero, redigatur ad pristinum locum. Sunt autem testes auribus tracti Egilperht comes, Odalperht, Bernhart, Egilperht, Askarih, Erchanperht, Hungis, Irmperht.
 
 ### CAP. CIII.-- Commutatio inter Ambrichonem episcopum et Ogonem.
 
 
-[0946B] {#pl.129.0946b}
+[946B] {#pl.129.946b}
 CAP. CIII.-- Commutatio inter Ambrichonem episcopum et Ogonem.
 Quoniam regalium auctoritas institutionum concambiorum congruentias in ecclesiasticis rebus fieri permisit, nobilis quidam, nomine Ogo, quin et idipsum frequentaret minime praetermittere distulit. Tradidit igitur praedictus vir nobilis Ogo ad S. Petrum sanctumque Dei martyrem Emmerammum talem proprietatem qualem visus est habere ad Samotinga, id est, de silva jugera CXL, et ad Haholstat de silva jugera XXX, et ad Sempinchova terrae arabilis jugera X, et mancipia VII, id est: Perehtuni, Dechila, Perehtuni, Perehtsuvinto, Germunt, Rodmunt, Wolfpurc, in manum videlicet Ambrichonis ven. ep, advocatorumque ejus Gundperti, Herrandi. E contra vero idem Cundpertus atque Herrandus tradiderunt de rebus S. Emmerammi ante nominato Ogoni, Ambrichone ep. consentiente ad Eskinhart areas II et quidquid ad easdem pertinuit, terris, pratis, silvis, aquis, aquarumque decursibus et caeteris omnibus,, et mancipia VII, id est: Ellinpurc, Wolfpirc, Pazrih, Weidherii, Reginolt, Walttrut, Hiltrud. Nihil extra dimittentes, quin ex integro eidem Ogoni contraderent in possessionem perpetuam. Et isti sunt testes: Folrat, Waltrih, Albrih, Perehtolt, Rodker, Salacho, Wolfmunt, Ambricho, Rodperht; Trogo, Perehtolt, Otperht, Perehtrih, Durinc, Teor, Avo, Strupo, Heripold, Lantfrid, Oto, Amalperht Marcho, Gundhart, Adalrih, Erchanperht.
 
 ### CAP. CIV.-- Commutatio inter Ambrichonem episcopum et Engilscalchum.
 
 
-[0946D] {#pl.129.0946d}
+[946D] {#pl.129.946d}
 CAP. CIV.-- Commutatio inter Ambrichonem episcopum et Engilscalchum.
 Notum sit omnibus sanctae Dei Ecclesiae fidelibus quia nobilis quidam, nomine Engilscalh, tradidit ad S. Emmerammum terrae arabilis jugera V ad Popinga in manum videlicet Ambrichonis ven. ep. ejusque advocati Wicrammi. E contra vero idem Wicrammus tradidit de rebus S. Emmerammi consentiente domino suo episcopo praedicto nobili Engilscalcho terrae arabilis jug. IV et dimidium ad Pilinga in proprium perpetualiter habendum. Et ut haec commutatio firmior habeatur et a posteris melius credatur placuit duas cartulas uno tenore scriptas exhibere.
 
 ### CAP. CV.-- Commutatio inter Ambrichonem episcopum et Chunipertum comitem.
 
 
-[0947A] {#pl.129.0947a}
+[947A] {#pl.129.947a}
 CAP. CV.-- Commutatio inter Ambrichonem episcopum et Chunipertum comitem.
 Haec igitur commutatio inter Ambrichonem ep. et Chunipertum comitem facta est. Nam Chunipertus comes dedit ad S. Emmerammum terrae arabilis jug. VI de rebus beneficii sui ad Atinga. Et missi ejus id ad perficiendum fuerunt Engilscalh et Hiltimar, et Willihelm. E contra vero Ambricho ven. ep. dedit Chuniperto comiti in eodem loco totidem jugera terrae arabilis; et missi ejus fuerunt Lio presbyter, et Wicram atque Deotfrid hoc ad perficiendum. Ut verius firmiusque credatur duas cartas pari tenore scriptas placuit exhibere.
 
 ### CAP. CVI.-- Commutatio inter Ambrichonem episcopum et Wicpertum.
 
 
-[0947B] {#pl.129.0947b}
+[947B] {#pl.129.947b}
 CAP. CVI.-- Commutatio inter Ambrichonem episcopum et Wicpertum.
 Notum sit omnibus in Christo fidelibus quia vir quidam nobilis, nomine Wicperht, tradidit ad S. Emmerammum ad Mulihusun pratorum jugera V cum fruticibus evellendis in manum videlicet Ambrichonis ven. ep. ejusque advocati Heripoldi. E contra vero idem Heripoldus tradidit de rebus S. Emmerammi consentiente domino suo ep. praedicto viro Wicperto in eodem loco pratorum totidem jugera perpetualiter habendum. Et ut haec commutatio firmior habeatur et a posteris melius credatur, placuit duas chartas scriptas et testes adhibere quorum nomina sunt haec: Liutperht, Wolf, Schilpunc, Engilperht, Eckihart, Ratpot, Nidhart, Otperht, Lantperht, Isanparto, Perehart.
 
 ### CAP. CVII.-- Commutatio inter Ambrichonem episcopum et Otgisum presbyterum.
 
 
-[0947C] {#pl.129.0947c}
+[947C] {#pl.129.947c}
 CAP. CVII.-- Commutatio inter Ambrichonem episcopum et Otgisum presbyterum.
 Divina instituente gratia tradidit quidam nobilis venerabilis videlicet presbyter nomine Otkis, ad S. Petrum, sanctumque Emmerammum proprietatem suam qualem habuit ad Illinchovum, in manum scilicet Ambrichonis ven. ep. ejusque advocati Struponis, nihil extra dimittens quin ex integro illuc transfunderet atque laxaret. E contra vero Ambricho praefatus episcopus atque suus advocatus Strupo tradiderunt de rebus praedictorum sanctorum in eodem loco illam casam in australi parte consistentem, id est: Herimarinchova cum terris, pratis, et nemore, et cum omnibus illuc pertinentibus Otkiso presbytero in proprium usque ad obitum suum; postea vero redigantur ad pristinum locum. Et isti sunt testes: Gozpold, Herrant, Heripold, Gundperht, Albrih, Rupo, Witker, Ascrih.
 
 ### CAP. CVIII.-- Commutatio inter Ambrichonem episcopum et Helmpertum.
 
 
-[0948A] {#pl.129.0948a}
+[948A] {#pl.129.948a}
 CAP. CVIII.-- Commutatio inter Ambrichonem episcopum et Helmpertum.
 
 
-[0948B] {#pl.129.0948b}
+[948B] {#pl.129.948b}
 Notum sit omnibus sanctae Dei Ecclesiae fidelibus quia nobilis quidam, nomine Helmperht, tradidit ad sanctum Emmerammum quidquid habuit ad Dorniginpah, in manum videlicet Ambrichonis ven. ep. ejusque advocati Antarpoti. E contra vero idem Antarpot tradidit de rebus S. Emmerammi, consentiente domino suo ep., praedicto nobili Helmperto ad Wolfratinchofun quidquid ibi habuit in proprium perpetualiter habendum. Et isti sunt testes: Adalrih, Avo, Strupo, Reginolt, Eparhart, Ascrih, Rupo, Folchrat, Erchanperht.
 
 ### CAP. CIX.-- Commutatio inter Ambrichonem episcopum et Adalricum.
@@ -866,7 +865,7 @@ CAP. CIX.-- Commutatio inter Ambrichonem episcopum et Adalricum.
 Notum sit omnibus fidelibus sanctae Dei Ecclesiae quia nobis quidam nomine Adalrih tradidit ad sanctum Petrum sanctumque Dei martyrem Emmerammum ad Fetarah cum culta terra et inculta jugera c. E contra vero tradidit Antarpot cum licentia Ambrichonis ep. de rebus S. Petri et S. Emmerammi supradicto Adalrico prope Niwinhusun jugera XXX. Et isti sunt testes: Avo, Strupo, Gundperht, Reginolf, Rupo, Erchanperht, Eparhart.
 
 
-[0948C] {#pl.129.0948c}
+[948C] {#pl.129.948c}
 Explicit Liber I.
 
 ### LIBER SECUNDUS.
@@ -875,41 +874,41 @@ LIBER SECUNDUS.
 ### CAP. I.-- Commutatio inter Ambrichonem episcopum et Unlazum.
 
 
-[0947] {#pl.129.0947}
+[947] {#pl.129.947}
 CAP. I.-- Commutatio inter Ambrichonem episcopum et Unlazum.
 
 
-[0947D] {#pl.129.0947d}
+[947D] {#pl.129.947d}
 Cognoscat igitur omnium industria fidelium praesentium videlicet et futurorum quia quidam nobilis, nomine Unlaz, tradidit ad S. Emmerammum talem proprietatem qualem habuit ad Erilingun, id est, areas V, domos V, horrea V, agrorum et pratorum hobas VII, nihil extra dimittens quin ex integro ad supradictum sanctum transfudisset in manum videlicet Ambrichonis ven. ep. ejusque advocati Askarici. E contra vero idem Askaricus, consentiente domino suo episcopo, tradidit de rebus S. Emmerammi praedicto nobili Unlazo ad Wilhsin ecclesiam, casam cum curte, horreum I hohas IV mancipia V in proprium habendum. Testes quorum nomina sunt: Nordpold, Adalfrid, Zeizilo, Rattrud, Deotflat.
 
 ### CAP. II.-- Commutatio inter Ambrichonem episcopum et Ouvardum presbyt.
 
 
-[0948D] {#pl.129.0948d}
+[948D] {#pl.129.948d}
 CAP. II.-- Commutatio inter Ambrichonem episcopum et Ouvardum presbyt.
 Plurimorum igitur industria comperiat qualiter ven. quidam presbyter, nomine Owardus, commutationem congruam peregit. Praedictus namque presbyter tradidit ad S. Petrum sanctumque martyrem Emmerammum talem proprietatem qualem ad Stupinga visus est habere; id est, in terra arabili, et silva, et prato hobas III et jug. XX, casam cum curte, horreum quoque atque pomoerium, nihil extra dimittens terris, pratis, pascuis, aquis, aquarumque decursibus, exitibus et reditibus quin ex integro illuc transfudisset in manum videlicet Ambrichonis ven. ep. advocatorumque ejus Herrandi atque Gundoberti. E contra vero Herrandus, atque Gundobertus, consentiente Domino suo ep., tradiderunt de rebus S. Emmerammi bis praedicto Owardo in proprium perpetualiter habendum ad Tagaratinga ecclesiam I, casam cum curte, horreum quoque, atque pomarium, hobas III cum omnibus appendiciis earum. Et isti sunt testes: Hadamar, Plidger, Leopanto, Lantfrid, Chreftinc, Waltrih, Albrih, Perehtolt, Schilpunc, Durinc, Isanperht, Reiginperht, Ruodhart, Heimo, Eparolf, Strupo. Vestitores et revestitores sunt Herrandus, atque Gundbertus atque Epatolfus. Actum ad Reganaspurc coram Engildeone comite. Anno Domini 888.
 
 ### CAP. III.-- Commutatio inter Ambrichonem episcopum et Rafoldum atque Truhmannum.
 
 
-[0949A] {#pl.129.0949a}
+[949A] {#pl.129.949a}
 CAP. III.-- Commutatio inter Ambrichonem episcopum et Rafoldum atque Truhmannum.
 
 
-[0949B] {#pl.129.0949b}
+[949B] {#pl.129.949b}
 Notum sit omnibus fidelibus quia nobilis quidam, Rafolt videlicet atque Truhman, uterini fratres, tradiderunt ad S. Petrum sanctumque Dei martyrem Emmerammum tales proprietates quales ad Stupinga habuerunt, nihil extra dimittentes aedificiis, terris, pratis, pascuis, silvis, aquis, viis, quin ex integro ad praedictos sanctos contraderent, in manum videlicet Ambrichonis ven. ep. ejusque advocati Gundeberti. E contra vero idem advocatus consentiente Domino suo ep. tradidit de rebus S. Emmerammi ad Punninhart praefatis nobilibus casam cum curte, et horreum, et hobam I, et insuper eidem Truhmanno unius areae partem I, et terrae arabilis jug. III, et de pratis carrad. I in perpetuam possessionem. Et isti sunt testes: Avo, Strupo, Durinchart, Machelm, Askarih, Folrat, Riphold, Adalrih, Waltrih, etc.
 
 ### CAP. IV.-- Commutatio inter Ambrichonem episcopum et Liutbertum.
 
 
-[0949C] {#pl.129.0949c}
+[949C] {#pl.129.949c}
 CAP. IV.-- Commutatio inter Ambrichonem episcopum et Liutbertum.
 Notum sit omnibus sanctae Dei Ecclesiae fidelibus quia nobilis quidam nomine Liutperht, tradidit ad S. Emmerammum de silva jug. LXX in loco Tucilinga nuncupato in manum videlicet Ambrich. ven. ep. ejusque advocati Gundberti. E contra vere Gundbertus, consentiente Domino suo ep., tradidit eidem Liutperto in eodem loco de silva jug. L in proprium perpetualiter habendum. Et isti sunt testes Durinchrat, Eparhart, Gammo, Pirihtilo, Ratolt, Pald, Lantepero.
 
 ### CAP. V.-- Commutatio inter Ambrich episcopum et Fries.
 
 
-[0949D] {#pl.129.0949d}
+[949D] {#pl.129.949d}
 CAP. V.-- Commutatio inter Ambrich episcopum et Fries.
 Comperiant omnes fideles quia Fries quidam nobilis tradidit ad S. Emmerammum ad Geilunaspah pratorum jug. III in manum Ambrichonis ven. ep. ejusque advocati Eparhardi. E contra vero idem Eparhardus cum licentia episcopi tradidit praedicto nobili pratorum jug. II ad Guttinga in proprium habendum. Et isti sunt testes: Helfrih, Rafolt, Adalhun, Hiltipero.
 
@@ -917,7 +916,7 @@ Comperiant omnes fideles quia Fries quidam nobilis tradidit ad S. Emmerammum ad 
 CAP. VI.-- Commutatio inter Ambrichonem et Wolfpertum.
 
 
-[0950A] {#pl.129.0950a}
+[950A] {#pl.129.950a}
 Cunctis patefiat fidelibus quia nobilis quidam, nomine Vuolfperht, tradidit ad S. Emmerammum suum proprium servum Anthelmum et terrae arabilis jugera X ad Snudinga in manum videlicet Ambrichonis ven. ep. ejusque advocati Adalberti. E contra vero idem Adalbertus, consentiente domino suo episcopo, tradidit de rebus S. Emmerammi praedicto nobili Wolfberto ibidem ad Snudinga unum servum, nomine Gebaradum, et terrae arabilis jugera X. Et isti sunt testes: Pernhart, Antarpot, Avo, Herrant, Gundpert, Erchanperht.
 
 ### CAP. VII.-- Complacitatio inter Ambrichonem episcopum et Hittonem abbatem.
@@ -927,14 +926,14 @@ Per cartulam quae videlicet aperte ac veraciter nonnullorum inseratur auribus fi
 ### CAP. VIII.-- Commutatio inter episcopum Ambrichonem et regem.
 
 
-[0950C] {#pl.129.0950c}
+[950C] {#pl.129.950c}
 CAP. VIII.-- Commutatio inter episcopum Ambrichonem et regem.
 Ista mancipia sunt in potestate Ambrichonis episcopi: Emhilt, Appa, Rihholf, Rato, Engilhilt et filia ejus Rihhilt, et Rihmot, Engilmar, Hiltisnot. E contra vero sunt in regis potestate ad Ergoltinga Gerni, Dultin, Gundhelm, Engilpero, Machelm, Regindrud, Elisa, Emhilt, Gerni, Ermpold, Ellinhilt, Liupila, Rihhilt, Rahhila, Reginolf Perehtgunto, Reginhilt, Pecchilt.
 
 ### CAP. IX.-- Commutatio inter Ambrichonem episcopum et Engilpertum comitem.
 
 
-[0950D] {#pl.129.0950d}
+[950D] {#pl.129.950d}
 CAP. IX.-- Commutatio inter Ambrichonem episcopum et Engilpertum comitem.
 Notum sit omnibus fidelibus quia Engilpertus comes tradidit ad S. Emmerammum mancipia III, id est: Alblind et filii ejus II in manum Ambrichonis et advocati ejus Polonis, ea videlicet ratione: ut Erfonem servum S. Emmerammi in proprium possideat usque ad obitum suum et uxoris suae. Et isti sunt testes: Engilscalch, Pernhart, Erchanperht, Rafolt, Heripold, etc.
 
@@ -942,7 +941,7 @@ Notum sit omnibus fidelibus quia Engilpertus comes tradidit ad S. Emmerammum man
 CAP. X.-- Commutatio inter Ambrichonem episcopum et Reginharium.
 
 
-[0951A] {#pl.129.0951a}
+[951A] {#pl.129.951a}
 Comperiat omnium industria fidelium quod Reginheri tradidit ad S. Emmerammum duas partes jugeris unius in manum Adalpoli ad Cholinpah. E contra vero idem Adalpold cum licentia domini sui Ambrichonis ep. tradidit de beneficio suo in eodem loco praedicto Reginhario tertiam partem jugeris unius. Et isti sunt testes: Reginhoh, Albrih, Rihpold, Folcrat, Gerhelm, etc.
 
 ### CAP. XI.-- Commutatio inter Ambrichonem episcopum et Pataricum.
@@ -952,43 +951,43 @@ Cognoscat industria omnium fidelium quia Patarih quidam nobilis tradidit ad S. E
 ### CAP. XII.-- Traditio Rodharii, et quasi cujusdam complacitatio Stomachi inter Ambrichonem ep. et Rodharium.
 
 
-[0951B] {#pl.129.0951b}
+[951B] {#pl.129.951b}
 CAP. XII.-- Traditio Rodharii, et quasi cujusdam complacitatio Stomachi inter Ambrichonem ep. et Rodharium.
 Cognoscat omnis Ecclesiae Dei beatissimus ordo qualiter quidam nobilis, nomine Rodheri, de aeterna sibi prospiciens remuneratione praesentique consulens necessitati tradidit ad S. martyrem Emmerammum quidquid in villa Samutinga nuncupata proprietatis visus est habere in mancipiis quorum nomina sunt haec: Tiso, Albuvar, Sigifrit et filii ejus, in aedificiis, et terris cultis et incultis, aqua, silva, viis et inviis, exceptis tribus solummodo mancipiis unoque vili nemore aliunde conquisito, ven. ep. Ambrichone hanc traditionem suscipiente, advocato ejus Gundberto, ea scilicet ratione: ut e contra tres mansos de rebus supradicti sancti cum redditibus acciperet, et per singulos annos, donec in hac fragili vita viveret, vestimentum deorsum textum I et cam., cubitos XVI habens in longitudine, camisam quoque et cottum similiter I, de vino carad. I, id est, situlas XXX, farinae mod. X, pracial. II. Frisking. IV duas [vervecinas] berbecinas, duas autem reliquas porcinas, singulas singulis appretiatas tremissis, et ut haec omnia pariter cum illa tradita haereditate suo usui servientia suoque juri cedentia, dum viveret, firmiter obtineret complacitavit. Et si vel episcoporum quispiam, vel etiam eorum familiarium horum quippiam subtrahere aut infringere conetur et perfecerit, ille nominatus Rodheri suae proprietatis liberam haberet potestatem vertere quo libuerit. Sed et testium quoque Norico more per aures tractorum nomina cerni licet in praesenti: Hadamar, Wago, Unlaz, Avo, Strupo, Ambricho, Rupo, Durinchart, Eparhart, Ilpunc, Wetti, Strupo, Rihhad, Herirat, Rodhart, Lantpero. Haec est secunda traditio. Et hi sunt testes: Herrant, Strupo, Rihpold, Karaheri, Eparahchar, Petilo, Adalhun, Unolz, Deotperht.
 
 
-[0951D] {#pl.129.0951d}
+[951D] {#pl.129.951d}
 Actum est autem anno Arnulfi regis secundo VII Kalendarum Martialium in loco qui vocatur Menzinpah, praesentibus autem monachis canonicisque quam plurimis, id est: Rodolto sancti martyris Emmerammi coenobitarum praeposito, Deotperto custode sacrorum et monacho, Tutone monacho et diacono, Erimperto presbytero et canonicorum praeposito, Reginone diacono, Erminoldo presbytero, Perideone presbyt., Enolto presbytero, Wihgozo diac., Wolfhelmo diac., Mahthario subdiacono, Harperto subdiac., Deotmunt subd., Wolfolto diac., Attone subd., Wolfrato subdiacano.
 
 ### CAP. XIII.-- Commutatio inter Ambrichonem episcopum et Pernvuinum.
 
 
-[0952A] {#pl.129.0952a}
+[952A] {#pl.129.952a}
 CAP. XIII.-- Commutatio inter Ambrichonem episcopum et Pernvuinum.
 Cunctorum comperiat industria fidelium praesentium scilicet in sancta Ecclesia et futurorum qualiter concambium praesens perageretur. Tradidit namque quidam nobilis vir, nomine Pervum, ad S. Petrum sanctumque Emmerammum in locis Hittinchoba et Dentichoba nuncupatis proprietatis suae ac conjugis suae inter terram arabilem, et prata atque silvam jugera CXCIV in manum videlicet Ambrichonis ven. ep. ejusque advocati Gundberti. E contra vero praefatus episcopus atque Gundbertus cum consensu monachorum et canonicorum tradiderunt de rebus praedictorum sanctorum eidem Pernwino et conjugi suae ad Puningon casam cum curte, ecclesiam quoque cum omnibus appendiciis suis, et terrae arabilis, ac pratorum atque silvae jugera CLXXXIII in proprium perpetualiter habendum. Et ut haec commutatio firmior habeatur placuit duas cartulas pari tenore conscriptas et auribus testes trahere. Hi sunt Erchanperht, Ambricho, Sigifrid, Ratolt, Hitto, Salacho, Eparhart, etc. Vestitor et revestitor Albrih fuit.
 
 ### CAP. XIV.-- Commutatio inter Ambrichonem episcopum et Otonem.
 
 
-[0952C] {#pl.129.0952c}
+[952C] {#pl.129.952c}
 CAP. XIV.-- Commutatio inter Ambrichonem episcopum et Otonem.
 Oto quidam nobilis tradidit ad S. Emmerammum talem proprietatem qualem habuit ad Swindpah in manum Ambrichonis ven. ep. et advocati ejus Reginhohi contra solidos LX. Et isti sunt testes: Engilscalch, Westargowo, Gerperht, Ocgo, Cundachar, Nidhart, Rihpold, Eparachar, Azo, Pero, Perideo, Chuniperht, Helfrih, Erchanperht, Albrih, Ambricho, Racholf, Willihelm, Rodolf, Strupo, Adalperht.
 
 ### CAP. XV.-- Commutatio inter Ambrichonem episcopum et Hardpertum.
 
 
-[0952D] {#pl.129.0952d}
+[952D] {#pl.129.952d}
 CAP. XV.-- Commutatio inter Ambrichonem episcopum et Hardpertum.
 Multorum comperiat industria fidelium qualiter subsequentis complacitatio traditionis perficeretur. Tradidit namque quidam manu missus liber, nomine Hartbertus, videlicet subdiaconus proprietatem suam ad S. Petrum sanctumque Dei martyrem Emmerammum quam habere visus est ad Folinchova, terris, pratis, pascuis, viis et inviis, et ad Rogkinga de silva jug. VII, nihil extra dimittens, quidquid in his locis habuit, quin ex integro ad praedictos sanctos contraderet in manum videlicet Ambrichonis ven. ep. ejusque advocati Gundberti. E contra vero idem advocatus consentiente domino suo episcopo tradidit praefato Hartberto illud beneficium ad Eigilstat cum omnibus appendiciis suis, ea videlicet ratione: quatenus idem Hartbertus et unus proximorum suorum post ipsum usque ad obitum suum firmiter possideat illud beneficium in proprium, ac postea ad suprascriptos sanctos pertineat. Et isti sunt testes: Hadamar, Plidker, Reginpold, Albrih, Reccho, Motmunt, Isanperht, Perehtolt, et caeteri quam plurimi. Actum est ad Weltinpurc, consentientibus canonicis, Ermperto presbytero, Germundo presb., Reginone diacono, Rodolfo presbytero et monacho, Deotperto presbytero et monacho, Tutone diacono et monacho, et caeteris omnibus.
 
 ### CAP. XVI.-- Commutatio inter Hiltigardam et Richolfum presbyterum.
 
 
-[0953A] {#pl.129.0953a}
+[953A] {#pl.129.953a}
 CAP. XVI.-- Commutatio inter Hiltigardam et Richolfum presbyterum.
 
 
-[0953B] {#pl.129.0953b}
+[953B] {#pl.129.953b}
 Notum sit omnibus fidelibus quia Witagowo advocatus Hiltigardae tradidit aream unam Rihholfo presb. de rebus Sanctae Mariae inferioris monasterii in loco qui dicitur Pah consentiente domina Hiltigarda. E contra vero idem Rihholf presbyt. ejusque advocatus Sindpertus cum licentia Ambrichonis venep. tradiderunt Witagowoni terrae arabilis duas partes in eodem loco. Et isti sunt testes: Adolf, Penhart, Helfrih, Cundfrid, Ardwit, Sindperht, Hunrih, Geilolf, Willipato, Hiltiperht, Ekkihart, etc.
 
 ### CAP. XVII.-- Commutatio inter Ambrichonem episcopum et Engilscalchum.
@@ -998,11 +997,11 @@ Noverit omnium solertia fidelium quia nobilis quidam, nomine Engilscalch, tradid
 ### CAP. XVIII.-- Commutatio inter Ambrichonem episcopum et Hiltiperonem.
 
 
-[0953C] {#pl.129.0953c}
+[953C] {#pl.129.953c}
 CAP. XVIII.-- Commutatio inter Ambrichonem episcopum et Hiltiperonem.
 
 
-[0953D] {#pl.129.0953d}
+[953D] {#pl.129.953d}
 Notum sit quia quidam nobilis, nomine Hiltipero, tradidit ad S. Emmerammum agrum I ad Rodrantinchova. E contra vero advocatus Helfricus cum consensu domini sui ep. Ambrichonis tradidit praedicto nobili in eodem loco agrum I in proprium habendum. Et isti sunt testes: Waltunc, Avo, Strupo, Wetti, item Strupo, Lantperht.
 
 ### CAP. XIX.-- Commutatio inter Ambrichonem episcopum et Lantfridum.
@@ -1012,45 +1011,45 @@ Notum sit omnibus sanctae Dei Ecclesiae fidelibus quia nobilis quidam, nomine La
 ### CAP. XX.-- Commutatio inter Ambrichonem episcopum et Atonem.
 
 
-[0954A] {#pl.129.0954a}
+[954A] {#pl.129.954a}
 CAP. XX.-- Commutatio inter Ambrichonem episcopum et Atonem.
 Patescat igitur omnibus fidelibus quia nobilis quidam, nomine Ato, tradidit ad S. Petrum sanctumque Emmerammum de terra arabili jugera XI in loco Samutinga nuncupato in manum videlicet Ambrichonis ven. ep. ejusque advocati Hadamari. E contra vero idem advocatus, jubente et consentiente praedicto episcopo, tradidit jam dicto nobili Atoni de rebus supra nominatorum sanctorum ad Zeizinchova terrae arabilis jug. X in proprium jure perpetuo possidendum. Et ut haec commutatio firmior habeatur veriusque credatur, placuit duas chartulas pari tenore scriptas exhibere, et testes adhibere quorum nomina sunt: Pernhart, Strupo, Erchanperht, Helfrih, Ambricho, Sigifrid, Hitto, Folcrat, Wetti, item Strupo, Ratolt, Mezzi, etc.
 
 ### CAP. XXI.-- Commutatio inter Ambrichonem episcopum et Eigil.
 
 
-[0954B] {#pl.129.0954b}
+[954B] {#pl.129.954b}
 CAP. XXI.-- Commutatio inter Ambrichonem episcopum et Eigil.
 Omnibus sanctae Dei Ecclesiae fidelibus notum sit quia Eigil quidam nobilis tradidit ad S. Petrum sanctumque Dei martyrem Emmerammum talem proprietatem qualem ad Chaparussa habuit aedificiis, territoriis, viis, et inviis, nihil extra dimittens quin ex integro illuc transfunderet in manum videlicet Ambrichonis vener. ep. ejusque advocati Adalrici. E contra vero idem Adalricus, consentiente domino suo ep., tradidit de rebus praedictorum sanctorum eidem Eigiloni in proprium habendum quod Hahicho ad Feterah jam olim in beneficium habuit. Et isti sunt testes: Hadamar, Antarpot, Otachar, Machelm, Hungis, Amalperht, Rihpold, Rihperht, Ternod, Strupo, Reginperht, Sigifrid, Adalp.
 
 ### CAP. XXII.-- Commutatio inter Ambrichonem episcopum et Sigipertum.
 
 
-[0954C] {#pl.129.0954c}
+[954C] {#pl.129.954c}
 CAP. XXII.-- Commutatio inter Ambrichonem episcopum et Sigipertum.
 Notum sit omnibus fidelibus quia Sigipertus quidam nobilis tradidit ad S. Petrum sanctumque Dei martyrem Emmerammum quidquid ad Chaparussa habuit in manum videlicet Ambrichonis ven. ep. ejusque advocati Adalrici. E contra vero idem Adalricus cum consensu episcopi tradidit eidem Sigiperto ad Engilmonaschirichon aequalem mensuram. Testes autem superioris commutationis istius quoque testes sunt.
 
 ### CAP. XXIII.-- Complacitatio Sandrati archipresbyteri.
 
 
-[0954D] {#pl.129.0954d}
+[954D] {#pl.129.954d}
 CAP. XXIII.-- Complacitatio Sandrati archipresbyteri.
 Venerabilis igitur archipresbyter Sandratus tradidit ad S. Petrum sanctumque Dei martyrem Emmerammum talem proprietatem qualem ad Gliumin habere visus est, et mancipia X quorum nomina sunt: Dancrat, Purgund, Isanpero, Guodliud, Purat, Frecholf, Alazeiz, Folcrat, Ratolf, Egilmar, nihil extra dimittens praeter aream I, et jug. III quin ex integro ad praedictos sanctos contraderet, ea videlicet ratione: quatenus illud beneficium ad Erininga in proprium contineat usque ad obitum suum. Et Anzo filius Adalrici eamdem proprietatem simul cum ipso beneficio possideat usque ad finem vitae suae. Postea vero cuncta ad S. Petrum et S. Emmerammum pertineant. Et isti sunt testes: Cundpold comes, Orendil comes, Ascrih Adalperht, Oto, Engilpold, Chuniperht, Engilscalch, Eicco, Herimar, Adalrih, Oto, etc.
 
 ### CAP. XXIV.-- Complacitatio inter Ambrichonem episcopum et Aspertum cancellarium.
 
 
-[0955A] {#pl.129.0955a}
+[955A] {#pl.129.955a}
 CAP. XXIV.-- Complacitatio inter Ambrichonem episcopum et Aspertum cancellarium.
 
 
-[0955B] {#pl.129.0955b}
+[955B] {#pl.129.955b}
 In nomine sanctae et unicae Trinitatis. Qualiter subsequens complacitatio perageretur multorum cognoscat industria fidelium. Tradidit igitur Aspertus ven. diaconus, cancellarius videlicet regis Arnulfi, ipso rege licentiam concedente, ad S. Petrum principem apostolorum, sanctumque Dei martyrem Emmerammum proprietatem suam, id est illam capellam ad Feldun, et illam in loco qui dicitur Cella, et illum locum Gepantespah, et Gisalpah, et quidquid ad eadem loca pertinuit; aedificiis quippe, mancipiis, terris, pratis, silvis, nihil extra dimittens praeter illa beneficiola quae Oto et Gundperht habuerunt, quin ex integro ad praedictos sanctos contraderet atque transfunderet in manum videlicet Ambrichonis ven. ep. ejusque advocati Gundberti. E contra vero idem Gundbertus consentiente domino suo episcopo, tradidit eidem Asperto, ven. diacono de rebus supradictorum sanctorum haec loca, id est Oparinhusa, Niwinhusa, Lorcin, et quidquid ad eadem loca pertinere visum est, ea vid. ratione, quatenus ipse Aspertus et unus proximorum suorum cui tradere voluerit post se omnia ante nominata loca firmiter possideant usque ad obitum suum. Postea vero cuncta ad S. Petrum sanctumque Emmerammum pertineant, exceptis illis duobus beneficiolis. Actum autem est ad Reganasburc cum attestatione et affirmatione monachorum, canonicorum atque laicorum. Et isti sunt testes: Herrant, Gundperht, Ogo, Erchanperht, Strupo, Ambricho, Sigifrid, Albrih, Pald, Wicker, Gundpold, Eparhart, Hitto, Folcrat, item Strupo, Wetti, Lantperht, Werinheri, etc.
 
 ### CAP. XXV.-- Commutatio inter Helfricum et Pattonem.
 
 
-[0955D] {#pl.129.0955d}
+[955D] {#pl.129.955d}
 CAP. XXV.-- Commutatio inter Helfricum et Pattonem.
 Notum sit quia Pato tradidit ad S. Petrum sanctumque Emmerammum duas ancillas aequivocas, nomine Wolfhild, in manum Helfrici advocati. E contra Helfricus tradidit eidem Pattoni de beneficio Gotaperti unam ancillam, nomine Waltfridam, in proprium habendam. Et isti sunt testes: Ogo, Ambricho, Gotaperht, Patarih, Durinchart, Rodmunt, etc.
 
@@ -1058,7 +1057,7 @@ Notum sit quia Pato tradidit ad S. Petrum sanctumque Emmerammum duas ancillas ae
 CAP. XXVI.-- Commutatio inter Ambrichonem episcopum et Liutgarium.
 
 
-[0956A] {#pl.129.0956a}
+[956A] {#pl.129.956a}
 Patescat omnibus sanctae Dei Ecclesiae fidelibus quia Liutger quidam nobilis tradidit ad S. Emmerammum ad Homeres jug. V in manum Ambrichonis ep. ejusque advocati Reginhohi. E contra vero Reginhoh, jubente domino suo episcopo, tradidit eidem Liutgario ad Zeizinchofa jug. V in proprium habendum. Et isti sunt testes: Askarih, Ambricho, Pald, Irimperht, Erchanperht, Trago, Ino, Adalo, Gunzo, Adalpero.
 
 ### CAP. XXVII.-- Commutatio inter Ambrichonem episcopum et Waltungum.
@@ -1068,35 +1067,35 @@ Cognoscat omnium industria fidelium quia Waltunc quidam nobilis tradidit ad S. P
 ### CAP. XXVIII.-- Commutatio inter Ambrichonem episcopum et Perahtgerum.
 
 
-[0956B] {#pl.129.0956b}
+[956B] {#pl.129.956b}
 CAP. XXVIII.-- Commutatio inter Ambrichonem episcopum et Perahtgerum.
 Patescat omnibus sanctae Dei Ecclesiae fidelibus quia Perahtger quidam nobilis tradidit ad S. Emmerammum ad Gundinhart aream I, et de terra arabili jugera X, et de silva jugera VI in manum Ambrichonis episc. ejusque advocati Marchonis. E contra vero Marcho, jubente domino suo episcopo tradidit eidem Perahtgero ad Hedinpah aream I, et de terra arabili jugera X et de silva jugera VI in proprium habendum. Et isti sunt testes: Cotaperht, Reginhoh, item Reginhoh, Salomon, Ambricho, Sigifrin, Askarih, Kermunt.
 
 ### CAP. XXIX.-- Commutatio inter Ambrichonem episcopum et Anamodum .
 
 
-[0956C] {#pl.129.0956c}
+[956C] {#pl.129.956c}
 CAP. XXIX.-- Commutatio inter Ambrichonem episcopum et Anamodum 2 .
 Quoniam inumerabilium industria virorum rerum suarum opportunitates appetere et indagare studuit; placuit etiam cuidam rubicundo clerico, nomine Anamodo, religioso videlicet subdiacono quasdam res proprietatis suae sibi ad commodum perducere atque copulare. Talem igitur proprietatem qualem piissimi regis Arnulfi donatione idem Anamodus in possessionem accepit, in pago Westarmannomarcha nuncupato, juxta Prointala, in loco Reitinpuoh, in comitatu Engildeonis comitis, ad S. Petrum principem apostolum, sanctumque martyrem Emmerammum cum mancipiis VII contradidit atque alligavit in manum Ambrichonis ven. ep., et advocatorum ejus Gerberti et Gundberti. E contra vero Ambricho. ven. praesul una cum impositis manibus advocatorum suorum Gerberti scilicet atque Gundberti tradiderunt de rebus praedictorum sanctorum eidem Anamodo quidquid ad Beningon in beneficium habuit, cum mancipiis VII, et ad Pondorf terrae arabilis jug. XXII, simul cum illa hoba quam parentes ejus ibidem habuerunt, et Nordgewe illud beneficiolum ad Niufara, et quidquid ad eadem loca, aedificiis, terris cultis et incultis, silvis, pascuis, aquis, caeterisque omnibus bonis juste, legitimeque pertinere visum est, jam ter ante nominato Anamodo in proprium perpetualiter, nemine contradicente, possidendum tradiderunt et transfuderunt. Et isti quoque sunt testes: Adolf, Pernhart, Patto, Avo, Strupo, Herrant, item Strupo, Eparhart, Rupo, Sigifrid, Gozpold, Gundpato, Waltrih, Oto, Hadamar, Perehtolt, Rafolt, etc. Vestitores et revestitores Gerpertus et Gundpertus fuerunt. Actum ad Menzinpah.
 
 ### CAP. XXX.-- Commutatio inter Ambrichonem episcopum et Epam.
 
 
-[0957A] {#pl.129.0957a}
+[957A] {#pl.129.957a}
 CAP. XXX.-- Commutatio inter Ambrichonem episcopum et Epam.
 Notum sit omnibus fidelibus quia Peren cuidam feminae, nomine Epae, tradidit de rebus S. Emmerammi ad Weipilingun aream unam. E contra vero eadem Epa duas mensuras terrae arabilis tradidit ad praedictum sanctum in eodem loco. Et isti sunt testes: Reginhoh, Gouzo, Altman, Cundheri, Cundalperht, Othelm.
 
 ### CAP. XXXI.-- Commutatio inter Cundrammum et Avonem.
 
 
-[0957B] {#pl.129.0957b}
+[957B] {#pl.129.957b}
 CAP. XXXI.-- Commutatio inter Cundrammum et Avonem.
 Notum sit omnibus fidelibus quia Cundram tradidit in potestatem S. Emmerammi mancipia III, nomine Adala, Wolfmunt, Pazhilt, in manum Evonis advocati. E contra Avo tradidit eidem Cundrammo de beneficio Mahtarii mancipia tria in proprium habendum, nomine Helmgart, Perahthero, Ratuni. Et isti sunt testes: Odulman, Sigifrid, Adalhoh, Otperht, Willihelm, Engilhart.
 
 ### CAP. XXXII.-- Commutatio inter Adalhunum majorem et Meginhardum.
 
 
-[0957C] {#pl.129.0957c}
+[957C] {#pl.129.957c}
 CAP. XXXII.-- Commutatio inter Adalhunum majorem et Meginhardum.
 Notum sit quia Adalhun major cum licentia episcopi Ambrichonis tradidit Meginhardo unius areae partem unam ad Chaparussa. E contra idem Meginhardus tradidit ad S. Emmerammum agri unius partes duo in eodem loco.
 
@@ -1107,11 +1106,11 @@ Propter multorum felicitatem [ f. falsitatem] titubationis fidei, et quia sibi s
 ### CAP. XXXIV.-- Commutatio inter Ermpertum presbyterum et Sigifridum.
 
 
-[0958A] {#pl.129.0958a}
+[958A] {#pl.129.958a}
 CAP. XXXIV.-- Commutatio inter Ermpertum presbyterum et Sigifridum.
 
 
-[0958B] {#pl.129.0958b}
+[958B] {#pl.129.958b}
 Notum sit omnibus fidelibus quia Ermpertus tradidit Sigifrido cum licentia Ambrichonis episcopi de rebus beneficii sui duas partes jug. unius in proprium habendum ad Espilapah. E contra vero praedictus Sigifridus tradidit proprietatis suae jug. I ante nominato Eremperto in eodem loco. Et isti sunt testes: Albric, Folcrih, Hitto, etc.
 
 ### CAP. XXXV.-- Commutatio inter Ambrichonem episcopum et Attimarum atque Cundrammum.
@@ -1121,42 +1120,42 @@ Notum sit omnibus fidelibus quia Wicram advocatus Ambrichonis ep. tradidit Attim
 ### CAP. XXXVI.-- Traditio Adalungi archipresbyteri.
 
 
-[0958C] {#pl.129.0958c}
+[958C] {#pl.129.958c}
 CAP. XXXVI.-- Traditio Adalungi archipresbyteri.
 Notum sit omnibus sanctae Dei Ecclesiae fidelibus quia Adalunc archipresb. tradidit proprietatem suam quidquid ad Sulactala habuit, Amalungo atque Adalungo usque ad obitum suum possidendum. Post obitum vero eorum ad sanctum Dei martyrem Emmerammum in manum Ambrichonis ven. ep. et advocati sui Reginhohi, et mancipia, quae ibi habuit, quorum nomina sunt haec: Ekko, Hiltipold, Ratheri, Paldker, Ratperht, Liubhilt, Hiltisnolt, Rihhilt, Ratfrit. Et esti sunt testes traditionis hujus: Ogo, Egilscalch, Wago, Gerperht, Rihpold, Perehtheri, Eparahchar, Hitto, Adalperht, Helfrih, Oapi, item Adalperht filius Engiscalhi. Hoc factum fuerat ad Pilistingon Kal. XVI Septemb.
 
 ### CAP. XXXVII.-- Commutatio inter Gerbertum advocatum et Otniam.
 
 
-[0958D] {#pl.129.0958d}
+[958D] {#pl.129.958d}
 CAP. XXXVII.-- Commutatio inter Gerbertum advocatum et Otniam.
 Notum sit omnibus fidelibus quia Otoni tradidit ad S. Emmerammum nemusculum unum ad Reinna. E contra vero Gerbertus advocatus, jubente domino suo Asperto ep. tradidit eidem Otniae puellam unam quae vocatur Ermanhilt. Et isti sunt testes: Gundperht, Odalperht, Deotrih, Engilrih, Wicker, Deotpato, Hitto, Lantpero, Hartperht, Patarih, Sindperht.
 
 ### CAP. XXXVIII.-- Complacitatio inter Aspertum episcopum et Mahtharium.
 
 
-[0959A] {#pl.129.0959a}
+[959A] {#pl.129.959a}
 CAP. XXXVIII.-- Complacitatio inter Aspertum episcopum et Mahtharium.
 Notum sit omnibus fidelibus quia Mahtharius quidam manumissus religiosus videlicet subdiaconus tradidit ad S. Petrum sanctumque Emmerammum talem proprietatem qualem rex Arnolfus ei in proprium concessit ad Stupingon, in manum videlicet Asperti ven. ep., ejusque advocatorum Herrandi atque Gundberti; ea videlicet ratione: ut idem Mahtharius beneficium suum ad Owanashovon cum omnibus appendiciis ejus in proprio possideat usque ad obitum suum, et postea ad praedictos sanctos cuncta redigantur ac stabiliantur. Et isti sunt testes: Askarih, Waltrih, Durinchart, Hardperht, Garaheri, Hitto, Alboni, Mezzi, Eparhart, Albric, Perehtolt, Deotrih.
 
 ### CAP. XXXIX.-- Commutatio inter Aspertum episcopum et Wikkernum diaconum.
 
 
-[0959B] {#pl.129.0959b}
+[959B] {#pl.129.959b}
 CAP. XXXIX.-- Commutatio inter Aspertum episcopum et Wikkernum diaconum.
 Cognoscat omnis Ecclesiae beatissimus ordo qualiter quidam nobilis diaconus, nomine Wikkernus, de aeterna sibi prospiciens remuneratione praesentique consulens necessitati. Tradidit namque ad sanctum Dei archangelum Michaelem talem proprietatem qualem habuit ad Rossidorf cum omnibus adjacentiis et mancipiis IV quorum nomina haec sunt: Kerperht, Ratmot, et filius ejus II, ven. ep. Asperto hanc traditionem suscipiente, advocatoque ejus Jacobo, ea scilicet ratione; ut e contra suum beneficium, quod habere visus est ad Chessindorf et Grammanesdorf cum omnibus adjacentiis et mancipiis haberet, et ut haec omnia pariter possideret absque dubio usque in finem vitae suae, et post obitum ejus omnia meliorata ad supradictum sanctum Dei archangelum redigantur. Sed et hoc conplacitavit; ut, si quandoque monachicam vitam voluisset ducere, suum solium habuisset in eodem monasterio supradicti archangeli Michaelis. Sed et testium quoque Norico more per aures tractorum nomina cerni licet in praesenti: Gernod, Albrat, Ratmunt, Ascrih, Deotrih, Tevit, Deotpato, Waltilo, Strupo, Ekkiperht, Nordheri, Waltrih, Rodhoh. Actum est V Id. April. in loco qui dicitur Maninseo praesentibus omnibus monachis qui tunc in eodem loco visi sunt, juvenes atque senes.
 
 ### CAP. XL.-- Commutatio inter Aspertum episcopum et Amalpertum, et Pernhardum atque Richonem.
 
 
-[0959D] {#pl.129.0959d}
+[959D] {#pl.129.959d}
 CAP. XL.-- Commutatio inter Aspertum episcopum et Amalpertum, et Pernhardum atque Richonem.
 Notum sit omnibus sanctae Dei Ecclesiae fidelibus quia Amalperht, atque Pernhart et Rihho, quidam nobiles viri tradiderunt ad S. Petrum sanctumque Dei martyrem Emmerammum de terra arabili jug. XL, et de silva jug. XXII in loco Punninhard vocato in manum videlicet Asperti ven. ep. ejusque advocati Herrandi. E contra vero idem Herrandus cum licentia domini sui ep. tradidit de rebus S. Petri, et S. Emmerammi praedictis nobilibus in eodem loco terrae arabilis et silvae totidem jugera in proprium perpetualiter habendum. Et isti sunt testes: Wicker, Sigifrid, Helfrih, Ermperht, Hitto, Gammo, Albrih, Gundpold, Reginpold.
 
 ### CAP. XLI.-- Commutatio inter Ambrichonem episcopum et Herrandum.
 
 
-[0960A] {#pl.129.0960a}
+[960A] {#pl.129.960a}
 CAP. XLI.-- Commutatio inter Ambrichonem episcopum et Herrandum.
 Notum sit omnibus fidelibus quia Herrant tradidit ad sanctum Emmerammum duos servos, nomine Posonem et Pumannum. E contra vero Ambricho ep. et Gundpertus advocatus ejus tradiderunt eidem Herrando totidem servos, nomine Liutfridum et Grimoldum, in proprium perpetualiter habendum. Et isti sunt testes: Erchanperht, Albric, Perehtolt, etc.
 
@@ -1167,7 +1166,7 @@ In nomine sanctae et unicae Trinitatis, qualiter subsequens complacitatio perdig
 ### CAP. XLIII.-- Commutatio inter Aspertum episcopum et Reginhohum.
 
 
-[0960C] {#pl.129.0960c}
+[960C] {#pl.129.960c}
 CAP. XLIII.-- Commutatio inter Aspertum episcopum et Reginhohum.
 Notum sit omnibus fidelibus quia nobilis quidam, nomine Reginhoh tradidit ad S. Emmerammum ad Pilistingon terrae arabilis jug. I. E contra vero Rihpold advocatus jubente domino suo Asperto ep. tradidit praedicto nobili in eodem loco dimidium jug. I. Et isti sunt testes per aures tracti: Reginhoh, Sigifrid, Pald, item Sigifrid.
 
@@ -1178,10 +1177,10 @@ In Dei nomine, placitum atque conventum inter Aspertum ven. ep. et quamdam nobil
 ### CAP. XLV.-- Commutatio inter Aspertum episcopum et Ratfridum.
 
 
-[0962A] {#pl.129.0962a}
+[962A] {#pl.129.962a}
 CAP. XLV.-- Commutatio inter Aspertum episcopum et Ratfridum.
 Noverit cunctorum industria fidelium qualiter subsequens peracta est commutatio. Tradidit itaque quidam nobilis vir, nomine Ratfrid, ad sanctum Dei martyrem Emmerammum in manum Asperti ven. ep. et advocati ejus Garaharii in loco Samutinga nuncupato casam cum curte, terrae arabilis . . . . . . . . . . Desunt sequentes pauculi versus, ob folium ultimum e codice excisum.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Vide infra, cap. 45. Auctor Anamodus de seipso.

@@ -1,17 +1,17 @@
 ---
-id: pg.044.571
-sigla: pg.44.title-page
+id: pg.044.571.grc
+work: pg.044.571
 title: "Title Page"
-work: "Title Page"
 creator: "Gregory of Nyssa"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 44"
+authority-type: father
+edition: "PG 44"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/571.xml)"
 status: current
-anchors: "sigla.reference — {#pg.44.colN}"
+anchors: "migne-column — {#pg.44.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.44.colN}"
 **Author**: Gregory of Nyssa  
 **Series**: PG 44  
 **Columns**: 5  
-
 [5] {#pg.44.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΓΡΗΓΟΡΙΟΥ ΕΠΙΣΚΟΠΟΥ ΝΥΣΣΗΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ

@@ -1,17 +1,17 @@
 ---
-id: pl.154.8534
-sigla: pl.154.from-the-translation-of-st-celsus
+id: pl.154.8534.la
+work: pl.154.8534
 title: "From the Translation of St. Celsus"
-work: "From the Translation of St. Celsus"
 creator: "Theodoric of Trier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8534.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # From the Translation of St. Celsus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Theodoric of Trier  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Ex translatione S. Celsi
 EX TRANSLATIONE SANCTI CELSI AUCTORE THEODERICO.
@@ -113,5 +112,5 @@ Sed neque hoc silentio praeterire fas esse censemus, quod tam recenti memoria in
 Hactenus pro parvitate igniculi divinitus mihi collati audita tantum qualicumque dictatu notavi, nunc jam in calce opusculi aliquid libet depromere, quod in me virtus divina per beatum Celsum dignata est ostendere; sed opportunius hoc, ut opinor, recitatur, si semotim proprio capitulo utatur. Nam sicut ad divinae cumulum laudis aliorum commoda veracissimis gestis inserere magnae mercedis esse dinoscitur, ita propria reticere non minimae damnationis creditur. Dominicae incarnationis anno 1006, qui est ultimus 25 decennovennalis cycli in secunda serie magni anni qui paschalis dicitur, undosum hujus mundi salum Christo gubernante nudus evasi, et ad tutissimum beati Eucharii portum hospitalitatis gratia confugi. Cumque ab ejusdem monasterii patre summae venerationis viro nomine Richardo germanitus satis essem susceptus et omni monachili devotione tractatus, fratrum me conventui immeritum jussit adunari, nec quasi hospitem jam sed sicut familiarissimum affatus est grativenam. Postquam autem pusillitatem meam monastici ordinis non minimam persensit habere notitiam, cum ex ipsa sui columbina simplicitate, tum et pro annositatis meae grandaevitate sciolum me esse autumans, cum nec primis, ut ita dicam, litteris ad plenum fuissem instructus, paterna mihi persuasit auctoritate, quatenus aliqua in laudibus Redemptoris, de sancti Celsi inclitis virtutibus ac miraculis noviter exhibitis, calamo licet rusticano, scriptitare nullo pacto differrem. Cui sane persuasioni nequaquam refragandum fore ratus, partim tanti patris imperatu, partim communi fratrum compulsus rogatu, nuper in diebus quadragesimae tantillum studui fabricare. Cumque, ut verum fatear, per tres fuissem continuos annos ita podagrae intricatus tumore atque crurium exulceratione, ut vix baculo sustentari possem, laus Deo! tantisper de sancto Celso quod didici peracto, tam perfecte tanto patrono intercedente restitutus sum, quatenus me Asahelem potius quam claudicantem monachum existimare possis.
 
 
-[154] {#pl.154.154}
+[154] {#pl.154.154.2}
 imo ed. Scribendi rationem hinc inde correxi. Idem vocabulum in Vita S. Antonii et Deicoli legi Henschen notavit. jam ed. De qua cf. supra Gesta c. 29. decreverit Bud. Coemeterium aut sepulcrum. De qua nihil alibi legitur. Sed post a. 977, quo Egbertus archiepiscopus factus est, Otto II Ingilenheim anno demum 980 venit. Emplumé. πρόσταγμα i. e. edictum.

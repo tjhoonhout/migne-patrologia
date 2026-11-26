@@ -1,17 +1,17 @@
 ---
-id: pl.053.7709
-sigla: pl.53.laterculus-or-index-of-feasts
+id: pl.053.7709.la
+work: pl.053.7709
 title: "Laterculus or Index of Feasts"
-work: "Laterculus or Index of Feasts"
 creator: "Polemius Silvius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7709.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Laterculus or Index of Feasts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Polemius Silvius  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Laterculus seu Index festorum
 POLEMEI SYLVII LATERCULUS SEU INDEX DIERUM FESTORUM.
